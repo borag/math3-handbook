@@ -1,7 +1,7 @@
 ---
 title: Zayıf normalleşme
 source: content/F7-type-theory/02-simple-types/05-stlc-weak.md
-source_hash: "69c072ad"
+source_hash: "1c976c83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Basit tipli λ-hesabının her teriminin bir normal biçimi vardır. En büyük 
 ::: proof
 $M$ tipli bir terim olsun. Her terime $(d, n)$ çiftini verelim. Burada $d$ terimin derecesi, $n$ da derecesi $d$ olan redekslerinin sayısıdır. Normal bir terimin çifti $(0, 0)$'dır. $M$'nin çifti $(d, n)$ olsun ve $d > 0$ olsun. $R = (\lambda x{:}A.P) Q$, derecesi $d$ olan ve en sağdan başlayan redeks olsun. $R$'nin içindeki, yani $P$ ya da $Q$ içindeki her redeks, $R$'nin başlangıcının sağında başlar. Bu yüzden derecesi $d$'den küçüktür. $R$'yi indirgeyin ve yeni $M'$ terimindeki derecesi $d$ olan redekslere bakın. @lem:stlc-created gereğince bunlar, $M$'deki derecesi $d$ olan ve $R$ dışındaki redekslerin artıklarıdır. $R$ ortadan kalkmıştır. Bunların hiçbiri $Q$'nun içinde değildir, bu yüzden her birinin tek bir artığı vardır. Böylece $M'$ teriminin derecesi $d$ olan $n - 1$ redeksi vardır ve daha büyük dereceli redeksi yoktur. Çifti, $n > 1$ ise $(d, n - 1)$'dir. $n = 1$ ise $d' < d$ olan bir $(d', n')$ çiftidir.
 
-Demek ki çift, her adımda sözlükbilimsel sırada azalır. Bu sırada doğal sayı çiftlerinden oluşan sonsuz ve kesin azalan bir dizi yoktur: birinci bileşen yalnızca sonlu kez azalabilir ve birinci bileşenin iki azalışı arasında ikinci bileşen her adımda azalır. Bu yüzden strateji sonlu adım sonra, çifti $(0, 0)$ olan bir terimde durur. Bu terim $M$'nin bir normal biçimidir.
+Demek ki çift, her adımda sözlük sırasında azalır. Bu sırada doğal sayı çiftlerinden oluşan sonsuz ve kesin azalan bir dizi yoktur. Birinci bileşen yalnızca sonlu kez azalabilir ve birinci bileşenin iki azalışı arasında ikinci bileşen her adımda azalır. Bu yüzden strateji sonlu adım sonra, çifti $(0, 0)$ olan bir terimde durur. Bu terim $M$'nin bir normal biçimidir.
 :::
 
 Redeksin seçimi önemlidir. $Q$'nun içindeki derecesi $d$ olan bir redeks, adım tarafından $P$'deki her $x$ bulunuşu için bir kez kopyalanırdı ve $n$ sayısı artabilirdi. En büyük dereceli redekslerin en sağdakini seçmek bunu önler. İspat, bu stratejinin bir adımının en büyük dereceli bir redeksi ortadan kaldırdığını ve bu dereceden yeni bir redeks oluşturmadığını gösterir. İspat bir algoritma verir.
@@ -59,7 +59,7 @@ Girdi: tek tip kurucusu ok olan ve $\Gamma$ bağlamında tiplenmiş bir $M$ teri
 4. Listede derecesi $d$ olan son redeksi indirgeyin ve yeni terimle 1. adıma gidin.
 :::
 
-`Redexes`, redeksleri yollarıyla birlikte, Bölüm 1'deki gösterimle (`b` bir $\lambda$'nın gövdesi, `f` bir uygulamanın fonksiyonu, `a` bir uygulamanın argümanı) ve dereceleriyle listeler. `Pick` en büyük dereceli olanların sonuncusunu alır, `WeakNormalize` bunu tekrarlar.
+`Redexes`, redeksleri yolları ve dereceleriyle birlikte listeler. Bir yol, Bölüm 1'deki gösterimle yazılır: `b` bir $\lambda$'nın gövdesi, `f` bir uygulamanın fonksiyonu, `a` bir uygulamanın argümanıdır. `Pick` en büyük dereceli olanların sonuncusunu alır, `WeakNormalize` bunu tekrarlar.
 
 ```go file=examples/F7/stlc/normalize.go region=stlc-weak
 // Pick chooses the redex that the proof of weak normalization contracts: of
@@ -116,7 +116,7 @@ Bu kısmın başındaki, derecesi $4$ olan tek redeksli $2_{o \to o}\,2_o$ terim
 5   (0,0)  normal  λx.λx'.x(x(x(xx')))
 ```
 
-İlk adım derecesi $4$ olan redeksi indirger ve @lem:stlc-created lemmasının 3. durumuyla derecesi $3$ olan iki redeks oluşturur: $f(f x)$ gövdesinde $f$'nin fonksiyon yerinde iki bulunuşu vardır ve argüman bir soyutlamadır. 1. adımdaki terimde iki redeksin de fonksiyonu $2_o$'dur ve bu fonksiyonun tipi, derecesi $3$ olan $N$'dir. `ba` yolundaki redeks, `b` yolundakinin sağında başlar ve onun argümanının içindedir. Strateji önce onu indirger. Önce `b` yolundakini indirgemek, `ba` yolundakini iki kez kopyalardı. @fig:stlc-degrees içinde 1. adımın terimi bir ağaç olarak gösterilmiştir. Çiftler $(4,1)$, $(3,2)$, $(3,1)$, $(2,2)$, $(2,1)$, $(0,0)$ olarak her adımda azalır. Normal biçim $\lambda x.\lambda x'.x(x(x(x x')))$'tir, yani ilk bağlı değişkeni $x$ olan $4$ Church sayısıdır.
+İlk adım derecesi $4$ olan redeksi indirger ve @lem:stlc-created lemmasının 3. durumuyla derecesi $3$ olan iki redeks oluşturur. $f(f x)$ gövdesinde $f$'nin fonksiyon yerinde iki bulunuşu vardır ve argüman bir soyutlamadır. 1. adımdaki terimde iki redeksin de fonksiyonu $2_o$'dur ve bu fonksiyonun tipi, derecesi $3$ olan $N$'dir. `ba` yolundaki redeks, `b` yolundakinin sağında başlar ve onun argümanının içindedir. Strateji önce onu indirger. Önce `b` yolundakini indirgemek, `ba` yolundakini iki kez kopyalardı. @fig:stlc-degrees içinde 1. adımın terimi bir ağaç olarak gösterilmiştir. Çiftler $(4,1)$, $(3,2)$, $(3,1)$, $(2,2)$, $(2,1)$, $(0,0)$ olarak her adımda azalır. Normal biçim $\lambda x.\lambda x'.x(x(x(x x')))$'tir, yani ilk bağlı değişkeni $x$ olan $4$ Church sayısıdır.
 
 ::: figure fig:stlc-degrees {fig=f7-stlc-degrees width=1.0}
 İzin 1. adımındaki $\lambda x.2_o\,(2_o\,x)$ terimi, bir ağaç olarak. İki redeks, `b` ve `ba` yollarında, $3$ dereceleriyle işaretlenmiştir. Strateji, en büyük dereceli olup en sağdan başlayan redeksi, yani öbürünün argümanının içindeki `ba` redeksini indirger.
@@ -128,7 +128,7 @@ Bu kısmın başındaki, derecesi $4$ olan tek redeksli $2_{o \to o}\,2_o$ terim
 
 İspat adım sayısını sınırlar ve sınır büyüktür. Bir adım $(\lambda x.P) Q$'yü $P[x := Q]$ ile değiştirir. Bu, $x$'in en çok $|P|$ bulunuşunun her birine bir $Q$ kopyası koyar. Bu yüzden boyutu $s \ge 2$ olan bir terim, boyutu en çok $s^2$ olan bir terime dönüşür. Stratejinin bir turunda, yani derecenin $d$ kaldığı adımlarda, $n$ sayısı her adımda bir azalır. Büyüklüğü $s$ olan bir terimle başlayan bir turun en çok $s$ adımı vardır ve en çok $s^{2^s} \le 2^{2^{2s}}$ boyutunda biter. Her redeksin derecesi en az $2$ olduğundan, derecesi $d$ olan bir terim en çok $d - 1$ tur ister. Yani adım sayısı en çok $d - 1$ boyutun toplamıdır ve her biri bir öncekinin çift üstelidir: yüksekliği $d$ ile artan bir üsteller kulesi.
 
-Bazı terimlerde hiçbir strateji bundan çok daha iyi yapamaz. $2 \uparrow\uparrow k$ ile $k$ tane ikiden oluşan kuleyi yazalım: $2 \uparrow\uparrow 0 = 1$ ve $2 \uparrow\uparrow (k + 1) = 2^{2 \uparrow\uparrow k}$. $T_k$ terimi, $k$ sayıyla yazılan $2\,2 \cdots 2$ terimidir. Uygulama soldan birleşir ve her sayının tipi bir sonrakinin uyacağı tiptir: son sayı $2_o$'dur, diğer her biri $2_A$'dır ve burada $A \to A$ kendinden sonraki sayının tipidir. O zaman $T_k$'nin tipi $N$, boyutu $8k - 1$'dir. Bölüm 1'deki hesaba göre $\overline{m}\,\overline{n}$ terimi $\overline{n^m}$'ye indirgendiği için normal biçimi $2 \uparrow\uparrow k$ sayısıdır ve $2 \cdot (2 \uparrow\uparrow k) + 3$ düğümü vardır. Her adım boyutun en çok karesini aldığından, $t$ adım en çok $(8k)^{2^t}$ boyutuna ulaşır. Bu yüzden her strateji normal biçime ulaşmak için
+Bazı terimlerde hiçbir strateji bundan çok daha iyi yapamaz. $2 \uparrow\uparrow k$ ile $k$ tane ikiden oluşan kuleyi yazalım: $2 \uparrow\uparrow 0 = 1$ ve $2 \uparrow\uparrow (k + 1) = 2^{2 \uparrow\uparrow k}$. $T_k$ terimi, $k$ sayıyla yazılan $2\,2 \cdots 2$ terimidir. Uygulama soldan birleşir ve her sayının tipi bir sonrakinin uyacağı tiptir. Son sayı $2_o$'dur, diğer her biri $2_A$'dır ve burada $A \to A$ kendinden sonraki sayının tipidir. O zaman $T_k$'nin tipi $N$, boyutu $8k - 1$'dir. Bölüm 1'deki hesaba göre $\overline{m}\,\overline{n}$ terimi $\overline{n^m}$'ye indirgendiği için normal biçimi $2 \uparrow\uparrow k$ sayısıdır ve $2 \cdot (2 \uparrow\uparrow k) + 3$ düğümü vardır. Her adım boyutun en çok karesini aldığından, $t$ adım en çok $(8k)^{2^t}$ boyutuna ulaşır. Bu yüzden her strateji normal biçime ulaşmak için
 $$ t \ge 2 \uparrow\uparrow (k - 2) - \log_2 \log_2 (8k) $$ {#eq:stlc-tower-lower}
 adım ister. Paketin `Twos` fonksiyonu $T_k$'yi kurar.
 

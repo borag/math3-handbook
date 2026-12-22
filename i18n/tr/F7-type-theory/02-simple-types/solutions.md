@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/02-simple-types/solutions.md
-source_hash: "8394f951"
+source_hash: "4acf6a38"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

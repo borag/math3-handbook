@@ -1,7 +1,7 @@
 ---
 title: Tipli terimlerin hesapladığı fonksiyonlar
 source: content/F7-type-theory/02-simple-types/07-stlc-expressive.md
-source_hash: "273a6fe0"
+source_hash: "fd40773a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ $$ E\,\overline{d}\,\overline{d} =_\beta D\,\overline{d} =_\beta \mathit{succ}\,
 $E\,\overline{d}\,\overline{d}$ terimi $N$ tipindedir. Bu yüzden @thm:stlc-strong-normalization ve @thm:stlc-subject-reduction gereğince kapalı ve $N$ tipinde bir $P$ normal biçimi vardır. @lem:stlc-closed-normal gereğince $P$, bir $k$ için $\overline{k}$ ya da $\lambda f{:}o \to o.f$'dir. İlk durumda $\mathit{succ}\,\overline{k}$ terimi $\overline{k + 1}$'e indirgenir. İkinci durumda $\mathit{succ}\,(\lambda f{:}o \to o.f)$ terimi $\lambda f{:}o \to o.\lambda x{:}o.f(f x) = \overline{2}$'ye indirgenir. Her iki durumda da $P$, farklı bir normal terime β-çevrilebilirdir: $\overline{k + 1}$ ya da $\overline{2}$. Bu, normal biçimlerin tekliğiyle çelişir. Teklik, Church-Rosser teoreminden çıkar (@prop:ulc-unique-normal-form).
 :::
 
-Tipsiz hesapta, hesaplanabilir bir kodlama için böyle bir $E$ terimi vardır, çünkü bu hesap hesaplanabilir her fonksiyonu hesaplar. Argüman orada geçersizdir: $E\,\overline{d}\,\overline{d}$'nin normal biçimi olmayabilir ve $X =_\beta \mathit{succ}\,X$ denkleminin çözümü $X = Y\,\mathit{succ}$'tır, bunun normal biçimi yoktur. Yani her terimin normalleştiği bir hesap kendisini yorumlayamaz. Kendisini yorumlayan bir hesabın da normalleşmeyen terimleri vardır. Lean bu anlamda tamdır, çünkü `partial` ve `unsafe` olanlar dışında, kontrol edilen tanımlar sonlanmak zorundadır. Çekirdeği ise Lean'in dışında yazılmıştır.
+Tipsiz hesapta, hesaplanabilir bir kodlama için böyle bir $E$ terimi vardır, çünkü bu hesap hesaplanabilir her fonksiyonu hesaplar. Argüman orada geçersizdir. $E\,\overline{d}\,\overline{d}$'nin normal biçimi olmayabilir ve $X =_\beta \mathit{succ}\,X$ denkleminin çözümü $X = Y\,\mathit{succ}$'tır, bunun normal biçimi yoktur. Yani her terimin normalleştiği bir hesap kendisini yorumlayamaz. Kendisini yorumlayan bir hesabın da normalleşmeyen terimleri vardır. Lean bu anlamda tamdır, çünkü `partial` ve `unsafe` olanlar dışında, kontrol edilen tanımlar sonlanmak zorundadır. Çekirdeği ise Lean'in dışında yazılmıştır.
 
 ## T sistemine geçiş
 

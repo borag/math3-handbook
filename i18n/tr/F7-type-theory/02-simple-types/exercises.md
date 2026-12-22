@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/02-simple-types/exercises.md
-source_hash: "60eeea43"
+source_hash: "abb5126f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

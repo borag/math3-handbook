@@ -1,12 +1,12 @@
 ---
 title: Saf λ-terimleri
 source: content/F7-type-theory/01-untyped-lambda/02-ulc-terms.md
-source_hash: "ceeb2d39"
+source_hash: "77d6cf46"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısımda hesabın terimlerini tanımlıyoruz, onları ağaç olarak çiziyoruz ve serbest ve bağlı değişkenlerini tanımlıyoruz. Yalnızca bağlı değişkenlerinin adları farklı olan iki terim aynı fonksiyonu gösterir. Kısım, bu terimleri eşit sayan bir anlaşmayla biter.
+Bu kısımda terimleri tanımlıyoruz, onları ağaç olarak çiziyoruz ve serbest ve bağlı değişkenlerini tanımlıyoruz. Kısım, yalnızca bağlı değişkenlerinin adları farklı olan iki terimi eşit sayan anlaşmayla biter.
 
 ## Terimler ve ağaçlar
 
@@ -22,7 +22,7 @@ Başka saf λ-terimi yoktur. Bu bölümde “terim”, saf λ-terimi demektir.
 
 Parantezler üç anlaşmayla atlanır. Dıştaki parantezler yazılmaz. Uygulama soldan gruplanır, yani $M N P$ ifadesi $((M N) P)$ demektir. Bir $\lambda$'nın gövdesi sağa doğru gidebildiği kadar gider, yani $\lambda x.M N$ ifadesi $\lambda x.(M N)$ demektir, $(\lambda x.M) N$ değil. Ayrıca $\lambda x.\lambda y.M$ yerine $\lambda x y.M$ yazarız. Örneğin $\lambda x.x(\lambda y.yx)z$ ifadesi $(\lambda x.((x (\lambda y.(y x))) z))$ demektir.
 
-Bir terim bir ağaçtır. Bir değişken bir yapraktır. Bir uygulama iki çocuklu bir düğümdür: solda fonksiyon, sağda argüman bulunur. $\lambda x.M$ soyutlaması ise tek çocuklu bir düğümdür ve çocuğu $M$ gövdesidir. @fig:ulc-tree, $\lambda x.x(\lambda y.yx)z$ teriminin ağacını çiziyor. Terimler kurallarla kurulduğu için, bütün terimler hakkındaki önermeleri bu kurallar üzerinde tümevarımla ispatlarız ve terimler üzerindeki fonksiyonları bu kurallar üzerinde özyinelemeyle tanımlarız ([[recursive-definition|özyinelemeli tanımlar]]). Bir terimin boyutu, ağacındaki düğüm sayısıdır: bir değişkenin boyutu $1$'dir, $M N$ teriminin boyutu $1$ artı $M$ ile $N$'nin boyutlarıdır, $\lambda x.M$ teriminin boyutu da $1$ artı $M$'nin boyutudur. @fig:ulc-tree içindeki terimin boyutu $9$'dur.
+Bir terim bir ağaçtır. Bir değişken bir yapraktır. Bir uygulama iki çocuklu bir düğümdür: solda fonksiyon, sağda argüman bulunur. $\lambda x.M$ soyutlaması ise tek çocuklu bir düğümdür ve çocuğu $M$ gövdesidir. @fig:ulc-tree, $\lambda x.x(\lambda y.yx)z$ teriminin ağacını çiziyor. Terimler kurallarla kurulduğu için, bütün terimler hakkındaki önermeleri bu kurallar üzerinde tümevarımla ispatlarız ve terimler üzerindeki fonksiyonları bu kurallar üzerinde özyinelemeyle tanımlarız ([[recursive-definition|özyinelemeli tanımlar]]). Bir terimin boyutu, ağacındaki düğüm sayısıdır. Bir değişkenin boyutu $1$'dir, $M N$ teriminin boyutu $1$ artı $M$ ile $N$'nin boyutlarıdır, $\lambda x.M$ teriminin boyutu da $1$ artı $M$'nin boyutudur. @fig:ulc-tree içindeki terimin boyutu $9$'dur.
 
 ::: figure fig:ulc-tree {fig=f7-ulc-tree width=0.8}
 $\lambda x.x(\lambda y.yx)z$ teriminin ağacı. Bir @ uygulama düğümünün solunda fonksiyon, sağında argüman vardır. Kesikli bir yay, bir değişkenin her bağlı bulunuşunu onu bağlayan $\lambda$'ya, yani üstündeki aynı adlı en yakın $\lambda$'ya bağlar. İkinci renkle gösterilen $z$ değişkeni serbesttir.
@@ -68,7 +68,7 @@ $M =_\alpha N$ olan iki terim α-denktir.
 3. Önce şunu gösterelim: $A =_\alpha B$ ise ve bir $v$ değişkeni ne $A$'da ne $B$'de bulunuyorsa, her $u$ değişkeni için $A\{v/u\} =_\alpha B\{v/u\}$ olur. Bunu $A$'nın boyutu üzerinde tümevarımla gösteririz ve 3. maddede $u$ ile $v$'den farklı yeni bir değişken alırız. Şimdi $M$'nin boyutu üzerinde tümevarım yapın. Bir değişkenin bağlı değişkeni yoktur. $M = P Q$ ise tümevarım hipotezi $X$ kümesi için bir $P' =_\alpha P$ verir. Sonra $X$'e $P'$'nin değişkenleri eklenerek elde edilen küme için bir $Q' =_\alpha Q$ verir ve 2. madde $P' Q' =_\alpha P Q$ sonucunu verir. $M = \lambda x.P$ ise ne $M$'de ne $X$'te bulunan bir $z$ değişkeni alın. Değişkenler kümesi sonsuz olduğu için böyle bir değişken vardır. $P\{z/x\}$ teriminin boyutu $P$'nin boyutuna eşittir, bu yüzden tümevarım hipotezi, bağlı değişkenleri birbirinden ve $X \cup \{ z \}$'den farklı olan bir $P' =_\alpha P\{z/x\}$ verir. O zaman 3. maddeye göre $\lambda z.P' =_\alpha \lambda x.P$ olur: iki terimin hiçbirinde bulunmayan bir $w$ değişkeni için, bu maddenin başındaki olgu $P'\{w/z\} =_\alpha P\{z/x\}\{w/z\} = P\{w/x\}$ sonucunu verir.
 :::
 
-Bundan sonra α-denk terimleri eşit sayarız ve $M =_\alpha N$ yerine $M = N$ yazarız. @prop:ulc-alpha önermesinin 3. maddesiyle birlikte Barendregt'in anlaşmasını da izleriz [@barendregt1984, Kısım 2.1]: sonlu sayıda terim içeren bir ispatta ya da tanımda, bu terimlerin bağlı değişkenleri birbirinden ve serbest değişkenlerinden farklı seçilir. Aşağıdaki her tanım, α-denk terimler üzerinde α-denk sonuçlar verir, bu yüzden anlaşma güvenlidir. @sec:ulc-de-bruijn bunu, α-denk terimlerin aynı olduğu bir gösterimle kesinleştirir.
+Bundan sonra α-denk terimleri eşit sayarız ve $M =_\alpha N$ yerine $M = N$ yazarız. @prop:ulc-alpha önermesinin 3. maddesiyle birlikte Barendregt'in anlaşmasını da izleriz [@barendregt1984, Kısım 2.1]. Sonlu sayıda terim içeren bir ispatta ya da tanımda, bu terimlerin bağlı değişkenleri birbirinden ve serbest değişkenlerinden farklı seçilir. Aşağıdaki her tanım, α-denk terimler üzerinde α-denk sonuçlar verir, bu yüzden anlaşma güvenlidir. @sec:ulc-de-bruijn bunu, α-denk terimlerin aynı olduğu bir gösterimle kesinleştirir.
 
 Lean bağlı adları aynı biçimde ele alır. Terimleri, bağlı değişkenlerin adlarını yalnızca yazdırma için ipucu olarak tutar (@sec:ulc-de-bruijn). Bu yüzden bağlı adları farklı olan iki fonksiyon aynı terimdir ve `rfl` onların eşit olduğunu ispatlar.
 

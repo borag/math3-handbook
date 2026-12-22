@@ -1,7 +1,7 @@
 ---
 title: "Tipsiz λ-hesabı"
 source: content/F7-type-theory/01-untyped-lambda/index.md
-source_hash: "bc2edb81"
+source_hash: "372a2a3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ F4'te her fonksiyon `fun` ile yazılıyordu ve Lean bunlarla hesap yapıyordu: `
 $(\lambda x.xx)((\lambda y.y)z)$ teriminin indirgeme çizgesi. Her kutu, en üstteki terimin eriştiği bir terimdir ve her ok kuralın bir adımıdır. Bazı yollar iki adım, bazı yollar üç adım sürer, ama her yol, çıkışında hiç adım kalmayan tek terim olan $zz$ ile biter.
 :::
 
-Bölüm önce terimleri, onların serbest ve bağlı değişkenlerini ve bağlı değişkenleri yeniden adlandırarak iki terimi aynı yapan işlemi tanımlar. Sonra serbest bir değişkenin yakalanmasını önleyen yeniden adlandırmayla yerine koymayı tanımlar. Ardından aynı terimleri de Bruijn indisleriyle, yani bağlı değişkenlerin yerine geçen sayılarla yazar. Lean ve bu cildin bütün programları terimleri bu biçimde saklar. Bölüm β-indirgeme ile η-indirgemeyi ve normal biçimi olan ve olmayan terimleri tanımlar. Ana teorem Church-Rosser teoremidir: bir terimin iki indirgemesi her zaman birleştirilebilir, dolayısıyla bir terimin en çok bir normal biçimi vardır. İspat, bir terimin bütün redekslerini aynı anda indirgeyen $M^*$ tam açılımını kullanır. Son kısımlar redekslerin indirgenme sırasını karşılaştırır ve her terimin kendine uygulanabildiği bir hesabın neden mantık olarak kullanılamayacağını anlatır. `examples/F7/ulc` Go paketi terimleri ayrıştırır, indislere çevirir, yerine koyar, yazdırılan bir iz ile indirger ve $M^*$'ı hesaplar. Böylece metindeki her indirgeme bir bilgisayarda kontrol edilebilir.
+Bölüm terimleri, onların serbest ve bağlı değişkenlerini ve α-denkliği tanımlar. Sonra serbest bir değişkenin yakalanmasını önleyen yeniden adlandırmayla yerine koymayı tanımlar. Ardından terimleri de Bruijn indisleriyle yazar. Lean ve bu cildin bütün programları terimleri bu biçimde saklar. Bölüm β-indirgemeyi, η-indirgemeyi ve normal biçimleri tanımlar. Ana teorem Church-Rosser teoremidir: bir terimin iki indirgemesi her zaman birleştirilebilir, dolayısıyla bir terimin en çok bir normal biçimi vardır. İspat, bir terimin bütün redekslerini aynı anda indirgeyen $M^*$ tam açılımını kullanır. Son kısımlar redekslerin indirgenme sırasını karşılaştırır ve her terimin kendine uygulanabildiği bir hesabın neden mantık olarak kullanılamayacağını anlatır. `examples/F7/ulc` Go paketiyle metindeki her indirgeme bir bilgisayarda kontrol edilebilir.
 
 ## Hedefler
 

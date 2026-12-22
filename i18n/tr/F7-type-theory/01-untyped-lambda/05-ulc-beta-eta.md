@@ -1,7 +1,7 @@
 ---
 title: β ve η
 source: content/F7-type-theory/01-untyped-lambda/05-ulc-beta-eta.md
-source_hash: "1afdb405"
+source_hash: "441f9784"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Bir terimin indirgeme çizgesi, terimin ulaştığı terimlerin kümesidir ve ar
 Normal biçimi olan bir $M$ terimi **zayıf normalleşen** (weakly normalizing) bir terimdir. $M = M_0 \to_\beta M_1 \to_\beta M_2 \to_\beta \cdots$ biçiminde sonsuz bir dizi yoksa $M$ **güçlü normalleşen** (strongly normalizing) bir terimdir. WN ve SN, sırasıyla zayıf ve güçlü normalleşen terimlerin kümeleridir. $M \in \mathrm{SN}$ için $\nu(M)$, $M$'nin en uzun indirgemesinin uzunluğudur.
 :::
 
-Güçlü normalleşen bir terim zayıf normalleşendir: sonsuza kadar sürmeyen bir indirgeme, bir normal biçimde durur. $M \in \mathrm{SN}$ için $\nu(M)$ sayısı vardır, çünkü bir terimin sonlu sayıda redeksi vardır. Bu yüzden $M$'nin indirgemeleri sonsuz yolu olmayan, sonlu dallanan bir ağaç oluşturur ve böyle bir ağaç sonludur (@exr:ulc-nu). Güçlü normalleşen bir terimin yine de büyük bir çizgesi ve uzun indirgemeleri olabilir: bu bölümün sonundaki Bağlantı kısmının hatırlattığı, sayıları terimlerle kodlama yönteminde $2^2$'yi hesaplayan $(\lambda f.\lambda x.f(f x))(\lambda f.\lambda x.f(f x))$ teriminin indirgeme çizgesinde $12$ terim vardır ve $\nu = 6$'dır. Paketin `Longest` fonksiyonu $\nu$'yü çizgede arama yaparak hesaplar. Tabloda $S = \lambda x.\lambda y.\lambda z.x z(y z)$ ve $K = \lambda x.\lambda y.x$ vardır. Bunlar, Curry'nin temel fonksiyonlar olarak aldığı kapalı terimler olan kombinatörlerinden ikisidir [@curry1958].
+Güçlü normalleşen bir terim zayıf normalleşendir: sonsuza kadar sürmeyen bir indirgeme, bir normal biçimde durur. $M \in \mathrm{SN}$ için $\nu(M)$ sayısı vardır, çünkü bir terimin sonlu sayıda redeksi vardır. Bu yüzden $M$'nin indirgemeleri sonsuz yolu olmayan, sonlu dallanan bir ağaç oluşturur ve böyle bir ağaç sonludur (@exr:ulc-nu). Güçlü normalleşen bir terimin yine de büyük bir çizgesi ve uzun indirgemeleri olabilir. Bu bölümün sonundaki Bağlantı kısmının hatırlattığı, sayıları terimlerle kodlama yönteminde $2^2$'yi hesaplayan $(\lambda f.\lambda x.f(f x))(\lambda f.\lambda x.f(f x))$ teriminin indirgeme çizgesinde $12$ terim vardır ve $\nu = 6$'dır. Paketin `Longest` fonksiyonu $\nu$'yü çizgede arama yaparak hesaplar. Tabloda $S = \lambda x.\lambda y.\lambda z.x z(y z)$ ve $K = \lambda x.\lambda y.x$ vardır. Bunlar, Curry'nin temel fonksiyonlar olarak aldığı kapalı terimler olan kombinatörlerinden ikisidir [@curry1958].
 
 ```text
 (λx.xx)((λy.y)z)               6 terms   ν = 3

@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: hesaplama"
 source: content/F7-type-theory/01-untyped-lambda/08-ulc-computation.md
-source_hash: "bfa59b3e"
+source_hash: "3f354991"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir program döngülere de ihtiyaç duyar ve λ-hesabı bunları kendine uygulam
 $$ Y f =_\beta f(Y f). $$
 Yani $Y f$, her $f$ terimi için $f$'nin bir sabit noktasıdır. $Y$ ile bir fonksiyon, bir [[recursive-definition|özyinelemeli tanım]]daki gibi kendini çağırabilir. $f$ bir değişken olduğunda $Y f$ teriminin normal biçimi yoktur (tablonun 16. satırı): normal sıranın ilkinden sonraki her adımı $f$'nin bir kopyasını daha üretir.
 
-Doğal sayılar üzerinde bir kısmi fonksiyon, bir $F$ terimi her $\overline{n}$'yi fonksiyonun $n$'deki değerinin sayısına, fonksiyonun tanımlı olmadığı yerde ise normal biçimi olmayan bir terime götürüyorsa λ-tanımlanabilirdir. Church, λ-tanımlanabilir fonksiyonların, bir algoritmayla hesaplanabilen fonksiyonlarla tam olarak aynı olduğunu öne sürdü [@church1936a]. Turing ise bunların kendi makinelerinin hesapladığı fonksiyonlar olduğunu gösterdi [@turing1937]. F5, Bölüm 5'te λ-tanımlanabilir fonksiyonların, Bölüm 1'deki [[computable-function|hesaplanabilir fonksiyon]]lar olduğunu ispatlar.
+Doğal sayılar üzerinde bir kısmi fonksiyon, bir $F$ terimi şu iki şeyi yapıyorsa λ-tanımlanabilirdir: fonksiyonun tanımlı olduğu her $n$ için $\overline{n}$'yi $n$'deki değerin Church sayısına, tanımlı olmadığı her $n$ için ise normal biçimi olmayan bir terime götürür. Church, λ-tanımlanabilir fonksiyonların, bir algoritmayla hesaplanabilen fonksiyonlarla tam olarak aynı olduğunu öne sürdü [@church1936a]. Turing ise bunların kendi makinelerinin hesapladığı fonksiyonlar olduğunu gösterdi [@turing1937]. F5, Bölüm 5'te λ-tanımlanabilir fonksiyonların, Bölüm 1'deki [[computable-function|hesaplanabilir fonksiyon]]lar olduğunu ispatlar.
 
 Bunun bu bölüm için iki sonucu vardır. Birincisi, bazı hesaplanabilir fonksiyonlar kısmi olduğundan bazı terimlerin normal biçimi yoktur. @prop:ulc-omega önermesinde $\Omega$ bunu göstermişti. İkincisi, hiçbir algoritma bir terimin normal biçimi olup olmadığına karar vermez [@church1936a]. Bu yüzden tipsiz terimler üzerinde, sonlanan terimleri ayıran basit bir koşul yoktur.
 

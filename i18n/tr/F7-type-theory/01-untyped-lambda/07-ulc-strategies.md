@@ -1,12 +1,12 @@
 ---
 title: Stratejiler
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "804cd3d9"
+source_hash: "dbd6d07f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir terimde birçok redeks olabilir. Bir strateji, sonraki adımın redeksini seçer. @thm:ulc-church-rosser gereğince, normal biçime ulaşan iki strateji aynı normal biçime ulaşır. Ama bir strateji ona ulaşırken başka bir strateji sonsuza kadar çalışabilir. Bu kısımda iki ana stratejiyi karşılaştırıyoruz ve bunlardan birinin, normal biçim varsa onu her zaman bulduğunu söyleyen teoremi veriyoruz.
+Bir strateji, sonraki adımın redeksini seçer. @thm:ulc-church-rosser gereğince, normal biçime ulaşan iki strateji aynı normal biçime ulaşır. Ama bir strateji ona ulaşırken başka bir strateji sonsuza kadar çalışabilir. Bu kısımda iki ana stratejiyi karşılaştırıyoruz.
 
 ## Normal sıra ve uygulamalı sıra
 
@@ -77,7 +77,7 @@ Uygulamalı sıra $(\lambda x.y)\,\Omega$ üzerinde başarısız olur, çünkü 
 $M$'nin bir $N$ normal biçimi varsa, $M$'nin normal sıradaki indirgemesi sonludur ve $N$'de biter.
 :::
 
-Bu teoremi burada ispatlamıyoruz. Olağan ispat, Curry'nin standartlaştırma teoreminden geçer [@curry1958]: $M \twoheadrightarrow_\beta N$ ise $M$'den $N$'ye soldan sağa çalışan bir indirgeme vardır. Bu indirgemede her adımdan sonra, hiçbir sonraki adım, o adımın redeksinin solunda bulunan bir redeksin kopyasını indirgemez. Takahashi, paralel indirgemeyle her iki teoremin de kısa bir ispatını verir [@takahashi1995]. Barendregt ise klasik ispatları verir [@barendregt1984, Bölüm 11 ve 13]. @prop:ulc-unique-normal-form gereğince, indirgemenin sonu $M$'nin $N$ normal biçimidir. Teorem buna, normal sıranın ona ulaştığını ekler.
+Bu teoremi burada ispatlamıyoruz. Olağan ispat, Curry'nin standartlaştırma teoreminden geçer [@curry1958]. Bu teoreme göre $M \twoheadrightarrow_\beta N$ ise $M$'den $N$'ye soldan sağa çalışan bir indirgeme vardır. Bu indirgemede her adımdan sonra, hiçbir sonraki adım, o adımın redeksinin solunda bulunan bir redeksin kopyasını indirgemez. Takahashi, paralel indirgemeyle her iki teoremin de kısa bir ispatını verir [@takahashi1995]. Barendregt ise klasik ispatları verir [@barendregt1984, Bölüm 11 ve 13].
 
 ## Yirmi terim
 
@@ -110,7 +110,7 @@ Tabloda üç örüntü görülür. İki strateji de durduğunda aynı normal bi�
 
 ## Programlama dillerinde stratejiler
 
-Bir programlama dili bir strateji belirler ve bir $\lambda$'nın altını indirgemez: fonksiyon bir değerdir ve gövdesi ancak fonksiyon çağrıldığında çalışır. Değerle çağırma, argümanı çağrıdan önce bir değere indirger, tıpkı uygulamalı sıra gibi. Çoğu dil böyle çalışır, Lean'in derlediği kod da öyle. İsimle çağırma, argümanı indirgenmemiş olarak geçirir, tıpkı normal sıra gibi. Haskell ihtiyaçla çağırmayı kullanır. Bu, bir argümanın kopyalarının tek bir indirgemeyi paylaştığı isimle çağırmadır, böylece argüman en çok bir kez indirgenir.
+Bir programlama dili bir strateji belirler ve bir $\lambda$'nın altını indirgemez: fonksiyon bir değerdir ve gövdesi ancak fonksiyon çağrıldığında çalışır. Değerle çağırma, argümanı çağrıdan önce bir değere indirger, tıpkı uygulamalı sıra gibi. Çoğu dil böyle çalışır, Lean'in derlediği kod da öyle. İsimle çağırma, argümanı indirgenmemiş olarak geçirir, tıpkı normal sıra gibi.
 
 Lean'in çekirdeği ve taktikleri de terimleri indirger. Bir terim, bir λ-soyutlaması ise ya da bir $x$ değişkeni ve $n \ge 0$ ile $x M_1 \dots M_n$ biçimindeyse zayıf baş normal biçimdedir (weak head normal form). Lean'in `whnf` fonksiyonu böyle bir terimde durur ve bir λ'nın ya da argümanların içini indirgemez. `#reduce` komutu tam normal biçime kadar indirger.
 

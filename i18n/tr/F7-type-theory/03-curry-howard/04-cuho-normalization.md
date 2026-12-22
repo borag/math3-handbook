@@ -1,7 +1,7 @@
 ---
 title: İspatların normalleşmesi
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "58566363"
+source_hash: "93b86dcc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,9 @@ Bir türetim bir formülü dolambaçlı bir yoldan ispatlayabilir: bir bağlaç 
 
 ## Dolambaçlar
 
-${\to}\mathrm{E}$ ile biten bir türetime bakın. Bu türetimin ana öncülü $A \to B$, ${\to}\mathrm{I}$ ile türetilmiş olsun. Solda, $n$ etiketli $A$ varsayımından $B$'nin bir $D$ türetimi vardır ve bu türetim $A \to B$ türetimine dönüştürülmüştür. Sağda $A$'nın bir $E$ türetimi vardır. ${\to}\mathrm{E}$ kuralı o zaman $B$'yi verir. Ama aynı $B$ bu iki kural olmadan da türetilebilir: $D$'yi alın ve $n$ etiketli her $A$ yaprağının yerine $E$'nin bir kopyasını koyun. Sonuç, $A \to B$'nin bu bulunuşunun kaybolduğu bir $B$ türetimidir. Terimler üzerinde birinci türetim $(\lambda x_n{:}A.M) N$, ikincisi $M[x_n := N]$ olur. Yani değişiklik bir $\beta$-adımıdır.
+${\to}\mathrm{E}$ ile biten bir türetime bakın. Bu türetimin ana öncülü $A \to B$, ${\to}\mathrm{I}$ ile türetilmiş olsun. $A \to B$ öncülü, $n$ etiketli $A$ varsayımından $B$'yi türeten bir $D$ türetiminden, $A$ öncülü de bir $E$ türetiminden gelir. Aynı $B$, bu iki kural ve $A \to B$'nin bu bulunuşu olmadan da türetilebilir: $D$ içinde $n$ etiketli her $A$ yaprağının yerine $E$'nin bir kopyasını koyun. Terimler üzerinde birinci türetim $(\lambda x_n{:}A.M) N$, ikincisi $M[x_n := N]$ olur. Yani değişiklik bir $\beta$-adımıdır.
 
-Aynısı öteki bağlaçlarda da olur. Hemen ayrılan bir ikili, $\operatorname{fst} \langle M, N \rangle$, $A \wedge B$'yi yalnızca $B$'yi unutmak için türeten bir $A$ türetimidir. $A$'nın $M$ türetimi aynı şeyi dolambaçsız yapar. Bir içine gömme üzerinde durum analizi, $\operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$, $A \vee B$'yi $A$'dan türetir ve sonra durumlara ayırarak akıl yürütür. $x$ yerine $A$'nın $M$ türetimi konularak alınan birinci dal aynı şeyi yapar.
-
-$\bot$ ve $\vee$ kaynaklı iki tür daha vardır. Terim gösteriminde bir *eleme*, $M N$, $\operatorname{fst} M$, $\operatorname{snd} M$, $\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$ ve $\operatorname{abort}_A M$ biçimlerinden birindeki bir terimdir ve $M$ onun *ana kısmı*dır. Ana kısım, kuralın ana öncülünün terimidir. Bir *giriş*, $\lambda x{:}A.M$, $\langle M, N \rangle$, $\operatorname{inl}_B M$ ve $\operatorname{inr}_A M$ biçimlerinden birindeki bir terimdir. Ana kısmı $M$ olan bir $E[M]$ elemesi, elemenin $M$'ye ne yaptığını söyler: örneğin $E[M] = M N$ ya da $E[M] = \operatorname{fst} M$.
+Öteki bağlaçların da aynı türden dolambaçları vardır. Bunlardan başka, $\bot$ ve $\vee$ kaynaklı iki tür daha vardır. Terim gösteriminde bir *eleme*, $M N$, $\operatorname{fst} M$, $\operatorname{snd} M$, $\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$ ve $\operatorname{abort}_A M$ biçimlerinden birindeki bir terimdir ve $M$ onun *ana kısmı*dır. Ana kısım, kuralın ana öncülünün terimidir. Bir *giriş*, $\lambda x{:}A.M$, $\langle M, N \rangle$, $\operatorname{inl}_B M$ ve $\operatorname{inr}_A M$ biçimlerinden birindeki bir terimdir. Ana kısmı $M$ olan bir $E[M]$ elemesi, elemenin $M$'ye ne yaptığını söyler: örneğin $E[M] = M N$ ya da $E[M] = \operatorname{fst} M$.
 
 ::: definition def:cuho-detour (Dolambaç)
 Bir ispat terimindeki **dolambaç** (detour), üç türden birindeki bir alt terimdir ve her türün bir indirgenmiş terimi vardır.
@@ -29,9 +27,9 @@ ve $\operatorname{inr}_A M$ için aynısı, $N_2[y := M]$ ile. Bunlara $\to$, $\
 Bir $M \to M'$ adımı, $M$ içindeki bir dolambacı indirgenmiş terimiyle değiştirir. Dolambacı olmayan bir ispat terimine *normal* denir. Bir türetimin ispat terimi dolambaç içeriyorsa türetimde dolambaç vardır, normalse türetim normaldir.
 :::
 
-Üçüncü türden adımlara *sıra değiştirme dönüşümleri* denir. ${\vee}\mathrm{E}$ içeren bir türetim $C$'yi iki kez türetir, her dalda bir kez. Sonra kuralın altında $C$'yi eler. Dönüşüm elemeyi iki dala yukarı taşır. Orada eleme $C$'nin girişiyle karşılaşıp birinci türden bir dolambaç oluşturabilir. Bu adımlar olmasaydı normal bir terim bir case'in dalında bir bağlaç ekleyip case'in altında eleyebilirdi ve aşağıdaki alt formül özelliği bozulurdu. İkinci tür ${\bot}\mathrm{E}$ için aynısını yapar: $B$'yi $\bot$'den türetip sonra $B$'yi eleyen bir türetim, sonucu doğrudan $\bot$'den türetebilir.
+Üçüncü türden adımlara *sıra değiştirme dönüşümleri* denir. ${\vee}\mathrm{E}$ içeren bir türetim $C$'yi iki kez türetir, her dalda bir kez. Sonra kuralın altında $C$'yi eler. Dönüşüm elemeyi iki dala yukarı taşır. Orada eleme $C$'nin girişiyle karşılaşıp birinci türden bir dolambaç oluşturabilir. Bu adımlar olmasaydı normal bir terim bir case'in dalında bir bağlaç ekleyip case'in altında eleyebilirdi ve aşağıdaki alt formül özelliği bozulurdu.
 
-Her adım tipi korur. Birinci tür için ispat, yerine koyma lemması @prop:stlc-substitution ile @thm:stlc-subject-reduction ispatıdır. Öteki iki tür için indirgenmiş terim, terimle aynı kurallarla, başka bir sırada tiplenir. Yani bir adım, $A$'nın bir ispat terimini $A$'nın bir ispat terimine çevirir. @thm:cuho-curry-howard gereğince de $A$'nın bir türetimini, aynı ya da daha az açık varsayımdan $A$'nın başka bir türetimine çevirir.
+Her adım tipi korur. Birinci tür için ispat, yerine koyma lemması @prop:stlc-substitution ile @thm:stlc-subject-reduction ispatıdır. Öteki iki tür için indirgenmiş terim, terimle aynı kurallarla, başka bir sırada tiplenir. Bu yüzden @thm:cuho-curry-howard gereğince bir adım, $A$'nın bir türetimini, aynı ya da daha az açık varsayımdan $A$'nın başka bir türetimine çevirir.
 
 @fig:cuho-detour, $\wedge$ türünden bir dolambacı gösteriyor. Türetim, $q \wedge p$ ikilisini $\langle \operatorname{snd} x_1, \operatorname{fst} x_1 \rangle$ olarak oluşturur ve onun birinci yarısını, yani $\operatorname{snd} x_1$'i alır. Normal türetim $x_1$'in ikinci yarısını doğrudan alır.
 
@@ -161,8 +159,6 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 3  normal     λz:p ∨ p.λw:q.case z of inl x ⇒ ⟨x, w⟩ | inr y ⇒ ⟨y, w⟩
 ```
 
-Birincisinde normal terim şunu söyler: $z$'nin ikinci yarısını, yani $p \to q$'nun bir ispatını, birinci yarıya uygulayın. Dolambaç, $z$'nin iki yarısından bir ikili oluşturmuş ve onu yeniden ayırmıştı. `cuho -normalize` komutu her kapalı terim için aynı izi yazdırır. $\lambda f{:}\bot.\operatorname{fst} (\operatorname{abort}_{p \wedge q} f)$ terimiyle $\bot$ türünden tek bir adım yapar ve $\lambda f{:}\bot.\operatorname{abort}_p f$ terimine varır.
-
 ## Normalleşme
 
 ::: theorem thm:cuho-normalization (İspatların normalleşmesi)
@@ -170,12 +166,12 @@ Birincisinde normal terim şunu söyler: $z$'nin ikinci yarısını, yani $p \to
 2. Her ispat teriminin bir normal biçimi vardır: ondan başlayan en az bir adım dizisi normal bir terimde biter [@prawitz1965].
 :::
 
-Yani her sezgici türetim, aynı formülün, aynı ya da daha az açık varsayımdan normal bir türetimine çevrilebilir. Madde 1'i ispatlıyoruz, madde 2'yi Prawitz'den alıyoruz.
+Madde 1'i ispatlıyoruz, madde 2'yi Prawitz'den alıyoruz.
 
 ::: proof
 Madde 1, @thm:stlc-strong-normalization teoreminin Tait ispatıdır. @exr:stlc-products alıştırmasındaki çarpımlar kullanılır ve $\bot$ için iki değişiklik yapılır. Bir atomda olduğu gibi $\mathrm{Red}_\bot = \mathrm{SN}$ olsun. Bir soyutlama, ikili ya da abort olmayan terime *nötr* diyelim. $A \to B$ ve $A \wedge B$ için CR1'den CR3'e kadarki ispatlar o zaman daha önceki gibi geçer. CR3 durumunda, nötr bir $M$'nin $M N$ uygulamasının ya da $\operatorname{fst} M$ izdüşümünün kökte adımı yoktur, çünkü kökte dolambacı yalnızca başta duran bir giriş ya da abort oluşturur. Değişkenler, daha önce olduğu gibi, nötrdür ve dolayısıyla indirgenebilirdir. @thm:stlc-tait teoremine ${\bot}\mathrm{E}$ durumunu eklemek kalır. $M = \operatorname{abort}_A P$ ve $\Gamma \vdash P : \bot$ ise tümevarım hipotezi gereğince $P[\vec{x} := \vec{N}] \in \mathrm{Red}_\bot = \mathrm{SN}$'dir ve @lem:cuho-abort lemması $M[\vec{x} := \vec{N}] \in \mathrm{Red}_A$ sonucunu verir. O zaman her terim indirgenebilirdir ve CR1 ile SN içindedir.
 
-Madde 2, sıra değiştirme dönüşümlerini de içeren, sezgici doğal çıkarım için Prawitz'in normalleşme teoremidir. Prawitz her aşamada en büyük dereceli bir dolambacı kaldırır, @thm:stlc-weak-normalization içindeki Turing ispatındaki gibi. Yer değiştirme dönüşümlerini saymak için tek tek formüller yerine, ${\vee}\mathrm{E}$ sonuçlarının zincirlerini, yani dilimleri ölçer [@prawitz1965].
+Madde 2, sıra değiştirme dönüşümlerini de içeren, sezgici doğal çıkarım için Prawitz'in normalleşme teoremidir. Prawitz her aşamada en büyük dereceli bir dolambacı kaldırır, @thm:stlc-weak-normalization içindeki Turing ispatındaki gibi. Sıra değiştirme dönüşümlerini saymak için tek tek formüller yerine, ${\vee}\mathrm{E}$ sonuçlarının zincirlerini, yani dilimleri ölçer [@prawitz1965].
 :::
 
 ::: lemma lem:cuho-abort (Normalleşen bir terimin abortu indirgenebilirdir)
@@ -187,10 +183,10 @@ $A$ üzerinde tümevarımla. $\operatorname{abort}_A P$'nin tek adımlık bir in
 
 $A$ bir atom ya da $\bot$ ise $\operatorname{abort}_A P \in \mathrm{SN}$ olduğunu göstermeliyiz. $P$'nin ikilisi üzerinde tümevarımla her tek adımlık indirgenmiş terim SN içindedir, dolayısıyla $\operatorname{abort}_A P$ de SN içindedir.
 
-$A = B \to C$ ise $N \in \mathrm{Red}_B$ alalım. Bu uygulama nötr olduğundan $C$ için CR3 ile $(\operatorname{abort}_A P) N \in \mathrm{Red}_C$ olduğunu gösteririz. Burada CR1 gereğince $N \in \mathrm{SN}$'dir ve $\nu(N)$ ile $P$'nin ikilisi üzerinde tümevarım kullanırız. Tek adımlık indirgenmiş terimleri şunlardır: kökteki dolambacın indirgenmiş terimi $\operatorname{abort}_C P$, ki bu tip üzerindeki tümevarım hipotezi gereğince $\mathrm{Red}_C$ içindedir. Ve $(\operatorname{abort}_A P') N$, $(\operatorname{abort}_A Q) N$ ile $(\operatorname{abort}_A P) N'$ terimleri, ki bunlar $\nu(N)$ ve $P$'nin ikilisi üzerindeki tümevarımla, $N'$ için CR2 ile $\mathrm{Red}_C$ içindedir. $A = B \wedge C$ ise aynı argüman $\operatorname{fst} (\operatorname{abort}_A P)$ ve $\operatorname{snd} (\operatorname{abort}_A P)$ için geçerlidir.
+$A = B \to C$ ise $N \in \mathrm{Red}_B$ alalım. Bu uygulama nötr olduğundan $C$ için CR3 ile $(\operatorname{abort}_A P) N \in \mathrm{Red}_C$ olduğunu gösteririz. Burada CR1 gereğince $N \in \mathrm{SN}$'dir ve $\nu(N)$ ile $P$'nin ikilisi üzerinde tümevarım kullanırız. Tek adımlık indirgenmiş terimleri iki türdendir. Kökteki dolambacın indirgenmiş terimi $\operatorname{abort}_C P$, tip üzerindeki tümevarım hipotezi gereğince $\mathrm{Red}_C$ içindedir. $(\operatorname{abort}_A P') N$, $(\operatorname{abort}_A Q) N$ ile $(\operatorname{abort}_A P) N'$ terimleri ise $\nu(N)$ ve $P$'nin ikilisi üzerindeki tümevarımla, $N'$ için CR2 ile $\mathrm{Red}_C$ içindedir. $A = B \wedge C$ ise aynı argüman $\operatorname{fst} (\operatorname{abort}_A P)$ ve $\operatorname{snd} (\operatorname{abort}_A P)$ için geçerlidir.
 :::
 
-Yer değiştirme dönüşümleri, teoremin iki maddeye ayrılmasının nedenidir. Güçlü normalleşme onlarla da geçerlidir ama ispat, Bölüm 2'nin verdiği hâliyle Tait yönteminden fazlasını ister: $A \vee B$'nin indirgenebilir terimleri, onları ayıran case terimleri aracılığıyla tanımlanmalıdır. Girard ispatı bu biçimde verir [@girard1989]. Paketin testleri teoremi $\vee$ içermeyen örneklerde denetler: `TestNormalize`, $\vee$ içermeyen 400 rastgele formül alır, terimi olan her formülün teriminden bir dolambaç kurar, onu normal biçime indirger ve her adımın tipi koruduğunu denetler. Formüllerde $\vee$ yoktur, bu yüzden test 2. maddenin sıra değiştirme dönüşümlerine ulaşmaz.
+Sıra değiştirme dönüşümleri, teoremin iki maddeye ayrılmasının nedenidir. Güçlü normalleşme onlarla da geçerlidir ama ispat, Bölüm 2'nin verdiği hâliyle Tait yönteminden fazlasını ister. $A \vee B$'nin indirgenebilir terimleri, onları ayıran case terimleri aracılığıyla tanımlanmalıdır. Girard ispatı bu biçimde verir [@girard1989].
 
 ## Normal bir terimin biçimi
 
@@ -208,8 +204,6 @@ burada omurgalardaki $N$ argümanları da normaldir.
 Normal $M$ terimi üzerinde tümevarımla. $M$ bir değişken ya da giriş ise biçimlerden birindedir ve parçaları normaldir. $M$ bir eleme ise ana kısmı olan $P$ normaldir. $P$ bir giriş değildir, çünkü o zaman $M$ birinci türden bir dolambaç olurdu (tipli bir terim başka bir bağlacın girişini eleyemez). $P$ bir abort ya da case değildir, çünkü o zaman $M$ ikinci ya da üçüncü türden bir dolambaç olurdu. Bu yüzden tümevarım hipotezi gereğince $P$ bir omurgadır ve $M$ daha uzun bir omurga, ya da $\operatorname{abort}_A P$, ya da $P$ üzerinde bir case'tir.
 :::
 
-Lemma, normal bir terimin iki katmanda kurulduğunu söyler. Aşağıda, dıştan içe doğru girişler ve case'ler gelir. Onların yukarısında, yapraklarda, bir değişkenden başlayıp yalnızca ayıran omurgalar gelir. Bir türetimde omurga, bir varsayımdan eleme kuralları boyunca aşağı inen bir yoldur ve girişler onun altında gelir. Prawitz böyle bir yola dal demişti. Lemma ise her dalda bütün elemelerin bütün girişlerden önce geldiğini söyler.
-
 ## Alt formül özelliği
 
 ::: theorem thm:cuho-subformula (Alt formül özelliği)
@@ -224,7 +218,7 @@ Yani normal terimler **alt formül özelliği**ne (subformula property) sahiptir
 Şimdi teoremi, @lem:cuho-normal-shape biçimlerini kullanarak $N$ üzerinde tümevarımla ispatlarız. $N = \lambda x{:}B.N_1$ ve $A = B \to C$ ise $N_1$ içindeki tipler tümevarım hipotezi gereğince $C$'nin, $B$'nin ya da $\Gamma$'nın alt formülleridir ve $B$ ile $C$, $A$'nın alt formülleridir. İkililer ve içine gömmeler için de durum aynıdır. $N$, $x\,E_1 \cdots E_k$ omurgasıysa baş $\Gamma(x)$ tipindedir ve her $x\,E_1 \cdots E_i$ önekinin tipi $\Gamma(x)$'in bir alt formülüdür. $E_i$ içindeki bir $N_i$ argümanının tipi, kendinden önceki önekin $D \to D'$ tipinin sol tarafı olan $D$'dir. Bu yüzden tümevarım hipotezi gereğince $N_i$ içindeki tipler $D$'nin ya da $\Gamma$'nın alt formülleridir ve $D$, $\Gamma(x)$'in bir alt formülüdür. $N = \operatorname{abort}_A S$ ise $S$ içindeki tipler, omurga durumuna göre $\Gamma$'nın alt formülleridir ve $N$'nin tipi $A$'nın kendisidir. $N = \operatorname{case} S \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2$ ise $S$'nin tipi, $\Gamma$'nın bir formülünün $\operatorname{Sub}$ kümesinde bulunan bir $B \vee C$ formülüdür. Tümevarım hipotezine göre $N_1$ içindeki tipler $A$'nın, $B$'nin ya da $\Gamma$'nın alt formülleridir. $B$, $B \vee C$'nin bir alt formülüdür. $N_2$ için de aynısı geçerlidir.
 :::
 
-İspat normal terimlerin biçimini tek bir yerde kullanır: omurga durumunda tip sonuçtan değil baştan gelir. Yer değiştirme dönüşümleri olmasaydı ispat bu yerde çökerdi, çünkü bir elemenin ana kısmı, tipi hiçbir şeyin alt formülü olmayan bir case olabilirdi. @fig:cuho-detour içindeki türetim, birinci türden bir dolambaç için bu başarısızlığı gösterir: $p$ ve $q$ alt formül olduğu hâlde $q \wedge p$, $p \wedge q \to q$'nun alt formülü değildir.
+İspat normal terimlerin biçimini tek bir yerde kullanır: omurga durumunda tip sonuçtan değil baştan gelir. @fig:cuho-detour içindeki türetim, birinci türden bir dolambaç içeren bir türetimde özelliğin geçerli olmadığını gösterir: $p$ ve $q$ alt formül olduğu hâlde $q \wedge p$, $p \wedge q \to q$'nun alt formülü değildir.
 
 ## Tutarlılık ve disjonksiyon özelliği
 
@@ -244,9 +238,9 @@ $\vdash_{\mathrm{i}} A \vee B$ ise $\vdash_{\mathrm{i}} A$ ya da $\vdash_{\mathr
 $A \vee B$'nin kapalı bir terimini ve onun $N$ normal biçimini alın. Son ispattaki gibi $N$ bir omurga, abort ya da case değildir, çünkü bunların serbest bir değişkeni vardır. Yani $N$, $A \vee B$ tipinde bir giriştir: $\vdash N_1 : A$ olan $\operatorname{inl}_B N_1$ ya da $\vdash N_2 : B$ olan $\operatorname{inr}_A N_2$. @thm:cuho-curry-howard gereğince birinci durumda $\vdash_{\mathrm{i}} A$, ikinci durumda $\vdash_{\mathrm{i}} B$ olur.
 :::
 
-**Disjonksiyon özelliği** (disjunction property), $\vee$'nın BHK okumasının gerçekleşmesidir: $A \vee B$'nin bir ispatı hangi tarafın geçerli olduğunu söyler ve ispatın normal biçimi hangisi olduğunu gösterir. Klasik mantık bu özelliğe sahip değildir: klasik olarak $\vdash p \vee \neg p$ geçerlidir ama ne $p$ ne de $\neg p$ türetilebilir, çünkü her biri bir değerlemede yanlıştır. Bu yüzden önerme, $\nvdash_{\mathrm{i}} p \vee \neg p$ için bir ispat daha verir.
+**Disjonksiyon özelliği** (disjunction property), $\vee$'nın BHK okumasının gerçekleşmesidir: $A \vee B$'nin bir ispatı hangi tarafın geçerli olduğunu söyler ve ispatın normal biçimi hangisi olduğunu gösterir. Klasik mantık bu özelliğe sahip değildir: klasik olarak $\vdash p \vee \neg p$ geçerlidir ama ne $p$ ne de $\neg p$ türetilebilir, çünkü her biri bir değerlemede yanlıştır.
 
-İspat bir yöntem de verir. $A \vee B$'nin kapalı bir ispatının hangi tarafının geçerli olduğunu bulmak için onu normalleştirin ve en dıştaki kurucuya bakın. $(\lambda x{:}p \to p.\operatorname{inl}_q x)(\lambda y{:}p.y)$ terimi $(p \to p) \vee q$ tipindedir ve $\to$ türünden bir adım $\operatorname{inl}_q (\lambda y{:}p.y)$ verir. Yani sol taraf geçerlidir ve onu $\lambda y{:}p.y$ ispatlar.
+İspat bir yöntem de verir: $A \vee B$'nin kapalı bir ispatının hangi tarafının geçerli olduğunu bulmak için onu normalleştirin ve en dıştaki kurucuya bakın.
 
 ::: check chk:cuho-normalization
 1. $\operatorname{snd} (\operatorname{abort}_{p \wedge q} f)$ hangi türden bir dolambaçtır ve indirgenmiş terimi nedir?

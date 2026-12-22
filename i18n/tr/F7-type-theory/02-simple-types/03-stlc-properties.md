@@ -1,12 +1,12 @@
 ---
 title: Temel özellikler
 source: content/F7-type-theory/02-simple-types/03-stlc-properties.md
-source_hash: "5376a493"
+source_hash: "694cefe9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısımda, sonraki bütün ispatların kullandığı tipleme olgularını ispatlıyoruz: bir bağlam büyüyebilir, bir tipleme kural kural parçalanabilir, tipli bir terim kendi tipindeki bir değişkenin yerine konabilir ve bir β-adımı tipi korur. Bunların sonuncusu **özne indirgemesi**dir (subject reduction). Karşıtı doğru değildir ve kısım bunu gösteren bir terimle biter.
+Bu kısımda, sonraki bütün ispatların kullandığı tipleme olgularını ispatlıyoruz. Bir bağlam büyüyebilir, bir tipleme kural kural parçalanabilir, tipli bir terim kendi tipindeki bir değişkenin yerine konabilir ve bir β-adımı tipi korur. Bunların sonuncusu **özne indirgemesi**dir (subject reduction). Tersi doğru değildir ve kısım bunu gösteren bir terimle biter.
 
 İfadeler Curry biçiminde, saf λ-terimleri için verilir. İspatlar hiçbir değişiklik olmadan Church biçiminde de işler, çünkü kuralların şekli iki biçimde de aynıdır (@sec:stlc-rules) ve her ispat kuralları tek tek dolaşır. İki biçimin ayrıldığı yerde ifade bunu belirtir.
 
@@ -98,11 +98,11 @@ Demek ki β-adımları tipleri korur. Tipli bir dilin bu özelliği, programlar�
 
 Boyutu en çok $10$ olan $10\,180$ kapalı terim vardır ve bunların $6376$ tanesi tiplenebilirdir. Toplam $5417$ tek adımlı indirgenmiş terimleri vardır ve test hiçbir başarısızlık bulmaz. $301$ çiftte indirgenmiş terimin tipleri terimin tiplerinden kesin olarak fazladır. Aramanın sırasına göre bunların ilki şudur:
 $$ \lambda x.\lambda y.(\lambda z.y)(y x) \;:\; \alpha \to (\alpha \to \beta) \to \alpha \to \beta, \qquad \lambda x.\lambda y.y \;:\; \alpha \to \beta \to \beta. $$
-Soldaki terim $y$'yi $x$'e uygular, bu yüzden $y$'nin tipi $x$'in tipini argüman olarak almalıdır; adım $y x$'i siler ve indirgenmiş terim artık iki tipi birbirine bağlamaz.
+Soldaki terim $y$'yi $x$'e uygular, bu yüzden $y$'nin tipi $x$'in tipini argüman olarak almalıdır. Adım $y x$'i siler ve indirgenmiş terim artık iki tipi birbirine bağlamaz.
 
 Teoremin tersi olan özne genişlemesi doğru değildir: tiplenebilir bir indirgenmiş terimi olan bir terimin tiplenebilir olması gerekmez. `ExampleTypable_expansion` kapalı terimleri boyuta göre arar ve tipi olmayan, ama tiplenebilir bir indirgenmiş terimi olan ilk terim şudur:
 $$ \lambda x.(\lambda y.x)(x x) \to_\beta \lambda x.x \;:\; \alpha \to \alpha. $$
-Sol tarafın $x x$ alt terimi vardır, bu yüzden @prop:stlc-no-omega gereğince tipi yoktur; ama adım $x x$'i siler. $\lambda y.x$ fonksiyonu argümanını yok sayar ve tipi olmayan kısım bu argümandır. Demek ki tiplenebilir terimler kümesi indirgemeye göre kapalıdır ama genişlemeye göre kapalı değildir ve tipli hesabın tipsiz hesaptan daha az denklemi vardır: $(\lambda y.x)(x x) =_\beta x$ tipsiz terimler arasında geçerlidir, ama yalnızca bir tarafı tipli bir terimdir.
+Sol tarafın $x x$ alt terimi vardır, bu yüzden @prop:stlc-no-omega gereğince tipi yoktur; ama adım $x x$'i siler. $\lambda y.x$ fonksiyonu argümanını yok sayar ve tipi olmayan kısım bu argümandır. Demek ki tiplenebilir terimler kümesi indirgemeye göre kapalıdır ama genişlemeye göre kapalı değildir. Tipli hesabın da tipsiz hesaptan daha az denklemi vardır: $(\lambda y.x)(x x) =_\beta x$ tipsiz terimler arasında geçerlidir, ama yalnızca bir tarafı tipli bir terimdir.
 
 ::: check chk:stlc-properties
 1. @prop:stlc-generation kullanarak $\lambda x.\lambda y.x y(y x)$ teriminin boş bağlamda tipi olmadığını gösterin.

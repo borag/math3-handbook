@@ -1,7 +1,7 @@
 ---
 title: Tip olarak formüller
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "ecb7fbc8"
+source_hash: "b4ca741e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,10 +41,10 @@ Girdi: @alg:pnd-check biçiminde sezgici bir $D$ türetimi. Çıktı: bir $M$ is
 4. Öteki kurallar için @sec:cuho-connectives içindeki tablonun verdiği terim kurucusunu aynı biçimde kullanın.
 5. $D$ RAA kullanıyorsa başarısızlık bildirin: türetim sezgici değildir.
 
-Geri eşleme, yani $\Delta \vdash M : A$ olan bir $M$ ispat teriminden bir türetime geçiş, $\Delta$'nın değişkenlerine sırayla $1, 2, \dots$ etiketlerini ve her $\lambda$'ya, dıştan içe doğru, sıradaki boş etiketi verir ve 1'den 4'e kadar olan adımları tersine çevirir.
+Geri eşleme, $\Delta \vdash M : A$ olan bir $M$ ispat teriminden bir türetime gider. $\Delta$'nın değişkenlerine sırayla $1, 2, \dots$ etiketlerini ve her $\lambda$'ya, dıştan içe doğru, sıradaki boş etiketi verir ve 1'den 4'e kadar olan adımları tersine çevirir.
 :::
 
-Paketin `Extract` fonksiyonu ilk eşlemedir. Sonunda `TypeOf` fonksiyonunu çağırır. Bu fonksiyon terimi tipleme kurallarıyla kontrol eder, böylece adımların kaçırdığı bir türetim hatası tip hatası olarak görünür.
+Paketin `Extract` fonksiyonu ilk eşlemedir.
 
 ```go file=examples/F7/cuho/check.go region=cuho-extract
 // Extract turns an intuitionistic derivation of examples/F2/nd into a proof term. The assumption with the label n
@@ -129,7 +129,7 @@ func Extract(d *nd.Derivation) (*Term, Context, error) {
 }
 ```
 
-`Derive` fonksiyonu geri eşlemedir. `Show` ise bir türetimi, her öncül sonucundan bir adım içeride olacak biçimde ve önce kural ile etiketi yazarak basar. `ExampleExtract`, F2 biçiminde, $(p \to q) \to (\neg q \to \neg p)$ karşıt tersinin bir türetimi üzerinde iki eşlemeyi de çalıştırır. Bu türetimin üst kısmı, @sec:pnd-or-negation içinde $p \to q$ ve $\neg q$ varsayımlarından $\neg p$'nin türetimidir. Üstten $1$, $2$, $3$ etiketli üç ${\to}\mathrm{I}$ kuralı varsayımlarını kapatır:
+`Derive` fonksiyonu geri eşlemedir. `ExampleExtract`, F2 biçiminde, $(p \to q) \to (\neg q \to \neg p)$ karşıt tersinin bir türetimi üzerinde iki eşlemeyi de çalıştırır. Bu türetimin üst kısmı, @sec:pnd-or-negation içinde $p \to q$ ve $\neg q$ varsayımlarından $\neg p$'nin türetimidir. Üstten $1$, $2$, $3$ etiketli üç ${\to}\mathrm{I}$ kuralı varsayımlarını kapatır:
 
 ```text
 (impI 3 {(p → q) → (¬q → ¬p)} (impI 2 {¬q → ¬p} (impI 1 {¬p}
@@ -150,7 +150,7 @@ Program terimi tipiyle birlikte, sonra da `Derive` fonksiyonunun terimden kurdu�
           [3]  p
 ```
 
-Terim ispatı tek satırda söyler: $x_3 : p \to q$, $x_2 : \neg q$ ve $x_1 : p$ verildiğinde, $q$ elde etmek için $x_3$'ü $x_1$'e uygulayın, $\bot$ elde etmek için de $x_2$'yi bunun üzerine uygulayın. `Derive` fonksiyonunun kurduğu türetim, etiketleri alttan numaralanmış girdidir ve F2'nin denetleyicisi onu açık varsayım olmadan kabul eder. `TestExtractDerive` testi 300 rastgele formül alır. @sec:cuho-inhabitation içindeki aramanın bulduğu her kapalı terim için, `Derive` sonrasında `Extract` çağrılınca aynı türetimi veren bir terim elde edildiğini kontrol eder.
+Terim ispatı tek satırda söyler: $x_3 : p \to q$, $x_2 : \neg q$ ve $x_1 : p$ verildiğinde, $q$ elde etmek için $x_3$'ü $x_1$'e uygulayın, $\bot$ elde etmek için de $x_2$'yi bunun üzerine uygulayın. `Derive` fonksiyonunun kurduğu türetim, etiketleri alttan numaralanmış girdidir ve F2'nin denetleyicisi onu açık varsayım olmadan kabul eder.
 
 ## Eşleme
 
@@ -163,7 +163,7 @@ Terim ispatı tek satırda söyler: $x_3 : p \to q$, $x_2 : \neg q$ ve $x_1 : p$
 ::: proof
 Madde 1, $D$ üzerinde tümevarımla ispatlanır ve koşullu önerme için durumları veriyoruz. $D$, $B$'nin bir varsayımı ise $M$, $\Delta$'nın $B$ tipini verdiği bir değişkendir ve var kuralı $\Delta \vdash M : B$ türetir. $D$, sonucu $B \to C$ olan ${\to}\mathrm{I}^{n}$ ile bitiyorsa, $C$'nin $D_1$ öncül türetiminin, tümevarım hipotezi gereğince, $\Delta_1 \vdash M_1 : C$ olan bir $M_1$ terimi vardır. Burada $\Delta_1$, $D_1$'in açık varsayımlarını listeler. $n$ etiketli açık varsayımlarının formülü, ${\to}\mathrm{I}$'nın yan koşulu gereğince $B$'dir. Dolayısıyla $\Delta_1$, $\Delta$'ya $x_n : B$ eklenmiş hâlidir. ($D_1$'de böyle bir varsayım yoksa $\Delta_1$ doğrudan $\Delta$'dır ve bu durumda zayıflatma, @prop:stlc-weakening, onu ekler.) ${\to}\mathrm{I}$ kuralı $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$ verir. $D$, ${\to}\mathrm{E}$ ile bitiyorsa iki öncül türetim $\Delta_1 \vdash M_1 : B \to C$ ve $\Delta_2 \vdash M_2 : B$ verir. İki bağlam da $\Delta$'nın parçalarıdır ve zayıflatma ile ${\to}\mathrm{E}$, $\Delta \vdash M_1 M_2 : C$ verir. Farklı formüllü iki açık varsayıma farklı değişkenler veren adım, $\Delta$'nın bir bağlam olarak kalmasını sağlar.
 
-Madde 2, $\Delta \vdash M : A$ türetimi üzerinde tümevarımla ispatlanır ve her tipleme kuralı, aynı adlı mantık kuralına dönüşür: var, değişkenin etiketini taşıyan bir yaprağa; $\lambda x{:}B.M_1$ için ${\to}\mathrm{I}$, $x$'in etiketini taşıyan ${\to}\mathrm{I}$ kuralına, ki bu kural $x$'in yapraklarını kapatır ve başkalarını kapatmaz, çünkü farklı değişkenlerin etiketleri farklıdır; ${\to}\mathrm{E}$ ise ${\to}\mathrm{E}$ kuralına dönüşür. Madde 3, bir eşlemenin her adımı ötekinin bir adımını geri aldığı için geçerlidir.
+Madde 2, $\Delta \vdash M : A$ türetimi üzerinde tümevarımla ispatlanır ve her tipleme kuralı, aynı adlı mantık kuralına dönüşür. Burada var kuralı, değişkenin etiketini taşıyan bir yaprağa, ${\to}\mathrm{E}$ ise ${\to}\mathrm{E}$ kuralına dönüşür. $\lambda x{:}B.M_1$ için ${\to}\mathrm{I}$ kuralı, $x$'in etiketini taşıyan ${\to}\mathrm{I}$ kuralına dönüşür. Bu kural $x$'in yapraklarını kapatır ve başkalarını kapatmaz, çünkü farklı değişkenlerin etiketleri farklıdır. Madde 3, bir eşlemenin her adımı ötekinin bir adımını geri aldığı için geçerlidir.
 :::
 
 ::: theorem thm:cuho-curry-howard (Curry-Howard eşlemesi)
@@ -174,9 +174,7 @@ $\Gamma = B_1, \dots, B_k$ formüller olsun. O zaman $\Gamma \vdash_{\mathrm{i}}
 $\Gamma \vdash_{\mathrm{i}} A$ ise açık varsayımları $\Gamma$ içinde olan, $A$'nın sezgici bir $D$ türetimini alın. @prop:cuho-proof-to-term önermesinin 1. maddesi, $\Delta$'nın formülleri $\Gamma$ içinde olacak biçimde $\Delta \vdash M : A$ verir. $\Delta$'nın $B_i$ formüllü her değişkenini $x_i$ ile değiştirin. Aynı formüllü iki değişken tek değişken olur ve bu, $M$'nin tipini korur. Zayıflatma, geçmeyen $x_i$'leri ekler. Tersine, 2. madde bir terimi, açık varsayımlarının formülleri $B_1, \dots, B_k$ arasında olan, $A$'nın sezgici bir türetimine çevirir.
 :::
 
-Eşleme her bağlaç için geçerlidir: @sec:cuho-connectives, $\wedge$, $\vee$ ve $\bot$ için ispatın durumlarını verir. Buna **Curry-Howard eşlemesi** (Curry-Howard correspondence) denir: formüller tiplerdir, sezgici türetimler ispat terimleridir ve türetilebilir formüller, kapalı terimi olan tiplerdir. Curry 1934'te $K$ ve $S$ kombinatörlerinin tiplerinin, Hilbert'in koşullu önerme mantığının aksiyomları olduğunu gördü [@curry1934]. Howard ise 1969 tarihli bir notta eşlemeyi bütün bağlaçlarla doğal çıkarıma genişletti [@howard1980].
-
-Eşleme, ispatlar hakkındaki soruları terimler hakkındaki sorulara çevirir. @thm:stlc-strong-normalization, @sec:cuho-normalization içinde türetimler hakkında bir teorem olur. “$A$ türetilebilir mi?” sorusu “$A$ tipinin kapalı bir terimi var mı?” sorusuna, yani @sec:cuho-inhabitation içindeki doluluk problemine dönüşür. Bir önermenin ispatının, tip olarak önermenin bir terimi olduğu (@def:typ-propositions-as-types) Lean ise bu okumanın tanım olduğu bir sistemdir.
+Eşleme her bağlaç için geçerlidir: @sec:cuho-connectives, $\wedge$, $\vee$ ve $\bot$ için ispatın durumlarını verir. Buna **Curry-Howard eşlemesi** (Curry-Howard correspondence) denir: formüller tiplerdir, sezgici türetimler ispat terimleridir ve türetilebilir formüller, kapalı terimi olan tiplerdir.
 
 ::: check chk:cuho-correspondence
 1. F2 biçimindeki `(impI 1 {p → (q → p)} (impI 2 {q → p} (hyp 1 {p})))` türetiminin ispat terimini yazın.

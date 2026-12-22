@@ -1,12 +1,12 @@
 ---
 title: Yerine koyma
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "d71a4b92"
+source_hash: "a50aa24e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-β kuralı, bir fonksiyonun argümanını bağlı değişkeninin yerine koyar. Bu kısım, bu işlemi, yani yerine koymayı bütün terimler için tanımlar. Güçlük, F2'de formüller için karşılaştığımız güçlükle aynıdır: argümanın bir serbest değişkeni bir $\lambda$'nın altına düşebilir ve onun tarafından bağlanabilir. Burada çare, önce $\lambda$'yı yeniden adlandırmaktır.
+β kuralı, bir fonksiyonun argümanını bağlı değişkeninin yerine koyar. Bu kısım, bu işlemi, yani yerine koymayı bütün terimler için tanımlar.
 
 ## Yakalama
 
@@ -84,7 +84,7 @@ func SubstNamed(m *Named, x string, n *Named, log *[]string) *Named {
 
 ## Yerine koyma lemması
 
-Arka arkaya yapılan iki yerine koyma, ikincisi birincinin içine itilirse yer değiştirebilir. Lemma yalnızca sözdizimi hakkındadır. F2'deki yerine koyma lemması ise formüllerin değerleri hakkındadır. Aşağıdaki konfluentlik ispatları ona dayanır.
+Arka arkaya yapılan iki yerine koyma, ikincisi birincinin içine itilirse yer değiştirebilir. Aşağıdaki konfluentlik ispatları bu lemmaya dayanır.
 
 ::: theorem thm:ulc-substitution-lemma (Yerine koyma lemması)
 $x \neq y$ değişkenler olsun ve $x \notin \operatorname{FV}(L)$ olsun. O zaman bütün $M$ ve $N$ terimleri için

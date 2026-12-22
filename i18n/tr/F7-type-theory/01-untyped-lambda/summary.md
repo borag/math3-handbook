@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F7-type-theory/01-untyped-lambda/summary.md
-source_hash: "3edaed8e"
+source_hash: "f6d426c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - β-indirgeme, bir terimin herhangi bir yerinde $(\lambda x.M) N$ ifadesini $M[x := N]$ ifadesine indirger. η-indirgeme ise $x \notin \operatorname{FV}(M)$ olduğunda $\lambda x.M x$ ifadesini $M$'ye indirger (@def:ulc-beta-eta). Normal biçimi olan terime zayıf normalleşen, sonsuz indirgemesi olmayan terime güçlü normalleşen terim denir (@def:ulc-normalizing). $\Omega$'nın normal biçimi yoktur. $(\lambda x.y)\,\Omega$ teriminin ise hem bir normal biçimi hem de sonsuz bir indirgemesi vardır (@prop:ulc-omega, @fig:ulc-omega).
 - Bir bağıntı, art arda adımları elmas özelliğini taşıdığında konfluenttir (@def:ulc-confluent). β-adımları, sıfır adıma izin verilse bile elmas özelliğini taşımaz (@prop:ulc-diamond-fails, @fig:ulc-diamond). Ancak paralel indirgeme bu özelliği taşır (@def:ulc-parallel, @lem:ulc-parallel), çünkü $M$'nin her paralel indirgenmiş terimi, tek bir paralel adımda $M^*$ tam açılımına ulaşır (@def:ulc-development, @thm:ulc-triangle, @fig:ulc-development, @fig:ulc-triangle). Döşeme lemması (@lem:ulc-tiling) ile bu, Church-Rosser teoremini ispatlar (@thm:ulc-church-rosser). Böylece bir terimin en çok bir normal biçimi vardır ve hesap tutarlıdır (@prop:ulc-unique-normal-form). η de konfluenttir (@prop:ulc-eta-confluent).
 - Normal sıra en soldaki redeksi, uygulamalı sıra ise en soldaki en içteki redeksi indirger (@alg:ulc-reduce, @fig:ulc-strategies). Normal sıra, bir normal biçim olduğunda ona her zaman ulaşır (@thm:ulc-normalization). Uygulamalı sıra ise fonksiyonun sildiği bir argüman üzerinde sonsuza kadar çalışabilir. Lean'in `whnf` fonksiyonu zayıf baş normal biçimde durur, `#reduce` ise normal biçime kadar devam eder.
-- Tipsiz hesap, Church sayıları ve sabit nokta kombinatörü $Y$ ile her hesaplanabilir fonksiyonu hesaplar. Bu yüzden bazı terimlerin normal biçimi yoktur ve 1932 tarihli Church sistemi gibi üzerine kurulan bir mantık tutarsızdır (bu bölümün sonundaki Bağlantı kısmına bakın). Çare, Bölüm 2'den itibaren gelen tiplerdir.
+- Tipsiz hesap, Church sayıları ve sabit nokta kombinatörü $Y$ ile her hesaplanabilir fonksiyonu hesaplar. Bu yüzden bazı terimlerin normal biçimi yoktur ve Church'ün 1932 tarihli sistemi gibi bu hesap üzerine kurulan bir mantık tutarsızdır (bu bölümün sonundaki Bağlantı kısmına bakın). Çare, Bölüm 2'den itibaren gelen tiplerdir.
 
 ## Semboller
 

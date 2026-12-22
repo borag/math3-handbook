@@ -1,7 +1,7 @@
 ---
 title: Konfluentlik
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "11168661"
+source_hash: "f5bcf40e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

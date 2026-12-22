@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/01-untyped-lambda/exercises.md
-source_hash: "9b399669"
+source_hash: "91609e12"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

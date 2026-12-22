@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F7-type-theory/02-simple-types/notes.md
-source_hash: "03b69c9b"
+source_hash: "1396ccae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Basit tipler ve Tait'in normalleşme ispatı"
 source: content/F7-type-theory/02-simple-types/index.md
-source_hash: "d63be450"
+source_hash: "8bb1cadc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

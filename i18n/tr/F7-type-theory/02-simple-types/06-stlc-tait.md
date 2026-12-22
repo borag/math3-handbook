@@ -1,7 +1,7 @@
 ---
 title: Tait yöntemi
 source: content/F7-type-theory/02-simple-types/06-stlc-tait.md
-source_hash: "7dd083cb"
+source_hash: "750efe3b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısımdaki terimler saf λ-terimleridir ve tipleme Curry biçimindedir. Chur
 
 ## Terimler üzerinde tümevarım neden başarısız olur
 
-Her tipli terimin SN içinde olduğunu terim üzerinde tümevarımla ispatlamaya çalışırsak uygulamada takılırız. $M$ ve $N$ SN içindeyse $M N$ SN içinde olmak zorunda değildir: $\lambda x.x x$ normal biçimdedir ve $(\lambda x.x x)(\lambda x.x x) = \Omega$ teriminin normal biçimi yoktur. Tipleme tümevarıma girmelidir ve fonksiyon tipli bir terim hakkında yalnızca SN içinde olduğundan daha güçlü bir şey söylemelidir: doğru tipte güçlü normalleşen bir argümana uygulandığında güçlü normalleşen bir terim vermelidir. Tait'in fikri, bunu tip üzerinde tümevarımla verilen bir tanım hâline getirmektir.
+Her tipli terimin SN içinde olduğunu terim üzerinde tümevarımla ispatlamaya çalışırsak uygulamada takılırız. $M$ ve $N$ SN içindeyse $M N$ SN içinde olmak zorunda değildir: $\lambda x.x x$ normal biçimdedir ve $(\lambda x.x x)(\lambda x.x x) = \Omega$ teriminin normal biçimi yoktur. Tipleme tümevarıma girmelidir ve fonksiyon tipli bir terim hakkında yalnızca SN içinde olduğundan daha güçlü bir şey söylemelidir. Terimin, doğru tipte güçlü normalleşen bir argümana uygulandığında güçlü normalleşen bir terim verdiğini söylemelidir. Tait'in fikri, bunu tip üzerinde tümevarımla verilen bir tanım hâline getirmektir.
 
 ::: definition def:stlc-reducible (İndirgenebilir terim)
 Her $A$ tipi için, saf terimlerin bir $\mathrm{Red}_A$ kümesini $A$ üzerinde tümevarımla tanımlayın:
@@ -75,7 +75,7 @@ CR2 için $M \in \mathrm{Red}_{A \to B}$, $M \to_\beta M'$ ve $N \in \mathrm{Red
 Fikri taşıyan CR3 için $M$ nötr olsun ve tüm tek adımlı indirgenmiş terimleri $\mathrm{Red}_{A \to B}$ içinde olsun. $N \in \mathrm{Red}_A$ olsun. $M N \in \mathrm{Red}_B$ olduğunu göstermeliyiz. $A$ için CR1 gereğince $N \in \mathrm{SN}$ ve iddiayı $\nu(N)$ üzerinde tümevarımla ispatlarız. $M N$ nötrdür, dolayısıyla $B$ için CR3 gereğince $M N$'nin her tek adımlı indirgenmiş teriminin $\mathrm{Red}_B$ içinde olduğunu göstermek yeter. $M$ bir soyutlama olmadığından $M N$ bir redeks değildir ve $M N$'nin bir adımı ya $M$'nin içinde ya da $N$'nin içinde bir adımdır. $M N \to_\beta M' N$ adımı, varsayım gereğince $M' \in \mathrm{Red}_{A \to B}$ verir, dolayısıyla $M' N \in \mathrm{Red}_B$. $M N \to_\beta M N'$ adımı, $A$ için CR2 gereğince $N' \in \mathrm{Red}_A$ verir ve $\nu(N') < \nu(N)$, dolayısıyla tümevarım hipotezi gereğince $M N' \in \mathrm{Red}_B$.
 :::
 
-Nötr terimlere CR3'te ihtiyaç duyulur. $M$ bir $\lambda x.P$ soyutlaması olsaydı, $M N$'nin kökte $(\lambda x.P) N \to_\beta P[x := N]$ adımı olurdu. Bu adım $M$ ya da $N$ içinde bir adım değildir ve $M$'nin indirgenmiş terimleri üzerindeki varsayım bu konuda bir şey söylemezdi. 2. adım bu durumu ele alır.
+Nötr terimlere CR3'te ihtiyaç duyulur. $M$ bir $\lambda x.P$ soyutlaması olsaydı, $M N$'nin kökte $(\lambda x.P) N \to_\beta P[x := N]$ adımı olurdu. Bu adım $M$ ya da $N$ içinde bir adım değildir. $M$'nin indirgenmiş terimleri üzerindeki varsayım bu adım hakkında bir şey söylemezdi. 2. adım bu durumu ele alır.
 
 ## 2. adım: soyutlamalar
 
@@ -105,9 +105,9 @@ $(\lambda x.P) N$ terimi nötrdür, dolayısıyla $B$ için CR3 gereğince tek a
 
 ## 3. adım: her tipli terim indirgenebilirdir
 
-3\. adımdaki tümevarım, tüm serbest değişkenlerin yerine aynı anda terimler koyar. Farklı $x_1, \dots, x_n$ değişkenleri ve $N_1, \dots, N_n$ terimleri için eşzamanlı yerine koyma $M[x_1 := N_1, \dots, x_n := N_n]$, @def:ulc-substitution tanımındaki kurallarla, tüm değişkenler aynı anda olacak biçimde tanımlanır: bir $x_i$ değişkeni $N_i$ olur, başka bir değişken olduğu gibi kalır, uygulama parça parça yapılır ve $y$, her $x_i$'den ve her $N_i$'nin serbest değişkenlerinden farklı olacak biçimde yeniden adlandırıldıktan sonra $(\lambda y.P)[x_1 := N_1, \dots, x_n := N_n] = \lambda y.P[x_1 := N_1, \dots, x_n := N_n]$ olur. Listeyi $\vec{x} := \vec{N}$ diye yazın. $y$ bu biçimde yeniden adlandırıldığında, her $N$ terimi için
+3\. adımdaki tümevarım, tüm serbest değişkenlerin yerine aynı anda terimler koyar. Farklı $x_1, \dots, x_n$ değişkenleri ve $N_1, \dots, N_n$ terimleri için eşzamanlı yerine koyma $M[x_1 := N_1, \dots, x_n := N_n]$, @def:ulc-substitution tanımındaki kurallarla, tüm değişkenler aynı anda olacak biçimde tanımlanır. Bir $x_i$ değişkeni $N_i$ olur, başka bir değişken olduğu gibi kalır ve uygulama parça parça yapılır. Bir soyutlama için $y$, her $x_i$'den ve her $N_i$'nin serbest değişkenlerinden farklı olacak biçimde yeniden adlandırıldıktan sonra $(\lambda y.P)[x_1 := N_1, \dots, x_n := N_n] = \lambda y.P[x_1 := N_1, \dots, x_n := N_n]$ olur. Listeyi $\vec{x} := \vec{N}$ diye yazın. $y$ bu biçimde yeniden adlandırıldığında, her $N$ terimi için
 $$ P[\vec{x} := \vec{N}][y := N] = P[\vec{x} := \vec{N}, y := N] $$ {#eq:stlc-simultaneous}
-eşitliği $P$ üzerinde tümevarımla sağlanır: iki taraf da $x_i$ yerine $N_i$, $y$ yerine $N$ koyar. $y$ hiçbir $N_i$ içinde serbest olmadığından ikinci yerine koyma, $N_i$ kopyalarının içinde hiçbir şeyi değiştirmez.
+eşitliği $P$ üzerinde tümevarımla sağlanır. İki taraf da $x_i$ yerine $N_i$, $y$ yerine $N$ koyar. $y$ hiçbir $N_i$ içinde serbest olmadığından ikinci yerine koyma, $N_i$ kopyalarının içinde hiçbir şeyi değiştirmez.
 
 ::: theorem thm:stlc-tait (Tipli terimler indirgenebilirdir)
 $x_1 : A_1, \dots, x_n : A_n \vdash M : B$ olsun ve $i = 1, \dots, n$ için $N_i \in \mathrm{Red}_{A_i}$ olsun. O zaman $M[x_1 := N_1, \dots, x_n := N_n] \in \mathrm{Red}_B$.

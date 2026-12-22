@@ -1,7 +1,7 @@
 ---
 title: Basit tipli λ-hesabı
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "2923b857"
+source_hash: "cd98390b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $\Gamma \vdash M : A$ yargısı F2'deki $\vdash$ işaretini kullanır; orada $\G
 
 ${\to}\mathrm{I}$ kuralındaki $x \notin \operatorname{dom}(\Gamma)$ koşulu hiçbir şeye mal olmaz, çünkü terimler α-denklik farkıyla alınır: $\lambda x{:}A.M$ teriminin bağlı değişkeni, kural uygulanmadan önce $\operatorname{dom}(\Gamma)$ dışındaki bir değişkene yeniden adlandırılabilir. Böylece $x : o \vdash \lambda x{:}o \to o.x : (o \to o) \to o \to o$ yargısı, $\lambda x'{:}o \to o.x'$ için olan yargı olarak türetilir.
 
-@fig:stlc-rules üç kuralı gösterir. Her kuralda çizginin altında tek bir terim biçimi bulunur, bu yüzden $\Gamma \vdash M : A$ türetiminin son kuralı $M$'nin biçimiyle belirlenir. Kurallar sözdizimi yönlüdür. F4'ün denetleyicisini bir algoritma yapan şey budur: $M$'nin tipini bulmak için $M$'ye uyan tek kuralı uygulayın ve $M$'nin parçalarının tiplerini aynı biçimde bulun.
+@fig:stlc-rules üç kuralı gösterir. Her kuralda çizginin altında tek bir terim biçimi bulunur, bu yüzden $\Gamma \vdash M : A$ türetiminin son kuralı $M$'nin biçimiyle belirlenir. Kurallar sözdizimi yönlüdür. F4'ün denetleyicisini bir algoritma yapan şey budur. $M$'nin tipini bulmak için $M$'ye uyan tek kuralı uygulayın ve $M$'nin parçalarının tiplerini aynı biçimde bulun.
 
 ::: figure fig:stlc-rules {fig=f7-stlc-rules width=1.0}
 Basit tipli λ-hesabının üç kuralı. Her kutuda öncüller çizginin üstünde, sonuç altındadır. Sonuçtaki terimin biçimi, yani bir değişken, bir $\lambda$ ya da bir uygulama, kuralı seçer. Sonucun tipi öncüllerin tiplerinden kurulur.
@@ -51,7 +51,7 @@ Basit tipli λ-hesabının üç kuralı. Her kutuda öncüller çizginin üstün
 
 İşte $\vdash \lambda f{:}o \to o.\lambda x{:}o.f(f x) : (o \to o) \to o \to o$ yargısının türetimi; $\Gamma$, $f : o \to o, x : o$ bağlamıdır:
 $$ \dfrac{\dfrac{\dfrac{\dfrac{}{\Gamma \vdash f : o \to o}\ \mathrm{var} \qquad \dfrac{\dfrac{}{\Gamma \vdash f : o \to o}\ \mathrm{var} \quad \dfrac{}{\Gamma \vdash x : o}\ \mathrm{var}}{\Gamma \vdash f x : o}\ {\to}\mathrm{E}}{\Gamma \vdash f(f x) : o}\ {\to}\mathrm{E}}{f : o \to o \vdash \lambda x{:}o.f(f x) : o \to o}\ {\to}\mathrm{I}}{\vdash \lambda f{:}o \to o.\lambda x{:}o.f(f x) : (o \to o) \to o \to o}\ {\to}\mathrm{I} $$
-Alttan okunduğunda her adım, terime uyan tek kuralı alır: iki $\lambda$ için iki kez ${\to}\mathrm{I}$, ki bu $f$ ve $x$'i bağlama taşır; sonra her uygulama için ${\to}\mathrm{E}$ ve her değişken için var. Türetim, @fig:stlc-opening içinde gösterildiği gibi, terimin ağacının biçimindedir.
+Alttan okunduğunda her adım, terime uyan tek kuralı alır. İki $\lambda$ için ${\to}\mathrm{I}$ kuralı iki kez kullanılır, bu da $f$ ve $x$'i bağlama taşır. Sonra her uygulama için ${\to}\mathrm{E}$ ve her değişken için var gelir. Türetim, @fig:stlc-opening içinde gösterildiği gibi, terimin ağacının biçimindedir.
 
 ::: algorithm alg:stlc-check (Church biçiminde tip denetimi)
 Girdi: bir $\Gamma$ bağlamı ve Church biçiminde bir $M$ terimi. Çıktı: bir $A$ için $\Gamma \vdash M : A$ türetimi ya da başarısız olan kural.
@@ -124,7 +124,7 @@ Church biçiminde bir terim, bağlı değişkenlerinin tiplerini taşır ve bir 
 @fig:stlc-church-curry bir terimi iki biçimde gösterir. Curry biçimindeki terimin tipi, tip değişkenleriyle $\alpha \to \beta \to \alpha$'dır ve her tipi $A \to B \to A$ biçimindedir. Lean, Church biçiminde çalışır: `fun (x : Nat) => x` içinde bağlı değişkenin tipi terimin parçasıdır. Ama Lean, `fun x => x + 1` örneğindeki gibi kullanıcının tipi yazmamasına da izin verir; o zaman ayrıntılandırıcı tipi bulur, tıpkı @sec:stlc-inference kısmının Curry biçimindeki terimler için yaptığı gibi. Bölüm 5, bir Church biçimindeki terimin birim fonksiyonun bütün $A \to A$ tiplerinin yerine aynı anda geçmesini sağlayan $\forall \alpha.\,A$ tiplerini ekler.
 
 ::: figure fig:stlc-church-curry {fig=f7-stlc-church-curry width=1.0}
-İki biçimde tek terim. Solda, Church biçiminde $\lambda x{:}o.\lambda y{:}o \to o.x$ teriminin tek bir tipi vardır: $o \to (o \to o) \to o$. Sağda, Curry biçiminde onun silmesi olan $\lambda x.\lambda y.x$ teriminin en genel tipi $\alpha \to \beta \to \alpha$'dır, yani @sec:stlc-inference anlamında esas tipidir ve her tipi, $\alpha$ ve $\beta$ yerine tipler konarak elde edilir. Soldaki Church tipi, $\alpha := o$, $\beta := o \to o$ durumudur.
+İki biçimde tek terim. Solda, Church biçiminde $\lambda x{:}o.\lambda y{:}o \to o.x$ teriminin tek bir tipi vardır: $o \to (o \to o) \to o$. Sağda, Curry biçiminde onun silmesi olan $\lambda x.\lambda y.x$ teriminin en genel tipi $\alpha \to \beta \to \alpha$'dır, yani @sec:stlc-inference anlamında esas tipidir. Her tipi, $\alpha$ ve $\beta$ yerine tipler konarak elde edilir. Soldaki Church tipi, $\alpha := o$, $\beta := o \to o$ durumudur.
 :::
 
 ## Çarpımlar ve toplamlar

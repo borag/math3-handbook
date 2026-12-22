@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F7-type-theory/00-front/01-f7-how-to-use.md
-source_hash: "acb2d4ad"
+source_hash: "dd9586f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, F2 Mantık ve F4 Biçimsel Matematik ciltlerini bitirmiş üniversite üçüncü sınıf öğrencileri içindir. Bir ispat asistanına neden güvenilebileceğini bilmek isteyen, kendi başına öğrenen yetişkinler için de yazılmıştır; tam ispatlar, çok sayıda resim ve çalıştırılacak programlar içerir. Tipli fonksiyonel dillerin arkasındaki teoriyi öğrenmek isteyen programcılar kitapta daha kısa bir yol izleyebilir (aşağıdaki “Okuma yolları” kısmına bakın). F11 Homotopi Tip Teorisi, F13 İspat Teorisi ve F24 Büyük Ölçekli Biçimselleştirme bu kitaptan başlar.
 
-F2'den önerme mantığı ve birinci mertebeden mantık için doğal çıkarımı, açık ve kapatılmış varsayımlarıyla birlikte, sezgici ve klasik mantık arasındaki farkı, özdeğişken koşulunu ve eksiklik teoremlerinin ifadelerini bilmeniz gerekir. F4'ten Lean 4'te kısa terimleri ve ispatları okuyup yazabilmeniz; fonksiyon tiplerini, bağımlı fonksiyon tiplerini, `Prop` ve `Type` evrenlerini, tümevarımsal tipleri ve özyineleyicilerini, tanımsal eşitliği ve Lean'in üç aksiyomunu bilmeniz gerekir. Önce @sec:f7-are-you-ready testini çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten F2 ya da F4 kısmını gösterir, böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
+F2'den önerme mantığı ve birinci mertebeden mantık için doğal çıkarımı, açık ve kapatılmış varsayımlarıyla birlikte, sezgici ve klasik mantık arasındaki farkı, özdeğişken koşulunu ve eksiklik teoremlerinin ifadelerini bilmeniz gerekir. F4'ten Lean 4'te kısa terimleri ve ispatları okuyup yazabilmeniz gerekir. Ayrıca fonksiyon tiplerini, bağımlı fonksiyon tiplerini, `Prop` ve `Type` evrenlerini, tümevarımsal tipleri ve özyineleyicilerini, tanımsal eşitliği ve Lean'in üç aksiyomunu bilmeniz gerekir. Önce @sec:f7-are-you-ready testini çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten F2 ya da F4 kısmını gösterir, böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -92,4 +92,4 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1, 2, 3, 5, 7 ve 8 çekirdektir ve ço
 - Programcılar için: çekirdek, sonra Bölüm 9.
 - Bir dönemlik ders: Bölüm 1 ile 3 arası, 5, 7 ile 10 arası ve 12.
 
-Bazı kısımlar bir bölümü bitirir ve başlıklarında “Bağlantı” sözcüğü bulunur. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar. Bu kitaplar şunlardır: tipsiz λ-hesabını bir hesaplama modeli olarak ele alan F5 Hesaplanabilirlik, Kartezyen kapalı kategoriler, doğal dönüşümler ve kategorilerin denkliği için F6 Kategori Teorisi, evrenler ve erişilemez kardinaller için F3 Kümeler Teorisi. Bunları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.
+Bazı kısımlar bir bölümü bitirir ve başlıklarında “Bağlantı” sözcüğü bulunur. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar. Bu kitaplar şunlardır: tipsiz λ-hesabını bir hesaplama modeli olarak ele alan F5 Hesaplanabilirlik ve Kartezyen kapalı kategoriler, doğal dönüşümler ve kategorilerin denkliği için F6 Kategori Teorisi. Üçüncüsü, evrenler ve erişilemez kardinaller için F3 Kümeler Teorisi'dir. Bunları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.

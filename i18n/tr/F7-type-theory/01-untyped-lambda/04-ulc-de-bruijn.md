@@ -1,12 +1,12 @@
 ---
 title: De Bruijn indisleri
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "0755f890"
+source_hash: "2ee00990"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Son iki kısımdaki bütün işin sebebi bağlı değişkenlerin adlarıdır: α-denklik, yeniden adlandırma ve ikisini de gizleyen anlaşma. De Bruijn adları kaldırdı. Bağlı bir değişken, onu hangi $\lambda$'nın bağladığını söyleyen bir sayı olarak yazılır. O zaman α-denk terimler aynı terim olur ve yerine koymak yeniden adlandırma gerektirmez. Bu cildin her programı ve Lean'in çekirdeği terimleri bu biçimde saklar.
+Son iki kısımdaki bütün işin sebebi bağlı değişkenlerin adlarıdır: α-denklik, yeniden adlandırma ve ikisini de gizleyen anlaşma. De Bruijn adları kaldırdı. Bağlı bir değişken, onu hangi $\lambda$'nın bağladığını söyleyen bir sayı olarak yazılır. O zaman α-denk terimler aynı terim olur ve yerine koymak yeniden adlandırma gerektirmez.
 
 ## İndisler
 
@@ -22,7 +22,7 @@ Bir terimin ağacında, bağlı bir bulunuştan kendi $\lambda$'sına çıkan yo
 $M$'nin çevirisi, boş listeyle, $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$'dir. Bağlı bir bulunuşun yerine geçen sayıya **de Bruijn indisi** (de Bruijn index) denir: bulunuş ile bağlayıcısı arasında kalan $\lambda$ düğümlerinin sayısıdır.
 :::
 
-$\Gamma$ listesi, bulunulan yerin üstündeki $\lambda$ düğümlerinin adlarını tutar, en yakın olan sonda. Serbest bir değişken adını korur. Lean da böyle yapar: bağlı değişkenleri indisle, serbest değişkenleri adla saklar. İndisler, Lean'in indisleri gibi $0$'dan başlar. De Bruijn'in kendisi $1$'den başlamıştı [@debruijn1972]. Örneğin,
+$\Gamma$ listesi, bulunulan yerin üstündeki $\lambda$ düğümlerinin adlarını tutar, en yakın olan sonda. Serbest bir değişken adını korur. İndisler, Lean'in indisleri gibi $0$'dan başlar. De Bruijn'in kendisi $1$'den başlamıştı [@debruijn1972]. Örneğin,
 $$ \ulcorner \lambda x.x(\lambda y.y x)z \urcorner = \lambda.0\,(\lambda.0\,1)\,z. $$
 İlk $x$ tek bir $\lambda$'nın, yani kendi $\lambda$'sının altındadır, bu yüzden $0$ alır. İkinci $x$ önce $\lambda y$'nin, sonra $\lambda x$'in altındadır, bu yüzden $1$ alır. @fig:ulc-de-bruijn bu terimi ve çevirisi aynı olan α-denk bir terimi gösteriyor. Paketin yazdırdığı başka örnekler:
 
@@ -53,7 +53,7 @@ $$ (\lambda.M)[j := N] = \lambda.(M[j + 1 := \mathrm{shift}^1_0(N)]), \qquad (M 
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
 :::
 
-$\lambda$ altında eşik $1$ artar, çünkü eşiğin altındaki indisler artık terimin içindeki bağlayıcılara işaret eder. Yerine koymada, yerine konan değişkenin indisi her $\lambda$ altında $1$ artar ve $N$'nin serbest indisleri dışarıya işaret etmeye devam etsin diye $N$ terimi $1$ kaydırılır. @eq:ulc-beta-indices içinde $\lambda$ kaybolur, bu yüzden gövdenin onun ötesine işaret eden indisleri $1$ azalır. Argüman önce yukarı kaydırılır ki bu azaltma onu eski hâlinde bıraksın. Hiçbir adım bir ad seçmez, bu yüzden hiçbir şey yeniden adlandırılmaz. Aşağıdaki algoritma bu üç tanımdan ibarettir. Çeviriyi @alg:ulc-parse verir.
+$\lambda$ altında eşik $1$ artar, çünkü eşiğin altındaki indisler artık terimin içindeki bağlayıcılara işaret eder. Yerine koymada, yerine konan değişkenin indisi her $\lambda$ altında $1$ artar ve $N$'nin serbest indisleri dışarıya işaret etmeye devam etsin diye $N$ terimi $1$ kaydırılır. @eq:ulc-beta-indices içinde $\lambda$ kaybolur, bu yüzden gövdenin onun ötesine işaret eden indisleri $1$ azalır. Argüman önce yukarı kaydırılır ki bu azaltma onu eski hâlinde bıraksın. Aşağıdaki algoritma bu üç tanımdan ibarettir. Çeviriyi @alg:ulc-parse verir.
 
 ::: algorithm alg:ulc-subst (İndislerde kaydırma ve yerine koyma)
 1. girdi: indisli bir $M$ terimi ve kaydırma için $d, c$, ya da yerine koyma için $j, N$
@@ -126,13 +126,15 @@ $M$ üzerinde tümevarımla, bütün $c$ değerleri için aynı anda ispatlarız
 
 ## Adlara geri dönüş
 
-İndisli bir terimi yazdırmak için her $\lambda$'nın yeniden bir ada ihtiyacı vardır. Paket her $\lambda$'nın taşıdığı adı ipucu olarak saklar ve ad, gövde içinde başka bir değişken için kullanıldığı sürece kesme işareti ekler. İki yöndeki çeviri tek bir algoritmadır.
+İndisli bir terimi yazdırmak için her $\lambda$'nın yeniden bir ada ihtiyacı vardır. Paket her $\lambda$'nın taşıdığı adı ipucu olarak saklar. İki yöndeki çeviri tek bir algoritmadır.
 
 ::: algorithm alg:ulc-parse (Ayrıştır, çevir ve yazdır)
 1. girdi: bir dizgi olarak adlı bir $M$ terimi
 2. $M$'yi, @sec:ulc-terms kısmındaki parantez anlaşmalarıyla ağacına ayrıştırın
 3. ağacı @def:ulc-de-bruijn ile indislere çevirin ve bulunulan yerin üstündeki $\lambda$ düğümlerinin adlarının $\Gamma$ listesini tutun
-4. indisli bir terimi yazdırmak için ağacında, üstteki $\lambda$ düğümlerine verilen adların listesiyle dolaşın. Bir $\lambda$'da ipucunu alın. İpucu, gövdede geçen ve bu $\lambda$'nın dışında bağlı ya da serbest olan bir değişkenin adı olduğu sürece bir kesme işareti ekleyin. Bir $i$ indisinde, listenin sonundan başlayarak $i$ numaralı adı yazdırın
+4. indisli bir terimi yazdırmak için ağacında, üstteki $\lambda$ düğümlerine verilen adların listesiyle dolaşın
+5. bir $\lambda$'da ipucunu alın ve ipucu, gövdede geçen ve bu $\lambda$'nın dışında bağlı ya da serbest olan bir değişkenin adı olduğu sürece bir kesme işareti ekleyin
+6. bir $i$ indisinde, listenin sonundan başlayarak $i$ numaralı adı yazdırın
 :::
 
 ```go file=examples/F7/ulc/term.go region=toindex
