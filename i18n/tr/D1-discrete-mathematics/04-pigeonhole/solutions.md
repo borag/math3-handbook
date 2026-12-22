@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:pig-classic
 1. $1, 1, 1, 1$ dizisinde bütün dizinin toplamı 4'tür. $2, 3, 2, 3$ dizisinde kısmi toplamlar $0, 2, 5, 7, 10$ olur ve bunların 4'e bölmede kalanları $0, 2, 1, 3, 2$'dir. $s_1$ ile $s_4$'ün kalanları eşittir ve toplamı 8 olan $3, 2, 3$ bloğunu verir.
-2. Örneğin $9, 11, 12, 13, 14, 15, 16, 17, 19, 20$: 18 yerine 9 konur. 20'ye kadar olan sayılar arasında 9'u kendisinden başka yalnızca 18 böler ve listedeki hiçbir sayı 9'u bölmez.
+2. Örneğin $9, 11, 12, 13, 14, 15, 16, 17, 19, 20$: 18 yerine 9 konur. 20'ye kadar olan sayılar arasında 9, kendisinden başka yalnızca 18'i böler ve listedeki başka hiçbir sayı 9'u bölmez.
 3. $\sqrt{2}/n \le 0.15$ yani $n \ge \sqrt{2}/0.15 \approx 9.43$ olmalıdır. Böylece $n = 10$ ve $10^2 + 1 = 101$ nokta bulunur.
 :::
 
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pig-infinite
-1. Kutular, $0, 1, \dots, 6$ olmak üzere 7 kalandır. @thm:pigeonhole-infinite gereğince bu tam sayıların sonsuz çoğunun kalanı aynıdır.
+1. Kutular, $0, 1, \dots, 6$ olmak üzere 7 kalandır. @thm:pigeonhole-infinite gereğince bu tam sayılardan sonsuz sayıda olanının kalanı aynıdır.
 2. Hayır. Pozitif tam sayılardan kendilerine giden $f(n) = n$ dönüşümünün bütün lifleri 1 elemanlıdır.
 3. $a_1 = -1$ ve sonraki bütün terimler daha büyüktür, bu yüzden $c_1$ yukarıdır ve $S_1 = \{2, 3, \dots\}$. Sonra $i_2 = 2$, $a_2 = 1/2$ ve sonraki bütün terimler en çok $1/4$'tür, bu yüzden $c_2$ aşağıdır ve $S_2 = \{3, 4, \dots\}$. Sonra $i_3 = 3$, $a_3 = -1/3$ ve sonraki bütün terimler daha büyüktür, bu yüzden $c_3$ yukarıdır. Renkler $i_k = k$ ile sırayla değişmeye devam eder. İki renk de sonsuz kez görülür. Yukarı renk artan $-1, -1/3, -1/5, \dots$ alt dizisini, aşağı renk $1/2, 1/4, 1/6, \dots$ alt dizisini verir.
 :::
@@ -91,12 +91,12 @@ Partide herkesin $0$ ile $n - 1$ arasında arkadaşı vardır. Birinin $n - 1$ a
 ::: solution exr:pig-decimal-period
 1. Hiçbir kalan 0 değilse kalanlar $\{1, \dots, b - 1\}$ içindedir. $r_0, \dots, r_{b-1}$ olan $b$ kalan, $b - 1$ kutuya düşer, bu yüzden ikisi eşittir.
 2. Bir $r_k = 0$ ise sonraki bütün kalanlar ve basamaklar 0'dır ve açılım biter. Aksi hâlde $i < j \le b - 1$ için $r_i = r_j$ alın. $r_{k+1}$ ve $d_{k+1}$ yalnızca $r_k$'ye bağlı olduğundan her $t \ge 0$ için $r_{i+t} = r_{j+t}$ ve $d_{i+1+t} = d_{j+1+t}$ bulunur. Böylece $i + 1$. basamaktan itibaren basamaklar, uzunluğu $j - i \le b - 1$ olan $d_{i+1} \cdots d_j$ bloğunu tekrarlar.
-3. $1/7 = 0.142857\,142857\ldots$ sayısı $142857$ bloğunu, yani $6 = 7 - 1$ basamaklık bir bloğu tekrarlar; $1, 3, 2, 6, 4, 5$ kalanları sıfırdan farklı bütün kalanlardır. $1/13 = 0.076923\,076923\ldots$ sayısı 6 basamaklık, yani 12'den küçük bir bloğu tekrarlar.
+3. $1/7 = 0.142857\,142857\ldots$ sayısı $142857$ bloğunu, yani $6 = 7 - 1$ basamaklık bir bloğu tekrarlar; $1, 3, 2, 6, 4, 5$ kalanları sıfırdan farklı bütün kalanlardır. $1/13 = 0.076923\,076923\ldots$ sayısı 6 basamaklık bir bloğu tekrarlar; bu, 12 basamaktan azdır.
 :::
 
 ::: solution exr:pig-rational-dirichlet
 1. $\lvert a/b - p/q \rvert = \lvert aq - bp \rvert/(bq)$ ve $aq - bp$ sıfırdan farklı bir tam sayıdır, bu yüzden mutlak değeri en az 1'dir.
-2. En sade biçimde yazılmış $p/q \ne a/b$ eşitsizliği sağlasın. Madde 1 gereğince $1/(bq) \le \lvert \alpha - p/q \rvert < 1/q^2$ olur, yani $q < b$. Böyle her $q$ için $p$ tam sayısı $\lvert q\alpha - p \rvert < 1/q \le 1$ koşulunu sağlar, bu yüzden $p$ için en çok iki değer vardır. $a/b$'nin kendisiyle birlikte bu, sonlu sayıda rasyonel sayı verir.
+2. $p/q \ne a/b$, en sade biçimde yazılmış ve eşitsizliği sağlayan bir kesir olsun. Madde 1 gereğince $1/(bq) \le \lvert \alpha - p/q \rvert < 1/q^2$ olur, yani $q < b$. Böyle her $q$ için $p$ tam sayısı $\lvert q\alpha - p \rvert < 1/q \le 1$ koşulunu sağlar, bu yüzden $p$ için en çok iki değer vardır. $a/b$'nin kendisiyle birlikte bu, sonlu sayıda rasyonel sayı verir.
 3. $\alpha$ irrasyonelse @cor:pig-dirichlet-infinite sonsuz sayıda kesir verir. $\alpha$ rasyonelse madde 2 gereğince yalnızca sonlu sayıda kesir vardır.
 :::
 
@@ -136,7 +136,7 @@ theorem infinite_digit (f : ℕ → Fin 10) : ∃ d : Fin 10, (f ⁻¹' {d}).Inf
 ::: solution exr:pig-dirichlet-full
 1. $[j/(n+1), (j+1)/(n+1))$ kutusundaki iki sayının uzaklığı $1/(n + 1)$'den küçüktür. Eşitlik yalnızca, kapalı olan son kutuda, $f_k = n/(n + 1)$ iken $f_k$ ve 1 çifti için mümkündür. Burada $f_0 = 0$ olduğundan $k \ge 1$'dir. O zaman $k\alpha = \lfloor k\alpha \rfloor + n/(n + 1)$ rasyoneldir ve $\alpha$ da öyledir.
 2. $1 \le q \le n$ için $q\alpha = q/(n + 1)$ sayısı $1/(n + 1)$ ile $n/(n + 1)$ arasındadır. 0'a uzaklığı $q/(n + 1) \ge 1/(n + 1)$, 1'e uzaklığı $(n + 1 - q)/(n + 1) \ge 1/(n + 1)$'dir ve diğer bütün tam sayılar daha uzaktadır.
-3. $k = 0, 1, \dots, n^2$ için $P_k$, $(k\alpha - \lfloor k\alpha \rfloor, \ k\beta - \lfloor k\beta \rfloor)$ noktası olsun. Bu $n^2 + 1$ nokta $[0, 1)^2$ içindedir ve bu küme, $n^2$ tane $[i/n, (i+1)/n) \times [j/n, (j+1)/n)$ karesinin birleşimidir. $k > l$ olmak üzere $P_k$ ve $P_l$ noktaları aynı karededir. $q = k - l$, $p = \lfloor k\alpha \rfloor - \lfloor l\alpha \rfloor$ ve $p' = \lfloor k\beta \rfloor - \lfloor l\beta \rfloor$ alın. O zaman $1 \le q \le n^2$ ve $P_k - P_l$ noktasının iki koordinatı $q\alpha - p$ ve $q\beta - p'$ sayılarıdır; her birinin mutlak değeri $1/n$'den küçüktür.
+3. $k = 0, 1, \dots, n^2$ için $P_k$, $(k\alpha - \lfloor k\alpha \rfloor, \ k\beta - \lfloor k\beta \rfloor)$ noktası olsun. Bu $n^2 + 1$ nokta $[0, 1)^2$ içindedir ve bu küme, $n^2$ tane $[i/n, (i+1)/n) \times [j/n, (j+1)/n)$ karesinin birleşimidir. $k > l$ olan iki $P_k$ ve $P_l$ noktası aynı karede bulunur. $q = k - l$, $p = \lfloor k\alpha \rfloor - \lfloor l\alpha \rfloor$ ve $p' = \lfloor k\beta \rfloor - \lfloor l\beta \rfloor$ alın. O zaman $1 \le q \le n^2$ ve $P_k - P_l$ noktasının iki koordinatı $q\alpha - p$ ve $q\beta - p'$ sayılarıdır; her birinin mutlak değeri $1/n$'den küçüktür.
 :::
 
 ::: solution exr:pig-random-lis

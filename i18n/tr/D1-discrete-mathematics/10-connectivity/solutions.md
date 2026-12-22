@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:conn-euler
 1. Tek $n$ için $K_n$, çünkü o zaman bütün $n - 1$ dereceleri çifttir. $p$ ve $q$ ikisi de çift olduğunda $K_{p,q}$, çünkü dereceler $q$ ve $p$'dir.
 2. Hayır: Petersen çizgesinin 10 köşesinin hepsinin derecesi tek sayı olan 3'tür. Evet: $Q_4$ bağlantılıdır ve 4-düzenlidir.
-3. İki. Bir patikanın iki ucu vardır ve derecesi tek olan her köşe bir uç olmalıdır, bu yüzden bir patika yetmez. Dört tek köşeyi eşleyen iki yeni ayrıt ekleyin. Sonuçta bir Euler devresi vardır ve iki yeni ayrıt çıkarılınca devre iki patikaya ayrılır.
+3. İki. Bir patikanın iki ucu vardır ve derecesi tek olan her köşe bir uç olmalıdır, bu yüzden bir patika yetmez. Derecesi tek olan dört köşeyi eşleyen iki yeni ayrıt ekleyin. Sonuçta bir Euler devresi vardır ve iki yeni ayrıt çıkarılınca devre iki patikaya ayrılır.
 :::
 
 ::: answer chk:conn-hamilton
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:conn-components-count
-$2, 4, \dots, 14$ çift sayıları tek bir parça oluşturur. 3, 9 ve 15 sayıları 6 üzerinden, 5 sayısı 10 üzerinden ve 7 sayısı 14 üzerinden ona katılır. 11 ve 13 sayılarının kendilerinden başka 15'e kadar katı yoktur, bu yüzden yalnızdırlar. Bileşenlerin köşe kümeleri $\{2, \dots, 10, 12, 14, 15\}$, $\{11\}$ ve $\{13\}$'tür. Her yeni ayrıt bileşen sayısını en çok 1 azaltır, bu yüzden iki yeni ayrıt gerekir ve $\{2, 11\}$ ile $\{2, 13\}$ yeter.
+$2, 4, \dots, 14$ çift sayıları tek bir parça oluşturur. 3, 9 ve 15 sayıları 6 üzerinden, 5 sayısı 10 üzerinden ve 7 sayısı 14 üzerinden ona katılır. 11 ve 13 sayılarının kendilerinden başka 15'e kadar katı yoktur, bu yüzden yalıtılmış köşelerdir. Bileşenlerin köşe kümeleri $\{2, \dots, 10, 12, 14, 15\}$, $\{11\}$ ve $\{13\}$'tür. Her yeni ayrıt bileşen sayısını en çok 1 azaltır, bu yüzden iki yeni ayrıt gerekir ve $\{2, 11\}$ ile $\{2, 13\}$ yeter.
 :::
 
 ::: solution exr:conn-distances
@@ -67,7 +67,7 @@ Katmanlar $\{000\}$, $\{100, 010, 001\}$, $\{110, 101, 011\}$ ve $\{111\}$'dir v
 :::
 
 ::: solution exr:conn-euler-given
-$K_6$: altı derecenin hepsi 5'tir, bu yüzden ikisi de yoktur. $K_{2,5}$: küçük taraftaki iki köşenin derecesi 5, diğerlerinin derecesi 2'dir, bu yüzden bu ikisi arasında bir Euler patikası vardır, devre yoktur. Petersen çizgesi: on tek derece var, ikisi de yoktur. Sekizyüzlü: bütün dereceler 4'tür, bu yüzden bir Euler devresi vardır. $W_5$: beş dış köşenin derecesi 3, merkezin derecesi 5'tir, bu yüzden ikisi de yoktur.
+$K_6$: altı derecenin hepsi 5'tir, bu yüzden ikisi de yoktur. $K_{2,5}$: küçük taraftaki iki köşenin derecesi 5, diğerlerinin derecesi 2'dir, bu yüzden bu ikisi arasında bir Euler patikası vardır, devre yoktur. Petersen çizgesi: on derecenin hepsi tektir, ikisi de yoktur. Sekizyüzlü: bütün dereceler 4'tür, bu yüzden bir Euler devresi vardır. $W_5$: beş dış köşenin derecesi 3, merkezin derecesi 5'tir, bu yüzden ikisi de yoktur.
 :::
 
 ::: solution exr:conn-min-degree-path
@@ -78,8 +78,8 @@ $K_6$: altı derecenin hepsi 5'tir, bu yüzden ikisi de yoktur. $K_{2,5}$: küç
 
 ::: solution exr:conn-dominoes
 1. Her $\{a, b\}$ taşı $a$'dan $b$'ye bir ayrıttır ve bir çift taş bir ilmektir. Her köşenin diğer köşelere 6 ayrıtı ve bir ilmeği vardır, bu yüzden derecesi $6 + 2 = 8$'dir. Çoklu çizge bağlantılıdır, bu yüzden @thm:euler-trail gereğince bir Euler devresi vardır. Devrenin ardışık ayrıtları bir köşeyi paylaşır, bu da iki taşın birbirine değdiği sayıdır.
-2. Şimdi her derece $5 + 2 = 7$'dir, bu yüzden altı köşenin hepsi tektir. Bir Euler patikası en çok ikisine izin verir, bu yüzden ne bir sıra ne de bir halka vardır.
-3. Üç. Her sıra bir patikadır ve altı tek köşenin her biri bir sıranın ucu olmalıdır, bu yüzden iki sıra yetmez. $01$, $23$, $45$ ayrıtlarını ekleyin. Bütün dereceler çift olur ve üç yeni ayrıt çıkarılınca bir Euler devresi en çok üç sıraya ayrılır.
+2. Şimdi her derece $5 + 2 = 7$'dir, bu yüzden altı köşenin hepsinin derecesi tektir. Bir Euler patikası en çok ikisine izin verir, bu yüzden ne bir sıra ne de bir halka vardır.
+3. Üç. Her sıra bir patikadır ve derecesi tek olan altı köşenin her biri bir sıranın ucu olmalıdır, bu yüzden iki sıra yetmez. $01$, $23$, $45$ ayrıtlarını ekleyin. Bütün dereceler çift olur ve üç yeni ayrıt çıkarılınca bir Euler devresi en çok üç sıraya ayrılır.
 :::
 
 ::: solution exr:conn-two-regular
@@ -91,7 +91,7 @@ $uv$ bir köprü olsun ve $H$, $G - uv$ içinde $u$'nun bileşeni olsun. O zaman
 :::
 
 ::: solution exr:conn-gray-code
-1. Liste $Q_d$'nin her köşesini bir kez içerir ve listedeki her iki komşu, son ile ilk dahil, $Q_d$'de komşudur. $d \ge 2$ için listede $2^d \ge 4$ eleman vardır, bu yüzden bütün köşelerden geçen bir döngüdür.
+1. Liste $Q_d$'nin her köşesini bir kez içerir ve listedeki herhangi iki komşu, son ile ilk dahil, $Q_d$'de komşudur. $d \ge 2$ için listede $2^d \ge 4$ eleman vardır, bu yüzden bütün köşelerden geçen bir döngüdür.
 2. Yeni liste, uzunluğu $d + 1$ olan her kelimeyi bir kez içerir. Her yarının içinde komşular, eski kodda olduğu gibi tek bir yerde farklıdır. Ortada $0 w_{2^d}$ ve $1 w_{2^d}$ yalnızca ilk yerde farklıdır; son kelime $1 w_1$ ile ilk kelime $0 w_1$ de öyledir. 1. mertebeden $0, 1$ kodundan $00, 01, 11, 10$ ve sonra $000, 001, 011, 010, 110, 111, 101, 100$ elde ederiz.
 :::
 
@@ -102,13 +102,13 @@ $uv$ bir köprü olsun ve $H$, $G - uv$ içinde $u$'nun bileşeni olsun. O zaman
 :::
 
 ::: solution exr:conn-dirac-sharp
-$n = 2k - 1$ tek ve $k \ge 2$ için, bir $w$ köşesini paylaşan $K_k$'nin iki kopyasını alın. $w$ dışındaki her köşenin derecesi $k - 1 = (n - 1)/2 = \lceil n/2 \rceil - 1$'dir. $w$ olmadan çizgenin 2 bileşeni vardır, bu 1'den çokdır, bu yüzden @prop:conn-hamilton-components gereğince Hamilton çizgesi değildir. $n = 2k$ çift ve $k \ge 2$ için $K_{k-1, k+1}$ alın. En küçük derecesi $k - 1 = n/2 - 1$'dir ve küçük tarafın $k - 1$ köşesi olmadan $k + 1$ bileşeni vardır.
+$n = 2k - 1$ tek ve $k \ge 2$ için, $K_k$'nin, bir $w$ köşesini paylaşan iki kopyasını alın. $w$ dışındaki her köşenin derecesi $k - 1 = (n - 1)/2 = \lceil n/2 \rceil - 1$'dir. $w$ olmadan çizgenin 2 bileşeni vardır, bu 1'den çoktur, bu yüzden @prop:conn-hamilton-components gereğince Hamilton çizgesi değildir. $n = 2k$ çift ve $k \ge 2$ için $K_{k-1, k+1}$ alın. En küçük derecesi $k - 1 = n/2 - 1$'dir ve küçük tarafın $k - 1$ köşesi olmadan $k + 1$ bileşeni vardır.
 :::
 
 ::: solution exr:conn-petersen-hamilton
 1. $C$ üzerindeki her kol dış köşelerden iç köşelere ya da tersine geçer. $C$ başladığı yerde biter, bu yüzden çift sayıda geçer. İki türü de ziyaret ettiği için en az bir kez geçer ve 5 kol vardır, bu yüzden 2 ya da 4 kol kullanır.
-2. İki kol $C$'yi, beş dış köşeden geçen bir yola ve beş iç köşeden geçen bir yola böler. Dış yol, bir $u_j u_{j+1}$ ayrıtı çıkarılmış dış döngüdür, bu yüzden uçları $u_j$ ve $u_{j+1}$'dir. Bu uçlardaki koller iç yolun uçları olan $v_j$ ve $v_{j+1}$'e gider. İç köşeler $(v_0, v_2, v_4, v_1, v_3, v_0)$ döngüsünü oluşturur, bu yüzden hepsinden geçen bir yolun uçları komşudur. Ama $v_j$ ve $v_{j+1}$ komşu değildir.
-3. $u_0$ köşesinin $u_4 u_0$, $u_0 u_1$ ayrıtları ve koli vardır ve $C$ koli kullanmaz, bu yüzden diğer ikisini kullanır. Aynı şekilde $C$, $v_0 v_2$ ve $v_0 v_3$'ü kullanır. $u_1$ köşesinin artık $C$'den iki ayrıtı vardır, koli ve $u_0 u_1$, bu yüzden $u_1 u_2 \notin C$'dir; aynı şekilde $u_3 u_4 \notin C$, $v_2 v_4 \notin C$ ve $v_1 v_3 \notin C$. $v_1$ köşesinin kolinin yanında ikinci bir ayrıta ihtiyacı vardır ve yalnızca $v_1 v_4$ kalmıştır. Böylece $C$, uzunluğu 5 olan bir döngü olan $(u_0, u_1, v_1, v_4, u_4, u_0)$'ı içerir ve $C$ 10 köşe yerine 5 köşeden sonra kapanırdı.
+2. İki kol $C$'yi, beş dış köşeden geçen bir yola ve beş iç köşeden geçen bir yola böler. Dış yol, bir $u_j u_{j+1}$ ayrıtı çıkarılmış dış döngüdür, bu yüzden uçları $u_j$ ve $u_{j+1}$'dir. Bu uçlardaki kollar iç yolun uçları olan $v_j$ ve $v_{j+1}$'e gider. İç köşeler $(v_0, v_2, v_4, v_1, v_3, v_0)$ döngüsünü oluşturur, bu yüzden hepsinden geçen bir yolun uçları komşudur. Ama $v_j$ ve $v_{j+1}$ komşu değildir.
+3. $u_0$ köşesinin $u_4 u_0$, $u_0 u_1$ ayrıtları ve kolu vardır ve $C$ bu kolu kullanmaz, bu yüzden diğer ikisini kullanır. Aynı şekilde $C$, $v_0 v_2$ ve $v_0 v_3$'ü kullanır. $u_1$ köşesinin artık $C$'den iki ayrıtı vardır, kolu ve $u_0 u_1$, bu yüzden $u_1 u_2 \notin C$'dir; aynı şekilde $u_3 u_4 \notin C$, $v_2 v_4 \notin C$ ve $v_1 v_3 \notin C$. $v_1$ köşesinin kolunun yanında ikinci bir ayrıta ihtiyacı vardır ve yalnızca $v_1 v_4$ kalmıştır. Böylece $C$, uzunluğu 5 olan bir döngü olan $(u_0, u_1, v_1, v_4, u_4, u_0)$'ı içerir ve $C$ 10 köşe yerine 5 köşeden sonra kapanırdı.
 :::
 
 ::: solution exr:conn-max-cut
@@ -117,13 +117,13 @@ Köşelerin iki tarafa her bölünüşü için taraflar arasındaki ayrıtları 
 
 ::: solution exr:conn-hierholzer-compute
 1. `Complete(7).Edges()` ayrıtlarının sırasıyla `Circuit`, $(0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0)$ verir. 21 komşu ikilisi, $K_7$'nin her biri bir kez olmak üzere 21 ayrıtıdır.
-2. Bir halka $(0, 6, 6, 5, 5, 4, 4, 6, 3, 5, 2, 4, 3, 3, 2, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 1, 0, 0)$'dır: parçalar $06, 66, 65, \dots, 10, 00$'dır.
-3. Königsberg'de dört derecenin hepsi tektir, bu yüzden `Trail` `nil` döndürür. $C$ ile $D$ arasına yeni bir köprü $A$ ve $B$'yi tek bırakır ve `Trail` birinden ötekine giden bir patika döndürür.
+2. Bir halka $(0, 6, 6, 5, 5, 4, 4, 6, 3, 5, 2, 4, 3, 3, 2, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 1, 0, 0)$'dır: taşlar $06, 66, 65, \dots, 10, 00$'dır.
+3. Königsberg'de dört derecenin hepsi tektir, bu yüzden `Trail` `nil` döndürür. $C$ ile $D$ arasına yeni bir köprü $A$ ve $B$'nin derecelerini tek bırakır ve `Trail` birinden ötekine giden bir patika döndürür.
 :::
 
 ::: solution exr:conn-ore-closure
-1. $G$'nin koşulu sağladığını ve Hamilton çizgesi olmadığını varsayın. Çizge Hamilton çizgesi olmadığı sürece komşu olmayan köşeler arasına ayrıtlar ekleyin. Dereceler yalnızca artar, bu yüzden koşul hâlâ geçerlidir. Sonuç $H$, $K_n$ değildir, çünkü $K_n$, $n \ge 3$ için Hamilton çizgesidir. $H$'de komşu olmayan $u$ ve $v$ alın. $H + uv$ çizgesinin bir Hamilton döngüsü vardır ve döngü $uv$'yi kullanır, bu yüzden $H$'nin bir Hamilton yolu $(u = v_1, v_2, \dots, v_n = v)$ vardır. @thm:dirac ispatındaki gibi, $A$, $v_1 v_{i+1} \in E(H)$ olan $i \in \{1, \dots, n - 1\}$ kümesi ve $B$, $v_i v_n \in E(H)$ olan $i$ kümesi olsun. O zaman $n - 1$ elemanlı bir kümede $\lvert A \rvert + \lvert B \rvert = \deg u + \deg v \ge n$ olur, bu yüzden bir $i$ ikisinde de bulunur. @fig:dirac-rotation içindeki $(v_1, \dots, v_i, v_n, v_{n-1}, \dots, v_{i+1}, v_1)$ döngüsü $H$'nin bir Hamilton döngüsüdür, bu bir çelişkidir.
+1. $G$'nin koşulu sağladığını ve Hamilton çizgesi olmadığını varsayın. Çizge Hamilton çizgesi olmadığı sürece komşu olmayan köşeler arasına ayrıtlar ekleyin. Dereceler yalnızca artar, bu yüzden koşul hâlâ geçerlidir. Sonuç $H$, $K_n$ değildir, çünkü $K_n$, $n \ge 3$ için Hamilton çizgesidir. $H$'de komşu olmayan $u$ ve $v$ alın. $H + uv$ çizgesinin bir Hamilton döngüsü vardır ve döngü $uv$'yi kullanır, bu yüzden $H$'nin bir Hamilton yolu $(u = v_1, v_2, \dots, v_n = v)$ vardır. @thm:dirac ispatındaki gibi, $A$, $v_1 v_{i+1} \in E(H)$ olan $i \in \{1, \dots, n - 1\}$ sayılarının kümesi ve $B$, $v_i v_n \in E(H)$ olan $i$ sayılarının kümesi olsun. O zaman $n - 1$ elemanlı bir kümede $\lvert A \rvert + \lvert B \rvert = \deg u + \deg v \ge n$ olur, bu yüzden bir $i$ ikisinde de bulunur. @fig:dirac-rotation içindeki $(v_1, \dots, v_i, v_n, v_{n-1}, \dots, v_{i+1}, v_1)$ döngüsü $H$'nin bir Hamilton döngüsüdür, bu bir çelişkidir.
 2. $G + uv$'nin bir Hamilton döngüsünü alın. Döngü $uv$'yi kullanmıyorsa $G$'nin bir Hamilton döngüsüdür. $uv$'yi kullanıyorsa $G$'nin $u$'dan $v$'ye giden bir Hamilton yolu vardır ve $\deg u + \deg v \ge n$ ile madde 1'deki sayım $G$'nin bir Hamilton döngüsünü verir.
 3. $G = G_0, G_1, \dots, G_m$ sürecin çizgeleri olsun; burada $G_{j+1} = G_j + u_j v_j$ ve $G_j$'de $\deg u_j + \deg v_j \ge n$'dir. Son çizge $G_m$ tamdır, bu yüzden Hamilton çizgesidir. $G_{j+1}$ Hamilton çizgesiyse, madde 2'nin $G_j$ ve $u_j v_j$ ayrıtına uygulanması $G_j$'nin Hamilton çizgesi olduğunu gösterir. $j = m - 1$'den $j = 0$'a geri gitmek $G$'nin Hamilton çizgesi olduğunu gösterir.
-4. $13$ koli olan $(1, 2, 3, 4, 5, 1)$ döngüsünü alın. 2 ve 4 köşeleri komşu değildir ve $\deg 2 + \deg 4 = 4 < 5$'tir, bu yüzden Ore teoremi uygulanamaz. Kapanış önce $14$ (dereceler $3 + 2$), sonra $35$ (dereceler $3 + 2$), sonra $24$ (dereceler $2 + 3$), sonra $25$ (dereceler $3 + 3$) ayrıtlarını ekler. Sonuç $K_5$'tir, bu yüzden madde 3 uygulanır.
+4. $13$ kirişi olan $(1, 2, 3, 4, 5, 1)$ döngüsünü alın. 2 ve 4 köşeleri komşu değildir ve $\deg 2 + \deg 4 = 4 < 5$'tir, bu yüzden Ore teoremi uygulanamaz. Kapanış önce $14$ (dereceler $3 + 2$), sonra $35$ (dereceler $3 + 2$), sonra $24$ (dereceler $2 + 3$), sonra $25$ (dereceler $3 + 3$) ayrıtlarını ekler. Sonuç $K_5$'tir, bu yüzden madde 3 uygulanır.
 :::

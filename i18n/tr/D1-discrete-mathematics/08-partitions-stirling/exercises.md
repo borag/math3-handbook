@@ -89,7 +89,7 @@ Mathlib'de sonlu bir `α` tipinin bir permütasyonu `σ : Equiv.Perm α` ile gö
 :::
 
 ::: exercise exr:ptn-self-conjugate {level=3}
-$n$ sayısının kendine eşlenik bölüntülerinin sayısının, $n$ sayısının farklı tek parçalı bölüntülerinin sayısına eşit olduğunu ispatlayın. @ex:ptn-self-conjugate içindeki kancaları kullanın: simetrik bir diyagramın $(i, i)$ hücresinin kancası, $j \ge i$ için $(i, j)$ hücreleri ile $j \ge i$ için $(j, i)$ hücrelerinden oluşan kümedir. Sonucu $n = 8$ ve $n = 12$ için kontrol edin.
+$n$ sayısının kendine eşlenik bölüntülerinin sayısının, $n$ sayısının, parçaları birbirinden farklı tek sayılar olan bölüntülerinin sayısına eşit olduğunu ispatlayın. @ex:ptn-self-conjugate içindeki kancaları kullanın: simetrik bir diyagramın $(i, i)$ hücresinin kancası, $j \ge i$ için $(i, j)$ hücreleri ile $j \ge i$ için $(j, i)$ hücrelerinden oluşan kümedir. Sonucu $n = 8$ ve $n = 12$ için kontrol edin.
 :::
 
 ::: exercise exr:ptn-cycle-types {level=3}

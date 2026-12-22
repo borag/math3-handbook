@@ -38,7 +38,7 @@ Her $n \ge 0$ için,
 $$ \sum_{k=0}^{n} \binom{n}{k} = 2^n . $$
 :::
 
-Böylece 4. satırın toplamı, girişte bulunduğu gibi 16'dır. Bu bölümdeki toplamlarda “bütün $k$” üzerinden değişen bir indeks bütün tam sayılar üzerinden değişir ve $k < 0$ ile $k > n$ için $\binom{n}{k} = 0$ alırız. Bu anlaşmayla @eq:bin-pascal-rule Pascal kuralı bütün $k$ tam sayıları için geçerlidir ve birçok toplam sınır gerektirmez.
+Böylece 4. satırın toplamı, girişte bulunduğu gibi 16'dır. Bu bölümdeki toplamlarda “bütün $k$” üzerinden değişen bir indis bütün tam sayılar üzerinden değişir ve $k < 0$ ile $k > n$ için $\binom{n}{k} = 0$ alırız. Bu anlaşmayla @eq:bin-pascal-rule Pascal kuralı bütün $k$ tam sayıları için geçerlidir ve birçok toplam sınır gerektirmez.
 
 ## Bir sayıyı okumanın üç yolu
 

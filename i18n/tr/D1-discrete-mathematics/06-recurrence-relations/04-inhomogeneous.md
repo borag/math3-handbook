@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$T_n = 2T_{n-1} + 1$ Hanoi kuralında ve doğrular için $L_n = L_{n-1} + n$ kuralında, diziyi içermeyen fazladan bir $f(n)$ terimi vardır. Böyle bir kural homojen değildir. Bu kısmın yöntemi önce tek bir çözüm bulur, sonra öteki bütün çözümleri homojen kuraldan elde eder.
+$T_n = 2T_{n-1} + 1$ Hanoi kuralında ve doğrular için $L_n = L_{n-1} + n$ kuralında, diziyi içermeyen fazladan bir $f(n)$ terimi vardır. Böyle bir kural homojen değildir. Bu kısmın yöntemi önce bir çözüm bulur, sonra öteki bütün çözümleri homojen kuraldan elde eder.
 
 ## Özel çözümler
 
@@ -23,7 +23,7 @@ $a_n$ için ve $u_n$ için kuralı yazın ve çıkarın. $f(n)$ terimleri birbir
 ::: lean thm:inhomogeneous-solution
 :::
 
-Tek bir $(u_n)$ çözümüne özel çözüm denir. Yani çözümler şunlardır:
+Tek başına alınan bir $(u_n)$ çözümüne özel çözüm denir. Yani çözümler şunlardır:
 $$ a_n = u_n + h_n , $$
 burada $(h_n)$, homojen kısmın Kısım 2 ve 3'te anlatılan çözümlerini dolaşır. Başlangıç değerleri $h_n$ içindeki sabitleri en sonda, özel çözüm bulunduktan sonra belirler.
 

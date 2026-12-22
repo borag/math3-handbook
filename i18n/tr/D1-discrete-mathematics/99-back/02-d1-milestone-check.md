@@ -19,7 +19,7 @@ Bu kontrol kitabın dönüm noktasını test eder. Dönüm noktasında sonlu nes
 ## İndirgeme bağıntıları ve üreteç fonksiyonlar
 
 6. $a_0 = 1$ ve $a_1 = 4$ ile $a_n = 5a_{n-1} - 6a_{n-2}$ indirgeme bağıntısını çözün. Sonra $b_0 = 1$ ve $b_1 = 4$ ile $b_n = 4b_{n-1} - 4b_{n-2}$ indirgeme bağıntısını çözün. Her formülü $n = 2$'de kontrol edin.
-7. 7 köşeli dışbükey bir çokgen, kesişmeyen köşegenlerle kaç yolla üçgenlere kesilebilir? Sonra 7'nin farklı parçalı bölüntülerini ve tek parçalı bölüntülerini listeleyin ve iki sayımın aynı olduğunu söyleyen teoremin adını verin.
+7. 7 köşeli dışbükey bir çokgen, kesişmeyen köşegenlerle kaç yolla üçgenlere kesilebilir? Sonra 7'nin parçaları birbirinden farklı olan bölüntülerini ve bütün parçaları tek sayı olan bölüntülerini listeleyin ve iki sayımın aynı olduğunu söyleyen teoremin adını verin.
 8. İkinci tür Stirling sayılarının indirgeme bağıntısıyla $S(6, 4)$ değerini hesaplayın. $[6]$ kümesinden $[4]$ kümesine örten fonksiyonları içerme ve dışlamayla sayın ve cevabın neden $4! \, S(6, 4)$ olduğunu açıklayın. $B_5$ Bell sayısı nedir?
 
 ## Çizgeler

@@ -9,7 +9,7 @@ reviewed_by: ""
 Kısım 2, $R(k, k) < 4^{k-1}$ üst sınırını verdi. Bir alt sınır için büyük bir tam çizgenin, kırmızı $K_k$ ve mavi $K_k$ içermeyen bir boyamasına ihtiyaç vardır. Böyle bir boyamayı elle kurmak bir yoldur.
 
 ::: example ex:ram-blocks (Bloklarla bir boyama)
-$k \ge 2$ olsun ve $n = (k - 1)^2$ alın. $K_n$ çizgesinin köşelerini her biri $k - 1$ köşeli $k - 1$ bloğa ayırın. Uçları aynı blokta olan ayrıtı kırmızıya, diğer ayrıtları maviye boyayın. Kırmızı bir $K_k$ tek bir blokun içinde kalırdı, oysa bir blokta yalnızca $k - 1$ köşe vardır. Mavi bir $K_k$'nın $k$ köşesi farklı bloklarda olurdu, oysa yalnızca $k - 1$ blok vardır. Demek ki $R(k, k) > (k - 1)^2$.
+$k \ge 2$ olsun ve $n = (k - 1)^2$ alın. $K_n$ çizgesinin köşelerini her biri $k - 1$ köşeli $k - 1$ bloğa ayırın. Uçları aynı blokta olan ayrıtı kırmızıya, diğer ayrıtları maviye boyayın. Kırmızı bir $K_k$ tek bir bloğun içinde kalırdı, oysa bir blokta yalnızca $k - 1$ köşe vardır. Mavi bir $K_k$'nın $k$ köşesi farklı bloklarda olurdu, oysa yalnızca $k - 1$ blok vardır. Demek ki $R(k, k) > (k - 1)^2$.
 :::
 
 Bu sınır $k^2$ gibi büyür, üst sınır ise $4^k$ gibi büyür. Onlarca yıl boyunca kimse çok daha iyi boyamalar kuramadı. 1947'de P. Erdős, bunların hiçbirini kurmayan bir argümanla üstel büyüklükte iyi boyamaların var olduğunu ispatladı [@erdos1947].

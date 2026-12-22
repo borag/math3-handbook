@@ -29,9 +29,9 @@ $L$, $y = x + t$ doğrusu olsun; $A$ ve $B$, $L$'nin altında kalan, koordinatla
 :::
 
 ::: proof
-$P_0, \dots, P_r$, $A$'dan $B$'ye giden ve $L$'ye değen bir yol olsun; $P_j$ de bu yolun $L$ üzerindeki ilk noktası olsun. $P_j$'den önceki kısmı ayna görüntüsüyle değiştirin: yeni yol $\sigma(P_0), \dots, \sigma(P_j), P_{j+1}, \dots, P_r$ olur. $\sigma(P_j) = P_j$ olduğundan ve $\sigma$ adımları adımlara götürdüğünden, bu yol $A'$ noktasından $B$'ye giden bir kafes yoludur. Bu fonksiyonu $\Phi$ ile gösterin.
+$P_0, \dots, P_r$, $A$'dan $B$'ye giden ve $L$'ye değen bir yol olsun; $P_j$ de bu yolun $L$ üzerindeki ilk noktası olsun. $P_j$'den önceki parçayı ayna görüntüsüyle değiştirin: yeni yol $\sigma(P_0), \dots, \sigma(P_j), P_{j+1}, \dots, P_r$ olur. $\sigma(P_j) = P_j$ olduğundan ve $\sigma$ adımları adımlara götürdüğünden, bu yol $A'$ noktasından $B$'ye giden bir kafes yoludur. Bu fonksiyonu $\Phi$ ile gösterin.
 
-Şimdi $A'$ noktasından $B$'ye giden herhangi bir $Q_0, \dots, Q_r$ kafes yolu alın. Her adım $y - x$ değerini tam olarak 1 değiştirir. Yol $L$'nin üstünde başlar ve altında biter, bu yüzden $y - x$ yolda $t$ değerinden geçer: yol $L$'ye değer. $Q_j$ bu yolun $L$ üzerindeki ilk noktası olsun ve $Q_j$'den önceki kısmı yansıtın. Bu, $A$'dan $B$'ye giden ve $L$'ye değen bir yol verir. Bu fonksiyonu da $\Psi$ ile gösterin.
+Şimdi $A'$ noktasından $B$'ye giden herhangi bir $Q_0, \dots, Q_r$ kafes yolu alın. Her adım $y - x$ değerini tam olarak 1 değiştirir. Yol $L$'nin üstünde başlar ve altında biter, bu yüzden $y - x$ yolda $t$ değerinden geçer: yol $L$'ye değer. $Q_j$ bu yolun $L$ üzerindeki ilk noktası olsun ve $Q_j$'den önceki parçayı yansıtın. Bu, $A$'dan $B$'ye giden ve $L$'ye değen bir yol verir. Bu fonksiyonu da $\Psi$ ile gösterin.
 
 İlk değme noktasından önceki noktalar $L$ üzerinde değildir ve $\sigma$ onları $L$ dışında tutar. Dolayısıyla $\Phi(P)$ yolunun $L$'ye ilk değdiği nokta yine $P_j$'dir ve $\sigma$ kendi kendini geri aldığından $\Psi(\Phi(P)) = P$ olur. Aynı biçimde $\Phi(\Psi(Q)) = Q$ olur. Böylece $\Phi$ birebir örtendir ve iki kümenin eleman sayısı aynıdır.
 :::
@@ -39,10 +39,10 @@ $P_0, \dots, P_r$, $A$'dan $B$'ye giden ve $L$'ye değen bir yol olsun; $P_j$ de
 ::: lean thm:reflection-principle
 :::
 
-@fig:reflection içindeki resim bu birebir örten fonksiyonu gösterir. **Yansıma ilkesi** (reflection principle), bir doğruya değmeyen yollar hakkındaki bir soruyu, bütün yolların iki sayısının farkına çevirir ve bütün yolların sayısı @eq:bin-paths-count ile verilir.
+@fig:reflection içindeki resim bu birebir örten fonksiyonu gösterir. **Yansıma ilkesi** (reflection principle), bir doğruya değmeyen yollar hakkındaki bir soruyu, bütün yolların sayıldığı iki sayımın farkına çevirir ve bütün yolların sayısı @eq:bin-paths-count ile verilir.
 
 ::: figure fig:reflection {fig=d1-reflection width=0.85}
-$L$: $y = x + 1$ doğrusuyla yansıma ilkesi. $A = (0, 0)$ noktasından $B = (7, 5)$ noktasına giden bir yol $L$'ye ilk kez $P = (1, 2)$ noktasında değer. Yolun $A$'dan $P$'ye kadar olan kısmı düz çizgiyle çizilmiştir. Bu kısmın ayna görüntüsü, kesik çizgiyle çizilmiş olarak, $A' = (-1, 1)$ noktasından $P$'ye gider. Yolun geri kalanı ortaktır.
+$L$: $y = x + 1$ doğrusuyla yansıma ilkesi. $A = (0, 0)$ noktasından $B = (7, 5)$ noktasına giden bir yol $L$'ye ilk kez $P = (1, 2)$ noktasında değer. Yolun $A$'dan $P$'ye kadar olan parçası düz çizgiyle çizilmiştir. Bu parçanın ayna görüntüsü, kesik çizgiyle çizilmiş olarak, $A' = (-1, 1)$ noktasından $P$'ye gider. Yolun geri kalanı ortaktır.
 :::
 
 ::: corollary cor:bin-paths-below (Köşegenin altında kalan yollar)
@@ -51,7 +51,7 @@ $$ \binom{m+n}{n} - \binom{m+n}{n-1} = \frac{m - n + 1}{m + 1} \binom{m+n}{n} . 
 :::
 
 ::: proof
-Koordinatları tam sayı olan bir noktada ancak ve ancak $y \ge x + 1$ ise $y > x$ olur. Böyle bir noktası olan yol, $L$: $y = x + 1$ doğrusuna değer. Bunun nedeni, $y - x$ değerinin başlangıçtaki 0 değerinden 1'er 1'er değişmesidir. Dolayısıyla istediğimiz yollar, bütün yollardan $L$'ye değenların çıkarılmasıyla elde edilir. $(0, 0)$ ve $(m, n)$ noktalarının ikisi de $L$'nin altındadır. @thm:reflection-principle gereğince $L$'ye değen yollar, $\sigma(0, 0) = (-1, 1)$ noktasından $(m, n)$ noktasına giden, $m + 1$ tane E adımı ve $n - 1$ tane N adımı olan yollarla eşleşir ve @eq:bin-paths-count bunları $\binom{m+n}{n-1}$ olarak sayar. İkinci biçim için, @eq:bin-factorial-formula gereğince $\binom{m+n}{n-1} = \frac{n}{m+1}\binom{m+n}{n}$ olur.
+Koordinatları tam sayı olan bir noktada ancak ve ancak $y \ge x + 1$ ise $y > x$ olur. Böyle bir noktası olan yol, $L$: $y = x + 1$ doğrusuna değer. Bunun nedeni, $y - x$ değerinin başlangıçtaki 0 değerinden 1'er 1'er değişmesidir. Dolayısıyla istediğimiz yollar, bütün yollardan $L$'ye değenlerin çıkarılmasıyla elde edilir. $(0, 0)$ ve $(m, n)$ noktalarının ikisi de $L$'nin altındadır. @thm:reflection-principle gereğince $L$'ye değen yollar, $\sigma(0, 0) = (-1, 1)$ noktasından $(m, n)$ noktasına giden, $m + 1$ tane E adımı ve $n - 1$ tane N adımı olan yollarla eşleşir ve @eq:bin-paths-count bunları $\binom{m+n}{n-1}$ olarak sayar. İkinci biçim için, @eq:bin-factorial-formula gereğince $\binom{m+n}{n-1} = \frac{n}{m+1}\binom{m+n}{n}$ olur.
 :::
 
 $m = n$ için bu sonuç, $(0, 0)$ noktasından $(n, n)$ noktasına giden ve köşegenin üstüne hiç çıkmayan yolları sayar: bunlardan $\frac{1}{n+1}\binom{2n}{n}$ tane vardır. Bunlar $1, 1, 2, 5, 14, 42, \dots$ Catalan sayılarıdır; Bölüm 7 bu sayıları konu alır. @exr:bin-catalan-paths alıştırması $n = 3$ için beş yolu listeler.

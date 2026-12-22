@@ -22,6 +22,6 @@ reviewed_by: ""
 | $S(n, k)$ | ikinci tür Stirling sayısı, $n$ elemanlı bir kümenin $k$ bloğa bölüntülerinin sayısı, S(n, k) olarak | @sec:set-partitions |
 | $B_n$ | Bell sayısı, $n$ elemanlı bir kümenin bölüntülerinin sayısı | @sec:bell-numbers |
 | $c(n, k)$ | $[n]$ kümesinin $k$ devirli permütasyonlarının sayısı, c(n, k) olarak | @sec:permutation-cycles |
-| $x^{\overline{n}}$ | artan faktöriyel, x, x + 1 ile x + n - 1 arasındaki $n$ çarpanın çarpımı | @sec:permutation-cycles |
+| $x^{\overline{n}}$ | artan faktöriyel, x, x + 1 diye x + n - 1'e kadar giden $n$ çarpanın çarpımı | @sec:permutation-cycles |
 | $p_k(n)$ | $n$ sayısının tam olarak $k$ parçalı bölüntülerinin sayısı | @sec:partitions-by-parts |
 | $\lambda'$ | $\lambda$ bölüntüsünün eşleniği | @sec:partitions-by-parts |

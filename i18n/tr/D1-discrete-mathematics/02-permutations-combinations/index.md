@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - tekrarlı seçimleri yıldızlar ve çubuklarla, $x_1 + \dots + x_m = k$ denkleminin negatif olmayan tam sayı çözümlerini saymak;
 - her harften verilen sayıda içeren kelimeleri multinom katsayılarıyla saymak;
 - hiçbir dizilimin bir dönmeyle sabit kalmadığı durumda dönme farkıyla dizilimleri saymak ve aksi durumda bölmenin neden başarısız olduğunu görmek;
-- bir sayım problemini toplar ve kutular tablosunda yerine koymak, permütasyonları ve alt kümeleri bir programla listelemek.
+- bir sayım problemini toplar ve kutular tablosundaki yerine yerleştirmek, permütasyonları ve alt kümeleri bir programla listelemek.
 
 ## Ön koşullar
 

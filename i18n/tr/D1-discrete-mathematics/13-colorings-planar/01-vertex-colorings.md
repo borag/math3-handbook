@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir okul bir hafta içinde altı sınav yapıyor: matematik, fizik, kimya, biyoloji, tarih ve sanat. Ortak öğrencisi olan iki sınav aynı anda yapılamaz. Matematiğin diğer beş sınavın her biriyle ortak bir öğrencisi var. Diğer beş sınavın çevresinde bir çatışma halkası var: fizik ile kimya, kimya ile biyoloji, biyoloji ile tarih, tarih ile sanat ve sanat ile fizik. Okulun kaç zaman dilimine ihtiyacı var?
+Bir okul bir hafta içinde altı sınav yapıyor: matematik, fizik, kimya, biyoloji, tarih ve sanat. Ortak öğrencisi olan iki sınav aynı anda yapılamaz. Matematiğin diğer beş sınavın her biriyle ortak bir öğrencisi var. Diğer beş sınav bir çatışma halkası oluşturuyor: fizik ile kimya, kimya ile biyoloji, biyoloji ile tarih, tarih ile sanat ve sanat ile fizik. Okulun kaç zaman dilimine ihtiyacı var?
 
 Her sınav için bir köşe ve her çatışma için bir ayrıt içeren bir çizge yapın. Haftanın bir planı, bu çizgenin, dilimlerin renk olduğu bir boyamasıdır: her ayrıtın iki ucu farklı dilimler alır. Soruyu @ex:col-wheel örneğinde yanıtlıyoruz.
 
@@ -29,7 +29,7 @@ $\chi(G) = k$ olduğunu ispatlamak için $k$ renkli bir boyama verirsiniz, bu $\
 ::: example ex:col-first-values (İlk kromatik sayılar)
 1. $K_n$ tam çizgesi için $\chi(K_n) = n$ olur. Herhangi iki köşe bir ayrıtla bağlıdır, bu yüzden farklı renkler almaları gerekir ve $n$ renk yeterlidir.
 2. En az bir köşesi olan ve hiç ayrıtı olmayan bir çizgenin kromatik sayısı 1'dir: bütün köşeler için tek renk yeter.
-3. En az bir ayrıtı olan bir çizgenin kromatik sayısı en az 2'dir, çünkü ayrıtın iki ucu farklıdır.
+3. En az bir ayrıtı olan bir çizgenin kromatik sayısı en az 2'dir, çünkü ayrıtın iki ucu farklı renktedir.
 4. @fig:map-coloring ile gösterilen haritanın kromatik sayısı 4'tür. Resim dört renkli bir boyama verir ve resmin açıklaması üç renge bir engel gösterir; bunu @ex:col-wheel örneğinde açıklıyoruz.
 :::
 

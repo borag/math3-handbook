@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 2, $k$ topu $n$ kutuya koymanın yollarını üç soruyla sıraladı (@fig:twelvefold-way). Toplar birbirinden farklı mı? Kutular birbirinden farklı mı? Bir kutu istediği kadar top alabilir mi, en çok bir top mu alabilir, yoksa en az bir top mu almalıdır? Bölüm 2, on iki sayımdan sekizini ispatladı. Bölüm 5 örten fonksiyonları buldu ve dört hücre bu bölümü bekledi: kutuların özdeş olduğu, “tüm” ve “en az bir” sütunlarındaki hücreler. @fig:ptn-counting-table içindeki resim tablonun tamamını verir.
+Bölüm 2, $k$ topu $n$ kutuya koymanın yollarını üç soruyla sınıfladı (@fig:twelvefold-way). Toplar birbirinden farklı mı? Kutular birbirinden farklı mı? Bir kutu istediği kadar top alabilir mi, en çok bir top mu alabilir, yoksa en az bir top mu almalıdır? Bölüm 2, on iki sayımdan sekizini ispatladı. Bölüm 5 örten fonksiyonları buldu ve dört hücre bu bölümü bekledi: kutuların özdeş olduğu, “tüm” ve “en az bir” sütunlarındaki hücreler. @fig:ptn-counting-table içindeki resim tablonun tamamını verir.
 
 ::: figure fig:ptn-counting-table {fig=d1-counting-table width=1.0}
-Tamamlanmış on iki katlı yol: $k$ topu $n$ kutuya koymanın yollarının sayısı. D farklı (different), I özdeş (identical) demektir; önce toplar için, sonra kutular için. Her hücre onu ispatlayan bölümü gösterir ve bu bölümün dört hücresi gölgelidir. Burada $p_{\le n}(k)$, $k$'nin parçaları en çok $n$ olan bölüntülerinin sayısıdır. Bu sayı, $k$'nin en çok $n$ parçalı bölüntülerinin sayısına da eşittir.
+Tamamlanmış on iki katlı yol: $k$ topu $n$ kutuya koymanın yollarının sayısı. D farklı (different), I özdeş (identical) demektir; önce toplar için, sonra kutular için. Her hücre onu ispatlayan bölümü gösterir ve bu bölümün dört hücresi boyalıdır. Burada $p_{\le n}(k)$, $k$'nin parçaları en çok $n$ olan bölüntülerinin sayısıdır. Bu sayı, $k$'nin en çok $n$ parçalı bölüntülerinin sayısına da eşittir.
 :::
 
 ## Dört yeni hücre

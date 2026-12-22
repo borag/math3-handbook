@@ -47,7 +47,7 @@ $u$ köşesinden $v$ köşesine giden ve yalnızca verilen yürüyüşün köşe
 ::: lean prop:walk-contains-path
 :::
 
-İspat, yürüyüşün aynı köşeye iki uğrama arasında kalan kısmını keser. Hiçbir köşe iki kez görünmeyene kadar kesmeyi tekrarlayın. @fig:walk-trail-path içindeki $(1, 2, 5, 2, 3)$ yürüyüşünde 2 köşesi 1. ve 3. yerlerde görünür ve kesme $(1, 2, 3)$ yolunu verir.
+İspat, yürüyüşün aynı köşeye iki uğrama arasında kalan kısmını kesip çıkarır. Hiçbir köşe iki kez görünmeyene kadar kesmeyi tekrarlayın. @fig:walk-trail-path içindeki $(1, 2, 5, 2, 3)$ yürüyüşünde 2 köşesi 1. ve 3. yerlerde görünür ve kesme $(1, 2, 3)$ yolunu verir.
 
 Aynı fikir kapalı yürüyüşlerde döngüleri bulur. $(u, v, u)$ gösterdiği gibi, bir kapalı yürüyüşte hiç döngü olmayabilir. Tek uzunluklu kapalı yürüyüş ise farklıdır.
 
@@ -60,7 +60,7 @@ $(v_0, \dots, v_k = v_0)$ kapalı yürüyüşünün uzunluğu $k$ üzerinde [[st
 :::
 
 ::: pitfall pit:conn-walk-length (Uzunluk ayrıtları sayar)
-$k$ uzunluğunda bir yürüyüşün listesinde $k + 1$ eleman vardır. $P_n$ yol çizgesinin $n$ köşesi ve $n - 1$ uzunluğu vardır. Bir yolun adımlarını sayarken köşelerini saymayın.
+$k$ uzunluğunda bir yürüyüşün listesinde $k + 1$ eleman vardır. $P_n$ yol çizgesinin $n$ köşesi vardır ve uzunluğu $n - 1$'dir. Bir yolun adımlarını sayarken köşelerini saymayın.
 :::
 
 ::: check chk:conn-walks

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Üç gömleğiniz ve iki pantolonunuz var. Kaç farklı kombin yapabilirsiniz? Seçimleri @fig:product-tree içindeki gibi bir ağaç olarak çizin. İlk adım bir gömlek seçer, bu yüzden kökten üç dal çıkar. İkinci adım pantolonu seçer, bu yüzden her gömlekten iki dal çıkar. Her kombin, kökten bir yaprağa giden tek bir yoldur ve yapraklar ikişerli üç grup oluşturur. Böylece $3 \cdot 2 = 6$ kombin vardır ve bunu hepsini sıralamadan bilirsiniz.
+Üç gömleğiniz ve iki pantolonunuz var. Kaç farklı kombin yapabilirsiniz? Seçimleri @fig:product-tree içindeki gibi bir ağaç olarak çizin. İlk adım bir gömlek seçer, bu yüzden kökten üç dal çıkar. İkinci adım pantolonu seçer, bu yüzden her gömlekten iki dal çıkar. Her kombin, kökten bir yaprağa giden bir yoldur ve yapraklar ikişerli üç grup oluşturur. Böylece $3 \cdot 2 = 6$ kombin vardır ve bunu hepsini sıralamadan bilirsiniz.
 
 ::: figure fig:product-tree {fig=d1-product-tree width=0.8}
 Bir kombin için seçimlerin ağacı: üç gömlek, sonra iki pantolon. Kökten bir yaprağa giden her yol bir kombindir. Her gömleğin dal sayısı aynıdır, bu yüzden altı yaprak üç eşit grup oluşturur.

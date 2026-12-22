@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:graph-handshake
 1. Derecelerin toplamı $16$'dır, bu yüzden $8$ ayrıt vardır.
-2. Hayır. Derecesi tek olan beş köşe, tek köşelerin sayısının tek olması demektir; bu @thm:odd-degree-even ile çelişir.
+2. Hayır. Derecesi tek olan beş köşe, derecesi tek olan köşelerin sayısının tek olması demektir; bu @thm:odd-degree-even ile çelişir.
 3. $(3, 3, 3, 3)$: 3'ü atınca $(2, 2, 2)$, sonra 2'yi atınca $(1, 1)$, sonra $(0)$ elde edilir. Liste çizgeseldir ve çizge $K_4$'tür. $(3, 3, 1, 1)$: 3'ü atınca $(2, 0, 0)$ elde edilir; sonra 2'yi atın: sonraki iki terim 0'dır ve $-1$ olur. Liste çizgesel değildir.
 :::
 
@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:graph-degrees
 1. $\deg a = 2$, $\deg b = 3$, $\deg c = 3$, $\deg d = 3$, $\deg e = 2$, $\deg f = 1$. Derece dizisi $(3, 3, 3, 2, 2, 1)$'dir; $\delta(G) = 1$ ve $\Delta(G) = 3$.
 2. Toplam $14 = 2 \cdot 7$'dir ve 7 ayrıt vardır.
-3. Tek köşeler $b$, $c$, $d$, $f$'dir: dört tane, yani çift sayıda.
+3. Derecesi tek olan köşeler $b$, $c$, $d$, $f$'dir: dört tane, yani çift sayıda.
 :::
 
 ::: solution exr:graph-complement-count
@@ -124,7 +124,7 @@ $n$ köşeli bir $r$-düzenli çizge varsa @thm:handshake gereğince $nr = 2m$'d
 :::
 
 ::: solution exr:graph-hypercube
-1. Komşu iki kelime bir konumda farklıdır, bu yüzden 1'lerinin sayıları 1 farklıdır ve eşlikleri farklıdır. Dolayısıyla her ayrıt bir çift kelimeyi bir tek kelimeye bağlar.
+1. Komşu iki kelime bir konumda farklıdır, bu yüzden 1'lerinin sayıları 1 farklıdır ve pariteleri farklıdır. Dolayısıyla her ayrıt, 1'lerinin sayısı çift olan bir kelimeyi 1'lerinin sayısı tek olan bir kelimeye bağlar.
 2. $x$ ve $y$ kelimeleri $k \ge 1$ konumda farklı olsun. Bir ortak komşu $x$'ten bir konumda, $y$'den bir konumda farklıdır, bu yüzden $k \le 2$. $k = 1$ ise $x$ ve $y$ iki parçalı bölüntünün farklı taraflarındadır ve bir ortak komşu iki tarafta da bulunurdu, dolayısıyla yoktur. $k = 2$ ise ortak komşular, iki konumdan birinde $x$ ile, ötekinde $y$ ile uyuşan iki kelimedir.
 3. Bir $u, v, w, x$ döngüsünde $u$ ve $w$ iki konumda farklıdır ve $v$ ile $x$ onların iki ortak komşusudur. Dolayısıyla iki konumda farklı her kelime çifti tek bir $C_4$ verir ve her $C_4$, iki köşegeninden ortaya çıkar. Bu tür $2^d \binom{d}{2} / 2$ çift vardır, bu yüzden $Q_d$'nin $2^{d-2} \binom{d}{2}$ tane $C_4$ döngüsü vardır. $Q_3$ için bu, küpün 6 yüzünü verir.
 :::
@@ -136,7 +136,7 @@ $n$ köşeli bir $r$-düzenli çizge varsa @thm:handshake gereğince $nr = 2m$'d
 :::
 
 ::: solution exr:graph-havel-hakimi-compute
-1. Program, terimleri $\{0, \dots, n - 1\}$ kümesinde olan, $n$ uzunluğundaki artmayan listeleri sıralar ve her birine `IsGraphic` uygular. $n = 1, \dots, 9$ için çizgesel listelerin sayıları $1, 2, 4, 11, 31, 102, 342, 1213, 4361$'dir.
+1. Program, terimleri $\{0, \dots, n - 1\}$ kümesinde olan, $n$ uzunluğundaki artmayan listeleri tek tek üretir ve her birine `IsGraphic` uygular. $n = 1, \dots, 9$ için çizgesel listelerin sayıları $1, 2, 4, 11, 31, 102, 342, 1213, 4361$'dir.
 2. Aday sayıları $\binom{2n - 1}{n}$'dir, yani $1, 3, 10, 35, 126, 462, 1716, 6435, 24310$. Toplamı çift olan adaylar $1, 2, 6, 19, 66, 236, 868, 3235, 12190$ tanedir. $n = 9$ için oran $4361 / 12190 \approx 0.36$'dır ve $n$ büyüdükçe azalır.
 3. $n = 4$ için @exr:graph-unlabelled-four alıştırmasındaki 11 çizge, 11 farklı derece dizisine sahiptir: $(0,0,0,0)$, $(1,1,0,0)$, $(1,1,1,1)$, $(2,1,1,0)$, $(2,2,2,0)$, $(3,1,1,1)$, $(2,2,1,1)$, $(2,2,2,2)$, $(3,2,2,1)$, $(3,3,2,2)$ ve $(3,3,3,3)$.
 :::
@@ -146,7 +146,7 @@ $n$ köşeli bir $r$-düzenli çizge varsa @thm:handshake gereğince $nr = 2m$'d
 2. $(3, 3, 3, 3)$ için dört eşitsizlik $3 \le 3$, $6 \le 6$, $9 \le 9$ ve $12 \le 12$ olur. $(4, 4, 4, 1, 1)$ için $k = 2$'de sol taraf $8$, sağ taraf $2 + 2 + 1 + 1 = 6$'dır; dolayısıyla koşul $k = 2$'de sağlanmaz.
 3. İki tarafı $L(k)$ ve $R(k)$ ile gösterin. $\sum d_i$ üzerinden tümevarım kullanırız. Sondaki 0 terimleri daha küçük bir $k$ için hiçbir eşitsizliği değiştirmez, bu yüzden onları çıkarır ve sona yalıtılmış köşeler ekleriz. Hiç terim kalmazsa boş çizge işe yarar. O hâlde $d_n \ge 1$ olsun. $k = 1$ için eşitsizlik $d_1 \le n - 1$ verir, yani $n \ge 2$.
 
-$t$, $t \le n - 1$ ve $d_t = d_1$ olan en büyük indis olsun. $d'$, $d$ dizisinde $d_t$ ve $d_n$'nin 1 azaltılmış hâli olsun. O zaman $d'_1 \ge \dots \ge d'_n$ hâlâ geçerlidir ve $d'$'nin toplamı çifttir. $d'$ dizisinin koşulu sağladığını gösteririz. $d \le k$ ise $\min(d - 1, k) = \min(d, k) - 1$, $d > k$ ise $\min(d - 1, k) = \min(d, k)$ olduğuna dikkat edin.
+$t$, $t \le n - 1$ ve $d_t = d_1$ olan en büyük indis olsun. $d'$, $d$ dizisinin $d_t$ ve $d_n$ terimleri 1 azaltılmış hâli olsun. O zaman $d'_1 \ge \dots \ge d'_n$ hâlâ geçerlidir ve $d'$'nin toplamı çifttir. $d'$ dizisinin koşulu sağladığını gösteririz. $d \le k$ ise $\min(d - 1, k) = \min(d, k) - 1$, $d > k$ ise $\min(d - 1, k) = \min(d, k)$ olduğuna dikkat edin.
 
 $k \ge t$ ise toplamı yalnızca $n$. terim değiştirebileceğinden $L'(k) \le L(k) - 1$ ve $R'(k) \ge R(k) - 1$ olur. $k = n$ ise $L'(n) = L(n) - 2$ ve $R'(n) = R(n)$ olur.
 

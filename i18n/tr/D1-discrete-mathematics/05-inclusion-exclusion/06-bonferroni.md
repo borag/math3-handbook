@@ -57,7 +57,7 @@ Kısmi toplamlar $1000$, $-175$, $303$, $224$ ve $228$ olur; sonuncusu kesin say
 :::
 
 ::: figure fig:ie-bonferroni {fig=d1-bonferroni-bounds width=0.8}
-$[1000]$ içinde 2, 3, 5, 7'nin hiçbirine bölünmeyen sayılar için $\sum_{j \le t} (-1)^j S_j$ kısmi toplamları. Çift $t$ için toplamlar (dolu noktalar), kesikli çizgiyle gösterilen gerçek sayı 228'in üst sınırları, tek $t$ için toplamlar (boş noktalar) ise alt sınırlarıdır.
+$[1000]$ içinde 2, 3, 5, 7'nin hiçbirine bölünmeyen sayılar için $\sum_{j \le t} (-1)^j S_j$ kısmi toplamları. Çift $t$ için toplamlar (dolu noktalar), kesikli çizgiyle gösterilen doğru sonuç 228'in üst sınırları, tek $t$ için toplamlar (boş noktalar) ise alt sınırlarıdır.
 :::
 
 Örnekteki ilk sınırlar zayıftır: $-175$ doğru bir alt sınırdır ama hiçbir şey söylemez. Kısmi toplamlar, düzensiz sıralamalarda olduğu gibi $S_j$ terimleri küçüldüğünde yararlıdır. Orada $S_j = \binom{n}{j} (n - j)! = n!/j!$ olur, dolayısıyla sınırlar $D_n / n!$'in, $\sum_k (-1)^k / k!$ serisinin ardışık herhangi iki kısmi toplamı arasında olduğunu söyler. Her $n \ge 3$ için $t = 2$'de durmak, $[n]$'nin bütün permütasyonlarının en çok yarısının düzensiz sıralama olduğunu, $t = 3$'te durmak da en az üçte birinin düzensiz sıralama olduğunu gösterir.

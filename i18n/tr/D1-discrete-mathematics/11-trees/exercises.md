@@ -25,7 +25,7 @@ Bu çizgelerden hangileri ağaç, hangileri orman, hangileri ikisi de değil? He
 @fig:cut-property içindeki ağırlıklı çizgede $ac$ ayrıtının ağırlığı 7 yerine 12 olsun.
 
 1. Kruskal algoritmasını çalıştırın ve yeni en küçük kapsayan ağacı ve ağırlığını verin.
-2. Diğer ağırlıklar şekildeki gibi kalırsa, $ac$ ayrıtının ağırlığı hangi değerler için en küçük kapsayan ağaçta yer alır?
+2. Diğer ağırlıklar şekildeki gibi kalırsa, $ac$ ayrıtı, ağırlığının hangi değerleri için en küçük kapsayan ağaçta yer alır?
 :::
 
 ::: exercise exr:tree-pruefer-hand {level=1}
@@ -108,7 +108,7 @@ $G$, bütün ağırlıkları birbirinden farklı, bağlantılı ve ağırlıklı
 :::
 
 ::: exercise exr:tree-bottleneck {level=3}
-$T$, bağlantılı ve ağırlıklı bir $G$ çizgesinin en küçük kapsayan ağacı olsun. Bir $P$ yolu için $\max P$, $P$'nin ayrıtlarının en büyük ağırlığı olsun.
+$T$, bağlantılı ve ağırlıklı bir $G$ çizgesinin bir en küçük kapsayan ağacı olsun. Bir $P$ yolu için $\max P$, $P$'nin ayrıtlarının en büyük ağırlığı olsun.
 
 1. Her $u$ ve $v$ köşe çifti için, $T$ içindeki $u$'dan $v$'ye giden $P$ yolunun, $G$ içindeki $u$'dan $v$'ye giden bütün yollar arasında en küçük $\max P$ değerine sahip olduğunu gösterin.
 2. En küçük darboğaz kapsayan ağacı, en ağır ayrıtı olabildiğince hafif olan kapsayan ağaçtır. Her en küçük kapsayan ağacın böyle bir ağaç olduğunu gösterin ve en küçük kapsayan ağaç olmayan bir en küçük darboğaz kapsayan ağacı örneği verin.

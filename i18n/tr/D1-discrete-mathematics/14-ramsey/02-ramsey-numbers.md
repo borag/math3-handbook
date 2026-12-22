@@ -22,7 +22,7 @@ $K_{a + b}$'nin ayrıtlarının bir boyamasını ve bir $v$ köşesini alın. $A
 $|A| \ge a$ olsun. $A$'nın içindeki ayrıtlar kırmızı bir $K_{s-1}$ ya da mavi bir $K_t$ içerir. Mavi bir $K_t$ istediğimiz şeydir. $A$ içindeki kırmızı bir $K_{s-1}$, $v$ ile birlikte kırmızı bir $K_s$ olur, çünkü $v$'den $A$'ya giden her ayrıt kırmızıdır. $|B| \ge b$ durumu, renkler yer değiştirerek aynıdır: $B$ içindeki mavi bir $K_{t-1}$ ve $v$, mavi bir $K_t$ oluşturur.
 :::
 
-@fig:ramsey-recursion bu ayırmayı gösteriyor. @thm:r33 ispatı, bu lemmanın $s = t = 3$ ve $a = b = 3$ için halidir: $K_3$ $(2, 3)$ özelliğine sahiptir, çünkü bir üçgenin boyamasında kırmızı bir ayrıt vardır ya da üçgen mavidir.
+@fig:ramsey-recursion bu ayırmayı gösteriyor. @thm:r33 ispatı, bu lemmanın $s = t = 3$ ve $a = b = 3$ için hâlidir: $K_3$ $(2, 3)$ özelliğine sahiptir, çünkü bir üçgenin boyamasında kırmızı bir ayrıt vardır ya da üçgen mavidir.
 
 ::: figure fig:ramsey-recursion {fig=d1-ramsey-recursion width=0.85}
 @lem:ram-split ispatındaki ayırma. $v$'den çıkan kırmızı ayrıtlar $A$ kümesine, mavi ayrıtlar $B$ kümesine gider. $A$ kırmızı bir $K_{s-1}$ içeriyorsa $v$ onu kırmızı bir $K_s$'ye tamamlar. $B$ mavi bir $K_{t-1}$ içeriyorsa $v$ onu mavi bir $K_t$'ye tamamlar.

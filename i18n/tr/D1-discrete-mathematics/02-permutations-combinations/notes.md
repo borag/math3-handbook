@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Seçimlerin sayılması, kombinatoriğin en eski sonuçlarından biridir. Hindistan'daki yazarlar, Avrupa'dan çok yüzyıl önce tatları ve kokuları karıştırmanın yollarını ve bir dizenin uzun ve kısa hecelerinin dizilişlerini saymıştı. On ikinci yüzyılda Bhaskara II, bu bölümün ispatladığı sıralama ve seçim kurallarını verdi. 1321'de Levi ben Gerson, $n!$, $n^{\underline{k}}$ ve $\binom{n}{k}$ formüllerini tümevarıma yakın bir akıl yürütmeyle ispatladı. [@knuth2011, Kısım 7.2.1.7] bu tarihi ayrıntılı olarak anlatır.
+Seçimlerin sayılması, kombinatoriğin en eski sonuçlarından biridir. Hindistan'daki yazarlar, Avrupa'dan çok yüzyıl önce tatları ve kokuları karıştırmanın yollarını ve bir dizenin uzun ve kısa hecelerinin dizilişlerini saymıştı. On ikinci yüzyılda Bhaskara II, bu bölümün ispatladığı dizilim ve seçim kurallarını verdi. 1321'de Levi ben Gerson, $n!$, $n^{\underline{k}}$ ve $\binom{n}{k}$ formüllerini tümevarıma yakın bir akıl yürütmeyle ispatladı. [@knuth2011, Kısım 7.2.1.7] bu tarihi ayrıntılı olarak anlatır.
 
 @alg:next-permutation içindeki, sözlük sırasında bir sonraki permütasyonu bulan kural, on dördüncü yüzyıl Hindistan'ında Narayana Pandita'ya dayanır ve birçok kez yeniden bulunmuştur [@knuth2011, Kısım 7.2.1.2]. B. R. Heap yöntemini 1963'te yayımladı [@heap1963]. Bu yöntem, bir permütasyondan ötekine en az işlemle geçerek bütün permütasyonları gerektiren programlar içindi.
 

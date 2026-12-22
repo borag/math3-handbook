@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ramsey teorisi yalnızca çizgelerle ilgili değildir. 1916'da I. Schur, $x^m + y^m = z^m$ denklemini bir $p$ asalı modülünde inceledi [@schur1916]. Bu çalışmanın sırasında pozitif tam sayılarda $x + y = z$ denklemi hakkında bir önerme ispatladı. O zaman Ramsey teoremi bilinmiyordu ama bugün bu teorem kısa bir ispat verir.
+Ramsey teorisi yalnızca çizgelerle ilgili değildir. 1916'da I. Schur, $x^m + y^m = z^m$ denklemini bir $p$ asalı modülünde inceledi [@schur1916]. Bu çalışma sırasında pozitif tam sayılarda $x + y = z$ denklemi hakkında bir önerme ispatladı. O zaman Ramsey teoremi bilinmiyordu ama bugün bu teorem kısa bir ispat verir.
 
 ## Toplamsız kümeler
 
@@ -47,7 +47,7 @@ $1, \dots, 13$ sayıları üç renkte, her sınıf toplamsız: $\{1, 4, 10, 13\}
 $\{5, 6, 7, 8, 9\}$ sınıfında her toplam en az 10'dur, bu yüzden sınıf toplamsızdır. $\{1, 4, 10, 13\}$ sınıfında iki elemanın farkları $3$, $9$, $12$, $6$, $9$ ve $3$'tür; elemanların iki katları $2$, $8$, $20$ ve $26$'dır. Bunların hiçbiri sınıfın içinde değildir, bu yüzden sınıftaki hiçbir $x + y$ toplamı sınıfın başka bir elemanına eşit değildir. $\{2, 3, 11, 12\}$ sınıfının farkları $1$, $9$, $10$, $8$, $9$, $1$'dir ve iki katları $4$, $6$, $22$, $24$'tür; yine hiçbiri sınıfın içinde değildir.
 :::
 
-Sonraki değerler, L. D. Baumert'in 1965'te bir bilgisayarla bulduğu $S(4) = 44$ ve $S(5) = 160$'tır. M. Heule, $S(5) = 160$ değerini 2017'de bir SAT çözücüyle, 14 yıllık işlemci süresi tutan bir hesaplamayla ispatladı [@heule2018]. $S(6)$ değeri bilinmiyor.
+Sonraki değerler $S(4) = 44$ ve $S(5) = 160$'tır. $S(4)$ değerini L. D. Baumert 1965'te bir bilgisayarla buldu. M. Heule, $S(5) = 160$ değerini 2017'de bir SAT çözücüyle, 14 yıllık işlemci süresi tutan bir hesaplamayla ispatladı [@heule2018]. $S(6)$ değeri bilinmiyor.
 
 Schur teoremini denkliklerde kullandı. Her $m$ için ve yeterince büyük her $p$ asalı için, $x^m + y^m \equiv z^m \pmod p$ denkliğinin, $x$, $y$, $z$ sayıları $p$ ile bölünmeyecek biçimde bir çözümü olduğunu ispatladı. Böylece Fermat denklemi $x^m + y^m = z^m$, tek bir asal modülünde çalışarak dışlanamaz.
 

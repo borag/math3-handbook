@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Elinde bir yumak ip olan bir labirentteki kişi, önceki kısımdaki dalgadan başka bir strateji kullanır. Kullanmadığı bir koridor bulduğu sürece ilerler. Sıkıştığında ipi izleyerek yeni bir koridoru olan son yere döner. Buna **derinlik öncelikli arama** (depth-first search) denir. Genişlik öncelikli arama ile aynı köşeleri bulur. Ama ağacı, öbür ağacın sahip olmadığı bir özelliğe sahiptir ve bu özellik bir çizgenin zayıf ayrıtlarını bulmayı sağlar.
+Bir labirentte elinde bir yumak ip olan kişi, önceki kısımdaki dalgadan başka bir strateji kullanır. Kullanmadığı bir koridor bulduğu sürece ilerler. Sıkıştığında ipi izleyerek yeni bir koridoru olan son yere döner. Buna **derinlik öncelikli arama** (depth-first search) denir. Genişlik öncelikli arama ile aynı köşeleri bulur. Ama ağacı, öbür ağacın sahip olmadığı bir özelliğe sahiptir ve bu özellik bir çizgenin zayıf ayrıtlarını bulmayı sağlar.
 
 ## Arama
 
@@ -34,7 +34,7 @@ visit = func(u int) {
 visit(s)
 ```
 
-$\mathrm{visit}(v)$ çağrısı, daha önce görülmemiş köşeler üzerinden ulaşabildiği her köşe görülene kadar bitmez. Sonra $u$ köşesindeki döngü bir sonraki komşuyla devam eder. Arama her köşeyi bir kez işaretler ve her komşuluk listesini bir kez okur. Bu yüzden çalışma süresi, genişlik öncelikli aramada olduğu gibi $n + m$ ile orantılıdır. Arama, $s$ köşesinden erişilebilen köşeleri tam olarak bulur, dolayısıyla bileşenleri de bulur.
+$\mathrm{visit}(v)$ çağrısı, daha önce görülmemiş köşeler üzerinden ulaşabildiği her köşe görülene kadar bitmez. Sonra $u$ köşesindeki döngü bir sonraki komşuyla devam eder. Arama her köşeyi bir kez işaretler ve her komşuluk listesini bir kez okur. Bu yüzden çalışma süresi, genişlik öncelikli aramada olduğu gibi $n + m$ ile orantılıdır. Arama tam olarak $s$ köşesinden erişilebilen köşeleri bulur, dolayısıyla bileşenleri de bulur.
 
 $v\,\mathrm{parent}(v)$ ağaç ayrıtları [derinlik öncelikli ağaç]{.idx}ı oluşturur. Bu ağacı, @fig:dfs-tree içindeki gibi $s$ üstte ve her köşe ebeveyninin altında olacak şekilde çizeriz. $a$ köşesi, $v$ köşesinden $s$ köşesine ebeveynler boyunca çıkan yolun üzerindeyse $a$, $v$'nin bir [ata]{.idx}sıdır. $\mathrm{visit}(a)$ çağrısının işaretlediği köşeler, $a$ ve onun altındaki köşelerdir. Bunlar $a$'nın [torun]{.idx}larıdır.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hall teoremi iki parçalı çizgelerle ilgilidir. Genel bir çizgede mükemmel eşlemenin önündeki engeller tek bileşenlerden gelir. Bir $H$ çizgesi için $\operatorname{odd}(H)$, $H$'nin köşe sayısı tek olan bileşenlerinin sayısı olsun. $G$'nin köşelerinden oluşan bir $S$ kümesi için $G - S$ çizgesi, $S$'nin köşeleri ve bu köşelerin ayrıtları çıkarılmış $G$'dir.
+Hall teoremi iki parçalı çizgelerle ilgilidir. Genel bir çizgede mükemmel eşlemenin önündeki engeller tek bileşenlerden, yani köşe sayısı tek olan bileşenlerden gelir. Bir $H$ çizgesi için $\operatorname{odd}(H)$, $H$'nin köşe sayısı tek olan bileşenlerinin sayısı olsun. $G$'nin köşelerinden oluşan bir $S$ kümesi için $G - S$ çizgesi, $S$'nin köşeleri ve bu köşelerin ayrıtları çıkarılmış $G$'dir.
 
 ## Tutte koşulu
 

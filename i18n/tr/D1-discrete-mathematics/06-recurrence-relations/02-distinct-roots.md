@@ -55,7 +55,7 @@ $r \ne 0$ olsun. $(r^n)$ dizisi, ancak ve ancak $p(r) = 0$ ise karakteristik pol
 Yukarıdaki hesaba göre kural $n$'de $r^{n-k} p(r)$ farkıyla bozulur ve $r^{n-k} \ne 0$ olur.
 :::
 
-Demek ki $2^n$ ve $3^n$, $a_n = 5a_{n-1} - 6a_{n-2}$ bağıntısının çözümleridir ve @prop:rec-solutions gereğince her $b_1$ ve $b_2$ sayısı için $b_1 2^n + b_2 3^n$ de bir çözümdür. Bunlar bütün çözümler midir? Evet; nedeni, bunların her iki başlangıç değerine uyacak kadar çok olmasıdır.
+Demek ki $2^n$ ve $3^n$, $a_n = 5a_{n-1} - 6a_{n-2}$ bağıntısının çözümleridir ve @prop:rec-solutions gereğince her $b_1$ ve $b_2$ sayısı için $b_1 2^n + b_2 3^n$ de bir çözümdür. Bunlar bütün çözümler midir? Evet; nedeni, bunların herhangi iki başlangıç değerine uyacak kadar çok olmasıdır.
 
 ## Teorem
 

@@ -34,7 +34,7 @@ Bu, Bölüm 1'deki @prop:cnt-even-odd önermesidir: boş olmayan bir kümenin el
 $x = 2$ koyun: $\sum_k \binom{n}{k} 2^k = 3^n$. Bir sayım bunu açıklar. Sağ taraf, $a, b, c$ harfleriyle yazılan $n$ uzunluğundaki kelimeleri sayar. Kelimeleri, $a$ içermeyen yerlerin kümesi $S$'ye göre ayırın. $k$ yerli bir $S$ kümesi $2^k$ kelime verir; bu yerlerin her birini $b$ ya da $c$ ile doldurmanın her yolu bir kelimedir. Böyle kümelerden de $\binom{n}{k}$ tane vardır.
 :::
 
-Bir satırın bir kısmının alterne toplamı 0 değildir ama kapalı bir biçimi vardır.
+Bir satırın bir parçasının alterne toplamı 0 değildir ama kapalı bir biçimi vardır.
 
 ::: proposition prop:bin-partial-alternating (Kısmi alterne toplamlar)
 $n \ge 1$ ve $m \ge 0$ için,

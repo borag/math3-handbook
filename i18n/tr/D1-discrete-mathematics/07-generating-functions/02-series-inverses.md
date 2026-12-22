@@ -23,7 +23,7 @@ $$ (1 - cx) \sum_{n \ge 0} c^n x^n = 1 . $$
 ::: lean thm:geometric-series-formal
 :::
 
-Sonlu toplamlarla bu, okuldan bilinen $(1 - c)(1 + c + \dots + c^{n-1}) = 1 - c^n$ formülüdür. Formal dünyada $c^n x^n$ terimi $x$'in gittikçe daha yüksek kuvvetlerine kayar ve hiçbir sabit katsayıda görünmez. Bu yüzden sağ taraf tam olarak 1'dir.
+Sonlu toplamlarla bu, okuldan bilinen $(1 - c)(1 + c + \dots + c^{n-1}) = 1 - c^n$ formülüdür. Formal dünyada $c^n x^n$ terimi $x$'in gittikçe daha yüksek kuvvetlerine kayar ve sabitlenmiş hiçbir katsayıda görünmez. Bu yüzden sağ taraf tam olarak 1'dir.
 
 ## Tersler
 
@@ -83,7 +83,7 @@ Geometrik seri, yerine koymalar, $x^m$ ile kaydırma ve türev birçok kesrin se
 Son satır geçerlidir, çünkü $A(x) \cdot \sum x^j$ içinde $x^n$'nin katsayısı $\sum_{k \le n} a_k \cdot 1$'dir. Bu satır, bir sonraki örnekte olduğu gibi, toplamları çarpımlara çevirir.
 
 ::: example ex:gf-sum-integers ($1 + 2 + \dots + n$ toplamı)
-$a_n = n$ dizisinin üreteç fonksiyonu $\frac{x}{(1 - x)^2}$'dir. O hâlde $s_n = 0 + 1 + \dots + n$ kısmi toplamlarının üreteç fonksiyonu $\frac{x}{(1 - x)^3}$ olur. @eq:gf-negative-powers içinde $k = 3$ alınırsa, bunun $x^n$ katsayısı $\frac{1}{(1 - x)^3}$ içindeki $x^{n-1}$ katsayısıdır, yani $\binom{n + 1}{2} = \frac{n(n + 1)}{2}$. @fig:gf-convolution içindeki resim aynı toplamları, indeks bir kaydırılmış olarak, bir kez daha gösterir.
+$a_n = n$ dizisinin üreteç fonksiyonu $\frac{x}{(1 - x)^2}$'dir. O hâlde $s_n = 0 + 1 + \dots + n$ kısmi toplamlarının üreteç fonksiyonu $\frac{x}{(1 - x)^3}$ olur. @eq:gf-negative-powers içinde $k = 3$ alınırsa, bunun $x^n$ katsayısı $\frac{1}{(1 - x)^3}$ içindeki $x^{n-1}$ katsayısıdır, yani $\binom{n + 1}{2} = \frac{n(n + 1)}{2}$. @fig:gf-convolution içindeki resim aynı toplamları, indis bir kaydırılmış olarak, bir kez daha gösterir.
 :::
 
 ::: check chk:gf-inverses

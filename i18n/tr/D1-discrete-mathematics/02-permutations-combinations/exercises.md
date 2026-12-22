@@ -123,7 +123,7 @@ $$ \frac{1}{n} \sum_{r = 0}^{n - 1} \operatorname{fix}(r) . $$
 ## Konuşalım
 
 - $26^3$ ile $26 \cdot 25 \cdot 24$ arasındaki farkı, örnek olarak bir kilit kodunu ve bir podyumu kullanarak bir arkadaşınıza açıklayın.
-- @thm:count-combinations ispatı $k!$ ile bölüyor, Kısım 3'teki zarlar ise bölmenin başarısız olabileceğini gösteriyor. İki durumun neleri ortak taşıdığını ve nerede ayrıldığını tartışın.
+- @thm:count-combinations ispatı $k!$ ile bölüyor, Kısım 3'teki zarlar ise bölmenin başarısız olabileceğini gösteriyor. İki durumun ortak yanlarını ve nerede ayrıldıklarını tartışın.
 - @fig:twelvefold-way içinden bir hücre seçin ve günlük hayattan o hücreye düşen bir problem uydurun. Bir arkadaşınızdan hücreyi bulmasını isteyin.
 - $\binom{n}{k} = n! / (k! \, (n-k)!)$ formülü mü, yoksa Pascal kuralı mı $\binom{n}{k}$ için daha iyi bir tanımdır? Her birinin neyi kolaylaştırdığını tartışın.
 - Permütasyonların sayısını bir formül verse bile, bütün permütasyonları listeleyen bir programın neden yararlı olduğunu tartışın.

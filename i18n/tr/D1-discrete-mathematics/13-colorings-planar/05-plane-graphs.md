@@ -70,7 +70,7 @@ Demek ki yüz sayısı çizime bağlı değildir: bağlantılı bir düzlemsel �
 ::: example ex:col-euler-examples (Örneklerde Euler formülü)
 1. $v$ köşeli bir ağacın $e = v - 1$ ayrıtı ve bir yüzü vardır: $v - (v - 1) + 1 = 2$.
 2. Çokgen olarak çizilen $C_n$ döngüsünün iç ve dış olmak üzere iki yüzü vardır: $n - n + 2 = 2$.
-3. $K_4$'ün, içinde bir köşe olan üçgen olarak çizimi, her birinin uzunluğu 3 olan 4 yüzü vardır: $4 - 6 + 4 = 2$.
+3. $K_4$'ün, içinde bir köşe olan üçgen olarak çiziminin, her birinin uzunluğu 3 olan 4 yüzü vardır: $4 - 6 + 4 = 2$.
 :::
 
 ::: pitfall pit:col-euler-connected (Euler formülü bağlantılı bir çizge ister)

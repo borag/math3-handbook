@@ -23,7 +23,7 @@ Daha genel olarak her $j \ge 0$ için $(1 + x)^{p^j} \equiv 1 + x^{p^j} \pmod{p}
 :::
 
 ::: proof
-$0 < k < p$ olsun. @eq:bin-factorial-formula gereğince $\binom{p}{k}\,k!\,(p-k)! = p!$ olur ve $p$, $p!$ sayısını böler. $k!$ ve $(p-k)!$ içindeki bütün çarpanlar $p$'den küçüktür, bu yüzden Öklid lemması gereğince $p$ bunların hiçbirini bölmez ve dolayısıyla $p$, $k!\,(p-k)!$ sayısını bölmez. Öklid lemması yine gereğince $p$, $\binom{p}{k}$ sayısını böler. Şimdi @prop:bin-expansion, $(1 + x)^p \equiv 1 + x^p$ sonucunu verir, çünkü ortadaki bütün katsayılar $p$ modülünde $0$'dır.
+$0 < k < p$ olsun. @eq:bin-factorial-formula gereğince $\binom{p}{k}\,k!\,(p-k)! = p!$ olur ve $p$, $p!$ sayısını böler. $k!$ ve $(p-k)!$ içindeki bütün çarpanlar $p$'den küçüktür, bu yüzden Öklid lemması gereğince $p$ bunların hiçbirini bölmez ve dolayısıyla $p$, $k!\,(p-k)!$ sayısını bölmez. Yine Öklid lemması gereğince $p$, $\binom{p}{k}$ sayısını böler. Şimdi @prop:bin-expansion, $(1 + x)^p \equiv 1 + x^p$ sonucunu verir, çünkü ortadaki bütün katsayılar $p$ modülünde $0$'dır.
 
 Genel durum için $j$ üzerinden tümevarım kullanın; $j = 0$ durumu $1 + x \equiv 1 + x$ olur. $(1 + x)^{p^j} \equiv 1 + x^{p^j}$ ise iki tarafın $p$. kuvvetini almak denkliği korur ve yukarıda ispatlanan $j = 1$ durumu, $x$ yerine $x^{p^j}$ konarak şunu verir:
 $$ (1 + x)^{p^{j+1}} = \bigl((1 + x)^{p^j}\bigr)^p \equiv \bigl(1 + x^{p^j}\bigr)^p \equiv 1 + x^{p^{j+1}} \pmod{p} . $$

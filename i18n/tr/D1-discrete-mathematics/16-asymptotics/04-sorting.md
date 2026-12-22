@@ -108,7 +108,7 @@ Kesin en kötü durum $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rce
 Karşılaştırma sayıları sürenin büyümesini öngörür. @fig:timing-plot bu öngörüyü sınar. İki Go fonksiyonunu sunucumuzda 1000 ile 128 000 eleman arasındaki rastgele sayı listelerinde çalıştırdık ve beş çalıştırmanın en küçük süresini aldık. Her iki yönde logaritmik bir ölçekte $C n^e$ süresi, eğimi $e$ olan bir doğru olur, çünkü $\log t = \log C + e \log n$.
 
 ::: figure fig:timing-plot {fig=d1-timing-plot width=0.9}
-Uzunluğu $n$ olan rastgele listelerde eklemeli sıralamanın (kareler) ve birleştirmeli sıralamanın (noktalar) ölçülen süreleri, her iki yönde logaritmik bir ölçekte. Gri doğrular, en büyük ölçüme uydurulmuş $c n^2$ ve $c' n \log_2 n$ fonksiyonlarıdır. Uydurulan eğimler 2.09 ve 0.98'dir.
+Uzunluğu $n$ olan rastgele listelerde eklemeli sıralamanın (kareler) ve birleştirmeli sıralamanın (noktalar) ölçülen süreleri, her iki yönde logaritmik bir ölçekte. Gri çizgiler, en büyük ölçüme uydurulmuş $c n^2$ ve $c' n \log_2 n$ fonksiyonlarıdır. Uydurulan eğimler 2.09 ve 0.98'dir.
 :::
 
 Eklemeli sıralama için eğim, $\Theta(n^2)$ sayımının öngördüğü gibi 2'ye yakındır. Birleştirmeli sıralama 1'e yakın bir eğim verir. $\log_2 n$ çarpanı bu aralıkta 10'dan 17'ye çıkar; bu, bir eğimde görülemeyecek kadar yavaş bir büyümedir. Ayrıca sunucudaki başka programlar kısa çalıştırmaları bozar. $n = 128\,000$ için eklemeli sıralama 3.9 saniye, birleştirmeli sıralama 0.06 saniye sürdü. Bir milyon eleman için birleştirmeli sıralama 0.42 saniye, eklemeli sıralama 6 dakika 54 saniye sürdü.

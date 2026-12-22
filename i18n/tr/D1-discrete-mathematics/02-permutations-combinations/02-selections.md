@@ -26,7 +26,7 @@ $W$, $A$'nın $k$-dizilimlerinin kümesi olsun. $R \subseteq W \times \binom{A}{
 
 Her $w$ diziliminin tek bir harf kümesi vardır ve $w$'nin harfleri birbirinden farklı olduğu için bu kümenin $k$ elemanı vardır. Yani her satır toplamı 1'dir ve @thm:count-injections gereğince $\lvert R \rvert = \lvert W \rvert = n^{\underline{k}}$ olur.
 
-$k$ elemanlı bir $S$ alt kümesini sabitleyin. Harf kümesi $S$ olan dizilimler, $S$ üzerinde uzunluğu $k$ olan ve bütün harfleri farklı olan kelimelerdir, yani kelime olarak yazılmış $S$'nin permütasyonlarıdır. @thm:count-permutations gereğince bunlardan $k!$ tane vardır. Yani her sütun toplamı $k!$'dir ve $\lvert R \rvert = k! \cdot \bigl\lvert \binom{A}{k} \bigr\rvert$ olur.
+$k$ elemanlı bir $S$ alt kümesini sabitleyin. Harf kümesi $S$ olan dizilimler, $S$ üzerinde uzunluğu $k$ olan ve bütün harfleri farklı olan kelimelerdir, yani $S$'nin kelime olarak yazılmış permütasyonlarıdır. @thm:count-permutations gereğince bunlardan $k!$ tane vardır. Yani her sütun toplamı $k!$'dir ve $\lvert R \rvert = k! \cdot \bigl\lvert \binom{A}{k} \bigr\rvert$ olur.
 
 İki sayım eşittir, dolayısıyla $\bigl\lvert \binom{A}{k} \bigr\rvert = n^{\underline{k}} / k!$ bulunur. Son olarak $n^{\underline{k}} \cdot (n - k)! = n!$ olur, çünkü $n (n-1) \cdots (n - k + 1)$ çarpımı $(n - k)(n - k - 1) \cdots 1$ ile devam eder.
 :::
@@ -71,11 +71,11 @@ Bir yolu adımlarının kelimesi olarak kaydedin: $\{\mathrm{E}, \mathrm{N}\}$ �
 @fig:lattice-paths içindeki (b) resmi saymanın başka bir yolunu gösterir. $(i, j)$ noktasına giden bir yol ya $(i - 1, j)$ noktasından ya da $(i, j - 1)$ noktasından gelir ve bu iki tür yol ayrıktır. Bu yüzden toplama ilkesi, $(i, j)$ noktasındaki sayıyı solundaki ve altındaki sayıların toplamı olarak verir. Bu, yan yatırılmış Pascal kuralıdır ve Bölüm 3 bu fikri izler.
 
 ::: example ex:sel-paths-through (Bir noktadan geçen yollar)
-Bir şehir ızgarasında $(0, 0)$ noktasından $(5, 3)$ noktasına en kısa yoldan yürümek bir kafes yoludur, bu yüzden $\binom{8}{3} = 56$ yürüyüş vardır. $(2, 1)$ noktasındaki kafeden geçen bir yürüyüş, kafeye kadar bir yürüyüşü ve ardından kafeden $(5, 3)$ noktasına bir yürüyüşü içerir. İkinci kısım 3 adım E ve 2 adım N içeren bir yoldur. Çarpma ilkesi, kafeden geçen $\binom{3}{1} \binom{5}{2} = 3 \cdot 10 = 30$ yürüyüş verir. Kafeden geçmeyen yürüyüş sayısı $56 - 30 = 26$'dır.
+Bir şehir ızgarasında $(0, 0)$ noktasından $(5, 3)$ noktasına en kısa yoldan yürümek bir kafes yoludur, bu yüzden $\binom{8}{3} = 56$ yürüyüş vardır. $(2, 1)$ noktasındaki kafeden geçen bir yürüyüş, kafeye kadar bir yürüyüşü ve ardından kafeden $(5, 3)$ noktasına bir yürüyüşü içerir. İkinci parça 3 adım E ve 2 adım N içeren bir yoldur. Çarpma ilkesi, kafeden geçen $\binom{3}{1} \binom{5}{2} = 3 \cdot 10 = 30$ yürüyüş verir. Kafeden geçmeyen yürüyüş sayısı $56 - 30 = 26$'dır.
 :::
 
 ::: pitfall pit:sel-order-or-not (Sıra önemli mi?)
-“Seçmek”, “ayırmak” ve “almak” sözcükleri sıranın önemli olup olmadığını söylemez. Aynı üyelere sahip ama farklı sırada olan iki sonucun aynı sonuç olup olmadığını sorun. 3 kişilik bir komite: aynı sonuç, yani $\binom{n}{3}$. Bir başkan, bir sekreter ve bir sayman: farklı sonuçlar, yani $n^{\underline{3}}$. Bazı roller adlandırılmış, diğerleri adlandırılmamışsa, başkanlı bir komitede olduğu gibi, iki kısma çarpma ilkesini uygulayın.
+“Seçmek”, “ayırmak” ve “almak” sözcükleri sıranın önemli olup olmadığını söylemez. Aynı üyelere sahip ama farklı sırada olan iki sonucun aynı sonuç olup olmadığını sorun. 3 kişilik bir komite: aynı sonuç, yani $\binom{n}{3}$. Bir başkan, bir sekreter ve bir sayman: farklı sonuçlar, yani $n^{\underline{3}}$. Bazı roller adlandırılmış, diğerleri adlandırılmamışsa, başkanlı bir komitede olduğu gibi, iki parçaya çarpma ilkesini uygulayın.
 :::
 
 ::: check chk:sel-selections

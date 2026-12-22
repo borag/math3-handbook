@@ -22,7 +22,7 @@ $A \mapsto \mathbb{P}(A \mid B)$ fonksiyonu da $\Omega$ üzerinde bir olasılık
 Tanımı $\mathbb{P}(B)$ ile çarparsanız $\mathbb{P}(A \cap B) = \mathbb{P}(B) \, \mathbb{P}(A \mid B)$ çarpma kuralını elde edersiniz. Bu kural, art arda iki olayın olasılığını hesaplar: önce birinci olay, sonra birincisi verildiğinde ikinci olay. @fig:conditional-tree içindeki resimde olduğu gibi bir olasılık ağacı bu kuralı çizer.
 
 ::: figure fig:conditional-tree {fig=d1-conditional-tree width=0.85}
-3 kırmızı ve 2 mavi top bulunan bir torbadan geri koymadan yapılan iki çekiliş için bir olasılık ağacı. Her ayrıt, üstündeki yol verildiğinde bir koşullu olasılık taşır. Bir yaprağın olasılığı, yolu boyunca olasılıkların çarpımıdır ve dört yaprağın olasılıklarının toplamı 1'dir. İkinci top işaretli iki yaprakta kırmızıdır; bunların toplamı $6/20 + 6/20 = 3/5$'tir.
+3 kırmızı ve 2 mavi top bulunan bir torbadan geri koymadan yapılan iki çekiliş için bir olasılık ağacı. Her ayrıtın üzerinde, yukarısındaki yol verildiğinde geçerli olan koşullu olasılık yazılıdır. Bir yaprağın olasılığı, yolu boyunca olasılıkların çarpımıdır ve dört yaprağın olasılıklarının toplamı 1'dir. İkinci top işaretli iki yaprakta kırmızıdır; bunların toplamı $6/20 + 6/20 = 3/5$'tir.
 :::
 
 ## Toplam olasılık kuralı

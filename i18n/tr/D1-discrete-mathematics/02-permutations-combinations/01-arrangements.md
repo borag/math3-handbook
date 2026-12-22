@@ -68,13 +68,13 @@ Girdi: bir $a_1 a_2 \cdots a_n$ permütasyonu.
 
 1. $a_i < a_{i+1}$ olacak şekilde en büyük $i$'yi bulun. Böyle bir $i$ yoksa permütasyon $n \cdots 21$'dir, yani sonuncusudur: durun.
 2. $a_j > a_i$ olacak şekilde en büyük $j$'yi bulun.
-3. $a_i$ ile $a_j$'yi değiştirin.
+3. $a_i$ ile $a_j$'nin yerini değiştirin.
 4. $a_{i+1}, \dots, a_n$ elemanlarının sırasını ters çevirin.
 :::
 
 2431 için adım 1, $i = 1$'i bulur, çünkü $2 < 4$ ve 431 kuyruğu azalandır. Adım 2, 2'den büyük son eleman olan $a_3 = 3$'ü bulur. Değiştirme 3421 verir ve kuyruğun ters çevrilmesi 3124 verir. Sözlük sırasında 2431 ile 3124 arasında hiçbir permütasyon yoktur: 2 ile başlayan permütasyonlar, bunların en büyüğü olan 2431'de biter ve 3124, 3 ile başlayanların en küçüğüdür.
 
-Bu örnekteki akıl yürütme, kuralın her permütasyon için doğru olduğunu gösterir. $a_{i+1} \cdots a_n$ kuyruğu azalandır, yani harflerinin en büyük dizilimidir ve $a_1 \cdots a_i$ başlangıcı değişmek zorundadır. En küçük değişiklik, $i$. yere kuyruğun bir sonraki büyük harfini koyar ve geri kalanı artan sırada, yani en küçük dizilimle dizer. $a_i$ ile $a_j$'yi değiştirmek kuyruğu azalan bırakır, bu yüzden onu ters çevirmek artan yapar.
+Bu örnekteki akıl yürütme, kuralın her permütasyon için doğru olduğunu gösterir. $a_{i+1} \cdots a_n$ kuyruğu azalandır, yani harflerinin en büyük dizilimidir ve $a_1 \cdots a_i$ başlangıcı değişmek zorundadır. En küçük değişiklik, $i$. yere kuyruğun bir sonraki büyük harfini koyar ve geri kalanı artan sırada, yani en küçük dizilimle dizer. $a_i$ ile $a_j$'nin yerini değiştirmek kuyruğu azalan bırakır, bu yüzden onu ters çevirmek artan yapar.
 
 ```go file=examples/D1/permutations/permutations.go region=next
 n := len(a)

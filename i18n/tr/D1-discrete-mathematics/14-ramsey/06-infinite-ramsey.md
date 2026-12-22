@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Sonsuz teorem
 
-$K_{\mathbb{N}}$, köşe kümesi $\mathbb{N}$ olan tam çizge olsun: her iki doğal sayı bir ayrıtla birleştirilir. Ayrıtlarını kırmızı ve maviyle boyayın.
+$K_{\mathbb{N}}$, köşe kümesi $\mathbb{N}$ olan tam çizge olsun: herhangi iki doğal sayı bir ayrıtla birleştirilir. Ayrıtlarını kırmızı ve maviyle boyayın.
 
 ::: proposition prop:ramsey-infinite-pairs (İkililer için sonsuz Ramsey teoremi)
 $K_{\mathbb{N}}$ çizgesinin ayrıtlarının iki renkle her boyaması için, $H$ elemanları arasındaki bütün ayrıtların aynı renkte olduğu sonsuz bir $H \subseteq \mathbb{N}$ kümesi vardır.
@@ -27,16 +27,16 @@ $i \ge 1$ adımında $X_{i-1}$ kümesi sonsuzdur. $v_i$, bu kümenin en küçük
 @fig:infinite-ramsey ispatın ilk adımlarını gösteriyor. Seçilen her köşe, ayrımın sonsuz kalan tarafını alır ve o tarafın rengini üstlenir.
 
 ::: figure fig:infinite-ramsey {fig=d1-infinite-ramsey width=0.95}
-İspatın ilk dört adımı: $0, \dots, 27$ sayılarının ikililerinin rastgele bir boyaması için, sonsuz parça yerine daha büyük parça alınmıştır. $v_i$ köşesi $X_{i-1}$ kümesinin en küçük elemanıdır ve $X_i$, $X_{i-1} \setminus \{v_i\}$ kümesinin $v_i$'ye tek bir $c_i$ renginde ayrıtlarla bağlı sonsuz parçasıdır. $v_i$ köşesinden sonraki her köşeye giden ayrıt $c_i$ rengindedir, bu yüzden $c_i$ kırmızı olan köşeler kırmızı bir küme oluşturur.
+İspatın ilk dört adımı: $0, \dots, 27$ sayılarının ikililerinin rastgele bir boyaması için, sonsuz parça yerine daha büyük parça alınmıştır. $v_i$ köşesi $X_{i-1}$ kümesinin en küçük elemanıdır ve $X_i$, $X_{i-1} \setminus \{v_i\}$ kümesinin $v_i$'ye tek bir $c_i$ renginde ayrıtlarla bağlı sonsuz parçasıdır. $v_i$ köşesinden, daha sonraki her köşeye giden ayrıt $c_i$ rengindedir, bu yüzden $c_i$ kırmızı olan köşeler kırmızı bir küme oluşturur.
 :::
 
 İspat, @prop:pig-infinite-monotone ispatıyla aynıdır; yalnızca iki sayının karşılaştırılması yerine genel bir boyama vardır. Bunu görmek için $i < j$ olan $\{i, j\}$ ikilisini $a_i < a_j$ ise kırmızıya, $a_i \ge a_j$ ise maviye boyayın. Kırmızı sonsuz bir küme kesin artan bir alt dizi verir, mavi olan ise artmayan bir alt dizi verir. Demek ki @prop:pig-infinite-monotone, @prop:ramsey-infinite-pairs önermesinin özel bir durumudur (@exr:ram-infinite-monotone).
 
 ::: remark rem:ram-infinite-to-finite (Sonsuzdan sonluya)
-Sonsuz teorem sonlu olanı da verir, ama bir sınır vermez. Bir $s$ için her $n$ değerinde $K_n$ çizgesinin tek renkli $K_s$ içermeyen bir boyamasının var olduğunu varsayın. Bir kompaktlık argümanı bu boyamaları, tek renkli $K_s$ içermeyen tek bir $K_{\mathbb{N}}$ boyamasında birleştirir. Bu, @prop:ramsey-infinite-pairs ile çelişir. Bu argüman $R(s, s)$ için bir değer vermez. @thm:ramsey-upper-bound doğrudan ispatı $4^{s-1}$ sınırını verir.
+Sonsuz teorem sonlu olanı da verir, ama bir sınır vermez. Bir $s$ için her $n$ değerinde $K_n$ çizgesinin tek renkli $K_s$ içermeyen bir boyamasının var olduğunu varsayın. Bir kompaktlık argümanı bu boyamaları, tek renkli $K_s$ içermeyen tek bir $K_{\mathbb{N}}$ boyamasında birleştirir. Bu, @prop:ramsey-infinite-pairs ile çelişir. Bu argüman $R(s, s)$ için bir değer vermez. @thm:ramsey-upper-bound teoreminin doğrudan ispatı $4^{s-1}$ sınırını verir.
 :::
 
-Sonsuz teorem sonlu sayıda herhangi bir renkle de geçerlidir. İkililer yerine $\mathbb{N}$ kümesinin $k$ elemanlı alt kümelerinin boyamaları için de geçerlidir. Ramsey'in 1930'da ispatladığı biçim budur [@ramsey1930].
+Sonsuz teorem sonlu sayıda herhangi bir renkle de geçerlidir. İkililer yerine $\mathbb{N}$ kümesinin $k$ elemanlı alt kümelerinin boyamaları için de geçerlidir. Ramsey'nin 1930'da ispatladığı biçim budur [@ramsey1930].
 
 ## Van der Waerden teoremi
 

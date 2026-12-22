@@ -35,7 +35,7 @@ $n = 10$ ve $q = 0.2$, $0.5$, $0.8$ başarı olasılıkları için binom dağıl
 
 Şimdi uzun bir deneme dizisinde $W$, ilk başarının geldiği denemenin sırası olsun. İlk başarı ancak ve ancak ilk $k$ deneme başarısız olursa $k$ numaralı denemeden sonra gelir; dolayısıyla şu eşitlikler geçerlidir:
 $$ \mathbb{P}(W > k) = (1 - q)^k \qquad \text{ve} \qquad \mathbb{P}(W = k) = (1 - q)^{k - 1} q . $$ {#eq:dp-geometric}
-Bu, geometrik dağılımdır. $n$ denemelik bir uzayda $W$ yalnızca bir deneme başarılı olduğunda tanımlıdır. Bu yüzden, $n$ denemenin hepsi başarısız olduğunda $n + 1$ değerini alan $W_n = \min(W, n + 1)$ değişkenine bakarız. Onun beklenen değerini bir gösterge toplamı verir.
+Bu, geometrik dağılımdır. $n$ denemelik bir uzayda $W$ ancak en az bir deneme başarılı olduğunda tanımlıdır. Bu yüzden, $n$ denemenin hepsi başarısız olduğunda $n + 1$ değerini alan $W_n = \min(W, n + 1)$ değişkenine bakarız. Onun beklenen değerini bir gösterge toplamı verir.
 
 ::: proposition prop:dp-tail-sum (Kuyruklardan beklenen değerler)
 $\{0, 1, \dots, m\}$ kümesinde değer alan bir $Y$ rastgele değişkeni için $\mathbb{E}[Y] = \sum_{k=0}^{m-1} \mathbb{P}(Y > k)$ olur. Özel olarak şu eşitlik geçerlidir:
@@ -84,7 +84,7 @@ return false
 
 ## Kupon toplayıcı
 
-Bir kahvaltılık gevreğin her kutusunda $n$ çeşit kupondan biri bulunur. Her çeşit $1/n$ olasılıklıdır ve çeşitler bağımsızdır. Bütün $n$ çeşidi toplamak için ortalama kaç kutu almanız gerekir? Bu kutu sayısı $T$ olsun. $n$'inci harmonik sayıyı $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$ ile gösteririz.
+Bir kahvaltılık gevreğin her kutusunda $n$ çeşit kupondan biri bulunur. Her çeşidin olasılığı $1/n$'dir ve kutular birbirinden bağımsızdır. Bütün $n$ çeşidi toplamak için ortalama kaç kutu almanız gerekir? Bu kutu sayısı $T$ olsun. $n$'inci harmonik sayıyı $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$ ile gösteririz.
 
 ::: proposition prop:coupon-collector (Kupon toplayıcı)
 Kutuların beklenen sayısı $\mathbb{E}[T] = n H_n$'dir.
@@ -95,7 +95,7 @@ Kutuları aşamalara bölün. $i = 0, 1, \dots, n - 1$ için $i$ numaralı aşam
 $$ \mathbb{E}[T] = \sum_{i=0}^{n-1} \frac{n}{n - i} = n \Bigl(\frac{1}{n} + \frac{1}{n - 1} + \dots + \frac{1}{1}\Bigr) = n H_n . $$
 :::
 
-Yavaş olanlar son aşamalardır: yalnızca son çeşit ortalama $n$ kutu alır. Bölüm 16, $H_n$'nin $\ln n$ ile $\ln n + 1$ arasında kaldığını gösterir, dolayısıyla $\mathbb{E}[T]$, $n \ln n$'ye yakındır. $n = 50$ çeşit için $\mathbb{E}[T] = 50 H_{50} \approx 225$ olur. @fig:coupon-collector içindeki resim formülü bir simülasyonla karşılaştırıyor.
+Yavaş olanlar son aşamalardır: son çeşit tek başına ortalama $n$ kutu gerektirir. Bölüm 16, $H_n$'nin $\ln n$ ile $\ln n + 1$ arasında kaldığını gösterir, dolayısıyla $\mathbb{E}[T]$, $n \ln n$'ye yakındır. $n = 50$ çeşit için $\mathbb{E}[T] = 50 H_{50} \approx 225$ olur. @fig:coupon-collector içindeki resim formülü bir simülasyonla karşılaştırıyor.
 
 ::: figure fig:coupon-collector {fig=d1-coupon-collector width=0.9}
 (a) $n$ çeşit kupon için kutuların beklenen sayısı $n H_n$ (sürekli çizgi), $n \ln n$ eğrisi (kesikli çizgi) ve 2000 çalıştırmanın simülasyonla bulunan ortalamaları (noktalar). (b) $n = 10$ için on aşamanın $10/(10 - i)$ ortalamaları. Bunların toplamı $10 H_{10} \approx 29.3$ eder. Son aşama en uzunudur.

@@ -69,7 +69,7 @@ $S$, 100 hilesiz zarın toplamı olsun.
 ::: exercise exr:dp-simulate {level=2 compute=true}
 `examples/D1/simulate` programını kullanın ya da tohumlu bir üreteçle kendi programınızı yazın.
 
-1. $n = 10, 20, 23, 30, 40, 50$ kişi için her biri için $T = 100\,000$ çalıştırmayla ortak doğum günü olasılığını tahmin edin ve @eq:dp-birthday ile karşılaştırın.
+1. $n = 10, 20, 23, 30, 40, 50$ kişi için, her durumda $T = 100\,000$ çalıştırmayla ortak doğum günü olasılığını tahmin edin ve @eq:dp-birthday ile karşılaştırın.
 2. $n = 10, 50, 100$ için kupon toplayıcı probleminde $\mathbb{E}[T]$'yi tahmin edin ve $n H_n$ ile karşılaştırın.
 3. @eq:dp-simulation-error gereğince madde 1'de ne büyüklükte bir hata beklersiniz? Tahminleriniz uyuşuyor mu?
 :::
@@ -91,7 +91,7 @@ def expect {Ω : Type} [Fintype Ω] (p : Ω → ℚ) (X : Ω → ℚ) : ℚ := �
 $n$ çeşit kuponlu kupon toplayıcı probleminde, bir $c > 0$ sayısı için $t = \lceil n \ln n + c n \rceil$ olsun.
 
 1. $t$ kutudan sonra $i$ numaralı çeşidin eksik olma olasılığının $(1 - 1/n)^t \le e^{-t/n}$ olduğunu gösterin.
-2. $t$ kutudan sonra bir çeşidin eksik olma olasılığının en çok $e^{-c}$ olduğunu birleşim sınırıyla gösterin.
+2. $t$ kutudan sonra en az bir çeşidin eksik olma olasılığının en çok $e^{-c}$ olduğunu birleşim sınırıyla gösterin.
 3. $n = 100$ için eksik çeşit olasılığını en çok $0.01$ yapmak kaç kutu gerektirir? $\mathbb{E}[T] = 100 H_{100} \approx 519$ ile karşılaştırın.
 :::
 
@@ -110,9 +110,9 @@ $G$, dereceleri $d(v)$ olan $n$ köşeli bir çizge olsun. Köşeleri düzgün r
 :::
 
 ::: exercise exr:dp-quicksort {level=4}
-Rastgele hızlı sıralama, herhangi bir sırayla verilen $z_1 < z_2 < \dots < z_n$ gibi $n$ farklı sayıyı sıralar. Listesinden düzgün rastgele bir pivot seçer, pivotu öteki her elemanla karşılaştırır, sonra daha küçük elemanları ve daha büyük elemanları yeni rastgele pivotlarla aynı biçimde sıralar. $C$, karşılaştırma sayısı olsun.
+Rastgele hızlı sıralama, herhangi bir sırayla verilen $z_1 < z_2 < \dots < z_n$ olan $n$ farklı sayıyı sıralar. Listesinden düzgün rastgele bir pivot seçer, pivotu öteki her elemanla karşılaştırır, sonra daha küçük elemanları ve daha büyük elemanları yeni rastgele pivotlarla aynı biçimde sıralar. $C$, karşılaştırma sayısı olsun.
 
-1. $i < j$ olmak üzere $z_i$ ve $z_j$ elemanlarının en çok bir kez karşılaştırıldığını ve ancak ve ancak $\{z_i, z_{i+1}, \dots, z_j\}$ kümesinden seçilen ilk pivot $z_i$ ya da $z_j$ ise karşılaştırıldıklarını açıklayın.
+1. $i < j$ olmak üzere $z_i$ ve $z_j$ elemanlarının neden en çok bir kez karşılaştırıldığını ve neden ancak ve ancak $\{z_i, z_{i+1}, \dots, z_j\}$ kümesinden seçilen ilk pivot $z_i$ ya da $z_j$ ise karşılaştırıldıklarını açıklayın.
 2. $z_i$ ve $z_j$ elemanlarının $2/(j - i + 1)$ olasılıkla karşılaştırıldığı sonucunu çıkarın.
 3. $\mathbb{E}[C] = 2(n + 1) H_n - 4n$ olduğunu ispatlayın ve bunu $n = 2$ ve $n = 3$ için kontrol edin.
 4. Bölüm 16'daki $H_n$ sınırlarıyla $\mathbb{E}[C] = 2n \ln n + O(n)$ olduğu sonucunu çıkarın ve `examples/D1/simulate` içindeki `QuickCompares` simülasyonuyla karşılaştırın.
@@ -121,5 +121,5 @@ Rastgele hızlı sıralama, herhangi bir sırayla verilen $z_1 < z_2 < \dots < z
 ## Konuşalım
 
 - Doğruluğu $\%95$ olan bir testin pozitif sonucu, altı seferden ancak birinde hastalık anlamına gelebilir (@ex:dp-test). Bir doktorun böyle bir sonucu hastaya nasıl açıklaması gerektiğini ve hastanın ek olarak hangi bilgiye ihtiyaç duyduğunu tartışın.
-- Olasılıksal yöntem iyi çizgelerin var olduğunu ispatlar ama bir tanesini göstermez. Yapı göstermeyen bir varlık ispatının tatmin edici olup olmadığını, örnek olarak @prop:dp-random-graph ile tartışın.
-- Bir simülasyon hatalı bir sayı, bir formül ise kesin bir sayı verir. Her birinin ne zaman daha yararlı olduğunu, örnek olarak doğum günü problemi ve kupon toplayıcı problemiyle tartışın.
+- Olasılıksal yöntem iyi çizgelerin var olduğunu ispatlar ama bir tanesini göstermez. Nesneyi kurmayan bir varlık ispatının tatmin edici olup olmadığını, örnek olarak @prop:dp-random-graph ile tartışın.
+- Bir simülasyon hata payı olan bir sayı, bir formül ise kesin bir sayı verir. Her birinin ne zaman daha yararlı olduğunu, örnek olarak doğum günü problemi ve kupon toplayıcı problemiyle tartışın.

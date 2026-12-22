@@ -27,8 +27,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rec-inhomogeneous
-1. Ek terim $3 = 3 \cdot 1^n$'dir ve 1, $x - 5$'in kökü değildir. Bu yüzden bir $c$ sabiti işe yarar: $c = 5c + 3$ ile $c = -\frac34$ bulunur.
-2. Ek terim $n^2 \cdot 1^n$'dir ve 1, $m = 1$ ile $x - 1$'in köküdür. Bu yüzden biçim $n(\alpha n^2 + \beta n + \gamma)$ olur. 2. dereceden bir $u$ polinomu için $u_n - u_{n-1}$ en çok 1. derecedendir (@lem:rec-step), bu yüzden $n^2$ olamaz.
+1. Fazladan terim $3 = 3 \cdot 1^n$'dir ve 1, $x - 5$'in kökü değildir. Bu yüzden bir $c$ sabiti işe yarar: $c = 5c + 3$ ile $c = -\frac34$ bulunur.
+2. Fazladan terim $n^2 \cdot 1^n$'dir ve 1, $m = 1$ ile $x - 1$'in köküdür. Bu yüzden biçim $n(\alpha n^2 + \beta n + \gamma)$ olur. 2. dereceden bir $u$ polinomu için $u_n - u_{n-1}$ en çok 1. derecedendir (@lem:rec-step), bu yüzden $n^2$ olamaz.
 3. Sabit bir özel çözüm olan $c = 2c + 3$ ile $c = -3$ bulunur. Sonra $a_n = b 2^n - 3$ olur ve $a_0 = 1$ ile $b = 4$ bulunur: $a_n = 2^{n+2} - 3$.
 :::
 
@@ -61,7 +61,7 @@ reviewed_by: ""
 
 ::: solution exr:rec-first-order
 1. Sabit bir $c = 3c + 2$ ile $c = -1$ bulunur, bu yüzden $a_n = b 3^n - 1$ olur ve $a_0 = 0$ ile $a_n = 3^n - 1$ bulunur. Terimler 0, 2, 8'dir.
-2. $2n - 1$ ek terimi, 1. dereceden bir polinomun $1^n$ ile çarpımıdır ve 1, $x - 1$'in köküdür. Bu yüzden $n(\alpha n + \beta)$ denenir. Kural $\alpha(2n - 1) + \beta = 2n - 1$ ister, bu yüzden $\alpha = 1$ ve $\beta = 0$. $a_0 = 0$ ile $a_n = n^2$ olur. Terimler 0, 1, 4'tür: ilk $n$ tek sayının toplamı $n^2$'dir.
+2. $2n - 1$ fazladan terimi, 1. dereceden bir polinomun $1^n$ ile çarpımıdır ve 1, $x - 1$'in köküdür. Bu yüzden $n(\alpha n + \beta)$ denenir. Kural $\alpha(2n - 1) + \beta = 2n - 1$ ister, bu yüzden $\alpha = 1$ ve $\beta = 0$. $a_0 = 0$ ile $a_n = n^2$ olur. Terimler 0, 1, 4'tür: ilk $n$ tek sayının toplamı $n^2$'dir.
 3. Sabit bir $c = -c + 4$ ile $c = 2$ bulunur, bu yüzden $a_n = 2 + b(-1)^n$ olur ve $a_0 = 1$ ile $b = -1$ bulunur: $a_n = 2 - (-1)^n$. Terimler 1, 3, 1'dir.
 :::
 

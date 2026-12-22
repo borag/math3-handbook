@@ -36,7 +36,7 @@ Bütün sonuçların ağırlığı aynı olduğunda bu ağırlık $1/\lvert \Ome
 
 $$ \mathbb{P}(A) = \frac{\lvert A \rvert}{\lvert \Omega \rvert} . $$ {#eq:dp-uniform}
 
-Bu, $\Omega$ üzerindeki düzgün uzaydır. Burada bir olasılık bir sayımdır ve Bölüm 1 ile 5 arasındaki araçlar onu hesaplar.
+Bu, $\Omega$ üzerindeki düzgün uzaydır. Burada bir olasılık bir sayımdır ve Bölüm 1-5'teki araçlar onu hesaplar.
 
 ::: example ex:dp-counting (Sayarak olasılık bulmak)
 1. Hilesiz bir para 10 kez atılıyor. Sonuçlar, $\{H, T\}$ üzerindeki 10 uzunluğundaki $2^{10}$ kelimedir (H tura, T yazıdır) ve hepsinin ağırlığı aynıdır. @thm:count-subsets gereğince bunların $\binom{10}{5} = 252$ tanesinde tam 5 tura gelir; bu yüzden olasılık $252/1024 \approx 0.246$'dır.

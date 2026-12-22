@@ -9,7 +9,7 @@ reviewed_by: ""
 Üç evin her birinin üç hizmete, yani suya, gaza ve elektriğe birer hat bağlaması gerekiyor. Bu dokuz hat düzlemde hiç kesişmeden çizilebilir mi? Bu bilmecenin çizgesi $K_{3,3}$ tam iki parçalı çizgesidir ve @fig:k5-k33 içindeki gibi her denemede bir kesişme kalır. Hiçbir denemenin başarılı olamayacağını ispatlamak için Euler formülünü kullanırız.
 
 ::: figure fig:k5-k33 {fig=d1-k5-k33 width=0.9}
-$K_5$ ve $K_{3,3}$ çizgelerinin her biri birer kesişmeyle çizilmiştir, kesişmeler daire içine alınmıştır. (a) $K_5$: bir üçgen, bir köşesi içeride ve bir köşesi aşağıda; bir ayrıt dışarıdan dolanır ve bir ayrıt yine üçgenin bir kenarını kesmek zorundadır. (b) $K_{3,3}$: köşeleri iki parça arasında dönüşümlü olan bir altıgen; bir uzun köşegen içeride, bir tanesi dışarıdan dolanır ve üçüncüsü içerideki köşegeni keser.
+$K_5$ ve $K_{3,3}$ çizgelerinin her biri birer kesişmeyle çizilmiştir, kesişmeler daire içine alınmıştır. (a) $K_5$: bir üçgen, onun içinde bir köşe ve altında bir köşe; bir ayrıt dışarıdan dolanır ve bir ayrıt yine üçgenin bir kenarını kesmek zorundadır. (b) $K_{3,3}$: köşeleri iki parça arasında dönüşümlü olan bir altıgen; bir uzun köşegen içeride, bir tanesi dışarıdan dolanır ve üçüncüsü içerideki köşegeni keser.
 :::
 
 ## Düzlemsel çizgelerin ayrıt sayısı azdır

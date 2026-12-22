@@ -44,10 +44,10 @@ burada $q(n)$, $n$'nin farklı parçalı bölüntülerini sayar. $\prod_{k=1}^{K
 
 ## Tek parçalar ve farklı parçalar
 
-6'nın tek parçalı bölüntüleri $5 + 1$, $3 + 3$, $3 + 1 + 1 + 1$ ve $1 + 1 + 1 + 1 + 1 + 1$'dir. 6'nın farklı parçalı bölüntüleri $6$, $5 + 1$, $4 + 2$ ve $3 + 2 + 1$'dir. Her türden dört bölüntü var ve bu bir rastlantı değildir.
+6'nın tek parçalı bölüntüleri, yani bütün parçaları tek sayı olan bölüntüleri $5 + 1$, $3 + 3$, $3 + 1 + 1 + 1$ ve $1 + 1 + 1 + 1 + 1 + 1$'dir. 6'nın farklı parçalı bölüntüleri, yani parçaları birbirinden farklı olan bölüntüleri $6$, $5 + 1$, $4 + 2$ ve $3 + 2 + 1$'dir. Her türden dört bölüntü var ve bu bir rastlantı değildir.
 
 ::: theorem thm:odd-equals-distinct (Tek parçalar ve farklı parçalar)
-Her $n \ge 0$ için, $n$'nin tek parçalı bölüntülerinin sayısı, $n$'nin farklı parçalı bölüntülerinin sayısına eşittir.
+Her $n \ge 0$ için, $n$'nin bütün parçaları tek sayı olan bölüntülerinin sayısı, $n$'nin parçaları birbirinden farklı olan bölüntülerinin sayısına eşittir.
 :::
 
 ::: proof
@@ -117,7 +117,7 @@ $n \le 200$ için $p(n)$ bölüntü sayıları, logaritmik ölçekte noktalar ol
 :::
 
 ::: check chk:gf-partitions
-1. 7'nin farklı parçalı bölüntülerini ve tek parçalı bölüntülerini listeleyin.
+1. 7'nin, parçaları birbirinden farklı olan bölüntülerini ve bütün parçaları tek sayı olan bölüntülerini listeleyin.
 2. Glaisher'in eşlemesini $3 + 3 + 3 + 1 + 1$ üzerinde, tersini de $12 + 5$ üzerinde uygulayın.
 3. @alg:partition-numbers algoritmasını elle uygulayarak $m \le 6$ için $p_{\le 2}(m)$ değerlerini bulun.
 :::

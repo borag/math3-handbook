@@ -59,7 +59,7 @@ Bir özdeşliği **iki yoldan sayma** (double counting) ile ispatlamak için, ik
 ::: example ex:cnt-divisor-sum (Bölen sayılarının toplamı)
 $d(k)$, $k$ sayısının pozitif bölenlerinin sayısı olsun. O zaman şu eşitlik geçerlidir:
 $$ d(1) + d(2) + \dots + d(n) = \Bigl\lfloor \frac{n}{1} \Bigr\rfloor + \Bigl\lfloor \frac{n}{2} \Bigr\rfloor + \dots + \Bigl\lfloor \frac{n}{n} \Bigr\rfloor , $$ {#eq:cnt-divisor-sum}
-Burada $\lfloor x \rfloor$, $x$'in tam değeridir. $A = B = [n]$ alın ve $R$, $j$ sayısının $k$'yi böldüğü $(k, j)$ ikililerinin kümesi olsun. $k$'nin satırı $k$'nin $d(k)$ bölenini içerir, bu yüzden sol taraf $\lvert R \rvert$'dir. $j$'nin sütunu $[n]$ içindeki $j$ katlarını, yani $q = \lfloor n/j \rfloor$ olmak üzere $j, 2j, \dots, qj$ sayılarını içerir, bu yüzden sağ taraf da $\lvert R \rvert$'dir. $n = 6$ için sol taraf $1 + 2 + 2 + 3 + 2 + 4 = 14$, sağ taraf $6 + 3 + 2 + 1 + 1 + 1 = 14$'tür.
+burada $\lfloor x \rfloor$, $x$'in tam değeridir. $A = B = [n]$ alın ve $R$, $j$ sayısının $k$'yi böldüğü $(k, j)$ ikililerinin kümesi olsun. $k$'nin satırı $k$'nin $d(k)$ bölenini içerir, bu yüzden sol taraf $\lvert R \rvert$'dir. $j$'nin sütunu $[n]$ içindeki $j$ katlarını, yani $q = \lfloor n/j \rfloor$ olmak üzere $j, 2j, \dots, qj$ sayılarını içerir, bu yüzden sağ taraf da $\lvert R \rvert$'dir. $n = 6$ için sol taraf $1 + 2 + 2 + 3 + 2 + 4 = 14$, sağ taraf $6 + 3 + 2 + 1 + 1 + 1 = 14$'tür.
 :::
 
 @eq:cnt-divisor-sum eşitliğinin sağ tarafında $n$ tane kolay terim vardır, soldaki her terim ise bölenler için bir arama ister. `examples/D1/enumerate/count.go` içindeki `FloorSum` fonksiyonu sağ tarafı kullanır ve testler onu 500'e kadar her $n$ için doğrudan bir sayımla karşılaştırır.

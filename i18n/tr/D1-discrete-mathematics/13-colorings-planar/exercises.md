@@ -26,7 +26,7 @@ $G$ çizgesinin köşeleri $1, \dots, 6$, ayrıtları $12, 13, 23, 34, 45, 46, 5
 ::: exercise exr:col-euler-check {level=1}
 1. Bağlantılı bir düzlem çizgesinin 8 köşesi var ve her yüzün uzunluğu 3. Kaç ayrıtı ve kaç yüzü vardır?
 2. Bağlantılı bir düzlem çizgesinin 12 ayrıtı ve 5 yüzü var. Kaç köşesi vardır?
-3. 5 köşeli ve 7 ayrıtlı bir düzlem çizgesi çizin, yüzlerini uzunluklarıyla birlikte sıralayın ve uzunlukların toplamının $2e$ olduğunu ve $v - e + f = 2$ olduğunu kontrol edin.
+3. 5 köşeli ve 7 ayrıtlı bir düzlem çizgesi çizin, yüzlerini uzunluklarıyla birlikte listeleyin ve uzunlukların toplamının $2e$ olduğunu ve $v - e + f = 2$ olduğunu kontrol edin.
 :::
 
 ::: exercise exr:col-edge-small {level=1}

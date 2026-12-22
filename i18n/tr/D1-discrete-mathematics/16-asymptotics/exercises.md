@@ -98,7 +98,7 @@ Madde 3 için $d = 1/2$ üssü bir tam sayı değildir; teoremin ispatının yin
 :::
 
 ::: exercise exr:asy-dijkstra-negative {level=2}
-1. @pit:asy-negative-weights içindeki çizgede her ağırlığa 2 ekleyin, böylece bütün ağırlıklar negatif olmasın. Yeni çizgede $s$ köşesinden en kısa yolları bulun. Bunlar eski çizgede de en kısa yollar mıdır?
+1. @pit:asy-negative-weights içindeki çizgede her ağırlığa 2 ekleyin, böylece hiçbir ağırlık negatif olmaz. Yeni çizgede $s$ köşesinden en kısa yolları bulun. Bunlar eski çizgede de en kısa yollar mıdır?
 2. Bütün ağırlıklara aynı sabiti eklemenin, bütün ağırlıklar pozitif olsa bile $s$ köşesinden $t$ köşesine giden en kısa yolun hangisi olduğunu değiştirebileceğini bir örnekle gösterin.
 3. Dijkstra algoritmasının köşeleri uzaklıklarının sırasıyla bitirdiğini gösterin: $u$, $v$'den önce bitirilirse $d_w(s, u) \le d_w(s, v)$ olur.
 :::
@@ -123,11 +123,11 @@ Sonra listedeki her fonksiyonun kendinden öncekinden daha hızlı büyüdüğü
 :::
 
 ::: exercise exr:asy-timing {level=2 compute=true}
-`examples/D1/sorting` içindeki `TestTiming` testi, iki sıralamayı rastgele listelerde zamanlar. Bilgisayarınızda `go test -run TestTiming -v ./D1/sorting` ile çalıştırın.
+`examples/D1/sorting` içindeki `TestTiming` testi, iki sıralamanın süresini rastgele listelerde ölçer. Bilgisayarınızda `go test -run TestTiming -v ./D1/sorting` ile çalıştırın.
 
 1. Süreleri kaydedin ve üsleri `FitExponent` ile uydurun. Bunları @fig:timing-plot içindeki 2.09 ve 0.98 eğimleriyle karşılaştırın.
 2. Eklemeli sıralamanın $n = 128\,000$ için bulduğunuz süresinden, $n^2$ büyümesiyle $n = 10^6$ için süresini tahmin edin. Sonra ölçün. Bizim sunucumuzda bu 6 dakika 54 saniye sürdü. Tahmin ile ölçüm arasında bir farka ne yol açabilir?
-3. Girdiyi artan sıralı bir listeyle ve azalan sıralı bir listeyle değiştirin ve iki sıralamayı yeniden zamanlayın. Sonuçları @prop:asy-insertion-cost ile açıklayın.
+3. Girdiyi artan sıralı bir listeyle ve azalan sıralı bir listeyle değiştirin ve iki sıralamanın süresini yeniden ölçün. Sonuçları @prop:asy-insertion-cost ile açıklayın.
 :::
 
 ::: exercise exr:asy-lean {level=2 lean=true}

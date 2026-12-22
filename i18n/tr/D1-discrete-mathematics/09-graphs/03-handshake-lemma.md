@@ -50,9 +50,9 @@ Bir cismin 12 köşesi vardır ve her köşede 5 ayrıt buluşur. Köşelerinin 
 
 ## Derece dizileri
 
-$d_1 \ge d_2 \ge \dots \ge d_n \ge 0$ olan tam sayıların $(d_1, d_2, \dots, d_n)$ listesi, bir çizgenin derece dizisi olduğunda [çizgesel]{.idx} olduğu söylenir. El sıkışma lemması bir koşul verir: toplam çift olmalıdır. İkinci bir koşul $d_1 \le n - 1$'dir, çünkü bir köşenin en çok $n - 1$ komşusu vardır. Bu iki koşul yetmez. $(3, 3, 1, 1)$ listesinin toplamı çifttir ve hiçbir terimi 3'ten büyük değildir, ama çizgesel değildir. Derecesi 3 olan iki köşe öbür köşelerin hepsine komşudur, bu yüzden son iki köşenin her birinin en az 2 komşusu vardır, 1 değil.
+$d_1 \ge d_2 \ge \dots \ge d_n \ge 0$ olmak üzere tam sayılardan oluşan bir $(d_1, d_2, \dots, d_n)$ listesine, bir çizgenin derece dizisi olduğunda [çizgesel]{.idx} denir. El sıkışma lemması bir koşul verir: toplam çift olmalıdır. İkinci bir koşul $d_1 \le n - 1$'dir, çünkü bir köşenin en çok $n - 1$ komşusu vardır. Bu iki koşul yetmez. $(3, 3, 1, 1)$ listesinin toplamı çifttir ve hiçbir terimi 3'ten büyük değildir, ama çizgesel değildir. Derecesi 3 olan iki köşe öbür köşelerin hepsine komşudur, bu yüzden son iki köşenin her birinin en az 2 komşusu vardır, 1 değil.
 
-Havel 1955'te ve Hakimi 1962'de her zaman işe yarayan bir sınama buldu [@havel1955; @hakimi1962]. Fikir, derecesi en büyük olan bir köşeyi almak ve öbür derecelerin ne olması gerektiğine bakmaktır.
+Havel 1955'te ve Hakimi 1962'de her zaman işe yarayan bir sınama buldu [@havel1955; @hakimi1962]. Fikir, derecesi en büyük olan bir köşeyi çıkarmak ve öbür derecelerin ne olması gerektiğine bakmaktır.
 
 ::: theorem thm:graph-havel-hakimi (Havel-Hakimi)
 $n \ge 2$ ve $d_1 \le n - 1$ olmak üzere $d_1 \ge d_2 \ge \dots \ge d_n \ge 0$ olsun. $d'$, $(d_2, \dots, d_n)$ listesinin ilk $d_1$ terimi olan $d_2, \dots, d_{d_1 + 1}$'in her birinden 1 çıkardığımızda elde ettiğimiz $n - 1$ sayılık liste olsun. O zaman ancak ve ancak $d'$ çizgesel ise $d$ çizgeseldir.
@@ -63,7 +63,7 @@ $d'$ çizgesel olsun, yani $v_2, \dots, v_n$ köşeli bir $H$ çizgesinin derece
 
 Tersine, $d$ çizgesel olsun. Her $i$ için $\deg(v_i) = d_i$ olan, $v_1, \dots, v_n$ köşeli bütün çizgeler arasından, $v_1$'in $S = \{v_2, \dots, v_{d_1 + 1}\}$ kümesinde mümkün olduğunca çok komşusu bulunan bir $G$ seçin. $N(v_1) = S$ olduğunu gösteririz. Değilse, $\lvert N(v_1) \rvert = d_1 = \lvert S \rvert$ olduğu için, $v_1$'in komşusu olmayan bir $v_i \in S$ köşesi ve $S$ dışında olup $v_1$'in komşusu olan bir $v_j$, $j \ge 2$, köşesi vardır. $i < j$ olduğundan $d_i \ge d_j$ olur.
 
-$A = N(v_i) \setminus \{v_j\}$ ve $B = N(v_j) \setminus \{v_i\}$ olsun. $v_i v_j$ bir ayrıt ise iki kümenin her biri bir eleman kaybeder, değilse hiçbiri kaybetmez. Her iki durumda da $\lvert A \rvert - \lvert B \rvert = d_i - d_j \ge 0$ olur. $v_1$, $B$ içindedir ve $A$ içinde değildir. $B$'nin $A$ dışında bir elemanı varken, en az $B$ kadar elemanı olan bir $A$ kümesi $B$'nin alt kümesi olamaz. Bu yüzden $w \in A \setminus B$ olan bir köşe vardır: $v_i$'ye komşudur, $v_j$'ye komşu değildir ve $v_1$'den ve $v_j$'den farklıdır.
+$A = N(v_i) \setminus \{v_j\}$ ve $B = N(v_j) \setminus \{v_i\}$ olsun. $v_i v_j$ bir ayrıt ise iki kümenin her biri bir eleman kaybeder, değilse hiçbiri kaybetmez. Her iki durumda da $\lvert A \rvert - \lvert B \rvert = d_i - d_j \ge 0$ olur. $v_1$, $B$ içindedir ve $A$ içinde değildir. $B$'nin $A$ dışında bir elemanı varken, en az $B$ kadar elemanı olan bir $A$ kümesi $B$'nin alt kümesi olamaz. Bu yüzden bir $w \in A \setminus B$ köşesi vardır: $v_i$'ye komşudur, $v_j$'ye komşu değildir ve $v_1$'den ve $v_j$'den farklıdır.
 
 Şimdi $v_1 v_j$ ve $v_i w$ ayrıtlarını kaldırın, $v_1 v_i$ ve $v_j w$ ayrıtlarını ekleyin. İki yeni ayrıt önceden ayrıt değildi, bu yüzden sonuç bir çizgedir. $v_1, v_i, v_j, w$ köşelerinin her biri bir ayrıt kaybeder ve bir ayrıt kazanır, bu yüzden bütün dereceler aynı kalır. Ama $v_1$'in artık $S$ içinde bir komşusu daha vardır. Bu, $G$'nin seçimiyle çelişir. Demek ki $N(v_1) = S$ olur ve $v_1$ ile ayrıtları atılarak elde edilen $G - v_1$ çizgesinin derece dizisi, sıralandıktan sonra $d'$ olur.
 :::
@@ -99,10 +99,10 @@ for {
 ```
 
 ::: example ex:graph-hh-run (İki çalıştırma)
-$(3, 3, 2, 2, 2)$ listesini alın. 3'ü atın ve sonraki üç terimin her birinden 1 çıkarın: $(2, 1, 1, 2)$, sıralanmış hâli $(2, 2, 1, 1)$. 2'yi atın: $(1, 0, 1)$, sıralanmış hâli $(1, 1, 0)$. 1'i atın: $(0, 0)$. Hepsi sıfır, yani liste çizgeseldir. Şimdi $(4, 4, 4, 1, 1)$ listesini alın. 4'ü atın: $(3, 3, 0, 0)$. 3'ü atın: üç terim 1 kaybetmelidir ve bunlardan ikisi 0'dır, bu yüzden her biri $-1$ olur. Liste çizgesel değildir.
+$(3, 3, 2, 2, 2)$ listesini alın. 3'ü atın ve sonraki üç terimin her birinden 1 çıkarın: $(2, 1, 1, 2)$, sıralanmış hâli $(2, 2, 1, 1)$. 2'yi atın: $(1, 0, 1)$, sıralanmış hâli $(1, 1, 0)$. 1'i atın: $(0, 0)$. Hepsi sıfır, yani liste çizgeseldir. Şimdi $(4, 4, 4, 1, 1)$ listesini alın. 4'ü atın: $(3, 3, 0, 0)$. 3'ü atın: üç terim 1 kaybetmelidir ve bunlardan ikisi 0'dır, bu yüzden bu ikisi $-1$ olur. Liste çizgesel değildir.
 :::
 
-`examples/D1/havelhakimi` içindeki `Realize` fonksiyonu aynı adımları izler ama köşelerin adlarını tutar. Her adım, çıkarılan köşeden 1 kaybeden $k$ köşeye giden ayrıtları ekler, bu yüzden ispatın ilk kısmı çizgeyi kurar. Testler cevabı $n \le 6$ için bütün çizgelerin bir listesiyle, $n \le 9$ için de @exr:graph-erdos-gallai alıştırmasındaki Erdős-Gallai sınamasıyla karşılaştırır.
+`examples/D1/havelhakimi` içindeki `Realize` fonksiyonu aynı adımları izler ama köşelerin adlarını tutar. Her adım, çıkarılan köşeyi 1 kaybeden $k$ köşeye bağlayan ayrıtları ekler, bu yüzden ispatın ilk parçası çizgeyi kurar. Testler cevabı $n \le 6$ için bütün çizgelerin bir listesiyle, $n \le 9$ için de @exr:graph-erdos-gallai alıştırmasındaki Erdős-Gallai sınamasıyla karşılaştırır.
 
 ::: pitfall pit:graph-sort-each-step (Her adımda sıralayın)
 Teorem, derecesi en büyük olan bir köşeyi atar ve ondan sonraki en büyük dereceleri düşürür. Bir adımdan sonra liste, yukarıdaki $(2, 1, 1, 2)$ gibi, sıradan çıkmış olabilir ve yeniden sıralanmalıdır. Yanlış terimleri düşürmek, çizgesel bir listeyi çizgesel olmayan bir listeye çevirebilir.

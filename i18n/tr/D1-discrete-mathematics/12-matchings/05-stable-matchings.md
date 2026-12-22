@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $n$ [teklif eden]{.idx} ve $n$ [teklif alan]{.idx} vardır. Her teklif edenin, bütün teklif alanları en iyiden başlayarak katı bir tercih sırasıyla gösteren bir listesi vardır. Her teklif alanın da bütün teklif edenleri gösteren böyle bir listesi vardır. Burada bir eşleme, $K_{n,n}$ çizgesinin bir mükemmel eşlemesidir: her teklif edene bir teklif alan, her teklif alana bir teklif eden düşer.
 
-Birbirinin eşi olmayan bir $p$ teklif edeni ile bir $r$ teklif alanından oluşan $(p, r)$ çifti, $p$ kendi eşi yerine $r$'yi ve $r$ da kendi eşi yerine $p$'yi tercih ediyorsa, bir eşlemenin [engelleyen çifti]{.idx} olur.
+Birbirinin eşi olmayan bir $p$ teklif edeni ile bir $r$ teklif alanından oluşan $(p, r)$ çifti, $p$ kendi eşi yerine $r$'yi ve $r$ da kendi eşi yerine $p$'yi tercih ediyorsa, bir eşlemenin [engelleyen çift]{.idx}i olur.
 
 ::: definition def:stable-matching (Kararlı eşleme)
 Teklif edenlerin teklif alanlarla bir mükemmel eşlemesi, engelleyen çifti yoksa **kararlı eşleme** (stable matching) olur.

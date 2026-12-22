@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:match-tutte
 1. $K_{1,5}$ için $S$ merkez olsun: $\operatorname{odd}(G - S) = 5 > 1$. $P_5$ için $S = \emptyset$ olsun: $P_5$, 5 köşeli tek bir bileşendir, yani $\operatorname{odd}(P_5) = 1 > 0$.
 2. Beş iç köşe uzunluğu 5 olan tek bir döngü oluşturur, yani $\operatorname{odd}(G - S) = 1$.
-3. $G - v$ çizgesinin köşe sayısı tektir. Bileşenlerinin büyüklükleri bu tek sayıya toplanır, bu yüzden bunların tek sayıda tanesi tektir.
+3. $G - v$ çizgesinin köşe sayısı tektir. Bileşenlerinin büyüklüklerinin toplamı bu tek sayıdır, bu yüzden bu büyüklüklerin tek sayıda tanesi tektir.
 :::
 
 ## Alıştırmalar
@@ -81,7 +81,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:match-greedy-half
-1. Bir ayrıtın $M$ uçları arasında ucu olmasaydı, $M$'ye eklenebilirdi ve $M$ maksimal olmazdı.
+1. Bir ayrıtın hiçbir ucu $M$ ayrıtlarının uçları arasında olmasaydı, bu ayrıt $M$'ye eklenebilirdi ve $M$ maksimal olmazdı.
 2. @prop:match-weak-duality ve madde 1 gereğince $\lvert M^* \rvert \le 2 \lvert M \rvert$. Bir en büyük eşleme maksimaldir, bu yüzden onun için madde 1 $\beta(G) \le 2 \nu(G)$ verir.
 3. $(a, b, c, d)$ yolunda $\{bc\}$ maksimaldir ve $\{ab, cd\}$ en büyüktür.
 :::
@@ -118,7 +118,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:match-gs-optimal
-1. Bir teklif edenin, kendisi için mümkün bir teklif alan tarafından reddedildiğini varsayın ve bunun ilk olduğu ana bakın. $r$, $p$'yi $q$ için reddetsin ve $M$, eşleri $p$ ve $r$ olan kararlı bir eşleme olsun. $M$ içinde $q$ teklif edeninin $r' \ne r$ eşi vardır. Şimdiye kadar $q$, listesinde $r$'den önceki bütün teklif alanlar tarafından reddedildi. Bunların hiçbiri $q$ için mümkün değildir, çünkü bu, böyle ilk retti; $r'$ ise mümkündür. Yani $q$, $r$'yi $r'$'ye tercih eder. Ayrıca $r$, $q$'yu $p$'ye tercih eder. Yani $(q, r)$, $M$'yi engeller, bu bir çelişkidir.
+1. Bir teklif edenin, kendisi için mümkün bir teklif alan tarafından reddedildiğini varsayın ve bunun ilk olduğu ana bakın. $r$, $p$'yi $q$ için reddetsin ve $M$, eşleri $p$ ve $r$ olan kararlı bir eşleme olsun. $M$ içinde $q$ teklif edeninin $r' \ne r$ eşi vardır. Şimdiye kadar $q$, listesinde $r$'den önceki bütün teklif alanlar tarafından reddedildi. Bunların hiçbiri $q$ için mümkün değildir, çünkü bu, bu türden ilk rettir; $r'$ ise mümkündür. Yani $q$, $r$'yi $r'$'ye tercih eder. Ayrıca $r$, $q$'yu $p$'ye tercih eder. Yani $(q, r)$, $M$'yi engeller, bu bir çelişkidir.
 2. Her teklif eden, daha iyi olan ve hiçbiri mümkün olmayan bütün teklif alanlar tarafından reddedildikten sonra bir teklif alanda kalır. Sonuç kararlı olduğu için son eşi mümkündür. Yani bu, mümkün olan en iyi teklif alandır ve sıraya bağlı değildir.
 3. $r$ sonunda $p$'yi tutsun ve $M$, $r$'ye $p'$ eşini veren kararlı bir eşleme olsun. $r$'nin $p$'yi $p'$'ye tercih ettiğini varsayın. $M$ içinde $p$'nin $r$'den başka bir eşi vardır ve bu eş $p$ için mümkündür, bu yüzden madde 2 gereğince $p$, $r$'yi ona tercih eder. O zaman $(p, r)$, $M$'yi engeller, bu bir çelişkidir.
 4. Madde 2 ve @fig:gale-shapley-rounds gereğince her teklif eden $\{A2, B1, C3\}$ içinde mümkün olan en iyi teklif alanını alır. @exr:match-gs-run alıştırmasının 1. maddesine göre teklif alanlar teklif eden olduğunda aynı eşleme çıkar ve rolleri değiştirilmiş madde 3'e göre bu eşleme her teklif edene mümkün olan en kötü teklif alanını verir. Yani her teklif edenin yalnızca bir mümkün teklif alanı vardır ve yalnızca bir kararlı eşleme vardır.
@@ -136,7 +136,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:match-birkhoff
-1. $S$ satırlarındaki elemanlarin toplamı $\lvert S \rvert$'dir. Bunların sıfırdan farklı elemanlari $N(S)$ sütunlarında yer alır ve bu sütunlardaki elemanlarin toplamı $\lvert N(S) \rvert$'dir. Bütün elemanlar en az 0'dır, bu yüzden $\lvert S \rvert \le \lvert N(S) \rvert$. @thm:hall gereğince çizgenin bir mükemmel eşlemesi vardır, yani bir $P$ permütasyon matrisinin birleri $A$'nın sıfırdan farklı elemanlarinde yer alır.
-2. O zaman $t > 0$. $t = 1$ ise $A$'nın her satırında, $P$'nin 1'inin bulunduğu yerde 1 elemanı vardır ve $A = P$. $t < 1$ ise $A - tP$ matrisinin elemanlari en az 0'dır ve satır ve sütun toplamları $1 - t$'dir. Yani $(A - tP)/(1 - t)$ çift stokastiktir ve $A$'nın $t$ elemanının bulunduğu yerde 0 vardır. Tümevarımla bu, teoremdeki gibi bir $s_1 Q_1 + \dots + s_l Q_l$ toplamıdır ve $A = tP + (1 - t) s_1 Q_1 + \dots + (1 - t) s_l Q_l$ olur, katsayıların toplamı $t + (1 - t) = 1$'dir.
+1. $S$ satırlarındaki elemanların toplamı $\lvert S \rvert$'dir. Bunların sıfırdan farklı elemanları $N(S)$ sütunlarında yer alır ve bu sütunlardaki elemanların toplamı $\lvert N(S) \rvert$'dir. Bütün elemanlar en az 0'dır, bu yüzden $\lvert S \rvert \le \lvert N(S) \rvert$. @thm:hall gereğince çizgenin bir mükemmel eşlemesi vardır, yani bir $P$ permütasyon matrisinin birleri $A$'nın sıfırdan farklı elemanlarında yer alır.
+2. O zaman $t > 0$. $t = 1$ ise $A$'nın her satırında, $P$'nin 1'inin bulunduğu yerde 1 elemanı vardır ve $A = P$. $t < 1$ ise $A - tP$ matrisinin elemanları en az 0'dır ve satır ve sütun toplamları $1 - t$'dir. Yani $(A - tP)/(1 - t)$ çift stokastiktir ve $A$'nın $t$ elemanının bulunduğu yerde 0 vardır. Tümevarımla bu, teoremdeki gibi bir $s_1 Q_1 + \dots + s_l Q_l$ toplamıdır ve $A = tP + (1 - t) s_1 Q_1 + \dots + (1 - t) s_l Q_l$ olur, katsayıların toplamı $t + (1 - t) = 1$'dir.
 3. Matris $\tfrac12 I + \tfrac12 Q$'dur; burada $I$ birim matristir ve $Q$'nun birleri $(1, 2)$, $(2, 3)$ ve $(3, 1)$ yerlerindedir.
 :::

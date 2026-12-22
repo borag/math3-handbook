@@ -58,7 +58,7 @@ $M$, bir $G$ çizgesinde maksimal bir eşleme, $M^*$ ise bir en büyük eşleme 
 Bir domino, satranç tahtasının kenar paylaşan iki karesini örter. Bir tahtanın dominolarla döşenmesi, köşeleri kareler ve ayrıtları kenar paylaşan kareleri birleştiren çizgenin mükemmel eşlemesidir.
 
 1. Bu çizgenin iki parçalı olduğunu gösterin.
-2. $8 \times 8$ bir tahtadan karşıt köşelerdeki iki kare çıkarılıyor. Kalan 62 karenin dominolarla döşenemeyeceğini gösterin ve $\lvert N(S) \rvert < \lvert S \rvert$ olan beyaz karelerden oluşan bir $S$ kümesi bulun.
+2. $8 \times 8$ bir tahtadan karşıt köşelerdeki iki kare çıkarılıyor. Kalan 62 karenin dominolarla döşenemeyeceğini gösterin ve beyaz karelerden oluşan ve $\lvert N(S) \rvert < \lvert S \rvert$ olan bir $S$ kümesi bulun.
 3. $2 \times n$ bir tahtanın $F_{n+1}$ döşemesi olduğunu gösterin. Burada $F_1 = F_2 = 1$ ve $F_{k+1} = F_k + F_{k-1}$ Fibonacci sayılarıdır.
 :::
 

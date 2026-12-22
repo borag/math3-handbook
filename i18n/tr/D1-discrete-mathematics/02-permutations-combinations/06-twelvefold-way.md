@@ -23,7 +23,7 @@ $K$, $k$ toptan oluşan bir küme ve $N$, $n$ kutudan oluşan bir küme olsun. B
 @fig:twelvefold-way on iki sayımı veriyor. Tabloda $S(k, j)$, $k$ elemanlı bir kümeyi boş olmayan $j$ bloğa ayırmanın yollarının sayısıdır, yani bir ikinci tür Stirling sayısıdır. $p_j(k)$ sayısı, $k$'yi sıra gözetmeden tam $j$ pozitif tam sayının toplamı olarak yazmanın yollarını sayar, yani $k$'nin $j$ parçalı bölüntülerini. $[k \le n]$ köşeli parantezi $k \le n$ iken 1, aksi hâlde 0'dır.
 
 ::: figure fig:twelvefold-way {fig=d1-twelvefold-way width=1.0}
-On iki katlı yol: $k$ topu $n$ kutuya koymanın yollarının sayısı. Satırlar, topların ve kutuların farklı (D) mı özdeş (I) mi olduğunu söyler. Sütunlar, her yerleştirmeye izin verilip verilmediğini, her kutuda en çok bir top mu yoksa en az bir top mu olması gerektiğini söyler. Gölgeli hücreler Bölüm 1 ve 2'de ispatlanır. Diğer her hücre, onu ispatlayan bölümü belirtir.
+On iki katlı yol: $k$ topu $n$ kutuya koymanın yollarının sayısı. Satırlar, topların ve kutuların farklı (D) mı özdeş (I) mi olduğunu söyler. Sütunlar, her yerleştirmeye izin verilip verilmediğini, her kutuda en çok bir top mu yoksa en az bir top mu olması gerektiğini söyler. Boyalı hücreler Bölüm 1 ve 2'de ispatlanır. Diğer her hücre, onu ispatlayan bölümü belirtir.
 :::
 
 Yedi hücre bu bölümden ve Bölüm 1'den gelir. İlk iki satırda, birinci satırın örten fonksiyonları dışındaki bütün hücreler ispatlanmıştır:

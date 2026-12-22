@@ -43,7 +43,7 @@ Bu indirgeme bağıntısı, $S(n, k)$ ve $c(n, k)$ için olanlarla aynı biçimd
 | 9 | 1 | 4 | 7 | 6 | 5 | 3 | 2 | 1 | 1 | | 30 |
 | 10 | 1 | 5 | 8 | 9 | 7 | 5 | 3 | 2 | 1 | 1 | 42 |
 
-Son sütun, Bölüm 7'deki $p(n)$ sayılarını yineler. $p_2$ sütunu $\lfloor n/2 \rfloor$'dir: $a \ge b \ge 1$ olan $a + b$ bölüntüsü $b$ ile belirlenir ve $1 \le b \le n/2$'dir. Her satırın sonuna doğru elemanlar, tersten okunan $1, 1, 2, 3, 5, 7, \dots$ dizisidir, yani $p(m)$ sayılarının kendileridir (@exr:ptn-parts-small).
+Son sütun, Bölüm 7'deki $p(n)$ sayılarını yineler. $p_2$ sütunu $\lfloor n/2 \rfloor$'dir: $n$'nin $a \ge b \ge 1$ olan bir $a + b$ bölüntüsü $b$ ile belirlenir ve $1 \le b \le n/2$'dir. Her satırın sonuna doğru elemanlar, tersten okunan $1, 1, 2, 3, 5, 7, \dots$ dizisidir, yani $p(m)$ sayılarının kendileridir (@exr:ptn-parts-small).
 
 ## Eşlenik bölüntü
 
@@ -56,7 +56,7 @@ Ferrers diyagramı, $\lambda$ diyagramının sol üst köşeden geçen köşegen
 :::
 
 ::: figure fig:ptn-conjugate {fig=d1-conjugate-partition width=0.75}
-$5 + 3 + 3 + 1$ bölüntüsü ve onun eşleniği $4 + 3 + 3 + 1 + 1$. Soldaki diyagramın gölgeli ilk sütunu 4 hücrelidir ve sağdaki diyagramın ilk satırı olur. Her diyagram 12 hücre içerir.
+$5 + 3 + 3 + 1$ bölüntüsü ve onun eşleniği $4 + 3 + 3 + 1 + 1$. Soldaki diyagramın boyalı ilk sütunu 4 hücrelidir ve sağdaki diyagramın ilk satırı olur. Her diyagram 12 hücre içerir.
 :::
 
 $\lambda = 5 + 3 + 3 + 1$ için dört parça en az 1, üç parça en az 2 ve en az 3, bir parça da en az 4 ve en az 5'tir. Yani @fig:ptn-conjugate içindeki gibi $\lambda' = 4 + 3 + 3 + 1 + 1$ olur.

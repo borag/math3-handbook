@@ -21,7 +21,7 @@ Bağlantılı bir çizgenin sonlu sayıda kapsayan ağacı vardır, bu yüzden b
 $S \ne \emptyset$ ve $S \ne V$ olan bir $S$ köşe kümesi için, $S$'nin [kesim]{.idx}i, bir ucu $S$ içinde, bir ucu $S$ dışında olan ayrıtların kümesidir. Bir kapsayan ağaç her kesimden bir ayrıt içermelidir: ağaçta $S$'nin bir köşesinden $S$ dışındaki bir köşeye giden yol, $S$'den bir ayrıtta çıkar.
 
 ::: theorem thm:cut-property (Kesim özelliği)
-$G$ bağlantılı ve ağırlıklı bir çizge olsun ve $F$, bir en küçük kapsayan ağaçta bulunan bir ayrıt kümesi olsun. $S$, $S \ne \emptyset$, $S \ne V$ olan ve $F$'nin hiçbir ayrıtının $S$'nin kesiminde olmadığı bir köşe kümesi olsun. $e$, $S$'nin kesimindeki en küçük ağırlıklı ayrıt ise $F \cup \{e\}$ bir en küçük kapsayan ağaçta bulunur.
+$G$ bağlantılı ve ağırlıklı bir çizge olsun ve $F$, bir en küçük kapsayan ağaçta bulunan bir ayrıt kümesi olsun. $S$, $S \ne \emptyset$, $S \ne V$ olan ve $F$'nin hiçbir ayrıtının $S$'nin kesiminde olmadığı bir köşe kümesi olsun. $e$, $S$'nin kesimindeki en küçük ağırlıklı bir ayrıt ise $F \cup \{e\}$ bir en küçük kapsayan ağaçta bulunur.
 :::
 
 ::: proof
@@ -110,7 +110,7 @@ func (uf *UnionFind) Union(x, y int) bool {
 ```
 
 ::: figure fig:union-find {fig=d1-union-find width=0.7}
-Bir birleştir-bul ağacı. Solda: $\mathrm{Find}(5)$ renkli yoldan 1 köküne tırmanır. Sağda: çağrıdan sonra o yoldaki elemanlar doğrudan köke bakar ve onlardan herhangi birinden sonra yapılan bir $\mathrm{Find}$ tek adım atar.
+Bir birleştir-bul ağacı. Solda: $\mathrm{Find}(5)$ renkli yoldan 1 köküne tırmanır. Sağda: çağrıdan sonra o yoldaki elemanlar doğrudan köke bakar ve daha sonra onlardan herhangi birinden başlatılan bir $\mathrm{Find}$ tek adım atar.
 :::
 
 ::: proposition prop:tree-union-size (Büyüklüğe göre birleştirme ağaçları yassı tutar)
@@ -118,7 +118,7 @@ Büyüklüğe göre birleştirmede, yüksekliği $h$ olan her ağacın en az $2^
 :::
 
 ::: proof
-Birleştirme sayısı üzerinden tümevarım kullanıyoruz ve yol sıkıştırma yalnızca yükseklikleri düşürür. Başlangıçta her ağacın yüksekliği 0 ve 1 elemanı vardır. Bir birleştirme, büyüklüğü $b$ ve yüksekliği $h_s$ olan küçük ağacın $s$ kökünü, büyüklüğü $a \ge b$ olan bir ağacın $r$ kökünün altına asar. Yeni yükseklik en çok $h_r$ ve $h_s + 1$ değerlerinden büyüğüdür. Yeni ağacın $a + b \ge 2b \ge 2 \cdot 2^{h_s}$ elemanı vardır ve ayrıca en az $2^{h_r}$ elemanı vardır. Dolayısıyla yeni $h$ yüksekliği için en az $2^{h}$ elemanı vardır. Bir ağacın en çok $n$ elemanı vardır, yani $2^h \le n$.
+Birleştirme sayısı üzerinden tümevarım kullanıyoruz ve yol sıkıştırma yalnızca yükseklikleri düşürür. Başlangıçta her ağacın yüksekliği 0'dır ve 1 elemanı vardır. Bir birleştirme, büyüklüğü $b$ ve yüksekliği $h_s$ olan küçük ağacın $s$ kökünü, büyüklüğü $a \ge b$ olan bir ağacın $r$ kökünün altına asar. Yeni yükseklik en çok $h_r$ ile $h_s + 1$ değerlerinin büyüğü kadardır. Yeni ağacın $a + b \ge 2b \ge 2 \cdot 2^{h_s}$ elemanı vardır ve ayrıca en az $2^{h_r}$ elemanı vardır. Dolayısıyla yeni $h$ yüksekliği için en az $2^{h}$ elemanı vardır. Bir ağacın en çok $n$ elemanı vardır, yani $2^h \le n$.
 :::
 
 Yol sıkıştırma da kullanıldığında Tarjan, $n$ eleman üzerindeki $k$ işlemin $k \, \alpha(n)$ ile orantılı bir sürede yapıldığını ispatladı. Burada $\alpha$ o kadar yavaş büyür ki bir bilgisayara sığan her $n$ için $\alpha(n) \le 4$'tür [@tarjan1975]. O zaman ayrıtları sıralamak geri kalan işlerden daha pahalıdır ve Kruskal algoritması $m \log m$ ile orantılı sürede çalışır. `examples/D1/mst` içindeki `Kruskal` fonksiyonu ayrıtları sıralar ve sonra şunu yapar:

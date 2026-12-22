@@ -74,7 +74,7 @@ reviewed_by: ""
 ::: solution exr:col-euler-check
 1. Yüzlerin uzunlukları toplamı $3f = 2e$ eder ve $v = 8$ ile $v - e + f = 2$ olur. Yani $8 - e + \frac{2e}{3} = 2$, buradan $e = 18$ ve $f = 12$ bulunur.
 2. $v = 2 + e - f = 2 + 12 - 5 = 9$.
-3. Bir cevap: $1, 2, 3, 4$ karesi ve $13$ köşegeni, bir de dışarıda 1 ve 2'ye bağlı bir 5 köşesi. Yüzler $1, 2, 3$, $1, 3, 4$ ve $1, 2, 5$ üçgenleridir ve sınırı $1, 5, 2, 3, 4$ olan dış yüzdür. Uzunluklar $3 + 3 + 3 + 5 = 14 = 2 \cdot 7$ eder ve $5 - 7 + 4 = 2$.
+3. Bir cevap: $1, 2, 3, 4$ karesi ve $13$ köşegeni, bir de dışarıda 1 ve 2'ye bağlı bir 5 köşesi. Yüzler $1, 2, 3$, $1, 3, 4$ ve $1, 2, 5$ üçgenleri ile sınırı $1, 5, 2, 3, 4$ olan dış yüzdür. Uzunluklar $3 + 3 + 3 + 5 = 14 = 2 \cdot 7$ eder ve $5 - 7 + 4 = 2$.
 :::
 
 ::: solution exr:col-edge-small
@@ -86,7 +86,7 @@ reviewed_by: ""
 
 ::: solution exr:col-euler-components
 1. $e$ üzerinden tümevarım kullanırız. $e = 0$ ise çizge $v$ noktadır, $k = v$ ve $f = 1$ olur, ve $v - 0 + 1 = 1 + k$. $e \ge 1$ olsun. $G$'nin bir döngüsü varsa, @thm:euler-formula ispatındaki gibi bir döngünün bir ayrıtını silin: $e$ ve $f$ 1 azalır, $k$ aynı kalır, çünkü uçlar hâlâ bağlıdır. $G$'nin döngüsü yoksa, bir bileşen ayrıtı olan bir ağaçtır ve bir $x$ yaprağı vardır. $x$'teki ayrıtı silin ama $x$'i köşe olarak tutun. Teoremin ispatındaki akıl yürütmeyle yüzler değişmez ve $x$ kendi başına bir bileşen olur. Yani $e$ 1 azalır ve $k$ 1 artar, ve $v - (e - 1) + f = 1 + (k + 1)$ ifadesi $v - e + f = 1 + k$ verir. Bağlantılı durumdan fark şudur: yaprak ayrıtını silmek artık bir bileşen ekler, daha önce ise yaprağın kendisini siliyorduk.
-2. Bileşenler $H_1, \dots, H_k$ olsun, $v_i$ köşeli ve $e_i$ ayrıtlı. Her biri düzlemseldir. $v_i \ge 3$ ise @prop:planar-edge-bound ile $e_i \le 3v_i - 6 \le 3v_i$. $v_i \le 2$ ise $e_i \le 1$ ve yine $e_i \le 3v_i$. Bazı $H_i$ için $v_i \ge 3$ ise toplayın: $e \le (3v_i - 6) + \sum_{j \ne i} 3v_j = 3v - 6$. Bütün bileşenlerin en çok 2 köşesi varsa $e \le v/2$ olur ve $v \ge 3$ için $v/2 \le 3v - 6$.
+2. Bileşenler $H_1, \dots, H_k$ olsun, $v_i$ köşeli ve $e_i$ ayrıtlı. Her biri düzlemseldir. $v_i \ge 3$ ise @prop:planar-edge-bound ile $e_i \le 3v_i - 6 \le 3v_i$. $v_i \le 2$ ise $e_i \le 1$ ve yine $e_i \le 3v_i$. Bir $H_i$ için $v_i \ge 3$ ise toplayın: $e \le (3v_i - 6) + \sum_{j \ne i} 3v_j = 3v - 6$. Bütün bileşenlerin en çok 2 köşesi varsa $e \le v/2$ olur ve $v \ge 3$ için $v/2 \le 3v - 6$.
 :::
 
 ::: solution exr:col-petersen-nonplanar

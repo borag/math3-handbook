@@ -14,7 +14,7 @@ Bir $A$ kümesinin bölüntüsü, ikişer ikişer ayrık olan ve birleşimi $A$ 
 $n, k \ge 0$ tam sayılar olsun. $[n]$'nin $k$ bloklu bir bölüntüsü, $[n]$'nin tam olarak $k$ bloğu olan bir [[partition|bölüntüsüdür]]. Bölüntüyü çubuklu bir kelime olarak yazarız: her blok elemanlarını artan sırayla sıralar ve bloklar en küçük elemanlarının sırasına göre ardı ardına gelir.
 :::
 
-Böylece $13|24$, $[4]$'ün iki bloklu $\{\{1, 3\}, \{2, 4\}\}$ bölüntüsüdür ve $1|2|34$ üç bloklu bir bölüntüdür. Bu kurallarla her bölüntünün tek bir kelimesi vardır. $n = 0$ için boş kümenin tek bir bölüntüsü vardır: boş blok kümesi. Bu bölüntünün $k = 0$ bloğu vardır.
+Böylece $13|24$, $[4]$'ün iki bloklu $\{\{1, 3\}, \{2, 4\}\}$ bölüntüsüdür ve $1|2|34$ üç bloklu bir bölüntüdür. Bu kurallarla her bölüntünün tek bir kelimesi vardır. $n = 0$ için boş kümenin tek bir bölüntüsü vardır: hiç blok içermeyen boş küme. Bu bölüntünün $k = 0$ bloğu vardır.
 
 ::: definition def:stirling-second (İkinci tür Stirling sayıları)
 $n, k \ge 0$ tam sayılar olsun. $[n]$'nin $k$ bloklu bölüntülerinin sayısına **ikinci tür Stirling sayısı** (Stirling number of the second kind) denir ve bu sayı $S(n, k)$ ile gösterilir.

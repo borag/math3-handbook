@@ -21,7 +21,7 @@ Her kutuda en çok bir nesne olsaydı toplam en çok $\lvert B \rvert$ olurdu ve
 ::: lean thm:pigeonhole
 :::
 
-$A_b$ kümeleri $f$'nin lifleridir ve $\lvert A \rvert = \sum_b \lvert A_b \rvert$ özdeşliği, bu bölümdeki ilkenin bütün biçimlerinin kaynağıdır. Karşıt ters biçimiyle teorem şunu söyler: sonlu kümeler arasında [[injective|birebir]] bir $f \colon A \to B$ fonksiyonu $\lvert A \rvert \le \lvert B \rvert$ olmasını gerektirir. Mathlib bu teoremi `Fintype.exists_ne_map_eq_of_card_lt` olarak ifade eder.
+$A_b$ kümeleri $f$'nin lifleridir ve $\lvert A \rvert = \sum_b \lvert A_b \rvert$ özdeşliği, ilkenin bu bölümdeki bütün biçimlerinin kaynağıdır. Karşıt ters biçimiyle teorem şunu söyler: sonlu kümeler arasında [[injective|birebir]] bir $f \colon A \to B$ fonksiyonu $\lvert A \rvert \le \lvert B \rvert$ olmasını gerektirir. Mathlib bu teoremi `Fintype.exists_ne_map_eq_of_card_lt` olarak ifade eder.
 
 İlke bize bir kutuda iki nesne olduğunu söyler. Hangi kutu olduğunu söylemez ve bulmak için bakmaktan başka bir yol vermez. Gücü de sınırı da budur: varlığı yalnızca sayarak ispatlar, bu yüzden fonksiyon hakkında iki kümenin büyüklüklerinden başka hiçbir şey bilmediğimizde bile uygulanır.
 
@@ -48,5 +48,5 @@ Son örnek eskidir: 1622 tarihli bir kitap bile bu biçimde akıl yürütmüşt�
 ::: check chk:pig-principle
 1. Bir çekmecede 5 renkte çorap var. Karanlıkta aynı renkten iki çorap aldığınızdan emin olmak için kaç çorap almalısınız?
 2. $\{1, \dots, 10\}$ kümesinden 6 sayı seçin. Neden bunlardan ikisinin toplamı 11'dir?
-3. $\{1, \dots, 10\}$ kümesinden hiçbiri ardışık olmayan 5 sayı verin ve bunun @ex:pig-consecutive ile neden çelişmediğini açıklayın.
+3. $\{1, \dots, 10\}$ kümesinden hiçbir ikisi ardışık olmayan 5 sayı verin ve bunun @ex:pig-consecutive ile neden çelişmediğini açıklayın.
 :::

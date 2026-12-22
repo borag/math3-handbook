@@ -11,7 +11,7 @@ reviewed_by: ""
 - $[n]$'nin düzensiz sıralamaları, yani sabit noktası olmayan permütasyonları (@def:derangement), $D_n = n! \sum_{k=0}^{n} (-1)^k / k!$ tanedir (@thm:derangement-count) ve $D_n = n D_{n-1} + (-1)^n$ olur. Tam $\binom{n}{k} D_{n-k}$ permütasyonun $k$ sabit noktası vardır. N1 ile Bağlantı kısmında $D_n / n!$, $1/e$'ye yakınsar.
 - $n$ elemanlı bir kümeden $k$ elemanlı bir kümeye örten fonksiyonların sayısı $\operatorname{Sur}(n, k) = \sum_j (-1)^j \binom{k}{j} (k-j)^n$ olur (@def:surjection-count, @thm:surjection-count) ve boş olmayan $k$ bloğa bölüntülerin sayısı $S(n, k)$ olmak üzere $\operatorname{Sur}(n, k) = k! \, S(n, k)$ olur (@prop:ie-stirling-formula).
 - Euler phi fonksiyonu $\varphi(n)$, $\gcd(m, n) = 1$ olan $m \in [n]$ elemanlarını sayar (@def:euler-phi) ve çarpım $n$'nin asal bölenleri üzerinden alınmak üzere $\varphi(n) = n \prod_{p \mid n} (1 - 1/p)$ olur (@thm:totient-formula). Bir kalbur, $m \le n$ olan bütün $m$'ler için $\varphi(m)$'yi bir kerede hesaplar (@alg:totient-sieve).
-- Dönüşümlü toplam $(-1)^t S_t$ teriminden sonra kesilirse, çift $t$ için bir üst sınır, tek $t$ için bir alt sınırdır (@thm:bonferroni). $t = 1$ durumu birleşim sınırıdır.
+- Alterne toplam $(-1)^t S_t$ teriminden sonra kesilirse, çift $t$ için bir üst sınır, tek $t$ için bir alt sınırdır (@thm:bonferroni). $t = 1$ durumu birleşim sınırıdır.
 
 ## Semboller
 

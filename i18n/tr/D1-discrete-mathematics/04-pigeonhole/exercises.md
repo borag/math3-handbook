@@ -98,7 +98,7 @@ Mathlib ile Lean'de `Fintype.exists_ne_map_eq_of_card_lt`, `Fintype.card β < Fi
 :::
 
 ::: exercise exr:pig-random-lis {level=4 source=vershik1977}
-$\pi$, $1, \dots, n$ sayılarının rastgele bir permütasyonu olsun ve $n!$ permütasyonun hepsi eşit olasılıklı olsun. $L_n$, $\pi$'nin en uzun artan alt dizisinin uzunluğu, $D_n$ de en uzun azalan alt dizisinin uzunluğu olsun. P1 Olasılık cildindeki gibi bir sayımın beklenen değerini $\mathbb{E}$ ile gösterin: bir sayımlar toplamının ortalaması, sayımların ortalamalarının toplamıdır.
+$\pi$, $1, \dots, n$ sayılarının rastgele bir permütasyonu olsun ve $n!$ permütasyonun hepsi eşit olasılıklı olsun. $L_n$, $\pi$'nin en uzun artan alt dizisinin uzunluğu, $D_n$ de en uzun azalan alt dizisinin uzunluğu olsun. P1 Olasılık cildindeki gibi, bir sayımın $\mathbb{E}$ ile gösterilen beklenen değerini kullanın: bir sayımlar toplamının ortalaması, sayımların ortalamalarının toplamıdır.
 
 1. $X_k$, uzunluğu $k$ olan artan alt dizilerin sayısı olsun. $\mathbb{E} X_k = \binom{n}{k}/k!$ olduğunu gösterin.
 2. $\Pr(L_n \ge k) \le \mathbb{E} X_k \le (e^2 n / k^2)^k$ olduğunu gösterin. (İpucu: $\binom{n}{k} \le n^k/k!$ ve $k^k/k!$ sayısı $e^k$ serisinin bir terimi olduğundan $k! \ge (k/e)^k$.) Her $\varepsilon > 0$ için yeterince büyük bütün $n$ değerlerinde $\mathbb{E} L_n \le (1 + \varepsilon) e \sqrt{n}$ olduğunu sonuç olarak çıkarın.
@@ -109,7 +109,7 @@ $\pi$, $1, \dots, n$ sayılarının rastgele bir permütasyonu olsun ve $n!$ per
 ## Konuşalım
 
 - Güvercin yuvası ilkesi, bir şehirde iki kişinin saç telinin sayısının aynı olduğunu ispatlar ama o kişileri adlandıramaz. Hiçbir şeyi adlandırmayan bir ispat tam bir ispat mıdır? Kısım 4'teki gibi bir algoritma veren bir ispatla karşılaştırın.
-- Bu bölümün her kullanımında zor adım kutuların seçimiydi: kalanlar, tek çarpanlar, küçük kareler, ikili etiketler, desteler. İki kullanım seçin ve birinin kutuları nasıl bulabileceğini tartışın.
+- Bu bölümün her kullanımında zor adım kutuların seçimiydi: kalanlar, tek çarpanlar, küçük kareler, ikili etiketler, desteler. İki kullanım seçin ve bir insanın bu kutuları nasıl bulmuş olabileceğini tartışın.
 - Sabır sıralaması bir kart oyunudur ve aynı zamanda kendi problemi için en hızlı algoritmalardan biridir. Bir algoritma saklayan başka oyunları ya da bulmacaları tartışın.
 - @fig:monotone-subsequence ve @exr:pig-random-lis, tipik bir permütasyonun en kötü durumdan çok daha uzun monoton alt dizilere sahip olduğunu gösterir. En kötü durum ne zaman önemlidir, tipik durum ne zaman?
 - Sonsuz güvercin yuvası ilkesi, bir basamağın $\pi$ içinde sonsuz kez göründüğünü söyler ama hangisi olduğunu kimse bilmez. $\pi$ sayısının basamakları hakkında neyi bildiğimizi ve neyi bilmediğimizi tartışın.

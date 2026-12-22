@@ -29,7 +29,7 @@ Herhangi bir toplantıda, tek sayıda el sıkmış kişilerin sayısı çifttir.
 :::
 
 ::: proof
-@eq:cnt-handshake içindeki toplamı, $\deg(p)$ değeri çift olan kişiler ve $\deg(p)$ değeri tek olan kişiler diye ikiye ayırın. Toplam çifttir ve ilk kısım çift sayıların toplamıdır, bu yüzden o da çifttir. O hâlde ikinci kısım çifttir. Tek sayılardan oluşan bir toplam yalnızca terim sayısı çiftse çifttir.
+@eq:cnt-handshake içindeki toplamı, $\deg(p)$ değeri çift olan kişiler ve $\deg(p)$ değeri tek olan kişiler diye ikiye ayırın. Toplam çifttir ve ilk parça çift sayıların toplamıdır, bu yüzden o da çifttir. O hâlde ikinci parça çifttir. Tek sayılardan oluşan bir toplam yalnızca terim sayısı çiftse çifttir.
 :::
 
 ::: example ex:cnt-nine-three (Olanaksız bir toplantı)
@@ -53,7 +53,7 @@ Bir cismin yalnızca kare ve üçgen yüzleri var. 24 köşesinin her birinde 4 
 Euler, el sıkışma sayımını Königsberg köprüleri üzerine yazdığı makalesinde belirtmiştir [@euler1741]. Kasaba halkının istediği yürüyüşün var olmadığını göstermek için buna ihtiyaç duymuştur. Bölüm 9 bu hikâyeyi anlatır.
 
 ::: pitfall pit:cnt-count-each-once (Her el sıkışmayı bir kez sayın)
-El sıkışmaları sıralı $(p, q)$ ikilileri olarak yazan bir listede her el sıkışma iki kez geçer: $(p, q)$ ve $(q, p)$ olarak. @eq:cnt-handshake içindeki 2 çarpanı budur. Bunu unutursanız el sıkışma sayısı iki kat fazla çıkar.
+El sıkışmaları sıralı $(p, q)$ ikilileri olarak yazan bir listede her el sıkışma iki kez geçer: $(p, q)$ ve $(q, p)$ olarak. @eq:cnt-handshake içindeki 2 çarpanı budur. Bunu unutursanız el sıkışma sayısı olması gerekenin iki katı çıkar.
 :::
 
 ::: check chk:cnt-handshake

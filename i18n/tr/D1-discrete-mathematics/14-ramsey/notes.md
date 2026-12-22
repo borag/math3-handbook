@@ -8,11 +8,11 @@ reviewed_by: ""
 
 ## Tarihçe
 
-F. P. Ramsey teoremini 1930'da, bir mantık problemi olan bir formül sınıfı için karar problemi üzerine yazdığı bir makalede bir lemma olarak ispatladı [@ramsey1930]. Aynı yıl 26 yaşında öldü. Teorem, P. Erdős ve G. Szekeres'in 1935 tarihli bir makalesiyle yaygın olarak bilinir oldu [@erdos1935]. Onlar teoremi düzlemdeki noktalar bağlamında yeniden buldu ve Kısım 2'deki $R(s, t) \le \binom{s + t - 2}{s - 1}$ sınırını ispatladı. Altı kişilik parti problemi 1950'lerde bir yarışma sorusu olarak ortaya çıktı. A. W. Goodman, 1959'da tek renkli üçgenleri saydı [@goodman1959].
+F. P. Ramsey teoremini 1930'da, bir mantık problemi, yani bir formül sınıfının karar problemi üzerine yazdığı bir makalede bir lemma olarak ispatladı [@ramsey1930]. Aynı yıl 26 yaşında öldü. Teorem, P. Erdős ve G. Szekeres'in 1935 tarihli bir makalesiyle yaygın olarak bilinir oldu [@erdos1935]. Onlar teoremi düzlemdeki noktalar bağlamında yeniden buldu ve Kısım 2'deki $R(s, t) \le \binom{s + t - 2}{s - 1}$ sınırını ispatladı. Altı kişilik parti problemi 1950'lerde bir yarışma sorusu olarak ortaya çıktı. A. W. Goodman, 1959'da tek renkli üçgenleri saydı [@goodman1959].
 
 1947'de Erdős, $R(k, k) > 2^{k/2}$ alt sınırını sayma yoluyla ispatladı [@erdos1947]. Bu kısa makale, çoğu zaman Bölüm 15'teki olasılıksal yöntemin başlangıcı sayılır. R. E. Greenwood ve A. M. Gleason, 1955'te $R(3, 4) = 9$, $R(3, 5) = 14$, $R(4, 4) = 18$ ve $R(3, 3, 3) = 17$ değerlerini hesapladı [@greenwood1955]. Sonraki değerler için bilgisayarlar gerekti: B. McKay ve S. Radziszowski 1995'te $R(4, 5) = 25$ olduğunu ispatladı. S. Radziszowski, bilinen bütün küçük Ramsey sayılarının ve sınırlarının bir derlemesini tutuyor [@radziszowski2026]. Bu derlemenin en yeni girdileri arasında V. Angeltveit ve B. McKay'in $R(5, 5) \le 46$ sınırı da var [@angeltveit2024].
 
-I. Schur teoremini 1916'da denklikler için ispatladı [@schur1916], B. L. van der Waerden ise kendi teoremini 1927'de ispatladı [@waerden1927]. İkisi de Ramsey'in makalesinden önce gelir. Sonraki çalışmalar, bu üç sonucun tek bir teoriye ait olduğunu gösterdi. R. L. Graham, B. L. Rothschild ve J. H. Spencer'ın kitabı bu teorinin standart kaynağıdır [@graham1990].
+I. Schur teoremini 1916'da denklikler için ispatladı [@schur1916], B. L. van der Waerden ise kendi teoremini 1927'de ispatladı [@waerden1927]. İkisi de Ramsey'nin makalesinden önce gelir. Sonraki çalışmalar, bu üç sonucun tek bir teoriye ait olduğunu gösterdi. R. L. Graham, B. L. Rothschild ve J. H. Spencer'ın kitabı bu teorinin standart kaynağıdır [@graham1990].
 
 ## Buradan nereye
 

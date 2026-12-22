@@ -44,7 +44,7 @@ Bir $s$ düzenini sabitleyin. Onun $0, 1, \dots, n - 1$ yer döndürülmüş $n$
 İkinci bir ispat önce sabit bir kişiyi oturtur. Döndürmeler önemli olmadığı için masayı bu kişi 0 numaralı koltukta olacak şekilde döndürebiliriz. Diğer $n - 1$ kişi kalan koltukları $(n - 1)!$ yolla doldurur ve farklı doldurmalar birbirinin döndürülmüş hâli değildir.
 
 ::: example ex:sel-dinner (Bir yemek masası)
-Altı konuk yuvarlak bir masaya $5! = 120$ yolla oturur. Ayna görüntüsü olan düzenler de aynı sayılırsa, her kişinin iki komşusu yine aynı olduğundan, her sınıfın büyüklüğü iki katına çıkar. $n \ge 3$ için bir düzen ile ayna görüntüsü hiçbir zaman birbirinin döndürülmüş hâli değildir, bu yüzden $120 / 2 = 60$ düzen vardır. Konuklardan ikisi yan yana oturmak zorundaysa onları tek bir blok olarak birleştirin: 5 blok $4! = 24$ yolla oturur ve bloktaki iki kişi yer değiştirebilir, böylece $48$ düzen elde edilir.
+Altı konuk yuvarlak bir masaya $5! = 120$ yolla oturur. Birbirinin ayna görüntüsü olan düzenler de aynı sayılırsa, her kişinin iki komşusu yine aynı olduğundan, her sınıfın büyüklüğü iki katına çıkar. $n \ge 3$ için bir düzen ile ayna görüntüsü hiçbir zaman birbirinin döndürülmüş hâli değildir, bu yüzden $120 / 2 = 60$ düzen vardır. Konuklardan ikisi yan yana oturmak zorundaysa onları tek bir blok olarak birleştirin: 5 blok $4! = 24$ yolla oturur ve bloktaki iki kişi yer değiştirebilir, böylece $48$ düzen elde edilir.
 :::
 
 ## Kolyeler: bölmenin işlemediği yer

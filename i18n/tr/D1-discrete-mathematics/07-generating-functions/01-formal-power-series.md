@@ -19,7 +19,7 @@ $a_n$ sayısı, $A(x)$ içinde $x^n$'nin katsayısıdır ve onu $[x^n] A(x)$ diy
 $x$ harfi, katsayıların yerlerini işaretleyen bir semboldür. Bir sayı değildir ve bu bölümde, Kısım 7'deki Bağlantı dışında, yerine hiçbir sayı koymayız. Bu yüzden yakınsaklık sorusu ortaya çıkmaz: $\sum_{n \ge 0} n! \, x^n$, hiçbir $x \ne 0$ için yakınsamasa da diğerleri kadar geçerli bir formal kuvvet serisidir. Polinom, sıfırdan farklı katsayısı sonlu sayıda olan bir formal kuvvet serisidir. Katsayılar karmaşık sayılar da olabilir; aşağıdaki bütün kurallar aynı kalır. Karışıklık olmadığında “formal kuvvet serisi” yerine “seri” deriz.
 
 ::: definition def:ordinary-generating-function (Sıradan üreteç fonksiyon)
-$\sum_{n \ge 0} a_n x^n$ formal kuvvet serisine $(a_n)_{n \ge 0}$ dizisinin **sıradan üreteç fonksiyon** (ordinary generating function) denir.
+$\sum_{n \ge 0} a_n x^n$ formal kuvvet serisine $(a_n)_{n \ge 0}$ dizisinin **sıradan üreteç fonksiyon**u (ordinary generating function) denir.
 :::
 
 Yani bir dizi ile üreteç fonksiyonu, iki biçimde yazılmış aynı nesnedir. “Sıradan” sözü onu Kısım 6'daki üstel üreteç fonksiyonlardan ayırır ve karışıklık olmadığında onu yazmayız. Bazı ilk örnekler:
@@ -31,7 +31,7 @@ Yani bir dizi ile üreteç fonksiyonu, iki biçimde yazılmış aynı nesnedir. 
 
 ## Toplamlar ve çarpımlar
 
-Seriler terim terim toplanır ve sayılarla çarpılır: $A(x) + B(x)$ içinde $x^n$'nin katsayısı $a_n + b_n$, $c A(x)$ içinde ise $c a_n$'dir. Çarpım, polinomların çarpımını taklit eder. $\sum a_i x^i$ ile $\sum b_j x^j$'yi çarpmak için her terimi her terimle çarpın ve kuvvetleri toplayın: $a_i x^i \cdot b_j x^j = a_i b_j x^{i+j}$. $i + j = n$ olan terimler sonlu sayıdadır, bu yüzden $x^n$'nin katsayısı sonlu bir toplamdır.
+Seriler terim terim toplanır ve sayılarla çarpılır: $A(x) + B(x)$ içinde $x^n$'nin katsayısı $a_n + b_n$, $c A(x)$ içinde ise $c a_n$'dir. Çarpım, polinomların çarpımını taklit eder. $\sum a_i x^i$ ile $\sum b_j x^j$'yi çarpmak için her terimi her terimle çarpın ve aynı kuvvetleri bir araya getirin: $a_i x^i \cdot b_j x^j = a_i b_j x^{i+j}$. $i + j = n$ olan terimler sonlu sayıdadır, bu yüzden $x^n$'nin katsayısı sonlu bir toplamdır.
 
 ::: proposition prop:convolution-product (Konvolüsyon olarak çarpım)
 $A(x) = \sum a_n x^n$ ile $B(x) = \sum b_n x^n$ serilerinin çarpımını, katsayıları şöyle olan $A(x) B(x) = \sum c_n x^n$ serisi olarak tanımlayın:
@@ -40,7 +40,7 @@ Bu çarpım, polinomların çarpımıyla uyumludur; değişmeli ve birleşmelidi
 :::
 
 ::: proof
-Polinomlarda çarpımdaki $x^n$ katsayısı aynı toplamdır; yalnızca büyük indeksler için $a_k = 0$ ya da $b_{n-k} = 0$ olur. @eq:gf-convolution toplamı, $i + j = n$ olan $i, j \ge 0$ tam sayı ikilileri $(i, j)$ üzerinden $a_i b_j$ değerlerinin toplamıdır. $A$ ile $B$'nin yerlerini değiştirdiğimizde bu tanım değişmez, bu yüzden çarpım değişmelidir. $(A(x) B(x)) C(x)$ içinde $x^n$'nin katsayısı şudur:
+Polinomlarda çarpımdaki $x^n$ katsayısı aynı toplamdır; yalnızca büyük indisler için $a_k = 0$ ya da $b_{n-k} = 0$ olur. @eq:gf-convolution toplamı, $i + j = n$ olan $i, j \ge 0$ tam sayı ikilileri $(i, j)$ üzerinden $a_i b_j$ değerlerinin toplamıdır. $A$ ile $B$'nin yerlerini değiştirdiğimizde bu tanım değişmez, bu yüzden çarpım değişmelidir. $(A(x) B(x)) C(x)$ içinde $x^n$'nin katsayısı şudur:
 $$ \sum_{k + l = n} \Bigl( \sum_{i + j = k} a_i b_j \Bigr) c_l = \sum_{i + j + l = n} a_i b_j c_l , $$
 Bu, $i + j + l = n$ olan $i, j, l \ge 0$ tam sayı üçlüleri $(i, j, l)$ üzerinden alınan bir toplamdır. $A(x) (B(x) C(x))$ için aynı hesap aynı toplamı verir, bu yüzden çarpım birleşmelidir. $A(x)(B(x) + C(x))$ içinde $x^n$'nin katsayısı $\sum a_k (b_{n-k} + c_{n-k})$'dır ve bu, $A(x) B(x) + A(x) C(x)$ içindeki katsayıdır. Son olarak, $1$ ile çarpımda $c_n = 1 \cdot a_n$ olur.
 :::
@@ -51,10 +51,10 @@ Bu, $i + j + l = n$ olan $i, j, l \ge 0$ tam sayı üçlüleri $(i, j, l)$ üzer
 @eq:gf-convolution ile $(a_n)$ ve $(b_n)$ dizilerinden yapılan $(c_n)$ dizisi, iki dizinin konvolüsyonudur. @fig:gf-convolution içindeki resim, terimlerinin nereden geldiğini gösterir. $a_i b_j$ çarpımlarını bir tabloya yazın: $i$ sütunlar boyunca, $j$ satırlar boyunca olsun. O zaman $c_n$, $i + j = n$ köşegenindeki tablo elemanlarının toplamıdır.
 
 ::: figure fig:gf-convolution {fig=d1-convolution width=0.85}
-$a_i b_j$ çarpımları bir tabloda; $i$ sütunlar boyunca, $j$ satırlar boyunca. $A(x) B(x)$ içinde $x^n$'nin $c_n$ katsayısı, $i + j = n$ köşegeni boyunca alınan toplamdır; taralı köşegen $c_4$'ü verir. $a_i = i + 1$ ve $b_j = 1$ için toplamlar $c_n = 1 + 2 + \dots + (n + 1)$ olur.
+$a_i b_j$ çarpımları bir tabloda; $i$ sütunlar boyunca, $j$ satırlar boyunca. $A(x) B(x)$ içinde $x^n$'nin $c_n$ katsayısı, $i + j = n$ köşegeni boyunca alınan toplamdır; boyalı köşegen $c_4$'ü verir. $a_i = i + 1$ ve $b_j = 1$ için toplamlar $c_n = 1 + 2 + \dots + (n + 1)$ olur.
 :::
 
-$x^m$ ile çarpmak bir seriyi kaydırır: $x^m A(x) = \sum_{n \ge m} a_{n-m} x^n$. Özellikle, $x^m A(x)$ içinde $n < m$ için $x^n$'nin katsayısı 0'dır.
+$x^m$ ile çarpmak bir seriyi kaydırır: $x^m A(x) = \sum_{n \ge m} a_{n-m} x^n$. Özel olarak, $x^m A(x)$ içinde $n < m$ için $x^n$'nin katsayısı 0'dır.
 
 ## Çarpımın sayma anlamı
 
@@ -72,7 +72,7 @@ Yukarıdaki listedeki gibi, $a_n$, $\{0, 1\}$ üzerinde yan yana iki tane 1 içe
 
 ## Türevler
 
-Kalkülüste $x^n$'nin türevi $n x^{n-1}$'dir. Bu kuralı, limit kullanmadan bir tanım olarak kopyalarız.
+Analizde $x^n$'nin türevi $n x^{n-1}$'dir. Bu kuralı, limit kullanmadan bir tanım olarak kopyalarız.
 
 $A(x) = \sum_{n \ge 0} a_n x^n$ serisinin türevi şu formal kuvvet serisidir:
 $$ A'(x) = \sum_{n \ge 1} n a_n x^{n-1} = \sum_{n \ge 0} (n + 1) a_{n+1} x^n . $$

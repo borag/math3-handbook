@@ -44,7 +44,7 @@ ve ilk terimler $1, 1, 2, 5, 14, 42$ olur. Dizide yapılacak hiçbir değişikli
 Bir indirgeme bağıntısını tahminle çözmek için ilk terimleri hesaplarız, bir formül tahmin ederiz ve onu tümevarımla ispatlarız. Sıradaki örneğin gösterdiği gibi, ispat adımı isteğe bağlı değildir.
 
 ::: pitfall pit:rec-guess
-Bir çember üzerine $n$ nokta koyun, her iki noktayı bir kirişle birleştirin ve noktaları, içeride hiçbir üç kiriş aynı noktadan geçmeyecek biçimde seçin. Kirişler daireyi kaç bölgeye ayırır? $n = 1, 2, 3, 4, 5$ için sayılar $1, 2, 4, 8, 16$ olur ve $2^{n-1}$ tahmini çekicidir. Ama $n = 6$ için 31 bölge vardır. Gerçek sayı $1 + \binom{n}{2} + \binom{n}{4}$ olur ve bu, $2^{n-1}$ ile yalnızca $n \le 5$ için uyuşur. Birkaç terim bir formülü asla ispatlamaz; bir indirgeme bağıntısı ya da her terimi açıklayan bir sayım ispatlar.
+Bir çember üzerine $n$ nokta koyun, bu noktaların herhangi ikisini bir kirişle birleştirin ve noktaları, içeride hiçbir üç kiriş aynı noktadan geçmeyecek biçimde seçin. Kirişler diski kaç bölgeye ayırır? $n = 1, 2, 3, 4, 5$ için sayılar $1, 2, 4, 8, 16$ olur ve $2^{n-1}$ tahmini çekicidir. Ama $n = 6$ için 31 bölge vardır. Doğru sayı $1 + \binom{n}{2} + \binom{n}{4}$ olur ve bu, $2^{n-1}$ ile yalnızca $n \le 5$ için uyuşur. Birkaç terim bir formülü asla ispatlamaz; bir indirgeme bağıntısı ya da her terimi açıklayan bir sayım ispatlar.
 :::
 
 ::: check chk:rec-nonlinear

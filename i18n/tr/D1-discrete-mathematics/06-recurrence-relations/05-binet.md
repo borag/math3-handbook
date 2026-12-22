@@ -19,7 +19,7 @@ $$ \phi^2 = \phi + 1 , \qquad \psi^2 = \psi + 1 , \qquad \phi + \psi = 1 , \qqua
 Özel olarak $\psi = -1/\phi$, dolayısıyla $\lvert \psi \rvert < 1$ olur. Ad geometriden gelir. Kenarları $\phi$ ve 1 olan bir dikdörtgenin özel bir biçimi vardır. Ondan kenarı 1 olan bir kareyi kesip çıkarın. Geriye kalan, kenarları 1 ve $\phi - 1 = 1/\phi$ olan ve ilk dikdörtgenle aynı biçimde olan bir dikdörtgendir. @fig:rec-spiral içindeki resim, kenarları Fibonacci sayıları olan karelerden yapılmış ve biçimleri bu biçime yaklaşan dikdörtgenler gösterir.
 
 ::: figure fig:rec-spiral {fig=d1-golden-spiral width=0.7}
-Kenarları 1, 1, 2, 3, 5, 8 ve 13 olan kareler 21'e 13'lük bir dikdörtgeni doldurur. Her kare, kendinden önceki karelerin oluşturduğu dikdörtgenin bir uzun kenarına oturur ve her karedeki çeyrek daire bir sarmal oluşturur. $k$ kareden sonra dikdörtgenin kenarları $F_k$ ve $F_{k+1}$ olur.
+Kenarları 1, 1, 2, 3, 5, 8 ve 13 olan kareler 21'e 13'lük bir dikdörtgeni doldurur. Her kare, kendinden önceki karelerin oluşturduğu dikdörtgenin bir uzun kenarına oturur ve her karedeki çeyrek çember bir sarmal oluşturur. $k$ kareden sonra dikdörtgenin kenarları $F_k$ ve $F_{k+1}$ olur.
 :::
 
 ## Binet formülü

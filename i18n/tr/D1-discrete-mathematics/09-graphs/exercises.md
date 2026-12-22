@@ -49,13 +49,13 @@ Her ikili için çizgelerin izomorf olup olmadığına karar verin. Bir izomorfi
 ::: exercise exr:graph-labelled-count {level=2}
 1. $\{1, \dots, n\}$ köşe kümesi üzerinde tam olarak $m$ ayrıtı olan kaç çizge vardır?
 2. Madde 1'i kullanarak @prop:graph-count-labelled önermesinin ikinci bir ispatını verin.
-3. $\{1, \dots, 5\}$ üzerinde tam olarak 5 ayrıtı olan kaç çizge vardır? Bunların kaçı $C_5$ döngü çizgeleridir?
+3. $\{1, \dots, 5\}$ üzerinde tam olarak 5 ayrıtı olan kaç çizge vardır? Bunların kaçı $C_5$ döngü çizgesidir?
 :::
 
 ::: exercise exr:graph-same-degree {level=2}
 $G$, $n \ge 2$ köşeli bir çizge olsun.
 
-1. $G$'nin iki köşesinin derecesinin aynı olduğunu gösterin. (İpucu: dereceler $\{0, \dots, n - 1\}$ kümesindedir, ama 0 ve $n - 1$ birlikte bulunamaz.)
+1. $G$'nin dereceleri aynı olan iki köşesi bulunduğunu gösterin. (İpucu: dereceler $\{0, \dots, n - 1\}$ kümesindedir, ama 0 ve $n - 1$ birlikte bulunamaz.)
 2. Her $n \ge 2$ için, tam olarak iki köşesinin derecesi aynı olan bir çizge bulun.
 :::
 
@@ -73,7 +73,7 @@ $0 \le r \le n - 1$ olsun. $n$ köşeli bir $r$-düzenli çizgenin ancak ve anca
 
 1. Petersen çizgesinin 10 köşesi ve 15 ayrıtı olduğunu ve 3-düzenli olduğunu gösterin.
 2. Çizgede üçgen olmadığını gösterin.
-3. Komşu olmayan her iki köşenin tek bir ortak komşusu olduğunu gösterin. Buradan çizgenin alt çizge olarak $C_4$ döngüsü içermediği sonucunu çıkarın.
+3. Komşu olmayan herhangi iki köşenin tek bir ortak komşusu olduğunu gösterin. Buradan çizgenin alt çizge olarak $C_4$ döngüsü içermediği sonucunu çıkarın.
 :::
 
 ::: exercise exr:graph-triangle-six {level=3}

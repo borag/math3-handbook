@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:asy-sorting
 1. İnversiyonlar $(3, 1)$, $(3, 2)$ ve $(5, 4)$ çiftleridir, yani $I = 3$. Eklemeli sıralama $1 + 2 + 1 + 2 = 6$ karşılaştırma yapar; bu sayı $I = 3$ ile $I + n - 1 = 7$ arasındadır.
-2. Sıralı listelerde $a_0 \le a_1 \le \dots \le a_{n-1}$ olur, çünkü inversiyonu olmayan listeler bunlardır. Her geçiş bir karşılaştırma yapar, yani $n - 1$ karşılaştırma vardır.
+2. Sıralı listelerde, yani $a_0 \le a_1 \le \dots \le a_{n-1}$ olan listelerde; çünkü inversiyonu olmayan listeler bunlardır. Her geçiş bir karşılaştırma yapar, yani $n - 1$ karşılaştırma vardır.
 3. Sonuç $1, 2, 3, 4, 9, 10, 12$ olur. Karşılaştırmalar $1 : 2$, $4 : 2$, $4 : 3$, $4 : 10$ ve $9 : 10$'dur, yani 5 karşılaştırma. Sonra ilk liste tükenir ve $10, 12$ karşılaştırma yapılmadan eklenir.
 :::
 
@@ -96,7 +96,7 @@ $n \ge n_1$ için $|f_1(n)| \le C_1 |g_1(n)|$ ve $n \ge n_2$ için $|f_2(n)| \le
 :::
 
 ::: solution exr:asy-binary-cost
-1. $x < a_0$ ise her turda $a_{\mathit{mid}} > x$ olur, yani tur $\mathit{hi} = \mathit{mid}$ atamasını yapar ve yeni uzunluk sol parçanın uzunluğu $\lfloor L/2 \rfloor$ olur. Yani uzunluklar $n, \lfloor n/2 \rfloor, \lfloor n/4 \rfloor, \dots$ olur ve $t + 1$. tur tam olarak $\lfloor n / 2^t \rfloor \ge 1$, yani $2^t \le n$ olduğunda yapılır. Bunlar $t = 0, 1, \dots, \lfloor \log_2 n \rfloor$ için olan turlardır, yani $\lfloor \log_2 n \rfloor + 1$ tur vardır. @prop:asy-binary-search ile $R(n) = \lfloor \log_2 n \rfloor + 1$ olur.
+1. $x < a_0$ ise her turda $a_{\mathit{mid}} > x$ olur, yani tur $\mathit{hi} = \mathit{mid}$ atamasını yapar ve yeni uzunluk sol parçanın uzunluğu $\lfloor L/2 \rfloor$ olur. Yani uzunluklar $n, \lfloor n/2 \rfloor, \lfloor n/4 \rfloor, \dots$ olur ve $t + 1$. tur ancak ve ancak $\lfloor n / 2^t \rfloor \ge 1$, yani $2^t \le n$ ise yapılır. Bunlar $t = 0, 1, \dots, \lfloor \log_2 n \rfloor$ için olan turlardır, yani $\lfloor \log_2 n \rfloor + 1$ tur vardır. @prop:asy-binary-search ile $R(n) = \lfloor \log_2 n \rfloor + 1$ olur.
 2. $j \ge 1$ için $L = 2^j - 1$ ise $h = \lfloor L/2 \rfloor = 2^{j-1} - 1$ olur ve sağ parçanın uzunluğu $L - h - 1 = 2^{j-1} - 1$ olur. Listede olmayan bir sayı için yapılan arama hiçbir zaman erken dönmez. Yani uzunluklar $2^k - 1, 2^{k-1} - 1, \dots, 1, 0$ olur ve arama tam olarak $k$ tur sürer.
 3. Uzunluklar $16, 7, 3, 1, 0$ olur, yani 4 tur; bu, $x < a_0$ durumundan bir eksiktir. Çift bir $L$ uzunluğunda sağ parçanın uzunluğu $L/2 - 1$ olur, yani sol parçadan bir eksik olur, çünkü orta eleman merkezin sağında seçilir.
 :::
@@ -135,9 +135,9 @@ Her karşılaştırma bir eleman ekler ve son eleman her zaman karşılaştırma
 :::
 
 ::: solution exr:asy-dijkstra-negative
-1. Yeni ağırlıklar $w(sa) = 4$, $w(sb) = 5$ ve $w(ab) = 0$ olur. En kısa yollar, uzunluğu 4 olan $s, a$ ve uzunluğu 4 olan $s, a, b$ yollarıdır. Eski çizgede, uzunluğu 1 olan $s, b, a$ yolu, uzunluğu 2 olan $s, a$ yolundan daha kısadır. Yani $a$'ya giden en kısa yol değişir.
+1. Yeni ağırlıklar $w(sa) = 4$, $w(sb) = 5$ ve $w(ab) = 0$ olur. En kısa yollar, uzunluğu 4 olan $s, a$ ve uzunluğu 4 olan $s, a, b$ yollarıdır. Eski çizgedeki yollar arasında, uzunluğu 1 olan $s, b, a$ yolu, uzunluğu 2 olan $s, a$ yolundan daha kısadır. Yani $a$'ya giden en kısa yol değişir.
 2. $w(st) = 3$, $w(sx) = 1$ ve $w(xt) = 1$ olsun. $s$'den $t$'ye en kısa yol, uzunluğu 2 olan $s, x, t$ yoludur. Her ağırlığa 2 ekleyin: şimdi $s, t$ yolunun uzunluğu 5, $s, x, t$ yolunun uzunluğu 6 olur. Bir sabit eklemek, az ayrıtlı yolları kayırır.
-3. $u$ bitirildiğinde, satır 3 gereğince bitirilmemiş bütün $v$ köşeleri için $D(u) \le D(v)$ olur. Satır 5, $D(u) + w(uv) \ge D(u)$ olan yeni değerleri atar. Yani turdan sonra bitirilmemiş bütün köşelerin $D$ değeri hâlâ $D(u)$'dan küçük değildir ve sonra bitirilen köşenin değeri en az $D(u)$ kadardır. Tümevarımla, bitirilen değerler hiçbir zaman azalmaz ve @thm:dijkstra-correct gereğince bunlar uzaklıklardır.
+3. $u$ bitirildiğinde, satır 3 gereğince bitirilmemiş bütün $v$ köşeleri için $D(u) \le D(v)$ olur. Satır 5, $D(u) + w(uv) \ge D(u)$ olan yeni değerleri atar. Yani turdan sonra bitirilmemiş bütün köşelerin $D$ değeri hâlâ $D(u)$'dan küçük değildir ve bir sonra bitirilen köşenin değeri en az $D(u)$ kadardır. Tümevarımla, bitirilen değerler hiçbir zaman azalmaz ve @thm:dijkstra-correct gereğince bunlar uzaklıklardır.
 :::
 
 ::: solution exr:asy-growth-proof
@@ -167,8 +167,8 @@ Döngü her köşe için en çok bir kez çalışır, yani durur. O zaman (I2) g
 ::: solution exr:asy-timing
 Sayılar bilgisayara bağlıdır. Sunucumuz @fig:timing-plot içindeki süreleri verdi.
 
-1. Uydurulan üsler 2 ve 1'e yakın olmalıdır. En kısa çalışmalar en çok bozulur, bu yüzden eğimleri $n$'nin en büyük değerleri belirler.
-2. $n = 128\,000$ için 3.89 saniyeden hareketle $n^2$ büyümesi $3.89 \cdot (10^6 / 128\,000)^2 \approx 237$ saniye, yani yaklaşık 4 dakika öngörür. Biz 414 saniye ölçtük. Bir milyon sayı 8 megabayt tutar; bu, işlemcinin hızlı önbelleğinden çokdır, bu yüzden her adım daha yavaş bellekten okur; başka programlar da makineyi kullanır. Adım sayısı doğrudur ama adım başına süre sabit değildir.
+1. Uydurulan üsler 2 ve 1'e yakın olmalıdır. Kısa çalıştırmalar en çok bozulur, bu yüzden eğimleri $n$'nin en büyük değerleri belirler.
+2. $n = 128\,000$ için 3.89 saniyeden hareketle $n^2$ büyümesi $3.89 \cdot (10^6 / 128\,000)^2 \approx 237$ saniye, yani yaklaşık 4 dakika öngörür. Biz 414 saniye ölçtük. Bir milyon sayı 8 megabayt tutar; bu, işlemcinin hızlı önbelleğinden çoktur, bu yüzden her adım daha yavaş bellekten okur; başka programlar da makineyi kullanır. Adım sayısı doğrudur ama adım başına süre sabit değildir.
 3. Sıralı bir listede eklemeli sıralama $n - 1$ karşılaştırma yapar ve hiç kaydırma yapmaz, yani birleştirmeli sıralamadan hızlıdır. Azalan sıradaki bir listede $\binom{n}{2}$ karşılaştırma yapar; bu, rastgele bir listedeki $n^2/4$'ün yaklaşık iki katıdır ve yaklaşık iki kat uzun sürer. Birleştirmeli sıralama pek değişmez: iki listede de her birleştirme $\min(p, q)$ karşılaştırmadan sonra durur; bu, rastgele bir listedeki sayısının yaklaşık yarısıdır.
 :::
 

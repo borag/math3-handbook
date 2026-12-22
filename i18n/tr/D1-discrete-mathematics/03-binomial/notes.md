@@ -14,7 +14,7 @@ Binom katsayılarının üçgeni B. Pascal'dan çok daha eskidir. Hindistan'da P
 
 J. Bertrand oy sayımı problemini 1887'de ortaya attı ve bir indirgeme bağıntısıyla çözdü. Aynı yıl D. André, oyların kötü sıralarını sayarak doğrudan bir ispat verdi. Kısım 5'teki yansıma yoluyla ispat çoğu kez André'nin yansıma yöntemi diye anılır. Ancak [@renault2008], André'nin kendi argümanının yolların bir yansımasını değil, oyların bir permütasyonunu kullandığını gösterir. W. Feller, yansıma ilkesini olasılığın standart bir aracı hâline getirdi [@feller1968, Bölüm III]. Bu ilke orada rastgele yürüyüşlerde işe yarar.
 
-E. Lucas, Kısım 6'daki teoremi 1878'de yazdığı uzun bir makalede ispatladı [@lucas1878]. E. Kummer 1852'de ilgili bir kural bulmuştu: $\binom{n}{k}$ sayısını bölen $p$'nin en büyük kuvveti $p^c$'dir. Burada $c$, $k$ ile $n - k$ sayıları $p$ tabanında toplanırken oluşan elde sayısıdır. @fig:sierpinski-pascal içindeki örüntü Sierpinski üçgenidir; adını, onu 1915'te tuhaf özellikleri olan bir eğri olarak inceleyen W. Sierpinski'den alır.
+E. Lucas, Kısım 6'daki teoremi 1878'de yazdığı uzun bir makalede ispatladı [@lucas1878]. E. Kummer 1852'de ilgili bir kural bulmuştu: $p$'nin $\binom{n}{k}$ sayısını bölen en büyük kuvveti $p^c$'dir. Burada $c$, $k$ ile $n - k$ sayıları $p$ tabanında toplanırken oluşan elde sayısıdır. @fig:sierpinski-pascal içindeki örüntü Sierpinski üçgenidir; adını, onu 1915'te tuhaf özellikleri olan bir eğri olarak inceleyen W. Sierpinski'den alır.
 
 @prop:central-binomial-bounds içindeki sınırlar ve $\binom{2n}{n}$ sayısını bölen asallar P. Çebişev'e kadar uzanır. Çebişev 1852'de $n$ ile $2n$ arasında her zaman bir asal bulunduğunu ispatladı. 1932'de P. Erdős, yalnızca merkezî binom katsayısını ve @exr:bin-primes-product içindeki sınırı kullanan kısa bir ispat buldu. [@aigner2018, Bölüm 2] bu ispatı verir.
 
@@ -24,4 +24,4 @@ Bölüm 5, Kısım 3'teki alterne toplamları içerme ve dışlama ilkesi için 
 
 ## Başka kitaplar
 
-[@graham1994, Bölüm 5], binom özdeşlikleri için standart başvuru kaynağıdır. Çok daha fazla özdeşlik ve bunları bulmak için bir yöntem içerir. [@lovasz2003, Bölüm 3], Pascal üçgenini ve kafes yollarını bu bölümün hızında ele alır. [@stanley2012, Bölüm 1], katsayıları sayımsal kombinatorik içine yerleştirir. [@feller1968, Bölüm III], kafes yollarını, yansımayı ve oy sayımlarını olasılığın bir parçası olarak işler.
+[@graham1994, Bölüm 5], binom özdeşlikleri için standart başvuru kaynağıdır. Çok daha fazla özdeşlik ve bunları bulmak için bir yöntem içerir. [@lovasz2003, Bölüm 3], Pascal üçgenini ve kafes yollarını bu bölümün hızında ele alır. [@stanley2012, Bölüm 1], katsayıları sayma kombinatoriği içine yerleştirir. [@feller1968, Bölüm III], kafes yollarını, yansımayı ve oy sayımlarını olasılığın bir parçası olarak işler.

@@ -20,7 +20,7 @@ Eşleme yoluyla ispat, yirminci yüzyılda başlı başına bir yöntem oldu. [@
 
 ## Buradan nereye
 
-Bölüm 2 çarpma ilkesini dizilimleri ve seçimleri saymak için kullanır; Bölüm 3, @ex:cnt-complement-bijection örneğindeki $s(n, k)$ sayısının binom katsayısı olduğunu gösterir. Bölüm 4 toplama ilkesini güvercin yuvası ilkesine dönüştürür, Bölüm 5 de toplama ilkesini kesişen kümeler için düzeltir. El sıkışma sayımı, çizgelerle ilgili ilk teorem olarak Bölüm 9'da yeniden karşımıza çıkar. P1 Olasılık, bir sayımı başka bir sayıma böler. Eşit şansa sahip sonlu bir küme üzerindeki her olasılık, bu bölümdeki bir sayımdır. D2 Kombinatorik, eşleme yoluyla ispatı başlıca aracı yapar.
+Bölüm 2 çarpma ilkesini dizilimleri ve seçimleri saymak için kullanır; Bölüm 3, @ex:cnt-complement-bijection örneğindeki $s(n, k)$ sayısının binom katsayısı olduğunu gösterir. Bölüm 4 toplama ilkesini güvercin yuvası ilkesine dönüştürür, Bölüm 5 de toplama ilkesini kesişen kümeler için düzeltir. El sıkışma sayımı, çizgelerle ilgili ilk teorem olarak Bölüm 9'da yeniden karşımıza çıkar. P1 Olasılık, bir sayımı başka bir sayıma böler. Elemanları eşit olasılıklı sonlu bir küme üzerindeki her olasılık, bu bölümdeki bir sayımdır. D2 Kombinatorik, eşleme yoluyla ispatı başlıca aracı yapar.
 
 ## Başka kitaplar
 

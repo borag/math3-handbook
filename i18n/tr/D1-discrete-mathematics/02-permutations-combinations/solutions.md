@@ -72,7 +72,7 @@ reviewed_by: ""
 
 ::: solution exr:sel-paths-through
 1. @prop:sel-lattice-paths gereğince $\binom{10}{4} = 210$.
-2. $(3, 2)$ noktasından geçen bir yol, 3 E ve 2 N adımı olan $(3, 2)$ noktasına giden bir yol ile, 3 E ve 2 N adımı olan $(3, 2)$ noktasından $(6, 4)$ noktasına giden bir yolun art arda gelmesidir. Çarpma ilkesi $\binom{5}{2} \binom{5}{2} = 100$ verir.
+2. $(3, 2)$ noktasından geçen bir yol, $(3, 2)$ noktasına giden, 3 E ve 2 N adımlı bir yol ile $(3, 2)$ noktasından $(6, 4)$ noktasına giden, 3 E ve 2 N adımlı bir yolun art arda gelmesidir. Çarpma ilkesi $\binom{5}{2} \binom{5}{2} = 100$ verir.
 3. $210 - 100 = 110$.
 :::
 
@@ -84,7 +84,7 @@ reviewed_by: ""
 
 ::: solution exr:sel-dice
 1. Bir yüz: 6 sonuç. İki yüz: iki kez gelen yüzü (6 yol) ve diğer yüzü (5 yol) seçin, 30 sonuç. Üç yüz: $\binom{6}{3} = 20$ sonuç. Gerçekten de $6 + 30 + 20 = 56$.
-2. Tek yüzlü bir sonuç 1 renkli atıştan gelir. 1, 1, 2 gibi bir sonuç 3 renkli atıştan gelir: 2'yi gösteren zarın rengi için birer tane. Üç yüzlü bir sonuç $3! = 6$ atıştan gelir.
+2. Tek yüzlü bir sonuç 1 renkli atıştan gelir. 1, 1, 2 gibi bir sonuç 3 renkli atıştan gelir: 2'yi gösteren zarın her olası rengi için bir tane. Üç yüzlü bir sonuç $3! = 6$ atıştan gelir.
 3. $6 \cdot 1 + 30 \cdot 3 + 20 \cdot 6 = 6 + 90 + 120 = 216$.
 :::
 
@@ -108,7 +108,7 @@ $c_i = a_i + i - 1$ olsun. $a_{i+1} \ge a_i$ olduğundan $c_{i+1} = a_{i+1} + i 
 
 ::: solution exr:sel-multinomial-recurrence
 1. $W$, her $i$ için $k_i$ tane $a_i$ içeren kelimelerin kümesi olsun. $W$'yi ilk harfe göre ayırın. $a_i$ ile başlayan kelimeler, $a_i$ ve onu izleyen, $k_i - 1$ tane $a_i$ ile her $j \ne i$ için $k_j$ tane $a_j$ içeren $n - 1$ uzunluğunda bir kelimeden oluşur. @thm:multinomial-count gereğince bunların sayısı $\binom{n - 1}{k_1, \dots, k_i - 1, \dots, k_m}$'dir. Toplama ilkesi özdeşliği verir.
-2. $k_i = 0$ ise hiçbir kelime $a_i$ ile başlamaz, bu yüzden $i$ terimi atılmalıdır. Negatif bileşenli bir multinom katsayısının 0 olduğu kabul edilirse, özdeşlik toplamı $n \ge 1$ olan her $k_i \ge 0$ için geçerlidir.
+2. $k_i = 0$ ise hiçbir kelime $a_i$ ile başlamaz, bu yüzden $i$ terimi atılmalıdır. Negatif bileşenli bir multinom katsayısının 0 olduğu kabul edilirse, özdeşlik, toplamı $n \ge 1$ olan her $k_i \ge 0$ için geçerlidir.
 3. Burada $k = (k_1, \dots, k_m)$ bir üs listesidir ve $x^k = x_1^{k_1} \cdots x_m^{k_m}$. $n = 0$ için iki taraf da 1'dir. $n \ge 1$ olsun ve $s = x_1 + \cdots + x_m$ alın. Tümevarımla $s^{n-1}$, toplamı $n - 1$ olan $j$ listeleri üzerinden $\binom{n-1}{j_1, \dots, j_m} x^{j}$ terimlerinin toplamıdır, burada $x^{j} = x_1^{j_1} \cdots x_m^{j_m}$. $s$ ile çarpın. Toplamı $n$ olan bir $k$ listesi için $x^k$ terimi, $x^{j} x_i$ çarpımından ancak ve ancak $j$, $k$'nin $k_i$ bileşeni 1 azaltılmış hâli ise doğar. Bu yüzden $s^n$ içindeki $x^k$ katsayısı, $k_i \ge 1$ olan $i$ üzerinden $\binom{n - 1}{k_1, \dots, k_i - 1, \dots, k_m}$ toplamıdır ve bu, madde 1 ve 2 gereğince $\binom{n}{k_1, \dots, k_m}$'ye eşittir.
 :::
 
@@ -118,7 +118,7 @@ $c_i = a_i + i - 1$ olsun. $a_{i+1} \ge a_i$ olduğundan $c_{i+1} = a_{i+1} + i 
 :::
 
 ::: solution exr:sel-lex-rank
-1. 1 ya da 2 ile başlayan permütasyonlar 1. ile 12. yerleri alır. 3 ile başlayanlar arasında kuyruklar sırayla 124, 142, 214 ve böyle devam eder, bu yüzden 3142, $12 + 2 = 14$. yerdedir.
+1. 1 ya da 2 ile başlayan permütasyonlar 1'den 12'ye kadar olan yerleri alır. 3 ile başlayanlar arasında kuyruklar sırayla 124, 142, 214 ve böyle devam eder, bu yüzden 3142, $12 + 2 = 14$. yerdedir.
 2. Program 51342 yazdırır.
 3. Her ilk harf, art arda gelen $(n - 1)!$ permütasyonluk bir blok başlatır, çünkü kuyruklar diğer $n - 1$ harfin permütasyonlarıdır. Bu yüzden $r$. yer, 0'dan başlayarak sayılan $\lfloor (r - 1)/(n - 1)! \rfloor$ numaralı blokta bulunur. $n = 5$ ve $r = 100$ için: $99 = 4 \cdot 24 + 3$, yani ilk harf 5'tir ve kuyruk, $\{1, 2, 3, 4\}$ permütasyonları listesinde $3 + 1 = 4$. yerdedir. Sonra $3 = 0 \cdot 6 + 3$ ile 1 gelir, $3 = 1 \cdot 2 + 1$ ile $\{2, 3, 4\}$ içinden ikinci harf olan 3 gelir, $1 = 1 \cdot 1 + 0$ ile $\{2, 4\}$ içinden ikinci harf olan 4 gelir ve 2 kalır. Permütasyon 51342'dir.
 :::
@@ -141,7 +141,7 @@ theorem card_injections (k n : ℕ) :
 ::: solution exr:sel-burnside
 1. $t_r(w) = v$ ise $t_{r - r_0}(w) = t_{-r_0}(t_r(w)) = t_{-r_0}(v) = w$ olur, çünkü $t_{-r_0}$, $t_{r_0}$'ı geri alır. Ters yön de aynı biçimde gösterilir. Dolayısıyla $w$'yi $v$'ye götüren döndürmeler, $t_s(w) = w$ olan $r_0 + s$ döndürmeleridir ve bunların sayısı $\operatorname{st}(w)$'dir. $n$ döndürme, verdikleri $t_r(w)$ kelimesine göre ayrılır, bu kelime $C$'nin $\lvert C \rvert$ kelimesi üzerinde dolaşır ve her kelimeye $\operatorname{st}(w)$ döndürme düşer. Dolayısıyla $n = \lvert C \rvert \operatorname{st}(w)$.
 2. $P$, $t_r(w) = w$ olan $(r, w)$ ikililerinin kümesi olsun. $r$'ye göre saymak $\lvert P \rvert = \sum_r \operatorname{fix}(r)$ verir. $w$'ye göre saymak $\lvert P \rvert = \sum_w \operatorname{st}(w) = \sum_w n / \lvert C_w \rvert$ verir, burada $C_w$, $w$'nin kolyesidir. Kelimeleri kolyeye göre gruplayın: bir $C$ kolyesi $\lvert C \rvert \cdot n / \lvert C \rvert = n$ katkı yapar. Dolayısıyla $\lvert P \rvert = n N$, burada $N$ kolye sayısıdır ve $N = \frac1n \sum_r \operatorname{fix}(r)$.
-3. $g = \gcd(r, n)$ olsun. Her $i$ için $w_{i+r} = w_i$ koşulu, $j - i$ mod $n$ değeri $r$'nin bir katı olduğunda $w_i = w_j$ olmasını gerektirir. $r$'nin mod $n$ katları, Bézout özdeşliği (F1 Bölüm 8) ile tam olarak $g$'nin mod $n$ katlarıdır. Dolayısıyla kelime, yerlerin mod $g$ olan $g$ sınıfının her birinde sabit olmalıdır ve orada herhangi bir renk alabilir. Böylece $\operatorname{fix}(r) = k^g$.
+3. $g = \gcd(r, n)$ olsun. Her $i$ için $w_{i+r} = w_i$ koşulu, $j - i$ farkı mod $n$ olarak $r$'nin bir katı olduğunda $w_i = w_j$ olmasını gerektirir. $r$'nin mod $n$ katları, Bézout özdeşliği (F1 Bölüm 8) ile tam olarak $g$'nin mod $n$ katlarıdır. Dolayısıyla kelime, yerlerin mod $g$ olan $g$ sınıfının her birinde sabit olmalıdır ve orada herhangi bir renk alabilir. Böylece $\operatorname{fix}(r) = k^g$.
 4. $n = 4$ için: $\frac14 (2^4 + 2^1 + 2^2 + 2^1) = \frac{24}{4} = 6$, @fig:necklace-rotations içindeki gibi. $n = 6$ için: $\frac16 (2^6 + 2 + 2^2 + 2^3 + 2^2 + 2) = \frac{84}{6} = 14$.
 5. $r = 0$ için $\operatorname{fix}(0) = k^p$. $1 \le r < p$ için $\gcd(r, p) = 1$ ve $\operatorname{fix}(r) = k$. Dolayısıyla $\frac1p \bigl(k^p + (p - 1) k\bigr) = \frac{k^p - k}{p} + k$ kolye vardır. Bu sayı bir tam sayıdır, yani $p$, $k^p - k$ sayısını böler. Bu, sayarak ispatlanmış Fermat'nın küçük teoremidir.
 :::

@@ -32,7 +32,7 @@ Birbirinden farklı pozitif tam sayıların $\{i, j\}$ ikilisini aşağıdaki gi
 
 1. $3$, $j - i$ sayısını bölüyorsa kırmızı, bölmüyorsa mavi.
 2. $i + j$ bir asal sayıysa kırmızı, değilse mavi.
-3. $i$ ve $j$ ondalık basamak sayıları eşitse kırmızı, değilse mavi.
+3. $i$ ile $j$'nin ondalık basamak sayıları eşitse kırmızı, değilse mavi.
 :::
 
 ::: exercise exr:ram-binomial-bound {level=2}
@@ -82,7 +82,7 @@ Sonlu boyamaları bir bilgisayar kontrol edebilir ve Lean'in `decide` taktiği b
 ::: exercise exr:ram-infinite-monotone {level=2}
 1. @prop:ramsey-infinite-pairs önermesinden @prop:pig-infinite-monotone önermesini çıkarın.
 2. Üç renkli sonsuz Ramsey teoremini kullanarak şunu gösterin: gerçek sayıların her dizisinin kesin artan, kesin azalan ya da sabit bir sonsuz alt dizisi vardır.
-3. Kesin artan ve sabit hiçbir sonsuz alt dizisi olmayan bir dizi verin.
+3. Ne kesin artan ne de sabit bir sonsuz alt dizisi olan bir dizi verin.
 :::
 
 ::: exercise exr:ram-r34 {level=3}

@@ -41,7 +41,7 @@ Her bileşen bağlantılıdır ve $G$ çizgesinin her ayrıtı tek bir bileşend
 On köşeli ve üç bileşenli bir çizge. Her bileşen kesikli bir çerçevenin içindedir. Hiçbir ayrıt bir çerçeveden ötekine gitmez. Sağdaki köşe yalıtılmıştır.
 :::
 
-Bir bileşen, en büyük bağlantılı alt çizgedir. $G$ çizgesinin bağlantılı bir $H$ alt çizgesi, $G[S]$ bileşeninin bir köşesini içeriyorsa $H$ çizgesinin bütün köşeleri $S$ içindedir ve $H$, $G[S]$ çizgesinin bir alt çizgesidir. Bileşen sayısı bir değişmezdir: izomorf çizgelerin bileşen sayısı aynıdır, çünkü bir izomorfizma yürüyüşleri yürüyüşlere götürür.
+Bir bileşen, maksimal bir bağlantılı alt çizgedir. $G$ çizgesinin bağlantılı bir $H$ alt çizgesi, $G[S]$ bileşeninin bir köşesini içeriyorsa $H$ çizgesinin bütün köşeleri $S$ içindedir ve $H$, $G[S]$ çizgesinin bir alt çizgesidir. Bileşen sayısı bir değişmezdir: izomorf çizgelerin bileşen sayısı aynıdır, çünkü bir izomorfizma yürüyüşleri yürüyüşlere götürür.
 
 ## Ayrıtlar ve bileşenler
 

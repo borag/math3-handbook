@@ -63,7 +63,7 @@ $$ \mathbb{E}[aX + bY] = a \, \mathbb{E}[X] + b \, \mathbb{E}[Y] . $$
 ::: lean thm:linearity-expectation-finite
 :::
 
-İspat iki satırdır ama teorem güçlüdür, çünkü $X$ ile $Y$ birbirine istenen her biçimde bağlı olabilir. Göstergelerle birlikte teorem, beklenen değerleri dağılımı kullanmadan hesaplar: $X$, gerçekleşen $A_1, \dots, A_n$ olaylarını sayıyorsa şu eşitlik geçerlidir:
+İspat iki satırdır ama teorem güçlüdür, çünkü $X$ ile $Y$ birbirine istenen her biçimde bağlı olabilir. Göstergelerle birlikte teorem, beklenen değerleri dağılımı kullanmadan hesaplar: $X$, $A_1, \dots, A_n$ olaylarından kaçının gerçekleştiğini sayıyorsa şu eşitlik geçerlidir:
 $$ \mathbb{E}[X] = \mathbb{P}(A_1) + \dots + \mathbb{P}(A_n) . $$ {#eq:dp-count-mean}
 
 ::: example ex:dp-empty-boxes (Boş kutular)

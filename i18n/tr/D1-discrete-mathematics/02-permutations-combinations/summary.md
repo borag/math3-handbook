@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Sonlu bir kümenin permütasyonu, kümeden kendisine giden birebir örten bir fonksiyondur (@def:permutation) ve $n$ elemanlı bir kümenin $n!$ tane permütasyonu vardır (@thm:count-permutations). $k$ elemanlı bir kümeden $n$ elemanlı bir kümeye giden birebir fonksiyonların ya da $n$ elemandan $k$ tanesinin dizilimlerinin sayısı $n^{\underline{k}} = n (n-1) \cdots (n-k+1)$ olur (@def:falling-factorial, @thm:count-injections).
-- Bir program permütasyonları sözlük sırasıyla listeler: son artışı bulun, ondan büyük son elemanla yer değiştirin, kuyruğu ters çevirin (@alg:next-permutation).
+- Bir program permütasyonları sözlük sırasıyla listeler: son artışı bulun, artışın ilk elemanı ile ondan büyük son elemanın yerini değiştirin, kuyruğu ters çevirin (@alg:next-permutation).
 - $n$ elemanlı bir kümenin $k$ elemanlı bir alt kümesi bir $k$-kombinasyondur (@def:combination) ve bunların sayısı $\binom{n}{k} = n^{\underline{k}}/k! = n!/(k!(n-k)!)$ olur (@thm:count-combinations). İspat, (dizilim, harflerinin kümesi) ikililerini iki yoldan sayar. $(m, n)$ noktasına giden kafes yollarının sayısı $\binom{m+n}{m}$ olur.
 - Tekrarlı seçimler çoklu kümelerdir (@def:multiset-selection). Yıldızlar ve çubuklar yöntemi, $n$ eleman üzerindeki $k$-çoklu kümeleri ve $x_1 + \dots + x_n = k$ denkleminin negatif olmayan çözümlerini $\binom{n+k-1}{k}$ olarak sayar (@thm:stars-and-bars). Pozitif çözümlerin sayısı $\binom{k-1}{n-1}$ olur.
 - $i$ harfinin $k_i$ kopyasını içeren kelimelerin sayısı $\binom{n}{k_1, \dots, k_m} = n!/(k_1! \cdots k_m!)$ olur (@def:multinomial-coefficient, @thm:multinomial-count). Bu sayılar multinom teoreminin katsayılarıdır.
@@ -19,6 +19,6 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $n^{\underline{k}}$ | $k$ çarpanlı azalan faktöriyel $n (n-1) \cdots (n-k+1)$ | @sec:arrangements |
-| $n!$ | $n$ faktöriyel, 1 ile $n$ arasındaki sayıların çarpımı, $0! = 1$ | @sec:arrangements |
+| $n!$ | $n$ faktöriyel, 1'den $n$'ye kadar olan sayıların çarpımı, $0! = 1$ | @sec:arrangements |
 | $\binom{n}{k}$ | binom katsayısı, $n$ elemanlı bir kümenin $k$ elemanlı alt kümelerinin sayısı | @sec:selections |
 | $\binom{n}{k_1, \dots, k_m}$ | $n!/(k_1! \cdots k_m!)$ multinom katsayısı | @sec:multinomial-coefficients |

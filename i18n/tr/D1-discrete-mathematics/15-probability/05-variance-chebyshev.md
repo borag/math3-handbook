@@ -71,7 +71,7 @@ Chebyshev eşitsizliği, bir rastgele değişkenin ortalamasından birçok stand
 
 $\hat p$, @alg:simulate-finite algoritmasının verdiği tahmin, yani ortalaması $p = \mathbb{P}(A)$ olan $T$ bağımsız göstergenin ortalaması olsun. @prop:dp-variance-rules gereğince $T \hat p$'nin varyansı $T p (1 - p)$'dir; $p(1 - p) \le 1/4$ olduğundan $\hat p$'nin varyansı $p(1 - p)/T \le 1/(4T)$'dir. Chebyshev eşitsizliği şunu verir:
 $$ \mathbb{P}\bigl(\lvert \hat p - p \rvert \ge \varepsilon\bigr) \le \frac{1}{4 T \varepsilon^2} . $$ {#eq:dp-simulation-error}
-$T = 100\,000$ çalıştırma ve $\varepsilon = 0.01$ için sınır $0.025$'tir: tahminin $p$'den $0.01$ ya da daha fazla sapması, bütün simülasyon kırk kez yapılsa bunların en çok birinde olur. $\varepsilon$'u yarıya indirmek için dört kat çalıştırma gerekir. Bir simülasyonun hatası $1/\sqrt{T}$ gibi azalır ve bu yavaştır.
+$T = 100\,000$ çalıştırma ve $\varepsilon = 0.01$ için sınır $0.025$'tir: tahminin $p$'den $0.01$ ya da daha fazla sapması, bütün simülasyon kırk kez yapılsa bunların en çok birinde olur. $\varepsilon$'u yarıya indirmek için dört katı kadar çalıştırma gerekir. Bir simülasyonun hatası $1/\sqrt{T}$ gibi azalır ve bu yavaştır.
 
 Aynı argüman, hilesiz bir paranın $n$ atışında tura oranının $1/2$'ye yakınsadığını gösterir: oranın $(1/2 - \varepsilon, 1/2 + \varepsilon)$ dışında kalma olasılığı en çok $1/(4n\varepsilon^2)$'dir ve bu sayı 0'a yakınsar. Bu, paralar için büyük sayılar zayıf yasasıdır; P1 onu varyansı olan bütün rastgele değişkenler için ispatlar.
 

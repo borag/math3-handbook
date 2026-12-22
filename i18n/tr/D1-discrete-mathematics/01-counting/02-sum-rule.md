@@ -56,7 +56,7 @@ $B$ ve $A \setminus B$ kümeleri ayrıktır ve birleşimleri $A$'dır. @thm:sum-
 İstediğiniz nesneler çok, diğerleri az olduğunda tümleyen işe yarar. $[100]$ içindeki tam sayılardan 5'in katları $5, 10, \dots, 100$ olup 20 sayıdır, dolayısıyla $[100]$ içindeki $100 - 20 = 80$ tam sayı 5'in katı değildir. Bir sonraki kısım, verilen bir basamağı içeren sayılar için tümleyeni kullanır.
 
 ::: pitfall pit:cnt-overlap (Üst üste binen durumlar)
-Bir sınıfta 12 öğrenci Fransızca, 9 öğrenci İspanyolca öğreniyor. Sınıfta bir dil öğrenen 21 öğrenci olması gerekmez: ikisini birden öğrenen bir öğrenci iki sayımda da yer alır. Toplama ilkesi ayrık durumlar ister. Bölüm 5, üst üste binen kümeler için $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$ kuralını ve onun çok kümeli biçimini verir.
+Bir sınıfta 12 öğrenci Fransızca, 9 öğrenci İspanyolca öğreniyor. Sınıfta bir dil öğrenen 21 öğrenci olmayabilir: ikisini birden öğrenen bir öğrenci iki sayımda da yer alır. Toplama ilkesi ayrık durumlar ister. Bölüm 5, üst üste binen kümeler için $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$ kuralını ve onun çok kümeli biçimini verir.
 :::
 
 ::: pitfall pit:cnt-missing-case (Dışarıda kalan bir durum)

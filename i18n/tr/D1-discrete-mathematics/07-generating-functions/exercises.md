@@ -33,7 +33,7 @@ Her seride, her $n \ge 0$ için $x^n$'nin katsayısını bulun.
 
 ::: exercise exr:gf-small-partitions {level=1}
 1. 6'nın 11 bölüntüsünü listeleyin.
-2. 6'nın farklı parçalı bölüntülerini ve tek parçalı bölüntülerini işaretleyin ve $n = 6$ için @thm:odd-equals-distinct teoremini kontrol edin.
+2. 6'nın parçaları birbirinden farklı olan bölüntülerini ve bütün parçaları tek sayı olan bölüntülerini işaretleyin ve $n = 6$ için @thm:odd-equals-distinct teoremini kontrol edin.
 3. 8'in kaç bölüntüsünün bütün parçaları 1 ya da 2'dir? Cevabınızı Kısım 3'teki formülle kontrol edin.
 :::
 
@@ -145,7 +145,7 @@ $B_n$, $[n]$ kümesinin boş olmayan bloklara bölüntülerinin sayısı olsun, 
 Bu alıştırma, Euler'in beşgen sayı teoremini F. Franklin'in birebir eşlemesiyle ispatlar [@franklin1881]:
 $$ \prod_{k \ge 1} (1 - x^k) = 1 + \sum_{j \ge 1} (-1)^j \bigl( x^{j(3j-1)/2} + x^{j(3j+1)/2} \bigr) = 1 - x - x^2 + x^5 + x^7 - x^{12} - x^{15} + \dots . $$
 
-1. Soldaki $x^n$ katsayısının $q_e(n) - q_o(n)$ olduğunu gösterin; burada $q_e(n)$ ve $q_o(n)$, $n$'nin sırasıyla çift ve tek sayıda farklı parçalı bölüntülerini sayar.
+1. Soldaki $x^n$ katsayısının $q_e(n) - q_o(n)$ olduğunu gösterin; burada $q_e(n)$ ve $q_o(n)$, $n$'nin, parçaları birbirinden farklı olan ve parça sayısı sırasıyla çift ve tek olan bölüntülerini sayar.
 2. $\lambda$, farklı parçalı bir bölüntü olsun. $s$ onun en küçük parçası olsun ve $\sigma$, $\lambda_1, \dots, \lambda_r$ sayılarının $\lambda_1, \lambda_1 - 1, \dots, \lambda_1 - r + 1$ olduğu en büyük $r$ olsun. $s \le \sigma$ ise en küçük parçayı çıkarın ve en büyük $s$ parçanın her birine 1 ekleyin. $s > \sigma$ ise en büyük $\sigma$ parçanın her birinden 1 çıkarın ve yeni bir en küçük parça olarak $\sigma$ ekleyin. Bu dönüşümün, işlemediği bazı $\lambda$ bölüntüleri dışında, parça sayısını bir değiştirdiğini ve kendisinin tersi olduğunu gösterin.
 3. Dönüşümün yalnızca $n = \frac{j(3j - 1)}{2}$ ya da $n = \frac{j(3j + 1)}{2}$ iken ve $j$ parçalı tek bir bölüntü için işlemediğini gösterin. Teoremi çıkarın.
 4. Teoremi @eq:gf-euler-product ile çarparak @exr:gf-partitions-compute içindeki beşgen indirgeme bağıntısını ispatlayın.

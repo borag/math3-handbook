@@ -92,7 +92,7 @@ $$ [x^n] \frac{1}{(1 - x^{v_1}) (1 - x^{v_2}) \cdots (1 - x^{v_s})} . $$
 Bir ödeme yolu, $e_i$ değeri $v_i$ olan paraların sayısı olmak üzere $e_1 v_1 + \dots + e_s v_s = n$ koşulunu sağlayan, $e_i \ge 0$ tam sayılarından oluşan bir $(e_1, \dots, e_s)$ demetidir. $\frac{1}{1 - x^{v_i}} = \sum_{e \ge 0} x^{e v_i}$ çarpanı, $e_i$ seçeneklerinin, $e_i v_i$ değerlerine göre sayılan üreteç fonksiyonudur. @prop:convolution-product ile çarpımda $x^n$'nin katsayısı, değerlerinin toplamı $n$ olan demetlerin sayısıdır.
 :::
 
-1, 5, 10, 25 ve 50 sentlik beş madenî parayla bir bilgisayar beş seriyi $x^{100}$'e kadar çarpar. Bir doları ödemenin 292 yolu olduğunu bulur; 50 sentlik para olmadan 242 yol vardır. `examples/D1/partitions` içindeki `Change` fonksiyonu, Kısım 5'in bölüntüler için açıkladığı gibi, bunu her seferinde bir çarpanla yapar.
+1, 5, 10, 25 ve 50 sentlik beş çeşit madenî para için bir bilgisayar beş seriyi $x^{100}$'e kadar çarpar. Bir doları ödemenin 292 yolu olduğunu bulur; 50 sentlik para olmadan 242 yol vardır. `examples/D1/partitions` içindeki `Change` fonksiyonu, Kısım 5'in bölüntüler için açıkladığı gibi, bunu her seferinde bir çarpanla yapar.
 
 ::: check chk:gf-recurrences
 1. $a_0 = 2$ ve $a_1 = 3$ ile $a_n = 3a_{n-1} - 2a_{n-2}$ için @thm:gf-rational içindeki $Q(x)$ ve $P(x)$ polinomlarını bulun.

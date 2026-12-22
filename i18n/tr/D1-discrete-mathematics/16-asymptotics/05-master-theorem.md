@@ -16,7 +16,7 @@ Her biri $n$ basamaklı iki sayı, okul yöntemiyle yaklaşık $n^2$ basamak ça
 $$ x y = x_1 y_1 B^2 + (x_1 y_0 + x_0 y_1) B + x_0 y_0 , $$
 ortadaki katsayı da şudur:
 $$ x_1 y_0 + x_0 y_1 = (x_1 + x_0)(y_1 + y_0) - x_1 y_1 - x_0 y_0 . $$
-Yani yaklaşık $n/2$ basamaklı sayıların üç çarpımı yeter: $x_1 y_1$, $x_0 y_0$ ve $(x_1 + x_0)(y_1 + y_0)$. Toplamalar ve $B$'nin kuvvetleri kadar kaydırmalar $c n$ adım sürer. Üç çarpımın her biri aynı yöntemle hesaplanırsa çalışma süresi $T(n) = 3 T(n/2) + c n$ bağıntısını sağlar. Bu, $n^2$'den daha iyi midir?
+Yani yaklaşık $n/2$ basamaklı sayıların üç çarpımı yeter: $x_1 y_1$, $x_0 y_0$ ve $(x_1 + x_0)(y_1 + y_0)$. Toplamalar ve $B$'nin kuvvetleriyle yapılan kaydırmalar $c n$ adım sürer. Üç çarpımın her biri aynı yöntemle hesaplanırsa çalışma süresi $T(n) = 3 T(n/2) + c n$ bağıntısını sağlar. Bu, $n^2$'den daha iyi midir?
 
 ## Ana teorem
 
@@ -74,12 +74,12 @@ $T(n)$ bütün $n \ge 1$ için tanımlı ve azalmayan olsun ve $b$'nin kuvvetler
 
 Uygulamada $T$'nin azalmayan olduğunu çoğu zaman doğrudan algoritmadan kontrol edersiniz. Örneğin ikili arama için daha büyük bir girdi, en kötü durumda hiçbir zaman daha az adım gerektirmez, çünkü daha uzun bir listenin aralığı hiçbir zaman daha kısa olmaz.
 
-::: pitfall pit:asy-master-not-all (Her indirgeme bağıntısı uymaz)
+::: pitfall pit:asy-master-not-all (Bu biçime uymayan indirgeme bağıntıları da vardır)
 Teorem $f(n) = c n^d$ ister. $T(n) = 2 T(n/2) + n \log_2 n$ için $j$. düzeydeki iş $n (\log_2 n - j)$ olur; bu iş ne düzeyden düzeye sabit bir oranla değişir ne de sabittir. Düzeyleri toplamak $\Theta(n \log^2 n)$ verir; yalın biçim bu durumu kapsamaz. $T(n) = T(n/3) + T(2n/3) + n$ gibi, farklı büyüklükte parçaları olan indirgeme bağıntıları için Akra ve Bazzi teoremi gerekir (@exr:asy-akra-bazzi).
 :::
 
 ::: check chk:asy-master
 1. $T(n) = 4 T(n/2) + n^2$, $T(n) = 8 T(n/2) + n^2$ ve $T(n) = T(n/2) + n$ bağıntılarını ana teoremle çözün.
 2. İspatta $r > 1$ iken ağacın hangi düzeyi en çok işi yapar?
-3. Bir yöntem bir problemi, büyüklüğü üçte bir olan 9 parçaya böler ve parçaları $c n^2$ adımda birleştirir. Çalışma süresi nedir?
+3. Bir yöntem bir problemi, her birinin büyüklüğü problemin üçte biri olan 9 parçaya böler ve parçaları $c n^2$ adımda birleştirir. Çalışma süresi nedir?
 :::

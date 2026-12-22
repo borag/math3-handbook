@@ -23,7 +23,7 @@ F1 Bölüm 9, $\varphi$ fonksiyonunu Çin kalan teoremiyle hesaplar: $\gcd(m, n)
 Tek bir olguya ihtiyacımız var: $d \ge 2$ ise $d$'yi bölen bir asal vardır. Gerçekten, $d$'nin $q \ge 2$ olan en küçük $q$ böleni bir asaldır, çünkü $q$'nun 2 ile $q - 1$ arasındaki bir böleni, $d$'nin daha küçük bir böleni olurdu.
 
 ::: theorem thm:totient-formula (Çarpım formülü)
-$n \ge 1$ ve $p_1, \dots, p_r$, $n$'yi bölen farklı asallar olsun. O zaman
+$n \ge 1$ ve $p_1, \dots, p_r$, $n$'yi bölen birbirinden farklı asalların hepsi olsun. O zaman
 $$ \varphi(n) = n \prod_{i=1}^{r} \left( 1 - \frac{1}{p_i} \right) . $$ {#eq:ie-totient}
 :::
 
@@ -48,7 +48,7 @@ $n = 30 = 2 \cdot 3 \cdot 5$ için formül $\varphi(30) = 30 \cdot \frac12 \cdot
 $p$ asal ve $a \ge 1$ olmak üzere $n = p^a$ ise tek asal çarpan $p$'dir ve F1 Bölüm 9'daki doğrudan sayımın da verdiği gibi $\varphi(p^a) = p^a (1 - 1/p) = p^a - p^{a-1}$ olur. Yani $\varphi(8) = 4$ ve $\varphi(81) = 54$ olur. $n = 100 = 2^2 \cdot 5^2$ için $\varphi(100) = 100 \cdot \frac12 \cdot \frac45 = 40$ olur.
 :::
 
-Formül yalnızca asal çarpanların kümesine ve $n$'ye bağlıdır, üslere bağlı değildir. Formül @prop:pc-phi-multiplicative için ikinci bir ispat verir: $\gcd(m, n) = 1$ olduğunda $mn$'nin asal bölenleri, $m$'ninkilerle $n$'ninkilerin birleşimidir ve ortak olanı yoktur. Ayrıntılar @exr:ie-totient-product alıştırmasında istenir.
+Formül yalnızca asal çarpanların kümesine ve $n$'ye bağlıdır, üslere bağlı değildir. Formül @prop:pc-phi-multiplicative için ikinci bir ispat verir: $\gcd(m, n) = 1$ olduğunda $mn$'nin asal bölenleri, $m$'ninkilerle $n$'ninkilerin birleşimidir ve ortak asalları yoktur. Ayrıntılar @exr:ie-totient-product alıştırmasında istenir.
 
 ## Kalburlar
 

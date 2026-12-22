@@ -14,7 +14,7 @@ Euler'in sorusu, her ayrıtı bir kez kullanan bir tur ister. Aynı soruyu köş
 Bir $G$ çizgesinin her köşesini içeren döngüye $G$'nin bir **Hamilton döngüsü** (Hamiltonian cycle) denir. Her köşeyi içeren yola [Hamilton yolu]{.idx} denir. Hamilton döngüsü olan çizgeye [Hamilton çizgesi]{.idx} denir.
 :::
 
-1857'de Hamilton, bir düzgün on iki yüzlünün köşeleri üzerinde İkosyen oyununu icat etti. Oyuncu, ayrıtlar boyunca 20 köşenin hepsini ziyaret eden bir tur bulmalıdır. @fig:hamilton-dodecahedron içindeki resim, çizgeyi düzlemde ve bir çözümle birlikte gösterir. $n \ge 3$ için $K_n$ ve $C_n$ çizgeleri Hamilton çizgesidir. $d \ge 2$ için $Q_d$ hiperküpü de Hamilton çizgesidir. Bunun için, ardışık her iki kelimenin yalnızca bir yerde farklı olduğu bir ikili kelime listesi kullanılır (@exr:conn-gray-code).
+1857'de Hamilton, bir düzgün on iki yüzlünün köşeleri üzerinde İkosyen oyununu icat etti. Oyuncu, ayrıtlar boyunca 20 köşenin hepsini ziyaret eden bir tur bulmalıdır. @fig:hamilton-dodecahedron içindeki resim, çizgeyi düzlemde ve bir çözümle birlikte gösterir. $n \ge 3$ için $K_n$ ve $C_n$ çizgeleri Hamilton çizgesidir. $d \ge 2$ için $Q_d$ hiperküpü de Hamilton çizgesidir. Bunun için, ardışık herhangi iki kelimenin yalnızca bir yerde farklı olduğu bir ikili kelime listesi kullanılır (@exr:conn-gray-code).
 
 ::: figure fig:hamilton-dodecahedron {fig=d1-hamilton-dodecahedron width=0.4}
 Düzgün on iki yüzlünün çizgesi: 20 köşe ve 30 ayrıt var, her köşenin derecesi 3. Renkli ayrıtlar bir Hamilton döngüsü oluşturur.

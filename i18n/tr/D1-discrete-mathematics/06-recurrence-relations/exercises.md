@@ -113,8 +113,8 @@ Lean'de Mathlib ile `Real.goldenRatio`, $\phi$; `Real.goldenConj` de $\psi$'dir;
 :::
 
 ::: exercise exr:rec-regions-space {level=3}
-1. Düzlemde, her ikisi iki noktada kesişen ve hiçbir üçü aynı noktadan geçmeyen $n$ çember çizin. Bölge sayısı için bir indirgeme bağıntısı kurun ve bunun $n \ge 1$ için $n^2 - n + 2$ olduğunu gösterin.
-2. Uzaydaki düzlemler, her üçü tek bir noktada kesiştiğinde, hiçbir dördü aynı noktada kesişmediğinde ve hiçbir ikisi paralel olmadığında genel konumdadır. Böyle $n$ düzlemin uzayı $P_n = P_{n-1} + L_{n-1}$ bölgeye ayırdığını gösterin; burada $L_{n-1}$, @prop:lines-regions önermesindeki sayıdır. $P_n = \frac{n^3 + 5n + 6}{6}$ sonucunu çıkarın.
+1. Düzlemde, herhangi ikisi iki noktada kesişen ve hiçbir üçü aynı noktadan geçmeyen $n$ çember çizin. Bölge sayısı için bir indirgeme bağıntısı kurun ve bunun $n \ge 1$ için $n^2 - n + 2$ olduğunu gösterin.
+2. Uzaydaki düzlemler, herhangi üçü tek bir noktada kesiştiğinde, hiçbir dördü aynı noktada kesişmediğinde ve hiçbir ikisi paralel olmadığında genel konumdadır. Böyle $n$ düzlemin uzayı $P_n = P_{n-1} + L_{n-1}$ bölgeye ayırdığını gösterin; burada $L_{n-1}$, @prop:lines-regions önermesindeki sayıdır. $P_n = \frac{n^3 + 5n + 6}{6}$ sonucunu çıkarın.
 :::
 
 ::: exercise exr:rec-squaring-lucas {level=3}

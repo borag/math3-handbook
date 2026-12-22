@@ -13,7 +13,7 @@ Birinin gerçekleştiğini bilmek ötekinin olasılığını değiştirmiyorsa i
 $\mathbb{P}(B) > 0$ ise $\mathbb{P}(A \mid B) = \mathbb{P}(A)$ koşulu, $B$'nin $A$ hakkında hiçbir şey söylemediğini belirtir. $\mathbb{P}(B)$ ile çarparak $A$ ve $B$ bakımından simetrik olan ve $\mathbb{P}(B)$ üzerinde hiçbir koşul gerektirmeyen bir biçim elde edin.
 
 ::: definition def:independent-events (Bağımsız olaylar)
-$\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B)$ olduğunda $A$ ve $B$ olaylarına **bağımsız** (independent) denir. $A_1, \dots, A_k$ olayları, $m \ge 2$ olmak üzere $i_1 < \dots < i_m$ olan her indeks seçimi için aşağıdaki eşitlik sağlandığında bağımsızdır:
+$\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B)$ olduğunda $A$ ve $B$ olaylarına **bağımsız** (independent) denir. $A_1, \dots, A_k$ olayları, $m \ge 2$ olmak üzere $i_1 < \dots < i_m$ olan her indis seçimi için aşağıdaki eşitlik sağlandığında bağımsızdır:
 $$ \mathbb{P}(A_{i_1} \cap \dots \cap A_{i_m}) = \mathbb{P}(A_{i_1}) \cdots \mathbb{P}(A_{i_m}) $$
 Bu eşitlik $m = 2$ için sağlandığında olaylar ikişer ikişer bağımsızdır.
 :::
@@ -51,7 +51,7 @@ $$ p(\omega_1, \dots, \omega_n) = p_1(\omega_1) \, p_2(\omega_2) \cdots p_n(\ome
 :::
 
 ::: proof
-$i_1 < \dots < i_m$ indekslerini alın ve öteki her $i$ indeksi için $E_i = \Omega_i$ koyun. $A_{i_1} \cap \dots \cap A_{i_m}$ kesişimi $E_1 \times \dots \times E_n$ kutusudur. Bir kutu üzerinde çarpım ağırlıklarının toplamı, toplamların çarpımıdır:
+$i_1 < \dots < i_m$ indislerini alın ve öteki her $i$ indisi için $E_i = \Omega_i$ koyun. $A_{i_1} \cap \dots \cap A_{i_m}$ kesişimi $E_1 \times \dots \times E_n$ kutusudur. Bir kutu üzerinde çarpım ağırlıklarının toplamı, toplamların çarpımıdır:
 $$ \sum_{\omega_1 \in E_1} \cdots \sum_{\omega_n \in E_n} p_1(\omega_1) \cdots p_n(\omega_n) = \prod_{i=1}^{n} \mathbb{P}_i(E_i) . $$
 $E_i = \Omega_i$ olan çarpanlar 1'e eşittir. Bu, $m = 1$ için $\mathbb{P}(A_i) = \mathbb{P}_i(E_i)$ eşitliğini, genel durumda ise @def:independent-events tanımındaki çarpım formülünü verir.
 :::

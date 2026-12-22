@@ -13,7 +13,7 @@ Sonraki beş bölümün algoritmaları bir çizgeyi okur, bir köşenin komşula
 Köşeleri bir programın yaptığı gibi $0, 1, \dots, n - 1$ diye numaralandırırız. Çizgeyi saklamanın ilk yolu, her köşe için komşularının listesini tutar.
 
 ::: definition def:adjacency-list (Komşuluk listeleri)
-Bir $v$ köşesinin **komşuluk listesi** (adjacency list), $v$'nin komşularının belli bir sırayla yazıldığı listedir. Her köşe için böyle bir liste varsa çizge komşuluk listeleriyle saklanmış olur.
+Bir $v$ köşesinin **komşuluk listesi** (adjacency list), $v$'nin komşularının herhangi bir sırayla yazıldığı listedir. Her köşe için böyle bir liste varsa çizge komşuluk listeleriyle saklanmış olur.
 :::
 
 ::: lean def:adjacency-list
@@ -31,10 +31,10 @@ Solda: 1'den 5'e kadar köşeleri ve $12$, $13$, $23$, $34$, $45$ ayrıtları ol
 |---|---|---|
 | bellek | $n + 2m$ | $n^2$ |
 | $uv$ bir ayrıt mı? | en çok $\deg u$ adım | 1 adım |
-| $v$'nin komşularını sıralamak | $\deg v$ adım | $n$ adım |
+| $v$'nin komşularını listelemek | $\deg v$ adım | $n$ adım |
 | bütün ayrıtları gezmek | $n + 2m$ adım | $n^2$ adım |
 
-Uygulamada karşılaştığımız çizgeler çoğu zaman [seyrek]{.idx} olur: $m$, $n^2$'den çok küçüktür. Bir milyon kavşağı olan bir ülkenin yol haritasında yaklaşık iki üç milyon yol vardır, çünkü bir kavşakta az sayıda yol buluşur. Listeleri birkaç milyon eleman tutar, tablosu ise $10^{12}$ eleman tutardı. Bölüm 10 ile 12 arasındaki algoritmalar her köşeyi ve her ayrıtı belli sayıda kez ziyaret eder, bu yüzden listelerle $n + m$ ile orantılı sürede çalışırlar. Tablo, $m$'nin $\binom{n}{2}$'ye yakın olduğu [yoğun]{.idx} bir çizge için ve çok sayıda “$uv$ bir ayrıt mı?” sorusu soran bir program için daha iyidir.
+Uygulamada karşılaştığımız çizgeler çoğu zaman [seyrek]{.idx} olur: $m$, $n^2$'den çok küçüktür. Bir milyon kavşağı olan bir ülkenin yol haritasında yaklaşık iki üç milyon yol vardır, çünkü bir kavşakta az sayıda yol buluşur. Listeleri birkaç milyon eleman tutar, tablosu ise $10^{12}$ eleman tutardı. Bölüm 10 ile 12 arasındaki algoritmalar her köşeyi ve her ayrıtı sabit sayıda kez ziyaret eder, bu yüzden listelerle $n + m$ ile orantılı sürede çalışırlar. Tablo, $m$'nin $\binom{n}{2}$'ye yakın olduğu [yoğun]{.idx} bir çizge için ve çok sayıda “$uv$ bir ayrıt mı?” sorusu soran bir program için daha iyidir.
 
 ## Çizge tipi
 
@@ -71,7 +71,7 @@ func (g *Graph) AddEdge(u, v int) error {
 
 ```
 
-Ayrıtın zaten var olup olmadığını sınamak en çok $\deg u$ adım sürer. Bu, bu kitabın çizgeleri için yeterince hızlıdır. Bir çizge, düz bir biçimdeki metin dosyasından gelir. İlk satır $n$'yi verir, sonraki her satır bir ayrıtı iki sayı olarak verir. `#` ile başlayan satır bir yorumdur. $0, 1, 2$ yolu, `3`, `0 1` ve `1 2` satırlarından oluşan dosyadır.
+Ayrıtın zaten var olup olmadığını sınamak en çok $\deg u$ adım sürer. Bu, bu kitabın çizgeleri için yeterince hızlıdır. Bir çizge, düz bir biçimdeki metin dosyasından gelir. İlk satır $n$'yi verir, sonraki her satır bir ayrıtı iki sayı olarak verir. `#` ile başlayan satır bir yorumdur. $0, 1, 2$ yolu, `3`, `0 1` ve `1 2` olmak üzere üç satırdan oluşan dosyadır.
 
 ::: algorithm alg:graph-type (Bir çizgeyi okuyun)
 1. boş olmayan ve yorum olmayan ilk satırı okuyun; bu satır $n$'yi verir
@@ -100,6 +100,6 @@ Bu kısım A1'deki matrisleri kullanır. Bir çizgenin komşuluk tablosu onun [[
 $$ (A^2)_{uv} = \sum_{w} a_{uw} a_{wv} , $$
 burada $w$ için terim, $w$ hem $u$ hem $v$ ile komşuysa 1, değilse 0'dır. Yani $(A^2)_{uv}$, $u$ ile $v$'nin ortak komşularının sayısıdır. $u = v$ için bu, $v$'nin komşu sayısıdır, yani $\deg v$'dir.
 
-Daha genel olarak, $k$ uzunluğunda bir [yürüyüş]{.idx}, listedeki her iki ardışık köşenin komşu olduğu bir $v_0, v_1, \dots, v_k$ köşe listesidir. A1, $(A^k)_{uv}$'nin $u$'dan $v$'ye $k$ uzunluğundaki yürüyüşlerin sayısı olduğunu ispatlar, Bölüm 10 ise yürüyüşleri matris kullanmadan inceler. $v$'den yine $v$'ye giden 3 uzunluğundaki bir yürüyüş, $v$'den geçen bir üçgenin iki yönünden biriyle dolaşılmasıdır. Yani $(A^3)_{vv}$, $v$'deki üçgen sayısının iki katıdır. Her üçgenin üç köşesi olduğundan, $A^3$'ün köşegeninin toplamı üçgen sayısının $6$ katıdır. @fig:adjacency içindeki çizge için şunu buluruz:
+Daha genel olarak, $k$ uzunluğunda bir [yürüyüş]{.idx}, listedeki ardışık herhangi iki köşenin komşu olduğu bir $v_0, v_1, \dots, v_k$ köşe listesidir. A1, $(A^k)_{uv}$'nin $u$'dan $v$'ye $k$ uzunluğundaki yürüyüşlerin sayısı olduğunu ispatlar, Bölüm 10 ise yürüyüşleri matris kullanmadan inceler. $v$'den yine $v$'ye giden 3 uzunluğundaki bir yürüyüş, $v$'den geçen bir üçgenin iki yönünden biriyle dolaşılmasıdır. Yani $(A^3)_{vv}$, $v$'deki üçgen sayısının iki katıdır. Her üçgenin üç köşesi olduğundan, $A^3$'ün köşegeninin toplamı üçgen sayısının $6$ katıdır. @fig:adjacency içindeki çizge için şunu buluruz:
 $$ A^2 = \begin{bmatrix} 2 & 1 & 1 & 1 & 0 \\ 1 & 2 & 1 & 1 & 0 \\ 1 & 1 & 3 & 0 & 1 \\ 1 & 1 & 0 & 2 & 0 \\ 0 & 0 & 1 & 0 & 1 \end{bmatrix} , $$
 köşegende de dereceler bulunur. $A^3$'ün köşegeni $(2, 2, 2, 0, 0)$'dır ve toplamı $6$'dır; bu da tek üçgen olan $\{1, 2, 3\}$ içindir.

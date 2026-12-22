@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Ağaç, döngüsü olmayan bağlantılı bir çizgedir; orman ise döngüsü olmayan bir çizgedir (@def:tree, @def:forest). $n$ köşeli ve $c$ bileşenli bir ormanın $n - c$ ayrıtı vardır.
-- Bir ağacın altı tanımı birbiriyle uyuşur: bağlantılı ve döngüsüz; her iki köşe arasında tek bir yol; bağlantılı ve $n - 1$ ayrıtlı; döngüsüz ve $n - 1$ ayrıtlı; bağlantılı ve her ayrıtı bir köprü; döngüsüz ve eklenen her yeni ayrıtı bir döngü kapatan (@thm:tree-characterizations).
+- Bir ağacın altı betimlemesi birbiriyle uyuşur: bağlantılı ve döngüsüz; herhangi iki köşe arasında tek bir yol; bağlantılı ve $n - 1$ ayrıtlı; döngüsüz ve $n - 1$ ayrıtlı; bağlantılı ve her ayrıtı bir köprü; döngüsüz ve eklenen her yeni ayrıtı bir döngü kapatan (@thm:tree-characterizations).
 - En az 2 köşeli bir ağacın en az 2 yaprağı vardır (@def:leaf, @prop:tree-two-leaves). Bir yaprağı silince geriye bir ağaç kalır ve ağaçlar üzerindeki tümevarımın adımı budur.
 - Her bağlantılı çizgenin bir kapsayan ağacı vardır (@def:spanning-tree, @thm:spanning-tree-exists). Kapsayan ağacın dışındaki bir ayrıt tek bir döngü kapatır ve bu döngünün herhangi bir ayrıtı karşılığında çıkarılabilir.
 - Bir kesimin en hafif ayrıtı, bir en küçük kapsayan ağaçta yer alır (@def:minimum-spanning-tree, @thm:cut-property). Kruskal algoritması ayrıtları en hafiften başlayarak alır ve döngü kapatmayanları tutar (@thm:kruskal-correct). Büyüklüğe göre birleştirme ve yol sıkıştırma ile birleştir-bul yapısı, sınamayı hızlı yapar (@alg:union-find). Prim algoritması bir yığın ile tek bir ağaç büyütür (@alg:prim).

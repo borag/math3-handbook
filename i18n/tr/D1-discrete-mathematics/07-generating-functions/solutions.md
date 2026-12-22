@@ -155,7 +155,7 @@ $$ -\frac12 \binom{1/2}{n+1} (-4)^{n+1} = -\frac12 \cdot \frac{(-1)^n (2n)!}{2^{
 :::
 
 ::: hint exr:gf-involutions
-1. Ya $\sigma(n) = n$ olur ya da $\sigma$, $n$ sayısını diğer $n - 1$ sayıdan biriyle yer değiştirir.
+1. Ya $\sigma(n) = n$ olur ya da $\sigma$, $n$ ile diğer $n - 1$ sayıdan birinin yerini değiştirir.
 2. $\hat{T}'$ içindeki $x^n/n!$ katsayısı $t_{n+1}$, $(1 + x) \hat{T}$ içindeki ise $t_n + n t_{n-1}$'dir.
 3. $\sum \frac{x^{2k}}{2^k k!}$ serisinin türevi, aynı serinin $x$ katıdır. $G' = (1 + x) G$ denklemi $G$'nin her katsayısını önceki katsayılardan belirler ve $G$ ile $\hat{T}$'nin sabit terimi aynıdır, yani 1'dir.
 4. @prop:gf-binomial-convolution önermesini kullanın. $2k$ noktayı $k$ çifte ayırmanın yol sayısı $\frac{(2k)!}{2^k k!}$'dir.

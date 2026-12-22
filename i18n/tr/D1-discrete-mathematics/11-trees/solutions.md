@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:tree-forests
 1. @prop:tree-forest-edges gereğince $n$ köşeli ve $c$ bileşenli bir ormanın $n - c$ ayrıtı vardır. Yani $c = 50 - 42 = 8$ ağaç vardır.
-2. Hayır. Çizgenin $m = 5 = n - 1$ ayrıtı vardır, ama $\{1, 2, 3\}$ bir üçgendir ve $\{4, 5, 6\}$ ikinci bir bileşendir. Bu yüzden altı önermenin hiçbiri sağlanmaz; denk oldukları için böyle olması gerekir. 1'den 4'e giden bir yol yoktur ve 1'den 2'ye giden iki yol vardır. Önerme 3 ve 4, $m = n - 1$ olduğu hâlde sağlanmaz ve üçgenin ayrıtları köprü değildir.
+2. Hayır. Çizgenin $m = 5 = n - 1$ ayrıtı vardır, ama $\{1, 2, 3\}$ bir üçgendir ve $\{4, 5, 6\}$ ikinci bir bileşendir. Bu yüzden altı önermenin hiçbiri sağlanmaz; denk oldukları için böyle olması gerekir. 1'den 4'e giden bir yol yoktur ve 1'den 2'ye giden iki yol vardır. Madde 3 ve 4, $m = n - 1$ olduğu hâlde sağlanmaz ve üçgenin ayrıtları köprü değildir.
 3. Bir $r$ köşesi seçin ve $v$ köşesini $d(r, v)$ uzaklığının tek ya da çift oluşuna göre bir tarafa koyun. Komşu $u$ ve $v$ köşelerinin uzaklıklarının ikisi de tek ya da ikisi de çift olsaydı, $r$'den $u$'ya ve $v$'ye giden yollar $uv$ ayrıtıyla birlikte tek uzunlukta bir döngü içerirdi. Bir ağaçta döngü yoktur, bu yüzden her ayrıt iki tarafı birleştirir.
 :::
 
@@ -77,7 +77,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tree-degree-k
-1. $v$'nin derecesi $k$ olsun. $v$'nin silinmesi her komşu için bir tane olmak üzere $k$ bileşen bırakır, çünkü bir bileşendeki iki komşu $v$ ile bir döngü kapatırdı. Tek köşeli bir bileşen $T$'nin bir yaprağıdır. En az 2 köşeli bir bileşen en az 2 yapraklı bir ağaçtır ve bunlardan en çok biri, yani $v$'nin komşusu, $T$'de derece kazanır. Böylece her bileşen $T$'nin bir yaprağını içerir.
+1. $v$'nin derecesi $k$ olsun. $v$'nin silinmesi her komşu için bir tane olmak üzere $k$ bileşen bırakır, çünkü aynı bileşendeki iki komşu $v$ ile bir döngü kapatırdı. Tek köşeli bir bileşen $T$'nin bir yaprağıdır. En az 2 köşeli bir bileşen en az 2 yapraklı bir ağaçtır ve bunlardan en çok biri, yani $v$'nin komşusu, $T$'de derece kazanır. Böylece her bileşen $T$'nin bir yaprağını içerir.
 2. $K_{1,k}$ yıldızının tam olarak $k$ yaprağı vardır; bir köşeden başlayan $k$ yoldan oluşan her ağacın da öyledir.
 3. Yaprak formülü gereğince yaprak sayısı, derecesi en az 3 olan köşeler üzerinden $2 + \sum (\deg v - 2)$'dir. Derecesi $\Delta$ olan köşe $\Delta - 2$ verir ve böyle olan diğer $n_3 - 1$ köşenin her biri en az 1 verir. Yani en az $2 + (\Delta - 2) + (n_3 - 1) = \Delta + n_3 - 1$ yaprak vardır.
 :::
@@ -103,23 +103,23 @@ reviewed_by: ""
 ::: solution exr:tree-degree-sequence
 1. @prop:tree-code-degree gereğince $\deg i = d_i$ olan ağaçlar, her $i$'nin $d_i - 1$ kez geçtiği $n - 2$ uzunluğundaki kelimelere karşılık gelir. Bu tür kelimelerin sayısı formüldeki multinom katsayısıdır.
 2. $n = 6$ ve $(d_i) = (3, 3, 1, 1, 1, 1)$, yani $4! / (2! \, 2!) = 6$.
-3. 1 köşesi kodda $k - 1$ kez geçer. Yerlerini seçin, $\binom{n-2}{k-1}$ yoldan, ve diğer $n - 1 - k$ yeri diğer $n - 1$ köşeyle doldurun. Bu $\binom{n-2}{k-1} (n-1)^{n-1-k}$ verir.
+3. 1 köşesi kodda $k - 1$ kez geçer. Yerlerini seçin, $\binom{n-2}{k-1}$ yolla, ve diğer $n - 1 - k$ yeri diğer $n - 1$ köşeyle doldurun. Bu $\binom{n-2}{k-1} (n-1)^{n-1-k}$ verir.
 :::
 
 ::: solution exr:tree-k2n
 1. Bir kapsayan ağacın $n + 1$ ayrıtı vardır ve her ayrıtın bir ucu $n$ köşeli tarafta bulunur. Ağaç bağlantılı olduğundan $n$ köşenin her birinin derecesi en az 1'dir ve oradaki dereceler toplamı $n + 1$'dir. Yani tek birinin derecesi 2'dir.
-2. Derecesi 2 olan $x$ köşesini seçin, $n$ yoldan; $a$ ve $b$ köşelerine komşudur. Diğer $n - 1$ köşenin her biri $a$'ya ya da $b$'ye komşudur, $2^{n-1}$ yoldan. Her seçim, $n + 2$ köşeli ve $n + 1$ ayrıtlı bağlantılı bir çizge verir ve bu bir ağaçtır. Yani $\tau(K_{2,n}) = n \, 2^{n-1}$.
+2. Derecesi 2 olan $x$ köşesini seçin, $n$ yolla; $a$ ve $b$ köşelerine komşudur. Diğer $n - 1$ köşenin her biri $a$'ya ya da $b$'ye komşudur, $2^{n-1}$ yolla. Her seçim, $n + 2$ köşeli ve $n + 1$ ayrıtlı bağlantılı bir çizge verir ve bu bir ağaçtır. Yani $\tau(K_{2,n}) = n \, 2^{n-1}$.
 :::
 
 ::: solution exr:tree-union-height
-1. $j = 1, \dots, k$ turunda ağaçları çiftler hâlinde birleştirin: $0, \dots, 2^{j-1} - 1$ ağacını $2^{j-1}, \dots, 2^j - 1$ ağacıyla ve böyle devam ederek. Her tur eşit boyutlu ve eşit yükseklikli ağaçları birleştirir, bu yüzden yükseklik 1 artar. $2^{k-1} + \dots + 2 + 1 = 2^k - 1$ birleştirmeden sonra yüksekliği $k$ olan tek bir ağaç vardır.
+1. $j = 1, \dots, k$ turunda ağaçları çiftler hâlinde birleştirin: $0, \dots, 2^{j-1} - 1$ ağacını $2^{j-1}, \dots, 2^j - 1$ ağacıyla ve böyle devam ederek. Her tur eşit büyüklükte ve eşit yükseklikte ağaçları birleştirir, bu yüzden yükseklik 1 artar. $2^{k-1} + \dots + 2 + 1 = 2^k - 1$ birleştirmeden sonra yüksekliği $k$ olan tek bir ağaç vardır.
 2. Yüksekliği $h$ olan bir ağaçta en az $2^h$ eleman vardır ve toplam yalnızca $2^k$ eleman olduğundan $h \le k$ olur.
-3. $x$ üzerindeki bir `Find`, $x$'ten başlayan yoldaki her köşeyi kökün çocuğu yapar. Her elemanda birer `Find` çalıştıktan sonra, kök olmayan her eleman kökün çocuğudur.
+3. $x$ üzerindeki bir `Find`, $x$'ten başlayan yoldaki her köşeyi kökün çocuğu yapar. Her elemanda birer `Find` çalıştırıldıktan sonra, kök olmayan her eleman kökün çocuğudur.
 :::
 
 ::: solution exr:tree-kruskal-prim-compute
 1. Toplamlar, farklı sırayla toplandıkları için yaklaşık $10^{-15}$'lik yuvarlama hataları farkıyla uyuşur.
-2. Bir çalıştırmada ortalamalar $n = 50, 100, 200, 400$ için $1.223$, $1.219$, $1.211$ ve $1.208$ çıktı. Frieze, beklenen toplamın $\zeta(3) = 1 + 1/2^3 + 1/3^3 + \dots \approx 1.202$ değerine yaklaştığını ispatladı [@frieze1985].
+2. Bir çalıştırmada ortalamalar $n = 50, 100, 200, 400$ için $1.223$, $1.219$, $1.211$ ve $1.208$ çıktı. Frieze, beklenen toplamın $\zeta(3) = 1 + 1/2^3 + 1/3^3 + \dots \approx 1.202$ değerine yakınsadığını ispatladı [@frieze1985].
 3. Rastgele gerçek ağırlıklar 1 olasılıkla farklıdır ve o zaman en küçük kapsayan ağaç tektir, bu yüzden iki fonksiyon da aynı ayrıtları verir. Ağırlıklar eşitse iki fonksiyon, aynı toplama sahip farklı ağaçlar verebilir.
 :::
 
@@ -130,7 +130,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tree-bottleneck
-1. $P$, $T$ içindeki yol ve $e$ onun en ağır ayrıtı olsun ve $G$ içinde $u$'dan $v$'ye giden bir $P'$ yolunun $\max P' < w(e)$ olduğunu varsayın. $e$'nin silinmesi $T$'yi $u$'lu bir parçaya ve $v$'li bir parçaya ayırır, bu yüzden $P'$'nin iki parça arasında bir $f$ ayrıtı vardır ve $w(f) < w(e)$ olur. O zaman $T - e + f$, $T$'den daha hafiftir; bu bir çelişkidir.
+1. $P$, $T$ içindeki yol ve $e$ onun en ağır ayrıtı olsun ve $G$ içinde $u$'dan $v$'ye giden bir $P'$ yolu için $\max P' < w(e)$ olduğunu varsayın. $e$'nin silinmesi $T$'yi $u$'lu bir parçaya ve $v$'li bir parçaya ayırır, bu yüzden $P'$'nin iki parça arasında bir $f$ ayrıtı vardır ve $w(f) < w(e)$ olur. O zaman $T - e + f$, $T$'den daha hafiftir; bu bir çelişkidir.
 2. $T$, en ağır ayrıtı $e$ olan bir en küçük kapsayan ağaç ve $B$ herhangi bir kapsayan ağaç olsun. $e$'nin silinmesi $T$'yi iki parçaya ayırır ve $B$'nin aralarında bir $f$ ayrıtı vardır. $w(f) < w(e)$ olsaydı $T - e + f$, $T$'den daha hafif olurdu. Yani $B$'nin en ağır ayrıtı en az $w(e)$ ağırlığındadır ve $T$ bir en küçük darboğaz kapsayan ağaçtır. Örnek olarak $w(ab) = 1$ ve $w(bc) = w(ca) = 2$ ağırlıklı üçgeni alın. $\{bc, ca\}$ ağacının darboğazı, her en küçük kapsayan ağacınki gibi 2'dir, ama ağırlığı 3 yerine 4'tür.
 :::
 
@@ -147,7 +147,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tree-kirchhoff-cayley
-1. $K_n$ içinde her köşenin derecesi $n - 1$'dir ve her iki köşe komşudur. Bir satır ve aynı sütun silindikten sonra, boyutu $n - 1$ olan matrisin köşegeninde $n - 1$, başka her yerinde $-1$ vardır; bu $n I - J$'dir.
+1. $K_n$ içinde her köşenin derecesi $n - 1$'dir ve herhangi iki köşe komşudur. Bir satır ve aynı sütun silindikten sonra, boyutu $n - 1$ olan matrisin köşegeninde $n - 1$, başka her yerinde $-1$ vardır; bu $n I - J$'dir.
 2. Boyutu $n - 1$ olan $J$ matrisinin rankı 1'dir. Birler vektöründe $n - 1$ özdeğerine, toplamı 0 olan $n - 2$ bağımsız vektörde 0 özdeğerine sahiptir. Yani $n I - J$ matrisinin 1 özdeğeri bir kez ve $n$ özdeğeri $n - 2$ katlılıkla vardır; determinantı bunların çarpımı olan $n^{n-2}$'dir.
 3. $12$ ayrıtını silin ve $n$ köşesinin satırını ve sütununu kullanın. Matris, $x = e_1 - e_2$ olmak üzere $M = n I - J - x x^{\mathsf T}$'dir. $x$ vektörünün toplamı 0'dır, bu yüzden $M x = (n - 2) x$ olur. $\mathbf 1$ birler vektörü $x$'e ortogonaldir, bu yüzden $M \mathbf 1 = \mathbf 1$ olur. İkisine de ortogonal vektörlerde $M$, $n I$ gibi etki eder. Yani $\det M = (n - 2) \cdot 1 \cdot n^{n-3}$. $n = 4$ için bu, @ex:tree-count-small örneğindeki gibi $8$'dir.
 :::

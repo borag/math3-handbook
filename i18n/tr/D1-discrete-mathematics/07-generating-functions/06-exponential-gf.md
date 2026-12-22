@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sıradan üreteç fonksiyonların çarpımı, büyüklükleri toplanan nesne çiftlerini sayar. Bölüm 1 ile 5 arasında gördüğümüz nesnelerin çoğu, $[n]$ gibi bir etiket kümesi üzerinde yaşar: permütasyonlar, düzensiz sıralamalar, fonksiyonlar ve örten fonksiyonlar. Böyle bir nesneyi iki daha küçük nesneden kurmak için etiketleri iki kümeye ayırır ve her kümeye bir nesne koyarız. Ayırma yollarının sayısı sayıma bir binom katsayısı ekler ve ikinci bir tür üreteç fonksiyon bu katsayıyı kendi içine alır.
+Sıradan üreteç fonksiyonların çarpımı, büyüklükleri toplanan nesne çiftlerini sayar. Bölüm 1-5'te gördüğümüz nesnelerin çoğu, $[n]$ gibi bir etiket kümesi üzerinde yaşar: permütasyonlar, düzensiz sıralamalar, fonksiyonlar ve örten fonksiyonlar. Böyle bir nesneyi iki daha küçük nesneden kurmak için etiketleri iki kümeye ayırır ve her kümeye bir nesne koyarız. Ayırma yollarının sayısı sayıma bir binom katsayısı ekler ve ikinci bir tür üreteç fonksiyon bu katsayıyı kendi içine alır.
 
 ::: definition def:exponential-generating-function (Üstel üreteç fonksiyon)
 $(a_n)_{n \ge 0}$ dizisinin **üstel üreteç fonksiyon**u (exponential generating function) şu formal kuvvet serisidir:
@@ -62,7 +62,7 @@ Kısım 2'deki tabloya göre $1 - x$ ile bölmek kısmi toplamları oluşturur. 
 
 ## Örten fonksiyonlar ve küme bölüntüleri
 
-$[n]$ kümesinden $[k]$ kümesi üzerine bir örten fonksiyon, $[n]$ kümesini $f^{-1}(1), \dots, f^{-1}(k)$ etiketli $k$ kümesine ayırır ve şimdi bunların her biri boş olmamalıdır. $m$ etiketli bir küme üzerinde, $m \ge 1$ ise “boş olmayan bir küme” diye tek bir yapı vardır, $m = 0$ ise hiç yoktur. Bunun üstel üreteç fonksiyonu $E(x) - 1$'dir.
+$[n]$ kümesinden $[k]$ kümesi üzerine bir örten fonksiyon, $[n]$ kümesini $f^{-1}(1), \dots, f^{-1}(k)$ etiketli $k$ kümesine ayırır ve şimdi bunların hiçbiri boş olmamalıdır. $m$ etiketli bir küme üzerinde, $m \ge 1$ ise “boş olmayan bir küme” diye tek bir yapı vardır, $m = 0$ ise hiç yoktur. Bunun üstel üreteç fonksiyonu $E(x) - 1$'dir.
 
 ::: proposition prop:gf-surjection-egf (Örten fonksiyonların serisi)
 Her $k \ge 0$ için şu eşitlik geçerlidir:
@@ -79,7 +79,7 @@ Katsayıları @prop:gf-surjection-egf ile karşılaştırın: bu, Bölüm 5'teki
 
 Blokların $1, \dots, k$ etiketlerini unutursak, $[k]$ üzerine bir örten fonksiyon, $[n]$ kümesinin boş olmayan $k$ bloğa bir bölüntüsü olur. Her bölüntü $k!$ örten fonksiyondan gelir, bu yüzden ikinci tür Stirling sayısı $S(n, k) = \operatorname{Sur}(n, k)/k!$ olur (@prop:ie-stirling-formula). Bölüm 8 bu sayıları inceler (@def:stirling-second). Bunların $n$ üzerinden üstel üreteç fonksiyonu şudur:
 $$ \sum_{n \ge 0} S(n, k) \, \frac{x^n}{n!} = \frac{\bigl( E(x) - 1 \bigr)^k}{k!} . $$ {#eq:gf-stirling-egf}
-$k = 2$ için bu $\frac12 (E(2x) - 2E(x) + 1)$ olur, dolayısıyla $n \ge 1$ için $S(n, 2) = \frac12 (2^n - 2) = 2^{n-1} - 1$ bulunur. $(E(x) - 1)^k$ serisinde $x^k$'den küçük terim yoktur, bu yüzden $x^n$ katsayısına yalnızca $k \le n$ olan terimler katkı yapar. Böylece @eq:gf-stirling-egf ifadesinin bütün $k \ge 0$ üzerinden toplamı, tıpkı Kısım 5'teki sonsuz çarpım gibi, bir formal kuvvet serisidir ve $[n]$ kümesinin boş olmayan bloklara bütün bölüntülerini sayar. @exr:gf-bell-egf alıştırması bu seriyle çalışır.
+$k = 2$ için bu $\frac12 (E(2x) - 2E(x) + 1)$ olur, dolayısıyla $n \ge 1$ için $S(n, 2) = \frac12 (2^n - 2) = 2^{n-1} - 1$ bulunur. $(E(x) - 1)^k$ serisinde derecesi $k$'den küçük terim yoktur, bu yüzden $x^n$ katsayısına yalnızca $k \le n$ olan terimler katkı yapar. Böylece @eq:gf-stirling-egf ifadesinin bütün $k \ge 0$ üzerinden toplamı, tıpkı Kısım 5'teki sonsuz çarpım gibi, bir formal kuvvet serisidir ve $[n]$ kümesinin boş olmayan bloklara bütün bölüntülerini sayar. @exr:gf-bell-egf alıştırması bu seriyle çalışır.
 
 ## Hangi türü kullanmalı
 

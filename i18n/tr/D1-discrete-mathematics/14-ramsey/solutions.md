@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ram-colors
-1. $R(3, 3, 2) = 6$. Bir ayrıt 3. renkteyse, bu 3. renkte bir $K_2$'dir. Aksi hâlde boyama yalnızca 1 ve 2 renklerini kullanır ve $R(3, 3) = 6$ köşe bir üçgen zorlar. $K_5$ üzerinde @ex:ram-k5 içindeki boyamada bunların hiçbiri yoktur.
+1. $R(3, 3, 2) = 6$. Bir ayrıt 3. renkteyse, bu 3. renkte bir $K_2$'dir. Aksi hâlde boyama yalnızca 1 ve 2 renklerini kullanır ve $R(3, 3) = 6$ köşe bir üçgeni zorunlu kılar. $K_5$ üzerinde @ex:ram-k5 içindeki boyamada bunların hiçbiri yoktur.
 2. $R(3, 3, 3) \le R(3, R(3, 3)) = R(3, 6) = 18$, bu da @prop:ram-r333 ile verilen sınırdan bir fazladır.
 3. $K_{16}$'nın bir köşesinin 15 ayrıtı vardır ve güvercin yuvası ilkesi aynı renkten yalnızca $\lceil 15/3 \rceil = 5$ ayrıt verir. Beş köşe, $R(3, 3) = 6$'dan azdır.
 :::
@@ -61,7 +61,7 @@ reviewed_by: ""
 
 ::: solution exr:ram-schur-small
 1. $\{1, 4\}$, $\{2, 3\}$ ve $\{5, 6, 7, 8\}$.
-2. 2'nin kuvvetleri toplamsız değildir, çünkü $1 + 1 = 2$. 3'ün kuvvetleri toplamsızdır: $3^a + 3^a = 2 \cdot 3^a$ 3'ün kuvveti değildir ve $a < b$ için $3^a + 3^b = 3^a (1 + 3^{b-a})$ olup $1 + 3^{b-a} > 1$ sayısı 3'e bölünmez.
+2. 2'nin kuvvetleri toplamsız değildir, çünkü $1 + 1 = 2$. 3'ün kuvvetleri toplamsızdır: $3^a + 3^a = 2 \cdot 3^a$ sayısı 3'ün kuvveti değildir ve $a < b$ için $3^a + 3^b = 3^a (1 + 3^{b-a})$ olup $1 + 3^{b-a} > 1$ sayısı 3'e bölünmez.
 3. İki elemanının toplamı en az $2n + 2$'dir.
 :::
 
@@ -147,7 +147,7 @@ $r(5 - r)$ çarpımı en çok $2 \cdot 3 = 6$'dır. En çok $6 \cdot 6 = 36$ kar
 :::
 
 ::: hint exr:ram-vdw-9
-Bir boyamada tek renkli bir dizi olmadığını varsayın ve 4 ile 6'ya bakın. Aynı renktelerse $2, 4, 6$, $4, 5, 6$ ve $4, 6, 8$ yüzünden $2$, $5$ ve $8$ öbür renktedir; ama $2, 5, 8$ bir aritmetik dizidir. Yani 4 ve 6 farklıdır. $x \mapsto 10 - x$ dönüşümü 4 ile 6'yı değiştirir ve 5'i korur, bu yüzden 4 ve 5'in kırmızı, 6'nın mavi olduğunu varsayabilirsiniz. Sonra zorunlu renkleri izleyin: 3 mavi, 9 kırmızı, 1 mavi, 2 kırmızı, 8 mavi, 7 kırmızıdır ve $5, 7, 9$ kırmızı bir dizidir.
+Bir boyamada tek renkli bir dizi olmadığını varsayın ve 4 ile 6'ya bakın. Aynı renktelerse $2, 4, 6$, $4, 5, 6$ ve $4, 6, 8$ yüzünden $2$, $5$ ve $8$ öbür renktedir; ama $2, 5, 8$ bir aritmetik dizidir. Yani 4 ve 6 farklı renktedir. $x \mapsto 10 - x$ dönüşümü 4 ile 6'nın yerini değiştirir ve 5'i korur, bu yüzden 4 ve 5'in kırmızı, 6'nın mavi olduğunu varsayabilirsiniz. Sonra zorunlu renkleri izleyin: 3 mavi, 9 kırmızı, 1 mavi, 2 kırmızı, 8 mavi, 7 kırmızıdır ve $5, 7, 9$ kırmızı bir dizidir.
 :::
 
 ::: hint exr:ram-r333

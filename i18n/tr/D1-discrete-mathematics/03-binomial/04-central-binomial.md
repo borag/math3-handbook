@@ -14,7 +14,7 @@ $n \ge 0$ için **merkezî binom katsayısı** (central binomial coefficient) $\
 
 $n = 0, 1, \dots, 8$ için ilk değerler şunlardır:
 $$ 1, \ 2, \ 6, \ 20, \ 70, \ 252, \ 924, \ 3432, \ 12870 . $$
-Her biri kendinden öncekinin kabaca 4 katı, ondan biraz azdır. Kısmın geri kalanı bunu kesinleştirir.
+Her biri kendinden öncekinin kabaca 4 katıdır, tam 4 katından biraz azdır. Kısmın geri kalanı bunu kesinleştirir.
 
 ## Bir satırın biçimi
 
@@ -43,7 +43,7 @@ $$ \frac{4^n}{2n + 1} \le \binom{2n}{n} \le 4^n . $$
 :::
 
 ::: proof
-$2n$. satırda $2n + 1$ eleman vardır ve @cor:bin-row-sum ile bunların toplamı $2^{2n} = 4^n$ eder. Bütün elemanlar pozitiftir, bu yüzden bu elemanlardan biri olan $\binom{2n}{n}$ en çok $4^n$ toplamı kadardır. @prop:bin-unimodal gereğince $\binom{2n}{n}$, $2n + 1$ elemanın en büyüğüdür, dolayısıyla onların ortalaması olan $4^n / (2n + 1)$ değeri kadardır.
+$2n$. satırda $2n + 1$ eleman vardır ve @cor:bin-row-sum ile bunların toplamı $2^{2n} = 4^n$ eder. Bütün elemanlar pozitiftir, bu yüzden bu elemanlardan biri olan $\binom{2n}{n}$ en çok $4^n$ toplamı kadardır. @prop:bin-unimodal gereğince $\binom{2n}{n}$, $2n + 1$ elemanın en büyüğüdür, dolayısıyla onların ortalaması olan $4^n / (2n + 1)$ değerinden küçük değildir.
 :::
 
 İspat yalnızca iki olguyu kullanır: satırın toplamını ve tepe noktasının yerini. @fig:central-binomial içindeki resim bunları 20. satırda gösterir: çubukların toplamı $2^{20}$ eder, ortalama yükseklikleri $2^{20}/21$ olur ve ortadaki çubuk ortalamanın üstünde durur.

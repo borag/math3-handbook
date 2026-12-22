@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki dört arkadaş toplam 15 farklı biçimde oturabilir. Bu sayı, 4 elemanlı bir kümenin blok sayısı herhangi olan bölüntülerini sayar.
+Açılıştaki dört arkadaş toplam 15 farklı biçimde oturabilir. Bu sayı, 4 elemanlı bir kümenin, blok sayısı kaç olursa olsun, bütün bölüntülerini sayar.
 
 ::: definition def:bell-number (Bell sayısı)
 Bir $n \ge 0$ tam sayısı için $[n]$ kümesinin bölüntülerinin sayısına **Bell sayısı** (Bell number) denir ve bu sayı $B_n$ ile gösterilir. Toplama ilkesi gereğince şu eşitlik geçerlidir:
@@ -43,13 +43,13 @@ $[n + 1]$ kümesinin bölüntülerini, $n + 1$ elemanını içeren $T$ bloğuna 
 
 İndirgeme bağıntısı, her yeni sayı için Pascal üçgeninin bir satırına ihtiyaç duyar. C. S. Peirce'ün 1880'de bulduğu bir üçgen ise yalnızca toplamalara ihtiyaç duyar. Bu üçgene çoğu kez Bell üçgeni denir. Satırları iki kuralla kurulur:
 
-1. satır 0 yalnızca 1 sayısından oluşur ve sonraki her satır, üstündeki satırın son sayısıyla başlar;
+1. 0 numaralı satır yalnızca 1 sayısından oluşur ve sonraki her satır, üstündeki satırın son sayısıyla başlar;
 2. bir satırın sonraki her elemanı, solundaki eleman ile o elemanın üstündeki elemanın toplamıdır.
 
 $0 \le k \le n$ için $n$. satırın $k$ numaralı elemanına $A(n, k)$ deyin. Kurallar şunu söyler: $A(0, 0) = 1$, $n \ge 1$ için $A(n, 0) = A(n - 1, n - 1)$ ve $1 \le k \le n$ için $A(n, k) = A(n, k - 1) + A(n - 1, k - 1)$. @fig:ptn-bell-triangle içindeki resim 0 ile 6 arasındaki satırları gösterir.
 
 ::: figure fig:ptn-bell-triangle {fig=d1-bell-triangle width=0.8}
-Bell üçgeni, 0 ile 6 arasındaki satırlar. Her satır, üstündeki satırın son elemanıyla başlar ve sonraki her eleman, solundaki eleman ile o elemanın üstündeki elemanın toplamıdır, örneğin $37 = 27 + 10$. Gölgeli ilk sütun $B_0, \dots, B_6$ Bell sayılarını içerir ve $n$. satırın son elemanı $B_{n+1}$'dir.
+Bell üçgeni, 0 ile 6 arasındaki satırlar. Her satır, üstündeki satırın son elemanıyla başlar ve sonraki her eleman, solundaki eleman ile o elemanın üstündeki elemanın toplamıdır, örneğin $37 = 27 + 10$. Boyalı ilk sütun $B_0, \dots, B_6$ Bell sayılarını içerir ve $n$. satırın son elemanı $B_{n+1}$'dir.
 :::
 
 ::: proposition prop:ptn-bell-triangle (Bell üçgeni)

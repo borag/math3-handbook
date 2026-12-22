@@ -51,7 +51,7 @@ $G$, her köşesinin derecesi çift olan bir çizge olsun. $G$'nin köprüsü ol
 :::
 
 ::: exercise exr:conn-gray-code {level=2}
-Uzunluğu $d$ olan $2^d$ ikili kelimenin hepsinden oluşan ve ardışık her iki kelimenin, ayrıca sonuncu ile birincinin, tek bir yerde farklı olduğu listeye $d$ mertebeli bir [Gray kodu]{.idx} denir.
+Uzunluğu $d$ olan $2^d$ ikili kelimenin hepsinden oluşan ve ardışık herhangi iki kelimenin, ayrıca sonuncu ile birincinin, tek bir yerde farklı olduğu listeye $d$ mertebeli bir [Gray kodu]{.idx} denir.
 
 1. $d \ge 2$ için $d$ mertebeli bir Gray kodunun $Q_d$'nin bir Hamilton döngüsü olduğunu gösterin.
 2. $d$ mertebeli bir $w_1, \dots, w_{2^d}$ Gray kodundan $d + 1$ mertebeli bir kod kurun: önce $0 w_1, \dots, 0 w_{2^d}$, sonra $1 w_{2^d}, \dots, 1 w_1$ yazın. Bunun işe yaradığını ispatlayın ve 3. mertebeden kodu yazın.

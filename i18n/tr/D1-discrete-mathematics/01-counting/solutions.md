@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:cnt-meaning
 1. $k \mapsto k - 36$ dönüşümü, aralıktan $[177]$ kümesi üzerine birebir örten bir fonksiyondur. Bu yüzden $213 - 37 + 1 = 177$ tam sayı vardır.
 2. Katlar, $6j \le 500$ koşulunu sağlayan $6j$ sayılarıdır, yani $j \le 83$. Dolayısıyla 83 tane vardır.
-3. $[50]$ kümesinden 1 ile 99 arasındaki tek sayılara giden $k \mapsto 2k - 1$ dönüşümü ve onun tersi $m \mapsto (m + 1)/2$.
+3. $[50]$ kümesinden 1'den 99'a kadar olan tek sayılara giden $k \mapsto 2k - 1$ dönüşümü ve onun tersi $m \mapsto (m + 1)/2$.
 :::
 
 ::: answer chk:cnt-sum

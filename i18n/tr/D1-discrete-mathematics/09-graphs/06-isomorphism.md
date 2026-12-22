@@ -16,7 +16,7 @@ Bir çizge, köşelerden oluşan bir küme ile ikililerden oluşan bir kümedir 
 $K_{3,3}$'ün iki çizimi. Solda: $\{1, 3, 5\}$ ve $\{2, 4, 6\}$ tarafları iki sırada. Sağda: köşeler bir altıgenin çevresinde, altı kenar ve üç uzun köşegen $14$, $25$, $36$ ile. Her ayrıt bir tek etiketi bir çift etikete bağlar.
 :::
 
-Şimdi altıgenin köşelerini sırayla $a, b, c, d, e, f$ olarak yeniden adlandırın. Yeni çizge $H$'nin köşeleri başka olduğu için $K_{3,3}$'e eşit değildir, ama $1 \mapsto a$, $2 \mapsto b$, ..., $6 \mapsto f$ fonksiyonu birinin ayrıtlarını ötekinin ayrıtlarına taşır. Sonraki tanım bu fikre dayanır.
+Şimdi altıgenin köşelerini sırayla $a, b, c, d, e, f$ olarak yeniden adlandırın. Yeni çizge $H$'nin köşeleri başka olduğu için $K_{3,3}$'e eşit değildir, ama $1 \mapsto a$, $2 \mapsto b$, ..., $6 \mapsto f$ fonksiyonu birinin ayrıtlarını tam olarak ötekinin ayrıtlarına taşır. Sonraki tanım bu fikre dayanır.
 
 ::: definition def:graph-isomorphism (İzomorfizma)
 $G$ ve $H$ birer çizge olsun. $G$'nin her $u, v$ köşesi için şu koşulu sağlayan birebir örten bir $f\colon V(G) \to V(H)$ fonksiyonuna $G$'den $H$'ye bir **izomorfizma** (isomorphism) denir:
@@ -31,7 +31,7 @@ Her $G$, $H$, $K$ çizgesi için: $G \cong G$; $G \cong H$ ise $H \cong G$; $G \
 :::
 
 ::: proof
-$V(G)$ üzerindeki birim fonksiyon $G$'den $G$'ye bir izomorfizmadır. $f$, $G$'den $H$'ye bir izomorfizma ise tersi $f^{-1}$ birebir örtendir ve $x = f(u)$, $y = f(v)$ için koşul $f^{-1}(x) f^{-1}(y) \in E(G) \iff xy \in E(H)$ biçiminde okunur. Yani $f^{-1}$, $H$'den $G$'ye bir izomorfizmadır. $f\colon G \to H$ ve $g\colon H \to K$ birer izomorfizma ise $g \circ f$ birebir örtendir ve $uv \in E(G) \iff f(u)f(v) \in E(H) \iff g(f(u)) g(f(v)) \in E(K)$ olur.
+$V(G)$ üzerindeki birim fonksiyon $G$'den $G$'ye bir izomorfizmadır. $f$, $G$'den $H$'ye bir izomorfizma ise tersi $f^{-1}$ birebir örtendir ve $x = f(u)$, $y = f(v)$ için koşul $f^{-1}(x) f^{-1}(y) \in E(G) \iff xy \in E(H)$ biçimini alır. Yani $f^{-1}$, $H$'den $G$'ye bir izomorfizmadır. $f\colon G \to H$ ve $g\colon H \to K$ birer izomorfizma ise $g \circ f$ birebir örtendir ve $uv \in E(G) \iff f(u)f(v) \in E(H) \iff g(f(u)) g(f(v)) \in E(K)$ olur.
 :::
 
 ::: lean prop:graph-isomorphism-equivalence
@@ -40,7 +40,7 @@ $V(G)$ üzerindeki birim fonksiyon $G$'den $G$'ye bir izomorfizmadır. $f$, $G$'
 Böylece çizgeler [izomorfizma sınıfları]{.idx} oluşturur. “Petersen çizgesi” ya da “$C_5$ döngüsü” dediğimizde bir sınıfı kastederiz: içindeki herhangi bir çizge işimizi görür. Bu sınıflar [etiketsiz çizgeler]{.idx}dir; sabit bir $V$ kümesi üzerindeki çizgeler ise [etiketli çizgeler]{.idx}dir.
 
 ::: example ex:graph-c5-self-complementary ($C_5$ kendi tümleyenine izomorftur)
-$G = C_5$ olsun ve ayrıtları $12$, $23$, $34$, $45$, $51$ olsun. Tümleyeninin ayrıtları öbür beş ikilidir: $13$, $35$, $52$, $24$, $41$. Bunlar $1, 3, 5, 2, 4$ döngüsünü oluşturur. $f(1) = 1$, $f(2) = 3$, $f(3) = 5$, $f(4) = 2$, $f(5) = 4$ olan $f$ fonksiyonu $12 \mapsto 13$, $23 \mapsto 35$, $34 \mapsto 52$, $45 \mapsto 24$ ve $51 \mapsto 41$ götürmelerini yapar. Bunlar $\overline{G}$'nin beş ayrıtıdır. Bu birebir örten fonksiyon 5 ayrıtı 5 ayrıta götürür, dolayısıyla 5 ayrıt olmayan ikiliyi de 5 ayrıt olmayan ikiliye götürür. Yani $f$ bir izomorfizmadır ve $C_5 \cong \overline{C_5}$.
+$G = C_5$ olsun ve ayrıtları $12$, $23$, $34$, $45$, $51$ olsun. Tümleyeninin ayrıtları öbür beş ikilidir: $13$, $35$, $52$, $24$, $41$. Bunlar $1, 3, 5, 2, 4$ döngüsünü oluşturur. $f(1) = 1$, $f(2) = 3$, $f(3) = 5$, $f(4) = 2$, $f(5) = 4$ olan $f$ fonksiyonu altında $12 \mapsto 13$, $23 \mapsto 35$, $34 \mapsto 52$, $45 \mapsto 24$ ve $51 \mapsto 41$ olur. Bunlar $\overline{G}$'nin beş ayrıtıdır. Bu birebir örten fonksiyon 5 ayrıtı 5 ayrıta götürür, dolayısıyla ayrıt olmayan 5 ikiliyi de ayrıt olmayan 5 ikiliye götürür. Yani $f$ bir izomorfizmadır ve $C_5 \cong \overline{C_5}$.
 :::
 
 ## Değişmezler
@@ -48,7 +48,7 @@ $G = C_5$ olsun ve ayrıtları $12$, $23$, $34$, $45$, $51$ olsun. Tümleyeninin
 İki çizgenin izomorf olduğunu göstermek için bir izomorfizma verir ve ayrıtları kontrol ederiz. İzomorf olmadıklarını göstermek için $n!$ birebir örten fonksiyonun hepsini elle denemek olmaz. Bir çizgenin sahip olduğu, ötekinin sahip olmadığı bir özellik buluruz.
 
 ::: definition def:graph-invariant (Değişmez)
-Birbirine izomorf her iki çizge için aynı olan bir özelliğe ya da sayıya **çizge değişmezi** (graph invariant) denir.
+Birbirine izomorf herhangi iki çizge için aynı olan bir özelliğe ya da sayıya **çizge değişmezi** (graph invariant) denir.
 :::
 
 ::: proposition prop:isomorphism-invariants (Bazı değişmezler)
@@ -74,7 +74,7 @@ Sonraki bölümler bileşen sayısı (Bölüm 10) ve kromatik sayı (Bölüm 13)
 ## Kaç çizge var?
 
 ::: proposition prop:graph-count-labelled (Etiketli çizgeler)
-Sabit $n$ köşeli bir küme üzerindeki çizge sayısı $2^{\binom{n}{2}}$'dir.
+$n$ köşeden oluşan sabit bir küme üzerindeki çizge sayısı $2^{\binom{n}{2}}$'dir.
 :::
 
 ::: proof
@@ -85,7 +85,7 @@ $n = 3$ için bu, 8 etiketli çizge verir, ama izomorfizma farkıyla yalnızca 4
 $$ \frac{2^{\binom{n}{2}}}{n!} . $$ {#eq:graph-unlabelled-bound}
 $n = 1, 2, 3, 4$ için sayılar $1, 2, 4, 11$'dir ve @exr:graph-unlabelled-four alıştırması bu 11 çizgeyi çizer. Sınır küçük $n$ için zayıftır, ama büyük $n$ için sınıfların hemen hepsi tam $n!$ üyeye sahiptir, bu yüzden sınır sayımın doğru büyüklüğünü verir.
 
-$n$ köşeli iki çizgenin izomorf olup olmadığına $n$'de polinom bir sürede karar veren bir algoritma bilinmiyor. Babai 2016'da, bir $c$ sabiti için $\exp\big((\log n)^c\big)$ süresinin yettiğini gösterdi [@babai2016].
+$n$ köşeli iki çizgenin izomorf olup olmadığına $n$'ye göre polinom bir sürede karar veren bir algoritma bilinmiyor. Babai 2016'da, bir $c$ sabiti için $\exp\big((\log n)^c\big)$ süresinin yettiğini gösterdi [@babai2016].
 
 ::: check chk:graph-isomorphism
 1. $P_4$ yolu ile $K_{1,3}$ yıldızı izomorf mudur? Bir değişmez ya da bir izomorfizma verin.

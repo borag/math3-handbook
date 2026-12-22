@@ -53,6 +53,6 @@ Bu ciltte, metin başka türlü söylemedikçe $n$ köşe sayısı, $m$ ayrıt s
 
 ::: check chk:graph-simple
 1. @ex:graph-small çizgesinin beş köşesinin komşuluklarını listeleyin ve $\lvert N(v) \rvert$ değerlerinin $2, 2, 3, 2, 1$ derecelerini verdiğini kontrol edin.
-2. Bir çizgenin köşe kümesi $\{a, b, c, d\}$ ve $ad$ dışındaki her çift bir ayrıttır. Derece dizisini, $\delta(G)$ ve $\Delta(G)$ değerlerini bulun.
+2. Bir çizgenin köşe kümesi $\{a, b, c, d\}$'dir ve $ad$ dışındaki her çift bir ayrıttır. Derece dizisini, $\delta(G)$ ve $\Delta(G)$ değerlerini bulun.
 3. “Komşusudur” bağıntısı bir denklik bağıntısı mıdır? Üç özellikten hangileri onda vardır?
 :::

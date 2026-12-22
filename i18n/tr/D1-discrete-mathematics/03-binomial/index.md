@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Pascal üçgeninin 4. satırı 1, 4, 6, 4, 1 olarak okunur. F1 Bölüm 7 bu satırı Pascal kuralıyla kurdu: her eleman, üstündeki iki elemanın toplamıdır. Bölüm 2 aynı sayılarla birer sayım sonucu olarak karşılaştı: 4 kişiden 2'sini seçmenin 6 yolu vardır. 4. satırı toplarsanız 16 bulursunuz, bu da dört elemanlı bir kümenin bütün alt kümelerinin sayısıdır. Aynı satırı işaretleri değişerek toplarsanız, $1 - 4 + 6 - 4 + 1$, 0 bulursunuz. Bu gibi her olgu bir özdeşliktir ve her özdeşliğin bir nedeni vardır. Bu bölüm o nedenleri verir.
+Pascal üçgeninin 4. satırı 1, 4, 6, 4, 1 olarak okunur. F1 Bölüm 7 bu satırı Pascal kuralıyla kurdu: her eleman, üstündeki iki elemanın toplamıdır. Bölüm 2 aynı sayılarla birer sayım sonucu olarak karşılaştı: 4 kişiden 2'sini seçmenin 6 yolu vardır. 4. satırı toplarsanız 16 bulursunuz, bu da dört elemanlı bir kümenin bütün alt kümelerinin sayısıdır. Aynı satırı dönüşümlü işaretlerle toplarsanız, $1 - 4 + 6 - 4 + 1$, 0 bulursunuz. Bu gibi her olgu bir özdeşliktir ve her özdeşliğin bir nedeni vardır. Bu bölüm o nedenleri verir.
 
 ::: figure fig:subset-layers {fig=d1-subset-chain width=0.8}
 $\{1, 2, 3\}$ kümesinin sekiz alt kümesi, bir küpün köşeleri olarak, küpün uzun köşegeni boyunca bakılarak ve büyüklüklerine göre aşağıdan yukarıya çizilmiş. Bir ayrıt, tek bir elemanla farklılaşan iki alt kümeyi birleştirir. Seviyelerde $1, 3, 3, 1$ alt küme vardır, bu da Pascal üçgeninin 3. satırıdır. 3'ü olmayan dört alt küme gri yüzü, 3'ü olan dört alt küme renkli yüzü oluşturur ve kesikli ayrıtlar 3 elemanını ekler.
