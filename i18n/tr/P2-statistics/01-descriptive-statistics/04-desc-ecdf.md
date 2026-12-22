@@ -1,7 +1,7 @@
 ---
 title: Ampirik dağılım fonksiyonu
 source: content/P2-statistics/01-descriptive-statistics/04-desc-ecdf.md
-source_hash: "0e47c8dc"
+source_hash: "c6d184f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Son iki kısmın her özeti verinin bir parçasını tutar. Bir fonksiyon ise s�
 ::: definition def:desc-ecdf (Ampirik dağılım fonksiyonu)
 $X_1, \ldots, X_n$ bir örneklem olsun. Şu fonksiyona bu örneklemin **ampirik dağılım fonksiyonu** (empirical distribution function) denir:
 $$ F_n(x) = \frac1n \sum_{i=1}^n \mathbf{1}\{X_i \le x\} , \qquad x \in \mathbb{R} . $$
+:::
+
+::: lean def:desc-ecdf
 :::
 
 Her $\omega$ sonucu için $x \mapsto F_n(x)$ bir basamak fonksiyonudur. $X_{(1)}$'in solunda 0'dır, $X_{(n)}$'den itibaren 1'dir ve örneklemde $m$ kez görülen bir değerde $\frac{m}{n}$ kadar sıçrar. Azalmaz, sağdan süreklidir ve limitleri 0 ve 1'dir. Yani bir [[distribution-function|dağılım fonksiyonudur]]. Veriden rastgele seçilen, $n$ yerin her birinin olasılığı $\frac1n$ olan tek bir değerin dağılım fonksiyonudur. Bu dağılıma örneklemin ampirik dağılımı deriz. @fig:desc-ecdf-steps içindeki resim, uyku verileri için $F_{10}$'u çiziyor.
@@ -33,6 +36,9 @@ $0 < p \le 1$ ve $k = \lceil np \rceil$ için $\inf \{ x : F_n(x) \ge p \} = X_{
 
 ::: proof
 En çok $x$ olan örneklem değerlerinin sayısı $n F_n(x)$ bir tam sayıdır. Bu yüzden $F_n(x) \ge p$ eşitsizliği ancak ve ancak $n F_n(x) \ge \lceil np \rceil = k$ ise sağlanır, bu da ancak ve ancak $X_{(k)} \le x$ ise sağlanır. Böylece $\{ x : F_n(x) \ge p \}$ kümesi $[X_{(k)}, \infty)$ olur ve en küçük noktası $X_{(k)}$'dir.
+:::
+
+::: lean prop:desc-ecdf-quantile
 :::
 
 Bu, kestirici kurmak için genel bir kural verir. Ortalama, bir kantil ya da $\mathbb{P}(X > 3)$ gibi bir $T(F)$ sayısı dağılımı betimliyorsa, $T(F_n)$ onu kestirir. Bu kurala yerine koyma denir. Bölüm 9 bu kuralı ikinci kez, bir kestiricinin dağılımına uygular ve sonuca bootstrap der.
@@ -58,6 +64,9 @@ $X_1, X_2, \ldots$, $F$ dağılım fonksiyonlu b.a.d. değişkenler olsun ve $x$
 
 ::: proof
 $\mathbf{1}\{X_i \le x\}$ göstergeleri b.a.d. ve sınırlıdır ve beklenen değerleri $F(x)$'tir. Güçlü büyük sayılar yasası (@thm:strong-law) gereğince bunların ortalaması $F_n(x)$ hemen hemen kesin olarak $F(x)$'e yakınsar. Bu, @cor:lln-frequency sonucunun $\{X \le x\}$ olayına uygulanmasıdır. İkinci iddia için, beklenen değeri $\mathbb{P}(X_1 < x) = F(x^-)$ olan $\mathbf{1}\{X_i < x\}$ göstergelerini kullanın. Bunların ortalaması $F_n(x^-)$'dir, yani basamak fonksiyonunun $x$'te soldan limitidir.
+:::
+
+::: lean thm:desc-ecdf-pointwise
 :::
 
 @fig:desc-ecdf-converge içindeki resim, teoremin 10, 100 ve 1000 büyüklüğündeki normal örneklemlerde işleyişini gösteriyor. Basamak fonksiyonu, yalnızca bir noktada değil, her noktada $\Phi$ eğrisine yaklaşıyor. Teorem, yazıldığı biçimiyle resimden daha zayıftır. Her $x$ için olasılığı 1 olan bir olay verir ve noktalar sayılamayacak kadar çoktur. Sayılabilir bir nokta ailesi sorun çıkarmaz: olasılığı 1 olan sayılabilir çoklukta olayın kesişiminin olasılığı 1'dir. Yani hemen hemen kesin olarak, bütün rasyonel $q$ için aynı anda $F_n(q) \to F(q)$ olur. Sayılabilir bir kümeden bütün doğruya, düzgün bir uzaklıkla geçmek Kısım 5'in konusudur.

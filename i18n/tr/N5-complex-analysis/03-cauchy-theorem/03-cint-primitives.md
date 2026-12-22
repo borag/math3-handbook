@@ -1,7 +1,7 @@
 ---
 title: Ters türevler
 source: content/N5-complex-analysis/03-cauchy-theorem/03-cint-primitives.md
-source_hash: "561f49f8"
+source_hash: "959beeaa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $$ \Big| \frac{F(z + h) - F(z)}{h} - f(z) \Big| = \frac{1}{|h|} \Big| \int_{[z, 
 $f$, $z$'de sürekli olduğundan sağ taraf $h \to 0$ iken $0$'a yakınsar.
 :::
 
+::: lean lem:cint-derivative-integral
+:::
+
 ::: theorem thm:cint-primitive-exists (İlkellerin varlığı)
 $U$ bir bölge olsun ve $f \colon U \to \mathbb{C}$ sürekli olsun. Aşağıdakiler denktir.
 
@@ -82,6 +85,9 @@ $U$ açık ve $c$'ye göre yıldız biçimli olsun, $f$ de $U$ üzerinde sürekl
 $z \in U$ ve $D(z, \delta) \subseteq U$ olsun, $|h| < \delta$ alalım. Köşeleri $c$, $z$ ve $z + h$ olan $T$ üçgeni $U$ içindedir. Üçgenin her noktası, $c$'den $[z, z + h]$'nin bir noktasına giden bir doğru parçası üzerindedir ve $U$ bu doğru parçalarını içerir. $[c, z, z + h, c]$ sınırının integrali $0$'dır, bu yüzden
 $$ F(z + h) = \int_{[c, z + h]} f = \int_{[c, z]} f + \int_{[z, z + h]} f = F(z) + \int_{[z, z + h]} f . $$
 @lem:cint-derivative-integral gereğince $F'(z) = f(z)$ olur.
+:::
+
+::: lean cor:cint-primitive-star
 :::
 
 ::: check chk:cint-primitives

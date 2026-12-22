@@ -1,7 +1,7 @@
 ---
 title: Snedecor F dağılımı
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "8368cc75"
+source_hash: "0db365d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Tom ve Lan çelik çubuk kesen iki makine çalıştırıyor. Makinelerin duyarl�
 $U$ ve $V$ bağımsız olsun ve $U \sim \chi^2(m)$, $V \sim \chi^2(n)$ olsun.
 $$ F = \frac{U / m}{V / n} $$
 değişkeninin dağılımına $m$ ve $n$ serbestlik dereceli **F dağılımı** (F distribution) denir. $F \sim F(m, n)$ yazarız ve üst noktasını, $\mathbb{P}(F > F_{m,n,\alpha}) = \alpha$ olacak biçimde, $F_{m,n,\alpha}$ ile gösteririz.
+:::
+
+::: lean def:sdist-f
 :::
 
 $m$ ile $n$'nin sırası önemlidir: $m$ paya, $n$ paydaya aittir. $\frac Um$ ve $\frac Vn$ değişkenlerinin her birinin ortalaması 1'dir, bu yüzden $m$ ve $n$ büyükken $F$, 1'e yakındır.
@@ -53,6 +56,9 @@ Böylece $F_{1,k,\alpha} = t_{k,\alpha/2}^2$ ve $F_{m,n,1-\alpha} = \frac{1}{F_{
 Madde 1 için $T = \frac{Z}{\sqrt{V/k}}$ yazın. O zaman $T^2 = \frac{Z^2/1}{V/k}$ olur; burada $Z^2 \sim \chi^2(1)$ (@prop:sdist-chi-squared-additive) değişkeni $V \sim \chi^2(k)$ değişkeninden bağımsızdır. Bu, $F(1, k)$ tanımıdır. Madde 2 için: $\frac1F = \frac{V/n}{U/m}$, aynı biçimde bir orandır; yalnızca $U$ ile $V$'nin rolleri yer değiştirmiştir.
 
 Noktalar için: $t(k)$ dağılımının simetrisi gereğince $\mathbb{P}(T^2 > t_{k,\alpha/2}^2) = \mathbb{P}(|T| > t_{k,\alpha/2}) = \alpha$ olur. Ayrıca $\mathbb{P}(F < \frac{1}{F_{n,m,\alpha}}) = \mathbb{P}(\frac1F > F_{n,m,\alpha}) = \alpha$ olur, yani $\frac{1}{F_{n,m,\alpha}}$, üstünde $1 - \alpha$ olasılık kalan noktadır.
+:::
+
+::: lean prop:sdist-t-squared-f
 :::
 
 Örneğin $t_{10,0.025}^2 = 2.2281^2 = 4.965 = F_{1,10,0.05}$. $F$ tabloları yalnızca küçük $\alpha$ için üst noktaları verir; alt noktaları madde 2 verir.

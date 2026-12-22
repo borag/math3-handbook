@@ -1,7 +1,7 @@
 ---
 title: Açgözlü seçimler
 source: content/D12-algorithms/07-greedy/01-grd-greedy.md
-source_hash: "3e5abe94"
+source_hash: "89d14690"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $O$'nun aralıkları ayrıktır, bu yüzden bitiş zamanına göre sıralamada h
 $f_{i_r} \le f_{j_r}$ eşitsizliğini $r$ üzerinden tümevarımla ispatlayalım. $r = 1$ için algoritma sıralı listenin ilk aralığını ekler. Bu aralık, hepsi arasında en küçük bitiş zamanına sahiptir, dolayısıyla $f_{i_1} \le f_{j_1}$. $r \ge 2$ olsun ve $f_{i_{r-1}} \le f_{j_{r-1}}$ olduğunu varsayalım. O zaman $s_{j_r} \ge f_{j_{r-1}} \ge f_{i_{r-1}}$ olur, dolayısıyla $f_{j_r} > s_{j_r} \ge f_{i_{r-1}}$. Yani sıralı düzende $j_r$, $i_{r-1}$'den sonra gelir. Döngü $j_r$'ye ulaştığında iki durum vardır. Döngü, $i_{r-1}$'den sonra ve $j_r$'den önce bir aralık eklemişse bu aralık $i_r$'dir ve sıralı düzen nedeniyle $f_{i_r} \le f_{j_r}$ olur. Eklememişse $\ell = f_{i_{r-1}} \le s_{j_r}$ olur, bu yüzden $j_r$, 4. satırdaki testi geçer ve $i_r = j_r$ olur. İki durumda da $i_r$ vardır ve $f_{i_r} \le f_{j_r}$ olur.
 
 Tümevarım $r = 1, \dots, m$ için işler ve bu $r$'lerin her biri için $i_r$'nin var olduğunu gösterir. Dolayısıyla $m \le k$.
+:::
+
+::: lean thm:grd-interval-scheduling
 :::
 
 İspat, büyüklükten fazlasını gösterir. Açgözlü küme $r$'inci isteğini, uyumlu herhangi bir kümenin bitirebileceği kadar erken bitirir. Bu biçimdeki bir ispata önde kalma argümanı denir. Bir ilerleme ölçüsü buluruz, burada $r$'inci seçimin bitiş zamanı. Sonra her adımdan sonra açgözlü çözümün bu ölçüde önde olduğunu tümevarımla ispatlarız.

@@ -1,7 +1,7 @@
 ---
 title: "Lemma"
 source: content/D4-probabilistic-method/06-dependent-random-choice/02-drch-lemma.md
-source_hash: "8081fc55"
+source_hash: "c770af3b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \mathbb{E} \bigl[ \lvert A \rvert - Z \bigr] \ge \frac{d^t}{n^{t-1}} - \binom
 Bir rastgele değişken, pozitif olasılıkla beklenen değerinden küçük olmayan bir değer alır. Demek ki $\lvert A \rvert - Z \ge a$ olan bir $T$ seçimini sabitleyebiliriz.
 
 $A$'nın içindeki her kötü kümeden bir köşe çıkarın ve $U$, kalan küme olsun. En çok $Z$ köşe gider, bu yüzden $\lvert U \rvert \ge \lvert A \rvert - Z \ge a$ olur. $A$'nın içindeki her kötü küme bir köşe kaybetmiştir, bu yüzden $U$'nun hiçbir $r$ köşesi kötü bir küme oluşturmaz. Demek ki $U$'nun herhangi $r$ köşesinin en az $m$ ortak komşusu vardır.
+:::
+
+::: lean thm:drch-lemma
 :::
 
 $\lvert A \rvert - Z$ sayısı bir tam sayıdır. Demek ki ispat, büyüklüğü en az @eq:drch-condition koşulunun sol tarafının yukarı yuvarlanmışı olan bir $U$ kümesi verir ve bu, $a + 1$ olabilir.

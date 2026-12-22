@@ -1,7 +1,7 @@
 ---
 title: Asimptotik normallik
 source: content/P2-statistics/04-maximum-likelihood/06-mle-asymptotic.md
-source_hash: "5b1814a6"
+source_hash: "cdeb23fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tutarlılık, en çok olabilirlik kestiricisinin $\theta_0$'a yaklaştığını 
 ::: definition def:mle-asymptotic-normal (Asimptotik normal kestirici)
 $\hat\theta_n$ kestirici dizisine, şu koşul sağlanıyorsa asimptotik varyansı $v(\theta) > 0$ olan, $\theta$ için bir **asimptotik normal kestirici** (asymptotically normal estimator) denir:
 $$ \sqrt n \, (\hat\theta_n - \theta) \to \mathcal N(0, v(\theta)) \quad \text{dağılımda, şu dağılım altında: } P_\theta , \text{ şu değerlerin her biri için: } \theta \in \Theta . $$
+:::
+
+::: lean def:mle-asymptotic-normal
 :::
 
 Varyansı $\sigma^2$ olan bir dağılımın örneklem ortalaması, merkezî limit teoremine (@thm:clt) göre $v = \sigma^2$ ile asimptotik normaldir. Asimptotik normal bir kestirici tutarlıdır, çünkü $\hat\theta_n - \theta = \frac{1}{\sqrt n} \cdot \sqrt n(\hat\theta_n - \theta)$ olasılıkta 0'a yakınsar.

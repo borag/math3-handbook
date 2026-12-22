@@ -1,7 +1,7 @@
 ---
 title: Kenarlıklar ve önek fonksiyonu
 source: content/D12-algorithms/10-strings/03-str-prefix-function.md
-source_hash: "859eea9e"
+source_hash: "238d08ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Saf eşleyici bir kaydırmada başarısız olduğunda, eşleşen harfler $p$'nin
 
 ::: definition def:str-border (Kenarlık)
 Bir $w$ kelimesinin öz öneki olan ve aynı zamanda $w$'nin soneki olan bir kelimeye $w$'nin bir **kenarlık** (border) kelimesi denir.
+:::
+
+::: lean def:str-border
 :::
 
 Boş kelime, boş olmayan her kelimenin bir kenarlığıdır ve boş kelimenin kendisinin kenarlığı yoktur. abacaba kelimesinin kenarlıkları aba, a ve $\varepsilon$'dur. abcd kelimesinin yalnızca $\varepsilon$ kenarlığı vardır. Uzunluğu $n$ olan ve $k$ uzunluğunda bir kenarlığı bulunan bir kelime, $n - k$ yer kaydırıldığında kendi üzerine biner. @fig:str-borders içindeki resim daha uzun bir kelimenin kenarlıklarını gösterir.
@@ -30,12 +33,18 @@ Boş olmayan bir $w$ kelimesi için $\beta(w)$, onun en uzun kenarlığı olsun.
 Zincirdeki her kelime, kendinden öncekinin kenarlığıdır ve bu bağıntı geçişkendir: önekin öneki bir önektir, sonekin soneki bir sonektir. Böylece zincirdeki her kelime $w$'nin bir kenarlığıdır. Tersine, $u$, $w$'nin bir kenarlığı olsun. $u$'nun zincirde olduğunu $|w|$ üzerinden tümevarımla gösteririz. $u = \beta(w)$ ise bu doğrudur. Değilse $|u| < |\beta(w)|$ olur ve yukarıdaki gözleme göre $u$, $\beta(w)$'nin bir kenarlığıdır. $\beta(w)$'nin zinciri, $w$'nin zincirinin ilk terimi çıkarılmış hâlidir. Tümevarımla $u$ bu zincirdedir.
 :::
 
+::: lean prop:str-border-chain
+:::
+
 ## Önek fonksiyonu
 
 Eşleyicinin, örüntünün bütün öneklerinin kenarlıklarına ihtiyacı vardır. Önerme gereğince en uzun olanın uzunluğunu saklamak yeterlidir.
 
 ::: definition def:str-prefix-function (Önek fonksiyonu)
 Uzunluğu $m$ olan bir $p$ örüntüsünün **önek fonksiyonu** (prefix function), $\{1, \dots, m\}$ üzerinde tanımlı ve $\pi(q)$ değeri $p[0:q]$ önekinin en uzun kenarlığının uzunluğu olan $\pi$ fonksiyonudur.
+:::
+
+::: lean def:str-prefix-function
 :::
 
 Böylece $0 \le \pi(q) < q$ ve $\pi(1) = 0$ olur. $p = \text{ababaca}$ için $\pi(1), \dots, \pi(7)$ değerleri $0, 0, 1, 2, 3, 0, 1$'dir. Örneğin $\pi(5) = 3$'tür, çünkü ababa kelimesinin kenarlıkları aba, a ve $\varepsilon$'dur. @prop:str-border-chain gereğince $p[0:q]$'nun kenarlıklarının uzunlukları $\pi(q)$, $\pi(\pi(q))$ ve 0'a kadar böyle devam eden sayılardır. Bu uzunlukların kümesini $\pi^*(q)$ ile gösteririz.

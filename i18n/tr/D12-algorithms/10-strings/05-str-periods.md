@@ -1,7 +1,7 @@
 ---
 title: Periyotlar
 source: content/D12-algorithms/10-strings/05-str-periods.md
-source_hash: "531fe23b"
+source_hash: "4282f770"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ abcabcab gibi bir kelime 3 adımla tekrarlanır. Her harf, üç yer ilerisindeki
 $w$, uzunluğu $n$ olan bir kelime olsun ve $p \ge 1$ olsun. $0 \le i < n - p$ koşulunu sağlayan her $i$ için $w_i = w_{i+p}$ ise $p$ sayısına $w$'nin bir **periyot** (period) değeri denir.
 :::
 
+::: lean def:str-period
+:::
+
 $p \ge n$ olan her sayı bir periyottur, çünkü koşul bu durumda boştur. abcabcab kelimesinin periyotları 3, 6, 8 ve daha büyük her sayıdır. Bir periyot kelimenin uzunluğunu bölmeyebilir: abcabcab, abc'nin bir kuvveti değildir. Periyotlar, öbür taraftan bakılan kenarlıklardır.
 
 ::: proposition prop:str-period-border (Periyotlar ve kenarlıklar)
@@ -24,6 +27,9 @@ $w$, uzunluğu $n$ olan bir kelime olsun ve $1 \le p \le n$ olsun. $p$ sayısı 
 Her $i < n - p$ için $w_i = w_{i+p}$ koşulu, $w[0:n-p] = w[p:n]$ demektir. Bu kelime $w$'nin bir sonekidir ve ancak ve ancak koşul sağlanıyorsa $w$'nin bir önekidir. $p \ge 1$ olduğu için bu önek özdür. Geri kalanı, $w = w[0:n]$ kelimesinin kenarlık uzunluklarını $\pi^*(n)$ olarak veren @prop:str-border-chain sonucundan çıkar.
 :::
 
+::: lean prop:str-period-border
+:::
+
 Go dilindeki `Periods` fonksiyonu $\pi(n), \pi(\pi(n)), \dots$ zinciri boyunca iner ve $n - \pi(n) < n - \pi(\pi(n)) < \dots < n$ periyotlarını döndürür. abcabcab için önek fonksiyonu $\pi(8) = 5$, $\pi(5) = 2$ ve $\pi(2) = 0$ verir, bu yüzden periyotlar 3, 6 ve 8'dir. En küçük periyot, kuvvetlerle ilgili bir soruyu da yanıtlar. Bir $w$ kelimesi ancak ve ancak en küçük $r$ periyodu $n$'yi bölüyorsa ve $r < n$ ise $k \ge 2$ olmak üzere bir $u^k$ kuvvetidir (@exr:str-all-periods).
 
 ## İki periyot
@@ -32,6 +38,9 @@ $w$ kelimesinin $p$ ve $q$ periyotları varsa, $\gcd(p, q)$ periyodu da var mıd
 
 ::: theorem thm:str-fine-wilf (Fine ve Wilf)
 $w$, uzunluğu $n$ olan ve $p$ ile $q$ periyotları olan bir kelime olsun. $n \ge p + q - \gcd(p, q)$ ise $\gcd(p, q)$, $w$ kelimesinin bir periyodudur.
+:::
+
+::: lean thm:str-fine-wilf
 :::
 
 Bu sonuca **Fine ve Wilf teoremi** (theorem of Fine and Wilf) denir. İspat Öklid algoritmasını izler. $(p, q)$ çiftini $(p - q, q)$ ile, kelimeyi de daha kısa bir kelimeyle değiştirir ve bunu iki periyot eşit olana kadar sürdürür.

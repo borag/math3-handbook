@@ -1,7 +1,7 @@
 ---
 title: Alt diziler ve hizalamalar
 source: content/D12-algorithms/08-dynamic-programming/03-dyp-sequences.md
-source_hash: "5bdba410"
+source_hash: "069e92b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Bir $z$ dizisi, $x$'ten bazı terimler silinerek ve sıra korunarak elde ediliyo
 $x = x_1 \cdots x_m$ ve $y = y_1 \cdots y_n$ bir alfabe üzerinde iki kelime olsun. Hem $x$'in hem $y$'nin alt dizisi olan ve uzunluğu en büyük olan her kelimeye $x$ ile $y$'nin bir **en uzun ortak alt dizi**si (longest common subsequence) denir. Bu uzunluk $\operatorname{lcs}(x, y)$ ile gösterilir.
 :::
 
+::: lean def:dyp-lcs
+:::
+
 Alt problemler önek çiftleridir. $x_{\le i} = x_1 \cdots x_i$ ve $c(i, j) = \operatorname{lcs}(x_{\le i}, y_{\le j})$ olsun.
 
 ::: theorem thm:dyp-lcs (Ortak alt diziler için indirgeme bağıntısı)
@@ -76,6 +79,9 @@ Boş kelimenin yalnızca boş alt dizisi vardır, bu yüzden ilk satır geçerli
 $x_i = y_j$ olsun. $z_k \ne x_i$ ise ya da $z$ boşsa $z x_i$ daha uzun bir ortak alt dizidir ve bu yanlıştır. Demek ki $z_k = x_i = y_j$ olur. $z_k$ terimini $x$'in $i$. konumundan ve $y$'nin $j$. konumundan alabiliriz, çünkü ikisi de son harflerdir. O zaman $z_1 \cdots z_{k-1}$, $x_{\le i-1}$ ile $y_{\le j-1}$'nin ortak alt dizisidir, yani $k - 1 \le c(i-1, j-1)$. Tersine, daha kısa öneklerin bir ortak alt dizisinin ardına $x_i$ eklemek, $x_{\le i}$ ile $y_{\le j}$'nin bir ortak alt dizisini verir. Böylece $c(i, j) = c(i-1, j-1) + 1$ olur.
 
 $x_i \ne y_j$ olsun. $z$'nin son terimi hem $x_i$'yi hem $y_j$'yi kullanamaz. $x_i$'yi kullanmıyorsa $z$, $x_{\le i-1}$ ile $y_{\le j}$'nin ortak alt dizisidir. $y_j$'yi kullanmıyorsa $z$, $x_{\le i}$ ile $y_{\le j-1}$'nin ortak alt dizisidir. Böylece $k$, maksimumdan büyük değildir ve maksimum da $k$'den büyük değildir, çünkü daha kısa öneklerin bir ortak alt dizisi $x_{\le i}$ ile $y_{\le j}$'nin de ortak alt dizisidir.
+:::
+
+::: lean thm:dyp-lcs
 :::
 
 ::: algorithm alg:dyp-lcs (En uzun ortak alt dizi)

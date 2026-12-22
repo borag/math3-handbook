@@ -1,7 +1,7 @@
 ---
 title: Schwarz lemması
 source: content/N5-complex-analysis/09-conformal/05-conf-schwarz.md
-source_hash: "919e1215"
+source_hash: "e2754a35"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $$ g'(0) = \varphi_{f(w)}'(f(w)) \, f'(w) \, \varphi_{-w}'(0) = \frac{f'(w) (1 -
 Eşitlik durumunda Schwarz lemmasına göre $g$ bir dönmedir, bu yüzden $f = \varphi_{-f(w)} \circ g \circ \varphi_w$ bir otomorfizmadır.
 :::
 
+::: lean thm:conf-schwarz-pick
+:::
+
 Yukarıdaki **Schwarz-Pick lemması** (Schwarz-Pick lemma), $\rho(z, w) = \big| \frac{z - w}{1 - \bar w z} \big|$ niceliğinin diski kendi içine götüren holomorf dönüşümler altında büyümediğini ve otomorfizmaların onu koruduğunu söyler. İkinci biçim uzunlukları ölçer: $z$ noktasında Öklid uzunluğu $\ell$ olan kısa bir eğrinin “büyüklüğü” $\frac{2 \ell}{1 - |z|^2}$'dir ve holomorf dönüşümler bunu artırmaz. $2$ çarpanı, geometrinin eğriliğini $-1$ yapan bir kabuldür.
 
 ## Hiperbolik uzaklık
@@ -77,6 +80,9 @@ $f \colon \mathbb{D} \to \mathbb{D}$ holomorf olsun. O zaman her $z, w \in \math
 
 ::: proof
 $t \mapsto 2 \operatorname{artanh} t$ fonksiyonu $[0, 1)$ üzerinde artandır, bu yüzden birinci iddia @thm:conf-schwarz-pick teoreminden çıkar. Bir $f$ otomorfizması ve tersi $d$'yi artırmaz, bu yüzden $f$, $d$'yi korur.
+:::
+
+::: lean cor:conf-hyperbolic-contraction
 :::
 
 Bu uzaklıkla disk, Öklid dışı geometrinin hiperbolik düzleminin bir modeli olur. Jeodezikler, çaplar ve birim çemberi dik kesen çember yaylarıdır. @fig:conf-disc-automorphism içindeki yarıçapların görüntüleri bunlara örnektir. G2 bu geometriyi ele alır, burada yalnızca uzaklığı kullanırız.

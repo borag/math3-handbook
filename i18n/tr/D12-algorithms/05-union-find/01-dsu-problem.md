@@ -1,7 +1,7 @@
 ---
 title: Ayrık küme problemi
 source: content/D12-algorithms/05-union-find/01-dsu-problem.md
-source_hash: "6475bc12"
+source_hash: "429f57ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir **ayrık küme yapısı** (disjoint-set structure), ayrık kümelerden oluş
 1. $\mathrm{MakeSet}(x)$, henüz hiçbir kümede olmayan bir $x$ elemanı için yeni $\{x\}$ kümesini ekler;
 2. $\mathrm{Find}(x)$, $x$'i içeren kümenin temsilcisini döndürür;
 3. $\mathrm{Union}(x, y)$, $x$ ve $y$'nin kümeleri farklıysa bunların yerine birleşimlerini koyar ve birleşime bir temsilci verir.
+:::
+
+::: lean def:dsu-disjoint-sets
 :::
 
 Ayrık küme yapısına birleştir-bul yapısı da denir. İki Find arasına hiçbir Union girmediği sürece, iki $x$ ve $y$ elemanı ancak ve ancak $\mathrm{Find}(x) = \mathrm{Find}(y)$ ise aynı kümededir. Bu bölümde $n$, MakeSet işlemlerinin sayısıdır ve $m$, bütün işlemlerin sayısıdır; yani $m \geq n$. Kümeler, $n$ elemanın bir bölüntüsünün blokları olur ve bölüntü yalnızca kabalaşır.

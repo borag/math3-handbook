@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N9-partial-differential-equations/10-conservation-laws/exercises.md
-source_hash: "39fa0b2d"
+source_hash: "92ad4609"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Mathlib ile Lean'de, $u_- \ne u_+$ ise $f(u) = \frac12 u^2$ için @eq:pcs-speed 
 
 ## Konuşalım
 
-- Bir trafik ışığındaki bir kuyruğu izleyin. Yoğunluk nerede sıçrar, nerede yavaşça değişir? İkisinden hangisi bir arabayla birlikte hareket eder?
+- Bir trafik ışığındaki bir kuyruğu izleyin. Yoğunluk nerede sıçrar, nerede yavaşça değişir? Sıçrama bir arabayla birlikte mi hareket eder, yoksa araba onun içinden mi geçer?
 - Viskozitesiz denklem daha basittir, ama yine de viskoziteli denklemden gelen bir kurala ihtiyaç duyar. $\varepsilon$ yerine $0$ konduğunda hangi bilgi kaybolur?
 - İki arkadaş aynı şoku iki şemayla hesaplıyor. İki sonuç da keskin, ama şoklar farklı yerlerde. Kimin haklı olduğunu kesin çözüm olmadan nasıl anlayabilirler?
 - Proje: yeşil ışıkta arabaları bir köprüden filme alın. Yollarını $(x, t)$ düzleminde çizin ve @exr:pcs-green-light ile karşılaştırın.

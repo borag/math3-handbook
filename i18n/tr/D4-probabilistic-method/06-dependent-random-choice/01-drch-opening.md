@@ -1,7 +1,7 @@
 ---
 title: "Çok sayıda ortak komşu"
 source: content/D4-probabilistic-method/06-dependent-random-choice/01-drch-opening.md
-source_hash: "32628cf2"
+source_hash: "16eaea33"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $G$, her birinde $n$ köşe olan $X$ ve $Y$ parçalarıyla, $e$ ayrıtlı iki pa
 $G$ bir çizge ve $S$, $G$'nin köşelerinden oluşan bir küme olsun. $S$'nin [ortak komşuluğu]{.idx} şudur:
 $$ N(S) = \{ v \in V(G) : v \text{ şu kümenin her köşesiyle komşudur: } S \} . $$
 Bir köşe için $N(\{v\}) = N(v)$, $v$'nin [[neighbourhood|komşuluğudur]]. Boş küme için $N(\emptyset) = V(G)$'dir, çünkü her köşe $\emptyset$'nin her köşesiyle komşudur. Tekrar içerebilen bir $T$ köşe listesi için $N(T)$, listede geçen köşelerin kümesinin ortak komşuluğudur.
+:::
+
+::: lean def:drch-common-neighborhood
 :::
 
 Bir çizgede ilmek yoktur, bu yüzden $S$ boş değilken $S$'nin bir köşesi hiçbir zaman $N(S)$'de değildir. İki parçalı $G$ çizgesinde, $Y$'nin boş olmayan bir alt kümesinin ortak komşuluğu $X$'in içindedir.

@@ -1,7 +1,7 @@
 ---
 title: İstatistiksel modeller
 source: content/P2-statistics/03-point-estimation/01-pest-models.md
-source_hash: "842d59d6"
+source_hash: "e7b1ea31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Balık problemi, bu kitaptaki her problemle aynı biçimdedir. Veri, rastgele bi
 
 ::: definition def:pest-model (İstatistiksel model)
 $X$, $\mathcal{X}$ kümesinde, yani örnek uzayda değer alan rastgele bir nesne olsun. $X$ için bir **istatistiksel model** (statistical model), $\mathcal{X}$ üzerindeki dağılımların $\{P_\theta : \theta \in \Theta\}$ ailesidir. $\theta$ indisi parametredir, $\Theta$ kümesi de parametre uzayıdır. $\Theta$, bir $k$ için $\mathbb{R}^k$'nin bir alt kümesi olduğunda model parametriktir. $X$'in, $\theta$'nın bilinmeyen bir değeri, yani gerçek değer için $P_\theta$ dağılımına sahip olduğunu varsayarız.
+:::
+
+::: lean def:pest-model
 :::
 
 $X$, $P_\theta$ dağılımına sahip olduğunda bir olasılığı $P_\theta(X \in B)$ ile, ortalamayı ve varyansı da $E_\theta$ ve $\operatorname{Var}_\theta$ ile yazarız. Alt indis, bu sayıların her birinin $\theta$'nın bir fonksiyonu olduğunu hatırlatır.
@@ -49,6 +52,9 @@ Bir modelde aynı dağılımı veren iki parametre değeri olabilir. O zaman ne 
 
 ::: definition def:pest-identifiable (Tanımlanabilir model)
 $\{P_\theta : \theta \in \Theta\}$ modeli, $\theta \mapsto P_\theta$ dönüşümü birebir olduğunda **tanımlanabilir** (identifiable) modeldir: $\theta \ne \theta'$ ise $P_\theta \ne P_{\theta'}$ olur, yani bir $B$ olayı için $P_\theta(X \in B) \ne P_{\theta'}(X \in B)$ olur.
+:::
+
+::: lean def:pest-identifiable
 :::
 
 @ex:pest-models-list içindeki altı modelin hepsi tanımlanabilir. Normal model için $\mathcal{N}(\mu, \sigma^2)$ dağılımının ortalaması $\mu$, varyansı $\sigma^2$'dir. Bu yüzden iki farklı çift, momentleri farklı iki dağılım verir. Yakalama modeli için $K$'nin ortalaması $\frac{nM}{N}$, $N$ ile değişir.

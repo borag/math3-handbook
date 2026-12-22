@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/G3-curves-and-surfaces/99-back/04-g3-where-next.md
-source_hash: "2a95a99f"
+source_hash: "bc2a9d7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Artık bir uzay eğrisinin eğriliğini ve burulmasını, bir düzlem eğrisinin
 
 ## G8 Riemann Geometrisi
 
-G8, Bölüm 7'nin önerdiği gibi yüzeyin çevresindeki $\mathbb{R}^3$ uzayını bırakır ve yalnızca metriği tutar. Herhangi bir boyuttaki bir manifold üzerinde bir Riemann metriği birinci temel formun yerini alır ve Bölüm 8'deki kovaryant türev Levi-Civita bağlantısı olur. Gauss eğriliği eğrilik tensörü ve kesit eğriliği olur. Jeodezikler, üstel dönüşüm ve Bölüm 12'deki Hopf ve Rinow teoremi her boyutta yeniden karşımıza çıkar. @sec:geo-polar-curvature, $K$'yi küçük bir jeodezik çemberin çevresiyle ölçtü. G8'de küçük bir yuvarın hacmi skaler eğriliği aynı biçimde ölçer. Bonnet ile Myers'in ve Cartan ile Hadamard'ın karşılaştırma teoremleri, Bölüm 12'de sabit eğrilikli yüzeyler için bulunan sonuçları genişletir. G8 için G3 ve G4 gerekir.
+G8, Bölüm 7'nin önerdiği gibi yüzeyin çevresindeki $\mathbb{R}^3$ uzayını bırakır ve yalnızca metriği tutar. Herhangi bir boyuttaki bir manifold üzerinde bir Riemann metriği birinci temel formun yerini alır ve Bölüm 8'deki kovaryant türev Levi-Civita bağlantısı olur. Gauss eğriliği eğrilik tensörü ve kesit eğriliği olur. Jeodezikler, üstel dönüşüm ve Bölüm 12'deki Hopf ve Rinow teoremi her boyutta yeniden karşımıza çıkar. @sec:geo-polar-curvature, $K$'yi küçük bir jeodezik çemberin çevresiyle ölçtü. G8'de küçük bir yuvarın hacmi skaler eğriliği aynı biçimde ölçer. Bonnet ile Myers'in ve Cartan ile Hadamard'ın karşılaştırma teoremleri, Bölüm 12'de sabit eğrilikli yüzeyler için bulunan sonuçları genişletir. G8 için G3, G4 ve G5 gerekir.
 
 ## G4 Manifoldlar
 

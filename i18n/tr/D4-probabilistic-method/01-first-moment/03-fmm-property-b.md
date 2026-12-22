@@ -1,7 +1,7 @@
 ---
 title: "Hiperçizgeler ve B özelliği"
 source: content/D4-probabilistic-method/01-first-moment/03-fmm-property-b.md
-source_hash: "dc6796af"
+source_hash: "cfa4b486"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ Bir çizge 2-kümelerden oluşan bir ailedir. Birçok problem daha büyük küme
 Köşe de denen noktalardan oluşan sonlu bir $V$ kümesi ile $V$'nin boş olmayan, ayrıt denen alt kümelerinden oluşan bir $E$ kümesinin verdiği $H = (V, E)$ ikilisine **hiperçizge** (hypergraph) denir. $k \ge 1$ olsun. Her ayrıtın tam olarak $k$ noktası varsa $H$ hiperçizgesine **k-düzgün hiperçizge** (k-uniform hypergraph) denir. Bir $k$ için $k$-düzgün olan bir hiperçizgeye **düzgün hiperçizge** (uniform hypergraph) denir.
 :::
 
+::: lean def:fmm-hypergraph
+:::
+
 2-düzgün bir hiperçizge, basit bir çizgedir. @fig:fmm-fano içindeki 7 noktalı düzlemin doğruları, 7 ayrıtlı bir 3-düzgün hiperçizge oluşturur. $n$ noktalı bir kümenin bütün $k$ elemanlı alt kümeleri, $\binom{n}{k}$ ayrıtlı tam $k$-düzgün hiperçizgeyi oluşturur.
 
 ::: definition def:fmm-property-b (B özelliği)
 $V$'nin kırmızı ve mavi iki renkle, hiçbir ayrıt tek renkli olmayacak biçimde bir boyaması varsa $H = (V, E)$ hiperçizgesinin **B özelliği** (property B) vardır. Böyle bir boyama $H$ için iyidir.
 :::
 
+::: lean def:fmm-property-b
+:::
+
 Ad, F. Bernstein'ı (1908) onurlandırır. Bir çizgenin B özelliği ancak ve ancak [[bipartite-graph|iki parçalı bir çizge]] ise vardır. Ayrıt çıkarmak B özelliğini korur; bu yüzden B özelliği olmayan bir $k$-düzgün hiperçizgenin en az kaç ayrıtı olabileceğini soruyoruz.
 
 ::: definition def:fmm-m-k ($m(k)$ sayısı)
 $k \ge 2$ için $m(k)$, B özelliği olmayan bir $k$-düzgün hiperçizgenin ayrıt sayısının alabileceği en küçük değer olsun.
+:::
+
+::: lean def:fmm-m-k
 :::
 
 Üçgenin köşelerinin, her ayrıtta iki rengin de bulunduğu bir 2-boyaması yoktur ve en çok 2 ayrıtlı her çizge bir ormandır, dolayısıyla iki parçalıdır. Demek ki $m(2) = 3$. $2k - 1$ nokta üzerindeki tam $k$-düzgün hiperçizgenin B özelliği yoktur: her boyamada bir renkte en az $k$ nokta vardır ve bunlar bir ayrıt içerir. Demek ki $m(k) \le \binom{2k-1}{k} < 4^k$.
@@ -40,6 +49,9 @@ $$
 \mathbb{E} X = |E| \, 2^{1-k} < 1.
 $$
 @eq:fmm-first-moment gereğince $\mathbb{P}(X = 0) > 0$. Demek ki tek renkli ayrıtı olmayan bir boyama vardır ve $H$'nin B özelliği vardır.
+:::
+
+::: lean thm:fmm-property-b-lower
 :::
 
 İspat bir boyamadan fazlasını verir. Rastgele bir boyama en az $1 - |E| \, 2^{1-k}$ olasılıkla iyidir. İyi bir boyama gelene kadar boyama çekersek, çekiliş sayısının dağılımı geometriktir ve beklenen değeri en çok $1/(1 - |E| \, 2^{1-k})$'dir.

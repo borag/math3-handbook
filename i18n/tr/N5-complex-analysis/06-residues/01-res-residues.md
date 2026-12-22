@@ -1,7 +1,7 @@
 ---
 title: Rezidüler
 source: content/N5-complex-analysis/06-residues/01-res-residues.md
-source_hash: "23926775"
+source_hash: "2837f6f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \operatorname{Res}\Big( \frac{g}{h}, a \Big) = \frac{g(a)}{h'(a)} . $$ {#eq:r
 Madde 1. @eq:res-laurent serisi $f(z) = \frac{c_{-1}}{z - a} + \sum_{n \ge 0} c_n (z - a)^n$ biçimindedir, yani $(z - a) f(z) = c_{-1} + \sum_{n \ge 0} c_n (z - a)^{n+1}$. Sağdaki kuvvet serisi $a$ noktasında süreklidir ve oradaki değeri $c_{-1}$'dir.
 
 Madde 2. $h$'nin $a$ noktasındaki Taylor serisi $h'(a)(z - a)$ ile başlar, dolayısıyla $h(z) = (z - a) h_1(z)$ yazılır. Burada $h_1$, $a$ yakınında holomorftur ve $h_1(a) = h'(a) \ne 0$'dır. Bu durumda $(z - a) \frac{g(z)}{h(z)} = \frac{g(z)}{h_1(z)} \to \frac{g(a)}{h'(a)}$ olur. $g(a) \ne 0$ ise kutup basittir ve 1. madde uygulanır. $g(a) = 0$ ise tekil nokta kaldırılabilirdir ve iki taraf da $0$'dır.
+:::
+
+::: lean prop:res-simple-pole
 :::
 
 ::: example ex:res-quartic ($1/(1 + z^4)$ fonksiyonunun kutupları)

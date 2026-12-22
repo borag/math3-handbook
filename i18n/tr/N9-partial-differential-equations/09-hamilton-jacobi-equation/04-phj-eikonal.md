@@ -1,7 +1,7 @@
 ---
 title: "Eikonal denklemi"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/04-phj-eikonal.md
-source_hash: "24e47828"
+source_hash: "307236e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Eğri, yukarı bakan $\nu = \frac{(-2a, 1)}{\sqrt{1 + 4a^2}}$ normaliyle $\gamma
 $$ \gamma + \frac1\kappa \nu = (a, a^2) + \frac{1 + 4a^2}{2} (-2a, 1) = \big( {-4a^3} , \; 3a^2 + \tfrac12 \big) . $$
 Odak eğrisi, $(0, \frac12)$'de bir sivri ucu olan $16(x_2 - \frac12)^3 = 27x_1^2$'dir. En kısa odak uzaklığı $\frac12$'dir ve tepe noktasındadır; orada eğrilik en büyüktür ve $2$'dir.
 
-Eksen üzerindeki $(0, h)$ noktasından uzaklık, $a^2 + (a^2 - h)^2$'nin $a$ üzerinden minimumudur; bu, $a^2 \ge 0$'ın ikinci dereceden bir fonksiyonudur. $h > 0$ için şunu verir:
+Eksen üzerindeki $(0, h)$ noktasından uzaklığın karesi, $a^2 + (a^2 - h)^2$'nin $a$ üzerinden minimumudur; bu, $a^2 \ge 0$'ın ikinci dereceden bir fonksiyonudur. $h > 0$ için şunu verir:
 $$ d(0, h) = \begin{cases} h , & 0 < h \le \frac12 , \\ \sqrt{h - \frac14} , & h \ge \frac12 . \end{cases} $$
 $h > \frac12$ için, $a = \pm\sqrt{h - 1/2}$ olan, en yakın iki nokta vardır. Demek ki pürüzsüz çözüm sivri uçta sona erer ve oradan, @fig:phj-parabola içindeki resimde olduğu gibi, bir köşeler doğrusu başlar (@prop:phj-distance).
 :::

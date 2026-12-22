@@ -1,7 +1,7 @@
 ---
 title: "Büyük bir beklenen değer yetmez"
 source: content/D4-probabilistic-method/03-second-moment/01-smm-opening.md
-source_hash: "09246766"
+source_hash: "090affb1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \mathbb{P}\bigl(\lvert X - \mathbb{E} X \rvert \ge \varepsilon \, \mathbb{E} 
 $X = 0$ ise $\lvert X - \mathbb{E} X \rvert = \mathbb{E} X$ olur, bu yüzden $\{X = 0\}$ olayı $\{\lvert X - \mathbb{E} X \rvert \ge \mathbb{E} X\}$ olayının bir parçasıdır. Bu, birinci eşitsizliği verir. $t = \varepsilon \, \mathbb{E} X > 0$ ile Chebyshev eşitsizliği @eq:smm-concentration eşitsizliğini, $\varepsilon = 1$ de @eq:smm-second-moment içindeki ikinci eşitsizliği verir.
 :::
 
+::: lean thm:smm-second-moment
+:::
+
 Şimdi $X = X_n$, $G(n, p)$ içindeki $K_4$ kopyalarının sayısı gibi, bir $n$ parametresine bağlı olsun. $n \to \infty$ iken $\mathbb{P}(E_n) \to 1$ ise $E_n$ olayı **yüksek olasılıkla** (with high probability, kısaca whp) gerçekleşir denir. $\operatorname{Var} X_n = o((\mathbb{E} X_n)^2)$ ise @eq:smm-second-moment, yüksek olasılıkla $X_n > 0$ olduğunu verir. @eq:smm-concentration de $X_n / \mathbb{E} X_n$'nin 1'e [[convergence-in-probability|olasılıkta yakınsadığını]] verir (@def:convergence-in-probability).
 
 Bir sayımın yüksek olasılıkla pozitif olduğunu üç adımda ispatlayan yönteme **ikinci moment yöntemi** (second moment method) denir. Birinci adımda $X$'i göstergelerin toplamı olarak yazın ve $\mathbb{E} X$'i hesaplayın. İkinci adımda $\operatorname{Var} X$'i sınırlayın. Üçüncü adımda $\operatorname{Var} X = o((\mathbb{E} X)^2)$ olduğunu gösterin ve @thm:smm-second-moment teoremini uygulayın. Bu yöntem, birinci moment yöntemiyle birlikte, çoğu zaman bir eşik bulur; eşikte bir yapının bulunması olasılığı 0'dan 1'e sıçrar.
@@ -39,6 +42,9 @@ $$ \mu = \sum_{i \in I} \mathbb{P}(A_i) , \qquad \Delta = \sum_{(i, j) : \, i \s
 burada $\Delta$, sıralı ikililer üzerinden bir toplamdır. $i \sim j$ burada “$i$ ile $j$ bağımlı olabilir” diye okunur.
 :::
 
+::: lean def:smm-delta
+:::
+
 Daha büyük bir bağıntı da alınabilir ve daha büyük bir $\Delta$ verir. $G(n, p)$ rastgele çizgesinde, bir $S$ köşe kümesinin bir $K_4$ kopyası oluşturması olayı $A_S$, yalnızca $S$'nin içindeki ayrıtlara bağlıdır. Doğal bağıntı, $S \ne T$ olduğunda ve iki kümenin ortak bir ayrıtı bulunduğunda, yani $\lvert S \cap T \rvert \ge 2$ olduğunda $S \sim T$ demektir.
 
 ::: proposition prop:smm-variance-indicators (Bir sayımın varyansı)
@@ -49,6 +55,9 @@ Dolayısıyla $\mu > 0$ ise $\mathbb{P}(X = 0) \le 1/\mu + \Delta / \mu^2$ olur.
 
 ::: proof
 Beklenen değerin doğrusallığı $\mathbb{E} X = \mu$ verir. Yukarıdaki $\operatorname{Var} X$ formülünde her varyans $\mathbb{P}(A_i)(1 - \mathbb{P}(A_i)) \le \mathbb{P}(A_i)$'dir ve bunların toplamı en çok $\mu$'dür. $i \not\sim j$ olan bir $i \ne j$ ikilisi için olaylar bağımsızdır, bu yüzden kovaryans 0'dır. $i \sim j$ olan bir ikili için kovaryans $\mathbb{P}(A_i \cap A_j) - \mathbb{P}(A_i) \mathbb{P}(A_j) \le \mathbb{P}(A_i \cap A_j)$'dir. Bu terimlerin toplamı en çok $\Delta$'dır. Bu, @eq:smm-var-delta eşitsizliğini ispatlar. Son iddia, $\mathbb{E} X = \mu$ ile @eq:smm-second-moment eşitsizliğidir.
+:::
+
+::: lean prop:smm-variance-indicators
 :::
 
 Demek ki sayım, şu koşullarda yüksek olasılıkla pozitiftir:

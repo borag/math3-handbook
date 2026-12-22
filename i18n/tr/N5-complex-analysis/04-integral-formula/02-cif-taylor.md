@@ -1,7 +1,7 @@
 ---
 title: Holomorf fonksiyonlar analitiktir
 source: content/N5-complex-analysis/04-integral-formula/02-cif-taylor.md
-source_hash: "0ffb1aea"
+source_hash: "68872f76"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $$ f^{(n)}(z) = \frac{n!}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{(\zeta - z)^{n
 $F(z)$, @eq:cif-formula formülünün sağ tarafı olsun. $n = 0$ için ifade @thm:cif-integral-formula teoremidir. İntegralin fark bölümü şudur:
 $$ \frac{F(z + h) - F(z)}{h} = \frac{1}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{(\zeta - z - h)(\zeta - z)} \, d\zeta . $$
 $h \to 0$ iken integrand, çember üzerinde $f(\zeta)/(\zeta - z)^2$ fonksiyonuna düzgün yakınsar, çünkü $|\zeta - z|$ en az $r - |z - a| > 0$ kalır. Böylece @prop:cint-uniform-limit gereğince $f'(z)$, paydasında kare bulunan integrale eşittir. Aynı adım, $n + 1$ kuvvetli integrale uygulanınca bir sonraki türevi $n + 1$ çarpanıyla verir ve $n$ üzerinden tümevarım ispatı tamamlar.
+:::
+
+::: lean thm:cif-derivative-formula
 :::
 
 Formül iki biçimde okunabilir. Türevleri bir çember üzerindeki değerlerden hesaplar, integralleri de türevlerden hesaplar. Örneğin şu eşitlikler geçerlidir:

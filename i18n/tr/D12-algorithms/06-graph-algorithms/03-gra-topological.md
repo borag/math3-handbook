@@ -1,7 +1,7 @@
 ---
 title: Topolojik sıralama
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
-source_hash: "bc3f98e1"
+source_hash: "e4add89c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir projenin görevleri, bir programın dersleri ve bir hesap tablosunun hücrel
 Yönlü bir çizgenin yönlü döngüsü yoksa çizgeye döngüsüz denir. Yönlü bir çizgenin bir topolojik sırası, bütün köşelerinin her biri bir kez geçen ve her $(v_i, v_j)$ yayı için $i < j$ olan bir $v_1, v_2, \dots, v_n$ listesidir.
 :::
 
+::: lean def:gra-topological
+:::
+
 D3, döngüsüz çizgeleri ve onların sıralarını inceler. Burada bir sırayı hızlıca buluyoruz. Çizgenin bir $w_0, w_1, \dots, w_k = w_0$ döngüsü varsa hiçbir sıra yoktur: $w_0, w_1, \dots, w_k$ köşelerinin listedeki konumları kesin olarak artardı, ama son köşe birinci köşedir. Karşıtı da doğrudur ve derinlik öncelikli arama bunu ispatlar.
 
 ::: theorem thm:gra-topological-sort (Bitiş zamanlarıyla topolojik sıralama)
@@ -20,6 +23,9 @@ Yönlü bir çizgenin ancak ve ancak döngüsüzse bir topolojik sırası vardı
 
 ::: proof
 Döngüsü olan bir çizgenin topolojik sırasının olmadığını yukarıda gösterdik. Çizge döngüsüz olsun ve $(u, v)$ bir yay olsun. @prop:gra-back-arc gereğince arama hiçbir geri yay bulmaz, bu yüzden yay bir ağaç yayı, bir ileri yay ya da bir çapraz yaydır. Ağaç yayı ya da ileri yay için $v$, $u$'nun bir torunudur ve @lem:gra-parenthesis gereğince $f(v) < f(u)$ olur. Çapraz yay için, @sec:gra-dfs kısmında gösterdiğimiz gibi, $f(v) < d(u) < f(u)$ olur. Bu yüzden bitiş zamanlarının azalan sırasında $u$, $v$'den önce gelir.
+:::
+
+::: lean thm:gra-topological-sort
 :::
 
 Bu yönteme **topolojik sıralama** (topological sort) denir: bitiş zamanlarını tek bir aramayla hesaplar ve köşeleri bittikleri sırayla, tersten listeler. Go paketinin `TopoSort` yöntemi @alg:gra-dfs-times içindeki `Order` listesini döndürür ya da bir döngü bildirir.

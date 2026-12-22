@@ -1,7 +1,7 @@
 ---
 title: Standart hatalar ve profil olabilirlik
 source: content/P2-statistics/04-maximum-likelihood/08-mle-standard-errors.md
-source_hash: "d513208d"
+source_hash: "0dff1e4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir kestirimin yanında onun kesinliğini ölçen bir değer de gerekir. @thm:ml
 
 ::: definition def:mle-observed-information (Gözlenen bilgi)
 Log-olabilirliğin eğriliği olan $J_n(\theta) = -\ell_n''(\theta)$ ifadesine örneklemin **gözlenen bilgi**si (observed information) denir. En çok olabilirlik kestiricisinde bunu $J_n(\hat\theta)$ diye yazarız. Vektör parametre için $J_n(\theta) = -\nabla^2 \ell_n(\theta)$, Hesse matrisinin eksilisidir.
+:::
+
+::: lean def:mle-observed-information
 :::
 
 Beklenen bilgi $I_n(\theta) = E_\theta J_n(\theta)$, @thm:mle-information-identity gereğince gözlenen bilginin ortalamasıdır. İkisi de en çok olabilirlik kestiricisinin bir [[standard-error|standart hatasına]] götürür:
@@ -41,6 +44,9 @@ $n = 500$ ve $\hat a = 2.623$ olan, simülasyonla üretilmiş örneklem için bu
 ::: definition def:mle-profile (Profil olabilirlik)
 Parametre $(\psi, \lambda)$ olsun; burada $\psi$ ilgilenilen, $\lambda$ bozucu parametredir. $\psi$'nin **profil olabilirlik** (profile likelihood) fonksiyonu şudur:
 $$ \ell_p(\psi) = \sup_{\lambda} \ell_n(\psi, \lambda) . $$
+:::
+
+::: lean def:mle-profile
 :::
 
 $\ell_p$'nin maksimumu en çok olabilirlik kestiricisi $\hat\psi$'dadır, çünkü önce $\lambda$ üzerinden sonra $\psi$ üzerinden maksimize etmek, ikisi üzerinden birden maksimize etmektir. Gama modelinde @ex:mle-gamma-shape örneğindeki $n\,p(a)$ ifadesi, şekil parametresinin profil log-olabilirliğidir. Onun eğriliği $n(\psi'(\hat a) - \frac{1}{\hat a})$, yukarıdaki $(I_n^{-1})_{11}$ ifadesinin tersidir. Bu genel olarak geçerlidir: profilin maksimumdaki eğriliği, bozucu parametreleri hesaba katan standart hatayı verir.

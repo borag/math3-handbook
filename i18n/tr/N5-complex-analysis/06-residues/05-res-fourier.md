@@ -1,7 +1,7 @@
 ---
 title: Fourier integralleri
 source: content/N5-complex-analysis/06-residues/05-res-fourier.md
-source_hash: "bc4b5785"
+source_hash: "42df1900"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \Big| \int_{S_R} f(z) e^{iaz} \, dz \Big| \le M(R) \, 2 \int_0^{\pi/2} e^{-aR
 Son çarpan $1$'den küçüktür.
 :::
 
+::: lean thm:res-jordan-lemma
+:::
+
 Buna **Jordan lemması** (Jordan's lemma) denir. Uzunluk kestirimi $\pi R M(R)$ sınırını verir; Jordan lemması $R$ çarpanını ortadan kaldırır. Nedeni şudur: $e^{iaz}$ yayın büyük bölümünde küçüktür ve modülü yalnızca iki ucunun yakınında $1$'e yakındır.
 
 ::: example ex:res-cauchy-fourier ($\cos ax/(1 + x^2)$ integrali)
@@ -56,6 +59,9 @@ $f$'nin $c$ noktasında rezidüsü $b$ olan basit bir kutbu olsun ve $T_\varepsi
 
 ::: proof
 $c$ yakınında $f(z) = \frac{b}{z - c} + g(z)$ yazılır ve $g$ holomorftur; dolayısıyla $c$ merkezli küçük bir disk üzerinde $|g| \le K$ olur. İlk terim $\int_0^\pi \frac{b}{\varepsilon e^{it}} \, i \varepsilon e^{it} \, dt = \pi i b$ verir. İkinci terim, uzunluk kestirimiyle, en çok $\pi \varepsilon K$ verir.
+:::
+
+::: lean lem:res-small-arc
 :::
 
 Yarım çember, rezidünün yarısını toplar. @exr:res-small-arc başka açılı yayları ele alır.

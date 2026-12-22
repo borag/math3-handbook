@@ -1,7 +1,7 @@
 ---
 title: Disk ve yarı düzlem
 source: content/N5-complex-analysis/09-conformal/04-conf-disc.md
-source_hash: "2ae2a63a"
+source_hash: "6f227fad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ $a, b, c, d$ gerçek ve $ad - bc = 1$ olsun. O zaman $T(z) = \frac{az + b}{cz + 
 
 ::: proof
 @eq:conf-im gereğince $T$, $\mathbb{H}$'yi $\mathbb{H}$'nin içine taşır. Tersi de öyledir, çünkü tersinin gerçek matrisi $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$'dir ve determinantı $1$'dir. Tersine, $F$, $\mathbb{H}$'nin bir otomorfizması olsun. O zaman $C \circ F \circ C^{-1}$, $\mathbb{D}$'nin bir otomorfizmasıdır. Dolayısıyla @thm:conf-disc-automorphisms gereğince bir Möbius dönüşümüdür ve $F$ de bir Möbius dönüşümüdür. $F$, $\mathbb{H}$'yi $\mathbb{H}$'nin üzerine taşır, bu yüzden süreklilikle $\mathbb{R} \cup \{\infty\}$ sınırını kendi üzerine taşır. Bu durumda $F$, $0, 1, \infty$ noktalarını $\mathbb{R} \cup \{\infty\}$ içindeki üç noktaya gönderir ve @alg:conf-three-points matrisi gerçektir. @eq:conf-im gereğince, $F(i) \in \mathbb{H}$ olduğundan determinantı $\delta$ pozitiftir ve matris $\sqrt\delta$'ya bölününce determinantı $1$ olur. Son iddia, @thm:conf-mobius-group teoreminin 3. maddesidir.
+:::
+
+::: lean prop:conf-half-plane-automorphisms
 :::
 
 Demek ki $\mathbb{H}$'nin otomorfizmaları, $M$ ile $-M$ özdeş sayılarak, determinantı $1$ olan gerçek $2 \times 2$ matrislere karşılık gelir. $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ matrisli $S(z) = -\frac{1}{z}$ dönüşümünün ve $z \mapsto z + 1$ ötelemesinin matrisleri tam sayılıdır. Determinantı $1$ olan tam sayılı matrislerle verilen dönüşümler, sayı teorisinin modüler dönüşümleridir.

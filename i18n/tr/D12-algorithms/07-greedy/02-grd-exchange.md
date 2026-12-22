@@ -1,7 +1,7 @@
 ---
 title: Değiştirme argümanları
 source: content/D12-algorithms/07-greedy/02-grd-exchange.md
-source_hash: "b0d2926c"
+source_hash: "59c9b9da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Bir makine $n$ işi, tek tek ve ara vermeden çalıştırmalıdır. $j$ işi $p_
 
 ::: definition def:grd-lateness (Gecikme)
 Bir çizelgede $j$ işinin gecikmesi $L_j = \max(0, C_j - d_j)$'dir. Çizelgenin en büyük gecikmesi $L_{\max} = \max_j L_j$'dir. $i$ işi $j$ işinden önce çalışıyor ama $d_i > d_j$ ise bu iş çifti bir inversiyondur.
+:::
+
+::: lean def:grd-lateness
 :::
 
 Önce en erken son teslim zamanı (EDF) kuralı, işleri son teslim zamanının artan sırasıyla çalıştırır ve $p_j$ sürelerini yok sayar. Sıralama için $O(n \log n)$ adım alır.

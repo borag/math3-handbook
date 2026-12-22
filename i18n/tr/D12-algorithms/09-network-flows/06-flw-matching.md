@@ -1,7 +1,7 @@
 ---
 title: Akışlarla eşleme
 source: content/D12-algorithms/09-network-flows/06-flw-matching.md
-source_hash: "34fa0edf"
+source_hash: "211f9ac0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ Parçaları $U$ ve $W$ olan iki parçalı bir çizgenin, ancak ve ancak her $X \
 $U$'yu örten bir eşleme varsa, bu eşleme $X$'i $N(X)$ içindeki $|X|$ farklı köşeye gönderir. Tersine, $U$'yu örten hiçbir eşleme olmadığını varsayın. O zaman $(u, w)$ yaylarının kapasitesi $n + 1$ olan $N_G$ ağında en büyük akışın değeri $|U|$'nun altındadır. $(S, T)$ bir en küçük kesim olsun, yani $c(S, T) < |U|$, ve $X = U \cap S$ olsun. Kesimin $(u, w)$ biçiminde bir ileri yayı yoktur, bu yüzden $N(X) \subseteq W \cap S$. Böylece
 $$|U| > c(S, T) = |U \setminus X| + |W \cap S| \ge |U| - |X| + |N(X)|,$$
 ve buradan $|N(X)| < |X|$ olur.
+:::
+
+::: lean prop:flw-hall
 :::
 
 @fig:flw-matching içindeki çizgede $X = \{u_2, u_4\}$ için $N(X) = \{v_1\}$ olur. Bu yüzden hiçbir eşleme beş sol köşenin hepsini örtmez ve en büyük eşlemenin büyüklüğü 4'tür. @sec:flw-lean kısmı Hall teoremini Mathlib'deki biçimiyle ifade eder.

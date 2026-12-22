@@ -1,7 +1,7 @@
 ---
 title: Matroidler
 source: content/D12-algorithms/07-greedy/05-grd-matroids.md
-source_hash: "6c1ef7c9"
+source_hash: "8f126516"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ Sonlu bir $E$ kümesi (temel küme) ile $E$'nin alt kümelerinden oluşan bir $\
 1 ve 2 numaralı özelliklere sahip bir ikiliye bağımsızlık sistemi denir. 3 numaralı özellik değiştirme aksiyomudur.
 :::
 
+::: lean def:grd-matroid
+:::
+
 Bir matrisin sütunları, doğrusal bağımsız sütun kümeleri bağımsız küme alınarak bir matroid oluşturur. O zaman değiştirme aksiyomu, doğrusal cebirdeki Steinitz değiştirme lemmasıdır. İkinci bir örnekte hiçbir yapı yoktur. Düzgün matroid $U_{k,n}$'nin $n$ elemanı vardır ve bağımsız kümeleri en çok $k$ elemanlı kümelerdir. $|I| < |J| \le k$ olduğunda $J \setminus I$ içindeki herhangi bir eleman $I$'ya eklenebildiği için değiştirme aksiyomu sağlanır.
 
 ::: definition def:grd-graphic-matroid (Çizgesel matroid)
 $G = (V, E)$ çizgesinin **çizgesel matroid**i (graphic matroid) $M(G)$'nin temel kümesi $E$'dir ve bir ayrıt kümesi bir [[forest]] ise, yani hiç döngü içermiyorsa bağımsızdır.
+:::
+
+::: lean def:grd-graphic-matroid
 :::
 
 ::: proposition prop:grd-graphic-is-matroid (Ormanlar bir matroid oluşturur)
@@ -46,6 +52,9 @@ Matroid olmayan bağımsızlık sistemleri de vardır. $a, b, c, d$ yolunda, ort
 
 ::: definition def:grd-matroid-base (Taban ve rank)
 Maksimal olan, yani hiçbir eleman eklenemeyen bağımsız bir kümeye **matroidin tabanı** (base of a matroid) denir. Bir $A \subseteq E$ kümesinin $r(A)$ rankı, $A$'nın bağımsız bir alt kümesinin en büyük büyüklüğüdür.
+:::
+
+::: lean def:grd-matroid-base
 :::
 
 Bir matroidin bütün tabanlarının büyüklüğü aynıdır. Gerçekten, $|B| < |B'|$ olan $B$ ve $B'$ tabanları olsaydı değiştirme aksiyomu $B'$'nün $B$'ye eklenebilen bir elemanını verirdi ve $B$ maksimal olmazdı. Aynı argüman bir $A$ kümesinin içinde uygulanırsa $A$'nın bütün maksimal bağımsız alt kümelerinin $r(A)$ elemanlı olduğunu gösterir. Bağlantılı bir çizgenin çizgesel matroidinde tabanlar kapsayan ağaçlardır ve $E$'nin rankı $n - 1$'dir. $U_{k,n}$'de tabanlar $k$ elemanlı kümelerdir.

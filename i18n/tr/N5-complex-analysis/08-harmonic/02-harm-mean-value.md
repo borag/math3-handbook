@@ -1,7 +1,7 @@
 ---
 title: Ortalama değer özelliği
 source: content/N5-complex-analysis/08-harmonic/02-harm-mean-value.md
-source_hash: "ced58aff"
+source_hash: "ac4b145b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $E$, $U$ içinde $u = M$ olan bir komşuluğa sahip noktaların kümesi olsun. $
 2. $\bar U$ kümesi kompakttır, bu yüzden $u$ maksimumunu bir $b$ noktasında alır. $b \in U$ ise 1. madde $u$'yu $U$ üzerinde sabit yapar, süreklilikle de $\bar U$ üzerinde sabit yapar. O zaman maksimum $\partial U$ üzerinde de alınır. $U$ sınırlı olduğundan $\partial U$ boş değildir. Aynısı minimum için de geçerlidir.
 :::
 
+::: lean thm:harm-maximum
+:::
+
 1\. maddenin ispatı daha fazlasını gösterir: bir bölge üzerinde harmonik olan ve boş olmayan bir açık alt kümede sabit olan bir fonksiyon sabittir. N2, 2. maddeyi başka bir yöntemle ispatlamıştı (@prop:hder-no-interior-max).
 
 ## Dirichlet problemi
@@ -75,6 +78,9 @@ Sınırlı bir bölge için Dirichlet probleminin en çok bir çözümü vardır
 
 ::: proof
 $u_1$ ve $u_2$ çözümler olsun. O zaman $w = u_1 - u_2$, $\bar U$ üzerinde sürekli, $U$ üzerinde harmonik ve $\partial U$ üzerinde $0$'dır. @thm:harm-maximum gereğince $\bar U$ üzerindeki maksimumu ve minimumu $0$'dır. Yani $w = 0$.
+:::
+
+::: lean cor:harm-uniqueness
 :::
 
 Sonuç kararlılığı da verir. $u_1$ ve $u_2$, sınır değerleri $g_1$ ve $g_2$ olan problemi çözüyorsa, $\bar U$ üzerinde $|u_1 - u_2| \le \max_{\partial U} |g_1 - g_2|$ olur. Sınır değerlerindeki küçük hatalar içeride küçük hatalar verir.

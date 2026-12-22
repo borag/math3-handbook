@@ -1,7 +1,7 @@
 ---
 title: Cramér-Rao alt sınırı
 source: content/P2-statistics/04-maximum-likelihood/04-mle-cramer-rao.md
-source_hash: "4418f9df"
+source_hash: "ded53ced"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $n = 10$ sayımdan bir Poisson ortalaması için üç yansız kestiricinin varya
 
 ::: definition def:mle-efficient (Etkin kestirici)
 $g(\theta)$ için yansız bir $T$ kestiricisinin varyansı her $\theta \in \Theta$ için Cramér-Rao alt sınırı $\frac{g'(\theta)^2}{n I(\theta)}$'ya eşitse $T$'ye bir **etkin kestirici** (efficient estimator) denir.
+:::
+
+::: lean def:mle-efficient
 :::
 
 Etkin bir kestirici, Bölüm 3'teki en küçük varyanslı yansız kestiricidir, ama karşıtı doğru değildir: en iyi yansız kestirici alt sınıra ulaşmak zorunda değildir. @thm:mle-cramer-rao ispatı, alt sınıra ne zaman ulaşıldığını söyler. Cauchy-Schwarz eşitsizliğinde eşitlik yalnızca iki rastgele değişken orantılıysa sağlanır.

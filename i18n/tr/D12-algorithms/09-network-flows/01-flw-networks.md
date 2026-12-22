@@ -1,7 +1,7 @@
 ---
 title: Akış ağları
 source: content/D12-algorithms/09-network-flows/01-flw-networks.md
-source_hash: "ad47194a"
+source_hash: "fefe0aae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir ağda yerler ve bu yerler arasında bağlantılar vardır. Her bağlantı ma
 
 ::: definition def:flw-network (Akış ağı)
 Her $(u, v) \in E$ yayı için bir $c(u, v) \ge 0$ kapasitesi ve iki farklı köşesi, kaynak $s$ ve kuyu $t$ verilmiş bir $(V, E)$ yönlü çizgesine (@def:gra-digraph) **akış ağı** (flow network) denir ve bu ağ $N = (V, E, c, s, t)$ ile gösterilir. Yay olmayan her $(u, v)$ ikilisi için $c(u, v) = 0$ koyarız.
+:::
+
+::: lean def:flw-network
 :::
 
 Bölüm 6'daki gibi $n = |V|$ ve $m = |E|$ yazarız. $(u, v)$ ve $(v, u)$ yaylarının ikisi de bulunabilir ve her birinin kendi kapasitesi vardır. Kapasiteler gerçek sayılardır ve @sec:flw-mfmc kısmından itibaren çoğu zaman tam sayıdır. İki $A, B \subseteq V$ kümesi ve köşe ikilileri üzerinde tanımlı bir $g$ fonksiyonu için şunu yazarız:
@@ -23,6 +26,9 @@ $N$ içinde, köşe ikilileri üzerinde tanımlı ve şu iki özelliği taşıya
 2. Korunum: $s, t$ dışındaki her $v$ köşesi için $f(V, v) = f(v, V)$.
 
 $|f| = f(s, V) - f(V, s)$ sayısına, yani $s$'den çıkan akış eksi $s$'ye giren akışa **akışın değeri** (value of the flow) denir.
+:::
+
+::: lean def:flw-flow
 :::
 
 Kapasite koşulundan, $(u, v)$ bir yay değilse $f(u, v) = 0$ olur. Yani bir akış, her yay üzerinde bir sayıdır. Korunum, $s$ ve $t$ dışındaki her köşenin aldığı her şeyi ileri aktardığını söyler. Bütün ikililer için $f(u, v) = 0$ olan sıfır akış, değeri 0 olan bir akıştır. Değer, $s$'nin gönderdiğini, $s$'ye geri döneni çıkararak sayar. Bu bölümdeki ağların çoğunda $s$'ye giren yay yoktur ve o zaman $|f| = f(s, V)$ olur.

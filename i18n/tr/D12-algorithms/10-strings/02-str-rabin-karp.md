@@ -1,7 +1,7 @@
 ---
 title: Parmak izleri
 source: content/D12-algorithms/10-strings/02-str-rabin-karp.md
-source_hash: "63c3cf42"
+source_hash: "986592cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Harfleri $\{0, \dots, \sigma - 1\}$ içindeki sayılar olarak okuyun ya da Go'da
 ::: definition def:str-fingerprint (Parmak izi)
 $q$, her harften büyük bir asal sayı olsun ve $b \in \{0, \dots, q - 1\}$ olsun. Bir $x = x_0 \cdots x_{m-1}$ kelimesinin **parmak izi** (fingerprint) şudur:
 $$ h_b(x) = \Bigl(\sum_{j=0}^{m-1} x_j \, b^{m-1-j}\Bigr) \bmod q . $$
+:::
+
+::: lean def:str-fingerprint
 :::
 
 Eşit kelimelerin parmak izleri eşittir. Farklı kelimeler aynı parmak izini paylaşabilir ve bu durumda yanlış eşleşmeden söz ederiz. Horner kuralı, $j = 0, \dots, m - 1$ için $h \leftarrow (hb + x_j) \bmod q$ işlemiyle $h_b(x)$ değerini $q$ modülünde $m$ çarpma ve toplamayla hesaplar. $q < 2^{31}$ olan kelime RAM'inde her adım $O(1)$'dir, çünkü iki kalanın çarpımı 64 bite sığar.
@@ -81,6 +84,9 @@ $q$, her harften büyük bir asal sayı olsun ve $b$, $\{0, \dots, q - 1\}$ üze
 Madde 1. $D(z) = \sum_{j=0}^{m-1} (x_j - y_j) z^{m-1-j}$ olsun. Bu, katsayıları $q$ modülünde olan bir polinomdur. O zaman $h_b(x) - h_b(y) \equiv D(b) \pmod q$ olur. Kelimeler bir $j$ için farklıdır ve harfler $q$'dan küçük olduğu için $0 < |x_j - y_j| < q$ olur. Bu yüzden $D$, $q$ modülünde sıfır polinomu değildir ve derecesi en çok $m - 1$'dir. $q$ modülündeki kalanlar cismi üzerinde, $d$ dereceli sıfırdan farklı bir polinomun en çok $d$ kökü vardır: her $r$ kökü bir $z - r$ çarpanı ayırır ve derece bir azalır. Yani $q$ tabandan en çok $m - 1$ tanesi $h_b(x) = h_b(y)$ verir.
 
 Madde 2. $t[s:s+m] \ne p$ olan her $s$ kaydırması için, parmak izleri uyuşuyorsa $X_s = 1$, aksi hâlde $X_s = 0$ olsun. 1. madde gereğince $E[X_s] \le (m - 1)/q$ olur. Yanlış eşleşmelerin sayısı $\sum_s X_s$'dir ve beklenen değerin doğrusallığı (@thm:linearity-expectation) ilk sınırı verir. Her geçiş ve her yanlış eşleşme en çok $m$ karşılaştırmaya mal olur, öbür kaydırmalar hiç karşılaştırma yapmaz.
+:::
+
+::: lean thm:str-rabin-karp
 :::
 
 Go'daki gibi bir asal olan $q = 2^{31} - 1$ sayısını alın. $10^6$ harflik bir metin ve 100 harflik bir örüntü için yanlış eşleşmelerin beklenen sayısı $10^6 \cdot 100 / 2^{31} < 0.05$ değerinin altındadır. Böylece beklenen süre $O(n + m)$ artı her geçiş için $m$ olur. En kötü durum hâlâ $O(nm)$'dir. Bir yanlış eşleşme $m$ karşılaştırmaya mal olur ve sınır, her sabit metin ve örüntü için yalnızca taban üzerinden ortalamada geçerlidir.

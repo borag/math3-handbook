@@ -1,7 +1,7 @@
 ---
 title: "Alt çizgelerin eşikleri"
 source: content/D4-probabilistic-method/04-random-graphs/03-gnp-subgraphs.md
-source_hash: "63b470b5"
+source_hash: "8b83c767"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $H$, $v_H \ge 1$ olan bir çizge olsun. $H$'nin *yoğunluğu* $d(H) = e_H / v_H$
 $$ m(H) = \max \Big\{ \frac{e_{H'}}{v_{H'}} : H' \subseteq H, \ v_{H'} \ge 1 \Big\} . $$ {#eq:gnp-max-density}
 :::
 
+::: lean def:gnp-max-density
+:::
+
 Demek ki $m(H) \ge d(H)$'dir ve $m(H)$, $e_H(S)$ $S$'nin içindeki ayrıtların sayısı olmak üzere, boş olmayan $S$ köşe kümeleri üzerinden $e_H(S)/\lvert S \rvert$'nin en büyük değeridir.
 
 ::: definition def:gnp-balanced (Dengeli ve kesin dengeli çizgeler)
@@ -24,6 +27,9 @@ $H$, en az bir ayrıtı olan bir çizge olsun.
 
 1. $m(H) = d(H)$ ise, yani hiçbir alt çizge $H$'den daha yoğun değilse, $H$'ye **dengeli çizge** (balanced graph) denir.
 2. $v_{H'} \ge 1$ olan her $H' \ne H$ alt çizgesi için $d(H') < d(H)$ ise $H$'ye **kesin dengeli çizge** (strictly balanced graph) denir.
+:::
+
+::: lean def:gnp-balanced
 :::
 
 ::: example ex:gnp-balanced-families (Ağaçlar, döngüler ve tam çizgeler)

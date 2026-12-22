@@ -1,7 +1,7 @@
 ---
 title: Skor ve bilgi
 source: content/P2-statistics/04-maximum-likelihood/03-mle-information.md
-source_hash: "b40fda90"
+source_hash: "c3f91bbb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu kısımda ve sonraki üç kısımda parametre, açık bir $\Theta$ aralığı
 Bir örneklemin **skor**u (score), log-olabilirliğin türevidir:
 $$ S_n(\theta) = \ell_n'(\theta) = \sum_{i=1}^n \frac{\partial}{\partial\theta} \ln f(x_i; \theta) . $$
 Tek bir gözlemin skoru için $S(\theta; x) = \frac{\partial}{\partial\theta} \ln f(x; \theta)$ yazarız.
+:::
+
+::: lean def:mle-score
 :::
 
 ::: example ex:mle-poisson-score
@@ -44,6 +47,9 @@ Poisson örneğinde $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$ olur
 Tek bir gözlemin **Fisher bilgisi** (Fisher information) şudur:
 $$ I(\theta) = E_\theta \big[ S(\theta; X)^2 \big] = \operatorname{Var}_\theta S(\theta; X) . $$
 $X_1, \dots, X_n$ örnekleminin bilgisi $I_n(\theta) = \operatorname{Var}_\theta S_n(\theta)$ ile tanımlanır.
+:::
+
+::: lean def:mle-fisher-information
 :::
 
 İki biçim @prop:mle-score-mean-zero sayesinde birbiriyle uyuşur. Büyük bir bilgi, skorun veriyle güçlü biçimde değiştiği anlamına gelir. O zaman $\ell_n$'nin $\theta$'daki eğimi duyarlı bir işarettir ve veri $\theta$'yı komşularından iyi ayırır. Sonraki teorem, çoğu zaman hesaplaması daha kolay olan ve bilgiyi $\ell$'nin eğriliğine bağlayan ikinci bir formül verir.

@@ -1,7 +1,7 @@
 ---
 title: "Olayların bağımlılık çizgeleri"
 source: content/D4-probabilistic-method/05-local-lemma/01-lll-opening.md
-source_hash: "a306e3aa"
+source_hash: "a2985e3a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $K \subseteq J$ sonlu ve her $C_j$, $B_j$ ya da $B_j^c$ olmak üzere, bir $A$ ol
 
 ::: definition def:lll-dependency-graph (Olayların bağımlılık çizgesi)
 $A_1, \dots, A_n$ bir olasılık uzayının olayları olsun. $[n]$ köşe kümesi üzerindeki bir $D$ çizgesine, her $A_i$ olayı $(A_j)_{j \in J_i}$ ailesinden karşılıklı bağımsız olduğunda, $A_1, \dots, A_n$ için **olayların bağımlılık çizgesi** (dependency graph of events) denir. Burada $J_i$, $D$'de $i$ ile komşu olmayan $j \ne i$'lerin kümesidir. $D$'de $i$'nin komşularının kümesi için $\Gamma(i)$ yazarız.
+:::
+
+::: lean def:lll-dependency-graph
 :::
 
 $[n]$ üzerindeki tam çizge, olaylar ne olursa olsun, olayların bir bağımlılık çizgesidir, çünkü o zaman her $J_i$ boştur. Bir bağımlılık çizgesine ayrıt eklemek yine bir bağımlılık çizgesi verir. Hiç ayrıtı olmayan çizge ancak ve ancak olaylar karşılıklı bağımsızsa bir bağımlılık çizgesidir (@chk:lll-opening). Lemma, dereceleri küçük bir bağımlılık çizgesi gerektirir.

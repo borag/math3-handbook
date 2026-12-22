@@ -1,7 +1,7 @@
 ---
 title: Çok değişkenli normal dağılım
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: "14f3c9b8"
+source_hash: "f85f3c37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $\mathbb{R}^k$ içinde standart normal vektör, bağımsız standart normal değ
 $\mathbf{X}$, $\mathbb{R}^p$ içinde bir rastgele vektör olsun. $\mathbb{R}^p$ içinde bir $\boldsymbol{\mu}$ vektörü, $p \times k$ boyutlu bir $A$ matrisi ve $\mathbb{R}^k$ içinde bir standart normal $\mathbf{Z}$ vektörü için $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ ise, $\mathbf{X}$'in dağılımına **çok değişkenli normal dağılım** (multivariate normal distribution) denir. $\Sigma = AA^{\mathsf T}$ olmak üzere $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ yazarız.
 :::
 
+::: lean def:sdist-mvn
+:::
+
 @eq:sdist-cov-rule gereğince $\boldsymbol{\mu}$, $\mathbf{X}$'in ortalamasıdır ve $\Sigma = A I_k A^{\mathsf T}$ kovaryans matrisidir. Birçok $A$ matrisi aynı $\Sigma$'yı verir. Dağılımın yalnızca $\boldsymbol{\mu}$ ve $\Sigma$'ya bağlı olduğunu moment üreten fonksiyon gösterir. Bir rastgele vektör için bu fonksiyon, $\mathbb{R}^p$ içindeki $\mathbf{t}$ için $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$'dir. $\mathbf{s} = A^{\mathsf T}\mathbf{t}$ alın, böylece $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$ olur. $Z_j$'ler bağımsızdır ve $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$'dir (@prop:mgf-normal). Buradan
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 çünkü $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. Moment üreten fonksiyon yalnızca $\boldsymbol{\mu}$ ve $\Sigma$'ya bağlıdır. Teklik teoremi (@thm:mgf-uniqueness) rastgele vektörler için de geçerlidir: moment üreten fonksiyonları $\mathbf{0}$ yakınında sonlu ve eşit olan iki vektörün dağılımı aynıdır. Bunu ispatsız kullanıyoruz. İspat, $\mathbb{R}^p$ üzerindeki karakteristik fonksiyonlardan geçer [@billingsley1995]. Böylece $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ dağılımı iyi tanımlıdır.
@@ -42,6 +45,9 @@ $$ B\mathbf{X} + \mathbf{c} \sim \mathcal{N}_q(B\boldsymbol{\mu} + \mathbf{c}, \
 
 ::: proof
 $AA^{\mathsf T} = \Sigma$ olmak üzere $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ yazın. O zaman $B\mathbf{X} + \mathbf{c} = (B\boldsymbol{\mu} + \mathbf{c}) + (BA)\mathbf{Z}$ olur. Bu, $BA$ matrisiyle @def:sdist-mvn içindeki biçimdedir. Kovaryans matrisi $BA(BA)^{\mathsf T} = BAA^{\mathsf T}B^{\mathsf T} = B\Sigma B^{\mathsf T}$'dir. Özel durumlar için $B$ yerine $\mathbf{e}_i^{\mathsf T}$ satırını ya da $\mathbf{a}^{\mathsf T}$ satırını alın ve $\mathbf{c} = \mathbf{0}$ yazın.
+:::
+
+::: lean thm:sdist-mvn-affine
 :::
 
 Teorem, ailenin afin dönüşümler altında kapalı olduğunu ve parametrelerin @eq:sdist-cov-rule eşitliğindeki kurallarla değiştiğini söyler. $p = 1$ için bu, $a X + b$'nin normal olduğu kuralıdır (@thm:normal-affine).

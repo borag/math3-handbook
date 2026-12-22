@@ -1,7 +1,7 @@
 ---
 title: Normal vektörlerin ortogonal dönüşümleri
 source: content/P2-statistics/02-sampling-laws/03-sdist-orthogonal.md
-source_hash: "cdbd6ac6"
+source_hash: "adc87af1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\mathbf{Z}$, $\mathbb{R}^n$ içinde standart normal bir vektör olsun ve $Q$, $
 
 ::: proof
 @thm:sdist-mvn-affine gereğince $Q\mathbf{X}$ normaldir; ortalaması $Q\boldsymbol{\mu}$, kovaryans matrisi $Q(\sigma^2 I)Q^{\mathsf T} = \sigma^2 QQ^{\mathsf T} = \sigma^2 I$ olur, çünkü $Q$ ortogonaldir (@def:orthogonal-matrix). İlk ifade $\boldsymbol{\mu} = \mathbf{0}$, $\sigma = 1$ durumudur.
+:::
+
+::: lean prop:sdist-orthogonal-invariance
 :::
 
 Önerme, $\sigma^2 I$ biçiminde bir kovaryans matrisi ister. Başka bir $\Sigma$ için $Q\mathbf{X}$ vektörünün kovaryans matrisi $Q\Sigma Q^{\mathsf T}$ genel olarak $\Sigma$ değildir ve bir dönme, @fig:sdist-mvn-contours içindeki elipslerin eksenlerini çevirir.
@@ -53,6 +56,9 @@ $\mathbf{1}$ yönüyle başlayan bir ortonormal taban, bu ayrışımı somut hâ
 ::: definition def:sdist-helmert-matrix (Helmert matrisi)
 $n \ge 2$ olsun. İlk satırı $\frac{1}{\sqrt n}(1, 1, \ldots, 1)$ olan ve $k = 1, \ldots, n - 1$ için $k + 1$ numaralı satırı aşağıdaki gibi olan $n \times n$ boyutlu $H$ matrisine $n$ mertebeli **Helmert matrisi** (Helmert matrix) denir:
 $$ \mathbf{h}_{k+1}^{\mathsf T} = \frac{1}{\sqrt{k(k + 1)}} (\underbrace{1, \ldots, 1}_{k}, -k, 0, \ldots, 0) . $$
+:::
+
+::: lean def:sdist-helmert-matrix
 :::
 
 Matris ortogonaldir. $k + 1$ numaralı satırın uzunluğunun karesi $\frac{k + k^2}{k(k + 1)} = 1$'dir ve elemanlarının toplamı 0'dır, bu yüzden bu satır ilk satıra ortogonaldir. $k < l$ için $l + 1$ numaralı satır, $k + 1$ numaralı satırın sıfırdan farklı elemanlarının bulunduğu ilk $k + 1$ yerde sabittir, bu yüzden bu iki satır ortogonaldir. $n = 4$ için:

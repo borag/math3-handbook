@@ -1,7 +1,7 @@
 ---
 title: En çok olabilirlik kestiricileri
 source: content/P2-statistics/04-maximum-likelihood/02-mle-estimators.md
-source_hash: "f546273d"
+source_hash: "e1a68c00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Olabilirlik fonksiyonu, parametrenin değerlerini verileri ne kadar iyi açıkla
 $L_n$, parametre uzayı $\Theta$ olan bir modelin olabilirlik fonksiyonu olsun. Şu koşulu sağlayan bir $\hat\theta \in \Theta$ değerine bir **en çok olabilirlik kestirimi** denir:
 $$ L_n(\hat\theta) = \sup_{\theta \in \Theta} L_n(\theta) . $$
 Böyle bir değer her olası örneklem için varsa ve sabit bir $\hat\theta = t(x)$ kuralıyla seçiliyorsa, $\hat\theta_n = t(X)$ [[estimator|kestiricisine]] $\theta$'nın bir **en çok olabilirlik kestiricisi** (maximum likelihood estimator) ya da kısaca MLE denir.
+:::
+
+::: lean def:mle-mle
 :::
 
 Tanım global bir maksimum ister. Maksimumun var olduğunu ya da tek olduğunu söylemez. İkisi de bozulabilir ve @pit:mle-may-not-exist bunun nasıl olduğunu gösterir. $\Theta$ açık bir küme olduğunda, $\ell_n$ türevlenebilir olduğunda ve $\hat\theta$ bir iç maksimum olduğunda, $\ell_n$'nin gradyanı $\hat\theta$'da sıfır olur. Bu, $\nabla \ell_n(\theta) = 0$ olabilirlik denklemlerini verir. Bu denklemlerin bir çözümü bir [[critical-point|kritik nokta]]dır. Yalnızca global bir maksimumsa MLE'dir ve bunu ayrıca kontrol ederiz.
@@ -66,6 +69,9 @@ $\hat\theta$, $\theta$ için bir MLE ise, $\Theta$ üzerindeki her $g$ fonksiyon
 
 ::: proof
 $\hat\gamma = g(\hat\theta)$ olsun. Herhangi bir $\gamma$ değeri için, $g(\theta) = \gamma$ olan her $\theta$ için $L_n(\theta) \le L_n(\hat\theta)$ olur, dolayısıyla $L^*(\gamma) \le L_n(\hat\theta)$. Ayrıca $\hat\theta$, $g(\theta) = \hat\gamma$ olan $\theta$ değerlerinden biridir, dolayısıyla $L^*(\hat\gamma) \ge L_n(\hat\theta)$. Böylece her $\gamma$ için $L^*(\hat\gamma) = L_n(\hat\theta) \ge L^*(\gamma)$ olur.
+:::
+
+::: lean prop:mle-invariance
 :::
 
 Dolayısıyla @ex:mle-normal içindeki $\sigma$'nın MLE'si $\sqrt{\hat\sigma^2} \approx 1.247$'dir. @ex:mle-exponential-likelihood içinde bir dakikada hiç çağrı olmama olasılığının MLE'si ise $e^{-\hat\lambda} = e^{-0.77} \approx 0.46$'dır. Yansız kestiricilerin böyle bir kuralı yoktur; Bölüm 3 bunu $S$ ve $\sigma$ için gösterdi (@pit:pest-bias-not-invariant).

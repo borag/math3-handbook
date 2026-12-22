@@ -1,7 +1,7 @@
 ---
 title: "Seyrek iki parçalı çizgelerin Ramsey sayıları"
 source: content/D4-probabilistic-method/06-dependent-random-choice/04-drch-ramsey.md
-source_hash: "387e77f5"
+source_hash: "daf07f69"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ D1 Bölüm 14, $R(s, t)$ [[ramsey-number|Ramsey sayısını]] tam çizgeler içi
 
 ::: definition def:drch-graph-ramsey (Bir çizgenin Ramsey sayısı)
 $H$ bir çizge olsun. $K_N$'nin ayrıtlarının kırmızı ve maviyle her boyamasında $H$'nin [[monochromatic|tek renkli]] bir kopyası bulunmasını sağlayan en küçük pozitif $N$ tam sayısına, $H$ için **çizgenin Ramsey sayısı** (Ramsey number of a graph) denir ve bu sayı $r(H)$ ile gösterilir. Tek renkli bir kopya, $K_N$'nin, $H$ ile izomorf olan ve bütün ayrıtları aynı renkte olan bir [[subgraph|alt çizgesidir]].
+:::
+
+::: lean def:drch-graph-ramsey
 :::
 
 $H$'nin $k$ köşesi olsun. O zaman $H$, $K_k$'nin bir alt çizgesidir, bu yüzden $r(H) \le R(k, k)$ olur ve $r(H)$, @thm:ramsey-finite gereğince vardır. Ayrıca $K_{k-1}$'in köşeleri çok az olduğundan $r(H) \ge k$'dir. Tam çizge için $r(K_k) = R(k, k)$'dir ve @thm:erdos-lower-bound gereğince $R(k, k) > 2^{k/2}$'dir. Demek ki $r(H)$, $H$'nin köşe sayısına göre üstel olabilir.

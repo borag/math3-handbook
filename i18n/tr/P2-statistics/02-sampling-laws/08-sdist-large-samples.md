@@ -1,7 +1,7 @@
 ---
 title: Büyük örneklemler
 source: content/P2-statistics/02-sampling-laws/08-sdist-large-samples.md
-source_hash: "7e5f5ea9"
+source_hash: "da142175"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \mathbb{P}(|(Y_n - c)X_n| > \varepsilon) \le \mathbb{P}(|X_n| > M) + \mathbb{
 olur; bu, yeterince büyük bütün $n$ için geçerlidir, bu yüzden $(Y_n - c)X_n \xrightarrow{\mathbb{P}} 0$. $c > 0$ için @prop:clt-affine gereğince $cX_n \xrightarrow{d} cX$ olur. $c = 0$ için bu açıktır, $c < 0$ için ise $-X_n \xrightarrow{d} -X$ dizisine uygulanan $c > 0$ durumundan çıkar. Madde 1'i, $X_n$ yerine $cX_n$ ve sabit olarak 0 ile uygularsak $Y_nX_n \xrightarrow{d} cX$ elde ederiz.
 
 Madde 3. $y \mapsto \frac1y$ fonksiyonu $c \ne 0$ noktasında sürekli olduğundan $\frac{1}{Y_n} \xrightarrow{\mathbb{P}} \frac1c$ olur (@exr:sdist-slutsky-quotient). Madde 2'yi $\frac{1}{Y_n}$ ve $X_n$'e uygulayın.
+:::
+
+::: lean thm:sdist-slutsky
 :::
 
 Teorem, $Y_n$ için sabit bir limit ister. Limit rastgele olursa teorem geçersizdir: $Z$ standart normal olsun; $X_n = Z$ ve $Y_n = -Z$ dizilerinin ikisi de dağılımda $Z$'ye yakınsar, ama $X_n + Y_n = 0$ dağılımda $2Z$'ye yakınsamaz. Evgeny Slutsky sonucu 1925'te, rastgele dizilerin limitleri üzerine bir makalede yayımladı [@slutsky1925].

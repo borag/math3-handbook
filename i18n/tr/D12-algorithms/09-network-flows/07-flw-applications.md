@@ -1,7 +1,7 @@
 ---
 title: Akışlara daha fazla indirgeme
 source: content/D12-algorithms/09-network-flows/07-flw-applications.md
-source_hash: "4ee42f5c"
+source_hash: "3b83dbaf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $G = (V, E)$, $c$ kapasiteleri verilmiş yönlü bir çizge olsun ve her $v$ kö
 $$f(V, v) - f(v, V) = d(v) \quad \text{şu değerlerin her biri için: } v \in V.$$
 :::
 
+::: lean def:flw-circulation
+:::
+
 $d(v) > 0$ olan bir köşe $d(v)$ birim tüketir, $d(v) < 0$ olan bir köşe $-d(v)$ birim sağlar. Koşulu bütün $v$ köşeleri üzerinden toplamak, @sec:flw-networks kısmındaki gibi $0 = \sum_v d(v)$ verir. Bu yüzden toplam arz, $D = \sum_{d(v) > 0} d(v)$ toplam talebine eşit olmalıdır ve bundan sonra bunu varsayıyoruz. Burada çizgenin kaynağı ya da kuyusu yoktur. Bunları ekleyin.
 
 ::: proposition prop:flw-circulation (Bir akışla dolaşımlar)
@@ -49,6 +52,9 @@ Bir $f$ dolaşımı, değeri $D$ olan bir akış verir: her $(s^*, v)$ yayına $
 Yeni ağın $S = \{s^*\} \cup (V \setminus A)$ olan kesiminin kapasitesi şudur:
 $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0} d(v) + c(V \setminus A, A).$$
 Bu kapasite ancak ve ancak $c(V \setminus A, A) \ge \sum_{v \in A} d(v)$ ise en az $D$'dir. Yeni ağın her kesimi, bir $A$ için bu biçimdedir. $T = \{t^*\}$ olan kesimin kapasitesi $D$'dir, bu yüzden en büyük akış en çok $D$'dir. @thm:flw-max-flow-min-cut gereğince en büyük akış ancak ve ancak bütün kesimlerin kapasitesi en az $D$ ise $D$'ye eşittir. Son iddia @thm:flw-integrality teoremidir.
+:::
+
+::: lean prop:flw-circulation
 :::
 
 Koşul, her $A$ kümesinin talebinin en çok $A$'ya akabilecek miktar kadar olduğunu söyler. $A = V$ ve $A = \emptyset$ için koşul $0 \le 0$ olur. Yayların akışı üzerindeki alt sınırlar da taleplere indirgenir (@exr:flw-lower-bounds).

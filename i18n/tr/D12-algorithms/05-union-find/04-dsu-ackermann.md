@@ -1,7 +1,7 @@
 ---
 title: Ackermann fonksiyonu
 source: content/D12-algorithms/05-union-find/04-dsu-ackermann.md
-source_hash: "8e3533ab"
+source_hash: "331239ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $t(j)$ kulesi, $x \mapsto 2^x$ dönüşümünün yinelenmesinden gelir. @sec:dsu
 $k \geq 0$ ve $j \geq 0$ tam sayıları için **Ackermann fonksiyonu** (Ackermann's function) şöyledir:
 $$ A_0(j) = j + 1, \qquad A_k(j) = A_{k-1}^{(j+1)}(j) \quad (k \geq 1) , $$
 Burada $f^{(i)}$, $f$'nin $i$ kez uygulanmasıdır ve $f^{(0)}$ birim fonksiyondur.
+:::
+
+::: lean def:dsu-ackermann
 :::
 
 Yani $A_k$, $A_{k-1}$'i $j$'ye tam $j + 1$ kez uygular. $k$ düzeyi, yinelemenin kaç kez iç içe geçtiğini söyler. Bu biçim [@cormen2022, Kısım 19.4] içindeki biçimdir. Başka kitaplar aynı büyümeye sahip başka biçimler kullanır ve @sec:dsu-lean kısmı Mathlib'in biçimini gösterir.
@@ -35,6 +38,9 @@ Her $k \geq 0$ ve $j \geq 0$ için:
 Özellik 4 için şuna bakın: $A_3(1) = A_2(A_2(1)) = A_2(7) = 2^8 \cdot 8 - 1 = 2047$ olur. Sonra $A_4(1) = A_3(A_3(1)) = A_3(2047)$ olur. Özellik 2 gereğince bu sayı en az $A_2(2047) = 2^{2048} \cdot 2048 - 1 > 2^{2048}$ kadardır.
 :::
 
+::: lean prop:dsu-ackermann-values
+:::
+
 $A_4(1)$ için verilen sınır zayıftır. $A_3(2047)$, $A_2$'yi 2047'ye tam 2048 kez uygular ve her uygulama kabaca 2'nin o sayıncı kuvvetini alır. Yani $A_4(1)$, yaklaşık 2048 tane ikiden oluşan bir kuledir. @fig:dsu-ackermann içindeki resim değerleri, bir kulenin yüksekliğini sayan yinelenen logaritma ölçeğinde ölçer. $A_0$, $A_1$ ve $A_2$ değerleri tabana yakın kalır. $A_3(j)$, $j$'nin her adımında yaklaşık bir adım yükselir ve $A_4(1)$ resmin çok üstündedir.
 
 ::: figure fig:dsu-ackermann {fig=d12-dsu-ackermann width=0.9}
@@ -48,6 +54,9 @@ $n \geq 1$ tam sayısı için **ters Ackermann fonksiyonu** (inverse Ackermann f
 $$ \alpha(n) = \min \{ k \geq 0 : A_k(1) \geq n \} . $$
 :::
 
+::: lean def:dsu-inverse-ackermann
+:::
+
 $A_k(1)$ değerleri $k = 0, 1, 2, 3$ için 2, 3, 7, 2047'dir ve $A_4(1)$, $2^{2048}$'den büyüktür. Böylece $n \le 2$ için $\alpha(n) = 0$, $\alpha(3) = 1$, $4 \le n \le 7$ için $\alpha(n) = 2$ ve $8 \le n \le 2047$ için $\alpha(n) = 3$ olur. $\alpha$ fonksiyonu azalmaz ve sınırlı değildir: her $k$ için $\alpha(A_k(1) + 1) > k$.
 
 ::: proposition prop:dsu-alpha-small (Ters fonksiyon küçüktür)
@@ -56,6 +65,9 @@ $n \le 2^{2048}$ olan her $n$ için $\alpha(n) \le 4$ olur. Özellikle $n \le 10
 
 ::: proof
 @prop:dsu-ackermann-values gereğince $A_4(1) > 2^{2048}$ olur, bu yüzden $n \le 2^{2048}$ olan her $n$ için $k = 4$, @def:dsu-inverse-ackermann içindeki kümededir. Ayrıca $10^{616} < 2^{2048}$ olur, çünkü $2^{2048}$ sayısının onluk tabanda 617 basamağı vardır.
+:::
+
+::: lean prop:dsu-alpha-small
 :::
 
 $10^{80}$ bitlik bir bilgisayar $10^{80}$'den çok eleman tutamaz, bu yüzden her gerçek kullanımda $\alpha(n) \le 4$ olur. Fonksiyon $\log^{*}$'dan daha yavaş büyür. $n \geq 2$ için $\alpha(n) \le \log^{*} n + 1$ olur, çünkü $k \geq 2$ için $A_k(1) \geq t(k - 1)$ olur (@exr:dsu-alpha-small).

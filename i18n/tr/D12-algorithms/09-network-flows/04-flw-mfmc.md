@@ -1,7 +1,7 @@
 ---
 title: En büyük akış en küçük kesim teoremi
 source: content/D12-algorithms/09-network-flows/04-flw-mfmc.md
-source_hash: "547365da"
+source_hash: "fc4c537e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Toplamdaki iki terim de en az 0'dır, bu yüzden ikisi de 0'dır: $f(u, v) = c(u
 3'ten 1 çıkar. Bu tam olarak @prop:flw-weak-duality önermesidir.
 
 Son iddia için bir en büyük akış $f$ alalım. 1 ve 3'ten dolayı kapasitesi $|f|$ olan bir kesim vardır ve @prop:flw-weak-duality gereğince hiçbir kesimin kapasitesi bundan küçük değildir.
+:::
+
+::: lean thm:flw-max-flow-min-cut
 :::
 
 “2'den 3 çıkar” ispatı bir algoritmadır. Bir akışın artırıcı yolu kalmadığında, $N_f$ içinde yapılan tek bir arama bir en küçük kesim verir.

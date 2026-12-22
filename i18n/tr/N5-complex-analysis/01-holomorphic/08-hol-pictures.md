@@ -1,7 +1,7 @@
 ---
 title: Karmaşık fonksiyonların resimleri
 source: content/N5-complex-analysis/01-holomorphic/08-hol-pictures.md
-source_hash: "9a67579b"
+source_hash: "d8f68d47"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ $f = u + iv$, $U$ üzerinde holomorf olsun ve $a \in U$ için $f'(a) \neq 0$ ols
 
 ::: proof
 @eq:hol-cauchy-riemann gereğince gradyanlar $\nabla u = (u_x, u_y)$ ve $\nabla v = (v_x, v_y) = (-u_y, u_x)$ olur. İç çarpımları $0$'dır ve ikisinin de uzunluğu $\sqrt{u_x^2 + u_y^2} = |f'(a)|$ olup $0$ değildir. Bir fonksiyonun bir noktadan geçen seviye eğrisi, N2'ye göre (@cor:inv-level-set-graph ve @prop:tangent-space-kernel), orada gradyanına diktir. Bu yüzden iki seviye eğrisi dik açıyla kesişir.
+:::
+
+::: lean cor:hol-orthogonal-levels
 :::
 
 İki resim tek bir olguyu gösterir. $f'(a) \neq 0$ olan holomorf bir dönüşüm, $a$ noktasındaki bütün yönleri aynı açıyla döndürür, bu yüzden eğriler arasındaki açıları korur. Bölüm 9 bu tür dönüşümlere konform der.

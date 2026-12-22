@@ -1,7 +1,7 @@
 ---
 title: Bütün çiftler
 source: content/D12-algorithms/06-graph-algorithms/06-gra-all-pairs.md
-source_hash: "9425dd93"
+source_hash: "63a84258"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $h$, köşelerden gerçek sayılara giden herhangi bir fonksiyon olsun ve $w_h(u
 
 ::: proof
 $p = (u = v_0, \dots, v_k = v)$ boyunca $w_h$ toplamında her iç $h(v_i)$ bir kez $+$ ile, bir kez $-$ ile görünür. Yalnızca $h(v_0) - h(v_k)$ kalır. $u$'dan $v$'ye giden bütün yürüyüşler aynı miktarda değişir, bu yüzden ağırlığa göre sıraları değişmez ve kapalı bir yürüyüş ağırlığını korur. Yeni köşeye giren yay yoktur, bu yüzden hiçbir döngü üzerinde değildir ve $h(v)$ sonludur: $q$ her köşeye ulaşır. $u$'ya giden bir en kısa yürüyüş ve ardından $(u, v)$ yayı, $v$'ye giden bir yürüyüştür, bu yüzden $\delta(q, v) \le \delta(q, u) + w(u, v)$ olur. Bu da $w_h(u, v) \ge 0$ demektir.
+:::
+
+::: lean prop:gra-johnson
 :::
 
 ::: algorithm alg:gra-johnson (Johnson algoritması)

@@ -1,7 +1,7 @@
 ---
 title: Sırt çantası ve alt küme toplamı
 source: content/D12-algorithms/08-dynamic-programming/04-dyp-knapsack.md
-source_hash: "c2af1f96"
+source_hash: "a5a1e959"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 7, 0-1 sırt çantası için ağırlık başına değere göre açgözl�
 
 ::: definition def:dyp-knapsack (Sırt çantası problemi)
 Aşağıdaki probleme **sırt çantası problemi** (knapsack problem) denir. Girdi $n$ öğedir: $i$ öğesinin tam sayı ağırlığı $w_i \ge 1$, değeri $v_i \ge 0$'dır. Ayrıca tam sayı bir kapasite $W \ge 0$ verilir. Bir $S$ öğe kümesi, $\sum_{i \in S} w_i \le W$ ise *uygun* olur. Amaç, $\sum_{i \in S} v_i$ değeri en büyük olan uygun bir küme bulmaktır.
+:::
+
+::: lean def:dyp-knapsack
 :::
 
 Alt problemler ilk $i$ öğeyi ve daha küçük bir kapasiteyi kullanır. $0 \le i \le n$ ve $0 \le w \le W$ için $K(i, w)$, $1, \dots, i$ öğeleri arasından seçilen ve toplam ağırlığı en çok $w$ olan bir öğe kümesinin en büyük değeri olsun.
@@ -26,6 +29,9 @@ Böylece @alg:dyp-knapsack, en iyi değer $K(n, W)$'yi ve en iyi bir kümeyi $O(
 
 ::: proof
 Öğe yoksa yalnızca boş küme kalır ve değeri 0'dır. $i \ge 1$ olsun ve $S$, $w$ kapasitesi için $1, \dots, i$ arasındaki en iyi bir küme olsun. $i \notin S$ ise $S$, $w$ kapasitesi için $1, \dots, i - 1$ arasındaki bir kümedir, bu yüzden değeri en çok $K(i-1, w)$ olur. $i \in S$ ise $w_i \le w$ olur ve $S \setminus \{i\}$, ağırlığı en çok $w - w_i$ olan ve $1, \dots, i - 1$ arasındaki bir kümedir. Bu yüzden $S$'nin değeri en çok $v_i + K(i - 1, w - w_i)$ olur. Tersine, $(i - 1, w)$ için en iyi bir küme $(i, w)$ için de uygundur. $w_i \le w$ ise $(i - 1, w - w_i)$ için en iyi bir küme ile $i$ öğesi birlikte yine uygundur. Dolayısıyla $K(i, w)$, izin verilen terimlerin maksimumudur. Tabloda $(n + 1)(W + 1)$ eleman vardır ve her biri bir üstteki satırın iki elemanından $O(1)$ adımda bulunur.
+:::
+
+::: lean thm:dyp-knapsack
 :::
 
 ::: algorithm alg:dyp-knapsack (0-1 sırt çantası)
@@ -84,6 +90,9 @@ $O(nW)$ sınırı bir polinom gibi görünür ama girdinin büyüklüğüne gör
 
 ::: definition def:dyp-pseudo-polynomial (Sözde polinom zaman)
 Bir algoritmanın girdisi tam sayılar içersin ve $U$ bu tam sayıların mutlak değerlerinin en büyüğü olsun. Algoritmanın adım sayısı, $U$ ile girdi uzunluğunun bir polinomunu aşmıyorsa algoritmanın **sözde polinom zaman**da (pseudo-polynomial time) çalıştığı söylenir.
+:::
+
+::: lean def:dyp-pseudo-polynomial
 :::
 
 Sırt çantası tablosu ve alt küme toplamı tablosu sözde polinom zamanda çalışır. Sayılar küçük olduğunda, örneğin $W \le n^2$ olduğunda ya da sayılar birli düzende yazıldığında polinom zamanda çalışırlar. Bölüm 12, alt küme toplamının NP-tam olduğunu ispatlar. Bu yüzden girdinin ikili uzunluğuna göre polinom olan bir alt küme toplamı algoritması, NP'deki her problem için polinom zamanlı bir algoritma verirdi. Tablo bununla çelişmez, çünkü süresi $t$ değeriyle büyür, bit sayısıyla değil (@exr:dyp-subset-sum-pseudo).

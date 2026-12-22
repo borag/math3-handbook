@@ -1,7 +1,7 @@
 ---
 title: "Disk ve davul"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/03-psv-disc.md
-source_hash: "bfd3e638"
+source_hash: "2408d615"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ func Zeros(m int, max float64) []float64 {
 ```
 
 ::: check chk:psv-disc
-1. Yarıçapı $2$ olan bir diskin en düşük üç özdeğeri, katlılıklarıyla birlikte, hangileridir?
+1. Yarıçapı $2$ olan bir diskin birbirinden farklı en düşük üç özdeğeri hangileridir ve bunların katlılıkları nedir?
 2. “$R$, $0$'ın yakınında sınırlıdır” koşulu neden gereklidir ve ispat onu nerede kullanır?
 3. $f = 1$'i $J_0(j_{0,k} r)$ fonksiyonlarıyla açın. $\big( x J_1(x) \big)' = x J_0(x)$ eşitliğini kullanın.
 4. En düşük tonu $100$ Hz olan bir davulun yerine, yarıçapı iki katı ve $c$'si aynı olan bir davul konuyor. Bunun en düşük iki tonunu bulun.

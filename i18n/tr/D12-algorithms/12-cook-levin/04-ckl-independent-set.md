@@ -1,7 +1,7 @@
 ---
 title: Bağımsız kümeler, klikler ve örtüler
 source: content/D12-algorithms/12-cook-levin/04-ckl-independent-set.md
-source_hash: "a313f8bc"
+source_hash: "7f9fda8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $\varphi$ ancak ve ancak $G_\varphi$'nin $m$ köşeli bir [[independent-set|bağ
 Bir atama $\varphi$'yi sağlasın. Her tümcede, atamanın doğru yaptığı bir literal seçin ve $I$, seçilen $m$ köşenin kümesi olsun. Bunlardan herhangi ikisi farklı üçgenlerdedir. İkisi de doğru olduğu için zıt değillerdir. Yani $I$ bağımsızdır.
 
 Tersine, $I$, $m$ köşeli bir bağımsız küme olsun. Bir üçgen $I$'nın en çok bir köşesini içerir, bu yüzden her üçgen tek bir köşe içerir. $I$'nın literalleri zıt bir çift içermez. Bu yüzden $I$'nın her literalini doğru yapan atama iyi tanımlıdır. Öbür değişkenlere herhangi bir değer verin. Bu atama her tümcenin bir literalini doğru yapar, dolayısıyla $\varphi$'yi sağlar. Çizgenin $3m$ köşesi ve $O(m^2)$ ayrıtı vardır ve polinom zamanda kurulur. INDEPENDENT-SET, Bölüm 11'e göre NP içindedir, bu yüzden @thm:npc-complete-in-p gereğince NP-tamdır.
+:::
+
+::: lean prop:ckl-independent-set
 :::
 
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-independent-set

@@ -1,7 +1,7 @@
 ---
 title: Ağırlıklı aralık çizelgeleme
 source: content/D12-algorithms/08-dynamic-programming/02-dyp-intervals.md
-source_hash: "aef18960"
+source_hash: "fb7ff7c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$
 İki terim de $1, \dots, j$ arasındaki kümelerin değerleridir. $\mathrm{OPT}(j - 1)$ için bir küme bunlardan biridir. $1, \dots, p(j)$ arasındaki en iyi bir küme, $j$ ile birlikte bir diğeridir, çünkü bütün istekleri $s_j$ anına kadar biter. Bu yüzden $\mathrm{OPT}(j)$ en az bu iki değerin en büyüğü kadardır.
 
 Öbür yön için $O$, $1, \dots, j$ arasındaki en iyi bir küme olsun. $j \notin O$ ise $O$, $1, \dots, j - 1$ içinde yer alır ve değeri en çok $\mathrm{OPT}(j - 1)$ olur. $j \in O$ ise $O$'daki başka herhangi bir $i$ isteğini alın. O zaman $i < j$ olduğundan $f_i \le f_j$ olur. İkisi ayrıktır, bu yüzden $f_i \le s_j$ ya da $f_j \le s_i$ olur. İkincisi $f_j \le s_i < f_i \le f_j$ verir ve bu yanlıştır. Demek ki $f_i \le s_j$ ve $i \le p(j)$ olur. Böylece $O \setminus \{j\}$, $1, \dots, p(j)$ arasında bir kümedir, değeri en çok $\mathrm{OPT}(p(j))$ olur ve $O$'nun değeri en çok $v_j + \mathrm{OPT}(p(j))$ olur.
+:::
+
+::: lean prop:dyp-weighted-intervals
 :::
 
 İspat, bu bölümdeki bütün ispatların biçimindedir. Son istek ya en iyi bir çözümdedir ya da değildir. Her durumda çözümün geri kalanı bir alt problemin çözümüdür ve bu çözüm optimal olmalıdır, yoksa daha iyi bir çözüm onun yerine geçebilirdi.

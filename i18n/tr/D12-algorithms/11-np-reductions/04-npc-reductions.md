@@ -1,7 +1,7 @@
 ---
 title: Polinom zamanlı indirgemeler
 source: content/D12-algorithms/11-np-reductions/04-npc-reductions.md
-source_hash: "466e6928"
+source_hash: "22c5c677"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$
 x \in A \iff f(x) \in B .
 $$
 Böyle bir fonksiyon varsa $A \le_p B$ yazılır.
+:::
+
+::: lean def:npc-reduction
 :::
 
 @fig:npc-reduction tanımı çizer. $f$'nin bir indirgeme olduğunu ispatlamak için üç şey gösterilmelidir: $f$ polinom zaman alır, evet örneği evet örneğine gider ve hayır örneği hayır örneğine gider. Sonuncusu çoğu zaman karşıt tersi biçiminde gösterilir: $f(x) \in B$ ise $x \in A$ olur. İndirgemenin $x \in A$ olup olmadığını bilmesi gerekmez. İndirgeme yalnızca $f(x)$'i kurar.
@@ -56,6 +59,9 @@ $(G, k) \mapsto (\overline G, k)$ dönüşümü, INDEPENDENT-SET'ten CLIQUE'e ve
 Yukarıdaki gözleme göre $G$'nin $k$ köşeli bir bağımsız kümesi, ancak ve ancak $\overline G$'nin $k$ köşeli bir kliği varsa vardır. Tümleyenin tümleyeni $G$'dir, bu yüzden roller değiştirilince aynısı geçerlidir. Komşuluk matrisinin köşegen dışındaki elemanlarını tersine çevirmek $O(n^2)$ adım alır.
 :::
 
+::: lean prop:npc-independent-clique
+:::
+
 @fig:npc-complement bir örnek gösterir. Go fonksiyonu tek satırdır.
 
 ::: figure fig:npc-complement {fig=d12-npc-complement width=0.8}
@@ -74,6 +80,9 @@ $G$'nin bir $S$ köşe kümesi, ancak ve ancak $V \setminus S$ bir köşe örtü
 
 ::: proof
 $S$, ancak ve ancak hiçbir ayrıtın iki ucu da $S$'de değilse, yani her ayrıtın en az bir ucu $V \setminus S$'de ise bağımsızdır. Böylece $G$'nin $k$ köşeli bir bağımsız kümesi, ancak ve ancak $n - k$ köşeli bir köşe örtüsü varsa vardır. Daha az köşeli bir örtü, köşe eklenerek büyütülebilir, bu yüzden “en çok $n - k$” aynı cevabı verir. Dönüşüm $n - k$'yi hesaplar ve $G$'yi kopyalar.
+:::
+
+::: lean prop:npc-cover-independent
 :::
 
 Testler her iki önermeyi de, bütün alt kümeler üzerinde bir arama ile, en çok 6 köşeli bütün çizgelerde kontrol eder.

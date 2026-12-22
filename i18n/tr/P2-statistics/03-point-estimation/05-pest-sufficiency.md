@@ -1,7 +1,7 @@
 ---
 title: Yeterlilik
 source: content/P2-statistics/03-point-estimation/05-pest-sufficiency.md
-source_hash: "e97d27d4"
+source_hash: "fe11ae74"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Toplamı 2 olan beş Bernoulli denemesinin on dizisi. Dolu bir kare 1'dir. Her d
 $\{P_\theta : \theta \in \Theta\}$, $X$ verisi için bir model olsun. $T$ verildiğinde $X$'in koşullu dağılımı bütün $\theta$ değerleri için aynıysa, $T = t(X)$ istatistiğine $\theta$ için **yeterli** (sufficient) denir. Kesikli bir model için bu, $P_\theta(T = s) > 0$ olan bütün $x$ ve $s$ için şu demektir:
 $$ P_\theta(X = x \mid T = s) \quad \text{şuna bağlı değildir: } \theta , $$
 Genel olarak bu, her $B$ olayı için, her $\theta$ için $P_\theta(X \in B \mid T) = q_B(T)$ olacak şekilde tek bir $q_B$ fonksiyonunun bulunması demektir (@def:conditional-expectation).
+:::
+
+::: lean def:pest-sufficient
 :::
 
 Tanımın ne verdiğini görmenin bir yolu şudur. Minh'in yalnızca $T = s$ değerini tuttuğunu ve veriyi attığını düşünün. $T = s$ verildiğinde $X$'in koşullu dağılımı $\theta$'ya bağlı olmadığı için, $\theta$'yı bilmeden bu dağılımdan bir bilgisayarla yeni bir $X'$ veri kümesi çekebilir. O zaman $X'$, her $\theta$ için $X$ ile aynı ortak dağılıma sahiptir:
@@ -52,6 +55,9 @@ Bu ifade $\theta$'ya bağlı değildir. Demek ki $T$ yeterlidir.
 Tersine, $T$'nin yeterli olduğunu varsayalım ve $q(x) = P_\theta(X = x \mid T = t(x))$ olsun. Bu, $P_\theta(T = t(x)) > 0$ olan bütün $\theta$ için aynıdır. $g(s; \theta) = P_\theta(T = s)$ ve $h(x) = q(x)$ alın. Bütün $\theta$ için $P_\theta(T = t(x)) = 0$ ise $h(x) = 0$ alın. $P_\theta(T = t(x)) > 0$ ise şu geçerlidir:
 $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t(x); \theta) \, h(x) . $$
 $P_\theta(T = t(x)) = 0$ ise $f(x; \theta) = 0$ ve $g(t(x); \theta) = 0$ olur, yani iki taraf da 0'dır.
+:::
+
+::: lean thm:pest-factorization
 :::
 
 Yoğunluklar için ispat, olasılığı 0 olan olaylar verilmişken koşullu dağılımlara ihtiyaç duyar ve biz onu vermiyoruz. Çarpanlara ayırma, yeterli istatistikleri ortak yoğunluğun formülünden okumamızı sağlar.

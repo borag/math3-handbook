@@ -1,7 +1,7 @@
 ---
 title: Möbius dönüşümleri
 source: content/N5-complex-analysis/09-conformal/02-conf-mobius.md
-source_hash: "a6266aa7"
+source_hash: "18f047e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Demek ki Möbius dönüşümleri bileşke ve ters alma altında kapalıdır. Her
 1. $v$ vektörü $z$'yi gösteriyorsa $N v$ vektörü $T_N(z)$'yi, $M(Nv) = (MN) v$ vektörü ise $T_M(T_N(z))$'yi gösterir.
 2. Birinci madde gereğince $T_M \circ T_{M^{-1}} = T_{M^{-1}} \circ T_M = T_I$ olur. $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ matrisi $M^{-1}$'in bir katıdır, bu yüzden 3. madde gereğince aynı dönüşümü verir.
 3. $N = \lambda M$ ise $Nv$ ve $Mv$ vektörleri orantılıdır. Tersine, $T_M = T_N$ olsun. O zaman $P = M^{-1} N$ için $T_P = T_I$ olur. $T_P$ dönüşümü $0$, $\infty$ ve $1$ noktalarını sabit bırakır. Bu yüzden $P \binom01$ vektörü $\binom01$'in, $P \binom10$ vektörü $\binom10$'ın bir katıdır ve $P$ köşegendir: $P = \operatorname{diag}(\lambda, \mu)$. Sonra $T_P(1) = \frac{\lambda}{\mu} = 1$ olur, yani $P = \lambda I$ ve $N = \lambda M$ bulunur. $\det M = 1$ ise $\lambda M$ matrisinin determinantı ancak ve ancak $\lambda^2 = 1$ ise $1$ olur.
+:::
+
+::: lean thm:conf-mobius-group
 :::
 
 Cebir diliyle, Möbius dönüşümleri bileşke altında bir grup oluşturur. Bu grup, tersinir matrislerin sıfırdan farklı skaler matrislere göre bölüm grubudur. Bölümün programı bir Möbius dönüşümünü $2 \times 2$ karmaşık bir matris olarak saklar, dönüşümleri [[matrix-product]] ile bileşke yapar ve 2. maddedeki matrisle tersini alır.

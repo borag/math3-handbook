@@ -1,7 +1,7 @@
 ---
 title: Kuvvet serileri holomorfturlar
 source: content/N5-complex-analysis/02-complex-power-series/03-cps-holomorphic.md
-source_hash: "5de7593a"
+source_hash: "5fe55a2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\sum a_n (z - c)^n$, $\sum_{n \ge 1} n a_n (z - c)^{n-1}$ ve $\sum_{n \ge 2} n(
 Bir seriyi $z - c$ ile çarpmak, serinin yakınsadığı $z \ne c$ noktalarının kümesini değiştirmez. Bu yüzden türev serisinin yarıçapı $\sum n a_n (z - c)^n$ serisinin yarıçapıdır. $n^{1/n} = e^{(\ln n)/n} \to 1$ olduğundan şunu elde ederiz:
 $$ \limsup_{n \to \infty} |n a_n|^{1/n} = \limsup_{n \to \infty} n^{1/n} |a_n|^{1/n} = \limsup_{n \to \infty} |a_n|^{1/n} , $$
 ve @thm:cps-cauchy-hadamard aynı yarıçapı verir. İkinci türev serisi, birinci türev serisinin türev serisidir.
+:::
+
+::: lean lem:cps-derived-radius
 :::
 
 ## Terim terim türev alma

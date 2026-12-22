@@ -6019,123 +6019,150 @@
   term:
     en: linear time-invariant system
     vi: hệ tuyến tính bất biến theo thời gian
+    tr: doğrusal zamanla değişmeyen sistem
   forms:
     en: [LTI system, LTI systems, linear time-invariant systems]
     vi: [hệ LTI]
+    tr: [DZD sistemi, DZD sistemleri, doğrusal zamanla değişmeyen sistemler]
   home: C6/01-lti-systems/01-ltis-opening
   prerequisites: [linear-map, sequence-space]
 - id: unit-impulse
   term:
     en: unit impulse
     vi: xung đơn vị
+    tr: birim darbe
   forms:
     en: [unit impulses]
     vi: [các xung đơn vị]
+    tr: [birim darbeler]
   home: C6/01-lti-systems/02-ltis-impulse
   prerequisites: [linear-time-invariant-system]
 - id: impulse-response
   term:
     en: impulse response
     vi: đáp ứng xung
+    tr: darbe yanıtı
   forms:
     en: [impulse responses]
     vi: [các đáp ứng xung]
+    tr: [darbe yanıtları]
   home: C6/01-lti-systems/02-ltis-impulse
   prerequisites: [unit-impulse, linear-time-invariant-system]
 - id: convolution-of-sequences
   term:
     en: convolution of sequences
     vi: tích chập của dãy
+    tr: dizilerin evrişimi
   forms:
     en: [convolutions of sequences]
     vi: [tích chập các dãy]
+    tr: [dizilerin evrişimleri]
   home: C6/01-lti-systems/03-ltis-convolution
   prerequisites: [impulse-response, convolution-of-functions]
 - id: causal-system
   term:
     en: causal system
     vi: hệ nhân quả
+    tr: nedensel sistem
   forms:
     en: [causal systems, causal filter, causal filters]
     vi: [bộ lọc nhân quả]
+    tr: [nedensel sistemler, nedensel filtre, nedensel filtreler]
   home: C6/01-lti-systems/03-ltis-convolution
   prerequisites: [linear-time-invariant-system]
 - id: finite-impulse-response
   term:
     en: finite impulse response
     vi: đáp ứng xung hữu hạn
+    tr: sonlu darbe yanıtı
   forms:
     en: [FIR filter, FIR filters]
     vi: [bộ lọc FIR]
+    tr: [FIR filtre, FIR filtreler]
   home: C6/01-lti-systems/03-ltis-convolution
   prerequisites: [impulse-response]
 - id: infinite-impulse-response
   term:
     en: infinite impulse response
     vi: đáp ứng xung vô hạn
+    tr: sonsuz darbe yanıtı
   forms:
     en: [IIR filter, IIR filters]
     vi: [bộ lọc IIR]
+    tr: [IIR filtre, IIR filtreler]
   home: C6/01-lti-systems/03-ltis-convolution
   prerequisites: [impulse-response]
 - id: bibo-stability
   term:
     en: bounded-input bounded-output stable
     vi: ổn định đầu vào bị chặn đầu ra bị chặn
+    tr: sınırlı girdi sınırlı çıktı anlamında kararlı
   forms:
     en: [BIBO stable, BIBO stability]
     vi: [ổn định BIBO]
+    tr: [BIBO kararlı, BIBO kararlılığı]
   home: C6/01-lti-systems/04-ltis-stability
   prerequisites: [convolution-of-sequences]
 - id: frequency-response
   term:
     en: frequency response
     vi: đáp ứng tần số
+    tr: frekans yanıtı
   forms:
     en: [frequency responses]
     vi: [các đáp ứng tần số]
+    tr: [frekans yanıtları]
   home: C6/01-lti-systems/05-ltis-frequency
   prerequisites: [impulse-response, fourier-coefficient]
 - id: group-delay
   term:
     en: group delay
     vi: trễ nhóm
+    tr: grup gecikmesi
   forms:
     en: [group delays]
     vi: [độ trễ nhóm]
+    tr: [grup gecikmeleri]
   home: C6/01-lti-systems/06-ltis-delay
   prerequisites: [frequency-response]
 - id: cross-correlation
   term:
     en: cross-correlation
     vi: tương quan chéo
+    tr: çapraz korelasyon
   forms:
     en: [cross-correlations]
     vi: [hàm tương quan chéo]
+    tr: [çapraz korelasyonlar]
   home: C6/01-lti-systems/07-ltis-matched
   prerequisites: [convolution-of-sequences]
 - id: autocorrelation
   term:
     en: autocorrelation
     vi: tự tương quan
+    tr: otokorelasyon
   forms:
     en: [autocorrelations]
     vi: [hàm tự tương quan]
+    tr: [otokorelasyonlar]
   home: C6/01-lti-systems/07-ltis-matched
   prerequisites: [cross-correlation]
 - id: white-noise
   term:
     en: white noise
     vi: nhiễu trắng
+    tr: beyaz gürültü
   home: C6/01-lti-systems/07-ltis-matched
   prerequisites: [uncorrelated]
 - id: matched-filter
   term:
     en: matched filter
     vi: bộ lọc phối hợp
+    tr: uyumlu filtre
   forms:
     en: [matched filters]
     vi: [các bộ lọc phối hợp]
+    tr: [uyumlu filtreler]
   home: C6/01-lti-systems/07-ltis-matched
   prerequisites: [autocorrelation, white-noise]
 
@@ -6144,108 +6171,132 @@
   term:
     en: folding frequency
     vi: tần số gấp
+    tr: katlanma frekansı
   forms:
     en: [folding frequencies]
     vi: [các tần số gấp]
+    tr: [katlanma frekansları]
   home: C6/02-sampling/01-smpl-opening
   prerequisites: [aliasing]
 - id: anti-aliasing-filter
   term:
     en: anti-aliasing filter
     vi: bộ lọc chống chồng phổ
+    tr: örtüşme önleyici filtre
   forms:
     en: [anti-aliasing filters]
     vi: [các bộ lọc chống chồng phổ]
+    tr: [örtüşme önleyici filtreler]
   home: C6/02-sampling/03-smpl-space
   prerequisites: [aliasing, folding-frequency, fourier-transform]
 - id: oversampling
   term:
     en: oversampling
     vi: lấy mẫu vượt mức
+    tr: aşırı örnekleme
   forms:
     en: [oversampled]
     vi: [lấy mẫu dư]
+    tr: [aşırı örneklenmiş]
   home: C6/02-sampling/04-smpl-oversampling
   prerequisites: [nyquist-rate, band-limited-function]
 - id: zero-order-hold
   term:
     en: zero-order hold
     vi: khâu giữ bậc không
+    tr: sıfırıncı mertebeden tutma
   forms:
     en: [zero-order holds]
     vi: [các khâu giữ bậc không]
+    tr: [sıfırıncı mertebeden tutmalar]
   home: C6/02-sampling/05-smpl-hold
   prerequisites: [fourier-transform]
 - id: uniform-quantizer
   term:
     en: uniform quantizer
     vi: bộ lượng tử hóa đều
+    tr: düzgün niceleyici
   forms:
     en: [uniform quantizers, quantization]
     vi: [lượng tử hóa]
+    tr: [düzgün niceleyiciler, niceleme]
   home: C6/02-sampling/06-smpl-quantization
   prerequisites: [floor-function]
 - id: quantization-error
   term:
     en: quantization error
     vi: sai số lượng tử hóa
+    tr: niceleme hatası
   forms:
     en: [quantization errors]
     vi: [các sai số lượng tử hóa]
+    tr: [niceleme hataları]
   home: C6/02-sampling/06-smpl-quantization
   prerequisites: [uniform-quantizer]
 - id: dither
   term:
     en: dither
     vi: nhiễu rung
+    tr: titretme gürültüsü
   forms:
     en: [dithered]
     vi: [nhiễu dither]
+    tr: [titretme gürültülü]
   home: C6/02-sampling/06-smpl-quantization
   prerequisites: [quantization-error, independent-random-variables]
 - id: sigma-delta-modulation
   term:
     en: sigma-delta modulation
     vi: điều chế sigma-delta
+    tr: sigma-delta modülasyonu
   forms:
     en: [sigma-delta converter, sigma-delta converters]
     vi: [bộ chuyển đổi sigma-delta]
+    tr: [sigma-delta dönüştürücü, sigma-delta dönüştürücüler]
   home: C6/02-sampling/07-smpl-sigma-delta
   prerequisites: [oversampling, uniform-quantizer]
 - id: bandpass-sampling
   term:
     en: bandpass sampling
     vi: lấy mẫu thông dải
+    tr: bant geçiren örnekleme
   forms:
     en: [bandpass-sampled]
     vi: [lấy mẫu tín hiệu thông dải]
+    tr: [bant geçiren örneklenmiş]
   home: C6/02-sampling/08-smpl-irregular
   prerequisites: [shannon-sampling-theorem]
 - id: irregular-sampling
   term:
     en: irregular sampling
     vi: lấy mẫu không đều
+    tr: düzensiz örnekleme
   forms:
     en: [irregular samples]
     vi: [các mẫu không đều]
+    tr: [düzensiz örnekler]
   home: C6/02-sampling/08-smpl-irregular
   prerequisites: [band-limited-function, wirtinger-inequality]
 - id: downsampling
   term:
     en: downsampling
     vi: giảm mẫu
+    tr: alt örnekleme
   forms:
     en: [downsampled]
     vi: [hạ tần số lấy mẫu]
+    tr: [alt örneklenmiş]
   home: C6/02-sampling/09-smpl-rate
   prerequisites: [aliasing]
 - id: upsampling
   term:
     en: upsampling
     vi: tăng mẫu
+    tr: üst örnekleme
   forms:
     en: [upsampled]
     vi: [nâng tần số lấy mẫu]
+    tr: [üst örneklenmiş]
   home: C6/02-sampling/09-smpl-rate
   prerequisites: [linear-map]
 
@@ -6254,96 +6305,116 @@
   term:
     en: frequency bin
     vi: ngăn tần số
+    tr: frekans kutusu
   forms:
     en: [frequency bins]
     vi: [các ngăn tần số]
+    tr: [frekans kutuları]
   home: C6/03-discrete-fourier-transform/01-fftp-opening
   prerequisites: [discrete-fourier-transform]
 - id: spectral-window
   term:
     en: window function
     vi: hàm cửa sổ
+    tr: pencere fonksiyonu
   forms:
     en: [window functions, Hann window, Hann windows, Hamming window, Hamming windows]
     vi: [cửa sổ Hann, cửa sổ Hamming]
+    tr: [pencere fonksiyonları, Hann penceresi, Hann pencereleri, Hamming penceresi, Hamming pencereleri]
   home: C6/03-discrete-fourier-transform/02-fftp-windows
   prerequisites: [frequency-bin]
 - id: kaiser-window
   term:
     en: Kaiser window
     vi: cửa sổ Kaiser
+    tr: Kaiser penceresi
   forms:
     en: [Kaiser windows]
     vi: [các cửa sổ Kaiser]
+    tr: [Kaiser pencereleri]
   home: C6/03-discrete-fourier-transform/02-fftp-windows
   prerequisites: [spectral-window]
 - id: spectral-leakage
   term:
     en: spectral leakage
     vi: rò rỉ phổ
+    tr: spektral sızıntı
   home: C6/03-discrete-fourier-transform/02-fftp-windows
   prerequisites: [spectral-window, dirichlet-kernel]
 - id: mixed-radix-transform
   term:
     en: mixed-radix fast Fourier transform
     vi: biến đổi Fourier nhanh cơ số hỗn hợp
+    tr: karışık tabanlı hızlı Fourier dönüşümü
   forms:
     en: [mixed-radix transform, mixed-radix transforms]
     vi: [biến đổi cơ số hỗn hợp]
+    tr: [karışık tabanlı dönüşüm, karışık tabanlı dönüşümler]
   home: C6/03-discrete-fourier-transform/03-fftp-factoring
   prerequisites: [discrete-fourier-transform]
 - id: bluestein-algorithm
   term:
     en: Bluestein's algorithm
     vi: thuật toán Bluestein
+    tr: Bluestein algoritması
   home: C6/03-discrete-fourier-transform/04-fftp-bluestein
   prerequisites: [discrete-fourier-transform, circular-convolution]
 - id: overlap-add-method
   term:
     en: overlap-add method
-    vi: phương pháp chồng và cộng
+    vi: phương pháp cộng chồng
+    tr: örtüştür ve topla yöntemi
   home: C6/03-discrete-fourier-transform/05-fftp-overlap
   prerequisites: [circular-convolution, zero-padding]
 - id: toeplitz-matrix
   term:
     en: Toeplitz matrix
     vi: ma trận Toeplitz
+    tr: Toeplitz matrisi
   forms:
     en: [Toeplitz matrices]
     vi: [các ma trận Toeplitz]
+    tr: [Toeplitz matrisleri]
   home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
   prerequisites: [matrix]
 - id: circulant-matrix
   term:
     en: circulant matrix
     vi: ma trận tuần hoàn
+    tr: dolaşımlı matris
   forms:
     en: [circulant matrices]
     vi: [các ma trận tuần hoàn]
+    tr: [dolaşımlı matrisler]
   home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
   prerequisites: [toeplitz-matrix, circular-convolution]
 - id: circulant-preconditioner
   term:
     en: circulant preconditioner
     vi: tiền điều kiện tuần hoàn
+    tr: dolaşımlı ön koşullandırıcı
   forms:
     en: [circulant preconditioners]
     vi: [các tiền điều kiện tuần hoàn]
+    tr: [dolaşımlı ön koşullandırıcılar]
   home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
   prerequisites: [circulant-matrix, preconditioner, conjugate-gradient]
 - id: periodogram
   term:
     en: periodogram
     vi: chu kỳ đồ
+    tr: periodogram
   forms:
     en: [periodograms]
     vi: [các chu kỳ đồ]
+    tr: [periodogramlar]
   home: C6/03-discrete-fourier-transform/08-fftp-periodogram
   prerequisites: [discrete-fourier-transform, exponential-distribution]
 - id: welch-method
   term:
     en: Welch's method
     vi: phương pháp Welch
+    tr: Welch yöntemi
   home: C6/03-discrete-fourier-transform/08-fftp-periodogram
   prerequisites: [periodogram, spectral-window]
 
@@ -6352,96 +6423,117 @@
   term:
     en: passband
     vi: dải thông
+    tr: geçirme bandı
   forms:
     en: [passbands, stopband, stopbands, transition band, transition bands]
     vi: [các dải thông, dải chắn, dải chuyển tiếp]
+    tr: [geçirme bantları, durdurma bandı, durdurma bantları, geçiş bandı, geçiş bantları]
   home: C6/04-filters/01-fltr-opening
   prerequisites: [frequency-response]
 - id: low-pass-filter
   term:
     en: low-pass filter
     vi: bộ lọc thông thấp
+    tr: alçak geçiren filtre
   forms:
     en: [low-pass filters, high-pass filter, high-pass filters, band-pass filter, band-pass filters]
     vi: [bộ lọc thông cao, bộ lọc thông dải]
+    tr: [alçak geçiren filtreler, yüksek geçiren filtre, yüksek geçiren filtreler, bant geçiren filtre, bant geçiren filtreler]
   home: C6/04-filters/01-fltr-opening
   prerequisites: [passband, frequency-response]
 - id: ideal-low-pass-filter
   term:
     en: ideal low-pass filter
     vi: bộ lọc thông thấp lý tưởng
+    tr: ideal alçak geçiren filtre
   forms:
     en: [ideal low-pass filters]
     vi: [các bộ lọc thông thấp lý tưởng]
+    tr: [ideal alçak geçiren filtreler]
   home: C6/04-filters/02-fltr-ideal
   prerequisites: [low-pass-filter, impulse-response]
 - id: linear-phase-filter
   term:
     en: linear-phase filter
     vi: bộ lọc pha tuyến tính
+    tr: doğrusal fazlı filtre
   forms:
     en: [linear-phase filters, linear phase]
     vi: [pha tuyến tính]
+    tr: [doğrusal fazlı filtreler, doğrusal faz]
   home: C6/04-filters/03-fltr-linear-phase
   prerequisites: [finite-impulse-response, group-delay]
 - id: window-design-method
   term:
     en: window design method
     vi: phương pháp thiết kế bằng cửa sổ
+    tr: pencereyle tasarım yöntemi
   forms:
     en: [design by a window]
     vi: [thiết kế bằng cửa sổ]
+    tr: [pencereyle tasarım]
   home: C6/04-filters/04-fltr-window
   prerequisites: [ideal-low-pass-filter, spectral-window]
 - id: alternation-theorem-compact
   term:
     en: alternation theorem on a compact set
     vi: định lý luân phiên trên tập compact
+    tr: kompakt küme üzerinde almaşma teoremi
   home: C6/04-filters/06-fltr-equiripple
   prerequisites: [equioscillation-theorem]
 - id: equiripple-filter
   term:
     en: equiripple filter
     vi: bộ lọc gợn sóng đều
+    tr: eşit dalgacıklı filtre
   forms:
     en: [equiripple filters]
     vi: [các bộ lọc gợn sóng đều]
+    tr: [eşit dalgacıklı filtreler]
   home: C6/04-filters/06-fltr-equiripple
   prerequisites: [linear-phase-filter, alternation-theorem-compact, remez-algorithm]
 - id: wide-sense-stationary
   term:
     en: wide-sense stationary sequence
     vi: dãy dừng theo nghĩa rộng
+    tr: geniş anlamda durağan dizi
   forms:
     en: [wide-sense stationary sequences, wide-sense stationary]
     vi: [dừng theo nghĩa rộng]
+    tr: [geniş anlamda durağan diziler, geniş anlamda durağan]
   home: C6/04-filters/07-fltr-wiener
   prerequisites: [covariance, white-noise]
 - id: power-spectral-density
   term:
     en: power spectral density
     vi: mật độ phổ công suất
+    tr: güç spektral yoğunluğu
   forms:
     en: [power spectral densities]
     vi: [các mật độ phổ công suất]
+    tr: [güç spektral yoğunlukları]
   home: C6/04-filters/07-fltr-wiener
   prerequisites: [wide-sense-stationary, frequency-response]
 - id: wiener-filter
   term:
     en: Wiener filter
     vi: bộ lọc Wiener
+    tr: Wiener filtresi
   forms:
     en: [Wiener filters]
     vi: [các bộ lọc Wiener]
+    tr: [Wiener filtreleri]
   home: C6/04-filters/07-fltr-wiener
   prerequisites: [wide-sense-stationary, orthogonal-projection, normal-equations]
 - id: least-mean-squares-algorithm
   term:
     en: least mean squares algorithm
     vi: thuật toán bình phương trung bình nhỏ nhất
+    tr: en küçük ortalama kareler algoritması
   forms:
     en: [LMS algorithm]
     vi: [thuật toán LMS]
+    tr: [LMS algoritması]
   home: C6/04-filters/08-fltr-lms
   prerequisites: [wiener-filter, stochastic-gradient-descent]
 
@@ -6450,224 +6542,543 @@
   term:
     en: z-transform
     vi: biến đổi z
+    tr: z dönüşümü
   forms:
     en: [z-transforms]
     vi: [phép biến đổi z]
+    tr: [z dönüşümleri]
   home: C6/05-z-transform/02-ztrf-transform
   prerequisites: [laurent-series, frequency-response]
 - id: region-of-convergence
   term:
     en: region of convergence
     vi: miền hội tụ
+    tr: yakınsama bölgesi
   forms:
     en: [regions of convergence]
     vi: [miền hội tụ của biến đổi z]
+    tr: [yakınsama bölgeleri]
   home: C6/05-z-transform/02-ztrf-transform
   prerequisites: [z-transform, annulus]
 - id: transfer-function
   term:
     en: transfer function
     vi: hàm truyền
+    tr: aktarım fonksiyonu
   forms:
     en: [transfer functions]
     vi: [hàm truyền đạt]
+    tr: [aktarım fonksiyonları]
   home: C6/05-z-transform/03-ztrf-difference
   prerequisites: [z-transform, impulse-response, linear-difference-equation]
 - id: schur-cohn-test
   term:
     en: Schur-Cohn test
     vi: phép thử Schur-Cohn
+    tr: Schur-Cohn testi
   forms:
     en: [test of Schur and Cohn]
     vi: [tiêu chuẩn Schur-Cohn]
+    tr: [Schur ve Cohn testi]
   home: C6/05-z-transform/04-ztrf-stability
   prerequisites: [transfer-function, bibo-stability, rouche-theorem]
 - id: digital-resonator
   term:
     en: digital resonator
     vi: bộ cộng hưởng số
+    tr: sayısal rezonatör
   forms:
     en: [digital resonators]
     vi: [mạch cộng hưởng số]
+    tr: [sayısal rezonatörler]
   home: C6/05-z-transform/05-ztrf-geometry
   prerequisites: [transfer-function, pole]
 - id: notch-filter
   term:
     en: notch filter
     vi: bộ lọc chặn dải hẹp
+    tr: çentik filtre
   forms:
     en: [notch filters]
     vi: [bộ lọc khía]
+    tr: [çentik filtreler]
   home: C6/05-z-transform/05-ztrf-geometry
   prerequisites: [transfer-function, pole]
 - id: all-pass-filter
   term:
     en: all-pass filter
     vi: bộ lọc toàn thông
+    tr: tüm geçiren filtre
   forms:
     en: [all-pass filters]
     vi: [bộ lọc thông tất]
+    tr: [tüm geçiren filtreler]
   home: C6/05-z-transform/05-ztrf-geometry
   prerequisites: [transfer-function, group-delay]
 - id: fejer-riesz-theorem
   term:
     en: Fejér-Riesz theorem
     vi: định lý Fejér-Riesz
+    tr: Fejér-Riesz teoremi
   forms:
     en: [theorem of Fejér and Riesz]
     vi: [định lý của Fejér và Riesz]
+    tr: [Fejér ve Riesz teoremi]
   home: C6/05-z-transform/06-ztrf-factorization
   prerequisites: [trigonometric-polynomial, transfer-function]
 - id: minimum-phase
   term:
     en: minimum phase
     vi: pha tối thiểu
+    tr: minimum faz
   forms:
     en: [minimum-phase filter, minimum-phase filters]
     vi: [bộ lọc pha tối thiểu]
+    tr: [minimum fazlı filtre, minimum fazlı filtreler]
   home: C6/05-z-transform/06-ztrf-factorization
   prerequisites: [fejer-riesz-theorem, all-pass-filter]
 - id: butterworth-filter
   term:
     en: Butterworth filter
     vi: bộ lọc Butterworth
+    tr: Butterworth filtresi
   forms:
     en: [Butterworth filters]
     vi: [mạch lọc Butterworth]
+    tr: [Butterworth filtreleri]
   home: C6/05-z-transform/07-ztrf-bilinear
   prerequisites: [frequency-response, pole]
 - id: bilinear-transform
   term:
     en: bilinear transform
     vi: biến đổi song tuyến tính
+    tr: bilineer dönüşüm
   forms:
     en: [bilinear transforms]
     vi: [phép biến đổi song tuyến tính]
+    tr: [bilineer dönüşümler]
   home: C6/05-z-transform/07-ztrf-bilinear
   prerequisites: [mobius-transformation, transfer-function]
 - id: second-order-section
   term:
     en: second-order section
     vi: khâu bậc hai
+    tr: ikinci mertebeden bölüm
   forms:
     en: [second-order sections]
     vi: [các khâu bậc hai]
+    tr: [ikinci mertebeden bölümler]
   home: C6/05-z-transform/08-ztrf-realization
   prerequisites: [transfer-function, condition-number]
+
+# C6 Signal Processing, Chapter 6
+- id: spectrogram
+  term:
+    en: spectrogram
+    vi: phổ đồ
+    tr: spektrogram
+  forms:
+    en: [spectrograms]
+    tr: [spektrogramlar]
+  home: C6/06-time-frequency/02-tfrq-stft
+  prerequisites: [short-time-fourier-transform]
+  mathlib: none
+- id: constant-overlap-add
+  term:
+    en: constant overlap-add
+    vi: cộng chồng hằng số
+    tr: sabit örtüşme toplamı
+  forms:
+    en: [constant overlap-add condition]
+    vi: [điều kiện cộng chồng hằng số]
+    tr: [sabit örtüşme toplamı koşulu]
+  home: C6/06-time-frequency/03-tfrq-discrete
+  prerequisites: [short-time-fourier-transform]
+  mathlib: none
+- id: griffin-lim-algorithm
+  term:
+    en: Griffin-Lim algorithm
+    vi: thuật toán Griffin-Lim
+    tr: Griffin-Lim algoritması
+  home: C6/06-time-frequency/03-tfrq-discrete
+  prerequisites: [spectrogram]
+  mathlib: none
+- id: hilbert-space-frame
+  term:
+    en: frame of a Hilbert space
+    vi: khung của không gian Hilbert
+    tr: Hilbert uzayının çatısı
+  forms:
+    en: [frames of a Hilbert space, tight frame, tight frames]
+    vi: [khung chặt]
+    tr: [Hilbert uzayının çatıları, sıkı çatı, sıkı çatılar]
+  home: C6/06-time-frequency/04-tfrq-frames
+  prerequisites: [hilbert-space]
+  mathlib: none
+- id: dual-frame
+  term:
+    en: dual frame
+    vi: khung đối ngẫu
+    tr: dual çatı
+  forms:
+    en: [dual frames]
+    tr: [dual çatılar]
+  home: C6/06-time-frequency/04-tfrq-frames
+  prerequisites: [hilbert-space-frame]
+  mathlib: none
+- id: gabor-frame
+  term:
+    en: Gabor frame
+    vi: khung Gabor
+    tr: Gabor çatısı
+  forms:
+    en: [Gabor frames, Gabor system, Gabor systems]
+    vi: [hệ Gabor]
+    tr: [Gabor çatıları, Gabor sistemi, Gabor sistemleri]
+  home: C6/06-time-frequency/05-tfrq-gabor
+  prerequisites: [hilbert-space-frame, short-time-fourier-transform]
+  mathlib: none
+- id: balian-low-theorem
+  term:
+    en: Balian-Low theorem
+    vi: định lý Balian-Low
+    tr: Balian-Low teoremi
+  home: C6/06-time-frequency/06-tfrq-balian-low
+  prerequisites: [gabor-frame, heisenberg-uncertainty-principle]
+  mathlib: none
+- id: modified-discrete-cosine-transform
+  term:
+    en: modified discrete cosine transform
+    vi: biến đổi côsin rời rạc cải biên
+    tr: değiştirilmiş ayrık kosinüs dönüşümü
+  forms:
+    en: [modified discrete cosine transforms]
+    tr: [değiştirilmiş ayrık kosinüs dönüşümleri]
+  home: C6/06-time-frequency/07-tfrq-mdct
+  prerequisites: [constant-overlap-add]
+  mathlib: none
+- id: analytic-signal
+  term:
+    en: analytic signal
+    vi: tín hiệu giải tích
+    tr: analitik sinyal
+  forms:
+    en: [analytic signals]
+    tr: [analitik sinyaller]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [hilbert-transform]
+  mathlib: none
+- id: instantaneous-frequency
+  term:
+    en: instantaneous frequency
+    vi: tần số tức thời
+    tr: anlık frekans
+  forms:
+    en: [instantaneous frequencies]
+    tr: [anlık frekanslar]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [analytic-signal]
+  mathlib: none
+- id: chirp
+  term:
+    en: chirp
+    vi: tín hiệu chirp
+    tr: cıvıltı
+  forms:
+    en: [chirps]
+    vi: [chirp]
+    tr: [cıvıltılar, cıvıltı fonksiyonu]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [instantaneous-frequency]
+  mathlib: none
+- id: wigner-distribution
+  term:
+    en: Wigner distribution
+    vi: phân bố Wigner
+    tr: Wigner dağılımı
+  forms:
+    en: [Wigner distributions]
+    tr: [Wigner dağılımları]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [fourier-transform]
+  mathlib: none
+
+# C6 Signal Processing, Chapter 7
+- id: haar-wavelet
+  term:
+    en: Haar wavelet
+    vi: sóng con Haar
+    tr: Haar dalgacığı
+  forms:
+    en: [Haar wavelets]
+    tr: [Haar dalgacıkları]
+  home: C6/07-wavelets/01-wvlt-opening
+  prerequisites: [complete-orthonormal-system]
+  mathlib: none
+- id: multiresolution-analysis
+  term:
+    en: multiresolution analysis
+    vi: giải tích đa phân giải
+    tr: çok çözünürlüklü analiz
+  forms:
+    en: [multiresolution analyses]
+    tr: [çok çözünürlüklü analizler]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [complete-orthonormal-system, haar-wavelet]
+  mathlib: none
+- id: scaling-function
+  term:
+    en: scaling function
+    vi: hàm tỉ lệ
+    tr: ölçekleme fonksiyonu
+  forms:
+    en: [scaling functions]
+    tr: [ölçekleme fonksiyonları]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [multiresolution-analysis]
+  mathlib: none
+- id: refinement-equation
+  term:
+    en: refinement equation
+    vi: phương trình tinh chỉnh
+    tr: inceltme denklemi
+  forms:
+    en: [refinement equations]
+    tr: [inceltme denklemleri]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [scaling-function]
+  mathlib: none
+- id: conjugate-mirror-filter
+  term:
+    en: conjugate mirror filter
+    vi: bộ lọc gương liên hợp
+    tr: eşlenik ayna filtresi
+  forms:
+    en: [conjugate mirror filters]
+    tr: [eşlenik ayna filtreleri]
+  home: C6/07-wavelets/02-wvlt-mra
+  prerequisites: [refinement-equation]
+  mathlib: none
+- id: wavelet
+  term:
+    en: wavelet
+    vi: sóng con
+    tr: dalgacık
+  forms:
+    en: [wavelets, wavelet basis]
+    tr: [dalgacıklar, dalgacık tabanı]
+  home: C6/07-wavelets/03-wvlt-basis
+  prerequisites: [multiresolution-analysis]
+  mathlib: none
+- id: fast-wavelet-transform
+  term:
+    en: fast wavelet transform
+    vi: biến đổi sóng con nhanh
+    tr: hızlı dalgacık dönüşümü
+  home: C6/07-wavelets/04-wvlt-fast
+  prerequisites: [wavelet, conjugate-mirror-filter]
+  mathlib: none
+- id: filter-bank
+  term:
+    en: filter bank
+    vi: dàn bộ lọc
+    tr: filtre bankası
+  forms:
+    en: [filter banks]
+    tr: [filtre bankaları]
+  home: C6/07-wavelets/04-wvlt-fast
+  prerequisites: [fast-wavelet-transform]
+  mathlib: none
+- id: cascade-algorithm
+  term:
+    en: cascade algorithm
+    vi: thuật toán tầng
+    tr: kaskat algoritması
+  home: C6/07-wavelets/05-wvlt-cascade
+  prerequisites: [refinement-equation]
+  mathlib: none
+- id: vanishing-moments
+  term:
+    en: vanishing moments
+    vi: mômen triệt tiêu
+    tr: sıfır olan momentler
+  forms:
+    en: [vanishing moment]
+    tr: [sıfır olan moment]
+  home: C6/07-wavelets/06-wvlt-moments
+  prerequisites: [wavelet]
+  mathlib: none
+- id: daubechies-wavelet
+  term:
+    en: Daubechies wavelets
+    vi: sóng con Daubechies
+    tr: Daubechies dalgacıkları
+  forms:
+    en: [Daubechies wavelet]
+    tr: [Daubechies dalgacığı]
+  home: C6/07-wavelets/07-wvlt-daubechies
+  prerequisites: [vanishing-moments, conjugate-mirror-filter]
+  mathlib: none
+- id: biorthogonal-wavelet
+  term:
+    en: biorthogonal wavelets
+    vi: sóng con song trực giao
+    tr: biortogonal dalgacıklar
+  forms:
+    en: [biorthogonal wavelet]
+    tr: [biortogonal dalgacık]
+  home: C6/07-wavelets/08-wvlt-lifting
+  prerequisites: [filter-bank]
+  mathlib: none
+- id: lifting-scheme
+  term:
+    en: lifting scheme
+    vi: sơ đồ nâng
+    tr: kaldırma şeması
+  home: C6/07-wavelets/08-wvlt-lifting
+  prerequisites: [filter-bank]
+  mathlib: none
+
 # C6 Signal Processing, Chapter 8: Image processing.
 - id: digital-image
   term:
     en: digital image
     vi: ảnh số
+    tr: sayısal görüntü
   forms:
     en: [digital images]
+    tr: [sayısal görüntüler]
   home: C6/08-image-processing/01-imgp-opening
 - id: pixel
   term:
     en: pixel
     vi: điểm ảnh
+    tr: piksel
   forms:
     en: [pixels]
+    tr: [pikseller]
   home: C6/08-image-processing/01-imgp-opening
   prerequisites: [digital-image]
 - id: separable-filter
   term:
     en: separable filter
     vi: bộ lọc tách biến
+    tr: ayrılabilir filtre
   forms:
     en: [separable filters]
+    tr: [ayrılabilir filtreler]
   home: C6/08-image-processing/01-imgp-opening
   prerequisites: [digital-image, rank-of-matrix]
 - id: gaussian-filter
   term:
     en: Gaussian filter
     vi: bộ lọc Gauss
+    tr: Gauss filtresi
   forms:
     en: [Gaussian filters]
+    tr: [Gauss filtreleri]
   home: C6/08-image-processing/02-imgp-gaussian
   prerequisites: [separable-filter]
 - id: scale-space
   term:
     en: scale space
     vi: không gian tỉ lệ
+    tr: ölçek uzayı
   forms:
     en: [scale spaces]
+    tr: [ölçek uzayları]
   home: C6/08-image-processing/02-imgp-gaussian
   prerequisites: [gaussian-filter, heat-equation]
 - id: edge-detection
   term:
     en: edge detection
     vi: phát hiện cạnh
+    tr: kenar bulma
   forms:
     en: [edge detector, edge detectors]
+    tr: [kenar bulucu, kenar bulucular]
   home: C6/08-image-processing/03-imgp-edges
   prerequisites: [gaussian-filter, gradient]
 - id: histogram-equalization
   term:
     en: histogram equalization
     vi: cân bằng biểu đồ tần số
+    tr: histogram eşitleme
   home: C6/08-image-processing/04-imgp-nonlinear
   prerequisites: [digital-image, distribution-function]
 - id: median-filter
   term:
     en: median filter
     vi: bộ lọc trung vị
+    tr: ortanca filtresi
   forms:
     en: [median filters]
+    tr: [ortanca filtreleri]
   home: C6/08-image-processing/04-imgp-nonlinear
   prerequisites: [median, digital-image]
 - id: deconvolution
   term:
     en: deconvolution
     vi: giải chập
+    tr: ters evrişim
   home: C6/08-image-processing/05-imgp-deblurring
   prerequisites: [convolution, discrete-fourier-transform]
 - id: discrete-total-variation
   term:
     en: discrete total variation
     vi: biến phân toàn phần rời rạc
+    tr: ayrık toplam değişim
   home: C6/08-image-processing/06-imgp-total-variation
   prerequisites: [total-variation, digital-image]
 - id: total-variation-denoising
   term:
     en: total variation denoising
     vi: khử nhiễu bằng biến phân toàn phần
+    tr: toplam değişimle gürültü giderme
   home: C6/08-image-processing/06-imgp-total-variation
   prerequisites: [discrete-total-variation]
 - id: transform-coding
   term:
     en: transform coding
     vi: mã hóa bằng biến đổi
+    tr: dönüşüm kodlaması
   home: C6/08-image-processing/07-imgp-jpeg
   prerequisites: [orthonormal-basis]
 - id: dct-type-two
   term:
     en: discrete cosine transform of type II
     vi: biến đổi côsin rời rạc loại II
+    tr: II. tip ayrık kosinüs dönüşümü
   forms:
     en: [DCT-II]
+    tr: [DCT-II]
   home: C6/08-image-processing/07-imgp-jpeg
   prerequisites: [orthonormal-basis, discrete-cosine-transform]
 - id: karhunen-loeve-transform
   term:
     en: Karhunen-Loève transform
     vi: biến đổi Karhunen-Loève
+    tr: Karhunen-Loève dönüşümü
   forms:
     en: [Karhunen-Loève transforms]
+    tr: [Karhunen-Loève dönüşümleri]
   home: C6/08-image-processing/07-imgp-jpeg
   prerequisites: [covariance-matrix, orthonormal-basis]
 - id: radon-transform
   term:
     en: Radon transform
     vi: biến đổi Radon
+    tr: Radon dönüşümü
   forms:
     en: [Radon transforms]
+    tr: [Radon dönüşümleri]
   home: C6/08-image-processing/08-imgp-radon
   prerequisites: [fourier-transform]
 - id: filtered-back-projection
   term:
     en: filtered back-projection
     vi: chiếu ngược có lọc
+    tr: filtrelenmiş geri izdüşüm
   home: C6/08-image-processing/08-imgp-radon
   prerequisites: [radon-transform]
 
@@ -6676,74 +7087,89 @@
   term:
     en: sparse vector
     vi: vectơ thưa
+    tr: seyrek vektör
   forms:
     en: [k-sparse, k-sparse vector, sparse vectors]
     vi: [k-thưa, vectơ k-thưa]
+    tr: [k-seyrek, k-seyrek vektör, seyrek vektörler]
   home: C6/09-sparse-representations/01-sprs-opening
 - id: best-k-term-approximation
   term:
     en: best k-term approximation
     vi: xấp xỉ k số hạng tốt nhất
+    tr: en iyi k terimli yaklaşım
   forms:
     en: [best k-term approximations]
+    tr: [en iyi k terimli yaklaşımlar]
   home: C6/09-sparse-representations/01-sprs-opening
   prerequisites: [sparse-vector]
 - id: wavelet-thresholding
   term:
     en: wavelet thresholding
     vi: lấy ngưỡng sóng con
+    tr: dalgacık eşikleme
   home: C6/09-sparse-representations/03-sprs-denoising
   prerequisites: [soft-thresholding, sparse-vector]
 - id: redundant-dictionary
   term:
     en: redundant dictionary
     vi: từ điển dư thừa
+    tr: artıklıklı sözlük
   forms:
     en: [redundant dictionaries]
+    tr: [artıklıklı sözlükler]
   home: C6/09-sparse-representations/04-sprs-dictionary
   prerequisites: [sparse-vector]
 - id: spark-of-matrix
   term:
     en: spark of a matrix
     vi: spark của ma trận
+    tr: matrisin spark sayısı
   home: C6/09-sparse-representations/04-sprs-dictionary
   prerequisites: [linear-independence]
 - id: mutual-coherence
   term:
     en: mutual coherence
     vi: độ kết hợp tương hỗ
+    tr: karşılıklı eşevrelilik
   home: C6/09-sparse-representations/04-sprs-dictionary
   prerequisites: [redundant-dictionary]
 - id: welch-bound
   term:
     en: Welch bound
     vi: cận Welch
+    tr: Welch sınırı
   home: C6/09-sparse-representations/04-sprs-dictionary
   prerequisites: [mutual-coherence, trace]
 - id: orthogonal-matching-pursuit
   term:
     en: orthogonal matching pursuit
     vi: theo đuổi khớp trực giao
+    tr: dik eşleme takibi
   home: C6/09-sparse-representations/07-sprs-greedy
   prerequisites: [redundant-dictionary, orthogonal-projection]
 - id: basis-pursuit
   term:
     en: basis pursuit
     vi: theo đuổi cơ sở
+    tr: taban takibi
   home: C6/09-sparse-representations/08-sprs-basis-pursuit
   prerequisites: [redundant-dictionary, linear-program]
 - id: dual-certificate
   term:
     en: dual certificate
     vi: chứng chỉ đối ngẫu
+    tr: dual sertifika
   forms:
     en: [dual certificates]
+    tr: [dual sertifikalar]
   home: C6/09-sparse-representations/08-sprs-basis-pursuit
   prerequisites: [basis-pursuit]
 - id: dictionary-learning
   term:
     en: dictionary learning
     vi: học từ điển
+    tr: sözlük öğrenme
   home: C6/09-sparse-representations/09-sprs-learning
   prerequisites: [orthogonal-matching-pursuit, normal-equations]
 
@@ -6752,8 +7178,10 @@
   term:
     en: compressed sensing
     vi: lấy mẫu nén
+    tr: sıkıştırılmış algılama
   forms:
     en: [compressive sensing]
+    tr: [sıkıştırmalı algılama]
   home: C6/10-compressed-sensing/01-cpsr-opening
   prerequisites: [sparse-vector, basis-pursuit]
   mathlib: none
@@ -6761,14 +7189,17 @@
   term:
     en: measurement matrix
     vi: ma trận đo
+    tr: ölçüm matrisi
   forms:
     en: [measurement matrices]
+    tr: [ölçüm matrisleri]
   home: C6/10-compressed-sensing/01-cpsr-opening
   mathlib: none
 - id: null-space-property
   term:
     en: null space property
     vi: tính chất không gian null
+    tr: sıfır uzayı özelliği
   home: C6/10-compressed-sensing/02-cpsr-null-space
   prerequisites: [sparse-vector, basis-pursuit]
   mathlib: none
@@ -6776,8 +7207,10 @@
   term:
     en: restricted isometry constant
     vi: hằng số đẳng cự hạn chế
+    tr: kısıtlı izometri sabiti
   forms:
     en: [restricted isometry constants]
+    tr: [kısıtlı izometri sabitleri]
   home: C6/10-compressed-sensing/03-cpsr-isometry
   prerequisites: [sparse-vector]
   mathlib: none
@@ -6785,6 +7218,7 @@
   term:
     en: restricted isometry property
     vi: tính chất đẳng cự hạn chế
+    tr: kısıtlı izometri özelliği
   home: C6/10-compressed-sensing/03-cpsr-isometry
   prerequisites: [restricted-isometry-constant]
   mathlib: none
@@ -6792,6 +7226,7 @@
   term:
     en: Prony's method
     vi: phương pháp Prony
+    tr: Prony yöntemi
   home: C6/10-compressed-sensing/07-cpsr-lower
   prerequisites: [sparse-vector, vandermonde-matrix]
   mathlib: none
@@ -6799,6 +7234,7 @@
   term:
     en: iterative hard thresholding
     vi: lấy ngưỡng cứng lặp
+    tr: yinelemeli sert eşikleme
   home: C6/10-compressed-sensing/08-cpsr-algorithms
   prerequisites: [sparse-vector, restricted-isometry-constant]
   mathlib: none
@@ -6806,6 +7242,7 @@
   term:
     en: phase transition of sparse recovery
     vi: chuyển pha của khôi phục thưa
+    tr: seyrek geri kazanımın faz geçişi
   home: C6/10-compressed-sensing/08-cpsr-algorithms
   prerequisites: [basis-pursuit]
   mathlib: none

@@ -1,7 +1,7 @@
 ---
 title: Yerel görünüm ve açık dönüşüm teoremi
 source: content/N5-complex-analysis/07-argument-principle/04-argp-open-mapping.md
-source_hash: "147e7787"
+source_hash: "6fb61d7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $f$, $a$ yakınında holomorf olsun ve $f - f(a)$ fonksiyonunun $a$'da mertebesi
 Madde 1. @prop:cif-factor gereğince $f(z) - f(a) = (z - a)^m g(z)$ olur; burada $g$ holomorftur ve $g(a) \ne 0$ olur. $\rho$'yu, $g$'nin $D(a, \rho)$ üzerinde sıfırı olmayacak ve $D(a, \rho)$ tanım kümesi içinde kalacak biçimde seçin. Disk basit bağlantılıdır, bu yüzden @cor:cint-log-simply-connected gereğince $D(a, \rho)$ üzerinde $h^m = g$ olan holomorf bir $h$ vardır ve $h(a) \ne 0$ olur. $\varphi(z) = (z - a) h(z)$ fonksiyonu için $\varphi^m = (z - a)^m g$, $\varphi(a) = 0$ ve $\varphi'(a) = h(a) \ne 0$ olur.
 
 Madde 2. $f - f(a)$ fonksiyonunun ve $m \ge 2$ için $f'$ fonksiyonunun sıfırları yalıtılmıştır (@prop:cif-zeros-isolated). $m = 1$ için $f'(a) \ne 0$ olur. Bu yüzden öyle bir $\varepsilon > 0$ vardır ki $\bar D(a, \varepsilon)$ tanım kümesi içinde kalır, $0 < |z - a| \le \varepsilon$ için $f(z) \ne f(a)$ olur ve $0 < |z - a| \le \varepsilon$ için $f'(z) \ne 0$ olur. $\delta = \min_{|z - a| = \varepsilon} |f(z) - f(a)| > 0$ olsun. $|w - f(a)| < \delta$ için $F = f - f(a)$ ve $G = f - w$ fonksiyonlarını $C(a, \varepsilon)$ üzerinde karşılaştırın: $|F - G| = |w - f(a)| < \delta \le |F|$. @thm:argp-rouche gereğince $f - w$ fonksiyonunun $D(a, \varepsilon)$ içinde, mertebeleriyle sayılınca $m$ sıfırı vardır. $w \ne f(a)$ için bunların hiçbiri $a$ değildir, dolayısıyla her birinde $f' \ne 0$ olur ve her biri basit sıfırdır. Böylece $m$ farklı ters görüntü vardır.
+:::
+
+::: lean thm:argp-local-form
 :::
 
 Demek ki $\zeta = \varphi(z)$ koordinatında dönüşüm $\zeta \mapsto f(a) + \zeta^m$ olur. @fig:argp-local-form, $w = z^3$ fonksiyonunu gösteriyor: $0$'daki $2\pi/3$ açılı üç daire diliminin her biri, bir yarıçapı çıkarılmış diske dönüşür ve $0$'dan farklı her $w_0$'ın her dilimde bir ters görüntüsü vardır.

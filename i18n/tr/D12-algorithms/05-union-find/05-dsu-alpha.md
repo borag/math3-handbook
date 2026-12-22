@@ -1,7 +1,7 @@
 ---
 title: O(m α(n)) sınırı
 source: content/D12-algorithms/05-union-find/05-dsu-alpha.md
-source_hash: "0a0b21fd"
+source_hash: "d01d86a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Analiz her birleştirmeyi iki bulma işlemine ve bir bağlama işlemine ayırır
 $x$, kök olmayan ve $\mathrm{rank}(x) \geq 1$ olan bir düğüm olsun. Düzeyi ve yinelemesi şunlardır:
 $$ \mathrm{level}(x) = \max \{ k : A_k(\mathrm{rank}(x)) \le \mathrm{rank}(p(x)) \} , $$
 $$ \mathrm{iter}(x) = \max \{ i : A_{\mathrm{level}(x)}^{(i)}(\mathrm{rank}(x)) \le \mathrm{rank}(p(x)) \} . $$
+:::
+
+::: lean def:dsu-level
 :::
 
 Düzey, $x$'in rankından başlayan tek bir $A_k$ adımının ebeveynin rankını aşmadığı en büyük $k$'dir. Yineleme, o düzeyde $A_k$'nin kaç adımının ebeveynin rankını aşmadığını sayar. @fig:dsu-level içindeki resim bir örnek gösterir.

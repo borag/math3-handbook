@@ -1,7 +1,7 @@
 ---
 title: "Rastgele çizgenin iki modeli"
 source: content/D4-probabilistic-method/04-random-graphs/01-gnp-opening.md
-source_hash: "8506a726"
+source_hash: "5e6993a1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $n \ge 1$ ve $N = \binom{n}{2}$ olsun.
 2. $m$, $0 \le m \le N$ olan bir tam sayı olsun. $[n]$ üzerindeki $m$ ayrıtlı $\binom{N}{m}$ çizge arasından düzgün dağılımla seçilen $G(n, m)$ çizgesine **düzgün rastgele çizge** (uniform random graph) denir.
 
 $[n]$ üzerindeki çizgelerin bir özelliği, köşe kümesi $[n]$ olan çizgelerden oluşan bir $Q$ kümesidir. $\mathbb{P}_p(Q) = \mathbb{P}(G(n, p) \in Q)$ yazarız.
+:::
+
+::: lean def:gnp-model
 :::
 
 Binom modeli E. N. Gilbert'in, düzgün model P. Erdős ve A. Rényi'nindir. [Erdős-Rényi rastgele çizgesi]{.idx} adı çoğu zaman ikililerin bağımsız olduğu birinci modeli gösterir.

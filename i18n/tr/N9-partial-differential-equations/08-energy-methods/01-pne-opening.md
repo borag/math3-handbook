@@ -1,7 +1,7 @@
 ---
 title: "Tek bir özdeşlik"
 source: content/N9-partial-differential-equations/08-energy-methods/01-pne-opening.md
-source_hash: "08faa946"
+source_hash: "d339602f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Teklik için, verileri aynı olan iki çözümün $w$ farkını alın. Denklemle
 
 Enerji, maksimum ilkesinden daha az şey görür: değerleri değil, $w$'nin bir integralini sınırlar. Ama hiçbir karşılaştırma fonksiyonu gerektirmez, normal türevleri değerler kadar kolay ele alır ve maksimum ilkesi olmayan dalgalar için de işler.
 
-::: example ex:pne-first (Bir biçim, üç enerji)
+::: example ex:pne-first (Bir biçim, iki enerji)
 $U = (0, 1)$ olsun. $e^{-\pi^2 t} \sin \pi x$ fonksiyonu ısı denklemini çözer ve $\frac12 \int_0^1 u^2 \, dx = \frac14 e^{-2\pi^2 t}$'dir. Bu sayının türevi $-\frac{\pi^2}{2} e^{-2\pi^2 t}$'dir ve bu, @eq:pne-heat-energy eşitliğinin söylediği gibi, $-\int_0^1 u_x^2 \, dx$'tir. $\cos \pi t \, \sin \pi x$ fonksiyonu dalga denklemini çözer. Enerjisi her anda $\frac{\pi^2}{4} ( \sin^2 \pi t + \cos^2 \pi t ) = \frac{\pi^2}{4}$'tür.
 :::
 

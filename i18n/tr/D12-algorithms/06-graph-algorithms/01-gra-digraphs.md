@@ -1,7 +1,7 @@
 ---
 title: Yönlü çizgeler ve saklanmaları
 source: content/D12-algorithms/06-graph-algorithms/01-gra-digraphs.md
-source_hash: "972c5087"
+source_hash: "65c0dc81"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tek yönlü bir sokağın, bir web sayfasından ötekine giden bir bağlantını
 Bir $G = (V, E)$ yönlü çizgesi, köşelerin sonlu bir $V$ kümesi ile farklı köşelerin sıralı $(u, v)$ ikililerinden, yani yaylardan oluşan bir $E$ kümesidir. $(u, v)$ yayı kuyruğu olan $u$'dan çıkar ve başı olan $v$'ye girer. O zaman $v$, $u$'nun bir çıkış komşusudur ve $u$, $v$'nin bir giriş komşusudur. Çıkış derecesi $d^+(u)$, $u$'dan çıkan yayların sayısıdır. Giriş derecesi $d^-(v)$ ise $v$'ye giren yayların sayısıdır.
 
 $u$'dan $v$'ye bir yönlü yürüyüş, her $(v_{i-1}, v_i)$ ikilisinin bir yay olduğu bir $u = v_0, v_1, \dots, v_k = v$ köşe dizisidir. Uzunluğu $k$'dır ve $k = 0$ olabilir. Köşeleri farklıysa bir yönlü yoldur. $k \ge 2$, $v_k = v_0$ ise ve $v_0, \dots, v_{k-1}$ köşeleri farklıysa bir yönlü döngüdür. $u$'dan $v$'ye bir yönlü yürüyüş varsa $v$ köşesine $u$'dan ulaşılabilir denir.
+:::
+
+::: lean def:gra-digraph
 :::
 
 $n = |V|$ ve $m = |E|$ yazarız ve bu bölümde “yol” ve “döngü” her zaman yönlü olanları anlatır. Her yay bir köşeden çıkar ve bir köşeye girer, bu yüzden $\sum_u d^+(u) = \sum_v d^-(v) = m$ olur. $(u, v)$ ve $(v, u)$ yayları farklıdır ve ikisi birden bulunabilir, bu yüzden $m \le n(n - 1)$ olur. $u$'dan $v$'ye bir yürüyüş, $u$'dan $v$'ye bir yol içerir: @prop:walk-contains-path içindeki gibi, hiçbir köşe tekrar etmeyene kadar aynı köşenin iki ziyareti arasındaki parçayı kesip çıkarın.

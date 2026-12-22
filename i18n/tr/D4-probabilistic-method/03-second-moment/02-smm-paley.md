@@ -1,7 +1,7 @@
 ---
 title: "Paley-Zygmund eşitsizliği"
 source: content/D4-probabilistic-method/03-second-moment/02-smm-paley.md
-source_hash: "b050406f"
+source_hash: "6fc866cf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \mathbb{P}(X > \theta \, \mathbb{E} X) \ge (1 - \theta)^2 \, \frac{(\mathbb{E
 $X \le 1 + X^2$ olduğundan $\mathbb{E} X$ beklenen değeri sonludur. $B$, $\{X > \theta \, \mathbb{E} X\}$ olayı olsun. $X = X \mathbf{1}_{B^c} + X \mathbf{1}_B$ diye ayırın. $B^c$ tümleyeni üzerinde $X \le \theta \, \mathbb{E} X$'tir, dolayısıyla $\mathbb{E}[X \mathbf{1}_{B^c}] \le \theta \, \mathbb{E} X$. $X$ ve $\mathbf{1}_B$ için Cauchy ve Schwarz eşitsizliği (@thm:cauchy-schwarz-expectation) şunu verir:
 $$ \mathbb{E}[X \mathbf{1}_B] \le \sqrt{\mathbb{E}[X^2] \, \mathbb{E}[\mathbf{1}_B^2]} = \sqrt{\mathbb{E}[X^2] \, \mathbb{P}(B)} . $$
 İki sınırı toplarız ve $(1 - \theta) \, \mathbb{E} X \le \sqrt{\mathbb{E}[X^2] \, \mathbb{P}(B)}$ elde ederiz. İki taraf da en az 0'dır. Karelerini alıp $\mathbb{E}[X^2] > 0$'a böleriz ve bu @eq:smm-paley-zygmund eşitsizliğini verir.
+:::
+
+::: lean thm:smm-paley-zygmund
 :::
 
 Bu sonuca **Paley-Zygmund eşitsizliği** (Paley-Zygmund inequality) denir [@paleyzygmund1932]. $\theta = 0$ ile şunu söyler:

@@ -1,7 +1,7 @@
 ---
 title: Olabilirlik
 source: content/P2-statistics/04-maximum-likelihood/01-mle-likelihood.md
-source_hash: "a7316be4"
+source_hash: "e2718afa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ L(\theta) = L(\theta; x) = f(x; \theta) , \qquad \theta \in \Theta . $$
 Her birinin kütle ya da yoğunluk fonksiyonu aynı $f(\cdot\,; \theta)$ olan [[iid-sample|bağımsız gözlemlerden]] oluşan bir $x = (x_1, \dots, x_n)$ örneklemi için olabilirlik şu çarpımdır:
 $$ L_n(\theta) = \prod_{i=1}^n f(x_i; \theta) . $$
 $L_n(\theta) > 0$ olduğu yerlerde **log-olabilirlik** (log-likelihood) $\ell_n(\theta) = \ln L_n(\theta) = \sum_{i=1}^n \ln f(x_i; \theta)$ olarak tanımlanır ve $L_n(\theta) = 0$ olan yerlerde $\ell_n(\theta) = -\infty$ alırız.
+:::
+
+::: lean def:mle-likelihood
 :::
 
 Çarpım bağımsızlıktan gelir: b.a.d. bir örneklemin ortak kütle ya da yoğunluk fonksiyonu, marjinal olanların çarpımıdır (@def:desc-iid-sample). Logaritma çarpımı toplama çevirir. Toplamın türevini almak daha kolaydır ve toplamı büyük sayılar yasalarıyla incelemek de daha kolaydır. Logaritma artan bir fonksiyondur, bu yüzden $L_n$ ve $\ell_n$ maksimumlarını aynı noktalarda alır.
