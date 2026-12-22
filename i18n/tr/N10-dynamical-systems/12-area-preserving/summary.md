@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Jacobi determinantı $1$ olan bir dönüşüm alanı korur (@def:apm-area-preserving, @fig:apm-area). Hamilton akışları $\omega$'yı korur (@lem:apm-flow-omega). İki serbestlik dereceli bir sistemin Poincaré dönüşümü de alanı korur (@thm:apm-poincare-section, @ex:apm-oscillators). Standart dönüşüm, tekmelenen bir rotorun periyot dönüşümüdür (@eq:apm-standard, @fig:apm-opening).
+- Jacobi determinantı $1$ olan bir dönüşüm alanı korur (@def:apm-area-preserving, @fig:apm-area). Hamilton akışları $\omega$'yı korur (@lem:apm-flow-omega). İki serbestlik dereceli bir sistemin Poincaré dönüşümü de alanı korur (@thm:apm-poincare-section, @ex:apm-oscillators). Standart dönüşüm, darbeli bir rotorun periyot dönüşümüdür (@eq:apm-standard, @fig:apm-opening).
 - Bir simplektik matris $\omega$'yı korur (@def:apm-symplectic-matrix). Özdeğerleri $\lambda, 1/\lambda$ çiftleri hâlinde gelir (@thm:apm-eigenvalues). Düzlemde iz, bir sabit noktanın eliptik, parabolik ya da hiperbolik olduğunu belirler (@def:apm-elliptic, @prop:apm-trace, @fig:apm-trace, @prop:apm-standard-fixed).
 - Sınırlı bir bölgenin alan koruyan dönüşümleri her başlangıç noktasının yakınına geri döner (@thm:apm-recurrence) ve çeken sabit noktaları yoktur (@prop:apm-no-attractor). Eliptik noktalar Moser koşulları altında kararlıdır (@rem:apm-elliptic-stability).
 - Bir burulma dönüşümü radyal doğru parçalarını ileri doğru döndürür (@def:apm-twist-map, @fig:apm-twist, @def:apm-standard-map, @fig:apm-standard). Bir üreteç fonksiyon yörüngeleri eylemin kritik noktalarına çevirir (@thm:apm-generating-function). Bu da her tipten periyodik yörünge verir (@alg:apm-standard-map).

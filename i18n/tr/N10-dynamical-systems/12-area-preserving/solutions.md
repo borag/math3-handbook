@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:apm-liouville
-1. $T_K = S_2 \circ S_1$; burada tekme $S_1(\theta, r) = (\theta, r + K\sin\theta)$ ve serbest hareket $S_2(\theta, r) = (\theta + r, r)$ dönüşümleridir. Tersleri $(\theta, r - K\sin\theta)$ ve $(\theta - r, r)$ dönüşümleridir.
+1. $T_K = S_2 \circ S_1$; burada darbe $S_1(\theta, r) = (\theta, r + K\sin\theta)$ ve serbest hareket $S_2(\theta, r) = (\theta + r, r)$ dönüşümleridir. Tersleri $(\theta, r - K\sin\theta)$ ve $(\theta - r, r)$ dönüşümleridir.
 2. Evet, determinantı $1$'dir. Hayır: birim çember $x^2/4 + 4y^2 = 1$ elipsine gider.
 3. O zaman $\beta = 4\pi$ olur ve $P$ birim dönüşümdür.
 :::

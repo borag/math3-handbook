@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sürtünmesiz dönen ve her tam sayı anında bir tekme alan bir rotor, hareketi düzenli olmayan en basit mekanik sistemdir. $\theta$ rotorun açısı ve $r$ bir tekmeden sonraki hızı ise, bir periyot $(\theta, r)$ noktasını $(\theta + r + K \sin\theta, \ r + K \sin\theta)$ noktasına götürür. Burada $K$ tekmelerin şiddetini ölçer. @fig:apm-opening, bu dönüşümün yörüngelerini $K = 0.97$ için gösteriyor.
+Sürtünmesiz dönen ve her tam sayı anında bir darbe alan bir rotor, hareketi düzenli olmayan en basit mekanik sistemdir. $\theta$ rotorun açısı ve $r$ bir darbeden sonraki hızı ise, bir periyot $(\theta, r)$ noktasını $(\theta + r + K \sin\theta, \ r + K \sin\theta)$ noktasına götürür. Burada $K$ darbelerin şiddetini ölçer. @fig:apm-opening, bu dönüşümün yörüngelerini $K = 0.97$ için gösteriyor.
 
 ::: figure fig:apm-opening {fig=n10-apm-opening panels=1 width=1.0}
 $(\theta, r) \mapsto (\theta + r + K\sin\theta, \ r + K\sin\theta)$ dönüşümü, $K = 0.97$ için $[0, 2\pi)^2$ karesinde, iki koordinat da $2\pi$ modülüne göre alınarak. $\theta = 0$ ve $\theta = \pi$ doğruları üzerinden başlatılan, her biri $800$ adımlık $30$ yörüngeden düzenli kalan $18$ tanesi koyu renklidir. Bunlar $(\pi, 0)$ çevresinde kapalı halkalar, ada zincirleri ve kareyi boydan boya geçen birkaç eğri oluşturur. Açık renkli hücreler, $(0.001, 0.001)$ noktasından başlayan $10^5$ adımlık tek bir yörüngenin uğradığı yerlerdir. Vurgulu eğri, $\theta = \pi$ noktasından geçen $377/610$ tipinde bir periyodik yörüngedir. Bu yörünge, dönüşümün noktaları tam turun $(\sqrt5 - 1)/2$ katı kadar döndürdüğü bir eğriye yakındır.

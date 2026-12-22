@@ -6006,11 +6006,11 @@
   term:
     en: kicked rotor
     vi: rôto bị kích
-    tr: darbeli döner
+    tr: darbeli rotor
   forms:
     en: [kicked rotors]
     vi: [các rôto bị kích]
-    tr: [darbeli dönerler]
+    tr: [darbeli rotorlar]
   home: C8/11-perturbation-kam/06-kam-standard-map
   prerequisites: [hamiltonian-function]
 

@@ -1,0 +1,5 @@
+# The labels of figs/C8/c8-cano-energy-error.py in Turkish.
+'explicit Euler': 'açık Euler'
+'symplectic Euler': 'simplektik Euler'
+'Störmer-Verlet': 'Störmer-Verlet'
+'RK4': 'RK4'
