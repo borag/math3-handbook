@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol, kitabın dönüm noktasını test eder: A1'in bir bölümünü, tanımlardan rank-sıfırlık teoremine kadar, math3-lean üslubunda baştan sona biçimselleştirebilirsiniz. Denetimde her bölüm için bir ya da iki soru var, toplam 15 soru. Lean isteyen soruları kitabın sabitlediği sürümdeki Mathlib ile bir projede yapın, ötekileri kalemle çözün. Çoğu kişi için yaklaşık 90 dakika gerekir. Cevaplar @sec:f4-milestone-answers içinde ve her cevap yeniden okunacak kısımları belirtir.
+Bu kontrol, kitabın dönüm noktasını test eder: A1'in bir bölümünü, tanımlardan rank-sıfırlık teoremine kadar, math3-lean üslubunda baştan sona biçimselleştirebilirsiniz. Kontrolde her bölüm için bir ya da iki soru var, toplam 15 soru. Lean isteyen soruları kitabın sabitlediği sürümdeki Mathlib ile bir projede yapın, ötekileri kalemle çözün. Çoğu kişi için yaklaşık 90 dakika gerekir. Cevaplar @sec:f4-milestone-answers içinde ve her cevap yeniden okunacak kısımları belirtir.
 
 ## Dil
 

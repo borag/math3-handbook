@@ -75,7 +75,7 @@ Terim ispatının adımında `congrArg (· + 1) ih` terimi `0 + k + 1 = k + 1` t
 
 ## İki tür eşitlik
 
-Demek ki Lean'de iki eşitlik var. Tanımsal eşitlik, çekirdeğin hesaplamayla karar verdiği bir bağıntıdır. Onu ispatlamazsınız, kullanırsınız, çoğu zaman da görmeden. `a = b` eşitliği ise `Prop` içinde bir tip olan bir önermedir ve ispatları vardır: iki taraf tanımsal olarak eşitse `rfl`, değilse daha uzun bir ispat. Her tanımsal eşitlik önermenin bir ispatını verir ama önermenin her ispatı bir tanımsal eşitlikten gelmez.
+Demek ki Lean'de iki eşitlik var. Tanımsal eşitlik, çekirdeğin hesaplamayla karar verdiği bir bağıntıdır. Onu hiçbir zaman ispatlamazsınız, kullanırsınız, çoğu zaman da görmeden. `a = b` eşitliği ise `Prop` içinde bir tip olan bir önermedir ve ispatları vardır: iki taraf tanımsal olarak eşitse `rfl`, değilse daha uzun bir ispat. Her tanımsal eşitlik önermenin bir ispatını verir ama önermenin, bir tanımsal eşitlikten gelmeyen ispatları da vardır.
 
 Tanımın seçimi çizgiyi kaydırır. Toplama birinci argüman üzerinden özyinelemeyle tanımlanmış olsaydı `0 + n = n` için `rfl` yeterdi, `n + 0 = n` için ise tümevarım gerekirdi. Mathlib, ihtiyaç duyduğu eşitlikleri `Nat.zero_add` ve `Nat.add_zero` gibi lemmalar olarak yazar. Böylece bir ispat, böyle bir seçime bağlı kalmaz. Hesaplamalar için `rfl`, olgular için lemmalar kullanın.
 

@@ -42,7 +42,7 @@ Quotient primitive Quot.lift.{u, v} : {α : Sort u} →
 ## Bir bölüm tipi üzerindeki fonksiyonlar
 
 ::: definition def:sfq-quotient-lift (Bölüme yükseltme) {lean="none: the constant Quotient.lift of Lean core"}
-`s`, `α` üzerinde bir setoid olsun, `f : α → β` olsun ve `h`, `∀ a b, a ≈ b → f a = f b` önermesini ispatlasın. **bölüme yükseltme** (quotient lift) `Quotient.lift f h : Quotient s → β`, her `a` için `Quotient.lift f h ⟦a⟧ = f a` olan dönüşümdür.
+`s`, `α` üzerinde bir setoid olsun, `f : α → β` olsun ve `h`, `∀ a b, a ≈ b → f a = f b` önermesini ispatlasın. O zaman **bölüme yükseltme** (quotient lift) `Quotient.lift f h : Quotient s → β`, her `a` için `Quotient.lift f h ⟦a⟧ = f a` olan dönüşümdür.
 :::
 
 `h` ispatı, `f` fonksiyonunun sınıflar üzerinde iyi tanımlı olması koşuludur. Lean dönüşümü vermeden önce bunu ister. Bu yüzden bir bölüm tipi üzerinde iyi tanımlı olmayan bir fonksiyon hiç yazılamaz. @fig:sfq-quotient-lift dönüşümlerin üçgenini gösteriyor.
@@ -89,7 +89,7 @@ def F4.Mod.mk (n : ℤ) (a : ℤ) : F4.Mod n := Quotient.mk (F4.modRel n) a
 `iseqv` ispatı yansıma, simetri ve geçişkenliği verir. Her biri `=` bağıntısının aynı özelliğinden gelir. @fig:sfq-zmod, $n = 5$ için sınıfları çiziyor.
 
 ::: figure fig:sfq-zmod {fig=f4-sfq-zmod width=0.6}
-$-5$ ile $9$ arasındaki tam sayılar, her beş sayıda bir kez dönen bir sarmal üzerinde. Aynı ışın üzerindeki sayıların 5 modülünde kalanı aynıdır. Bu yüzden her ışın `F4.modRel 5` bağıntısının bir sınıfıdır. `⟦2⟧` sınıfı $-3$, $2$ ve $7$'yi içerir.
+$-5$'ten $9$'a kadar olan tam sayılar, her beş sayıda bir kez dönen bir sarmal üzerinde. Aynı ışın üzerindeki sayıların 5 modülünde kalanı aynıdır. Bu yüzden her ışın `F4.modRel 5` bağıntısının bir sınıfıdır. `⟦2⟧` sınıfı $-3$, $2$ ve $7$'yi içerir.
 :::
 
 Bir sınıfın negatifi, negatifin sınıfıdır. `fun a => F4.Mod.mk n (-a)` fonksiyonunu yükseltmek için, denk sayıların negatiflerinin de denk olduğunu ispatlayın:
@@ -107,7 +107,7 @@ example (n a : ℤ) : F4.Mod.neg (F4.Mod.mk n a) = F4.Mod.mk n (-a) := rfl
 
 `apply Quotient.sound` işleminden sonra hedef `-a ≈ -b` olur, yani `-a % n = -b % n`. Bu, `Int.ModEq` tanımına göre `Int.ModEq n (-a) (-b)` önermesidir. Bu yüzden `Int.ModEq.neg` lemması onu kapatır. İlk örnek `Quotient.sound` ister, çünkü `⟦-2⟧` ile `⟦3⟧` yalnızca bağıntı yoluyla eşittir. İkincisi `rfl` ile sağlanır: yükseltme bir sınıf üzerinde hesaplanır. Toplama gibi iki sınıfın fonksiyonu için Lean'de `Quotient.lift₂` vardır ve @exr:sfq-mod-add bunu ister.
 
-Her fonksiyon iyi tanımlı değildir. `ℤ` üzerindeki `fun a => a` dönüşümü sınıflar üzerinde sabit değildir ve `Quotient.lift` için gereken ispat, yanlış olan `a % n = b % n → a = b` önermesinin ispatı olurdu. Bu, F1'in @ex:rel-not-well-defined örneğindeki durumdur. Her sınıftan bir eleman seçen bir dönüşüm, sınıfın bütün üyeleri için aynı elemanı seçmelidir. `fun a => a % n` kalan fonksiyonu bunu yapar ve yükseltilir.
+İyi tanımlı olmayan fonksiyonlar da vardır. `ℤ` üzerindeki `fun a => a` dönüşümü sınıflar üzerinde sabit değildir ve `Quotient.lift` için gereken ispat, yanlış olan `a % n = b % n → a = b` önermesinin ispatı olurdu. Bu, F1'in @ex:rel-not-well-defined örneğindeki durumdur. Her sınıftan bir eleman seçen bir dönüşüm, sınıfın bütün üyeleri için aynı elemanı seçmelidir. `fun a => a % n` kalan fonksiyonu bunu yapar ve yükseltilir.
 
 Mathlib, $n$ modülünde tam sayıları bu yolla tanımlamaz. `ZMod n` tipini durumlara ayırarak tanımlar:
 
@@ -158,7 +158,7 @@ def F4.Q : Type := Quotient F4.fracRel
 Geçişkenlik ispatı F1'deki ispattır: çarpın, birleştirin ve sıfırdan farklı `q.den` ifadesini `mul_right_cancel₀` ile sadeleştirin. “Birleştirin” adımı tek bir `linear_combination` ile yapılır (Kısım 7.3). @fig:sfq-rationals sınıfları doğrular olarak gösteriyor.
 
 ::: figure fig:sfq-rationals {fig=f4-sfq-rationals width=0.6}
-`F4.Frac` tipinin `⟨a, b, _⟩` ikilileri, $(b, a)$ noktalarında çizilmiştir. İki ikilinin noktaları orijinden geçen bir doğru üzerindeyse `F4.fracRel` ile bağıntılıdır. Bu yüzden her doğru `F4.Q` tipinin bir sınıfıdır. $1/2$, $2$ ve $-1$ sınıflarının doğruları çizilmiştir. Hiçbir ikili kesikli dikey eksen üzerinde değildir, çünkü `den_ne` $b = 0$ durumunu dışarıda bırakır.
+`F4.Frac` tipinin `⟨a, b, _⟩` ikilileri, $(b, a)$ noktalarında çizilmiştir. İki ikilinin noktaları orijinden geçen bir doğru üzerindeyse `F4.fracRel` ile bağıntılıdır. Bu yüzden her doğru `F4.Q` tipinin bir sınıfıdır. $1/2$, $2$ ve $-1$ sınıflarının doğruları çizilmiştir. Hiçbir ikili kesikli düşey eksen üzerinde değildir, çünkü `den_ne` $b = 0$ durumunu dışarıda bırakır.
 :::
 
 Bir kesrin Mathlib'deki rasyonel sayı olarak değeri iyi tanımlıdır ve ispat paydaları yok eder:

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-`tamnd/math3-lean` deposu, adı `Math3` olan tek bir Lake paketidir [@math3lean2026]. Bu bölüm, kitabın bu basımının sabitlediği commit'i kullanır: v0.2.8 etiketi, Lean ve Mathlib v4.36.0 ile.
+`tamnd/math3-lean` deposu, adı `Math3` olan tek bir Lake paketidir [@math3lean2026]. Bu bölüm, kitabın bu baskısının sabitlediği commit'i kullanır: v0.2.8 etiketi, Lean ve Mathlib v4.36.0 ile.
 
 ## Kütüphaneler
 
-Bir Lake paketi dosyalarını kütüphanelere böler. `lakefile.toml` dosyası bunları sıralar. İşte A1 kütüphanesi ve alıştırmaların kütüphanesiyle birlikte başlangıcı.
+Bir Lake paketi dosyalarını kütüphanelere böler. `lakefile.toml` dosyası bunları listeler. İşte A1 kütüphanesi ve alıştırmaların kütüphanesiyle birlikte başlangıcı.
 
 ```toml
 name = "Math3"

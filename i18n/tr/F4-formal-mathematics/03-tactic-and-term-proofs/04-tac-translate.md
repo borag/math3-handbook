@@ -30,7 +30,7 @@ Try this:
   [apply] exact ⟨hp, hq⟩
 ```
 
-İlk terim @fig:tac-opening ile gösterilen terimdir. İkinci satır, Kısım 3.6'daki `<;>` birleştiricisini kullanır: `constructor` taktiğinin oluşturduğu her hedefte `assumption` çalıştırır. `assumption` taktiğinin yaptığı arama terimde iz bırakmaz, terim `⟨hp, hq⟩` çiftidir. Editörde öneriye tıklarsanız `show_term` satırının yerine `exact ⟨hp, hq⟩` gelir.
+İlk terim @fig:tac-opening ile gösterilen terimdir. İkinci satır, Kısım 3.6'daki `<;>` birleştiricisini kullanır: `constructor` taktiğinin oluşturduğu her hedefte `assumption` çalıştırır. `assumption` taktiğinin yaptığı arama terimde iz bırakmaz, terim `⟨hp, hq⟩` ikilisidir. Editörde öneriye tıklarsanız `show_term` satırının yerine `exact ⟨hp, hq⟩` gelir.
 
 Demek ki bir taktik ispatının terimi, aramasından çok daha kısa, kaynağından ise çok daha uzun olabilir. `rw` taktiğinin terimi `Eq.mpr` ve `congrArg` kullanır, bunları Kısım 3.5 açıklar. Bir taktiğin ne yaptığını öğrenmek için bu gibi terimleri okuyun ama onları dosyaya yapıştırmayın: taktik daha açık bir kaynaktır.
 

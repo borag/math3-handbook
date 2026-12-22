@@ -62,7 +62,7 @@ example (x y : ℤ) (h1 : 2 * x + 3 * y = 7) (h2 : x - y = 1) : x = 2 := by omeg
 example (x : ℤ) (h : 3 * x = 5) : False := by omega
 ```
 
-Son hedef, $x = 5/3$ olan `ℚ` üzerinde yanlıştır ama `ℤ` üzerinde doğrudur ve `omega` farkı bilir. `ℕ` içindeki bir `b - a` çıkarması için `omega`, $a \le b$ ve $b < a$ durumlarına ayrılır; bu durumlarda `b - a`, $b - a$ ya da $0$ olur.
+Son hedef `ℚ` üzerinde yanlıştır, çünkü orada $x = 5/3$ alınabilir; ama `ℤ` üzerinde doğrudur ve `omega` farkı bilir. `ℕ` içindeki bir `b - a` çıkarması için `omega`, $a \le b$ ve $b < a$ durumlarına ayrılır; bu durumlarda `b - a`, $b - a$ ya da $0$ olur.
 
 `omega` başarısız olduğunda, okuyabildiği hipotezleri sağlayan ama hedefi sağlamayan değişken değerlerini yazdırır. İki değişkenin her çarpımı ya da doğrusal olmayan her terim, `omega` için bir atomdur: hakkında hiçbir şey bilmediği yeni bir değişkendir. Burada `a * b`'yi böyle bir atom olarak okur:
 
@@ -87,7 +87,7 @@ Presburger bunu 1929'da niceleyicileri teker teker yok ederek ispatladı [@presb
 
 ## Zorlamalar
 
-`n : ℕ` sayısı ile `(n : ℤ)` sayısı farklı terimlerdir. İkincisi, `n`'nin `ℤ`'ye zorlamasıdır ve hedef gösteriminde `↑n` diye yazılır. Bir ispat çoğu zaman `ℕ`, `ℤ`, `ℚ` ve `ℝ` arasında gider gelir ve zorlamalar öteki taktiklerin önüne çıkar. `push_cast` taktiği, zorlamaları `Nat.cast_add` gibi lemmalarla içe doğru taşır; böylece zorlama değişkenlerin üzerinde durur:
+`n : ℕ` sayısı ile `(n : ℤ)` sayısı farklı terimlerdir. İkincisi, `n`'nin `ℤ`'ye zorlamasıdır ve hedef gösteriminde `↑n` diye yazılır. Bir ispat çoğu zaman `ℕ`, `ℤ`, `ℚ` ve `ℝ` arasında gider gelir ve zorlamalar öteki taktiklerin işini zorlaştırır. `push_cast` taktiği, zorlamaları `Nat.cast_add` gibi lemmalarla içe doğru taşır; böylece zorlama değişkenlerin üzerinde durur:
 
 ```lean
 example (n : ℕ) : ((n + 1 : ℕ) : ℤ) = (n : ℤ) + 1 := by push_cast; ring

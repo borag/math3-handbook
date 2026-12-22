@@ -92,7 +92,7 @@ theorem F4.sum_id (n : ℕ) : 2 * ∑ i ∈ Finset.range (n + 1), i = n * (n + 1
 @fig:tac-goal-tree hedefleri gösteriyor. `succ` durumunda `Finset.sum_range_succ` son terimi toplamdan çıkarır, `mul_add` $2$ çarpanını iki parçaya dağıtır ve `ih`, $2 \sum_{i=0}^{k} i$ ifadesini $k(k + 1)$ ile değiştirir. Geriye kalan hedef bir polinom özdeşliğidir ve `ring` onu ispatlar.
 
 ::: figure fig:tac-goal-tree {fig=f4-tac-goal-tree width=1.0}
-`F4.sum_id` ispatının hedefleri; `Finset.range` burada `range` olarak yazılmıştır. `induction` taktiği hedefi `zero` ve `succ` durumlarına ayırır ve `succ` durumunda `ih` hipotezi vardır. Her yol, hedefi kalmayan bir kutuda biter. İspat metni, bu ağacın taktiklerini soldan sağa bir gezinti sırasıyla sıralar.
+`F4.sum_id` ispatının hedefleri; `Finset.range` burada `range` olarak yazılmıştır. `induction` taktiği hedefi `zero` ve `succ` durumlarına ayırır ve `succ` durumunda `ih` hipotezi vardır. Her yol, hedefi kalmayan bir kutuda biter. İspat metni, bu ağacın taktiklerini soldan sağa bir gezinti sırasıyla listeler.
 :::
 
 ## Daha uzun bir ispat
@@ -110,7 +110,7 @@ theorem F4.even_of_sq_even (n : ℤ) (h : Even (n ^ 2)) : Even n := by
   exact hsq h
 ```
 
-İspat, kâğıt üzerindeki ispatın biçimindedir. $n$ çift olmasın. O zaman $n$ tektir, yani $n = 2k + 1$. `obtain` içindeki `rfl` örüntüsü her yerde $n$'nin yerine $2k + 1$ koyar, böylece `h`, $(2k + 1)^2$ hakkında bir önerme olur. Sonra $(2k + 1)^2 = 2(2k^2 + 2k) + 1$ tektir, yani çift değildir. Bu, `h` ile çelişir.
+İspat, kâğıt üzerindeki ispatın biçimindedir. $n$ çift olmasın. O zaman $n$ tek sayıdır, yani $n = 2k + 1$. `obtain` içindeki `rfl` örüntüsü her yerde $n$'nin yerine $2k + 1$ koyar, böylece `h`, $(2k + 1)^2$ hakkında bir önerme olur. Sonra $(2k + 1)^2 = 2(2k^2 + 2k) + 1$ tek sayıdır, yani çift değildir. Bu, `h` ile çelişir.
 
 Her `have`, bir olguyu adı ve tipiyle belirtir. Böylece okuyucu infoview olmadan ispatı izleyebilir. `hsq` ispatı onun altında girintilidir ve okuyucu onu atlayabilir.
 

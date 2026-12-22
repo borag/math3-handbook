@@ -200,7 +200,7 @@ example (n : ℕ) : F4.f n = n := by simp [F4.f_eq, F4.g]
 :::
 
 ::: solution exr:auto-omega-linarith
-`omega` üç hedefi de ispatlar. `linarith` (a) ve (b) hedeflerinde, $b \le a$ hipoteziyle bile başarısız olur: ona göre `a - b` bir atomdur, $a$ ve $b$ ile ilişkisi olmayan yeni bir değişkendir. `omega`, `ℕ` çıkarmasının kuralını bilir: $b \le a$ durumuna, yani $a - b$ olağan fark olduğunda, ve $a < b$ durumuna, yani $a - b = 0$ olduğunda ayrılır. `ℝ` üzerinde `linarith`, $(a - b) + b = a$ hedefini hemen ispatlar. (b) için lemma `Nat.sub_add_cancel`'dır.
+`omega` üç hedefi de ispatlar. `linarith` (a) ve (b) hedeflerinde, $b \le a$ hipoteziyle bile başarısız olur: ona göre `a - b` bir atomdur, $a$ ve $b$ ile ilişkisi olmayan yeni bir değişkendir. `omega`, `ℕ` çıkarmasının kuralını bilir: $a - b$'nin olağan fark olduğu $b \le a$ durumuna ve $a - b = 0$ olan $a < b$ durumuna ayrılır. `ℝ` üzerinde `linarith`, $(a - b) + b = a$ hedefini hemen ispatlar. (b) için lemma `Nat.sub_add_cancel`'dır.
 
 ```lean
 example (a b : ℕ) : a ≤ a - b + b := by omega
@@ -236,7 +236,7 @@ $k = 3$ için $3, 6, 10, 15, 21, 28$ sayımlarını ve $3, 9, 27, 81, 243, 729$ 
 
 $k$ değişkenli $n$. dereceden bir tek terimli, $e_1 + \dots + e_k = n$ ve $e_i \ge 0$ olan bir üs listesidir. Bir sıraya $n$ yıldız ve $k - 1$ çubuk yazın; ilk çubuktan önceki yıldızlar $e_1$'i, ilk iki çubuk arasındaki yıldızlar $e_2$'yi verir, böyle sürer. Bu bir eşlemedir ve böyle $\binom{n + k - 1}{k - 1}$ sıra vardır. Toplam için her değişkeni $1$ alın: kuvvet $k^n$ olur ve her tek terimli kendi katsayısına dönüşür.
 
-$(a + b + c)^n$ için sayı $(n + 1)(n + 2)/2$'dir ve bu sayı $n = 2$ ile $n = 16$ arasında 6'dan 153'e büyür, katsayılar ise $3^n$ gibi büyür. `ring` iki tarafın da normal biçimini kurar, bu yüzden süresi ikisiyle birlikte, sayıdan daha hızlı büyür: @fig:auto-timing içinde yaklaşık 70 katı kadar büyür.
+$(a + b + c)^n$ için sayı $(n + 1)(n + 2)/2$'dir ve bu sayı $n = 2$ ile $n = 16$ arasında 6'dan 153'e büyür, katsayılar ise $3^n$ gibi büyür. `ring` iki tarafın da normal biçimini kurar, bu yüzden süresi ikisiyle birlikte, sayıdan daha hızlı büyür: @fig:auto-timing içinde yaklaşık 70 katına çıkar.
 :::
 
 ::: solution exr:auto-fm-compute
@@ -343,5 +343,5 @@ Terimler $a, f(a), f^2(a), f^3(a), f^4(a), f^5(a)$'dir ve başlangıçta her bir
 4. $f^5(a) = a$ hipotezi $\{a, f^2(a), f^3(a), f^5(a)\}$ sınıfını oluşturur.
 5. Kongrüans: $f^2(a)$ ve $a$ aynı sınıftadır, bu yüzden $f^3(a)$ ve $f(a)$ da öyledir. Artık altı terimin hepsi tek sınıftadır, yani $f(a) = a$.
 
-Sağlamlık: adımlar üzerinde tümevarımla, bir sınıfın herhangi iki teriminin hipotezlerle ve dört kuralla eşit olduğunu ispatlarız. Başlangıçta her sınıfın bir terimi vardır ve $t = t$ yansımayla geçerlidir. Bir $s = t$ hipoteziyle yapılan birleştirme, $s$'nin sınıfıyla $t$'nin sınıfını oluşturur. İlk sınıftan $u$ ve ikinci sınıftan $v$ için tümevarımla $u = s$ ve $t = v$ geçerlidir ve $u = v$ geçişkenlikle çıkar. Kongrüansla yapılan birleştirme, $f(s)$ ve $f(t)$ sınıflarını birleştirir, burada $s = t$ tümevarımla geçerlidir; kongrüans $f(s) = f(t)$ verir ve gerisi öncekiyle aynıdır. Simetri, denklemleri öbür yönde verir.
+Sağlamlık: adımlar üzerinde tümevarımla, bir sınıfın herhangi iki teriminin hipotezlerle ve dört kuralla eşit olduğunu ispatlarız. Başlangıçta her sınıfın bir terimi vardır ve $t = t$ yansımayla geçerlidir. Bir $s = t$ hipoteziyle yapılan birleştirme, $s$'nin sınıfıyla $t$'nin sınıfını birleştirir. İlk sınıftan $u$ ve ikinci sınıftan $v$ için tümevarımla $u = s$ ve $t = v$ geçerlidir ve $u = v$ geçişkenlikle çıkar. Kongrüansla yapılan birleştirme, $f(s)$'nin ve $f(t)$'nin sınıflarını birleştirir, burada $s = t$ tümevarımla geçerlidir; kongrüans $f(s) = f(t)$ verir ve gerisi öncekiyle aynıdır. Simetri, denklemleri öbür yönde verir.
 :::

@@ -14,7 +14,7 @@ A1, Bölüm 5'in bir biçimselleştirmesi başlı başına bir projedir. Merkez�
 
 Bedeli, adları öğrenmek zorunda olmamızdır. Bölümü dört ad taşır.
 
-- `Module.Basis ι K V`, `V` uzayının `ι` tipiyle indekslenen tabanlarının tipidir. Bir `b` tabanı `ι`'dan `V`'ye bir fonksiyondur, yani `b i` bir vektördür. `repr` alanı, bir vektörün tabandaki koordinatlarını verir.
+- `Module.Basis ι K V`, `V` uzayının `ι` tipiyle indislenen tabanlarının tipidir. Bir `b` tabanı `ι`'dan `V`'ye bir fonksiyondur, yani `b i` bir vektördür. `repr` alanı, bir vektörün tabandaki koordinatlarını verir.
 - `FiniteDimensional K V` bir sınıftır ve `V`'nin sonlu bir germe kümesi olduğunu söyler.
 - `Module.finrank K V : ℕ`, `V` sonlu boyutluysa `V`'nin boyutudur, değilse `0`'dır. @pit:fla-missing-hypothesis bu anlamsız değerin tehlikesini göstermişti.
 - `Submodule K V`, Kısım 9.3'teki gibi alt uzayların tipidir. Kısım 8.5'in açıkladığı gibi bir `S` alt uzayı `↥S` tipine dönüşür ve `Module.finrank K S` onun boyutudur.
@@ -62,7 +62,7 @@ A1'deki rank-sıfırlık teoreminin ispatı, çekirdeğin bir $\mathbf{k}_1, \do
 Kısım 9.3'teki `T3` dönüşümü için bir tabanın genişletilmesi. Çekirdek, $\mathbf{k}_1 = (1, -1, 0)$ ve $\mathbf{k}_2 = (0, 0, 1)$ tabanına sahip $x + y = 0$ düzlemidir. Yeni $\mathbf{v}_1 = (1, 0, 0)$ vektörü düzlemin dışındadır ve üç vektör $\mathbb{R}^3$ için bir taban oluşturur. $\mathbf{v}_1$ ile gerilen $C$ doğrusu düzlemle yalnızca $\mathbf{0}$'da kesişir ve düzlem ile doğru birlikte $\mathbb{R}^3$'ü gerer.
 :::
 
-Yeni vektörler bir $C$ alt uzayını, yani resimdeki doğruyu gerer. Bu alt uzayın iki özelliği vardır: $C$ çekirdekle yalnızca $\mathbf{0}$'da kesişir ve çekirdek ile $C$ birlikte $V$'yi gerer. Böyle bir alt uzaya çekirdeğin bir tümleyeni denir. Lean'de $\mathbf{v}_j$ vektörleriyle çalışmaktansa $C$ alt uzayıyla çalışmak çoğu zaman daha kolaydır, çünkü bir alt uzay indeks taşımaz. Mathlib bir tümleyenin varlığını şöyle ifade eder.
+Yeni vektörler bir $C$ alt uzayını, yani resimdeki doğruyu gerer. Bu alt uzayın iki özelliği vardır: $C$ çekirdekle yalnızca $\mathbf{0}$'da kesişir ve çekirdek ile $C$ birlikte $V$'yi gerer. Böyle bir alt uzaya çekirdeğin bir tümleyeni denir. Lean'de $\mathbf{v}_j$ vektörleriyle çalışmaktansa $C$ alt uzayıyla çalışmak çoğu zaman daha kolaydır, çünkü bir alt uzay indis taşımaz. Mathlib bir tümleyenin varlığını şöyle ifade eder.
 
 ```lean
 #check @Submodule.exists_isCompl

@@ -20,11 +20,11 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir lemmanın adını tahmin etmek ve tahmini `#check`, üzerine gelme ve otomatik tamamlama ile kontrol etmek;
 - `exact?`, `apply?` ve `rw?` taktiklerini kullanmak, çıktılarını okumak ve neyi aradıklarını söylemek;
-- `exact?` taktiğinin bulduğu bir ispatın, sizin yazdığınız bir ispat kadar güvenli olduğunu açıklamak;
+- `exact?` taktiğinin bulduğu bir ispatın neden sizin yazdığınız bir ispat kadar güvenli olduğunu açıklamak;
 - Loogle sorgularını sabite, ada, kalıba ve sonuca göre yazmak;
 - sözcüklerle aramak ve cevabı belgelerde ve kaynak kodda kontrol etmek;
 - eksik bir olguyu ispatlamak, ona genel biçimini ve Mathlib'in vereceği adı vermek.
 
 ## Ön koşullar
 
-Bu kitabın Bölüm 1 ile 5 arasına, en çok da Kısım 5.5'teki adlandırma kurallarına ve Kısım 5.2'deki düzene ihtiyacınız var. F1'in @sec:finding-lemmas kısmı `exact?` ve belgeleri ilk kez tanıttı, Kısım 3.4 de `exact?` ile `apply?` taktiklerini kullandı; bu bölüm daha da ileri gider. Kısım 6.6'daki çözümlü örnek N1'den gelir: @exr:elem-exp-inequalities alıştırmasındaki $\ln(1 + x) < x$ eşitsizliği.
+Bu kitabın Bölüm 1-5'ine, en çok da Kısım 5.5'teki adlandırma kurallarına ve Kısım 5.2'deki düzene ihtiyacınız var. F1'in @sec:finding-lemmas kısmı `exact?` ve belgeleri ilk kez tanıttı, Kısım 3.4 de `exact?` ile `apply?` taktiklerini kullandı; bu bölüm daha da ileri gider. Kısım 6.6'daki çözümlü örnek N1'den gelir: @exr:elem-exp-inequalities alıştırmasındaki $\ln(1 + x) < x$ eşitsizliği.

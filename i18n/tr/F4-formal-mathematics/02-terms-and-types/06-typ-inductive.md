@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Kurucular
 
-F1, @sec:numbers-in-lean doğal sayıların bir kopyasını iki satırla yaptı: biri `zero` için, biri `succ` için. Her satır, yeni tipten bir terimi kurmanın bir yolunu adlandırır. Aynı biçim, sonlu sayıdaki her yol listesi için çalışır.
+F1, @sec:numbers-in-lean doğal sayıların bir kopyasını iki satırla yaptı: biri `zero` için, biri `succ` için. Her satır, yeni tipten bir terimi kurmanın bir yolunu adlandırır. Aynı biçim, sonlu her yol listesi için çalışır.
 
 ```lean
 namespace F4
@@ -33,7 +33,7 @@ F4.Day.mon
 ```
 
 ::: definition def:typ-inductive-type (Tümevarımsal tip) {lean="none: a form of definition of the type theory, not one declaration"}
-Bir $T$ **tümevarımsal tip** (inductive type), **kurucu**lar (constructor) denen sonlu bir listeyle verilir. Her kurucu, tipi $T$ ile biten bir fonksiyondur ve argümanları $T$'nin kendisinden terimler olabilir. $T$'nin terimleri, kurucuların sonlu sayıda uygulanmasıyla kurulan terimlerdir. Farklı kurucularla kurulan terimler farklıdır ve her kurucu birebirdir.
+Bir $T$ **tümevarımsal tip**i (inductive type), **kurucu**lardan (constructor) oluşan sonlu bir listeyle verilir. Her kurucu, tipi $T$ ile biten bir fonksiyondur ve argümanları $T$'nin kendisinden terimler olabilir. $T$'nin terimleri, kurucuların sonlu sayıda uygulanmasıyla kurulan terimlerdir. Farklı kurucularla kurulan terimler farklıdır ve her kurucu birebirdir.
 :::
 
 `Day` tipinin argümansız yedi kurucusu vardır. Lean'in `Bool` tipi de aynıdır, yalnızca iki kurucusu vardır: `false` ve `true`. Doğal sayıların ise tanımlanan tipten bir argüman alan bir kurucusu vardır: `Nat.succ` bir doğal sayı alır ve bir doğal sayı verir. `#print` komutu tanımı gösterir.
@@ -161,10 +161,10 @@ Bu, kuralları açıklar. `a ∨ b` ispatı iki kurucudan biriyle kurulmuştur, 
 
 Tek kurucusu olan bir tip bir *yapıdır*. Argümanları onun alanlarıdır ve Lean her alana bir ad ve bir izdüşüm verir; `And` için `h.1` ve `h.2` gibi. Bölüm 4 cebirin yapılarını bu biçimde kurar.
 
-Tümevarımsal bir tip, terimlerle indekslenen bir tip ailesi de olabilir. `ℕ` üzerindeki `m ≤ n` sıralaması, iki kurucusu olan `Nat.le m n` ailesidir: `n ≤ n` ve `n ≤ m` ifadesinden `n ≤ m + 1` ifadesine geçiş. @exr:typ-even çift sayıları bu biçimde tanımlar.
+Tümevarımsal bir tip, terimlerle indekslenen bir tip ailesi de olabilir. `ℕ` üzerindeki `m ≤ n` sıralaması, iki kurucusu olan `Nat.le m n` ailesidir: biri `n ≤ n` verir, öteki `n ≤ m` ifadesinden `n ≤ m + 1` ifadesine geçer. @exr:typ-even çift sayıları bu biçimde tanımlar.
 
 ::: check chk:typ-inductive
 1. Hiçbiri argüman almayan `a`, `b` ve `c` kurucularına sahip tümevarımsal bir tipin kaç terimi vardır?
-2. `Option Bool` tipinin kurucularını yazın ve bütün terimlerini sıralayın.
+2. `Option Bool` tipinin kurucularını yazın ve bütün terimlerini listeleyin.
 3. `False` tipinden çıkan bir fonksiyon neden hiç durum olmadan tanımlanabilir?
 :::

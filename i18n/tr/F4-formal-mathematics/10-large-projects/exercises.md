@@ -29,7 +29,7 @@ Bölüm 9 için üç blueprint düğümünü `leanblueprint` LaTeX biçiminde ya
 :::
 
 ::: exercise exr:blue-orders {level=2}
-Bir blueprint'te $a, b, c, d, e$ olmak üzere beş düğüm var. $b$ düğümü $a$'yı, $c$ düğümü $a$'yı, $d$ düğümü $b$ ve $c$'yi kullanıyor, $e$ ise hiçbir şeyi kullanmıyor. Kaç topolojik sırası vardır? $e$ ile başlayanları sıralayın.
+Bir blueprint'te $a, b, c, d, e$ olmak üzere beş düğüm var. $b$ düğümü $a$'yı, $c$ düğümü $a$'yı, $d$ düğümü $b$ ve $c$'yi kullanıyor, $e$ ise hiçbir şeyi kullanmıyor. Kaç topolojik sırası vardır? $e$ ile başlayanları listeleyin.
 :::
 
 ::: exercise exr:blue-workers-bound {level=2}

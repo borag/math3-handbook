@@ -28,7 +28,7 @@ Bu okumaya Curry-Howard karşılığı da denir. Curry bunu 1930'larda koşullu 
 
 ## Bağlaçlar
 
-Her bağlaç bir tiptir. Onun bir terimini kurmak için kurallar (*giriş*) ve bir terimini kullanmak için kurallar (*eleme*) vardır. @fig:typ-connectives-table bunları sıralar.
+Her bağlaç bir tiptir. Onun bir terimini kurmak için kurallar (*giriş*) ve bir terimini kullanmak için kurallar (*eleme*) vardır. @fig:typ-connectives-table bunları listeler.
 
 ::: figure fig:typ-connectives-table {fig=f4-typ-connectives-table width=1.0}
 Tip olarak bağlaçlar. Tablo her bağlaç için Lean biçimini, onu ispatlayan bir terimi (giriş) ve onun bir ispatını kullanmanın bir yolunu (eleme) verir. Koşullu önerme ve `∀` fonksiyon tipleridir, `∧` ise ikililerin tipidir. `∨` tipinin iki kurucusu vardır ve `False` tipinin hiç terimi yoktur. `¬p` tipi `p → False`'tur, `∃` ise bir tanık ile bir ispattan oluşan ikililerin tipidir.

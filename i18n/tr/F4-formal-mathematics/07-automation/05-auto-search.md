@@ -52,7 +52,7 @@ Aesop, küçük bir adımın yardımcı olduğu yerde başarısız olabilir. `h 
 
 ## grind
 
-`grind` taktiği, hipotezlerdeki olguları ve hedefin değillemesini toplar ve bir çelişki arar. Merkezinde kongrüans kapanışı (congruence closure) vardır [@nelson1980]. Terimleri, birbirine eşit olduğu bilinen terim sınıflarında tutar ve sınıfları iki kuralla birleştirir. $s = t$ hipotezi, $s$ ve $t$ sınıflarını birleştirir. $s$ ve $t$ aynı sınıftaysa $f(s)$ ve $f(t)$ de aynı sınıftadır. İşte bir örnek:
+`grind` taktiği, hipotezlerdeki olguları ve hedefin değillemesini toplar ve bir çelişki arar. Merkezinde kongrüans kapanışı (congruence closure) vardır [@nelson1980]. Terimleri, birbirine eşit olduğu bilinen terimlerden oluşan sınıflarda tutar ve sınıfları iki kuralla birleştirir. $s = t$ hipotezi, $s$'nin ve $t$'nin sınıflarını birleştirir. $s$ ve $t$ aynı sınıftaysa $f(s)$ ve $f(t)$ de aynı sınıftadır. İşte bir örnek:
 
 ```lean
 example (f : ℕ → ℕ) (a b c : ℕ) (h1 : f a = b) (h2 : f b = c) (h3 : a = b) :

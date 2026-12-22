@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - `s : Set α` biçimindeki bir küme, `α` tipi üzerinde bir yüklemdir (@def:sfq-set-as-predicate) ve `x ∈ s`, bu yüklemin `x` noktasındaki değeridir. Küme özdeşliklerini önce `ext` ile, sonra `rintro` ve adsız kurucularla ya da `simp` ve `tauto` ile ispatlayın.
-- `f '' s` görüntüsü ve `f ⁻¹' t` ters görüntüsü, `∃` ile ve `f x` elemanının üyeliğiyle tanımlanan kümelerdir. `⟨x, hx, rfl⟩` örüntüsü, bir görüntüdeki üyelikleri hem ayırır hem kurar (@thm:sfq-image-preimage).
+- `f '' s` görüntüsü ve `f ⁻¹' t` ters görüntüsü, `∃` ile ve `f x` elemanının üyeliğiyle tanımlanan kümelerdir. `⟨x, hx, rfl⟩` kalıbı, bir görüntüdeki üyelikleri hem ayırır hem kurar (@thm:sfq-image-preimage).
 - `Function.Injective`, `Function.Surjective` ve `Function.Bijective` birer önermedir. Bir `Equiv` (@def:sfq-equiv) veridir: bir dönüşüm, onun tersi ve iki ispat. Birebir örten bir dönüşüm yalnızca `Classical.choice` ile bir `Equiv` verir (@thm:sfq-bijective-equiv) ve sonuç `noncomputable` olur.
 - Bir `Finset` (@def:sfq-finset), tekrarsız bir çoklu kümedir ve çoklu küme, listelerden kurulan bir bölüm tipidir. Finsetlerle hesap yapılır; toplamlar, büyüklükler ve güvercin yuvası ilkesi (@prop:sfq-pigeonhole) onlar üzerinde işler. `Fintype`, bütün terimlerinden oluşan bir finseti olan bir tiptir ve `Set.Finite` bir önermedir.
 - Bir küme, `↥s` zorlamasıyla bir tipe dönüşür. Bu tipin terimleri, bir değerle üyeliğinin bir ispatından oluşan ikililerdir. Bir küme üzerindeki özellikleri `Set.InjOn` ve `Set.MapsTo` ile ifade edin ve bir tipin gerektiği yerde alt tipi kullanın.

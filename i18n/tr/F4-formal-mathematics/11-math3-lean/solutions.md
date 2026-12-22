@@ -33,17 +33,17 @@ reviewed_by: ""
 :::
 
 ::: answer chk:m3l-book
-1. `Math3.A1.finrank_eq_finrank_ker_add_finrank_range`, `Math3/A1/Ch06LinearMaps.lean` dosyasında, 164 ile 172 arasındaki satırlarda.
+1. `Math3.A1.finrank_eq_finrank_ker_add_finrank_range`, `Math3/A1/Ch06LinearMaps.lean` dosyasında, 164-172 numaralı satırlarda.
 2. Taslağın etiketi yoktur ve `Exercises` içinde etiketsiz bir bildirim `sorryAx` kullanabilir. Çözüm `Solutions` içindedir; orada yalnızca üç standart aksiyoma izin verilir ve çözüm bir etiket de taşır.
-3. A2, N2, D1 ve P1. A2'de 4 önerme dışındakilerin hiçbiri ikisinden biri değildir, N2'de ve D1'de hepsi öyledir, P1'de ise Bölüm 8'den sonraki 90 önerme öyledir.
+3. A2, N2, D1 ve P1. A2'de 4 önerme dışındaki bütün önermelerin, N2'de ve D1'de bütün önermelerin, P1'de ise Bölüm 8'den sonraki 90 önermenin ne bağı ne de gerekçesi vardır.
 :::
 
 ## Alıştırmaların çözümleri
 
 ::: solution exr:m3l-find-ties
-- `thm:cauchy-schwarz`, `Math3.A1.cauchy_schwarz` adlı bildirimdir; `Math3/A1/Ch01Vectors.lean` dosyasında, 181 ile 214 arasındaki satırlardadır, durumu `proved`'dur.
-- `thm:rank-nullity`, `Math3.A1.rank_add_finrank_ker` adlı bildirimdir; `Math3/A1/Ch02Systems.lean` dosyasında, 744 ile 753 arasındaki satırlardadır, durumu `proved`'dur.
-- `def:orthogonal`, `Math3.A1.Orthogonal` adlı bildirimdir; `Math3/A1/Ch01Vectors.lean` dosyasında, 166 ile 169 arasındaki satırlardadır, durumu `stated`'dir.
+- `thm:cauchy-schwarz`, `Math3.A1.cauchy_schwarz` adlı bildirimdir; `Math3/A1/Ch01Vectors.lean` dosyasında, 181-214 numaralı satırlardadır, durumu `proved`'dur.
+- `thm:rank-nullity`, `Math3.A1.rank_add_finrank_ker` adlı bildirimdir; `Math3/A1/Ch02Systems.lean` dosyasında, 744-753 numaralı satırlardadır, durumu `proved`'dur.
+- `def:orthogonal`, `Math3.A1.Orthogonal` adlı bildirimdir; `Math3/A1/Ch01Vectors.lean` dosyasında, 166-169 numaralı satırlardadır, durumu `stated`'dir.
 :::
 
 ::: solution exr:m3l-read-entry
@@ -120,7 +120,7 @@ theorem productEven : ProductEven :=
 2. Geçer: N2, F1'i gerektiren N1'i gerektirir.
 3. Başarısız olur: bir ana kütüphane `Exercises` ya da `Solutions` içe aktarmaz.
 4. Geçer: bir cildin çözümleri aynı cildin alıştırmalarının önermelerini ispatlar, bu yüzden onları içe aktarırlar.
-5. Geçer: Core, Lean, Std, Batteries ve Mathlib'i içe aktarabilir ve `Mathlib.Order.Basic` dar bir modüldür, bütün `Mathlib` değildir.
+5. Geçer: Core kütüphanesi Lean'i, Std'yi, Batteries'i ve Mathlib'i içe aktarabilir ve `Mathlib.Order.Basic` dar bir modüldür, bütün `Mathlib` değildir.
 :::
 
 ::: solution exr:m3l-stated-predicate

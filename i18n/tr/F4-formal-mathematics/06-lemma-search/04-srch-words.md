@@ -32,7 +32,7 @@ Cevaplar, puan sırasıyla, adları içeren `#check` satırları olarak döner. 
 
 Bir web hizmeti, birinin parasını ödediği ve çalışır tuttuğu bir sunucuya bağlıdır. Bu kitabın yazıldığı tarihte LeanSearch'ün web sayfası açılıyordu, ama her arama `Internal Server Error` ile, `#leansearch` komutu da `Could not parse response from LeanSearch server` ile başarısız oluyordu. Sözcüklerle çalışan daha eski bir motor olan Moogle kapandı. `LeanSearchClient` onun desteğini Ekim 2025'te kaldırdı. Üçüncü bir hizmet olan LeanStateSearch hedefin kendisini alır: sözcüksüz `#search` taktiği, o anki hedefi ona gönderir.
 
-Bu yüzden kendi bilgisayarınızda çalışan, Kısım 6.1 ile 6.3 arasındaki yöntemleri öğrenin ve hizmetleri yardımcı olarak kullanın. Sırada gelen belgeler ve kaynak kod ise her zaman oradadır.
+Bu yüzden kendi bilgisayarınızda çalışan, Kısım 6.1-6.3'teki yöntemleri öğrenin ve hizmetleri yardımcı olarak kullanın. Sırada gelen belgeler ve kaynak kod ise her zaman oradadır.
 
 ## Belgeler
 

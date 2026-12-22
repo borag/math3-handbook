@@ -1,12 +1,12 @@
 ---
-title: Lemma yerinde olmadığında
+title: Lemma kütüphanede olmadığında
 source: content/F4-formal-mathematics/06-lemma-search/05-srch-missing.md
 source_hash: "f0899050"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mathlib büyüktür ama her olguyu içermez. Başarısız bir arama, lemmanın orada başka bir biçimde bulunduğu ya da hiç bulunmadığı anlamına gelebilir. Bu kısım ikinci durumu bir örnekle ele alır: olguyu ispatlayın, genelleştirin, ona bir ad verin ve yerine koyun.
+Mathlib büyüktür ama her olguyu içermez. Başarısız bir arama, lemmanın orada başka bir biçimde bulunduğu ya da hiç bulunmadığı anlamına gelebilir. Bu kısım ikinci durumu bir örnekle ele alır: olguyu ispatlayın, genelleştirin, ona bir ad verin ve ait olduğu yere koyun.
 
 ## Eksik bir olgu
 
@@ -63,7 +63,7 @@ Lemmaya Kısım 5.5'in kurallarına göre ad verin. Sonuç `0 < x ^ 2 - x + 1`'d
 
 Sonra adla bir kez daha arayın. Kurallara uyan bir ad, Mathlib'in vereceği addır, bu yüzden `#check sq_sub_self_add_one_pos` daha yeni bir Mathlib'in bunu ekleyip eklemediğini söyler. Sabitlenmiş sürümde `Unknown constant` bildirir.
 
-## Yerine koyun
+## Ait olduğu yere koyun
 
 Kendi projenizde lemmayı, ana dosyanın içe aktardığı bir lemma dosyasına ya da onu kullanan ispatın üstüne koyun. Ona, neyi ifade ettiğini söyleyen bir docstring yazın.
 

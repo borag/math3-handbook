@@ -21,9 +21,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:blue-lte
-1. İspat uzun ve inceydi, çok az kişi onu baştan sona okumuştu ve onun hakkında küçük şüpheleri vardı. Biçimsel bir ispat her adımı, kimsenin okumadığı adımları da kontrol ederdi.
+1. İspat uzun ve inceydi, çok az kişi onu baştan sona okumuştu ve onun hakkında küçük şüpheleri vardı. Biçimsel bir ispat her adımı, başka kimsenin okumadığı adımları da kontrol ederdi.
 2. İspatın en zor kısmını içeriyordu ve yoğunlaştırılmış matematiğin geri kalanı olmadan da yazılıp ispatlanabiliyordu. O bitince ana argüman hakkındaki şüpheler ortadan kalktı.
-3. İşin tam bir biçimsel önermesi olan bir parçası. İnsanlar onun nerede kullanıldığını bilmeden ispatlayabilir, başkaları da ispatlanmadan önce onu kullanabilir.
+3. İşin tam bir biçimsel önermesi olan bir parçası. İnsanlar onun nasıl kullanıldığını bilmeden ispatlayabilir, başkaları da ispatlanmadan önce onu kullanabilir.
 :::
 
 ::: answer chk:blue-pfr

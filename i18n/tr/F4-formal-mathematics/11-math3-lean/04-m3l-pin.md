@@ -30,7 +30,7 @@ lean_toolchain: leanprover/lean4:v4.36.0
 ```
 
 ::: definition def:m3l-toolchain-pin (Araç zinciri sabitlemesi) {lean="none: a set of version numbers in files, not a Lean object"}
-Lean'in tek bir sürümünün ve projenin kullandığı her paketin tek bir commit'inin, projenin dosyalarına yazılmış seçimine o Lean projesinin **araç zinciri sabitlemesi** (toolchain pin) denir. Bu seçimle, projenin bir commit'inin her çekilişi aynı sürümlerle derlenir. Bu kitabın bir baskısının sabitlemesi, `EDITION` içindeki math3-lean commit'i ile math3-lean'in o commit'teki sabitlemesinin birleşimidir.
+Lean'in tek bir sürümünün ve projenin kullandığı her paketin tek bir commit'inin, projenin dosyalarına yazılmış seçimine o Lean projesinin **araç zinciri sabitlemesi** (toolchain pin) denir. Bu seçimle, projenin bir commit'inin her kopyası aynı sürümlerle derlenir. Bu kitabın bir baskısının sabitlemesi, `EDITION` içindeki math3-lean commit'i ile math3-lean'in o commit'teki sabitlemesinin birleşimidir.
 :::
 
 El kitabının `mhb check` aracı, `EDITION` dosyasını `lean/book.json` dosyasındaki `commit`, `toolchain` ve `mathlib` alanlarıyla karşılaştırır ve farklıysa başarısız olur.

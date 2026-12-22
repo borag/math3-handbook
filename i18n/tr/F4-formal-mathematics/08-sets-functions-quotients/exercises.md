@@ -69,11 +69,11 @@ Kısım 8.6'daki tanımlarla `F4.Mod.add` ve `F4.Mod.mul` işlemlerini `Quotient
 :::
 
 ::: exercise exr:sfq-frac-add {level=3 lean=true}
-Kısım 8.6'daki tanımlarla `F4.Q` üzerinde `F4.Q.add` toplamını $\frac{a}{b} + \frac{c}{d} = \frac{ad + cb}{bd}$ kuralıyla tanımlayın ve iyi tanımlı olduğunu ispatlayın. İspatı F1'deki @prop:rat-pair-field-ops önermesinin 1. maddesinin ispatıyla karşılaştırın.
+Kısım 8.6'daki tanımlarla `F4.Q` üzerinde `F4.Q.add` toplama işlemini $\frac{a}{b} + \frac{c}{d} = \frac{ad + cb}{bd}$ kuralıyla tanımlayın ve iyi tanımlı olduğunu ispatlayın. İspatı F1'deki @prop:rat-pair-field-ops önermesinin 1. maddesinin ispatıyla karşılaştırın.
 :::
 
 ::: exercise exr:sfq-pigeonhole {level=3 lean=true}
-(a) `s : Finset ℕ` kümesinin 6 elemanı olsun. `s` içinde `(5 : ℤ) ∣ (x : ℤ) - y` olacak şekilde `x ≠ y` elemanları bulunduğunu ispatlayın. (b) 5 elemanın yetmediğini gösterin: `Finset.range 5` kümesinin farklı iki elemanının 5 modülünde kalanının aynı olmadığını ispatlayın.
+(a) `s : Finset ℕ` kümesinin 6 elemanı olsun. `s` içinde `(5 : ℤ) ∣ (x : ℤ) - y` olacak şekilde `x ≠ y` elemanları bulunduğunu ispatlayın. (b) 5 elemanın yetmediğini gösterin: `Finset.range 5` kümesinin farklı elemanlarından hiçbir ikisinin 5 modülünde aynı kalanı vermediğini ispatlayın.
 :::
 
 ::: exercise exr:sfq-parity-equiv {level=3 lean=true}

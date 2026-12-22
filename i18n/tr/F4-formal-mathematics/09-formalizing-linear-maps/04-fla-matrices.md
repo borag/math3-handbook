@@ -10,7 +10,7 @@ A1, @thm:matrix-of-map içinde her $T \colon K^n \to K^m$ doğrusal dönüşüm�
 
 ## Mathlib'de matrisler
 
-Mathlib'de bir matris, iki indeksin fonksiyonudur.
+Mathlib'de bir matris, iki indisin fonksiyonudur.
 
 ```lean
 #print Matrix
@@ -21,7 +21,7 @@ def Matrix.{u, u', v} : Type u → Type u' → Type v → Type (max u u' v) :=
 fun m n α => m → n → α
 ```
 
-Yani `Matrix (Fin m) (Fin n) K`, `Fin m → Fin n → K` tipidir ve `A i j`, `i` satırı ile `j` sütunundaki elemandır. İndeksler 0'dan başlar. `Kⁿ` içindeki bir vektör, `Fin n → K` fonksiyonudur. Bir matrisle bir vektörün çarpımı `A *ᵥ x` ile yazılır ve onun `i` elemanı, `A i j * x j` terimlerinin `j` üzerinden toplamıdır. `!![1, 2; 3, 4]` gösterimi bir matrisi satır satır yazar, `![1, 0]` ise bir vektör yazar.
+Yani `Matrix (Fin m) (Fin n) K`, `Fin m → Fin n → K` tipidir ve `A i j`, `i` satırı ile `j` sütunundaki elemandır. İndisler 0'dan başlar. `Kⁿ` içindeki bir vektör, `Fin n → K` fonksiyonudur. Bir matrisle bir vektörün çarpımı `A *ᵥ x` ile yazılır ve onun `i` elemanı, `A i j * x j` terimlerinin `j` üzerinden toplamıdır. `!![1, 2; 3, 4]` gösterimi bir matrisi satır satır yazar, `![1, 0]` ise bir vektör yazar.
 
 ```lean
 open Matrix
@@ -59,7 +59,7 @@ def matrixOf (T : (Fin n → K) →ₗ[K] (Fin m → K)) : Matrix (Fin m) (Fin n
 ```
 
 ::: theorem thm:fla-matrix-of-map (Bir dönüşümün matrisi, biçimsel) {lean="none: the theorem matrix_of_map of this chapter, below"}
-Her `T : (Fin n → K) →ₗ[K] (Fin m → K)` için her `x` için `T x = matrixOf T *ᵥ x` olur ve her `x` için `T x = A *ᵥ x` olan her `A` matrisi `matrixOf T` matrisine eşittir. @thm:matrix-of-map teoremini biçimselleştirir.
+Her `T : (Fin n → K) →ₗ[K] (Fin m → K)` için şunlar geçerlidir: her `x` için `T x = matrixOf T *ᵥ x` olur ve her `x` için `T x = A *ᵥ x` olan her `A` matrisi `matrixOf T` matrisine eşittir. @thm:matrix-of-map teoremini biçimselleştirir.
 :::
 
 ```lean

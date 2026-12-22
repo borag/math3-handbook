@@ -112,10 +112,10 @@ func Simulate(g *Graph, k int) [][]string {
 }
 ```
 
-$h$ değeri büyük olan bir düğüm uzun bir iş zincirini başlatır, bu yüzden önce o yapılır. $G$'nin en uzun yolu, çalışan sayısı ne olursa olsun gün sayısı için bir alt sınırdır. @fig:blue-frontier içindeki resim, aritmetiğin temel teoreminin (@thm:fundamental-theorem-arithmetic) ispatının gerek duyduğu F1'in 13 düğümüyle hazırlanmış bir blueprint üzerinde sınırı gösterir. En uzun yolu 7 düğümlüdür. Bir çalışan 13 güne, iki çalışan 8 güne, üç çalışan 7 güne ihtiyaç duyar.
+$h$ değeri büyük olan bir düğüm uzun bir iş zincirini başlatır, bu yüzden önce o yapılır. $G$'nin en uzun yolu, çalışan sayısı ne olursa olsun gün sayısı için bir alt sınırdır. @fig:blue-frontier içindeki resim, aritmetiğin temel teoreminin (@thm:fundamental-theorem-arithmetic) bir blueprint'i üzerinde sınırı gösterir. Bu blueprint, F1'in düğümlerinden teoremin ispatının gerek duyduğu 13 düğümü içerir. En uzun yolu 7 düğümlüdür. Bir çalışan 13 güne, iki çalışan 8 güne, üç çalışan 7 güne ihtiyaç duyar.
 
 ::: figure fig:blue-frontier {fig=f4-blue-frontier width=1.0}
-F1, Bölüm 7 ile 9 arasından, her düğümden onu kullanan düğümlere yaylar çizilmiş, aritmetiğin temel teoreminin bir blueprint'i. Üstte: iki çalışanın iki gününden sonra. Altta: dört günden sonra. Kesikli çizgi sınırdır: solundaki düğümler ispatlanmıştır ve üzerindeki mavi düğümler hazırdır. İş sürdükçe sağa doğru ilerler.
+Aritmetiğin temel teoreminin F1, Bölüm 7-9'dan alınmış bir blueprint'i. Yaylar her düğümden onu kullanan düğümlere gider. Üstte: iki çalışanın iki gününden sonra. Altta: dört günden sonra. Kesikli çizgi sınırdır: solundaki düğümler ispatlanmıştır ve üzerindeki mavi düğümler hazırdır. İş sürdükçe sağa doğru ilerler.
 :::
 
 ::: check chk:blue-blueprint

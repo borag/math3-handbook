@@ -41,7 +41,7 @@ example (x : ℝ) (h : 0 < x) : 0 ≤ x := h.le
 example (a b : ℕ) : a + b = b + a := add_comm a b
 ```
 
-*Başarısız taktik.* Bir taktik işini yapamadığında başarısız olabilir. Burada `rw [h2]` taktiği `b` yerine `3` koymalıdır, ama `a = 3` hedefinde `b` yoktur.
+*Başarısız taktik.* Bir taktik işini yapamadığında başarısız olabilir. Burada `rw [h2]` taktiği `b` yerine `3` koymalıdır, ama `a = 3` amacında `b` yoktur.
 
 İleti taktiğin adını verir, neyi aradığını söyler, sonra başarısızlık noktasındaki hedefin tamamını gösterir.
 
@@ -57,7 +57,7 @@ h2 : b = 3
 ⊢ a = 3
 ```
 
-Hedef çözümü gösterir. Hedefte `a` var ve `h`, `a` terimini `b` yapar. O hâlde önce `h` ile, sonra `h2` ile yeniden yazın.
+Hedef çözümü gösterir. Amaçta `a` var ve `h`, `a` terimini `b` yapar. O hâlde önce `h` ile, sonra `h2` ile yeniden yazın.
 
 ```lean
 example (a b : ℕ) (h : a = b) (h2 : b = 3) : a = 3 := by
@@ -101,7 +101,7 @@ a✝ : y ^ 2 ≤ x ^ 2
 failed
 ```
 
-İleti taktiğin nasıl çalıştığını gösterir. Hedefin değillemesini bir hipotez olarak ekledi ve `False` türetmeye çalıştı. Hançer işaretli `a✝` adı, Lean'in kendi ürettiği ve sizin kullanamayacağınız bir addır. Taktik, iddia yanlış olduğu için başarısız oldu: $x = -3$ ve $y = 1$ bir karşı örnektir, F1'in “eksik durumu”. Otomatik bir taktik başarısız olduğunda, daha iyi bir taktik aramadan önce iddiayı küçük sayılarla deneyin.
+İleti taktiğin nasıl çalıştığını gösterir. Amacın değillemesini bir hipotez olarak ekledi ve `False` türetmeye çalıştı. Hançer işaretli `a✝` adı, Lean'in kendi ürettiği ve sizin kullanamayacağınız bir addır. Taktik, iddia yanlış olduğu için başarısız oldu: $x = -3$ ve $y = 1$ bir karşı örnektir, F1'in “eksik durumu”. Otomatik bir taktik başarısız olduğunda, daha iyi bir taktik aramadan önce iddiayı küçük sayılarla deneyin.
 :::
 
 ## sorry ile boşluk bırakmak
@@ -139,7 +139,7 @@ Bir bildirimin `sorry` içerdiğini varsayın. O zaman Lean dosyayı, o bildirim
 :::
 
 ::: proof
-Lean `sorry` sözcüğünü, beklenen tiple birlikte `sorryAx` sabitinden yapılmış bir terim olarak okur. Bu sabit bir aksiyom olarak bildirilmiştir: her `α` tipi için `α` tipinde bir terim verir. Böylece `sorry` içeren terim doğru tipe sahiptir ve Lean bildirimi kabul eder. Kendi teriminde `sorry` sözcüğünden gelen `sorryAx` bulunan bir bildirimi eklerken Lean uyarıyı verir. `later` kullanan bir bildirim yalnızca `later` adını içerir, bu yüzden uyarı almaz. `#print axioms d` komutu `d` teriminin içindeki sabitleri, sonra onların terimlerindeki sabitleri toplar ve böyle devam eder. Sabitlerin aksiyom olanlarını listeler. `later` teriminde `sorryAx` bulunduğundan, `later` bildirimine ulaşan her bildirimin listesinde `sorryAx` olur.
+Lean `sorry` sözcüğünü, beklenen tiple birlikte `sorryAx` sabitinden yapılmış bir terim olarak okur. Bu sabit bir aksiyom olarak bildirilmiştir: her `α` tipi için `α` tipinde bir terim verir. Böylece `sorry` içeren terim doğru tipe sahiptir ve Lean bildirimi kabul eder. Kendi teriminde `sorry` sözcüğünden gelen `sorryAx` bulunan bir bildirimi eklerken Lean uyarıyı verir. `later` kullanan bir bildirim yalnızca `later` adını içerir, bu yüzden uyarı almaz. `#print axioms d` komutu `d` teriminin içindeki sabitleri, sonra onların terimlerindeki sabitleri toplar ve böyle devam eder. Sabitlerin aksiyom olanlarını listeler. `later` bildiriminin teriminde `sorryAx` bulunduğundan, `later` bildirimine ulaşan her bildirimin listesinde `sorryAx` olur.
 :::
 
 İspat bulunduğunda onu `sorry` yerine koyun. Mathlib'de bu önerme için `Nat.lt_two_pow_self` lemması vardır.

@@ -10,7 +10,7 @@ Bu bölümün her taktiği bir problem sınıfını çözer ve her birinin bir s
 
 ## Hiçbir taktik her şeye karar vermez
 
-Kısım 7.2 ile 7.4 arasındaki sınıflar karar verilebilirdir: değişmeli halkaların denklemleri, sıralı cisimler üzerinde doğrusal aritmetik, Presburger aritmetiği. Çarpmalı aritmetik karar verilebilir değildir, genel olarak birinci mertebeden mantık da değildir. Bu yüzden hiçbir taktik her doğru önermeyi ispatlamaz ve Kısım 7.5'teki arama taktikleri bir yerde durmak zorundadır. Durduklarında önerme yine de doğru olabilir.
+Kısım 7.2-7.4'teki sınıflar karar verilebilirdir: değişmeli halkaların denklemleri, sıralı cisimler üzerinde doğrusal aritmetik, Presburger aritmetiği. Çarpmalı aritmetik karar verilebilir değildir, genel olarak birinci mertebeden mantık da değildir. Bu yüzden hiçbir taktik her doğru önermeyi ispatlamaz ve Kısım 7.5'teki arama taktikleri bir yerde durmak zorundadır. Durduklarında önerme yine de doğru olabilir.
 
 Bir taktik kendi sınıfının içinde de tam olmayabilir. `omega` taktiğinin sabitlenmiş sürümdeki belgesi şöyle der: “It is not yet a full decision procedure (no ‘dark’ or ‘grey’ shadows).” Boşluğu gösteren bir sistem şudur. `grind` belgesinde yer alır:
 
@@ -52,7 +52,7 @@ example (n : ℕ) (h : 2 ≤ n) : 2 * n ≤ 2 ^ n := by
   | succ k hk ih => rw [pow_succ]; omega
 ```
 
-Adımda hedef, $2k \le 2^k$ hipoteziyle birlikte $2(k + 1) \le 2^k \cdot 2$ olur. `omega` için bu, $2^k$ atomunda doğrusaldır ve sonuç çıkar. Başarısız olan bir taktiğin hata iletisini atomları için okuyun: `omega` onları `where` sonrasında sıralar, `linarith` ise kullandığı hipotezleri gösterir.
+Adımda hedef, $2k \le 2^k$ hipoteziyle birlikte $2(k + 1) \le 2^k \cdot 2$ olur. `omega` için bu, $2^k$ atomunda doğrusaldır ve sonuç çıkar. Başarısız olan bir taktiğin hata iletisinde atomları arayın: `omega` onları `where` sonrasında listeler, `linarith` ise kullandığı hipotezleri gösterir.
 
 ## Zaman
 
@@ -71,7 +71,7 @@ Hint: Additional diagnostic information may be available using the `set_option d
 @fig:auto-timing içindeki resim, büyüklüğü $n$ olarak artan dört hedef ailesinde dört taktiğin süresini gösterir; ölçüm bu kitabın sunucusunda yapıldı. `ring`, $(a + b + c)^n = (c + b + a)^n$ eşitliğini ispatlar; normal biçimin $(n + 1)(n + 2)/2$ tek terimlisi vardır ve katsayıları da büyür. `linarith`, $x_0 < x_1 < \dots < x_n$ zincirinden $x_0 < x_n$ sonucunu ispatlar, `omega` aynı zincirden `ℤ` üzerinde $x_0 + n \le x_n$ sonucunu ispatlar, `grind` ise ilk hedefi yeniden ispatlar.
 
 ::: figure fig:auto-timing {fig=f4-auto-timing width=0.9}
-Büyüklüğü $n$ olan hedeflerde dört taktiğin süresi; logaritmik ölçek, üç çalıştırmanın en küçüğü. `ring`, $(a + b + c)^n$ ifadesini açar ve süresi $n = 2$'den $n = 16$'ya yaklaşık 70 kat artar. Diğer üçü $n$ eşitsizlikten oluşan bir zinciri ispatlar ve süreleri saniyenin dörtte birinin altında kalır.
+Büyüklüğü $n$ olan hedeflerde dört taktiğin süresi; logaritmik ölçek, üç çalıştırmanın en küçüğü. `ring`, $(a + b + c)^n$ ifadesini açar ve süresi $n = 2$'den $n = 16$'ya yaklaşık 70 katına çıkar. Diğer üçü $n$ eşitsizlikten oluşan bir zinciri ispatlar ve süreleri saniyenin dörtte birinin altında kalır.
 :::
 
 `ring` taktiğinin süresi normal biçimin büyüklüğüyle artar ve $n = 16$'da 10 saniye ister. Tek adımı saniyeler süren bir ispat bir uyarıdır. Çoğu zaman daha küçük bir problem yardımcı olur: burada `congr 1`, hedefi $a + b + c = c + b + a$ eşitliğine indirir ve `ring` bunu hemen ispatlar. Bir adım yavaşsa hangi taktiğin yavaş olduğunu bulun ve ona daha küçük bir problem verin.

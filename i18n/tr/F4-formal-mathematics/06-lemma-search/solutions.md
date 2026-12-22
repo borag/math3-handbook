@@ -286,7 +286,7 @@ two_mul_le_add_sq.{u} {R : Type u} [CommSemiring R] [LinearOrder R] [ExistsAddOf
   [AddLeftReflectLE R] [AddLeftMono R] (a b : R) : 2 * a * b ≤ a ^ 2 + b ^ 2
 ```
 
-Mathlib bu lemmaya `F4` öneki olmadan aynı adı verir. Onun sınıfları bizimkilerden daha zayıftır: toplamaya göre tersleri olmayan bir değişmeli yarı halka ve birkaç sıralama sınıfı. Bu yüzden lemma, bizim ispatımızın başarısız olduğu $\mathbb{N}$ içinde de geçerlidir, çünkü orada $a - b$ fark değildir. Mathlib'in ispatı $(a - b)^2$ ifadesini kullanamaz. Genel bir sürüm daha çok emek ister ve kütüphane bu yüzden olguyu bir kez, tüm bu tipler için söyler.
+Mathlib bu lemmaya `F4` öneki olmadan aynı adı verir. Onun sınıfları bizimkilerden daha zayıftır: toplamaya göre tersleri olmayan bir değişmeli yarı halka ve birkaç sıralama sınıfı. Bu yüzden lemma $\mathbb{N}$ içinde de geçerlidir. Bizim ispatımız ise orada başarısız olur, çünkü orada $a - b$ gerçek fark değildir. Mathlib'in ispatı $(a - b)^2$ ifadesini kullanamaz. Genel bir sürüm daha çok emek ister ve kütüphane bu yüzden olguyu bir kez, tüm bu tipler için söyler.
 :::
 
 ::: solution exr:srch-discrimination-tree

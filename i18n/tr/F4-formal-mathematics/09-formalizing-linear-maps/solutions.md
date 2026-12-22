@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:fla-kernel-image
 1. `LinearMap.ker T`, `{v | T v = 0}` taşıyıcısıyla tanımlanır; bu `kernel T` ile aynı kümedir, bu yüzden iki yapı hesaplamayla eşittir. `LinearMap.range T`, `⊤`'nin `T` altındaki görüntüsü olarak kurulur ve taşıyıcısı `{w | ∃ v, v ∈ ⊤ ∧ T v = w}` kümesidir. `image T` ile aynı üyelere sahiptir ama farklı bir terimdir, bu yüzden ispat üyeleri karşılaştırır.
-2. `![1, 0, 0]` vektörü. $x + y = 1$ olan her $(x, y, z)$ vektörü olur, örneğin `![0, 1, 7]`.
+2. `![1, 0, 0]` vektörü. $x + y = 1$ olan her $(x, y, z)$ vektörü işe yarar, örneğin `![0, 1, 7]`.
 3. Mathlib'in `map_sub` lemması. Kısım 9.2'deki `LinMap.map_sub` lemmasının yerini alır.
 :::
 
@@ -40,13 +40,13 @@ reviewed_by: ""
 
 ::: answer chk:fla-rank-nullity
 1. `hspan : C.map T = LinearMap.range T` adımı.
-2. Alt uzaylardaki `≤` sıralaması kapsamadır, bu yüzden hedef `∀ w, w ∈ LinearMap.range T → w ∈ C.map T` biçimine açılır. `rintro` taktiği `w`'yi ve `∃ v, T v = w` ispatını getirir; `⟨v, rfl⟩` örüntüsü ispatı parçalar ve `w`'yi `T v` ile değiştirir.
+2. Alt uzaylardaki `≤` sıralaması kapsamadır, bu yüzden hedef `∀ w, w ∈ LinearMap.range T → w ∈ C.map T` biçimine açılır. `rintro` taktiği `w`'yi ve `∃ v, T v = w` ispatını getirir; `⟨v, rfl⟩` kalıbı ispatı parçalar ve `w`'yi `T v` ile değiştirir.
 3. `hdim` ve `hCdim` eşitliklerini bilir; bunlarda `finrank K C` bir bilinmeyen sayı daha olur. Hedef, iki eşitlikten doğrusal aritmetikle çıkar ve bunu `omega` yapar.
 :::
 
 ::: answer chk:fla-corollaries
 1. `V ≃ₗ[K] W` tipi veridir: terimleri doğrusal denkliklerdir. Bir önerme `Prop` tipinde olmalıdır ve `Nonempty (V ≃ₗ[K] W)`, tipin bir terimi olduğunu söyleyen önermedir.
-2. `Module.finBasis K W`, `Fin (finrank K W)` ile indekslenir ve `Module.Basis.constr`, `W`'nin vektörlerinin `V`'nin tabanıyla aynı tiple, yani `Fin (finrank K V)` ile indekslenmesini ister. Bu iki tip yalnızca `hd` hipoteziyle eşittir, hesaplamayla değil; bu yüzden ispat Mathlib'den doğru indeks tipine sahip bir `W` tabanı ister.
+2. `Module.finBasis K W`, `Fin (finrank K W)` ile indislenir ve `Module.Basis.constr`, `W`'nin vektörlerinin `V`'nin tabanıyla aynı tiple, yani `Fin (finrank K V)` ile indislenmesini ister. Bu iki tip yalnızca `hd` hipoteziyle eşittir, hesaplamayla değil; bu yüzden ispat Mathlib'den doğru indis tipine sahip bir `W` tabanı ister.
 3. Kısım 9.3'ün parçası, A1'in yaklaşık 1300 sözcüğüne karşılık 67 satırla. Mathlib'in hazır verdiğini elle kurar: çekirdeği ve görüntüyü küme olarak, bunların alt uzay olduğunun ispatını ve aynı kümeleri yeniden, Mathlib'in alt uzayları olarak. A1 bu tanımlar ve ispat için yalnızca birkaç satıra ihtiyaç duyar.
 :::
 
@@ -110,7 +110,7 @@ F4.Sol.FibersStatement.{u_1, u_2, u_3} (K : Type u_1) (V : Type u_2) (W : Type u
 :::
 
 ::: solution exr:fla-read-statement
-@cor:injective-iff-surjective önermesinin ikinci yarısını, yani operatör durumunu biçimselleştirmeye çalışır. `[FiniteDimensional K V]` hipotezi eksiktir. Bütün dizilerin `ℕ → K` uzayında `fun f n => if n = 0 then 0 else f (n - 1)` sağa kaydırması doğrusaldır ve birebirdir. Örten değildir, çünkü her değerin `n = 0` noktasındaki elemanı `0`'dır. A1 bu örneği sonuçtan sonra verir.
+@cor:injective-iff-surjective sonucunun ikinci yarısını, yani operatör durumunu biçimselleştirmeye çalışır. `[FiniteDimensional K V]` hipotezi eksiktir. Bütün dizilerin `ℕ → K` uzayında `fun f n => if n = 0 then 0 else f (n - 1)` sağa kaydırması doğrusaldır ve birebirdir. Örten değildir, çünkü her değerin `n = 0` noktasındaki elemanı `0`'dır. A1 bu örneği sonuçtan sonra verir.
 :::
 
 ::: solution exr:fla-eval-matrix
@@ -394,5 +394,5 @@ theorem invertible_matrix {n : ℕ} (A : Matrix (Fin n) (Fin n) K) :
 end F4.Sol
 ```
 
-Kısım 9.7, @thm:isomorphic-iff-dimension teoremini elle ispatlar. Mathlib onu, güçlü rank koşulunu sağlayan halkalar üzerinde sonlu ranklı serbest modüller için `FiniteDimensional.nonempty_linearEquiv_iff_finrank_eq` olarak hazır verir. @thm:invertible-matrix teoreminin birebir ve örten dönüşümlerle ilgili kısmı, bölme halkaları için `LinearMap.injective_iff_surjective_of_finrank_eq_finrank` lemmasıdır ve `rfl` ispatı eşit boyutları verir, çünkü iki taraf da `finrank K (Fin n → K)` ifadesidir. Mathlib bir matrisin tersinirliğini `IsUnit A` olarak yazar. A1 teoreminin öbür önermeleri `Matrix.mulVec_injective_iff_isUnit` ve `Matrix.isUnit_iff_isUnit_det` ile gelir; determinant ise A1'de ancak Bölüm 7'de gelir. Mathlib bu olguların çoğunu yalnızca cisimler için değil değişmeli halkalar için de yazar ve `Fin n` yerine herhangi bir sonlu indeks tipi kullanır.
+Kısım 9.7, @thm:isomorphic-iff-dimension teoremini elle ispatlar. Mathlib onu, güçlü rank koşulunu sağlayan halkalar üzerinde sonlu ranklı serbest modüller için `FiniteDimensional.nonempty_linearEquiv_iff_finrank_eq` olarak hazır verir. @thm:invertible-matrix teoreminin birebir ve örten dönüşümlerle ilgili kısmı, bölme halkaları için `LinearMap.injective_iff_surjective_of_finrank_eq_finrank` lemmasıdır ve `rfl` ispatı eşit boyutları verir, çünkü iki taraf da `finrank K (Fin n → K)` ifadesidir. Mathlib bir matrisin tersinirliğini `IsUnit A` olarak yazar. A1 teoreminin öbür önermeleri `Matrix.mulVec_injective_iff_isUnit` ve `Matrix.isUnit_iff_isUnit_det` ile gelir; determinant ise A1'de ancak Bölüm 7'de gelir. Mathlib bu olguların çoğunu yalnızca cisimler için değil değişmeli halkalar için de yazar ve `Fin n` yerine herhangi bir sonlu indis tipi kullanır.
 :::

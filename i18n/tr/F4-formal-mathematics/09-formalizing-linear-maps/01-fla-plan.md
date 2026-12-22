@@ -75,7 +75,7 @@ A1, Kısım 6.3'ün başında $V$'nin sonlu boyutlu olduğunu söyler ve sonra b
 
 ## Dosyanın düzeni
 
-Bölüm 11'in anlattığı math3-lean kütüphanesinde kitabın her bölümü için bir Lean dosyası vardır. A1, Bölüm 6'nın dosyası `Math3/A1/Ch06LinearMaps.lean` dosyasıdır. Dosyamız onun düzenini izler: ana tanımları sıralayan bir başlık yorumu, bütün adlar için tek bir ad alanı ve bölümün her kısmı için bir başlık.
+Bölüm 11'in anlattığı math3-lean kütüphanesinde kitabın her bölümü için bir Lean dosyası vardır. A1, Bölüm 6'nın dosyası `Math3/A1/Ch06LinearMaps.lean` dosyasıdır. Dosyamız onun düzenini izler: ana tanımları listeleyen bir başlık yorumu, bütün adlar için tek bir ad alanı ve bölümün her kısmı için bir başlık.
 
 ```lean
 /-!

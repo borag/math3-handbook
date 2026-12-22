@@ -12,9 +12,9 @@ Bir taktik ispatı bir terim kurar. Terimi siz de `by` kullanmadan kendiniz yaza
 Bir $B$ önermesinin **terim ispatı** (term proof), `:=` işaretinden hemen sonra yazılan ve bir taktik listesiyle üretilmeyen, $B$ tipinde bir terimdir. Bunun içinde bir parça yine de `by tac` biçiminde bir taktikle verilebilir.
 :::
 
-## Çiftler ve fonksiyonlar
+## İkililer ve fonksiyonlar
 
-Bölüm 2, bağlaçlar için terimleri verdi: $\to$ ve $\forall$ için bir fonksiyon, $\wedge$ ve $\exists$ için bir çift, $\vee$ için etiketli bir kurucu. İki gösterim bunları kısaltır. *Anonim kurucu* `⟨a, b⟩`, beklenen tipin tek kurucusunu, adı ne olursa olsun uygular: `And.intro`, `Exists.intro`, `Iff.intro` ya da bir yapının kurucusu. Lean hangisi olduğunu bulmak için beklenen tipe bakar. `fun` içindeki bir örüntü bir çifti hemen parçalarına ayırır.
+Bölüm 2, bağlaçlar için terimleri verdi: $\to$ ve $\forall$ için bir fonksiyon, $\wedge$ ve $\exists$ için bir ikili, $\vee$ için etiketli bir kurucu. İki gösterim bunları kısaltır. *Anonim kurucu* `⟨a, b⟩`, beklenen tipin tek kurucusunu, adı ne olursa olsun uygular: `And.intro`, `Exists.intro`, `Iff.intro` ya da bir yapının kurucusu. Lean hangisi olduğunu bulmak için beklenen tipe bakar. `fun` içindeki bir örüntü bir ikiliyi hemen parçalarına ayırır.
 
 ```lean
 example (p q : Prop) : p ∧ q → q ∧ p := fun ⟨hp, hq⟩ => ⟨hq, hp⟩
@@ -92,7 +92,7 @@ example (p q : Prop) : (p → q) → ¬q → ¬p := by
 
 ## Hangi biçim kullanılmalı
 
-Uygulamada işe yarayan bir kural: ispat önermenin biçimini izliyorsa terim yazın, izlemiyorsa taktik kullanın. `⟨h.2, h.1⟩` terimi dört taktikten daha açıktır. Ama bir lemma araması, bir hesaplama ya da on adımlık yeniden yazma gerektiren bir ispat taktik kipinde daha açıktır, çünkü infoview her adımdan sonra geriye ne kaldığını gösterir. Mathlib iki biçimi de, çoğu zaman tek bir ispatta kullanır. Kısa terimler `exact` içinde ve lemmaların argümanlarında görünür, ispatın yapısını ise taktikler kurar.
+Uygulamada işe yarayan bir kural: ispat önermenin biçimini izliyorsa terim yazın, izlemiyorsa taktik kullanın. `⟨h.2, h.1⟩` terimi dört taktikten daha açıktır. Ama bir lemma araması, bir hesaplama ya da on adımlık yeniden yazma gerektiren bir ispat taktik kipinde daha açıktır, çünkü infoview her adımdan sonra geriye ne kaldığını gösterir. Mathlib iki biçimi de, çoğu zaman aynı ispatta kullanır. Kısa terimler `exact` içinde ve lemmaların argümanlarında görünür, ispatın yapısını ise taktikler kurar.
 
 ::: check chk:tac-terms
 1. `p ∧ q → p ∨ q` tipinde bir terim yazın.

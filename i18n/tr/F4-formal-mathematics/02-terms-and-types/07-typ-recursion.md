@@ -84,7 +84,7 @@ Yani tümevarımla ispat, değerleri ispat olan bir özyinelemedir. F1'deki `ind
 
 ## Bir ölçüyle özyineleme
 
-Her özyineleme bir kurucu aşağı inmez. Öklid algoritması kendini `n % m` üzerinde çağırır. Bu sayı `m`'den küçüktür ama onun bir parçası değildir. Bu durumda Lean bir ölçü ister: her çağrıda azalan bir doğal sayı ve onun azaldığının ispatı.
+Bir kurucu aşağı inmeyen özyinelemeler de vardır. Öklid algoritması kendini `n % m` üzerinde çağırır. Bu sayı `m`'den küçüktür ama onun bir parçası değildir. Bu durumda Lean bir ölçü ister: her çağrıda azalan bir doğal sayı ve onun azaldığının ispatı.
 
 ```lean
 def F4.gcd : ℕ → ℕ → ℕ

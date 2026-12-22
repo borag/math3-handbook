@@ -33,7 +33,7 @@ def image (T : V →ₗ[K] W) : Set W := {w | ∃ v, T v = w}
 
 ## İkisi de alt uzaydır
 
-A1, bir kümenin alt uzay olduğunu alt uzay testiyle gösterir, @thm:subspace-test: küme $\mathbf{0}$'ı içerir, toplama ve skaler katla kapalıdır. Bu üç koşulu tek bir `IsSubspace K S` yükleminde yazarız ve @prop:kernel-image-subspaces önermesini onunla ifade ederiz.
+A1, bir kümenin alt uzay olduğunu alt uzay testiyle gösterir, @thm:subspace-test: küme $\mathbf{0}$'ı içerir, toplama ve skalerle çarpma altında kapalıdır. Bu üç koşulu tek bir `IsSubspace K S` yükleminde yazarız ve @prop:kernel-image-subspaces önermesini onunla ifade ederiz.
 
 ::: theorem thm:fla-kernel-image-subspaces (Çekirdek ve görüntü alt uzaydır, biçimsel) {lean="none: the theorem kernel_image_subspaces of this chapter, below"}
 Her `T : V →ₗ[K] W` için hem `IsSubspace K (kernel T)` hem de `IsSubspace K (image T)` geçerlidir. @prop:kernel-image-subspaces önermesini biçimselleştirir.
@@ -62,7 +62,7 @@ theorem kernel_image_subspaces (T : V →ₗ[K] W) :
     exact ⟨c • v, map_smul T c v⟩
 ```
 
-İspat, A1'in dört durumunu içerir: toplam ve katlar, çekirdekte ve görüntüde. Çekirdek için `have hu' : T u = 0 := hu` satırları üyeliği hesaplayarak açar ve `show` taktiği aynısını hedef için yapar. Görüntü için Kısım 8.2'deki `⟨u, rfl⟩` örüntüsü, `∃ u, T u = w` biçimindeki bir üyeliği parçalar ve `w` yerine `T u` koyar.
+İspat, A1'in dört durumunu içerir: toplam ve katlar, çekirdekte ve görüntüde. Çekirdek için `have hu' : T u = 0 := hu` satırları üyeliği hesaplayarak açar ve `show` taktiği aynısını hedef için yapar. Görüntü için Kısım 8.2'deki `⟨u, rfl⟩` kalıbı, `∃ u, T u = w` biçimindeki bir üyeliği parçalar ve `w` yerine `T u` koyar.
 
 ## Kümeden alt uzaya
 

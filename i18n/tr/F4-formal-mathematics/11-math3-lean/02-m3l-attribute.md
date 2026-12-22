@@ -68,10 +68,10 @@ error: only a declaration in the namespace `Math3` can carry `@[book]`
 }
 ```
 
-Kayıtta ayrıca cilt, belge dizgisi ile `sorry`, `proves` ve `deprecated` alanları da vardır. Burada bunlar çıkarıldı ve dosya alanları başka bir sırayla dizer. @fig:m3l-attribute içindeki resim bildirimi ve kaydını yan yana koyar.
+Kayıtta ayrıca cilt, docstring ile `sorry`, `proves` ve `deprecated` alanları da vardır. Burada bunlar çıkarıldı ve dosya alanları başka bir sırayla dizer. @fig:m3l-attribute içindeki resim bildirimi ve kaydını yan yana koyar.
 
 ::: figure fig:m3l-attribute {fig=f4-m3l-attribute width=1.0}
-`Math3Test/Fixture.lean` dosyasının 27 ile 32 arasındaki satırları ve bunların `book.json` içindeki kaydının bazı alanları. Etiket, ad, dosya, satırlar ve aksiyomlar bildirimden gelir. Tür ve durum bunlardan hesaplanır.
+`Math3Test/Fixture.lean` dosyasının 27-32 numaralı satırları ve bunların `book.json` içindeki kaydının bazı alanları. Etiket, ad, dosya, satırlar ve aksiyomlar bildirimden gelir. Tür ve durum bunlardan hesaplanır.
 :::
 
 Durum, türden ve aksiyomlardan şu sırayla çıkar. Aksiyomlar `sorryAx` içeriyorsa durum `sorry` olur. Değilse, üç standart aksiyomun ötesinde bir aksiyom içeriyorlarsa durum `axiom` olur. Değilse bir teorem `proved`, tipi `Prop` ile biten bir tanım `stated`, başka her tanım `defined` olur.

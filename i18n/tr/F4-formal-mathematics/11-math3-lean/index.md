@@ -24,4 +24,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bu kitabın Bölüm 1 ile 5 arasına ihtiyacınız var: `sorry` ve `#print axioms` (@def:ide-sorry), standart aksiyomlar (@def:tac-standard-axioms), ad alanları ve Mathlib'in içe aktarma çizgesi (@def:mlib-import-graph). Bölüm 10 yardımcı olur ama bu bölüm onu kullanmaz. Alıştırmaları Lean'de çalıştırmak için math3-lean'in bir kopyasına ve Mathlib önbelleği için yaklaşık 5 GB disk alanına ihtiyacınız var.
+Bu kitabın Bölüm 1-5'ine ihtiyacınız var: `sorry` ve `#print axioms` (@def:ide-sorry), standart aksiyomlar (@def:tac-standard-axioms), ad alanları ve Mathlib'in içe aktarma çizgesi (@def:mlib-import-graph). Bölüm 10 yardımcı olur ama bu bölüm onu kullanmaz. Alıştırmaları Lean'de çalıştırmak için math3-lean'in bir kopyasına ve Mathlib önbelleği için yaklaşık 5 GB disk alanına ihtiyacınız var.

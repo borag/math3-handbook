@@ -18,7 +18,7 @@ Bir makinenin koca bir matematik kitabını kontrol edebileceği fikri, bugünü
 
 ## Tek mertebe teoremi
 
-1963'te Feit ve Thompson, tek mertebeli her sonlu grubun çözülebilir olduğunu 255 sayfalık bir makalede ispatladı [@feitthompson1963]. 2006'da Gonthier'in yönettiği on beş kişilik bir ekip bunu Coq'ta kontrol etmeye başladı ve Eylül 2012'de bitirdi [@gonthier2013]. Dosyaları 150 000 satırdan uzundu. Çalışmanın büyük kısmı kütüphanelere gitti: sonlu gruplar, doğrusal cebir, karakterler teorisi, Galois teorisi. Feit ve Thompson'ın ispatı bunların üzerine geldi. Büyük projelerin ilk dersi budur: büyük bir ispat büyük bir kütüphane ister ve kütüphane tek bir teoremden daha değerlidir.
+1963'te Feit ve Thompson, mertebesi tek sayı olan her sonlu grubun çözülebilir olduğunu 255 sayfalık bir makalede ispatladı [@feitthompson1963]. 2006'da Gonthier'in yönettiği on beş kişilik bir ekip bunu Coq'ta kontrol etmeye başladı ve Eylül 2012'de bitirdi [@gonthier2013]. Dosyaları 150 000 satırdan uzundu. Çalışmanın büyük kısmı kütüphanelere gitti: sonlu gruplar, doğrusal cebir, karakterler teorisi, Galois teorisi. Feit ve Thompson'ın ispatı bunların üzerine geldi. Büyük projelerin ilk dersi budur: büyük bir ispat büyük bir kütüphane ister ve kütüphane o tek teoremden daha değerlidir.
 
 ## Kepler sanısı
 

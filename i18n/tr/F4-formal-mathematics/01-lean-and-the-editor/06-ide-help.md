@@ -16,7 +16,7 @@ Er ya da geç takılırsınız: bir lemmanın adını bilmezsiniz, bir taktik be
 - Bir taktiğin adıyla `#help tactic` kullanmak onun belgesini yazdırır.
 - `exact?` Mathlib'de hedefi kapatan bir lemma arar.
 
-`#help tactic omega` çıktısının ilk satırları aşağıdadır. Tam cevap taktiğin hangi hipotezleri kullandığını da söyler ve seçeneklerini sıralar.
+`#help tactic omega` çıktısının ilk satırları aşağıdadır. Tam cevap taktiğin hangi hipotezleri kullandığını da söyler ve seçeneklerini listeler.
 
 ```lean
 #help tactic omega
@@ -67,7 +67,7 @@ example (a b : ℕ) (h : a = b) (h2 : b = 3) : a = 3 := by
   rw [h2]
 ```
 
-Kodun altına hata iletisini ve ne beklediğinizi yazın. Örneğin: “`rw [h2]` taktiğinin `b` yerine `3` koymasını bekledim.” Çoğu zaman cevabı, burada olduğu gibi, küçültürken bulursunuz: hedefte `b` yoktur. Bulamazsanız soru artık herkesin cevaplayabileceği bir sorudur.
+Kodun altına hata iletisini ve ne beklediğinizi yazın. Örneğin: “`rw [h2]` taktiğinin `b` yerine `3` koymasını bekledim.” Çoğu zaman cevabı, burada olduğu gibi, küçültürken bulursunuz: amaçta `b` yoktur. Bulamazsanız soru artık herkesin cevaplayabileceği bir sorudur.
 :::
 
 ::: check chk:ide-help

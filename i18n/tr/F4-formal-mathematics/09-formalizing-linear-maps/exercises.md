@@ -9,7 +9,7 @@ reviewed_by: ""
 Bütün alıştırmalar, bu kitabın sabitlediği sürümlerde Mathlib ile Lean kullanır. Bir alıştırma `LinMap` kullanıyorsa, tanımını Kısım 9.2'den kendi dosyanıza kopyalayın.
 
 ::: exercise exr:fla-state-five {level=1 lean=true}
-Beş biçimsel önermeyi ispatsız, `Prop` tipinde tanımlar olarak yazın ve her birini `#check` ile kontrol edin. (a) @prop:fibers: $T\mathbf{v}_0 = \mathbf{w}$ ise, ancak ve ancak $\mathbf{v} - \mathbf{v}_0$ çekirdekte ise $T\mathbf{v} = \mathbf{w}$ olur. (b) @cor:dimension-bounds sonucunun ilk yarısı. (c) @prop:map-from-basis, `Fin n` ile indekslenen bir taban için. (d) @prop:inverse-linear. (e) @prop:similar-trace, yalnızca iz için. `def Name : Prop := ...` biçimini kullanın ve `K`, `V` ve `W` değişkenlerini açık yazın.
+Beş biçimsel önermeyi ispatsız, `Prop` tipinde tanımlar olarak yazın ve her birini `#check` ile kontrol edin. (a) @prop:fibers: $T\mathbf{v}_0 = \mathbf{w}$ ise, ancak ve ancak $\mathbf{v} - \mathbf{v}_0$ çekirdekte ise $T\mathbf{v} = \mathbf{w}$ olur. (b) @cor:dimension-bounds sonucunun ilk yarısı. (c) @prop:map-from-basis, `Fin n` ile indislenen bir taban için. (d) @prop:inverse-linear. (e) @prop:similar-trace, yalnızca iz için. `def Name : Prop := ...` biçimini kullanın ve `K`, `V` ve `W` değişkenlerini açık yazın.
 :::
 
 ::: exercise exr:fla-read-statement {level=1 lean=true}
@@ -75,7 +75,7 @@ Bir `A : Matrix (Fin m) (Fin n) K` matrisi için `A.rank + finrank K (LinearMap.
 :::
 
 ::: exercise exr:fla-change-of-basis {level=4 source=axler2024 lean=true}
-@thm:change-of-basis teoremini biçimselleştirin. `V` uzayının `Fin n` ile indekslenen iki tabanı `b` ve `b'` ile bir `T : V →ₗ[K] V` operatörü için, `A` matrisi `T` operatörünün `b` tabanındaki matrisi olsun ve `P = b.toMatrix b'` alın. `T` operatörünün `b'` tabanındaki matrisinin `P⁻¹ A P` olduğunu ispatlayın. `T` operatörünün matrisleri için `LinearMap.toMatrix` kullanın. Gereken lemmaları Bölüm 6'daki aramalarla bulun.
+@thm:change-of-basis teoremini biçimselleştirin. `V` uzayının `Fin n` ile indislenen iki tabanı `b` ve `b'` ile bir `T : V →ₗ[K] V` operatörü için, `A` matrisi `T` operatörünün `b` tabanındaki matrisi olsun ve `P = b.toMatrix b'` alın. `T` operatörünün `b'` tabanındaki matrisinin `P⁻¹ A P` olduğunu ispatlayın. `T` operatörünün matrisleri için `LinearMap.toMatrix` kullanın. Gereken lemmaları Bölüm 6'daki aramalarla bulun.
 :::
 
 ::: exercise exr:fla-section-six {level=4 source=mathlib2020 lean=true}

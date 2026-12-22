@@ -138,7 +138,7 @@ example (a b : ℝ) : 2 * a * b ≤ a ^ 2 + b ^ 2 := by
     _ = a ^ 2 + b ^ 2 := by ring
 ```
 
-Bir satırın başındaki `_`, önceki satırın sağ tarafının yerine geçer. Lean adımları, her bağıntı çiftinin geçişkenlik lemmalarıyla birleştirir: `=` ile ardından gelen `≤`, `≤` verir; `≤` ile ardından gelen `<`, `<` verir. @fig:tac-calc-chain zinciri gösteriyor. Ortadaki adım `gcongr` kullanır; bu, $2ab + 0 \le 2ab + (a - b)^2$ hedefini $0 \le (a - b)^2$ hedefine indirger. `positivity` ise bir karenin negatif olmadığını ispatlar.
+Bir satırın başındaki `_`, önceki satırın sağ tarafının yerine geçer. Lean adımları, her bağıntı ikilisinin geçişkenlik lemmalarıyla birleştirir: `=` ile ardından gelen `≤`, `≤` verir; `≤` ile ardından gelen `<`, `<` verir. @fig:tac-calc-chain zinciri gösteriyor. Ortadaki adım `gcongr` kullanır; bu, $2ab + 0 \le 2ab + (a - b)^2$ hedefini $0 \le (a - b)^2$ hedefine indirger. `positivity` ise bir karenin negatif olmadığını ispatlar.
 
 ::: figure fig:tac-calc-chain {fig=f4-tac-calc-chain width=1.0}
 $2ab \le a^2 + b^2$ için `calc` ispatı. Her satırda bir bağıntı, bir terim ve onun ispatı vardır. İlk ve son adımlar `ring` ile ispatlanan eşitliklerdir, ortadaki adım bir eşitsizliktir. Eşitlikler arasındaki tek bir `≤`, bütün zinciri `≤` yapar.

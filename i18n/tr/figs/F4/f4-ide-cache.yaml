@@ -1,7 +1,7 @@
 # The labels of figs/F4/f4-ide-cache.py in Turkish.
 'source': 'kaynak'
-'8\,712 \texttt{.lean} files, 2.4 million lines, 118 MB': '8\,712 \texttt{.lean} dosyası, 2,4 milyon satır, 118 MB'
+'8\,712 \texttt{.lean} files, 2.4 million lines, 118 MB': '8\,712 \texttt{.lean} dosyası, 2.4 milyon satır, 118 MB'
 'compiled': 'derlenmiş'
-'8\,712 \texttt{.olean} files, 5.9 GB': '8\,712 \texttt{.olean} dosyası, 5,9 GB'
+'8\,712 \texttt{.olean} files, 5.9 GB': '8\,712 \texttt{.olean} dosyası, 5.9 GB'
 '\texttt{lake build}: compile each file on your computer': '\texttt{lake build}: her dosyayı yerelde derler'
 '\texttt{lake exe cache get}: download the compiled files': '\texttt{lake exe cache get}: derlenmiş dosyaları indirir'

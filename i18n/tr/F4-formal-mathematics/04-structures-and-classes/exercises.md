@@ -61,7 +61,7 @@ $n$ sayısını $2n$ sayısına götüren bir `F4.double : ℕ → {k : ℕ // E
 :::
 
 ::: exercise exr:cls-complex {level=2 lean=true}
-Gerçek sayı değerli `re` ve `im` alanları olan ve `@[ext]` niteliğini taşıyan bir `F4.Complex'` yapısı tanımlayın. Ona `Zero`, `One`, `Add`, `Neg` ve `Mul` örnekleri verin; çarpma $(a + bi)(c + di) = (ac - bd) + (ad + bc)i$ olsun. `i` değerini tanımlayın ve `i * i = -1` önermesini ispatlayın.
+Gerçek sayı değerli `re` ve `im` alanları olan ve `@[ext]` özniteliğini taşıyan bir `F4.Complex'` yapısı tanımlayın. Ona `Zero`, `One`, `Add`, `Neg` ve `Mul` örnekleri verin; çarpma $(a + bi)(c + di) = (ac - bd) + (ad + bc)i$ olsun. `i` değerini tanımlayın ve `i * i = -1` önermesini ispatlayın.
 :::
 
 ::: exercise exr:cls-zmod5 {level=2 lean=true}

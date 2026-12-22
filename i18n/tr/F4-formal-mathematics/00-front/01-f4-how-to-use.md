@@ -36,7 +36,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 Kitap, F1 İspatlar ve A1 Doğrusal Cebir kitaplarını bitirmiş ikinci sınıf üniversite öğrencileri içindir. Ayrıca kendi başına öğrenen ve matematiğini bilgisayarla kontrol etmek isteyen yetişkinler içindir. Programlama deneyimine ihtiyacınız yok. Kitaptaki her program kısadır ve kitap her satırı ilk göründüğü yerde açıklar.
 
-F1'in tamamına, en çok da Bölüm 12'ye ihtiyacınız var. Bu kitabın Bölüm 9'u ayrıca A1'in Bölüm 4 ile 6 arasını kullanır: vektör uzayları, tabanlar, boyut ve doğrusal dönüşümler. Önce @sec:f4-are-you-ready testini çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten F1 ya da A1 kısmının adını verir, böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
+F1'in tamamına, en çok da Bölüm 12'ye ihtiyacınız var. Bu kitabın Bölüm 9'u ayrıca A1'in Bölüm 4-6'sını kullanır: vektör uzayları, tabanlar, boyut ve doğrusal dönüşümler. Önce @sec:f4-are-you-ready testini çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten F1 ya da A1 kısmının adını verir, böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
 F7 Tip Teorisi bu kitabı izler. Lean'in arkasındaki teoriyi verir: tip teorisinin kurallarını ve bu kurallar hakkındaki ispatları. Bu kitap kuralları kullanır ve onlar hakkında bir şey ispatlamaz.
 
@@ -72,13 +72,13 @@ Lean kodu, `Nat.succ_le_iff` gibi, sabit genişlikli bir yazı tipiyle dizilir. 
 
 ## Dört kesim
 
-Kesim I, yani Bölüm 1 ile 4 arası, dili verir: editör ve hedef durumu, terimler ve tipler, tip olarak önermeler, tümevarımsal tipler, taktik ispatları ve terim ispatları, yapılar ve sınıflar. Kesim II, yani Bölüm 5 ile 8 arası, kütüphaneye döner. Mathlib'in nasıl düzenlendiğini ve adlarının nasıl kurulduğunu, bir lemmanın nasıl bulunacağını, otomatik taktikleri ve Lean'de kümeleri, fonksiyonları ve bölüm tiplerini gösterir. Kesim III, yani Bölüm 9, A1'in Bölüm 6'sını tanımlardan rank-sıfırlık teoremine kadar biçimselleştirir. Kesim IV, yani Bölüm 10 ve 11, büyük projeler hakkındadır. Büyük biçimsel ispatların tarihini ve birçok kişinin tek bir ispatı paylaşmasını sağlayan planları verir. Ayrıca bu serinin Lean ispatlarının nasıl kurulduğunu ve kitaplara nasıl bağlandığını gösterir.
+Kesim I, yani Bölüm 1-4, dili verir: editör ve hedef durumu, terimler ve tipler, tip olarak önermeler, tümevarımsal tipler, taktik ispatları ve terim ispatları, yapılar ve sınıflar. Kesim II, yani Bölüm 5-8, kütüphaneye döner. Mathlib'in nasıl düzenlendiğini ve adlarının nasıl kurulduğunu, bir lemmanın nasıl bulunacağını, otomatik taktikleri ve Lean'de kümeleri, fonksiyonları ve bölüm tiplerini gösterir. Kesim III, yani Bölüm 9, A1'in Bölüm 6'sını tanımlardan rank-sıfırlık teoremine kadar biçimselleştirir. Kesim IV, yani Bölüm 10 ve 11, büyük projeler hakkındadır. Büyük biçimsel ispatların tarihini ve birçok kişinin aynı ispatı paylaşmasını sağlayan planları verir. Ayrıca bu serinin Lean ispatlarının nasıl derlendiğini ve kitaplara nasıl bağlandığını gösterir.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır.
 
-- Lean'i kendi matematiğinizde kullanmak için: Bölüm 1 ile 4 arası ve 6 ile 9 arası. Rank-sıfırlık teoreminin biçimsel ispatına ulaşırsınız.
-- F7 Tip Teorisi'ne doğru: Bölüm 1 ile 4 arası ve Kısım 8.6 ile 8.7. Sonra F7'yi okuyun.
+- Lean'i kendi matematiğinizde kullanmak için: Bölüm 1-4 ve 6-9. Rank-sıfırlık teoreminin biçimsel ispatına ulaşırsınız.
+- F7 Tip Teorisi'ne doğru: Bölüm 1-4 ve Kısım 8.6 ile 8.7. Sonra F7'yi okuyun.
 - Bu serinin öteki kitaplarının Lean ispatlarını okumak için: Bölüm 1 ve 2 ve Bölüm 11.
-- Mathlib'e ya da bu serinin Lean ispatlarına katkıda bulunmak için: Bölüm 1 ile 6 arası, sonra Bölüm 10 ve 11.
+- Mathlib'e ya da bu serinin Lean ispatlarına katkıda bulunmak için: Bölüm 1-6, sonra Bölüm 10 ve 11.

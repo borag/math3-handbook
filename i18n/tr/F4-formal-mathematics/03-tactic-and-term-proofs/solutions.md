@@ -124,7 +124,7 @@ Dördüncü terim, iki gömmeyi ters sırayla vererek `Or.elim` kullanır. Son t
 :::
 
 ::: solution exr:tac-read-state
-(a) `induction n with` taktiği, `succ k ih` durumunda. Önerme `∀ n : ℕ, 2 ∣ n * (n + 1)` idi ve hedef, `k + 1` için olan önermedir. (b) `ih`'nin tipi, `k` için olan önermedir. Bu, tümevarım hipotezidir: özyineleyicinin adımı, `k` için ispatı bir argüman olarak alır. (c) Bir hedef, `succ` durumu. `zero` durumu kapatılmıştır ya da `induction n with` ifadesinin kendi bloğundadır ve Lean yalnızca imlecin içinde olduğu bloğun hedeflerini gösterir. (d) Başarısız olur. `ih`'nin tipi `k * (k + 1)` ile ilgilidir, hedef ise `(k + 1) * (k + 1 + 1)` ile ilgilidir ve iki tip tanımsal olarak eşit değildir. Bir ispat önce hedefi bir toplam olarak yazar:
+(a) `induction n with` taktiği, `succ k ih` durumunda. Önerme `∀ n : ℕ, 2 ∣ n * (n + 1)` idi ve hedef, `k + 1` için olan önermedir. (b) `ih`'nin tipi, `k` için olan önermedir. Bu, tümevarım hipotezidir: özyineleyicinin adımı, `k` için ispatı bir argüman olarak alır. (c) Bir hedef, `succ` durumu. `zero` durumu kapatılmıştır ya da `induction n with` içinde kendine ait bir bloktadır ve Lean yalnızca imlecin içinde olduğu bloğun hedeflerini gösterir. (d) Başarısız olur. `ih`'nin tipi `k * (k + 1)` ile ilgilidir, hedef ise `(k + 1) * (k + 1 + 1)` ile ilgilidir ve iki tip tanımsal olarak eşit değildir. Bir ispat önce hedefi bir toplam olarak yazar:
 
 ```lean
 example (n : ℕ) : 2 ∣ n * (n + 1) := by
@@ -203,7 +203,7 @@ Try this:
   [apply] exact Eq.mpr (id (congrArg (fun _a => b = _a) h)) (Eq.refl b)
 ```
 
-(1) `obtain`, `And.casesOn h fun hp hq =>` yazdı ve `exact` çifti yazdı. (2) `intro _`, Lean'in yaptığı bir adla `fun a =>` yazdı ve `exact`, `hq` yazdı. (3) `rcases`, `Or.casesOn h` ve iki fonksiyonu yazdı, her `exact` da bir fonksiyonun gövdesini yazdı. (4) `rfl`, `Eq.refl (n + 0)` yazdı: çekirdek bunu kabul eder, çünkü `n + 0`, `n`'ye indirgenir. (5) `rw [h]` terimin tamamını yazdı. Motif `fun _a => b = _a` idi ve yeniden yazmadan sonra `b = b` hedefi `Eq.refl b` ile kapatıldı.
+(1) `obtain`, `And.casesOn h fun hp hq =>` yazdı ve `exact` ikiliyi yazdı. (2) `intro _`, Lean'in yaptığı bir adla `fun a =>` yazdı ve `exact`, `hq` yazdı. (3) `rcases`, `Or.casesOn h` ve iki fonksiyonu yazdı, her `exact` da bir fonksiyonun gövdesini yazdı. (4) `rfl`, `Eq.refl (n + 0)` yazdı: çekirdek bunu kabul eder, çünkü `n + 0`, `n`'ye indirgenir. (5) `rw [h]` terimin tamamını yazdı. Motif `fun _a => b = _a` idi ve yeniden yazmadan sonra `b = b` hedefi `Eq.refl b` ile kapatıldı.
 :::
 
 ::: solution exr:tac-calc
@@ -279,7 +279,7 @@ example (P : ℕ → Prop) (h : ∀ n, P n → P (n + 1)) (h0 : P 0) : P 2 :=
   h 1 (h 0 h0)
 ```
 
-Birinci önermenin terimi daha kısadır ve ispatın tamamını tek satırda söyler: çifti kurun ve `h`'yi ona uygulayın. İkincinin terimi de kısadır, ama okuyucu `apply`'ın birleştirmeyle bulduğu `1` ve `0` argümanlarını kendisi bulmalıdır. Bu tür adımların uzun bir zinciri için taktik ispatı daha kolay okunur, çünkü her adım kendi hedefini gösterir.
+Birinci önermenin terimi daha kısadır ve ispatın tamamını tek satırda söyler: ikiliyi kurun ve `h`'yi ona uygulayın. İkincinin terimi de kısadır, ama okuyucu `apply`'ın birleştirmeyle bulduğu `1` ve `0` argümanlarını kendisi bulmalıdır. Bu tür adımların uzun bir zinciri için taktik ispatı daha kolay okunur, çünkü her adım kendi hedefini gösterir.
 :::
 
 ::: hint exr:tac-push-neg
@@ -396,7 +396,7 @@ theorem F4.em' (p : Prop) : p ∨ ¬p := by
 'F4.em'' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-(b) maddesinde `rw [hpred]`, bütün `eU` ve `eV` ispatları hakkındaki `h₀` önermesinde `U`'yu `V` yapar. Bundan sonra iki taraf da, `∃ x, V x` için iki ispatla alınmış `V`'nin `Classical.choose`'udur ve `rfl`, ispatların tanımsal eşitliğiyle hedefi kapatır. (c) için: `u ≠ v` ise `p` geçersizdir, çünkü `p`, `u = v` sonucunu verir. Lean'in `Classical.em` için kendi ispatı da aynı planı izler.
+(b) maddesinde `rw [hpred]`, bütün `eU` ve `eV` ispatları hakkındaki `h₀` önermesinde `U`'yu `V` yapar. Bundan sonra iki taraf da `V`'nin, `∃ x, V x` önermesinin iki ispatıyla alınmış `Classical.choose` değeridir ve `rfl`, ispatların tanımsal eşitliğiyle hedefi kapatır. (c) için: `u ≠ v` ise `p` geçersizdir, çünkü `p`, `u = v` sonucunu verir. Lean'in `Classical.em` için kendi ispatı da aynı planı izler.
 :::
 
 ::: solution exr:tac-native-decide

@@ -49,7 +49,7 @@ N1, $e^x > 1 + x$ eşitsizliğinden $\ln(1 + x) < x$ sonucunu ispatlar. Bu yolu 
 :::
 
 ::: exercise exr:srch-unify {level=2}
-Bir hedef ve bir lemmanın sonucundan oluşan her çift için, onları birleştiren bilinmeyenlerin değerlerini verin ya da neden hiçbirinin olmadığını söyleyin. (a) `a * c ≤ b * c` ve `?a * ?c ≤ ?b * ?c`. (b) `2 * x = x + x` ve `2 * ?a = ?a + ?a`. (c) `x + x = 2 * x` ve `2 * ?a = ?a + ?a`. (d) `Real.log (x * y) = Real.log x + Real.log y` ve `Real.log (?a * ?b) = Real.log ?a + Real.log ?b`. (e) `Real.log (1 + x) < x` ve `Real.log ?y < ?y - 1`. Bir denklemin iki tarafının yerini değiştirmeyi de hesaba katarsak `exact?` bunlardan hangilerini yine de kapatabilir?
+Bir hedef ve bir lemmanın sonucundan oluşan her çift için, onları birleştiren bilinmeyenlerin değerlerini verin ya da neden böyle değerlerin olmadığını söyleyin. (a) `a * c ≤ b * c` ve `?a * ?c ≤ ?b * ?c`. (b) `2 * x = x + x` ve `2 * ?a = ?a + ?a`. (c) `x + x = 2 * x` ve `2 * ?a = ?a + ?a`. (d) `Real.log (x * y) = Real.log x + Real.log y` ve `Real.log (?a * ?b) = Real.log ?a + Real.log ?b`. (e) `Real.log (1 + x) < x` ve `Real.log ?y < ?y - 1`. Bir denklemin iki tarafının yerini değiştirmeyi de hesaba katarsak `exact?` bunlardan hangilerini yine de kapatabilir?
 :::
 
 ::: exercise exr:srch-words-translate {level=2 lean=true}

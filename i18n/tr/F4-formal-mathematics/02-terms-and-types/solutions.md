@@ -145,7 +145,7 @@ example (p q r : Prop) : (p ∧ q → r) ↔ (p → q → r) :=
   ⟨fun h hp hq => h ⟨hp, hq⟩, fun h hpq => h hpq.1 hpq.2⟩
 ```
 
-Bir çiftin fonksiyonu olan `α × β → γ`, iki parçayı birer birer alan `α → β → γ` fonksiyonuyla eşleşir. Denklik, `p ∧ q` ve `p → q → r` tipleri için bu eşleşmedir: birinci yön körler, ikinci yön körlemeyi geri alır.
+Bir ikilinin fonksiyonu olan `α × β → γ`, iki parçayı birer birer alan `α → β → γ` fonksiyonuyla eşleşir. Denklik, `p ∧ q` ve `p → q → r` tipleri için bu eşleşmedir: birinci yön körler, ikinci yön körlemeyi geri alır.
 :::
 
 ::: hint exr:typ-de-morgan
@@ -398,7 +398,7 @@ end F4
 :::
 
 ::: hint exr:typ-ackermann
-`termination_by m n => (m, n)` yazın. Lean çiftleri önce ilk parçaya, sonra ikinci parçaya göre sıralar.
+`termination_by m n => (m, n)` yazın. Lean ikilileri önce ilk parçaya, sonra ikinci parçaya göre sıralar.
 :::
 
 ::: solution exr:typ-ackermann
@@ -426,7 +426,7 @@ Hurkens'in [@hurkens1995] argümanı Girard'ı izler. `U : U` ile, bütün “s�
 :::
 
 ::: solution exr:typ-go-checker
-`examples/F4/stlc` içindeki denetleyici, `Var`, `Fun`, `App`, `Pair`, `Fst`, `Snd`, `Inl`, `Inr` ve `Case` ile kurulan terimleri alır. Hatalar için @alg:typ-type-check algoritmasının üç kuralı iletileri verir: bilinmeyen bir değişken, fonksiyon olmayan bir terimin uygulanması ve yanlış tipte bir argüman. Son maddenin terimi `f`'yi çiftin ilk parçasına uygular ve ikinciyi korur.
+`examples/F4/stlc` içindeki denetleyici, `Var`, `Fun`, `App`, `Pair`, `Fst`, `Snd`, `Inl`, `Inr` ve `Case` ile kurulan terimleri alır. Hatalar için @alg:typ-type-check algoritmasının üç kuralı iletileri verir: bilinmeyen bir değişken, fonksiyon olmayan bir terimin uygulanması ve yanlış tipte bir argüman. Son maddenin terimi `f`'yi ikilinin ilk parçasına uygular ve ikinciyi korur.
 
 ```go file=examples/F4/stlc/stlc_test.go region=pair-map
 term := Fun("f", Arrow(p, q), Fun("h", Prod(p, r),

@@ -40,7 +40,7 @@ field notation resolution order:
 @Group.mk : {G : Type u_1} → [toDivInvMonoid : DivInvMonoid G] → (∀ (a : G), a⁻¹ * a = 1) → Group G
 ```
 
-Bir grup yapmak için bir `DivInvMonoid` verirsiniz. Bu, bir tersi ve bir bölmesi olan bir monoiddir. Bir de aksiyom verirsiniz: ters, bir sol tersdir. `Field` sınıfının 54 alanı vardır. Bu alanlar `Zero.zero` ile başlar ve rasyonel sayılardan zorlamanın aksiyomlarına kadar gider. Kimse 54 alanı elle vermez. Büyük sınıflar küçük örneklerden kurulur ve çoğu alanın varsayılan bir değeri vardır.
+Bir grup yapmak için bir `DivInvMonoid` verirsiniz. Bu, bir tersi ve bir bölmesi olan bir monoiddir. Bir de aksiyom verirsiniz: ters, bir sol terstir. `Field` sınıfının 54 alanı vardır. Bu alanlar `Zero.zero` ile başlar ve rasyonel sayılardan zorlamanın aksiyomlarına kadar gider. Kimse 54 alanı elle vermez. Büyük sınıflar küçük örneklerden kurulur ve çoğu alanın varsayılan bir değeri vardır.
 
 ::: definition def:cls-algebraic-hierarchy (Cebirsel hiyerarşi) {lean="none: a family of classes of Mathlib, not one declaration"}
 `Monoid`, `Group`, `Ring`, `Field` ve `Module` gibi cebir sınıflarının ailesine Mathlib'in **cebirsel hiyerarşi**si (algebraic hierarchy) denir. Her sınıf başka sınıfları genişletir ve bir üst sınıfa giden her izdüşüm bir örnektir. Böylece bir sınıfın bir örneği, onun üstündeki her sınıfın örneğini verir.

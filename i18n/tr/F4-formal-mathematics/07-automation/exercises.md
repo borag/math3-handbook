@@ -113,5 +113,5 @@ Pugh'un makalesindeki karanlık gölge ve gri gölge anlatımını okuyun. $a, b
 :::
 
 ::: exercise exr:auto-grind-congruence {level=4 source=nelson1980}
-Nelson ve Oppen'in kongrüans kapanışı algoritmasını okuyun. Algoritmayı @exr:auto-congruence-by-hand üzerinde elle çalıştırın: terimleri sıralayın, her terim için bir sınıfla başlayın ve her birleştirmeden sonra sınıfları yazın. Sonra algoritmanın sağlam olduğunu ispatlayın: aynı sınıftaki iki terim arasındaki her eşitlik, hipotezlerden yansıma, simetri, geçişkenlik ve kongrüans ile çıkar.
+Nelson ve Oppen'in kongrüans kapanışı algoritmasını okuyun. Algoritmayı @exr:auto-congruence-by-hand üzerinde elle çalıştırın: terimleri listeleyin, her terim için bir sınıfla başlayın ve her birleştirmeden sonra sınıfları yazın. Sonra algoritmanın sağlam olduğunu ispatlayın: aynı sınıftaki iki terim arasındaki her eşitlik, hipotezlerden yansıma, simetri, geçişkenlik ve kongrüans ile çıkar.
 :::

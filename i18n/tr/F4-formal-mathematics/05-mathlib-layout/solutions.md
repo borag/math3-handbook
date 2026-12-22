@@ -243,7 +243,7 @@ end F4
 ::: solution exr:mlib-folder-count
 `NumberTheory` sabitlemede 254 dosya ve 79 557 satıra sahiptir. Teoremleri saymak için `File` yapısına bir `Theorems` alanı ekleyin, `Read` içinde onu `theorem ` ya da `lemma ` ile başlayan satırların sayısına eşitleyin ve `Folders` içinde toplayın. En az 40 dosyası olan klasörler arasında her bin satır için en çok teorem satırı `SetTheory` (126), `Basic` (113), `Data` (111), `Order` (103) ve `Logic` (95) klasörlerindedir. Bu klasörler temel nesneler hakkında birçok kısa lemma tutar. En azı `Tactic` (16) ve `CategoryTheory` (45) klasörlerindedir, çünkü bunların dosyaları programlar ve uzun inşalar tutar.
 
-`theorem` ile başlayan bir satır her durumda bir teorem değildir. Bir teorem, tek satırda `protected theorem`, `private theorem` ya da `@[simp] theorem` ile başlayabilir ve bunlar kaçırılır. `to_additive` özniteliği, tek satırdan ikinci bir teorem üretir. Bir yorumun içindeki satır da bu sözcükle başlayabilir.
+Bir satırın `theorem` ile başlaması, her durumda bir teorem olduğu anlamına gelmez. Bir teorem, tek satırda `protected theorem`, `private theorem` ya da `@[simp] theorem` ile başlayabilir ve bunlar kaçırılır. `to_additive` özniteliği, tek satırdan ikinci bir teorem üretir. Bir yorumun içindeki satır da bu sözcükle başlayabilir.
 :::
 
 ::: solution exr:mlib-rename
@@ -259,7 +259,7 @@ Bir dosyadaki değişiklik, onun üstündeki her dosyanın yeniden derlenmesine 
 ::: solution exr:mlib-depth-proof
 (a) Herhangi bir köşeden başlayın ve gidebildiğiniz kadar çıkan ayrıtları izleyin. Çizgede hiçbir döngü olmadığından hiçbir köşe iki kez gelmez, bu yüzden yürüyüş köşe sayısından daha az adımda, çıkan ayrıtı olmayan bir köşede biter.
 
-(b) Köşe sayısı üzerinden tümevarımla. Önce (a) ile çıkan ayrıtı olmayan bir $v$ köşesi koyun. $v$ olmadan çizgenin döngüsü yoktur, bu yüzden tümevarım gereğince köşelerinin böyle bir listesi vardır. Bu listeyi $v$ köşesinden sonra koyun. Bütün çizgenin her ayrıtı ya küçük çizgededir ve orada sonradan gelenden öncekine gider, ya da önce gelen $v$ köşesinde biter. $v$ köşesinden hiçbir ayrıt çıkmaz.
+(b) Köşe sayısı üzerinden tümevarımla. En başa, (a)'nın verdiği, çıkan ayrıtı olmayan bir $v$ köşesini koyun. Çizgenin $v$ çıkarılmış hâlinde döngü yoktur, bu yüzden tümevarım gereğince köşelerinin böyle bir listesi vardır. Bu listeyi $v$ köşesinden sonra koyun. Bütün çizgenin her ayrıtı ya küçük çizgededir ve orada sonradan gelenden öncekine gider, ya da en başta gelen $v$ köşesinde biter. $v$ köşesinden hiçbir ayrıt çıkmaz.
 
 (c) Köşeleri, aynı derinlik içinde herhangi bir sırayla, artan derinliğe göre sıralayın. @prop:mlib-depth gereğince bir $a \to b$ ayrıtında $\operatorname{depth}(a) > \operatorname{depth}(b)$ olur, bu yüzden $a$, $b$ köşesinden sonra gelir. Dosyaları bu sırayla derleyin: her dosya, içe aktardığı bütün dosyalardan sonra gelir.
 :::

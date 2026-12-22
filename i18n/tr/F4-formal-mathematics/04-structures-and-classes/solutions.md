@@ -324,7 +324,7 @@ rules tried: 8
 
 Arama artık $10$ yerine $8$ kural dener: `Ring ℕ`'ye ikinci ziyaret hiçbir şeye mal olmaz, bu yüzden `CommRing.toRing` ve `Field.toCommRing` kuralları yeniden denenmez. `TestFailSame` testi, cevapların altı hedefte değişmediğini kontrol eder.
 
-Evet, olabilir. Bir döngü varsa arama onun etrafında derinlik sınırına kadar dönebilir ve orada bir $G$ hedefiyle ilk kez karşılaşabilir. $G$'nin ihtiyaç duyduğu bir hedef sınırın altında kalıyorsa o dal kesilir ve $G$, bir türetimi olmasına rağmen başarısız diye işaretlenir. $G$ için sonraki her arama, her derinlikte, başarısız olur. Düz arama bu hatayı yapmaz, çünkü $G$'yi yeniden arar. Lean 4 döngüler için derinlik sınırına ihtiyaç duymaz. Başlattığı hedeflerin bir tablosunu tutar. Bir dal başlatılmış bir hedefe geri geldiğinde, döngüyü yeniden dolaşmak yerine o hedefin cevaplarını bekler [@selsam2020].
+Evet, verebilir. Bir döngü varsa arama onun etrafında derinlik sınırına kadar dönebilir ve orada bir $G$ hedefiyle ilk kez karşılaşabilir. $G$'nin ihtiyaç duyduğu bir hedef sınırdan daha derindeyse o dal kesilir ve $G$, bir türetimi olmasına rağmen başarısız diye işaretlenir. $G$ için sonraki her arama, her derinlikte, başarısız olur. Düz arama bu hatayı yapmaz, çünkü $G$'yi yeniden arar. Lean 4 döngüler için derinlik sınırına ihtiyaç duymaz. Başlattığı hedeflerin bir tablosunu tutar. Bir dal başlatılmış bir hedefe geri geldiğinde, döngüyü yeniden dolaşmak yerine o hedefin cevaplarını bekler [@selsam2020].
 :::
 
 ::: solution exr:cls-monoid-class
@@ -382,7 +382,7 @@ example : (AddCommGroup.toIntModule ℤ) = Semiring.toModule := by rfl
 inferInstance : Subsingleton (Module ℤ ℤ)
 ```
 
-`rfl` geçerlidir, çünkü iki skaler çarpma da `ℤ`'nin çarpmasına indirgenir. Hesaplama olmadan: `ℤ` üzerinde bir modül toplamasıyla belirlenir, çünkü $1 \cdot x = x$ ve $n > 0$ için $n \cdot x$ dağılma özelliğiyle $x + \dots + x$'tir, $(-n) \cdot x = -(n \cdot x)$'tir. Bu yüzden bir toplamsal grup üzerindeki herhangi iki `ℤ`-modül yapısı eşittir ve Mathlib bunu `Subsingleton (Module ℤ M)` örneği olarak taşır. Bu bir tanımsal eşitlik değil, bir eşitlik ispatı verir; Lean birleştirmek için ikincisine ihtiyaç duyar. Örneklerin `rfl` çalışacak biçimde kurulmasının nedeni budur.
+`rfl` geçerlidir, çünkü iki skaler çarpma da `ℤ`'nin çarpmasına indirgenir. Hesaplama olmadan: `ℤ` üzerinde bir modül toplamasıyla belirlenir, çünkü $1 \cdot x = x$ ve $n > 0$ için $n \cdot x$ dağılma özelliğiyle $x + \dots + x$'tir, $(-n) \cdot x = -(n \cdot x)$'tir. Bu yüzden bir toplamsal grup üzerindeki herhangi iki `ℤ`-modül yapısı eşittir ve Mathlib bunu `Subsingleton (Module ℤ M)` örneği olarak taşır. Bu bir eşitlik ispatı verir, tanımsal eşitlik vermez; oysa Lean birleştirmek için tanımsal eşitliğe ihtiyaç duyar. Örneklerin `rfl` çalışacak biçimde kurulmasının nedeni budur.
 :::
 
 ::: solution exr:cls-bundled

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1'de $A$ kümesinden $B$ kümesine bir fonksiyon, bir çiftler kümesiydi: $A \times B$'nin, $A$'nın her elemanı için bir çift içeren bir alt kümesi (@def:function). Lean'de fonksiyon kendine özgü türden bir terimdir ve kendine özgü türden bir tipi vardır. Bu kısım fonksiyonları nasıl yazacağınızı, nasıl uygulayacağınızı ve tiplerini nasıl okuyacağınızı gösteriyor.
+F1'de $A$ kümesinden $B$ kümesine bir fonksiyon, bir ikililer kümesiydi: $A \times B$'nin, $A$'nın her elemanı için tek bir ikili içeren bir alt kümesi (@def:function). Lean'de fonksiyon kendine özgü türden bir terimdir ve kendine özgü türden bir tipi vardır. Bu kısım fonksiyonları nasıl yazacağınızı, nasıl uygulayacağınızı ve tiplerini nasıl okuyacağınızı gösteriyor.
 
 ## Fonksiyon tipleri
 

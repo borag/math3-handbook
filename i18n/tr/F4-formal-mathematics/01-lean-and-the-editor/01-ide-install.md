@@ -9,7 +9,7 @@ reviewed_by: ""
 Kâğıt üzerindeki bir ispatı okuyucusu kontrol eder. Bu kitapta ispatı bir program kontrol eder. Bu kısım programın ne tür bir program olduğunu, neyi kuracağınızı ve hiçbir şeyiniz yokken Lean'in kabul ettiği ilk dosyaya nasıl ulaşacağınızı anlatır.
 
 ::: definition def:ide-proof-assistant (İspat asistanı) {lean="none: a proof assistant is the system itself, not an object inside it"}
-Biçimsel bir dilde yazılmış ispatları kontrol eden bilgisayar programına **ispat asistanı** (proof assistant) denir. Her tanım, önerme ve ispat, kesin kuralları olan bir dilde yazılır. Program her ispatın her adımını bir mantığın kurallarına göre, aksiyomlara kadar kontrol eder. Siz yazarken, ispatlanacak olanın ne kaldığını gösterir.
+Biçimsel bir dilde yazılmış ispatları kontrol eden bilgisayar programına **ispat asistanı** (proof assistant) denir. Her tanım, önerme ve ispat, kesin kuralları olan bir dilde yazılır. Program her ispatın her adımını bir mantığın kurallarına göre, aksiyomlara kadar kontrol eder. Siz yazarken, geriye ispatlanacak ne kaldığını gösterir.
 :::
 
 Program ispatların çoğunu sizin için bulmaz. Fikirleri siz verirsiniz, program da bu fikirlerin bir ispat oluşturduğunu kontrol eder.
@@ -21,7 +21,7 @@ Lean 4 bu kitabın ispat asistanıdır [@demoura2021]. Aynı zamanda bir program
 Lean parçalar hâlinde gelir ve her parçanın kendi işi vardır. @fig:ide-toolchain bunları katmanlar olarak gösterir. Her katman altındakinin üzerinde durur.
 
 - `elan`, Lean'in sürümlerini kurar ve her proje için doğru olanı seçer. elan'ı bir kez kurarsınız. Birkaç sürümü yan yana tutar.
-- Araç zinciri, Lean'in tek bir sürümüdür. Bir dosyayı kontrol eden `lean` programını ve çok dosyalı bir projeyi derleyen `lake` programını içerir. Bir araç zincirinin `leanprover/lean4:v4.36.0` gibi bir adı vardır.
+- Araç zinciri, Lean'in bir sürümüdür. Bir dosyayı kontrol eden `lean` programını ve çok dosyalı bir projeyi derleyen `lake` programını içerir. Bir araç zincirinin `leanprover/lean4:v4.36.0` gibi bir adı vardır.
 - Mathlib, Lean için matematik kütüphanesidir [@mathlib2020]. Lean'in parçası değildir. Onu kullanan her proje, projenin adını verdiği bir sürümden kendi kopyasını alır.
 - Projeniz, kendi dosyalarınızı ve Lean ile Mathlib sürümlerini adlandıran iki küçük dosyayı içeren bir klasördür.
 
@@ -80,7 +80,7 @@ Lean'i hiçbir kurulum yapmadan deneyebilirsiniz. `live.lean-lang.org` sayfası 
 Web editörü ilk deneme için, bu bölümün kısa listeleri için ve başkalarına soru sormak için iyidir (@sec:ide-help). Sınırları vardır. Lean ve Mathlib sürümünü sunucu seçer ve sürüm değişir. Dosyalarınız tarayıcıda kalır ve çok dosyalı bir proje oluşturamazsınız. Uzun bir dosya yavaştır. Başlamak için kullanın, Bölüm 2 için kendi bilgisayarınıza geçin.
 
 ::: check chk:ide-install
-1. @fig:ide-toolchain içindeki dört katmandan hangisini şu komutların her biri kullanır: `elan`, `lake build`, `lean --version`?
-2. Projenizin `Basic.lean` dosyasını tek başına açtınız ve `import Mathlib` kırmızı çizgiyle altı çizili. Ne yaparsınız?
+1. Şu komutların her biri, @fig:ide-toolchain içindeki dört katmandan hangilerini kullanır: `elan`, `lake build`, `lean --version`?
+2. Projenizin `Basic.lean` dosyasını tek başına açtınız ve `import Mathlib` satırının altı kırmızı çizili. Ne yaparsınız?
 3. Web editörünün yapamadığı ama bilgisayarınıza kurulumun yapabildiği iki şeyi söyleyin.
 :::

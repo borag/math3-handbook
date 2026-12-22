@@ -12,7 +12,7 @@ De Bruijn, Automath'in amaçlarını 1968 tarihli bir derste anlattı. Ders 1970
 
 ## Buradan nereye
 
-Bölüm 11, aynı türden bir projeye içeriden bakar: math3-lean. Bu proje, bu kitabın önermelerini Lean bildirimlerine bağlar ve blueprint yerine bir manifest kullanır. Bu bölümdeki bağımlılık çizgeleri, D3'teki yönlü döngüsüz çizgelerdir ve Kısım 10.2'deki planlama, öncelik kısıtları olan bir çizelgeleme problemidir. İkiden fazla çalışan için bu problem genel olarak zordur ve en uzun yolun önce gelmesi kuralı bir sezgisel yöntemdir. Kısım 10.3 ile 10.5 arasındaki matematik sonraki ciltlere aittir: homolojik cebir ve yoğunlaştırılmış matematik, toplamsal kombinatorik, eliptik eğriler ve Galois temsilleri teorisi.
+Bölüm 11, aynı türden bir projeye içeriden bakar: math3-lean. Bu proje, bu kitabın önermelerini Lean bildirimlerine bağlar ve blueprint yerine bir manifest kullanır. Bu bölümdeki bağımlılık çizgeleri, D3'teki yönlü döngüsüz çizgelerdir ve Kısım 10.2'deki planlama, öncelik kısıtları olan bir çizelgeleme problemidir. İkiden fazla çalışan için bu problem genel olarak zordur ve en uzun yolun önce gelmesi kuralı bir sezgisel yöntemdir. Kısım 10.3-10.5'teki matematik sonraki ciltlere aittir: homolojik cebir ve yoğunlaştırılmış matematik, toplamsal kombinatorik, eliptik eğriler ve Galois temsilleri teorisi.
 
 ## Başka kitaplar
 

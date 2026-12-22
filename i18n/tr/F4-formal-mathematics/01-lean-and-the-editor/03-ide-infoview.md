@@ -63,7 +63,7 @@ Resmi yukarıdan okuyun ve her adımı sözcüklerle söyleyin. “$m = a + a$ v
 
 ## Yeni bir olgu taşıyan hedef
 
-`have` taktiği bağlama, kendi ispatıyla birlikte bir olgu ekler. Amaç aynıdır ama bağlamı daha büyüktür.
+`have` taktiği bağlama, kendi ispatıyla birlikte bir olgu ekler. Hedef aynıdır ama bağlamı daha büyüktür.
 
 ```lean
 example (x : ℝ) (h : 0 < x) : 0 < x ^ 2 + x := by

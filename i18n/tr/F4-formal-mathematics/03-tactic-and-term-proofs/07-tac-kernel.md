@@ -153,7 +153,7 @@ Terim, $p \to q \to q$ tipinde `fun hp => fun hq => hq` terimidir. Denetim bu ti
 ```
 
 ::: definition def:tac-standard-axioms (Standart aksiyomlar) {lean="none: three declarations of Lean core, checked by #check above"}
-Lean'in **standart aksiyomlar**ı (standard axioms), Mathlib'in kullandığı üç aksiyomdur. `propext`, birbirine denk iki önermenin eşit olduğunu söyler. `Quot.sound`, $r$ ile ilişkili iki terimin, $r$'ye göre bölümde eşit sınıflara sahip olduğunu söyler. `Classical.choice`, bir tipin boş olmadığının ispatını alır ve tipin bir terimini verir.
+Lean'in **standart aksiyomlar**ı (standard axioms), Mathlib'in kullandığı üç aksiyomdur. `propext`, birbirine denk iki önermenin eşit olduğunu söyler. `Quot.sound`, $r$ ile ilişkili iki terimin, $r$'ye göre bölüm tipinde eşit sınıflara sahip olduğunu söyler. `Classical.choice`, bir tipin boş olmadığının ispatını alır ve tipin bir terimini verir.
 :::
 
 İlk ikisi, tiplerin küme olarak okunmasında doğrudur ve eşitliğin küme teorisindeki gibi davranmasını sağlar. @sec:tac-rewrite kısmında kullanılan fonksiyon genişlemesi, `Quot.sound` ile ispatlanan bir teoremdir. Üçüncüsü güçlü biçimiyle seçim aksiyomudur: başka hiçbir bilgi olmadan her boş olmayan tipten bir eleman seçer. Lean'deki bütün klasik mantığın kaynağı odur.

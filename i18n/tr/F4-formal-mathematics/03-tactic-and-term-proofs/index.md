@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bu kitaptan Bölüm 1'e ve Bölüm 2'ye ihtiyacınız var: infoview'a ve önermelerin tip olarak okunmasına (@def:typ-propositions-as-types). F1'den Bölüm 1 ile 3 arasındaki mantığa ve Bölüm 7'deki tümevarıma ihtiyacınız var. F1, @sec:paper-to-lean ilk taktikleri (@def:tactic) kullandı, F1, @sec:what-lean-checks ise `#print axioms` komutunu kullandı. Burada ikisi de gerekçelerine kavuşuyor.
+Bu kitaptan Bölüm 1'e ve Bölüm 2'ye ihtiyacınız var: infoview'a ve önermelerin tip olarak okunmasına (@def:typ-propositions-as-types). F1'den Bölüm 1-3'teki mantığa ve Bölüm 7'deki tümevarıma ihtiyacınız var. F1, @sec:paper-to-lean ilk taktikleri (@def:tactic) kullandı, F1, @sec:what-lean-checks ise `#print axioms` komutunu kullandı. Burada ikisi de gerekçelerine kavuşuyor.

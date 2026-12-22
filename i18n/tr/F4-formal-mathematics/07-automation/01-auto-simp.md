@@ -36,7 +36,7 @@ Lemmalar, Mathlib'in giderek kurduğu bir kümeden gelir: `@[simp]` özniteliği
 :::
 
 ::: definition def:auto-normal-form (Normal biçim) {lean="none: a property of an expression with respect to a set of rules"}
-$R$ bir yeniden yazma kuralları kümesi olsun. Bir ifadenin hiçbir parçasına $R$'nin hiçbir kuralı uygulanamıyorsa, ifade $R$ için **normal biçim**dedir (normal form). Bir $e$ ifadesinin normal biçimi, $e$'nin sonlu sayıda adımda yeniden yazılarak ulaşıldığı, normal biçimdeki bir ifadedir.
+$R$ bir yeniden yazma kuralları kümesi olsun. Bir ifadenin hiçbir parçasına $R$'nin hiçbir kuralı uygulanamıyorsa, ifade $R$ için **normal biçim**dedir (normal form). Bir $e$ ifadesinin normal biçimi, $e$'nin sonlu sayıda adımda yeniden yazılarak ulaştığı, normal biçimdeki bir ifadedir.
 :::
 
 Yani `simp`, mümkünse hedefin simp kümesi için bir normal biçimini hesaplar. Hedef `True` olduğunda hedef kapanır. Bir denklemin iki yanı aynı normal biçimi aldığında denklem de `True` olur. Hedef değişir ama `True` olmazsa `simp` yeni hedefi size bırakır. Hiçbir şey değişmezse `simp`, `simp made no progress` hatasıyla başarısız olur.
@@ -122,7 +122,7 @@ use `set_option diagnostics true` to get diagnostic information
 İleri geri yeniden yazan iki lemma. Her lemmanın tek başına bir normal biçimi vardır ama birlikte bir döngü oluştururlar ve `simp` özyineleme sınırında durur.
 :::
 
-Değişme özelliği tek bir lemmayla döngü veriyormuş gibi görünür: `add_comm`, `a + b` ifadesini `b + a` olarak, sonra geri yeniden yazar. `simp`, yalnızca değişkenleri yer değiştiren bu tür lemmaları özel bir biçimde ele alır. Onları yalnızca sonuç, terimler üzerinde sabit bir sıraya göre öncekinden küçükse kullanır. Böylece `a + b` ya `b + a` olarak yeniden yazılır ya da yazılmaz, ama asla geri yazılmaz. `add_comm` ve `add_left_comm` ile, toplamlardan oluşan bir denklemin iki yanı aynı sırayı alır:
+Değişme özelliği tek bir lemmayla döngü veriyormuş gibi görünür: `add_comm`, `a + b` ifadesini `b + a` olarak, sonra geri yeniden yazar. `simp`, yalnızca değişkenlerin yerini değiştiren bu tür lemmaları özel bir biçimde ele alır. Onları yalnızca sonuç, terimler üzerinde sabit bir sıraya göre öncekinden küçükse kullanır. Böylece `a + b` ya `b + a` olarak yeniden yazılır ya da yazılmaz, ama asla geri yazılmaz. `add_comm` ve `add_left_comm` ile, toplamlardan oluşan bir denklemin iki yanı aynı sırayı alır:
 
 ```lean
 example (a b c : ℕ) : a + b + c = c + b + a := by

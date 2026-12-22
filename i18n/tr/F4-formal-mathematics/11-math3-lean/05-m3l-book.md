@@ -18,7 +18,7 @@ Let $V$ be a vector space of finite dimension, and let $T \colon V \to W$ be lin
 :::
 ```
 
-Sabitlenmiş sürümde `book.json` içinde `thm:rank-nullity-maps` etiketi, `Math3/A1/Ch06LinearMaps.lean` dosyasının 164 ile 172 arasındaki satırlarında bulunan `Math3.A1.finrank_eq_finrank_ker_add_finrank_range` teoremine aittir ve durumu `proved` olarak kayıtlıdır. Kitap derlendiğinde PDF, teoremin ardından küçük bir işaret ve bu adı basar. Biçimsel önermeler eki de onu listeler.
+Sabitlenmiş sürümde `book.json` içinde `thm:rank-nullity-maps` etiketi, `Math3/A1/Ch06LinearMaps.lean` dosyasının 164-172 numaralı satırlarında bulunan `Math3.A1.finrank_eq_finrank_ker_add_finrank_range` teoremine aittir ve durumu `proved` olarak kayıtlıdır. Kitap derlendiğinde PDF, teoremin ardından küçük bir işaret ve bu adı basar. Biçimsel önermeler eki de onu listeler.
 
 El kitabındaki `mhb check` aracı bağları metin tarafından denetler. Her tanım, teorem, önerme, lemma ve sonuç için `book.json` içinde bir bağ ya da `lean="none: ..."` biçiminde bir gerekçe gerekir. Eksik bir bağ bir uyarıdır, çünkü Lean kodu metni izler ve daha sonra gelebilir. Bildirimi `sorry` ya da başka bir aksiyom içeren bir bağ, okul ve lisans düzeylerinde bir hatadır. Bu cildin önermelerinin çoğu Lean'in kendisi hakkındadır, bu yüzden @def:m3l-tie ile gösterildiği gibi gerekçe taşırlar.
 
@@ -30,7 +30,7 @@ El kitabındaki `mhb check` aracı bağları metin tarafından denetler. Her tan
 Tek bir alıştırma, üç yerde. Kitap onu sözcüklerle ifade eder. `Exercises` kütüphanesi onu etiketiyle birlikte `Prop` tipinde bir `def` olarak ve yanında `sorry` içeren bir taslakla verir. `Solutions` kütüphanesi aynı etiketle onu ispatlar. `book.json` içinde etiket için iki kayıt vardır: durumu `stated` olan bir alıştırma ve durumu `proved` olan bir çözüm.
 :::
 
-İşte sabitlenmiş sürümde denetlenen bir dosyada, küçük bir alıştırma için aynı örüntü. Önerme etiketi taşır. Etiketi olmayan taslak ise `sorry` içerir.
+İşte sabitlenmiş sürümde denetlenen bir dosyada, küçük bir alıştırma için aynı kalıp. Önerme etiketi taşır. Etiketi olmayan taslak ise `sorry` içerir.
 
 ```lean
 import Mathlib.Algebra.BigOperators.Intervals

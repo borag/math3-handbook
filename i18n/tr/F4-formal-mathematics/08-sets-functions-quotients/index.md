@@ -19,7 +19,7 @@ Kısım 8.1 kümeleri yüklemler olarak tanımlar ve F1'deki özdeşlikleri yeni
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - Lean'de kümeleri okumak ve yazmak, küme özdeşliklerini `ext`, `rintro` ve `simp` ile ispatlamak;
-- görüntüler ve ters görüntüler hakkındaki gerçekleri `⟨x, hx, rfl⟩` kalıbıyla ispatlamak;
+- görüntüler ve ters görüntüler hakkındaki olguları `⟨x, hx, rfl⟩` kalıbıyla ispatlamak;
 - bir dönüşümün birebir ya da örten olduğunu ispatlamak ve tersiyle birlikte bir `Equiv` kurmak;
 - bir eşlemenin neden yalnızca seçim aksiyomuyla bir `Equiv` verdiğini açıklamak;
 - `Finset` ile hesap yapmak, toplamları tümevarımla ispatlamak ve güvercin yuvası ilkesini kullanmak;
@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bu kitabın Bölüm 1 ile 7 arasındaki bölümlerine ihtiyacınız var. Özellikle Bölüm 4'teki yapılara ve alt tiplere (@def:cls-subtype), Kısım 3.7'deki çekirdeğin aksiyomlarına (@def:tac-standard-axioms) ve Bölüm 7'deki taktiklere ihtiyacınız var. F1'den kümelere (Bölüm 4), fonksiyonlara (Bölüm 5), denklik bağıntılarına ve bölüm kümelerine (Bölüm 6), sonlu kümelere ve saymaya (Bölüm 10) ihtiyacınız var.
+Bu kitabın Bölüm 1-7'sine ihtiyacınız var. Özellikle Bölüm 4'teki yapılara ve alt tiplere (@def:cls-subtype), Kısım 3.7'deki çekirdeğin aksiyomlarına (@def:tac-standard-axioms) ve Bölüm 7'deki taktiklere ihtiyacınız var. F1'den kümelere (Bölüm 4), fonksiyonlara (Bölüm 5), denklik bağıntılarına ve bölüm kümelerine (Bölüm 6), sonlu kümelere ve saymaya (Bölüm 10) ihtiyacınız var.

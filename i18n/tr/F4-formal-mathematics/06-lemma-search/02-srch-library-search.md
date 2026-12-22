@@ -127,7 +127,7 @@ Bir süreçteki ilk `exact?`, 1. adımın dizinini kurar ve süresi içe aktarı
 Sunucuda bir dosyayı kontrol etme süresi, dosyanın içe aktardığı modül sayısına karşı. İçi boş noktalar: yalnızca içe aktarmayı içeren dosya. Dolu noktalar: aynı dosya, `a + c ≤ b + c` üzerinde bir `exact?` ile. Her nokta, iki çalıştırmadan hızlı olanıdır.
 :::
 
-`import Mathlib.Order.Basic` ile, yani 1509 modülle, arama 6 saniye süren bir dosyaya 5 saniye ekledi. `import Mathlib` ile, yani 11 125 modülle, 25 saniyeye 73 saniye ekledi. Sunucu aynı anda başka işler de çalıştırdı, bu yüzden aynı dosyanın iki çalıştırması iki kata kadar farklı olabilir; ama eğilim açıktır. Aynı dosyadaki sonraki bir arama, ilkinin ağacını kullanır. Çalıştırmalarımızda 0.08 ile 2.6 saniye arasında sürdü (@exr:srch-time-imports).
+`import Mathlib.Order.Basic` ile, yani 1509 modülle, arama 6 saniye süren bir dosyaya 5 saniye ekledi. `import Mathlib` ile, yani 11 125 modülle, 25 saniyeye 73 saniye ekledi. Sunucu aynı anda başka işler de çalıştırdı, bu yüzden aynı dosyanın iki çalıştırmasından birinin süresi ötekinin iki katına kadar çıkabilir; ama eğilim açıktır. Aynı dosyadaki sonraki bir arama, ilkinin ağacını kullanır. Çalıştırmalarımızda 0.08 ile 2.6 saniye arasında sürdü (@exr:srch-time-imports).
 
 Bitmiş bir dosyada `exact?` bırakmayın. Yazdırdığı satırı kontrol etmek hiç zaman almaz ve bu satır kütüphane büyüdüğünde değişmez.
 

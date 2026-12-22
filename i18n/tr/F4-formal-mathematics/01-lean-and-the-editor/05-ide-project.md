@@ -42,7 +42,7 @@ name = "MyProject"
 
 `MyProject` kütüphanesi `MyProject.lean` dosyasından başlar. Başta tek satırı vardır: `import MyProject.Basic`. Yeni bir dosya, örneğin `MyProject/Odd.lean`, orada kendi satırına ihtiyaç duyar: `import MyProject.Odd`. Bir içe aktarmadaki noktalar klasörleri izler: `MyProject.Odd`, `MyProject/Odd.lean` dosyasıdır.
 
-Bir dosya, projenin başka bir dosyasını aynı biçimde içe aktarabilir. `MyProject/Odd.lean` dosyası `import MyProject.Basic` ile başlıyorsa, `Basic.lean` dosyasının tanımladığı her adı kullanabilir. İçe aktarmalar bir daire çizemez: `Odd`, `Basic`'i içe aktarıyorsa `Basic`, `Odd`'u içe aktaramaz.
+Bir dosya, projenin başka bir dosyasını aynı biçimde içe aktarabilir. `MyProject/Odd.lean` dosyası `import MyProject.Basic` ile başlıyorsa, `Basic.lean` dosyasının tanımladığı her adı kullanabilir. İçe aktarmalar bir döngü oluşturamaz: `Odd`, `Basic`'i içe aktarıyorsa `Basic`, `Odd`'u içe aktaramaz.
 
 Projenin klasöründe çalıştırılan `lake build` komutu kütüphaneyi derler. Kütüphanenin her dosyasını, her dosyanın içe aktardığı dosyalardan sonra geldiği bir sırayla denetler. Her dosyanın sonucunu `.lake/build` klasörüne kaydeder ve bulduğu her hatayı ve uyarıyı yazdırır. Temiz bir `lake build`, bütün projenin doğru olduğunun testidir. Editör yalnızca açtığınız dosyaları denetler.
 

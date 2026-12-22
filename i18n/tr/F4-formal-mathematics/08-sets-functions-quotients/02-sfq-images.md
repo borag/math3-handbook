@@ -34,7 +34,7 @@ Aynı `f` dönüşümü altında görüntü ve ters görüntü. Solda: `s = {1, 
 
 ## Tek bir ispat kalıbı
 
-`y ∈ f '' s` önermesini ispatlamak için `s` içinden bir eleman ve eşitliği verin. `hy : y ∈ f '' s` hipotezini kullanmak için onu bir `x`'e, `hx : x ∈ s` ispatına ve `f x = y` ispatına ayırın. `rintro` içindeki `rfl` örüntüsü daha fazlasını yapar: `y`'yi her yerde `f x` ile değiştirir. F1'deki @prop:fun-image-preimage önermesinin ilk kapsaması şöyledir:
+`y ∈ f '' s` önermesini ispatlamak için `s` içinden bir eleman ve eşitliği verin. `hy : y ∈ f '' s` hipotezini kullanmak için onu bir `x`'e, `hx : x ∈ s` ispatına ve `f x = y` ispatına ayırın. `rintro` içindeki `rfl` kalıbı daha fazlasını yapar: `y`'yi her yerde `f x` ile değiştirir. F1'deki @prop:fun-image-preimage önermesinin ilk kapsaması şöyledir:
 
 ```lean
 example (α β : Type) (f : α → β) (t : Set β) : f '' (f ⁻¹' t) ⊆ t := by

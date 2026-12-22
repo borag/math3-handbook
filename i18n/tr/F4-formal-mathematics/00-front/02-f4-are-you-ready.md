@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandığı becerileri kontrol eder. 15 soru vardır. Soru 1 ile 9 arasını ve 12 ile 15 arasını kalemle, Soru 10 ve 11'i okuyarak yapın. Çoğu kişinin yaklaşık 40 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:f4-answers içindedir ve her cevap, o beceriyi öğreten F1 ya da A1 kısmının adını verir.
+Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandığı becerileri kontrol eder. 15 soru vardır. Soru 1-9 ve 12-15'i kalemle, Soru 10 ve 11'i okuyarak yapın. Çoğu kişinin yaklaşık 40 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:f4-answers içindedir ve her cevap, o beceriyi öğreten F1 ya da A1 kısmının adını verir.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, bu kitabın ona ihtiyaç duyan bölümüne gelmeden önce cevabının adını verdiği kısmı okuyun. Soru 1 ile 11 arası Bölüm 1'den itibaren gerekir. Soru 12 ile 15 arası Bölüm 9 için gerekir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, bu kitabın ona ihtiyaç duyan bölümüne gelmeden önce cevabının adını verdiği kısmı okuyun. Soru 1-11, Bölüm 1'den itibaren gerekir. Soru 12-15, Bölüm 9 için gerekir.
 
 ## Önermeler ve niceleyiciler
 
@@ -17,7 +17,7 @@ Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandı
 
 ## İspatlar ve tümevarım
 
-3. Bir tek tam sayının karesinin tek olduğunu ispatlayın.
+3. Tek olan bir tam sayının karesinin de tek sayı olduğunu ispatlayın.
 4. Her $n \ge 1$ doğal sayısı için $1 + 3 + 5 + \dots + (2n - 1) = n^2$ olduğunu tümevarımla ispatlayın.
 5. Faktöriyel, $0! = 1$ ve $(n + 1)! = (n + 1) \cdot n!$ ile tanımlanır. Bu tanımdan $4!$ değerini adım adım hesaplayın. F1'in hangi teoremi, böyle bir tanımın doğal sayılar üzerinde tek bir fonksiyon verdiğini söyler?
 
@@ -26,7 +26,7 @@ Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandı
 6. Her $A$, $B$ ve $C$ kümesi için $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ olduğunu ispatlayın.
 7. $f : \mathbb{R} \to \mathbb{R}$ ve $f(x) = x^2$ olsun. $f([-1, 2])$ görüntüsünü ve $f^{-1}([1, 4])$ ters görüntüsünü bulun. $f$ birebir midir?
 8. İki birebir fonksiyonun bileşkesinin birebir olduğunu ispatlayın.
-9. Tam sayılar üzerinde, 3 sayısı $a - b$ farkını böldüğünde $a \sim b$ olsun. $\sim$ bağıntısının bir denklik bağıntısı olduğunu ispatlayın ve denklik sınıflarını sıralayın.
+9. Tam sayılar üzerinde, 3 sayısı $a - b$ farkını böldüğünde $a \sim b$ olsun. $\sim$ bağıntısının bir denklik bağıntısı olduğunu ispatlayın ve denklik sınıflarını listeleyin.
 
 ## Lean
 

@@ -18,7 +18,7 @@ Lean 4'ün taktik çerçevesi Lean'in kendisiyle yazılmıştır, bu yüzden kul
 
 ## Buradan nereye
 
-Bölüm 4 yapıları ve tip sınıflarını ekler, onlarla birlikte de ayrıntılandırıcının @fig:tac-pipeline içinde yaptığı örnek aramayı ekler. Bölüm 6 lemma bulmayı anlatır ve `exact?` birkaç araçtan yalnızca biridir. Bölüm 7, `simp`, `omega`, `linarith` ve `positivity` gibi arama yapan taktikleri açar ve terimlerinin neye benzediğini gösterir. Bu kitabın dışında, F2 Mantık bir ispat sisteminin sağlamlığını ispatlar. Bu, bir çekirdeğe duyulan güvenin dayandığı teoremdir. F7 Tip Teorisi, çekirdeğin denetlediği kuralları, Diaconescu teoreminin ispatını ve üç aksiyomun teoriyle tutarlılığını verir.
+Bölüm 4 yapıları ve tip sınıflarını ekler, onlarla birlikte de ayrıntılandırıcının @fig:tac-pipeline içinde yaptığı tip sınıfı örneği aramasını ekler. Bölüm 6 lemma bulmayı anlatır ve `exact?` birkaç araçtan yalnızca biridir. Bölüm 7, `simp`, `omega`, `linarith` ve `positivity` gibi arama yapan taktikleri açar ve terimlerinin neye benzediğini gösterir. Bu kitabın dışında, F2 Mantık bir ispat sisteminin sağlamlığını ispatlar. Bu, bir çekirdeğe duyulan güvenin dayandığı teoremdir. F7 Tip Teorisi, çekirdeğin denetlediği kuralları, Diaconescu teoreminin ispatını ve üç aksiyomun teoriyle tutarlılığını verir.
 
 ## Başka kitaplar
 

@@ -101,7 +101,7 @@ hr : R x
 `⟨x, hp, hq | hr⟩` örüntüsünün `h : ∃ x, P x ∧ (Q x ∨ R x)` önermesini nasıl ayırdığı. Açılı parantezler `∃` ve `∧` ifadelerini üç parçaya böler ve adlandırır. Dik çizgi `∨` ifadesini `inl` ve `inr` adlı iki hedefe böler; bunlar yalnızca son hipotezde farklıdır.
 :::
 
-Terim, üç tipin eleyicilerini iç içe kullanır:
+Terim, üç tipin eleme kurallarını iç içe kullanır:
 
 ```text
 Try this:

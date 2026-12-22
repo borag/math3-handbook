@@ -24,7 +24,7 @@ Her terimin tipini yazın. Sonra cevaplarınızı `#check` ile kontrol edin.
 :::
 
 ::: exercise exr:typ-five-funs {level=1 lean=true}
-Her fonksiyonu `fun` ile yazın ve iki değer üzerinde `#eval` ile kontrol edin. (a) `ℤ` üzerinde $x \mapsto 3x + 1$ fonksiyonu. (b) `ℕ × Bool` içindeki bir çiftin iki parçasını değiştiren fonksiyon. (c) `f : ℕ → ℕ` alıp `f 0 + f 1` veren fonksiyon. (d) `f g : ℕ → ℕ` için $g \circ f$ bileşkesi, `f` ve `g`'nin bir fonksiyonu olarak. (e) `n` sayısını `[n, n, n]` listesine gönderen fonksiyon.
+Her fonksiyonu `fun` ile yazın ve iki değer üzerinde `#eval` ile kontrol edin. (a) `ℤ` üzerinde $x \mapsto 3x + 1$ fonksiyonu. (b) `ℕ × Bool` içindeki bir ikilinin iki parçasının yerini değiştiren fonksiyon. (c) `f : ℕ → ℕ` alıp `f 0 + f 1` veren fonksiyon. (d) `f g : ℕ → ℕ` için $g \circ f$ bileşkesi, `f` ve `g`'nin bir fonksiyonu olarak. (e) `n` sayısını `[n, n, n]` listesine gönderen fonksiyon.
 :::
 
 ::: exercise exr:typ-tautologies {level=1 lean=true}
@@ -131,7 +131,7 @@ theorem ev_iff (n : ℕ) : Ev n ↔ n % 2 = 0 := sorry
 :::
 
 ::: exercise exr:typ-ackermann {level=4 lean=true source=avigad2024tpil}
-Ackermann fonksiyonu $A(0, n) = n + 1$, $A(m + 1, 0) = A(m, 1)$ ve $A(m + 1, n + 1) = A(m, A(m + 1, n))$ ile tanımlanır. Onu Lean'de tanımlayın. Son çağrı daha küçük bir ikinci argüman üzerinde değildir, bu yüzden Lean bir ölçüye ihtiyaç duyar: iki argümanın çiftiyle, önce birinciye sonra ikinciye göre sıralayarak `termination_by` verin. Çiftlerin bu sıralamasında her adımda küçülen sonsuz bir zincir olmadığını açıklayın ve üç özyinelemeli çağrının her birinin bu sıralamada küçüldüğünü kontrol edin.
+Ackermann fonksiyonu $A(0, n) = n + 1$, $A(m + 1, 0) = A(m, 1)$ ve $A(m + 1, n + 1) = A(m, A(m + 1, n))$ ile tanımlanır. Onu Lean'de tanımlayın. Son çağrı daha küçük bir ikinci argüman üzerinde değildir, bu yüzden Lean bir ölçüye ihtiyaç duyar: iki argümandan oluşan, önce birinciye sonra ikinciye göre sıralanan ikiliyle `termination_by` verin. İkililerin bu sıralamasında her adımda küçülen sonsuz bir zincirin neden olmadığını açıklayın ve üç özyinelemeli çağrının her birinin bu sıralamada küçüldüğünü kontrol edin.
 :::
 
 ::: exercise exr:typ-girard {level=4 source=hurkens1995}

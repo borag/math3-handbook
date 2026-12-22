@@ -41,7 +41,7 @@ hq : q
 ⊢ q
 ```
 
-Her hedefin iki bölümü vardır. `⊢` işaretinin üstünde hipotezler bulunur: ispatın kullanabileceği adlar ve her birinin tipi. `p q : Prop` değişkenleri de bu anlamda hipotezdir, çünkü hipotez tipi olan bir addır ve bir ispat da her terim gibi bir terimdir. İşaretin altında amaç bulunur: kendisi için bir terim istenen tip. Bir hedefin `case left` gibi bir adı olabilir. Bu adı hedefi oluşturan taktik seçmiştir.
+Her hedefin iki parçası vardır. `⊢` işaretinin üstünde hipotezler bulunur: ispatın kullanabileceği adlar ve her birinin tipi. `p q : Prop` değişkenleri de bu anlamda hipotezdir, çünkü hipotez tipi olan bir addır ve bir ispat da her terim gibi bir terimdir. İşaretin altında amaç bulunur: kendisi için bir terim istenen tip. Bir hedefin `case left` gibi bir adı olabilir. Bu adı hedefi oluşturan taktik seçmiştir.
 
 ::: definition def:tac-tactic-state (Taktik durumu) {lean="none: an object of the elaborator, not a declaration"}
 Hedeflerden oluşan bir listeye **taktik durumu** (tactic state) denir. Her hedefin bir bağlamı vardır; bu bağlam $x_1 : A_1, \dots, x_n : A_n$ hipotezlerinin listesidir. Her hedefin ayrıca bir amacı vardır; bu amaç bir $B$ tipidir. $A_i$ tipi $x_1, \dots, x_{i-1}$ adlarını kullanabilir, $B$ ise hepsini kullanabilir. Bir hedefi *kapatmak*, onun bağlamında $B$ tipinde bir terim vermektir. Listenin ilk hedefi *ana hedeftir*.
@@ -101,7 +101,7 @@ hq : q
 ⊢ q
 ```
 
-Hata, kalan hedefleri adlarıyla birlikte sıralar. Odak noktasıyla, bir ispatın her parçası nerede bittiğini söyler. Uzun ispatların düzenine Kısım 3.6 döner.
+Hata, kalan hedefleri adlarıyla birlikte listeler. Odak noktasıyla, bir ispatın her parçası nerede bittiğini söyler. Uzun ispatların düzenine Kısım 3.6 döner.
 
 ::: check chk:tac-state
 1. `F4.and_intro'` ispatında `constructor` sonrasında hangi metadeğişkenler vardır ve tipleri nedir?
