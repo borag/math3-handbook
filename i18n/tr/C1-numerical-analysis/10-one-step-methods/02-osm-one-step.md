@@ -41,7 +41,7 @@ $n$. adımdaki **global hata** (global error) $e_n = y(t_n) - y_n$ olarak tanım
 
 Euler yönteminde Taylor teoremi, @prop:euler-method-error ispatındaki gibi, skaler durumda $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ verir. Bir sistemde aynı sonuç her bileşen için, kendi $\xi$ noktasıyla geçerlidir. Bu yüzden maksimum normda $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ olur.
 
-@fig:osm-local-global içindeki resim, $y' = y$ denkleminde $h = 0.25$ ile dört adım atan Euler yönteminde iki parçanın nasıl birleştiğini gösterir. Her $(t_n, y_n)$ noktasından denklemin bir çözümü geçer: $y_n e^{t - t_n}$. $y_n$'den atılan adım bu çözümü $y_n (e^{h} - 1 - h)$ yerel hatasıyla ıskalar. Yeni noktadan geçen çözüm bu sıçramayı $t = 1$'e taşır ve sıçrama yolda $e^{1 - t_{n + 1}}$ kadar büyür. Taşınan dört sıçrama $0.072$, $0.070$, $0.068$ ve $0.066$'dır ve toplamları $e - 1.25^{4} = 0.277$ global hatasıdır.
+@fig:osm-local-global içindeki resim, $y' = y$ denkleminde $h = 0.25$ ile dört adım atan Euler yönteminde iki parçanın nasıl birleştiğini gösterir. Her $(t_n, y_n)$ noktasından denklemin bir çözümü geçer: $y_n e^{t - t_n}$. $y_n$'den atılan adım bu çözümü $y_n (e^{h} - 1 - h)$ yerel hatasıyla ıskalar. Yeni noktadan geçen çözüm bu sıçramayı $t = 1$'e taşır ve sıçrama yolda $e^{1 - t_{n + 1}}$ katına çıkar. Taşınan dört sıçrama $0.072$, $0.070$, $0.068$ ve $0.066$'dır ve toplamları $e - 1.25^{4} = 0.277$ global hatasıdır.
 
 ::: figure fig:osm-local-global {fig=c1-osm-local-global width=0.8}
 $h = 0.25$ ile $y' = y$, $y(0) = 1$ için Euler yöntemi. Her Euler noktasından, o noktadan başlayan denklem çözümü geçer (gri). $t_{n + 1}$ anında Euler noktası bu çözümün yerel hata kadar altındadır ve gri eğri bu sıçramayı $t = 1$'e taşır. $e - y_4 = 0.277$ global hatası, taşınan dört sıçramanın toplamıdır.
@@ -99,7 +99,7 @@ Yeterince sürekli türevi olan her $f$ için $h \to 0$ ve $y_0 \to y(t_0)$ iken
 Sınır çoğu zaman gereğinden çok büyüktür. @fig:osm-gronwall içindeki resim, bu sınırı çözümü $e^{\sin t}$ olan $y' = y \cos t$, $y(0) = 1$ problemi için Euler yönteminin gerçek hatasıyla karşılaştırır. Burada $L = 1$ ve $\lvert y'' \rvert \le e$ olur. Hata $0.05$'in altında kalır ve $t = 10$ anında $0.01$'dir. Sınır ise $e^{t}$ gibi büyüyerek $300$'e ulaşır. Sınır, her farkın $e^{L t}$ gibi büyüdüğünü varsayar. Burada çözümler arasındaki farklar sırayla büyür ve küçülür, çünkü $\cos t$ işaret değiştirir.
 
 ::: figure fig:osm-gronwall {fig=c1-osm-gronwall width=0.8}
-$y' = y \cos t$, $y(0) = 1$ için $h = 0.01$ ile Euler yöntemi. Gerçek hata $\lvert y(t_n) - y_n \rvert$ (vurgu rengi) ve @thm:osm-convergence teoreminin $(K h / 2L)(e^{L t_n} - 1)$ sınırı ($K = e$ ve $L = 1$ ile, siyah), logaritmik ölçekte. Hata $0.05$'in altında kalır, sınır ise $t = 10$ anında $300$'e ulaşır.
+$y' = y \cos t$, $y(0) = 1$ için $h = 0.01$ ile Euler yöntemi. Gerçek hata $\lvert y(t_n) - y_n \rvert$ (vurgulu) ve @thm:osm-convergence teoreminin $(K h / 2L)(e^{L t_n} - 1)$ sınırı ($K = e$ ve $L = 1$ ile, siyah), logaritmik ölçekte. Hata $0.05$'in altında kalır, sınır ise $t = 10$ anında $300$'e ulaşır.
 :::
 
 $y' = -50 y$ gibi, çözümleri birbirine yaklaşan bir problemde $e^{L t}$ çarpanı gerçeği çok aşan bir üst kestirimdir; daha iyi sınırları Bölüm 12 verir.
@@ -113,7 +113,7 @@ $$ \frac{e^{\Lambda (T - t_0)} - 1}{\Lambda} \Big( C h^{p} + \frac{c u}{h} \Big)
 @fig:osm-rounding içindeki resim bunu doğrular. Çift duyarlıkta, $y' = y \cos t$ için klasik Runge-Kutta yönteminin hatası 4 eğimiyle azalarak $h = 10^{-3}$'te $10^{-14}$'e iner, sonra $h = 10^{-6}$'ya kadar $5 \cdot 10^{-14}$'ün altında kalır. Bir milyon adımın yuvarlama hataları kısmen birbirini götürür ve toplamları $10^{6} u = 10^{-10}$ değerinden çok küçüktür. Tek duyarlıkta, $u = 6 \cdot 10^{-8}$ ile, hata $h \approx 10^{-2}$ civarında $10^{-7}$'de azalmayı bırakır ve $h = 10^{-6}$'da yaklaşık $10^{-3}$'e çıkar. Orada her adım, büyüklüğü 1 olan bir değere büyüklüğü $10^{-6}$ olan bir artım ekler ve artım kendi basamaklarından yalnızca yaklaşık birini korur.
 
 ::: figure fig:osm-rounding {fig=c1-osm-rounding width=0.8}
-$y' = y \cos t$, $y(0) = 1$ için klasik Runge-Kutta yönteminin $t = 1$'deki hatası, $h$ adımına karşı, $10^{-1}$'den $10^{-6}$'ya kadar; çift duyarlık (vurgu rengi) ve tek duyarlık (siyah). Çift duyarlık hatası 4 eğimiyle yaklaşık $10^{-14}$'e kadar azalır ve orada kalır. Tek duyarlık hatası $h = 10^{-2}$ civarında en küçüktür, yaklaşık $5 \cdot 10^{-8}$, ve daha küçük adımlarda büyür.
+$y' = y \cos t$, $y(0) = 1$ için klasik Runge-Kutta yönteminin $t = 1$'deki hatası, $h$ adımına karşı, $10^{-1}$'den $10^{-6}$'ya kadar; çift duyarlık (vurgulu) ve tek duyarlık (siyah). Çift duyarlık hatası 4 eğimiyle yaklaşık $10^{-14}$'e kadar azalır ve orada kalır. Tek duyarlık hatası $h = 10^{-2}$ civarında en küçüktür, yaklaşık $5 \cdot 10^{-8}$, ve daha küçük adımlarda büyür.
 :::
 
 ::: pitfall pit:osm-tiny-steps

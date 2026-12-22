@@ -67,7 +67,7 @@ Normal denklemlerde $A^{\mathsf T} A$ ve $A^{\mathsf T} b$ oluşturulurken ve Ch
 @fig:dls-least-squares, 14'e kadar bütün dereceler için iki hatayı gösterir. 10'un kuvvetleri ölçeğinde vurgu rengindeki çizgi, koşul sayısının karesinin öngördüğü gibi siyah çizgiden yaklaşık iki kat hızlı yükselir. $d = 12$ için $\kappa_2(A) \approx 6.8 \cdot 10^{8}$ ve $\kappa_2(A)^{2} \approx 4.6 \cdot 10^{17}$ değeri $1/u$ değerinin yaklaşık 50 katıdır. Bu yüzden hesaplanan $A^{\mathsf T} A$ pozitif tanımlı olmaz ve Cholesky başarısız olur, QR ise hâlâ 7 doğru basamak verir.
 
 ::: figure fig:dls-least-squares {fig=c1-dls-least-squares width=0.9}
-$[0, 1]$ aralığının eşit aralıklı 50 noktasında, tek terimli tabanda $1 + t + \dots + t^{d}$ polinomuna yapılan en küçük kareler uyumunda bir katsayının en büyük hatası, $d$ derecesine göre ve 10'un kuvvetleri ölçeğinde. Siyah: Householder QR. Vurgu rengi: Cholesky ile normal denklemler. $\kappa_2(A)^{2} u$ değerinin 50 ya da daha büyük olduğu $d = 12$ ve sonrasında Cholesky pozitif olmayan bir pivotla karşılaşır. Üstteki içi boş noktalar bu başarısızlıkları işaretler.
+$[0, 1]$ aralığının eşit aralıklı 50 noktasında, tek terimli tabanda $1 + t + \dots + t^{d}$ polinomuna yapılan en küçük kareler uyumunda katsayı hatalarının en büyüğü, $d$ derecesine göre ve 10'un kuvvetleri ölçeğinde. Siyah: Householder QR. Vurgulu: Cholesky ile normal denklemler. $\kappa_2(A)^{2} u$ değerinin 50 ya da daha büyük olduğu $d = 12$ ve sonrasında Cholesky pozitif olmayan bir pivotla karşılaşır. Üstteki içi boş noktalar bu başarısızlıkları işaretler.
 :::
 
 Karşı örnek: $A$ kullanılan duyarlık için iyi koşullu olsa da normal denklemler başarısız olabilir. Läuchli matrisini alın [@lauchli1961]:
@@ -78,10 +78,10 @@ $\epsilon = 10^{-9}$ için $A$ matrisinin rankı 2'dir ve $\kappa_2(A) \approx 1
 
 Koşul sayısının karesi yalnızca normal denklemlerin bir kusuru değildir. Uyum kötü olduğunda en küçük kareler probleminin kendisi daha duyarlıdır. $A$ matrisinde $\epsilon$ bağıl büyüklüğündeki bir değişiklik, çözümü şu mertebede bir bağıl miktarda değiştirir:
 $$ \epsilon \left( \kappa_2(A) + \kappa_2(A)^{2} \frac{\lVert r \rVert_2}{\lVert A \rVert_2 \lVert x \rVert_2} \right) , $$
-burada $r = b - Ax$, çözümdeki artıktır [@bjorck1996, Bölüm 1]. Artık küçük olduğunda ilk terim baskındır ve QR, normal denklemlerden $\kappa_2(A)$ çarpanı kadar daha iyidir. Artık büyük olduğunda her yöntemde $\kappa^{2}$ terimi vardır ve normal denklemler çok az şey kaybeder. Normal denklemler ayrıca daha hızlıdır ve $\kappa_2(A)$ küçük olduğunda, örneğin $10^{3}$'ün altında olduğunda, tercih edilen yöntemdir, çünkü o zaman $\kappa_2(A)^{2} u$ hâlâ küçüktür.
+burada $r = b - Ax$, çözümdeki artıktır [@bjorck1996, Bölüm 1]. Artık küçük olduğunda ilk terim baskındır ve QR daha iyidir: normal denklemlerin hatası QR'ninkinin $\kappa_2(A)$ katı büyüklüğündedir. Artık büyük olduğunda her yöntemde $\kappa^{2}$ terimi vardır ve normal denklemler çok az şey kaybeder. Normal denklemler ayrıca daha hızlıdır ve $\kappa_2(A)$ küçük olduğunda, örneğin $10^{3}$'ün altında olduğunda, tercih edilen yöntemdir, çünkü o zaman $\kappa_2(A)^{2} u$ hâlâ küçüktür.
 
 ::: pitfall pit:dls-monomials
-$[0, 1]$ üzerindeki $1, t, \dots, t^{d}$ tek terimlileri kötü koşullu bir taban oluşturur: @fig:dls-least-squares içinde $\kappa_2(A)$ her derece için yaklaşık 6 çarpanıyla büyür. Hiçbir çözücü bunu düzeltemez. Yüksek dereceli uyumlar için [[orthogonal-polynomial|ortogonal polinomlardan]] ya da Chebyshev polinomlarından oluşan bir taban kullanın (@sec:bap-least-squares).
+$[0, 1]$ üzerindeki $1, t, \dots, t^{d}$ tek terimlileri kötü koşullu bir taban oluşturur: @fig:dls-least-squares içinde $\kappa_2(A)$, derece 1 arttıkça yaklaşık 6 katına çıkar. Hiçbir çözücü bunu düzeltemez. Yüksek dereceli uyumlar için [[orthogonal-polynomial|ortogonal polinomlardan]] ya da Chebyshev polinomlarından oluşan bir taban kullanın (@sec:bap-least-squares).
 :::
 
 ::: check chk:dls-least-squares

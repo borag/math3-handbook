@@ -14,7 +14,7 @@ $$ C \le -\frac{1}{12} . $$ {#eq:stf-barrier-constant}
 Yamuk yönteminin mertebesi 2'dir ve $C = -\frac{1}{12}$'dir.
 :::
 
-Demek ki mertebesi 2 olan A-kararlı yöntemler arasında en küçük büyüklükte hata sabiti yamuk yönteminindir. BDF2 için $C = -\frac{1}{3}$'tür. İspat, Dahlquist'in fikrini Hairer ve Wanner'in sunduğu biçimde izler [@hairer1996, Kısım V.1]. A-kararlılığı $\sigma/\rho$ fonksiyonu üzerinde bir işaret koşuluna çevirir, bu fonksiyonu bir yarı düzleme taşır ve sonsuzdaki iki açılımı karşılaştırır.
+Demek ki mertebesi 2 olan A-kararlı yöntemler arasında hata sabiti büyüklükçe en küçük olan, yamuk yöntemidir. BDF2 için $C = -\frac{1}{3}$'tür. İspat, Dahlquist'in fikrini Hairer ve Wanner'in sunduğu biçimde izler [@hairer1996, Kısım V.1]. A-kararlılığı $\sigma/\rho$ fonksiyonu üzerinde bir işaret koşuluna çevirir, bu fonksiyonu bir yarı düzleme taşır ve sonsuzdaki iki açılımı karşılaştırır.
 
 ## İspat
 

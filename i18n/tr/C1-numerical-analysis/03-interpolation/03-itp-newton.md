@@ -53,7 +53,7 @@ ve gerçekten $p(4) = 1 + 8 - 12 + 8 = 5$'tir.
 @ex:itp-table örneğinin bölünmüş fark tablosu. Her eleman, @eq:itp-divided-rec denklemiyle solundaki iki elemandan elde edilir. Üst kenar $1, 2, -1, \frac{2}{3}$ (vurgulu) Newton biçiminin katsayılarını tutar.
 :::
 
-Program tek bir sütunu yerinde tutar. $c_i$'yi alttan üzerine yazar, böylece $c_i$'ye gerek duyulduğunda $c_{i - 1}$ hâlâ eski değeri tutar. Tablo $n(n + 1)/2$ bölme tutar. Newton biçimi sonra iç içe çarpmayla hesaplanır, tıpkı Horner algoritmasının (@def:flp-horner) tek terimli biçimi hesaplaması gibi, $n$ çarpmayla.
+Program tek bir sütunu yerinde tutar. $c_i$'yi alttan üzerine yazar, böylece $c_i$ hesaplanırken gereken $c_{i - 1}$ hâlâ eski değerini tutar. Tablo $n(n + 1)/2$ bölme tutar. Newton biçimi sonra iç içe çarpmayla hesaplanır, tıpkı Horner algoritmasının (@def:flp-horner) tek terimli biçimi hesaplaması gibi, $n$ çarpmayla.
 
 ```go file=examples/C1/interp/interp.go region=divided
 c := append([]float64(nil), f...)
@@ -85,7 +85,7 @@ $$ f[x_0, \dots, x_n] = \frac{f^{(n)}(\xi)}{n!} . $$
 :::
 
 ::: proof
-$g = f - p_n$ fonksiyonu $n + 1$ düğümde sıfırdır. Rolle teoremine (@thm:rolle) göre $g'$, her komşu düğüm çifti arasında kesin olarak birer tane olmak üzere $n$ noktada sıfırdır. Rolle teoremini $n - 1$ kez daha uygulamak $g^{(n)}(\xi) = 0$ olan bir $\xi$ verir. $p_n^{(n)}$ sabit $n! \, f[x_0, \dots, x_n]$ olduğundan iddia çıkar.
+$g = f - p_n$ fonksiyonu $n + 1$ düğümde sıfırdır. Rolle teoremine (@thm:rolle) göre $g'$, komşu her iki düğümün arasında, düğümlerin kendisi dışında, birer tane olmak üzere $n$ noktada sıfırdır. Rolle teoremini $n - 1$ kez daha uygulamak $g^{(n)}(\xi) = 0$ olan bir $\xi$ verir. $p_n^{(n)}$ sabit $n! \, f[x_0, \dots, x_n]$ olduğundan iddia çıkar.
 :::
 
 $n = 1$ için bu, ortalama değer teoremidir. Bir karşı örnek $\xi$'nin düğümlere bağlı olduğunu gösterir: $f(x) = x^3$ ve $0, 1, 2$ düğümleri için $f[0, 1] = 1$, $f[1, 2] = 7$ ve $f[0, 1, 2] = 3$ bulunur. Bu değer $\xi = 1$ için $f''(\xi)/2 = 3\xi$'ye eşittir, ama $f''(0)/2 = 0$'a eşit değildir.

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Kısmi pivotlama
 
-[[partial-pivoting|Kısmi pivotlama]], $k$. adımdan önce $k$. satırı, $\lvert a_{rk}^{(k)} \rvert$ değeri en büyük olan $r \ge k$ satırıyla değiştirir. Böylece her çarpan için $\lvert l_{ik} \rvert \le 1$ olur. Satır değişimleri bir permütasyon matrisi $P$ içinde toplanır ve ayrışım $PA = LU$ olur. Go programı $P$'yi bir satır numaraları listesi olarak saklar ve değişimleri dizinin satırlarını değiştirerek yapar.
+[[partial-pivoting|Kısmi pivotlama]], $k$. adımdan önce $k$. satırı, $\lvert a_{rk}^{(k)} \rvert$ değeri en büyük olan $r \ge k$ satırıyla değiştirir. Böylece her çarpan için $\lvert l_{ik} \rvert \le 1$ olur. Satır değişimleri bir permütasyon matrisi $P$ içinde toplanır ve ayrışım $PA = LU$ olur. Go programı $P$'yi bir satır numaraları listesi olarak saklar ve değişimleri dizinin satırlarının yerini değiştirerek yapar.
 
 ```go file=examples/C1/linsys/linsys.go region=lu-partial
 for k := 0; k < n; k++ {
@@ -45,7 +45,7 @@ partial pivoting: [1 1]
 growth of W_10:   512
 ```
 
-Örnek: $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ için kısmi pivotlama satırları değiştirir ve $PA = LU$ elde edilir; burada $L = \begin{pmatrix} 1 & 0 \\ 1/3 & 1 \end{pmatrix}$ ve $U = \begin{pmatrix} 3 & 4 \\ 0 & 2/3 \end{pmatrix}$'tür.
+Örnek: $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ için kısmi pivotlama satırların yerini değiştirir ve $PA = LU$ elde edilir; burada $L = \begin{pmatrix} 1 & 0 \\ 1/3 & 1 \end{pmatrix}$ ve $U = \begin{pmatrix} 3 & 4 \\ 0 & 2/3 \end{pmatrix}$'tür.
 
 Her tersinir matrisin kısmi pivotlamayla bir $PA = LU$ ayrışımı vardır: $k$. adımda kalan bloğun ilk sütunu sıfır olamaz, çünkü o zaman $A$ tekil olurdu. Maliyet $\frac{1}{2} n^{2}$ karşılaştırmadır ve bu, $\frac{2}{3} n^{3}$ flop yanında küçüktür.
 
@@ -75,7 +75,7 @@ Tersinir bir $n \times n$ matris üzerinde kısmi pivotlamalı yok etme için $\
 :::
 
 ::: proof
-Bu, A2'nin @prop:nla-growth önermesidir ve ispatı kısadır. Bir adım $a_{ij}$ elemanını $a_{ij} - l_{ik} a_{kj}$ ile değiştirir ve $\lvert l_{ik} \rvert \le 1$ olduğundan en büyük eleman en çok iki katına çıkar; $n - 1$ adım vardır. $W_n$ için pivot adaylarının hepsinin büyüklüğü 1'dir, bu yüzden hiçbir satır değiştirilmez ve $k$. adım, $k$. satırın altındaki son sütunu iki katına çıkarır. $U$'nun son sütunu $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$ olur.
+Bu, A2'nin @prop:nla-growth önermesidir ve ispatı kısadır. Bir adım $a_{ij}$ elemanını $a_{ij} - l_{ik} a_{kj}$ ile değiştirir ve $\lvert l_{ik} \rvert \le 1$ olduğundan en büyük eleman en çok iki katına çıkar; $n - 1$ adım vardır. $W_n$ için pivot adaylarının hepsinin büyüklüğü 1'dir, bu yüzden hiçbir satırın yeri değişmez ve $k$. adım, son sütunun $k$. satırın altında kalan kısmını iki katına çıkarır. $U$'nun son sütunu $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$ olur.
 :::
 
 $n = 60$ için $2^{59} \approx 5.8 \cdot 10^{17}$ sınırının $u$ ile çarpımı 1'den büyüktür, yani hiçbir şey garanti etmez. Yine de kısmi pivotlama her kütüphanenin yöntemidir. @fig:dls-growth nedenini gösterir: rastgele matrislerde büyüme küçüktür ve $n$ ile yavaş artar. Büyümesi fazla olan matrisler vardır ve bazıları uygulamada ortaya çıkar, ama nadirdir [@trefethenbau1997, Ders 22].
@@ -86,9 +86,9 @@ Kısmi pivotlamanın büyüme çarpanının $n$'ye göre grafiği; iki eksen de 
 
 ## Tam pivotlama
 
-$k$. adımın pivotu olarak kalan bloğun tamamındaki en büyük elemanı seçen ve onu $(k, k)$ konumuna getirmek için hem satırları hem sütunları değiştiren yönteme **tam pivotlama** (complete pivoting) denir. Sonuç, iki permütasyonlu bir $PAQ = LU$ ayrışımıdır. En kötü durumda büyümesi çok daha küçüktür: Wilkinson şunu ispatlamıştır [@wilkinson1961]
+$k$. adımın pivotu olarak kalan bloğun tamamındaki en büyük elemanı seçen ve onu $(k, k)$ konumuna getirmek için hem satırların hem sütunların yerini değiştiren yönteme **tam pivotlama** (complete pivoting) denir. Sonuç, iki permütasyonlu bir $PAQ = LU$ ayrışımıdır. En kötü durumda büyümesi çok daha küçüktür: Wilkinson şunu ispatlamıştır [@wilkinson1961]
 $$ \rho_n \le n^{1/2} \bigl( 2 \cdot 3^{1/2} \cdot 4^{1/3} \cdots n^{1/(n - 1)} \bigr)^{1/2} , $$
-Bu sınır $n = 10$ için yaklaşık $19$, $n = 100$ için $3.6 \cdot 10^{3}$ eder ve her $2^{cn}$ kuvvetinden daha yavaş büyür. Pivot araması yaklaşık $\frac{1}{3} n^{3}$ karşılaştırmaya mal olur; bu, flop sayısının yarısıdır ve verileri matrisin her yerinde taşır. Kısmi pivotlama uygulamada karşılaşılan matrisler için kararlı olduğundan, tam pivotlama yalnızca garantili bir sınır gerektiğinde kullanılır.
+Bu sınır $n = 10$ için yaklaşık $19$, $n = 100$ için $3.6 \cdot 10^{3}$ eder ve her $2^{cn}$ kuvvetinden daha yavaş büyür. Pivot araması yaklaşık $\frac{1}{3} n^{3}$ karşılaştırmaya mal olur; bu, flop sayısının yarısıdır. Arama ayrıca verileri matrisin her yerinde taşır. Kısmi pivotlama uygulamada karşılaşılan matrisler için kararlı olduğundan, tam pivotlama yalnızca garantili bir sınır gerektiğinde kullanılır.
 
 ::: pitfall pit:dls-scaling
 Kısmi pivotlama elemanların büyüklüklerini karşılaştırır, bu yüzden satırların ölçeklenmesine bağlıdır. @fig:dls-opening içindeki sistemin ilk denklemini $10^{30}$ ile çarpın: denklem $10^{10} x_1 + 10^{30} x_2 = 10^{30}$ olur, kısmi pivotlama artık ilk satırı pivot satır olarak tutar ve hesaplanan $x_1$ yine 0 çıkar. Kötü ölçeklenmiş bir sistemin satırlarını, pivot seçimine güvenmeden önce benzer büyüklüklere getirin.

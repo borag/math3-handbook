@@ -77,16 +77,16 @@ $$ \sigma^{2} - 1 = \frac{4\kappa}{(\kappa - 1)^{2}} , \qquad \sigma + \sqrt{\si
 Böylece $\max_i \lvert p(\lambda_i) \rvert \le 2 \bigl( (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1) \bigr)^{k}$ olur ve @eq:itm-cg-minmax sınırı verir.
 :::
 
-En dik inişle karşılaştırın. Orada adım başına çarpan $(\kappa - 1)/(\kappa + 1) \approx 1 - 2/\kappa$ değerindedir. Burada ise $(\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1) \approx 1 - 2/\sqrt{\kappa}$ olur. A-norm hatasını $\varepsilon$ çarpanı kadar küçültmek için sınır yaklaşık
+En dik inişle karşılaştırın. Orada adım başına çarpan $(\kappa - 1)/(\kappa + 1) \approx 1 - 2/\kappa$ değerindedir. Burada ise $(\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1) \approx 1 - 2/\sqrt{\kappa}$ olur. A-norm hatasını $\varepsilon$ katına indirmek için sınır yaklaşık
 $$ k \approx \frac{\sqrt{\kappa}}{2} \ln \frac{2}{\varepsilon} $$ {#eq:itm-cg-steps}
 adım ister. $\kappa = 10^{4}$ ve $\varepsilon = 10^{-8}$ için bu yaklaşık 960 adımdır, en dik inişte ise yaklaşık $10^{5}$ adım gerekir.
 
-Model problemde $\kappa \approx 4/(\pi^{2} h^{2})$ olduğundan $\sqrt{\kappa} \approx 2/(\pi h)$ ve $k \approx \ln(2/\varepsilon) / (\pi h)$ olur. Adım sayısı, en iyi $\omega$ ile SOR'daki gibi $h^{-1}$ ile büyür, ama hiçbir parametre gerekmez. $m = 16, 32, 64, 128$ için Go kodu, artığı $10^{8}$ kat küçültmek üzere 28, 59, 119 ve 239 adım ister. $h$ yarıya indiğinde sayı, sınırın dediği gibi ikiye katlanır, ama yaklaşık üç kat daha küçüktür.
+Model problemde $\kappa \approx 4/(\pi^{2} h^{2})$ olduğundan $\sqrt{\kappa} \approx 2/(\pi h)$ ve $k \approx \ln(2/\varepsilon) / (\pi h)$ olur. Adım sayısı, en iyi $\omega$ ile SOR'daki gibi $h^{-1}$ ile büyür, ama hiçbir parametre gerekmez. $m = 16, 32, 64, 128$ için Go kodu, artığı $10^{8}$'de birine indirmek için 28, 59, 119 ve 239 adım ister. $h$ yarıya indiğinde sayı, sınırın dediği gibi ikiye katlanır, ama sınırın verdiği sayının yaklaşık üçte biridir.
 
-Sınır yalnızca $\lambda_1$ ve $\lambda_n$ değerlerini kullanır ve $[\lambda_1, \lambda_n]$ içindeki bütün spektrumlar üzerinden en kötü durumdur. @fig:itm-cg-bound, $\kappa = 1000$ olan iki spektrumu gösterir. Özdeğerler aralığın uçlarında Chebyshev noktaları gibi yığıldığında hata sınırı yakından izler. Eşit aralıklı dağıldıklarında hata önce sınırı izler, sonra daha hızlı düşer. Yöntem, sonuçta uçtaki özdeğerleri ortadan kaldırmıştır ve geri kalanın koşul sayısı daha küçüktür. Buna [süperlineer yakınsama]{.idx} denir.
+Sınır yalnızca $\lambda_1$ ve $\lambda_n$ değerlerini kullanır ve $[\lambda_1, \lambda_n]$ içindeki bütün spektrumlar üzerinden en kötü durumdur. @fig:itm-cg-bound, $\kappa = 1000$ olan iki spektrumu gösterir. Özdeğerler aralığın uçlarında Chebyshev noktaları gibi yığıldığında hata, sınırı yakından izler. Eşit aralıklı dağıldıklarında hata önce sınırı izler, sonra daha hızlı düşer. Yöntem, sonuçta uçtaki özdeğerleri ortadan kaldırmıştır ve geri kalanın koşul sayısı daha küçüktür. Buna [süperlineer yakınsama]{.idx} denir.
 
 ::: figure fig:itm-cg-bound {fig=c1-itm-cg-bound width=0.85}
-Mertebesi 500, $\kappa = 1000$ olan ve $b$ birlerden oluşan iki köşegen matris için eşlenik gradyanların bağıl A-norm hatası; kesikli çizgi @eq:itm-cg-bound sınırıdır. Özdeğerleri $[1, 1000]$ aralığının iki ucunda Chebyshev noktaları gibi yığıldığında (vurgu rengi) hata sınıra yakın kalır. Eşit aralıklı özdeğerlerde (siyah) hata, $10^{-8}$ değerine sınırdan 30'dan fazla adım önce ulaşır.
+Mertebesi 500 ve $\kappa = 1000$ olan iki köşegen matris için, $b$ birlerden oluşan vektörken eşlenik gradyanların bağıl A-norm hatası; kesikli çizgi @eq:itm-cg-bound sınırıdır. Özdeğerleri $[1, 1000]$ aralığının iki ucunda Chebyshev noktaları gibi yığıldığında (vurgulu) hata sınıra yakın kalır. Eşit aralıklı özdeğerlerde (siyah) hata, $10^{-8}$ değerine sınırdan 30'dan fazla adım önce ulaşır.
 :::
 
 ## Kümeler ve aykırı değerler
@@ -96,7 +96,7 @@ $$ p(t) = \prod_{j = 1}^{r} \Bigl( 1 - \frac{t}{\mu_j} \Bigr) \cdot \frac{T_{k -
 burada $s$, $[a, b]$ aralığını $[-1, 1]$ üzerine götüren dönüşümdür. $[a, b]$ üzerinde birinci çarpanın mutlak değeri en çok 1'dir, çünkü $0 < t < \mu_j$. Böylece $r$ adım sonra sınır, sanki koşul sayısı $b/a$ imiş gibi davranır (@exr:itm-cg-cluster). Birkaç aykırı değer, her biri için birkaç adıma mal olur. @fig:itm-clusters bunu gösterir. İki matrisin de koşul sayısı $\kappa = 100$'dür. Spektrum $[1, 100]$ üzerine dağılmışken eşlenik gradyanlar sekiz basamak için yaklaşık 80 adım ister. $[1, 1.2]$ içinde 390 özdeğer ve 100'e kadar on aykırı değer olduğunda 20'den az adım yeter.
 
 ::: figure fig:itm-clusters {fig=c1-itm-clusters width=0.85}
-$\kappa = 100$ olan, mertebesi 400 iki köşegen matris üzerinde eşlenik gradyanlar. Siyah: özdeğerler $[1, 100]$ üzerine eşit dağılmış. Vurgu rengi: $[1, 1.2]$ içinde 390 özdeğer ve 5 ile 100 arasında 10 aykırı değer. Kümelenmiş matris, aykırı değerlerle uğraşmak için yaklaşık on adım ister ve sonra sanki $\kappa$ 1.2 imiş gibi yakınsar.
+$\kappa = 100$ olan, mertebesi 400 iki köşegen matris üzerinde eşlenik gradyanlar. Siyah: özdeğerler $[1, 100]$ üzerine eşit dağılmış. Vurgulu: $[1, 1.2]$ içinde 390 özdeğer ve 5 ile 100 arasında 10 aykırı değer. Kümelenmiş matris, aykırı değerlerle uğraşmak için yaklaşık on adım ister ve sonra sanki $\kappa$ 1.2 imiş gibi yakınsar.
 :::
 
 Bir sonraki kısmın nedeni budur. Sistemi, özdeğerleri kümelenecek biçimde değiştirebilirsek eşlenik gradyanlar hızlanır.
@@ -106,7 +106,7 @@ Kayan noktalı aritmetikte artıklar birkaç adım sonra ortogonalliklerini yiti
 :::
 
 ::: pitfall pit:itm-cg-stopping
-Teorinin denetlediği A-norm hatası, çalışma sırasında elde değildir. Kod, $\lVert r_k \rVert_2 / \lVert b \rVert_2$ küçük olduğunda durur. $\lVert e_k \rVert_2 \le \lVert A^{-1} \rVert_2 \lVert r_k \rVert_2$ olduğundan küçük bir artık, $\kappa$ kat kadar büyük bir bağıl hata verebilir. A-norm hatası düşerken artık da bazı adımlarda yükselebilir.
+Teorinin denetlediği A-norm hatası, çalışma sırasında elde değildir. Kod, $\lVert r_k \rVert_2 / \lVert b \rVert_2$ küçük olduğunda durur. $\lVert e_k \rVert_2 \le \lVert A^{-1} \rVert_2 \lVert r_k \rVert_2$ olduğundan küçük bir bağıl artık, kendisinin $\kappa$ katına varan bir bağıl hata verebilir. Ayrıca A-norm hatası düşerken artığın normu bazı adımlarda yükselebilir.
 :::
 
 ::: check chk:itm-cg

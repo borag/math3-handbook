@@ -85,7 +85,7 @@ $\rho(\zeta) = \zeta - 1$ ve $\sigma(\zeta) = \zeta$, bu yüzden $z(\theta) = (e
 ::: solution exr:stf-bdf2-a-stable
 $\rho(\zeta)/\sigma(\zeta) = \frac{3}{2} (1 - \frac{4}{3} \zeta^{-1} + \frac{1}{3} \zeta^{-2})$. $\zeta = e^{i \theta}$ ile,
 $$ \operatorname{Re} z(\theta) = \tfrac{3}{2} \big( 1 - \tfrac{4}{3} \cos \theta + \tfrac{1}{3} \cos 2 \theta \big) = \tfrac{3}{2} \cdot \tfrac{2}{3} \big( 1 - 2 \cos \theta + \cos^{2} \theta \big) = (1 - \cos \theta)^{2} . $$
-Demek ki sınır eğrisi $\operatorname{Re} z \ge 0$ içinde kalır ve sanal ekseni yalnızca $z = 0$'da keser. $\{ \operatorname{Re} z \le 0 \} \setminus \{ 0 \}$ kümesi bağlantılıdır ve eğriyi kesmez, bu yüzden tek bir $G$ bileşeninin içinde kalır ve $z_\infty = \frac{3}{2}$ bu bileşende değildir. $z = -1$ için $5 \zeta^{2} - 4 \zeta + 1$ polinomunun kökleri $0.4 \pm 0.2 i$'dir ve diskin içindedir. @prop:stf-boundary-locus gereğince $G$'nin tamamı bölgenin içindedir. $z = 0$ da sıfır kararlılık nedeniyle bölgededir, bu yüzden BDF2 A-kararlıdır.
+Demek ki sınır eğrisi $\operatorname{Re} z \ge 0$ içinde kalır ve sanal ekseni yalnızca $z = 0$'da keser. $\{ \operatorname{Re} z \le 0 \} \setminus \{ 0 \}$ kümesi bağlantılıdır ve eğriyi kesmez, bu yüzden aynı $G$ bileşeninin içinde kalır ve $z_\infty = \frac{3}{2}$ bu bileşende değildir. $z = -1$ için $5 \zeta^{2} - 4 \zeta + 1$ polinomunun kökleri $0.4 \pm 0.2 i$'dir ve diskin içindedir. @prop:stf-boundary-locus gereğince $G$'nin tamamı bölgenin içindedir. $z = 0$ da sıfır kararlılık nedeniyle bölgededir, bu yüzden BDF2 A-kararlıdır.
 :::
 
 ::: solution exr:stf-gauss-one
@@ -109,7 +109,7 @@ Mutlak tolerans, bağıl toleransın $10^{-4}$ katı olacak şekilde server3 üz
 | BDF2 | $10^{-8}$ | 1747 | 3498 | 3 |
 | Dormand-Prince | $10^{-6}$ | 36140 | 296305 | 13244 |
 
-Mertebesi $p$ olan bir yöntem $h^{p + 1}$ büyüklüğünde bir yerel hatayı kontrol eder, bu yüzden $h$, $\mathrm{tol}^{1/(p + 1)}$ gibi ölçeklenir. BDF2 için toleransta 100 katlık değişim $100^{1/3} = 4.6$ kat daha fazla adım öngörür ve adım sayısı $4.4$ kat artar. Radau IIA için $100^{1/6} = 2.2$ öngörür ve adım sayısı $1.5$ kat artar. Adım sayısı bu kadar azken, başlangıç ve kontrolcünün $h$ büyümesi üzerindeki sınırları adımların büyük bir bölümünü belirler.
+Mertebesi $p$ olan bir yöntem $h^{p + 1}$ büyüklüğünde bir yerel hatayı kontrol eder, bu yüzden $h$, $\mathrm{tol}^{1/(p + 1)}$ gibi ölçeklenir. BDF2 için toleranstaki 100 çarpanı, adım sayısının $100^{1/3} = 4.6$ katına çıkacağını öngörür; sayı gerçekte $4.4$ katına çıkar. Radau IIA için öngörü $100^{1/6} = 2.2$ katıdır; sayı gerçekte $1.5$ katına çıkar. Adım sayısı bu kadar azken, başlangıç ve kontrolcünün $h$ büyümesi üzerindeki sınırları adımların büyük bir bölümünü belirler.
 :::
 
 ::: hint exr:stf-explicit-bound

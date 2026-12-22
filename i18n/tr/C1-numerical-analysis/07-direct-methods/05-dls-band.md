@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 3'teki doğal kübik spline, 1000 düğüm için 999. mertebeden @eq:itp-spline-system sisteminin çözülmesini gerektirir. Yoğun LU bunun için $\frac{2}{3} \cdot 999^{3} \approx 6.6 \cdot 10^{8}$ flop harcar. Oysa her satırda köşegenin yanında en çok üç sıfırdan farklı eleman vardır ve yok etme, köşegenden uzaktaki sıfırlara hiç dokunmak zorunda değildir. Bu durumda çözümün maliyeti yaklaşık $8 \cdot 999 \approx 8000$ flop olur ve aşağıda ispatlayacağımız gibi satır değiştirmeye gerek kalmaz. Bu kısım, yok etmeyi daha ucuz ya da daha güvenli yapan yapıları bir araya getirir: pozitif tanımlı matrisler, bant matrisler ve köşegen baskın matrisler.
+Bölüm 3'teki doğal kübik spline, 1000 düğüm için 999. mertebeden @eq:itp-spline-system sisteminin çözülmesini gerektirir. Yoğun LU bunun için $\frac{2}{3} \cdot 999^{3} \approx 6.6 \cdot 10^{8}$ flop harcar. Oysa her satırda köşegenin yanında en çok üç sıfırdan farklı eleman vardır ve yok etme, köşegenden uzaktaki sıfırlara hiç dokunmak zorunda değildir. Bu durumda çözümün maliyeti yaklaşık $8 \cdot 999 \approx 8000$ flop olur ve aşağıda ispatlayacağımız gibi satırların yerini değiştirmeye gerek kalmaz. Bu kısım, yok etmeyi daha ucuz ya da daha güvenli yapan yapıları bir araya getirir: pozitif tanımlı matrisler, bant matrisler ve köşegen baskın matrisler.
 
 ## Bant matrisler
 
@@ -14,7 +14,7 @@ Bölüm 3'teki doğal kübik spline, 1000 düğüm için 999. mertebeden @eq:itp
 $n \times n$ boyutlu bir $A$ matrisinde, $i > j + p$ veya $j > i + q$ olduğunda her zaman $a_{ij} = 0$ ise $A$ matrisine alt bant genişliği $p$ ve üst bant genişliği $q$ olan bir **bant matris** (band matrix) denir. $p = q = 1$ olan bir bant matrise **üç köşegenli matris** (tridiagonal matrix) denir.
 :::
 
-Örnek: @eq:itp-spline-system matrisi üç köşegenlidir. Bir doğru üzerindeki ikinci farkın $-u_{i - 1} + 2u_i - u_{i + 1}$ matrisi üç köşegenlidir. $m \times m$ noktalı bir kare ızgarada, satır satır numaralandırılırsa $p = q = m$ olan bir bant matris olur.
+Örnek: @eq:itp-spline-system matrisi üç köşegenlidir. Bir doğru üzerindeki $-u_{i - 1} + 2u_i - u_{i + 1}$ ikinci farkının matrisi üç köşegenlidir. $m \times m$ noktalı bir kare ızgarada, satır satır numaralandırılırsa $p = q = m$ olan bir bant matris olur.
 
 Karşı örnek: son satırı ve son sütunu dolu, başka yerde yalnızca köşegeni olan bir matrisin (aşağıya ve sağa bakan bir ok) yalnızca $3n - 2$ sıfırdan farklı elemanı vardır ama bant genişliği $n - 1$'dir. Bant genişliği, bilinmeyenlerin sırasına bağlıdır.
 
@@ -28,13 +28,13 @@ $A$ matrisinin alt bant genişliği $p$, üst bant genişliği $q$ olsun.
 ::: proof
 (1) $k$ adımı üzerinden tümevarımla. Kalan bloğun bant biçiminde olduğunu varsayalım. $k$. sütunda sıfırdan farklı elemanlar yalnızca $k, \dots, k + p$ satırlarındadır, $k$. satırda ise yalnızca $k, \dots, k + q$ sütunlarındadır. Böylece $k$. adım, her biri bir bölmeyle, en çok $p$ çarpan hesaplar ve yalnızca $k < i \le k + p$ ve $k < j \le k + q$ olan $(i, j)$ elemanlarını, her birini bir çarpma ve bir çıkarmayla değiştirir. Böyle bir eleman için $i - j \le (k + p) - (k + 1) < p$ ve $j - i \le (k + q) - (k + 1) < q$ olur. Değişen her eleman bandın içinde kalır ve bandın dışındaki sıfırlar sıfır olarak kalır. Böylece bant biçimi korunur ve $k$. adımın maliyeti en çok $p + 2pq$ floptur.
 
-(2) $k$. adımda pivot adayları $k, \dots, k + p$ satırlarındadır. $k + p$ satırında sıfırdan farklı elemanlar $k + p + q$ sütununa kadar uzanır. Bu yüzden değiştirmeden sonra $U$'nun $k$. satırında sıfırdan farklı elemanlar $k + p + q$ sütununa kadar uzanır. $k$. adımın çarpanları, $k$. sütunun $k + 1, \dots, k + p$ satırlarındaki elemanlardır, dolayısıyla $L$'nin her sütununda en çok $p$ tane vardır. $k$ üzerinden tümevarım, kalan her bloğun $i$. satırında sıfırdan farklı elemanların en çok $i + p + q$ sütununa kadar uzandığını gösterir (@exr:dls-band-pivot).
+(2) $k$. adımda pivot adayları $k, \dots, k + p$ satırlarındadır. $k + p$ satırında sıfırdan farklı elemanlar $k + p + q$ sütununa kadar uzanır. Bu yüzden yer değiştirmeden sonra $U$'nun $k$. satırında sıfırdan farklı elemanlar $k + p + q$ sütununa kadar uzanır. $k$. adımın çarpanları, $k$. sütunun $k + 1, \dots, k + p$ satırlarındaki elemanlardır, dolayısıyla $L$'nin her sütununda en çok $p$ tane vardır. $k$ üzerinden tümevarım, kalan her bloğun $i$. satırında sıfırdan farklı elemanların en çok $i + p + q$ sütununa kadar uzandığını gösterir (@exr:dls-band-pivot).
 :::
 
-$p, q \ll n$ için $2npq$ maliyeti $n$ ile doğrusaldır ve depolama $n^{2}$ yerine $n(p + q + 1)$ sayıdır. @fig:dls-band, $p = 2$ ve $q = 1$ olan bir matris için örüntüleri gösterir.
+$p, q \ll n$ için $2npq$ maliyeti $n$ ile doğrusaldır ve depolama $n^{2}$ yerine $n(p + q + 1)$ sayıdır. @fig:dls-band, $p = 2$ ve $q = 1$ olan bir matris için desenleri gösterir.
 
 ::: figure fig:dls-band {fig=c1-dls-band width=0.95}
-$p = 2$ ve $q = 1$ olan rastgele bir $10 \times 10$ bant matrisin (a), pivotsuz yok etmenin $L$ (b) ve $U$ (c) çarpanlarının ve kısmi pivotlamayla $U$'nun (d) sıfırdan farklı eleman örüntüsü. Pivotsuz çarpanlar bandın içinde kalır. Pivotlamada aşağıdaki $p$ kadar uzak bir yerden gelen satır pivot satırı olabilir ve $U$'nun üst bant genişliği $p + q = 3$ olur. (c)'de $U$'nun bandı dışındaki elemanlar vurgu renginde gösterilmiştir.
+$p = 2$ ve $q = 1$ olan rastgele bir $10 \times 10$ bant matrisin (a), pivotsuz yok etmenin $L$ (b) ve $U$ (c) çarpanlarının ve kısmi pivotlamayla $U$'nun (d) sıfırdan farklı eleman deseni. Pivotsuz çarpanlar bandın içinde kalır. Pivotlamada, en çok $p$ satır aşağıdan gelen bir satır pivot satırı olabilir ve $U$'nun üst bant genişliği $p + q = 3$ olur. (c)'de $U$'nun bandı dışındaki elemanlar vurgu renginde gösterilmiştir.
 :::
 
 ## Pozitif tanımlı matrisler
@@ -65,7 +65,7 @@ Elemanlar büyüyemediği için pivotlamaya gerek yoktur. $L L^{\mathsf T} = A$ 
 
 ::: theorem thm:dls-cholesky-stable (Cholesky'nin geri hatası)
 $A$, $(n + 1) u < 1$ koşulunu sağlayan $n$. mertebeden simetrik pozitif tanımlı bir matris olsun ve kayan noktalı Cholesky ayrışımı sonuna kadar çalışıp $\hat{L}$ çarpanını hesaplasın. O zaman $\hat{L} \hat{L}^{\mathsf T} = A + \Delta A$ olur ve şu eşitsizlik geçerlidir:
-$$ \lvert \Delta a_{ij} \rvert \le \frac{\gamma_{n + 1}}{1 - \gamma_{n + 1}} \sqrt{a_{ii} a_{jj}} \quad \text{her } i, j . $$
+$$ \lvert \Delta a_{ij} \rvert \le \frac{\gamma_{n + 1}}{1 - \gamma_{n + 1}} \sqrt{a_{ii} a_{jj}} \quad \text{şu değerlerin her biri için: } i, j . $$
 :::
 
 ::: proof
@@ -94,7 +94,7 @@ $$ \sum_{j \ge 2, \, j \ne i} \lvert a'_{ij} \rvert \le \sum_{j \ge 2, \, j \ne 
 Büyüme için, $j = i$ terimi çıkarılmadan aynı kestirim $\sum_{j \ge 2} \lvert a'_{ij} \rvert \le \sum_{j \ge 2} \lvert a_{ij} \rvert + \lvert a_{i1} \rvert = \sum_{j} \lvert a_{ij} \rvert$ verir. Yani bir satırdaki mutlak değerlerin toplamı yok etme boyunca hiç artmaz ve her ara matrisin $i$. satırındaki her eleman en çok $\sum_j \lvert a_{ij} \rvert < 2 \lvert a_{ii} \rvert \le 2 \max \lvert a_{ij} \rvert$ olur. Buradan $\rho_n \le 2$ çıkar.
 :::
 
-@thm:dls-wilkinson ve @cor:dls-normwise gereğince, pivotsuz yok etme bu durumda geriye doğru kararlıdır. Sütunlara göre kesin olarak köşegen baskın bir matris için kısmi pivotlama hiç satır değiştirmez (@exr:dls-dominance-columns) ve yine $\rho_n \le 2$ olur.
+@thm:dls-wilkinson ve @cor:dls-normwise gereğince, pivotsuz yok etme bu durumda geriye doğru kararlıdır. Sütunlara göre kesin olarak köşegen baskın bir matris için kısmi pivotlama hiçbir satırın yerini değiştirmez (@exr:dls-dominance-columns) ve yine $\rho_n \le 2$ olur.
 
 ## Thomas algoritması
 

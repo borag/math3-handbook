@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:osm-one-step
 1. $\Phi(t, y; h) = f(t + \frac{1}{2} h, y + \frac{1}{2} h f(t, y))$, $f$ sürekli olduğundan $h \to 0$ iken $f(t, y)$'ye yakınsar.
-2. Hata yaklaşık $C h^{3}$ olduğundan 8 çarpanıyla azalır ve yaklaşık $1.25 \cdot 10^{-5}$ olur.
+2. Hata yaklaşık $C h^{3}$ olduğundan 8'e bölünür ve yaklaşık $1.25 \cdot 10^{-5}$ olur.
 3. $h \Lambda = 0.01$ ile @lem:osm-discrete-gronwall gereğince: $a_{100} \le 10^{-6} (e - 1)/0.01 \approx 1.7 \cdot 10^{-4}$.
 :::
 
@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:osm-by-hand
 1. $y_1 = 1 + 0.5 (0 - 1) = 0.5$ ve $y_2 = 0.5 + 0.5 (0.5 - 0.5) = 0.5$. Çözümde $y(1) = 2/e = 0.7358$ olduğundan hata $0.236$'dır.
-2. $k_1 = f(0, 1) = -1$, $k_2 = f(0.5, 0.5) = 0$, $k_3 = f(0.5, 1) = -0.5$ ve $k_4 = f(1, 0.5) = 0.5$. Dolayısıyla $y_1 = 1 + (-1 + 0 - 1 + 0.5)/6 = 0.75$ ve hata $0.0142$'dir. Bu hata, iki kat değerlendirme karşılığında Euler yönteminkinden yaklaşık 17 kat küçüktür.
+2. $k_1 = f(0, 1) = -1$, $k_2 = f(0.5, 0.5) = 0$, $k_3 = f(0.5, 1) = -0.5$ ve $k_4 = f(1, 0.5) = 0.5$. Dolayısıyla $y_1 = 1 + (-1 + 0 - 1 + 0.5)/6 = 0.75$ ve hata $0.0142$'dir. Bu hata, iki kat değerlendirme karşılığında Euler yönteminkinin yaklaşık on yedide biridir.
 :::
 
 ::: solution exr:osm-heun-tableau
@@ -106,9 +106,9 @@ $C = C(t_n)$ yazalım. Bir adım $y(t_n + h) - y_h = C h^{p + 1} + O(h^{p + 2})$
 ::: solution exr:osm-arenstorf-work
 Paketin bir Linux sunucusunda çalıştırılması şu sayıları verdi.
 
-1. $20\,000$ adımlı RK4 ($80\,000$ değerlendirme) yörüngeyi ancak $0.46$ hatayla kapatır, $40\,000$ adımlı RK4 ($160\,000$ değerlendirme) ise $0.023$ hatayla. $20$ oranı $2^{4} = 16$'ya yakındır. $10^{-6}$ için hatanın bir kez daha $23\,000 \approx 12.3^{4}$ kat azalması gerekir, yani yaklaşık $490\,000$ adım ya da $2 \cdot 10^{6}$ değerlendirme gerekir.
+1. $20\,000$ adımlı RK4 ($80\,000$ değerlendirme) yörüngeyi ancak $0.46$ hatayla kapatır, $40\,000$ adımlı RK4 ($160\,000$ değerlendirme) ise $0.023$ hatayla. $20$ oranı $2^{4} = 16$'ya yakındır. $10^{-6}$ için hatanın bir kez daha $23\,000 \approx 12.3^{4}$ sayısına bölünmesi gerekir, yani yaklaşık $490\,000$ adım ya da $2 \cdot 10^{6}$ değerlendirme gerekir.
 2. $\mathrm{tol} = 10^{-8}$ ile `DoPri`, $1.5 \cdot 10^{-4}$ hata için $2113$ değerlendirme gerektirir; $10^{-10}$ ile $3.3 \cdot 10^{-6}$ hata için $4771$, $10^{-11}$ ile $3.6 \cdot 10^{-7}$ hata için $7561$ değerlendirme gerektirir.
-3. Altı basamak için uyarlamalı çift yaklaşık $7600$, sabit adımlı RK4 ise yaklaşık $2 \cdot 10^{6}$ değerlendirme gerektirir; bu yaklaşık 260 kat fazladır. Sabit adım, Ay'ın yakınından geçişler için yeterince küçük olmalıdır ve bu küçüklük her yerde kullanılır. Ayrıca burada global hatanın toleransın yaklaşık 30 000 katı olduğuna dikkat edin; @pit:osm-tolerance de bu konuda uyarır: yörünge, Ay'a yakınken küçük değişimlere duyarlıdır.
+3. Altı basamak için uyarlamalı çift yaklaşık $7600$, sabit adımlı RK4 ise yaklaşık $2 \cdot 10^{6}$ değerlendirme gerektirir; bu, ilkinin yaklaşık 260 katıdır. Sabit adım, Ay'ın yakınından geçişler için yeterince küçük olmalıdır ve bu küçüklük her yerde kullanılır. Ayrıca burada global hatanın toleransın yaklaşık 30 000 katı olduğuna dikkat edin; @pit:osm-tolerance de bu konuda uyarır: yörünge, Ay'a yakınken küçük değişimlere duyarlıdır.
 :::
 
 ::: hint exr:osm-order-three
@@ -132,5 +132,5 @@ Bir ağacın ağırlığı, köşelerinin bütün etiketleri üzerinden alınan 
 :::
 
 ::: hint exr:osm-dormand-prince
-Bir bilgisayar cebir sisteminde ya da Python'da kesirleri kullanın. Makale [@dormand1980], $b$'nin sağladığı ek 5. mertebe koşullarını sıralar ve katsayıların 5. mertebe yönteminin hatasını neden en aza indirdiğini açıklar.
+Bir bilgisayar cebir sisteminde ya da Python'da kesirleri kullanın. Makale [@dormand1980], $b$'nin sağladığı ek 5. mertebe koşullarını listeler ve katsayıların 5. mertebe yönteminin hatasını neden en aza indirdiğini açıklar.
 :::

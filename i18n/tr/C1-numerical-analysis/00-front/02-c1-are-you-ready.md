@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, kitabın N1 Analiz, N2 Çok Değişkenli Analiz, A1 Doğrusal Cebir ve A2 İleri Doğrusal Cebir kitaplarından kullandığı becerileri kontrol eder. 15 sorusu vardır. Soruları kalem ve cep hesap makinesiyle, program kullanmadan çözün. Çoğu kişi yaklaşık 45 dakikaya ihtiyaç duyar. Cevaplar kitabın sonunda, @sec:c1-answers kısmındadır ve her cevap, o beceriyi öğreten kısmın adını verir.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1 ve 2, Bölüm 1'den itibaren gerekir. Soru 3 ve 4 Bölüm 2 için, soru 5 Bölüm 6 için, soru 6 da Bölüm 3 ve 4 için gerekir. Soru 7 ve 8, Bölüm 10 ile 12 arası için gerekir. Soru 9 ve 10 Bölüm 2, 7 ve 8 için, soru 11 ile 13 arası Bölüm 7 ile 9 arası için, soru 14 Bölüm 8 ve 9 için, soru 15 de Bölüm 5 için gerekir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1 ve 2, Bölüm 1'den itibaren gerekir. Soru 3 ve 4 Bölüm 2 için, soru 5 Bölüm 6 için, soru 6 da Bölüm 3 ve 4 için gerekir. Soru 7 ve 8, Bölüm 10-12 için gerekir. Soru 9 ve 10 Bölüm 2, 7 ve 8 için, soru 11-13 Bölüm 7-9 için, soru 14 Bölüm 8 ve 9 için, soru 15 de Bölüm 5 için gerekir.
 
 ## Tek değişken
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$x = \cos x$ denkleminin tek bir kökü vardır: $p = 0.7390851332151607$. $x_0 = 1$ noktasından başlayan $x_{n + 1} = \cos x_n$ yinelemesi, çift duyarlıkta $p$'ye ulaşmak için 87 adım ister. $N(x) = x - (x - \cos x)/(1 + \sin x)$ dönüşümünün yinelemesi ise üç adım sonra $3 \cdot 10^{-5}$ içindedir. Bu kısım farkı, dönüşümün $p$ noktasındaki türevleriyle açıklar ve yavaş yinelemeyi hızlandırır.
+$x = \cos x$ denkleminin tek bir kökü vardır: $p = 0.7390851332151607$. $x_0 = 1$ noktasından başlayan $x_{n + 1} = \cos x_n$ yinelemesi, çift duyarlıkta $p$'ye ulaşmak için 87 adım ister. $N(x) = x - (x - \cos x)/(1 + \sin x)$ dönüşümünün yinelemesi ise üç adım sonra $p$'ye $3 \cdot 10^{-5}$'ten daha yakındır. Bu kısım farkı, dönüşümün $p$ noktasındaki türevleriyle açıklar ve yavaş yinelemeyi hızlandırır.
 
 ## Bir sabit nokta yinelemesinin mertebesi
 
@@ -37,7 +37,7 @@ $$ e_{n + 1} = g(x_n) - g(p) = \frac{g^{(q)}(\xi_n)}{q!} e_n^q , $$
 çünkü 1'den $q - 1$'e kadar mertebedeki terimler sıfırdır. $\xi_n \to p$ ve $g^{(q)}$ sürekli olduğundan oran @eq:nle-fp-order değerine yakınsar.
 :::
 
-$N(x) = x - f(x)/f'(x)$ Newton dönüşümü için bölüm kuralı $N'(x) = f(x) f''(x)/f'(x)^2$ verir. Bu yüzden basit bir kökte $N'(p) = 0$ olur: en az 2. mertebe. `FixedPoint` Go fonksiyonu, $x = \cos x$ denklemini çalıştırır. Aşağıdaki çıktısının ilk satırı adımları, son hatayı ve $e_{n + 1}/e_n$ oranını verir.
+$N(x) = x - f(x)/f'(x)$ Newton dönüşümü için bölüm kuralı $N'(x) = f(x) f''(x)/f'(x)^2$ verir. Bu yüzden basit bir kökte $N'(p) = 0$ olur: en az 2. mertebe. `FixedPoint` Go fonksiyonu, yinelemeyi $x = \cos x$ için çalıştırır. Aşağıdaki çıktısının ilk satırı adımları, son hatayı ve $e_{n + 1}/e_n$ oranını verir.
 
 ## Aitken yöntemi
 

@@ -43,7 +43,7 @@ for i := 0; i < m; i++ {
 }
 ```
 
-Bir adım yaklaşık $8n$ flop tutar, Gauss-Seidel'de ise $6n$ flop tutar. Örnek: $m = 16$ olan model problemde Gauss-Seidel artığı $10^{8}$ kat küçültmek için 533 adım ister, $\omega = 1.69$ olan SOR ise 64 adım ister.
+Bir adım yaklaşık $8n$ flop tutar, Gauss-Seidel'de ise $6n$ flop tutar. Örnek: $m = 16$ olan model problemde Gauss-Seidel artığı $10^{8}$'de birine indirmek için 533 adım ister, $\omega = 1.69$ olan SOR ise 64 adım ister.
 
 Karşı örnek: $\omega = 2$ olan SOR, hiçbir simetrik pozitif tanımlı matris için yakınsak bir yöntem değildir ve $\omega \le 0$ da değildir. Sonraki sonuç bunun nedenini gösterir.
 
@@ -56,7 +56,7 @@ Köşegeni sıfırdan farklı her $A$ için ve her $\omega$ için $\rho(G_\omega
 ::: proof
 $D - \omega L$ ve $(1 - \omega) D + \omega U$ matrisleri üçgendir ve köşegenleri sırasıyla $D$ ve $(1 - \omega) D$ matrisleridir. Dolayısıyla
 $$ \det G_\omega = \frac{\det\bigl( (1 - \omega) D \bigr)}{\det D} = (1 - \omega)^{n} . $$
-Determinant $n$ özdeğerin çarpımıdır, bu yüzden en az birinin $\lvert \lambda \rvert \ge \lvert 1 - \omega \rvert$ olur. $\omega \le 0$ veya $\omega \ge 2$ ise $\rho(G_\omega) \ge 1$ olur ve @thm:itm-splitting-converges, SOR'un yakınsamadığı bir başlangıç verir.
+Determinant $n$ özdeğerin çarpımıdır, bu yüzden en az biri için $\lvert \lambda \rvert \ge \lvert 1 - \omega \rvert$ olur. $\omega \le 0$ veya $\omega \ge 2$ ise $\rho(G_\omega) \ge 1$ olur ve @thm:itm-splitting-converges, SOR'un yakınsamadığı bir başlangıç verir.
 :::
 
 Simetrik pozitif tanımlı matrisler için bu koşul aynı zamanda yeterlidir. İspat, @prop:itm-gauss-seidel-spd ispatının bir parametre daha eklenmiş hâlidir.
@@ -66,7 +66,7 @@ $A$ gerçek simetrik pozitif tanımlı ise ve $0 < \omega < 2$ ise $\rho(G_\omeg
 :::
 
 ::: proof
-Daha önceki gibi $U = L^{\mathsf T}$ olsun. $v \ne 0$ için $G_\omega v = \lambda v$ olsun, $\delta = v^{*} D v > 0$ ve $\alpha = v^{*} L v = a + \mathrm{i} c$ alalım. Böylece $v^{*} L^{\mathsf T} v = \bar{\alpha}$ ve $v^{*} A v = \delta - 2a > 0$ olur. $\bigl( (1 - \omega) D + \omega L^{\mathsf T} \bigr) v = \lambda (D - \omega L) v$ eşitliğini $v^{*}$ ile çarpın:
+Daha önceki gibi $U = L^{\mathsf T}$ olur. $v \ne 0$ için $G_\omega v = \lambda v$ olsun, $\delta = v^{*} D v > 0$ ve $\alpha = v^{*} L v = a + \mathrm{i} c$ alalım. Böylece $v^{*} L^{\mathsf T} v = \bar{\alpha}$ ve $v^{*} A v = \delta - 2a > 0$ olur. $\bigl( (1 - \omega) D + \omega L^{\mathsf T} \bigr) v = \lambda (D - \omega L) v$ eşitliğini $v^{*}$ ile çarpın:
 $$ (1 - \omega) \delta + \omega \bar{\alpha} = \lambda (\delta - \omega \alpha) . $$
 Sol tarafa $p$, sağdaki çarpana $q$ deyin. İkisinin de sanal kısmı $-\omega c$ olduğundan
 $$ \lvert q \rvert^{2} - \lvert p \rvert^{2} = (\delta - \omega a)^{2} - \bigl( (1 - \omega) \delta + \omega a \bigr)^{2} . $$
@@ -94,7 +94,7 @@ $$ \omega_{\mathrm{opt}} = \frac{2}{1 + \sqrt{1 - \bar{\mu}^{2}}} = \frac{2}{1 +
 
 2. $\mu \in [0, \bar{\mu}]$ aralığından bir özdeğer seçin ve madde 1'deki bağıntıyı $t = \sqrt{\lambda}$ için ikinci dereceden bir denklem olarak yazın:
 $$ t^{2} - \omega \mu t + (\omega - 1) = 0 . $$
-Diskriminantı $\omega^{2} \mu^{2} - 4(\omega - 1)$, $\omega_\mu = 2 / (1 + \sqrt{1 - \mu^{2}})$ noktasında sıfır olur. $\omega \ge \omega_\mu$ için iki kök karmaşık eşleniktir ve çarpımları $\omega - 1$ olur, dolayısıyla $\lvert \lambda \rvert = \lvert t \rvert^{2} = \omega - 1$ bulunur. $\omega < \omega_\mu$ için kökler gerçektir ve büyük olanı $t = \frac{1}{2} \bigl( \omega\mu + \sqrt{\omega^{2}\mu^{2} - 4(\omega - 1)} \bigr)$ olur. Bu kök $\mu$ ile birlikte artar, bu yüzden $\rho(G_\omega)$ değerini $\mu = \bar{\mu}$ verir ve $\omega_{\bar{\mu}}$, $\omega_\mu$ değerlerinin en büyüğüdür. $[\omega_{\bar{\mu}}, 2)$ aralığında her özdeğer için $\lvert \lambda \rvert \le \omega - 1$ olur ve $\mu = \bar{\mu}$ için eşitlik sağlanır, dolayısıyla $\rho(G_\omega) = \omega - 1$ orada artar. $(0, \omega_{\bar{\mu}})$ aralığında $t^{2}$ kökü $\omega$ büyüdükçe azalır; bu, bir kalkülüs alıştırmasıdır [@young1954, Bölüm 4]. Böylece en küçük değer $\omega_{\bar{\mu}}$ noktasındadır ve bu, $\sqrt{1 - \cos^{2} \pi h} = \sin \pi h$ ile @eq:itm-omega-opt sonucudur.
+Diskriminantı $\omega^{2} \mu^{2} - 4(\omega - 1)$, $\omega_\mu = 2 / (1 + \sqrt{1 - \mu^{2}})$ noktasında sıfır olur. $\omega \ge \omega_\mu$ için iki kök karmaşık eşleniktir ve çarpımları $\omega - 1$ olur, dolayısıyla $\lvert \lambda \rvert = \lvert t \rvert^{2} = \omega - 1$ bulunur. $\omega < \omega_\mu$ için kökler gerçektir ve büyük olanı $t = \frac{1}{2} \bigl( \omega\mu + \sqrt{\omega^{2}\mu^{2} - 4(\omega - 1)} \bigr)$ olur. Bu kök $\mu$ ile birlikte artar, bu yüzden $\rho(G_\omega)$ değerini $\mu = \bar{\mu}$ verir ve $\omega_{\bar{\mu}}$, $\omega_\mu$ değerlerinin en büyüğüdür. $[\omega_{\bar{\mu}}, 2)$ aralığında her özdeğer için $\lvert \lambda \rvert \le \omega - 1$ olur ve $\mu = \bar{\mu}$ için eşitlik sağlanır, dolayısıyla $\rho(G_\omega) = \omega - 1$ orada artar. $(0, \omega_{\bar{\mu}})$ aralığında $t^{2}$ kökü $\omega$ büyüdükçe azalır; bu, bir kalkülüs alıştırmasıdır [@young1954, Kısım 4]. Böylece en küçük değer $\omega_{\bar{\mu}}$ noktasındadır ve bu, $\sqrt{1 - \cos^{2} \pi h} = \sin \pi h$ ile @eq:itm-omega-opt sonucudur.
 :::
 
 Bağıntı, Jacobi özdeğerleri gerçek olan her tutarlı sıralı matris için geçerlidir ve Young bunu 1950 tarihli tezinde bu genellikte ispatlamıştır [@young1954]. @fig:itm-sor-omega, $h = 1/16$ için $\rho(G_\omega)$ değerini gösterir. Eğrinin $\omega_{\mathrm{opt}} \approx 1.67$ noktasında keskin bir köşesi vardır.

@@ -49,7 +49,7 @@ Karşı örnek: pivotlamasız bir bant matrisin dolgusu yalnızca bandın içind
 Pozitif tanımlı bir matris gibi, sıfırdan farklı elemanlarının deseni simetrik olan bir matris için dolgu en iyi bir çizge üzerinde görülür. $G(A)$ çizgesinin köşeleri $1, \dots, n$'dir ve $i \ne j$ ve $a_{ij} \ne 0$ olduğunda $\{i, j\}$ ayrıtı vardır.
 
 ::: proposition prop:dls-graph-elimination (Çizge üzerinde yok etme)
-$A$'nın deseni simetrik olsun ve önce $k$ bilinmeyeni yok edilsin. Sayılar tam olarak sadeleşmedikçe, kalan bloğun çizgesi $G(A)$'dan $k$ köşesi silinip $k$'nin her iki komşusu bir ayrıtla birleştirilerek elde edilir. Yeni ayrıtlar adımın dolgusudur.
+$A$'nın deseni simetrik olsun ve önce $k$ bilinmeyeni yok edilsin. Sayılar tam olarak sadeleşmedikçe, kalan bloğun çizgesi $G(A)$'dan $k$ köşesi silinip $k$'nin herhangi iki komşusu bir ayrıtla birleştirilerek elde edilir. Yeni ayrıtlar adımın dolgusudur.
 :::
 
 ::: proof
@@ -67,11 +67,11 @@ Yeni elemanlar $i, j \ne k$ için $a'_{ij} = a_{ij} - a_{ik} a_{kj} / a_{kk}$ il
 @fig:dls-laplacian-fill bir ızgaranın doğal sırasını en küçük derece sıralamasıyla karşılaştırır. Satır satır numaralanan doğal sırada matris, $m \times m$ ızgara için $p = q = m$ olan bir bant matristir ve bant tamamen dolar: çarpanın yaklaşık $n m = n^{3/2}$ elemanı vardır. En küçük derece sıralaması $m = 12$ için bile yaklaşık $\%40$ daha az eleman verir ve kazanç $m$ ile artar.
 
 ::: figure fig:dls-laplacian-fill {fig=c1-dls-laplacian-fill width=0.9}
-$12 \times 12$ ızgaradaki beş noktalı Laplace operatörünün Cholesky çarpanı $L$'nin sıfırdan farklı eleman deseni; $n = 144$ ve alt üçgeninde 408 sıfırdan farklı eleman vardır. Siyah noktalar $A$'nın elemanları, vurgulu noktalar dolgudur. (a) Doğal sırada genişliği 12 olan bant tamamen dolar: 1739 eleman. (b) En küçük derece sıralamasında: çoğu son satırlarda olmak üzere 1026 eleman.
+$12 \times 12$ ızgaradaki beş noktalı Laplasyenin Cholesky çarpanı $L$'nin sıfırdan farklı eleman deseni; $n = 144$ ve alt üçgeninde 408 sıfırdan farklı eleman vardır. Siyah noktalar $A$'nın elemanları, vurgulu noktalar dolgudur. (a) Doğal sırada genişliği 12 olan bant tamamen dolar: 1739 eleman. (b) En küçük derece sıralamasında: çoğu son satırlarda olmak üzere 1026 eleman.
 :::
 
 ::: pitfall pit:dls-sparse-inverse
-Seyrek bir matrisin tersi genel olarak yoğundur: çizgesi bağlantılı olan beş noktalı Laplace operatörü için $A^{-1}$'in her elemanı sıfırdan farklıdır. Seyrek bir matrisin $A^{-1}$'ini hesaplamak bütün kazancı yok eder. Seyrek çarpanları saklayın ve çözün.
+Seyrek bir matrisin tersi genel olarak yoğundur: çizgesi bağlantılı olan beş noktalı Laplasyen için $A^{-1}$'in her elemanı sıfırdan farklıdır. Seyrek bir matrisin $A^{-1}$'ini hesaplamak bütün kazancı yok eder. Seyrek çarpanları saklayın ve çözün.
 :::
 
 ::: check chk:dls-sparse

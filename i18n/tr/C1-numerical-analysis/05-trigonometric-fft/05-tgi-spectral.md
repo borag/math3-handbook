@@ -71,7 +71,7 @@ N    spectral  central
 $N$'yi iki katına çıkarmak, $h^{2}$'nin öngördüğü gibi merkezi farkın hatasını 4'e böler. Spektral hata ise her iki katına çıkarmada kabaca kendi karesine iner ve $N = 32$'de yuvarlama düzeyine ulaşır. @fig:tgi-spectral bütün aralığı gösterir ve 4. mertebeden farkı, $(-f_{j + 2} + 8 f_{j + 1} - 8 f_{j - 1} + f_{j - 2})/(12h)$, ekler.
 
 ::: figure fig:tgi-spectral {fig=c1-tgi-spectral width=0.95}
-$e^{\sin x}$ türevinin $N$ noktadaki en büyük hatası, $N = 4, 6, \dots, 64$, 10'un kuvvetleri ölçeğinde. Eğriler 2. mertebeden merkezi fark (siyah), 4. mertebeden fark (kesikli, içi boş) ve spektral türevdir (vurgu rengi). Farklar eğimi $-2$ ve $-4$ olan doğrular boyunca düşer. Spektral hata daha hızlı düşer ve $N = 32$'de $10^{-14}$'e ulaşır.
+$e^{\sin x}$ türevinin $N$ noktadaki en büyük hatası, $N = 4, 6, \dots, 64$, 10'un kuvvetleri ölçeğinde. Eğriler 2. mertebeden merkezi fark (siyah), 4. mertebeden fark (kesikli, içi boş) ve spektral türevdir (vurgulu). Farklar eğimi $-2$ ve $-4$ olan doğrular boyunca düşer. Spektral hata daha hızlı düşer ve $N = 32$'de $10^{-14}$'e ulaşır.
 :::
 
 ## Gürültü ve düzleştirme

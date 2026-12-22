@@ -31,7 +31,7 @@ Yamuk yönteminin A-kararlı olduğunu ama L-kararlı olmadığını gösterin. 
 :::
 
 ::: exercise exr:stf-am1-locus {level=2}
-Tek adımlı bir çok adımlı yöntem olarak yazılmış kapalı Euler yöntemi olan AM1'in sınır eğrisini bulun. Eğrinin hangi tarafı mutlak kararlılık bölgesidir?
+AM1'in, yani tek adımlı bir “çok adımlı yöntem” olarak yazılan kapalı Euler yönteminin, sınır eğrisini bulun. Eğrinin hangi tarafı mutlak kararlılık bölgesidir?
 :::
 
 ::: exercise exr:stf-bdf2-a-stable {level=2}
@@ -58,7 +58,7 @@ $t = 40$ anında @eq:stf-robertson denkleminin çözümü $y \approx (0.7158, \,
 :::
 
 ::: exercise exr:stf-pade {level=3}
-$s$ aşamalı bir kolokasyon yönteminin kararlılık fonksiyonunun, dereceleri en çok $s$ bölü $s$ olan bir rasyonel fonksiyon olduğunu gösterin. Gauss yöntemi için bunun $e^{z}$'nin $s$ ve $s$ dereceli Padé yaklaşımı, Radau IIA için $s - 1$ ve $s$ dereceli Padé yaklaşımı olduğunu gösterin.
+$s$ aşamalı bir kolokasyon yönteminin kararlılık fonksiyonunun, payının ve paydasının derecesi en çok $s$ olan bir rasyonel fonksiyon olduğunu gösterin. Gauss yöntemi için bunun $e^{z}$'nin $s$ ve $s$ dereceli Padé yaklaşımı, Radau IIA için $s - 1$ ve $s$ dereceli Padé yaklaşımı olduğunu gösterin.
 :::
 
 ::: exercise exr:stf-barrier-two {level=3}

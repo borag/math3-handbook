@@ -20,7 +20,7 @@ $\lVert \cdot \rVert$, $\mathbb{R}^n$ üzerinde bir norm olsun, $D \subseteq \ma
 Tümevarımla $\lVert \mathbf{x}_{k + 1} - \mathbf{x}_k \rVert \le L^k \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert$ bulunur. Geometrik seriyi toplarsak $m > n$ için $\lVert \mathbf{x}_m - \mathbf{x}_n \rVert \le L^n \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert / (1 - L)$ elde ederiz. Demek ki dizi Cauchy dizisidir ve bir $\mathbf{p}$ limiti vardır. $D$ kapalı olduğu için bu limit $D$ içindedir. $\mathbf{g}$ sürekli olduğundan $\mathbf{p} = \mathbf{g}(\mathbf{p})$ olur. Sınırı elde etmek için $m \to \infty$ alın. İki sabit nokta $\lVert \mathbf{p} - \mathbf{q} \rVert \le L \lVert \mathbf{p} - \mathbf{q} \rVert$ eşitsizliğini sağlardı, bu yüzden birbirine eşittirler.
 :::
 
-Bu, @thm:cmap-banach teoreminin $\mathbb{R}^n$ için hâlidir ve normun seçimi önemlidir. Satırları $(0.5, 1)$ ve $(0, 0.5)$ olan $\mathbf{g}(\mathbf{x}) = A \mathbf{x}$ dönüşümünde $\lVert A \rVert_\infty = 1.5$ olur. $\max(\lvert x_1 \rvert, 4 \lvert x_2 \rvert)$ normunda ise $L = 0.75$ ile bir büzülme dönüşümüdür, çünkü $\lvert 0.5 x_1 + x_2 \rvert \le 0.5 \lVert \mathbf{x} \rVert + \lVert \mathbf{x} \rVert/4$.
+Bu, @thm:cmap-banach teoreminin $\mathbb{R}^n$ için hâlidir ve normun seçimi önemlidir. $A$'nın satırları $(0.5, 1)$ ve $(0, 0.5)$ ise $\mathbf{g}(\mathbf{x}) = A \mathbf{x}$ dönüşümünde $\lVert A \rVert_\infty = 1.5$ olur. $\max(\lvert x_1 \rvert, 4 \lvert x_2 \rvert)$ normunda ise $L = 0.75$ ile bir büzülme dönüşümüdür, çünkü $\lvert 0.5 x_1 + x_2 \rvert \le 0.5 \lVert \mathbf{x} \rVert + \lVert \mathbf{x} \rVert/4$.
 
 ## Sistemler için Newton yöntemi
 

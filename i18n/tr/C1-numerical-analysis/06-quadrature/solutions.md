@@ -201,6 +201,6 @@ Madde 2 için $z = i/4$ noktasında $\rho = \lvert z + \sqrt{z^{2} - 1} \rvert$ 
 :::
 
 ::: solution exr:qdr-compute-gauss-cc
-1. $n = 64$ için Gauss hatası yaklaşık $2 \cdot 10^{-14}$ olur, yani yuvarlama düzeyindedir. Clenshaw-Curtis hatası $9.5 \cdot 10^{-13}$'tür. $n = 128$ için iki hata da yuvarlama düzeyindedir: $10^{-16}$ ile $10^{-15}$ mertebesindeki birkaç birimdir.
+1. $n = 64$ için Gauss hatası yaklaşık $2 \cdot 10^{-14}$ olur, yani yuvarlama düzeyindedir. Clenshaw-Curtis hatası $9.5 \cdot 10^{-13}$'tür. $n = 128$ için iki hata da yuvarlama düzeyindedir: $10^{-16}$'nın birkaç katı ile $10^{-15}$ arasındadır.
 2. $\sqrt{z^{2} - 1} = i\sqrt{17}/4$, bu yüzden $\rho = \frac{1 + \sqrt{17}}{4} \approx 1.281$. O zaman $\rho^{-2n}$ değeri $n = 8, 16, 32$ için $0.019$, $3.6 \cdot 10^{-4}$ ve $1.3 \cdot 10^{-7}$ olur. Bunlar Gauss hatalarına, yani $2.3 \cdot 10^{-2}$, $4.4 \cdot 10^{-4}$ ve $1.6 \cdot 10^{-7}$ değerlerine yakındır. Clenshaw-Curtis de burada $\rho^{-2n}$ değerini izler ve $n = 32$ için $\rho^{-n} = 3.6 \cdot 10^{-4}$ değerinin çok altındadır.
 :::

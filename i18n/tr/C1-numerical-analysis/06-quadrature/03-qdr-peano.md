@@ -41,14 +41,14 @@ $[0, 1]$ üzerinde yamuk kuralı ve $m = 1$ için şunu buluruz:
 $$ K(t) = \int_0^1 (x - t)_+ \, dx - \frac{1}{2} \bigl( (0 - t)_+ + (1 - t)_+ \bigr) = \frac{(1 - t)^{2}}{2} - \frac{1 - t}{2} = -\frac{t (1 - t)}{2} , $$
 Bu fonksiyon $\le 0$'dır ve $\int_0^1 K = -\frac{1}{12}$'dir. Böylece $E(f) = -\frac{1}{12} f''(\xi)$ bulunur. Genişliği $h$ olan bir panelde $x = c + sh$ değişken değiştirmesi çekirdeği $h^{2}$ ile, integrali $h$ ile çarpar. Bu yüzden $E = -\frac{h^{3}}{12} f''(\xi)$ olur ve bileşik kural için şu eşitlik elde edilir:
 $$ I(f) - T_n(f) = -\frac{(b - a) h^{2}}{12} f''(\xi) , $$ {#eq:qdr-trapezoid-exact}
-Burada panel değerleri $f''(\xi_k)$, ara değer teoremiyle tek bir değerde birleştirilmiştir. Bu, @thm:trapezoidal-error sonucunu bir sınırdan bir eşitliğe keskinleştirir.
+Burada panel değerleri $f''(\xi_k)$, ara değer teoremiyle ortalamaları alınarak tek bir değere indirgenmiştir. Bu, @thm:trapezoidal-error sonucunu bir sınırdan bir eşitliğe keskinleştirir.
 
 $[-1, 1]$ üzerinde Simpson kuralının derecesi 3'tür, bu yüzden $m = 3$ alın. @exr:qdr-simpson-kernel içindeki bir hesap şunu verir:
 $$ K(t) = -\frac{(1 - \lvert t \rvert)^{3} (1 + 3 \lvert t \rvert)}{72} , \qquad \int_{-1}^{1} K = -\frac{1}{90} . $$
 Sabit, çekirdek olmadan da @eq:qdr-peano-mean ifadesinden çıkar: $E(x^{4}) = \frac{2}{5} - \frac{1}{3}(1 + 0 + 1) = -\frac{4}{15}$ ve $-\frac{4}{15}/4! = -\frac{1}{90}$. Yarı genişliği $h$ olan çift bir panelde hata $-\frac{h^{5}}{90} f^{(4)}(\xi)$'dir ve bileşik kural için $I - S_n = -\frac{(b - a) h^{4}}{180} f^{(4)}(\xi)$ olur. Bu da yine bir eşitliktir. @fig:qdr-peano-kernels her iki çekirdeği de çizer.
 
 ::: figure fig:qdr-peano-kernels {fig=c1-qdr-peano-kernels width=0.95}
-İki kuralın Peano çekirdekleri. (a) $[0, 1]$ üzerinde yamuk kuralı, $m = 1$: $K(t) = -t(1 - t)/2$, minimumu $-\frac{1}{8}$. (b) $[-1, 1]$ üzerinde Simpson kuralı, $m = 3$: $K(t) = -(1 - \lvert t \rvert)^{3}(1 + 3\lvert t \rvert)/72$, minimumu $-\frac{1}{72}$, (a)'dakinden 9 kat daha büyük ölçekte çizilmiştir. İkisi de tek işaret korur, bu yüzden @eq:qdr-peano-mean ile verilen ortalama değer biçimi geçerlidir.
+İki kuralın Peano çekirdekleri. (a) $[0, 1]$ üzerinde yamuk kuralı, $m = 1$: $K(t) = -t(1 - t)/2$, minimumu $-\frac{1}{8}$. (b) $[-1, 1]$ üzerinde Simpson kuralı, $m = 3$: $K(t) = -(1 - \lvert t \rvert)^{3}(1 + 3\lvert t \rvert)/72$, minimumu $-\frac{1}{72}$, (a)'dakine göre boyu 9 katına çıkarılarak çizilmiştir. İkisi de tek işaret korur, bu yüzden @eq:qdr-peano-mean ile verilen ortalama değer biçimi geçerlidir.
 :::
 
 Bir karşı örnek: Simpson kuralı doğrusal fonksiyonlar için de kesindir, bu yüzden $m = 1$ mertebesinden bir çekirdeği vardır. $0 \le t \le 1$ için bu çekirdek $\frac{(1 - t)^{2}}{2} - \frac{1 - t}{3} = \frac{(1 - t)(1 - 3t)}{6}$ olur. Bu fonksiyon $t = \frac{1}{3}$ noktasında işaret değiştirir ve $t$'ye göre çifttir. Ortalama değer biçimi bunun için geçersizdir. İntegrali $E(x^{2})/2 = 0$'dır, bu yüzden ortalama değer biçimi her $f$ için $E(f) = 0$ verirdi. Bu yanlıştır, çünkü $E(x^{4}) = -\frac{4}{15}$'tir. Yararlı olan, en yüksek mertebeden çekirdektir.
@@ -64,5 +64,5 @@ Bir karşı örnek: Simpson kuralı doğrusal fonksiyonlar için de kesindir, bu
 ::: check chk:qdr-peano
 1. $[0, 1]$ üzerinde $Q(f) = f(0)$ kuralı için $m = 0$ mertebesinden çekirdeği bulun ve $E(f) = \frac{1}{2} f'(\xi)$ sonucunu çıkarın.
 2. $\int_a^b K = E(x^{m + 1})/(m + 1)!$ eşitliği neden doğrudur?
-3. Mertebesi 3 olan çekirdeği tek işaret koruyorsa, @eq:qdr-peano-mean ifadesini kullanarak $[0, 3]$ üzerinde $\frac{3}{8}$ kuralının hata sabitini bulun.
+3. Mertebesi 3 olan çekirdeğinin tek işaret koruduğu bilindiğine göre, @eq:qdr-peano-mean ifadesini kullanarak $[0, 3]$ üzerinde $\frac{3}{8}$ kuralının hata sabitini bulun.
 :::

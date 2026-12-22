@@ -58,7 +58,7 @@ $F_n$, altın oran $\phi = (1 + \sqrt{5})/2 = 1.618$ ile $\phi^{n + 1}/\sqrt{5}$
 
 ## Basamak başına maliyet
 
-$f$'nin bir değeri 1, $f'$'nün bir değeri $\theta$ olsun. Bir Newton adımı $1 + \theta$'ya mal olur ve basamak sayısını 2 ile çarpar. Bir kiriş adımı 1'e mal olur ve basamak sayısını $\phi$ ile çarpar. Birim maliyet başına basamaklar $2^{1/(1 + \theta)}$ ve $\phi$ çarpanlarıyla artar. Kiriş yöntemi şu durumda kazanır:
+$f$'nin bir değerinin maliyeti 1, $f'$'nün bir değerinin maliyeti $\theta$ olsun. Bir Newton adımı $1 + \theta$'ya mal olur ve basamak sayısını 2 ile çarpar. Bir kiriş adımı 1'e mal olur ve basamak sayısını $\phi$ ile çarpar. Birim maliyet başına basamaklar $2^{1/(1 + \theta)}$ ve $\phi$ çarpanlarıyla artar. Kiriş yöntemi şu durumda kazanır:
 $$ 1 + \theta > \frac{\log 2}{\log \phi} = 1.4404 , \qquad \text{yani} \qquad \theta > 0.44 . $$ {#eq:nle-cost}
 @fig:nle-orders içindeki resim, $f$ ya da $f'$'nün her değerini 1 sayar, yani $\theta = 1$ alır.
 

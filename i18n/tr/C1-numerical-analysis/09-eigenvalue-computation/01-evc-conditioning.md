@@ -19,7 +19,7 @@ $$ \kappa(\lambda) = \frac{\lVert y \rVert_2 \, \lVert x \rVert_2}{\lvert y^{*} 
 
 $x$ ya da $y$ ölçeklendirildiğinde bu sayı değişmez ve Cauchy-Schwarz eşitsizliğine göre $\kappa(\lambda) \ge 1$ olur. Payda sıfır olamaz. $\lambda$ basit olduğundan $\mathbb{C}^{n}$, $x$ vektörünün doğrusu ile $A - \lambda I$ matrisinin görüntü kümesinin direkt toplamıdır. $y^{*}(A - \lambda I) = 0$ olduğundan $y^{*}$ satırı bu görüntü kümesinde sıfırdır. Bir de $y^{*} x = 0$ olsaydı $y^{*}$, $\mathbb{C}^{n}$ uzayının tamamında sıfır olurdu ve $y = 0$ çıkardı.
 
-Örnek: $A = \begin{pmatrix} 1 & a \\ 0 & 2 \end{pmatrix}$ ve $\lambda = 1$ için $x = (1, 0)$ ve $y = (1, -a)$ olur. Böylece $y^{*} x = 1$ ve $\kappa(1) = \sqrt{1 + a^{2}}$ bulunur. $a = 50$ için 1 özdeğeri, elemanlardan yaklaşık 50 kat daha duyarlıdır.
+Örnek: $A = \begin{pmatrix} 1 & a \\ 0 & 2 \end{pmatrix}$ ve $\lambda = 1$ için $x = (1, 0)$ ve $y = (1, -a)$ olur. Böylece $y^{*} x = 1$ ve $\kappa(1) = \sqrt{1 + a^{2}}$ bulunur. $a = 50$ için 1 özdeğerinin duyarlılığı, elemanlarınkinin yaklaşık 50 katıdır.
 
 ::: proposition prop:evc-condition-first-order (Bir özdeğerin birinci mertebeden değişimi)
 $\lambda$, $A$ matrisinin basit bir özdeğeri olsun; sağ ve sol özvektörleri $x$ ve $y$ olsun. $E$ de bir matris olsun. Küçük $\lvert t \rvert$ için $A + tE$ matrisinin, $t$'ye pürüzsüz biçimde bağlı bir $\lambda(t)$ özdeğeri vardır ve $\lambda(0) = \lambda$ olmak üzere
@@ -55,10 +55,10 @@ $J + E - \mu I = (J - \mu I)(I + (J - \mu I)^{-1} E)$ matrisi tekil olduğundan 
 @fig:evc-jordan içindeki resim, köşedeki değişimi aynı büyüklükteki rastgele değişimlerle karşılaştırır. Rastgele değişimler köşeye daha az ağırlık verir ve özdeğerleri biraz daha az kaydırır, ama $\varepsilon^{1/n}$ büyüklüğü aynıdır.
 
 ::: figure fig:evc-jordan {fig=c1-evc-jordan width=0.5}
-$\lVert E \rVert_2 = 10^{-6}$ olmak üzere $J_6(0) + E$ matrisinin özdeğerleri. Vurgu rengi: $E = 10^{-6} e_6 e_1^{\mathsf T}$, yarıçapı $\varepsilon^{1/6} = 0.1$ olan çember üzerindeki altı nokta. Gri: 30 rastgele $E$.
+$\lVert E \rVert_2 = 10^{-6}$ olmak üzere $J_6(0) + E$ matrisinin özdeğerleri. Vurgulu: $E = 10^{-6} e_6 e_1^{\mathsf T}$, yarıçapı $\varepsilon^{1/6} = 0.1$ olan çember üzerindeki altı nokta. Gri: 30 rastgele $E$.
 :::
 
-@fig:evc-opening içindeki üçgen matris gibi bir Jordan bloğuna yakın bir matrisin özdeğerleri basittir ama koşul sayıları çok büyüktür. O zaman birinci mertebeden sınır yalnızca çok küçük değişimler için geçerlidir ve bunların ötesinde @prop:evc-jordan-perturbation önermesindeki davranış baskın çıkar.
+@fig:evc-opening içindeki üçgen matris gibi, bir Jordan bloğuna yakın olan bir matrisin özdeğerleri basittir ama koşul sayıları çok büyüktür. O zaman birinci mertebeden sınır yalnızca çok küçük değişimler için geçerlidir ve bunların ötesinde @prop:evc-jordan-perturbation önermesindeki davranış baskın çıkar.
 
 ::: pitfall pit:evc-small-residual
 Küçük bir artık, özdeğerin doğru hesaplandığı anlamına gelmez. $\lVert x \rVert_2 = 1$ olmak üzere $\lVert A x - \mu x \rVert_2 = r$ ise $\mu$, $A - r_{\mathrm{vec}} x^{*}$ matrisinin kesin bir özdeğeridir. Burada $r_{\mathrm{vec}} = A x - \mu x$ olup bu, normu $r$ olan bir değişimdir. $\mu$ değerindeki hata yine de $\kappa(\lambda) r$ olabilir. Artık, yalnızca normal matrislerde hata için bir sınırdır.

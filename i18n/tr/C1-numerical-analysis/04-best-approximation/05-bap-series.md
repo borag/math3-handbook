@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$E_n(f)$ ne kadar hızlı azalır? $e^{x}$ için @sec:bap-near-best içindeki Go örneği $E_8 = 1.1 \cdot 10^{-8}$ verir; $\lvert x \rvert$ için $E_{10} = 0.028$ bulmuştuk. Runge fonksiyonu $1/(1 + 25 x^2)$ bütün gerçek doğru üzerinde analitiktir, ama hataları $e^{x}$ fonksiyonunun hatalarından çok daha yavaş azalır. Chebyshev polinomlarıyla yapılan bir açılımın katsayıları, @fig:bap-coefficients içindeki resimde görüldüğü gibi, bu üç hızı bir bakışta gösterir.
+$E_n(f)$ ne kadar hızlı azalır? $e^{x}$ için @sec:bap-near-best içindeki Go örneği $E_8 = 1.1 \cdot 10^{-8}$ verir; $\lvert x \rvert$ için $E_{10} = 0.028$ bulmuştuk. Runge fonksiyonu $1/(1 + 25 x^2)$ bütün gerçek sayı doğrusu üzerinde analitiktir, ama hataları $e^{x}$ fonksiyonunun hatalarından çok daha yavaş azalır. Chebyshev polinomlarıyla yapılan bir açılımın katsayıları, @fig:bap-coefficients içindeki resimde görüldüğü gibi, bu üç hızı bir bakışta gösterir.
 
 ::: figure fig:bap-coefficients {fig=c1-bap-coefficients width=0.95}
-$e^{x}$ (siyah noktalar), Runge fonksiyonu $1/(1 + 25 x^2)$ (vurgulu) ve $\lvert x \rvert$ (içi boş) için Chebyshev katsayıları $\lvert a_k \rvert$, $k$'ye karşı, 10'un kuvvetleriyle ölçeklenmiş eksende. İki çift fonksiyonun tek katsayıları $0$'dır ve çizilmemiştir. $e^{x}$ katsayıları $k = 14$ ile $10^{-15}$'e ulaşır, Runge fonksiyonunun katsayıları $\rho = 1.2198$ olan kesikli $\rho^{-k}$ doğrusunu izler, $\lvert x \rvert$ katsayıları ise $k^{-2}$ gibi azalır.
+$e^{x}$ (siyah noktalar), Runge fonksiyonu $1/(1 + 25 x^2)$ (vurgulu) ve $\lvert x \rvert$ (içi boş) için Chebyshev katsayıları $\lvert a_k \rvert$, $k$'ye karşı, 10'un kuvvetleriyle ölçeklenmiş eksende. İki çift fonksiyonun tek katsayıları $0$'dır ve çizilmemiştir. $e^{x}$ katsayıları $k = 14$'e gelindiğinde $10^{-15}$'e inmiştir, Runge fonksiyonunun katsayıları $\rho = 1.2198$ olan kesikli $\rho^{-k}$ doğrusunu izler, $\lvert x \rvert$ katsayıları ise $k^{-2}$ gibi azalır.
 :::
 
 ## Seri
@@ -52,11 +52,11 @@ c[n] /= 2
 return c
 ```
 
-## Azalma ve düzgünlük
+## Azalma ve pürüzsüzlük
 
 İlk hız, sonlu sayıda türevi olan fonksiyonlarla ilgilidir. $[-1, 1]$ üzerinde, sıçrayabileceği sonlu sayıda nokta dışında sürekli türevlenebilir olan bir $g$ fonksiyonu için $V(g)$, $\int_{-1}^{1} \lvert g' \rvert \, dx$ ile sıçramaların büyüklüklerinin toplamının toplamı olsun. Bu, $g$ fonksiyonunun toplam değişimidir.
 
-::: proposition prop:bap-bv-decay (Sınırlı düzgünlük için azalma)
+::: proposition prop:bap-bv-decay (Sınırlı pürüzsüzlük için azalma)
 $\nu \ge 0$ olsun, $f, f', \dots, f^{(\nu - 1)}$ fonksiyonları $[-1, 1]$ üzerinde sürekli olsun ve $f^{(\nu)}$ yukarıdaki türden, toplam değişimi $V$ olan bir fonksiyon olsun. O zaman $k > \nu$ için şu eşitsizlik geçerlidir:
 $$ \lvert a_k \rvert \le \frac{2V}{\pi \, k (k - 1) \cdots (k - \nu)} . $$
 :::
@@ -73,13 +73,13 @@ $\lvert x \rvert$ için $\nu = 1$ alabiliriz: türev $\operatorname{sign} x$ olu
 
 ## Analitik fonksiyonlar
 
-Runge fonksiyonu $[-1, 1]$ üzerinde düzgündür, ama katsayıları yalnızca $\rho^{-k}$ geometrik hızıyla azalır. Hızı, karmaşık düzlemdeki $\pm i/5$ kutupları, şu eğriler aracılığıyla belirler.
+Runge fonksiyonu $[-1, 1]$ üzerinde pürüzsüzdür, ama katsayıları yalnızca $\rho^{-k}$ geometrik hızıyla azalır. Hızı, karmaşık düzlemdeki $\pm i/5$ kutupları, şu eğriler aracılığıyla belirler.
 
 ::: definition def:bap-bernstein-ellipse (Bernstein elipsi)
 $\rho > 1$ için **Bernstein elipsi** (Bernstein ellipse) $E_\rho$, $\lvert z \rvert = \rho$ çemberinin $x = \frac{1}{2}(z + z^{-1})$ dönüşümü altındaki görüntüsüdür. Odakları $\pm 1$ ve yarı eksenleri $\frac{1}{2}(\rho + \rho^{-1})$ ile $\frac{1}{2}(\rho - \rho^{-1})$ olan bir elipstir.
 :::
 
-Dönüşüm birim çemberi, iki kez, $[-1, 1]$ üzerine gönderir ve $1 < \lvert z \rvert < \rho$ dairesel halkasını, $E_\rho$ içindeki bölgeden aralığın çıkarılmasıyla elde edilen kümeye gönderir. Bir $x_0$ noktası, $\rho = \lvert x_0 + \sqrt{x_0^2 - 1} \rvert$ için $E_\rho$ üzerindedir; burada kök, bu değer en az $1$ olacak biçimde seçilir. $x_0 = i/5$ için bu, @fig:bap-bernstein-ellipses içindeki resimde görüldüğü gibi $\rho = \frac{1}{5} + \sqrt{1.04} = 1.2198$ verir.
+Dönüşüm birim çemberi, iki kez, $[-1, 1]$ üzerine gönderir ve $1 < \lvert z \rvert < \rho$ dairesel halkasını, $E_\rho$ içindeki bölgeden aralığın çıkarılmasıyla elde edilen kümenin üzerine gönderir. Bir $x_0$ noktası, $\rho = \lvert x_0 + \sqrt{x_0^2 - 1} \rvert$ için $E_\rho$ üzerindedir; burada kök, bu değer en az $1$ olacak biçimde seçilir. $x_0 = i/5$ için bu, @fig:bap-bernstein-ellipses içindeki resimde görüldüğü gibi $\rho = \frac{1}{5} + \sqrt{1.04} = 1.2198$ verir.
 
 ::: figure fig:bap-bernstein-ellipses {fig=c1-bap-bernstein-ellipses width=0.7}
 $[-1, 1]$ aralığının (kalın) çevresinde $\rho = 1.22$, $1.5$ ve $2$ için Bernstein elipsleri $E_\rho$. Runge fonksiyonunun $\pm i/5$ kutupları (noktalar), $\rho = 1.2198$ olan elips (vurgulu) üzerinde durur.
@@ -100,10 +100,10 @@ Cauchy teoremine göre, $\lvert z \rvert = 1$ çemberi yerine $1 < s < \rho$ ola
 3. $x_j = \cos(j\pi/n)$ noktalarında, $0 \le r \le n$ olmak üzere $k = 2mn \pm r$ için $T_k(x_j) = \cos(k j\pi/n) = \cos(r j\pi/n) = T_r(x_j)$ olur. Yani $k > n$ için $T_k$ fonksiyonunun interpolasyon polinomu, $r \le n$ olan bir $T_r$ fonksiyonudur; bu örtüşmedir (aliasing). İnterpolasyon doğrusaldır ve seri düğümlerde yakınsar, dolayısıyla $p_n = f_n + \sum_{k > n} a_k T_{r(k)}$ ve $f - p_n = \sum_{k > n} a_k (T_k - T_{r(k)})$ olur. Her terim en çok $2 \lvert a_k \rvert$ olur ve 1. madde sınırı verir.
 :::
 
-Teorem, @fig:bap-coefficients içindeki vurgulu noktaları ve @fig:itp-convergence içindeki Chebyshev interpolasyonunun yakınsamasını açıklar. Runge fonksiyonu için $\rho \to 1.2198$ iken $M$ sınırsız büyür, ama bundan küçük her $\rho$ işe yarar ve $p_n$ için gözlenen hata $\rho^{-n}$ değerine yakındır: $n = 100$ için $2.26 \cdot 10^{-9}$, buna karşılık $1.2198^{-100} = 2.35 \cdot 10^{-9}$. $e^{x}$ gibi bir tam fonksiyon için her $\rho$ işe yarar, bu yüzden katsayılar herhangi bir geometrik diziden daha hızlı azalır. Bir karşı örnek: $\lvert x \rvert$, her $E_\rho$ içinde kalan $0$ noktasında analitik değildir, dolayısıyla teorem uygulanmaz ve katsayılar yalnızca cebirsel olarak azalır.
+Teorem, @fig:bap-coefficients içindeki vurgulu noktaları ve @fig:itp-convergence içindeki Chebyshev interpolasyonunun yakınsamasını açıklar. Runge fonksiyonu için $\rho \to 1.2198$ iken $M$ sınırsız büyür, ama bundan küçük her $\rho$ işe yarar ve $p_n$ için gözlenen hata $\rho^{-n}$ değerine yakındır: $n = 100$ için $2.26 \cdot 10^{-9}$, buna karşılık $1.2198^{-100} = 2.35 \cdot 10^{-9}$. $e^{x}$ gibi bir tam fonksiyon için her $\rho$ işe yarar, bu yüzden katsayılar her geometrik diziden daha hızlı azalır. Bir karşı örnek: $\lvert x \rvert$, her $E_\rho$ içinde kalan $0$ noktasında analitik değildir, dolayısıyla teorem uygulanmaz ve katsayılar yalnızca cebirsel olarak azalır.
 
 ::: pitfall pit:bap-complex-poles
-Aralık üzerindeki düzgünlük hızı belirlemez. Runge fonksiyonu ve $1/(1 + x^2)$ fonksiyonunun ikisi de gerçek doğru üzerinde analitiktir, ama ikincisinin $\pm i$ kutupları $\rho = 1 + \sqrt{2}$ verir; yani her derece için yaklaşık $0.38$ basamak kazanılır, Runge fonksiyonunda ise $0.086$. Karmaşık düzlemdeki en yakın tekil noktayı arayın ve onu aralığa olan uzaklıkla değil, $E_\rho$ elipsleriyle ölçün.
+Aralık üzerindeki pürüzsüzlük hızı belirlemez. Runge fonksiyonu ve $1/(1 + x^2)$ fonksiyonunun ikisi de gerçek sayı doğrusu üzerinde analitiktir, ama ikincisinin $\pm i$ kutupları $\rho = 1 + \sqrt{2}$ verir; yani her derece için yaklaşık $0.38$ basamak kazanılır, Runge fonksiyonunda ise $0.086$. Karmaşık düzlemdeki en yakın tekil noktayı arayın ve onu aralığa olan uzaklıkla değil, $E_\rho$ elipsleriyle ölçün.
 :::
 
 ::: check chk:bap-series

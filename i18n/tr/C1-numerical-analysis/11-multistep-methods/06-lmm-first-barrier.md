@@ -15,7 +15,7 @@ Sıfır kararlı, doğrusal $k$ adımlı bir yöntemin $p$ mertebesi şu eşitsi
 $$ p \le k + 2 \ \text{ eğer } k \text{ çift ise} , \qquad p \le k + 1 \ \text{ eğer } k \text{ tek ise} , \qquad p \le k \ \text{ eğer yöntem açık ise} . $$
 :::
 
-Bu sınıra **birinci Dahlquist engeli** (first Dahlquist barrier) denir [@dahlquist1956]. Engel, katsayı sayımının izin verdiği mertebeyi yarıya indirir. @fig:lmm-barrier içindeki resim iki sınırı karşılaştırır ve bu bölümün yöntemlerini yerleştirir. Adams-Bashforth yöntemleri açık yöntem sınırı olan $p = k$ değerine ulaşır. $k$ adımlı Adams-Moulton yöntemlerinin mertebesi $k + 1$'dir; bu, tek $k$ için sınırdır. Milne-Simpson yönteminde $k = 2$ ve $p = 4$'tür; bu, çift $k$ için sınırdır.
+Bu sınıra **birinci Dahlquist engeli** (first Dahlquist barrier) denir [@dahlquist1956]. Engel, katsayı sayımının izin verdiği mertebeyi yarıya indirir. @fig:lmm-barrier içindeki resim iki sınırı karşılaştırır ve bu bölümün yöntemlerini yerleştirir. Adams-Bashforth yöntemleri açık yöntem sınırı olan $p = k$ değerine ulaşır. $k$ adımlı Adams-Moulton yöntemlerinin mertebesi $k + 1$'dir; bu, $k$ tek sayı iken sınırdır. Milne-Simpson yönteminde $k = 2$ ve $p = 4$'tür; bu, $k$ çift sayı iken sınırdır.
 
 ::: figure fig:lmm-barrier {fig=c1-lmm-barrier width=0.8}
 $k$ adımlı bir yöntemin en yüksek $p$ mertebesinin $k$'ye göre grafiği. Kararlılık aranmazsa sınır $2k$'dir (gri kesikli çizgi). Sıfır kararlı yöntemler için birinci Dahlquist engeli (siyah basamaklı çizgi) tek $k$ için $k + 1$, çift $k$ için $k + 2$'dir; açık yöntemler için $k$'dir (alt çizgi). Noktalar: $p = k$ üzerinde Adams-Bashforth ve BDF (BDF $k = 6$'ya kadar), $p = k + 1$ üzerinde Adams-Moulton, $(2, 4)$ noktasında Milne-Simpson ve açık yöntem sınırının üstünde yer alan 3. mertebeden kararsız açık yöntem (içi boş halka).
@@ -58,7 +58,7 @@ $k \le 6$ için $\rho$'nun köklerini kesin katsayılardan hesaplarız. 1 kökü
 @fig:lmm-bdf-roots içindeki resim, en büyük parazit kökü $k$'ye göre gösterir. Örneğin BDF3 için $\rho(\zeta) = (\zeta - 1)(\zeta^{2} - \frac{7}{11} \zeta + \frac{2}{11})$ olur ve iki karmaşık kökün büyüklüğü $\sqrt{2/11} \approx 0.426$'dır. Katı problemler için yazılan kodların 5. ya da 6. mertebede durmasının nedeni budur.
 
 ::: figure fig:lmm-bdf-roots {fig=c1-lmm-bdf-roots width=0.75}
-BDF1 ile BDF8 için, 1 dışındaki $\rho$ köklerinin en büyük büyüklüğünün adım sayısı $k$'ye göre grafiği. Değerler BDF1 için 0'dan BDF6 için $0.863$'e yükselir ve $k = 7$'de $1.022$ ile birim çemberi (kesikli çizgi) aşar; $k = 7$ ve $8$ noktaları vurgu renginde gösterilmiştir.
+BDF1-BDF8 için, 1 dışındaki $\rho$ köklerinin en büyük büyüklüğünün adım sayısı $k$'ye göre grafiği. Değerler BDF1 için 0'dan BDF6 için $0.863$'e yükselir ve $k = 7$'de $1.022$ ile birim çemberi (kesikli çizgi) aşar; $k = 7$ ve $8$ noktaları vurgulu gösterilmiştir.
 :::
 
 ::: check chk:lmm-first-barrier

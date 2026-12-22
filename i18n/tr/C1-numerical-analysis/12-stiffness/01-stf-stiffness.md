@@ -16,7 +16,7 @@ $1 - 50 h$ çarpanının büyüklüğü yalnızca $h \le 2/50 = 0.04$ olduğunda
 
 Aynısı $y' = f(t, y)$ sistemi için de olur. Birbirine yakın iki çözüm, şu denklemi sağlayan bir $e$ kadar farklıdır:
 $$ e' = f(t, y + e) - f(t, y) \approx J(t) \, e , \qquad J(t) = \frac{\partial f}{\partial y} (t, y(t)) , $$ {#eq:stf-linearized}
-burada $J$, $f$'nin [[jacobian-matrix|Jacobi matrisi]]dir. $J$'nin gerçek kısımları büyük negatif olan özdeğerleri varsa, $y$'ye yakın çözümler ona hızla yaklaşır. Açık bir yöntem bu hızlı yaklaşmayı küçük adımlarla çözmek zorundadır, yaklaşma çoktan bittikten sonra bile.
+burada $J$, $f$'nin [[jacobian-matrix|Jacobi matrisi]]dir. $J$'nin gerçek kısımları büyük negatif olan özdeğerleri varsa, $y$'ye yakın çözümler ona hızla yaklaşır. Açık bir yöntem bu hızlı yaklaşmayı küçük adımlarla izlemek zorundadır, yaklaşma çoktan bittikten sonra bile.
 
 ## Robertson problemi
 
@@ -46,7 +46,7 @@ Katı bir problemin pürüzsüz bölümünde, @sec:osm-step-control kısmındaki
 
 Katılığın tek ve kesin bir tanımı yoktur. Ad, C. F. Curtiss ve J. O. Hirschfelder'e [@curtiss1952] dayanır. Onlar, kapalı yöntemlerin kimyasal kinetiğin bazı problemlerini açık yöntemlerden çok daha ucuza çözdüğünü gördü. Şu çalışma tanımları kullanılmaktadır.
 
-1. Açık yöntemler, daha büyük adımlar kararsız olduğu için çözümün doğruluğunun gerektirdiğinden çok daha küçük adımlara ihtiyaç duyuyorsa, probleme o aralıkta **katı** (stiff) denir [@hairer1996, Kısım IV.1].
+1. Bir aralıkta açık yöntemler, daha büyük adımlar kararsız olduğu için çözümün doğruluğunun gerektirdiğinden çok daha küçük adımlara ihtiyaç duyuyorsa, probleme o aralıkta **katı** (stiff) denir [@hairer1996, Kısım IV.1].
 2. Gerçek kısmı negatif $\lambda_i$ özdeğerlerine sahip $y' = J y + g(t)$ doğrusal sistemi, katılık oranı $\max_i \lvert \operatorname{Re} \lambda_i \rvert / \min_i \lvert \operatorname{Re} \lambda_i \rvert$ büyük olduğunda katıdır.
 3. Çözüm boyunca Jacobi matrisinin özdeğerleri alınarak, $(t_1 - t_0) \max_i \lvert \operatorname{Re} \lambda_i \rvert$ büyük olduğunda problem katıdır.
 

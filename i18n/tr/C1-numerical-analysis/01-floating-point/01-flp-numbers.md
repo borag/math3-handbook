@@ -90,11 +90,11 @@ Go'da bir sabit ifade kesin olarak hesaplanır ve yalnızca saklanırken yuvarla
 :::
 
 ::: pitfall pit:flp-decimal-print
-Yazdırılan bir sayı saklanan sayı değil, bir ondalık dizgidir. Go, aynı sayı olarak geri okunan en kısa dizgiyi yazdırır, bu yüzden `0.1` olarak yazdırılır. Yazdırılan basamaklardan bir sayının kesin olduğu sonucunu çıkarmayın.
+Yazdırılan bir sayı saklanan sayı değil, bir ondalık dizgidir. Go, aynı sayı olarak geri okunan en kısa dizgiyi yazdırır, bu yüzden `0.1` sayısı `0.1` olarak yazdırılır. Yazdırılan basamaklardan bir sayının kesin olduğu sonucunu çıkarmayın.
 :::
 
 ::: check chk:flp-numbers
-1. $F(2, 2, -1, 1)$ sisteminin normal ve alt normal bütün pozitif sayılarını sıralayın.
+1. $F(2, 2, -1, 1)$ sisteminin normal ve alt normal bütün pozitif sayılarını listeleyin.
 2. Çift duyarlıkta $x = 3$, $x = 1000$ ve $x = 2^{-1030}$ için $\operatorname{ulp}(x)$ değerini bulun.
 3. Tek duyarlığın saklayamadığı en küçük pozitif tam sayı nedir?
 :::

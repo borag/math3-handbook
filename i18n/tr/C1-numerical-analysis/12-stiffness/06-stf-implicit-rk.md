@@ -52,7 +52,7 @@ $\operatorname{Re} z \le 0$ ve $D(z) \ne 0$ olsun. $v$, @thm:stf-collocation-ord
 $$ \lvert v(1) \rvert^{2} - \lvert v(0) \rvert^{2} = \int_0^{1} 2 \operatorname{Re} \big( \overline{v(\tau)} \, v'(\tau) \big) \, d\tau . $$
 İntegrali alınan fonksiyon, $\tau$ cinsinden derecesi en çok $2 s - 1$ olan gerçek bir polinomdur. $s$ düğümlü Gauss kuadratürü bu tür polinomlar için kesindir (@thm:qdr-gauss-exact), bu yüzden integral şuna eşittir:
 $$ \sum_{j = 1}^{s} b_j \, 2 \operatorname{Re} \big( \overline{v(c_j)} \, v'(c_j) \big) = 2 \operatorname{Re} z \sum_{j = 1}^{s} b_j \lvert v(c_j) \rvert^{2} \le 0 , $$
-çünkü $v'(c_j) = z v(c_j)$ ve $b_j > 0$'dır. Böylece $\lvert R(z) \rvert = \lvert v(1) \rvert \le 1$ olur. Bu, $D$'nin sonlu sayıdaki sıfırı dışında $\mathbb{C}^{-}$ üzerinde geçerlidir. $R$'nin $\mathbb{C}^{-}$ içinde bir kutbu olsaydı, $\lvert R \rvert$ yakın $\mathbb{C}^{-}$ noktalarında sınırsız olurdu. Bu yüzden orada kutup yoktur ve süreklilikle $\mathbb{C}^{-}$'nin tamamında $\lvert R \rvert \le 1$'dir.
+çünkü $v'(c_j) = z v(c_j)$ ve $b_j > 0$'dır. Böylece $\lvert R(z) \rvert = \lvert v(1) \rvert \le 1$ olur. Bu, $D$'nin sonlu sayıdaki sıfırı dışında $\mathbb{C}^{-}$ üzerinde geçerlidir. $R$'nin $\mathbb{C}^{-}$ içinde bir kutbu olsaydı, $\lvert R \rvert$, $\mathbb{C}^{-}$'nin bu kutba yakın noktalarında sınırsız olurdu. Bu yüzden orada kutup yoktur ve süreklilikle $\mathbb{C}^{-}$'nin tamamında $\lvert R \rvert \le 1$'dir.
 
 Gauss düğümleri simetriktir, $c_{s + 1 - i} = 1 - c_i$. Dolayısıyla $M(1 - \tau) = (-1)^{s} M(\tau)$ olur. $j$ kez türev alıp $\tau = 0$ koyunca $M^{(j)}(1) = (-1)^{s - j} M^{(j)}(0)$ bulunur. Sonra $N(z) = \sum_j M^{(j)}(0) (-z)^{s - j} = D(-z)$ olur. $D$'nin katsayıları gerçek olduğundan $D(-i y)$, $D(i y)$'nin karmaşık eşleniğidir ve $\lvert R(i y) \rvert = 1$'dir.
 :::
@@ -68,7 +68,7 @@ $$ \begin{array}{c|cc} \frac{1}{3} & \frac{5}{12} & -\frac{1}{12} \\ 1 & \frac{3
 Üç aşamalı yöntemin mertebesi 5'tir. Bu, Go programlarının ve Hairer ile Wanner'in Radau5 kodunun yöntemidir [@hairer1996, Kısım IV.8].
 
 ::: proposition prop:stf-radau-l-stable (Radau IIA yöntemleri)
-Her $s$ için Radau IIA yönteminde bütün $j$ lerde $a_{sj} = b_j$'dir, yani $y_1$ son aşama değerine eşittir ve $R(\infty) = 0$'dır. $s = 1$ ve $s = 2$ olan yöntemler A-kararlıdır, dolayısıyla L-kararlıdır.
+Her $s$ için Radau IIA yönteminde her $j$ için $a_{sj} = b_j$'dir, yani $y_1$ son aşama değerine eşittir ve $R(\infty) = 0$'dır. $s = 1$ ve $s = 2$ olan yöntemler A-kararlıdır, dolayısıyla L-kararlıdır.
 :::
 
 ::: proof
@@ -77,7 +77,7 @@ $$ \lvert D(i y) \rvert^{2} - \lvert N(i y) \rvert^{2} = \Big( 1 + \frac{y^{2}}{
 burada $D$ ve $N$, @eq:stf-radau2 kesrinin paydası ve payıdır. Böylece $\lvert R(i y) \rvert \le 1$ olur ve @prop:stf-maximum-principle A-kararlılığı verir.
 :::
 
-Radau IIA yöntemleri her $s$ için A-kararlıdır. Bu, aynı sınamayı kullanan daha uzun bir argümanla gösterilir [@hairer1996, Kısım IV.5]. @fig:stf-implicit-regions içindeki resim, dört kapalı yöntemin bölgelerini gösteriyor. Yamuk yönteminde ve Gauss yönteminde bölge tam olarak kapalı sol yarı düzlemdir. Kapalı Euler ve Radau IIA için bölge daha büyüktür: kararsız küme, kesin çözümün büyüdüğü sağ yarı düzlemin sınırlı bir parçasıdır.
+Radau IIA yöntemleri her $s$ için A-kararlıdır. Bu, aynı testi kullanan daha uzun bir argümanla gösterilir [@hairer1996, Kısım IV.5]. @fig:stf-implicit-regions içindeki resim, dört kapalı yöntemin bölgelerini gösteriyor. Yamuk yönteminde ve Gauss yönteminde bölge tam olarak kapalı sol yarı düzlemdir. Kapalı Euler ve Radau IIA için bölge daha büyüktür: kararsız küme, kesin çözümün büyüdüğü sağ yarı düzlemin sınırlı bir parçasıdır.
 
 ::: figure fig:stf-implicit-regions {fig=c1-stf-implicit-regions width=0.95}
 Dört kapalı yöntemin bölgeleri (gölgeli), $[-3, 7] \times [-5, 5]$ penceresinde. Kapalı Euler'in kararsız kümesi $\lvert z - 1 \rvert < 1$'dir. Yamuk yönteminin ve iki aşamalı Gauss yönteminin bölgesi $\operatorname{Re} z \le 0$'dır. İki aşamalı Radau IIA'nın kararsız kümesi, $2 \pm i \sqrt{2}$ kutuplarının çevresinde gerçek eksende 6'ya, yukarı doğru $3.9$'a kadar uzanır.
@@ -143,7 +143,7 @@ for it := 0; it < 10; it++ {
 }
 ```
 
-Üretim kodları daha da ileri gider. Üç aşamalı Radau IIA'nın $A$ matrisinin bir gerçek özdeğeri ve bir karmaşık özdeğer çifti vardır. Taban değişimi, $I - h A \otimes J$'yi boyutu $n$ olan bir gerçek ve bir karmaşık sisteme ayırır. Bunun maliyeti, boyutu $3 n$ olan tam sistemden yaklaşık beş kat azdır [@hairer1996, Kısım IV.8]. `Radau` fonksiyonumuz adımı adım ikiye bölerek kontrol eder: bir adımı iki yarım adımla karşılaştırır ve aradaki farkın $2^{5} - 1$'e bölümü hatayı kestirir. Bu basit ve güvenlidir, ama kabul edilen her adım için üç adıma mal olur. Robertson problemi için bağıl toleransı $10^{-6}$ alırsak @fig:stf-robertson içindeki resimde görülen 23 adımı atar.
+Üretim kodları daha da ileri gider. Üç aşamalı Radau IIA'nın $A$ matrisinin bir gerçek özdeğeri ve bir karmaşık özdeğer çifti vardır. Taban değişimi, $I - h A \otimes J$'yi boyutu $n$ olan bir gerçek ve bir karmaşık sisteme ayırır. Bunun maliyeti, boyutu $3 n$ olan tam sistemin maliyetinin yaklaşık beşte biridir [@hairer1996, Kısım IV.8]. `Radau` fonksiyonumuz adım uzunluğunu adım ikileme ile kontrol eder: bir adımı iki yarım adımla karşılaştırır ve aradaki farkın $2^{5} - 1$'e bölümü hatayı kestirir. Bu basit ve güvenlidir, ama kabul edilen her adım için üç adıma mal olur. Robertson problemi için bağıl toleransı $10^{-6}$ alırsak @fig:stf-robertson içindeki resimde görülen 23 adımı atar.
 
 ::: check chk:stf-implicit-rk
 1. $s = 1$ ve $c_1 = \theta$ düğümlü kolokasyon yönteminin tablosunu bulun.

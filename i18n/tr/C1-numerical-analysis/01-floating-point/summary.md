@@ -8,8 +8,8 @@ reviewed_by: ""
 
 - $F(\beta, p, e_{\min}, e_{\max})$ kayan noktalı sayı sistemi normal ve alt normal sayıları içerir (@def:flp-system). IEEE çift duyarlıkta $\beta = 2$ ve $p = 53$'tür (@ex:flp-ieee). $\operatorname{ulp}(x)$ boşluğu yaklaşık $\varepsilon_{\mathrm{mach}} \lvert x \rvert$ kadardır ve $u = \frac{1}{2} \beta^{1 - p}$'dir (@def:flp-ulp, @def:flp-unit-roundoff).
 - Normal aralıkta $\operatorname{fl}(x) = x(1 + \delta)$ ve $\lvert \delta \rvert \le u$ olur (@thm:flp-rounding). Standart model de aynısını her işlemden ister (@def:flp-standard-model). Biri diğerinin en çok iki katı olan iki sayının farkı kesindir (@lem:flp-sterbenz).
-- Özyinelemeli, ikişerli ve telafili toplamada hatalar, $\sum \lvert x_i \rvert$ ile çarpıldığında sırasıyla $\gamma_{n - 1}$, $\gamma_{\lceil \log_2 n \rceil}$ ve $2u + O(nu^2)$ olur (@thm:flp-recursive-sum, @prop:flp-pairwise, @thm:flp-kahan).
-- Çıkarma, önceki bağıl hataları $(\lvert x \rvert + \lvert y \rvert)/\lvert x - y \rvert$ kadar büyütür (@eq:flp-cancel). Formülü yeniden yazmak çoğu zaman bundan kaçınmayı sağlar (@prop:flp-quadratic-stable).
+- Özyinelemeli, ikişerli ve telafili toplamanın hataları, sırasıyla $\gamma_{n - 1}$, $\gamma_{\lceil \log_2 n \rceil}$ ve $2u + O(nu^2)$ sayılarının $\sum \lvert x_i \rvert$ ile çarpımı kadardır (@thm:flp-recursive-sum, @prop:flp-pairwise, @thm:flp-kahan).
+- Çıkarma, önceki bağıl hataları $(\lvert x \rvert + \lvert y \rvert)/\lvert x - y \rvert$ çarpanıyla büyütür (@eq:flp-cancel). Formülü yeniden yazmak çoğu zaman bundan kaçınmayı sağlar (@prop:flp-quadratic-stable).
 - Bağıl koşul sayısı $\kappa_f(x) = \lvert x f'(x)/f(x) \rvert$ problemi ölçer (@prop:flp-kappa-derivative), geri hata yöntemi ölçer (@def:flp-forward-backward) ve ileri hata yaklaşık olarak bunların çarpımıdır (@thm:flp-forward-backward).
 - Horner algoritması $\gamma_{2n}$ ile geriye doğru kararlıdır (@thm:flp-horner-backward) ve değerle birlikte bir yürüyen hata sınırı da elde edilir (@alg:flp-horner-running).
 

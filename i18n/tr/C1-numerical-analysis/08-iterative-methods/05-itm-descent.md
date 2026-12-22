@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Simetrik pozitif tanımlı bir matris için, en alçak noktası $Ax = b$ sisteminin çözümü olan bir yüzey vardır. Sistemi yalnızca $A$ ile çarpımlar kullanarak aşağı yürüyerek çözebiliriz. Bu bakış eşlenik gradyan yöntemine götürür. Onun en basit biçimi en dik iniştir.
+Simetrik pozitif tanımlı bir matris için, en alçak noktası $Ax = b$ sisteminin çözümü olan bir yüzey vardır. Sistemi yalnızca $A$ ile çarpımlar kullanarak aşağı yürüyerek çözebiliriz. Bu bakış eşlenik gradyan yöntemine götürür. Bu bakışın en basit biçimi en dik iniştir.
 
 ## İkinci dereceden fonksiyon
 
@@ -34,7 +34,7 @@ ve yeni artık $r - \alpha A p$, $p$'ye ortogonaldir. Bu yön, ancak ve ancak $p
 
 ## En dik iniş
 
-Fonksiyon, artık olan negatif gradyan yönünde en hızlı düşer. Bu, çok değişkenli analizdeki [[gradient-descent|en dik iniş yöntemidir]]. Adımı kesin olarak hesaplayabiliriz.
+Fonksiyon en hızlı, negatif gradyan yönünde düşer; bu yön artık vektörünün kendisidir. Bu, çok değişkenli analizdeki [[gradient-descent|en dik iniş yöntemidir]]. Adımı kesin olarak hesaplayabiliriz.
 
 ::: definition def:itm-steepest-descent (Bir doğrusal sistem için en dik iniş)
 $A$ simetrik pozitif tanımlı olsun. $Ax = b$ için [en dik iniş]{.idx} yöntemi $x_0$ noktasından başlar ve $k = 0, 1, 2, \dots$ için şunları hesaplar:
@@ -84,7 +84,7 @@ Bu hız, en iyi sabit adımlı Richardson yinelemesinin hızıyla aynıdır (@ex
 Neden bu kadar yavaş? Kesin doğru araması yeni artığı eskisine ortogonal yapar, bu yüzden yürüyüş her adımda dik açıyla döner. Uzun ve dar bir vadide vadiyi tekrar tekrar geçer ve vadi boyunca az ilerler. @fig:itm-zigzag bunu $\kappa = 8$ için gösterir. Başlangıç noktası, @thm:itm-descent-rate içindeki sınırın her adımda eşitlikle sağlandığı bir noktadır.
 
 ::: figure fig:itm-zigzag {fig=c1-itm-zigzag width=0.8}
-Özdeğerleri 1 ve 8 olan, $30^\circ$ döndürülmüş $2 \times 2$ bir matris için $f$ fonksiyonunun seviye kümeleri. En dik iniş (siyah) sol alttan başlar ve her adımda dik açıyla döner. Hatanın A-normu her adımda tam olarak $7/9$ oranında düşer. Eşlenik gradyanlar (vurgu rengi) aynı noktadan başlar ve merkez $x^{*}$'a iki adımda ulaşır.
+Özdeğerleri 1 ve 8 olan, $30^\circ$ döndürülmüş $2 \times 2$ bir matris için $f$ fonksiyonunun seviye kümeleri. En dik iniş (siyah) sol alttan başlar ve her adımda dik açıyla döner. Hatanın A-normu her adımda tam olarak $7/9$ katına iner. Eşlenik gradyanlar (vurgulu) aynı noktadan başlar ve merkez $x^{*}$'a iki adımda ulaşır.
 :::
 
 ::: pitfall pit:itm-descent-residual
@@ -94,5 +94,5 @@ En dik iniş her adımda $f$ değerini, dolayısıyla hatanın A-normunu küçü
 ::: check chk:itm-descent
 1. $A = \operatorname{diag}(2, 4)$ ve $b = (2, 4)$ için $f$, $x^{*}$ ve $f(x^{*})$ değerlerini bulun.
 2. En dik inişte $r_{k + 1}^{\mathsf T} r_k = 0$ olduğunu gösterin.
-3. Bir matrisin koşul sayısı $\kappa = 10^{4}$ olsun. A-normundaki hatayı $10^{6}$ kat küçültmek için yaklaşık kaç en dik iniş adımı gerekir?
+3. Bir matrisin koşul sayısı $\kappa = 10^{4}$ olsun. A-normundaki hatayı $10^{6}$'da birine indirmek için yaklaşık kaç en dik iniş adımı gerekir?
 :::

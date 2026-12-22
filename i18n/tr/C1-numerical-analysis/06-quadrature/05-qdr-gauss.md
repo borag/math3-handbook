@@ -63,7 +63,7 @@ Burada $E_{2n - 1}(f)$, derecesi en çok $2n - 1$ olan polinomlarla yapılan en 
 $q$, derecesi en çok $2n - 1$ olan bir en iyi yaklaşım olsun. @thm:qdr-gauss-exact gereğince $I(f) - Q_n(f) = I(f - q) - Q_n(f - q)$ olur. Burada $\lvert I(f - q) \rvert \le \int \omega \cdot E_{2n - 1}(f)$ ve @prop:qdr-gauss-weights-positive gereğince $\lvert Q_n(f - q) \rvert \le \sum_j w_j E_{2n - 1}(f) = \int \omega \cdot E_{2n - 1}(f)$ olur. Weierstrass yaklaşım teoremine göre $E_{2n - 1}(f) \to 0$ olur.
 :::
 
-Bölüm 4 ile birlikte bu, yakınsama hızlarını verir. $f$, $E_\rho$ Bernstein elipsinin içinde analitikse ve orada $\lvert f \rvert \le M$ ise, @thm:bap-analytic-decay $E_{2n - 1}(f)$ için $2M \rho^{1 - 2n}/(\rho - 1)$ sınırını verir. Bu yüzden Gauss-Legendre hatası en çok $8 M \rho^{1 - 2n}/(\rho - 1)$'dir. $2n$ üssü, $2n - 1$ derecesinin ödülüdür. Kutupları $\pm i/4$ olan ve $\rho = 1.28$ alınan $1/(1 + 16x^{2})$ için hata, eklenen her düğümde yaklaşık $\rho^{2} = 1.64$ kat azalır.
+Bölüm 4 ile birlikte bu, yakınsama hızlarını verir. $f$, $E_\rho$ Bernstein elipsinin içinde analitikse ve orada $\lvert f \rvert \le M$ ise, @thm:bap-analytic-decay $E_{2n - 1}(f)$ için $2M \rho^{1 - 2n}/(\rho - 1)$ sınırını verir. Bu yüzden Gauss-Legendre hatası en çok $8 M \rho^{1 - 2n}/(\rho - 1)$'dir. $2n$ üssü, $2n - 1$ derecesinin ödülüdür. Kutupları $\pm i/4$ olan ve bu yüzden $\rho = 1.28$ olan $1/(1 + 16x^{2})$ için hata, eklenen her düğümde yaklaşık $\rho^{2} = 1.64$ sayısına bölünür.
 
 ## Düğümlerin ve ağırlıkların hesaplanması
 
@@ -121,7 +121,7 @@ Legendre için $\alpha_k = 0$ ve $\beta_k = k^{2}/(4k^{2} - 1)$ olur. Bu yüzden
 Yakınsama teoremi için bir karşı örnek: $[0, 1]$ üzerinde $f(x) = x^{-1/2} \cos x$ fonksiyonu $0$'da sürekli değildir ve Gauss-Legendre yalnızca $1/n$ gibi yakınsar (@fig:qdr-singular). $x = t^{2}$ değişken değiştirmesiyle $\int_0^1 2 \cos t^{2} \, dt$ elde edilir ve bu durumda 8 düğüm 14 basamak verir.
 
 ::: figure fig:qdr-singular {fig=c1-qdr-singular width=0.95}
-$\int_0^1 x^{-1/2} \cos x \, dx = 1.8090484758$ için $n$ düğümlü Gauss-Legendre hatası (siyah); $1/n$ gibi azalır, $n = 2$'de $0.35$'ten $n = 128$'de $6.8 \cdot 10^{-3}$'e iner. $x = t^{2}$ değişken değiştirmesinden sonra aynı integral $\int_0^1 2 \cos t^{2} \, dt$ olur (vurgu rengi) ve hata $n = 8$'de $4.4 \cdot 10^{-14}$'tür.
+$\int_0^1 x^{-1/2} \cos x \, dx = 1.8090484758$ için $n$ düğümlü Gauss-Legendre hatası (siyah); $1/n$ gibi azalır, $n = 2$'de $0.35$'ten $n = 128$'de $6.8 \cdot 10^{-3}$'e iner. $x = t^{2}$ değişken değiştirmesinden sonra aynı integral $\int_0^1 2 \cos t^{2} \, dt$ olur (vurgulu) ve hata $n = 8$'de $4.4 \cdot 10^{-14}$'tür.
 :::
 
 ::: pitfall pit:qdr-gauss-not-nested

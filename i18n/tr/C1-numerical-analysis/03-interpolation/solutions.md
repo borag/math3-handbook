@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:itp-barycentric
 1. $\ell(x) = x^2 - 1$, $w_0 = -\frac{1}{2}$, $w_1 = \frac{1}{2}$. İkinci biçimin paydası $1/(x^2 - 1)$, payı $\bigl( f_1 (x + 1) - f_0 (x - 1) \bigr)/(2(x^2 - 1))$ olur. Böylece $p(x) = \frac{1}{2} \bigl( f_0 (1 - x) + f_1 (1 + x) \bigr)$ bulunur, bu da bir doğrudur.
 2. Yaklaşık $5n$ işlem gerekir: $n + 1$ fark, $n + 1$ bölme ve iki toplam. Yeni bir $x_{n + 1}$ düğümü her eski $w_j$'yi $x_j - x_{n + 1}$'e böler ve bir yeni ağırlık ister, yani $O(n)$ işlem gerekir.
-3. Ağırlıklar hem payda hem paydada bulunur, bu yüzden ortak bir çarpan sadeleşir.
+3. Ağırlıklar hem payın hem de paydanın içinde bulunur, bu yüzden ortak bir çarpan sadeleşir.
 :::
 
 ::: answer chk:itp-newton

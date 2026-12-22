@@ -59,7 +59,7 @@ ayrıca her $\lvert \lambda_i - \lambda_j \rvert \le \lambda_{\max} - \lambda_{\
 @fig:evc-power içindeki resimde yöntem, özdeğerleri $10, 8, 5, 3, 2, 1$ olan simetrik bir $6 \times 6$ matris üzerinde çalıştırılır. İki teoremin öngördüğü gibi açı her adımda $0.8$ çarpanıyla, bölümün hatası $0.64$ çarpanıyla küçülür. On adım, vektörün bir, özdeğerin iki basamağını verir.
 
 ::: figure fig:evc-power {fig=c1-evc-power width=0.8}
-$A = Q \operatorname{diag}(10, 8, 5, 3, 2, 1) Q^{\mathsf T}$ için, $x_0 = (1, \dots, 1)$ noktasından başlayan kuvvet yöntemi. Siyah: $x_k$ ile $v_1$ arasındaki açı. Vurgu rengi: Rayleigh bölümünün hatası. Kesikli doğruların adım başına eğimi $0.8$ ve $0.64$'tür.
+$A = Q \operatorname{diag}(10, 8, 5, 3, 2, 1) Q^{\mathsf T}$ için, $x_0 = (1, \dots, 1)$ noktasından başlayan kuvvet yöntemi. Siyah: $x_k$ ile $v_1$ arasındaki açı. Vurgulu: Rayleigh bölümünün hatası. Kesikli doğruların adım başına eğimi $0.8$ ve $0.64$'tür.
 :::
 
 Simetrik olmayan bir matriste $\sin\theta$ cinsinden birinci mertebeden hata terimleri birbirini götürmez. O zaman bölüm de yalnızca vektörün $\lvert \lambda_2/\lambda_1 \rvert$ hızıyla yakınsar.

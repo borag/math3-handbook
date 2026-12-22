@@ -118,7 +118,7 @@ $p = 10$ ile @thm:tgi-fft-count teoremini ve $N - 1$ olan basit kelebek sayısı
 ::: solution exr:tgi-count-1024
 1. $512 \cdot 10 = 5120$ kelebek vardır ve bunların $5120 - 1023 = 4097$ tanesinde $w \ne 1$'dir.
 2. Bir kelebek $6 + 2 \cdot 2 = 10$ gerçek işleme mal olur, bu yüzden toplam yaklaşık $5.1 \cdot 10^{4}$ işlemdir.
-3. Doğrudan toplam $N^{2} \approx 1.05 \cdot 10^{6}$ karmaşık çarpma ve o kadar toplama, yani yaklaşık $8.4 \cdot 10^{6}$ gerçek işlem ister. Bu, 164 kat fazladır. Süreler arasında ölçülen oran 89'dur.
+3. Doğrudan toplam $N^{2} \approx 1.05 \cdot 10^{6}$ karmaşık çarpma ve o kadar toplama, yani yaklaşık $8.4 \cdot 10^{6}$ gerçek işlem ister. Bu, FFT'nin işlem sayısının 164 katıdır. Süreler arasında ölçülen oran 89'dur.
 :::
 
 ::: hint exr:tgi-padding
@@ -147,7 +147,7 @@ Basamakları `math/rand` ile üretin ve ondalık dizgileri `big.Int` türünün 
 ::: solution exr:tgi-multiply
 1. Çarpımlar uyuşur, paketin testinde olduğu gibi.
 2. 10 000 basamaklı rastgele çarpanlar için evrişimin elemanları yaklaşık $10^{9}$'un altındadır ve en yakın tam sayıya uzaklıkları $10^{-7}$ mertebesindedir; bu, $\frac{1}{2}$'nin çok altındadır.
-3. Süre $n \log n$ gibi büyür: 10 kat fazla basamak için 10 kattan biraz fazla, okul yöntemi için ise 100 kat.
+3. Süre $n \log n$ gibi büyür: basamak sayısı 10 katına çıkınca süre 10 katından biraz fazlasına çıkar, okul yönteminde ise 100 katına çıkar.
 :::
 
 ::: hint exr:tgi-strip

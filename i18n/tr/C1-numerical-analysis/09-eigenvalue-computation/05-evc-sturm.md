@@ -53,7 +53,7 @@ for hi-lo > tol {
 Her adım $O(n)$ flop tutar ve bir bit kazandırır; bu yüzden yaklaşık 50 adım, özdeğeri $\lVert T \rVert$ değerine göre birim yuvarlama doğruluğunda verir. @fig:evc-sturm içindeki resim, sayımı her özdeğerde bir basamak yükselen bir merdiven olarak ve $\lambda_{(3)}$ için ilk ikiye bölme aralıklarını gösterir.
 
 ::: figure fig:evc-sturm {fig=c1-evc-sturm width=0.8}
-Köşegeni $(2, -1, 3, 0, 1, 4)$ ve köşegen dışı elemanları 1 olan $6 \times 6$ üç köşegenli matris için Sturm sayımı $\nu(x)$. Sayım her özdeğerde bir artar (vurgu renkli çentikler). Eksenin altındaki çubuklar, Gershgorin aralığı $[-3, 5]$ ile başlayan, üçüncü özdeğer $1.2245$ için ilk beş ikiye bölme aralığıdır.
+Köşegeni $(2, -1, 3, 0, 1, 4)$ ve köşegen dışı elemanları 1 olan $6 \times 6$ üç köşegenli matris için Sturm sayımı $\nu(x)$. Sayım her özdeğerde bir artar (vurgulu çentikler). Eksenin altındaki çubuklar, Gershgorin aralığı $[-3, 5]$ ile başlayan, üçüncü özdeğer $1.2245$ için ilk beş ikiye bölme aralığıdır.
 :::
 
 Hesaplanan sayım, elemanları $T$ matrisinin elemanlarından bağıl anlamda birkaç yuvarlama birimi kadar farklı olan bir üç köşegenli matrisin kesin sayımıdır. Bu yüzden hesaplanan özdeğerlerin hataları $u \lVert T \rVert$ mertebesindedir [@parlett1998]. İkiye bölmenin üç yararı daha vardır. Yalnızca verilen bir aralıktaki özdeğerleri ya da yalnızca $\lambda_{(k)}$ değerini bulabilir. Farklı özdeğerler paralel olarak bulunabilir. Ayrıca özvektörler için ters yinelemenin gerek duyduğu iyi kaydırmaları verir (@pit:evc-rqi-target).

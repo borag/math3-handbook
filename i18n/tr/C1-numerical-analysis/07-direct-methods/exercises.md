@@ -20,7 +20,7 @@ $A = \begin{pmatrix} 2 & 1 & 1 \\ 4 & 3 & 3 \\ 8 & 7 & 9 \end{pmatrix}$ olsun.
 :::
 
 ::: exercise exr:dls-thomas-4 {level=1}
-Satırları $(-1, 2, -1)$ olan 4 mertebeli üç köşegenli matrisin ve sağ taraf $d = (1, 0, 0, 1)^{\mathsf T}$ olan sistemi Thomas algoritmasıyla çözün. Bütün $m_i$, $u_i$ ve $y_i$ değerlerini yazın ve çözümünüzü kontrol edin.
+Matrisi, satırları $(-1, 2, -1)$ olan 4 mertebeli üç köşegenli matris ve sağ tarafı $d = (1, 0, 0, 1)^{\mathsf T}$ olan sistemi Thomas algoritmasıyla çözün. Bütün $m_i$, $u_i$ ve $y_i$ değerlerini yazın ve çözümünüzü kontrol edin.
 :::
 
 ::: exercise exr:dls-growth-given {level=1}
@@ -30,8 +30,8 @@ Satırları $(-1, 2, -1)$ olan 4 mertebeli üç köşegenli matrisin ve sağ tar
 
 ::: exercise exr:dls-no-pivot-fails {level=2}
 1. Tersinir $\begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix}$ matrisinin, $L$ birim alt üçgen ve $U$ üst üçgen olacak şekilde, $A = LU$ ayrışımı olmadığını gösterin.
-2. $A_\epsilon = \begin{pmatrix} \epsilon & 1 \\ 1 & 1 \end{pmatrix}$ ve $b = (1, 2)^{\mathsf T}$ için pivotsuz yok etmeyi kayan noktada izleyin. $\epsilon \le u/4$ ve $\epsilon$ bir 2 kuvveti olduğunda hesaplanan $x_1$'in 0 olduğunu gösterin. Program $\epsilon = u/2$ için ne hesaplar?
-3. $\kappa_\infty(A_\epsilon)$ değerini hesaplayın ve başarısızlığın problemin değil algoritmanın olduğunu açıklayın.
+2. $A_\epsilon = \begin{pmatrix} \epsilon & 1 \\ 1 & 1 \end{pmatrix}$ ve $b = (1, 2)^{\mathsf T}$ için pivotsuz yok etmeyi kayan noktalı aritmetikte izleyin. $\epsilon \le u/4$ ve $\epsilon$ bir 2 kuvveti olduğunda hesaplanan $x_1$'in 0 olduğunu gösterin. Program $\epsilon = u/2$ için ne hesaplar?
+3. $\kappa_\infty(A_\epsilon)$ değerini hesaplayın ve başarısızlığın neden probleme değil algoritmaya ait olduğunu açıklayın.
 :::
 
 ::: exercise exr:dls-wilkinson-growth {level=2}
@@ -102,7 +102,7 @@ Wilkinson'ın tam pivotlama için büyüme sınırını çıkarışını okuyun.
 :::
 
 ::: exercise exr:dls-mixed-refinement {level=4 source=higham2002}
-Higham'ın kitabında Bölüm 12'deki karma duyarlıkta yinelemeli iyileştirme analizini okuyun. $A$'yı tek duyarlıkta (`float32`) ayrıştıran, artıkları çift duyarlıkta hesaplayan ve düzeltmeleri tek duyarlıklı çarpanlarla çözen bir Go programı yazın. Programı $\kappa_2(A) = 10^{2}, 10^{4}, 10^{6}$ ve $10^{8}$ olan 100 mertebeli matrislerde sınayın ve gözlenen limiti ve yakınsama hızını @thm:dls-refinement teoremiyle karşılaştırın.
+Higham'ın kitabında Bölüm 12'deki karma duyarlıkta yinelemeli iyileştirme analizini okuyun. $A$'yı tek duyarlıkta (`float32`) ayrıştıran, artıkları çift duyarlıkta hesaplayan ve düzeltmeleri tek duyarlıklı çarpanlarla çözen bir Go programı yazın. Programı $\kappa_2(A) = 10^{2}, 10^{4}, 10^{6}$ ve $10^{8}$ olan 100 mertebeli matrislerde test edin ve gözlenen limiti ve yakınsama hızını @thm:dls-refinement teoremiyle karşılaştırın.
 :::
 
 ::: exercise exr:dls-compute-growth {level=2 compute=true}
@@ -118,4 +118,4 @@ Bağımsız standart normal elemanlı rastgele matrisler için kısmi pivotlaman
 - Bir arkadaşınız şöyle der: “Programım her çözümden sonra $\lVert b - A\hat{x} \rVert$ değerini kontrol ediyor ve bu hep çok küçük, yani çözümler doğru.” Ona ne cevap verirsiniz ve programa ne eklersiniz?
 - Kısmi pivotlamanın büyüme sınırı $2^{n - 1}$'dir ve bu $n = 100$ için işe yaramaz, ama her kütüphane onu kullanır. Bu iyi mühendislik mi, şans mı? Sizi her iki yönde ikna edecek şey ne olurdu?
 - Bir en küçük kareler probleminde normal denklemleri Householder QR'ye ne zaman tercih edersiniz ve önce neyi kontrol edersiniz?
-- Küçük proje: $m \times m$ ızgarada beş noktalı Laplace operatörü için bir seyrek Cholesky programı yazın. Yalnızca alt üçgeni saklasın, $L$'nin desenini çizge üzerinde yok etme ile bulsun, sonra $L$'yi sayısal olarak hesaplasın. $m = 20, 40$ ve $80$ için doğal sıra, en küçük derece sıralaması ve ızgaranın bir orta satırını en sona numaralayan bir sıra için dolguyu ve süreyi karşılaştırın.
+- Küçük proje: $m \times m$ ızgarada beş noktalı Laplasyen için bir seyrek Cholesky programı yazın. Yalnızca alt üçgeni saklasın, $L$'nin desenini çizge üzerinde yok etme ile bulsun, sonra $L$'yi sayısal olarak hesaplasın. $m = 20, 40$ ve $80$ için doğal sıra, en küçük derece sıralaması ve ızgaranın bir orta satırını en sona numaralayan bir sıra için dolguyu ve süreyi karşılaştırın.

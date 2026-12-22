@@ -32,24 +32,24 @@ $r$ hesaplanmış bir kök olsun. Deflasyon, $p$'yi $x - r$'ye böler ve $b_0 + 
 $$ \text{ileri: } b_{n - 1} = a_n , \; b_{i - 1} = a_i + r b_i ; \qquad \text{geri: } b_0 = -\frac{a_0}{r} , \; b_i = \frac{b_{i - 1} - a_i}{r} . $$ {#eq:nle-deflate}
 $r$ bir kökse ikisi de kesindir, değilse birbirinden farklıdırlar. İleri deflasyon $a_0 + r b_0$ kalanını atar, geri deflasyon ise baş katsayıyı atar. Yukarıdaki $p$ ve $r = 1$ için ikisi de $x^3 - 3x + 2$ verir.
 
-Sıra önemlidir. Kökleri $2^{-1}, \dots, 2^{-14}$ olan polinomu alın, her kökü deflasyonla küçülmüş polinom üzerinde Newton yöntemiyle bulun ve ileri deflasyon uygulayın. Go örneği, bulunan ilk sekiz kökün bağıl hatalarını yazdırır: önce küçük kökler, sonra önce büyük kökler için:
+Sıra önemlidir. Kökleri $2^{-1}, \dots, 2^{-14}$ olan polinomu alın, her kökü deflasyonla küçülmüş polinom üzerinde Newton yöntemiyle bulun ve ileri deflasyon uygulayın. Go örneği, bulunan ilk sekiz kökün bağıl hatalarını yazdırır: ilk satırda önce küçük kökler, ikinci satırda önce büyük kökler bulunur:
 
 ```text
 [3e-16 3e-16 9e-16 1e-15 2e-15 3e-15 4e-15 3e-15]
 [0e+00 1e-16 1e-12 4e-09 4e-06 2e-03 2e-01 2e+00]
 ```
 
-Önce büyük kökler bulunduğunda, @fig:nle-deflation içindeki resimde görüldüğü gibi, her kök bir öncekinden yaklaşık üç basamak daha fazla kaybeder. Bir Go testi de büyük köklerle başlayan geri deflasyonun kararlı olduğunu kontrol eder. G. Peters ve J. Wilkinson'ın kuralı şudur: büyüklük artan sırada ileri deflasyon yapın ya da azalan sırada geri deflasyon yapın [@peterswilkinson1971]. Pozitif gerçek köklü bir polinomda, $x_0 = 0$ noktasından başlayan Newton yöntemi en küçük köke yakınsar. Bu yüzden ileri deflasyon için kararlı sırayı verir.
+Önce büyük kökler bulunduğunda, @fig:nle-deflation içindeki resimde görüldüğü gibi, her kök bir öncekinden yaklaşık üç basamak daha fazla kaybeder. Bir Go testi de büyük köklerle başlayan geri deflasyonun kararlı olduğunu kontrol eder. G. Peters ve J. Wilkinson'ın kuralı şudur: ya artan büyüklük sırasıyla ileri deflasyon ya da azalan büyüklük sırasıyla geri deflasyon yapın [@peterswilkinson1971]. Pozitif gerçek köklü bir polinomda, $x_0 = 0$ noktasından başlayan Newton yöntemi en küçük köke yakınsar. Bu yüzden ileri deflasyon için kararlı sırayı verir.
 
 ::: figure fig:nle-deflation {fig=c1-nle-deflation width=0.85}
-14\. dereceden bir polinomun $2^{-k}$ köklerinin, ileri deflasyonla birer birer bulunmasındaki bağıl hataları. Önce küçük kökler (düz çizgi): her hata $10^{-14}$'ün altındadır. Önce büyük kökler (kesik çizgi): $k = 3$ için $1.4 \cdot 10^{-12}$, $k = 6$ için $2.5 \cdot 10^{-3}$, $k = 7$'den sonra $0.1$'in üzerinde.
+14\. dereceden bir polinomun $2^{-k}$ köklerinin, ileri deflasyonla birer birer bulunmasındaki bağıl hataları. Önce küçük kökler (düz çizgi): her hata $10^{-14}$'ün altındadır. Önce büyük kökler (kesik çizgi): $k = 3$ için $1.4 \cdot 10^{-12}$, $k = 6$ için $2.5 \cdot 10^{-3}$, $k = 7$'den itibaren $0.1$'in üzerinde.
 :::
 
 Deflasyonla küçülmüş bir polinomun her kökü, orijinal $p$ üzerinde birkaç Newton adımıyla iyileştirilmelidir. Bu, deflasyonun eklediği hatanın çoğunu giderir.
 
-## Bir kökün koşulu
+## Bir kökün koşullanması
 
-@eq:flp-root-shift gereğince, bir $\Delta a_k$ değişimi basit bir $r$ kökünü yaklaşık $-\Delta a_k \, r^k / p'(r)$ kadar kaydırır. $p'(r)$ değeri küçük olan bir kök kötü koşulludur ve çift katlı kök uç durumdur: $(x - 1)^2 - \varepsilon$ polinomunun kökleri $1 \pm \sqrt{\varepsilon}$'dur, bu yüzden $a_0$'daki $10^{-16}$'lık bir değişim onları $10^{-8}$ kaydırır. Hiçbir yöntem koşulun izin verdiğinden daha iyisini yapamaz. @fig:nle-multiple-root içindeki hataların $u^{1/3}$ civarında durmasının nedeni budur.
+@eq:flp-root-shift gereğince, bir $\Delta a_k$ değişimi basit bir $r$ kökünü yaklaşık $-\Delta a_k \, r^k / p'(r)$ kadar kaydırır. $p'(r)$ değeri küçük olan bir kök kötü koşulludur ve çift katlı kök uç durumdur: $(x - 1)^2 - \varepsilon$ polinomunun kökleri $1 \pm \sqrt{\varepsilon}$'dur, bu yüzden $a_0$'daki $10^{-16}$'lık bir değişim onları $10^{-8}$ kaydırır. Hiçbir yöntem koşullanmanın izin verdiğinden daha iyisini yapamaz. @fig:nle-multiple-root içindeki hataların $u^{1/3}$ civarında durmasının nedeni budur.
 
 ## Özdeğer olarak kökler
 

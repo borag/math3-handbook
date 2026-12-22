@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y' = y$, $y(0) = 1$ problemini $t = 1$ noktasına kadar üç yöntemle ve çok sayıda adım uzunluğuyla çözün, sonucu $e$ ile karşılaştırın. Hatalar @fig:osm-opening içindeki resimdedir. Euler yöntemi, adım 10 kat küçüldüğünde bir basamak kazanır. Heun yöntemi iki, klasik Runge-Kutta yöntemi dört basamak kazanır. Her Runge-Kutta adımı sağ tarafın dört kez değerlendirilmesini, bir Euler adımı ise bir kez değerlendirilmesini gerektirir; yani fark maliyette değildir. Fark, bu bölümün konusu olan yöntemin mertebesindedir.
+$y' = y$, $y(0) = 1$ problemini $t = 1$ noktasına kadar üç yöntemle ve çok sayıda adım uzunluğuyla çözün, sonucu $e$ ile karşılaştırın. Hatalar @fig:osm-opening içindeki resimdedir. Euler yöntemi, adım onda birine indiğinde bir basamak kazanır. Heun yöntemi iki, klasik Runge-Kutta yöntemi dört basamak kazanır. Her Runge-Kutta adımı sağ tarafın dört kez değerlendirilmesini, bir Euler adımı ise bir kez değerlendirilmesini gerektirir; yani fark maliyette değildir. Fark, bu bölümün konusu olan yöntemin mertebesindedir.
 
 ::: figure fig:osm-opening {fig=c1-osm-opening width=0.8}
 $y' = y$, $y(0) = 1$ için $t = 1$ noktasındaki hata, $h = 2^{-1}, \dots, 2^{-12}$ adımına karşı, logaritmik ölçeklerde: Euler yöntemi, Heun yöntemi ve klasik Runge-Kutta yöntemi (RK4). Doğruların eğimleri 1, 2 ve 4'tür. $h = 2^{-10}$ için hatalar $1.3 \cdot 10^{-3}$, $4.3 \cdot 10^{-7}$ ve $2.0 \cdot 10^{-14}$'tür.

@@ -49,18 +49,18 @@ $f$, $I = [p - r, p + r]$ üzerinde iki kez sürekli türevlenebilir olsun. $f(p
 $x^3 - 2x - 5$ ve $r = 0.5$ için $m = f'(p - r) = 5.628$, $M = f''(p + r) = 15.57$ ve $K = 1.383$ bulunur. O zaman $K r = 0.69 < 1$ olur, yani $[1.59, 2.59]$ aralığındaki her $x_0$ işe yarar. $x_0 = 3$ başlangıcı bu aralığın dışındadır ve onu sonraki önerme kapsar.
 
 ::: proposition prop:nle-newton-convex (Monoton yakınsaklık)
-$f$, $[a, b]$ üzerinde iki kez türevlenebilir olsun ve bir $p$ köküne sahip olsun. $[a, b]$ üzerinde $f'$ sıfır olmasın ve $f''$ işaret değiştirmesin ($\ge 0$ ya da $\le 0$ olsun). $f' f'' \ge 0$ ise Newton yöntemi her $x_0 \in [p, b]$ için $p$'ye monoton olarak yakınsar; $f' f'' \le 0$ ise her $x_0 \in [a, p]$ için yakınsar.
+$f$, $[a, b]$ üzerinde iki kez türevlenebilir olsun ve bir $p$ köküne sahip olsun. $[a, b]$ üzerinde $f'$ hiçbir noktada sıfır olmasın ve $f''$ işaret değiştirmesin ($\ge 0$ ya da $\le 0$ olsun). $f' f'' \ge 0$ ise Newton yöntemi her $x_0 \in [p, b]$ için $p$'ye monoton olarak yakınsar; $f' f'' \le 0$ ise her $x_0 \in [a, p]$ için yakınsar.
 :::
 
 ::: proof
 $f' > 0$ ve $f'' \ge 0$ için bu, @prop:num-newton-convex ile aynıdır. Newton yöntemi $-f$ için $f$ ile aynı noktaları verir ve $-f$, $f'$ ile $f''$ işaretlerini değiştirir. $[-b, -a]$ üzerinde $\tilde{f}(x) = f(-x)$ için noktalar $-x_n$ olur ve $f'$ işaret değiştirirken $f''$ değiştirmez. Bu iki değişiklik diğer üç durumu ilk duruma indirger.
 :::
 
-$[2, 3]$ üzerinde $x^3 - 2x - 5$ için iki türev de pozitiftir, bu yüzden $x_0 = 3$ yukarıdan yakınsar. Bir karşı örnek: $f(x) = x^3 - 2x + 2$ için $x_0 = 0$ noktasından $x_1 = 1$ ve $x_2 = 0$ bulunur, yani hiç yakınsamayan bir devir oluşur. Burada $f''$, 0'da işaret değiştirir.
+$[2, 3]$ üzerinde $x^3 - 2x - 5$ için iki türev de pozitiftir, bu yüzden $x_0 = 3$ yukarıdan yakınsar. Bir karşı örnek: $f(x) = x^3 - 2x + 2$ için $x_0 = 0$ noktasından $x_1 = 1$ ve $x_2 = 0$ bulunur, yani hiç yakınsamayan bir döngü oluşur. Burada $f''$, 0'da işaret değiştirir.
 
 ## Bölme ve karekökler
 
-$f(x) = 1/x - a$ için Newton yöntemi, bölme içermeyen $x_{n + 1} = x_n (2 - a x_n)$ adımını verir. $r_n = 1 - a x_n$ artığı $r_{n + 1} = r_n^2$ eşitliğini sağlar. $f(y) = 1/y^2 - a$ için adım $y_{n + 1} = y_n (3 - a y_n^2)/2$ olur ve $r_n = 1 - a y_n^2$ için $r_{n + 1} = (3 r_n^2 + r_n^3)/4$ olur. Sonra $\sqrt{a} = a \cdot (1/\sqrt{a})$ bulunur. $a = 2$ için $y_0 = 0.7$ noktasından başlarsak $r_0 = 0.02$ olur. Çıktının son satırı $r_1$ ile $r_4$ değerlerini gösterir ve bunlar üç adımda yuvarlama düzeyine ulaşır.
+$f(x) = 1/x - a$ için Newton yöntemi, bölme içermeyen $x_{n + 1} = x_n (2 - a x_n)$ adımını verir. $r_n = 1 - a x_n$ artığı $r_{n + 1} = r_n^2$ eşitliğini sağlar. $f(y) = 1/y^2 - a$ için adım $y_{n + 1} = y_n (3 - a y_n^2)/2$ olur ve $r_n = 1 - a y_n^2$ için $r_{n + 1} = (3 r_n^2 + r_n^3)/4$ olur. Sonra $\sqrt{a} = a \cdot (1/\sqrt{a})$ bulunur. $a = 2$ için $y_0 = 0.7$ noktasından başlarsak $r_0 = 0.02$ olur. Çıktının son satırı $r_1$, $r_2$, $r_3$ ve $r_4$ değerlerini gösterir ve bunlar üç adımda yuvarlama düzeyine ulaşır.
 
 ## Çekim havzaları
 
@@ -85,7 +85,7 @@ $$ N(x) - p = e \Bigl( 1 - \frac{h}{m h + e h'} \Bigr) , \qquad N_m(x) - p = \fr
 çıkar; $h$ ve $h'$ değerleri $x$ noktasındadır. Sonra $x \to p$ alın.
 :::
 
-$x_0 = 2$ noktasından başlayarak $x^4 - x^3 - 3x^2 + 5x - 2$ olarak saklanan $f(x) = (x - 1)^3 (x + 2)$ fonksiyonunu alın. Düz yöntemin hataları $2/3$ oranında küçülür. Değiştirilmiş yöntemin hataları ise $h'(1)/(3 h(1)) = 1/9$ olduğundan $e_{n + 1} \approx e_n^2/9$ eşitliğini sağlar. Go örneği düz yöntemin $n = 10$ ve $30$ için hatalarını, $e_{20}/e_{19}$ oranını ve değiştirilmiş yöntemin hatalarını yazdırır:
+$x_0 = 2$ noktasından başlayarak $x^4 - x^3 - 3x^2 + 5x - 2$ olarak saklanan $f(x) = (x - 1)^3 (x + 2)$ fonksiyonunu alın. Düz yöntemin hataları her adımda $2/3$ katına iner. Değiştirilmiş yöntemin hataları ise $h'(1)/(3 h(1)) = 1/9$ olduğundan $e_{n + 1} \approx e_n^2/9$ eşitliğini sağlar. Go örneği düz yöntemin $n = 10$ ve $30$ için hatalarını, $e_{20}/e_{19}$ oranını ve değiştirilmiş yöntemin hatalarını yazdırır:
 
 ```text
 plain: 2.0e-02 5.9e-06 rate 0.6667
@@ -95,11 +95,11 @@ plain: 2.0e-02 5.9e-06 rate 0.6667
 İki çalıştırma da 1'e ulaşmaz. Kökün yakınında $f(x) \approx 3 e^3$ olur. Horner algoritmasının yuvarlama hataları ise @thm:flp-horner-backward gereğince $u \sum \lvert a_i \rvert = 12u$ mertebesindedir. Bu yüzden $\lvert e \rvert \lesssim (4u)^{1/3} = 7.6 \cdot 10^{-6}$ olduğunda hesaplanan $f$ gürültüden ibarettir. $m$ katlı bir kök ancak yaklaşık $u^{1/m}$ duyarlıkla bulunur; @fig:nle-multiple-root içindeki resme bakın.
 
 ::: figure fig:nle-multiple-root {fig=c1-nle-multiple-root width=0.85}
-$x_0 = 2$ noktasından $(x - 1)^3 (x + 2)$ fonksiyonunun üç katlı kökünde Newton yöntemi. Düz yöntemin hataları (noktalar) her adımda $2/3$ oranında düşer ve $f$'nin 0 hesaplandığı $4.4 \cdot 10^{-6}$ değerinde durur. Değiştirilmiş adımlar üç adımda $4.5 \cdot 10^{-8}$ değerine ulaşır. Kesikli çizgi $(4u)^{1/3}$ değeridir.
+$x_0 = 2$ noktasından $(x - 1)^3 (x + 2)$ fonksiyonunun üç katlı kökünde Newton yöntemi. Düz yöntemin hataları (noktalar) her adımda $2/3$ katına iner ve $f$'nin 0 hesaplandığı $4.4 \cdot 10^{-6}$ değerinde durur. Değiştirilmiş adımlar üç adımda $4.5 \cdot 10^{-8}$ değerine ulaşır. Kesikli çizgi $(4u)^{1/3}$ değeridir.
 :::
 
 ::: pitfall pit:nle-newton-unsafe
-Newton yöntemini bir kök aralığı ya da adım sayısı sınırı olmadan çalıştırmayın. $f'$'nin bir sıfırı sonraki noktayı çok uzağa gönderir ve bir devir hiç bitmez.
+Newton yöntemini bir kök aralığı ya da adım sayısı sınırı olmadan çalıştırmayın. $f'$'nin bir sıfırı sonraki noktayı çok uzağa gönderir ve bir döngü hiç bitmez.
 :::
 
 ::: check chk:nle-newton

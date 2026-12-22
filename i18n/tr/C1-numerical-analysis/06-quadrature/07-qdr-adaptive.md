@@ -14,7 +14,7 @@ $S_1$, genişliği $H$ olan bir $[a, b]$ aralığında Simpson kuralı olsun. $S
 $$ I - S_1 = -\frac{H^{5}}{2880} f''''(\xi_1) , \qquad I - S_2 = -\frac{H^{5}}{2 \cdot 16 \cdot 2880} \bigl( f''''(\xi_2) + f''''(\xi_3) \bigr) . $$
 $f''''$, $[a, b]$ üzerinde neredeyse sabitse ikinci hata birincinin yaklaşık $\frac{1}{16}$'sıdır. O zaman $S_2 - S_1 = (I - S_1) - (I - S_2) \approx 15 (I - S_2)$ olur, dolayısıyla şu kestirim elde edilir:
 $$ I - S_2 \approx \frac{S_2 - S_1}{15} . $$ {#eq:qdr-adaptive-estimate}
-Hesaplanmış iki sayının farkı, iyi olanın hatasını kestirir. Tahmini $S_2$'ye eklemek bir Richardson ekstrapolasyonu adımıdır ve $S_2 + (S_2 - S_1)/15$ sonucu, beş nokta üzerinde Boole kuralıdır ve kesinlik derecesi 5'tir.
+Hesaplanmış iki sayının farkı, iyi olanın hatasını kestirir. Kestirimi $S_2$'ye eklemek bir Richardson ekstrapolasyonu adımıdır ve $S_2 + (S_2 - S_1)/15$ sonucu, beş nokta üzerinde Boole kuralıdır ve kesinlik derecesi 5'tir.
 
 ::: definition def:qdr-adaptive (Uyarlamalı kuadratür)
 $\int_a^b f$ integralini, alt aralıklarda bir temel kural ve bir hata kestirimi uygulayarak ve yalnızca kestirimi çok büyük olan alt aralıkları bölerek verilen bir toleransa kadar hesaplayan yönteme **uyarlamalı kuadratür** (adaptive quadrature) denir. Alt aralıklar hesap sırasında $f$'nin değerlerinden seçilir.
@@ -48,7 +48,7 @@ return simpson(f, a, m, fa, lm, fm, left, tol/2, depth-1, calls) +
     simpson(f, m, b, fm, rm, fb, right, tol/2, depth-1, calls)
 ```
 
-$k$ derinliğinde aralığın genişliği $(b - a)/2^{k}$, toleransı $\mathit{tol}/2^{k}$'dır. Bu yüzden kabul edilen her $J$ aralığının toleransı $\mathit{tol} \, \lvert J \rvert / (b - a)$'dır. Her kestirim @eq:qdr-adaptive-estimate doğruysa, kabul edilen aralıkların hataları toplamda en çok $\mathit{tol}$ eder. Go testi bunu beş integral üzerinde kontrol eder.
+$k$ derinliğinde aralığın genişliği $(b - a)/2^{k}$, toleransı $\mathit{tol}/2^{k}$'dır. Bu yüzden kabul edilen her $J$ aralığının toleransı $\mathit{tol} \, \lvert J \rvert / (b - a)$'dır. @eq:qdr-adaptive-estimate kestirimlerinin her biri doğruysa, kabul edilen aralıkların hataları toplamda en çok $\mathit{tol}$ eder. Go testi bunu beş integral üzerinde kontrol eder.
 
 Örnek: yukarıdaki tepe için $\mathit{tol} = 10^{-6} I$ ile program 84 aralıkta $f$'nin 337 değerini kullanır ve $6.5 \cdot 10^{-8}$ bağıl hata verir. @fig:qdr-adaptive aralıkları gösterir. En geniş aralık, en dar aralığın 512 katıdır.
 
@@ -62,7 +62,7 @@ $[0, 1]$ üzerinde $f(x) = 1/((x - 0.3)^{2} + 10^{-4})$ için $10^{-6} I$ tolera
 
 @eq:qdr-adaptive-estimate kestirimi, $f''''$'nin aralıkta neredeyse sabit olduğunu varsayar. Büyük bir aralıkta bu yanlış olabilir ve program çok erken durur.
 
-Karşı örnek: $[0, 1]$ üzerinde $f(x) = e^{-10^{4}(x - 0.3)^{2}}$ alın. İntegrali $\sqrt{\pi}/100 \approx 0.0177$'dir. İlk çağrı, @fig:qdr-spike-miss içindeki gibi $0, \frac{1}{4}, \frac{1}{2}, \frac{3}{4}, 1$ beş noktasına bakar. Oradaki en büyük değer $f(\frac{1}{4}) = e^{-25} \approx 1.4 \cdot 10^{-11}$'dir. Bu yüzden $S_1$ ve $S_2$ ikisi de çok küçüktür ve birbirine uyar. Test hemen geçer ve program, $10^{-10}$'a kadar her tolerans için 5 değerden sonra $4.9 \cdot 10^{-12}$ döndürür. Cevap her basamakta yanlıştır.
+Karşı örnek: $[0, 1]$ üzerinde $f(x) = e^{-10^{4}(x - 0.3)^{2}}$ alın. İntegrali $\sqrt{\pi}/100 \approx 0.0177$'dir. İlk çağrı, @fig:qdr-spike-miss içindeki gibi $0, \frac{1}{4}, \frac{1}{2}, \frac{3}{4}, 1$ beş noktasına bakar. Oradaki en büyük değer $f(\frac{1}{4}) = e^{-25} \approx 1.4 \cdot 10^{-11}$'dir. Bu yüzden $S_1$ ve $S_2$ ikisi de çok küçüktür ve birbirine uyar. Test hemen geçer ve program, $10^{-10}$'a kadar inen her tolerans için 5 değerden sonra $4.9 \cdot 10^{-12}$ döndürür. Cevap her basamakta yanlıştır.
 
 ::: figure fig:qdr-spike-miss {fig=c1-qdr-spike-miss width=0.8}
 $[0, 1]$ üzerinde $e^{-10^{4}(x - 0.3)^{2}}$ fonksiyonu ve uyarlamalı Simpson'ın ilk baktığı beş nokta. Hiçbiri sivri tepenin yakınında değildir, bu yüzden program sıfır olan bir fonksiyon görür.
@@ -86,13 +86,13 @@ Bir uçtaki integrallenebilir tekillik, bu bölümdeki her kuralı yavaşlatır.
 
 Bir kare üzerindeki çift katlı integral bir çarpım kuralıyla hesaplanabilir: $\sum_i w_i g(x_i)$, $[0, 1]$ üzerinde $m$ düğümlü bir kural ise
 $$ \int_0^1 \!\! \int_0^1 f(x, y) \, dx \, dy \approx \sum_{i = 1}^{m} \sum_{j = 1}^{m} w_i w_j f(x_i, y_j) $$
-$m^{2}$ değer kullanır. $d$ boyutunda çarpım kuralı $m^{d}$ değer kullanır. Birim küp üzerinde $e^{x_1 + \dots + x_d}$ için $m = 5$ ile çarpım Gauss kuralının $d \le 10$ için bağıl hatası $10^{-11}$'in altındadır. Bunun için 10. boyutta yaklaşık $10^{7}$ değer gerekir (@fig:qdr-dimension).
+$m^{2}$ değer kullanır. $d$ boyutunda çarpım kuralı $m^{d}$ değer kullanır. Birim küp üzerinde $e^{x_1 + \dots + x_d}$ için $m = 5$ ile çarpım Gauss kuralının $d \le 10$ için bağıl hatası $10^{-11}$'in altındadır. Bunun için 10 boyutta yaklaşık $10^{7}$ değer gerekir (@fig:qdr-dimension).
 
 ::: figure fig:qdr-dimension {fig=c1-qdr-dimension width=0.85}
-Her yönde $m = 3, 5, 10$ düğümlü bir çarpım kuralının $m^{d}$ düğüm sayısı, $d$ boyutuna karşı, logaritmik ölçekte. $10^{9}$'daki kesikli çizgi, bir bilgisayarın birkaç saniyede verdiği değer sayısı kadardır.
+Her yönde $m = 3, 5, 10$ düğümlü bir çarpım kuralının $m^{d}$ düğüm sayısı, $d$ boyutuna karşı, logaritmik ölçekte. $10^{9}$'daki kesikli çizgi, yaklaşık olarak bir bilgisayarın birkaç saniyede verdiği değer sayısıdır.
 :::
 
-Buna boyutun laneti denir. Toplam $N$ değerle, bir boyutta hatası $O(m^{-p})$ olan bir kuralın $m = N^{1/d}$ değeri vardır ve hatası $O(N^{-p/d})$ olur. Monte Carlo yöntemleri $f$'nin ortalamasını $N$ rastgele noktada alır ve hataları her boyutta $N^{-1/2}$ gibi azalır. Bunlar C13 cildinin, Monte Carlo Yöntemleri'nin konusudur.
+Buna boyutun laneti denir. Toplam $N$ değerle, bir boyutta hatası $O(m^{-p})$ olan bir kuralda $m = N^{1/d}$ olur ve hata $O(N^{-p/d})$ olur. Monte Carlo yöntemleri $f$'nin ortalamasını $N$ rastgele noktada alır ve hataları her boyutta $N^{-1/2}$ gibi azalır. Bunlar C13 cildinin, Monte Carlo Yöntemleri'nin konusudur.
 
 ::: check chk:qdr-adaptive
 1. $[0, 1]$ üzerinde Simpson $S_1 = 0.75$ verir ve iki yarı $S_2 = 0.74$ verir. $S_2$'nin hatasını kestirin ve iyileştirilmiş değeri yazın.

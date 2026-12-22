@@ -29,7 +29,7 @@ $V$ bir normlu uzay, $W$ onun bir doğrusal alt uzayı ve $f \in V$ olsun. $f$'d
 $$ E_n(f) = \min_{p \in \mathcal{P}_n} \lVert f - p \rVert_\infty . $$
 :::
 
-$\mathcal{P}_n \subseteq \mathcal{P}_{n + 1}$ olduğundan $E_n(f)$ sayıları $n$ büyüdükçe azalır. Weierstrass yaklaşım teoremine (@thm:weierstrass-approximation) göre her sürekli $f$ için bu sayılar $0$'a yakınsar. Teorem hız hakkında bir şey söylemez. @sec:bap-series bu hızı $f$'nin düzgünlüğüne bağlar. $E_n(f)$ tanımındaki minimumun gerçekten alındığını bir sonraki teorem söyler.
+$\mathcal{P}_n \subseteq \mathcal{P}_{n + 1}$ olduğundan $E_n(f)$ sayıları $n$ büyüdükçe azalır. Weierstrass yaklaşım teoremine (@thm:weierstrass-approximation) göre her sürekli $f$ için bu sayılar $0$'a yakınsar. Teorem hız hakkında bir şey söylemez. @sec:bap-series bu hızı $f$'nin pürüzsüzlüğüne bağlar. $E_n(f)$ tanımındaki minimumun gerçekten alındığını bir sonraki teorem söyler.
 
 ::: theorem thm:bap-existence (En iyi yaklaşımın varlığı)
 $W$, bir $V$ normlu uzayının sonlu boyutlu bir alt uzayı olsun. O zaman her $f \in V$ için $W$'den bir en iyi yaklaşım vardır.

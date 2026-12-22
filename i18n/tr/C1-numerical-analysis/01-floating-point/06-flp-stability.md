@@ -74,7 +74,7 @@ $$ I_n = \Bigl[ x^{n} e^{x - 1} \Bigr]_0^1 - n \int_0^1 x^{n - 1} e^{x - 1} \, d
 ve $I_0 = 1 - e^{-1}$ olur. $0 < x < 1$ için $x < e^{x - 1} < 1$ olur. Bunu $x^{n}$ ile çarpıp integral alınca sınır elde edilir. İleri indirgemenin $\varepsilon_n$ hataları $\varepsilon_n = -n \varepsilon_{n - 1}$ eşitliğini sağlar, bu yüzden $\varepsilon_n = (-1)^{n} n! \, \varepsilon_0$ olur. Geriye doğru ise $\varepsilon_{k - 1} = -\varepsilon_k / k$ eşitliğini sağlarlar, bu yüzden $\varepsilon_n = (-1)^{m - n} \varepsilon_m \, n!/m!$ olur.
 :::
 
-Saklanan $I_0$ değeri olması gerekenden $1.24 \cdot 10^{-17}$ kadar küçüktür ve $20!$ çarpı bu sayı $30.24$ eder. Bu, hesaplanan $I_{20}$ değerinin dört basamağa kadar hatasıdır. İleri indirgeme kararsızdır: $I_0 \mapsto I_{20}$ dönüşümünün koşul sayısı $10^{19}$'un üzerindedir. Geriye doğru çarpan $n!/m!$ olduğu için $I_m = 0$ tahmini bile işe yarar:
+Saklanan $I_0$ değeri olması gerekenden $1.24 \cdot 10^{-17}$ kadar küçüktür ve $20!$ çarpı bu sayı $30.24$ eder. Bu, hesaplanan $I_{20}$ değerinin hatasıyla dört basamağa kadar aynıdır. İleri indirgeme kararsızdır: $I_0 \mapsto I_{20}$ dönüşümünün koşul sayısı $10^{19}$'un üzerindedir. Geriye doğru çarpan $n!/m!$ olduğu için $I_m = 0$ tahmini bile işe yarar:
 
 ```go file=examples/C1/floating/cancel.go region=backward
 in := make([]float64, m+1)

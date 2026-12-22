@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$64 \times 64$ noktalı bir ızgaraya ısıtılmış bir plaka koyun ve her noktadaki sıcaklığı sorun. Denklemler, 4096 mertebesinde bir doğrusal denklem sistemi oluşturur ve her satırda en çok beş sıfırdan farklı eleman vardır. @fig:itm-opening, matrisi hiç ayrıştırmayan dört çözüm yolunu gösterir. Her biri yalnızca matrisle çarpar ya da ızgara üzerinde süpürme yapar. 300 süpürmeden sonra Jacobi ve Gauss-Seidel yöntemleri tek bir basamak bile kazanamamıştır. Ardışık aşırı gevşetme 11 basamak kazanır, eşlenik gradyanlar ise yaklaşık 120 adımda 8 basamağa ulaşır. Dört yöntemin de adım başına maliyeti yaklaşık aynıdır. Aralarındaki fark, hatanın adımdan adıma nasıl azaldığındadır ve bu bölüm bunun nedenini açıklar.
+$64 \times 64$ noktalı bir ızgaraya ısıtılmış bir plaka koyun ve her noktadaki sıcaklığı sorun. Denklemler, 4096 mertebesinde bir doğrusal denklem sistemi oluşturur ve her satırda en çok beş sıfırdan farklı eleman vardır. @fig:itm-opening, matrisi hiç ayrıştırmayan dört çözüm yolunu gösterir. Her biri yalnızca matrisle çarpar ya da ızgara üzerinde tarama yapar. 300 taramadan sonra Jacobi ve Gauss-Seidel yöntemleri tek bir basamak bile kazanamamıştır. Ardışık aşırı gevşetme 11 basamak kazanır, eşlenik gradyanlar ise yaklaşık 120 adımda 8 basamağa ulaşır. Dört yöntemin de adım başına maliyeti yaklaşık aynıdır. Aralarındaki fark, hatanın adımdan adıma nasıl azaldığındadır ve bu bölüm bunun nedenini açıklar.
 
 ::: figure fig:itm-opening {fig=c1-itm-opening width=0.9}
-$64 \times 64$ bilinmeyenli ve $f = 1$ olan model problemde dört yöntemin bağıl artığı $\lVert b - A x_k \rVert_2 / \lVert b \rVert_2$, $k$ adımına karşı çizilmiştir. Jacobi (gri) ve Gauss-Seidel (siyah, ince) yöntemleri 300 adımdan sonra neredeyse hiç ilerlememiştir. En iyi parametreli SOR düzenli olarak azalır. Eşlenik gradyanlar (vurgu rengi) önce 1'in biraz üzerine çıkar, sonra en hızlı biçimde azalır.
+$64 \times 64$ bilinmeyenli ve $f = 1$ olan model problemde dört yöntemin bağıl artığı $\lVert b - A x_k \rVert_2 / \lVert b \rVert_2$, $k$ adımına karşı çizilmiştir. Jacobi (gri) ve Gauss-Seidel (siyah, ince) yöntemleri 300 adımdan sonra neredeyse hiç ilerlememiştir. En iyi parametreli SOR düzenli olarak azalır. Eşlenik gradyanlar (vurgulu) önce 1'in biraz üzerine çıkar, sonra en hızlı biçimde azalır.
 :::
 
 Bölüm 7, $Ax = b$ sistemini yok etme ile çözdü. İki ve üç boyutlu diferansiyel denklemlerden gelen büyük seyrek matrislerde yok etme sıfırları doldurur ve ayrışım çarpanları belleğe sığmaz. Bir yinelemeli yöntem, $x$'e yakınsayan bir $x_0, x_1, \dots$ dizisi kurar ve artık küçüldüğünde durur.
@@ -21,7 +21,7 @@ Programlar `examples/C1/iterative/` içinde, şekil programları ise `figs/C1/` 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir ve iki boyutta ayrık Laplasyeni kurmak, özdeğerlerini ve özvektörlerini bulmak ve koşul sayısını kestirmek;
-- bir yinelemeli yöntemi matris parçalanışı olarak yazmak ve yakınsamasına ve hızına yinelemenin matrisinin spektral yarıçapından karar vermek;
+- bir yinelemeli yöntemi matris parçalanışı olarak yazmak ve yakınsamasına ve hızına yineleme matrisinin spektral yarıçapından karar vermek;
 - Jacobi, Gauss-Seidel ve SOR yöntemlerini çalıştırmak, ne zaman yakınsadıklarını ispatlamak ve model problem için gevşetme parametresini seçmek;
 - en dik iniş yöntemini ve eşlenik gradyanları bir ikinci dereceden fonksiyonu minimize eden yöntemler olarak açıklamak ve hatalarını koşul sayısıyla sınırlamak;
 - eşlenik gradyanları Jacobi ya da eksik Cholesky ön koşullandırıcısıyla ön koşullandırmak ve her yöntemin model problemdeki iş yükünü saymak.

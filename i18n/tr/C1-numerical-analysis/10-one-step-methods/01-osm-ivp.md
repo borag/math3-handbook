@@ -39,7 +39,7 @@ Otonom olmayan bir sistem de [otonom]{.idx} yapılabilir, yani sağ tarafı $t$'
 Sarkaç, yöntemler arasındaki ilk farkı gösterir. Her çözüm, $E$ fonksiyonunun kapalı bir seviye eğrisi üzerinde hareket eder. @fig:osm-pendulum içindeki resim, Euler yöntemini ve @sec:osm-runge-kutta kısmındaki klasik Runge-Kutta yöntemini, ikisi de $0.1$ adımıyla, gösterir. Euler çözümü dışa doğru kayar, enerjisi 200 adımda $1.2$ artar ve çok daha geniş salınımlı bir eğri üzerinde biter.
 
 ::: figure fig:osm-pendulum {fig=c1-osm-pendulum width=0.75}
-$h = 0.1$ adımıyla, $(1, 0)$ noktasından başlayıp $0 \le t \le 20$ için çizilen $y_1' = y_2$, $y_2' = -\sin y_1$ sarkacı. Gri: $E = \frac{1}{2} y_2^{2} - \cos y_1$ enerjisinin seviye eğrileri. Vurgu rengi: enerjisi $10^{-4}$'ten daha az değişen klasik Runge-Kutta yöntemi. Siyah: dışa doğru spiral çizen ve $1.2$ enerji kazanan Euler yöntemi.
+$h = 0.1$ adımıyla, $(1, 0)$ noktasından başlayıp $0 \le t \le 20$ için çizilen $y_1' = y_2$, $y_2' = -\sin y_1$ sarkacı. Gri: $E = \frac{1}{2} y_2^{2} - \cos y_1$ enerjisinin seviye eğrileri. Vurgulu: enerjisi $10^{-4}$'ten daha az değişen klasik Runge-Kutta yöntemi. Siyah: dışa doğru spiral çizen ve $1.2$ enerji kazanan Euler yöntemi.
 :::
 
 Euler yöntemi burada yanlış çalışmıyor. N1'in ispatladığı gibi, sabit bir zamanda hatası $h$ büyüklüğündedir ve adım küçüldükçe spiral sıkılaşır. Ama uzun bir zaman aralığındaki hata büyüktür ve bir yönü vardır: enerji ekler. @sec:osm-long-time kısmında bu konuya döneceğiz.

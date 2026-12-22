@@ -81,7 +81,7 @@ $A$ satırlara göre kesin olarak köşegen baskın olsun ve $\gamma = \lVert G_
 
 1. $\lVert x \rVert_\infty = 1$ olmak üzere $y = G_{GS} x$ olsun. $y_i$ için denklemi, $b = 0$ alarak @eq:itm-gauss-seidel biçiminde yazın.
 2. $i$ üzerinden tümevarımla $\lvert y_i \rvert \le \gamma$ olduğunu gösterin.
-3. $\lVert G_{GS} \rVert_\infty \le \lVert G_J \rVert_\infty$ olduğunu ve Gauss-Seidel yönteminin yakınsadığı sonucuna varın.
+3. $\lVert G_{GS} \rVert_\infty \le \lVert G_J \rVert_\infty$ olduğu ve Gauss-Seidel yönteminin yakınsadığı sonucuna varın.
 :::
 
 ::: exercise exr:itm-sor-2x2 {level=3}
@@ -130,4 +130,4 @@ Bu bölümün Go paketini kullanarak, $b$ birlerden oluşan vektör olacak biçi
 - Bir meslektaşınız şöyle der: “Yinelemeli yöntemler yeterli belleği karşılayamayanlar içindir. 1 terabayt belleğim olsa her zaman Cholesky kullanırım.” Bu hangi problemler için doğru, hangileri için yanlıştır?
 - Jacobi yöntemi tek işlemcide Gauss-Seidel yönteminden daha yavaştır ama her adımı bütün işlemcilerde aynı anda çalışabilir. $10^{4}$ işlemcili bir makinede iki yöntemi nasıl karşılaştırırsınız?
 - Eşlenik gradyan yöntemi 1952'de doğrudan bir yöntem olarak yayımlandı ve yirmi yıl boyunca göz ardı edildi. Onu standart bir yöntem yapan ne değişti? Yeni algoritmaları değerlendirmek için bunda bir ders var mı?
-- Küçük proje: $f = 1$ ile model problemi eşlenik gradyan yöntemiyle üç ön koşullandırıcıyla çözen bir Go programı yazın: hiçbiri, IC(0) ve simetrik Gauss-Seidel (bir ileri ve bir geri tarama). $m = 32, 64, 128, 256$ için adım sayılarını ve süreyi karşılaştırın.
+- Küçük proje: $f = 1$ ile model problemi eşlenik gradyan yöntemiyle üç ön koşullandırıcıyla çözen bir Go programı yazın: ön koşullandırıcısız, IC(0) ve simetrik Gauss-Seidel (bir ileri ve bir geri tarama). $m = 32, 64, 128, 256$ için adım sayılarını ve süreyi karşılaştırın.

@@ -22,7 +22,7 @@ $$ (A_2 u)_{ij} = \frac{4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - 
 burada $i$ ya da $j$ 0 veya $m + 1$ ise $u_{ij} = 0$ alınır. $f_{ij} = f(jh, ih)$ olmak üzere $A_2 u = f$ sistemine bu bölümde [model problem]{.idx} denir.
 :::
 
-@eq:itm-five-point formülüne beş noktalı [şablon]{.idx} denir: noktada ağırlık 4, dört komşuda $-1$. Bilinmeyenleri satır satır numaralandırırsak, yani $u_{ij}$ yerini $(i - 1) m + j$ konumuna koyarsak, $A_2$ blok üç köşegenli olur:
+@eq:itm-five-point formülüne beş noktalı [şablon]{.idx} denir: noktada ağırlık 4, dört komşuda $-1$. Bilinmeyenleri satır satır numaralandırırsak, yani $u_{ij}$'yi $(i - 1) m + j$ konumuna koyarsak, $A_2$ blok üç köşegenli olur:
 $$ A_2 = \frac{1}{h^{2}} \begin{pmatrix} T & -I & & \\ -I & T & \ddots & \\ & \ddots & \ddots & -I \\ & & -I & T \end{pmatrix} , \qquad T = \begin{pmatrix} 4 & -1 & & \\ -1 & 4 & \ddots & \\ & \ddots & \ddots & -1 \\ & & -1 & 4 \end{pmatrix} , $$
 burada $m$ tane mertebesi $m$ olan blok vardır. @fig:itm-laplacian şablonu ve $m = 4$ için deseni gösterir. Bölüm 7'nin diliyle $A_2$, bant genişlikleri $p = q = m$ olan bir bant matristir ve her satırında en çok beş sıfırdan farklı eleman vardır.
 
@@ -81,7 +81,7 @@ $j = 1$ için ilk terim $\sin 0 = 0$'dır ve $j = m$ için son terim $\sin((m + 
 @fig:itm-eigenvectors, $m = 7$ için üç özvektörü gösterir. Bölüm 5'in diliyle özvektörler ayrık sinüs dalgalarıdır ve $k$ indisi bir frekanstır.
 
 ::: figure fig:itm-eigenvectors {fig=c1-itm-eigenvectors width=0.95}
-$m = 7$, $h = 1/8$ için $A_1$'in $v_1$, $v_2$ ve $v_7$ özvektörleri: ızgara değerleri (vurgulu) $\sin(k\pi x)$ eğrileri üzerinde durur, içi boş noktalar 0 olan sınır değerleridir. Her panelin altında $\lambda_k h^{2} = 4 \sin^{2}(k\pi/16)$ yazılıdır. Düzgün vektörün özdeğeri en küçüktür, noktadan noktaya zikzak çizen vektörün özdeğeri en büyüktür.
+$m = 7$, $h = 1/8$ için $A_1$'in $v_1$, $v_2$ ve $v_7$ özvektörleri: ızgara değerleri (vurgulu) $\sin(k\pi x)$ eğrileri üzerinde durur, içi boş noktalar 0 olan sınır değerleridir. Her panelin altında $\lambda_k h^{2} = 4 \sin^{2}(k\pi/16)$ yazılıdır. Pürüzsüz vektörün özdeğeri en küçüktür, noktadan noktaya zikzak çizen vektörün özdeğeri en büyüktür.
 :::
 
 Örnek: baştaki ızgara için $m = 64$ ve $h = 1/65$'tir. $A_2$'nin en küçük özdeğeri $\frac{8}{h^{2}} \sin^{2} \frac{\pi h}{2} \approx 2\pi^{2} \approx 19.7$, en büyüğü yaklaşık $8/h^{2} \approx 33\,800$ ve $\kappa_2 = \cot^{2}(\pi/130) \approx 1712$'dir. $m = 1000$ için $\kappa_2 \approx 4 \cdot 10^{5}$ olur. Koşul sayısı $h^{-2}$ gibi büyür: $h$'yi yarıya indirmek onu 4 ile çarpar.
@@ -99,5 +99,5 @@ Yinelemeli bir yöntem, uzunluğu $n$ olan birkaç vektör saklar ve adım baş�
 ::: check chk:itm-model
 1. $m = 100$ için $A_2$'nin kaç bilinmeyeni ve sıfırdan farklı kaç elemanı vardır?
 2. $m = 1$ için $A_1$ ve $A_2$ nedir ve özdeğerleri nelerdir?
-3. $h$ 10'a bölündüğünde $\kappa_2(A_2)$ yaklaşık kaç kat büyür?
+3. $h$ 10'a bölündüğünde $\kappa_2(A_2)$ yaklaşık kaç katına çıkar?
 :::

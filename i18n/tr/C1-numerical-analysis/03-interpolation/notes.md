@@ -14,7 +14,7 @@ I. Schoenberg, spline'ları 1946'da tabloların düzeltilmesi üzerine yazdığ�
 
 ## Buradan nereye
 
-Bölüm 4, Chebyshev polinomlarının monik polinomlar arasında en küçük büyüklüğe sahip olduğunu ispatlar. Bu, @prop:itp-weights-chebyshev içindeki $2^{1 - n}$ sınırını açıklar ve @fig:itp-convergence içindeki $\rho^{-n}$ hızını ispatlar. Bölüm 5, periyodik fonksiyonları trigonometrik polinomlarla interpole eder ve Chebyshev interpolasyon polinomlarını FFT ile hesaplar. Bölüm 6, interpolasyon polinomunun integralini alır: Newton-Cotes kuralları eşit aralıklı düğümleri, Gauss kuralları ise @eq:itp-hermite-error Hermite hata formülünü kullanır. Bölüm 7, spline'ın üç köşegenli sistemini çözer. Bölüm 11, diferansiyel denklemler için Adams yöntemlerini geçmiş değerlerin interpolasyonundan kurar.
+Bölüm 4, Chebyshev polinomlarının monik polinomlar arasında en küçük büyüklüğe sahip olduğunu ispatlar. Bu, @prop:itp-weights-chebyshev içindeki $2^{1 - n}$ sınırını açıklar. Bölüm 4 ayrıca @fig:itp-convergence içindeki $\rho^{-n}$ hızını ispatlar. Bölüm 5, periyodik fonksiyonları trigonometrik polinomlarla interpole eder ve Chebyshev interpolasyon polinomlarını FFT ile hesaplar. Bölüm 6, interpolasyon polinomunun integralini alır: Newton-Cotes kuralları eşit aralıklı düğümleri, Gauss kuralları ise @eq:itp-hermite-error Hermite hata formülünü kullanır. Bölüm 7, spline'ın üç köşegenli sistemini çözer. Bölüm 11, diferansiyel denklemler için Adams yöntemlerini geçmiş değerlerin interpolasyonundan kurar.
 
 ## Başka kitaplar
 

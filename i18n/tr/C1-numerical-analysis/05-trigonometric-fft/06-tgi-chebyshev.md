@@ -62,7 +62,7 @@ Paketin testi bunu iki yoldan kontrol eder. $n$. dereceden bir polinom için kes
 
 ## Maliyet
 
-$2n$ uzunluğundaki FFT, $n \log_2 (2n)$ çarpıma mal olur. Doğrudan toplam ise $(n + 1)^{2}$ çarpıma mal olur: $n = 2^{14}$ için yaklaşık $2.5 \cdot 10^{5}$ çarpıma karşılık $2.7 \cdot 10^{8}$ çarpım. Gerçek ve çift bir dizinin karmaşık FFT'si iş israf eder. Özel gerçek ve kosinüs dönüşümleri yaklaşık 4 kat tasarruf sağlar. @exr:tgi-dct-half-length bunlardan birini kurar. Geri yol, yani $c_k$ değerlerinden $f(x_j)$ değerlerine geçiş, $j$ ile $k$ yer değiştirmiş aynı kosinüs toplamıdır.
+$2n$ uzunluğundaki FFT, $n \log_2 (2n)$ çarpıma mal olur. Doğrudan toplam ise $(n + 1)^{2}$ çarpıma mal olur: $n = 2^{14}$ için yaklaşık $2.5 \cdot 10^{5}$ çarpıma karşılık $2.7 \cdot 10^{8}$ çarpım. Gerçek ve çift bir dizinin karmaşık FFT'si iş israf eder. Özel gerçek ve kosinüs dönüşümleri bu işi yaklaşık dörtte birine indirir. @exr:tgi-dct-half-length bunlardan birini kurar. Geri yol, yani $c_k$ değerlerinden $f(x_j)$ değerlerine geçiş, $j$ ile $k$'nin yerleri değiştirilmiş aynı kosinüs toplamıdır.
 
 Bir karşı örnek: $x_j = -1 + 2j/n$ eşit aralıklı noktalarındaki değerler, $F$'nin eşit aralıklı olmayan $\arccos x_j$ açılarındaki örneklerini verir ve hiçbir FFT uygulanamaz. Bu noktalardaki polinom interpolasyonu, Bölüm 3'ün kararsız olduğunu gösterdiği interpolasyondur da.
 

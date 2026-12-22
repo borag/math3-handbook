@@ -14,7 +14,7 @@ $$ y' = \lambda y , \qquad y(0) = 1 , \qquad \lambda \in \mathbb{C} , $$ {#eq:st
 denklemidir ve çözümü $y(t) = e^{\lambda t}$ olur. $\operatorname{Re} \lambda < 0$ olduğunda çözüm sönümlenir.
 :::
 
-$\lambda$ sayısı karmaşıktır, çünkü gerçek matrislerin karmaşık özdeğerleri olabilir. Örneğin bir osilatör için $\pm i \omega$ gibi. @eq:stf-test denklemine $h$ adımıyla uygulanan bir yöntem, $h$ ve $\lambda$'ya yalnızca $z = h \lambda$ çarpımı yoluyla bağlıdır. Kesin çözüm sönümlendiğinde hesaplanan değerlerin de sönümlenmesini, ya da en azından sınırlı kalmasını isteriz.
+$\lambda$ sayısı karmaşıktır, çünkü gerçek matrislerin karmaşık özdeğerleri olabilir; örneğin bir osilatörünkiler $\pm i \omega$'dır. @eq:stf-test denklemine $h$ adımıyla uygulanan bir yöntem, $h$ ve $\lambda$'ya yalnızca $z = h \lambda$ çarpımı yoluyla bağlıdır. Kesin çözüm sönümlendiğinde hesaplanan değerlerin de sönümlenmesini, ya da en azından sınırlı kalmasını isteriz.
 
 ## Kararlılık fonksiyonu
 
@@ -25,7 +25,7 @@ Yani $R$, payının ve paydasının derecesi en çok $s$ olan bir rasyonel fonks
 :::
 
 ::: proof
-@eq:osm-runge-kutta içindeki aşamalar için $K_i = h k_i$ yazalım. $f(t, y) = \lambda y$ için bunlar $K_i = z (y_0 + \sum_j a_{ij} K_j)$ eşitliğini, yani $(I - z A) K = z y_0 \mathbb{1}$ eşitliğini sağlar. O zaman $y_1 = y_0 + b^{T} K = (1 + z b^{T} (I - z A)^{-1} \mathbb{1}) \, y_0$ olur. İkinci biçim için, $M = I - z A$, $u = z \mathbb{1}$ ve $v = b$ ile matris determinant lemması $\det (M + u v^{T}) = \det M \, (1 + v^{T} M^{-1} u)$ bölümü verir. Her elemanın derecesi en çok 1 olduğundan her determinant, $z$'de derecesi en çok $s$ olan bir polinomdur. Açık bir yöntem için $A$ kesin alt üçgensel olduğundan $\det (I - z A) = 1$ olur. Mertebesi $p$ olan bir yöntemin, $\lambda$ sabitlenmiş pürüzsüz @eq:stf-test probleminde yerel hatası $O(h^{p + 1})$'dir. $y(h) = e^{z}$ olduğundan bu, $R(z) - e^{z} = O(z^{p + 1})$ verir.
+@eq:osm-runge-kutta içindeki aşamalar için $K_i = h k_i$ yazalım. $f(t, y) = \lambda y$ için bunlar $K_i = z (y_0 + \sum_j a_{ij} K_j)$ eşitliğini, yani $(I - z A) K = z y_0 \mathbb{1}$ eşitliğini sağlar. O zaman $y_1 = y_0 + b^{T} K = (1 + z b^{T} (I - z A)^{-1} \mathbb{1}) \, y_0$ olur. İkinci biçim için, $M = I - z A$, $u = z \mathbb{1}$ ve $v = b$ ile matris determinant lemması $\det (M + u v^{T}) = \det M \, (1 + v^{T} M^{-1} u)$ oranı verir. Her elemanın derecesi en çok 1 olduğundan her determinant, $z$ cinsinden derecesi en çok $s$ olan bir polinomdur. Açık bir yöntem için $A$ kesin alt üçgensel olduğundan $\det (I - z A) = 1$ olur. Mertebesi $p$ olan bir yöntemin, $\lambda$ sabitlenmiş pürüzsüz @eq:stf-test probleminde yerel hatası $O(h^{p + 1})$'dir. $y(h) = e^{z}$ olduğundan bu, $R(z) - e^{z} = O(z^{p + 1})$ verir.
 :::
 
 ::: definition def:stf-stability-function (Kararlılık fonksiyonu)
@@ -64,7 +64,7 @@ $$ \mathcal{S} = \{ z \in \mathbb{C} : \lvert R(z) \rvert \le 1 \} . $$ {#eq:stf
 @eq:lmm-method doğrusal çok adımlı yöntemi için $\mathcal{S}$, $\alpha_k - z \beta_k \ne 0$ olan ve $\rho(\zeta) - z \sigma(\zeta)$ polinomunun @def:lmm-root-condition içindeki kök koşulunu sağladığı $z$ değerlerinin kümesidir.
 :::
 
-$z \in \mathcal{S}$ için $y_n = R(z)^{n}$ değerleri sınırlı kalır. $\lvert R(z) \rvert > 1$ olduğunda bu değerler $\lvert R(z) \rvert^{n}$ gibi büyür, oysa kesin çözüm sönümlenebilir. Çok adımlı durum @sec:stf-multistep-regions kısmında açıklanır. Bu bölümdeki şekiller $\mathcal{S}$ kümesini bir ızgara üzerinde hesaplar: program her ızgara noktasında bir sınama yapar ve bölgenin sınırı $\lvert R \rvert = 1$ eş düzey eğrisi olarak çizilir.
+$z \in \mathcal{S}$ için $y_n = R(z)^{n}$ değerleri sınırlı kalır. $\lvert R(z) \rvert > 1$ olduğunda bu değerler $\lvert R(z) \rvert^{n}$ gibi büyür, oysa kesin çözüm sönümlenebilir. Çok adımlı durum @sec:stf-multistep-regions kısmında açıklanır. Bu bölümdeki şekiller $\mathcal{S}$ kümesini bir ızgara üzerinde hesaplar: program her ızgara noktasında bir test yapar ve bölgenin sınırı $\lvert R \rvert = 1$ eş düzey eğrisi olarak çizilir.
 
 ```go file=examples/C1/stiff/stiff.go region=region-grid
 g := make([][]bool, ny)

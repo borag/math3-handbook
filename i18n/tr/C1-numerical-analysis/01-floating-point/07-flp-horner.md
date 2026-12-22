@@ -84,16 +84,16 @@ return p, bound
 -3.752e-12 2.971e-11 1.000e-18
 ```
 
-Değer yanlıştır ama program bunu bilir: sınır değerden büyüktür. Önsel sınır $\gamma_{18} \, 4.01^9 \approx 5.4 \cdot 10^{-10}$'dur ve on sekiz kat daha büyüktür. @fig:flp-horner içindeki resim, $2$ yakınındaki birçok noktayı gösterir.
+Değer yanlıştır ama program bunu bilir: sınır değerden büyüktür. Önsel sınır $\gamma_{18} \, 4.01^9 \approx 5.4 \cdot 10^{-10}$'dur ve yürüyen sınırın on sekiz katıdır. @fig:flp-horner içindeki resim, $2$ yakınındaki birçok noktayı gösterir.
 
 ::: figure fig:flp-horner {fig=c1-flp-horner width=0.9}
 $(x - 2)^9$ polinomunun açılmış biçiminin, Horner algoritmasıyla çift duyarlıkta $[1.92, 2.08]$ aralığındaki 8000 noktada hesaplanan değerleri (noktalar), $10^{-10}$ biriminde. Gerçek eğri vurgu renginde çizilmiştir ve @alg:flp-horner-running yürüyen hata sınırının artısı ve eksisindeki ince çizgilerin arasındadır. Hesaplanan her değer bunların arasında kalır.
 :::
 
-Katlı bir kökün yakınında değerler, büyüklüğü yaklaşık $u \sum \lvert a_i x^{i} \rvert$ olan gürültüdür. Bölüm 2 bu gürültüyle Newton yönteminin doğruluk sınırı olarak karşılaşır ve onu durdurmak için yürüyen sınırı kullanır.
+Katlı bir kökün yakınında değerler, büyüklüğü yaklaşık $u \sum \lvert a_i x^{i} \rvert$ olan gürültüdür. Bölüm 2 bu gürültüyle Newton yönteminin doğruluk sınırı olarak karşılaşır ve bu yöntemi durdurmak için yürüyen sınırı kullanır.
 
 ::: pitfall pit:flp-power-form
-Daha iyi bir biçim biliyorsanız bir polinomu tek terimli katsayılarıyla saklamayın. Çarpanlara ayrılmış biçimi tutun ya da bir aralıkta iyi koşullu olan Bölüm 3 ve 4'ün tabanlarını kullanın.
+Daha iyi bir biçim biliyorsanız bir polinomu tek terimli katsayılarıyla saklamayın. Çarpanlara ayrılmış biçimi tutun ya da Bölüm 3 ve 4'ün, bir aralıkta iyi koşullu olan tabanlarını kullanın.
 :::
 
 ::: check chk:flp-horner

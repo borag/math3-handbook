@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.41pt" height="181.15pt" viewBox="0 0 272.41 181.15">
 <!-- figure c1-tgi-butterfly from figs/C1/c1-tgi-butterfly.py, function butterfly; fig:tgi-butterfly -->
-<metadata id="m3-figure">{"name": "c1-tgi-butterfly", "source": "figs/C1/c1-tgi-butterfly.py", "function": "butterfly", "labels": ["fig:tgi-butterfly"], "sha256": "ee6b405b581dc94d8e6ae1426703758c33874a7e2dab5290b94992e7ce4f6795", "alt": "A diagram with four columns of eight dots. The left column is labelled f_0, f_4, f_2, f_6, f_1, f_5, f_3, f_7 from top to bottom, and the right column F_0 to F_7. Between each pair of columns, crossing lines join pairs of rows: neighbours in stage 1, rows two apart in stage 2 and rows four apart in stage 3. One butterfly of stage 3, joining rows 1 and 5 with the factor w_8^1, is drawn in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "c1-tgi-butterfly", "source": "figs/C1/c1-tgi-butterfly.py", "function": "butterfly", "labels": ["fig:tgi-butterfly"], "sha256": "ee284d258039fb03c4cad421efe593b9aedba14bb8fc2c8ef85b29d3d9a854e5", "alt": "A diagram with four columns of eight dots. The left column is labelled f_0, f_4, f_2, f_6, f_1, f_5, f_3, f_7 from top to bottom, and the right column F_0 to F_7. Between each pair of columns, crossing lines join pairs of rows: neighbours in stage 1, rows two apart in stage 2 and rows four apart in stage 3. One butterfly of stage 3, joining rows 1 and 5 with the factor w_8^1, is drawn in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,6 +146,7 @@
 <path fill="#1f2328" d="M 257.9 112.77 C 257.9 111.94 257.23 111.28 256.41 111.28 C 255.59 111.28 254.92 111.94 254.92 112.77 C 254.92 113.59 255.59 114.25 256.41 114.25 C 257.23 114.25 257.9 113.59 257.9 112.77 Z M 257.9 112.77 "/>
 <path fill="#1f2328" d="M 257.9 133.9 C 257.9 133.07 257.23 132.41 256.41 132.41 C 255.59 132.41 254.92 133.07 254.92 133.9 C 254.92 134.72 255.59 135.38 256.41 135.38 C 257.23 135.38 257.9 134.72 257.9 133.9 Z M 257.9 133.9 "/>
 <path fill="#1f2328" d="M 257.9 155 C 257.9 154.18 257.23 153.51 256.41 153.51 C 255.59 153.51 254.92 154.18 254.92 155 C 254.92 155.82 255.59 156.49 256.41 156.49 C 257.23 156.49 257.9 155.82 257.9 155 Z M 257.9 155 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.53 71.74 L 108.92 71.74 C 108.37 71.74 107.93 72.18 107.93 72.73 L 107.93 80.82 C 107.93 81.37 108.37 81.82 108.92 81.82 L 117.53 81.82 C 118.07 81.82 118.52 81.37 118.52 80.82 L 118.52 72.73 C 118.52 72.18 118.07 71.74 117.53 71.74 Z M 117.53 71.74 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="109.413" y="78.891"/>
 </g>
@@ -155,6 +156,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="113.557" y="80.319"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.53 156.19 L 108.92 156.19 C 108.37 156.19 107.93 156.63 107.93 157.18 L 107.93 165.27 C 107.93 165.82 108.37 166.26 108.92 166.26 L 117.53 166.26 C 118.07 166.26 118.52 165.82 118.52 165.27 L 118.52 157.18 C 118.52 156.63 118.07 156.19 117.53 156.19 Z M 117.53 156.19 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="109.413" y="163.337"/>
 </g>
@@ -164,6 +166,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="113.557" y="164.765"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 197.96 113.98 L 189.36 113.98 C 188.81 113.98 188.36 114.42 188.36 114.97 L 188.36 123.1 C 188.36 123.65 188.81 124.09 189.36 124.09 L 197.96 124.09 C 198.52 124.09 198.96 123.65 198.96 123.1 L 198.96 114.97 C 198.96 114.42 198.52 113.98 197.96 113.98 Z M 197.96 113.98 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-0-0" x="189.852" y="121.128"/>
 </g>

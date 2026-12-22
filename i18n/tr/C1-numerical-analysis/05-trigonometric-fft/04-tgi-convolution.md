@@ -19,7 +19,7 @@ $a, b \in \mathbb{C}^{N}$ vektörlerinin **dairesel evrişim**i (circular convol
 $$ (a \circledast b)_j = \sum_{m = 0}^{N - 1} a_m \, b_{(j - m) \bmod N}, \qquad j = 0, \dots, N - 1 . $$
 :::
 
-$b$'nin indisi vektörün sonundan başa sarılır. $N = 4$ için $(a \circledast b)_0 = a_0 b_0 + a_1 b_3 + a_2 b_2 + a_3 b_1$ olur. $m \mapsto j - m$ yer değiştirmesi $a$ ile $b$'nin rollerini değiştirdiği için bu çarpım değişmelidir. Matris biçiminde $a \circledast b = C b$ yazılır. Burada $C$, $m$ numaralı sütunu $a$'nın döngüsel olarak $m$ basamak aşağı kaydırılmışı olan dairesel matristir.
+$b$'nin indisi vektörün sonundan başa sarılır. $N = 4$ için $(a \circledast b)_0 = a_0 b_0 + a_1 b_3 + a_2 b_2 + a_3 b_1$ olur. $m \mapsto j - m$ yer değiştirmesi $a$ ile $b$'nin rollerini birbiriyle değiştirdiği için bu çarpım değişmelidir. Matris biçiminde $a \circledast b = C b$ yazılır. Burada $C$, $m$ numaralı sütunu $a$'nın döngüsel olarak $m$ basamak aşağı kaydırılmışı olan dairesel matristir.
 
 $a$'nın ölçeklenmemiş dönüşümünü, @eq:tgi-coefficients içindeki gibi, $\hat{a}$ ile gösteririz.
 

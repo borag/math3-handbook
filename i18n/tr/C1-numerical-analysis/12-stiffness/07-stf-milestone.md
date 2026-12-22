@@ -22,7 +22,7 @@ Birinci teorem her problem hakkındadır ve engeli yüksek mertebelere hâlâ iz
 
 Uygulamadaki katı çözücüler, ikinci engelin çevresinden üç yolla dolaşır.
 
-1. *Daha zayıf kararlılık.* Mertebesi 3 ile 6 arasındaki BDF yöntemleri, @fig:stf-bdf-regions içindeki açılarla A($\alpha$)-kararlıdır. Birçok katı problemin büyük özdeğerleri negatif gerçek eksenin yakınındadır ve bunlar için bir sektör yeterlidir. C. W. Gear ile başlayan BDF kodları [@gear1971] mertebeyi ve adımı değiştirir ve her Newton yinelemesinde $I - h \beta_k J$ matrisiyle $n$ boyutunda tek bir sistem çözer. Bu, bir adımı ucuz yapar. Sınırlar şunlardır: mertebe en çok 5 ya da 6'dır ve sanal eksene yakın özdeğerler sektörün dışında kalır.
+1. *Daha zayıf kararlılık.* Mertebesi 3'ten 6'ya kadar olan BDF yöntemleri, @fig:stf-bdf-regions içindeki açılarla A($\alpha$)-kararlıdır. Birçok katı problemin büyük özdeğerleri negatif gerçek eksenin yakınındadır ve bunlar için bir sektör yeterlidir. C. W. Gear ile başlayan BDF kodları [@gear1971] mertebeyi ve adımı değiştirir ve her Newton yinelemesinde $I - h \beta_k J$ matrisiyle $n$ boyutunda tek bir sistem çözer. Bu, bir adımı ucuz yapar. Sınırlar şunlardır: mertebe en çok 5 ya da 6'dır ve sanal eksene yakın özdeğerler sektörün dışında kalır.
 2. *Tek adımlı yöntemler.* Kapalı Runge-Kutta yöntemleri doğrusal çok adımlı yöntemler değildir ve engel onlara uygulanmaz. Üç aşamalı Radau IIA yönteminin mertebesi 5'tir ve L-kararlıdır. Her adım daha büyük bir sistem çözer ama adımlar uzun olabilir ve yöntem hızlı bileşenleri tamamen söndürür. Yüksek doğruluk istenen ve sanal eksene yakın özdeğerleri olan problemlere uygundur.
 3. *Düşük mertebe.* Orta doğruluk için yamuk yöntemi ve BDF2 çoğu zaman yeterlidir ve uygulaması da çözümlemesi de basittir.
 

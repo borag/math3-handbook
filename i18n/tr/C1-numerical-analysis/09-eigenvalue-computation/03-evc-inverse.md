@@ -31,7 +31,7 @@ $(A - \sigma I)^{-1}$ matrisinin özvektörleri $A$'nınkilerle aynıdır ve öz
 @fig:evc-inverse içindeki resim, özdeğerleri 1, 2 ve 4 olan bir matris için oranı $\sigma$'ya göre çizer. Oran her özdeğerde sıfırdır, iki özdeğerin tam ortasında ise 1'dir. Özdeğere uzaklığı aradaki boşluğun onda birinden az olan bir kaydırma, adım başına yaklaşık 0.1 çarpanı verir.
 
 ::: figure fig:evc-inverse {fig=c1-evc-inverse width=0.8}
-Ters yinelemenin $\lvert \lambda_j - \sigma \rvert / \lvert \lambda_k - \sigma \rvert$ hızının $\sigma$ kaydırmasına göre değişimi; özdeğerler 1, 2 ve 4 (vurgu renkli noktalar). İçi boş noktalar, $\sigma = 0.3, 1.8, 2.6, 4.5$ için ters yineleme çalıştırılarak ölçülen hızlardır.
+Ters yinelemenin $\lvert \lambda_j - \sigma \rvert / \lvert \lambda_k - \sigma \rvert$ hızının $\sigma$ kaydırmasına göre değişimi; özdeğerler 1, 2 ve 4 (vurgulu noktalar). İçi boş noktalar, $\sigma = 0.3, 1.8, 2.6, 4.5$ için ters yineleme çalıştırılarak ölçülen hızlardır.
 :::
 
 ## Neredeyse tekil sistemin çözümü
@@ -68,7 +68,7 @@ bu da en çok $M \tan^{3} \theta_k$'dir. Sonra $M \tan^{2} \theta_{k + 1} \le (M
 Ostrowski kübik hızı, 1957'de başlayan bir makale dizisinde ispatladı [@ostrowski1957]. Böylece vektörün doğru basamak sayısı her adımda üç katına çıkar; özdeğerin doğru basamak sayısı bunun iki katıdır ve o da üç katına çıkar. @fig:evc-rqi içindeki resim iki yöntemi üç köşegenli bir $5 \times 5$ matris üzerinde karşılaştırır. Sabit $2.6$ kaydırmalı ters yineleme, özdeğerde adım başına 4 çarpanı kazanır. Rayleigh bölümü yinelemesi doğru özdeğeri bulmak için iki adım gerektirir, sonra üç adımda daha tam doğruluğa ulaşır.
 
 ::: figure fig:evc-rqi {fig=c1-evc-rqi width=0.8}
-Köşegeni $1, \dots, 5$ ve köşegen dışı elemanları 1 olan üç köşegenli matris için $x_0 = (1, 1, 0, 0, 0)$ başlangıcından $\lvert R(x_k) - 3 \rvert$ hatası. Siyah: $\sigma = 2.6$ ile ters yineleme, hız $(0.4/0.81)^{2} \approx 0.25$. Vurgu rengi: Rayleigh bölümü yinelemesi; içi boş nokta, hatanın kayan noktada 0 olduğunu gösterir.
+Köşegeni $1, \dots, 5$ ve köşegen dışı elemanları 1 olan üç köşegenli matris için $x_0 = (1, 1, 0, 0, 0)$ başlangıcından $\lvert R(x_k) - 3 \rvert$ hatası. Siyah: $\sigma = 2.6$ ile ters yineleme, hız $(0.4/0.81)^{2} \approx 0.25$. Vurgulu: Rayleigh bölümü yinelemesi; içi boş nokta, hatanın kayan noktada 0 olduğunu gösterir.
 :::
 
 Simetrik olmayan bir matriste Rayleigh bölümü yalnızca birinci mertebeden doğrudur ve yineleme, basit bir özdeğerin yakınında karesel olarak yakınsar. Teorem yereldir. Kötü bir başlangıçtan da yineleme hemen her $x_0$ için yakınsar, ama yakınsadığı özdeğeri önceden kestirmek zordur [@parlett1998].

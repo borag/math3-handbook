@@ -52,7 +52,7 @@ $N = 2^{p}$ olsun. 1 uzunluğundaki dönüşümlere kadar uygulanan @eq:tgi-butt
 Bu sayıma $w = 1$ olan kelebekler de dahildir. Bunlardan $N - 1$ tane vardır: özyinelemede uzunluğu en az 2 olan $N - 1$ dönüşümün her birinde bir tane. Bu yüzden önemsiz olmayan çarpma sayısı $\frac{N}{2} \log_2 N - N + 1$'dir. Bir karmaşık çarpma 4 gerçek çarpmaya ve 2 gerçek toplamaya mal olur, dolayısıyla FFT yaklaşık $5 N \log_2 N$ gerçek işlem ister. @fig:tgi-cost sayıları karşılaştırır.
 
 ::: figure fig:tgi-cost {fig=c1-tgi-cost width=0.95}
-10'un kuvvetleri ölçeğinde, $N = 2, 4, \dots, 2^{21}$ değerlerine karşı karmaşık çarpma sayısı: doğrudan toplam için $N^{2}$ (siyah) ve radix-2 FFT için $\frac{N}{2} \log_2 N$ (vurgu rengi). Oranları $2N/\log_2 N$, $N = 1024$ için 205, $N = 2^{21}$ için $2 \cdot 10^{5}$'tir.
+10'un kuvvetleri ölçeğinde, $N = 2, 4, \dots, 2^{21}$ değerlerine karşı karmaşık çarpma sayısı: doğrudan toplam için $N^{2}$ (siyah) ve radix-2 FFT için $\frac{N}{2} \log_2 N$ (vurgulu). Oranları $2N/\log_2 N$, $N = 1024$ için 205, $N = 2^{21}$ için $2 \cdot 10^{5}$'tir.
 :::
 
 Ölçülen süreler sayımları izler. Bir sunucunun tek çekirdeğinde Go'daki `DFT` ve `FFT` fonksiyonları $N = 1024$ için $27.5$ ms ve $0.31$ ms, $N = 16384$ için $6.94$ s ve $14.7$ ms sürdü. Oranlar 89 ve 472'dir.
@@ -65,10 +65,10 @@ Bu sayıma $w = 1$ olan kelebekler de dahildir. Bunlardan $N - 1$ tane vardır: 
 $N = 2^{p}$ olsun ve $j = b_{p - 1} 2^{p - 1} + \dots + b_1 2 + b_0$ yazalım; burada $b_i \in \{0, 1\}$ bitlerdir. Bit terslemesi $r(j) = b_0 2^{p - 1} + b_1 2^{p - 2} + \dots + b_{p - 1}$'dir. $N$ uzunluğundaki bir vektörün **bit tersleme permütasyonu** (bit-reversal permutation), $j$ indisli elemanı $r(j)$ indisine taşır.
 :::
 
-$r(r(j)) = j$ olduğundan permütasyonun tersi kendisidir. Her $j < r(j)$ için $f_j$ ile $f_{r(j)}$ yer değiştirilerek yerinde yapılır. @fig:tgi-bit-reversal bunu $N = 16$ için gösterir.
+$r(r(j)) = j$ olduğundan permütasyonun tersi kendisidir. Her $j < r(j)$ için $f_j$ ile $f_{r(j)}$'nin yerleri değiştirilir ve permütasyon böylece yerinde yapılır. @fig:tgi-bit-reversal bunu $N = 16$ için gösterir.
 
 ::: figure fig:tgi-bit-reversal {fig=c1-tgi-bit-reversal width=0.95}
-$N = 16$ için bit tersleme permütasyonu. Üst satırdaki her $j$ indisi, dört bitiyle birlikte, alt satırdaki $r(j)$ ile birleştirilir. $1 \leftrightarrow 8$, $3 \leftrightarrow 12$ gibi çiftler yer değiştirir. Bitleri iki yönde de aynı okunan $0$, $6$, $9$ ve $15$ indisleri yerinde kalır (vurgu rengi).
+$N = 16$ için bit tersleme permütasyonu. Üst satırdaki her $j$ indisi, dört bitiyle birlikte, alt satırdaki $r(j)$ ile birleştirilir. $1 \leftrightarrow 8$, $3 \leftrightarrow 12$ gibi çiftler yer değiştirir. Bitleri iki yönde de aynı okunan $0$, $6$, $9$ ve $15$ indisleri yerinde kalır (vurgulu).
 :::
 
 Permütasyondan sonra algoritma, özyinelemenin düzeylerini alttan yukarı çalıştırır. $s = 1, \dots, p$ olmak üzere $s$ aşamasında, $m = 2^{s}$ için, $m/2$ uzunluğundaki komşu blokları, $k = 0, \dots, m/2 - 1$ için $\omega_m^{-k}$ çarpanlı kelebeklerle $m$ uzunluğunda dönüşümlere birleştirir. @fig:tgi-butterfly bütün hesabı $N = 8$ için çizer.

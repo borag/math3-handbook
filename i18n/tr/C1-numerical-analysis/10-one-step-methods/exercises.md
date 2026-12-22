@@ -109,5 +109,5 @@ Köklü ağaç, bir köşesi kök olarak işaretlenmiş bir ağaçtır. $\lvert 
 
 - Euler yöntemi sarkaçta enerji ekler ve hatası $O(h)$ olsa bile nitelik bakımından yanlıştır. Birinci mertebeden bir yöntemin nitelik bakımından yanlış bir resim verdiği başka bir problem bulun.
 - Bir kullanıcı $\mathrm{tol} = 10^{-6}$ istiyor ve cevapta altı doğru basamak bekliyor. Kullanıcıya toleransın neyi kontrol ettiğini ve neyi kontrol etmediğini açıklayın.
-- Otomatik türev alma ile hesaplanan bir Taylor yöntemini, bir Runge-Kutta çiftine tercih etmeyi ne zaman seçersiniz?
+- Otomatik türev alma ile hesaplanan bir Taylor yöntemini, bir Runge-Kutta çiftine ne zaman tercih edersiniz?
 - Küçük proje: `DoPri`'nin Kepler probleminde dış merkezlik $0.5$, $0.9$ ve $0.99$ için adım uzunluklarını çizen bir program yazın ve en küçük adımı günberi uzaklığıyla ilişkilendirin.

@@ -73,7 +73,7 @@ reviewed_by: ""
 ::: solution exr:flp-exact
 1. Kesin olanlar: $3/2$ ve @lem:flp-sterbenz gereğince $0.75 - 0.5$. Kesin olmayanlar: $2^{60} + 1$ ($2^{60}$ civarında boşluk $2^{8}$'dir), $1/3$ (sonsuz ikili açılım) ve $2^{-1075}$ (iki komşusuna eşit uzaklıktadır ve $0$'a gider).
 2. $x - y = k \cdot 2^{-1074}$ olur, burada $k \ne 0$ bir tam sayıdır. Bu yüzden $\lvert x - y \rvert \ge 2^{-1074}$ ve $2^{-1074}$ biçimde bulunduğundan yuvarlama bu sınırı korur.
-3. $x = 1.5 \cdot 2^{-1022}$ ve $y = 2^{-1022}$ normaldir, $x - y = 2^{-1023}$ ise alt normaldir. $0$'a sıfırlanırsa $x \ne y$ iken $\operatorname{fl}(x - y) = 0$ olur.
+3. $x = 1.5 \cdot 2^{-1022}$ ve $y = 2^{-1022}$ normaldir, $x - y = 2^{-1023}$ ise alt normaldir. $0$'a çekilirse $x \ne y$ iken $\operatorname{fl}(x - y) = 0$ olur.
 :::
 
 ::: solution exr:flp-delta-sharp

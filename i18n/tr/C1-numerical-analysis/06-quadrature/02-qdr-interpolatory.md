@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N1, bir doğrunun ve bir parabolün $f$ değerlerinden geçirilmesiyle yamuk kuralını ve Simpson kuralını buldu. Bu fikir istenen sayıda noktaya genişler: $f$ yerine onun interpolasyon polinomunu alın ve bunun integralini kesin olarak hesaplayın.
+N1, $f$ değerlerinden geçen bir doğrunun ve bir parabolün integralini alarak yamuk kuralını ve Simpson kuralını buldu. Bu fikir istenen sayıda noktaya genişler: $f$ yerine onun interpolasyon polinomunu alın ve bunun integralini kesin olarak hesaplayın.
 
 ## Kuadratür kuralları ve dereceleri
 

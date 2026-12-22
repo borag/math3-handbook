@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:flp-single {level=1}
 IEEE tek duyarlık için $\beta = 2$, $p = 24$, $e_{\min} = -126$ ve $e_{\max} = 127$ değerleri geçerlidir.
 
-1. $\varepsilon_{\mathrm{mach}}$, $u$, en büyük sayıyı, en küçük normal sayıyı ve en küçük alt normal sayıyı 2'nin kuvvetleri olarak ve ondalık olarak bulun.
+1. $\varepsilon_{\mathrm{mach}}$ ve $u$ değerlerini, en büyük sayıyı, en küçük normal sayıyı ve en küçük alt normal sayıyı 2'nin kuvvetleri olarak ve ondalık olarak bulun.
 2. Bu biçim işaret, üs ve $d_0$'dan sonraki basamaklar için kaç bit ister?
 3. Bu biçimdeki bir sayı yaklaşık kaç doğru ondalık basamağı korur?
 :::
@@ -64,7 +64,7 @@ Her ifadeyi, verilen $x$ için sadeleşme olmayacak biçimde yeniden yazın ve f
 
 ::: exercise exr:flp-backward-subtraction {level=2}
 1. $F$'nin iki sayısının hesaplanan farkı $\operatorname{fl}(x - y)$ değerinin, $x(1 + \delta)$ ile $y(1 + \delta)$ sayılarının kesin farkı olduğunu gösterin. Böylece her iki veri de değişebildiğinde geri hatası en çok $u$'dur.
-2. Şimdi yalnızca $x$ değişsin. $\operatorname{fl}(x - y)$ değerini kesin yapan $x$'in bağıl değişimini bulun ve bunun $u$'dan çok daha büyük olabileceğini bir örnekle gösterin.
+2. Şimdi yalnızca $x$ değişsin. $x$'in, $\operatorname{fl}(x - y)$ değerini kesin yapan bağıl değişimini bulun ve bunun $u$'dan çok daha büyük olabileceğini bir örnekle gösterin.
 3. Bu, @eq:flp-backward-error içindeki normun seçimi hakkında ne söylüyor?
 :::
 
@@ -99,11 +99,11 @@ $r$, bir $p$ polinomunun basit kökü olsun ve $p_t(x) = p(x) + t x^{k}$ olsun.
 :::
 
 ::: exercise exr:flp-kahan-full {level=4 source=kahan1965}
-@thm:flp-kahan teoremini, @alg:flp-kahan algoritmasının 5. satırı hakkında hiçbir varsayım yapmadan eksiksiz ispatlayın ve $O(nu^2)$ terimindeki sabiti bulun. Sonra yöntemi veren Kahan'ın tek sayfalık notunu ve [@goldberg1991, Teorem 8] ispatını okuyun.
+@thm:flp-kahan teoremini, @alg:flp-kahan algoritmasının 5. satırı hakkında hiçbir varsayım yapmadan eksiksiz ispatlayın ve $O(nu^2)$ terimindeki sabiti bulun. Sonra Kahan'ın yöntemi veren tek sayfalık notunu ve [@goldberg1991, Teorem 8] ispatını okuyun.
 :::
 
 ::: exercise exr:flp-wilkinson-roots {level=4 source=wilkinson1959}
-Wilkinson'ın @eq:flp-wilkinson polinomunun her kökünün $a_{19}$'a göre bağıl koşul sayısını hesaplamak için @eq:flp-root-shift denklemini kullanın. $2^{-23}$'lük bir değişim altında 10 ile 19 arasındaki köklerin neden karmaşık olduğunu, 8'e kadar olan köklerin ise neden gerçek kaldığını açıklayın ve Wilkinson'ın anlatımıyla karşılaştırın.
+Wilkinson'ın @eq:flp-wilkinson polinomunun her kökünün $a_{19}$'a göre bağıl koşul sayısını hesaplamak için @eq:flp-root-shift denklemini kullanın. $2^{-23}$'lük bir değişim altında 10'dan 19'a kadar olan köklerin neden karmaşık olduğunu, 8'e kadar olan köklerin ise neden gerçek kaldığını açıklayın ve Wilkinson'ın anlatımıyla karşılaştırın.
 :::
 
 ## Konuşalım

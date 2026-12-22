@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$10^{-20} x_1 + x_2 = 1$, $x_1 + x_2 = 2$ sistemini çözün. Çözümü $x_1 \approx x_2 \approx 1$'dir ve matris tekilden çok uzaktır: koşul sayısı yaklaşık 2.6'dır. Denklemlerin sırasıyla uygulanan Gauss yok etmesi, ikinci satırdan birinci satırın $10^{20}$ katını çıkarır. Çift duyarlıkta ikinci satır $-10^{20} x_2 = -10^{20}$ olur, yani $x_2 = 1$ bulunur ve geriye doğru yerine koyma $x_1 = (1 - 1)/10^{-20} = 0$ verir. @fig:dls-opening iki doğruyu ve hesaplanan iki noktayı gösterir. Önce denklemlerin yerini değiştirirseniz $x_1 = x_2 = 1$ bulursunuz. İyi bir problemi kötü bir algoritma bozdu.
+$10^{-20} x_1 + x_2 = 1$, $x_1 + x_2 = 2$ sistemini çözün. Çözümü $x_1 \approx x_2 \approx 1$'dir ve matris tekilden çok uzaktır: koşul sayısı yaklaşık 2.6'dır. Denklemlerin verildiği sırayla uygulanan Gauss yok etmesi, ikinci satırdan birinci satırın $10^{20}$ katını çıkarır. Çift duyarlıkta ikinci satır $-10^{20} x_2 = -10^{20}$ olur, yani $x_2 = 1$ bulunur ve geriye doğru yerine koyma $x_1 = (1 - 1)/10^{-20} = 0$ verir. @fig:dls-opening iki doğruyu ve hesaplanan iki noktayı gösterir. Önce denklemlerin yerini değiştirirseniz $x_1 = x_2 = 1$ bulursunuz. İyi bir problemi kötü bir algoritma bozdu.
 
 ::: figure fig:dls-opening {fig=c1-dls-opening width=0.8}
-$10^{-20} x_1 + x_2 = 1$ (neredeyse yatay) ve $x_1 + x_2 = 2$ doğruları $(1, 1)$ yakınında kesişir. Satır değiştirmeden yapılan yok etme, birinci doğru üzerinde olan ama ikinci doğrudan uzak kalan $(0, 1)$ noktasını (içi boş) verir. Kısmi pivotlamalı yok etme ise bütün basamakları doğru olan $(1, 1)$ noktasını (içi dolu) verir.
+$10^{-20} x_1 + x_2 = 1$ (neredeyse yatay) ve $x_1 + x_2 = 2$ doğruları $(1, 1)$ yakınında kesişir. Satırların yeri değiştirilmeden yapılan yok etme, birinci doğru üzerinde olan ama ikinci doğrudan uzak kalan $(0, 1)$ noktasını (içi boş) verir. Kısmi pivotlamalı yok etme ise bütün basamakları doğru olan $(1, 1)$ noktasını (içi dolu) verir.
 :::
 
 A1, yok etmeyi kesin aritmetikte bir yöntem olarak öğretti. Bu bölüm, yok etmenin kayan noktalı aritmetikte ne yaptığını sorar. Yok etmeyi $PA = LU$ ayrışımı olarak yazarız, maliyetini sayarız ve geri hatasını elemanların büyümesiyle sınırlayan Wilkinson teoremini ispatlarız. Sonra özel matrislerin yapısını kullanırız: pozitif tanımlı, bant, üç köşegenli ve seyrek matrisler. Son kısım en küçük kareler problemlerini çözer ve normal denklemlerin neden kullanılmaması gerektiğini gösterir.

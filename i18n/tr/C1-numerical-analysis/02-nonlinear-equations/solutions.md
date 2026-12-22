@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:nle-fixed-point
-1. $g'(x) = -2/x^2$ olduğundan $g'(\sqrt{2}) = -1$. $x_0 = 1$ ile başlarsak noktalar $1, 2, 1, 2, \dots$ olur, yani bir devirdir.
+1. $g'(x) = -2/x^2$ olduğundan $g'(\sqrt{2}) = -1$. $x_0 = 1$ ile başlarsak noktalar $1, 2, 1, 2, \dots$ olur, yani bir döngüdür.
 2. $\Delta x_0 = -1/2$ ve $\Delta^2 x_0 = 1/4$ olduğundan $\hat{x}_0 = 1 - (1/4)/(1/4) = 0$ bulunur, bu da limittir.
 3. $f'$ yerine, $p$ noktasına uzaklığı hatayla birlikte küçülen noktalardan geçen bir fark bölümü koyar. Böylece fark bölümü yeterince hızlı biçimde kesinleşir. @exr:nle-aitken-secant kiriş yöntemiyle bağlantıyı gösterir.
 :::

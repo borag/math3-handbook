@@ -11,7 +11,7 @@ $$ y_{n + 2} + 4 y_{n + 1} - 5 y_n = h (4 f_{n + 1} + 2 f_n) $$
 yönteminin mertebesi 3'tür; bu, mertebesi 2 olan Adams-Bashforth yönteminden bir fazladır ve maliyeti aynıdır: adım başına $f$'nin bir kez değerlendirilmesi. İkisini de $y' = y$, $y(0) = 1$ problemi üzerinde $t = 1$'e kadar çalıştırın; $y_1$ başlangıç değerini bir Runge-Kutta adımından alın. Hatalar @fig:lmm-opening içindeki resimdedir. $h = 0.025$ için ikinci mertebeden yöntemin $t = 1$ anındaki hatası $6.8 \cdot 10^{-4}$'tür. Üçüncü mertebeden yöntemin hataları ise $h = 0.1$, $0.05$ ve $0.025$ için $2.8$, $1.6 \cdot 10^{6}$ ve $9.3 \cdot 10^{18}$'dir. Adım küçüldükçe bu yöntemin hatası büyür.
 
 ::: figure fig:lmm-opening {fig=c1-lmm-opening width=0.8}
-$y' = y$, $y(0) = 1$ problemi için $[0, 1]$ aralığındaki hata: yukarıdaki mertebesi 3 olan açık 2 adımlı yöntemle $h = 0.1$, $0.05$ ve $0.025$ için (vurgu rengi) ve mertebesi 2 olan Adams-Bashforth yöntemiyle $h = 0.025$ için (siyah). Ölçek logaritmiktir. Adım her yarıya indiğinde mertebesi 3 olan yöntem daha kötüleşir; $t = 1$ anında hatası $9.3 \cdot 10^{18}$'e ulaşır.
+$y' = y$, $y(0) = 1$ problemi için $[0, 1]$ aralığındaki hata: yukarıdaki mertebesi 3 olan açık 2 adımlı yöntemle $h = 0.1$, $0.05$ ve $0.025$ için (vurgulu) ve mertebesi 2 olan Adams-Bashforth yöntemiyle $h = 0.025$ için (siyah). Ölçek logaritmiktir. Adım her yarıya indiğinde mertebesi 3 olan yöntem daha da kötüleşir; $t = 1$ anında hatası $9.3 \cdot 10^{18}$'e ulaşır.
 :::
 
 Çok adımlı bir yöntem, bir sonraki değeri önceki birkaç değerden hesaplar. Bu, $f$ değerlendirmelerinden tasarruf sağlar; ancak yöntem artık $k$. mertebeden bir indirgeme bağıntısıdır ve bir indirgeme bağıntısının büyüyen çözümleri olabilir. Yukarıdaki mertebesi 3 olan yöntemin böyle bir çözümü vardır: $-5$'in kuvvetleri. Her yuvarlama hatası ve her yerel hata bunun bir kopyasını başlatır. Dolayısıyla küçük bir yerel hata yetmez. Yöntem aynı zamanda sıfır kararlı olmalıdır: katsayılarından kurulan bir polinomun kökleri kapalı birim diskin içinde olmalıdır. Dahlquist 1956'da tutarlılık ile sıfır kararlılığın birlikte yakınsamaya denk olduğunu ve sıfır kararlılığın mertebeyi sınırladığını ispatladı. Bu iki teorem bölümün merkezidir.
@@ -31,7 +31,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - sabit katsayılı bir doğrusal fark denklemini, katlı kökler olduğunda da çözmek;
 - doğrusal çok adımlı bir yöntemin ancak ve ancak tutarlı ve sıfır kararlı ise yakınsak olduğunu ve global hatasının $h^{p}$ büyüklüğünde olduğunu ispatlamak;
 - birinci Dahlquist engelini ifade etmek ve $k \le 2$ için ispatlamak;
-- bir çok adımlı kodun ne zaman bir Runge-Kutta kodundan üstün olduğuna karar vermek.
+- çok adımlı bir kodun ne zaman bir Runge-Kutta kodundan üstün olduğuna karar vermek.
 
 ## Ön koşullar
 

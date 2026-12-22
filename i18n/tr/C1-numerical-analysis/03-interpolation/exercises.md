@@ -39,7 +39,7 @@ Düğümler $0, 1, 2, 3$ ve değerler $1, 0, 3, 4$ olsun.
 $\sin$ fonksiyonunu $[0, \frac{\pi}{2}]$ aralığındaki eşit aralıklı beş noktada interpole edin.
 
 1. @eq:itp-error-bound ve @prop:itp-ell-equispaced kullanarak $[0, \frac{\pi}{2}]$ üzerindeki hatayı sınırlayın.
-2. En büyük hata $2.2 \cdot 10^{-4}$'tür. Sınırın yaklaşık 2 kat daha büyük çıkmasının nedenini açıklayın.
+2. En büyük hata $2.2 \cdot 10^{-4}$'tür. Sınırın neden bunun yaklaşık 2 katı olduğunu açıklayın.
 :::
 
 ::: exercise exr:itp-powers {level=2}
@@ -73,7 +73,7 @@ $f(x) = 1/(1 + x)$ olsun.
 Go paketi `interp`'i kullanarak $f(x) = \lvert x \rvert$ fonksiyonunu, $1000$'e kadar çift $n$ değerleri için $n$. dereceden Chebyshev noktalarında interpole edin. Bunun için `ChebyshevWeights` ve `Barycentric` kullanın. En büyük hatayı $0$ yakınında sık olan bir ızgarada ölçün.
 
 1. $\lVert f - p_n \rVert_\infty \approx C n^{-\alpha}$ uydurun ve $C$ ile $\alpha$'yı verin.
-2. Hata $[-1, 1]$ içinde nerede en büyüktür? Nedenini $f$'nin düzgünlüğüyle açıklayın.
+2. Hata $[-1, 1]$ içinde nerede en büyüktür? Nedenini $f$'nin pürüzsüzlüğüyle açıklayın.
 :::
 
 ::: exercise exr:itp-holladay-clamped {level=3}
@@ -105,6 +105,6 @@ Higham'ın, birinci barisentrik biçimin geriye doğru kararlı olduğunu, her $
 ## Konuşalım
 
 - Vandermonde matrisi ile barisentrik formül aynı polinomu tanımlar. Neden biri 20 eşit aralıklı düğümde bütün basamaklarını kaybederken öbürü kaybetmez?
-- Chebyshev noktalarında interpolasyon, süreklilikten biraz daha düzgün olan her fonksiyon için yakınsar. Öyleyse insanlar neden hâlâ ölçülmüş verilerden spline geçirir?
-- Runge fonksiyonu bütün gerçek doğru üzerinde analitiktir. Gerçek doğruda görünmeyen hangi özelliği, eşit aralıklı noktalardaki yakınsaklığı belirler?
+- Chebyshev noktalarında interpolasyon, sürekli olmaktan biraz daha pürüzsüz olan her fonksiyon için yakınsar. Öyleyse insanlar neden hâlâ ölçülmüş verilerden spline geçirir?
+- Runge fonksiyonu bütün gerçek sayı doğrusu üzerinde analitiktir. Gerçek sayı doğrusunda görünmeyen hangi özelliği, eşit aralıklı noktalardaki yakınsaklığı belirler?
 - Küçük proje: eşit aralıklı bir ızgarada ölçülmüş değerlerin bir tablosunu okuyan, bir doğal spline ile bir “düğüm değil” spline uyduran ve uçlara yakın yerlerde aralarındaki farkı çizen bir Go programı yazın.

@@ -17,14 +17,14 @@ $$ q(0) = \frac{a f_b f_c}{(f_a - f_b)(f_a - f_c)} + \frac{b f_a f_c}{(f_b - f_a
 Basit bir kökün yakınında yöntemin mertebesi $1.839$'dur. Bu sayı $q^3 = q^2 + q + 1$ denkleminin gerçek köküdür [@brent1973]. @fig:nle-brent içindeki resim bir adımı gösterir.
 
 ::: figure fig:nle-brent {fig=c1-nle-brent width=0.85}
-$x^3 - 2x - 5$ için $x = 1.5$, $2.5$ ve $3$ noktalarından geçen ters ikinci dereceden interpolasyonun bir adımı. Kesikli çizgiyle gösterilen yan yatmış $x = q(y)$ parabolü ekseni $2.013$ noktasında keser. İlk iki noktadan geçen kiriş $1.951$ verir ve bu, kökten $1.8$ kat daha uzaktır.
+$x^3 - 2x - 5$ için $x = 1.5$, $2.5$ ve $3$ noktalarından geçen ters ikinci dereceden interpolasyonun bir adımı. Kesikli çizgiyle gösterilen yan yatmış $x = q(y)$ parabolü ekseni $2.013$ noktasında keser. İlk iki noktadan geçen kiriş $1.951$ verir ve bunun köke uzaklığı, parabolün verdiği noktanınkinin $1.8$ katıdır.
 :::
 
 ## Brent yöntemi
 
 Üç nokta tutan şu yönteme **Brent yöntemi** (Brent's method) denir: şimdiye kadarki en iyi nokta olan $b$; bir önceki $b$ olan $a$; ve $f(b) f(c) < 0$ olacak biçimde seçilen $c$. Böylece $b$ ile $c$ arasında bir kök bulunur. Her adım şunları yapar [@brent1973, Bölüm 4].
 
-1. $\lvert f(c) \rvert < \lvert f(b) \rvert$ ise $b$ ile $c$'yi değiştirin, böylece $b$ en iyi nokta olur.
+1. $\lvert f(c) \rvert < \lvert f(b) \rvert$ ise $b$ ile $c$'nin yerini değiştirin, böylece $b$ en iyi nokta olur.
 2. $\lvert c - b \rvert / 2 \le \tau = 4u \lvert b \rvert + t$ ise ya da $f(b) = 0$ ise durun. Burada $t$, kullanıcının verdiği toleranstır.
 3. $b$'den bir deneme adımı atın: $a \ne c$ ise $a, b, c$ noktalarından geçen @eq:nle-iqi ile, değilse $a$ ve $b$ noktalarından geçen kirişle.
 4. Deneme noktası $b$'den $c$'ye giden yolun $3/4$ kadarının içinde kalıyorsa ve adım, sondan bir önceki adımın yarısından küçükse bu noktayı kabul edin. Değilse $b$ ile $c$'nin orta noktasını alın.

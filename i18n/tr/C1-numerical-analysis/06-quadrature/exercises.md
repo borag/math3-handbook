@@ -108,7 +108,7 @@ $f$, $\lvert z - x \rvert < r$ diskinde analitik olsun, bu diskte $\lvert f \rve
 :::
 
 ::: exercise exr:qdr-gauss-vs-cc-source {level=4 source=trefethen2008}
-Trefethen'in Gauss ve Clenshaw-Curtis kuadratürü üzerine makalesini okuyun. Clenshaw-Curtis kuadratürünün, bir Bernstein elipsinde analitik olan fonksiyonlar için neden Gauss kadar doğru olduğunu örtüşmeyle açıklayın ve her iki kural için sınırlarını $\rho$ cinsinden yazın.
+Trefethen'in Gauss ve Clenshaw-Curtis kuadratürü üzerine makalesini okuyun. Clenshaw-Curtis kuadratürünün, bir Bernstein elipsinde analitik olan fonksiyonlar için neden neredeyse Gauss kadar doğru olduğunu örtüşmeyle açıklayın ve her iki kural için sınırlarını $\rho$ cinsinden yazın.
 :::
 
 ::: exercise exr:qdr-jacobi-source {level=4 source=golub1969}

@@ -11,11 +11,11 @@ reviewed_by: ""
 ::: answer chk:dls-lu
 1. $y_1 = 3$ ve $y_2 = 4 - 2 \cdot 3 = -2$.
 2. $\frac{2}{3} \cdot 100^{3} \approx 6.7 \cdot 10^{5}$ flop.
-3. Ayrışım $\frac{2}{3} \cdot 300^{3} = 1.8 \cdot 10^{7}$ flop tutar, 50 çözüm ise $50 \cdot 2 \cdot 300^{2} = 9 \cdot 10^{6}$ flop tutar. Ayrışım iki kat daha büyüktür.
+3. Ayrışım $\frac{2}{3} \cdot 300^{3} = 1.8 \cdot 10^{7}$ flop tutar, 50 çözüm ise $50 \cdot 2 \cdot 300^{2} = 9 \cdot 10^{6}$ flop tutar. Ayrışımın maliyeti ötekinin iki katıdır.
 :::
 
 ::: answer chk:dls-pivoting
-1. Satırları değiştirin: $P = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, $L = \begin{pmatrix} 1 & 0 \\ \frac{1}{2} & 1 \end{pmatrix}$ ve $U = \begin{pmatrix} 4 & 1 \\ 0 & \frac{1}{2} \end{pmatrix}$.
+1. Satırların yerini değiştirin: $P = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, $L = \begin{pmatrix} 1 & 0 \\ \frac{1}{2} & 1 \end{pmatrix}$ ve $U = \begin{pmatrix} 4 & 1 \\ 0 & \frac{1}{2} \end{pmatrix}$.
 2. $U$'nun son sütunu $(1, 2, 4)^{\mathsf T}$'dir, yani $\rho_3 = 4$.
 3. Pivot, sütununun en büyük elemanıdır, bu yüzden her çarpan bir elemanın daha büyük bir elemana bölünmesidir. Ama bir adım pivot satırın bir katını diğer satırlara ekler ve elemanlar her adımda yine iki katına çıkabilir.
 :::
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:dls-refinement
 1. Çarpanları yeniden kullanır: artık $2n^{2}$ flop, iki üçgen çözüm ise bir $2n^{2}$ flop daha tutar.
 2. $\varphi/(1 - 2\eta) = 10^{-16}/(1/2) = 2 \cdot 10^{-16}$.
-3. O zaman $\eta$, $\frac{1}{2}$'nin altında değildir: hesaplanan düzeltmeler her basamakta yanlış olabilir ve @thm:dls-refinement teoreminin hipotezi sağlanmaz.
+3. O zaman $\eta$, $\frac{1}{2}$'nin altında değildir: hesaplanan düzeltmeler her basamakta yanlış olabilir ve @thm:dls-refinement teoreminin varsayımı sağlanmaz.
 :::
 
 ::: answer chk:dls-band
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dls-lu-3x3
-1. İlk adım, 3. satırı $\frac{1}{4}$ ve $\frac{1}{2}$ çarpanlarıyla en üste getirir. 2. adım, $\lvert -\frac{3}{4} \rvert > \lvert -\frac{1}{2} \rvert$ olduğu için kalan satırları değiştirir. Sonuç şudur:
+1. İlk adım 3. satırı en üste getirir; çarpanlar $\frac{1}{4}$ ve $\frac{1}{2}$'dir. 2. adım, $\lvert -\frac{3}{4} \rvert > \lvert -\frac{1}{2} \rvert$ olduğu için kalan satırların yerini değiştirir. Sonuç şudur:
 $$ P = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} , \quad L = \begin{pmatrix} 1 & 0 & 0 \\ \frac{1}{4} & 1 & 0 \\ \frac{1}{2} & \frac{2}{3} & 1 \end{pmatrix} , \quad U = \begin{pmatrix} 8 & 7 & 9 \\ 0 & -\frac{3}{4} & -\frac{5}{4} \\ 0 & 0 & -\frac{2}{3} \end{pmatrix} . $$
 2. Köşegenin altındaki elemanlar $\frac{1}{4}$, $\frac{1}{2}$ ve $\frac{2}{3}$'tür.
 3. $Pb = (24, 4, 10)^{\mathsf T}$. İleri yerine koyma $y = (24, -2, -\frac{2}{3})^{\mathsf T}$ verir, geriye doğru yerine koyma ise $x = (1, 1, 1)^{\mathsf T}$ verir.
@@ -77,16 +77,16 @@ Burada $a_i = c_i = -1$ ve $b_i = 2$, yani $m_i = -1/u_{i - 1}$ ve $u_i = 2 + m_
 :::
 
 ::: solution exr:dls-thomas-4
-İleri tarama, $i = 2, 3, 4$ için $u = (2, \frac{3}{2}, \frac{4}{3}, \frac{5}{4})$, $m = (-\frac{1}{2}, -\frac{2}{3}, -\frac{3}{4})$ ve $y = (1, \frac{1}{2}, \frac{1}{3}, \frac{5}{4})$ verir. Geri tarama $x_4 = 1$, $x_3 = (\frac{1}{3} + 1)/\frac{4}{3} = 1$, $x_2 = (\frac{1}{2} + 1)/\frac{3}{2} = 1$ ve $x_1 = (1 + 1)/2 = 1$ verir. Kontrol: $2 - 1 = 1$, $-1 + 2 - 1 = 0$ iki kez ve $-1 + 2 = 1$.
+İleri tarama $u = (2, \frac{3}{2}, \frac{4}{3}, \frac{5}{4})$, $i = 2, 3, 4$ için $m = (-\frac{1}{2}, -\frac{2}{3}, -\frac{3}{4})$ ve $y = (1, \frac{1}{2}, \frac{1}{3}, \frac{5}{4})$ verir. Geri tarama $x_4 = 1$, $x_3 = (\frac{1}{3} + 1)/\frac{4}{3} = 1$, $x_2 = (\frac{1}{2} + 1)/\frac{3}{2} = 1$ ve $x_1 = (1 + 1)/2 = 1$ verir. Kontrol: $2 - 1 = 1$, $-1 + 2 - 1 = 0$ iki kez ve $-1 + 2 = 1$.
 :::
 
 ::: hint exr:dls-growth-given
-$A$'nın ve yok etmedeki her matrisin bütün elemanlarını sıralayın ve en büyüğünü alın.
+$A$'nın ve yok etmedeki her matrisin bütün elemanlarını listeleyin ve en büyüğünü alın.
 :::
 
 ::: solution exr:dls-growth-given
-1. Pivotlama olmadan $(2, 2)$ elemanı $1 - 10 \cdot 1 = -9$ olur, yani $\rho_2 = 9$. Kısmi pivotlamayla satırlar değiştirilir, eleman $1 - 0.1 = 0.9$ olur ve $\rho_2 = 1$.
-2. Birinci sütundaki adayların büyüklüğü eşittir, bu yüzden değişim yoktur. $(2, 2)$ elemanı $-2 - 2 = -4$ olur, yani $\rho_2 = 4/2 = 2$.
+1. Pivotlama olmadan $(2, 2)$ elemanı $1 - 10 \cdot 1 = -9$ olur, yani $\rho_2 = 9$. Kısmi pivotlamayla satırların yeri değişir, eleman $1 - 0.1 = 0.9$ olur ve $\rho_2 = 1$.
+2. Birinci sütundaki adayların büyüklüğü eşittir, bu yüzden yer değiştirme yoktur. $(2, 2)$ elemanı $-2 - 2 = -4$ olur, yani $\rho_2 = 4/2 = 2$.
 :::
 
 ::: hint exr:dls-no-pivot-fails
@@ -105,7 +105,7 @@ Her adımda pivot satırın köşegeninde bir 1 vardır, sağındaki elemanlar s
 
 ::: solution exr:dls-wilkinson-growth
 1. $W_4 = \begin{pmatrix} 1 & 0 & 0 & 1 \\ -1 & 1 & 0 & 1 \\ -1 & -1 & 1 & 1 \\ -1 & -1 & -1 & 1 \end{pmatrix}$. 1. sütundaki bütün adayların büyüklüğü 1'dir, bu yüzden ilk satır yerinde kalır. 1. satırı 2, 3 ve 4. satırlara eklemek $(0, 1, 0, 2)$, $(0, -1, 1, 2)$ ve $(0, -1, -1, 2)$ satırlarını verir. 2. adım yeni 2. satırı son iki satıra ekler: $(0, 0, 1, 4)$ ve $(0, 0, -1, 4)$. 3. adım $(0, 0, 0, 8)$ verir. Yani $U$'nun son sütunu $(1, 2, 4, 8)^{\mathsf T}$'dir.
-2. $j$. pivot satırı altındaki bir satıra eklemek yalnızca $j$. sütunu, ki o 0 olur, ve son sütunu değiştirir, çünkü pivot satır başka yerlerde sıfırdır. Bu yüzden $k$. sütunda köşegenin altındaki $-1$ elemanları $k$. adıma kadar değişmez. Orada pivot 1'dir ve çarpanlar $-1$'dir.
+2. $j$. pivot satırı altındaki bir satıra eklemek yalnızca $j$. sütunu (buradaki eleman 0 olur) ve son sütunu değiştirir, çünkü pivot satır başka yerlerde sıfırdır. Bu yüzden $k$. sütunda köşegenin altındaki $-1$ elemanları $k$. adıma kadar değişmez. Orada pivot 1'dir ve çarpanlar $-1$'dir.
 :::
 
 ::: hint exr:dls-dominance-columns
@@ -113,7 +113,7 @@ Her adımda pivot satırın köşegeninde bir 1 vardır, sağındaki elemanlar s
 :::
 
 ::: solution exr:dls-dominance-columns
-1. Her $i \ge 2$ için $\lvert a_{11} \rvert > \sum_{i \ge 2} \lvert a_{i1} \rvert \ge \lvert a_{i1} \rvert$, yani $a_{11}$ en büyük adaydır ve değişim yoktur.
+1. Her $i \ge 2$ için $\lvert a_{11} \rvert > \sum_{i \ge 2} \lvert a_{i1} \rvert \ge \lvert a_{i1} \rvert$, yani $a_{11}$ en büyük adaydır ve yer değiştirme yoktur.
 2. $a'_{ij} = a_{ij} - a_{i1} a_{1j}/a_{11}$ formülü, $A$ yerine $A^{\mathsf T}$ ve $(i, j)$ yerine $(j, i)$ konduğunda değişmez. Yani $A^{\mathsf T}$'nin kalan bloğu, $A$'nın kalan bloğunun devriğidir. $A^{\mathsf T}$ satırlara göre kesin olarak köşegen baskın olduğundan, @thm:dls-diagonal-dominance teoremine göre kalan bloğu da öyledir ve $A$'nın kalan bloğu sütunlara göre kesin olarak köşegen baskındır.
 3. Tümevarımla, madde 1 ve 2 her adımda geçerlidir.
 :::
@@ -124,7 +124,7 @@ $k$. adımın başında $k, \dots, k + p$ konumlarındaki satırların yalnızca
 
 ::: solution exr:dls-band-pivot
 1. İlk adımda $A$'nın $1, \dots, p + 1$ satırlarında yalnızca $p + 1 + q$ sütununa kadar sıfırdan farklı elemanlar vardır ve altlarındaki satırlara dokunulmamıştır. İpucundaki iddianın $k$. adımda geçerli olduğunu varsayın. $k$. sütunda yalnızca $k, \dots, k + p$ konumlarındaki satırların sıfırdan farklı elemanı olabilir, çünkü $i > k + p$ indisli bir $A$ satırının $j < i - p$ sütunlarında sıfırlar vardır. Yani pivot satır bunlardan biridir ve yalnızca $k + p + q$ sütununa kadar sıfırdan farklı elemanları vardır. Bu satır $U$'nun $k$. satırı olur ve üst bant genişliği en çok $p + q$'dur. $k + 1, \dots, k + p$ satırları pivot satırın katlarını alır, bu yüzden onlar da en geç $k + p + q$ sütununda biter ve $A$'nın $k + p + 1$. satırı $k + 1 + p + q$ sütununda biter. Bu, $k + 1$. adımdaki iddiadır. $k$. adımın çarpanları $k + 1, \dots, k + p$ satırlarındadır.
-2. İlk adım, $2 > 1$ olduğu için 1. ve 2. satırları değiştirir: pivot satır $(2, 1, 1)$'in 3. sütunda sıfırdan farklı bir elemanı vardır. İkinci satır $(0, \frac{1}{2}, -\frac{1}{2})$ olur. 2. adım onu $(0, 1, 1)$ ile değiştirir ve son satır $(0, 0, -1)$ olur. Yani $U = \begin{pmatrix} 2 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 0 & -1 \end{pmatrix}$ ve üst bant genişliği $2 = p + q$'dur.
+2. İlk adım, $2 > 1$ olduğu için 1. ve 2. satırların yerini değiştirir: pivot satır $(2, 1, 1)$'in 3. sütunda sıfırdan farklı bir elemanı vardır. İkinci satır $(0, \frac{1}{2}, -\frac{1}{2})$ olur. 2. adım bu satır ile $(0, 1, 1)$ satırının yerini değiştirir ve son satır $(0, 0, -1)$ olur. Yani $U = \begin{pmatrix} 2 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 0 & -1 \end{pmatrix}$ ve üst bant genişliği $2 = p + q$'dur.
 :::
 
 ::: hint exr:dls-triangular-2

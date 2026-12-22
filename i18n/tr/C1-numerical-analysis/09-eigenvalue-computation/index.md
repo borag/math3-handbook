@@ -21,7 +21,7 @@ Programlar `examples/C1/eigen/` içinde, şekil programları ise `figs/C1/` içi
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - basit bir özdeğerin koşul sayısını hesaplamak ve normal matrislerin özdeğerlerinin neden iyi koşullu olduğunu, Jordan bloklarınınkilerin neden olmadığını açıklamak;
-- kuvvet yönteminin hızını ve simetrik matrisler için Rayleigh bölümünün karesel hızını ispatlamak;
+- kuvvet yönteminin hızını ve simetrik matrislerde Rayleigh bölümünün bu hızın karesiyle yakınsadığını ispatlamak;
 - ters yineleme için bir kaydırma seçmek ve Rayleigh bölümü yinelemesinin simetrik matrisler için kübik yakınsadığını ispatlamak;
 - kaydırmasız QR algoritmasını eş zamanlı yineleme olarak, deflasyonun ve Wilkinson kaydırmasının etkisini de açıklamak;
 - simetrik üç köşegenli bir matrisin bir sayının altında kalan özdeğerlerini bir Sturm dizisiyle saymak, bir özdeğeri ikiye bölme yöntemiyle bulmak ve Jacobi özdeğer yöntemini çalıştırmak;

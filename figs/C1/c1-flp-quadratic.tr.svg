@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.45pt" height="151.1pt" viewBox="0 0 374.45 151.1">
 <!-- figure c1-flp-quadratic from figs/C1/c1-flp-quadratic.py, function quadratic; fig:flp-quadratic -->
-<metadata id="m3-figure">{"name": "c1-flp-quadratic", "source": "figs/C1/c1-flp-quadratic.py", "function": "quadratic", "labels": ["fig:flp-quadratic"], "sha256": "9ec97f6f89d4521ceedda8edd37a885d91c835ddb3aeeff599a122a6b09a5341", "alt": "A plot of the relative error of the small root against b from 10 to 10^9, both on scales of powers of ten. The school formula (dots) climbs from about 10^-16 at b = 10 to 1 near b = 10^8, close to a dashed line of slope 2. The stable formula (accent) stays at the bottom of the plot, below 10^-16, for every b."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-quadratic", "source": "figs/C1/c1-flp-quadratic.py", "function": "quadratic", "labels": ["fig:flp-quadratic"], "sha256": "50e8d86e3c2672238d5d7b56c84c680cea319c670ed15e76d73e928dfb5f3b81", "alt": "A plot of the relative error of the small root against b from 10 to 10^9, both on scales of powers of ten. The school formula (dots) climbs from about 10^-16 at b = 10 to 1 near b = 10^8, close to a dashed line of slope 2. The stable formula (accent) stays at the bottom of the plot, below 10^-16, for every b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -291,6 +291,7 @@
 <use xlink:href="#glyph-3-3" x="178.68" y="20.55"/>
 <use xlink:href="#glyph-3-7" x="180.772" y="20.55"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 212.01 118.73 L 165.66 118.73 C 165.11 118.73 164.66 119.18 164.66 119.73 L 164.66 126.35 C 164.66 126.89 165.11 127.34 165.66 127.34 L 212.01 127.34 C 212.56 127.34 213 126.89 213 126.35 L 213 119.73 C 213 119.18 212.56 118.73 212.01 118.73 Z M 212.01 118.73 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-3-1" x="166.15" y="125.751"/>
 <use xlink:href="#glyph-3-8" x="170.206" y="125.751"/>

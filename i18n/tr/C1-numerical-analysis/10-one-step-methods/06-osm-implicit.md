@@ -99,7 +99,7 @@ $$ y' = -50 \, (y - \cos t) , \qquad y(0) = 0 . $$ {#eq:osm-stiff-example}
 @fig:osm-implicit içindeki (a) resmi bunu gösterir. $h = 0.03$ ile çarpan $-0.5$'tir: açık çözüm hedefi aşar, salınır ve sonra $\cos t$'yi izler. $h = 0.042$ ile çarpan $-1.1$'dir: $0, 2.1, -0.21, 2.33, \dots$ değerleri $\cos t$ çevresinde büyüyen bir genlikle salınır ve $\lvert y_n \rvert$ yaklaşık $t = 1.47$ civarında 10'u geçer. Kapalı Euler yönteminde çarpan $1/(1 + 50h)$'dir ve her $h > 0$ için 1'den küçüktür. (b) resmi, $h = 0.1$ ve $h = 0.3$ ile kapalı Euler çözümlerini gösterir. İlk adım $y_1 = 5 \cos(0.1)/6 = 0.829$ ve $y_1 = 15 \cos(0.3)/16 = 0.896$ verir, sonra iki çalıştırma da $\cos t$'yi izler.
 
 ::: figure fig:osm-implicit {fig=c1-osm-implicit width=0.95}
-Çözümleri $\cos t$ eğrisine (gri) yaklaşan $y' = -50 (y - \cos t)$, $y(0) = 0$ denklemi. (a) $h = 0.03$ ile Euler yöntemi (vurgu rengi) salınır ve durulur. $h = 0.042$ ile Euler yöntemi (siyah) büyüyen bir genlikle salınır. (b) $h = 0.1$ ve $h = 0.3$ ile kapalı Euler yöntemi: ikisi de çözümü izler ve hata $h$ ile birlikte küçülür.
+Çözümleri $\cos t$ eğrisine (gri) yaklaşan $y' = -50 (y - \cos t)$, $y(0) = 0$ denklemi. (a) $h = 0.03$ ile Euler yöntemi (vurgulu) salınır ve durulur. $h = 0.042$ ile Euler yöntemi (siyah) büyüyen bir genlikle salınır. (b) $h = 0.1$ ve $h = 0.3$ ile kapalı Euler yöntemi: ikisi de çözümü izler ve hata $h$ ile birlikte küçülür.
 :::
 
 Sabit nokta yinelemesi aynı problemde başarısız olur. $h = 0.1$ ile $hL = 5$ olur. $h = 0.01$ ile $hL = 0.5$ olur ve yineleme yakınsar, ama o zaman bu adımla açık Euler yöntemi de kararlıdır.

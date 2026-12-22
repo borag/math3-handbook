@@ -64,7 +64,7 @@ for j := range x {
 return num / den
 ```
 
-`d == 0` testi, bir düğümde veriyi döndürür. Bir düğümün yakınında formül özen gerektirmez: payda yer alan büyük $w_j f_j/(x - x_j)$ terimi ile paydadaki $w_j/(x - x_j)$ terimi aynı yuvarlama hatasını taşır ve bu hata oranda sadeleşir.
+`d == 0` testi, bir düğümde veriyi döndürür. Bir düğümün yakınında formül özen gerektirmez: payın içindeki büyük $w_j f_j/(x - x_j)$ terimi ile paydanın içindeki $w_j/(x - x_j)$ terimi aynı yuvarlama hatasını taşır ve bu hata oranda sadeleşir.
 
 ::: example ex:itp-bary-eval (Barisentrik formül elle)
 @ex:itp-weights içindeki $0, 1, 3$ düğümlerini, $1, 3, 1$ değerlerini ve $x = 2$'yi alın. $w_j/(x - x_j)$ oranları $\frac{1}{6}$, $-\frac{1}{2}$ ve $-\frac{1}{6}$'dır ve toplamları $-\frac{1}{2}$'dir. Pay $\frac{1}{6} - \frac{3}{2} - \frac{1}{6} = -\frac{3}{2}$ olur, yani $p(2) = 3$. Gerçekten de $p(x) = 1 + 3x - x^2$.

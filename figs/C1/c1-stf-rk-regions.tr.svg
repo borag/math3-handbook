@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144.3pt" height="208.3pt" viewBox="0 0 144.3 208.3">
 <!-- figure c1-stf-rk-regions from figs/C1/c1-stf-rk-regions.py, function plot; fig:stf-rk-regions -->
-<metadata id="m3-figure">{"name": "c1-stf-rk-regions", "source": "figs/C1/c1-stf-rk-regions.py", "function": "plot", "labels": ["fig:stf-rk-regions"], "sha256": "8ef7a012ad5ca43a7dc6631858a0bbe395166d07ba94d37d9e0936ff1554342e", "alt": "The complex plane from -4 to 1.5 across and -4 to 4 up, with five closed curves around the left half. Each of the first four lies inside the next. The Euler curve is the circle of radius 1 about -1. The Heun curve is an oval through -2 that reaches 1.75 up. The RK3 curve reaches -2.51 on the real axis and crosses the imaginary axis at 1.73. The RK4 curve reaches -2.79 and crosses the imaginary axis at 2.83. The shaded Dormand-Prince region contains the first three but not all of the RK4 region; it reaches -3.31 and 3.09 up, and it has two small shaded islands in the right half plane near 0.95 plus or minus 3.6i."}</metadata>
+<metadata id="m3-figure">{"name": "c1-stf-rk-regions", "source": "figs/C1/c1-stf-rk-regions.py", "function": "plot", "labels": ["fig:stf-rk-regions"], "sha256": "22b507bd8e028b01cf7242e1a80ee372547310d6ddaf6b0b344cf6d35c593765", "alt": "The complex plane from -4 to 1.5 across and -4 to 4 up, with five closed curves around the left half. Each of the first four lies inside the next. The Euler curve is the circle of radius 1 about -1. The Heun curve is an oval through -2 that reaches 1.75 up. The RK3 curve reaches -2.51 on the real axis and crosses the imaginary axis at 1.73. The RK4 curve reaches -2.79 and crosses the imaginary axis at 2.83. The shaded Dormand-Prince region contains the first three but not all of the RK4 region; it reaches -3.31 and 3.09 up, and it has two small shaded islands in the right half plane near 0.95 plus or minus 3.6i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,6 +164,7 @@
 <use xlink:href="#glyph-2-0" x="3.471" y="120.655"/>
 <use xlink:href="#glyph-2-1" x="8.611" y="120.655"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 36.21 114.33 L 26.39 114.33 C 25.84 114.33 25.4 114.77 25.4 115.32 L 25.4 121.23 C 25.4 121.78 25.84 122.22 26.39 122.22 L 36.21 122.22 C 36.76 122.22 37.2 121.78 37.2 121.23 L 37.2 115.32 C 37.2 114.77 36.76 114.33 36.21 114.33 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="26.885" y="120.655"/>
 <use xlink:href="#glyph-2-2" x="32.025" y="120.655"/>
@@ -210,6 +211,7 @@
 <use xlink:href="#glyph-3-3" x="80.242" y="84.838"/>
 <use xlink:href="#glyph-3-4" x="83.787" y="84.838"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.55 61.09 L 68.71 61.09 C 68.16 61.09 67.72 61.54 67.72 62.09 L 67.72 68.31 C 67.72 68.86 68.16 69.3 68.71 69.3 L 87.55 69.3 C 88.09 69.3 88.54 68.86 88.54 68.31 L 88.54 62.09 C 88.54 61.54 88.09 61.09 87.55 61.09 Z"/>
 <g fill="#b45309">
 <use xlink:href="#glyph-3-5" x="69.205" y="67.714"/>
 <use xlink:href="#glyph-3-3" x="74.995" y="67.714"/>

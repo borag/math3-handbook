@@ -33,7 +33,7 @@ Demek ki fark, büyüklüğü $h^{q + 1}$ olan düşük mertebeli sonucun hatas�
 
 J. R. Dormand ve P. J. Prince'in çifti [@dormand1980] 7 aşamalıdır; $b$ için mertebe $p = 5$, $\hat b$ için $q = 4$'tür:
 $$ \begin{array}{c|ccccccc} 0 & & & & & & & \\ \frac{1}{5} & \frac{1}{5} & & & & & & \\ \frac{3}{10} & \frac{3}{40} & \frac{9}{40} & & & & & \\ \frac{4}{5} & \frac{44}{45} & -\frac{56}{15} & \frac{32}{9} & & & & \\ \frac{8}{9} & \frac{19372}{6561} & -\frac{25360}{2187} & \frac{64448}{6561} & -\frac{212}{729} & & & \\ 1 & \frac{9017}{3168} & -\frac{355}{33} & \frac{46732}{5247} & \frac{49}{176} & -\frac{5103}{18656} & & \\ 1 & \frac{35}{384} & 0 & \frac{500}{1113} & \frac{125}{192} & -\frac{2187}{6784} & \frac{11}{84} & \\ \hline b & \frac{35}{384} & 0 & \frac{500}{1113} & \frac{125}{192} & -\frac{2187}{6784} & \frac{11}{84} & 0 \\ \hat b & \frac{5179}{57600} & 0 & \frac{7571}{16695} & \frac{393}{640} & -\frac{92097}{339200} & \frac{187}{2100} & \frac{1}{40} \end{array} $$ {#eq:osm-dopri}
-$A$'nın son satırı $b$'ye eşittir, bu yüzden son aşama değeri $y_{n + 1}$'in kendisidir ve $k_7 = f(t_{n + 1}, y_{n + 1})$ bir sonraki adımın ilk eğimidir. [ilki sonuncuyla aynı]{.idx} adı verilen bu hile, kabul edilen her adımın maliyetini 6 değerlendirmeye indirir; @prop:osm-butcher-barrier gereğince bu, 5. mertebe için olabilecek en az sayıdır. Dormand ve Prince serbest katsayıları 5. mertebeden yöntemin hata sabitleri küçük olacak biçimde seçtiler, çünkü programın sakladığı sonuç budur.
+$A$'nın son satırı $b$'ye eşittir, bu yüzden son aşama değeri $y_{n + 1}$'in kendisidir ve $k_7 = f(t_{n + 1}, y_{n + 1})$ bir sonraki adımın ilk eğimidir. Bu hileye [ilki sonuncuyla aynı]{.idx} denir; kabul edilen her adımın maliyetini 6 değerlendirmeye indirir; @prop:osm-butcher-barrier gereğince bu, 5. mertebe için olabilecek en az sayıdır. Dormand ve Prince serbest katsayıları 5. mertebeden yöntemin hata sabitleri küçük olacak biçimde seçtiler, çünkü programın sakladığı sonuç budur.
 
 ## Adımı seçmek
 
@@ -78,20 +78,20 @@ burada $\mu = 0.012277471$'dir. R. Arenstorf bu problemin periyodik yörüngeler
 Bir periyot boyunca Arenstorf yörüngesi, Dünya (soldaki nokta) ve Ay (sağdaki nokta) ile birlikte dönen koordinatlarda. Eğri, Dormand-Prince çiftiyle $\mathrm{tol} = 10^{-12}$ için hesaplanmıştır. Noktalar, çiftin $\mathrm{tol} = 10^{-6}$ ile kabul ettiği 135 noktadır: Ay'ın yakınında sık, büyük halkalarda seyrek.
 :::
 
-@fig:osm-step-sizes içindeki resim, adım uzunluklarını $t$'ye karşı gösterir. $\mathrm{tol} = 10^{-6}$ ile adım, büyük halkalarda $0.09$ ile $0.3$ arasındadır ve Dünya'nın yakınından her geçişte düşer. Periyodun başında ve sonunda, Ay'ın yakınında yaklaşık $10^{-3}$'e iner. En büyük adım, en küçüğünün 200 katından fazladır. $\mathrm{tol} = 10^{-10}$ ile eğri aynı biçimdedir, yaklaşık 6 çarpanı kadar aşağı kaymıştır ve hiç reddedilme yoktur. 6 çarpanı, $\mathrm{err} \approx C h^{5}$ modelinin öngördüğü $10^{4/5} = 6.3$ değerine yakındır.
+@fig:osm-step-sizes içindeki resim, adım uzunluklarını $t$'ye karşı gösterir. $\mathrm{tol} = 10^{-6}$ ile adım, büyük halkalarda $0.09$ ile $0.3$ arasındadır ve Dünya'nın yakınından her geçişte düşer. Periyodun başında ve sonunda, Ay'ın yakınında yaklaşık $10^{-3}$'e iner. En büyük adım, en küçüğünün 200 katından fazladır. $\mathrm{tol} = 10^{-10}$ ile eğri aynı biçimdedir ama aşağı kaymıştır: adımlar yaklaşık altıda birine iner. Reddedilen adım da yoktur. 6 çarpanı, $\mathrm{err} \approx C h^{5}$ modelinin öngördüğü $10^{4/5} = 6.3$ değerine yakındır.
 
 ::: figure fig:osm-step-sizes {fig=c1-osm-step-sizes width=0.8}
-Dormand-Prince çiftinin Arenstorf yörüngesinde seçtiği adım uzunlukları, $t$'ye karşı, logaritmik ölçekte, $\mathrm{tol} = 10^{-6}$ (siyah) ve $\mathrm{tol} = 10^{-10}$ (vurgu rengi) ile. Boş noktalar ilk çalıştırmanın reddedilen adımlarını gösterir. Adımlar periyodun iki ucunda, Ay'ın yakınında küçüktür ve Dünya'nın yakınından geçişlerde düşer.
+Dormand-Prince çiftinin Arenstorf yörüngesinde seçtiği adım uzunlukları, $t$'ye karşı, logaritmik ölçekte, $\mathrm{tol} = 10^{-6}$ (siyah) ve $\mathrm{tol} = 10^{-10}$ (vurgulu) ile. Boş noktalar ilk çalıştırmanın reddedilen adımlarını gösterir. Adımlar periyodun iki ucunda, Ay'ın yakınında küçüktür ve Dünya'nın yakınından geçişlerde düşer.
 :::
 
-Kontrol karşılığını verir. @fig:osm-work içindeki resim, gezegenin Güneş'in yakınından geçtiği, dış merkezliği $0.8$ olan Kepler probleminde bir periyottan sonraki işi ve hatayı karşılaştırır. Euler yönteminin bir milyon değerlendirmeyle hâlâ $0.15$ hatası vardır. Sabit adımlı RK4, $1.5 \cdot 10^{-6}$ hatası için 16 384 değerlendirme gerektirir. Dormand-Prince çifti $3 \cdot 10^{-6}$ hatasına 883 değerlendirmeyle, yani benzer bir hata için yaklaşık 18 kat daha azıyla ulaşır; $1.5 \cdot 10^{-9}$ hatasına ise 3511 değerlendirmeyle ulaşır.
+Kontrol karşılığını verir. @fig:osm-work içindeki resim, gezegenin Güneş'in yakınından geçtiği, dış merkezliği $0.8$ olan Kepler probleminde bir periyottan sonraki işi ve hatayı karşılaştırır. Euler yönteminin bir milyon değerlendirmeyle hâlâ $0.15$ hatası vardır. Sabit adımlı RK4, $1.5 \cdot 10^{-6}$ hatası için 16 384 değerlendirme gerektirir. Dormand-Prince çifti $3 \cdot 10^{-6}$ hatasına 883 değerlendirmeyle, yani benzer bir hata için RK4'ün gerektirdiğinin yaklaşık on sekizde biriyle ulaşır; $1.5 \cdot 10^{-9}$ hatasına ise 3511 değerlendirmeyle ulaşır.
 
 ::: figure fig:osm-work {fig=c1-osm-work width=0.8}
 Dış merkezliği $0.8$ olan Kepler probleminde bir periyottan sonraki hata, $f$'nin değerlendirme sayısına karşı, logaritmik ölçeklerde. Euler yöntemi ve RK4 sabit adım kullanır, Dormand-Prince çifti ise $\mathrm{tol} = 10^{-3}, \dots, 10^{-12}$ kullanır. Uyarlamalı çift aynı hata için çok daha az değerlendirme gerektirir.
 :::
 
 ::: pitfall pit:osm-tolerance
-Tolerans, global hatayı değil, her adımın yerel hatasını kontrol eder. Yerel hatalar sonraki adımlara taşınır ve @thm:osm-convergence teoremindeki gibi büyüyebilir. $0 \le t \le 20$ aralığında $y_1' = y_2$, $y_2' = -y_1$ osilatöründe Go programının testleri, $\mathrm{tol}$ değerinin 11 katına varan global hatalar bulur. Bir sonucu kontrol etmek için 10 ya da 100 kat daha küçük bir toleransla yeniden çözün ve karşılaştırın.
+Tolerans, global hatayı değil, her adımın yerel hatasını kontrol eder. Yerel hatalar sonraki adımlara taşınır ve @thm:osm-convergence teoremindeki gibi büyüyebilir. $0 \le t \le 20$ aralığında $y_1' = y_2$, $y_2' = -y_1$ osilatöründe Go programının testleri, $\mathrm{tol}$ değerinin 11 katına varan global hatalar bulur. Bir sonucu kontrol etmek için toleransı 10'a ya da 100'e bölüp yeniden çözün ve karşılaştırın.
 :::
 
 ::: check chk:osm-step-control

@@ -19,4 +19,4 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $R(z)$ | bir yöntemin kararlılık fonksiyonu; y' = lambda y test denkleminde y_1 = R(z) y_0 eşitliğindeki çarpan, z = h lambda | @sec:stf-regions |
-| $\mathcal{S}$ | bir yöntemin mutlak kararlılık bölgesi; h lambda = z iken y' = lambda y denkleminin çözümlerinin sınırlı kaldığı z in C değerlerinin kümesi | @sec:stf-regions |
+| $\mathcal{S}$ | bir yöntemin mutlak kararlılık bölgesi; h lambda = z iken yöntemin y' = lambda y için verdiği çözümlerin sınırlı kaldığı z in C değerlerinin kümesi | @sec:stf-regions |

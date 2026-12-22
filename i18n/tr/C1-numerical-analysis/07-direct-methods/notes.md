@@ -12,7 +12,7 @@ Yok etme, matrislerden çok daha eskidir ve Gauss onu en küçük kareler üzeri
 
 J. H. Wilkinson bu bakışı değiştirdi. 1961 tarihli makalesi [@wilkinson1961], yok etmenin geri hata analizini verdi. Bu makalede büyüme çarpanı, kısmi pivotlama için $2^{n - 1}$ sınırı ve tam pivotlama için çok daha küçük olan sınır yer alır. 1963 tarihli kitabı [@wilkinson1963], geriye doğru analizi standart yöntem hâline getirdi. C. B. Moler [@moler1967], 1967'de yinelemeli iyileştirmeyi inceledi. Üç köşegenli sistemler için indirgeme bağıntıları, fizikçi L. H. Thomas'ın adını taşır.
 
-Seyrek yok etme, doğrusal programlamada ve güç şebekelerinde başladı. H. M. Markowitz [@markowitz1957], 1957'de dolguyu azaltmak için pivotları seçti. S. Parter [@parter1961], 1961'de yok etmeyi bir matrisin çizgesi üzerinde tanımladı. W. F. Tinney ve J. W. Walker [@tinneywalker1967], 1967'de en küçük derece sıralamasını kullandı. En küçük kareler için G. Golub [@golub1965b], 1965'te Householder QR yöntemini önerdi. P. Läuchli [@lauchli1961] ise daha 1961'de normal denklemlerin matristeki bilgiyi nasıl yitirdiğini göstermişti.
+Seyrek yok etme, doğrusal programlamada ve güç şebekelerinde başladı. H. M. Markowitz [@markowitz1957], 1957'de pivotları dolguyu azaltacak biçimde seçti. S. Parter [@parter1961], 1961'de yok etmeyi bir matrisin çizgesi üzerinde betimledi. W. F. Tinney ve J. W. Walker [@tinneywalker1967], 1967'de en küçük derece sıralamasını kullandı. En küçük kareler için G. Golub [@golub1965b], 1965'te Householder QR yöntemini önerdi. P. Läuchli [@lauchli1961] ise daha 1961'de normal denklemlerin matristeki bilgiyi nasıl yitirdiğini göstermişti.
 
 ## Buradan nereye
 

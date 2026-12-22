@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Model problemin bir denklemine, $(i, j)$ ızgara noktasında bakın:
+Model problemin bir denklemine, $(i, j)$ ızgara noktasındaki denkleme bakın:
 $$ 4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - u_{i, j + 1} = h^{2} f_{ij} . $$
 En basit yöntem, her denklemi kendi bilinmeyeni için çözer ve komşuların yerine o anki tahminleri koyar. İkinci yöntem, her yeni değeri bilinir bilinmez kullanır.
 
@@ -46,9 +46,9 @@ for i := 0; i < m; i++ {
 
 Örnek:
 $$ A = \begin{pmatrix} 4 & -1 & 0 \\ -1 & 4 & -1 \\ 0 & -1 & 4 \end{pmatrix} , \qquad b = \begin{pmatrix} 3 \\ 2 \\ 3 \end{pmatrix} , \qquad x_0 = 0 , $$
-için çözüm $(1, 1, 1)$'dir. Jacobi önce $x_1 = (0.75, 0.5, 0.75)$, sonra $x_2 = (0.875, 0.875, 0.875)$, sonra $x_3 = (0.96875, 0.9375, 0.96875)$ verir. Hata her adımda yaklaşık $\rho(G_J) = \sqrt{2}/4 \approx 0.35$ çarpanıyla azalır.
+için çözüm $(1, 1, 1)$'dir. Jacobi önce $x_1 = (0.75, 0.5, 0.75)$, sonra $x_2 = (0.875, 0.875, 0.875)$, sonra $x_3 = (0.96875, 0.9375, 0.96875)$ verir. Hata her adımda yaklaşık $\rho(G_J) = \sqrt{2}/4 \approx 0.35$ katına iner.
 
-Karşı örnek: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ matrisi tersinirdir, ama Jacobi yöntemi bunun için tanımlı değildir, çünkü $D = 0$ tersinir değildir. Önce iki satırı değiştirin.
+Karşı örnek: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ matrisi tersinirdir, ama Jacobi yöntemi bunun için tanımlı değildir, çünkü $D = 0$ tersinir değildir. Önce iki satırın yerini değiştirin.
 
 Jacobi ne zaman yakınsar? Kolay bir durum, Bölüm 7'deki [köşegen baskın]{.idx} matrislerdir (@def:dls-diagonally-dominant).
 
@@ -68,7 +68,7 @@ Model problem kesin olarak köşegen baskın değildir. Dört iç komşusu olan 
 
 ## Gauss-Seidel yöntemi
 
-Jacobi turu bilgiyi boşa harcar. $x_i$ bilinmeyenine geldiğinde $x_1, \dots, x_{i - 1}$'in yeni değerlerini zaten hesaplamıştır, ama eski değerleri kullanır.
+Jacobi taraması bilgiyi boşa harcar. $x_i$ bilinmeyenine geldiğinde $x_1, \dots, x_{i - 1}$'in yeni değerlerini zaten hesaplamıştır, ama eski değerleri kullanır.
 
 ::: definition def:itm-gauss-seidel (Gauss-Seidel yöntemi)
 $A$'nın köşegeni sıfırdan farklı olsun. $M = D - L$, $N = U$ matris parçalanışının yinelemesine **Gauss-Seidel yöntemi** (Gauss-Seidel iteration) denir:
@@ -80,7 +80,7 @@ Matris biçiminde $(D - L) x_{k + 1} = U x_k + b$ olur, bu alt üçgen bir siste
 
 Örnek: yukarıdaki $3 \times 3$ sistemde Gauss-Seidel $x_1 = (0.75, 0.6875, 0.921875)$ ve $x_2 = (0.921875, 0.9609375, 0.990234375)$ verir. İki adım sonra hata yaklaşık $0.08$'dir, Jacobi'de ise $0.125$'tir.
 
-Karşı örnek: Gauss-Seidel simetrik bir yöntem değildir. Simetrik $A$ için $M = D - L$ simetrik değildir ve ters sırada yapılan bir tur başka bir sonuç verir. Bir ileri turu bir geri tur izlerse [simetrik Gauss-Seidel]{.idx} yöntemi elde edilir.
+Karşı örnek: Gauss-Seidel simetrik bir yöntem değildir. Simetrik $A$ için $M = D - L$ simetrik değildir ve ters sırada yapılan bir tarama başka bir sonuç verir. Bir ileri taramayı bir geri tarama izlerse [simetrik Gauss-Seidel]{.idx} yöntemi elde edilir.
 
 ::: proposition prop:itm-gauss-seidel-spd (Pozitif tanımlı matrisler için Gauss-Seidel yakınsar)
 $A$ gerçek simetrik pozitif tanımlıysa $\rho(G_{GS}) < 1$ olur ve Gauss-Seidel yöntemi her başlangıç için yakınsar.
@@ -122,7 +122,7 @@ yani $\lambda I - \lambda B_L - B_U$ matrisi $t (t I - G_J)$ ile benzerdir. Dola
 
 Düzey özelliğine sahip matrislere [tutarlı sıralı]{.idx} matrisler denir. Önce $i + j$ çift olan bütün noktaları numaralayan kırmızı-siyah sıralama da tutarlı sıralıdır ve sonuç onun için de geçerlidir.
 
-Küçük $h$ için $\cos \pi h \approx 1 - \frac{\pi^{2} h^{2}}{2}$ ve $\cos^{2} \pi h \approx 1 - \pi^{2} h^{2}$ olur. Bir Gauss-Seidel adımı iki Jacobi adımı değerindedir. @eq:itm-steps gereğince sekiz basamak için yaklaşık $3.7/h^{2}$ Jacobi adımı gerekir. $m = 16$, $h = 1/17$ için formül 1073 adım verir. Go kodu artığı $10^{8}$ kat azaltmak için 1064 Jacobi adımı ve 533 Gauss-Seidel adımı alır.
+Küçük $h$ için $\cos \pi h \approx 1 - \frac{\pi^{2} h^{2}}{2}$ ve $\cos^{2} \pi h \approx 1 - \pi^{2} h^{2}$ olur. Bir Gauss-Seidel adımı iki Jacobi adımı değerindedir. @eq:itm-steps gereğince sekiz basamak için yaklaşık $3.7/h^{2}$ Jacobi adımı gerekir. $m = 16$, $h = 1/17$ için formül 1073 adım verir. Go kodu artığı $10^{8}$'de birine indirmek için 1064 Jacobi adımı ve 533 Gauss-Seidel adımı alır.
 
 Yöntemler neden yavaştır? @fig:itm-smoothing, tek boyutlu problemde Jacobi'yi gösterir. Burada $G_J = I - \frac{h^{2}}{2} A_1$, $\sin k\pi x$ modunu $\cos k\pi h$ ile çarpar. Hızlı dalgalanmalar birkaç adımda söner. Hatanın $k = 1$ olan pürüzsüz kısmının çarpanı $\cos \pi h \approx 1 - \pi^{2} h^{2}/2$'dir ve bu kısım neredeyse hiç kıpırdamaz.
 
@@ -138,6 +138,6 @@ Jacobi bütün pürüzlü modları sönümlemez. @fig:itm-smoothing içinde $k$'
 
 ::: check chk:itm-jacobi-gs
 1. $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} x = \begin{pmatrix} 3 \\ 3 \end{pmatrix}$ için $x_0 = 0$ noktasından bir Jacobi adımı ve bir Gauss-Seidel adımı yapın.
-2. Jacobi turu neden paralel çalışabilir, satır satır sıralamadaki Gauss-Seidel turu neden çalışamaz?
+2. Jacobi taraması neden paralel çalışabilir, satır satır sıralamadaki Gauss-Seidel taraması neden çalışamaz?
 3. $h = 1/101$ olan model problem, sekiz basamak için yaklaşık kaç Gauss-Seidel adımı ister?
 :::

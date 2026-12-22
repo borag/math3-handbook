@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Apsisleri birbirinden farklı $n + 1$ noktadan derecesi en çok $n$ olan tek bir polinom geçer. Noktalar düzgün bir fonksiyonun grafiği üzerindeyse, $n$ büyüdükçe bu polinomun fonksiyona yaklaşmasını bekleriz. @fig:itp-opening içindeki resim, bu beklentinin kötü biçimde boşa çıkabileceğini ve sonucu noktaların seçiminin belirlediğini gösterir.
+Apsisleri birbirinden farklı $n + 1$ noktadan derecesi en çok $n$ olan tek bir polinom geçer. Noktalar pürüzsüz bir fonksiyonun grafiği üzerindeyse, $n$ büyüdükçe bu polinomun fonksiyona yaklaşmasını bekleriz. @fig:itp-opening içindeki resim, bu beklentinin kötü biçimde boşa çıkabileceğini ve sonucu noktaların seçiminin belirlediğini gösterir.
 
 ::: figure fig:itp-opening {fig=c1-itp-opening width=0.95}
 Runge fonksiyonu $f(x) = 1/(1 + 25 x^2)$ (vurgulu) ve $[-1, 1]$ üzerinde 10. dereceden interpolasyon polinomu (siyah). Solda: eşit aralıklı 11 noktada polinom, $f$ değerinin $0.06$'nın altında kaldığı uçlara yakın yerlerde $1.96$'ya kadar sallanır. Sağda: uçlara doğru sıklaşan 11 Chebyshev noktasında en büyük hata $0.13$'tür.
@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bölünmüş farkları hesaplamak ve bunları türevlerle ilişkilendirmek;
 - interpolasyon hatasını $n + 1$. mertebeden türev ve düğüm polinomu ile sınırlamak;
 - Runge olayını Lebesgue sabiti ile açıklamak ve onu önleyen noktaları seçmek;
-- bir Hermite interpolasyonu ile doğal ya da kenetli bir kübik spline kurmak ve doğal spline'ın en küçük eğriliğini ifade etmek.
+- bir Hermite interpolasyon polinomu ile doğal ya da kenetli bir kübik spline kurmak ve doğal spline'ın en küçük eğriliğini ifade etmek.
 
 ## Ön koşullar
 

@@ -28,7 +28,7 @@ Karşı örnek: $M = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ ile $A = M - 
 
 ::: theorem thm:itm-splitting-converges (Bir parçalanışın yakınsaması)
 $A = M - N$, tersinir bir matrisin parçalanışı ve $G = M^{-1} N$ olsun. @eq:itm-splitting yinelemesinin her $b$ ve her $x_0$ başlangıcı için $x^{*} = A^{-1} b$ çözümüne yakınsaması ancak ve ancak $\rho(G) < 1$ ise gerçekleşir. Bu durumda her $\varepsilon > 0$ için öyle bir $C$ sabiti vardır ki
-$$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad \text{her } k . $$
+$$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad \text{şu değerlerin her biri için: } k . $$
 :::
 
 ::: proof
@@ -54,7 +54,7 @@ Basit bir yineleme için $1 - \rho$ aralığı $1/\kappa$ mertebesindedir ve mod
 ::: pitfall pit:itm-transient
 Spektral yarıçap yalnızca uzun vadeyi anlatır. $\rho(G) < 1$ olan bir matris, hata küçülmeden önce onu birçok adım boyunca büyütebilir. Şu matris için
 $$ G = \begin{pmatrix} 0.5 & 10 \\ 0 & 0.5 \end{pmatrix} , \qquad G^{k} = \begin{pmatrix} 0.5^{k} & 20 k \, 0.5^{k} \\ 0 & 0.5^{k} \end{pmatrix} , $$
-$\rho(G) = 0.5$'tir, ama $\lVert G \rVert_\infty = 10.5$'tir ve $\lVert G^{k} \rVert_\infty$, $k \le 7$ için 1'in üstünde kalır. $e_0 = (0, 1)$ başlangıcı $e_1 = (10, 0.5)$ verir; hata on kat büyür. Bu, $G$ normal olmaktan uzak olduğunda olur. $G$ simetrikse ya da iyi koşullu bir taban değişimiyle simetrik bir matrise benzerse, her $k$ için $\lVert G^{k} \rVert_2$, $\rho(G)^{k}$'ya yakındır.
+$\rho(G) = 0.5$'tir, ama $\lVert G \rVert_\infty = 10.5$'tir ve $\lVert G^{k} \rVert_\infty$, $k \le 7$ için 1'in üstünde kalır. $e_0 = (0, 1)$ başlangıcı $e_1 = (10, 0.5)$ verir; hata on katına çıkar. Bu, $G$ normal olmaktan uzak olduğunda olur. $G$ simetrikse ya da iyi koşullu bir taban değişimiyle simetrik bir matrise benzerse, her $k$ için $\lVert G^{k} \rVert_2$, $\rho(G)^{k}$'ya yakındır.
 :::
 
 ::: check chk:itm-splitting

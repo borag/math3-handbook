@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gauss kuralları en yüksek dereceye sahiptir ama düğümlerinin hesaplanması gerekir ve $n$ düğümlü kural ile $2n$ düğümlü kural hiçbir değeri paylaşmaz. Bölüm 4, $x_j = \cos(j\pi/n)$ Chebyshev noktalarındaki interpolasyonun en iyi yaklaşıma yakın olduğunu gösterdi. Bölüm 5 ise interpolasyon polinomunun Chebyshev katsayılarını tek bir FFT ile hesapladı. Bu polinomun integralini almak, açık düğümleri, pozitif ağırlıkları ve hızlı bir algoritması olan bir kural verir. Çoğu integrandda bu kural Gauss kuralı kadar doğrudur.
+Gauss kuralları en yüksek dereceye sahiptir ama düğümlerinin hesaplanması gerekir ve $n$ düğümlü kural ile $2n$ düğümlü kural hiçbir değeri paylaşmaz. Bölüm 4, $x_j = \cos(j\pi/n)$ Chebyshev noktalarındaki interpolasyonun en iyi yaklaşıma yakın olduğunu gösterdi. Bölüm 5 ise interpolasyon polinomunun Chebyshev katsayılarını tek bir FFT ile hesapladı. Bu polinomun integralini almak, açık düğümleri, pozitif ağırlıkları ve hızlı bir algoritması olan bir kural verir. Çoğu integrandda bu kural yaklaşık olarak Gauss kuralı kadar doğrudur.
 
 ## Kural
 

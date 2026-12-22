@@ -100,14 +100,14 @@ $A = (1 - a) I + a J$, burada $J$ birlerden oluşan matristir ve özdeğerleri 3
 
 ::: solution exr:itm-jacobi-digits
 1. Jacobi: $13.8 / (1 - \cos(\pi/100)) \approx 28\,000$ adım. Gauss-Seidel: yaklaşık $14\,000$. En iyi SOR: yaklaşık $220$.
-2. $\kappa \approx 4052$, bu yüzden $\frac{1}{2} \sqrt{4052} \ln(2 \cdot 10^{6}) \approx 462$ adım. Gözlenen sayı yaklaşık üç kat daha küçüktür.
-3. $n = 9801$ için: Jacobi yaklaşık $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, eşlenik gradyan yöntemi sınıra göre $7 \cdot 10^{7}$, gözlenen sayıyla yaklaşık $2.5 \cdot 10^{7}$. SOR ve eşlenik gradyan yöntemi Gauss-Seidel'den yaklaşık 50 kat ucuzdur.
+2. $\kappa \approx 4052$, bu yüzden $\frac{1}{2} \sqrt{4052} \ln(2 \cdot 10^{6}) \approx 462$ adım. Gözlenen sayı bunun yaklaşık üçte biridir.
+3. $n = 9801$ için: Jacobi yaklaşık $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, eşlenik gradyan yöntemi sınıra göre $7 \cdot 10^{7}$, gözlenen sayıyla yaklaşık $2.5 \cdot 10^{7}$. SOR ve eşlenik gradyan yönteminin maliyeti Gauss-Seidel'inkinin yaklaşık ellide biridir.
 :::
 
 ::: solution exr:itm-cg-monotone
 1. $x_{k + 1}$, $x_k$'yı içeren $\mathcal{K}_{k + 1}$ üzerinde A-normundaki hatayı en küçük yapar. Bu yüzden $\lVert e_{k + 1} \rVert_A \le \lVert e_k \rVert_A$.
 2. $r_0 = p_0 = (1, 0.1)$, $r_0^{\mathsf T} r_0 = 1.01$ ve $p_0^{\mathsf T} A p_0 = 2$, bu yüzden $\alpha_0 = 0.505$ ve $r_1 = (0.495, -4.95)$. Sonra $\lVert r_1 \rVert_2 / \lVert r_0 \rVert_2 \approx 4.975 / 1.005 \approx 4.95$. $e_0 = x^{*} = (1, 0.001)$ ve $e_1 = (0.495, -0.0495)$ ile $\lVert e_0 \rVert_A^{2} = 1.0001$ ve $\lVert e_1 \rVert_A^{2} = 0.49$, yani A-normundaki hata $0.70$ çarpanıyla düşer.
-3. Hata düşerken artık büyüyebilir. Artık üzerindeki bir test yöntemin gerekenden uzun çalışmasına yol açabilir ve birkaç adım boyunca yükselen bir artık başarısızlık işareti değildir.
+3. Hata düşerken artığın normu büyüyebilir. Artık üzerindeki bir test, yöntemin gerekenden uzun çalışmasına yol açabilir ve birkaç adım boyunca yükselen bir artık başarısızlık işareti değildir.
 :::
 
 ::: hint exr:itm-gs-dominant
@@ -131,7 +131,7 @@ $L = \begin{pmatrix} 0 & 0 \\ a & 0 \end{pmatrix}$ ve $U = \begin{pmatrix} 0 & a
 :::
 
 ::: hint exr:itm-cg-cluster
-Metindeki polinomu kullanın ve iki çarpanının her birini $[a, b]$ üzerinde ve aykırı noktalarda sınırlayın.
+Metindeki polinomu kullanın ve iki çarpanının her birini $[a, b]$ üzerinde ve aykırı değerlerde sınırlayın.
 :::
 
 ::: solution exr:itm-cg-cluster
@@ -151,7 +151,7 @@ Satır satır sıralamada $I \otimes A_1$ her ızgara satırının içinde etki 
 :::
 
 ::: solution exr:itm-counts
-1. Bir çalıştırmada $m = 16, 32, 64$ için adım sayıları şöyle çıktı, parantez içinde tahminle. Jacobi: 1064, 4020 ve 15 599 (1073, 4059 ve 15 765). Gauss-Seidel: 533, 2011 ve 7801 (536, 2029 ve 7882). SOR: 64, 124 ve 248 (50, 97 ve 190). Eşlenik gradyan: 28, 59 ve 119 (sınır 103, 200 ve 395). SOR, Jordan bloğu yüzünden tahminden yavaştır (@pit:itm-sor-count) ve eşlenik gradyan yöntemi sınırı üç dört kat geçer.
+1. Bir çalıştırmada $m = 16, 32, 64$ için adım sayıları şöyle çıktı, parantez içinde tahminle. Jacobi: 1064, 4020 ve 15 599 (1073, 4059 ve 15 765). Gauss-Seidel: 533, 2011 ve 7801 (536, 2029 ve 7882). SOR: 64, 124 ve 248 (50, 97 ve 190). Eşlenik gradyan: 28, 59 ve 119 (sınır 103, 200 ve 395). SOR, Jordan bloğu yüzünden tahminden yavaştır (@pit:itm-sor-count) ve eşlenik gradyan yöntemi sınırın verdiği adım sayısının yalnızca üçte biri ile dörtte biri arasında adım ister.
 2. $m = 32$ için: $\omega_{\mathrm{opt}} - 0.05$ ile 219 adım, $\omega_{\mathrm{opt}} + 0.05$ ile 160 adım; $\omega_{\mathrm{opt}}$ ile 124 adım. $m = 64$ için: 545 ve 500 adım; $\omega_{\mathrm{opt}}$ ile 248 adım. Çok küçük bir değer daha pahalıdır, çünkü @fig:itm-sor-omega içindeki eğri solda daha diktir.
 3. $m = 32$ ile $m = 64$ arasında: Jacobi ve Gauss-Seidel için $\alpha \approx 1.96$, SOR için $\alpha \approx 1.0$, eşlenik gradyan yöntemi için $\alpha \approx 1.01$.
 :::

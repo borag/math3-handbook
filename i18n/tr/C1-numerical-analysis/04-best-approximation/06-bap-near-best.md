@@ -1,20 +1,20 @@
 ---
-title: Pratikte yakın en iyi yaklaşım
+title: Pratikte en iyiye yakın yaklaşım
 source: content/C1-numerical-analysis/04-best-approximation/06-bap-near-best.md
 source_hash: "9a7d17a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Remez algoritması en iyi polinomu verir, ama doğrusal değildir ve her adımda yoğun bir sistemi çözer ve uç noktaları arar. Chebyshev noktalarında interpolasyon ise tek bir toplama ya da tek bir FFT'ye mal olur. Ucuz yöntem ne kadar doğruluk kaybeder? @fig:bap-near-best içindeki resim iki fonksiyon için yanıt verir: neredeyse hiç.
+Remez algoritması en iyi polinomu verir, ama doğrusal değildir ve her adımda yoğun bir sistemi çözer ve ekstrem noktaları arar. Chebyshev noktalarında interpolasyon ise tek bir toplama ya da tek bir FFT'ye mal olur. Ucuz yöntem ne kadar doğruluk kaybeder? @fig:bap-near-best içindeki resim iki fonksiyon için yanıt verir: neredeyse hiç.
 
 ::: figure fig:bap-near-best {fig=c1-bap-near-best width=0.95}
-En iyi hata $E_n(f)$ (noktalar) ve Chebyshev noktalarındaki interpolasyon polinomunun en büyük hatası (içi boş noktalar, birleştirilmiş), 10'un kuvvetleriyle ölçeklenmiş eksende. Fonksiyonlar $n = 1, \dots, 12$ için $e^{x}$ (siyah) ve $40$'a kadar çift $n$ için Runge fonksiyonudur (vurgulu). Her iki durumda da iki hata yaklaşık 2 kat ya da daha az farklıdır.
+En iyi hata $E_n(f)$ (noktalar) ve Chebyshev noktalarındaki interpolasyon polinomunun en büyük hatası (içi boş noktalar, birleştirilmiş), 10'un kuvvetleriyle ölçeklenmiş eksende. Fonksiyonlar $n = 1, \dots, 12$ için $e^{x}$ (siyah) ve $40$'a kadar çift $n$ için Runge fonksiyonudur (vurgulu). Her iki durumda da iki hatanın oranı yaklaşık 2 ya da daha azdır.
 :::
 
-## Yakın en iyi sınır
+## En iyiye yakınlık sınırı
 
-::: proposition prop:bap-near-best (Chebyshev interpolasyonu yakın en iyidir)
+::: proposition prop:bap-near-best (Chebyshev interpolasyonu en iyiye yakındır)
 $p_n$, $f \in C[-1, 1]$ fonksiyonunu $\cos(j\pi/n)$, $j = 0, \dots, n$ Chebyshev noktalarında interpole etsin. O zaman şu eşitsizlik geçerlidir:
 $$ \lVert f - p_n \rVert_\infty \le \Bigl( 2 + \frac{2}{\pi} \log(n + 1) \Bigr) E_n(f) . $$ {#eq:bap-near-best}
 :::
@@ -42,7 +42,7 @@ Oran 2'ye yakınsar. Nedeni @thm:bap-analytic-decay ispatındadır. Katsayılar 
 
 @thm:bap-analytic-decay, derece için bir kurala dönüşür. $f$, $E_\rho$ içinde analitikse $p_n$'nin hatası yaklaşık $\rho^{-n}$ olur. Bu yüzden $\varepsilon$ bağıl doğruluğu için gereken derece şudur:
 $$ n \approx \frac{\log(1/\varepsilon)}{\log \rho} . $$ {#eq:bap-degree}
-Runge fonksiyonu ve $\varepsilon = 10^{-16}$ için bu $n \approx 185$ verir ve hatası $10^{-15}$'in altında olan ilk interpolasyon polinomu 182. derecedir. $e^{x}$ için 14. dereceden interpolasyon polinomunun hatası şimdiden $8.9 \cdot 10^{-16}$'dır. $\lvert x \rvert$ için hata $1/n$ gibi azalır ve 16 basamak yaklaşık $10^{15}$ nokta ister. Bu tür fonksiyonlar kötü noktadan bölünür ve her parça düzgündür.
+Runge fonksiyonu ve $\varepsilon = 10^{-16}$ için bu $n \approx 185$ verir ve hatası $10^{-15}$'in altında olan ilk interpolasyon polinomunun derecesi 182'dir. $e^{x}$ için 14. dereceden interpolasyon polinomunun hatası şimdiden $8.9 \cdot 10^{-16}$'dır. $\lvert x \rvert$ için hata $1/n$ gibi azalır ve 16 basamak yaklaşık $10^{15}$ nokta ister. Bu tür fonksiyonlar kötü noktadan bölünür ve her parça pürüzsüzdür.
 
 ## Chebyshev interpolasyon polinomlarıyla hesap
 
@@ -62,10 +62,10 @@ return c[0] + x*b1 - b2
 
 *Kökler.* $f$ fonksiyonunun $[-1, 1]$ içindeki gerçek sıfırları, $p_n$ fonksiyonunun sıfırlarıyla yaklaşık olarak bulunur. Bunlar, $c_k$ katsayılarından kurulan $n \times n$ boyutlu bir matrisin, yani “meslektaş matrisi”nin (colleague matrix) $[-1, 1]$ içindeki özdeğerleridir. Özdeğerleri Bölüm 9 hesaplar.
 
-*Remez ve interpolasyon.* Remez algoritması, yoğun sistem için her adımda $O(n^3)$ işleme ve uç noktaların aranması için daha fazlasına mal olur. İnterpolasyon polinomu ise Bölüm 5'teki FFT ile $O(n \log n)$ işleme mal olur. En iyi yaklaşım, bir polinom bir kez hesaplanıp milyarlarca kez değerlendirildiğinde maliyetine değer. Bir bilgisayarın matematik kütüphanesi bir örnektir: orada hata üzerindeki düzgün sınır belirtimin parçasıdır. Fonksiyonlarla hesap yapmak için interpolasyon polinomu daha iyi bir araçtır.
+*Remez ve interpolasyon.* Remez algoritması, yoğun sistem için her adımda $O(n^3)$ işleme ve ekstrem noktaların aranması için daha fazlasına mal olur. İnterpolasyon polinomu ise Bölüm 5'teki FFT ile $O(n \log n)$ işleme mal olur. En iyi yaklaşım, bir polinom bir kez hesaplanıp milyarlarca kez değerlendirildiğinde maliyetine değer. Bir bilgisayarın matematik kütüphanesi bir örnektir: orada hata üzerindeki düzgün sınır belirtimin parçasıdır. Fonksiyonlarla hesap yapmak için interpolasyon polinomu daha iyi bir araçtır.
 
 ::: pitfall pit:bap-near-best-factor
-“Yakın en iyi”, $E_n(f)$'ye göre bir ifadedir, küçük hataların güvencesi değildir. $\lvert x \rvert$ için hem $E_n$ hem de interpolasyon polinomunun hatası $1/n$ gibi azalır. Önce $E_n(f)$ değerinin büyüklüğünü $c_k$ katsayılarının azalışından kestirin ve $n$'yi bundan seçin.
+“En iyiye yakın”, $E_n(f)$'ye göre bir ifadedir, küçük hataların güvencesi değildir. $\lvert x \rvert$ için hem $E_n$ hem de interpolasyon polinomunun hatası $1/n$ gibi azalır. Önce $E_n(f)$ değerinin büyüklüğünü $c_k$ katsayılarının azalışından kestirin ve $n$'yi bundan seçin.
 :::
 
 ::: check chk:bap-near-best

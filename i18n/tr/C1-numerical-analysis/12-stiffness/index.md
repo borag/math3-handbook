@@ -11,7 +11,7 @@ $$ y' = -\lambda \, (y - \cos t) - \sin t , \qquad y(0) = 1 , $$ {#eq:stf-openin
 denkleminin çözümü aynıdır: $y = \cos t$. Bu denklemi $[0, 10]$ aralığında, Bölüm 10'daki Dormand-Prince çifti ile bu bölümdeki 5. mertebeden Radau IIA yöntemiyle çözün. İkisinde de adım uzunluğu kontrolünü $10^{-6}$ toleransıyla kullanın. Adım sayıları @fig:stf-opening içindeki resimdedir. $\lambda = 1$ için açık çift 36 adım gerektirir. $\lambda = 10^{4}$ için çözüm aynı pürüzsüz eğri olduğu hâlde 30217 adım gerektirir. Kapalı yöntem ise beş $\lambda$ değerinin hepsi için 8 ile 22 arasında adım gerektirir.
 
 ::: figure fig:stf-opening {fig=c1-stf-opening width=0.8}
-@eq:stf-opening denklemi için $10^{-6}$ toleransında $[0, 10]$ aralığındaki kabul edilen adımların sayısı, $\lambda$'ya karşı, logaritmik ölçeklerle. Dormand-Prince çifti (vurgu rengi) 36, 143, 609, 3258 ve 30217 adım gerektirir; büyük $\lambda$ için bu yaklaşık $3 \lambda$ eder. 5. mertebeden Radau IIA yöntemi (siyah) 15, 22, 17, 11 ve 8 adım gerektirir. İkisi de $\cos 10$ değerinden en çok $2 \cdot 10^{-6}$ farkla biter.
+@eq:stf-opening denklemi için $10^{-6}$ toleransında $[0, 10]$ aralığındaki kabul edilen adımların sayısı, $\lambda$'ya karşı, logaritmik ölçeklerle. Dormand-Prince çifti (vurgulu) 36, 143, 609, 3258 ve 30217 adım gerektirir; büyük $\lambda$ için bu yaklaşık $3 \lambda$ eder. 5. mertebeden Radau IIA yöntemi (siyah) 15, 22, 17, 11 ve 8 adım gerektirir. İkisi de $\cos 10$ değerinden en çok $2 \cdot 10^{-6}$ farkla biter.
 :::
 
 Açık yöntem küçük adımları doğruluk için atmaz; onları, daha büyük bir adım yöntemi kararsız yaptığı için atar. $-\lambda y$ terimi yakındaki her çözümü $\lambda$ hızıyla $\cos t$ çözümüne çeker. Açık bir yöntem bu çekimi ancak $h \lambda$ küçükken doğru izler. Böyle hızlı sönen bileşenleri olan problemlere katı problemler denir. Bunlar kimyasal kinetikten, devrelerden ve ısı denkleminin uzayda ayrıklaştırılmasından gelir ve uygulamalarda yaygındır.
@@ -30,7 +30,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir yöntemin A-kararlı, L-kararlı ya da A($\alpha$)-kararlı olup olmadığına karar vermek;
 - açık Runge-Kutta yöntemlerinin A-kararlı olmadığını ve A-kararlı doğrusal çok adımlı yöntemlerin mertebesinin en çok 2 olduğunu ispatlamak;
 - kolokasyon yöntemleri kurmak ve bunların doğrusal problemlerdeki kararlılık fonksiyonlarını ve mertebelerini bulmak;
-- katı bir sistemi basitleştirilmiş Newton yinelemeleriyle kapalı bir Runge-Kutta yöntemiyle çözmek ve kapalı Runge-Kutta ile BDF kodları arasında seçim yapmak.
+- katı bir sistemi, basitleştirilmiş Newton yinelemeleri kullanan kapalı bir Runge-Kutta yöntemiyle çözmek ve kapalı Runge-Kutta ile BDF kodları arasında seçim yapmak.
 
 ## Ön koşullar
 

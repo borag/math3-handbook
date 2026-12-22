@@ -35,11 +35,11 @@ reviewed_by: ""
 ::: answer chk:lmm-equivalence
 1. Yakınsama tanımı yalnızca $h \to 0$ iken kesin değerlere yakınsayan başlangıç değerleriyle ilgilidir. $x_n$ değerleri 0'a yakınsamaz, ama $\sqrt{h} \, x_n$ değerleri yakınsar. $x_n$'nin $n = (T - t_0)/h$ cinsinden büyümesi yine de $1/\sqrt{h}$'den hızlıdır, bu yüzden hata 0'a yakınsamaz.
 2. Sıfır kararlılık, $\lVert A \rVert \le 1$ olan normu verir, böylece eski hataların yayılması sınırlı kalır. Tutarlılık, @eq:lmm-tau-small gereğince $\tau_{n + k} = o(h)$ olan yerel hataları verir, bu yüzden bunların bütün adımlar üzerindeki toplamı 0'a yakınsar.
-3. Hata $O(h^{3})$'tür, dolayısıyla 8 çarpanıyla azalarak yaklaşık $10^{-6}$ olur.
+3. Hata $O(h^{3})$'tür, dolayısıyla 8'e bölünür ve yaklaşık $10^{-6}$ olur.
 :::
 
 ::: answer chk:lmm-first-barrier
-1. Açık yöntemin mertebesi en çok 3, kapalı yöntemin mertebesi en çok 4'tür, çünkü 3 tektir.
+1. Açık yöntemin mertebesi en çok 3, kapalı yöntemin mertebesi en çok 4'tür, çünkü 3 tek sayıdır.
 2. 2 adımlı Adams-Moulton yönteminde $\rho(\zeta) = \zeta^{2} - \zeta$ olduğundan $a = 0$. O zaman $\beta = (-\frac{1}{12}, \frac{2}{3}, \frac{5}{12})$ bulunur, bunlar AM3'ün katsayılarıdır.
 3. Hayır. $k = 3$ için engel $k + 1 = 4$'tür.
 :::
@@ -77,7 +77,7 @@ Burada $\alpha = (-1, 0, 1)$ ve $\beta = (0, 2, 0)$. O zaman $C_0 = 0$, $C_1 = 2
 :::
 
 ::: solution exr:lmm-error-constants
-AB2'de $C_3 = \frac{5}{12}$ (@chk:lmm-general) ve $\sigma(1) = 1$. AM2'de $\alpha = (-1, 1)$ ve $\beta = (\frac{1}{2}, \frac{1}{2})$, dolayısıyla $C_3 = \frac{1}{6} - \frac{1}{2} \cdot \frac{1}{2} = -\frac{1}{12}$ ve $\sigma(1) = 1$. Yerel hataların baş terimleri $\frac{5}{12} h^{3} y'''$ ve $-\frac{1}{12} h^{3} y'''$'tür. Aynı problemde global hata, baştaki mertebede, yerel hatanın baş teriminin doğrusal bir fonksiyonudur. Bu yüzden iki global hata $-5$ çarpanıyla farklıdır ve logaritmik ölçekte mertebe 2 doğruları, aralarında 5 çarpanı olacak biçimde paraleldir.
+AB2'de $C_3 = \frac{5}{12}$ (@chk:lmm-general) ve $\sigma(1) = 1$. AM2'de $\alpha = (-1, 1)$ ve $\beta = (\frac{1}{2}, \frac{1}{2})$, dolayısıyla $C_3 = \frac{1}{6} - \frac{1}{2} \cdot \frac{1}{2} = -\frac{1}{12}$ ve $\sigma(1) = 1$. Yerel hataların baş terimleri $\frac{5}{12} h^{3} y'''$ ve $-\frac{1}{12} h^{3} y'''$'tür. Aynı problemde global hata, baş terim düzeyinde, yerel hatanın baş teriminin doğrusal bir fonksiyonudur. Bu yüzden AB2'nin global hatası AM2'ninkinin yaklaşık $-5$ katıdır ve logaritmik ölçekte mertebe 2 doğruları, aralarında 5 çarpanı olacak biçimde paraleldir.
 :::
 
 ::: solution exr:lmm-double-root
@@ -103,15 +103,15 @@ $$ y_{n + 3} - \tfrac{18}{11} y_{n + 2} + \tfrac{9}{11} y_{n + 1} - \tfrac{2}{11
 2. $\alpha_k = 1$ iken $C_0 = \dots = C_p = 0$ koşulları, her iki durumda da kare bir doğrusal sistemdir. Onu `big.Rat` ile çözün. Mertebesi 6 olan kapalı 3 adımlı yöntem şudur:
 $$ \alpha = (-1, -\tfrac{27}{11}, \tfrac{27}{11}, 1) , \qquad \beta = \tfrac{1}{11} (3, 27, 27, 3) , $$
 bunun için $C_7 = -\frac{3}{1540}$'tür; $\rho$'nun kökleri $1$, $-0.319$ ve $-3.136$'dır. Mertebesi 7 olan açık 4 adımlı yöntem $\alpha = (-\frac{47}{3}, -64, 36, \frac{128}{3}, 1)$, $\beta = (4, 48, 72, 16, 0)$ yöntemidir ve $C_8 = \frac{1}{70}$'tir; $\rho$'nun kökleri $1$, $-0.224$, $-1.674$ ve $-41.77$'dir. `RootCondition` ikisi için de, engelin gerektirdiği gibi, false döndürür.
-3. `AdamsMoulton(5)` 4 adımlıdır, mertebesi 5'tir ve hata sabiti $-\frac{3}{160}$'tır; $k = 4$ için engel 6'dır. `BDF(4)` mertebe 4'e ve $-\frac{1}{5}$ hata sabitine sahiptir, $\rho$'nun kökleri $1$, $0.381$ ve $0.269 \pm 0.492 i$ olup büyüklükleri $0.561$'dir. İkisi de sıfır kararlıdır ve engelin altındadır.
+3. `AdamsMoulton(5)` 4 adımlıdır, mertebesi 5'tir ve hata sabiti $-\frac{3}{160}$'tır; $k = 4$ için engel 6'dır. `BDF(4)` mertebe 4'e ve $-\frac{1}{5}$ hata sabitine sahiptir, $\rho$'nun kökleri $1$, $0.381$ ve büyüklüğü $0.561$ olan $0.269 \pm 0.492 i$'dir. İkisi de sıfır kararlıdır ve engelin altındadır.
 :::
 
 ::: hint exr:lmm-repeated-root
-$\zeta$, $m$ katlı bir kökse $\rho(\zeta) = \rho'(\zeta) = \dots = \rho^{(m - 1)}(\zeta) = 0$ olur. $(\zeta \frac{d}{d\zeta})^{l}$ operatörünü $\zeta^{n} \rho(\zeta) = \sum_j \alpha_j \zeta^{n + j}$ ifadesine uygulayın. Bağımsızlık için, $q_i$ polinomlarıyla kurulan $\sum_i q_i(n) \zeta_i^{n}$ birleşiminin bütün $n$ için yalnızca tüm $q_i = 0$ olduğunda sıfır olduğunu gösterin.
+$\zeta$, $m$ katlı bir kökse $\rho(\zeta) = \rho'(\zeta) = \dots = \rho^{(m - 1)}(\zeta) = 0$ olur. $(\zeta \frac{d}{d\zeta})^{l}$ operatörünü $\zeta^{n} \rho(\zeta) = \sum_j \alpha_j \zeta^{n + j}$ ifadesine uygulayın. Bağımsızlık için, $q_i$ polinomlarıyla kurulan $\sum_i q_i(n) \zeta_i^{n}$ bileşiminin bütün $n$ değerleri için sıfır olmasının yalnızca bütün $q_i = 0$ iken mümkün olduğunu gösterin.
 :::
 
 ::: hint exr:lmm-explicit-two
-@sec:lmm-first-barrier kısmındaki aileyi $\rho(\zeta) = (\zeta - 1)(\zeta - a)$ ile kullanın. Mertebe 3 için $\beta_2 = \frac{5 + a}{12} = 0$ gerekir, dolayısıyla $a = -5$ olur ve sonra $\beta_1 = 4$, $\beta_0 = 2$ bulunur. Her $a$ için $\beta_2 = 0$ iken $C_1 = C_2 = 0$ koşulları $\beta_0$ ve $\beta_1$'i belirler, yani mertebesi en az 2 olan bir açık yöntem vardır. Mertebesi yalnızca $a = -5$ için 3'tür ve kök koşulu $-1 \le a < 1$ ister.
+@sec:lmm-first-barrier kısmındaki aileyi $\rho(\zeta) = (\zeta - 1)(\zeta - a)$ ile kullanın. Mertebe 3 için $\beta_2 = \frac{5 + a}{12} = 0$ gerekir, dolayısıyla $a = -5$ olur ve sonra $\beta_1 = 4$, $\beta_0 = 2$ bulunur. Her $a$ için $\beta_2 = 0$ iken $C_1 = C_2 = 0$ koşulları $\beta_0$ ve $\beta_1$'i belirler, yani mertebesi en az 2 olan tek bir açık yöntem vardır. Mertebesi yalnızca $a = -5$ için 3'tür ve kök koşulu $-1 \le a < 1$ ister.
 :::
 
 ::: hint exr:lmm-wrong-equation
@@ -123,7 +123,7 @@ $y' = -y$ üzerinde yöntem $y_{n + 2} + 2h y_{n + 1} - y_n = 0$ olur, dolayıs�
 :::
 
 ::: hint exr:lmm-dahlquist
-Dahlquist'in makalesi uzundur. [@hairer1993, Kısım III.3] içindeki sürümü izleyin. Önce $r$'nin katsayılarının tek işaretli olduğunu gösterin. Sonra $\log \frac{1 + z}{1 - z} = 2 (z + z^{3}/3 + z^{5}/5 + \dots)$ ifadesinden $z / \log \frac{1 + z}{1 - z}$ serisini hesaplayın ve katsayılarının işaretlerini bunlar için bir integral formülüyle ispatlayın.
+Dahlquist'in makalesi uzundur. [@hairer1993, Kısım III.3] içindeki sürümü izleyin. Önce $r$'nin katsayılarının aynı işaretli olduğunu gösterin. Sonra $\log \frac{1 + z}{1 - z} = 2 (z + z^{3}/3 + z^{5}/5 + \dots)$ ifadesinden $z / \log \frac{1 + z}{1 - z}$ serisini hesaplayın ve katsayılarının işaretlerini bunlar için bir integral formülüyle ispatlayın.
 :::
 
 ::: hint exr:lmm-adams-history

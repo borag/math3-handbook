@@ -21,10 +21,10 @@ Doğrudan toplamda @thm:flp-recursive-sum, her çıktının hatasını yaklaşı
 Bu türden sınırlar karamsardır, çünkü yuvarlama hatalarının işaretleri rastgeledir ve kısmen birbirini götürür. @fig:tgi-rounding, rastgele karmaşık vektörler için bir dönüşümün ve ardından tersinin hatasını ölçer.
 
 ::: figure fig:tgi-rounding {fig=c1-tgi-rounding width=0.95}
-Uzunluğu $N$ olan rastgele bir karmaşık $x$ vektörü için, bir dönüşümün ve ardından tersinin $\lVert x' - x \rVert_2/\lVert x \rVert_2$ bağıl hatası, $u$ biriminde, 10'un kuvvetleri ölçeğinde. FFT'nin (vurgu rengi, $N = 4, \dots, 2^{16}$) hataları $0.8u$ ile $4.4u$ arasındadır ve $\log N$ gibi artar. Doğrudan toplam (siyah, $N$ en çok $2^{12}$) $N = 4096$'da $13.9u$'ya ulaşır ve $\sqrt{N}$ gibi artar.
+Uzunluğu $N$ olan rastgele bir karmaşık $x$ vektörü için, bir dönüşümün ve ardından tersinin $\lVert x' - x \rVert_2/\lVert x \rVert_2$ bağıl hatası, $u$ biriminde, 10'un kuvvetleri ölçeğinde. FFT'nin (vurgulu, $N = 4, \dots, 2^{16}$) hataları $0.8u$ ile $4.4u$ arasındadır ve $\log N$ gibi artar. Doğrudan toplam (siyah, $N$ en çok $2^{12}$) $N = 4096$'da $13.9u$'ya ulaşır ve $\sqrt{N}$ gibi artar.
 :::
 
-FFT'nin ölçülen hatası @eq:tgi-fft-error sınırının çok altındadır ve yaklaşık $\log_2 N$ kadar yavaş artar: $N = 64$'te $2.1u$, $N = 65\,536$'da $4.4u$ olur. Doğrudan toplam $\sqrt{N}$ gibi artar. Bu, rastgele yuvarlama hatalı $N$ terimli bir toplamın tipik artışıdır. $N = 4096$'da doğrudan toplam FFT'den şimdiden 4 kat kötüdür. Hız ve doğruluk birlikte gider.
+FFT'nin ölçülen hatası @eq:tgi-fft-error sınırının çok altındadır ve yaklaşık $\log_2 N$ kadar yavaş artar: $N = 64$'te $2.1u$, $N = 65\,536$'da $4.4u$ olur. Doğrudan toplam $\sqrt{N}$ gibi artar. Bu, rastgele yuvarlama hatalı $N$ terimli bir toplamın tipik artışıdır. $N = 4096$'da doğrudan toplamın hatası şimdiden FFT'nin hatasının 4 katıdır. Hız ve doğruluk birlikte gider.
 
 Sınır norm bazındadır. Bir karşı örnek, küçük elemanlar hakkında hiçbir şey söylemediğini gösterir. @fig:tgi-coefficients içinde $e^{\sin x}$ fonksiyonunun $k \ge 16$ için katsayıları kesin aritmetikte $10^{-18}$'in altındadır, ama hesaplanmış olanlar $10^{-16}$ civarında dağılır. Bunların bağıl hatası $\%100$ ya da daha fazladır. Oysa bütün vektörün hatası, en büyük elemanlarına göre ölçüldüğünde $u$'nun birkaç katıdır. Aynı biçimde @sec:tgi-spectral içindeki hesaplanmış spektral türev $10^{-14}$'ün altına inemez ve hata sonra $N$ ile yavaşça artar. @fig:tgi-spectral bunu gösterir.
 

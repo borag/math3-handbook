@@ -40,7 +40,7 @@ return z
 $y$'ye bağlı olmayan bir $f$ için adım $y_n + \frac{h}{6} (g(t_n) + 4 g(t_n + \frac{1}{2} h) + g(t_n + h))$ olur, yani $\int g$ için Simpson kuralıdır. Örnek: @fig:osm-stages içindeki resim, $y' = t - y^{2}$, $y(0) = 1$ için $h = 1$ ile atılan bir adımı gösterir. Eğimler $k_1 = -1$; $k_2 = f(\frac{1}{2}, 0.5) = 0.25$; $k_3 = f(\frac{1}{2}, 1.125) = -0.765625$; $k_4 = f(1, 0.234375) = 0.9450684$'tür. Ağırlıklı ortalamaları $-0.1810303$ eder, dolayısıyla $y_1 = 0.8189697$ bulunur, oysa $y(1) = 0.8333834$'tür. Bu kadar büyük bir adımla bile hata $0.014$'tür.
 
 ::: figure fig:osm-stages {fig=c1-osm-stages width=0.8}
-$y(0) = 1$ başlangıcıyla $y' = t - y^{2}$ için $h = 1$ ile klasik Runge-Kutta yönteminin bir adımı, yön alanı üzerinde. Eğimleri $k_1, \dots, k_4$ olan dört aşama noktası (kısa doğru parçaları) ve $y_0 = 1$'den ağırlıklı ortalama $(k_1 + 2 k_2 + 2 k_3 + k_4)/6$ boyunca $y_1 = 0.819$'a giden adım. Çözüm (vurgu rengi) $0.833$'e ulaşır.
+$y(0) = 1$ başlangıcıyla $y' = t - y^{2}$ için $h = 1$ ile klasik Runge-Kutta yönteminin bir adımı, yön alanı üzerinde. Eğimleri $k_1, \dots, k_4$ olan dört aşama noktası (kısa doğru parçaları) ve $y_0 = 1$'den ağırlıklı ortalama $(k_1 + 2 k_2 + 2 k_3 + k_4)/6$ boyunca $y_1 = 0.819$'a giden adım. Çözüm (vurgulu) $0.833$'e ulaşır.
 :::
 
 Herhangi bir açık tablo için yazılan bir program, aşama değerlerini satır satır hesaplar.

@@ -83,7 +83,7 @@ steps, since = steps+1, since+1
 @fig:evc-qr içindeki (b) resminde bu döngü $B$ üzerinde çalıştırılır. Her alt köşegen elemanı, etkin bloğun sonuncusu olana kadar bekler, sonra iki ya da üç adımda $10^{-12}$'nin altına düşer. Bütün çalışma beş özdeğer için 9 adım tutar.
 
 ::: figure fig:evc-qr {fig=c1-evc-qr width=0.95}
-Üç köşegenli $B$ matrisi için QR yinelemelerinin $\lvert h_{j + 1, j} \rvert$ alt köşegen elemanları. (a) Kaydırma olmadan her biri $\lambda_{j + 1} / \lambda_j$ hızıyla küçülür; vurgu renkli çizgi $j = 4$ içindir ve hızı $0.14$'tür. (b) Wilkinson kaydırması ve deflasyonla beş özdeğerin hepsi 9 adımda bulunur.
+Üç köşegenli $B$ matrisi için QR yinelemelerinin $\lvert h_{j + 1, j} \rvert$ alt köşegen elemanları. (a) Kaydırma olmadan her biri $\lambda_{j + 1} / \lambda_j$ hızıyla küçülür; vurgulu çizgi $j = 4$ içindir ve hızı $0.14$'tür. (b) Wilkinson kaydırması ve deflasyonla beş özdeğerin hepsi 9 adımda bulunur.
 :::
 
 Gerçek ve simetrik olmayan bir matrisin karmaşık özdeğerleri olabilir ve o zaman Wilkinson kaydırması karmaşıktır. `Eig` karmaşık aritmetikte çalışır. Francis ise $s$ ve $\bar s$ kaydırmalı iki adımı gerçek aritmetikte tek adımda birleştirir ve bunu Hessenberg matrisine örtük olarak uygular [@francis1962]. Bu çift kaydırma, LAPACK'taki yöntemin temelidir (@exr:nla-francis). Bu yöntemle yoğun bir $n \times n$ matrisin bütün özdeğerleri yaklaşık $10 n^{3}$ flop, özvektörleri de yaklaşık $15 n^{3}$ flop daha tutar [@golubvanloan2013, Kısım 7.5].

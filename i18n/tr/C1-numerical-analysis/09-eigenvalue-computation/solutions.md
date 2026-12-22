@@ -131,7 +131,7 @@ reviewed_by: ""
 :::
 
 ::: hint exr:evc-francis
-$(H - sI)(H - \bar s I) = H^{2} - 2 \operatorname{Re}(s) H + \lvert s \rvert^{2} I$ çarpımı gerçektir ve ilk sütununda yalnızca üç sıfırdan farklı eleman vardır. $Q^{\mathsf T} H Q$ indirgenemez Hessenberg olan bir ortogonal $Q$'nun ilk sütunuyla belirlendiği sonucunu arayın; bu sonuca şimdi örtük Q teoremi denir.
+$(H - sI)(H - \bar s I) = H^{2} - 2 \operatorname{Re}(s) H + \lvert s \rvert^{2} I$ çarpımı gerçektir ve ilk sütununda yalnızca üç sıfırdan farklı eleman vardır. $Q^{\mathsf T} H Q$ indirgenmemiş Hessenberg olan bir ortogonal $Q$'nun ilk sütunuyla belirlendiği sonucunu arayın; bu sonuca şimdi örtük Q teoremi denir.
 :::
 
 ::: hint exr:evc-mises
@@ -141,5 +141,5 @@ Makale doğrusal denklem sistemlerini ve özdeğerleri birlikte ele alır. Vekt�
 ::: solution exr:evc-roots-compute
 1. Yirmi kökün hepsinin birim çembere uzaklığı $10^{-13}$'ten azdır. Bu kökler iyi koşulludur: $p'(r) = 20 r^{19}$ her kökte 20 büyüklüğündedir.
 2. Go testi gerçek kısımlarda yaklaşık $0.33$'e kadar hatalar bulur. NumPy üzerinden LAPACK, yaklaşık $0.04$'e kadar hatalar bulur.
-3. Bölüm 1, 16 kökünün $x^{19}$ katsayısına göre koşul sayısının $3.2 \cdot 10^{10}$ olduğunu ve katsayıları çift duyarlığa yuvarlamanın 14 kökünü zaten $14.00055$'e kaydırdığını gösterir. Geriye doğru kararlı bir yöntem her katsayıda birkaç birim yuvarlama kadar hata yapar ve bu etkilerin toplamı orta kökleri bulunan büyüklüğe varan miktarlarda kaydırır. İki program arasındaki fark, dengeleme ve kaydırmaların ayrıntılarından gelir. Hataya `Roots` değil problem neden olur: $x^{20} - 1$ aynı kodla tam doğrulukla çözülür.
+3. Bölüm 1, 16'ya eşit olan kökün $x^{19}$ katsayısına göre koşul sayısının $3.2 \cdot 10^{10}$ olduğunu ve katsayıları çift duyarlığa yuvarlamanın 14'e eşit olan kökü zaten $14.00055$'e kaydırdığını gösterir. Geriye doğru kararlı bir yöntem her katsayıda birkaç birim yuvarlama kadar hata yapar ve bu etkilerin toplamı orta kökleri bulunan büyüklüğe varan miktarlarda kaydırır. İki program arasındaki fark, dengeleme ve kaydırmaların ayrıntılarından gelir. Hataya `Roots` değil problem neden olur: $x^{20} - 1$ aynı kodla tam doğrulukla çözülür.
 :::

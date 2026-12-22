@@ -14,7 +14,7 @@ Go örneği, Runge fonksiyonu $f(x) = 1/(1 + 25 x^2)$ için $[-1, 1]$ aralığı
 40  1.046e+05  3.399e-04  4.692e+09  3.3105
 ```
 
-$f$ bütün gerçek doğru üzerinde analitik olduğu hâlde, eşit aralıklı düğümlerde hata sınırsız büyür. Aralığın uçlarına yakın bu ıraksama **Runge olayı** (Runge phenomenon) diye bilinir [@runge1901]. @eq:itp-error hata formülü nedenin bir kısmını gösterir: $f$'nin türevleri $(n + 1)! \, 5^{n + 1}$ gibi büyür ve uç aralıklarda $\lvert \ell \rvert$ büyüktür. Diğer kısım şudur: eşit aralıklı interpolasyon, verisindeki her hatayı büyütür. Bu hatalara en iyi yaklaşımın hatası ve yuvarlama hataları da dahildir.
+$f$ bütün gerçek sayı doğrusu üzerinde analitik olduğu hâlde, eşit aralıklı düğümlerde hata sınırsız büyür. Aralığın uçlarına yakın bu ıraksama **Runge olayı** (Runge phenomenon) diye bilinir [@runge1901]. @eq:itp-error hata formülü nedenin bir kısmını gösterir: $f$'nin türevleri $(n + 1)! \, 5^{n + 1}$ gibi büyür ve uç aralıklarda $\lvert \ell \rvert$ büyüktür. Diğer kısım şudur: eşit aralıklı interpolasyon, verisindeki her hatayı büyütür. Bu hatalara en iyi yaklaşımın hatası ve yuvarlama hataları da dahildir.
 
 ## Lebesgue sabiti
 
@@ -36,7 +36,7 @@ $I_n$ dönüşümü $\mathcal{P}_n$'yi aynen korur, bu yüzden $I_n p^* = p^*$ o
 Weierstrass teoremine (@thm:weierstrass-approximation) göre $\lVert f - p^* \rVert_\infty \to 0$ olur. Dolayısıyla $\Lambda_n$ küçükse interpolasyon, en iyi yaklaşıma yakın iyilikte bir sonuç verir. @fig:itp-lebesgue içindeki resim, 10 noktalı iki kümenin Lebesgue fonksiyonlarını karşılaştırır.
 
 ::: figure fig:itp-lebesgue {fig=c1-itp-lebesgue width=0.9}
-$[-1, 1]$ üzerinde 10 noktanın Lebesgue fonksiyonları. Siyah: eşit aralıklı noktalar, $\Lambda_9 = 17.85$ değerine uç aralıklarda ulaşılır. Vurgu: Chebyshev noktaları, $\Lambda_9 = 2.36$ ve neredeyse eşit yükseklikte yaylar. İki fonksiyon da kendi düğümlerinde $1$'e eşittir.
+$[-1, 1]$ üzerinde 10 noktanın Lebesgue fonksiyonları. Siyah: eşit aralıklı noktalar, $\Lambda_9 = 17.85$ değerine uç aralıklarda ulaşılır. Vurgulu: Chebyshev noktaları, $\Lambda_9 = 2.36$ ve neredeyse eşit yükseklikte yaylar. İki fonksiyon da kendi düğümlerinde $1$'e eşittir.
 :::
 
 $n$ büyüdükçe iki sabit farklı davranır [@trefethen2019, Bölüm 15]. Eşit aralıklı noktalar için şu geçerlidir:
@@ -127,20 +127,20 @@ return lam, at
 
 ## Chebyshev noktalarında yakınsama
 
-Chebyshev noktalarında Runge olayı ortadan kalkar. $f$, $[-1, 1]$ aralığının bir komşuluğunda analitikse hata $\rho^{-n}$ gibi azalır. Burada $\rho > 1$, en yakın tekil noktaya olan uzaklığa bağlıdır; Bölüm 4 bunu ispatlar. Runge fonksiyonu için $\pm i/5$ kutupları $\rho = \frac{1}{5} + \sqrt{1 + 1/25} \approx 1.22$ verir. Daha az düzgün bir fonksiyon için @eq:itp-lebesgue ve en iyi yaklaşımın hızı yine yakınsama verir: $f(x) = \lvert x \rvert$ için hata yaklaşık $0.6/n$'dir. @fig:itp-convergence içindeki resim üç durumu gösterir.
+Chebyshev noktalarında Runge olayı ortadan kalkar. $f$, $[-1, 1]$ aralığının bir komşuluğunda analitikse hata $\rho^{-n}$ gibi azalır. Burada $\rho > 1$, en yakın tekil noktaya olan uzaklığa bağlıdır; Bölüm 4 bunu ispatlar. Runge fonksiyonu için $\pm i/5$ kutupları $\rho = \frac{1}{5} + \sqrt{1 + 1/25} \approx 1.22$ verir. Daha az pürüzsüz bir fonksiyon için @eq:itp-lebesgue ve en iyi yaklaşımın hızı yine yakınsama verir: $f(x) = \lvert x \rvert$ için hata yaklaşık $0.6/n$'dir. @fig:itp-convergence içindeki resim üç durumu gösterir.
 
 ::: figure fig:itp-convergence {fig=c1-itp-convergence width=0.9}
 $[-1, 1]$ üzerinde $n$ dereceli interpolasyonun en büyük hatası, 10'un kuvvetleriyle ölçeklenmiş eksende. Siyah noktalar: eşit aralıklı noktalarda Runge fonksiyonu, $n = 60$ için $10^{8}$'in üzerinde. Vurgulu noktalar: Chebyshev noktalarında Runge fonksiyonu, kesikli $\rho^{-n}$ doğrusunun eğimiyle $10^{-15}$ civarındaki yuvarlama düzeyine kadar azalır. İçi boş noktalar: Chebyshev noktalarında $\lvert x \rvert$, yaklaşık $0.6/n$.
 :::
 
-Bir karşı örnek: Chebyshev noktalarında bile daha fazla nokta her zaman yardımcı olmaz. Her düğüm ailesi için $\Lambda_n \to \infty$ olduğundan, Chebyshev noktalarındaki interpolasyon polinomları yakınsamayan bir sürekli $f$ vardır. @eq:itp-lebesgue, @prop:itp-chebyshev-log ve Lipschitz $f$ için $\lVert f - p^* \rVert_\infty = O(1/n)$ sınırı (Jackson teoremi) gereğince böyle bir $f$ Lipschitz sürekli olamaz. Uygulamadaki fonksiyonlar için Chebyshev noktalarında barisentrik formül, binlerce mertebesindeki $n$ değerleri için kararlıdır [@higham2004] ve bir aralıkta interpolasyon yapmanın standart yoludur.
+Bir karşı örnek: Chebyshev noktalarında bile daha fazla nokta almak işe yaramayabilir. Her düğüm ailesi için $\Lambda_n \to \infty$ olduğundan, Chebyshev noktalarındaki interpolasyon polinomları yakınsamayan bir sürekli $f$ vardır. @eq:itp-lebesgue, @prop:itp-chebyshev-log ve Lipschitz $f$ için $\lVert f - p^* \rVert_\infty = O(1/n)$ sınırı (Jackson teoremi) gereğince böyle bir $f$ Lipschitz sürekli olamaz. Uygulamadaki fonksiyonlar için Chebyshev noktalarında barisentrik formül, binlerce mertebesindeki $n$ değerleri için kararlıdır [@higham2004] ve bir aralıkta interpolasyon yapmanın standart yoludur.
 
 ::: pitfall pit:itp-equispaced-data
-Eşit aralıklı bir ızgarada veri sık görülür. Bu veriden yüksek dereceli tek bir polinom geçirmeyin: $\Lambda_n$, $2^{n}$ gibi büyür, bu yüzden verinin yuvarlama hataları bile $n = 40$ için $10^{9}$ kat büyür. Bunun yerine bir spline (@sec:itp-splines) ya da her parçada düşük dereceli bir polinom kullanın.
+Eşit aralıklı bir ızgarada veri sık görülür. Bu veriden yüksek dereceli tek bir polinom geçirmeyin: $\Lambda_n$, $2^{n}$ gibi büyür, bu yüzden verinin yuvarlama hataları bile $n = 40$ için $10^{9}$ çarpanıyla büyür. Bunun yerine bir spline (@sec:itp-splines) ya da her parçada düşük dereceli bir polinom kullanın.
 :::
 
 ::: check chk:itp-runge
 1. Her nokta kümesi için $\Lambda_n \ge 1$ olduğunu gösterin.
 2. 2\. dereceden Chebyshev noktalarını ve barisentrik ağırlıklarını verin ve $f$'nin bu noktalardaki interpolasyon polinomunu yazın.
-3. @eq:itp-lebesgue gereğince, 41 Chebyshev noktasında interpolasyon, 40. dereceden en iyi yaklaşımdan en fazla ne kadar kötü olabilir?
+3. @eq:itp-lebesgue gereğince, 41 Chebyshev noktasında interpolasyon, 40. dereceden en iyi yaklaşımın hatasının en fazla kaç katı hata verebilir?
 :::

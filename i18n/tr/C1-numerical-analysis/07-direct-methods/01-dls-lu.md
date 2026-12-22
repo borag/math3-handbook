@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir köprüyü modelleyen bir program, her $b$ yükü için, yani rüzgâr, trafik ve kar ağırlığı için, aynı $A$ matrisiyle $Ax = b$ sistemini çözer. Yok etme yaklaşık $\frac{2}{3} n^{3}$ işlem tutar. Çarpanları bilinen bir çözüm ise $2n^{2}$ işlem tutar. $n = 1000$ için bu, $2 \cdot 10^{6}$ işleme karşılık $6.7 \cdot 10^{8}$ işlemdir. Bu yüzden yok etmenin emeğini $L$ ve $U$ çarpanları olarak saklarız ve her yeni $b$ için onları yeniden kullanırız.
+Bir köprüyü modelleyen bir program, her $b$ yükü için, yani rüzgâr, trafik ve kar ağırlığı için, aynı $A$ matrisiyle $Ax = b$ sistemini çözer. Yok etme yaklaşık $\frac{2}{3} n^{3}$ işlem tutar. Çarpanlar bilindiğinde bir çözüm ise $2n^{2}$ işlem tutar. $n = 1000$ için bu, $2 \cdot 10^{6}$ işleme karşılık $6.7 \cdot 10^{8}$ işlemdir. Bu yüzden yok etmenin emeğini $L$ ve $U$ çarpanları olarak saklarız ve her yeni $b$ için onları yeniden kullanırız.
 
 ## Çarpanlar
 
 [[gaussian-elimination|Gauss yok etmesi]]nin $k$. adımı, $i > k$ için $i$. satırdan $k$. satırın $l_{ik} = a_{ik}^{(k)} / a_{kk}^{(k)}$ katını çıkarır. Burada $A^{(k)}$, $k$. adımdan önceki matristir, $A^{(1)} = A$ olur ve $a_{kk}^{(k)}$ pivottur. @fig:dls-elimination-steps içindeki resim, adımların oluşturduğu sıfırları gösterir. A1 (@thm:lu) şunu ispatlamıştı: hiçbir pivot sıfır değilse $A = LU$ olur. Burada $L$, köşegenin altında $l_{ik}$ çarpanlarını taşıyan birim alt üçgen matristir ve $U = A^{(n)}$ üst üçgen matristir.
 
 ::: figure fig:dls-elimination-steps {fig=c1-dls-elimination-steps width=0.95}
-$5 \times 5$ bir matriste yok etme. (a) ile (d) arasındaki paneller, matrisin 1. adımdan 4. adıma kadar olan hâlini gösterir. Dolu kareler sıfır olmayan elemanlardır, boş kareler yok etmenin oluşturduğu sıfırlardır ve vurgu rengi, adımın değiştirdiği elemanları işaretler. Her adım yalnızca pivotun altındaki ve sağındaki bloğu değiştirir ve (d) paneli $U$'dur.
+$5 \times 5$ bir matriste yok etme. (a), (b), (c) ve (d) panelleri matrisin sırasıyla 1., 2., 3. ve 4. adımlardan sonraki hâlini gösterir. Dolu kareler sıfır olmayan elemanlardır, boş kareler yok etmenin oluşturduğu sıfırlardır ve vurgu rengi, adımın değiştirdiği elemanları işaretler. Her adım yalnızca pivotun altındaki ve sağındaki bloğu değiştirir ve (d) paneli $U$'dur.
 :::
 
 Matris biçiminde $k$. adım, sağ alt bloğun rankı bir olan bir güncellemesidir: $l_k = (l_{k+1,k}, \dots, l_{nk})^{\mathsf T}$ ve $u_k^{\mathsf T}$, $k$. satırın pivotun sağındaki kısmı olmak üzere blok $B - l_k u_k^{\mathsf T}$ olur. Bu, yok etmenin dış çarpım biçimidir. Aynı sayılar iç çarpım biçiminden de çıkar. Bu biçim $U$'nun $i$. satırını $u_{ij} = a_{ij} - \sum_{k < i} l_{ik} u_{kj}$ ile, $L$'nin $j$. sütununu da aynı yolla hesaplar. İki biçim her eleman için aynı işlemleri aynı sırayla yapar. Yalnızca döngülerin sırasında ayrılırlar ve bu sıra bir bilgisayarın belleği için önem taşır.
@@ -54,7 +54,7 @@ return x
 
 Örnek: $L = \begin{pmatrix} 2 & 0 \\ 1 & 3 \end{pmatrix}$ ve $b = (4, 5)^{\mathsf T}$ için ileri yerine koyma $y_1 = 2$ ve $y_2 = (5 - 2)/3 = 1$ verir.
 
-Karşı örnek: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ matrisi tersinirdir ama LU ayrışımı yoktur, çünkü ilk pivotu sıfırdır. Satır değiştirmeleri gerekir ve @sec:dls-pivoting bunları ekler.
+Karşı örnek: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ matrisi tersinirdir ama LU ayrışımı yoktur, çünkü ilk pivotu sıfırdır. Satırların yerini değiştirmek gerekir ve @sec:dls-pivoting bunu ekler.
 
 ## Maliyet
 
@@ -82,7 +82,7 @@ Kısmi pivotlamalı Go fonksiyonu `Factor`'ın süresi, iki eksende de 10'un kuv
 
 ::: theorem thm:dls-triangular-backward (Üçgen bir çözümün geri hatası)
 $L$, $n$ mertebesinde bir alt üçgen matris olsun, $nu < 1$ olsun ve $\hat{y}$, kayan noktalı ileri yerine koymayla hesaplansın. O zaman
-$$ (L + \Delta L) \hat{y} = b , \qquad \lvert \Delta l_{ij} \rvert \le \gamma_n \lvert l_{ij} \rvert \ \text{her } i, j . $$ {#eq:dls-triangular-backward}
+$$ (L + \Delta L) \hat{y} = b , \qquad \lvert \Delta l_{ij} \rvert \le \gamma_n \lvert l_{ij} \rvert \ \text{şu değerlerin her biri için: } i, j . $$ {#eq:dls-triangular-backward}
 Aynısı üst üçgen bir matrisle geriye doğru yerine koyma için de geçerlidir.
 :::
 
@@ -94,10 +94,10 @@ $$ b_i = \sum_{j < i} l_{ij} \hat{y}_j (1 + \epsilon_j) \prod_{k < j} (1 + \eta_
 $l_{ij} \hat{y}_j$'nin her katsayısı, $\lvert \delta \rvert \le u$ olan en çok $i \le n$ tane $1 + \delta$ çarpanının çarpımıdır. Bu yüzden @lem:nla-gamma gereğince $\lvert \theta_{ij} \rvert \le \gamma_n$ olmak üzere $1 + \theta_{ij}$ olur. $\Delta l_{ij} = \theta_{ij} l_{ij}$ alın. Geriye doğru yerine koyma, satırların ters sırayla alındığı aynı hesaptır.
 :::
 
-Demek ki üçgen bir çözüm geriye doğru kararlıdır ve değişim her elemanın kendi bağıl anlamındadır: $L$'nin sıfırları sıfır kalır. İleri hata yine de büyük olabilir. $L$ kötü koşulluysa $\kappa(L) \gamma_n$ büyüklüğündedir.
+Demek ki üçgen bir çözüm geriye doğru kararlıdır ve değişim her eleman için ayrı ayrı, bağıl anlamda küçüktür: $L$'nin sıfırları sıfır kalır. $L$ kötü koşulluysa ileri hata yine de büyük, $\kappa(L) \gamma_n$ büyüklüğünde olabilir.
 
 ::: pitfall pit:dls-inverse
-$Ax = b$ sistemini çözmek için $A^{-1}$'i hesaplamayın. Ters matris $2n^{3}$ flop tutar, yani ayrışımın üç katıdır (@exr:dls-inverse-cost), ve $x = A^{-1} b$ genel olarak daha az doğrudur: $b - A\hat{x}$ artığı, çarpanlarla yapılan bir çözümünkinden $\kappa(A)$ kat büyük olabilir [@higham2002, Bölüm 14]. $A^{-1}$'i çok sayıda vektöre uygulamak için çarpanları saklayın.
+$Ax = b$ sistemini çözmek için $A^{-1}$'i hesaplamayın. Ters matris $2n^{3}$ flop tutar, yani ayrışımın üç katıdır (@exr:dls-inverse-cost), ve $x = A^{-1} b$ genel olarak daha az doğrudur: $b - A\hat{x}$ artığı, çarpanlarla yapılan bir çözümünkinin $\kappa(A)$ katına çıkabilir [@higham2002, Bölüm 14]. $A^{-1}$'i çok sayıda vektöre uygulamak için çarpanları saklayın.
 :::
 
 ::: check chk:dls-lu

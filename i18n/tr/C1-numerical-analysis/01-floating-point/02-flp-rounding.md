@@ -26,7 +26,7 @@ $$ \lvert \operatorname{fl}(x) - x \rvert \le \frac{1}{2} \beta^{e - p + 1} = \f
 $\delta = (\operatorname{fl}(x) - x)/x$ alın. İkinci biçim için, $\beta^{e}$ sayısı $F$ içinde olduğundan ve yuvarlama sırayı koruduğundan $\operatorname{fl}(x) \ge \beta^{e}$ olur; bu yüzden aynı sınır en fazla $u \operatorname{fl}(x)$'tir; $\eta = (x - \operatorname{fl}(x))/\operatorname{fl}(x)$ alın.
 :::
 
-Bu, N1'deki @prop:num-rounding önermesinin her sistem için halidir. Eşit uzaklıktaki $x = 1 + u$ için $\lvert \delta \rvert = u/(1 + u)$ olur ve bu en kötü durumdur. @fig:flp-rounding içindeki resim birçok gerçek sayı için bağıl hatayı gösterir.
+Bu, N1'deki @prop:num-rounding önermesinin her sistem için hâlidir. Eşit uzaklıktaki $x = 1 + u$ için $\lvert \delta \rvert = u/(1 + u)$ olur ve bu en kötü durumdur. @fig:flp-rounding içindeki resim birçok gerçek sayı için bağıl hatayı gösterir.
 
 ::: figure fig:flp-rounding {fig=c1-flp-rounding width=0.9}
 $[1, 8]$ aralığında, her biri 80 ikili basamaklı 2000 rastgele gerçek $x$ sayısı için çift duyarlıkta bağıl yuvarlama hatası $\lvert \operatorname{fl}(x) - x \rvert / (u x)$. Her nokta 1'in altındadır; bu, @thm:flp-rounding teoreminin sınırıdır. $[2^{E}, 2^{E + 1})$ aralığında mutlak hata en fazla $2^{E} u$ olduğu için noktalar $2^{E}/x$ eğrisinin (vurgulu) altında kalır.
@@ -51,7 +51,7 @@ $x$ ve $y$, $\beta = 2$ olan $F$'nin sayıları olsun ve $y/2 \le x \le 2y$ olsu
 :::
 
 ::: proof
-İki sayı da pozitiftir. $y \le x$ olsun; diğer durum $x$ ile $y$ yer değiştirilerek aynıdır. $e$, $y$'nin üssü olmak üzere $y = M_y 2^{e - p + 1}$ yazalım; burada $M_y$, $0 < M_y < 2^{p}$ koşulunu sağlayan bir tam sayıdır. $x$'in üssü en az $e$'dir, bu yüzden bir $M_x$ tam sayısıyla $x = M_x 2^{e - p + 1}$ olur. O zaman
+İki sayı da pozitiftir. $y \le x$ olsun; diğer durum, $x$ ile $y$'nin yeri değiştirilince aynıdır. $e$, $y$'nin üssü olmak üzere $y = M_y 2^{e - p + 1}$ yazalım; burada $M_y$, $0 < M_y < 2^{p}$ koşulunu sağlayan bir tam sayıdır. $x$'in üssü en az $e$'dir, bu yüzden bir $M_x$ tam sayısıyla $x = M_x 2^{e - p + 1}$ olur. O zaman
 $$ x - y = (M_x - M_y) \, 2^{e - p + 1} , \qquad 0 \le x - y \le 2y - y = y , $$
 olur; böylece $0 \le M_x - M_y \le M_y < 2^{p}$ elde edilir. $0 \le M < 2^{p}$ olan bir tam sayı $M$ ve $e \ge e_{\min}$ için her $M 2^{e - p + 1}$ sayısı $F$ içindedir, bu yüzden $x - y$ de $F$ içindedir.
 :::

@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:bap-zeros-t3 {level=1}
-1. @eq:bap-chebyshev-zeros ile $T_3$'ün $[-1, 1]$ üzerindeki sıfırlarını ve uç noktalarını bulun.
+1. @eq:bap-chebyshev-zeros ile $T_3$'ün $[-1, 1]$ üzerindeki sıfırlarını ve ekstrem noktalarını bulun.
 2. $\frac{1}{4} T_3$'ün monik olduğunu ve maksimum normunun $\frac{1}{4}$ olduğunu kontrol edin.
 3. Sıfırları eşit aralıklı olan $x (x^2 - 1)$ monik üçüncü derece polinomunun maksimum normuyla karşılaştırın.
 :::
@@ -89,7 +89,7 @@ $x_0 < x_1 < \dots < x_n$ olsun ve $q \in \mathcal{P}_{n - 1}$ polinomu her $j$ 
 
 1. @def:itp-node-polynomial içindeki $\ell$ düğüm polinomu ile $\sum_j q(x_j)/\ell'(x_j) = 0$ olduğunu gösterin.
 2. $\ell'(x_j)$'nin işaretini bulun ve $q = 0$ sonucuna varın.
-3. Bunu kullanarak, $2^{1 - n} T_n$'in $[-1, 1]$ üzerinde maksimum normu $2^{1 - n}$ olan tek $n$. dereceden monik polinom olduğunu ispatlayın.
+3. Bunu kullanarak, $2^{1 - n} T_n$'in $[-1, 1]$ üzerinde maksimum normu $2^{1 - n}$ olan $n$. dereceden tek monik polinom olduğunu ispatlayın.
 4. @thm:bap-equioscillation içindeki teklik kısmı için ikinci bir ispat verin.
 :::
 
@@ -116,7 +116,7 @@ $f$, $[-1, 1]$ üzerinde sürekli olsun ve Chebyshev katsayıları $a_k$ olsun. 
 :::
 
 ::: exercise exr:bap-remez-convergence {level=4 source=remez1934}
-Remez'in makalesini izleyin. Remez algoritmasının seviyelenmiş hatalarının $\lvert E \rvert$ arttığını ve $E_n(f)$'e yakınsadığını, düzgün $f$ için yakınsamanın karesel olduğunu gösterin.
+Remez'in makalesini izleyin. Remez algoritmasının seviyelenmiş hatalarının $\lvert E \rvert$ arttığını ve $E_n(f)$'e yakınsadığını, pürüzsüz $f$ için yakınsamanın karesel olduğunu gösterin.
 :::
 
 ::: exercise exr:bap-cheb-lebesgue {level=4 source=trefethen2019}
@@ -126,6 +126,6 @@ $n + 1$ Chebyshev noktasının Lebesgue sabitinin $\Lambda_n \le \frac{2}{\pi} \
 ## Konuşalım
 
 - 2-normu, en iyi yaklaşımı bir doğrusal denklem sistemini çözerek verir. Maksimum normu ise bir yineleme ister. İnsanlar $e^{x}$ ve $\sin x$ gibi kütüphane fonksiyonları için neden yine de maksimum normunu tercih eder?
-- Chebyshev interpolasyon polinomu, en iyi yaklaşımdan hiçbir zaman birkaç kattan fazla kötü değildir. Bu çarpan, Remez algoritmasının maliyetine ne zaman değer?
-- Chebyshev katsayılarının azalma hızı, $f$'nin ne kadar düzgün olduğunu söyler. Bir program bunu nerede duracağına karar vermek için nasıl kullanabilir?
+- Chebyshev interpolasyon polinomunun hatası, hiçbir zaman en iyi yaklaşımın hatasının birkaç katından fazla değildir. Bu çarpan, Remez algoritmasının maliyetine ne zaman değer?
+- Chebyshev katsayılarının azalma hızı, $f$'nin ne kadar pürüzsüz olduğunu söyler. Bir program bunu nerede duracağına karar vermek için nasıl kullanabilir?
 - Küçük proje: bir fonksiyon alan, büyüyen $n$ için Chebyshev katsayılarını hesaplayan ve son katsayılar $10^{-15}$'in altına düşünce duran bir Go programı yazın. Program sonra dereceyi, integrali ve ince bir ızgara üzerindeki en büyük hatayı bildirsin.
