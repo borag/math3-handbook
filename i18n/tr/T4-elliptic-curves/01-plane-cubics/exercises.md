@@ -45,11 +45,11 @@ $y^2 = x^3 + 1$ eğrisinin $\mathbb{C}$ üzerindeki bükümlerini bulun. Bunlard
 :::
 
 ::: exercise exr:cubc-node-param {level=2}
-@prop:cubc-node-cusp önermesinin 1. maddesini ispatlayın. $2 \neq 0$ olan bir cisim üzerinde $y^2 = x^3 + x^2$ eğrisinin $(0, 0)$ noktasında teğetleri $y = \pm x$ olan bir düğümü vardır ve başka tekil noktası yoktur. $t \mapsto (t^2 - 1, t^3 - t)$ dönüşümü, afin noktalarının üzerine örtendir ve $\pm 1$ değerlerinin ikisinin de $(0, 0)$ noktasına gitmesi dışında birebirdir.
+@prop:cubc-node-cusp önermesinin 1. maddesini ispatlayın. $2 \neq 0$ olan bir cisim üzerinde $y^2 = x^3 + x^2$ eğrisinin $(0, 0)$ noktasında teğetleri $y = \pm x$ olan bir düğümü vardır ve başka tekil noktası yoktur. $t \mapsto (t^2 - 1, t^3 - t)$ dönüşümü, eğrinin afin noktalarının üzerine örtendir ve $\pm 1$ değerlerinin ikisinin de $(0, 0)$ noktasına gitmesi dışında birebirdir.
 :::
 
 ::: exercise exr:cubc-pq-count {level=2}
-$q$ bir asal kuvvet olsun. $\mathbb{P}^2(\mathbb{F}_q)$ düzleminin $q^2 + q + 1$ noktası ve $q^2 + q + 1$ doğrusu olduğunu, her doğrunun $q + 1$ noktası bulunduğunu ve her noktanın $q + 1$ doğru üzerinde olduğunu gösterin.
+$q$ bir asal kuvveti olsun. $\mathbb{P}^2(\mathbb{F}_q)$ düzleminin $q^2 + q + 1$ noktası ve $q^2 + q + 1$ doğrusu olduğunu, her doğrunun $q + 1$ noktası bulunduğunu ve her noktanın $q + 1$ doğru üzerinde olduğunu gösterin.
 :::
 
 ::: exercise exr:cubc-e4-multiples {level=2}
@@ -69,7 +69,7 @@ $P = (0, 0)$ noktası $y^2 + y = x^3 - x$ eğrisi üzerinde olsun. @ex:cubc-e4-m
 :::
 
 ::: exercise exr:cubc-weierstrass-smooth-proof {level=3}
-@prop:cubc-weierstrass-smooth önermesini ispatlayın. Sonra $p$ tek olmak üzere $\mathbb{F}_p$ üzerinde bir $f$ kübiğinin katlı kökünün $\mathbb{F}_p$ içinde olduğunu gösterin. Böylece $y^2 = f(x)$ eğrisinin $\overline{\mathbb{F}_p}$ üzerindeki bir tekil noktasının koordinatları $\mathbb{F}_p$ içindedir.
+@prop:cubc-weierstrass-smooth önermesini ispatlayın. Sonra $p$ tek sayı olmak üzere $\mathbb{F}_p$ üzerinde bir $f$ kübiğinin katlı kökünün $\mathbb{F}_p$ içinde olduğunu gösterin. Böylece $y^2 = f(x)$ eğrisinin $\overline{\mathbb{F}_p}$ üzerindeki bir tekil noktasının koordinatları $\mathbb{F}_p$ içindedir.
 :::
 
 ::: exercise exr:cubc-bezout-conic-param {level=3}
@@ -81,7 +81,7 @@ $2 \neq 0$ olan herhangi bir cisim üzerinde, @sec:cubc-intersection kısmındak
 :::
 
 ::: exercise exr:cubc-nine-flexes {level=3}
-$C : F = 0$, $\mathbb{C}$ üzerinde tekil olmayan bir düzlem kübiği olsun ve $H = \det(\partial^2F/\partial X_i\partial X_j)$ onun Hesse matrisinin determinantı, yani 3 ya da 0 dereceli homojen bir polinom olsun.
+$C : F = 0$, $\mathbb{C}$ üzerinde tekil olmayan bir düzlem kübiği olsun ve $H = \det(\partial^2F/\partial X_i\partial X_j)$ onun Hesse matrisinin determinantı, yani 3. dereceden homojen bir polinom ya da 0 olsun.
 
 1. $R = [0 : 0 : 1]$, $C$ üzerinde teğet doğrusu $Y = 0$ olan bir nokta olsun, yani $F(x, y, 1) = y + ax^2 + bxy + cy^2 + (\text{3. dereceden terimler})$. $R$ noktasının ancak ve ancak $a = 0$ ise bir büküm olduğunu, $a = 0$ olmasının da ancak ve ancak $H(R) = 0$ ise gerçekleştiğini gösterin.
 2. $F \mapsto F \circ A$ projektif koordinat değişimi $H$ polinomunu $(\det A)^2 \, H \circ A$ polinomuna dönüştürür. Buradan, $C$ üzerindeki bir noktanın ancak ve ancak $H$ orada sıfırsa bir büküm olduğunu çıkarın.
@@ -91,7 +91,7 @@ $C : F = 0$, $\mathbb{C}$ üzerinde tekil olmayan bir düzlem kübiği olsun ve 
 ::: exercise exr:cubc-newton {level=4 source=newton1704}
 Newton'un 1704 tarihli *Enumeratio linearum tertii ordinis* kitabı gerçek kübik eğrileri 72 türe ayırır [@newton1704]. Sınıflarından biri $a \neq 0$ olmak üzere $y^2 = ax^3 + bx^2 + cx + d$ biçimindeki ıraksak parabollerdir ve Newton bunların beş biçimi olduğunu söyler.
 
-1. $a = 1$ alın. $f = x^3 + bx^2 + cx + d$ kübiklerini gerçek köklerine göre ayırın: üç farklı kök, bir basit kök ve iki karmaşık kök, bir basit kökün altında ya da üstünde bir çift kök, bir üç katlı kök. Her durumda $y^2 = f(x)$ eğrisinin eskizini çizin.
+1. $a = 1$ alın. $f = x^3 + bx^2 + cx + d$ kübiklerini gerçek köklerine göre ayırın: üç farklı kök, bir basit kök ve iki karmaşık kök, bir basit kökün altında ya da üstünde çift katlı bir kök, bir üç katlı kök. Her durumda $y^2 = f(x)$ eğrisinin eskizini çizin.
 2. Her durumda eğrinin tekil olmayan bir eğri olup olmadığını, değilse bir düğümü mü yoksa sivri noktası mı olduğunu söyleyin. Newton'un beş biçiminden hangisinin tekil noktası yalıtılmış bir gerçek noktadır ve bu nokta neden @def:cubc-node-cusp anlamında bir düğümdür?
 :::
 

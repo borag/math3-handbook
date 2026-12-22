@@ -31,7 +31,7 @@ $S^{(2)}(E/\mathbb{Q})/\delta(E(\mathbb{Q}))$ bölüm grubu Ш$[2]$ ile gösteri
 Ш grubunun tamamı, her eğri ve her $n$ için Galois kohomolojisiyle tanımlanır ve T16 bunu kurar. Bu bölüm yalnızca Ш$[2]$ grubuna ihtiyaç duyar. @eq:tdsc-full-two biçimindeki eğriler için yukarıdaki tanım genel tanımla uyuşur [@silverman2009, Bölüm X].
 
 ::: theorem thm:tdsc-selmer-sequence (Selmer dizisi)
-$E$, tam sayı kökleri olan ve rankı $r$ olan @eq:tdsc-full-two eğrisi olsun. $\delta$ dönüşümleri ve bölüm dönüşümü bir tam dizi verir:
+$E$, tam sayı kökleri olan ve rankı $r$ olan @eq:tdsc-full-two eğrisi olsun. $\delta$ dönüşümü ve bölüm dönüşümü bir tam dizi verir:
 
 $0 \to E(\mathbb{Q})/2E(\mathbb{Q}) \to S^{(2)}(E/\mathbb{Q}) \to$ Ш$[2]$ $\to 0$,
 

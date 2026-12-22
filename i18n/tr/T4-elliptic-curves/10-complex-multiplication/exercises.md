@@ -19,7 +19,7 @@ $\tau = i$ noktasında $q = e^{-2\pi} \approx 0.0018674427$ olur. @eq:cmul-q-exp
 :::
 
 ::: exercise exr:cmul-primary {level=1}
-$p = 5$ ve $p = 17$ için $p = A^2 + B^2$ olan bütün $(A, B)$ çiftlerini listeleyin. $B$ çift ve $A + B \equiv 1 \pmod 4$ olanları seçin. @thm:cmul-gaussian-count içindeki $a_p = 2A$ değerini, $y^2 = x^3 - x$ eğrisinin $\mathbb{F}_p$ üzerindeki noktalarının Legendre sembolleriyle yapılan sayımıyla kontrol edin.
+$p = 5$ ve $p = 17$ için $p = A^2 + B^2$ olan bütün $(A, B)$ çiftlerini listeleyin. $B$'nin çift sayı ve $A + B \equiv 1 \pmod 4$ olduğu çiftleri seçin. @thm:cmul-gaussian-count içindeki $a_p = 2A$ değerini, $y^2 = x^3 - x$ eğrisinin $\mathbb{F}_p$ üzerindeki noktalarının Legendre sembolleriyle yapılan sayımıyla kontrol edin.
 :::
 
 ::: exercise exr:cmul-lean-i-four {level=1 lean=true}
@@ -27,7 +27,7 @@ $y^2 = x^3 - x$ eğrisinin $[i]$ otomorfizması simit üzerinde $z \mapsto iz$ o
 :::
 
 ::: exercise exr:cmul-h-twenty-three {level=2}
-(a) Diskriminantı $-23$ olan indirgenmiş formların $[1, 1, 6]$, $[2, 1, 3]$ ve $[2, -1, 3]$ olduğunu, dolayısıyla $h(-23) = 3$ olduğunu gösterin. (b) $[2, 1, 3]$ ve $[2, -1, 3]$ formlarının köklerinin $j$ değerlerinin karmaşık eşlenik olduğunu ve $[1, 1, 6]$ formunun kökünün $j$ değerinin gerçek olduğunu gösterin. (c) $H_{-23}$ polinomunun kökleri yaklaşık olarak $-3\,493\,225.69997$ ve $737.84998 \pm 1764.0189i$'dir. Bunların toplamının, $x^2$ katsayısı $-3\,491\,750$'nin işareti değiştirilmiş hâline yakın olduğunu kontrol edin.
+(a) Diskriminantı $-23$ olan indirgenmiş formların $[1, 1, 6]$, $[2, 1, 3]$ ve $[2, -1, 3]$ olduğunu, dolayısıyla $h(-23) = 3$ olduğunu gösterin. (b) $[2, 1, 3]$ ve $[2, -1, 3]$ formlarının köklerinin $j$ değerlerinin karmaşık eşlenik olduğunu ve $[1, 1, 6]$ formunun kökünün $j$ değerinin gerçek olduğunu gösterin. (c) $H_{-23}$ polinomunun kökleri yaklaşık olarak $-3\,493\,225.69997$ ve $737.84998 \pm 1764.0189i$'dir. Bunların toplamının, $x^2$ katsayısının işareti değiştirilmiş hâli olan $-3\,491\,750$ sayısına yakın olduğunu kontrol edin.
 :::
 
 ::: exercise exr:cmul-omega {level=2}
@@ -39,7 +39,7 @@ $13 = 3^2 + 2^2$ eşitliğini kullanarak $E : y^2 = x^3 - x$ için $a_{13}$ ve $
 :::
 
 ::: exercise exr:cmul-lattice-x3-plus-1 {level=2}
-$\Lambda$, @thm:ctor-j-agree içindeki $y^2 = x^3 + 1$ eğrisinin kafesi olsun. (a) $g_2(\Lambda) = 0$ ve $g_3(\Lambda) = -4$ olduğunu gösterin. (b) $\omega\Lambda$ kafesinin aynı $g_2$ ve $g_3$ değerlerine sahip olduğunu gösterin ve $\omega\Lambda = \Lambda$ sonucunu çıkarın. (c) $c \in \Lambda$, mutlak değeri en küçük olan sıfırdan farklı bir eleman olsun. Her karmaşık sayının $\mathbb{Z}[\omega]$'nın bir noktasına uzaklığının en çok $1/\sqrt{3}$ olduğunu kullanarak $\Lambda = c(\mathbb{Z} + \mathbb{Z}\omega)$ olduğunu gösterin.
+$\Lambda$, $y^2 = x^3 + 1$ eğrisinin @thm:ctor-j-agree ile verilen kafesi olsun. (a) $g_2(\Lambda) = 0$ ve $g_3(\Lambda) = -4$ olduğunu gösterin. (b) $\omega\Lambda$ kafesinin aynı $g_2$ ve $g_3$ değerlerine sahip olduğunu gösterin ve $\omega\Lambda = \Lambda$ sonucunu çıkarın. (c) $c \in \Lambda$, mutlak değeri en küçük olan sıfırdan farklı bir eleman olsun. Her karmaşık sayının $\mathbb{Z}[\omega]$'nın bir noktasına uzaklığının en çok $1/\sqrt{3}$ olduğunu kullanarak $\Lambda = c(\mathbb{Z} + \mathbb{Z}\omega)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:cmul-seven-isogeny {level=2}
@@ -59,7 +59,7 @@ $\Lambda$, @thm:ctor-j-agree içindeki $y^2 = x^3 + 1$ eğrisinin kafesi olsun. 
 :::
 
 ::: exercise exr:cmul-gaussian-factor {level=3}
-@thm:cmul-gaussian-count içinde $\varphi \equiv 1$ denkliğinin $2 + 2[i]$ modülünde geçerli olduğu için ikinci bir ispat verin. (a) $\ker(1 + [i]) = \{O, (0, 0)\}$ olduğunu gösterin. (b) $\ker(2 + 2[i])$ çekirdeğinin ispattaki 8 noktalı $H$ alt grubu olduğunu ve $2 + 2[i]$ dönüşümünün ayrılabilir olduğunu gösterin. (c) @lem:isog-factor lemmasını $1 - \varphi$ üzerine uygulayın ve $A$ ile $B$ üzerindeki denklikleri çıkarın.
+@thm:cmul-gaussian-count içinde $\varphi \equiv 1$ denkliğinin $2 + 2[i]$ modülünde geçerli olduğuna ilişkin ikinci bir ispat verin. (a) $\ker(1 + [i]) = \{O, (0, 0)\}$ olduğunu gösterin. (b) $\ker(2 + 2[i])$ çekirdeğinin ispattaki 8 noktalı $H$ alt grubu olduğunu ve $2 + 2[i]$ dönüşümünün ayrılabilir olduğunu gösterin. (c) @lem:isog-factor lemmasını $1 - \varphi$ üzerine uygulayın ve $A$ ile $B$ üzerindeki denklikleri çıkarın.
 :::
 
 ::: exercise exr:cmul-real-boundary {level=3}
@@ -67,11 +67,11 @@ $\Lambda$, @thm:ctor-j-agree içindeki $y^2 = x^3 + 1$ eğrisinin kafesi olsun. 
 :::
 
 ::: exercise exr:cmul-eisenstein-proof {level=3}
-@prop:cmul-eisenstein-count önermesindeki denklikler için ikinci bir ispat verin. (a) İspatta bulunan 12 noktanın $\ker 2(1 - [\omega])$ çekirdeğini oluşturduğunu ve $2(1 - [\omega])$ dönüşümünün ayrılabilir olduğunu gösterin. (b) @lem:isog-factor lemmasını $1 - \varphi$ üzerine uygulayın ve $\varphi \equiv 1$ denkliğinin $2(1 - [\omega])$ modülünde geçerli olduğunu çıkarın. (c) Bunu, $a$ tek, $b$ çift ve $a + b \equiv 1 \pmod 3$ biçimine çevirin.
+@prop:cmul-eisenstein-count önermesindeki denklikler için ikinci bir ispat verin. (a) İspatta bulunan 12 noktanın $\ker 2(1 - [\omega])$ çekirdeğini oluşturduğunu ve $2(1 - [\omega])$ dönüşümünün ayrılabilir olduğunu gösterin. (b) @lem:isog-factor lemmasını $1 - \varphi$ üzerine uygulayın ve $\varphi \equiv 1$ denkliğinin $2(1 - [\omega])$ modülünde geçerli olduğunu çıkarın. (c) Bunu, $a$ tek sayı, $b$ çift sayı ve $a + b \equiv 1 \pmod 3$ biçimine çevirin.
 :::
 
 ::: exercise exr:cmul-gauss1801 {level=4 source=gauss1801}
-Gauss formları $ax^2 + 2bxy + cy^2$ biçiminde yazdı, determinantını $b^2 - ac$ aldı ve onları [@gauss1801] eserinin V. kısmında inceledi. (a) $\gcd(a, 2b, c) = 1$ olan, determinantı $-n$ olan formlarının, bizim orta katsayısı çift olan, diskriminantı $-4n$ olan ilkel formlarımız olduğunu gösterin. (b) Diskriminantı $-4n$ olan her formun orta katsayısının çift olduğunu, dolayısıyla Gauss'un determinant $-n$ için sınıf sayısının $h(-4n)$ olduğunu gösterin. (c) Gauss, her sınıf sayısının yalnızca sonlu sayıda determinant için ortaya çıktığını sanmıştı. @eq:cmul-class-one-list listesinden $h(-4n) = 1$ olan $n \le 100$ değerlerini bulun.
+Gauss formları $ax^2 + 2bxy + cy^2$ biçiminde yazdı, determinantını $b^2 - ac$ aldı ve onları [@gauss1801] eserinin V. kısmında inceledi. (a) $\gcd(a, 2b, c) = 1$ olan, determinantı $-n$ olan formlarının, bizim orta katsayısı çift sayı olan, diskriminantı $-4n$ olan ilkel formlarımız olduğunu gösterin. (b) Diskriminantı $-4n$ olan her formun orta katsayısının çift sayı olduğunu, dolayısıyla Gauss'un determinant $-n$ için sınıf sayısının $h(-4n)$ olduğunu gösterin. (c) Gauss, her sınıf sayısının yalnızca sonlu sayıda determinant için ortaya çıktığını sanı olarak ileri sürdü. @eq:cmul-class-one-list listesinden $h(-4n) = 1$ olan $n \le 100$ değerlerini bulun.
 :::
 
 ::: exercise exr:cmul-heegner1952 {level=4 source=heegner1952}
@@ -82,5 +82,5 @@ $p \equiv 3 \pmod 4$ ve $p \ge 7$ olan bir asal sayı $p$ olsun ve $k = (p + 1)/
 
 1. $\alpha \notin \mathbb{Z}$ çarpanı olan bir kafesin neden ikinci dereceden bir denklemi sağlayan bir $\tau$ değeri vardır? @fig:cmul-opening ile açıklayın.
 2. $j(\tau_f)$ değerleri analitik bir seriyle bulunur, ama yine de cebirsel tam sayılardır. Kısım 10.5'in hangi adımları analiz, hangileri cebir kullanır?
-3. Öğretin: @fig:cmul-gaussian ile her $p \equiv 1 \pmod 4$ için $y^2 = x^3 - x$ eğrisinin $a_p$ değerinin neden tek bir sayının iki katı olduğunu açıklayın.
+3. Öğretin: @fig:cmul-gaussian ile her $p \equiv 1 \pmod 4$ için $y^2 = x^3 - x$ eğrisinin $a_p$ değerinin neden tek sayı olan bir sayının iki katı olduğunu açıklayın.
 4. Proje: `Hilbert` ile $h(D) = 2$ ve $|D| \le 100$ olan bütün $D$ değerleri için $H_D$ polinomunu hesaplayın. Her birini birkaç $p$ asalı modülünde çarpanlarına ayırın ve $p$ modülündeki kökleri Atkin ve Morain'in eğrileriyle ilişkilendirin.

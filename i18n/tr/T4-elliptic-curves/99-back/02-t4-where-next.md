@@ -14,7 +14,7 @@ Bölüm 5, rankları $\mathbb{Q}$ üzerinde 2-iniş ile hesapladı ve yöntemin 
 
 ## T12 Galois Temsilleri
 
-Bölüm 9, $\overline{\mathbb{Q}}/\mathbb{Q}$ Galois grubunu bir eğrinin Tate modülü üzerinde etki ettirdi ve bu, $\mathrm{GL}_2(\mathbb{Z}_\ell)$ içinde bir temsil verdi. T12 bu temsilleri genel olarak inceler. Modülerlik yükseltme teoremlerini ispatlar ve Bölüm 12'de özetlenen Fermat'nın son teoreminin ispatını izler. T6'nın yanında T7 Modüler Formlar ve G19 Étale Kohomoloji'yi de gerektirir.
+Bölüm 9, $\overline{\mathbb{Q}}/\mathbb{Q}$ Galois grubunu bir eğrinin Tate modülü üzerinde etki ettirdi ve bu, $\mathrm{GL}_2(\mathbb{Z}_\ell)$ içinde bir temsil verdi. T12 bu temsilleri genel olarak inceler. Modülerlik yükseltme teoremlerini ispatlar ve Fermat'nın son teoreminin Bölüm 12'de özetlenen ispatını izler. T6'nın yanında T7 Modüler Formlar ve G19 Étale Kohomoloji'yi de gerektirir.
 
 ## T10 Değişmeli Çeşitler
 
@@ -22,7 +22,7 @@ Bir eliptik eğri cinsi 1 olan bir eğridir ve noktaları bir grup oluşturur. D
 
 ## C9 Kriptografi
 
-Bölüm 7, eliptik eğri Diffie-Hellman yöntemini ve Lenstra yöntemini çalıştırdı. C9 bunları RSA'nın ve modern kriptografinin öbür yöntemlerinin yanına yerleştirir. Sonlu cisimler üzerindeki eğriler üzerindeki eşleşmeleri ele alır; bunları Bölüm 9'daki Weil eşleşmesi mümkün kılar. Ayrıca kuantum bilgisayarlara dayanmayı hedefleyen, izojenilere dayalı şemaları işler. P1 Olasılık'ı da gerektirir.
+Bölüm 7, eliptik eğri Diffie-Hellman yöntemini ve Lenstra yöntemini çalıştırdı. C9 bunları RSA'nın ve modern kriptografinin öbür yöntemlerinin yanına yerleştirir. Sonlu cisimler üzerindeki eğriler üzerindeki eşleşmeleri ele alır; bunları Bölüm 9'daki Weil eşleşmesi mümkün kılar. Ayrıca kuantum bilgisayarlara karşı dayanıklı olmayı hedefleyen, izojenilere dayalı şemaları işler. P1 Olasılık'ı da gerektirir.
 
 ## Bu kitabın yanında
 
@@ -30,4 +30,4 @@ G2 Klasik Geometri, Bölüm 1'in kübiklerini çizdiği projektif düzlemi içer
 
 ## Kitaplar
 
-Silverman ve Tate, Rational Points on Elliptic Curves, Bölüm 1 ile 7 arasını aynı düzeyde ele alır ve bu kitabın birçok örneği ondan gelir. Washington, Elliptic Curves: Number Theory and Cryptography, Bölüm 6 ve 7'nin hesaplamalarına daha derin girer. Koblitz, Introduction to Elliptic Curves and Modular Forms, Bölüm 11'deki kongrüent sayı probleminden başlar ve yarım tam sayı ağırlıklı modüler formlar yoluyla Tunnell teoremine ulaşır. Silverman, The Arithmetic of Elliptic Curves, standart lisansüstü kitaptır ve T16'ya götürür. Cox, Primes of the Form $x^2 + ny^2$, Bölüm 10'un başlattığı karmaşık çarpım hikâyesini anlatır. Husemöller, Elliptic Curves ve Cassels, Lectures on Elliptic Curves, aynı konuya iki bakış daha sunar.
+Silverman ve Tate, Rational Points on Elliptic Curves, Bölüm 1-7'yi aynı düzeyde ele alır ve bu kitabın birçok örneği ondan gelir. Washington, Elliptic Curves: Number Theory and Cryptography, Bölüm 6 ve 7'nin hesaplamalarına daha derin girer. Koblitz, Introduction to Elliptic Curves and Modular Forms, Bölüm 11'deki kongrüent sayı probleminden başlar ve yarım tam sayı ağırlıklı modüler formlar yoluyla Tunnell teoremine ulaşır. Silverman, The Arithmetic of Elliptic Curves, standart lisansüstü kitaptır ve T16'ya götürür. Cox, Primes of the Form $x^2 + ny^2$, Bölüm 10'un başlattığı karmaşık çarpım hikâyesini anlatır. Husemöller, Elliptic Curves ve Cassels, Lectures on Elliptic Curves, aynı konuya iki bakış daha sunar.

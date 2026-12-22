@@ -45,8 +45,8 @@ $\bar{\alpha}$ için adaylar aynı sekiz sınıftır ve 1 dışındakilerin heps
 $d = 2$ için denklem $N^2 = 2M^4 + 72e^4$ olur ve 2'nin kuvvetlerini izleriz.
 
 - $N = 2N_1$ çifttir, bu yüzden $2N_1^2 = M^4 + 36e^4$ olur ve $M$ çifttir.
-- $M = 2M_1$ ile $N_1^2 = 8M_1^4 + 18e^4$ elde ederiz ve $\gcd(M, e) = 1$ olduğundan $e$ tektir.
-- O zaman $N_1$ çifttir, $N_1 = 2N_2$, ve $2N_2^2 = 4M_1^4 + 9e^4$ olur. Sağ taraf tektir, bu bir çelişkidir.
+- $M = 2M_1$ ile $N_1^2 = 8M_1^4 + 18e^4$ elde ederiz ve $\gcd(M, e) = 1$ olduğundan $e$ tek sayıdır.
+- O zaman $N_1$ çifttir, $N_1 = 2N_2$, ve $2N_2^2 = 4M_1^4 + 9e^4$ olur. Sağ taraf tek sayıdır, bu bir çelişkidir.
 
 Böylece $\bar{\alpha}$ dönüşümünün görüntüsü $\{1\}$ olur ve $2^r = 8 \cdot 1/4 = 2$ bulunur. Bu, @prop:tdsc-n6 içindeki gibi yine $r = 1$ demektir. İzojeni yolu 16 sınıfı test etti; tam inişte ise 64 ikili vardı.
 

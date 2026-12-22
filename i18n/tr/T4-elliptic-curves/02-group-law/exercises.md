@@ -19,7 +19,7 @@ $y^2 = x^3 - x$ için $b_2$, $b_4$, $b_6$, $b_8$, $c_4$, $c_6$, $\Delta$ ve $j$ 
 :::
 
 ::: exercise exr:glaw-collinear-sum {level=1}
-$E(K)$ içindeki üç $P$, $Q$, $R$ noktasının, katlılıklarıyla sayıldığında, ancak ve ancak $P + Q + R = O$ ise tek bir doğru üzerinde olduğunu gösterin. Buradan $P * Q = -(P + Q)$ olduğunu çıkarın.
+$E(K)$ içindeki üç $P$, $Q$, $R$ noktasının, katlılıklarıyla sayıldığında, ancak ve ancak $P + Q + R = O$ ise aynı doğru üzerinde olduğunu gösterin. Buradan $P * Q = -(P + Q)$ olduğunu çıkarın.
 :::
 
 ::: exercise exr:glaw-lean-delta {level=1 lean=true}
@@ -51,7 +51,7 @@ $26 = 3^3 + (-1)^3$ olduğundan $u^3 + v^3 = 26$ kübiğinin $(3, -1)$ rasyonel 
 :::
 
 ::: exercise exr:glaw-assoc-thousand {level=2 compute=true}
-$y^2 = x^3 - 2$ eğrisi üzerinde $P = (3, 5)$ noktasının $-10 \le k \le 10$ için $kP$ katlarından 1000 rastgele $A$, $B$, $C$ üçlüsü alın. $(A + B) + C = A + (B + C)$ eşitliğini kesin rasyonel aritmetikle kontrol edin. $30P$ noktasının $x$ koordinatının kesir çizgisinin üstünde ve altında kaç ondalık basamağı vardır?
+$y^2 = x^3 - 2$ eğrisi üzerinde $P = (3, 5)$ noktasının $-10 \le k \le 10$ için $kP$ katlarından 1000 rastgele $A$, $B$, $C$ üçlüsü alın. $(A + B) + C = A + (B + C)$ eşitliğini kesin rasyonel aritmetikle kontrol edin. $30P$ noktasının $x$ koordinatının kesir çizgisinin üstünde ve altında onluk yazılışta kaç basamağı vardır?
 :::
 
 ::: exercise exr:glaw-cayley-bacharach-distinct {level=3}

@@ -9,7 +9,7 @@ reviewed_by: ""
 6 sayısı, kenarları 3, 4 ve 5 olan dik üçgenin alanıdır. $y^2 = x^3 - 36x$ eğrisinde bu üçgen $(-3, 9)$ noktasına dönüşür. Eğrinin ayrıca mertebesi 2 olan üç noktası vardır ve bunlar eğrinin $x$-eksenini kestiği noktalardır (@fig:tdsc-opening). Burulma farkıyla, rasyonel noktaların tek kaynağı $(-3, 9)$ mudur? Başka bir deyişle, bu eğrinin rankı 1'e eşit midir?
 
 ::: figure fig:tdsc-opening {fig=t4-tdsc-opening width=0.95}
-6 kongrüent sayısının $y^2 = x^3 - 36x$ eğrisi. Mertebesi 2 olan üç noktası $(-6, 0)$, $(0, 0)$ ve $(6, 0)$'dır. $P = (-3, 9)$ noktası kenarları 3, 4 ve 5 olan üçgenden gelir ve $2P = (25/4, -35/8)$ sağ koldadır.
+6 kongrüent sayısının $y^2 = x^3 - 36x$ eğrisi. Mertebesi 2 olan üç noktası $(-6, 0)$, $(0, 0)$ ve $(6, 0)$'dır. $P = (-3, 9)$ noktası kenarları 3, 4 ve 5 olan üçgenden gelir ve $2P = (25/4, -35/8)$ sağ daldadır.
 :::
 
 Bölüm 4, $E(\mathbb{Q})$ grubunun sonlu üreteçli olduğunu ispatlar (@thm:mord-mordell), dolayısıyla $E(\mathbb{Q}) \cong E(\mathbb{Q})_{\mathrm{tors}} \times \mathbb{Z}^r$ olur. Bölüm 3 burulmayı hesaplar. Bu bölüm, mertebesi 2 olan üç noktası rasyonel olan eğriler için $r$ rankını hesaplar.
@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $\delta$ iniş dönüşümünü tanımlamak ve onun çekirdeği $2E(K)$ olan bir homomorfizma olduğunu ispatlamak;
 - aday $(d_1, d_2)$ ikililerini listelemek ve her birinin 2-örtüsünü yazmak;
-- bir örtüyü gerçek noktalarıyla ya da mod 8 veya bir tek asal modülündeki denkliklerle elemek;
+- bir örtüyü gerçek noktalarıyla ya da mod 8 veya tek sayı olan bir asal modülündeki denkliklerle elemek;
 - küçük $n$ değerleri için $y^2 = x^3 - n^2x$ eğrisinin rankını hesaplamak ve $n$'nin kongrüent sayı olup olmadığına karar vermek;
 - @sec:mord-weak kısmındaki 2-izojeni ile inişi bir hesaplama olarak yürütmek;
 - Selmer grubunu ve Tate-Shafarevich grubunu tanımlamak ve inişin rankı bulmakta neden başarısız olabileceğini açıklamak.

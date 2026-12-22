@@ -18,7 +18,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tdsc-local
-1. $\mathbb{Q}_2$ içinde yalnızca 17 bir karedir: $3 \equiv 3$ ve $-1 \equiv 7 \pmod 8$, ayrıca 6'nın değerlemesi tektir. $\mathbb{Q}_3$ içinde hiçbiri kare değildir: 2 ve $-1 \equiv 2$ mod 3'te kare değildir ve 3'ün değerlemesi tektir.
+1. $\mathbb{Q}_2$ içinde yalnızca 17 bir karedir: $3 \equiv 3$ ve $-1 \equiv 7 \pmod 8$, ayrıca 6'nın değerlemesi tek sayıdır. $\mathbb{Q}_3$ içinde hiçbiri kare değildir: 2 ve $-1 \equiv 2$ mod 3'te kare değildir ve 3'ün değerlemesi tek sayıdır.
 2. Hayır. İlk denklem $-u^2 - v^2 = 2t^2$ olur. Bu denklem $\mathbb{R}$ üzerinde $u = v = t = 0$ olmasını gerektirir, sonra ikinci denklem $w = 0$ verir. Bu, $d_1d_2 > 0$ testiyle uyuşur. 3. Denklemler homojendir, bu yüzden bir nokta $p$'nin bir kuvvetiyle ölçeklenebilir.
 :::
 
@@ -78,7 +78,7 @@ Burada $a = 0$ ve $b = -4$ olduğundan $\alpha$ için adaylar $\pm 1$, $\pm 2$'d
 :::
 
 ::: solution exr:tdsc-x3-9x-isogeny
-$\alpha$ için adaylar $\pm 1$, $\pm 3$'tür ve hepsine ulaşılır: $\alpha(T) = -9 \equiv -1$, $\alpha(3, 0) = 3$, $\alpha(-3, 0) = -3$. $y^2 = x^3 + 36x$ üzerinde $\bar{\alpha}(\bar{T}) = 36 \equiv 1$'dir ve negatif sınıflar gerçek testi geçemez. $d = 3$ için $N^2 = 3M^4 + 12e^4$ denklemi $N = 3N'$ ve $3N'^2 = M^4 + 4e^4$ verir. Dördüncü kuvvetler mod 3'te 0 ya da 1 olduğundan 3, $M$'yi ve $e$'yi böler. $d = 6$ için $N^2 = 6M^4 + 6e^4$ denklemi 3'ün $N$'yi bölmesini sağlar, sonra $M^4 + e^4$'ü böler, sonra yine $M$'yi ve $e$'yi böler. $d = 2$ için $N^2 = 2M^4 + 18e^4$ denklemi $N = 2N_1$ ve $2N_1^2 = M^4 + 9e^4$ verir. Dolayısıyla $M$ ve $e$ ikisi de tektir, $M^4 + 9e^4 \equiv 10 \pmod{16}$ ve $N_1^2 \equiv 5 \pmod 8$ olur, bu imkânsızdır. Yani $2^r = 4 \cdot 1/4$ ve $r = 0$, tıpkı @prop:tdsc-n2-n3 önermesindeki gibi.
+$\alpha$ için adaylar $\pm 1$, $\pm 3$'tür ve hepsine ulaşılır: $\alpha(T) = -9 \equiv -1$, $\alpha(3, 0) = 3$, $\alpha(-3, 0) = -3$. $y^2 = x^3 + 36x$ üzerinde $\bar{\alpha}(\bar{T}) = 36 \equiv 1$'dir ve negatif sınıflar gerçek testi geçemez. $d = 3$ için $N^2 = 3M^4 + 12e^4$ denklemi $N = 3N'$ ve $3N'^2 = M^4 + 4e^4$ verir. Dördüncü kuvvetler mod 3'te 0 ya da 1 olduğundan 3, $M$'yi ve $e$'yi böler. $d = 6$ için $N^2 = 6M^4 + 6e^4$ denklemi 3'ün $N$'yi bölmesini sağlar, sonra $M^4 + e^4$'ü böler, sonra yine $M$'yi ve $e$'yi böler. $d = 2$ için $N^2 = 2M^4 + 18e^4$ denklemi $N = 2N_1$ ve $2N_1^2 = M^4 + 9e^4$ verir. Dolayısıyla $M$ ve $e$ ikisi de tek sayıdır, $M^4 + 9e^4 \equiv 10 \pmod{16}$ ve $N_1^2 \equiv 5 \pmod 8$ olur, bu imkânsızdır. Yani $2^r = 4 \cdot 1/4$ ve $r = 0$, tıpkı @prop:tdsc-n2-n3 önermesindeki gibi.
 :::
 
 ::: solution exr:tdsc-grid-36
@@ -110,11 +110,11 @@ Geri kaydırmak formülü verir. Yani $x(2P) - e_1$ bir karedir. $2P = T_1$ oldu
 :::
 
 ::: solution exr:tdsc-rational-roots
-$y^2 = \prod (x - e_i)$ ise $(c^3y)^2 = \prod (c^2x - c^2e_i)$, dolayısıyla $(c^2x, c^3y)$ noktası $E' : Y^2 = \prod (X - c^2e_i)$ üzerindedir. $c^2e_i = c(ce_i)$ kökleri tam sayıdır. Dönüşümün tersi $(X, Y) \mapsto (X/c^2, Y/c^3)$'tür ve bu, izin verilebilir bir değişken dönüşümüdür, yani bir grup izomorfizmasıdır. Şimdi $c^2x - c^2e_i = c^2(x - e_i)$ ve özel değerler $c^4$ kadar değişir. İkisi de kareler modülünde aynı sınıflardır, dolayısıyla görüntünün $\delta'$ değeri noktanın $\delta$ değeridir. Yani $\delta(E(\mathbb{Q})) = \delta'(E'(\mathbb{Q}))$ sonludur ve $E(\mathbb{Q}) \cong E'(\mathbb{Q})$ grubunun rankı @thm:tdsc-rank-formula ile verilir.
+$y^2 = \prod (x - e_i)$ ise $(c^3y)^2 = \prod (c^2x - c^2e_i)$, dolayısıyla $(c^2x, c^3y)$ noktası $E' : Y^2 = \prod (X - c^2e_i)$ üzerindedir. $c^2e_i = c(ce_i)$ kökleri tam sayıdır. Dönüşümün tersi $(X, Y) \mapsto (X/c^2, Y/c^3)$'tür ve bu, izin verilebilir bir değişken dönüşümüdür, yani bir grup izomorfizmasıdır. Şimdi $c^2x - c^2e_i = c^2(x - e_i)$ ve özel değerler $c^4$ ile çarpılır. İkisi de kareler modülünde aynı sınıflardır, dolayısıyla görüntünün $\delta'$ değeri noktanın $\delta$ değeridir. Yani $\delta(E(\mathbb{Q})) = \delta'(E'(\mathbb{Q}))$ sonludur ve $E(\mathbb{Q}) \cong E'(\mathbb{Q})$ grubunun rankı @thm:tdsc-rank-formula ile verilir.
 :::
 
 ::: solution exr:tdsc-odd-classes
-(a) $\xi = p^k\epsilon$ yazın. @prop:tdsc-local-test gereğince $\xi$'nin sınıfı yalnızca $k$'nin 2 modülündeki değerine ve $\epsilon$'un mod $p$ kare olup olmadığına bağlıdır. Kare değilse $\epsilon/c$ karedir, yani $\epsilon$, $c$'nin sınıfındadır. Böylece sınıflar 1, $c$, $p$ ve $cp$ sınıflarıdır ve birbirinden farklıdır. (b) $c = 2$ alın. 10, 15 ve $1/5$ sayılarının değerlemesi tektir, dolayısıyla kare değildirler. $-1 \equiv 4 = 2^2$ ve $6 \equiv 1 \pmod 5$, yani $-1$ ve 6 karedir. (c) $-1$ bir tersinir elemandır, dolayısıyla $\mathbb{Q}_p$ içinde ancak ve ancak mod $p$ kare ise karedir. @thm:qres-euler-criterion gereğince bu, ancak ve ancak $(-1)^{(p-1)/2} = 1$ ise, yani $p \equiv 1 \pmod 4$ ise olur.
+(a) $\xi = p^k\epsilon$ yazın. @prop:tdsc-local-test gereğince $\xi$'nin sınıfı yalnızca $k$'nin 2 modülündeki değerine ve $\epsilon$'un mod $p$ kare olup olmadığına bağlıdır. Kare değilse $\epsilon/c$ karedir, yani $\epsilon$, $c$'nin sınıfındadır. Böylece sınıflar 1, $c$, $p$ ve $cp$ sınıflarıdır ve birbirinden farklıdır. (b) $c = 2$ alın. 10, 15 ve $1/5$ sayılarının değerlemesi tek sayıdır, dolayısıyla kare değildirler. $-1 \equiv 4 = 2^2$ ve $6 \equiv 1 \pmod 5$, yani $-1$ ve 6 karedir. (c) $-1$ bir tersinir elemandır, dolayısıyla $\mathbb{Q}_p$ içinde ancak ve ancak mod $p$ kare ise karedir. @thm:qres-euler-criterion gereğince bu, ancak ve ancak $(-1)^{(p-1)/2} = 1$ ise, yani $p \equiv 1 \pmod 4$ ise olur.
 :::
 
 ::: solution exr:tdsc-alpha-first
@@ -122,7 +122,7 @@ Burada $e_1 = 0$, dolayısıyla $P \neq O, T_1$ için $\varphi_1(P) = x - e_1 = 
 :::
 
 ::: solution exr:tdsc-selmer-cubic-local
-$\mathbb{R}$ üzerinde $(0, -(5/4)^{1/3}, 1)$ bir noktadır. $\mathbb{Q}_2$ üzerinde $x = y = 1$ alın ve $g(z) = 5z^3 + 7$ olsun. O zaman $g(1) = 12$ çifttir ve $g'(1) = 15$ tektir, dolayısıyla @thm:zn-hensel, $z = 1$'i $\mathbb{Z}_2$ içindeki bir köke yükseltir. $\mathbb{Q}_5$ üzerinde $y = 1$, $z = 0$ alın ve $g(x) = 3x^3 + 4$ olsun. O zaman $g(3) = 85 \equiv 0 \pmod 5$ ve $g'(3) = 81$, 5 ile aralarında asaldır, yani $x = 3$ yükselir.
+$\mathbb{R}$ üzerinde $(0, -(5/4)^{1/3}, 1)$ bir noktadır. $\mathbb{Q}_2$ üzerinde $x = y = 1$ alın ve $g(z) = 5z^3 + 7$ olsun. O zaman $g(1) = 12$ çifttir ve $g'(1) = 15$ tek sayıdır, dolayısıyla @thm:zn-hensel, $z = 1$'i $\mathbb{Z}_2$ içindeki bir köke yükseltir. $\mathbb{Q}_5$ üzerinde $y = 1$, $z = 0$ alın ve $g(x) = 3x^3 + 4$ olsun. O zaman $g(3) = 85 \equiv 0 \pmod 5$ ve $g'(3) = 81$, 5 ile aralarında asaldır, yani $x = 3$ yükselir.
 
 $\mathbb{Q}_3$ üzerinde $g(y) = 4y^3 + 5$'in türevi $12y^2$'dir ve her zaman 3'e bölünür, dolayısıyla Hensel yükseltmesi hemen uygulanmaz. Ama $g(7) = 1377 = 3^4 \cdot 17$. $y = 7 + 3s$ alın. O zaman $g(7 + 3s) = 9h(s)$ ve
 $$ h(s) = 12s^3 + 84s^2 + 196s + 153 . $$

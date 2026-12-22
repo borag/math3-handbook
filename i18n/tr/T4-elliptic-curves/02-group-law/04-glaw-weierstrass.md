@@ -68,7 +68,7 @@ $K$ cismi üzerinde bir eliptik eğri, projektif eğrisi tekil olmayan ve $O = [
 
 Yasanın tanımı yalnızca doğruları, $O$ bükümünü ve indirgenemezliği kullanır, bu yüzden uzun biçim için de anlamlıdır. Karakteristik 2 ve 3'te birleşme özelliği @sec:glaw-associativity kapsamında değildir; bkz. [@silverman2009, Önerme III.3.4(e)].
 
-::: theorem thm:glaw-nonsingular-delta (Diskriminant tekil noktaları sezer)
+::: theorem thm:glaw-nonsingular-delta (Diskriminant tekil noktaları saptar)
 $K$ üzerinde bir Weierstrass denklemi ancak ve ancak $\Delta \neq 0$ ise tekil değildir.
 :::
 

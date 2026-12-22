@@ -20,5 +20,5 @@ Bir konik, doğrunun bir kopyasıdır ve $\mathbb{F}_q$ üzerinde $q + 1$ noktas
 
 ::: check chk:cubc-link-g2
 1. $\mathbb{P}^2(\mathbb{F}_2)$ düzleminde $X + Y + Z = 0$ doğrusunun üç noktasını yazın ve üçüncünün ilk ikisinin toplamı olduğunu kontrol edin.
-2. $xz = y^2$ koniği $y^3 = xz^2$ kübiğini keser. $[s^2 : st : t^2]$ yerine koyun ve 6. dereceden ikili formu ve köklerini bulun.
+2. $xz = y^2$ koniği $y^3 = xz^2$ kübiğini keser. $[s^2 : st : t^2]$ noktasını denklemde yerine koyun ve 6. dereceden ikili formu ve köklerini bulun.
 :::

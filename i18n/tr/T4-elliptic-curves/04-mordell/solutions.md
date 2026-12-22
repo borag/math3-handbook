@@ -88,15 +88,15 @@ $h(P) = \log 3$ ve $h(2P) = \log 129$, yani $h(2P) - 4h(P) = \log(129/81) = 0.46
 ::: solution exr:mord-x3-plus-1-mod-2
 (a) $x \mapsto x - 1$ yazın: $y^2 = (x - 1)^3 + 1 = x^3 - 3x^2 + 3x$, yani $a = -3$, $b = 3$. Noktalar $T = (0, 0)$, $(1, \pm 1)$ ve $(3, \pm 3)$'tür. Eş eğri $\bar{E} : y^2 = x^3 + 6x^2 - 3x$'tir.
 
-(b) Adaylar $\pm 1$, $\pm 3$'tür. $x < 0$ için $x^2 - 3x + 3 > 0$ olduğundan $x(x^2 - 3x + 3) < 0$ bir kare değildir, bu yüzden negatif sınıflar görülmez. $\alpha(O) = 1$ ve $\alpha(T) = 3$. Yani $\alpha(\Gamma) = \{1, 3\}$.
+(b) Adaylar $\pm 1$, $\pm 3$'tür. $x < 0$ için $x^2 - 3x + 3 > 0$ olduğundan $x(x^2 - 3x + 3) < 0$ bir kare değildir, bu yüzden negatif sınıflar elde edilmez. $\alpha(O) = 1$ ve $\alpha(T) = 3$. Yani $\alpha(\Gamma) = \{1, 3\}$.
 
-(c) $\bar{\alpha}(\bar{T}) = \bar{b} = -3$. $d = -1$ için @eq:mord-quartic denklemi $N^2 = -M^4 + 6M^2e^2 + 3e^4$ olur ve $\gcd(m, e) = 1$ olduğundan $\gcd(M, e) = 1$'dir. 3 modülünde bu $N^2 \equiv -M^4$ olur. $3 \nmid M$ ise $-M^4 \equiv 2$ olur ve bu, 3 modülünde bir kare değildir. $3 \mid M$ ise $3 \mid N$ olur ve $3e^4 = N^2 + M^4 - 6M^2e^2$ sayısı 9'a bölünür, yani $3 \mid e$ olur ve bu bir çelişkidir. Demek ki $-1$ görülmez. Görüntü, $-3$'ü içeren ama $-1$'i içermeyen bir gruptur, bu yüzden $3 = (-1)(-3)$ de görülmez. Dolayısıyla $\bar{\alpha}(\bar{\Gamma}) = \{1, -3\}$.
+(c) $\bar{\alpha}(\bar{T}) = \bar{b} = -3$. $d = -1$ için @eq:mord-quartic denklemi $N^2 = -M^4 + 6M^2e^2 + 3e^4$ olur ve $\gcd(m, e) = 1$ olduğundan $\gcd(M, e) = 1$'dir. 3 modülünde bu $N^2 \equiv -M^4$ olur. $3 \nmid M$ ise $-M^4 \equiv 2$ olur ve bu, 3 modülünde bir kare değildir. $3 \mid M$ ise $3 \mid N$ olur ve $3e^4 = N^2 + M^4 - 6M^2e^2$ sayısı 9'a bölünür, yani $3 \mid e$ olur ve bu bir çelişkidir. Demek ki $-1$ elde edilmez. Görüntü, $-3$'ü içeren ama $-1$'i içermeyen bir gruptur, bu yüzden $3 = (-1)(-3)$ de elde edilmez. Dolayısıyla $\bar{\alpha}(\bar{\Gamma}) = \{1, -3\}$.
 
 (d) $a^2 - 4b = -3$ bir kare değildir, bu yüzden $\varepsilon = 2$ ve $[\Gamma : 2\Gamma] = 2 \cdot 2/2 = 2$. Ayrıca $2^r = 4/4 = 1$, yani $r = 0$ ve bu Euler teoremiyle uyumludur.
 :::
 
 ::: solution exr:mord-x3-minus-x-rank
-@exr:mord-alpha-x3-minus-x gereğince $|\alpha(\Gamma)| = 2$. Eş eğri $\bar{E} : y^2 = x^3 + 4x$'tir ve adayları $\pm 1$, $\pm 2$'dir. $\bar{x} < 0$ için $\bar{x}(\bar{x}^2 + 4) < 0$ olduğundan negatif sınıflar görülmez. $\bar{\alpha}(\bar{T}) = 4 = 1$ ve $8 + 8 = 16$ olduğundan $(2, 4)$ noktası $\bar{E}$ üzerindedir, yani 2 görülür. Böylece $|\bar{\alpha}(\bar{\Gamma})| = 2$ ve $2^r = 2 \cdot 2/4 = 1$, yani $r = 0$. Burada $a^2 - 4b = 4$ bir kare olduğundan $\varepsilon = 1$ ve $[\Gamma : 2\Gamma] = 4$.
+@exr:mord-alpha-x3-minus-x gereğince $|\alpha(\Gamma)| = 2$. Eş eğri $\bar{E} : y^2 = x^3 + 4x$'tir ve adayları $\pm 1$, $\pm 2$'dir. $\bar{x} < 0$ için $\bar{x}(\bar{x}^2 + 4) < 0$ olduğundan negatif sınıflar elde edilmez. $\bar{\alpha}(\bar{T}) = 4 = 1$ ve $8 + 8 = 16$ olduğundan $(2, 4)$ noktası $\bar{E}$ üzerindedir, yani 2 elde edilir. Böylece $|\bar{\alpha}(\bar{\Gamma})| = 2$ ve $2^r = 2 \cdot 2/4 = 1$, yani $r = 0$. Burada $a^2 - 4b = 4$ bir kare olduğundan $\varepsilon = 1$ ve $[\Gamma : 2\Gamma] = 4$.
 :::
 
 ::: solution exr:mord-x3-plus-x-rank
@@ -104,7 +104,7 @@ Burada $a = 0$, $b = 1$ ve adaylar $\pm 1$'dir. $x < 0$ için $x(x^2 + 1) < 0$ o
 :::
 
 ::: solution exr:mord-canonical-37a
-$n = 0, \dots, 12$ için değerler $0$, $0$, $0.0433217$, $0.0502949$, $0.0511006$, $0.0511008$, $0.0511014$, $0.0511034$, $0.0511106$ ve $n = 9$ ile 12 için $0.0511114$'tür. Yani dört basamağa kadar $\hat{h}(P) = 0.05111$. İlk dört basamak $n = 8$'den itibaren 5111'dir. $x(2^{12}P)$ sayısının payı yaklaşık 372 000 basamaklıdır.
+$n = 0, \dots, 12$ için değerler $0$, $0$, $0.0433217$, $0.0502949$, $0.0511006$, $0.0511008$, $0.0511014$, $0.0511034$, $0.0511106$ ve $n = 9$'dan 12'ye kadar $0.0511114$'tür. Yani dört basamağa kadar $\hat{h}(P) = 0.05111$. İlk dört basamak $n = 8$'den itibaren 5111'dir. $x(2^{12}P)$ sayısının payı yaklaşık 372 000 basamaklıdır.
 :::
 
 ::: solution exr:mord-descent-m
@@ -151,7 +151,7 @@ Yani $\bar{\alpha}$, çekirdeği $\phi(\Gamma)$ olan bir homomorfizmadır.
 
 (c) Burada $\Phi = X^4 + 16X$ ve $\Psi = 4X^3 - 8$. 100 ile çarpılmış hâliyle dördüncü dereceden polinom şudur:
 $$ 100X^4 - 516X^3 + 1600X + 1032 = (X - 3)(100X^3 - 216X^2 - 648X - 344) . $$
-Üçüncü dereceden çarpan $4(25X^3 - 54X^2 - 162X - 86)$'dır ve $\pm 1, \pm 2, \pm 43, \pm 86$ adaylarının 1, 5 ya da 25'e bölünmüş hiçbiri kök değildir. Yani tek rasyonel kök $X = 3$'tür ve noktalar $(3, \pm 5)$'tir. $2(3, -5) = -P$ olduğundan, tek rasyonel yarı $Q = (3, 5)$'tir.
+Üçüncü dereceden çarpan $4(25X^3 - 54X^2 - 162X - 86)$'dır ve $\pm 1, \pm 2, \pm 43, \pm 86$ adaylarının 1'e, 5'e ya da 25'e bölünmesiyle elde edilen sayıların hiçbiri kök değildir. Yani tek rasyonel kök $X = 3$'tür ve noktalar $(3, \pm 5)$'tir. $2(3, -5) = -P$ olduğundan, tek rasyonel yarı $Q = (3, 5)$'tir.
 :::
 
 ::: solution exr:mord-weil1929

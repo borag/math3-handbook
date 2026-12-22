@@ -75,7 +75,7 @@ Abel eliptik integrali tersine çevirdi ve çift periyotlu fonksiyonları buldu 
 :::
 
 ::: exercise exr:ctor-eisenstein1847 {level=4 source=eisenstein1847}
-Eisenstein eliptik fonksiyonları $E_k(z) = \sum_{\omega \in \Lambda}(z - \omega)^{-k}$ toplamlarından kurdu [@eisenstein1847]. (a) $E_k$'nin $k \geq 3$ için yakınsadığını ve eliptik olduğunu, ayrıca $\wp' = -2E_3$ olduğunu gösterin. (b) Tek $k$ için $G_k(\Lambda) = 0$ olduğunu gösterin. (c) $\operatorname{Im}\tau > 0$ için Lipschitz formülünü alın: $\sum_{n \in \mathbb{Z}}(\tau + n)^{-4} = \tfrac{(2\pi i)^4}{6}\sum_{r \geq 1} r^3q^r$. Buradan $G_4(\Lambda_\tau) = \tfrac{\pi^4}{45}\big(1 + 240\sum\sigma_3(n)q^n\big)$ eşitliğini ve @eq:ctor-q-series içindeki $g_2$ formülünü çıkarın.
+Eisenstein eliptik fonksiyonları $E_k(z) = \sum_{\omega \in \Lambda}(z - \omega)^{-k}$ toplamlarından kurdu [@eisenstein1847]. (a) $E_k$'nin $k \geq 3$ için yakınsadığını ve eliptik olduğunu, ayrıca $\wp' = -2E_3$ olduğunu gösterin. (b) Tek sayı olan $k$ için $G_k(\Lambda) = 0$ olduğunu gösterin. (c) $\operatorname{Im}\tau > 0$ için Lipschitz formülünü alın: $\sum_{n \in \mathbb{Z}}(\tau + n)^{-4} = \tfrac{(2\pi i)^4}{6}\sum_{r \geq 1} r^3q^r$. Buradan $G_4(\Lambda_\tau) = \tfrac{\pi^4}{45}\big(1 + 240\sum\sigma_3(n)q^n\big)$ eşitliğini ve @eq:ctor-q-series içindeki $g_2$ formülünü çıkarın.
 :::
 
 ## Konuşalım

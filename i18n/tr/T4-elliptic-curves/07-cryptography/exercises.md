@@ -71,7 +71,7 @@ $p = 100000000003$ ve $q = 999999999989$ 12 basamaklı iki asal sayı olsun ve $
 :::
 
 ::: exercise exr:eccr-supersingular {level=4 source=koblitz1987}
-Koblitz, $y^2 + y = x^3$ gibi $\mathbb{F}_{2^m}$ üzerindeki eğrileri önermiştir ve Miller aynı öneriyi asal cisimler üzerinde yapmıştır [@koblitz1987; @miller1986]. $m$ tek ve $q = 2^m$ olsun. (a) $x \mapsto x^3$ dönüşümünün $\mathbb{F}_q$ üzerinde birebir örten olduğunu gösterin. (b) $\operatorname{Tr}(c) = c + c^2 + c^4 + \dots + c^{2^{m-1}}$ olmak üzere, $y^2 + y = c$ denkleminin $\operatorname{Tr}(c) = 0$ ise iki $y$ çözümü olduğunu, aksi hâlde hiç çözümü olmadığını gösterin. (c) $\#E(\mathbb{F}_q) = q + 1$ olduğunu çıkarın; böylece $E$ süpertekildir (@def:ecff-supersingular). (d) @sec:eccr-attacks kısmındaki MOV saldırısının bu eğriyi neden zayıf kıldığını açıklayın.
+Koblitz, $y^2 + y = x^3$ gibi $\mathbb{F}_{2^m}$ üzerindeki eğrileri önermiştir ve Miller aynı öneriyi asal cisimler üzerinde yapmıştır [@koblitz1987; @miller1986]. $m$ tek sayı ve $q = 2^m$ olsun. (a) $x \mapsto x^3$ dönüşümünün $\mathbb{F}_q$ üzerinde birebir örten olduğunu gösterin. (b) $\operatorname{Tr}(c) = c + c^2 + c^4 + \dots + c^{2^{m-1}}$ olmak üzere, $y^2 + y = c$ denkleminin $\operatorname{Tr}(c) = 0$ ise iki $y$ çözümü olduğunu, aksi hâlde hiç çözümü olmadığını gösterin. (c) $\#E(\mathbb{F}_q) = q + 1$ olduğunu çıkarın; böylece $E$ süpertekildir (@def:ecff-supersingular). (d) @sec:eccr-attacks kısmındaki MOV saldırısının bu eğriyi neden zayıf kıldığını açıklayın.
 :::
 
 ::: exercise exr:eccr-ecm-fixed-order {level=4 source=lenstra1987}

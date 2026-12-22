@@ -53,7 +53,7 @@ $y^2 + y = x^3 - x$ eğrisinde $\Gamma = \mathbb{Z}P$, naif yükseklikle birlikt
 - $10P = O + 2 \cdot 5P$, yani $P_2 = 5P$, yüksekliği $1.39$.
 - $5P = P + 2 \cdot 2P$, yani $P_3 = 2P$, yüksekliği 0.
 
-Yükseklikler, (c)'nin öngördüğü gibi her adımda yaklaşık 4 kat düşer. İspat, yükseklik $\kappa + \kappa'$'yi aşmadığı anda durur. Bu eğri için bu sabitleri hesaplamadık, bu yüzden resim, yarıya bölmeyi 0 yüksekliğine kadar sürdürür.
+Yükseklikler, (c)'nin öngördüğü gibi her adımda yaklaşık dörtte birine iner. İspat, yükseklik $\kappa + \kappa'$'yi aşmadığı anda durur. Bu eğri için bu sabitleri hesaplamadık, bu yüzden resim, yarıya bölmeyi 0 yüksekliğine kadar sürdürür.
 
 ::: figure fig:mord-descent {fig=t4-mord-descent width=0.9}
 $y^2 + y = x^3 - x$ üzerinde, $P = (0, 0)$ ile $20P$'den iniş. Her adım bir yan küme temsilcisini, $O$ ya da $P$'yi, çıkarır ve yarıya böler. Yükseklikler $20.34$'ten $5.08$'e, $1.39$'a ve 0'a düşer.
@@ -61,7 +61,7 @@ $y^2 + y = x^3 - x$ üzerinde, $P = (0, 0)$ ile $20P$'den iniş. Her adım bir y
 
 ## Her varsayım neden gereklidir
 
-(a), (c) ya da (d) varsayımından birini kaldırmak teoremi bozar. Aşağıdaki her örnekte grup sonlu üreteçli değildir ve varsayımlardan tek biri sağlanmaz.
+(a), (c) ya da (d) varsayımından birini kaldırmak teoremi bozar. Aşağıdaki her örnekte grup sonlu üreteçli değildir ve varsayımlardan yalnızca biri sağlanmaz.
 
 - $h = 0$ ile $(\mathbb{Q}, +)$ grubunda (b) ve (c) sağlanır ve $\mathbb{Q}/2\mathbb{Q} = 0$'dır. (a) sağlanmaz.
 - @def:mord-height tanımındaki $h$ yüksekliğiyle $(\mathbb{Q}, +)$ grubunda (a) ve (d) sağlanır ve $H(x + y) \leq 2H(x)H(y)$ olduğundan (b) sağlanır. $h(2x) \leq h(x) + \log 2$ olduğundan (c) sağlanmaz.

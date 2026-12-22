@@ -66,9 +66,9 @@ func DoubleAdd(E *Curve, n *big.Int, P Point) (Point, int, int, error) {
 
 Bir eğri üzerinde çıkarma, toplama ile aynı maliyettedir; çünkü $-(x, y) = (x, y')$ ve $y' = -y$. Bu yüzden basamaklar $-1$, $0$ ve $1$ olabilir. $d_i \in \{-1, 0, 1\}$ olmak üzere $n = \sum_i d_i 2^i$ biçimindeki işaretli bir ikili açılım aynı döngüyü çalıştırır; $d_i = -1$ olduğunda $R \leftarrow R - P$ yapılır.
 
-Yararlı açılımda yan yana iki sıfırdan farklı basamak bulunmaz. Buna bitişik olmayan biçim denir ve basamaklar sağdan gelir. $n$ çift ise basamak 0'dır. $n$ tek ise basamak $d = 2 - (n \bmod 4)$ olur ve bu 1 ya da $-1$'dir. Her iki durumda da $n$ yerine $(n - d)/2$ alınır ve devam edilir:
-$$ d = \begin{cases} 0 , & n \text{ çift} , \\ 2 - (n \bmod 4) , & n \text{ tek} , \end{cases} \qquad n \leftarrow \frac{n - d}{2} . $$ {#eq:eccr-naf}
-Tek $n$ için $d$ seçimi $n - d$'yi 4'e bölünebilir yapar. Bu yüzden sonraki basamak 0'dır ve yan yana iki sıfırdan farklı basamak olmaz.
+Yararlı açılımda sıfırdan farklı iki basamak yan yana bulunmaz. Buna bitişik olmayan biçim denir ve basamaklar sağdan gelir. $n$ çift sayı ise basamak 0'dır. $n$ tek sayı ise basamak $d = 2 - (n \bmod 4)$ olur ve bu 1 ya da $-1$'dir. Her iki durumda da $n$ yerine $(n - d)/2$ alınır ve devam edilir:
+$$ d = \begin{cases} 0 , & n \text{ çift sayı} , \\ 2 - (n \bmod 4) , & n \text{ tek sayı} , \end{cases} \qquad n \leftarrow \frac{n - d}{2} . $$ {#eq:eccr-naf}
+Tek sayı olan $n$ için $d$ seçimi $n - d$'yi 4'e bölünebilir yapar. Bu yüzden sonraki basamak 0'dır ve sıfırdan farklı iki basamak yan yana gelmez.
 
 $n = 255 = 11111111_2$ için düz ikiye katla ve topla 7 ikiye katlama ve 7 toplama yapar. İşaretli biçim $255 = 2^8 - 1$ olduğundan 8 ikiye katlama ve bir çıkarma yapar. $n = 1000$ için ikili biçimde altı tane 1 basamağı vardır; $2^{10} - 2^5 + 2^3$ işaretli biçiminde ise sıfırdan farklı üç basamak vardır.
 

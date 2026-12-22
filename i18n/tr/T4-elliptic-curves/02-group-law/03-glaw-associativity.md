@@ -14,7 +14,7 @@ Bu kısımda $E$, $K$ üzerinde $y^2 = x^3 + ax + b$ tekil olmayan kübiktir. Pr
 
 1. $A + B = O * (A * B)$ olduğundan şunu ispatlamak yeterlidir:
 $$ (P + Q) * R = P * (Q + R) . $$ {#eq:glaw-assoc-star}
-2. $P$, $Q$, $R$ noktalarından kurulan dokuz nokta farklı olduğunda @eq:glaw-assoc-star eşitliğini ispatlayın.
+2. $P$, $Q$, $R$ noktalarından kurulan dokuz nokta birbirinden farklı olduğunda @eq:glaw-assoc-star eşitliğini ispatlayın.
 3. Süreklilikle $\mathbb{C}$ üzerindeki bütün üçlülere genişletin.
 4. Bütün cisimlere genişletin.
 
@@ -84,7 +84,7 @@ Burada $X = (P + Q) * R$ ve $Y = P * (Q + R)$, @eq:glaw-assoc-star eşitliğinin
 Birleşme yasasının iki tarafı, gerçek kübik $y^2 = x^3 - 2x + 2$ üzerinde. Solda: $P + Q$ ve sonra $(P + Q) + R$. Sağda: $Q + R$ ve sonra $P + (Q + R)$. İki kuruluş da, daha büyük çizilen aynı noktada biter.
 :::
 
-$P$, $Q$, $R$, $P * Q$, $P + Q$, $Q * R$, $Q + R$, $O$, $X$ dokuz noktasının farklı olduğunu varsayalım. @thm:glaw-cayley-bacharach teoremini $F_1 = F_E$, $F_2 = \ell_1 \ell_2 \ell_3$ ve dokuzuncu nokta olarak $X$ ile uygulayın.
+$P$, $Q$, $R$, $P * Q$, $P + Q$, $Q * R$, $Q + R$, $O$, $X$ dokuz noktasının birbirinden farklı olduğunu varsayalım. @thm:glaw-cayley-bacharach teoremini $F_1 = F_E$, $F_2 = \ell_1 \ell_2 \ell_3$ ve dokuzuncu nokta olarak $X$ ile uygulayın.
 
 - Dokuz noktanın her biri bir $\ell_i$ üzerindedir, dolayısıyla $F_E$ gibi $F_2$ de dokuzunda sıfırdır.
 - $F_E$'nin hiçbir $L$ doğrusal çarpanı yoktur, çünkü öyle olsaydı $L = 0$ doğrusu $E$'nin geri kalanıyla tekil bir noktada kesişirdi. Bu yüzden $F_2$, $F_E$'nin katı değildir ve $E$ indirgenemezdir.

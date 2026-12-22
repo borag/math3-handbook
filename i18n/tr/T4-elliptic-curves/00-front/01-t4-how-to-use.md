@@ -14,7 +14,7 @@ Bu kitabın on iki bölümü, kısa başlıklarla, beş kesimde. Her kesim Kesim
 
 ## Neden okumalı
 
-Eliptik eğriler üç yolun kesiştiği yerde durur. Birincisi en eskisidir: denklemlerin rasyonel çözümleri. Kongrüent sayı problemi, hangi doğal sayıların kenarları rasyonel olan dik üçgenlerin alanı olduğunu sorar ve bu, $y^2 = x^3 - n^2x$ eğrisinin rasyonel noktaları hakkında bir sorudur. İkinci yol kriptografidir. Sonlu bir cisim üzerindeki bir eğrinin nokta grubunda bir ayrık logaritma problemi vardır ve iyi seçilmiş bir eğride bilinen en iyi saldırılar üstel zaman alır. Bu yüzden telefonunuzun ve tarayıcınızın gizli anahtar değişimlerinin çoğu eliptik eğriler üzerindeki noktalarla hesap yapar. Aynı gruplar Lenstra'nın çarpanlara ayırma yöntemini de verir. Üçüncü yol Fermat'nın son teoremidir. Frey, $a^p + b^p = c^p$ denkleminin bir çözümüne bir eğri bağladı ve Ribet bu eğrinin modüler olamayacağını ispatladı. Wiles, Taylor ile birlikte, bu eğrinin modüler olması gerektiğini ispatladı; dolayısıyla böyle bir çözüm var olamaz. Kitap bu teoremle ve Milenyum Problemlerinden biri olan Birch ve Swinnerton-Dyer sanısıyla biter.
+Eliptik eğriler üç yolun kesiştiği yerde durur. Birincisi en eskisidir: denklemlerin rasyonel çözümleri. Kongrüent sayı problemi, hangi doğal sayıların kenarları rasyonel olan dik üçgenlerin alanı olduğunu sorar ve bu, $y^2 = x^3 - n^2x$ eğrisinin rasyonel noktaları hakkında bir sorudur. İkinci yol kriptografidir. Sonlu bir cisim üzerindeki bir eğrinin nokta grubunda bir ayrık logaritma problemi vardır ve iyi seçilmiş bir eğride bilinen en iyi saldırılar üstel zaman alır. Bu yüzden telefonunuzun ve tarayıcınızın gizli anahtar değişimlerinin birçoğu eliptik eğriler üzerindeki noktalarla hesap yapar. Aynı gruplar Lenstra'nın çarpanlara ayırma yöntemini de verir. Üçüncü yol Fermat'nın son teoremidir. Frey, $a^p + b^p = c^p$ denkleminin bir çözümüne bir eğri bağladı ve Ribet bu eğrinin modüler olamayacağını ispatladı. Wiles, Taylor ile birlikte, bu eğrinin modüler olması gerektiğini ispatladı; dolayısıyla böyle bir çözüm var olamaz. Kitap bu teoremle ve Milenyum Problemlerinden biri olan Birch ve Swinnerton-Dyer sanısıyla biter.
 
 Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
@@ -35,13 +35,13 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, T1 Temel Sayı Teorisi, A5 Galois Teorisi ve N5 Karmaşık Analiz kitaplarını bitirmiş, üniversitenin üçüncü yılındaki öğrenciler içindir. Kendi başına öğrenen yetişkinler için de yazılmıştır. Üçüncü yılın sayı teorisi kitabıdır. T10 Değişmeli Çeşitler, T12 Galois Temsilleri, T16 Eliptik Eğrilerin Aritmetiği ve C9 Kriptografi ondan başlar.
 
-T1'in Bölüm 1 ile 4 arası ve Bölüm 6 ile 9 arası gerekir: denklikler, ilkel kökler, karesel kalanlar ve karşılıklılık, ve en önemlisi Bölüm 9'daki Diofant denklemleri. O bölüm bir çemberin rasyonel noktalarını bir noktasından geçen doğrularla buldu ve $x^4 + y^4 = z^2$ denkleminin pozitif tam sayılarda çözümü olmadığını iniş yoluyla ispatladı. İki fikir de bu kitabın ilk dört bölümünde geri gelir. Bölüm 3 ayrıca T1, Kısım 10.2'deki $p$-adik değerlemeyi, Bölüm 7 ise T1, Bölüm 11'deki çarpanlara ayırma yöntemlerini kullanır.
+T1'in Bölüm 1-4 ve Bölüm 6-9 gerekir: denklikler, ilkel kökler, karesel kalanlar ve karşılıklılık, ve en önemlisi Bölüm 9'daki Diofant denklemleri. O bölüm bir çemberin rasyonel noktalarını bir noktasından geçen doğrularla buldu ve $x^4 + y^4 = z^2$ denkleminin pozitif tam sayılarda çözümü olmadığını iniş yoluyla ispatladı. İki fikir de bu kitabın ilk dört bölümünde geri gelir. Bölüm 3 ayrıca T1, Kısım 10.2'deki $p$-adik değerlemeyi, Bölüm 7 ise T1, Bölüm 11'deki çarpanlara ayırma yöntemlerini kullanır.
 
 A5'in çekirdeği, yani Bölüm 1, 2, 4 ve 6, ayrıca Bölüm 5, 7, 10 ve 12 gerekir. Bunlar cisim genişlemelerini ve derecelerini, parçalanma cisimlerini, Galois teorisinin temel teoremini, sonlu cisimleri ve onların Frobenius otomorfizmasını, bir polinomun diskriminantını ve ters limitleri kapsar. Bu kitabın Bölüm 4'ü ayrıca A5, Bölüm 8'deki Kummer genişlemelerini kullanır. Bölüm 1 ayrıca A5, Bölüm 11'deki cebirsel kapanışı ve Lüroth teoremini kullanır. A3'ten sonlu üreteçli değişmeli grupların yapı teoremi (A3, Bölüm 8) gerekir.
 
-N5'in çekirdeği, yani Bölüm 1 ile 6 arası, ayrıca Bölüm 11 ile 13 arası gerekir. N5'in Bölüm 12 ve 13'ünün kullandığı N5, Kısım 8.6 ile Kısım 9.1 ve 9.2 de gerekir. N5'in Bölüm 13'ü periyot kafesini, Weierstrass $\wp$ fonksiyonunu ve onun diferansiyel denklemini, $\mathbb{C}$ üzerindeki eliptik eğriyi ve bir kafesin j-değişmezini kurdu. Bu kitabın Bölüm 8'i oradan başlar. Bölüm 6 ve 12, N5, Bölüm 12'deki Riemann zeta fonksiyonunu ve onun Euler çarpımını kullanır.
+N5'in çekirdeği, yani Bölüm 1-6, ayrıca Bölüm 11-13 gerekir. N5'in Bölüm 12 ve 13'ünün kullandığı N5, Kısım 8.6 ile Kısım 9.1 ve 9.2 de gerekir. N5'in Bölüm 13'ü periyot kafesini, Weierstrass $\wp$ fonksiyonunu ve onun diferansiyel denklemini, $\mathbb{C}$ üzerindeki eliptik eğriyi ve bir kafesin j-değişmezini kurdu. Bu kitabın Bölüm 8'i oradan başlar. Bölüm 6 ve 12, N5, Bölüm 12'deki Riemann zeta fonksiyonunu ve onun Euler çarpımını kullanır.
 
-Bu kitabın dolaylı olarak dayandığı kitaplar arasında A1 ile A4 arası, F1, N1 ile N3 arası ve okul ciltleri de vardır. Önce @sec:t4-are-you-ready kısmındaki testi çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten T1, A3, A5 ya da N5 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
+Bu kitabın dolaylı olarak dayandığı kitaplar arasında A1-A4, F1, N1-N3 ve okul ciltleri de vardır. Önce @sec:t4-are-you-ready kısmındaki testi çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten T1, A3, A5 ya da N5 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -70,7 +70,7 @@ Dört eğri her bölümde geri gelir.
 - $y^2 = x^3 - 2$ üzerinde $(3, 5)$ noktasının mertebesi sonsuzdur ve $2(3, 5) = (129/100, -383/1000)$ olur.
 - $y^2 = x^3 + 1$ üzerinde rasyonel noktalar $O$, $(-1, 0)$, $(0, \pm 1)$ ve $(2, \pm 3)$ noktalarıdır. Bunlar mertebesi 6 olan devirli bir grup oluşturur.
 - $y^2 = x^3 - x$ üzerinde rasyonel noktalar $O$, $(0, 0)$ ve $(\pm 1, 0)$ noktalarıdır. Başka nokta olmaması, 1'in kongrüent sayı olmadığını söyler.
-- Kondüktörü 37 olan $y^2 + y = x^3 - x$ eğrisinde $(0, 0)$ noktası bütün rasyonel noktaları üretir. $P = (0, 0)$ için $P$'nin $2P$ ile $6P$ arasındaki katları $(1, 0)$, $(-1, -1)$, $(2, -3)$, $(1/4, -5/8)$ ve $(6, 14)$ noktalarıdır.
+- Kondüktörü 37 olan $y^2 + y = x^3 - x$ eğrisinde $(0, 0)$ noktası bütün rasyonel noktaları üretir. $P = (0, 0)$ için $P$'nin $2P$'den $6P$'ye kadar olan katları $(1, 0)$, $(-1, -1)$, $(2, -3)$, $(1/4, -5/8)$ ve $(6, 14)$ noktalarıdır.
 
 Genel bir teoremi okumadan önce onu bu eğrilerden biri üzerinde kontrol edin.
 
@@ -90,14 +90,14 @@ Bu kitapta $h$ bir yüksekliktir, sayısal bir yöntemin adımı değildir; Böl
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ve 2, eğrileri ve onların grubunu verir. Projektif düzlemi, doğruların kübiklerle kesişmesini, tekil ve tekil olmayan kübikleri içerir. Sonra kiriş-teğet kuralı, bu kuralın bir grup verdiğinin ispatı ve Weierstrass denklemleri gelir. Kesim II, Bölüm 3 ile 5 arası, rasyonel noktalar hakkındadır: sonlu mertebeli noktalar ve Nagell-Lutz teoremi, yükseklikler ve Mordell teoremi, 2-iniş ile ranklar. Kesim III, Bölüm 6 ve 7, sonlu cisimler üzerinde nokta sayar, ispatını Kısım 9.4'ün tamamladığı Hasse sınırını verir ve grupları kriptografi ve çarpanlara ayırma için kullanır. Kesim IV, Bölüm 8 ile 10 arası, $\mathbb{C}$ üzerine geçer: karmaşık bir tor olarak eğri, izojeniler ve endomorfizmalar ve karmaşık çarpıma ilk bakış. Kesim V, Bölüm 11 ve 12, iki ünlü problemi ele alır. Bunlar, Tunnell teoremiyle birlikte kongrüent sayılar ve modülerlik ile Fermat'nın son teoremiyle birlikte Birch ve Swinnerton-Dyer sanısıdır.
+Kesim I, Bölüm 1 ve 2, eğrileri ve onların grubunu verir. Projektif düzlemi, doğruların kübiklerle kesişmesini, tekil ve tekil olmayan kübikleri içerir. Sonra kiriş-teğet kuralı, bu kuralın bir grup verdiğinin ispatı ve Weierstrass denklemleri gelir. Kesim II, Bölüm 3-5, rasyonel noktalar hakkındadır: sonlu mertebeli noktalar ve Nagell-Lutz teoremi, yükseklikler ve Mordell teoremi, 2-iniş ile ranklar. Kesim III, Bölüm 6 ve 7, sonlu cisimler üzerinde nokta sayar, ispatını Kısım 9.4'ün tamamladığı Hasse sınırını verir ve grupları kriptografi ve çarpanlara ayırma için kullanır. Kesim IV, Bölüm 8-10, $\mathbb{C}$ üzerine geçer: karmaşık bir tor olarak eğri, izojeniler ve endomorfizmalar ve karmaşık çarpıma ilk bakış. Kesim V, Bölüm 11 ve 12, iki ünlü problemi ele alır. Bunlar, Tunnell teoremiyle birlikte kongrüent sayılar ve modülerlik ile Fermat'nın son teoremiyle birlikte Birch ve Swinnerton-Dyer sanısıdır.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
-- Her okur için çekirdek: Bölüm 1 ile 4 arası.
+- Her okur için çekirdek: Bölüm 1-4.
 - Rasyonel noktalara giden yol: çekirdek, sonra Bölüm 5, 6, 8, 11 ve 12.
-- Kriptografiye ve hesaplamaya giden yol (C9): Bölüm 1 ile 4 arası ve 6 ile 9 arası.
+- Kriptografiye ve hesaplamaya giden yol (C9): Bölüm 1-4 ve 6-9.
 - Karmaşık çarpıma ve modüler formlara giden yol (T12 ve T16): çekirdek, sonra Bölüm 5, 6, 8, 9, 10 ve 12.
-- Bir dönemlik ders: Bölüm 1 ile 7 arası, proje olarak da Bölüm 11. Kısım 9.4, Hasse sınırının ispatını tamamlar.
+- Bir dönemlik ders: Bölüm 1-7, proje olarak da Bölüm 11. Kısım 9.4, Hasse sınırının ispatını tamamlar.

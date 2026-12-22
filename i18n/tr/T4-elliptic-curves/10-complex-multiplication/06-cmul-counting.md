@@ -10,7 +10,7 @@ Bölüm 6, $p \equiv 3 \pmod 4$ için $y^2 = x^3 - x$ eğrisinin $\mathbb{F}_p$ 
 
 ## Frobenius ve [i]
 
-$p$ bir tek asal olsun ve $E : y^2 = x^3 - x$ eğrisini $\mathbb{F}_p$ üzerinde alalım. Diskriminantı $64 \neq 0$'dır. $i^2 = -1$ olacak şekilde bir $i \in \mathbb{F}_{p^2}$ seçin. $[i](x, y) = (-x, iy)$ formülü, $E$'nin $\overline{\mathbb{F}}_p$ üzerinde bir endomorfizmasını tanımlar. Bölüm 9'daki argüman $[i]^2 = [-1]$ ve $\deg(a + b[i]) = a^2 + b^2$ sonuçlarını verir (@sec:isog-endomorphisms). $[i]^2 = [-1]$ bağıntısı formülden hemen çıkar. Derece formülü ise $t = 0$ ile @thm:isog-endomorphism-classification teoreminin 1. maddesinden gelir. İkisi de 2'den farklı her karakteristikte geçerlidir. $\varphi(x, y) = (x^p, y^p)$ Frobenius endomorfizması olsun (@def:ecff-frobenius). O zaman
+$p$ tek sayı olan bir asal olsun ve $E : y^2 = x^3 - x$ eğrisini $\mathbb{F}_p$ üzerinde alalım. Diskriminantı $64 \neq 0$'dır. $i^2 = -1$ olacak şekilde bir $i \in \mathbb{F}_{p^2}$ seçin. $[i](x, y) = (-x, iy)$ formülü, $E$'nin $\overline{\mathbb{F}}_p$ üzerinde bir endomorfizmasını tanımlar. Bölüm 9'daki argüman $[i]^2 = [-1]$ ve $\deg(a + b[i]) = a^2 + b^2$ sonuçlarını verir (@sec:isog-endomorphisms). $[i]^2 = [-1]$ bağıntısı formülden hemen çıkar. Derece formülü ise $t = 0$ ile @thm:isog-endomorphism-classification teoreminin 1. maddesinden gelir. İkisi de 2'den farklı her karakteristikte geçerlidir. $\varphi(x, y) = (x^p, y^p)$ Frobenius endomorfizması olsun (@def:ecff-frobenius). O zaman
 $$ \varphi[i](x, y) = \bigl((-x)^p, \ (iy)^p\bigr) = (-x^p, \ i^p y^p) . $$
 $i^p = i \cdot (i^2)^{(p - 1)/2} = (-1)^{(p - 1)/2} i$ olduğundan iki durum vardır.
 
@@ -21,7 +21,7 @@ $i^p = i \cdot (i^2)^{(p - 1)/2} = (-1)^{(p - 1)/2} i$ olduğundan iki durum var
 
 ::: theorem thm:cmul-gaussian-count (Gauss formülü)
 $p \equiv 1 \pmod 4$ bir asal sayı ve $E : y^2 = x^3 - x$ eğrisi $\mathbb{F}_p$ üzerinde olsun. Şu koşulları sağlayan $A$ ve $B$ tam sayıları vardır:
-$$ p = A^2 + B^2 , \qquad B \text{ çift} , \qquad A + B \equiv 1 \pmod 4 . $$
+$$ p = A^2 + B^2 , \qquad B \text{ çift sayı} , \qquad A + B \equiv 1 \pmod 4 . $$
 Bu koşullar $A$'yı, $B$'yi ise işaret farkıyla belirler. Ayrıca $a_p = 2A$ ve $\#E(\mathbb{F}_p) = (A - 1)^2 + B^2$ olur.
 :::
 
@@ -38,9 +38,9 @@ Gerisini dereceler verir. @prop:ecff-degree (a) gereğince $p = \deg\varphi = A^
 $$ \#E(\mathbb{F}_p) = \deg\bigl((1 - A) - B[i]\bigr) = (1 - A)^2 + B^2 = p + 1 - 2A , $$ {#eq:cmul-gauss-count}
 ve $a_p = 2A$ olur.
 
-Kongrüanslar $8 \mid (1 - A)^2 + B^2$ koşulundan gelir. $p$ tek olduğundan $A$ ile $B$'den biri tek, öteki çifttir. $B$ tek, $A$ çift olsaydı $(1 - A)^2$ ve $B^2$ sayılarının ikisi de $1 \pmod 8$ olurdu ve toplam $2 \pmod 8$ olurdu. Demek ki $A$ tek, $B$ çifttir. Şimdi $(1 - A)^2$ sayısı, $(1 - A)/2$ çift ya da tek olmasına göre $0$ ya da $4 \pmod 8$ olur. Aynısı $B^2$ ve $B/2$ için de geçerlidir. Toplam ancak ve ancak $(1 - A)/2$ ile $B/2$ ikisi birden çift ya da ikisi birden tek ise $0 \pmod 8$ olur. Bu da $4 \mid 1 - A - B$ demektir, yani $A + B \equiv 1 \pmod 4$.
+Kongrüanslar $8 \mid (1 - A)^2 + B^2$ koşulundan gelir. $p$ tek sayı olduğundan $A$ ile $B$'den biri tek sayı, öteki çift sayıdır. $B$ tek sayı, $A$ çift sayı olsaydı $(1 - A)^2$ ve $B^2$ sayılarının ikisi de $1 \pmod 8$ olurdu ve toplam $2 \pmod 8$ olurdu. Demek ki $A$ tek sayı, $B$ çift sayıdır. Şimdi $(1 - A)^2$ sayısı, $(1 - A)/2$'nin çift ya da tek sayı olmasına göre sırasıyla $0$ ya da $4 \pmod 8$ olur. Aynısı $B^2$ ve $B/2$ için de geçerlidir. Toplam ancak ve ancak $(1 - A)/2$ ile $B/2$ ikisi birden çift sayı ya da ikisi birden tek sayı ise $0 \pmod 8$ olur. Bu da $4 \mid 1 - A - B$ demektir, yani $A + B \equiv 1 \pmod 4$.
 
-Son olarak tekliği gösterelim. @prop:sqs-r2 gereğince $r_2(p) = 4(1 + \chi(p)) = 8$ olur. $A$ tek ve $B \neq 0$ çift olduğundan $(\pm A, \pm B)$ ve $(\pm B, \pm A)$ olmak üzere sekiz çift birbirinden farklıdır. Böylece bunlar, $p$'nin iki kare toplamı olarak bütün yazılışlarıdır. “$B$ çift” koşulu $(\pm A, \pm B)$ biçimindeki dört çifti seçer. $A$ yerine $-A$ yazmak $A + B$ sayısını $2A \equiv 2 \pmod 4$ kadar değiştirir, bu yüzden son koşul $A$'nın işaretini belirler. $B$ yerine $-B$ yazmak $A + B$ sayısını $2B \equiv 0 \pmod 4$ kadar değiştirir, dolayısıyla $B$'nin iki işareti de kalır.
+Son olarak tekliği gösterelim. @prop:sqs-r2 gereğince $r_2(p) = 4(1 + \chi(p)) = 8$ olur. $A$ tek sayı ve $B \neq 0$ çift sayı olduğundan $(\pm A, \pm B)$ ve $(\pm B, \pm A)$ olmak üzere sekiz çift birbirinden farklıdır. Böylece bunlar, $p$'nin iki kare toplamı olarak bütün yazılışlarıdır. “$B$ çift sayı” koşulu $(\pm A, \pm B)$ biçimindeki dört çifti seçer. $A$ yerine $-A$ yazmak $A + B$ sayısını $2A \equiv 2 \pmod 4$ kadar değiştirir, bu yüzden son koşul $A$'nın işaretini belirler. $B$ yerine $-B$ yazmak $A + B$ sayısını $2B \equiv 0 \pmod 4$ kadar değiştirir, dolayısıyla $B$'nin iki işareti de kalır.
 :::
 
 $B$'nin iki işareti, $i$'nin iki seçimine karşılık gelir, çünkü $i$ yerine $-i$ yazmak $[i]$ yerine $-[i]$ yazmak demektir.
@@ -56,13 +56,13 @@ Teorem, 50'ye kadar olan asal sayılar için aşağıdaki değerleri verir. @fig
 | 37 | $(-1, 6)$ | $-2$ | 40 |
 | 41 | $(5, 4)$ | 10 | 32 |
 
-$p = 13$ için elle hesap yapalım. $13 = 3^2 + 2^2$ olduğundan $B$ çift olan adaylar $(\pm 3, \pm 2)$ çiftleridir. $A + B$ toplamı $A = 3$ için $5$ ya da $1$, $A = -3$ için $-1$ ya da $-5$ olur. Böylece $A = 3$, $a_{13} = 6$ ve $\#E(\mathbb{F}_{13}) = 2^2 + 2^2 = 8$ bulunur. Burada $E(\mathbb{F}_{13})$, ispatta bulunan mertebesi 8 olan alt grubun tam kendisidir.
+$p = 13$ için elle hesap yapalım. $13 = 3^2 + 2^2$ olduğundan $B$'nin çift sayı olduğu adaylar $(\pm 3, \pm 2)$ çiftleridir. $A + B$ toplamı $A = 3$ için $5$ ya da $1$, $A = -3$ için $-1$ ya da $-5$ olur. Böylece $A = 3$, $a_{13} = 6$ ve $\#E(\mathbb{F}_{13}) = 2^2 + 2^2 = 8$ bulunur. Burada $E(\mathbb{F}_{13})$, ispatta bulunan mertebesi 8 olan alt grubun tam kendisidir.
 
 ::: figure fig:cmul-gaussian {fig=t4-cmul-gaussian width=0.8}
-$y^2 = x^3 - x$ eğrisinin $\mathbb{F}_p$ üzerindeki $\varphi = A \pm B[i]$ Frobenius endomorfizmaları, 200'ün altındaki $p \equiv 1 \pmod 4$ olan 21 asal sayı için $A \pm Bi$ Gauss tam sayıları olarak çizilmiştir. 42 dolu nokta, $p = 5$, $13$ ve $197$ için çizilen $\sqrt{p}$ yarıçaplı çemberler üzerindedir. Küçük gri noktalar pencere içindeki $1 + (2 + 2i)\mathbb{Z}[i]$ noktalarını gösterir ve her dolu nokta bunlardan biridir.
+$y^2 = x^3 - x$ eğrisinin $\mathbb{F}_p$ üzerindeki $\varphi = A \pm B[i]$ Frobenius endomorfizmaları, 200'ün altındaki $p \equiv 1 \pmod 4$ olan 21 asal sayı için $A \pm Bi$ Gauss tam sayıları olarak çizilmiştir. 42 dolu nokta $\sqrt{p}$ yarıçaplı çemberler üzerindedir; bu çemberlerden yalnızca $p = 5$, $13$ ve $197$ için olanlar çizilmiştir. Küçük gri noktalar pencere içindeki $1 + (2 + 2i)\mathbb{Z}[i]$ noktalarını gösterir ve her dolu nokta bunlardan biridir.
 :::
 
-$A$ tek, $B$ çift ve $A + B \equiv 1 \pmod 4$ olan noktalar $1 + (2 + 2i)\mathbb{Z}[i]$ kümesidir, çünkü $1 + (2 + 2i)(u + vi) = (1 + 2u - 2v) + (2u + 2v)i$ olur ve tersine, böyle her $A + Bi$ sayısı $u = (A + B - 1)/4$ ve $v = (B - A + 1)/4$ tam sayılarından elde edilir. Yani teorem, normu 8 olan $2 + 2i$ modülünde $\varphi \equiv 1$ olduğunu söyler. @exr:cmul-gaussian-factor bunu $2 + 2[i]$ izojenisi üzerinden ikinci bir yolla türetir.
+$A$ tek sayı, $B$ çift sayı ve $A + B \equiv 1 \pmod 4$ olan noktalar $1 + (2 + 2i)\mathbb{Z}[i]$ kümesidir, çünkü $1 + (2 + 2i)(u + vi) = (1 + 2u - 2v) + (2u + 2v)i$ olur ve tersine, böyle her $A + Bi$ sayısı $u = (A + B - 1)/4$ ve $v = (B - A + 1)/4$ tam sayılarından elde edilir. Yani teorem, normu 8 olan $2 + 2i$ modülünde $\varphi \equiv 1$ olduğunu söyler. @exr:cmul-gaussian-factor bunu $2 + 2[i]$ izojenisi üzerinden ikinci bir yolla türetir.
 
 ## y^2 = x^3 + 1 eğrisi
 
@@ -70,7 +70,7 @@ Aynı yöntem $E : y^2 = x^3 + 1$ eğrisi ve @eq:cmul-omega içindeki $[\omega]$
 
 ::: proposition prop:cmul-eisenstein-count (y^2 = x^3 + 1 üzerinde nokta sayımı)
 $p \equiv 1 \pmod 3$ bir asal sayı ve $E : y^2 = x^3 + 1$ eğrisi $\mathbb{F}_p$ üzerinde olsun. Şu koşulları sağlayan $a$ ve $b$ tam sayıları vardır:
-$$ p = a^2 - ab + b^2 , \qquad a \text{ tek} , \qquad b \text{ çift} , \qquad a + b \equiv 1 \pmod 3 . $$
+$$ p = a^2 - ab + b^2 , \qquad a \text{ tek sayı} , \qquad b \text{ çift sayı} , \qquad a + b \equiv 1 \pmod 3 . $$
 Böyle her çift için $a_p = 2a - b$ ve $\#E(\mathbb{F}_p) = (1 - a)^2 + (1 - a)b + b^2$ olur.
 :::
 
@@ -83,14 +83,14 @@ $p \mid a_p$ ise Hasse sınırı gereğince $a_p = 0$ olur ve $\#E(\mathbb{F}_p)
 $$ \#E(\mathbb{F}_p) = \deg\bigl((1 - a) - b[\omega]\bigr) = (1 - a)^2 + (1 - a)b + b^2 = p + 1 - (2a - b) . $$
 Böylece bu çift için $a_p = 2a - b$ olur.
 
-$N(x, y) = x^2 - xy + y^2$ yazalım. $x$ ya da $y$ tek ise $N(x, y)$ tektir; bunu tek-çift, çift-tek ve tek-tek olmak üzere üç durum gösterir. $4$, $N(1 - a, -b) = \#E(\mathbb{F}_p)$ sayısını böldüğünden $1 - a$ ve $b$ çifttir. Ayrıca $N(x, y) = (x + y)^2 - 3xy \equiv (x + y)^2 \pmod 3$ olur. $3$, $N(1 - a, -b)$ sayısını böldüğünden $3 \mid 1 - a - b$ elde ederiz. Böylece $(a, b)$ çifti bu üç özelliğe sahiptir.
+$N(x, y) = x^2 - xy + y^2$ yazalım. $x$ ya da $y$ tek sayı ise $N(x, y)$ tek sayıdır; bunu tek-çift, çift-tek ve tek-tek olmak üzere üç durum gösterir. $4$, $N(1 - a, -b) = \#E(\mathbb{F}_p)$ sayısını böldüğünden $1 - a$ ve $b$ çift sayıdır. Ayrıca $N(x, y) = (x + y)^2 - 3xy \equiv (x + y)^2 \pmod 3$ olur. $3$, $N(1 - a, -b)$ sayısını böldüğünden $3 \mid 1 - a - b$ elde ederiz. Böylece $(a, b)$ çifti bu üç özelliğe sahiptir.
 
 Son olarak $(a', b')$ bu özelliklere sahip herhangi bir çift olsun ve $\mathbb{Z}[\omega]$ içinde $\pi = a + b\omega$ ile $\alpha = a' + b'\omega$ alalım. İkisinin de normu $p$'dir. $\mathbb{Z}[\omega]$ halkası tek türlü çarpanlama bölgesidir ve 2 ile $1 - \omega$ bu halkanın asallarıdır (@exr:ufd-eisenstein-integers). @exr:ufd-norm-prime alıştırmasındaki argüman gereğince, normu asal olan bir eleman indirgenemezdir. Bu yüzden $\alpha$, $p = \pi\bar{\pi}$ sayısını böler ve bir $u$ tersinir elemanı için $\alpha = u\pi$ ya da $\alpha = u\bar{\pi}$ olur. $(a', b')$ üzerindeki koşullar, $\alpha - 1$ sayısının 2 ile ve $1 - \omega$ ile bölündüğünü söyler, çünkü $\omega \equiv 1 \pmod{1 - \omega}$ ve $(1 - \omega) \cap \mathbb{Z} = 3\mathbb{Z}$'dir. Aynısı $\pi$ için ve $\bar{\pi} = (a - b) - b\omega$ için de geçerlidir.
 
 $\alpha = u\pi$ olsun. O zaman $\alpha - \pi = (u - 1)\pi$ sayısı 2 ile ve $1 - \omega$ ile bölünür. $\pi$'nin normu olan $p$, 6 ile aralarında asal olduğundan bu asallardan hiçbiri $\pi$'yi bölmez. Böylece ikisi de $u - 1$'i böler ve $12 \mid N(u - 1)$ olur. $u \neq 1$ olan beş tersinir eleman için $u - 1$ sayısının normu 4, 3, 1, 3 ya da 1'dir. Dolayısıyla $u = 1$ ve $\alpha = \pi$ olur. Aynı biçimde $\alpha = u\bar{\pi}$ olması $\alpha = \bar{\pi}$ olmasını gerektirir ve bu durumda $2(a - b) - (-b) = 2a - b$ olur. Yani her çift aynı $a_p$ değerini verir.
 :::
 
-$p = 7$ için $(a, b) = (-1, 2)$ çiftinde $1 + 2 + 4 = 7$ olur, $a$ tek, $b$ çift ve $a + b = 1$'dir. Önerme $a_7 = -4$ ve $\#E(\mathbb{F}_7) = 4 + 4 + 4 = 12$ verir. Diğer çift $\bar{\pi}$'den gelen $(-3, -2)$ çiftidir. $p = 13$ için $(3, 4)$ çifti $a_{13} = 2$ ve 12 nokta verir.
+$p = 7$ için $(a, b) = (-1, 2)$ çiftinde $1 + 2 + 4 = 7$ olur, $a$ tek sayı, $b$ çift sayı ve $a + b = 1$'dir. Önerme $a_7 = -4$ ve $\#E(\mathbb{F}_7) = 4 + 4 + 4 = 12$ verir. Diğer çift $\bar{\pi}$'den gelen $(-3, -2)$ çiftidir. $p = 13$ için $(3, 4)$ çifti $a_{13} = 2$ ve 12 nokta verir.
 
 ## Genel örüntü
 

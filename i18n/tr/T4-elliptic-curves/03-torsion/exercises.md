@@ -67,7 +67,7 @@ $E : y^2 = x^3 + ax + b$ olsun; burada $a, b \in \mathbb{Z}$ ve $p \nmid 2(4a^3 
 :::
 
 ::: exercise exr:tors-psi-degree {level=3}
-@prop:tors-division-recursion önermesinin 1. maddesini ispatlayın. Tek $n$ için $\psi_n = q_n$, çift $n$ için $\psi_n = y\,q_n$ yazın ve @alg:tors-division algoritmasındaki özyinelemeyle $n$ üzerine tümevarım kullanın. Her adımda iki çarpımın derecelerinin aynı olduğunu ve baş katsayılarının tek $n$ için $n$ kadar, çift $n$ için 4 kadar farklı olduğunu kontrol edin.
+@prop:tors-division-recursion önermesinin 1. maddesini ispatlayın. Tek sayı olan $n$ için $\psi_n = q_n$, çift $n$ için $\psi_n = y\,q_n$ yazın ve @alg:tors-division algoritmasındaki özyinelemeyle $n$ üzerine tümevarım kullanın. Her adımda iki çarpımın derecelerinin aynı olduğunu ve baş katsayılarının tek sayı olan $n$ için $n$ kadar, çift $n$ için 4 kadar farklı olduğunu kontrol edin.
 :::
 
 ::: exercise exr:tors-lutz {level=4 source=lutz1937}

@@ -14,7 +14,7 @@ Gerçek noktalar üzerinde $E : y^2 = x^3 - x$ eğrisinden (solda) $E' : y^2 = x
 
 Bölüm 4 ve 6, bu tür dönüşümler hakkındaki bazı olguları ispatsız kabul etti. Bu bölüm bu olguların çoğunu ispatlar. Ayrılabilir bir izojeninin derecesi, çekirdeğinin eleman sayısını verir. Vélu formülleri, verilen bir sonlu çekirdeğe sahip bir izojeni kurar ve her izojeninin bir duali vardır.
 
-Dual izojeni, andığı olgularla birlikte Hasse sınırının ispatını tamamlar. Bir eğrinin endomorfizma halkası $\mathbb{Z}$'dir, ya da sanal kuadratik bir cismin ya da bir kuaterniyon cebirinin içinde bir düzendir. Weil eşleşmesi, $E[n]$'yi içeren cisimlerde birim köklerin bulunmasını zorunlu kılar.
+Kaynak gösterilen olgular kabul edilirse dual izojeni Hasse sınırının ispatını tamamlar. Bir eğrinin endomorfizma halkası $\mathbb{Z}$'dir, ya da sanal kuadratik bir cismin ya da bir kuaterniyon cebirinin içinde bir düzendir. Weil eşleşmesi, $E[n]$'yi içeren cisimlerde birim köklerin bulunmasını zorunlu kılar.
 
 ## Hedefler
 

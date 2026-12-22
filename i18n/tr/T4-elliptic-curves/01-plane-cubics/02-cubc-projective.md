@@ -59,7 +59,7 @@ $F(\lambda x, \lambda y, \lambda z) = \lambda^d F(x, y, z)$ olduğundan $F(x, y,
 $d$ dereceli bir $f(x, y) = 0$ afin denklemi, $F(X, Y, Z) = Z^d f(X/Z, Y/Z)$ homojen polinomunu verir. Tersine $f(x, y) = F(x, y, 1)$ olur. $C$'nin sonsuzdaki noktaları, $F(x, y, 0) = 0$ olan $[x : y : 0]$ noktalarıdır.
 
 ::: example ex:cubc-weierstrass-infinity (Bir Weierstrass kübiğinin sonsuzdaki noktası)
-*Weierstrass kübiği*, $y^2 = x^3 + ax + b$ eğrisidir. Homojen biçimi $Y^2Z = X^3 + aXZ^2 + bZ^3$ olur. $Z = 0$ için $X^3 = 0$ çıkar, bu yüzden sonsuzdaki tek nokta $[0 : 1 : 0]$ noktasıdır ve ona $O$ deriz. Bu nokta her düşey doğru üzerindedir. Bu yüzden $x = 3$ doğrusu $y^2 = x^3 - 2$ eğrisini $(3, \pm 5)$ noktalarında ve $O$ noktasında keser.
+*Weierstrass kübiği*, $y^2 = x^3 + ax + b$ biçiminde bir eğridir. Homojen biçimi $Y^2Z = X^3 + aXZ^2 + bZ^3$ olur. $Z = 0$ için $X^3 = 0$ çıkar, bu yüzden sonsuzdaki tek nokta $[0 : 1 : 0]$ noktasıdır ve ona $O$ deriz. Bu nokta her düşey doğru üzerindedir. Bu yüzden $x = 3$ doğrusu $y^2 = x^3 - 2$ eğrisini $(3, \pm 5)$ noktalarında ve $O$ noktasında keser.
 :::
 
 Aynısı $y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6$ biçimindeki her denklem için de geçerlidir.

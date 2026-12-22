@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Her sonlu alt grup, açık formüllerle verilen bir izojeninin çekirdeğidir.
 
-## Sonlu alt gruplara göre bölümler
+## Sonlu alt gruplara göre bölüm eğrileri
 
 $G$, $E(\overline{K})$ grubunun sonlu bir alt grubu olsun. $P + G$ yan kümeleri üzerinde sabit olan bir fonksiyon elde etmek için yan küme üzerindeki $x$ değerlerini toplayın:
 $$ X(P) = x(P) + \sum_{T \in G,\ T \neq O} \bigl(x(P + T) - x(T)\bigr) . $$ {#eq:isog-velu-sum}
@@ -81,7 +81,7 @@ $$ \phi(x, y) = \Bigl(x + \frac{4}{x^2}, \ y\Bigl(1 - \frac{8}{x^3}\Bigr)\Bigr) 
 $E$'nin rasyonel burulması, $P = (2, 3)$ tarafından üretilen, mertebesi 6 olan devirli bir gruptur; $2P = (0, 1)$, $3P = (-1, 0)$ ve $4P = (0, -1)$ olur. $P + G = \{(2, 3), (-1, 0), (2, -3)\}$ yan kümesi, $E'$ üzerinde mertebesi 2 olan $(3, 0)$ noktasına gider (@fig:isog-velu).
 
 ::: figure fig:isog-velu {fig=t4-isog-velu width=0.95}
-Çekirdeği $G = \{O, (0, 1), (0, -1)\}$ olan, $y^2 = x^3 + 1$ eğrisinden (solda) $y^2 = x^3 - 27$ eğrisine (sağda) 3-izojeni. İki boş daire, $G$'nin $O$ dışındaki noktalarıdır; bunlar $O'$ noktasına gider. Üç dolu nokta $\{(2, 3), (-1, 0), (2, -3)\}$ yan kümesidir ve üç ok onları tek bir $(3, 0)$ noktasına götürür.
+Çekirdeği $G = \{O, (0, 1), (0, -1)\}$ olan, $y^2 = x^3 + 1$ eğrisinden (solda) $y^2 = x^3 - 27$ eğrisine (sağda) 3-izojeni. İçi boş iki yuvarlak, $G$'nin $O$ dışındaki noktalarıdır; bunlar $O'$ noktasına gider. Üç dolu nokta $\{(2, 3), (-1, 0), (2, -3)\}$ yan kümesidir ve üç ok onları tek bir $(3, 0)$ noktasına götürür.
 :::
 
 Sonlu bir cisim üzerinde $G$'nin noktalarının rasyonel olması gerekmez. $\mathbb{F}_5$ üzerinde 9 noktalı $y^2 = x^3 + x + 1$ eğrisini alın. 5 modülünde şu eşitlik vardır:
@@ -98,7 +98,7 @@ Kısım 9.5, her iki dönüşümü de $E$'nin endomorfizma halkası içinde bulu
 $\mathbb{F}_p$ üzerinde $y^2 = f(x)$ eğrisinin, $f$'nin $\mathbb{F}_p$ içindeki her kökü için $\mathbb{F}_p$ üzerinde bir 2-izojenisi vardır. Bunların her biri için $j(E)$ ile $j(E/G)$ birleştirilirse j-değişmezleri üzerinde bir çizge elde edilir.
 
 ::: algorithm alg:isog-graph (Bir eğrinin 2-izojeni çizgesindeki bileşeni)
-Girdi: $\mathbb{F}_p$ üzerinde bir $E$ eğrisi, $p$ bir tek asal.
+Girdi: $\mathbb{F}_p$ üzerinde bir $E$ eğrisi, $p$ tek sayı olan bir asal.
 1. $j(E)$'yi işaretleyin; $E$'yi bir kuyruğa koyun
 2. kuyruk boş değilken:
 3. | kuyruktan bir $C$ eğrisi alın

@@ -60,9 +60,9 @@ Bernstein'ın Curve25519 eğrisi, $\mathbb{F}_p$ üzerinde $p = 2^{255} - 19$ il
 $$ \ell = 2^{252} + 27742317777372353535851937790883648493 $$ {#eq:eccr-25519}
 asaldır, taban noktasının $x$ değeri 9'dur ve mertebesi $\ell$'dir. Sabitleri herkesin bildiği bir kuralla, gereken özelliklere sahip en küçük $A$ olarak seçilmiştir. Bu, sabitleri açıklanmamış bir tohumdan gelen eğriler üzerinde duran şüpheye bir cevaptır.
 
-Bir noktanın tamamıyla gönderilmesi gerekmez. $x$ verildiğinde denklem, $c = x^3 + ax + b$ olmak üzere $y^2 = c$ değerini belirler, yani $y$ iki karekökten biridir. Bunlar $y$ ve $p - y$'dir; biri çift, biri tektir. Böylece $x$ ve $y$'nin paritesi, 64 bayt yerine 32 bayt ve bir bitle noktayı belirler. P-256 için $p \equiv 3 \pmod 4$ olur ve alıcı bir kökü şöyle bulur:
+Bir noktanın tamamıyla gönderilmesi gerekmez. $x$ verildiğinde denklem, $c = x^3 + ax + b$ olmak üzere $y^2 = c$ değerini belirler, yani $y$ iki karekökten biridir. Bunlar $y$ ve $p - y$'dir; biri çift sayı, öbürü tek sayıdır. Böylece $x$ ve $y$'nin paritesi, 64 bayt yerine 32 bayt ve bir bitle noktayı belirler. P-256 için $p \equiv 3 \pmod 4$ olur ve alıcı bir kökü şöyle bulur:
 $$ z = c^{(p + 1)/4} \bmod p . $$ {#eq:eccr-sqrt}
-Gerçekten de $c$ bir kare olduğundan [[euler-criterion|Euler ölçütü]] (@thm:qres-euler-criterion) gereğince $c^{(p - 1)/2} = 1$ olur ve $z^2 = c \cdot c^{(p - 1)/2} = c$ çıkar. Alıcı, $z$ ile $p - z$ arasından gönderilen pariteye sahip olanı tutar. P-256'nın taban noktası için $z$ kökü $y$'nin kendisidir ve tektir.
+Gerçekten de $c$ bir kare olduğundan [[euler-criterion|Euler ölçütü]] (@thm:qres-euler-criterion) gereğince $c^{(p - 1)/2} = 1$ olur ve $z^2 = c \cdot c^{(p - 1)/2} = c$ çıkar. Alıcı, $z$ ile $p - z$ arasından gönderilen pariteye sahip olanı tutar. P-256'nın taban noktası için $z$ kökü $y$'nin kendisidir ve tek sayıdır.
 
 İşte Go'daki oyuncak sürüm. Grubu, 61 bitlik $2^{61} - 1$ asalı üzerinde, asal sayıda noktası olan bir eğridir.
 
@@ -104,5 +104,5 @@ Go'daki oyuncak grup GÜVENLİ DEĞİLDİR. Mertebesi $2^{61}$ civarındadır, b
 ::: check chk:eccr-ecdsa
 1. @ex:eccr-ecdsa-small örneğinde, $k^{-1} = 49$, $h = 50$, $r = 61$ ve $d = 13$ değerlerinden $s = 11$ çıktığını kontrol edin.
 2. Doğrulama neden $s = 0$ değerini reddeder ve $w$ ne olurdu?
-3. Tek bir açık anahtar altında aynı $r$ değerine sahip iki imza ortaya çıkıyor. Neyden şüphelenmelisiniz?
+3. Aynı açık anahtar altında aynı $r$ değerine sahip iki imza ortaya çıkıyor. Neyden şüphelenmelisiniz?
 :::

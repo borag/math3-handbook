@@ -25,7 +25,7 @@ $p$, $p \equiv 3 \pmod 4$ olan bir asal ve $E$, $\mathbb{F}_p$ üzerinde $y^2 = 
 :::
 
 ::: proof
-Diskriminant 64'tür, bu yüzden tek $p$ için $E$, $\mathbb{F}_p$ üzerinde bir eliptik eğridir. $f(x) = x^3 - x$ ve $S = \sum_{x \in \mathbb{F}_p} \left(\frac{f(x)}{p}\right)$ alalım. $x$, $\mathbb{F}_p$ üzerinde dolaşırken $-x$ de dolaşır, bu yüzden $S = \sum_x \left(\frac{f(-x)}{p}\right)$ olur. Şimdi $f(-x) = -f(x)$ ve $(p - 1)/2$ tek olduğundan @thm:qres-supplements gereğince $\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2} = -1$ olur. @prop:qres-multiplicative gereğince
+Diskriminant 64'tür, bu yüzden tek sayı olan $p$ için $E$, $\mathbb{F}_p$ üzerinde bir eliptik eğridir. $f(x) = x^3 - x$ ve $S = \sum_{x \in \mathbb{F}_p} \left(\frac{f(x)}{p}\right)$ alalım. $x$, $\mathbb{F}_p$ üzerinde dolaşırken $-x$ de dolaşır, bu yüzden $S = \sum_x \left(\frac{f(-x)}{p}\right)$ olur. Şimdi $f(-x) = -f(x)$ ve $(p - 1)/2$ tek sayı olduğundan @thm:qres-supplements gereğince $\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2} = -1$ olur. @prop:qres-multiplicative gereğince
 $$ S = \sum_x \left(\frac{-1}{p}\right)\left(\frac{f(x)}{p}\right) = -S . $$
 Böylece $S = 0$ olur ve @prop:ecff-legendre-count, $\#E(\mathbb{F}_p) = p + 1$ verir.
 :::
@@ -40,10 +40,10 @@ $$ \sum_x \left(\frac{x^3 + 1}{p}\right) = \sum_{u \in \mathbb{F}_p} \left(\frac
 burada son adım @prop:qres-half gereğincedir. @prop:ecff-legendre-count, $\#E(\mathbb{F}_p) = p + 1$ verir.
 :::
 
-Öbür asallarda iki eğri de sıradandır. $y^2 = x^3 - x$ ve $p \equiv 1 \pmod 4$ için $p = A^2 + B^2$ yazın; burada $B$ çifttir ve $A + B \equiv 1 \pmod 4$ olur. O zaman $a_p = 2A$ olur; bu formül Gauss'a kadar uzanır [@irelandrosen1990, Bölüm 18]. $p$ bir kare olmadığından $A \ne 0$ ve $a_p \ne 0$ olur. $p = 13 = 3^2 + 2^2$ için $A = 3$ ve $a_{13} = 6$ bulunur; tablodaki değer de budur. @fig:ecff-supersingular içindeki resim iki tür asalı gösterir.
+Öbür asallarda iki eğri de sıradandır. $y^2 = x^3 - x$ ve $p \equiv 1 \pmod 4$ için $p = A^2 + B^2$ yazın; burada $B$ çift sayıdır ve $A + B \equiv 1 \pmod 4$ olur. O zaman $a_p = 2A$ olur; bu formül Gauss'a kadar uzanır [@irelandrosen1990, Bölüm 18]. $p$ bir kare olmadığından $A \ne 0$ ve $a_p \ne 0$ olur. $p = 13 = 3^2 + 2^2$ için $A = 3$ ve $a_{13} = 6$ bulunur; tablodaki değer de budur. @fig:ecff-supersingular içindeki resim iki tür asalı gösterir.
 
 ::: figure fig:ecff-supersingular {fig=t4-ecff-supersingular width=0.9}
-$p < 200$ olan 45 tek asal için $y^2 = x^3 - x$ eğrisinin $a_p = p + 1 - \#E(\mathbb{F}_p)$ izi. $p \equiv 3 \pmod 4$ olan 24 asal eksen üzerinde $a_p = 0$ verir. $p \equiv 1 \pmod 4$ olan 21 asal, $\pm 2\sqrt{p}$ eğrileri arasında sıfırdan farklı değerler verir.
+$p < 200$ koşulunu sağlayan ve tek sayı olan 45 asal için $y^2 = x^3 - x$ eğrisinin $a_p = p + 1 - \#E(\mathbb{F}_p)$ izi. $p \equiv 3 \pmod 4$ olan 24 asal eksen üzerinde $a_p = 0$ verir. $p \equiv 1 \pmod 4$ olan 21 asal, $\pm 2\sqrt{p}$ eğrileri arasında sıfırdan farklı değerler verir.
 :::
 
 ## Her değer ortaya çıkar
@@ -67,7 +67,7 @@ $\mathbb{F}_5$ üzerinde sınır $2, \dots, 10$ arasındaki dokuz sayıya izin v
 $N$ ve $12 - N$ sayıları eşit sıklıkta ortaya çıkar. Aynı gerekçe her $p \ge 5$ için geçerlidir ve $N$ ile $2p + 2 - N$ sayılarını eşler. $\mathbb{F}_p$ içinde bir kare olmayan $d$ seçin ve $f(x) = x^3 + ax + b$ ile $f_d(x) = x^3 + d^2 a x + d^3 b$ alın. O zaman $f_d(dx) = d^3 f(x)$ olur ve $d^3$ kare değildir. Bu yüzden $\left(\frac{f_d(dx)}{p}\right) = -\left(\frac{f(x)}{p}\right)$ olur. $x$, $\mathbb{F}_p$ üzerinde dolaşırken $dx$ de dolaşır ve @eq:ecff-legendre-count, $y^2 = f(x)$ eğrisinin $a_p$ izini $y^2 = f_d(x)$ eğrisi için $-a_p$'ye çevirir. $4(d^2a)^3 + 27(d^3b)^2 = d^6(4a^3 + 27b^2)$ olduğundan $(a, b) \mapsto (d^2 a, d^3 b)$ dönüşümü, $4a^3 + 27b^2 \neq 0$ olan ikililerin birebir örten bir dönüşümüdür. $\mathbb{F}_5$ üzerinde $d = 2$ ile $y^2 = x^3 + 2x$ eğrisi $y^2 = x^3 + 3x$ eğrisine dönüşür.
 
 ::: figure fig:ecff-hasse-interval {fig=t4-ecff-hasse-interval width=0.9}
-$p = 101$ için Hasse aralığı $[82, 122]$ içindeki 41 tam sayının her biri $N$ için, $y^2 = x^3 + ax + b$ eğrisinin $N$ noktası olduğu, $4a^3 + 27b^2 \ne 0$ olan $(a, b) \in \mathbb{F}_{101}^2$ ikililerinin sayısı. Her sütunun yüksekliği pozitiftir. 10 100 ikili, 102 noktalı 700 eğri verir; bunlar süpertekil eğrilerdir.
+$p = 101$ için Hasse aralığı $[82, 122]$ içindeki 41 $N$ tam sayısının her biri için, $y^2 = x^3 + ax + b$ eğrisinin $N$ noktası olduğu, $4a^3 + 27b^2 \ne 0$ olan $(a, b) \in \mathbb{F}_{101}^2$ ikililerinin sayısı. Her sütunun yüksekliği pozitiftir. 10 100 ikili, 102 noktalı 700 eğri verir; bunlar süpertekil eğrilerdir.
 :::
 
 ::: check chk:ecff-supersingular

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $K$ bir cisim olsun ve şimdilik karakteristiği ne 2 ne de 3 olsun. $4a^3 + 27b^2 \neq 0$ olacak biçimde $a, b \in K$ alın ve $E$, şu kübik olsun:
 $$ y^2 = x^3 + ax + b . $$
-Bu koşul, $x^3 + ax + b$ polinomunun farklı köklere sahip olduğunu söyler. @prop:cubc-weierstrass-smooth gereğince bu, kübiği tekil olmayan bir kübik yapar. Projektif düzlemde eğrinin denklemi $y^2z = x^3 + axz^2 + bz^3$ olur ve sonsuzda tek bir noktası vardır: $O = [0 : 1 : 0]$.
+Bu koşul, $x^3 + ax + b$ polinomunun köklerinin birbirinden farklı olduğunu söyler. @prop:cubc-weierstrass-smooth gereğince bu, kübiği tekil olmayan bir kübik yapar. Projektif düzlemde eğrinin denklemi $y^2z = x^3 + axz^2 + bz^3$ olur ve sonsuzda tek bir noktası vardır: $O = [0 : 1 : 0]$.
 
 Eğri üzerindeki $(x, y) \in K^2$ noktalarının kümesini, $O$ ile birlikte, $E(K)$ ile gösteririz.
 

@@ -19,7 +19,7 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $[n]$ | n ile çarpma dönüşümü | @sec:isog-isogenies |
-| $\operatorname{Hom}(E, E')$ | E'den E' eğrisine giden izojeniler ve sıfır dönüşümü | @sec:isog-isogenies |
+| $\operatorname{Hom}(E, E')$ | E eğrisinden E' eğrisine giden izojeniler ve sıfır dönüşümü | @sec:isog-isogenies |
 | $\deg(\phi)$ | bir phi izojenisinin derecesi | @sec:isog-degree |
 | $c_\phi$ | bir phi izojenisinin r'/s sabiti | @sec:isog-degree |
 | $E/G$ | çekirdeği G olan Vélu izojenisinin görüntü eğrisi | @sec:isog-velu |

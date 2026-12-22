@@ -46,7 +46,7 @@ $\phi$, @def:isog-degree içindeki gibi $r = u/v$ olan bir izojeni olsun. $r' = 
 $r' = (u'v - uv')/v^2 = 0$ ifadesinden $u'v = uv'$ bulunur. Dolayısıyla $u$, $u'v$ ifadesini böler. $\gcd(u, v) = 1$ olduğundan $u$, $u'$ ifadesini böler. $\deg u' < \deg u$ olduğundan bu, $u' = 0$ sonucunu zorunlu kılar. Aynı şekilde $v' = 0$ olur. $p = 0$ ise $u$ ve $v$ sabit olur ve $r$ sabit olur, bu da imkânsızdır. Demek ki $p > 0$ olur ve @prop:sepn-inseparable-form gereğince $u = u_1(x^p)$ ve $v = v_1(x^p)$ olur. Böylece $\deg \phi = p\max(\deg u_1, \deg v_1)$ olur.
 :::
 
-Karakteristik 0'da her izojeni ayrılabilirdir. Sıradaki teorem, $d$ dereceli ayrılabilir bir izojeninin $d$'ye 1 olduğunu söyler.
+Karakteristik 0'da her izojeni ayrılabilirdir. Sıradaki teorem, $d$ dereceli ayrılabilir bir izojeninin $d$'ye 1 bir dönüşüm olduğunu söyler.
 
 ::: theorem thm:isog-kernel-degree (Çekirdek ve derece)
 $\phi : E \to E'$ bir izojeni olsun.
@@ -84,7 +84,7 @@ $\phi, \psi : E \to E'$ ve $\chi : E' \to E''$ izojeniler olsun.
 ::: proof
 1\. maddedeki ikinci iddia $s \neq 0$ olduğundan doğrudur. 2. madde için bileşkenin birinci koordinatı $r_\chi(r_\phi)$, ikinci koordinatı $ys_\phi\,s_\chi(r_\phi)$ olur. Bu yüzden zincir kuralı şunu verir:
 $$ c_{\chi\phi} = \frac{r_\chi'(r_\phi)\,r_\phi'}{s_\phi\,s_\chi(r_\phi)} = c_\chi(r_\phi)\,c_\phi . $$
-$c_\chi$ sabit olduğu bilindiğinde bu, $c_\chi c_\phi$ olur. 1. maddedeki sabitliği ve 3. maddedeki toplam kuralını ispatsız kabul ederiz. [@silverman2009, Kısım III.5] içinde $c_\phi$, $\phi$'nin değişmez diferansiyel $dx/(2y)$ ile çarptığı çarpandır. Holomorf diferansiyeller 1 boyutlu bir uzay oluşturduğu için sabittir. Bu, orada Önerme III.5.1'den önce belirtilmiştir. Toplam kuralını oradaki Teorem III.5.2 ispatlar.
+$c_\chi$'nin sabit olduğu bilindiğinde bu, $c_\chi c_\phi$ olur. 1. maddedeki sabitliği ve 3. maddedeki toplam kuralını ispatsız kabul ederiz. [@silverman2009, Kısım III.5] içinde $c_\phi$, $\phi$'nin $dx/(2y)$ değişmez diferansiyelini hangi çarpanla çarptığını gösterir. Holomorf diferansiyeller 1 boyutlu bir uzay oluşturduğu için sabittir. Bu, orada Önerme III.5.1'den önce belirtilmiştir. Toplam kuralını oradaki Teorem III.5.2 ispatlar.
 :::
 
 $c_{[1]} = 1$ olduğundan ve $n \neq 0$ için $[n] \neq 0$ olduğundan toplam kuralı tümevarımla $c_{[n]} = n$ verir ve $c_{[-n]} = c_{[-1]}c_{[n]} = -n$ olur. Dolayısıyla $[n]$ ancak ve ancak $p \nmid n$ ise ayrılabilirdir. $\mathbb{F}_q$ üzerinde Frobenius endomorfizması için $c_\varphi = 0$ olur. $r$ ve $s$, $p \nmid r$ olan tam sayılar olsun. $s = 0$ ise $r + s\varphi = [r]$ ayrılabilirdir. $s \neq 0$ ve $r + s\varphi = 0$ ise $s\varphi = [-r]$ olurdu. Oysa $c_{s\varphi} = c_{[s]}c_\varphi = 0$ ve $c_{[-r]} = -r \neq 0$ olur. Demek ki $r + s\varphi \neq 0$ olur ve toplam kuralı $c_{r + s\varphi} = r \neq 0$ verir. Dolayısıyla $r + s\varphi$ ayrılabilirdir. Bu ve @thm:isog-kernel-degree, @prop:ecff-degree önermesinin (b) maddesini ispatlar.

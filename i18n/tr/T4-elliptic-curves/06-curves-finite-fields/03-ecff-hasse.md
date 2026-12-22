@@ -33,7 +33,7 @@ $E$, $\mathbb{F}_q$ üzerinde bir eliptik eğri, $\psi$ ve $\chi$ de $E$'nin end
 :::
 
 ::: proof
-Bölüm 9 bu olguları kaynaktan alınan üç sonuçtan ispatlar: ayrılamaz bir izojeninin duali, $\widehat{\psi + \chi} = \hat{\psi} + \hat{\chi}$ toplam kuralı ve bir toplamın değişmez diferansiyel üzerindeki etkisi. (a), (c) ve (d) için [@silverman2009, Kısım III.4 ile III.6 arası], (b) içindeki $r + s\varphi$ ayrılabilirliği için [@silverman2009, Kısım III.5] kaynaklarına bakın.
+Bölüm 9 bu olguları kaynaktan alınan üç sonuçtan ispatlar: ayrılamaz bir izojeninin duali, $\widehat{\psi + \chi} = \hat{\psi} + \hat{\chi}$ toplam kuralı ve bir toplamın değişmez diferansiyel üzerindeki etkisi. (a), (c) ve (d) için [@silverman2009, Kısım III.4-III.6], (b) içindeki $r + s\varphi$ ayrılabilirliği için [@silverman2009, Kısım III.5] kaynaklarına bakın.
 :::
 
 ## Kuadratik form olarak derece
@@ -61,12 +61,12 @@ $$ |q + 1 - \#E(\mathbb{F}_q)| \le 2\sqrt{q} . $$
 :::
 
 ::: proof
-@prop:ecff-frobenius-hom (c) gereğince $E(\mathbb{F}_q)$, $\varphi - 1$'in çekirdeğidir. $\varphi \neq 1$ olduğundan (noktaları $E(\mathbb{F}_q)$ dışına taşır), @prop:ecff-degree (b) ile $r = -1$ ve $s = 1$ alınca $\varphi - 1$ endomorfizmasının ayrılabilir olduğu görülür. Dolayısıyla $\#E(\mathbb{F}_q) = \deg(\varphi - 1)$ olur. $B$'nin tanımı, çift doğrusallık ve @prop:ecff-degree (a) gereğince
+@prop:ecff-frobenius-hom (c) gereğince $E(\mathbb{F}_q)$, $\varphi - 1$'in çekirdeğidir. $\varphi \neq 1$ olduğundan ($E(\mathbb{F}_q)$ dışındaki noktaları yerinden oynatır), @prop:ecff-degree (b) ile $r = -1$ ve $s = 1$ alınca $\varphi - 1$ endomorfizmasının ayrılabilir olduğu görülür. Dolayısıyla $\#E(\mathbb{F}_q) = \deg(\varphi - 1)$ olur. $B$'nin tanımı, çift doğrusallık ve @prop:ecff-degree (a) gereğince
 $$ \deg(\varphi - 1) = \deg \varphi + \deg(-1) + B(\varphi, -1) = q + 1 - B(\varphi, 1) . $$
 Bu nedenle $a = q + 1 - \#E(\mathbb{F}_q) = B(\varphi, 1)$ olur. Şimdi $\psi = \varphi$ ve $\chi = 1$ için @eq:ecff-cauchy-schwarz eşitsizliği $a^2 \le 4q \cdot 1$ verir.
 :::
 
-Bu, **Hasse sınırı** (Hasse's bound) olarak bilinir. $q = p$ asal ise eşitsizlik kesindir, çünkü $a^2 = 4p$ olsaydı $4p$ bir tam kare olurdu. $q = p^2$ için eşitlik olabilir. $y^2 = x^3 - x$ eğrisinin $\mathbb{F}_9$ üzerinde 16 noktası vardır, dolayısıyla $a = 10 - 16 = -6 = -2\sqrt{9}$ olur.
+Bu, **Hasse sınırı** (Hasse's bound) olarak bilinir. $q = p$ asal ise kesin eşitsizlik geçerlidir, çünkü $a^2 = 4p$ olsaydı $4p$ bir tam kare olurdu. $q = p^2$ için eşitlik olabilir. $y^2 = x^3 - x$ eğrisinin $\mathbb{F}_9$ üzerinde 16 noktası vardır, dolayısıyla $a = 10 - 16 = -6 = -2\sqrt{9}$ olur.
 
 İspat ayrıca $a$'nın ne olduğunu da gösterir. $a = B(\varphi, 1)$ olduğundan @lem:ecff-quadratic içindeki formül bir sonraki lemmayı verir.
 

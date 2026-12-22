@@ -82,7 +82,7 @@ $\tau \in \mathbb{H}$ sayısı, $a \geq 1$, $b$ ve $c$ tam sayıları için $a\t
 $R(\Lambda_\tau)$ kümesi $\mathbb{C}$'nin bir alt halkasıdır. $\alpha = \alpha \cdot 1 \in \Lambda_\tau$ olduğundan bu küme $\Lambda_\tau \subseteq K$ içinde yer alır. Yani rankı 2 olan serbest bir grubun alt grubudur. @lem:cmul-quadratic-tau gereğince $1$ ve $a\tau$ elemanlarını içerir, dolayısıyla rankı 2'dir ve bir düzendir. Ayrıca $a\Lambda_\tau = \mathbb{Z}a + \mathbb{Z}a\tau$ kümesi $\mathcal{O}$ içinde yer alır. $R(a\Lambda_\tau) = R(\Lambda_\tau)$ olduğundan $\mathcal{O}$ ile çarpma altında kapalıdır. Demek ki bir idealdir. Son iddia @eq:cmul-end-lattice eşitliğinden çıkar.
 :::
 
-Tersine, $\mathcal{O}$'nun sıfırdan farklı bir $I$ ideali, $R(I) \supseteq \mathcal{O}$ olan bir kafestir. İçerme has olabilir; $\mathbb{Z}[2i]$ içindeki $I = 2\mathbb{Z}[i]$ bunu gösterir.
+Tersine, $\mathcal{O}$'nun sıfırdan farklı bir $I$ ideali, $R(I) \supseteq \mathcal{O}$ olan bir kafestir. İçerme kesin olabilir; $\mathbb{Z}[2i]$ içindeki $I = 2\mathbb{Z}[i]$ bunu gösterir.
 
 ::: check chk:cmul-orders
 1. $\mathbb{Z}[3i]$ düzeninin diskriminantını ve kondüktörünü bulun.

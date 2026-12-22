@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın T1 Temel Sayı Teorisi, A5 Galois Teorisi ve N5 Karmaşık Analiz kitaplarından kullandığı becerileri, A3 Gruplar kitabından da bir soruyla denetler. 15 soru içerir. Soruları bilgisayar kullanmadan, kurşun kalemle çözün. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:t4-answers kısmındadır ve her cevap, o beceriyi öğreten T1, A3, A5 ya da N5 kısmının adını verir.
 
-12 ya da daha fazla soruya doğru cevap verirseniz Bölüm 1'den başlayın. Bir soruyu yapamazsanız, bu kitabın o soruyu gerektiren bölümüne gelmeden önce cevabında adı geçen kısmı okuyun. Soru 3, 4, 9 ve 10, Bölüm 1'den başlayarak gerekir. Soru 1, 2 ve 5, Bölüm 3, 5 ve 6 için; soru 6 ve 11, Bölüm 4 ve 5 için gerekir. Soru 7 ve 8, Bölüm 6 ve 7 için; soru 12 ile 15 arası, Bölüm 8 ile 10 arası için gerekir.
+12 ya da daha fazla soruya doğru cevap verirseniz Bölüm 1'den başlayın. Bir soruyu yapamazsanız, bu kitabın o soruyu gerektiren bölümüne gelmeden önce cevabında adı geçen kısmı okuyun. Soru 3, 4, 9 ve 10, Bölüm 1'den başlayarak gerekir. Soru 1, 2 ve 5, Bölüm 3, 5 ve 6 için; soru 6 ve 11, Bölüm 4 ve 5 için gerekir. Soru 7 ve 8, Bölüm 6 ve 7 için; soru 12-15, Bölüm 8-10 için gerekir.
 
 ## Sayı teorisi
 

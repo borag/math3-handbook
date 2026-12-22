@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{F}_{101}$ cismi üzerinde $y^2 = x^3 + x + 1$ eğrisinin 104 afin noktası ve $O$ noktası vardır, yani toplam 105 noktası vardır (@fig:ecff-opening). Rastgele seçilen bir $x$ için $x^3 + x + 1$ yaklaşık yarı yarıya bir kare olur ve o zaman iki nokta elde edilir. Bu yüzden $\mathbb{F}_p$ üzerinde yaklaşık $p + 1$ nokta bekleriz ve 105, $102$'ye yakındır.
+$\mathbb{F}_{101}$ cismi üzerinde $y^2 = x^3 + x + 1$ eğrisinin 104 afin noktası ve $O$ noktası vardır, yani toplam 105 noktası vardır (@fig:ecff-opening). Rastgele seçilen bir $x$ için $x^3 + x + 1$ denemelerin yaklaşık yarısında bir kare olur ve o zaman iki nokta elde edilir. Bu yüzden $\mathbb{F}_p$ üzerinde yaklaşık $p + 1$ nokta bekleriz ve 105, $102$'ye yakındır.
 
 ::: figure fig:ecff-opening {fig=t4-ecff-opening width=0.8}
 $\mathbb{F}_{101}$ üzerinde $y^2 = x^3 + x + 1$ eğrisinin 104 afin noktası, $0 \le x, y \le 100$ ızgarasında çizilmiştir. $(x, y)$ ve $(x, 101 - y)$ noktaları eğri üzerinde birlikte bulunduğundan resim $y = 50.5$ doğrusuna göre simetriktir. $(0, 1)$ noktası işaretlenmiştir.

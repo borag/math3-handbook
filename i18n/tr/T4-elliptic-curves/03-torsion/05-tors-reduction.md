@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Nagell-Lutz testi burulma alt grubunu sonlu bir listeyle üstten sınırlar. Sonlu cisimler üzerinde nokta saymak onu ikinci bir yolla sınırlar ve bu iki sınır çoğu zaman çakışır.
+Nagell-Lutz testi burulma alt grubunu sonlu bir listeyle üstten sınırlar. Sonlu cisimler üzerinde nokta saymak onu ikinci bir yolla sınırlar ve bu iki sınır sık sık çakışır.
 
 ## İndirgenmiş eğriler ve indirgenmiş noktalar
 
@@ -25,7 +25,7 @@ $$ \tilde{P} = \tilde{O} \iff P \in E(p) . $$ {#eq:tors-kernel}
 Tam katsayılı bir Weierstrass denkleminin, $p \nmid \Delta$ ise, yani $\tilde{E}$, $\mathbb{F}_p$ üzerinde bir eliptik eğriyse (@thm:glaw-nonsingular-delta), $p$ asalında iyi indirgemesi vardır. $\mathbb{Q}$ üzerindeki bir $E$ eliptik eğrisi için, $E$'nin tam katsayılı ve $p \nmid \Delta$ olan bir denklemi varsa, $E$'nin $p$ asalında **iyi indirgeme**si (good reduction) vardır. Aksi hâlde $E$'nin $p$ asalında **kötü indirgeme**si (bad reduction) vardır.
 :::
 
-$y^2 = x^3 + ax + b$ kısa biçiminin diskriminantı $\Delta = -16(4a^3 + 27b^2)$'dir. Bu yüzden kısa biçimin $p$ asalında iyi indirgemesi, ancak ve ancak $p$ tek ve $p \nmid 4a^3 + 27b^2$ ise vardır. Kısa biçimin 2 asalında hiçbir zaman iyi indirgemesi yoktur, ama tanımladığı eğrinin olabilir.
+$y^2 = x^3 + ax + b$ kısa biçiminin diskriminantı $\Delta = -16(4a^3 + 27b^2)$'dir. Bu yüzden kısa biçimin $p$ asalında iyi indirgemesi, ancak ve ancak $p$ tek sayı ve $p \nmid 4a^3 + 27b^2$ ise vardır. Kısa biçimin 2 asalında hiçbir zaman iyi indirgemesi yoktur, ama tanımladığı eğrinin olabilir.
 
 ## Minimal denklemler
 
@@ -42,11 +42,11 @@ $a, b \in \mathbb{Z}$ olmak üzere $E : y^2 = x^3 + ax + b$ olsun ve $p$, $p \nm
 :::
 
 ::: proof
-$p$ asalı tektir ve $\Delta = -16(4a^3 + 27b^2)$'yi bölmez. Bu yüzden $\tilde{E}$, @prop:cubc-weierstrass-smooth gereğince tekil değildir; bu önerme $\mathbb{F}_p$ içinde $2 \neq 0$ olmasını ister.
+$p$ asalı tek sayıdır ve $\Delta = -16(4a^3 + 27b^2)$'yi bölmez. Bu yüzden $\tilde{E}$, @prop:cubc-weierstrass-smooth gereğince tekil değildir; bu önerme $\mathbb{F}_p$ içinde $2 \neq 0$ olmasını ister.
 
 Ters elemanlar ve sıfır. $O = [0 : 1 : 0]$ noktası $\tilde{O}$'ya indirgenir. $P = [X : Y : Z]$ ise $-P = [X : -Y : Z]$ olur, dolayısıyla $\widetilde{-P} = -\tilde{P}$'dir.
 
-Doğrular. $P_1$, $P_2$, $P_3 \in E(\mathbb{Q})$ noktaları, katlılıkla sayılarak, bir $L$ doğrusu üzerinde olsun. $\tilde{P}_1$, $\tilde{P}_2$, $\tilde{P}_3$ noktalarının da $\mathbb{F}_p$ üzerindeki düzlemde, katlılıkla sayılarak, bir doğru üzerinde olduğunu gösteririz. $L$'yi, en büyük ortak böleni 1 olan $\alpha$, $\beta$, $\gamma$ tam sayılarıyla $\alpha X + \beta Y + \gamma Z = 0$ diye yazın. $L$ üzerindeki tam sayı vektörleri, $\mathbb{Z}^3 \to \mathbb{Z}$, $w \mapsto \alpha w_1 + \beta w_2 + \gamma w_3$ dönüşümünün $\Lambda$ çekirdeğini oluşturur. Bu dönüşüm örtendir, bu yüzden $\Lambda$'nın $u$, $v$ tabanı vardır. $c u + d v \equiv 0 \pmod p$ ise $(cu + dv)/p$ vektörü $\Lambda$ içindedir, dolayısıyla $p$, $c$ ve $d$'yi böler. Bu nedenle $\tilde{u}$ ve $\tilde{v}$, $\mathbb{F}_p$ üzerinde bağımsızdır ve bir $\tilde{L}$ doğrusunu gererler.
+Doğrular. $P_1$, $P_2$, $P_3 \in E(\mathbb{Q})$ noktaları, katlılıkla sayılarak, bir $L$ doğrusu üzerinde olsun. $\tilde{P}_1$, $\tilde{P}_2$, $\tilde{P}_3$ noktalarının da $\mathbb{F}_p$ üzerindeki düzlemde, katlılıkla sayılarak, bir doğru üzerinde olduğunu gösteririz. $L$'yi, en büyük ortak böleni 1 olan $\alpha$, $\beta$, $\gamma$ tam sayılarıyla $\alpha X + \beta Y + \gamma Z = 0$ diye yazın. $L$ üzerindeki tam sayı vektörleri, $\mathbb{Z}^3 \to \mathbb{Z}$, $w \mapsto \alpha w_1 + \beta w_2 + \gamma w_3$ dönüşümünün $\Lambda$ çekirdeğini oluşturur. Bu dönüşüm örtendir, bu yüzden $\Lambda$'nın bir $u$, $v$ tabanı vardır. $c u + d v \equiv 0 \pmod p$ ise $(cu + dv)/p$ vektörü $\Lambda$ içindedir, dolayısıyla $p$, $c$ ve $d$'yi böler. Bu nedenle $\tilde{u}$ ve $\tilde{v}$, $\mathbb{F}_p$ üzerinde bağımsızdır ve bir $\tilde{L}$ doğrusunu gererler.
 
 $F = Y^2Z - X^3 - aXZ^2 - bZ^3$ ve $G(s, t) = F(su + tv)$ olsun; $G$, tam katsayılı bir kübik formdur. $P_i$'nin ilkel vektörü, en büyük ortak böleni 1 olan $s_i$, $t_i$ tam sayılarıyla $s_iu + t_iv$'dir. @def:cubc-multiplicity ve @lem:cubc-no-line gereğince
 $$ G(s, t) = c \prod_{i=1}^{3} (t_is - s_it) $$
@@ -59,7 +59,7 @@ Burulma. $P$ sonlu mertebeliyse ve $\tilde{P} = \tilde{O}$ ise $P \in E(p)$ olur
 
 Teorem kısa biçimler için verilmiştir, bu yüzden her eğri için $p = 2$'yi, $3 \mid a$ olduğunda da $p = 3$'ü kaçırır. Tam katsayılı ve $p$ asalında iyi indirgemesi olan bir $[a_1, \dots, a_6]$ denklemi için indirgeme yine bir homomorfizmadır [@silverman2009, Önerme VII.2.1]. İndirgeme, mertebesi $p$ ile aralarında asal olan burulma noktaları üzerinde birebirdir [@silverman2009, Önerme VII.3.1]. Bunları ispatlamıyoruz.
 
-## İki çalışılmış örnek
+## İki çözümlü örnek
 
 ::: example ex:tors-x3-plus-1-reduction (y^2 = x^3 + 1 eğrisinin burulma alt grubu, nokta sayarak)
 Burada $4a^3 + 27b^2 = 27$ olduğundan $p = 5$ ve $p = 7$ kullanılabilir. $\mathbb{F}_5$ üzerinde kareler 0, 1, 4'tür. $x = 0, \dots, 4$ için $x^3 + 1$ değerleri 1, 2, 4, 3, 0'dır; bu yüzden $x = 0$ ve $x = 2$ ikişer nokta, $x = 4$ ise bir nokta verir. $\tilde{O}$ ile birlikte 6 nokta eder. $\mathbb{F}_7$ üzerinde aynı sayım 12 verir. Yani burulma alt grubunun mertebesi $\gcd(6, 12) = 6$'yı böler. @prop:glaw-e1-z6 içindeki altı nokta sonlu mertebelidir, bu yüzden $E(\mathbb{Q})_{\mathrm{tors}} \cong \mathbb{Z}/6\mathbb{Z}$ olur ve 5 modülünde indirgeme, $\tilde{E}(\mathbb{F}_5)$ üzerine birebir örten bir dönüşümdür (@fig:tors-reduction).
@@ -79,7 +79,7 @@ Burada $4a^3 + 27b^2 = 7803 = 3^3 \cdot 17^2$ olduğundan $p = 5$ ve $p = 7$ kul
 Girdi: $D = 4a^3 + 27b^2 \neq 0$ olan $a$, $b$ tam sayıları ve bir $N$ sınırı.
 
 1. $g = 0$ olsun.
-2. $p \nmid D$ olan ve $p \leq N$ koşulunu sağlayan her tek asal $p$ için $n_p = \#\tilde{E}(\mathbb{F}_p)$ sayısını bulun: bir $\tilde{O}$ noktası, artı her $x \in \mathbb{F}_p$ için $y^2 = x^3 + ax + b$ koşulunu sağlayan $y$ sayısı.
+2. $p \nmid D$ olan ve $p \leq N$ koşulunu sağlayan, tek sayı olan her $p$ asalı için $n_p = \#\tilde{E}(\mathbb{F}_p)$ sayısını bulun: bir $\tilde{O}$ noktası, artı her $x \in \mathbb{F}_p$ için $y^2 = x^3 + ax + b$ koşulunu sağlayan $y$ sayısı.
 3. $g$ yerine $\gcd(g, n_p)$ koyun.
 4. $E(\mathbb{Q})_{\mathrm{tors}}$'un mertebesinin bir katı olan $g$'yi döndürün.
 :::

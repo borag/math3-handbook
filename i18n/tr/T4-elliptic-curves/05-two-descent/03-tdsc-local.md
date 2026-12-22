@@ -20,7 +20,7 @@ Rasyonel katsayılı polinom denklemlerle verilen bir eğrinin $\mathbb{R}$ üze
 
 $\mathbb{R}$ üzerinde bir sınıf bir işarettir. Bu yüzden gerçek test, $x - e_1$ ile $x - e_2$ işaretleri $d_1$ ve $d_2$ ile verilen bir gerçek $x$ noktası arar. $n > 0$, $e_1 = 0$, $e_2 = n$ ve $e_3 = -n$ olmak üzere $E_n : y^2 = x^3 - n^2x$ eğrisini alın. Gerçek noktaları ya dal üzerinde $x \geq n$ için ya da oval üzerinde $-n \leq x \leq 0$ için bulunur, çünkü $f(x) = x(x - n)(x + n) \geq 0$ eşitsizliği ancak oralarda sağlanır. Dalda $x > 0$ ve $x - n \geq 0$ olduğundan işaretler $(+, +)$ olur ve $\delta(T_2) = (n, 2n^2)$ de pozitiftir. Ovalde $x \leq 0$ ve $x - n < 0$ olduğundan işaretler $(-, -)$ olur, $T_1$ ve $T_3$'te de böyledir.
 
-Dolayısıyla $C_{d_1, d_2}$ örtüsünün bir gerçek noktası ancak ve ancak $d_1d_2 > 0$ ise vardır. Bu, $E_n$ adaylarının yarısını bir anda eler. Öbür yarının neden başarısız olduğunu @fig:tdsc-real-test gösteriyor. $(+, -)$ ya da $(-, +)$ işaretleri için $x - e_1$, $x - e_2$ ve $x - e_3$ üzerindeki üç koşul, $x$'in boş bir kümede olmasını ister.
+Dolayısıyla $C_{d_1, d_2}$ örtüsünün bir gerçek noktası ancak ve ancak $d_1d_2 > 0$ ise vardır. Bu, $E_n$ adaylarının yarısını bir anda eler. Elenen yarının neden başarısız olduğunu @fig:tdsc-real-test gösteriyor. $(+, -)$ ya da $(-, +)$ işaretleri için $x - e_1$, $x - e_2$ ve $x - e_3$ üzerindeki üç koşul, $x$'in boş bir kümede olmasını ister.
 
 ::: figure fig:tdsc-real-test {fig=t4-tdsc-real-test width=0.95}
 $y^2 = x^3 - 36x$ üzerinde gerçek test. Üstte: $[-6, 0]$ üzerindeki oval ve $[6, \infty)$ üzerindeki dal. Altta: her $(d_1, d_2)$ işaret ikilisi için, $x$, $x - 6$ ve $x + 6$ sayılarının sırasıyla $d_1$, $d_2$ ve $d_1d_2$ işaretlerini taşıdığı gerçek $x$ kümesi. $(+, +)$ ikilisi dalın altında kalan $x > 6$ değerlerini, $(-, -)$ ikilisi ovalin altında kalan $-6 < x < 0$ değerlerini verir. $(+, -)$ ve $(-, +)$ ikilileri boş küme verir, bu yüzden bu örtülerin gerçek noktası yoktur.
@@ -33,23 +33,23 @@ $\mathbb{Q}_p$ hakkında dört olgu kullanırız [@gouvea1997, Bölüm 3]. $v_p$
 ::: proposition prop:tdsc-local-test ($\mathbb{Q}_p$'de kareler)
 $\xi = p^k\epsilon$ olsun ve $\epsilon \in \mathbb{Z}_p^\times$ olsun.
 
-1. $p$ tek ise $\xi$ sayısı $\mathbb{Q}_p$'de ancak ve ancak $k$ çift ve $\epsilon$ mod $p$ bir kare ise bir karedir.
+1. $p$ tek sayı ise $\xi$ sayısı $\mathbb{Q}_p$'de ancak ve ancak $k$ çift ve $\epsilon$ mod $p$ bir kare ise bir karedir.
 2. $p = 2$ ise $\xi$ sayısı $\mathbb{Q}_2$'de ancak ve ancak $k$ çift ve $\epsilon \equiv 1 \pmod 8$ ise bir karedir.
 
-Bu yüzden $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ grubunun tek $p$ için dört, $p = 2$ için sekiz elemanı vardır.
+Bu yüzden $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ grubunun tek sayı olan $p$ için dört, $p = 2$ için sekiz elemanı vardır.
 :::
 
 ::: proof
-$\xi = \eta^2$ ise $k = 2v_p(\eta)$ çifttir ve $\epsilon$, $\eta/p^{k/2}$ tersinir elemanının karesidir. $p$ ya da 8 modülüne indirgemek, $\epsilon$'un orada bir kare olduğunu gösterir. Bir tek sayının karesi, @prop:qres-mod-2k gereğince 8 modülünde $1$'e denktir.
+$\xi = \eta^2$ ise $k = 2v_p(\eta)$ çifttir ve $\epsilon$, $\eta/p^{k/2}$ tersinir elemanının karesidir. $p$ ya da 8 modülüne indirgemek, $\epsilon$'un orada bir kare olduğunu gösterir. Tek olan bir sayının karesi, @prop:qres-mod-2k gereğince 8 modülünde $1$'e denktir.
 
-Tersine, $k$ çift olsun. $\epsilon$'un bir karekökünü bulmak yeter. $p$ tek ise $a^2 \equiv \epsilon \pmod p$ olan bir $a$ tam sayısı alın. $c_j$, $c_j \equiv \epsilon \pmod{p^j}$ olan bir tam sayı olmak üzere @thm:zn-hensel sonucunu $X^2 - c_j$ polinomuna uygulayın. $p \nmid 2a$ olduğundan bu, $a_j^2 \equiv \epsilon \pmod{p^j}$ olan $a_j$ tam sayılarını verir. @thm:zn-hensel içindeki teklik gereğince yükseltmeler uyumludur, yani $a_{j+1} \equiv a_j \pmod{p^j}$ olur. $a_j$ sayıları $p$-adik uzaklık için bir Cauchy dizisi oluşturur ve limiti $\eta$ için $\eta^2 = \epsilon$ olur.
+Tersine, $k$ çift olsun. $\epsilon$'un bir karekökünü bulmak yeter. $p$ tek sayı ise $a^2 \equiv \epsilon \pmod p$ olan bir $a$ tam sayısı alın. $c_j$, $c_j \equiv \epsilon \pmod{p^j}$ olan bir tam sayı olmak üzere @thm:zn-hensel sonucunu $X^2 - c_j$ polinomuna uygulayın. $p \nmid 2a$ olduğundan bu, $a_j^2 \equiv \epsilon \pmod{p^j}$ olan $a_j$ tam sayılarını verir. @thm:zn-hensel içindeki teklik gereğince yükseltmeler uyumludur, yani $a_{j+1} \equiv a_j \pmod{p^j}$ olur. $a_j$ sayıları $p$-adik uzaklık için bir Cauchy dizisi oluşturur ve limiti $\eta$ için $\eta^2 = \epsilon$ olur.
 
 $p = 2$ ve $\epsilon \equiv 1 \pmod 8$ için $a_3 = 1$ ile başlayın. $j \geq 3$ için $a_j^2 \equiv \epsilon \pmod{2^j}$ ise, $a_j$ ya da $a_j + 2^{j-1}$ sayısı mod $2^{j+1}$ bir köktür, çünkü $(a_j + 2^{j-1})^2 \equiv a_j^2 + 2^j \pmod{2^{j+1}}$. Limit yine bir kareköktür.
 
-Sayım için: bir sınıf, $k \bmod 2$ ile ve $\epsilon$'un sınıfı ile belirlenir. $p$ tek ise $p$ modülünde tersinir elemanların iki sınıfı vardır: kareler ve kare olmayanlar. 8 modülünde dört sınıf vardır: 1, 3, 5 ve 7.
+Sayım için: bir sınıf, $k \bmod 2$ ile ve $\epsilon$'un sınıfı ile belirlenir. $p$ tek sayı ise $p$ modülünde tersinir elemanların iki sınıfı vardır: kareler ve kare olmayanlar. 8 modülünde dört sınıf vardır: 1, 3, 5 ve 7.
 :::
 
-Tek $p$ için $\epsilon$'un sınıfı $\left(\frac{\epsilon}{p}\right)$ Legendre sembolüdür (@def:qres-legendre) ve Euler ölçütü onu hesaplar. $p = 2$ için sınıf $\epsilon \bmod 8$ değeridir.
+Tek sayı olan $p$ için $\epsilon$'un sınıfı $\left(\frac{\epsilon}{p}\right)$ Legendre sembolüdür (@def:qres-legendre) ve Euler ölçütü onu hesaplar. $p = 2$ için sınıf $\epsilon \bmod 8$ değeridir.
 
 ## Bir örtüyü engelleyen denklikler
 
@@ -57,9 +57,9 @@ $C_{d_1, d_2}$ örtüsünün $\mathbb{Q}_p$ üzerinde noktası olmadığını g�
 
 $n = 2$ durumunu çözen örnek şudur. $E_2 : y^2 = x^3 - 4x$ eğrisinde $e_1 = 0$, $e_2 = 2$, $e_3 = -2$ olur ve $C_{1,2}$ örtüsü şu sistemdir:
 $$ u^2 - 2v^2 = 2t^2 , \qquad u^2 - 2w^2 = -2t^2 . $$
-$\mathbb{Z}_2$ üzerinde ilkel bir çözüm alın. İlk denklem $u^2$'yi çift yapar, yani $u$ çifttir ve $4 \mid u^2$. $t$ çift olsaydı $4 \mid 2v^2$ ve $4 \mid 2w^2$ olurdu, yani $v$ ve $w$ çift olurdu ve çözüm ilkel olmazdı. Demek ki $t$ tektir. O zaman $2(t^2 + v^2) = u^2 \equiv 0 \pmod 4$ eşitliği $v$'yi tek yapar, aynı biçimde $w$ de tektir.
+$\mathbb{Z}_2$ üzerinde ilkel bir çözüm alın. İlk denklem $u^2$'yi çift yapar, yani $u$ çifttir ve $4 \mid u^2$. $t$ çift olsaydı $4 \mid 2v^2$ ve $4 \mid 2w^2$ olurdu, yani $v$ ve $w$ çift olurdu ve çözüm ilkel olmazdı. Demek ki $t$ tek sayıdır. O zaman $2(t^2 + v^2) = u^2 \equiv 0 \pmod 4$ eşitliği $v$'nin tek sayı olmasını gerektirir, aynı biçimde $w$ de tek sayıdır.
 
-Şimdi bir tek sayının karesi 8 modülünde 1'dir, bir çift sayının karesi ise 0 ya da 4'tür. İki denklemi toplamak $2u^2 = 2v^2 + 2w^2$ verir, yani $u^2 = v^2 + w^2 \equiv 2 \pmod 8$. Hiçbir kare 8 modülünde 2 değildir. Böylece $C_{1,2}$ örtüsünün $\mathbb{Q}_2$ üzerinde noktası yoktur ve $\mathbb{Q}$ üzerinde de yoktur. @fig:tdsc-padic-test aynı engeli bir kalan tablosu olarak gösteriyor.
+Şimdi tek olan bir sayının karesi 8 modülünde 1'dir, bir çift sayının karesi ise 0 ya da 4'tür. İki denklemi toplamak $2u^2 = 2v^2 + 2w^2$ verir, yani $u^2 = v^2 + w^2 \equiv 2 \pmod 8$. Hiçbir kare 8 modülünde 2 değildir. Böylece $C_{1,2}$ örtüsünün $\mathbb{Q}_2$ üzerinde noktası yoktur ve $\mathbb{Q}$ üzerinde de yoktur. @fig:tdsc-padic-test aynı engeli bir kalan tablosu olarak gösteriyor.
 
 ::: figure fig:tdsc-padic-test {fig=t4-tdsc-padic-test width=0.65}
 $y^2 = x^3 - 4x$ eğrisinin $C_{1,2}$ örtüsü mod 8. Her hücre, 0, 1 ve 4 karelerinden seçilen $(u^2, t^2)$ kalan ikilisidir (mod 8). $u^2 - 2t^2$ ve $u^2 + 2t^2$ sayılarının ikisi de $2v^2$ ve $2w^2$ kalanları olan $\{0, 2\}$ içindeyse hücre boyalıdır. Yalnızca $(0, 0)$ ve $(0, 4)$ hücreleri boyalıdır. İkisinde de $u$ ve $t$ çifttir, o zaman $v$ ve $w$ de çifttir.
@@ -73,7 +73,7 @@ Bir denklem ailesinde yerel çözülebilir her üyenin bir rasyonel noktası var
 
 ## Adaylar ızgarası
 
-Yerel testler adaylar üzerinde bir döngüye oturur. Bir olgu daha döngüyü sonlu tutar. $S \cup \{2\}$ dışındaki bir $p$ asalı için her aday $p$'deki testi geçer, bu yüzden yalnızca $S$'nin asalları ile 2'nin test edilmesi gerekir [@silverman2009, Bölüm X]. Aynı kaynak yerel görüntünün büyüklüğünü de verir: $\delta(E(\mathbb{Q}_p))$ tek $p$ için 4, $p = 2$ için 8 elemanlıdır.
+Yerel testler adaylar üzerinde bir döngüye oturur. Bir olgu daha döngüyü sonlu tutar. $S \cup \{2\}$ dışındaki bir $p$ asalı için her aday $p$'deki testi geçer, bu yüzden yalnızca $S$'nin asalları ile 2'nin test edilmesi gerekir [@silverman2009, Bölüm X]. Aynı kaynak yerel görüntünün büyüklüğünü de verir: $\delta(E(\mathbb{Q}_p))$ tek sayı olan $p$ için 4, $p = 2$ için 8 elemanlıdır.
 
 ::: algorithm alg:tdsc-grid (Adaylar ızgarası)
 Girdi: farklı $e_1$, $e_2$, $e_3$ tam sayıları.

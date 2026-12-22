@@ -21,7 +21,7 @@ Ayrıca $p \nmid n_1$, $E[n_1] \subseteq E(\mathbb{F}_q)$ ve $n_1 \mid q - 1$ ol
 
 $p \mid n_1$ ise $p \mid n_2$ olur ve mertebesi $p$'yi bölen noktalar mertebesi $p^2$ olan bir grup oluşturur. Bu da olanaksızdır. Demek ki $p \nmid n_1$. $n_1 \mid n_2$ olduğundan $\{P \in E(\mathbb{F}_q) : n_1P = O\}$ alt grubunun $n_1^2$ elemanı vardır. Bu alt grup $E[n_1]$ içindedir ve @prop:ecff-degree (d) gereğince $E[n_1]$'in de $n_1^2$ elemanı vardır. Dolayısıyla $E[n_1] \subseteq E(\mathbb{F}_q)$.
 
-Son iddia için Bölüm 9'daki Weil eşleşmesini kullanırız. $p \nmid n$ için bu, $E[n] \times E[n]$ kümesinden $\overline{\mathbb{F}}_q$ içindeki 1'in $n$. dereceden kökleri grubu $\mu_n$'ye giden bir $e_n$ dönüşümüdür ve üç özelliği vardır. Çift doğrusaldır, $\mu_n$ içindeki her değeri alır ve $e_n(\varphi P, \varphi Q) = e_n(P, Q)^q$ eşitliğini sağlar. Bölüm 9, $e_n$'yi tanımlar ve son iki özelliği çift doğrusallıktan, dejenere olmama özelliğinden ve izojenilerle uyumdan türetir. Bu özellikler için [@silverman2009, Kısım III.8] kaynağına başvurur.
+Son iddia için Bölüm 9'daki Weil eşleşmesini kullanırız. $p \nmid n$ için bu, $E[n] \times E[n]$ kümesinden 1'in $\overline{\mathbb{F}}_q$ içindeki $n$. dereceden kökleri grubu $\mu_n$'ye giden bir $e_n$ dönüşümüdür ve üç özelliği vardır. Çift doğrusaldır, $\mu_n$ içindeki her değeri alır ve $e_n(\varphi P, \varphi Q) = e_n(P, Q)^q$ eşitliğini sağlar. Bölüm 9, $e_n$'yi tanımlar ve son iki özelliği çift doğrusallıktan, dejenere olmama özelliğinden ve izojenilerle uyumdan türetir. Bu özellikler için [@silverman2009, Kısım III.8] kaynağına başvurur.
 
 $n = n_1$ alın. Her $P, Q \in E[n_1]$ noktası $E(\mathbb{F}_q)$ içindedir, yani $\varphi P = P$ ve $\varphi Q = Q$. O zaman $\zeta = e_{n_1}(P, Q)$ için $\zeta^q = \zeta$ olur, yani $\zeta \in \mathbb{F}_q$. $\zeta$, $\mu_{n_1}$ kümesinin tamamını dolaştığından $\mu_{n_1} \subseteq \mathbb{F}_q^\times$ elde ederiz. $x^{n_1} - 1$ polinomunun türevi $n_1x^{n_1 - 1}$ sıfırdan farklıdır ve polinomla aralarında asaldır, bu yüzden polinomun $n_1$ farklı kökü vardır. Böylece $\mu_{n_1}$, $\mathbb{F}_q^\times$ grubunun mertebesi $n_1$ olan bir alt grubudur ve Lagrange teoremi gereğince $n_1 \mid q - 1$.
 :::
@@ -57,7 +57,7 @@ $N = \#E(\mathbb{F}_q)$ alın. @thm:ecff-hasse gereğince $N = L + t$ ve $0 \le 
 
 $P$'nin mertebesi $d$, $M$'yi böler. 7. adım $M$'yi bir $\ell$ asalına yalnızca $(M/\ell)P = O$ iken böler, bu yüzden $d$ son değer $M_f$'yi yine böler. $M_f \ne d$ olsun. O zaman bir $\ell$ asalı $M_f/d$'yi böler, yani $d$, $M_f/\ell$'yi böler. 7. adımda $\ell$ için yapılan her kontrol bölme ile sonuçlansaydı $\ell$, $M_f$'yi bölmezdi. Demek ki $\ell$ için bir kontrol başarısız olmuştur ve bu, $M_f$'nin bir katı olan bir $M'$ değerinde olmuştur. Ama $(M'/\ell)P = (M'/M_f) \cdot (M_f/\ell)P = O$ olduğundan o kontrol bölme yapardı. Bu çelişki $M_f = d$ olduğunu gösterir.
 
-Adım 2 ile adım 4-6 en çok $2m$ toplama yapar, adım 3 de iki çarpmayı yapar. Son olarak, Hasse aralığında $d$'nin katı olan iki sayının farkı $d$'nin bir katıdır ve en çok $2W \le 4\sqrt{q}$'dur. $d > 4\sqrt{q}$ ise aralıkta $d$'nin yalnızca bir katı vardır ve hem $M$ hem $N$ aralıktaki $d$'nin katlarıdır. Dolayısıyla $M = N$.
+Adım 2 ile adım 4-6 en çok $2m$ toplama yapar, adım 3 de iki çarpmayı yapar. Son olarak, Hasse aralığında $d$'nin katı olan iki sayının farkı $d$'nin bir katıdır ve en çok $2W \le 4\sqrt{q}$'dur. $d > 4\sqrt{q}$ ise aralıkta $d$'nin yalnızca bir katı vardır ve hem $M$ hem $N$, $d$'nin aralıktaki katlarıdır. Dolayısıyla $M = N$.
 :::
 
 $\mathbb{F}_{101}$ üzerinde $y^2 = x^3 + x + 1$ eğrisini ve $P = (6, 18)$ noktasını alın. Burada $W = 20$, $L = 82$ ve $7^2 \ge 41$ olduğundan $m = 7$. Bebek adımları $0, P, \dots, 6P$, dev adımlar $82P$, $89P$, $96P$, $103P$ noktalarıdır. $k = 3$ iken $-103P = 2P$ buluruz, yani $M = 105$ (@fig:ecff-bsgs). 7. adım $35P$, $21P$ ve $15P$ noktalarını kontrol eder, hiçbiri $O$ değildir, bu yüzden $P$'nin mertebesi 105'tir. $105 > 4\sqrt{101} \approx 40.2$ olduğundan grubun tam olarak 105 noktası vardır. $(0, 1)$ noktası daha az işe yarar: mertebesi 21'dir ve aralıkta 21'in katı olan iki sayı vardır: 84 ve 105.
@@ -129,7 +129,7 @@ func Order(E *ellcurve.Curve[*big.Int], p int64, P ellcurve.Point[*big.Int]) (in
 
 ## İki değişmez
 
-$n_2$ üssü, bir noktanın en büyük mertebesidir. Birkaç rastgele nokta onu yüksek olasılıkla bulur.
+$n_2$ üssü, noktaların mertebelerinin en büyüğüdür. Birkaç rastgele nokta onu yüksek olasılıkla bulur.
 
 ::: algorithm alg:ecff-structure (Rastgele noktalardan değişmezler)
 Girdi: $\mathbb{F}_p$ üzerinde, $p \ge 5$, bir $y^2 = x^3 + ax + b$ eğrisi ve bir deneme sayısı $t$.

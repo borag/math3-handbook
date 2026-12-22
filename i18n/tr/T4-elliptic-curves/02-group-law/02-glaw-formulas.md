@@ -14,7 +14,7 @@ $P_1 = (x_1, y_1)$ ve $P_2 = (x_2, y_2)$ noktaları $y^2 = x^3 + ax + b$ eğrisi
 $$ \lambda = \frac{y_2 - y_1}{x_2 - x_1} \quad (x_1 \neq x_2), \qquad \lambda = \frac{3x_1^2 + a}{2y_1} \quad (P_1 = P_2) , $$
 ikincisi kapalı türev alınarak bulunur ve $\nu = y_1 - \lambda x_1$ olur. Doğruyu denklemde yerine koyun. $x^3 + ax + b - (\lambda x + \nu)^2 = x^3 - \lambda^2 x^2 + \dots$ kübiğinin kökleri $x_1$, $x_2$ ve üçüncü noktanın $x$-koordinatı $x_3$'tür. Köklerin toplamı $\lambda^2$'dir. Üçüncü nokta $(x_3, \lambda x_3 + \nu)$ noktasıdır ve toplam onun yansımasıdır:
 $$ x_3 = \lambda^2 - x_1 - x_2 , \qquad y_3 = -(\lambda x_3 + \nu) = \lambda(x_1 - x_3) - y_1 . $$ {#eq:glaw-short-add}
-$P_1 = P_2$ olduğunda $x_1$ kökü çifttir ve $x_3 = \lambda^2 - 2x_1$ olur.
+$P_1 = P_2$ olduğunda $x_1$ kökü çift katlıdır ve $x_3 = \lambda^2 - 2x_1$ olur.
 
 ::: example ex:glaw-three-p (y^2 = x^3 - 2 eğrisi üzerinde 3P noktası)
 $y^2 = x^3 - 2$ eğrisi üzerinde $P = (3, 5)$ olsun ve bölümün girişindeki gibi $2P = (129/100, -383/1000)$ olsun. Bu iki noktadan geçen kirişin eğimi şudur:

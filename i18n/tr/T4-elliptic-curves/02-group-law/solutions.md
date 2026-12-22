@@ -82,7 +82,7 @@ $$ Y^2 = X^3 - 27X - 46602 . $$
 :::
 
 ::: solution exr:glaw-j-zero-f7
-@alg:glaw-short-form gereğince her eğri kısa biçimdedir ve $j = 0$ olması $a = 0$ ve $b \neq 0$ demektir. Kısa biçimler arasındaki bir dönüşüm bir ölçeklemedir ve $\mathbb{F}_7^\times$'te $u^6 = 1$ olduğundan $b' = u^{-6}b = b$ olur. Böylece $y^2 = x^3 + b$ biçimindeki altı eğri ikişer ikişer izomorf değildir. Nokta sayıları 12, 9, 13, 3, 7 ve 4'tür.
+@alg:glaw-short-form gereğince her eğri kısa biçime getirilebilir ve $j = 0$ olması $a = 0$ ve $b \neq 0$ demektir. Kısa biçimler arasındaki bir dönüşüm bir ölçeklemedir ve $\mathbb{F}_7^\times$'te $u^6 = 1$ olduğundan $b' = u^{-6}b = b$ olur. Böylece $y^2 = x^3 + b$ biçimindeki altı eğrinin hiçbir ikisi izomorf değildir. Nokta sayıları 12, 9, 13, 3, 7 ve 4'tür.
 :::
 
 ::: solution exr:glaw-order-f5
@@ -100,7 +100,7 @@ Gerçekten de $53^3 + 75^3 = 148877 + 421875 = 570752 = 26 \cdot 28^3$. Böylece
 :::
 
 ::: solution exr:glaw-assoc-thousand
-`examples/T4/ellcurve/ellcurve_test.go` içindeki `TestAssociativityThousand` testi bunu sabit bir tohumla yapar. 1000 üçlünün hepsi testi geçer. En büyük toplam olan $30P$'nin $x$ koordinatının kesir çizgisinin üstünde 528, altında 526 basamağı vardır. Test yasayı değil, kodu sınar (@pit:glaw-assoc-numbers).
+`examples/T4/ellcurve/ellcurve_test.go` içindeki `TestAssociativityThousand` testi bunu sabit bir tohumla yapar. 1000 üçlünün hepsi testi geçer. En büyük toplam olan $30P$'nin $x$ koordinatının kesir çizgisinin üstünde 528, altında 526 basamağı vardır. Test yasayı değil, kodu test eder (@pit:glaw-assoc-numbers).
 :::
 
 ::: solution exr:glaw-cayley-bacharach-distinct
@@ -130,13 +130,13 @@ $\mathbb{Q}$ üzerinde $y^2 = x^3 + x + 1$ ve $y^2 = x^3 + 4x + 8$ eğrilerini a
 :::
 
 ::: solution exr:glaw-real-circles
-(a) Serinin eşleniğini almak, $\bar\Lambda$ kafesinin gerçek $g_2$ ve $g_3$ değişmezlerine sahip olduğunu gösterir. İki kafesin $j$ değeri aynıdır, bu yüzden @thm:ell-uniformization ve @prop:ell-similar-lattices gereğince bir $c \neq 0$ için $\bar\Lambda = c\Lambda$ olur. @eq:ell-scaling gereğince $g_2 \neq 0$ ise $c^4 = 1$, $g_3 \neq 0$ ise $c^6 = 1$ olur. $g_2g_3 \neq 0$ ise $c = \pm 1$ olur. $g_3 = 0$ ya da $g_2 = 0$ ise $\Lambda$, $\Lambda_i$ ya da $\Lambda_\rho$ kafesine benzerdir ve bu kafes birimin dördüncü ya da altıncı kökleriyle çarpma altında kararlıdır. Her durumda $c\Lambda = \Lambda$ olur, yani $\bar\Lambda = \Lambda$.
+(a) Serinin eşleniğini almak, $\bar\Lambda$ kafesinin gerçek $g_2$ ve $g_3$ değişmezlerine sahip olduğunu gösterir. İki kafesin $j$ değeri aynıdır, bu yüzden @thm:ell-uniformization ve @prop:ell-similar-lattices gereğince bir $c \neq 0$ için $\bar\Lambda = c\Lambda$ olur. @eq:ell-scaling gereğince $g_2 \neq 0$ ise $c^4 = 1$, $g_3 \neq 0$ ise $c^6 = 1$ olur. $g_2g_3 \neq 0$ ise $c = \pm 1$ olur. $g_3 = 0$ ya da $g_2 = 0$ ise $\Lambda$, $\Lambda_i$ ya da $\Lambda_\rho$ kafesine benzerdir ve bu kafes dördüncü ya da altıncı dereceden birim köklerle çarpma altında kararlıdır. Her durumda $c\Lambda = \Lambda$ olur, yani $\bar\Lambda = \Lambda$.
 
 (b) Seriden $\Phi(\bar z) = \overline{\Phi(z)}$ olur. Bu yüzden $\Phi(z)$ ancak ve ancak $\Phi(\bar z) = \Phi(z)$ ise, yani $\bar z - z \in \Lambda$ ise gerçektir.
 
 (c) $\omega_1 > 0$, $\Lambda \cap \mathbb{R}$'yi üretsin ve $\omega_2 > 0$ olmak üzere $i\omega_2$, $\Lambda \cap i\mathbb{R}$'yi üretsin. $2\omega = (\omega + \bar\omega) + (\omega - \bar\omega)$ olduğundan ya $\Lambda = \mathbb{Z}\omega_1 + \mathbb{Z}i\omega_2$ olur, bu dikdörtgen durumdur, ya da $\Lambda$ ayrıca $(\omega_1 + i\omega_2)/2$ noktasını içerir. $\bar z - z = -2i \operatorname{Im} z \in \Lambda$ koşulu, $\operatorname{Im} z \in \tfrac{\omega_2}{2}\mathbb{Z}$ demektir. Dikdörtgen durumda $\Lambda$ modülünde çözümler $\mathbb{R}/\mathbb{Z}\omega_1$ ve $\tfrac{i\omega_2}{2} + \mathbb{R}/\mathbb{Z}\omega_1$ olmak üzere iki çemberdir ve grup $\mathbb{R}/\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ olur. Diğer durumda $\Lambda$ modülünde $\tfrac{i\omega_2}{2} \equiv -\tfrac{\omega_1}{2}$ olur, bu yüzden ikinci çember birinci çemberdir ve grup $\mathbb{R}/\mathbb{Z}$ olur.
 
-(d) $\mathbb{R}/\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ grubunun mertebesi 2 olan üç elemanı, $\mathbb{R}/\mathbb{Z}$ grubunun ise bir elemanı vardır. Mertebesi 2 olan gerçek $(e, 0)$ noktaları $\Delta > 0$ iken üç, $\Delta < 0$ iken bir tanedir.
+(d) $\mathbb{R}/\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ grubunun mertebesi 2 olan üç elemanı, $\mathbb{R}/\mathbb{Z}$ grubunun ise tek bir elemanı vardır. Mertebesi 2 olan gerçek $(e, 0)$ noktaları $\Delta > 0$ iken üç, $\Delta < 0$ iken bir tanedir.
 :::
 
 ::: solution exr:glaw-poincare

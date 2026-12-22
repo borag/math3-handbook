@@ -16,13 +16,13 @@ $\overline{K}(E)$ fonksiyon cismi, @cor:cubc-function-field içindeki gibi, $\ov
 
 Sıfırdan farklı bir $h$ yalnızca sonlu sayıda noktada sıfır olur. Gerçekten, $f$ bir kare olmadığından $N = a^2 - b^2f \neq 0$ olur ve $h(P) = 0$ ise $N(x_0) = h(P)\,(a(x_0) - b(x_0)y_0) = 0$ olur.
 
-$E' : y^2 = g(x)$, @eq:isog-curve biçiminde ikinci bir eğri olsun. Bir *rasyonel dönüşüm* $\phi : E \to E'$, $\overline{K}(E)$'nin $R_2^2 = g(R_1)$ olan $(R_1, R_2)$ eleman ikilisidir. $P$ noktasını, ikisi de tanımlı olduğu her yerde $(R_1(P), R_2(P))$ noktasına gönderir. Bu dönüşümün $E(\overline{K})$'nin tamamına genişlediğini kabul ediyoruz [@silverman2009, Önerme II.2.1]. Son paragrafa göre, sonsuz sayıda noktada aynı değeri alan iki rasyonel dönüşüm eşittir. Her yerde $O'$ değerini alan dönüşüm sabit sayılır. $R_1, R_2 \in K(E)$ ise dönüşüm $K$ *üzerinde tanımlıdır*.
+$E' : y^2 = g(x)$, @eq:isog-curve biçiminde ikinci bir eğri olsun. Bir *rasyonel dönüşüm* $\phi : E \to E'$, $\overline{K}(E)$'nin $R_2^2 = g(R_1)$ olan $(R_1, R_2)$ eleman ikilisidir. $P$ noktasını, ikisi de tanımlı olduğu her yerde $(R_1(P), R_2(P))$ noktasına gönderir. Bu dönüşümün $E(\overline{K})$'nin tamamına genişlediğini kabul ediyoruz [@silverman2009, Önerme II.2.1]. Bir önceki paragrafa göre, sonsuz sayıda noktada aynı değeri alan iki rasyonel dönüşüm eşittir. Her yerde $O'$ değerini alan dönüşüm sabit sayılır. $R_1, R_2 \in K(E)$ ise dönüşüm $K$ *üzerinde tanımlıdır*.
 
 ::: definition def:isog-isogeny (İzojeni)
 $E$ ve $E'$, $K$ üzerinde eliptik eğriler olsun. Sabit olmayan ve $O$'yu $O'$'ne gönderen bir rasyonel dönüşüm $\phi : E \to E'$'ye **izojeni** (isogeny) denir. $E$'den $E'$'ne bir izojeni varsa eğrilere *izojen* denir. $E$'den kendisine bir izojeniye $E$'nin *endomorfizması* denir.
 :::
 
-1. Bir $n \neq 0$ tam sayısı için **n ile çarpma dönüşümü** (multiplication-by-n map) $[n] : E \to E$, $P$'yi $nP$'ye gönderir. @prop:glaw-formulas gereğince bu bir rasyonel dönüşümdür. Tek $n$ için mertebesi 2 olan noktaları sabit bırakır; @sec:isog-degree ise $n = 2$ ve bileşik sayıları ele alır, bu yüzden dönüşüm sabit değildir. Çekirdeği, $nP = O$ olan noktaların $E[n]$ grubudur (@def:tors-torsion-point).
+1. Bir $n \neq 0$ tam sayısı için **n ile çarpma dönüşümü** (multiplication-by-n map) $[n] : E \to E$, $P$'yi $nP$'ye gönderir. @prop:glaw-formulas gereğince bu bir rasyonel dönüşümdür. Tek sayı olan $n$ için mertebesi 2 olan noktaları sabit bırakır; @sec:isog-degree ise $n = 2$ ve bileşik sayıları ele alır, bu yüzden dönüşüm sabit değildir. Çekirdeği, $nP = O$ olan noktaların $E[n]$ grubudur (@def:tors-torsion-point).
 2. $\mathbb{F}_q$ üzerindeki $E$ için, @def:ecff-frobenius içindeki $\varphi(x, y) = (x^q, y^q)$ Frobenius endomorfizması bir endomorfizmadır.
 3. @prop:mord-two-isogeny içindeki $\phi$, $y^2 = x^3 + ax^2 + bx$ eğrisinden $\bar{E}$'ye bir izojenidir. $y^2 = x^3 - x$ için bu, $y^2 = x^3 + 4x$ üzerine $\phi(x, y) = (x - 1/x, \ y(1 + 1/x^2))$ dönüşümüdür (@fig:isog-opening).
 4. $K$, $-1$'in bir $i$ karekökünü içeriyorsa $[i](x, y) = (-x, iy)$, $y^2 = x^3 - x$ eğrisinin bir endomorfizmasıdır, çünkü $(iy)^2 = -(x^3 - x) = (-x)^3 - (-x)$.
@@ -54,7 +54,7 @@ $s = 0$ ise $g(r) = 0$ olur, yani $r$, $g$'nin bir köküdür ve $\phi$ sabittir
 
 Yukarıdaki $y^2 = x^3 - x$ izojenisi $\phi$ için $r = (x^2 - 1)/x$ ve $s = (x^2 + 1)/x^2$ olur. Çekirdeği, $T = (0, 0)$ olmak üzere $\{O, T\}$'dir; $T$, $r$'nin kutbu olduğu noktadır. Dal üzerindeki $P = (2, \sqrt6)$ noktası ile oval üzerindeki $P + T = (-\tfrac12, \tfrac{\sqrt6}{4})$ noktasının ikisi de $(\tfrac32, \tfrac54\sqrt6)$ noktasına gider.
 
-$y^2 = x^3 - x$ eğrisinin mertebesi 2 olan her noktası, üç farklı eğri üzerine bu türden bir izojeni verir (@fig:isog-kernel). Formülleri Kısım 9.3 verir.
+$y^2 = x^3 - x$ eğrisinin mertebesi 2 olan üç noktasının her biri bu türden bir izojeni verir ve bunların görüntüleri üç farklı eğridir (@fig:isog-kernel). Formülleri Kısım 9.3 verir.
 
 ::: figure fig:isog-kernel {fig=t4-isog-kernel width=0.85}
 $y^2 = x^3 - x$ eğrisinin gerçek noktaları ve mertebesi 2 olan üç noktası $T_1 = (-1, 0)$, $T_2 = (0, 0)$ ve $T_3 = (1, 0)$. $\{O, T_k\}$ alt grubu, $T_k$'nin yanında adı yazılı eğri üzerine bir 2-izojeninin çekirdeğidir: $y^2 = x^3 - 11x + 14$, $y^2 = x^3 + 4x$ ve $y^2 = x^3 - 11x - 14$. Birincisi ile sonuncusu için $j = 287496$, ortadaki için $j = 1728$ olur.

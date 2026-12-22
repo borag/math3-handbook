@@ -73,7 +73,7 @@ $p \mid n$ ise $Q = (n/p)P$ noktasının mertebesi $p$'dir ve bu nokta 1. madde 
 @fig:tors-filtration, $y^2 = x^3 - 2$ üzerindeki $P = (3, 5)$ noktasının katları için seviyeleri gösterir. Örneğin $2P = (129/100, -383/1000)$ noktasının seviyesi $p = 2$ ve $p = 5$ için 1'dir.
 
 ::: figure fig:tors-filtration {fig=t4-tors-filtration width=0.75}
-$y^2 = x^3 - 2$ üzerinde $P = (3, 5)$ ve $n \leq 12$ için $nP$ noktasının $k$ seviyesi. Üstte $p = 2$: çift bir katı ikiye katlamak seviyeyi 1 artırır. Altta $p = 5$: seviye yalnızca $10P = 5 \cdot 2P$ noktasında artar. Tek katların seviyesi iki asalda da 0'dır.
+$y^2 = x^3 - 2$ üzerinde $P = (3, 5)$ ve $n \leq 12$ için $nP$ noktasının $k$ seviyesi. Üstte $p = 2$: çift sayılı bir katı ikiye katlamak seviyeyi 1 artırır. Altta $p = 5$: seviye yalnızca $10P = 5 \cdot 2P$ noktasında artar. Tek sayılı katların seviyesi iki asalda da 0'dır.
 :::
 
 Bu örüntü 2. maddeden çıkar. $p = 2$ için $t(2Q) \equiv 2t(Q)$, $t$'nin değerlemesini bir artırır; bu yüzden $2P$, $4P$, $8P$ noktalarının seviyeleri 1, 2, 3 olur. $p = 5$ için ikiye katlama seviyeyi korur, $t(5Q) \equiv 5t(Q)$ ise onu artırır: $10P = 5(2P)$ noktasının seviyesi 2'dir.

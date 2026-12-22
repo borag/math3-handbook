@@ -12,7 +12,7 @@ Diofantos ve Fermat, bilinen noktalardan geçen doğrularla kübikler üzerindek
 
 Henri Poincaré bu soruyu 1901'de sordu [@poincare1901]. Cinsi 1 olan bir kübik üzerindeki noktaları kiriş ve teğetle topladı ve bütün rasyonel noktaların kendilerinden elde edildiği en az nokta sayısını sordu. Bu sayı rank oldu ve Bölüm 4, onun sonlu olduğunu söyleyen Mordell'in cevabını ispatlar.
 
-Arthur Cayley, @sec:glaw-associativity kısmındaki teoremin bir biçimini 1843'te ifade etti ve Isaak Bacharach onu 1886'da düzeltti. İki kübik durumu çoğunlukla Michel Chasles'a atfedilir.
+Arthur Cayley, @sec:glaw-associativity kısmındaki teoremin bir biçimini 1843'te ifade etti ve Isaak Bacharach onu 1886'da düzeltti. İki kübik durumu sık sık Michel Chasles'a atfedilir.
 
 Trygve Nagell 1928'de, rasyonel noktası olan ve cinsi 1 olan bir kübiği Weierstrass denklemine getirmenin açık bir yolunu verdi [@nagell1928]. Onun indirgemesi @thm:glaw-cubic-to-weierstrass teoremidir. Nokta bir büküm değilse @exr:glaw-nagell alıştırmasındaki ek adım gerekir.
 

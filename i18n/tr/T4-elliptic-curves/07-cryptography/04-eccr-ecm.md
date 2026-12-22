@@ -60,14 +60,14 @@ $$ 5!P = (129563, 249834) , \quad 6!P = (422839, 402728) , \quad 7!P = (70028, 4
 Böylece $n = 599 \cdot 761$ bulunur (@fig:eccr-ecm).
 
 ::: figure fig:eccr-ecm {fig=t4-eccr-ecm width=0.95}
-$455839$ üzerinde $y^2 = x^3 + 5x - 5$ ve $P = (1, 1)$ ile Lenstra'nın yöntemi. Kutular mod $n$ olarak $2!P$ ile $7!P$ arasını gösterir. $8!P$ adımı üç kez ikiye katlar. Üçüncü ikiye katlama $315074 = 2 \cdot 157537$ sayısının tersini ister ve $\gcd(315074, 455839) = 599$ olur.
+$455839$ üzerinde $y^2 = x^3 + 5x - 5$ ve $P = (1, 1)$ ile Lenstra'nın yöntemi. Kutular, $2!P$'den $7!P$'ye kadar olan noktaları mod $n$ gösterir. $8!P$ adımı üç kez ikiye katlar. Üçüncü ikiye katlama $315074 = 2 \cdot 157537$ sayısının tersini ister ve $\gcd(315074, 455839) = 599$ olur.
 :::
 
 Neden 599 ve neden $k = 8$? Nokta sayımı $\#E(\mathbb{F}_{599}) = 640$ verir ve $P$ noktasının mod 599 mertebesi $640 = 2^7 \cdot 5$'tir. $7! = 2^4 \cdot 3^2 \cdot 5 \cdot 7$ olduğundan $7!P$ noktasının mod 599 mertebesi $640/80 = 8$ olur. İki ikiye katlama, mertebesi 2 olan bir nokta verir ve gerçekten $157537 = 599 \cdot 263$ olduğundan $y \equiv 0 \pmod{599}$ olur. Üçüncü ikiye katlama $2y$'ye böler.
 
 Mod 761 için sayım $\#E(\mathbb{F}_{761}) = 777 = 3 \cdot 7 \cdot 37$ verir ve $P$ noktasının mertebesi 777'dir. $37 \nmid 8!$ olduğundan mod 761 hiçbir şey olmaz ve EBOB $n$ değil, 599 olur. Her iki sayım da @thm:ecff-hasse teoremine uyar: $|600 - 640| = 40 < 2\sqrt{599}$ ve $|762 - 777| = 15 < 2\sqrt{761}$.
 
-Bu $n$ için Pollard'ın yöntemi de $B = 19$ ile başarılı olurdu, çünkü $760 = 2^3 \cdot 5 \cdot 19$. Lenstra yönteminin üstünlüğü, bir başarısızlığın kesin olmamasıdır: her yeni eğri yeni bir mertebe verir.
+Bu $n$ için Pollard'ın yöntemi de $B = 19$ ile başarılı olurdu, çünkü $760 = 2^3 \cdot 5 \cdot 19$. Lenstra yönteminin üstünlüğü, bir başarısızlığın yolun sonu olmamasıdır: her yeni eğri yeni bir mertebe verir.
 
 Yöntemin çarpanı bulan adımı, başarısız olan ters almadır. Go'da `ellcurve.Mod` bunu EBOB'u taşıyan bir hata olarak bildirir ve `ECMCurve` bu EBOB'u döndürür.
 
@@ -124,7 +124,7 @@ $$ \ell' Q = \ell Q + (\ell' - \ell) Q . $$ {#eq:eccr-stage-two}
 $\ell' Q$ noktası mod $p$ olarak $O$ olduğunda, $\ell Q$ ve $-(\ell' - \ell)Q$ noktaları mod $p$ eşittir. $x$-koordinatları da eşittir, dolayısıyla bu toplamanın paydası $p$ ile bölünür.
 
 ::: example ex:eccr-stage-two (1421681 üzerinde ikinci aşama)
-$n = 1421681$, $y^2 = x^3 + 2x + 1$ eğrisi ve $P = (0, 1)$ olsun; $B = 10$ ve $B_2 = 100$ alın. Birinci aşama $Q = 10!P = (821179, 293847)$ verir ve çarpan bulunmaz. 11 ile 97 arasındaki asallar arasındaki farklar en çok 8'dir; bu yüzden ikinci aşama $2Q$, $4Q$, $6Q$ ve $8Q$ noktalarını saklar. @eq:eccr-stage-two ile $11Q$, $13Q$, $17Q$ ve böyle devam eden noktaları adım adım hesaplar. $53Q = 47Q + 6Q$ noktasında payda $x(6Q) - x(47Q) \equiv 720426$ olur ve $\gcd(720426, n) = 1009$ bulunur. Böylece $n = 1009 \cdot 1409$.
+$n = 1421681$, $y^2 = x^3 + 2x + 1$ eğrisi ve $P = (0, 1)$ olsun; $B = 10$ ve $B_2 = 100$ alın. Birinci aşama $Q = 10!P = (821179, 293847)$ verir ve çarpan bulunmaz. 11'den 97'ye kadar olan ardışık asallar arasındaki farklar en çok 8'dir; bu yüzden ikinci aşama $2Q$, $4Q$, $6Q$ ve $8Q$ noktalarını saklar. @eq:eccr-stage-two ile $11Q$, $13Q$, $17Q$ ve böyle devam eden noktaları adım adım hesaplar. $53Q = 47Q + 6Q$ noktasında payda $x(6Q) - x(47Q) \equiv 720426$ olur ve $\gcd(720426, n) = 1009$ bulunur. Böylece $n = 1009 \cdot 1409$.
 
 Mod 1009 için $P$ noktasının mertebesi $530 = 2 \cdot 5 \cdot 53$'tür, dolayısıyla orada $Q$ noktasının mertebesi 53'tür. Mod 1409 için $P$ noktasının mertebesi $482 = 2 \cdot 241$'dir; bu, iki aşamanın da erişemediği bir mertebedir.
 :::

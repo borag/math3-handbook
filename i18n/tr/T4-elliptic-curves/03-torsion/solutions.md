@@ -75,7 +75,7 @@ Burada $D = 432 = 2^4 \cdot 3^3$, bu yüzden 5 ve 7 kullanılabilir. Sayımlar $
 ::: solution exr:tors-psi3-general
 (a) $\psi_3' = 12x^3 + 12ax + 12b = 12f$.
 
-(b) Katlı bir $x_0$ kökü için $\psi_3(x_0) = \psi_3'(x_0) = 0$ olur, dolayısıyla $12 \neq 0$ olduğundan $f(x_0) = 0$. O zaman $\psi_3(x_0) = 2f(x_0)f''(x_0) - f'(x_0)^2 = -f'(x_0)^2$, yani $f'(x_0) = 0$ da olur. Böylece $x_0$, $f$'nin iki katlı bir köküdür; @prop:cubc-weierstrass-smooth bunu dışlar. $\psi_3$'ün derecesi 4 ve baş katsayısı $3 \neq 0$ olduğundan dört farklı kökü vardır.
+(b) Katlı bir $x_0$ kökü için $\psi_3(x_0) = \psi_3'(x_0) = 0$ olur, dolayısıyla $12 \neq 0$ olduğundan $f(x_0) = 0$. O zaman $\psi_3(x_0) = 2f(x_0)f''(x_0) - f'(x_0)^2 = -f'(x_0)^2$, yani $f'(x_0) = 0$ da olur. Böylece $x_0$, $f$'nin çift katlı bir köküdür; @prop:cubc-weierstrass-smooth bunu dışlar. $\psi_3$'ün derecesi 4 ve baş katsayısı $3 \neq 0$ olduğundan dört farklı kökü vardır.
 
 (c) Her $x_0$ kökünde (b) gereğince $f(x_0) \neq 0$. $2 \neq 0$ olduğundan $y^2 = f(x_0)$ eşitliğini sağlayan iki farklı $y$ vardır. @prop:tors-order-three-flex gereğince $(x_0, y)$ biçimindeki sekiz nokta, mertebesi 3 olan noktaların ta kendileridir.
 :::
@@ -83,9 +83,9 @@ Burada $D = 432 = 2^4 \cdot 3^3$, bu yüzden 5 ve 7 kullanılabilir. Sayımlar $
 ::: solution exr:tors-37a
 (a) $Y^2 = X^3 - 16X + 16$ için $4a^3 + 27b^2 = -16\,384 + 6912 = -9472 = -2^8 \cdot 37$. 3, 5 ve 7 asalları kullanılabilir, sayımlar 7, 8 ve 9'dur. En büyük ortak bölenleri 1'dir, yani kısa biçimin burulma alt grubu aşikârdır. $X = 4x$, $Y = 8y + 4$ dönüşümü izin verilebilir olduğundan bir grup izomorfizması verir (@def:glaw-change ve sonraki paragraf), dolayısıyla 37a'nın da burulma alt grubu aşikârdır.
 
-(b) Her kısa biçimde $\Delta = -16(4a^3 + 27b^2)$ çifttir ve @thm:tors-reduction-injective için $p$ tek olmalıdır. Uzun denklemde $\Delta = 37$ tektir.
+(b) Her kısa biçimde $\Delta = -16(4a^3 + 27b^2)$ çift sayıdır ve @thm:tors-reduction-injective için $p$ tek sayı olmalıdır. Uzun denklemde $\Delta = 37$ tek sayıdır.
 
-(c) $y^2 + y = x^3 - x$ için sayımlar $p = 2$'de 5 ve $p = 3$'te 7'dir. Tek mertebeli burulma noktaları mertebesi 5 olan bir gruba, mertebesi 3 ile aralarında asal olan burulma noktaları da mertebesi 7 olan bir gruba gömülür. Burulma alt grubunun mertebesini bölen bir $\ell$ asalı, $\ell \neq 2$ ise 5'i, $\ell \neq 3$ ise 7'yi bölerdi. Hiçbir asal ikisini birden bölmez, yani burulma alt grubu aşikârdır.
+(c) $y^2 + y = x^3 - x$ için sayımlar $p = 2$'de 5 ve $p = 3$'te 7'dir. Mertebesi tek sayı olan burulma noktaları, mertebesi 5 olan bir gruba, mertebesi 3 ile aralarında asal olan burulma noktaları da mertebesi 7 olan bir gruba gömülür. Burulma alt grubunun mertebesini bölen bir $\ell$ asalı, $\ell \neq 2$ ise 5'i, $\ell \neq 3$ ise 7'yi bölerdi. Hiçbir asal ikisini birden bölmez, yani burulma alt grubu aşikârdır.
 :::
 
 ::: solution exr:tors-x3-plus-4x
@@ -109,7 +109,7 @@ Mertebesi 3 olan bir nokta ancak ve ancak $k$ bir kare ise vardır. Burada $\psi
 
 (b) $P \in E(p)$, $P \neq O$ noktasının sonlu bir $n$ mertebesi olsaydı $nP = O$ olurdu ve bu (a) ile çelişirdi.
 
-(c) $y^2 = x^3 - 2$ üzerindeki $P = (3, 5)$ için $2P$ noktasının seviyesi $p = 2$ ve $p = 5$'te 1'dir. $p = 2$'de, çift $n$ için $nP = (n/2)(2P)$ olduğundan (a) seviye olarak $1 + v_2(n/2) = v_2(n)$ verir. $n = 2, 4, \dots, 12$ için bu değerler resimdeki gibi 1, 2, 1, 3, 1, 2'dir. $p = 5$'te $1 + v_5(n/2)$ elde edilir, bu değer $n = 10$'da 2, diğer çift $n$ değerlerinde 1'dir. Tek katlar $E(p)$ dışında kalır: $n$ tek ve $nP \in E(p)$ ise $P = nP - \frac{n - 1}{2}(2P) \in E(p)$ olurdu, bu yanlıştır.
+(c) $y^2 = x^3 - 2$ üzerindeki $P = (3, 5)$ için $2P$ noktasının seviyesi $p = 2$ ve $p = 5$'te 1'dir. $p = 2$'de, çift $n$ için $nP = (n/2)(2P)$ olduğundan (a) seviye olarak $1 + v_2(n/2) = v_2(n)$ verir. $n = 2, 4, \dots, 12$ için bu değerler resimdeki gibi 1, 2, 1, 3, 1, 2'dir. $p = 5$'te $1 + v_5(n/2)$ elde edilir, bu değer $n = 10$'da 2, diğer çift $n$ değerlerinde 1'dir. Tek sayılı katlar $E(p)$ dışında kalır: $n$ tek sayı ve $nP \in E(p)$ ise $P = nP - \frac{n - 1}{2}(2P) \in E(p)$ olurdu, bu yanlıştır.
 :::
 
 ::: solution exr:tors-filtration-proof
@@ -135,9 +135,9 @@ Mertebesi 3 olan bir nokta ancak ve ancak $k$ bir kare ise vardır. Burada $\psi
 :::
 
 ::: solution exr:tors-psi-degree
-Tek $n$ için $d_n = (n^2 - 1)/2$, çift $n$ için $d_n = (n^2 - 4)/2$ olsun. $q_n$'nin derecesinin $d_n$ ve baş katsayısının $n$ olduğunu gösteriyoruz. $n \leq 4$ için bu tanımdan gelir: $q_1 = 1$, $q_2 = 2$, $q_3 = 3x^4 + \cdots$, $q_4 = 4x^6 + \cdots$.
+Tek sayı olan $n$ için $d_n = (n^2 - 1)/2$, çift $n$ için $d_n = (n^2 - 4)/2$ olsun. $q_n$'nin derecesinin $d_n$ ve baş katsayısının $n$ olduğunu gösteriyoruz. $n \leq 4$ için bu tanımdan gelir: $q_1 = 1$, $q_2 = 2$, $q_3 = 3x^4 + \cdots$, $q_4 = 4x^6 + \cdots$.
 
-Tek $m = 2k + 1 \geq 5$. $k$ çiftse iki çarpım $f^2q_{k+2}q_k^3$ ve $q_{k-1}q_{k+1}^3$'tür, dereceleri $6 + d_{k+2} + 3d_k = 2k^2 + 2k$ ve $d_{k-1} + 3d_{k+1} = 2k^2 + 2k$. $k$ tekse bunlar $q_{k+2}q_k^3$ ve $f^2q_{k-1}q_{k+1}^3$'tür ve ikisinin de derecesi yine $2k^2 + 2k = d_m$'dir. Her iki durumda baş katsayılar $(k + 2)k^3$ ve $(k - 1)(k + 1)^3$'tür ve farkları $2k + 1 = m$'dir.
+Tek sayı olan $m = 2k + 1 \geq 5$. $k$ çiftse iki çarpım $f^2q_{k+2}q_k^3$ ve $q_{k-1}q_{k+1}^3$'tür, dereceleri $6 + d_{k+2} + 3d_k = 2k^2 + 2k$ ve $d_{k-1} + 3d_{k+1} = 2k^2 + 2k$. $k$ tek sayıysa bunlar $q_{k+2}q_k^3$ ve $f^2q_{k-1}q_{k+1}^3$'tür ve ikisinin de derecesi yine $2k^2 + 2k = d_m$'dir. Her iki durumda baş katsayılar $(k + 2)k^3$ ve $(k - 1)(k + 1)^3$'tür ve farkları $2k + 1 = m$'dir.
 
 Çift $m = 2k \geq 6$. Parantezdeki çarpımlar $q_{k+2}q_{k-1}^2$ ve $q_{k-2}q_{k+1}^2$'dir. $k$ tek de olsa çift de olsa bunların her birinin derecesi $d_{k+2} + 2d_{k-1} = d_{k-2} + 2d_{k+1}$'dir ve $d_k$ eklenince $2k^2 - 2 = d_m$ bulunur. Baş katsayılar $(k + 2)(k - 1)^2 = k^3 - 3k + 2$ ve $(k - 2)(k + 1)^2 = k^3 - 3k - 2$'dir, farkları 4'tür. Yani $q_m$'nin baş katsayısı $k \cdot 4/2 = 2k = m$'dir. Her adımda baş katsayı $\mathbb{Z}$ içinde $m \neq 0$'dır, bu yüzden derece tam olarak $d_m$'dir.
 :::

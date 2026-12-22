@@ -12,7 +12,7 @@ reviewed_by: ""
 - $D$ diskriminantlı indirgenmiş formlar, $\mathbb{C}$ üzerinde endomorfizma halkası $\mathcal{O}_D$ olan $h(D)$ eğri ile eşleşir (@prop:cmul-forms-curves).
 - $q$-açılımı $j$ değerini hesaplar ve $j(\sqrt{-2}) = 8000$ olur. Sınıf sayısı bir olan diskriminant tam 13 tanedir; bu, ispatsız aktarılan bir teoremdir (@prop:cmul-j-values, @thm:cmul-class-one).
 - Hilbert sınıf polinomu $H_D$ tam sayı katsayılıdır; bu, ispatsız aktarılan bir teoremdir. Dolayısıyla $e^{\pi\sqrt{163}}$ sayısının bir tam sayıya uzaklığı $10^{-12}$'den küçüktür (@thm:cmul-integrality, @prop:cmul-163).
-- $p \equiv 1 \pmod 4$ için $y^2 = x^3 - x$ eğrisinde $a_p = 2A$ olur. Burada $p = A^2 + B^2$, $B$ çifttir ve $A + B \equiv 1 \pmod 4$'tür. Benzer bir formül $y^2 = x^3 + 1$ için de geçerlidir (@thm:cmul-gaussian-count, @prop:cmul-eisenstein-count).
+- $p \equiv 1 \pmod 4$ için $y^2 = x^3 - x$ eğrisinde $a_p = 2A$ olur. Burada $p = A^2 + B^2$, $B$ çift sayıdır ve $A + B \equiv 1 \pmod 4$'tür. Benzer bir formül $y^2 = x^3 + 1$ için de geçerlidir (@thm:cmul-gaussian-count, @prop:cmul-eisenstein-count).
 
 ## Semboller
 

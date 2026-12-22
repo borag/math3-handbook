@@ -23,7 +23,7 @@ $\mathbb{F}_{101}$ üzerinde $E : y^2 = x^3 + x + 1$ eğrisini ve $G = (8, 4)$ n
 $$ x(2G) = 62^2 - 2 \cdot 8 \equiv 91 , \qquad y(2G) = 62(8 - 91) - 4 \equiv 1 . $$
 $G$ ve $2G$'den geçen kirişin eğimi $(1 - 4)/(91 - 8) = -3/83 \equiv 17$'dir ve $3G = (89, 33)$ verir. $3G$ noktasındaki teğetin eğimi $29/66 \equiv 54$'tür ve $6G = (11, 38)$ verir.
 
-$G$ noktasının mertebesi 105'tir. Gerçekten $105G = O$ iken $35G$, $21G$ ve $15G$, $O$ değildir. Yani 105, $\#E(\mathbb{F}_{101})$'i böler. Hasse sınırı (@thm:ecff-hasse) $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$ verir, dolayısıyla $\#E(\mathbb{F}_{101}) = 105$ olur ve $G$ grubu üretir.
+$G$ noktasının mertebesi 105'tir. Gerçekten $105G = O$ iken $35G$, $21G$ ve $15G$, $O$ değildir. Yani 105, $\#E(\mathbb{F}_{101})$'i böler. Hasse sınırı (@thm:ecff-hasse) $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$ verir, dolayısıyla $\#E(\mathbb{F}_{101}) = 105$ olur ve $G$, grubu üretir.
 :::
 
 $G$'nin katları, rastgele görünen bir sırayla 105 noktanın hepsini dolaşır (@fig:eccr-opening). $Q = (64, 66)$ noktası $47G$'dir, ama koordinatlarda bunu söyleyen hiçbir şey yoktur.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Nagell-Lutz teoremi, burulma noktalarının tam sayı koordinatlı olduğunu söyler. Bunun karşıtı geçersizdir ve bu kısım, tersin sekiz kez bozulduğu bir eğriyle başlar. Sonra konuyu çerçeveleyen iki sonluluk teoremini ifade eder: tam sayı koordinatlı noktalar için Siegel teoremi ve burulma için Mazur teoremi.
+Nagell-Lutz teoremi, burulma noktalarının tam sayı koordinatlı olduğunu söyler. Bunun karşıtı geçersizdir ve bu kısım, karşıtın sekiz kez bozulduğu bir eğriyle başlar. Sonra konuyu çerçeveleyen iki sonluluk teoremini ifade eder: tam sayı koordinatlı noktalar için Siegel teoremi ve burulma için Mazur teoremi.
 
 ## Sonsuz mertebeli tam sayı koordinatlı noktalar
 
@@ -92,7 +92,7 @@ Tablo, @thm:tors-mazur içindeki her grup için bir eğri verir. Mertebesi en az
 | $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/6\mathbb{Z}$ | $[5, -3, -6, 0, 0]$ | $72\,900$ |
 | $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/8\mathbb{Z}$ | $[-7, -90, -270, 0, 0]$ | $51\,438\,240\,000$ |
 
-İlk üç satır, önceki kısımlardaki $y^2 = x^3 - 2$, $x^3 + 8$ ve $x^3 + 4$ eğrileridir. Mertebeleri 2 ve 3 olan noktalar $(-2, 0)$ ve $(0, 2)$'dir. $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ satırı $y^2 = x^3 - x$ eğrisidir. Öbür satırlarda $(0, 0)$ grubun en büyük mertebeli elemanıdır.
+İlk üç satır, önceki kısımlardaki $y^2 = x^3 - 2$, $x^3 + 8$ ve $x^3 + 4$ eğrileridir. Mertebeleri 2 ve 3 olan noktalar $(-2, 0)$ ve $(0, 2)$'dir. $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ satırı $y^2 = x^3 - x$ eğrisidir. Öbür satırlarda $(0, 0)$ noktasının mertebesi, gruptaki en büyük mertebedir.
 
 Burulma alt grubu her satırda nasıl belirlenir? İki sınır buluşur. Aşağıdan, $(0, 0)$ noktasının mertebesi onu kendisiyle toplayarak hesaplanır. Son dört satırda $4x^3 + b_2x^2 + 2b_4x + b_6$ 2-bölme polinomunun da üç rasyonel kökü vardır, dolayısıyla $E[2]$'nin tamamı rasyoneldir. Yukarıdan, her iyi $p$ asalı için, mertebesi $p$ ile aralarında asal olan burulma noktaları, @thm:tors-reduction-injective teoreminin alıntılanan sürümü gereğince $\tilde{E}(\mathbb{F}_p)$ içine birebir gömülür. Her satırda, 2'den farklı ve $p < 30$ olan iyi asallar üzerinde $\#\tilde{E}(\mathbb{F}_p)$ sayılarının en büyük ortak böleni, adı verilen grubun mertebesine eşittir. $30 < p < 60$ olan bu tür asallar üzerindeki en büyük ortak bölen de öyledir. Her $\ell$ asalı iki aralıktan birinde yoktur, dolayısıyla burulma alt grubunun mertebesinin $\ell$-kısmı adı verilen grubun mertebesini böler. `TestTateNormalForms` testi, $a_4 = a_6 = 0$ olan on bir satırı bu biçimde kontrol eder.
 

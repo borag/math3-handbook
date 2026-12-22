@@ -43,7 +43,7 @@ $n = 3$ için $d_1 \in \{\pm 1, \pm 3\}$ ve $d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 
 $$ u^2 - kv^2 = 3t^2 , \qquad u^2 - kw^2 = -3t^2 . $$
 $\mathbb{Z}_2$ üzerinde ilkel bir çözüm alın ve karelerin mod 8'de 0, 1 ya da 4 olduğunu hatırlayın.
 
-- $k = 2$. 2 modülünde $u \equiv t$ olur. İkisi de çift olsaydı $2v^2 = u^2 - 3t^2 \equiv 0 \pmod 4$ eşitliği $v$'yi çift yapardı, aynı şekilde $w$'yi de. Demek ki $u$ ve $t$ tektir ve $2v^2 = u^2 - 3t^2 \equiv 6 \pmod 8$ olur. O zaman $v^2 \equiv 3 \pmod 4$ olur, bu imkânsızdır.
+- $k = 2$. 2 modülünde $u \equiv t$ olur. İkisi de çift olsaydı $2v^2 = u^2 - 3t^2 \equiv 0 \pmod 4$ eşitliği $v$'yi çift yapardı, aynı şekilde $w$'yi de. Demek ki $u$ ve $t$ tek sayıdır ve $2v^2 = u^2 - 3t^2 \equiv 6 \pmod 8$ olur. O zaman $v^2 \equiv 3 \pmod 4$ olur, bu imkânsızdır.
 - $k = 3$. $u^2 - 3v^2$ değerleri mod 8'de 0, 1, 4, 5 ve 6'dır, bu yüzden $t$ çifttir. O zaman $u^2 - 3v^2 \equiv 0 \pmod 4$ eşitliği $u$ ve $v$'yi çift yapar, aynı şekilde $w$'yi de.
 - $k = 6$. $u^2 - 6w^2$ değerleri mod 8'de 0, 1, 2, 3, 4 ve 6'dır, hiçbir zaman $-3 \equiv 5$ olmaz, bu yüzden $t$ çifttir. O zaman $u^2 \equiv 2v^2 \pmod 4$ eşitliği önce $u$'yu, sonra $v$'yi çift yapar, aynı şekilde $w$'yi de.
 
@@ -64,8 +64,8 @@ $$ \{(1, 1), (-1, -6), (6, 2), (-6, -3), (-3, -1), (3, 6), (-2, -2), (2, 3)\} . 
 
 Adaylarda $d_1, d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$ olur ve gerçek test 32 ikiliden oluşan bir $G$ grubu bırakır. Böylece $G/H'$ dört elemanlıdır ve $H'$'den farklı üç yan küme $(1, 2)$, $(1, 3)$ ve $(1, 6)$'yı içerir. $n = 3$ için yaptığımız gibi $C_{1, k}$ örtülerini eleriz, bu kez denklemler $u^2 - kv^2 = 6t^2$ ve $u^2 - kw^2 = -6t^2$ olur.
 
-- $k = 2$. Burada $u$ çifttir. $u = 2u_1$ alınırsa denklemler $2u_1^2 - v^2 = 3t^2$ ve $2u_1^2 - w^2 = -3t^2$ olur. Demek ki $v \equiv t \equiv w \pmod 2$ olur ve $u$ çift olduğundan üçü de tektir. O zaman $2u_1^2 = v^2 + 3t^2 \equiv 4 \pmod 8$ ve $u_1^2 \equiv 2 \pmod 4$ olur, bu imkânsızdır.
-- $k = 3$. 2 modülünde $u \equiv v \equiv w$ olur. Çift olsalardı $6t^2 \equiv 0 \pmod 4$ eşitliği $t$'yi çift yapardı. Demek ki $u$, $v$, $w$ tektir. Denklemleri birbirinden çıkarmak $3(w^2 - v^2) = 12t^2$ verir ve $w^2 - v^2 \equiv 0 \pmod 8$ olduğundan $t$ çifttir. O zaman $u^2 - 3v^2 \equiv 6 \pmod 8$ olurken $6t^2 \equiv 0 \pmod 8$ olur.
+- $k = 2$. Burada $u$ çifttir. $u = 2u_1$ alınırsa denklemler $2u_1^2 - v^2 = 3t^2$ ve $2u_1^2 - w^2 = -3t^2$ olur. Demek ki $v \equiv t \equiv w \pmod 2$ olur ve $u$ çift olduğundan üçü de tek sayıdır. O zaman $2u_1^2 = v^2 + 3t^2 \equiv 4 \pmod 8$ ve $u_1^2 \equiv 2 \pmod 4$ olur, bu imkânsızdır.
+- $k = 3$. 2 modülünde $u \equiv v \equiv w$ olur. Çift olsalardı $6t^2 \equiv 0 \pmod 4$ eşitliği $t$'yi çift yapardı. Demek ki $u$, $v$, $w$ tek sayıdır. Denklemleri birbirinden çıkarmak $3(w^2 - v^2) = 12t^2$ verir ve $w^2 - v^2 \equiv 0 \pmod 8$ olduğundan $t$ çifttir. O zaman $u^2 - 3v^2 \equiv 6 \pmod 8$ olurken $6t^2 \equiv 0 \pmod 8$ olur.
 - $k = 6$. Burada $u = 2u_1$ çifttir ve $2u_1^2 = 3(v^2 + t^2) = 3(w^2 - t^2)$ olur. Demek ki $v$, $w$, $t$ ya hepsi tek ya hepsi çifttir ve tek olmaları gerekir. O zaman $v^2 + t^2 \equiv 2 \pmod 8$ eşitliği $2u_1^2 \equiv 6 \pmod 8$ verir ve $u_1^2 \equiv 3 \pmod 4$ olur.
 
 Böylece görüntü $8 = 2^{1+2}$ elemanlı $H'$'dür ve @thm:tdsc-rank-formula gereğince $r = 1$ olur.
@@ -77,7 +77,7 @@ Böylece görüntü $8 = 2^{1+2}$ elemanlı $H'$'dür ve @thm:tdsc-rank-formula 
 $y^2 = x^3 - 36x$ eğrisinin 64 adayı $(d_1, d_2)$; $d_1$ yatay, $d_2$ düşey. R ile işaretli hücreler gerçek testte, 2 ile işaretli hücreler 2'deki testte elenir. Dolu sekiz hücreye rasyonel noktalar karşılık gelir ve bunlar $x$-koordinatlarıyla etiketlenmiştir.
 :::
 
-5 sayısında da durum aynıdır. $E_5$ üzerinde $(-4, 6)$ noktası için $\delta = (-4, -9) = (-1, -1)$ olur ve bu, $O$ ile $T_i$ noktalarının dört görüntüsünün dışındadır. Gerçek test 32 adaydan 16'sını bırakır, yani bir yan küme kalır: $(1, 2)$'nin yan kümesi. $C_{1,2}$ üzerinde $u^2 - 2v^2 = 5t^2$ denklemi, $n = 3$'teki gibi $u$ ve $t$'yi tek yapar, sonra $2v^2 \equiv -4 \pmod 8$ olur, yani $v^2 \equiv 2 \pmod 4$ çıkar. Demek ki $E_5$'in rankı 1'dir ve kenarları $3/2$, $20/3$ ve $41/6$ olan üçgen sayesinde 5 kongrüent bir sayıdır.
+5 sayısında da durum aynıdır. $E_5$ üzerinde $(-4, 6)$ noktası için $\delta = (-4, -9) = (-1, -1)$ olur ve bu, $O$ ile $T_i$ noktalarının dört görüntüsünün dışındadır. Gerçek test 32 adaydan 16'sını bırakır, yani bir yan küme kalır: $(1, 2)$'nin yan kümesi. $C_{1,2}$ üzerinde $u^2 - 2v^2 = 5t^2$ denklemi, $n = 3$'teki gibi $u$ ve $t$'nin tek sayı olmasını gerektirir, sonra $2v^2 \equiv -4 \pmod 8$ olur, yani $v^2 \equiv 2 \pmod 4$ çıkar. Demek ki $E_5$'in rankı 1'dir ve kenarları $3/2$, $20/3$ ve $41/6$ olan üçgen sayesinde 5 kongrüent bir sayıdır.
 
 ## Program
 

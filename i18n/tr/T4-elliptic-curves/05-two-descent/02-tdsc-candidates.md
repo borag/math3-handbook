@@ -17,30 +17,30 @@ $E$, @eq:tdsc-full-two ile verilen eğri olsun ve $e_1$, $e_2$, $e_3$ farklı ta
 :::
 
 ::: proof
-$O$ ve $T_i$ noktaları için iddia, $\delta(T_i)$ değerlerinden okunabilir. $P = (x, y)$ olsun, $y \neq 0$ olsun ve $p$, $v_p(x - e_1)$ tek olan bir asal olsun. $p$'nin $(e_1 - e_2)(e_1 - e_3)$'ü böldüğünü gösterelim.
+$O$ ve $T_i$ noktaları için iddia, $\delta(T_i)$ değerlerinden okunabilir. $P = (x, y)$ olsun, $y \neq 0$ olsun ve $p$, $v_p(x - e_1)$ değeri tek sayı olan bir asal olsun. $p$'nin $(e_1 - e_2)(e_1 - e_3)$'ü böldüğünü gösterelim.
 
-$v_p(x) < 0$ ise $e_i$ tam sayı olduğundan her $i$ için $v_p(x - e_i) = v_p(x)$ olur. Böylece $2v_p(y) = 3v_p(x)$ ve $v_p(x)$ çifttir; bu, $p$'nin seçimiyle çelişir. Demek ki $v_p(x) \geq 0$ ve $v_p(x - e_1) \geq 1$. $p$, $e_1 - e_2$'yi de $e_1 - e_3$'ü de bölmeseydi, $x - e_2 = (x - e_1) + (e_1 - e_2)$ için $v_p = 0$ olurdu, $x - e_3$ için de öyle. O zaman $2v_p(y) = v_p(x - e_1)$ tek olurdu ve bu imkânsızdır.
+$v_p(x) < 0$ ise $e_i$ tam sayı olduğundan her $i$ için $v_p(x - e_i) = v_p(x)$ olur. Böylece $2v_p(y) = 3v_p(x)$ ve $v_p(x)$ çifttir; bu, $p$'nin seçimiyle çelişir. Demek ki $v_p(x) \geq 0$ ve $v_p(x - e_1) \geq 1$. $p$, $e_1 - e_2$'yi de $e_1 - e_3$'ü de bölmeseydi, $x - e_2 = (x - e_1) + (e_1 - e_2)$ için $v_p = 0$ olurdu, $x - e_3$ için de öyle. O zaman $2v_p(y) = v_p(x - e_1)$ tek sayı olurdu ve bu imkânsızdır.
 
-$d_1$'in asal çarpanları $v_p(x - e_1)$ tek olan $p$ asallarıdır, dolayısıyla $(e_1 - e_2)(e_1 - e_3)$'ü bölerler. $e_1$ yerine $e_2$ alınan aynı argüman, $d_2$ için iddiayı verir.
+$d_1$'in asal çarpanları $v_p(x - e_1)$ değeri tek sayı olan $p$ asallarıdır, dolayısıyla $(e_1 - e_2)(e_1 - e_3)$'ü bölerler. $e_1$ yerine $e_2$ alınan aynı argüman, $d_2$ için iddiayı verir.
 :::
 
-Demek ki $d_1$, $(e_1 - e_2)(e_1 - e_3)$'ün karesiz bölenleri üzerinde iki işaretle de dolaşır, $d_2$ ise $(e_2 - e_1)(e_2 - e_3)$'ün bölenleri üzerinde dolaşır. Bu ikililer adaylardır. İki çarpımın sırasıyla $s_1$ ve $s_2$ farklı asal çarpanı varsa $2^{s_1 + 1} \cdot 2^{s_2 + 1}$ aday vardır. $y^2 = x^3 - 36x$ için çarpımlar $-36$ ve $72$'dir, bu yüzden $d_1, d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$ olur ve 64 aday vardır.
+Demek ki $d_1$, $(e_1 - e_2)(e_1 - e_3)$'ün karesiz bölenleri üzerinde iki işaretle de dolaşır, $d_2$ ise $(e_2 - e_1)(e_2 - e_3)$'ün karesiz bölenleri üzerinde yine iki işaretle dolaşır. Bu ikililer adaylardır. İki çarpımın sırasıyla $s_1$ ve $s_2$ farklı asal çarpanı varsa $2^{s_1 + 1} \cdot 2^{s_2 + 1}$ aday vardır. $y^2 = x^3 - 36x$ için çarpımlar $-36$ ve $72$'dir, bu yüzden $d_1, d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$ olur ve 64 aday vardır.
 
 İspat, $v_p$ değerlemesinden başka bir şey kullanmaz. $p$-adik sayılar üzerindeki noktalar için kelimesi kelimesine işler ve @sec:tdsc-selmer bu gerçeğe ihtiyaç duyacaktır.
 
 ## Görüntüden rank
 
-Görüntünün büyüklüğü rankı verir. @thm:mord-mordell gereğince $E(\mathbb{Q})$'nün sonlu üreteçli olduğunu ve @def:mord-rank gereğince $r$ rankının $\mathbb{Z}$ çarpanlarının sayısı olduğunu hatırlayın.
+Görüntünün büyüklüğü rankı verir. @thm:mord-mordell gereğince $E(\mathbb{Q})$'nun sonlu üreteçli olduğunu ve @def:mord-rank gereğince $r$ rankının $\mathbb{Z}$ çarpanlarının sayısı olduğunu hatırlayın.
 
 ::: theorem thm:tdsc-rank-formula (Rank formülü)
-$E$, @eq:tdsc-full-two ile verilen eğri olsun, $e_i$ farklı tam sayılar olsun ve $r$, $E(\mathbb{Q})$'nün rankı olsun. O zaman $\delta(E(\mathbb{Q}))$ tam olarak $2^{r + 2}$ elemanlıdır.
+$E$, @eq:tdsc-full-two ile verilen eğri olsun, $e_i$ farklı tam sayılar olsun ve $r$, $E(\mathbb{Q})$'nun rankı olsun. O zaman $\delta(E(\mathbb{Q}))$ tam olarak $2^{r + 2}$ elemanlıdır.
 :::
 
 ::: proof
 @thm:fab-structure gereğince $T$ sonlu olmak üzere $E(\mathbb{Q}) \cong \mathbb{Z}^r \times T$ olur. Böylece $E(\mathbb{Q})/2E(\mathbb{Q}) \cong (\mathbb{Z}/2\mathbb{Z})^r \times T/2T$. Sonlu bir değişmeli grupta $t \mapsto 2t$ dönüşümünün çekirdeği $T[2]$, görüntüsü $2T$'dir, bu yüzden $|T/2T| = |T|/|2T| = |T[2]|$. Burada $T[2] = E(\mathbb{Q})[2]$, @prop:tors-order-two gereğince dört elemanlıdır. Böylece $E(\mathbb{Q})/2E(\mathbb{Q})$ grubunun $2^r \cdot 4$ elemanı vardır ve @thm:tdsc-descent-hom bu grubu $\delta(E(\mathbb{Q}))$ üzerine birebir örten olarak eşler.
 :::
 
-Burulma alt grubunun görüntüsü $\delta(E(\mathbb{Q})_{\mathrm{tors}})$ her zaman tam olarak dört elemanlıdır. $2P \in T$ olan bir $P$ noktası $T$'nin kendisindedir, bu yüzden $T \cap 2E(\mathbb{Q}) = 2T$ olur ve @thm:tdsc-descent-hom, $\delta(T) \cong T/2T$ verir. Yukarıdaki ispattaki sayım yalnızca $T$'nin, $T[2]$ alt grubunun mertebesi 4 olan sonlu bir değişmeli grup olduğunu kullanır ve $|T/2T| = 4$ verir. $E(\mathbb{Q})$'nün mertebesi 4 olan bir noktası yoksa bu dört eleman $\delta(O)$, $\delta(T_1)$, $\delta(T_2)$, $\delta(T_3)$'tür ve bunlar farklıdır. Yani rankın 0 olması, görüntünün $\delta(E(\mathbb{Q})_{\mathrm{tors}})$ kümesinden büyük olmaması demektir ve her fazladan bağımsız nokta görüntüyü iki katına çıkarır.
+Burulma alt grubunun görüntüsü $\delta(E(\mathbb{Q})_{\mathrm{tors}})$ her zaman tam olarak dört elemanlıdır. $2P \in T$ olan bir $P$ noktası $T$'nin kendisindedir, bu yüzden $T \cap 2E(\mathbb{Q}) = 2T$ olur ve @thm:tdsc-descent-hom, $\delta(T) \cong T/2T$ verir. Yukarıdaki ispattaki sayım yalnızca $T$'nin, $T[2]$ alt grubunun mertebesi 4 olan sonlu bir değişmeli grup olduğunu kullanır ve $|T/2T| = 4$ verir. $E(\mathbb{Q})$'nun mertebesi 4 olan bir noktası yoksa bu dört eleman $\delta(O)$, $\delta(T_1)$, $\delta(T_2)$, $\delta(T_3)$'tür ve bunlar farklıdır. Yani rankın 0 olması, görüntünün $\delta(E(\mathbb{Q})_{\mathrm{tors}})$ kümesinden büyük olmaması demektir ve her fazladan bağımsız nokta görüntüyü iki katına çıkarır.
 
 ## 2-örtüler
 

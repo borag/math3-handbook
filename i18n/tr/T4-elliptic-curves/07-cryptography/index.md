@@ -12,7 +12,7 @@ $\mathbb{F}_{101}$ üzerinde $y^2 = x^3 + x + 1$ eğrisinin $G = (8, 4)$ noktas�
 $\mathbb{F}_{101}$ üzerinde $y^2 = x^3 + x + 1$ eğrisinin 104 afin noktası ve $G = (8, 4)$ noktasının ilk on katı $G, 2G, \dots, 10G$. Katlar sırayla birleştirilmiş ve numaralanmıştır. $G$ noktasının mertebesi 105'tir, bu yüzden katları $O$ dâhil grubun 105 noktasının hepsini dolaşır.
 :::
 
-Hızlı bir ileri yön ile yavaş bir geri yön arasındaki bu fark, eliptik eğri kriptografisinin temelidir. İki kişi açık bir ortamda gizli bir nokta üzerinde anlaşabilir ve bir kişi, herkesin doğrulayabileceği bir mesajı imzalayabilir. $E(\mathbb{F}_p)$ grupları bunu 256 bitlik anahtarlarla yapar. RSA için 3072 bit gerekir.
+Hızlı bir ileri yön ile yavaş bir geri yön arasındaki bu fark, eliptik eğri kriptografisinin temelidir. İki kişi açık bir ortamda gizli bir nokta üzerinde anlaşabilir ve bir kişi, herkesin doğrulayabileceği bir iletiyi imzalayabilir. $E(\mathbb{F}_p)$ grupları bunu 256 bitlik anahtarlarla yapar. RSA için 3072 bit gerekir.
 
 Aynı grup işleminin ikinci bir kullanımı vardır. Bileşik bir $n$ modülünde hesaplanan işlem, ancak ve ancak $n$'nin bir çarpanına rastlarsa bozulur. Lenstra bu bozulmayı bir çarpanlara ayırma yöntemine dönüştürdü. Yöntemin hızı $n$'nin en küçük asal çarpanına bağlıdır. Üçüncü kullanım ters yönde çalışır: mertebesi büyük bir asal olan bir noktası bulunan bir eğri, bir sayının asal olduğunu ispatlar.
 

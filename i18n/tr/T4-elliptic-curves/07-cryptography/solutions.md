@@ -105,7 +105,7 @@ $n = 105 = 3 \cdot 5 \cdot 7$. $q = 3$ için: $35G = (28, 93)$ ve $35Q = (28, 8)
 :::
 
 ::: solution exr:eccr-running-times
-$u = \ln n$ ile $\log_2 L_n[1/3, c] = c\, u^{1/3} (\ln u)^{2/3} / \ln 2$ ve $c \approx 1.923$'tür. Bu, beş modül için yaklaşık 86.8, 116.9, 138.7, 203.0 ve 269.4 verir. Eğriler 80, 112, 128, 192 ve 256 verir. İki sütun aynı hızla büyür ve 5 ile 13 bit arasında farklıdır. Boşa atılan $o(1)$ ve eleğin sabit çarpanları farkı açıklar, NIST tablosu ise eğri büyüklüklerine yuvarlar.
+$u = \ln n$ ile $\log_2 L_n[1/3, c] = c\, u^{1/3} (\ln u)^{2/3} / \ln 2$ ve $c \approx 1.923$'tür. Bu, beş modül için yaklaşık 86.8, 116.9, 138.7, 203.0 ve 269.4 verir. Eğriler 80, 112, 128, 192 ve 256 verir. İki sütun aynı hızla büyür ve 5 ile 13 bit arasında farklıdır. Atılan $o(1)$ ve eleğin sabit çarpanları farkı açıklar, NIST tablosu ise eğri büyüklüklerine yuvarlar.
 :::
 
 ::: solution exr:eccr-ecm-compute
@@ -135,7 +135,7 @@ $1 \leq k < N$ ve $N$, $G$'nin mertebesi olduğundan $X = kG \neq O$'dur ve $x(X
 :::
 
 ::: solution exr:eccr-supersingular
-(a) $\mathbb{F}_q^\times$, mertebesi $q - 1 = 2^m - 1$ olan devirli bir gruptur. Tek $m$ için $2^m \equiv 2 \pmod 3$'tür, yani $3 \nmid q - 1$. Bu yüzden küp alma $\mathbb{F}_q^\times$ üzerinde birebir örtendir ve 0'ı sabit bırakır.
+(a) $\mathbb{F}_q^\times$, mertebesi $q - 1 = 2^m - 1$ olan devirli bir gruptur. Tek sayı olan $m$ için $2^m \equiv 2 \pmod 3$'tür, yani $3 \nmid q - 1$. Bu yüzden küp alma $\mathbb{F}_q^\times$ üzerinde birebir örtendir ve 0'ı sabit bırakır.
 
 (b) $y \mapsto y^2 + y$ dönüşümü $\mathbb{F}_2$ üzerinde toplamsaldır ve çekirdeği $\{0, 1\}$'dir. Yani görüntüsünün $q/2$ elemanı vardır ve görüntüdeki her değerin iki ters görüntüsü vardır. İz için $\operatorname{Tr}(y^2) = \operatorname{Tr}(y)$ olduğundan $\operatorname{Tr}(y^2 + y) = 0$ olur ve görüntü $\operatorname{Tr}$'nin çekirdeğindedir. İz, derecesi $2^{m-1} < q$ olan sıfırdan farklı bir polinomdur, yani özdeş olarak 0 değildir ve çekirdeğinin $q/2$ elemanı vardır. Dolayısıyla görüntü tam olarak çekirdektir.
 

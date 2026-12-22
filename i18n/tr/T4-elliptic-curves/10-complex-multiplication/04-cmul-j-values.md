@@ -40,7 +40,7 @@ Bu formül, $E_4 = 1 + 240\sum_{n \ge 1} \sigma_3(n)q^n$ ve $\Delta = q\prod_{n 
 $$ q = e^{2\pi i\tau_f} = e^{-\pi\sqrt{|D|}/a} \, e^{-\pi i b/a} , \qquad |q| \le e^{-\pi\sqrt3} \approx 0.00433 . $$ {#eq:cmul-q-tau}
 
 ::: algorithm alg:cmul-j (q-açılımıyla j)
-girdi: diskriminantı $D$ olan indirgenmiş bir $[a, b, c]$ formu; terim sayısı $N$; bit cinsinden bir duyarlık.
+Girdi: diskriminantı $D$ olan indirgenmiş bir $[a, b, c]$ formu; terim sayısı $N$; bit cinsinden bir duyarlık.
 1. $q \gets e^{-\pi\sqrt{|D|}/a} \, e^{-\pi i b/a}$
 2. $E_4^3$ ve $\Delta$ serilerinden $c_1, \dots, c_N$ değerlerini hesaplayın
 3. $j \gets 1/q + 744$
@@ -92,7 +92,7 @@ $E_2$, $y^2 = x^3 - 35x - 98 = (x - 7)(x^2 + 7x + 14)$ olsun. Burada $c_4 = 1680
 
 Her iki durumda da @thm:isog-endomorphism-classification teoreminin 1. maddesi, $t^2 < 8$ olmak üzere $\alpha^2 - t\alpha + 2 = 0$ verir. Dolayısıyla $\mathbb{Z}[\alpha] = \mathcal{O}_{t^2 - 8}$ olur ve diskriminantı $-8$, $-7$ ya da $-4$'tür. Bu üç düzenin kondüktörü 1'dir, bu yüzden @thm:cmul-orders teoreminin 2. maddesi gereğince $\operatorname{End}(E_k) = \mathbb{Z}[\alpha]$ olur. $h(-4) = 1$ olduğundan, endomorfizma halkası $\mathbb{Z}[i]$ olan tek eğrinin $j$ değeri @prop:cmul-forms-curves gereğince $1728$'dir. Demek ki her $E_k$'nin endomorfizma halkası $\mathcal{O}_{-8}$ ya da $\mathcal{O}_{-7}$'dir.
 
-$h(-8) = h(-7) = 1$ olduğundan, bu halkalara sahip iki eğrinin j-değişmezleri $[1, 0, 2]$ ve $[1, 1, 2]$ formlarının kökleri olan $j(\sqrt{-2})$ ve $j((-1 + \sqrt{-7})/2)$ sayılarıdır. $E_1$ ve $E_2$ izomorf olmadığından $\{8000, -3375\} = \{j(\sqrt{-2}), j((-1 + \sqrt{-7})/2)\}$ olur. $\tau = \sqrt{-2}$ için $q = e^{-2\pi\sqrt2}$ pozitiftir ve @eq:cmul-q-expansion içindeki her terim pozitiftir. Dolayısıyla $j(\sqrt{-2}) > 0$ olur ve bu da $j(\sqrt{-2}) = 8000$ sonucunu verir. Son olarak, $j(\tau + 1) = j(\tau)$ olduğundan $j((1 + \sqrt{-7})/2) = j((-1 + \sqrt{-7})/2)$ olur.
+$h(-8) = h(-7) = 1$ olduğundan, bu halkalara sahip iki eğrinin j-değişmezleri $j(\sqrt{-2})$ ve $j((-1 + \sqrt{-7})/2)$ sayılarıdır; buradaki $\sqrt{-2}$ ve $(-1 + \sqrt{-7})/2$, $[1, 0, 2]$ ve $[1, 1, 2]$ formlarının kökleridir. $E_1$ ve $E_2$ izomorf olmadığından $\{8000, -3375\} = \{j(\sqrt{-2}), j((-1 + \sqrt{-7})/2)\}$ olur. $\tau = \sqrt{-2}$ için $q = e^{-2\pi\sqrt2}$ pozitiftir ve @eq:cmul-q-expansion içindeki her terim pozitiftir. Dolayısıyla $j(\sqrt{-2}) > 0$ olur ve bu da $j(\sqrt{-2}) = 8000$ sonucunu verir. Son olarak, $j(\tau + 1) = j(\tau)$ olduğundan $j((1 + \sqrt{-7})/2) = j((-1 + \sqrt{-7})/2)$ olur.
 :::
 
 ## Sınıf sayısı bir
@@ -124,11 +124,11 @@ Bu teoremi ispatlamıyoruz. Bir yönü Kısım 10.3'teki sonlu bir kontroldür. 
 Tablo, $h(D) = 1$ olan 13 tekil modülü listeler. Bunlar `J` ile 256 bitte hesaplanmıştır. Her birinin gösterilen tam sayıya uzaklığı $10^{-30}$'dan küçüktür. @fig:cmul-class-one köklerini $F$ içine yerleştirir, @fig:cmul-j-values ise onları $e^{\pi\sqrt{|D|}}$ ile karşılaştırır.
 
 ::: figure fig:cmul-class-one {fig=t4-cmul-class-one width=0.6}
-$h(D) = 1$ olan 13 indirgenmiş formun $\tau_f$ kökleri, temel bölge $F$ içinde (boyalı). $D$ tek olan sekiz kök, $D = -3$ için $\omega$'dan başlayarak $\sqrt{163}/2 \approx 6.38$ yüksekliğindeki $(-1 + \sqrt{-163})/2$'ye kadar, $\operatorname{Re}\tau = -1/2$ sol kenarı üzerinde durur. $D$ çift olan beş kök, $i$'den $\sqrt{-7}$'ye kadar sanal eksen üzerinde durur.
+$h(D) = 1$ olan 13 indirgenmiş formun $\tau_f$ kökleri, temel bölge $F$ içinde (boyalı). $D$'nin tek sayı olduğu sekiz kök, $D = -3$ için $\omega$'dan başlayarak $\sqrt{163}/2 \approx 6.38$ yüksekliğindeki $(-1 + \sqrt{-163})/2$'ye kadar, $\operatorname{Re}\tau = -1/2$ sol kenarı üzerinde durur. $D$'nin çift sayı olduğu beş kök, $i$'den $\sqrt{-7}$'ye kadar sanal eksen üzerinde durur.
 :::
 
 ::: figure fig:cmul-j-values {fig=t4-cmul-j-values width=0.85}
-$h(-d) = 1$ olan yedi tek $d = 7, 11, 19, 27, 43, 67, 163$ için $|j((1 + \sqrt{-d})/2)|$ değerleri (noktalar), $\sqrt d$'ye karşı logaritmik ölçekte ve $e^{\pi\sqrt d}$ eğrisi (düz çizgi) ile birlikte. Bu j-değerlerinin her biri negatiftir. $|j|/e^{\pi\sqrt d}$ oranı $d = 7$ için yaklaşık $0.83$'tür ve $d = 163$ için 1'den $10^{-14}$'ten az farklıdır. $j = 0$ olan $d = 3$ durumu dışarıda bırakılmıştır.
+$h(-d) = 1$ olan ve tek sayı olan yedi $d = 7, 11, 19, 27, 43, 67, 163$ değeri için $|j((1 + \sqrt{-d})/2)|$ değerleri (noktalar), $\sqrt d$'ye karşı logaritmik ölçekte ve $e^{\pi\sqrt d}$ eğrisi (düz çizgi) ile birlikte. Bu j-değerlerinin her biri negatiftir. $|j|/e^{\pi\sqrt d}$ oranı $d = 7$ için yaklaşık $0.83$'tür ve $d = 163$ için 1'den $10^{-14}$'ten az farklıdır. $j = 0$ olan $d = 3$ durumu dışarıda bırakılmıştır.
 :::
 
 ::: check chk:cmul-j-values

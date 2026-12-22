@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:cubc-singular
 1. Burada $f(x) = x^3 - 3x + 2 = (x - 1)^2(x + 2)$. Tekil bir noktada $y = 0$ ve $f(x) = f'(x) = 0$ olur, bu yüzden nokta $(1, 0)$'dır. $x = 1 + u$ alınca denklem $y^2 = u^3 + 3u^2$ olur, dolayısıyla $f_2 = y^2 - 3u^2 = (y - \sqrt 3 u)(y + \sqrt 3 u)$. Nokta bir düğümdür ve teğet doğruları $y = \pm\sqrt 3 (x - 1)$'dir.
-2. $\Delta(x^3 - x) = 4$. Tek $p$ için bu, $\mathbb{F}_p$ içinde 0 değildir, bu yüzden eğri @prop:cubc-weierstrass-smooth gereğince tekil olmayan bir eğridir. $p = 2$ için eğri @pit:cubc-char-two gereğince $(1, 0)$ noktasında tekildir. Yani yalnızca $p = 2$.
+2. $\Delta(x^3 - x) = 4$. Tek sayı olan $p$ için bu, $\mathbb{F}_p$ içinde 0 değildir, bu yüzden eğri @prop:cubc-weierstrass-smooth gereğince tekil olmayan bir eğridir. $p = 2$ için eğri @pit:cubc-char-two gereğince $(1, 0)$ noktasında tekildir. Yani yalnızca $p = 2$.
 3. $\mathbb{F}_2$ üzerinde $f_y = 2y = 0$ ve $f_x = -3x^2 = x^2$, bu yüzden $x = 0$. Sonra $f = y^2 - 1 = 0$ ifadesinden $y = 1$ bulunur. $(0, 1)$ noktası tekildir.
 :::
 
@@ -118,7 +118,7 @@ $p \in K^3$ için $P = [p]$ olsun. $P \neq Q$ ise $q \in K^3$ için $Q = [q]$ al
 ::: solution exr:cubc-weierstrass-smooth-proof
 $O$ noktası tekil değildir (@ex:cubc-o-flex). $h = y^2 - f(x)$ ile @thm:cubc-singular-test gereğince bir $(a, b)$ noktası ancak ve ancak $2b = 0$, $f(a) = b^2$ ve $f'(a) = 0$ ise tekildir. $2 \neq 0$ olduğundan bu, $b = 0$ ve $a$'nın $f$'nin katlı kökü olması demektir (@thm:sepn-multiple-root); bu durum ancak ve ancak $\Delta(f) \neq 0$ ise dışlanır.
 
-Şimdi tek $p$ için $\mathbb{F}_p$ üzerindeki $f$ polinomunun katlı bir $\alpha$ köküne sahip olduğunu varsayalım. $f = (x - \alpha)^3$ ve $p \neq 3$ ise $-3\alpha \in \mathbb{F}_p$ olduğundan $\alpha \in \mathbb{F}_p$ bulunur. $p = 3$ için $\alpha^3 = c \in \mathbb{F}_3$ ve $c^3 = c$, bu yüzden küp alma birebir olduğundan $\alpha = c$. Aksi halde $\beta \neq \alpha$ için $f = (x - \alpha)^2(x - \beta)$ olur ve $\mathbb{F}_p[x]$ içinde Öklid algoritmasıyla hesaplanan $\gcd(f, f') = x - \alpha$ olduğundan $\alpha \in \mathbb{F}_p$.
+Şimdi tek sayı olan $p$ için $\mathbb{F}_p$ üzerindeki $f$ polinomunun katlı bir $\alpha$ köküne sahip olduğunu varsayalım. $f = (x - \alpha)^3$ ve $p \neq 3$ ise $-3\alpha \in \mathbb{F}_p$ olduğundan $\alpha \in \mathbb{F}_p$ bulunur. $p = 3$ için $\alpha^3 = c \in \mathbb{F}_3$ ve $c^3 = c$, bu yüzden küp alma birebir olduğundan $\alpha = c$. Aksi halde $\beta \neq \alpha$ için $f = (x - \alpha)^2(x - \beta)$ olur ve $\mathbb{F}_p[x]$ içinde Öklid algoritmasıyla hesaplanan $\gcd(f, f') = x - \alpha$ olduğundan $\alpha \in \mathbb{F}_p$.
 :::
 
 ::: solution exr:cubc-bezout-conic-param
@@ -137,7 +137,7 @@ $$ H(R) = \det\begin{pmatrix} 2a & b & 0 \\ b & 2c & 2 \\ 0 & 2 & 0 \end{pmatrix
 :::
 
 ::: solution exr:cubc-newton
-1. Üç gerçek kök: $y^2 = x^3 - x$ gibi bir oval ve sınırsız bir kol. Bir gerçek kök: $y^2 = x^3 + 1$ gibi tek kol. Basit bir $\gamma$ kökünün üstünde çift katlı bir $\alpha$ kökü: $(\alpha, 0)$ noktasında kendini kesen bir ilmek, $y^2 = x^3 + x^2$ gibi. Basit bir kökün altında çift katlı bir $\alpha$ kökü: yalıtılmış bir $(\alpha, 0)$ noktası ve bir kol, $y^2 = x^2(x - 1)$ gibi. Üç katlı kök: $y^2 = (x - \alpha)^3$ sivri noktası. Bunlar Newton'un beş ıraksak parabolüdür: ovalli, saf, düğümlü, noktalı ve sivri noktalı.
+1. Üç gerçek kök: $y^2 = x^3 - x$ gibi bir oval ve sınırsız bir dal. Bir gerçek kök: $y^2 = x^3 + 1$ gibi tek dal. Basit bir $\gamma$ kökünün üstünde çift katlı bir $\alpha$ kökü: $(\alpha, 0)$ noktasında kendini kesen bir ilmek, $y^2 = x^3 + x^2$ gibi. Basit bir kökün altında çift katlı bir $\alpha$ kökü: yalıtılmış bir $(\alpha, 0)$ noktası ve bir dal, $y^2 = x^2(x - 1)$ gibi. Üç katlı kök: $y^2 = (x - \alpha)^3$ sivri noktası. Bunlar Newton'un beş ıraksak parabolüdür: ovalli, saf, düğümlü, noktalı ve sivri noktalı.
 2. İlk ikisi tekil olmayan eğrilerdir (@prop:cubc-weierstrass-smooth), son üçü $(\alpha, 0)$ noktasında tekildir. Düğümlüde gerçek teğetli bir düğüm vardır. Noktalıda $u = x - \alpha$ ve $k = \gamma - \alpha > 0$ ile $f_2 = y^2 + ku^2$ olur: iki karmaşık teğetli bir düğüm. Sivri noktalıda $f_2 = y^2$ olur, bir sivri nokta.
 :::
 

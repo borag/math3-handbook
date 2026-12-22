@@ -20,7 +20,7 @@ Bölüm 10, Atkin ve Morain'in kullandığı karmaşık çarpımlı eğrileri s�
 
 ## Başka kitaplar
 
-[@washington2008, Bölüm 5 ile 7 arası], eğriler üzerindeki ayrık logaritmayı, Weil eşleşmesiyle yapılan saldırıları, ECM'yi ve ECPP'yi bu bölümün düzeyinde ele alır. [@crandall2005, Bölüm 7], ECM'yi, ECPP'yi ve hızlı aritmetiği hesaplama tarafından, uygulamaya ilişkin pek çok ayrıntıyla işler. [@knuth1997, Kısım 3.1], rastgele dönüşümleri ve dolayısıyla rho yöntemini çözümler.
+[@washington2008, Bölüm 5-7], eğriler üzerindeki ayrık logaritmayı, Weil eşleşmesiyle yapılan saldırıları, ECM'yi ve ECPP'yi bu bölümün düzeyinde ele alır. [@crandall2005, Bölüm 7], ECM'yi, ECPP'yi ve hızlı aritmetiği hesaplama tarafından, uygulamaya ilişkin pek çok ayrıntıyla işler. [@knuth1997, Kısım 3.1], rastgele dönüşümleri ve dolayısıyla rho yöntemini çözümler.
 
 Mathlib'de [@mathlib2026] bir eğrinin noktaları `WeierstrassCurve.Affine.Point` yapısını oluşturur ve bu bir `AddCommGroup`'tur. Böylece $nP$, `nsmul` ile `n • P` olur. Jacobi koordinatları `WeierstrassCurve.Jacobian.Point` ile verilir. Bu bölümdeki ECM ve ECPP teoremleri henüz Mathlib'de yoktur.
 

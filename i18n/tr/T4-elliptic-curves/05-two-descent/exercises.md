@@ -65,7 +65,7 @@ $E : y^2 = (x - e_1)(x - e_2)(x - e_3)$ eğrisinde $e_i$'ler birbirinden farklı
 :::
 
 ::: exercise exr:tdsc-odd-classes {level=3}
-$p$ bir tek asal olsun ve $c$, $p$ modülünde kare olmayan bir tam sayı olsun. (a) @prop:tdsc-local-test önermesini kullanarak $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ grubunun tam olarak 1, $c$, $p$ ve $cp$ sayılarının dört sınıfından oluştuğunu gösterin. (b) 10, 15, $-1$, $1/5$ ve 6 sayılarından hangileri $\mathbb{Q}_5$ içinde karedir? (c) Ancak ve ancak $p \equiv 1 \pmod 4$ ise $-1$ sayısının $\mathbb{Q}_p$ içinde bir kare olduğunu gösterin.
+$p$ tek sayı olan bir asal olsun ve $c$, $p$ modülünde kare olmayan bir tam sayı olsun. (a) @prop:tdsc-local-test önermesini kullanarak $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ grubunun tam olarak 1, $c$, $p$ ve $cp$ sayılarının dört sınıfından oluştuğunu gösterin. (b) 10, 15, $-1$, $1/5$ ve 6 sayılarından hangileri $\mathbb{Q}_5$ içinde karedir? (c) Ancak ve ancak $p \equiv 1 \pmod 4$ ise $-1$ sayısının $\mathbb{Q}_p$ içinde bir kare olduğunu gösterin.
 :::
 
 ::: exercise exr:tdsc-alpha-first {level=3}
@@ -77,5 +77,5 @@ $E_n : y^2 = x^3 - n^2x$ eğrisinde $T_1 = (0, 0)$ noktası, $a = 0$ ve $b = -n^
 :::
 
 ::: exercise exr:tdsc-quartic-model {level=4 source=birch1963}
-Birch ve Swinnerton-Dyer, iniş işlemlerini $w^2 = g(M, N)$ biçiminde dördüncü dereceden denklemlerle yazılmış örtülerle makineyle yürüttüler [@birch1963]. $y^2 = x^3 - 36x$ eğrisinin, denklemleri $v^2 - 3u^2 = 6t^2$ ve $u^2 + w^2 = 2t^2$ olan $C_{-3,-1}$ örtüsünü alın. (a) Birinci koniği, $(u, v, t) = (1, 3, 1)$ noktasından geçen doğrularla parametrize edin. (b) İkinci denklemde yerine koyarak $w^2 = g(M, N)$ biçiminde dördüncü dereceden bir denklem elde edin. (c) Bu denklemin iki rasyonel noktasını ve bunların eğri üzerindeki görüntülerini bulun.
+Birch ve Swinnerton-Dyer, iniş işlemlerini $w^2 = g(M, N)$ biçiminde dördüncü dereceden denklemlerle yazılmış örtülerle makineyle yürüttüler [@birch1963]. $y^2 = x^3 - 36x$ eğrisinin, denklemleri $v^2 - 3u^2 = 6t^2$ ve $u^2 + w^2 = 2t^2$ olan $C_{-3,-1}$ örtüsünü alın. (a) Birinci koniği, $(u, v, t) = (1, 3, 1)$ noktasından geçen doğrularla parametrelendirin. (b) İkinci denklemde yerine koyarak $w^2 = g(M, N)$ biçiminde dördüncü dereceden bir denklem elde edin. (c) Bu denklemin iki rasyonel noktasını ve bunların eğri üzerindeki görüntülerini bulun.
 :::

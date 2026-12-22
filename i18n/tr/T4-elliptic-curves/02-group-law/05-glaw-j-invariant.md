@@ -76,7 +76,7 @@ $K$, karakteristiği 2 ya da 3 olmayan bir cisim olsun. $K$ üzerinde izomorf ol
 ::: proof
 İlk iddia @prop:glaw-delta-scale önermesidir. İkincisi için, @alg:glaw-short-form ile iki eğriyi $y^2 = x^3 + ax + b$ ve $y^2 = x^3 + a'x + b'$ kısa biçimlerine getirin. @eq:glaw-j-short gereğince eşit j-değişmezleri $a^3b'^2 = a'^3b^2$ verir.
 
-$a = 0$ ise $a' = 0$ olur ve @eq:glaw-short-scaling gereğince $u^6 = b/b'$ ile yapılan ölçekleme işe yarar. $j = 1728$ olan $b = 0$ durumu, $u^4 = a/a'$ ile aynıdır. $ab \neq 0$ ise $a'b' \neq 0$ olur ve @exr:glaw-j-classifies ile $u^4 = a/a'$ ve $u^6 = b/b'$ koşullarını sağlayan bir $u$ bulunur.
+$a = 0$ ise $a' = 0$ olur ve @eq:glaw-short-scaling gereğince $u^6 = b/b'$ ile yapılan ölçekleme işe yarar. $j = 1728$ olan $b = 0$ durumunda aynı akıl yürütme $u^4 = a/a'$ ile yapılır. $ab \neq 0$ ise $a'b' \neq 0$ olur ve @exr:glaw-j-classifies ile $u^4 = a/a'$ ve $u^6 = b/b'$ koşullarını sağlayan bir $u$ bulunur.
 
 Verilen bir $j_0$ için: $y^2 = x^3 + 1$ eğrisinin $j$ değeri $0$, $y^2 = x^3 - x$ eğrisinin $j$ değeri $1728$'dir. $j_0 \neq 0, 1728$ için
 $$ y^2 + xy = x^3 - \frac{36}{j_0 - 1728}x - \frac{1}{j_0 - 1728} $$

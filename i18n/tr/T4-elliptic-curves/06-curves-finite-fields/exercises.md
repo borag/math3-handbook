@@ -67,7 +67,7 @@ $p \equiv 3 \pmod 4$ olsun ve $\mathbb{F}_p$ üzerinde $E : y^2 = x^3 - x$ alın
 :::
 
 ::: exercise exr:ecff-supersingular-counts {level=3}
-$p \ge 5$ olsun ve $E$, $\mathbb{F}_p$ üzerinde süpertekil bir eğri olsun. Tek $n$ için ve çift $n$ için $\#E(\mathbb{F}_{p^n})$ değerini bulun. $E(\mathbb{F}_{p^n})$ için $\mathbb{F}_{p^n}$ üzerindeki Hasse sınırının eşitlikle sağlanmasının ancak ve ancak $n$ çift ise olduğunu gösterin.
+$p \ge 5$ olsun ve $E$, $\mathbb{F}_p$ üzerinde süpertekil bir eğri olsun. $n$ tek sayı iken ve $n$ çift sayı iken $\#E(\mathbb{F}_{p^n})$ değerini bulun. $E(\mathbb{F}_{p^n})$ için $\mathbb{F}_{p^n}$ üzerindeki Hasse sınırının eşitlikle sağlanmasının ancak ve ancak $n$ çift sayı ise olduğunu gösterin.
 :::
 
 ::: exercise exr:ecff-hasse1936 {level=4 source=hasse1936}
@@ -75,5 +75,5 @@ Hasse, teoremini zeta fonksiyonu için Riemann hipotezi olarak ifade etti [@hass
 :::
 
 ::: exercise exr:ecff-deuring1941 {level=4 source=deuring1941}
-Deuring'in makalesi [@deuring1941] süpertekil eğrileri ayrıntılı biçimde inceler. Bu alıştırma, sayma gerektirmeyen bir test verir. $p \ge 5$ olsun, $\mathbb{F}_p$ üzerinde $f = x^3 + ax + b$ için $E : y^2 = f(x)$ alın ve $c$, $f^{(p-1)/2}$ içindeki $x^{p-1}$ teriminin katsayısı olsun. (a) $\sum_{x \in \mathbb{F}_p} x^k$ toplamının, $k \ge 1$ ve $(p - 1) \mid k$ ise $-1$, diğer $k \ge 1$ için 0 olduğunu gösterin. (b) $a_p \equiv c \pmod p$ olduğunu gösterin, böylece $E$ ancak ve ancak $c = 0$ ise süpertekildir. (c) (b)'yi kullanarak @prop:ecff-x3-minus-x önermesini yeniden ispatlayın ve $y^2 = x^3 - x$ için $a_{13}$ değerini mod 13 bulun.
+Deuring'in makalesi [@deuring1941] süpertekil eğrileri ayrıntılı biçimde inceler. Bu alıştırma, bu eğriler için sayma gerektirmeyen bir test verir. $p \ge 5$ olsun, $\mathbb{F}_p$ üzerinde $f = x^3 + ax + b$ için $E : y^2 = f(x)$ alın ve $c$, $f^{(p-1)/2}$ içindeki $x^{p-1}$ teriminin katsayısı olsun. (a) $\sum_{x \in \mathbb{F}_p} x^k$ toplamının, $k \ge 1$ ve $(p - 1) \mid k$ ise $-1$, diğer $k \ge 1$ için 0 olduğunu gösterin. (b) $a_p \equiv c \pmod p$ olduğunu gösterin, böylece $E$ ancak ve ancak $c = 0$ ise süpertekildir. (c) (b)'yi kullanarak @prop:ecff-x3-minus-x önermesini yeniden ispatlayın ve $y^2 = x^3 - x$ için $a_{13}$ değerini mod 13 bulun.
 :::

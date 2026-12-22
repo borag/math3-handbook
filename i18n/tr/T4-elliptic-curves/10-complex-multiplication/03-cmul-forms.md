@@ -36,7 +36,7 @@ Her ilkel pozitif tanımlı form, tek bir indirgenmiş forma denktir.
 :::
 
 ::: proof
-Varlık. N5'te ispatlanan @prop:ell-fundamental-domain önermesinin ilk iddiası gereğince $g\tau_f \in F$ olacak şekilde bir $g \in \mathrm{SL}_2(\mathbb{Z})$ vardır. @eq:cmul-tau-action gereğince $f \circ g^{-1}$ formunun kökü $g\tau_f$'dir. Bu kökün gerçek kısmı $1/2$ ise $\tau \mapsto \tau - 1$ hamlesi onu sol kenara götürür. Kök, gerçek kısmı pozitif olan yay üzerindeyse $\tau \mapsto -1/\tau = -\bar\tau$ hamlesi onu yayın sol yarısına götürür. Sonuç, kökü $F'$ içinde olan bir formdur, yani indirgenmiş bir formdur.
+Varlık. N5'te ispatlanan @prop:ell-fundamental-domain önermesinin ilk iddiası gereğince $g\tau_f \in F$ olacak şekilde bir $g \in \mathrm{SL}_2(\mathbb{Z})$ vardır. @eq:cmul-tau-action gereğince $f \circ g^{-1}$ formunun kökü $g\tau_f$'dir. Bu kökün gerçek kısmı $1/2$ ise $\tau \mapsto \tau - 1$ hamlesi onu sol kenara götürür. Kök yay üzerindeyse ve gerçek kısmı pozitifse $\tau \mapsto -1/\tau = -\bar\tau$ hamlesi onu yayın sol yarısına götürür. Sonuç, kökü $F'$ içinde olan bir formdur, yani indirgenmiş bir formdur.
 
 Teklik. $f$ ve $f'$ indirgenmiş ve denk olsun. O zaman $\tau_f$ ve $\tau_{f'}$ noktaları $F'$ içindedir ve denktir. N5'in [@serre1973, Bölüm VII] kaynağından aldığı @prop:ell-fundamental-domain önermesinin ikinci iddiası gereğince, $F$ içindeki birbirinden farklı denk noktalar sınırdadır ve biri ötekinden $T^{\pm1}$ ya da $S$ ile elde edilir. $T^{\pm1}$ iki kenarı birleştirir, $S$ ise yay üzerinde $\tau$ ile $-\bar\tau$ noktalarını birleştirir. Her durumda, iki nokta çakışmıyorsa biri $F'$ dışında kalır. Yani $\tau_f = \tau_{f'}$ olur ve ikisinin de diskriminantı $D$ olduğundan $f = f'$ olur.
 :::
@@ -48,7 +48,7 @@ Teklik. $f$ ve $f'$ indirgenmiş ve denk olsun. O zaman $\tau_f$ ve $\tau_{f'}$ 
 Varlık ispatı, @eq:cmul-moves içindeki iki hamleyle bir algoritmaya dönüşür.
 
 ::: algorithm alg:cmul-reduce (Bir formun indirgenmesi)
-girdi: pozitif tanımlı bir $[a, b, c]$ formu.
+Girdi: pozitif tanımlı bir $[a, b, c]$ formu.
 1. döngü:
 2. | $k \gets \lfloor (a - b)/(2a) \rfloor$; $(b, c) \gets (b + 2ak, \ ak^2 + bk + c)$
 3. | $a > c$ ise: $(a, b, c) \gets (c, -b, a)$ olsun ve döngüyü yineleyin
@@ -96,7 +96,7 @@ $D < 0$ olsun. Diskriminantı $D$ olan indirgenmiş bir $[a, b, c]$ formunda $3a
 :::
 
 ::: proof
-$|b| \le a \le c$ eşitsizliğinden $|D| = 4ac - b^2 \ge 4a^2 - a^2 = 3a^2$ bulunur. Her $a$ için en çok $2a$ tane $b$ değeri vardır ve $c = (b^2 - D)/(4a)$ olur. Burada $b \equiv D \pmod 2$ geçerlidir. $D = -3$ ve $D = -4$ için $a = 1$ ve $b \in \{0, 1\}$ gerekir. Bu, $[1, 1, 1]$ ve $[1, 0, 1]$ formlarını verir. $D = -20$ için $a \le 2$ ve $b$ çifttir. $a = 1$ için $b = 0$ ve $c = 5$ olur. $a = 2$ için $b \in \{0, 2\}$ olur. $b = 0$ iken $c = 20/8$ tam sayı değildir, $b = 2$ iken $c = 3$ olur.
+$|b| \le a \le c$ eşitsizliğinden $|D| = 4ac - b^2 \ge 4a^2 - a^2 = 3a^2$ bulunur. Her $a$ için en çok $2a$ tane $b$ değeri vardır ve $c = (b^2 - D)/(4a)$ olur. Burada $b \equiv D \pmod 2$ geçerlidir. $D = -3$ ve $D = -4$ için $a = 1$ ve $b \in \{0, 1\}$ gerekir. Bu, $[1, 1, 1]$ ve $[1, 0, 1]$ formlarını verir. $D = -20$ için $a \le 2$ ve $b$ çift sayıdır. $a = 1$ için $b = 0$ ve $c = 5$ olur. $a = 2$ için $b \in \{0, 2\}$ olur. $b = 0$ iken $c = 20/8$ tam sayı değildir, $b = 2$ iken $c = 3$ olur.
 :::
 
 ::: definition def:cmul-class-number (Sınıf sayısı)
@@ -116,7 +116,7 @@ $$ D = -3, -4, -7, -8, -11, -12, -16, -19, -27, -28, -43, -67, -163 . $$ {#eq:cm
 Şekil ve $|D| = 5000$'e kadar yapılan bir arama başka diskriminant bulmaz. Kısım 10.4, hiç başkasının olmadığını belirtir.
 
 ::: figure fig:cmul-class-numbers {fig=t4-cmul-class-numbers width=0.95}
-$-2000 \le D \le -3$ aralığındaki 1000 diskriminant için $|D|$'ye karşı çizilen $h(D)$ sınıf sayısı. $h(D) = 1$ olan 13 diskriminant daire içine alınmıştır ve sonuncusu $|D| = 163$'tedir. En büyük değer $h(-1991) = 56$'dır.
+$-2000 \le D \le -3$ aralığındaki 1000 diskriminant için $|D|$'ye karşı çizilen $h(D)$ sınıf sayısı. $h(D) = 1$ olan 13 diskriminant çember içine alınmıştır ve sonuncusu $|D| = 163$'tedir. En büyük değer $h(-1991) = 56$'dır.
 :::
 
 ::: check chk:cmul-forms

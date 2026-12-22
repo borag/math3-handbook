@@ -22,14 +22,14 @@ $D \equiv 0, 1 \pmod 4$ olan her $D < 0$ için $H_D(x)$ polinomunun katsayılar�
 
 Teoremi ispatsız veriyoruz. İspat iki adımdan oluşur ve ikisi de [@cox2013, Kısım 11 ve 13] içindedir.
 
-1. Her $m \ge 2$ için *modüler polinom* $\Phi_m(X, Y) \in \mathbb{Z}[X, Y]$, $\Lambda_{\tau'}$ kafesi $\Lambda_\tau$ kafesinin, bölümü devirli olan $m$ indeksli bir alt kafesine homotetik olduğunda her seferinde $(j(\tau'), j(\tau))$ noktasında sıfır olur. Normu $m$ olan ve kare olmayan uygun bir $\alpha \in \mathcal{O}_D$, böyle bir $\alpha\Lambda_{\tau_f}$ alt kafesini verir. Böylece $j(\tau_f)$, baş katsayısı $\pm1$ olan $\Phi_m(X, X)$ polinomunun bir köküdür ve bir cebirsel tam sayıdır.
+1. Her $m \ge 2$ için *modüler polinom* $\Phi_m(X, Y) \in \mathbb{Z}[X, Y]$, $\Lambda_{\tau'}$ kafesi $\Lambda_\tau$ kafesinin, bölüm grubu devirli olan $m$ indeksli bir alt kafesine homotetik olduğunda her seferinde $(j(\tau'), j(\tau))$ noktasında sıfır olur. $m$ bir kare olmamak üzere, normu $m$ olan uygun bir $\alpha \in \mathcal{O}_D$, böyle bir $\alpha\Lambda_{\tau_f}$ alt kafesini verir. Böylece $j(\tau_f)$, baş katsayısı $\pm1$ olan $\Phi_m(X, X)$ polinomunun bir köküdür ve bir cebirsel tam sayıdır.
 2. İkinci adım sınıf cismi teorisidir. $h(D)$ tane indirgenmiş $f$ formuna karşılık gelen $j(\tau_f)$ sayıları, bunlardan birinin $\mathbb{Q}$ üzerindeki eşlenikleridir. Dolayısıyla $H_D$, $j(\tau_f)$'nin $\mathbb{Q}$ üzerindeki minimal polinomudur. Katsayıları hem rasyoneldir hem cebirsel tam sayıdır, yani tam sayıdır.
 
 @prop:cmul-forms-curves ile birlikte teorem, Kısım 10.1'in açılış sorusunu cevaplar. $E$, $\mathbb{Q}$ üzerinde denklemi olan bir CM eğrisi olsun ve $\operatorname{End}(E) \cong \mathcal{O}_D$ olsun. O zaman $j(E)$ rasyoneldir ve indirgenemez $H_D$ polinomunun köküdür, dolayısıyla $h(D) = 1$ olur. Tersine, $h(D) = 1$ ise $j$ rasyoneldir. @thm:cmul-class-one ile birlikte, rasyonel tekil modüller tam da Kısım 10.4'teki tablonun 13 tam sayısıdır.
 
 ## Derecesi 2 olan iki sınıf polinomu
 
-$D = -15$ için $3a^2 \le 15$ sınırı $a \le 2$ verir ve $b$ tektir. İndirgenmiş formlar $[1, 1, 4]$ ve $[2, 1, 2]$'dir, yani $h(-15) = 2$ olur. $[2, -1, 2]$ formu, $a = c$ için işaret koşulunu sağlamaz. Bunların kökleri $(-1 + \sqrt{-15})/2$ ve $(-1 + \sqrt{-15})/4$'tür ve @alg:cmul-j şunu verir:
+$D = -15$ için $3a^2 \le 15$ sınırı $a \le 2$ verir ve $b$ tek sayıdır. İndirgenmiş formlar $[1, 1, 4]$ ve $[2, 1, 2]$'dir, yani $h(-15) = 2$ olur. $[2, -1, 2]$ formu, $a = c$ için işaret koşulunu sağlamaz. Bunların kökleri $(-1 + \sqrt{-15})/2$ ve $(-1 + \sqrt{-15})/4$'tür ve @alg:cmul-j şunu verir:
 $$ j\Big(\frac{-1 + \sqrt{-15}}{2}\Big) \approx -191657.8328 , \qquad j\Big(\frac{-1 + \sqrt{-15}}{4}\Big) \approx 632.8328 . $$
 Toplamları $-191\,025.0000$, çarpımları $-121\,287\,375.0000$'dır (gösterilen basamaklara kadar). Dolayısıyla
 $$ H_{-15}(x) = x^2 + 191025x - 121287375 , $$ {#eq:cmul-h-15}
@@ -42,7 +42,7 @@ Bu köklerin hepsi gerçektir; bunu @exr:cmul-real-boundary açıklar.
 ## H_D'nin hesaplanması
 
 ::: algorithm alg:cmul-hilbert (Hilbert sınıf polinomu)
-girdi: $D < 0$ ve $D \equiv 0, 1 \pmod 4$ olan bir diskriminant $D$; bit cinsinden bir duyarlık.
+Girdi: $D < 0$ ve $D \equiv 0, 1 \pmod 4$ olan bir diskriminant $D$; bit cinsinden bir duyarlık.
 1. $P \gets 1$, karmaşık katsayılı bir polinom
 2. diskriminantı $D$ olan her ilkel indirgenmiş $f$ formu için:
 3. | $P \gets P \cdot (x - j(\tau_f))$, burada $j(\tau_f)$ değeri @alg:cmul-j ile hesaplanır

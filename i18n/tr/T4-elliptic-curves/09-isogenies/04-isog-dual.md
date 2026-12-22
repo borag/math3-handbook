@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bölüm 4'teki 2-izojeninin, $\psi\phi = [2]$ eşitliğini sağlayan bir eşi $\psi$ vardı. Her izojeninin böyle bir eşi vardır.
 
-## Ayrılabilir bir izojeniden çarpanlama
+## Ayrılabilir bir izojeni üzerinden çarpanlama
 
 ::: lemma lem:isog-factor (Bir izojeniyi çarpanlama)
 $\phi : E \to E'$ ayrılabilir bir izojeni ve $\psi : E \to E''$, $\ker \phi \subseteq \ker \psi$ olan bir izojeni olsun. O zaman $\psi = \lambda\phi$ olacak şekilde tek bir $\lambda : E' \to E''$ izojenisi vardır.

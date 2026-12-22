@@ -33,7 +33,7 @@ $\mathbb{F}_3$ üzerinde $f_x$ her yerde 0'dır, $f_y = 0$ koşulu $y = 0$ verir
 Bir düzlem kübiğinin tekil bir $R$ noktasını orijine taşıyın. Gradyan testine göre $f$ polinomunun sabit ve doğrusal terimi yoktur, yani $f = f_2 + f_3$ olur. Burada $f_i$, $i$ dereceli homojen polinomdur. $y = mx$ doğrusu $f(x, mx) = x^2(f_2(1, m) + x f_3(1, m))$ verir. Bu yüzden $f_2(1, m) = 0$ ise doğru $C$ eğrisini $R$ noktasında en az üç kez keser, değilse tam iki kez keser.
 
 ::: definition def:cubc-node-cusp (Düğüm ve sivri nokta)
-$R$, orijine taşınmış bir $C$ düzlem kübiğinin tekil noktası olsun ve yukarıdaki gibi $f = f_2 + f_3$, $f_2 \neq 0$ olsun. $f_2$, $\overline{K}$ üzerinde orantılı olmayan iki doğrusal formun çarpımıysa $R$ bir **düğüm**dür (node). $f_2$ bir doğrusal formun karesinin bir sabitle çarpımıysa $R$ bir **sivri nokta**dır (cusp). $f_2$'nin doğrusal çarpanları $R$ noktasındaki teğet doğruları verir.
+$R$, bir $C$ düzlem kübiğinin orijine taşınmış tekil noktası olsun ve yukarıdaki gibi $f = f_2 + f_3$, $f_2 \neq 0$ olsun. $f_2$, $\overline{K}$ üzerinde orantılı olmayan iki doğrusal formun çarpımıysa $R$ bir **düğüm**dür (node). $f_2$ bir doğrusal formun karesinin bir sabitle çarpımıysa $R$ bir **sivri nokta**dır (cusp). $f_2$'nin doğrusal çarpanları $R$ noktasındaki teğet doğruları verir.
 :::
 
 $f_2 = 0$ ise $C$, $R$'den geçen üç doğrudan oluşur. Aksi halde $f_2$ polinomu $\overline{K}$ üzerinde çarpanlara ayrılır, yani $R$ bir düğüm ya da sivri noktadır.
@@ -88,7 +88,7 @@ $2 = 0$ olan bir cisim üzerinde her $y^2 = f(x)$ eğrisi tekildir. Orada $f_y =
 3. | $F$, $F_X$, $F_Y$ ve $F_Z$ polinomlarının hepsi $(x, y, z)$ noktasında $\mathbb{F}_p$ içinde sıfırsa $[x : y : z]$ noktasını çıktı olarak verin
 :::
 
-Paketin `SingularPoints` fonksiyonu bunu yapar. Testi, ilk eğri için $\mathbb{F}_3$ üzerinde $[2 : 0 : 1]$ noktasını, üçüncü eğri için $\mathbb{F}_2$ üzerinde $[1 : 0 : 1]$ noktasını bulur; dördüncü eğri için $\mathbb{F}_2$ üzerinde hiç nokta bulmaz. $y^2 = f(x)$ eğrileri ve tek $p$ asalları için hiçbir nokta kaçmaz, çünkü $\mathbb{F}_p$ üzerinde bir kübiğin katlı kökü $\mathbb{F}_p$ içindedir (@exr:cubc-weierstrass-smooth-proof).
+Paketin `SingularPoints` fonksiyonu bunu yapar. Testi, ilk eğri için $\mathbb{F}_3$ üzerinde $[2 : 0 : 1]$ noktasını, üçüncü eğri için $\mathbb{F}_2$ üzerinde $[1 : 0 : 1]$ noktasını bulur; dördüncü eğri için $\mathbb{F}_2$ üzerinde hiç nokta bulmaz. $y^2 = f(x)$ eğrileri ve tek sayı olan $p$ asalları için hiçbir nokta kaçmaz, çünkü $\mathbb{F}_p$ üzerinde bir kübiğin katlı kökü $\mathbb{F}_p$ içindedir (@exr:cubc-weierstrass-smooth-proof).
 
 Diskriminant gerçek noktaların biçimini de verir. Gerçek noktalar $f(x) \geq 0$ kümesinin üzerindedir. Üç gerçek kök varsa $\Delta(f) > 0$ olur ve bu küme $[\alpha_1, \alpha_2] \cup [\alpha_3, \infty)$ kümesidir: bir oval ve sınırsız bir parça. Bir gerçek kök $\alpha$ ve $\beta$, $\bar\beta$ kökleri varsa $(\beta - \bar\beta)^2$ çarpanı negatiftir, yani $\Delta(f) < 0$ olur ve eğri tek parçadır (@fig:cubc-shapes).
 

@@ -23,7 +23,7 @@ $$ \#E(\mathbb{F}_{q^n}) = q^n + 1 - \alpha^n - \bar{\alpha}^n . $$ {#eq:ecff-ex
 
 $T^2 - aT + q$ polinomu monik ve tam sayı katsayılıdır. Bu yüzden $\mathbb{Z}[T]$ içinde bölme şunu verir:
 $$ T^n - 1 = (T^2 - aT + q)\,g(T) + vT + u $$
-Burada $g \in \mathbb{Z}[T]$ ve $u, v \in \mathbb{Z}$ olur. Şimdi $\varphi$'yi yerine koyun. $\varphi$'nin kuvvetleri birbiriyle sıra değiştirir ve @eq:ecff-char-poly gereğince $\varphi^2 - a\varphi + q = 0$ olur. Bu yüzden $\varphi^n - 1 = u + v\varphi$ bulunur. Bunun yerine $\alpha$ ve $\bar{\alpha}$'yı koyarsak $\alpha^n - 1 = u + v\alpha$ ve $\bar{\alpha}^n - 1 = u + v\bar{\alpha}$ elde ederiz. @lem:ecff-char-poly gereğince
+Burada $g \in \mathbb{Z}[T]$ ve $u, v \in \mathbb{Z}$ olur. Şimdi $\varphi$'yi yerine koyun. $\varphi$'nin kuvvetleri birbiriyle değişmelidir ve @eq:ecff-char-poly gereğince $\varphi^2 - a\varphi + q = 0$ olur. Bu yüzden $\varphi^n - 1 = u + v\varphi$ bulunur. Bunun yerine $\alpha$ ve $\bar{\alpha}$'yı koyarsak $\alpha^n - 1 = u + v\alpha$ ve $\bar{\alpha}^n - 1 = u + v\bar{\alpha}$ elde ederiz. @lem:ecff-char-poly gereğince
 $$ \deg(\varphi^n - 1) = u^2 + auv + qv^2 = (u + v\alpha)(u + v\bar{\alpha}) = (\alpha^n - 1)(\bar{\alpha}^n - 1) , $$
 çünkü $(u + v\alpha)(u + v\bar{\alpha}) = u^2 + uv(\alpha + \bar{\alpha}) + v^2\alpha\bar{\alpha}$ olur. $\alpha^n\bar{\alpha}^n = q^n$ kullanarak açarsak @eq:ecff-extension-count elde edilir.
 :::

@@ -10,7 +10,7 @@ Bu kısımda, cebirsel kapalı bir cisim üzerinde tek değişkenli $d$ dereceli
 
 ## Bir eğriyi doğruya kısıtlamak
 
-$C : F = 0$, $K$ üzerinde $d$ dereceli bir eğri olsun ve $L$, $\mathbb{P}^2(K)$ içindeki birbirinden farklı $[p]$ ve $[q]$ noktalarından geçen doğru olsun. $L$ doğrusunun noktaları, $[s : t] \in \mathbb{P}^1(K)$ için $[sp + tq]$ biçimindedir. $G(s, t) = F(sp + tq)$ olsun. O zaman $G$ ya 0'dır ya da $d$ dereceli homojendir. $G = 0$ ise $L$ doğrusunun her noktası, $K$'nin bir genişlemesi üzerinde bile, $C$ üzerindedir: $L$ doğrusu $C$ içinde yer alır. $R = [s_0p + t_0q]$ noktası ancak ve ancak $G(s_0, t_0) = 0$ ise, yani çarpan teoremi gereğince ancak ve ancak $t_0s - s_0t$ doğrusal formu $G$'yi bölüyorsa $C$ üzerindedir.
+$C : F = 0$, $K$ üzerinde $d$ dereceli bir eğri olsun ve $L$, $\mathbb{P}^2(K)$ içindeki birbirinden farklı $[p]$ ve $[q]$ noktalarından geçen doğru olsun. $L$ doğrusunun noktaları, $[s : t] \in \mathbb{P}^1(K)$ için $[sp + tq]$ biçimindedir. $G(s, t) = F(sp + tq)$ olsun. O zaman $G$ ya 0'dır ya da $d$ dereceli homojen bir polinomdur. $G = 0$ ise $L$ doğrusunun her noktası, $K$'nin bir genişlemesi üzerinde bile, $C$ üzerindedir: $L$ doğrusu $C$ içinde yer alır. $R = [s_0p + t_0q]$ noktası ancak ve ancak $G(s_0, t_0) = 0$ ise, yani çarpan teoremi gereğince ancak ve ancak $t_0s - s_0t$ doğrusal formu $G$'yi bölüyorsa $C$ üzerindedir.
 
 ::: definition def:cubc-multiplicity (Bir doğrunun kesişim katlılığı)
 $L$, $C : F = 0$ eğrisi içinde yer almayan ve noktaları $[sp + tq]$ olan bir doğru olsun ve $G(s, t) = F(sp + tq)$ olsun. $C$ ile $L$ doğrusunun $R = [s_0p + t_0q]$ noktasındaki **kesişim katlılığı** (intersection multiplicity) $I_R(C, L)$, $t_0s - s_0t$ ifadesinin $G$'yi bölen en yüksek kuvvetinin üssüdür. $I_R(C, L) \geq 2$ ise $L$ doğrusu $C$'ye $R$ noktasında teğettir.
@@ -45,7 +45,7 @@ Ayrıca $p \cdot \nabla F(p) = d\, F(p)$ eşitliği geçerlidir.
 :::
 
 ::: proof
-İki taraf da $F$'ye göre toplamsaldır, bu yüzden $F$'yi tek terimli almak yeter. $(sp_1 + tq_1)^i(sp_2 + tq_2)^j(sp_3 + tq_3)^k$ çarpımını açtığımızda, $t$ içermeyen terimler $s^d$ ile onun $p$'deki değerinin çarpımını verir. Bir tane $t$ içeren terimler, $s^{d - 1}t$ ile onun $p$'deki $q$ yönündeki türevinin çarpımını verir. İkinci iddia için $q = p$ alın: o zaman $F(sp + tp) = (s + t)^dF(p)$ olur ve $s^{d - 1}t$'nin katsayısı $d\,F(p)$'dir. Bu, Euler özdeşliğidir.
+İki taraf da $F$'ye göre toplamsaldır, bu yüzden $F$'yi tek terimli almak yeter. $(sp_1 + tq_1)^i(sp_2 + tq_2)^j(sp_3 + tq_3)^k$ çarpımını açtığımızda, $t$ içermeyen terimler $s^d$ ile tek terimlinin $p$'deki değerinin çarpımını verir. Bir tane $t$ içeren terimler, $s^{d - 1}t$ ile tek terimlinin $p$'deki $q$ yönündeki türevinin çarpımını verir. İkinci iddia için $q = p$ alın: o zaman $F(sp + tp) = (s + t)^dF(p)$ olur ve $s^{d - 1}t$'nin katsayısı $d\,F(p)$'dir. Bu, Euler özdeşliğidir.
 :::
 
 $R = [p]$, $C$ üzerinde bir nokta ve $L$, $[p]$ ile $[q]$ noktalarından geçen doğru olsun. Lemma gereğince $t^2$, ancak ve ancak $q \cdot \nabla F(p) = 0$ ise $G$'yi böler.

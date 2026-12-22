@@ -37,7 +37,7 @@ ve $\bar{x}^3 + \bar{a}\bar{x}^2 + \bar{b}\bar{x} = \bar{x}((\bar{x} - a)^2 - 4b
 
 *$\phi$ için (a) maddesi.* @exr:glaw-collinear-sum gereğince, $P_1$, $P_2$, $P_3$ bir doğrunun katlılıkla sayılan üç noktası olduğunda $\phi(P_1) + \phi(P_2) + \phi(P_3) = \bar{O}$ olduğunu göstermek yeterlidir. Üç durum vardır.
 
-(i) $O$ noktasından geçen doğrular. Bunlar $P + (-P) + O$ ve $O + O + O$ verir. $\bar{x}$, $y$'ye göre çift, $\bar{y}$ ise $y$'ye göre tek olduğundan $\phi(-P) = -\phi(P)$'dir.
+(i) $O$ noktasından geçen doğrular. Bunlar $P + (-P) + O$ ve $O + O + O$ verir. $\bar{x}$, $y$'nin çift fonksiyonu, $\bar{y}$ ise $y$'nin tek fonksiyonu olduğundan $\phi(-P) = -\phi(P)$'dir.
 
 (ii) $T$ noktasından geçen $y = \lambda x$ doğruları. Diğer iki nokta $x^2 + (a - \lambda^2)x + b = 0$ denklemini sağlar, dolayısıyla $x_1x_2 = b$ olur ve ikisinde de $\bar{x} = \lambda^2$ olur. İlk noktada $\bar{y} = (y/x)(x - b/x) = \lambda(x_1 - x_2)$ olduğundan $\phi(P_2) = -\phi(P_1)$ olur.
 
@@ -49,7 +49,7 @@ $$ g(u) = \nu u^3 - (b + \lambda\nu)u^2 + (2b\lambda - a\nu)u + (a\lambda\nu - b
 $$ \nu^2\,G(u^2) = -g(u)\,g(-u) = \nu^2 \prod_i (u^2 - u_i^2) . $$
 Böylece $\phi(P_i)$ noktaları $\bar{E}$ üzerinde bir doğrunun üç noktasıdır ve toplamları $\bar{O}$ olur.
 
-*$\psi$ için (a) maddesi.* Aynı yapıyı $\bar{E}$ eğrisine uygulayın. Bu, $y^2 = x^3 + 4ax^2 + 16bx$ eğrisine bir dönüşüm verir ve izin verilebilir $(x, y) \mapsto (x/4, y/8)$ değişken dönüşümü bu eğriyi $E$ eğrisine götürür. Bileşke $\psi$ dönüşümüdür ve homomorfizmaların bileşkesidir.
+*$\psi$ için (a) maddesi.* Aynı yöntemi $\bar{E}$ eğrisine uygulayın. Bu, $y^2 = x^3 + 4ax^2 + 16bx$ eğrisine bir dönüşüm verir ve izin verilebilir $(x, y) \mapsto (x/4, y/8)$ değişken dönüşümü bu eğriyi $E$ eğrisine götürür. Bileşke $\psi$ dönüşümüdür ve homomorfizmaların bileşkesidir.
 
 *(b) maddesi.* @eq:mord-two-torsion üzerinde ikiye katlama, teğet formülüyle $x(2P) = (x^2 - b)^2/(4y^2)$ verir. Formüller $x(\psi(\phi(P))) = \bar{y}^2/(4\bar{x}^2) = (x^2 - b)^2/(4y^2)$ değerini de verir. $y$ koordinatları da aynıdır: $y^2 = x^3 + ax^2 + bx$ kullanıldıktan sonra ikisi de
 $$ \frac{(x^2 - b)(x^4 + 2ax^3 + 6bx^2 + 2abx + b^2)}{8y^3} $$
@@ -89,7 +89,7 @@ $\bar{E}$ üzerindeki aynı kurgu, çekirdeği $\phi(\Gamma)$ olan $\bar{\alpha}
 ::: proof
 $O$ ve $T$ için bu doğrudur. $P = (x, y)$ ve $x \neq 0$ olsun, @lem:mord-shape gereğince $x = m/e^2$ ve $y = n/e^3$ yazın. $x$'in sınıfı $m$'nin sınıfıdır; $d$, $m$'nin karesiz kısmı olsun, yani $m = dM^2$. Denklemi $e^6$ ile çarpmak şunu verir:
 $$ n^2 = m(m^2 + ame^2 + be^4) . $$
-$p$, $d$'yi bölen ama $b$'yi bölmeyen bir asal olsun. O zaman $p$'nin $m$'deki üssü tek sayıdır ve $p$, $e$'yi bölmez. Dolayısıyla $p$, $p$ modülünde $be^4$'e denk olan $m^2 + ame^2 + be^4$ sayısını bölmez. O zaman $n^2$ içinde $p$'nin üssü tektir ve bu imkânsızdır. Yani $d$'nin her asal çarpanı $b$'yi böler.
+$p$, $d$'yi bölen ama $b$'yi bölmeyen bir asal olsun. O zaman $p$'nin $m$'deki üssü tek sayıdır ve $p$, $e$'yi bölmez. Dolayısıyla $p$, $p$ modülünde $be^4$'e denk olan $m^2 + ame^2 + be^4$ sayısını bölmez. O zaman $n^2$ içinde $p$'nin üssü tek sayıdır ve bu imkânsızdır. Yani $d$'nin her asal çarpanı $b$'yi böler.
 :::
 
 İspat, görüntüyü nasıl arayacağımızı da söyler. Her aday $d$ için $m = dM^2$ alın. O zaman denklem
@@ -153,7 +153,7 @@ $$ [\Gamma : 2\Gamma] = \frac{|\alpha(\Gamma)|\,|\bar{\alpha}(\bar{\Gamma})|}{\v
 :::
 
 ::: proof
-@thm:mord-weak ispatındaki gibi $[\Gamma : 2\Gamma] = |\alpha(\Gamma)|\,[\psi(\bar{\Gamma}) : \psi(\phi(\Gamma))]$ olur. $\bar{\Gamma} \to \psi(\bar{\Gamma})/\psi(\phi(\Gamma))$ dönüşümü örtendir ve çekirdeği $\phi(\Gamma) + \{\bar{O}, \bar{T}\}$ kümesidir. Dolayısıyla ikinci çarpan, $\bar{T}$ noktası $\phi(\Gamma)$ içinde olup olmamasına göre $|\bar{\alpha}(\bar{\Gamma})|$ değerinin 1'e ya da 2'ye bölünmesidir. Şimdi $\bar{T} = \phi(x, 0)$ olur; burada $x \neq 0$, $x^2 + ax + b$ polinomunun rasyonel bir köküdür ve bu kök ancak ve ancak $a^2 - 4b$ bir kare ise vardır. Bu, ilk formülü verir.
+@thm:mord-weak ispatındaki gibi $[\Gamma : 2\Gamma] = |\alpha(\Gamma)|\,[\psi(\bar{\Gamma}) : \psi(\phi(\Gamma))]$ olur. $\bar{\Gamma} \to \psi(\bar{\Gamma})/\psi(\phi(\Gamma))$ dönüşümü örtendir ve çekirdeği $\phi(\Gamma) + \{\bar{O}, \bar{T}\}$ kümesidir. Dolayısıyla ikinci çarpan, $\bar{T}$ noktasının $\phi(\Gamma)$ içinde olup olmamasına göre $|\bar{\alpha}(\bar{\Gamma})|$ değerinin 1'e ya da 2'ye bölünmesidir. Şimdi $\bar{T} = \phi(x, 0)$ olur; burada $x \neq 0$, $x^2 + ax + b$ polinomunun rasyonel bir köküdür ve bu kök ancak ve ancak $a^2 - 4b$ bir kare ise vardır. Bu, ilk formülü verir.
 
 İkincisi için $\Gamma \cong \mathbb{Z}^r \times F$ yazın, burada $F$ sonludur. O zaman $\Gamma/2\Gamma \cong (\mathbb{Z}/2\mathbb{Z})^r \times F/2F$ olur. Sonlu $F$ grubunda 2 ile çarpmanın çekirdeği ve eş çekirdeği aynı büyüklüktedir, dolayısıyla $|F/2F| = |\Gamma[2]|$ olur. Mertebesi 2 olan noktalar $T$ ve $x^2 + ax + b$ polinomunun kökleridir, yani $|\Gamma[2]| = 4/\varepsilon$ olur. Buradan $2^r \cdot 4/\varepsilon = |\alpha(\Gamma)|\,|\bar{\alpha}(\bar{\Gamma})|/\varepsilon$ elde edilir.
 :::

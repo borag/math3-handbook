@@ -19,7 +19,7 @@ $P, Q \in E[n]$ noktalarının ikisinin de mertebesi $n$ olsun ve $Q \notin \lan
 $$ e_n(P, Q) = (-1)^n \frac{f_{n,P}(Q)}{f_{n,Q}(P)} . $$ {#eq:isog-weil}
 :::
 
-$Q \notin \langle P \rangle$ olduğundan $Q$ noktası, @eq:isog-miller içindeki hiçbir çarpanın sıfırı ya da kutbu değildir. Ayrıca $P \notin \langle Q \rangle$ olduğundan bölüm tanımlıdır. Sonraki teoremin 1. maddesi $e_n$ dönüşümünü bütün $E[n]$ kümesine genişletir.
+$Q \notin \langle P \rangle$ olduğundan $Q$ noktası, @eq:isog-miller içindeki hiçbir çarpanın sıfırı ya da kutbu değildir. Ayrıca $P \notin \langle Q \rangle$ olduğundan bu kesir tanımlıdır. Sonraki teoremin 1. maddesi $e_n$ dönüşümünü bütün $E[n]$ kümesine genişletir.
 
 ::: theorem thm:isog-weil-properties (Weil eşleşmesinin özellikleri)
 $E$, $K$ üzerinde bir eliptik eğri olsun ve $p \nmid n$ olsun. $\mu_n \subseteq \overline{K}^{\times}$, 1'in $n$. dereceden kökleri grubu olsun.

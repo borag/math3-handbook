@@ -12,7 +12,7 @@ Bir noktanın iki katını almak kolaydır. Yarısını almak ise zor yöndür: 
 
 $K$, $2 \neq 0$ olan bir cisim olsun. $K^\times$ içindeki kareler bir $K^{\times 2}$ alt grubu oluşturur ve $K^\times/K^{\times 2}$ kare sınıflarının grubudur. Bu grubun her elemanının mertebesi 1 ya da 2'dir. Bir sınıfı üyelerinden biriyle yazarız. Bu yüzden $K^\times/K^{\times 2}$ içinde $a = b$ olması, $a/b$ sayısının bir kare olması demektir.
 
-$\mathbb{Q}$ üzerinde her sınıfta karesiz olan tek bir tam sayı vardır. Bir $a = \pm \prod p^{v_p(a)}$ rasyonel sayısı, $v_p(a)$ tek olan asallar üzerinden alınan $\pm \prod p$ çarpımının sınıfındadır. Böylece $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$ içinde $12 = 3$, $-18 = -2$ ve $25/4 = 1$ olur. $\mathbb{R}$ üzerinde iki sınıf vardır: $1$ ve $-1$ işaretleri.
+$\mathbb{Q}$ üzerinde her sınıfta karesiz olan tek bir tam sayı vardır. Bir $a = \pm \prod p^{v_p(a)}$ rasyonel sayısı, $v_p(a)$ değeri tek sayı olan asallar üzerinden alınan $\pm \prod p$ çarpımının sınıfındadır. Böylece $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$ içinde $12 = 3$, $-18 = -2$ ve $25/4 = 1$ olur. $\mathbb{R}$ üzerinde iki sınıf vardır: $1$ ve $-1$ işaretleri.
 
 ## Dönüşüm
 

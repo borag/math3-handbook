@@ -22,7 +22,7 @@ $(-1, 0)$ noktasından geçen ve eğimleri $t = 1/3$, $1/2$, $2$ ve $-1/2$ olan 
 
 Şimdi $a$, $b$, $c$ rasyonel olmak üzere $y^2 = x^3 + ax^2 + bx + c$ kübiğini alalım. $y = mx + k$ doğrusu eğriyi şu denklemin köklerinde keser:
 $$ x^3 + ax^2 + bx + c - (mx + k)^2 = x^3 + (a - m^2)x^2 + (b - 2mk)x + (c - k^2) = 0 . $$
-Köklerin toplamı $m^2 - a$ olur. Bu yüzden $m$, $k$ ve iki kök rasyonel ise üçüncü kök de rasyoneldir. Artık tek bir rasyonel nokta yetmez: ikinci bir noktaya ve kirişe ya da bir noktadaki teğete ihtiyacımız var; teğet bir çift kök verir.
+Köklerin toplamı $m^2 - a$ olur. Bu yüzden $m$, $k$ ve iki kök rasyonel ise üçüncü kök de rasyoneldir. Artık tek bir rasyonel nokta yetmez: ikinci bir noktaya ve kirişe ya da bir noktadaki teğete ihtiyacımız var; teğet çift katlı bir kök verir.
 
 ::: example ex:cubc-chord-e4 (Dördüncü eğri üzerinde kirişler)
 $y^2 + y = x^3 - x$ eğrisi $(0, 0)$ ve $(1, 0)$ noktalarını içerir. $y = 0$ doğrusu üzerinde denklem $x(x - 1)(x + 1) = 0$ olur, dolayısıyla $(-1, 0)$ eğri üzerindedir. $(1, 0)$ ve $(0, -1)$ noktalarından geçen $y = x - 1$ doğrusu $x^2(x - 1) = 0$ verir, yani doğru $(0, -1)$ noktasında teğettir.
@@ -35,10 +35,10 @@ $y^2 = x^3 - 2$ eğrisinin $(3, 5)$ noktasındaki teğeti $y = (27x - 31)/10$ do
 ::: proof
 $2y\,y' = 3x^2$ eşitliğinden $(3, 5)$ noktasındaki eğim $27/10$ bulunur ve doğru elde edilir. Yerine koyunca şunu buluruz:
 $$ x^3 - 2 - \left( \frac{27x - 31}{10} \right)^2 = x^3 - \frac{729}{100} x^2 + \frac{837}{50} x - \frac{1161}{100} = 0 . $$
-$x = 3$ kökü çifttir, çünkü $3x^2 - 27(27x - 31)/50$ türevi orada sıfır olur. Böylece üçüncü kök $729/100 - 6 = 129/100$ olur. Sonra $y = (27 \cdot 129/100 - 31)/10 = 383/1000$ bulunur.
+$x = 3$ kökü çift katlıdır, çünkü $3x^2 - 27(27x - 31)/50$ türevi orada sıfır olur. Böylece üçüncü kök $729/100 - 6 = 129/100$ olur. Sonra $y = (27 \cdot 129/100 - 31)/10 = 383/1000$ bulunur.
 :::
 
-Yapıyı yinelemek $x = 2\,340\,922\,881/58\,675\,600$ değerini verir ve paydalar büyümeye devam eder (@exr:cubc-fermat-tangent). T1, tam sayı koordinatlı noktaların yalnızca $(3, \pm 5)$ olduğunu ispatladı (@prop:dio-mordell-minus-two).
+Aynı çizimi yinelemek $x = 2\,340\,922\,881/58\,675\,600$ değerini verir ve paydalar büyümeye devam eder (@exr:cubc-fermat-tangent). T1, tam sayı koordinatlı noktaların yalnızca $(3, \pm 5)$ olduğunu ispatladı (@prop:dio-mordell-minus-two).
 
 ## Neler ters gidebilir
 

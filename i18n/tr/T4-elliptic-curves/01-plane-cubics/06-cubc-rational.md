@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-T1, çemberin bütün rasyonel noktalarını tek bir doğru ailesiyle buldu (@prop:dio-conic-line). $(-1, 0)$ noktasından geçen bir doğrunun $t$ eğimi $\left( \frac{1 - t^2}{1 + t^2}, \frac{2t}{1 + t^2} \right)$ noktasını verdi ve diğer her rasyonel nokta bu yolla elde edilir. Noktaları tek bir parametrenin rasyonel fonksiyonlarından gelen bir eğriye rasyonel denir. Düğüm ve sivri nokta rasyoneldir. $y^2 = x^3 - x$ ise rasyonel değildir ve bu, A5'teki bir soruyu cevaplar.
+T1, çemberin bütün rasyonel noktalarını tek bir doğru ailesiyle buldu (@prop:dio-conic-line). $(-1, 0)$ noktasından geçen bir doğrunun $t$ eğimi $\left( \frac{1 - t^2}{1 + t^2}, \frac{2t}{1 + t^2} \right)$ noktasını verdi ve diğer her rasyonel nokta bu yolla elde edilir. Noktaları tek bir parametrenin rasyonel fonksiyonlarından gelen bir eğriye rasyonel denir. Düğümlü ve sivri noktalı kübikler rasyoneldir. $y^2 = x^3 - x$ ise rasyonel değildir ve bu, A5'teki bir soruyu cevaplar.
 
 ## Tekil noktadan geçen doğrularla parametrelendirme
 
@@ -42,7 +42,7 @@ Bu dört noktanın her afin $P$ noktasında teğet düşeydir, dolayısıyla $P 
 $\varphi$ ve $\psi$ var olsun. $\varphi$ sabitse $\psi^2$ de sabittir, o zaman $\psi$ de sabittir, çünkü $g$, $h$ aralarında asal olmak üzere $g^2 = ch^2$ eşitliği derecenin 0 olmasını gerektirir. Demek ki $\varphi = g/h$ sabit değildir ve $g$, $h$ aralarında asaldır. Her $c \in \mathbb{Q}$ için sıfırdan farklı $g - ch$ polinomunun en çok $\max(\deg g, \deg h)$ kökü vardır. Bu yüzden sonlu sayıda kutbun dışında kalan sonsuz sayıda $t_0 \in \mathbb{Q}$, sonsuz sayıda farklı $x$-koordinatı olan $(\varphi(t_0), \psi(t_0))$ rasyonel noktalarını verir. Bu, @prop:cubc-e3-points ile çelişir.
 :::
 
-Her cisim üzerinde tekil olmayan hiçbir düzlem kübiği rasyonel değildir, ancak genel ispat eğrinin cinsini gerektirir.
+Hangi cisim alınırsa alınsın, tekil olmayan hiçbir düzlem kübiği rasyonel değildir, ancak genel ispat eğrinin cinsini gerektirir.
 
 ::: corollary cor:cubc-function-field (Saf aşkın olmayan bir fonksiyon cismi)
 $\mathbb{Q}(x, y)$, $y^2 = x^3 - x$ eğrisinin fonksiyon cismi, yani $\mathbb{Q}[x, y]/(y^2 - x^3 + x)$ halkasının kesirler cismi olsun. Bu cisim $\mathbb{Q}$ üzerinde saf aşkın değildir: $\mathbb{Q}(x, y) = \mathbb{Q}(t)$ olacak şekilde bir $t$ yoktur.
@@ -52,7 +52,7 @@ $\mathbb{Q}(x, y)$, $y^2 = x^3 - x$ eğrisinin fonksiyon cismi, yani $\mathbb{Q}
 $y^2 - (x^3 - x)$ polinomu indirgenemezdir ve bölüm halkasının her elemanı tek bir biçimde $u(x) + v(x)y$ olarak yazılır, bu yüzden $x$, $\mathbb{Q}$ üzerinde aşkındır. $\mathbb{Q}(x, y) = \mathbb{Q}(t)$ olsun. O zaman $t$ aşkındır ve $\psi^2 = \varphi^3 - \varphi$ olacak şekilde $\varphi$, $\psi$ rasyonel fonksiyonları için $x = \varphi(t)$, $y = \psi(t)$ olur. $x \notin \mathbb{Q}$ olduğundan $\varphi$ sabit değildir. Bu, @thm:cubc-not-rational ile çelişir.
 :::
 
-Bu, A5'in sorusunu cevaplar: cismin aşkınlık derecesi 1'dir (@def:aclo-basis) ama tek bir üreteci yoktur. Lüroth teoremi (@thm:aclo-luroth) gereğince cisim $\mathbb{Q}(t)$ içine gömülemez bile. Rasyonel bir noktada düğümü ya da sivri noktası olan indirgenemez bir kübik rasyoneldir ve noktaları tek bir parametreden gelir. Tekil olmayan bir kübik rasyonel değildir ve noktaları kiriş-teğet kuralından gelir: bunlar kitabın geri kalanındaki [[elliptic-curve|eliptik eğriler]]dir.
+Bu, A5'in sorusunu cevaplar: cismin aşkınlık derecesi 1'dir (@def:aclo-basis) ama cisim tek bir elemanla üretilmez. Lüroth teoremi (@thm:aclo-luroth) gereğince cisim $\mathbb{Q}(t)$ içine gömülemez bile. Rasyonel bir noktada düğümü ya da sivri noktası olan indirgenemez bir kübik rasyoneldir ve noktaları tek bir parametreden gelir. Tekil olmayan bir kübik rasyonel değildir ve noktaları kiriş-teğet kuralından gelir: bunlar kitabın geri kalanındaki [[elliptic-curve|eliptik eğriler]]dir.
 
 ::: check chk:cubc-rational
 1. $y^2 = x^3 + x^2$ düğümünde $(3, 6)$ noktasını hangi $t$ verir ve $t = 3$ hangi noktayı verir?

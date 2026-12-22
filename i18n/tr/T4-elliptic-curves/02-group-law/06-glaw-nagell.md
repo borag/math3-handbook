@@ -32,7 +32,7 @@ $$ a_1 = -\frac{e}{d} , \quad a_2 = -\frac{g}{d} , \quad a_3 = \frac{cf}{d^2} , 
 Bu bir Weierstrass denklemidir ve $y$ ekseni yönündeki sonsuzdaki $P$ noktası, onun $O$ noktasıdır.
 :::
 
-Büküm önemlidir, çünkü $O$ bir bükümdür ve doğrusal bir değişim bükümleri bükümlere götürür. Büküm olmayan bir rasyonel noktası olan kübiğin de bir Weierstrass modeli vardır, ama değişim artık doğrusal değildir. Nagell bu durum için de bir yapı verdi [@nagell1928] ve @exr:glaw-nagell onu izler.
+Büküm önemlidir, çünkü $O$ bir bükümdür ve doğrusal bir değişim bükümleri bükümlere götürür. Büküm olmayan bir rasyonel noktası olan kübiğin de bir Weierstrass modeli vardır, ama değişim artık doğrusal değildir. Nagell bu durum için de bir yöntem verdi [@nagell1928] ve @exr:glaw-nagell onu izler.
 
 Değişim doğruları doğrulara ve $P$'yi $O$'ya götürdüğü için, sıfırı $P$ olan $C(K)$ kiriş-teğet grubunu @def:glaw-group grubuna taşır.
 

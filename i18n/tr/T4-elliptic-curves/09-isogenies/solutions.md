@@ -98,7 +98,7 @@ example (a b : ℤ) : (-2 * a) ^ 2 - 4 * (a ^ 2 - 4 * b) = 16 * b := by
 :::
 
 ::: solution exr:isog-roots-of-unity
-(a) $P, Q \in E[n] \subseteq E(K)$ için $\zeta = e_n(P, Q)$ olsun. $\overline{K}$'nin $K$ üzerindeki her $\sigma$ otomorfizması $P$ ve $Q$'yu sabit tutar, dolayısıyla 4. madde gereğince $\sigma(\zeta) = \zeta$'dir. $p \nmid n$ olduğundan $\zeta$, $K$ üzerinde ayrılabilirdir, dolayısıyla $\zeta \in K$'dır. 3. madde gereğince $\mu_n$'nin her elemanı böyle bir değerdir. (b) $\mathbb{Q}$ içindeki tek birim kökler $\pm1$'dir, dolayısıyla $\mu_n \subseteq \mathbb{Q}$ olması $n \leq 2$ olmasını gerektirir. (c) $x^n - 1$ ile türevi $nx^{n - 1}$'in ortak kökü yoktur, dolayısıyla $\mu_n$'nin $n$ elemanı vardır. Bu grup $\mathbb{F}_q^{\times}$ grubunun bir alt grubudur, dolayısıyla $n \mid q - 1$'dir. (d) Hayır, çünkü $5 \nmid 18$'dir.
+(a) $P, Q \in E[n] \subseteq E(K)$ için $\zeta = e_n(P, Q)$ olsun. $\overline{K}$'nin $K$ üzerindeki her $\sigma$ otomorfizması $P$ ve $Q$'yu sabit tutar, dolayısıyla 4. madde gereğince $\sigma(\zeta) = \zeta$'dir. $p \nmid n$ olduğundan $\zeta$, $K$ üzerinde ayrılabilirdir, dolayısıyla $\zeta \in K$'dır. 3. madde gereğince $\mu_n$'nin her elemanı böyle bir değerdir. (b) $\mathbb{Q}$ içindeki birim kökler yalnızca $\pm1$'dir, dolayısıyla $\mu_n \subseteq \mathbb{Q}$ olması $n \leq 2$ olmasını gerektirir. (c) $x^n - 1$ ile türevi $nx^{n - 1}$'in ortak kökü yoktur, dolayısıyla $\mu_n$'nin $n$ elemanı vardır. Bu grup $\mathbb{F}_q^{\times}$ grubunun bir alt grubudur, dolayısıyla $n \mid q - 1$'dir. (d) Hayır, çünkü $5 \nmid 18$'dir.
 :::
 
 ::: solution exr:isog-no-zero-divisors

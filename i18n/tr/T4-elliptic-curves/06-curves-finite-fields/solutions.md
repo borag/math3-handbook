@@ -25,7 +25,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ecff-supersingular
-1. $\mathbb{F}_{11}$ üzerinde: evet, çünkü $11 \equiv 2 \pmod 3$ ve @prop:ecff-x3-plus-1 gereğince eğrinin 12 noktası vardır. $\mathbb{F}_{13}$ üzerinde: hayır, tablo 12 nokta verir, bu yüzden $a_{13} = 2$ ve $13 \nmid 2$. 2. $\mathbb{F}_3$ üzerinde süpertekil bir eğri için $3 \mid a$ ve $|a| \le 2\sqrt{3} \approx 3.46$ olur, bu yüzden $a \in \{-3, 0, 3\}$ ve nokta sayısı 7, 4 ya da 1'dir. Üçü de görülür: $y^2 = x^3 + 2x + 1$, $y^2 = x^3 + x$ ve $y^2 = x^3 + 2x + 2$. 3. $17 = 1^2 + 4^2$, burada $B = 4$ çifttir ve $A + B = 5 \equiv 1 \pmod 4$, bu yüzden $A = 1$ ve $a_{17} = 2$. Tablo 16 nokta verir ve $18 - 16 = 2$.
+1. $\mathbb{F}_{11}$ üzerinde: evet, çünkü $11 \equiv 2 \pmod 3$ ve @prop:ecff-x3-plus-1 gereğince eğrinin 12 noktası vardır. $\mathbb{F}_{13}$ üzerinde: hayır, tablo 12 nokta verir, bu yüzden $a_{13} = 2$ ve $13 \nmid 2$. 2. $\mathbb{F}_3$ üzerinde süpertekil bir eğri için $3 \mid a$ ve $|a| \le 2\sqrt{3} \approx 3.46$ olur, bu yüzden $a \in \{-3, 0, 3\}$ ve nokta sayısı 7, 4 ya da 1'dir. Üçü de görülür: $y^2 = x^3 + 2x + 1$, $y^2 = x^3 + x$ ve $y^2 = x^3 + 2x + 2$. 3. $17 = 1^2 + 4^2$, burada $B = 4$ çift sayıdır ve $A + B = 5 \equiv 1 \pmod 4$, bu yüzden $A = 1$ ve $a_{17} = 2$. Tablo 16 nokta verir ve $18 - 16 = 2$.
 :::
 
 ::: answer chk:ecff-zeta
@@ -102,7 +102,7 @@ Hasse sınırı $|6 - N| \le 2\sqrt{5} \approx 4.47$, yani $2 \le N \le 10$ değ
 ::: solution exr:ecff-37a-compute
 `examples/T4/ecfp/ecfp_test.go` içindeki `TestHasse37a` bu hesabı çalıştırır. 37 dışında $p < 10^5$ olan 9591 asal vardır ve her birinde $|a_p| \le 2\sqrt{p}$. $a_p/(2\sqrt{p})$ değerinin en büyüğü yaklaşık $0.99756$'dır ve $p = 26699$, $a_p = 326$ için görülür. En küçüğü yaklaşık $-0.99750$'dir ve $p = 49531$, $a_p = -444$ için görülür. Tam olarak 31 asalda $a_p = 0$ olur, ilk dördü 17, 19, 257 ve 311'dir. $-1$ ile $1$ arasındaki on sınıftaki sayılar şöyledir:
 $$ 496, \ 862, \ 1092, \ 1110, \ 1231, \ 1245, \ 1193, \ 1006, \ 847, \ 509 . $$
-Yarım daire yaklaşık $499, 866, 1054, 1163, 1213, 1213, 1163, 1054, 866, 499$ değerlerini öngörür. İki liste her sınıfta yaklaşık $\%5$ farkla uyuşur.
+Yarım daire yaklaşık $499, 866, 1054, 1163, 1213, 1213, 1163, 1054, 866, 499$ değerlerini öngörür. İki liste her sınıfta en çok yaklaşık $\%5$ farkla uyuşur.
 :::
 
 ::: solution exr:ecff-degree-form
@@ -114,7 +114,7 @@ Yarım daire yaklaşık $499, 866, 1054, 1163, 1213, 1213, 1163, 1054, 866, 499$
 :::
 
 ::: solution exr:ecff-families
-(a) $x^3 + Ax$ polinomunun diskriminantı $-4A^3 \ne 0$'dır, bu yüzden tek $p$ için eğri eliptiktir. $f(x) = x^3 + Ax$ olsun. Bu durumda $f(-x) = -f(x)$ ve @thm:qres-supplements gereğince $p \equiv 3 \pmod 4$ için $\left(\frac{-1}{p}\right) = -1$. @prop:ecff-x3-minus-x ispatındaki gibi, $\left(\frac{f(x)}{p}\right)$ sembollerinin toplamı $S$ için $S = -S$ olur. Bu yüzden $S = 0$ ve nokta sayısı $p + 1$'dir.
+(a) $x^3 + Ax$ polinomunun diskriminantı $-4A^3 \ne 0$'dır, bu yüzden tek sayı olan $p$ için eğri eliptiktir. $f(x) = x^3 + Ax$ olsun. Bu durumda $f(-x) = -f(x)$ ve @thm:qres-supplements gereğince $p \equiv 3 \pmod 4$ için $\left(\frac{-1}{p}\right) = -1$. @prop:ecff-x3-minus-x ispatındaki gibi, $\left(\frac{f(x)}{p}\right)$ sembollerinin toplamı $S$ için $S = -S$ olur. Bu yüzden $S = 0$ ve nokta sayısı $p + 1$'dir.
 
 (b) $x^3 + B$ polinomunun diskriminantı $p \ge 5$ için $-27B^2 \ne 0$'dır. $\gcd(3, p - 1) = 1$ olduğundan $x \mapsto x^3$ dönüşümü, @prop:ecff-x3-plus-1 ispatındaki gibi, $\mathbb{F}_p$'nin birebir örten bir dönüşümüdür. Bu yüzden $x^3 + B$ ifadesi $\mathbb{F}_p$ üzerinde bir kez dolaşır. Sembollerin toplamı @prop:qres-half gereğince 0'dır ve nokta sayısı $p + 1$'dir.
 :::
@@ -124,13 +124,13 @@ Yarım daire yaklaşık $499, 866, 1054, 1163, 1213, 1213, 1163, 1054, 866, 499$
 :::
 
 ::: solution exr:ecff-fp-structure
-@prop:ecff-x3-minus-x gereğince $\#E(\mathbb{F}_p) = p + 1$. @thm:ecff-structure içindeki gibi $E(\mathbb{F}_p) \cong \mathbb{Z}/n_1 \times \mathbb{Z}/n_2$ yazın; burada $n_1 \mid n_2$, $n_1n_2 = p + 1$ ve $n_1 \mid p - 1$. $O$, $(0, 0)$, $(1, 0)$, $(-1, 0)$ noktaları $2P = O$ sağlar. Devirli bir grupta $2P = O$ sağlayan en çok iki eleman vardır, bu yüzden $n_1 \ne 1$. $\mathbb{Z}/n_1 \times \mathbb{Z}/n_2$ içinde 2 ile sıfırlanan her elemanın iki koordinatı da 2 ile sıfırlanır ve bunlardan 4 tane ancak $n_1$ çiftse vardır. Sonra $n_1^2$ sayısı $n_1n_2 = p + 1$'i böler, bu yüzden $n_1$ hem $p + 1$'i hem $p - 1$'i böler, dolayısıyla farkları olan 2'yi de böler. Böylece $n_1 = 2$ ve $n_2 = (p + 1)/2$.
+@prop:ecff-x3-minus-x gereğince $\#E(\mathbb{F}_p) = p + 1$. @thm:ecff-structure içindeki gibi $E(\mathbb{F}_p) \cong \mathbb{Z}/n_1 \times \mathbb{Z}/n_2$ yazın; burada $n_1 \mid n_2$, $n_1n_2 = p + 1$ ve $n_1 \mid p - 1$. $O$, $(0, 0)$, $(1, 0)$, $(-1, 0)$ noktaları $2P = O$ sağlar. Devirli bir grupta $2P = O$ sağlayan en çok iki eleman vardır, bu yüzden $n_1 \ne 1$. $\mathbb{Z}/n_1 \times \mathbb{Z}/n_2$ içinde 2 ile sıfırlanan her elemanın iki koordinatı da 2 ile sıfırlanır ve bunlardan 4 tane yalnızca $n_1$ çift sayıysa vardır. Sonra $n_1^2$ sayısı $n_1n_2 = p + 1$'i böler, bu yüzden $n_1$ hem $p + 1$'i hem $p - 1$'i böler, dolayısıyla farkları olan 2'yi de böler. Böylece $n_1 = 2$ ve $n_2 = (p + 1)/2$.
 :::
 
 ::: solution exr:ecff-supersingular-counts
-$p \ge 5$ için süpertekil bir eğride, @def:ecff-supersingular sonrasında gösterildiği gibi $a_p = 0$ olur. Bu yüzden $T^2 + p$ polinomunun kökleri $\alpha = i\sqrt{p}$ ve $\bar{\alpha} = -i\sqrt{p}$'dir. Tek $n$ için $\bar{\alpha}^n = -\alpha^n$, bu yüzden $t_n = 0$ ve $\#E(\mathbb{F}_{p^n}) = p^n + 1$. Çift $n = 2k$ için $\alpha^n = \bar{\alpha}^n = (-p)^k$, bu yüzden
+$p \ge 5$ için süpertekil bir eğride, @def:ecff-supersingular sonrasında gösterildiği gibi $a_p = 0$ olur. Bu yüzden $T^2 + p$ polinomunun kökleri $\alpha = i\sqrt{p}$ ve $\bar{\alpha} = -i\sqrt{p}$'dir. Tek sayı olan $n$ için $\bar{\alpha}^n = -\alpha^n$, bu yüzden $t_n = 0$ ve $\#E(\mathbb{F}_{p^n}) = p^n + 1$. Çift sayı olan $n = 2k$ için $\alpha^n = \bar{\alpha}^n = (-p)^k$, bu yüzden
 $$ \#E(\mathbb{F}_{p^n}) = p^n + 1 - 2(-p)^{n/2} . $$
-$\mathbb{F}_{p^n}$ üzerindeki iz $t_n$'dir ve oradaki sınır $2p^{n/2}$'dir. Tek $n$ için $|t_n| = 0 < 2p^{n/2}$. Çift $n$ için $|t_n| = 2p^{n/2}$, yani eşitlik sağlanır.
+$\mathbb{F}_{p^n}$ üzerindeki iz $t_n$'dir ve oradaki sınır $2p^{n/2}$'dir. Tek sayı olan $n$ için $|t_n| = 0 < 2p^{n/2}$. Çift sayı olan $n$ için $|t_n| = 2p^{n/2}$, yani eşitlik sağlanır.
 :::
 
 ::: solution exr:ecff-hasse1936
@@ -146,5 +146,5 @@ $\mathbb{F}_{p^n}$ üzerindeki iz $t_n$'dir ve oradaki sınır $2p^{n/2}$'dir. T
 
 (b) $m = (p - 1)/2$ olsun. Euler ölçütü (@thm:qres-euler-criterion) gereğince, $f(x) = 0$ olduğunda da, $\left(\frac{f(x)}{p}\right) \equiv f(x)^m \pmod p$ olur. $f^m = \sum_k c_kx^k$ yazın; derecesi $3m < 2(p - 1)$'dir. $k = 0$ terimi $pc_0 \equiv 0$ katkısı yapar. (a) gereğince $k \ge 1$ içinde yalnızca $k = p - 1$ katkı yapar ve katkısı $-c_{p-1} = -c$'dir. Bu yüzden $\sum_x \left(\frac{f(x)}{p}\right) \equiv -c$ ve @eq:ecff-legendre-count gereğince $a_p = -\sum_x \left(\frac{f(x)}{p}\right) \equiv c \pmod p$. Dolayısıyla ancak ve ancak $c = 0$ ise $p \mid a_p$ olur.
 
-(c) $f = x^3 - x$ için $f^m = x^m(x^2 - 1)^m$ ve $c$, $(x^2 - 1)^m$ içindeki $x^{2m - m} = x^m$ teriminin katsayısıdır. Bu polinomda yalnızca çift kuvvetler vardır. $p \equiv 3 \pmod 4$ için $m$ tektir, bu yüzden $c = 0$. Sonra $p \mid a_p$ ve $|a_p| \le 2\sqrt{p} < p$ olduğundan $a_p = 0$ olmak zorundadır. $p = 13$ için $m = 6$ ve $c = \binom{6}{3}(-1)^3 = -20 \equiv 6 \pmod{13}$. Gerçekten de $a_{13} = 6$.
+(c) $f = x^3 - x$ için $f^m = x^m(x^2 - 1)^m$ ve $c$, $(x^2 - 1)^m$ içindeki $x^{2m - m} = x^m$ teriminin katsayısıdır. Bu polinomda yalnızca çift kuvvetler vardır. $p \equiv 3 \pmod 4$ için $m$ tek sayıdır, bu yüzden $c = 0$. Sonra $p \mid a_p$ ve $|a_p| \le 2\sqrt{p} < p$ olduğundan $a_p = 0$ olmak zorundadır. $p = 13$ için $m = 6$ ve $c = \binom{6}{3}(-1)^3 = -20 \equiv 6 \pmod{13}$. Gerçekten de $a_{13} = 6$.
 :::

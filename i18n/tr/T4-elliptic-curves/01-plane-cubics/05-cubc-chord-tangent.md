@@ -21,7 +21,7 @@ $Z = 0$ doğrusunun, $\overline{K}$ üzerinde bir koordinat değişiminden sonra
 $P$ ve $Q$, tekil olmayan bir $C$ kübiğinin noktaları olsun. $L$ de bu noktalardan geçen doğru olsun, $P = Q$ ise $P$ noktasındaki teğet olsun. Lemma ve @thm:cubc-line-cubic gereğince $L$, $C$'yi katlılıklarıyla sayılmış üç noktada keser ve $P$ ile $Q$ bunlardan ikisini tüketir.
 
 ::: definition def:cubc-chord-tangent (Kiriş-teğet kuralı)
-$C$ tekil olmayan bir düzlem kübiği olsun. $L$, $C$ üzerindeki $P$ ve $Q$ noktalarından geçen doğru olsun, $P = Q$ ise $P$ noktasındaki teğet doğru olsun. $L$'nin $C$'yi $\overline{K}$ üzerinde kestiği noktaları, her birini kesişim katlılığı kadar yineleyerek, $P$, $Q$, $R$ diye sıralayın. $P * Q$ noktası üçüncü nokta olan $R$'dir. $C$, $O = [0 : 1 : 0]$ noktasıyla bir Weierstrass kübiğiyse $P + Q = O * (P * Q)$ olur. $P * Q$ ve $P + Q$ noktalarının bu yapısına **kiriş-teğet kuralı** (chord-and-tangent rule) denir.
+$C$ tekil olmayan bir düzlem kübiği olsun. $L$, $C$ üzerindeki $P$ ve $Q$ noktalarından geçen doğru olsun, $P = Q$ ise $P$ noktasındaki teğet doğru olsun. $L$'nin $C$'yi $\overline{K}$ üzerinde kestiği noktaları, her birini kesişim katlılığı kadar yineleyerek, $P$, $Q$, $R$ diye sıralayın. $P * Q$ noktası üçüncü nokta olan $R$'dir. $C$, $O = [0 : 1 : 0]$ noktasıyla bir Weierstrass kübiğiyse $P + Q = O * (P * Q)$ olur. $P * Q$ ve $P + Q$ noktalarını bu yolla bulmaya **kiriş-teğet kuralı** (chord-and-tangent rule) denir.
 :::
 
 Doğru $P$ noktasında teğetse ve $Q \neq P$ ise $P * Q = P$ olur. $P$ bir bükümse $P * P = P$ olur. İşlem simetriktir, yani $P * Q = Q * P$ olur; ayrıca $P * (P * Q) = Q$ olur, çünkü aynı doğru üç noktanın hepsinden geçer.
@@ -69,7 +69,7 @@ Paket üçüncü noktayı, eğim kullanmadan, kirişler ve teğetler için tek b
 1. girdi: $\mathbb{Q}$ üzerinde bir $f(x, y)$ kübiği ve üzerindeki $P$, $Q$ afin noktaları
 2. $P \neq Q$ ise $d = Q - P$ olsun; değilse $d = (-f_y(P), f_x(P))$ olsun ve $d = 0$ ise hata vererek durun
 3. $g(t) = f(P + td)$ değerini $t = 0, 1, 2, 3$ için hesaplayın
-4. bu dört değerin farklarından $g$ içindeki $t^3$ ve $t^2$ katsayıları olan $c_3$ ve $c_2$ değerlerini bulun
+4. bu dört değerin farklarından $g$ içinde $t^3$ ile $t^2$'nin katsayıları olan $c_3$ ve $c_2$ değerlerini bulun
 5. $c_3 = c_2 = 0$ ise doğru eğrinin içinde yer aldığından hata vererek durun; yalnızca $c_3 = 0$ ise üçüncü nokta sonsuzdaki $[d_1 : d_2 : 0]$ noktasıdır
 6. değilse kiriş için $t_3 = -c_2/c_3 - 1$, teğet için $t_3 = -c_2/c_3$ olsun
 7. $P + t_3 d$ noktasını döndürün
@@ -129,7 +129,7 @@ func Third(f Cubic, P, Q Point) (Point, error) {
 }
 ```
 
-Testler, ilk eğri üzerinde $(3, 5)$ noktasındaki teğetin $(129/100, 383/1000)$ noktasını verdiğini ve resimdeki $(4, 9)$ noktasını kontrol eder. `Add`, `Third` ile $O * R$ işlemini bileştirir. $+$ işlemi, sıfırı $O$ olan değişmeli bir işlemdir. Bu işlem birleşmeli de olur; bu, Bölüm 2'nin teoremidir.
+Testler, ilk eğri üzerinde $(3, 5)$ noktasındaki teğetin $(129/100, 383/1000)$ noktasını verdiğini ve resimdeki $(4, 9)$ noktasını kontrol eder. `Add`, `Third` ile $O * R$ işlemini bileştirir. $+$ işlemi, sıfırı $O$ olan değişmeli bir işlemdir. Bu işlem birleşmelidir de; bu, Bölüm 2'nin teoremidir.
 
 ::: check chk:cubc-chord-tangent
 1. $y^2 = x^3 + 1$ üzerinde $(0, 1) * (2, 3)$ ve $(0, 1) + (2, 3)$ noktalarını bulun.

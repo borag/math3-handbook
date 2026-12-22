@@ -27,7 +27,7 @@ $n = 2$ için tanım $\phi_2 = 4xy^2 - \psi_3 = 4xf - \psi_3 = x^4 - 2ax^2 - 8bx
 ::: proposition prop:tors-division-recursion (Bölme polinomlarının özellikleri)
 $n \geq 1$ olsun.
 
-1. Tek $n$ için $\psi_n$ yalnızca $x$ cinsinden bir polinomdur ve baş terimi $n x^{(n^2 - 1)/2}$'dir. Çift $n$ için $\psi_n = y\,g_n(x)$ olur ve $g_n$'nin baş terimi $n x^{(n^2 - 4)/2}$'dir.
+1. Tek sayı olan $n$ için $\psi_n$ yalnızca $x$ cinsinden bir polinomdur ve baş terimi $n x^{(n^2 - 1)/2}$'dir. Çift $n$ için $\psi_n = y\,g_n(x)$ olur ve $g_n$'nin baş terimi $n x^{(n^2 - 4)/2}$'dir.
 2. $K$ karakteristiği 0 olan bir cisim ve $E : y^2 = x^3 + ax + b$, $K$ üzerinde bir eliptik eğri olsun. $n \geq 2$ için $E(\overline{K})$'nin bir $P \neq O$ noktası ancak ve ancak $\psi_n(P) = 0$ ise $E[n]$ içindedir.
 3. $K$ ve $E$ 2. maddedeki gibi olsun. $P \in E(K)$, $P \neq O$ ve $nP \neq O$ ise $x(nP) = \phi_n(P)/\psi_n(P)^2$ olur.
 :::
@@ -48,20 +48,20 @@ $y = 2y'$ yerine koyması kafes eğrisini $y'^2 = x^3 - \tfrac14 g_2x - \tfrac14
 Solda: kare simit üzerinde $0 \leq k, l \leq 2$ için $(k + l\mathrm{i})/3$ biçimindeki dokuz nokta, yani $E[3]$'ün görüntüsü. Sağda: $y^2 = x^3 - x$ için $\psi_3 = 3x^4 - 6x^2 - 1$ fonksiyonunun ve $f = x^3 - x$ fonksiyonunun (kesikli) grafikleri. $\psi_3$'ün iki gerçek kökünden yalnızca $x_0 \approx 1.468$ için $f(x_0) > 0$ olur ve bu kök, mertebesi 3 olan iki gerçek noktayı verir.
 :::
 
-Dereceler bu sayıma uyar. Tek $n$ için $E[n]$'nin $O$'dan farklı bir noktasında $y \neq 0$ olur, çünkü mertebesi tektir. Böylece $\psi_n$'nin $(n^2 - 1)/2$ kökünün her biri iki nokta verir ve $O$ ile birlikte $n^2$ eder. Çift $n$ için $g_n$'nin $(n^2 - 4)/2$ kökü $n^2 - 4$ nokta verir, mertebesi 2 olan üç nokta ve $O$ ile birlikte $n^2$ eder. Sayım köklerin farklı olmasını gerektirir ve bunu 2. madde ile $\#E[n] = n^2$ sağlar.
+Dereceler bu sayıma uyar. Tek sayı olan $n$ için $E[n]$'nin $O$'dan farklı bir noktasında $y \neq 0$ olur, çünkü mertebesi tek sayıdır. Böylece $\psi_n$'nin $(n^2 - 1)/2$ kökünün her biri iki nokta verir ve $O$ ile birlikte $n^2$ eder. Çift $n$ için $g_n$'nin $(n^2 - 4)/2$ kökü $n^2 - 4$ nokta verir, mertebesi 2 olan üç nokta ve $O$ ile birlikte $n^2$ eder. Sayım köklerin farklı olmasını gerektirir ve bunu 2. madde ile $\#E[n] = n^2$ sağlar.
 
 $y^2 = x^3 - x$ eğrisini alın (@fig:tors-division). $E[2]$ grubu $O$, $(0, 0)$ ve $(\pm 1, 0)$ noktalarıdır ve hepsi rasyoneldir. $\psi_3 = 3x^4 - 6x^2 - 1$ polinomunun kökleri $x^2 = 1 \pm 2/\sqrt{3}$ eşitliğini sağlar. Yalnızca $x_0 = \sqrt{1 + 2/\sqrt3}$ gerçek noktalar verir: yaklaşık $(1.468, \pm 1.302)$. Hiçbir kök rasyonel değildir, dolayısıyla $E(\mathbb{Q})[3] = \{O\}$'dur. $y^2 = x^3 + 1$ için önceki kısım mertebeleri 2 ve 3 olan $E(\mathbb{Q})[2]$ ile $E(\mathbb{Q})[3]$'ü buldu.
 
 ## Bölme polinomlarını hesaplamak
 
-Tek $n$ için $\psi_n = q_n$, çift $n$ için $\psi_n = y\,q_n$ yazın; $a$ ve $b$ tam sayı olunca $q_n \in \mathbb{Z}[x]$ olur. @eq:tors-recursion içinde çift indisli çarpanların sayısı (katlılıklarıyla sayılarak) çift ve sıfırdan farklı olan her çarpım $y^2$ ya da $y^4$ taşır ve bunlar $f$ ya da $f^2$ olur. Tek $m = 2k + 1$ için $f^2$ çarpanı, $k$ çiftse birinci çarpıma, $k$ tekse ikinci çarpıma düşer.
+Tek sayı olan $n$ için $\psi_n = q_n$, çift $n$ için $\psi_n = y\,q_n$ yazın; $a$ ve $b$ tam sayı olunca $q_n \in \mathbb{Z}[x]$ olur. @eq:tors-recursion içinde çift indisli çarpanların sayısı (katlılıklarıyla sayılarak) çift ve sıfırdan farklı olan her çarpım $y^2$ ya da $y^4$ taşır ve bunlar $f$ ya da $f^2$ olur. Tek sayı olan $m = 2k + 1$ için $f^2$ çarpanı, $k$ çiftse birinci çarpıma, $k$ tek sayıysa ikinci çarpıma düşer.
 
 ::: algorithm alg:tors-division (Tam sayılar üzerinde bölme polinomları)
 Girdi: $a$, $b$ tam sayıları ve $n \geq 4$.
 1. $f \gets x^3 + ax + b$; $q_0, \dots, q_4 \gets 0, 1, 2, \psi_3, \psi_4/y$
 2. $m = 5, \dots, n$ için: $k \gets \lfloor m/2 \rfloor$
-3. $m$ tek ve $k$ çift ise: $q_m \gets f^2 q_{k+2}q_k^3 - q_{k-1}q_{k+1}^3$
-4. $m$ tek ve $k$ tek ise: $q_m \gets q_{k+2}q_k^3 - f^2 q_{k-1}q_{k+1}^3$
+3. $m$ tek sayı, $k$ çift sayı ise: $q_m \gets f^2 q_{k+2}q_k^3 - q_{k-1}q_{k+1}^3$
+4. $m$ ve $k$ tek sayı ise: $q_m \gets q_{k+2}q_k^3 - f^2 q_{k-1}q_{k+1}^3$
 5. $m$ çift ise: $q_m \gets q_k(q_{k+2}q_{k-1}^2 - q_{k-2}q_{k+1}^2)/2$
 6. $q_0, \dots, q_n$ döndürün
 :::

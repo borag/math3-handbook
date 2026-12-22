@@ -10,10 +10,10 @@ Bu bölümde $q = p^k$, bir $p$ asalının kuvvetidir ve $E$, $\mathbb{F}_q$ üz
 
 ## Legendre sembolüyle sayım
 
-$p$ bir tek asal ve $a$ bir tam sayı olsun. Legendre sembolünü $\left(\frac{a}{p}\right)$ ile yazın (@def:qres-legendre). $p \mid a$ ise sembol $0$'dır. Değilse, $a$ mod $p$ bir kare ise $1$, kare değilse $-1$'dir. Sıfırdan farklı bir $a$ karesinin tam olarak iki karekökü vardır.
+$p$ tek sayı olan bir asal ve $a$ bir tam sayı olsun. Legendre sembolünü $\left(\frac{a}{p}\right)$ ile yazın (@def:qres-legendre). $p \mid a$ ise sembol $0$'dır. Değilse, $a$ mod $p$ bir kare ise $1$, kare değilse $-1$'dir. Sıfırdan farklı bir $a$ karesinin tam olarak iki karekökü vardır.
 
 ::: proposition prop:ecff-legendre-count (Legendre sembolüyle sayım)
-$p$ bir tek asal ve $E$, $\mathbb{F}_p$ üzerinde $[a_1, a_2, a_3, a_4, a_6]$ denklemiyle verilen bir eliptik eğri olsun. $f(x) = 4x^3 + b_2x^2 + 2b_4x + b_6$ olsun; burada $b_2, b_4, b_6$ değerleri @def:glaw-discriminant içindeki gibidir. O zaman
+$p$ tek sayı olan bir asal ve $E$, $\mathbb{F}_p$ üzerinde $[a_1, a_2, a_3, a_4, a_6]$ denklemiyle verilen bir eliptik eğri olsun. $f(x) = 4x^3 + b_2x^2 + 2b_4x + b_6$ olsun; burada $b_2, b_4, b_6$ değerleri @def:glaw-discriminant içindeki gibidir. O zaman
 $$ \#E(\mathbb{F}_p) = p + 1 + \sum_{x \in \mathbb{F}_p} \left(\frac{f(x)}{p}\right) . $$ {#eq:ecff-legendre-count}
 $y^2 = x^3 + ax + b$ için toplam, $\left(\frac{x^3 + ax + b}{p}\right)$ değerlerinin toplamıdır.
 :::
@@ -21,18 +21,18 @@ $y^2 = x^3 + ax + b$ için toplam, $\left(\frac{x^3 + ax + b}{p}\right)$ değerl
 ::: proof
 Denklemi 4 ile çarpın ve sol tarafı tam kareye tamamlayın. @def:glaw-discriminant içindeki $b_2 = a_1^2 + 4a_2$, $b_4 = 2a_4 + a_1a_3$ ve $b_6 = a_3^2 + 4a_6$ ile denklem şu olur:
 $$ (2y + a_1x + a_3)^2 = 4x^3 + b_2x^2 + 2b_4x + b_6 = f(x) . $$
-2 tersinir olduğu için, sabit bir $x$ için $y \mapsto 2y + a_1x + a_3$, $\mathbb{F}_p$'nin birebir örten bir dönüşümüdür. Dolayısıyla birinci koordinatı $x$ olan afin noktaların sayısı, $Y^2 = f(x)$ denkleminin $Y$ çözümlerinin sayısına eşittir. $f(x)$ sıfırdan farklı bir kare ise iki, $f(x) = 0$ ise bir, aksi hâlde hiç çözüm yoktur. Her durumda sayı $1 + \left(\frac{f(x)}{p}\right)$'dir. $x$'in $p$ değeri üzerinden toplayıp $O$'yu eklemek @eq:ecff-legendre-count eşitliğini verir. $y^2 = x^3 + ax + b$ için $f = 4(x^3 + ax + b)$ ve $\left(\frac{4}{p}\right) = 1$'dir (@prop:qres-multiplicative).
+2 tersinir olduğu için, sabit tutulan her $x$ için $y \mapsto 2y + a_1x + a_3$, $\mathbb{F}_p$'nin birebir örten bir dönüşümüdür. Dolayısıyla birinci koordinatı $x$ olan afin noktaların sayısı, $Y^2 = f(x)$ denkleminin $Y$ çözümlerinin sayısına eşittir. $f(x)$ sıfırdan farklı bir kare ise iki, $f(x) = 0$ ise bir, aksi hâlde hiç çözüm yoktur. Her durumda sayı $1 + \left(\frac{f(x)}{p}\right)$'dir. $x$'in $p$ değeri üzerinden toplayıp $O$'yu eklemek @eq:ecff-legendre-count eşitliğini verir. $y^2 = x^3 + ax + b$ için $f = 4(x^3 + ax + b)$ ve $\left(\frac{4}{p}\right) = 1$'dir (@prop:qres-multiplicative).
 :::
 
 $\mathbb{F}_5$ üzerinde $y^2 = x^3 + x + 1$ için, $x^3 + x + 1$ ifadesinin $x = 0, 1, 2, 3, 4$ noktalarındaki değerleri @ex:glaw-f5-points içindeki gibi $1, 3, 1, 1, 4$'tür. 5 modunda kareler $1$ ve $4$'tür, bu yüzden semboller $1, -1, 1, 1, 1$ olur. Toplam 3'tür ve $\#E(\mathbb{F}_5) = 6 + 3 = 9$ bulunur.
 
 $\left(\frac{f(x)}{p}\right)$ sembolü kabaca rastgele bir işaret gibi davranır. Bu yüzden toplam $p$'ye göre küçük olmalı ve $\#E(\mathbb{F}_p)$ sayısı $p + 1$'e yakın olmalıdır. Bölümün geri kalanı bu hatayı ölçer.
 
-$\mathbb{F}_q$ üzerindeki bir $E$ eliptik eğrisi için hata $a = q + 1 - \#E(\mathbb{F}_q)$'dur. Katsayıları tam sayı olan bir eğri ve iyi indirgemeli (@def:tors-good-reduction) bir $p$ asalı için $a_p = p + 1 - \#\tilde{E}(\mathbb{F}_p)$ yazarız. @eq:ecff-legendre-count gereğince tek $p$ için $a_p = -\sum_x \left(\frac{f(x)}{p}\right)$ olur. @sec:ecff-frobenius kısmı $a$'ya uygun adını, yani Frobenius izini verir.
+$\mathbb{F}_q$ üzerindeki bir $E$ eliptik eğrisi için hata $a = q + 1 - \#E(\mathbb{F}_q)$'dur. Katsayıları tam sayı olan bir eğri ve iyi indirgemeli (@def:tors-good-reduction) bir $p$ asalı için $a_p = p + 1 - \#\tilde{E}(\mathbb{F}_p)$ yazarız. @eq:ecff-legendre-count gereğince tek sayı olan $p$ için $a_p = -\sum_x \left(\frac{f(x)}{p}\right)$ olur. @sec:ecff-frobenius kısmı $a$'ya uygun adını, yani Frobenius izini verir.
 
 ## İki tablo
 
-$y^2 = x^3 - x$ ve $y^2 = x^3 + 1$ eğrilerini alın. Diskriminantları $64$ ve $-432$'dir. Bu yüzden birincisi tek $p$ için, ikincisi $p \ge 5$ için $\mathbb{F}_p$ üzerinde bir eliptik eğridir. Tablo, $p \le 23$ için $\#E(\mathbb{F}_p)$ ve $a_p$ değerlerini listeler.
+$y^2 = x^3 - x$ ve $y^2 = x^3 + 1$ eğrilerini alın. Diskriminantları $64$ ve $-432$'dir. Bu yüzden birincisi tek sayı olan $p$ için, ikincisi $p \ge 5$ için $\mathbb{F}_p$ üzerinde bir eliptik eğridir. Tablo, $p \le 23$ için $\#E(\mathbb{F}_p)$ ve $a_p$ değerlerini listeler.
 
 | $p$ | 3 | 5 | 7 | 11 | 13 | 17 | 19 | 23 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -48,7 +48,7 @@ Bu değerler, $\mathbb{Q}$ üzerindeki eğrilerin indirgemelerinin nokta sayıla
 ## Algoritma
 
 ::: algorithm alg:ecff-count (Legendre sembolüyle nokta sayımı)
-Girdi: bir tek $p$ asalı ve $a_1, a_2, a_3, a_4, a_6$ tam sayıları.
+Girdi: tek sayı olan bir $p$ asalı ve $a_1, a_2, a_3, a_4, a_6$ tam sayıları.
 1. $b_2$, $b_4$, $b_6$ değerlerini ve $f(x) = 4x^3 + b_2x^2 + 2b_4x + b_6$ polinomunun katsayılarını mod $p$ hesaplayın
 2. $n \gets p + 1$
 3. $x = 0, 1, \dots, p - 1$ için:
