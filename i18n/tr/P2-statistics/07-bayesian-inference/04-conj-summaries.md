@@ -1,7 +1,7 @@
 ---
 title: "Sonsal dağılımın özetleri"
 source: content/P2-statistics/07-bayesian-inference/04-conj-summaries.md
-source_hash: "acd1770a"
+source_hash: "3f479088"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Minh'in $\operatorname{Beta}(16, 8)$ sonsal dağılımı için ortalama $0.667$,
 $0 < \alpha < 1$ olsun. Bir $C(x) \subseteq \Theta$ kümesi $P(\theta \in C(x) \mid x) = \int_{C(x)} \pi(\theta \mid x) \, d\theta \ge 1 - \alpha$ koşulunu sağlıyorsa bu kümeye $1 - \alpha$ **inanılır aralık** (credible interval) ya da inanılır küme denir. Sonsal kantil fonksiyonu $Q(\cdot \mid x)$ olan gerçek değerli bir parametre için eşit kuyruklu aralık $[Q(\frac\alpha2 \mid x), Q(1 - \frac\alpha2 \mid x)]$ aralığıdır.
 :::
 
+::: lean def:conj-credible
+:::
+
 Eşit kuyruklu aralık, her kuyruğa $\frac\alpha2$ olasılığı koyar. Beta ve gama sonsal dağılımları için kantiller, Bölüm 2'deki `dist` paketinde olduğu gibi, eksik beta ve gama fonksiyonlarından gelir.
 
 ::: example ex:conj-equal-tailed (Eşit kuyruklu aralıklar)
@@ -28,6 +31,9 @@ Sonsal dağılım çarpık olduğunda eşit kuyruklu aralık en kısa aralık de
 
 ::: definition def:conj-hpd (En yüksek sonsal yoğunluk kümesi)
 $c$, $P(\theta \in C \mid x) \ge 1 - \alpha$ koşulunu sağlayan en büyük sayı olmak üzere, $C = \{\theta : \pi(\theta \mid x) \ge c\}$ kümesine $1 - \alpha$ **en yüksek sonsal yoğunluk aralığı** (highest posterior density interval) ya da HPD kümesi denir.
+:::
+
+::: lean def:conj-hpd
 :::
 
 Bir HPD kümesinin içindeki her noktanın sonsal yoğunluğu, dışındaki her noktanın sonsal yoğunluğundan yüksektir. Sürekli bir sonsal dağılım için HPD kümesi, olasılığı $1 - \alpha$ olan kümeler arasında en küçük uzunluğa sahiptir (@exr:conj-compute-hpd). Yoğunluğun tek tepesi varsa HPD kümesi, $\pi(l \mid x) = \pi(u \mid x)$ olan bir $[l, u]$ aralığıdır. Bulmak için olasılığı $1 - \alpha$ olan aralıklar arasında en kısa olanı arayın.

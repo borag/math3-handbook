@@ -1,7 +1,7 @@
 ---
 title: Doğal sınırlar
 source: content/N5-complex-analysis/12-gamma-zeta/03-gz-natural-boundary.md
-source_hash: "18a4c2fa"
+source_hash: "5171e9e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $f(z) = \sum a_n (z - c)^n$ serisinin yakınsaklık yarıçapı $R$ olsun, $0 < 
 
 ::: definition def:gz-natural-boundary (Doğal sınır)
 Çemberin her noktası $f$'nin tekil noktasıysa, $|z - c| = R$ çemberine $f$ serisinin **doğal sınır**ı (natural boundary) denir. Daha genel olarak, $f$ bir $U$ bölgesi üzerinde holomorf olsun. Hiçbir sınır noktası için, merkezi bu nokta olan bir $E$ diski ve $E$ üzerinde holomorf olup $E \cap U$ kümesinin bir bileşeninde $f$ ile uyuşan bir $g$ fonksiyonu yoksa, $U$'nun sınırı $f$'nin doğal sınırıdır.
+:::
+
+::: lean def:gz-natural-boundary
 :::
 
 Çember doğal sınırsa, $(f, D)$ elemanının bir yol boyunca hiçbir devamı kapalı diskin dışına çıkamaz. Yani seri fonksiyonun tamamını zaten verir.

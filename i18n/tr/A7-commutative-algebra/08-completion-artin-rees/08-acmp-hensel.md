@@ -1,7 +1,7 @@
 ---
 title: "Kökleri kaldırmak"
 source: content/A7-commutative-algebra/08-completion-artin-rees/08-acmp-hensel.md
-source_hash: "6d286af4"
+source_hash: "cbb6a8e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ f(a_{n+1}) = f(a_n) + f'(a_n)h + gh^2 = gh^2 \in \mathfrak{m}^{2^{n+1}} . $$
 $a_{n+1} - a_n \in \mathfrak{m}^{2^n}$ ve $A$ tam olduğundan her $n$ için $b \equiv a_n \pmod{\mathfrak{m}^{2^n}}$ olan bir $b \in A$ vardır. O zaman her $n$ için $f(b) \equiv f(a_n) \equiv 0 \pmod{\mathfrak{m}^{2^n}}$, dolayısıyla $f(b) \in \bigcap \mathfrak{m}^n = 0$ olur.
 
 Biriciklik için $b \equiv b' \equiv a \pmod{\mathfrak{m}}$ ile $f(b) = f(b') = 0$ olsun ve $h = b' - b \in \mathfrak{m}$ koyun. @eq:acmp-taylor gereğince $0 = h(f'(b) + gh)$ olur. İkinci çarpan $\mathfrak{m}$ içinde değildir, dolayısıyla tersinirdir ve $h = 0$ olur.
+:::
+
+::: lean prop:acmp-hensel
 :::
 
 Burada $\mathfrak{m}$ modülünde $a$, $f$'nin kalan sınıfı cismi üzerindeki basit bir köküdür. Birçok kitap lemmayı monik $f$ için ifade eder, ama ispat bunu kullanmaz. $\mathbb{Z}_p$ için bu, Hensel'in klasik lemmasıdır. $f'(a) \notin \mathfrak{m}$ koşulu önemlidir: $x^2 - 5$'in $5$ modülünde $0$ kökü vardır, $\mathbb{Z}_5$ içinde ise kökü yoktur. Lemma, bir halka ile tamlaması arasındaki bir farkı da gösterir. $\mathbb{Z}_{(5)}$ içinde $x^2 + 1$ polinomunun $5$ modülünde $2$ basit kökü vardır, ama kökü yoktur.

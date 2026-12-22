@@ -1,7 +1,7 @@
 ---
 title: "Green özdeşlikleri ve Green fonksiyonu"
 source: content/N9-partial-differential-equations/04-green-poisson/02-pgn-representation.md
-source_hash: "bb08da00"
+source_hash: "0c5f95bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Bir boyutta ikinci özdeşlik $\int_a^b (v u'' - u v'') \, dx = [v u' - u v']_a^
 
 İkinci özdeşlikte $v(y) = \Phi(y - x)$ koyuyoruz. Bu $v$, $y = x$ dışında harmoniktir. Bu yüzden, @fig:pgn-excised içindeki gibi, $x$ çevresindeki küçük bir yuvarı çıkarırız. Yuvarın sınırı $u(x)$ değerini verir.
 
-::: theorem thm:pgn-representation (Temsil formülü)
+::: theorem thm:pgn-representation (Temsil formülü) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 $U$, $\mathbb{R}^n$'de sınırı pürüzsüz olan sınırlı bir açık küme olsun ve $u$, $\bar U$'yu içeren bir açık küme üzerinde $C^2$ sınıfından olsun. O zaman her $x \in U$ için şu geçerlidir:
 $$ u(x) = \int_U \Phi(y - x) \big( {-\Delta u}(y) \big) \, dy + \int_{\partial U} \Big( \Phi(y - x) \, \partial_\nu u(y) - u(y) \, \partial_\nu \Phi(y - x) \Big) \, dS(y) . $$ {#eq:pgn-representation}
 Burada $\partial_\nu \Phi(y - x)$, $y$'ye göre normal türevdir.
@@ -70,7 +70,7 @@ $$ u(x) = \int_U G(x, y) f(y) \, dy - \int_{\partial U} g(y) \, \partial_\nu G(x
 
 Bu formül, $\bar U$ çevresindeki bir açık küme üzerinde $C^2$ sınıfından olan bir $u$ çözümü varsa $u$'nun ne olması gerektiğini söyler. Bir çözümün var olduğunu ispatlamaz. Bir yuvar ve $f = 0$ için, ikinci integralin her sürekli $g$ için bir çözüm olduğunu ispatlayacağız.
 
-::: proposition prop:pgn-symmetry (Green fonksiyonunun özellikleri)
+::: proposition prop:pgn-symmetry (Green fonksiyonunun özellikleri) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 $U$, bir $G$ Green fonksiyonu olan sınırlı bir açık küme olsun.
 
 1. $U$'nun yalnızca bir Green fonksiyonu vardır.

@@ -1,7 +1,7 @@
 ---
 title: "Cauchy problemi"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/05-phj-hamilton.md
-source_hash: "dbf38315"
+source_hash: "0094b8fb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $z'$ için $p_t = -H$'yi kullandık. İlk ikisi, $x$ konumları ve $p$ momentuml
 $$ x = X(\xi, t) = \xi + tDH(\nabla g(\xi)) , \qquad u = g(\xi) + t \big( p \cdot DH(p) - H(p) \big) . $$ {#eq:phj-lines}
 Demek ki karakteristikler doğrulardır. Eğimi değiştirmeden taşırlar, değer ise sabit bir hızla değişir.
 
-::: proposition prop:phj-smooth (Pürüzsüz çözüm)
+::: proposition prop:phj-smooth (Pürüzsüz çözüm) {lean="none: needs the method of characteristics for the Hamilton-Jacobi equation, which Mathlib does not have"}
 $H, g \in C^2(\mathbb{R}^n)$ ve $V = DH \circ \nabla g$ olsun ve $M > 0$ olmak üzere bütün $\xi \in \mathbb{R}^n$ için $\lVert DV(\xi) \rVert \le M$ olduğunu varsayın. O zaman @eq:phj-cauchy probleminin $\mathbb{R}^n \times [0, \frac1M)$ üzerinde $C^2$ sınıfından tek bir çözümü vardır. Bu çözüm @eq:phj-lines ile verilir.
 :::
 

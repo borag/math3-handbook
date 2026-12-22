@@ -1,7 +1,7 @@
 ---
 title: "Dual grup"
 source: content/N8-fourier-analysis/10-pontryagin-duality/03-pont-dual.md
-source_hash: "c2f727d0"
+source_hash: "686a63fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $K = [-1, 1]$ ve $\varepsilon = \frac12$ için $\mathbb{R}$'nin aşikâr karakte
 
 ## Doğrunun, çemberin ve tam sayıların dualleri
 
-::: theorem thm:pont-dual-examples (Dört dual)
+::: theorem thm:pont-dual-examples (Dört dual) {lean="none: Mathlib has no identification of the duals of R, Z, the circle and Z/n as topological groups"}
 1. $\mathbb{R}$'nin karakterleri, $\xi \in \mathbb{R}$ olmak üzere $\chi_\xi(x) = e^{2\pi i x\xi}$'lerdir ve $\xi \mapsto \chi_\xi$, topolojik grupların bir $\mathbb{R} \cong \hat{\mathbb{R}}$ izomorfizmasıdır.
 2. $\mathbb{T}$'nin karakterleri, $n \in \mathbb{Z}$ olmak üzere $e_n(\theta) = e^{in\theta}$'lardır ve $n \mapsto e_n$, topolojik grupların bir $\mathbb{Z} \cong \hat{\mathbb{T}}$ izomorfizmasıdır.
 3. $\mathbb{Z}$'nin karakterleri, $\theta \in \mathbb{T}$ olmak üzere $n \mapsto e^{in\theta}$'lardır ve bu, topolojik grupların bir $\mathbb{T} \cong \hat{\mathbb{Z}}$ izomorfizmasını verir.
@@ -57,7 +57,7 @@ Dört grup ve dualleri. Bir ok, bir gruptan onun dualine gider. Kompakt gruplar 
 
 N7, $\ell^1(\mathbb{Z})$ için, Banach cebirinin karakterlerinin çemberin noktaları olduğunu buldu (@prop:gelf-l1-characters). Çember orada $\mathbb{Z}$'nin duali olarak bulunur ve aynı şey her $G$ için geçerlidir. $L^1(G)$ üzerinde $\varphi(f * g) = \varphi(f) \varphi(g)$ olan bir $\varphi \ne 0$ doğrusal fonksiyoneline $L^1(G)$ [[banach-algebra-character|cebirinin karakteri]] deriz. N7 burada bir birim bulunduğunu varsayar. Bizde yalnızca ayrık $G$ için bir birim vardır, dolayısıyla gerekeni doğrudan ispatlarız.
 
-::: proposition prop:pont-gelfand ($G$'nin ve $L^1(G)$'nin karakterleri)
+::: proposition prop:pont-gelfand ($G$'nin ve $L^1(G)$'nin karakterleri) {lean="none: Mathlib has no characters of the algebra L1 of a group and no Gelfand transform for it"}
 1. $\chi \in \hat G$ için $\varphi_\chi(f) = \int_G f(x) \overline{\chi(x)} \, dx$ dönüşümü $L^1(G)$ cebirinin bir karakteridir. $L^1(G)$'nin her karakteri, tek bir $\chi \in \hat G$ için $\varphi_\chi$'dir.
 2. $\hat G$'nin kompakt-açık topolojisi, $\varphi_\chi$ fonksiyonellerinin zayıf-yıldız topolojisidir.
 3. $\hat G$ duali bir LCA grubudur.

@@ -1,7 +1,7 @@
 ---
 title: "Kompakt öz-eşlenik bir operatörün fonksiyonları"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/04-cst-functions.md
-source_hash: "e3b0a680"
+source_hash: "e44dd207"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Demek ki Schmidt açılımı @prop:fred-finite-rank-limit önermesinin ikinci bi
 
 $V f(x) = \int_0^x f$ Volterra operatörünün özdeğeri yoktur (@ex:sptr-volterra-no-eigenvalue), ama tekil değerleri açık olarak bulunur. @ex:sptr-volterra-adjoint gereğince $V^* g(x) = \int_x^1 g$'dir.
 
-::: proposition prop:cst-volterra-norm ($V$ operatörünün tekil değerleri)
+::: proposition prop:cst-volterra-norm ($V$ operatörünün tekil değerleri) {lean="none: Mathlib does not have the complete system of cosines with half-integer frequencies on an interval"}
 $V^* V$ operatörü, $L^2[0, 1]$ üzerinde çekirdeği $1 - \max(x, y)$ olan integral operatörüdür. Özdeğerleri $n \ge 1$ için $1/((n - \frac12)^2 \pi^2)$, özfonksiyonları $\sqrt2 \cos((n - \frac12) \pi x)$'tir ve bunlar $L^2[0, 1]$'in bir tam ortonormal sistemini oluşturur. Demek ki şunlar geçerlidir:
 $$ s_n(V) = \frac{1}{(n - \frac12) \pi} , \qquad \lVert V \rVert = s_1(V) = \frac{2}{\pi} . $$
 :::

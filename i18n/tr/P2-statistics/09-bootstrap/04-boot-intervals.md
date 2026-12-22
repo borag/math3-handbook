@@ -1,7 +1,7 @@
 ---
 title: Bootstrap aralıkları
 source: content/P2-statistics/09-bootstrap/04-boot-intervals.md
-source_hash: "77831bfd"
+source_hash: "e321bc11"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Normal aralık yalnızca standart hatayı kullanır: $\hat\theta \pm z_{\alpha/2
 $1 - \alpha$ düzeyinde **bootstrap yüzdelik aralığı** (bootstrap percentile interval) $\big[ q_{\alpha/2}^*, \; q_{1 - \alpha/2}^* \big]$ aralığıdır.
 :::
 
+::: lean def:boot-percentile
+:::
+
 Yüzdelik aralığı cevabı histogramdan okur. Temel aralık ise hatadan yola çıkar. Bootstrap, $\hat\theta - \theta$ farkının dağılımına $\hat\theta^* - \hat\theta$ farkının dağılımıyla yaklaşır; bu dağılımın kantilleri $q_p^* - \hat\theta$'dır. O zaman şu geçerlidir:
 $$ P\big( q_{\alpha/2}^* - \hat\theta \le \hat\theta - \theta \le q_{1-\alpha/2}^* - \hat\theta \big) \approx 1 - \alpha , $$
 Bunu $\theta$ için çözmek temel aralığı verir: $\big[ 2\hat\theta - q_{1-\alpha/2}^*, \; 2\hat\theta - q_{\alpha/2}^* \big]$. Bu, yüzdelik aralığının $\hat\theta$ etrafında yansıtılmış hâlidir. Bootstrap dağılımının sağ kuyruğu uzunsa temel aralığın sol kolu uzun olur.
@@ -28,6 +31,9 @@ Dördüncü tarif, Student'in normal ortalama için yaptığı gibi, studentlaş
 $\widehat{\operatorname{se}}$ veriden hesaplanan bir standart hata olsun, $\widehat{\operatorname{se}}_b^*$ da aynı formülün $b$ numaralı yeniden örneklemde aldığı değer olsun. $t_p^*$ şu değerlerin $p$ mertebeli örneklem kantili olsun:
 $$ Z_b^* = \frac{\hat\theta_b^* - \hat\theta}{\widehat{\operatorname{se}}_b^*} , \qquad b = 1, \dots, B . $$
 $1 - \alpha$ düzeyinde **bootstrap-t aralığı** (bootstrap-t interval) $\big[ \hat\theta - t_{1-\alpha/2}^* \, \widehat{\operatorname{se}}, \; \hat\theta - t_{\alpha/2}^* \, \widehat{\operatorname{se}} \big]$ aralığıdır.
+:::
+
+::: lean def:boot-bootstrap-t
 :::
 
 Ortalama için $Z^*$, [[studentized-mean|studentlaştırılmış ortalamanın]] bootstrap kopyasıdır (@cor:sdist-studentized-mean). Bootstrap-t aralığı, Student t dağılımının kantillerinin yerine veriden hesaplanan kantilleri koyar.
@@ -94,6 +100,9 @@ $m$ kesin artan bir fonksiyon olsun ve $\varphi = m(\theta)$ değeri $m(\hat\the
 
 ::: proof
 $m$ kesin artan olduğundan $\hat\theta_a^* < \hat\theta_b^*$ eşitsizliği ancak ve ancak $m(\hat\theta_a^*) < m(\hat\theta_b^*)$ ise sağlanır. Bu yüzden $m(\hat\theta_b^*)$ değerlerini sıralamak onları $\hat\theta_b^*$ sırasına koyar ve yeni sıradaki $k$ numaralı değer, eski sıradaki $k$ numaralı değerin $m$ altındaki görüntüsüdür. $k = \lceil \frac\alpha2 B \rceil$ ve $k = \lceil (1 - \frac\alpha2) B \rceil$ alın.
+:::
+
+::: lean prop:boot-percentile-invariance
 :::
 
 Normal ve temel aralıklar bu özelliğe sahip değildir, çünkü $m$ afin değilse $m(2\hat\theta - q) \ne 2m(\hat\theta) - m(q)$ olur. Bootstrap-t aralığında da bu özellik yoktur [@efron2016, Kısım 11.2]. Bu özellik, yüzdelik aralığının ne zaman işlediğini açıklar. Artan bir $m$ fonksiyonunun hem $m(\hat\theta) - m(\theta)$ farkını hem de onun bootstrap kopyası $m(\hat\theta^*) - m(\hat\theta)$ farkını ortalaması 0 olan, aynı varyanslı normal değişkenler yaptığını varsayın. O zaman $m(\theta)$ için yüzdelik aralığı doğrudur ve onun $\theta$ üzerindeki görüntüsü de doğrudur. $m$'yi bilmemiz gerekmez.

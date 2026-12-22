@@ -1,7 +1,7 @@
 ---
 title: "Dört fonksiyon teoremi"
 source: content/D4-probabilistic-method/08-correlation-inequalities/03-corr-four-functions.md
-source_hash: "38cc2576"
+source_hash: "2c37be5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \gamma_0 \delta_0 + \gamma_1 \delta_1 + \gamma_1 \delta_0 + \gamma_0 \delta_1
 $c \le x$ ve $d \le x$ olduğundan $x + cd/x - c - d = (x - c)(x - d)/x \ge 0$'dır. Demek ki sağ taraf en az $a + b + c + d$'dir.
 :::
 
+::: lean lem:corr-four-one
+:::
+
 Ahlswede ve Daykin'in, Ahlswede-Daykin eşitsizliği de denen **dört fonksiyon teoremi** (four functions theorem), her küme çiftindeki bir eşitsizliği her aile çifti için bir eşitsizliğe dönüştürür.
 
 ::: theorem thm:corr-four-functions (Dört fonksiyon teoremi)
@@ -47,6 +50,9 @@ Demek ki $\alpha(\mathcal{P}([n])) \, \beta(\mathcal{P}([n])) \le \gamma(\mathca
 $S, T \subseteq [n - 1]$ sabitleyin ve $S \cup \{n\}$ yerine $S + n$ yazın. @lem:corr-four-one lemmasını, $\alpha_0, \alpha_1$, $\alpha$'nın $S$ ve $S + n$'deki değerleri, $\beta_0, \beta_1$ de $\beta$'nın $T$ ve $T + n$'deki değerleri olmak üzere uygulayın. $\gamma_0, \gamma_1$ olarak $\gamma$'nın $S \cup T$ ve $S \cup T + n$'deki, $\delta_0, \delta_1$ olarak $\delta$'nın $S \cap T$ ve $S \cap T + n$'deki değerlerini alın. Lemmanın dört varsayımı, $(S, T)$, $(S, T + n)$, $(S + n, T)$ ve $(S + n, T + n)$ çiftleri için @eq:corr-four-hyp eşitsizliğidir. Örneğin $n \notin S$ olduğundan $S \cup (T + n) = S \cup T + n$ ve $S \cap (T + n) = S \cap T$'dir. Lemma $\alpha^*(S) \, \beta^*(T) \le \gamma^*(S \cup T) \, \delta^*(S \cap T)$ verir.
 :::
 
+::: lean thm:corr-four-functions
+:::
+
 @fig:corr-four-functions varsayımı elle kontrol ediyor. Burada $f$ ve $g$ artan olduğundan $\alpha(S) \beta(T) = f(S) g(T) \le f(S \cup T) \, g(S \cup T)$'dir. $16$'ya bölününce sonuç, düzgün ölçü altında $\mathbb{E}[f] \, \mathbb{E}[g] = 4 \le 4.5 = \mathbb{E}[fg]$ biçimini alır. @sec:corr-fkg kısmı bu örneği bir ispata dönüştürür.
 
 ::: figure fig:corr-four-functions {fig=d4-corr-four-functions width=1}
@@ -63,6 +69,9 @@ $$ \varphi(S) \, \varphi(T) \le \varphi(S \cup T) \, \varphi(S \cap T) \qquad \t
 $\mathcal{P}([n])$ üzerindeki bir ölçü, log-süpermodüler bir fonksiyon olduğunda log-süpermodülerdir.
 :::
 
+::: lean def:corr-log-supermodular
+:::
+
 $\varphi > 0$ olduğunda koşul, $\log \varphi(S \cup T) + \log \varphi(S \cap T) \ge \log \varphi(S) + \log \varphi(T)$ olduğunu, yani $\log \varphi$'nin *süpermodüler* olduğunu söyler. $S \subseteq T$ ise @eq:corr-lsm bir eşitliktir, dolayısıyla koşul yalnızca karşılaştırılamayan kümeler için bir şey söyler.
 
 Her çarpım ölçüsü, @eq:corr-lsm eşitsizliğinde eşitlikle, log-süpermodülerdir. $\varphi = \mu_p$ için bir $i$ noktası @eq:corr-lsm eşitsizliğinin iki tarafına aynı çarpanı verir. Çarpan, $i \in S \cap T$ ise $p_i^2$, $i$ noktası $S, T$'nin tam olarak birindeyse $p_i (1 - p_i)$, $i$ hiçbirinde değilse $(1 - p_i)^2$'dir. Pozitif ölçüler için karşıtı da doğrudur (@exr:corr-product-lsm). $\varphi(\{1\}) \, \varphi(\{2\}) > \varphi([2]) \, \varphi(\emptyset)$ olan bir fonksiyon log-süpermodüler değildir; büyüklüğü $1$ olan kümelerin ailesinin göstergesi böyledir.
@@ -76,6 +85,9 @@ $$ |\mathcal{A}| \, |\mathcal{B}| \le |\mathcal{A} \vee \mathcal{B}| \, |\mathca
 
 ::: proof
 $\varphi = 1$ fonksiyonu, $\alpha = \beta = \gamma = \delta = \varphi$ ile @eq:corr-four-hyp eşitsizliğini sağlar ve $\varphi(\mathcal{A}) = |\mathcal{A}|$'dır. @thm:corr-four-functions teoremini uygulayın.
+:::
+
+::: lean cor:corr-daykin
 :::
 
 @fig:corr-daykin bir örnek gösteriyor. İki aşağı küme için @cor:corr-daykin, @exr:corr-daykin-downsets alıştırmasının gösterdiği gibi, Kleitman'ın @eq:corr-kleitman biçimini yeniden verir.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/11-coefficient-asymptotics/exercises.md
-source_hash: "ccb251d9"
+source_hash: "0651c2bc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Her fonksiyonun baskın tekilliklerini ve katsayılarının asimptotik biçimini
 
 ::: exercise exr:acf-no-short-cycles {level=2}
 1. $[n]$ kümesinin, uzunluğu 1 ya da 2 olan hiçbir devri bulunmayan permütasyonlarının üstel üreteç fonksiyonunun $e^{-z - z^2/2}/(1 - z)$ olduğunu gösterin.
-2. Büyük $n$ için bu permütasyonların sayısının $n! \, e^{-3/2}$ değerine en yakın tam sayı olduğunu gösterin ve @thm:acf-meromorphic içindeki hata terimini bulun.
+2. Bu permütasyonların sayısı $a_n$ olsun. Her $r > 1$ için $a_n / n! = e^{-3/2} + O(r^{-n})$ olduğunu, dolayısıyla $a_n \sim n! \, e^{-3/2}$ olduğunu gösterin. $a_n$, @prop:acf-derangements önermesindeki düzensiz permütasyonlarda olduğu gibi, $n! \, e^{-3/2}$ değerine en yakın tam sayı mıdır? $n = 5$ ve $n = 10$ için deneyin.
 3. Sonucu, uzunluğu en çok $m$ olan hiçbir devri bulunmayan permütasyonlara genelleyin.
 :::
 

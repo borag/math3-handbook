@@ -1,7 +1,7 @@
 ---
 title: "Eikonal denklemi"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/04-phj-eikonal.md
-source_hash: "307236e7"
+source_hash: "9b3b0dea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Eğri üzerindeki eğim @eq:phj-admissible gereğince eğriye normaldir ve uzunl
 $$ X(y, s) = \gamma(y) + s\nu(y) , \qquad Z = s , \qquad P = \nu(y) . $$ {#eq:phj-normals}
 Demek ki karakteristikler eğrinin düz normalleridir ve $s$ değeri normal boyunca uzunluktur.
 
-::: proposition prop:phj-eikonal (Bir eğriye uzaklık ve ilk odak noktası)
+::: proposition prop:phj-eikonal (Bir eğriye uzaklık ve ilk odak noktası) {lean="none: Mathlib has no distance to a curve with the first focal point and no smoothness of the distance function"}
 $\gamma$, $\nu$ ve $\kappa$ yukarıdaki gibi olsun.
 
 1. Her $y_0 \in I$ için bir $V_0 \ni y_0$ aralığı ve bir $N \supseteq \gamma(V_0)$ açık kümesi vardır ki $N$ üzerinde $|\nabla u| = 1$'in, $\gamma(V_0)$ üzerinde $u = 0$ ve $\nabla u(\gamma(y_0)) = \nu(y_0)$ olan tek bir $C^2$ $u$ çözümü vardır. Bu çözüm $u(\gamma(y) + s\nu(y)) = s$ ile verilir.

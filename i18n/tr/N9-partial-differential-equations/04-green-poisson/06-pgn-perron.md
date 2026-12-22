@@ -1,7 +1,7 @@
 ---
 title: "Perron yöntemi"
 source: content/N9-partial-differential-equations/04-green-poisson/06-pgn-perron.md
-source_hash: "c0f0a7b3"
+source_hash: "faae3075"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $M$ sabitiyle karşılaştırma gereğince her $v \in S_g$ için $v \le M$'dir. 
 
 İspatı ailenin üç özelliği yürütür. $v_1, v_2 \in S_g$ ise $\max(v_1, v_2) \in S_g$'dir. $v \in S_g$ ve $\bar B \subset U$ bir kapalı yuvarsa $v$'nin $B$ üzerindeki $V$ yükseltmesi $S_g$'ye aittir ve $v \le V$'dir. Yükseltme @thm:pgn-dirichlet-ball gereğince vardır ve $v$'yi $\partial U$ üzerinde değiştirmez. Son olarak, harmonik fonksiyonlardan oluşan, bir üst sınırı olan artan bir dizinin harmonik bir limiti vardır (@cor:plp-harnack-principle).
 
-::: theorem thm:pgn-perron (Perron çözümü harmoniktir)
+::: theorem thm:pgn-perron (Perron çözümü harmoniktir) {lean="none: needs the Harnack principle and the harmonic lift on balls of R^n, which Mathlib does not have"}
 $U$ sınırlı bir açık küme olsun ve $g$, $\partial U$ üzerinde sürekli olsun. O zaman $u_g$, $U$ üzerinde harmoniktir. $U$ ve $g$ için Dirichlet probleminin bir çözümü varsa $u_g$, $U$ üzerinde bu çözümdür.
 :::
 
@@ -54,7 +54,7 @@ $U$ sınırlı bir açık küme ve $x_0 \in \partial U$ olsun. $\partial U$ üze
 
 Düzenlilik için bir test, tek bir karşılaştırma fonksiyonu kullanır. $x_0$'da bir *engel*, $\bar U$ üzerinde sürekli ve $U$ üzerinde üst harmonik olan, $\beta(x_0) = 0$ ve $\bar U \setminus \{x_0\}$ üzerinde $\beta > 0$ koşullarını sağlayan bir $\beta$ fonksiyonudur.
 
-::: lemma lem:pgn-barrier (Engeller)
+::: lemma lem:pgn-barrier (Engeller) {lean="none: needs the Perron method and the maximum principle for subharmonic functions on R^n, which Mathlib does not have"}
 $U$ sınırlı bir açık küme ve $x_0 \in \partial U$ olsun.
 
 1. $x_0$'da bir engel varsa $x_0$ düzenlidir.
@@ -75,7 +75,7 @@ $B(a, R) \cap U = \emptyset$ ve $|x_0 - a| = R$ olan bir $B(a, R)$ açık yuvar�
 (a) $x_0$'da bir dış yuvarı olan bir bölge. Küçük yuvar bölgenin kapanışıyla yalnızca $x_0$'da kesişir. (b) $\mathbb{R}^3$'te $\beta(x) = \frac{1}{R} - \frac{1}{|x - a|}$ engeli, $R = 1$ için, $a$'dan çıkıp $x_0$'dan geçen doğru üzerinde.
 :::
 
-::: theorem thm:pgn-regular (Sınırlı bir küme üzerinde Dirichlet problemi)
+::: theorem thm:pgn-regular (Sınırlı bir küme üzerinde Dirichlet problemi) {lean="none: needs the Perron method with barriers, which Mathlib does not have"}
 $U$, $n \ge 2$ olmak üzere $\mathbb{R}^n$'de sınırlı bir açık küme olsun.
 
 1. $U$'nun $x_0 \in \partial U$'da bir dış yuvarı varsa $x_0$ bir düzenli sınır noktasıdır.
@@ -98,7 +98,7 @@ Tersine, her $g$ için bir çözümün var olduğunu varsayalım. @thm:pgn-perro
 
 Dışbükey bir kümenin her sınır noktasında, bir destek düzleminin öbür yanında, her yarıçaptan bir dış yuvarı vardır. Demek ki Dirichlet problemi küpler, dışbükey çokyüzlüler ve bütün öteki sınırlı dışbükey açık kümeler üzerinde çözülebilir. Sınırın yerel olarak $C^2$ sınıfından bir fonksiyonun grafiği ve $U$'nun yalnızca bir yanda olduğunu varsayalım. O zaman $U$'nun her noktada bir dış yuvarı vardır, çünkü ikinci türevler eğriliği sınırlar. Bölgenin içine doğru sivrilen bir köşenin dış yuvarı yoktur. $n = 2$ için @exr:pgn-exterior-cone, bir dış koninin yeterli olduğunu gösterir.
 
-::: corollary cor:pgn-green-exists (Green fonksiyonunun varlığı)
+::: corollary cor:pgn-green-exists (Green fonksiyonunun varlığı) {lean="none: needs the solution of the Dirichlet problem on a bounded open set, which Mathlib does not have"}
 $U$, sınır noktalarının hepsi düzenli olan sınırlı bir açık küme olsun. O zaman $U$'nun bir Green fonksiyonu vardır. $f$, $\mathbb{R}^n$ üzerinde $C^1$ sınıfından ve bir yuvarın dışında $0$ ise, her sürekli $g$ için, $U$ üzerinde $-\Delta u = f$, $\partial U$ üzerinde $u = g$ probleminin $\bar U$ üzerinde sürekli olan tek bir çözümü vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Bir yarı düzlemde Laplace denklemi"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/04-fpde-half-plane.md
-source_hash: "9eb09ff6"
+source_hash: "ac155b05"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ N5 bu çekirdek için $Q_y$ yazdı. $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ ve $
 $y = 0.1$, $0.5$ ve $1$ yüksekliklerinde yarı düzlem için Poisson çekirdeği. $x = 0$'daki değerler $\frac{1}{\pi y} = 3.183$, $0.637$ ve $0.318$'dir, her alan ise $1$'dir.
 :::
 
-::: theorem thm:fpde-half-plane (Yarı düzlemde Dirichlet problemi)
+::: theorem thm:fpde-half-plane (Yarı düzlemde Dirichlet problemi) {lean="none: Mathlib has no Poisson integral for the half-plane"}
 1. $f$, $\mathbb{R}$ üzerinde sınırlı ve sürekli olsun. O zaman $u(x, y) = (P_y * f)(x)$, $U$ üzerinde harmoniktir, $|u| \le \sup |f|$'dir ve $(x, y) \to (x_0, 0)$ iken $u(x, y) \to f(x_0)$ olur. $u$, $U$ üzerinde bu sınır değerlerini alan yegâne sınırlı harmonik fonksiyondur.
 2. $1 \le p < \infty$ olmak üzere $f \in L^p(\mathbb{R})$ olsun. O zaman $u(x, y) = (P_y * f)(x)$, $U$ üzerinde harmoniktir, $\lVert u(\cdot, y) \rVert_p \le \lVert f \rVert_p$'dir ve $y \to 0$ iken $L^p$'de $u(\cdot, y) \to f$ olur.
 3. $f \in L^2(\mathbb{R})$ için $\mathcal{F} u(\cdot, y) = e^{-2\pi y|\xi|} \mathcal{F} f$'dir.
@@ -50,7 +50,7 @@ Harmonik bir fonksiyon, holomorf bir değişken değişikliğinden sonra harmoni
 $U$ üzerinde gerçek harmonik bir $u$, bir $u + iv$ holomorf fonksiyonunun gerçek kısmıdır. $v$'nin sınır değerleri nelerdir? Şöyle olsun:
 $$ \tilde P_y(x) = \frac1\pi \, \frac{x}{x^2 + y^2} , \qquad \text{dolayısıyla} \qquad P_y(x) + i \tilde P_y(x) = \frac{i}{\pi z} , \quad z = x + iy . $$
 
-::: proposition prop:fpde-conjugate (Sınır değeri olarak Hilbert dönüşümü)
+::: proposition prop:fpde-conjugate (Sınır değeri olarak Hilbert dönüşümü) {lean="none: Mathlib has no Hilbert transform and no conjugate Poisson kernel"}
 $f \in L^2(\mathbb{R})$ gerçek, $u(\cdot, y) = P_y * f$ ve $v(\cdot, y) = \tilde P_y * f$ olsun. O zaman $u + iv$, $U$ üzerinde holomorftur, $v(\cdot, y) = P_y * (Hf)$'dir ve $y \to 0$ iken $L^2$'de $v(\cdot, y) \to Hf$ olur.
 :::
 

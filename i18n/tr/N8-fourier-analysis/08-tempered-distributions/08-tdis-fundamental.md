@@ -1,7 +1,7 @@
 ---
 title: "Temel çözümler"
 source: content/N8-fourier-analysis/08-tempered-distributions/08-tdis-fundamental.md
-source_hash: "09171bad"
+source_hash: "2a533186"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Demek ki bir polinoma bölmemiz gerekir. $1/P$ yerel integrallenebilirse ve bir 
 
 $L = 1 - \Delta$ için $P(\xi) = 1 + 4\pi^2 |\xi|^2 \ge 1$'dir, dolayısıyla bölme güvenlidir. Bölüm 5, doğru üzerinde $u - u'' = f$ denklemini $\frac12 e^{-|x|}$ çekirdeğiyle çözdü ve $\mathbb{R}^3$ için olan çekirdeği haber verdi.
 
-::: proposition prop:tdis-helmholtz (Uzayda $1 - \Delta$'nın çekirdeği)
+::: proposition prop:tdis-helmholtz (Uzayda $1 - \Delta$'nın çekirdeği) {lean="none: Mathlib has no kernel of the operator 1 minus the Laplacian"}
 1. $a > 0$ olsun. $\mathbb{R}^3$ üzerindeki $E_a(x) = \frac{e^{-a|x|}}{4\pi |x|}$ fonksiyonu integrallenebilirdir ve $\hat E_a(\xi) = \frac{1}{a^2 + 4\pi^2 |\xi|^2}$'dir. $a^2 E - \Delta E = \delta$ olan $E \in \mathcal{S}'(\mathbb{R}^3)$ yalnızca budur.
 2. $f \in \mathcal{S}(\mathbb{R}^3)$ olsun. $u - \Delta u = f$ olan $u \in \mathcal{S}'(\mathbb{R}^3)$ yalnızca şu fonksiyondur:
 $$ u(x) = \int_{\mathbb{R}^3} \frac{e^{-|x - y|}}{4\pi |x - y|} \, f(y) \, dy , $$ {#eq:tdis-helmholtz}
@@ -47,7 +47,7 @@ Yöntemin iki sınırı vardır. $\mathbb{R}^2$ ve $\mathbb{R}$ üzerinde $\frac
 
 Bütün örneklerimiz fonksiyonlardan türev almayla gelir. $\mathbb{R}$ üzerindeki delta $\max(x, 0)$'ın ikinci türevidir, $\operatorname{pv} \frac1x$ ise sürekli $x \log|x| - x$ fonksiyonunun ikinci türevidir. Genel durum da budur.
 
-::: theorem thm:tdis-structure (Ilımlı distribüsyonların yapısı)
+::: theorem thm:tdis-structure (Ilımlı distribüsyonların yapısı) {lean="none: Mathlib has no structure theorem for tempered distributions"}
 $\mathbb{R}^n$ üzerindeki bir $T$ distribüsyonu, ancak ve ancak bir $\alpha$ çoklu indisi ve $\mathbb{R}^n$ üzerinde, bir $C$ ve bir $m$ için $|g(x)| \le C(1 + |x|^2)^m$ olan sürekli bir $g$ fonksiyonu için $T = \partial^\alpha g$ ise ılımlıdır.
 :::
 

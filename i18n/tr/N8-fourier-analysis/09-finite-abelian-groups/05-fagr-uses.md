@@ -1,7 +1,7 @@
 ---
 title: "Uygulamalar"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/05-fagr-uses.md
-source_hash: "9b35c936"
+source_hash: "8f28a1d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir grubun ötelemeleri birbiriyle değişmelidir ve karakterler onların hepsinin birden özvektörleridir: $\chi(x - a) = \overline{\chi(a)} \chi(x)$. Demek ki her ötelemeyle değişmeli olan bir doğrusal dönüşümün karakterler tabanında köşegen olması beklenir.
 
-::: proposition prop:fagr-circulant (Ötelemelerle değişmeli olan dönüşümler)
+::: proposition prop:fagr-circulant (Ötelemelerle değişmeli olan dönüşümler) {lean="none: Mathlib has no circulant operators diagonalized by characters"}
 $T$, $G$ üzerindeki fonksiyonların uzayının bir doğrusal dönüşümü olsun. $T$ dönüşümü bütün $(\tau_a f)(x) = f(x - a)$ ötelemeleriyle, ancak ve ancak $G$ üzerinde şu eşitliği sağlayan bir $c$ fonksiyonu varsa değişmelidir:
 $$ (Tf)(x) = \sum_{y \in G} c(x - y) f(y) . $$ {#eq:fagr-circulant}
 O zaman her $\chi$ karakteri $T$'nin, özdeğeri şu olan bir özvektörüdür:
@@ -37,7 +37,7 @@ $$ (W_n f)(a) = \sum_{x} (-1)^{a \cdot x} f(x) = 2^n \hat f(\chi_a) . $$ {#eq:fa
 Satırları ve sütunları üç bitle numaralanmış $W_3$ matrisi. $-1$ olan hücreler gölgelidir. Kalın çizgiler onu $W_2$, $W_2$, $W_2$ ve $-W_2$ bloklarına ayırır.
 :::
 
-::: proposition prop:fagr-walsh (Walsh-Hadamard dönüşümü)
+::: proposition prop:fagr-walsh (Walsh-Hadamard dönüşümü) {lean="none: Mathlib has no Walsh-Hadamard transform"}
 1. $W_n$ simetriktir ve $W_n^2 = 2^n I$'dır. Demek ki $f = 2^{-n} W_n (W_n f)$ olur.
 2. Listeleri, $x_1$ ilk basamak olmak üzere, ikili sayılar olarak sıralayın. O zaman $W_0 = (1)$'dir ve şu geçerlidir:
 $$ W_n = \begin{pmatrix} W_{n-1} & W_{n-1} \\ W_{n-1} & -W_{n-1} \end{pmatrix} . $$ {#eq:fagr-walsh-blocks}

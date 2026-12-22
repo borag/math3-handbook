@@ -1,7 +1,7 @@
 ---
 title: "Çizgelerin örtüleri"
 source: content/G5-algebraic-topology/04-covering-spaces/06-covr-graphs.md
-source_hash: "04057797"
+source_hash: "dab4c1f8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\{ 1, \dots, n \}$ kümesinin, geçişli bir grup üreten permütasyonlarından
 Son cümle doğrudur, çünkü bir örtü çizgesinin güverte dönüşümleri, köşelerin her $\sigma_i$ ile değişmeli olan ve ok ok genişletilen permütasyonlarıdır.
 
 ::: example ex:covr-figure-eight-covers (Sekiz şeklinin örtüleri)
-Sekiz şeklinin $2$ yapraklı bir örtü uzayı, $\{ 1, 2 \}$ kümesinin, ikisi birden birim olmayan permütasyonlarından oluşan bir $(\sigma, \tau)$ çiftidir. Bunlardan üç tane vardır: $\sigma = (1\ 2)$ ve $\tau = 1$, ya da $\sigma = 1$ ve $\tau = (1\ 2)$, ya da $\sigma = \tau = (1\ 2)$. Bunlar $2$ indeksli $\langle a^2, b, a b a^{-1} \rangle$, $\langle a, b^2, b a b^{-1} \rangle$ ve $\langle a^2, a b, b^2 \rangle$ alt gruplarını verir. Bu alt gruplar, sırasıyla $a$ harflerini, $b$ harflerini ya da bütün harfleri $2$ modülünde sayan $F_2 \to \mathbb{Z}/2$ dönüşümlerinin çekirdekleridir. Üç örtü uzayının üçü de normaldir.
+Sekiz şeklinin $2$ yapraklı bağlantılı bir örtü uzayı, $\{ 1, 2 \}$ kümesinin, ikisi birden birim olmayan permütasyonlarından oluşan bir $(\sigma, \tau)$ çiftidir. Bunlardan üç tane vardır: $\sigma = (1\ 2)$ ve $\tau = 1$, ya da $\sigma = 1$ ve $\tau = (1\ 2)$, ya da $\sigma = \tau = (1\ 2)$. Bunlar $2$ indeksli $\langle a^2, b, a b a^{-1} \rangle$, $\langle a, b^2, b a b^{-1} \rangle$ ve $\langle a^2, a b, b^2 \rangle$ alt gruplarını verir. Bu alt gruplar, sırasıyla $a$ harflerini, $b$ harflerini ya da bütün harfleri $2$ modülünde sayan $F_2 \to \mathbb{Z}/2$ dönüşümlerinin çekirdekleridir. Üç örtü uzayının üçü de normaldir.
 
 A3'teki $\sigma = (1\ 2)$, $\tau = (2\ 3)$ çifti, @fig:pres-schreier-graph içindeki $3$ yapraklı örtü uzayını verir. Alt grubu $1$'in sabitleyenidir ve $a^2$, $b$, $a b^2 a^{-1}$ ve $a b a b^{-1} a^{-1}$ üzerinde serbesttir. Hem $(1\ 2)$ hem $(2\ 3)$ ile değişmeli olan tek permütasyon birimdir, çünkü bunlar merkezi aşikâr olan $S_3$'ü üretir. Demek ki güverte grubu aşikârdır ve bu örtü uzayı normal değildir. İzomorfizma farkıyla bağlantılı ve $3$ yapraklı yedi örtü uzayı vardır (@exr:covr-seven-covers). @fig:covr-figure-eight-covers, bu örnekteki on örtü uzayından altısını çizer.
 :::

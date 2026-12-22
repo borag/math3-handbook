@@ -1,14 +1,14 @@
 ---
 title: "Isı enerji yitirir"
 source: content/N9-partial-differential-equations/08-energy-methods/06-pne-heat.md
-source_hash: "5e1acae8"
+source_hash: "a0541f1b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Isı için $\frac12 \int u^2 \, dx$'i kullanırız. Bu, $\int u \, dx$ olan ısı miktarı değildir. Poincaré eşitsizliğiyle birlikte bir hız verir.
 
-::: proposition prop:pne-heat-decay (Azalma ve pürüzsüzleştirme)
+::: proposition prop:pne-heat-decay (Azalma ve pürüzsüzleştirme) {lean="none: needs the energy identity for the heat equation on a bounded domain with the Poincare inequality, which Mathlib does not have"}
 $U$ sınırlı ve sınırı pürüzsüz olsun ve $\lambda_1$ onun ilk Dirichlet özdeğeri olsun. $u$, $\bar U \times [0, T]$ üzerinde sürekli ve $\bar U \times (0, T]$ üzerinde $C^2$ sınıfından olsun; $U \times (0, T]$'de $u_t = \Delta u$, $\partial U \times [0, T]$ üzerinde $u = 0$ ve $t = 0$'da $u = g$ olsun. O zaman $0 < t \le T$ için şunlar geçerlidir:
 $$ \lVert u(\cdot, t) \rVert \le e^{-\lambda_1 t} \lVert g \rVert , \qquad \int_U |\nabla u(x, t)|^2 \, dx \le \frac{\lVert g \rVert^2}{2t} . $$ {#eq:pne-heat-bounds}
 :::

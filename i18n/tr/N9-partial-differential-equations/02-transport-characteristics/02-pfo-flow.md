@@ -1,7 +1,7 @@
 ---
 title: "Değişen bir hız vektörü"
 source: content/N9-partial-differential-equations/02-transport-characteristics/02-pfo-flow.md
-source_hash: "e4640273"
+source_hash: "6297d03d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mathbb{R}^n \times \mathbb{R}$'de $x'(t) = b(x(t))$ olan bir $t \mapsto (x(t),
 
 $\varphi_t$, $b$'nin [[ode-flow|akışı]] olsun; böylece $\varphi_t(\xi)$, $\xi$'den başlayan parçacığın $t$ anındaki yeridir.
 
-::: theorem thm:pfo-transport (Bir akışla taşıma)
+::: theorem thm:pfo-transport (Bir akışla taşıma) {lean="none: Mathlib has no transport along the flow of a time-dependent vector field with the Jacobian of the flow"}
 $b \colon \mathbb{R}^n \to \mathbb{R}^n$, $C^1$ sınıfından olsun ve $x' = b(x)$'in her maksimal çözümünün bütün $t \in \mathbb{R}$ için var olduğunu varsayın. $g \in C^1(\mathbb{R}^n)$ olsun. O zaman @eq:pfo-transport denkleminin, $\mathbb{R}^n \times [0, \infty)$ üzerinde $C^1$ sınıfından ve $u(x, 0) = g(x)$ olan tek bir $u$ çözümü vardır; bu çözüm şudur:
 $$ u(x, t) = g\big( \varphi_{-t}(x) \big) . $$ {#eq:pfo-flow-solution}
 :::

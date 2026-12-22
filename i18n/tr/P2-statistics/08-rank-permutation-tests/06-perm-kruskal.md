@@ -1,7 +1,7 @@
 ---
 title: Birkaç grup ve rank korelasyonu
 source: content/P2-statistics/08-rank-permutation-tests/06-perm-kruskal.md
-source_hash: "6287b6f9"
+source_hash: "9a598724"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $i = 1, \dots, k$ için $i$. grupta $n_i$ değer, toplamda $N = n_1 + \dots + n_
 Kruskal-Wallis istatistiği şudur:
 $$ H = \frac{12}{N(N+1)} \sum_{i=1}^k n_i \Bigl(\bar R_i - \frac{N+1}{2}\Bigr)^2 . $$
 **Kruskal-Wallis testi** (Kruskal-Wallis test), büyük $H$ değerlerinde $H_0$'ı reddeder.
+:::
+
+::: lean def:perm-kruskal-wallis
 :::
 
 $k = 2$ için $H$, standartlaştırılmış rank toplamının karesidir: $\frac{(W - E W)^2}{\operatorname{Var} W}$. Genel olarak $H$ bir rank istatistiğidir; bu yüzden sıfır dağılımı her sürekli dağılım için aynıdır ve bir program onu rankları permüte ederek hesaplayabilir. Ortalaması ve limiti basittir.
@@ -52,6 +55,9 @@ $(X_1, Y_1), \dots, (X_n, Y_n)$ çiftleri için [[correlation|korelasyon]], nokt
 
 ::: definition def:perm-spearman (Spearman ve Kendall rank korelasyonları)
 $(R_i, S_i)$ çiftlerinin korelasyonuna **Spearman rank korelasyonu** (Spearman rank correlation) denir ve $\rho_s$ ile gösterilir. $i < j$ olan çiftlere, $(X_i - X_j)(Y_i - Y_j) > 0$ olduğunda uyumlu, bu çarpım negatif olduğunda uyumsuz deyin. $C$ uyumlu ve $D$ uyumsuz çift ile $\tau = \frac{C - D}{n(n-1)/2}$ sayısına **Kendall tau** (Kendall's tau) denir.
+:::
+
+::: lean def:perm-spearman
 :::
 
 İkisi de $[-1, 1]$ aralığındadır ve $Y$, $X$'in artan bir fonksiyonu olduğunda, fonksiyon eğri olsa bile, ikisi de 1'e eşittir. Eşitlik yoksa $\sum_i R_i = \sum_i S_i = \frac{n(n+1)}{2}$ ve $\sum_i R_i^2 = \sum_i S_i^2 = \frac{n(n+1)(2n+1)}{6}$ olur. $d_i = R_i - S_i$ ile bu şu formülü verir:

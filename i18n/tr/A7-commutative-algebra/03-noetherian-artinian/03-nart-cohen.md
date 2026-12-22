@@ -1,7 +1,7 @@
 ---
 title: "Cohen teoremi"
 source: content/A7-commutative-algebra/03-noetherian-artinian/03-nart-cohen.md
-source_hash: "35ee7bf9"
+source_hash: "f23ee8b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ P = (p_1, \dots, p_n) + a \, (P : a) , $$ {#eq:nart-cohen}
 olur ve sağ tarafın sonlu sayıda üreteci vardır; bu bir çelişkidir.
 :::
 
+::: lean thm:nart-cohen
+:::
+
 @fig:nart-cohen ilk adımı $k[x_1, x_2, \dots]$ içinde gösterir. Çift numaralı değişkenlerin $J_1$ ideali sonlu üreteçli değildir ve tek numaralı değişkenleri birer birer eklemek böyle ideallerin artan bir zincirini verir. Zincirin birleşimi $\mathfrak{m} = (x_1, x_2, \dots)$'dir ve onun da sonlu bir üreteç kümesi yoktur. Burada $\mathfrak{m}$ bütün has idealler arasında maksimaldir ve teoremin öngördüğü gibi sonlu üreteçli olmayan bir asaldır.
 
 ::: figure fig:nart-cohen {fig=a7-nart-cohen width=0.95}
@@ -36,6 +39,9 @@ $A$'nın her asal ideali esas ise $A$'nın her ideali esastır.
 
 ::: proof
 Bunun doğru olmadığını varsayalım ve $P$, yukarıdaki gibi Zorn lemması gereğince, esas olmayan idealler arasında maksimal olsun. O zaman $P \neq A$ olur. $P$'nin asal olduğunu gösteriyoruz; bu, varsayımla çelişir. $a, b \notin P$ ve $ab \in P$ olduğunu varsayalım. $P + (a)$ ideali $P$'den büyüktür, dolayısıyla $P + (a) = (c)$ olur. $J = (P : c)$ olsun. $p \in P$ olmak üzere $c = p + ra$ yazın; o zaman $bc = bp + rab \in P$ olur, dolayısıyla $J$, $P$'yi ve $b$'yi içerir. Demek ki $J$, $P$'den büyüktür ve $J = (d)$ olur. $P = cJ$ olduğunu ileri sürüyoruz. Burada $J$'nin tanımı gereği $cJ \subseteq P$ olur. $x \in P \subseteq (c)$ ise $yc \in P$ olmak üzere $x = yc$ olur, dolayısıyla $y \in J$ ve $x \in cJ$ olur. Demek ki $P = (cd)$ esastır; bu bir çelişkidir. Dolayısıyla $P$ asaldır.
+:::
+
+::: lean prop:nart-principal-primes
 :::
 
 Demek ki her asalı esas olan bir tamlık bölgesi bir esas ideal bölgesidir. $k[x, y]$ içinde test $(x, y)$ asalında başarısız olur. $(x, y) = (f)$ ise $f$, $x$'i ve $y$'yi böler, dolayısıyla $f$ tersinirdir; oysa $(x, y)$ has idealdir.

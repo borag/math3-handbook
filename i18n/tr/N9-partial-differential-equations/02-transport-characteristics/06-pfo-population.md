@@ -1,7 +1,7 @@
 ---
 title: "Yaşlara ayrılmış bir nüfus"
 source: content/N9-partial-differential-equations/02-transport-characteristics/06-pfo-population.md
-source_hash: "251c1b7b"
+source_hash: "f21720c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ bu, yenidoğanların $a$ yaşına ulaşan oranıdır.
 $(a, t)$ düzleminde yaşam çizgileri. $a = t$ köşegeninin altında, $t = 0$'daki başlangıç nüfusundan başlarlar. Üstünde, $a = 0$'daki doğumlardan başlarlar. Her doğru, doğum zamanı aynı $t - a$ olan bireylerin kümesidir.
 :::
 
-::: proposition prop:pfo-population (Yaş ve büyüme)
+::: proposition prop:pfo-population (Yaş ve büyüme) {lean="none: Mathlib has no solution of the age-structured population model with the renewal equation"}
 $\mu, \beta \colon [0, \infty) \to [0, \infty)$ ve $\mu$ sürekli olsun. $\beta$ sınırlı, parçalı sürekli, bir $[0, A]$ dışında sıfır ve $\int \beta > 0$ olsun.
 
 1. $u$, @eq:pfo-age denkleminin $[0, \infty) \times [0, \infty)$ üzerinde $u(a, 0) = g(a)$ olan bir $C^1$ çözümü ve $B(t) = u(0, t)$ olsun. O zaman şu geçerlidir:

@@ -1,7 +1,7 @@
 ---
 title: "İdealler ve kapalı kümeler"
 source: content/A7-commutative-algebra/01-prime-spectrum/04-prsp-correspondence.md
-source_hash: "851f22a1"
+source_hash: "9cd070be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $A$ bir halka olsun.
 1. $A$'nın her $I$ ideali için $I(V(I)) = \operatorname{rad}(I)$'dır.
 2. $\operatorname{Spec} A$'nın her $Y$ alt kümesi için $V(I(Y))$, $Y$'nin kapanışıdır.
 3. $I \mapsto V(I)$ ve $Y \mapsto I(Y)$ dönüşümleri, $A$'nın radikal idealleri ile $\operatorname{Spec} A$'nın kapalı alt kümeleri arasında birbirinin tersi olan birebir eşlemelerdir. Her ikisi de kapsamaları ters çevirir.
+:::
+
+::: lean thm:prsp-correspondence
 :::
 
 $I(V(I))$, $I$'yı içeren asalların kesişimi olduğundan 1. madde, @cor:prsp-radical-primes sonucunun yeni sözcüklerle söylenişidir. 2 ve 3. maddelerin ispatı @exr:prsp-correspondence alıştırmasındadır. 3. madde, bir radikal idealin sıfır olduğu noktalarla, bir kapalı kümenin de üzerinde sıfır olan elemanlarla belirlendiğini söyler. @fig:prsp-correspondence, $k[x, y]$'nin beş radikal idealini ve kapalı kümelerini gösterir.
@@ -42,6 +45,9 @@ Karşıtı idempotentler üzerinden gider (A4, @def:rng-idempotent). Bir $e \neq
 
 ::: proposition prop:prsp-idempotents (İdempotentler ve spektrumun parçaları)
 $A$ bir halka olsun. $e \mapsto V(1 - e)$ dönüşümü, $A$'nın idempotentlerinden $\operatorname{Spec} A$'nın hem açık hem kapalı olan alt kümelerine bir birebir eşlemedir. Dolayısıyla $A \neq 0$ için $\operatorname{Spec} A$, ancak ve ancak $A$'nın idempotentleri yalnızca $0$ ve $1$ ise bağlantılıdır, yani boş olmayan iki ayrık kapalı kümenin birleşimi değildir.
+:::
+
+::: lean prop:prsp-idempotents
 :::
 
 Bir asal $e$ ile $1 - e$'den tam olarak birini içerdiğinden $V(1 - e)$ kümesi $D(e)$ kümesidir. Dolayısıyla hem açık hem kapalıdır. Hem açık hem kapalı her kümenin bir kez ortaya çıktığının ispatı @exr:prsp-idempotents alıştırmasındadır. Ana adımı Çin kalan teoremini kullanır (A4, @thm:rcrt-crt).

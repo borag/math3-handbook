@@ -1,7 +1,7 @@
 ---
 title: "İlişkili asallar"
 source: content/A7-commutative-algebra/04-primary-decomposition/04-pdec-associated.md
-source_hash: "f2653ee2"
+source_hash: "84c12818"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $M$ $A$-modülünün bir $x$ elemanı için sıfırlayanı $\operatorname{An
 
 ::: definition def:pdec-associated-prime (İlişkili asal)
 $M$ bir $A$-modülü olsun. $A$'nın bir $\mathfrak{p}$ asalına, bir $x \in M$ için $\mathfrak{p} = \operatorname{Ann}(x)$ ise $M$'nin bir **ilişkili asal**ı (associated prime) denir. İlişkili asalların kümesi $\operatorname{Ass} M$'dir; halkanın adını belirtmek gerektiğinde $\operatorname{Ass}_A M$ yazılır.
+:::
+
+::: lean def:pdec-associated-prime
 :::
 
 Demek ki ancak ve ancak $M$'nin $A/\mathfrak{p}$'ye izomorf bir alt modülü varsa $\mathfrak{p} \in \operatorname{Ass} M$ olur. $M = A/I$ ve $x \in A$ için $\bar x$ sınıfının sıfırlayanı $(I : x)$'tir. Demek ki $A/I$'nın ilişkili asalları, $(I : x)$ idealleri arasındaki asallardır. Bazı yazarlar bunlara $I$'nın ilişkili asalları der.
@@ -36,6 +39,9 @@ $A$ Noether halkası ve $M$ bir $A$-modülü olsun. $x \neq 0$ olan $\operatorna
 $\operatorname{Ann}(x)$ bu kümede maksimal olsun. $x \neq 0$ olduğundan $A$ değildir. $b \notin \operatorname{Ann}(x)$ olmak üzere $ab \in \operatorname{Ann}(x)$ olsun. O zaman $bx \neq 0$ olur ve $\operatorname{Ann}(bx)$, $\operatorname{Ann}(x)$'i ve $a$'yı içerir. Maksimallik gereğince $\operatorname{Ann}(bx) = \operatorname{Ann}(x)$, dolayısıyla $a \in \operatorname{Ann}(x)$ olur. Geri kalanı için, $M \neq 0$ olduğunda küme boş değildir. $A$ Noether halkası olduğundan kümenin her elemanı maksimal bir elemanın içindedir.
 :::
 
+::: lean prop:pdec-ass-nonempty
+:::
+
 Bir $a \in A$ elemanı, $M$ içindeki bir $x \neq 0$ için $ax = 0$ ise $M$ üzerinde bir sıfır bölendir. $M = A \neq 0$ için bunlar $0$ ve A4, @def:rng-zero-divisor tanımındaki sıfır bölenlerdir.
 
 ::: theorem thm:pdec-zero-divisors (Sıfır bölenler ve ilişkili asallar)
@@ -44,6 +50,9 @@ $A$ Noether halkası ve $M$ bir $A$-modülü olsun. $M$ üzerindeki sıfır böl
 
 ::: proof
 $\mathfrak{p} = \operatorname{Ann}(x) \in \operatorname{Ass} M$'nin her elemanı $x \neq 0$'ı sıfırlar, dolayısıyla bir sıfır bölendir. Tersine, $x \neq 0$ olmak üzere $ax = 0$ ise $a \in \operatorname{Ann}(x)$ olur ve $\operatorname{Ann}(x)$, @prop:pdec-ass-nonempty gereğince bir ilişkili asalın içindedir.
+:::
+
+::: lean thm:pdec-zero-divisors
 :::
 
 @exr:pdec-zero-divisors, zincir koşulunun sağlanmadığı bir örnek verir. $\mathbb{Z}/12$ için sıfır bölenler $(2) \cup (3)$ içindeki sınıflardır (@fig:pdec-zero-divisors). Aşağıdaki @prop:pdec-ass-decomposition ile, $a$ ancak ve ancak minimal bir ayrışımın radikallerinin birleşiminde ise $I$ modülünde bir sıfır bölendir.
@@ -70,12 +79,18 @@ $M$ bir $A$-modülü olsun.
 3\. madde için $\mathfrak{p} \cap S = \emptyset$ olmak üzere $\mathfrak{p} = \operatorname{Ann}(x)$ olsun. $(a/s)(x/1) = 0$ ise bir $t \in S$ için $tax = 0$, dolayısıyla $ta \in \mathfrak{p}$ ve $a \in \mathfrak{p}$ olur. Demek ki $\operatorname{Ann}(x/1) = S^{-1}\mathfrak{p}$ olur; bu, @thm:lclz-prime-correspondence gereğince bir asaldır. Tersine, $\operatorname{Ann}(x/s)$, $S^{-1}A$'nın bir asalı olsun. Aynı teorem gereğince bu, $S$ ile kesişmeyen bir $\mathfrak{p}$ asalı için $S^{-1}\mathfrak{p}$'dir; bu $\mathfrak{p}$, onun daraltılmışıdır. $A$ Noether halkası olduğundan $\mathfrak{p} = (a_1, \dots, a_n)$ olur. $(a_i/1)(x/s) = 0$ eşitliğinden, $t_i a_i x = 0$ olan $t_i \in S$ elde ederiz. $t = t_1 \cdots t_n$ koyun. O zaman $\mathfrak{p} \subseteq \operatorname{Ann}(tx)$ olur. $b tx = 0$ ise $(b/1)(x/s) = 0$, dolayısıyla $b \in \mathfrak{p}$ olur. Demek ki $\operatorname{Ann}(tx) = \mathfrak{p}$ ve $\mathfrak{p} \in \operatorname{Ass} M$ olur.
 :::
 
+::: lean prop:pdec-ass-exact
+:::
+
 ::: proposition prop:pdec-ass-finite (Sonlu sayıda ilişkili asal)
 $A$ Noether halkası ve $M$ sonlu üreteçli bir $A$-modülü olsun. O zaman $M$'nin, $\mathfrak{p}_i$ asalları için $M_i / M_{i - 1} \cong A/\mathfrak{p}_i$ olan bir $0 = M_0 \subsetneq M_1 \subsetneq \dots \subsetneq M_n = M$ alt modül zinciri vardır. Böyle her zincir için $\operatorname{Ass} M \subseteq \{\mathfrak{p}_1, \dots, \mathfrak{p}_n\}$ olur. Özel olarak $\operatorname{Ass} M$ sonludur.
 :::
 
 ::: proof
 $M$ modülü A4, @prop:noeth-fg-module gereğince Noether'dir. $M \neq 0$ ise @prop:pdec-ass-nonempty, $\operatorname{Ann}(x_1) = \mathfrak{p}_1$'i asal olan bir $x_1$ verir ve $M_1 = A x_1 \cong A/\mathfrak{p}_1$ koyarız. $M_1 \neq M$ ise $M/M_1$ içinde aynı adım, $M_2/M_1 \cong A/\mathfrak{p}_2$ olan bir $M_2 \supsetneq M_1$ verir ve böyle sürer. Zincir kesin olarak artar, dolayısıyla $M$'ye ulaşır. Kapsama için, @prop:pdec-ass-exact önermesinin 1. maddesini $0 \to M_{i - 1} \to M_i \to A/\mathfrak{p}_i \to 0$ dizisine uygulamak, 2. madde gereğince $\operatorname{Ass} M_i \subseteq \operatorname{Ass} M_{i - 1} \cup \{\mathfrak{p}_i\}$ verir. $i$ üzerinde tümevarım ispatı bitirir.
+:::
+
+::: lean prop:pdec-ass-finite
 :::
 
 Kapsama kesin olabilir. $M = \mathbb{Z}$ için $0 \subsetneq 2\mathbb{Z} \subsetneq \mathbb{Z}$ zincirinin çarpanları $\mathbb{Z}$ ve $\mathbb{Z}/2$, dolayısıyla asalları $(0)$ ve $(2)$'dir. Ama sıfırdan farklı her tam sayının sıfırlayanı $(0)$ olduğundan $\operatorname{Ass} \mathbb{Z} = \{(0)\}$ olur.
@@ -94,6 +109,9 @@ $\mathfrak{p}$, $\operatorname{Supp} M$'nin minimal bir elemanı olsun. O zaman 
 @thm:lclz-support gereğince $\operatorname{Supp} M = V(\operatorname{Ann}(M))$ olur, dolayısıyla minimal elemanları $\operatorname{Ann}(M)$ üzerindeki minimal asallardır. @prop:prsp-minimal-exist gereğince $\operatorname{Supp} M$'nin her elemanı bunlardan birini içerir. $\mathfrak{p}$, $\operatorname{Ass} M$ içinde minimal olsun. $\operatorname{Supp} M$'nin, $\operatorname{Ass} M$ içinde bulunan bir $\mathfrak{p}_0$ minimal elemanını içerir. Demek ki $\mathfrak{p} = \mathfrak{p}_0$ olur.
 :::
 
+::: lean thm:pdec-ass-supp
+:::
+
 $M = A/I$ için teorem, $I$'nın minimal asallarının $A/I$'nın ilişkili asalları olduğunu ve her ilişkili asalın bunlardan birini içerdiğini söyler. @eq:lclz-supp-cyclic ile $\operatorname{Supp}(A/I) = V(I)$ olur. @fig:pdec-ass-supp, $I = (x^2, xy)$ için iki kümeyi de çizer.
 
 ::: figure fig:pdec-ass-supp {fig=a7-pdec-ass-supp width=0.85}
@@ -108,6 +126,9 @@ $A$ Noether halkası ve $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$, $\m
 
 ::: proof
 $(I : x)$ asal ise radikaline eşittir, dolayısıyla @thm:pdec-first-uniqueness gereğince bir $\mathfrak{p}_i$'dir. Tersine, $i$'yi sabit tutun ve $x_i \notin \mathfrak{q}_i$ olan bir $x_i \in \bigcap_{j \neq i} \mathfrak{q}_j$ seçin. O zaman $(I : x_i) = (\mathfrak{q}_i : x_i)$, @lem:pdec-colon-primary gereğince $\mathfrak{p}_i$-primerdir. @prop:nart-radical-power gereğince bir $n \ge 1$ için $\mathfrak{p}_i^n$'yi içerir, dolayısıyla $\mathfrak{p}_i^n x_i \subseteq I$ olur. $\mathfrak{p}_i^0 = A$ olmak üzere böyle en küçük $n$'yi ve $y \notin I$ olan bir $y \in \mathfrak{p}_i^{n - 1} x_i$ alın. O zaman $\mathfrak{p}_i y \subseteq I$ olur ve $y$ öteki her $\mathfrak{q}_j$'nin içinde olduğundan $y \notin \mathfrak{q}_i$ olur. Demek ki $(I : y) = (\mathfrak{q}_i : y)$, $\mathfrak{p}_i$-primerdir ve $\mathfrak{p}_i$'yi içerir. Dolayısıyla $(I : y) = \mathfrak{p}_i$ olur.
+:::
+
+::: lean prop:pdec-ass-decomposition
 :::
 
 Demek ki $I = (x^2, xy)$ için, @ex:pdec-ass-xy örneğinin beklediği gibi, $\operatorname{Ass}(A/I) = \{(x), (x, y)\}$ olur. $\mathbb{Z}/12$'de önerme @ex:pdec-ass-z12 örneğini yeniden verir.

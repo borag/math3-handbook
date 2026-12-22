@@ -1,14 +1,14 @@
 ---
 title: "Güçlü maksimum ilkesi"
 source: content/N9-partial-differential-equations/03-laplace-equation/03-plp-maximum.md
-source_hash: "090234cf"
+source_hash: "06a789dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Bağlantılı kümeler
 
-::: theorem thm:plp-strong-maximum (Harmonik fonksiyonlar için güçlü maksimum ilkesi)
+::: theorem thm:plp-strong-maximum (Harmonik fonksiyonlar için güçlü maksimum ilkesi) {lean="none: Mathlib has the maximum principle only for complex differentiable functions, not for harmonic functions on R^n"}
 $U$ açık ve $u$, $U$ üzerinde harmonik olsun.
 
 1. $U$ bağlantılı olsun. Her $x \in U$ için $u(x_0) \ge u(x)$ olan bir $x_0 \in U$ noktası varsa $u$, $U$ üzerinde sabittir.
@@ -49,7 +49,7 @@ $x_n > 0$ yarı uzayı üzerinde $u = x_n$ fonksiyonu harmoniktir ve sınırda $
 $U$ sınırlı olsun. Kaynaklı [[dirichlet-problem|Dirichlet problemi]], $U$ üzerinde $C^2$ sınıfından ve $\bar U$ üzerinde sürekli olan ve şunları sağlayan bir $u$ bulmaktır:
 $$ -\Delta u = f \ \text{ şurada: } U , \qquad u = g \ \text{ şurada: } \partial U . $$ {#eq:plp-dirichlet}
 
-::: corollary cor:plp-uniqueness (Teklik ve verilere bağımlılık)
+::: corollary cor:plp-uniqueness (Teklik ve verilere bağımlılık) {lean="none: needs the maximum principle for harmonic functions on R^n, which Mathlib does not have"}
 $U$ sınırlı, açık ve boştan farklı olsun. $u_1$ ve $u_2$, $U$ üzerinde $C^2$ sınıfından ve $\bar U$ üzerinde sürekli olsun. Bunlar @eq:plp-dirichlet problemini $U$ üzerinde aynı $f$ fonksiyonuyla ve $g_1$ ve $g_2$ sınır değerleriyle çözsün. O zaman şu geçerlidir:
 $$ \max_{\bar U} |u_1 - u_2| = \max_{\partial U} |g_1 - g_2| . $$ {#eq:plp-dependence}
 Özel olarak @eq:plp-dirichlet probleminin en çok bir çözümü vardır.
@@ -75,7 +75,7 @@ $w - \varepsilon q$, $Q$ üzerinde pozitif bir değer alsaydı $Q$'da pozitif bi
 
 $\Delta w \ge 0$ için de maksimum sınırdadır. Bunu doğrudan ispatlıyoruz, çünkü sonraki kısımlar buna ihtiyaç duyar.
 
-::: lemma lem:plp-weak-maximum (Zayıf maksimum ilkesi)
+::: lemma lem:plp-weak-maximum (Zayıf maksimum ilkesi) {lean="none: Mathlib has no weak maximum principle for functions with a nonnegative Laplacian on R^n"}
 $U$ sınırlı, açık ve boştan farklı olsun. $w$, $U$ üzerinde $C^2$ sınıfından ve $\bar U$ üzerinde sürekli olsun; $U$ üzerinde $\Delta w \ge 0$ olsun. O zaman $\max_{\bar U} w = \max_{\partial U} w$'dir.
 :::
 
@@ -85,7 +85,7 @@ $$ w(x) \le w_\varepsilon(x) \le \max_{\partial U} w_\varepsilon \le \max_{\part
 $\varepsilon \to 0$ olsun.
 :::
 
-::: proposition prop:plp-bound (Karşılaştırma ve ikinci dereceden bir fonksiyonla bir sınır)
+::: proposition prop:plp-bound (Karşılaştırma ve ikinci dereceden bir fonksiyonla bir sınır) {lean="none: needs the weak maximum principle for the Laplacian on R^n, which Mathlib does not have"}
 $U$ sınırlı, açık ve boştan farklı olsun. $u$ ve $v$, $U$ üzerinde $C^2$ sınıfından ve $\bar U$ üzerinde sürekli olsun.
 
 1. $U$ üzerinde $-\Delta u \le -\Delta v$ ve $\partial U$ üzerinde $u \le v$ ise $U$ üzerinde $u \le v$'dir.

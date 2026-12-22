@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F6-category-theory/00-front/01-f6-how-to-use.md
-source_hash: "0bf6996c"
+source_hash: "1ea60ca6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Kesim I, Bölüm 1-4, dili verir. Gruplardan, halkalardan, uzaylardan ve sırala
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür. @fig:f6-chapter-graph içindeki resim her kesimin hangi kesimleri kullandığını gösteriyor. Aşağıdaki her yol, sonraki bölümlerinin kullandığı, önceki kesimlerin bölümlerini içerir.
 
 - Çekirdek, her okur için: Bölüm 1, 2, 4, 5 ve 6.
-- Homolojik cebire (A10) giden yol: çekirdek, sonra Bölüm 3 ve 9.
+- Homolojik cebire (A10) giden yol: çekirdek, sonra Bölüm 3, 9, 11 ve 12.
 - Şemalara (G13) giden yol: çekirdek, sonra Bölüm 10 ve 12.
 - Topos teorisine ve mantığa (F10) giden yol: çekirdek, sonra Bölüm 7, 8, 10 ve 12.
 - Monoidal kategorilere (F14) giden yol: çekirdek, sonra Bölüm 8, 10 ve 11.

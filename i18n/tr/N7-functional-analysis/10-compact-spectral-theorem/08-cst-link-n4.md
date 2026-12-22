@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: Sturm-Liouville problemleri"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/08-cst-link-n4.md
-source_hash: "0a40b2fd"
+source_hash: "e6ff7b81"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $L^2_w$, $\langle f, g \rangle_w = \int_a^b f g w$ iç çarpımıyla $L^2[a, b]$
 
 $T_G$'nin çekirdeği $\{0\}$'dır. $T_G f = 0$ olsun ve $y$, @eq:strm-conditions koşullarıyla $C^2$ sınıfından olsun. O zaman $g = L y / w$ sürekli ve $y = T_G g$'dir, dolayısıyla $\langle y, f \rangle_w = \langle g, T_G f \rangle_w = 0$ olur. Bu $y$'ler, $a$ ve $b$ yakınında sıfır olan $C^2$ sınıfından fonksiyonları içerir ve bunlar $L^2_w$ içinde yoğundur. Demek ki $f = 0$'dır.
 
-::: proposition prop:cst-sturm-liouville (Sturm-Liouville problemleri ve spektral teorem)
+::: proposition prop:cst-sturm-liouville (Sturm-Liouville problemleri ve spektral teorem) {lean="none: Mathlib has no regular Sturm-Liouville problems and no Green function for them"}
 Düzgün Sturm-Liouville problemi için $\lambda_1 > 0$ olsun; özdeğerleri $\lambda_1 < \lambda_2 < \cdots$ ve $\lVert \varphi_k \rVert_w = 1$ olan özfonksiyonları $\varphi_k$ olsun. O zaman:
 
 1. $\varphi_k$'ler $L^2_w$'nin bir tam ortonormal sistemini oluşturur ve $\lambda_k \to \infty$ olur;
@@ -49,7 +49,7 @@ $y \in \mathcal{D}$ için kısmi integrasyon $D(\varphi_k, y) = \lambda_k \langl
 $$ \sum_k \lambda_k \, \langle \varphi_k, y \rangle_w^2 \le D(y, y) , \qquad y \in \mathcal{D} . $$ {#eq:cst-energy-bessel}
 Burada $D$, $\mathcal{D}$ üzerinde bir iç çarpımdır, çünkü @thm:strm-rayleigh gereğince $y \ne 0$ için $D(y, y) \ge \lambda_1 \lVert y \rVert_w^2 > 0$ olur. $q \to q + c w$ kaydırması $R$'yi ve her $\lambda_k$'yi $c$ kadar kaydırır, dolayısıyla @eq:strm-minmax buna bağlı değildir.
 
-::: proposition prop:cst-strm-minmax (N4'ün min-max formülü)
+::: proposition prop:cst-strm-minmax (N4'ün min-max formülü) {lean="none: Mathlib has no regular Sturm-Liouville problems, so their eigenvalues are not in Lean"}
 Problemin koşulları $y(a) = y(b) = 0$ olsun. O zaman @eq:strm-minmax geçerlidir: $\lambda_k$, $R[y]$'nin $E \setminus \{0\}$ üzerindeki maksimumunun, $k$ boyutlu $E \subseteq \mathcal{D}$ alt uzayları üzerinden minimumudur.
 :::
 

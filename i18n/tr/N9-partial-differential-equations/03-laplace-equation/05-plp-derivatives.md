@@ -1,7 +1,7 @@
 ---
 title: "Türevler"
 source: content/N9-partial-differential-equations/03-laplace-equation/05-plp-derivatives.md
-source_hash: "7d8675e8"
+source_hash: "5ff3c295"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir harmonik fonksiyon, kendi değerlerinin bir ortalamasıdır. Yuvarı biraz kaydırırsak ortalama yalnızca biraz değişir. Bu, türevleri fonksiyonun büyüklüğüyle sınırlar.
 
-::: proposition prop:plp-gradient (Türevler için sınırlar)
+::: proposition prop:plp-gradient (Türevler için sınırlar) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 $u$, $U$ üzerinde harmonik ve $\bar B(x, r) \subseteq U$ olsun.
 
 1. $\displaystyle |\nabla u(x)| \le \frac{2 \omega_{n-1}}{\omega_n r} \max_{\partial B(x, r)} |u| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$.
@@ -74,7 +74,7 @@ $x_1^2 - x_2^2$ polinomu, madde 2'nin $k = 2$ için keskin olduğunu gösterir. 
 
 ## Limitler
 
-::: proposition prop:plp-limits (Harmonik fonksiyonların limitleri)
+::: proposition prop:plp-limits (Harmonik fonksiyonların limitleri) {lean="none: Mathlib has no theorem that a locally uniform limit of harmonic functions on R^n is harmonic"}
 $u_1, u_2, \dots$, $U$ üzerinde harmonik olsun ve $U$'nun her kompakt alt kümesi üzerinde düzgün olarak $u_k \to u$ olsun. O zaman $u$, $U$ üzerinde harmoniktir ve her $\alpha$ için $U$'nun her kompakt alt kümesi üzerinde düzgün olarak $D^\alpha u_k \to D^\alpha u$ olur.
 :::
 

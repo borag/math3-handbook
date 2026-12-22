@@ -1,7 +1,7 @@
 ---
 title: "Tamlamanın tam dizileri koruması"
 source: content/A7-commutative-algebra/08-completion-artin-rees/05-acmp-exact.md
-source_hash: "89c7782c"
+source_hash: "5c7a0c27"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ dizisi tamdır.
 $P_n \subseteq Q_n$ alabiliriz. $\varprojlim Q_n \to \varprojlim R_n$'nin çekirdeği, her $n$ için $q_n \in P_n$ olan $(q_n)$ dizilerinden oluşur, dolayısıyla $\varprojlim P_n$'dir. Örtenlik için $(r_n) \in \varprojlim R_n$ olsun. $r_n$'nin üstünde bulunan $q_n \in Q_n$ elemanlarını adım adım kurarız. $r_0$'ın üstünde herhangi bir $q_0$ alın. $q_n$ verildiğinde, $r_{n+1}$'in üstünde herhangi bir $q' \in Q_{n+1}$ seçin. Bunun $Q_n$ içindeki görüntüsü $r_n$'nin üstünde bulunur, dolayısıyla $q_n$'den bir $p \in P_n$ elemanı kadar farklıdır. $p$'yi bir $p' \in P_{n+1}$'e kaldırın ve $q'$'yü $p'$ ile düzeltin. Yeni $q_{n+1}$ elemanı $r_{n+1}$'in üstünde bulunur ve $q_n$'ye gider.
 :::
 
+::: lean lem:acmp-limit
+:::
+
 ::: theorem thm:acmp-exact (Tamlama tam dizileri korur)
 $I$, bir $A$ halkasının bir ideali ve $0 \to N \to M \to L \to 0$, $A$-modüllerinin bir tam dizisi olsun.
 
@@ -31,6 +34,9 @@ $$ 0 \to N/(N \cap I^nM) \to M/I^nM \to L/I^nL \to 0 $$ {#eq:acmp-level-n}
 dizisi tamdır. $N/(N \cap I^{n+1}M) \to N/(N \cap I^nM)$ dönüşümleri örtendir, dolayısıyla @lem:acmp-limit uygulanır. Son dönüşümü $\hat{M} \to \hat{L}$'dir; bu, 1. maddeyi ispatlar. Bu dönüşümün çekirdeği $\varprojlim N/(N \cap I^nM)$'dir.
 
 2\. madde için, @thm:acmp-artin-rees gereğince $N$'nin $(N \cap I^nM)$ filtrasyonu kararlıdır. @prop:acmp-same-topology gereğince $(I^nN)$'den sınırlı bir kaymayla farklıdır, dolayısıyla @lem:acmp-compare gereğince $\hat{N} \to \varprojlim N/(N \cap I^nM)$ doğal dönüşümü bir izomorfizmadır.
+:::
+
+::: lean thm:acmp-exact
 :::
 
 Bir Noether halkası üzerindeki sonlu üreteçli modüllerin bir $N \to M \to L$ tam dizisi de tam kalır. Onu, $N$'nin $M$ içindeki görüntüsünde ve $M$'nin $L$ içindeki görüntüsünde kısa tam dizilere bölün.
@@ -52,6 +58,9 @@ $$ \begin{array}{ccccccc} \hat{A} \otimes K & \to & \hat{A} \otimes F & \to & \h
 $\alpha$ doğal olduğundan diyagram değişmelidir. $\hat{F} \to \hat{M}$ dönüşümü @thm:acmp-exact teoreminin 1. maddesi gereğince örtendir, $\alpha_F$ de örtendir. Demek ki $\alpha_M$ örtendir.
 
 $A$ Noether halkası olsun. O zaman $K$ sonlu üreteçlidir, dolayısıyla ispatın birinci adımı gereğince $\alpha_K$ örtendir. Üst satır A6, @thm:tnsm-right-exact gereğince, alt satır @thm:acmp-exact gereğince tamdır. $z \in \hat{A} \otimes M$, $\alpha_M(z) = 0$ olan bir eleman olsun ve $z$'yi $w \in \hat{A} \otimes F$'ye kaldırın. O zaman $\alpha_F(w)$, $\hat{M}$ içinde $0$'a gider, dolayısıyla $\hat{K}$'nin bir elemanının görüntüsüdür. Bu eleman, bir $u \in \hat{A} \otimes K$ için $\alpha_K(u)$'dur. $u$'nun $\hat{A} \otimes F$ içindeki $w'$ görüntüsü için $\alpha_F(w') = \alpha_F(w)$, dolayısıyla $w' = w$ olur. O zaman $z$, $u$'nun bir tam dizinin iki dönüşümü altındaki görüntüsüdür ve $z = 0$ olur.
+:::
+
+::: lean prop:acmp-tensor
 :::
 
 ::: example ex:acmp-quotient (Bir bölüm halkasını tamlamak)

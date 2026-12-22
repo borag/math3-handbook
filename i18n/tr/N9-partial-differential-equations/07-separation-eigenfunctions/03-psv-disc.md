@@ -1,7 +1,7 @@
 ---
 title: "Disk ve davul"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/03-psv-disc.md
-source_hash: "2408d615"
+source_hash: "3fb7a025"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\lambda > 0$ ve $x = \sqrt\lambda \, r$ için bu, $m$ mertebeli Bessel denklemi
 $[0, 12]$ üzerinde $J_0$, $J_1$ ve $J_2$ Bessel fonksiyonları, sıfırlarıyla birlikte. İlk sıfırlar $j_{0,1} = 2.40483$, $j_{1,1} = 3.83171$ ve $j_{2,1} = 5.13562$'dir.
 :::
 
-::: theorem thm:psv-disc (Diskin özfonksiyonları)
+::: theorem thm:psv-disc (Diskin özfonksiyonları) {lean="none: Mathlib has no Bessel functions and no zeros of them"}
 1. Her $m \ge 0$ tam sayısı için $R_{m,k}(r) = J_m(j_{m,k} r)$, $k \ge 1$, fonksiyonları, $(0, 1)$ üzerinde $\int_0^1 f^2 \, r \, dr < \infty$ olan $f$ fonksiyonlarının, iç çarpımı $\int_0^1 f g \, r \, dr$ olan $H$ uzayında ortogonal ve tamdır. Ayrıca şu geçerlidir:
 $$ \int_0^1 J_m(j_{m,k} r)^2 \, r \, dr = \tfrac12 J_{m+1}(j_{m,k})^2 . $$ {#eq:psv-bessel-norm}
 2. $k \ge 1$ olmak üzere, $m \ge 0$ için $J_m(j_{m,k} r) \cos m\theta$ ve $m \ge 1$ için $J_m(j_{m,k} r) \sin m\theta$ fonksiyonları $L^2(B)$'de ortogonal ve tamdır.

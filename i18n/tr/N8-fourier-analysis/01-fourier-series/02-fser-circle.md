@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde fonksiyonlar"
 source: content/N8-fourier-analysis/01-fourier-series/02-fser-circle.md
-source_hash: "2259f4e3"
+source_hash: "29fa7615"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Demek ki $L^\infty(\mathbb{T}) \subseteq L^2(\mathbb{T}) \subseteq L^1(\mathbb{T
 
 $a \in \mathbb{R}$ ve $\mathbb{T}$ üzerindeki bir $f$ için $f(\theta - a)$ ötelemesi yine $\mathbb{T}$ üzerinde bir fonksiyondur. @eq:fser-shift gereğince her $L^p(\mathbb{T})$'de $f$ ile aynı norma sahiptir.
 
-::: lemma lem:fser-translation (Çember üzerinde ötelemenin sürekliliği)
+::: lemma lem:fser-translation (Çember üzerinde ötelemenin sürekliliği) {lean="none: Mathlib has no continuity of translation in Lp of the circle"}
 $1 \le p < \infty$ ve $f \in L^p(\mathbb{T})$ olsun. O zaman $a \to 0$ iken $\lVert f(\cdot - a) - f \rVert_p \to 0$ olur.
 :::
 

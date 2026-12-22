@@ -1,7 +1,7 @@
 ---
 title: "Bir halkanın noktaları"
 source: content/A7-commutative-algebra/01-prime-spectrum/01-prsp-opening.md
-source_hash: "2d98eb41"
+source_hash: "adbbc581"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Maksimal olmayan $(0)$ noktasını neden tutuyoruz? Bir $\varphi : A \to B$ halk
 
 ::: definition def:prsp-spectrum (Asal spektrum)
 $A$ bir değişmeli halka olsun. $A$'nın asal ideallerinin $\operatorname{Spec} A$ kümesine $A$'nın **asal spektrum**u (prime spectrum) denir. Elemanlarına $\operatorname{Spec} A$'nın noktaları deriz ve onları $\mathfrak{p}$, $\mathfrak{q}$ ya da bir maksimal ideal için $\mathfrak{m}$ olarak yazarız. $f \in A$'nın $\mathfrak{p}$'deki değeri, $f$'nin $A/\mathfrak{p}$ tamlık bölgesindeki $f(\mathfrak{p})$ görüntüsüdür; bu görüntü $A/\mathfrak{p}$'nin kesirler cismi içinde okunur. $f(\mathfrak{p}) = 0$, yani $f \in \mathfrak{p}$ olduğunda $f$ elemanı $\mathfrak{p}$'de sıfır olur.
+:::
+
+::: lean def:prsp-spectrum
 :::
 
 $A/\mathfrak{p}$'nin kesirler cismi, $\mathfrak{p}$'deki kalan sınıfı cismidir. Bir $\mathfrak{m}$ maksimal idealinde bu, $A/\mathfrak{m}$ cisminin kendisidir (A4, @thm:rquo-prime-maximal). Bu bölümde bütün halkalar $1$ elemanı olan değişmeli halkalardır. Sıfır halkasının asal ideali yoktur, dolayısıyla spektrumu boştur. Öteki her halkanın bir maksimal ideali vardır (A4, @prop:rquo-maximal-exists), dolayısıyla spektrumu boş değildir.

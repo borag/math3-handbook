@@ -1,7 +1,7 @@
 ---
 title: "Cauchy problemi"
 source: content/N9-partial-differential-equations/05-heat-equation/02-pht-cauchy.md
-source_hash: "cfab5df7"
+source_hash: "7cf0b50b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ u_t = \Delta u \ \text{ şunun için: } t > 0 , \qquad u(x, 0) = g(x) . $$ {#
 $$ |g(x)| \le A e^{a|x|^2} \qquad (x \in \mathbb{R}^n) . $$ {#eq:pht-growth}
 Çekirdek $e^{-|y|^2/(4t)}$ çarpanını içerir, dolayısıyla $\frac{1}{4t} > a$ olması gerekir. $a > 0$ için $T_a = \frac{1}{4a}$, $a = 0$ için $T_a = \infty$ olsun.
 
-::: lemma lem:pht-gaussian-data (Gauss verileri)
+::: lemma lem:pht-gaussian-data (Gauss verileri) {lean="none: Mathlib has the Gaussian integrals, but the completion of the square for the heat kernel against e^(c|y|^2) in R^n is a long computation not done here"}
 $c \in \mathbb{R}$ ve $4ct < 1$ olan bir $t > 0$ alalım. O zaman şu geçerlidir:
 $$ \int_{\mathbb{R}^n} K_t(x - y) \, e^{c|y|^2} \, dy = (1 - 4ct)^{-n/2} \exp\Big( \frac{c|x|^2}{1 - 4ct} \Big) . $$ {#eq:pht-gaussian-data}
 :::
@@ -27,7 +27,7 @@ $$ -\frac{|x - y|^2}{4t} + c|y|^2 = -\frac{q}{4t} \Big| y - \frac xq \Big|^2 + \
 $(4\pi t)^{-n/2} e^{-q|y - x/q|^2/(4t)}$'nin $y$ üzerinden integrali $q^{-n/2}$'dir, çünkü $K_{t/q}$'nun integrali $1$'dir.
 :::
 
-::: theorem thm:pht-cauchy (Cauchy probleminin çözümü)
+::: theorem thm:pht-cauchy (Cauchy probleminin çözümü) {lean="none: Mathlib has no differentiation under the integral for the convolution with the heat kernel and no boundary limits of it"}
 $g$, $\mathbb{R}^n$ üzerinde her $x$ için $|g(x)| \le A e^{a|x|^2}$ olan ölçülebilir bir fonksiyon olsun ve $u$, $0 < t < T_a$ için @eq:pht-solution ile verilsin. Sınırlı bir $g$ için bu, $T_a = \infty$ olan $a = 0$ durumudur.
 
 1. $u$'nun $\mathbb{R}^n \times (0, T_a)$ üzerinde her mertebeden sürekli kısmi türevleri vardır. Bunların her biri, $K_t(x - y)$'nin aynı türevinin $g(y) \, dy$'ye göre integralidir ve $u_t = \Delta u$'dur.
@@ -95,7 +95,7 @@ Merkezde $u(0, t) = \operatorname{erf}\big( \frac{1}{2\sqrt t} \big)$'dir. Bu, $
 
 ## Sonsuz hız
 
-::: definition def:pht-infinite-speed (Sonsuz yayılma hızı)
+::: definition def:pht-infinite-speed (Sonsuz yayılma hızı) {lean="none: an informal name for the fact that the solution is positive everywhere for t > 0, not a definition to state"}
 Bir evrim denklemi ve sınırlı bir kümenin dışında $0$ olan bir başlangıç alın. Çözüm, sonraki her anda, istediğimiz kadar uzaktaki noktalarda $0$'dan farklı olabiliyorsa denklemin **sonsuz yayılma hızı** (infinite speed of propagation) vardır.
 :::
 
@@ -105,7 +105,7 @@ Hiçbir termometre bu etkiyi göremez. Sıcak tabakada $u(10, 1) = 9.8 \cdot 10^
 
 ## Azalma
 
-::: proposition prop:pht-decay (İntegrallenebilir veriler için azalma)
+::: proposition prop:pht-decay (İntegrallenebilir veriler için azalma) {lean="none: needs the solution formula of the Cauchy problem for the heat equation, which Mathlib does not have"}
 $g$, $\mathbb{R}^n$ üzerinde sınırlı ve integrallenebilir, $m = \int g \, dx$ ve $u = K_t * g$ olsun. Bütün $t > 0$ için:
 
 1. bütün $x$'ler için $|u(x, t)| \le (4\pi t)^{-n/2} \int |g| \, dy$'dir;

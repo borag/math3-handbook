@@ -1,7 +1,7 @@
 ---
 title: "Tam kapanışın sonluluğu"
 source: content/A7-commutative-algebra/05-integral-extensions/07-intx-finite.md
-source_hash: "0853d584"
+source_hash: "6ded7144"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ (ay)^m + (ac_1)(ay)^{m-1} + (a^2 c_2)(ay)^{m-2} + \dots + a^m c_m = 0 , $$
 verir; bu, $A$ üzerinde monik bir denklemdir. Taban için, $L$'nin herhangi bir $K$-tabanının her vektörünü böyle bir $a$ ile çarpın.
 :::
 
+::: lean lem:intx-denominators
+:::
+
 ::: lemma lem:intx-trace-integral (Tam elemanların izleri)
 $A$, kesirler cismi $K$ olan tam kapalı bir bölge ve $L/K$ sonlu olsun. $y \in L$, $A$ üzerinde tam ise $\operatorname{Tr}(y) \in A$ olur.
 :::
 
 ::: proof
 $m_y$, $y$'nin $K$ üzerindeki, derecesi $r$ olan minimal polinomu olsun ve $s = [L : K(y)]$ olsun. $L$'nin bir $e_1, \dots, e_s$ $K(y)$-tabanını seçin. O zaman $L$, $K(y)e_j$ alt uzaylarının direkt toplamıdır ve $y$ ile çarpma her birini kendisine götürür. Her biri üzerinde, $e_j, ye_j, \dots, y^{r-1}e_j$ tabanındaki matrisi, A5, @prop:fext-operator-minpoly gereğince $m_y$'nin eşlik matrisidir. Demek ki $\mu_y$'nin $L$ üzerindeki karakteristik polinomu $m_y^s$'dir ve $u_1$, $m_y$'deki $x^{r-1}$'in katsayısı olmak üzere $\operatorname{Tr}(y) = -s u_1$ olur. @lem:intx-minpoly gereğince $m_y \in A[x]$, dolayısıyla $\operatorname{Tr}(y) \in A$ olur.
+:::
+
+::: lean lem:intx-trace-integral
 :::
 
 $\mathbb{Q}(\sqrt{-3})$ içindeki $y = \omega$ için $m_\omega = x^2 - x + 1$, $\operatorname{Tr}(\omega) = 1$ verir. Tam olmayan $y = 1/2$ için de $\operatorname{Tr}(1/2) = 1 \in \mathbb{Z}$ olur, dolayısıyla lemmanın karşıtı geçersizdir.
@@ -45,6 +51,9 @@ $$ \operatorname{Tr}(\alpha^h) = \alpha_1^h + \dots + \alpha_n^h . $$
 $V$, $1 \le i \le n$ ve $0 \le j \le n - 1$ için elemanları $V_{ij} = \alpha_i^{j}$ olan Vandermonde matrisi olsun. O zaman $\operatorname{Tr}(\alpha^{j}\alpha^{l}) = \sum_i \alpha_i^{j}\alpha_i^{l}$, $V^{\mathsf T}V$'nin $(j, l)$ elemanıdır. Demek ki diskriminant $\det(V)^2 = \prod_{i < j} (\alpha_j - \alpha_i)^2$'dir ve bu sıfırdan farklıdır.
 :::
 
+::: lean lem:intx-trace-form
+:::
+
 Burada ayrılabilirlik gerekir. $K = \mathbb{F}_p(t)$ ve $L = K(t^{1/p})$ için $L$'nin her elemanının izi $0$'dır. $\alpha = t^{1/p}$'nin her kuvveti ya $K$'nin içindedir ve izi $p\,\alpha^h = 0$'dır ya da minimal polinomu $x^p - t^h$'dir ve izi $0$'dır.
 
 ## Teorem
@@ -59,6 +68,9 @@ $A$, kesirler cismi $K$ olan tam kapalı bir Noether bölgesi ve $L/K$ sonlu ayr
 $b \in B$ olsun ve $c_j \in K$ olmak üzere $b = \sum_j c_j w_j^*$ yazın. O zaman $\operatorname{Tr}(b w_i) = c_i$ olur. $b w_i \in B$, $A$ üzerinde tam olduğundan @lem:intx-trace-integral $c_i \in A$ verir. Demek ki
 $$ B \subseteq A w_1^* + \dots + A w_n^* , $$
 sağ taraf ise sonlu üreteçli bir $A$-modülüdür. $A$ Noether halkası olduğundan onun $B$ alt modülü sonlu üreteçlidir (A4, @prop:noeth-fg-module). $B$'nin her ideali $B$'nin bir $A$-alt modülüdür, dolayısıyla o da sonlu üreteçlidir ve $B$ bir Noether halkasıdır.
+:::
+
+::: lean thm:intx-finite-closure
 :::
 
 $A = \mathbb{Z}$ ve $L$ bir sayı cismi için $B$, $\mathcal{O}_L$ *tam sayılar halkası*dır. Rankı $n$ olan serbest bir $\mathbb{Z}$-modülünün bir alt modülüdür ve $w_i$ tabanını içerir, dolayısıyla rankı $n$ olan serbest bir modüldür (A4, @thm:snf-submodule-free). Bölüm 10, $\mathcal{O}_L$'nin bir Dedekind bölgesi olduğunu gösterir ve bu teorem ona sonlu bir taban veren adımdır.
@@ -79,6 +91,9 @@ $d \ne 0, 1$ karesiz bir tam sayı olsun.
 1. $\operatorname{Tr}(1) = 2$, $\operatorname{Tr}(\sqrt d) = 0$ ve $\operatorname{Tr}(d) = 2d$ olur, dolayısıyla matris, determinantı $4d$ olan $\begin{pmatrix} 2 & 0 \\ 0 & 2d \end{pmatrix}$'dir.
 2. $\omega = (1 + \sqrt d)/2$ için $\operatorname{Tr}(\omega) = 1$ olur ve $\omega^2 = (1 + d + 2\sqrt d)/4$'ün izi $(1 + d)/2$'dir. $\begin{pmatrix} 2 & 1 \\ 1 & (1 + d)/2 \end{pmatrix}$'nin determinantı $1 + d - 1 = d$'dir.
 3. $R'$'nün bir tabanı, $|\det P| = m$ olan tam sayı elemanlı bir $P$ matrisi için, $R$'nin bir tabanının $P$ katıdır. Bunu görmek için $P$'yi Smith normal biçimine getirin (A4, @thm:snf-smith): $m$ indeksi köşegen elemanlarının çarpımıdır. @eq:intx-disc-change eşitliğini uygulayın.
+:::
+
+::: lean prop:intx-discriminant
 :::
 
 Demek ki $\mathbb{Z}$'nin $\mathbb{Q}(\sqrt d)$ içindeki tam kapanışının diskriminantı, $d \equiv 1 \pmod 4$ olduğunda $d$, aksi hâlde $4d$'dir. $\mathbb{Z}[\sqrt{-3}]$ halkası için $\operatorname{disc} = -12 = 2^2 \cdot (-3)$ olur ve 3. madde onun $\mathbb{Z}[\omega]$ içindeki indeksinin 2 olduğunu doğrular. Diskriminant bir test verir. $\operatorname{disc} R$ karesiz ise $R$ tam sayılar halkasının tamamıdır, çünkü indeksi $m > 1$ olan daha büyük bir halka $m^2$ çarpanını verirdi. Karşıtı geçersizdir: $\mathbb{Z}[i]$ tam kapalıdır ve $\operatorname{disc}\mathbb{Z}[i] = -4$ olur.

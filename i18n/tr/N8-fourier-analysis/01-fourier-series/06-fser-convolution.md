@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde evrişim"
 source: content/N8-fourier-analysis/01-fourier-series/06-fser-convolution.md
-source_hash: "d67dd75b"
+source_hash: "2b6f3d26"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ burada $\theta$, integralin mutlak yakınsadığı herhangi bir noktadır.
 
 @eq:fser-shift gereğince $f * g$'nin periyodu $2\pi$'dir ve integral, uzunluğu $2\pi$ olan herhangi bir aralık üzerinden alınabilir.
 
-::: theorem thm:fser-convolution (Çember üzerinde evrişim)
+::: theorem thm:fser-convolution (Çember üzerinde evrişim) {lean="none: Mathlib has no convolution on the circle and no transform of a convolution of coefficients"}
 $f, g, k \in L^1(\mathbb{T})$ olsun.
 
 1. @eq:fser-convolution içindeki integral hemen her $\theta$ için mutlak yakınsar ve $\lVert f * g \rVert_1 \le \lVert f \rVert_1 \lVert g \rVert_1$ olur.

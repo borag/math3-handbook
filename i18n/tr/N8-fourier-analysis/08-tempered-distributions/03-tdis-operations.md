@@ -1,7 +1,7 @@
 ---
 title: "İşlemler"
 source: content/N8-fourier-analysis/08-tempered-distributions/03-tdis-operations.md
-source_hash: "18289077"
+source_hash: "e74c705e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Demek ki $\operatorname{sgn}$'nin türevi $2\delta$ olmalıdır. $\mathcal{S}'(\
 
 $A : \mathcal{S}(\mathbb{R}^n) \to \mathcal{S}(\mathbb{R}^n)$ doğrusal olsun ve her $N$ için, bütün $\varphi$'lerde $q_N(A\varphi) \le C q_M(\varphi)$ olacak biçimde $C$ ve $M$ bulunduğunu varsayın. $T$, $|T(\varphi)| \le C' q_N(\varphi)$ sınırıyla ılımlıysa $|T(A \varphi)| \le C C' q_M(\varphi)$ olur. Demek ki $\varphi \mapsto T(A\varphi)$ yine ılımlıdır. Dört $A$ dönüşümü kullanırız.
 
-::: proposition prop:tdis-operations (Türevler, çarpımlar, ötelemeler, doğrusal dönüşümler)
+::: proposition prop:tdis-operations (Türevler, çarpımlar, ötelemeler, doğrusal dönüşümler) {lean="none: Mathlib has derivatives and products with functions of temperate growth, but not translations and linear changes of variables of tempered distributions"}
 $T \in \mathcal{S}'(\mathbb{R}^n)$, $\beta$ bir çoklu indis, $g$ yavaş artan bir fonksiyon, $h \in \mathbb{R}^n$ ve $B$ tersinir bir gerçek $n \times n$ matrisi olsun. Aşağıdakiler ılımlı distribüsyonlardır.
 
 1. $(\partial^\beta T)(\varphi) = (-1)^{|\beta|} \, T(\partial^\beta \varphi)$ olan $\partial^\beta T$ türevi.
@@ -43,7 +43,7 @@ Bir $f$ fonksiyonu ve $\varphi \in \mathcal{S}(\mathbb{R}^n)$ için evrişim $\i
 $$ (T * \varphi)(x) = T\big( \varphi(x - \cdot) \big) , \qquad x \in \mathbb{R}^n . $$ {#eq:tdis-convolution}
 Örneğin $\delta_a * \varphi = \varphi(\cdot - a)$'dır. $\tilde \varphi(y) = \varphi(-y)$ yazarız.
 
-::: proposition prop:tdis-convolution-smooth (Evrişim pürüzsüzdür)
+::: proposition prop:tdis-convolution-smooth (Evrişim pürüzsüzdür) {lean="none: Mathlib has no convolution of a tempered distribution with a Schwartz function"}
 $T \in \mathcal{S}'(\mathbb{R}^n)$ ve $\varphi \in \mathcal{S}(\mathbb{R}^n)$ olsun.
 
 1. $T * \varphi$ fonksiyonunun her mertebeden türevi vardır ve bu fonksiyon yavaş artandır. Her $\beta$ için $\partial^\beta (T * \varphi) = T * \partial^\beta \varphi = (\partial^\beta T) * \varphi$ olur.

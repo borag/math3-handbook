@@ -1,7 +1,7 @@
 ---
 title: "d'Alembert formülü"
 source: content/N9-partial-differential-equations/06-wave-equation/02-pwv-dalembert.md
-source_hash: "d3b44c59"
+source_hash: "40d996c1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ u(x, t) = \begin{cases} 1 & \text{eğer } |x| \le t - 1 , \\ \frac12 (1 + t -
 
 Bu örnekteki $h$ hızı sıçrar ve çekilip bırakılan bir telin biçiminin bir köşesi vardır. Teorem böyle verileri kapsamaz. Formül onlar için hangi anlamda bir çözüm verir?
 
-::: proposition prop:pwv-generalized (Sürekli veriler)
+::: proposition prop:pwv-generalized (Sürekli veriler) {lean="none: Mathlib has no weak or generalized solutions of the wave equation with continuous data"}
 $g$ ve $h$, $\mathbb{R}$ üzerinde sürekli olsun ve $u$, $t \ge 0$ için @eq:pwv-dalembert ile verilsin.
 
 1. $g_k \in C^2(\mathbb{R})$ ve $h_k \in C^1(\mathbb{R})$ olsun ve her sınırlı aralık üzerinde düzgün olarak $g_k \to g$ ve $h_k \to h$ olsun. O zaman bu veriler için $u_k$ çözümleri, $\mathbb{R} \times [0, \infty)$'un her sınırlı alt kümesi üzerinde düzgün olarak $u$'ya yakınsar.
@@ -73,7 +73,7 @@ Hız $c = 1$'dir. (a) $(3, 2)$'nin bağımlılık bölgesi $[1, 5]$'tir. (b) $[1
 
 ## Paralelkenar kuralı
 
-::: proposition prop:pwv-parallelogram (Paralelkenar kuralı)
+::: proposition prop:pwv-parallelogram (Paralelkenar kuralı) {lean="none: needs the general solution F(x + ct) + G(x - ct) of the wave equation on an open set, which Mathlib does not have"}
 $W \subseteq \mathbb{R}^2$ açık ve $u \in C^2(W)$ olsun. O zaman $u$, ancak ve ancak
 $$ u(x, t) + u\big( x + c(\alpha - \beta), \, t + \alpha + \beta \big) = u(x + c\alpha, \, t + \alpha) + u(x - c\beta, \, t + \beta) $$ {#eq:pwv-parallelogram}
 eşitliği, köşeleri bu dört nokta olan kapalı paralelkenarın $W$ içinde kaldığı bütün $\alpha, \beta > 0$ ve $(x, t)$'ler için geçerli ise, $W$ üzerinde $u_{tt} = c^2 u_{xx}$ denklemini çözer.

@@ -1,7 +1,7 @@
 ---
 title: "Isı"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/02-pfs-heat.md
-source_hash: "23421b71"
+source_hash: "b7f7e217"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\mathbb{R}^n$ cismi, $0$ anında $0$ noktasında bir birim ısı ortaya çıkan
 $$ E(x, t) = K_t(x) \ \text{ şunun için: } t > 0 , \qquad E(x, t) = 0 \ \text{ şunun için: } t \le 0 . $$ {#eq:pfs-heat}
 Her $t > 0$ için $\int K_t \, dx = 1$ olduğundan, $E$'nin $\mathbb{R}^n \times (-T, T)$ üzerindeki integrali $T$'dir. Demek ki $E$ yerel integrallenebilirdir ve bir ılımlı distribüsyon tanımlar.
 
-::: proposition prop:pfs-heat (Isı operatörünün temel çözümü)
+::: proposition prop:pfs-heat (Isı operatörünün temel çözümü) {lean="none: Mathlib has no fundamental solution of the heat operator as a distribution"}
 1. @eq:pfs-heat içindeki $E$ fonksiyonu $\mathbb{R}^n \times \mathbb{R}$ üzerinde $(\partial_t - \Delta)E = \delta$'yı sağlar.
 2. $f \in C_c^\infty(\mathbb{R}^n \times \mathbb{R})$ için
 $$ (E * f)(x, t) = \int_{-\infty}^t \int_{\mathbb{R}^n} K_{t-s}(x - y) \, f(y, s) \, dy \, ds $$ {#eq:pfs-heat-source}
@@ -31,7 +31,7 @@ Hangisinin? $\xi \ne 0$ için ters $\int_0^\infty e^{-4\pi^2 t|\xi|^2} \, e^{-2\
 
 ## Yalnızca bir tane mi vardır?
 
-::: definition def:pfs-forward (İleri temel çözüm)
+::: definition def:pfs-forward (İleri temel çözüm) {lean="none: Mathlib has distributions but no differential operator P(D) with constant coefficients from a polynomial acting on them"}
 $L$, $\mathbb{R}^n \times \mathbb{R}$ üzerinde sabit katsayılı bir diferansiyel operatör olsun. $LE = \delta$ olan ve desteği $\{ (x, t) : t \ge 0 \}$ yarı uzayında olan bir $E$ distribüsyonuna $L$'nin bir **ileri temel çözüm**ü (forward fundamental solution) denir.
 :::
 

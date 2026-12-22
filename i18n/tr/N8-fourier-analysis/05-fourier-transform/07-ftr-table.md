@@ -1,7 +1,7 @@
 ---
 title: "Bir dönüşüm tablosu"
 source: content/N8-fourier-analysis/05-fourier-transform/07-ftr-table.md
-source_hash: "0f4d5f63"
+source_hash: "9096e914"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\xi = \frac{t}{2\pi}$ ve $x = -2\pi s$ koyun. Sonuç $\int \frac{1}{\pi(1 + t^2
 
 $\chi = \mathbf{1}_{[-1/2, 1/2]}$ kutusu farklıdır. $\frac{\sin \pi \xi}{\pi \xi}$ dönüşümü integrallenebilir değildir ve olamaz da: @thm:ftr-inversion teoreminin 2. maddesi gereğince $\chi$ o zaman hemen her yerde sürekli bir fonksiyonla çakışırdı. Ters çevirme integrali yine de has olmayan bir integral olarak yakınsar. $\chi$'ye $\pm \frac12$ noktalarında $\frac12$ değerini veririz.
 
-::: proposition prop:ftr-dirichlet-integral (Kutu için ters çevirme)
+::: proposition prop:ftr-dirichlet-integral (Kutu için ters çevirme) {lean="none: an improper integral of the sinc function against a wave; Mathlib has no such limit"}
 Her gerçek $x$ için şu geçerlidir:
 $$ \lim_{R \to \infty} \int_{-R}^{R} \frac{\sin \pi \xi}{\pi \xi} \, e^{2\pi i x \xi} \, d\xi = \begin{cases} 1 , & |x| < \frac12 , \\ \frac12 , & |x| = \frac12 , \\ 0 , & |x| > \frac12 . \end{cases} $$
 :::

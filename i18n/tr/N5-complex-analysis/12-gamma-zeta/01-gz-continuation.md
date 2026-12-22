@@ -1,7 +1,7 @@
 ---
 title: Analitik devam
 source: content/N5-complex-analysis/12-gamma-zeta/01-gz-continuation.md
-source_hash: "eccb4c71"
+source_hash: "70419fb4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $\gamma \colon [0, 1] \to \mathbb{C}$ bir [[path]] olsun. $0 = s_0 < s_1 < \dots
 2. $j < n$ için $(f_{j+1}, D_{j+1})$, $(f_j, D_j)$ elemanının bir doğrudan devamıdır.
 
 $(f_n, D_n)$ elemanının, $(f_0, D_0)$ elemanından $\gamma$ boyunca devamla elde edildiğini söyleriz.
+:::
+
+::: lean def:gz-continuation-path
 :::
 
 $\gamma(s_{j+1})$ noktası hem $D_j$ içinde hem $D_{j+1}$ içinde bulunur, bu yüzden iki disk kesişir. @fig:gz-chain içindeki resim bir zinciri gösteriyor. Burada her eleman bir kuvvet serisidir ve her disk, merkezindeki serinin yakınsaklık diskinin içinde yer alır.

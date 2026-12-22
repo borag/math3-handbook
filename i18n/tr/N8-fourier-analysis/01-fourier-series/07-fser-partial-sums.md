@@ -1,14 +1,14 @@
 ---
 title: "Teklik ve mutlak yakınsaklık"
 source: content/N8-fourier-analysis/01-fourier-series/07-fser-partial-sums.md
-source_hash: "409e10f6"
+source_hash: "62403ce4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Teklik
 
-::: theorem thm:fser-uniqueness (Katsayıların tekliği)
+::: theorem thm:fser-uniqueness (Katsayıların tekliği) {lean="none: Mathlib has uniqueness of coefficients in L2 by the Hilbert basis but not in L1"}
 $f \in L^1(\mathbb{T})$ olsun ve her $n \in \mathbb{Z}$ için $\hat f(n) = 0$ olsun. O zaman hemen her yerde $f = 0$'dır. Demek ki $L^1(\mathbb{T})$'nin katsayıları aynı olan iki fonksiyonu hemen her yerde eşittir.
 :::
 
@@ -36,7 +36,7 @@ $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta
 @thm:fser-uniqueness gereğince hemen her yerde $f = g$ olur. $f$ sürekliyse $f - g$ süreklidir ve hemen her yerde $0$'dır, dolayısıyla her yerde $f = g$ olur.
 :::
 
-::: corollary cor:fser-c2-convergence (Pürüzsüz bir fonksiyon için yakınsaklık)
+::: corollary cor:fser-c2-convergence (Pürüzsüz bir fonksiyon için yakınsaklık) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}
 $f \in C^1(\mathbb{T})$ ve $f'$ parçalı $C^1$ olsun. O zaman $N \ge 1$ için şu geçerlidir:
 $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N} . $$
 :::

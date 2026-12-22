@@ -1,7 +1,7 @@
 ---
 title: Stokes aracılığıyla Gauss-Bonnet
 source: content/G4-manifolds/09-integration-stokes/08-stk-link-g3.md
-source_hash: "4ba9d9a2"
+source_hash: "d1688a3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,4 +28,4 @@ $\theta$ formu çatıya bağlıdır ama $d\theta = -K \, dA$ bağlı değildir. 
 $$ \int_S K \, dA = 2\pi \chi(S) . $$
 $S$ üzerinde hiçbir sıfırı olmayan bir $X$ vektör alanı varsa $\mathbf{e}_1 = X / |X|$ çatısı $S$'nin tamamında tanımlıdır, $\theta$ da öyle. O zaman $K \, dA = -d\theta$ tamdır ve @prop:stk-exact-zero, $\chi(S) = 0$ verir. Küre için $\chi(S^2) = 2$ olduğundan $S^2$ üzerindeki her vektör alanının bir sıfırı vardır ve $K \, dA$ alan formudur; bu form tam değildir. Simit için $\chi = 0$ olur ve açı haritasının $\partial_u$ alanının sıfırı yoktur.
 
-$S$'nin $\mathbb{R}^3$ içindeki iki gömmesi ya da $S$ üzerindeki iki metrik, integrali aynı olan, yani $2\pi\chi(S)$ olan iki $K \, dA$ formu verir. Bölüm 10, kompakt bağlantılı yönlendirilmiş bir yüzeyde integralleri aynı olan iki kapalı $2$-formun farkının bir tam form olduğunu gösterir. Böylece $K \, dA$'nın tam formlara göre sınıfı yalnızca $S$'nin topolojisine bağlıdır. Bu, Bölüm 10'daki de Rham kohomolojisinin ilk örneğidir. G8'deki Gauss, Bonnet ve Chern teoremi bunu çift boyutlara genişletir.
+$S$'nin $\mathbb{R}^3$ içindeki iki gömmesi ya da $S$ üzerindeki iki metrik, integrali aynı olan, yani $2\pi\chi(S)$ olan iki $K \, dA$ formu verir. Bölüm 10, kompakt bağlantılı yönlendirilmiş bir yüzeyde integralleri aynı olan iki kapalı $2$-formun farkının bir tam form olduğunu gösterir. Böylece $K \, dA$'nın tam formlara göre sınıfı yalnızca $S$'nin topolojisine bağlıdır. Bu, Bölüm 10'daki de Rham kohomolojisinin ilk örneğidir. G8, global teoremi, $\mathbb{R}^3$ içine bir gömme olmadan, kompakt bir yüzey üzerindeki her metrik için ispatlar. G11'deki Gauss, Bonnet ve Chern teoremi onu çift boyutlara genişletir.

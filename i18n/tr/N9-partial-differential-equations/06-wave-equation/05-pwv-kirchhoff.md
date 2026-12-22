@@ -1,7 +1,7 @@
 ---
 title: "Kirchhoff formülü"
 source: content/N9-partial-differential-equations/06-wave-equation/05-pwv-kirchhoff.md
-source_hash: "4db309aa"
+source_hash: "cdd42300"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $n = 3$ ve $c = 1$ olsun. @cor:pwv-string gereğince $v = rM_u$ fonksiyonu, $rM_g$ ve $rM_h$ verileriyle bir tel gibi hareket eder. d'Alembert formülü $v$'yi verir ve $v_r(0, t)$, $u(x, t)$'dir. Bu bize $u$'nun ne olması gerektiğini söyler. Teorem, sonucun bir çözüm olduğunu söyler. N8 formülü ifade eder (@eq:fpde-kirchhoff) ve yalnızca Schwartz fonksiyonları için, bir alıştırmada, ispatlar.
 
-::: theorem thm:pwv-kirchhoff (Kirchhoff formülü)
+::: theorem thm:pwv-kirchhoff (Kirchhoff formülü) {lean="none: Mathlib has no spherical means and no surface integrals on spheres in R^3 with derivatives in the radius"}
 $g \in C^3(\mathbb{R}^3)$ ve $h \in C^2(\mathbb{R}^3)$ olsun. $x \in \mathbb{R}^3$ ve $t \ge 0$ için şunu alın:
 $$ u(x, t) = \frac{\partial}{\partial t} \big( t \, M_g(x, t) \big) + t \, M_h(x, t) . $$ {#eq:pwv-kirchhoff}
 

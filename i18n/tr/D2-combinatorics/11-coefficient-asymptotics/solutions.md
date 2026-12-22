@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D2-combinatorics/11-coefficient-asymptotics/solutions.md
-source_hash: "b3c0e30d"
+source_hash: "7858bd57"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ reviewed_by: ""
 
 ::: solution exr:acf-no-short-cycles
 1. Bölüm 8'deki üstel formüle göre bir permütasyon devirlerin bir kümesidir ve uzunluğu $k \ge 3$ olan devirlerin serisi $\sum_{k \ge 3} z^k/k = -\log(1 - z) - z - z^2/2$'dir. Bunun üstelini almak $e^{-z - z^2/2}/(1 - z)$ verir.
-2. Fonksiyon $z = 1$ dışında analitiktir ve orada $(1 - z)A(z) \to e^{-3/2}$ olur. Bu yüzden her $r$ için $a_n/n! = e^{-3/2} + O(r^{-n})$ ve $a_n = n! e^{-3/2} + O(n!/r^n)$ olur; büyük $n$ için bu fark $\tfrac12$'den küçüktür. Sayılar $1, 0, 0, 2, 6, 24, 160, 1140, \dots$'tir ve $a_{10}/10! \approx 0.223175$'tir, oysa $e^{-3/2} \approx 0.223130$'dur.
+2. Fonksiyon $z = 1$ dışında analitiktir ve orada $(1 - z)A(z) \to e^{-3/2}$ olur. Bu yüzden @thm:acf-meromorphic her $r > 1$ için $a_n/n! = e^{-3/2} + O(r^{-n})$ verir ve $a_n \sim n! \, e^{-3/2}$ olur. Sorunun cevabı hayırdır. $a_n$'deki hata yalnızca $O(n!/r^n)$'dir ve bu sınır $0$'a yakınsamaz, çünkü $n!$, $r^n$'den hızlı büyür. Sayılar $1, 0, 0, 2, 6, 24, 160, 1140, \dots$'tir. $n = 5$ için $a_5 = 24$'tür, ama $5! \, e^{-3/2} \approx 26.8$'dir. $n = 10$ için $a_{10} = 809856$'dır, ama $10! \, e^{-3/2} \approx 809694.7$'dir. Yalnızca oran yakındır: $a_{10}/10! \approx 0.223175$'tir, $e^{-3/2} \approx 0.223130$'dur. Düzensiz permütasyonlarda $e^{-z}$'nin katsayıları $\pm 1/k!$'dir ve hatayı küçük yapan budur. $e^{-z - z^2/2}$'nin katsayıları bu kadar hızlı azalmaz.
 3. Seri, $H_m(z) = \sum_{k \le m} z^k/k$ ile $e^{-H_m(z)}/(1 - z)$'dir ve $H_m = 1 + \frac12 + \dots + \frac1m$ ile $a_n/n! \to e^{-H_m}$ olur.
 :::
 

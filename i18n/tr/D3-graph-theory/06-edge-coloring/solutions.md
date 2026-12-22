@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D3-graph-theory/06-edge-coloring/solutions.md
-source_hash: "d697ba46"
+source_hash: "000546d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ $M$ bir renk sınıfı olsun. $C$'nin köşeleri, $C$ içindeki $M$ ayrıtlarıy
 :::
 
 ::: solution exr:ecol-petersen-line
-$L(P)$'nin 15 köşesi vardır. Her $uv$ ayrıtının $d(u) + d(v) - 2 = 4$ komşusu vardır, bu yüzden $L(P)$ 4-düzenlidir ve 30 ayrıtı vardır. Petersen çizgesinde üçgen yoktur, bu yüzden @exr:ecol-line-k4 gereğince $L(P)$ içindeki klikleri tek bir köşede bulunur ve $\omega(L(P)) = 3$. @thm:ecol-line-chromatic ve @thm:ecol-petersen-class-two gereğince $\chi(L(P)) = 4$. Program da aynı sonucu verir: `LineGraph` 15 köşe ve 30 ayrıt verir, $P$ üzerinde `Colorable` üç renkle yanlış, dört renkle doğrudur.
+$L(P)$'nin 15 köşesi vardır. Her $uv$ ayrıtının $d(u) + d(v) - 2 = 4$ komşusu vardır, bu yüzden $L(P)$ 4-düzenlidir ve 30 ayrıtı vardır. Petersen çizgesinde üçgen yoktur, bu yüzden @exr:ecol-line-k4 gereğince $L(P)$ içindeki klikleri tek bir köşede bulunur ve $\omega(L(P)) = 3$. @thm:ecol-line-chromatic ve @thm:ecol-petersen-class-two gereğince $\chi(L(P)) = 4$. Program da aynı sonucu verir: `LineGraph` 15 köşe ve 30 ayrıt verir. `Colorable` fonksiyonu bir ayrıt boyaması arar ve $P$ üzerinde üç renkle yanlış, dört renkle doğru verir.
 :::
 
 ::: solution exr:ecol-hamiltonian-tait

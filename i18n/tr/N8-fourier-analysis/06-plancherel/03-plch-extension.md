@@ -1,7 +1,7 @@
 ---
 title: "$L^2$ üzerinde dönüşüm"
 source: content/N8-fourier-analysis/06-plancherel/03-plch-extension.md
-source_hash: "c26ff670"
+source_hash: "6d84475c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bu, **Plancherel teoremi** (Plancherel's theorem) adını taşır. 1\. madde ger
 
 $f \in L^2$ için $\int f(x) e^{-2\pi i x \cdot \xi} \, dx$ integrali ıraksayabilir, ama kesilmiş hâlleri $L^2$'de yakınsar.
 
-::: proposition prop:plch-limit (İntegrallerin limiti olarak dönüşüm)
+::: proposition prop:plch-limit (İntegrallerin limiti olarak dönüşüm) {lean="none: Mathlib defines the transform on L2 by density from Schwartz functions and has no truncated integrals converging to it"}
 $f \in L^2(\mathbb{R}^n)$ ve $R > 0$ için
 $$ F_R(\xi) = \int_{|x| \le R} f(x) \, e^{-2\pi i x \cdot \xi} \, dx . $$
 olsun. O zaman $F_R(\xi)$ her $\xi$ için tanımlıdır ve $R \to \infty$ iken $\lVert F_R - \mathcal{F} f \rVert_2 \to 0$ olur.

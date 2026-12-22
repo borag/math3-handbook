@@ -1,7 +1,7 @@
 ---
 title: Liouville teoremleri
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "2d3f1250"
+source_hash: "c0c2675b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $\Lambda$ için iki eliptik fonksiyonun kutupları aynıysa ve bu kutuplardaki e
 Farkları eliptiktir ve her kutupta esas kısımlar birbirini götürür, bu yüzden farkın yalnızca kaldırılabilir tekil noktaları vardır (@thm:laur-riemann-removable). @thm:ell-liouville-constant gereğince fark sabittir.
 :::
 
+::: lean cor:ell-same-poles
+:::
+
 ## Rezidüler toplamı sıfırdır
 
 $f$ eliptik olsun. Kutupları yalıtılmıştır (@def:laur-meromorphic), bu yüzden kapalı $\bar P_a$ paralelkenarı bunlardan yalnızca sonlu sayıda içerir. $a$'yı, hiçbir kutup $P_a$'nın sınırı üzerinde olmayacak biçimde seçebiliriz. Gerçekten de $\bar P_0$ içindeki kutuplar, $\omega_1$'e paralel sonlu sayıda doğru ve $\omega_2$'ye paralel sonlu sayıda doğru üzerindedir ve küçük bir $a$ kayması sınırı bunların hepsinden uzaklaştırır. O zaman $\partial P_a$; $a$, $a + \omega_1$, $a + \omega_1 + \omega_2$, $a + \omega_2$ noktalarından geçen kapalı çokgendir ve $\operatorname{Im}(\omega_2 / \omega_1) > 0$ ise saat yönünün tersine dolaşılır. Bundan sonra bu yönlendirmeyi varsayarız; aksi hâlde $\omega_1$ ile $\omega_2$'nin yerini değiştirin. @fig:ell-parallelogram-contour içindeki resim konturu gösteriyor.
@@ -43,6 +46,9 @@ $g$, $\partial P_a$ üzerinde sürekli olsun ve $\partial P_a$ yakınında tanı
 
 ::: proof
 @fig:ell-parallelogram-contour içindeki resimde görüldüğü gibi alt kenar $z = a + t \omega_1$, $0 \le t \le 1$ biçimindedir ve üst kenar aynı yolun $\omega_2$ kadar ötelenip ters yönde dolaşılmış hâlidir. Bu yüzden iki integral $\int_0^1 g(a + t\omega_1) \omega_1 \, dt$ ve $-\int_0^1 g(a + \omega_2 + t\omega_1) \omega_1 \, dt$ olur. $g(z + \omega_2) = g(z)$ olduğundan bunlar birbirini götürür. Sol ve sağ kenar da, $\omega_2$ yerine $\omega_1$ ile, aynı biçimde birbirini götürür.
+:::
+
+::: lean lem:ell-opposite-sides
 :::
 
 ::: theorem thm:ell-residue-sum (Liouville'in ikinci teoremi)
@@ -67,6 +73,9 @@ Basit bir kutbun rezidüsü $\ne 0$'dır (@prop:res-simple-pole), bu yüzden rez
 
 ::: definition def:ell-order (Eliptik fonksiyonun mertebesi)
 Bir $P_a$ temel paralelkenarı içindeki kutupların, her biri kendi mertebesiyle (@def:laur-order) sayılarak bulunan sayısına, $f$ için **eliptik fonksiyonun mertebesi** (order of an elliptic function) denir.
+:::
+
+::: lean def:ell-order
 :::
 
 Rezidüler için kullanılan akıl yürütme gereğince mertebe de $a$'ya bağlı değildir. Bir sabitin mertebesi $0$'dır ve @thm:ell-liouville-constant gereğince mertebesi $0$ olan tek eliptik fonksiyon türü sabitlerdir. @cor:ell-no-order-one gereğince mertebesi $1$ olan eliptik fonksiyon yoktur. Yani sabit olmayan bir eliptik fonksiyonun mertebesi en az $2$'dir.

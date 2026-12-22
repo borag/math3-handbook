@@ -1,7 +1,7 @@
 ---
 title: "Yerel Artin halkaları"
 source: content/A7-commutative-algebra/03-noetherian-artinian/07-nart-local.md
-source_hash: "df9192fc"
+source_hash: "5e014760"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Yapı teoremi, Artin halkalarının incelenmesini yerel duruma indirger. A6 yere
 
 ::: definition def:nart-artinian-local (Yerel Artin halkası)
 Hem Artin halkası hem yerel olan bir halkaya **yerel Artin halkası** (Artinian local ring) denir. Maksimal ideali $\mathfrak{m}$ ve kalan sınıfı cismi $k = A/\mathfrak{m}$ olmak üzere onu $(A, \mathfrak{m}, k)$ ile yazarız.
+:::
+
+::: lean def:nart-artinian-local
 :::
 
 Bir yerel Artin halkasında @prop:nart-primes-maximal gereğince $\mathfrak{m}$ biricik asaldır. Demek ki $\mathfrak{m}$ nilradikaldir, $\mathfrak{m}$'nin her elemanı nilpotenttir ve $\mathfrak{m}$'nin dışındaki her eleman tersinirdir.
@@ -21,6 +24,9 @@ $$ \ell(A) = \sum_{i = 0}^{n - 1} \dim_k \mathfrak{m}^i/\mathfrak{m}^{i + 1} . $
 
 ::: proof
 @cor:nart-artinian-radical, $r = 1$ ile $\mathfrak{m}^n = 0$ verir. @lem:nart-chain-length ispatını $\mathfrak{m}_1 = \dots = \mathfrak{m}_n = \mathfrak{m}$'ye uygulayın. $A \supseteq \mathfrak{m} \supseteq \dots \supseteq \mathfrak{m}^n = 0$ zincirinin çarpanları $\mathfrak{m}^i/\mathfrak{m}^{i + 1}$ uzaylarıdır ve $A$ Artin halkası olduğundan bunlar sonlu boyutludur. Boyutu $d$ olan bir $k$-vektör uzayının $A$-modülü olarak uzunluğu $d$'dir, çünkü $A$-alt modülleri alt uzaylarıdır. Uzunluk zincir boyunca toplanır (A6, @thm:flen-length-additive).
+:::
+
+::: lean prop:nart-local-length
 :::
 
 ::: example ex:nart-local-small (Küçük yerel Artin halkaları)
@@ -97,6 +103,9 @@ $$ \dim_k A = \sum_{i = 1}^{r} \ell(A_{\mathfrak{m}_i}) \, [A/\mathfrak{m}_i : k
 Özel olarak $r \le \dim_k A$ olur.
 :::
 
+::: lean prop:nart-finite-algebra
+:::
+
 Birinci iddia A4, @prop:noeth-artinian-examples önermesidir. Formül için, @thm:nart-structure $A$'yı, kalan sınıfı cisimleri $A/\mathfrak{m}_i$ olan $A_{\mathfrak{m}_i}$ yerel halkalarına ayırır. $A_{\mathfrak{m}_i}$'nin bir bileşim serisinin, her biri $A/\mathfrak{m}_i$'nin bir kopyası olan $\ell(A_{\mathfrak{m}_i})$ çarpanı vardır. Ayrıntılar @exr:nart-finite-algebra alıştırmasındadır.
 
 $\mathbb{Q}[x]/(x^4 - 1)$ için formül $4 = 1 \cdot 1 + 1 \cdot 1 + 1 \cdot 2$ olur. @ex:nart-spec-eight örneğindeki halka için $8 = 3 \cdot 1 + 1 \cdot 1 + 2 \cdot 2$ olur. Bunlar @fig:nart-spec-artinian içindeki uzunluklardır.
@@ -113,6 +122,9 @@ Bir $A$ Noether halkası için aşağıdakiler denktir.
 
 ::: proof
 @prop:nart-primes-maximal ve @prop:nart-finite-maximal gereğince 1. madde 2. maddeyi verir. @cor:nart-artinian-radical sonrasındaki argüman gereğince 2. madde 3. maddeyi verir. 3. madde geçerliyse her $\mathfrak{p}$ noktası kapalıdır, dolayısıyla @eq:prsp-closure-point gereğince $V(\mathfrak{p}) = \{\mathfrak{p}\}$ olur. Hiçbir asal $\mathfrak{p}$'yi kesin olarak içermez, dolayısıyla $\mathfrak{p}$ maksimaldir. O zaman @thm:nart-akizuki 1. maddeyi verir.
+:::
+
+::: lean cor:nart-discrete
 :::
 
 ::: figure fig:nart-map {fig=a7-nart-map width=0.95}

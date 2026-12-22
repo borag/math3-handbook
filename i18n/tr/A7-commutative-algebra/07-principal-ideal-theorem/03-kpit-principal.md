@@ -1,7 +1,7 @@
 ---
 title: "Esas ideal teoremi"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/03-kpit-principal.md
-source_hash: "faa22cb5"
+source_hash: "87bc5044"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tek bir denklem boyutu en çok bir düşürür. Bunun asalların diliyle söylen
 
 ::: theorem thm:kpit-principal (Krull esas ideal teoremi)
 $A$ bir Noether halkası, $x \in A$ ve $\mathfrak{p}$, $(x)$ üzerinde minimal olan bir asal ideal olsun. O zaman $\operatorname{ht}(\mathfrak{p}) \le 1$ olur.
+:::
+
+::: lean thm:kpit-principal
 :::
 
 İspat, Bölüm 4'teki sembolik kuvvetleri ve Bölüm 3'teki, bir yerel Artin halkasının uzunluğunu kullanır.
@@ -42,6 +45,9 @@ Bir tamlık bölgesinde sınıra ulaşılır.
 
 ::: proposition prop:kpit-principal-prime (Esas asalların yüksekliği birdir)
 $A$ bir Noether bölgesi ve $x \neq 0$ tersinir olmayan bir eleman olsun. $(x)$ üzerinde minimal olan her asalın yüksekliği $1$'dir. Özel olarak $A$'nın sıfırdan farklı bir esas asalının yüksekliği $1$'dir.
+:::
+
+::: lean prop:kpit-principal-prime
 :::
 
 İspat @exr:kpit-principal-prime alıştırmasıdır. Bir cisim üzerinde $A = k[x_1, \dots, x_n]$ içinde sabit olmayan bir $f$ için $(f)$'nin minimal asalları, $f$'nin $g$ indirgenemez çarpanları için $(g)$ idealleridir. Demek ki @cor:nlst-polynomial-dimension orada sonucu zaten verir ve $f$'nin sıfır kümesi hiperyüzeylerin bir birleşimidir (@fig:kpit-hypersurface). Teorem, tek türlü çarpanlamanın geçerli olmadığı halkalara da ulaşır.

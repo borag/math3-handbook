@@ -1,7 +1,7 @@
 ---
 title: "Gauss tam sayıları"
 source: content/A7-commutative-algebra/05-integral-extensions/06-intx-gaussian.md
-source_hash: "ceb04362"
+source_hash: "376b86e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ A4, @prop:ufd-gaussian-mod-p gereğince, $i$, $x$'e gönderilmek üzere $\mathbb
 $p = 2$ için $x^2 + 1 = (x - 1)^2$, dolayısıyla asal $(2, i - 1)$'dir. $(1 + i)^2 = 2i$ ve $i - 1 = i(1 + i)$ olduğundan bu ideal $(1 + i)$'dir ve $(1 + i)^2 = (2)$ olur. $p \equiv 3 \pmod 4$ için A4, @lem:ufd-minus-one-square gereğince $x^2 + 1$'in kökü yoktur, dolayısıyla indirgenemezdir ve bölüm halkası $p^2$ elemanlı bir cisimdir.
 
 $p \equiv 1 \pmod 4$ için $r$ kökü A4, @lem:ufd-minus-one-square gereğince vardır ve $\mathbb{F}_p$ üzerinde $x^2 + 1 = (x - r)(x + r)$ olur. $p$ tek sayı ve $r \not\equiv 0$ olduğundan kökler farklıdır. $\mathfrak{q}_1 \mathfrak{q}_2$ çarpımını $p^2$, $p(i + r)$, $p(i - r)$ ve $(i - r)(i + r) = -(1 + r^2)$ üretir. $p$, $1 + r^2$'yi böldüğünden bunların her biri $p$'nin bir katıdır. Çarpım ayrıca $p(i + r) - p(i - r) = 2rp$'yi ve $p^2$'yi içerir. $2r$ ve $p$ aralarında asal olduğundan $u$ ve $v$ tam sayıları için $1 = 2ru + pv$, dolayısıyla $p = u \cdot 2rp + v \cdot p^2$, $\mathfrak{q}_1 \mathfrak{q}_2$'nin içindedir. Demek ki $\mathfrak{q}_1 \mathfrak{q}_2 = (p)$ olur.
+:::
+
+::: lean prop:intx-gaussian-fibres
 :::
 
 $p = 5$ için $r = 2$ alın. O zaman $5 = (2 - i)(2 + i)$ ve $i - 2 = -(2 - i)$ olduğundan $\mathfrak{q}_1 = (5, i - 2) = (2 - i)$ olur. Aynı şekilde $\mathfrak{q}_2 = (5, i + 2) = (2 + i)$ olur. A4, $5 = (2 + i)(2 - i)$'yi elemanların bir çarpımı olarak yazdı. Burada aynı çarpım $(5) = \mathfrak{q}_1 \mathfrak{q}_2$, yani ideallerin bir çarpımıdır ve Bölüm 10 bunu, ideallerin çarpanlara ayrıldığı ama elemanların ayrılmadığı halkalara genişletir.

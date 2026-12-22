@@ -1,7 +1,7 @@
 ---
 title: "Korunan nicelikler"
 source: content/N9-partial-differential-equations/02-transport-characteristics/05-pfo-continuity.md
-source_hash: "47c207c3"
+source_hash: "3decfefd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Yayılan bir akış yoğunluğu küçültür.
 [[liouville-formula|Liouville formülü]] çözüme geometrik bir biçim verir. $J_t(\xi) = \det D\varphi_t(\xi)$, akışın Jacobi determinantı olsun. $\xi$'deki küçük bir hacmin $t$ anında ne kadar büyümüş olduğunu söyler ve şu geçerlidir:
 $$ J_t(\xi) = \exp \int_0^t (\operatorname{div} b)(\varphi_s(\xi)) \, ds > 0 . $$ {#eq:pfo-jacobian}
 
-::: proposition prop:pfo-continuity (Bir akışın taşıdığı yoğunluk)
+::: proposition prop:pfo-continuity (Bir akışın taşıdığı yoğunluk) {lean="none: needs the Liouville formula for the Jacobian of a flow, which Mathlib does not have"}
 $b \colon \mathbb{R}^n \to \mathbb{R}^n$, $C^2$ sınıfından olsun, $x' = b(x)$'in her maksimal çözümü her zaman için var olsun ve $\rho_0 \in C^1(\mathbb{R}^n)$ olsun. O zaman @eq:pfo-continuity denkleminin, $\mathbb{R}^n \times [0, \infty)$ üzerinde $C^1$ sınıfından ve $\rho(x, 0) = \rho_0(x)$ olan tek bir $\rho$ çözümü vardır; bu çözüm şudur:
 $$ \rho(x, t) = \rho_0\big( \varphi_{-t}(x) \big) \, J_{-t}(x) , \qquad J_{-t}(x) = \det D\varphi_{-t}(x) . $$ {#eq:pfo-density}
 $A \subseteq \mathbb{R}^n$ ölçülebilirse ve $\rho_0$, $A$ üzerinde integrallenebilirse şu geçerlidir:

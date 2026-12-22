@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/solutions.md
-source_hash: "61f9d872"
+source_hash: "0bf5fbf5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Bölüm dönüşümü ve homeomorfizma örten olduğundan bu dönüşüm örtend
 ::: solution exr:cw-s-infinity
 1. Bir $\gamma \colon I \to S^\infty$ ilmeğinin görüntüsü kompakttır. @thm:cw-compact-finite gereğince yalnızca sonlu sayıda açık hücreyle kesişir, bu yüzden sonlu bir iskeletin, yani bir $S^n$'nin içindedir. O zaman $\gamma$ aynı zamanda $S^{n+1}$ içindedir ve @prop:fgrp-sphere gereğince orada sıfıra homotoptur. Homotopi $S^\infty$'da da bir homotopidir. İki nokta, $n \ge 1$ olan ortak bir $S^n$ içindedir, bu yüzden $S^\infty$ aynı zamanda yol bağlantılıdır.
 2. $x_k$, $x$'in sıfırdan farklı ilk koordinatı olsun. $O(x)$'in $k$. koordinatı tek $k$ için $0$'dır, çift $k$ için de $k/2 < k$ olduğundan $x_{k/2} = 0$'dır. Demek ki $(1 - t) x + t O(x)$'in $k$. koordinatı $(1 - t) x_k$'dir ve bu, $t < 1$ için sıfırdan farklıdır. $t = 1$ için vektör $O(x)$'tir; bu bir birim vektördür. $O(x)$'in birinci koordinatı $0$'dır, bu yüzden $O(x)$, $e_1$'e diktir. Böylece $|\cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1|^2 = \cos^2(\pi t / 2) + \sin^2(\pi t / 2) = 1$ olur.
-3. $F'(x, t)$, madde 2'deki birinci vektörün uzunluğuna bölünmüş hâli ve $G'(x, t) = \cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1$ olsun. O zaman $F'$, birim dönüşümden $O$'ya bir homotopidir ve $G'$, $O$'dan $e_1$'deki sabit dönüşüme bir homotopidir. $S^n \times I$ üzerinde iki formül de $S^{2n}$'ye giden sürekli dönüşümler ile ardından gelen, $S^{2n}$'nin $S^\infty$'a içerme dönüşümünün bileşkesidir. @def:cw-complex tanımının 3. koşulu ve @lem:htpy-quotient-product gereğince, @prop:cw-s-infinity önermesinin ispatındaki gibi, $S^\infty \times I$ üzerinde süreklidirler. Birleştirildiklerinde $S^\infty$'u büzerler.
+3. $F'(x, t)$, madde 2'deki birinci vektörün uzunluğuna bölünmüş hâli ve $G'(x, t) = \cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1$ olsun. O zaman $F'$, birim dönüşümden $O$'ya bir homotopidir ve $G'$, $O$'dan $e_1$'deki sabit dönüşüme bir homotopidir. $S^n \times I$ üzerinde iki formül de $S^{2n+1}$'e giden sürekli dönüşümler ile ardından gelen, $S^{2n+1}$'in $S^\infty$'a içerme dönüşümünün bileşkesidir. Kürenin $S^{2n+1}$ olmasının nedeni, $O$'nun $n + 1$ numaralı koordinatı $2n + 2$ numaralı yere taşımasıdır. @def:cw-complex tanımının 3. koşulu ve @lem:htpy-quotient-product gereğince, @prop:cw-s-infinity önermesinin ispatındaki gibi, $S^\infty \times I$ üzerinde süreklidirler. Birleştirildiklerinde $S^\infty$'u büzerler.
 :::
 
 ::: solution exr:cw-name-words

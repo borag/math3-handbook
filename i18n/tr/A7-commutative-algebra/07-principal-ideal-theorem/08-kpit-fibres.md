@@ -1,7 +1,7 @@
 ---
 title: "Lifler"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/08-kpit-fibres.md
-source_hash: "389da546"
+source_hash: "88ab8352"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \dim B \le \dim A + \dim B/\mathfrak{m}B . $$ {#eq:kpit-fibre}
 $d = \dim A$ ve $e = \dim B/\mathfrak{m}B$ olsun; @cor:kpit-local-finite gereğince ikisi de sonludur. @thm:kpit-converse teoreminin 2. maddesi gereğince $\operatorname{rad}(x_1, \dots, x_d) = \mathfrak{m}$ olan $x_1, \dots, x_d \in \mathfrak{m}$ vardır. @prop:nart-radical-power gereğince bir $r$ için $\mathfrak{m}^r \subseteq (x_1, \dots, x_d)$ olur. Aynı biçimde, $B/\mathfrak{m}B$ yerel halkasına uygulandığında, $\mathfrak{n}^t \subseteq \mathfrak{m}B + (y_1, \dots, y_e)$ olan $y_1, \dots, y_e \in \mathfrak{n}$ ve $t \ge 1$ vardır. $K$, $B$'nin $\varphi(x_i)$'ler ve $y_j$'ler tarafından üretilen ideali olsun. O zaman
 $$ \mathfrak{n}^{tr} \subseteq (\mathfrak{m}B + (y_1, \dots, y_e))^r \subseteq \mathfrak{m}^r B + (y_1, \dots, y_e) \subseteq K . $$
 Demek ki $\mathfrak{n}$, $K$'yi içeren biricik asaldır ve $K$'nin $d + e$ üreteci vardır. @thm:kpit-height gereğince $\dim B = \operatorname{ht}(\mathfrak{n}) \le d + e$ olur.
+:::
+
+::: lean prop:kpit-fibre-dimension
 :::
 
 ::: example ex:kpit-blow-up (Fazla büyük bir lif)

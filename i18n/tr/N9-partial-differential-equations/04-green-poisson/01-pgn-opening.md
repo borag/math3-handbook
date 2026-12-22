@@ -1,7 +1,7 @@
 ---
 title: "Bir nokta yük"
 source: content/N9-partial-differential-equations/04-green-poisson/01-pgn-opening.md
-source_hash: "3667ceea"
+source_hash: "02ed9a2b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ u(x) = \int_{\mathbb{R}^n} \Phi(x - y) f(y) \, dy = \int_{\mathbb{R}^n} \Phi(
 
 İntegraller yakınsar, çünkü $\Phi$ yerel integrallenebilirdir, $f$ ise sınırlıdır ve uzakta sıfırdır. $-\Delta u = f$ denklemine **Poisson denklemi** (Poisson's equation) denir.
 
-::: theorem thm:pgn-newtonian (Newton potansiyeli Poisson denklemini çözer)
+::: theorem thm:pgn-newtonian (Newton potansiyeli Poisson denklemini çözer) {lean="none: Mathlib has no Newtonian potential and no derivative of a convolution with a singular kernel"}
 $f$, $\mathbb{R}^n$ üzerinde $C^1$ sınıfından olsun ve bir $B(0, R)$ yuvarının dışında $f = 0$ olsun. O zaman $f$'nin $u$ Newton potansiyeli $\mathbb{R}^n$ üzerinde $C^2$ sınıfındandır ve $-\Delta u = f$'dir. Bütün $i$ ve $j$'ler için şunlar geçerlidir:
 $$ \partial_i u(x) = \int \partial_i \Phi(z) \, f(x - z) \, dz , \qquad \partial_j \partial_i u(x) = \int \partial_i \Phi(z) \, \partial_j f(x - z) \, dz . $$ {#eq:pgn-derivatives}
 :::

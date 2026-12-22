@@ -1,7 +1,7 @@
 ---
 title: "Mutlak yakınsak Fourier serileri"
 source: content/N8-fourier-analysis/03-l2-theory/05-ltwo-absolute.md
-source_hash: "fe6dfd58"
+source_hash: "87b1acbf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ eşitliğini ve eşitsizliğini sağlar; bu, $f$ ve $g$ fonksiyonları $L^2(\mat
 
 @thm:ltwo-sobolev-embedding, $s > \frac12$ için $H^s(\mathbb{T})$'yi Wiener cebirinin içine yerleştirir. Süreklilik yetmez: Fourier serisi bir noktada ıraksayan sürekli fonksiyonlar vardır (@thm:fejr-divergent) ve bunlar için $\sum |\hat f(n)| < \infty$ olamaz. Türevler kullanılmadan ifade edilen bir pürüzsüzlük koşulu, Hölder sürekliliğidir (@def:mcont-holder). $f$, $2\pi$ periyotlu bir fonksiyon olarak okunmak üzere, bütün gerçek $x, y$ sayıları için $|f(x) - f(y)| \le C |x - y|^{\alpha}$ ise çember üzerindeki $f$ fonksiyonuna $\alpha$ mertebesinden Hölder sürekli deriz.
 
-::: theorem thm:ltwo-bernstein (Mutlak yakınsaklık üzerine Bernstein teoremi)
+::: theorem thm:ltwo-bernstein (Mutlak yakınsaklık üzerine Bernstein teoremi) {lean="none: Mathlib has no Bernstein theorem on absolute convergence for Hölder functions"}
 $\frac12 < \alpha \le 1$ olsun ve $f$, çember üzerinde $C$ sabitiyle $\alpha$ mertebesinden Hölder sürekli olsun. O zaman $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$ olur ve $f$'nin Fourier serisi $f$'ye mutlak ve düzgün yakınsar.
 :::
 

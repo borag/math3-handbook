@@ -1,7 +1,7 @@
 ---
 title: "Filtrasyonlar ve adik topoloji"
 source: content/A7-commutative-algebra/08-completion-artin-rees/02-acmp-topology.md
-source_hash: "66874602"
+source_hash: "402fe9b4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu bölüm boyunca $A$, $1$ elemanı olan değişmeli bir halka, $I$, $A$'nın b
 Bir $A$-modülü $M$'nin bir filtrasyonu, alt modüllerden oluşan bir $M = M_0 \supseteq M_1 \supseteq M_2 \supseteq \cdots$ zinciridir. Her $n \ge 0$ için $I M_n \subseteq M_{n+1}$ olduğunda bu bir $I$-filtrasyonudur.
 :::
 
+::: lean def:acmp-filtration
+:::
+
 $I$'nın kuvvetleri $M_n = I^nM$ filtrasyonunu verir. Bir $N \subseteq M$ alt modülünün bu türden iki filtrasyonu vardır: kendi $I^nN$ kuvvetleri ve indüklenen $N \cap I^nM$ filtrasyonu. İkisi de $I$-filtrasyonudur ve $I^nN \subseteq N \cap I^nM$ olur. Birbirlerinden ne kadar uzak olabilecekleri @sec:acmp-artin-rees kısmının konusudur.
 
 ## Bir filtrasyondan bir topoloji
@@ -20,6 +23,9 @@ $(M_n)$, $M$'nin bir filtrasyonu olsun. Bir $U \subseteq M$ alt kümesi, her $x 
 
 ::: definition def:acmp-adic-topology ($I$-adik topoloji)
 Bir $A$-modülü $M$ üzerindeki **$I$-adik topoloji** ($I$-adic topology), $M_n = I^nM$ filtrasyonunun verdiği topolojidir. $M = A$ için bu, $A$ halkasının $I$-adik topolojisidir.
+:::
+
+::: lean def:acmp-adic-topology
 :::
 
 $A$ içinde çarpma da süreklidir: $(x + I^n)(y + I^n) \subseteq xy + I^n$. $A \times M \to M$ dönüşümü aynı nedenle süreklidir. @fig:acmp-filtration, $0$'ın $I^nM$ komşuluklarını gösterir.
@@ -40,6 +46,9 @@ $I$-adik topoloji için bu, $\bigcap_n I^nM = 0$ koşuludur ve @sec:acmp-krull-i
 $(M_n)$, $M$'nin bir $I$-filtrasyonu olsun. Her $n \ge c$ için $I M_n = M_{n+1}$ olan bir $c \ge 0$ varsa buna **kararlı $I$-filtrasyonu** (stable $I$-filtration) denir.
 :::
 
+::: lean def:acmp-stable
+:::
+
 O zaman her $n \ge 0$ için $M_{n+c} = I^nM_c$ olur. $(I^nM)$ filtrasyonu $c = 0$ ile kararlıdır. $I = (2)$ ile $\mathbb{Z}$ içinde $\mathbb{Z}, \mathbb{Z}, \mathbb{Z}, (2), (4), (8), \dots$ zinciri $c = 2$ ile kararlıdır. $M_n = \mathbb{Z}$ sabit zinciri, kararlı olmayan bir $I$-filtrasyonudur ve topolojisinin yalnızca iki açık kümesi vardır.
 
 ::: proposition prop:acmp-same-topology (Kararlı filtrasyonlar aynı topolojiyi verir)
@@ -50,6 +59,9 @@ Demek ki iki filtrasyon da $M$'nin $I$-adik topolojisini tanımlar.
 
 ::: proof
 Her $n \ge c$ için $I M_n = M_{n+1}$ ve $I M'_n = M'_{n+1}$ olacak biçimde $c$ seçin. Her $n$ için $I M'_n \subseteq M'_{n+1}$ ve $M'_0 = M$ olduğundan tümevarım $I^nM \subseteq M'_n$ verir. Demek ki $M_{n+c} = I^nM_c \subseteq I^nM \subseteq M'_n$ olur. Öteki kapsama simetri gereğince geçerlidir. @eq:acmp-bounded gereğince her $M'_n$ bir $M_m$'yi içerir ve tersine, dolayısıyla açık kümeler aynıdır. İki filtrasyondan biri $(I^nM)$ olabilir.
+:::
+
+::: lean prop:acmp-same-topology
 :::
 
 Filtrasyonlar, indisin sınırlı bir kaymasıyla farklılaşır ve bu, topolojilerin eşitliğinden daha güçlüdür. $I = (2)$ ile $\mathbb{Z}$ içinde $M_n = (4^n)$ zinciri $I$-adik topolojiyi verir, ama hiçbir $c$, her $n$ için $(2^{n+c}) \subseteq (4^n)$ koşulunu sağlamaz.

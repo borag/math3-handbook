@@ -1,7 +1,7 @@
 ---
 title: "Zamanda geriye doğru"
 source: content/N9-partial-differential-equations/08-energy-methods/07-pne-backward.md
-source_hash: "32f11cde"
+source_hash: "4c44d80a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sıcaklığı her yerde $0$ olan bir cisim buluyorsunuz. Yüzeyi hep $0$'da tutu
 Bir evrim probleminin, $T$ anında uyuşan $[0, T]$ üzerindeki herhangi iki çözümü bütün $0 \le t \le T$ anlarında uyuşuyorsa, problem **geriye doğru teklik** (backward uniqueness) özelliğini taşır.
 :::
 
-::: theorem thm:pne-backward (Isı için geriye doğru teklik)
+::: theorem thm:pne-backward (Isı için geriye doğru teklik) {lean="none: needs the log-convexity of the L2 norm along the heat flow on a bounded domain with the Green identity, which Mathlib does not have"}
 $U$ sınırlı ve sınırı pürüzsüz olsun, $T > 0$ olsun ve $u_1$ ile $u_2$, $\bar U \times [0, T]$ üzerinde $C^2$ sınıfından olsun. $U \times [0, T]$'de $\partial_t u_1 - \Delta u_1 = \partial_t u_2 - \Delta u_2$ ve $\partial U \times [0, T]$ üzerinde $u_1 = u_2$ olsun. $t = T$'de $u_1 = u_2$ ise $\bar U \times [0, T]$ üzerinde $u_1 = u_2$'dir.
 :::
 

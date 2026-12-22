@@ -1,7 +1,7 @@
 ---
 title: "Dalgalar"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/03-pfs-wave.md
-source_hash: "45b8f65b"
+source_hash: "378855d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \langle W, \varphi \rangle = \int_0^\infty \int_{\mathbb{R}^n} \varphi(x, t) 
 $1$, $2$ ve $3$ boyutta $W_1$ çekirdekleri, orijine uzaklığa göre. $n = 1$ için yoğunluk $\frac12$'dir. $n = 2$ için orijinde $\frac{1}{2\pi} = 0.159$'dur ve kenarda sonsuzdur. $n = 3$ için bir yoğunluk yoktur: $1$ kütlesi birim kürenin üzerindedir ve ok onu gösterir. Üçünün de toplam kütlesi $1$'dir.
 :::
 
-::: theorem thm:pfs-wave (Bir, iki ve üç boyutta dalga çekirdekleri)
+::: theorem thm:pfs-wave (Bir, iki ve üç boyutta dalga çekirdekleri) {lean="none: Mathlib has no wave kernels as distributions and no surface measures on spheres with their Fourier transform"}
 $n \in \{ 1, 2, 3 \}$ olsun.
 
 1. $t > 0$ için $W_t$ ölçüsünün toplam kütlesi $t$'dir ve bütün $\xi \in \mathbb{R}^n$ için $\int e^{-2\pi i x \cdot \xi} \, dW_t(x) = S_t(\xi)$'dir.
@@ -69,7 +69,7 @@ bu bir *gecikmeli potansiyeldir*. $t < 0$ için $f = 0$ ise bu, @eq:pwv-retarded
 
 ## Geçmişi olmayan başka çözüm yoktur
 
-::: proposition prop:pfs-forward (İleri çözümün tekliği)
+::: proposition prop:pfs-forward (İleri çözümün tekliği) {lean="none: needs the uniqueness for the wave equation for distributions, which Mathlib does not have"}
 $n \in \{ 1, 2, 3 \}$ olsun.
 
 1. $D \in \mathcal{D}'(\mathbb{R}^n \times \mathbb{R})$, $\Box D = 0$'ı sağlıyorsa ve açık $\{ t < 0 \}$ kümesi üzerinde $D = 0$ ise $D = 0$'dır.

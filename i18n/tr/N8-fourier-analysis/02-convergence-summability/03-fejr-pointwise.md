@@ -1,7 +1,7 @@
 ---
 title: "Bir noktada yakınsaklık"
 source: content/N8-fourier-analysis/02-convergence-summability/03-fejr-pointwise.md
-source_hash: "94a8e383"
+source_hash: "591a7330"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bu kısmın sonuçları Bölüm 1'deki Riemann-Lebesgue lemmasına dayanır: int
 Sinüsün toplam formülü, $D_N$'nin kapalı biçimini ikiye ayırır:
 $$ D_N(t) = \frac{\sin Nt \cos \frac{t}{2} + \cos Nt \sin \frac{t}{2}}{\sin \frac{t}{2}} = \sin Nt \cot \frac{t}{2} + \cos Nt , \qquad 0 < |t| \le \pi . $$ {#eq:fejr-dirichlet-split}
 
-::: proposition prop:fejr-localization (Yerelleştirme)
+::: proposition prop:fejr-localization (Yerelleştirme) {lean="none: Mathlib has no Dirichlet kernel and no localization principle"}
 1. $g$, $[-\pi, \pi]$ üzerinde integrallenebilir ve $0 < \delta \le \pi$ olsun. O zaman $N \to \infty$ iken $\int_{\delta \le |t| \le \pi} g(t) D_N(t) \, dt \to 0$ olur.
 2. $f$ ve $g$ çember üzerinde integrallenebilir ve $\theta$'yı içeren bir açık aralık üzerinde eşit olsun. O zaman $N \to \infty$ iken $S_N f(\theta) - S_N g(\theta) \to 0$ olur.
 :::
@@ -39,7 +39,7 @@ Madde 2'ye **Riemann yerelleştirme ilkesi** (Riemann localization principle) de
 $D_N$ çift fonksiyon olduğundan, $[-\pi, 0]$ üzerinde $t \mapsto -t$ değişken değiştirmesi @prop:fejr-dirichlet-formula içindeki integrali $[0, \pi]$ üzerine katlar. $\frac{1}{2\pi} \int_0^\pi D_N = \frac12$ ile bu, her $c$ sayısı için şunu verir:
 $$ S_N f(\theta) - c = \frac{1}{2\pi} \int_0^\pi \varphi(t) D_N(t) \, dt , \qquad \varphi(t) = f(\theta + t) + f(\theta - t) - 2c . $$ {#eq:fejr-symmetric}
 
-::: theorem thm:fejr-dini (Dini testi)
+::: theorem thm:fejr-dini (Dini testi) {lean="none: Mathlib has no Dini test for pointwise convergence of Fourier series"}
 $f$ çember üzerinde integrallenebilir, $\theta$ bir nokta, $c$ bir sayı ve $\varphi$, @eq:fejr-symmetric içindeki gibi olsun. Eğer
 $$ \int_0^\pi \frac{|\varphi(t)|}{t} \, dt < \infty , $$
 ise $N \to \infty$ iken $S_N f(\theta) \to c$ olur.
@@ -63,7 +63,7 @@ $(-\pi, \pi)$ üzerinde $v(\theta) = \theta$ testere dişi, her $\theta \in (-\p
 
 İkinci test bunun yerine $\theta$ yakınında sınırlı değişim ister. İspatı, $D_N$'nin aralıklar üzerindeki integralleri için bir sınır gerektirir.
 
-::: lemma lem:fejr-dirichlet-integrals (Dirichlet çekirdeğinin integralleri sınırlıdır)
+::: lemma lem:fejr-dirichlet-integrals (Dirichlet çekirdeğinin integralleri sınırlıdır) {lean="none: Mathlib has no Dirichlet kernel"}
 $M = \sup \big\{ \big| \int_a^b D_N(t) \, dt \big| : N \ge 0, \ 0 \le a \le b \le \pi \big\}$ sayısı sonludur.
 :::
 
@@ -76,7 +76,7 @@ Sonra, $(0, \pi]$ üzerinde $h(t) = \frac{1}{\sin(t/2)} - \frac{2}{t}$ olsun. $h
 $$ \Big| \int_a^b D_N(t) \, dt \Big| \le 2 \Big| \int_{(N + \frac12) a}^{(N + \frac12) b} \frac{\sin u}{u} \, du \Big| + \pi H \le 6 + \pi H . $$
 :::
 
-::: theorem thm:fejr-jordan (Dirichlet ve Jordan'ın testi)
+::: theorem thm:fejr-jordan (Dirichlet ve Jordan'ın testi) {lean="none: Mathlib has no Dirichlet-Jordan test for functions of bounded variation"}
 $f$ çember üzerinde gerçek değerli ve integrallenebilir olsun ve bir $\eta \in (0, \pi]$ için $f$, $[\theta - \eta, \theta + \eta]$ üzerinde sınırlı değişimli olsun. O zaman $f(\theta+)$ ve $f(\theta-)$ tek yönlü limitleri vardır ve şu geçerlidir:
 $$ S_N f(\theta) \to \tfrac12 \big( f(\theta+) + f(\theta-) \big) \qquad (N \to \infty) . $$
 :::

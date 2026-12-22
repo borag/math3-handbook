@@ -1,7 +1,7 @@
 ---
 title: "Rüzgârda bir bulut"
 source: content/N9-partial-differential-equations/02-transport-characteristics/01-pfo-opening.md
-source_hash: "faa25105"
+source_hash: "5a639be3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $$ u_t + b \cdot \nabla u + cu = f(x, t) . $$ {#eq:pfo-source}
 $x = \xi + bt$ doğrusu boyunca $z(t) = u(\xi + bt, t)$ fonksiyonu $z' = -cz + f(\xi + bt, t)$ doğrusal denklemini sağlar. Çözümü şudur:
 $$ z(t) = e^{-ct} g(\xi) + \int_0^t e^{-c(t - s)} f(\xi + bs, s) \, ds . $$
 
-::: proposition prop:pfo-source (Kaynak ve sönüm)
+::: proposition prop:pfo-source (Kaynak ve sönüm) {lean="none: Mathlib has no uniqueness for the transport equation with a source along the lines x + bt, and no differentiation of the parameter integral with the moving argument"}
 $b \in \mathbb{R}^n$, $c \in \mathbb{R}$ ve $g \in C^1(\mathbb{R}^n)$ olsun. $f$, $\mathbb{R}^n \times [0, \infty)$ üzerinde sürekli olsun ve orada sürekli olan $\partial f/\partial x_i$ türevleri bulunsun. O zaman @eq:pfo-source denkleminin, $\mathbb{R}^n \times [0, \infty)$ üzerinde $C^1$ sınıfından ve $u(x, 0) = g(x)$ olan tek bir çözümü vardır:
 $$ u(x, t) = e^{-ct} g(x - bt) + \int_0^t e^{-c(t - s)} f\big( x - b(t - s), s \big) \, ds . $$ {#eq:pfo-source-solution}
 :::

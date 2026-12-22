@@ -1,7 +1,7 @@
 ---
 title: "Ayrık gerçekleşme"
 source: content/D4-probabilistic-method/08-correlation-inequalities/06-corr-bk.md
-source_hash: "aa9efc20"
+source_hash: "907dd23f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:corr-disjoint-occurrence (Ayrık gerçekleşme)
 $n \ge 0$ olsun ve $\mathcal{A}, \mathcal{B}$, $[n]$'nin alt kümelerinden oluşan aileler olsun. $T \cap K = S \cap K$ olan her $T$, $\mathcal{A}$'da ve $T \cap L = S \cap L$ olan her $T$, $\mathcal{B}$'de olacak biçimde ayrık $K, L \subseteq [n]$ kümeleri varsa bir $S \subseteq [n]$ kümesi $\mathcal{A} \square \mathcal{B}$'dedir. $\mathcal{A} \square \mathcal{B}$ ailesi, $\mathcal{A}$ ile $\mathcal{B}$'nin *ayrık gerçekleşmesidir*.
+:::
+
+::: lean def:corr-disjoint-occurrence
 :::
 
 $K$'nin noktaları, öteki noktalar ne yaparsa yapsın $S$'nin $\mathcal{A}$'da olduğuna, $L$'nin noktaları da $\mathcal{B}$'de olduğuna sertifika olur. Her zaman $\mathcal{A} \square \mathcal{B} \subseteq \mathcal{A} \cap \mathcal{B}$'dir; $T = S$ alın. $\mathcal{A} = \mathcal{P}([n])$ ise $K = \emptyset$ işe yarar ve $\mathcal{A} \square \mathcal{B} = \mathcal{B}$ olur.

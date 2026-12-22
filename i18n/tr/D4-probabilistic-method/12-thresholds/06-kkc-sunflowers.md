@@ -1,7 +1,7 @@
 ---
 title: "Ayçiçekleri"
 source: content/D4-probabilistic-method/12-thresholds/06-kkc-sunflowers.md
-source_hash: "0523b7f4"
+source_hash: "b95c59ce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:kkc-sunflower (Ayçiçeği)
 $r \ge 1$ olsun. $r$ farklı kümeden oluşan bir $S_1, \dots, S_r$ ailesinde, $i \ne j$ olan bütün $S_i \cap S_j$ ikili kesişimleri aynı $K$ kümesiyse aileye $r$ taç yapraklı bir **ayçiçeği** (sunflower) denir. $K$ kümesi *çekirdek*, $S_i \setminus K$ kümeleri *taç yapraklardır*.
+:::
+
+::: lean def:kkc-sunflower
 :::
 
 Bir ayçiçeğinin taç yaprakları ikişer ikişer ayrıktır, çünkü iki taç yapraktaki bir nokta bir kesişimde, dolayısıyla $K$'de olurdu. Tersine, hepsi $K$'yi içeren ve $K$'nin dışındaki kısımları ikişer ikişer ayrık olan farklı kümeler bir ayçiçeği oluşturur. İkişer ikişer ayrık kümeler, çekirdeği boş olan bir ayçiçeği oluşturur. Bir küme, bir taç yapraklı bir ayçiçeğidir ve herhangi iki farklı küme, iki taç yapraklı bir ayçiçeği oluşturur. @fig:kkc-sunflower bir örnek gösteriyor.
@@ -30,6 +33,9 @@ $r = 1$ için herhangi bir üye tek başına bir ayçiçeğidir. $r \ge 2$ olsun
 $w \ge 1$ olsun ve $\mathcal{A}$, her birinin büyüklüğü $w$ olan, birbirinden farklı, sayıları $w! \, (r - 1)^w$'den çok kümelerden oluşan bir aile olsun. İkişer ikişer ayrık üyelerden oluşan en büyük bir $D_1, \dots, D_k$ alt ailesi seçin. $k \ge r$ ise $D_1, \dots, D_r$, çekirdeği boş olan bir ayçiçeğidir. Öteki durumda $k \le r - 1$'dir ve $U = D_1 \cup \dots \cup D_k$ birleşiminin en çok $w (r - 1)$ noktası vardır. $\mathcal{A}$'nın her üyesi $U$ ile kesişir, çünkü öteki durumda ayrık alt aileye katılabilirdi. Demek ki bir $x \in U$ noktası, $\mathcal{A}$'nın
 $$ \frac{w! \, (r - 1)^w}{w (r - 1)} = (w - 1)! \, (r - 1)^{w-1} $$
 sayısından çok üyesinin içindedir. Bu üyelerden $x$'i çıkarın. Sonuçlar, büyüklüğü $w - 1$ olan farklı kümelerdir ve sayıları $(w - 1)! (r - 1)^{w-1}$'den çoktur. Tümevarımla, bunların $r$ tanesi, bir $K$ çekirdeği olan bir ayçiçeği oluşturur. $x$'i geri eklemek, $\mathcal{A}$'nın, bütün ikili kesişimleri $K \cup \{x\}$ olan $r$ farklı üyesini verir.
+:::
+
+::: lean thm:kkc-erdos-rado
 :::
 
 Sınır $(r - 1)^w$'nin altına düşemez. Her birinde $r - 1$ nokta olan $w$ ayrık blok ve her blokta bir noktası olan $(r - 1)^w$ kümeyi alın. Bunların $r$ tanesinin bir ayçiçeği oluşturduğunu varsayın. Bunlar farklıdır, dolayısıyla en az ikisinin farklı noktalar seçtiği bir $B$ bloğu vardır. İkisi $B$'nin aynı noktasını seçseydi o nokta çekirdekte olurdu ve o zaman hepsi onu seçerdi. Demek ki $r$ küme, yalnızca $r - 1$ noktası olan $B$'nin $r$ farklı noktasını seçer. Dolayısıyla ailede $r$ taç yapraklı bir ayçiçeği yoktur. Erdős ve Rado, yalnızca $r$'ye bağlı bir $C_r$ sabiti için $C_r^w$ kümenin yeterli olduğu sanısını ortaya attı [@erdosrado1960]. Bu, *ayçiçeği sanısıdır*. OpenAI'ın 24 Kasım 2026 tarihli bir ön baskısı, burada verilen ifade için Lean'de biçimsel bir ispatla birlikte, bir ispat verdiğini öne sürüyor [@openai2026b]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Ön baskı, $C_r$'nin $r$ mertebesinde olup olamayacağını açık bırakır.

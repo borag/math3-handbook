@@ -1,7 +1,7 @@
 ---
 title: "Çözümü hesaplamak"
 source: content/N9-partial-differential-equations/05-heat-equation/09-pht-schemes.md
-source_hash: "e2e08af9"
+source_hash: "0f702c83"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $N = 20$ ile @eq:pht-explicit açık şeması, $20$ adımdan sonra; başlangıç
 $$ -\lambda U_{j-1}^{k+1} + (1 + 2\lambda) U_j^{k+1} - \lambda U_{j+1}^{k+1} = U_j^k , \qquad 0 < j < N , $$ {#eq:pht-implicit}
 burada $U_0^{k+1} = U_N^{k+1} = 0$'dır. Bu, *kapalı şemadır*. Şimdi her adım $N - 1$ doğrusal denklem çözer.
 
-::: proposition prop:pht-implicit (Kapalı şema)
+::: proposition prop:pht-implicit (Kapalı şema) {lean="none: needs the invertibility of the tridiagonal matrix of the implicit scheme and the error bound of the scheme, a long computation not done here"}
 Her $\lambda > 0$ için @eq:pht-implicit denklemlerinin tek bir çözümü vardır ve @prop:pht-explicit önermesinin 1 ve 2. maddeleri, aynı @eq:pht-scheme-error sınırıyla, kapalı şema için geçerlidir.
 :::
 

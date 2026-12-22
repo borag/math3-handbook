@@ -1,7 +1,7 @@
 ---
 title: "Weyl lemması"
 source: content/N9-partial-differential-equations/03-laplace-equation/07-plp-weyl.md
-source_hash: "7b1e7086"
+source_hash: "36ac00fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Sınır terimi yoktur, çünkü $\varphi$, $\partial U$'nun yakınında $0$'dır
 
 Sağ taraf $u$'nun hiçbir türevini gerektirmez. Her [[locally-integrable-function|yerel integrallenebilir]] $u$ fonksiyonu için anlamlıdır. Sıçramaları ya da kırıkları olan bir fonksiyon bu özdeşliği sağlayabilir mi? Başka denklemler için bu olur. $u_{tt} = u_{xx}$ dalga denklemi için $F(x - t)$ fonksiyonu, yerel integrallenebilir her $F$ ile, karşılık gelen özdeşliği sağlar. Laplace denkleminin böyle çözümleri yoktur.
 
-::: theorem thm:plp-weyl (Laplace operatörü için Weyl lemması)
+::: theorem thm:plp-weyl (Laplace operatörü için Weyl lemması) {lean="none: Mathlib has no Weyl lemma for weakly harmonic functions or distributions"}
 $u$, $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde yerel integrallenebilir olsun ve şu sağlansın:
 $$ \int_U u \, \Delta \varphi \, dx = 0 \qquad \text{şu fonksiyonların her biri için: } \varphi \in C_c^\infty(U) . $$ {#eq:plp-weyl}
 O zaman $U$ üzerinde, hemen her yerde $u = v$ olan tek bir $v$ harmonik fonksiyonu vardır.

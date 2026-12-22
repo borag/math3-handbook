@@ -1,7 +1,7 @@
 ---
 title: "Kaynaklar"
 source: content/N9-partial-differential-equations/06-wave-equation/08-pwv-sources.md
-source_hash: "4a71aef3"
+source_hash: "fb9fcd36"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir hoparlör havaya bir süre etki eder. Bu, denklemin sağ tarafında bir $f(x, t)$ kaynağıdır. Duhamel ilkesi (@def:pht-duhamel) gereğince çözüm, her $s$ anı için bir tane olmak üzere, kaynaksız dalgaların bir toplamıdır. $u_{tt}$'li bir denklem için, kısa bir $ds$ süresi boyunca $f(\cdot, s)$ gücündeki bir itme hızı $f(\cdot, s) \, ds$ kadar değiştirir. Demek ki $s$ anında başlayan dalganın başlangıç değeri $0$, başlangıç hızı $f(\cdot, s)$'dir. $\mathbb{R}^3$'te bu dalga, Kirchhoff formülü gereğince, $(t - s) M_{f(\cdot, s)}(x, t - s)$'dir.
 
-::: theorem thm:pwv-retarded (Kaynaklı dalgalar)
+::: theorem thm:pwv-retarded (Kaynaklı dalgalar) {lean="none: Mathlib has no Duhamel principle for the wave equation and no retarded potentials"}
 $f$, $\mathbb{R}^3 \times [0, \infty)$ üzerinde $C^2$ sınıfından olsun. $x \in \mathbb{R}^3$ ve $t \ge 0$ için şunu alın:
 $$ u(x, t) = \int_0^t (t - s) \, M_{f(\cdot, s)}(x, t - s) \, ds . $$ {#eq:pwv-duhamel}
 

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal model
 source: content/P2-statistics/10-least-squares-regression/02-ols-model.md
-source_hash: "ccb807c3"
+source_hash: "2d0fe0d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad E\boldsy
 Burada $\boldsymbol{\beta} \in \mathbb{R}^p$ ve $\sigma^2 > 0$ bilinmeyen parametrelerdir. Buna ek olarak $\boldsymbol{\varepsilon} \sim \mathcal{N}_n(\mathbf{0}, \sigma^2 I_n)$ ise modelin hataları normaldir.
 :::
 
+::: lean def:ols-linear-model
+:::
+
 $\operatorname{Cov}\boldsymbol{\varepsilon} = \sigma^2 I_n$ koşulu, “eşit varyanslar ve korelasyonsuzluk” ifadesinin matris biçimidir (bkz. [[covariance-matrix|kovaryans matrisi]]). Modelin $i$. satırı $Y_i = \mathbf{x}_i^{\mathsf T}\boldsymbol{\beta} + \varepsilon_i$ biçiminde okunur. Burada $\mathbf{x}_i^{\mathsf T}$, $X$'in $i$. satırıdır. Yani $Y_i$'nin beklenen değeri, $i$. satırdaki sayıların bir doğrusal bileşimidir ve ağırlıklar $\beta_1, \dots, \beta_p$ her satır için aynıdır.
 
 ::: definition def:ols-design-matrix (Tasarım matrisi)
 @def:ols-linear-model içindeki $X$ matrisine **tasarım matrisi** (design matrix) denir. Sütunları regresörlerdir. Satırları $\mathbf{x}_1^{\mathsf T}, \dots, \mathbf{x}_n^{\mathsf T}$, $n$ gözlemi tanımlar. Birlerden oluşan bir sütun sabit terim sütunudur ve katsayısı sabit terimdir.
+:::
+
+::: lean def:ols-design-matrix
 :::
 
 @sec:ols-line içindeki basit model için $p = 2$ olur ve tasarım matrisinin satırları $(1, x_i)$ biçimindedir. O zaman $\operatorname{rank} X = p$ koşulu, $x_i$ değerlerinin hepsinin eşit olmadığını söyler. Genel olarak hiçbir sütunun diğerlerinin bir bileşimi olmadığını söyler. Bu koşul olmazsa iki farklı $\boldsymbol{\beta}$ vektörü aynı $X\boldsymbol{\beta}$ ortalamasını verir ve veri onları birbirinden ayıramaz.

@@ -1,7 +1,7 @@
 ---
 title: "Fourier çarpanları ve eliptik denklemler"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/05-fpde-multipliers.md
-source_hash: "fc3ea7a2"
+source_hash: "1278b34f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Madde 2, türevler için kuraldır (@prop:tdis-rules), 1. madde ise $\sum_j (2\p
 
 $u - \Delta u = f$'yi çözmek için, sıfırı olmayan $1 + 4\pi^2 |\xi|^2$'ye böleriz. $1 - \Delta$ gibi, büyük $|\xi|$ için çarpanının mutlak değeri, bir sabit ile $|\xi|^2$'nin çarpımından küçük olmayan bir operatöre *eliptik* denir. Sıradaki teorem $u$'ya $f$'den iki fazla türev verir.
 
-::: theorem thm:fpde-elliptic (İki türev kazancı)
+::: theorem thm:fpde-elliptic (İki türev kazancı) {lean="none: Mathlib has Bessel potentials and Sobolev spaces for the operator 1 minus (2 pi) to the power -2 times the Laplacian, but not the solution of u minus the Laplacian of u equal to f with these bounds"}
 $f \in \mathcal{S}'(\mathbb{R}^n)$ olsun. $u - \Delta u = f$ olan yalnızca bir $u \in \mathcal{S}'(\mathbb{R}^n)$ vardır. Bu, $\hat u = \frac{\hat f}{1 + 4\pi^2 |\xi|^2}$ ile verilir. Bir $s \in \mathbb{R}$ için $f \in H^s(\mathbb{R}^n)$ ise $u \in H^{s + 2}(\mathbb{R}^n)$'dir ve şu geçerlidir:
 $$ \lVert u \rVert_{H^{s + 2}} \le \lVert f \rVert_{H^s} \le 4\pi^2 \lVert u \rVert_{H^{s + 2}} . $$ {#eq:fpde-elliptic}
 $f \in \mathcal{S}(\mathbb{R}^n)$ ise $u \in \mathcal{S}(\mathbb{R}^n)$'dir.

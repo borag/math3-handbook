@@ -1,7 +1,7 @@
 ---
 title: "Zayıf Nullstellensatz"
 source: content/A7-commutative-algebra/06-nullstellensatz/03-nlst-weak.md
-source_hash: "99e953f2"
+source_hash: "bfc83d64"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $k$ cebirsel kapalı bir cisim ve $P = k[x_1, \dots, x_n]$ olsun.
 1. $\mathfrak{m}$, $P$'nin bir maksimal ideali olsun. @prop:nlst-residue-fields önermesinin 1. maddesi gereğince $k \to P/\mathfrak{m}$ dönüşümü bir izomorfizmadır. Demek ki her $i$ için $x_i - a_i \in \mathfrak{m}$ olan bir $a_i \in k$ vardır. O hâlde $\mathfrak{m}_a \subseteq \mathfrak{m}$ olur ve $\mathfrak{m}_a$ maksimal olduğundan ikisi eşittir. $V(\mathfrak{m}_a) = \{a\}$ olduğundan $a$ noktası biriciktir.
 2. $J$ has ideali bir maksimal idealin içindedir ve bu maksimal ideal bir $a$ için $\mathfrak{m}_a$'dır. Her $f \in J$, $\mathfrak{m}_a$ içindedir, dolayısıyla $f(a) = 0$ ve $a \in V(J)$ olur.
 3. @sec:nlst-opening kısmının gösterdiği gibi, bir sertifika ortak sıfırları dışlar. Ortak sıfır yoksa $J = (f_1, \dots, f_m)$ ideali için $V(J) = \emptyset$ olur. 2. madde gereğince $J$ has değildir, dolayısıyla $1 \in J$ olur.
+:::
+
+::: lean thm:nlst-weak
 :::
 
 @fig:nlst-maximal bu birebir eşlemeyi düzlem için gösterir.
@@ -50,6 +53,9 @@ $k$ herhangi bir cisim, $\overline{k}$, $k$'nin bir cebirsel kapanışı ve $P =
 1. $\mathfrak{m}$ maksimal olsun. @prop:nlst-residue-fields gereğince $P/\mathfrak{m}$, $k$'nin sonlu bir genişlemesidir. A5, @thm:aclo-uniqueness gereğince $k$ üzerinde bir $\tau : P/\mathfrak{m} \to \overline{k}$ homomorfizması vardır. $a_i$, $x_i$'nin sınıfının $\tau$ altındaki görüntüsü olsun. O zaman $f(a_1, \dots, a_n)$, $f$'nin sınıfının görüntüsüdür. $\tau$ birebir olduğundan bu, ancak ve ancak $f \in \mathfrak{m}$ ise $0$'dır. Tersine, $f \mapsto f(a)$ değerlendirme homomorfizmasının görüntüsü $k[a_1, \dots, a_n]$'dir. Bu, $k$ üzerinde tam olan bir tamlık bölgesidir, dolayısıyla @prop:intx-field gereğince bir cisimdir ve çekirdek maksimaldir.
 2. Bir has ideal bir maksimal idealin içindedir, dolayısıyla 1. madde bir sıfır verir.
 3. 2\. madde gereğince $P$'nin $(f_1, \dots, f_m)$ ideali has değildir.
+:::
+
+::: lean cor:nlst-any-field
 :::
 
 Rasyonel polinomların karmaşık ortak sıfırı yoksa 3. madde rasyonel katsayılı bir sertifika verir.

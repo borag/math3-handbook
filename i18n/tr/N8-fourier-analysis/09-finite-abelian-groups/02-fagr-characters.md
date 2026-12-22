@@ -1,7 +1,7 @@
 ---
 title: "Karakterler"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/02-fagr-characters.md
-source_hash: "2124f20a"
+source_hash: "ef779381"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $j = 0, \dots, 15$ ve $k = 1, 3, 8, 13$ için $\operatorname{Re} \chi_k(j) = \co
 
 ## Grupların çarpımları
 
-::: proposition prop:fagr-product (Bir çarpımın karakterleri)
+::: proposition prop:fagr-product (Bir çarpımın karakterleri) {lean="none: Mathlib has no description of the characters of a product of finite abelian groups"}
 $G$ ve $H$ sonlu değişmeli gruplar olsun. $\chi$ ve $\psi$, $G$ ve $H$'nin karakterleri ise
 $$ (\chi \otimes \psi)(x, y) = \chi(x) \psi(y) $$ {#eq:fagr-product}
 $G \times H$'nin bir karakteridir. $G \times H$'nin her karakteri, tek bir $(\chi, \psi)$ çifti için bu biçimdedir.

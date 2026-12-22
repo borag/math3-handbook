@@ -1,7 +1,7 @@
 ---
 title: "Fourier katsayıları"
 source: content/N8-fourier-analysis/01-fourier-series/03-fser-coefficients.md
-source_hash: "9d01d09f"
+source_hash: "9371cfaa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ N5, [[poisson-kernel|Poisson çekirdeğini]] tanıttı (@def:harm-poisson-kernel
 $$ P_r(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{i n \theta} = \frac{1 - r^2}{1 - 2 r \cos \theta + r^2} , $$
 burada son eşitlik @eq:harm-kernel gereğincedir.
 
-::: proposition prop:fser-poisson-coefficients (Poisson çekirdeğinin katsayıları)
+::: proposition prop:fser-poisson-coefficients (Poisson çekirdeğinin katsayıları) {lean="none: Mathlib has no Poisson kernel on the circle"}
 $0 \le r < 1$ ve $n \in \mathbb{Z}$ için $\hat P_r(n) = r^{|n|}$'dir. Özel olarak $P_r > 0$ ve $\frac{1}{2\pi} \int_{-\pi}^{\pi} P_r = 1$ olur.
 :::
 

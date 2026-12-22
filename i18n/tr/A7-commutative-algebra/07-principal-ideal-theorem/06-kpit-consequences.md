@@ -1,7 +1,7 @@
 ---
 title: "Sonuçlar"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/06-kpit-consequences.md
-source_hash: "e3e284a7"
+source_hash: "581ac362"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir tek türlü çarpanlama bölgesinde sıfırdan farklı bir $\mathfrak{p}$ as
 
 ::: proposition prop:kpit-ufd (Yüksekliği bir olan asallarla tek türlü çarpanlama)
 Bir $A$ Noether bölgesi, ancak ve ancak $A$ içinde yüksekliği $1$ olan her asal esas ideal ise bir tek türlü çarpanlama bölgesidir.
+:::
+
+::: lean prop:kpit-ufd
 :::
 
 İspat @exr:kpit-ufd alıştırmasıdır. Karşıt için, alıştırmanın gösterdiği gibi, bir Noether bölgesinin sıfırdan farklı ve tersinir olmayan her elemanı indirgenemez elemanların bir çarpımıdır. Öyleyse $a$ indirgenemez ve $\mathfrak{p}$, $(a)$ üzerinde minimal olan bir asal olsun. O zaman @prop:kpit-principal-prime gereğince $\mathfrak{p}$'nin yüksekliği $1$'dir, dolayısıyla $\mathfrak{p} = (p)$ olur. Şimdi $p$, $a$'yı böler ve $a$ indirgenemezdir, dolayısıyla $(a) = (p)$ asaldır. A4, @prop:ufd-prime-criterion ispatı bitirir.
@@ -38,6 +41,9 @@ zincirini verir. Son ideal asaldır, çünkü bölüm halkası $A/\mathfrak{p}_r
 @thm:kpit-converse teoreminin 2. maddesi gereğince, $\mathfrak{p}$'nin $J = (a_1, \dots, a_d)$'yi içeren biricik asal olmasını sağlayan $a_1, \dots, a_d$ vardır. $\mathfrak{q}$, $A[x]$'in $J A[x] \subseteq \mathfrak{q} \subseteq \mathfrak{Q}$ olan bir asalı olsun. O zaman $J \subseteq \mathfrak{q} \cap A \subseteq \mathfrak{p}$, dolayısıyla $\mathfrak{q} \cap A = \mathfrak{p}$ ve $\mathfrak{q} \supseteq \mathfrak{p}[x]$ olur.
 
 $\mathfrak{Q} = \mathfrak{p}[x]$ ise bu, $\mathfrak{Q}$'nun $J A[x]$ üzerinde minimal olduğunu gösterir. $A[x]$ halkası A4, @thm:noeth-hilbert-basis gereğince Noether halkasıdır, dolayısıyla @thm:kpit-height gereğince $\operatorname{ht}(\mathfrak{Q}) \le d$ olur. Aksi hâlde $\mathfrak{Q}/\mathfrak{p}[x]$, $A[x]/\mathfrak{p}[x] \cong k[x]$'in sıfırdan farklı bir asalıdır. Bir $f \in \mathfrak{Q}$'nun sınıfı tarafından üretilir, dolayısıyla $\mathfrak{Q} = \mathfrak{p}[x] + (f)$ olur. Yukarıdaki gibi olan ve $f$'yi içeren bir $\mathfrak{q}$ asalı $\mathfrak{p}[x] + (f) = \mathfrak{Q}$'yu içerir. Demek ki $\mathfrak{Q}$, $(a_1, \dots, a_d, f)$ üzerinde minimaldir ve @thm:kpit-height gereğince $\operatorname{ht}(\mathfrak{Q}) \le d + 1$ olur.
+:::
+
+::: lean thm:kpit-polynomial
 :::
 
 Tümevarımla $\dim A[x_1, \dots, x_n] = \dim A + n$ olur. Bir cisim için bu, yeniden @cor:nlst-polynomial-dimension sonucunun 1. maddesindeki ilk iddiadır, bu kez aşkınlık dereceleri olmadan. $A = \mathbb{Z}$ için $\dim \mathbb{Z}[x_1, \dots, x_n] = n + 1$ verir; bu, @prop:prsp-dim-zx önermesini genişletir.

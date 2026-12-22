@@ -1,7 +1,7 @@
 ---
 title: "Periyodik distribüsyonlar ve Dirac tarağı"
 source: content/N8-fourier-analysis/08-tempered-distributions/06-tdis-comb.md
-source_hash: "6c5ad545"
+source_hash: "db7762fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ $\varphi(x) = e^{-\pi x^2}$ ve $a = 1$ için iki taraf da $\vartheta(1) = 1.0864
 
 ## Periyodik distribüsyonlar
 
-::: definition def:tdis-periodic (Periyodik distribüsyon)
+::: definition def:tdis-periodic (Periyodik distribüsyon) {lean="none: Mathlib has no translations of tempered distributions"}
 $\mathbb{R}$ üzerinde bir **periyodik distribüsyon** (periodic distribution), her $\varphi \in C_c^\infty(\mathbb{R})$ için $T(\varphi(\cdot + 1)) = T(\varphi)$ olan bir $T \in \mathcal{D}'(\mathbb{R})$ distribüsyonudur.
 :::
 
@@ -76,7 +76,7 @@ $T$'nin katsayılarını şöyle tanımlarız:
 $$ c_n(T) = T\big( \eta(x) \, e^{-2\pi i n x} \big) , \qquad n \in \mathbb{Z} . $$ {#eq:tdis-coefficients}
 Bir $F$ fonksiyonu için bu, $\int_{\mathbb{R}} F \eta e^{-2\pi i n x} \, dx = \int_0^1 F(x) \, e^{-2\pi i n x} \sum_k \eta(x + k) \, dx$, yani alışılmış katsayıdır.
 
-::: proposition prop:tdis-periodic (Periyodik distribüsyonların Fourier serileri)
+::: proposition prop:tdis-periodic (Periyodik distribüsyonların Fourier serileri) {lean="none: Mathlib has no periodic distributions and no Fourier series of distributions"}
 1. $T$ bir periyodik distribüsyon olsun. O zaman $T$ ılımlıdır, $c_n(T)$ sayıları $\eta$'nın seçimine bağlı değildir ve öyle $C$ ve $m$ vardır ki her $n$ için $|c_n(T)| \le C (1 + |n|)^m$ olur. $\mathcal{S}'(\mathbb{R})$'de şunlar geçerlidir:
 $$ T = \sum_{n \in \mathbb{Z}} c_n(T) \, e^{2\pi i n x} , \qquad \hat T = \sum_{n \in \mathbb{Z}} c_n(T) \, \delta_n . $$ {#eq:tdis-periodic-series}
 2. $(c_n)$, bir $C$ ve bir $m$ için $|c_n| \le C (1 + |n|)^m$ olan sayılar olsun. O zaman $\sum_n c_n e^{2\pi i n x}$, $\mathcal{S}'(\mathbb{R})$'de, katsayıları $c_n$ olan bir periyodik distribüsyona yakınsar.

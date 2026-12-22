@@ -1,7 +1,7 @@
 ---
 title: "Jacobson halkaları"
 source: content/A7-commutative-algebra/06-nullstellensatz/07-nlst-jacobson.md
-source_hash: "fa5397a2"
+source_hash: "c9f90b0c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Güçlü Nullstellensatz, $k[x_1, \dots, x_n]$'nin bir radikal idealinin maksima
 
 ::: definition def:nlst-jacobson (Jacobson halkası)
 Her asal idealin maksimal ideallerin bir kesişimi olduğu bir halkaya **Jacobson halkası** (Jacobson ring) denir.
+:::
+
+::: lean def:nlst-jacobson
 :::
 
 Başka bir ad, Hilbert halkasıdır. @cor:prsp-radical-primes gereğince her radikal ideal asalların bir kesişimidir. Demek ki $A$ ancak ve ancak şu geçerliyse bir Jacobson halkasıdır:
@@ -38,6 +41,9 @@ $\mathfrak{p}$, $A$'nın sıfırdan farklı bir asalı olsun. $c \notin \mathfra
 Demek ki $A$ bir cisimdir, $A = F$'dir ve $L$, $A$ üzerinde sonludur. $B$ tamlık bölgesi $A$ ile $L$ arasındadır. Demek ki $A$ üzerinde tamdır ve @prop:intx-field gereğince bir cisimdir. $A$ üzerindeki derecesi sonludur.
 :::
 
+::: lean lem:nlst-jacobson
+:::
+
 ::: proposition prop:nlst-jacobson (Jacobson halkaları üzerinde sonlu üreteçli cebirler)
 $A$ bir Jacobson halkası, $B$ ise yapı dönüşümü $\varphi : A \to B$ olan ve sonlu sayıda elemanla üretilen bir $A$-cebiri olsun.
 
@@ -53,6 +59,9 @@ $A$ bir Jacobson halkası, $B$ ise yapı dönüşümü $\varphi : A \to B$ olan 
 1\. madde için $\mathfrak{q}$, $B$'nin bir asalı ve $b \in B$, $b \notin \mathfrak{q}$ olan bir eleman olsun. $B$'nin, $\mathfrak{q}$'yu içeren ama $b$'yi içermeyen bir maksimal ideali gerekir. $b$'nin sınıfının sıfırdan farklı bir $b'$ elemanı olduğu $B' = B/\mathfrak{q}$ tamlık bölgesine geçin. $B'[1/b']$ halkası sıfır değildir, dolayısıyla bir maksimal ideali vardır. $\mathfrak{n}'$, bu idealin $B'$ içindeki ters görüntüsü olsun. $\mathfrak{n}'$, $b'$'yü içermeyen bir asaldır. $B'/\mathfrak{n}'$ tamlık bölgesi, $b'$'nün sınıfı tersinir yapıldığında bir cisim olur. Bu bölge, $A$'nın görüntüsü üzerinde sonlu sayıda elemanla üretilir; bu görüntü bir tamlık bölgesidir ve $A$'nın bir bölüm halkasıdır, dolayısıyla bir Jacobson halkasıdır. @lem:nlst-jacobson gereğince $B'/\mathfrak{n}'$ bir cisimdir. Demek ki $\mathfrak{n}'$, $B'$ içinde maksimaldir ve $B$ içindeki ters görüntüsü, gereken maksimal idealdir.
 :::
 
+::: lean prop:nlst-jacobson
+:::
+
 Önerme, güçlü Nullstellensatz'ın ikinci bir ispatını verir. $P = k[x_1, \dots, x_n]$ bir Jacobson halkası olduğundan $\operatorname{rad}(J)$, $J$'yi içeren maksimal ideallerin kesişimidir. $k$ cebirsel kapalı iken bunlar $a \in V(J)$ olan $\mathfrak{m}_a$ idealleridir ve kesişimleri $I(V(J))$'dir.
 
 ## Tam sayı katsayılı polinom halkalarının kalan sınıfı cisimleri
@@ -63,6 +72,9 @@ $\mathfrak{n}$, $\mathbb{Z}[x_1, \dots, x_n]$'nin bir maksimal ideali olsun. O z
 
 ::: proof
 $\mathbb{Z}$ halkası bir Jacobson halkasıdır ve maksimal idealleri $(p)$'lerdir. @prop:nlst-jacobson önermesinin 2. maddesi gereğince $\mathfrak{n} \cap \mathbb{Z} = (p)$'dir ve kalan sınıfı cismi $\mathbb{F}_p$'nin sonlu bir genişlemesidir, dolayısıyla sonludur. Halka olarak sonlu üreteçli olan bir cisim, bir $n$ ve bir $\mathfrak{n}$ maksimal ideali için $\mathbb{Z}[x_1, \dots, x_n]/\mathfrak{n}$'dir.
+:::
+
+::: lean prop:nlst-z-residue
 :::
 
 $f_1, \dots, f_m \in \mathbb{Z}[x_1, \dots, x_n]$ polinomlarının hiçbir sonlu cisimde ortak sıfırı yoksa, $g_i$'ler tam sayı katsayılı polinomlar olmak üzere $1 = \sum g_i f_i$ olur. Aksi hâlde bir $\mathfrak{n}$ maksimal idealinin içinde olurlardı ve değişkenlerin sınıfları, $\mathbb{Z}[x_1, \dots, x_n]/\mathfrak{n}$ sonlu cisminde bir sıfır olurdu.

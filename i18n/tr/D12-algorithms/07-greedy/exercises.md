@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D12-algorithms/07-greedy/exercises.md
-source_hash: "f6431b30"
+source_hash: "561063bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Ters silme algoritması ayrıtları en ağırdan başlayarak alır ve kalan çiz
 :::
 
 ::: exercise exr:grd-ternary-huffman {level=3}
-Üçlü bir kod $0, 1, 2$ basamaklarını kullanır. Sıklığı 0 olan harfler eklenerek $n$ tek sayı yapıldıktan sonra, optimal bir üçlü önek kodunun her iç düğümün üç çocuğu olduğu dolu bir ağaca sahip olduğunu gösterin. @alg:grd-huffman algoritmasını her seferinde üç ağacı birleştirecek biçimde genişletin ve @thm:grd-huffman teoreminin izinden giderek onun optimal olduğunu ispatlayın. $n = 4$ için fazladan harf olmadan ne bozulur?
+Üçlü bir kod $0, 1, 2$ basamaklarını kullanır. $n$ çift ise sıklığı 0 olan bir harf eklendikten sonra, optimal bir üçlü önek kodunun her iç düğümün üç çocuğu olduğu dolu bir ağaca sahip olduğunu gösterin. @alg:grd-huffman algoritmasını her seferinde üç ağacı birleştirecek biçimde genişletin ve @thm:grd-huffman teoreminin izinden giderek onun optimal olduğunu ispatlayın. $n = 4$ için fazladan harf olmadan ne bozulur?
 :::
 
 ::: exercise exr:grd-any-weights {level=3}

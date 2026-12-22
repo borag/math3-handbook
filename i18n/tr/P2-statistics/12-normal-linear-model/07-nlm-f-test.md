@@ -1,7 +1,7 @@
 ---
 title: Doğrusal hipotezin F testi
 source: content/P2-statistics/12-normal-linear-model/07-nlm-f-test.md
-source_hash: "c8792ba1"
+source_hash: "687136d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölümün açılışındaki her soru aynı biçimdedir: katsayıların bazı do
 
 ::: definition def:nlm-linear-hypothesis (Genel doğrusal hipotez)
 Normal doğrusal modelde $C$, rankı $q$ olan ve $1 \le q \le p$ koşulunu sağlayan, bilinen bir $q \times p$ matrisi olsun. $H_0 : C\boldsymbol{\beta} = \mathbf{0}$ hipotezine $q$ kısıtlı bir **genel doğrusal hipotez** (general linear hypothesis) denir.
+:::
+
+::: lean def:nlm-linear-hypothesis
 :::
 
 Üç durum çoğu kullanımı kapsar. $\beta_j = 0$ hipotezinde $q = 1$ ve $C = \mathbf{e}_j^{\mathsf T}$ olur. Sabit terim dışındaki bütün katsayıların sıfır olduğu hipotezde $q = p - 1$ olur. $k$ grup ortalamasının eşit olduğu $\mu_1 = \mu_2 = \dots = \mu_k$ hipotezinde $q = k - 1$ kısıt vardır: $\mu_1 - \mu_i = 0$. $\mathbf{d} \ne \mathbf{0}$ için $C\boldsymbol{\beta} = \mathbf{d}$ hipotezi bu biçime indirgenir: $C\boldsymbol{\beta}_0 = \mathbf{d}$ olacak şekilde bir $\boldsymbol{\beta}_0$ seçin ve $\mathbf{Y}$ yerine $\mathbf{Y} - X\boldsymbol{\beta}_0$ alın.

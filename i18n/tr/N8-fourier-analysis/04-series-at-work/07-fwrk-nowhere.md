@@ -1,7 +1,7 @@
 ---
 title: "Türevi olmayan sürekli bir fonksiyon"
 source: content/N8-fourier-analysis/04-series-at-work/07-fwrk-nowhere.md
-source_hash: "a1956372"
+source_hash: "aaac8e6a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Demek ki $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$ olur; bu, $N + 1 \le k \le 2
 
 Sıradaki kestirim, gecikmeli ortalamaların, bir $\log N$ çarpanı farkıyla, $f$'nin bir noktadaki türevini gördüğünü söyler.
 
-::: proposition prop:fwrk-vallee-poussin (Türevlenebilirlik noktasında gecikmeli ortalamalar)
+::: proposition prop:fwrk-vallee-poussin (Türevlenebilirlik noktasında gecikmeli ortalamalar) {lean="none: Mathlib has no de la Vallée Poussin kernel"}
 $f$, $\mathbb{T}$ üzerinde sürekli ve $\theta_0$'da türevlenebilir olsun. Öyle bir $C$ sabiti vardır ki her $N \ge 0$ için şunlar olur:
 $$ |(T_N * f)(\theta_0) - f(\theta_0)| \le C \, \frac{\log(N + 2)}{N + 1} , \qquad |(T_N * f)'(\theta_0)| \le C \log(N + 2) . $$
 :::
@@ -53,7 +53,7 @@ $M = N$ ve $M = 2N + 1$ ile bu, ikinci sınırı verir.
 
 $g(\theta) = W(\theta/\pi) = \sum_{k \ge 0} a^k \cos(b^k \theta)$ koyun. $b$ bir tam sayı iken $g$'nin periyodu $2\pi$'dir ve $W$'nin $x$'te türevi, ancak ve ancak $g$'nin $\pi x$'te türevi varsa vardır.
 
-::: theorem thm:fwrk-nowhere (Hiçbir yerde türevlenemeyen fonksiyonlar)
+::: theorem thm:fwrk-nowhere (Hiçbir yerde türevlenemeyen fonksiyonlar) {lean="none: Mathlib has no Weierstrass function and no proof that it is nowhere differentiable"}
 $0 < a < 1$ olsun, $b \ge 2$ bir tam sayı olsun ve $ab > 1$ olsun. O zaman $W$ Weierstrass fonksiyonunun hiçbir noktada sonlu türevi yoktur.
 :::
 

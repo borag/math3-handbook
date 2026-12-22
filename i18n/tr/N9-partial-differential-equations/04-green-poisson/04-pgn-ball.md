@@ -1,7 +1,7 @@
 ---
 title: "Yuvar"
 source: content/N9-partial-differential-equations/04-green-poisson/04-pgn-ball.md
-source_hash: "7d80312b"
+source_hash: "ea666010"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $|x| = 0.2$, $0.5$ ve $0.8$ için, $\mathbb{R}^3$'ün birim yuvarının Poisson 
 
 ## Sürekli veriler için varlık
 
-::: theorem thm:pgn-poisson-ball (Yuvar için Poisson formülü)
+::: theorem thm:pgn-poisson-ball (Yuvar için Poisson formülü) {lean="none: Mathlib has no Poisson formula for a ball in R^n and no surface integrals on a sphere with the normal derivative"}
 $g$, $n \ge 2$ olmak üzere $\mathbb{R}^n$'deki $\partial B(0, r)$ küresi üzerinde sürekli olsun. Şunu alın:
 $$ u(x) = \int_{\partial B(0, r)} K(x, y) \, g(y) \, dS(y) \ \ (|x| < r) , \qquad u(x) = g(x) \ \ (|x| = r) . $$ {#eq:pgn-poisson-ball}
 O zaman $u$, $B(0, r)$ üzerinde harmonik ve $\bar B(0, r)$ üzerinde süreklidir.
@@ -67,7 +67,7 @@ Son integralde $|x - y| \ge \frac{\delta}{2}$'dir. Demek ki integral en çok $\f
 
 İspat hiçbir alt harmonik fonksiyon kullanmaz. Bu önemlidir, çünkü @prop:plp-lift önermesindeki harmonik yükseltme, bir yuvarda Dirichlet probleminin bir çözümünü gerektirir. Demek ki yükseltme her $\bar B \subset U$ yuvarı için vardır.
 
-::: theorem thm:pgn-dirichlet-ball (Bir yuvarda Dirichlet problemi)
+::: theorem thm:pgn-dirichlet-ball (Bir yuvarda Dirichlet problemi) {lean="none: Mathlib has no Poisson integral for a ball in R^n and no boundary limits of it"}
 $B = B(a, r)$, $n \ge 2$ olmak üzere $\mathbb{R}^n$'de bir yuvar olsun ve $g$, $\partial B$ üzerinde sürekli olsun.
 
 1. $\bar B$ üzerinde sürekli, $B$ üzerinde harmonik ve $\partial B$ üzerinde $g$'ye eşit olan tek bir $u$ fonksiyonu vardır. Bu fonksiyon şudur:

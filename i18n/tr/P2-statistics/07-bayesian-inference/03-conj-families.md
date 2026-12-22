@@ -1,7 +1,7 @@
 ---
 title: "Eşlenik aileler"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: "951a8304"
+source_hash: "2c1a7845"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Beta önseli binom verileri için işe yaradı, çünkü $p^k(1-p)^{n-k}$ olabil
 
 ::: definition def:conj-conjugate (Eşlenik aile)
 $\mathcal{P}$, $f(x \mid \theta)$ modeli için $\Theta$ üzerinde bir önsel dağılım ailesi olsun. $\mathcal{P}$ içindeki her önsel için ve $m(x) > 0$ olan bütün $x$ verileri için sonsal dağılım yine $\mathcal{P}$ içindeyse bu aile model için eşleniktir. Böyle bir ailenin üyesine **eşlenik önsel** (conjugate prior) denir.
+:::
+
+::: lean def:conj-conjugate
 :::
 
 $\Theta$ üzerindeki bütün dağılımların ailesi her model için eşleniktir. Bu yüzden tanım yalnızca az parametreli küçük aileler için işe yarar. O zaman güncelleme, eski parametrelerden ve verilerden yeni parametrelere giden bir dönüşümdür. @thm:conj-beta-binomial, beta dağılımlarının binom verileri için eşlenik olduğunu söyler ve dönüşüm $(a, b) \mapsto (a + k, b + n - k)$ biçimindedir.

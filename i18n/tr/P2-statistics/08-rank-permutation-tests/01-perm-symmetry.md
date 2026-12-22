@@ -1,7 +1,7 @@
 ---
 title: Simetriden testler
 source: content/P2-statistics/08-rank-permutation-tests/01-perm-symmetry.md
-source_hash: "0607592f"
+source_hash: "90feb9f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 5 ve 6'daki testler [[p-value|p-değerlerini]] bir modelden hesaplar: no
 $\{1, \dots, N\}$ kümesinin her $\pi$ permütasyonu için $(Z_{\pi(1)}, \dots, Z_{\pi(N)})$ vektörü $(Z_1, \dots, Z_N)$ ile aynı ortak dağılıma sahipse $Z_1, \dots, Z_N$ rastgele değişkenlerine **değiştirilebilir** (exchangeable) denir.
 :::
 
+::: lean def:perm-exchangeable
+:::
+
 Bir [[iid-sample|b.a.d. örneklem]] değiştirilebilirdir, çünkü ortak dağılımı eşit çarpanların çarpımıdır ve çarpanların sırası değişince çarpım değişmez. Karşıtı doğru değildir. İçinde $r$ kırmızı ve $N - r$ beyaz bilye olan bir torbadan geri koymadan $N$ bilye çekin ve $i$. çekiliş kırmızı olduğunda $Z_i = 1$ olsun. Renklerin her sırası aynı olasılığa sahiptir, bu yüzden $Z_i$ değişkenleri değiştirilebilirdir; ama $P(Z_2 = 1 \mid Z_1 = 1) = \frac{r - 1}{N - 1}$ olasılığı $P(Z_2 = 1) = \frac{r}{N}$ olasılığından farklıdır. İlk $m$ çekilişteki kırmızı bilye sayısı [[hypergeometric-distribution|hipergeometrik dağılıma]] sahiptir (@def:hypergeometric).
 
 Bir $z = (z_1, \dots, z_N)$ vektörü ve bir $\pi$ permütasyonu için $z \circ \pi = (z_{\pi(1)}, \dots, z_{\pi(N)})$ yazın. O zaman her $\pi$ için $Z \circ \pi$, $Z$ ile aynı dağılıma sahipse $Z$ değiştirilebilirdir.
@@ -22,6 +25,9 @@ Bir $z = (z_1, \dots, z_N)$ vektörü ve bir $\pi$ permütasyonu için $z \circ 
 
 ::: definition def:perm-rank (Ranklar)
 $z_i$ değerinin $z_1, \dots, z_N$ arasındaki rankı $r_i = \#\{j : z_j \le z_i\}$ sayısıdır. $z_i$ değerleri birbirinden farklı olduğunda $r = (r_1, \dots, r_N)$ vektörü $\{1, \dots, N\}$ kümesinin bir permütasyonudur ve $z_i$, $r_i$'inci en küçük değerdir. Veriye yalnızca rankları aracılığıyla bağlı olan bir [[test-statistic|test istatistiğine]] **rank istatistiği** (rank statistic) denir.
+:::
+
+::: lean def:perm-rank
 :::
 
 4.1, 0.5, 2.7 değerlerinin rankları 3, 1, 2'dir. Değerler eşit olduğunda her birine kapladıkları rankların ortalamasını, yani ortalama rankını veririz: 3, 1, 4, 1, 5 değerlerinin rankları 3, 1.5, 4, 1.5, 5'tir. Her değere logaritma ya da birim değişikliği gibi artan bir dönüşüm uyguladığımızda bir rank istatistiği değişmez.
@@ -46,6 +52,9 @@ Değiştirilebilirlik, rankların söyleyebileceğinden fazlasını söyler. Ver
 
 ::: definition def:perm-permutation-distribution (Permütasyon dağılımı)
 $T$, $N$ değerden oluşan bir vektörün bir istatistiği ve $z$ veri olsun. $z$ sabit tutulurken $N!$ permütasyon arasından düzgün olarak çekilen bir $\Pi$ permütasyonu için $T(z \circ \Pi)$ değişkeninin dağılımına $T$'nin **permütasyon dağılımı** (permutation distribution) denir.
+:::
+
+::: lean def:perm-permutation-distribution
 :::
 
 Permütasyon dağılımı, veriden bir sayımla hesaplayabileceğimiz bir dağılımdır. Veri bir hipotez altında değiştirilebilir olduğunda bu dağılım, verinin değerleri verildiğinde $T$'nin dağılımıdır (bir testin bundan neye ihtiyaç duyduğunu Kısım 5 ispatlar). Fisher bu fikri deney tasarımının temeli yaptı: deneyi yapan kişi işlemleri rastgele atar ve rastgele atama simetriyi yaratır.

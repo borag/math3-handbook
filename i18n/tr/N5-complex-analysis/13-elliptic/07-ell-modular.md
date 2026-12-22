@@ -1,7 +1,7 @@
 ---
 title: Ölçekleme farkıyla kafesler ve modüler grup
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "d2810b4b"
+source_hash: "ebb61faf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $F = \{ \tau \in \mathbb{H} : |\operatorname{Re} \tau| \le \frac12, \ |\tau| \ge
 İlk iddiayı, $g$ elemanı $S$ ve $T$'nin ürettiği $G$ alt grubunda olacak biçimde ispatlarız. $\tau$'yu sabitleyin. Her $y > 0$ için $|c\tau + d| \le y$ koşulunu yalnızca sonlu sayıda $(c, d)$ tam sayı ikilisi sağlar, çünkü $\Lambda_\tau$'nun her diskte sonlu sayıda noktası vardır. @eq:ell-modular-action gereğince, $g \in G$ için $\operatorname{Im}(g\tau) \ge \operatorname{Im}\tau$ değerleri sonlu sayıda $(c, d)$ ikilisinden gelir, yani sonlu bir küme oluştururlar. Böylece $\operatorname{Im}(g\tau)$ değerinin en büyük olduğu bir $g \in G$ vardır. $T$'nin bir kuvveti sanal kısmı değiştirmez, bu yüzden $|\operatorname{Re}\tau'| \le \frac12$ olacak biçimde $\tau' = g\tau$ alabiliriz. $|\tau'| < 1$ ise $\operatorname{Im}(S\tau') = \operatorname{Im}\tau' / |\tau'|^2 > \operatorname{Im}\tau'$ olur ve bu, $g$ seçimiyle çelişir. Demek ki $\tau' \in F$.
 
 İkinci iddianın ispatı, $F$ içindeki $\tau$ ve $g\tau$ için $\operatorname{Im}(g\tau)$ ile $\operatorname{Im}\tau$'yu karşılaştırır ve $c$'nin olası birkaç değerini tek tek inceler [@serre1973, Bölüm VII].
+:::
+
+::: lean prop:ell-fundamental-domain
 :::
 
 @fig:ell-fundamental-domain içindeki resim, $F$'yi ve üç görüntüsünü gösteriyor. $F$'nin bütün grup altındaki görüntüleri, sınırlar dışında, $\mathbb{H}$'yi örtüşmeden kaplar. İkinci iddianın ispatının bir sonucu, $S$ ve $T$'nin $\mathrm{SL}_2(\mathbb{Z})$'yi $\pm I$ işareti farkıyla üretmesidir.

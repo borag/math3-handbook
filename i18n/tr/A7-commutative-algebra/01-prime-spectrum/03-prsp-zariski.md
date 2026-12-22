@@ -1,7 +1,7 @@
 ---
 title: "Zariski topolojisi"
 source: content/A7-commutative-algebra/01-prime-spectrum/03-prsp-zariski.md
-source_hash: "a0c2ab41"
+source_hash: "262450f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,10 +23,16 @@ $A$ bir halka olsun.
 4. $I \subseteq I'$ ise $V(I') \subseteq V(I)$'dır.
 :::
 
+::: lean prop:prsp-closed-sets
+:::
+
 İspat @exr:prsp-closed-sets alıştırmasındadır. Asal olmaya ihtiyaç duyan kural 3. kuraldır: $\mathfrak{p}$, $II'$'yü içeriyor ama $I$'yı içermiyorsa $a \notin \mathfrak{p}$ olan bir $a \in I$ alın. O zaman her $b \in I'$ için $ab \in \mathfrak{p}$'dir, dolayısıyla $I' \subseteq \mathfrak{p}$'dir.
 
 ::: definition def:prsp-zariski (Zariski topolojisi)
 $\operatorname{Spec} A$ üzerinde, kapalı kümeleri $A$'nın $I$ idealleri için $V(I)$ kümeleri olan topolojiye **Zariski topolojisi** (Zariski topology) denir.
+:::
+
+::: lean def:prsp-zariski
 :::
 
 @prop:prsp-closed-sets önermesinin 1-3. kuralları, bu kümelerin bir topolojinin üç kuralını sağladığını söyler. Bundan sonra $\operatorname{Spec} A$, bu topolojiyle birlikte asalların kümesi demektir.
@@ -67,6 +73,9 @@ olur. O zaman $f_{j_i}$'ler $A$'yı üretir, dolayısıyla $V(f_{j_1}) \cap \dot
 Şimdi $(U_j)$ herhangi bir açık örtü olsun. Her $U_j$, temel açık kümelerin bir birleşimidir ve bütün bu temel kümeler birlikte $\operatorname{Spec} A$'yı örter. İspatın ilk parçası gereğince bunların sonlu tanesi onu örter. Bunların her biri bir $U_j$'nin içindedir ve bu sonlu sayıda $U_j$, $\operatorname{Spec} A$'yı örter.
 :::
 
+::: lean prop:prsp-quasi-compact
+:::
+
 $\operatorname{Spec} A$ kuazi kompakttır deriz, çünkü birçok kitap kompakt sözcüğünü Hausdorff uzayları için saklar (Kısım 1.8). Her $D(f)$ temel açık kümesi de kuazi kompakttır (@exr:prsp-basic-open).
 
 ## Spektrumlar arasındaki dönüşümler
@@ -85,6 +94,9 @@ $$ (\varphi^*)^{-1}(V(I)) = V(\varphi(I)B) , \qquad (\varphi^*)^{-1}(D(f)) = D(\
 Bir asal idealin ters görüntüsü asaldır (A4, @exr:rquo-preimage-prime), dolayısıyla $\varphi^*$ spektrumlar arasında bir dönüşümdür. $B$'nin bir $\mathfrak{q}$ asalı için, ancak ve ancak $\varphi(I) \subseteq \mathfrak{q}$ ise $I \subseteq \varphi^{-1}(\mathfrak{q})$'dur. $\mathfrak{q}$ bir ideal olduğundan bu, ancak ve ancak $\varphi(I)B$ ideali $\mathfrak{q}$'nun içindeyse sağlanır. Bu, birinci eşitliktir. İkincisi bundan çıkar, çünkü ancak ve ancak $\varphi(f) \notin \mathfrak{q}$ ise $f \notin \varphi^{-1}(\mathfrak{q})$'dur. Her kapalı kümenin ters görüntüsü kapalıdır, dolayısıyla $\varphi^*$ süreklidir.
 
 Şimdi 2. madde: @cor:prsp-radical-primes ispatı, $\mathfrak{q} \mapsto \pi^{-1}(\mathfrak{q})$'nun $\operatorname{Spec}(A/I)$'dan $V(I)$ üzerine bir birebir eşleme olduğunu gösterir. 1. madde gereğince süreklidir. Karşılık teoremi gereğince $\operatorname{Spec}(A/I)$'nın bir kapalı kümesi, bir $J \supseteq I$ ideali için $V(J/I)$'dır. Görüntüsü $J$'yi içeren asalların kümesidir ve bu $V(J) = V(I) \cap V(J)$'dir. Dolayısıyla eşleme, kapalı kümeleri $V(I)$'nın kapalı kümelerine götürür ve bir homeomorfizmadır.
+:::
+
+::: lean prop:prsp-functorial
 :::
 
 Kısım 1.1'deki $\mathbb{Z} \to \mathbb{Q}$'nun yanında, spektrumlar arasında iki dönüşüm daha:

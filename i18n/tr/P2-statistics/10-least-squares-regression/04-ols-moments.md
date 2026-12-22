@@ -1,7 +1,7 @@
 ---
 title: Kestiricinin ortalaması ve kovaryansı
 source: content/P2-statistics/10-least-squares-regression/04-ols-moments.md
-source_hash: "9d192587"
+source_hash: "24684e4b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \operatorname{Cov}\hat{\boldsymbol{\beta}} = A(\sigma^2 I)A^{\mathsf T} = \si
 Artıklar için $(I - H)X = 0$ eşitliği $\mathbf{e} = (I - H)\mathbf{Y} = (I - H)\boldsymbol{\varepsilon}$ verir. Böylece $E\mathbf{e} = \mathbf{0}$ ve @prop:ols-hat-properties gereğince $\operatorname{Cov}\mathbf{e} = \sigma^2(I - H)(I - H)^{\mathsf T} = \sigma^2(I - H)$ olur.
 :::
 
+::: lean thm:ols-moments
+:::
+
 Demek ki $\hat{\boldsymbol{\beta}}$, $\boldsymbol{\beta}$ için yansız kestiricidir (@def:pest-bias). Kovaryans matrisi, tasarıma $(X^{\mathsf T}X)^{-1}$ aracılığıyla, gürültüye de $\sigma^2$ aracılığıyla bağlıdır. Artıkların varyansları eşit değildir: büyük bir $h_{ii}$ değerine sahip bir noktanın artığının varyansı küçüktür. @sec:ols-diagnostics bu olguya geri döner.
 
 ## Varyans için yansız bir kestirici
@@ -42,6 +45,9 @@ $\sigma^2$ için yansız bir kestiricidir.
 @thm:ols-moments ispatına göre $\mathbf{e} = (I - H)\boldsymbol{\varepsilon}$ olur. $I - H$ simetrik ve idempotent olduğundan $\operatorname{RSS} = \boldsymbol{\varepsilon}^{\mathsf T}(I - H)\boldsymbol{\varepsilon} = \sum_{i,j} (I - H)_{ij} \varepsilon_i \varepsilon_j$ yazılır. Şimdi $E\varepsilon_i\varepsilon_j$, $i = j$ ise $\sigma^2$, değilse 0'dır. Böylece şu bulunur:
 $$ E\operatorname{RSS} = \sigma^2 \sum_i (I - H)_{ii} = \sigma^2 \operatorname{tr}(I - H) = (n - p)\sigma^2 , $$
 Son adımda @prop:ols-hat-properties kullanılmıştır.
+:::
+
+::: lean prop:ols-rss-expectation
 :::
 
 $n - p$ böleni, uydurma $p$ boyutu kullandıktan sonra artıklara kalan boyutları sayar. $p = 1$ ve $X = \mathbf{1}$ için uyum değerlerinin hepsi $\bar Y$'dir ve $s^2$, böleni $n - 1$ olan örneklem varyansıdır. $s$ karekökü $\sigma$'yı kestirir ve ona artıkların standart hatası diyoruz. $\hat\beta_j$'nin standart hatası $\operatorname{se}_j = s\sqrt{c_{jj}}$'dir. Burada $c_{jj}$, $(X^{\mathsf T}X)^{-1}$'in $(j, j)$ elemanıdır.

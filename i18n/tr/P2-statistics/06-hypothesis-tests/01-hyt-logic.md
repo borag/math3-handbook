@@ -1,7 +1,7 @@
 ---
 title: Bir testin mantığı
 source: content/P2-statistics/06-hypothesis-tests/01-hyt-logic.md
-source_hash: "9e19ec85"
+source_hash: "1ae231df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $$ H_0 : \theta \in \Theta_0 , \qquad H_1 : \theta \in \Theta_1 . $$
 Testin reddedebileceği $H_0$ hipotezine **sıfır hipotezi** (null hypothesis) denir. Testin $H_0$'ı reddettiğinde kabul ettiği $H_1$ hipotezine **alternatif hipotez** (alternative hypothesis) denir. Kümesi tek noktadan oluşan hipoteze basit hipotez, öbürlerine bileşik hipotez denir.
 :::
 
+::: lean def:hyt-hypotheses
+:::
+
 S22, sıfır ve alternatif hipotezle bir evren hakkındaki önermeler olarak, bir okul testinin test istatistiği ve anlamlılık düzeyiyle birlikte karşılaşmıştı. Burada hipotezler, bir modeldeki parametre değerlerinin kümeleridir ve model herhangi bir dağılım ailesi olabilir.
 
 İki hipotez eşit rol oynamaz. Sıfır hipotezi, veri aksini söylemedikçe koruduğumuz önermedir. Uyku çalışmasında $\Theta$, kazancın $\mu$ ortalamalarının kümesidir ve sıfır hipotezi $\mu = 0$'dır: ikinci ilaç hiçbir şey katmaz. $\mu > 0$ alternatifi ise bir araştırmacının desteklemek istediği iddiadır.
 
 ::: definition def:hyt-test (Test)
 Verinin $H_0$'dan ne kadar uzak olduğunu ölçmek için seçilen bir [[statistic]] $T = T(X)$'e **test istatistiği** (test statistic) denir. Bir test, $T$ veri görülmeden önce belirlenen bir $R$ kümesine düştüğünde $H_0$'ı reddeder; bu kümeye **ret bölgesi** (rejection region) denir. $T$'nin büyük değerleri $H_0$'a karşı olduğunda bölge $R = \{t : t > c\}$ biçimindedir ve $c$ kritik değerdir. Test, $T(x) \in R$ ise $\phi(x) = 1$, aksi hâlde $\phi(x) = 0$ olan $\phi$ fonksiyonudur.
+:::
+
+::: lean def:hyt-test
 :::
 
 Test, $H_0$'ı güçlü anlamda “kabul” etmez. $T \notin R$ olduğunda test, verinin $H_0$'ı reddetmek için yeterli neden vermediğini söyler. @pit:hyt-accept bu noktaya geri döner.
@@ -42,11 +48,17 @@ $$ \alpha^* = \sup_{\theta \in \Theta_0} P_\theta(T \in R) . $$
 Büyüklüğü en çok $\alpha$ olan bir testin **anlamlılık düzeyi** (significance level) $\alpha$'dır.
 :::
 
+::: lean def:hyt-size
+:::
+
 Basit bir sıfır hipotezi için büyüklük, tek bir sayı olan $P_{\theta_0}(T \in R)$'dır. Bileşik bir sıfır hipotezi için büyüklük, $\Theta_0$ üzerindeki en kötü durumdur. Olağan düzeyler 0.05 ve 0.01'dir. Bunlar alışkanlıktır, doğa yasası değildir.
 
 ::: definition def:hyt-power-function (Güç fonksiyonu)
 $R$ ret bölgeli bir testin **güç fonksiyonu** (power function) şudur:
 $$ \beta(\theta) = P_\theta(T \in R) , \qquad \theta \in \Theta . $$
+:::
+
+::: lean def:hyt-power-function
 :::
 
 Güç fonksiyonu iki hatayı da içerir. $\Theta_0$ üzerinde birinci tür hata olasılığıdır ve büyüklük, $\beta$'nın orada supremumudur. $\Theta_1$ üzerinde testin $\theta$'daki gücüdür, yani doğru reddetme olasılığıdır ve $1 - \beta(\theta)$ ikinci tür hata olasılığıdır. İyi bir testte $\beta$, $\Theta_0$ üzerinde küçük, $\Theta_1$ üzerinde büyüktür.

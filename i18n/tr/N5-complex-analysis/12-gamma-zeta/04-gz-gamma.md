@@ -1,7 +1,7 @@
 ---
 title: Gama fonksiyonu
 source: content/N5-complex-analysis/12-gamma-zeta/04-gz-gamma.md
-source_hash: "1542ad5a"
+source_hash: "d682aea7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Dolayısıyla $\Gamma$, $\mathbb{C}$ üzerinde bir [[meromorphic-function]] olur
 
 ::: proof
 @eq:gz-gamma-shift gereğince $-n$ yakınında $(z + n) \Gamma(z) = \frac{\Gamma(z + n + 1)}{z (z + 1) \cdots (z + n - 1)}$ olur. Sağ taraf $-n$ noktasında holomorftur ve değeri $\frac{\Gamma(1)}{(-n)(-n + 1) \cdots (-1)} = \frac{(-1)^n}{n!}$'dir. Bu değer $0$ değildir, bu yüzden kutup basittir ve rezidü @prop:res-simple-pole sonucundan çıkar.
+:::
+
+::: lean prop:gz-gamma-residues
 :::
 
 ## Gama fonksiyonunun resimleri

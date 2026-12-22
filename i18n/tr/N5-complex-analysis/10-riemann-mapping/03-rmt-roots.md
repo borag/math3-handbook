@@ -1,7 +1,7 @@
 ---
 title: Karekökler ve birebir dönüşümlerin limitleri
 source: content/N5-complex-analysis/10-riemann-mapping/03-rmt-roots.md
-source_hash: "cda14824"
+source_hash: "19e8ca3c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $U$ basit bağlantılı bir bölge olsun ve $f$, $U$ üzerinde sıfırı olmayan
 
 ::: proof
 $h$ kökü, $m = 2$ ile @cor:cint-log-simply-connected sayesinde vardır. $f$ birebir olsun. $h(z_1) = h(z_2)$ ya da $h(z_1) = -h(z_2)$ ise $f(z_1) = h(z_1)^2 = h(z_2)^2 = f(z_2)$ olur, dolayısıyla $z_1 = z_2$ bulunur. İkinci durumda bu, $h(z_1) = -h(z_1)$ sonucunu verir. Buradan $h(z_1) = 0$ ve $f(z_1) = 0$ çıkar, ama bu varsayımla dışlanmıştır. Demek ki $h$ birebirdir ve $h$'nin hiçbir değeri başka bir değerinin eksilisi değildir.
+:::
+
+::: lean prop:rmt-square-root
 :::
 
 İşe yarayan, ikinci iddiadır. $h(U)$ kümesi, açık dönüşüm teoremi (@thm:argp-open-mapping) gereğince açıktır. Bu yüzden her $a \in U$ için $D(h(a), \rho)$ diskini içerir. O zaman $-h(U)$ kümesi $D(-h(a), \rho)$ diskini içerir ve $h(U)$ bu diskle kesişmez. @fig:rmt-square-root içindeki resim, C harfi biçimindeki bir bölge için durumu gösteriyor.

@@ -1,7 +1,7 @@
 ---
 title: "Modüllerin yerelleştirilmesi"
 source: content/A7-commutative-algebra/02-localization/04-lclz-modules.md
-source_hash: "b0c5e202"
+source_hash: "79a6f62f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $N$ ve $P$, $M$'nin alt modülleri, $I$ da $A$'nın bir ideali olsun. O zaman $S
 Tamlık korunduğundan $S^{-1}N \to S^{-1}M$ birebirdir, dolayısıyla $S^{-1}N$, $S^{-1}M$'nin bir alt modülüdür. 1. madde, $(n + p)/s = n/s + p/s$ olduğundan ve bir $n/s + p/t$ toplamı $(tn + sp)/st$'ye eşit olduğundan sağlanır. 3. madde için $0 \to N \to M \to M/N \to 0$ tam dizisini yerelleştirin. 2. madde için, $0 \to N \cap P \to M \to M/N \oplus M/P$ dizisi tamdır. Yerelleştirme onu tam tutar ve 1. olgu gereğince sonlu direkt toplamlarla değişmelidir. 3. maddeyle birlikte bu, $S^{-1}(N \cap P)$'nin $S^{-1}M \to S^{-1}M/S^{-1}N \oplus S^{-1}M/S^{-1}P$'nin çekirdeği olduğunu söyler; bu çekirdek $S^{-1}N \cap S^{-1}P$'dir. 4. madde @exr:lclz-radical alıştırmasındadır.
 :::
 
+::: lean prop:lclz-operations
+:::
+
 Örneğin $I = 0$ ile 4. madde gereğince $\operatorname{nil}(S^{-1}A) = S^{-1}\operatorname{nil}(A)$'dır. Yerelleştirme sonsuz kesişimlerle değişmeli değildir. $\mathbb{Z}$ içinde bütün $p$ asalları için $(p)$ ideallerinin kesişimi $0$'dır, ama $S = \mathbb{Z} \setminus \{0\}$ olmak üzere $\mathbb{Q} = S^{-1}\mathbb{Z}$ içinde her $S^{-1}(p)$, $\mathbb{Q}$'dur.
 
 ::: example ex:lclz-axes (İki eksenin yerel halkaları)
@@ -49,6 +52,9 @@ $A$ bir Noether halkası ise $S^{-1}A$ da bir Noether halkasıdır.
 
 ::: proof
 $J$, $S^{-1}A$'nın bir ideali olsun. $A$'nın $\iota^{-1}(J)$ idealinin $a_1, \dots, a_n$ üreteçleri vardır. @lem:lclz-ideals gereğince $J = S^{-1}(\iota^{-1}(J))$'dir, dolayısıyla $a_1/1, \dots, a_n/1$, $J$'yi üretir.
+:::
+
+::: lean prop:lclz-noetherian
 :::
 
 Dolayısıyla $k[x, y]_{(x, y)}$, $\mathbb{Z}_{(p)}$ ve bir $A$ Noether halkası için her $A_f$ birer Noether halkasıdır. Karşıtı doğru değildir: @exr:lclz-product-fields, asallardaki yerelleştirmelerinin her biri bir cisim olduğu hâlde Noether halkası olmayan bir halka verir.

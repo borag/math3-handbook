@@ -1,7 +1,7 @@
 ---
 title: "Kruzkov'un entropi çözümleri"
 source: content/N9-partial-differential-equations/10-conservation-laws/04-pcs-entropy.md
-source_hash: "3dfe4c5f"
+source_hash: "08a6965d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ |u - k| = \max(u, k) - \min(u, k) , \qquad Q(u, k) = f(\max(u, k)) - f(\min(u
 
 ## Hangi sıçramalar entropi çözümüdür
 
-::: proposition prop:pcs-entropy-jump (Bir entropi çözümündeki sıçramalar)
+::: proposition prop:pcs-entropy-jump (Bir entropi çözümündeki sıçramalar) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 $f \in C^1(\mathbb{R})$ olsun ve $u$'nun $D$'de $x = \sigma(t)$ eğrisi boyunca bir sıçraması olsun. O zaman @eq:pcs-entropy, bütün $k$'ler ve $D$ üzerindeki bütün $\psi \ge 0$ test fonksiyonları için ancak ve ancak eğrinin $D$'deki her noktasında iki koşul sağlanıyorsa geçerlidir. Birincisi Rankine-Hugoniot koşuludur. İkincisi, $u_-$ ile $u_+$ arasındaki her $k$ için şudur:
 $$ f(k) \le f(u_-) + \sigma'(k - u_-) \ \text{ eğer } u_- > u_+ , \qquad f(k) \ge f(u_-) + \sigma'(k - u_-) \ \text{ eğer } u_- < u_+ . $$ {#eq:pcs-chord}
 :::

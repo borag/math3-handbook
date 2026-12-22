@@ -1,7 +1,7 @@
 ---
 title: "Artan olaylar birbirine yardım eder mi?"
 source: content/D4-probabilistic-method/08-correlation-inequalities/01-corr-opening.md
-source_hash: "6cadfb17"
+source_hash: "e175b9eb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $G(n, p)$ rastgele çizgesi (@def:gnp-model) bu uzaydır. Taban kümesi $N = \bi
 
 ::: definition def:corr-up-set (Yukarı küme ve aşağı küme)
 $n \ge 0$ olsun ve $\mathcal{A}$, $[n]$'nin alt kümelerinden oluşan bir aile olsun. $S \in \mathcal{A}$ ve $S \subseteq T \subseteq [n]$ olması $T \in \mathcal{A}$ olmasını gerektiriyorsa $\mathcal{A}$'ya **yukarı küme** (up-set) denir. $S \in \mathcal{A}$ ve $T \subseteq S$ olması $T \in \mathcal{A}$ olmasını gerektiriyorsa ona **aşağı küme** (down-set) denir. Bir $f \colon \mathcal{P}([n]) \to \mathbb{R}$ fonksiyonu, $S \subseteq T$ olması $f(S) \le f(T)$ olmasını gerektirdiğinde *artan*, $S \subseteq T$ olması $f(S) \ge f(T)$ olmasını gerektirdiğinde *azalandır*.
+:::
+
+::: lean def:corr-up-set
 :::
 
 Olasılık dilinde bir yukarı küme bir *artan olay*, bir aşağı küme bir *azalan olaydır*. Bir aile ancak ve ancak göstergesi $\mathbf{1}_{\mathcal{A}}$ artan bir fonksiyonsa bir yukarı kümedir. Bir yukarı kümenin $\mathcal{P}([n]) \setminus \mathcal{A}$ tümleyeni bir aşağı kümedir, çünkü $\mathcal{A}$'nın dışındaki bir kümenin altındaki bir küme yine $\mathcal{A}$'nın dışındadır. Yukarı kümelerin birleşimleri ve kesişimleri yukarı kümedir. Bir $f$ fonksiyonu ancak ve ancak $-f$ artansa azalandır.

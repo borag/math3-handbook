@@ -1,7 +1,7 @@
 ---
 title: "Sönüm ve enerjinin iki yarısı"
 source: content/N9-partial-differential-equations/08-energy-methods/08-pne-damping.md
-source_hash: "918b7845"
+source_hash: "f58ee5ff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Gerçek teller durur. En basit model, hızla orantılı bir sürtünme ekler:
 $$ u_{tt} + a \, u_t = \Delta u \ \text{ şurada: } U \times [0, \infty) , \qquad u = 0 \ \text{ şurada: } \partial U \times [0, \infty) , $$ {#eq:pne-damped}
 burada $a > 0$ bir sabittir. @eq:pne-wave-energy eşitliğindeki gibi $E' = -a \int_U u_t^2 \, dx \le 0$ elde edilir. Ama $E$ ne kadar hızlı düşer? $u_t = 0$ olan bir anda hiç düşmez. Çare, enerjiyi biraz değiştirmektir.
 
-::: proposition prop:pne-damped (Üstel azalma)
+::: proposition prop:pne-damped (Üstel azalma) {lean="none: needs the energy identity for the damped wave equation on a bounded domain, which Mathlib does not have"}
 $U$ sınırlı ve sınırı pürüzsüz olsun, $\lambda_1$ onun ilk Dirichlet özdeğeri olsun ve $u$, @eq:pne-damped probleminin $\bar U \times [0, \infty)$ üzerinde $C^2$ sınıfından bir çözümü olsun. $0 < \beta \le \frac a2$ ve $\gamma = \beta (a - \beta) < \lambda_1$ olsun. O zaman şu geçerlidir:
 $$ E(t) \le \frac{6 \lambda_1}{\lambda_1 - \gamma} \, e^{-2\beta t} \, E(0) \qquad (t \ge 0) . $$ {#eq:pne-damped-decay}
 :::
@@ -49,7 +49,7 @@ Bu, $\frac12 \int_0^1 g'^2 \, dx = \frac12 \big( 16 \cdot \frac14 + \frac{16}{9}
 
 Bütün doğru üzerinde dalga kaçıp gider ve o zaman denge kesindir.
 
-::: proposition prop:pne-equipartition (Eşit yarılar)
+::: proposition prop:pne-equipartition (Eşit yarılar) {lean="none: needs the Fourier transform solution of the wave equation in R^n with the Riemann-Lebesgue lemma for the energies, a long computation not done here"}
 $g \in C^2(\mathbb{R})$ ve $h \in C^1(\mathbb{R})$, $|x| \ge R$ için $0$ olsun ve $u$, bu verilerle $u_{tt} = u_{xx}$'i çözsün. O zaman bütün $t \ge R$ için şu geçerlidir:
 $$ \frac12 \int_{\mathbb{R}} u_t^2 \, dx = \frac12 \int_{\mathbb{R}} u_x^2 \, dx = \frac E2 . $$ {#eq:pne-equipartition}
 :::

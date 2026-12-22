@@ -1,7 +1,7 @@
 ---
 title: "Laplace ve Dirichlet ilkesi"
 source: content/N9-partial-differential-equations/08-energy-methods/02-pne-laplace.md
-source_hash: "07f02067"
+source_hash: "35d962d9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ D(v) = \int_U |\nabla v|^2 \, dx \in [0, \infty] . $$ {#eq:pne-dirichlet-inte
 
 $u$, ısı kaynağı $f$ olan, dengedeki bir $U$ cismindeki sıcaklık olsun. Yüzeyin sıcaklığını (Dirichlet) ya da yüzeyden içeri akan ısıyı (Neumann) belirleyebiliriz. Ya da yüzey havaya, daha sıcak olduğu yerde daha çok olmak üzere, ısı yitirir. Bu kayıp için bir $a \ge 0$ katsayısıyla Robin koşulunu elde ederiz.
 
-::: proposition prop:pne-elliptic (Dirichlet, Neumann ve Robin için teklik)
+::: proposition prop:pne-elliptic (Dirichlet, Neumann ve Robin için teklik) {lean="none: needs the Green identity with the normal derivative on a bounded domain, which Mathlib does not have"}
 $U$ sınırlı ve sınırı pürüzsüz olsun; $u_1$ ve $u_2$, $\bar U$ üzerinde $C^2$ sınıfından olsun ve $U$'da $-\Delta u_1 = -\Delta u_2$ olsun.
 
 1. (Dirichlet) $\partial U$ üzerinde $u_1 = u_2$ ise $u_1 = u_2$'dir.
@@ -35,7 +35,7 @@ $a \ge 0$ koşulu gereklidir. $(-1, 1)$ üzerinde $w = x$ fonksiyonu için $w'' 
 
 Şu ifadeye **Laplace denklemi için Dirichlet ilkesi** (Dirichlet's principle for the Laplace equation) denir: sınır değerleri verilen bütün fonksiyonlar arasında Dirichlet integrali en küçük olan, harmonik olandır.
 
-::: theorem thm:pne-dirichlet (Dirichlet ilkesi)
+::: theorem thm:pne-dirichlet (Dirichlet ilkesi) {lean="none: needs the Green identity on a bounded domain and the solution of the Dirichlet problem, which Mathlib does not have"}
 $U$ sınırlı ve sınırı pürüzsüz olsun ve $u$, $\bar U$ üzerinde $C^2$ sınıfından olsun. $\mathcal{A}$, $\bar U$ üzerinde $C^1$ sınıfından ve $\partial U$ üzerinde $v = u$ olan bütün $v$'lerin kümesi olsun.
 
 1. $U$'da $\Delta u = 0$ ise bütün $v \in \mathcal{A}$ için şu geçerlidir:

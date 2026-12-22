@@ -1,13 +1,16 @@
 ---
 title: "Zariski lemması"
 source: content/A7-commutative-algebra/06-nullstellensatz/02-nlst-zariski.md
-source_hash: "fa928269"
+source_hash: "b3f59e35"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:nlst-affine-algebra (Afin cebir)
 $k$ bir cisim olsun. $k$ üzerinde bir **afin cebir** (affine algebra), halka olarak $k$ ve sonlu sayıda $a_1, \dots, a_n$ elemanı tarafından üretilen değişmeli bir $k$-cebiri $A$'dır. $A = k[a_1, \dots, a_n]$ yazarız. Afin bölge, tamlık bölgesi olan bir afin cebirdir.
+:::
+
+::: lean def:nlst-affine-algebra
 :::
 
 Başka bir ad, sonlu üreteçli $k$-cebiridir. $x_i \mapsto a_i$ değerlendirmesi, $k[x_1, \dots, x_n]$'den $A$ üzerine bir homomorfizmadır, dolayısıyla
@@ -38,6 +41,9 @@ Demek ki $g$, $P$'nin tersinir bir elemanıdır; bu bir çelişkidir.
 O hâlde $r = 0$'dır ve her $a_i$, $k$ üzerinde cebirseldir. Bir cisim üzerinde cebirsel olmak tam olmak demektir. Demek ki @prop:intx-tower önermesinin 2. maddesi gereğince $K = k[a_1, \dots, a_n]$, $k$ üzerinde sonlu bir cebirdir.
 :::
 
+::: lean thm:nlst-zariski
+:::
+
 İspat tek bir olguya dayanır. $P$ polinom halkası, bir $f$ elemanı tersinir yapıldığında cisim olmaz, çünkü $1 + a_1 f$ tersinir değildir ve $f$ ile ortak çarpanı yoktur. @exr:nlst-zariski ikinci bir ispat verir.
 
 Demek ki $k$'nin genişleme cisimleri arasında afin cebirler tam olarak sonlu genişlemelerdir. Örneğin $k(x)$, cisim olarak bir elemanla üretilse de $k$-cebiri olarak sonlu üreteçli değildir.
@@ -56,6 +62,9 @@ $B$, bir $k$ cismi üzerinde bir afin cebir olsun.
 ::: proof
 1. $B/\mathfrak{n}$ cismi, $k$ üzerinde $B$'nin üreteçlerinin görüntüleri tarafından üretilir. Demek ki @thm:nlst-zariski gereğince $k$'nin sonlu bir genişlemesidir. A5, @thm:aclo-closed-equiv gereğince cebirsel kapalı bir cismin kendisinden başka sonlu genişlemesi yoktur.
 2. $\mathfrak{p} = \varphi^{-1}(\mathfrak{n})$ diyelim. $\varphi$ dönüşümü, birebir $k \to A/\mathfrak{p} \to B/\mathfrak{n}$ dönüşümlerini indükler. 1. madde gereğince $A/\mathfrak{p}$ tamlık bölgesi, $k$'nin sonlu bir genişlemesinin içindedir, dolayısıyla $k$ üzerinde tamdır. @prop:intx-field gereğince bir cisimdir.
+:::
+
+::: lean prop:nlst-residue-fields
 :::
 
 2\. madde genel halkalar için geçerli değildir. $\mathbb{Z} \to \mathbb{Q}$ içerme dönüşümü, $(0)$ maksimal idealini $(0)$'a geri çeker ve bu ideal maksimal değildir. Bölüm 1'in bütün asallarla çalışmasının nedeni budur.

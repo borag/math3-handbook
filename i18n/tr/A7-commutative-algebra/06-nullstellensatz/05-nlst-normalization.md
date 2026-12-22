@@ -1,7 +1,7 @@
 ---
 title: "Noether normalleştirmesi"
 source: content/A7-commutative-algebra/06-nullstellensatz/05-nlst-normalization.md
-source_hash: "389513cc"
+source_hash: "c2d7c70c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ \alpha_n + \alpha_1 r + \alpha_2 r^2 + \dots + \alpha_{n-1} r^{n-1} . $$
 $0 \leq \alpha_i < r$ olduğundan $\alpha_n, \alpha_1, \dots, \alpha_{n-1}$ üsleri bu sayının $r$ tabanındaki basamaklarıdır. Demek ki $f$'nin farklı tek terimlileri farklı dereceler verir. En büyük $s$ derecesi yalnızca bir tek terimli için ortaya çıkar ve bu tek terimlinin $f$'deki katsayısı $c$ sabitidir.
 :::
 
+::: lean lem:nlst-monic
+:::
+
 ::: algorithm alg:nlst-normalize ($f$'yi $x_n$'ye göre monik yapan doğrusal bir değişken değiştirme)
 Girdi: $n \leq 4$ olmak üzere, toplam derecesi $e$ olan sıfırdan farklı bir $f \in \mathbb{Q}[x_1, \dots, x_n]$. Çıktı: $c_1, \dots, c_{n-1}$ tam sayıları ve $x_i \mapsto x_i + c_i x_n$ yerine koymasının $f$'den oluşturduğu, $x_n^e$'nin katsayısı sabit olan $g$ polinomu.
 
@@ -76,12 +79,18 @@ $$ 0 = f(b_1 + c_1 a_n, \dots, b_{n-1} + c_{n-1} a_n, a_n) = c\,a_n^e + (\text{d
 olur; katsayılar $A'$ içindedir. $c$'ye bölmek, $a_n$'nin $A'$ üzerinde tam olduğunu gösterir. Demek ki $A = A'[a_n]$, $A'$ üzerinde sonlu bir cebirdir. Tümevarım gereğince $A'$, $d \leq n - 1$ olmak üzere bir $k[y_1, \dots, y_d]$ polinom halkası üzerinde sonludur; burada $y_j$'ler $b_i$'lerin, dolayısıyla $a_i$'lerin doğrusal bileşimleridir. Sonlu bir cebir üzerinde sonlu olan bir cebir sonludur, dolayısıyla $A$, $k[y_1, \dots, y_d]$ üzerinde sonludur.
 :::
 
+::: lean thm:nlst-noether-normalization
+:::
+
 ::: proposition prop:nlst-finite-field-normalization (Herhangi bir cisim üzerinde normalleştirme)
 $k$ herhangi bir cisim ve $A = k[a_1, \dots, a_n]$, $A \neq 0$ olan bir afin cebir olsun. $k$ üzerinde cebirsel bağımsız olan ve $A$'nın $k[y_1, \dots, y_d]$ üzerinde sonlu bir cebir olmasını sağlayan, $0 \leq d \leq n$ olmak üzere $y_1, \dots, y_d \in A$ vardır.
 :::
 
 ::: proof
 Teoremin ispatını @lem:nlst-monic lemmasının 2. maddesiyle yineleyin. Tümevarım adımında $i < n$ için $b_i = a_i - a_n^{r^i}$ koyun. $f(a_1, \dots, a_n) = 0$ bağıntısı, $a_n$ için, katsayıları $A' = k[b_1, \dots, b_{n-1}]$ içinde ve baş katsayısı sıfırdan farklı bir $c$ sabiti olan bir denkleme dönüşür. $A$ içinde $c \neq 0$ olduğundan bu denklemin $a_n$'e göre $s$ derecesi pozitiftir. Gerisi değişmez; yalnızca $y_j$'ler $a_i$'lerin polinomlarıdır ve doğrusal olmayabilir.
+:::
+
+::: lean prop:nlst-finite-field-normalization
 :::
 
 ::: example ex:nlst-f2 ($\mathbb{F}_2$ üzerinde doğrusal normalleştirme yok)
@@ -98,6 +107,9 @@ dönüşümü örtendir ve $k^d$'nin her noktasının ters görüntüsünde yaln
 
 ::: proof
 $k$ cismi sonsuzdur (sonlu olsaydı $1 + \prod_{c \in k}(x - c)$'nin $k$ içinde kökü olmazdı; bu, A5, @def:aclo-closed ile çelişir). @thm:nlst-noether-normalization gereğince $A = k[X]$, $y_j$ bir $\ell_j$ doğrusal formunun sınıfı olmak üzere bir $P' = k[y_1, \dots, y_d]$ polinom halkası üzerinde sonludur. $b \in k^d$ olsun ve $\mathfrak{n}_b \subseteq P'$ onun maksimal ideali olsun. $a \in X$ noktaları $A$'nın maksimal idealleridir ve $a$'nın maksimal idealinin $P'$ ile kesişimi, $\pi(a)$'da sıfır olan polinomlardan oluşur. Demek ki $b$ üzerindeki noktalar, $A$'nın $\mathfrak{n}_b$'nin üstünde bulunan maksimal idealleridir. @thm:intx-lying-over gereğince $A$'nın $\mathfrak{n}_b$'nin üstünde bir asalı vardır ve bu asal @prop:intx-field gereğince maksimaldir. Demek ki $\pi$ örtendir. $\mathfrak{n}_b$'nin üstündeki maksimal idealler, $A/\mathfrak{n}_b A$'nın maksimal idealleridir. Bu, $P'/\mathfrak{n}_b = k$ üzerinde sonlu bir cebirdir, dolayısıyla @prop:nart-finite-algebra gereğince sonlu sayıda maksimal ideali vardır.
+:::
+
+::: lean prop:nlst-projection
 :::
 
 ::: check chk:nlst-normalization

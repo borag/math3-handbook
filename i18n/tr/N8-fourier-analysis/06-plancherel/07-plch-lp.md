@@ -1,7 +1,7 @@
 ---
 title: "$L^p$ üzerinde dönüşüm"
 source: content/N8-fourier-analysis/06-plancherel/07-plch-lp.md
-source_hash: "1baff343"
+source_hash: "49cacced"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Artık dönüşüm için iki sınırımız var. $f \in L^1(\mathbb{R}^n)$ için,
 
 $1 < p < 2$ olan bir $f \in L^p(\mathbb{R}^n)$ fonksiyonunun dönüşümü vardır. $f_1 = f \mathbf{1}_{\{|f| > 1\}}$ ve $f_2 = f \mathbf{1}_{\{|f| \le 1\}}$ olmak üzere $f = f_1 + f_2$ diye ayırın. O zaman $|f_1| \le |f|^p$ ve $|f_2|^2 \le |f|^p$, dolayısıyla $f_1 \in L^1$ ve $f_2 \in L^2$ olur; $\mathcal{F} f = \hat f_1 + \mathcal{F} f_2$ koyarız. Başka bir ayırma da aynı fonksiyonu verir, çünkü iki tanım @thm:plch-plancherel teoreminin 2. maddesi gereğince $L^1 \cap L^2$ üzerinde çakışır. Sonraki teorem $\mathcal{F} f$'nin ne kadar büyük olduğunu söyler.
 
-::: theorem thm:plch-hausdorff-young (Hausdorff-Young eşitsizliği)
+::: theorem thm:plch-hausdorff-young (Hausdorff-Young eşitsizliği) {lean="none: Mathlib has no Riesz-Thorin interpolation and no Hausdorff-Young inequality"}
 $1 \le p \le 2$ ve $f \in L^p(\mathbb{R}^n)$ olsun. O zaman $\mathcal{F} f \in L^{p'}(\mathbb{R}^n)$ olur ve şu geçerlidir:
 $$ \lVert \mathcal{F} f \rVert_{p'} \le \lVert f \rVert_p . $$
 :::

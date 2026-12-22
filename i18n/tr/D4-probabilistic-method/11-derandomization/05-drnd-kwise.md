@@ -1,7 +1,7 @@
 ---
 title: "Küçük örnek uzaylar"
 source: content/D4-probabilistic-method/11-derandomization/05-drnd-kwise.md
-source_hash: "d2b304da"
+source_hash: "0ab618e6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Rastgeleliği kaldırmanın ikinci bir yolu, bütün sonuçlarda arama yapmaktı
 
 ::: definition def:drnd-k-wise (k'li bağımsızlık)
 $k \ge 1$ bir tam sayı olsun. Bir olasılık uzayı üzerindeki $X_1, \dots, X_n$ rastgele değişkenleri, bunların en çok $k$ tanesinden oluşan her alt aile, @def:independent-random-variables içindeki gibi bağımsız rastgele değişkenlerden oluşan bir aileyse **k'li bağımsız**dır (k-wise independent).
+:::
+
+::: lean def:drnd-k-wise
 :::
 
 $k = 2$ için bu ikişerli bağımsızlıktır, $k \ge n$ için ise bütün ailenin bağımsızlığıdır. İkişerli bağımsızlık bağımsızlığı vermez (@prop:pairwise-not-mutual).

@@ -1,7 +1,7 @@
 ---
 title: P-değerleri
 source: content/P2-statistics/06-hypothesis-tests/02-hyt-p-values.md
-source_hash: "bd53fe3f"
+source_hash: "4ab4e004"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısım boyunca $T$ test istatistiğinin büyük değerleri $H_0$ aleyhinedir
 $t$, $T$'nin gözlenen değeri olsun. Verinin **p-değeri** (p-value) şu sayıdır:
 $$ p(t) = \sup_{\theta \in \Theta_0} P_\theta(T \ge t) . $$
 Basit bir $\Theta_0 = \{\theta_0\}$ sıfır hipotezi için bu, $H_0$ altında $T$'nin gözlenenden en az o kadar uç bir değer alma olasılığıdır.
+:::
+
+::: lean def:hyt-p-value
 :::
 
 S22, p-değeriyle sıfır hipotezi doğruysa gözlenen kadar uç bir sonucun olasılığı olarak tanışmıştı. Buradaki tanım, bileşik bir sıfır hipotezini ele alan supremumu ekler.

@@ -1,7 +1,7 @@
 ---
 title: "Sonlu hız"
 source: content/N9-partial-differential-equations/08-energy-methods/05-pne-cone.md
-source_hash: "c202875b"
+source_hash: "27e4a3b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $300$ metre uzaklıkta bir lamba yanıp söner. Bir mikrosaniye boyunca buradaki
 $x_0 \in \mathbb{R}^n$ ve $t_0 > 0$ olsun. Tepesi $(x_0, t_0)$ olan *geriye doğru koni*, $0 \le t \le t_0$ ve $|x - x_0| \le t_0 - t$ olan bütün $(x, t)$'lerin kümesidir. Merkezi $x_0$ ve yarıçapı $r$ olan açık yuvar için $B_r$ yazarız. $u$'nun, $t$ anındaki kesitteki enerjisi şudur:
 $$ e(t) = \frac12 \int_{B_{t_0 - t}} \big( u_t^2 + |\nabla u|^2 \big) \, dx , \qquad 0 \le t \le t_0 . $$ {#eq:pne-cone-energy}
 
-::: theorem thm:pne-cone (Enerjiyle sonlu hız)
+::: theorem thm:pne-cone (Enerjiyle sonlu hız) {lean="none: needs the divergence theorem on a truncated cone for the energy identity, which Mathlib does not have"}
 $n \ge 1$ olsun, $\Omega \subseteq \mathbb{R}^n$, $\bar B_{t_0} \subset \Omega$ olan bir açık küme olsun ve $u$, $\Omega \times [0, t_0]$ üzerinde $C^2$ sınıfından olsun. Geriye doğru konide $u_{tt} = \Delta u$ geçerli olsun.
 
 1. $e$ fonksiyonu artmaz. $0 < t < t_0$ için şu geçerlidir:
@@ -41,7 +41,7 @@ Demek ki $(0, t_0)$ üzerinde $e' \le 0$'dır. $u$'nun türevleri $t = 0$'a ve $
 (a) $n = 1$ için, tepesi $(0, 1)$ olan geriye doğru koni. Kesitler $1$ hızıyla küçülür ve enerji kenardan çıkabilir ama giremez. (b) $g(x) = e^{-10x^2}$ ile $u = \frac12 (g(x + t) + g(x - t))$ için kesitlerdeki $e(t)$ enerjisi, $e(0)$'a bölünmüş. Karşılaştırma için, değişmeyen $(-1, 1)$ aralığındaki enerji, aynı ölçekte.
 :::
 
-::: definition def:pne-finite-speed (Sonlu yayılma hızı)
+::: definition def:pne-finite-speed (Sonlu yayılma hızı) {lean="none: an informal name for the property that waves move with at most a speed, not a definition to state"}
 Şu özelliği olan bir $c$ sayısı varsa bir evrim denkleminin **sonlu yayılma hızı** (finite speed of propagation) vardır. Bütün $x_0$ ve $t_0 > 0$ için, $|x - x_0| \le c \, t_0$ yuvarında verileri aynı olan iki çözümün $(x_0, t_0)$'daki değeri aynıdır.
 :::
 
@@ -51,7 +51,7 @@ $u_{tt} = \Delta u$'nun iki $C^2$ çözümünün farkı teoremin 2. maddesini sa
 $u_{tt} = u_{xx}$'in durgun hâlden başlayan iki çözümü, $t = 0$, $0.4$ ve $0.8$ anlarında. Birincisi $g(x) = e^{-8x^2}$ ile, ikincisi $g(x) + 0.7 \, \beta(x)$ ile başlar. Burada $1 < x < 2$ için $\beta(x) = \big( 1 - 4 (x - \frac32)^2 \big)^3$, başka yerlerde $\beta = 0$'dır. Veriler $|x| \le 1$ için, çözümler ise $|x| \le 1 - t$ için, yani gölgeli parçada, uyuşur.
 :::
 
-::: corollary cor:pne-support (Desteği kompakt olan dalgalar)
+::: corollary cor:pne-support (Desteği kompakt olan dalgalar) {lean="none: needs the energy inequality on cones for the wave equation, which Mathlib does not have"}
 $u$, $\mathbb{R}^n \times [0, T]$ üzerinde $u_{tt} = \Delta u$'nun bir $C^2$ çözümü olsun ve $t = 0$'da $|x| > R$ için $u = u_t = 0$ olsun. O zaman $|x| > R + t$ için $u(x, t) = 0$'dır ve $\mathbb{R}^n$ üzerindeki $E(t)$ enerjisi sonlu ve sabittir.
 :::
 
@@ -61,7 +61,7 @@ $|x| > R + t$ ise, merkezi $x$ ve yarıçapı $t$ olan kapalı yuvar $|y| \le R$
 
 ## Üç boyutta Cauchy problemi
 
-::: corollary cor:pne-wave-r3 ($\mathbb{R}^3$'te dalga denklemi için Cauchy problemi)
+::: corollary cor:pne-wave-r3 ($\mathbb{R}^3$'te dalga denklemi için Cauchy problemi) {lean="none: needs Kirchhoff's formula and the energy inequality on cones, which Mathlib does not have"}
 $T > 0$ olsun. $X$, $g \in C^3(\mathbb{R}^3)$, $h \in C^2(\mathbb{R}^3)$ ve $g$, $\nabla g$, $h$ sınırlı olan bütün $(g, h)$ çiftlerinin, şu uzaklıkla birlikte, kümesi olsun:
 $$ \sup |g - \tilde g| + \sup |\nabla g - \nabla\tilde g| + \sup |h - \tilde h| . $$ {#eq:pne-distance}
 $Y$, $\mathbb{R}^3 \times [0, T]$ üzerinde $C^2$ sınıfından sınırlı fonksiyonların, $\sup |u - \tilde u|$ uzaklığıyla birlikte, kümesi olsun. O zaman $u_{tt} = \Delta u$, $u(\cdot, 0) = g$, $u_t(\cdot, 0) = h$ problemi @def:pcl-well-posed anlamında iyi konulmuştur. Çözümü Kirchhoff formülüdür ve iki çözümün $Y$'deki uzaklığı, verilerinin uzaklığının en çok $\max(1, T)$ katıdır.

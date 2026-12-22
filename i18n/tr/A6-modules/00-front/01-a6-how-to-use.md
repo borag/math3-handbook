@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A6-modules/00-front/01-a6-how-to-use.md
-source_hash: "951defbf"
+source_hash: "d15892de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Her okuyucu için çekirdek: Bölüm 1-3, 5 ve 6.
 - Sonlu grupların temsillerine giden yol (A8): Bölüm 1-3, 5, 6 ve 9-13.
 - Değişmeli cebire giden yol (A7): Bölüm 1-7 ve 9, bir de radikal ve Nakayama lemması üzerine Kısım 12.1-12.3.
-- Homolojik cebire giden yol (A10): Bölüm 1-3 ve 5-7.
+- Homolojik cebire giden yol (A10): Bölüm 1-3 ve 5-8; kısımlarından ikisi için ayrıca Bölüm 13 ve 14.
 - Lie cebirlerine ve değişmeli olmayan halkalara giden yol (A9 ve A18): Bölüm 1, 2, 5, 8, 9 ve 10.
 - Hesaplama ve uygulamalar için yol: Bölüm 1-5.
 - Bir dönemlik bir ders: Bölüm 1-3, 5, 6 ve 9-11.

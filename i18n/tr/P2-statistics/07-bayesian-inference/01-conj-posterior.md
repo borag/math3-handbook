@@ -1,7 +1,7 @@
 ---
 title: "Bir parametre için Bayes kuralı"
 source: content/P2-statistics/07-bayesian-inference/01-conj-posterior.md
-source_hash: "80561220"
+source_hash: "d9a632be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $\{f(x \mid \theta) : \theta \in \Theta\}$, kütle ya da yoğunluk fonksiyonlarıyla verilen bir model olsun. $\Theta$ üzerinde $\pi(\theta)$ kütle ya da yoğunluk fonksiyonuna sahip bir dağılıma **önsel dağılım** (prior distribution) denir. Önsel dağılım ile modelin oluşturduğu çift, $(\theta, X)$ için $\pi(\theta) f(x \mid \theta)$ yoğunluğuna sahip bir ortak dağılım tanımlar.
 :::
 
+::: lean def:conj-prior
+:::
+
 $f(x; \theta)$ yerine $f(x \mid \theta)$ yazarız, çünkü model artık $X$'in $\theta$ verildiğinde [[conditional-density|koşullu yoğunluğu]]dur. $x = (x_1, \dots, x_n)$ örneklemi için $f(x \mid \theta) = \prod_i f(x_i \mid \theta)$, @def:mle-likelihood içindeki $L_n(\theta)$ olabilirlik fonksiyonudur. $X$'in marjinal dağılımının yoğunluğu şudur:
 $$ m(x) = \int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta , $$ {#eq:conj-marginal}
 $\Theta$ sayılabilir olduğunda integralin yerine bir toplam yazılır.
@@ -19,6 +22,9 @@ $\Theta$ sayılabilir olduğunda integralin yerine bir toplam yazılır.
 ::: definition def:conj-posterior (Sonsal dağılım)
 $X = x$ verildiğinde $\theta$'nın koşullu dağılımına **sonsal dağılım** (posterior distribution) denir. $m(x) > 0$ olduğunda yoğunluğu şudur:
 $$ \pi(\theta \mid x) = \frac{\pi(\theta) f(x \mid \theta)}{m(x)} . $$ {#eq:conj-posterior}
+:::
+
+::: lean def:conj-posterior
 :::
 
 Sonlu bir $\Theta$ için @eq:conj-posterior, $\{\theta = \theta_j\}$ olaylarını neden, $\{X = x\}$ olayını sonuç alarak Bayes kuralıdır (@thm:bayes). Yoğunluklar için ise @def:conditional-density içindeki koşullu yoğunluk tanımıdır. Paydadaki $m(x)$, $\theta$'ya bağlı değildir. Bu yüzden genellikle şöyle yazarız:

@@ -1,14 +1,14 @@
 ---
 title: "Zarflar"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/03-phj-envelopes.md
-source_hash: "52112ec3"
+source_hash: "88944615"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Doğrusal bir denklemde yeni çözümler kurmak için bilinen çözümleri toplarız. Doğrusal olmayan bir denklemde toplamlar işe yaramaz, ama başka bir yol vardır. @eq:phj-general denklemi yalnızca $u$'nun bir noktadaki değerini ve eğimini içerir. Bir çözüm ailesi alın. Her noktada ailenin bir üyesiyle aynı değere ve aynı eğime sahip olan bir fonksiyon da bir çözümdür.
 
-::: proposition prop:phj-envelope (Çözümlerin bir zarfı bir çözümdür)
+::: proposition prop:phj-envelope (Çözümlerin bir zarfı bir çözümdür) {lean="none: needs the chain rule with the condition on the derivative in the parameter, a computation not done here"}
 $N \subseteq \mathbb{R}^n$ ve $A \subseteq \mathbb{R}^m$ açık, $u(x; a)$ da $N \times A$ üzerinde $C^1$ sınıfından olsun. Her $a \in A$ için $u(\cdot; a)$, $N$ üzerinde $F(\nabla u, u, x) = 0$'ı çözsün. $\phi \colon N \to A$, $C^1$ sınıfından olsun ve şunu sağlasın:
 $$ \frac{\partial u}{\partial a_k}(x; \phi(x)) = 0 \qquad (x \in N, \; 1 \le k \le m) . $$ {#eq:phj-envelope}
 O zaman $v(x) = u(x; \phi(x))$, aynı denklemin bir $C^1$ çözümüdür. Her $x$ noktasında $v$'nin değeri ve gradyanı, $a = \phi(x)$ ile $u(\cdot; a)$'nınkilerle aynıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Lax-Oleinik formülü"
 source: content/N9-partial-differential-equations/10-conservation-laws/06-pcs-lax-oleinik.md
-source_hash: "1e3e77ce"
+source_hash: "fe95aaf5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $g$, $|g| \le B$ ile ölçülebilir olsun. $G(x) = \int_0^x g(y) \, dy$ integral
 $$ U(x, t) = \min_{y \in \mathbb{R}} A(y; x, t) , \qquad A(y; x, t) = tL\Big( \frac{x - y}{t} \Big) + G(y) , $$ {#eq:pcs-action}
 $U_t + f(U_x) = 0$'ın $G$ verileriyle Hopf-Lax çözümü olsun (@thm:phj-hopf-lax).
 
-::: theorem thm:pcs-lax-oleinik (Lax-Oleinik formülü)
+::: theorem thm:pcs-lax-oleinik (Lax-Oleinik formülü) {lean="none: needs the Hopf-Lax formula and the Legendre transform, which Mathlib does not have"}
 $f \in C^2(\mathbb{R})$, $f'' \ge \theta > 0$ ile verilsin ve $g$ sınırlı ve ölçülebilir olsun.
 
 1. Her $t > 0$ için sayılabilir bir $N_t \subset \mathbb{R}$ kümesi vardır ki her $x \notin N_t$ için $A(\cdot; x, t)$ fonksiyonunun tek bir $y(x, t)$ minimum noktası vardır. $y(\cdot, t)$ fonksiyonu $N_t$'nin dışında azalmayandır.

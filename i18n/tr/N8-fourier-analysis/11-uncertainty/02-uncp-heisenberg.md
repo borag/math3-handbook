@@ -1,7 +1,7 @@
 ---
 title: "Heisenberg eşitsizliği"
 source: content/N8-fourier-analysis/11-uncertainty/02-uncp-heisenberg.md
-source_hash: "a09900e2"
+source_hash: "feb8778b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $f \in \mathcal{S}(\mathbb{R})$ olsun. $|f|^2 = \overline f f$'nin türevi $2 \o
 $$ \lVert f \rVert^2 = \int_{\mathbb{R}} |f(x)|^2 \, dx = -2 \operatorname{Re} \int_{\mathbb{R}} x \, \overline{f(x)} \, f'(x) \, dx \le 2 \, \lVert xf \rVert \, \lVert f' \rVert . $$ {#eq:uncp-parts}
 $f'$'nün dönüşümü $2\pi i \xi \hat f$'dir (@prop:ftr-derivative), dolayısıyla Plancherel teoremi gereğince $\lVert f' \rVert = 2\pi \lVert \xi \hat f \rVert$ olur. Demek ki $\lVert f \rVert^2 \le 4\pi \lVert xf \rVert \lVert \xi \hat f \rVert$'dir. Bunu $L^2(\mathbb{R})$'ye genişletmek için, yalnızca $\xi \hat f \in L^2(\mathbb{R})$ varsayımı altında $f$'nin bir türevine ihtiyacımız vardır.
 
-::: lemma lem:uncp-derivative (L²'de türev)
+::: lemma lem:uncp-derivative (L²'de türev) {lean="none: Mathlib has no weak derivative in L2 by the transform"}
 $f \in L^2(\mathbb{R})$ ve $\xi \hat f \in L^2(\mathbb{R})$ olsun. $g \in L^2(\mathbb{R})$, $\hat g = 2\pi i \xi \hat f$ olan fonksiyon olsun. $f$, bir sıfır kümesi üzerinde değiştirildikten sonra süreklidir ve her $a < b$ için $f(b) - f(a) = \int_a^b g(x) \, dx$ olur.
 :::
 
@@ -34,7 +34,7 @@ burada @thm:plch-plancherel teoreminin 1. maddesini kullandık.
 
 Demek ki $f$, her sınırlı aralık üzerinde $g$'nin integralidir ve gerçek ve sanal kısımları mutlak süreklidir (@thm:ldiff-ftc).
 
-::: theorem thm:uncp-heisenberg (Heisenberg eşitsizliği)
+::: theorem thm:uncp-heisenberg (Heisenberg eşitsizliği) {lean="none: Mathlib has no Heisenberg uncertainty inequality"}
 $f \in L^2(\mathbb{R})$ ve $f \ne 0$ olsun. O zaman şu geçerlidir:
 $$ \lVert f \rVert^2 \le 4\pi \, \lVert xf \rVert \, \lVert \xi \hat f \rVert , $$ {#eq:uncp-heisenberg}
 burada sağdaki bir çarpan, fonksiyonu $L^2(\mathbb{R})$'de değilse $\infty$'dur. Ayrıca şu geçerlidir:
@@ -54,7 +54,7 @@ $$ \lVert f \rVert^2 = -2 \operatorname{Re} \langle xf, g \rangle \le 2 \, \lVer
 
 @eq:uncp-heisenberg-spread eşitsizliğine **Heisenberg belirsizlik ilkesi** (Heisenberg uncertainty principle) denir. Kuantum mekaniğinde $|f|^2$ bir parçacığın konumunun yoğunluğudur, $|\hat f|^2$ ise $h$ Planck sabiti olmak üzere parçacığın $p = h\xi$ momentumunun yoğunluğunu verir. Orada bu ilke, konumun ve momentumun standart sapmalarının çarpımının en az $\frac{h}{4\pi}$ olduğunu söyler.
 
-::: proposition prop:uncp-equality (Eşitlik durumu)
+::: proposition prop:uncp-equality (Eşitlik durumu) {lean="none: Mathlib has no Heisenberg inequality and no case of equality"}
 $f \in L^2(\mathbb{R})$ ve $f \ne 0$ olsun.
 
 1. @eq:uncp-heisenberg içinde eşitlik ancak ve ancak $a > 0$ ve $c \ne 0$ olmak üzere hemen her yerde $f(x) = c \, e^{-\pi a x^2}$ ise sağlanır.

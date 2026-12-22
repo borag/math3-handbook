@@ -1,7 +1,7 @@
 ---
 title: Standart hatalar ve yanlılık
 source: content/P2-statistics/09-bootstrap/03-boot-standard-error.md
-source_hash: "2d27067f"
+source_hash: "980731d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir kestirimin [[standard-error|standart hatası]], onun örnekleme dağılımı
 $\hat\theta$'nın ideal **bootstrap standart hatası** (bootstrap standard error) $\operatorname{se}_{\mathrm{boot}} = \big(\operatorname{Var}^* \hat\theta^*\big)^{1/2}$ ifadesidir, yani bootstrap dağılımının standart sapmasıdır. $B$ kopyadan elde edilen Monte Carlo kestirimi şudur:
 $$ \widehat{\operatorname{se}}_{\mathrm{boot}} = \Big( \frac{1}{B - 1} \sum_{b=1}^B \big(\hat\theta_b^* - \bar\theta^*\big)^2 \Big)^{1/2} , \qquad \bar\theta^* = \frac1B \sum_{b=1}^B \hat\theta_b^* . $$
 $\hat\theta$'nın yanlılığının bootstrap kestirimi $E^* \hat\theta^* - \hat\theta$ ifadesidir ve $\bar\theta^* - \hat\theta$ ile kestirilir.
+:::
+
+::: lean def:boot-standard-error
 :::
 
 Yanlılık kestirimi, yerine koyma ilkesinin bir kez daha uygulanmasıdır. $E_F\, s(X) - T(F)$ yanlılığı $F$'nin bir fonksiyonelidir ve onun yerine koyma değeri $E^* s(X^*) - T(F_n)$ olur. $\hat\theta$ yerine koyma kestirimi olduğunda $T(F_n) = \hat\theta$ olur. Ortalama için @ex:boot-three-points, $\operatorname{se}_{\mathrm{boot}} = \frac{\hat\sigma}{\sqrt n}$ ve yanlılık kestirimi olarak 0 verir. Uyku verisi için bu değer $\frac{1.167}{\sqrt{10}} = 0.369$'dur. Olağan $\frac{s}{\sqrt n} = 0.389$ değerinin biraz altındadır, çünkü $\hat\sigma^2 = \frac{n-1}{n} s^2$ olur.

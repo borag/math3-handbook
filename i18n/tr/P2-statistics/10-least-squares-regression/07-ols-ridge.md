@@ -1,7 +1,7 @@
 ---
 title: Doğrusal bağlantı ve ridge regresyonu
 source: content/P2-statistics/10-least-squares-regression/07-ols-ridge.md
-source_hash: "8344a640"
+source_hash: "e66121ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Verinin aralığı içindeki öngörüde doğrusal bağlantı zarar vermez. Ayr�
 $\lambda > 0$ olsun. Şu kestiriciye **ridge regresyonu** (ridge regression) kestiricisi denir:
 $$ \hat{\boldsymbol{\beta}}_\lambda = (X^{\mathsf T}X + \lambda I_p)^{-1}X^{\mathsf T}\mathbf{Y} . $$
 Bu kestirici, $\lVert\mathbf{Y} - X\mathbf{b}\rVert^2 + \lambda\lVert\mathbf{b}\rVert^2$ ifadesinin tek minimum noktasıdır.
+:::
+
+::: lean def:ols-ridge
 :::
 
 $X^{\mathsf T}X + \lambda I$ matrisi pozitif tanımlıdır, bu yüzden $X$'in rankı daha küçük olsa bile tersinirdir. $\lambda\lVert\mathbf{b}\rVert^2$ cezası katsayıları 0'a doğru çeker. Ceza sütunların birimlerine bağlıdır. Bu yüzden uygulamada $\mathbf{Y}$'yi ve sütunları merkezleriz, her sütunu aynı uzunluğa ölçekleriz ve sabit terimi cezanın dışında bırakırız. Bunu 1970'te Arthur Hoerl ve Robert Kennard önerdi [@hoerl1970].

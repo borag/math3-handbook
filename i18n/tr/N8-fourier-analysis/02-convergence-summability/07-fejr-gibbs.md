@@ -1,7 +1,7 @@
 ---
 title: "Gibbs olayı"
 source: content/N8-fourier-analysis/02-convergence-summability/07-fejr-gibbs.md
-source_hash: "c71cacc7"
+source_hash: "97afc350"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $w$ kare dalgasının kısmi toplamları, $0$'daki sıçramanın yakınında $1$
 $$ \operatorname{Si}(x) = \int_0^x \frac{\sin u}{u} \, du . $$
 $\operatorname{Si}' (x) = \frac{\sin x}{x}$ olduğundan $\operatorname{Si}$, $[0, \pi]$ üzerinde artar, $[\pi, 2\pi]$ üzerinde azalır ve böyle sürer; $[0, \infty)$ üzerindeki en büyük değeri $\operatorname{Si}(\pi) = 1.85194$'tür ve $x \to \infty$ iken $\operatorname{Si}(x) \to \frac{\pi}{2}$ olur. Çift sayı olan $n$ için $\hat w(n) = 0$ olduğundan $S_{2m} w = S_{2m-1} w$'dir, dolayısıyla $N = 2m - 1$ alırız.
 
-::: theorem thm:fejr-gibbs (Kare dalga için Gibbs olayı)
+::: theorem thm:fejr-gibbs (Kare dalga için Gibbs olayı) {lean="none: an analysis of the partial sums of the square wave; Mathlib has no Gibbs phenomenon"}
 $m \ge 1$ ve $N = 2m - 1$ olsun.
 
 1. $0 \le \theta \le \pi$ için $S_N w(\theta) = \dfrac{2}{\pi} \displaystyle\int_0^\theta \frac{\sin 2mt}{\sin t} \, dt$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Hilbert-Schmidt operatörleri"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/05-cst-hilbert-schmidt.md
-source_hash: "fb9d09e5"
+source_hash: "5f0c4aaa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Tersine, $\sum_n s_n^2 < \infty$ olan kompakt bir $T$, aynı taban gereğince bi
 
 ## Çekirdekleri karesi integrallenebilir olan integral operatörleri
 
-::: theorem thm:cst-hilbert-schmidt-kernel (Hilbert-Schmidt operatörleri ve çekirdekler)
+::: theorem thm:cst-hilbert-schmidt-kernel (Hilbert-Schmidt operatörleri ve çekirdekler) {lean="none: Mathlib has no integral operators with a kernel in L2 and no complete system of products in L2 of the square"}
 1. $k \in L^2([0, 1]^2)$ olsun. O zaman $L^2[0, 1]$ üzerindeki $T_k$ integral operatörü bir Hilbert-Schmidt operatörüdür ve $\lVert T_k \rVert_{\mathrm{HS}} = \lVert k \rVert_{L^2}$ olur.
 2. $L^2[0, 1]$ üzerindeki her $T$ Hilbert-Schmidt operatörü, tek bir $k \in L^2([0, 1]^2)$ için $T_k$'dir.
 :::

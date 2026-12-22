@@ -1,7 +1,7 @@
 ---
 title: "Güçlü Nullstellensatz"
 source: content/A7-commutative-algebra/06-nullstellensatz/04-nlst-strong.md
-source_hash: "e5d59d52"
+source_hash: "72a41f22"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ 1 = \sum_i g_i(x_1, \dots, x_n, 1/f)\, f_i . $$
 $N$, her $g_i$'nin $t$'ye göre derecesinden küçük olmasın. $f^N$ ile çarpmak paydaları yok eder. Demek ki $G_i = f^N g_i(x_1, \dots, x_n, 1/f) \in P$ olmak üzere $f^N = \sum_i G_i f_i$ ve $f^N \in J$ olur.
 :::
 
+::: lean lem:nlst-rabinowitsch
+:::
+
 Cebirde @fig:nlst-rabinowitsch içindeki $tf = 1$ yüzeyi, @prop:lclz-away-quotient önermesinin $P[t]/(1 - tf) \cong P[1/f]$ izomorfizmasıdır.
 
 ::: figure fig:nlst-rabinowitsch {fig=a7-nlst-rabinowitsch width=0.75}
@@ -48,6 +51,9 @@ Başka bir deyişle, $f$, $J$'nin her ortak sıfırında sıfır olursa bir $N \
 
 ::: proof
 Kapsamalardan biri @eq:nlst-easy-inclusion ile verilir. $f \in I(V(J))$ olsun. $(a, c) \in k^n \times k$'nin, $P[t]$'nin $(J, 1 - tf)$ idealinin bir sıfırı olduğunu varsayalım. O zaman $a \in V(J)$'dir, dolayısıyla $f(a) = 0$ ve $1 - c f(a) = 1 \neq 0$ olur; bu bir çelişkidir. Demek ki bu idealin $k^{n+1}$ içinde sıfırı yoktur. @thm:nlst-weak teoreminin 2. maddesi gereğince $1$'i içerir. @lem:nlst-rabinowitsch gereğince $f \in \operatorname{rad}(J)$ olur.
+:::
+
+::: lean thm:nlst-strong
 :::
 
 Teorem $\mathbb{R}$ üzerinde geçerli değildir; örneğin $V(J) = \emptyset$ olan $J = (x^2 + y^2 + 1)$ için bozulur. Herhangi bir $k$ cismi için değiştirilmiş bir biçimde geçerlidir. $f \in P$, $J$'nin $\overline{k}^n$ içindeki her sıfırında sıfır olursa $f \in \operatorname{rad}(J)$ olur. İspat aynıdır; @thm:nlst-weak yerine @cor:nlst-any-field sonucunun 2. maddesi kullanılır.
@@ -70,6 +76,9 @@ $X = V(S)$ olsun. O zaman $S \subseteq I(X)$, dolayısıyla $V(I(X)) \subseteq V
 2. Bu, @thm:nlst-weak teoreminin 1. maddesidir. Bir maksimal ideal asaldır, dolayısıyla radikaldir.
 :::
 
+::: lean prop:nlst-varieties
+:::
+
 Her cisim üzerinde $X \mapsto I(X)$ birebirdir ve aynı argümanla $X$ ancak ve ancak $I(X)$ asal ise indirgenemezdir. @fig:nlst-dictionary sözlüğün dört çiftini gösterir.
 
 ::: figure fig:nlst-dictionary {fig=a7-nlst-dictionary width=0.85}
@@ -83,6 +92,9 @@ A4 her varyeteyi indirgenemez varyetelerin sonlu bir birleşimi olarak yazdı (A
 ::: definition def:nlst-coordinate-ring (Koordinat halkası)
 $k$ bir cisim ve $X \subseteq k^n$ bir afin varyete olsun. $X$'in **koordinat halkası** (coordinate ring) şudur:
 $$ k[X] = k[x_1, \dots, x_n]/I(X) . $$
+:::
+
+::: lean def:nlst-coordinate-ring
 :::
 
 İki polinomun $k[X]$ içindeki sınıfları ancak ve ancak bunlar $X$ üzerinde aynı değerleri alıyorsa aynıdır. Demek ki $k[X]$, polinomlarla verilen $X \to k$ fonksiyonlarının halkasıdır. $x_1, \dots, x_n$'nin sınıfları koordinat fonksiyonlarıdır ve halkayı üretirler. $k[X]$ halkası indirgenmiş bir afin cebirdir ve ancak ve ancak $X$ indirgenemez ise tamlık bölgesidir.

@@ -1,7 +1,7 @@
 ---
 title: "Bütün uzayda ısı denklemi"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/02-fpde-heat.md
-source_hash: "0e377e77"
+source_hash: "5aafafe3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $t = 0.01$, $0.1$ ve $1$ anlarında $\mathbb{R}$ üzerindeki ısı çekirdeği. 
 
 Sıradaki lemma @prop:lsp-mollify önermesini kompakt desteği olmayan çekirdeklere genişletir. Burada $K = K_1$ ve $\varepsilon = \sqrt t$ ile işe yarar, çünkü $K_t(x) = \varepsilon^{-n} K_1(x/\varepsilon)$'dur.
 
-::: lemma lem:fpde-means (Pozitif bir çekirdekle ortalamalar)
+::: lemma lem:fpde-means (Pozitif bir çekirdekle ortalamalar) {lean="none: Mathlib has no Lp and uniform convergence of means with a general positive kernel"}
 $\mathbb{R}^n$ üzerinde $K \ge 0$ ve $\int K = 1$ olsun ve $\varepsilon > 0$ için $K_\varepsilon(x) = \varepsilon^{-n} K(x/\varepsilon)$ olsun.
 
 1. $1 \le p < \infty$ olmak üzere $f \in L^p(\mathbb{R}^n)$ olsun. O zaman $\lVert K_\varepsilon * f \rVert_p \le \lVert f \rVert_p$'dir ve $\varepsilon \to 0$ iken $L^p$'de $K_\varepsilon * f \to f$ olur.
@@ -49,7 +49,7 @@ Madde 2. $|(K_\varepsilon * f)(x) - f(x_0)| \le \int K(z) \, |f(x - \varepsilon 
 
 $f \in \mathcal{S}'(\mathbb{R}^n)$ için $K_t * f$ evrişimi, Bölüm 8'in $x \mapsto f(K_t(x - \cdot))$ fonksiyonudur. $f \in L^p$ ise $\int K_t(x - y) f(y) \, dy$ integralidir.
 
-::: theorem thm:fpde-heat (Bütün uzayda ısı denklemi)
+::: theorem thm:fpde-heat (Bütün uzayda ısı denklemi) {lean="none: Mathlib has no heat equation and no convolution of a tempered distribution with the heat kernel"}
 $f \in \mathcal{S}'(\mathbb{R}^n)$ ve $t > 0$ için $u(\cdot, t) = K_t * f$ olsun.
 
 1. $u$ fonksiyonunun $\mathbb{R}^n \times (0, \infty)$ üzerinde her mertebeden türevleri vardır, $u_t = \Delta u$'dur ve $u(\cdot, t)$'nin dönüşümü $e^{-4\pi^2 t |\xi|^2} \hat f$'dir.
@@ -70,7 +70,7 @@ Madde 2. $\psi \in \mathcal{S}(\mathbb{R}^n)$ olsun. $\mathcal{S}(\mathbb{R}^n)$
 
 Madde 3, $p = \infty$ için bozulur. Her $u(\cdot, t)$ süreklidir ve sürekli fonksiyonların düzgün bir limiti süreklidir. Demek ki $[-1, 1]$'in gösterge fonksiyonu, kendi $u(\cdot, t)$'lerinin $L^\infty$'daki limiti değildir.
 
-::: corollary cor:fpde-heat-smoothing (Yumuşatma)
+::: corollary cor:fpde-heat-smoothing (Yumuşatma) {lean="none: Mathlib has no convolution of a tempered distribution with the heat kernel"}
 $t > 0$ olsun.
 
 1. Her $f \in \mathcal{S}'(\mathbb{R}^n)$ için $K_t * f$, her mertebeden türevleri olan yavaş artan bir fonksiyondur.
@@ -94,7 +94,7 @@ $[-1, 1]$'in gösterge fonksiyonu olarak başlayan (ince çizgi) sıcaklığın 
 
 ## Teklik
 
-::: proposition prop:fpde-heat-uniqueness (Polinom hızıyla büyüme için teklik)
+::: proposition prop:fpde-heat-uniqueness (Polinom hızıyla büyüme için teklik) {lean="none: Mathlib has no heat equation and no uniqueness for it"}
 $T > 0$ ve $u$, $\mathbb{R}^n \times [0, T]$ üzerinde sürekli olsun. $u_t$ ve $u$'nun $x$'e göre mertebesi en çok $2$ olan türevleri $\mathbb{R}^n \times (0, T)$ üzerinde sürekli olsun ve orada $u_t = \Delta u$ olsun. Şunu varsayalım:
 $$ |u(x, t)| \le C (1 + |x|)^N \qquad \text{şunların hepsi için: } x \in \mathbb{R}^n , \ 0 \le t \le T . $$ {#eq:fpde-growth}
 O zaman $f = u(\cdot, 0)$ olmak üzere $0 < t \le T$ için $u(\cdot, t) = K_t * f$'dir.

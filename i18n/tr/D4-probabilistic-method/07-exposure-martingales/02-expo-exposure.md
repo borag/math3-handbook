@@ -1,7 +1,7 @@
 ---
 title: "Ayrıtların ve köşelerin açığa çıkarılması"
 source: content/D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md
-source_hash: "f1829c09"
+source_hash: "eccaf03a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -119,6 +119,9 @@ $f$, köşe kümesi $[n]$ olan çizgeler üzerinde gerçek değerli bir fonksiyo
 
 1. Tam olarak bir ikilide farklı olan bütün $H$ ve $H'$ çizgeleri için $|f(H) - f(H')| \le 1$ ise $f$'ye **ayrıt Lipschitz fonksiyonu** (edge Lipschitz function) denir.
 2. $v \in [n]$ köşesi ne olursa olsun, $v$'yi içermeyen her ikilide aynı olan bütün $H$ ve $H'$ çizgeleri için $|f(H) - f(H')| \le 1$ ise $f$'ye **köşe Lipschitz fonksiyonu** (vertex Lipschitz function) denir.
+:::
+
+::: lean def:expo-lipschitz
 :::
 
 Bir ikili bir köşe içerdiğinden köşe Lipschitz fonksiyonu ayrıt Lipschitz'dir. Ayrıt sayısı ayrıt Lipschitz'dir, ama $n \ge 3$ için köşe Lipschitz değildir. Kromatik sayı köşe Lipschitz'dir: $H$ ile $H'$, $v$ köşesi dışında aynıysa $H' - v$'yi $H - v$ gibi boyayın ve $v$'ye yeni bir renk verin; dolayısıyla $\chi(H') \le \chi(H - v) + 1 \le \chi(H) + 1$. Aynı argüman klik sayısı ve bağımsızlık sayısı için de geçerlidir. Bunlar, iki çizgenin farklı olduğu ikilileri ya da köşeleri sayan uzaklık için sabiti 1 olan [[lipschitz-map|Lipschitz dönüşümleridir]] (N3, @def:mcont-lipschitz).

@@ -1,7 +1,7 @@
 ---
 title: "Bir özellik nerede ortaya çıkar"
 source: content/D4-probabilistic-method/12-thresholds/01-kkc-opening.md
-source_hash: "0c17cf35"
+source_hash: "c880cea1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ olur. Aşikâr olmayan bir yukarı küme için bu, $p = 0$'da $0$, $p = 1$'de $1
 
 ::: definition def:kkc-critical (Kritik olasılık)
 $\mathcal{F}$, sonlu bir $X$ kümesinin alt kümelerinden oluşan, aşikâr olmayan bir yukarı küme olsun. $\mu_p(\mathcal{F}) = 1/2$ olan tek $p \in (0, 1)$ sayısına **kritik olasılık** (critical probability) denir ve bu sayı $p_c(\mathcal{F})$ ile gösterilir.
+:::
+
+::: lean def:kkc-critical
 :::
 
 $1/2$ değeri bir uzlaşımdır. Bollobás ve Thomason teoremi (@thm:gnp-bollobas-thomason), aynı ispatla, her yukarı küme için geçerlidir: $k = \lfloor \omega \rfloor$ olmak üzere, $p \le p_c/\omega$ için $\mu_p(\mathcal{F}) \le (\ln 2)/k$ ve $\omega p_c \le p \le 1$ için $\mu_p(\mathcal{F}) \ge 1 - 2^{-k}$ olur. Dolayısıyla aşikâr olmayan yukarı kümelerden oluşan bir dizi için, örneğin her $n$ için bir artan çizge özelliği için, kritik olasılık @def:gnp-threshold anlamında bir eşik fonksiyonudur. Bir özelliğin nerede ortaya çıktığını sabit bir çarpan farkıyla bulmak, $p_c$'yi sabit bir çarpan farkıyla kestirmektir.

@@ -1,7 +1,7 @@
 ---
 title: "Yapı teoremi"
 source: content/A7-commutative-algebra/03-noetherian-artinian/06-nart-structure.md
-source_hash: "074d7c30"
+source_hash: "c7242f70"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{Z}/12 \cong \mathbb{Z}/4 \times \mathbb{Z}/3$ olur ve her çarpanın ya
 $A$, maksimal idealleri $\mathfrak{m}_1, \dots, \mathfrak{m}_r$ olan bir Artin halkası olsun. O zaman
 $$ A \longrightarrow A_{\mathfrak{m}_1} \times A_{\mathfrak{m}_2} \times \dots \times A_{\mathfrak{m}_r} $$ {#eq:nart-structure}
 doğal dönüşümü bir izomorfizmadır ve her $A_{\mathfrak{m}_i}$ bir yerel Artin halkasıdır. $B_j$'ler yerel Artin halkaları olmak üzere $A \cong B_1 \times \dots \times B_s$ ise $s = r$ olur ve yeniden numaralandırmadan sonra $B_i \cong A_{\mathfrak{m}_i}$ olur.
+:::
+
+::: lean thm:nart-structure
 :::
 
 Bu teoreme **Artin halkaları için yapı teoremi** (structure theorem for Artinian rings) denir. Burada birinci iddianın ispatını veriyoruz; teklik @exr:nart-structure-unique alıştırmasıdır.

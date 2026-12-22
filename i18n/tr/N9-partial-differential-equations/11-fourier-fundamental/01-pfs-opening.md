@@ -1,7 +1,7 @@
 ---
 title: "Çarpımlardan denklemlere"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/01-pfs-opening.md
-source_hash: "5b38d397"
+source_hash: "6e22149b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $E$, $0$ anındaki bir birimlik itmeye kadar duran bir osilatörün hareketidir.
 
 $P(-\partial) = \sum a_\alpha (-1)^{|\alpha|} \partial^\alpha$ operatörü $P(\partial)$'nin devriğidir: $\langle P(\partial)u, \varphi \rangle = \langle u, P(-\partial)\varphi \rangle$ olur. $u$'nun *desteği*, üzerinde $u$'nun $0$ olduğu en büyük açık kümenin tümleyenidir.
 
-::: lemma lem:pfs-testing (Ötelenmiş bir fonksiyonla test etme)
+::: lemma lem:pfs-testing (Ötelenmiş bir fonksiyonla test etme) {lean="none: Mathlib has distributions but no smoothness of a distribution tested against translates of a test function"}
 $F \in \mathcal{D}'(\mathbb{R}^n)$ ve $\varphi \in C_c^\infty(\mathbb{R}^n)$ olsun ve $y \in \mathbb{R}^n$ için $\psi(y) = \langle F, \varphi(y + \cdot) \rangle$ koyun.
 
 1. $\psi$ fonksiyonu pürüzsüzdür ve $P(-\partial)\psi(y) = \langle P(\partial)F, \varphi(y + \cdot) \rangle$'dir. $P(\partial)F = \delta$ ise $P(-\partial)\psi = \varphi$'dir.

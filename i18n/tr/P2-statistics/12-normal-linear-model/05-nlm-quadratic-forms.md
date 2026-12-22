@@ -1,7 +1,7 @@
 ---
 title: Normal vektörlerde kuadratik formlar
 source: content/P2-statistics/12-normal-linear-model/05-nlm-quadratic-forms.md
-source_hash: "3edbb7f4"
+source_hash: "fd5b9748"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Bir alternatif hipotez altında, bir test istatistiğine giren vektörlerin orta
 
 ::: definition def:nlm-noncentral-chi-squared (Merkezî olmayan ki-kare ve F dağılımları)
 $\mathbf{Y} \sim \mathcal{N}_r(\boldsymbol{\mu}, I_r)$ ve $\lambda = \lVert\boldsymbol{\mu}\rVert^2$ olsun. $\lVert\mathbf{Y}\rVert^2$'nin dağılımına $r$ serbestlik dereceli ve $\lambda$ merkezî olmama parametreli **merkezî olmayan ki-kare dağılımı** (noncentral chi-squared distribution) denir ve $\chi^2(r, \lambda)$ ile yazılır. $U \sim \chi^2(q, \lambda)$ ve $W \sim \chi^2(m)$ bağımsızsa, $\frac{U/q}{W/m}$'nin dağılımına **merkezî olmayan F dağılımı** (noncentral F distribution) denir ve $F(q, m, \lambda)$ ile yazılır.
+:::
+
+::: lean def:nlm-noncentral-chi-squared
 :::
 
 $\lambda = 0$ için bunlar, Bölüm 2'deki $\chi^2(r)$ ve $F(q, m)$ dağılımlarıdır.

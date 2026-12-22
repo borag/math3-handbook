@@ -1,7 +1,7 @@
 ---
 title: "Hangi çözüm"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/08-phj-uniqueness.md
-source_hash: "3f1ab277"
+source_hash: "5f51bb3a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $f$, $C^2$ sınıfındansa bu, $D^2f$'nin bütün özdeğerlerinin en çok $C$ o
 
 $H$'den daha fazlasına ihtiyacımız var. Bütün $p, w \in \mathbb{R}^n$'ler için $w \cdot D^2H(p)w \ge \theta|w|^2$ ise, bir $H \in C^2(\mathbb{R}^n)$ fonksiyonuna $\theta > 0$ sabitiyle [düzgün dışbükey]{.idx} denir. O zaman Taylor formülü gereğince $H(p) \ge H(0) + DH(0) \cdot p + \frac\theta2 |p|^2$ olur, dolayısıyla $H$ dışbükey ve süperlineerdir.
 
-::: proposition prop:phj-semiconcave (Hopf-Lax çözümü yarı içbükeydir)
+::: proposition prop:phj-semiconcave (Hopf-Lax çözümü yarı içbükeydir) {lean="none: needs the Hopf-Lax formula with a uniformly convex Hamiltonian, which Mathlib does not have"}
 $H \in C^2(\mathbb{R}^n)$, $\theta$ sabitiyle düzgün dışbükey, $g$ Lipschitz ve $u$, @eq:phj-hopf-lax fonksiyonu olsun. O zaman $t > 0$ için $u(\cdot, t)$ fonksiyonu $\frac{1}{\theta t}$ sabitiyle yarı içbükeydir.
 :::
 
@@ -46,7 +46,7 @@ $$ u(x + z, t) - 2u(x, t) + u(x - z, t) \le t \big( L(q_1) - 2L(\bar q) + L(q_2)
 
 Sabit iyileştirilemez: $H = \frac12 p^2$ ve $g = |x|$ için $x = 0$ yakınında $u_{xx} = \frac1t$ olan $u = \frac{x^2}{2t}$'yi bulmuştuk. Sabit $g$'ye bağlı değildir.
 
-::: theorem thm:phj-unique (Teklik)
+::: theorem thm:phj-unique (Teklik) {lean="none: needs the Hopf-Lax formula and the semiconcavity estimate, which Mathlib does not have"}
 $H \in C^2(\mathbb{R}^n)$ düzgün dışbükey, $g \colon \mathbb{R}^n \to \mathbb{R}$ de Lipschitz olsun. O zaman $\mathbb{R}^n \times [0, \infty)$ üzerinde şu üç özelliğe sahip tek bir Lipschitz $u$ fonksiyonu vardır:
 
 1. bütün $x$'ler için $u(x, 0) = g(x)$'tir;

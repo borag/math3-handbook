@@ -1,7 +1,7 @@
 ---
 title: "Nilradikal ve radikal"
 source: content/A7-commutative-algebra/01-prime-spectrum/02-prsp-radical.md
-source_hash: "2353f704"
+source_hash: "0653b151"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Yani değerler elemanı belirlemez: $a$ ile $a + 6$ her iki noktada da aynı de�
 
 ::: definition def:prsp-nilradical (Nilradikal)
 Bir $A$ halkasının nilpotent elemanlarının $\operatorname{nil}(A)$ kümesine $A$'nın **nilradikal**i (nilradical) denir.
+:::
+
+::: lean def:prsp-nilradical
 :::
 
 Nilradikal bir idealdir. $f^m = 0$ ve $g^n = 0$ ise $(f + g)^{m + n - 1}$'in her $\binom{m + n - 1}{i} f^i g^{m + n - 1 - i}$ teriminde $i \ge m$ ya da $m + n - 1 - i \ge n$'dir, dolayısıyla terim $0$'dır. Her $a \in A$ için de $(af)^m = a^m f^m = 0$'dır. $A/\operatorname{nil}(A)$ bölüm halkasının sıfırdan farklı nilpotenti yoktur: $f^n \in \operatorname{nil}(A)$ ise bir $m$ için $f^{nm} = 0$'dır, dolayısıyla $f \in \operatorname{nil}(A)$'dır.
@@ -36,11 +39,17 @@ $$ f^{m + n} = xy + xsb + ray + rs\,ab \in \mathfrak{p} + (ab) . $$
 $ab \in \mathfrak{p}$ ise bu, $f^{m + n}$'yi $\mathfrak{p}$'nin içine koyar; bu ise $\mathfrak{p} \cap S = \emptyset$ ile çelişir. Dolayısıyla $ab \notin \mathfrak{p}$'dir ve $\mathfrak{p}$ asaldır. $f$'yi içermez.
 :::
 
+::: lean thm:prsp-nilradical
+:::
+
 Sıfır halkası için @eq:prsp-nilradical eşitliğinin her iki tarafı da bütün halkadır, çünkü $A$'nın ideallerinin boş kesişimi $A$'dır. İspat, maksimal ideallerin var olduğunun ispatını (A4, @prop:rquo-maximal-exists), $1$ elemanının yerine $S$ kümesini koyarak izler.
 
 ::: definition def:prsp-radical (Bir idealin radikali)
 $I$, $A$'nın bir ideali olsun. $I$ için **idealin radikali** (radical of an ideal) şudur:
 $$ \operatorname{rad}(I) = \{ f \in A : f^n \in I \text{, şu tam sayılardan biri için: } n \ge 1 \} . $$
+:::
+
+::: lean def:prsp-radical
 :::
 
 Yani $\operatorname{nil}(A) = \operatorname{rad}(0)$'dır. $\pi : A \to A/I$ bölüm dönüşümü olsun. O zaman $f \in \operatorname{rad}(I)$ olması ancak ve ancak $\pi(f)$ nilpotent ise doğrudur, dolayısıyla $\operatorname{rad}(I) = \pi^{-1}(\operatorname{nil}(A/I))$'dır. Bu, $\operatorname{rad}(I)$'nın $I$'yı içeren bir ideal olduğunu gösterir. A4 aynı ideal için $\sqrt{I}$ yazar.
@@ -53,8 +62,14 @@ $I$, $A$'nın bir ideali olsun. O zaman $\operatorname{rad}(I)$, $A$'nın $I$'y�
 Karşılık teoremi gereğince $\mathfrak{p} \mapsto \pi(\mathfrak{p})$, $I$'yı içeren ideallerden $A/I$'nın ideallerine bir birebir eşlemedir. $(A/I)/\pi(\mathfrak{p}) \cong A/\mathfrak{p}$ olduğundan bu eşleme, $I$'yı içeren asalları $A/I$'nın asallarıyla eşler (A4, @thm:rquo-prime-maximal). Şimdi $f \in \operatorname{rad}(I)$ olması ancak ve ancak $\pi(f)$ nilpotent ise doğrudur. @thm:prsp-nilradical gereğince bu, ancak ve ancak her $\mathfrak{p} \supseteq I$ asalı için $\pi(f) \in \pi(\mathfrak{p})$ ise sağlanır. $\mathfrak{p} \supseteq I = \ker\pi$ olduğundan bu, $f \in \mathfrak{p}$ demektir.
 :::
 
+::: lean cor:prsp-radical-primes
+:::
+
 ::: definition def:prsp-reduced (İndirgenmiş halka ve radikal ideal)
 Bir $A$ halkası için $\operatorname{nil}(A) = 0$ ise $A$'ya **indirgenmiş halka** (reduced ring) denir. $A$'nın bir $I$ ideali için $\operatorname{rad}(I) = I$ ise $I$'ya **radikal ideal** (radical ideal) denir.
+:::
+
+::: lean def:prsp-reduced
 :::
 
 Bir $I$ ideali ancak ve ancak $A/I$ indirgenmiş ise radikaldir. Her asal ideal radikaldir ve radikal ideallerin her kesişimi de öyledir, çünkü $f^n \in \bigcap I_j$ olması her $j$ için $f \in I_j$ verir. @cor:prsp-radical-primes gereğince radikal idealler tam olarak asal ideallerin kesişimleridir. Bir tamlık bölgesi indirgenmiştir, tamlık bölgelerinin bir çarpımı da öyledir. Her $A$ halkası için $A/\operatorname{nil}(A)$ bölüm halkası indirgenmiştir.

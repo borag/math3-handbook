@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G4-manifolds/10-de-rham/exercises.md
-source_hash: "1d2d04b2"
+source_hash: "3f024774"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $\Sigma_2$, cinsi $2$ olan yüzey olsun. Bu yüzey, her biri kapalı bir disk ç
 
 1. Bir noktası çıkarılmış simidin Betti sayılarının $1, 2, 0$ olduğunu gösterin. Simidi, bir noktası çıkarılmış simit ile küçük bir diskin birleşimi olarak alıp Mayer-Vietoris kullanın.
 2. Kapalı bir diski çıkarılmış simidin gruplarının, bir noktası çıkarılmış simidinkilerle aynı olduğunu gösterin.
-3. $\Sigma_2 = U \cup V$ için Mayer-Vietoris kullanarak $b_1(\Sigma_2) = 4$ ve $b_2(\Sigma_2) = 1$ olduğunu ispatlayın. $H^2(\Sigma_2) \ne 0$ olduğunu kullanabilirsiniz (@thm:drc-top-cohomology teoreminin madde 2'si).
+3. $\Sigma_2 = U \cup V$ için Mayer-Vietoris kullanarak $b_1(\Sigma_2) = 4$ ve $b_2(\Sigma_2) = 1$ olduğunu ispatlayın. $H^2(\Sigma_2) \ne 0$ olduğunu kullanabilirsiniz (@thm:drc-top-cohomology teoreminin 1. maddesi, çünkü $\Sigma_2$ yönlendirilebilirdir).
 :::
 
 ::: exercise exr:drc-fixed-points {level=3}

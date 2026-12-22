@@ -1,7 +1,7 @@
 ---
 title: "Ilımlı distribüsyonlar uzayı"
 source: content/N8-fourier-analysis/08-tempered-distributions/02-tdis-definition.md
-source_hash: "cde689c8"
+source_hash: "3cb1e58a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bu sınır süreklilikle aynı şeydir: $\mathcal{S}(\mathbb{R}^n)$ üzerindeki 
 
 $\mathbb{R}^n$ üzerinde, @def:lcvx-distribution anlamında bir distribüsyon, $C_c^\infty(\mathbb{R}^n)$ üzerinde, her kompakt $K$ kümesi üzerinde bir sınırı olan bir $u$ doğrusal fonksiyonelidir. Desteği $K$ içinde olan $\varphi$'ler için $|u(\varphi)|$, en çok bir $p_m(\varphi) = \max_{|\beta| \le m} \sup |\partial^\beta \varphi|$ normunun bir sabit katıdır. Burada sabit ve $m$, $K$'ye bağlı olabilir.
 
-::: lemma lem:tdis-dense (Test fonksiyonları yoğundur)
+::: lemma lem:tdis-dense (Test fonksiyonları yoğundur) {lean="none: Mathlib has no density of test functions in the Schwartz space"}
 $\chi \in C_c^\infty(\mathbb{R}^n)$, birim yuvar üzerinde $\chi = 1$ olan bir fonksiyon ve $\varphi \in \mathcal{S}(\mathbb{R}^n)$ olsun. O zaman $\varphi_R(x) = \chi(x/R) \, \varphi(x)$, $R \to \infty$ iken $\mathcal{S}(\mathbb{R}^n)$'de $\varphi$'ye yakınsar.
 :::
 

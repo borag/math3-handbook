@@ -1,7 +1,7 @@
 ---
 title: "Üçgen bulunmaması olasılığı"
 source: content/D4-probabilistic-method/09-janson/01-jsn-opening.md
-source_hash: "ef404967"
+source_hash: "0fb07a05"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X$, $G(n, p)$'nin üçgenlerinin sayısı olsun. $\binom{n}{3}$ üçlünün her
 $\Omega$ sonlu bir küme ve her $x \in \Omega$ için $p_x \in [0, 1]$ olsun. $R$, her $x$'i $p_x$ olasılıkla, birbirinden bağımsız olarak içeren, $\Omega$'nın rastgele alt kümesi olsun. $m \ge 0$ olmak üzere $B_1, \dots, B_m$, $\Omega$'nın alt kümeleri ve $A_i$, $B_i \subseteq R$ olayı olsun. $i \ne j$ için, $B_i \cap B_j \ne \emptyset$ olduğunda $i \sim j$ yazın. Şunları koyun:
 $$ \mu = \sum_{i=1}^{m} \mathbb{P}(A_i) , \qquad \Delta = \sum_{(i, j) : \, i \sim j} \mathbb{P}(A_i \cap A_j) , $$ {#eq:jsn-mu-delta}
 burada $\Delta$, sıralı ikililer üzerinden alınan bir toplamdır.
+:::
+
+::: lean def:jsn-setting
 :::
 
 Burada $\mathbb{P}(A_i) = \prod_{x \in B_i} p_x$ ve $\mathbb{P}(A_i \cap A_j) = \prod_{x \in B_i \cup B_j} p_x$'tir. $B_i$ kümelerinin birbirinden farklı olması gerekmez ve $B_i = \emptyset$, olasılığı $1$ olan bir olay verir. $i \ne j$ ve $i \not\sim j$ ise $A_i$ ve $A_j$ ayrık nokta kümelerine bağlıdır, dolayısıyla bağımsızdır. Demek ki $\sim$ bağıntısı @def:smm-delta tanımında kullanılabilir ve $\mu$ ile $\Delta$, Bölüm 3'ün toplamlarıdır. Gerçekleşen olayların sayısı olan $X = \sum_i \mathbf{1}_{A_i}$'nin beklenen değeri $\mu$'dür.

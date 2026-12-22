@@ -1,7 +1,7 @@
 ---
 title: Montel teoremi
 source: content/N5-complex-analysis/10-riemann-mapping/02-rmt-montel.md
-source_hash: "a4069a95"
+source_hash: "85cbc456"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $\mathcal{F} \subseteq H(U)$ yerel sınırlı olsun ve $K \subseteq U$ kompakt o
 $K$ kompakt olduğundan, $K$ ile kapalı $\mathbb{C} \setminus U$ kümesi arasındaki $d$ uzaklığı pozitiftir. $3 r < d$ olacak şekilde bir $r > 0$ seçin ve $K' = \{ z : \operatorname{dist}(z, K) \le 2 r \}$ olsun. O zaman $K'$, $U$'nun kompakt bir alt kümesidir ve her $f \in \mathcal{F}$ için $K'$ üzerinde $|f| \le M$ olur. $\operatorname{dist}(\zeta, K) \le r$ olan her $\zeta$ noktası için $\bar D(\zeta, r) \subseteq K'$ olduğundan, Cauchy kestirimleri (@thm:cif-estimates) gereğince $|f'(\zeta)| \le M/r$ olur. $|z - w| < r$ olan $z, w \in K$ alın. $[z, w]$ doğru parçası $D(z, r)$ içinde yer alır ve orada $|f'| \le M/r$ olduğundan
 $$ |f(z) - f(w)| = \Big| \int_{[w, z]} f'(\zeta) \, d\zeta \Big| \le \frac{M}{r} |z - w| . $$
 Böylece $L = M/r$ işe yarar. $\varepsilon > 0$ verildiğinde $\delta = \min(r, \varepsilon / L)$ sayısı, $K$'nin her noktasında her $f$ için uygundur.
+:::
+
+::: lean prop:rmt-equicontinuous
 :::
 
 ## Montel teoremi

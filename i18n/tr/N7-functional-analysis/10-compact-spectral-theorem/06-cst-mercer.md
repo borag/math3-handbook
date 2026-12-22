@@ -1,7 +1,7 @@
 ---
 title: "Mercer teoremi"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/06-cst-mercer.md
-source_hash: "574f22f1"
+source_hash: "45579d8a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$ \min(x, y) = \int_0^1 \mathbb{1}_{[0, x]} \mathbb{1}_{[0, y]} \, dt , \qquad 
 
 ## Mercer teoremi
 
-::: theorem thm:cst-mercer (Mercer teoremi)
+::: theorem thm:cst-mercer (Mercer teoremi) {lean="none: Mathlib has no theorem of Mercer and no expansion of a continuous kernel in eigenfunctions"}
 $k$, $[a, b]^2$ üzerinde bir Mercer çekirdeği ve $\mu_n$ ile $e_n$, @thm:cst-spectral teoremindeki gibi, $T_k$'nin özdeğerleri ve sürekli özfonksiyonları olsun. O zaman
 $$ k(x, y) = \sum_n \mu_n \, e_n(x) \, \overline{e_n(y)} , $$ {#eq:cst-mercer}
 olur ve seri $[a, b]^2$ üzerinde mutlak ve düzgün yakınsar. Özel olarak şu geçerlidir:
@@ -61,7 +61,7 @@ $\min(x, y)$ çekirdeği Brown hareketinin kovaryansıdır. @fig:cst-min-kernel 
 Solda: $y = 0.25, 0.5, 0.75, 1$ için, $x \in [0, 1]$'in bir fonksiyonu olarak $\min(x, y)$ çekirdeği. Sağda: $n = 1, 2, 3$ için $\sqrt2 \sin((n - \frac12) \pi x)$ özfonksiyonları.
 :::
 
-::: proposition prop:cst-min-kernel ($\min(x, y)$ çekirdeği)
+::: proposition prop:cst-min-kernel ($\min(x, y)$ çekirdeği) {lean="none: Mathlib does not have the complete system of sines with half-integer frequencies on an interval"}
 $L^2[0, 1]$ üzerinde çekirdeği $\min(x, y)$ olan integral operatörü $V V^*$'dır. Özdeğerleri $n \ge 1$ için $1/((n - \frac12)^2 \pi^2)$, özfonksiyonları $\sqrt2 \sin((n - \frac12) \pi x)$'tir ve $[0, 1]^2$ üzerinde düzgün olarak
 $$ \min(x, y) = \sum_{n=1}^{\infty} \frac{2 \sin((n - \frac12) \pi x) \sin((n - \frac12) \pi y)}{(n - \frac12)^2 \pi^2} $$
 olur. İzi $\frac12$'dir.

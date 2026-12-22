@@ -1,7 +1,7 @@
 ---
 title: "Sonlu gruplarda belirsizlik"
 source: content/N8-fourier-analysis/11-uncertainty/06-uncp-finite.md
-source_hash: "dd0dd2de"
+source_hash: "a2fe1280"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Sonlu bir grup üzerinde bir fonksiyonun doğal büyüklüğü, $0$ olmadığı 
 $$ \hat f(k) = \frac1N \sum_{j=0}^{N-1} f(j) \, e^{-2\pi i jk/N} , \qquad f(j) = \sum_{k=0}^{N-1} \hat f(k) \, e^{2\pi i jk/N} . $$ {#eq:uncp-dft}
 Dönüşümün önündeki sabit bir çarpan desteğini değiştirmez, dolayısıyla bu kısmın sonuçları her normalleştirme için geçerlidir.
 
-::: theorem thm:uncp-donoho-stark (Donoho-Stark eşitsizliği)
+::: theorem thm:uncp-donoho-stark (Donoho-Stark eşitsizliği) {lean="none: Mathlib has no Donoho-Stark inequality"}
 $f : \mathbb{Z}/N\mathbb{Z} \to \mathbb{C}$ ve $f \ne 0$ olsun. O zaman şu geçerlidir:
 $$ |\operatorname{supp} f| \cdot |\operatorname{supp} \hat f| \ge N . $$ {#eq:uncp-donoho-stark}
 :::
@@ -21,7 +21,7 @@ $$ \max |f| \le |\operatorname{supp} \hat f| \, \max |\hat f| , \qquad \max |\ha
 İkinci sınırı birincide yerine koyun ve $\max |f| > 0$'a bölün.
 :::
 
-::: proposition prop:uncp-subgroups (Alt gruplar eşitliği verir)
+::: proposition prop:uncp-subgroups (Alt gruplar eşitliği verir) {lean="none: a computation of supports on a cyclic group; Mathlib has no supports of transforms on finite groups"}
 $d$, $N$'nin bir böleni, $H = \{0, d, 2d, \dots, N - d\}$ ve $a, m \in \mathbb{Z}/N\mathbb{Z}$ olsun. $f(j) = e^{2\pi i jm/N} \, \mathbf{1}_H(j - a)$ fonksiyonu için $|\operatorname{supp} f| = \frac Nd$ ve $|\operatorname{supp} \hat f| = d$'dir.
 :::
 

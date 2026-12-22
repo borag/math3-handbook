@@ -1,7 +1,7 @@
 ---
 title: İşaret testi
 source: content/P2-statistics/08-rank-permutation-tests/02-perm-sign.md
-source_hash: "3d46b646"
+source_hash: "e672f3f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $H_0$ altında her $X_i$, bağımsız olarak, $\frac12$ olasılıkla $m_0$'ın �
 $H_0 : m = m_0$ için **işaret testi** (sign test), $S$'nin $\frac n2$'den uzak değerlerinde reddeder. Gözlenen bir $s$ sayısı için, $K \sim \operatorname{Bin}(n, \frac12)$ ile, testin iki yönlü [[p-value|p-değeri]] şudur:
 $$ p = \min\bigl(1, \, 2 \min\{P(K \le s), P(K \ge s)\}\bigr) . $$
 $m_0$'a eşit değerler atılır ve $n$, geriye kalan değerlerin sayısıdır.
+:::
+
+::: lean def:perm-sign-test
 :::
 
 Sürekli bir dağılım $m_0$'a eşit değerleri 0 olasılıkla verir, ama yuvarlanmış verilerde bu değerler bulunur ve onları atmak olağan uzlaşımdır.

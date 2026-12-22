@@ -1,7 +1,7 @@
 ---
 title: "Alt sınırlar"
 source: content/D4-probabilistic-method/10-discrepancy/02-dsc-hadamard.md
-source_hash: "416d9c89"
+source_hash: "ef15afee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:dsc-hadamard (Hadamard matrisi)
 $n \ge 1$ olsun. Elemanları $\{-1, 1\}$'de olan ve $H^{\mathsf T} H = n I$ eşitliğini sağlayan bir $n \times n$ $H$ matrisine $n$ mertebeli bir **Hadamard matrisi** (Hadamard matrix) denir.
+:::
+
+::: lean def:dsc-hadamard
 :::
 
 Koşul, $H$'nin farklı iki sütununun, elemanlarının tam olarak yarısında aynı olduğunu söyler. $Q = H/\sqrt{n}$ matrisi $Q^{\mathsf T} Q = I$ eşitliğini sağlar, dolayısıyla bir [[orthogonal-matrix|ortogonal matristir]] (@def:orthogonal-matrix). @prop:orthogonal-matrix gereğince $H H^{\mathsf T} = n I$ de geçerlidir ve

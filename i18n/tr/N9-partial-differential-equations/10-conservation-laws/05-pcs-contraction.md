@@ -1,14 +1,14 @@
 ---
 title: "Büzülme teoremi"
 source: content/N9-partial-differential-equations/10-conservation-laws/05-pcs-contraction.md
-source_hash: "65ded418"
+source_hash: "73ce82dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Yalnızca bir entropi çözümü mü vardır ve verilere sürekli bağlı mıdır? Pürüzsüz çözümler için iki denklem birbirinden çıkarılır. Burada $u - v$ farkı işe yarar bir denklem sağlamaz. Kruzkov'un düşüncesi $k$'deki özgürlüğü kullanmaktır: $u$ için olan eşitsizlikte $k$ yerine $v$'nin bir değerini, $v$ için olan eşitsizlikte ise $u$'nun bir değerini alın [@kruzkov1970].
 
-::: theorem thm:pcs-kruzkov (Kruzkov'un büzülme teoremi)
+::: theorem thm:pcs-kruzkov (Kruzkov'un büzülme teoremi) {lean="none: Mathlib has no Kruzkov doubling of variables and no L1 contraction for conservation laws"}
 $f \in C^1(\mathbb{R})$ olsun ve $u$ ile $v$, @eq:pcs-law denkleminin $g$ ve $h$ verileriyle entropi çözümleri olsun. Hemen her yerde $|u|, |v| \le B$ olsun ve $M$, @eq:pcs-speed-bound sayısı olsun. O zaman hemen her $t > 0$ ve bütün $a < b$ için şu geçerlidir:
 $$ \int_a^b |u(x, t) - v(x, t)| \, dx \le \int_{a - Mt}^{b + Mt} |g(x) - h(x)| \, dx . $$ {#eq:pcs-contraction}
 $g - h$, $\mathbb{R}$ üzerinde integrallenebilirse hemen her $t > 0$ için şu geçerlidir:
@@ -48,7 +48,7 @@ $$ m(t_1) \le \int_{a - MT}^{b + MT} \big( |u(x, t_1) - g| + |g - h| + |h - v(x,
 hemen her $t < T$ için $m(t) \le \int_{a - MT}^{b + MT} |g - h| \, dx$ elde ederiz. $m(t)$ içindeki aralık $[a, b]$'yi içerir. Demek ki hemen her $t$ için, bütün rasyonel $T > t$ ve bütün rasyonel $a < b$ için, $|u - v|$'nin $[a, b]$ üzerindeki integrali en çok bu sayıdır. $T$'yi azaltarak $t$'ye yaklaştırır ve gerçek $a, b$'ye rasyonel sayılarla yaklaşırız. İntegraller uçlarına sürekli bağlıdır ve @eq:pcs-contraction çıkar. @eq:pcs-l1 için $a \to -\infty$ ve $b \to \infty$ alın.
 :::
 
-::: corollary cor:pcs-unique (Teklik ve karşılaştırma)
+::: corollary cor:pcs-unique (Teklik ve karşılaştırma) {lean="none: needs Kruzkov's contraction theorem, which Mathlib does not have"}
 $f \in C^1(\mathbb{R})$ olsun.
 
 1. Her sınırlı ölçülebilir $g$ için @eq:pcs-law probleminin, ölçüsü $0$ olan bir küme üzerindeki değişiklikler farkıyla, en çok bir entropi çözümü vardır.

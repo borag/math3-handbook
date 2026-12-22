@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N3-real-analysis/01-metric-spaces/solutions.md
-source_hash: "76e93c87"
+source_hash: "3ee14c75"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -170,7 +170,7 @@ example (n : ℕ) (x : Fin n → Bool) : hammingDist x x = 0 :=
 
 ::: hint exr:ms-sequence-ultrametric
 1. $m$ ve $m'$, $x, y$ ile $y, z$ dizilerinin ilk farklı oldukları yerler olsun. $\min(m, m')$ yerinden önce üç dizi de aynıdır, bu yüzden $d(x, z) \le 2^{-\min(m, m')} = \max(d(x, y), d(y, z))$.
-2. $d(x, y) \le 2^{-m}$, ilk $m$ terimin aynı olduğu anlamına gelir. $(m + 1)$'inci terim yuvarı yarıçapı $2^{-m-1}$ olan iki yuvara ayırır.
+2. $d(x, y) \le 2^{-m}$, $x$ ile $y$'nin $m$. yerden önce farklı olmadığı anlamına gelir, bu yüzden ilk $m - 1$ terim aynıdır. $m$. terim yuvarı yarıçapı $2^{-m-1}$ olan iki yuvara ayırır.
 3. $m$ ilk farklılık yeriyse $f(x) - f(y) = \pm 2 \cdot 3^{-m} + \sum_{k > m} 2(x_k - y_k) 3^{-k}$ olur ve toplamın mutlak değeri en çok $3^{-m}$'dir.
 4. İki farklı 0-1 dizisi bir yerde 1, her yerde en çok 1 farklıdır.
 :::

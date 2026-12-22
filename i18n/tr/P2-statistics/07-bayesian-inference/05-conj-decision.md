@@ -1,7 +1,7 @@
 ---
 title: "Kayıp ve Bayes kestiricileri"
 source: content/P2-statistics/07-bayesian-inference/05-conj-decision.md
-source_hash: "e70f7592"
+source_hash: "ceaf212f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Bir sonsal dağılımı hangi tek sayı özetlemelidir? Cevap, bir hatanın mali
 Parametre $\theta$ iken $a$ kestiriminin maliyetini veren bir $L(\theta, a) \ge 0$ fonksiyonuna **kayıp fonksiyonu** (loss function) denir. Kare kayıp $(\theta - a)^2$, mutlak kayıp ise $|\theta - a|$ ile verilir. Bir $\delta$ kestiricisi için risk $R(\theta, \delta) = E_\theta L(\theta, \delta(X))$ olur. Veri verildiğinde $a$ kestiriminin sonsal beklenen kaybı $\rho(a \mid x) = E(L(\theta, a) \mid x)$ ile verilir.
 :::
 
+::: lean def:conj-loss
+:::
+
 Kare kayıp için risk, @def:pest-mse içindeki hata kareler ortalamasıdır. Risk, $\theta$'nın bir fonksiyonudur ve iki kestiricinin riskleri çoğunlukla kesişir. Bir önsel dağılım, riski tek bir sayıya dönüştürür.
 
 ::: definition def:conj-bayes-estimator (Bayes riski ve Bayes kestiricisi)
 $\pi$ önseli altında bir $\delta$ kestiricisinin **Bayes riski** (Bayes risk) şudur:
 $$ r(\pi, \delta) = \int_\Theta R(\theta, \delta) \, \pi(\theta) \, d\theta = E\, L(\theta, \delta(X)) , $$
 burada ikinci beklenen değer $(\theta, X)$ ortak dağılımı üzerinden alınır. Bütün kestiriciler arasında $r(\pi, \delta)$'yı en küçük yapan kestiriciye, $\pi$ ve $L$ için **Bayes kestiricisi** (Bayes estimator) denir.
+:::
+
+::: lean def:conj-bayes-estimator
 :::
 
 ::: theorem thm:conj-posterior-mean-optimal (Kare kayıp için Bayes kestiricisi sonsal ortalamadır)
@@ -33,6 +39,9 @@ $$ E((\theta - a)^2 \mid x) = \operatorname{Var}(\theta \mid x) + (m - a)^2 . $$
 Sağ taraf $a = m$ noktasında en küçüktür.
 
 2. Kule kuralından (@thm:tower-rule) $r(\pi, \delta) = E\big(E((\theta - \delta(X))^2 \mid X)\big) = E \rho(\delta(X) \mid X)$ olur. 1. maddeden her $x$ için $\rho(\delta(x) \mid x) \ge \rho(\delta^*(x) \mid x)$ olur. $X$ üzerinden beklenen değeri alın.
+:::
+
+::: lean thm:conj-posterior-mean-optimal
 :::
 
 İspat genel bir tarif verir. Bayes riskini en küçük yapmak için, sonsal beklenen kaybı her $x$ için ayrı ayrı en küçük yapın. Aynı tarif, başka kayıplar için başka kestiriciler verir.

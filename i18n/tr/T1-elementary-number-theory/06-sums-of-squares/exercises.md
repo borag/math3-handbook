@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/T1-elementary-number-theory/06-sums-of-squares/exercises.md
-source_hash: "62479b1f"
+source_hash: "3a6b12b6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $x^2 + y^2 + z^2 = 2xyz$ denkleminin, $x = y = z = 0$ dışında tam sayılarda 
 :::
 
 ::: exercise exr:sqs-zagier {level=4 source=zagier1990}
-@prop:sqs-zagier-involution önermesindeki Zagier'in $\iota$ dönüşümünün üç durumun her birini başka bir duruma gönderdiğini ve her $s \in S$ için $\iota(\iota(s)) = s$ olduğunu ispatlayın. Sonra $p = 29$ için $S$ kümesinin yel değirmenlerini çizin ve yer değiştirmenin sabit noktasını bulun.
+@prop:sqs-zagier-involution önermesindeki Zagier'in $\iota$ dönüşümünün birinci durumu üçüncüye, üçüncü durumu birinciye, ikinci durumu ise kendisine gönderdiğini ve her $s \in S$ için $\iota(\iota(s)) = s$ olduğunu ispatlayın. Sonra $p = 29$ için $S$ kümesinin yel değirmenlerini çizin ve yer değiştirmenin sabit noktasını bulun.
 :::
 
 ::: exercise exr:sqs-liouville {level=4 source=hardy2008}

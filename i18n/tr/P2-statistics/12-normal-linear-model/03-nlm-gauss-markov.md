@@ -1,7 +1,7 @@
 ---
 title: Gauss-Markov teoremi
 source: content/P2-statistics/12-normal-linear-model/03-nlm-gauss-markov.md
-source_hash: "6a8343bc"
+source_hash: "7c85c509"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Eşitlik ancak $\mathbf{d} = \mathbf{0}$ ise, yani $\mathbf{c} = \mathbf{c}_*$ i
 2. Ortalama $E\,C\mathbf{Y} = CX\boldsymbol{\beta} = \boldsymbol{\beta}$'dır. $A = (X^{\mathsf T}X)^{-1}X^{\mathsf T}$ ve $D = C - A$ olsun. O zaman $DX = CX - AX = I_p - I_p = 0$ olur. Dolayısıyla $AD^{\mathsf T} = (X^{\mathsf T}X)^{-1}(DX)^{\mathsf T} = 0$ ve $DA^{\mathsf T} = 0$'dır. Bu yüzden şu eşitlik geçerlidir:
 $$ \operatorname{Cov}\tilde{\boldsymbol{\beta}} = \sigma^2 CC^{\mathsf T} = \sigma^2(A + D)(A + D)^{\mathsf T} = \sigma^2 AA^{\mathsf T} + \sigma^2 DD^{\mathsf T} = \operatorname{Cov}\hat{\boldsymbol{\beta}} + \sigma^2 DD^{\mathsf T} . $$
 $DD^{\mathsf T}$ matrisi pozitif yarı tanımlıdır, çünkü $\mathbf{u}^{\mathsf T}DD^{\mathsf T}\mathbf{u} = \lVert D^{\mathsf T}\mathbf{u} \rVert^2 \ge 0$'dır.
+:::
+
+::: lean thm:nlm-gauss-markov
 :::
 
 İki madde aynı şeyi söyler. Madde 2, $\mathbf{a}^{\mathsf T}(\operatorname{Cov}\tilde{\boldsymbol{\beta}} - \operatorname{Cov}\hat{\boldsymbol{\beta}})\mathbf{a} \ge 0$ sonucunu verir ve bu, $\mathbf{a}^{\mathsf T}C\mathbf{Y}$ kestiricisi için madde 1'dir. Tersine, her $\mathbf{a}$ için madde 1, @def:positive-semidefinite gereğince madde 2'yi verir. Matris biçiminin daha çok kullanımı vardır. $\operatorname{Cov}\tilde{\boldsymbol{\beta}}$ matrisinin izinin, yani koordinatların varyanslarının toplamının, en küçük kareler kestiricisininkinden küçük olmadığını söyler. Ayrıca $\hat{\boldsymbol{\beta}}$ için $\{\mathbf{b} : \mathbf{b}^{\mathsf T}\Sigma^{-1}\mathbf{b} \le k\}$ biçimindeki her elipsoidin, $\tilde{\boldsymbol{\beta}}$ için olanın içinde kaldığını söyler (@exr:nlm-ellipsoid-order).

@@ -1,7 +1,7 @@
 ---
 title: "İyi çekirdekler"
 source: content/N8-fourier-analysis/02-convergence-summability/04-fejr-good-kernels.md
-source_hash: "884a9498"
+source_hash: "c584143c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ N5, Kısım 8.3 böyle bir aileyle, $P_r$ Poisson çekirdekleriyle karşılaşt�
 
 Çember üzerindeki bir $f$ fonksiyonu ve gerçek bir $t$ için $\tau_t f(\theta) = f(\theta - t)$ ve $\lVert g \rVert_p = \big( \frac{1}{2\pi} \int_{-\pi}^{\pi} |g|^p \big)^{1/p}$ yazın.
 
-::: theorem thm:fejr-good-kernel (İyi çekirdeklerle evrişim)
+::: theorem thm:fejr-good-kernel (İyi çekirdeklerle evrişim) {lean="none: Mathlib has no good kernels on the circle and no convolution on the circle"}
 $(K_n)$ iyi çekirdekler, $A$ da 2. özellikteki sınır olsun.
 
 1. $f$ sınırlı ve integrallenebilir, $\theta$'da da sürekliyse $K_n * f(\theta) \to f(\theta)$ olur.

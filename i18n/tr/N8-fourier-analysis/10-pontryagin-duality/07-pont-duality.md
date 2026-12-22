@@ -1,7 +1,7 @@
 ---
 title: "Pontryagin dualitesi"
 source: content/N8-fourier-analysis/10-pontryagin-duality/07-pont-duality.md
-source_hash: "9b897306"
+source_hash: "0b375718"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bu, $\hat G$'deki çarpımın tanımı gereğince bir homomorfizmadır. Sürekli
 $\mathbb{Z}/8\mathbb{Z}$ için $\chi_k(j) = e^{2\pi i jk/8}$ değerleri; her biri, $e^{2\pi i jk/8}$ yönünü gösteren bir ibre olarak çizilmiştir. $k = 3$ satırı, grubun $\chi_3$ karakteridir. $j = 2$ sütunu, dual grubun $e_2$ karakteridir.
 :::
 
-::: theorem thm:pont-duality (Pontryagin dualitesi)
+::: theorem thm:pont-duality (Pontryagin dualitesi) {lean="none: Mathlib has the Pontryagin dual but not the duality theorem"}
 $G$ bir LCA grubu olsun. $x \mapsto e_x$ dönüşümü, $G$'den $\hat{\hat G}$ üzerine bir topolojik grup izomorfizmasıdır.
 :::
 
@@ -44,7 +44,7 @@ $H$, $G$'nin kapalı bir alt grubu ve $\pi \colon G \to G/H$ izdüşüm olsun. $
 $$ H^\perp = \{ \chi \in \hat G : \chi(x) = 1 \text{ şu noktaların hepsinde: } x \in H \} , $$ {#eq:pont-annihilator}
 kümesidir; bu, $\hat G$'nin kapalı bir alt grubudur.
 
-::: proposition prop:pont-subgroups (Alt gruplar ve bölümler)
+::: proposition prop:pont-subgroups (Alt gruplar ve bölümler) {lean="none: Mathlib has no annihilators of closed subgroups in the Pontryagin dual"}
 $H$, $G$ LCA grubunun kapalı bir alt grubu olsun.
 
 1. $\omega \mapsto \omega \circ \pi$ dönüşümü, topolojik grupların bir $\widehat{G/H} \cong H^\perp$ izomorfizmasıdır.

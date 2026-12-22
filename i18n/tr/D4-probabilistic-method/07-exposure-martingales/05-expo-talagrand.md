@@ -1,7 +1,7 @@
 ---
 title: "Talagrand eşitsizliği"
 source: content/D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md
-source_hash: "880764b6"
+source_hash: "2c3adea6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\Omega_i$ sonlu kümeleriyle $\Omega = \Omega_1 \times \cdots \times \Omega_N$ 
 ::: definition def:expo-convex-distance (Dışbükey uzaklık)
 $A \subseteq \Omega$ boş olmayan bir küme ve $x \in \Omega$ olsun. $U_A(x) = \{u(x, y) : y \in A\}$ olsun ve $V_A(x)$, $U_A(x)$'in vektörlerinin dışbükey bileşimlerinin kümesi olsun. $x$'ten $A$'ya **dışbükey uzaklık** (convex distance) şudur:
 $$ d_T(x, A) = \min\{ |v| : v \in V_A(x) \} . $$
+:::
+
+::: lean def:expo-convex-distance
 :::
 
 $V_A(x)$ kümesi kompakttır, bu yüzden minimum vardır. Buna **Talagrand'ın dışbükey uzaklığı** da denir. $x \in A$ ise $0 \in U_A(x)$ ve $d_T(x, A) = 0$'dır. $V_A(x)$'in her vektörü $[0, 1]^N$'dedir, dolayısıyla $d_T(x, A) \le \sqrt{N}$.
@@ -93,6 +96,9 @@ Dışbükey uzaklık, büyük değerlerinin küçük tanıkları olan fonksiyonl
 
 ::: definition def:expo-certifiable (Sertifikalanabilir fonksiyon)
 $f \colon \Omega \to \{0, 1, 2, \dots\}$ bir fonksiyon olsun. $f(y) \ge s$ olan her $y \in \Omega$ ve her $s \ge 1$ tam sayısı için, $|I| \le s$ olan ve bütün $i \in I$ için $z_i = y_i$ olan her $z \in \Omega$ için $f(z) \ge s$ olmasını sağlayan bir $I \subseteq [N]$ kümesi varsa $f$'ye **sertifikalanabilir fonksiyon** (certifiable function) denir.
+:::
+
+::: lean def:expo-certifiable
 :::
 
 $y$'nin $I$'daki koordinatları, öteki koordinatlar ne olursa olsun $f \ge s$ olduğuna sertifika olur. Bir en uzun artan alt dizinin uzunluğu sertifikalanabilirdir: artan bir alt dizinin $s$ terimi, uzunluğun en az $s$ olduğuna sertifika olur. $G(n, p)$'nin ayrıt sayısı, sertifika olarak $s$ ayrıtın $s$ ikilisiyle, sertifikalanabilirdir.

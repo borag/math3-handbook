@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz çözümler"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/06-pfs-regularity.md
-source_hash: "069df268"
+source_hash: "d9c4f3d7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Weyl lemması (@thm:plp-weyl), $\Delta u = 0$'ı zayıf anlamda çözen yerel integrallenebilir bir fonksiyonun pürüzsüz olduğunu söyler. $u_{tt} = u_{xx}$ dalga denkleminin ise, yerel integrallenebilir her $F$ için, bütün sıçramalarıyla birlikte $F(x - t)$ zayıf çözümü vardır. Temel çözüm bu farkı gösterir.
 
-::: definition def:pfs-hypoelliptic (Hipoeliptik operatör)
+::: definition def:pfs-hypoelliptic (Hipoeliptik operatör) {lean="none: Mathlib has distributions but no operator P(D) on distributions with constant coefficients and no notion of a smooth distribution"}
 $\mathbb{R}^n$ üzerindeki $P(\partial)$ operatörüne, şu sağlanıyorsa, bir **hipoeliptik operatör** (hypoelliptic operator) denir. $U \subseteq \mathbb{R}^n$ açık ve $u \in \mathcal{D}'(U)$ olsun. $P(\partial)u$, $U$ üzerinde pürüzsüz bir fonksiyonsa $u$ da $U$ üzerinde pürüzsüz bir fonksiyondur.
 :::
 
-::: theorem thm:pfs-hypoelliptic (Pürüzsüz bir temel çözüm bütün çözümleri pürüzsüz yapar)
+::: theorem thm:pfs-hypoelliptic (Pürüzsüz bir temel çözüm bütün çözümleri pürüzsüz yapar) {lean="none: Mathlib has no hypoelliptic operators and no convolution of distributions"}
 $P(\partial)$'nin, $\mathbb{R}^n \setminus \{ 0 \}$ üzerinde pürüzsüz bir fonksiyon olan bir $E$ temel çözümünün olduğunu varsayın. O zaman $P(\partial)$ hipoeliptiktir.
 
 Tersine, $P(\partial)$ hipoeliptikse temel çözümlerinin her biri $\mathbb{R}^n \setminus \{ 0 \}$ üzerinde pürüzsüzdür.

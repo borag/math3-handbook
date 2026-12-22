@@ -1,7 +1,7 @@
 ---
 title: "Sanı ve kesirli biçimi"
 source: content/D4-probabilistic-method/12-thresholds/03-kkc-conjecture.md
-source_hash: "a39f7b35"
+source_hash: "bd5f411b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \sum_{T \subseteq S} g(T) \ge 1 \quad \text{şu kümelerin her biri için: } 
 Onun $p$'deki bedeli $\sum_{T \subseteq X} g(T) \, p^{|T|}$'dir. $p$'de bedeli en çok $1/2$ olan bir zayıf örtüsü varsa yukarı küme *zayıf $p$-küçüktür*. $\mathcal{F}$'nin zayıf $p$-küçük olduğu $p \in [0, 1]$ sayılarının supremumuna **kesirli beklenen değer eşiği** (fractional expectation threshold) denir ve bu sayı $q_f(\mathcal{F})$ ile gösterilir.
 :::
 
+::: lean def:kkc-fractional
+:::
+
 Sabit bir zayıf örtünün bedeli $p$'ye göre azalmaz. Dolayısıyla $\mathcal{F}$ zayıf $p$-küçükse her $p' \le p$ için zayıf $p'$-küçüktür. Bir $\mathcal{G}$ örtüsünün göstergesi, yani $\mathcal{G}$ üzerinde $1$, öteki yerlerde $0$ olan fonksiyon, bedeli aynı olan bir zayıf örtüdür. Demek ki $p$-küçük olan her yukarı küme zayıf $p$-küçüktür.
 
 ::: proposition prop:kkc-fractional (Kesirli eşik ikisinin arasındadır) {lean="none: `q_f ≤ p_c` needs a duality argument; the proof is long"}
@@ -52,6 +55,9 @@ $q_f$ için, dolayısıyla $q$ için bir üst sınır, hiçbir küçük kümeyi 
 $\mathcal{H}$, $X$'in alt kümelerinden oluşan boş olmayan bir aile ve $\tau > 0$ olsun. $\mathcal{H}$ üzerindeki bir $\nu$ olasılık ölçüsü
 $$ \nu \big( \{ S \in \mathcal{H} : T \subseteq S \} \big) \le \tau^{|T|} \quad \text{şu kümelerin her biri için: } T \subseteq X . $$
 eşitsizliğini sağlıyorsa ona $\tau$ parametreli bir **yayılmış ölçü** (spread measure) ya da $\tau$-yayılmış denir. $\mathcal{H}$ üzerindeki düzgün ölçü $\tau$-yayılmışsa $\mathcal{H}$ ailesi $\tau$-yayılmıştır.
+:::
+
+::: lean def:kkc-spread
 :::
 
 $T = \emptyset$ için koşul $1 \le 1$ olur. Bir tek $x$ noktası için, rastgele bir üyenin $x$'i en çok $\tau$ olasılıkla içerdiğini söyler. Daha büyük $T$ için sınır $|T|$ ile birlikte düşer; noktaları birbirinden bağımsız olarak $\tau$ olasılıkla seçilen bir küme için de böyle olurdu.

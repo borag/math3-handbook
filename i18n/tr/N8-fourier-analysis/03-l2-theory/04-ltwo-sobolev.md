@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde Sobolev uzayları"
 source: content/N8-fourier-analysis/03-l2-theory/04-ltwo-sobolev.md
-source_hash: "bc8889b0"
+source_hash: "c9009644"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \lVert f \rVert_{H^s}^2 = \sum_{n \in \mathbb{Z}} (1 + n^2)^s \, |\hat f(n)|^
 
 Demek ki $H^0(\mathbb{T}) = L^2(\mathbb{T})$ ve $t < s$ için $H^s(\mathbb{T}) \subseteq H^t(\mathbb{T})$ olur. @thm:ltwo-riesz-fischer gereğince $H^s(\mathbb{T})$, $((1 + n^2)^{s/2} \hat f(n))$ dizisi $\ell^2(\mathbb{Z})$ içinde olan $f$'lerin kümesidir ve bir Hilbert uzayıdır. $s$ bir tam sayı ise bu, $L^2$ içinde $s$ tane türevi olan fonksiyonların uzayıdır.
 
-::: proposition prop:ltwo-sobolev-derivatives (Tam sayı mertebeli Sobolev uzayları)
+::: proposition prop:ltwo-sobolev-derivatives (Tam sayı mertebeli Sobolev uzayları) {lean="none: Mathlib has no Sobolev spaces on the circle and no characterization by absolutely continuous derivatives"}
 $k \ge 1$ bir tam sayı ve $f \in L^2(\mathbb{T})$ olsun. $f$, ancak ve ancak şu koşulu sağlıyorsa $H^k(\mathbb{T})$ içindedir: $f$, hemen her yerde bir $g \in C^{k-1}(\mathbb{T})$ fonksiyonuna eşittir; burada $g^{(k-1)}$, $[-\pi, \pi]$ üzerinde mutlak süreklidir ve $g^{(k)} \in L^2(\mathbb{T})$'dir. O zaman şu olur:
 $$ \lVert f \rVert_{H^k}^2 = \sum_{j=0}^{k} \binom{k}{j} \lVert g^{(j)} \rVert_2^2 . $$ {#eq:ltwo-sobolev-norm}
 :::
@@ -32,7 +32,7 @@ Tersine, $f \in H^1(\mathbb{T})$ olsun. O zaman $\sum n^2 |\hat f(n)|^2 < \infty
 
 Mertebe $\frac12$'den büyükken $H^s(\mathbb{T})$'nin fonksiyonları süreklidir.
 
-::: theorem thm:ltwo-sobolev-embedding (Çember üzerinde Sobolev gömmesi)
+::: theorem thm:ltwo-sobolev-embedding (Çember üzerinde Sobolev gömmesi) {lean="none: Mathlib has no Sobolev spaces on the circle"}
 $s > \frac12$ ve $f \in H^s(\mathbb{T})$ olsun. O zaman şu olur:
 $$ \sum_{n \in \mathbb{Z}} |\hat f(n)| \le C_s \lVert f \rVert_{H^s} , \qquad C_s^2 = \sum_{n \in \mathbb{Z}} \frac{1}{(1 + n^2)^s} < \infty . $$
 Demek ki $S_N f$, sürekli bir $g$ fonksiyonuna mutlak ve düzgün yakınsar; burada hemen her yerde $g = f$ ve her $\theta$ için $|g(\theta)| \le C_s \lVert f \rVert_{H^s}$'dir.

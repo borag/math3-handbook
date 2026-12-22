@@ -1,7 +1,7 @@
 ---
 title: Bir aralık ne söyler
 source: content/P2-statistics/05-interval-estimation/01-cint-meaning.md
-source_hash: "84622be7"
+source_hash: "acb0c4aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $$ P_\theta\bigl(\theta \in C(X)\bigr) \ge 1 - \alpha \quad \text{şu değerleri
 $C(X) = [L(X), U(X)]$ ise bu bir [[confidence-interval|güven aralığı]] olur. Eşitlik her $\theta$ için sağlanıyorsa düzey kesindir.
 :::
 
+::: lean def:cint-confidence-set
+:::
+
 Koşul her $\theta$ için sağlanmalıdır, çünkü veriyi hangi $\theta$'nın ürettiğini bilmeyiz. Gerçek değeri bazı $\theta$ değerleri için sık, başkaları için nadiren kapsayan bir kümenin düzeyi, en kötü durumunun düzeyidir.
 
 ::: definition def:cint-coverage (Kapsama olasılığı)
 Bir $C$ güven kümesinin **kapsama olasılığı** (coverage probability) şu fonksiyondur:
 $$ \gamma(\theta) = P_\theta\bigl(\theta \in C(X)\bigr), \quad \theta \in \Theta . $$
 Bu fonksiyonun $\Theta$ üzerindeki infimumu $C$'nin güven katsayısıdır. Bir küme ancak ve ancak güven katsayısı en az $1 - \alpha$ ise $1 - \alpha$ düzeyindedir.
+:::
+
+::: lean def:cint-coverage
 :::
 
 $\gamma(\theta)$ ifadesinde aynı $\theta$ iki kez görünür: biri verinin dağılımını verir, öbürü kümenin kapsaması gereken noktadır. Sürekli veride $\gamma$'yı çoğu zaman her $\theta$ için $1 - \alpha$'ya eşit yapabiliriz. Kesikli veride $\theta$ değiştikçe $\gamma$ sıçrar; @sec:cint-proportion onun ne kadar düşebileceğini gösterir.

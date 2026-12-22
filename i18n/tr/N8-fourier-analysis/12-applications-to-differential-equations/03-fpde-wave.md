@@ -1,7 +1,7 @@
 ---
 title: "Dalga denklemi"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/03-fpde-wave.md
-source_hash: "d9d08ef7"
+source_hash: "1b8d7119"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $|\xi|$ fonksiyonunun $0$'da türevi yoktur, ama $C_t$ ve $S_t$'nin her mertebed
 $$ C_t(\xi) = \sum_{j \ge 0} \frac{(-1)^j (2\pi t)^{2j}}{(2j)!} \, |\xi|^{2j} , \qquad S_t(\xi) = \sum_{j \ge 0} \frac{(-1)^j (2\pi)^{2j} t^{2j + 1}}{(2j + 1)!} \, |\xi|^{2j} . $$
 Bunlar $|\xi|$'nin yalnızca çift kuvvetlerini içerir ve $|\xi|^2 = \xi_1^2 + \dots + \xi_n^2$ bir polinomdur. $|\xi| \ge 1$ için $|\xi|$'nin mertebesi en az $1$ olan her türevi sınırlıdır. Demek ki $C_t$ ve $S_t$'nin $\xi$'ye göre her türevi, $|t| \le T$ için düzgün olarak, sınırlıdır. Demek ki $C_t$ ve $S_t$ yavaş artan fonksiyonlardır ve $\mathcal{S}'(\mathbb{R}^n)$ üzerinde etki ederler.
 
-::: theorem thm:fpde-wave (Dalga denklemi)
+::: theorem thm:fpde-wave (Dalga denklemi) {lean="none: Mathlib has no wave equation for tempered distributions"}
 $f, g \in \mathcal{S}'(\mathbb{R}^n)$ olsun.
 
 1. $u''(t) = \Delta u(t)$, $u(0) = f$ ve $u'(0) = g$ olan ve $u(t)$ ile $u'(t)$'nin her $[-T, T]$ aralığında sınırlı aileler olduğu yalnızca bir $u(t) \in \mathcal{S}'(\mathbb{R}^n)$, $t \in \mathbb{R}$, ailesi vardır. Bu aile $\hat u(t) = C_t \hat f + S_t \hat g$ ile verilir.
@@ -34,7 +34,7 @@ Madde 2. Şimdi $\hat u(\cdot, t) \in \mathcal{S}(\mathbb{R}^n)$'dir, dolayısı
 
 ## Bir boyut
 
-::: proposition prop:fpde-dalembert (d'Alembert formülü)
+::: proposition prop:fpde-dalembert (d'Alembert formülü) {lean="none: Mathlib has no d'Alembert formula for the wave equation"}
 $n = 1$ olsun, $f$, $\mathbb{R}$ üzerinde $C^2$ sınıfından ve $g$, $C^1$ sınıfından olsun. O zaman
 $$ u(x, t) = \frac{f(x + t) + f(x - t)}{2} + \frac12 \int_{x - t}^{x + t} g(y) \, dy $$ {#eq:fpde-dalembert}
 $C^2$ sınıfındandır ve $\mathbb{R}^2$ üzerinde $u_{tt} = u_{xx}$ denkleminin $u(x, 0) = f(x)$ ve $u_t(x, 0) = g(x)$ olan yegâne $C^2$ çözümüdür. $f, g \in \mathcal{S}(\mathbb{R})$ için @thm:fpde-wave teoreminin çözümüdür.
@@ -56,7 +56,7 @@ $t > 0$ için $u(x, t)$ değeri yalnızca $[x - t, x + t]$ üzerindeki verilere 
 
 ## Enerji
 
-::: proposition prop:fpde-wave-energy (Enerji sabittir)
+::: proposition prop:fpde-wave-energy (Enerji sabittir) {lean="none: Mathlib has no wave equation and no conservation of energy"}
 $f \in H^1(\mathbb{R}^n)$, $g \in L^2(\mathbb{R}^n)$ ve $u$, @thm:fpde-wave teoreminin çözümü olsun. O zaman her $t$ için $u(t) \in H^1(\mathbb{R}^n)$ ve $u'(t) \in L^2(\mathbb{R}^n)$'dir ve
 $$ E(t) = \frac12 \int_{\mathbb{R}^n} \big( |u'(t)|^2 + |\nabla u(t)|^2 \big) \, dx $$
 enerjisi $t$'ye bağlı değildir.

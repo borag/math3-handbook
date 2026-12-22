@@ -1,7 +1,7 @@
 ---
 title: "İki boyut"
 source: content/N9-partial-differential-equations/06-wave-equation/06-pwv-poisson.md
-source_hash: "30f02a55"
+source_hash: "ba642576"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\mathbb{R}^2$ üzerindeki bir fonksiyon, $\mathbb{R}^3$ üzerinde üçüncü değişkene bağlı olmayan bir fonksiyondur da. Aynısı dalga denkleminin çözümleri için de geçerlidir. Hadamard, $n + 1$ boyuttaki bir formülden $n$ boyuttaki bir formüle geçişe **boyut indirme yöntemi** (method of descent) adını verdi [@hadamard1923]. Onu Kirchhoff formülüne uygularız. $\mathbb{R}^3$'teki $\partial B(x, t)$ küresi o zaman, @fig:pwv-descent içindeki gibi, $\mathbb{R}^2$'deki $B(x, t)$ diskinin üzerinde uzanır ve küre üzerindeki bir integral disk üzerinde bir integrale dönüşür.
 
-::: theorem thm:pwv-poisson (İki boyutta Poisson formülü)
+::: theorem thm:pwv-poisson (İki boyutta Poisson formülü) {lean="none: needs Kirchhoff's formula and the method of descent, which Mathlib does not have"}
 $g \in C^3(\mathbb{R}^2)$ ve $h \in C^2(\mathbb{R}^2)$ olsun. $\mathbb{R}^2 \times [0, \infty)$ üzerinde $C^2$ sınıfından ve $u_{tt} = \Delta u$, $u(x, 0) = g(x)$ ve $u_t(x, 0) = h(x)$ olan tek bir $u$ fonksiyonu vardır. $t > 0$ için bu fonksiyon şudur:
 $$ u(x, t) = \frac{1}{2\pi} \frac{\partial}{\partial t} \int_{B(x, t)} \frac{g(y)}{\sqrt{t^2 - |y - x|^2}} \, dy + \frac{1}{2\pi} \int_{B(x, t)} \frac{h(y)}{\sqrt{t^2 - |y - x|^2}} \, dy . $$ {#eq:pwv-poisson}
 $t$'ye göre türev içermeyen bir başka biçim şudur:
@@ -39,7 +39,7 @@ Düzlemdeki $B(x, t)$ diski ve onun üzerinde kürenin üst yarısı. Kürenin $
 
 İki formül bir noktada farklıdır. $\mathbb{R}^3$'te integral bir küre üzerinden, $\mathbb{R}^2$'de ise bütün disk üzerindendir. $u(x, t)$'nin yalnızca $g$, $\nabla g$ ve $h$'nin $x$'e uzaklığı tam $ct$ olan noktalardaki değerlerine bağlı olduğu ifadesine **Huygens ilkesi** (Huygens' principle) denir.
 
-::: proposition prop:pwv-huygens (Huygens ilkesi ve sonlu hız)
+::: proposition prop:pwv-huygens (Huygens ilkesi ve sonlu hız) {lean="none: needs Kirchhoff's and Poisson's formulas for the wave equation, which Mathlib does not have"}
 $c = 1$ olsun ve $u$, $C^3$ sınıfından $g$ ve $C^2$ sınıfından $h$ verileri için $C^2$ sınıfından çözüm olsun.
 
 1. $\mathbb{R}^3$'te $t > 0$ olsun. $g$ ve $h$, $\partial B(x, t)$ küresini içeren bir açık kümede $0$ ise $u(x, t) = 0$'dır. Özel olarak, $g$ ve $h$, $B(0, a)$'nın dışında $0$ ise $t \ge |x| + a$ için ve $0 \le t \le |x| - a$ için $u(x, t) = 0$'dır.

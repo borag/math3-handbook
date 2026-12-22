@@ -1,7 +1,7 @@
 ---
 title: "Hızlı çarpma"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/07-fagr-multiplication.md
-source_hash: "7080cb6d"
+source_hash: "420c5f89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Doğrudan yol $rs$ çarpma gerektirir. Ama @eq:fagr-coefficients bir evrişime b
 $$ A_k B_k = \sum_{i, j} a_i b_j \, \omega_N^{-(i + j)k} . $$
 Demek ki $A_k B_k$ sayıları, elemanları $i + j \equiv l \pmod N$ olan bütün $i, j$'ler üzerinden $\sum a_i b_j$ olan listenin yalın toplamlarıdır. Bu liste, Kısım 9.3'ün evrişiminin $N$ katıdır. Hiçbir $i + j$ toplamı $N - 1$'i geçmiyorsa, yani $N \ge r + s - 1$ ise $c_l$ ile çakışır. $N$ daha küçükse son katsayılar ilk katsayılara eklenir.
 
-::: corollary cor:fagr-multiplication (Üç dönüşümle çarpma)
+::: corollary cor:fagr-multiplication (Üç dönüşümle çarpma) {lean="none: Mathlib has no fast Fourier transform and no fast multiplication"}
 $N = 2^n \ge r + s - 1$ olsun. O zaman $a(x) b(x)$'in katsayıları şunlardır:
 $$ c_l = \frac1N \sum_{k=0}^{N-1} A_k B_k \, \omega_N^{lk} , \qquad 0 \le l \le r + s - 2 . $$ {#eq:fagr-product-coefficients}
 Üç tane 2 tabanlı dönüşüm ve $N$ tane $A_k B_k$ çarpımı bunları $\frac{3N}{2} \log_2 N + N$ karmaşık çarpma ve $N$ sayısına yapılan $N$ bölmeyle hesaplar. Derecesi $d \ge 2$ olan iki polinom için bunlar $O(d \log d)$ işlemdir.

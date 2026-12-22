@@ -1,7 +1,7 @@
 ---
 title: "Sonuçlar"
 source: content/D4-probabilistic-method/12-thresholds/05-kkc-consequences.md
-source_hash: "7880cd75"
+source_hash: "ceb86e98"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $m \ge 1$ olmak üzere $0 \le s \le m$ tam sayıları için $m^{\underline{s}} =
 $\ln x$ logaritması artar, dolayısıyla her $j \ge 1$ için $\ln j \ge \int_{j-1}^{j} \ln x \, dx$'tir. $j = m - s + 1, \dots, m$ üzerinden toplayınca, $0 \ln 0 = 0$ olmak üzere,
 $$ \ln m^{\underline{s}} \ge \int_{m-s}^{m} \ln x \, dx = m \ln m - (m - s) \ln (m - s) - s , $$
 olur. $\ln (m - s) \le \ln m$ olduğundan sağ taraf en az $m \ln m - (m - s) \ln m - s = s \ln m - s$'dir.
+:::
+
+::: lean lem:kkc-falling
 :::
 
 ## Hamilton döngüleri

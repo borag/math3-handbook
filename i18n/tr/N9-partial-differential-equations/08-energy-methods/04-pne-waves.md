@@ -1,7 +1,7 @@
 ---
 title: "Sınırlı bir küme üzerinde dalgalar"
 source: content/N9-partial-differential-equations/08-energy-methods/04-pne-waves.md
-source_hash: "beb67566"
+source_hash: "e8365d42"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Birinci kısım *kinetik enerji*, ikinci kısım *potansiyel enerjidir*.
 $v(x, s) = u(x, \frac sc)$'nin hızı $1$ olduğundan (@eq:pwv-scale) $c = 1$ alırız. $T > 0$ olsun. Problem şudur:
 $$ u_{tt} - \Delta u = f \ \text{ şurada: } U \times (0, T] , \qquad u = b \ \text{ şurada: } \partial U \times [0, T] , \qquad u = g , \ u_t = h \ \text{ şu anda: } t = 0 . $$ {#eq:pne-wave-problem}
 
-::: theorem thm:pne-wave-uniqueness (Sınırlı bir küme üzerinde dalgalar)
+::: theorem thm:pne-wave-uniqueness (Sınırlı bir küme üzerinde dalgalar) {lean="none: needs the divergence theorem on a bounded domain for the energy identity, which Mathlib does not have"}
 $U$ sınırlı ve sınırı pürüzsüz olsun ve $u$, $\bar U \times [0, T]$ üzerinde $C^2$ sınıfından olsun.
 
 1. $u_{tt} = \Delta u$ olsun. $\partial U \times [0, T]$ üzerinde $u_t = 0$ ya da orada $\partial_\nu u = 0$ ise $E$ sabittir.

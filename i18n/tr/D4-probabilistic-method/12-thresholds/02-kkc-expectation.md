@@ -1,7 +1,7 @@
 ---
 title: "Beklenen değer eşiği"
 source: content/D4-probabilistic-method/12-thresholds/02-kkc-expectation.md
-source_hash: "edfe477c"
+source_hash: "b0e137d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir eşik için en kolay alt sınır, Bölüm 4'ün birinci moment yöntemidir. 
 
 ::: definition def:kkc-cover (Örtü, $p$-küçük, beklenen değer eşiği)
 $\mathcal{F}$, sonlu bir $X$ kümesinin alt kümelerinden oluşan, minimal elemanlarının ailesi $\mathcal{H}$ olan, aşikâr olmayan bir yukarı küme olsun. $\mathcal{F}$'nin bir *örtüsü*, $X$'in alt kümelerinden oluşan ve şu özelliği olan bir $\mathcal{G}$ ailesidir: her $S \in \mathcal{H}$ kümesi, $\mathcal{G}$'nin bir üyesini içerir. Onun $p$'deki *bedeli* $\sum_{T \in \mathcal{G}} p^{|T|}$'dir. $p$'de bedeli en çok $1/2$ olan bir örtüsü varsa yukarı küme *$p$-küçüktür*. $\mathcal{F}$'nin $p$-küçük olduğu en büyük $p \in [0, 1]$ sayısına **beklenen değer eşiği** (expectation threshold) denir ve bu sayı $q(\mathcal{F})$ ile gösterilir.
+:::
+
+::: lean def:kkc-cover
 :::
 
 Bedel bir beklenen değerdir: $\mathbb{P}(T \subseteq X_p) = p^{|T|}$ olduğundan, $\mathcal{G}$'nin $p$'deki bedeli, $\mathcal{G}$'nin $X_p$'nin içinde kalan üyelerinin beklenen sayısıdır. Demek ki $\mathcal{F}$'nin $p$-küçük olması, şöyle bir aile bulunması demektir: $\mathcal{F}$'nin her üyesi bu ailenin bir üyesini içerir ve beklenen sayı en çok $1/2$'dir. $\mathcal{H}$ ailesi bir örtüdür ve onun bedeli, bölümün başındaki birinci moment sınırıdır. $X$'in $N$ noktası da, $1$ büyüklüğündeki kümeler olarak, bir örtü oluşturur, çünkü hiçbir minimal eleman boş değildir.
@@ -26,6 +29,9 @@ $\mathcal{F}$ aşikâr olmayan bir yukarı küme olsun. $\mathcal{F}$, $p$-küç
 $\mathcal{G}$, $p$'de bedeli en çok $1/2$ olan bir örtü olsun. $X_p \in \mathcal{F}$ ise $X_p$ bir $S$ minimal elemanı, $S$ de $\mathcal{G}$'nin bir $T$ üyesini içerir. Demek ki $X_p \in \mathcal{F}$ olayı, $T \in \mathcal{G}$ üzerinden $T \subseteq X_p$ olaylarının birleşiminin içindedir. Birleşim sınırı gereğince (@thm:union-bound)
 $$ \mu_p(\mathcal{F}) \le \sum_{T \in \mathcal{G}} \mathbb{P}(T \subseteq X_p) = \sum_{T \in \mathcal{G}} p^{|T|} \le \frac{1}{2} . $$
 Yukarı küme $q = q(\mathcal{F})$'de $q$-küçüktür, dolayısıyla $\mu_q(\mathcal{F}) \le 1/2 = \mu_{p_c}(\mathcal{F})$ olur. $\mu_p(\mathcal{F})$, $p$'ye göre kesin artan olduğundan bu, $q(\mathcal{F}) \le p_c(\mathcal{F})$ verir.
+:::
+
+::: lean thm:kkc-q-le-pc
 :::
 
 ::: example ex:kkc-q-small (Üç yukarı kümenin beklenen değer eşikleri)

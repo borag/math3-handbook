@@ -1,7 +1,7 @@
 ---
 title: "Beta ve binom"
 source: content/P2-statistics/07-bayesian-inference/02-conj-beta-binomial.md
-source_hash: "eebb1de9"
+source_hash: "71d7051c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ E(p \mid k) = \frac{a + k}{a + b + n} = w_n \frac{k}{n} + (1 - w_n) \frac{a}{
 $a + k = n \cdot \frac{k}{n} + (a + b) \cdot \frac{a}{a+b}$ yazın ve $a + b + n$'ye bölün.
 :::
 
+::: lean prop:conj-posterior-mean-weights
+:::
+
 Sonsal ortalama, en çok olabilirlik kestirimi $\frac kn$ ile önsel ortalamanın arasında yer alır ve veri $w_n$ ağırlığını alır. @ex:conj-seeds örneğinde $w_{20} = \frac{20}{24}$ ve $0.667 = \frac{5}{6} \cdot 0.7 + \frac16 \cdot 0.5$'tir. $n$ büyüdükçe $w_n \to 1$ olur ve önsel giderek daha az önem taşır (@fig:conj-weights). Sonsal varyans en çok $\frac{1}{4(a + b + n + 1)}$'dir, bu yüzden 0'a yakınsar. @sec:conj-large-samples bu iki olguyu, sonsal dağılımın gerçek $p$ etrafında yoğunlaştığının ispatına dönüştürür.
 
 ::: figure fig:conj-weights {fig=p2-conj-weights width=0.8}
@@ -51,6 +54,9 @@ Yani $\pi(\cdot \mid x)$ önseli ile $y$ sonrasındaki sonsal dağılım, $\pi$ 
 
 ::: proof
 Bağımsızlıktan $f(x, y \mid \theta) = f(x \mid \theta) f(y \mid \theta)$ olur. Dolayısıyla $\pi(\theta \mid x, y) \propto \pi(\theta) f(x \mid \theta) f(y \mid \theta) \propto \pi(\theta \mid x) f(y \mid \theta)$, çünkü $\pi(\theta \mid x)$, $\pi(\theta) f(x \mid \theta)$'in bir sabite bölünmüş hâlidir.
+:::
+
+::: lean prop:conj-sequential
 :::
 
 Beta önsel için her başarı $a$'ya 1 ekler, her başarısızlık $b$'ye 1 ekler. Bütün denemelerden sonra sıranın önemi yoktur. Dünkü sonsal dağılım bugünün önselidir ve her gün güncelleyen biri, bütün verinin gelmesini bekleyen biriyle aynı inanca ulaşır. @fig:conj-sequential, 0, 1, 5, 20 ve 100 atıştan sonraki sonsal dağılımı gösteriyor.

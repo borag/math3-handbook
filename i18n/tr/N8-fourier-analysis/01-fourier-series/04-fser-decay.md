@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüzlük ve azalma"
 source: content/N8-fourier-analysis/01-fourier-series/04-fser-decay.md
-source_hash: "1303204c"
+source_hash: "42b9e03e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $j$ üzerinden toplayın. $f$ sürekli olduğundan sınır terimleri teleskopik 
 Kural, yalnızca $(-\pi, \pi)$ üzerinde değil, $\mathbb{T}$ üzerinde süreklilik ister. Testere dişi için $(-\pi, \pi)$ üzerinde $f' = 1$'dir, dolayısıyla $n \ne 0$ için $\widehat{f'}(n) = 0$ olur. Ama $i n \hat f(n) = i n (-1)^n i / n = (-1)^{n+1}$'dir. Kural bozulur, çünkü testere dişi $\pi$'de sıçrar ve ispattaki sınır terimleri birbirini götürmez.
 :::
 
-::: proposition prop:fser-decay (Pürüzsüzlük azalma verir)
+::: proposition prop:fser-decay (Pürüzsüzlük azalma verir) {lean="none: the coefficients of a piecewise C1 derivative; Mathlib has the derivative rule only for smooth periodic functions and no piecewise C1 functions"}
 $k \ge 1$ olsun ve $f \in C^{k-1}(\mathbb{T})$, $f^{(k-1)}$ parçalı $C^1$ olacak biçimde verilsin. O zaman $\widehat{f^{(k)}}(n) = (i n)^k \hat f(n)$ olur ve $n \ne 0$ için şu geçerlidir:
 $$ |\hat f(n)| \le \frac{\lVert f^{(k)} \rVert_1}{|n|^k} . $$ {#eq:fser-decay}
 Ayrıca $\sum_n |n|^{2k} |\hat f(n)|^2 \le \lVert f^{(k)} \rVert_2^2$'dir, dolayısıyla $|n| \to \infty$ iken $|n|^k \hat f(n) \to 0$ olur.
@@ -58,7 +58,7 @@ $e^{\cos \theta}$ her $k$ için $C^k$ olduğundan @eq:fser-decay, onun katsayıl
 
 $k = 1$ için @eq:fser-decay sınırı sürekli bir fonksiyon ister. [[bounded-variation|Sınırlı değişimli]] fonksiyonlar (@def:bv-bounded-variation) sıçrayabilir, yine de katsayılarının mertebesi $1/n$'dir.
 
-::: proposition prop:fser-bounded-variation (Sınırlı değişimli bir fonksiyonun katsayıları)
+::: proposition prop:fser-bounded-variation (Sınırlı değişimli bir fonksiyonun katsayıları) {lean="none: Mathlib has no bound on Fourier coefficients by the variation of a function"}
 $f$'nin $[-\pi, \pi]$ üzerindeki değişimi sonlu bir $V$ sayısı olsun. O zaman $n \ne 0$ için şu geçerlidir:
 $$ |\hat f(n)| \le \frac{V}{\pi |n|} . $$ {#eq:fser-bv}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "FKG ve Holley eşitsizlikleri"
 source: content/D4-probabilistic-method/08-correlation-inequalities/04-corr-fkg.md
-source_hash: "94bfa79c"
+source_hash: "eb55768a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \mathbb{E}[(f + a)(g + b)] - \mathbb{E}[f + a] \, \mathbb{E}[g + b] = \mathbb
 olur. Yukarıdaki durum sonucu verir.
 :::
 
+::: lean thm:corr-fkg
+:::
+
 Bir çarpım ölçüsü log-süpermodülerdir (@sec:corr-four-functions), dolayısıyla @thm:corr-fkg, @thm:corr-harris teoremini içerir. @prop:corr-decreasing önermesindeki gibi, log-süpermodüler bir ölçü altında artan bir fonksiyon ile azalan bir fonksiyon negatif korelasyonludur.
 
 @fig:corr-fkg içindeki ölçü, etkileşimi pozitif olan küçük bir *Ising modelidir*. Genel olarak $h_1, \dots, h_n$ gerçek sayılar ve $i < j$ için $J_{ij} \ge 0$ olsun ve $\mu(S)$, $\exp\big(\sum_{i \in S} h_i + \sum_{i < j, \ i, j \in S} J_{ij}\big)$ ile orantılı olsun. $e(S)$ için yukarıdaki argüman, her $J_{ij}$ en az $0$ olduğundan $\mu$'nün log-süpermodüler olduğunu gösterir. Paketin testi $n \le 6$ ile böyle $1000$ ölçü çeker, @eq:corr-lsm eşitsizliğini ve rastgele yukarı kümeler için farkı kontrol eder.
@@ -56,6 +59,9 @@ $\mathcal{U}$ bir yukarı küme olsun. $\mathcal{U}$ boşsa iki taraf da $0$'dı
 $f$ artan olsun ve değerleri $t_0 < t_1 < \dots < t_r$ olsun. O zaman
 $$ f = t_0 + \sum_{k=1}^{r} (t_k - t_{k-1}) \, \mathbf{1}_{\mathcal{U}_k} , \qquad \mathcal{U}_k = \{ S : f(S) \ge t_k \} , $$
 ve $f$ artan olduğundan her $\mathcal{U}_k$ bir yukarı kümedir. $t_k - t_{k-1}$ katsayıları pozitiftir, dolayısıyla birinci iddia ikincisini verir.
+:::
+
+::: lean thm:corr-holley
 :::
 
 Holley eşitsizliği @prop:gnp-monotone-coupling önermesinin ikinci bir ispatını verir: $p \le q$ için $\mu_p$ ve $\mu_q$ ölçüleri @eq:corr-holley koşulunu sağlar (@exr:corr-holley-monotone). FKG eşitsizliğini de yeniden verir (@exr:corr-holley-to-fkg).

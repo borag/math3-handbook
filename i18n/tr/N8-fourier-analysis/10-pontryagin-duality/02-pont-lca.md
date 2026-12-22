@@ -1,7 +1,7 @@
 ---
 title: "Yerel kompakt değişmeli gruplar"
 source: content/N8-fourier-analysis/10-pontryagin-duality/02-pont-lca.md
-source_hash: "55519d52"
+source_hash: "6750dc8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bundan üç olgu çıkar.
 
 $f, g$ kompakt destekli sürekli fonksiyonlar olmak üzere karmaşık $f + ig$ fonksiyonlarının kümesi için $C_c(G)$ yazarız. Bunlar @thm:rmk-cc-dense gereğince $L^1(G)$'de yoğundur.
 
-::: lemma lem:pont-translation (Öteleme süreklidir)
+::: lemma lem:pont-translation (Öteleme süreklidir) {lean="none: Mathlib has no continuity of translation in L1 of a locally compact group"}
 1. $f \in C_c(G)$ ve $\varepsilon > 0$ olsun. $0$'ın, bütün $x \in G$ ve $h \in U$ için $|f(x - h) - f(x)| < \varepsilon$ olan bir $U$ komşuluğu vardır.
 2. $f \in L^1(G)$ olsun. O zaman $h \mapsto \tau_h f$, $G$'den $L^1(G)$'ye sürekli bir dönüşümdür ve $\lVert \tau_h f \rVert_1 = \lVert f \rVert_1$ olur.
 :::
@@ -56,7 +56,7 @@ $f, g$ kompakt destekli sürekli fonksiyonlar olmak üzere karmaşık $f + ig$ f
 
 $\mathbb{R}^n$ üzerinde integrallenebilir iki fonksiyonun evrişimi Fubini teoremiyle (@thm:fub-fubini) tanımlanır. Bu teorem σ-sonlu ölçüler ister ve bu koşul örneğin ayrık topolojili $\mathbb{R}$ üzerinde bozulur. Bu yüzden, integralin sonlu toplamların limiti olduğu $C_c(G)$ ile başlar ve yoğunlukla genişletiriz.
 
-::: lemma lem:pont-sums (Toplamların limiti olarak evrişim)
+::: lemma lem:pont-sums (Toplamların limiti olarak evrişim) {lean="none: Mathlib has no approximation of a convolution by sums on a locally compact group"}
 $f, g \in C_c(G)$ olsun. O zaman $(f * g)(x) = \int_G f(x - y) g(y) \, dy$ bir $f * g \in C_c(G)$ fonksiyonu tanımlar. Her $\varepsilon > 0$ ve $0$'ın her $V$ komşuluğu için, $h_j \ge 0$, $\operatorname{supp} h_j \subseteq y_j + V$ ve $\operatorname{supp} g$ üzerinde $\sum_j h_j = 1$ olan $y_1, \dots, y_m$ noktaları ve $h_1, \dots, h_m \in C_c(G)$ fonksiyonları vardır; bunlar şunu sağlar:
 $$ \Big\lVert f * g - \sum_{j=1}^m c_j \, \tau_{y_j} f \Big\rVert_1 \le \varepsilon , \qquad c_j = \int_G g h_j \, dy . $$ {#eq:pont-sums}
 :::
@@ -67,7 +67,7 @@ $$ \Big| (f * g)(x) - \sum_j c_j f(x - y_j) \Big| \le \sum_j \int_G |f(x - y) - 
 $y_j \in B$ olduğundan soldaki iki fonksiyon da $A + B$ dışında sıfırdır. Demek ki @eq:pont-sums içindeki norm en çok $\delta \lVert g \rVert_1 \, \mu(A + B)$'dir ve $\delta$'yı küçük seçeriz.
 :::
 
-::: proposition prop:pont-l1-algebra ($L^1(G)$ cebiri)
+::: proposition prop:pont-l1-algebra ($L^1(G)$ cebiri) {lean="none: Mathlib has no convolution algebra L1 of a locally compact group"}
 1. $f, g \in C_c(G)$ için $f * g = g * f$ ve $\lVert f * g \rVert_1 \le \lVert f \rVert_1 \lVert g \rVert_1$ olur. Çarpım, $L^1(G)$ üzerinde sürekli bir çarpıma tek bir biçimde genişler ve $L^1(G)$ o zaman değişmeli bir [[banach-algebra|Banach cebiri]] olur.
 2. $f \in L^1(G)$ ve $g \in C_c(G)$ ise $f * g$, sürekli $x \mapsto \int_G f(y) g(x - y) \, dy$ fonksiyonudur.
 3. $L^1(G)$ cebirinin birimi ancak ve ancak $G$ ayrık ise vardır.

@@ -1,7 +1,7 @@
 ---
 title: "Çok fazla çözüm"
 source: content/N9-partial-differential-equations/10-conservation-laws/03-pcs-nonunique.md
-source_hash: "b9dac745"
+source_hash: "04ca0091"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Burgers denklemini $x < 0$ için $0$ ve $x > 0$ için $1$ verileriyle alın. $\f
 
 Bunu her *kesin dışbükey* akı için yaparız. Burada bu, $f \in C^1(\mathbb{R})$ ve $f'$'nün kesin artan olması demektir. O zaman her hız en çok bir değere aittir.
 
-::: proposition prop:pcs-fan (Bir yelpaze)
+::: proposition prop:pcs-fan (Bir yelpaze) {lean="none: needs the inverse of f' and integration by parts on a fan in the plane, which Mathlib does not have"}
 $f$ kesin dışbükey ve $u_- < u_+$ olsun. $\varphi(\xi)$, $\xi \le f'(u_-)$ için $u_-$, $\xi \ge f'(u_+)$ için $u_+$, arada ise $f'(p) = \xi$ olan $p$ sayısı olsun. O zaman $u(x, t) = \varphi\big( \frac xt \big)$, $t > 0$ için süreklidir ve $x < 0$ için $u_-$, $x > 0$ için $u_+$ verileriyle @eq:pcs-law denkleminin bir integral çözümüdür.
 :::
 

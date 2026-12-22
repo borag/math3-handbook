@@ -1,7 +1,7 @@
 ---
 title: "Zaman ve frekans"
 source: content/N8-fourier-analysis/11-uncertainty/07-uncp-gabor.md
-source_hash: "c7b53e6d"
+source_hash: "340ed27b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ V_g f(x, \xi) = \int_{\mathbb{R}} f(t) \, \overline{g(t - x)} \, e^{-2\pi i t
 
 İntegrali alınan fonksiyon $L^2(\mathbb{R})$'deki iki fonksiyonun bir çarpımıdır, dolayısıyla integral yakınsar. $g_{x, \xi}(t) = e^{2\pi i \xi t} g(t - x)$ ile $V_g f(x, \xi) = \langle g_{x, \xi}, f \rangle$ olur. $g_{x, \xi}$ fonksiyonuna *zaman-frekans atomu* denir. $g$'nin ortalamaları $\mu(g) = \mu(\hat g) = 0$ ise $g_{x, \xi}$'nin ortalaması $x$, dönüşümünün ortalaması $\xi$'dir ve yayılımları $g$'ninkilerdir. $|V_g f|^2$ fonksiyonuna $f$'nin *spektrogramı* denir. Bu kısımda, aksini söylemedikçe, $g(t) = 2^{1/4} e^{-\pi t^2}$'dir. Normu $1$'dir ve @prop:uncp-equality gereğince yayılımlarının çarpımı en iyi değerdedir.
 
-::: proposition prop:uncp-stft-inversion (Enerji ve ters çevirme)
+::: proposition prop:uncp-stft-inversion (Enerji ve ters çevirme) {lean="none: Mathlib has no short-time Fourier transform and no inversion for it"}
 1. $f, g \in L^2(\mathbb{R})$ olsun. O zaman $\iint |V_g f(x, \xi)|^2 \, d\xi \, dx = \lVert f \rVert^2 \lVert g \rVert^2$'dir.
 2. $f, g \in \mathcal{S}(\mathbb{R})$ ve $\lVert g \rVert = 1$ olsun. O zaman her $t \in \mathbb{R}$ için şu geçerlidir:
 $$ f(t) = \int_{\mathbb{R}} \Big( \int_{\mathbb{R}} V_g f(x, \xi) \, g(t - x) \, e^{2\pi i t \xi} \, d\xi \Big) \, dx . $$ {#eq:uncp-stft-inversion}

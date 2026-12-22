@@ -1,7 +1,7 @@
 ---
 title: "Pozitif tanımlı fonksiyonlar"
 source: content/N8-fourier-analysis/10-pontryagin-duality/05-pont-positive-definite.md
-source_hash: "54ea7d04"
+source_hash: "a1426c07"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \varphi(-x) = \overline{\varphi(x)} , \qquad |\varphi(x)| \le \varphi(0) . $$
 Her karakter pozitif tanımlıdır, çünkü toplam $\big| \sum_j z_j \chi(x_j) \big|^2$'dir. Pozitif tanımlı fonksiyonların toplamları ve pozitif katları pozitif tanımlıdır, noktasal limitleri de öyledir. $f \in C_c(G)$ için $f * f^*$ fonksiyonu pozitif tanımlıdır, çünkü şu geçerlidir:
 $$ \sum_{j, k} (f * f^*)(x_j - x_k) \, z_j \overline{z_k} = \int_G \Big| \sum_j z_j f(x_j + y) \Big|^2 dy . $$ {#eq:pont-square}
 
-::: proposition prop:pont-positive-measure (Pozitif ölçülerin dönüşümleri)
+::: proposition prop:pont-positive-measure (Pozitif ölçülerin dönüşümleri) {lean="none: Mathlib has no Fourier-Stieltjes transform of measures on a group"}
 $G$ bir LCA grubu ve $\nu$, $\hat G$ üzerinde sonlu pozitif bir Radon ölçüsü olsun. O zaman
 $$ \varphi(x) = \int_{\hat G} \chi(x) \, d\nu(\chi) $$ {#eq:pont-measure}
 $G$ üzerinde, $\varphi(0) = \nu(\hat G)$ olan sürekli ve pozitif tanımlı bir fonksiyondur.
@@ -44,7 +44,7 @@ $G$ üzerinde, $\varphi(0) = \nu(\hat G)$ olan sürekli ve pozitif tanımlı bir
 
 $G = \mathbb{Z}$ için @prop:pont-positive-measure önermesinin karşıtı Herglotz teoremidir (@thm:ltwo-herglotz). Orada $c_n = \int_{\mathbb{T}} e^{-in\theta} d\mu(\theta)$'dır, dolayısıyla $\nu$, $\mu$'nün $\theta \mapsto -\theta$ altındaki görüntüsüdür. $\mathbb{R}^n$ için karşıt Bochner'indir [@bochner1932].
 
-::: theorem thm:pont-bochner (Bochner teoremi)
+::: theorem thm:pont-bochner (Bochner teoremi) {lean="none: Mathlib has no Bochner theorem"}
 $\varphi$, $\mathbb{R}^n$ üzerinde sürekli bir fonksiyon olsun. $\varphi$ ancak ve ancak $\mathbb{R}^n$ üzerinde şu eşitliği sağlayan sonlu pozitif bir $\nu$ Borel ölçüsü varsa pozitif tanımlıdır:
 $$ \varphi(x) = \int_{\mathbb{R}^n} e^{2\pi i x \cdot \xi} \, d\nu(\xi) \qquad \text{her nokta için: } x \in \mathbb{R}^n . $$ {#eq:pont-bochner}
 Bu ölçü biriciktir ve $\nu(\mathbb{R}^n) = \varphi(0)$'dır.

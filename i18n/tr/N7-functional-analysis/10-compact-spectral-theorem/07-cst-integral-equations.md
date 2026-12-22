@@ -1,7 +1,7 @@
 ---
 title: "İntegral denklemleri ve Weyl yasası"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/07-cst-integral-equations.md
-source_hash: "7622ad06"
+source_hash: "1d2c8325"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 9, kompakt $T$ için $f - \lambda T f = g$ denklemini, $f$ için bir for
 
 ## Hilbert-Schmidt teoremi
 
-::: theorem thm:cst-hilbert-schmidt-solution (Hilbert-Schmidt teoremi)
+::: theorem thm:cst-hilbert-schmidt-solution (Hilbert-Schmidt teoremi) {lean="none: Mathlib has no integral operators with a kernel on L2 and no uniform expansion of their values in eigenfunctions"}
 $k$, $[a, b]^2$ üzerinde sürekli ve $k(y, x) = \overline{k(x, y)}$ olsun. $T$, $L^2[a, b]$ üzerindeki $T_k$ operatörü olsun. $\mu_n$ ve $e_n$, $e_n$'ler sürekli olmak üzere, @thm:cst-spectral teoremindeki gibi olsun.
 
 1. Her $f \in L^2[a, b]$ için $T f = \sum_n \mu_n \langle e_n, f \rangle e_n$ serisi $[a, b]$ üzerinde mutlak ve düzgün yakınsar.

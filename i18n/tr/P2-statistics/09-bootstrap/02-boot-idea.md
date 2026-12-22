@@ -1,7 +1,7 @@
 ---
 title: Bootstrap fikri
 source: content/P2-statistics/09-bootstrap/02-boot-idea.md
-source_hash: "17a0e2c6"
+source_hash: "f4260c2c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bundan sonra $x_1, \dots, x_n$ verileri sabittir. Veriler verilmişken $F_n$'den
 $F_n$'den b.a.d. olan bir $X_1^*, \dots, X_n^*$ örneklemine **bootstrap örneklemi** (bootstrap sample) denir: her $X_j^* = x_{J_j}$ olur; burada $J_1, \dots, J_n$ bağımsızdır ve $\{1, \dots, n\}$ üzerinde düzgün dağılımlıdır. $\hat\theta^* = s(X_1^*, \dots, X_n^*)$ değeri, $\hat\theta$'nın bir bootstrap kopyasıdır. Bu değerin $P^*$ altındaki dağılımına $\hat\theta$'nın **bootstrap dağılımı** (bootstrap distribution) denir. $\hat\theta$'nın örnekleme dağılımının bir özelliğini bootstrap dağılımının aynı özelliğiyle kestirmeye **bootstrap** denir.
 :::
 
+::: lean def:boot-bootstrap-law
+:::
+
 Bir bootstrap örneklemine yeniden örneklem de denir. Örneklem, $x_i$'nin kopya sayısı olan $M_i = \#\{j : J_j = i\}$ sayımlarıyla belirlenir. $(M_1, \dots, M_n)$ vektörü, $n$ deneme ve $\frac1n$ olasılıklarıyla multinom dağılımına sahiptir, bu yüzden $m_1, \dots, m_n$ sayımlı bir yeniden örneklemin olasılığı şudur:
 $$ \frac{n!}{m_1! \cdots m_n!} \cdot \frac{1}{n^n} . $$ {#eq:boot-multinomial}
 
@@ -29,6 +32,9 @@ Aynı sayımlara $(m_1, \dots, m_n)$ sahip iki yeniden örneklemi aynı sayın. 
 
 ::: proof
 Bir yeniden örneklem, $m_1 + \dots + m_n = n$ olan $m_i \ge 0$ tam sayılarından oluşan bir vektördür. Onu $n$ yıldız ve $n - 1$ çubuktan oluşan bir sıra olarak yazın: $m_1$ yıldız, bir çubuk, $m_2$ yıldız, bir çubuk ve böyle devam eder. Her vektör $2n - 1$ sembolden oluşan tek bir sıra verir ve $n$ yıldızlı her sıra tek bir vektör verir. Bir sıra, $n$ yıldızının $2n - 1$ yer arasındaki yerleriyle belirlenir, bu yüzden $\binom{2n-1}{n}$ sıra vardır.
+:::
+
+::: lean thm:boot-distinct-resamples
 :::
 
 $n = 3$ için 10, $n = 10$ için 92 378 ve $n = 20$ için yaklaşık $6.9 \cdot 10^{10}$ ayrı yeniden örneklem vardır. En olası yeniden örneklem, bütün sayımları 1 olan verinin kendisidir, ama onun bile olasılığı küçüktür: $\frac{n!}{n^n}$, yani $n = 10$ için $0.00036$.

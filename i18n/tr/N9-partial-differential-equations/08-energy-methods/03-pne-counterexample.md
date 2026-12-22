@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet ilkesinin gizlediği"
 source: content/N9-partial-differential-equations/08-energy-methods/03-pne-counterexample.md
-source_hash: "9b09b21e"
+source_hash: "4c117e00"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Riemann bu ilkeyi, sınır değerleri verilen bir harmonik fonksiyonun var oldu�
 
 ## İntegralleri sonsuz olan sürekli veriler
 
-::: proposition prop:pne-hadamard (Hadamard örneği)
+::: proposition prop:pne-hadamard (Hadamard örneği) {lean="none: needs a series of harmonic functions on the disc with a nonintegrable Dirichlet integral, a computation with Fourier series of the boundary not done here"}
 $B$ birim disk olsun ve onun sınırı üzerinde $g(\theta) = \sum_{n=1}^\infty n^{-2} \sin(n! \, \theta)$ olsun.
 
 1. $g$ fonksiyonu süreklidir. $u(r, \theta) = \sum_{n=1}^\infty n^{-2} \, r^{n!} \sin(n! \, \theta)$ fonksiyonu $\bar B$ üzerinde sürekli, $B$'de harmonik ve $\partial B$ üzerinde $g$'ye eşittir.
@@ -46,7 +46,7 @@ Weierstrass ikinci boşluğa işaret etti. $[-1, 1]$ üzerinde $C^1$ sınıfınd
 
 Bugün boşluk bir tam uzayla kapatılır. $U$, sınırı ne olursa olsun, sınırlı, açık ve boş olmayan bir küme olsun. @def:psv-energy tanımındaki $V(U)$ enerji uzayı test fonksiyonlarının limitlerinden oluşur ve $D(u, v) = \int_U \nabla u \cdot \nabla v \, dx$ ile, Poincaré eşitsizliği gereğince (@prop:psv-poincare), bir Hilbert uzayıdır. Orada $D(v) = D(v, v)$'dir.
 
-::: theorem thm:pne-weak (En küçük enerji)
+::: theorem thm:pne-weak (En küçük enerji) {lean="none: Mathlib has no Sobolev space H^1_0 with the Riesz representation of the Dirichlet form"}
 $U$ sınırlı, açık ve boş olmayan bir küme ve $f \in L^2(U)$ olsun. $v \in V(U)$ için $J(v) = \frac12 D(v) - \int_U f v \, dx$ olsun.
 
 1. Bütün $v \in V(U)$ için $D(u, v) = \int_U f v \, dx$ olan tek bir $u \in V(U)$ vardır.

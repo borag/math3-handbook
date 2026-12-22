@@ -1,7 +1,7 @@
 ---
 title: Testler, aralıklar ve çok sayıda test
 source: content/P2-statistics/06-hypothesis-tests/08-hyt-duality.md
-source_hash: "33f42b79"
+source_hash: "66de2b3f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ P_\theta\bigl(\theta \in C(X)\bigr) = P_\theta\bigl(X \in A(\theta)\bigr) \ge
 çünkü $\theta$ için yapılan test, doğru bir $\theta$'yı en çok $\alpha$ olasılıkla reddeder. Bu, @def:cint-confidence-set tanımıdır. Madde 2 için, test doğru bir $\theta_0$'ı $P_{\theta_0}(\theta_0 \notin C(X)) \le \alpha$ olasılığıyla reddeder.
 :::
 
+::: lean thm:hyt-duality
+:::
+
 İspat iki satırdır ama teorem, bu bölümdeki her testi bir aralığa ve aralığı yeniden teste bağlar. @fig:hyt-duality bunu normal bir örneklemin varyansı için gösteriyor. $(\sigma^2, s^2)$ düzleminde, 9 serbestlik dereceli $\sigma^2 = \sigma_0^2$ testi şu durumda kabul eder:
 $$ 0.300\, \sigma_0^2 \le s^2 \le 2.114\, \sigma_0^2 , $$
 çünkü $H_0$ altında $\frac{9 s^2}{\sigma_0^2}$ niceliği $\chi^2(9)$ dağılımına sahiptir ve $\chi^2_{9, 0.975} = 2.700$, $\chi^2_{9, 0.025} = 19.023$ olur. Bu bölgeler bir bant oluşturur. Bandı $\sigma_0^2$ noktasında dikey kesen doğru parçası, tek bir testin kabul bölgesidir. Gözlenen $s^2$ değerinde yatay bir kesit ise güven kümesidir. Uyku farkları için $s^2 = 1.513$ ve kesit $[0.716, 5.042]$ olur. Bu, @prop:cint-variance-interval önermesindeki aralıktır.
@@ -39,6 +42,9 @@ Her biri $\alpha$ düzeyinde $m$ hipotezi test eden bir çalışmada, en az bir 
 
 ::: definition def:hyt-fwer (Aile bazında hata oranı)
 $H_1, \ldots, H_m$ gibi $m$ sıfır hipotezinin testlerinde, **aile bazında hata oranı** (family-wise error rate), doğru olan en az bir sıfır hipotezinin reddedilme olasılığıdır. Doğru sıfır hipotezlerinin kümesi ne olursa olsun bu olasılık en çok $\alpha$ ise, bir yöntem aile bazında hata oranını $\alpha$ düzeyinde denetler.
+:::
+
+::: lean def:hyt-fwer
 :::
 
 S22, Bonferroni düzeltmesiyle tanışmıştı: her hipotezi $\frac{\alpha}{m}$ düzeyinde test edin. Birleşim sınırıyla (@thm:union-bound), aile bazında hata oranı en çok $m_0 \cdot \frac\alpha m \le \alpha$ olur; burada $m_0$ doğru sıfır hipotezlerinin sayısıdır. Bu, @prop:cint-bonferroni önermesinin test biçimidir; bunun dayandığı eşitsizlikleri Carlo Emilio Bonferroni 1936'da ispatladı [@bonferroni1936]. Düzeltme her testi çok daha katı yapar. Sture Holm 1979'da aynı güvenceyi veren ve daha çok reddeden bir yöntem buldu [@holm1979].

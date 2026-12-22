@@ -1,7 +1,7 @@
 ---
 title: En küçük kareler kestiricisi
 source: content/P2-statistics/10-least-squares-regression/03-ols-estimator.md
-source_hash: "770f770c"
+source_hash: "f53b81e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:ols-estimator (En küçük kareler kestiricisi)
 @def:ols-linear-model içindeki modelde, $\boldsymbol{\beta}$ için **en küçük kareler kestiricisi** (least squares estimator), şu ifadeyi en küçük yapan $\hat{\boldsymbol{\beta}}$ vektörüdür:
 $$ S(\mathbf{b}) = \lVert \mathbf{Y} - X\mathbf{b} \rVert^2 = \sum_{i=1}^n (Y_i - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2 , \qquad \mathbf{b} \in \mathbb{R}^p . $$
+:::
+
+::: lean def:ols-estimator
 :::
 
 Tanım bir minimum ister. Aşağıdaki teorem bu minimumun var olduğunu, tek olduğunu ve nasıl hesaplanacağını söyler.
@@ -31,6 +34,9 @@ $$ S(\mathbf{b}) = S(\hat{\boldsymbol{\beta}}) + \lVert X(\hat{\boldsymbol{\beta
 Eşitlik ancak ve ancak $X(\hat{\boldsymbol{\beta}} - \mathbf{b}) = \mathbf{0}$ olduğunda geçerlidir. $X$'in sütunları bağımsız olduğundan bu, $\mathbf{b} = \hat{\boldsymbol{\beta}}$ demektir. $\mathbf{Y} - X\hat{\boldsymbol{\beta}}$ vektörü $X$'in her sütununa ortogonaldir, bu yüzden $X\hat{\boldsymbol{\beta}}$, $\mathbf{Y}$'nin $C(X)$ üzerindeki ortogonal izdüşümüdür (@prop:lsq-projection).
 :::
 
+::: lean thm:ols-estimator-formula
+:::
+
 Gözlenen $\mathbf{y}$ verisinde $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ kestirimi, A1'deki anlamda $X\mathbf{b} = \mathbf{y}$ sisteminin en küçük kareler çözümüdür (@thm:least-squares-unique). Burada yeni olan bakış açısıdır. Veriler görülmeden önce $\hat{\boldsymbol{\beta}}$ rastgele bir vektördür, $\boldsymbol{\beta}$'nın bir [[estimator|kestiricisidir]] ve onun dağılımını sorabiliriz. Tanım olasılık kullanmaz: en küçük kareler kestiricisi her veri için tanımlıdır. Model @sec:ols-moments içinde devreye girer ve kestiriciye özelliklerini orada verir.
 
 Basit model için @eq:ols-estimator, @eq:ols-line sonucunu geri verir. Bölüm 12, normal hatalarda en küçük kareler kestiricisinin aynı zamanda $\boldsymbol{\beta}$'nın en çok olabilirlik kestiricisi olduğunu gösterir (@def:mle-mle).
@@ -42,10 +48,16 @@ Rankı $p$ olan bir $X$ tasarım matrisinin **şapka matrisi** (hat matrix), $n 
 $$ H = X(X^{\mathsf T}X)^{-1}X^{\mathsf T} . $$
 :::
 
+::: lean def:ols-hat-matrix
+:::
+
 Ad, $\hat{\mathbf{Y}} = H\mathbf{Y}$ formülünden gelir: $H$ matrisi $\mathbf{Y}$'ye şapka takar. Bu, $C(X)$ üzerindeki ortogonal izdüşümün matrisidir ve yalnızca bu alt uzaya bağlıdır (@prop:orth-projection-matrix).
 
 ::: definition def:ols-fitted-residual (Uyum değerleri ve artıklar)
 $\hat{\mathbf{Y}} = X\hat{\boldsymbol{\beta}} = H\mathbf{Y}$ vektörünün elemanlarına **uyum değeri** (fitted value) denir. Artıklar, $\mathbf{e} = \mathbf{Y} - \hat{\mathbf{Y}} = (I - H)\mathbf{Y}$ vektörünün elemanlarıdır. Artık kareler toplamı $\operatorname{RSS} = \lVert \mathbf{e} \rVert^2 = \sum_i e_i^2$ olarak tanımlanır.
+:::
+
+::: lean def:ols-fitted-residual
 :::
 
 [[residual|Artıklar]] olan $e_i$ değerleri, $\varepsilon_i$ hataları değildir. Hatalar gerçek doğruya olan uzaklıklardır ve gözlenemez. Artıklar uyum doğrusuna olan uzaklıklardır ve veriden hesaplanır.
@@ -63,6 +75,9 @@ $X$, rankı $p$ olan $n \times p$ boyutlu bir matris ve $H$ onun şapka matrisi 
 $X^{\mathsf T}X$ matrisi simetriktir, tersi de simetriktir ve $H^{\mathsf T} = X(X^{\mathsf T}X)^{-1}X^{\mathsf T} = H$ olur. Ayrıca şunlar geçerlidir:
 $$ H^2 = X(X^{\mathsf T}X)^{-1}(X^{\mathsf T}X)(X^{\mathsf T}X)^{-1}X^{\mathsf T} = H , \qquad HX = X(X^{\mathsf T}X)^{-1}X^{\mathsf T}X = X . $$
 İz için $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ eşitliği $\operatorname{tr} H = \operatorname{tr}\big((X^{\mathsf T}X)^{-1}X^{\mathsf T}X\big) = \operatorname{tr} I_p = p$ sonucunu verir ve $\operatorname{tr}(I - H) = n - p$ olur. Son olarak $X^{\mathsf T}\mathbf{e} = X^{\mathsf T}(I - H)\mathbf{Y} = \big((I - H)X\big)^{\mathsf T}\mathbf{Y} = \mathbf{0}$ ve $\hat{\mathbf{Y}}^{\mathsf T}\mathbf{e} = \hat{\boldsymbol{\beta}}^{\mathsf T}X^{\mathsf T}\mathbf{e} = 0$ olur. $X$'in ilk sütunu $\mathbf{1}$ ise $X^{\mathsf T}\mathbf{e}$ vektörünün ilk elemanı $\sum_i e_i = 0$ olur.
+:::
+
+::: lean prop:ols-hat-properties
 :::
 
 Böylece veri vektörü iki ortogonal parçaya ayrılır: $\mathbf{Y} = \hat{\mathbf{Y}} + \mathbf{e}$. Burada $\hat{\mathbf{Y}}$, $C(X)$ içindedir ve $\mathbf{e}$ ona ortogonaldir. Pisagor teoremi gereğince şu eşitlik geçerlidir:

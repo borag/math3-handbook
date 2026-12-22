@@ -1,7 +1,7 @@
 ---
 title: "Küre ve yuvar"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/04-psv-sphere.md
-source_hash: "7c1be546"
+source_hash: "b0854b61"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $l$ dereceli bir **küresel harmonik** (spherical harmonic), bir $p \in \mathcal
 
 $p(x) = r^l p(x/r)$ olduğundan polinom ve kısıtlaması birbirini belirler. $l = 2$ için bağımsız beş tane vardır (@ex:plp-degree-two).
 
-::: proposition prop:psv-dimension (Boyut, özdeğer, ortogonallik)
+::: proposition prop:psv-dimension (Boyut, özdeğer, ortogonallik) {lean="none: Mathlib has no spaces of spherical harmonics with their dimension and the eigenvalue of the Laplacian on the sphere"}
 $l \ge 0$ bir tam sayı ve $\mathcal{P}_{-1} = \mathcal{P}_{-2} = 0$ olsun.
 
 1. Her $p \in \mathcal{P}_l$, $q \in \mathcal{H}_l$ ve $s \in \mathcal{P}_{l-2}$ olmak üzere tek bir biçimde $p = q + r^2 s$ olarak yazılır. $\mathcal{H}_l$'nin boyutu $2l + 1$'dir.
@@ -26,7 +26,7 @@ $l \ge 0$ bir tam sayı ve $\mathcal{P}_{-1} = \mathcal{P}_{-2} = 0$ olsun.
 
 @exr:psv-dimension ispatı ister.
 
-::: theorem thm:psv-spherical-harmonics (Küre üzerinde tamlık)
+::: theorem thm:psv-spherical-harmonics (Küre üzerinde tamlık) {lean="none: Mathlib has no completeness of spherical harmonics in L2 of the sphere"}
 1. $S$ üzerinde sürekli her $g$ ve her $\varepsilon > 0$ için, küresel harmoniklerin $S$ üzerinde $|g - Y| < \varepsilon$ olan sonlu bir $Y$ toplamı vardır.
 2. Her $l = 0, 1, 2, \dots$ derecesi için, $l$ dereceli küresel harmoniklerin bir ortonormal tabanını seçin. Bütün bu fonksiyonlar birlikte $L^2(S)$'nin bir tam ortonormal sistemini oluşturur.
 :::
@@ -45,7 +45,7 @@ Hangi küresel harmonikler yalnızca yüksekliğe bağlıdır? $c = x_3/r$, ekse
 $$ \Delta u = u_{rr} + \frac2r u_r + \frac{1}{r^2} \big( (1 - c^2) u_c \big)_c . $$ {#eq:psv-axial}
 $u = r^l P(c)$ çarpımı ancak ve ancak $\big( (1 - c^2) P' \big)' + l(l+1) P = 0$ ise harmoniktir. Bu, $\lambda = l(l+1)$ ile @eq:frob-legendre Legendre denklemidir. Bunun $c = 1$'deki değeri $1$ olan polinom çözümü $P_l$ Legendre polinomudur (@def:frob-legendre-poly).
 
-::: lemma lem:psv-legendre (Potansiyelin açılımı)
+::: lemma lem:psv-legendre (Potansiyelin açılımı) {lean="none: Mathlib has no Legendre polynomials as coefficients of the generating function of the potential"}
 $y \in S$, $0 < r = |x| < 1$ ve $c = \frac{x \cdot y}{r}$ olsun. O zaman bütün $l$'ler için $|P_l(c)| \le 1$'dir ve şunlar geçerlidir:
 $$ \frac{1}{|x - y|} = \sum_{l=0}^\infty r^l P_l(c) , \qquad \frac{1 - r^2}{|x - y|^3} = \sum_{l=0}^\infty (2l + 1) \, r^l P_l(c) . $$ {#eq:psv-generating}
 $y$ sabit tutulduğunda $x$'in $r^l P_l(c)$ fonksiyonu $\mathcal{H}_l$'nin bir polinomudur.
@@ -67,7 +67,7 @@ $l = 0, 1, 2, 3$ (satırlar) ve $m = 0, \dots, l$ (sütunlar) için $P_l^{(m)}(x
 
 ## Laplace serisi
 
-::: proposition prop:psv-laplace-series (Laplace serisi)
+::: proposition prop:psv-laplace-series (Laplace serisi) {lean="none: needs the completeness of spherical harmonics on the sphere, which Mathlib does not have"}
 $g$, $S$ üzerinde sınırlı ve ölçülebilir olsun ve $u$, birim yuvar üzerinde onun @eq:pgn-poisson-general Poisson integrali olsun. O zaman şu geçerlidir:
 $$ u(r\omega) = \sum_{l=0}^\infty r^l Y_l(\omega) , \qquad Y_l(\omega) = \frac{2l+1}{4\pi} \int_S P_l(\omega \cdot y) \, g(y) \, dS(y) \qquad (\omega \in S, \ r < 1) , $$ {#eq:psv-laplace-series}
 ve her $\rho < 1$ için yakınsama $r \le \rho$ üzerinde düzgündür. Burada $Y_l$, $g$'nin $l$ dereceli küresel harmonikler üzerine ortogonal izdüşümüdür. $g(y) = G(y_3)$ yalnızca yüksekliğe bağlıysa, $a_l = \frac{2l+1}{2} \int_{-1}^1 G P_l \, dt$ ile $Y_l(\omega) = a_l P_l(\omega_3)$'tür.

@@ -1,7 +1,7 @@
 ---
 title: "Ayrık Laplace denklemi"
 source: content/N9-partial-differential-equations/03-laplace-equation/09-plp-discrete.md
-source_hash: "f996eacf"
+source_hash: "7feb0c08"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $Q$ üzerinde $-\Delta u = f$, $\partial Q$ üzerinde $u = g$ için beş noktal�
 $$ -\Delta_h U = f \ \text{ (iç noktalarda)} , \qquad U = g \ \text{ (sınır noktalarında)} . $$ {#eq:plp-five-point}
 Bunlar $(N - 1)^2$ bilinmeyen için $(N - 1)^2$ doğrusal denklemdir. $f = 0$ ve $g = 0$ ise $U$ ve $-U$ için lemma $U = 0$ verir. Homojen sisteminin $0$'dan başka çözümü olmayan bir kare doğrusal sistemin, bütün veriler için tek bir çözümü vardır. Izgara üzerinde teklik, varlığı hemen verir.
 
-::: proposition prop:plp-five-point (Beş noktalı denklemlerin hatası)
+::: proposition prop:plp-five-point (Beş noktalı denklemlerin hatası) {lean="none: needs the discrete maximum principle with a comparison function and Taylor bounds for the five-point stencil, a long computation not done here"}
 $u$, $\bar Q$'yu içeren bir açık küme üzerinde $C^4$ sınıfından olsun, $Q$ üzerinde $-\Delta u = f$ olsun ve $U$, $g = u$ ile @eq:plp-five-point denklemlerinin çözümü olsun. $\bar Q$ üzerinde $|u_{xxxx}| \le M$ ve $|u_{yyyy}| \le M$ olsun. O zaman bütün iç noktalarda ve sınır noktalarında şu geçerlidir:
 $$ |U - u| \le \frac{M h^2}{48} . $$ {#eq:plp-five-point-error}
 :::
@@ -83,7 +83,7 @@ func Sweep(u Grid, f func(x, y float64) float64, omega float64) float64 {
 }
 ```
 
-::: proposition prop:plp-relax (Gevşetme yakınsar)
+::: proposition prop:plp-relax (Gevşetme yakınsar) {lean="none: Mathlib has no convergence of the Jacobi or Gauss-Seidel relaxation for the discrete Laplacian"}
 $0 < \omega < 2$ olan her $\omega$ için ve her başlangıç için, @alg:plp-relax algoritmasının durdurma kuralı olmadan ürettiği değerler @eq:plp-five-point denklemlerinin çözümüne yakınsar.
 :::
 

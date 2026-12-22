@@ -1,7 +1,7 @@
 ---
 title: "Tek bir özdeşlik"
 source: content/N9-partial-differential-equations/08-energy-methods/01-pne-opening.md
-source_hash: "d339602f"
+source_hash: "f51aac6c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Isı denklemi için sol taraf $\int_U w \, w_t \, dx = \int_U w \, \Delta w \, d
 
 $\partial U$ üzerindeki integraller, bütün $t$'ler için $\partial U$ üzerinde $w = 0$ ise $0$'dır, orada $\partial_\nu w = 0$ ise de öyledir. Geriye kalanın bir işareti vardır.
 
-::: definition def:pne-energy-method (Enerji yöntemi)
+::: definition def:pne-energy-method (Enerji yöntemi) {lean="none: an informal description of a method, not a definition to state"}
 Bir diferansiyel denklem için **enerji yöntemi** (energy method), denklemi bilinmeyen fonksiyonla, onun $t$'ye göre türeviyle ya da onu içeren başka bir ifadeyle çarpar. Sonra kısmi integrasyon yapar ve sonuçlarını, geriye kalan integrallerin işaretinden çıkarır.
 :::
 

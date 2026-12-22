@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: bir Fréchet uzayı olarak holomorf fonksiyonlar"
 source: content/N7-functional-analysis/12-schwartz-distributions/08-lcvx-link-n5.md
-source_hash: "b6b21e51"
+source_hash: "c5584b61"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $U \subseteq \mathbb{C}$ boş olmayan açık bir küme olsun ve $H(U)$, N5'teki 
 $$ p_n(f) = \sup_{z \in K_n} |f(z)| \qquad (f \in H(U)) . $$
 Her $p_n$ bir yarı normdur ve aile ayırıcıdır. @def:cif-locally-uniform gereğince, her $n$ için $p_n(f_k - f) \to 0$ olması, ancak ve ancak $U$ üzerinde yerel düzgün olarak $f_k \to f$ ise geçerlidir.
 
-::: proposition prop:lcvx-holomorphic-frechet (Holomorf fonksiyonlar bir Fréchet uzayı oluşturur)
+::: proposition prop:lcvx-holomorphic-frechet (Holomorf fonksiyonlar bir Fréchet uzayı oluşturur) {lean="none: Mathlib has no theorem of Montel for holomorphic functions and no metric on their space"}
 $U \subseteq \mathbb{C}$ boş olmayan açık bir küme, $H(U)$ ve $p_n$ yukarıdaki gibi olsun.
 
 1. $p_n$ yarı normlarıyla $H(U)$ bir Fréchet uzayıdır. @eq:lcvx-metric metriği, N5'in @eq:rmt-metric metriğidir.

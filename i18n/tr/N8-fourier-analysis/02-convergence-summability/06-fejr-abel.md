@@ -1,7 +1,7 @@
 ---
 title: "Abel ortalamaları ve Poisson çekirdeği"
 source: content/N8-fourier-analysis/02-convergence-summability/06-fejr-abel.md
-source_hash: "18a00ba1"
+source_hash: "2a143f7e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Grandi serisi $1 - 1 + 1 - \dots$ için Abel ortalaması $\sum (-1)^n r^n = \fra
 
 ## Poisson çekirdeği iyi bir çekirdektir
 
-::: proposition prop:fejr-poisson-good (Abel ortalamaları Poisson integralleridir)
+::: proposition prop:fejr-poisson-good (Abel ortalamaları Poisson integralleridir) {lean="none: Mathlib has no Abel means of Fourier series and no Poisson kernel on the circle"}
 $f$ çember üzerinde integrallenebilir ve $0 \le r < 1$ olsun.
 
 1. $A_r f = P_r * f$'dir; burada $P_r(t) = \sum_{n} r^{|n|} e^{int} = \dfrac{1 - r^2}{1 - 2r \cos t + r^2}$, @def:harm-poisson-kernel tanımındaki Poisson çekirdeğidir.
@@ -35,7 +35,7 @@ Kapalı biçim @eq:harm-kernel eşitliğidir.
 Madde 2. Pozitiflik ve ortalama, @prop:harm-kernel-properties önermesinin 1. ve 2. maddeleridir. $\delta \le |t| \le \pi$ olduğunda $(1 - r)^2 + 2r (1 - \cos t)$ paydası en az $2r (1 - \cos \delta)$'dır. Demek ki $r \to 1$ iken $\int_{\delta \le |t| \le \pi} P_r \le \frac{2\pi (1 - r^2)}{2r(1 - \cos \delta)} \to 0$ olur.
 :::
 
-::: corollary cor:fejr-dirichlet-problem (Abel ortalamaları ve Dirichlet problemi)
+::: corollary cor:fejr-dirichlet-problem (Abel ortalamaları ve Dirichlet problemi) {lean="none: Mathlib has no Poisson integral for the disc and no Dirichlet problem"}
 1. $f$ çember üzerinde sürekliyse, $r \to 1$ iken $A_r f \to f$ yakınsaması düzgündür. $r < 1$ için $u(re^{i\theta}) = A_r f(\theta)$ ve $u(e^{i\theta}) = f(\theta)$ olan $u$ fonksiyonu açık birim diskte harmoniktir ve kapalı diskte süreklidir.
 2. $1 \le p < \infty$ ile $f \in L^p(\mathbb{T})$ ise $\lVert A_r f - f \rVert_p \to 0$ olur.
 3. $f$ sınırlıysa ve $\theta$'da tek yönlü limitleri varsa $A_r f(\theta) \to \frac12 \big( f(\theta+) + f(\theta-) \big)$ olur.
@@ -63,7 +63,7 @@ $0 < \theta < \pi$ için değer kesin olarak $0$ ile $1$ arasındadır, dolayıs
 
 ## Cesàro ve Abel
 
-::: proposition prop:fejr-cesaro-abel (Cesàro toplanabilir seriler Abel toplanabilirdir)
+::: proposition prop:fejr-cesaro-abel (Cesàro toplanabilir seriler Abel toplanabilirdir) {lean="none: Mathlib has no Cesàro or Abel summability of series"}
 $\sum a_n$, $s$'ye Cesàro toplanabilirse $s$'ye Abel toplanabilirdir.
 :::
 

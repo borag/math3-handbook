@@ -1,7 +1,7 @@
 ---
 title: Bloklar
 source: content/P2-statistics/11-analysis-of-variance/06-anova-blocks.md
-source_hash: "25038a03"
+source_hash: "9429d850"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Lan'ın yirmi parseli tarlanın beş şeridinde yer alıyor ve toprak şeritten 
 Birimlerin, birbirine benzeyen $k$ birimden oluşan $b$ bloğa ayrıldığı ve $k$ işlemin her birinin her bloktaki bir birime, blok içinde rastgele bir sırayla verildiği tasarıma **rastgele blok tasarımı** (randomized block design) denir. Model şudur:
 $$ Y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij} , \qquad \textstyle\sum_i \tau_i = \sum_j \beta_j = 0 , $$
 burada $j$ bloğundaki $i$ işlemi için $\varepsilon_{ij} \sim \mathcal{N}(0, \sigma^2)$ hataları bağımsızdır.
+:::
+
+::: lean def:anova-block-design
 :::
 
 Bu, $n = 1$ olan ve etkileşimi bulunmayan iki yönlü modeldir. İşlemlerin ve blokların kareler toplamları $\operatorname{SS}_{\text{tr}} = b\sum_i (\overline{Y}_{i\cdot} - \overline{Y})^2$ ve $\operatorname{SS}_{\text{bl}} = k\sum_j (\overline{Y}_{\cdot j} - \overline{Y})^2$ biçimindedir. Hata, önceden etkileşim olan kısımdır:

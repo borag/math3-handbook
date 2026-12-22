@@ -1,7 +1,7 @@
 ---
 title: "Hızlı Fourier dönüşümü"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/06-fagr-fft.md
-source_hash: "b391ee64"
+source_hash: "1bfa937a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\omega_N = e^{2\pi i/N}$ yazın. Bu kısım şu yalın toplamları hesaplar:
 $$ A_k = \sum_{j=0}^{N-1} a_j \, \omega_N^{-jk} , \qquad k = 0, \dots, N - 1 , $$ {#eq:fagr-plain}
 dolayısıyla Kısım 9.3'ün gösterimiyle $\hat a(k) = \frac1N A_k$'dir. Düşünce şudur: üslerin yarısı yinelenir. $N = 2m$ ise $\omega_N^2 = \omega_m$ ve $\omega_N^m = -1$'dir. Demek ki çift sayı olan $j$ indisleri yalnızca $\mathbb{Z}/m\mathbb{Z}$'nin dalgalarını görür; tek sayı olanlar da, bir $\omega_N^{-k}$ çarpanı dışarı alındıktan sonra, yalnızca onları görür. A2 bu adımı üniter ölçeklemeyle bir alıştırma olarak, @exr:cip-fft olarak verdi.
 
-::: theorem thm:fagr-fft (2 tabanlı dönüşüm)
+::: theorem thm:fagr-fft (2 tabanlı dönüşüm) {lean="none: Mathlib has no fast Fourier transform"}
 $N = 2m$ olsun ve $E_k$ ile $O_k$, $(a_0, a_2, \dots, a_{N-2})$ ve $(a_1, a_3, \dots, a_{N-1})$'in $m$ uzunluğundaki yalın toplamları olsun. O zaman $0 \le k < m$ için şunlar geçerlidir:
 $$ A_k = E_k + \omega_N^{-k} O_k , \qquad A_{k + m} = E_k - \omega_N^{-k} O_k . $$ {#eq:fagr-step}
 $N = 2^n$ için bu adımın yinelenerek kullanılması bütün $A_k$'leri $\frac N2 \log_2 N$ karmaşık çarpma ve $N \log_2 N$ karmaşık toplama ve çıkarmayla hesaplar.
