@@ -10,7 +10,7 @@ Bölüm 3'teki kantil dönüşümü, tek bir düzgün sayıyı doğru üzerindek
 
 ## Yöntem ve karşıtı
 
-$0 < u < 1$ için bir $F$ dağılım fonksiyonunun $F^{-1}(u) = \inf \{x : F(x) \ge u\}$ kantil fonksiyonunu (@def:quantile-function) ve $F^{-1}(u) \le x \iff u \le F(x)$ değişme kuralını (@prop:rv-quantile-switch) hatırlayın.
+$0 < u < 1$ için bir $F$ dağılım fonksiyonunun $F^{-1}(u) = \inf \{x : F(x) \ge u\}$ kantil fonksiyonunu (@def:quantile-function) ve $F^{-1}(u) \le x \iff u \le F(x)$ değiştirme kuralını (@prop:rv-quantile-switch) hatırlayın.
 
 ::: theorem thm:inverse-transform (Ters dönüşüm)
 $F$ bir dağılım fonksiyonu olsun.
@@ -20,7 +20,7 @@ $F$ bir dağılım fonksiyonu olsun.
 :::
 
 ::: proof
-Madde 1, @thm:quantile-transform teoreminin kendisidir: değişme kuralına göre $\mathbb{P}(X \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Madde 2'yi @exr:sim-integral-transform alıştırmasına bırakıyoruz.
+Madde 1, @thm:quantile-transform teoreminin kendisidir: değiştirme kuralına göre $\mathbb{P}(X \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Madde 2'yi @exr:sim-integral-transform alıştırmasına bırakıyoruz.
 :::
 
 Madde 2'deki sonuca olasılık integral dönüşümü denir. $F$'nin sürekli olması gerekir: $X \in \{0, 1\}$ olan bir madenî para için $F(X)$ yalnızca $\frac12$ ve 1 değerlerini alır. @sec:sim-testing kısmında, sürekli bir örnekleyicinin her testini düzgün sayıların bir testine çevirmek için 2. madde kullanılıyor.

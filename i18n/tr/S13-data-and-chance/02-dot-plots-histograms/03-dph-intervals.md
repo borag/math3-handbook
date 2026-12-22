@@ -45,7 +45,7 @@ Adım 3. Kontrol edin: $2 + 3 + 7 + 8 + 4 + 3 + 2 + 1 = 30$.
 Gruplandırılmış bir tablo bazı bilgileri kaybeder. Tablodan 8 öğrencinin boyunun 150 cm'den 155 cm'nin altına kadar olduğunu biliriz ama kesin boylarını artık bilmeyiz. Karşılığında biçimi görürüz.
 
 ::: example ex:dph-bad-intervals (Örnek olmayan bir durum: çakışan aralıklar)
-Sam, 135 ile 140, 140 ile 145, 145 ile 150 ve böyle devam eden aralıkları kullanıyor ve kesim noktasındaki her boyu iki aralığa da koyuyor. Tablosu 150'yi iki kez sayıyor ve toplamı 33 çıkıyor. Bunlar bizim anlamımızda grup aralığı değildir, çünkü 150 ikisine birden aittir. “$a$'dan $b$'nin altına kadar” kuralı bunu önler.
+Sam, 135-140, 140-145, 145-150 ve böyle devam eden aralıkları kullanıyor ve kesim noktasındaki her boyu iki aralığa da koyuyor. Tablosu 150'yi iki kez sayıyor ve toplamı 33 çıkıyor. Bunlar bizim anlamımızda grup aralığı değildir, çünkü 150 ikisine birden aittir. “$a$'dan $b$'nin altına kadar” kuralı bunu önler.
 :::
 
 ## Aralıkları seçmek
@@ -55,7 +55,7 @@ Okul verileri için genellikle 5 ile 10 arası aralık iyi çalışır. Daha az 
 Veriler yuvarlandığında aralıklara dikkat etmek gerekir. Leo en yakın santimetreye ölçtü, bu yüzden 150 cm diye yazılan bir boy 149.5 cm ile 150.5 cm arasındadır. Okul verilerinde bu yarım santimetreyi yok sayar ve yazılan değerlerle çalışırız.
 
 ::: pitfall pit:dph-gaps-in-table (Boşluklu aralıklar)
-Kim, tam santimetre cinsinden boylar için 135 ile 139, 140 ile 144, 145 ile 149 ve böyle devam eden aralıklar yapıyor. Bu, onun tam santimetre değerleri için işe yarar. Ama o zaman 139.5 cm'lik bir boy hiçbir aralığa uymaz. Birbirini izleyen “$a$'dan $b$'nin altına kadar” aralıkları, hangi veri olursa olsun hiç boşluk bırakmaz.
+Kim, tam santimetre cinsinden boylar için 135-139, 140-144, 145-149 ve böyle devam eden aralıklar yapıyor. Bu, onun tam santimetre değerleri için işe yarar. Ama o zaman 139.5 cm'lik bir boy hiçbir aralığa uymaz. Birbirini izleyen “$a$'dan $b$'nin altına kadar” aralıkları, hangi veri olursa olsun hiç boşluk bırakmaz.
 :::
 
 ::: check chk:dph-intervals

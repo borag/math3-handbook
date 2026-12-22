@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1 ile 4 önerme mantığını eksiksiz kurdu: formüller, doğruluk atamaları, bir ispat sistemi ve bu ispat sisteminin totolojik sonuçları, yalnızca onları, türettiğini söyleyen teorem. Bu kısım, önerme mantığının neyi ifade edemediğini gösterir ve matematik için bir mantığın gereksinim duyduğu yeni parçaları sıralar.
+Bölüm 1-4 önerme mantığını eksiksiz kurdu: formüller, doğruluk atamaları, bir ispat sistemi ve bu ispat sisteminin totolojik sonuçları, yalnızca onları, türettiğini söyleyen teorem. Bu kısım, önerme mantığının neyi ifade edemediğini gösterir ve matematik için bir mantığın gereksinim duyduğu yeni parçaları sıralar.
 
 ## Önerme mantığının kaçırdığı bir çıkarım
 

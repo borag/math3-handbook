@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun on birinci ve on ikinci yıllarındaki, yaklaşık 16 ile 18 yaşındaki öğrenciler içindir. S21'in devamıdır. Öğrenciler olasılıkları çarpma kuralıyla ve koşullu olasılıkla hesaplayabilir, binom dağılımını bilir. S13'ten beri verileri grafiklerle, ortalamayla, ortancayla ve çeyreklerle anlatabilir. Bir örneklemden hesaplanan bir sayının kendisinin de rastgele olduğu fikriyle henüz karşılaşmadılar.
+Bu kitap, okulun on birinci ve on ikinci yıllarındaki, yaklaşık 16-18 yaşındaki öğrenciler içindir. S21'in devamıdır. Öğrenciler olasılıkları çarpma kuralıyla ve koşullu olasılıkla hesaplayabilir, binom dağılımını bilir. S13'ten beri verileri grafiklerle, ortalamayla, ortancayla ve çeyreklerle anlatabilir. Bir örneklemden hesaplanan bir sayının kendisinin de rastgele olduğu fikriyle henüz karşılaşmadılar.
 
 ## Kitap ne öğretiyor
 
-Kitap istatistiksel düşünmeyi üç adımda kurar: verinin nasıl üretildiği, bir örneklemin nasıl değiştiği ve bir etkinin, şansın onu açıklayamaması için ne kadar büyük olması gerektiği. Bölüm 1 bir çalışmanın tasarımını anlatır, çünkü hiçbir hesap yanlı bir örneklemden gelen veriyi ya da kontrol grubu olmayan bir çalışmayı düzeltemez. Bölüm 2 ile 5 tek bir değişkeni anlatır: şeklini, merkezini, yayılımını ve birçok dağılım için bir model olan normal eğriyi. Bölüm 6 ve 7 iki değişkeni korelasyon katsayısı ve en küçük kareler doğrusuyla anlatır. Bölüm 8 ile 10 kitabın merkezidir: örnekleme dağılımı, güven aralığı ve anlamlılık testi. Bölüm 11 sık yapılan hataları bir araya toplar.
+Kitap istatistiksel düşünmeyi üç adımda kurar: verinin nasıl üretildiği, bir örneklemin nasıl değiştiği ve bir etkinin, şansın onu açıklayamaması için ne kadar büyük olması gerektiği. Bölüm 1 bir çalışmanın tasarımını anlatır, çünkü hiçbir hesap yanlı bir örneklemden gelen veriyi ya da kontrol grubu olmayan bir çalışmayı düzeltemez. Bölüm 2-5 tek bir değişkeni anlatır: şeklini, merkezini, yayılımını ve birçok dağılım için bir model olan normal eğriyi. Bölüm 6 ve 7 iki değişkeni korelasyon katsayısı ve en küçük kareler doğrusuyla anlatır. Bölüm 8-10 kitabın merkezidir: örnekleme dağılımı, güven aralığı ve anlamlılık testi. Bölüm 11 sık yapılan hataları bir araya toplar.
 
 Kitabın sonunda öğrenci bir oran ya da bir ortalama için güven aralığını hesaplayıp açıklayabilir, basit bir hipotezi test edebilir, bir en küçük kareler doğrusu uydurup onu değerlendirebilir.
 
@@ -42,4 +42,4 @@ Hesap makinelerinde standart sapma için, bölenleri $n$ ve $n - 1$ olan iki dü
 
 Her bölümün dört ya da beş kısmı vardır ve her kısım iki ya da üç derse uyar. Her kısmın sonundaki “Kendinizi sınayın” soruları bir sonraki ders için kısa bir başlangıç oluşturur. Bir ve iki yıldızlı alıştırmalar herkes için pekiştirmedir. Üç yıldızlı olanlar birlikte çalışan bir gruba uygundur. Her bölümün sonundaki “Konuşalım” soruları ikili ya da sınıf içi bir tartışma içindir. Her bölüm, öğrencilerin başkalarına gösterebileceği, gerçek verilerle yapılan küçük bir projeyle biter.
 
-İstatistik en iyi, öğrencilerin kendi topladığı verilerle öğrenilir. Bir sınıf Bölüm 2 ile 7 için boylarını ve kulaç uzunluklarını ölçebilir, Bölüm 8 için madenî para atabilir, Bölüm 9 ve 10 için okulda küçük bir anket yapabilir. Bir elektronik tablo hesapları hızlandırır, rastgele sayıları da simülasyonları kolaylaştırır.
+İstatistik en iyi, öğrencilerin kendi topladığı verilerle öğrenilir. Bir sınıf Bölüm 2-7 için boylarını ve kulaç uzunluklarını ölçebilir, Bölüm 8 için madenî para atabilir, Bölüm 9 ve 10 için okulda küçük bir anket yapabilir. Bir elektronik tablo hesapları hızlandırır, rastgele sayıları da simülasyonları kolaylaştırır.

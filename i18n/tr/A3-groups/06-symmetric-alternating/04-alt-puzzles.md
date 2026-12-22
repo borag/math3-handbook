@@ -39,7 +39,7 @@ $$ U = (1\ 3\ 8\ 6)(2\ 5\ 7\ 4)(9\ 33\ 25\ 17)(10\ 34\ 26\ 18)(11\ 35\ 27\ 19) .
 İlk iki devir üst yüzü çevirir. Son üçü dört yan yüzün üst sıralarını taşır: soldan arkaya, arkadan sağa, sağdan öne ve önden sola. Öbür beş yüz çevirmesi de aynı biçimdedir. Küpün $G$ grubu, altı yüz çevirmesinin ürettiği $S_{48}$ alt grubudur.
 
 ::: figure fig:alt-rubik-net {fig=a3-alt-rubik-net width=0.85}
-Küpün açınımı ve oynayan 48 yüzeyciğin numaralandırması. Yüzler satır satır numaralanır: üst 1 ile 8, sol 9 ile 16, ön 17 ile 24, sağ 25 ile 32, arka 33 ile 40 ve alt 41 ile 48. Merkezler oynamaz.
+Küpün açınımı ve oynayan 48 yüzeyciğin numaralandırması. Yüzler satır satır numaralanır: üst 1-8, sol 9-16, ön 17-24, sağ 25-32, arka 33-40 ve alt 41-48. Merkezler oynamaz.
 :::
 
 $U$ yüz çevirmesi beş 4-devrin çarpımıdır, bu yüzden yüzeycikler üzerinde bir permütasyon olarak tektir. Dolayısıyla $S_{48}$'in işareti $G$'yi tek başına kısıtlamaz. Daha ince bir sayım küçük küplerle çalışır. Bir köşe küpü üç yüzeycik, bir kenar küpü iki yüzeycik taşır ve bir hamle köşe küplerini köşe küplerine, kenar küplerini kenar küplerine götürür. Böylece $G$, 8 köşe küpü ve 12 kenar küpü üzerinde etki eder. Bu iki permütasyonun işaretlerini $\operatorname{sgn}_c g$ ve $\operatorname{sgn}_e g$ ile gösterin. İkisi de $G$ üzerinde, homomorfizmaların bileşkesi olarak homomorfizmadır.

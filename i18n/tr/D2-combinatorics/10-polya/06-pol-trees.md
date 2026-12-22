@@ -54,7 +54,7 @@ $$ a_n = 1, 1, 1, 2, 3, 5, 9, 18, 35, 75, 159, 355, 802 \qquad (n = 1, \dots, 13
 @fig:pol-alkanes içindeki resim en çok 6 karbon atomlu alkanları gösterir.
 
 ::: figure fig:pol-alkanes {fig=d2-pol-alkanes width=1.0}
-1 ile 6 karbon atomlu alkanların, hidrojen atomları çıkarılmış karbon ağaçları. Satırlarda 1, 1, 1, 2, 3 ve 5 ağaç vardır. 4 karbon komşusu olan her karbon atomu renklidir: birincisi neopentanda ($\mathrm{C}_5 \mathrm{H}_{12}$), ikincisi 2,2-dimetilbütanda ($\mathrm{C}_6 \mathrm{H}_{14}$) bulunur.
+1-6 karbon atomlu alkanların, hidrojen atomları çıkarılmış karbon ağaçları. Satırlarda 1, 1, 1, 2, 3 ve 5 ağaç vardır. 4 karbon komşusu olan her karbon atomu renklidir: birincisi neopentanda ($\mathrm{C}_5 \mathrm{H}_{12}$), ikincisi 2,2-dimetilbütanda ($\mathrm{C}_6 \mathrm{H}_{14}$) bulunur.
 :::
 
 `examples/D2/polya` içindeki `Alkyl` ve `Alkanes`, bu serileri @eq:pol-radicals ve @eq:pol-alkanes ile hesaplar ve testler bunları OEIS'in A000598 ve A000602 dizileriyle karşılaştırır. A. Cayley, alkanları 1875'te $n = 13$'e kadar başka bir yöntemle, ağaçların merkezleriyle saydı [@cayley1875]. $n = 12$ ve $n = 13$ için toplamları 357 ve 799 çıktı. Doğru değerler olan 355 ve 802 daha sonra bulundu [@rains1999]. G. Pólya, @eq:pol-radicals ve @eq:pol-alkanes gibi denklemleri 1937'de, teoreminin başlıca uygulaması olarak çıkardı [@polya1937].

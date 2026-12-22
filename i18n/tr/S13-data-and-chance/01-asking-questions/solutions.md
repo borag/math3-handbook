@@ -102,7 +102,7 @@ Yeşil $\%100 - \%35 - \%40 = \%25$'tir, yani insanların dörtte biri. Dörtte 
 :::
 
 ::: solution exr:ask-plan
-Örneğin. Adım 1: “Sınıfımdaki her öğrenci dün ödeve kaç dakika ayırdı?” Grup sınıftır, veri değeri dakika cinsinden süredir. Adım 2: her öğrenciye anket; seçenekler “15'ten az”, “15 ile 29 arası”, “30 ile 44 arası”, “45 ile 59 arası” ve “60 ya da daha fazla”. Adım 3: seçeneklerin bir sıklık tablosu ve bir sütun grafiği. Adım 4: “Çoğu öğrenci 15 ile 44 dakika ayırdı, 28 öğrenciden 3'ü bir saat ya da daha fazla ayırdı.” gibi bir cümle.
+Örneğin. Adım 1: “Sınıfımdaki her öğrenci dün ödeve kaç dakika ayırdı?” Grup sınıftır, veri değeri dakika cinsinden süredir. Adım 2: her öğrenciye anket; seçenekler “15'ten az”, “15 ile 29 arası”, “30 ile 44 arası”, “45 ile 59 arası” ve “60 ya da daha fazla”. Adım 3: seçeneklerin bir sıklık tablosu ve bir sütun grafiği. Adım 4: “Çoğu öğrenci 15-44 dakika ayırdı, 28 öğrenciden 3'ü bir saat ya da daha fazla ayırdı.” gibi bir cümle.
 :::
 
 ::: solution exr:ask-more-or-less

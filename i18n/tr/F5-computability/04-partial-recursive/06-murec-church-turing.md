@@ -12,7 +12,7 @@ Bölüm 1, algoritmalarla biçimsel olmayan anlamda başlamıştı: bir kişinin
 Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonunun ancak ve ancak hesaplanabilirse, yani kısmi özyinelemeli ya da Turing hesaplanabilir ya da bir yazmaç programıyla hesaplanabilir ise bir algoritmayla hesaplanabileceğini söyleyen iddiaya **Church-Turing tezi** (Church-Turing thesis) denir.
 :::
 
-Bir yön, adı dışında bir teoremdir: yazmaç programı bir algoritmadır, dolayısıyla her hesaplanabilir fonksiyon bir algoritmayla hesaplanır. Öbür yön ise iddianın kendisidir. Kesin bir kavramı biçimsel olmayan bir kavramla karşılaştırır ve biçimsel olmayan bir kavramın, üzerinden bir şeyler ispatlayabileceğimiz bir tanımı yoktur. Bu yüzden tez bir teorem değildir. Bir kavramın çözümlenmesidir, tıpkı sürekli fonksiyonun $\varepsilon$ ve $\delta$ ile tanımı gibi. Bu tanımı, karşılaştığımız her duruma uyduğu için ve lehindeki argümanlar iyi olduğu için kabul ederiz.
+Bir yön, adı dışında bir teoremdir: yazmaç programı bir algoritmadır, dolayısıyla her hesaplanabilir fonksiyon bir algoritmayla hesaplanır. Öbür yön ise iddianın kendisidir. Kesin bir kavramı biçimsel olmayan bir kavramla karşılaştırır ve biçimsel olmayan bir kavramın, üzerinden bir şeyler ispatlayabileceğimiz bir tanımı yoktur. Bu yüzden tez bir teorem değildir. Bir kavramın çözümlenmesidir, tıpkı sürekli fonksiyonun $\varepsilon$ ve $\delta$ ile tanımı gibi. Tezi, karşılaştığımız her duruma uyduğu için ve lehindeki argümanlar iyi olduğu için kabul ederiz.
 
 ## Deliller
 
@@ -42,7 +42,7 @@ Turing'in çözümlemesi adım adım çalışan tek bir kişiyle ilgilidir. Bir 
 Hücresel otomat en basit örnektir. Her biri $0$ ya da $1$ olan bir hücre sırası aynı anda değişir ve her hücrenin yeni değeri kendi değerine ve iki komşusuna bağlıdır. @fig:murec-gandy, her hücreyi paralel olarak değiştiren 110 kuralının bir adımını gösteriyor. Cook bu kuralın herhangi bir Turing makinesini simüle edebildiğini ispatladı [@cook2004]. Onun simülasyonu, iki yanda uzaklarda sabit bir örüntüyü tekrarlayan sonsuz bir sıra gerektirir ve bunun yine de sonlu bir tarifi vardır. Yani 110 kuralı her hesaplanabilir fonksiyonu hesaplar ve böyle bir sırada tek bir adım da kendi başına hesaplanabilir olduğundan, Gandy'nin bu türden bütün mekanizmalar için söylediği gibi, fazlasını hesaplamaz.
 
 ::: figure fig:murec-gandy {fig=f5-murec-gandy width=1.0}
-$16$ hücrelik bir sırada 110 kuralının bir adımı. Üstte kural bir tablo olarak: üç hücrelik sekiz komşuluğun her biri ortadaki hücrenin yeni değerini verir. $111$ komşuluğundan $000$'a doğru okunan $0, 1, 1, 0, 1, 1, 1, 0$ bitleri ikili sistemde $110$'u oluşturur. Altta bir sıra ve bir adım sonraki sıra; her hücre, üstündeki üç hücreden aynı anda güncellenir, uçların ötesi $0$ alınır. Kural yereldir ve sıra sonludur, Gandy'nin ilkelerinin gerektirdiği gibi.
+$16$ hücrelik bir sırada 110 kuralının bir adımı. Üstte kural bir tablo olarak: üç hücrelik sekiz komşuluğun her biri ortadaki hücrenin yeni değerini verir. $111$ komşuluğundan $000$'a doğru okunan $0, 1, 1, 0, 1, 1, 1, 0$ bitleri ikili sistemde $110$'u oluşturur. Altta bir sıra ve bir adım sonraki sıra; bütün hücreler, üstlerindeki üçer hücreden aynı anda güncellenir, uçların ötesi $0$ alınır. Kural yereldir ve sıra sonludur, Gandy'nin ilkelerinin gerektirdiği gibi.
 :::
 
 ## Cilt tezi nasıl kullanıyor

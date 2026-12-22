@@ -67,7 +67,7 @@ En yakın tam sayıya yuvarlayan $r(x) = \lfloor x + \frac{1}{2} \rfloor$ grafi�
 Birçok fiyat basamak basamak artar. Bir posta hizmeti, bir mektubun her 20 g'ı için ücret alabilir ve başlanmış her 20 g'lık blok tam sayılır. Bir otopark, başlanmış her saat için ücret alabilir.
 
 ::: example ex:twf-postage (Ağırlığa göre bir mektup)
-Bir mektup, başlanmış her 20 g'lık blok için 1.20 avro tutar. 45 g'lık bir mektup üç blok başlatır: 0 ile 20, 20 ile 40 ve 40 ile 60. Bu yüzden $3 \times 1.20 = 3.60$ avro tutar. 20'nin katı olmayan bir $w$ gram ağırlığı için başlanmış blok sayısı $\left\lfloor \frac{w}{20} \right\rfloor + 1$ olur ve fiyat şudur:
+Bir mektup, başlanmış her 20 g'lık blok için 1.20 avro tutar. 45 g'lık bir mektup üç blok başlatır: 0-20, 20-40 ve 40-60. Bu yüzden $3 \times 1.20 = 3.60$ avro tutar. 20'nin katı olmayan bir $w$ gram ağırlığı için başlanmış blok sayısı $\left\lfloor \frac{w}{20} \right\rfloor + 1$ olur ve fiyat şudur:
 $$ P(w) = 1.20 \left( \left\lfloor \tfrac{w}{20} \right\rfloor + 1 \right). $$
 $w = 45$ için bu, $1.20 \times (2 + 1) = 3.60$ verir. Tam 40 g'lık bir mektup iki blok başlatır ama formül üç verir: 20'nin katı için ayrı bir kurala ihtiyaç vardır. @exr:twf-ceiling alıştırması bütün ağırlıklar için tek bir formül verir.
 :::

@@ -53,7 +53,7 @@ $\mathfrak{A}$ bir $\mathcal{L}$-yapısı olsun. $\mathcal{L}$'nin $\varphi$ for
 ::: lean def:fol-satisfaction
 :::
 
-Madde 1 ile 5, @thm:plf-valuation-extension teoremindeki önerme kurallarıdır; değişkenlerin yerinde atomik formüller vardır. Madde 6 ve 7 yenidir. Atamayı değiştirirler: $\forall x \, \psi$ formülüne $s$ altında karar vermek için $\psi$'ye başka birçok atama altında karar veririz, $A$'nın her elemanı için bir atama. Böylece özyineleme her $\psi$ formülü için onu sağlayan bütün atamaların kümesini tanımlar ve bunu bütün atamalar için aynı anda yapar. Tanım, değerleri atama kümelerinde olan, @thm:plf-recursion-formulas anlamında formüller üzerinde bir özyinelemedir; @prop:fol-formula-readability onu iyi tanımlı yapar.
+Madde 1-5, @thm:plf-valuation-extension teoremindeki önerme kurallarıdır; değişkenlerin yerinde atomik formüller vardır. Madde 6 ve 7 yenidir. Atamayı değiştirirler: $\forall x \, \psi$ formülüne $s$ altında karar vermek için $\psi$'ye başka birçok atama altında karar veririz, $A$'nın her elemanı için bir atama. Böylece özyineleme her $\psi$ formülü için onu sağlayan bütün atamaların kümesini tanımlar ve bunu bütün atamalar için aynı anda yapar. Tanım, değerleri atama kümelerinde olan, @thm:plf-recursion-formulas anlamında formüller üzerinde bir özyinelemedir; @prop:fol-formula-readability onu iyi tanımlı yapar.
 
 Tanım, niceleyicileri F1'in de kullandığı üst dilin “her ... için” ve “bazı ... için” sözleriyle açıklar. Onları daha basit bir şeye indirgemez. Amacı başkadır: bir yapıda doğruluğun ne olduğunu bütün formüller için bir kerede sabitler, böylece bütün formüller hakkındaki teoremleri tümevarımla ispatlayabiliriz.
 

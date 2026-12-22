@@ -66,6 +66,6 @@ Kitabı tek başınıza okuyabilirsiniz ama onun hakkında konuştuğunuzda daha
 
 ## Bölümlerin sırası
 
-Bölüm 1 ile 6 veri hakkındadır. Bölüm 1 ile 5'i sırayla okuyun, çünkü her biri bir öncekinin resimlerini ve sayılarını kullanır. Bölüm 6, Bölüm 3 ile 5'teki aritmetik ortalamayı, ortancayı ve kutu grafiklerini kullanır. Bölüm 7 ile 10 olabilirlik hakkındadır. Bunlara Bölüm 1'den sonra başlayabilir ve sırayla okuyabilirsiniz. Bölüm 10 ayrıca Bölüm 3'teki aritmetik ortalamayı kullanır.
+Bölüm 1-6 veri hakkındadır. Bölüm 1-5'i sırayla okuyun, çünkü her biri bir öncekinin resimlerini ve sayılarını kullanır. Bölüm 6, Bölüm 3-5'teki aritmetik ortalamayı, ortancayı ve kutu grafiklerini kullanır. Bölüm 7-10 olabilirlik hakkındadır. Bunlara Bölüm 1'den sonra başlayabilir ve sırayla okuyabilirsiniz. Bölüm 10 ayrıca Bölüm 3'teki aritmetik ortalamayı kullanır.
 
 Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte bir dönüm noktası kontrolü vardır. Onu yapabiliyorsanız, S12 Geometri ve Dönüşümler'den sonra S14 Doğrusal Fonksiyonlar'a hazırsınız.

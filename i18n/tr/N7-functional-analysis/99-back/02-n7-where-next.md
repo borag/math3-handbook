@@ -50,4 +50,4 @@ Kapanışın dışındaki üç kitap, Bağlantı kısımlarında bu kitapla bulu
 
 ## Kitaplar
 
-Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations, Bölüm 1 ile 10'un çoğunu aynı düzeyde işler ve Sobolev uzaylarına ve eliptik denklemlere devam eder. Rudin, Functional Analysis, topolojik vektör uzaylarından başlar ve dağılımları, Fourier dönüşümünü, Banach cebirlerini ve bir Hilbert uzayındaki operatörlerin spektral teorisini işler. Lax, Functional Analysis, bu kitapla aynı alanı ve çok daha fazlasını kapsar, analizde ve diferansiyel denklemlerde birçok kullanım gösterir.
+Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations, Bölüm 1-10'un çoğunu aynı düzeyde işler ve Sobolev uzaylarına ve eliptik denklemlere devam eder. Rudin, Functional Analysis, topolojik vektör uzaylarından başlar ve dağılımları, Fourier dönüşümünü, Banach cebirlerini ve bir Hilbert uzayındaki operatörlerin spektral teorisini işler. Lax, Functional Analysis, bu kitapla aynı alanı ve çok daha fazlasını kapsar, analizde ve diferansiyel denklemlerde birçok kullanım gösterir.

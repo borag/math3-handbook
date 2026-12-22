@@ -16,7 +16,7 @@ Yok etme ağacı R. Schreiber'in 1982 tarihli çalışmasında ortaya çıktı [
 
 ## Buradan nereye
 
-Bölüm 9, yalnızca $A$ ile çarpıma ihtiyaç duyan ve hiçbir çarpan gerektirmeyen klasik yinelemeli yöntemlere döner. Üç boyutta çarpan $n^{4/3}$ gibi büyür (@exr:spm-prove-nd-grid) ve yinelemeli yöntemler daha iyi seçim olur. Bölüm 10 ile 12 Krylov yöntemlerini kurar, Bölüm 13 ise eksik ayrışımları ön koşullandırıcı olarak kullanır. Ağaç ve ayırıcılar orada, paralel ön koşullandırıcılarda ve bölge ayrıştırmada yeniden karşımıza çıkar.
+Bölüm 9, yalnızca $A$ ile çarpıma ihtiyaç duyan ve hiçbir çarpan gerektirmeyen klasik yinelemeli yöntemlere döner. Üç boyutta çarpan $n^{4/3}$ gibi büyür (@exr:spm-prove-nd-grid) ve yinelemeli yöntemler daha iyi seçim olur. Bölüm 10-12 Krylov yöntemlerini kurar, Bölüm 13 ise eksik ayrışımları ön koşullandırıcı olarak kullanır. Ağaç ve ayırıcılar orada, paralel ön koşullandırıcılarda ve bölge ayrıştırmada yeniden karşımıza çıkar.
 
 ## Başka kitaplar
 

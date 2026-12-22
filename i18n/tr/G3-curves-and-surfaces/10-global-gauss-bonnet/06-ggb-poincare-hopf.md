@@ -87,7 +87,7 @@ $$ 2\pi \sum_{\mathbf{p}_j \in T_i} I_{\mathbf{p}_j}(\mathbf{w}) = \oint_{\parti
 Burada $\mathbf{u} = \mathbf{w}/\lVert \mathbf{w} \rVert$'dir. Bu $F$ denklemi toplayın. Her sıfır tek bir üçgenin içindedir, bu yüzden sol taraflar bütün indekslerin toplamının $2\pi$ katını verir. Her ayrıt iki üçgenin içindedir ve bu üçgenler ayrıttan ters yönlerde geçer. $\tilde{\boldsymbol{\alpha}}(s) = \boldsymbol{\alpha}(\ell - s)$ ve $\tilde{\mathbf{u}}(s) = \mathbf{u}(\ell - s)$ ise $\tilde{\mathbf{u}}' = -\mathbf{u}'$ olur ve @eq:lgb-algebraic gereğince $[D\tilde{\mathbf{u}}/ds] = -[D\mathbf{u}/ds]$ çıkar. Böylece eğrisel integraller ikişerli olarak birbirini götürür. $K$'nin integralleri toplanınca $\iint_S K\,dA$ elde edilir ve bu, @thm:ggb-gauss-bonnet gereğince $2\pi\chi(S)$'dir.
 :::
 
-Düzlemde çatı sabittir, $K = 0$'dır ve @lem:ggb-index-region lemmasının 1. maddesi, büyük bir eğri boyunca dolanım sayısının içerideki indekslerin toplamı olduğu bilinen kuralıdır.
+Düzlemde çatı sabittir, $K = 0$'dır ve @lem:ggb-index-region lemmasının 1. maddesi, büyük bir eğri boyunca dolanım sayısının içerideki indekslerin toplamı olduğunu söyleyen bilinen kuraldır.
 
 Sonraki teoreme **tüylü top teoremi** (hairy ball theorem) denir: bir topun tüylerini, tüylerin dik durduğu bir tepe noktası olmadan düz taramak mümkün değildir.
 

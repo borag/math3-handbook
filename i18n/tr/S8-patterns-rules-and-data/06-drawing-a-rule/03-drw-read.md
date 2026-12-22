@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 4'teki Lan'ın taksisinde açılış 3, her kilometre 2 tutar. Kuralı $2k + 3$'tür. Lan, 0 ile 8 km için ücretleri işaretler ve noktalardan geçen doğruyu çizer. @fig:drw-read onun grafiğini gösteriyor. Bir kuralın bunun gibi bir resmi, kuralın grafiğidir.
+Bölüm 4'teki Lan'ın taksisinde açılış 3, her kilometre 2 tutar. Kuralı $2k + 3$'tür. Lan, 0 ile 8 km arası için ücretleri işaretler ve noktalardan geçen doğruyu çizer. @fig:drw-read onun grafiğini gösteriyor. Bir kuralın bunun gibi bir resmi, kuralın grafiğidir.
 
 ::: figure fig:drw-read {fig=s8-drw-read width=0.9}
 Taksi ücretlerinin grafiği, $2k + 3$. İleri doğru (düz kılavuz): 6 km 15 tutar. Geriye doğru (kesikli kılavuz): 11'lik ücret 4 km'lik bir yolculuktur.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eş olasılıklı çıktılarda her olasılık bir $\frac{|A|}{|\Omega|}$ kesridir. Bu yüzden her problem iki sayma problemine dönüşür: örnek uzayı sayın ve olayı sayın. Bölüm 1 ile 3'teki araçlar ikisini de yapar. Temel kural, kesrin payını ve paydasını aynı biçimde saymaktır. Örnek uzay sıralı listeleri sayıyorsa olay da sıralı listeleri saymalıdır.
+Eş olasılıklı çıktılarda her olasılık bir $\frac{|A|}{|\Omega|}$ kesridir. Bu yüzden her problem iki sayma problemine dönüşür: örnek uzayı sayın ve olayı sayın. Bölüm 1-3'teki araçlar ikisini de yapar. Temel kural, kesrin payını ve paydasını aynı biçimde saymaktır. Örnek uzay sıralı listeleri sayıyorsa olay da sıralı listeleri saymalıdır.
 
 ## İskambil elleri
 

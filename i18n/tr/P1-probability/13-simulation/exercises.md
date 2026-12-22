@@ -58,7 +58,7 @@ $\{1, 2, 3, 4\}$ üzerinde $\pi(i) \propto i$ olsun. Öneri, $\frac12$ olasılı
 :::
 
 ::: exercise exr:sim-lean {level=2 lean=true}
-Mathlib'de `ℝ` üzerindeki `volume`, Lebesgue ölçüsüdür ve $U$ düzgün sayısı, `volume` altında `Set.Ioc 0 1` kümesinin bir noktasıdır. @thm:inverse-transform teoreminin ölçü gerektiren adımını ispatlayın: $G$, $(0, 1]$ üzerinde $G(u) \le x \iff u \le F(x)$ değişme kuralını sağlıyorsa ve $F \le 1$ ise, $G(U) \le x$ olan kümenin ölçüsü $F(x)$'tir.
+Mathlib'de `ℝ` üzerindeki `volume`, Lebesgue ölçüsüdür ve $U$ düzgün sayısı, `volume` altında `Set.Ioc 0 1` kümesinin bir noktasıdır. @thm:inverse-transform teoreminin ölçü gerektiren adımını ispatlayın: $G$, $(0, 1]$ üzerinde $G(u) \le x \iff u \le F(x)$ değiştirme kuralını sağlıyorsa ve $F \le 1$ ise, $G(U) \le x$ olan kümenin ölçüsü $F(x)$'tir.
 
 ```lean
 open MeasureTheory Set

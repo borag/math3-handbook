@@ -196,6 +196,8 @@ Approved for the whole book (all volumes, the registry, titles and citations). T
 - "Commutes with" is "… ile değişmelidir / değişmeli olan", never "… ile değişir / değişen" (varies with).
 - disc (the filled figure): "disk" in the university volumes (kapalı disk, birim disk, yakınsaklık diski), as in the
   registry; the school volumes keep "daire". "Dairesel halka" (annulus) and "dairesel" (circular) stay.
+- Ranges: "Chapters 1 to 6" is "Bölüm 1-6" (Bölüm 3-5'ten, Kısım 2-4'teki, 40-50 yaş) or "1 ile 6 arası(ndaki)"; never
+  "Bölüm 1 ile 6", which means only 1 and 6. In S1 to S8 prefer "arası", because "-" looks like a minus sign.
 - "tek bir" means "exactly one". For "in one common subspace", "in one set of the cover" write "bir", "ortak bir" or
   "aynı".
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1 ile 4'teki ispatlar `Nat.succ_le_iff`, `mul_comm` ve `Finset.sum_range_succ` gibi lemmaları kullandı ve `import Mathlib` ile başladı. Bu bölüm, bu adların arkasındaki kütüphane hakkındadır. Mathlib, 8712 dosyada 270 000'den fazla teorem içerir ve hiçbir insan hepsini bilmez. Ama bir düzeni vardır: birkaç üst klasör, hangi dosyanın hangisini kullanabileceğini söyleyen bir içe aktarma çizgesi ve bir lemmanın adını önermesinden tahmin etmenizi sağlayan adlandırma kuralları. @fig:mlib-opening üst klasörleri ve boyutlarını gösteriyor.
+Bölüm 1-4'teki ispatlar `Nat.succ_le_iff`, `mul_comm` ve `Finset.sum_range_succ` gibi lemmaları kullandı ve `import Mathlib` ile başladı. Bu bölüm, bu adların arkasındaki kütüphane hakkındadır. Mathlib, 8712 dosyada 270 000'den fazla teorem içerir ve hiçbir insan hepsini bilmez. Ama bir düzeni vardır: birkaç üst klasör, hangi dosyanın hangisini kullanabileceğini söyleyen bir içe aktarma çizgesi ve bir lemmanın adını önermesinden tahmin etmenizi sağlayan adlandırma kuralları. @fig:mlib-opening üst klasörleri ve boyutlarını gösteriyor.
 
 ::: figure fig:mlib-opening {fig=f4-mlib-opening width=1.0}
 Bu kitabın sabitlemesindeki Mathlib'in üst klasörleri; alanlar dosya sayısıyla orantılıdır. Cebir ve kategori teorisi en büyükleridir. A1'in çoğunu barındıran doğrusal cebir klasörü renkli gösterilmiştir. `FieldTheory` ve ondan aşağıdakiler, yani en küçük 15 klasör, tek bir dikdörtgeni paylaşır. Uzun bir ad iki satıra bölünmüştür.
@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bu kitabın Bölüm 1 ile 4'ünü bilmeniz gerekir: bir Lean dosyası, infoview, taktik ispatları, yapılar ve tip sınıfları. Kısım 5.3 yönlü çizgeleri (@def:kcon-directed-graph) ve onlarda yol fikrini kullanır. Örnekler F1'den ve A1'den, çoğunlukla da doğrusal dönüşümlerin rank-sıfırlık teoreminden gelir (@thm:rank-nullity-maps).
+Bu kitabın Bölüm 1-4'ünü bilmeniz gerekir: bir Lean dosyası, infoview, taktik ispatları, yapılar ve tip sınıfları. Kısım 5.3 yönlü çizgeleri (@def:kcon-directed-graph) ve onlarda yol fikrini kullanır. Örnekler F1'den ve A1'den, çoğunlukla da doğrusal dönüşümlerin rank-sıfırlık teoreminden gelir (@thm:rank-nullity-maps).

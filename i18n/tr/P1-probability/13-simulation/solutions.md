@@ -95,7 +95,7 @@ Tablo $\mathrm{Prob} = \left(1, \frac23, \frac13, \frac13\right)$ ve $\mathrm{Al
 :::
 
 ::: solution exr:sim-integral-transform
-Önce $0 < u < 1$ ve $y = F^{-1}(u)$ olsun. $F(y) = u$ olduğunu gösteririz. $x = y$ ile değişme kuralına göre $u \le F(y)$. Her $x < y$ için, yine değişme kuralına göre $F(x) < u$. $F$ sürekli olduğundan $F(y) = \lim_{x \uparrow y} F(x) \le u$. Yani $F(y) = u$.
+Önce $0 < u < 1$ ve $y = F^{-1}(u)$ olsun. $F(y) = u$ olduğunu gösteririz. $x = y$ ile değiştirme kuralına göre $u \le F(y)$. Her $x < y$ için, yine değişme kuralına göre $F(x) < u$. $F$ sürekli olduğundan $F(y) = \lim_{x \uparrow y} F(x) \le u$. Yani $F(y) = u$.
 
 Şimdi değişme kuralı $\{F(X) \ge u\} = \{X \ge y\}$ verir. Böylece şu eşitlik vardır:
 $$ \mathbb{P}(F(X) \ge u) = 1 - \mathbb{P}(X < y) = 1 - F(y) = 1 - u , $$

@@ -10,7 +10,7 @@ $0, 1, \dots, n - 1$ gibi sonlu sayıda değer üzerindeki bir dağılım, $p(0)
 
 ## Tablo yöntemi
 
-Dağılımın dağılım fonksiyonu $i$ noktasında $p(i)$ kadar sıçrar. $c(i) = p(0) + \dots + p(i)$ kümülatif toplamlar olsun; $c(n - 1) = 1$ olur. Değişme kuralına göre, $u$ noktasındaki kantil fonksiyonu $u \le c(i)$ olan ilk $i$'dir. Böylece kesikli bir dağılım için ters dönüşüm şöyle okunur: $U$ çekin ve $U < c(i)$ olan ilk $i$'yi döndürün. $i$ değeri, $c(i - 1) \le U < c(i)$ olduğunda çıkar. Bu aralığın uzunluğu $p(i)$'dir.
+Dağılımın dağılım fonksiyonu $i$ noktasında $p(i)$ kadar sıçrar. $c(i) = p(0) + \dots + p(i)$ kümülatif toplamlar olsun; $c(n - 1) = 1$ olur. Değiştirme kuralına göre, $u$ noktasındaki kantil fonksiyonu $u \le c(i)$ olan ilk $i$'dir. Böylece kesikli bir dağılım için ters dönüşüm şöyle okunur: $U$ çekin ve $U < c(i)$ olan ilk $i$'yi döndürün. $i$ değeri, $c(i - 1) \le U < c(i)$ olduğunda çıkar. Bu aralığın uzunluğu $p(i)$'dir.
 
 Bir program $i$'yi iki yolla bulabilir. Doğrusal arama, $U < c(i)$ olana kadar $i = 0, 1, 2, \dots$ değerlerini tarar. $i$ değeri için $i + 1$ karşılaştırma gerekir, bu yüzden ortalama maliyeti $\mathbb{E}[X] + 1$ karşılaştırmadır. $c(0) \le c(1) \le \dots$ sıralı listesinde ikili arama, her örnek için yaklaşık $\log_2 n$ karşılaştırma ister. `examples/P1/sampling` içindeki `Table` tipi Go'nun `sort.Search` fonksiyonuyla ikili arama kullanır.
 

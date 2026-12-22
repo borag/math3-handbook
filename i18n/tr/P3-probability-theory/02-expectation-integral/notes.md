@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Henri Lebesgue integralini 1902 tarihli tezinde ve 1904 tarihli derslerinde kurdu [@lebesgue1904] ve sınırlı diziler için baskın yakınsaklık teoremini ispatladı. Beppo Levi 1906'da monoton yakınsaklık teoremini negatif olmayan fonksiyonlardan oluşan seriler için ispatladı [@levi1906] ve Pierre Fatou lemmasını aynı yıl ekledi. Giuseppe Vitali 1907'de, integrallerin limitinin limitin integrali olması için gereken düzgün mutlak süreklilik koşulunu buldu. Charles de la Vallée Poussin bu koşula, $G$ fonksiyonlu biçimini 1915'te verdi [@vallee1915].
+Henri Lebesgue integralini 1902 tarihli tezinde ve 1904 tarihli derslerinde kurdu [@lebesgue1904] ve sınırlı diziler için baskın yakınsaklık teoremini ispatladı. Beppo Levi 1906'da monoton yakınsaklık teoremini negatif olmayan fonksiyonlardan oluşan seriler için ispatladı [@levi1906] ve Pierre Fatou lemmasını aynı yıl ekledi. Giuseppe Vitali 1907'de, integrallerin limitinin limitin integrali olmasını sağlayan düzgün mutlak süreklilik koşulunu buldu. Charles de la Vallée Poussin bu koşula, $G$ fonksiyonlu biçimini 1915'te verdi [@vallee1915].
 
 Aleksandr Lyapunov, @prop:pexp-lyapunov içindeki eşitsizliği 1901'de, merkezî limit teoremine giden bir adım olarak ispatladı [@lyapunov1901]. Kolmogorov 1933'te beklenen değeri, olasılığa göre alınan Lebesgue integrali olarak tanımladı [@kolmogorov1933]. O tarihten sonra ölçü teorisinin yakınsaklık teoremleri olasılığın teoremleri oldu. Henry Scheffé lemmasını 1947'de yayımladı [@scheffe1947]. Bir yoğunlukla olasılık değişimi, 1913 ve 1930 tarihli Radon-Nikodym teoremidir. Üstel eğme, Esscher'in 1932 ve Cramér'in 1938 tarihli çalışmalarına dayanır.
 

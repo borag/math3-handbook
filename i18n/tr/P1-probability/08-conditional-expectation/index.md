@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hilesiz bir zar atın, sonra zarın gösterdiği sayı kadar adil bir madenî para atın. Zardaki sayıya $N$, tura sayısına $H$ deyin. Ortalama kaç tura gelir? Önce $H$'nin dağılımını, yani $\mathbb{P}(H = h) = \frac16 \sum_{n=1}^{6} \binom{n}{h} 2^{-n}$ olasılıklarını bulabilir, sonra $\sum_h h \, \mathbb{P}(H = h)$ değerini hesaplayabilirsiniz: bu, bir sayfa dolusu kesir demektir.
+Hilesiz bir zar atın, sonra zarın gösterdiği sayı kadar hilesiz bir madenî para atın. Zardaki sayıya $N$, tura sayısına $H$ deyin. Ortalama kaç tura gelir? Önce $H$'nin dağılımını, yani $\mathbb{P}(H = h) = \frac16 \sum_{n=1}^{6} \binom{n}{h} 2^{-n}$ olasılıklarını bulabilir, sonra $\sum_h h \, \mathbb{P}(H = h)$ değerini hesaplayabilirsiniz: bu, bir sayfa dolusu kesir demektir.
 
 Daha kısa bir yol var. Zarı zaten bildiğinizi düşünün. Zar $n$ gösteriyorsa $n$ kez para atarsınız ve tura sayısının ortalaması $\frac{n}{2}$ olur. Yani zarın 1 gösterdiği oyunlar grubunda ortalama $\frac12$, zarın 2 gösterdiği grupta 1 olur ve bu böyle 3'e kadar gider. Her grubun ağırlığı $\frac16$'dır, bu yüzden bütün oyunların ortalaması grup ortalamalarının ortalamasıdır:
 $$ \mathbb{E}[H] = \frac16 \Big( \frac12 + 1 + \frac32 + 2 + \frac52 + 3 \Big) = \frac{21}{12} = \frac74 . $$

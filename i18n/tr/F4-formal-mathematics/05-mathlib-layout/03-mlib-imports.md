@@ -157,7 +157,7 @@ LinearMap.finrank_range_add_finrank_ker.{u, v, v'} {K : Type u} {V : Type v} [Ri
   [Module.Finite K V] (f : V →ₗ[K] V₂) : Module.finrank K ↥f.range + Module.finrank K ↥f.ker = Module.finrank K V
 ```
 
-Önerme A1'dekinden daha geneldir. Skalerler bir `K` halkası oluşturur ve bu halkanın modülleri üzerine iki koşul konur. Bir cisim ikisini de sağlar, dolayısıyla önerme A1'deki her vektör uzayını kapsar. Bu kitabın sunucusunda, diğer işlerden gelen yüksek yük altında bu dosyanın denetlenmesi 14 ile 17 saniye sürdü ve 2.2 GB bellek gerektirdi. `import Mathlib`'ten sonraki aynı `#check` ise 29 ile 41 saniye sürdü ve 6.6 GB gerektirdi.
+Önerme A1'dekinden daha geneldir. Skalerler bir `K` halkası oluşturur ve bu halkanın modülleri üzerine iki koşul konur. Bir cisim ikisini de sağlar, dolayısıyla önerme A1'deki her vektör uzayını kapsar. Bu kitabın sunucusunda, diğer işlerden gelen yüksek yük altında bu dosyanın denetlenmesi 14-17 saniye sürdü ve 2.2 GB bellek gerektirdi. `import Mathlib`'ten sonraki aynı `#check` ise 29-41 saniye sürdü ve 6.6 GB gerektirdi.
 
 Dar bir içe aktarmanın bir riski vardır: ad, içe aktardığınız dosyaların içinde olmalıdır. Adı doğru görünen `Dimension.RankNullity` dosyası derinlik 82'dedir ve `FiniteDimensional.Lemmas`'ı içe aktarmaz:
 

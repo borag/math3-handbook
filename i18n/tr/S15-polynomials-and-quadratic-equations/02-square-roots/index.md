@@ -14,10 +14,10 @@ Bu kenarı görmenin ikinci bir yolu var. Kareyi, @fig:surd-opening içindeki gi
 1 m'lik bir ızgara üzerinde alanı 50 m² olan kare bir bahçe. (a) Köşeleri ızgara noktalarıdır: bir kenar 7 m sağa ve 1 m yukarı gider ve $7^2 + 1^2 = 50$ olur. (b) Aynı alan, alanı 2 m² olan 25 küçük kareden, 5 satırda 5'er tane olarak oluşan eğik bir kare olarak gösterilmiştir. Her kenar bir ızgara karesinin 5 köşegenidir, yani $5\sqrt{2}$ m'dir.
 :::
 
-$\sqrt{50}$ ve $5\sqrt{2}$ cevapları aynı sayının adıdır. Bu bölüm, bir biçimi öbürüne çeviren kuralları verir. Bu kuralları kökleri sadeleştirmek, toplamak, çarpmak ve bir kesrin paydasından kurtarmak için kullanırız. Sonunda $x^2 = c$ denklemini çözeriz. Bu, kitabın ilk ikinci dereceden denklemidir ve Bölüm 6 ile 8 onun üzerine kurulur.
+$\sqrt{50}$ ve $5\sqrt{2}$ cevapları aynı sayının adıdır. Bu bölüm, bir biçimi öbürüne çeviren kuralları verir. Bu kuralları kökleri sadeleştirmek, toplamak, çarpmak ve bir kesrin paydasından kurtarmak için kullanırız. Sonunda $x^2 = c$ denklemini çözeriz. Bu, kitabın ilk ikinci dereceden denklemidir ve Bölüm 6-8 onun üzerine kurulur.
 
 ::: note {for=teachers}
-Öğrenciler $\sqrt{a}$ ifadesiyle S12, Bölüm 7'de, $\sqrt{2}$ sayısının kesir olmadığının ispatıyla S12, Bölüm 8'de tanıştı. Burada ikisini de hatırlatır, sonra köklerin çarpımı ve bölümü için kuralları tek bir olgudan ispatlarız: karesi aynı olan, 0 ya da pozitif iki sayı eşittir (@lem:surd-unique). Bölüm her kuralda $a \ge 0$ koşulunda ısrar eder, çünkü olağan hatalar kuralların kapsamı dışında kullanılmasından gelir: negatif $a$ için $\sqrt{a^2} = a$ (@pit:surd-sqrt-square), $\sqrt{a} + \sqrt{b} = \sqrt{a + b}$ (@pit:surd-sum) ve $\sqrt{9} = \pm 3$ (@pit:surd-plus-minus). Son kısım Bölüm 6 ile 8'e hazırlık yapar: $x^2 = c$ denkleminin iki, bir ya da hiç çözümü vardır (@prop:surd-square-equation).
+Öğrenciler $\sqrt{a}$ ifadesiyle S12, Bölüm 7'de, $\sqrt{2}$ sayısının kesir olmadığının ispatıyla S12, Bölüm 8'de tanıştı. Burada ikisini de hatırlatır, sonra köklerin çarpımı ve bölümü için kuralları tek bir olgudan ispatlarız: karesi aynı olan, 0 ya da pozitif iki sayı eşittir (@lem:surd-unique). Bölüm her kuralda $a \ge 0$ koşulunda ısrar eder, çünkü olağan hatalar kuralların kapsamı dışında kullanılmasından gelir: negatif $a$ için $\sqrt{a^2} = a$ (@pit:surd-sqrt-square), $\sqrt{a} + \sqrt{b} = \sqrt{a + b}$ (@pit:surd-sum) ve $\sqrt{9} = \pm 3$ (@pit:surd-plus-minus). Son kısım Bölüm 6-8'e hazırlık yapar: $x^2 = c$ denkleminin iki, bir ya da hiç çözümü vardır (@prop:surd-square-equation).
 :::
 
 ## Hedefler

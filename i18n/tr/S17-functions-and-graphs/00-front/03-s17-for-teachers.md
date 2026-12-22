@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15 ile 17 yaşındaki öğrenciler içindir. S15'ten sonra gelir; bu yüzden öğrenciler ifadeleri açabilir, çarpanlarına ayırabilir, ikinci dereceden denklemleri çözebilir ve bir parabolü tepe noktası biçiminden çizebilir. Fonksiyonlarla S14'te kurallar, tablolar ve doğru grafikleri olarak tanışmışlardır. Ama fonksiyonu henüz taşınabilen, birleştirilebilen ve tersi alınabilen, kendi başına bir nesne olarak ele almamışlardır.
+Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15-17 yaşındaki öğrenciler içindir. S15'ten sonra gelir; bu yüzden öğrenciler ifadeleri açabilir, çarpanlarına ayırabilir, ikinci dereceden denklemleri çözebilir ve bir parabolü tepe noktası biçiminden çizebilir. Fonksiyonlarla S14'te kurallar, tablolar ve doğru grafikleri olarak tanışmışlardır. Ama fonksiyonu henüz taşınabilen, birleştirilebilen ve tersi alınabilen, kendi başına bir nesne olarak ele almamışlardır.
 
 ## Kitap ne öğretiyor
 

@@ -102,7 +102,7 @@ Düzlemi karmaşık sayılarla, $z = x + iy$, bir alanı da karmaşık bir fonks
 :::
 
 ::: exercise exr:ggb-bonnet1848 {level=4 source=bonnet1848}
-Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un jeodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın jeodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır. Bu eğriliğin sınır boyunca integralinin, bölgenin integral eğriliğiyle toplamının, daire tipindeki bir bölge için $2\pi$ olduğunu bulur.
+Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un jeodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın jeodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır. Bu eğriliğin sınır boyunca integrali ile bölgenin integral eğriliğinin toplamının, daire tipindeki bir bölge için $2\pi$ olduğunu bulur.
 
 1. Bonnet'nin ifadesini @thm:lgb-gauss-bonnet teoremindeki gösterimle yazın. Köşelerin bu ifadedeki rolü nedir?
 2. Bundan Gauss'un, bir jeodezik üçgenin açılarının toplamının $\pi$ artı integral eğrilik olduğunu söyleyen teoremini çıkarın.

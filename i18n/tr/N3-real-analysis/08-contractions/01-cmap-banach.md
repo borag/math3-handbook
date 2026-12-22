@@ -86,7 +86,7 @@ $L < 1$ çarpanı bütün nokta çiftleri için aynı olmalıdır. $f$'nin her u
 $\mathbb{R}$ üzerinde $f(x) = \sqrt{x^2 + 1}$ olsun. Türevi $x/\sqrt{x^2 + 1}$'in büyüklüğü $1$'den küçüktür, bu yüzden ortalama değer teoremi $x \ne y$ için $|f(x) - f(y)| < |x - y|$ verir. Ama her $x$ için $f(x) > |x| \ge x$ olduğundan $f$'nin sabit noktası yoktur. $x$ ve $y$ sonsuza ıraksarken $|f(x) - f(y)|/|x - y|$ oranı $1$'e yakınsar, bu yüzden $L < 1$ olan hiçbir sabit işe yaramaz.
 :::
 
-@sec:cmap-beyond, kompakt bir uzayda $d(f(x), f(y)) < d(x, y)$ gibi daha zayıf bir koşulun yeterli olduğunu gösterir.
+@sec:cmap-beyond, kompakt bir uzayda daha zayıf olan $d(f(x), f(y)) < d(x, y)$ koşulunun yeterli olduğunu gösterir.
 
 ::: check chk:cmap-banach
 1. $f(x) = x/2 + 1$, $\mathbb{R}$'nin bir büzülme dönüşümü müdür? Sabit noktasını ve $f^n(0)$ değerini bulun.

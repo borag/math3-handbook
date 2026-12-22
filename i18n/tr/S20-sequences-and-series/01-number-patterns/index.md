@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-S8, Bölüm 1 ile 3'ten adım kurallarını, büyüyen örüntüleri ve bir örüntünün genel kuralını bilmeniz gerekir. S17, Bölüm 1'den fonksiyonları ve $f(n)$ gösterimini bilmeniz gerekir (@def:dom-function). S17, Bölüm 8'den interpolasyon polinomunu bilmeniz gerekir (@thm:rft-interpolation). S15, Bölüm 6 ve 8'den ikinci dereceden denklemleri çözmeyi bilmeniz gerekir (@thm:zp-zero-product, @thm:qf-formula).
+S8, Bölüm 1-3'ten adım kurallarını, büyüyen örüntüleri ve bir örüntünün genel kuralını bilmeniz gerekir. S17, Bölüm 1'den fonksiyonları ve $f(n)$ gösterimini bilmeniz gerekir (@def:dom-function). S17, Bölüm 8'den interpolasyon polinomunu bilmeniz gerekir (@thm:rft-interpolation). S15, Bölüm 6 ve 8'den ikinci dereceden denklemleri çözmeyi bilmeniz gerekir (@thm:zp-zero-product, @thm:qf-formula).

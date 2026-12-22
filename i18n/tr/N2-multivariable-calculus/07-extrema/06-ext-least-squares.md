@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A1, denklem sayısı bilinmeyen sayısından fazla olan $A\mathbf{x} = \mathbf{b}$ sistemini en küçük kareler anlamında çözdü (@def:least-squares-solution): bir en küçük kareler çözümü $\lVert A\mathbf{x} - \mathbf{b} \rVert$ hatasını olabildiğince küçük yapar. A1 bunu ortogonal izdüşümlerle buldu ve $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ normal denklemlerine ulaştı (@thm:normal-equations). Burada kalkülüs aynı denklemleri yeniden bulur: $n$ değişkenli bir fonksiyonun kritik noktaları olarak.
+A1, denklem sayısı bilinmeyen sayısından fazla olan $A\mathbf{x} = \mathbf{b}$ sistemini en küçük kareler anlamında çözdü (@def:least-squares-solution): bir en küçük kareler çözümü $\lVert A\mathbf{x} - \mathbf{b} \rVert$ hatasını olabildiğince küçük yapar. A1 bunu ortogonal izdüşümlerle buldu ve $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ normal denklemlerine ulaştı (@thm:normal-equations). Burada analiz aynı denklemleri yeniden bulur: $n$ değişkenli bir fonksiyonun kritik noktaları olarak.
 
 ## Fonksiyon olarak hata
 
@@ -59,7 +59,7 @@ $z_i - (\tfrac23 + \tfrac32 x_i + \tfrac32 y_i)$ hataları dört köşede $\tfra
 Dokuz veri noktası ve $z = \tfrac23 + \tfrac32 x + \tfrac32 y$ en iyi düzlemi. Düşey doğru parçaları hatalardır. Dört köşe düzlemin $\tfrac13$ üstünde, diğer beş nokta düzlemin altındadır ve içi boş noktalarla gösterilmiştir. Hataların kareleri toplamı 1'dir ve bu, bir düzlem için mümkün olan en küçük değerdir.
 :::
 
-A1 bir doğruyu $(t_i, y_i)$ noktalarına aynı biçimde uydurur (@prop:regression-line). @exr:ext-least-squares-line alıştırmasında bu doğruyu kalkülüsle bulmanız istenir.
+A1 bir doğruyu $(t_i, y_i)$ noktalarına aynı biçimde uydurur (@prop:regression-line). @exr:ext-least-squares-line alıştırmasında bu doğruyu analiz yoluyla bulmanız istenir.
 
 ::: check chk:ext-least-squares
 $y_1, \dots, y_m$ sayılar olsun. Hangi $c$ sayısı $E(c) = \sum_{i=1}^{m} (c - y_i)^2$ ifadesini en küçük yapar? Bu problemin $A$ matrisi ve $\mathbf{b}$ vektörü nedir?

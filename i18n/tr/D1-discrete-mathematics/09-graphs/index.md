@@ -14,7 +14,7 @@ Königsberg'in yedi köprüsü. Solda: nehir, $A$ adası, $B$ ve $C$ kıyıları
 
 Sağdaki resim bir çizgedir: köşe denen noktalardan oluşan bir küme ile ayrıt denen çizgilerden oluşan bir küme. Her ayrıt iki köşe arasındadır. Euler bu resimle cevabı hemen gördü. Her köprüden bir kez geçen bir yürüyüş, başlangıç ve bitiş dışında, bir kara parçasına girdiği kadar o parçadan çıkar. Bu yüzden en çok iki kara parçası dışında hepsi çift sayıda köprüye değmelidir. Königsberg'de dördü de tek sayıda köprüye değer ve böyle bir yürüyüş yoktur.
 
-Bu bölüm, cildin çizgeleri anlatan kesimini başlatır. Bölüm 10 ile 14'ün kullandığı tanımları verir: basit çizgeler, dereceler, adları olan özel çizgeler, alt çizgeler, tümleyenler ve izomorfizma. İlk teorem, Bölüm 1'deki el sıkışma lemmasının çizge diliyle söylenişidir. Bu teorem, hangi sayı listelerinin bir çizgenin dereceleri olduğu sorusuna ve bu soruyu yanıtlayan bir algoritmaya götürür. Bölüm, bir çizgeyi bilgisayarda saklamanın iki yoluyla ve Bölüm 9 ile 14 arasındaki programların ortak kullandığı, çizgeler için Go tipiyle biter.
+Bu bölüm, cildin çizgeleri anlatan kesimini başlatır. Bölüm 10-14'ün kullandığı tanımları verir: basit çizgeler, dereceler, adları olan özel çizgeler, alt çizgeler, tümleyenler ve izomorfizma. İlk teorem, Bölüm 1'deki el sıkışma lemmasının çizge diliyle söylenişidir. Bu teorem, hangi sayı listelerinin bir çizgenin dereceleri olduğu sorusuna ve bu soruyu yanıtlayan bir algoritmaya götürür. Bölüm, bir çizgeyi bilgisayarda saklamanın iki yoluyla ve Bölüm 9 ile 14 arasındaki programların ortak kullandığı, çizgeler için Go tipiyle biter.
 
 ## Hedefler
 

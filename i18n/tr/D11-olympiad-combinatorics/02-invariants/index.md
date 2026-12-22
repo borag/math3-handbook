@@ -14,7 +14,7 @@ On beş bulmacası. Solda: çözülmüş konum. Sağda: 14 ve 15 numaralı taşl
 
 Bir konuma ulaşılabileceğini göstermek için hamleleri gösteririz. Ulaşılamayacağını göstermek için başka bir şeye ihtiyacımız var, çünkü her hamle dizisini deneyemeyiz. Olağan araç bir değişmezdir: hiçbir hamlenin değiştirmediği bir nicelik. Bu nicelik başlangıçta bir değere, hedefte başka bir değere sahipse hedefe ulaşılamaz.
 
-Kısım 1 dili kurar: bir sürecin durumları, durumlar arasındaki hamleler ve bunların oluşturduğu çizge. Kısım 2 ile 4 üç türden değişmez bulur: bir parite, bir kalan ya da ağırlıklı bir toplam ve çarpım gibi bir cebirsel ifade. Kısım 5 bir permütasyonun paritesini bulur ve on beş bulmacasını çözüme kavuşturur. Kısım 6 ters soruyu sorar: bir değişmez iki durumda aynı değere sahipse birinden ötekine gidebilir miyiz?
+Kısım 1 dili kurar: bir sürecin durumları, durumlar arasındaki hamleler ve bunların oluşturduğu çizge. Kısım 2-4 üç türden değişmez bulur: bir parite, bir kalan ya da ağırlıklı bir toplam ve çarpım gibi bir cebirsel ifade. Kısım 5 bir permütasyonun paritesini bulur ve on beş bulmacasını çözüme kavuşturur. Kısım 6 ters soruyu sorar: bir değişmez iki durumda aynı değere sahipse birinden ötekine gidebilir miyiz?
 
 ## Hedefler
 

@@ -21,7 +21,7 @@ Bir değerin bağıl sıklığının, sıklığının $n$ üye sayısına bölü
 ::: example ex:dst-geyser-table (Gayzerin bekleme süreleri)
 Old Faithful'ın 299 bekleme süresi [@azzalini1990] ölçümlerdir, bu yüzden onları 10 dakikalık gruplara ayırırız. Her grup sol ucunu içerir, sağ ucunu içermez.
 
-| Dakika | 40 ile 50 | 50 ile 60 | 60 ile 70 | 70 ile 80 | 80 ile 90 | 90 ile 100 | 100 ile 110 |
+| Dakika | 40-50 | 50-60 | 60-70 | 70-80 | 80-90 | 90-100 | 100-110 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sıklık | 16 | 60 | 32 | 81 | 90 | 19 | 1 |
 | Yüzde | 5.4 | 20.1 | 10.7 | 27.1 | 30.1 | 6.4 | 0.3 |
@@ -41,7 +41,7 @@ Her üye tek bir grupta bulunur, bu yüzden tek bir sıklıkta sayılır. Böyle
 Yüzde olarak toplam 100'dür. Örnekteki gibi toplamı 99.9 ya da 100.1 eden bir tablo yanlış değildir. Değerleri yuvarlanmıştır. Ama yüzdelerinin toplamı 130 eden bir tabloda gruplar kesişiyordur ya da bazı üyeler iki kez sayılmıştır.
 
 ::: pitfall pit:dst-overlap (Sınıflar kesişmemelidir)
-“40 ile 50” ve “50 ile 60” gibi gruplar 50 ucunu paylaşır. Tam 50 dakikalık bir bekleme süresinin hangi gruba gireceğini söyleyin ve her grup için aynı kuralı kullanın. Yoksa bazı değerler iki kez sayılır ya da hiç sayılmaz.
+“40-50” ve “50-60” gibi gruplar 50 ucunu paylaşır. Tam 50 dakikalık bir bekleme süresinin hangi gruba gireceğini söyleyin ve her grup için aynı kuralı kullanın. Yoksa bazı değerler iki kez sayılır ya da hiç sayılmaz.
 :::
 
 Nitel bir değişkenin değerlerinin bir sayı doğrusu üzerinde sırası yoktur. Dağılımını sütun grafiğiyle gösteririz. Bu grafikte sütunların sırasının ve genişliğinin bir anlamı yoktur. Nicel bir değişken histogramla gösterilir. Histogramın sütunları bir sayı doğrusu üzerinde durur ve birbirine değer. Sonraki kısım, her sütunun alanını anlamlı kılar.

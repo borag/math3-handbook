@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap dört kısımdan oluşuyor. Bölüm 1 ile 3 bir fonksiyon araç takımı oluşturdu. Bölüm 4 ile 7 eğriler çizdi. Bölüm 8 ile 10 analizin iki sorusunu sordu. Bölüm 11, verileri ve yasaları anlatmak için fonksiyonlar seçti. Bu kısım dört kısmı bir kez daha gezer ve bundan sonra gelenlerin bir haritasıyla biter.
+Bu kitap dört kısımdan oluşuyor. Bölüm 1-3 bir fonksiyon araç takımı oluşturdu. Bölüm 4-7 eğriler çizdi. Bölüm 8-10 analizin iki sorusunu sordu. Bölüm 11, verileri ve yasaları anlatmak için fonksiyonlar seçti. Bu kısım dört kısmı bir kez daha gezer ve bundan sonra gelenlerin bir haritasıyla biter.
 
 ## Fonksiyonlar
 
@@ -74,7 +74,7 @@ Aşağıdaki her görev kitabın bir kısmını kullanır. Bir görev zor gelirs
 Bu kitabın dört kısmı ve onu izleyen üç kitap. Fonksiyonlar, eğriler ve eğim ile alan soruları N1 Analiz kitabına çıkar. Modeller, doğruları en küçük kareler yöntemiyle uyduran A1 Doğrusal Cebir kitabına ve F1 İspatlar kitabına çıkar.
 :::
 
-*N1 Analiz*, Bölüm 8 ile 10'u kesin hâle getirir: eğim türev, alan ise integral olur. Doğrusal yaklaşım Taylor serisine dönüşür. İkiye bölme yöntemine, teğet doğruyu eksene kadar izleyen Newton yöntemi eklenir. *A1 Doğrusal Cebir*, vektörleri ve sistemleri çok bilinmeyenli hâle getirir ve verilerden geçen en iyi doğruyu en küçük kareler yöntemiyle bulur. *F1 İspatlar*, “her tolerans için bir nokta vardır” cümlesindeki iki niceleyici gibi, ispat dilini kesin hâle getirir.
+*N1 Analiz*, Bölüm 8-10'u kesin hâle getirir: eğim türev, alan ise integral olur. Doğrusal yaklaşım Taylor serisine dönüşür. İkiye bölme yöntemine, teğet doğruyu eksene kadar izleyen Newton yöntemi eklenir. *A1 Doğrusal Cebir*, vektörleri ve sistemleri çok bilinmeyenli hâle getirir ve verilerden geçen en iyi doğruyu en küçük kareler yöntemiyle bulur. *F1 İspatlar*, “her tolerans için bir nokta vardır” cümlesindeki iki niceleyici gibi, ispat dilini kesin hâle getirir.
 
 ::: check chk:rfc-review
 1. $x^2 + y^2 = 4$ çemberini parametrik bir eğri olarak ve merkezi kutupta olan bir kutupsal eğri olarak yazın.

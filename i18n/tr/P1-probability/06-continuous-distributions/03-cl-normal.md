@@ -17,7 +17,7 @@ Bunu $X \sim \mathcal{N}(\mu, \sigma^2)$ diye yazarız. $\mathcal{N}(0, 1)$ dağ
 $$ \varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2} . $$
 :::
 
-Normal dağılıma Gauss dağılımı da denir. $Z$ harfi çoğu kez standart normal bir değişkenin yerine geçer. Kalkülüs dersinde $\varphi$, has olmayan bir integralin örneği olarak karşımıza çıkmıştı (@ex:tech-normal-density).
+Normal dağılıma Gauss dağılımı da denir. $Z$ harfi çoğu kez standart normal bir değişkenin yerine geçer. Analiz dersinde $\varphi$, has olmayan bir integralin örneği olarak karşımıza çıkmıştı (@ex:tech-normal-density).
 
 ::: theorem thm:normal-density-integrates (Normal yoğunluğun integrali 1'dir)
 Her $\mu \in \mathbb{R}$ ve $\sigma > 0$ için, @eq:cl-normal-density içindeki $f$ fonksiyonu $\int_{-\infty}^{\infty} f(x) \, dx = 1$ eşitliğini sağlar.

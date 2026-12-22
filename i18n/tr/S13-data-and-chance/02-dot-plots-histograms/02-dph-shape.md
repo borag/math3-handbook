@@ -40,7 +40,7 @@ Adım 2. Tepe: 2 kitap, 7 öğrenci.
 
 Adım 3. Kuyruk: sütunlar sağa doğru yavaşça alçalır, 2'deki 7 noktadan 6'daki 1 noktaya iner. Solda yalnızca iki sütun var, 0 ve 1'de.
 
-Adım 4. Biçim: veri sağa çarpıktır. Boşluk yoktur. Öğrencilerin çoğu 1 ile 3 kitap okumuş, birkaçı çok daha fazla okumuştur.
+Adım 4. Biçim: veri sağa çarpıktır. Boşluk yoktur. Öğrencilerin çoğu 1-3 kitap okumuş, birkaçı çok daha fazla okumuştur.
 :::
 
 Zamanla ya da parayla ilgili verilerin çoğu sağa çarpıktır. Bekleme süreleri, ev fiyatları ve bir sınıfın okuma dakikaları bu türdendir. Hiçbir şey 0'dan küçük olamaz ama birkaç değer diğerlerinin çok üstünde olabilir. Boylar ve büyük bir sınavın notları çoğunlukla yaklaşık simetriktir.

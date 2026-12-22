@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1 ile 3'teki grafikler köşesiz ve kopuksuz, düzgün eğrilerdir. Günlük hayattaki birçok kural başka türden grafikler verir. Sayı doğrusunda $x$ noktasının 3 noktasına uzaklığı $|x - 3|$'tür. Grafiğinin $x = 3$ noktasında keskin bir köşesi vardır. @ex:dom-fare içindeki taksi ücreti sıçramalarla artar: başlanan her kilometre ücrete 2 ekler. @fig:abs-opening iki grafiği de gösteriyor.
+Bölüm 1-3'teki grafikler köşesiz ve kopuksuz, düzgün eğrilerdir. Günlük hayattaki birçok kural başka türden grafikler verir. Sayı doğrusunda $x$ noktasının 3 noktasına uzaklığı $|x - 3|$'tür. Grafiğinin $x = 3$ noktasında keskin bir köşesi vardır. @ex:dom-fare içindeki taksi ücreti sıçramalarla artar: başlanan her kilometre ücrete 2 ekler. @fig:abs-opening iki grafiği de gösteriyor.
 
 ::: figure fig:abs-opening {fig=s17-abs-opening width=1}
 (a) $x$'in 3'e uzaklığı $y = |x - 3|$; $(3, 0)$ noktasında bir köşe vardır. (b) $d$ km'lik bir yolculuğun taksi ücreti; her tam kilometrede bir sıçrama vardır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 1 ile 3 iki durumu kapsar: $X$ kesiklidir ya da $(X, Y)$ çiftinin bir ortak yoğunluğu vardır. Birçok çift bu iki durumun hiçbirine girmez. Kısım 2'deki karşı örnekte $X$, $(0, 1)$ üzerinde düzgündür ve $Y = X$ olur; bu çiftin ortak yoğunluğu yoktur. Ya da $U$, $(0, 1)$ üzerinde düzgün olsun ve bir bekleme süresi $W = \max(U, \frac12)$ olsun: $W$, $\frac12$ değerini $\frac12$ olasılıkla alır ve $\frac12$'nin üstünde bir yoğunluğa sahiptir, bu yüzden ne kesiklidir ne de sürekli. Böyle durumlarda da $\mathbb{E}[Y \mid X]$ istiyoruz ve bunun Kısım 3 ile 5'in kurallarını korumasını istiyoruz.
+Kısım 1-3 iki durumu kapsar: $X$ kesiklidir ya da $(X, Y)$ çiftinin bir ortak yoğunluğu vardır. Birçok çift bu iki durumun hiçbirine girmez. Kısım 2'deki karşı örnekte $X$, $(0, 1)$ üzerinde düzgündür ve $Y = X$ olur; bu çiftin ortak yoğunluğu yoktur. Ya da $U$, $(0, 1)$ üzerinde düzgün olsun ve bir bekleme süresi $W = \max(U, \frac12)$ olsun: $W$, $\frac12$ değerini $\frac12$ olasılıkla alır ve $\frac12$'nin üstünde bir yoğunluğa sahiptir, bu yüzden ne kesiklidir ne de sürekli. Böyle durumlarda da $\mathbb{E}[Y \mid X]$ istiyoruz ve bunun Kısım 3-5'in kurallarını korumasını istiyoruz.
 
 Yol gösteren, kule kuralıdır. @thm:tower-rule içinde $h = \mathbf{1}_B$ alın; bu, bir Borel kümesi $B$'nin gösterge fonksiyonudur. O zaman $h(X) = \mathbf{1}_{\{X \in B\}}$ olur ve teorem şunu söyler:
 $$ \mathbb{E}\big[Y \, \mathbf{1}_{\{X \in B\}}\big] = \mathbb{E}\big[g(X) \, \mathbf{1}_{\{X \in B\}}\big] \quad \text{her Borel kümesi için: } B . $$

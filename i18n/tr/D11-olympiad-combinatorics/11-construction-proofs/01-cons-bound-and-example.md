@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Belirli bir özelliğe sahip en büyük sayıyı soran bir problemin iki yarısı vardır. Cevabın $N$ olduğunu varsayalım. Sınır, hiçbir nesnenin $N$'den çok olamayacağını gösterir. Örnek, tam olarak $N$ tane olan bir nesnedir. Örneği olmayan bir sınır fazla cömert olabilir, sınırı olmayan bir örnek ise fazla küçük olabilir.
+Belirli bir özelliğe sahip en büyük sayıyı soran bir problemin iki yarısı vardır. Cevabın $N$ olduğunu varsayalım. Sınır, hiçbir nesnede $N$'den fazlasının bulunamayacağını gösterir. Örnek, tam olarak $N$ tane olan bir nesnedir. Örneği olmayan bir sınır fazla cömert olabilir, sınırı olmayan bir örnek ise fazla küçük olabilir.
 
 ## Satranç tahtasında şahlar
 

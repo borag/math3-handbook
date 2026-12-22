@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15 ile 17 yaşındaki öğrenciler içindir. S16 ve S17'nin devamıdır. Öğrenciler benzer üçgenler hakkındaki önermeleri ispatlayabilir, Pisagor bağıntısını kullanabilir, bir fonksiyonun grafiğini öteleyebilir, uzatabilir ve ters çevirebilir. Henüz bir açıyla bir fonksiyonun girdisi olarak karşılaşmamışlardır.
+Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15-17 yaşındaki öğrenciler içindir. S16 ve S17'nin devamıdır. Öğrenciler benzer üçgenler hakkındaki önermeleri ispatlayabilir, Pisagor bağıntısını kullanabilir, bir fonksiyonun grafiğini öteleyebilir, uzatabilir ve ters çevirebilir. Henüz bir açıyla bir fonksiyonun girdisi olarak karşılaşmamışlardır.
 
 ## Kitap ne öğretiyor
 
-Kitap dik üçgenle başlar ve bütün gerçek sayılar üzerinde tanımlı fonksiyonlarla biter. Bölüm 1 ve 2 bir dar açının sinüsünü, kosinüsünü ve tanjantını kenarların oranı olarak tanımlar ve bu oranların yalnızca açıya bağlı olduğunu ispatlar. Bölüm 3 ve 4 bunları yükseklikleri ve uzaklıkları ölçmek için kullanır ve sinüs teoremi ile kosinüs teoremi yardımıyla her üçgeni çözer. Bölüm 5 ile 7 tanımları birim çember ile bütün açılara genişletir, radyanı tanıtır ve dalga grafiklerini çizer. Bölüm 8 ile 10 özdeşlikleri ispatlar; bunların merkezinde toplam formülleri vardır. Bölüm 11 ve 12 fonksiyonları tersine çalıştırır ve denklemleri çözer.
+Kitap dik üçgenle başlar ve bütün gerçek sayılar üzerinde tanımlı fonksiyonlarla biter. Bölüm 1 ve 2 bir dar açının sinüsünü, kosinüsünü ve tanjantını kenarların oranı olarak tanımlar ve bu oranların yalnızca açıya bağlı olduğunu ispatlar. Bölüm 3 ve 4 bunları yükseklikleri ve uzaklıkları ölçmek için kullanır ve sinüs teoremi ile kosinüs teoremi yardımıyla her üçgeni çözer. Bölüm 5-7 tanımları birim çember ile bütün açılara genişletir, radyanı tanıtır ve dalga grafiklerini çizer. Bölüm 8-10 özdeşlikleri ispatlar; bunların merkezinde toplam formülleri vardır. Bölüm 11 ve 12 fonksiyonları tersine çalıştırır ve denklemleri çözer.
 
 Kitabın sonunda öğrenci, her üçgeni, onu belirleyen üç elemanından çözebilir. Öğrenci ayrıca sinüs ve kosinüs için toplam formüllerini ispatlayabilir ve temel trigonometrik denklemlerin bütün çözümlerini bulabilir.
 

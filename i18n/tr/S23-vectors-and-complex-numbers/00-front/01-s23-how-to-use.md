@@ -45,9 +45,9 @@ Sayıları kontrol etmek, Bölüm 10'daki birim kökleri ve düzgün çokgenleri
 
 ## Kitabın iki yarısı
 
-Bölüm 1 ile 5 vektörlerle ilgilidir. Bölüm 1 okları toplar, Bölüm 2 onlara koordinat verir, Bölüm 3 iç çarpımı ve açıyı verir. Bölüm 4 doğruları vektör biçiminde yazar, Bölüm 5 vektörleri uzaya taşır. Bölüm 6 ile 11 karmaşık sayılarla ilgilidir. Bölüm 6, $i^2 = -1$ olan $i$ sayısını getirir, Bölüm 7 karmaşık düzlemi, Bölüm 8 kutupsal biçimi. Bölüm 9 De Moivre formülünü, Bölüm 10 birim kökleri, Bölüm 11 cebirin temel teoremini verir.
+Bölüm 1-5 vektörlerle ilgilidir. Bölüm 1 okları toplar, Bölüm 2 onlara koordinat verir, Bölüm 3 iç çarpımı ve açıyı verir. Bölüm 4 doğruları vektör biçiminde yazar, Bölüm 5 vektörleri uzaya taşır. Bölüm 6-11 karmaşık sayılarla ilgilidir. Bölüm 6, $i^2 = -1$ olan $i$ sayısını getirir, Bölüm 7 karmaşık düzlemi, Bölüm 8 kutupsal biçimi. Bölüm 9 De Moivre formülünü, Bölüm 10 birim kökleri, Bölüm 11 cebirin temel teoremini verir.
 
-Bölüm 6, Bölüm 1 ile 5'teki vektörleri kullanmaz. Bu yüzden iki yarıyı istediğiniz sırayla okuyabilirsiniz. Bölüm 7 iki yarıyı birleştirir: orada karmaşık sayılar düzlemin noktaları olur ve toplamları vektörlerin toplamı olur.
+Bölüm 6, Bölüm 1-5'teki vektörleri kullanmaz. Bu yüzden iki yarıyı istediğiniz sırayla okuyabilirsiniz. Bölüm 7 iki yarıyı birleştirir: orada karmaşık sayılar düzlemin noktaları olur ve toplamları vektörlerin toplamı olur.
 
 ## Kitabın sonunda
 

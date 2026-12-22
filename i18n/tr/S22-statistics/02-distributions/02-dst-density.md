@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mayıs ile Eylül 1973 arasında New York'taki bir istasyon, her öğleden sonra havadaki ozonu milyarda bir (ppb) birimiyle ölçtü. 116 güne ait ölçümlerimiz var [@chambers1983]. Ölçümlerin çoğu düşüktür ama birkaçı çok daha yüksektir. Bu yüzden veriyi, yoğun olduğu yerde dar gruplara, seyrek olduğu yerde geniş gruplara ayırmak doğaldır. Tabloda 0 ile 20, 20 ile 40, 40 ile 60, 60 ile 100 ve 100 ile 170 grupları kullanılıyor.
+Mayıs ile Eylül 1973 arasında New York'taki bir istasyon, her öğleden sonra havadaki ozonu milyarda bir (ppb) birimiyle ölçtü. 116 güne ait ölçümlerimiz var [@chambers1983]. Ölçümlerin çoğu düşüktür ama birkaçı çok daha yüksektir. Bu yüzden veriyi, yoğun olduğu yerde dar gruplara, seyrek olduğu yerde geniş gruplara ayırmak doğaldır. Tabloda 0-20, 20-40, 40-60, 60-100 ve 100-170 grupları kullanılıyor.
 
-| Ozon (ppb) | 0 ile 20 | 20 ile 40 | 40 ile 60 | 60 ile 100 | 100 ile 170 |
+| Ozon (ppb) | 0-20 | 20-40 | 40-60 | 60-100 | 100-170 |
 | --- | --- | --- | --- | --- | --- |
 | Sıklık | 33 | 37 | 15 | 24 | 7 |
 | Yüzde | 28.4 | 31.9 | 12.9 | 20.7 | 6.0 |

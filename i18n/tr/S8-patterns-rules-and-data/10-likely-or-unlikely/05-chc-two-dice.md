@@ -32,7 +32,7 @@ Ben, zarların düşme yollarını değil, toplamları saydı. 11 toplam eş ola
 
 ## Oyun: Toplamların yarışı
 
-2 ile 4 oyuncu için; iki zar, 11 sayma pulu ve 2'den 12'ye kadar toplamlar için her biri 5 adım uzunluğunda 11 kulvarlı bir tahta gerekir. Tahta @fig:chc-race içindeki gibidir.
+2-4 oyuncu için; iki zar, 11 sayma pulu ve 2'den 12'ye kadar toplamlar için her biri 5 adım uzunluğunda 11 kulvarlı bir tahta gerekir. Tahta @fig:chc-race içindeki gibidir.
 
 1. Her oyuncu 2'den 12'ye kadar numaralı atlardan bazılarını seçer. Her oyuncunun at sayısı eşit olmalıdır. Diğer atları kenara koyun.
 2. Sırayla iki zarı atın. Gelen toplamın atı, sahibi hangi oyuncu olursa olsun, bir adım ilerler.

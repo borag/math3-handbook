@@ -50,7 +50,7 @@ Bir ankette rastgele seçilen $n$ kişiye bir planı destekleyip desteklemedikle
 
 Her yanıt, başarı olasılığı $p$ olan bir Bernoulli denemesidir. $p$'yi bilmiyoruz ama her $p$ için $p(1-p) \le \frac14$ olur. $\varepsilon = 0.03$ ve $\delta = 0.05$ ile sınır şunu ister:
 $$ n \ge \frac{1}{4 \cdot 0.03^2 \cdot 0.05} = 5555.6 , $$
-yani 5556 kişi yeterlidir. Gerçek anketler yaklaşık 1000 ile 2000 kişiye sorar. Chebyshev eşitsizliği zayıftır; @sec:lln-exponential-bounds ve Bölüm 11 aynı garanti için daha iyi örneklem büyüklükleri verir.
+yani 5556 kişi yeterlidir. Gerçek anketler yaklaşık 1000-2000 kişiye sorar. Chebyshev eşitsizliği zayıftır; @sec:lln-exponential-bounds ve Bölüm 11 aynı garanti için daha iyi örneklem büyüklükleri verir.
 :::
 
 ::: example ex:lln-dice (600 zarın ortalaması)

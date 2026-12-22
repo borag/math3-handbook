@@ -14,7 +14,7 @@ Bu bölümün kullandığı $\varepsilon$ ve $\delta$ ile yazılan biçim, Karl 
 
 Rasyonel sayılarda 1, irrasyonel sayılarda 0 olan fonksiyon Lejeune Dirichlet'nin adını taşır. Dirichlet bu fonksiyonu Fourier serileri üzerine çalışmasında, integrali olmayan bir fonksiyon örneği olarak verdi. Dirichlet ayrıca 1837'de fonksiyonun modern tanımını, her $x$ için tek bir $y$ değeri veren bir kural olarak önerdi [@oconnor2000l]. Onun örneği, bu anlamdaki bir fonksiyonun bir formülden ne kadar uzak olabileceğini gösterir.
 
-@sec:cont-gallery içindeki $T$ fonksiyonu, onu 1875'te tanımlayan Carl Johannes Thomae'nin (1840 ile 1921) adını taşır [@oconnor2006t]. Vito Volterra, Pisa'da öğrenciyken 1881'de noktasal süreksiz fonksiyonlar üzerine bir makale yayımladı [@oconnor2013v]. Makale @exr:cont-thomae-volterra sonucunu içerir: sürekli olduğu noktalar tam olarak rasyonel sayılar olan bir fonksiyon yoktur. Modern terimlerle bir anlatım [@abbott2015, Kısım 4.6] içinde vardır.
+@sec:cont-gallery içindeki $T$ fonksiyonu, onu 1875'te tanımlayan Carl Johannes Thomae'nin (1840-1921) adını taşır [@oconnor2006t]. Vito Volterra, Pisa'da öğrenciyken 1881'de noktasal süreksiz fonksiyonlar üzerine bir makale yayımladı [@oconnor2013v]. Makale @exr:cont-thomae-volterra sonucunu içerir: sürekli olduğu noktalar tam olarak rasyonel sayılar olan bir fonksiyon yoktur. Modern terimlerle bir anlatım [@abbott2015, Kısım 4.6] içinde vardır.
 
 ## Buradan nereye
 

@@ -23,7 +23,7 @@ $i$. satırın dairelerini soldan başlayarak 1'den $i$'ye kadar numaralandırı
 *Örnek.* Her $i$ satır numarası, $0 \le s < 2^t$ olmak üzere tek bir $i = 2^t + s$ biçiminde yazılır. $2^t + s$ satırının kırmızı dairesini $2s + 1$ yerine koyun. Bu yer vardır, çünkü $2s + 1 \le s + 2^t$. $2^t$ ile $2^{t+1} - 1$ arasındaki satırlar bir grup oluşturur ve bir grubun kırmızı daireleri, @fig:cons-japanese içinde solda görüldüğü gibi, her satırda iki yer düşen bir doğru üzerinde durur.
 
 ::: figure fig:cons-japanese {fig=d11-cons-japanese}
-Solda: $n = 7$ için örnek. $2^t + s$ satırının kırmızı dairesi (dolu nokta) $2s + 1$ yerindedir. Kesikli doğrular satırları 1, sonra 2 ile 3, sonra 4 ile 7 gruplarına böler. En iyi bir yol (kalın) her grupta bir kırmızı daireye rastlar, toplam 3. Sağda: aynı üçgen, her dairede $f$ sayısıyla: üstten o daireye giden bir yol üzerindeki en çok kırmızı daire sayısı.
+Solda: $n = 7$ için örnek. $2^t + s$ satırının kırmızı dairesi (dolu nokta) $2s + 1$ yerindedir. Kesikli doğrular satırları 1, sonra 2-3, sonra 4-7 gruplarına böler. En iyi bir yol (kalın) her grupta bir kırmızı daireye rastlar, toplam 3. Sağda: aynı üçgen, her dairede $f$ sayısıyla: üstten o daireye giden bir yol üzerindeki en çok kırmızı daire sayısı.
 :::
 
 ::: lemma lem:cons-japanese-group (Grup başına bir kırmızı daire)

@@ -14,7 +14,7 @@ reviewed_by: ""
 - Onluk taban bloklarındaki bir çubuk 10 cm uzunluğundadır. Karış uzunluğunuz yaklaşık 10 ile 15 cm arasındadır.
 - Bir metre çubuğu 1 m uzunluğundadır. Bir yetişkinin büyük bir adımı yaklaşık 1 m'dir.
 
-Örneğin bir kitap yaklaşık iki karış uzunluğundadır. Yani yaklaşık 20 ile 30 cm uzunluğundadır. Bir sınıftaki tahta birkaç büyük adım uzunluğundadır, yani birkaç metre uzunluğundadır.
+Örneğin bir kitap yaklaşık iki karış uzunluğundadır. Yani yaklaşık 20 ile 30 cm arası uzunluktadır. Bir sınıftaki tahta birkaç büyük adım uzunluğundadır, yani birkaç metre uzunluğundadır.
 
 ::: proposition prop:len-guess-units (Bir metreden kısa ya da uzun)
 Bir metre çubuğundan daha kısa olan bir şey 100 cm'den azdır. Bir metre çubuğundan daha uzun olan bir şey 100 cm'den fazladır. Birkaç metre uzunluğunda olan bir şey birkaç yüz santimetre uzunluğundadır.

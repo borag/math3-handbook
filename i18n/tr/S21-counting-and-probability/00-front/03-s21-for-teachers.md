@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun on birinci ve on ikinci yıllarındaki, yaklaşık 16 ile 18 yaşındaki öğrenciler içindir. S20'nin devamıdır. Öğrenciler kesirlerle ve yüzdelerle çalışabilir, polinomları açıp çarpanlarına ayırabilir, sonlu bir toplamı toplam sembolüyle toplayabilir ve bir ifadeyi tümevarımla ispatlayabilir. S13'ten, eş olasılıklı az sayıda çıktısı olan olasılığı, iki aşamalı ağaç şemalarını ve tabloları, bir oyunun beklenen değerini bilirler.
+Bu kitap, okulun on birinci ve on ikinci yıllarındaki, yaklaşık 16-18 yaşındaki öğrenciler içindir. S20'nin devamıdır. Öğrenciler kesirlerle ve yüzdelerle çalışabilir, polinomları açıp çarpanlarına ayırabilir, sonlu bir toplamı toplam sembolüyle toplayabilir ve bir ifadeyi tümevarımla ispatlayabilir. S13'ten, eş olasılıklı az sayıda çıktısı olan olasılığı, iki aşamalı ağaç şemalarını ve tabloları, bir oyunun beklenen değerini bilirler.
 
 ## Kitap ne öğretiyor
 

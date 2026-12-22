@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın P1 Olasılık ve N6 Ölçü kitaplarından kullandığı becerileri kontrol eder. 15 soru içerir. Soruları kalemle çözün, bilgisayar kullanmayın. Çoğu kişi için yaklaşık 45 dakika yeter. Cevaplar kitabın sonunda, @sec:p3-answers kısmındadır ve her cevap, becerinin öğretildiği kısmı belirtir.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu yanlış yaptıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın belirttiği kısmı okuyun. Soru 1 ile 9, Bölüm 1'den itibaren gerekir. Soru 10, Bölüm 1 ve 3 için gerekir. Soru 11 ve 12, Bölüm 2, 3 ve 4 için gerekir. Soru 13 ve 14, Bölüm 2 ve 9 için gerekir. Soru 15, Bölüm 8, 9 ve 11 için gerekir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu yanlış yaptıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın belirttiği kısmı okuyun. Soru 1-9, Bölüm 1'den itibaren gerekir. Soru 10, Bölüm 1 ve 3 için gerekir. Soru 11 ve 12, Bölüm 2, 3 ve 4 için gerekir. Soru 13 ve 14, Bölüm 2 ve 9 için gerekir. Soru 15, Bölüm 8, 9 ve 11 için gerekir.
 
 ## Olaylar ve dağılımlar
 

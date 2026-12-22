@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın önceki kitaplardan kullandığı becerileri denetler. 15 soru içerir. Kurşun kalemle ve hesap makinesi kullanmadan çözün. Çoğu kişi için yaklaşık 20 dakika yeterlidir. Cevaplar kitabın sonunda, @sec:s23-answers içindedir ve her cevap, beceriyi öğreten önceki kitabın bölümünü belirtir.
 
-13 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitapta o beceriye ihtiyaç duyan bölüme gelmeden önce cevabın belirttiği bölümü okuyun. 1 ile 4 arasındaki sorular Bölüm 1 ile 5 için gereklidir. 5 ile 9 arasındaki sorular Bölüm 6 ve 11 için gereklidir. 10 ile 15 arasındaki sorular Bölüm 3 ve Bölüm 8 ile 10 için gereklidir.
+13 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitapta o beceriye ihtiyaç duyan bölüme gelmeden önce cevabın belirttiği bölümü okuyun. 1 ile 4 arasındaki sorular Bölüm 1-5 için gereklidir. 5 ile 9 arasındaki sorular Bölüm 6 ve 11 için gereklidir. 10 ile 15 arasındaki sorular Bölüm 3 ve Bölüm 8-10 için gereklidir.
 
 ## Koordinatlar ve şekiller
 

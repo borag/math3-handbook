@@ -44,7 +44,7 @@ Her soruyu sınıfınızdaki öğrenciler hakkında bir istatistiksel soruya dö
 :::
 
 ::: exercise exr:ask-options {level=1}
-Bir anket şunu soruyor: “Kaç yaşındasınız?” Seçenekler: “10'dan küçük”, “10 ile 20”, “20 ile 40” ve “40 ile 60”. Seçeneklerde iki sorun bulun ve daha iyi seçenekler yazın.
+Bir anket şunu soruyor: “Kaç yaşındasınız?” Seçenekler: “10'dan küçük”, “10-20”, “20-40” ve “40-60”. Seçeneklerde iki sorun bulun ve daha iyi seçenekler yazın.
 :::
 
 ::: exercise exr:ask-two-shops {level=2}

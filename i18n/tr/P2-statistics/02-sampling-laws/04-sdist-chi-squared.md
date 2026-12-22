@@ -78,7 +78,7 @@ burada $P$, düzenlileştirilmiş eksik gama fonksiyonudur:
 $$ P(a, x) = \frac{1}{\Gamma(a)} \int_0^x t^{a - 1} e^{-t} \, dt , \qquad Q(a, x) = 1 - P(a, x) , \qquad a > 0 , \ x \ge 0 . $$ {#eq:sdist-incomplete-gamma}
 Kısmi integrasyon $\int_0^x t^{a-1}e^{-t} \, dt = \frac{x^a e^{-x}}{a} + \frac1a \int_0^x t^a e^{-t} \, dt$ eşitliğini verir. Bunu son integrale tekrar tekrar uygulayın ve $\Gamma(a)$'ya bölün:
 $$ P(a, x) = \frac{x^a e^{-x}}{\Gamma(a + 1)} \sum_{n=0}^\infty \frac{x^n}{(a + 1)(a + 2) \cdots (a + n)} . $$ {#eq:sdist-gamma-series}
-İki terimin oranı $\frac{x}{a + n}$'dir; bu yüzden seri her $x$ için yakınsar. $x < a + 1$ için 20 ile 40 terim, float64 duyarlığının tamamını verir. Büyük bir $x$ için $P$ 1'e yakındır ve $Q = 1 - P$ bağıl duyarlığını kaybeder. Orada Legendre'ın sürekli kesiri [@olver2026, §8.9] $Q$'yu doğrudan verir:
+İki terimin oranı $\frac{x}{a + n}$'dir; bu yüzden seri her $x$ için yakınsar. $x < a + 1$ için 20-40 terim, float64 duyarlığının tamamını verir. Büyük bir $x$ için $P$ 1'e yakındır ve $Q = 1 - P$ bağıl duyarlığını kaybeder. Orada Legendre'ın sürekli kesiri [@olver2026, §8.9] $Q$'yu doğrudan verir:
 $$ Q(a, x) = \frac{x^a e^{-x}}{\Gamma(a)} \cdot \cfrac{1}{x + 1 - a - \cfrac{1 \cdot (1 - a)}{x + 3 - a - \cfrac{2 \cdot (2 - a)}{x + 5 - a - \cdots}}} . $$ {#eq:sdist-gamma-fraction}
 Bu kesir $x > a + 1$ için hızlı yakınsar. Onu, Lentz'in değiştirilmiş yöntemiyle [@press2007, §5.2] yukarıdan aşağıya hesaplarız. Yöntem, yakınsayanların ardışık paylarının ve paydalarının $C_n$ ve $D_n$ oranlarını tutar; bu yüzden büyük sayılara ihtiyaç duymaz ve yakınsayan değişmeyince durur.
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Yunanlılar, bir karenin kenarı ile köşegeninin ortak bir ölçüsü olmadığını buldu. Bizim sözlerimizle: $\sqrt2$ bir kesir değildir. Bu buluş, MÖ beşinci yüzyılda Pisagor okuluna kadar uzanır. Aristoteles (MÖ 384 ile 322) köşegenin kenarla ortak bir ölçüsü olmadığını gösteren bir ispattan söz eder, çünkü “tek sayılar çift sayılara eşit olurdu”. Bu, @thm:no-rational-square-two ile verilen tek-çift ispatıdır. Heath hikâyeyi anlatır ve kaynakları verir [@heath1921v1].
+Yunanlılar, bir karenin kenarı ile köşegeninin ortak bir ölçüsü olmadığını buldu. Bizim sözlerimizle: $\sqrt2$ bir kesir değildir. Bu buluş, MÖ beşinci yüzyılda Pisagor okuluna kadar uzanır. Aristoteles (MÖ 384-322) köşegenin kenarla ortak bir ölçüsü olmadığını gösteren bir ispattan söz eder, çünkü “tek sayılar çift sayılara eşit olurdu”. Bu, @thm:no-rational-square-two ile verilen tek-çift ispatıdır. Heath hikâyeyi anlatır ve kaynakları verir [@heath1921v1].
 
 Yunanlılar ayrıca modern anlamda ilk ispatları da verdi: Öklid'in Elemanlar kitabındaki (yaklaşık MÖ 300) gibi, tanımlardan ve aksiyomlardan gerekçelerle kurulan zincirler [@heath1921v1]. Aksiyom, teorem ve lemma sözcükleri Yunancadır ve bu bölümdeki ispat biçimlerinin hepsi Yunan matematiğinde vardır.
 

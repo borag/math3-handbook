@@ -32,7 +32,7 @@ S13'te (Veri ve Olabilirlik) bir listenin ortasını anlatmanın, tek bir büyü
 
 ## Oyun: Ortalama yakalama
 
-2 ile 4 oyuncu için, bir zar ve 1'den 10'a kadar sayı kartları (her sayıdan dört tane) gerekir.
+2-4 oyuncu için, bir zar ve 1'den 10'a kadar sayı kartları (her sayıdan dört tane) gerekir.
 
 1. Zarı atın. Üstteki sayı hedeftir.
 2. Her oyuncuya 5 kart dağıtın.

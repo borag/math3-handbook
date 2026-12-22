@@ -28,7 +28,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-Çarpım tablosunu ve bölme işlemlerini biliyorsunuz (S3, Bölüm 3 ile 6). $3 \times 4 = 12$ işleminde 3 ve 4 sayılarının 12'nin çarpanları olduğunu biliyorsunuz (S3, Bölüm 4). Satırları ve sütunları olan dizilimler yapabiliyorsunuz (S3, Bölüm 2) ve kalanlı bölme yapabiliyorsunuz (Bölüm 6). Yanınızda birkaç kare karo, düğme ya da madenî para bulundurun.
+Çarpım tablosunu ve bölme işlemlerini biliyorsunuz (S3, Bölüm 3-6). $3 \times 4 = 12$ işleminde 3 ve 4 sayılarının 12'nin çarpanları olduğunu biliyorsunuz (S3, Bölüm 4). Satırları ve sütunları olan dizilimler yapabiliyorsunuz (S3, Bölüm 2) ve kalanlı bölme yapabiliyorsunuz (Bölüm 6). Yanınızda birkaç kare karo, düğme ya da madenî para bulundurun.
 
 ::: note {for=parents}
 Bu bölüm tek bir olguyu iki yönden ele alır: $4 \times 6 = 24$ işleminde 4 ve 6 sayıları 24'ün çarpanlarıdır, 24 ise 4'ün ve 6'nın katıdır. Çocuklar bu iki sözcüğü sık sık karıştırır. Şöyle söylemek yardımcı olur: 6'nın katları, 6'şar sayarken 6'nın “yaptığı” sayılardır ve sonsuza kadar sürer. 24'ün çarpanları ise 24'ü “yapan” sayılardır ve bunlar yalnızca birkaç tanedir. Bölüm, hiçbir çarpan atlanmasın diye bütün çarpanları karo dikdörtgenleriyle ve çiftler hâlinde bulur. Evde çocuğa 12 ya da 36 nesneyi kaç farklı biçimde eşit sıralara koyabileceğini sorun.

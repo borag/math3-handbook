@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Büzülme ilkesi, düzgün bir $L < 1$ çarpanı ister. @ex:cmap-no-fixed-point ise $d(f(x), f(y)) < d(x, y)$ gibi daha zayıf bir koşulun $\mathbb{R}$ üzerinde yetmediğini gösterdi. Kompakt bir uzayda bu koşul yeter.
+Büzülme ilkesi, düzgün bir $L < 1$ çarpanı ister. @ex:cmap-no-fixed-point ise daha zayıf olan $d(f(x), f(y)) < d(x, y)$ koşulunun $\mathbb{R}$ üzerinde yetmediğini gösterdi. Kompakt bir uzayda bu koşul yeter.
 
 ::: proposition prop:cmap-edelstein (Edelstein teoremi)
 $X$ boş olmayan kompakt bir metrik uzay olsun ve $f \colon X \to X$ şu koşulu sağlasın:

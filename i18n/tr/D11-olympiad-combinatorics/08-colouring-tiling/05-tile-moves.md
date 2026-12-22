@@ -34,9 +34,9 @@ Kenarı 4 olan blok için bu on beş sıçramayı bir bilgisayar taraması buldu
 
 | Sıçramalar | 1. | 2. | 3. | 4. | 5. |
 | --- | --- | --- | --- | --- | --- |
-| 1 ile 5 | $(0, 1) \to (0, -1)$ | $(0, 2) \to (0, 4)$ | $(1, 1) \to (1, -1)$ | $(0, -1) \to (2, -1)$ | $(1, 2) \to (1, 4)$ |
-| 6 ile 10 | $(0, 4) \to (2, 4)$ | $(2, 0) \to (4, 0)$ | $(3, 2) \to (3, 0)$ | $(3, 3) \to (1, 3)$ | $(2, 1) \to (2, 3)$ |
-| 11 ile 15 | $(2, 4) \to (2, 2)$ | $(4, 0) \to (2, 0)$ | $(2, -1) \to (2, 1)$ | $(2, 1) \to (2, 3)$ | $(1, 3) \to (3, 3)$ |
+| 1-5 | $(0, 1) \to (0, -1)$ | $(0, 2) \to (0, 4)$ | $(1, 1) \to (1, -1)$ | $(0, -1) \to (2, -1)$ | $(1, 2) \to (1, 4)$ |
+| 6-10 | $(0, 4) \to (2, 4)$ | $(2, 0) \to (4, 0)$ | $(3, 2) \to (3, 0)$ | $(3, 3) \to (1, 3)$ | $(2, 1) \to (2, 3)$ |
+| 11-15 | $(2, 4) \to (2, 2)$ | $(4, 0) \to (2, 0)$ | $(2, -1) \to (2, 1)$ | $(2, 1) \to (2, 3)$ | $(1, 3) \to (3, 3)$ |
 
 ::: figure fig:tile-solitaire {fig=d11-tile-solitaire}
 IMO 1993 solitaire oyunu. Solda: her hücrenin $(x + y) \bmod 3$ rengiyle $6 \times 6$ boyutlu blok; her renkten 12 hücre var. Sağa doğru bir sıçrama, 0, 1 ve 2 renklerinde 11, 11 ve 13 taş bırakır ve üç paritenin hepsi değişir. Sağda: üç sıçrama, bir sütundaki üç taşı, başladığı yerde biten dördüncü bir taşın yardımıyla kaldırır.

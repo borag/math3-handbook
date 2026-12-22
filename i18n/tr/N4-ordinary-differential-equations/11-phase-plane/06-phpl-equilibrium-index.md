@@ -80,7 +80,7 @@ $\mathbf{x}$, $\Gamma$ üzerinde en küçük periyodu $T$ olan bir çözüm olsu
 $\mathbf{f}$ $C^2$ sınıfından olsun. $\Gamma$'nın içinde denge noktası olmasaydı, $k = 0$ ile @thm:phpl-index-sum teoremi $I_{\mathbf{f}}(\Gamma) = 0$ verirdi. Son iddia @thm:phpl-index-sum teoremidir.
 :::
 
-Demek ki kapalı bir yörünge, içiyle birlikte, denge noktası olmayan bir bölgede bulunamaz ve tek bir eyerden başka bir şeyi çevreleyemez. Halkanın deliği bir denge noktası içerdiği sürece, denge noktası olmayan bir halkada yine de bulunabilir.
+Demek ki kapalı bir yörünge, içiyle birlikte, denge noktası olmayan bir bölgede bulunamaz ve çevrelediği tek denge noktası bir eyer olamaz. Halkanın deliği bir denge noktası içerdiği sürece, denge noktası olmayan bir halkada yine de bulunabilir.
 
 ::: example ex:phpl-lv-index (Çevrimler birlikte var olma noktasını çevreler)
 @thm:phpl-lotka-volterra teoreminde çevrimler $\mathbf{p} = (c/d, a/b)$ noktasını çevreler. $\mathbf{p}$ noktasındaki Jacobi matrisi $\begin{pmatrix} 0 & -bc/d \\ ad/b & 0 \end{pmatrix}$'dir; determinantı $ac > 0$ olduğundan $I_{\mathbf{f}}(\mathbf{p}) = 1$ olur. Bu, @thm:phpl-orbit-encloses ile uyumludur.

@@ -39,7 +39,7 @@ reviewed_by: ""
 ::: answer chk:rfc-review
 1. $0 \le t \le 2\pi$ için $x = 2\cos t$, $y = 2\sin t$ ve kutupsal koordinatlarda $r = 2$.
 2. $\pi \cdot 5 \cdot 4 = 20\pi = 62.83$.
-3. Grafikler için Bölüm 1 ile 2, kosinüs düğmesi için Bölüm 8, ikiye bölme için bu bölüm.
+3. Grafikler için Bölüm 1-2, kosinüs düğmesi için Bölüm 8, ikiye bölme için bu bölüm.
 :::
 
 ## Alıştırmalar

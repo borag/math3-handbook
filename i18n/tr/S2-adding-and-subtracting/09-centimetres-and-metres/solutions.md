@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:len-guess
 1. Bir kaşık: cm. Bir bahçe: m. Bir kalem: cm. Bir tren: m.
 2. 2 cm, yaklaşık iki parmağın genişliğidir. Ben yanlış birimi kullandı. Bir kapı yaklaşık 2 m yüksekliğindedir.
-3. Yaklaşık 20 ile 30 cm.
+3. Yaklaşık 20 ile 30 cm arası.
 :::
 
 ::: answer chk:len-add

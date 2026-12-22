@@ -20,4 +20,4 @@ Hatasız dönüşümler, @lem:flp-two-sum içindeki gibi, telafili Horner algori
 
 ## Başka kitaplar
 
-N. Higham [@higham2002], Bölüm 1 ile 5 arası, eksiksiz ispatlar ve tarihçeyle bu bölümün başvuru kaynağıdır. M. Overton [@overton2001], IEEE 754'e kısa bir giriştir. J.-M. Muller ve yazar arkadaşları [@muller2018], kayan nokta aritmetiğinin el kitabını yazdı. L. Trefethen ve D. Bau [@trefethenbau1997, Ders 13 ile 15], kayan noktayı ve kararlılığı doğrusal cebir diliyle ele alır.
+N. Higham [@higham2002], Bölüm 1 ile 5 arası, eksiksiz ispatlar ve tarihçeyle bu bölümün başvuru kaynağıdır. M. Overton [@overton2001], IEEE 754'e kısa bir giriştir. J.-M. Muller ve yazar arkadaşları [@muller2018], kayan nokta aritmetiğinin el kitabını yazdı. L. Trefethen ve D. Bau [@trefethenbau1997, Ders 13-15], kayan noktayı ve kararlılığı doğrusal cebir diliyle ele alır.

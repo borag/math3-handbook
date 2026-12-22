@@ -26,7 +26,7 @@ Kütle yaklaşık $9.2 \times 10^{18} \cdot 25 \text{ mg} = 2.3 \times 10^{20} \
 
 İlk kareler $1, 2, 4, 8, 16$ tane tutar. Bunları bir tabloda satır satır toplayın:
 
-| kareler | 1 | 1 ile 2 | 1 ile 3 | 1 ile 4 | 1 ile 5 |
+| kareler | 1 | 1-2 | 1-3 | 1-4 | 1-5 |
 |---|---|---|---|---|---|
 | toplam tane | 1 | 3 | 7 | 15 | 31 |
 

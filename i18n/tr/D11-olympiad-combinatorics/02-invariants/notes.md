@@ -20,4 +20,4 @@ Bir değişmez hiç değişmez. Bir monovaryant yalnızca tek yönde değişir v
 
 ## Başka kitaplar
 
-[@engel1998], değişmezlik ilkesi üzerine bir bölümle açılır ve Kısım 2 ile 4'tekilerin türünden çok daha fazla problem içerir. [@zeitz2017], değişmezleri monovaryantlar ve parite ile birlikte bu bölümün düzeyinde ele alır. [@slocum2006], on beş bulmacasının tarihidir ve 1880'e ait kutuların pek çok resmini içerir.
+[@engel1998], değişmezlik ilkesi üzerine bir bölümle açılır ve Kısım 2-4'tekilerin türünden çok daha fazla problem içerir. [@zeitz2017], değişmezleri monovaryantlar ve parite ile birlikte bu bölümün düzeyinde ele alır. [@slocum2006], on beş bulmacasının tarihidir ve 1880'e ait kutuların pek çok resmini içerir.

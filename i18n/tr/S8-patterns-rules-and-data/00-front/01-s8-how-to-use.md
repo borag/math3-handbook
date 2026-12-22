@@ -30,7 +30,7 @@ Bir kural, üç resim. (a) Kibrit çöplerinden yapılmış 1, 2 ve 3 karelik s�
 - Tablo her adımın sayılarını bir satıra koyar. Kuralı tabloda görebilir ve onu bir harfle yazabilirsiniz. Bölüm 3 ve 4 tablolar ve harfler hakkındadır.
 - Izgaradaki noktalar aynı sayıları bir kez daha gösterir. Burada noktalar bir doğru üzerinde durur. Bölüm 5 ve 6 noktalar ve ızgaralar hakkındadır.
 
-Bölüm 7, eksik bir sayıyı bulmak için kuralları kullanır. Bölüm 8 ile 10 veri ve olabilirlik hakkındadır. Bölüm 11'de kitaptaki her şeyi kullanan bulmacalar var.
+Bölüm 7, eksik bir sayıyı bulmak için kuralları kullanır. Bölüm 8-10 veri ve olabilirlik hakkındadır. Bölüm 11'de kitaptaki her şeyi kullanan bulmacalar var.
 
 ## Lan, Ben ve Kim ile tanışın
 

@@ -33,7 +33,7 @@ Fasulye bitkisinin çizgi grafiğinin üç adımı. (a) Haftalar yatay, ölçek 
 - Aksini gerektiren bir neden yoksa 0'dan başlar. @sec:lgraph-scale bir neden veriyor.
 - Eşit aralıklar eşit adımları gösterir.
 - En büyük değerin biraz ötesine kadar gider.
-- Yaklaşık 5 ile 20 adımı vardır, böylece kâğıda sığar ve noktalar birbirine çok yakın olmaz.
+- Ölçeğin yaklaşık 5 ile 20 arası adımı vardır, böylece kâğıda sığar ve noktalar birbirine çok yakın olmaz.
 
 ::: example ex:lgraph-choose-scale (Bir haftada yağmur)
 Kim bir hafta boyunca her gün yağmuru milimetre cinsinden ölçüyor. En büyük miktar 38 mm. 1 mm'lik bir adım için 38 çizgi gerekir ve bu çok fazladır. 10 mm'lik bir adım yalnızca 4 çizgi verir ve 38 mm'lik bir değeri yerleştirmek zordur. 5 mm'lik bir adım 0'dan 40'a kadar 8 çizgi verir. Bu iyi bir seçimdir.

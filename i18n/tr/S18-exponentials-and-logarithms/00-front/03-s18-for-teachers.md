@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15 ile 17 yaşındaki öğrenciler içindir. S17'nin devamıdır, bu yüzden öğrenciler fonksiyonları, grafiklerini ve ters fonksiyonlarını bilir. S15'ten doğal sayı ve negatif üsler için üs kurallarını ve karekökleri bilirler.
+Bu kitap, okulun onuncu ve on birinci yıllarındaki, yaklaşık 15-17 yaşındaki öğrenciler içindir. S17'nin devamıdır, bu yüzden öğrenciler fonksiyonları, grafiklerini ve ters fonksiyonlarını bilir. S15'ten doğal sayı ve negatif üsler için üs kurallarını ve karekökleri bilirler.
 
 ## Kitap ne öğretiyor
 
 Kitap, $x \mapsto b^x$ fonksiyonunu üç adımda kurar ve sonra onu tersine çalıştırır. Bölüm 1 doğal sayı üsleri ve sabit bir çarpanla büyümeyi kullanır. Bölüm 2 rasyonel üslere bir anlam verir: üs kuralları $2^{1/2} = \sqrt{2}$ olmasını zorunlu kılar. Bölüm 3 rasyonel üsler arasındaki boşlukları sıkıştırma yoluyla doldurur, böylece $2^{\sqrt{2}}$ tek bir değer alır. Bölüm 4 sonucu bir fonksiyon olarak çizer. Bölüm 5 ve 6 bunu bileşik faiz için kullanır. Faiz daha sık eklendikçe büyümenin yaklaştığı değer olarak $e$ sayısı ortaya çıkar.
 
-Logaritma, $x \mapsto b^x$ fonksiyonunun tersi olarak sonra gelir (Bölüm 7). Bölüm 8'deki logaritmanın her özelliği, tersine okunmuş bir üs kuralıdır ve ispatlar bunu söyler. Bölüm 9 ile 11 denklemleri çözer ve logaritmayı yarı ömürler, ikiye katlanma süreleri ve çarpılarak ilerleyen ölçekler için kullanır.
+Logaritma, $x \mapsto b^x$ fonksiyonunun tersi olarak sonra gelir (Bölüm 7). Bölüm 8'deki logaritmanın her özelliği, tersine okunmuş bir üs kuralıdır ve ispatlar bunu söyler. Bölüm 9-11 denklemleri çözer ve logaritmayı yarı ömürler, ikiye katlanma süreleri ve çarpılarak ilerleyen ölçekler için kullanır.
 
 ## Bu düzeyde ispatlar
 

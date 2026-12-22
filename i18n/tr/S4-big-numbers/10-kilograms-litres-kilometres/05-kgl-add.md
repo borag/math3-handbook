@@ -52,7 +52,7 @@ Bir gölün çevresindeki patika 5 km uzunluğundadır. Lan bunun 3 km 700 m'sin
 
 ## Oyun: Kilogramı tamamlama
 
-2 ile 4 oyuncu için bir oyun. On iki karta ihtiyacınız var. @fig:kgl-game içindeki gibi her karta bir kütle yazın.
+2-4 oyuncu için bir oyun. On iki karta ihtiyacınız var. @fig:kgl-game içindeki gibi her karta bir kütle yazın.
 
 ::: figure fig:kgl-game {fig=s4-kgl-game width=0.85}
 Oyunun on iki kartı, yüzü yukarı. Her kartın bir eşi vardır ve ikisi 1000 g eder.

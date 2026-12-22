@@ -88,7 +88,7 @@ Gauss, 1827 tarihli Disquisitiones adlı eserinin 20. maddesinde [@gauss1827], e
 
 1. @thm:gcv-area-ratio gereğince onun integral eğriliğinin $\iint K\,dA$ olduğunu gösterin.
 2. Onun teoremini @thm:lgb-angle-sum teoreminin terimleriyle ifade edin.
-3. Gauss, 26. ile 29. maddelerde küçük bir jeodezik üçgeni, kenarları aynı olan düzlem üçgenle karşılaştırır; @thm:lgb-legendre teoreminde olduğu gibi. $r$ yarıçaplı küre üzerinde, kenar uzunlukları yaklaşık $\ell$ olan bir üçgenin açı fazlalığının $\ell^2/r^2$ mertebesinde olduğunu gösterin. $6371$ km yarıçaplı bir küre üzerinde üç kenarı $100$ km olan bir üçgenin açı fazlalığını bulun.
+3. Gauss, 26. ile 29. maddeler arasında küçük bir jeodezik üçgeni, kenarları aynı olan düzlem üçgenle karşılaştırır; @thm:lgb-legendre teoreminde olduğu gibi. $r$ yarıçaplı küre üzerinde, kenar uzunlukları yaklaşık $\ell$ olan bir üçgenin açı fazlalığının $\ell^2/r^2$ mertebesinde olduğunu gösterin. $6371$ km yarıçaplı bir küre üzerinde üç kenarı $100$ km olan bir üçgenin açı fazlalığını bulun.
 :::
 
 ::: exercise exr:lgb-bonnet1848 {level=4 source=bonnet1848}

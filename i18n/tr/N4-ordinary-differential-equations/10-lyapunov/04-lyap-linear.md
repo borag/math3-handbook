@@ -61,7 +61,7 @@ Gerçek $\mathbf{a}$, $\mathbf{b}$ için $\mathbf{v} = \mathbf{a} + i\mathbf{b}$
 
 ## Yine doğrusallaştırma
 
-Lyapunov denklemi, Bölüm 9'un çekici denge noktalarına ilişkin teoreminin, açık bir Lyapunov fonksiyonuyla ikinci bir ispatını verir. [[operator-norm|operatör normunu]] $\lVert P \rVert$ ile gösteriyoruz.
+Lyapunov denklemi, Bölüm 9'un çekici denge noktalarına ilişkin teoreminin, açık bir Lyapunov fonksiyonuyla ikinci bir ispatını verir. [[operator-norm|Operatör normunu]] $\lVert P \rVert$ ile gösteriyoruz.
 
 ::: corollary cor:lyap-linearization (Doğrusallaştırmadan kuadratik bir Lyapunov fonksiyonu)
 $\mathbf{f}$, $W \subseteq \mathbb{R}^n$ açık kümesinde $C^1$ sınıfından olsun, $\mathbf{p} \in W$ bir denge noktası olsun ve $A = D\mathbf{f}(\mathbf{p})$'nin her özdeğerinin gerçek kısmı negatif olsun. $P$, $A^{\mathsf T} P + PA = -I$ denklemini sağlasın. O zaman $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$, $\mathbf{p}$ etrafındaki bir $B_\rho$ yuvarı üzerinde $\mathbf{f}$ için kesin bir Lyapunov fonksiyonudur ve $\mathbf{p}$ asimptotik kararlıdır.

@@ -9,7 +9,7 @@ reviewed_by: ""
 0.1 mm kalınlığında bir kâğıt alın ve ikiye katlayın. Şimdi 2 kat var. Bir kez daha katlayın, 4 kat olur. 3 katlamadan sonra $2 \times 2 \times 2 = 8$ kat, 5 katlamadan sonra 32 kat olur (@fig:exp-opening). Her katlama kalınlığı iki katına çıkarır ve üst yüzün alanını yarıya indirir. $2 \times 2 \times 2 \times 2 \times 2$ çarpımını $2^5$ diye yazarız, bu yüzden $n$ katlamadan sonra kâğıdın $2^n$ katı olur.
 
 ::: figure fig:exp-opening {fig=s15-exp-opening width=1}
-Defalarca yarıya katlanan bir kâğıt. (a) 0 ile 5 katlama sonrasındaki kat sayısı: her sütun kendinden öncekinin iki katı yüksekliktedir. (b) Katlanmış kâğıdın üst yüzü: her katlama onu yarıya indirir. 3 katlamadan sonra kâğıdın $\frac{1}{8}$ kadarıdır.
+Defalarca yarıya katlanan bir kâğıt. (a) 0-5 katlama sonrasındaki kat sayısı: her sütun kendinden öncekinin iki katı yüksekliktedir. (b) Katlanmış kâğıdın üst yüzü: her katlama onu yarıya indirir. 3 katlamadan sonra kâğıdın $\frac{1}{8}$ kadarıdır.
 :::
 
 Şimdi geriye gidin. Kâğıdı bir kez açın, kat sayısı yarıya iner: 8'den 4'e, sonra 2'ye, sonra 1'e. İlk katlamadan önce 1 kat vardır. O hâlde “$n$ katlamadan sonra $2^n$ kat” kuralı $n = 0$ için de geçerli olacaksa, $2^0$ sayısı 0 değil, 1 olmalıdır. Üst yüzün alanı öbür yönde benzer bir hikâye anlatır. 3 katlamadan sonra kâğıdın $\frac{1}{8}$ kadarıdır, bu yüzden $\frac{1}{8}$ değerini $2^{-3}$ diye yazmak doğaldır.

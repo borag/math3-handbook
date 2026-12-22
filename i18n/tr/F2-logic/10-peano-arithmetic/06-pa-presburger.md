@@ -12,7 +12,7 @@ reviewed_by: ""
 $\mathcal{L}_+ = \{0, S, +, <\}$ olsun. @def:pa-robinson içindeki Q1 ile Q5 arasındaki aksiyomlardan, Q8 aksiyomundan ve $\mathcal{L}_+$'nın bütün $\varphi$ formülleri için $\mathrm{I}_\varphi$ tümevarım aksiyomlarından oluşan $\mathsf{Pr}$ $\mathcal{L}_+$-cümleleri kümesine **Presburger aritmetiği** (Presburger arithmetic) denir.
 :::
 
-$\mathfrak{N}_+ = (\mathbb{N}, 0, S, +, <)$ yapısı $\mathsf{Pr}$'nin bir modelidir. @prop:pa-add-commutative içindeki madde 1 ile 3'ün ve @prop:pa-order içindeki madde 1 ile 4'ün ispatları yalnızca bu aksiyomları kullanır. Yani $\mathsf{Pr}$ bu yasaları ispatlar. Bunlarla birlikte, her standart $\bar{m}$ sayısına bölmeyi de ispatlar. Bunun için @prop:pa-division ispatında $y \cdot q$ yerine $q$'nun $m$ kopyasının toplamı alınır.
+$\mathfrak{N}_+ = (\mathbb{N}, 0, S, +, <)$ yapısı $\mathsf{Pr}$'nin bir modelidir. @prop:pa-add-commutative içindeki madde 1-3'ün ve @prop:pa-order içindeki madde 1-4'ün ispatları yalnızca bu aksiyomları kullanır. Yani $\mathsf{Pr}$ bu yasaları ispatlar. Bunlarla birlikte, her standart $\bar{m}$ sayısına bölmeyi de ispatlar. Bunun için @prop:pa-division ispatında $y \cdot q$ yerine $q$'nun $m$ kopyasının toplamı alınır.
 
 ::: theorem thm:pa-presburger-complete (Presburger teoremi, ispatsız)
 $\mathsf{Pr}$ tamdır, yani $\operatorname{Cn}(\mathsf{Pr}) = \operatorname{Th}(\mathfrak{N}_+)$. $\mathcal{L}_+$'nın her $\sigma$ cümlesi için $\mathfrak{N}_+ \models \sigma$ olup olmadığına karar veren bir program vardır.

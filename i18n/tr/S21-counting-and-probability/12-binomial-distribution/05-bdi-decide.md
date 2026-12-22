@@ -15,7 +15,7 @@ $$ P(X \ge 16) = \frac{\binom{20}{16} + \binom{20}{17} + \binom{20}{18} + \binom
 Yazı lehine olan bir para, tura lehine olan bir para kadar şüphelidir. @sec:bdi-shape kısmındaki simetriye göre $P(X \le 4)$ de yaklaşık 0.0059'dur. Böylece adil bir para, 10'a uzaklığı en az 16'nınki kadar olan bir sonucu yaklaşık 0.012 olasılıkla verir. Bu, 20 atışlık yaklaşık 85 seriden birine denk gelir. @fig:bdi-tail bu sonuçları gösterir.
 
 ::: figure fig:bdi-tail {fig=s21-bdi-tail width=0.85}
-Adil bir paranın 20 atışındaki tura sayısının $\operatorname{Bin}(20, \frac{1}{2})$ dağılımı. Koyu sütunlar, ortalama 10'dan en az 6 uzak olan sonuçlardır: 0 ile 4 tura ve 16 ile 20 tura. Birlikte olasılıkları yaklaşık 0.012'dir.
+Adil bir paranın 20 atışındaki tura sayısının $\operatorname{Bin}(20, \frac{1}{2})$ dağılımı. Koyu sütunlar, ortalama 10'dan en az 6 uzak olan sonuçlardır: 0-4 tura ve 16-20 tura. Birlikte olasılıkları yaklaşık 0.012'dir.
 :::
 
 Şimdi 16 turayı açıklamanın iki yolu var. Ya para adildir ve nadir bir şey olmuştur, ya da para adil değildir. 0.012 olasılığı küçüktür, bu yüzden çoğu kişi paranın adil olduğundan şüphe eder. 13 turalık bir sonuçla karşılaştırın. O zaman $P(X \ge 13) \approx 0.13$ olur, öbür taraf da hesaba katılırsa yaklaşık 0.26 olur. Böyle bir sonuç, adil bir parayla dört seriden yaklaşık birinde çıkar, bu yüzden şüphe için iyi bir neden vermez.

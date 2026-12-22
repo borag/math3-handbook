@@ -51,7 +51,7 @@ $1, 2, 3, 4, 5$ durumlarında zincir 1'den 2'ye ya da 3'e ikişer $\frac12$ olas
 @ex:markov-classes örneğindeki zincir. Kutular onun üç haberleşen sınıfıdır. Kapalı sınıflar $\{3, 4\}$ ve $\{5\}$ gölgelidir: zincir bunlardan birine girince orada kalır. $\{1, 2\}$ sınıfı kapalı değildir ve zincir ondan bir kez çıkınca geri dönmez.
 :::
 
-Sınıflar ve aralarındaki oklar, yönlü döngüsü olmayan yönlü bir çizge oluşturur. $C$ sınıfından $D$ sınıfına bir ok gittiğini ve $D$'den $C$'ye bir yürüyüşün geri döndüğünü varsayalım. O zaman $C$ ve $D$ durumları haberleşirdi ve $C$ ile $D$ tek bir sınıf olurdu. Bu yüzden sonlu bir zincirin her zaman kapalı bir sınıfı vardır. Bir sınıfta başlayın ve oklarla sınıflardan dışarı çıkın; hiçbir sınıf tekrarlanmaz, bu yüzden sonlu sayıda hamleden sonra yürüyüş dışarı oku olmayan bir sınıfta durur.
+Sınıflar ve aralarındaki oklar, yönlü döngüsü olmayan yönlü bir çizge oluşturur. $C$ sınıfından $D$ sınıfına bir ok gittiğini ve $D$'den $C$'ye bir yürüyüşün geri döndüğünü varsayalım. O zaman $C$'nin ve $D$'nin durumları birbiriyle haberleşirdi ve $C$ ile $D$ tek bir sınıf olurdu. Bu yüzden sonlu bir zincirin her zaman kapalı bir sınıfı vardır. Bir sınıfta başlayın ve oklarla sınıflardan dışarı çıkın; hiçbir sınıf tekrarlanmaz, bu yüzden sonlu sayıda hamleden sonra yürüyüş dışarı oku olmayan bir sınıfta durur.
 
 ## Bir durumun periyodu
 

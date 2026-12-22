@@ -61,14 +61,14 @@ Bir karmaşık sayı $x$ ve $y$ gerçek olmak üzere $z = x + iy$ biçimindedir 
 
 ## Dört kesim
 
-Kesim I, Bölüm 1 ile 4, temeli verir. Karmaşık sayıları kurar, karmaşık türevi tanımlar ve kuvvet serilerinin holomorf olduğunu gösterir. Sonra eğriler boyunca integral alır ve Cauchy teoremini ve Cauchy integral formülünü ispatlar. Sonraki her bölüm Kesim I'i kullanır. Kesim II, Bölüm 5 ile 7, yalıtılmış tekil noktaları inceler. Fonksiyonları Laurent serilerine açar, rezidü teoremini ispatlar ve onu gerçek integralleri hesaplamak, serileri toplamak ve sıfırları saymak için kullanır. Kesim III, Bölüm 8 ile 10, holomorf dönüşümlerin geometrisini inceler. Diskte Dirichlet problemini çözer, Möbius dönüşümlerini ve başka konform dönüşümleri inceler ve normal ailelerle Riemann dönüşüm teoremini ispatlar. Kesim IV, Bölüm 11 ile 13, bütün düzlem üzerindeki fonksiyonları inceler: sonsuz çarpım olarak tam fonksiyonlar, analitik devam, gama ve zeta fonksiyonları ve eliptik fonksiyonlar.
+Kesim I, Bölüm 1-4, temeli verir. Karmaşık sayıları kurar, karmaşık türevi tanımlar ve kuvvet serilerinin holomorf olduğunu gösterir. Sonra eğriler boyunca integral alır ve Cauchy teoremini ve Cauchy integral formülünü ispatlar. Sonraki her bölüm Kesim I'i kullanır. Kesim II, Bölüm 5-7, yalıtılmış tekil noktaları inceler. Fonksiyonları Laurent serilerine açar, rezidü teoremini ispatlar ve onu gerçek integralleri hesaplamak, serileri toplamak ve sıfırları saymak için kullanır. Kesim III, Bölüm 8-10, holomorf dönüşümlerin geometrisini inceler. Diskte Dirichlet problemini çözer, Möbius dönüşümlerini ve başka konform dönüşümleri inceler ve normal ailelerle Riemann dönüşüm teoremini ispatlar. Kesim IV, Bölüm 11-13, bütün düzlem üzerindeki fonksiyonları inceler: sonsuz çarpım olarak tam fonksiyonlar, analitik devam, gama ve zeta fonksiyonları ve eliptik fonksiyonlar.
 
 ## Okuma yolları
 
-Kitabı sırayla okuyabilirsiniz. Bölüm 1 ile 6 çekirdektir ve her yol onlarla başlar. Aşağıdaki yollar, ardından okuyacağınız kitap için bölümler ekler.
+Kitabı sırayla okuyabilirsiniz. Bölüm 1-6 çekirdektir ve her yol onlarla başlar. Aşağıdaki yollar, ardından okuyacağınız kitap için bölümler ekler.
 
 - Riemann dönüşüm teoremine: çekirdek, sonra Bölüm 7, 9 ve 10. Kısım 9.9 ayrıca Bölüm 8'i kullanır ve onu atlayabilirsiniz.
 - Fizik ve mühendislik için: çekirdek, sonra Bölüm 8 ve 9.
 - T3 Analitik Sayı Teorisi ve T4 Eliptik Eğriler'e: çekirdek, sonra Bölüm 11, 12 ve 13. Bölüm 12 ayrıca Kısım 8.6'yı, Bölüm 13 ise Kısım 9.1 ve 9.2'yi kullanır.
-- G6 Riemann Yüzeyleri'ne: çekirdek, sonra Bölüm 7 ile 13.
-- Bir dönemlik ders: Bölüm 1 ile 7, 9 ve 10.
+- G6 Riemann Yüzeyleri'ne: çekirdek, sonra Bölüm 7 ile 13 arası.
+- Bir dönemlik ders: Bölüm 1-7, 9 ve 10.

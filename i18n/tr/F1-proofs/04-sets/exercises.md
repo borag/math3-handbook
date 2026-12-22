@@ -130,7 +130,7 @@ Sonlu kümeler için $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert
 :::
 
 ::: exercise exr:sets-no-universal-set {level=4 source=vanheijenoort1967}
-Russell'in 1902 tarihli Frege'ye mektubu [@vanheijenoort1967, s. 124 ile 125], Frege'nin kuralının bir çelişkiye götürdüğünü gösterir. @sec:russell-paradox kısmındaki ayırma aksiyomunu kullanın: her $A$ kümesi ve her $P$ özelliği için $\{x \in A \mid P(x)\}$ bir kümedir.
+Russell'in 1902 tarihli Frege'ye mektubu [@vanheijenoort1967, s. 124-125], Frege'nin kuralının bir çelişkiye götürdüğünü gösterir. @sec:russell-paradox kısmındaki ayırma aksiyomunu kullanın: her $A$ kümesi ve her $P$ özelliği için $\{x \in A \mid P(x)\}$ bir kümedir.
 
 1. $A$ bir küme olsun ve $R_A = \{x \in A \mid x \notin x\}$ olsun. $R_A \notin A$ olduğunu ispatlayın.
 2. Hiçbir kümenin, her kümeyi eleman olarak içermediği sonucuna varın.

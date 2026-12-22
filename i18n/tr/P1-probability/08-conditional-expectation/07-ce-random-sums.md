@@ -26,7 +26,7 @@ $$ \operatorname{Var}(S) = \mathbb{E}[N] \, \sigma^2 + \mu^2 \operatorname{Var}(
 :::
 
 ::: proof
-İspatı $X_i$ değişkenleri kesikli olduğunda veriyoruz. O zaman $S$ kesiklidir ve Kısım 1 ile 4'ün araçları $(N, S)$ ikilisine uygulanır. Genel durum, kesikli bir $N$ ve integrallenebilir herhangi bir $S$ için kule kuralını gerektirir. Bu kural da N6'daki genel integralden aynı biçimde çıkar.
+İspatı $X_i$ değişkenleri kesikli olduğunda veriyoruz. O zaman $S$ kesiklidir ve Kısım 1-4'ün araçları $(N, S)$ ikilisine uygulanır. Genel durum, kesikli bir $N$ ve integrallenebilir herhangi bir $S$ için kule kuralını gerektirir. Bu kural da N6'daki genel integralden aynı biçimde çıkar.
 
 $\mathbb{P}(N = n) > 0$ olan bir $n$ seçin. $\{N = n\}$ olayı $(X_1, \dots, X_n)$'den bağımsızdır, bu yüzden şu bulunur:
 $$ \mathbb{P}(S = s \mid N = n) = \frac{\mathbb{P}(N = n, \, X_1 + \cdots + X_n = s)}{\mathbb{P}(N = n)} = \mathbb{P}(X_1 + \cdots + X_n = s) . $$

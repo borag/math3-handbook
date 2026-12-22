@@ -67,16 +67,16 @@ Bir ölçü uzayı $(X, \mathcal{A}, \mu)$ ile gösterilir: bir $X$ kümesi, $X$
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ile 3, ölçüleri kurar. Bölüm 1, Riemann integralinin nerede bozulduğunu ve neden hiçbir uzunluğun doğrunun bütün alt kümelerine uymadığını gösterir: Vitali kümesi. Bölüm 2 σ-cebirleri, ölçüleri ve iki ölçünün eşit olduğunu ispatlayan π-λ teoremini kurar. Bölüm 3, Lebesgue ölçüsünü aralıklarla örtülerden ve Carathéodory testinden kurar; artan fonksiyonların ölçülerini de aynı yolla kurar. Kesim II, Bölüm 4 ile 6, integrali kurar: ölçülebilir fonksiyonlar, herhangi bir ölçüye göre Lebesgue integrali ve Beppo Levi'nin, Fatou'nun ve Lebesgue'in limit teoremleri. Kesim III, Bölüm 7 ile 9, ölçülerden yeni nesneler yapmanın üç yolunu verir. Bunlar ölçülerin çarpımları ile Fubini ve Tonelli teoremleri, $L^p$ uzayları ve bir ölçünün başka bir ölçüye göre türevidir. Kesim IV, Bölüm 10 ve 11, $\mathbb{R}^n$ içindeki ölçüyü inceler. Bölüm 10 kitabın dönüm noktası olan Lebesgue türev teoremini, Bölüm 11 ise her integrallenebilir fonksiyon için değişken değiştirme formülünü ispatlar. Kesim V, Bölüm 12 ve 13, ölçüleri başka uzaylara taşır: yerel kompakt bir uzay üzerinde doğrusal fonksiyonellerden kurulan Radon ölçüleri ve metrik bir uzay üzerinde her boyuttaki kümeleri ölçen Hausdorff ölçüsü.
+Kesim I, Bölüm 1 ile 3 arası, ölçüleri kurar. Bölüm 1, Riemann integralinin nerede bozulduğunu ve neden hiçbir uzunluğun doğrunun bütün alt kümelerine uymadığını gösterir: Vitali kümesi. Bölüm 2 σ-cebirleri, ölçüleri ve iki ölçünün eşit olduğunu ispatlayan π-λ teoremini kurar. Bölüm 3, Lebesgue ölçüsünü aralıklarla örtülerden ve Carathéodory testinden kurar; artan fonksiyonların ölçülerini de aynı yolla kurar. Kesim II, Bölüm 4 ile 6 arası, integrali kurar: ölçülebilir fonksiyonlar, herhangi bir ölçüye göre Lebesgue integrali ve Beppo Levi'nin, Fatou'nun ve Lebesgue'in limit teoremleri. Kesim III, Bölüm 7 ile 9 arası, ölçülerden yeni nesneler yapmanın üç yolunu verir. Bunlar ölçülerin çarpımları ile Fubini ve Tonelli teoremleri, $L^p$ uzayları ve bir ölçünün başka bir ölçüye göre türevidir. Kesim IV, Bölüm 10 ve 11, $\mathbb{R}^n$ içindeki ölçüyü inceler. Bölüm 10 kitabın dönüm noktası olan Lebesgue türev teoremini, Bölüm 11 ise her integrallenebilir fonksiyon için değişken değiştirme formülünü ispatlar. Kesim V, Bölüm 12 ve 13, ölçüleri başka uzaylara taşır: yerel kompakt bir uzay üzerinde doğrusal fonksiyonellerden kurulan Radon ölçüleri ve metrik bir uzay üzerinde her boyuttaki kümeleri ölçen Hausdorff ölçüsü.
 
 ## Okuma yolları
 
-Kitabı sırayla okuyabilirsiniz. Bölüm 1 ile 6 çekirdektir ve her yol onlarla başlar. Aşağıdaki yollar, ardından okuyacağınız kitap için bölümler ekler.
+Kitabı sırayla okuyabilirsiniz. Bölüm 1-6 çekirdektir ve her yol onlarla başlar. Aşağıdaki yollar, ardından okuyacağınız kitap için bölümler ekler.
 
 - P3 Olasılık Teorisi'ne: çekirdek, sonra Bölüm 7, 8 ve 9, “Bağlantı” kısımlarıyla birlikte.
 - N7 Fonksiyonel Analiz'e: çekirdek, sonra Bölüm 7, 8, 9 ve 12.
 - Harmonik analize ve kısmi diferansiyel denklemlere: çekirdek, sonra Bölüm 7, 8, 10 ve 11.
 - Geometrik ölçü teorisine ve fraktallara: çekirdek, sonra Bölüm 7, 8, 10, 11 ve 13.
-- Bir dönemlik ders: Bölüm 1 ile 8; Kısım 1.6, 3.6, 6.6 ve 8.8 dışarıda bırakılır.
+- Bir dönemlik ders: Bölüm 1-8; Kısım 1.6, 3.6, 6.6 ve 8.8 dışarıda bırakılır.
 
 Bazı kısımlar bir bölümü bitirir ve başlıklarında “Bağlantı” sözcüğü vardır. Bunlar bölümü, bu kitabın ön koşulu olmayan P1 Olasılık kitabına bağlar. Kitap orada, P1'in ifade edip bu kitaba bıraktığı sonuçları ispatlar; örneğin $[0, 1]$ üzerinde düzgün olasılığın varlığını ve büyük sayılar güçlü yasasını. Bu kısımları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.

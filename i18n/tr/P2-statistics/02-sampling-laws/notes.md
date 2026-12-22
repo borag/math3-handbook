@@ -16,7 +16,7 @@ Evgeny Slutsky teoremini 1925'te, rastgele dizilerin limitleri üzerine yazdığ
 
 ## Buradan nereye
 
-P2'nin geri kalanı bu bölüme dayanır. Bölüm 5, studentlaştırılmış ortalamayı ve $\frac{(n - 1)S^2}{\sigma^2}$ ifadesini güven aralıklarına, Bölüm 6 ise testlere dönüştürür. Bölüm 10 ile 12, @thm:sdist-projection-chi-squared teoremini bir doğrusal modelin artıklarına uygular. Bu artıkların kareler toplamı, $\sigma^2$ ile bir $\chi^2(n - p)$ değişkeninin çarpımıdır. Varyans analizindeki $F$ istatistiği, iki bağımsız ki-kare değişkeninin oranıdır. Bölüm 12'deki Cochran teoremi $\lVert \mathbf{Z} \rVert^2$ ifadesini aynı anda birçok bağımsız parçaya ayırır.
+P2'nin geri kalanı bu bölüme dayanır. Bölüm 5, studentlaştırılmış ortalamayı ve $\frac{(n - 1)S^2}{\sigma^2}$ ifadesini güven aralıklarına, Bölüm 6 ise testlere dönüştürür. Bölüm 10-12, @thm:sdist-projection-chi-squared teoremini bir doğrusal modelin artıklarına uygular. Bu artıkların kareler toplamı, $\sigma^2$ ile bir $\chi^2(n - p)$ değişkeninin çarpımıdır. Varyans analizindeki $F$ istatistiği, iki bağımsız ki-kare değişkeninin oranıdır. Bölüm 12'deki Cochran teoremi $\lVert \mathbf{Z} \rVert^2$ ifadesini aynı anda birçok bağımsız parçaya ayırır.
 
 P7 Matematiksel İstatistik, delta yöntemini birçok boyuta taşır ve kantillerin asimptotik dağılımını ispatlar. P18 Dağılımdan Bağımsız Çıkarım, bu bölümdeki dağılımların yerine permütasyon ve rank argümanlarını koyar.
 

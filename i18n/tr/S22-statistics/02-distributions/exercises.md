@@ -17,7 +17,7 @@ Bir sınıftaki 25 öğrenci A, B, C, D ve E notlarını sırasıyla 4, 9, 8, 3 
 :::
 
 ::: exercise exr:dst-density-height {level=1}
-Bir tabloda 0 ile 10, 10 ile 30 ve 30 ile 60 grup aralıkları var ve verinin sırasıyla %20'si, %50'si ve %30'u bu aralıklarda. Yoğunluk ölçeğinde her sütunun yüksekliğini bulun. Hangi sütun en yüksektir?
+Bir tabloda 0-10, 10-30 ve 30-60 grup aralıkları var ve verinin sırasıyla %20'si, %50'si ve %30'u bu aralıklarda. Yoğunluk ölçeğinde her sütunun yüksekliğini bulun. Hangi sütun en yüksektir?
 :::
 
 ::: exercise exr:dst-area-read {level=1}
@@ -43,7 +43,7 @@ Bir ders notunda ödevin ağırlığı %20, sınavların ağırlığı %50 ve fi
 :::
 
 ::: exercise exr:dst-unequal {level=2}
-Küçük bir kasabadaki insanların yaşları (uydurma veri) eşit olmayan genişlikte grup aralıklarıyla verilmiştir. Grup aralıkları şunlardır: 0 ile 5 yaş %6, 5 ile 15 yaş %12, 15 ile 25 yaş %14, 25 ile 45 yaş %26, 45 ile 65 yaş %26 ve 65 ile 90 yaş %16.
+Küçük bir kasabadaki insanların yaşları (uydurma veri) eşit olmayan genişlikte grup aralıklarıyla verilmiştir. Grup aralıkları şunlardır: 0-5 yaş %6, 5-15 yaş %12, 15-25 yaş %14, 25-45 yaş %26, 45-65 yaş %26 ve 65-90 yaş %16.
 
 (a) Yoğunluk ölçeğinde her sütunun yüksekliğini bulun. Yaşlar hangi grup aralığında en yoğundur?
 

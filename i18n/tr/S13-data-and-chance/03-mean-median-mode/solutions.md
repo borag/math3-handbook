@@ -16,7 +16,7 @@ reviewed_by: ""
 ::: answer chk:mid-median
 1. Sıralı hâli: 3, 4, 6, 8, 10. Ortanca 6'dır.
 2. Sıralı hâli: 3, 4, 6, 7, 8, 10. Ortanca $(6 + 7) \div 2 = 6.5$'tir.
-3. 18 öğrenci var, bu yüzden ortadaki sıralar 9 ve 10'dur. 36 numara 1 ve 2. sıraları, 37 numara 3 ile 7. sıraları, 38 numara 8 ile 13. sıraları doldurur. Ortanca 38'dir.
+3. 18 öğrenci var, bu yüzden ortadaki sıralar 9 ve 10'dur. 36 numara 1 ve 2. sıraları, 37 numara 3-7. sıraları, 38 numara 8-13. sıraları doldurur. Ortanca 38'dir.
 4. Evet. 1 ile 2'nin ortancası 1.5'tir.
 :::
 
@@ -73,7 +73,7 @@ Toplam $5 \times 6 = 30$, ortadaki değer 5 olmalı ve 4 diğer her değerden da
 ::: solution exr:mid-grouped
 Aralıkların ortaları 110, 130, 150 ve 170 g'dır. Tahmin:
 $$\frac{110 \times 6 + 130 \times 15 + 150 \times 14 + 170 \times 5}{40} = \frac{5{,}560}{40} = 139 \text{ g}.$$
-Ortadaki sıralar 20 ve 21'dir. İlk grup aralığı 1 ile 6. sıraları, ikincisi 7 ile 21. sıraları doldurur. Bu yüzden ortanca, 120 g'dan 140 g'ın altına kadar olan aralıktadır.
+Ortadaki sıralar 20 ve 21'dir. İlk grup aralığı 1-6. sıraları, ikincisi 7-21. sıraları doldurur. Bu yüzden ortanca, 120 g'dan 140 g'ın altına kadar olan aralıktadır.
 :::
 
 ::: solution exr:mid-salaries

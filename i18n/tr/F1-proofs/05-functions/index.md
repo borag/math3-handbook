@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 4'teki kümelere ihtiyacınız var: elemanlar ve alt kümeler (@def:subset), iki kümenin eşitliğinin iki kapsamayla ispatı (@prop:extensionality), birleşimler, kesişimler ve tümleyenler, indisli aileler (@def:indexed-union) ve Kartezyen çarpımlar (@def:cartesian-product). Bölüm 1 ile 3'ten “her” ve “vardır” mantığına, doğrudan ispatlara, çelişkiyle ispatlara ve karşı örneklere ihtiyacınız var. Okuldan ise $2x + 1$, $x^2$ ve $\sqrt{x}$ gibi fonksiyon formüllerini ve bunların grafiklerini bilmeniz gerekir.
+Bölüm 4'teki kümelere ihtiyacınız var: elemanlar ve alt kümeler (@def:subset), iki kümenin eşitliğinin iki kapsamayla ispatı (@prop:extensionality), birleşimler, kesişimler ve tümleyenler, indisli aileler (@def:indexed-union) ve Kartezyen çarpımlar (@def:cartesian-product). Bölüm 1-3'ten “her” ve “vardır” mantığına, doğrudan ispatlara, çelişkiyle ispatlara ve karşı örneklere ihtiyacınız var. Okuldan ise $2x + 1$, $x^2$ ve $\sqrt{x}$ gibi fonksiyon formüllerini ve bunların grafiklerini bilmeniz gerekir.

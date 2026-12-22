@@ -10,7 +10,7 @@ Bu kitap, okulun son iki yılındaki öğrenciler içindir. S19'daki trigonometr
 
 ## Kitap ne öğretiyor
 
-Kitap iki fikir kurar. Vektör, büyüklüğü ve yönü olan bir niceliktir ve okları uç uca koyarak toplanır. Karmaşık sayı, düzlemin bir noktasıdır. Vektör gibi toplanır, ayrıca çarpılır. Bölüm 1 ile 5, vektörleri düzlemin hareketlerinden kurar, sonra onlara bileşenleri, iç çarpımı, doğruların ve düzlemlerin denklemlerini verir. Bölüm 6 ile 11, karmaşık sayıları $i^2 = -1$ denkleminden kurar, onları düzleme yerleştirir ve bir çarpımın döndürüp uzattığını gösterir. De Moivre formülü ve birim kökler bu resimden çıkar.
+Kitap iki fikir kurar. Vektör, büyüklüğü ve yönü olan bir niceliktir ve okları uç uca koyarak toplanır. Karmaşık sayı, düzlemin bir noktasıdır. Vektör gibi toplanır, ayrıca çarpılır. Bölüm 1-5, vektörleri düzlemin hareketlerinden kurar, sonra onlara bileşenleri, iç çarpımı, doğruların ve düzlemlerin denklemlerini verir. Bölüm 6-11, karmaşık sayıları $i^2 = -1$ denkleminden kurar, onları düzleme yerleştirir ve bir çarpımın döndürüp uzattığını gösterir. De Moivre formülü ve birim kökler bu resimden çıkar.
 
 İki sonuç en çok yükü taşır. Birincisi, Bölüm 3'teki $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$ formülüdür. Bileşenlerin cebirini uzunlukların ve açıların geometrisine bağlar ve kitap bunu kosinüs teoreminden ispatlar. İkincisi, Bölüm 8'deki kuraldır: modüller çarpılır, argümanlar toplanır. Kitap bunu S19'daki toplam formüllerinden ispatlar. Bölüm 11, cebirin temel teoremini verir ve dolanım argümanını resimlerle gösterir. Tam ispatı, sonraki ciltlerin ispatladığı, sürekli fonksiyonlarla ilgili bilgileri gerektirir ve metin bunların nerede devreye girdiğini söyler.
 
@@ -34,7 +34,7 @@ Bu kitapta esas argüman, Mathlib'de ve çoğu hesap makinesinde olduğu gibi $(
 
 ## Kitabı bir derste nasıl kullanmalı
 
-- İki yarı herhangi bir sırayla ya da yan yana öğretilebilir, çünkü Bölüm 6, Bölüm 1 ile 5'i kullanmaz. Bölüm 7 iki yarıya da ihtiyaç duyar.
+- İki yarı herhangi bir sırayla ya da yan yana öğretilebilir, çünkü Bölüm 6, Bölüm 1-5'i kullanmaz. Bölüm 7 iki yarıya da ihtiyaç duyar.
 - Uzay üzerine Bölüm 5 ve temel teorem üzerine Bölüm 11, kısa bir derste kısaltılabilir. Dönüm noktası kontrolünde her biri için yalnızca bir soru vardır.
 - Dört yıldızlı alıştırmalar ve “Konuşalım” projeleri daha güçlü öğrencilere ve kulüplere uygundur. Bunların çoğu Coxeter ve Greitzer'dan [@coxeter1967] ve Andreescu ve Andrica'dan [@andreescu2005] gelir.
 - “Lean'de” kutuları, her teoremin kitabın Lean kütüphanesindeki adını verir. Biraz programlama bilen öğrenciler ifadeleri okuyabilir. İspatları okumaları gerekmez.

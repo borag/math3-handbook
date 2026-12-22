@@ -16,7 +16,7 @@ Sloane'un dizi koleksiyonu: 1964'ün kartlarından bugünün sitesine.
 
 Kısa bir başlangıç için arama birçok cevap verir ve @sec:npt-many-rules kısmının dersi budur. Daire probleminin $1, 2, 4, 8, 16, 31$ terimleri katalogda A000127 dizisi olarak, @sec:npt-many-rules kısmındaki formülle birlikte yer alır.
 
-1988'de Richard Guy, “The strong law of small numbers” başlıklı bir makale yazdı. Makale, ilk terimleri bir örüntü düşündüren 35 dizi verir ve okura hangi örüntülerin geçerli olduğunu sorar. Bir dairenin bölgeleri onun örneklerinden biridir [@guy1988]. Onun bu dersi kısaca söyleyişi şudur: küçük sayılar, kendilerinden istenen pek çok şey için yetmez. Conway ve Guy bölgeleri bir resimle sayar ve $1 + \frac{n(n-1)}{2} + \frac{n(n-1)(n-2)(n-3)}{24}$ formülünü bulur [@conway1996, s. 76 ile 79].
+1988'de Richard Guy, “The strong law of small numbers” başlıklı bir makale yazdı. Makale, ilk terimleri bir örüntü düşündüren 35 dizi verir ve okura hangi örüntülerin geçerli olduğunu sorar. Bir dairenin bölgeleri onun örneklerinden biridir [@guy1988]. Onun bu dersi kısaca söyleyişi şudur: küçük sayılar, kendilerinden istenen pek çok şey için yetmez. Conway ve Guy bölgeleri bir resimle sayar ve $1 + \frac{n(n-1)}{2} + \frac{n(n-1)(n-2)(n-3)}{24}$ formülünü bulur [@conway1996, s. 76-79].
 
 Bir dizinin farkları, integraller yerine toplamların bulunduğu, diziler için bir hesabın başlangıcıdır. Graham, Knuth ve Patashnik bunu geliştirir [@graham1994, Kısım 2.6]. Gelfand ve Shen, bu türden birçok problemle okul öğrencileri için cebire bir giriş sunar [@gelfand1993]. Zeitz ise küçük durumlara nasıl bakılacağını ve sonra örüntünün nasıl ispatlanacağını açıklar [@zeitz2017].
 

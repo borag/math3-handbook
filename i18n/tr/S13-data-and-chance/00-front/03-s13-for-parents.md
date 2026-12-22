@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun altıncı sınıfından sekizinci sınıfına kadar olan, yaklaşık 11 ile 14 yaşındaki öğrenciler ve matematiğe yeniden başlayan yetişkinler içindir. Bu yaştaki bir öğrenci metni kendi başına okur. Sizin göreviniz, onunla bu metin üzerine konuşmak ve “Nereden biliyorsun?” diye sormaktır. Ayrıca öğrencinin anketlerini cevaplayabilir, deneylerindeki madenî paraları onunla birlikte atabilir ve her bölümün sonundaki küçük projeleri verebilirsiniz.
+Bu kitap, okulun altıncı sınıfından sekizinci sınıfına kadar olan, yaklaşık 11-14 yaşındaki öğrenciler ve matematiğe yeniden başlayan yetişkinler içindir. Bu yaştaki bir öğrenci metni kendi başına okur. Sizin göreviniz, onunla bu metin üzerine konuşmak ve “Nereden biliyorsun?” diye sormaktır. Ayrıca öğrencinin anketlerini cevaplayabilir, deneylerindeki madenî paraları onunla birlikte atabilir ve her bölümün sonundaki küçük projeleri verebilirsiniz.
 
 ## Kitap ne öğretiyor
 

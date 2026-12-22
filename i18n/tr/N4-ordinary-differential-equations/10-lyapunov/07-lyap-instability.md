@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kararsızlığı ispatlamak için, $\mathbf{p}$ yakınındaki çözümler boyunca artan bir fonksiyona ihtiyacımız vardır. Bu artış, çözümlerin $\mathbf{p}$'ye istediğimiz kadar yakın noktalardan girebildiği bir bölgede olmalıdır. Chetaev teoremi bunu tam olarak ifade eder. Kısmın sonunda, bu bölümdeki yöntemlerin çekim havzasında verdiği bölgeleri doğrudan bir hesapla karşılaştırırız.
+Kararsızlığı ispatlamak için, $\mathbf{p}$ yakınındaki çözümler boyunca artan bir fonksiyona ihtiyacımız vardır. Bu artış en azından, çözümlerin $\mathbf{p}$'ye istediğimiz kadar yakın noktalardan girebildiği bir bölgede olmalıdır. Chetaev teoremi bunu tam olarak ifade eder. Kısmın sonunda, bu bölümdeki yöntemlerin çekim havzasında verdiği bölgeleri doğrudan bir hesapla karşılaştırırız.
 
 ## Chetaev teoremi
 
