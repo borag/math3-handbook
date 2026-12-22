@@ -5356,10 +5356,10 @@
   term:
     en: symmetry of a Lagrangian system
     vi: đối xứng của hệ Lagrangian
-    tr: Lagrange sisteminin simetrisi
+    tr: Lagranjiyen sistemin simetrisi
   forms:
     en: [symmetries of a Lagrangian system]
-    tr: [Lagrange sisteminin simetrileri]
+    tr: [Lagranjiyen sistemin simetrileri]
   home: C8/05-symmetry-noether/02-symn-actions
   prerequisites: [tangent-lift, lagrangian-system, diffeomorphism]
 - id: noether-theorem
@@ -5541,10 +5541,10 @@
   term:
     en: hyperregular Lagrangian
     vi: Lagrangian siêu chính quy
-    tr: hiperdüzenli Lagrange fonksiyonu
+    tr: hiperdüzenli Lagranjiyen
   forms:
     en: [hyperregular Lagrangians]
-    tr: [hiperdüzenli Lagrange fonksiyonları]
+    tr: [hiperdüzenli Lagranjiyenler]
   home: C8/07-hamiltonian-mechanics/01-hmec-opening
   prerequisites: [legendre-map, local-diffeomorphism]
 - id: hamiltonian-function

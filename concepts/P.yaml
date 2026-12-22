@@ -3539,11 +3539,11 @@
   term:
     en: superharmonic function of a chain
     vi: hàm siêu điều hòa của xích
-    tr: zincirin süperharmonik fonksiyonu
+    tr: zincirin üst harmonik fonksiyonu
   forms:
     en: [superharmonic functions of a chain, superharmonic for the chain]
     vi: [các hàm siêu điều hòa của xích, siêu điều hòa đối với xích]
-    tr: [zincirin süperharmonik fonksiyonları, zincir için süperharmonik]
+    tr: [zincirin üst harmonik fonksiyonları, zincir için üst harmonik]
   home: P4/03-harmonic-drift/03-drift-superharmonic
   prerequisites: [harmonic-function-chain, supermartingale]
 - id: liouville-property-chain

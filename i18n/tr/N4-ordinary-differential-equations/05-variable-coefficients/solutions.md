@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:lvar-wronskian
 1. $\begin{bmatrix} 1 & t & t^2 \\ 0 & 1 & 2t \\ 0 & 0 & 2 \end{bmatrix}$ matrisi üçgendir, dolayısıyla $W = 2$.
 2. $p = \frac1t$ ile @eq:lvar-abel-two gereğince $W(t) = 2 \exp\big( -\int_1^t \frac{dr}{r} \big) = \frac2t$.
-3. Hayır. $W(\sin t, t \sin t) = \sin t (\sin t + t \cos t) - \cos t \cdot t \sin t = \sin^2 t$. Bu, $t = 0$ noktasında $0$ olur ama her yerde $0$ değildir. @prop:lvar-wronskian-zero bunu iki çözüm için dışlar.
+3. Hayır. $W(\sin t, t \sin t) = \sin t (\sin t + t \cos t) - \cos t \cdot t \sin t = \sin^2 t$. Bu, $t = 0$ noktasında $0$ olur ama özdeş olarak $0$ değildir. @prop:lvar-wronskian-zero bunu iki çözüm için dışlar.
 :::
 
 ::: answer chk:lvar-variation
