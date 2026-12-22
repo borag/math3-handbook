@@ -34,7 +34,7 @@ Wiener lemmayı 1932'de ispatladı [@wiener1932]. Önce $1/f$'nin her noktanın 
 
 $f(t) = 2 + \cos t$ olsun; yani $f$'nin katsayıları $c_0 = 2$ ve $c_{\pm 1} = \frac12$'dir ve $1 \le f \le 3$'tür. $z = e^{i t}$ ve $r = 2 - \sqrt3 \approx 0.267949$ diyelim. $r + 1/r = 4$ olduğundan şu geçerlidir:
 $$ 2 + \cos t = \frac{z^2 + 4 z + 1}{2 z} = \frac{(z + r)(z + 1/r)}{2 z} . $$
-Kısmi kesirler, $1/r - r = 2 \sqrt3$ ile, şunu verir:
+Basit kesirler, $1/r - r = 2 \sqrt3$ ile, şunu verir:
 $$ \frac{1}{2 + \cos t} = \frac{1}{\sqrt3} \Big( \frac{1}{1 + r z} - \frac{r}{z + r} \Big) . $$
 $|z| = 1$ çemberi üzerinde $|r z| < 1$ ve $|r / z| < 1$'dir, dolayısıyla iki terim de geometrik seridir:
 $$ \frac{1}{1 + r z} = \sum_{n \ge 0} (-r)^n z^n , \qquad - \frac{r}{z + r} = - \frac{r / z}{1 + r / z} = \sum_{n \ge 1} (-r)^n z^{-n} . $$
@@ -48,7 +48,7 @@ Geometrik azalma, $z^2 + 4 z + 1$'in $-r$ ve $-1/r$ sıfırlarından gelir. Bunl
 
 ## Bölümün planı
 
-Hesap, $f$'nin özel biçimini kullandı. Genel bir $f \in W$ için kısmi kesirler yoktur ve $1/f$'nin katsayılarının bir formülü yoktur. Gelfand'ın ispatı yalnızca $W$ cebirini ve normunu kullanır. Kısım 11.2, Banach cebirlerini tanımlar ve Bölüm 8'in spektrumunu onlara genişletir. Kısım 11.3 karakterleri, yani $\varphi(a b) = \varphi(a) \varphi(b)$ olan sıfırdan farklı doğrusal $\varphi$ dönüşümlerini inceler. Kısım 11.4 her elemanı karakterlerin uzayı üzerinde bir fonksiyona çevirir ve Wiener lemmasını ispatlar. Kısım 11.5 ve 11.6 bir involüsyon ekler ve teoriyi bir Hilbert uzayı üzerindeki normal operatörlere uygular.
+Hesap, $f$'nin özel biçimini kullandı. Genel bir $f \in W$ için basit kesirler yoktur ve $1/f$'nin katsayılarının bir formülü yoktur. Gelfand'ın ispatı yalnızca $W$ cebirini ve normunu kullanır. Kısım 11.2, Banach cebirlerini tanımlar ve Bölüm 8'in spektrumunu onlara genişletir. Kısım 11.3 karakterleri, yani $\varphi(a b) = \varphi(a) \varphi(b)$ olan sıfırdan farklı doğrusal $\varphi$ dönüşümlerini inceler. Kısım 11.4 her elemanı karakterlerin uzayı üzerinde bir fonksiyona çevirir ve Wiener lemmasını ispatlar. Kısım 11.5 ve 11.6 bir involüsyon ekler ve teoriyi bir Hilbert uzayı üzerindeki normal operatörlere uygular.
 
 ::: check chk:gelf-examples
 1. $\cos^2 t$'nin katsayılarını ve $W$'deki normunu bulun.

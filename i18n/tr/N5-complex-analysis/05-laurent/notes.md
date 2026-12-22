@@ -18,4 +18,4 @@ Bölüm 6, $c_{-1}$ katsayısına rezidü der ve integralleri onunla hesaplar. B
 
 ## Başka kitaplar
 
-[@ahlfors1979, Bölüm 4 ve 5], Riemann teoremini ve Casorati-Weierstrass teoremini aynı yöntemle ispatlar ve Laurent serilerini kısmi kesirlerle birlikte ele alır. [@steinshakarchi2003, Bölüm 3], tekil noktaları sonsuzdaki nokta ile birlikte ele alır.
+[@ahlfors1979, Bölüm 4 ve 5], Riemann teoremini ve Casorati-Weierstrass teoremini aynı yöntemle ispatlar ve Laurent serilerini basit kesirlerle birlikte ele alır. [@steinshakarchi2003, Bölüm 3], tekil noktaları sonsuzdaki nokta ile birlikte ele alır.

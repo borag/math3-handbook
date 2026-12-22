@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-A1'den [[adjacency-matrix|komşuluk matrisini]] ve [[walk|yürüyüşlerin]] onun kuvvetleriyle sayılmasını (Bölüm 3), [[determinant|determinantları]] ve Cramer kuralını (Bölüm 7), ayrıca [[eigenvalue|özdeğerleri]], [[trace|izi]] ve [[characteristic-polynomial|karakteristik polinomu]] (Bölüm 8) bilmeniz gerekir. D1'den [[linear-recurrence|doğrusal indirgeme bağıntılarını]] (Bölüm 6) ve kısmi kesirlerle [[ordinary-generating-function|üreteç fonksiyonları]] (Bölüm 7) bilmeniz gerekir.
+A1'den [[adjacency-matrix|komşuluk matrisini]] ve [[walk|yürüyüşlerin]] onun kuvvetleriyle sayılmasını (Bölüm 3), [[determinant|determinantları]] ve Cramer kuralını (Bölüm 7), ayrıca [[eigenvalue|özdeğerleri]], [[trace|izi]] ve [[characteristic-polynomial|karakteristik polinomu]] (Bölüm 8) bilmeniz gerekir. D1'den [[linear-recurrence|doğrusal indirgeme bağıntılarını]] (Bölüm 6) ve basit kesirlerle [[ordinary-generating-function|üreteç fonksiyonları]] (Bölüm 7) bilmeniz gerekir.

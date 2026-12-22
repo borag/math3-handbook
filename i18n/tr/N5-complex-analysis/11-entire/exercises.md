@@ -37,7 +37,7 @@ $$ \prod_{n = 0}^{\infty} \big( 1 + z^{2^n} \big) = \frac{1}{1 - z} . $$
 1. $\sin 2\pi z = 2 \sin \pi z \cos \pi z$ eşitliğini ve @eq:ent-sine-product eşitliğini kullanarak şunu gösterin:
 $$ \cos \pi z = \prod_{k=1}^{\infty} \Big( 1 - \frac{4z^2}{(2k - 1)^2} \Big) . $$
 2. $z^2$ katsayısından $\sum_{k \ge 1} \frac{1}{(2k - 1)^2} = \frac{\pi^2}{8}$ sonucunu çıkarın.
-3. $\pi \tan \pi z$ için kısmi kesirleri bulmak üzere logaritmik türev alın.
+3. $\pi \tan \pi z$ için basit kesirleri bulmak üzere logaritmik türev alın.
 :::
 
 ::: exercise exr:ent-order-sum-product {level=2}

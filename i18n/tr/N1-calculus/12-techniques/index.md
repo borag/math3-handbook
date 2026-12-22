@@ -21,7 +21,7 @@ Bölüm üç klasik sonuçla biter. Gauss integrali $\int_{-\infty}^{\infty} e^{
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir ters türev tablosuyla, kısmi integrasyonla ve değişken değiştirmeyle integral hesaplamak ve tablonun her satırını ispatlamak;
-- bir rasyonel fonksiyonu kısmi kesirlerine ayırmak ve integralini almak;
+- bir rasyonel fonksiyonu basit kesirlerine ayırmak ve integralini almak;
 - sinüsün ve kosinüsün kuvvetlerinin integralini almak ve $x = \sin \theta$ değişken değiştirmesini kullanmak;
 - bir has olmayan integralin yakınsak olup olmadığına tanımla ve karşılaştırma testiyle karar vermek;
 - integral testini kullanmak ve $H_n$'yi $\ln n + \gamma$ ile tahmin etmek;

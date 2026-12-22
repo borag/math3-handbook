@@ -1,12 +1,12 @@
 ---
-title: "Bağlantı: büyük sayılar kuvvetli yasası"
+title: "Bağlantı: büyük sayılar güçlü yasası"
 source: content/N6-measure/07-fubini-tonelli/08-fub-strong-law.md
 source_hash: "1fec3a9e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-P1, büyük sayılar kuvvetli yasasını (@thm:strong-law) ifade etti ve onu yalnızca sınırlı dördüncü moment altında ispatladı. Artık tam ispat için gereken araçlar elimizde. @fig:fub-strong-law içindeki resim, yasanın @thm:fub-binary-digits teoremindeki basamaklar için ne söylediğini gösteriyor: hemen her $x$ için, ilk $n$ basamak içindeki birlerin payı $\frac12$'ye yakınsar.
+P1, büyük sayılar güçlü yasasını (@thm:strong-law) ifade etti ve onu yalnızca sınırlı dördüncü moment altında ispatladı. Artık tam ispat için gereken araçlar elimizde. @fig:fub-strong-law içindeki resim, yasanın @thm:fub-binary-digits teoremindeki basamaklar için ne söylediğini gösteriyor: hemen her $x$ için, ilk $n$ basamak içindeki birlerin payı $\frac12$'ye yakınsar.
 
 ::: figure fig:fub-strong-law {fig=n6-fub-strong-law width=0.95}
 Üç rastgele $x$ sayısının ikili basamaklarının $(d_1 + \cdots + d_n)/n$ birikimli ortalamaları; $n$, logaritmik ölçekte $1$ ile $4000$ arasındadır. Ortalamalar $\frac12$ değerine yerleşir. Kesikli eğriler $\frac12 \pm \frac{1}{\sqrt n}$ eğrileridir, yani ortalamanın iki standart sapması kadar uzağıdır.
@@ -18,7 +18,7 @@ P1, büyük sayılar kuvvetli yasasını (@thm:strong-law) ifade etti ve onu yal
 
 Etemadi, yalnızca ikişerli bağımsızlık isteyen bir ispat buldu [@etemadi1981]. İspat; kesmeyi, seyrek bir dizi boyunca Chebyshev eşitsizliğini, Borel ve Cantelli lemmasını ve monoton toplamlarla ilgili bir hileyi kullanır.
 
-::: theorem thm:fub-strong-law (Büyük sayılar kuvvetli yasası)
+::: theorem thm:fub-strong-law (Büyük sayılar güçlü yasası)
 $X_1, X_2, \dots$, ortak bir dağılımı olan ve $\mathbb{E}[|X_1|] < \infty$ koşulunu sağlayan ikişerli bağımsız rastgele değişkenler olsun ve $\mu = \mathbb{E}[X_1]$ olsun. O zaman hemen hemen kesin olarak $\frac1n (X_1 + \cdots + X_n) \to \mu$ olur.
 :::
 

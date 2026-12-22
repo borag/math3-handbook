@@ -26,7 +26,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:tech-pf-practice {level=1}
-İntegralleri kısmi kesirlere ayırarak hesaplayın.
+İntegralleri basit kesirlere ayırarak hesaplayın.
 
 1. $\int_2^3 \frac{dx}{x^2 - 1}$
 2. $\int_0^1 \frac{x^2}{x + 1} \, dx$

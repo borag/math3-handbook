@@ -19,7 +19,7 @@ P1, @sec:riem-plan ile aynı sonuca varmıştı: [[uniform-probability|düzgün 
 3. Bölüm 7, sonsuz yazı tura atmayı (@thm:cp-coin-tossing) ve verilen herhangi bir dağılıma sahip bağımsız dizileri kurar, ayrıca $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > x) \, dx$ kuyruk formülünü ispatlar. Bu formül, bir olasılık için @eq:riem-layer-cake katmanlı pasta formülüdür.
 4. Bölüm 5 ve 6, @thm:exp-general-agrees teoremini ve beklenen değerler için monoton yakınsaklığı ispatlar.
 5. Bölüm 9, @thm:conditional-expectation-exists teoremini Radon ve Nikodym teoremiyle ispatlar.
-6. Bölüm 7 ve 8, büyük sayılar kuvvetli yasasını (@thm:strong-law) ispatlar.
+6. Bölüm 7 ve 8, büyük sayılar güçlü yasasını (@thm:strong-law) ispatlar.
 
 Bir olasılık, toplam kütlesi $1$ olan bir ölçüdür, bu yüzden Bağlantı kısımları yalnızca çeviri yapar: bir olay ölçülebilir bir kümedir, bir rastgele değişken ölçülebilir bir fonksiyondur, bir beklenen değer bir integraldir.
 

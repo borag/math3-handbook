@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Bir fonksiyon, üç dairesel halka
 
 ::: example ex:laur-three-annuli (Bir fonksiyon için üç seri)
-Kısmi kesirlere ayırma $f(z) = \frac{1}{z(z - 1)} = \frac{1}{z - 1} - \frac{1}{z}$ verir. Fonksiyon $\mathbb{C} \setminus \{0, 1\}$ üzerinde holomorftur.
+Basit kesirlere ayırma $f(z) = \frac{1}{z(z - 1)} = \frac{1}{z - 1} - \frac{1}{z}$ verir. Fonksiyon $\mathbb{C} \setminus \{0, 1\}$ üzerinde holomorftur.
 
 1. $0 < |z| < 1$ üzerinde $\frac{1}{z - 1} = -\sum_{n \ge 0} z^n$ olur, dolayısıyla
 $$ f(z) = -\frac{1}{z} - 1 - z - z^2 - \cdots . $$

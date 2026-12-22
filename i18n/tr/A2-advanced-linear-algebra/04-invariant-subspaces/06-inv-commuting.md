@@ -1,5 +1,5 @@
 ---
-title: Değişen operatörler
+title: Değişmeli operatörler
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/06-inv-commuting.md
 source_hash: "c1c5013f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $V$ üzerindeki iki $S$ ve $T$ operatörü, $ST = TS$ olduğunda değişmelidir. Tek bir operatörün polinomları birbiriyle değişmelidir. Kuantum mekaniğinde de iki nicelik, ancak ve ancak operatörleri değişmeliyse birlikte ölçülebilir. Bu kısım, değişmeli operatörlerin ortak değişmez alt uzaylara, sonra da ortak özvektörlere ve üçgen tabanlara sahip olduğunu gösteriyor.
 
-::: proposition prop:inv-commuting-eigenspaces (Değişen operatörler birbirinin alt uzaylarını korur)
+::: proposition prop:inv-commuting-eigenspaces (Değişmeli operatörler birbirinin alt uzaylarını korur)
 $ST = TS$ olsun. O zaman $\ker S$, $\operatorname{im} S$ ve $S$'nin her özuzayı $T$ altında değişmezdir.
 :::
 

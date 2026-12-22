@@ -1,16 +1,16 @@
 ---
-title: Kısmi kesirler
+title: Basit kesirler
 source: content/N5-complex-analysis/05-laurent/07-laur-partial-fractions.md
 source_hash: "22c08046"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N1, rasyonel fonksiyonların integralini kısmi kesirlerle aldı (@thm:partial-fractions). @thm:laur-rational teoreminin ispatı, o teoremin karmaşık biçimini verir ve katsayıların nasıl bulunacağını da söyler.
+N1, rasyonel fonksiyonların integralini basit kesirlerle aldı (@thm:partial-fractions). @thm:laur-rational teoreminin ispatı, o teoremin karmaşık biçimini verir ve katsayıların nasıl bulunacağını da söyler.
 
 ## Ayrışım
 
-::: corollary cor:laur-partial-fractions (Kısmi kesirler)
+::: corollary cor:laur-partial-fractions (Basit kesirler)
 $P$ ve $Q$, ortak sıfırı olmayan polinomlar olsun ve $Q$ sabit olmasın. $a_1, \dots, a_k$, $Q$'nun farklı sıfırları olsun ve mertebeleri $m_1, \dots, m_k$ olsun. O zaman bir $S$ polinomu ve $A_{jn}$ sayıları vardır öyle ki şu eşitlik geçerlidir:
 $$ \frac{P(z)}{Q(z)} = S(z) + \sum_{j = 1}^{k} \sum_{n = 1}^{m_j} \frac{A_{jn}}{(z - a_j)^n} . $$ {#eq:laur-partial-fractions}
 Burada $S$, $P$'nin $Q$'ya bölünmesindeki bölümdür ve $\sum_n A_{jn} (z - a_j)^{-n}$, $P/Q$'nun $a_j$ noktasındaki esas kısmıdır. Ayrışım tektir.
@@ -53,6 +53,6 @@ Gerçek $x$ için bu, @eq:tech-partial-fractions eşitliğindeki, indirgenemez i
 
 ::: check chk:laur-partial-fractions
 1. $\frac{z^3}{z^2 - 1}$ ifadesini bir polinom artı esas kısımlar olarak yazın.
-2. $\frac{1}{z^2 (z - 2)}$ ifadesinin kısmi kesirlerini bulun.
+2. $\frac{1}{z^2 (z - 2)}$ ifadesinin basit kesirlerini bulun.
 3. @ex:laur-roots-of-unity örneğinden, iki tarafın $z \to \infty$ iken davranışını karşılaştırarak $n \ge 2$ için $\sum_{k=0}^{n-1} \omega^k = 0$ olduğunu gösterin.
 :::

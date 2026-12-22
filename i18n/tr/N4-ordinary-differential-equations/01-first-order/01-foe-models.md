@@ -40,7 +40,7 @@ Bu, $k = 1/20$ ve $A = 20$ olan bir soğuma yasasıdır. $x(0) = 0$ koşuluyla �
 
 $m$ kütleli bir cisim havada düşüyor. Yerçekimi onu $mg$ kuvvetiyle aşağı çeker ve yüksek hızda hava $cv^2$ kuvvetiyle geri iter. Burada $v$ aşağı yöndeki hızdır. Newton'un ikinci yasası şunu verir:
 $$ m v' = mg - c v^2 , \qquad\text{ya da}\qquad v' = g \Big( 1 - \frac{v^2}{v_T^2} \Big), \quad v_T = \sqrt{mg/c} . $$ {#eq:foe-drag}
-Denklem değişkenlerine ayrılabilirdir, doğrusal değildir. $0 \le v < v_T$ için kısmi kesirler şunu verir:
+Denklem değişkenlerine ayrılabilirdir, doğrusal değildir. $0 \le v < v_T$ için basit kesirler şunu verir:
 $$ \int \frac{dv}{1 - v^2/v_T^2} = \frac{v_T}{2} \ln \frac{v_T + v}{v_T - v} = g t + C . $$
 $v(0) = 0$ koşulundan $C = 0$ bulunur ve $v$ için çözülürse
 $$ v(t) = v_T \tanh \frac{g t}{v_T} . $$

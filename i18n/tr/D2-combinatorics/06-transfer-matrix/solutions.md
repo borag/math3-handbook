@@ -98,7 +98,7 @@ $1/(1 - y)$ üzerine $y \, d/dy$ işlemini $j$ kez uygulayın. $i$ kalanı için
 :::
 
 ::: hint exr:tfm-domino-three-formula
-$y = x^2$ koyun ve $\alpha = 2 + \sqrt 3$ ve $\beta = 2 - \sqrt 3$ için $(1 - y)/\bigl( (1 - \alpha y)(1 - \beta y) \bigr)$ ifadesini kısmi kesirlere ayırın. $1/(1 - \alpha y)$ teriminin katsayısı $(\alpha - 1)/(\alpha - \beta) = (3 + \sqrt 3)/6$'dır. İkinci terim her $k$ için $1/2$'den küçüktür.
+$y = x^2$ koyun ve $\alpha = 2 + \sqrt 3$ ve $\beta = 2 - \sqrt 3$ için $(1 - y)/\bigl( (1 - \alpha y)(1 - \beta y) \bigr)$ ifadesini basit kesirlere ayırın. $1/(1 - \alpha y)$ teriminin katsayısı $(\alpha - 1)/(\alpha - \beta) = (3 + \sqrt 3)/6$'dır. İkinci terim her $k$ için $1/2$'den küçüktür.
 :::
 
 ::: hint exr:tfm-waiting-bounds

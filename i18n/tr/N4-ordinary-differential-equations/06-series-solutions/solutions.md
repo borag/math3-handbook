@@ -69,7 +69,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:frob-radius
-1. $0$'da: $\frac{t}{4 - t^2} = \frac{t}{4} \sum_m (t^2/4)^m$ serisinin yarıçapı $2$'dir. $1$'de $s = t - 1$ ile $4 - t^2 = (1 - s)(3 + s)$ olur ve kısmi kesirlerle $\frac{1}{4 - t^2} = \frac14 \big( \frac{1}{1 - s} + \frac{1}{3 + s} \big)$ bulunur. İki terimin serilerinin yarıçapları $1$ ve $3$'tür, bu yüzden sınır $1$'dir.
+1. $0$'da: $\frac{t}{4 - t^2} = \frac{t}{4} \sum_m (t^2/4)^m$ serisinin yarıçapı $2$'dir. $1$'de $s = t - 1$ ile $4 - t^2 = (1 - s)(3 + s)$ olur ve basit kesirlerle $\frac{1}{4 - t^2} = \frac14 \big( \frac{1}{1 - s} + \frac{1}{3 + s} \big)$ bulunur. İki terimin serilerinin yarıçapları $1$ ve $3$'tür, bu yüzden sınır $1$'dir.
 2. $\frac{1}{1 + t^3} = \sum_m (-1)^m t^{3m}$ serisinin yarıçapı $1$'dir.
 3. $e^{-t}$ fonksiyonunun yarıçapı $\infty$'dur, bu yüzden seriler her $t$ için yakınsar.
 :::

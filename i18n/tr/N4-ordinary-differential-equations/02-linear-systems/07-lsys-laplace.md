@@ -51,10 +51,10 @@ $Y$'den $y$'ye geri dönmek için dönüşümün birebir olması gerekir. Bunu i
 ::: example ex:lsys-laplace-solve (Bir başlangıç değer problemi)
 $y(0) = y'(0) = 0$ ile $y'' + 3y' + 2y = 1$ denklemini çözün. Çözüm, @thm:lsys-variation-constants ve @eq:lsys-exp-bound gereğince üstel mertebedendir, bu yüzden iki tarafın dönüşümünü alabiliriz:
 $$ s^2Y + 3sY + 2Y = \frac{1}{s}, \qquad Y(s) = \frac{1}{s(s + 1)(s + 2)} = \frac{1/2}{s} - \frac{1}{s + 1} + \frac{1/2}{s + 2} , $$
-burada son adımda kısmi kesirlere ayırdık. Tablo $y(t) = \frac12 - e^{-t} + \frac12 e^{-2t}$ verir. Bu çözümde $y(0) = 0$, $y'(0) = 0$ ve $y \to \frac12$ olur; bu limit, zorlanan denklemin denge noktasıdır.
+burada son adımda basit kesirlere ayırdık. Tablo $y(t) = \frac12 - e^{-t} + \frac12 e^{-2t}$ verir. Bu çözümde $y(0) = 0$, $y'(0) = 0$ ve $y \to \frac12$ olur; bu limit, zorlanan denklemin denge noktasıdır.
 :::
 
-Yöntem, @sec:lsys-order-n kısmında üç adımda yapılanı tek adımda yapar: homojen çözümler, bir özel çözüm ve başlangıç değerlerine uydurma. İş, bir rasyonel fonksiyonun kısmi kesirlerine kayar. Paydasının kökleri, karakteristik polinomun ve $G$'nin paydasının köklerdir.
+Yöntem, @sec:lsys-order-n kısmında üç adımda yapılanı tek adımda yapar: homojen çözümler, bir özel çözüm ve başlangıç değerlerine uydurma. İş, bir rasyonel fonksiyonun basit kesirlerine kayar. Paydasının kökleri, karakteristik polinomun ve $G$'nin paydasının köklerdir.
 
 ## Evrişim
 

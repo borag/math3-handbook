@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol kitabın kilometre taşını sınar: sınırı olan, kompakt, yönlendirilmiş bir manifold için Stokes teoremi, $\int_M d\omega = \int_{\partial M} \omega$, ve onun ilk kullanımı olan de Rham grupları. Ayrıca oraya götüren araçları da sınar. 15 soru vardır: kitabın kesimleri için dört grup ve kilometre taşı için bir grup. Çoğu kişi kalemle yaklaşık iki saate ihtiyaç duyar. Cevaplar @sec:g4-milestone-answers kısmındadır ve her cevap yeniden okunacak kısımları belirtir.
+Bu kontrol kitabın dönüm noktasını sınar: sınırı olan, kompakt, yönlendirilmiş bir manifold için Stokes teoremi, $\int_M d\omega = \int_{\partial M} \omega$, ve onun ilk kullanımı olan de Rham grupları. Ayrıca oraya götüren araçları da sınar. 15 soru vardır: kitabın kesimleri için dört grup ve dönüm noktası için bir grup. Çoğu kişi kalemle yaklaşık iki saate ihtiyaç duyar. Cevaplar @sec:g4-milestone-answers kısmındadır ve her cevap yeniden okunacak kısımları belirtir.
 
 ## Manifoldlar ve dönüşümler
 
@@ -40,4 +40,4 @@ Bu kontrol kitabın kilometre taşını sınar: sınırı olan, kompakt, yönlen
 
 ## Nereden başlamalı
 
-12 ya da daha fazla soruyu doğru yaptıysanız ve bunların arasında 13, 14 ve 15. sorular da varsa kilometre taşına ulaştınız demektir ve @sec:g4-where-next içindeki ciltlere hazırsınız. Bir soruyu kaçırdıysanız cevabının belirttiği kısımları okuyun ve soruyu yeniden çözün. Aynı gruptan iki ya da daha fazla soruyu kaçırdıysanız o kesimin bölümlerini, düzeyi 2 olan alıştırmalarıyla birlikte yeniden okuyun.
+12 ya da daha fazla soruyu doğru yaptıysanız ve bunların arasında 13, 14 ve 15. sorular da varsa dönüm noktasına ulaştınız demektir ve @sec:g4-where-next içindeki ciltlere hazırsınız. Bir soruyu kaçırdıysanız cevabının belirttiği kısımları okuyun ve soruyu yeniden çözün. Aynı gruptan iki ya da daha fazla soruyu kaçırdıysanız o kesimin bölümlerini, düzeyi 2 olan alıştırmalarıyla birlikte yeniden okuyun.

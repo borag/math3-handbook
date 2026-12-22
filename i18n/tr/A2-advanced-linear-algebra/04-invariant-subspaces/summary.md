@@ -13,7 +13,7 @@ reviewed_by: ""
 - Bir $U$ alt uzayı, $T$ onu kendi içine gönderiyorsa $T$ altında değişmezdir. Çekirdekler, görüntüler ve özuzaylar değişmezdir ve değişmez doğrular özvektörlerin doğrularıdır. $v, Tv, T^2 v, \dots$ vektörlerinin gerdiği alt uzay, $v$'yi içeren en küçük değişmez alt uzaydır.
 - Değişmez bir alt uzay, $\begin{bmatrix} A & B \\ 0 & D \end{bmatrix}$ biçiminde bir blok üst üçgen matris verir. Burada $A$, $T|_U$ kısıtlamasının matrisi, $D$ ise $T/U$ bölüm operatörünün matrisidir. İki değişmez tümleyen, blok köşegen bir matris verir. Karakteristik polinom $\chi_{T|_U} \chi_{T/U}$ olur.
 - Bir operatör, ancak ve ancak karakteristik polinomu parçalanıyorsa üçgenleştirilebilirdir; dolayısıyla $\mathbb{C}$ üzerinde her operatör üçgenleştirilebilirdir (@thm:inv-triangularization). Köşegende özdeğerler bulunur. Deflasyon üçgen biçimi her seferinde bir özvektörle hesaplar. Gerçek bir operatörün $1$ ya da $2$ boyutlu bir değişmez alt uzayı vardır.
-- Değişen operatörler birbirlerinin çekirdeklerini, görüntülerini ve özuzaylarını korur. $\mathbb{C}$ üzerinde ortak bir özvektörleri ve ortak bir üçgen tabanları vardır. Değişen köşegenleştirilebilir operatörlerin de özvektörlerden oluşan ortak bir tabanı vardır.
+- Değişmeli operatörler birbirlerinin çekirdeklerini, görüntülerini ve özuzaylarını korur. $\mathbb{C}$ üzerinde ortak bir özvektörleri ve ortak bir üçgen tabanları vardır. Değişen köşegenleştirilebilir operatörlerin de özvektörlerden oluşan ortak bir tabanı vardır.
 
 ## Semboller
 

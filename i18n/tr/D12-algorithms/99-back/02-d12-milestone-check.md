@@ -1,12 +1,12 @@
 ---
-title: Kilometre taşı kontrolü
+title: Dönüm noktası kontrolü
 source: content/D12-algorithms/99-back/02-d12-milestone-check.md
 source_hash: "4641d194"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol kitabın kilometre taşını sınar: Cook-Levin teoremini ispatlayabilir ve sağlanabilirliğin zorluğunu başka problemlere taşıyabilirsiniz, ayrıca buna götüren algoritmaları tasarlayıp analiz edebilirsiniz. Kontrol 15 sorudan oluşur: kitabın beş kesiminde, her bölüm için bir ya da iki soru. Soruları kalemle çözün ve kitabın programlarını yalnızca bir cevabı kontrol etmek için kullanın. Çoğu kişi yaklaşık 90 dakikaya ihtiyaç duyar. Cevaplar @sec:d12-milestone-answers kısmındadır ve her cevap yeniden okunacak kısımları belirtir.
+Bu kontrol kitabın dönüm noktasını sınar: Cook-Levin teoremini ispatlayabilir ve sağlanabilirliğin zorluğunu başka problemlere taşıyabilirsiniz, ayrıca buna götüren algoritmaları tasarlayıp analiz edebilirsiniz. Kontrol 15 sorudan oluşur: kitabın beş kesiminde, her bölüm için bir ya da iki soru. Soruları kalemle çözün ve kitabın programlarını yalnızca bir cevabı kontrol etmek için kullanın. Çoğu kişi yaklaşık 90 dakikaya ihtiyaç duyar. Cevaplar @sec:d12-milestone-answers kısmındadır ve her cevap yeniden okunacak kısımları belirtir.
 
 ## Temeller
 
@@ -40,4 +40,4 @@ Bu kontrol kitabın kilometre taşını sınar: Cook-Levin teoremini ispatlayabi
 
 ## Nereden başlamalı
 
-12 ya da daha fazla soruyu doğru yaptıysanız kilometre taşına ulaştınız. O zaman @sec:d12-where-next içindeki kitaplara geçin. Bir kesimin sorularını kaçırdıysanız, cevaplarının belirttiği kısımları yeniden okuyun ve o kesimin sorularını bir hafta sonra yeniden çözün.
+12 ya da daha fazla soruyu doğru yaptıysanız dönüm noktasına ulaştınız. O zaman @sec:d12-where-next içindeki kitaplara geçin. Bir kesimin sorularını kaçırdıysanız, cevaplarının belirttiği kısımları yeniden okuyun ve o kesimin sorularını bir hafta sonra yeniden çözün.

@@ -10,7 +10,7 @@ Artık cebirde, topolojide ve sıralamada bir kategoriyi, bir funktörü ve bir 
 
 ## A10 Homolojik Cebir
 
-Bölüm 9, bir Abel kategorisinde beş lemmasını ve yılan lemmasını ispatladı ve funktörlerin soldan ve sağdan tamlığını test etti. A10, bir funktör uygulandığında tam bir dizinin ne kadar tam olmaktan çıktığını ölçer. Projektif ve injektif çözümlemeleri, Ext ve Tor türetilmiş funktörlerini, grupların kohomolojisini, spektral dizileri ve türetilmiş kategoriyi inşa eder. Kilometre taşı, türetilmiş funktörlerin bir bileşkesi için Grothendieck spektral dizisidir. Bu kitabın yanında A6 Modüller de gerekir.
+Bölüm 9, bir Abel kategorisinde beş lemmasını ve yılan lemmasını ispatladı ve funktörlerin soldan ve sağdan tamlığını test etti. A10, bir funktör uygulandığında tam bir dizinin ne kadar tam olmaktan çıktığını ölçer. Projektif ve injektif çözümlemeleri, Ext ve Tor türetilmiş funktörlerini, grupların kohomolojisini, spektral dizileri ve türetilmiş kategoriyi inşa eder. Dönüm noktası, türetilmiş funktörlerin bir bileşkesi için Grothendieck spektral dizisidir. Bu kitabın yanında A6 Modüller de gerekir.
 
 ## G13 Şemalar
 
@@ -18,11 +18,11 @@ Bölüm 12, bir topolojik uzay üzerindeki demetleri, onların saplarını ve bi
 
 ## F10 Topos Teorisi
 
-Küçük bir kategori üzerindeki ön demetler ve bir uzay üzerindeki demetler Kartezyen kapalıdır; Bölüm 10 bunu ön demetler için göstermişti. F10, bir site üzerindeki demetlerin kategorilerini, yani toposları inceler. Toposlar, değişen kümelerden oluşan bir evren gibi davranır. Her toposun bir iç mantığı vardır ve geometrideki demet teorisi ile küme teorisindeki zorlamanın aynı inşa olduğu ortaya çıkar. Kilometre taşı, geometrik bir teorinin sınıflandıran toposudur. Bu kitabın yanında F2 Mantık da gerekir.
+Küçük bir kategori üzerindeki ön demetler ve bir uzay üzerindeki demetler Kartezyen kapalıdır; Bölüm 10 bunu ön demetler için göstermişti. F10, bir site üzerindeki demetlerin kategorilerini, yani toposları inceler. Toposlar, değişen kümelerden oluşan bir evren gibi davranır. Her toposun bir iç mantığı vardır ve geometrideki demet teorisi ile küme teorisindeki zorlamanın aynı inşa olduğu ortaya çıkar. Dönüm noktası, geometrik bir teorinin sınıflandıran toposudur. Bu kitabın yanında F2 Mantık da gerekir.
 
 ## F14 Monoidal Kategoriler
 
-Bölüm 10, monoidal kategorilerin tanımlarını ve tutarlılık teoremini verdi. F14 bunları geliştirir: örgülü ve simetrik monoidal kategoriler, düaller ve rijit kategoriler ve bunlarla çizerek hesap yapan dizgi diyagramları. Kilometre taşı Tannaka yeniden inşasıdır: sonlu bir grup, temsillerinin kategorisinden ve unutkan funktörden geri kazanılır. Bu kitabın yanında A8 Sonlu Grupların Temsilleri de gerekir.
+Bölüm 10, monoidal kategorilerin tanımlarını ve tutarlılık teoremini verdi. F14 bunları geliştirir: örgülü ve simetrik monoidal kategoriler, düaller ve rijit kategoriler ve bunlarla çizerek hesap yapan dizgi diyagramları. Dönüm noktası Tannaka yeniden inşasıdır: sonlu bir grup, temsillerinin kategorisinden ve unutkan funktörden geri kazanılır. Bu kitabın yanında A8 Sonlu Grupların Temsilleri de gerekir.
 
 ## F15 Modern Matematik Tarihi
 

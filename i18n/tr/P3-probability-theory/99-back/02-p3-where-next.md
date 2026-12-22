@@ -14,7 +14,7 @@ Bölüm 12 ve 13 zaman içindeki süreçlere ilk bir bakış attı ve P4 bunlar�
 
 ## D4 Olasılıksal Yöntem
 
-Belli bir özelliğe sahip bir çizgenin var olduğunu göstermek için rastgele bir çizge seçilir ve özelliğin pozitif olasılıkla geçerli olduğu ispatlanır. D4 bu yöntemi öğretir. Bölüm 2'deki birinci ve ikinci momentleri, Bölüm 3'teki Borel ve Cantelli lemmalarını, Bölüm 8'deki seyrek olaylara ilişkin sınırları kullanır. Maruz bırakma martingalleri ve sınırlı farklar eşitsizliği Kısım 10.8'den gelir. Dönüm noktası, monoton özelliklerin eşikleri üzerine Park ve Pham (2022) teoremidir. D3 Çizge Teorisi de gerekir.
+Belli bir özelliğe sahip bir çizgenin var olduğunu göstermek için rastgele bir çizge seçilir ve özelliğin pozitif olasılıkla geçerli olduğu ispatlanır. D4 bu yöntemi öğretir. Bölüm 2'deki birinci ve ikinci momentleri, Bölüm 3'teki Borel ve Cantelli lemmalarını, Bölüm 8'deki seyrek olaylara ilişkin sınırları kullanır. Açığa çıkarma martingalleri ve sınırlı farklar eşitsizliği Kısım 10.8'den gelir. Dönüm noktası, monoton özelliklerin eşikleri üzerine Park ve Pham (2022) teoremidir. D3 Çizge Teorisi de gerekir.
 
 ## P7 Matematiksel İstatistik ve P8 Yüksek Boyutlu Olasılık
 

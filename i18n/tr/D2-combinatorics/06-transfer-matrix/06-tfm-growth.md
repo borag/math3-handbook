@@ -10,7 +10,7 @@ Rasyonel bir üreteç fonksiyon kesin sayıları verir, ama çoğu zaman sayıla
 
 ## Baskın kök
 
-$a_n$ dizisinin rasyonel üreteç fonksiyonu $P(x)/Q(x)$ olsun, $Q(0) = 1$ olsun ve birbirinden farklı $\lambda_i$ sayılarıyla $Q(x) = \prod_i (1 - \lambda_i x)^{e_i}$ yazın. D1'in kısmi kesirleri (@rem:gf-partial-fractions) gereğince, büyük $n$ için $a_n$ dizisi $p_i(n) \lambda_i^n$ biçimindeki terimlerin toplamıdır. Burada $p_i$, derecesi $e_i$'den küçük bir polinomdur. Bir $\lambda_i$, örneğin $\rho$, mutlak değerce diğerlerinin hepsinden büyükse ve $e_i = 1$ ise onun terimi baskın çıkar:
+$a_n$ dizisinin rasyonel üreteç fonksiyonu $P(x)/Q(x)$ olsun, $Q(0) = 1$ olsun ve birbirinden farklı $\lambda_i$ sayılarıyla $Q(x) = \prod_i (1 - \lambda_i x)^{e_i}$ yazın. D1'in basit kesirleri (@rem:gf-partial-fractions) gereğince, büyük $n$ için $a_n$ dizisi $p_i(n) \lambda_i^n$ biçimindeki terimlerin toplamıdır. Burada $p_i$, derecesi $e_i$'den küçük bir polinomdur. Bir $\lambda_i$, örneğin $\rho$, mutlak değerce diğerlerinin hepsinden büyükse ve $e_i = 1$ ise onun terimi baskın çıkar:
 $$ a_n = C \rho^n + O(r^n) \quad \text{şu koşulu sağlayan her } r \text{ için: } \lvert \lambda_j \rvert < r < \rho \text{, her } j \ne i , $$ {#eq:tfm-dominant}
 burada $C$ bir sabittir ve $P$ polinomunda $1 - \rho x$ çarpanı yoksa $C$ sıfır değildir. Bir çizgedeki yürüyüşler için @prop:tfm-cramer-entries gereğince $\lambda_i$ sayıları $A$ matrisinin özdeğerleridir, çünkü $x^m p_A(1/x) = \prod (1 - \lambda x)$ eşitliği, özdeğerler katlılıklarıyla alınarak geçerlidir. Negatif olmayan elemanlı bir matris için böyle bir $\rho$'nun ne zaman var olduğunu Perron ve Frobenius teoremi söyler.
 

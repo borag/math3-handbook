@@ -96,7 +96,7 @@ $y(1) = y_0$ koşulu $C = 1 + 1/y_0 > 1$ verir. Çözüm $t \to C$ iken sonsuza 
 :::
 
 ::: solution exr:foe-homogeneous
-Burada $F(v) = v^2 + 2v$ ve @eq:foe-homogeneous-v denklemi $t v' = v^2 + v$'dir. $v^2 + v = 0$ denkleminin kökleri $y = 0$ ve $y = -t$ ışınlarını verir. Diğer çözümler için kısmi kesirler şunu verir:
+Burada $F(v) = v^2 + 2v$ ve @eq:foe-homogeneous-v denklemi $t v' = v^2 + v$'dir. $v^2 + v = 0$ denkleminin kökleri $y = 0$ ve $y = -t$ ışınlarını verir. Diğer çözümler için basit kesirler şunu verir:
 $$ \ln \Big| \frac{v}{v + 1} \Big| = \ln t + c , \qquad \frac{v}{v + 1} = Ct , \qquad v = \frac{Ct}{1 - Ct} , $$
 Dolayısıyla $y = Ct^2/(1 - Ct)$ olur. $y(1) = 1$ değeri $C = \frac12$ verir ve $y = t^2/(2 - t)$, $t \to 2$ iken sonsuza ıraksar.
 :::

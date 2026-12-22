@@ -46,7 +46,7 @@ Büyük $R$ için $S_R$ üzerinde $|P/Q| \le K/R^2$ olur, yani $R M(R) \to 0$ ve
 ::: example ex:res-quartic-integral ($1/(1 + x^4)$ integrali)
 $1 + z^4$'ün üst yarı düzlemdeki sıfırları $a_0 = e^{i\pi/4}$ ve $a_1 = e^{3i\pi/4}$'tür. Bunların rezidüleri $-\frac{a_0}{4}$ ve $-\frac{a_1}{4}$'tür (@ex:res-quartic). Burada $a_0 + a_1 = i\sqrt2$ olur ve
 $$ \int_{-\infty}^{\infty} \frac{dx}{1 + x^4} = 2\pi i \Big( -\frac{i\sqrt2}{4} \Big) = \frac{\pi}{\sqrt2} \approx 2.2214 . $$
-Integrand çifttir, bu yüzden $\int_0^\infty \frac{dx}{1 + x^4} = \frac{\pi}{2\sqrt2}$ olur. N1'de bu integral, iki ikinci dereceden çarpanla kısmi kesirlere ayırmayı gerektirir.
+Integrand çifttir, bu yüzden $\int_0^\infty \frac{dx}{1 + x^4} = \frac{\pi}{2\sqrt2}$ olur. N1'de bu integral, iki ikinci dereceden çarpanla basit kesirlere ayırmayı gerektirir.
 :::
 
 ::: example ex:res-two-quadratics (İki ikinci dereceden çarpan)

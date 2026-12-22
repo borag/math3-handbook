@@ -71,7 +71,7 @@ $n$ tam sayı ise aynı ispat negatif çözümler için ve $y \ne 0$ olan bir ar
 ::: example ex:foe-logistic-bernoulli (Yine lojistik denklem)
 @eq:foe-logistic lojistik denklemi $y' - r y = -(r/K) y^2$ biçimindedir, yani $n = 2$ olan bir Bernoulli denklemidir. $w = 1/y$ ile @eq:foe-bernoulli-linear denklemi $w' + r w = r/K$ olur ve çözümleri $w = 1/K + C e^{-rt}$ fonksiyonlarıdır. Dolayısıyla şu bulunur:
 $$ y(t) = \frac{1}{1/K + C e^{-rt}} = \frac{K}{1 + KC e^{-rt}} , $$
-$y(0) = y_0$ koşulu $KC = K/y_0 - 1$ verir. Bu, N1'deki formüldür ve şimdi kısmi kesirler kullanmadan bulundu.
+$y(0) = y_0$ koşulu $KC = K/y_0 - 1$ verir. Bu, N1'deki formüldür ve şimdi basit kesirler kullanmadan bulundu.
 :::
 
 ::: example ex:foe-bernoulli-linear (Patlayan bir Bernoulli denklemi)

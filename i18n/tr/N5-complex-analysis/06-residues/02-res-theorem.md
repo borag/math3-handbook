@@ -49,11 +49,11 @@ Teorem ayrıca birçok rezidüyü tek bir rezidüyle değiştirir. Şu integrali
 $$ \oint_{C(0, 2)} \frac{dz}{(z^5 - 1)(z - 3)} . $$
 Beş birim kök çemberin içindedir, $3$ ise dışındadır. Paydanın derecesi $6$'dır, bu yüzden $\infty$ noktasındaki rezidü $0$'dır. @eq:res-sphere-sum gereğince içerideki beş rezidünün toplamı $-\operatorname{Res}(f, 3) = -\frac{1}{3^5 - 1} = -\frac{1}{242}$ olur ve integral $-\frac{2\pi i}{242} = -\frac{\pi i}{121}$ bulunur.
 
-Rezidüler kısmi kesirleri de verir. $R = \frac{P}{Q}$ ve $\deg P < \deg Q$ olsun, $Q$'nun $a_1, \dots, a_n$ sıfırları da basit olsun. $a_j$ yakınında $R(z) - \frac{\operatorname{Res}(R, a_j)}{z - a_j}$ fonksiyonu, @prop:res-simple-pole gereğince sınırlıdır. Bu yüzden
+Rezidüler basit kesirleri de verir. $R = \frac{P}{Q}$ ve $\deg P < \deg Q$ olsun, $Q$'nun $a_1, \dots, a_n$ sıfırları da basit olsun. $a_j$ yakınında $R(z) - \frac{\operatorname{Res}(R, a_j)}{z - a_j}$ fonksiyonu, @prop:res-simple-pole gereğince sınırlıdır. Bu yüzden
 $$ D(z) = R(z) - \sum_{j=1}^{n} \frac{\operatorname{Res}(R, a_j)}{z - a_j} $$
 rasyonel fonksiyonunun kutbu yoktur ve bir polinomdur. $z \to \infty$ iken $0$'a yakınsar, dolayısıyla $D = 0$ olur. Bu, şu formülü ispatlar:
 $$ \frac{P(z)}{Q(z)} = \sum_{j=1}^{n} \frac{P(a_j)}{Q'(a_j)} \cdot \frac{1}{z - a_j} , $$ {#eq:res-partial-fractions}
-Bu, N1'deki kısmi kesirlerin (@thm:partial-fractions) karmaşık biçimidir. Her katsayı tek bir değer hesabıyla bulunur ve çözülecek bir doğrusal denklem sistemi yoktur.
+Bu, N1'deki basit kesirlerin (@thm:partial-fractions) karmaşık biçimidir. Her katsayı tek bir değer hesabıyla bulunur ve çözülecek bir doğrusal denklem sistemi yoktur.
 
 ::: example ex:res-partial-fractions (İki ayrıştırma)
 $\frac{1}{z^2 - 1}$ için $a = \pm 1$ noktalarındaki $\frac{1}{2a}$ değerleri şunu verir:

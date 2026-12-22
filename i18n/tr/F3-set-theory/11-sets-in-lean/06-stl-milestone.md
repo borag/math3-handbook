@@ -1,14 +1,14 @@
 ---
-title: Lean'de kilometre taşı
+title: Lean'de dönüm noktası
 source: content/F3-set-theory/11-sets-in-lean/06-stl-milestone.md
 source_hash: "232cb559"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu cildin kilometre taşı, $2^{\aleph_0} \ne \aleph_\omega$ olduğunu söyleyen teoremdir (@cor:cof-continuum-not-aleph-omega). Teorem, önceki bölümlerin iki sonucuna dayanır: sonsuz $\kappa$ için $\kappa \cdot \kappa = \kappa$ (@thm:crd-hessenberg) ve König teoremi (@thm:cof-konig). Mathlib üçünü de ispatlar.
+Bu cildin dönüm noktası, $2^{\aleph_0} \ne \aleph_\omega$ olduğunu söyleyen teoremdir (@cor:cof-continuum-not-aleph-omega). Teorem, önceki bölümlerin iki sonucuna dayanır: sonsuz $\kappa$ için $\kappa \cdot \kappa = \kappa$ (@thm:crd-hessenberg) ve König teoremi (@thm:cof-konig). Mathlib üçünü de ispatlar.
 
-::: theorem thm:stl-milestone (Mathlib'de kilometre taşı)
+::: theorem thm:stl-milestone (Mathlib'de dönüm noktası)
 Mathlib şu üç teoremi ispatlar.
 
 1. Her sonsuz $\kappa$ kardinali için $\kappa \cdot \kappa = \kappa$.

@@ -43,7 +43,7 @@ Bir nüfus sonsuza kadar $e^{rt}$ gibi büyüyemez: yiyecek tükenir. 1838'de Ve
 $$ y' = r y \left( 1 - \frac{y}{K} \right), \qquad r, K > 0 . $$ {#eq:ode-logistic}
 Küçük $y$ için parantez içindeki çarpan 1'e yakındır ve $y$, $e^{rt}$ gibi büyür. $K$ yakınında çarpan 0'a yakındır ve büyüme durur. $y = 0$ ve $y = K$ sabit fonksiyonları çözümdür.
 
-$0 < y_0 < K$ olsun. Değişkenleri ayırın ve $\dfrac{K}{y(K - y)} = \dfrac1y + \dfrac{1}{K - y}$ kısmi kesirlerini kullanın:
+$0 < y_0 < K$ olsun. Değişkenleri ayırın ve $\dfrac{K}{y(K - y)} = \dfrac1y + \dfrac{1}{K - y}$ basit kesirlerini kullanın:
 $$ \int \frac{K\,dy}{y(K - y)} = \ln \frac{y}{K - y} = rt + C . $$
 $t = 0$ için $C = \ln(y_0/(K - y_0))$ bulunur. $y$ için çözersek şunu elde ederiz:
 $$ y(t) = \frac{K}{1 + \left( \dfrac{K}{y_0} - 1 \right) e^{-rt}} . $$ {#eq:ode-logistic-solution}

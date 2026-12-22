@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sinüsün basit sıfırları $0, \pm 1, \pm 2, \dots$ sayılarıdır (@prop:cps-trig-zeros). Euler'in çarpımı, $n$ ve $-n$ için olan çarpanları eşler, çünkü $(1 - z/n)(1 + z/n) = 1 - z^2/n^2$. İspat logaritmik türevleri karşılaştırır ve bunun için kotanjantın kısmi kesirlerin toplamı olarak yazılmasına ihtiyaç duyar.
+Sinüsün basit sıfırları $0, \pm 1, \pm 2, \dots$ sayılarıdır (@prop:cps-trig-zeros). Euler'in çarpımı, $n$ ve $-n$ için olan çarpanları eşler, çünkü $(1 - z/n)(1 + z/n) = 1 - z^2/n^2$. İspat logaritmik türevleri karşılaştırır ve bunun için kotanjantın basit kesirlerin toplamı olarak yazılmasına ihtiyaç duyar.
 
 ## Kotanjant
 
-::: proposition prop:ent-cotangent (Kotanjantın kısmi kesirleri)
+::: proposition prop:ent-cotangent (Kotanjantın basit kesirleri)
 $z \in \mathbb{C} \setminus \mathbb{Z}$ için şu eşitlik geçerlidir:
 $$ \pi \cot \pi z = \frac{1}{z} + \sum_{n=1}^{\infty} \frac{2z}{z^2 - n^2} = \lim_{N \to \infty} \sum_{n = -N}^{N} \frac{1}{z - n} , $$ {#eq:ent-cotangent}
 ve seri $\mathbb{C} \setminus \mathbb{Z}$ üzerinde yerel düzgün yakınsar.

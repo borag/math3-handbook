@@ -10,7 +10,7 @@ Bir üreteç fonksiyon, $Q(0) \ne 0$ olan iki polinomun $P(x)/Q(x)$ oranı oldu�
 
 ## İndirgeme bağıntıları ve kesirler
 
-@thm:gf-rational gereğince, bir $(a_n)$ dizisi $n \ge k$ için $a_n = c_1 a_{n-1} + \dots + c_k a_{n-k}$ bağıntısını ancak ve ancak üreteç fonksiyonu $Q(x) = 1 - c_1 x - \dots - c_k x^k$ ve $\deg P < k$ olmak üzere $P(x)/Q(x)$ ise sağlar. Kural yalnızca $n \ge k + d$ için geçerliyse, aynı ispat $\deg P < k + d$ verir. D1, kısmi kesirlerle (@rem:gf-partial-fractions) $a_n$'yi, $Q$'nun her $1/r_i$ kökü için bir tane olmak üzere $q_i(n) r_i^n$ terimlerinin toplamı olarak yazdı. Burada $q_i$, derecesi kökün katlılığından küçük bir polinomdur.
+@thm:gf-rational gereğince, bir $(a_n)$ dizisi $n \ge k$ için $a_n = c_1 a_{n-1} + \dots + c_k a_{n-k}$ bağıntısını ancak ve ancak üreteç fonksiyonu $Q(x) = 1 - c_1 x - \dots - c_k x^k$ ve $\deg P < k$ olmak üzere $P(x)/Q(x)$ ise sağlar. Kural yalnızca $n \ge k + d$ için geçerliyse, aynı ispat $\deg P < k + d$ verir. D1, basit kesirlerle (@rem:gf-partial-fractions) $a_n$'yi, $Q$'nun her $1/r_i$ kökü için bir tane olmak üzere $q_i(n) r_i^n$ terimlerinin toplamı olarak yazdı. Burada $q_i$, derecesi kökün katlılığından küçük bir polinomdur.
 
 Buradan iki sonuç çıkar ve bunları bölüm boyunca kullanırız. $Q(x)$ paydası indirgeme bağıntısını verir, bu yüzden $Q$'yu ve ilk birkaç terimi bilmek yeter. Ayrıca $|r_i|$ değeri en büyük olan terim, $a_n$'nin büyümesini belirler. Bölümün geri kalanı, indirgeme bağıntısını önce yazmadan $Q$'yu bir determinant olarak bulur.
 
@@ -51,7 +51,7 @@ $$ c(n) = \frac{n^{s-1}}{(s - 1)! \, v_1 v_2 \cdots v_s} + (\text{derecesi en ç
 :::
 
 ::: proof
-İlk iddia, @thm:tfm-quasipolynomial teoreminin @eq:tfm-coins için söylediğidir. Değerlerin en büyük ortak böleni 1 olsun ve $\zeta \ne 1$ paydanın bir kökü olsun. Her $i$ için $\zeta^{v_i} = 1$ ise, $g = \gcd(v_1, \dots, v_s) = 1$ sayısı $v_i$'lerin tam sayı katlarının toplamı olduğundan $\zeta^g = 1$ olur ve $\zeta = 1$ çıkar. Demek ki bir çarpan $\zeta$'da sıfır olmaz ve $\zeta$'nın katlılığı en çok $s - 1$'dir. Bu kökün kısmi kesirlerdeki terimlerinin $n$ cinsinden derecesi en çok $s - 2$'dir. 1 kökü, $j \le s$ için $b_j/(1 - x)^j$ terimlerini verir. Kısmi kesirleri $(1 - x)^s$ ile çarpıp $x = 1$ koyun: $b_s$ dışındaki bütün terimler sıfır olur. $1 - x^v = (1 - x)(1 + x + \dots + x^{v-1})$ olduğundan
+İlk iddia, @thm:tfm-quasipolynomial teoreminin @eq:tfm-coins için söylediğidir. Değerlerin en büyük ortak böleni 1 olsun ve $\zeta \ne 1$ paydanın bir kökü olsun. Her $i$ için $\zeta^{v_i} = 1$ ise, $g = \gcd(v_1, \dots, v_s) = 1$ sayısı $v_i$'lerin tam sayı katlarının toplamı olduğundan $\zeta^g = 1$ olur ve $\zeta = 1$ çıkar. Demek ki bir çarpan $\zeta$'da sıfır olmaz ve $\zeta$'nın katlılığı en çok $s - 1$'dir. Bu kökün basit kesirlerdeki terimlerinin $n$ cinsinden derecesi en çok $s - 2$'dir. 1 kökü, $j \le s$ için $b_j/(1 - x)^j$ terimlerini verir. Basit kesirleri $(1 - x)^s$ ile çarpıp $x = 1$ koyun: $b_s$ dışındaki bütün terimler sıfır olur. $1 - x^v = (1 - x)(1 + x + \dots + x^{v-1})$ olduğundan
 $$ b_s = \prod_{i=1}^{s} \frac{1}{1 + x + \dots + x^{v_i - 1}} \bigg|_{x = 1} = \frac{1}{v_1 \cdots v_s} , $$
 ve $[x^n] (1 - x)^{-s} = \binom{n + s - 1}{s - 1} = n^{s-1}/(s - 1)! + (n \text{'nin daha düşük kuvvetleri})$ olur.
 :::
@@ -66,7 +66,7 @@ Madenî paraların $g > 1$ olan bir ortak böleni varsa yalnızca $g$'nin katlar
 
 ## En çok üç parçalı bölüntüler
 
-Eşlenik bölüntüye geçilerek görüldüğü gibi, $n$'nin en çok üç parçalı bölüntüleri, $n$'nin parçaları 1, 2 ve 3 arasından seçilen bölüntüleri kadardır, yani bu üç madenî parayla $n$ tutarının ödenme yolları kadardır. Bunların sayısına $p_3(n)$ deyin. $(1 - x)(1 - x^2)(1 - x^3)$ paydasının 1 kökü üç kez, $-1$ kökü bir kez, 1'den farklı iki küp birim kökü $\omega, \omega^2$ de birer kez bulunur. Kısmi kesirler şunu verir:
+Eşlenik bölüntüye geçilerek görüldüğü gibi, $n$'nin en çok üç parçalı bölüntüleri, $n$'nin parçaları 1, 2 ve 3 arasından seçilen bölüntüleri kadardır, yani bu üç madenî parayla $n$ tutarının ödenme yolları kadardır. Bunların sayısına $p_3(n)$ deyin. $(1 - x)(1 - x^2)(1 - x^3)$ paydasının 1 kökü üç kez, $-1$ kökü bir kez, 1'den farklı iki küp birim kökü $\omega, \omega^2$ de birer kez bulunur. Basit kesirler şunu verir:
 $$ p_3(n) = \frac{6n^2 + 36n + 47}{72} + \frac{(-1)^n}{8} + \frac{2}{9} \cos \frac{2\pi n}{3} . $$ {#eq:tfm-three-parts}
 Bu, periyodu 6 ve derecesi 2 olan, baş terimi @eq:tfm-coin-leading içindeki $n^2/12$ olan bir yarı polinomdur. İlk terim $(n + 3)^2/12 - 7/72$'dir ve $7/72 + 1/8 + 2/9 = 32/72 < 1/2$ olur. Böylece $p_3(n)$, $(n + 3)^2/12$'ye en yakın tam sayıdır. $n = 6$ için bu $81/12 = 6.75$ eder ve 7'ye yuvarlanır: bölüntüler $6$, $5 + 1$, $4 + 2$, $3 + 3$, $4 + 1 + 1$, $3 + 2 + 1$ ve $2 + 2 + 2$'dir.
 

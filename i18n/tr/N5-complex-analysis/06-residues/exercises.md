@@ -49,7 +49,7 @@ $a > 1$ olsun.
 ::: exercise exr:res-sum-n2-plus-1 {level=2}
 1. $\sum_{n=1}^{\infty} \frac{1}{n^2 + 1} = \frac{\pi \coth \pi - 1}{2} \approx 1.0767$ olduğunu gösterin.
 2. @eq:res-sum-b içinde $n = 0$ terimlerini çıkararak $b \to 0$ alın ve @prop:res-basel sonucunu yeniden elde edin.
-3. @thm:res-series-sum sonucunu kullanarak $\sum_{n=1}^{\infty} \frac{1}{4n^2 - 1} = \frac12$ olduğunu gösterin ve değeri kısmi kesirlere ayırarak kontrol edin.
+3. @thm:res-series-sum sonucunu kullanarak $\sum_{n=1}^{\infty} \frac{1}{4n^2 - 1} = \frac12$ olduğunu gösterin ve değeri basit kesirlere ayırarak kontrol edin.
 :::
 
 ::: exercise exr:res-rational-sum-zero {level=2}
@@ -101,7 +101,7 @@ burada $b$, $R$ fonksiyonunun kutupları üzerinden değişir ve $z^{a-1}$, @eq:
 2. $P/Q$ için $\deg Q \ge \deg P + 2$ olsun ve $Q$'nun gerçek sıfırları basit olsun. Şunu gösterin:
 $$ \operatorname{PV} \int_{-\infty}^{\infty} \frac{P(x)}{Q(x)} \, dx = 2\pi i \sum_{\operatorname{Im} a > 0} \operatorname{Res}\Big( \frac{P}{Q}, a \Big) + \pi i \sum_{a \in \mathbb{R}} \operatorname{Res}\Big( \frac{P}{Q}, a \Big) , $$
 burada esas değer her gerçek sıfırda alınır.
-3. $\operatorname{PV} \int_{-\infty}^{\infty} \frac{dx}{(x - 1)(x^2 + 1)} = -\frac{\pi}{2}$ olduğunu gösterin ve değeri kısmi kesirlere ayırarak kontrol edin.
+3. $\operatorname{PV} \int_{-\infty}^{\infty} \frac{dx}{(x - 1)(x^2 + 1)} = -\frac{\pi}{2}$ olduğunu gösterin ve değeri basit kesirlere ayırarak kontrol edin.
 :::
 
 ::: exercise exr:res-gamma-reflection {level=4 source=steinshakarchi2003}

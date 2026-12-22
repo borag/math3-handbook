@@ -40,7 +40,7 @@ Bu değer $\lambda = 1$ için 0'dır, başka yerlerde pozitiftir, çünkü $\lam
 
 $X_1, X_2, \dots$, $f(\cdot\,; \theta_0)$ yoğunluklu b.a.d. değişkenler olsun ve şu tanımı yapalım:
 $$ M(\theta) = E_{\theta_0} \ln f(X; \theta) . $$
-$E_{\theta_0} |\ln f(X; \theta)| < \infty$ ise kuvvetli yasa (@thm:strong-law), her sabit $\theta$ için olasılık 1 ile $\frac1n \ell_n(\theta) \to M(\theta)$ olduğunu verir. $M(\theta_0) - M(\theta)$ farkı tam olarak $D(f_{\theta_0} \,\|\, f_\theta)$'dır; burada $f_\theta = f(\cdot\,; \theta)$. @thm:mle-gibbs gereğince bu fark, $f_\theta \neq f_{\theta_0}$ olduğunda pozitiftir. Model [[identifiable-model|tanımlanabilir]] (@def:pest-identifiable) olduğunda bu, her $\theta \neq \theta_0$ için geçerlidir. Böylece $M$ limiti, tek maksimumunu gerçek değerde alır.
+$E_{\theta_0} |\ln f(X; \theta)| < \infty$ ise güçlü yasa (@thm:strong-law), her sabit $\theta$ için olasılık 1 ile $\frac1n \ell_n(\theta) \to M(\theta)$ olduğunu verir. $M(\theta_0) - M(\theta)$ farkı tam olarak $D(f_{\theta_0} \,\|\, f_\theta)$'dır; burada $f_\theta = f(\cdot\,; \theta)$. @thm:mle-gibbs gereğince bu fark, $f_\theta \neq f_{\theta_0}$ olduğunda pozitiftir. Model [[identifiable-model|tanımlanabilir]] (@def:pest-identifiable) olduğunda bu, her $\theta \neq \theta_0$ için geçerlidir. Böylece $M$ limiti, tek maksimumunu gerçek değerde alır.
 
 @fig:mle-kl içindeki resim bunu üstel model için gösterir. Tek bir örneklem için $\frac1n \ell_n(\lambda) = \ln\lambda - \lambda \bar x$ olur ve tepe noktası $\frac{1}{\bar x}$'dedir. Simülasyonla üretilen iki örneklemin $\bar x$ değerleri $0.8355$ ve $1.0377$'dir, bu yüzden tepeler $1.197$ ve $0.964$'tedir. $n$ büyüdükçe rastgele eğri $M$'ye, tepesi de $M$'nin tepesine yaklaşır. Olabilirliği maksimize etmek, limitte, gerçek dağılımdan ıraksamayı minimize etmektir.
 
@@ -57,7 +57,7 @@ $\Theta = \{\theta_0, \theta_1, \dots, \theta_k\}$ sonlu olsun, model tanımlana
 :::
 
 ::: proof
-Her $j \ge 1$ için kuvvetli yasa, olasılık 1 ile $\frac1n \big(\ell_n(\theta_j) - \ell_n(\theta_0)\big) \to M(\theta_j) - M(\theta_0) = -D(f_{\theta_0} \,\|\, f_{\theta_j})$ olduğunu verir. Limit, @thm:mle-gibbs ve tanımlanabilirlik nedeniyle negatiftir. Böylece her $j$ için, olasılık 1 ile sonlu olan rastgele bir $N_j$ vardır ve $n \ge N_j$ olan bütün $n$ için $\ell_n(\theta_j) < \ell_n(\theta_0)$ olur. $n \ge \max_j N_j$ için $\theta_0$ tek maksimumdur.
+Her $j \ge 1$ için güçlü yasa, olasılık 1 ile $\frac1n \big(\ell_n(\theta_j) - \ell_n(\theta_0)\big) \to M(\theta_j) - M(\theta_0) = -D(f_{\theta_0} \,\|\, f_{\theta_j})$ olduğunu verir. Limit, @thm:mle-gibbs ve tanımlanabilirlik nedeniyle negatiftir. Böylece her $j$ için, olasılık 1 ile sonlu olan rastgele bir $N_j$ vardır ve $n \ge N_j$ olan bütün $n$ için $\ell_n(\theta_j) < \ell_n(\theta_0)$ olur. $n \ge \max_j N_j$ için $\theta_0$ tek maksimumdur.
 :::
 
 Bir parametre aralığında, her sabit $\theta$ için yakınsama tek başına yetmez: rastgele eğrilerin $\theta_0$'dan uzakta yüksek bir sivri tepesi olabilir. İçbükeylik bunu dışlar ve birçok modelde geçerlidir: Bernoulli, Poisson ve üstel modeller ile doğal parametresinde her üstel aile (@prop:mle-expfam) bunlara örnektir.

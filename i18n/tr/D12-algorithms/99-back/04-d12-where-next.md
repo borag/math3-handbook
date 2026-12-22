@@ -10,7 +10,7 @@ Artık bir algoritmanın doğruluğunu bir değişmezle ispatlayabilir, maliyeti
 
 ## D14 Hesaplama Karmaşıklığı
 
-Bölüm 11, P ve NP sınıflarını Turing makineleri ve kullandıkları zamanla tanımladı ve iki sınıfın eşit olup olmadığını açık bıraktı. D14 bellek alanı, polinom hiyerarşisi, rastgele sınıflar, devreler ve sayma konularıyla ve sorunun neden zor olduğunu açıklayan engellerle devam eder. Kilometre taşı PCP teoremidir. Bu kitabın yanında F5 ve D4 de gerekir.
+Bölüm 11, P ve NP sınıflarını Turing makineleri ve kullandıkları zamanla tanımladı ve iki sınıfın eşit olup olmadığını açık bıraktı. D14 bellek alanı, polinom hiyerarşisi, rastgele sınıflar, devreler ve sayma konularıyla ve sorunun neden zor olduğunu açıklayan engellerle devam eder. Dönüm noktası PCP teoremidir. Bu kitabın yanında F5 ve D4 de gerekir.
 
 ## D15 Rastgele Algoritmalar
 

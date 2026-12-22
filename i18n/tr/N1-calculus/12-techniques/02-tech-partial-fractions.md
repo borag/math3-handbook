@@ -1,12 +1,12 @@
 ---
-title: Kısmi kesirler
+title: Basit kesirler
 source: content/N1-calculus/12-techniques/02-tech-partial-fractions.md
 source_hash: "f87a3ba4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Rasyonel fonksiyon, iki polinomun $P/Q$ oranıdır. Okulda kesirleri toplarsınız: $\frac{4/3}{x - 1} + \frac{5/3}{x + 2} = \frac{3x + 1}{(x - 1)(x + 2)}$. Kısmi kesirler ise ters yönde gider: bir rasyonel fonksiyonu basit parçalara ayırırlar ve her basit parçanın ters türevi tabloda vardır. @fig:tech-partial-fractions bu örnek için ayırmayı gösterir.
+Rasyonel fonksiyon, iki polinomun $P/Q$ oranıdır. Okulda kesirleri toplarsınız: $\frac{4/3}{x - 1} + \frac{5/3}{x + 2} = \frac{3x + 1}{(x - 1)(x + 2)}$. Basit kesirler ise ters yönde gider: bir rasyonel fonksiyonu basit parçalara ayırırlar ve her basit parçanın ters türevi tabloda vardır. @fig:tech-partial-fractions bu örnek için ayırmayı gösterir.
 
 ::: figure fig:tech-partial-fractions {fig=n1-partial-fractions width=1}
 $f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$ rasyonel fonksiyonu (koyu) ve iki basit parçası $\frac{4/3}{x - 1}$ ile $\frac{5/3}{x + 2}$ (açık ve kesikli). Her parçanın bir kutbu vardır, $f$'nin ise iki kutbu da vardır. Her $x$ için $f$'nin yüksekliği iki yüksekliğin toplamıdır; $x = 3$ için bu $\frac23 + \frac13 = 1$ olur.
@@ -23,7 +23,7 @@ $$ \int_2^4 \frac{3x + 1}{(x - 1)(x + 2)} \, dx = \Big[ \tfrac43 \ln(x - 1) + \t
 
 Gerçek katsayılı ikinci dereceden bir $x^2 + px + q$ polinomunun gerçek kökü yoksa, yani $p^2 < 4q$ ise, bu polinoma indirgenemez denir. Tam kareye tamamlama $x^2 + px + q = (x + p/2)^2 + d^2$ verir; burada $d = \sqrt{q - p^2/4} > 0$. Bu polinomun, gerçek olmayan iki karmaşık kökü vardır: $z = -p/2 \pm i d$.
 
-::: theorem thm:partial-fractions (Kısmi kesirler)
+::: theorem thm:partial-fractions (Basit kesirler)
 $P$ ve $Q$ gerçek katsayılı polinomlar olsun; $\deg P < \deg Q$ olsun ve $Q$'nun baş katsayısı 1 olsun. Şunu varsayalım:
 $$ Q(x) = (x - a_1)^{m_1} \cdots (x - a_r)^{m_r} \, (x^2 + p_1 x + q_1)^{n_1} \cdots (x^2 + p_s x + q_s)^{n_s} , $$
 burada $a_i$ birbirinden farklı gerçek sayılardır ve $x^2 + p_j x + q_j$ birbirinden farklı indirgenemez ikinci derece polinomlardır. O zaman, $Q(x) \ne 0$ olan her $x$ için şu eşitliği sağlayan $A_{ik}$, $B_{jk}$ ve $C_{jk}$ gerçek sayıları vardır:
@@ -78,7 +78,7 @@ Teorem $\deg P < \deg Q$ ister. $\frac{x^2}{x^2 - 1}$ için $\frac{A}{x - 1} + \
 :::
 
 ::: check chk:tech-partial-fractions
-1. $\frac{1}{x^2 - 4}$ ifadesini kısmi kesirlere ayırın.
+1. $\frac{1}{x^2 - 4}$ ifadesini basit kesirlere ayırın.
 2. $\int_3^5 \frac{dx}{x^2 - 4}$ integralini hesaplayın.
 3. @thm:partial-fractions, $\frac{x}{(x^2 + 1)^2}$ için hangi biçimi verir ve bir ters türev nedir?
 :::

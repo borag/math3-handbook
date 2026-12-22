@@ -97,7 +97,7 @@ reviewed_by: ""
 ::: solution exr:res-sum-n2-plus-1
 1. $b = 1$ için @eq:res-sum-b ile $1 + 2 \sum_{n \ge 1} \frac{1}{n^2 + 1} = \pi \coth \pi$ olur.
 2. Aynı biçimde $\sum_{n \ge 1} \frac{1}{n^2 + b^2} = \frac{\pi b \coth \pi b - 1}{2b^2}$ olur. $w = \pi b$ ile $w \coth w = 1 + \frac{w^2}{3} + O(w^4)$ olduğundan sağ taraf $\frac{\pi^2}{6}$'ya yakınsar. Sol taraf, $\frac{1}{n^2}$ ile M-testi gereğince $\sum \frac{1}{n^2}$'ye yakınsar.
-3. $\pm \frac12$ kutupları tam sayı değildir. $\frac{\pi \cot \pi z}{4z^2 - 1}$ fonksiyonunun $\frac12$ noktasındaki rezidüsü $\frac{\pi \cot(\pi/2)}{4} = 0$'dır ve $-\frac12$ noktasında da aynıdır. Böylece $\sum_{n \in \mathbb{Z}} \frac{1}{4n^2 - 1} = 0$ olur, yani $-1 + 2\sum_{n \ge 1} \frac{1}{4n^2 - 1} = 0$. Kısmi kesirlere ayırmayla $\frac{1}{4n^2 - 1} = \frac12 \big( \frac{1}{2n - 1} - \frac{1}{2n + 1} \big)$ olur ve toplam sadeleşerek $\frac12$ verir.
+3. $\pm \frac12$ kutupları tam sayı değildir. $\frac{\pi \cot \pi z}{4z^2 - 1}$ fonksiyonunun $\frac12$ noktasındaki rezidüsü $\frac{\pi \cot(\pi/2)}{4} = 0$'dır ve $-\frac12$ noktasında da aynıdır. Böylece $\sum_{n \in \mathbb{Z}} \frac{1}{4n^2 - 1} = 0$ olur, yani $-1 + 2\sum_{n \ge 1} \frac{1}{4n^2 - 1} = 0$. Basit kesirlere ayırmayla $\frac{1}{4n^2 - 1} = \frac12 \big( \frac{1}{2n - 1} - \frac{1}{2n + 1} \big)$ olur ve toplam sadeleşerek $\frac12$ verir.
 :::
 
 ::: solution exr:res-rational-sum-zero
