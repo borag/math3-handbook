@@ -1,3 +1,4 @@
 # The labels of figs/C3/c3-bks-matmul.py in Turkish.
 'largest': 'en büyük'
 'mean': 'ortalama'
+'$error$': '$\text{hata}$'

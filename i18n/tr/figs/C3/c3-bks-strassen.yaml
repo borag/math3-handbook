@@ -1,3 +1,5 @@
 # The labels of figs/C3/c3-bks-strassen.py in Turkish.
 'bound': 'sınır'
 'observed': 'gözlenen'
+'$error$': '$\text{hata}$'
+'$levels$': '$\text{düzey}$'
