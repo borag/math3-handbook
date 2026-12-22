@@ -210,7 +210,7 @@ theorem gradient_theorem (f : ℝ × ℝ → ℝ) (γ : ℝ → ℝ × ℝ) (hf 
 3. $z = \rho e^{it}$ ve $S = |a_0| + \dots + |a_{n-1}|$ olsun. $\rho > 1$ olduğundan $k \le n - 1$ için $\rho^k \le \rho^{n-1}$'dir ve şu bulunur:
 $$ |p(z) - z^n| \le |a_{n-1}| \rho^{n-1} + \dots + |a_0| \le S \rho^{n-1} < \rho \cdot \rho^{n-1} = \rho^n = |z^n| . $$
 Yani $\boldsymbol{\gamma}_\rho$ ve $\boldsymbol{\delta}(t) = z^n = \rho^n e^{int}$, @exr:li-dog-leash alıştırmasının koşulunu sağlar. $\boldsymbol{\delta}(t) = (\rho^n \cos nt, \rho^n \sin nt)$ eğrisi, $\rho^n$ yarıçaplı çemberin etrafında saat yönünün tersine $n$ kez döner: $\mathbf{A}(\boldsymbol{\delta}) \cdot \boldsymbol{\delta}'$ integrandı $n$'dir ve $w(\boldsymbol{\delta}, \mathbf{0}) = n$'dir. Yani $w(\boldsymbol{\gamma}_\rho, \mathbf{0}) = n$.
-4. 1. ve 2. maddeler gereğince dolanım sayısı her $\rho$ için 0'dır ve 3. madde gereğince büyük $\rho$ için $n \ge 1$'dir. Bu çelişki, $p$'nin bir kökü olduğunu gösterir.
+4. 1\. ve 2. maddeler gereğince dolanım sayısı her $\rho$ için 0'dır ve 3. madde gereğince büyük $\rho$ için $n \ge 1$'dir. Bu çelişki, $p$'nin bir kökü olduğunu gösterir.
 :::
 
 ::: hint exr:li-flow-no-cycle

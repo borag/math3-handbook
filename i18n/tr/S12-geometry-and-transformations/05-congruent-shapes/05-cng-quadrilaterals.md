@@ -27,12 +27,12 @@ $ABCD$ bir paralelkenar olsun.
 :::
 
 ::: proof
-1. ve 2. maddeler. $AC$ köşegeni $AB$ ve $DC$ paralel doğrularını keser. @thm:apl-alternate gereğince $\angle BAC = \angle DCA$ olur. $AC$ aynı zamanda $AD$ ve $BC$ paralel doğrularını da keser, bu yüzden $\angle BCA = \angle DAC$ olur. $ABC$ ve $CDA$ üçgenlerinin ortak kenarı $AC$'dir ve bu kenarın uçlarındaki açılar eşittir. @thm:cng-asa gereğince $ABC \cong CDA$ olur. Böylece $AB = CD$, $BC = DA$ ve $\angle B = \angle D$ bulunur. $A$ açısı, $BAC$ ve $CAD$ açılarının toplamıdır. $C$ açısı da bunlara eşit iki açının toplamıdır. Böylece $\angle A = \angle C$ olur.
+1\. ve 2. maddeler. $AC$ köşegeni $AB$ ve $DC$ paralel doğrularını keser. @thm:apl-alternate gereğince $\angle BAC = \angle DCA$ olur. $AC$ aynı zamanda $AD$ ve $BC$ paralel doğrularını da keser, bu yüzden $\angle BCA = \angle DAC$ olur. $ABC$ ve $CDA$ üçgenlerinin ortak kenarı $AC$'dir ve bu kenarın uçlarındaki açılar eşittir. @thm:cng-asa gereğince $ABC \cong CDA$ olur. Böylece $AB = CD$, $BC = DA$ ve $\angle B = \angle D$ bulunur. $A$ açısı, $BAC$ ve $CAD$ açılarının toplamıdır. $C$ açısı da bunlara eşit iki açının toplamıdır. Böylece $\angle A = \angle C$ olur.
 
-3. madde. Köşegenler $M$'de kesişsin. $ABM$ ve $CDM$ üçgenlerini karşılaştırın. 1. madde gereğince $AB = CD$ olur. $AC$ köşegeni $\angle BAM = \angle DCM$ eşitliğini, $BD$ köşegeni de $\angle ABM = \angle CDM$ eşitliğini verir. İkisi de @thm:apl-alternate ile bulunur. @thm:cng-asa gereğince $ABM \cong CDM$ olur. Böylece $AM = CM$ ve $BM = DM$ bulunur.
+3\. madde. Köşegenler $M$'de kesişsin. $ABM$ ve $CDM$ üçgenlerini karşılaştırın. 1. madde gereğince $AB = CD$ olur. $AC$ köşegeni $\angle BAM = \angle DCM$ eşitliğini, $BD$ köşegeni de $\angle ABM = \angle CDM$ eşitliğini verir. İkisi de @thm:apl-alternate ile bulunur. @thm:cng-asa gereğince $ABM \cong CDM$ olur. Böylece $AM = CM$ ve $BM = DM$ bulunur.
 :::
 
-1. kısmın karşıtı da doğrudur. $ABCD$ dörtgeninde $AB = CD$ ve $BC = DA$ ise @thm:cng-sss gereğince $ABC \cong CDA$ olur. Böylece $\angle BAC = \angle DCA$ olur ve @thm:apl-parallel-test, $AB \parallel DC$ sonucunu verir. Aynı biçimde $AD \parallel BC$ olur, yani $ABCD$ bir paralelkenardır.
+1\. kısmın karşıtı da doğrudur. $ABCD$ dörtgeninde $AB = CD$ ve $BC = DA$ ise @thm:cng-sss gereğince $ABC \cong CDA$ olur. Böylece $\angle BAC = \angle DCA$ olur ve @thm:apl-parallel-test, $AB \parallel DC$ sonucunu verir. Aynı biçimde $AD \parallel BC$ olur, yani $ABCD$ bir paralelkenardır.
 
 Paralelkenar için yalnızca bir kenar çiftini kullanan ikinci bir kural vardır.
 

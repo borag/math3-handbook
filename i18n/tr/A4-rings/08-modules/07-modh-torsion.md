@@ -66,7 +66,7 @@ $m + M_{\mathrm{tors}}$, bölüm modülünün bir burulma elemanı olsun; $r \ne
 4. Bir tamlık bölgesi üzerinde serbest bir modül burulmasızdır. $r \neq 0$ için $r \sum_i r_i e_i = \sum_i (r r_i) e_i = 0$ ise bütün $r r_i = 0$ olur, yani bütün $r_i = 0$ olur.
 :::
 
-4. maddenin karşıtı doğru değildir: $\mathbb{Q}$, serbest olmayan burulmasız bir $\mathbb{Z}$-modülüdür (@prop:modh-q-not-free). Bölüm 9, bu karşıtın bir esas ideal bölgesi üzerinde sonlu üreteçli modüller için geçerli olduğunu gösterir. Orada sonlu üreteçli her modül, burulma alt modülü ile bir serbest modülün direkt toplamıdır. Örnekteki 1. madde bunun küçük bir hâlidir.
+4\. maddenin karşıtı doğru değildir: $\mathbb{Q}$, serbest olmayan burulmasız bir $\mathbb{Z}$-modülüdür (@prop:modh-q-not-free). Bölüm 9, bu karşıtın bir esas ideal bölgesi üzerinde sonlu üreteçli modüller için geçerli olduğunu gösterir. Orada sonlu üreteçli her modül, burulma alt modülü ile bir serbest modülün direkt toplamıdır. Örnekteki 1. madde bunun küçük bir hâlidir.
 
 ::: check chk:modh-torsion
 1. $\mathbb{Z}/6 \oplus \mathbb{Z}^2$ modülünün burulma alt modülünü, bir $\mathbb{Z}$-modül olarak bulun.

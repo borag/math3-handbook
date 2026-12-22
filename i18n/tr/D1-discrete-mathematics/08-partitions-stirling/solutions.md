@@ -42,7 +42,7 @@ reviewed_by: ""
 
 ::: solution exr:ptn-small-stirling
 1. İki bloklu: $1 \mid 234$, $134 \mid 2$, $124 \mid 3$, $123 \mid 4$, $12 \mid 34$, $13 \mid 24$ ve $14 \mid 23$. Üç bloklu: $12 \mid 3 \mid 4$, $13 \mid 2 \mid 4$, $14 \mid 2 \mid 3$, $1 \mid 23 \mid 4$, $1 \mid 24 \mid 3$ ve $1 \mid 2 \mid 34$. Üç bloklu her bölüntünün iki elemanlı bir bloğu vardır ve onu $\binom{4}{2} = 6$ yolla seçeriz.
-2. 7. satır $1, 63, 301, 350, 140, 21, 1$ olduğuna göre @eq:ptn-second-rule şunları verir: $S(8, 2) = 2 \cdot 63 + 1 = 127$, $S(8, 3) = 3 \cdot 301 + 63 = 966$, $S(8, 4) = 4 \cdot 350 + 301 = 1701$, $S(8, 5) = 5 \cdot 140 + 350 = 1050$, $S(8, 6) = 6 \cdot 21 + 140 = 266$, $S(8, 7) = 7 + 21 = 28$ ve $S(8, 1) = S(8, 8) = 1$. Toplam $1 + 127 + 966 + 1701 + 1050 + 266 + 28 + 1 = 4140$'tır.
+2. 7\. satır $1, 63, 301, 350, 140, 21, 1$ olduğuna göre @eq:ptn-second-rule şunları verir: $S(8, 2) = 2 \cdot 63 + 1 = 127$, $S(8, 3) = 3 \cdot 301 + 63 = 966$, $S(8, 4) = 4 \cdot 350 + 301 = 1701$, $S(8, 5) = 5 \cdot 140 + 350 = 1050$, $S(8, 6) = 6 \cdot 21 + 140 = 266$, $S(8, 7) = 7 + 21 = 28$ ve $S(8, 1) = S(8, 8) = 1$. Toplam $1 + 127 + 966 + 1701 + 1050 + 266 + 28 + 1 = 4140$'tır.
 :::
 
 ::: solution exr:ptn-small-bell

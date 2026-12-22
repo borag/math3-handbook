@@ -63,7 +63,7 @@ Lean sekiz kuralı, “ve” için $\land$ işaretiyle bağlanmış tek bir öne
 ::: lean prop:vector-arithmetic
 :::
 
-1. kural, @fig:vector-sum-parallelogram içindeki paralelkenardır: çevresindeki iki yol aynı noktada biter. 7. kural, bir paralelkenarı $c$ kadar uzatırsanız köşegeninin de $c$ kadar uzadığını söyler.
+1\. kural, @fig:vector-sum-parallelogram içindeki paralelkenardır: çevresindeki iki yol aynı noktada biter. 7. kural, bir paralelkenarı $c$ kadar uzatırsanız köşegeninin de $c$ kadar uzadığını söyler.
 
 ::: pitfall
 Burada iki vektörün çarpımı için bir kural yoktur. $(u_1 v_1, \dots, u_n v_n)$ sütunu vardır ama oklar için bir anlamı yoktur ve bu bölümde kullanılmaz. Vektörlerin önemli olan çarpımı @sec:dot-length-angle kısmındaki iç çarpımdır ve değeri bir vektör değil, bir sayıdır.

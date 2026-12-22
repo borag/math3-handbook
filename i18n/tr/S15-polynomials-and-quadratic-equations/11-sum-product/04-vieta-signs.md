@@ -29,7 +29,7 @@ $a \ne 0$ olsun ve $ax^2 + bx + c = 0$ denklemini $D = b^2 - 4ac$, $S = -\frac{b
 4. $P = 0$ ise $c = 0$ olur ve $ax^2 + bx = x(ax + b)$ yazılır. Kökler $0$ ve $-\frac{b}{a} = S$'dir.
 :::
 
-1. madde diskriminanta ihtiyaç duymaz: $a$ ile $c$ zıt işaretliyse kökler her zaman vardır. 2. ve 3. maddeler ona ihtiyaç duyar. $x^2 + x + 1 = 0$ denkleminde $S = -1 < 0$ ve $P = 1 > 0$ olur, ama denklemin hiç kökü yoktur.
+1\. madde diskriminanta ihtiyaç duymaz: $a$ ile $c$ zıt işaretliyse kökler her zaman vardır. 2. ve 3. maddeler ona ihtiyaç duyar. $x^2 + x + 1 = 0$ denkleminde $S = -1 < 0$ ve $P = 1 > 0$ olur, ama denklemin hiç kökü yoktur.
 
 ::: example ex:vieta-signs
 (a) $2x^2 - 9x + 4 = 0$. Burada $D = 81 - 32 = 49 > 0$, $S = \frac92 > 0$ ve $P = 2 > 0$ olur. İki kök de pozitiftir. (Kökler 4 ve $\frac12$'dir.)

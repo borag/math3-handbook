@@ -66,7 +66,7 @@ Leo şunu soruyor: “Hangi sporları yapıyorsunuz?” Bazı öğrenciler hem f
 
 ::: check chk:ask-frequency
 1. 12 öğrencinin “Kaç evcil hayvanınız var?” sorusuna cevapları 0, 2, 1, 0, 1, 1, 3, 0, 1, 2, 1, 0'dır. Bir sıklık tablosu yapın.
-2. 1. sorudaki 12 öğrencinin kaçta kaçının evcil hayvanı yok? Bunu yüzde olarak yazın.
+2. 1\. sorudaki 12 öğrencinin kaçta kaçının evcil hayvanı yok? Bunu yüzde olarak yazın.
 3. 40 cevaplık bir sıklık tablosunun sıklıkları 12, 9 ve 15'tir. Dördüncü ve son değerin sıklığı kaçtır?
 4. Bir tablonun üç kesri $\tfrac{1}{4}$, $\tfrac{1}{3}$ ve $\tfrac{1}{6}$'dir. Bir değer daha var. Onun kesri kaçtır?
 :::

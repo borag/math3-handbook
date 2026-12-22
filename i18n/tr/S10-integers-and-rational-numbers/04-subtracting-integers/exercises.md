@@ -94,7 +94,7 @@ Her kutudaki eksik sayıyı bulun. Cevabınızı kontrol edin.
 Bir binanın katları $-4$'ten 12'ye kadardır. Asansörün her yolculuğunu bir fark olarak yazın ve farkı bulun. Pozitif bir cevap yukarı, negatif bir cevap aşağı demektir.
 
 1. $-2$. kattan 7. kata.
-2. 5. kattan $-4$. kata.
+2. 5\. kattan $-4$. kata.
 3. $-4$. kattan $-1$. kata.
 :::
 
@@ -153,7 +153,7 @@ Soğuk bir kasabada beş günün en yüksek sıcaklıkları $-2$, $-7$, 1, $-4$ 
 
 ::: exercise exr:isb-opposite-sum {level=3}
 1. Bütün $a$ ve $b$ sayıları için $-(a + b) = -a + (-b)$ olduğunu gösterin. $a = 5$ ve $b = -8$ ile kontrol edin.
-2. 1. kısmı kullanarak $-(a - b) = b - a$ eşitliğini başka bir yolla gösterin.
+2. 1\. kısmı kullanarak $-(a - b) = b - a$ eşitliğini başka bir yolla gösterin.
 :::
 
 ::: exercise exr:isb-triangle {level=3}

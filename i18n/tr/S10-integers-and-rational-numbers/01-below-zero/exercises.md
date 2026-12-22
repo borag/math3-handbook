@@ -10,7 +10,7 @@ reviewed_by: ""
 Her ölçüm değerini, işaret gerekiyorsa işaretiyle birlikte bir sayıyla yazın.
 
 1. Sıfırın 12 derece altı.
-2. 0. kat olan zemin katın 3 kat altı.
+2. 0\. kat olan zemin katın 3 kat altı.
 3. Deniz seviyesinin 1500 m üstü.
 4. 80 tutarında bir borç.
 5. Deniz seviyesinin 65 m altında bir mağara.

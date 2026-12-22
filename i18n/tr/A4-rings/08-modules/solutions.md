@@ -93,7 +93,7 @@ reviewed_by: ""
 ::: solution exr:modh-ideal-free
 1. $a, b \in I$ için $b \cdot a - a \cdot b = 0$. $a$ ve $b$ sıfır değilse bu, katsayıları sıfırdan farklı bir bağıntıdır. Biri sıfırsa, örneğin $a = 0$ ise, $1 \cdot a = 0$ bir bağıntıdır.
 2. $I$ serbestse, 1. madde gereğince bir tabanın en çok bir elemanı vardır ve $I \neq 0$ olduğundan taban boş değildir. Yani taban elemanı $a$ için $I = Ra$'dır ve $I$ esastır. Tersine, $a \neq 0$ için $I = Ra$ ise, $R$ bir tamlık bölgesi olduğundan $ra = 0$ eşitliği $r = 0$ verir. Yani $\{a\}$ bir tabandır.
-3. 2. madde gereğince $(2, x)$'in esas olmadığını göstermek yeter. $(2, x) = (f)$ ise $f$, $2$'yi böler, yani $f = \pm 1$ ya da $\pm 2$. Ama $\pm 2$, $x$'i bölmez ve $1 \notin (2, x)$, çünkü her $2g + xh$ elemanının sabit terimi çifttir.
+3. 2\. madde gereğince $(2, x)$'in esas olmadığını göstermek yeter. $(2, x) = (f)$ ise $f$, $2$'yi böler, yani $f = \pm 1$ ya da $\pm 2$. Ama $\pm 2$, $x$'i bölmez ve $1 \notin (2, x)$, çünkü her $2g + xh$ elemanının sabit terimi çifttir.
 :::
 
 ::: solution exr:modh-q-not-free

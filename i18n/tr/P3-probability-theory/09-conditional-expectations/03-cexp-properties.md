@@ -25,7 +25,7 @@ Bütün eşitlikler ve eşitsizlikler hemen hemen kesin olarak geçerlidir.
 ::: proof
 1. Sağ taraf $\mathcal{G}$-ölçülebilir ve integrallenebilirdir. $\mathbb{E}$ doğrusal olduğu için @eq:cexp-defining koşulunu da sağlar. Teklik gereğince sol tarafın bir sürümüdür.
 
-2. 1. madde gereğince $\mathbb{E}[X' \mid \mathcal{G}] - \mathbb{E}[X \mid \mathcal{G}] = \mathbb{E}[X' - X \mid \mathcal{G}]$ olur ve bu, @thm:cexp-existence-l1 gereğince $\ge 0$ değerindedir. $\pm X \le \lvert X \rvert$ olduğundan ikinci iddia da çıkar.
+2. 1\. madde gereğince $\mathbb{E}[X' \mid \mathcal{G}] - \mathbb{E}[X \mid \mathcal{G}] = \mathbb{E}[X' - X \mid \mathcal{G}]$ olur ve bu, @thm:cexp-existence-l1 gereğince $\ge 0$ değerindedir. $\pm X \le \lvert X \rvert$ olduğundan ikinci iddia da çıkar.
 
 3. @eq:cexp-defining içinde $G = \Omega$ alın.
 
@@ -55,7 +55,7 @@ $$ \mathbb{E}[X \mathbf{1}_{G \cap K}] = \mathbb{E}[X \mathbf{1}_G] \, \mathbb{P
 olur. $G \cap K$ biçimindeki kümeler, $\sigma(\mathcal{G}, \mathcal{K})$'yi üreten ve $\Omega$'yı içeren bir π-sistemi oluşturur. $A \mapsto \mathbb{E}[X \mathbf{1}_A]/\mathbb{E}[X]$ ve $A \mapsto \mathbb{E}[Y \mathbf{1}_A]/\mathbb{E}[X]$ fonksiyonları olasılıktır ve bu sistemde eşittir. Bu yüzden @thm:pspace-law-unique gereğince $\sigma(\mathcal{G}, \mathcal{K})$ üzerinde de eşittir. Bu, $\sigma(\mathcal{G}, \mathcal{K})$ için @eq:cexp-defining koşuludur. $\mathbb{E}[X] = 0$ ise $X = 0$ hemen hemen kesin olarak geçerlidir ve gösterilecek bir şey kalmaz. Genel $X$ için $X = X^+ - X^-$ diye ayırın.
 :::
 
-2. madde Markov zincirlerinde ve martingallerde kullanılır: geçmişten ve $X$'ten bağımsız olan gürültü bilgiye eklenebilir.
+2\. madde Markov zincirlerinde ve martingallerde kullanılır: geçmişten ve $X$'ten bağımsız olan gürültü bilgiye eklenebilir.
 
 ## Jensen eşitsizliği ve yakınsaklık
 
@@ -101,7 +101,7 @@ Bütün ifadeler hemen hemen kesin olarak geçerlidir.
 
 2. $V_n = \inf_{m \ge n} X_m$ koyun. O zaman $0 \le V_n \uparrow \liminf_m X_m$ olur ve $m \ge n$ için $V_n \le X_m$ sağlanır. 1. madde ve monotonluk gereğince $\mathbb{E}[\liminf_m X_m \mid \mathcal{G}] = \lim_n \mathbb{E}[V_n \mid \mathcal{G}] \le \liminf_m \mathbb{E}[X_m \mid \mathcal{G}]$ olur.
 
-3. 2. maddeyi $W + X_n \ge 0$ ve $W - X_n \ge 0$ değişkenlerine uygulayın. Bu, $\mathbb{E}[W \mid \mathcal{G}] \pm \mathbb{E}[X \mid \mathcal{G}] \le \mathbb{E}[W \mid \mathcal{G}] + \liminf_n \big(\pm \mathbb{E}[X_n \mid \mathcal{G}]\big)$ eşitsizliğini verir. Sonlu değer $\mathbb{E}[W \mid \mathcal{G}]$'yi çıkarın.
+3. 2\. maddeyi $W + X_n \ge 0$ ve $W - X_n \ge 0$ değişkenlerine uygulayın. Bu, $\mathbb{E}[W \mid \mathcal{G}] \pm \mathbb{E}[X \mid \mathcal{G}] \le \mathbb{E}[W \mid \mathcal{G}] + \liminf_n \big(\pm \mathbb{E}[X_n \mid \mathcal{G}]\big)$ eşitsizliğini verir. Sonlu değer $\mathbb{E}[W \mid \mathcal{G}]$'yi çıkarın.
 :::
 
 ::: check chk:cexp-properties

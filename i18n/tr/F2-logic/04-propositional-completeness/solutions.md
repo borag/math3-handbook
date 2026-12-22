@@ -21,21 +21,21 @@ reviewed_by: ""
 :::
 
 ::: answer chk:psc-maximal
-1. 6. madde gereğince $p \to q \notin \Gamma$, çünkü $p \in \Gamma$ ve $q \notin \Gamma$. $q \notin \Gamma$ olduğu için $q \to p \in \Gamma$. 3. madde gereğince $\neg q \in \Gamma$ ve 4. madde gereğince $p \wedge \neg q \in \Gamma$.
+1. 6\. madde gereğince $p \to q \notin \Gamma$, çünkü $p \in \Gamma$ ve $q \notin \Gamma$. $q \notin \Gamma$ olduğu için $q \to p \in \Gamma$. 3. madde gereğince $\neg q \in \Gamma$ ve 4. madde gereğince $p \wedge \neg q \in \Gamma$.
 2. Hayır. Her $i$ için $p_i$ ya da $\neg p_i$ kümede bulunur, bu yüzden sonsuz çoklukta elemanı vardır.
-3. 6. adımdan sonraki küme $\{p \vee q, \neg p, q, r\}$ kümesidir ve $q \wedge r$ ile birlikte $p = 0$, $q = r = 1$ atamasıyla sağlanır. Bu yüzden $q \wedge r$ eklenir.
+3. 6\. adımdan sonraki küme $\{p \vee q, \neg p, q, r\}$ kümesidir ve $q \wedge r$ ile birlikte $p = 0$, $q = r = 1$ atamasıyla sağlanır. Bu yüzden $q \wedge r$ eklenir.
 :::
 
 ::: answer chk:psc-completeness
 1. Evet. Doğruluk lemması gereğince $\overline{v}(r) = 1$, dolayısıyla $\overline{v}((p \to q) \vee r) = 1$ olur ve doğruluk lemması yeniden uygulanınca formül $\Gamma^*$ kümesine girer.
-2. 6. madde. İspatında ${\to}\mathrm{I}$, ${\to}\mathrm{E}$ ve ${\bot}\mathrm{E}$ kullanıldı. 3. maddede ise @prop:pnd-move-assumption kullanıldı.
+2. 6\. madde. İspatında ${\to}\mathrm{I}$, ${\to}\mathrm{E}$ ve ${\bot}\mathrm{E}$ kullanıldı. 3. maddede ise @prop:pnd-move-assumption kullanıldı.
 3. $p \to (q \to p)$ bir totolojidir, bu yüzden türetilebilir. $(p \to q) \to p$ formülünün $p = 0$ için değeri $0$'dır, bu yüzden türetilemez.
 :::
 
 ::: answer chk:psc-compactness
 1. İkisi için de evet. $p_0 = 0$, $p_1 = 1$ ve $n \geq 2$ için $p_n = 0$ alın. O zaman $p_1 \to \neg p_2$ sağlanır. $n \geq 2$ için her $p_n \to \neg p_{n + 1}$ da $p_n = 0$ olduğundan sağlanır.
 2. Hayır. $\{p, \neg p\}$ sağlanamaz ve formüllerinin her biri tek başına sağlanabilir. Kompaktlık, birden çok formül içerebilen, sonlu ve sağlanamaz bir alt küme verir.
-3. 1. maddede @prop:psc-consistent-iff önermesindeki 4. madde yoluyla, 2. maddede doğrudan. İkisi de @prop:pnd-finite-assumptions sonucuna dayanır.
+3. 1\. maddede @prop:psc-consistent-iff önermesindeki 4. madde yoluyla, 2. maddede doğrudan. İkisi de @prop:pnd-finite-assumptions sonucuna dayanır.
 :::
 
 ::: answer chk:psc-konig
@@ -64,7 +64,7 @@ Her durumda karşı model öncülleri sağlar ve sonuca $0$ değerini verir, bu 
 
 ::: solution exr:psc-maximal-basic
 1. Bir $\tau$ totolojisi için @cor:psc-strong-completeness gereğince $\vdash \tau$ olur, dolayısıyla $\Gamma \vdash \tau$ ve @prop:psc-maximal-properties önermesindeki 1. madde gereğince $\tau \in \Gamma$ olur.
-2. 3. madde gereğince $\varphi \notin \Gamma$, dolayısıyla 5. madde gereğince $\psi \in \Gamma$.
+2. 3\. madde gereğince $\varphi \notin \Gamma$, dolayısıyla 5. madde gereğince $\psi \in \Gamma$.
 3. Ancak ve ancak $\varphi \wedge \psi \notin \Gamma$ ise $\neg (\varphi \wedge \psi) \in \Gamma$ olur (3. madde). Bu da ancak ve ancak $\varphi \notin \Gamma$ ya da $\psi \notin \Gamma$ ise geçerlidir (4. madde), o da ancak ve ancak $\neg \varphi \in \Gamma$ ya da $\neg \psi \in \Gamma$ ise geçerlidir (3. madde).
 4. $\Gamma \setminus \{\varphi\}$, $\Gamma$ kümesinin alt kümesi olarak tutarlıdır. $\varphi$ elemanını içermez ve $\varphi$ eklenince tutarlı olan $\Gamma$ elde edilir. Bu yüzden maksimal değildir.
 :::

@@ -65,7 +65,7 @@ $\varphi^A_e(x) = y$ ise, $\sigma \subseteq B$ olan her $B$ için $\varphi^B_e(x
 ::: proof
 1. $\mathrm{ask}(1, 3)$, $\mathrm{inc}(0)$, halt programı $\chi_A$ fonksiyonunu $A$ kâhiniyle hesaplar. Geçişkenlik için $P$, $\chi_A$'yı $B$ kâhiniyle ve $Q$, $\chi_B$'yi $C$ kâhiniyle hesaplasın. $P$ içinde her $\mathrm{ask}(r, k)$ komutunu, $Q$'nun $R_r$ üzerinde çağrılmasıyla değiştirin: çıktı $1$ ise devam edin, $0$ ise $k$ komutuna atlayın. Makrolar (@prop:rgm-macro) daha önceki gibi açılır.
 2. $f(x)$ değerini hesaplayın ve onu sorun. Karar verilebilir bir küme için soru gerekmez. $\overline{A}$ için cevapları değiştirin.
-3. 1. maddedeki gibi yapın; $P$ tam olarak $A$ üzerinde dursun.
+3. 1\. maddedeki gibi yapın; $P$ tam olarak $A$ üzerinde dursun.
 :::
 
 ## Göreceleştirme

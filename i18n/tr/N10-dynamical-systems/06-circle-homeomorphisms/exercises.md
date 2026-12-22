@@ -27,7 +27,7 @@ $F$, bir çember homeomorfizmasının yükseltmesi olsun.
 
 1. $\min_x (F(x) - x) \le \rho(F) \le \max_x (F(x) - x)$ olduğunu gösterin.
 2. Her $x$ için $F(x) > x$ ise $\rho(F) > 0$ olduğunu gösterin. (İpucu: $F(x) - x$ fonksiyonunun periyodu $1$'dir.)
-3. 2. maddeden ve ara değer teoreminden (@thm:intermediate-value) $\rho(F) = 0$ ise $F$'nin bir sabit noktası olduğunu çıkarın. Bu, @thm:rotn-rational teoreminin $p/q = 0/1$ durumudur.
+3. 2\. maddeden ve ara değer teoreminden (@thm:intermediate-value) $\rho(F) = 0$ ise $F$'nin bir sabit noktası olduğunu çıkarın. Bu, @thm:rotn-rational teoreminin $p/q = 0/1$ durumudur.
 :::
 
 ::: exercise exr:rotn-arnold-half {level=2}
@@ -57,7 +57,7 @@ $F$ ve $G$, çember homeomorfizmalarının yükseltmeleri olsun.
 
 1. $F \circ G = G \circ F$ olsun. $\rho(F \circ G) = \rho(F) + \rho(G)$ olduğunu gösterin. (İpucu: $(F \circ G)^n = F^n \circ G^n$ ve @eq:rotn-error ifadesini iki kez kullanın.)
 2. $F(x) = x + 0.15 (1 - \cos 2\pi x)$ ve $G(x) = x + 0.15 (1 + \cos 2\pi x)$ olsun. İkisinin de dönme sayısı $0$ olan çember homeomorfizmalarının yükseltmesi olduğunu ve $\rho(F \circ G) > 0$ olduğunu gösterin.
-3. 2. maddedeki $F$ ve $G$ değişmeli midir?
+3. 2\. maddedeki $F$ ve $G$ değişmeli midir?
 :::
 
 ::: exercise exr:rotn-pruefer-zeros {level=2}

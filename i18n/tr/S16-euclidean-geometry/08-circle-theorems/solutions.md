@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:cir-inscribed
 1. @thm:cir-inscribed ile büyük yay üzerinde $70^\circ$, küçük yay üzerinde $110^\circ$.
 2. $56^\circ$. @cor:cir-semicircle ile $\angle ACB = 90^\circ$ olur, bu yüzden $\angle ABC = 90^\circ - 34^\circ$ bulunur.
-3. 3. durumda merkez $ABC$ üçgeninin içinde değildir. Bu yüzden üçgenin $A$, $B$ ve $C$'deki açıları taban açılarının toplamı değildir ve 2. durumdaki hesap geçerli olmaz.
+3. 3\. durumda merkez $ABC$ üçgeninin içinde değildir. Bu yüzden üçgenin $A$, $B$ ve $C$'deki açıları taban açılarının toplamı değildir ve 2. durumdaki hesap geçerli olmaz.
 :::
 
 ::: answer chk:cir-cyclic

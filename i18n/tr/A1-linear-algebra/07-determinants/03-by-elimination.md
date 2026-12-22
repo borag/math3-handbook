@@ -75,7 +75,7 @@ Determinantı 5 olan bir matrisin $(2, 1)$ ve $(1, 3)$ satırları için iki kay
 8. $d$ değerini döndürün
 :::
 
-3. adım, @sec:lu kısmındaki kısmi pivotlamadır: yuvarlama hatasını küçük tutmak için pivot olarak en büyük elemanı seçer. Aynı adımlar Go ile şöyledir:
+3\. adım, @sec:lu kısmındaki kısmi pivotlamadır: yuvarlama hatasını küçük tutmak için pivot olarak en büyük elemanı seçer. Aynı adımlar Go ile şöyledir:
 
 ```go file=examples/A1/det/det.go region=pivots
 n := len(a)

@@ -9,7 +9,7 @@ reviewed_by: ""
 @fig:grw-opening içindeki artılara bir kez daha bakın. 1. adımda 5 karo var. 2. adımda 9 karo, 3. adımda 13 karo var. Lan sonraki adımı yapmak için her kolun ucuna bir karo daha koyuyor. Her adımın, kendinden önceki adıma yeni öğeler eklenerek kurulduğu örüntüye **büyüyen örüntü** denir. Bir adımın sırası, yani 1, 2, 3 ve böyle devam eden sayı, onun adım numarasıdır.
 
 ::: example ex:grw-next-cross (Sonraki artı)
-4. adımın her kolunda 4 karo var. Bu adımda $13 + 4 = 17$ karo var, çünkü 4 kolun her birine bir karo daha eklenir.
+4\. adımın her kolunda 4 karo var. Bu adımda $13 + 4 = 17$ karo var, çünkü 4 kolun her birine bir karo daha eklenir.
 :::
 
 Nokta örüntüleri de büyür. @fig:grw-dots Kim'in köşelerini gösteriyor. Her köşenin köşede bir noktası ve noktalardan iki kolu var.
@@ -19,7 +19,7 @@ Kim'in noktalardan köşeleri, 1. adımdan 4. adıma kadar. Her adımda her kold
 :::
 
 ::: example ex:grw-corners (Kim'in köşeleri)
-1. adımda 3 nokta, 2. adımda 5 nokta, 3. adımda 7 nokta ve 4. adımda 9 nokta var. Her adım 2 kolun her birine bir nokta ekler, bu yüzden sayı 2 artar. 5. adımda 11 nokta var.
+1\. adımda 3 nokta, 2. adımda 5 nokta, 3. adımda 7 nokta ve 4. adımda 9 nokta var. Her adım 2 kolun her birine bir nokta ekler, bu yüzden sayı 2 artar. 5. adımda 11 nokta var.
 :::
 
 Büyüyen bir örüntünün sayıları bir liste oluşturur. Lan'ın artıları 5, 9, 13, 17 listesini verir ve liste 4'er 4'er artar. Kim'in köşeleri 3, 5, 7, 9 listesini verir ve liste 2'şer 2'şer artar. Her adım her kola bir öğe ekler, bu yüzden sıçrama kolların sayısıdır.

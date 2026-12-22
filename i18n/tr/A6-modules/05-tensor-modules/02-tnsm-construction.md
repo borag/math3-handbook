@@ -52,7 +52,7 @@ $$ \tilde\beta(m \otimes n) = \beta(m, n) \qquad \text{şu değerlerin her biri 
 2. Birinci madde $\varphi$'yi verir. $T$'nin özelliği de $\psi(\tau(m, n)) = m \otimes n$ koşulunu sağlayan bir $\psi : T \to M \otimes_R N$ verir. O zaman $\psi\varphi$ her $m \otimes n$'yi sabit bırakır, bu yüzden birinci maddedeki teklikten $\psi\varphi = \mathrm{id}$ olur. Aynı yolla $\varphi\psi = \mathrm{id}$ olur.
 :::
 
-2. maddenin ispatı @thm:tp-universal ispatıyla aynıdır. Örneğin $\mathbb{Z}/2 \times \mathbb{Z}/2$ kümesinden $\mathbb{Z}/2$'ye giden $(a, b) \mapsto ab$ dengeli dönüşümü $(1, 1)$'i $1$'e gönderir. Bu yüzden @ex:tnsm-z2-z2 içinde bulunduğu gibi $1 \otimes 1 \neq 0$ olur.
+2\. maddenin ispatı @thm:tp-universal ispatıyla aynıdır. Örneğin $\mathbb{Z}/2 \times \mathbb{Z}/2$ kümesinden $\mathbb{Z}/2$'ye giden $(a, b) \mapsto ab$ dengeli dönüşümü $(1, 1)$'i $1$'e gönderir. Bu yüzden @ex:tnsm-z2-z2 içinde bulunduğu gibi $1 \otimes 1 \neq 0$ olur.
 
 ## Değişmeli halka üzerinde
 

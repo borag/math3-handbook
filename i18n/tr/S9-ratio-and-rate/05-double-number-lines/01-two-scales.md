@@ -34,7 +34,7 @@ Son cümle, resmi işleten kuraldır. Bisikletlinin üstteki doğrusunda 4 saat,
 2. Bildiğiniz ikiliyi işaretleyin. Burada 6 m'nin fiyatı 9'dur, bu yüzden 6'yı üstteki doğruya, 9'u alttaki doğruya aynı yere koyun.
 3. 0'dan bildiğiniz ikiliye kadar olan uzunluğu eşit adımlara bölün. Yaptığınız her çentik iki doğruda da vardır. @fig:dnl-build içinde 3 eşit adım var, bu yüzden her adım üstteki doğruda $6 \div 3 = 2$ m, alttaki doğruda $9 \div 3 = 3$ eder.
 
-3. adımdan sonra yeni ikilileri okuyabilirsiniz: 2 m, 3 tutar ve 4 m, 6 tutar. 3 adım seçtiniz, çünkü 6 ve 9'un ikisi de 3'ün katıdır. 2 eşit adımda 3 m'nin altındaki fiyat 9'un yarısı olurdu ve bu bir doğal sayı değildir. Bu yüzden 3 adım bu hikâyeye daha uygundur.
+3\. adımdan sonra yeni ikilileri okuyabilirsiniz: 2 m, 3 tutar ve 4 m, 6 tutar. 3 adım seçtiniz, çünkü 6 ve 9'un ikisi de 3'ün katıdır. 2 eşit adımda 3 m'nin altındaki fiyat 9'un yarısı olurdu ve bu bir doğal sayı değildir. Bu yüzden 3 adım bu hikâyeye daha uygundur.
 
 ::: example ex:dnl-juice (Portakaldan meyve suyu)
 On portakal 750 mL meyve suyu veriyor. Bir çift sayı doğrusu çizin ve 2, 4 ve 6 portakaldan elde edilen meyve suyunu bulun.

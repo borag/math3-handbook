@@ -21,7 +21,7 @@ Anahtarların $\{0, 1, \dots, k - 1\}$ kümesinden tam sayılar olduğunu varsay
 6. $b_0, \dots, b_{n-1}$ kayıtlarını döndürün
 :::
 
-3. satırdan sonra $c_v$, anahtarı $v$'den küçük olan kayıtların sayısıdır. Bu da çıktıda $v$ anahtarı için ilk konumdur. 5. satır her anahtarın konumlarını soldan, girdideki sırayla doldurur. Böylece **sayarak sıralama** (counting sort) kayıtları anahtara göre sıralı döndürür ve kararlıdır. Anahtarları hiç karşılaştırmaz. 1 ve 3. satırlar $O(k)$ adım, 2, 4 ve 5. satırlar $O(n)$ adım sürer. Yöntem bu yüzden $O(n + k)$ adımda çalışır. İkinci $b$ dizisine ve $k + 1$ sayaca ihtiyaç duyar, dolayısıyla yerinde değildir. $k = O(n)$ olduğunda hızlıdır.
+3\. satırdan sonra $c_v$, anahtarı $v$'den küçük olan kayıtların sayısıdır. Bu da çıktıda $v$ anahtarı için ilk konumdur. 5. satır her anahtarın konumlarını soldan, girdideki sırayla doldurur. Böylece **sayarak sıralama** (counting sort) kayıtları anahtara göre sıralı döndürür ve kararlıdır. Anahtarları hiç karşılaştırmaz. 1 ve 3. satırlar $O(k)$ adım, 2, 4 ve 5. satırlar $O(n)$ adım sürer. Yöntem bu yüzden $O(n + k)$ adımda çalışır. İkinci $b$ dizisine ve $k + 1$ sayaca ihtiyaç duyar, dolayısıyla yerinde değildir. $k = O(n)$ olduğunda hızlıdır.
 
 ```go file=examples/D12/sorting/sorting.go region=counting-sort
 func CountingSort(a []Item, k int) []Item {

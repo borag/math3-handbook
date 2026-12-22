@@ -46,7 +46,7 @@ Hızı değişen bir yolculuğun grafiği, sabit hızla gidilen her bölüm içi
 Leo'nun sürüşü bir yol-zaman grafiği olarak: 30 dakikada 6 km, 15 dakikalık bir mola ve 20 dakikada 4 km. Yatay parça moladır. İki hareketli parça da 12 km/sa hızdadır.
 :::
 
-30. dakikadan 45. dakikaya kadar olan yatay parça moladır. Leo dururken zaman geçer ama evden uzaklık değişmez. Bu yüzden doğru yatayda ilerler ama yukarı çıkmaz ve hız 0'dır.
+30\. dakikadan 45. dakikaya kadar olan yatay parça moladır. Leo dururken zaman geçer ama evden uzaklık değişmez. Bu yüzden doğru yatayda ilerler ama yukarı çıkmaz ve hız 0'dır.
 
 ::: example ex:spd-read-graph (Leo'nun sürüşünü okumak)
 @fig:spd-graph-stop içindeki her parça için Leo'nun hızını ve bütün sürüş için ortalama hızını bulun.

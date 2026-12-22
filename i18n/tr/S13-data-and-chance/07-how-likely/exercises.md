@@ -41,7 +41,7 @@ Bir çarkın $\tfrac{1}{2}$'i kırmızı, $\tfrac{1}{3}$'i mavi ve $\tfrac{1}{6}
 :::
 
 ::: exercise exr:prb-compare {level=2}
-1. kutuda 20 biletin 7'si kazanan. 2. kutuda 25 biletin 9'u kazanan. 3. kutuda 12 biletin 4'ü kazanan. Hangi kutudan kazanmak en olasıdır?
+1\. kutuda 20 biletin 7'si kazanan. 2. kutuda 25 biletin 9'u kazanan. 3. kutuda 12 biletin 4'ü kazanan. Hangi kutudan kazanmak en olasıdır?
 :::
 
 ::: exercise exr:prb-word {level=2}
@@ -88,7 +88,7 @@ $P(\text{kırmızı}) = \tfrac{1}{2}$, $P(\text{mavi}) = \tfrac{1}{3}$ ve $P(\te
 :::
 
 ::: exercise exr:prb-pour {level=3}
-1. torbada $n$ pulun $a$ tanesi kırmızı, 2. torbada $m$ pulun $b$ tanesi kırmızı ve $\tfrac{a}{n} < \tfrac{b}{m}$. Mai iki torbayı tek bir torbaya boşaltıyor. Yeni torbadan kırmızı çekme olasılığının iki eski olasılığın arasında olduğunu ispatlayın:
+1\. torbada $n$ pulun $a$ tanesi kırmızı, 2. torbada $m$ pulun $b$ tanesi kırmızı ve $\tfrac{a}{n} < \tfrac{b}{m}$. Mai iki torbayı tek bir torbaya boşaltıyor. Yeni torbadan kırmızı çekme olasılığının iki eski olasılığın arasında olduğunu ispatlayın:
 $$\frac{a}{n} < \frac{a + b}{n + m} < \frac{b}{m}.$$
 :::
 

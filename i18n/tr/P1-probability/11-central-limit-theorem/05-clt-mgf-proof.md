@@ -55,5 +55,5 @@ Böylece $\ln M_{Z_n}(t) = n\ln M_Y(\frac{t}{\sqrt n}) = \frac{t^2}{2} - \frac{t
 ::: check chk:clt-mgf-proof
 1. İspat, $X_i$ değişkenlerinin bağımsız olduğunu nerede kullanıyor? Aynı dağılıma sahip olduklarını nerede kullanıyor?
 2. $Y = \pm 1$ olsun ve olasılıklar $\frac12$ olsun. $\cosh(\frac{t}{\sqrt n})^n \to e^{t^2/2}$ sonucunu doğrudan $\cosh$ serisinden gösterin.
-3. 3. adımda neden yalnızca $\rho$'nun sınırlı olması yetmez de $\rho(s) \to 0$ olması gerekir?
+3. 3\. adımda neden yalnızca $\rho$'nun sınırlı olması yetmez de $\rho(s) \to 0$ olması gerekir?
 :::

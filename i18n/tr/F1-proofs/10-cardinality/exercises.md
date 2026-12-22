@@ -32,7 +32,7 @@ Her kümenin sonlu mu, sayılabilir sonsuz mu, yoksa sayılamaz mı olduğuna ka
 $\pi(m, n) = T(m + n) + n$, @prop:card-pairing içindeki Cantor eşlemesi olsun; burada $T(d) = d(d + 1)/2$.
 
 1. $\pi(5, 2)$ ve $\pi(0, 10)$ değerlerini hesaplayın.
-2. 50. ve 1000. sıradaki ikilileri bulun.
+2. 50\. ve 1000. sıradaki ikilileri bulun.
 3. $T(d) \leq p$ eşitsizliğinin ancak ve ancak $2d + 1 \leq \sqrt{8p + 1}$ olduğunda sağlandığını ispatlayın. $p$ sırasının köşegeninin $d = \big\lfloor (\sqrt{8p + 1} - 1)/2 \big\rfloor$ olduğu sonucuna varın; burada $\lfloor x \rfloor$, $x$'i aşmayan en büyük tam sayıdır.
 4. Bu formülle $\pi$'nin tersini hesaplayan bir program yazın. Yuvarlama hatası girmesin diye tam sayı karekökü kullanın; örneğin Go'da `math/big`, Python'da `math.isqrt`. Programı $p = 0, 1, \dots, 10^5$ için @alg:pairing içindeki `Unpair` ile karşılaştırarak test edin.
 :::
@@ -85,7 +85,7 @@ $F$, $\mathbb{N}$'nin sonlu alt kümelerinin kümesi olsun.
 1. $x \mapsto \frac{x}{1 - x}$ fonksiyonunun $(0, 1)$'den $(0, \infty)$'a birebir örten olduğunu ispatlayın ve tersini bulun.
 2. $x \mapsto \frac1x$ fonksiyonunun $(0, 1)$'den $(1, \infty)$'a birebir örten olduğunu ispatlayın.
 3. $\mathbb{R}$'den $(0, \infty)$'a birebir örten bir fonksiyon verin.
-4. 1. ve 3. maddeleri ve @prop:card-equinumerous-equivalence sonucunu kullanarak $(0, 1) \approx \mathbb{R}$ için, @ex:card-interval-line içindekinden farklı ikinci bir ispat verin.
+4. 1\. ve 3. maddeleri ve @prop:card-equinumerous-equivalence sonucunu kullanarak $(0, 1) \approx \mathbb{R}$ için, @ex:card-interval-line içindekinden farklı ikinci bir ispat verin.
 :::
 
 ::: exercise exr:card-union-finite {level=2}

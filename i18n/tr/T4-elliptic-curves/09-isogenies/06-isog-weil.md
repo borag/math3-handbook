@@ -32,11 +32,11 @@ $E$, $K$ üzerinde bir eliptik eğri olsun ve $p \nmid n$ olsun. $\mu_n \subsete
 :::
 
 ::: proof
-4. madde tanımdan çıkar. $E$'nin katsayıları $K$ içindedir, bu yüzden $\sigma$, $P$ için kullanılan doğruları $\sigma P$ için kullanılan doğrulara götürür. Dolayısıyla $f_{n,\sigma P}(\sigma Q) = \sigma(f_{n,P}(Q))$ olur. $P$ ile $Q$ yer değiştirince de aynısı geçerlidir.
+4\. madde tanımdan çıkar. $E$'nin katsayıları $K$ içindedir, bu yüzden $\sigma$, $P$ için kullanılan doğruları $\sigma P$ için kullanılan doğrulara götürür. Dolayısıyla $f_{n,\sigma P}(\sigma Q) = \sigma(f_{n,P}(Q))$ olur. $P$ ile $Q$ yer değiştirince de aynısı geçerlidir.
 
-5. maddenin ikinci iddiası birincisinden çıkar: çift doğrusallık gereğince $e_n(\alpha P, \alpha Q) = e_n(P, \hat{\alpha}\alpha Q) = e_n(P, Q)^{\deg \alpha}$ olur. 3. maddenin ikinci iddiası birincisinden çıkar. $E[n]$ için bir $P_1, Q_1$ tabanı alın ve $\zeta = e_n(P_1, Q_1)$ olsun. 1. ve 2. maddelere göre her değer, bazı $a, b, c, d$ tam sayıları için $\zeta^{ad - bc}$ biçimindedir. Böylece görüntü $\langle \zeta \rangle$ olur; bu grubun mertebesine $m$ diyelim. O zaman her $Q$ için $e_n(mP, Q) = e_n(P, Q)^m = 1$ olur. Dolayısıyla her $P \in E[n]$ için $mP = O$ olur ve $m = n$ çıkar. 2. maddede ikinci iddia, $e_n(P + Q, P + Q) = 1$ eşitliğini açarak birinciden çıkar.
+5\. maddenin ikinci iddiası birincisinden çıkar: çift doğrusallık gereğince $e_n(\alpha P, \alpha Q) = e_n(P, \hat{\alpha}\alpha Q) = e_n(P, Q)^{\deg \alpha}$ olur. 3. maddenin ikinci iddiası birincisinden çıkar. $E[n]$ için bir $P_1, Q_1$ tabanı alın ve $\zeta = e_n(P_1, Q_1)$ olsun. 1. ve 2. maddelere göre her değer, bazı $a, b, c, d$ tam sayıları için $\zeta^{ad - bc}$ biçimindedir. Böylece görüntü $\langle \zeta \rangle$ olur; bu grubun mertebesine $m$ diyelim. O zaman her $Q$ için $e_n(mP, Q) = e_n(P, Q)^m = 1$ olur. Dolayısıyla her $P \in E[n]$ için $mP = O$ olur ve $m = n$ çıkar. 2. maddede ikinci iddia, $e_n(P + Q, P + Q) = 1$ eşitliğini açarak birinciden çıkar.
 
-1. maddeyi ve 2., 3. ve 5. maddelerin ilk iddialarını [@silverman2009, Önerme III.8.1 ve III.8.2] ve [@washington2008, Teorem 11.7] kaynaklarından alıyoruz. Orada $S$ ve $T$ noktalarının eşleşmesi, $g(X)^n = f_{n,T}(nX)$ olan bir $g$ fonksiyonu için $g(X + S)/g(X)$ olarak tanımlanır. Bu, @eq:isog-weil eşitliğidir ya da onun tersidir [@miller2004], ve alıntılanan iddialar ikisi için de geçerlidir.
+1\. maddeyi ve 2., 3. ve 5. maddelerin ilk iddialarını [@silverman2009, Önerme III.8.1 ve III.8.2] ve [@washington2008, Teorem 11.7] kaynaklarından alıyoruz. Orada $S$ ve $T$ noktalarının eşleşmesi, $g(X)^n = f_{n,T}(nX)$ olan bir $g$ fonksiyonu için $g(X + S)/g(X)$ olarak tanımlanır. Bu, @eq:isog-weil eşitliğidir ya da onun tersidir [@miller2004], ve alıntılanan iddialar ikisi için de geçerlidir.
 :::
 
 $\mathbb{F}_q$ üzerindeki bir eğrinin Frobenius endomorfizması için 5. madde $e_n(\varphi P, \varphi Q) = e_n(P, Q)^{\deg \varphi} = e_n(P, Q)^q$ verir. Çift doğrusallık ve 3. maddeyle birlikte @thm:ecff-structure ispatında kullanılan şey budur.
@@ -124,7 +124,7 @@ Etki grup otomorfizmalarıyladır, bu yüzden $\rho_\ell$ bir homomorfizmadır. 
 
 $\zeta_k = e_{\ell^k}(P_k, Q_k)$ olsun. @thm:isog-weil-properties teoreminin 3. maddesine göre bu, 1'in ilkel bir $\ell^k$. dereceden köküdür. $\sigma P_k = aP_k + cQ_k$ ve $\sigma Q_k = bP_k + dQ_k$ ise 1, 2 ve 4. maddeler şunu verir:
 $$ \sigma(\zeta_k) = e_{\ell^k}(aP_k + cQ_k, \ bP_k + dQ_k) = \zeta_k^{ad - bc} . $$
-1. maddenin iki iddiasına göre $\zeta_{k+1}^\ell = e_{\ell^{k+1}}(P_{k+1}, Q_k) = e_{\ell^k}(P_k, Q_k) = \zeta_k$ olur. Dolayısıyla $\det \rho_\ell(\sigma)$, $\sigma$'nın, mertebesi $\ell$'nin bir kuvveti olan bütün birim köklere etki ettiği $\mathbb{Z}_\ell^{\times}$ elemanıdır ve bu $\chi_\ell(\sigma)$'dır.
+1\. maddenin iki iddiasına göre $\zeta_{k+1}^\ell = e_{\ell^{k+1}}(P_{k+1}, Q_k) = e_{\ell^k}(P_k, Q_k) = \zeta_k$ olur. Dolayısıyla $\det \rho_\ell(\sigma)$, $\sigma$'nın, mertebesi $\ell$'nin bir kuvveti olan bütün birim köklere etki ettiği $\mathbb{Z}_\ell^{\times}$ elemanıdır ve bu $\chi_\ell(\sigma)$'dır.
 :::
 
 ::: check chk:isog-weil

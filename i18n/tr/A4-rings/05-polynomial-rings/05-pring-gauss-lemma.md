@@ -79,7 +79,7 @@ $f$, $R[x]$ içinde derecesi en az $1$ olan ilkel bir polinom olsun.
 ::: lean prop:pring-irreducible-over-fraction-field
 :::
 
-2. maddede “ilkel” varsayımı gereklidir. $2x + 2$ polinomu derecesi $1$ olduğundan $\mathbb{Q}[x]$ içinde indirgenemezdir. $\mathbb{Z}[x]$ içinde ise $2 \cdot (x + 1)$ olur ve çarpanların hiçbiri tersinir değildir.
+2\. maddede “ilkel” varsayımı gereklidir. $2x + 2$ polinomu derecesi $1$ olduğundan $\mathbb{Q}[x]$ içinde indirgenemezdir. $\mathbb{Z}[x]$ içinde ise $2 \cdot (x + 1)$ olur ve çarpanların hiçbiri tersinir değildir.
 
 ::: example ex:pring-gauss-tests (Tam sayılar üzerinde testler)
 1. $x^3 - 3x + 1$, $\mathbb{Q}[x]$ içinde indirgenemez midir? $\mathbb{Q}$ üzerinde bir çarpanlara ayırmanın derecesi $1$ olan bir çarpanı, yani bir rasyonel kökü olurdu. 1. madde gereğince $\mathbb{Z}[x]$ içinde bir $bx + a$ çarpanı olurdu ve baş terimle sabit terimi karşılaştırmak $b = \pm 1$ ve $a = \pm 1$ verir. $\pm 1$ noktalarındaki değerler $-1$ ve $3$'tür, bu yüzden kök yoktur. Polinom $\mathbb{Q}$ üzerinde indirgenemezdir.

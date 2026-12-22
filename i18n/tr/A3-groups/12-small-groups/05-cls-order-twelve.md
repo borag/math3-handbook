@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-12. mertebeden dört grup tanıdıktır. Bunlar devirli grup $\mathbb{Z}/12$, çarpım $\mathbb{Z}/2 \times \mathbb{Z}/6$, düzgün altıgenin simetrileri $D_6$ ve düzgün dörtyüzlünün dönmeleridir. Bölüm 2 bu dönmeleri $A_4$ ile özdeşleştirmişti (@sec:cos-converse). Beşinci grup daha az tanıdıktır. Bölüm 7 onu $\mathbb{Z}/3 \rtimes \mathbb{Z}/4$ yarı direkt çarpımı olarak kurmuştu (@ex:sdp-order-12). @fig:cls-profiles-twelve beş mertebe profilinin hepsinin farklı olduğunu gösterir.
+12\. mertebeden dört grup tanıdıktır. Bunlar devirli grup $\mathbb{Z}/12$, çarpım $\mathbb{Z}/2 \times \mathbb{Z}/6$, düzgün altıgenin simetrileri $D_6$ ve düzgün dörtyüzlünün dönmeleridir. Bölüm 2 bu dönmeleri $A_4$ ile özdeşleştirmişti (@sec:cos-converse). Beşinci grup daha az tanıdıktır. Bölüm 7 onu $\mathbb{Z}/3 \rtimes \mathbb{Z}/4$ yarı direkt çarpımı olarak kurmuştu (@ex:sdp-order-12). @fig:cls-profiles-twelve beş mertebe profilinin hepsinin farklı olduğunu gösterir.
 
 ::: figure fig:cls-profiles-twelve {fig=a3-cls-profiles-twelve width=0.75}
-12. mertebeden beş grubun mertebe profilleri. Her satır bir grubu, her sütun bir $d$ mertebesini gösterir. Disk, mertebesi $d$ olan elemanların sayısını verir ve alanı bu sayıyla orantılıdır. Mavi satırlar değişmeli gruplardır. Yalnızca $\mathrm{Dic}_3$ devirli olmadığı hâlde mertebesi 4 olan elemanlara sahiptir.
+12\. mertebeden beş grubun mertebe profilleri. Her satır bir grubu, her sütun bir $d$ mertebesini gösterir. Disk, mertebesi $d$ olan elemanların sayısını verir ve alanı bu sayıyla orantılıdır. Mavi satırlar değişmeli gruplardır. Yalnızca $\mathrm{Dic}_3$ devirli olmadığı hâlde mertebesi 4 olan elemanlara sahiptir.
 :::
 
 ## Disiklik grup
@@ -41,7 +41,7 @@ $H \leq S_4$ ve $|H| = 12$ olsun. $H$'nin indeksi 2'dir, bu yüzden $S_4$'ün he
 :::
 
 ::: theorem thm:cls-order-twelve (12. mertebeden gruplar)
-12. mertebeden her grup, aşağıdakilerden tek birine izomorftur:
+12\. mertebeden her grup, aşağıdakilerden tek birine izomorftur:
 $$ \mathbb{Z}/12, \qquad \mathbb{Z}/2 \times \mathbb{Z}/6, \qquad A_4, \qquad D_6, \qquad \mathrm{Dic}_3 . $$
 :::
 
@@ -64,5 +64,5 @@ Demek ki 12. mertebeden beş grup $n_3$ değerine göre ayrılır. Dördünde Sy
 ::: check chk:cls-order-twelve
 1. $D_6$ içinde mertebesi 6 olan bir eleman bulun ve $D_6$ grubunun mertebesi 4 olan hiçbir elemanı olmadığını gösterin.
 2. @def:cls-dicyclic içindeki gibi $G = \mathbb{Z}/3 \rtimes \mathbb{Z}/4$ olsun. $(b y)^2$ değerini ve $b y$ elemanının mertebesini hesaplayın.
-3. 12. mertebeden beş grubun hangilerinde Sylow 2-alt grubu normaldir?
+3. 12\. mertebeden beş grubun hangilerinde Sylow 2-alt grubu normaldir?
 :::

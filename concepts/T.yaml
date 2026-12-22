@@ -1705,24 +1705,29 @@
   term:
     en: congruent number curve
     vi: đường cong số đồng dư
+    tr: kongrüent sayı eğrisi
   forms:
     en: [congruent number curves]
     vi: [các đường cong số đồng dư]
+    tr: [kongrüent sayı eğrileri]
   home: T4/11-congruent-numbers/02-cnum-curve
   prerequisites: [congruent-number, elliptic-curve-field]
 - id: quadratic-twist
   term:
     en: quadratic twist
     vi: xoắn bậc hai
+    tr: kuadratik burgu
   forms:
     en: [quadratic twists]
     vi: [các xoắn bậc hai]
+    tr: [kuadratik burgular]
   home: T4/11-congruent-numbers/04-cnum-twists
   prerequisites: [elliptic-curve-field, weierstrass-equation]
 - id: tunnell-theorem
   term:
     en: Tunnell's theorem
     vi: định lý Tunnell
+    tr: Tunnell teoremi
   forms:
     en: [theorem of Tunnell]
     vi: []
@@ -1732,18 +1737,22 @@
   term:
     en: conductor of an elliptic curve
     vi: độ dẫn của một đường cong eliptic
+    tr: eliptik eğrinin kondüktörü
   forms:
     en: [conductor, conductors, conductor of the curve, conductors of elliptic curves]
     vi: [độ dẫn]
+    tr: [kondüktör, kondüktörler, eğrinin kondüktörü, eliptik eğrilerin kondüktörleri]
   home: T4/12-bsd-modularity/02-bsdm-l-function
   prerequisites: [minimal-weierstrass-equation, bad-reduction]
 - id: elliptic-l-function
   term:
     en: L-function of an elliptic curve
     vi: hàm L của một đường cong eliptic
+    tr: eliptik eğrinin L-fonksiyonu
   forms:
     en: [L-function, L-functions, L-function of the curve, L-functions of elliptic curves]
     vi: [hàm L]
+    tr: [L-fonksiyonu, L-fonksiyonları, eğrinin L-fonksiyonu, eliptik eğrilerin L-fonksiyonları]
   home: T4/12-bsd-modularity/02-bsdm-l-function
   prerequisites: [trace-of-frobenius, curve-conductor, euler-product]
   mathlib: WeierstrassCurve.LFunction
@@ -1751,44 +1760,54 @@
   term:
     en: root number
     vi: số gốc
+    tr: kök numarası
   forms:
     en: [root numbers, root number of the curve]
     vi: [dấu của phương trình hàm]
+    tr: [kök numaraları, eğrinin kök numarası]
   home: T4/12-bsd-modularity/02-bsdm-l-function
   prerequisites: [elliptic-l-function, analytic-continuation]
 - id: analytic-rank
   term:
     en: analytic rank
     vi: hạng giải tích
+    tr: analitik rank
   forms:
     en: [analytic ranks]
+    tr: [analitik ranklar]
   home: T4/12-bsd-modularity/03-bsdm-conjecture
   prerequisites: [elliptic-l-function, analytic-continuation]
 - id: bsd-conjecture
   term:
     en: Birch and Swinnerton-Dyer conjecture
     vi: giả thuyết Birch và Swinnerton-Dyer
+    tr: Birch ve Swinnerton-Dyer sanısı
   forms:
     en: [conjecture of Birch and Swinnerton-Dyer, BSD conjecture]
     vi: [giả thuyết BSD]
+    tr: [BSD sanısı]
   home: T4/12-bsd-modularity/03-bsdm-conjecture
   prerequisites: [analytic-rank, rank-of-elliptic-curve, tate-shafarevich-group, canonical-height, real-period]
 - id: congruence-subgroup
   term:
     en: congruence subgroup
     vi: nhóm con đồng dư
+    tr: kongrüans alt grubu
   forms:
     en: [congruence subgroups]
     vi: [các nhóm con đồng dư]
+    tr: [kongrüans alt grupları]
   home: T4/12-bsd-modularity/04-bsdm-modular
   prerequisites: [modular-group]
 - id: modular-form
   term:
     en: modular form
     vi: dạng modula
+    tr: modüler form
   forms:
     en: [modular forms, modular form of weight 2]
     vi: [các dạng modula]
+    tr: [modüler formlar, ağırlığı 2 olan modüler form]
   home: T4/12-bsd-modularity/04-bsdm-modular
   prerequisites: [congruence-subgroup, holomorphic-function]
   mathlib: ModularForm
@@ -1796,9 +1815,11 @@
   term:
     en: cusp form
     vi: dạng cusp
+    tr: sivri form
   forms:
     en: [cusp forms]
     vi: [các dạng cusp]
+    tr: [sivri formlar]
   home: T4/12-bsd-modularity/04-bsdm-modular
   prerequisites: [modular-form]
   mathlib: CuspForm
@@ -1806,17 +1827,21 @@
   term:
     en: modularity theorem
     vi: định lý modula
+    tr: modülerlik teoremi
   forms:
     en: [Taniyama-Shimura conjecture, Shimura-Taniyama conjecture]
     vi: [giả thuyết Taniyama-Shimura]
+    tr: [Taniyama-Shimura sanısı, Shimura-Taniyama sanısı]
   home: T4/12-bsd-modularity/05-bsdm-fermat
   prerequisites: [cusp-form, elliptic-l-function, curve-conductor]
 - id: frey-curve
   term:
     en: Frey curve
     vi: đường cong Frey
+    tr: Frey eğrisi
   forms:
     en: [Frey curves]
     vi: [các đường cong Frey]
+    tr: [Frey eğrileri]
   home: T4/12-bsd-modularity/05-bsdm-fermat
   prerequisites: [fermat-last-theorem, elliptic-curve-field, curve-conductor]

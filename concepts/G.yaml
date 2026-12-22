@@ -6750,120 +6750,146 @@
   term:
     en: dual cell decomposition
     vi: phân tích ô đối ngẫu
+    tr: dual hücre ayrışımı
   forms:
     en: [dual cell decompositions, dual cells, dual cell]
     vi: [các ô đối ngẫu]
+    tr: [dual hücre ayrışımları, dual hücreler, dual hücre]
   home: G5/11-poincare-duality/01-pdual-examples
   prerequisites: [simplicial-complex, barycentric-subdivision, cw-complex]
 - id: homological-orientation
   term:
     en: homological orientation
     vi: định hướng đồng điều
+    tr: homolojik yönlendirme
   forms:
     en: [homological orientations, local orientation, local orientations]
     vi: [các định hướng đồng điều, định hướng địa phương]
+    tr: [homolojik yönlendirmeler, yerel yönlendirme, yerel yönlendirmeler]
   home: G5/11-poincare-duality/02-pdual-orientation
   prerequisites: [local-homology, topological-manifold]
 - id: r-orientation
   term:
     en: orientation with coefficients in a ring
     vi: định hướng với hệ số trong một vành
+    tr: halka katsayılı yönlendirme
   forms:
     en: [orientations with coefficients in a ring]
     vi: [các định hướng với hệ số trong một vành]
+    tr: [halka katsayılı yönlendirmeler]
   home: G5/11-poincare-duality/02-pdual-orientation
   prerequisites: [homological-orientation, homology-with-coefficients]
 - id: fundamental-class
   term:
     en: fundamental class
     vi: lớp cơ bản
+    tr: temel sınıf
   forms:
     en: [fundamental classes]
     vi: [các lớp cơ bản]
+    tr: [temel sınıflar]
   home: G5/11-poincare-duality/03-pdual-fundamental-class
   prerequisites: [homological-orientation, closed-manifold, relative-homology]
 - id: cap-product
   term:
     en: cap product
     vi: tích cap
+    tr: kap çarpımı
   forms:
     en: [cap products]
     vi: [các tích cap]
+    tr: [kap çarpımları]
   home: G5/11-poincare-duality/04-pdual-cap
   prerequisites: [singular-cohomology, singular-homology]
 - id: direct-limit-of-groups
   term:
     en: direct limit
     vi: giới hạn thuận
+    tr: direkt limit
   forms:
     en: [direct limits, directed system, directed systems]
     vi: [các giới hạn thuận, hệ thuận]
+    tr: [direkt limitler, yönlendirilmiş sistem, yönlendirilmiş sistemler]
   home: G5/11-poincare-duality/05-pdual-duality
   prerequisites: [directed-set, abelian-group]
 - id: cohomology-with-compact-supports
   term:
     en: cohomology with compact supports
     vi: đối đồng điều với giá compact
+    tr: kompakt destekli kohomoloji
   home: G5/11-poincare-duality/05-pdual-duality
   prerequisites: [direct-limit-of-groups, singular-cohomology, top-compact-space]
 - id: homological-poincare-duality
   term:
     en: Poincaré duality map
     vi: ánh xạ đối ngẫu Poincaré
+    tr: Poincaré dualite dönüşümü
   forms:
     en: [Poincaré duality maps, Poincaré duality for manifolds]
     vi: [đối ngẫu Poincaré cho đa tạp]
+    tr: [Poincaré dualite dönüşümleri, manifoldlar için Poincaré dualitesi]
   home: G5/11-poincare-duality/05-pdual-duality
   prerequisites: [cap-product, fundamental-class, cohomology-with-compact-supports, mayer-vietoris-sequence]
 - id: intersection-form
   term:
     en: intersection form
     vi: dạng giao
+    tr: kesişim formu
   forms:
     en: [intersection forms]
     vi: [các dạng giao]
+    tr: [kesişim formları]
   home: G5/11-poincare-duality/06-pdual-consequences
   prerequisites: [fundamental-class, bilinear-form, singular-cohomology]
 - id: lefschetz-number
   term:
     en: Lefschetz number
     vi: số Lefschetz
+    tr: Lefschetz sayısı
   forms:
     en: [Lefschetz numbers]
     vi: [các số Lefschetz]
+    tr: [Lefschetz sayıları]
   home: G5/12-lefschetz/02-lef-number
   prerequisites: [homology-with-coefficients, trace, euler-characteristic-cw]
 - id: simplicial-map
   term:
     en: simplicial map
     vi: ánh xạ đơn hình
+    tr: simpleksel dönüşüm
   forms:
     en: [simplicial maps]
     vi: [các ánh xạ đơn hình]
+    tr: [simpleksel dönüşümler]
   home: G5/12-lefschetz/03-lef-simplicial-approximation
   prerequisites: [simplicial-complex, continuous-map]
 - id: simplicial-approximation
   term:
     en: simplicial approximation
     vi: xấp xỉ đơn hình
+    tr: simpleksel yaklaşım
   forms:
     en: [simplicial approximations]
     vi: [các xấp xỉ đơn hình]
+    tr: [simpleksel yaklaşımlar]
   home: G5/12-lefschetz/03-lef-simplicial-approximation
   prerequisites: [simplicial-map, barycentric-subdivision, lebesgue-number]
 - id: lefschetz-fixed-point-theorem
   term:
     en: Lefschetz fixed point theorem
     vi: định lý điểm bất động Lefschetz
+    tr: Lefschetz sabit nokta teoremi
   forms:
     en: [Lefschetz theorem]
     vi: [định lý Lefschetz]
+    tr: [Lefschetz teoremi]
   home: G5/12-lefschetz/04-lef-theorem
   prerequisites: [lefschetz-number, simplicial-approximation, fixed-point, cellular-chain-complex]
 - id: fixed-point-property
   term:
     en: fixed point property
     vi: tính chất điểm bất động
+    tr: sabit nokta özelliği
   forms:
     en: []
     vi: []
@@ -6873,24 +6899,29 @@
   term:
     en: carrier of a point
     vi: giá của một điểm
+    tr: noktanın taşıyıcısı
   forms:
     en: [carriers of a point]
     vi: [các giá của một điểm]
+    tr: [noktanın taşıyıcıları, taşıyıcı]
   home: G5/12-lefschetz/03-lef-simplicial-approximation
   prerequisites: [simplicial-complex]
 - id: open-star
   term:
     en: open star
     vi: sao mở
+    tr: açık yıldız
   forms:
     en: [open stars]
     vi: [các sao mở]
+    tr: [açık yıldızlar]
   home: G5/12-lefschetz/03-lef-simplicial-approximation
   prerequisites: [simplicial-complex]
 - id: simplicial-approximation-theorem
   term:
     en: simplicial approximation theorem
     vi: định lý xấp xỉ đơn hình
+    tr: simpleksel yaklaşım teoremi
   forms:
     en: []
     vi: []
@@ -6900,78 +6931,95 @@
   term:
     en: Nielsen number
     vi: số Nielsen
+    tr: Nielsen sayısı
   forms:
     en: [Nielsen numbers]
     vi: [các số Nielsen]
+    tr: [Nielsen sayıları]
   home: G5/12-lefschetz/05-lef-tori
   prerequisites: [lefschetz-fixed-point-theorem, homotopy]
 - id: complex-chart
   term:
     en: complex chart
     vi: bản đồ phức
+    tr: karmaşık harita
   forms:
     en: [complex charts]
     vi: [các bản đồ phức]
+    tr: [karmaşık haritalar]
   home: G6/01-riemann-surfaces/02-rsurf-charts
   prerequisites: [holomorphic-function, transition-map, smooth-atlas]
 - id: holomorphic-atlas
   term:
     en: holomorphic atlas
     vi: tập bản đồ chỉnh hình
+    tr: holomorf atlas
   forms:
     en: [holomorphic atlases]
     vi: [các tập bản đồ chỉnh hình]
+    tr: [holomorf atlaslar]
   home: G6/01-riemann-surfaces/02-rsurf-charts
   prerequisites: [complex-chart, maximal-atlas]
 - id: complex-structure
   term:
     en: complex structure
     vi: cấu trúc phức
+    tr: karmaşık yapı
   forms:
     en: [complex structures]
     vi: [các cấu trúc phức]
+    tr: [karmaşık yapılar]
   home: G6/01-riemann-surfaces/02-rsurf-charts
   prerequisites: [holomorphic-atlas]
 - id: riemann-surface
   term:
     en: Riemann surface
     vi: mặt Riemann
+    tr: Riemann yüzeyi
   forms:
     en: [Riemann surfaces]
     vi: [các mặt Riemann]
+    tr: [Riemann yüzeyleri]
   home: G6/01-riemann-surfaces/02-rsurf-charts
   prerequisites: [complex-structure, hausdorff-space, second-countable, top-connected-space]
 - id: meromorphic-function-surface
   term:
     en: meromorphic function on a Riemann surface
     vi: hàm phân hình trên mặt Riemann
+    tr: Riemann yüzeyi üzerinde meromorf fonksiyon
   forms:
     en: [meromorphic functions on a Riemann surface]
     vi: [các hàm phân hình trên mặt Riemann]
+    tr: [Riemann yüzeyi üzerinde meromorf fonksiyonlar]
   home: G6/01-riemann-surfaces/04-rsurf-functions
   prerequisites: [riemann-surface, meromorphic-function, order-of-pole]
 - id: holomorphic-map
   term:
     en: holomorphic map
     vi: ánh xạ chỉnh hình
+    tr: holomorf dönüşüm
   forms:
     en: [holomorphic maps]
     vi: [các ánh xạ chỉnh hình]
+    tr: [holomorf dönüşümler]
   home: G6/01-riemann-surfaces/05-rsurf-maps
   prerequisites: [riemann-surface, holomorphic-function]
 - id: biholomorphic-map
   term:
     en: biholomorphic map
     vi: ánh xạ song chỉnh hình
+    tr: biholomorf dönüşüm
   forms:
     en: [biholomorphic maps]
     vi: [các ánh xạ song chỉnh hình]
+    tr: [biholomorf dönüşümler, biholomorf]
   home: G6/01-riemann-surfaces/05-rsurf-maps
   prerequisites: [holomorphic-map]
 - id: local-normal-form
   term:
     en: local normal form
     vi: dạng chuẩn tắc địa phương
+    tr: yerel normal biçim
   forms:
     en: []
     vi: []
@@ -6981,33 +7029,40 @@
   term:
     en: smooth affine plane curve
     vi: đường cong phẳng afin trơn
+    tr: pürüzsüz afin düzlem eğrisi
   forms:
     en: [smooth affine plane curves]
     vi: [các đường cong phẳng afin trơn]
+    tr: [pürüzsüz afin düzlem eğrileri]
   home: G6/01-riemann-surfaces/06-rsurf-affine-curves
   prerequisites: [riemann-surface, implicit-function]
 - id: smooth-projective-plane-curve
   term:
     en: smooth projective plane curve
     vi: đường cong phẳng xạ ảnh trơn
+    tr: pürüzsüz projektif düzlem eğrisi
   forms:
     en: [smooth projective plane curves]
     vi: [các đường cong phẳng xạ ảnh trơn]
+    tr: [pürüzsüz projektif düzlem eğrileri]
   home: G6/01-riemann-surfaces/07-rsurf-projective-curves
   prerequisites: [smooth-affine-plane-curve, complex-projective-space, homogeneous-coordinates]
 - id: fermat-curve
   term:
     en: Fermat curve
     vi: đường cong Fermat
+    tr: Fermat eğrisi
   forms:
     en: [Fermat curves]
     vi: [các đường cong Fermat]
+    tr: [Fermat eğrileri]
   home: G6/01-riemann-surfaces/07-rsurf-projective-curves
   prerequisites: [smooth-projective-plane-curve]
 - id: klein-quartic
   term:
     en: Klein quartic
     vi: đường bậc bốn Klein
+    tr: Klein kuartiği
   forms:
     en: []
     vi: []
@@ -7017,18 +7072,22 @@
   term:
     en: genus of a compact Riemann surface
     vi: giống của mặt Riemann compact
+    tr: kompakt Riemann yüzeyinin cinsi
   forms:
     en: []
     vi: []
+    tr: [cins]
   home: G6/01-riemann-surfaces/08-rsurf-genus
   prerequisites: [riemann-surface, surface-classification-theorem, euler-characteristic-cw]
 - id: ramification-index
   term:
     en: ramification index
     vi: chỉ số rẽ nhánh
+    tr: dallanma indeksi
   forms:
     en: [ramification indices, multiplicity of a holomorphic map]
     vi: [các chỉ số rẽ nhánh, bội của ánh xạ chỉnh hình]
+    tr: [dallanma indeksleri, holomorf dönüşümün katlılığı]
   home: G6/02-branched-coverings/02-brc-degree
   prerequisites: [holomorphic-function]
   mathlib: none
@@ -7036,9 +7095,11 @@
   term:
     en: ramification point
     vi: điểm rẽ nhánh
+    tr: dallanma noktası
   forms:
     en: [ramification points, branch point, branch points]
     vi: [các điểm rẽ nhánh, điểm nhánh, các điểm nhánh]
+    tr: [dallanma noktaları, dal noktası, dal noktaları]
   home: G6/02-branched-coverings/02-brc-degree
   prerequisites: [ramification-index]
   mathlib: none
@@ -7046,9 +7107,11 @@
   term:
     en: degree of a holomorphic map
     vi: bậc của ánh xạ chỉnh hình
+    tr: holomorf dönüşümün derecesi
   forms:
     en: [degrees of holomorphic maps]
     vi: [các bậc của ánh xạ chỉnh hình]
+    tr: [holomorf dönüşümlerin dereceleri]
   home: G6/02-branched-coverings/02-brc-degree
   prerequisites: [ramification-index]
   mathlib: none
@@ -7056,9 +7119,11 @@
   term:
     en: branched covering
     vi: phủ rẽ nhánh
+    tr: dallanmış örtü
   forms:
     en: [branched coverings, branched cover, branched covers]
     vi: [các phủ rẽ nhánh]
+    tr: [dallanmış örtüler]
   home: G6/02-branched-coverings/03-brc-coverings
   prerequisites: [degree-holomorphic-map, ramification-point, covering-map]
   mathlib: none
@@ -7066,9 +7131,11 @@
   term:
     en: monodromy representation
     vi: biểu diễn đơn đạo
+    tr: monodromi temsili
   forms:
     en: [monodromy representations, monodromy group, monodromy groups]
     vi: [các biểu diễn đơn đạo, nhóm đơn đạo]
+    tr: [monodromi temsilleri, monodromi grubu, monodromi grupları]
   home: G6/02-branched-coverings/03-brc-coverings
   prerequisites: [branched-covering, fundamental-group, permutation]
   mathlib: IsCoveringMap.monodromy
@@ -7076,6 +7143,7 @@
   term:
     en: Riemann-Hurwitz formula
     vi: công thức Riemann-Hurwitz
+    tr: Riemann-Hurwitz formülü
   forms:
     en: []
     vi: []
@@ -7086,9 +7154,11 @@
   term:
     en: hyperelliptic Riemann surface
     vi: mặt Riemann siêu elliptic
+    tr: hipereliptik Riemann yüzeyi
   forms:
     en: [hyperelliptic Riemann surfaces, hyperelliptic curve, hyperelliptic curves, hyperelliptic]
     vi: [các mặt Riemann siêu elliptic, đường cong siêu elliptic]
+    tr: [hipereliptik Riemann yüzeyleri, hipereliptik eğri, hipereliptik eğriler, hipereliptik]
   home: G6/02-branched-coverings/04-brc-riemann-hurwitz
   prerequisites: [degree-holomorphic-map]
   mathlib: none
@@ -7096,9 +7166,11 @@
   term:
     en: Riemann surface of an algebraic function
     vi: mặt Riemann của một hàm đại số
+    tr: cebirsel fonksiyonun Riemann yüzeyi
   forms:
     en: [Riemann surfaces of algebraic functions]
     vi: [các mặt Riemann của hàm đại số]
+    tr: [cebirsel fonksiyonların Riemann yüzeyleri]
   home: G6/02-branched-coverings/05-brc-algebraic-functions
   prerequisites: [analytic-continuation, function-element, branched-covering]
   mathlib: none
@@ -7106,9 +7178,11 @@
   term:
     en: Hurwitz's automorphism theorem
     vi: định lý tự đẳng cấu Hurwitz
+    tr: Hurwitz otomorfizma teoremi
   forms:
     en: [Hurwitz bound]
     vi: [cận Hurwitz]
+    tr: [Hurwitz sınırı]
   home: G6/02-branched-coverings/07-brc-quotients
   prerequisites: [riemann-hurwitz-formula, orbit-space, automorphism]
   mathlib: none
@@ -7116,9 +7190,11 @@
   term:
     en: type of a 1-form
     vi: kiểu của 1-dạng
+    tr: 1-formun tipi
   forms:
     en: ["form of type (1, 0)", "form of type (0, 1)", "forms of type (1, 0)", "forms of type (0, 1)"]
     vi: ["dạng kiểu (1, 0)", "dạng kiểu (0, 1)"]
+    tr: ["(1, 0) tipinde form", "(0, 1) tipinde form", "(1, 0) tipinde formlar", "(0, 1) tipinde formlar"]
   home: G6/03-forms-on-surfaces/02-sdf-forms
   prerequisites: [riemann-surface, differential-form-on-manifold, cotangent-space]
   mathlib: none
@@ -7126,9 +7202,11 @@
   term:
     en: Dolbeault operator
     vi: toán tử Dolbeault
+    tr: Dolbeault operatörü
   forms:
     en: [Dolbeault operators]
     vi: [các toán tử Dolbeault]
+    tr: [Dolbeault operatörleri]
   home: G6/03-forms-on-surfaces/02-sdf-forms
   prerequisites: [type-of-one-form, exterior-derivative-on-manifold, wirtinger-derivatives]
   mathlib: none
@@ -7136,9 +7214,11 @@
   term:
     en: holomorphic differential
     vi: vi phân chỉnh hình
+    tr: holomorf diferansiyel
   forms:
     en: [holomorphic differentials, holomorphic 1-form, holomorphic 1-forms]
     vi: [các vi phân chỉnh hình, 1-dạng chỉnh hình]
+    tr: [holomorf diferansiyeller, holomorf 1-form, holomorf 1-formlar]
   home: G6/03-forms-on-surfaces/03-sdf-holomorphic
   prerequisites: [type-of-one-form, holomorphic-function]
   mathlib: none
@@ -7146,9 +7226,11 @@
   term:
     en: meromorphic differential
     vi: vi phân phân hình
+    tr: meromorf diferansiyel
   forms:
     en: [meromorphic differentials]
     vi: [các vi phân phân hình]
+    tr: [meromorf diferansiyeller]
   home: G6/03-forms-on-surfaces/03-sdf-holomorphic
   prerequisites: [holomorphic-differential, meromorphic-function-surface, order-of-pole]
   mathlib: none
@@ -7156,9 +7238,11 @@
   term:
     en: period of a closed 1-form
     vi: chu kỳ của 1-dạng đóng
+    tr: kapalı 1-formun periyodu
   forms:
     en: [periods of a closed 1-form]
     vi: [các chu kỳ của 1-dạng đóng]
+    tr: [kapalı 1-formun periyotları]
   home: G6/03-forms-on-surfaces/05-sdf-integration
   prerequisites: [riemann-surface, closed-form, singular-homology]
   mathlib: none
@@ -7166,9 +7250,11 @@
   term:
     en: residue of a meromorphic differential
     vi: thặng dư của vi phân phân hình
+    tr: meromorf diferansiyelin rezidüsü
   forms:
     en: [residues of a meromorphic differential]
     vi: [các thặng dư của vi phân phân hình]
+    tr: [meromorf diferansiyelin rezidüleri]
   home: G6/03-forms-on-surfaces/06-sdf-residues
   prerequisites: [meromorphic-differential, residue]
   mathlib: none
@@ -7176,6 +7262,7 @@
   term:
     en: residue theorem on compact surfaces
     vi: định lý thặng dư trên mặt Riemann compact
+    tr: kompakt yüzeylerde rezidü teoremi
   forms:
     en: []
     vi: []
@@ -7186,9 +7273,11 @@
   term:
     en: harmonic differential
     vi: vi phân điều hòa
+    tr: harmonik diferansiyel
   forms:
     en: [harmonic differentials]
     vi: [các vi phân điều hòa]
+    tr: [harmonik diferansiyeller]
   home: G6/04-hodge-decomposition/02-hodg-harmonic
   prerequisites: [riemann-surface, harmonic-function, hodge-star, closed-form]
   mathlib: none
@@ -7196,9 +7285,11 @@
   term:
     en: square integrable 1-form
     vi: 1-dạng bình phương khả tích
+    tr: kare integrallenebilir 1-form
   forms:
     en: [square integrable 1-forms]
     vi: [các 1-dạng bình phương khả tích]
+    tr: [kare integrallenebilir 1-formlar]
   home: G6/04-hodge-decomposition/03-hodg-l2
   prerequisites: [riemann-surface, completion, inner-product-space, hodge-star]
   mathlib: none
@@ -7206,6 +7297,7 @@
   term:
     en: Weyl's lemma
     vi: bổ đề Weyl
+    tr: Weyl lemması
   forms:
     en: []
     vi: []
@@ -7216,6 +7308,7 @@
   term:
     en: Hodge decomposition on a compact surface
     vi: phân tích Hodge trên mặt compact
+    tr: kompakt yüzeyde Hodge ayrışımı
   forms:
     en: []
     vi: []
@@ -7226,9 +7319,11 @@
   term:
     en: differential of the second kind
     vi: vi phân loại hai
+    tr: ikinci tür diferansiyel
   forms:
     en: [differentials of the second kind]
     vi: [các vi phân loại hai]
+    tr: [ikinci tür diferansiyeller]
   home: G6/04-hodge-decomposition/06-hodg-singularities
   prerequisites: [meromorphic-differential, residue-of-differential]
   mathlib: none
@@ -7236,9 +7331,11 @@
   term:
     en: differential of the third kind
     vi: vi phân loại ba
+    tr: üçüncü tür diferansiyel
   forms:
     en: [differentials of the third kind]
     vi: [các vi phân loại ba]
+    tr: [üçüncü tür diferansiyeller]
   home: G6/04-hodge-decomposition/06-hodg-singularities
   prerequisites: [meromorphic-differential, residue-of-differential]
   mathlib: none
@@ -7246,6 +7343,7 @@
   term:
     en: Dirichlet principle
     vi: nguyên lý Dirichlet
+    tr: Dirichlet ilkesi
   forms:
     en: [Dirichlet's principle]
     vi: []

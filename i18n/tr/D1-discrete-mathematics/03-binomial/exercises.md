@@ -18,12 +18,12 @@ Her toplamı terimleri tek tek toplamadan hesaplayın.
 
 ::: exercise exr:bin-row-small {level=1}
 1. Pascal üçgeninin 0 ile 8 arasındaki satırlarını yazın.
-2. 8. satırda simetriyi, $2^8$ olan satır toplamını, 0 olan alterne toplamı ve @eq:bin-sum-squares denklemini kontrol edin.
-3. 7. satırın en büyük iki elemanını ve 8. satırın en büyük elemanını bulun ve @prop:bin-unimodal ile karşılaştırın.
+2. 8\. satırda simetriyi, $2^8$ olan satır toplamını, 0 olan alterne toplamı ve @eq:bin-sum-squares denklemini kontrol edin.
+3. 7\. satırın en büyük iki elemanını ve 8. satırın en büyük elemanını bulun ve @prop:bin-unimodal ile karşılaştırın.
 :::
 
 ::: exercise exr:bin-lucas-small {level=1}
-1. 12. satırın hangi elemanları tektir? (İkili yazılışta $12 = 1100$.)
+1. 12\. satırın hangi elemanları tektir? (İkili yazılışta $12 = 1100$.)
 2. $\binom{20}{7}$ sayısını 3 modülünde Lucas teoremiyle bulun.
 3. $\binom{30}{12}$ sayısını 5 modülünde Lucas teoremiyle bulun ve $\binom{30}{12} = 86\,493\,225$ ile kontrol edin.
 :::

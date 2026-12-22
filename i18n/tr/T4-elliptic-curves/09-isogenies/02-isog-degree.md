@@ -82,7 +82,7 @@ $\phi, \psi : E \to E'$ ve $\chi : E' \to E''$ izojeniler olsun.
 :::
 
 ::: proof
-1. maddedeki ikinci iddia $s \neq 0$ olduğundan doğrudur. 2. madde için bileşkenin birinci koordinatı $r_\chi(r_\phi)$, ikinci koordinatı $ys_\phi\,s_\chi(r_\phi)$ olur. Bu yüzden zincir kuralı şunu verir:
+1\. maddedeki ikinci iddia $s \neq 0$ olduğundan doğrudur. 2. madde için bileşkenin birinci koordinatı $r_\chi(r_\phi)$, ikinci koordinatı $ys_\phi\,s_\chi(r_\phi)$ olur. Bu yüzden zincir kuralı şunu verir:
 $$ c_{\chi\phi} = \frac{r_\chi'(r_\phi)\,r_\phi'}{s_\phi\,s_\chi(r_\phi)} = c_\chi(r_\phi)\,c_\phi . $$
 $c_\chi$ sabit olduğu bilindiğinde bu, $c_\chi c_\phi$ olur. 1. maddedeki sabitliği ve 3. maddedeki toplam kuralını ispatsız kabul ederiz. [@silverman2009, Kısım III.5] içinde $c_\phi$, $\phi$'nin değişmez diferansiyel $dx/(2y)$ ile çarptığı çarpandır. Holomorf diferansiyeller 1 boyutlu bir uzay oluşturduğu için sabittir. Bu, orada Önerme III.5.1'den önce belirtilmiştir. Toplam kuralını oradaki Teorem III.5.2 ispatlar.
 :::

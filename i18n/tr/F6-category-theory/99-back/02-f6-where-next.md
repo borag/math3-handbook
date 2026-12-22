@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık cebirde, topolojide ve sıralamada bir kategoriyi, bir funktörü ve bir doğal dönüşümü görebilirsiniz ve aksiyomları küçük bir örnekte kontrol edebilirsiniz. Bir funktörün bir denklik olduğunu ispatlayabilir, Yoneda lemmasını kullanarak bir evrensel özelliğin bir nesneyi tek bir izomorfizma farkıyla belirlediğini gösterebilirsiniz. Limitleri, kolimitleri ve eşlenikleri hesaplayabilirsiniz. Serbest grupları ve Stone-Čech kompaktlaştırmasını bir inşa olmadan veren Freyd'in eşlenik funktör teoremlerini biliyorsunuz. Monadlarla ve onların cebirleriyle, beş lemması ve yılan lemmasıyla birlikte Abel kategorileriyle, monoidal ve kartezyen kapalı kategorilerle, Kan genişlemeleriyle ve bir topolojik uzay üzerindeki demetlerle tanıştınız. Kategori teorisinin tanımlarını Mathlib içinde okuyabilirsiniz. Bu beceriler birkaç yol açar.
+Artık cebirde, topolojide ve sıralamada bir kategoriyi, bir funktörü ve bir doğal dönüşümü görebilirsiniz ve aksiyomları küçük bir örnekte kontrol edebilirsiniz. Bir funktörün bir denklik olduğunu ispatlayabilir, Yoneda lemmasını kullanarak bir evrensel özelliğin bir nesneyi tek bir izomorfizma farkıyla belirlediğini gösterebilirsiniz. Limitleri, kolimitleri ve eşlenikleri hesaplayabilirsiniz. Serbest grupları ve Stone-Čech kompaktlaştırmasını bir inşa olmadan veren Freyd'in eşlenik funktör teoremlerini biliyorsunuz. Monadlarla ve onların cebirleriyle, beş lemması ve yılan lemmasıyla birlikte Abel kategorileriyle, monoidal ve Kartezyen kapalı kategorilerle, Kan genişlemeleriyle ve bir topolojik uzay üzerindeki demetlerle tanıştınız. Kategori teorisinin tanımlarını Mathlib içinde okuyabilirsiniz. Bu beceriler birkaç yol açar.
 
 ## A10 Homolojik Cebir
 
@@ -18,7 +18,7 @@ Bölüm 12, bir topolojik uzay üzerindeki demetleri, onların saplarını ve bi
 
 ## F10 Topos Teorisi
 
-Küçük bir kategori üzerindeki ön demetler ve bir uzay üzerindeki demetler kartezyen kapalıdır; Bölüm 10 bunu ön demetler için göstermişti. F10, bir site üzerindeki demetlerin kategorilerini, yani toposları inceler. Toposlar, değişen kümelerden oluşan bir evren gibi davranır. Her toposun bir iç mantığı vardır ve geometrideki demet teorisi ile küme teorisindeki zorlamanın aynı inşa olduğu ortaya çıkar. Kilometre taşı, geometrik bir teorinin sınıflandıran toposudur. Bu kitabın yanında F2 Mantık da gerekir.
+Küçük bir kategori üzerindeki ön demetler ve bir uzay üzerindeki demetler Kartezyen kapalıdır; Bölüm 10 bunu ön demetler için göstermişti. F10, bir site üzerindeki demetlerin kategorilerini, yani toposları inceler. Toposlar, değişen kümelerden oluşan bir evren gibi davranır. Her toposun bir iç mantığı vardır ve geometrideki demet teorisi ile küme teorisindeki zorlamanın aynı inşa olduğu ortaya çıkar. Kilometre taşı, geometrik bir teorinin sınıflandıran toposudur. Bu kitabın yanında F2 Mantık da gerekir.
 
 ## F14 Monoidal Kategoriler
 
@@ -30,4 +30,4 @@ Her bölümün notları, o bölümün fikirlerinin tarihini anlattı: 1945'te Ei
 
 ## Bu kitabın yanında
 
-A6 Modüller, üçüncü yılın başka bir kitabıdır. Oradaki modüllerin tensör çarpımı Hom'un sol eşleniğidir; bu, Bölüm 6'nın A6'ya bağlanan kısmındaki eşlenikliktir. Oradaki projektif ve injektif modüller de Bölüm 9'daki projektif ve injektif nesnelerdir. F7 Tip Teorisi de üçüncü yılın bir kitabıdır. Bölüm 10'daki kartezyen kapalı kategoriler, onun tipli lambda hesabının modelleridir ve Bölüm 13, mantığını F7'nin açıkladığı Lean'in bu kitabın tanımlarını nasıl yazdığını gösterir. Bu kitabın düzeyinde daha fazla kategori teorisi için her bölümün notları başka kitapların adını verir; bunların arasında Mac Lane, Riehl ve Leinster'inkiler vardır.
+A6 Modüller, üçüncü yılın başka bir kitabıdır. Oradaki modüllerin tensör çarpımı Hom'un sol eşleniğidir; bu, Bölüm 6'nın A6'ya bağlanan kısmındaki eşlenikliktir. Oradaki projektif ve injektif modüller de Bölüm 9'daki projektif ve injektif nesnelerdir. F7 Tip Teorisi de üçüncü yılın bir kitabıdır. Bölüm 10'daki Kartezyen kapalı kategoriler, onun tipli lambda hesabının modelleridir ve Bölüm 13, mantığını F7'nin açıkladığı Lean'in bu kitabın tanımlarını nasıl yazdığını gösterir. Bu kitabın düzeyinde daha fazla kategori teorisi için her bölümün notları başka kitapların adını verir; bunların arasında Mac Lane, Riehl ve Leinster'inkiler vardır.

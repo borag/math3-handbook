@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:alt-schreier-sims
 1. Mertebe $5 \cdot 4 \cdot 3 = 60$'tır. $S_5$'in 60 mertebeli bir alt grubunun indeksi 2'dir, bu yüzden normaldir ve @cor:alt-normal-sn ile bu grup $A_5$'tir.
-2. 1. köşeyi sabit bırakan bir dönme, 1. köşenin komşularını yine 1. köşenin komşularına götürür. Bu yüzden 2'nin yörüngesi $\{2, 4, 5\}$ içindedir.
+2. 1\. köşeyi sabit bırakan bir dönme, 1. köşenin komşularını yine 1. köşenin komşularına götürür. Bu yüzden 2'nin yörüngesi $\{2, 4, 5\}$ içindedir.
 3. Üçü de $e$'dir: $u_2^{-1} s\, u_1 = (1\ 3\ 2)(1\ 2\ 3) = e$, $u_3^{-1} s\, u_2 = (1\ 2\ 3)^3 = e$ ve $u_1^{-1} s\, u_3 = (1\ 2\ 3)(1\ 3\ 2) = e$. 1'in sabitleyeni aşikârdır.
 :::
 

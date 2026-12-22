@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:card-finite
-1. 2. durum. Orada $k \leq n + 1$ olan bir $k$ için $f(k) = n + 1$ olur. $k \neq n + 2$ ve $f$ birebir olduğu için $f(n + 2) \neq f(k) = n + 1$.
+1. 2\. durum. Orada $k \leq n + 1$ olan bir $k$ için $f(k) = n + 1$ olur. $k \neq n + 2$ ve $f$ birebir olduğu için $f(n + 2) \neq f(k) = n + 1$.
 2. Güvercinler 13 kişi, yuvalar 12 aydır. 13 elemanlı bir kümeden 12 elemanlı bir kümeye giden bir fonksiyon birebir değildir, bu yüzden iki kişi aynı ayı paylaşır.
 3. $\mathbb{N}$'den bu kümeye giden $n \mapsto n^2$ fonksiyonu birebirdir, çünkü $n, m \geq 0$ için $n^2 = m^2$ ise $n = m$ olur. @prop:card-nat-infinite gereğince küme sonsuzdur.
 :::
@@ -115,14 +115,14 @@ example (f : Fin 10 → Fin 9) : ∃ x y, x ≠ y ∧ f x = f y :=
 ::: solution exr:card-finite-subsets
 1. $b(\{0, 2, 3\}) = 1 + 4 + 8 = 13$. Ayrıca $100 = 64 + 32 + 4 = 2^6 + 2^5 + 2^2$, yani $S = \{2, 5, 6\}$.
 2. Her doğal sayının 2'nin farklı kuvvetlerinin toplamı olarak 2 tabanında tek bir yazılışı vardır. Varlık $b$'nin örten olduğunu, teklik $b$'nin birebir olduğunu verir. Ters fonksiyon $m$'yi, $m$'nin 2 tabanındaki 1 basamaklarının yerlerinden oluşan kümeye gönderir.
-3. 2. madde gereğince $F$ kümesi sayılabilirdir. Sonsuz alt kümelerin $I$ kümesi de sayılabilir olsaydı, $\mathcal{P}(\mathbb{N}) = F \cup I$ kümesi @prop:card-union-two gereğince sayılabilir olurdu. Bu, @cor:card-power-nat-uncountable ile çelişir.
+3. 2\. madde gereğince $F$ kümesi sayılabilirdir. Sonsuz alt kümelerin $I$ kümesi de sayılabilir olsaydı, $\mathcal{P}(\mathbb{N}) = F \cup I$ kümesi @prop:card-union-two gereğince sayılabilir olurdu. Bu, @cor:card-power-nat-uncountable ile çelişir.
 :::
 
 ::: solution exr:card-interval-bijection
 1. $0 < x < 1$ için $\frac{x}{1 - x}$ değeri pozitiftir. $y > 0$ için $y = \frac{x}{1 - x}$ denklemi $x = \frac{y}{1 + y}$ verir ve bu $(0, 1)$ aralığındadır. Yani $y \mapsto \frac{y}{1 + y}$ tersidir ve fonksiyon @thm:bijective-iff-inverse gereğince birebir örtendir.
 2. $0 < x < 1$ için $\frac1x > 1$. $(1, \infty)$'dan $(0, 1)$'e giden $y \mapsto \frac1y$ fonksiyonu onun tersidir, çünkü $\frac{1}{1/x} = x$.
 3. $x \mapsto e^x$, tersi $y \mapsto \ln y$.
-4. 1. madde $(0, 1) \approx (0, \infty)$ verir, 3. madde $\mathbb{R} \approx (0, \infty)$ verir. Simetri ve geçişkenlikle $(0, 1) \approx \mathbb{R}$. Açık bir birebir örten fonksiyon $x \mapsto \ln \frac{x}{1 - x}$'tir.
+4. 1\. madde $(0, 1) \approx (0, \infty)$ verir, 3. madde $\mathbb{R} \approx (0, \infty)$ verir. Simetri ve geçişkenlikle $(0, 1) \approx \mathbb{R}$. Açık bir birebir örten fonksiyon $x \mapsto \ln \frac{x}{1 - x}$'tir.
 :::
 
 ::: solution exr:card-union-finite

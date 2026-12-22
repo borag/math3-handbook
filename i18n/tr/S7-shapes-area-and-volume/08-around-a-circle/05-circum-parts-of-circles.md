@@ -50,7 +50,7 @@ Bir koşu pistinin iki düz kısmı ve iki yuvarlak ucu vardır. Her uç bir yar
 Düz kısımları 85 m olan bir pist. 1. kulvarın yuvarlak uçlarının çapı 70 m, 2. kulvarınki 72 m'dir. Kulvarlar gerçekte olduğundan daha geniş çizilmiştir. 2. kulvar, 1. kulvardan ileride başlar.
 :::
 
-1. kulvarın bir turu yaklaşık $85 + 85 + 3.14 \times 70 = 170 + 219.8 = 389.8$ m'dir. 2. kulvar, 1. kulvarın dışındadır ve her yanda 1 m daha dışarıdadır. Yani yuvarlak uçlarının çapı $70 + 2 = 72$ m'dir ve bir turu yaklaşık $170 + 3.14 \times 72 = 170 + 226.08 = 396.08$ m'dir. Bu, 1. kulvardan $396.08 - 389.8 = 6.28$ m fazladır.
+1\. kulvarın bir turu yaklaşık $85 + 85 + 3.14 \times 70 = 170 + 219.8 = 389.8$ m'dir. 2. kulvar, 1. kulvarın dışındadır ve her yanda 1 m daha dışarıdadır. Yani yuvarlak uçlarının çapı $70 + 2 = 72$ m'dir ve bir turu yaklaşık $170 + 3.14 \times 72 = 170 + 226.08 = 396.08$ m'dir. Bu, 1. kulvardan $396.08 - 389.8 = 6.28$ m fazladır.
 
 Bu yüzden bir yarışta 2. kulvardaki koşucu, 1. kulvardaki koşucudan yaklaşık 6.28 m ileride başlar. Dışa doğru her kulvar çapa 2 m, tura 6.28 m ekler.
 

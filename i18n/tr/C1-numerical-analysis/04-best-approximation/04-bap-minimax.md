@@ -77,7 +77,7 @@ Eşit salınım teoremi, $p^*$ arayışını $n + 2$ nokta arayışına çevirir
 3. Ardışık referans noktaları arasında $f - p$ hatasının sıfırlarını bulun ve bunların belirlediği $n + 2$ aralığın her birinde $\lvert f - p \rvert$ değerinin en büyük olduğu bir nokta bulun. Bu noktalar yeni referansı oluşturur.
 4. $\lVert f - p \rVert_\infty - \lvert E \rvert$ farkı $\lVert f - p \rVert_\infty$ yanında küçük olunca durun; aksi hâlde 2. adıma dönün.
 
-2. adımdaki sistem tekil değildir: $E \ne 0$ iken tüm $i$ için $p(x_i) + (-1)^{i} E = 0$ olsaydı, $p$ polinomu $n + 2$ noktada işaret değiştirir ve bu yüzden $n + 1$ sıfıra sahip olurdu, yani $p = 0$ ve sonra $E = 0$ olurdu. 2. adımdan sonra $f - p$ hatası referansta $(-1)^{i} E$ değişen değerlerini alır, bu yüzden @prop:bap-de-la-vallee-poussin her adımda şunu verir:
+2\. adımdaki sistem tekil değildir: $E \ne 0$ iken tüm $i$ için $p(x_i) + (-1)^{i} E = 0$ olsaydı, $p$ polinomu $n + 2$ noktada işaret değiştirir ve bu yüzden $n + 1$ sıfıra sahip olurdu, yani $p = 0$ ve sonra $E = 0$ olurdu. 2. adımdan sonra $f - p$ hatası referansta $(-1)^{i} E$ değişen değerlerini alır, bu yüzden @prop:bap-de-la-vallee-poussin her adımda şunu verir:
 $$ \lvert E \rvert \le E_n(f) \le \lVert f - p \rVert_\infty $$ {#eq:bap-remez-bracket}
 Algoritma kendi doğruluğunu kendisi belgeler. $f$ iki kez türevlenebilirse, referans en iyi referansa yaklaştığında algoritma karesel olarak yakınsar [@trefethen2019, Bölüm 10].
 

@@ -80,7 +80,7 @@ $A$, $T = \operatorname{tr} A$ ve $D = \det A \ne 0$ olan gerçek bir $2 \times 
 3. $D > T^2/4$ ve $T \ne 0$ ise bir odak;
 4. $D > 0$ ve $T = 0$ ise bir merkez.
 
-2. ve 3. maddelerde denge noktası $T < 0$ iken kararlı, $T > 0$ iken kararsızdır. Ancak ve ancak $T < 0$ ve $D > 0$ ise bütün çözümler $t \to \infty$ iken $\mathbf{0}$'a yakınsar.
+2\. ve 3. maddelerde denge noktası $T < 0$ iken kararlı, $T > 0$ iken kararsızdır. Ancak ve ancak $T < 0$ ve $D > 0$ ise bütün çözümler $t \to \infty$ iken $\mathbf{0}$'a yakınsar.
 :::
 
 ::: proof

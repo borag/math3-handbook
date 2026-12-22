@@ -56,6 +56,6 @@ Bir karşı örnek: değerler ve türevler üzerindeki her koşul kümesinin ç�
 
 ::: check chk:itp-hermite
 1. $f(x) = x^4$ fonksiyonunun $0$ ve $1$ düğümlerindeki Hermite interpolasyon polinomunu yazın.
-2. 1. soruda bulduğunuz interpolasyon polinomunun $x = \frac{1}{2}$'deki hatasını bulun ve @eq:itp-hermite-error ile karşılaştırın.
+2. 1\. soruda bulduğunuz interpolasyon polinomunun $x = \frac{1}{2}$'deki hatasını bulun ve @eq:itp-hermite-error ile karşılaştırın.
 3. $n + 1$ düğümde değerleri, birinci ve ikinci türevleri içeren Hermite probleminin kaç koşulu vardır ve $p$ hangi uzayda yer alır?
 :::

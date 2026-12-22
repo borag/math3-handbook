@@ -54,7 +54,7 @@ $V$ bir vektör uzayı olsun.
 :::
 
 ::: proof
-1. kısım için $\mathbf{z}$ üzerindeki koşulda $\mathbf{v} = \mathbf{0}$ alın: bu $\mathbf{0} + \mathbf{z} = \mathbf{0}$ verir. O zaman
+1\. kısım için $\mathbf{z}$ üzerindeki koşulda $\mathbf{v} = \mathbf{0}$ alın: bu $\mathbf{0} + \mathbf{z} = \mathbf{0}$ verir. O zaman
 $$ \mathbf{z} \overset{3}{=} \mathbf{z} + \mathbf{0} \overset{1}{=} \mathbf{0} + \mathbf{z} = \mathbf{0} , $$
 burada her işaretin üstündeki sayı, kullandığımız kuraldır. 2. kısım için,
 $$ \mathbf{w} \overset{3}{=} \mathbf{w} + \mathbf{0} \overset{4}{=} \mathbf{w} + (\mathbf{v} + (-\mathbf{v})) \overset{2}{=} (\mathbf{w} + \mathbf{v}) + (-\mathbf{v}) \overset{1}{=} (\mathbf{v} + \mathbf{w}) + (-\mathbf{v}) = \mathbf{0} + (-\mathbf{v}) \overset{1}{=} -\mathbf{v} + \mathbf{0} \overset{3}{=} -\mathbf{v} . $$
@@ -71,7 +71,7 @@ $$ 0\mathbf{v} = \mathbf{0}, \qquad c\mathbf{0} = \mathbf{0}, \qquad (-1)\mathbf
 :::
 
 ::: proof
-8. kurala göre $0\mathbf{v} = (0 + 0)\mathbf{v} = 0\mathbf{v} + 0\mathbf{v}$, bu yüzden @eq:self-sum ile $0\mathbf{v} = \mathbf{0}$ olur. 3 ve 7. kurallara göre $c\mathbf{0} = c(\mathbf{0} + \mathbf{0}) = c\mathbf{0} + c\mathbf{0}$, bu yüzden yine @eq:self-sum ile $c\mathbf{0} = \mathbf{0}$ olur. Son olarak,
+8\. kurala göre $0\mathbf{v} = (0 + 0)\mathbf{v} = 0\mathbf{v} + 0\mathbf{v}$, bu yüzden @eq:self-sum ile $0\mathbf{v} = \mathbf{0}$ olur. 3 ve 7. kurallara göre $c\mathbf{0} = c(\mathbf{0} + \mathbf{0}) = c\mathbf{0} + c\mathbf{0}$, bu yüzden yine @eq:self-sum ile $c\mathbf{0} = \mathbf{0}$ olur. Son olarak,
 $$ \mathbf{v} + (-1)\mathbf{v} \overset{5}{=} 1\mathbf{v} + (-1)\mathbf{v} \overset{8}{=} (1 + (-1))\mathbf{v} = 0\mathbf{v} = \mathbf{0} , $$
 bu yüzden @prop:zero-unique önermesinin 2. kısmıyla $(-1)\mathbf{v} = -\mathbf{v}$ olur.
 :::

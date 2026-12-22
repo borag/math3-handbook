@@ -74,7 +74,7 @@ $A$, tam sayılardan oluşan $n \times k$ boyutlu bir matris ve $M = \mathbb{Z}^
 9. $h_1 h_2 \cdots h_n$ değerini döndürün
 :::
 
-4. adımda $q$ bölümü, Go'nun tam sayı bölmesinde olduğu gibi, $a_{ic}/a_{ij}$ değerinin $0$'a doğru yuvarlanmış hâlidir. 4. adımın her turu $a_{ij}$ elemanını mutlak değeri daha küçük bir kalanla değiştirir, bu yüzden döngü durur ve $a_{ic}$, eski elemanların bir en büyük ortak böleni olur.
+4\. adımda $q$ bölümü, Go'nun tam sayı bölmesinde olduğu gibi, $a_{ic}/a_{ij}$ değerinin $0$'a doğru yuvarlanmış hâlidir. 4. adımın her turu $a_{ij}$ elemanını mutlak değeri daha küçük bir kalanla değiştirir, bu yüzden döngü durur ve $a_{ic}$, eski elemanların bir en büyük ortak böleni olur.
 
 ::: proposition prop:modh-quotient-order (Pivotlardan mertebe)
 $H$, @alg:modh-quotient-order ile elde edilen $A$'nın basamak biçimi olsun. Her satırın pivotu varsa, $\mathbb{Z}^n/A\mathbb{Z}^k$'nın her elemanının, bütün $i$ için $0 \leq v_i < h_i$ olan tek bir $(v_1, \dots, v_n)$ temsilcisi vardır ve modülün $h_1 \cdots h_n$ elemanı vardır. Bir satırın pivotu yoksa modül sonsuzdur. Kare bir $A$ matrisi için modül ancak ve ancak $\det A \neq 0$ ise sonludur ve o zaman mertebesi $|\det A|$ olur.

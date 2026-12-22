@@ -57,7 +57,7 @@ $ABC$ üçgeninde $AB = AC$ olsun ve $M$, $BC$'nin orta noktası olsun. O zaman 
 | 7. $\angle AMB + \angle AMC = 180^\circ$ | $B$, $M$, $C$ bir doğru üzerinde: komşu bütünler açılar, @def:prf-axiom-protractor |
 | 8. $\angle AMB = \angle AMC = 90^\circ$ | 6 ve 7 |
 
-5. satır $AM$'nin $\angle BAC$ açısını ikiye böldüğünü, 8. satır $AM$'nin $BC$'ye dik olduğunu söyler.
+5\. satır $AM$'nin $\angle BAC$ açısını ikiye böldüğünü, 8. satır $AM$'nin $BC$'ye dik olduğunu söyler.
 :::
 
 ::: check chk:cgr-sss

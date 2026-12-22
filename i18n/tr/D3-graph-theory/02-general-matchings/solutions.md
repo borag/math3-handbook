@@ -87,9 +87,9 @@ $G' = G - x - y$ olsun ve $S' \subseteq V(G')$ alın. $S = S' \cup \{x, y\}$ yaz
 :::
 
 ::: solution exr:gmat-blossom-run
-1. tur: kökler 1, 2 ve 3'tür. 1 köşesi, başka bir ağaçta çift olan 2'yi tarar. Değiştirme $M = \{12, 45, 67, 89\}$ verir.
+1\. tur: kökler 1, 2 ve 3'tür. 1 köşesi, başka bir ağaçta çift olan 2'yi tarar. Değiştirme $M = \{12, 45, 67, 89\}$ verir.
 
-2. tur: kök, tek serbest köşe olan 3'tür. 2, 4 ve 7'yi tarar. Bunlar tek olur, 1, 5 ve 6 çift olur. 1 köşesi yalnızca eşini tarar. 5 köşesi kendi ağacında çift olan 6'yı tarar. 5 ve 6'dan yukarı giden yollar 3'te buluşur, bu yüzden tabanı 3 olan $3\,4\,5\,6\,7$ çiçeği daraltılır ve 4 ile 7 çift olur. 6 köşesi yalnızca çiçeğin köşelerini tarar. 4 köşesi 8'i tarar, 8 tek olur ve 9 çift olur. 7 ve 9 köşeleri bir şey eklemez ve kuyruk boşalır.
+2\. tur: kök, tek serbest köşe olan 3'tür. 2, 4 ve 7'yi tarar. Bunlar tek olur, 1, 5 ve 6 çift olur. 1 köşesi yalnızca eşini tarar. 5 köşesi kendi ağacında çift olan 6'yı tarar. 5 ve 6'dan yukarı giden yollar 3'te buluşur, bu yüzden tabanı 3 olan $3\,4\,5\,6\,7$ çiçeği daraltılır ve 4 ile 7 çift olur. 6 köşesi yalnızca çiçeğin köşelerini tarar. 4 köşesi 8'i tarar, 8 tek olur ve 9 çift olur. 7 ve 9 köşeleri bir şey eklemez ve kuyruk boşalır.
 
 Tek köşeler $A = \{2, 8\}$ verir ve $\nu = 4$. $G - A$ çizgesinin tek bileşenleri $\{1\}$, $\{3, 4, 5, 6, 7\}$ ve $\{9\}$'dur. Yani $\operatorname{def}(A) = 3 - 2 = 1 = 9 - 2 \cdot 4$ ve @eq:gmat-tutte-berge sağlanır.
 :::

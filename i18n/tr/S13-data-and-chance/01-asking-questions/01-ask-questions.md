@@ -32,7 +32,7 @@ Bu sorulardan hangileri istatistiksel sorudur?
 3. Bu markanın pilleri ne kadar dayanır?
 4. Okul servisi sabah saat kaçta kalkar?
 
-1. ve 3. sorular istatistiksel sorudur. Ailelerin evcil hayvan sayıları farklıdır ve aynı markanın iki pili farklı sürelerde dayanır. 2. sorunun tek bir cevabı var: 8. 4. sorunun da tek bir cevabı var: tarifedeki saat.
+1\. ve 3. sorular istatistiksel sorudur. Ailelerin evcil hayvan sayıları farklıdır ve aynı markanın iki pili farklı sürelerde dayanır. 2. sorunun tek bir cevabı var: 8. 4. sorunun da tek bir cevabı var: tarifedeki saat.
 :::
 
 ::: example ex:ask-one-answer (Örnek olmayan bir durum: bir kişi, birçok kez)

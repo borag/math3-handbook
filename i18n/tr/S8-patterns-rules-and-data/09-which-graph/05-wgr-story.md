@@ -14,7 +14,7 @@ Lan, arkadaşlarının ne kadar okuduğunu öğrenmek istiyor. Beş adım izliyo
 4. Grafiği çizer: bir başlık, her sütunun altında bir ad ve 0'dan başlayan, adımları eşit bir ölçek koyar.
 5. Grafiğin neyi gösterdiğini cümlelerle söyler.
 
-5. adım için Lan, Bölüm 8'deki aritmetik ortalamayı bulur: $4 + 7 + 2 + 5 + 7 = 25$ ve $25 \div 5 = 5$. Sütun grafiğinin üzerine 5 hizasından kesikli bir çizgi çizer. Sonra şöyle yazar: “Ortalama olarak 5 kitap okuduk. Ben ve Tom ortalamadan fazla, Kim ve Mai ortalamadan az okudu. Sam tam ortalama kadar, yani 5 kitap okudu.”
+5\. adım için Lan, Bölüm 8'deki aritmetik ortalamayı bulur: $4 + 7 + 2 + 5 + 7 = 25$ ve $25 \div 5 = 5$. Sütun grafiğinin üzerine 5 hizasından kesikli bir çizgi çizer. Sonra şöyle yazar: “Ortalama olarak 5 kitap okuduk. Ben ve Tom ortalamadan fazla, Kim ve Mai ortalamadan az okudu. Sam tam ortalama kadar, yani 5 kitap okudu.”
 
 ::: example ex:wgr-sentences (Bir grafik hakkında iyi cümleler)
 Bir grafik hakkında iyi bir cümle bir sayı ve bir karşılaştırma verir. Örneğin, “Sınıfın yarısı yürüyerek geliyor: 24 çocuğun 12'si.” Zayıf bir cümle yalnızca bir sütunu okur, örneğin “12 çocuk yürüyor”. Okuyucunun neyi görmesi gerektiğini söyleyin.

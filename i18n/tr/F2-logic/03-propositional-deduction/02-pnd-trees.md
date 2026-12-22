@@ -39,7 +39,7 @@ Doğal çıkarımın **türetim**leri (derivation), her birinin sonucu ve açık
 Bir türetimin yaprakları onun varsayımlarıdır. Bir varsayım, altındaki bir kural @def:pnd-derivation tanımındaki 2. adımda onun çiftini çıkarıyorsa **kapatılmış** (discharged) sayılır, aksi hâlde açıktır. $n$ etiketli kapatılmış bir $\varphi$ varsayımını $[\varphi]^n$ ile, açık bir varsayımı $\varphi$ ile yazarız.
 :::
 
-2. adımdaki koşul bir hatayı dışarıda bırakır: $n$ etiketli bir kural, $n$ etiketli ama farklı bir formül taşıyan açık bir varsayımla karşılaşamaz. Koşul, tuhaf görünebilecek iki şeye izin verir. Bir kural, aynı formülü ve etiketi taşıyorlarsa birkaç varsayımı aynı anda kapatabilir. Bir kural, o öncülde etiketini taşıyan açık bir varsayım yoksa hiçbir şeyi kapatmayabilir. İkisi de @fig:pnd-discharge içinde görülür.
+2\. adımdaki koşul bir hatayı dışarıda bırakır: $n$ etiketli bir kural, $n$ etiketli ama farklı bir formül taşıyan açık bir varsayımla karşılaşamaz. Koşul, tuhaf görünebilecek iki şeye izin verir. Bir kural, aynı formülü ve etiketi taşıyorlarsa birkaç varsayımı aynı anda kapatabilir. Bir kural, o öncülde etiketini taşıyan açık bir varsayım yoksa hiçbir şeyi kapatmayabilir. İkisi de @fig:pnd-discharge içinde görülür.
 
 ::: figure fig:pnd-discharge {fig=f2-pnd-discharge width=0.95}
 Sol: $p$ varsayımının etiketi 1'dir ve ${\to}\mathrm{I}^1$ kuralı onu kapatır. $q$ varsayımının altında onun etiketini taşıyan bir kural yoktur, bu yüzden açık kalır ve ağaç $q$'dan $p \to (p \wedge q)$ türetir. Sağ: hiçbir varsayım 2 etiketini taşımadığı için ${\to}\mathrm{I}^2$ kuralı hiçbir şeyi kapatmaz ve ${\to}\mathrm{I}^1$ kuralı $p$'yi kapatır. Ağacın açık varsayımı yoktur.

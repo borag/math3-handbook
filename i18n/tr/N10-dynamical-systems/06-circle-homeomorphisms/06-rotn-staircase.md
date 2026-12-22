@@ -51,7 +51,7 @@ $$ T_{p/q} = \{ (\omega, K) : 0 \le K \le 1, \ \rho(F_{\omega, K}) = p/q \} . $$
 2. verilen $\omega$ için $M(\omega)$ ve $m(\omega)$, $x \in [0, 1)$ üzerinde $F_{\omega, K}^q(x) - x - p$ ifadesinin en büyük ve en küçük değeri olsun; bunlar bir nokta ızgarasında bulunur ve altın kesit aramasıyla inceltilir
 3. $a \leftarrow p/q - K/2\pi$, $b \leftarrow p/q + K/2\pi$; $b - a > \tau$ iken: $c \leftarrow (a + b)/2$; $M(c) \ge 0$ ise $b \leftarrow c$, değilse $a \leftarrow c$
 4. $\omega^- \leftarrow (a + b)/2$
-5. 3. adımı $M$ yerine $m$ ile tekrarlayın ve sonuç $\omega^+$ olsun
+5. 3\. adımı $M$ yerine $m$ ile tekrarlayın ve sonuç $\omega^+$ olsun
 6. $[\omega^-, \omega^+]$ aralığını döndürün
 :::
 

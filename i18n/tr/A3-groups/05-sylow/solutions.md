@@ -146,7 +146,7 @@ $G$'nin mertebesi 132 olan basit bir grup olduğunu varsayın. O zaman $n_{11} \
 
 ::: solution exr:syl-wielandt-general
 1. $\binom{n}{p^j} = \frac{n}{p^j} \binom{n - 1}{p^j - 1}$ ve $n/p^j = p^{k-j} m$. $\binom{n - 1}{p^j - 1} = \prod_{i=1}^{p^j - 1} \frac{n - i}{i}$ ifadesinde, @exr:syl-binomial-proof alıştırmasının 2. maddesi, $i < p^j \leq p^k$ olduğu için $n - i$ ile $i$'nin $p$'nin aynı en büyük kuvvetine sahip olduğunu gösterir. Bu yüzden payların çarpımı ile paydaların çarpımı $p$'nin aynı en büyük kuvvetine sahiptir ve $p$ bunların bölümünü bölmez.
-2. 1. madde gereğince $p^{k-j}$, $|X|$'i böler ama $p^{k-j+1}$ bölmez. $p^{k-j+1}$ her yörüngenin büyüklüğünü bölseydi $|X|$'i de bölerdi.
+2. 1\. madde gereğince $p^{k-j}$, $|X|$'i böler ama $p^{k-j+1}$ bölmez. $p^{k-j+1}$ her yörüngenin büyüklüğünü bölseydi $|X|$'i de bölerdi.
 3. $A$ böyle bir yörüngede olsun ve $H$ onun sabitleyeni olsun. O zaman $|G| = |G \cdot A| \, |H|$ ve $|G \cdot A|$ içindeki $p$ kuvveti en çok $p^{k-j}$'dir, bu yüzden $p^j$, $|H|$'yi böler. @thm:syl-first ispatındaki gibi $|H| \leq |A| = p^j$. Yani $|H| = p^j$.
 4. $k$ üzerinden tümevarım; $k = 0$ için ispatlanacak bir şey yoktur. $|P| = p^k$ ve $k \geq 1$ olsun. Merkezi $\{e\}$ değildir (@prop:act-p-group-center), bu yüzden Cauchy teoremi gereğince mertebesi $p$ olan bir $z$ elemanı vardır ve $Z = \langle z \rangle$, $P$ içinde normaldir. $1 \leq j \leq k$ için mertebesi $p^{k-1}$ olan $P/Z$ grubunun tümevarımla mertebesi $p^{j-1}$ olan bir alt grubu vardır ve bunun $P \to P/Z$ altındaki ters görüntüsü @thm:hom-correspondence gereğince mertebesi $p^j$ olan bir alt gruptur.
 :::

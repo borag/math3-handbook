@@ -29,7 +29,7 @@ $s$'den $t$'ye giden üç iç ayrık yol ve $s$'yi $t$'den ayıran, içi boş k�
 2. Komşu olmayan iki $x$ ve $y$ köşesi için, $x$'i $y$'den ayıran bir köşe kümesinin en küçük boyutu, $x$'ten $y$'ye giden iç ayrık yolların en büyük sayısına eşittir.
 :::
 
-1. maddenin aşağıdaki ispatı Göring'e aittir [@goring2000]. Ayrıt sayısı üzerinden tümevarımı ve Kısım 4'teki daraltmayı kullanır. Bir $e = xy$ ayrıtı için, $A$ ne $x$'i ne de $y$'yi içeriyorsa $A' = A$ olsun, aksi hâlde $A'$, $A \setminus \{x, y\}$ kümesine $v_e$ eklenerek elde edilen küme olsun. $B'$ kümesini aynı biçimde tanımlayın.
+1\. maddenin aşağıdaki ispatı Göring'e aittir [@goring2000]. Ayrıt sayısı üzerinden tümevarımı ve Kısım 4'teki daraltmayı kullanır. Bir $e = xy$ ayrıtı için, $A$ ne $x$'i ne de $y$'yi içeriyorsa $A' = A$ olsun, aksi hâlde $A'$, $A \setminus \{x, y\}$ kümesine $v_e$ eklenerek elde edilen küme olsun. $B'$ kümesini aynı biçimde tanımlayın.
 
 ::: proof
 $k$, $A$'yı $B$'den ayıran bir kümenin en küçük boyutu olsun. $G$'nin $k$ tane ayrık $A$-$B$ yolu olduğunu ayrıt sayısı üzerinden tümevarımla gösteririz. $G$'nin ayrıtı yoksa $A$-$B$ yolları $A \cap B$ içindeki tek köşelerdir. O zaman $A \cap B$ ayırır, yani $k = \lvert A \cap B \rvert$ olur ve bu köşeler $k$ tane ayrık yoldur.
@@ -40,7 +40,7 @@ $e = xy$ bir ayrıt olsun ve $G$'nin $k$ tane ayrık $A$-$B$ yolu olmadığını
 
 Bir $A$-$X$ yolu $P$ ile bir $X$-$B$ yolu $Q$, $X$ dışında bir $u$ köşesini paylaşmaz. Aksi hâlde $P$'nin $u$'ya kadar olan kısmı, ardından $Q$'nun $u$'dan sonrası, $A$'dan $B$'ye giden ve $X$'e hiç uğramayan bir yürüyüş olurdu. Böylece $x \in X$ köşesinde biten $P$ yolu ile $x$'te başlayan $Q$ yolu yalnızca $x$'te buluşur ve birlikte $A$'dan $B$'ye giden bir yol oluştururlar. Bu biçimde oluşan $k$ yol ayrıktır ve her biri bir $A$-$B$ yolu içerir. Bu, varsayımımızla çelişir.
 
-2. madde için 1. maddeyi $G - \{x, y\}$ çizgesine, $A = N(x)$ ve $B = N(y)$ alarak uygulayın. $x$'ten $y$'ye giden bir yolun iç kısmı $A$'dan $B$'ye giden bir yürüyüştür ve bir $A$-$B$ yolu, $x$ ve $y$ eklenince $x$'ten $y$'ye giden bir yola dönüşür. Böylece ayırıcı kümeler ile ayrık yollar iki çizgede birbirine karşılık gelir.
+2\. madde için 1. maddeyi $G - \{x, y\}$ çizgesine, $A = N(x)$ ve $B = N(y)$ alarak uygulayın. $x$'ten $y$'ye giden bir yolun iç kısmı $A$'dan $B$'ye giden bir yürüyüştür ve bir $A$-$B$ yolu, $x$ ve $y$ eklenince $x$'ten $y$'ye giden bir yola dönüşür. Böylece ayırıcı kümeler ile ayrık yollar iki çizgede birbirine karşılık gelir.
 :::
 
 ## Global biçimler

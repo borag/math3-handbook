@@ -43,5 +43,5 @@ Kim $852 - 317$ işlemini yapıyor. Bir onluk bozuyor ve 2'nin üstüne 12 yazı
 ::: check chk:col-sub-steps
 1. $645 - 271$ işlemini bulun.
 2. $913 - 486$ işlemini bulun.
-3. 2. sorudaki cevabınızı bir toplamla kontrol edin.
+3. 2\. sorudaki cevabınızı bir toplamla kontrol edin.
 :::

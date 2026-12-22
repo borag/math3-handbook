@@ -23,7 +23,7 @@ Bölüm 3'teki olgular satırlarda örüntülere dönüşür.
 1. Her satır 1 ile başlar ve 1 ile biter, çünkü $\binom{n}{0} = \binom{n}{n} = 1$. Hiçbir şey seçmenin tek bir yolu vardır ve bütün nesneleri seçmenin de tek bir yolu vardır.
 2. Her satır soldan sağa ve sağdan sola aynıdır, çünkü $\binom{n}{k} = \binom{n}{n - k}$ (@thm:cmb-symmetry). Tepeden geçen düşey doğru, üçgenin bir simetri doğrusudur.
 3. $n$. satırın 1. yerindeki sayı $\binom{n}{1} = n$'dir, yani satırın numarasıdır.
-4. 2. yerdeki sayılar $\binom{2}{2}, \binom{3}{2}, \binom{4}{2}, \dots = 1, 3, 6, 10, 15, \dots$ sayılarıdır. Bunlar [[triangle-number|üçgensel sayı]]lardır, çünkü $\binom{n}{2} = \frac{n (n - 1)}{2}$.
+4. 2\. yerdeki sayılar $\binom{2}{2}, \binom{3}{2}, \binom{4}{2}, \dots = 1, 3, 6, 10, 15, \dots$ sayılarıdır. Bunlar [[triangle-number|üçgensel sayı]]lardır, çünkü $\binom{n}{2} = \frac{n (n - 1)}{2}$.
 5. $n$. satırın toplamı $2^n$'dir (@cor:cmb-sum).
 
 ::: example ex:pas-row-sums (Satır toplamları)
@@ -41,8 +41,8 @@ En üstteki satır 0. satırdır ve bir satırın ilk yeri 0. yerdir. Bu yüzden
 :::
 
 ::: check chk:pas-rows
-1. 6. satırı @thm:cmb-formula teoremindeki formülle yazın.
+1. 6\. satırı @thm:cmb-formula teoremindeki formülle yazın.
 2. Hangi satırın ikinci sayısı 12'dir? O satırın ilk üç sayısını yazın.
-3. 9. satırın toplamı kaçtır?
-4. 7. satırın hangi yerlerinde 21 sayısı vardır?
+3. 9\. satırın toplamı kaçtır?
+4. 7\. satırın hangi yerlerinde 21 sayısı vardır?
 :::

@@ -157,7 +157,7 @@ $e^{x} - f_n$ hatası $a_{n + 1} T_{n + 1}$'e yakındır ve büyük $k$ için $I
 :::
 
 ::: hint exr:bap-weak-alternation
-1. madde için toplam, $q[x_0, \dots, x_n]$ bölünmüş farkıdır. 3. madde için sonucu $2^{1 - n} T_n - p$ fonksiyonuna, $T_n$'in $n + 1$ uç noktasında uygulayın.
+1\. madde için toplam, $q[x_0, \dots, x_n]$ bölünmüş farkıdır. 3. madde için sonucu $2^{1 - n} T_n - p$ fonksiyonuna, $T_n$'in $n + 1$ uç noktasında uygulayın.
 :::
 
 ::: solution exr:bap-weak-alternation
@@ -168,7 +168,7 @@ $e^{x} - f_n$ hatası $a_{n + 1} T_{n + 1}$'e yakındır ve büyük $k$ için $I
 :::
 
 ::: hint exr:bap-gauss-nodes
-1. madde için sıfırlar üzerindeki Lagrange tabanıyla $w_j = \int_a^b \ell_j \, w \, dx$ alın. 2. madde için $q = s p_n + r$ yazın ($s, r \in \mathcal{P}_{n - 1}$).
+1\. madde için sıfırlar üzerindeki Lagrange tabanıyla $w_j = \int_a^b \ell_j \, w \, dx$ alın. 2. madde için $q = s p_n + r$ yazın ($s, r \in \mathcal{P}_{n - 1}$).
 :::
 
 ::: solution exr:bap-gauss-nodes
@@ -178,7 +178,7 @@ $e^{x} - f_n$ hatası $a_{n + 1} T_{n + 1}$'e yakındır ve büyük $k$ için $I
 :::
 
 ::: hint exr:bap-hilbert-cond
-2. madde için $x = \frac{1}{2}(1 + t)$ koyun ve $[-1, 1]$ üzerinde @thm:bap-chebyshev-minimal kullanın.
+2\. madde için $x = \frac{1}{2}(1 + t)$ koyun ve $[-1, 1]$ üzerinde @thm:bap-chebyshev-minimal kullanın.
 :::
 
 ::: solution exr:bap-hilbert-cond

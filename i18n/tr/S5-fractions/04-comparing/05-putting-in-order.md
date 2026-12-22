@@ -53,7 +53,7 @@ Kesir savaşının iki turu. 1. turda kartlar $\frac{2}{3}$ ve $\frac{3}{5}$. 2.
 4. İki kesir eşitse her oyuncu bir kart daha çevirir ve büyük kesri çeviren oyuncu bütün kartları alır.
 5. Desteler bitince daha çok kartı olan oyuncu kazanır.
 
-1. turda $\frac{2}{3}$ kazanır: $\frac{2}{3} = \frac{10}{15}$ ve $\frac{3}{5} = \frac{9}{15}$. 2. turda $\frac{3}{4}$ kazanır, çünkü paylar aynıdır ve dörtte birler sekizde birlerden büyüktür.
+1\. turda $\frac{2}{3}$ kazanır: $\frac{2}{3} = \frac{10}{15}$ ve $\frac{3}{5} = \frac{9}{15}$. 2. turda $\frac{3}{4}$ kazanır, çünkü paylar aynıdır ve dörtte birler sekizde birlerden büyüktür.
 
 ::: check chk:cmp-putting-in-order
 1. $\frac{1}{2}$, $\frac{1}{3}$ ve $\frac{1}{8}$ kesirlerini en küçükten başlayarak sıralayın.

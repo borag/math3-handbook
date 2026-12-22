@@ -34,11 +34,11 @@ Bu kontrol, kitabın son testidir. Kontrolde 15 soru var, her bölümden bir ya 
     3. $2(x + 3) = x + 5$
 
 ::: figure fig:s11-mile-balance {fig=s11-mile-balance width=0.55}
-7. soru için bir terazi. Sol kefede dört torba ve 2 bilye var. Sağ kefede bir torba ve 11 bilye var. Kefeler dengededir.
+7\. soru için bir terazi. Sol kefede dört torba ve 2 bilye var. Sağ kefede bir torba ve 11 bilye var. Kefeler dengededir.
 :::
 
 ::: figure fig:s11-mile-line {fig=s11-mile-line width=0.6}
-13. soru için bir sayı kümesi. 2'deki nokta doludur ve kalın çizgi sola doğru sonsuza kadar sürer.
+13\. soru için bir sayı kümesi. 2'deki nokta doludur ve kalın çizgi sola doğru sonsuza kadar sürer.
 :::
 
 ## Nasıl geçti?

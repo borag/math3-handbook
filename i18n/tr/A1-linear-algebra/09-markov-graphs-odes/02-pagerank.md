@@ -17,7 +17,7 @@ Matris biçiminde bu $\mathbf{r} = M\mathbf{r}$ olur. Burada $M$ [bağlantı mat
 $M$'nin zincirinin bir resmi vardır. Bir [rastgele gezgin]{.idx} bir sayfadan başlar ve her adımda, bulunduğu sayfanın bağlantılarından birini rastgele izler. $M^k\mathbf{x}_0$ vektörünün $i$. elemanı, gezginin $k$ tıklamadan sonra $i$ sayfasında olma olasılığıdır. Durağan durum, uzun süre tıklayan bir gezginin her sayfada geçirdiği zaman payını verir.
 
 ::: example ex:mk-four-pages (Dört sayfalık bir web)
-1. sayfa 2. ve 3. sayfalara, 2. sayfa 3. sayfaya, 3. sayfa 1. sayfaya, 4. sayfa da 1. ve 3. sayfalara bağlantı veriyor. O zaman
+1\. sayfa 2. ve 3. sayfalara, 2. sayfa 3. sayfaya, 3. sayfa 1. sayfaya, 4. sayfa da 1. ve 3. sayfalara bağlantı veriyor. O zaman
 $$ M = \begin{bmatrix} 0 & 0 & 1 & \tfrac12 \\ \tfrac12 & 0 & 0 & 0 \\ \tfrac12 & 1 & 0 & \tfrac12 \\ 0 & 0 & 0 & 0 \end{bmatrix} . $$
 $M\mathbf{r} = \mathbf{r}$ denklemleri $r_4 = 0$, $r_2 = r_1/2$, $r_1 = r_3 + r_4/2$ ve $r_3 = r_1/2 + r_2 + r_4/2$ olarak okunur. Böylece $r_4 = 0$, $r_3 = r_1$ ve $\mathbf{r} = (0.4, 0.2, 0.4, 0)$ bulunur. 1. ve 3. sayfalar birincilikte berabere kalır, hiçbir sayfanın bağlantı vermediği 4. sayfa ise hiçbir şey almaz.
 :::
@@ -48,7 +48,7 @@ $\mathbf{v} \ne \mathbf{0}$ ve $\lambda \ne 1$ için $G\mathbf{v} = \lambda\math
 ::: example ex:mk-four-damped (Sönümlemeli dört sayfa)
 @ex:mk-four-pages içindeki web ve $\alpha = 0.85$ için $G$'nin her elemanı $0.85\,m_{ij} + 0.0375$ olur. $\mathbf{1}/4$ vektöründen başlayan kuvvet yöntemi şunu verir:
 $$ \mathbf{r} = (0.3797,\ 0.1989,\ 0.3839,\ 0.0375) . $$
-4. sayfanın sırası artık $0.0375 = 0.15/4$ olur: hiçbir sayfa ona bağlantı vermez, bu yüzden gezgin ona yalnızca bir sıçrayışla ulaşır. 3. sayfa artık 1. sayfanın biraz üstünde yer alır, çünkü üç sayfanın bağlantılarını toplar.
+4\. sayfanın sırası artık $0.0375 = 0.15/4$ olur: hiçbir sayfa ona bağlantı vermez, bu yüzden gezgin ona yalnızca bir sıçrayışla ulaşır. 3. sayfa artık 1. sayfanın biraz üstünde yer alır, çünkü üç sayfanın bağlantılarını toplar.
 :::
 
 ## Algoritma

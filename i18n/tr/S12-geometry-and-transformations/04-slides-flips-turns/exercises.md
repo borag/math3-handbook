@@ -68,7 +68,7 @@ Her hareketin bütün sabit noktalarını bulun.
 
 1. Hangi hareket 1. kopyayı 2. kopyaya götürür? 2. kopyayı 3. kopyaya? 3. kopyayı 4. kopyaya?
 2. Hiçbir ötelemenin ve hiçbir dönmenin 1. kopyayı 3. kopyaya götürmediğini açıklayın.
-3. 1. kopya, tek bir yansımayla 3. kopyaya gidiyor. Ayna doğrusu nerededir?
+3. 1\. kopya, tek bir yansımayla 3. kopyaya gidiyor. Ayna doğrusu nerededir?
 :::
 
 ::: exercise exr:mov-flip-then-flip {level=2}

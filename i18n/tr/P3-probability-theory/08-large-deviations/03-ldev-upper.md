@@ -42,7 +42,7 @@ burada ucu sonsuz olan terim $0$'dır.
 
 İspat kısadır ama bir limitten çoksını verir: sınır her $n$ için geçerlidir; 1. ve 2. maddelerde sabit $1$, 3. maddede sabit $2$'dir. Yani bir program ya da bir istatistikçi bunu sonlu bir örneklem için güvence olarak kullanabilir. Zar için bu, $1000$ atışın ortalamasının $4$ ya da daha fazla olma olasılığının en çok $1.6 \times 10^{-19}$ olduğunu söyler.
 
-3. madde, @sec:ldev-cramer içindeki büyük sapmalar ilkesinin ihtiyaç duyduğu biçimdir. $\limsup_n \frac1n \log \mathbb{P}(S_n/n \in F) \le -I(F)$ olduğunu söyler. $I(F)$ oranını, $F$ içinde $I$ anlamında ortalamaya en yakın nokta belirler; $F$'nin diğer noktaları üssü değiştirmez.
+3\. madde, @sec:ldev-cramer içindeki büyük sapmalar ilkesinin ihtiyaç duyduğu biçimdir. $\limsup_n \frac1n \log \mathbb{P}(S_n/n \in F) \le -I(F)$ olduğunu söyler. $I(F)$ oranını, $F$ içinde $I$ anlamında ortalamaya en yakın nokta belirler; $F$'nin diğer noktaları üssü değiştirmez.
 
 ## Daha zayıf bir oran olarak Hoeffding sınırı
 

@@ -37,7 +37,7 @@ Tanım, her açık örtü için sonlu bir alt örtü ister. $K$'nin kompakt olma
 Renkli çizilen $(0, 1]$ aralığı ve onun $U_n = (1/n, 2)$ aralıklarından oluşan açık örtüsünün bazı üyeleri. $(0, 1]$ aralığının her noktası bir $U_n$ içindedir, ama aralıklar $n$ ile büyür ve bunlardan herhangi sonlu sayıdakinin birleşimi $U_N$'dir. Bu birleşim $0$'a yakın noktaları içermez.
 :::
 
-2. ve 4. maddeler tek bir noktada ayrılır. $0$ olmadan $\{ 1/n \}$ kümesi kompakt değildir: $(\tfrac{1}{n} - \tfrac{1}{3n^2}, \tfrac1n + \tfrac{1}{3n^2})$ aralıklarının her biri kümenin bir noktasını içerir ve kümeyi örter. $0$ yığılma noktasını eklemek kümeyi kompakt yapar. Sonraki önerme bunu açıklar.
+2\. ve 4. maddeler tek bir noktada ayrılır. $0$ olmadan $\{ 1/n \}$ kümesi kompakt değildir: $(\tfrac{1}{n} - \tfrac{1}{3n^2}, \tfrac1n + \tfrac{1}{3n^2})$ aralıklarının her biri kümenin bir noktasını içerir ve kümeyi örter. $0$ yığılma noktasını eklemek kümeyi kompakt yapar. Sonraki önerme bunu açıklar.
 
 ## Kompakt kümeler kapalı ve sınırlıdır
 

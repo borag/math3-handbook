@@ -97,7 +97,7 @@ Açılara noktanın çevresinde sırayla 1, 2, 3 ve 4 deyin. Bir doğru boyunca 
 :::
 
 ::: solution exr:pla-crossing
-1. açı dar açı olsun. 1 ve 2. açılar bir doğru açı yapar. 1. açı dik açıdan küçüktür, bu yüzden 2. açı, doğru açının öbür yarısı olan dik açıdan büyüktür. 2. açı aynı zamanda doğru açıdan küçüktür, bu yüzden geniş açıdır. 2 ve 3. açılar da bir doğru açı yapar, bu yüzden 3. açı, 2. açı bir doğru açıdan çıkarılınca kalandır. Bu, 1. açıyla aynı büyüklüktedir, bu yüzden 3. açı dardır. Aynı biçimde 4. açı 2. açıyla aynı büyüklüktedir, bu yüzden geniştir. Yani iki dar açı ve iki geniş açı vardır.
+1\. açı dar açı olsun. 1 ve 2. açılar bir doğru açı yapar. 1. açı dik açıdan küçüktür, bu yüzden 2. açı, doğru açının öbür yarısı olan dik açıdan büyüktür. 2. açı aynı zamanda doğru açıdan küçüktür, bu yüzden geniş açıdır. 2 ve 3. açılar da bir doğru açı yapar, bu yüzden 3. açı, 2. açı bir doğru açıdan çıkarılınca kalandır. Bu, 1. açıyla aynı büyüklüktedir, bu yüzden 3. açı dardır. Aynı biçimde 4. açı 2. açıyla aynı büyüklüktedir, bu yüzden geniştir. Yani iki dar açı ve iki geniş açı vardır.
 :::
 
 ::: hint exr:pla-full-turns

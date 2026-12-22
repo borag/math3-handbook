@@ -48,7 +48,7 @@ olduğundan yakınsaklık düzgündür. @thm:uniform-limit-integral gereğince i
 
 ::: answer chk:fs-approximation
 1. $n = 2$ için $f(0), f(\tfrac12), f(1)$ değerleri $\tfrac12, 0, \tfrac12$'dir ve $x = \tfrac12$'deki ağırlıklar $\tfrac14, \tfrac12, \tfrac14$'tür. Yani $B_2 f(\tfrac12) = \tfrac18 + 0 + \tfrac18 = \tfrac14$ olur. $n = 3$ için değerler $\tfrac12, \tfrac16, \tfrac16, \tfrac12$ ve ağırlıklar $\tfrac18, \tfrac38, \tfrac38, \tfrac18$'dir. Yani $B_3 f(\tfrac12) = \tfrac{1}{16} + \tfrac{1}{16} + \tfrac{1}{16} + \tfrac{1}{16} = \tfrac14$ olur.
-2. 1. tur $c = (\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot 0, \tfrac12 \cdot 0 + \tfrac12 \cdot \tfrac12) = (\tfrac14, \tfrac14)$ verir. 2. tur $\tfrac12 \cdot \tfrac14 + \tfrac12 \cdot \tfrac14 = \tfrac14$ verir. Bu, madde 1'le uyuşur.
+2. 1\. tur $c = (\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot 0, \tfrac12 \cdot 0 + \tfrac12 \cdot \tfrac12) = (\tfrac14, \tfrac14)$ verir. 2. tur $\tfrac12 \cdot \tfrac14 + \tfrac12 \cdot \tfrac14 = \tfrac14$ verir. Bu, madde 1'le uyuşur.
 3. @eq:fs-moments içindeki ilk iki toplam gereğince $B_n f = 3 B_n 1 - 2 B_n x = 3 - 2x$ olur. Bernstein polinomları doğrusal fonksiyonları aynen verir.
 :::
 

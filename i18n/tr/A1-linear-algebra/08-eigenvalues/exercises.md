@@ -68,7 +68,7 @@ $P$, $P^2 = P$ olan bir $n \times n$ matris olsun.
 
 1. Her $\mathbf{x}$ vektörünün $P\mathbf{x}$ ile $\mathbf{x} - P\mathbf{x}$ vektörlerinin toplamı olduğunu, $P\mathbf{x}$ sıfır değilse $E_1$ içinde olduğunu ve $\mathbf{x} - P\mathbf{x}$ sıfır değilse $E_0$ içinde olduğunu ispatlayın.
 2. $P$'nin köşegenleştirilebilir olduğunu ve $\operatorname{tr} P = \operatorname{rank} P$ olduğunu sonuçlandırın.
-3. 2. kısmı, @ex:eig-gallery içindeki $\frac{1}{5}\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix}$ izdüşümü için kontrol edin.
+3. 2\. kısmı, @ex:eig-gallery içindeki $\frac{1}{5}\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix}$ izdüşümü için kontrol edin.
 :::
 
 ::: exercise exr:eig-double-root {level=2}
@@ -109,7 +109,7 @@ $G = \begin{bmatrix} 0.95 & 0.05 \\ 0.05 & 0.95 \end{bmatrix}$ olsun; özdeğerl
 
 ::: exercise exr:eig-cayley-hamilton {level=3 lean=true}
 1. Her $2 \times 2$ matrisin $A^2 - (\operatorname{tr} A)A + (\det A)I = 0$ eşitliğini sağladığını ispatlayın.
-2. 1. kısmı kullanarak $\det A \neq 0$ iken $A^{-1}$ matrisini $A$ ve $I$ matrislerinin bir bileşimi olarak yazın ve $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için kontrol edin.
+2. 1\. kısmı kullanarak $\det A \neq 0$ iken $A^{-1}$ matrisini $A$ ve $I$ matrislerinin bir bileşimi olarak yazın ve $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için kontrol edin.
 3. $A$, köşegenleştirilebilir bir $n \times n$ matris olsun. @exr:eig-polynomial içindeki gösterimle $p_A(A) = 0$ olduğunu ispatlayın.
 :::
 

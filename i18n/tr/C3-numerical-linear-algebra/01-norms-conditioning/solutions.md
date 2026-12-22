@@ -79,7 +79,7 @@ reviewed_by: ""
 ::: solution exr:cond-norm-equivalence
 1. $\lVert x \rVert_1^2 = \sum_{i, j} |x_i| \, |x_j| \ge \sum_i |x_i|^2 = \lVert x \rVert_2^2$ olur ve eşitlik, en çok bir eleman 0'dan farklıysa sağlanır. Cauchy-Schwarz eşitsizliğiyle $\sum_i 1 \cdot |x_i| \le \sqrt n \, \lVert x \rVert_2$ olur ve eşitlik, bütün $|x_i|$ değerleri eşitse sağlanır.
 2. $\lVert Ax \rVert_1 \le \sqrt n \, \lVert Ax \rVert_2 \le \sqrt n \, \lVert A \rVert_2 \lVert x \rVert_2 \le \sqrt n \, \lVert A \rVert_2 \lVert x \rVert_1$ üst sınırı verir. $\lVert Ax \rVert_2 \le \lVert Ax \rVert_1 \le \lVert A \rVert_1 \lVert x \rVert_1 \le \sqrt n \, \lVert A \rVert_1 \lVert x \rVert_2$ alt sınırı verir.
-3. 2. maddeyi $A$ ve $A^{-1}$ için uygulayın ve çarpın: $\kappa_2(A)/n \le \kappa_1(A) \le n \kappa_2(A)$. $m = n$ ile @eq:cond-two-norm-bound aynı yolla $\kappa_\infty(A)/n \le \kappa_2(A) \le n \kappa_\infty(A)$ verir. Birlikte, $\kappa_1(A)$ ve $\kappa_\infty(A)$ en çok $n^2$ çarpanı kadar farklıdır.
+3. 2\. maddeyi $A$ ve $A^{-1}$ için uygulayın ve çarpın: $\kappa_2(A)/n \le \kappa_1(A) \le n \kappa_2(A)$. $m = n$ ile @eq:cond-two-norm-bound aynı yolla $\kappa_\infty(A)/n \le \kappa_2(A) \le n \kappa_\infty(A)$ verir. Birlikte, $\kappa_1(A)$ ve $\kappa_\infty(A)$ en çok $n^2$ çarpanı kadar farklıdır.
 :::
 
 ::: solution exr:cond-weighted-dual
@@ -126,7 +126,7 @@ reviewed_by: ""
 
 ::: solution exr:cond-dual-operator
 1. @eq:cond-dual-holder ile $|y^* A x| \le \lVert y \rVert_D \lVert Ax \rVert \le \lVert y \rVert_D \lVert A \rVert \, \lVert x \rVert$.
-2. 1. madde $\le$ verir. $\lVert Ax \rVert = \lVert A \rVert$ olan bir birim vektör $x$ seçin. $A \ne 0$ ise @prop:cond-dual-dual ile $Ax$ için bir dual vektör $y$ vardır ve $\lVert y \rVert_D = 1$, $y^* A x = \lVert Ax \rVert = \lVert A \rVert$ olur.
+2. 1\. madde $\le$ verir. $\lVert Ax \rVert = \lVert A \rVert$ olan bir birim vektör $x$ seçin. $A \ne 0$ ise @prop:cond-dual-dual ile $Ax$ için bir dual vektör $y$ vardır ve $\lVert y \rVert_D = 1$, $y^* A x = \lVert Ax \rVert = \lVert A \rVert$ olur.
 3. @def:cond-dual-norm ile $\lVert A^* y \rVert_D = \max_{\lVert x \rVert = 1} |(A^* y)^* x| = \max_{\lVert x \rVert = 1} |y^* A x|$. $\lVert y \rVert_D = 1$ üzerindeki en büyük değer, 2. maddeyle $\lVert A \rVert$'dır. İki uzayda da $\infty$-normu alınırsa dual normlar, @exr:cond-dual-one-inf ile 1-normlarıdır ve bu, $\lVert A^* \rVert_1 = \lVert A \rVert_\infty$ demektir.
 :::
 
@@ -139,7 +139,7 @@ reviewed_by: ""
 ::: solution exr:cond-p-monotone
 1. $\lVert x \rVert_p = 1$ olsun. O zaman $|x_i| \le 1$, bu yüzden $|x_i|^r \le |x_i|^p$ ve $\sum_i |x_i|^r \le 1$, yani $\lVert x \rVert_r \le 1$. $r = \infty$ durumu $\max_i |x_i| \le 1$'dir. Homojenlik genel durumu verir.
 2. $r < \infty$ olsun ve $s = r/p$ alın, eşlenik üs $s'$ için $1/s' = 1 - p/r$. @thm:cond-holder ile $\sum_i |x_i|^p \cdot 1 \le (\sum_i |x_i|^r)^{p/r} n^{1 - p/r}$. $1/p$ kuvvetini alın. $r = \infty$ için $\lVert x \rVert_p \le n^{1/p} \lVert x \rVert_\infty$ sınırı doğrudandır.
-3. 1. ve 2. maddeler $\lVert x \rVert_\infty \le \lVert x \rVert_p \le n^{1/p} \lVert x \rVert_\infty$ verir ve $n^{1/p} \to 1$. 1. maddeye göre $p$-normunun birim topu $r$-normununkinin içinde kalır, bu yüzden @fig:cond-unit-balls içindeki toplar $p$ ile birlikte kareye doğru büyür.
+3. 1\. ve 2. maddeler $\lVert x \rVert_\infty \le \lVert x \rVert_p \le n^{1/p} \lVert x \rVert_\infty$ verir ve $n^{1/p} \to 1$. 1. maddeye göre $p$-normunun birim topu $r$-normununkinin içinde kalır, bu yüzden @fig:cond-unit-balls içindeki toplar $p$ ile birlikte kareye doğru büyür.
 :::
 
 ::: solution exr:cond-componentwise-sharp

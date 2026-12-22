@@ -30,7 +30,7 @@ $x^5 - 6x + 3$ polinomunun $\mathbb{Q}$ üzerindeki Galois grubunun $S_5$ olduğ
 ::: exercise exr:quin-s4-not-generated {level=2}
 1. $(1\ 2\ 3\ 4)$ ve $(1\ 3)$ elemanlarının $S_4$ içinde mertebesi 8 olan bir grup ürettiğini gösterin. Bu grup, köşeleri sırayla $1, 2, 3, 4$ olan bir karenin simetrileridir.
 2. $(1\ 2\ 3\ 4)$ ve $(1\ 2)$ elemanlarının $S_4$'ü ürettiğini gösterin.
-3. 1. maddede @prop:quin-cycle-transposition için verilen ispatın hangi adımı bozulur?
+3. 1\. maddede @prop:quin-cycle-transposition için verilen ispatın hangi adımı bozulur?
 :::
 
 ::: exercise exr:quin-x5-x-1 {level=2}

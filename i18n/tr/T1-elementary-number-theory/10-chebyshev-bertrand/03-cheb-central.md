@@ -58,7 +58,7 @@ $\theta$ ve $\pi$ cinsinden, önerme ve sınırlar iki tahmin verir. 3. madde ge
 $$
 \theta(2n) - \theta(n) \leq \log N < n \log 4 .
 $$
-1. madde gereğince $N \leq (2n)^{\pi(2n)}$ olur, yani $\pi(2n) \log 2n \geq \log N \geq n \log 4 - \log 2n$. @sec:cheb-bounds kısmı bunları Chebyshev sınırlarına dönüştürür.
+1\. madde gereğince $N \leq (2n)^{\pi(2n)}$ olur, yani $\pi(2n) \log 2n \geq \log N \geq n \log 4 - \log 2n$. @sec:cheb-bounds kısmı bunları Chebyshev sınırlarına dönüştürür.
 
 ::: check chk:cheb-central
 1. $\binom{20}{10} = 184\,756$ sayısını asal çarpanlarına ayırın ve @prop:cheb-central-primes önermesinin her maddesini kontrol edin.

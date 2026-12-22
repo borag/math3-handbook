@@ -80,7 +80,7 @@ $$ \mathbf{x}^{\mathsf T}A\mathbf{x} = |R\mathbf{x}|^2 = (x_1 + x_2 + x_3)^2 + (
 :::
 
 ::: solution exr:sym-cholesky-hand
-1. 1. sütun: $l_{11} = 1$, $l_{21} = 2$, $l_{31} = 3$. 2. sütun: $l_{22} = \sqrt{8 - 4} = 2$ ve $l_{32} = (10 - 3 \cdot 2)/2 = 2$. 3. sütun: $l_{33} = \sqrt{22 - 9 - 4} = 3$. Böylece $L = \begin{bmatrix} 1 & 0 & 0 \\ 2 & 2 & 0 \\ 3 & 2 & 3 \end{bmatrix}$.
+1. 1\. sütun: $l_{11} = 1$, $l_{21} = 2$, $l_{31} = 3$. 2. sütun: $l_{22} = \sqrt{8 - 4} = 2$ ve $l_{32} = (10 - 3 \cdot 2)/2 = 2$. 3. sütun: $l_{33} = \sqrt{22 - 9 - 4} = 3$. Böylece $L = \begin{bmatrix} 1 & 0 & 0 \\ 2 & 2 & 0 \\ 3 & 2 & 3 \end{bmatrix}$.
 2. $L\mathbf{y} = (4, 12, 25)$ denkleminden $\mathbf{y} = (4, 2, 3)$, $L^{\mathsf T}\mathbf{x} = \mathbf{y}$ denkleminden $\mathbf{x} = (1, 0, 1)$ bulunur. Kontrol: $A(1, 0, 1) = (4, 12, 25)$.
 3. $l_{11} = 1$, $l_{21} = 1$, $l_{31} = 1$ ve sonra $j = 2$ için $d = 1 - 1 = 0$. Algoritma 3. adımda durur: öncü $2 \times 2$ minör 0'dır, bu yüzden matris pozitif tanımlı değildir. $(1, -2, 1)$ vektörü için $A\mathbf{x} = (0, 1, 0)$ ve enerji $\mathbf{x} \cdot A\mathbf{x} = -2$'dir. Bu yüzden matris belirsizdir.
 :::
@@ -155,7 +155,7 @@ Programın 0'dan sayılan $i$. satırı için metinde $k = i + 1$'dir ve köşeg
 ::: solution exr:sym-ata
 1. $\mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x}) \cdot (A\mathbf{x}) = |A\mathbf{x}|^2 \ge 0$ ve $A^{\mathsf T}A$ simetriktir.
 2. $|A\mathbf{x}|^2$ enerjisi ancak ve ancak $A\mathbf{x} = \mathbf{0}$ ise 0'dır. Bu yüzden enerji ancak ve ancak $A$'nın sıfır uzayı $\{\mathbf{0}\}$ ise, yani $A$'nın sütunları bağımsızsa her $\mathbf{x} \neq \mathbf{0}$ için pozitiftir.
-3. 2. kısım $A$ yerine $A^{\mathsf T}$ ile uygulanırsa, $AA^{\mathsf T}$ ancak ve ancak $A$'nın satırları bağımsızsa pozitif tanımlıdır. İkisi birden yalnızca rank aynı anda $n$ ve $m$ iken pozitif tanımlıdır, yani yalnızca $m = n$ iken.
+3. 2\. kısım $A$ yerine $A^{\mathsf T}$ ile uygulanırsa, $AA^{\mathsf T}$ ancak ve ancak $A$'nın satırları bağımsızsa pozitif tanımlıdır. İkisi birden yalnızca rank aynı anda $n$ ve $m$ iken pozitif tanımlıdır, yani yalnızca $m = n$ iken.
 :::
 
 ::: solution exr:sym-sum-pd
@@ -202,7 +202,7 @@ Yalnızca 1. ve 2. satır ve sütunlar değişir. $AJ$'nin 3. sütunu $A$'nın 3
 :::
 
 ::: hint exr:sym-cholesky-tridiagonal
-1. kısım için, $L$'nin $j$. sütununun yalnızca $j$ ve $j + 1$. satırlarda sıfırdan farklı elemanları olduğunu $j$ üzerinden tümevarımla gösterin. 2. kısım için, pakette karşılaştırma için hazır bir `near` yardımcısı vardır.
+1\. kısım için, $L$'nin $j$. sütununun yalnızca $j$ ve $j + 1$. satırlarda sıfırdan farklı elemanları olduğunu $j$ üzerinden tümevarımla gösterin. 2. kısım için, pakette karşılaştırma için hazır bir `near` yardımcısı vardır.
 :::
 
 ::: hint exr:sym-ata
@@ -210,7 +210,7 @@ $A^{\mathsf T}A$'nın $\mathbf{x}$'teki enerjisi, tek bir vektörün uzunluğunu
 :::
 
 ::: hint exr:sym-sum-pd
-4. kısım için çarpımı hesaplayın ve devriğine bakın.
+4\. kısım için çarpımı hesaplayın ve devriğine bakın.
 :::
 
 ::: hint exr:sym-square-root
@@ -222,5 +222,5 @@ $\mathbb{R}^n$ içinde boyutu $k$ olan bir alt uzay ile boyutu $n - k + 1$ olan 
 :::
 
 ::: hint exr:sym-sylvester-semidefinite
-1. kısım için, bir esas alt matris, sütunları bazı $\mathbf{e}_i$ vektörleri olan bir $P$ matrisi için $P^{\mathsf T}AP$'dir. 3. kısım için, $A$'nın $\lambda < 0$ olan bir özdeğeri, $\det(tI + A)$ ifadesini pozitif bir $t$'de sıfır yapar.
+1\. kısım için, bir esas alt matris, sütunları bazı $\mathbf{e}_i$ vektörleri olan bir $P$ matrisi için $P^{\mathsf T}AP$'dir. 3. kısım için, $A$'nın $\lambda < 0$ olan bir özdeğeri, $\det(tI + A)$ ifadesini pozitif bir $t$'de sıfır yapar.
 :::

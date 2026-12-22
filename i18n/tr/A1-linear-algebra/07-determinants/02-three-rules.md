@@ -28,7 +28,7 @@ $n \times n$ matrisler için bir determinant fonksiyonu, her $n \times n$ boyutl
 
 Üç kural hesap yapmaya yeter. İşte $2 \times 2$ durumu. Satırları $(a, b) = a\mathbf{e}_1 + b\mathbf{e}_2$ ve $(c, d) = c\mathbf{e}_1 + d\mathbf{e}_2$ diye yazın ve 1. kuralı önce 1. satırda, sonra 2. satırda kullanın:
 $$ D\!\begin{bmatrix} a & b \\ c & d \end{bmatrix} = ac\, D(\mathbf{e}_1, \mathbf{e}_1) + ad\, D(\mathbf{e}_1, \mathbf{e}_2) + bc\, D(\mathbf{e}_2, \mathbf{e}_1) + bd\, D(\mathbf{e}_2, \mathbf{e}_2) . $$
-2. kural ilk ve son terimi yok eder, 3. kural da $D(\mathbf{e}_1, \mathbf{e}_2) = 1$ verir. Sonraki önerme $D(\mathbf{e}_2, \mathbf{e}_1) = -1$ verir. Böylece
+2\. kural ilk ve son terimi yok eder, 3. kural da $D(\mathbf{e}_1, \mathbf{e}_2) = 1$ verir. Sonraki önerme $D(\mathbf{e}_2, \mathbf{e}_1) = -1$ verir. Böylece
 $$ \det \begin{bmatrix} a & b \\ c & d \end{bmatrix} = ad - bc , $$ {#eq:det-two}
 bulunur. Bu, @sec:volume kısmındaki işaretli alandır ve @eq:inverse-two içinde matrisin tersinin olup olmadığına karar veren sayıdır.
 
@@ -47,7 +47,7 @@ $D$ bir determinant fonksiyonu ve $A$ bir $n \times n$ matris olsun.
 ::: proof
 1. Sıfır satırı, kendisinin $0$ katıdır. Bu yüzden 1. kurala göre $D(A) = 0 \cdot D(A) = 0$ olur.
 
-3. 1. kuralı $i$. satırda kullanırsak $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$ buluruz. Son matriste $j$. satır iki yerde bulunur, bu yüzden 2. kurala göre değeri 0'dır.
+3. 1\. kuralı $i$. satırda kullanırsak $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$ buluruz. Son matriste $j$. satır iki yerde bulunur, bu yüzden 2. kurala göre değeri 0'dır.
 
 2. Yalnızca $i$. ve $j$. satırları yazıyoruz, çünkü diğer satırlar sabit kalır. Her iki yerinde de $\mathbf{r}_i + \mathbf{r}_j$ bulunan matrisin iki satırı eşittir. Önce 2. kuralı, sonra her iki yerde 1. kuralı kullanırsak şunu buluruz:
 $$ 0 = D(\mathbf{r}_i + \mathbf{r}_j, \mathbf{r}_i + \mathbf{r}_j) = D(\mathbf{r}_i, \mathbf{r}_i) + D(\mathbf{r}_i, \mathbf{r}_j) + D(\mathbf{r}_j, \mathbf{r}_i) + D(\mathbf{r}_j, \mathbf{r}_j) . $$

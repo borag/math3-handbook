@@ -31,7 +31,7 @@ $A \operatorname{adj} A$ çarpımının $(i, k)$ elemanı $a_{i1}C_{k1} + a_{i2}
 ::: example ex:inverse-adjugate (Kofaktörlerle bir ters)
 $A = \begin{bmatrix} 1 & 2 & 0 \\ 0 & 1 & 3 \\ 1 & 0 & 1 \end{bmatrix}$ olsun. Dokuz kofaktörü şunlardır:
 $$ C_{11} = 1, \; C_{12} = 3, \; C_{13} = -1, \; C_{21} = -2, \; C_{22} = 1, \; C_{23} = 2, \; C_{31} = 6, \; C_{32} = -3, \; C_{33} = 1 . $$
-1. satıra göre açılım $\det A = 1 \cdot 1 + 2 \cdot 3 + 0 = 7$ verir. $C_{ji}$'yi $(i, j)$ yerine yazın:
+1\. satıra göre açılım $\det A = 1 \cdot 1 + 2 \cdot 3 + 0 = 7$ verir. $C_{ji}$'yi $(i, j)$ yerine yazın:
 $$ A^{-1} = \frac17 \begin{bmatrix} 1 & -2 & 6 \\ 3 & 1 & -3 \\ -1 & 2 & 1 \end{bmatrix} . $$
 $AA^{-1}$ çarpımının bir elemanını kontrol edin: $A$'nın 2. satırı ile 2. sütunun çarpımı $\tfrac17(0 \cdot (-2) + 1 \cdot 1 + 3 \cdot 2) = 1$'dir.
 :::

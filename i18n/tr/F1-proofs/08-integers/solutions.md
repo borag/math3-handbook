@@ -134,7 +134,7 @@ theorem div_alg (a b : ℤ) (hb : 0 < b) :
 
 ::: hint exr:div-gcd-of-powers
 1. $2^m - 1 = 2^r (2^{qn} - 1) + (2^r - 1)$ ve $2^n - 1$ sayısı, @prop:finite-geometric-sum önermesindeki geometrik toplama göre $2^{qn} - 1 = (2^n)^q - 1$ sayısını böler.
-2. 1. madde ile, $a = qb + r$ olan her $q$ ve $r$ için geçerli olan @lem:gcd-step gereğince $\gcd(2^m - 1, 2^n - 1) = \gcd(2^n - 1, 2^r - 1)$ olur. Bunlar, $(m, n)$ üzerindeki Öklid algoritmasının adımlarının aynısıdır. $n$ üzerinde güçlü tümevarım kullanın.
+2. 1\. madde ile, $a = qb + r$ olan her $q$ ve $r$ için geçerli olan @lem:gcd-step gereğince $\gcd(2^m - 1, 2^n - 1) = \gcd(2^n - 1, 2^r - 1)$ olur. Bunlar, $(m, n)$ üzerindeki Öklid algoritmasının adımlarının aynısıdır. $n$ üzerinde güçlü tümevarım kullanın.
 3. $2^{12} - 1 = 4095$.
 :::
 

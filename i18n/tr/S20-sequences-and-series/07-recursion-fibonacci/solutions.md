@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:rcs-rabbits
 1. $F_{21} = 4181 + 6765 = 10\,946$ ve $F_{22} = 6765 + 10\,946 = 17\,711$.
 2. 2, 5, 7, 12, 19, 31.
-3. 10. aydaki yavru çiftler, 9. aydaki yetişkin çiftlerdir, bu yüzden bunların sayısı $A_9 = F_8 = 21$'dir.
+3. 10\. aydaki yavru çiftler, 9. aydaki yetişkin çiftlerdir, bu yüzden bunların sayısı $A_9 = F_8 = 21$'dir.
 4. $F_0 = 0$ ve $F_{-1} = 1$. $F_0 = F_{-1} + F_{-2}$ eşitliğinden $F_{-2} = -1$, $F_{-1} = F_{-2} + F_{-3}$ eşitliğinden $F_{-3} = 2$ bulunur.
 :::
 

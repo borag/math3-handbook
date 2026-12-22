@@ -42,7 +42,7 @@ $\Gamma$ maksimal tutarlı bir küme olsun. Her $\varphi$ ve $\psi$ formülü i�
 ::: lean prop:psc-maximal-properties
 :::
 
-3. ile 6. maddeleri doğruluk tablolarıyla karşılaştırın. “$\varphi \in \Gamma$” ifadesini “$\varphi$ doğrudur” diye okuyun. O zaman 3. madde $\neg$ tablosu, 4. madde $\wedge$ tablosu, 5. madde $\vee$ tablosu ve 6. madde $\to$ tablosudur. Genel olarak tutarlı kümelerde yanlış olan 5. maddedir: $\{p \vee q\}$ kümesi bir tikel evetleme içerir ama parçalarından hiçbirini içermez.
+3\. ile 6. maddeleri doğruluk tablolarıyla karşılaştırın. “$\varphi \in \Gamma$” ifadesini “$\varphi$ doğrudur” diye okuyun. O zaman 3. madde $\neg$ tablosu, 4. madde $\wedge$ tablosu, 5. madde $\vee$ tablosu ve 6. madde $\to$ tablosudur. Genel olarak tutarlı kümelerde yanlış olan 5. maddedir: $\{p \vee q\}$ kümesi bir tikel evetleme içerir ama parçalarından hiçbirini içermez.
 
 ## Lindenbaum lemması
 

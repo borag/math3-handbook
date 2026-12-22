@@ -11,7 +11,7 @@ $A = \begin{pmatrix} 4 & 3 \\ 6 & 3 \end{pmatrix}$ olsun.
 
 1. Pivotlama yapmadan $A$'nın LU çarpanlarını bulun.
 2. Kısmi pivotlama ile $P A = L U$ olacak şekilde $P$, $L$ ve $U$'yu bulun.
-3. 2. maddenin çarpanlarıyla $b = (7, 9)$ için $A x = b$ denklemini çözün.
+3. 2\. maddenin çarpanlarıyla $b = (7, 9)$ için $A x = b$ denklemini çözün.
 :::
 
 ::: exercise exr:luc-blocked-cost {level=1}
@@ -27,7 +27,7 @@ $A = \begin{pmatrix} 4 & 2 & 2 \\ 2 & 5 & 1 \\ 2 & 1 & 6 \end{pmatrix}$ olsun.
 
 1. $A$ içinde $a_{11}$'in Schur tümleyenini hesaplayın.
 2. Mertebesi 2 olan baştaki $A_{11}$ bloğunun Schur tümleyenini hesaplayın.
-3. 1. maddede $(1, 1)$ elemanının Schur tümleyeninin 2. maddedeki sayıya eşit olduğunu kontrol edin ve @prop:luc-schur-det ile $\det A$ değerini iki yolla hesaplayın.
+3. 1\. maddede $(1, 1)$ elemanının Schur tümleyeninin 2. maddedeki sayıya eşit olduğunu kontrol edin ve @prop:luc-schur-det ile $\det A$ değerini iki yolla hesaplayın.
 :::
 
 ::: exercise exr:luc-blas-levels {level=1}
@@ -35,7 +35,7 @@ Her işlem için flop sayısını ve bir kez okunup bir kez yazılan sayıların
 
 1. Uzunluğu $n$ olan iki vektörün iç çarpımı $x^{\mathsf T} y$.
 2. Bloklu LU'nun $A_{22} \leftarrow A_{22} - L_{21} U_{12}$ güncellemesi. Burada $A_{22}$'nin boyutu $n \times n$, $L_{21}$'in boyutu $n \times b$ ve $U_{12}$'nin boyutu $b \times n$'dir.
-3. 2. maddenin oranının $n b/(n + b)$ olduğunu gösterin ve bunu $n = 1000$ ve $b = 64$ için hesaplayın.
+3. 2\. maddenin oranının $n b/(n + b)$ olduğunu gösterin ve bunu $n = 1000$ ve $b = 64$ için hesaplayın.
 :::
 
 ::: exercise exr:luc-small-pivot {level=2}

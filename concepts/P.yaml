@@ -3359,9 +3359,11 @@
   term:
     en: hitting time
     vi: thời điểm chạm
+    tr: ulaşma zamanı
   forms:
     en: [hitting times, first passage time, first passage times]
     vi: [các thời điểm chạm]
+    tr: [ulaşma zamanları, ilk geçiş zamanı, ilk geçiş zamanları]
   home: P4/02-countable-chains/02-cmc-hitting
   prerequisites: [canonical-markov-chain, stopping-time]
   mathlib: MeasureTheory.hittingAfter
@@ -3369,27 +3371,33 @@
   term:
     en: first return time
     vi: thời điểm quay lại đầu tiên
+    tr: ilk dönüş zamanı
   forms:
     en: [first return times, return time, return times]
     vi: [thời điểm quay lại, các thời điểm quay lại, thời gian quay lại]
+    tr: [ilk dönüş zamanları, dönüş zamanı, dönüş zamanları]
   home: P4/02-countable-chains/02-cmc-hitting
   prerequisites: [hitting-time, recurrent-state]
 - id: chain-excursion
   term:
     en: excursion of a chain
     vi: chuyến đi của xích
+    tr: zincirin gezintisi
   forms:
     en: [excursions of a chain]
     vi: [các chuyến đi của xích]
+    tr: [zincirin gezintileri, gezinti, gezintiler]
   home: P4/02-countable-chains/03-cmc-excursions
   prerequisites: [return-time, strong-markov-property]
 - id: invariant-measure-chain
   term:
     en: invariant measure of a chain
     vi: độ đo bất biến của xích
+    tr: zincirin değişmez ölçüsü
   forms:
     en: [invariant measures of a chain]
     vi: [các độ đo bất biến của xích]
+    tr: [zincirin değişmez ölçüleri]
   home: P4/02-countable-chains/04-cmc-invariant
   prerequisites: [chain-excursion, stationary-distribution]
   mathlib: ProbabilityTheory.Kernel.Invariant
@@ -3397,72 +3405,88 @@
   term:
     en: null recurrent state
     vi: trạng thái hồi quy không
+    tr: sıfır kalıcı durum
   forms:
     en: [null recurrent, null recurrent states]
     vi: [hồi quy không]
+    tr: [sıfır kalıcı, sıfır kalıcı durumlar]
   home: P4/02-countable-chains/05-cmc-positive
   prerequisites: [recurrent-state, positive-recurrent-state, return-time]
 - id: kac-formula
   term:
     en: Kac's formula
     vi: công thức Kac
+    tr: Kac formülü
   forms:
     en: [Kac's lemma]
     vi: [bổ đề Kac]
+    tr: [Kac lemması]
   home: P4/02-countable-chains/05-cmc-positive
   prerequisites: [return-time, stationary-distribution, invariant-measure-chain]
 - id: markov-chain-ergodic-theorem
   term:
     en: ergodic theorem for Markov chains
     vi: định lý ergodic cho xích Markov
+    tr: Markov zincirleri için ergodik teorem
   forms:
     en: [ergodic theorem for chains]
     vi: [định lý ergodic cho xích]
+    tr: [zincirler için ergodik teorem]
   home: P4/02-countable-chains/06-cmc-ergodic
   prerequisites: [chain-excursion, kolmogorov-strong-law, positive-recurrent-state]
 - id: stochastic-process
   term:
     en: stochastic process
     vi: quá trình ngẫu nhiên
+    tr: stokastik süreç
   forms:
     en: [stochastic processes, random process]
     vi: [các quá trình ngẫu nhiên]
+    tr: [stokastik süreçler, rastgele süreç]
   home: P4/01-kolmogorov-extension/02-kext-processes
   prerequisites: [random-element, probability-space]
 - id: sample-path
   term:
     en: sample path
     vi: quỹ đạo mẫu
+    tr: örnek yol
   forms:
     en: [sample paths]
     vi: [các quỹ đạo mẫu]
+    tr: [örnek yollar]
   home: P4/01-kolmogorov-extension/02-kext-processes
   prerequisites: [stochastic-process]
 - id: finite-dimensional-distributions
   term:
     en: finite-dimensional distributions
     vi: các phân phối hữu hạn chiều
+    tr: sonlu boyutlu dağılımlar
   forms:
     en: [finite-dimensional distribution, finite-dimensional laws]
     vi: [phân phối hữu hạn chiều]
+    tr: [sonlu boyutlu dağılım]
   home: P4/01-kolmogorov-extension/02-kext-processes
   prerequisites: [stochastic-process, random-element]
 - id: cylinder-sigma-algebra
   term:
     en: cylinder σ-algebra
     vi: σ-đại số trụ
+    tr: silindir σ-cebiri
   forms:
     en: [cylinder σ-algebras, measurable cylinder, measurable cylinders]
     vi: [trụ đo được]
+    tr: [silindir σ-cebirleri, ölçülebilir silindir, ölçülebilir silindirler]
   home: P4/01-kolmogorov-extension/02-kext-processes
   prerequisites: [product-sigma-algebra]
 - id: projective-measure-family
   term:
     en: projective family of measures
     vi: họ độ đo xạ ảnh
+    tr: projektif ölçü ailesi
   forms:
     en: [projective families of measures, consistent family of measures]
     vi: [các họ độ đo xạ ảnh, họ độ đo tương thích]
+    tr: [projektif ölçü aileleri, tutarlı ölçü ailesi]
   home: P4/01-kolmogorov-extension/03-kext-projective
   prerequisites: [finite-dimensional-distributions, product-sigma-algebra]
   mathlib: MeasureTheory.IsProjectiveMeasureFamily
@@ -3470,9 +3494,11 @@
   term:
     en: Kolmogorov extension theorem
     vi: định lý mở rộng Kolmogorov
+    tr: Kolmogorov genişleme teoremi
   forms:
     en: [Kolmogorov's extension theorem, Daniell-Kolmogorov theorem]
     vi: [định lý Daniell-Kolmogorov]
+    tr: [Daniell-Kolmogorov teoremi]
   home: P4/01-kolmogorov-extension/04-kext-extension
   prerequisites: [projective-measure-family, polish-space, premeasure]
   mathlib: MeasureTheory.projectiveLimit
@@ -3480,62 +3506,76 @@
   term:
     en: canonical process
     vi: quá trình chính tắc
+    tr: kanonik süreç
   forms:
     en: [canonical processes, coordinate process]
     vi: [các quá trình chính tắc, quá trình tọa độ]
+    tr: [kanonik süreçler, koordinat süreci]
   home: P4/01-kolmogorov-extension/05-kext-canonical
   prerequisites: [kolmogorov-extension-theorem, stochastic-process]
 - id: harmonic-function-chain
   term:
     en: harmonic function of a chain
     vi: hàm điều hòa của xích
+    tr: zincirin harmonik fonksiyonu
   forms:
     en: [harmonic functions of a chain, harmonic for the chain]
     vi: [các hàm điều hòa của xích, điều hòa đối với xích]
+    tr: [zincirin harmonik fonksiyonları, zincir için harmonik]
   home: P4/03-harmonic-drift/02-drift-harmonic
   prerequisites: [transition-matrix, harmonic-function]
 - id: minimal-nonnegative-solution
   term:
     en: minimal nonnegative solution
     vi: nghiệm không âm nhỏ nhất
+    tr: negatif olmayan minimal çözüm
   forms:
     en: [minimal nonnegative solutions]
     vi: [các nghiệm không âm nhỏ nhất]
+    tr: [negatif olmayan minimal çözümler]
   home: P4/03-harmonic-drift/02-drift-harmonic
   prerequisites: [hitting-time]
 - id: superharmonic-function-chain
   term:
     en: superharmonic function of a chain
     vi: hàm siêu điều hòa của xích
+    tr: zincirin süperharmonik fonksiyonu
   forms:
     en: [superharmonic functions of a chain, superharmonic for the chain]
     vi: [các hàm siêu điều hòa của xích, siêu điều hòa đối với xích]
+    tr: [zincirin süperharmonik fonksiyonları, zincir için süperharmonik]
   home: P4/03-harmonic-drift/03-drift-superharmonic
   prerequisites: [harmonic-function-chain, supermartingale]
 - id: liouville-property-chain
   term:
     en: Liouville property of a chain
     vi: tính chất Liouville của xích
+    tr: zincirin Liouville özelliği
   forms:
     en: [Liouville property for a chain]
     vi: [tính chất Liouville đối với xích]
+    tr: [zincir için Liouville özelliği]
   home: P4/03-harmonic-drift/03-drift-superharmonic
   prerequisites: [harmonic-function-chain]
 - id: drift-of-function
   term:
     en: drift of a function
     vi: độ trôi của hàm
+    tr: fonksiyonun sürüklenmesi
   forms:
     en: [drifts of a function]
     vi: [độ trôi của một hàm]
+    tr: [fonksiyonun sürüklenmeleri, sürüklenme]
   home: P4/03-harmonic-drift/05-drift-recurrence
   prerequisites: [superharmonic-function-chain]
 - id: foster-lyapunov-criterion
   term:
     en: Foster-Lyapunov criterion
     vi: tiêu chuẩn Foster-Lyapunov
+    tr: Foster-Lyapunov ölçütü
   forms:
     en: [Foster's criterion, drift criterion]
     vi: [tiêu chuẩn Foster, tiêu chuẩn độ trôi]
+    tr: [Foster ölçütü, sürüklenme ölçütü]
   home: P4/03-harmonic-drift/06-drift-foster
   prerequisites: [drift-of-function, positive-recurrent-state]

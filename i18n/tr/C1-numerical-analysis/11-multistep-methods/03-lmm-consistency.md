@@ -27,7 +27,7 @@ $$ y(t + jh) = y(t) + jh \, y'(t) + \int_0^{jh} \big( y'(t + s) - y'(t) \big) \,
 alın. Burada integralin büyüklüğü en çok $jh \, \omega(kh)$'dir ve $\lvert r_j \rvert \le \omega(kh)$ olur. Bunları @eq:lmm-operator içine koyun. $y(t)$ ve $h y'(t)$ içeren terimlerin çarpanları $C_0 = 0$ ve $C_1 = 0$'dır. Geriye kalan en çok $\sum_j (j \lvert \alpha_j \rvert h + \lvert \beta_j \rvert h) \, \omega(kh)$ olur. Son olarak $y'$ kapalı aralıkta sürekli olduğundan [[uniform-continuity|düzgün sürekli]]dir ve $\delta \to 0$ iken $\omega(\delta) \to 0$ olur.
 :::
 
-2. madde yalnızca $y \in C^{1}$ ister ve bu, $f$ sürekli olduğunda her zaman geçerlidir. Yakınsaklık ispatında kullandığımız biçim budur: yerel hatalar $o(h)$ olduğundan, $(T - t_0)/h$ adım üzerindeki toplamları 0'a yakınsar.
+2\. madde yalnızca $y \in C^{1}$ ister ve bu, $f$ sürekli olduğunda her zaman geçerlidir. Yakınsaklık ispatında kullandığımız biçim budur: yerel hatalar $o(h)$ olduğundan, $(T - t_0)/h$ adım üzerindeki toplamları 0'a yakınsar.
 
 ## Yanlış denklemi çözen bir yöntem
 

@@ -69,7 +69,7 @@ Tam sayılar için, @sec:integer-pairs içindeki gibi, $[(a, b)] \leq [(c, d)]$ 
 ::: exercise exr:nq-minus-times-minus {level=2}
 1. Yalnızca @prop:nq-int-rules önermesinin 1 ve 2. kurallarını kullanarak her $x, y$ tam sayısı için $x \cdot 0 = 0$, $(-x) y = -(xy)$ ve $(-x)(-y) = xy$ olduğunu ispatlayın.
 2. $\odot$, $\mathbb{Z}$ üzerinde, @prop:nq-int-rules önermesinin 1 ve 2. kurallarının çarpım yerine $\odot$ ile geçerli olduğu herhangi bir çarpma olsun. $\odot$ işleminin, $\mathbb{N}$ kopyası üzerinde $\mathbb{N}$ çarpımıyla uyuştuğunu varsayalım: her $m, n \in \mathbb{N}$ için $m \odot n = mn$. Her $x$ ve $y$ tam sayısı için $x \odot y = xy$ olduğunu ispatlayın.
-3. 2. maddenin “eksi çarpı eksi artıdır” kuralı hakkında ne söylediğini açıklayın.
+3. 2\. maddenin “eksi çarpı eksi artıdır” kuralı hakkında ne söylediğini açıklayın.
 :::
 
 ::: exercise exr:nq-rat-order {level=2}
@@ -121,7 +121,7 @@ $B = \{q \in \mathbb{Q} : q^2 < 3\}$ olsun.
 $X$ bir küme, $a \in X$ ve $h \colon \mathbb{N} \times X \to X$ bir fonksiyon olsun.
 
 1. Her $n$ için $f(0) = a$ ve $f(s(n)) = h(n, f(n))$ olacak şekilde tek bir $f \colon \mathbb{N} \to X$ fonksiyonu bulunduğunu ispatlayın. @thm:recursion-theorem teoremini $Y = \mathbb{N} \times X$ kümesine, $(0, a)$ başlangıcına ve $g(n, x) = (s(n), h(n, x))$ adımına uygulayın.
-2. 1. maddeyi kullanarak $n!$ sayısını tanımlayın.
+2. 1\. maddeyi kullanarak $n!$ sayısını tanımlayın.
 3. Fibonacci sayıları $F_0 = 0$, $F_1 = 1$ ve $F_{n + 2} = F_{n + 1} + F_n$ eşitliklerini sağlar. @thm:recursion-theorem teoreminin $(F_n, F_{n + 1})$ ikililerini vermesi için bir $Y$ kümesi, bir başlangıç ve bir adım seçin.
 :::
 

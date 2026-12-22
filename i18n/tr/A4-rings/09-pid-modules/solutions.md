@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:snf-two-forms
 1. $xI - A = \operatorname{diag}(x - 2, x - 2)$ matrisi zaten Smith normal biçimindedir, çünkü $x - 2$, $x - 2$'yi böler. Bu matris $\mathbb{Q}[x]/(x - 2) \oplus \mathbb{Q}[x]/(x - 2)$ modülünü sunar. Bu modül, $x$'in $2$ ile çarpma olarak etki ettiği $\mathbb{Q}^2$'dir, yani $V_A$ modülüdür.
 2. Elemanların en büyük ortak böleni $2$'dir ve determinant $36 - 16 = 20$'dir, bu yüzden biçim $\operatorname{diag}(2, 10)$'dur. Grup $\mathbb{Z}/2 \oplus \mathbb{Z}/10$'dur ve mertebesi $20$'dir.
-3. 2. satırdan 1. satırın $3$ katını çıkarın. Bu, $\begin{pmatrix} 1 & 2 \\ 0 & -2 \end{pmatrix}$ verir. 2. sütundan 1. sütunun $2$ katını çıkarın ve 2. satırı $-1$ ile çarpın. Bu, $\operatorname{diag}(1, 2)$ verir. $\mathbb{Q}$ üzerinde iki matris de tersinirdir ve tersinir bir $B$ matrisi için $B^{-1} B I = I$ olur. $\mathbb{Z}$ üzerinde denk matrislerin determinantları arasında bir $\pm 1$ tersinir eleman çarpanı farkı vardır. $-2$ ve $2$ determinantları $\pm 1$ değildir, bu yüzden iki matris de $I$'ya denk değildir.
+3. 2\. satırdan 1. satırın $3$ katını çıkarın. Bu, $\begin{pmatrix} 1 & 2 \\ 0 & -2 \end{pmatrix}$ verir. 2. sütundan 1. sütunun $2$ katını çıkarın ve 2. satırı $-1$ ile çarpın. Bu, $\operatorname{diag}(1, 2)$ verir. $\mathbb{Q}$ üzerinde iki matris de tersinirdir ve tersinir bir $B$ matrisi için $B^{-1} B I = I$ olur. $\mathbb{Z}$ üzerinde denk matrislerin determinantları arasında bir $\pm 1$ tersinir eleman çarpanı farkı vardır. $-2$ ve $2$ determinantları $\pm 1$ değildir, bu yüzden iki matris de $I$'ya denk değildir.
 :::
 
 ::: answer chk:snf-submodules
@@ -108,7 +108,7 @@ Elemanların en büyük ortak böleni $\Delta_1 = 2$'dir. @alg:snf-smith algorit
 
 ::: solution exr:snf-index-p
 1. $\mathbb{Z}^n / N$ grubunun mertebesi $p$'dir, bu yüzden Lagrange teoremi gereğince $p$ her elemanını sıfırlar. Böylece her $v$ için $pv \in N$ olur ve $p\mathbb{Z}^n \subseteq N$'dir. Asal mertebeli bir grup devirlidir, bu yüzden $\mathbb{Z}^n / N \cong \mathbb{Z}/p$.
-2. 1. madde ve karşılık teoremi gereğince, indeksi $p$ olan alt gruplar, $\mathbb{Z}^n / p\mathbb{Z}^n = \mathbb{F}_p^n$ grubunun indeksi $p$ olan alt gruplarına karşılık gelir. $\mathbb{F}_p^n$'nin bir alt grubu $0, 1, \dots, p - 1$ skalerleriyle çarpmaya göre kapalıdır, bu yüzden bir alt uzaydır ve indeks $p$ olması boyut $n - 1$ demektir. Böyle bir alt uzay sıfırdan farklı bir doğrusal formun çekirdeğidir ve iki formun çekirdekleri ancak ve ancak biri diğerinin sıfırdan farklı bir katı ise aynıdır. $p^n - 1$ sıfırdan farklı form ve $p - 1$ sıfırdan farklı skaler vardır, bu yüzden $(p^n - 1)/(p - 1)$ alt uzay vardır.
+2. 1\. madde ve karşılık teoremi gereğince, indeksi $p$ olan alt gruplar, $\mathbb{Z}^n / p\mathbb{Z}^n = \mathbb{F}_p^n$ grubunun indeksi $p$ olan alt gruplarına karşılık gelir. $\mathbb{F}_p^n$'nin bir alt grubu $0, 1, \dots, p - 1$ skalerleriyle çarpmaya göre kapalıdır, bu yüzden bir alt uzaydır ve indeks $p$ olması boyut $n - 1$ demektir. Böyle bir alt uzay sıfırdan farklı bir doğrusal formun çekirdeğidir ve iki formun çekirdekleri ancak ve ancak biri diğerinin sıfırdan farklı bir katı ise aynıdır. $p^n - 1$ sıfırdan farklı form ve $p - 1$ sıfırdan farklı skaler vardır, bu yüzden $(p^n - 1)/(p - 1)$ alt uzay vardır.
 3. $n = 2$ için sayı $p + 1 = \sigma(p)$'dir.
 :::
 

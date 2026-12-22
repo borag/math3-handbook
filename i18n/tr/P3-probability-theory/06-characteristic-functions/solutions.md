@@ -81,7 +81,7 @@ reviewed_by: ""
 
 ::: solution exr:chf-symmetric
 1. $X$ ile $-X$ aynı dağılıma sahipse $\varphi_X(t) = \varphi_{-X}(t) = \overline{\varphi_X(t)}$, yani $\varphi_X(t)$ gerçektir. Tersine, $\varphi_X$ gerçekse $\varphi_{-X} = \overline{\varphi_X} = \varphi_X$ olur ve @thm:chf-uniqueness aynı dağılımı verir. O zaman $\varphi_X(t)$, gerçek kısmı olan $\mathbb{E}[\cos tX]$'e eşittir.
-2. 1. madde gereğince dağılım $-1$ ve $1$ noktalarına aynı $q$ kütlesini ($0 \le q \le \frac12$), $0$ noktasına $1 - 2q$ kütlesini vermelidir. Karakteristik fonksiyonu $1 - 2q + 2q \cos t$'dir.
+2. 1\. madde gereğince dağılım $-1$ ve $1$ noktalarına aynı $q$ kütlesini ($0 \le q \le \frac12$), $0$ noktasına $1 - 2q$ kütlesini vermelidir. Karakteristik fonksiyonu $1 - 2q + 2q \cos t$'dir.
 :::
 
 ::: solution exr:chf-gamma
@@ -128,7 +128,7 @@ $$ \Big\lvert \varphi_X(t_0 + y) - \sum_{k=0}^{n} \frac{\varphi_X^{(k)}(t_0)}{k!
 ::: solution exr:chf-polya-general
 1. İki taraf da $[0, \infty)$ üzerinde sürekli, çift ve parçalı doğrusaldır; köşeleri $s_j$ noktalarındadır ve ikisi de $[s_m, \infty)$ üzerinde $0$'dır. $\sum_j c_j (s_j - t)_+$ fonksiyonunun $(s_{j-1}, s_j)$ üzerindeki eğimi $-\sum_{l \ge j} c_l$'dir. $g$'nin oradaki eğimi aynıdır, çünkü $g$'nin eğimi $s_m$'den sonra $0$'dır ve her $s_l$ noktasında $c_l$ kadar artar. Yani iki fonksiyon eşittir ve $c_j (s_j - t)_+ = c_j s_j (1 - t/s_j)_+$ olur. $t = 0$ için $\sum_j c_j s_j = g(0) = 1$ bulunur. $g$ dışbükey olduğundan $c_j$ sayıları en az $0$'dır.
 2. Dışbükey ve artmayan bir fonksiyonun artan noktalarda doğrusal interpolasyonu, azalmayan ve en çok $0$ olan eğimler verir. $g(m) > 0$ ise son eğim negatiftir: bir aralıkta $0$ eğim, dışbükeylik gereğince $g$'yi ondan sonra sabit ve pozitif tutardı ve bu $g(t) \to 0$ ile çelişir. Yani genişletme $0$'a ulaşır ve eğimin son $0$'a değişimi bir artıştır. Böylece $g_m$, 1. maddedeki gibidir. Sabit bir $t \ge 0$ ve büyük $m$ için $t$, $[0, m]$ içindeki $k/m$ ve $(k + 1)/m$ ızgara noktaları arasındadır ve $g_m(t)$, $g(k/m)$ ile $g((k + 1)/m)$ arasındadır. Süreklilik gereğince ikisi de $g(t)$'ye yakınsar.
-3. 1. madde ve @prop:chf-polya önermesinin 3. maddesi gereğince, $\nu = \sum_j c_j s_j \delta_{s_j}$ ile her $g_m$ bir karakteristik fonksiyondur. Bunlar her noktada, $0$'da sürekli olan $g$'ye yakınsar. @thm:chf-levy-continuity gereğince $g$ bir karakteristik fonksiyondur. $t > 0$ üzerinde $g(t) = e^{-t^a}$ için $g'(t) = -a t^{a-1} e^{-t^a} < 0$ ve $0 < a \le 1$ için $g''(t) = a t^{a-2} e^{-t^a} (a t^a + 1 - a) \ge 0$. Yani $g$ dışbükeydir ve azalandır, limiti $0$'dır.
+3. 1\. madde ve @prop:chf-polya önermesinin 3. maddesi gereğince, $\nu = \sum_j c_j s_j \delta_{s_j}$ ile her $g_m$ bir karakteristik fonksiyondur. Bunlar her noktada, $0$'da sürekli olan $g$'ye yakınsar. @thm:chf-levy-continuity gereğince $g$ bir karakteristik fonksiyondur. $t > 0$ üzerinde $g(t) = e^{-t^a}$ için $g'(t) = -a t^{a-1} e^{-t^a} < 0$ ve $0 < a \le 1$ için $g''(t) = a t^{a-2} e^{-t^a} (a t^a + 1 - a) \ge 0$. Yani $g$ dışbükeydir ve azalandır, limiti $0$'dır.
 :::
 
 ::: solution exr:chf-second-derivative

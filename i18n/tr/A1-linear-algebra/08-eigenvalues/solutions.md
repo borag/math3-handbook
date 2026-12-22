@@ -113,13 +113,13 @@ $AP$ ve $PC$ ikisi de $\begin{bmatrix} -3 & -1 \\ 2 & -1 \end{bmatrix}$'e eşitt
 
 ::: solution exr:eig-projection
 1. $\mathbf{x} = P\mathbf{x} + (\mathbf{x} - P\mathbf{x})$ açıktır. Sonra $P(P\mathbf{x}) = P^2\mathbf{x} = P\mathbf{x}$ ve $P(\mathbf{x} - P\mathbf{x}) = P\mathbf{x} - P^2\mathbf{x} = \mathbf{0}$.
-2. 1. kısımdan $E_1$ ve $E_0$ özuzayları birlikte $\mathbb{R}^n$'yi gerer (biri $\{\mathbf{0}\}$ ise öbürü $\mathbb{R}^n$'nin tamamıdır). Tabanları @prop:eig-union-independent gereği bağımsız bir liste oluşturur, yani $\mathbb{R}^n$'nin bir tabanını verir ve $P$ köşegenleştirilebilirdir. O zaman $\operatorname{tr} P$ özdeğerlerin toplamıdır, yani $\dim E_1$. Her $P\mathbf{x}$, $E_1$ içindedir ve $E_1$ içindeki her $\mathbf{y}$, $P\mathbf{y}$'dir. Bu yüzden $E_1$, $P$'nin sütun uzayıdır ve $\dim E_1 = \operatorname{rank} P$.
+2. 1\. kısımdan $E_1$ ve $E_0$ özuzayları birlikte $\mathbb{R}^n$'yi gerer (biri $\{\mathbf{0}\}$ ise öbürü $\mathbb{R}^n$'nin tamamıdır). Tabanları @prop:eig-union-independent gereği bağımsız bir liste oluşturur, yani $\mathbb{R}^n$'nin bir tabanını verir ve $P$ köşegenleştirilebilirdir. O zaman $\operatorname{tr} P$ özdeğerlerin toplamıdır, yani $\dim E_1$. Her $P\mathbf{x}$, $E_1$ içindedir ve $E_1$ içindeki her $\mathbf{y}$, $P\mathbf{y}$'dir. Bu yüzden $E_1$, $P$'nin sütun uzayıdır ve $\dim E_1 = \operatorname{rank} P$.
 3. İz $\frac{4}{5} + \frac{1}{5} = 1$'dir ve ikinci sütun birincinin yarısı olduğundan rank 1'dir.
 :::
 
 ::: solution exr:eig-double-root
 1. $a_k = r^k$ için: $p\,r^{k+1} + q\,r^k = r^k(2r^2 - r^2) = r^{k+2}$. $a_k = k\,r^k$ için: $p(k + 1)r^{k+1} + qk\,r^k = r^{k+2}(2k + 2 - k) = (k + 2)r^{k+2}$.
-2. 1. kısım ve doğrusallık gereği, her $c_1, c_2$ için $(c_1 + c_2 k)r^k$ bir çözümdür. $a_0$ ve $a_1$ verilince $c_1 = a_0$ ve $c_2 = a_1/r - a_0$ seçin, böylece ilk iki terim tutar. Bir çözüm, $k$ üzerinden tümevarımla, ilk iki terimiyle belirlenir. Bu yüzden çözüm $(c_1 + c_2 k)r^k$'ye eşittir.
+2. 1\. kısım ve doğrusallık gereği, her $c_1, c_2$ için $(c_1 + c_2 k)r^k$ bir çözümdür. $a_0$ ve $a_1$ verilince $c_1 = a_0$ ve $c_2 = a_1/r - a_0$ seçin, böylece ilk iki terim tutar. Bir çözüm, $k$ üzerinden tümevarımla, ilk iki terimiyle belirlenir. Bu yüzden çözüm $(c_1 + c_2 k)r^k$'ye eşittir.
 3. Burada $r = 2$, $c_1 = 0$ ve $c_2 = \frac{1}{2}$, yani $a_k = k\,2^{k-1}$, @ex:eig-repeated-root içindeki gibi.
 :::
 
@@ -147,7 +147,7 @@ Matris üçgendir, bu yüzden $p_A(t) = (t - 1)^2(t - 2)$. 2 özdeğerinin iki k
 
 ::: solution exr:eig-cayley-hamilton
 1. $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$ için $A^2 = \begin{bmatrix} a^2 + bc & ab + bd \\ ac + cd & bc + d^2 \end{bmatrix}$ ve $(a + d)A = \begin{bmatrix} a^2 + ad & ab + bd \\ ac + cd & ad + d^2 \end{bmatrix}$. Fark $(bc - ad)I = -(\det A)I$'dır.
-2. 1. kısım $A\big((\operatorname{tr} A)I - A\big) = (\det A)I$ verir, yani $A^{-1} = \frac{1}{\det A}\big((\operatorname{tr} A)I - A\big)$. $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için bu $\frac{1}{10}\begin{bmatrix} 3 & -1 \\ -2 & 4 \end{bmatrix}$'dir ve $A$ çarpı bu matris $I$'dır.
+2. 1\. kısım $A\big((\operatorname{tr} A)I - A\big) = (\det A)I$ verir, yani $A^{-1} = \frac{1}{\det A}\big((\operatorname{tr} A)I - A\big)$. $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için bu $\frac{1}{10}\begin{bmatrix} 3 & -1 \\ -2 & 4 \end{bmatrix}$'dir ve $A$ çarpı bu matris $I$'dır.
 3. $A = PDP^{-1}$ olsun. O zaman $A^j = PD^jP^{-1}$, yani $p_A(A) = P\,p_A(D)\,P^{-1}$. $p_A(D)$ matrisi, elemanları $p_A(d_i)$ olan köşegen bir matristir ve her $d_i$ bir özdeğer olduğundan bu elemanlar 0'dır. Böylece $p_A(A) = 0$. Bu önerme bütün kare matrisler için geçerlidir. Cayley-Hamilton teoremidir ve bu bölümün notları tarihçesini anlatır.
 :::
 

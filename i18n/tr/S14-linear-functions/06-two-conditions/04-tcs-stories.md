@@ -47,7 +47,7 @@ Adım 4. Hikâyede kontrol edin: 7 tavuk ve 5 tavşanın $7 + 5 = 12$ kafası ve
 Kafalar $x + y = 12$ doğrusunu, bacaklar $x + 2y = 17$ doğrusunu verir. Doğrular $(7, 5)$ noktasında kesişir: 7 tavuk ve 5 tavşan.
 :::
 
-4. adım denklemlerden fazlasını ister. Bir hikâyede bilinmeyenlerin çoğu zaman doğal sayı olması ya da negatif olmaması gerekir. Bir sistemin, hikâyenin izin vermediği bir çözümü olabilir.
+4\. adım denklemlerden fazlasını ister. Bir hikâyede bilinmeyenlerin çoğu zaman doğal sayı olması ya da negatif olmaması gerekir. Bir sistemin, hikâyenin izin vermediği bir çözümü olabilir.
 
 ::: example ex:tcs-impossible (Örnek olmayan bir durum: cevabı olmayan bir hikâye)
 Bir çiftlikte tavuklar ve tavşanlar var. 10 kafa ve 25 bacak var. Sistem $x + y = 10$, $2x + 4y = 25$ olur. @prop:tcs-steps önermesine göre $x = \frac{25 - 40}{2 - 4} = \tfrac{15}{2}$ ve $y = \tfrac{5}{2}$ bulunur. Sistemin bir çözümü var ama hikâyenin yok: yarım tavuk olmaz. Her hayvanın bacak sayısı çifttir, bu yüzden 25 bacak olamaz.

@@ -36,7 +36,7 @@ $\angle ABC$ ve $\angle ADC$ açıları $ABC$ ve $ADC$ üçgenlerinde bulunur. E
 | 5. $\angle ABC = \angle ADC$ | 4'ün karşılıklı elemanları |
 | 6. $\angle BAC = \angle DAC$ | 4'ün karşılıklı elemanları |
 
-6. satır, $AC$'nin $\angle BAD$ açısını ikiye böldüğünü söyler. Aynı biçimde $\angle BCA = \angle DCA$ olur, yani $AC$, $\angle BCD$ açısını da ikiye böler.
+6\. satır, $AC$'nin $\angle BAD$ açısını ikiye böldüğünü söyler. Aynı biçimde $\angle BCA = \angle DCA$ olur, yani $AC$, $\angle BCD$ açısını da ikiye böler.
 :::
 
 Bir ispat cümlelerle de yazılabilir. Aynı gerekçeleri vermelidir ama adımları birleştirebilir ve numaraları atlayabilir. Sonraki örnek bu biçimi kullanır. Örnekteki üçgenler üst üste biner, bu yüzden onları görmek daha zordur.

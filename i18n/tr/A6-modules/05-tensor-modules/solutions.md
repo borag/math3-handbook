@@ -105,7 +105,7 @@ $\mathbb{Q}$ üzerinde burulma gider, dolayısıyla boyut $2$'dir. $\mathbb{F}_p
 1. $s = 2$ için $h = (t^4 - 2)(t^4 - 162)(t^8 + 28t^4 + 2500)$ olur, dolayısıyla $[F : \mathbb{Q}] = 8$ olmak üzere $K \otimes K \cong K \times K \times F$. $\alpha_i + 2\alpha_j$ kökleri bunu açıklar: $\alpha_j = \alpha_i$, $t^4 - 162$'nin kökleri olan $3\alpha_i$ değerlerini verir; $\alpha_j = -\alpha_i$, $-\alpha_i$ verir; $\alpha_j = \pm i\alpha_i$ ise $x^4 - 2$ polinomunun parçalanma cismi $F$'yi üreten $(1 \pm 2i)\alpha_i$ verir.
 2. $s = 2$ için $h = (t^4 + 1)(t^4 + 81)(t^4 - 8t^2 + 25)(t^4 + 8t^2 + 25)$ olur, dolayısıyla $K \otimes K \cong K^4$.
 3. $s = 1$ için $h = t^6 + 9t^4 - 4t^3 + 27t^2 + 36t + 31$ indirgenemezdir, dolayısıyla $\mathbb{Q}(\sqrt[3]{2}) \otimes \mathbb{Q}(\sqrt{-3})$, derecesi $6$ olan bir cisimdir. $s = 1$ için $h = t^8 + 4t^6 + 2t^4 + 28t^2 + 1$ indirgenemezdir, dolayısıyla $\mathbb{Q}(i) \otimes \mathbb{Q}(\sqrt[4]{2})$, derecesi $8$ olan bir cisimdir.
-4. 3. maddedeki iki çarpım da cisimdir. 2. madde $K$'nin dört kopyasını verir. 1. madde, @ex:tnsm-cube-root içindeki gibi, $K$'nin iki kopyasını ve daha büyük bir cismi verir.
+4. 3\. maddedeki iki çarpım da cisimdir. 2. madde $K$'nin dört kopyasını verir. 1. madde, @ex:tnsm-cube-root içindeki gibi, $K$'nin iki kopyasını ve daha büyük bir cismi verir.
 :::
 
 ::: solution exr:tnsm-lean
@@ -145,5 +145,5 @@ $h(ww') = h(w)h(w')$ eşitliğinin iki tarafı da çift doğrusaldır, dolayıs�
 ::: solution exr:tnsm-lam1999
 1. $\sum_i q_i \otimes y_i$ ifadesini, ortak paydayla $q_i = c_i/n$ olarak yazın. O zaman $q_i \otimes y_i = \frac1n \otimes c_iy_i$ olur ve toplam $\frac1n \otimes \sum_i c_i y_i$ olur.
 2. $ky = 0$ ise $\frac1n \otimes y = \frac{k}{kn} \otimes y = \frac{1}{kn} \otimes ky = 0$ olur, tıpkı @prop:tnsm-q-torsion içindeki gibi. Tersine, $N_{\mathbb{Q}}$, $n \geq 1$ için $y/n$ çiftleri olsun; bir $k \geq 1$ için $k(n'y - ny') = 0$ ise $y/n = y'/n'$ olsun ve $y/n + y'/n' = (n'y + ny')/(nn')$ olsun. Kontroller kesirlerdekiyle aynıdır, yalnızca fazladan $k$ çarpanı vardır. $(c/e, y) \mapsto cy/e$ dönüşümü iyi tanımlıdır ve her değişkende toplamsaldır, ayrıca $(\frac1n, y)$ çiftini $y/n$ değerine gönderir. Yani $\frac1n \otimes y = 0$ ise $y/n = 0/1$ olur, yani bir $k \geq 1$ için $ky = 0$.
-3. 1. madde gereğince $\mathbb{Q} \otimes M$ içindeki bir eleman $\frac1n \otimes m$ biçimindedir. $(1 \otimes f)(\frac1n \otimes m) = \frac1n \otimes f(m) = 0$ ise 2. madde gereğince bir $k \geq 1$ için $k f(m) = f(km) = 0$ olur. $f$ birebir olduğundan $km = 0$ olur ve 2. madde $\frac1n \otimes m = 0$ verir.
+3. 1\. madde gereğince $\mathbb{Q} \otimes M$ içindeki bir eleman $\frac1n \otimes m$ biçimindedir. $(1 \otimes f)(\frac1n \otimes m) = \frac1n \otimes f(m) = 0$ ise 2. madde gereğince bir $k \geq 1$ için $k f(m) = f(km) = 0$ olur. $f$ birebir olduğundan $km = 0$ olur ve 2. madde $\frac1n \otimes m = 0$ verir.
 :::

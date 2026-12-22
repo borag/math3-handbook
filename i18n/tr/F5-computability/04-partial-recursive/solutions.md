@@ -66,7 +66,7 @@ $f^{-1}(y) = \mu x \, [\, 2x = y \,]$, çift sayılar üzerinde tanımlıdır ve
 
 ::: solution exr:murec-isqrt
 1. $r = \lfloor \sqrt{x} \rfloor$ olsun. O zaman $(r + 1)^2 > x$ olur ve $y < r$ için $(y + 1)^2 \le r^2 \le x$ olur. Yani $r$, $(y + 1)^2 > x$ koşulunu sağlayan en küçük $y$'dir. $(x + 1)^2 > x$ olduğu için böyle en küçük $y$ en çok $x$'tir.
-2. 1. madde gereğince $r(x) = \mu y \le x \, [\, (y + 1)^2 > x \,]$'tir; bu, ilkel özyinelemeli bir yüklemin $x$ sınırlı @def:prec-bounded-minimization tanımındaki sınırlı minimizasyonudur. Arama bir $y \le x$ değerinde durduğu için sınırlı arama aynı $y$'yi bulur ve $r$, @thm:prec-closure teoreminin 5. maddesi gereğince ilkel özyinelemelidir.
+2. 1\. madde gereğince $r(x) = \mu y \le x \, [\, (y + 1)^2 > x \,]$'tir; bu, ilkel özyinelemeli bir yüklemin $x$ sınırlı @def:prec-bounded-minimization tanımındaki sınırlı minimizasyonudur. Arama bir $y \le x$ değerinde durduğu için sınırlı arama aynı $y$'yi bulur ve $r$, @thm:prec-closure teoreminin 5. maddesi gereğince ilkel özyinelemelidir.
 3. $r = \operatorname{Mu}(\operatorname{sq})$ ve $\operatorname{sq}(x, y) = (x + 1) \mathbin{\dot -} (y + 1)^2$'dir; bu, ancak ve ancak $(y + 1)^2 > x$ ise $0$'dır. $x = 10$ için $\operatorname{sq}$ değerleri $y = 0, 1, 2, 3$ için $10$, $7$, $2$, $0$'dır, yani $r(10) = 3$. Değerlendirici $604$ çağrıya ihtiyaç duyar (@sec:murec-partial).
 :::
 

@@ -73,7 +73,7 @@ $w_j = 1/\prod_{k \ne j} (x_j - x_k)$.
 :::
 
 ::: hint exr:itp-table-power
-3. madde için $k$ üzerinden tümevarımla $f[j, \dots, j + k] = 2^{j}/k!$ olduğunu gösterin.
+3\. madde için $k$ üzerinden tümevarımla $f[j, \dots, j + k] = 2^{j}/k!$ olduğunu gösterin.
 :::
 
 ::: solution exr:itp-table-power

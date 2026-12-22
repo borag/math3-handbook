@@ -72,7 +72,7 @@ Girdi: $a_1, \dots, a_n$ ve $\{1, \dots, n\}$ kümesinin iki alt kümesi $S$, $T
 5. $c$ ile $S \triangle T$'yi döndürün
 :::
 
-3. adım, $N(S, T)$ çiftlerinden $i$'yi içerenleri sayar. 4. adım ise $S \cap T$ üzerindeki çarpımı oluşturur. `examples/A6/algebras` içindeki `BladeMul` fonksiyonu bir kümeyi bit maskesi olarak saklar. Testleri, @fig:talg-clifford içindeki $16$ hücrenin hepsini ve @exr:talg-clifford1878 alıştırmasını kontrol eder.
+3\. adım, $N(S, T)$ çiftlerinden $i$'yi içerenleri sayar. 4. adım ise $S \cap T$ üzerindeki çarpımı oluşturur. `examples/A6/algebras` içindeki `BladeMul` fonksiyonu bir kümeyi bit maskesi olarak saklar. Testleri, @fig:talg-clifford içindeki $16$ hücrenin hepsini ve @exr:talg-clifford1878 alıştırmasını kontrol eder.
 
 ```go file=examples/A6/algebras/algebras.go region=blade
 c := int64(1)

@@ -1,0 +1,6 @@
+# The labels of figs/F6/f6-ctml-bundled.py in Turkish.
+'carrier and \texttt{Group} instance': 'taşıyıcı ve \texttt{Group} örneği'
+'(a)~an object: a type and an instance': '(a)~nesne: bir tip ve bir örnek'
+'(b)~a morphism: a homomorphism $x \mapsto x \bmod 2$': '(b)~morfizma: $x \mapsto x \bmod 2$ homomorfizması'
+'\texttt{GrpCat.of (Multiplicative (ZMod 4))}': '\texttt{GrpCat.of (Multiplicative (ZMod 4))}'
+'\texttt{f.hom}': '\texttt{f.hom}'

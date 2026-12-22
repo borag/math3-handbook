@@ -80,7 +80,7 @@ $$ f(x) = \frac{f(x) + f(-x)}{2} + \frac{f(x) - f(-x)}{2} $$
 ifadesi $f$'yi bir çift kısma ve bir tek kısma ayırır. Hem çift hem tek olan bir fonksiyon için $f(x) = f(-x) = -f(x)$ olur, yani fonksiyon 0'dır. Böylece $\mathcal{F}(\mathbb{R})$, çift ve tek fonksiyonların direkt toplamıdır. $f(x) = e^x$ için iki parça $\tfrac12(e^x + e^{-x})$ ve $\tfrac12(e^x - e^{-x})$ olur.
 :::
 
-3. ve 4. örneklerin örüntüsü aynıdır. İki kez uygulandığında başlangıca dönen bir işlem, burada devrik alma ve $x \mapsto -x$ değişimi, uzayı koruduğu vektörlere ve işaretini değiştirdiği vektörlere ayırır. @exr:even-odd bu örüntüyü daha ileri götürür.
+3\. ve 4. örneklerin örüntüsü aynıdır. İki kez uygulandığında başlangıca dönen bir işlem, burada devrik alma ve $x \mapsto -x$ değişimi, uzayı koruduğu vektörlere ve işaretini değiştirdiği vektörlere ayırır. @exr:even-odd bu örüntüyü daha ileri götürür.
 
 ::: pitfall pit:three-lines
 Üç ya da daha fazla alt uzay için, her ikisinin yalnızca $\mathbf{0}$'da kesişmesi yetmez. $\mathbb{R}^2$ içinde $(1, 0)$, $(0, 1)$ ve $(1, 1)$ vektörlerinden geçen doğruların ikişer ikişer kesişimi yalnızca $\mathbf{0}$'dır. Yine de

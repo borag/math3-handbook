@@ -56,7 +56,7 @@ $AB$ ve $CD$ doğru parçaları, @fig:cgr-bisect içindeki gibi, ikisinin de ort
 Aynı eşlik, ek bir çaba gerektirmeden $\angle MAC = \angle MBD$ ve $\angle MCA = \angle MDB$ eşitliklerini de verir.
 :::
 
-2. satıra bakın. $\angle AMC$ açısı, 1. ve 3. satırlardaki $AM$ ve $CM$ kenarlarının arasında kalır. Yani KAK kuralının istediği gibi aradaki açıdır. KAK kuralını kullanmadan önce açının iki kenarın arasında, onların kesiştiği köşede durduğunu kontrol edin. Böyle olmadığında nelerin ters gidebileceğini @sec:cgr-using gösterir.
+2\. satıra bakın. $\angle AMC$ açısı, 1. ve 3. satırlardaki $AM$ ve $CM$ kenarlarının arasında kalır. Yani KAK kuralının istediği gibi aradaki açıdır. KAK kuralını kullanmadan önce açının iki kenarın arasında, onların kesiştiği köşede durduğunu kontrol edin. Böyle olmadığında nelerin ters gidebileceğini @sec:cgr-using gösterir.
 
 ::: check chk:cgr-sas
 1. $PQR$ üçgeninde $PQ$ ve $QR$ kenarlarının arasındaki açı hangisidir?

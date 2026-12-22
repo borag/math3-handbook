@@ -99,7 +99,7 @@ $\mathbb{R}^n$'den $\mathbb{R}^m$'ye başka tabanlarla verilen dönüşümler i�
 5. $M = [T]_{\mathcal{C}\mathcal{B}}$ değerini döndürün
 :::
 
-3. adım işe yarar, çünkü satır işlemleri bir sistemin çözümlerini değiştirmez. $\mathbf{m}_j$, $M$'nin $j$. sütunu olsun. $[\,I \mid M\,]$ satırları $\mathbf{m}_j$'nin $I\mathbf{y} = \mathbf{m}_j$ denklemini çözdüğünü söyler, bu yüzden $C\mathbf{y} = T\mathbf{v}_j$ denklemini de çözer. Bu, @sec:inverses kısmındaki $C^{-1}$ yönteminin $I$ yerine görüntülerle uygulanmış hâlidir ve $M = C^{-1}\,[\,T\mathbf{v}_1 \cdots T\mathbf{v}_n\,]$ değerini verir. Standart tabanlar için çözülecek bir şey yoktur. Go dilinde standart matris, birim vektörler üzerinde bir döngüdür:
+3\. adım işe yarar, çünkü satır işlemleri bir sistemin çözümlerini değiştirmez. $\mathbf{m}_j$, $M$'nin $j$. sütunu olsun. $[\,I \mid M\,]$ satırları $\mathbf{m}_j$'nin $I\mathbf{y} = \mathbf{m}_j$ denklemini çözdüğünü söyler, bu yüzden $C\mathbf{y} = T\mathbf{v}_j$ denklemini de çözer. Bu, @sec:inverses kısmındaki $C^{-1}$ yönteminin $I$ yerine görüntülerle uygulanmış hâlidir ve $M = C^{-1}\,[\,T\mathbf{v}_1 \cdots T\mathbf{v}_n\,]$ değerini verir. Standart tabanlar için çözülecek bir şey yoktur. Go dilinde standart matris, birim vektörler üzerinde bir döngüdür:
 
 ```go file=examples/A1/mat/ofmap.go region=standard
 // MatrixOf returns the m by n matrix of a linear map t of R^n to R^m.
@@ -177,7 +177,7 @@ $$ \left[\begin{array}{cc|ccc} 1 & 1 & 1 & 2 & 0 \\ 1 & -1 & -1 & 0 & 3 \end{arr
 Böylece $[T]_{\mathcal{C}\mathcal{E}} = \begin{bmatrix} 0 & 1 & \tfrac32 \\ 1 & 1 & -\tfrac32 \end{bmatrix}$ olur. Kontrol olarak $T\mathbf{e}_3 = (0, 3) = \tfrac32(1, 1) - \tfrac32(1, -1)$.
 :::
 
-3. adım her seferinde, ters için olduğu gibi yaklaşık $m^2(m + n)$ işleme mal olur. Go kodundaki $10^{-12}$ toleranslı test, çok küçük bir pivotu sıfır sayar. Bu, kayan noktalı sayılar için olağan bir seçimdir.
+3\. adım her seferinde, ters için olduğu gibi yaklaşık $m^2(m + n)$ işleme mal olur. Go kodundaki $10^{-12}$ toleranslı test, çok küçük bir pivotu sıfır sayar. Bu, kayan noktalı sayılar için olağan bir seçimdir.
 
 ::: pitfall pit:columns-are-coordinates
 $[T]_{\mathcal{C}\mathcal{B}}$ matrisinin sütunları, $T\mathbf{v}_j$ görüntülerinin kendisi değil, onların $\mathcal{C}$ içindeki koordinatlarıdır. İkisi yalnızca $\mathbb{R}^m$'nin standart tabanında aynıdır. @ex:matrix-in-bases içinde $T\mathbf{e}_1 = (1, -1)$ görüntüsü $(0, 1)$ sütunu olarak görünür.

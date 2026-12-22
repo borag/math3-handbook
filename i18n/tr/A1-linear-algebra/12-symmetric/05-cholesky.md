@@ -40,7 +40,7 @@ $L$'nin sütunlarını soldan sağa doğru dolaşın. $j$. sütunda birinci denk
 6. $L$'yi döndürün
 :::
 
-2. adımdaki $d$ sayısı yok etme işleminin $d_j$ pivotudur ve 3. adım @thm:positive-definite-tests teoreminin 5. testidir. Böylece algoritma $A$'nın pozitif tanımlı olup olmadığına karar verir ve bu, karar vermenin en ucuz yoludur.
+2\. adımdaki $d$ sayısı yok etme işleminin $d_j$ pivotudur ve 3. adım @thm:positive-definite-tests teoreminin 5. testidir. Böylece algoritma $A$'nın pozitif tanımlı olup olmadığına karar verir ve bu, karar vermenin en ucuz yoludur.
 
 ::: example ex:sym-cholesky (Bir Cholesky ayrışımı)
 $A = \begin{bmatrix} 4 & 2 & 2 \\ 2 & 5 & 3 \\ 2 & 3 & 6 \end{bmatrix}$ olsun. 1. sütun: $l_{11} = \sqrt4 = 2$, $l_{21} = 2/2 = 1$, $l_{31} = 2/2 = 1$. 2. sütun: $l_{22} = \sqrt{5 - 1^2} = 2$ ve $l_{32} = (3 - 1 \cdot 1)/2 = 1$. 3. sütun: $l_{33} = \sqrt{6 - 1^2 - 1^2} = 2$. Böylece
@@ -101,7 +101,7 @@ return x
 
 ## Maliyet ve doğruluk
 
-5. adımın iç döngüleri, $j$. sütunda köşegenin altındaki $n - j$ elemanın her biri için yaklaşık $j$ çarpma yapar. $j$ üzerinden toplam yaklaşık $\sum_j j(n - j) \approx n^3/6$ çarpma ve bir o kadar toplama, yani toplamda yaklaşık $n^3/3$ işlem eder. $LU$ için yok etme yaklaşık $\tfrac23 n^3$ işleme mal olur. Cholesky bunun yarısını kazandırır, çünkü simetri sayesinde yalnızca bir üçgeni hesaplar.
+5\. adımın iç döngüleri, $j$. sütunda köşegenin altındaki $n - j$ elemanın her biri için yaklaşık $j$ çarpma yapar. $j$ üzerinden toplam yaklaşık $\sum_j j(n - j) \approx n^3/6$ çarpma ve bir o kadar toplama, yani toplamda yaklaşık $n^3/3$ işlem eder. $LU$ için yok etme yaklaşık $\tfrac23 n^3$ işleme mal olur. Cholesky bunun yarısını kazandırır, çünkü simetri sayesinde yalnızca bir üçgeni hesaplar.
 
 Ayrıca satır değiştirmeye de gerek yoktur. @sec:lu kısmında kısmi pivotlama, yuvarlama hatasının büyümesini önlemek için çarpanların büyüklüğünü en çok 1'de tutuyordu. Pozitif tanımlı bir matris için yukarıdaki birinci denklem $l_{j1}^2 + \dots + l_{jj}^2 = a_{jj}$ verir. Bu yüzden işlemlerin sırası ne olursa olsun, $L$'nin $j$. satırındaki hiçbir eleman $\sqrt{a_{jj}}$'den büyük olamaz. Elemanlar büyüyemez ve hesaplanan çarpan pivotlama olmadan da doğrudur [@higham2002, Bölüm 10].
 

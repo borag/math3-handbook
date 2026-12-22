@@ -29,14 +29,14 @@ $A$, $A_{11}$ ve $S$, @def:luc-schur-complement içindeki gibi olsun.
 
 ::: proof
 1. Çarpımı açın: çarpımın $(2, 1)$ bloğu $A_{21} A_{11}^{-1} A_{11} = A_{21}$, $(2, 2)$ bloğu ise $A_{21} A_{11}^{-1} A_{12} + S = A_{22}$ olur. Birinci çarpan bloklar bakımından birim alt üçgendir, bu yüzden determinantı 1'dir. İkincisi bloklar bakımından üst üçgendir, bu yüzden determinantı $\det A_{11} \det S$'dir.
-2. 1. maddeye göre $\det A = 0$ ancak ve ancak $\det S = 0$ ise. İkisi de tersinirse $A^{-1}$, ikinci çarpanın tersi ile birinci çarpanın tersinin çarpımıdır. İkinci çarpanın tersinin $(2, 2)$ bloğunda $S^{-1}$, $(2, 1)$ bloğunda 0 vardır. Birinci çarpanın tersi $\begin{pmatrix} I & 0 \\ -A_{21} A_{11}^{-1} & I \end{pmatrix}$'dir. Çarpımın $(2, 2)$ bloğu $0 \cdot 0 + S^{-1} I = S^{-1}$ olur.
+2. 1\. maddeye göre $\det A = 0$ ancak ve ancak $\det S = 0$ ise. İkisi de tersinirse $A^{-1}$, ikinci çarpanın tersi ile birinci çarpanın tersinin çarpımıdır. İkinci çarpanın tersinin $(2, 2)$ bloğunda $S^{-1}$, $(2, 1)$ bloğunda 0 vardır. Birinci çarpanın tersi $\begin{pmatrix} I & 0 \\ -A_{21} A_{11}^{-1} & I \end{pmatrix}$'dir. Çarpımın $(2, 2)$ bloğu $0 \cdot 0 + S^{-1} I = S^{-1}$ olur.
 3. Yok etmenin her adımı @eq:luc-outer bağıntısını etkin bloğa uygular. $k$ adımdan sonra bu şunu verir:
 $$ A = \begin{pmatrix} L_{11} & 0 \\ L_{21} & I \end{pmatrix} \begin{pmatrix} U_{11} & U_{12} \\ 0 & \tilde{A}_{22} \end{pmatrix} , $$
 Burada $L_{11}$ birim alt üçgendir, $U_{11}$ köşegeninde $k$ sıfırdan farklı pivot bulunan üst üçgendir ve $\tilde{A}_{22}$ etkin bloktur. Blokları karşılaştırın: $A_{11} = L_{11} U_{11}$, yani $A_{11}$ tersinirdir; ayrıca $A_{12} = L_{11} U_{12}$, $A_{21} = L_{21} U_{11}$ ve $A_{22} = L_{21} U_{12} + \tilde{A}_{22}$ olur. Buradan şunu buluruz:
 $$ \tilde{A}_{22} = A_{22} - L_{21} U_{12} = A_{22} - (A_{21} U_{11}^{-1})(L_{11}^{-1} A_{12}) = A_{22} - A_{21} A_{11}^{-1} A_{12} = S . $$
 :::
 
-3. madde, yok etmenin gruplanış biçimine bağlı olmadığını söyler. Bloklu algoritmanın yaptığı gibi bir sütunu tek tek ya da $k$ sütunluk bir bloğu birden yok edin, geriye aynı matris kalır. Bu aynı zamanda pivotları determinantlar cinsinden verir. $A_k$, mertebesi $k$ olan baştaki blok olsun. 1. ve 3. maddelere göre $\det A_k$, ilk $k$ pivotun çarpımıdır, bu yüzden $k$. adımın pivotu $\det A_k / \det A_{k - 1}$'dir. Wilkinson'ın @eq:luc-complete-bound sınırını kurduğu formül budur.
+3\. madde, yok etmenin gruplanış biçimine bağlı olmadığını söyler. Bloklu algoritmanın yaptığı gibi bir sütunu tek tek ya da $k$ sütunluk bir bloğu birden yok edin, geriye aynı matris kalır. Bu aynı zamanda pivotları determinantlar cinsinden verir. $A_k$, mertebesi $k$ olan baştaki blok olsun. 1. ve 3. maddelere göre $\det A_k$, ilk $k$ pivotun çarpımıdır, bu yüzden $k$. adımın pivotu $\det A_k / \det A_{k - 1}$'dir. Wilkinson'ın @eq:luc-complete-bound sınırını kurduğu formül budur.
 
 Şu matrisi alın:
 $$ A = \begin{pmatrix} 2 & 1 & 1 \\ 4 & 3 & 3 \\ 8 & 7 & 9 \end{pmatrix} . $$

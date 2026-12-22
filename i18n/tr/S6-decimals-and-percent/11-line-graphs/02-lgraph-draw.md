@@ -24,7 +24,7 @@ Minh bir saksıya fasulye tohumu ekiyor. Her cumartesi bitkinin boyunu cetvelle 
 Fasulye bitkisinin çizgi grafiğinin üç adımı. (a) Haftalar yatay, ölçek 0'dan 16 cm'ye kadar olan eksenler. (b) Her hafta için bir nokta. (c) Düz çizgilerle birleştirilmiş noktalar.
 :::
 
-3. haftanın noktasını koymak için 3'e kadar yatay gidin. Sonra 8.5'e kadar yukarı çıkın. Bu, 8 çizgisiyle 9 çizgisinin tam ortasıdır. Aynı biçimde 1.5, 1 ile 2'nin tam ortasıdır ve 13.5, 13 ile 14'ün tam ortasıdır.
+3\. haftanın noktasını koymak için 3'e kadar yatay gidin. Sonra 8.5'e kadar yukarı çıkın. Bu, 8 çizgisiyle 9 çizgisinin tam ortasıdır. Aynı biçimde 1.5, 1 ile 2'nin tam ortasıdır ve 13.5, 13 ile 14'ün tam ortasıdır.
 
 ## İyi bir ölçek seçin
 

@@ -37,7 +37,7 @@ $\mathbb{Z}$ içinde $m\mathbb{Z} + n\mathbb{Z}$ toplamı, $d = \gcd(m, n)$ olma
 3. $\mathbb{Z}[x]$ içinde $(x)$ ve $(x - 1)$ idealleri aralarında asaldır, çünkü $x - (x - 1) = 1$. $(x)$ ve $(x - 2)$ idealleri aralarında asal değildir. Toplamları $(x, 2)$'dir ve $(x, 2)$'nin her elemanının sabit terimi çifttir.
 :::
 
-3. madde, halkalar arasındaki bir farkı gösterir. $x$ ve $x - 2$ polinomlarının $\mathbb{Z}[x]$ içinde $\pm 1$ dışında ortak çarpanı yoktur, ama ürettikleri idealler aralarında asal değildir.
+3\. madde, halkalar arasındaki bir farkı gösterir. $x$ ve $x - 2$ polinomlarının $\mathbb{Z}[x]$ içinde $\pm 1$ dışında ortak çarpanı yoktur, ama ürettikleri idealler aralarında asal değildir.
 
 ::: pitfall pit:rcrt-gcd (En büyük ortak bölenin 1 olması yetmez)
 Bir PID'de $(a) + (b) = (\gcd(a, b))$ olur, bu yüzden aralarında asal idealler, en büyük ortak böleni $1$ olan elemanlarla aynıdır. Başka halkalarda bu geçerli olmaz. $\mathbb{Z}[x]$ içinde $2$ ve $x$ elemanlarının en büyük ortak böleni $1$'dir, çünkü $\mathbb{Z}[x]$ bir UFD'dir ve ortak indirgenemez çarpanları yoktur. Ama $(2) + (x) = (2, x)$ kümesi $\mathbb{Z}[x]$'in tamamı değildir. Hiçbir $u$ ve $v$ polinomu $2u + xv = 1$ eşitliğini vermez, çünkü sol tarafın sabit terimi çifttir.
@@ -60,7 +60,7 @@ $I$, $J$, $J_1, \dots, J_k$, $R$ değişmeli halkasının idealleri olsun.
 2. Her $i$ için $a_i \in I$ ve $b_i \in J_i$ olmak üzere $1 = a_i + b_i$ yazın. $k$ eşitliği çarpın:
    $$ 1 = (a_1 + b_1)(a_2 + b_2) \cdots (a_k + b_k) . $$
    Çarpımı açın. $b_1 b_2 \cdots b_k$ dışındaki her terimde bir $a_i$ çarpanı vardır, bu yüzden terim $I$ içindedir. $b_1 \cdots b_k$ terimi $J_1 \cdots J_k$ içindedir. Böylece $1 \in I + J_1 \cdots J_k$ olur. Çarpım kesişimin içindedir (@prop:rng-ideal-operations), bu yüzden $1 \in I + (J_1 \cap \dots \cap J_k)$ de olur.
-3. 2. maddeyi $I$ ve $J$'nin $n$ kopyasına uygulayın: $I$ ve $J^n$ aralarında asal olur. 2. maddeyi bir daha $J^n$ ve $I$'nın $m$ kopyasına uygulayın.
+3. 2\. maddeyi $I$ ve $J$'nin $n$ kopyasına uygulayın: $I$ ve $J^n$ aralarında asal olur. 2. maddeyi bir daha $J^n$ ve $I$'nın $m$ kopyasına uygulayın.
 :::
 
 ::: lean lem:rcrt-coprime-product

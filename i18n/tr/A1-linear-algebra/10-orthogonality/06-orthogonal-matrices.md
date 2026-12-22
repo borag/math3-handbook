@@ -38,14 +38,14 @@ $n \times n$ boyutlu bir kare $Q$ matrisi için şunlar denktir:
 ::: proof
 1 ve 2. maddeler @thm:one-sided-inverse ile denktir: kare matrislerde $Q^{\mathsf T}Q = I$ olması $Q^{\mathsf T}$'yi $Q$'nun tersi yapar, o zaman $QQ^{\mathsf T} = I$ de olur. Karşıtı da $Q$ yerine $Q^{\mathsf T}$ konarak aynı biçimde gösterilir.
 
-1. madde, @eq:transpose-dot ile 4. maddeyi verir: $(Q\mathbf{x}) \cdot (Q\mathbf{y}) = \mathbf{x}^{\mathsf T}Q^{\mathsf T}Q\mathbf{y} = \mathbf{x}^{\mathsf T}\mathbf{y}$. $\mathbf{y} = \mathbf{x}$ alınırsa 4. madde 3. maddeyi verir.
+1\. madde, @eq:transpose-dot ile 4. maddeyi verir: $(Q\mathbf{x}) \cdot (Q\mathbf{y}) = \mathbf{x}^{\mathsf T}Q^{\mathsf T}Q\mathbf{y} = \mathbf{x}^{\mathsf T}\mathbf{y}$. $\mathbf{y} = \mathbf{x}$ alınırsa 4. madde 3. maddeyi verir.
 
-3. madde, [polarizasyon]{.idx} denen bir hileyle 4. maddeyi verir. @prop:orth-pythagoras uyarınca $\mathbf{x} \cdot \mathbf{y} = \tfrac12(\lVert \mathbf{x} + \mathbf{y} \rVert^2 - \lVert \mathbf{x} \rVert^2 - \lVert \mathbf{y} \rVert^2)$ olur, yani uzunluklar bilindiğinde standart iç çarpım da bilinir. 3. madde ve $Q\mathbf{x} + Q\mathbf{y} = Q(\mathbf{x} + \mathbf{y})$ ile,
+3\. madde, [polarizasyon]{.idx} denen bir hileyle 4. maddeyi verir. @prop:orth-pythagoras uyarınca $\mathbf{x} \cdot \mathbf{y} = \tfrac12(\lVert \mathbf{x} + \mathbf{y} \rVert^2 - \lVert \mathbf{x} \rVert^2 - \lVert \mathbf{y} \rVert^2)$ olur, yani uzunluklar bilindiğinde standart iç çarpım da bilinir. 3. madde ve $Q\mathbf{x} + Q\mathbf{y} = Q(\mathbf{x} + \mathbf{y})$ ile,
 $$ (Q\mathbf{x}) \cdot (Q\mathbf{y}) = \tfrac12\left(\lVert Q(\mathbf{x} + \mathbf{y}) \rVert^2 - \lVert Q\mathbf{x} \rVert^2 - \lVert Q\mathbf{y} \rVert^2\right) = \tfrac12\left(\lVert \mathbf{x} + \mathbf{y} \rVert^2 - \lVert \mathbf{x} \rVert^2 - \lVert \mathbf{y} \rVert^2\right) = \mathbf{x} \cdot \mathbf{y} . $$
-4. madde 1. maddeyi verir: $Q^{\mathsf T}Q$ matrisinin $(i, j)$ elemanı $(Q\mathbf{e}_i) \cdot (Q\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j$'dir ve bu, $i = j$ için 1, aksi hâlde 0'dır.
+4\. madde 1. maddeyi verir: $Q^{\mathsf T}Q$ matrisinin $(i, j)$ elemanı $(Q\mathbf{e}_i) \cdot (Q\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j$'dir ve bu, $i = j$ için 1, aksi hâlde 0'dır.
 :::
 
-4. maddeye göre ortogonal bir matris açıları da korur, çünkü bir açının kosinüsü, bir standart iç çarpımın uzunluklara bölümüdür. 2. maddeye göre ortogonal bir matrisin satırları da ortonormaldir. Bunu elemanlara bakarak görmek kolay değildir: yukarıdaki $3 \times 3$ örneğinde satırlar yine sütunlardır, ama $30^\circ$'lik bir dönmede satırlar ve sütunlar farklıdır ve ikisi de ortonormaldir.
+4\. maddeye göre ortogonal bir matris açıları da korur, çünkü bir açının kosinüsü, bir standart iç çarpımın uzunluklara bölümüdür. 2. maddeye göre ortogonal bir matrisin satırları da ortonormaldir. Bunu elemanlara bakarak görmek kolay değildir: yukarıdaki $3 \times 3$ örneğinde satırlar yine sütunlardır, ama $30^\circ$'lik bir dönmede satırlar ve sütunlar farklıdır ve ikisi de ortonormaldir.
 
 ::: proposition prop:orth-matrix-group (Çarpımlar, tersler ve determinantlar)
 $Q$, $Q_1$ ve $Q_2$, $n \times n$ boyutlu ortogonal matrisler olsun. O zaman $Q_1Q_2$ ve $Q^{-1} = Q^{\mathsf T}$ ortogonaldir ve $\det Q = 1$ ya da $\det Q = -1$ olur.

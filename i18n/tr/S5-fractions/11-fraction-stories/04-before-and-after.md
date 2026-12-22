@@ -57,5 +57,5 @@ Bir depo suyla doluydu. Birinci gün suyun $\frac{1}{2}$'i kullanıldı. İkinci
 ::: check chk:fst-before-after
 1. Lan'ın 30 çıkartması vardı. Bunların $\frac{1}{5}$'ini Kim'e verdi, sonra kalanın $\frac{1}{2}$'ini Ben'e verdi. Lan'ın şimdi kaç çıkartması var?
 2. Kim madenî paralarının $\frac{1}{4}$'ini bir kitaba, kalanın $\frac{1}{3}$'ini bir kaleme harcadı. Geriye 18 madenî parası kaldı. Başlangıçta kaç madenî parası vardı?
-3. 2. soruda Kim madenî paralarının kaçta kaçını kaleme harcadı?
+3. 2\. soruda Kim madenî paralarının kaçta kaçını kaleme harcadı?
 :::

@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:mart-optional-stopping
 1. Durdurulmuş yürüyüş sınırlıdır, bu yüzden $0 = b \, \mathbb{P}(S_\tau = b) - a \, \mathbb{P}(S_\tau = -a)$ olur ve $\mathbb{P}(S_\tau = b) = \frac{a}{a + b}$ bulunur. @prop:mart-gambler-ruin önermesindeki gibi $\mathbb{E}[\tau] = \mathbb{E}[S_\tau^2] = \frac{a b^2 + b a^2}{a + b} = ab$ olur.
 2. HTTH için örtüşmeler $1$ ve $4$'tür, bu yüzden ortalama $2 + 16 = 18$'dir. HHTT için yalnızca $4$ örtüşmesi vardır, bu yüzden ortalama $16$'dır.
-3. 1. madde geçerli değildir, çünkü $\tau$ sınırlı değildir. (a) koşulu sağlanmaz: $\mathbb{E}[\tau] = 2$ olsa da $2^{k-1}$ artımları sınırlı değildir. (b) koşulu da sağlanmaz, çünkü $\{\tau > n\}$ üzerinde $X_{\tau \wedge n} = 1 - 2^n$ olur.
+3. 1\. madde geçerli değildir, çünkü $\tau$ sınırlı değildir. (a) koşulu sağlanmaz: $\mathbb{E}[\tau] = 2$ olsa da $2^{k-1}$ artımları sınırlı değildir. (b) koşulu da sağlanmaz, çünkü $\{\tau > n\}$ üzerinde $X_{\tau \wedge n} = 1 - 2^n$ olur.
 :::
 
 ::: answer chk:mart-wald

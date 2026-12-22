@@ -17,7 +17,7 @@ Aynı evrenden alınan farklı örneklemlerin aritmetik ortalama ya da ortanca g
 Örneklem değişkenliğini görmek için, bilinen bir evrenden birçok rastgele örneklem alabiliriz. @fig:smp-means, aritmetik ortalaması 70 dakika olan 7. sınıfın 60 öğrencisini kullanıyor. Bir bilgisayar 4 öğrencilik 30 rastgele örneklem ve 16 öğrencilik 30 rastgele örneklem aldı ve her örneklemin aritmetik ortalamasını buldu.
 
 ::: figure fig:smp-means {fig=s13-smp-means width=1}
-7. sınıfın 60 öğrencisinden alınan, 4 öğrencilik 30 rastgele örneklemin (üstte) ve 16 öğrencilik 30 rastgele örneklemin (altta) aritmetik ortalamaları. Her biri en yakın 5 dakikaya yuvarlanmıştır. Kesikli çizgi, 60 öğrencinin tamamının aritmetik ortalamasıdır: 70 dakika.
+7\. sınıfın 60 öğrencisinden alınan, 4 öğrencilik 30 rastgele örneklemin (üstte) ve 16 öğrencilik 30 rastgele örneklemin (altta) aritmetik ortalamaları. Her biri en yakın 5 dakikaya yuvarlanmıştır. Kesikli çizgi, 60 öğrencinin tamamının aritmetik ortalamasıdır: 70 dakika.
 :::
 
 Resim iki olguyu gösteriyor. Birincisi, örneklemlerin aritmetik ortalamaları 70'in iki yanında yer alır ve bir tarafa yatkınlık yoktur: rastgele örneklemler yanlı değildir. İkincisi, büyük örneklemlerin aritmetik ortalamaları birbirine çok daha yakındır. 4 kişilik örneklemlerin aritmetik ortalamaları 30 ile 145 dakika arasına, 16 kişilik örneklemlerin aritmetik ortalamaları ise yalnızca 50 ile 85 dakika arasına yayılır. Daha büyük bir rastgele örneklem genellikle gerçeğe daha yakın bir tahmin verir.

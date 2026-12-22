@@ -110,7 +110,7 @@ $A$, $n \times n$ bir matris, $y \ne 0$ bir vektör ve $\lambda$ bir sayı olsun
 
 1. $\min \{ \lVert \Delta A \rVert_2 : (A + \Delta A) y = \lambda y \} = \lVert r \rVert_2 / \lVert y \rVert_2$ olduğunu gösterin ve bu değere ulaşan rankı bir olan bir $\Delta A$ bulun.
 2. Sabit bir $y$ için bu geri hatayı en küçük yapan $\lambda$ değerinin Rayleigh bölümü $y^* A y / y^* y$ olduğunu gösterin.
-3. 1. maddeyi, $f = 0$ ve $\lVert E \rVert_2 = 1$ ile $(A - \lambda I) y = 0$ sistemi için @thm:bks-rigal-gaches ile ilişkilendirin.
+3. 1\. maddeyi, $f = 0$ ve $\lVert E \rVert_2 = 1$ ile $(A - \lambda I) y = 0$ sistemi için @thm:bks-rigal-gaches ile ilişkilendirin.
 :::
 
 ::: exercise exr:bks-blocked-dot {level=3}

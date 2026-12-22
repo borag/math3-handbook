@@ -24,7 +24,7 @@ $$ \dfrac{\dfrac{\dfrac{\dfrac{}{\Gamma \vdash y : o \to o}\ \mathrm{var} \quad 
 ::: answer chk:stlc-inference
 1. $x$ için $t_1$, $y$ için $t_2$, $y x$ için $t_3$ alınırsa $\tau = t_1 \to t_2 \to t_3$ ve $E = \{ t_2 = t_1 \to t_3 \}$ olur. 5. adım $t_2$ yerine $t_1 \to t_3$ koyar. Esas tip $t_1 \to (t_1 \to t_3) \to t_3$ olur, yeniden adlandırılınca $\alpha \to (\alpha \to \beta) \to \beta$.
 2. Evet: $\alpha$ ve $\beta$ yerine $o$ koyun. Hayır: $\alpha \to \beta \to \alpha$, $\alpha \to (\beta \to \alpha)$ demektir. Bunu $(o \to o) \to (o \to o)$ ile eşleştirmek için $\alpha = o \to o$ ve $\alpha = o$ gerekir. Hayır: bir tipin örneğinde atomların bulunuş sayısı en az tipinkine eşittir. $\alpha \to \alpha$'da iki tane var, ötekinde üç.
-3. 5. adım, bulunma kontrolünde. Denklemler $t_1 = t_2 \to t_3$, $t_2 = t_1 \to t_4$ ve $t_3 = t_4 \to t_5$'tir. Birincisi $t_1$ yerine $t_2 \to t_3$ koyar. İkincisi $t_2 = (t_2 \to t_3) \to t_4$ olur ve $t_2$ iki yanda da bulunur.
+3. 5\. adım, bulunma kontrolünde. Denklemler $t_1 = t_2 \to t_3$, $t_2 = t_1 \to t_4$ ve $t_3 = t_4 \to t_5$'tir. Birincisi $t_1$ yerine $t_2 \to t_3$ koyar. İkincisi $t_2 = (t_2 \to t_3) \to t_4$ olur ve $t_2$ iki yanda da bulunur.
 :::
 
 ::: answer chk:stlc-weak

@@ -45,7 +45,7 @@ Mai, iki zar için $P(\text{7 toplamı}) = \tfrac{36}{6}$ buluyor. Bu 6 eder ve 
 Olasılık ne kadar büyükse olay o kadar olasıdır. İki olasılığı karşılaştırmak için, S5'teki gibi iki kesri karşılaştırın: kesirleri ortak paydayla ya da ondalık gösterimle yazın.
 
 ::: example ex:prb-two-bags (Kırmızı için hangi torba daha iyi?)
-1. torbada 8 pul arasında 3 kırmızı pul var. 2. torbada 12 pul arasında 5 kırmızı pul var. Mai kırmızı istiyor. Hangi torbayı seçmeli?
+1\. torbada 8 pul arasında 3 kırmızı pul var. 2. torbada 12 pul arasında 5 kırmızı pul var. Mai kırmızı istiyor. Hangi torbayı seçmeli?
 
 Adım 1. İki olasılığı bulun: $P_1 = \tfrac{3}{8}$ ve $P_2 = \tfrac{5}{12}$.
 
@@ -57,12 +57,12 @@ Adım 4. Ondalık gösterimle kontrol edin: $3 \div 8 = 0.375$ ve $5 \div 12 \ap
 :::
 
 ::: pitfall pit:prb-more-counters (Daha çok kırmızı pul, yani daha olası mı?)
-1. torbada 10 pul arasında 4 kırmızı pul, 2. torbada 6 pul arasında 3 kırmızı pul var. Leo, daha çok kırmızı pul olduğu için 1. torbayı seçiyor. Ama $P_1 = \tfrac{4}{10} = 0.4$ ve $P_2 = \tfrac{3}{6} = 0.5$, bu yüzden 2. torbadan kırmızı çekmek daha olasıdır. Olasılık hem parçaya hem bütüne bağlıdır. Sayıları değil, kesirleri karşılaştırın.
+1\. torbada 10 pul arasında 4 kırmızı pul, 2. torbada 6 pul arasında 3 kırmızı pul var. Leo, daha çok kırmızı pul olduğu için 1. torbayı seçiyor. Ama $P_1 = \tfrac{4}{10} = 0.4$ ve $P_2 = \tfrac{3}{6} = 0.5$, bu yüzden 2. torbadan kırmızı çekmek daha olasıdır. Olasılık hem parçaya hem bütüne bağlıdır. Sayıları değil, kesirleri karşılaştırın.
 :::
 
 ::: check chk:prb-scale
 1. Bir torbada 5 mavi pul var ve başka hiçbir şey yok. $P(\text{mavi})$ ve $P(\text{kırmızı})$ değerlerini bulun. Hangi olay kesindir, hangisi imkânsızdır?
 2. Bir zar atışının şu olaylarını en az olasıdan başlayarak sıraya koyun: “1 ya da 2 gelmesi”, “1'den büyük bir sayı gelmesi”, “6 gelmesi”.
 3. Mai $-\tfrac{1}{4}$ olasılığı buluyor. Ona ne söylersiniz?
-4. 1. çarkın 5 eşit parçası var ve 2'si kırmızı, 2. çarkın 7 eşit parçası var ve 3'ü kırmızı. Hangi çark kırmızıyı daha büyük olasılıkla verir?
+4. 1\. çarkın 5 eşit parçası var ve 2'si kırmızı, 2. çarkın 7 eşit parçası var ve 3'ü kırmızı. Hangi çark kırmızıyı daha büyük olasılıkla verir?
 :::

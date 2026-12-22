@@ -89,5 +89,5 @@ Bir tepeyi ya da çukuru iki kökün tam ortasına koymak cazip gelir. $x^3 - 3x
 ::: check chk:pgr-sketch
 1. $x^3 - x^2 - 4x + 4$ polinomunun grafiğini kabaca çizin. Önce çarpanlarına ayırın.
 2. $x^2 (x - 3)$ polinomunun grafiğini kabaca çizin ve $(2, -4)$ noktasının, $x > 0$ için grafiğin en alçak noktası olduğunu gösterin. İpucu: $x^2 (x - 3) + 4$ polinomunu çarpanlarına ayırın.
-3. 4. dereceden bir polinomun grafiğinin neden $x$ eksenini tam üç noktada kesip, eksene değdiği bir dördüncü kökü de olamayacağını açıklayın.
+3. 4\. dereceden bir polinomun grafiğinin neden $x$ eksenini tam üç noktada kesip, eksene değdiği bir dördüncü kökü de olamayacağını açıklayın.
 :::

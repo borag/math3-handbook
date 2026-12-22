@@ -34,7 +34,7 @@ $$
 \begin{aligned} \frac{x - 1}{2} - \frac{x - 3}{3} &= 2 - \frac{x}{6} && \text{denklem} \\ 3(x - 1) - 2(x - 3) &= 12 - x && \text{1. adım: her terimi şununla çarpın: } 6 \\ 3x - 3 - 2x + 6 &= 12 - x && \text{2. adım: açın, } -2 \cdot (-3) = 6 \\ x + 3 &= 12 - x && \text{3. adım: benzer terimleri toplayın} \\ 2x &= 9 && \text{4. adım: ekleyin: } x \text{, çıkarın: } 3 \\ x &= \tfrac{9}{2} && \text{5. adım: şuna bölün: } 2 \end{aligned}
 $$
 
-6. adım, kontrol. $x = \frac{9}{2}$ için sol taraf $\frac{7/2}{2} - \frac{3/2}{3} = \frac{7}{4} - \frac{1}{2} = \frac{5}{4}$ olur. Sağ taraf $2 - \frac{9}{12} = 2 - \frac{3}{4} = \frac{5}{4}$ olur. İki taraf da aynı değeri verdiği için çözüm $x = \frac{9}{2}$ olur.
+6\. adım, kontrol. $x = \frac{9}{2}$ için sol taraf $\frac{7/2}{2} - \frac{3/2}{3} = \frac{7}{4} - \frac{1}{2} = \frac{5}{4}$ olur. Sağ taraf $2 - \frac{9}{12} = 2 - \frac{3}{4} = \frac{5}{4}$ olur. İki taraf da aynı değeri verdiği için çözüm $x = \frac{9}{2}$ olur.
 
 Her satırın sağ tarafını kapatın ve adımları kâğıt üzerinde yeniden yapın. 1. adımda, sağdaki 2'nin de çarpıldığını ve payların parantez içinde kaldığını görün.
 :::

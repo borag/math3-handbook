@@ -106,7 +106,7 @@ Schönemann ölçütü Eisenstein'dan dört yıl önce, asal kuvvetleri modülü
 
 1. $f \in \mathbb{Z}[x]$, $n$ dereceli monik olsun ve $f = (x - a)^n + pF$ olsun; burada $\deg F < n$ ve $p \nmid F(a)$. $f(x + a)$ polinomunun $p$ asalında bir Eisenstein polinomu olduğunu gösterin. Tersine, her monik Eisenstein polinomunun $a = 0$ ile bu biçimde olduğunu gösterin.
 2. Schönemann'ın genel biçimini ispatlayın. $f \in \mathbb{Z}[x]$ monik olsun ve $\varphi \in \mathbb{Z}[x]$ monik olsun; $\overline{\varphi}$, $p$ modülünde indirgenemez olsun. $f = \varphi^n + pF$ olsun ve $\overline{\varphi}$, $\overline{F}$'yi bölmesin. O zaman $f$, $\mathbb{Q}$ üzerinde indirgenemezdir. Bir çarpanı $g = \varphi^s + pG$ biçiminde yazın.
-3. 2. maddeyi $p = 3$ ile $f = (x^2 + 1)^2 + 3x$ polinomuna uygulayın.
+3. 2\. maddeyi $p = 3$ ile $f = (x^2 + 1)^2 + 3x$ polinomuna uygulayın.
 :::
 
 ::: exercise exr:irrt-lemniscate {level=4 source=eisenstein1850}

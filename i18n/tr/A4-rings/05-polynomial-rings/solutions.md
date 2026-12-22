@@ -94,7 +94,7 @@ $3x^3 - x^2 + 3x - 1$ için adaylar $\pm 1, \pm \tfrac13$'tür ve tek kök $\tfr
 
 ::: solution exr:pring-x4-plus-1
 1. Polinom monik olduğundan rasyonel kök $\pm 1$ olur ve $(\pm 1)^4 + 1 = 2$.
-2. 1. madde gereğince derecesi $1$ ya da $3$ olan çarpan yoktur. $\mathbb{Q}[x]$ içinde $x^4 + 1 = GH$ ve iki çarpanın derecesi $2$ olsaydı, @prop:pring-irreducible-over-fraction-field önermesinin 1. maddesi $\mathbb{Z}[x]$ içinde $\deg g = \deg h = 2$ olan $x^4 + 1 = gh$ verirdi. Baş katsayıların çarpımı $1$'dir, bu yüzden ikisi de $1$ ya da ikisi de $-1$'dir. İkinci durumda $g$ ve $h$ yerine $-g$ ve $-h$ alın.
+2. 1\. madde gereğince derecesi $1$ ya da $3$ olan çarpan yoktur. $\mathbb{Q}[x]$ içinde $x^4 + 1 = GH$ ve iki çarpanın derecesi $2$ olsaydı, @prop:pring-irreducible-over-fraction-field önermesinin 1. maddesi $\mathbb{Z}[x]$ içinde $\deg g = \deg h = 2$ olan $x^4 + 1 = gh$ verirdi. Baş katsayıların çarpımı $1$'dir, bu yüzden ikisi de $1$ ya da ikisi de $-1$'dir. İkinci durumda $g$ ve $h$ yerine $-g$ ve $-h$ alın.
 3. O zaman $bd = 1$, $a + c = 0$, $b + d + ac = 0$ ve $ad + bc = 0$. Böylece $b = d = \pm 1$, $c = -a$ ve $a^2 = b + d = \pm 2$. Hiçbir tam sayının karesi $2$ ya da $-2$ değildir. Bu yüzden $x^4 + 1$, $\mathbb{Q}[x]$ içinde indirgenemezdir ve ilkel olduğundan $\mathbb{Z}[x]$ içinde de indirgenemezdir.
 :::
 

@@ -151,7 +151,7 @@ ve iki sınır da $n \to \infty$ iken $\log 2 / \log 3$'e yakınsar.
 
 ::: solution exr:cpt-cantor-sum
 1. $d_k \in \{0, 1, 2\}$ olmak üzere $z = \sum_k d_k 3^{-k}$ yazın. $d_k = (a_k + b_k)/2$ olacak biçimde $a_k, b_k \in \{0, 2\}$ seçin: çiftler $0$ için $(0, 0)$, $1$ için $(0, 2)$, $2$ için $(2, 2)$'dir. $x = \sum_k a_k 3^{-k}$ ve $y = \sum_k b_k 3^{-k}$ alın. O zaman @prop:cpt-cantor-digits gereğince $x, y \in C$ ve $(x + y)/2 = z$.
-2. 1. madde gereğince $z \in [0, 1]$ olan her $2z$ sayısı bir $x + y$ toplamıdır, bu yüzden $[0, 2] \subseteq C + C$. $C \subseteq [0, 1]$ olduğundan $C + C \subseteq [0, 2]$ de doğrudur.
+2. 1\. madde gereğince $z \in [0, 1]$ olan her $2z$ sayısı bir $x + y$ toplamıdır, bu yüzden $[0, 2] \subseteq C + C$. $C \subseteq [0, 1]$ olduğundan $C + C \subseteq [0, 2]$ de doğrudur.
 3. $x, y \in C$ için $x - y = x + (1 - y) - 1$ ve @chk:cpt-cantor-set gereğince $1 - y \in C$. Bu yüzden $C - C = (C + C) - 1 = [-1, 1]$.
 :::
 

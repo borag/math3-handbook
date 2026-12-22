@@ -60,7 +60,7 @@ $\mathbb{F}_p$ sonlu cismi üzerinde aynı yöntem en çok $p$ düğüm için i�
 7. $f$'yi döndürün
 :::
 
-3. adım $\prod_{j \neq i}(x - a_j)$ çarpımını tek bir bölmeyle değiştirir, 5. adım ise onu $a_i$ noktasındaki değeri $1$ olacak biçimde ölçekler. `crt` paketi, $\mathbb{F}_p$ üzerindeki polinomlar için Bölüm 2'deki `fpoly` paketini kullanır:
+3\. adım $\prod_{j \neq i}(x - a_j)$ çarpımını tek bir bölmeyle değiştirir, 5. adım ise onu $a_i$ noktasındaki değeri $1$ olacak biçimde ölçekler. `crt` paketi, $\mathbb{F}_p$ üzerindeki polinomlar için Bölüm 2'deki `fpoly` paketini kullanır:
 
 ```go file=examples/A4/crt/crt.go region=polynomials
 m := fpoly.New(p, 1) // m = (x - a_0)(x - a_1) ... (x - a_n)

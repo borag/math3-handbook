@@ -55,6 +55,6 @@ Leo geri koymadan çekerken her birinci dalın ardından aynı üç dalı, R, B 
 ::: check chk:tre-tree
 1. İki çocuklu bir aile için, kız K ya da erkek E olmak üzere bir ağaç çizin. Bir kız ve bir erkek çocuk olma olasılığını bulun.
 2. Bir torbada A, B, C ve D harfleri var. Geri koymadan iki harf çekiliyor. Ağacın kaç yolu vardır?
-3. 2. soruda, A'nın çekilme olasılığını bulun.
+3. 2\. soruda, A'nın çekilme olasılığını bulun.
 4. Bir torbada 1 kırmızı ve 3 beyaz pul var. İki beyaz pul çekme olasılığını geri koyarak ve geri koymadan bulun.
 :::

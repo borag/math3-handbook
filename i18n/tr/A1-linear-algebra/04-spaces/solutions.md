@@ -135,19 +135,19 @@ $E_{ij}$, $(i, j)$ yerinde 1 ve başka her yerde 0 olan matris olsun.
 :::
 
 ::: hint exr:union-of-two
-1. kısım için iki alt uzaydan hiçbirinin ötekini içermediğini varsayın ve $U$'da olup $W$'de olmayan bir $\mathbf{u}$, $W$'de olup $U$'da olmayan bir $\mathbf{w}$ alın. $\mathbf{u} + \mathbf{w}$ nerede olabilir? $U$'da olsaydı, $\mathbf{w} = (\mathbf{u} + \mathbf{w}) - \mathbf{u}$ de $U$'da olurdu. 2. kısım için $V$'nin kendisi bir alt uzaydır, bu yüzden 1. kısım uygulanır. 3. kısım için @prop:sum-intersection önermesini kullanın. Lean kütüphanesi 1. ve 2. kısmı `Math3.A1.union_isSubspace_iff` ve `Math3.A1.union_ne_univ` olarak ispatlar.
+1\. kısım için iki alt uzaydan hiçbirinin ötekini içermediğini varsayın ve $U$'da olup $W$'de olmayan bir $\mathbf{u}$, $W$'de olup $U$'da olmayan bir $\mathbf{w}$ alın. $\mathbf{u} + \mathbf{w}$ nerede olabilir? $U$'da olsaydı, $\mathbf{w} = (\mathbf{u} + \mathbf{w}) - \mathbf{u}$ de $U$'da olurdu. 2. kısım için $V$'nin kendisi bir alt uzaydır, bu yüzden 1. kısım uygulanır. 3. kısım için @prop:sum-intersection önermesini kullanın. Lean kütüphanesi 1. ve 2. kısmı `Math3.A1.union_isSubspace_iff` ve `Math3.A1.union_ne_univ` olarak ispatlar.
 :::
 
 ::: hint exr:hamming-distance
-1. kısım için $\mathbf{u} + \mathbf{v}$'nin bir yeri ancak ve ancak iki kelime orada farklıysa 1'dir. 2. kısım için ağırlığı 1 olan bir $\mathbf{e}_j$ kelimesinde $H\mathbf{e}_j$, $j$. sütuna eşittir ve bu sıfır değildir; ağırlığı 2 olan bir $\mathbf{e}_i + \mathbf{e}_j$ kelimesi iki farklı sütunun toplamını verir. 3. kısım için iki kod kelimesinin toplamı bir kod kelimesidir, çünkü kod bir alt uzaydır. 0, 3, 4 ve 7 ağırlıklı kod kelimelerinin sayıları sırasıyla 1, 7, 7 ve 1'dir.
+1\. kısım için $\mathbf{u} + \mathbf{v}$'nin bir yeri ancak ve ancak iki kelime orada farklıysa 1'dir. 2. kısım için ağırlığı 1 olan bir $\mathbf{e}_j$ kelimesinde $H\mathbf{e}_j$, $j$. sütuna eşittir ve bu sıfır değildir; ağırlığı 2 olan bir $\mathbf{e}_i + \mathbf{e}_j$ kelimesi iki farklı sütunun toplamını verir. 3. kısım için iki kod kelimesinin toplamı bir kod kelimesidir, çünkü kod bir alt uzaydır. 0, 3, 4 ve 7 ağırlıklı kod kelimelerinin sayıları sırasıyla 1, 7, 7 ve 1'dir.
 :::
 
 ::: hint exr:same-null-space
-1. kısım için $EA\mathbf{x} = \mathbf{0}$ eşitliğini $E^{-1}$ ile çarpın ve Bölüm 3'ten, elemanter matrislerin bir $E$ çarpımı için $\operatorname{rref}(A) = EA$ olduğunu hatırlayın. 2. kısım için $AB\mathbf{x} = A(B\mathbf{x})$. 3. kısım için 2. kısmı $(AB)B^{-1}$ çarpımına uygulayın ve $A = I$ ile $B = 0$'ı deneyin. 4. kısım için $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ eşitliği $\lVert A\mathbf{x} \rVert^2 = 0$ verir.
+1\. kısım için $EA\mathbf{x} = \mathbf{0}$ eşitliğini $E^{-1}$ ile çarpın ve Bölüm 3'ten, elemanter matrislerin bir $E$ çarpımı için $\operatorname{rref}(A) = EA$ olduğunu hatırlayın. 2. kısım için $AB\mathbf{x} = A(B\mathbf{x})$. 3. kısım için 2. kısmı $(AB)B^{-1}$ çarpımına uygulayın ve $A = I$ ile $B = 0$'ı deneyin. 4. kısım için $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ eşitliği $\lVert A\mathbf{x} \rVert^2 = 0$ verir.
 :::
 
 ::: hint exr:subspaces-of-plane
-1. kısım için @thm:subspace-test teoreminin 3. koşulunu kullanın. 2. kısım için sütunları $\mathbf{v}$ ve $\mathbf{w}$ olan matris tersinirdir, bu yüzden her $\mathbf{b}$, $\mathbf{v}$ ve $\mathbf{w}$'nin bir bileşimidir ve bu bileşim $S$'dedir.
+1\. kısım için @thm:subspace-test teoreminin 3. koşulunu kullanın. 2. kısım için sütunları $\mathbf{v}$ ve $\mathbf{w}$ olan matris tersinirdir, bu yüzden her $\mathbf{b}$, $\mathbf{v}$ ve $\mathbf{w}$'nin bir bileşimidir ve bu bileşim $S$'dedir.
 :::
 
 ::: hint exr:finite-union
@@ -155,5 +155,5 @@ $k$ üzerinde tümevarım kullanın. $k + 1$ tane $\mathbf{w} + t\mathbf{u}$ vek
 :::
 
 ::: hint exr:fibonacci-space
-2. kısım için sayılar $r^2 = r + 1$ denkleminin kökleri olan $\varphi$ ve $\psi$'dir ve ağırlıklar $F_0 = 0$ ve $F_1 = 1$'den gelir. 3. kısım için bir `float64` yaklaşık 16 anlamlı basamak tutar. Hesaplanan $\varphi^k / \sqrt5$ değerinin bağıl hatası $10^{-16}$ civarında kalır, bu yüzden mutlak hatası $F_k$ ile birlikte büyür ve $F_k$ yaklaşık 15 basamaklı olduğunda $\tfrac12$'yi aşar. Olağan kütüphane kuvvetiyle yuvarlanmış formül ilk kez $k = 71$'de yanılır: orada $F_{71} = 308061521170129$ ve formül bir fazlasını verir. 4. kısım için $\lvert \psi \rvert < 1$, bu yüzden $\psi^k$, 0'a yaklaşır.
+2\. kısım için sayılar $r^2 = r + 1$ denkleminin kökleri olan $\varphi$ ve $\psi$'dir ve ağırlıklar $F_0 = 0$ ve $F_1 = 1$'den gelir. 3. kısım için bir `float64` yaklaşık 16 anlamlı basamak tutar. Hesaplanan $\varphi^k / \sqrt5$ değerinin bağıl hatası $10^{-16}$ civarında kalır, bu yüzden mutlak hatası $F_k$ ile birlikte büyür ve $F_k$ yaklaşık 15 basamaklı olduğunda $\tfrac12$'yi aşar. Olağan kütüphane kuvvetiyle yuvarlanmış formül ilk kez $k = 71$'de yanılır: orada $F_{71} = 308061521170129$ ve formül bir fazlasını verir. 4. kısım için $\lvert \psi \rvert < 1$, bu yüzden $\psi^k$, 0'a yaklaşır.
 :::

@@ -160,7 +160,7 @@ $i \neq j$ için $H_i \cap H_j$, $H_i \cap \prod_{l \neq i} H_l = \{e\}$ içinde
 1. $s_Q$ ve $t_Q$ aynı yan kümede yer aldığı için $s_Q t_Q^{-1}$, $N$ içindedir. $N$ değişmeli olduğundan $\prod_Q s_Q t_Q^{-1} \cdot \prod_Q t_Q u_Q^{-1} = \prod_Q s_Q u_Q^{-1}$. $N$ normal olduğu için $nS$ kümesinin $n s_Q$ elemanı $n s_Q N = Q$ yan kümesindedir, bu yüzden $d(nS, S) = \prod_Q n = n^k$.
 2. $gQ$ yan kümesi $g s_Q$ elemanını içerir, bu yüzden $gS$ bir transversaldir. O zaman $d(gS, gT) = \prod_Q g s_Q t_Q^{-1} g^{-1} = g \, d(S, T) \, g^{-1}$, çünkü $g$ ile eşleme $N$ grubunun bir otomorfizmasıdır. 1. madde uyarınca bağıntı bir denklik bağıntısıdır ve $g$, denk transversalleri denk transversallere götürür.
 3. $n \mapsto n^k$ dönüşümü, değişmeli $N$ grubunun bir homomorfizmasıdır. $n^k = e$ ise $n$ elemanının mertebesi $\gcd(k, m) = 1$ sayısını böler. Demek ki $N$ üzerinde birebir örtendir. $S$ ve $T$ transversalleri için $d(nS, T) = n^k d(S, T)$ ve bu, tek bir $n$ için $e$ olur. Demek ki tek bir $n$, $S$ sınıfını $T$ sınıfına götürür.
-4. 3. madde uyarınca $|N| = m$ sınıf vardır ve $G$ bunlar üzerinde geçişli etki eder. Bir sınıfın sabitleyeni $H$'nin mertebesi, yörünge-sabitleyen teoremi uyarınca $|G|/m = k$'dır ve $N$ serbest etki ettiği için $H \cap N = \{e\}$. Demek ki $|HN| = km = |G|$ ve $H$, $N$'nin bir tümleyenidir.
+4. 3\. madde uyarınca $|N| = m$ sınıf vardır ve $G$ bunlar üzerinde geçişli etki eder. Bir sınıfın sabitleyeni $H$'nin mertebesi, yörünge-sabitleyen teoremi uyarınca $|G|/m = k$'dır ve $N$ serbest etki ettiği için $H \cap N = \{e\}$. Demek ki $|HN| = km = |G|$ ve $H$, $N$'nin bir tümleyenidir.
 :::
 
 ::: solution exr:sdp-order-twelve

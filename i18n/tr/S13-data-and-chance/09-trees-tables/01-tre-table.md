@@ -45,7 +45,7 @@ Her zarı ters çevirin. Standart bir zarda karşılıklı yüzlerin toplamı 7'
 Yani 2 ile 12'nin olasılığı aynıdır, $\tfrac{1}{36}$. 5 ile 9'un olasılığı da aynıdır, $\tfrac{4}{36}$.
 
 ::: example ex:tre-spinners (İki çarkın çarpımı)
-1. çarkın 1, 2 ve 3 sayılarının yazılı olduğu üç eşit parçası var. 2. çarkın 1, 2, 3 ve 4 sayılarının yazılı olduğu dört eşit parçası var. Mai iki çarkı da çeviriyor ve iki sayıyı çarpıyor. Çarpımın çift olma olasılığını bulun.
+1\. çarkın 1, 2 ve 3 sayılarının yazılı olduğu üç eşit parçası var. 2. çarkın 1, 2, 3 ve 4 sayılarının yazılı olduğu dört eşit parçası var. Mai iki çarkı da çeviriyor ve iki sayıyı çarpıyor. Çarpımın çift olma olasılığını bulun.
 
 Adım 1. 3 satırlı ve 4 sütunlu tabloyu çizin. Tabloda 12 eş olasılıklı hücre vardır.
 

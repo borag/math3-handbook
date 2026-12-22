@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:pnd-why
 1. $2^{30}$ satır, $10^9$'dan fazla. Gerekçe: tümel evetleme doğruysa parçalarının her biri doğrudur ve $p_1$ bunlardan biridir.
 2. Yalnızca $p \to q$. Diğer ikisi, üst dilde, formüller hakkında iddialardır.
-3. 3. özellik sağlanmaz: sistem hiçbir varsayım olmadan $\bot$'yi ispatlar ve $\bot$, $\emptyset$'nin bir sonucu değildir. 1, 2 ve 4. özellikler sağlanabilir, örneğin “hiçbir öncül olmadan herhangi bir formülü çıkar” tek kuralına sahip bir sistem için.
+3. 3\. özellik sağlanmaz: sistem hiçbir varsayım olmadan $\bot$'yi ispatlar ve $\bot$, $\emptyset$'nin bir sonucu değildir. 1, 2 ve 4. özellikler sağlanabilir, örneğin “hiçbir öncül olmadan herhangi bir formülü çıkar” tek kuralına sahip bir sistem için.
 :::
 
 ::: answer chk:pnd-trees
@@ -115,7 +115,7 @@ biçimindedir ve $q \wedge r$'nin altında ${\to}\mathrm{I}^2$ ve ${\to}\mathrm{
 
 ::: solution exr:pnd-labels
 1. Sonuç $D'$ olsun. $D$ üzerinde tümevarımla, bütün ikililer için aynı anda, $D'$'nün $D$'nin sonucuna sahip bir türetim olduğunu ve açık varsayımlarının $D$'ninkilerden $(\varphi, n)$ yerine $(\varphi, 0)$ konularak elde edildiğini ispatlarız. Tek düğümlü bir ağaç için iddia 1. adımla doğrudur. $D$ bir $R$ kuralı ve $D_i$ öncülleriyle bitsin. $R$, $i$. öncülde $\varphi$'yi $n$ etiketiyle kapatıyorsa, $D_i$ içindeki $(\varphi, n)$ yaprakları $D$ içinde açık değildir ve $D_i$ aynı kalır. Her diğer öncülde, $D$ içinde açık olan $(\varphi, n)$ yaprakları $D_i$ içinde de açıktır ve tümevarım hipotezi uygulanır. 2. adımın koşulu hâlâ sağlanır: hiçbir kural 0 etiketini taşımaz, bu yüzden yeni $(\varphi, 0)$ ikilileri hiçbir koşula takılmaz ve diğer ikililer değişmez.
-2. 1. maddenin ispatı, $D$ içinde hiçbir yerde bulunmayan herhangi bir yeni $m$ etiketi için $0$ yerine de çalışır. $L$, $D$'nin bütün etiketlerinden büyük etiketler olsun. $D$ üzerinde tümevarımla, $D$'yi $L$'den alınan, hepsi farklı kural etiketleriyle yeniden etiketler ve açık yaprakları olduğu gibi bırakırız. $D_i$ öncüllü bir $R$ kuralında $L$'yi $L_0, L_1, \dots, L_k$ sonsuz ayrık kümelerine bölün ve her $D_i$'yi $L_i$'den alınan etiketlerle yeniden etiketleyin. Sonra $R$ için $L_0$'dan yeni etiketler seçin, ${\vee}\mathrm{E}$ için iki farklı etiket. $R$, $i$. öncülde $\psi$'yi $n$ etiketiyle kapatıyorsa, $D_i$'nin açık $(\psi, n)$ yapraklarının etiketini, o etiketle 1. madde gereğince, $R$'nin yeni etiketine değiştirin. Sonuç, aynı sonuca ve aynı açık varsayımlara sahip bir türetimdir.
+2. 1\. maddenin ispatı, $D$ içinde hiçbir yerde bulunmayan herhangi bir yeni $m$ etiketi için $0$ yerine de çalışır. $L$, $D$'nin bütün etiketlerinden büyük etiketler olsun. $D$ üzerinde tümevarımla, $D$'yi $L$'den alınan, hepsi farklı kural etiketleriyle yeniden etiketler ve açık yaprakları olduğu gibi bırakırız. $D_i$ öncüllü bir $R$ kuralında $L$'yi $L_0, L_1, \dots, L_k$ sonsuz ayrık kümelerine bölün ve her $D_i$'yi $L_i$'den alınan etiketlerle yeniden etiketleyin. Sonra $R$ için $L_0$'dan yeni etiketler seçin, ${\vee}\mathrm{E}$ için iki farklı etiket. $R$, $i$. öncülde $\psi$'yi $n$ etiketiyle kapatıyorsa, $D_i$'nin açık $(\psi, n)$ yapraklarının etiketini, o etiketle 1. madde gereğince, $R$'nin yeni etiketine değiştirin. Sonuç, aynı sonuca ve aynı açık varsayımlara sahip bir türetimdir.
 3. $R$, $n$ etiketli kural olsun ve bir $(\varphi, n)$ yaprağı, $R$'nin $n$ için adlandırdığı öncülde yer alsın. Başka hiçbir kural $n$ etiketini taşımaz, bu yüzden yaprakla $R$ arasındaki hiçbir kural ikiliyi kaldırmaz ve $R$ kaldırır. Tersine, $(\varphi, n)$ ikilisini yalnızca $n$ etiketli bir kural ve yalnızca adlandırdığı öncülde kaldırır, bu yüzden bu kural $R$ olmalıdır.
 :::
 
@@ -139,7 +139,7 @@ biçimindedir ve $q \wedge r$'nin altında ${\to}\mathrm{I}^2$ ve ${\to}\mathrm{
 :::
 
 ::: solution exr:pnd-deduce-bound
-1. 2. ve 3. durumlar, verilen türetimin her satırı için üç satır ekler. 1. durum ilk seferde beş satır ekler, sonra hiç eklemez, çünkü $\varphi \to \varphi$ satırına yeniden başvurulabilir. $c$ satır $\varphi$ varsayımıysa, $c \geq 1$ olduğunda sonuç $3(m - c) + 5 \leq 3m + 2$ satırdır, $c = 0$ olduğunda $3m$ satırdır. Sınıra, tek bir satır $\varphi$ varsayımı olduğunda ulaşılır.
+1. 2\. ve 3. durumlar, verilen türetimin her satırı için üç satır ekler. 1. durum ilk seferde beş satır ekler, sonra hiç eklemez, çünkü $\varphi \to \varphi$ satırına yeniden başvurulabilir. $c$ satır $\varphi$ varsayımıysa, $c \geq 1$ olduğunda sonuç $3(m - c) + 5 \leq 3m + 2$ satırdır, $c = 0$ olduğunda $3m$ satırdır. Sınıra, tek bir satır $\varphi$ varsayımı olduğunda ulaşılır.
 2. On yedi satır, $3 \cdot 5 + 2$. 1'den 5'e kadar satırlar @ex:pnd-hilbert-identity örneğindeki $p \to p$ türetimidir. 6'dan 8'e kadar satırlar $p \to q$, H1 örneği $(p \to q) \to (p \to (p \to q))$ ve $p \to (p \to q)$'dur. 9'dan 11'e kadar satırlar H2 örneği $(p \to (p \to q)) \to ((p \to p) \to (p \to q))$, $(p \to p) \to (p \to q)$ ve $p \to q$'dur. 12'den 14'e kadar satırlar $q \to r$, $(q \to r) \to (p \to (q \to r))$ ve $p \to (q \to r)$'dir. 15'ten 17'ye kadar satırlar $(p \to (q \to r)) \to ((p \to q) \to (p \to r))$, $(p \to q) \to (p \to r)$ ve $p \to r$'dir. `Deduce` programı aynı satırları verir.
 3. $m_j$, $j$ adım sonraki uzunluksa $m_j + 1 \leq 3 (m_{j-1} + 1)$ olur, bu yüzden $m_k \leq 3^k (m + 1) - 1$.
 :::
@@ -173,7 +173,7 @@ Her maddede hile aynıdır: değillenmiş hedeften $\neg \varphi$ türetin, sonr
 
 ::: solution exr:pnd-gentzen
 1. $\neg$ bir bağlaç olarak alındığında NJ'de: $[\neg \varphi]^1$ ve $[\varphi]^2$ içinden ${\neg}\mathrm{E}$ $\bot$ verir ve ${\to}\mathrm{I}^2$, ${\to}\mathrm{I}^1$ $\neg \varphi \to (\varphi \to \bot)$ verir. $[\varphi \to \bot]^1$ ve $[\varphi]^2$ içinden ${\to}\mathrm{E}$ $\bot$ verir, ${\neg}\mathrm{I}^2$ $\neg \varphi$ verir ve ${\to}\mathrm{I}^1$ $(\varphi \to \bot) \to \neg \varphi$ verir. Böylece $\neg \varphi$ ve $\varphi \to \bot$ birbirinin yerine geçebilir ve ${\neg}\mathrm{I}$ ile ${\neg}\mathrm{E}$, $\varphi \to \bot$ için ${\to}\mathrm{I}$ ve ${\to}\mathrm{E}$ olur. NJ'nin diğer kuralları, bu bölümün RAA'sız kurallarıdır.
-2. 1. madde gereğince NK, ancak ve ancak $\Gamma \cup \mathrm{EM} \vdash_{\mathrm{i}} \varphi$ ise $\varphi$'yi $\Gamma$'dan türetir. @exr:pnd-peirce-em alıştırmasının 3. maddesi gereğince bu da ancak ve ancak $\Gamma \vdash \varphi$ ise geçerlidir.
+2. 1\. madde gereğince NK, ancak ve ancak $\Gamma \cup \mathrm{EM} \vdash_{\mathrm{i}} \varphi$ ise $\varphi$'yi $\Gamma$'dan türetir. @exr:pnd-peirce-em alıştırmasının 3. maddesi gereğince bu da ancak ve ancak $\Gamma \vdash \varphi$ ise geçerlidir.
 3. $p \Rightarrow p$ aksiyomundan $\neg$ kuralı $\Rightarrow p, \neg p$ verir. $\neg p$ üzerinde $\vee$ kuralı $\Rightarrow p, p \vee \neg p$ verir ve $p$ üzerinde $\Rightarrow p \vee \neg p, p \vee \neg p$ verir. Daralma $\Rightarrow p \vee \neg p$ verir. $\neg$ adımı $p$'yi sağ tarafa taşır; $\vee$ kuralı onları birleştirene kadar orada $\neg p$'nin yanında kalmalıdır. Sağda en çok bir formül bulunan, yani Gentzen'in sezgici hesabı LJ'de, türetim ikinci adımında başarısız olur.
 :::
 

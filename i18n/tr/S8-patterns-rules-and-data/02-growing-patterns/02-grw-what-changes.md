@@ -25,7 +25,7 @@ Büyüyen bir örüntüde $s$ öğelik, aynı kalan bir parça ve büyüyen $g$ 
 :::
 
 ::: proof (Neden işe yarar)
-10. adımda büyüyen $g$ parçanın her birinde 10 öğe var. Bu, $g \times 10$ öğe eder ve aynı kalan $s$ öğeyle birlikte $s + g \times 10$ olur. Bir adımdan sonrakine geçerken büyüyen her parça bir öğe daha alır. Büyüyen $g$ parça var, bu yüzden adım $g$ öğe fazla olur.
+10\. adımda büyüyen $g$ parçanın her birinde 10 öğe var. Bu, $g \times 10$ öğe eder ve aynı kalan $s$ öğeyle birlikte $s + g \times 10$ olur. Bir adımdan sonrakine geçerken büyüyen her parça bir öğe daha alır. Büyüyen $g$ parça var, bu yüzden adım $g$ öğe fazla olur.
 :::
 
 ::: example ex:grw-corner-ten (Kim'in 10 numaralı köşesi)

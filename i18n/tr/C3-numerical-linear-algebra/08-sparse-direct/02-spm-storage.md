@@ -73,5 +73,5 @@ Bir CSR matrisini elemanları tek tek ekleyerek oluşturmayın. Her ekleme sonra
 ::: check chk:spm-storage
 1. $\operatorname{diag}(1, 2, 3)$ köşegen matrisinin CSR dizilerini 0'dan başlayarak yazın.
 2. $10^{6}$ mertebeli bir matrisin her satırında 7 sıfırdan farklı eleman vardır. Her sayı ve her indis için 8 bayt alınırsa CSR biçimi kaç bayt tutar?
-3. 5. sütunun bütün elemanlarını bulmak için üç biçimden hangisini kullanırsınız? Yeni bir eleman eklemek için hangisini?
+3. 5\. sütunun bütün elemanlarını bulmak için üç biçimden hangisini kullanırsınız? Yeni bir eleman eklemek için hangisini?
 :::

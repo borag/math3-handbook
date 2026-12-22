@@ -64,7 +64,7 @@ D grubu 0.45, E grubu 0.75 buldu. Leo gruplardan birinin hata yaptığını dü�
 
 ::: check chk:frq-estimate
 1. Bir şişe kapağı 200 atışta 132 kez üstü yukarı geliyor. Üstü yukarı gelmesinin deneysel olasılığını bulun.
-2. 1. sorudaki cevabınızı kullanın. Kapak 50 atışta yaklaşık kaç kez üstü yukarı gelir?
+2. 1\. sorudaki cevabınızı kullanın. Kapak 50 atışta yaklaşık kaç kez üstü yukarı gelir?
 3. Üç grup aynı olay için 0.3, 0.42 ve 0.35 bağıl sıklıklarını buluyor. Birleştirilmiş bağıl sıklık 0.45 olabilir mi?
 4. Olasılığını bulmak için hangisi bir deney gerektirir: adil bir zarda 6, eğri bir madenî parada tura ya da 3 kırmızı ve 5 mavi pulun olduğu bir torbadan çekilen kırmızı pul?
 :::

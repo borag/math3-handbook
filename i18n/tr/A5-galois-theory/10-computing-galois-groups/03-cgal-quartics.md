@@ -62,7 +62,7 @@ Her $\sigma \in S_4$ üç eşleştirmeyi permüte eder ve bu, bir $S_4 \to S_3$ 
 $K[x]$'ta, $K$'da iki kökü olan bir kübiğin üçüncü kökü de $K$'dadır, çünkü köklerin toplamı $K$'dadır. Böylece üç durum her $R$'yi kapsar.
 :::
 
-3. durum için bir test daha gerekir. $C_4$'te $(1324)^2 = (12)(34)$ elemanı çifttir, mertebesi 4 olan öbür elemanlar ise tektir.
+3\. durum için bir test daha gerekir. $C_4$'te $(1324)^2 = (12)(34)$ elemanı çifttir, mertebesi 4 olan öbür elemanlar ise tektir.
 
 ::: proposition prop:cgal-c4-d4 (C4'ü D4'ten ayırmak)
 @thm:cgal-quartic içindeki 3. durumda $t \in K$, $R$'nin kökü olsun. O zaman $\Delta$, $K$'da bir kare değildir. Bir $u \in K$ elemanına, $u = 0$ ise ya da $u$ veya $u\Delta$, $K$'da bir kare ise iyi deyin. O zaman ancak ve ancak $t^2 - 4d$ ve $a^2 - 4(b - t)$ ikisi de iyi ise $G = C_4$ olur. Bu da ancak ve ancak $f$ polinomu $K(\sqrt\Delta)$ üzerinde çarpanlarına ayrılıyorsa olur.

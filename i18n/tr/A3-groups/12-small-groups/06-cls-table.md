@@ -81,7 +81,7 @@ Girdi: iki sonlu $S$ ve $T$ grubunun tabloları. Çıktı: bir $S \to T$ izomorf
 3. $f(e) = e$ alın. $S$ içinde $e$'den başlayarak gezin: $f(x)$ bilindiğinde her $i$ için $f(x g_i) = f(x) h_i$ alın. Bir elemana iki farklı görüntü verilirse ya da iki elemana aynı görüntü verilirse liste başarısız olur. Aksi durumda $f$ bir izomorfizmadır.
 :::
 
-3. adımdaki gezinti programın kalbidir. Her elemanı bir kez ziyaret eder ve Cayley çizgesinin her okunu bir kez kontrol eder.
+3\. adımdaki gezinti programın kalbidir. Her elemanı bir kez ziyaret eder ve Cayley çizgesinin her okunu bir kez kontrol eder.
 
 ```go file=examples/A3/smallgroups/smallgroups.go region=extend
 for len(queue) > 0 {

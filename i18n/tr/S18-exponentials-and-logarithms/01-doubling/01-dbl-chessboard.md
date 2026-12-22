@@ -12,7 +12,7 @@ Tahtanın karelerini 1'den 64'e kadar numaralandırın. 1. kare 1 tane, 2. kare 
 
 Bir kareden sonrakine geçen her adım sayıyı 2 ile çarpar. 1. kareden $n$. kareye kadar $n - 1$ adım vardır, bu yüzden $n$. kare şu kadar tane tutar:
 $$ 1 \cdot \underbrace{2 \cdot 2 \cdots 2}_{n - 1 \text{ çarpan}} = 2^{n-1} \text{ tane}. $$
-1. kare de bu kurala uyar, çünkü $2^0 = 1$ ([[zero-exponent]]). Son kare $2^{63}$ tane tutar. 2'nin kuvvetleri hızla büyür ve onları tahmin etmek için bir bilgi işe yarar: $2^{10} = 1024$, bu da $10^3$'e yakındır.
+1\. kare de bu kurala uyar, çünkü $2^0 = 1$ ([[zero-exponent]]). Son kare $2^{63}$ tane tutar. 2'nin kuvvetleri hızla büyür ve onları tahmin etmek için bir bilgi işe yarar: $2^{10} = 1024$, bu da $10^3$'e yakındır.
 
 ::: example ex:dbl-last-square
 $2^{63}$ sayısını ve son karedeki pirincin kütlesini tahmin edin. Bir pirinç tanesinin kütlesi yaklaşık 25 mg'dır.

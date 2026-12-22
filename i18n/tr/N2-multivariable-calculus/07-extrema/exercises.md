@@ -96,7 +96,7 @@ Bu alıştırma, Peano biçimi yerine kalanın Lagrange biçimini (@eq:hder-tayl
 2. $H$ pozitif tanımlı olsun ve $m$, @lem:ext-definite-bound içindeki gibi olsun. Her $\mathbf{h}$ ve her $\mathbf{c} \in B(\mathbf{a}, \delta)$ için $\mathbf{h}^{\mathsf T} H_f(\mathbf{c}) \mathbf{h} \ge \tfrac{m}{2} \lVert \mathbf{h} \rVert^2$ olacak şekilde bir $\delta > 0$ bulunduğunu gösterin.
 3. $\lVert \mathbf{h} \rVert < \delta$ için $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a}) \ge \tfrac{m}{4} \lVert \mathbf{h} \rVert^2$ olduğunu çıkarın.
 4. $H$ belirsiz olsun ve $\mathbf{u}^{\mathsf T} H \mathbf{u} > 0$ olsun. N1 testini kullanmadan, aynı yolla, yeterince küçük her $t \ne 0$ için $f(\mathbf{a} + t\mathbf{u}) > f(\mathbf{a})$ olduğunu gösterin.
-5. 2. madde, $B(\mathbf{a}, \delta)$ yuvarının tamamında Hesse matrisi hakkında ne söylüyor? $f$'nin bu yuvar üzerinde kesin dışbükey olduğu sonucuna varın.
+5. 2\. madde, $B(\mathbf{a}, \delta)$ yuvarının tamamında Hesse matrisi hakkında ne söylüyor? $f$'nin bu yuvar üzerinde kesin dışbükey olduğu sonucuna varın.
 :::
 
 ::: exercise exr:ext-least-squares-line {level=3}

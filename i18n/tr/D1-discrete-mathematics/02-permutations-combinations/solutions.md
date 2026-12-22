@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:sel-repetition
 1. 4 çeşit madenî para üzerinde bir 5-çoklu küme: $\binom{4 + 5 - 1}{5} = \binom{8}{3} = 56$ yol.
 2. @cor:sel-positive gereğince $\binom{6}{2} = 15$.
-3. 1. çeşit için yıldız yok, 2. çeşit için iki, 3. çeşit için dört, 4. çeşit için hiç: $\mid \star \star \mid \star \star \star \star \mid$.
+3. 1\. çeşit için yıldız yok, 2. çeşit için iki, 3. çeşit için dört, 4. çeşit için hiç: $\mid \star \star \mid \star \star \star \star \mid$.
 :::
 
 ::: answer chk:sel-multinomial

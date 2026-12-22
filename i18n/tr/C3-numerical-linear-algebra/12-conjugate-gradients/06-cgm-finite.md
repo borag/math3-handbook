@@ -13,7 +13,7 @@ reviewed_by: ""
 @fig:cgm-finite, 48. mertebeden köşegen bir matris üzerinde CG'yi çalıştırıyor. Matrisin özdeğerleri Strakoš özdeğerleridir: $\lambda_i = 0.1 + \tfrac{i - 1}{47} (100 - 0.1) \, 0.875^{48 - i}$. Bu özdeğerler 0.1 yakınında yığılır, 100 yakınında seyrekleşir. Kesin aritmetiği taklit eden, artıkların tam yeniden ortogonalleştirilmesiyle hata 47. adımda $10^{-8}$ düzeyine iner. Yeniden ortogonalleştirme olmadan CG 90 adım ister. $10^{-4}$ düzeyinde adım sayıları 40 ve 60'tır.
 
 ::: figure fig:cgm-finite {fig=c3-cgm-finite width=0.85}
-48. mertebeden Strakoš köşegen matrisinde çift duyarlıkta CG hatasının enerji normu, tam yeniden ortogonalleştirmeyle (kesikli çizgi) ve onsuz. $10^{-8}$ düzeyine varmak için gereken adımlar 47 ve 90'dır.
+48\. mertebeden Strakoš köşegen matrisinde çift duyarlıkta CG hatasının enerji normu, tam yeniden ortogonalleştirmeyle (kesikli çizgi) ve onsuz. $10^{-8}$ düzeyine varmak için gereken adımlar 47 ve 90'dır.
 :::
 
 Kayan noktalı aritmetikte CG yakınsar, ama daha geç yakınsar. Bir Ritz değeri büyük bir özdeğere her yakınsadığında, ortogonallik kaybı birkaç adım sonra ikinci bir kopyasının belirmesine yol açar. Bu durumda @eq:cgm-ritz-poly ile verilen $p_k$ polinomu, tek bir özdeğer için iki ya da daha fazla sıfır harcar. Başka yerlerde ihtiyaç duyduğu sıfırlar ise daha geç gelir.

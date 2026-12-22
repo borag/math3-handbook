@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:mono-one-way
-1. 2. satırın toplamı $-2$'dir; işaretini değiştirince satırlar $-1, 2$ ve $-3, 5$ olur, toplam 3 eder. Şimdi 1. sütunun toplamı $-4$'tür; işaretini değiştirince satırlar $1, 2$ ve $3, 5$ olur, toplam 11 eder. Toplamlar $-1$, $3$ ve $11$'dir ve süreç durur.
+1. 2\. satırın toplamı $-2$'dir; işaretini değiştirince satırlar $-1, 2$ ve $-3, 5$ olur, toplam 3 eder. Şimdi 1. sütunun toplamı $-4$'tür; işaretini değiştirince satırlar $1, 2$ ve $3, 5$ olur, toplam 11 eder. Toplamlar $-1$, $3$ ve $11$'dir ve süreç durur.
 2. Sayıların toplamı bir değişmezdir, çünkü $a + b$ çıkar ve $a + b$ gelir. Tahtadaki sayıların adedi her hamlede 1 azalır, bu yüzden kesin bir monovaryanttır.
 3. Kesin bir monovaryant için $s$'den $t$'ye giden her hamlede $f(t) \ne f(s)$ olur, bir değişmez için ise $f(t) = f(s)$ olur. İkisi aynı hamle için birlikte doğru olamaz.
 :::
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mono-weights
-1. 1. satır için bir askeri ötekinin altına koyun ve alttaki yukarı zıplasın. 2. satır için çizginin altındaki üst satırın $-1$, $0$, $1$ sütunlarındaki kareleri ve $-1$ sütununun altındaki kareyi kullanın. Alttaki asker komşusunun üzerinden zıplayarak 1. satıra çıkar. 1. sütundaki asker 0. sütunun üzerinden sola zıplayarak üst satırın $-1$ sütununa gelir. Bu asker 1. satırdaki askerin üzerinden yukarı zıplar ve 2. satıra iner.
+1. 1\. satır için bir askeri ötekinin altına koyun ve alttaki yukarı zıplasın. 2. satır için çizginin altındaki üst satırın $-1$, $0$, $1$ sütunlarındaki kareleri ve $-1$ sütununun altındaki kareyi kullanın. Alttaki asker komşusunun üzerinden zıplayarak 1. satıra çıkar. 1. sütundaki asker 0. sütunun üzerinden sola zıplayarak üst satırın $-1$ sütununa gelir. Bu asker 1. satırdaki askerin üzerinden yukarı zıplar ve 2. satıra iner.
 2. Çizginin altındaki üst satır artık 1 uzaklıktan başlar, bu yüzden yarı düzlemin ağırlığı $x \cdot \frac{1 + x}{(1 - x)^2} = x \cdot x^{-1} \cdot x^{-4} = x^{-4} \approx 6.85$ olur. Bu 1'den büyüktür, yani sonlu bir ordu 1'den çok ağırlıkta olabilir ve ispat bir çelişki vermez.
 3. $x^2 + x^1$ ağırlığı çıkar ve $x^0 = 1$ gelir, ayrıca $x^2 + x = 1$'dir. Yani $W$ değişmez.
 :::
@@ -51,7 +51,7 @@ $i < j$ olacak şekilde, $i$ yerinde H ve $j$ yerinde T bulunan yer çiftlerini 
 :::
 
 ::: solution exr:mono-signs-run
-2. satırın toplamı $-1$'dir; işaretini değiştirince toplam 1 olur. Sonra 2. sütunun toplamı $-2$'dir; işaretini değiştirince satırlar $2, 3, 1$ ve $1, -1, -1$ olur, toplam 5 eder. Sonra 2. satırın toplamı $-1$'dir; işaretini değiştirince satırlar $2, 3, 1$ ve $-1, 1, 1$ olur, toplam 7 eder, satır toplamları 6 ve 1, sütun toplamları 1, 4 ve 2 olur. Toplamlar $-1, 1, 5, 7$'dir. Burada $A = 9$ ve $T_0 = -1$'dir, yani sınır 5 hamledir ve süreç 3 hamle sürer.
+2\. satırın toplamı $-1$'dir; işaretini değiştirince toplam 1 olur. Sonra 2. sütunun toplamı $-2$'dir; işaretini değiştirince satırlar $2, 3, 1$ ve $1, -1, -1$ olur, toplam 5 eder. Sonra 2. satırın toplamı $-1$'dir; işaretini değiştirince satırlar $2, 3, 1$ ve $-1, 1, 1$ olur, toplam 7 eder, satır toplamları 6 ve 1, sütun toplamları 1, 4 ve 2 olur. Toplamlar $-1, 1, 5, 7$'dir. Burada $A = 9$ ve $T_0 = -1$'dir, yani sınır 5 hamledir ve süreç 3 hamle sürer.
 :::
 
 ::: solution exr:mono-pentagon-run

@@ -98,7 +98,7 @@ Whitney, iki değişmeli grubun tensör çarpımını @def:tnsm-tensor-product t
 
 1. $A$ ve $B$, rankları $r$ ve $s$, burulma kısımları $A_t$ ve $B_t$ olan sonlu üreteçli değişmeli gruplar olsun. $A \otimes B \cong \mathbb{Z}^{rs} \oplus B_t^r \oplus A_t^s \oplus (A_t \otimes B_t)$ olduğunu gösterin.
 2. $A$ ve $B$ herhangi iki değişmeli grup ve $x \in A \otimes B$ olsun. $A' \subseteq A$ ve $B' \subseteq B$ sonlu üreteçli olmak üzere, $x$'in bir $x' \in A' \otimes B'$ elemanının görüntüsü olduğunu gösterin. Ayrıca $x'$, $A \otimes B$ içinde $0$'a gidiyorsa, $A$ ve $B$ içinde sonlu üreteçli bazı $A'' \supseteq A'$ ve $B'' \supseteq B'$ için $A'' \otimes B''$ içinde de $0$'a gittiğini gösterin.
-3. 2. maddeyi kullanarak, $A$ ve $B$ burulmasız olduğunda $A \otimes B$ grubunun burulmasız olduğunu gösterin.
+3. 2\. maddeyi kullanarak, $A$ ve $B$ burulmasız olduğunda $A \otimes B$ grubunun burulmasız olduğunu gösterin.
 :::
 
 ::: exercise exr:tnsm-lam1999 {level=4 source=lam1999}

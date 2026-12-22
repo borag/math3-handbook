@@ -91,7 +91,7 @@ Yani $\mathbf{v}$, $A^k$, $A + cI$ ve $A^{-1}$ matrislerinin sırasıyla $\lambd
 ::: lean prop:eig-powers
 :::
 
-1. kısım, özvektörlerin tek bir adımı yineleyen süreçler için neden önemli olduğunun nedenidir. Bir özvektör üzerinde, $A$'nın yüz adımı $\lambda^{100}$ sayısıyla tek bir çarpmadır.
+1\. kısım, özvektörlerin tek bir adımı yineleyen süreçler için neden önemli olduğunun nedenidir. Bir özvektör üzerinde, $A$'nın yüz adımı $\lambda^{100}$ sayısıyla tek bir çarpmadır.
 
 ::: remark rem:eig-other-spaces (Doğrusal dönüşümlerin özvektörleri)
 Tanım, herhangi bir vektör uzayının $T \colon V \to V$ doğrusal dönüşümü için de anlamlıdır: $T(\mathbf{v}) = \lambda\mathbf{v}$ eşitliğini sağlayan bir $\mathbf{v} \neq \mathbf{0}$ vektörü, $T$'nin bir özvektörüdür. Türevleri biliyorsanız, $V$'yi $\mathbb{R}$ üzerinde her mertebeden türevi olan fonksiyonların uzayı ve $T(f) = f'$ alın. $f(t) = e^{ct}$ fonksiyonu için $f' = cf$ olur, yani türevin $c$ özdeğerine karşılık gelen bir özvektörüdür. Bölüm 9, diferansiyel denklemlerin çözümlerini bu olgudan kurar.

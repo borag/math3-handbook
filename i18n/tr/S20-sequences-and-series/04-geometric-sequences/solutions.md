@@ -78,7 +78,7 @@ Miktar $400 \cdot 0.85^n$ mg'dır. $0.85^n < 0.125$ olmalıdır. 0.85'in logarit
 :::
 
 ::: solution exr:gsq-ball
-5. sıçramadan sonra $3 \cdot 0.6^5 \approx 0.233$ m yükselir. $3 \cdot 0.6^k < 0.05$ olmalıdır, yani $k > \frac{\log(1/60)}{\log 0.6} \approx 8.02$. 8. sıçramadan sonra hâlâ yaklaşık 5.04 cm yükselir, 9. sıçramadan sonra yaklaşık 3.02 cm. Cevap 9. sıçramadır.
+5\. sıçramadan sonra $3 \cdot 0.6^5 \approx 0.233$ m yükselir. $3 \cdot 0.6^k < 0.05$ olmalıdır, yani $k > \frac{\log(1/60)}{\log 0.6} \approx 8.02$. 8. sıçramadan sonra hâlâ yaklaşık 5.04 cm yükselir, 9. sıçramadan sonra yaklaşık 3.02 cm. Cevap 9. sıçramadır.
 :::
 
 ::: solution exr:gsq-three-terms

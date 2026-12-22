@@ -136,7 +136,7 @@ Hedef `2 * 3 = 6` olur ve `rw` bunu hesaplayarak kapatır. Bu önerme, $K = \mat
 ::: solution exr:fext-simple-structure-direct
 1. Her $f(\alpha)$, $r(\alpha)$'ya eşittir; burada $r$, $f$'nin $m$ ile bölümünden kalandır ve derecesi $n$'den küçüktür. Bu yüzden $i < n$ için $\alpha^i$ elemanları gerer. $\sum_{i<n} c_i\alpha^i = 0$ biçiminde bir bağımlılık, derecesi $n$'den küçük ve kökü $\alpha$ olan bir polinomdur. $m$'nin minimalliği gereğince bu polinom sıfırdır.
 2. $f(\alpha) \neq 0$ olsun. O zaman $m \nmid f$ olur ve $m$ indirgenemez olduğu için $\gcd(m, f) = 1$. Bu yüzden bazı $s, t \in K[x]$ için $sm + tf = 1$ olur ve $t(\alpha)f(\alpha) = 1$.
-3. 2. madde gereğince $K[\alpha]$, $K$'yi ve $\alpha$'yı içeren bir cisimdir, bu yüzden $K(\alpha) \subseteq K[\alpha]$. Öbür kapsama da doğrudur, çünkü $K$'yi ve $\alpha$'yı içeren bir cisim her $f(\alpha)$'yı içerir. 1. madde gereğince $[K(\alpha) : K] = n$.
+3. 2\. madde gereğince $K[\alpha]$, $K$'yi ve $\alpha$'yı içeren bir cisimdir, bu yüzden $K(\alpha) \subseteq K[\alpha]$. Öbür kapsama da doğrudur, çünkü $K$'yi ve $\alpha$'yı içeren bir cisim her $f(\alpha)$'yı içerir. 1. madde gereğince $[K(\alpha) : K] = n$.
 :::
 
 ::: solution exr:fext-sum-module

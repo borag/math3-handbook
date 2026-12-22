@@ -70,7 +70,7 @@ $\mathbf{B}$, @rem:li-wire içindeki alan olsun.
 
 1. $\mathbf{B}$ alanının $0 \le t \le 4\pi$ için $(\cos t, \sin t, t)$ helisi boyunca eğrisel integralini hesaplayın.
 2. $V$, $\mathbb{R}^3$ içinden $\{(x, 0, z) : x \le 0\}$ yarı düzlemi çıkarılarak elde edilen küme olsun. @prop:li-angle-potential içindeki $\theta(x, y)$ açısının potansiyel olduğunu kullanarak $\mathbf{B}$ alanının $V$ üzerinde korunumlu olduğunu gösterin.
-3. 1. maddedeki helis $(1, 0, 0)$ noktasında başlar ve $(1, 0, 4\pi)$ noktasında biter. $\theta$ her iki noktada da 0 değerini alır. Bu, @thm:gradient-theorem ile neden çelişmez?
+3. 1\. maddedeki helis $(1, 0, 0)$ noktasında başlar ve $(1, 0, 4\pi)$ noktasında biter. $\theta$ her iki noktada da 0 değerini alır. Bu, @thm:gradient-theorem ile neden çelişmez?
 :::
 
 ::: exercise exr:li-compute {level=2 compute=true}

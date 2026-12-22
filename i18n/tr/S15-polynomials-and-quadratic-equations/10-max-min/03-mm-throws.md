@@ -25,7 +25,7 @@ $$ h\left(\frac{v}{10}\right) = h_0 + \frac{v^2}{10} - \frac{5v^2}{100} = h_0 + 
 olur. 2. madde için $h$'yi tepe noktası biçiminde yazalım: $h(t) = -5\left(t - \frac{v}{10}\right)^2 + h_0 + \frac{v^2}{20}$. $t = \frac{v}{10} \pm s$ anlarında kare, iki işaret için de $s^2$ olur. Bu yüzden iki yükseklik eşittir.
 :::
 
-2. madde şunu söyler: top, bir yükseklikten tepeye çıkarken geçen süre kadar, tepeden o yüksekliğe düşerken de zaman harcar.
+2\. madde şunu söyler: top, bir yükseklikten tepeye çıkarken geçen süre kadar, tepeden o yüksekliğe düşerken de zaman harcar.
 
 ::: example ex:mm-throw
 Bir top elden 1.5 m yükseklikte, yukarı doğru 20 m/s hızla çıkıyor. O zaman $h(t) = 1.5 + 20t - 5t^2$ olur (@fig:mm-ball).

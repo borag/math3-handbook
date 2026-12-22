@@ -25,7 +25,7 @@ $x \mid y$ (“$x$, $y$'yi böler”) yükleminin ilkel özyinelemeli olduğunu 
 
 ::: exercise exr:prec-prime-bound {level=2}
 1. $p_{n + 1} \le p_0 p_1 \cdots p_n + 1$ olduğunu ispatlayın ve $p_n \le 2^{2^n}$ sonucunu çıkarın.
-2. 1. maddeyi kullanarak $p_n$'yi, @prop:prec-nth-prime içindeki özyineleme olmadan tek bir sınırlı minimizasyonla tanımlayın. (İpucu: $p_n$, altında tam $n$ tane asal bulunan asaldır.)
+2. 1\. maddeyi kullanarak $p_n$'yi, @prop:prec-nth-prime içindeki özyineleme olmadan tek bir sınırlı minimizasyonla tanımlayın. (İpucu: $p_n$, altında tam $n$ tane asal bulunan asaldır.)
 :::
 
 ::: exercise exr:prec-row-three {level=2}

@@ -81,7 +81,7 @@ ve bunların toplamı $2y^2 + 2y(x + v + w + z) = 2y(v + x + y + z + w) = 2yS$ e
 1. hiçbir sayı negatif değilse durun
 2. değilse $x_i < 0$ olan ilk köşe $i$ ve $y = x_i$ olsun
 3. $y$'yi $x_{i-1}$'e ve $x_{i+1}$'e ekleyin ve $x_i$'yi $-y$ ile değiştirin
-4. 1. adıma gidin
+4. 1\. adıma gidin
 :::
 
 examples/D11/process programı bu süreci çalıştırır. Adım sayısına konan bir sınır, yanlış bir programın sonsuza kadar çalışmasını engeller. @prop:mono-pentagon gereğince $f/2$ sınırı her zaman yeterlidir.

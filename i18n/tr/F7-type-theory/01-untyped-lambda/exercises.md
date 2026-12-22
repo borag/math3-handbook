@@ -50,7 +50,7 @@ Her yerine koymayı @def:ulc-substitution ile hesaplayın ve her $\lambda$ için
 ::: exercise exr:ulc-weak-not-strong {level=2}
 1. Zayıf normalleşen olup güçlü normalleşen olmayan kapalı bir terim verin.
 2. Güçlü normalleşen bir terimin her alt teriminin güçlü normalleşen olduğunu ispatlayın.
-3. 2. maddenin zayıf normalleşen terimler için geçerli olmadığını gösterin.
+3. 2\. maddenin zayıf normalleşen terimler için geçerli olmadığını gösterin.
 4. $M N$ terimi zayıf normalleşen olmayacak biçimde güçlü normalleşen $M$ ve $N$ terimleri verin.
 :::
 

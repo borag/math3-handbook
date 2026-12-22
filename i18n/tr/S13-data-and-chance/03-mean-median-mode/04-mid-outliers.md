@@ -78,7 +78,7 @@ Bir gazete şöyle yazar: “Bu sokaktaki bir dairenin aritmetik ortalama fiyat�
 
 ::: check chk:mid-outliers
 1. Veri 4, 5, 5, 6, 30. Aritmetik ortalamayı ve ortancayı bulun. Hangi değer aykırı değerdir?
-2. 1. soruda 30, 3 yerine yazılmış bir hatadır. Düzeltmeden sonra aritmetik ortalamayı ve ortancayı bulun.
+2. 1\. soruda 30, 3 yerine yazılmış bir hatadır. Düzeltmeden sonra aritmetik ortalamayı ve ortancayı bulun.
 3. Bir veri 7'ye göre simetriktir ve 11 değeri vardır. Aritmetik ortalaması nedir?
 4. Bir şehirdeki ailelerin gelirleri için hangi merkezî eğilim ölçüsünü kullanırdınız? Neden?
 :::

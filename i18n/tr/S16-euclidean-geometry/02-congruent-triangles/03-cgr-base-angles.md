@@ -58,7 +58,7 @@ $ABC$, $AB = AC$ olan bir üçgen olsun. $AB$'yi $B$'nin ötesinde bir $D$ nokta
 | 7. $\triangle DBC \cong \triangle ECB$ | KAK, 5, 4 ve 6 ile |
 | 8. $DC = EB$ | 7'nin karşılıklı elemanları |
 
-7. satırda eşleme $D \to E$, $B \to C$, $C \to B$ olur. $B$ köşesindeki açı $DB$ ile $BC$ arasında, $C$ köşesindeki açı $EC$ ile $CB$ arasındadır. KAK kuralının istediği de budur.
+7\. satırda eşleme $D \to E$, $B \to C$, $C \to B$ olur. $B$ köşesindeki açı $DB$ ile $BC$ arasında, $C$ köşesindeki açı $EC$ ile $CB$ arasındadır. KAK kuralının istediği de budur.
 :::
 
 Tabanın altındaki $\angle DBC$ ve $\angle ECB$ açıları eşittir. Öklid bunu, birinci kitabının beşinci önermesinde taban açıları teoremiyle birlikte ispatladı [@heath1908].

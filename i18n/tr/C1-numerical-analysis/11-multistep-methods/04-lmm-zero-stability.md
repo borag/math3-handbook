@@ -89,7 +89,7 @@ $A$, $\rho$ polinomunun @eq:lmm-companion matrisi olsun. Aşağıdakiler denktir
 2. $A^{n}$ kuvvetleri, $n \ge 0$ için sınırlıdır;
 3. $\lVert S^{-1} A S \rVert_\infty \le 1$ olacak biçimde tersinir bir karmaşık $S$ matrisi vardır.
 
-3. durumda, $\mathbb{C}^{k}$ üzerindeki $\lVert x \rVert_* = \lVert S^{-1} x \rVert_\infty$ normu için $\lVert A x \rVert_* \le \lVert x \rVert_*$ olur.
+3\. durumda, $\mathbb{C}^{k}$ üzerindeki $\lVert x \rVert_* = \lVert S^{-1} x \rVert_\infty$ normu için $\lVert A x \rVert_* \le \lVert x \rVert_*$ olur.
 :::
 
 ::: proof

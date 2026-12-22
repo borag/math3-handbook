@@ -22,7 +22,7 @@ $x_1, \dots, x_n$, ortalaması $\bar{x}$ ve standart sapması $\sigma_x > 0$ ola
 ::: proof
 1. @prop:sig-add, @prop:sig-factor ve @prop:sig-constant gereğince $\sum (a x_i + b) = a \sum x_i + nb$ olur. $n$'ye bölün: $\bar{y} = a\bar{x} + b$. Böylece her sapma $y_i - \bar{y} = a x_i + b - a\bar{x} - b = a(x_i - \bar{x})$ olur. Karesi $a^2 (x_i - \bar{x})^2$ olur. @prop:sig-factor gereğince bu karelerin ortalaması $a^2 \sigma_x^2$ olur. Standart sapma $\sqrt{a^2 \sigma_x^2} = |a| \, \sigma_x$ olur.
 
-2. 1. madde gereğince $\sigma_y > 0$ olur ve şu eşitlik vardır:
+2. 1\. madde gereğince $\sigma_y > 0$ olur ve şu eşitlik vardır:
 $$ \frac{y_i - \bar{y}}{\sigma_y} = \frac{a(x_i - \bar{x})}{|a| \, \sigma_x} = \frac{a}{|a|} \cdot \frac{x_i - \bar{x}}{\sigma_x} . $$
 $\frac{a}{|a|}$ çarpanı $a > 0$ iken 1, $a < 0$ iken $-1$ olur.
 :::

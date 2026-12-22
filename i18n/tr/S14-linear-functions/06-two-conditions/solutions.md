@@ -127,7 +127,7 @@ Sistemin birbirinden farklı iki çözümü vardır, bu yüzden @prop:tcs-two-so
 :::
 
 ::: hint exr:tcs-sum-diff
-1. soru için @prop:tcs-steps önermesini $a = 1$ ve $b = -1$ ile kullanın. 2. soru için $s + d$'ye bakın.
+1\. soru için @prop:tcs-steps önermesini $a = 1$ ve $b = -1$ ile kullanın. 2. soru için $s + d$'ye bakın.
 :::
 
 ::: solution exr:tcs-sum-diff

@@ -39,9 +39,9 @@ Bir çizgenin birçok engeli olabilir. $G$'nin mükemmel eşlemesi varsa boş k�
 :::
 
 ::: proof
-1. madde için @prop:gmat-deficiency-parity, her $M'$ eşlemesi için $2\lvert M' \rvert \le n - \operatorname{def}_G(S) = 2\lvert M \rvert$ verir, dolayısıyla $M$ en büyüktür. O zaman @thm:gmat-tutte-berge ile $\operatorname{def}(G) = n - 2\lvert M \rvert = \operatorname{def}_G(S)$ olur.
+1\. madde için @prop:gmat-deficiency-parity, her $M'$ eşlemesi için $2\lvert M' \rvert \le n - \operatorname{def}_G(S) = 2\lvert M \rvert$ verir, dolayısıyla $M$ en büyüktür. O zaman @thm:gmat-tutte-berge ile $\operatorname{def}(G) = n - 2\lvert M \rvert = \operatorname{def}_G(S)$ olur.
 
-2. madde için @prop:gmat-deficiency-parity ispatını izleyin. $k$, $M$'nin farklı bileşenler olacak biçimde tek bileşenlerle eşlediği $S$ köşelerinin sayısı olsun. Diğer her tek bileşen serbest bir köşe içerir, bu yüzden $M$ en az $\operatorname{odd}(G - S) - k$ köşeyi serbest bırakır. Tam olarak $\operatorname{def}(G) = \operatorname{odd}(G - S) - \lvert S \rvert$ köşeyi serbest bıraktığı için $k = \lvert S \rvert$ olur. O zaman serbest köşeler, $S$ içinde eşi olmayan her tek bileşende tam olarak birer tanedir. Yani her tek bileşende bir köşe ya serbesttir ya da $S$'ye eşlenmiştir ve diğerleri bileşenin içinde eşlenir. $S$'nin tamamı kullanıldığı için çift bileşenlerin köşeleri kendi içlerinde eşlenir.
+2\. madde için @prop:gmat-deficiency-parity ispatını izleyin. $k$, $M$'nin farklı bileşenler olacak biçimde tek bileşenlerle eşlediği $S$ köşelerinin sayısı olsun. Diğer her tek bileşen serbest bir köşe içerir, bu yüzden $M$ en az $\operatorname{odd}(G - S) - k$ köşeyi serbest bırakır. Tam olarak $\operatorname{def}(G) = \operatorname{odd}(G - S) - \lvert S \rvert$ köşeyi serbest bıraktığı için $k = \lvert S \rvert$ olur. O zaman serbest köşeler, $S$ içinde eşi olmayan her tek bileşende tam olarak birer tanedir. Yani her tek bileşende bir köşe ya serbesttir ya da $S$'ye eşlenmiştir ve diğerleri bileşenin içinde eşlenir. $S$'nin tamamı kullanıldığı için çift bileşenlerin köşeleri kendi içlerinde eşlenir.
 :::
 
 ::: example

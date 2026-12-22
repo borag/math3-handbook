@@ -46,7 +46,7 @@ Her rasyonel $q$ için $\mathbb{P}(X \le q \mid Y)$'nin değerleri $[0, 1]$ içi
 2. $n \to \infty$ iken $g_{q + 1/n}(Y) \to g_q(Y)$;
 3. $n \to \infty$ iken $g_{-n}(Y) \to 0$ ve $g_n(Y) \to 1$.
 
-2. madde için $\{X \le q + 1/n\}$ olaylarının göstergeleri $\{X \le q\}$ olayının göstergesine azalarak yaklaşır ve koşullu baskın yakınsaklık uygulanır (@prop:cexp-convergence). 3. madde benzerdir. Bunlar sayılabilir çoklukta koşuldur. $N \in \mathcal{E}$, $g_q(y) \le g_r(y)$ eşitsizliklerinden birinin ya da limitlerden birinin sağlanmadığı $y$ kümesi olsun. Her koşul sayılabilir çoklukta ölçülebilir fonksiyon üzerinde ölçülebilir bir koşul olduğundan $N$ ölçülebilirdir ve $\mathbb{P}_Y(N) = 0$'dır.
+2\. madde için $\{X \le q + 1/n\}$ olaylarının göstergeleri $\{X \le q\}$ olayının göstergesine azalarak yaklaşır ve koşullu baskın yakınsaklık uygulanır (@prop:cexp-convergence). 3. madde benzerdir. Bunlar sayılabilir çoklukta koşuldur. $N \in \mathcal{E}$, $g_q(y) \le g_r(y)$ eşitsizliklerinden birinin ya da limitlerden birinin sağlanmadığı $y$ kümesi olsun. Her koşul sayılabilir çoklukta ölçülebilir fonksiyon üzerinde ölçülebilir bir koşul olduğundan $N$ ölçülebilirdir ve $\mathbb{P}_Y(N) = 0$'dır.
 
 $y \notin N$ için $F(y, x) = \inf_{q > x} g_q(y)$ koyun. Üç koşul gereğince $F(y, \cdot)$ azalmayandır, sağdan süreklidir ve $-\infty$'da $0$'a, $\infty$'da $1$'e yakınsar. Bu yüzden N6, @thm:omeas-stieltjes gereğince $F(y, \cdot)$, tek bir $\kappa(y, \cdot)$ dağılımının dağılım fonksiyonudur. $y \in N$ için $\kappa(y, \cdot)$, $0$ noktasındaki nokta kütlesi olsun.
 

@@ -23,12 +23,12 @@ $\Gamma \vdash M : A$ olsun.
 :::
 
 ::: proof
-1. ve 2. maddeler, $\Gamma \vdash M : A$ türetiminin yüksekliği üzerinden tümevarımla, bütün $\Delta$ için aynı anda ispatlanır. Son kural var ise $M = x$ olur ve $x : A$, $\Gamma$ içindedir; yani $x \in \operatorname{dom}(\Gamma)$ olur. $x : A$ aynı zamanda $\Delta$ içindedir, bu yüzden var kuralı $\Delta \vdash x : A$ verir. Son kural ${\to}\mathrm{E}$ ise iki kısım da iki öncülün tümevarım hipotezinden çıkar, çünkü $\operatorname{FV}(P Q) = \operatorname{FV}(P) \cup \operatorname{FV}(Q)$.
+1\. ve 2. maddeler, $\Gamma \vdash M : A$ türetiminin yüksekliği üzerinden tümevarımla, bütün $\Delta$ için aynı anda ispatlanır. Son kural var ise $M = x$ olur ve $x : A$, $\Gamma$ içindedir; yani $x \in \operatorname{dom}(\Gamma)$ olur. $x : A$ aynı zamanda $\Delta$ içindedir, bu yüzden var kuralı $\Delta \vdash x : A$ verir. Son kural ${\to}\mathrm{E}$ ise iki kısım da iki öncülün tümevarım hipotezinden çıkar, çünkü $\operatorname{FV}(P Q) = \operatorname{FV}(P) \cup \operatorname{FV}(Q)$.
 
 Son kural ${\to}\mathrm{I}$ ise $M = \lambda x.P$, $A = B \to C$ ve $\Gamma, x : B \vdash P : C$ olur. 1. madde için tümevarım hipotezi $\operatorname{FV}(P) \subseteq \operatorname{dom}(\Gamma) \cup \{ x \}$ verir ve $\operatorname{FV}(\lambda x.P) = \operatorname{FV}(P) \setminus \{ x \}$ olur. 2. madde için $x$ değişkeni $\operatorname{dom}(\Delta)$ içinde olabilir. Önce adını değiştirin: $\Delta$ içinde ve türetimin hiçbir yerinde geçmeyen bir $x'$ seçin. $\Gamma, x : B \vdash P : C$ türetiminde her yerde $x$ yerine $x'$ yazmak, aynı yükseklikte bir $\Gamma, x' : B \vdash P[x := x'] : C$ türetimi verir, çünkü her kural kural olarak kalır. Tümevarım yükseklik üzerinde olduğundan hipotez bu türetime uygulanır; $\Gamma, x' : B \subseteq \Delta, x' : B$ olduğundan $\Delta, x' : B \vdash P[x := x'] : C$ elde edilir. Sonra ${\to}\mathrm{I}$ kuralı $\Delta \vdash \lambda x'.P[x := x'] : B \to C$ verir ve $\lambda x'.P[x := x'] =_\alpha \lambda x.P$ olur. 3. madde @exr:stlc-strengthening alıştırmasıdır.
 :::
 
-2. madde, $\Delta$, $\Gamma$'nın yeniden sıralanmış hâli olduğunda bir bağlamın sırasının önemli olmadığını gösterir. 3. madde, kapalı ve tiplenebilir bir terimin boş bağlamda bir tipi olduğunu gösterir.
+2\. madde, $\Delta$, $\Gamma$'nın yeniden sıralanmış hâli olduğunda bir bağlamın sırasının önemli olmadığını gösterir. 3. madde, kapalı ve tiplenebilir bir terimin boş bağlamda bir tipi olduğunu gösterir.
 
 ::: proposition prop:stlc-generation (Üretim lemması)
 1. $\Gamma \vdash x : A$ ise $x : A$, $\Gamma$ içindedir.

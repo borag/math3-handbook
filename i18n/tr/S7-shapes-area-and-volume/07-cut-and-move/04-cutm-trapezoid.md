@@ -53,6 +53,6 @@ Kuralda $a$ ve $b$ iki paralel kenardır, $h$ de aralarındaki uzaklıktır. Eğ
 
 ::: check chk:cutm-trapezoid
 1. Paralel kenarları 6 cm ve 10 cm, yüksekliği 5 cm olan bir yamuğun alanını bulun.
-2. 1. sorunun cevabını kontrol edin: yamuğu bir köşegen boyunca iki üçgene kesin ve alanlarını toplayın.
+2. 1\. sorunun cevabını kontrol edin: yamuğu bir köşegen boyunca iki üçgene kesin ve alanlarını toplayın.
 3. Bir yamuğun alanı $36\ \text{cm}^2$, yüksekliği 4 cm'dir. Paralel kenarlardan biri 7 cm'dir. Öbürü kaç cm'dir?
 :::

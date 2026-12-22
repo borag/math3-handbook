@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:cif-general
 1. Hayır. $1$ noktası $U$'nun dışındadır ve $n(\Gamma', 1) = 1 - 0 = 1$. $U$ üzerinde holomorf olan $f(z) = 1/(z - 1)$ için $\oint_{\Gamma'} f = 2\pi i - 0 \ne 0$.
 2. $U = \mathbb{C} \setminus \{0\}$ ve $\Gamma = C(0, 5) - C(0, 1)$ alın. $U$'nun dışındaki tek nokta $0$'dır ve $n(\Gamma, 0) = 1 - 1 = 0$. Böylece $\oint_\Gamma f = 0$ olur, iddia budur.
-3. 2. adımda, $U \cup V = \mathbb{C}$ elde etmek için. Bu olmadan $\varphi$ bütün düzlemde tanımlı olmaz ve Liouville teoremi uygulanamaz.
+3. 2\. adımda, $U \cup V = \mathbb{C}$ elde etmek için. Bu olmadan $\varphi$ bütün düzlemde tanımlı olmaz ve Liouville teoremi uygulanamaz.
 :::
 
 ::: answer chk:cif-computing

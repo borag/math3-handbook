@@ -28,9 +28,9 @@ $V$ bir vektör uzayı olsun. $V$'nin bir $S$ alt kümesi ancak ve ancak şu ü�
 Şimdi üç koşulun sağlandığını varsayalım. 2. ve 3. koşullar uyarınca, $V$'nin işlemlerini $S$'nin vektörlerine uyguladığımızda $S$'nin vektörlerini elde ederiz. $\mathbf{0}$ sıfırı, 1. koşul uyarınca $S$ içindedir. $S$ içindeki bir $\mathbf{v}$ için $-\mathbf{v} = (-1)\mathbf{v}$ negatifi (@prop:scalar-rules), 3. koşul uyarınca $S$ içindedir. Sekiz kural $V$'nin bütün vektörleri için geçerlidir, bu yüzden $S$'nin vektörleri için de geçerlidir. Demek ki $S$, $V$'nin işlemleriyle bir vektör uzayıdır.
 :::
 
-1. koşul, $S$'nin boş olmaması koşuluyla değiştirilebilir. $S$ bir $\mathbf{v}$ vektörünü içeriyorsa, $c = 0$ ile 3. koşul $0\mathbf{v} = \mathbf{0}$'ı $S$ içine koyar. Uygulamada 1. koşul daha hızlı bir kontroldür ve denenecek ilk koşuldur: $\mathbf{0}$'ı içermeyen bir küme alt uzay değildir ve başka bir şeyi kontrol etmeye gerek kalmaz.
+1\. koşul, $S$'nin boş olmaması koşuluyla değiştirilebilir. $S$ bir $\mathbf{v}$ vektörünü içeriyorsa, $c = 0$ ile 3. koşul $0\mathbf{v} = \mathbf{0}$'ı $S$ içine koyar. Uygulamada 1. koşul daha hızlı bir kontroldür ve denenecek ilk koşuldur: $\mathbf{0}$'ı içermeyen bir küme alt uzay değildir ve başka bir şeyi kontrol etmeye gerek kalmaz.
 
-2. ve 3. koşullar birlikte $S$'nin doğrusal bileşimler altında kapalı olduğunu söyler. $\mathbf{v}_1, \dots, \mathbf{v}_k$ vektörleri $S$ içindeyse, her $c_i\mathbf{v}_i$ 3. koşul uyarınca $S$ içindedir ve bunların toplamı, 2. koşulun $k - 1$ kez kullanılmasıyla $S$ içindedir. Yani bir alt uzay, vektörlerinin her doğrusal bileşimini içerir.
+2\. ve 3. koşullar birlikte $S$'nin doğrusal bileşimler altında kapalı olduğunu söyler. $\mathbf{v}_1, \dots, \mathbf{v}_k$ vektörleri $S$ içindeyse, her $c_i\mathbf{v}_i$ 3. koşul uyarınca $S$ içindedir ve bunların toplamı, 2. koşulun $k - 1$ kez kullanılmasıyla $S$ içindedir. Yani bir alt uzay, vektörlerinin her doğrusal bileşimini içerir.
 
 ## Örnekler
 
@@ -44,7 +44,7 @@ $V$ bir vektör uzayı olsun. $V$'nin bir $S$ alt kümesi ancak ve ancak şu ü�
 7. Fibonacci kuralına @eq:fibonacci-rule uyan diziler, @ex:fibonacci-sum uyarınca diziler uzayının bir alt uzayını oluşturur.
 :::
 
-6. örnekte $p(1) = 0$ koşulu katsayılarda doğrusal bir denklemdir: $a_0 + a_1 + a_2 = 0$. 4. örnekte $A^{\mathsf T} = A$ koşulu, $a_{ij} - a_{ji} = 0$ biçimindeki doğrusal denklemlerin bir listesidir. Fibonacci kuralı, her $k$ için bir tane olmak üzere $a_{k+2} - a_{k+1} - a_k = 0$ doğrusal denklemlerinin bir listesidir. Bütün bu durumlarda alt uzay, homojen doğrusal denklemlerin çözüm kümesidir ve @prop:homogeneous-closed ispatı bunun için de geçerlidir. Bir denklemin sağ tarafı 0 değilse, küme 1. koşulu sağlamaz. $p(1) = 1$ olan polinomlar bir alt uzay oluşturmaz, çünkü sıfır polinomunda $p(1) = 0$'dır.
+6\. örnekte $p(1) = 0$ koşulu katsayılarda doğrusal bir denklemdir: $a_0 + a_1 + a_2 = 0$. 4. örnekte $A^{\mathsf T} = A$ koşulu, $a_{ij} - a_{ji} = 0$ biçimindeki doğrusal denklemlerin bir listesidir. Fibonacci kuralı, her $k$ için bir tane olmak üzere $a_{k+2} - a_{k+1} - a_k = 0$ doğrusal denklemlerinin bir listesidir. Bütün bu durumlarda alt uzay, homojen doğrusal denklemlerin çözüm kümesidir ve @prop:homogeneous-closed ispatı bunun için de geçerlidir. Bir denklemin sağ tarafı 0 değilse, küme 1. koşulu sağlamaz. $p(1) = 1$ olan polinomlar bir alt uzay oluşturmaz, çünkü sıfır polinomunda $p(1) = 0$'dır.
 
 @fig:subspace-or-not düzlemin dört alt kümesini gösteriyor: bir alt uzay ve testi geçemeyen üç küme. Her küme testin farklı bir koşulunda takılır.
 

@@ -42,7 +42,7 @@ Sıra önemlidir. Kökleri $2^{-1}, \dots, 2^{-14}$ olan polinomu alın, her kö
 Önce büyük kökler bulunduğunda, @fig:nle-deflation içindeki resimde görüldüğü gibi, her kök bir öncekinden yaklaşık üç basamak daha fazla kaybeder. Bir Go testi de büyük köklerle başlayan geri deflasyonun kararlı olduğunu kontrol eder. G. Peters ve J. Wilkinson'ın kuralı şudur: büyüklük artan sırada ileri deflasyon yapın ya da azalan sırada geri deflasyon yapın [@peterswilkinson1971]. Pozitif gerçek köklü bir polinomda, $x_0 = 0$ noktasından başlayan Newton yöntemi en küçük köke yakınsar. Bu yüzden ileri deflasyon için kararlı sırayı verir.
 
 ::: figure fig:nle-deflation {fig=c1-nle-deflation width=0.85}
-14. dereceden bir polinomun $2^{-k}$ köklerinin, ileri deflasyonla birer birer bulunmasındaki bağıl hataları. Önce küçük kökler (düz çizgi): her hata $10^{-14}$'ün altındadır. Önce büyük kökler (kesik çizgi): $k = 3$ için $1.4 \cdot 10^{-12}$, $k = 6$ için $2.5 \cdot 10^{-3}$, $k = 7$'den sonra $0.1$'in üzerinde.
+14\. dereceden bir polinomun $2^{-k}$ köklerinin, ileri deflasyonla birer birer bulunmasındaki bağıl hataları. Önce küçük kökler (düz çizgi): her hata $10^{-14}$'ün altındadır. Önce büyük kökler (kesik çizgi): $k = 3$ için $1.4 \cdot 10^{-12}$, $k = 6$ için $2.5 \cdot 10^{-3}$, $k = 7$'den sonra $0.1$'in üzerinde.
 :::
 
 Deflasyonla küçülmüş bir polinomun her kökü, orijinal $p$ üzerinde birkaç Newton adımıyla iyileştirilmelidir. Bu, deflasyonun eklediği hatanın çoğunu giderir.

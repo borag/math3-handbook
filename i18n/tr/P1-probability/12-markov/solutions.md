@@ -197,7 +197,7 @@ $r$ üzerinden tümevarım. $r = 1$ için iddia $\mathbb{P}_k(\tau_1 = l_1) = \m
 ::: solution exr:markov-pagerank-rate
 1. Her $\mu$ dağılımı için $\mu U(j) = \sum_i \mu(i) \frac1m = \frac1m$ olur. Yani $\mu U = \nu U$ ve $\mu G - \nu G = (1 - d)(\mu U - \nu U) + d (\mu - \nu) Q = d (\mu - \nu) Q$. Bağlantısı olmayan sayfaların $G$ satırları düzgündür ve $Q$'nun düzgün bir satırıyla bu biçime uyar.
 2. Üçgen eşitsizliği ve $Q$'nun satır toplamları ile $\sum_j \left|\sum_i (\mu(i) - \nu(i)) Q(i, j)\right| \le \sum_j \sum_i |\mu(i) - \nu(i)| Q(i, j) = \sum_i |\mu(i) - \nu(i)|$ olur.
-3. 1. ve 2. maddeler gereğince $\sum_j |\mu G(j) - \nu G(j)| \le d \sum_i |\mu(i) - \nu(i)|$ olur. Bunu $\nu = \pi$, $\pi G = \pi$ için $n$ kez uygulayın: $d_{TV}(\mu G^n, \pi) \le d^n \, d_{TV}(\mu, \pi) \le d^n$.
+3. 1\. ve 2. maddeler gereğince $\sum_j |\mu G(j) - \nu G(j)| \le d \sum_i |\mu(i) - \nu(i)|$ olur. Bunu $\nu = \pi$, $\pi G = \pi$ için $n$ kez uygulayın: $d_{TV}(\mu G^n, \pi) \le d^n \, d_{TV}(\mu, \pi) \le d^n$.
 :::
 
 ::: solution exr:markov-tree-reversible

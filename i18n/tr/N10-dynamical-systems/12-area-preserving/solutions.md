@@ -114,9 +114,9 @@ theorem standard_jacobian_det (K θ : ℝ) :
 :::
 
 ::: solution exr:apm-eigenvalues-proof
-1. madde: $\det(M^{\mathsf T} J M) = (\det M)^2 \det J$ ve $\det J = 1$ olduğundan $\det M = \pm 1$ olur. $M^{\mathsf T} J M = J$ eşitliğini soldan $J^{-1}$ ile, sağdan $M^{-1}$ ile çarpmak $M^{-1} = J^{-1} M^{\mathsf T} J$ verir.
+1\. madde: $\det(M^{\mathsf T} J M) = (\det M)^2 \det J$ ve $\det J = 1$ olduğundan $\det M = \pm 1$ olur. $M^{\mathsf T} J M = J$ eşitliğini soldan $J^{-1}$ ile, sağdan $M^{-1}$ ile çarpmak $M^{-1} = J^{-1} M^{\mathsf T} J$ verir.
 
-2. madde: 1. madde gereğince $M^{-1}$'in karakteristik polinomu $M^{\mathsf T}$'ninkidir, o da $M$'ninkidir. Bu yüzden $\lambda \ne 0$ olduğundan $\lambda$ ve $1/\lambda$, $M$'nin aynı katlılıkta özdeğerleridir. $M$ gerçek olduğundan $\bar\lambda$ da aynı katlılıkta bir özdeğerdir.
+2\. madde: 1. madde gereğince $M^{-1}$'in karakteristik polinomu $M^{\mathsf T}$'ninkidir, o da $M$'ninkidir. Bu yüzden $\lambda \ne 0$ olduğundan $\lambda$ ve $1/\lambda$, $M$'nin aynı katlılıkta özdeğerleridir. $M$ gerçek olduğundan $\bar\lambda$ da aynı katlılıkta bir özdeğerdir.
 :::
 
 ::: solution exr:apm-recurrence-flow

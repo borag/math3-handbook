@@ -18,7 +18,7 @@ Bu kontrol kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir 
 6. $1 + 3 + 9 + \dots + 3^{10}$ toplamını hesaplayın. Cevabı 3'ün kuvvetleriyle bir kesir olarak ve bir doğal sayı olarak yazın.
 7. $2 + 5 + 8 + \dots + 59$ toplamını $\sum$ işaretiyle yazın ve hesaplayın. $\displaystyle\sum_{k=1}^{99} \frac{1}{k(k + 1)}$ toplamını hesaplayın.
 8. Bir dizide $a_1 = 1$ ve $a_{n+1} = 2a_n + 1$. İlk altı terimi yazın ve $a_n$ için bir formül tahmin edin. Fibonacci sayılarını 12. sayıya kadar yazın.
-9. 8. soruda tahmin ettiğiniz formülün her $n \ge 1$ için doğru olduğunu tümevarımla ispatlayın.
+9. 8\. soruda tahmin ettiğiniz formülün her $n \ge 1$ için doğru olduğunu tümevarımla ispatlayın.
 10. Her $n \ge 1$ için $1 \cdot 2 + 2 \cdot 3 + \dots + n(n + 1) = \dfrac{n(n + 1)(n + 2)}{3}$ olduğunu ve $5^n - 1$ sayısının 4'e bölündüğünü tümevarımla ispatlayın.
 11. $1^2 + 2^2 + \dots + 20^2$ ve $1^3 + 2^3 + \dots + 10^3$ toplamlarını hesaplayın.
 12. $1 + \frac12 + \frac13 + \frac14 + \dots$ serisinin kısmi toplamlarının neden sınırsız büyüdüğünü açıklayın. $1 - 1 + 1 - 1 + \dots$ serisinin bir toplamı var mıdır? Bir gerekçe verin.

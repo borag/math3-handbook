@@ -56,8 +56,8 @@ reviewed_by: ""
 
 ::: solution exr:bin-row-small
 1. Satırlar şöyledir: $1$; $1, 1$; $1, 2, 1$; $1, 3, 3, 1$; $1, 4, 6, 4, 1$; $1, 5, 10, 10, 5, 1$; $1, 6, 15, 20, 15, 6, 1$; $1, 7, 21, 35, 35, 21, 7, 1$; $1, 8, 28, 56, 70, 56, 28, 8, 1$.
-2. 8. satır her iki uçtan aynı okunur. Toplamı $2 (1 + 8 + 28 + 56) + 70 = 256$'dır. Alterne toplamı $2 (1 - 8 + 28 - 56) + 70 = 0$'dır. 4. satırın karelerinin toplamı $1 + 16 + 36 + 16 + 1 = 70 = \binom{8}{4}$'tür.
-3. 7. satırın en büyük iki elemanı $\binom{7}{3} = \binom{7}{4} = 35$'tir ve $k = 3 = (7 - 1)/2$ ile $k = 4$ yerlerindedir. 8. satırın en büyük elemanı tektir: ortadaki $\binom{8}{4} = 70$.
+2. 8\. satır her iki uçtan aynı okunur. Toplamı $2 (1 + 8 + 28 + 56) + 70 = 256$'dır. Alterne toplamı $2 (1 - 8 + 28 - 56) + 70 = 0$'dır. 4. satırın karelerinin toplamı $1 + 16 + 36 + 16 + 1 = 70 = \binom{8}{4}$'tür.
+3. 7\. satırın en büyük iki elemanı $\binom{7}{3} = \binom{7}{4} = 35$'tir ve $k = 3 = (7 - 1)/2$ ile $k = 4$ yerlerindedir. 8. satırın en büyük elemanı tektir: ortadaki $\binom{8}{4} = 70$.
 :::
 
 ::: solution exr:bin-lucas-small

@@ -29,7 +29,7 @@ Bir $R$-modül $M$ içinde, bütün $r \in R$ ve $m \in M$ için: $0m = 0$, $r0 
 :::
 
 ::: proof
-2. aksiyomdan $0m = (0 + 0)m = 0m + 0m$ olur ve iki yana $-(0m)$ eklemek $0m = 0$ verir. Aynı biçimde 1. aksiyom $r0 = r0 + r0$ verir, yani $r0 = 0$. Sonra $rm + (-r)m = (r + (-r))m = 0m = 0$ olur, bu yüzden $(-r)m = -(rm)$. $r = 1$ alın ve 4. aksiyomu kullanın: $(-1)m = -m$ bulunur.
+2\. aksiyomdan $0m = (0 + 0)m = 0m + 0m$ olur ve iki yana $-(0m)$ eklemek $0m = 0$ verir. Aynı biçimde 1. aksiyom $r0 = r0 + r0$ verir, yani $r0 = 0$. Sonra $rm + (-r)m = (r + (-r))m = 0m = 0$ olur, bu yüzden $(-r)m = -(rm)$. $r = 1$ alın ve 4. aksiyomu kullanın: $(-1)m = -m$ bulunur.
 :::
 
 ::: lean prop:modh-signs
@@ -92,7 +92,7 @@ Bir izomorfizmanın tersi, doğrusal dönüşümlerdekiyle aynı kısa ispatla, 
 4. $r \in R$ için $m \mapsto rm$ dönüşümü bir $M \to M$ homomorfizmasıdır. Burada $R$'nin değişmeli olması gerekir: $r(sm) = (rs)m = (sr)m = s(rm)$.
 :::
 
-3. örnek, A2, Bölüm 7'nin nedenidir. Operatörleri benzerliğe göre sınıflandırmak, $V_T$ biçimindeki $F[x]$-modülleri izomorfizma farkıyla sınıflandırmaktır. Bölüm 10 bunu Bölüm 9'un teorisiyle yapar.
+3\. örnek, A2, Bölüm 7'nin nedenidir. Operatörleri benzerliğe göre sınıflandırmak, $V_T$ biçimindeki $F[x]$-modülleri izomorfizma farkıyla sınıflandırmaktır. Bölüm 10 bunu Bölüm 9'un teorisiyle yapar.
 
 ::: check chk:modh-modules
 1. $\mathbb{Z}$, $\mathbb{Q}$'nün çarpımıyla $\mathbb{Q}$ üzerinde bir modül müdür? $\mathbb{Q}$, $\mathbb{Z}$ üzerinde bir modül müdür?

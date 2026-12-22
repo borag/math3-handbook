@@ -119,7 +119,7 @@ Blum, Floyd, Pratt, Rivest ve Tarjan her zaman yeterince iyi olan bir pivot buld
 8. değilse büyük anahtarlar arasında $k - \ell - e$ rankındaki anahtarı bu algoritmayla seçin
 :::
 
-5. satır her anahtarı $x$ ile karşılaştırır ve üç parçaya ayırma, anahtarlar tekrarlandığında yöntemi doğru tutar. Go kodu böyle üç yönlü bir testi tek karşılaştırma sayar.
+5\. satır her anahtarı $x$ ile karşılaştırır ve üç parçaya ayırma, anahtarlar tekrarlandığında yöntemi doğru tutar. Go kodu böyle üç yönlü bir testi tek karşılaştırma sayar.
 
 ```go file=examples/D12/sorting/sorting.go region=select
 func Select(a []int, k int) (int, int) {

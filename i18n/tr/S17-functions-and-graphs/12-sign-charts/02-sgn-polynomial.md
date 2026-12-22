@@ -28,7 +28,7 @@ Bir polinom eşitsizliğini çözmek için dört adım kullanırız.
 ::: example ex:sgn-poly-cubic (Kübik bir eşitsizlik)
 $x^3 + 2x^2 \ge 5x + 6$ eşitsizliğini çözün.
 
-1. adım $f(x) = x^3 + 2x^2 - 5x - 6 \ge 0$ verir. Polinom monik ve tam sayı katsayılıdır, bu yüzden @cor:rrt-monic gereği bir rasyonel kök $-6$'yı böler. Bölenleri deneriz ve $f(-1) = -1 + 2 + 5 - 6 = 0$ buluruz. $1, 2, -5, -6$ katsayılarının $x + 1$'e Horner yöntemiyle bölünmesi $1, 1, -6, 0$ verir, yani
+1\. adım $f(x) = x^3 + 2x^2 - 5x - 6 \ge 0$ verir. Polinom monik ve tam sayı katsayılıdır, bu yüzden @cor:rrt-monic gereği bir rasyonel kök $-6$'yı böler. Bölenleri deneriz ve $f(-1) = -1 + 2 + 5 - 6 = 0$ buluruz. $1, 2, -5, -6$ katsayılarının $x + 1$'e Horner yöntemiyle bölünmesi $1, 1, -6, 0$ verir, yani
 $$ f(x) = (x + 1)(x^2 + x - 6) = (x + 3)(x + 1)(x - 2). $$
 $-3$, $-1$ ve 2 kökleri birbirinden farklıdır ve $c = 1$'dir. @cor:sgn-alternate gereği sağdan sola işaretler $+$, $-$, $+$, $-$ olur. Çözüm kümesi $[-3, -1] \cup [2, \infty)$'dur.
 :::
@@ -103,7 +103,7 @@ $a < 0$ ve $b^2 - 4ad < 0$ ise her $x$ için $q(x) < 0$ olur. @pit:sgn-reversed-
 ::: example ex:sgn-poly-quartic (Kökü olmayan bir çarpan)
 $x^4 + x^3 < x + 1$ eşitsizliğini çözün.
 
-1. adım $x^4 + x^3 - x - 1 < 0$ verir. Terimleri gruplandırırız:
+1\. adım $x^4 + x^3 - x - 1 < 0$ verir. Terimleri gruplandırırız:
 $$ x^4 + x^3 - x - 1 = x^3(x + 1) - (x + 1) = (x + 1)(x^3 - 1) = (x + 1)(x - 1)(x^2 + x + 1). $$
 $x^2 + x + 1$ çarpanının diskriminantı $1 - 4 = -3 < 0$ ve baş katsayısı 1'dir. @prop:sgn-no-root gereği onu atabiliriz. Böylece eşitsizlik $(x + 1)(x - 1) < 0$ ile aynı çözümlere sahiptir ve @prop:dom-two-factors gereği çözüm kümesi $(-1, 1)$'dir. @fig:sgn-quartic grafiği gösteriyor.
 :::

@@ -119,7 +119,7 @@ Yeni formüller birbirine yakın sayıları çıkarmaz. $x = 10^{8}$ için 1. ma
 :::
 
 ::: hint exr:flp-dekker
-1. madde için $s \le s + y \le 2s$ ve yuvarlama sırayı ile $s$ ve $2s$ sayılarını korur. 2. madde için $t - s$ kesindir, bu yüzden $(t - s) - y = t - (s + y)$, @lem:flp-two-sum gereğince $F$ içinde olan $\operatorname{fl}(s + y)$ yuvarlama hatasının eksilisidir. 5. satırdaki çıkarma da $F$'nin bir elemanını yuvarlar ve bu hiçbir şeyi değiştirmez.
+1\. madde için $s \le s + y \le 2s$ ve yuvarlama sırayı ile $s$ ve $2s$ sayılarını korur. 2. madde için $t - s$ kesindir, bu yüzden $(t - s) - y = t - (s + y)$, @lem:flp-two-sum gereğince $F$ içinde olan $\operatorname{fl}(s + y)$ yuvarlama hatasının eksilisidir. 5. satırdaki çıkarma da $F$'nin bir elemanını yuvarlar ve bu hiçbir şeyi değiştirmez.
 :::
 
 ::: hint exr:flp-running-bound
@@ -127,5 +127,5 @@ $t_i (1 + \epsilon_i) = x \hat{q}_{i + 1}$ eşitliğinden $\lvert t_i \rvert \le
 :::
 
 ::: hint exr:flp-root-condition
-1. madde için $p'(r) \ne 0$ olduğundan $p$, $r$ noktasında işaret değiştirir. $p(r - \rho) p(r + \rho) < 0$ ve $[r - \rho, r + \rho]$ üzerinde $p' \ne 0$ olacak biçimde $\rho > 0$ seçin. Küçük $\lvert t \rvert$ için aynısı $p_t$ için de geçerlidir ve ara değer teoremi ile monotonluk tek bir kök verir. O zaman ortalama değer teoremi gereğince $0 = p_t(r(t)) - p(r) = p'(\xi)(r(t) - r) + t\, r(t)^{k}$; $t$'ye bölün ve $t \to 0$ alın. 3. madde için çift katlı bir kökün yakınında $p(x) \approx \frac{1}{2} p''(r)(x - r)^2$.
+1\. madde için $p'(r) \ne 0$ olduğundan $p$, $r$ noktasında işaret değiştirir. $p(r - \rho) p(r + \rho) < 0$ ve $[r - \rho, r + \rho]$ üzerinde $p' \ne 0$ olacak biçimde $\rho > 0$ seçin. Küçük $\lvert t \rvert$ için aynısı $p_t$ için de geçerlidir ve ara değer teoremi ile monotonluk tek bir kök verir. O zaman ortalama değer teoremi gereğince $0 = p_t(r(t)) - p(r) = p'(\xi)(r(t) - r) + t\, r(t)^{k}$; $t$'ye bölün ve $t \to 0$ alın. 3. madde için çift katlı bir kökün yakınında $p(x) \approx \frac{1}{2} p''(r)(x - r)^2$.
 :::

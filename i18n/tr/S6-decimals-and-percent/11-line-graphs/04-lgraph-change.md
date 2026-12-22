@@ -22,7 +22,7 @@ reviewed_by: ""
 Fasulye bitkisinin çizgi grafiği. Her parçanın altındaki kesikli basamak o haftanın uzamasını gösterir: 1.5, 2.5, 4.5, 3.5, 1.5 ve 0.5 cm. 2. haftadan 3. haftaya giden parça en diktir ve basamağı en yüksektir.
 :::
 
-2. haftadan 3. haftaya giden parça en diktir ve uzaması, 4.5 cm, en büyüktür. Bu bir rastlantı değildir.
+2\. haftadan 3. haftaya giden parça en diktir ve uzaması, 4.5 cm, en büyüktür. Bu bir rastlantı değildir.
 
 ::: proposition prop:lgraph-steep (Daha dik, daha çok değişim demektir)
 Zamanlar arasındaki aralıkların eşit ve ölçeğin düzgün olduğu bir çizgi grafiğinde her parça, kendi zamanındaki ölçüm değişimi kadar yukarı çıkar. Bu yüzden yukarı çıkan parçaların en diki en büyük artışı, yatay bir parça ise değişim olmadığını gösterir.

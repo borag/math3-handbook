@@ -146,7 +146,7 @@ $3^k\mathbb{Z}_3$ alt grupları $\mathbb{Z}_3 \to \mathbb{Z}/3^k$ dönüşümün
 ::: solution exr:igal-two-power-field
 $F$'nin bir $F'$ alt cismi, içerdiği $\mathbb{F}_{p^{2^j}}$ cisimlerinin birleşimidir, çünkü her $x \in F'$ bir $\mathbb{F}_{p^{2^j}}$ üretir. Bu $j$ değerleri $0, 1, 2, \dots$ dizisinin bir başlangıç dilimidir. Bu dilim bütün $j$'leri içeriyorsa $F' = F$ olur. Değilse bir $J$'de durur ve $F' = \mathbb{F}_{p^{2^J}}$ olur.
 
-3. dereceden bir eleman $\mathbb{F}_{p^3}$'ü üretirdi ve bu cisim bir $\mathbb{F}_{p^{2^j}}$ içinde ancak $3 \mid 2^j$ ise yer alır. $p \equiv 1 \pmod 3$ için devirli $\mathbb{F}_p^\times$ grubunun mertebesi 3'e bölünür, dolayısıyla üzerinde küp alma örten değildir. Küp olmayan bir $a$ alın. O zaman $x^3 - a$ polinomunun $\mathbb{F}_p$ içinde kökü yoktur, dolayısıyla indirgenemezdir. Kökleri 3. derecedendir ve hiçbiri $F$ içinde değildir.
+3\. dereceden bir eleman $\mathbb{F}_{p^3}$'ü üretirdi ve bu cisim bir $\mathbb{F}_{p^{2^j}}$ içinde ancak $3 \mid 2^j$ ise yer alır. $p \equiv 1 \pmod 3$ için devirli $\mathbb{F}_p^\times$ grubunun mertebesi 3'e bölünür, dolayısıyla üzerinde küp alma örten değildir. Küp olmayan bir $a$ alın. O zaman $x^3 - a$ polinomunun $\mathbb{F}_p$ içinde kökü yoktur, dolayısıyla indirgenemezdir. Kökleri 3. derecedendir ve hiçbiri $F$ içinde değildir.
 :::
 
 ::: solution exr:igal-krull1928

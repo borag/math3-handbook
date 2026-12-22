@@ -75,7 +75,7 @@ $7$, $-0.5$, $\frac{1}{5}$, $10$ ve $2$.
 :::
 
 ::: solution exr:rtx-compare
-30. kuvvetler $2^{15} = 32\,768$, $3^{10} = 59\,049$ ve $5^{6} = 15\,625$'tir. Sayılar pozitiftir ve @prop:rtx-power-order kuvvetlerin sırasını korur. Demek ki $5^{1/5} < 2^{1/2} < 3^{1/3}$ olur.
+30\. kuvvetler $2^{15} = 32\,768$, $3^{10} = 59\,049$ ve $5^{6} = 15\,625$'tir. Sayılar pozitiftir ve @prop:rtx-power-order kuvvetlerin sırasını korur. Demek ki $5^{1/5} < 2^{1/2} < 3^{1/3}$ olur.
 :::
 
 ::: solution exr:rtx-equations-rational

@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:nq-gap
 1. $N(\frac32) = \frac{9/4 + 2}{3} = \frac{17}{12}$ ve $\left(\frac{17}{12}\right)^2 = \frac{289}{144} > \frac{288}{144} = 2$.
-2. 3. madde. İspatı, karesi 2 olan bir üst sınırın bulunmadığını kullanır. Yeni küme için 2 üst sınırının karesi 4'tür, yani tanımdaki sınırdır; bu yüzden ispatın iki durumundan hiçbiri uygulanmaz. $N$'nin yerini alan $\frac{b^2 + 4}{2b}$ dönüşümü 2'yi 2'ye gönderir ve daha küçük bir sınır vermez.
+2. 3\. madde. İspatı, karesi 2 olan bir üst sınırın bulunmadığını kullanır. Yeni küme için 2 üst sınırının karesi 4'tür, yani tanımdaki sınırdır; bu yüzden ispatın iki durumundan hiçbiri uygulanmaz. $N$'nin yerini alan $\frac{b^2 + 4}{2b}$ dönüşümü 2'yi 2'ye gönderir ve daha küçük bir sınır vermez.
 3. 1 sayısı bir üst sınırdır. $b < 1$ olsun. O zaman $\frac{b + 1}{2}$ kümededir ve $b$'den büyüktür, dolayısıyla $b$ bir üst sınır değildir. Yani 1, en küçük üst sınırdır. Her $q < 1$ için $\frac{q + 1}{2}$ daha büyük bir elemandır, bu yüzden kümenin en büyük elemanı yoktur.
 :::
 
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:nq-lean
-1. 1. aksiyom, yani ardıl dönüşümünün birebir olduğunu söyleyen aksiyom: `succ n = succ m` eşitliğinden `n = m` sonucunu verir.
+1. 1\. aksiyom, yani ardıl dönüşümünün birebir olduğunu söyleyen aksiyom: `succ n = succ m` eşitliğinden `n = m` sonucunu verir.
 2. Hedef `add (succ m) (succ k) = succ (add m (succ k))` biçimindedir. `add_succ` ile yeniden yazma sol tarafı `succ (add (succ m) k)` yapar, sonra `ih` hipotezi uygulanır.
 3. `2` yazdırır. $10/(-4)$ bölümü en sade biçimde $-5/2$'dir. Payda `ℕ` tipinde olduğu için işaret paya girer.
 :::
@@ -118,7 +118,7 @@ Sol taraf $(a' + b) + (c + d') = (a' + d') + (b + c)$ olur. $b + c$'yi sadeleşt
 
 ::: solution exr:nq-minus-times-minus
 1. $x \cdot 0 = x(0 + 0) = x \cdot 0 + x \cdot 0$. İki tarafa $-(x \cdot 0)$ ekleyerek $0 = x \cdot 0$ bulun. Sonra $(-x)y + xy = (-x + x)y = 0 \cdot y = 0$. $u + v = 0$ olan bir $v$ sayısı $-u$'dur, çünkü $v = v + (u + (-u)) = (v + u) + (-u) = -u$. Yani $(-x)y = -(xy)$. Sonra, kuralı iki kez ve @chk:nq-int sonucunu kullanarak $(-x)(-y) = -(x(-y)) = -(-(xy)) = xy$.
-2. 1. maddenin ispatı yalnızca 1. ve 2. kuralları kullanır, bu yüzden $\odot$ için de geçerlidir. Her tam sayı, $m \in \mathbb{N}$ için $m$ veya $-m$ biçimindedir (@prop:int-from-pairs). $m, n \in \mathbb{N}$ için:
+2. 1\. maddenin ispatı yalnızca 1. ve 2. kuralları kullanır, bu yüzden $\odot$ için de geçerlidir. Her tam sayı, $m \in \mathbb{N}$ için $m$ veya $-m$ biçimindedir (@prop:int-from-pairs). $m, n \in \mathbb{N}$ için:
 $$ (-m) \odot n = -(m \odot n) = -(mn) = (-m)n, \qquad (-m) \odot (-n) = m \odot n = mn = (-m)(-n) , $$
 ve $m \odot (-n) = m(-n)$ aynı biçimde bulunur.
 3. Olağan kurallara uyan ve $\mathbb{N}$'nin çarpımını genişleten, $\mathbb{Z}$ üzerindeki her çarpma $(-1)(-1) = 1$ vermek zorundadır. Kural dağılma özelliğinin zorunlu kıldığı bir sonuçtur, bir anlaşma değildir.

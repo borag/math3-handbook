@@ -191,6 +191,9 @@ Approved for the whole book (all volumes, the registry, titles and citations). T
 19. coin letters in formulas stay H/T as in the English; prose says tura / yazı.
 20. direction: "yön"; "doğrultu" only for the orientation-free direction of a line.
 21. Notation in `\text{}` that names a function stays English (G2 `\text{area}`).
+- A line must not begin with a number and a dot that is not a list number: "2. madde …" is shown as a list item. Write
+  "Madde 2 …" or put a backslash before the dot: `2\. madde …`; in a list item `3. 2\. madde …`.
+- "Commutes with" is "… ile değişmelidir / değişmeli olan", never "… ile değişir / değişen" (varies with).
 
 ## 5. Front matter
 

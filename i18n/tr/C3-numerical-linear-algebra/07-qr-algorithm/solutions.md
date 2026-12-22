@@ -57,7 +57,7 @@ $(2, 1)$ ilk sütunu, satırları $\sqrt 5$ üzerinden $(2, -1)$ ve $(1, 2)$ ola
 :::
 
 ::: solution exr:qra-hessenberg-cost
-1. adımda $m = 3$ olur: soldan $4 \cdot 3 \cdot 4 = 48$ flop, sağdan 48 flop. 2. adımda $m = 2$ olur: $4 \cdot 2 \cdot 3 = 24$ ve $4 \cdot 2 \cdot 4 = 32$. Toplam 152 ($H$'nin yalnızca güncellemeleri; $Q$ biriktirilmiyor), $10 \cdot 64 / 3 \approx 213$ değerinin altındadır, çünkü küçük $n$ için düşük mertebeden terimler önem taşır.
+1\. adımda $m = 3$ olur: soldan $4 \cdot 3 \cdot 4 = 48$ flop, sağdan 48 flop. 2. adımda $m = 2$ olur: $4 \cdot 2 \cdot 3 = 24$ ve $4 \cdot 2 \cdot 4 = 32$. Toplam 152 ($H$'nin yalnızca güncellemeleri; $Q$ biriktirilmiyor), $10 \cdot 64 / 3 \approx 213$ değerinin altındadır, çünkü küçük $n$ için düşük mertebeden terimler önem taşır.
 :::
 
 ::: solution exr:qra-block-complex

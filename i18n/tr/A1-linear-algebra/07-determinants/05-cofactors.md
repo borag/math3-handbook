@@ -29,7 +29,7 @@ $$ \det A = a_{1j}C_{1j} + a_{2j}C_{2j} + \dots + a_{nj}C_{nj} . $$ {#eq:cofacto
 :::
 
 ::: proof
-1. satırla başlayalım. 1. satır $a_{11}\mathbf{e}_1 + \dots + a_{1n}\mathbf{e}_n$ olduğundan, 1. kurala göre $\det A = \sum_j a_{1j} \det B_j$ olur. Burada $B_j$, $A$'nın 1. satırı $\mathbf{e}_j$ ile değiştirilmiş hâlidir. $B_j$ içinde, $j$. sütunda 1'in altını temizlemek için 1. satırın katlarını diğer satırlardan çıkarırız. Bu, $\det B_j$ değerini değiştirmez (@prop:axiom-consequences). Sonra $j$. sütunu, komşu sütunların $j - 1$ kez yer değiştirmesiyle öne alırız. @prop:det-transpose gereği her yer değiştirme işareti değiştirir. Sonuç şu blok matristir:
+1\. satırla başlayalım. 1. satır $a_{11}\mathbf{e}_1 + \dots + a_{1n}\mathbf{e}_n$ olduğundan, 1. kurala göre $\det A = \sum_j a_{1j} \det B_j$ olur. Burada $B_j$, $A$'nın 1. satırı $\mathbf{e}_j$ ile değiştirilmiş hâlidir. $B_j$ içinde, $j$. sütunda 1'in altını temizlemek için 1. satırın katlarını diğer satırlardan çıkarırız. Bu, $\det B_j$ değerini değiştirmez (@prop:axiom-consequences). Sonra $j$. sütunu, komşu sütunların $j - 1$ kez yer değiştirmesiyle öne alırız. @prop:det-transpose gereği her yer değiştirme işareti değiştirir. Sonuç şu blok matristir:
 $$ \begin{bmatrix} 1 & \mathbf{0} \\ \mathbf{0} & M \end{bmatrix} , $$
 burada $M$, $A$'nın 1. satırı ve $j$. sütunu olmadan hâlidir. Bu blok matrisin determinantı, $M$'nin fonksiyonu olarak, $n - 1$ boyutu için üç kuralı sağlar. Bu yüzden @thm:det-unique gereği bu determinant $\det M = M_{1j}$ olur. Böylece $\det B_j = (-1)^{j-1} M_{1j} = (-1)^{1+j} M_{1j} = C_{1j}$ bulunur. Bu, $i = 1$ için @eq:cofactor-row eşitliğini ispatlar.
 

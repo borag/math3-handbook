@@ -57,7 +57,7 @@ $W$ tersinir bir $n \times n$ matris olsun ve $1 \le p \le \infty$ için $q$ eş
 
 1. 1-normu için $|y^* x|$ ifadesini $\max_i |y_i| \sum_i |x_i|$ ile sınırlayın ve uygun bir $k$ için $x = e_k$ seçin.
 2. $\infty$-normu için $y_i \ne 0$ olan yerlerde $x_i = y_i / |y_i|$ seçin.
-3. 1. maddeyi ve @lem:cond-rank-one lemmasını kullanarak $ab^*$ matrisi için $\lVert ab^* \rVert_1 = \lVert a \rVert_1 \lVert b \rVert_\infty$ olduğunu gösterin.
+3. 1\. maddeyi ve @lem:cond-rank-one lemmasını kullanarak $ab^*$ matrisi için $\lVert ab^* \rVert_1 = \lVert a \rVert_1 \lVert b \rVert_\infty$ olduğunu gösterin.
 :::
 
 ::: exercise exr:cond-frobenius {level=2}

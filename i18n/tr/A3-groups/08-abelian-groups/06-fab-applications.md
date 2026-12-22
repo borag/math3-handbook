@@ -54,7 +54,7 @@ Bu yüzden asal kuvvetler için $U(p^k)$'yi bulmak yeterlidir. $U(p^k)$ grubunun
    $$ U(2^k) = \langle -1 \rangle \times \langle 5 \rangle \cong \mathbb{Z}/2 \times \mathbb{Z}/2^{k-2} . $$
 :::
 
-1. maddesinin ispatı $1 + p$'nin mertebesine ihtiyaç duyar.
+1\. maddesinin ispatı $1 + p$'nin mertebesine ihtiyaç duyar.
 
 ::: lemma lem:fab-one-plus-p ($1 + p$'nin kuvvetleri)
 $p$ bir tek asal olsun. Her $j \geq 0$ için
@@ -72,7 +72,7 @@ $p$ tek olduğu için $p$, $\binom{p}{2} = p(p-1)/2$'yi böler, bu yüzden üç�
 
 $g$, $p$ modülünde bir ilkel kök olsun ve $m$, $g$'nin $U(p^k)$'daki mertebesi olsun. $g^m \equiv 1 \pmod{p^k}$ ise $p$ modülünde de aynı olur, bu yüzden $p - 1$, $m$'yi böler. @prop:grp-order-of-power gereğince $h = g^{m/(p-1)}$ elemanının $U(p^k)$'daki mertebesi $p - 1$'dir. $h$ ve $1 + p$ elemanlarının mertebeleri olan $p - 1$ ve $p^{k-1}$ aralarında asaldır ve $U(p^k)$ değişmelidir, bu yüzden $h(1 + p)$ elemanının mertebesi $p^{k-1}(p - 1)$ olur (@prop:sdp-order-lcm). Bu sayı $|U(p^k)|$'dır, dolayısıyla $U(p^k)$ devirlidir.
 
-2. madde. $U(2) = \{1\}$ ve $U(4) = \{1, 3\}$. $k \geq 3$ için @exr:fab-units-two, $5$'in $2^k$ modülünde mertebesinin $2^{k-2}$ olduğunu gösterir. $5$'in her kuvveti 4 modülünde $1$'e denktir ve $2^k$ modülündeki kalanlardan 4 modülünde $1$'e denk olan tam olarak $2^{k-2}$ tane vardır. Demek ki $\langle 5 \rangle$ bu kalanların kümesidir. $-1$ tersinir elemanı 4 modülünde $3$'e denktir, bu yüzden $\langle -1 \rangle \cap \langle 5 \rangle = \{1\}$ olur. İki alt grubun $2 \cdot 2^{k-2} = 2^{k-1} = |U(2^k)|$ çarpımı vardır ve $U(2^k)$ değişmelidir. @thm:sdp-internal-direct gereğince $U(2^k)$ bunların iç direkt çarpımıdır.
+2\. madde. $U(2) = \{1\}$ ve $U(4) = \{1, 3\}$. $k \geq 3$ için @exr:fab-units-two, $5$'in $2^k$ modülünde mertebesinin $2^{k-2}$ olduğunu gösterir. $5$'in her kuvveti 4 modülünde $1$'e denktir ve $2^k$ modülündeki kalanlardan 4 modülünde $1$'e denk olan tam olarak $2^{k-2}$ tane vardır. Demek ki $\langle 5 \rangle$ bu kalanların kümesidir. $-1$ tersinir elemanı 4 modülünde $3$'e denktir, bu yüzden $\langle -1 \rangle \cap \langle 5 \rangle = \{1\}$ olur. İki alt grubun $2 \cdot 2^{k-2} = 2^{k-1} = |U(2^k)|$ çarpımı vardır ve $U(2^k)$ değişmelidir. @thm:sdp-internal-direct gereğince $U(2^k)$ bunların iç direkt çarpımıdır.
 :::
 
 ::: corollary cor:fab-units-cyclic ($U(n)$ ne zaman devirlidir?)

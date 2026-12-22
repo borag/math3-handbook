@@ -33,7 +33,7 @@ Goldwasser ve Kilian teoremi bir algoritmaya dönüştürdü [@goldwasser1999]. 
 3. $kP \neq O$ olan bir $P$ noktası bulun. O zaman $q(kP) = O$ olur. Bir hesap başarısız olursa $N$ bileşiktir.
 4. $q$'nun asal olduğunu aynı yolla ispatlayın.
 
-2. adım kaç eğri ister? Mertebeler, @thm:ecff-hasse aralığına yayılır. $k$, mertebenin küçük bir sınırın altındaki asallardan oluşan kısmı olsun, böylece $q$, $N/k$'ya yakın olur. [[prime-number-theorem|Asal sayı teoremi]] gereğince bu büyüklükte rastgele bir sayı yaklaşık $1/\ln N$ olasılıkla asaldır. Küçük çarpanları atıldıktan sonra bu olasılık daha da artar. Yani arama $\ln N$ mertebesinde eğri dener ve her eğrinin noktaları ayrıca sayılır.
+2\. adım kaç eğri ister? Mertebeler, @thm:ecff-hasse aralığına yayılır. $k$, mertebenin küçük bir sınırın altındaki asallardan oluşan kısmı olsun, böylece $q$, $N/k$'ya yakın olur. [[prime-number-theorem|Asal sayı teoremi]] gereğince bu büyüklükte rastgele bir sayı yaklaşık $1/\ln N$ olasılıkla asaldır. Küçük çarpanları atıldıktan sonra bu olasılık daha da artar. Yani arama $\ln N$ mertebesinde eğri dener ve her eğrinin noktaları ayrıca sayılır.
 
 Her adım sayıyı kabaca $k$'ya böler, bu yüzden zincirin yaklaşık $\log N$ halkası vardır. Zincir, deneme bölmesiyle işlenecek kadar küçük bir asalda biter. Halkaların eğrilerle ve noktalarla birlikte listesi bir **eliptik eğri asallık ispatı** (elliptic curve primality proving) sertifikasıdır. Herkes onu halka başına birkaç katla kontrol edebilir. Bu, sertifikanın bulunmasından çok daha hızlıdır.
 

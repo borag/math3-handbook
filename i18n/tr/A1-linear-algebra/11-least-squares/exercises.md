@@ -62,14 +62,14 @@ $A$'nın sütunları $(1, 2, 2)$ ve $(3, 0, 3)$ olsun ve $\mathbf{b} = (1, 1, 1)
 Bir nicelik $y = C e^{kt}$ gibi büyüyor. Veriler $(0, 2)$, $(1, 3)$ ve $(2, 7)$.
 
 1. Logaritma alarak $\ln y = \ln C + k\,t$ doğrusal modelini elde edin ve onu bir regresyon doğrusuyla uydurun. $C$ ve $k$ değerlerini üç anlamlı basamakla verin.
-2. 1. kısmın uydurması $y$'nin değil, $\ln y$'nin hatalarını küçültür. Bu uydurmanın $y$'nin küçük değerlerine, $y$'nin kendisini uydurmanın vereceğinden neden daha fazla ağırlık verdiğini açıklayın.
+2. 1\. kısmın uydurması $y$'nin değil, $\ln y$'nin hatalarını küçültür. Bu uydurmanın $y$'nin küçük değerlerine, $y$'nin kendisini uydurmanın vereceğinden neden daha fazla ağırlık verdiğini açıklayın.
 :::
 
 ::: exercise exr:lsq-fourier-small {level=2}
 $N = 6$ alın ve $t_k = k\pi/3$ noktalarındaki $\mathbf{f} = (3, 1, 1, 1, 1, 1)$ örneklerini düşünün.
 
 1. Ayrık Fourier katsayılarını bulun: $a_0$, $a_1$, $b_1$, $a_2$ ve $b_2$.
-2. 1. dereceden ve 2. dereceden en iyi trigonometrik polinomların hata karelerinin toplamını @thm:lsq-best-trigonometric ile bulun.
+2. 1\. dereceden ve 2. dereceden en iyi trigonometrik polinomların hata karelerinin toplamını @thm:lsq-best-trigonometric ile bulun.
 3. $\mathbf{f}$'nin 2. dereceden sonra kalan kısmı $\mathbf{c}_3 = (1, -1, 1, -1, 1, -1)$ vektörünün bir katıdır. Katı bulun ve $\mathbf{c}_3$ katsayısının neden $\frac{2}{N}\mathbf{f} \cdot \mathbf{c}_3$ değil, $\frac{1}{N}\mathbf{f} \cdot \mathbf{c}_3$ olduğunu @pit:lsq-aliasing ile açıklayın.
 :::
 

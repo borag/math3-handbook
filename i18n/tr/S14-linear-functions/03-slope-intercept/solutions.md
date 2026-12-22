@@ -158,11 +158,11 @@ Demek ki $x$-kesişimi ancak ve ancak $m \neq 0$ ise vardır.
 :::
 
 ::: hint exr:yeq-multiples
-1. madde için iki tarafı 2 ile çarpın ve 2'ye bölün. 2. madde için bir ikilinin iki denklemi de sağladığını varsayın ve sol tarafları karşılaştırın.
+1\. madde için iki tarafı 2 ile çarpın ve 2'ye bölün. 2. madde için bir ikilinin iki denklemi de sağladığını varsayın ve sol tarafları karşılaştırın.
 :::
 
 ::: solution exr:yeq-multiples
 1. $px + qy = r$ ise iki tarafı 2 ile çarpmak $2px + 2qy = 2r$ verir. $2px + 2qy = 2r$ ise iki tarafı 2'ye bölmek $px + qy = r$ verir. Böylece bir ikili, ancak ve ancak öbür denklemi sağlıyorsa bir denklemi sağlar.
 2. $(x, y)$ ikilisinin ikisini de sağladığını varsayın. O zaman $r = px + qy = s$, yani $r = s$ olur. Bu yanlıştır. Demek ki ortak çözüm yoktur.
-3. 1. maddede iki denklemin grafiği aynıdır: aynı doğruyu anlatırlar. 2. maddede iki doğrunun ortak noktası yoktur. $q \neq 0$ iken iki doğrunun da eğimi $-\tfrac{p}{q}$ olur ve $y$-kesişimleri $\tfrac{r}{q}$ ile $\tfrac{s}{q}$ farklıdır.
+3. 1\. maddede iki denklemin grafiği aynıdır: aynı doğruyu anlatırlar. 2. maddede iki doğrunun ortak noktası yoktur. $q \neq 0$ iken iki doğrunun da eğimi $-\tfrac{p}{q}$ olur ve $y$-kesişimleri $\tfrac{r}{q}$ ile $\tfrac{s}{q}$ farklıdır.
 :::

@@ -27,7 +27,7 @@ Bir doğruluk tablosu bir formülün totoloji olup olmadığına karar verir ve 
 
 @sec:pnd-trees kısmında tanımlanan doğal çıkarımın dört özelliği de vardır. @sec:pnd-checking kısmı 2. özellik için algoritmayı verir, Bölüm 4 de 3. ve 4. özellikleri ispatlar. 2. özellik, Lean gibi bir ispat asistanının ihtiyaç duyduğu özelliktir: F4 matematik teoremlerini Lean'de ifade eder ve Lean her ispatı bu türden bir programla kontrol eder.
 
-1. ve 2. özellikler bir ispatın nasıl bulunacağı hakkında hiçbir şey söylemez. Bir totolojinin türetimi, yukarıdaki $\varphi \to \varphi$ örneğindeki gibi, tablosundan çok daha kısa olabilir. Ama her totoloji için kısa bir ispat bulan bir yöntem bilinmez ve Bölüm 2'nin SAT ile ilgili soruları burada yeni bir biçimde geri gelir. Bu kitap onları daha fazla ele almaz.
+1\. ve 2. özellikler bir ispatın nasıl bulunacağı hakkında hiçbir şey söylemez. Bir totolojinin türetimi, yukarıdaki $\varphi \to \varphi$ örneğindeki gibi, tablosundan çok daha kısa olabilir. Ama her totoloji için kısa bir ispat bulan bir yöntem bilinmez ve Bölüm 2'nin SAT ile ilgili soruları burada yeni bir biçimde geri gelir. Bu kitap onları daha fazla ele almaz.
 
 ## İki dil
 

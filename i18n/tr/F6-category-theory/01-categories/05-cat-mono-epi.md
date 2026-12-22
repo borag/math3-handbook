@@ -108,7 +108,7 @@ $\mathsf{Grp}$ içinde bir morfizma, ancak ve ancak örten ise epimorfizmadır.
 
 $X$, $K$'nin $H$ içindeki $yK$ sol yan kümelerinin kümesi ile yeni bir $\infty$ noktasının birleşimi olsun. $\operatorname{Sym}(X)$, $X$'in birebir örten dönüşümlerinin grubu olsun. $g_1 \colon H \to \operatorname{Sym}(X)$ dönüşümünü $g_1(h)(yK) = hyK$ ve $g_1(h)(\infty) = \infty$ ile tanımlayın. Bu, $H$'nin kendi yan kümeleri üzerindeki etkisidir, bu yüzden $g_1$ bir homomorfizmadır. $\sigma \in \operatorname{Sym}(X)$, $K$ yan kümesi ile $\infty$ noktasını yer değiştirsin ve öbür noktaları sabit bıraksın. $g_2(h) = \sigma \, g_1(h) \, \sigma^{-1}$ olsun. Bir homomorfizmanın eşlemesi yine bir homomorfizmadır.
 
-$k \in K$ için $g_1(k)$ birebir örten dönüşümü $K$'yi ve $\infty$'u sabit bırakır ve öbür yan kümeleri kendi aralarında eşler. Bu yüzden $\sigma$ ile değişir ve $g_2(k) = g_1(k)$ olur. Dolayısıyla $g_1 \circ f = g_2 \circ f$.
+$k \in K$ için $g_1(k)$ birebir örten dönüşümü $K$'yi ve $\infty$'u sabit bırakır ve öbür yan kümeleri kendi aralarında eşler. Bu yüzden $\sigma$ ile değişmelidir ve $g_2(k) = g_1(k)$ olur. Dolayısıyla $g_1 \circ f = g_2 \circ f$.
 
 $h \notin K$ olan bir $h \in H$ alın. O zaman $hK \neq K$, yani $\sigma$, $hK$'yi sabit bırakır ve şu geçerlidir:
 $$ g_2(h)(\infty) = \sigma(g_1(h)(K)) = \sigma(hK) = hK \neq \infty = g_1(h)(\infty) . $$

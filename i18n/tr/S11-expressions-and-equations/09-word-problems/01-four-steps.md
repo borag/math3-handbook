@@ -30,7 +30,7 @@ $$
 Adım 4. Sözle cevaplayın ve hikâyeye göre kontrol edin. Kulüp 17 forma sipariş etti. Kontrol: 17 forma $17 \cdot 6 = 102$ avro tutar, teslimatla birlikte fatura $102 + 15 = 117$ avro olur. Bu, hikâyedeki faturadır.
 :::
 
-2. adımda faturayı iki yolla yazdık. Yollardan biri hesaplanan faturadır: $6n + 15$. Öbürü hikâyenin verdiği faturadır: 117. Denklem, iki yolun da aynı avro sayısını verdiğini söyler. Bir hikâye için bunu yapan denklemin bir adı vardır.
+2\. adımda faturayı iki yolla yazdık. Yollardan biri hesaplanan faturadır: $6n + 15$. Öbürü hikâyenin verdiği faturadır: 117. Denklem, iki yolun da aynı avro sayısını verdiğini söyler. Bir hikâye için bunu yapan denklemin bir adı vardır.
 
 ::: definition def:wor-model (Model) {lean="none: a word of school language for an equation that stands for a story, not a statement"}
 Bir hikâyenin **model**i, hikâyenin yerine geçen bir denklemdir. İçindeki her harf, birimiyle birlikte hikâyeden bir sayıdır ve iki taraf aynı miktarı iki yolla söyler. Buna **matematiksel model** de deriz.

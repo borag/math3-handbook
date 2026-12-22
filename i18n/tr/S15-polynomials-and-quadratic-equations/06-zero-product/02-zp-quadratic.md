@@ -50,7 +50,7 @@ Girişteki örnek bir yöntem gösteriyor. Onu bir adım listesi olarak yazalım
 4. Birinci dereceden denklemlerin her birini çözün.
 5. Her kökü ilk denklemde kontrol edin.
 
-5. adım mantık açısından gerekli değildir, çünkü her adım denk bir denklem verir. Ama hesap hatalarını bulur ve çok az zaman alır.
+5\. adım mantık açısından gerekli değildir, çünkü her adım denk bir denklem verir. Ama hesap hatalarını bulur ve çok az zaman alır.
 
 ::: example ex:zp-factor-1
 $x^2 - x - 6 = 0$ denklemini çözün.
@@ -69,11 +69,11 @@ $y = x^2 - x - 6$ grafiği $x$ ekseniyle iki kökte kesişir: $-2$ ve 3. $y$ eks
 ::: example ex:zp-factor-2
 $2x^2 + 5x = 3$ denklemini çözün.
 
-1. adım: $2x^2 + 5x - 3 = 0$. 2. adım: Bölüm 5'teki yönteme göre çarpımı $2 \cdot (-3) = -6$, toplamı 5 olan iki sayı ararız. Bunlar 6 ve $-1$'dir, öyleyse
+1\. adım: $2x^2 + 5x - 3 = 0$. 2. adım: Bölüm 5'teki yönteme göre çarpımı $2 \cdot (-3) = -6$, toplamı 5 olan iki sayı ararız. Bunlar 6 ve $-1$'dir, öyleyse
 $$ 2x^2 + 5x - 3 = 2x^2 + 6x - x - 3 = 2x(x + 3) - (x + 3) = (2x - 1)(x + 3). $$
-3. ve 4. adımlar: $2x - 1 = 0$ ya da $x + 3 = 0$, yani $x = \frac{1}{2}$ ya da $x = -3$.
+3\. ve 4. adımlar: $2x - 1 = 0$ ya da $x + 3 = 0$, yani $x = \frac{1}{2}$ ya da $x = -3$.
 
-5. adım: $2 \cdot \frac{1}{4} + \frac{5}{2} = \frac{1}{2} + \frac{5}{2} = 3$ ve $2 \cdot 9 - 15 = 3$.
+5\. adım: $2 \cdot \frac{1}{4} + \frac{5}{2} = \frac{1}{2} + \frac{5}{2} = 3$ ve $2 \cdot 9 - 15 = 3$.
 :::
 
 ::: example ex:zp-factor-3

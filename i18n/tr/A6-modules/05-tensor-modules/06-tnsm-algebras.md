@@ -50,7 +50,7 @@ Aynı yöntem, değişmeli her $R$-cebiri $A$ için $A \otimes_R R[y] \cong A[y]
 
 ## Matris cebirleri
 
-3. madde değişmeli cebirler ister. Bu yüzden burada dönüşümü A2'nin Kronecker çarpımı (@def:tp-kronecker) verir.
+3\. madde değişmeli cebirler ister. Bu yüzden burada dönüşümü A2'nin Kronecker çarpımı (@def:tp-kronecker) verir.
 
 ::: proposition prop:tnsm-matrix-algebras (Matris cebirleri)
 $k$ bir cisim olsun. $\kappa(A \otimes B) = A \otimes B$ (Kronecker çarpımı) ile verilen $\kappa : M_m(k) \otimes_k M_n(k) \to M_{mn}(k)$ dönüşümü bir $k$-cebiri izomorfizmasıdır.

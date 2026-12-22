@@ -99,7 +99,7 @@ $(P - I)\mathbf{q} = \mathbf{0}$ denkleminin ilk iki satırı $-0.2q_1 + 0.1q_2 
 ::: solution exr:mk-pagerank-three
 1. $M = \begin{bmatrix} 0 & \tfrac12 & 1 \\ 1 & 0 & 0 \\ 0 & \tfrac12 & 0 \end{bmatrix}$. $M\mathbf{r} = \mathbf{r}$ denklemleri $r_2 = r_1$ ve $r_3 = r_2/2$ verir, yani $\mathbf{r} = (0.4, 0.4, 0.2)$.
 2. Denklemler $r_1 = \tfrac14 r_2 + \tfrac12 r_3 + \tfrac16$, $r_2 = \tfrac12 r_1 + \tfrac16$ ve $r_3 = \tfrac14 r_2 + \tfrac16$'dır. İkinciyi üçüncüye, ikisini de birinciye koyun: $r_1 = \tfrac{5}{13}$. Sonra $r_2 = \tfrac{14}{39}$ ve $r_3 = \tfrac{10}{39}$ olur. Kontrol: toplam $\tfrac{15 + 14 + 10}{39} = 1$.
-3. 3. sayfa kazanır, $0.2$'den yaklaşık $0.256$'ya çıkar. Sıçramalar her sırayı $\tfrac13$ ortalamasına doğru çeker, bu yüzden sırası en düşük olan sayfa en çok kazanır.
+3. 3\. sayfa kazanır, $0.2$'den yaklaşık $0.256$'ya çıkar. Sıçramalar her sırayı $\tfrac13$ ortalamasına doğru çeker, bu yüzden sırası en düşük olan sayfa en çok kazanır.
 :::
 
 ::: solution exr:dyn-second-order

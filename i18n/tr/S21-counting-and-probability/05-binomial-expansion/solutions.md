@@ -44,7 +44,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bnt-six
-6. satır 1, 6, 15, 20, 15, 6, 1'dir. Bu yüzden $(a + b)^6 = a^6 + 6a^5 b + 15a^4 b^2 + 20a^3 b^3 + 15a^2 b^4 + 6ab^5 + b^6$ ve $(a - b)^6 = a^6 - 6a^5 b + 15a^4 b^2 - 20a^3 b^3 + 15a^2 b^4 - 6ab^5 + b^6$.
+6\. satır 1, 6, 15, 20, 15, 6, 1'dir. Bu yüzden $(a + b)^6 = a^6 + 6a^5 b + 15a^4 b^2 + 20a^3 b^3 + 15a^2 b^4 + 6ab^5 + b^6$ ve $(a - b)^6 = a^6 - 6a^5 b + 15a^4 b^2 - 20a^3 b^3 + 15a^2 b^4 - 6ab^5 + b^6$.
 :::
 
 ::: solution exr:bnt-coefficients

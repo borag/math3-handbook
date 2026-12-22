@@ -141,6 +141,6 @@ Eşit aralıklı bir ızgarada veri sık görülür. Bu veriden yüksek dereceli
 
 ::: check chk:itp-runge
 1. Her nokta kümesi için $\Lambda_n \ge 1$ olduğunu gösterin.
-2. 2. dereceden Chebyshev noktalarını ve barisentrik ağırlıklarını verin ve $f$'nin bu noktalardaki interpolasyon polinomunu yazın.
+2. 2\. dereceden Chebyshev noktalarını ve barisentrik ağırlıklarını verin ve $f$'nin bu noktalardaki interpolasyon polinomunu yazın.
 3. @eq:itp-lebesgue gereğince, 41 Chebyshev noktasında interpolasyon, 40. dereceden en iyi yaklaşımdan en fazla ne kadar kötü olabilir?
 :::

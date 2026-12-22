@@ -17,7 +17,7 @@ Girdi: $A$ matrisi $O(2)$ içinde olan bir $f(x) = Ax + b$ izometrisi. Çıktı:
 2. $\det A = -1$ ise: $Ab + b = 0$ olduğunda yansımayı, aksi hâlde kayan yansımayı döndürün.
 :::
 
-2. adım $f$'nin karesini kullanır. Yön değiştiren bir $f$ için $A$ matrisi bir $S_\varphi$'dir ve $S_\varphi^2 = I$ olduğundan $f(f(x)) = x + (Ab + b)$ olur. Bir yansımanın karesi özdeşliktir. $\mathbf{v}$ vektörlü bir kayan yansımanın karesi ise $\tau_{2\mathbf{v}}$'dir ve bu özdeşlik değildir.
+2\. adım $f$'nin karesini kullanır. Yön değiştiren bir $f$ için $A$ matrisi bir $S_\varphi$'dir ve $S_\varphi^2 = I$ olduğundan $f(f(x)) = x + (Ab + b)$ olur. Bir yansımanın karesi özdeşliktir. $\mathbf{v}$ vektörlü bir kayan yansımanın karesi ise $\tau_{2\mathbf{v}}$'dir ve bu özdeşlik değildir.
 
 ```go file=examples/G2/isom/isom.go region=classify
 // Classify returns the type of the isometry f, by the theorem of Chasles.

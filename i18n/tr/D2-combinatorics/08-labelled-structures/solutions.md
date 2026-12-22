@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:lbl-alternating
 1. 1324, 1423, 2314, 2413 ve 3412.
 2. $2 E_5 = 5 + 4 \cdot 2 + 6 \cdot 1 + 4 \cdot 2 + 5 = 32$, bu yüzden $E_5 = 16$.
-3. 4. satır $0, 2, 4, 5, 5$ ve 5. satır $0, 5, 10, 14, 16, 16$'dır. Böylece $E_4 = 5$, $E_5 = 16$ olur ve $E_6 = 61$, 5. satırın toplamıdır.
+3. 4\. satır $0, 2, 4, 5, 5$ ve 5. satır $0, 5, 10, 14, 16, 16$'dır. Böylece $E_4 = 5$, $E_5 = 16$ olur ve $E_6 = 61$, 5. satırın toplamıdır.
 :::
 
 ## Alıştırmalar

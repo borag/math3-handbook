@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:dbl-chessboard
-1. 10. karede $2^9 = 512$ pirinç tanesi vardır. 1. kareden 10. kareye kadar toplam $2^{10} - 1 = 1023$ tane vardır.
+1. 10\. karede $2^9 = 512$ pirinç tanesi vardır. 1. kareden 10. kareye kadar toplam $2^{10} - 1 = 1023$ tane vardır.
 2. $1024 = 2^{10}$ olduğu için toplam $1 + 2 + \dots + 2^{10} = 2^{11} - 1 = 2047$ olur.
 3. $2^{30} = \left(2^{10}\right)^3 \approx 10^9$. $1024 > 1000$ olduğu için gerçek değer olan $1\,073\,741\,824$ daha büyüktür.
 4. $n$ gün sonra $2^n - 1$ madenî parası olur. $2^9 - 1 = 511$ ve $2^{10} - 1 = 1023$ olduğu için toplam 1000'i ilk kez 10. günde aşar.

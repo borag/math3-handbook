@@ -54,7 +54,7 @@ $M =_\alpha N$ bağıntısı, $M$'nin boyutu üzerinde özyinelemeyle tanımlan�
 $M =_\alpha N$ olan iki terim α-denktir.
 :::
 
-3. madde, iki bağlı değişken de yeni bir $z$ değişkeniyle yeniden adlandırıldıktan sonra gövdeleri karşılaştırır. Yeniden adlandırılmış gövdeler soyutlamalardan küçüktür, bu yüzden özyineleme sona erer. Böylece $\lambda x.x =_\alpha \lambda y.y$ ve $\lambda x.\lambda y.x y =_\alpha \lambda y.\lambda x.y x$ olur: önce $z$'ye, sonra $w$'ye yeniden adlandırın, iki taraf da $z w$ olur. Ama $\lambda x.x y \neq_\alpha \lambda y.y y$, çünkü yeniden adlandırılmış gövdeler $z y$ ve $z z$ farklıdır. 3. maddede $z$'nin seçimi önemli değildir: gövdeler bir yeni değişken için aynıysa, iki terimin hiçbirinde bulunmayan her değişken için de aynıdır. Bunu boyut üzerinde tümevarımla görürüz.
+3\. madde, iki bağlı değişken de yeni bir $z$ değişkeniyle yeniden adlandırıldıktan sonra gövdeleri karşılaştırır. Yeniden adlandırılmış gövdeler soyutlamalardan küçüktür, bu yüzden özyineleme sona erer. Böylece $\lambda x.x =_\alpha \lambda y.y$ ve $\lambda x.\lambda y.x y =_\alpha \lambda y.\lambda x.y x$ olur: önce $z$'ye, sonra $w$'ye yeniden adlandırın, iki taraf da $z w$ olur. Ama $\lambda x.x y \neq_\alpha \lambda y.y y$, çünkü yeniden adlandırılmış gövdeler $z y$ ve $z z$ farklıdır. 3. maddede $z$'nin seçimi önemli değildir: gövdeler bir yeni değişken için aynıysa, iki terimin hiçbirinde bulunmayan her değişken için de aynıdır. Bunu boyut üzerinde tümevarımla görürüz.
 
 ::: proposition prop:ulc-alpha (α-denkliğinin özellikleri)
 1. $=_\alpha$ bağıntısı bir [[equivalence-relation|denklik bağıntısı]]dır.

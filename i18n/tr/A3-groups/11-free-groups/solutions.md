@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pres-todd-coxeter
-1. 1. satırdan başlayınca $b$ 2. satıra, $a$ 3. satıra, $b$ 3. satıra ve $a$ 2. satıra götürür. Yani $H b a b a = H b$ olur ve bu 2. satırdır. $H b a$ ise 3. satırdır.
+1. 1\. satırdan başlayınca $b$ 2. satıra, $a$ 3. satıra, $b$ 3. satıra ve $a$ 2. satıra götürür. Yani $H b a b a = H b$ olur ve bu 2. satırdır. $H b a$ ise 3. satırdır.
 2. Tabloda $1 \cdot b a b^{-1} = 6$ olur. Her $i$ satırında, $i \cdot b$ satırının $b^{-1}$ sütununda $i$ vardır. @def:pres-coset-table tanımının 1. koşulu da bunu ister.
 3. Yöntem durduğunda tabloda $H$'nin her yan kümesi için bir satır vardır. $H = \{e\}$ üzerinde yan kümeler elemanların kendisidir ve sonsuz bir grubun sonsuz sayıda elemanı vardır.
 :::
@@ -91,7 +91,7 @@ $x_1, \dots, x_n$ serbest üreteçler, $e_1, \dots, e_n$ da $\mathbb{Z}^n$ için
 :::
 
 ::: solution exr:pres-tc-small
-1. satır $H$'dir ve $a \in H$ olduğundan $1 \cdot a = 1$ olur. $1 \cdot b = 2$ tanımlayın. 1. satırdan $b^2$ bağıntı sözcüğü $2 \cdot b = 1$ verir. 1. satırdan $abab$ bağıntı sözcüğü $1 \xrightarrow{a} 1 \xrightarrow{b} 2$ yolunu izler. Sonra $2 \cdot a$, $j \cdot b = 1$ olan bir $j$ satırına gitmelidir, yani $j = 2$ ve $2 \cdot a = 2$ olur. Şimdi her bağıntı sözcüğü 1. ve 2. satırlardan kendi satırına döner, yani tablo iki satırla kapanır:
+1\. satır $H$'dir ve $a \in H$ olduğundan $1 \cdot a = 1$ olur. $1 \cdot b = 2$ tanımlayın. 1. satırdan $b^2$ bağıntı sözcüğü $2 \cdot b = 1$ verir. 1. satırdan $abab$ bağıntı sözcüğü $1 \xrightarrow{a} 1 \xrightarrow{b} 2$ yolunu izler. Sonra $2 \cdot a$, $j \cdot b = 1$ olan bir $j$ satırına gitmelidir, yani $j = 2$ ve $2 \cdot a = 2$ olur. Şimdi her bağıntı sözcüğü 1. ve 2. satırlardan kendi satırına döner, yani tablo iki satırla kapanır:
 
 | satır | $a$ | $b$ |
 | --- | --- | --- |
@@ -147,7 +147,7 @@ Her birinin rankı 3'tür. @eq:pres-schreier-rank, $n = 2$ ve $k = 2$ için bunu
 ::: solution exr:pres-schreier-transversal
 1. Ağaçta $H$'den $v$'ye giden yolda geri dönüş yoktur, yani $t_v$ indirgenmiştir ve yürüyüşü $v$'de biter, dolayısıyla $t_v$, $v$ yan kümesindedir. Yolun bir baş kısmı bir $u$ köşesinde biter ve bu, $u$'ya giden ağaç yoludur, çünkü bir ağaçta iki köşe arasında geri dönüşsüz tek bir yol vardır. Yani $t_v$'nin her baş kısmı bir $t_u$'dur.
 2. $T$ bir Schreier transversali olsun ve $t \in T$ için $v_t = H t$ yazın. $t \neq 1$ için $t = t' x$ yazın, $x$ son harf olsun. O zaman $t' \in T$ olur ve $t$, $v_{t'}$ köşesinden $v_t$ köşesine $x$ etiketli oku verir. $x$ bir ters harfse $v_t$ köşesinden $v_{t'}$ köşesine $x^{-1}$ etiketli oku verir. Bu $n - 1$ ok farklıdır, çünkü farklı $v_t$ köşelerine giderler. Her $v_t$ köşesi, $t$'nin uzunluğu üzerinden tümevarımla, bu oklarla $H$'ye bağlanır. $n$ köşeli ve $n - 1$ oklu bağlantılı bir çizgenin döngüsü yoktur. Yani oklar bir kapsayan ağaç oluşturur ve $v_t$'ye giden yolu $t$'yi okur.
-3. 2. maddedeki ağacı seçin. $t x (\overline{tx})^{-1}$ elemanı, $H t$'den $x$ etiketiyle çıkan $e$ oku için $\gamma_e$'dir. Ağaç oku için $1$'dir. Ağaç dışı bir ok için, @prop:pres-schreier-index ispatının son kısmı gereğince $1$ değildir. Yani $1$'den farklı elemanlar, ağaç dışı oklar için $\gamma_e$ elemanlarıdır ve $H$'nin bir tabanını oluştururlar.
+3. 2\. maddedeki ağacı seçin. $t x (\overline{tx})^{-1}$ elemanı, $H t$'den $x$ etiketiyle çıkan $e$ oku için $\gamma_e$'dir. Ağaç oku için $1$'dir. Ağaç dışı bir ok için, @prop:pres-schreier-index ispatının son kısmı gereğince $1$ değildir. Yani $1$'den farklı elemanlar, ağaç dışı oklar için $\gamma_e$ elemanlarıdır ve $H$'nin bir tabanını oluştururlar.
 :::
 
 ::: solution exr:pres-tc-octahedral

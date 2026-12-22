@@ -18,7 +18,7 @@ $V$ gerçek bir vektör uzayı olsun. $V$ üzerinde bir **iç çarpım** (inner 
 3. $\langle \mathbf{v}, \mathbf{v} \rangle \ge 0$ ve $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ yalnızca $\mathbf{v} = \mathbf{0}$ için (pozitiflik).
 :::
 
-2. kural birinci yuvada doğrusallık ister. Simetri bunu ikinci yuvaya taşır: $\langle \mathbf{u}, \mathbf{v} + \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{u}, \mathbf{w} \rangle$ ve $\langle \mathbf{u}, c\mathbf{v} \rangle = c \langle \mathbf{u}, \mathbf{v} \rangle$. $c = 0$ alınca 2. kural her $\mathbf{v}$ için $\langle \mathbf{0}, \mathbf{v} \rangle = 0$ verir.
+2\. kural birinci yuvada doğrusallık ister. Simetri bunu ikinci yuvaya taşır: $\langle \mathbf{u}, \mathbf{v} + \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{u}, \mathbf{w} \rangle$ ve $\langle \mathbf{u}, c\mathbf{v} \rangle = c \langle \mathbf{u}, \mathbf{v} \rangle$. $c = 0$ alınca 2. kural her $\mathbf{v}$ için $\langle \mathbf{0}, \mathbf{v} \rangle = 0$ verir.
 
 ::: definition def:inner-product-space (İç çarpım uzayı)
 Üzerinde bir iç çarpım verilmiş gerçek bir $V$ vektör uzayına **iç çarpım uzayı** (inner product space) denir. Bir $\mathbf{v}$ vektörünün uzunluğu $\lVert \mathbf{v} \rVert = \sqrt{\langle \mathbf{v}, \mathbf{v} \rangle}$ sayısıdır. $\mathbf{u}$'dan $\mathbf{v}$'ye uzaklık $\lVert \mathbf{u} - \mathbf{v} \rVert$ sayısıdır. $\langle \mathbf{u}, \mathbf{v} \rangle = 0$ olduğunda $\mathbf{u}$ ve $\mathbf{v}$ [[orthogonal]] vektörlerdir.
@@ -41,7 +41,7 @@ ifadesi $\mathbb{R}^n$ üzerinde bir iç çarpımdır. 1. ve 2. kurallar, standa
 ::: example ex:orth-functions (Bir aralıkta fonksiyonlar)
 $V$, $[0, 1]$ üzerindeki sürekli fonksiyonların uzayı olsun. Sürekli fonksiyonların toplamları ve katları süreklidir, bu yüzden $V$, @prop:function-space içindeki $\mathcal{F}([0, 1])$ uzayının bir alt uzayıdır. Şunu tanımlayın:
 $$ \langle f, g \rangle = \int_0^1 f(x) g(x) \, dx . $$ {#eq:orth-integral}
-1. ve 2. kurallar integralin kurallarından çıkar. 3. kural için $\langle f, f \rangle = \int_0^1 f(x)^2 \, dx \ge 0$. $f$ sıfır fonksiyonu değilse bir $x_0$ noktasında $f(x_0) \neq 0$ olur. $f$ sürekli olduğundan, $x_0$ çevresinde uzunluğu bir $\delta > 0$ olan bir aralıkta $f(x)^2 > \tfrac12 f(x_0)^2$ olur. Böylece integral en az $\tfrac12 \delta f(x_0)^2 > 0$ olur.
+1\. ve 2. kurallar integralin kurallarından çıkar. 3. kural için $\langle f, f \rangle = \int_0^1 f(x)^2 \, dx \ge 0$. $f$ sıfır fonksiyonu değilse bir $x_0$ noktasında $f(x_0) \neq 0$ olur. $f$ sürekli olduğundan, $x_0$ çevresinde uzunluğu bir $\delta > 0$ olan bir aralıkta $f(x)^2 > \tfrac12 f(x_0)^2$ olur. Böylece integral en az $\tfrac12 \delta f(x_0)^2 > 0$ olur.
 :::
 
 Fonksiyon uzayında iç çarpım bir alandır: $f g$ grafiğinin altındaki alandır ve eksenin altında kalan kısımlar negatif sayılır. $f(x) = 1$ ve $g(x) = x$ alın. O zaman

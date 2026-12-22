@@ -91,7 +91,7 @@ $A$, basit gerçek bir $\lambda$ özdeğeri, birim sağ özvektörü $v$ ve sol 
 
 1. $R(v + e) - \lambda = O(\lVert e \rVert)$ olduğunu gösterin ve hatanın $O(\lVert e \rVert^{2})$ olmadığı bir $2 \times 2$ örnek verin.
 2. $(w + f)^{\mathsf T} A (v + e) / (w + f)^{\mathsf T} (v + e)$ iki taraflı bölümünün hatasının $O(\lVert e \rVert \lVert f \rVert)$ olduğunu gösterin.
-3. 1. maddeden ve @thm:evc-rqi-cubic ispatından, $A$ köşegenleştirilebilir olduğunda Rayleigh bölümü yinelemesinin $v$ yakınında en az karesel yakınsadığını çıkarın.
+3. 1\. maddeden ve @thm:evc-rqi-cubic ispatından, $A$ köşegenleştirilebilir olduğunda Rayleigh bölümü yinelemesinin $v$ yakınında en az karesel yakınsadığını çıkarın.
 :::
 
 ::: exercise exr:evc-qr-two {level=3}

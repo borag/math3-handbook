@@ -27,7 +27,7 @@ $n \geq 2$ olsun.
 
 ::: proof
 1. Birim permütasyon $(1\ 2)(1\ 2)$'dir. Diğer her permütasyon @thm:alt-cycle-decomposition gereğince devirlerin çarpımıdır ve her devir @eq:alt-cycle-transpositions gereğince transpozisyonların çarpımıdır.
-2. 1. madde gereğince, $i < j$ olan her $(i\ j)$ transpozisyonunu komşu transpozisyonların çarpımı olarak yazmak yeterlidir. $j - i$ üzerinden tümevarım kullanırız. $j = i + 1$ için yapılacak bir şey yoktur. $j > i + 1$ için yeniden adlandırma kuralı @eq:alt-relabel şunu verir:
+2. 1\. madde gereğince, $i < j$ olan her $(i\ j)$ transpozisyonunu komşu transpozisyonların çarpımı olarak yazmak yeterlidir. $j - i$ üzerinden tümevarım kullanırız. $j = i + 1$ için yapılacak bir şey yoktur. $j > i + 1$ için yeniden adlandırma kuralı @eq:alt-relabel şunu verir:
 $$ (i\ j) = (i\ i{+}1)\,(i{+}1\ j)\,(i\ i{+}1) , $$
 çünkü $(i\ i{+}1)$'in tersi kendisidir ve $i$ ile $i + 1$ etiketlerini değiş tokuş eder. Ortadaki çarpanın uzaklığı daha küçük olan $j - i - 1$'dir, bu yüzden tümevarım gereğince komşu transpozisyonların çarpımıdır.
 :::

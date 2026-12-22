@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kaynakları ve hedefleri aynı olan iki funktör, nesne nesne karşılaştırılabilir. Doğal dönüşüm, her morfizmayla değişen böyle bir karşılaştırmadır. A2'nin bir uzaydan ikinci dualine giden dönüşüm için kullandığı “doğal” sözcüğünü kesinleştirir.
+Kaynakları ve hedefleri aynı olan iki funktör, nesne nesne karşılaştırılabilir. Doğal dönüşüm, her morfizmayla değişmeli olan böyle bir karşılaştırmadır. A2'nin bir uzaydan ikinci dualine giden dönüşüm için kullandığı “doğal” sözcüğünü kesinleştirir.
 
 ## Tanım
 

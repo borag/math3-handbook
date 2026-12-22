@@ -132,7 +132,7 @@ Köşegenler eşkenar dörtgeni dik kenarları 3 cm ve 4 cm olan dört dik üçg
 :::
 
 ::: hint exr:pyth-trapezoid
-1. madde için bağıntıyı $GDF$ ve $FEK$ üçgenlerinde kullanın. 2. madde için $EFK$ açısının $DGF$ açısına eşit olduğunu gösterin ve $GDF$ üçgeninin iç açıları toplamını kullanın.
+1\. madde için bağıntıyı $GDF$ ve $FEK$ üçgenlerinde kullanın. 2. madde için $EFK$ açısının $DGF$ açısına eşit olduğunu gösterin ve $GDF$ üçgeninin iç açıları toplamını kullanın.
 :::
 
 ::: solution exr:pyth-trapezoid

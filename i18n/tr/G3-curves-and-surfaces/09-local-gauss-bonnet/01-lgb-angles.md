@@ -91,6 +91,6 @@ Bölüm 8, paralel bir alanın bir enlem çembersinin çevresindeki aynı dönü
 
 ::: check chk:lgb-angles
 1. $\mathbf{x}(r, \theta) = (r\cos\theta, \ r\sin\theta, \ 0)$, kutupsal koordinatlarda düzlem olsun; $r > 0$. $\mathbf{e}_1$, $\mathbf{e}_2$, $a$ ve $b$'yi bulun.
-2. 1. maddedeki haritayla @eq:lgb-kappa-g denklemini kullanarak saat yönünün tersine geçilen $r = r_0$ çemberinin $\kappa_g$ değerini bulun.
+2. 1\. maddedeki haritayla @eq:lgb-kappa-g denklemini kullanarak saat yönünün tersine geçilen $r = r_0$ çemberinin $\kappa_g$ değerini bulun.
 3. @eq:lgb-algebraic denkleminden $[D(-\mathbf{w})/dt] = [D\mathbf{w}/dt]$ olduğunu gösterin.
 :::

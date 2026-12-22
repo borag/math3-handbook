@@ -30,10 +30,10 @@ $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbb{R}^n$ içinde vektörler ve $
 :::
 
 ::: proof
-1. kural, her $i$ için $u_i v_i = v_i u_i$ olduğu için doğrudur. 2. kural için $(\mathbf{u} + \mathbf{v}) \cdot \mathbf{w} = \sum_i (u_i + v_i) w_i = \sum_i u_i w_i + \sum_i v_i w_i$ ve $(c\mathbf{u}) \cdot \mathbf{v} = \sum_i c u_i v_i = c \sum_i u_i v_i$ olur. 3. kural için $\mathbf{v} \cdot \mathbf{v} = v_1^2 + \dots + v_n^2$ bir kareler toplamıdır, bu yüzden en az 0'dır. Hepsi en az 0 olan sayıların toplamı ancak her biri 0 olduğunda 0 olur ve $v_i^2 = 0$ ancak $v_i = 0$ olduğunda doğrudur. Böylece $\mathbf{v} \cdot \mathbf{v} = 0$ ancak ve ancak $\mathbf{v}$ vektörünün her elemanı 0 ise.
+1\. kural, her $i$ için $u_i v_i = v_i u_i$ olduğu için doğrudur. 2. kural için $(\mathbf{u} + \mathbf{v}) \cdot \mathbf{w} = \sum_i (u_i + v_i) w_i = \sum_i u_i w_i + \sum_i v_i w_i$ ve $(c\mathbf{u}) \cdot \mathbf{v} = \sum_i c u_i v_i = c \sum_i u_i v_i$ olur. 3. kural için $\mathbf{v} \cdot \mathbf{v} = v_1^2 + \dots + v_n^2$ bir kareler toplamıdır, bu yüzden en az 0'dır. Hepsi en az 0 olan sayıların toplamı ancak her biri 0 olduğunda 0 olur ve $v_i^2 = 0$ ancak $v_i = 0$ olduğunda doğrudur. Böylece $\mathbf{v} \cdot \mathbf{v} = 0$ ancak ve ancak $\mathbf{v}$ vektörünün her elemanı 0 ise.
 :::
 
-1. ve 2. kurallara göre iç çarpım, iki yerinin her birinde doğrusaldır. Özellikle, her $\mathbf{u}$ ve $\mathbf{v}$ vektörü için
+1\. ve 2. kurallara göre iç çarpım, iki yerinin her birinde doğrusaldır. Özellikle, her $\mathbf{u}$ ve $\mathbf{v}$ vektörü için
 $$ (\mathbf{u} + \mathbf{v}) \cdot (\mathbf{u} + \mathbf{v}) = \mathbf{u} \cdot \mathbf{u} + 2\, \mathbf{u} \cdot \mathbf{v} + \mathbf{v} \cdot \mathbf{v} , $$ {#eq:expand-square}
 olur. Bu, sayılar için $(a + b)^2 = a^2 + 2ab + b^2$ örüntüsünün aynısıdır.
 

@@ -44,7 +44,7 @@ Tablo üç gerçeği gösteriyor. Bunları yalnızca tablodaki noktalar için de
 3. İki kare farkına göre (Bölüm 4) $v^2 - u^2 = (v - u)(v + u)$ olur. Burada $v - u > 0$ ve $v + u > 0$ olur, çünkü $v > u \ge 0$. Yani çarpım pozitiftir ve $v^2 > u^2$ olur. 2. maddeye göre $y$ ekseninin solundaki değerler sağındakilerin ayna görüntüsüdür. Bu yüzden orada $x$ büyüdükçe grafik alçalır.
 :::
 
-3. madde ayrıca grafiğin bir daha hiç düzleşmediğini söyler. Değerler gittikçe daha hızlı büyür: $x = 1$ ile $x = 2$ arasında değer 3, $x = 2$ ile $x = 3$ arasında 5, $x = 3$ ile $x = 4$ arasında 7 artar.
+3\. madde ayrıca grafiğin bir daha hiç düzleşmediğini söyler. Değerler gittikçe daha hızlı büyür: $x = 1$ ile $x = 2$ arasında değer 3, $x = 2$ ile $x = 3$ arasında 5, $x = 3$ ile $x = 4$ arasında 7 artar.
 
 ## Parabol, tepe noktası ve eksen
 

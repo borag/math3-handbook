@@ -12,7 +12,7 @@ Bu kontrol, kitabın dönüm noktasını sınar. Eş olasılıklı çıktılarda
 
 1. Bunlardan hangisi istatistiksel bir sorudur? Nedenini söyleyin. (a) Okul müdürümüz kaç yaşında? (b) Sınıfımızdaki öğrenciler gecede kaç saat uyuyor? Bir öğrencinin en sevdiği renk nitel veri midir, nicel veri midir? Ayakkabı numarası nitel veri midir, nicel veri midir?
 2. On iki öğrencinin evcil hayvan sayıları şöyle: 0, 1, 1, 2, 0, 1, 3, 1, 2, 0, 1, 6. Verinin nokta grafiğini çizin ve şeklini anlatın.
-3. 2. sorudaki veri için aritmetik ortalamayı, ortancayı ve tepe değeri bulun. Hangi merkezî eğilim ölçüsü veriyi en iyi anlatır? Nedenini söyleyin.
+3. 2\. sorudaki veri için aritmetik ortalamayı, ortancayı ve tepe değeri bulun. Hangi merkezî eğilim ölçüsü veriyi en iyi anlatır? Nedenini söyleyin.
 
 ## Yayılım ve kutu grafikleri
 

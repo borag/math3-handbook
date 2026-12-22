@@ -30,7 +30,7 @@ $x^3 - 2x - 5$ için $x = 1.5$, $2.5$ ve $3$ noktalarından geçen ters ikinci d
 4. Deneme noktası $b$'den $c$'ye giden yolun $3/4$ kadarının içinde kalıyorsa ve adım, sondan bir önceki adımın yarısından küçükse bu noktayı kabul edin. Değilse $b$ ile $c$'nin orta noktasını alın.
 5. $b$'yi $a$'ya, yeni noktayı $b$'ye taşıyın; adım en az $\tau$ olsun. $c$ olarak, $f$'nin ters işaretli olduğu eski bir noktayı tutun.
 
-4. adım adımların küçülmesini zorunlu kılar, 5. adım ise kök aralığını korur. `brent.go` dosyasındaki `Brent` Go fonksiyonu Brent'in `zero` yordamını izler [@brent1971]. $[2, 3]$ aralığında ve $t = 0$ ile $x^3 - 2x - 5$ için, her adımın türünü, yeni noktayı ve hatasını, sonra da sonucu yazdırır:
+4\. adım adımların küçülmesini zorunlu kılar, 5. adım ise kök aralığını korur. `brent.go` dosyasındaki `Brent` Go fonksiyonu Brent'in `zero` yordamını izler [@brent1971]. $[2, 3]$ aralığında ve $t = 0$ ile $x^3 - 2x - 5$ için, her adımın türünü, yeni noktayı ve hatasını, sonra da sonucu yazdırır:
 
 ```text
 1 secant            2.0588235294117645 -3.57e-02
@@ -53,5 +53,5 @@ Brent yöntemi bir işaret değişimi ister. $(x - 1)^2$ fonksiyonunun çift kat
 ::: check chk:nle-brent
 1. $x = 0, 1, 2$ noktaları ve $-1, 1, 5$ değerleri için @eq:nle-iqi ile $q(0)$'ı bulun.
 2. $a$ ve $b$ köke daha yakın olsa bile Brent yöntemi neden $c$ noktasını tutar?
-3. 3. adım ne zaman ters ikinci dereceden interpolasyondan kiriş adımına geri döner?
+3. 3\. adım ne zaman ters ikinci dereceden interpolasyondan kiriş adımına geri döner?
 :::

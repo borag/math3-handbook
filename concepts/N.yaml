@@ -9335,9 +9335,11 @@
   term:
     en: Hilbert space adjoint
     vi: toán tử liên hợp trong không gian Hilbert
+    tr: Hilbert uzayı eşleniği
   forms:
     en: [Hilbert space adjoints, Hilbert adjoint]
     vi: [các toán tử liên hợp trong không gian Hilbert]
+    tr: [Hilbert uzayı eşlenikleri, Hilbert eşleniği]
   home: N7/08-spectrum/02-sptr-adjoint
   prerequisites: [bounded-operator, hilbert-space, riesz-frechet-theorem, adjoint-operator]
   mathlib: ContinuousLinearMap.adjoint
@@ -9345,9 +9347,11 @@
   term:
     en: Banach space adjoint
     vi: toán tử liên hợp trong không gian Banach
+    tr: Banach uzayı eşleniği
   forms:
     en: [Banach space adjoints]
     vi: [các toán tử liên hợp trong không gian Banach]
+    tr: [Banach uzayı eşlenikleri]
   home: N7/08-spectrum/02-sptr-adjoint
   prerequisites: [bounded-operator, banach-space, dual-map]
   mathlib: none
@@ -9355,9 +9359,11 @@
   term:
     en: spectrum of an operator
     vi: phổ của toán tử
+    tr: operatörün spektrumu
   forms:
     en: [spectrum of the operator, spectra of operators]
     vi: [phổ của các toán tử]
+    tr: [spektrum, operatörlerin spektrumları]
   home: N7/08-spectrum/03-sptr-spectrum
   prerequisites: [bounded-operator, banach-space, eigenvalue, bounded-inverse-theorem]
   mathlib: spectrum
@@ -9365,9 +9371,11 @@
   term:
     en: resolvent set
     vi: tập giải
+    tr: rezolvent kümesi
   forms:
     en: [resolvent sets]
     vi: [các tập giải]
+    tr: [rezolvent kümeleri]
   home: N7/08-spectrum/03-sptr-spectrum
   prerequisites: [bounded-operator, banach-space]
   mathlib: resolventSet
@@ -9375,9 +9383,11 @@
   term:
     en: resolvent of an operator
     vi: giải thức của toán tử
+    tr: operatörün rezolventi
   forms:
     en: [resolvent of the operator, resolvents of operators]
     vi: [giải thức của các toán tử]
+    tr: [operatörlerin rezolventleri]
   home: N7/08-spectrum/03-sptr-spectrum
   prerequisites: [resolvent-set, neumann-series]
   mathlib: resolvent
@@ -9385,6 +9395,7 @@
   term:
     en: point spectrum
     vi: phổ điểm
+    tr: nokta spektrumu
   forms:
     en: []
     vi: []
@@ -9395,6 +9406,7 @@
   term:
     en: continuous spectrum
     vi: phổ liên tục
+    tr: sürekli spektrum
   forms:
     en: []
     vi: []
@@ -9405,6 +9417,7 @@
   term:
     en: residual spectrum
     vi: phổ dư
+    tr: artık spektrum
   forms:
     en: []
     vi: []
@@ -9415,9 +9428,11 @@
   term:
     en: approximate eigenvalue
     vi: trị riêng xấp xỉ
+    tr: yaklaşık özdeğer
   forms:
     en: [approximate eigenvalues, approximate eigenvector, approximate eigenvectors]
     vi: [các trị riêng xấp xỉ, vectơ riêng xấp xỉ, các vectơ riêng xấp xỉ]
+    tr: [yaklaşık özdeğerler, yaklaşık özvektör, yaklaşık özvektörler]
   home: N7/08-spectrum/03-sptr-spectrum
   prerequisites: [spectrum-of-operator, bounded-below]
   mathlib: none
@@ -9425,9 +9440,11 @@
   term:
     en: numerical range of an operator
     vi: miền giá trị số của toán tử
+    tr: operatörün sayısal değer kümesi
   forms:
     en: [numerical range of the operator, numerical ranges of operators]
     vi: [miền giá trị số của các toán tử]
+    tr: [sayısal değer kümesi, operatörlerin sayısal değer kümeleri]
   home: N7/08-spectrum/06-sptr-self-adjoint
   prerequisites: [bounded-operator, hilbert-space, inner-product]
   mathlib: none
@@ -9435,9 +9452,11 @@
   term:
     en: spectral radius formula
     vi: công thức bán kính phổ
+    tr: spektral yarıçap formülü
   forms:
     en: [Gelfand's formula, Gelfand formula]
     vi: [công thức Gelfand]
+    tr: [Gelfand formülü]
   home: N7/08-spectrum/05-sptr-radius
   prerequisites: [spectral-radius, spectrum-of-operator, resolvent-of-operator]
   mathlib: spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius
@@ -9445,9 +9464,11 @@
   term:
     en: spectral mapping theorem
     vi: định lý ánh xạ phổ
+    tr: spektral dönüşüm teoremi
   forms:
     en: [spectral mapping theorem for polynomials]
     vi: [định lý ánh xạ phổ cho đa thức]
+    tr: [polinomlar için spektral dönüşüm teoremi]
   home: N7/08-spectrum/05-sptr-radius
   prerequisites: [spectrum-of-operator, polynomial]
   mathlib: none
@@ -9455,27 +9476,32 @@
   term:
     en: finite rank operator
     vi: toán tử hạng hữu hạn
+    tr: sonlu ranklı operatör
   forms:
     en: [finite rank operators, operator of finite rank, operators of finite rank]
     vi: [các toán tử hạng hữu hạn]
+    tr: [sonlu ranklı operatörler, sonlu ranklı]
   home: N7/09-compact-fredholm/02-fred-compact
   prerequisites: [bounded-operator, compact-operator]
 - id: schauder-theorem-adjoint
   term:
     en: Schauder's theorem on the adjoint
     vi: định lý Schauder về toán tử liên hợp
+    tr: eşlenik üzerine Schauder teoremi
   home: N7/09-compact-fredholm/03-fred-schauder
   prerequisites: [compact-operator, dual-space, relatively-compact]
 - id: riesz-schauder-theory
   term:
     en: Riesz-Schauder theory
     vi: lý thuyết Riesz-Schauder
+    tr: Riesz-Schauder teorisi
   home: N7/09-compact-fredholm/04-fred-riesz
   prerequisites: [compact-operator, banach-space]
 - id: fredholm-alternative
   term:
     en: Fredholm alternative
     vi: định lý luân phiên Fredholm
+    tr: Fredholm alternatifi
   home: N7/09-compact-fredholm/05-fred-alternative
   prerequisites: [riesz-schauder-theory, schauder-theorem-adjoint, integral-equation]
   mathlib: IsCompactOperator.hasEigenvalue_or_mem_resolventSet
@@ -9483,9 +9509,11 @@
   term:
     en: Fredholm operator
     vi: toán tử Fredholm
+    tr: Fredholm operatörü
   forms:
     en: [Fredholm operators]
     vi: [các toán tử Fredholm]
+    tr: [Fredholm operatörleri]
   home: N7/09-compact-fredholm/07-fred-index
   prerequisites: [bounded-operator, kernel, codimension]
   mathlib: ContinuousLinearMap.IsFredholm
@@ -9493,9 +9521,11 @@
   term:
     en: index of a Fredholm operator
     vi: chỉ số của toán tử Fredholm
+    tr: Fredholm operatörünün indeksi
   forms:
     en: [Fredholm index, indices of Fredholm operators]
     vi: [chỉ số Fredholm]
+    tr: [Fredholm indeksi, Fredholm operatörlerinin indeksleri]
   home: N7/09-compact-fredholm/07-fred-index
   prerequisites: [fredholm-operator, quotient-space]
   mathlib: LinearMap.index
@@ -9503,6 +9533,7 @@
   term:
     en: Schauder fixed point theorem
     vi: định lý điểm bất động Schauder
+    tr: Schauder sabit nokta teoremi
   forms:
     en: [Schauder's fixed point theorem]
     vi: [định lý điểm bất động của Schauder]
@@ -9512,8 +9543,10 @@
   term:
     en: Fourier series
     vi: chuỗi Fourier
+    tr: Fourier serisi
   forms:
     vi: [các chuỗi Fourier]
+    tr: [Fourier serileri]
   home: N8/01-fourier-series/03-fser-coefficients
   prerequisites: [fourier-coefficient, trigonometric-polynomial, lebesgue-integral]
   mathlib: fourierBasis
@@ -9521,9 +9554,11 @@
   term:
     en: partial sum of a Fourier series
     vi: tổng riêng của chuỗi Fourier
+    tr: Fourier serisinin kısmi toplamı
   forms:
     en: [partial sum of the Fourier series, partial sums of a Fourier series, partial sums of the Fourier series]
     vi: [các tổng riêng của chuỗi Fourier]
+    tr: [Fourier serisinin kısmi toplamları]
   home: N8/01-fourier-series/03-fser-coefficients
   prerequisites: [fourier-series, partial-sum]
   mathlib: none
@@ -9531,6 +9566,7 @@
   term:
     en: Riemann-Lebesgue lemma
     vi: bổ đề Riemann-Lebesgue
+    tr: Riemann-Lebesgue lemması
   home: N8/01-fourier-series/05-fser-riemann-lebesgue
   prerequisites: [fourier-coefficient, lp-space]
   mathlib: none
@@ -9538,9 +9574,11 @@
   term:
     en: convolution on the circle
     vi: tích chập trên đường tròn
+    tr: çember üzerinde evrişim
   forms:
     en: [convolutions on the circle]
     vi: [các tích chập trên đường tròn]
+    tr: [çember üzerinde evrişimler]
   home: N8/01-fourier-series/06-fser-convolution
   prerequisites: [convolution-of-functions, lp-space]
   mathlib: none
@@ -9548,24 +9586,29 @@
   term:
     en: Dirichlet kernel
     vi: nhân Dirichlet
+    tr: Dirichlet çekirdeği
   forms:
     en: [Dirichlet kernels]
     vi: [các nhân Dirichlet]
+    tr: [Dirichlet çekirdekleri]
   home: N8/02-convergence-summability/02-fejr-dirichlet
   prerequisites: [fourier-coefficient, convolution-of-functions, trigonometric-polynomial]
 - id: localization-principle
   term:
     en: Riemann localization principle
     vi: nguyên lý địa phương hóa Riemann
+    tr: Riemann yerelleştirme ilkesi
   forms:
     en: [localization principle]
     vi: [nguyên lý địa phương hóa]
+    tr: [yerelleştirme ilkesi]
   home: N8/02-convergence-summability/03-fejr-pointwise
   prerequisites: [dirichlet-kernel, lebesgue-integrable]
 - id: dini-test
   term:
     en: Dini's test
     vi: tiêu chuẩn Dini
+    tr: Dini testi
   forms:
     en: [Dini test]
     vi: []
@@ -9575,6 +9618,7 @@
   term:
     en: Dirichlet-Jordan test
     vi: tiêu chuẩn Dirichlet-Jordan
+    tr: Dirichlet-Jordan testi
   forms:
     en: [test of Dirichlet and Jordan]
     vi: [tiêu chuẩn của Dirichlet và Jordan]
@@ -9584,33 +9628,40 @@
   term:
     en: approximate identity
     vi: đơn vị xấp xỉ
+    tr: yaklaşık birim
   forms:
     en: [approximate identities, good kernel, good kernels]
     vi: [các đơn vị xấp xỉ, nhân tốt, các nhân tốt]
+    tr: [yaklaşık birimler, iyi çekirdek, iyi çekirdekler]
   home: N8/02-convergence-summability/04-fejr-good-kernels
   prerequisites: [convolution-of-functions, continuous-function, uniform-convergence]
 - id: cesaro-mean
   term:
     en: Cesàro mean
     vi: trung bình Cesàro
+    tr: Cesàro ortalaması
   forms:
     en: [Cesàro means, Cesaro mean, Cesaro means]
     vi: [các trung bình Cesàro]
+    tr: [Cesàro ortalamaları]
   home: N8/02-convergence-summability/05-fejr-fejer
   prerequisites: [partial-sum, convergent-series]
 - id: fejer-kernel
   term:
     en: Fejér kernel
     vi: nhân Fejér
+    tr: Fejér çekirdeği
   forms:
     en: [Fejér kernels, Fejer kernel]
     vi: [các nhân Fejér]
+    tr: [Fejér çekirdekleri]
   home: N8/02-convergence-summability/05-fejr-fejer
   prerequisites: [cesaro-mean, dirichlet-kernel, approximate-identity]
 - id: fejer-theorem
   term:
     en: Fejér's theorem
     vi: định lý Fejér
+    tr: Fejér teoremi
   forms:
     en: [Fejer's theorem, theorem of Fejér]
     vi: [định lý của Fejér]
@@ -9620,24 +9671,29 @@
   term:
     en: Abel mean
     vi: trung bình Abel
+    tr: Abel ortalaması
   forms:
     en: [Abel means]
     vi: [các trung bình Abel]
+    tr: [Abel ortalamaları]
   home: N8/02-convergence-summability/06-fejr-abel
   prerequisites: [power-series, poisson-kernel, poisson-integral]
 - id: gibbs-phenomenon
   term:
     en: Gibbs phenomenon
     vi: hiện tượng Gibbs
+    tr: Gibbs olayı
   forms:
     en: [Gibbs-Wilbraham phenomenon]
     vi: []
+    tr: [Gibbs-Wilbraham olayı]
   home: N8/02-convergence-summability/07-fejr-gibbs
   prerequisites: [dirichlet-kernel, uniform-convergence, fejer-kernel]
 - id: wirtinger-inequality
   term:
     en: Wirtinger's inequality
     vi: bất đẳng thức Wirtinger
+    tr: Wirtinger eşitsizliği
   forms:
     en: [Wirtinger inequality, inequality of Wirtinger]
     vi: [bất đẳng thức của Wirtinger]
@@ -9648,6 +9704,7 @@
   term:
     en: Weyl's criterion
     vi: tiêu chuẩn Weyl
+    tr: Weyl ölçütü
   forms:
     en: [Weyl criterion, criterion of Weyl]
     vi: [tiêu chuẩn của Weyl]
@@ -9658,9 +9715,11 @@
   term:
     en: heat kernel on the circle
     vi: nhân nhiệt trên đường tròn
+    tr: çember üzerinde ısı çekirdeği
   forms:
     en: [heat kernels on the circle]
     vi: [các nhân nhiệt trên đường tròn]
+    tr: [çember üzerinde ısı çekirdekleri]
   home: N8/04-series-at-work/06-fwrk-heat-kernel
   prerequisites: [heat-equation, fourier-series, approximate-identity]
   mathlib: none
@@ -9668,9 +9727,11 @@
   term:
     en: de la Vallée Poussin kernel
     vi: nhân de la Vallée Poussin
+    tr: de la Vallée Poussin çekirdeği
   forms:
     en: [de la Vallée Poussin kernels, de la Vallee Poussin kernel]
     vi: [các nhân de la Vallée Poussin]
+    tr: [de la Vallée Poussin çekirdekleri]
   home: N8/04-series-at-work/07-fwrk-nowhere
   prerequisites: [fejer-kernel, approximate-identity]
 # N7 Functional Analysis, Chapter 10: The spectral theorem for compact self-adjoint operators.
@@ -9678,9 +9739,11 @@
   term:
     en: spectral theorem for compact self-adjoint operators
     vi: định lý phổ cho toán tử tự liên hợp compact
+    tr: kompakt öz-eşlenik operatörler için spektral teorem
   forms:
     en: [spectral theorem for compact operators]
     vi: [định lý phổ cho toán tử compact]
+    tr: [kompakt operatörler için spektral teorem]
   home: N7/10-compact-spectral-theorem/02-cst-theorem
   prerequisites: [compact-operator, self-adjoint-operator, eigenvalue, spectral-decomposition]
   mathlib: ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot
@@ -9688,9 +9751,11 @@
   term:
     en: min-max principle for compact operators
     vi: nguyên lý min-max cho toán tử compact
+    tr: kompakt operatörler için min-max ilkesi
   forms:
     en: [min-max principle]
     vi: [nguyên lý min-max]
+    tr: [min-max ilkesi]
   home: N7/10-compact-spectral-theorem/03-cst-min-max
   prerequisites: [compact-spectral-theorem, rayleigh-quotient]
   mathlib: none
@@ -9698,9 +9763,11 @@
   term:
     en: Hilbert-Schmidt operator
     vi: toán tử Hilbert-Schmidt
+    tr: Hilbert-Schmidt operatörü
   forms:
     en: [Hilbert-Schmidt operators]
     vi: [các toán tử Hilbert-Schmidt]
+    tr: [Hilbert-Schmidt operatörleri]
   home: N7/10-compact-spectral-theorem/05-cst-hilbert-schmidt
   prerequisites: [compact-operator, complete-orthonormal-system, singular-value]
   mathlib: none
@@ -9708,9 +9775,11 @@
   term:
     en: Mercer kernel
     vi: hạch Mercer
+    tr: Mercer çekirdeği
   forms:
     en: [Mercer kernels]
     vi: [các hạch Mercer]
+    tr: [Mercer çekirdekleri]
   home: N7/10-compact-spectral-theorem/06-cst-mercer
   prerequisites: [integral-operator, positive-semidefinite, positive-operator]
   mathlib: none
@@ -9718,6 +9787,7 @@
   term:
     en: Mercer's theorem
     vi: định lý Mercer
+    tr: Mercer teoremi
   forms:
     en: [theorem of Mercer]
     vi: [định lý của Mercer]
@@ -9728,9 +9798,11 @@
   term:
     en: trace class operator
     vi: toán tử lớp vết
+    tr: iz sınıfı operatör
   forms:
     en: [trace class operators, trace class]
     vi: [các toán tử lớp vết, lớp vết]
+    tr: [iz sınıfı operatörler, iz sınıfı]
   home: N7/10-compact-spectral-theorem/06-cst-mercer
   prerequisites: [singular-value, hilbert-schmidt-operator, trace]
   mathlib: none
@@ -9738,6 +9810,7 @@
   term:
     en: Hilbert-Schmidt theorem
     vi: định lý Hilbert-Schmidt
+    tr: Hilbert-Schmidt teoremi
   forms:
     en: [theorem of Hilbert and Schmidt]
     vi: [định lý của Hilbert và Schmidt]
@@ -9749,15 +9822,18 @@
   term:
     en: Wiener algebra
     vi: đại số Wiener
+    tr: Wiener cebiri
   forms:
     en: [Wiener algebras]
     vi: [các đại số Wiener]
+    tr: [Wiener cebirleri]
   home: N7/11-banach-algebras/01-gelf-examples
   prerequisites: [fourier-coefficient, cauchy-product, banach-space]
 - id: wiener-lemma
   term:
     en: Wiener's lemma
     vi: bổ đề Wiener
+    tr: Wiener lemması
   forms:
     en: [lemma of Wiener]
     vi: [bổ đề của Wiener]
@@ -9767,9 +9843,11 @@
   term:
     en: Banach algebra
     vi: đại số Banach
+    tr: Banach cebiri
   forms:
     en: [Banach algebras]
     vi: [các đại số Banach]
+    tr: [Banach cebirleri]
   home: N7/11-banach-algebras/02-gelf-algebras
   prerequisites: [banach-space, bounded-operator]
   mathlib: NormedAlgebra
@@ -9777,6 +9855,7 @@
   term:
     en: Gelfand-Mazur theorem
     vi: định lý Gelfand-Mazur
+    tr: Gelfand-Mazur teoremi
   forms:
     en: [theorem of Gelfand and Mazur]
     vi: [định lý của Gelfand và Mazur]
@@ -9787,18 +9866,22 @@
   term:
     en: character of a Banach algebra
     vi: đặc trưng của đại số Banach
+    tr: Banach cebirinin karakteri
   forms:
     en: [character, characters of a Banach algebra]
     vi: [đặc trưng]
+    tr: [karakter, Banach cebirinin karakterleri]
   home: N7/11-banach-algebras/03-gelf-characters
   prerequisites: [banach-algebra]
 - id: character-space
   term:
     en: character space
     vi: không gian đặc trưng
+    tr: karakter uzayı
   forms:
     en: [character spaces]
     vi: [các không gian đặc trưng]
+    tr: [karakter uzayları]
   home: N7/11-banach-algebras/03-gelf-characters
   prerequisites: [banach-algebra-character, weak-star-topology, banach-alaoglu-theorem]
   mathlib: WeakDual.characterSpace
@@ -9806,18 +9889,22 @@
   term:
     en: maximal ideal space
     vi: không gian các iđêan tối đại
+    tr: maksimal idealler uzayı
   forms:
     en: [maximal ideal spaces]
     vi: [không gian iđêan tối đại]
+    tr: [maksimal idealler uzayları]
   home: N7/11-banach-algebras/03-gelf-characters
   prerequisites: [character-space]
 - id: gelfand-transform
   term:
     en: Gelfand transform
     vi: biến đổi Gelfand
+    tr: Gelfand dönüşümü
   forms:
     en: [Gelfand transforms]
     vi: [các biến đổi Gelfand]
+    tr: [Gelfand dönüşümleri]
   home: N7/11-banach-algebras/04-gelf-transform
   prerequisites: [character-space, top-compact-space]
   mathlib: WeakDual.gelfandTransform
@@ -9825,18 +9912,22 @@
   term:
     en: Banach *-algebra
     vi: đại số Banach có phép đối hợp
+    tr: "Banach *-cebiri"
   forms:
     en: [Banach *-algebras]
     vi: [các đại số Banach có phép đối hợp]
+    tr: ["Banach *-cebirleri"]
   home: N7/11-banach-algebras/05-gelf-c-star
   prerequisites: [banach-algebra, hilbert-adjoint]
 - id: c-star-algebra
   term:
     en: C*-algebra
     vi: C*-đại số
+    tr: "C*-cebiri"
   forms:
     en: [C*-algebras]
     vi: [các C*-đại số]
+    tr: ["C*-cebirleri"]
   home: N7/11-banach-algebras/05-gelf-c-star
   prerequisites: [banach-star-algebra]
   mathlib: CStarRing
@@ -9844,9 +9935,11 @@
   term:
     en: commutative Gelfand-Naimark theorem
     vi: định lý Gelfand-Naimark giao hoán
+    tr: değişmeli Gelfand-Naimark teoremi
   forms:
     en: [Gelfand-Naimark theorem for commutative C*-algebras]
     vi: [định lý Gelfand-Naimark cho C*-đại số giao hoán]
+    tr: ["değişmeli C*-cebirleri için Gelfand-Naimark teoremi"]
   home: N7/11-banach-algebras/05-gelf-c-star
   prerequisites: [c-star-algebra, gelfand-transform, separates-points, hausdorff-space]
   mathlib: gelfandStarTransform
@@ -9854,9 +9947,11 @@
   term:
     en: continuous functional calculus
     vi: phép tính hàm liên tục
+    tr: sürekli fonksiyonel hesap
   forms:
     en: [continuous functional calculi]
     vi: [phép tính hàm liên tục của toán tử]
+    tr: [sürekli fonksiyonel hesaplar]
   home: N7/11-banach-algebras/06-gelf-functional-calculus
   prerequisites: [commutative-c-star-algebra, normal-operator, spectral-mapping]
   mathlib: cfc
@@ -9864,6 +9959,7 @@
   term:
     en: Riesz-Fischer theorem for the circle
     vi: định lý Riesz-Fischer trên đường tròn
+    tr: çember için Riesz-Fischer teoremi
   forms:
     en: [Riesz-Fischer theorem on the circle]
     vi: []
@@ -9874,9 +9970,11 @@
   term:
     en: Sobolev space on the circle
     vi: không gian Sobolev trên đường tròn
+    tr: çember üzerinde Sobolev uzayı
   forms:
     en: [Sobolev spaces on the circle]
     vi: [các không gian Sobolev trên đường tròn]
+    tr: [çember üzerinde Sobolev uzayları]
   home: N8/03-l2-theory/04-ltwo-sobolev
   prerequisites: [fourier-coefficient, lp-space, hilbert-space, absolutely-continuous-function]
   mathlib: none
@@ -9884,6 +9982,7 @@
   term:
     en: Bernstein's theorem on absolute convergence
     vi: định lý Bernstein về hội tụ tuyệt đối
+    tr: mutlak yakınsaklık üzerine Bernstein teoremi
   forms:
     en: [Bernstein's theorem on absolutely convergent Fourier series]
     vi: []
@@ -9894,9 +9993,11 @@
   term:
     en: Fourier-Stieltjes coefficient
     vi: hệ số Fourier-Stieltjes
+    tr: Fourier-Stieltjes katsayısı
   forms:
     en: [Fourier-Stieltjes coefficients]
     vi: [các hệ số Fourier-Stieltjes]
+    tr: [Fourier-Stieltjes katsayıları]
   home: N8/03-l2-theory/06-ltwo-measures
   prerequisites: [radon-measure, signed-measure, fourier-coefficient]
   mathlib: none
@@ -9904,9 +10005,11 @@
   term:
     en: positive definite sequence
     vi: dãy xác định dương
+    tr: pozitif tanımlı dizi
   forms:
     en: [positive definite sequences]
     vi: [các dãy xác định dương]
+    tr: [pozitif tanımlı diziler]
   home: N8/03-l2-theory/06-ltwo-measures
   prerequisites: [positive-definite, fourier-stieltjes-coefficient]
   mathlib: none
@@ -9914,6 +10017,7 @@
   term:
     en: Herglotz's theorem
     vi: định lý Herglotz
+    tr: Herglotz teoremi
   forms:
     en: [theorem of Herglotz, Herglotz theorem]
     vi: [định lý của Herglotz]
@@ -9924,9 +10028,11 @@
   term:
     en: Fourier transform
     vi: biến đổi Fourier
+    tr: Fourier dönüşümü
   forms:
     en: [Fourier transforms, Fourier integral transform]
     vi: [các biến đổi Fourier, phép biến đổi Fourier]
+    tr: [Fourier dönüşümleri, Fourier integral dönüşümü]
   home: N8/05-fourier-transform/01-ftr-examples
   prerequisites: [lebesgue-integral, lp-space, fourier-series]
   mathlib: VectorFourier.fourierIntegral
@@ -9934,9 +10040,11 @@
   term:
     en: Schwartz space
     vi: không gian Schwartz
+    tr: Schwartz uzayı
   forms:
     en: [rapidly decreasing function, rapidly decreasing functions, Schwartz function, Schwartz functions]
     vi: [hàm giảm nhanh, các hàm giảm nhanh, hàm Schwartz]
+    tr: [hızlı azalan fonksiyon, hızlı azalan fonksiyonlar, Schwartz fonksiyonu, Schwartz fonksiyonları]
   home: N8/05-fourier-transform/05-ftr-schwartz
   prerequisites: [smooth-function, fourier-transform]
   mathlib: SchwartzMap
@@ -9944,9 +10052,11 @@
   term:
     en: Fourier inversion formula
     vi: công thức nghịch đảo Fourier
+    tr: Fourier ters çevirme formülü
   forms:
     en: [Fourier inversion theorem, inverse Fourier transform]
     vi: [định lý nghịch đảo Fourier, biến đổi Fourier ngược]
+    tr: [Fourier ters çevirme teoremi, ters Fourier dönüşümü]
   home: N8/05-fourier-transform/06-ftr-inversion
   prerequisites: [fourier-transform, convolution-of-functions, schwartz-space]
   mathlib: MeasureTheory.Integrable.fourierInv_fourier_eq
@@ -9954,9 +10064,11 @@
   term:
     en: multiplication formula
     vi: công thức nhân
+    tr: çarpma formülü
   forms:
     en: [multiplication formula for the Fourier transform]
     vi: [công thức nhân của biến đổi Fourier]
+    tr: [Fourier dönüşümü için çarpma formülü]
   home: N8/05-fourier-transform/06-ftr-inversion
   prerequisites: [fourier-transform]
   mathlib: SchwartzMap.integral_fourier_mul_eq
@@ -9964,6 +10076,7 @@
   term:
     en: Plancherel's theorem
     vi: định lý Plancherel
+    tr: Plancherel teoremi
   forms:
     en: [Plancherel theorem, theorem of Plancherel]
     vi: [định lý của Plancherel]
@@ -9974,9 +10087,11 @@
   term:
     en: Fourier-Plancherel transform
     vi: biến đổi Fourier-Plancherel
+    tr: Fourier-Plancherel dönüşümü
   forms:
     en: [Fourier transform on L^2, L^2 Fourier transform]
     vi: [biến đổi Fourier trên L^2]
+    tr: [L^2 üzerinde Fourier dönüşümü]
   home: N8/06-plancherel/03-plch-extension
   prerequisites: [lp-space, isometry, dense-subset]
   mathlib: MeasureTheory.Lp.fourierTransformₗᵢ
@@ -9984,9 +10099,11 @@
   term:
     en: Hermite function
     vi: hàm Hermite
+    tr: Hermite fonksiyonu
   forms:
     en: [Hermite functions]
     vi: [các hàm Hermite]
+    tr: [Hermite fonksiyonları]
   home: N8/06-plancherel/04-plch-hermite
   prerequisites: [complete-orthonormal-system, eigenvector]
   mathlib: none
@@ -9994,9 +10111,11 @@
   term:
     en: Hilbert transform
     vi: biến đổi Hilbert
+    tr: Hilbert dönüşümü
   forms:
     en: [Hilbert transforms]
     vi: [các biến đổi Hilbert]
+    tr: [Hilbert dönüşümleri]
   home: N8/06-plancherel/06-plch-hilbert
   prerequisites: [unitary-operator, cauchy-principal-value, lp-space]
   mathlib: none
@@ -10004,9 +10123,11 @@
   term:
     en: Hausdorff-Young inequality
     vi: bất đẳng thức Hausdorff-Young
+    tr: Hausdorff-Young eşitsizliği
   forms:
     en: [inequality of Hausdorff and Young, Hausdorff-Young theorem]
     vi: [định lý Hausdorff-Young]
+    tr: [Hausdorff-Young teoremi]
   home: N8/06-plancherel/07-plch-lp
   prerequisites: [lp-norm, lp-space]
   mathlib: none
@@ -10015,6 +10136,7 @@
   term:
     en: Poisson summation formula
     vi: công thức tổng Poisson
+    tr: Poisson toplama formülü
   forms:
     en: [Poisson's summation formula]
     vi: [công thức lấy tổng Poisson]
@@ -10025,9 +10147,11 @@
   term:
     en: periodization
     vi: tuần hoàn hóa
+    tr: periyodikleştirme
   forms:
     en: [periodizations]
     vi: [phép tuần hoàn hóa]
+    tr: [periyodikleştirmeler]
   home: N8/07-poisson-summation/02-psum-periodization
   prerequisites: [fourier-transform, fourier-series]
   mathlib: none
@@ -10035,9 +10159,11 @@
   term:
     en: dual lattice
     vi: dàn đối ngẫu
+    tr: dual kafes
   forms:
     en: [dual lattices]
     vi: [các dàn đối ngẫu]
+    tr: [dual kafesler]
   home: N8/07-poisson-summation/03-psum-formula
   prerequisites: [period-lattice, dot-product]
   mathlib: none
@@ -10045,9 +10171,11 @@
   term:
     en: band-limited function
     vi: hàm có băng tần giới hạn
+    tr: bant sınırlı fonksiyon
   forms:
     en: [band-limited functions, band-limited]
     vi: [các hàm có băng tần giới hạn, có băng tần giới hạn]
+    tr: [bant sınırlı fonksiyonlar, bant sınırlı]
   home: N8/07-poisson-summation/06-psum-sampling
   prerequisites: [fourier-transform-l2, lp-space]
   mathlib: none
@@ -10055,9 +10183,11 @@
   term:
     en: sampling theorem
     vi: định lý lấy mẫu
+    tr: örnekleme teoremi
   forms:
     en: [Shannon sampling theorem, sampling theorems]
     vi: [định lý lấy mẫu Shannon]
+    tr: [Shannon örnekleme teoremi, örnekleme teoremleri]
   home: N8/07-poisson-summation/06-psum-sampling
   prerequisites: [band-limited-function, fourier-series, poisson-summation-formula]
   mathlib: none
@@ -10065,9 +10195,11 @@
   term:
     en: Nyquist rate
     vi: tốc độ Nyquist
+    tr: Nyquist hızı
   forms:
     en: [Nyquist rates]
     vi: [các tốc độ Nyquist]
+    tr: [Nyquist hızları]
   home: N8/07-poisson-summation/06-psum-sampling
   prerequisites: [band-limited-function]
   mathlib: none

@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 ::: answer chk:grw-steps
-1. 5. adımda bir orta karo ve 5'er karoluk 4 kol var: 21 karo.
-2. 6. adımda bir köşe noktası ve 6'şar noktalık 2 kol var: 13 nokta.
+1. 5\. adımda bir orta karo ve 5'er karoluk 4 kol var: 21 karo.
+2. 6\. adımda bir köşe noktası ve 6'şar noktalık 2 kol var: 13 nokta.
 3. Her adım, her kola bir tane olmak üzere 3 nokta ekler: 3, 6, 9, 12. 4. adımda 12 nokta var.
 :::
 
@@ -93,7 +93,7 @@ Bir yol: solda 2 çöp dik durur ve her sütun 3 yatay çöp ve 2 düşey çöp 
 :::
 
 ::: solution exr:grw-frame-ways
-10. adım, 12'ye 12 karoluk bir karedir, yani 144 karo; içinde 10'a 10'luk bir boşluk vardır, yani 100 karo. Çerçevede $144 - 100 = 44$ karo var: @exr:grw-frame-ten alıştırmasındaki sayının aynısı.
+10\. adım, 12'ye 12 karoluk bir karedir, yani 144 karo; içinde 10'a 10'luk bir boşluk vardır, yani 100 karo. Çerçevede $144 - 100 = 44$ karo var: @exr:grw-frame-ten alıştırmasındaki sayının aynısı.
 :::
 
 ::: solution exr:grw-make

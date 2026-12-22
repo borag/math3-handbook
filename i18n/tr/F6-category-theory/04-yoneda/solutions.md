@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:yon-cayley
 1. $\lambda_1$, $h$'yi $1 + h$'ye gönderir, bu yüzden $(0\,1\,2\,3)$ devridir.
-2. Sağdan çarpma $\rho_s \colon h \mapsto h s$. Her $\lambda_g$ ile değişir, çünkü $g (h s) = (g h) s$. $\rho_s = \lambda_g$ olsaydı $g = \lambda_g(1) = \rho_s(1) = s$ olurdu, ama $\rho_s(t) = t s$ ile $\lambda_s(t) = s t$ farklıdır, çünkü $s$ ile $t$ değişmez.
+2. Sağdan çarpma $\rho_s \colon h \mapsto h s$. Her $\lambda_g$ ile değişmelidir, çünkü $g (h s) = (g h) s$. $\rho_s = \lambda_g$ olsaydı $g = \lambda_g(1) = \rho_s(1) = s$ olurdu, ama $\rho_s(t) = t s$ ile $\lambda_s(t) = s t$ farklıdır, çünkü $s$ ile $t$ değişmez.
 3. $\mathord{\downarrow} 6 = \{1, 2, 3, 6\}$. $\{1, 2, 3\}$ aşağı kümesinin en büyük elemanı yoktur, bu yüzden hiçbir $x$ için $\mathord{\downarrow} x$ değildir.
 :::
 

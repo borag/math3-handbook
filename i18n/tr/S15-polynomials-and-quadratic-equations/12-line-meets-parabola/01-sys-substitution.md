@@ -28,7 +28,7 @@ Yöntem, S14 Bölüm 7'deki yerine koyma yöntemidir.
 4. Her kök için diğer bilinmeyeni, 1. adımdaki birinci dereceden denklemden hesaplayın.
 5. Her ikiliyi sistemin iki denkleminde de kontrol edin.
 
-2. adım iki yönde de doğrudur. $(x, y)$ ikilisinin sistemi sağladığını varsayın. O zaman $y = mx + n$ olur, dolayısıyla 2. adımdaki denklem $x$ için sağlanır. Tersine, $x$ sayısının 2. adımdaki denklemi sağladığını varsayın ve $y = mx + n$ alın. O zaman $(x, y)$ ikilisi birinci dereceden denklemi sağlar. İkinci dereceden denklem de sağlanır, çünkü o, 2. adımdaki denklemdir. Demek ki sistemin çözümleri tam olarak 4. adımdaki ikililerdir. 5. adımdaki kontrol hesap hatalarını bulur, çözüm elemez.
+2\. adım iki yönde de doğrudur. $(x, y)$ ikilisinin sistemi sağladığını varsayın. O zaman $y = mx + n$ olur, dolayısıyla 2. adımdaki denklem $x$ için sağlanır. Tersine, $x$ sayısının 2. adımdaki denklemi sağladığını varsayın ve $y = mx + n$ alın. O zaman $(x, y)$ ikilisi birinci dereceden denklemi sağlar. İkinci dereceden denklem de sağlanır, çünkü o, 2. adımdaki denklemdir. Demek ki sistemin çözümleri tam olarak 4. adımdaki ikililerdir. 5. adımdaki kontrol hesap hatalarını bulur, çözüm elemez.
 
 ::: example ex:sys-first
 $y = x^2$, $y = x + 2$ sistemini çözün.
@@ -42,7 +42,7 @@ Kontrol: $4 = 2^2$ ve $4 = 2 + 2$; $1 = (-1)^2$ ve $1 = -1 + 2$. @fig:sys-substi
 $y = x^2$ parabolü ile $y = x + 2$ doğrusu $(-1, 1)$ ve $(2, 4)$ noktalarında kesişir. $x^2 - x - 2 = 0$ denkleminin $-1$ ve $2$ kökleri, ortak noktaların $x$ koordinatlarıdır.
 :::
 
-3. adımdaki denklemin kökleri, ortak noktaların $x$ koordinatlarıdır. $x^2 - x - 2$ ifadesi $x^2 - (x + 2)$ farkıdır, yani parabolün doğrunun üstündeki yüksekliğidir. Parabol doğrunun üstünde olduğu yerde pozitif, altında olduğu yerde negatif, ortak noktalarda ise 0'dır.
+3\. adımdaki denklemin kökleri, ortak noktaların $x$ koordinatlarıdır. $x^2 - x - 2$ ifadesi $x^2 - (x + 2)$ farkıdır, yani parabolün doğrunun üstündeki yüksekliğidir. Parabol doğrunun üstünde olduğu yerde pozitif, altında olduğu yerde negatif, ortak noktalarda ise 0'dır.
 
 ::: example ex:sys-circle
 $x - y = 1$, $x^2 + y^2 = 13$ sistemini çözün.

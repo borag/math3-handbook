@@ -92,7 +92,7 @@ Sinüs $[-1, 1]$ aralığındaki değerleri alır, dolayısıyla $y$ değerleri 
 ::: example ex:fit-daylight (Londra'da gün ışığı)
 Londra'da en uzun günde yaklaşık $16.6$ saat, en kısa günde yaklaşık $7.8$ saat gün ışığı vardır. Yani $D = 12.2$ ve $A = 4.4$ olur. Periyot $P = 365$ gündür. Gece ile gündüz, yılın yaklaşık 80. günü olan ilkbahar ekinoksunda eşit uzunluktadır, dolayısıyla $t_0 = 80$ olur ve $t$. gündeki gün ışığı süresi şudur:
 $$ H(t) = 12.2 + 4.4\sin\left(\frac{2\pi}{365}(t - 80)\right). $$
-121. gün olan 1 Mayıs'ta model $12.2 + 4.4\sin(0.706) \approx 15.1$ saat verir.
+121\. gün olan 1 Mayıs'ta model $12.2 + 4.4\sin(0.706) \approx 15.1$ saat verir.
 :::
 
 @fig:fit-daylight modeli bir yıl boyunca gösteriyor. En büyük değeri, 80. günden çeyrek periyot sonra, yaklaşık 171. günde, haziranın sonlarında gelir.

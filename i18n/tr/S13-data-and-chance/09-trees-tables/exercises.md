@@ -39,7 +39,7 @@ Bir madenî para atılıyor ve bir zar atılıyor. Önce tura, sonra 6 gelme ola
 :::
 
 ::: exercise exr:tre-spinner-sum {level=2}
-1. çarkın eşit parçalarında 1, 2 ve 3 sayıları, 2. çarkta ise 1, 2, 3 ve 4 sayıları var. Mai iki sayıyı topluyor. Toplamların bir tablosunu yapın ve en olası toplamı ya da toplamları bulun.
+1\. çarkın eşit parçalarında 1, 2 ve 3 sayıları, 2. çarkta ise 1, 2, 3 ve 4 sayıları var. Mai iki sayıyı topluyor. Toplamların bir tablosunu yapın ve en olası toplamı ya da toplamları bulun.
 :::
 
 ::: exercise exr:tre-bag-without {level=2}

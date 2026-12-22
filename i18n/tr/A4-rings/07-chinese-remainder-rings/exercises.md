@@ -45,7 +45,7 @@ reviewed_by: ""
 ::: exercise exr:rcrt-hermite-one {level=2}
 1. $\mathbb{Q}[x]$ içinde derecesi en çok $2$ olan ve $f(1) = 2$, $f'(1) = -1$, $f''(1) = 4$ koşullarını sağlayan $f$ polinomunu bulun. Onu $x - 1$ kuvvetleriyle yazın.
 2. $(x^2)$ ve $(x - 1)$ ideallerini kullanarak derecesi en çok $2$ olan ve $f(0) = 1$, $f'(0) = 0$, $f(1) = 0$ koşullarını sağlayan $f$ polinomunu bulun.
-3. 1. maddenin neden @cor:rcrt-hermite sonucunun $k = 1$ durumu olduğunu ve neden Taylor formülü olduğunu açıklayın.
+3. 1\. maddenin neden @cor:rcrt-hermite sonucunun $k = 1$ durumu olduğunu ve neden Taylor formülü olduğunu açıklayın.
 :::
 
 ::: exercise exr:rcrt-roots-105 {level=2}

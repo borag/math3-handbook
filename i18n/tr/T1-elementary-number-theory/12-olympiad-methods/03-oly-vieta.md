@@ -57,7 +57,7 @@ $f(t) = t^2 - 3xy \cdot t + x^2 + y^2$ polinomunun kökleri $z$ ve $z' = 3xy - z
 $x < y < z$ iken $x$ ve $y$ için yapılan atlamalar $3yz - x > z$ ve $3xz - y > z$ verir. Bu yüzden ilk üçü dışındaki her üçlünün bir küçük komşusu ve iki büyük komşusu vardır ve üçlüler @fig:oly-markov-tree içindeki resimdeki ağacı oluşturur. 1000'in altındaki Markov sayıları 1, 2, 5, 13, 29, 34, 89, 169, 194, 233, 433, 610 ve 985'tir. $(1, 5, 13), (1, 13, 34), \dots$ dalı Fibonacci sayılarından, $(2, 5, 29), (2, 29, 169), \dots$ dalı Pell sayılarından oluşur.
 
 ::: figure fig:oly-markov-tree {fig=t1-oly-markov-tree width=1.0}
-5. derinliğe kadar Markov ağacı. $(1, 1, 1)$, $(1, 1, 2)$ ve $(1, 2, 5)$ üçlülerinden sonra her $(x, y, z)$ üçlüsünün iki çocuğu vardır: $(x, z, 3xz - y)$ ve $(y, z, 3yz - x)$. En alttaki dal $x = 1$ değerini korur ve tek indeksli Fibonacci sayılarını içerir.
+5\. derinliğe kadar Markov ağacı. $(1, 1, 1)$, $(1, 1, 2)$ ve $(1, 2, 5)$ üçlülerinden sonra her $(x, y, z)$ üçlüsünün iki çocuğu vardır: $(x, z, 3xz - y)$ ve $(y, z, 3yz - x)$. En alttaki dal $x = 1$ değerini korur ve tek indeksli Fibonacci sayılarını içerir.
 :::
 
 Frobenius 1913'te her Markov sayısının yalnızca bir üçlünün en büyük bileşeni olduğu sanısını ortaya attı. Bu teklik sanısı hâlâ açıktır [@aigner2013]. @alg:oly-markov algoritması ağacı atlamalarla listeler ve test, sonucu 200'e kadar bütün üçlülerin aranmasıyla karşılaştırır.

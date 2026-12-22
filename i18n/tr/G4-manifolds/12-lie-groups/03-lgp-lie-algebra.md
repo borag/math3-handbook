@@ -44,7 +44,7 @@ $G$ bir Lie grubu olsun.
 $$ d(L_g)_h \, v^L(h) = d(L_g)_h \, d(L_h)_e \, v = d(L_{gh})_e \, v = v^L(gh) , $$
 yani $v^L$ sol değişmezdir. $X$ sol değişmezse $X(g) = X(g e) = d(L_g)_e X(e) = X(e)^L(g)$ olur. $v \mapsto v^L$ dönüşümü doğrusaldır, $v^L(e) = v$ olduğundan birebirdir ve ispatladığımız üzere sol değişmez alanların üzerine örtendir.
 2. $X$ ve $Y$ sol değişmez olsun. Her $g$ için ikisi de kendileriyle $L_g$-ilişkilidir. @thm:vff-bracket-jacobi içindeki 4. madde gereğince $[X, Y]$ kendisiyle $L_g$-ilişkilidir, yani sol değişmezdir.
-3. 1. ve 2. maddeler gereğince, $u = [v^L, w^L](e) = [v, w]$ için $[v^L, w^L] = u^L$ olur. Yani 1. maddedeki izomorfizma, $T_eG$'nin parantezini alanların parantezine taşır. Alanların parantezi çift doğrusal ve ters simetriktir, Jacobi özdeşliğini de sağlar (@thm:vff-bracket-jacobi), dolayısıyla $T_eG$'nin parantezi de bunları sağlar.
+3. 1\. ve 2. maddeler gereğince, $u = [v^L, w^L](e) = [v, w]$ için $[v^L, w^L] = u^L$ olur. Yani 1. maddedeki izomorfizma, $T_eG$'nin parantezini alanların parantezine taşır. Alanların parantezi çift doğrusal ve ters simetriktir, Jacobi özdeşliğini de sağlar (@thm:vff-bracket-jacobi), dolayısıyla $T_eG$'nin parantezi de bunları sağlar.
 :::
 
 Bu parantezle birlikte $T_eG$ uzayına $G$ **Lie grubunun Lie cebiri** (Lie algebra of a Lie group) denir ve bu cebir $\mathfrak{g}$ ya da $\operatorname{Lie}(G)$ ile gösterilir. Boyutu $G$'nin boyutudur. Afin grup için kısmın başındaki hesap, $(1, 0)$ noktasında $v_1 = \partial/\partial a$ ve $v_2 = \partial/\partial b$ için $[v_1, v_2] = v_2$ olduğunu söyler. $T^n$ gibi değişmeli bir grupta sol değişmez alanlar, parantezleri sıfır olan açı alanlarının sabit bileşimleridir. Bu yüzden $\mathfrak{t}^n = \mathbb{R}^n$'nin parantezi $0$'dır.

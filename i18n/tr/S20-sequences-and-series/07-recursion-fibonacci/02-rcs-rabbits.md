@@ -66,6 +66,6 @@ Kural geriye doğru da işler. $F_2 = F_1 + F_0$ eşitliğinden $F_0 = F_2 - F_1
 ::: check chk:rcs-rabbits
 1. Tabloyu kullanarak $F_{21}$ ve $F_{22}$ değerlerini hesaplayın.
 2. Bir dizide $a_1 = 2$, $a_2 = 5$ ve $a_{n+2} = a_{n+1} + a_n$ olsun. Dizinin ilk altı terimini yazın.
-3. 10. ayda kaç yavru tavşan çifti vardır?
+3. 10\. ayda kaç yavru tavşan çifti vardır?
 4. Kuralı geriye doğru kullanarak $F_{-2}$ ve $F_{-3}$ değerlerini hesaplayın.
 :::

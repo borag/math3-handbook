@@ -19,7 +19,7 @@ $n$ tek tam sayı olsun.
 
 ::: proof
 1. $a$ ve $b$ tek olduğu için $x$ ve $y$ tam sayıdır ve $x^2 - y^2 = ab$ olur. Tersine, $n = x^2 - y^2 = (x + y)(x - y)$ eşitliği $a = x + y$ ve $b = x - y$ verir.
-2. 1. madde gereğince söz konusu $x$ değerleri, $b' \leq \sqrt n$ olan bölenler için $(b' + n/b')/2$ sayılarıdır ve $b' + n/b'$, $b'$ değeri $\sqrt n$'ye kadar büyürken azalır. En küçüğü $(a + b)/2$'dir ve $(a + b)/2 - \sqrt n = (a + b)/2 - \sqrt{ab} = (\sqrt a - \sqrt b)^2/2$ olur.
+2. 1\. madde gereğince söz konusu $x$ değerleri, $b' \leq \sqrt n$ olan bölenler için $(b' + n/b')/2$ sayılarıdır ve $b' + n/b'$, $b'$ değeri $\sqrt n$'ye kadar büyürken azalır. En küçüğü $(a + b)/2$'dir ve $(a + b)/2 - \sqrt n = (a + b)/2 - \sqrt{ab} = (\sqrt a - \sqrt b)^2/2$ olur.
 :::
 
 ::: algorithm alg:prt-fermat-factor (Fermat yöntemi)

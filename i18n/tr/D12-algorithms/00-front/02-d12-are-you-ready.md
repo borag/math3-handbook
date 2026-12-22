@@ -26,7 +26,7 @@ $G$ çizgesinin köşeleri $a, b, c, d, e, f$ ve ayrıtları $ab$, $ac$, $bd$, $
 7. $G$ üzerinde $a$'dan başlayarak genişlik öncelikli aramayı çalıştırın ve her köşenin $a$'ya uzaklığını yazın.
 8. $G$ üzerinde $a$'dan başlayarak derinlik öncelikli aramayı çalıştırın ve her köşenin komşularını alfabetik sırayla alın. Arama köşelere hangi sırayla ulaşır? $G$'nin hangi ayrıtı arama ağacının bir ayrıtı değildir?
 9. Başka bir çizgede köşeler $s, a, b, c, t$ ve ayrıtların ağırlıkları $w(sa) = 4$, $w(sb) = 1$, $w(ab) = 2$, $w(ac) = 1$, $w(bc) = 5$ ve $w(ct) = 3$'tür. $s$'den başlayarak Dijkstra algoritmasını çalıştırın. Köşeleri hangi sırayla kesinleştirir ve $s$'den $t$'ye uzaklık kaçtır?
-10. 9. sorudaki çizge üzerinde Kruskal algoritmasını çalıştırın. Hangi ayrıtları alır ve ağacın ağırlığı kaçtır? Birleştir-bul yapısı hangi küme birleşimlerini yapar?
+10. 9\. sorudaki çizge üzerinde Kruskal algoritmasını çalıştırın. Hangi ayrıtları alır ve ağacın ağırlığı kaçtır? Birleştir-bul yapısı hangi küme birleşimlerini yapar?
 11. Dört işçi ve dört iş verilmiştir. 1. işçi $p$ ve $q$ işlerini, 2. işçi $p$ işini, 3. işçi $p$ ve $q$ işlerini, 4. işçi $q$, $r$ ve $s$ işlerini yapabilir. Hall teoremini kullanarak işçilerin hepsinin birbirinden farklı iş alamayacağını gösterin. Sonra üç işçinin her birine farklı bir iş verin.
 
 ## Olasılık ve toplamlar

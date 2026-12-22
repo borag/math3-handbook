@@ -32,7 +32,7 @@ Ben noktaları merdiven biçiminde diziyor: 1 noktalık bir satır, sonra 2 nokt
 (a) 1, 3, 6 ve 10 üçgensel sayıları; beyaz noktalar yeni satırdır. (b) 4 satırlı iki merdiven, 5'e 4 noktalık bir dikdörtgeni doldurur.
 :::
 
-10. üçgensel sayıyı bulmak için $1 + 2 + 3 + \dots + 10$ toplamını yapabilirsiniz. Daha hızlı bir yol var. @fig:grw-triangles (b) 4 satırlı iki merdiveni bir araya getiriyor. İkisi, 5'er noktalık 4 satırdan oluşan bir dikdörtgeni doldurur: $4 \times 5 = 20$ nokta. Bir merdiven bunun yarısıdır: $20 \div 2 = 10$.
+10\. üçgensel sayıyı bulmak için $1 + 2 + 3 + \dots + 10$ toplamını yapabilirsiniz. Daha hızlı bir yol var. @fig:grw-triangles (b) 4 satırlı iki merdiveni bir araya getiriyor. İkisi, 5'er noktalık 4 satırdan oluşan bir dikdörtgeni doldurur: $4 \times 5 = 20$ nokta. Bir merdiven bunun yarısıdır: $20 \div 2 = 10$.
 
 ::: proposition prop:grw-triangle (Üçgensel sayılar)
 $n$ satırlı üçgensel sayı $n \times (n + 1) \div 2$'dir.
@@ -56,6 +56,6 @@ Ben “Kare sayılar 1, 4 diye başlıyor, yani 3'er 3'er artıyor. Sonraki 7”
 
 ::: check chk:grw-square-triangle
 1. 1'den 100'e kadar olan kare sayıları yazın.
-2. 20. üçgensel sayı kaçtır?
+2. 20\. üçgensel sayı kaçtır?
 3. 50 bir üçgensel sayı mı? 36 bir üçgensel sayı mı? 36 bir kare sayı mı?
 :::

@@ -88,7 +88,7 @@ Burada $Q$, @prop:orth-matrix-group uyarınca ortogonal bir $m \times m$ matrist
 7. $Q$ ve $R$'yi döndürün
 :::
 
-5. adım $H_k$'yi $R$'ye uygular, 6. adım $Q$'yu sağdan $H_k$ ile çarpar; ikisi de $H_k$'yi oluşturmadan yapılır. Go dilindeki `Householder` fonksiyonu bu adımları izler. Go saymaya 0'dan başladığı için döngü `k < n` ve `k < m-1` olduğu sürece çalışır.
+5\. adım $H_k$'yi $R$'ye uygular, 6. adım $Q$'yu sağdan $H_k$ ile çarpar; ikisi de $H_k$'yi oluşturmadan yapılır. Go dilindeki `Householder` fonksiyonu bu adımları izler. Go saymaya 0'dan başladığı için döngü `k < n` ve `k < m-1` olduğu sürece çalışır.
 
 ```go file=examples/A1/qr/householder.go region=factor
 for k := 0; k < n && k < m-1; k++ {

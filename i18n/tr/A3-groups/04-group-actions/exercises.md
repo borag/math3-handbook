@@ -121,7 +121,7 @@ $$ Z_G(x_1, \dots, x_n) = \frac{1}{|G|} \sum_{g \in G} x_1^{c_1(g)} x_2^{c_2(g)}
 1. $C$ kümesinin $k$ renkle $G$ farkı gözetilmeden boyanış sayısının $Z_G(k, k, \dots, k)$ olduğunu gösterin.
 2. Bir küpün yüzleri üzerinde etki eden dönmelerin devir indeksini bulun.
 3. $x_i = r^i + b^i$ yerine koyun ve $r^3 b^3$ teriminin katsayısını bulun. @exr:act-cube-faces alıştırmasıyla karşılaştırın.
-4. 3. maddedeki yerine koymanın, dönmeler farkı gözetilmeden, verilen sayıda kırmızı yüzü olan boyanışları saydığını ispatlayın. Burnside lemmasını tam olarak $j$ kırmızı yüzü olan boyanışlar kümesine uygulayın.
+4. 3\. maddedeki yerine koymanın, dönmeler farkı gözetilmeden, verilen sayıda kırmızı yüzü olan boyanışları saydığını ispatlayın. Burnside lemmasını tam olarak $j$ kırmızı yüzü olan boyanışlar kümesine uygulayın.
 :::
 
 ::: exercise exr:act-commuting-probability {level=4 source=gustafson1973}

@@ -88,7 +88,7 @@ theorem impEx_iff {α : Type} (P : α → Prop) : ImpEx P ↔ ∃ a, P a :=
 1. $M$ üzerinde tümevarımla. Silme tipleri atar ve bir tipin yerine konması yalnızca tipleri değiştirir.
 2. Kökte, 1. madde gereğince $|(\lambda x{:}A.M)\,N| = (\lambda x.|M|)\,|N| \to_\beta |M|[x := |N|] = |M[x := N]|$ ve $|(\Lambda X.M)\,[B]| = |M| = |M[X := B]|$. Bir terimin içindeki bir adım, silinmiş biçimin aynı yerinde bir adım verir. Adım bir $\beta\forall$-adımıysa hiç adım vermez.
 3. Bir $\beta\forall$-adımı bir $\Lambda$ kaldırır ve hiçbirini eklemez, çünkü $M[X := B]$ yalnızca tipleri değiştirir. Bu yüzden terimdeki $\Lambda$ sayısı azalır.
-4. 3. madde gereğince $M$ teriminin sonsuz bir indirgemesinde sonsuz sayıda $\beta$-adımı vardır. 2. madde gereğince silinmiş biçimi $|M|$ teriminin sonsuz bir indirgemesidir.
+4. 3\. madde gereğince $M$ teriminin sonsuz bir indirgemesinde sonsuz sayıda $\beta$-adımı vardır. 2. madde gereğince silinmiş biçimi $|M|$ teriminin sonsuz bir indirgemesidir.
 :::
 
 ::: solution exr:sysf-numeral-free
@@ -111,5 +111,5 @@ $E : B \leftrightarrow B$ β-eşitlik, $G : B \leftrightarrow C$ $f$'nin grafiğ
 1. $F(\mathrm{id})(\varphi) = \lambda q.\varphi(q) = \varphi$ ve $F(g' \circ g)(\varphi) = \lambda q.\varphi(q \circ g' \circ g) = F(g')(F(g)(\varphi))$.
 2. $(F(T), F(\mathrm{in}))$ bir cebirdir, bu yüzden $h \circ \mathrm{in} = F(\mathrm{in}) \circ F(h)$ olan bir $h \colon T \to F(T)$ vardır. O zaman $\mathrm{in} \circ h$ fonksiyonu $(\mathrm{in} \circ h) \circ \mathrm{in} = \mathrm{in} \circ F(\mathrm{in} \circ h)$ eşitliğini sağlar. $\mathrm{id}_T$ de bunu sağlar, bu yüzden teklikten $\mathrm{in} \circ h = \mathrm{id}_T$ olur. Ayrıca $h \circ \mathrm{in} = F(\mathrm{in} \circ h) = \mathrm{id}$.
 3. $U = S \to D$ olsun ve $D$ içinde $d_0 \ne d_1$ alın. Köşegen yöntemiyle $U$ kümesinden $U \to D = F(S)$ kümesine örten bir fonksiyon yoktur: $e \colon U \to F(S)$ için, $q$ elemanını $e(q)(q)$'dan farklı bir elemana götüren fonksiyon $e$'nin bir değeri değildir. $s$ elemanını, $s$'de $d_1$ ve başka yerlerde $d_0$ olan fonksiyona götüren fonksiyon, bir $S \to U$ birebir fonksiyonudur. Bir $F(S) \to S$ birebir fonksiyonu bir $F(S) \to U$ birebir fonksiyonu verirdi ve $F(S)$ boş olmadığından bir $U \to F(S)$ örten fonksiyonu verirdi.
-4. 2. madde gereğince başlangıç cebiri birebir örten bir $\mathrm{in} \colon F(T) \to T$ fonksiyonu verir. $D$ kümesinin $\mathrm{true}$ ve $\mathrm{false}$ diye iki elemanı olduğundan 3. madde buna izin vermez.
+4. 2\. madde gereğince başlangıç cebiri birebir örten bir $\mathrm{in} \colon F(T) \to T$ fonksiyonu verir. $D$ kümesinin $\mathrm{true}$ ve $\mathrm{false}$ diye iki elemanı olduğundan 3. madde buna izin vermez.
 :::

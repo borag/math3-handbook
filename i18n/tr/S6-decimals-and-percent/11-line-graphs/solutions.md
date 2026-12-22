@@ -26,7 +26,7 @@ reviewed_by: ""
 
 ::: answer chk:lgraph-change
 1. $14 - 0 = 14$ cm.
-2. 6. haftada: $14 - 13.5 = 0.5$ cm uzadı.
+2. 6\. haftada: $14 - 13.5 = 0.5$ cm uzadı.
 3. Yukarı doğru, 37.2 °C'den 38.4 °C'ye, bu da $38.4 - 37.2 = 1.2$ derece eder.
 :::
 

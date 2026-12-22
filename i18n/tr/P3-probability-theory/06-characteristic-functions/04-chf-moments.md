@@ -68,7 +68,7 @@ Madde 3. @prop:chf-taylor-bound içinde $x = tX$ koyun ve beklenen değeri alın
 Madde 2. $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$ olsun. O zaman $M_t \le 2 \lvert X \rvert^n / n!$ olur ve bu integrallenebilirdir; ayrıca $t \to 0$ iken $M_t \to 0$ her noktada geçerlidir. Baskın yakınsaklık teoremi (@thm:mct-dominated) gereğince $\mathbb{E} M_t \to 0$ olur. Dolayısıyla 3. maddedeki sınır $o(\lvert t \rvert^n)$ değerindedir.
 :::
 
-3. maddedeki iki sınırın amaçları farklıdır. Birincisi $\mathbb{E} \lvert X \rvert^{n+1} < \infty$ koşulunu ister ve $\lvert t \rvert^{n+1}$ mertebesinde bir hata verir. İkincisi yalnızca $n$'inci momenti ister ve bir sonraki bölümde Lindeberg teoreminin ispatında bu ikisinin minimumu kullanılır.
+3\. maddedeki iki sınırın amaçları farklıdır. Birincisi $\mathbb{E} \lvert X \rvert^{n+1} < \infty$ koşulunu ister ve $\lvert t \rvert^{n+1}$ mertebesinde bir hata verir. İkincisi yalnızca $n$'inci momenti ister ve bir sonraki bölümde Lindeberg teoreminin ispatında bu ikisinin minimumu kullanılır.
 
 ::: corollary cor:chf-second-order (İkinci mertebeden açılım)
 $\mathbb{E} X = 0$ ve $\mathbb{E} X^2 = \sigma^2 < \infty$ ise şu açılım geçerlidir:

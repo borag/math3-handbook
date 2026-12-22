@@ -70,9 +70,9 @@ $A$ ve $B$ birer sayı olsun.
 :::
 
 ::: proof
-1. madde. $\sqrt{A} < B$ olsun. O zaman $\sqrt{A}$'nın bir değeri vardır, dolayısıyla $A \ge 0$ ve $B > \sqrt{A} \ge 0$ olur. $\sqrt{A}$ ve $B$ negatif olmadığından, @prop:sgn-square gereği $A = (\sqrt{A})^2 < B^2$ olur. Şimdi $A \ge 0$, $B > 0$ ve $A < B^2$ olsun. O zaman iki sayı da negatif olmadan $(\sqrt{A})^2 < B^2$ olur ve @prop:sgn-square, $\sqrt{A} < B$ sonucunu verir.
+1\. madde. $\sqrt{A} < B$ olsun. O zaman $\sqrt{A}$'nın bir değeri vardır, dolayısıyla $A \ge 0$ ve $B > \sqrt{A} \ge 0$ olur. $\sqrt{A}$ ve $B$ negatif olmadığından, @prop:sgn-square gereği $A = (\sqrt{A})^2 < B^2$ olur. Şimdi $A \ge 0$, $B > 0$ ve $A < B^2$ olsun. O zaman iki sayı da negatif olmadan $(\sqrt{A})^2 < B^2$ olur ve @prop:sgn-square, $\sqrt{A} < B$ sonucunu verir.
 
-2. madde. $\sqrt{A} > B$ olsun. O zaman $A \ge 0$ olur. $B < 0$ ise ilk durumdayız. $B \ge 0$ ise iki taraf da negatif değildir ve @prop:sgn-square, $A > B^2$ sonucunu verir. Şimdi karşıtı. $B < 0$ ve $A \ge 0$ ise $\sqrt{A} \ge 0 > B$ olur. $B \ge 0$ ve $A > B^2$ ise $A > 0$ olur ve $B \ge 0$, $\sqrt{A} \ge 0$ iken $B^2 < (\sqrt{A})^2$ olur. @prop:sgn-square gereği $B < \sqrt{A}$ olur.
+2\. madde. $\sqrt{A} > B$ olsun. O zaman $A \ge 0$ olur. $B < 0$ ise ilk durumdayız. $B \ge 0$ ise iki taraf da negatif değildir ve @prop:sgn-square, $A > B^2$ sonucunu verir. Şimdi karşıtı. $B < 0$ ve $A \ge 0$ ise $\sqrt{A} \ge 0 > B$ olur. $B \ge 0$ ve $A > B^2$ ise $A > 0$ olur ve $B \ge 0$, $\sqrt{A} \ge 0$ iken $B^2 < (\sqrt{A})^2$ olur. @prop:sgn-square gereği $B < \sqrt{A}$ olur.
 :::
 
 ::: example ex:sgn-sqrt-greater (Bir doğrunun üstündeki kök)

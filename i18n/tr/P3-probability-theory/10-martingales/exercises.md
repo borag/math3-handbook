@@ -33,7 +33,7 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun, yoğunlukları $f >
 
 1. $(L_n)$ dizisinin $\mathbb{E}[L_n] = 1$ olan bir martingal olduğunu gösterin.
 2. $f$ standart normal yoğunluk, $g$ ise ortalaması $\theta \ne 0$ ve varyansı $1$ olan normal yoğunluk olsun. $L_n$ değerini $S_n = X_1 + \cdots + X_n$ ile yazın.
-3. 2. maddede hemen hemen kesin olarak $L_n \to 0$ olduğunu gösterin.
+3. 2\. maddede hemen hemen kesin olarak $L_n \to 0$ olduğunu gösterin.
 :::
 
 ::: exercise exr:mart-transform-l2 {level=2}

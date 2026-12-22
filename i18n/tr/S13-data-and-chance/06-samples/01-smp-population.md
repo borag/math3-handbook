@@ -63,5 +63,5 @@ Ben şöyle bildiriyor: “Okulumuzda tam 90 öğrenci bisikletle geliyor.” 90
 1. Bir fabrika günde 5000 ampul üretiyor ve bunların 50'si test ediliyor. Evreni ve örneklemi adlandırın.
 2. Fabrika neden her ampulü bozulana kadar test etmiyor?
 3. 800 öğrencilik bir okulda 50 öğrencilik bir örneklemde 12 öğrenci gözlük takıyor. Okulda gözlük takan öğrenci sayısını tahmin edin.
-4. 3. soru için @prop:smp-sure ne söylüyor?
+4. 3\. soru için @prop:smp-sure ne söylüyor?
 :::

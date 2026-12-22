@@ -31,13 +31,13 @@ Kitabın dönüm noktası 9, 10, 11 ve 12. sorulardadır. @fig:s12-mile-proof i�
 14. Bir koninin yarıçapı 6 cm ve yüksekliği 8 cm'dir. Ana doğrusunu, hacmini ve eğri yan yüzünün alanını bulun. Hacmi ve alanı, bir sayı ile $\pi$'nin çarpımı olarak verin.
 15. Bir topun yarıçapı 3 cm'dir. Hacmini ve yüzey alanını, bir sayı ile $\pi$'nin çarpımı olarak bulun. Hangi sayı daha büyüktür: hacimdeki sayı mı, alandaki sayı mı?
 
-1. sorudaki doğruları @fig:s12-mile-parallels içinde görebilirsiniz.
+1\. sorudaki doğruları @fig:s12-mile-parallels içinde görebilirsiniz.
 
 ::: figure fig:s12-mile-parallels {fig=s12-mile-parallels width=0.6}
 Paralel $\ell$ ve $m$ doğruları ve ikisini de kesen bir doğru. $A$ noktasındaki açı $65^\circ$'dir; $a$, $b$ ve $c$, 1. sorunun bilinmeyen açılarıdır.
 :::
 
-9. sorudaki kareleri @fig:s12-mile-proof içinde görebilirsiniz.
+9\. sorudaki kareleri @fig:s12-mile-proof içinde görebilirsiniz.
 
 ::: figure fig:s12-mile-proof {fig=s12-mile-proof width=0.85}
 (a) Kenarı $a + b$ olan bir karenin içinde bir dik üçgenin dört kopyası ve ortada eğik bir şekil. (b) Aynı büyüklükteki bir karenin içinde aynı dört üçgen, iki dikdörtgen olacak biçimde bir araya getirilmiş ve geriye iki kare kalmış.

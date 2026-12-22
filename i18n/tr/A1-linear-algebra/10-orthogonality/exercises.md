@@ -92,7 +92,7 @@ $W$, boyutu $k$ olan, $n$ boyutlu bir iç çarpım uzayı $V$'nin bir alt uzayı
 ::: exercise exr:orth-group {level=3 lean=true}
 1. İki ortogonal $n \times n$ matrisin çarpımının ortogonal olduğunu ve her ortogonal $Q$ için $\det Q = \pm 1$ olduğunu yeniden ispatlayın.
 2. Üst üçgen olan bir ortogonal matrisin köşegen olduğunu ve her köşegen elemanının $1$ ya da $-1$ olduğunu ispatlayın.
-3. 2. kısmı kullanarak, kare bir $A$ için @thm:qr içindeki tekliğin ikinci bir ispatını verin: $Q_1R_1 = Q_2R_2$ eşitliğinden yola çıkarak $Q_2^{\mathsf T}Q_1 = R_2R_1^{-1}$ ifadesine bakın.
+3. 2\. kısmı kullanarak, kare bir $A$ için @thm:qr içindeki tekliğin ikinci bir ispatını verin: $Q_1R_1 = Q_2R_2$ eşitliğinden yola çıkarak $Q_2^{\mathsf T}Q_1 = R_2R_1^{-1}$ ifadesine bakın.
 :::
 
 ::: exercise exr:orth-legendre {level=3}

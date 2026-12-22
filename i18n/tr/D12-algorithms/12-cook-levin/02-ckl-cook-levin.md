@@ -77,6 +77,6 @@ Go'daki `NewTableau` fonksiyonu, bir makine, bir girdi, serbest hücre sayısı 
 
 ::: check chk:ckl-cook-levin
 1. $p(n) = n$ ise, $q(n) = n^2$ olan bir doğrulayıcının tablosunda $n = 10$ için kaç satır ve kaç hücre vardır?
-2. 2. grubun tümceleri neden bir boşluktan sonra bit gelmesini yasaklamalıdır?
+2. 2\. grubun tümceleri neden bir boşluktan sonra bit gelmesini yasaklamalıdır?
 3. $V$ her sertifikayı reddettiğinde $\varphi_x$'in hangi tümcesi sağlanmaz?
 :::

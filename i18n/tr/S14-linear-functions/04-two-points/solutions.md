@@ -124,7 +124,7 @@ $(1, 4)$ ve $(3, 10)$ noktalarından geçen doğrunun eğimi 3'tür ve $4 = 3 + 
 $(t, d)$ noktaları $(15, 3)$ ve $(40, 8)$'dir, bu yüzden eğim dakikada $\frac{5}{25} = \tfrac{1}{5}$ km'dir.
 
 1. 3 km'den 5 km'ye 2 km vardır ve bu $2 \div \tfrac{1}{5} = 10$ dakika sürer. Yani 5. km'yi yaklaşık 25 dakika sonra geçti.
-2. 15. dakikadan 30. dakikaya kadar yaklaşık $15 \times \tfrac{1}{5} = 3$ km daha koşar, bu yüzden 6 km işaretinin yakınındaydı.
+2. 15\. dakikadan 30. dakikaya kadar yaklaşık $15 \times \tfrac{1}{5} = 3$ km daha koşar, bu yüzden 6 km işaretinin yakınındaydı.
 3. Hayır. 3 saat, yani 180 dakika sonra doğru $3 + 165 \times \tfrac{1}{5} = 36$ km verir. Bu, verinin çok dışındadır. Durmuş olabilir ya da yavaşlamış olabilir. Hiç kimse bu kadar uzun süre dinlenmeden aynı hızı koruyamaz.
 :::
 

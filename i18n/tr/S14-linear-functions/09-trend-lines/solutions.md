@@ -87,9 +87,9 @@ $y = x - 3$ doğrusu $y = x$ doğrusundan 3 aşağıdadır, bu yüzden her hata 
 :::
 
 ::: solution exr:trd-plant
-3. günde tahmin $\frac{3}{2} \times 3 + 1 = 5.5$ cm'dir. 20. günde $\frac{3}{2} \times 20 + 1 = 31$ cm'dir.
+3\. günde tahmin $\frac{3}{2} \times 3 + 1 = 5.5$ cm'dir. 20. günde $\frac{3}{2} \times 20 + 1 = 31$ cm'dir.
 
-3. gün, verilerin günleri olan 2 ile 12 arasındadır, bu yüzden bu tahmine daha çok güveniriz. 20. gün verilerin çok dışındadır ve bitki daha yavaş büyüyebilir ya da durabilir.
+3\. gün, verilerin günleri olan 2 ile 12 arasındadır, bu yüzden bu tahmine daha çok güveniriz. 20. gün verilerin çok dışındadır ve bitki daha yavaş büyüyebilir ya da durabilir.
 :::
 
 ::: solution exr:trd-rate

@@ -76,7 +76,7 @@ Lean ve Mathlib içinde $\neg\neg(\neg\neg A \to A)$ önermesini (yirmi formül�
 
 ::: exercise exr:cutel-interpolation-proof {level=3}
 1. @thm:cutel-interpolation ispatında, 2. parçadaki formüller için $\mathrm{L}{\vee}$ ve $\mathrm{L}{\to}$ durumlarında $I$'nın atomlarına ilişkin koşulu kontrol edin.
-2. 1. parçadaki $A \to B$ üzerindeki $\mathrm{L}{\to}$ durumunda ispat, sol öncülü öbür yönde böler. Bölmeyi korursa ne ters gider?
+2. 1\. parçadaki $A \to B$ üzerindeki $\mathrm{L}{\to}$ durumunda ispat, sol öncülü öbür yönde böler. Bölmeyi korursa ne ters gider?
 3. Teoremi kullanarak şunu gösterin: $A \Rightarrow B$ LJ içinde türetilebiliyorsa ve $A$ ile $B$'nin ortak atomu yoksa, $A \Rightarrow \bot$ ya da $\Rightarrow B$ türetilebilir.
 :::
 

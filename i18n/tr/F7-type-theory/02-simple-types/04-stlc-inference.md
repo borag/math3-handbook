@@ -22,7 +22,7 @@ Yerine koyma türetimleri korur: $\Gamma \vdash M : A$ ise $s(\Gamma) \vdash M :
 
 $\lambda x.x$ birim fonksiyonunun esas tipi $\alpha \to \alpha$'dır: tiplerinin her biri bir $B$ için $B \to B$ biçimindedir ve bu, $\alpha := B$ örneğidir. Bir terimin iki esas tipi birbirinin örneğidir, dolayısıyla yalnızca değişkenlerinin adlarında farklıdır ve biz esas tipten söz ederiz.
 
-2. maddedeki koşul $s = s \circ \sigma$ demektir, yani $s$ önce $\sigma$'nın yaptığını yapar, sonra daha fazlasını. Böylece her $A$ için $s(A)$, $\sigma(A)$'nın bir örneğidir: en genel birleştirici en az seçim yapandır.
+2\. maddedeki koşul $s = s \circ \sigma$ demektir, yani $s$ önce $\sigma$'nın yaptığını yapar, sonra daha fazlasını. Böylece her $A$ için $s(A)$, $\sigma(A)$'nın bir örneğidir: en genel birleştirici en az seçim yapandır.
 
 ## Tip denklemleri
 
@@ -46,7 +46,7 @@ $M$, bütün bağlı değişkenleri farklı olan kapalı bir saf terim olsun ve 
 ::: proof
 $M$'nin bir $P$ alt terimi için $\Gamma_P$, $P$'nin üstündeki bir $\lambda$ ile bağlanan her değişkene kendi tip değişkenini veren bağlam olsun. 1. madde, her $P$ alt terimi için $s(\Gamma_P) \vdash P : s(\tau(P))$ ifadesinden çıkar. Bu ifade $P$ üzerinde tümevarımla ispatlanır. Bir değişken için bu, var kuralıdır. $P = \lambda x.Q$ için bu, bağlamı $\Gamma_P, x : t_x$ olan, $Q$ için ifadeden ${\to}\mathrm{I}$ ile çıkar. $P = Q R$ için $Q$ ve $R$ için ifadeler $s(\tau(Q))$ ve $s(\tau(R))$ tiplerini verir ve $s$ bir birleştirici olduğundan $s(\tau(Q)) = s(\tau(R)) \to s(t_P)$ olur. Böylece ${\to}\mathrm{E}$ uygulanır. $P = M$ için bağlam boştur.
 
-2. madde için $\vdash M : B$ türetimini alın. $M$'nin her $P$ alt terimi, türetimin tek bir yargısının terimidir, çünkü kurallar terimin ağacını izler. $M$'deki her $\lambda x$, $x$'e bir tip veren tek bir ${\to}\mathrm{I}$ kuralıyla ayrıştırılır. $s(t_x)$, $x$'in bu tipi olsun, $s(t_P)$ de $P$ uygulamasının yargısının tipi olsun. $P$ üzerinde tümevarımla $P$'nin yargısındaki tip $s(\tau(P))$'dir. Kökte bu, $s(\tau(M)) = B$ verir. Bir $Q R$ uygulaması için ${\to}\mathrm{E}$ kuralı $Q$'ya $s(\tau(R)) \to s(t_{Q R})$ tipini verir. Bu aynı zamanda $s(\tau(Q))$'dur, dolayısıyla $s$, $Q R$ denklemini sağlar.
+2\. madde için $\vdash M : B$ türetimini alın. $M$'nin her $P$ alt terimi, türetimin tek bir yargısının terimidir, çünkü kurallar terimin ağacını izler. $M$'deki her $\lambda x$, $x$'e bir tip veren tek bir ${\to}\mathrm{I}$ kuralıyla ayrıştırılır. $s(t_x)$, $x$'in bu tipi olsun, $s(t_P)$ de $P$ uygulamasının yargısının tipi olsun. $P$ üzerinde tümevarımla $P$'nin yargısındaki tip $s(\tau(P))$'dir. Kökte bu, $s(\tau(M)) = B$ verir. Bir $Q R$ uygulaması için ${\to}\mathrm{E}$ kuralı $Q$'ya $s(\tau(R)) \to s(t_{Q R})$ tipini verir. Bu aynı zamanda $s(\tau(Q))$'dur, dolayısıyla $s$, $Q R$ denklemini sağlar.
 :::
 
 Demek ki $M$'nin tipleri, $E(M)$'nin birleştiricilerinin $s(\tau(M))$ değerleridir ve onları bulmak ağaçlar arasındaki denklemleri çözmektir.
@@ -63,10 +63,10 @@ Girdi: kapalı bir saf $M$ terimi. Çıktı: $M$'nin esas tipi ya da $M$'nin tip
 5. Değilse, bir taraf bir $\alpha$ değişkeniyse ve öbür taraf bir $C$ tipiyse: $\alpha$, $C$ içinde geçiyorsa başarısız olun. Geçmiyorsa $E$'nin her denkleminde ve her $\sigma(\beta)$ tipinde $\alpha$ yerine $C$ koyun ve $\sigma$'ya $\alpha \mapsto C$ ekleyin.
 6. Değilse, $A = A_1 \to A_2$ ve $B = B_1 \to B_2$ ise $A_1 = B_1$ ve $A_2 = B_2$ denklemlerini $E$'nin başına koyun.
 7. Değilse başarısız olun: denklem bir temel tipi başka bir temel tipe ya da bir oka eşitliyor.
-8. 2. adıma gidin.
+8. 2\. adıma gidin.
 :::
 
-5. adım bir değişkeni çözen adımdır ve içindeki test, bulunma kontrolüdür (occurs check). $\lambda x.x x$ teriminin $t_1 = t_1 \to t_2$ denklemi burada başarısız olur: hiçbir ağaç, kendisini öz parça olarak içeren bir ağaca eşit olamaz. 4'ten 7'ye kadar olan adımlar, her adımda günlüğüne bir satır yazan `Unify` fonksiyonudur: 4. adım için “drop”, 5. adım için “put”, 6. adım için “split” ve başarısızlıkta “fail”.
+5\. adım bir değişkeni çözen adımdır ve içindeki test, bulunma kontrolüdür (occurs check). $\lambda x.x x$ teriminin $t_1 = t_1 \to t_2$ denklemi burada başarısız olur: hiçbir ağaç, kendisini öz parça olarak içeren bir ağaca eşit olamaz. 4'ten 7'ye kadar olan adımlar, her adımda günlüğüne bir satır yazan `Unify` fonksiyonudur: 4. adım için “drop”, 5. adım için “put”, 6. adım için “split” ve başarısızlıkta “fail”.
 
 ```go file=examples/F7/stlc/infer.go region=stlc-unify
 // Unify solves the equations by Robinson's method and logs each step. It
@@ -124,7 +124,7 @@ Durduğunu göstermek için, bir turun başında $E$ içindeki farklı tip deği
 
 Geri kalanı için $E_0$ başlangıç listesi olsun. $\bar{\sigma}$, $\sigma$'nın tanım kümesindeki $\alpha$ için $\alpha = \sigma(\alpha)$ denklemlerinin kümesi olsun. Değişmez şudur: bir $s$ yerine koyması ancak ve ancak $E \cup \bar{\sigma}$'nın birleştiricisi ise $E_0$'ın birleştiricisidir. Ayrıca $\sigma$'nın tanım kümesindeki hiçbir değişken $E$ içinde ya da herhangi bir $\sigma(\beta)$ tipinde geçmez. Bu değişmez, $E = E_0$ ve $\sigma$ boşken başlangıçta geçerlidir. 4. adım, her yerine koymanın sağladığı bir denklemi kaldırır. 6. adım $A_1 \to A_2 = B_1 \to B_2$ denklemini $A_1 = B_1$ ve $A_2 = B_2$ ile değiştirir ve iki ok tipi ancak ve ancak iki yarıları eşitse eşittir. 5. adımda $s(\alpha) = s(C)$ olan bir $s$ yerine koyması, her $D$ tipi ve $D$'de $\alpha$ yerine $C$ konarak elde edilen $D'$ tipi için $s(D) = s(D')$ verir. Böylece $s$ ancak ve ancak $\alpha = C$ denklemini ve yenileri sağlıyorsa eski denklemleri sağlar. 5. adımdan sonra $\alpha$, $E$ içinde ve $\sigma$'nın tiplerinde geçmez. $C$, eski $\sigma$'nın tanım kümesinden hiçbir değişken içermez, çünkü $C$, $E$ içindeydi. Böylece değişmezin ikinci yarısı yeniden geçerlidir.
 
-5. adım başarısız olursa $\alpha$, $C$ içinde geçer ve $C \ne \alpha$'dır. Dolayısıyla her $s$ için $s(C)$ ağacı $s(\alpha)$'yı öz parça olarak içerir ve $s(\alpha) \ne s(C)$ olur. 7. adım başarısız olursa denklem iki farklı temel tip için $o = o'$ ya da $o = B_1 \to B_2$ ya da $B_1 \to B_2 = o$ biçimindedir ve hiçbir yerine koyma bir temel tipi değiştirmez. Her iki durumda da $E$'nin bir denkleminin birleştiricisi yoktur ve değişmez gereğince $E_0$'ın da yoktur.
+5\. adım başarısız olursa $\alpha$, $C$ içinde geçer ve $C \ne \alpha$'dır. Dolayısıyla her $s$ için $s(C)$ ağacı $s(\alpha)$'yı öz parça olarak içerir ve $s(\alpha) \ne s(C)$ olur. 7. adım başarısız olursa denklem iki farklı temel tip için $o = o'$ ya da $o = B_1 \to B_2$ ya da $B_1 \to B_2 = o$ biçimindedir ve hiçbir yerine koyma bir temel tipi değiştirmez. Her iki durumda da $E$'nin bir denkleminin birleştiricisi yoktur ve değişmez gereğince $E_0$'ın da yoktur.
 
 Adımlar $E$ boşken dururlarsa, değişmez $E_0$'ın birleştiricilerinin $\bar{\sigma}$'nın birleştiricileri olduğunu söyler. $\sigma$ bunlardan biridir: $\sigma(\alpha)$, $\sigma$'nın tanım kümesinden hiçbir değişken içermediği için $\sigma(\sigma(\alpha)) = \sigma(\alpha)$ olur. Her $s$ birleştiricisi, $\sigma$'nın tanım kümesindeki $\alpha$ için $s(\alpha) = s(\sigma(\alpha))$ sağlar ve başka her değişken için $\sigma(\alpha) = \alpha$'dır. Böylece her $A$ tipi için $s(\sigma(A)) = s(A)$ olur ve $\sigma$ en geneldir.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. sınıf bir okul projesi için 236 şişe kapağı topluyor. 2. sınıf 358 kapak topluyor. İki sınıf birlikte kaç şişe kapağı toplar? Hikâyeyi @fig:bar-parts içindeki gibi çizebilirsiniz. Bütün şişe kapakları için uzun bir şerit çizin. Şeridi iki parçaya bölün, her sınıf için bir parça. Sayıları parçaların içine yazın. Bütün şeridin üstüne bir soru işareti koyun, çünkü bulmak istediğiniz şey bütündür.
+1\. sınıf bir okul projesi için 236 şişe kapağı topluyor. 2. sınıf 358 kapak topluyor. İki sınıf birlikte kaç şişe kapağı toplar? Hikâyeyi @fig:bar-parts içindeki gibi çizebilirsiniz. Bütün şişe kapakları için uzun bir şerit çizin. Şeridi iki parçaya bölün, her sınıf için bir parça. Sayıları parçaların içine yazın. Bütün şeridin üstüne bir soru işareti koyun, çünkü bulmak istediğiniz şey bütündür.
 
 ::: figure fig:bar-parts {fig=s2-bar-parts width=0.8}
 Şişe kapaklarının şerit modeli. İki parça 236 ve 358'dir. Bütün henüz bilinmiyor, bu yüzden üstünde bir soru işareti var.

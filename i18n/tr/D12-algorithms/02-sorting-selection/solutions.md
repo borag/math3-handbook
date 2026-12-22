@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:srt-heapsort
 1. Evet. Ebeveynler 0 ile 3 arasındaki konumlardır ve $9 \ge 7, 8$, $7 \ge 3, 7$, $8 \ge 8, 1$ ve $3 \ge 2$ sağlanır. Eşit anahtarlar kuralı bozmaz.
-2. 2. konumdaki aşağı kaydırma 4 ile 8'i değiştirir ve 1 karşılaştırma yapar. 1. konumdaki aşağı kaydırma 2 karşılaştırma yapar ve değiştirme yapmaz. Kökteki aşağı kaydırma 2'yi önce 9 ile, sonra 7 ile değiştirir ve 4 karşılaştırma yapar. Yığın 7 karşılaştırmadan sonra $9, 7, 8, 2, 5, 4$ olur.
+2. 2\. konumdaki aşağı kaydırma 4 ile 8'i değiştirir ve 1 karşılaştırma yapar. 1. konumdaki aşağı kaydırma 2 karşılaştırma yapar ve değiştirme yapmaz. Kökteki aşağı kaydırma 2'yi önce 9 ile, sonra 7 ile değiştirir ve 4 karşılaştırma yapar. Yığın 7 karşılaştırmadan sonra $9, 7, 8, 2, 5, 4$ olur.
 3. Yalnızca bir yaprakta, yani $i \ge \lfloor n/2 \rfloor$ olan bir konumda. Çocuğu olan bir anahtar, o çocuktan büyüktür.
 :::
 

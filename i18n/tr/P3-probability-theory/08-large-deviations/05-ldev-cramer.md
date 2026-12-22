@@ -66,7 +66,7 @@ Adım 5, uç noktalar. $s$ sonlu olsun. $\theta \ge 0$ için $\theta s - \Lambda
 $$ \mathbb{P}\big(\lvert S_n/n - s \rvert < \delta\big) \ge \mathbb{P}(X_1 = \cdots = X_n = s) = e^{-n I(s)} , $$
 olur ve bu, $x = s$ için @eq:ldev-local-lower eşitsizliğini verir. $r$ noktası da aynıdır. Bu, 1. maddeyi ispatlar.
 
-2. madde için üst sınır, @thm:ldev-upper teoreminin 1. maddesidir. $x < s$ ise Adım 4'e göre $I$, $[m, s)$ üzerinde sonludur ve dışbükey bir fonksiyon, sonlu olduğu bir aralığın içinde süreklidir. 1. maddenin $G = (x, \infty)$ açık kümesiyle uygulanması $\liminf \frac1n \log \mathbb{P}(S_n \ge nx) \ge -\inf_{y > x} I(y) = -I(x)$ verir. $x = s$ ise $\mathbb{P}(S_n \ge ns) = \mathbb{P}(X_1 = s)^n = e^{-nI(s)}$ eşitliği kesin olarak geçerlidir.
+2\. madde için üst sınır, @thm:ldev-upper teoreminin 1. maddesidir. $x < s$ ise Adım 4'e göre $I$, $[m, s)$ üzerinde sonludur ve dışbükey bir fonksiyon, sonlu olduğu bir aralığın içinde süreklidir. 1. maddenin $G = (x, \infty)$ açık kümesiyle uygulanması $\liminf \frac1n \log \mathbb{P}(S_n \ge nx) \ge -\inf_{y > x} I(y) = -I(x)$ verir. $x = s$ ise $\mathbb{P}(S_n \ge ns) = \mathbb{P}(X_1 = s)^n = e^{-nI(s)}$ eşitliği kesin olarak geçerlidir.
 :::
 
 Demek ki Chernoff sınırı üs bakımından keskindir: daha iyi bir üstel hız mümkün değildir. İspat bir resim de düşündürür. $S_n/n$ değerinin $x$ civarında olduğu bilindiğinde terimler, ortalaması $x$ olan en ucuz dağılım olan $\mu_\theta$ eğilmiş dağılımından alınmış bir örneklem gibi davranır. @sec:ldev-sanov bunu sonlu dağılımlar için kesinleştirir.

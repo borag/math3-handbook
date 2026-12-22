@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-8. mertebe, değişmeli olmayan ve dihedral olmayan bir grubun bulunduğu ilk mertebedir. @fig:cls-profiles-eight, tanıdığınız beş grubun profillerini gösterir. Hepsi birbirinden farklıdır, bu yüzden bu beş grup ikişer ikişer izomorf değildir. Bu kısım, 8. mertebeden her grubun bunlardan biri olduğunu ispatlar.
+8\. mertebe, değişmeli olmayan ve dihedral olmayan bir grubun bulunduğu ilk mertebedir. @fig:cls-profiles-eight, tanıdığınız beş grubun profillerini gösterir. Hepsi birbirinden farklıdır, bu yüzden bu beş grup ikişer ikişer izomorf değildir. Bu kısım, 8. mertebeden her grubun bunlardan biri olduğunu ispatlar.
 
 ::: figure fig:cls-profiles-eight {fig=a3-cls-profiles-eight width=0.95}
-8. mertebeden beş grubun mertebe profilleri. Her çubuk, $d = 1, 2, 4, 8$ mertebeli elemanları sayar. Mavi grafikler değişmeli gruplara, turuncu grafikler değişmeli olmayan gruplara aittir. 2. mertebeden eleman sayısı 1, 3, 7, 5 ve 1'dir. 2. mertebeden tek elemanı olan iki grup, 8. mertebeden elemanlarda birbirinden ayrılır.
+8\. mertebeden beş grubun mertebe profilleri. Her çubuk, $d = 1, 2, 4, 8$ mertebeli elemanları sayar. Mavi grafikler değişmeli gruplara, turuncu grafikler değişmeli olmayan gruplara aittir. 2. mertebeden eleman sayısı 1, 3, 7, 5 ve 1'dir. 2. mertebeden tek elemanı olan iki grup, 8. mertebeden elemanlarda birbirinden ayrılır.
 :::
 
 ## Kuaterniyon grubu
@@ -25,7 +25,7 @@ $-1$ elemanı 2. mertebeden tek elemandır ve 4. mertebeden $\langle i \rangle$,
 ## Sınıflandırma
 
 ::: theorem thm:cls-order-eight (8. mertebeden gruplar)
-8. mertebeden her grup, aşağıdakilerden tek biriyle izomorftur:
+8\. mertebeden her grup, aşağıdakilerden tek biriyle izomorftur:
 $$ \mathbb{Z}/8, \qquad \mathbb{Z}/4 \times \mathbb{Z}/2, \qquad \mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/2, \qquad D_4, \qquad Q_8 . $$
 :::
 
@@ -53,7 +53,7 @@ $N$ normal olduğundan $y x y^{-1}$ elemanı $N$ içindedir ve 4. mertebedendir,
 Beş grup alt gruplarıyla da birbirinden ayrılır ve @fig:cls-lattices-eight bunları çizer. Devirli $\mathbb{Z}/8$ grubunun 1, 2, 4, 8 mertebelerinin her birinden bir alt grubu vardır (@thm:cos-cyclic-subgroups). En çok alt grup $(\mathbb{Z}/2)^3$ grubundadır. 2. mertebeden yedi elemanının her biri 2. mertebeden bir alt grup verir ve 4. mertebeden alt gruplar, $\mathbb{Z}/2$ cismi üzerindeki $(\mathbb{Z}/2)^3$ vektör uzayının yedi düzlemidir.
 
 ::: figure fig:cls-lattices-eight {fig=a3-cls-lattices-eight width=0.95}
-8. mertebeden beş grubun alt grupları; satırlar 1, 2, 4, 8 mertebelerine göredir. Biri ötekinde indeks 2 ise iki alt grubu bir doğru birleştirir. Alt grup sayıları 4, 8, 16, 10 ve 6'dır. Aşikâr grup ve grubun kendisi mavidir.
+8\. mertebeden beş grubun alt grupları; satırlar 1, 2, 4, 8 mertebelerine göredir. Biri ötekinde indeks 2 ise iki alt grubu bir doğru birleştirir. Alt grup sayıları 4, 8, 16, 10 ve 6'dır. Aşikâr grup ve grubun kendisi mavidir.
 :::
 
 4, 8, 16, 10, 6 alt grup sayıları da birbirinden farklıdır, bu yüzden beş grubun izomorf olmadığının ikinci bir ispatını verirler. Bunları elle hesaplamak profili hesaplamaktan daha zordur ve `smallgroups` paketi bunları sayar.

@@ -12,12 +12,12 @@ reviewed_by: ""
 1. $\binom{6}{0} = 1$, $\binom{6}{1} = 6$, $\binom{6}{2} = \frac{6 \cdot 5}{2} = 15$, $\binom{6}{3} = \frac{6 \cdot 5 \cdot 4}{6} = 20$ ve simetri gereği 6. satır $1, 6, 15, 20, 15, 6, 1$ sayılarından oluşur.
 2. $n$. satırın ikinci sayısı $\binom{n}{1} = n$'dir, bu yüzden bu satır 12. satırdır. İlk üç sayısı $1, 12, \binom{12}{2} = 66$'dır.
 3. $2^9 = 512$.
-4. 2. ve 5. yerlerde, çünkü $\binom{7}{2} = \binom{7}{5} = 21$.
+4. 2\. ve 5. yerlerde, çünkü $\binom{7}{2} = \binom{7}{5} = 21$.
 :::
 
 ::: answer chk:pas-rule
 1. $\binom{12}{5} = 330 + 462 = 792$.
-2. 11. satır $1, 11, 55, 165, 330, 462, 462, 330, 165, 55, 11, 1$'dir.
+2. 11\. satır $1, 11, 55, 165, 330, 462, 462, 330, 165, 55, 11, 1$'dir.
 3. Bo ile: $\binom{14}{5} = 2002$ takım. Bo olmadan: $\binom{14}{6} = 3003$ takım. Toplam $2002 + 3003 = 5005$'tir.
 :::
 

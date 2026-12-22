@@ -64,7 +64,7 @@ Ben, kitapların uzun sağ bıyığını görüyor ve “Çoğu öğrenci 12 ile
 
 ::: check chk:box-plots
 1. Bir kutu grafiğinin bıyıkları 12'den 20'ye ve 35'ten 50'ye uzanıyor. Kutusu 20'den 35'e uzanıyor ve ortanca 26'da. Beş sayı özetini ve çeyrekler açıklığını yazın.
-2. 1. sorudaki kutu grafiğinde değerlerin yaklaşık kaçta kaçı 12 ile 20 arasındadır? Yaklaşık kaçta kaçı 20 ile 50 arasındadır?
+2. 1\. sorudaki kutu grafiğinde değerlerin yaklaşık kaçta kaçı 12 ile 20 arasındadır? Yaklaşık kaçta kaçı 20 ile 50 arasındadır?
 3. Bir kutu grafiğinin sağ bıyığı sol bıyığının üç katı uzunluğunda. Sağ bıyıkta daha çok değer var mıdır?
 4. Tepe değeri bir kutu grafiğinden okuyabilir misiniz? @fig:box-same ile deneyin.
 :::

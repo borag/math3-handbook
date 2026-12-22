@@ -56,7 +56,7 @@ $$ \min_{y} \lVert (b + \Delta b) - (A + \Delta A) y \rVert_2 , \qquad \lVert \D
 :::
 
 ::: proof
-2. adım, 1. adımın $A$'nın sütunlarına uyguladığı hesaplanmış yansımaların aynısını $b$'ye uygular. Yani $b$, @thm:qrl-householder-stable ispatı için bir sütun daha olur ve aynı ortogonal $Q$ kullanılır:
+2\. adım, 1. adımın $A$'nın sütunlarına uyguladığı hesaplanmış yansımaların aynısını $b$'ye uygular. Yani $b$, @thm:qrl-householder-stable ispatı için bir sütun daha olur ve aynı ortogonal $Q$ kullanılır:
 $$ A + \Delta A_1 = Q \begin{bmatrix} \hat{R} \\ 0 \end{bmatrix} , \qquad b + \Delta b = Q \hat{c} , $$
 burada $\lVert \Delta a_j^{(1)} \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2$ ve $\lVert \Delta b \rVert_2 \le \tilde{\gamma}_{mn} \lVert b \rVert_2$ olur. @thm:dls-triangular-backward gereğince 3. adımda hesaplanan $\hat{x}$, $\lvert \Delta R \rvert \le \gamma_n \lvert \hat{R} \rvert$ olmak üzere $(\hat{R} + \Delta R) \hat{x} = \hat{c}_{1 : n}$ denklemini sağlar. Şöyle tanımlayın:
 $$ \Delta A = \Delta A_1 + Q \begin{bmatrix} \Delta R \\ 0 \end{bmatrix} , \qquad \text{böylece} \qquad A + \Delta A = Q \begin{bmatrix} \hat{R} + \Delta R \\ 0 \end{bmatrix} . $$

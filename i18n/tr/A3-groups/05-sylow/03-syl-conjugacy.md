@@ -43,9 +43,9 @@ $G$, $|G| = p^k m$ ve $p \nmid m$ olan sonlu bir grup, $P$ de bir Sylow $p$-alt 
 ::: proof
 $G$, $\operatorname{Syl}_p(G)$ üzerinde eşlemeyle etki etsin: $g \cdot Q = gQg^{-1}$. @thm:syl-second ile bu etkinin tek bir yörüngesi vardır: $P$'nin eşlenikleri. $P$'nin sabitleyeni $N_G(P)$'dir, bu yüzden @prop:act-class-size ile yörüngenin $[G : N_G(P)]$ elemanı vardır. Bu, 1. maddeyi ispatlar.
 
-2. madde için $P \subseteq N_G(P) \subseteq G$ olduğundan kule kuralı (@prop:cos-index-tower) $m = [G : P] = [G : N_G(P)] \, [N_G(P) : P] = n_p \, [N_G(P) : P]$ verir. Yani $n_p$, $m$'yi böler.
+2\. madde için $P \subseteq N_G(P) \subseteq G$ olduğundan kule kuralı (@prop:cos-index-tower) $m = [G : P] = [G : N_G(P)] \, [N_G(P) : P] = n_p \, [N_G(P) : P]$ verir. Yani $n_p$, $m$'yi böler.
 
-3. madde için $P$ alt grubu $\operatorname{Syl}_p(G)$ üzerinde eşlemeyle etki etsin. @prop:act-fixed-points-mod-p ile $n_p$, sabit noktaların sayısına $p$ modülünde denktir. $P$ alt grubu bir sabit noktadır. $Q$ herhangi bir sabit nokta olsun: her $x \in P$ için $xQx^{-1} = Q$, yani $P \subseteq N_G(Q)$. O zaman $P$ ve $Q$, $N_G(Q)$'nun mertebesi $p^k$ olan alt gruplarıdır. $|N_G(Q)|$, $|G|$'yi böldüğünden bunlar $N_G(Q)$'nun Sylow $p$-alt gruplarıdır. @thm:syl-second teoremini $N_G(Q)$ grubunda uygulayınca $P = yQy^{-1}$ olacak biçimde bir $y \in N_G(Q)$ bulunur. Ama $N_G(Q)$ tanımına göre $yQy^{-1} = Q$'dur. Demek ki $P = Q$, tek bir sabit nokta vardır ve $n_p \equiv 1 \pmod p$.
+3\. madde için $P$ alt grubu $\operatorname{Syl}_p(G)$ üzerinde eşlemeyle etki etsin. @prop:act-fixed-points-mod-p ile $n_p$, sabit noktaların sayısına $p$ modülünde denktir. $P$ alt grubu bir sabit noktadır. $Q$ herhangi bir sabit nokta olsun: her $x \in P$ için $xQx^{-1} = Q$, yani $P \subseteq N_G(Q)$. O zaman $P$ ve $Q$, $N_G(Q)$'nun mertebesi $p^k$ olan alt gruplarıdır. $|N_G(Q)|$, $|G|$'yi böldüğünden bunlar $N_G(Q)$'nun Sylow $p$-alt gruplarıdır. @thm:syl-second teoremini $N_G(Q)$ grubunda uygulayınca $P = yQy^{-1}$ olacak biçimde bir $y \in N_G(Q)$ bulunur. Ama $N_G(Q)$ tanımına göre $yQy^{-1} = Q$'dur. Demek ki $P = Q$, tek bir sabit nokta vardır ve $n_p \equiv 1 \pmod p$.
 :::
 
 ::: corollary cor:syl-normal-iff-unique (Normal bir Sylow alt grubu)

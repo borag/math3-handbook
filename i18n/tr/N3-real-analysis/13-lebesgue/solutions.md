@@ -148,7 +148,7 @@ theorem irrationals_unit :
 
 ::: solution exr:leb-zero-integral
 1. $f$, $x$'te sürekli olsun ve $f(x) > 0$ olsun. O zaman $[a, b]$ içindeki uzunluğu $\ell > 0$ olan bir $J$ aralığında $f > f(x)/2$. $f \ge 0$ olduğundan integral en az $\ell f(x)/2 > 0$'dır. Yani süreklilik noktalarının her birinde $f(x) = 0$ ve bu noktalar, @thm:leb-criterion gereğince sıfır ölçülü bir kümenin tümleyenini oluşturur.
-2. 1. maddeyi integrallenebilir olan $|f - g|$ fonksiyonuna uygulayın. Tersi @prop:leb-ae-zero-integral önermesidir.
+2. 1\. maddeyi integrallenebilir olan $|f - g|$ fonksiyonuna uygulayın. Tersi @prop:leb-ae-zero-integral önermesidir.
 3. Fonksiyon, $\varphi_n = 0$ ile bir üst fonksiyondur ve integrali $0$'dır. $u = f$ ve $v = 0$ alın.
 :::
 

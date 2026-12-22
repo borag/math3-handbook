@@ -30,7 +30,7 @@ Demek ki $v^L$ alanı $\varphi(v)^L$ ile, $w^L$ alanı da $\varphi(w)^L$ ile $F$
 3. $F_1$ ve $F_2$, $e$ noktasında aynı türeve sahip homomorfizmalar olsun. 1. maddeye göre bunlar $\exp(\mathfrak{g})$ üzerinde ve dolayısıyla onun ürettiği alt grupta aynıdır. @lem:lgp-generated gereğince bu alt grup $G$'dir.
 :::
 
-3. madde, her Lie cebiri homomorfizmasının bir grup homomorfizmasından geldiğini söylemez. $\mathbb{R}$'nin özdeşlik dönüşümü, $\mathbb{R} \to S^1$, $t \mapsto e^{it}$ dönüşümünün türevidir. Ama türevi özdeşlik dönüşümü olan hiçbir $S^1 \to \mathbb{R}$ homomorfizması yoktur. Kompakt bir grubun $\mathbb{R}$ içindeki görüntüsü kompakt bir alt grup, yani $\{0\}$ olurdu. @sec:lgp-su2-so3 kısmı aynı başarısızlıkla $SO(3)$'te karşılaşır.
+3\. madde, her Lie cebiri homomorfizmasının bir grup homomorfizmasından geldiğini söylemez. $\mathbb{R}$'nin özdeşlik dönüşümü, $\mathbb{R} \to S^1$, $t \mapsto e^{it}$ dönüşümünün türevidir. Ama türevi özdeşlik dönüşümü olan hiçbir $S^1 \to \mathbb{R}$ homomorfizması yoktur. Kompakt bir grubun $\mathbb{R}$ içindeki görüntüsü kompakt bir alt grup, yani $\{0\}$ olurdu. @sec:lgp-su2-so3 kısmı aynı başarısızlıkla $SO(3)$'te karşılaşır.
 
 İlk sonuç, homomorfizma teoreminin hemen verdiği bir formüldür.
 
@@ -45,7 +45,7 @@ $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathrm{GL}_1(\mathbb{R}) = \mathbb{R
 
 Köşegen bir $A$ için formül $\prod e^{a_{ii}} = e^{\sum a_{ii}}$ olur. Üçgensel bir $A$ için $e^A$'nın köşegeni $e^{a_{ii}}$'dir. Yukarıdaki ispat bunların hiçbirine ihtiyaç duymaz. Ayrıca $\exp$ dönüşümünün izi $0$ olan matrisleri $SL(n, \mathbb{R})$ içine gönderdiğini ve $\det e^A > 0$ olduğunu, yani $e^A$'nın her zaman $\mathrm{GL}_n(\mathbb{R})$'nin birim bileşeninde yer aldığını yeniden gösterir.
 
-1. maddeyi bir matris grubunun $C_g$ eşlemesine uygulayın. Bunun $I$ noktasındaki türevi $X \mapsto gXg^{-1}$ dönüşümüdür ve $\operatorname{Ad}(g)$ adını alır. 1. madde $g e^X g^{-1} = e^{gXg^{-1}}$ der, bu seriden de çıkar. $SO(3)$'te $\operatorname{Ad}(R) \hat{\mathbf{w}} = R \hat{\mathbf{w}} R^{\mathsf{T}} = \widehat{R\mathbf{w}}$ olur (@chk:lgp-closed-subgroups). Yani $R \, R(\mathbf{n}, \theta) R^{\mathsf{T}} = R(R\mathbf{n}, \theta)$: bir dönmeyi eşlemek eksenini taşır, açısını korur.
+1\. maddeyi bir matris grubunun $C_g$ eşlemesine uygulayın. Bunun $I$ noktasındaki türevi $X \mapsto gXg^{-1}$ dönüşümüdür ve $\operatorname{Ad}(g)$ adını alır. 1. madde $g e^X g^{-1} = e^{gXg^{-1}}$ der, bu seriden de çıkar. $SO(3)$'te $\operatorname{Ad}(R) \hat{\mathbf{w}} = R \hat{\mathbf{w}} R^{\mathsf{T}} = \widehat{R\mathbf{w}}$ olur (@chk:lgp-closed-subgroups). Yani $R \, R(\mathbf{n}, \theta) R^{\mathsf{T}} = R(R\mathbf{n}, \theta)$: bir dönmeyi eşlemek eksenini taşır, açısını korur.
 
 ## Kapalı alt grup teoremi
 

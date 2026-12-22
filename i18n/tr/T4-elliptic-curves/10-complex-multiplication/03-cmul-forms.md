@@ -56,7 +56,7 @@ girdi: pozitif tanımlı bir $[a, b, c]$ formu.
 5. | $[a, b, c]$ döndürün
 :::
 
-2. adım $T^k$ hamlesidir ve $k$ seçimi $b$'yi $(-a, a]$ aralığına koyar. 3. adım $S$ hamlesidir, 4. adım ise $a = c$ olan bir formda $S$ hamlesidir. 3. adımdaki her değiş tokuş $a$'yı daha küçük bir pozitif $c$ tam sayısıyla değiştirir, bu yüzden döngü biter. Sonunda $-a < b \le a \le c$ olur ve $a = c$ ise $b \ge 0$ olur, yani form indirgenmiştir. `examples/T4/cm` paketi bunu uygular.
+2\. adım $T^k$ hamlesidir ve $k$ seçimi $b$'yi $(-a, a]$ aralığına koyar. 3. adım $S$ hamlesidir, 4. adım ise $a = c$ olan bir formda $S$ hamlesidir. 3. adımdaki her değiş tokuş $a$'yı daha küçük bir pozitif $c$ tam sayısıyla değiştirir, bu yüzden döngü biter. Sonunda $-a < b \le a \le c$ olur ve $a = c$ ise $b \ge 0$ olur, yani form indirgenmiştir. `examples/T4/cm` paketi bunu uygular.
 
 ```go file=examples/T4/cm/forms.go region=reduce
 // Reduce returns the reduced form equivalent to a positive definite form f.

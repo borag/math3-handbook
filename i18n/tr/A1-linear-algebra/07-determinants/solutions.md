@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:three-rules
 1. Satırlar $3\mathbf{e}_2$ ve $2\mathbf{e}_1$'dir. 1. kurala göre determinant $6\, D(\mathbf{e}_2, \mathbf{e}_1)$ olur ve $D(\mathbf{e}_2, \mathbf{e}_1) = -D(\mathbf{e}_1, \mathbf{e}_2) = -1$'dir. Yani sonuç $-6$'dır. Bu, $ad - bc = 0 - 6$ ile uyuşur.
 2. $\det(2A) = 2^3 \cdot 5 = 40$, $\det(-A) = (-1)^3 \cdot 5 = -5$ olur ve yer değiştirme $-5$ verir.
-3. 3. satırdan 1. satırı ve 2. satırı çıkarın. Bu, determinantı değiştirmez ve 3. satırı sıfır yapar. Yani $\det A = 0$.
+3. 3\. satırdan 1. satırı ve 2. satırı çıkarın. Bu, determinantı değiştirmez ve 3. satırı sıfır yapar. Yani $\det A = 0$.
 :::
 
 ::: answer chk:det-elimination
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:cofactors
 1. $M_{23} = \begin{vmatrix} 1 & 2 \\ 7 & 8 \end{vmatrix} = -6$ ve $C_{23} = (-1)^5 (-6) = 6$.
-2. 1. satır boyunca: $5 \cdot \begin{vmatrix} 2 & 3 \\ 0 & 1 \end{vmatrix} = 10$.
+2. 1\. satır boyunca: $5 \cdot \begin{vmatrix} 2 & 3 \\ 0 & 1 \end{vmatrix} = 10$.
 3. $C_{11} = d$ ve $C_{12} = -c$, bu yüzden $aC_{11} + bC_{12} = ad - bc$.
 :::
 
@@ -81,18 +81,18 @@ Birinci ve üçüncü matris tersinirdir. Üçüncü matris düzlemi $t$ açıs�
 
 ::: solution exr:row-operations-effect
 1. Bir yer değiştirme: $-4$.
-2. 1. kural: $3 \cdot 4 = 12$.
+2. 1\. kural: $3 \cdot 4 = 12$.
 3. Bir satırın katını ekleme: $4$.
 4. $2$ çarpanı $2\det(\mathbf{r}_3, \mathbf{r}_1, \mathbf{r}_2)$ verir. İki yer değiştirme $\mathbf{r}_3, \mathbf{r}_1, \mathbf{r}_2$ listesini $\mathbf{r}_1, \mathbf{r}_2, \mathbf{r}_3$ listesine çevirir, bu yüzden işaret değişmez ve cevap $8$'dir.
 :::
 
 ::: solution exr:det-from-pivots
 1. 2, 3 ve 4. satırlardan 1. satırı, sonra 3 ve 4. satırlardan 2. satırı, sonra 4. satırdan 3. satırı çıkarın. Sonuç, pivotları $1, 1, 1, 1$ olan bir üst üçgen matristir ve hiç yer değiştirme olmamıştır. Determinant 1'dir.
-2. 1. ve 2. satırları yer değiştirin. Sonra $R_3 \to R_3 - 2R_1$ işlemi $(0, -1, -1)$ verir ve $R_3 \to R_3 + R_2$ işlemi $(0, 0, 1)$ verir. Pivotlar bir yer değiştirmeyle $3, 1, 1$'dir, bu yüzden determinant $-3$'tür.
+2. 1\. ve 2. satırları yer değiştirin. Sonra $R_3 \to R_3 - 2R_1$ işlemi $(0, -1, -1)$ verir ve $R_3 \to R_3 + R_2$ işlemi $(0, 0, 1)$ verir. Pivotlar bir yer değiştirmeyle $3, 1, 1$'dir, bu yüzden determinant $-3$'tür.
 :::
 
 ::: solution exr:singular-parameter
-1. satır boyunca açılım $1 \cdot (1 - t^2) - t \cdot (t - 0) = 1 - 2t^2$ verir. Matris ancak ve ancak $t = \tfrac{1}{\sqrt 2}$ ya da $t = -\tfrac{1}{\sqrt 2}$ ise tekildir.
+1\. satır boyunca açılım $1 \cdot (1 - t^2) - t \cdot (t - 0) = 1 - 2t^2$ verir. Matris ancak ve ancak $t = \tfrac{1}{\sqrt 2}$ ya da $t = -\tfrac{1}{\sqrt 2}$ ise tekildir.
 :::
 
 ::: solution exr:block-triangular

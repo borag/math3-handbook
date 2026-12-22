@@ -39,7 +39,7 @@ $X \in L^2$ için $\operatorname{Var}(X \mid \mathcal{G}) = \mathbb{E}\big[(X - 
 
 1. $\operatorname{Var}(X \mid \mathcal{G}) = \mathbb{E}[X^2 \mid \mathcal{G}] - \mathbb{E}[X \mid \mathcal{G}]^2$ olduğunu gösterin.
 2. $\operatorname{Var} X = \mathbb{E}\big[\operatorname{Var}(X \mid \mathcal{G})\big] + \operatorname{Var}\big(\mathbb{E}[X \mid \mathcal{G}]\big)$ eşitliğini ispatlayın.
-3. 2. maddeyi @exr:cexp-die alıştırmasında kontrol edin.
+3. 2\. maddeyi @exr:cexp-die alıştırmasında kontrol edin.
 :::
 
 ::: exercise exr:cexp-exchangeable {level=2}

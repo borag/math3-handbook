@@ -61,7 +61,7 @@ Sam şöyle diyor: “7A'nın ortancası daha büyük, o hâlde 7A'daki her öğ
 
 ::: check chk:box-compare
 1. P grubunun beş sayı özeti 10, 14, 18, 21, 25, Q grubununki 8, 15, 22, 26, 31'dir. Hangi grubun ortancası daha büyüktür? Hangisinin çeyrekler açıklığı daha büyüktür?
-2. 1. sorudaki gruplar için @prop:box-median-above ne söylüyor?
+2. 1\. sorudaki gruplar için @prop:box-median-above ne söylüyor?
 3. Paralel kutu grafikleri neden aynı ölçeği kullanmalıdır?
 4. İki grubun ortancası aynı, çeyrekler açıklıkları farklıdır. Onları karşılaştıran bir cümle yazın.
 :::

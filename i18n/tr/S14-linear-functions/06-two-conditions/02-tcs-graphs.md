@@ -29,7 +29,7 @@ Bir sistemi grafikle çözmek için dört adımı izleyin.
 3. Doğruların kesiştiği noktanın koordinatlarını okuyun.
 4. İkiliyi sistemin her iki denkleminde kontrol edin.
 
-4. adım yöntemin bir parçasıdır, fazladan bir şey değil. Bir çizim hiçbir zaman kesin değildir, bu yüzden noktanın bir çözüm olduğunu yalnızca kontrol ispatlar.
+4\. adım yöntemin bir parçasıdır, fazladan bir şey değil. Bir çizim hiçbir zaman kesin değildir, bu yüzden noktanın bir çözüm olduğunu yalnızca kontrol ispatlar.
 
 ::: example ex:tcs-graph (Grafikle çözülen bir sistem)
 $x + y = 6$, $x - y = 2$ sistemini çözün.

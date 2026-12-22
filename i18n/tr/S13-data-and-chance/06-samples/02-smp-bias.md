@@ -9,7 +9,7 @@ reviewed_by: ""
 Leo, 7. sınıf öğrencilerinin ne kadar kitap okuduğunu da öğrenmek istiyor. Öğle arasında kütüphaneye gidiyor, orada bulduğu 7. sınıftan 10 öğrenciye soruyor ve haftada 134.5 dakikalık bir aritmetik ortalama buluyor. Mai daha sonra 7. sınıfın 60 öğrencisinin hepsine soruyor ve onların aritmetik ortalaması 70 dakika çıkıyor. @fig:smp-bias neyin yanlış gittiğini gösteriyor.
 
 ::: figure fig:smp-bias {fig=s13-smp-bias width=1}
-7. sınıfın 60 öğrencisinin okuma süreleri. Dolu noktalar kütüphanedeki 10 öğrencidir. Onların aritmetik ortalaması olan 134.5 dakika, 60 öğrencinin tamamının aritmetik ortalaması olan 70 dakikanın çok üstündedir.
+7\. sınıfın 60 öğrencisinin okuma süreleri. Dolu noktalar kütüphanedeki 10 öğrencidir. Onların aritmetik ortalaması olan 134.5 dakika, 60 öğrencinin tamamının aritmetik ortalaması olan 70 dakikanın çok üstündedir.
 :::
 
 Öğle arasını kütüphanede geçiren öğrenciler çoğu öğrenciden daha fazla okur. Leo'nun seçme yolu çoğunlukla meraklı okurları buldu, bu yüzden cevabı olması gerekenden yüksek çıktı.

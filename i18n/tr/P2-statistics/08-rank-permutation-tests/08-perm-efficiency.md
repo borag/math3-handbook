@@ -61,7 +61,7 @@ $n = 20$ ve bir $\theta$ kaydırması için 0.05 düzeyindeki iki yönlü tek ö
 Rank testleri veri normal olduğunda az şey kaybettirir ve ağır kuyruklara karşı korur. Bu kısmın sayılarının onlardan yana ortaya koyduğu gerekçe budur.
 
 ::: check chk:perm-efficiency
-1. 2. testin 1. teste göre etkinliği 0.637 ise, 1. test 100 gözleme ihtiyaç duyduğunda 2. test yaklaşık kaç gözleme ihtiyaç duyar?
+1. 2\. testin 1. teste göre etkinliği 0.637 ise, 1. test 100 gözleme ihtiyaç duyduğunda 2. test yaklaşık kaç gözleme ihtiyaç duyar?
 2. Varyansı $\frac{\pi^2}{3}$ olan $f(x) = \frac{e^{-x}}{(1 + e^{-x})^2}$ lojistik yoğunluğu için işaret testinin $t$ testine göre etkinliğini bulun.
 3. @thm:perm-hodges-lehmann-bound ispatı neden yalnızca $[-\sqrt5, \sqrt5]$ üzerinde $h = g$ olmasını değil, $h \ge g$ olmasını gerektirir?
 :::

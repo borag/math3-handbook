@@ -52,7 +52,7 @@ Hausdorff uzayları; içlerinde normal uzaylar ve birinci sayılabilir uzaylar, 
 4. Moore düzlemi birinci sayılabilirdir ve normal değildir (@prop:sax-moore-plane).
 :::
 
-2. maddedeki $[0, \omega_1)$ alt uzayı birinci sayılabilirdir ve normaldir, yine de metriklenebilir değildir. Dizisel kompakttır ve kompakt değildir (@prop:tcpt-omega-one). Bir metrik uzayda bu iki özellik @thm:cpt-sequential-equivalence gereğince denktir, bu yüzden hiçbir metrik onun topolojisini vermez.
+2\. maddedeki $[0, \omega_1)$ alt uzayı birinci sayılabilirdir ve normaldir, yine de metriklenebilir değildir. Dizisel kompakttır ve kompakt değildir (@prop:tcpt-omega-one). Bir metrik uzayda bu iki özellik @thm:cpt-sequential-equivalence gereğince denktir, bu yüzden hiçbir metrik onun topolojisini vermez.
 
 Demek ki @prop:metz-necessary önermesindeki koşullar yeterli değildir. Sonraki kısımlar yeterli olan koşulları bulur. İlki sayılabilir bir tabandır.
 

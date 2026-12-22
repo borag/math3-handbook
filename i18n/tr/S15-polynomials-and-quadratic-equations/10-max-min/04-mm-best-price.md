@@ -68,6 +68,6 @@ Değişken bir tam sayı olmak zorundaysa tepe noktasını körü körüne yuvar
 
 ::: check chk:mm-best-price
 1. $p$ fiyatında bir dükkân $200 - 4p$ şapka satıyor. En büyük geliri veren fiyatı ve geliri bulun.
-2. 1. sorudaki şapkalar dükkâna tanesi 20 madenî paraya mal oluyor. Kâr için en iyi fiyatı @prop:mm-best-price ile bulun.
+2. 1\. sorudaki şapkalar dükkâna tanesi 20 madenî paraya mal oluyor. Kâr için en iyi fiyatı @prop:mm-best-price ile bulun.
 3. Bir otobüs gezisi, 20 öğrencinin her biri için 30 madenî para tutuyor. Fazladan her öğrenci için herkesin fiyatı 1 madenî para düşüyor. Kaç öğrenci otobüs şirketine en büyük geliri verir?
 :::

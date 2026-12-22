@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:cgr-using
 1. KKK, ortak kenar $AC$ ile.
 2. Hayır. $P$ köşesindeki açı $PQ$ ile $QR$ arasında değildir. Bu bir KKA durumudur ve KKA bir eşlik kuralı değildir.
-3. 4. adım. $E$ noktası $B$'nin ötesindedir, bu yüzden $AB = AE - EB$ olur, $AE + EB$ değil. Şekil $P$'yi üçgenin içine koymuştu ve ispat bunu şekilden okudu.
+3. 4\. adım. $E$ noktası $B$'nin ötesindedir, bu yüzden $AB = AE - EB$ olur, $AE + EB$ değil. Şekil $P$'yi üçgenin içine koymuştu ve ispat bunu şekilden okudu.
 :::
 
 ## Alıştırmalar

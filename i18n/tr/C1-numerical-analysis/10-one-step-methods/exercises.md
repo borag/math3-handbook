@@ -42,7 +42,7 @@ $c = (0, \frac{2}{3})$, $a_{21} = \frac{2}{3}$ ve $b = (\frac{1}{4}, \frac{3}{4}
 ::: exercise exr:osm-taylor-two {level=2}
 $y' = t + y^{2}$, $y(0) = 0$ için:
 
-1. 2. mertebeden Taylor yöntemini yazın.
+1. 2\. mertebeden Taylor yöntemini yazın.
 2. $h = 0.1$ ile bir adım yapın.
 3. Çözümün açılımı $y = \frac{1}{2} t^{2} + \frac{1}{20} t^{5} + \dots$ biçimindedir. Karşılaştırın ve hatanın neden $h^{3}$'ten küçük olduğunu açıklayın.
 :::

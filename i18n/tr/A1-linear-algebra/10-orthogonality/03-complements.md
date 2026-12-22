@@ -31,7 +31,7 @@ $W$, bir $V$ iç çarpım uzayının alt uzayı olsun.
 3. $W$'nin her vektörüne ortogonal olan bir vektör, daha küçük olan $U$ kümesinin her vektörüne de ortogonaldir. Her vektör $\mathbf{0}$'a ortogonaldir. $V^{\perp}$ içindeki bir vektör hem $V$ içinde hem $V^{\perp}$ içindedir, bu yüzden 1. kısımdan $\mathbf{0}$'dır.
 :::
 
-2. kısım, $W^{\perp}$ hesabını sonlu bir denklem listesine çevirir: $W$'nin sonsuz sayıdaki vektörünün hepsine karşı değil, bir germe listesiyle denersiniz.
+2\. kısım, $W^{\perp}$ hesabını sonlu bir denklem listesine çevirir: $W$'nin sonsuz sayıdaki vektörünün hepsine karşı değil, bir germe listesiyle denersiniz.
 
 ::: example ex:orth-complements (Tümleyenler)
 1. $\mathbb{R}^3$ içinde $L$, $\mathbf{n} = (1, 2, 2)$ vektöründen geçen doğru olsun. O zaman 2. kısımdan $L^{\perp}$, $x + 2y + 2z = 0$ düzlemidir. @fig:complement-line-plane ikiliyi gösteriyor.

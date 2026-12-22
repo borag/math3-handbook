@@ -46,7 +46,7 @@ Son adımdaki $P$ modülü, $i$ ve $f$'nin ileri itmesidir (pushout). $B$'yi $A$
 İnjektif modüllerin bir direkt çarpımı injektiftir, injektif bir modülün bir toplam terimi de öyledir (@exr:injf-products).
 
 ::: check chk:injf-injective
-1. 3. biçimi kullanarak $\mathbb{Z}/3$'ün injektif bir $\mathbb{Z}$-modülü olmadığını gösterin.
+1. 3\. biçimi kullanarak $\mathbb{Z}/3$'ün injektif bir $\mathbb{Z}$-modülü olmadığını gösterin.
 2. $f: 3\mathbb{Z} \to \mathbb{Q}$, $f(3) = 1$ olan dönüşüm olsun. $f$'nin $\mathbb{Z}$'ye bütün genişlemelerini bulun.
 3. $E$ injektif olsun ve $E \subseteq B$ olsun. Her $E \to M$ homomorfizmasının bir $B \to M$ homomorfizmasına genişlediğini gösterin.
 :::

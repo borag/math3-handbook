@@ -27,7 +27,7 @@ $(X_n)$ uyarlanmış olsun ve $(H_n)$, $c_n$ sabitleri için $\lvert H_n \rvert 
 ::: proof
 $k \le n$ için $H_k$, $\mathcal{F}_{k-1}$-ölçülebilir ve $X_k, X_{k-1}$, $\mathcal{F}_k$-ölçülebilir olduğundan $(H \cdot X)_n$, $\mathcal{F}_n$-ölçülebilirdir. $\lvert H_k (X_k - X_{k-1}) \rvert \le c_k (\lvert X_k \rvert + \lvert X_{k-1} \rvert)$ olduğundan integrallenebilirdir. Sınırlı $H_{n+1}$ değişkeni $\mathcal{F}_n$-ölçülebilir olduğundan, bilinenleri dışarı almak (@thm:cexp-properties, 4. madde) şunu verir:
 $$ \mathbb{E}\big[(H \cdot X)_{n+1} - (H \cdot X)_n \bigm| \mathcal{F}_n\big] = \mathbb{E}[H_{n+1} (X_{n+1} - X_n) \mid \mathcal{F}_n] = H_{n+1} \, \mathbb{E}[X_{n+1} - X_n \mid \mathcal{F}_n] . $$
-1. maddede son çarpan $0$'dır. 2. maddede $\ge 0$'dır ve $H_{n+1}$ de öyledir. Üst martingaller için 2. maddeyi $-X$'e uygulayın. $0$ anında değeri $0$ olan bir martingalin ortalaması $0$'dır.
+1\. maddede son çarpan $0$'dır. 2. maddede $\ge 0$'dır ve $H_{n+1}$ de öyledir. Üst martingaller için 2. maddeyi $-X$'e uygulayın. $0$ anında değeri $0$ olan bir martingalin ortalaması $0$'dır.
 :::
 
 Öngörülebilirlik önemlidir: bahis yapmadan önce atışı bilen bir oyuncu $H_k = X_k - X_{k-1}$ alır ve $n$ hilesiz atışta $n$ kazanır. $H$ üzerindeki sınır yalnızca her terimi integrallenebilir yapar. Örneğin her $n$ için $H_n, X_n \in L^2$ olması da yeterlidir (@exr:mart-transform-l2).

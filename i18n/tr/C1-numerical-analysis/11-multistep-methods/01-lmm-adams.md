@@ -122,7 +122,7 @@ Bu, Milne tekniğidir. Çarpan $p = 2$ için $-\frac{1}{6}$, $p = 4$ için $-\fr
 
 ## Runge-Kutta yöntemlerine göre maliyet
 
-4. mertebeden klasik Runge-Kutta yöntemi adım başına $f$'nin dört değerlendirmesini gerektirir; AB4 bir, 4. mertebeden PECE çifti iki değerlendirme gerektirir. Maliyetin büyük kısmını değerlendirmeler oluşturduğunda, örneğin çok cisimli gezegen yörüngelerinde ya da $f$'nin büyük bir simülasyonla verildiği durumlarda, bu 2 ile 4 arasında bir çarpandır. Bedeli şudur: yöntem $k$ başlangıç değeri ister ve adımı değiştirmek bedava değildir, çünkü geçmiş değerler eski ızgara üzerindedir. @sec:lmm-practice kısmında iki noktaya da döneceğiz. Önce genel yöntemin teorisine ihtiyacımız var; bu teori, katsayıların her seçiminin işe yaramadığını gösterecek.
+4\. mertebeden klasik Runge-Kutta yöntemi adım başına $f$'nin dört değerlendirmesini gerektirir; AB4 bir, 4. mertebeden PECE çifti iki değerlendirme gerektirir. Maliyetin büyük kısmını değerlendirmeler oluşturduğunda, örneğin çok cisimli gezegen yörüngelerinde ya da $f$'nin büyük bir simülasyonla verildiği durumlarda, bu 2 ile 4 arasında bir çarpandır. Bedeli şudur: yöntem $k$ başlangıç değeri ister ve adımı değiştirmek bedava değildir, çünkü geçmiş değerler eski ızgara üzerindedir. @sec:lmm-practice kısmında iki noktaya da döneceğiz. Önce genel yöntemin teorisine ihtiyacımız var; bu teori, katsayıların her seçiminin işe yaramadığını gösterecek.
 
 ::: pitfall pit:lmm-start-order
 $y_1, \dots, y_{k - 1}$ başlangıç değerleri yöntem kadar doğru olmalıdır. AB4 Euler adımlarıyla başlarsa, başlangıç değerlerinin $O(h^{2})$ hatası sonraki bütün değerlerin 4. mertebesini bozar. $p$ mertebeli bir Runge-Kutta yöntemi ya da birkaç başlangıç adımı için $p - 1$ mertebeli bir yöntem mertebeyi korur.
@@ -131,5 +131,5 @@ $y_1, \dots, y_{k - 1}$ başlangıç değerleri yöntem kadar doğru olmalıdır
 ::: check chk:lmm-adams
 1. @eq:lmm-ab denklemindeki $\beta_j$ ağırlıklarının her $k$ için toplamının 1 olduğunu gösterin.
 2. $y' = -y$ için $h = 0.1$, $y_0 = 1$ ve $y_1 = e^{-0.1}$ ile AB2'nin bir adımını yapın. $y_2$'yi $e^{-0.2}$ ile karşılaştırın.
-3. 2. mertebeden bir PECE adımında $y^{P} = 1.2340$ ve $y^{C} = 1.2316$'dır. $y^{C}$'nin hatasını kestirin.
+3. 2\. mertebeden bir PECE adımında $y^{P} = 1.2340$ ve $y^{C} = 1.2316$'dır. $y^{C}$'nin hatasını kestirin.
 :::

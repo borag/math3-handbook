@@ -78,26 +78,26 @@ olur ve bu, $C$ üzerinde $\mathbb{E}[X \mid \sigma(\mathcal{Q})]$ değeridir. O
 
 ::: solution exr:cexp-total-variance
 1. $Y = \mathbb{E}[X \mid \mathcal{G}] \in L^2$ olsun. $(X - Y)^2$ ifadesini açın ve @thm:cexp-properties içindeki 4. maddeyi kullanın: $\mathbb{E}[XY \mid \mathcal{G}] = Y^2$ ve $\mathbb{E}[Y^2 \mid \mathcal{G}] = Y^2$. Yani $\operatorname{Var}(X \mid \mathcal{G}) = \mathbb{E}[X^2 \mid \mathcal{G}] - 2Y^2 + Y^2$.
-2. 1. madde ve @thm:cexp-properties içindeki 3. madde gereğince $\mathbb{E}[\operatorname{Var}(X \mid \mathcal{G})] = \mathbb{E}[X^2] - \mathbb{E}[Y^2]$ ve $\operatorname{Var} Y = \mathbb{E}[Y^2] - \mathbb{E}[X]^2$. Toplayın.
+2. 1\. madde ve @thm:cexp-properties içindeki 3. madde gereğince $\mathbb{E}[\operatorname{Var}(X \mid \mathcal{G})] = \mathbb{E}[X^2] - \mathbb{E}[Y^2]$ ve $\operatorname{Var} Y = \mathbb{E}[Y^2] - \mathbb{E}[X]^2$. Toplayın.
 3. $\operatorname{Var} X = \frac{35}{12} = 2.9167$. $\mathbb{E}[\operatorname{Var}(X \mid \mathcal{G})] = \frac13 \cdot 0.25 + \frac23 \cdot 1.25 = 0.9167$ ve $\operatorname{Var}(\mathbb{E}[X \mid \mathcal{G}]) = \frac13 (1.5 - 3.5)^2 + \frac23 (4.5 - 3.5)^2 = 2$.
 :::
 
 ::: solution exr:cexp-exchangeable
 1. @prop:cexp-random-bias içindeki 1. madde gereğince ikisi de $\frac{1! \, 1!}{3!} = \frac16$'dir.
-2. 1. madde gereğince bir dizinin olasılığı yalnızca birlerin sayısına bağlıdır ve bir permütasyon bu sayıyı değiştirmez.
+2. 1\. madde gereğince bir dizinin olasılığı yalnızca birlerin sayısına bağlıdır ve bir permütasyon bu sayıyı değiştirmez.
 3. $\operatorname{Cov}(X_1, X_2) = \frac13 - \frac14 = \frac{1}{12}$. 2. madde gereğince bütün çiftlerin kovaryansı budur, bu yüzden $\operatorname{Var}(S_n) = \frac n4 + \frac{n(n - 1)}{12} = \frac{n(n + 2)}{12}$. Bu, $\{0, \ldots, n\}$ üzerindeki düzgün dağılımın varyansıdır; @prop:cexp-random-bias içindeki 1. maddenin söylediği gibi olmak zorundadır. Varyans $n/4$ gibi değil, $n^2/12$ gibi büyür.
 :::
 
 ::: solution exr:cexp-symmetric-sum
 1. $S = X + X'$ olsun. $(X, X')$ ve $(X', X)$ çiftleri aynı dağılıma sahiptir, bu yüzden her Borel $B$ için $\mathbb{E}[X \mathbf{1}\{S \in B\}] = \mathbb{E}[X' \mathbf{1}\{S \in B\}]$ olur. Yani $\mathbb{E}[X \mid S]$ için bir sürüm, @eq:cexp-defining eşitliğini $X'$ için de sağlar.
-2. 1. madde ve doğrusallık gereğince $2 \, \mathbb{E}[X \mid S] = \mathbb{E}[X + X' \mid S] = S$.
+2. 1\. madde ve doğrusallık gereğince $2 \, \mathbb{E}[X \mid S] = \mathbb{E}[X + X' \mid S] = S$.
 3. Aynı argüman bütün çiftler için her $i$ için $\mathbb{E}[X_i \mid S_n] = \mathbb{E}[X_1 \mid S_n]$ verir ve toplam $S_n$'dir. Yani $\mathbb{E}[X_1 \mid S_n] = S_n/n$.
 :::
 
 ::: solution exr:cexp-ci-examples
 1. $\{X + Z = 1\}$ hücresinin olasılığı $\frac12$'dir. Bu hücrede $\mathbb{P}(X = 1 \mid X + Z) = \mathbb{P}(Z = 1 \mid X + Z) = \frac12$ olur, ama $\mathbb{P}(X = 1, Z = 1 \mid X + Z) = 0 \ne \frac14$.
 2. $U$ verildiğinde @eq:cexp-bias-model, iki koşullu dağılımın çarpımı olan $U^{x_1 + x_2}(1 - U)^{2 - x_1 - x_2}$ ifadesini verir. @prop:cexp-random-bias içindeki 2. madde bunların bağımsız olmadığını gösterir.
-3. 1. madde, koşullu bağımsız olmayan bağımsız değişkenler verir; 2. madde ise tersini verir.
+3. 1\. madde, koşullu bağımsız olmayan bağımsız değişkenler verir; 2. madde ise tersini verir.
 :::
 
 ::: solution exr:cexp-poisson-mixture
@@ -130,7 +130,7 @@ $$ \Sigma_{XX} - A \Sigma_{YX} - \Sigma_{XY} A^{\mathsf T} + A \Sigma_{YY} A^{\m
 1. Pozitif olasılıklı her $\{X_0 = i_0, \ldots, X_n = i\}$ hücresinde @eq:markov-property, $\mathbb{P}(X_{n+1} = j \mid \mathcal{F}_n) = P(i, j)$ verir. $f(j)$ ile çarpın ve $j$ üzerinden toplayın; seri için koşullu baskın yakınsaklık kullanın.
 2. Kule kuralı ve @thm:cexp-properties içindeki 4. madde gereğince
 $$ \mathbb{P}(X_{n+1} = j, X_{n+2} = l \mid \mathcal{F}_n) = \mathbb{E}\big[\mathbf{1}\{X_{n+1} = j\} \, \mathbb{P}(X_{n+2} = l \mid \mathcal{F}_{n+1}) \bigm| \mathcal{F}_n\big] = P(X_n, j) P(j, l) . $$
-3. 2. maddenin sağ tarafı $\sigma(X_n)$-ölçülebilirdir, bu yüzden kule kuralı gereğince $X_n$ verildiğinde de koşullu olasılıktır. $\sigma(X_{n+1}, X_{n+2})$ içindeki her olay, $\{X_{n+1} = j, X_{n+2} = l\}$ olaylarının sayılabilir ayrık birleşimidir ve koşullu monoton yakınsaklık bunları toplar. $\sigma(\sigma(X_n), \mathcal{F}_{n-1}) = \mathcal{F}_n$ olduğundan @prop:cexp-ci-forms iddiayı verir.
+3. 2\. maddenin sağ tarafı $\sigma(X_n)$-ölçülebilirdir, bu yüzden kule kuralı gereğince $X_n$ verildiğinde de koşullu olasılıktır. $\sigma(X_{n+1}, X_{n+2})$ içindeki her olay, $\{X_{n+1} = j, X_{n+2} = l\}$ olaylarının sayılabilir ayrık birleşimidir ve koşullu monoton yakınsaklık bunları toplar. $\sigma(\sigma(X_n), \mathcal{F}_{n-1}) = \mathcal{F}_n$ olduğundan @prop:cexp-ci-forms iddiayı verir.
 :::
 
 ::: solution exr:cexp-borel-limits

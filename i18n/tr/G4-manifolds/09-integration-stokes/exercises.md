@@ -37,7 +37,7 @@ $\mathbb{R}P^2$'nin yönlendirilemez olduğunun ikinci bir ispatını verin.
 $S_r$, $\mathbb{R}^3$ içinde dış yönlendirmeli, $r$ yarıçaplı küre olsun.
 
 1. $\frac{1}{r}\Phi = \frac{1}{r}(x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy)$ formunun $S_r$ üzerindeki kısıtlamasının, $S_r$'nin alan formu olduğunu gösterin.
-2. 1. maddeden ve @prop:stk-gauss ile $S_r$'nin alanını hesaplayın, sonra küresel haritada yeniden hesaplayın.
+2. 1\. maddeden ve @prop:stk-gauss ile $S_r$'nin alanını hesaplayın, sonra küresel haritada yeniden hesaplayın.
 3. $\int_{S_r} \Phi / r^3$ integralini hesaplayın ve $r_1 \le |x| \le r_2$ bölgesinde @thm:stk-stokes ile bunun neden $r$'ye bağlı olmadığını açıklayın.
 :::
 

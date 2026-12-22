@@ -88,7 +88,7 @@ $S$, $k$. satır için @alg:spm-sparse-cholesky algoritmasının 2. satırındak
 
 1. $S$'nin, $l_{kj} \ne 0$ olan $j < k$ sütunlarının kümesi olduğunu gösterin.
 2. $j \in S$ ve $j < i < k$ için $l_{ij} \ne 0$ olsun. $i \in S$ olduğunu gösterin. 7. satırın ihtiyaç duyduğu olgu budur.
-3. 2. satırın süresinin $O(\lvert S \rvert)$ olduğunu gösterin.
+3. 2\. satırın süresinin $O(\lvert S \rvert)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:spm-prove-envelope {level=3}

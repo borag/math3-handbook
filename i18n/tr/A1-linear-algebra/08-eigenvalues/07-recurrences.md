@@ -90,6 +90,6 @@ Bilgisayarda @eq:eig-binet formülü büyük $k$ için yanlış basamaklar verir
 
 ::: check chk:eig-recurrences
 1. $a_{k+2} = 3a_{k+1} - 2a_k$ bağıntısını $\mathbf{u}_{k+1} = A\mathbf{u}_k$ biçiminde yazın ve $A$'nın özdeğerlerini bulun.
-2. 1. sorudaki bağıntıyı $a_0 = 1$ ve $a_1 = 3$ ile çözün.
+2. 1\. sorudaki bağıntıyı $a_0 = 1$ ve $a_1 = 3$ ile çözün.
 3. $L_{k+2} = L_{k+1} + L_k$, $L_0 = 2$, $L_1 = 1$ olan Lucas sayılarının büyümesini hangi özdeğer belirler?
 :::

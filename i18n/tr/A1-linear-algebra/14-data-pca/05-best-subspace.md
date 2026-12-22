@@ -57,6 +57,6 @@ Bölüm 11'deki regresyon doğrusu farklı bir doğrudur. @eq:lsq-regression-lin
 
 ::: check chk:pca-best-subspace
 1. $\mathbb{R}^3$ içinde 21 örneklik bir veri kümesinin temel doğrultuları boyunca varyansları 6, 2 ve 0.5'tir. Merkezlenmiş noktalardan en iyi doğruya ve en iyi düzleme olan uzaklık karelerinin toplamını bulun.
-2. 1. sorudaki üçüncü varyansın 0.5 yerine 0 olduğunu varsayın. En iyi düzlem üzerindeki izdüşümlerin merkezlenmiş noktaların kendileri olduğunu gösterin.
+2. 1\. sorudaki üçüncü varyansın 0.5 yerine 0 olduğunu varsayın. En iyi düzlem üzerindeki izdüşümlerin merkezlenmiş noktaların kendileri olduğunu gösterin.
 3. Beş nokta için, ortalamadan geçen ve doğrultusu $(1, 0)$ olan doğruya uzaklık karelerinin toplamını bulun ve 4 ile karşılaştırın.
 :::

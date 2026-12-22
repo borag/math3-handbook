@@ -36,7 +36,7 @@ Bu kitaptaki bütün diğer işaretler kısaltmadır. Her biri $\in$ ve $=$ ile 
 6. $\forall y \in x \; \varphi$, $\forall y \, (y \in x \to \varphi)$ yerine, $\exists y \in x \; \varphi$ ise $\exists y \, (y \in x \wedge \varphi)$ yerine geçer.
 :::
 
-3. maddedeki formül, $\{x, y\}$ kümesinin var olduğunu söylemez. Bir $z$ kümesinin $\{x, y\}$ olmasının ne demek olduğunu söyler. Çiftleme aksiyomu ise böyle bir $z$'nin var olduğunu söyler. Aynı biçimde $\bigcup$ ya da $\mathcal{P}$ gibi her işaret anlamını iki adımda kazanır. Bir formül $z$'nin ne zaman o küme olduğunu söyler, bir aksiyom ya da bir teorem de böyle tek bir $z$ bulunduğunu söyler.
+3\. maddedeki formül, $\{x, y\}$ kümesinin var olduğunu söylemez. Bir $z$ kümesinin $\{x, y\}$ olmasının ne demek olduğunu söyler. Çiftleme aksiyomu ise böyle bir $z$'nin var olduğunu söyler. Aynı biçimde $\bigcup$ ya da $\mathcal{P}$ gibi her işaret anlamını iki adımda kazanır. Bir formül $z$'nin ne zaman o küme olduğunu söyler, bir aksiyom ya da bir teorem de böyle tek bir $z$ bulunduğunu söyler.
 
 Dil küçüktür ama F1'in bütün matematiği için yeterlidir. Bu bölümün geri kalanı ve Bölüm 2, bu dilde “$f$, $A$'dan $B$'ye bir fonksiyondur” ve “$n$ bir doğal sayıdır” cümlelerinin nasıl söyleneceğini gösterir. Her yeni sözcük bir formülün kısaltmasıdır. Formül uzundur ama onu hiçbir zaman açıkça yazmanız gerekmez.
 

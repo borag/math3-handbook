@@ -83,7 +83,7 @@ Genişletilmiş polinomlar, her $k$ için $\mathbb{N}^k \to \mathbb{N}$ fonksiyo
 2. $f$ ve $g$, $k$ argümanlı genişletilmiş polinomlarsa $f + g$ ve $f \cdot g$ de öyledir.
 3. $f$, $g$ ve $h$, $k$ argümanlı genişletilmiş polinomlarsa $\operatorname{ifzero}(f, g, h)$ fonksiyonu da öyledir. Bu fonksiyonun $\vec{n}$'deki değeri, $f(\vec{n}) = 0$ ise $g(\vec{n})$, değilse $h(\vec{n})$'dir.
 
-3. kural olmadan bunlar doğal katsayılı polinomlardır. Kuralla birlikte bir fonksiyon, sıfır testleriyle ayrılan sonlu sayıda bölgenin her birinde farklı bir polinom alabilir. Örneğin $\operatorname{ifzero}(n_1, n_2, n_1 \cdot n_2)$, $n_1 = 0$ ise $n_2$, değilse $n_1 n_2$'dir.
+3\. kural olmadan bunlar doğal katsayılı polinomlardır. Kuralla birlikte bir fonksiyon, sıfır testleriyle ayrılan sonlu sayıda bölgenin her birinde farklı bir polinom alabilir. Örneğin $\operatorname{ifzero}(n_1, n_2, n_1 \cdot n_2)$, $n_1 = 0$ ise $n_2$, değilse $n_1 n_2$'dir.
 
 ::: theorem thm:stlc-schwichtenberg (Schwichtenberg)
 Bir $\mathbb{N}^k \to \mathbb{N}$ fonksiyonu ancak ve ancak genişletilmiş bir polinom ise basit tipli λ-hesabında $N$ tipinde tanımlanabilirdir.

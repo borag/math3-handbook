@@ -50,7 +50,7 @@ $E$, $U$ içinde $u = M$ olan bir komşuluğa sahip noktaların kümesi olsun. $
 2. $\bar U$ kümesi kompakttır, bu yüzden $u$ maksimumunu bir $b$ noktasında alır. $b \in U$ ise 1. madde $u$'yu $U$ üzerinde sabit yapar, süreklilikle de $\bar U$ üzerinde sabit yapar. O zaman maksimum $\partial U$ üzerinde de alınır. $U$ sınırlı olduğundan $\partial U$ boş değildir. Aynısı minimum için de geçerlidir.
 :::
 
-1. maddenin ispatı daha fazlasını gösterir: bir bölge üzerinde harmonik olan ve boş olmayan bir açık alt kümede sabit olan bir fonksiyon sabittir. N2, 2. maddeyi başka bir yöntemle ispatlamıştı (@prop:hder-no-interior-max).
+1\. maddenin ispatı daha fazlasını gösterir: bir bölge üzerinde harmonik olan ve boş olmayan bir açık alt kümede sabit olan bir fonksiyon sabittir. N2, 2. maddeyi başka bir yöntemle ispatlamıştı (@prop:hder-no-interior-max).
 
 ## Dirichlet problemi
 

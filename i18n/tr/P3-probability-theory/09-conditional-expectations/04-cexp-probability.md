@@ -19,7 +19,7 @@ Demek ki $\mathbb{P}(A \mid \mathcal{G})$, her $G \in \mathcal{G}$ için $\mathb
 1. $0 \le \mathbb{P}(A \mid \mathcal{G}) \le 1$ ve $\mathbb{P}(\Omega \mid \mathcal{G}) = 1$, $\mathbb{P}(\emptyset \mid \mathcal{G}) = 0$;
 2. $A_1, A_2, \ldots$ ayrık ise $\mathbb{P}\big(\bigcup_n A_n \bigm| \mathcal{G}\big) = \sum_n \mathbb{P}(A_n \mid \mathcal{G})$.
 
-2. madde için, $A_1 \cup \cdots \cup A_n$ kümelerinin gösterge fonksiyonları birleşimin gösterge fonksiyonuna doğru artar ve koşullu monoton yakınsaklık uygulanır.
+2\. madde için, $A_1 \cup \cdots \cup A_n$ kümelerinin gösterge fonksiyonları birleşimin gösterge fonksiyonuna doğru artar ve koşullu monoton yakınsaklık uygulanır.
 
 ## Sıfır ölçülü kümeler birbirine uymaz
 

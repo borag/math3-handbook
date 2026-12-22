@@ -67,5 +67,5 @@ Negatif sonucun olabilirlik oranı $\frac{P(T^{c} \mid I)}{P(T^{c} \mid I^{c})} 
 ::: check chk:bay-update
 1. $\frac{1}{5}$ ve $\frac{9}{10}$ olasılıklarını bahis oranına, 3'e 7 bahis oranını da olasılığa çevirin.
 2. Bir testin duyarlılığı $\%80$, özgüllüğü $\%90$'dır. Pozitif sonucun ve negatif sonucun olabilirlik oranını bulun.
-3. 2. sorudaki test ve $\%5$ temel oranla, iki pozitif sonuçtan sonraki hastalık olasılığını bahis oranıyla bulun.
+3. 2\. sorudaki test ve $\%5$ temel oranla, iki pozitif sonuçtan sonraki hastalık olasılığını bahis oranıyla bulun.
 :::

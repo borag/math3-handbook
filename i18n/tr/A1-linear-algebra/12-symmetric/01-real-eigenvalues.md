@@ -48,7 +48,7 @@ Böylece $(\lambda - \mu)(\mathbf{x} \cdot \mathbf{y}) = 0$ olur ve $\lambda \ne
 ::: lean thm:symmetric-real-eigenvalues
 :::
 
-2. kısmın ispatı yalnızca $(A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A\mathbf{y})$ kuralını kullandı. Sözle: simetrik bir matris, bir iç çarpımın bir yanından öbür yanına geçebilir. Bu bölümdeki her şeyin nedeni bu tek kuraldır.
+2\. kısmın ispatı yalnızca $(A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A\mathbf{y})$ kuralını kullandı. Sözle: simetrik bir matris, bir iç çarpımın bir yanından öbür yanına geçebilir. Bu bölümdeki her şeyin nedeni bu tek kuraldır.
 
 ::: example ex:sym-three-eigen (3 çarpı 3 simetrik bir matrisin özdeğerleri)
 $A = \begin{bmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{bmatrix}$ olsun. Her satırın toplamı 4'tür, bu yüzden $A(1, 1, 1) = 4(1, 1, 1)$ olur ve 4 bir özdeğerdir. $A - I$ matrisinin bütün elemanları 1'dir, dolayısıyla rankı 1'dir ve sıfır uzayı $x_1 + x_2 + x_3 = 0$ düzlemidir. Yani 1 bir özdeğerdir ve bu düzlemin sıfırdan farklı her vektörü onun özvektörüdür. Karakteristik polinom $(4 - \lambda)(1 - \lambda)^2$'dir ve 1. kısmın söylediği gibi kökleri gerçektir. Düzlemin her vektörü, 2. kısmın söylediği gibi $(1, 1, 1)$'e ortogonaldir.

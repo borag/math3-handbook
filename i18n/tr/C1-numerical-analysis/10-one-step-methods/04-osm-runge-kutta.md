@@ -96,7 +96,7 @@ $$ y_{n + 1} = \big( 1 + h b^{\mathsf T} \mathbf{1} + h^{2} b^{\mathsf T} A \mat
 olur ve çözüm $e^{h} y_n$ verir. $A \mathbf{1} = c$ ile, 3. mertebe $b^{\mathsf T} A c = \sum_{i, j} b_i a_{ij} c_j = \frac{1}{6}$ koşulunu zorunlu kılar.
 :::
 
-4. mertebenin dört koşulu, $y''''$'nin dört yeni teriminden gelir: $f'''(f, f, f)$, $f''(f' f, f)$, $f' f''(f, f)$ ve $f' f' f' f$. Böyle her terim bir [temel diferansiyel]{.idx}tir ve bir [köklü ağaç]{.idx} ile eşleşir. Genel kuralı Butcher buldu: yöntemin mertebesi ancak ve ancak en çok $p$ köşeli her köklü ağaç için bir koşul sağlanıyorsa $p$'dir [@butcher1963]. 1'den 8'e kadar mertebeler için koşul sayıları $1, 2, 4, 8, 17, 37, 85, 200$'dür. Bu kural @exr:osm-rooted-trees alıştırmasında işlenir.
+4\. mertebenin dört koşulu, $y''''$'nin dört yeni teriminden gelir: $f'''(f, f, f)$, $f''(f' f, f)$, $f' f''(f, f)$ ve $f' f' f' f$. Böyle her terim bir [temel diferansiyel]{.idx}tir ve bir [köklü ağaç]{.idx} ile eşleşir. Genel kuralı Butcher buldu: yöntemin mertebesi ancak ve ancak en çok $p$ köşeli her köklü ağaç için bir koşul sağlanıyorsa $p$'dir [@butcher1963]. 1'den 8'e kadar mertebeler için koşul sayıları $1, 2, 4, 8, 17, 37, 85, 200$'dür. Bu kural @exr:osm-rooted-trees alıştırmasında işlenir.
 
 Örnek: 3. mertebeden Heun yönteminde $c = (0, \frac{1}{3}, \frac{2}{3})$, $a_{21} = \frac{1}{3}$, $a_{32} = \frac{2}{3}$ ve $b = (\frac{1}{4}, 0, \frac{3}{4})$ olur. Koşullar sağlanır: $\frac{1}{4} + \frac{3}{4} = 1$, $\frac{3}{4} \cdot \frac{2}{3} = \frac{1}{2}$, $\frac{3}{4} \cdot \frac{4}{9} = \frac{1}{3}$ ve $b_3 a_{32} c_2 = \frac{3}{4} \cdot \frac{2}{3} \cdot \frac{1}{3} = \frac{1}{6}$.
 

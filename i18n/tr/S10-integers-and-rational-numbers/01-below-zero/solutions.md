@@ -29,7 +29,7 @@ reviewed_by: ""
 
 ::: answer chk:bz-signed-changes
 1. $-5$'ten $3$'e: 0'a kadar 5 birim yukarı ve 3 birim daha, yani $+8$. $4$'ten $-6$'ya: 0'a kadar 4 birim aşağı ve 6 birim daha, yani $-10$. $-10$'dan $-2$'ye: 8 birim yukarı, yani $+8$.
-2. 4. kattan 0. kata 4 kat inilir, $-1$. kata da 1 kat daha inilir. Değişim $-5$ kattır.
+2. 4\. kattan 0. kata 4 kat inilir, $-1$. kata da 1 kat daha inilir. Değişim $-5$ kattır.
 3. Yukarı doğru $-200$ m'den $0$ m'ye 200 m, $0$ m'den $900$ m'ye 900 m çıkılır. Uçak denizaltının $200 + 900 = 1100$ m üzerindedir.
 4. Uçurumun tepesinden denize 45 m, denizden mağaraya da 30 m daha inilir. Böylece mağara uçurumun tepesinin 75 m altında, $-75$ m'dedir. @prop:bz-change-reference uyarınca, uçurumun tepesinden mağaraya değişim her iki ölçekte de $-75$ m'dir.
 :::
@@ -88,7 +88,7 @@ $$-12 < -9 < -2.5 < -2 < 0 < 1.5 < 7.$$
 :::
 
 ::: solution exr:bz-lift
-5. kattan $-2$. kata: 0. kata kadar 5 kat aşağı ve 2 kat daha, yani $-7$. $-2$. kattan 3. kata: 0. kata kadar 2 kat yukarı ve 3 kat daha, yani $+5$. 3. kattan $-1$. kata: 0. kata kadar 3 kat aşağı ve 1 kat daha, yani $-4$. En büyük hareket ilkiydi: 7 kat aşağı.
+5\. kattan $-2$. kata: 0. kata kadar 5 kat aşağı ve 2 kat daha, yani $-7$. $-2$. kattan 3. kata: 0. kata kadar 2 kat yukarı ve 3 kat daha, yani $+5$. 3. kattan $-1$. kata: 0. kata kadar 3 kat aşağı ve 1 kat daha, yani $-4$. En büyük hareket ilkiydi: 7 kat aşağı.
 :::
 
 ::: solution exr:bz-account
@@ -143,7 +143,7 @@ $a$ ve $b$ sayıları pozitiftir, bu yüzden 0'ın sırasıyla $a$ birim ve $b$ 
 :::
 
 ::: hint exr:bz-no-largest
-2. madde için herhangi bir negatif sayı alın, örneğin $-0.1$. 0'a daha yakın bir negatif sayı bulabilir misiniz?
+2\. madde için herhangi bir negatif sayı alın, örneğin $-0.1$. 0'a daha yakın bir negatif sayı bulabilir misiniz?
 :::
 
 ::: solution exr:bz-no-largest

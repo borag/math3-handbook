@@ -18,7 +18,7 @@ Daha sonra kullanabileceğimiz yeni noktalar yalnızca 3. adımdaki noktalardır
 
 İkinci kural, pergelin bir uzunluğu bir yerden başka bir yere taşımasına izin verir. Öklid'in üçüncü postülatı yalnızca merkezi verilmiş ve verilmiş bir noktadan geçen bir çember çizer. Okurlar onun pergelinin kâğıttan kalkınca “kapandığını” sık sık söyler [@joyce1996i2]. Öklid'in ikinci önermesi, böyle kapanan bir pergelin de bir uzunluğu taşıyabildiğini gösterir. Bu yüzden iki kural takımı aynı noktaları çizer. Biz modern kuralı kullanıyoruz.
 
-3. adım bir soruyu gizler: iki çember ne zaman kesişir? Bir doğru ve bir çember için Bölüm 8 cevabı Pisagor bağıntısıyla verdi. Yarıçapı $r$ olan bir çemberin merkezine $d$ uzaklıktaki bir doğru, $d < r$ olduğunda çemberle iki noktada kesişir (@prop:cir-line-distance). Özellikle bir çemberin içindeki bir noktadan geçen doğru çemberle iki noktada kesişir. İki çember için cevabı aksiyom olarak kabul ederiz.
+3\. adım bir soruyu gizler: iki çember ne zaman kesişir? Bir doğru ve bir çember için Bölüm 8 cevabı Pisagor bağıntısıyla verdi. Yarıçapı $r$ olan bir çemberin merkezine $d$ uzaklıktaki bir doğru, $d < r$ olduğunda çemberle iki noktada kesişir (@prop:cir-line-distance). Özellikle bir çemberin içindeki bir noktadan geçen doğru çemberle iki noktada kesişir. İki çember için cevabı aksiyom olarak kabul ederiz.
 
 ## Çember aksiyomu
 

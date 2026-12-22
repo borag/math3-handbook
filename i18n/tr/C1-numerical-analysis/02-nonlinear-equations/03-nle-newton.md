@@ -42,7 +42,7 @@ $f$, $I = [p - r, p + r]$ üzerinde iki kez sürekli türevlenebilir olsun. $f(p
 
 ::: proof
 1. $x_n$ noktasında Taylor teoremi $0 = f(p) = f(x_n) - f'(x_n) e_n + \tfrac12 f''(\xi_n) e_n^2$ eşitliğini verir. $f'(x_n)$'e bölün ve $x_{n + 1} = x_n - f(x_n)/f'(x_n)$ eşitliğini kullanın.
-2. 1. madde $\lvert e_{n + 1} \rvert \le K e_n^2 = (K \lvert e_n \rvert) \lvert e_n \rvert < \lvert e_n \rvert$ sonucunu verir. Bu yüzden $x_{n + 1} \in I$ ve $K \lvert e_{n + 1} \rvert < K \lvert e_n \rvert$ olur. Tümevarımla $K \lvert e_n \rvert \le (K \lvert e_0 \rvert)^{2^n} \to 0$ bulunur.
+2. 1\. madde $\lvert e_{n + 1} \rvert \le K e_n^2 = (K \lvert e_n \rvert) \lvert e_n \rvert < \lvert e_n \rvert$ sonucunu verir. Bu yüzden $x_{n + 1} \in I$ ve $K \lvert e_{n + 1} \rvert < K \lvert e_n \rvert$ olur. Tümevarımla $K \lvert e_n \rvert \le (K \lvert e_0 \rvert)^{2^n} \to 0$ bulunur.
 3. $\xi_n \to p$ ve $x_n \to p$ olur, $f''$ ve $f'$ ise süreklidir.
 :::
 

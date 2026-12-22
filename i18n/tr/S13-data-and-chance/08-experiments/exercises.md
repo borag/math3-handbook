@@ -45,7 +45,7 @@ Doğru mu, yanlış mı? Bir gerekçe verin.
 ::: exercise exr:frq-jump {level=2}
 9 atıştan sonra Mai'nin 4 turası var.
 
-1. 10. atıştan sonra turanın olabilecek iki bağıl sıklığını bulun.
+1. 10\. atıştan sonra turanın olabilecek iki bağıl sıklığını bulun.
 2. Her durumda değişimi bulun ve @prop:frq-jump önermesini kontrol edin.
 :::
 

@@ -75,7 +75,7 @@ $n \geq 0$ olsun ve $m, k \geq 2^n - 1$ olsun. O zaman $L_m \equiv_n L_k$.
 $$
 u < v \iff u' < v' , \qquad \text{ve} \qquad d(u, v) = d(u', v') \ \text{ ya da ikisi de en az } 2^{n - i} .
 $$
-1. turdan önce özellik geçerlidir, çünkü $d(0, m + 1) = m + 1 \geq 2^n$ ve $d(0, k + 1) \geq 2^n$.
+1\. turdan önce özellik geçerlidir, çünkü $d(0, m + 1) = m + 1 \geq 2^n$ ve $d(0, k + 1) \geq 2^n$.
 
 Özellik $i$. turdan sonra geçerli olsun ve Bozan $i + 1$. turda $L_m$ içinde $x$ noktasını seçsin. $L_k$ durumu simetriktir. $e = 2^{n - i - 1}$ olsun. $x$ daha önce seçilmişse Kopyalayan onun eşiyle karşılık verir. Değilse $x$'in her iki yanındaki en yakın seçilmiş noktalar $u < x < v$ olsun ve eşleri $u' < v'$ olsun.
 

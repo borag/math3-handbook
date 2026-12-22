@@ -80,7 +80,7 @@ $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbb{R}^3$ içinde vektörler olsu
 
 1. $\mathbf{u} \times (\mathbf{v} \times \mathbf{w}) = (\mathbf{u} \cdot \mathbf{w})\mathbf{v} - (\mathbf{u} \cdot \mathbf{v})\mathbf{w}$ olduğunu ispatlayın.
 2. Buradan $\mathbf{u} \times (\mathbf{v} \times \mathbf{w}) + \mathbf{v} \times (\mathbf{w} \times \mathbf{u}) + \mathbf{w} \times (\mathbf{u} \times \mathbf{v}) = \mathbf{0}$ olduğunu çıkarın.
-3. 1. kısmı kullanarak @sec:cross-product kısmındaki birleşmeli olmama örneğini açıklayın.
+3. 1\. kısmı kullanarak @sec:cross-product kısmındaki birleşmeli olmama örneğini açıklayın.
 :::
 
 ::: exercise exr:cube-diagonals {level=4 source=hefferon2020}

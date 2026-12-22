@@ -71,7 +71,7 @@ $y \ge 1$ olsun. Çalışma 1. komutta olduğu her seferde, $s \le y$ ve $qy + s
 $$ R_0 = q, \quad R_1 = x - (qy + s), \quad R_2 = y - s, \quad R_3 = s, \quad R_4 = 0. $$
 Başlangıçta bu, $q = s = 0$ ile doğrudur. Bunun 1. komutta doğru olduğunu varsayalım. $R_2 > 0$ ise, yani $s < y$ ise, 1. komut $R_2$'den çıkarır. Şimdi $R_1 > 0$ ise, 2'den 4'e kadar olan komutlar $R_1$'den çıkarır, $R_3$'e ekler ve 1'e döner. İddia, $s$ yerine $s + 1$ ile doğrudur. $R_1 = 0$ ise 2. komut halt komutuna atlar. $R_2 = 0$ ise, yani $s = y$ ise, 1. komut $R_0$'a $1$ ekleyen 5'e atlar. 6'dan 8'e kadar olan komutlar $R_3$'ü yeniden $R_2$'ye taşır ve sonra 1'e döner. İddia, $q$ ve $s$ yerine $q + 1$ ve $0$ ile doğrudur.
 
-2. komuttan her geçiş $R_1$'i azaltır ve $R_1$ $0$'ın altına inemez, bu yüzden çalışma durur. Çalışma 2. komutta $R_1 = 0$ ile durur, yani $x = qy + s$ olur. 1. komuttaki çıkarmadan sonra $R_2 = y - s - 1$ olduğundan $s < y$ elde edilir. Yani $q$ bölüm, $s$ kalandır ve ikisi $R_0$ ile $R_3$ içinde durur.
+2\. komuttan her geçiş $R_1$'i azaltır ve $R_1$ $0$'ın altına inemez, bu yüzden çalışma durur. Çalışma 2. komutta $R_1 = 0$ ile durur, yani $x = qy + s$ olur. 1. komuttaki çıkarmadan sonra $R_2 = y - s - 1$ olduğundan $s < y$ elde edilir. Yani $q$ bölüm, $s$ kalandır ve ikisi $R_0$ ile $R_3$ içinde durur.
 
 $y = 0$ olsun. Başlangıçta $R_2 = R_3 = 0$ olduğundan 1. komut 5'e atlar, $R_0$ $1$ kazanır ve 6. komut yeniden $R_2 = R_3 = 0$ ile 1'e geri atlar. Çalışma bu üç komutun çevresinde sonsuza kadar döner.
 :::

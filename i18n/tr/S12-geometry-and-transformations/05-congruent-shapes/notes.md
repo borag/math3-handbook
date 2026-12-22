@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Öklid 4. önermeyi bu bölümün yaptığı gibi ispatlar. Bir üçgeni ötekinin üstüne koyar ve eşit elemanların birbirinin üstüne düşmesini sağlar. Sonraki okurların çoğu bu yöntemi beğenmedi, çünkü *Elemanlar*'daki hiçbir postülat bir şeklin taşınıp büyüklüğünü koruyabileceğini söylemez [@heath1908]. Bu bölüm aynı fikre dayanır: Bölüm 4'teki hareketleri ve bu hareketlerin uzunlukları ve açıları koruduğu bilgisini kullanır.
 
-5. önerme taban açıları teoremidir. Orta Çağ'da, zayıf öğrenciler onu aşamadığı için *pons asinorum*, yani “eşekler köprüsü” adını aldı. Öklid'in kendi ispatı ek doğru parçaları ve iki üçgen çifti kullanır. @thm:cng-base-angles için verilen ve $ABC$ üçgenini $ACB$ üçgeniyle karşılaştıran kısa ispat da eskidir. Proklos, bu ispatın İskenderiyeli Pappus'tan geldiğini söyler [@heath1908].
+5\. önerme taban açıları teoremidir. Orta Çağ'da, zayıf öğrenciler onu aşamadığı için *pons asinorum*, yani “eşekler köprüsü” adını aldı. Öklid'in kendi ispatı ek doğru parçaları ve iki üçgen çifti kullanır. @thm:cng-base-angles için verilen ve $ABC$ üçgenini $ACB$ üçgeniyle karşılaştıran kısa ispat da eskidir. Proklos, bu ispatın İskenderiyeli Pappus'tan geldiğini söyler [@heath1908].
 
 ::: note {for=history}
 Biliyor musunuz? David Hilbert 1899'da Öklid geometrisi için yeni bir aksiyomlar takımı yazdı. Hareketleri hiç kullanmadı. Bunun yerine KAK eşlik kuralının bir kısmını aksiyom olarak aldı ve kuralın geri kalanını ve öbür kuralları ondan ispatladı [@hilbert1902].

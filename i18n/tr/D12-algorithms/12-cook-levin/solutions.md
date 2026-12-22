@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:ckl-sat
 1. Hayır. Dört tümcede $x_1$ ve $x_2$ için dört işaret örüntüsünün hepsi vardır ve iki değişkenin her atanışı bunlardan birini yanlış yapar.
 2. $(\neg x_1 \vee \neg x_2) \wedge (\neg x_1 \vee \neg x_3) \wedge (\neg x_2 \vee \neg x_3)$: her tümce, doğru olan değişkenlerden bir çiftini yasaklar.
-3. 1. adım $(\neg x_1)$ birim tümcesini bulur ve $x_1 = 0$ yapar. Sonra $(x_1 \vee x_2)$ tümcesi $x_2 = 1$ olmasını, $(\neg x_2 \vee x_3)$ tümcesi $x_3 = 1$ olmasını zorunlu kılar. Bütün değişkenlerin değeri vardır ve hiçbir tümce yanlış değildir, bu yüzden çağrı seçim yapmadan doğru döndürür.
+3. 1\. adım $(\neg x_1)$ birim tümcesini bulur ve $x_1 = 0$ yapar. Sonra $(x_1 \vee x_2)$ tümcesi $x_2 = 1$ olmasını, $(\neg x_2 \vee x_3)$ tümcesi $x_3 = 1$ olmasını zorunlu kılar. Bütün değişkenlerin değeri vardır ve hiçbir tümce yanlış değildir, bu yüzden çağrı seçim yapmadan doğru döndürür.
 :::
 
 ::: answer chk:ckl-cook-levin

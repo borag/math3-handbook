@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:ffld-irreducible
 1. $N_2(6) = (2^6 - 2^3 - 2^2 + 2)/6 = 54/6 = 9$ ve $N_3(4) = (3^4 - 3^2)/4 = 72/4 = 18$.
-2. 3. dereceden çarpanlar $x^3 + x + 1$ ve $x^3 + x^2 + 1$'dir. 1, 2, 3, 6. derecelerden sırasıyla 2, 1, 2, 9 çarpan vardır ve $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 + 9 \cdot 6 = 64$.
+2. 3\. dereceden çarpanlar $x^3 + x + 1$ ve $x^3 + x^2 + 1$'dir. 1, 2, 3, 6. derecelerden sırasıyla 2, 1, 2, 9 çarpan vardır ve $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 + 9 \cdot 6 = 64$.
 3. $n$'nin her has böleni $m$, $n$'yi bölen bir $\ell$ asalı için $n/\ell$'yi böler. O zaman $m$ dereceli bir çarpan $x^{p^{n/\ell}} - x$ polinomunu da böler. Bu yüzden $x^{p^{n/\ell}} - x$ ile en büyük ortak bölen onu zaten yakalar.
 :::
 

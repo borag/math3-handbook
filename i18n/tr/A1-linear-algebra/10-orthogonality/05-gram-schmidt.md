@@ -113,7 +113,7 @@ Teklik için $A = QR$ böyle bir ayrışım olsun ve $Q$'nun sütunları $\mathb
 ::: example ex:orth-qr (Örnekteki matrisin QR ayrışımı)
 $(1, 1, 0)$, $(1, 0, 1)$, $(0, 1, 1)$ sütunları için yukarıdaki üç adımın sayıları şunu verir:
 $$ \begin{bmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 1 \end{bmatrix} = \begin{bmatrix} 1/\sqrt2 & 1/\sqrt6 & -1/\sqrt3 \\ 1/\sqrt2 & -1/\sqrt6 & 1/\sqrt3 \\ 0 & 2/\sqrt6 & 1/\sqrt3 \end{bmatrix} \begin{bmatrix} \sqrt2 & 1/\sqrt2 & 1/\sqrt2 \\ 0 & \sqrt{3/2} & 1/\sqrt6 \\ 0 & 0 & 2/\sqrt3 \end{bmatrix} . $$
-2. sütunu kontrol edin: $\tfrac{1}{\sqrt2}\mathbf{q}_1 + \sqrt{\tfrac32}\,\mathbf{q}_2 = (\tfrac12, \tfrac12, 0) + (\tfrac12, -\tfrac12, 1) = (1, 0, 1)$. $Q^{\mathsf T}Q = I$ olduğundan, $Q$'yu bildikten sonra $R$'yi $R = Q^{\mathsf T}A$ olarak da bulabilirsiniz.
+2\. sütunu kontrol edin: $\tfrac{1}{\sqrt2}\mathbf{q}_1 + \sqrt{\tfrac32}\,\mathbf{q}_2 = (\tfrac12, \tfrac12, 0) + (\tfrac12, -\tfrac12, 1) = (1, 0, 1)$. $Q^{\mathsf T}Q = I$ olduğundan, $Q$'yu bildikten sonra $R$'yi $R = Q^{\mathsf T}A$ olarak da bulabilirsiniz.
 :::
 
 Bu ayrışım, $C(A)$ üzerine izdüşümü, ters gerektirmeyen bir biçimde verir. @eq:orth-gs-span uyarınca $Q$'nun sütunları $C(A)$'yı gerer, bu yüzden izdüşüm matrisi $QQ^{\mathsf T}$ olur. @eq:orth-normal-equations normal denklemleri de $R^{\mathsf T}Q^{\mathsf T}QR\hat{\mathbf{x}} = R^{\mathsf T}Q^{\mathsf T}\mathbf{b}$ olur, yani $R\hat{\mathbf{x}} = Q^{\mathsf T}\mathbf{b}$. Bu, geriye doğru yerine koymanın çözdüğü üçgen bir sistemdir. Bölüm 11 bunu kullanır.
@@ -159,7 +159,7 @@ Sonuç, vektörlerin sırasına bağlıdır. İlk vektör $\mathbf{q}_1$ her zam
 :::
 
 ::: pitfall pit:orth-gs-normalize
-5. adımda $\mathbf{q}_i$ vektörlerinin uzunluğu 1 olmalıdır. 8. adımdaki ölçeklemeyi atlayıp $\mathbf{v}_i$ vektörlerine izdüşüm alırsanız, @prop:orth-coordinates içindeki gibi $\langle \mathbf{v}_i, \mathbf{v}_i \rangle$ ile bölmeniz gerekir. Bölme olmadan sonuç ortogonal olmaz.
+5\. adımda $\mathbf{q}_i$ vektörlerinin uzunluğu 1 olmalıdır. 8. adımdaki ölçeklemeyi atlayıp $\mathbf{v}_i$ vektörlerine izdüşüm alırsanız, @prop:orth-coordinates içindeki gibi $\langle \mathbf{v}_i, \mathbf{v}_i \rangle$ ile bölmeniz gerekir. Bölme olmadan sonuç ortogonal olmaz.
 :::
 
 ::: check chk:gram-schmidt

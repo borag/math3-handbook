@@ -41,7 +41,7 @@ Test için resimler. (a) Bir sınıfın evcil hayvanlarını gösteren sütun gr
 5. $24 + 26 = 50$, yani ilk kutudaki sayı 24'tür. $6 \times 7 = 42$, yani ikinci kutudaki sayı 7'dir. Alıştırma için S2'de @sec:undo-to-check kısmına ve S3'te @sec:divide-with-the-tables kısmına bakın.
 6. 23 ve 27. Her sayı kendinden öncekinden 4 fazladır. Alıştırma için S2'de @sec:steps-of-ten-hundred kısmına bakın.
 7. 6 çocuğun kedisi var. Köpeği olan çocuk sayısı, balığı olan çocuk sayısından $8 - 3 = 5$ fazladır. Alıştırma için S3'te @sec:read-and-compare kısmına bakın.
-8. 6. günde 9 cm. En çok 4. gün ile 6. gün arasında, 4 cm büyür. Alıştırma için S6'da @sec:lgraph-read ve @sec:lgraph-change kısımlarına bakın.
+8. 6\. günde 9 cm. En çok 4. gün ile 6. gün arasında, 4 cm büyür. Alıştırma için S6'da @sec:lgraph-read ve @sec:lgraph-change kısımlarına bakın.
 9. 20'nin $\frac{1}{4}$'i 5'tir, yani 20'nin $\frac{3}{4}$'ü 15'tir. 35'in $\frac{1}{5}$'i 7'dir, yani 35'in $\frac{2}{5}$'si 14'tür. Alıştırma için S5'te @sec:some-parts-of-a-number kısmına bakın.
 10. $\frac{6}{8} = \frac{3}{4}$. Ayrıca $\frac{1}{2} = \frac{4}{8}$, yani $\frac{1}{2}$, $\frac{3}{8}$'ten büyüktür. Alıştırma için S5'te @sec:simplest-fraction ve @sec:common-denominator kısımlarına bakın.
 11. $7 \div 2 = 3.5$ ve $10 \div 4 = 2.5$. Alıştırma için S6'da @sec:ddiv-past-the-point kısmına bakın.

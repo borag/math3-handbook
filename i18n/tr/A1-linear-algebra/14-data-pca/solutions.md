@@ -155,11 +155,11 @@ reviewed_by: ""
 ## İpuçları
 
 ::: hint exr:pca-covariance-psd
-3. kısım için, $\mathbf{w}^{\mathsf T}S\mathbf{w} = 0$ olması $X_c\mathbf{w} = \mathbf{0}$ sonucunu verir ve $X_c\mathbf{w}$ vektörünün elemanları $\mathbf{w} \cdot (\mathbf{x}_i - \mathbf{m})$ sayılarıdır.
+3\. kısım için, $\mathbf{w}^{\mathsf T}S\mathbf{w} = 0$ olması $X_c\mathbf{w} = \mathbf{0}$ sonucunu verir ve $X_c\mathbf{w}$ vektörünün elemanları $\mathbf{w} \cdot (\mathbf{x}_i - \mathbf{m})$ sayılarıdır.
 :::
 
 ::: hint exr:pca-trace
-2. kısım için önce merkezleyin: yeni satırların ortalaması $Q^{\mathsf T}\mathbf{m}$'dir. Sonra $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ eşitliğini kullanın.
+2\. kısım için önce merkezleyin: yeni satırların ortalaması $Q^{\mathsf T}\mathbf{m}$'dir. Sonra $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ eşitliğini kullanın.
 :::
 
 ::: hint exr:pca-regression-slopes

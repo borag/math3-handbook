@@ -50,7 +50,7 @@ $A$, blok boyutları $p_1 \geq \dots \geq p_s$ olan Jordan bloklarına sahip nil
 
 1. Karakteristik polinomunun $6$ farklı kökü olan $6 \times 6$ bir matrisle değişen matrislerin uzayının boyutunun $6$ olduğunu gösterin. Bunu rastgele tam sayı matrislerinde kontrol edin.
 2. $J = J_2(1) \oplus J_1(1) \oplus J_2(2) \oplus J_1(2)$ olsun ve seçeceğiniz determinantı $1$ olan bir tam sayı matrisi $P$ için $A = PJP^{-1}$ olsun. $A$ ile değişen matrislerin uzayının boyutunu iki yoldan da bulun.
-3. 2. maddedeki $A$ ve $B = \operatorname{diag}(1, 1, 1, 2, 2, 2)$ için $\dim \{X : XA = BX\}$ değerini iki yoldan da bulun.
+3. 2\. maddedeki $A$ ve $B = \operatorname{diag}(1, 1, 1, 2, 2, 2)$ için $\dim \{X : XA = BX\}$ değerini iki yoldan da bulun.
 :::
 
 ::: exercise exr:hadj-lean {level=2 lean=true}

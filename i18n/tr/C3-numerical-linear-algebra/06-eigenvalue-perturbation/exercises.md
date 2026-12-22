@@ -92,7 +92,7 @@ $(0, 1)$ üzerinde $u(0) = u(1) = 0$ koşuluyla $- \nu u'' + u'$ için $\nu = 0.
 
 1. Özdeğerlerin gerçek olduğunu gösterin ve onları simetrik bir matrise köşegen benzerlik yoluyla bulun.
 2. $\varepsilon = 10^{-1}, 10^{-2}, 10^{-3}$ için $\Lambda_\varepsilon(A)$ kümesini `Grid` ile çizin ve özdeğerlerle karşılaştırın.
-3. 1. maddedeki köşegen benzerlik için $\kappa(D)$ değerini bulun ve resimleri açıklayın.
+3. 1\. maddedeki köşegen benzerlik için $\kappa(D)$ değerini bulun ve resimleri açıklayın.
 :::
 
 ::: exercise exr:ept-lean {level=2 lean=true}

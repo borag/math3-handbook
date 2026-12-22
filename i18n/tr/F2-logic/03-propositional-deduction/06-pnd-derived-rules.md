@@ -94,7 +94,7 @@ Her $\varphi$ ve $\psi$ formülü için:
 :::
 
 ::: proof
-1. maddenin ilk yarısı @ex:pnd-de-morgan-or örneğidir. İkincisi için $[\varphi \vee \psi]^1$ varsayımını yapın. $[\varphi]^2$ durumunda ${\wedge}\mathrm{E}$, $\neg \varphi \wedge \neg \psi$ varsayımından $\neg \varphi$ verir ve ${\to}\mathrm{E}$, $\bot$ verir. $[\psi]^3$ durumu aynıdır. Sonra ${\vee}\mathrm{E}^{2, 3}$, $\bot$ verir ve ${\to}\mathrm{I}^1$, $\neg (\varphi \vee \psi)$ verir.
+1\. maddenin ilk yarısı @ex:pnd-de-morgan-or örneğidir. İkincisi için $[\varphi \vee \psi]^1$ varsayımını yapın. $[\varphi]^2$ durumunda ${\wedge}\mathrm{E}$, $\neg \varphi \wedge \neg \psi$ varsayımından $\neg \varphi$ verir ve ${\to}\mathrm{E}$, $\bot$ verir. $[\psi]^3$ durumu aynıdır. Sonra ${\vee}\mathrm{E}^{2, 3}$, $\bot$ verir ve ${\to}\mathrm{I}^1$, $\neg (\varphi \vee \psi)$ verir.
 
 2 için $[\varphi \wedge \psi]^1$ varsayımını yapın. $[\neg \varphi]^2$ durumunda ${\wedge}\mathrm{E}$ ile $\varphi$ ve ${\to}\mathrm{E}$ ile $\bot$ elde edin. $[\neg \psi]^3$ durumu aynıdır. $\neg \varphi \vee \neg \psi$ üzerinde ${\vee}\mathrm{E}^{2, 3}$, $\bot$ verir ve ${\to}\mathrm{I}^1$, $\neg (\varphi \wedge \psi)$ verir.
 
@@ -104,7 +104,7 @@ Her $\varphi$ ve $\psi$ formülü için:
 ::: lean prop:pnd-de-morgan
 :::
 
-3. maddenin türetimi RAA'yı üç kez kullanır ve RAA'dan kaçınılamaz: $\neg (p \wedge q) \nvdash_{\mathrm{i}} \neg p \vee \neg q$. Bölüm 4'ün üç değerli tablosu bunu göstermez ve ispat, sezgici mantığın Kripke modellerini kullanır [@vandalen2013]. F1'in tabloları farkı görmez, çünkü her yasanın iki tarafının tablosu aynıdır (@prop:de-morgan-logic).
+3\. maddenin türetimi RAA'yı üç kez kullanır ve RAA'dan kaçınılamaz: $\neg (p \wedge q) \nvdash_{\mathrm{i}} \neg p \vee \neg q$. Bölüm 4'ün üç değerli tablosu bunu göstermez ve ispat, sezgici mantığın Kripke modellerini kullanır [@vandalen2013]. F1'in tabloları farkı görmez, çünkü her yasanın iki tarafının tablosu aynıdır (@prop:de-morgan-logic).
 
 ::: check chk:pnd-derived-rules
 1. $\varphi \to \psi$ ve $\neg \psi$ yapraklarıyla MT kuralının türetimini yazın.

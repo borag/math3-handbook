@@ -37,7 +37,7 @@ Her $a$ ve $b$ tam sayısı için:
 1. Kural 4 ve kural 3 ile $a \cdot 0 = a (0 + 0) = a \cdot 0 + a \cdot 0$ olur. İki tarafa $-(a \cdot 0)$ ekleyin. Sol taraf 0 olur, sağ taraf da kural 2, 5 ve 4 ile $a \cdot 0$ olur. Yani $0 = a \cdot 0$.
 2. $a + x = 0$ olsun. İki tarafa $-a$ ekleyin: $(-a) + (a + x) = (-a) + 0$. Kural 2, 1 ve 5 ile sol taraf $((-a) + a) + x = 0 + x = x$ olur, sağ taraf da $-a$'dır. Yani $x = -a$.
 3. Kural 3 ve 1. madde ile $a + (-1)a = 1 \cdot a + (-1) a = (1 + (-1)) a = 0 \cdot a = 0$ elde ederiz. 2. madde gereğince $(-1)a = -a$ olur. Ayrıca $(-a) + a = 0$ olduğundan, 2. maddeyi $a$ yerine $-a$ ile uygularsak, $a$ tam sayısı $-a$'nın negatifidir, yani $-(-a) = a$.
-4. 3. madde ile kural 1 ve 2 gereğince $(-a)(-b) = (-1)a(-1)b = (-1)(-1)ab$ olur. 3. madde gereğince $(-1)(-1) = -(-1) = 1$ olur. Yani $(-a)(-b) = ab$.
+4. 3\. madde ile kural 1 ve 2 gereğince $(-a)(-b) = (-1)a(-1)b = (-1)(-1)ab$ olur. 3. madde gereğince $(-1)(-1) = -(-1) = 1$ olur. Yani $(-a)(-b) = ab$.
 :::
 
 ::: lean prop:int-arith-rules

@@ -114,14 +114,14 @@ Tüm $m, n$ için:
 4. $A(m + 1, n) > A(m, n)$ ve $A(m, 0) \ge m + 1$;
 5. tüm $m_1, m_2$ için, $K = \max(m_1, m_2)$ olmak üzere, $A(m_1, A(m_2, n)) < A(K + 2, n)$.
 
-2. ve 4. maddeler gereğince, $m \le m'$ ve $n \le n'$ olduğunda $A(m, n) \le A(m', n')$ olur.
+2\. ve 4. maddeler gereğince, $m \le m'$ ve $n \le n'$ olduğunda $A(m, n) \le A(m', n')$ olur.
 :::
 
 ::: proof
 1. $m$ üzerinde ve her $m$ için $n$ üzerinde tümevarımla. $A(0, n) = n + 1 > n$. $A(m + 1, 0) = A(m, 1) > 1 > 0$. $A(m + 1, n + 1) = A(m, A(m + 1, n)) > A(m + 1, n) > n$, yani $A(m + 1, n + 1) \ge n + 2$.
 2. $A(0, n + 1) = n + 2 > n + 1$. 1. madde gereğince $A(m + 1, n + 1) = A(m, A(m + 1, n)) > A(m + 1, n)$.
 3. $n$ üzerinde tümevarımla. $n = 0$ için iki taraf da $A(m, 1)$'dir. $n + 1$ için: tümevarımla $A(m + 1, n) \ge A(m, n + 1) > n + 1$, yani $A(m + 1, n) \ge n + 2$. O zaman 2. madde gereğince $A(m + 1, n + 1) = A(m, A(m + 1, n)) \ge A(m, n + 2)$.
-4. 3. ve 2. maddeler gereğince $A(m + 1, n) \ge A(m, n + 1) > A(m, n)$. Demek ki $A(m, 0)$, $A(0, 0) = 1$'den başlayarak $m$ ile kesin olarak artar ve $A(m, 0) \ge m + 1$ olur.
+4. 3\. ve 2. maddeler gereğince $A(m + 1, n) \ge A(m, n + 1) > A(m, n)$. Demek ki $A(m, 0)$, $A(0, 0) = 1$'den başlayarak $m$ ile kesin olarak artar ve $A(m, 0) \ge m + 1$ olur.
 5. İfadeden sonraki açıklamaya göre $A(m_1, A(m_2, n)) \le A(K, A(K, n))$. 4. madde gereğince $A(K, n) < A(K + 1, n)$, yani 2. madde gereğince $A(K, A(K, n)) < A(K, A(K + 1, n)) = A(K + 1, n + 1)$. 3. madde gereğince $A(K + 1, n + 1) \le A(K + 2, n)$.
 :::
 

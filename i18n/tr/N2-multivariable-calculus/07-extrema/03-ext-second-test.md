@@ -26,7 +26,7 @@ Böylece $f$'nin $\mathbf{a}$ noktasında kesin yerel minimumu vardır.
 3. $H$ belirsiz olduğundan, $\mathbf{u}^{\mathsf T} H \mathbf{u} > 0$ ve $\mathbf{v}^{\mathsf T} H \mathbf{v} < 0$ olacak biçimde $\mathbf{u}$ ve $\mathbf{v}$ vektörleri vardır. Küçük $|t|$ için $\varphi(t) = f(\mathbf{a} + t\mathbf{u})$ alın. Zincir kuralı gereğince $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = 0$ olur ve @eq:hder-second-along-segment gereğince $\varphi''(0) = \mathbf{u}^{\mathsf T} H \mathbf{u} > 0$ olur. N1'in testi (@thm:second-derivative-test), $\varphi$'nin 0'da kesin yerel minimumu olduğunu verir. Dolayısıyla küçük $t \ne 0$ için $f(\mathbf{a} + t\mathbf{u}) > f(\mathbf{a})$ olur. Aynı biçimde küçük $t \ne 0$ için $f(\mathbf{a} + t\mathbf{v}) < f(\mathbf{a})$ olur. Böylece $\mathbf{a}$ çevresindeki her yuvar, $f(\mathbf{a})$'dan hem büyük hem küçük değerler içerir.
 :::
 
-1. maddenin ispatı düzgün $m$ sınırına ihtiyaç duyar. Bu sınır olmadan form her yönde pozitif olabilir ama bir yönler dizisi üzerinde sıfıra yakınsayabilir ve kalan baskın çıkabilir. @exr:ext-second-test-full alıştırmasında, kalanın Lagrange biçimiyle ikinci bir ispat verilir.
+1\. maddenin ispatı düzgün $m$ sınırına ihtiyaç duyar. Bu sınır olmadan form her yönde pozitif olabilir ama bir yönler dizisi üzerinde sıfıra yakınsayabilir ve kalan baskın çıkabilir. @exr:ext-second-test-full alıştırmasında, kalanın Lagrange biçimiyle ikinci bir ispat verilir.
 
 $H$ yarı tanımlı olup tanımlı olmadığında teorem hiçbir şey söylemez. O zaman bir özdeğer 0'dır ve üçüncü ve daha yüksek mertebeden terimler belirleyicidir. @sec:ext-saddle kısmında neler olabileceği gösterilir.
 

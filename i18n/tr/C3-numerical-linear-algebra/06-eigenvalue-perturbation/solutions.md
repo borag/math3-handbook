@@ -115,7 +115,7 @@ $S = X_2^{*} \hat{X}$ için $X_2^{*} R = \Lambda_2 S - S M$ olur. @thm:ept-davis
 
 ::: solution exr:ept-support
 1. $\operatorname{Re}(e^{-i \phi} x^{*} A x) = x^{*} H_\phi x$ olur ve birim $x$ üzerindeki maksimumu $\lambda_1(H_\phi)$'dir.
-2. 1. madde gereğince $W(A)$ her yarı düzlemin içindedir. Kompakt ve dışbükey $W(A)$ kümesinin dışındaki bir nokta, bir doğru ile kesin olarak ayrılır, dolayısıyla yarı düzlemlerden birinin dışında kalır.
+2. 1\. madde gereğince $W(A)$ her yarı düzlemin içindedir. Kompakt ve dışbükey $W(A)$ kümesinin dışındaki bir nokta, bir doğru ile kesin olarak ayrılır, dolayısıyla yarı düzlemlerden birinin dışında kalır.
 :::
 
 ::: solution exr:ept-kreiss

@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:pyt-converse
 1. $64 + 225 = 289 = 17^2$: dik. $36 + 81 = 117 \ne 121$: dik değil. $2.25 + 4 = 6.25 = 2.5^2$: dik. $1 + 1 = 2$: dik.
 2. $36 < 16 + 25 = 41$: dar açılı. $49 > 41$: geniş açılı.
-3. 2. satırda, $DE^2 = a^2 + b^2$ eşitliğinden $DE^2 = c^2$ eşitliğine geçmek için.
+3. 2\. satırda, $DE^2 = a^2 + b^2$ eşitliğinden $DE^2 = c^2$ eşitliğine geçmek için.
 :::
 
 ::: answer chk:pyt-special

@@ -48,7 +48,7 @@ $p < q$ asal sayılar olsun.
 :::
 
 ::: proof
-1. madde @prop:syl-order-pq-cyclic, 2. madde @prop:sdp-order-pq ile gelir.
+1\. madde @prop:syl-order-pq-cyclic, 2. madde @prop:sdp-order-pq ile gelir.
 :::
 
 $p = 2$ durumu @prop:cls-2p ile aynıdır, çünkü $U(q)$ içinde mertebesi 2 olan eleman $-1$'dir. 2. maddedeki $b$ elemanı $\mathbb{Z}/q$ üzerinde çarpmayla etki eder ve @fig:cls-order-pq bu etkiyi $q = 7$ için çizer. $2$ ile çarpma, $x \neq 0$ olan altı elemanı uzunluğu 3 olan iki devirde hareket ettirir, çünkü $U(7)$ içinde $2^3 = 8 = 1$ olur. Bu, mertebesi 21 olan grubu kurar. $-1$ ile çarpma $x$ ile $-x$'i yer değiştirir, yani 7 noktanın bir yansımasıdır ve $D_7$'yi kurar.

@@ -35,7 +35,7 @@ Ben $n = 100$ için $3 \times n + 1$'i $3 \times 101 = 303$ diye hesaplıyor. Ö
 :::
 
 ::: example ex:ltr-two-sizes (İki kural, bir adım)
-100. adımda Kim'in köşelerinde $2 \times 100 + 1 = 201$ nokta, Lan'ın artılarında $4 \times 100 + 1 = 401$ karo var. Artılar daha hızlı büyür, çünkü artıların 4 kolu, köşelerin 2 kolu var.
+100\. adımda Kim'in köşelerinde $2 \times 100 + 1 = 201$ nokta, Lan'ın artılarında $4 \times 100 + 1 = 401$ karo var. Artılar daha hızlı büyür, çünkü artıların 4 kolu, köşelerin 2 kolu var.
 :::
 
 ::: check chk:ltr-hundredth

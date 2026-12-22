@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-10. adımı bilmek için onu çizmeniz gerekmez. Bir tablo yardımcı olur. @fig:grw-table Ben'in kibrit çöpünden karelerinin tablosunu gösteriyor.
+10\. adımı bilmek için onu çizmeniz gerekmez. Bir tablo yardımcı olur. @fig:grw-table Ben'in kibrit çöpünden karelerinin tablosunu gösteriyor.
 
 ::: figure fig:grw-table {fig=s8-grw-table width=1}
 Kibrit çöpünden karelerin tablosu. Her adımda kendinden önceki adımdan 3 çöp fazla var. 10. adımda $1 + 3 \times 10 = 31$ çöp var.
 :::
 
-10. adımın sütununu doldurmanın iki yolu var. 3 eklemeye devam edebilirsiniz: 16, 19, 22, 25, 28, 31. Ya da örüntüyü gördüğünüz yolu kullanabilirsiniz: bir çöp ve 10 karenin her biri için 3 çöp. Adım uzaktaysa ikinci yol daha hızlıdır, örneğin 50. adım: $1 + 3 \times 50 = 151$.
+10\. adımın sütununu doldurmanın iki yolu var. 3 eklemeye devam edebilirsiniz: 16, 19, 22, 25, 28, 31. Ya da örüntüyü gördüğünüz yolu kullanabilirsiniz: bir çöp ve 10 karenin her biri için 3 çöp. Adım uzaktaysa ikinci yol daha hızlıdır, örneğin 50. adım: $1 + 3 \times 50 = 151$.
 
 ::: example ex:grw-table-cross (Artılar için bir tablo)
 Lan artıları için bir tablo yapıyor. 1, 2, 3, 4, 5. adımlarda 5, 9, 13, 17, 21 karo var. 10. adım için orta karoyu ve 4 kolu kullanıyor: $1 + 4 \times 10 = 41$. 50. adım için: $1 + 4 \times 50 = 201$.
@@ -29,7 +29,7 @@ Ben'in 10. adım için başka bir fikri var. “5. adımda 16 çöp var. 10. ad�
 :::
 
 ::: example ex:grw-double-squares (Kare sayıların iki katı)
-5. kare sayı 25'tir. 10. kare sayı $10 \times 10 = 100$'dür, $2 \times 25 = 50$ değil. 10 satırlı bir karenin satır sayısı 5 satırlı karenin iki katıdır ve her satır da iki kat uzundur.
+5\. kare sayı 25'tir. 10. kare sayı $10 \times 10 = 100$'dür, $2 \times 25 = 50$ değil. 10 satırlı bir karenin satır sayısı 5 satırlı karenin iki katıdır ve her satır da iki kat uzundur.
 :::
 
 ## Oyun: Kurma ve tahmin

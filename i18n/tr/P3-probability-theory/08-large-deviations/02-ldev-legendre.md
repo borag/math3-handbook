@@ -76,7 +76,7 @@ $X$'in kümülant üreten fonksiyonu $\Lambda$ olsun ve $0$, $D_\Lambda$'nın i�
 4. @prop:ldev-convex gereğince $\theta \mapsto \theta x - \Lambda(\theta)$ fonksiyonu içbükeydir ve türevi $\theta$ iç noktasında $0$'dır. Bir aralıkta içbükey bir fonksiyon, türevinin $0$ olduğu yerde en büyük değerini alır. Bu yüzden supremum $\theta$ noktasında alınır.
 :::
 
-4. madde, $I$'yı hesaplama yöntemidir: $\Lambda'(\theta) = x$ denklemini $\theta$ için çözün. 3. madde, Chernoff sınırının üssünün $a \ge m$ için $I(a)$ olduğunu gösterir.
+4\. madde, $I$'yı hesaplama yöntemidir: $\Lambda'(\theta) = x$ denklemini $\theta$ için çözün. 3. madde, Chernoff sınırının üssünün $a \ge m$ için $I(a)$ olduğunu gösterir.
 
 ## Dört oran fonksiyonu
 

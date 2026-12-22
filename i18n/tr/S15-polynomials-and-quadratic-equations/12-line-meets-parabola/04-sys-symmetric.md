@@ -33,7 +33,7 @@ $S = x + y$ ve $P = xy$ olsun. @prop:vieta-symmetric uyarınca birçok simetrik 
 3. Her $(S, P)$ ikilisi için $x$ ve $y$ değerlerini $t^2 - St + P = 0$ denkleminin kökleri olarak bulun (@prop:vieta-converse). Gerçek kökler ancak ve ancak $S^2 \ge 4P$ olduğunda vardır.
 4. $u$ ve $v$ kökleri farklıysa $(S, P)$ ikilisi $(u, v)$ ve $(v, u)$ olmak üzere iki çözüm verir. $u = v$ ise tek çözüm verir: $(u, u)$.
 
-3. adım iki yönde de doğrudur. $x$ ve $y$ sayılarının toplamı $S$, çarpımı $P$ ise @prop:vieta-converse uyarınca bunlar $t^2 - St + P = 0$ denkleminin kökleridir. Tersine, $u$ ve $v$ kökler ise Vieta formülleri uyarınca $u + v = S$ ve $uv = P$ olur.
+3\. adım iki yönde de doğrudur. $x$ ve $y$ sayılarının toplamı $S$, çarpımı $P$ ise @prop:vieta-converse uyarınca bunlar $t^2 - St + P = 0$ denkleminin kökleridir. Tersine, $u$ ve $v$ kökler ise Vieta formülleri uyarınca $u + v = S$ ve $uv = P$ olur.
 
 ::: example ex:sys-sp
 $x + y = 5$, $xy = 6$ sistemini çözün.

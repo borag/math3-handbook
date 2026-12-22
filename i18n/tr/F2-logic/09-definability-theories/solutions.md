@@ -74,7 +74,7 @@ $$
 :::
 
 ::: solution exr:dfn-two-rounds
-1. 1. turda Kopyalayan herhangi bir noktayla karşılık verir. 2. turda Bozan daha önce seçilen noktayı oynarsa Kopyalayan onun eşiyle karşılık verir. Bozan onun altında bir nokta oynarsa Kopyalayan eşin altındaki herhangi bir noktayla karşılık verir; üstü için de aynı şekilde. İki sıralamanın da uç noktası olmadığı için karşılık vardır ve iki ikili bir kısmi izomorfizma oluşturur.
+1. 1\. turda Kopyalayan herhangi bir noktayla karşılık verir. 2. turda Bozan daha önce seçilen noktayı oynarsa Kopyalayan onun eşiyle karşılık verir. Bozan onun altında bir nokta oynarsa Kopyalayan eşin altındaki herhangi bir noktayla karşılık verir; üstü için de aynı şekilde. İki sıralamanın da uç noktası olmadığı için karşılık vardır ve iki ikili bir kısmi izomorfizma oluşturur.
 2. Bozan $\mathbb{Z}$'de önce $0$'ı, sonra $1$'i oynar. Kopyalayan $q < q'$ rasyonelleriyle karşılık vermelidir, yoksa kaybetmiştir. 3. turda Bozan $\mathbb{Q}$'da $(q + q') / 2$'yi oynar. Kopyalayan'ın $0$ ile $1$ arasında kesin olarak bir tam sayıya ihtiyacı vardır ve böyle bir sayı yoktur.
 3. $\forall x \, \forall y \, (x < y \to \exists z \, (x < z \wedge z < y))$ yoğunluk cümlesinin derecesi $3$'tür. Bu cümle $\mathbb{Q}$'da doğru, $\mathbb{Z}$'de yanlıştır. Bozan'ın ilk iki hamlesi cümleyi $\mathbb{Z}$'de yanlış yapan $x$ ve $y$ değerleridir; üçüncü hamlesi ise $\mathbb{Q}$'da eşi olmayan bir $z$ değeridir.
 :::

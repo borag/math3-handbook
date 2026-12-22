@@ -51,7 +51,7 @@ $F \colon M \to N$ pürüzsüz olsun. $M$ üzerindeki $X$ ve $N$ üzerindeki $Y$
 ::: proof
 1. @thm:tgt-chain-rule ve @eq:vff-related gereğince $(F \circ \gamma)'(t) = dF\big( \gamma'(t) \big) = dF\big( X_{\gamma(t)} \big) = Y_{F(\gamma(t))}$.
 2. $p \in M$ olsun. 1. madde gereğince $F \circ \gamma_p$, $Y$'nin $J_p$ üzerinde tanımlı ve $F(p)$ noktasından başlayan bir integral eğrisidir. @thm:vff-integral-curves gereğince $J_p \subseteq J_{F(p)}$ ve $t \in J_p$ için $F(\gamma_p(t)) = \gamma_{F(p)}(t)$ olur.
-3. 2. maddeyi $F$'ye, $X$ ve $F_*X$ ile uygulayın. Sonra onu $F^{-1}$'e, $F^{-1}$-ilişkili olan $F_*X$ ve $X$ ile uygulayın. İki kapsama $F(M_t) = N_t$ verir.
+3. 2\. maddeyi $F$'ye, $X$ ve $F_*X$ ile uygulayın. Sonra onu $F^{-1}$'e, $F^{-1}$-ilişkili olan $F_*X$ ve $X$ ile uygulayın. İki kapsama $F(M_t) = N_t$ verir.
 :::
 
 ## Haritada dönme alanı

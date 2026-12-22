@@ -52,7 +52,7 @@ Bir çalışmadan önce $n$'yi, aralığın yarı genişliği seçilen bir $E$ o
 :::
 
 ::: proof
-1. madde, $z_{\alpha/2} \frac{\sigma}{\sqrt n} \le E$ eşitsizliğinin $n$ için çözülmesidir. 2. madde için: her $\hat p \in [0, 1]$ için $\hat p(1 - \hat p) \le \frac14$'tür ve eşitlik $\frac12$'de sağlanır; böylece yarı genişlik en çok $\frac{z_{\alpha/2}}{2\sqrt n}$'dir ve 1. madde $\sigma = \frac12$ ile uygulanır.
+1\. madde, $z_{\alpha/2} \frac{\sigma}{\sqrt n} \le E$ eşitsizliğinin $n$ için çözülmesidir. 2. madde için: her $\hat p \in [0, 1]$ için $\hat p(1 - \hat p) \le \frac14$'tür ve eşitlik $\frac12$'de sağlanır; böylece yarı genişlik en çok $\frac{z_{\alpha/2}}{2\sqrt n}$'dir ve 1. madde $\sigma = \frac12$ ile uygulanır.
 :::
 
 ::: example ex:cint-poll (Bir anket ve bir pil testi)

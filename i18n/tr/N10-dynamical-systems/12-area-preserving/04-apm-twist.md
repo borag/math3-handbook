@@ -49,7 +49,7 @@ $$ \frac{h_{11}h_{22}}{h_{12}^2} + \frac{1}{h_{12}} \Big( h_{12} - \frac{h_{11}h
 2. Dizi, $y_k = \partial_2 h(x_{k-1}, x_k)$ olduğunda bir yörüngedir. Bu, $k - 1$ adımından $k$ adımına geçiş için @eq:apm-generating eşitliğinin ikinci yarısıdır. $y_k = -\partial_1 h(x_k, x_{k+1})$ olduğundan bu, @eq:apm-euler-lagrange eşitliğidir.
 :::
 
-2. maddedeki koşul şunu söyler: uç noktalar sabit tutulduğunda $\sum_{k=a}^{b-1} h(x_k, x_{k+1})$ toplamının $x_{a+1}, \dots, x_{b-1}$ değişkenlerinin her birinde bir kritik noktası vardır. Yani yörüngeler, mekaniğin varyasyon ilkesinde olduğu gibi, kesikli bir eylemin kritik noktalarıdır. Standart dönüşüm için $\partial_1\partial_2 h = -1$ olur ve @eq:apm-euler-lagrange şuna dönüşür:
+2\. maddedeki koşul şunu söyler: uç noktalar sabit tutulduğunda $\sum_{k=a}^{b-1} h(x_k, x_{k+1})$ toplamının $x_{a+1}, \dots, x_{b-1}$ değişkenlerinin her birinde bir kritik noktası vardır. Yani yörüngeler, mekaniğin varyasyon ilkesinde olduğu gibi, kesikli bir eylemin kritik noktalarıdır. Standart dönüşüm için $\partial_1\partial_2 h = -1$ olur ve @eq:apm-euler-lagrange şuna dönüşür:
 $$ \theta_{k+1} - 2\theta_k + \theta_{k-1} = K\sin\theta_k , $$ {#eq:apm-lagrange}
 bu, $\theta'' = K\sin\theta$ sarkaç denkleminin kesikli bir biçimidir. Bir yörünge açılar dizisidir ve yarıçaplar $r_k = \theta_k - \theta_{k-1}$ olarak bulunur.
 

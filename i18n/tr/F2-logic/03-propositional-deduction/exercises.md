@@ -83,7 +83,7 @@ $\varphi \leftrightarrow \psi$ ifadesinin $(\varphi \to \psi) \wedge (\psi \to \
 ::: exercise exr:pnd-labels {level=2}
 1. @sec:pnd-derived-rules kısmındaki etiketler üzerine gözlemi türetimler üzerinde tümevarımla ispatlayın. $(\varphi, n)$, $D$'nin bir açık varsayımı olsun. Bu çifti taşıyan ve açık olan her yaprak $0$ etiketini alırsa, sonuç aynı sonuçlu bir türetimdir.
 2. Her türetimin, aynı sonuç ve aynı açık varsayımlarla, iki kapatma kuralının aynı etiketi taşımayacağı ve her ${\vee}\mathrm{E}$'nin iki etiketinin farklı olacağı biçimde yeniden etiketlenebileceğini ispatlayın.
-3. 2. maddedeki yeniden etiketlemeden sonra, $n \geq 1$ etiketli bir varsayımın ancak ve ancak $n$ etiketli kural onun altında, kuralın adlandırdığı öncülde yer alıyorsa kapatıldığını gösterin.
+3. 2\. maddedeki yeniden etiketlemeden sonra, $n \geq 1$ etiketli bir varsayımın ancak ve ancak $n$ etiketli kural onun altında, kuralın adlandırdığı öncülde yer alıyorsa kapatıldığını gösterin.
 :::
 
 ::: exercise exr:pnd-compute {level=2 compute=true}

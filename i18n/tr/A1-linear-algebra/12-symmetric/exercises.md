@@ -63,7 +63,7 @@ $A$ gerçek bir çarpık simetrik matris olsun, yani $A^{\mathsf T} = -A$.
 
 1. Her gerçek $\mathbf{x}$ vektörü için $\mathbf{x}^{\mathsf T}A\mathbf{x} = 0$ olduğunu gösterin.
 2. @thm:symmetric-real-eigenvalues teoreminin ispatını uyarlayarak $A$ matrisinin her özdeğerinin, $b$ gerçek olmak üzere $bi$ biçiminde olduğunu gösterin.
-3. 2. kısmı $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ matrisi üzerinde kontrol edin.
+3. 2\. kısmı $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ matrisi üzerinde kontrol edin.
 :::
 
 ::: exercise exr:sym-rayleigh-bounds {level=2}
@@ -125,7 +125,7 @@ $A$ matrisinin bir [esas minör]{.idx}ü, satırları ve sütunları $i_1 < \dot
 
 1. Pozitif yarı tanımlı bir matrisin bütün esas minörlerinin en az 0 olduğunu gösterin.
 2. Pozitif yarı tanımlı olmayan ama bütün öncü esas minörleri en az 0 olan simetrik bir $3 \times 3$ matris bulun.
-3. 1. kısmın karşıtını ispatlayın. $\det(tI + A) = t^n + E_1t^{n-1} + \dots + E_n$ eşitliğini kullanın. Burada $E_k$, $k$ boyutlu esas minörlerin toplamıdır.
+3. 1\. kısmın karşıtını ispatlayın. $\det(tI + A) = t^n + E_1t^{n-1} + \dots + E_n$ eşitliğini kullanın. Burada $E_k$, $k$ boyutlu esas minörlerin toplamıdır.
 :::
 
 ## Konuşalım

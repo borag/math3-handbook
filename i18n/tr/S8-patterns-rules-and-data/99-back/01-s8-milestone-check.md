@@ -17,7 +17,7 @@ Kitabın sonuna geldiniz. Bu kontrolde bütün bölümlerden 15 soru var. Kurşu
 Bir çubuk örüntüsü. Her adım 2 kare yüksekliğindedir ve sonraki adım bir kare daha uzundur.
 :::
 
-3. 2. sorudaki kuralınızı kullanarak 100. adımdaki çubuk sayısını bulun.
+3. 2\. sorudaki kuralınızı kullanarak 100. adımdaki çubuk sayısını bulun.
 4. Örüntünün hangi adımında 77 çubuk vardır?
 5. $n = 5$ iken $4n - 3$ ve $2 \times (n + 4)$ ifadelerini bulun.
 6. Bir makine 1, 2, 3 ve 4 girdilerini 2, 5, 8 ve 11 çıktılarına dönüştürüyor. Makinenin kuralını ve 20 girdisi için çıktıyı bulun.

@@ -142,7 +142,7 @@ $p^{2} + q^{2} = r^{2} + s^{2}$ eşitliğinden $s^{2} - q^{2} = p^{2} - r^{2} = 
 :::
 
 ::: hint exr:ppl-half-turn
-1. soru için @prop:ppl-turn önermesini iki kez kullanın: ilk dönmeden sonra nokta, $u' = -v$ ve $v' = u$ olmak üzere $(p + u', q + v')$ olur. 2. soru için doğrunun iki noktasını alın ve görüntüleri arasındaki eğimi bulun.
+1\. soru için @prop:ppl-turn önermesini iki kez kullanın: ilk dönmeden sonra nokta, $u' = -v$ ve $v' = u$ olmak üzere $(p + u', q + v')$ olur. 2. soru için doğrunun iki noktasını alın ve görüntüleri arasındaki eğimi bulun.
 :::
 
 ::: solution exr:ppl-half-turn

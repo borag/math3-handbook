@@ -14,7 +14,7 @@ Parametreli bir problemin üç adımı vardır.
 
 1. Denklemin ikinci dereceden olduğu ve kökleri bulunduğu $m$ değerlerini bulun: $a \ne 0$ ve $D \ge 0$ (problem iki farklı kök isterse $D > 0$).
 2. Köklerle ilgili koşulu $S$ ve $P$ ile, böylece $m$ ile yazın. $m$ için çözün.
-3. 2. adımdan gelen $m$ değerlerinden yalnızca 1. adımı sağlayanları tutun.
+3. 2\. adımdan gelen $m$ değerlerinden yalnızca 1. adımı sağlayanları tutun.
 
 @fig:vieta-family, 1. adımın neden önemli olduğunu gösteriyor. Parametrenin bazı değerlerinde parabol $x$ ekseniyle kesişmez ve denklemin kökü yoktur.
 

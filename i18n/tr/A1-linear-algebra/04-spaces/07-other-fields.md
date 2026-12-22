@@ -59,7 +59,7 @@ $H$'nin 1, 2 ve 4. sütunları birim matrisin sütunlarıdır, bu yüzden $H$, s
 7. $\mathbf{r}$'nin 3, 5, 6, 7. yerlerindeki bitleri döndürün
 :::
 
-1. ve 2. adımlar $H\mathbf{c} = \mathbf{0}$ denklemini çözer, dolayısıyla $\mathbf{c}$ bir kod kelimesidir. Hattın en fazla bir biti değiştirdiğini varsayın. Hiçbirini değiştirmezse $\mathbf{r} = \mathbf{c}$ ve $H\mathbf{r} = \mathbf{0}$ olur. $j$. biti değiştirirse $\mathbf{r} = \mathbf{c} + \mathbf{e}_j$ olur. Burada $\mathbf{e}_j$ kelimesinin $j$. yerinde tek bir 1 vardır ve
+1\. ve 2. adımlar $H\mathbf{c} = \mathbf{0}$ denklemini çözer, dolayısıyla $\mathbf{c}$ bir kod kelimesidir. Hattın en fazla bir biti değiştirdiğini varsayın. Hiçbirini değiştirmezse $\mathbf{r} = \mathbf{c}$ ve $H\mathbf{r} = \mathbf{0}$ olur. $j$. biti değiştirirse $\mathbf{r} = \mathbf{c} + \mathbf{e}_j$ olur. Burada $\mathbf{e}_j$ kelimesinin $j$. yerinde tek bir 1 vardır ve
 $$ H\mathbf{r} = H\mathbf{c} + H\mathbf{e}_j = \mathbf{0} + (\text{şu matrisin } j \text{. sütunu: } H). $$
 $j$. sütun ikilik tabanda $j$ sayısıdır, bu yüzden 6. adım hatanın yerini bulur ve biti geri değiştirir. İspat kod hakkında tek bir olgu kullanır: kod bir sıfır uzayıdır, yani $H$ bir kod kelimesi artı bir hatayı hatanın sütununa gönderir.
 

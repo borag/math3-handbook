@@ -76,7 +76,7 @@ Yani @thm:baire-category, her tam metrik uzayın bir Baire uzayı olduğunu söy
 3. $|x - y|$ uzaklığıyla $(0, 1)$ aralığı tam değildir. $h(t) = \tan(\pi t - \tfrac{\pi}{2})$ dönüşümü, $\mathbb{R}$ üzerine sürekli, tersi de sürekli olan birebir ve örten bir dönüşümdür. Her iki yönde de açık kümeleri açık kümelere, yoğun kümeleri yoğun kümelere götürür. Bu yüzden $\mathbb{R}$ bir Baire uzayı olduğundan $(0, 1)$ de bir Baire uzayıdır.
 :::
 
-3. örnek, Baire özelliğinin açık kümelerin bir özelliği olduğunu, tamlığın ise metriğe bağlı olduğunu gösterir. [@kechris1995] kitabının Bölüm 1'inde ispatlanan bir Alexandroff teoremi, tam bir metrik uzayın her $G_\delta$ alt kümesi üzerinde, açık kümeleri aynı olan tam bir metrik bulunduğunu söyler. Yani böyle her küme bir Baire uzayıdır.
+3\. örnek, Baire özelliğinin açık kümelerin bir özelliği olduğunu, tamlığın ise metriğe bağlı olduğunu gösterir. [@kechris1995] kitabının Bölüm 1'inde ispatlanan bir Alexandroff teoremi, tam bir metrik uzayın her $G_\delta$ alt kümesi üzerinde, açık kümeleri aynı olan tam bir metrik bulunduğunu söyler. Yani böyle her küme bir Baire uzayıdır.
 
 ## Kategori ve büyüklük
 

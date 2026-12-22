@@ -32,7 +32,7 @@ reviewed_by: ""
 1. Toplam yol $150 + 50 = 200$ km'dir. Mola dâhil toplam süre $2 + 0.5 + 0.5 = 3$ saattir. Ortalama hız $200 \div 3 = 66\tfrac{2}{3}$ km/sa, yaklaşık 66.7 km/sa'tir.
 2. Tekne 2 saatte $10 + 20 = 30$ km gider, yani ortalama hız 15 km/sa'tir.
 3. İlk bölüm $20 \div 10 = 2$ saat, ikinci bölüm $20 \div 20 = 1$ saat sürer. Tekne 3 saatte 40 km gider, yani ortalama hız $40 \div 3 = 13\tfrac{1}{3}$ km/sa, yaklaşık 13.3 km/sa'tir.
-4. 2. soruda süreler eşittir, bu yüzden ortalama hız, hızların aritmetik ortalamasıdır. 3. soruda tekne yavaş hızda 2 saat, hızlı hızda yalnızca 1 saat geçirir, bu yüzden ortalama hız aritmetik ortalamadan azdır.
+4. 2\. soruda süreler eşittir, bu yüzden ortalama hız, hızların aritmetik ortalamasıdır. 3. soruda tekne yavaş hızda 2 saat, hızlı hızda yalnızca 1 saat geçirir, bu yüzden ortalama hız aritmetik ortalamadan azdır.
 :::
 
 ::: answer chk:spd-graphs

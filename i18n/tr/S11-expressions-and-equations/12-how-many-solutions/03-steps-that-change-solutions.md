@@ -33,11 +33,11 @@ $x^2 = 3x$ ve $x = 3$ denklemlerinin iki tarafı için değer tabloları. İlk d
 $x = 0$ olduğunda $x$'e bölmek, $0$'a bölmektir. Bölüm 5'teki teorem yalnızca $0$'dan farklı bir sayıya bölmeye izin verir, bu yüzden bu adımı kapsamaz. Güvenli yol, işlemi iki duruma ayırmaktır.
 
 ::: example ex:how-two-cases (x^2 = 3x denklemini iki durumda çözün)
-1. adım: $x = 0$ durumu. İki tarafta da $x$ yerine $0$ koyun: $0^2 = 0$ ve $3 \cdot 0 = 0$. İki taraf aynı değeri verir, bu yüzden $0$ bir çözümdür.
+1\. adım: $x = 0$ durumu. İki tarafta da $x$ yerine $0$ koyun: $0^2 = 0$ ve $3 \cdot 0 = 0$. İki taraf aynı değeri verir, bu yüzden $0$ bir çözümdür.
 
-2. adım: $x \ne 0$ durumu. Artık $x$, $0$'dan farklı bir sayıdır, bu yüzden iki tarafı da ona bölebilirsiniz. $x = 3$ elde edersiniz. $3$, $0$'dan farklı olduğu için bu duruma aittir. Kontrol: $3^2 = 9$ ve $3 \cdot 3 = 9$.
+2\. adım: $x \ne 0$ durumu. Artık $x$, $0$'dan farklı bir sayıdır, bu yüzden iki tarafı da ona bölebilirsiniz. $x = 3$ elde edersiniz. $3$, $0$'dan farklı olduğu için bu duruma aittir. Kontrol: $3^2 = 9$ ve $3 \cdot 3 = 9$.
 
-3. adım: durumları birleştirin. Her sayı $0$'a eşittir ya da $0$'dan farklıdır, bu yüzden çözüm kümesi $\{0, 3\}$ olur.
+3\. adım: durumları birleştirin. Her sayı $0$'a eşittir ya da $0$'dan farklıdır, bu yüzden çözüm kümesi $\{0, 3\}$ olur.
 :::
 
 ::: pitfall pit:how-divide-by-x (x'e bölmek bir çözümü kaybettirebilir)
@@ -78,11 +78,11 @@ Geri dönüş işe yaramaz. $A^2 = B^2$ eşitliğinden yalnızca $A = B$ ya da $
 ::: example ex:how-square-check (Kare alma, sonra kontrol)
 Bir öğrenci $x - 2 = 3$ denkleminin iki tarafının da karesini alıyor.
 
-1. adım: kare alın. Yeni denklem $(x - 2)^2 = 9$ olur.
+1\. adım: kare alın. Yeni denklem $(x - 2)^2 = 9$ olur.
 
-2. adım: çözün. $x - 2$ sayısının karesi $9$ olduğuna göre $x - 2 = 3$ ya da $x - 2 = -3$ olur. Buradan $x = 5$ ya da $x = -1$ çıkar.
+2\. adım: çözün. $x - 2$ sayısının karesi $9$ olduğuna göre $x - 2 = 3$ ya da $x - 2 = -3$ olur. Buradan $x = 5$ ya da $x = -1$ çıkar.
 
-3. adım: ilk denklemde kontrol edin. $x = 5$ için: $5 - 2 = 3$, doğru. $x = -1$ için: $-1 - 2 = -3$ ve $-3 \ne 3$, yanlış.
+3\. adım: ilk denklemde kontrol edin. $x = 5$ için: $5 - 2 = 3$, doğru. $x = -1$ için: $-1 - 2 = -3$ ve $-3 \ne 3$, yanlış.
 
 Demek ki $-1$, kare almanın eklediği yeni bir çözümdür. $x - 2 = 3$ denkleminin çözüm kümesi $\{5\}$ olur.
 :::

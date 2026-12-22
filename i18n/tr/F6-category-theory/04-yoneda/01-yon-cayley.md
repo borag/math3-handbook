@@ -15,7 +15,7 @@ $G$ bir grup olsun. $g \in G$ için sol çarpma $\lambda_g \colon G \to G$, $h \
 $g \mapsto \lambda_g$ fonksiyonunun görüntüsünün kesin bir betimlemesi vardır. $k \in G$ için $\rho_k \colon G \to G$, $h \mapsto h k$ sağ çarpması olsun.
 
 ::: theorem thm:yon-cayley (Cayley teoremi, kesin biçim)
-$G$ bir grup olsun. Bir $\sigma \colon G \to G$ birebir örten fonksiyonu, ancak ve ancak bir $g \in G$ için $\sigma = \lambda_g$ ise her sağ çarpma ile değişir, yani her $k \in G$ için $\sigma \circ \rho_k = \rho_k \circ \sigma$ olur. O zaman $g = \sigma(1)$ olur. Dolayısıyla $G$, $G$'nin bütün sağ çarpmalarla değişen birebir örten fonksiyonlarının grubuna izomorftur.
+$G$ bir grup olsun. Bir $\sigma \colon G \to G$ birebir örten fonksiyonu, ancak ve ancak bir $g \in G$ için $\sigma = \lambda_g$ ise her sağ çarpma ile değişmelidir, yani her $k \in G$ için $\sigma \circ \rho_k = \rho_k \circ \sigma$ olur. O zaman $g = \sigma(1)$ olur. Dolayısıyla $G$, $G$'nin bütün sağ çarpmalarla değişen birebir örten fonksiyonlarının grubuna izomorftur.
 :::
 
 ::: proof

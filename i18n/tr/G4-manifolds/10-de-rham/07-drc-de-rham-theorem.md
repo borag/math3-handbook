@@ -33,7 +33,7 @@ $M$, $n$ boyutlu bir manifold olsun. Boş olmayan her $U_{\alpha_1} \cap \dots \
 Her manifoldun bir iyi örtüsü vardır. Bir Riemann metriği seçin ve $M$'yi küçük, jeodezik olarak dışbükey yuvarlarla örtün. Bu tür yuvarların kesişimi yine jeodezik olarak dışbükeydir ve jeodezik olarak dışbükey bir açık küme $\mathbb{R}^n$'ye difeomorftur [@bott1982, Teorem 5.1]. Kompakt bir manifoldun sonlu bir iyi örtüsü vardır. Çemberin üç yaydan oluşan bir iyi örtüsü vardır ama iki yaydan oluşan yoktur, çünkü iki yay iki parçada kesişir.
 
 ::: theorem thm:drc-de-rham (De Rham teoremi)
-Her $M$ manifoldu ve her $k$ için @eq:drc-de-rham-map de Rham dönüşümü bir izomorfizmadır. Bu dönüşüm @eq:drc-wedge kama çarpımını tekil kohomolojinin kap çarpımına götürür.
+Her $M$ manifoldu ve her $k$ için @eq:drc-de-rham-map de Rham dönüşümü bir izomorfizmadır. Bu dönüşüm @eq:drc-wedge kama çarpımını tekil kohomolojinin kup çarpımına götürür.
 :::
 
 Buna **de Rham teoremi** (de Rham theorem) denir. Bunu ispatlamıyoruz [@lee2013, Bölüm 18]. Fikir, bir iyi örtünün açık kümelerinin sayısı üzerinden tümevarımdır. Her iki tarafın da bir Mayer-Vietoris dizisi vardır ve $I$, işaret farkıyla bu iki diziyle yer değiştirir. $\mathbb{R}^n$ için her iki taraf da $0$ derecesinde $\mathbb{R}$, daha yüksek derecelerde $0$'dır. Bu, solda @thm:drc-poincare-lemma ile, sağda bir koni inşasıyla görülür. Homolojik cebirin beş lemması, izomorfizmayı $U$, $V$ ve $U \cap V$'den $U \cup V$'ye taşır.

@@ -70,6 +70,6 @@ Leo, %10 bileşik faizle 3 yılın %30 getirdiğini söylüyor. Bu, basit faizdi
 
 ::: check chk:sint-compound
 1. Yıllık %4 ile 5000 için 2 yıl sonraki tutarı bileşik faizle ve basit faizle bulun.
-2. 1. sorudaki farkı tutarları kullanmadan bulmak için @prop:sint-two-years kullanın.
+2. 1\. sorudaki farkı tutarları kullanmadan bulmak için @prop:sint-two-years kullanın.
 3. Aynı anapara, oran ve süre için bileşik faiz basit faizden hiç az olur mu? Bir gerekçe verin.
 :::

@@ -27,7 +27,7 @@ Bu, üç adımlı bir yöntem verir.
 2. $f$'nin $\partial K$ sınırı üzerindeki en büyük ve en küçük değerini bulun. Çoğu zaman sınırı bir parametreyle yazabilir ve tek değişkenli analizi kullanabilirsiniz.
 3. Bütün bu değerleri karşılaştırın. En büyüğü $f$'nin $K$ üzerindeki maksimumu, en küçüğü minimumudur.
 
-1. adımda kritik noktaları sınıflandırmanız gerekmez: işi 3. adımdaki karşılaştırma yapar.
+1\. adımda kritik noktaları sınıflandırmanız gerekmez: işi 3. adımdaki karşılaştırma yapar.
 
 ::: example ex:ext-disc (Kapalı daire üzerinde bir fonksiyon)
 $f(x, y) = x^2 + 2y^2 - x$ fonksiyonunu $K = \{x^2 + y^2 \le 1\}$ kapalı birim dairesi üzerinde inceleyin.

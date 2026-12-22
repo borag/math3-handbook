@@ -60,7 +60,7 @@ Dolayısıyla $m \ne n$ ise $d = \dfrac{a_n - a_m}{n - m}$ olur.
 ::: example ex:ari-two-terms (Diziyi bulun)
 Bir aritmetik dizinin 4. terimi 17, 10. terimi 35'tir. $a_1$, $d$ ve $a_n$ değerlerini bulun.
 
-4. terimden 10. terime 6 adım vardır, bu yüzden $d = \frac{35 - 17}{10 - 4} = \frac{18}{6} = 3$ olur. $a_4$'ten 3 adım geriye gidersek, @fig:ari-two-terms içindeki gibi, $a_1 = 17 - 3 \cdot 3 = 8$ buluruz. Böylece $a_n = 8 + 3(n - 1) = 3n + 5$ olur. Kontrol edin: $a_{10} = 35$.
+4\. terimden 10. terime 6 adım vardır, bu yüzden $d = \frac{35 - 17}{10 - 4} = \frac{18}{6} = 3$ olur. $a_4$'ten 3 adım geriye gidersek, @fig:ari-two-terms içindeki gibi, $a_1 = 17 - 3 \cdot 3 = 8$ buluruz. Böylece $a_n = 8 + 3(n - 1) = 3n + 5$ olur. Kontrol edin: $a_{10} = 35$.
 :::
 
 ::: figure fig:ari-two-terms {fig=s20-ari-two-terms width=1}

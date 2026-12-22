@@ -56,7 +56,7 @@ Mai 22 aykırı değerini bulur ve yanlış olduğunu düşündüğü için sile
 
 ::: check chk:box-outliers
 1. Bir verinin $Q_1 = 10$ ve $Q_3 = 16$ değerleri var. İki sınırı bulun.
-2. 1. sorudaki veri için 0, 3, 24 ve 30 değerlerinden hangileri aykırı değer olurdu?
+2. 1\. sorudaki veri için 0, 3, 24 ve 30 değerlerinden hangileri aykırı değer olurdu?
 3. 3, 5, 6, 6, 7, 8, 9, 30 verisinin sınırlarını ve aykırı değerlerini bulun. Sağ bıyık nerede durur?
 4. Bir verinin çeyrekler açıklığı 0'dır. Kurala göre hangi değerler aykırı değerdir?
 :::

@@ -38,7 +38,7 @@ AKA kuralının ispatı. (a) Veriler: $AB$ kenarı ve uçlarındaki açılar. (b
 | 9. $\triangle ABC \cong \triangle DEF$ | 4 ve 8 |
 :::
 
-8. satırdaki $DF$ ve $EF$ doğruları farklı doğrulardır, çünkü $D$, $E$ ve $F$ bir üçgenin köşeleridir.
+8\. satırdaki $DF$ ve $EF$ doğruları farklı doğrulardır, çünkü $D$, $E$ ve $F$ bir üçgenin köşeleridir.
 
 Böylece KAK kuralı, Bölüm 1'in aksiyomlarıyla birlikte AKA kuralını ispatlar. Bundan sonra AKA kuralını KAK kuralı kadar rahatça kullanırız.
 

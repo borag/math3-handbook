@@ -40,7 +40,7 @@ $m + n$ üzerinden tümevarım kullanırız. $A = 0$ ise yapılacak bir şey yok
 2. Her $i > 1$ için $a_{i1} = q a + s$ yazın, $|s| < |a|$ olsun (@thm:division-algorithm). $i$. satırdan 1. satırın $q$ katını çıkarın. Bu, $(i, 1)$ yerinde $s$ bırakır. $a_{1j}$ elemanları için aynısını sütunlarla yapın. Bir $s$ kalanı $0$ değilse 1. adıma dönün. Sıfırdan farklı bir elemanın en küçük mutlak değeri artık $|s| < |a|$'dır.
 3. Şimdi $a$, ilk satırın ve ilk sütunun sıfırdan farklı tek elemanıdır. $a$, $i, j > 1$ için bir $a_{ij}$ elemanını bölmüyorsa $i$. satırı 1. satıra ekleyin ve 2. adıma dönün. $a_{1j}$ elemanı artık $a$'nın katı değildir, bu yüzden 2. adım $|a|$'dan küçük bir kalan bırakır ve 1. adıma döner.
 
-1. adıma her dönüş, sıfırdan farklı elemanların en küçük mutlak değerini düşürür ve bu değer pozitif bir tam sayıdır. Böylece sonlu sayıda adımdan sonra
+1\. adıma her dönüş, sıfırdan farklı elemanların en küçük mutlak değerini düşürür ve bu değer pozitif bir tam sayıdır. Böylece sonlu sayıda adımdan sonra
 $$ \begin{pmatrix} a & 0 \\ 0 & A' \end{pmatrix} $$
 biçiminde bir matrise ulaşırız. Burada $a$, daha küçük $A'$ matrisinin her elemanını böler. Tümevarım hipotezine göre $P' A' Q'$ Smith biçiminde olacak biçimde unimodüler $P'$ ve $Q'$ vardır. $a$'nın katlarının tam sayı bileşimi $a$'nın katıdır, bu yüzden $P' A' Q'$ matrisinin her elemanı hâlâ $a$'nın katıdır. $a < 0$ ise 1. satırı $-1$ ile çarpın. Sonuç Smith biçimindedir ve her adım bir tam sayı satır ya da sütun işlemiydi.
 :::

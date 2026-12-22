@@ -44,7 +44,7 @@ $D$, $C$'den geçen çapın öbür ucu olsun; böylece $O$, $CD$'nin orta noktas
 
 *1. durum: merkez bir kol üzerindedir.* $O$, $CB$ ışını üzerinde olsun. $CB$ doğrusu çemberi yalnızca $C$ ve $B$ noktalarında keser (@cor:cir-line-twice), dolayısıyla $B = D$ olur ve $O$, $C$ ile $B$ arasındadır. $OAC$ üçgeninde $OA = OC$ olduğundan @thm:cgr-base-angles gereği $\angle OAC = \angle OCA$ olur; bu açı $x$ olsun. $\angle AOB$ açısı, $OAC$ üçgeninin $O$'daki bir dış açısıdır; bu yüzden @cor:pll-exterior-angle gereği $\angle AOB = x + x = 2x$ olur. $\angle ACB = \angle ACO = x$ olduğundan $\angle ACB = \tfrac{1}{2}\angle AOB$ buluruz.
 
-1. durum, iki kez daha kullanacağımız bir sonuç verir. Çemberin $C$ ve $D$'den farklı her $X$ noktası için
+1\. durum, iki kez daha kullanacağımız bir sonuç verir. Çemberin $C$ ve $D$'den farklı her $X$ noktası için
 $$\angle XCD = \tfrac{1}{2} \angle XOD. \qquad (*)$$
 
 *2. durum: merkez açının içindedir.* İç bölgenin tanımına göre $O$, $CA$ doğrusunun $B$'nin bulunduğu yanındadır ve $CB$ doğrusunun $A$'nın bulunduğu yanındadır. (a) şıkkının varsayımına göre $O$ aynı zamanda $AB$ doğrusunun $C$'nin bulunduğu yanındadır. Yani $O$, $ABC$ üçgeninin üç açısının her birinin içindedir ve Aksiyom 4 (c) bunların her birini ikiye böler. $OBC$, $OCA$ ve $OAB$ üçgenleri ikizkenardır; taban açıları @fig:cir-inscribed (b) içindeki gibi $x$, $y$ ve $z$ olsun. O zaman

@@ -21,9 +21,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ulc-substitution
-1. 5. madde uygulanır, çünkü $z$, $z w$ içinde serbesttir. $z', z'', \dots$ arasında $x$ olmayan ve $\{ x, z, w \}$ içinde bulunmayan ilk değişken $z'$'dür, bu yüzden sonuç $\lambda z'.z w z'$ olur.
+1. 5\. madde uygulanır, çünkü $z$, $z w$ içinde serbesttir. $z', z'', \dots$ arasında $x$ olmayan ve $\{ x, z, w \}$ içinde bulunmayan ilk değişken $z'$'dür, bu yüzden sonuç $\lambda z'.z w z'$ olur.
 2. $y(\lambda x.x)$. İlk $x$ serbesttir ve yerine koyma uygulanır. İkincisi bağlıdır ve 3. madde $\lambda x$ noktasında durur.
-3. 3. madde, çünkü $x \notin \operatorname{FV}(y)$. Sonuç $\lambda y.y$ olur.
+3. 3\. madde, çünkü $x \notin \operatorname{FV}(y)$. Sonuç $\lambda y.y$ olur.
 :::
 
 ::: answer chk:ulc-de-bruijn

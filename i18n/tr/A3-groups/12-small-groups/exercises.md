@@ -102,7 +102,7 @@ $p$ bir tek asal ve $G$, değişmeli olmayan $p^3$ mertebeli bir grup olsun. @pr
 2. $[x, y] = x y x^{-1} y^{-1}$ olsun. Her $[x, y]$ elemanının $Z(G)$ içinde olduğunu, $n \geq 1$ için $(x y)^n = x^n y^n [y, x]^{n(n-1)/2}$ olduğunu ve $x \mapsto x^p$ dönüşümünün $G$'den $Z(G)$'ye bir homomorfizma olduğunu gösterin.
 3. Her $x$ için $x^p = e$ ise, görüntüleri $G / Z(G)$'yi üreten $x, y$ elemanlarını seçin ve von Dyck teoremiyle $G \cong U_3(\mathbb{F}_p)$ olduğunu gösterin.
 4. Değilse, $a$ mertebesi $p^2$ olan bir eleman ve $K$, $x \mapsto x^p$ dönüşümünün çekirdeği olsun. $b \notin \langle a \rangle$ olan bir $b \in K$ bulun ve $\varphi_1(x) = (1 + p) x$ için $G \cong \mathbb{Z}/p^2 \rtimes_\varphi \mathbb{Z}/p$ olduğunu gösterin.
-5. 3. ve 4. maddelerdeki iki grubun izomorf olmadığını gösterin.
+5. 3\. ve 4. maddelerdeki iki grubun izomorf olmadığını gösterin.
 :::
 
 ::: exercise exr:cls-abelian-counts {level=4 source=besche2002 compute=true}

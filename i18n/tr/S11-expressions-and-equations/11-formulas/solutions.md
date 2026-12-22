@@ -46,7 +46,7 @@ $C = 15$ için: $F = 27 + 32 = 59$. $C = -5$ için: $F = 1.8 \cdot (-5) + 32 = -
 :::
 
 ::: solution exr:for-is-formula
-1. ve 4. satırlar formüldür. 2. satır bir ifadedir: “$=$” işareti yoktur. 3. satırda harf yoktur. 5. satır tek bilinmeyenli bir denklemdir: $x = 7$ sayısını bulmayı ister ve diğer büyüklükler cinsinden bir büyüklük vermez.
+1\. ve 4. satırlar formüldür. 2. satır bir ifadedir: “$=$” işareti yoktur. 3. satırda harf yoktur. 5. satır tek bilinmeyenli bir denklemdir: $x = 7$ sayısını bulmayı ister ve diğer büyüklükler cinsinden bir büyüklük vermez.
 :::
 
 ::: solution exr:for-name-subject

@@ -26,7 +26,7 @@ Her maddede @prop:solv-derived-criterion sonucunu kullanırız.
 3. $(G/N)^{(m)}$ aşikâr olsun ve $N^{(k)} = \{e\}$ olsun. 2. maddedeki gibi $\pi(G^{(m)}) = (G/N)^{(m)}$ aşikârdır, bu yüzden $G^{(m)} \subseteq N$ olur. 1. maddedeki gibi $G^{(m+k)} = (G^{(m)})^{(k)} \subseteq N^{(k)} = \{e\}$ elde ederiz.
 :::
 
-3. madde, çözülebilir grupların genişlemeler altında kapalı olduğunu söyler: bir grup çözülebilir bir normal alt gruptan ve çözülebilir bir bölümden kurulmuşsa çözülebilirdir. İspat ayrıca $G$'nin türetilmiş uzunluğunu, $N$ ve $G/N$'nin türetilmiş uzunluklarının toplamıyla sınırlar.
+3\. madde, çözülebilir grupların genişlemeler altında kapalı olduğunu söyler: bir grup çözülebilir bir normal alt gruptan ve çözülebilir bir bölümden kurulmuşsa çözülebilirdir. İspat ayrıca $G$'nin türetilmiş uzunluğunu, $N$ ve $G/N$'nin türetilmiş uzunluklarının toplamıyla sınırlar.
 
 ::: corollary cor:solv-product (Çarpımlar)
 $H$ ve $K$ birer grup olsun. $H \times K$ direkt çarpımı, ancak ve ancak $H$ ve $K$ çözülebilir ise çözülebilirdir. Çözülebilir iki grup $N$ ve $H$ için her $N \rtimes_\varphi H$ yarı direkt çarpımı çözülebilirdir.

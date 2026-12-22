@@ -81,7 +81,7 @@ Her karşılaştırma pivot ile aynı çağrıdaki başka bir anahtar arasındad
 
 ## Rastgele hızlı sıralama
 
-2. satır pivotu rastgele seçer. Bu, maliyet hakkında sorduğumuz soruyu değiştirir. Sabit bir girdi için karşılaştırma sayısı artık bir rastgele değişkendir ve en kötü girdi için onun beklenen değerini sınırlarız. Yazı tura atar gibi rastgele seçimler yapan bir algoritmaya **rastgele algoritma** (randomized algorithm) denir; böyle bir algoritmanın bir girdi üzerindeki beklenen maliyeti bu seçimler üzerindeki ortalamadır (@sec:amz-expected). Rastgele hızlı sıralama için kötü bir girdi yoktur ama her girdide kötü bir çalışmanın küçük bir olasılığı vardır.
+2\. satır pivotu rastgele seçer. Bu, maliyet hakkında sorduğumuz soruyu değiştirir. Sabit bir girdi için karşılaştırma sayısı artık bir rastgele değişkendir ve en kötü girdi için onun beklenen değerini sınırlarız. Yazı tura atar gibi rastgele seçimler yapan bir algoritmaya **rastgele algoritma** (randomized algorithm) denir; böyle bir algoritmanın bir girdi üzerindeki beklenen maliyeti bu seçimler üzerindeki ortalamadır (@sec:amz-expected). Rastgele hızlı sıralama için kötü bir girdi yoktur ama her girdide kötü bir çalışmanın küçük bir olasılığı vardır.
 
 ::: theorem thm:srt-quicksort-expected (Hızlı sıralamanın beklenen maliyeti)
 $n$ farklı anahtardan oluşan her girdide rastgele hızlı sıralama ortalama olarak

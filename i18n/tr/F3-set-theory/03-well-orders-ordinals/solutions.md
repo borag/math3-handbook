@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:wo-well-orders
 1. $\{1 - \tfrac{1}{n} : n \ge 1\} = \{0, \tfrac{1}{2}, \tfrac{2}{3}, \tfrac{3}{4}, \dots\}$ kümesi bir iyi sıralamadır: $n \mapsto 1 - \tfrac{1}{n}$ artandır, bu yüzden küme $\mathbb{N} \setminus \{0\}$ kümesinin bir kopyasıdır. $\{\tfrac{1}{n} : n \ge 1\} = \{1, \tfrac{1}{2}, \tfrac{1}{3}, \dots\}$ kümesi iyi sıralama değildir: bütün kümenin en küçük elemanı yoktur.
 2. $(0, 5)$ elemanının hemen sonraki elemanı $(0, 6)$'dır. Hemen önceki elemanı olmayan elemanlar $(0, 0)$ (en küçük eleman) ve $(1, 0)$'dır; $(1, 0)$'ın altında birinci kopyanın tamamı vardır.
-3. 1. turda $2$ en küçük elemandır: $2 \mathrel{R} 0$ ve $2 \mathrel{R} 1$ doğrudur ve hiçbir $x$ için $x \mathrel{R} 2$ doğru değildir. Sonra $\{0, 1\}$ içinde $0$ en küçüktür, sonra $1$. Liste $2, 0, 1$ olur, bu yüzden $R$ bir iyi sıralamadır.
+3. 1\. turda $2$ en küçük elemandır: $2 \mathrel{R} 0$ ve $2 \mathrel{R} 1$ doğrudur ve hiçbir $x$ için $x \mathrel{R} 2$ doğru değildir. Sonra $\{0, 1\}$ içinde $0$ en küçüktür, sonra $1$. Liste $2, 0, 1$ olur, bu yüzden $R$ bir iyi sıralamadır.
 :::
 
 ::: answer chk:wo-segments

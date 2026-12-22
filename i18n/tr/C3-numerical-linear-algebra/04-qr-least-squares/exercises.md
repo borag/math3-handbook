@@ -95,7 +95,7 @@ $q \in \mathbb{R}^{m}$ normu 1 olan bir vektör olsun ve $P = I - v v^{\mathsf T
 
 1. $P$ matrisinin bir yansıma olduğunu gösterin.
 2. $P e_1 = (0, -q)$ ve $P (0, z) = (-q^{\mathsf T} z, z - q q^{\mathsf T} z)$ olduğunu gösterin.
-3. 2. maddeyi kullanarak, kesin aritmetikte doldurulmuş matrisin ortogonal çarpanının ilk $n$ sütununun neden $(0, -Q)$ olduğunu açıklayın.
+3. 2\. maddeyi kullanarak, kesin aritmetikte doldurulmuş matrisin ortogonal çarpanının ilk $n$ sütununun neden $(0, -Q)$ olduğunu açıklayın.
 :::
 
 ::: exercise exr:qrl-kappa-squared {level=3}

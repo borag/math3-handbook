@@ -50,7 +50,7 @@ Sayı doğrusunun resmi üç kuralı aynı anda verir.
 3. Pozitif ya da 0 olan bir $a$ sayısı, 0'ın $a$ birim sağında yer alır, bu yüzden 0'dan uzaklığı $a$'dır. Negatif bir $a$ sayısı 0'ın solunda yer alır. Ters işaretli sayısı $-a$ pozitiftir ve 2. kural gereği 0'dan aynı uzaklıktadır. Böylece $\lvert a \rvert = \lvert -a \rvert = -a$ olur.
 :::
 
-3. kural ilk bakışta garip görünür: $\lvert a \rvert = -a$ nasıl pozitif olabilir? @sec:opposites içindeki yanılgıyı hatırlayın. $a$ negatifken $-a$ pozitiftir. Örneğin $a = -6$ ise $-a = 6$ olur ve $\lvert -6 \rvert = 6$'dır.
+3\. kural ilk bakışta garip görünür: $\lvert a \rvert = -a$ nasıl pozitif olabilir? @sec:opposites içindeki yanılgıyı hatırlayın. $a$ negatifken $-a$ pozitiftir. Örneğin $a = -6$ ise $-a = 6$ olur ve $\lvert -6 \rvert = 6$'dır.
 
 ::: example ex:opp-abs-method (Mutlak değer çizgileri ve kısa çizgilerle çalışmak)
 $-\lvert -9 \rvert$ ifadesinin değerini bulun.

@@ -80,7 +80,7 @@ Her düğümün ya hiç çocuğu olmadığı ya da en az iki çocuğu olduğu d�
 ::: exercise exr:lgi-residue-powers {level=3}
 1. Lagrange-Bürmann formülünü @eq:lgi-burmann, @thm:lgi-lagrange-inversion teoreminin ispatındaki gibi, formal rezidülerle doğrudan ispatlayın.
 2. İkinci biçimi @eq:lgi-burmann-second ispatlayın: $[x^n] \, H(T)/(1 - x\phi'(T)) = [w^n] \, H(w)\phi(w)^n$.
-3. 2. maddeyi kullanarak $\sum_n \binom{2n}{n} x^n = 1/\sqrt{1 - 4x}$ olduğunu gösterin.
+3. 2\. maddeyi kullanarak $\sum_n \binom{2n}{n} x^n = 1/\sqrt{1 - 4x}$ olduğunu gösterin.
 :::
 
 ::: exercise exr:lgi-labelled-proof {level=3}

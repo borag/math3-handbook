@@ -32,7 +32,7 @@ $$ (1 + x)^{p^{j+1}} = \bigl((1 + x)^{p^j}\bigr)^p \equiv \bigl(1 + x^{p^j}\bigr
 ::: lean prop:bin-prime-row
 :::
 
-7. satır $1, 7, 21, 35, 35, 21, 7, 1$ olur ve bütün iç elemanları 7'nin katıdır. $n$ asal değilse $n$. satır böyle davranmak zorunda değildir: 4. satırda 4'ün bölmediği 6 elemanı vardır.
+7\. satır $1, 7, 21, 35, 35, 21, 7, 1$ olur ve bütün iç elemanları 7'nin katıdır. $n$ asal değilse $n$. satır böyle davranmak zorunda değildir: 4. satırda 4'ün bölmediği 6 elemanı vardır.
 
 ## 2 modülünde üçgen
 
@@ -105,6 +105,6 @@ Döngü, $n$ sayısının $p$ tabanındaki her basamağı için bir kez çalış
 
 ::: check chk:bin-mod-p
 1. $\binom{100}{37}$ tek midir, çift midir? ($100 = 1100100$ ve $37 = 100101$ ikili yazılışlardır.)
-2. 31. satırda tek sayı olan kaç eleman vardır? 32. satırda?
+2. 31\. satırda tek sayı olan kaç eleman vardır? 32. satırda?
 3. Lucas teoremini kullanarak $\binom{14}{5}$ sayısını 3 modülünde bulun.
 :::

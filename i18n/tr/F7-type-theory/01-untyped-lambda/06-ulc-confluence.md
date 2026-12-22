@@ -85,7 +85,7 @@ Bir $M$ teriminin $M^*$ ile gösterilen **tam açılım**ı (complete developmen
 $$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ eğer } M \text{ bir } \lambda\text{-soyutlaması değilse}. $$
 :::
 
-4. kuralla ve $M$ üzerinde tümevarımla $M \Rightarrow M^*$ olur. Paketteki `Develop` fonksiyonu, indisli terimler üzerinde dört maddeyi izler ve üçüncü madde için @alg:ulc-subst içindeki `Beta` fonksiyonunu kullanır.
+4\. kuralla ve $M$ üzerinde tümevarımla $M \Rightarrow M^*$ olur. Paketteki `Develop` fonksiyonu, indisli terimler üzerinde dört maddeyi izler ve üçüncü madde için @alg:ulc-subst içindeki `Beta` fonksiyonunu kullanır.
 
 ```go file=examples/F7/ulc/develop.go region=develop
 // Develop gives the complete development M* of m: it contracts every redex
@@ -182,7 +182,7 @@ Teoremin, cildin geri kalanında sürekli kullanılan sonuçları vardır.
 3. $N_1 =_\beta N_2$ ve ikisi de normal biçimdeyse, 1. madde ortak bir indirgenmiş terim verir ve 2. maddedeki gibi $N_1 = N_2$ olur. $\lambda x.\lambda y.x$ ve $\lambda x.\lambda y.y$ terimleri normal biçimdedir ve α-denk değildir.
 :::
 
-3. madde, hesabın tutarlılığıdır: $M =_\beta N$ denklemleri her denklemi ispatlamaz. Church ve Rosser teoremlerini bu nedenle ispatladı [@churchrosser1936].
+3\. madde, hesabın tutarlılığıdır: $M =_\beta N$ denklemleri her denklemi ispatlamaz. Church ve Rosser teoremlerini bu nedenle ispatladı [@churchrosser1936].
 
 ## η ile konfluentlik
 

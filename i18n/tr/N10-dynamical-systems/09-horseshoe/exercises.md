@@ -45,7 +45,7 @@ $A$ kedi dönüşümünün matrisi olsun ve $F_k$ Fibonacci sayıları olsun: $F
 
 1. $A^n$ matrisinin satırlarının $(F_{2n+1}, F_{2n})$ ve $(F_{2n}, F_{2n-1})$ olduğunu ve $C$ kadranı için $A^n C$ kümesinin kenarlarının eğimlerinin $S = (\sqrt5 - 1)/2$ değerine yakınsadığını gösterin.
 2. $\lvert v_1 \rvert + \lvert v_2 \rvert$ normuyla, $\{ v_1, v_2 \ge 0 \}$ kadranındaki $v$ için $\lVert A v \rVert \ge 2 \lVert v \rVert$ olduğunu ve $A^{-1}$ dönüşümünün $\{ v_1 \ge 0 \ge v_2 \}$ kadranını kendi içine, $\lVert A^{-1} v \rVert \ge 2 \lVert v \rVert$ koşuluyla gönderdiğini gösterin.
-3. 2. maddenin, kedi dönüşümü için @prop:hors-cones gibi bir değişmez koni testi verdiğini açıklayın.
+3. 2\. maddenin, kedi dönüşümü için @prop:hors-cones gibi bir değişmez koni testi verdiğini açıklayın.
 :::
 
 ::: exercise exr:hors-jacobian {level=2}
@@ -103,7 +103,7 @@ $a$ değeri @eq:hors-threshold koşulunu sağlasın ve $u$ ile $u'$, $\Lambda_F$
 
 1. $e_k = \lvert u_k - u'_k \rvert$ değerinin her $k$ için $e_k \le 2R$ ve $\lvert k \rvert \le n$ için $e_k \le \theta \max(e_{k-1}, e_{k+1})$ koşullarını sağladığını gösterin.
 2. $\lvert k \rvert \le n$ için $e_k \le 2R \theta^{n + 1 - \lvert k \rvert}$ eşitsizliğini ve $(u_0, u_{-1})$ ile $(u'_0, u'_{-1})$ noktaları arasındaki uzaklığın en çok $2R\theta^n$ olduğunu çıkarın.
-3. 2. maddeyi kullanarak @thm:hors-henon içindeki $h$ kodunun tersinin sürekli olduğunu doğrudan gösterin ve kodlarının $s_{-n}, \ldots, s_{n-1}$ sembolleri verilmiş olan $\Lambda_F$ noktaları kümesinin çapını sınırlayın.
+3. 2\. maddeyi kullanarak @thm:hors-henon içindeki $h$ kodunun tersinin sürekli olduğunu doğrudan gösterin ve kodlarının $s_{-n}, \ldots, s_{n-1}$ sembolleri verilmiş olan $\Lambda_F$ noktaları kümesinin çapını sınırlayın.
 :::
 
 ::: exercise exr:hors-hyperbolic-limit {level=3}

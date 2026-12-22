@@ -50,5 +50,5 @@ Bir hikâyedeki sayıları alıp onlara bir işlem denemeyin. Ben bunu bölümü
 ::: check chk:fst-four-steps
 1. Kim'in 40 boncuğu var. Bunların $\frac{3}{5}$'ü kırmızı. Bir şerit modeli çizin. Kaç boncuk kırmızıdır?
 2. Bir ip 6 m uzunluğunda. Ben bunun $\frac{2}{3}$'sini kesiyor. Kestiği parça ne kadar uzundur?
-3. 1. soruda şeridin bir biriminin büyüklüğü nedir?
+3. 1\. soruda şeridin bir biriminin büyüklüğü nedir?
 :::

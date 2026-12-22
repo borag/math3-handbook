@@ -107,7 +107,7 @@ return append(product(A(true), B(true)), product(A(false), B(false))...)
 
 ## Dağıtmanın maliyeti
 
-4. adım boyutu çarpabilir. $a$ tümceli bir CNF ile $b$ tümceli bir CNF'nin çarpımının $ab$ tümcesi vardır. Sonraki önerme, bazı formüllerde başka hiçbir yöntemin daha iyisini yapamadığını gösterir.
+4\. adım boyutu çarpabilir. $a$ tümceli bir CNF ile $b$ tümceli bir CNF'nin çarpımının $ab$ tümcesi vardır. Sonraki önerme, bazı formüllerde başka hiçbir yöntemin daha iyisini yapamadığını gösterir.
 
 ::: proposition prop:bool-cnf-blowup (CNF üstel olarak uzun olabilir)
 $\varphi_n = (p_1 \wedge q_1) \vee \dots \vee (p_n \wedge q_n)$ olsun. Bu, $2n$ literalli bir DNF'dir. $\varphi_n$'ye denk her CNF'nin en az $2^n$ tümcesi vardır.

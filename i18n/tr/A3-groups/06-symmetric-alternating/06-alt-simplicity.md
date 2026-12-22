@@ -77,7 +77,7 @@ Tek bir araç kullanırız. $\sigma \in N$ ve $\rho \in A_n$ ise $\rho\sigma\rho
 Her durumda $N$ bir 3-devir içerir.
 :::
 
-1. ve 4. durumlar kısa hesaplardır. 1. durumda $\sigma = (1\ 2\ 3\ 4\ a_5 \dots a_k)\tau$ yazın; burada $\tau$ diğer devirlerdir ve $1, 2, 3, 4$ noktalarına dokunmaz. O zaman @eq:alt-relabel uyarınca $\rho\sigma\rho^{-1} = (2\ 3\ 1\ 4\ a_5 \dots a_k)\tau$ olur ve bunun $\sigma^{-1}$ ile çarpımı $1, 2, 4$ dışındaki her noktayı sabit tutar. @exr:alt-compute dört durumun hepsini bir programla kontrol etmenizi ister.
+1\. ve 4. durumlar kısa hesaplardır. 1. durumda $\sigma = (1\ 2\ 3\ 4\ a_5 \dots a_k)\tau$ yazın; burada $\tau$ diğer devirlerdir ve $1, 2, 3, 4$ noktalarına dokunmaz. O zaman @eq:alt-relabel uyarınca $\rho\sigma\rho^{-1} = (2\ 3\ 1\ 4\ a_5 \dots a_k)\tau$ olur ve bunun $\sigma^{-1}$ ile çarpımı $1, 2, 4$ dışındaki her noktayı sabit tutar. @exr:alt-compute dört durumun hepsini bir programla kontrol etmenizi ister.
 
 Teorem aynı zamanda $S_n$'nin normal alt gruplarını da verir.
 

@@ -173,7 +173,7 @@ Simetri için `decide`, $a_{ji} = a_{ij}$ biçimindeki 81 denklemi sonlu bir kü
 :::
 
 ::: hint exr:spm-half-bandwidth
-2. madde için 1 ve $n$ numaralarını en kısa bir yol boyunca karşılaştırın.
+2\. madde için 1 ve $n$ numaralarını en kısa bir yol boyunca karşılaştırın.
 :::
 
 ::: hint exr:spm-prove-fill-path

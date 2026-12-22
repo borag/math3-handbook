@@ -19,14 +19,14 @@ $a \ne 0$ olmak üzere $ax^2 + bx + c = 0$ denklemini çözmek için:
 5. $(x + h)^2 = k$ denklemini @prop:cs-shifted-square ile çözün.
 6. Çözümleri ilk denklemde kontrol edin.
 
-1. adımdan 4. adıma kadar olan adımlar denklemi değiştirir ama çözümlerini değiştirmez. Bunu aşağıda ispatlıyoruz. Önce yöntemi kullanalım.
+1\. adımdan 4. adıma kadar olan adımlar denklemi değiştirir ama çözümlerini değiştirmez. Bunu aşağıda ispatlıyoruz. Önce yöntemi kullanalım.
 
 ::: example ex:cs-solve-whole
 $x^2 - 4x - 12 = 0$ denklemini çözün.
 
-2. adım: $x^2 - 4x = 12$. 3. adım: $-4$'ün yarısı $-2$'dir ve $(-2)^2 = 4$. Böylece $x^2 - 4x + 4 = 16$. 4. adım: $(x - 2)^2 = 16$. 5. adım: $x - 2 = \pm 4$, yani $x = 6$ ya da $x = -2$.
+2\. adım: $x^2 - 4x = 12$. 3. adım: $-4$'ün yarısı $-2$'dir ve $(-2)^2 = 4$. Böylece $x^2 - 4x + 4 = 16$. 4. adım: $(x - 2)^2 = 16$. 5. adım: $x - 2 = \pm 4$, yani $x = 6$ ya da $x = -2$.
 
-6. adım: $36 - 24 - 12 = 0$ ve $4 + 8 - 12 = 0$. $(x - 6)(x + 2)$ çarpanlarına ayırması aynı kökleri verir.
+6\. adım: $36 - 24 - 12 = 0$ ve $4 + 8 - 12 = 0$. $(x - 6)(x + 2)$ çarpanlarına ayırması aynı kökleri verir.
 :::
 
 ::: example ex:cs-solve-surd
@@ -40,7 +40,7 @@ Ondalık gösterimle $x \approx -0.76$ ya da $x \approx -5.24$. $x = -3 + \sqrt{
 ::: example ex:cs-solve-fraction
 $2x^2 - 3x - 1 = 0$ denklemini çözün.
 
-1. adım: $x^2 - \frac{3}{2}x - \frac{1}{2} = 0$. 2. adım: $x^2 - \frac{3}{2}x = \frac{1}{2}$. 3. adım: $-\frac{3}{2}$'nin yarısı $-\frac{3}{4}$'tür ve karesi $\frac{9}{16}$'dır. 4. adım: $\left(x - \frac{3}{4}\right)^2 = \frac{1}{2} + \frac{9}{16} = \frac{17}{16}$. 5. adım:
+1\. adım: $x^2 - \frac{3}{2}x - \frac{1}{2} = 0$. 2. adım: $x^2 - \frac{3}{2}x = \frac{1}{2}$. 3. adım: $-\frac{3}{2}$'nin yarısı $-\frac{3}{4}$'tür ve karesi $\frac{9}{16}$'dır. 4. adım: $\left(x - \frac{3}{4}\right)^2 = \frac{1}{2} + \frac{9}{16} = \frac{17}{16}$. 5. adım:
 $$ x - \frac{3}{4} = \pm\frac{\sqrt{17}}{4}, \quad\text{yani}\quad x = \frac{3 \pm \sqrt{17}}{4}. $$
 Ondalık gösterimle $x \approx 1.78$ ya da $x \approx -0.28$.
 :::
@@ -54,7 +54,7 @@ $x^2 - 2x = -5$, yani $x^2 - 2x + 1 = -4$ ve $(x - 1)^2 = -4$. Bir karenin değe
 ::: example ex:cs-solve-double
 $4x^2 - 12x + 9 = 0$ denklemini çözün.
 
-1. adım: $x^2 - 3x + \frac{9}{4} = 0$. Burada sol taraf zaten bir karedir: $\left(x - \frac{3}{2}\right)^2 = 0$. Böylece tek bir çözüm vardır: $x = \frac{3}{2}$. Ayrıca $4x^2 - 12x + 9 = (2x - 3)^2$ olduğunu da görebilirdik. Bu, Bölüm 5'teki bir [[perfect-square-trinomial|tam kare üç terimli]]dir.
+1\. adım: $x^2 - 3x + \frac{9}{4} = 0$. Burada sol taraf zaten bir karedir: $\left(x - \frac{3}{2}\right)^2 = 0$. Böylece tek bir çözüm vardır: $x = \frac{3}{2}$. Ayrıca $4x^2 - 12x + 9 = (2x - 3)^2$ olduğunu da görebilirdik. Bu, Bölüm 5'teki bir [[perfect-square-trinomial|tam kare üç terimli]]dir.
 :::
 
 Bu beş örnek bütün olası sonuçları gösterir. Tam sayı olan iki kök, kareköklü iki kök, tek kök ya da hiç kök olabilir. 1. adımdaki kesirler bir sorun değildir, yalnızca daha çok işlem demektir.

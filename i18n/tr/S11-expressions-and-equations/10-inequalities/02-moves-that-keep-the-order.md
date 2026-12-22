@@ -39,11 +39,11 @@ Aynı kurallar $a \le b$ için de geçerlidir: $<$ yerine $\le$, $>$ yerine $\ge
 ::: proof
 $a < b$ cümlesi, $b$ sayısı $a$'nın sağında olduğu için $b - a$ farkının pozitif bir sayı olduğunu söyler. Her kısımda bu ölçütü kullanırız.
 
-1. madde. $(b + c) - (a + c)$ farkı $b - a$ ifadesine eşittir. Bu fark pozitiftir, dolayısıyla $a + c < b + c$. $c$ çıkarmak $-c$ eklemektir, bu yüzden aynı gerekçe geçerlidir.
+1\. madde. $(b + c) - (a + c)$ farkı $b - a$ ifadesine eşittir. Bu fark pozitiftir, dolayısıyla $a + c < b + c$. $c$ çıkarmak $-c$ eklemektir, bu yüzden aynı gerekçe geçerlidir.
 
-2. madde. $bc - ac$ farkı $(b - a)c$ ifadesine eşittir. Bu, iki pozitif sayının çarpımıdır, dolayısıyla pozitiftir. O hâlde $ac < bc$.
+2\. madde. $bc - ac$ farkı $(b - a)c$ ifadesine eşittir. Bu, iki pozitif sayının çarpımıdır, dolayısıyla pozitiftir. O hâlde $ac < bc$.
 
-3. madde. Yine $bc - ac = (b - a)c$. Şimdi $b - a$ pozitif, $c$ negatiftir, bu yüzden çarpım negatiftir. O hâlde $bc < ac$; bu da $ac > bc$ ile aynıdır.
+3\. madde. Yine $bc - ac = (b - a)c$. Şimdi $b - a$ pozitif, $c$ negatiftir, bu yüzden çarpım negatiftir. O hâlde $bc < ac$; bu da $ac > bc$ ile aynıdır.
 
 $c$ ile bölmek, $\frac{1}{c}$ ile çarpmaktır. $\frac{1}{c}$ sayısı $c$ ile aynı işaretlidir, bu yüzden bölme de çarpmayla aynı kuralları izler.
 :::

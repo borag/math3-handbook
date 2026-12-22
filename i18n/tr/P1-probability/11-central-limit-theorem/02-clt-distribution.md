@@ -79,6 +79,6 @@ Dağılımda yakınsama, yoğunluklar ya da tek nokta olasılıkları hakkında 
 
 ::: check chk:clt-distribution
 1. $X_n$, $\{\frac1n, \frac2n, \ldots, \frac nn\}$ kümesinde düzgün olsun. $[0, 1]$ üzerinde düzgün olan $U$ için $X_n \xrightarrow{d} U$ olduğunu gösterin.
-2. 1. maddedeki yakınsama $x$'e göre düzgün müdür? @prop:clt-polya ile ve doğrudan bir sınırla cevaplayın.
+2. 1\. maddedeki yakınsama $x$'e göre düzgün müdür? @prop:clt-polya ile ve doğrudan bir sınırla cevaplayın.
 3. $Z$ standart normal olmak üzere $Z_n \xrightarrow{d} Z$ ise $3 - 2Z_n$'nin dağılımdaki limiti nedir?
 :::

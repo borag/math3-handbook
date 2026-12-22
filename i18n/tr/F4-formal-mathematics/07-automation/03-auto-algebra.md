@@ -74,7 +74,7 @@ Yani `ring`, değişmeli halkaların denklemleri için bir karar yöntemidir (@d
 9. $e = -e_1$ ya da $e = e_1 - e_2$ ise gereken yerlerde katsayıların işaretini değiştirin ve toplayın
 :::
 
-6. satır, değişme özelliğinin kullanıldığı tek yerdir: bir çarpımın değişkenleri sıralanır. Go ile:
+6\. satır, değişme özelliğinin kullanıldığı tek yerdir: bir çarpımın değişkenleri sıralanır. Go ile:
 
 ```go file=examples/F4/ringnf/ringnf.go region=mul
 // Mul returns p * q. The product of two monomials joins their lists of

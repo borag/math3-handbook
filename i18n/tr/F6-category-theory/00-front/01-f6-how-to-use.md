@@ -27,7 +27,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 - Freyd'in genel eşlenik funktör teoremini ispatlamak ve onunla serbest grupları ve Stone-Čech kompaktlaştırmasını bir inşa yapmadan elde etmek;
 - liste, kuvvet kümesi ve ultrafiltre monadlarının cebirlerini hesaplamak ve bir funktörün monadik olup olmadığına Beck teoremiyle karar vermek;
 - bir Abel kategorisinde diyagram takibi yapmak: beş lemmasını ve yılan lemmasını ispatlamak ve funktörlerin soldan ve sağdan tamlığını test etmek;
-- Set üzerindeki, vektör uzayları üzerindeki ve bir kategorinin endofunktörleri üzerindeki monoidal yapıları vermek ve bir kategorinin kartezyen kapalı olup olmadığına karar vermek;
+- Set üzerindeki, vektör uzayları üzerindeki ve bir kategorinin endofunktörleri üzerindeki monoidal yapıları vermek ve bir kategorinin Kartezyen kapalı olup olmadığına karar vermek;
 - bir Kan genişlemesini noktasal formülle hesaplamak ve bir ön demeti temsil edilebilir ön demetlerin bir kolimiti olarak yazmak;
 - demet koşulunu kontrol etmek, sapları hesaplamak, bir ön demeti demetleştirmek ve demetlerle étalé uzayları arasında geçiş yapmak;
 - kategori teorisinin temel tanımlarını Mathlib'de okumak ve yazmak.
@@ -80,7 +80,7 @@ $F \dashv G$, $F$'nin $G$'nin sol eşleniği olduğunu söyler; $\eta$ ve $\vare
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ile 4 arası, dili verir. Gruplardan, halkalardan, uzaylardan ve sıralamalardan yapılan kategorilerle, monomorfizmalarla, epimorfizmalarla ve düaliteyle başlar. Sonra funktörlere, doğal dönüşümlere, kategorilerin denkliklerine ve Yoneda lemmasına geçer. Kesim II, Bölüm 5 ile 7 arası, teorinin çekirdeğidir: limitler ve kolimitler, eşleniklikler ve sağ eşleniklerin limitleri koruduğunu söyleyen teorem. Kitabın ana teoremi olan, Bölüm 7'deki Freyd'in genel eşlenik funktör teoremiyle biter. Kesim III, Bölüm 8 ile 10 arası, bir kategori üzerinde üç tür yapı verir. Bunlar Beck teoremiyle birlikte monadlar ve cebirleri; beş lemması ve yılan lemmasıyla birlikte toplamsal ve Abel kategorileri; monoidal ve kartezyen kapalı kategorilerdir. Kesim IV, Bölüm 11 ve 12, Kan genişlemelerini ve yoğunluk teoremini, bir topolojik uzay üzerindeki ön demetleri ve demetleri verir. Kesim V, Bölüm 13, kitabın tanımlarını Mathlib'de okur.
+Kesim I, Bölüm 1 ile 4 arası, dili verir. Gruplardan, halkalardan, uzaylardan ve sıralamalardan yapılan kategorilerle, monomorfizmalarla, epimorfizmalarla ve düaliteyle başlar. Sonra funktörlere, doğal dönüşümlere, kategorilerin denkliklerine ve Yoneda lemmasına geçer. Kesim II, Bölüm 5 ile 7 arası, teorinin çekirdeğidir: limitler ve kolimitler, eşleniklikler ve sağ eşleniklerin limitleri koruduğunu söyleyen teorem. Kitabın ana teoremi olan, Bölüm 7'deki Freyd'in genel eşlenik funktör teoremiyle biter. Kesim III, Bölüm 8 ile 10 arası, bir kategori üzerinde üç tür yapı verir. Bunlar Beck teoremiyle birlikte monadlar ve cebirleri; beş lemması ve yılan lemmasıyla birlikte toplamsal ve Abel kategorileri; monoidal ve Kartezyen kapalı kategorilerdir. Kesim IV, Bölüm 11 ve 12, Kan genişlemelerini ve yoğunluk teoremini, bir topolojik uzay üzerindeki ön demetleri ve demetleri verir. Kesim V, Bölüm 13, kitabın tanımlarını Mathlib'de okur.
 
 ## Okuma yolları
 

@@ -73,7 +73,7 @@ reviewed_by: ""
 ::: solution exr:injf-prufer-index
 1. $H$'nin indeksi $n$ olsun. O zaman her $x$ için $nx \in H$, yani $n\mathbb{Z}(p^\infty) \subseteq H$. Ama grup bölünebilir olduğundan $n\mathbb{Z}(p^\infty) = \mathbb{Z}(p^\infty)$.
 2. $x \mapsto p^k x$ dönüşümü, grup bölünebilir olduğundan örtendir. Çekirdeği, mertebesi $p^k$'yı bölen $x$'lerin kümesidir, yani $H_k$.
-3. 1. maddenin ispatı her bölünebilir grup için, dolayısıyla $\mathbb{Q}$ için de geçerlidir. $\mathbb{Z}$ alt grubunun indeksi sonsuzdur, çünkü $\mathbb{Q}/\mathbb{Z}$ sonsuzdur.
+3. 1\. maddenin ispatı her bölünebilir grup için, dolayısıyla $\mathbb{Q}$ için de geçerlidir. $\mathbb{Z}$ alt grubunun indeksi sonsuzdur, çünkü $\mathbb{Q}/\mathbb{Z}$ sonsuzdur.
 :::
 
 ::: solution exr:injf-z6
@@ -91,7 +91,7 @@ reviewed_by: ""
 ::: solution exr:injf-z6-ring
 1. İdealler $0$, $2R = \{0, 2, 4\}$, $3R = \{0, 3\}$ ve $R$'dir. $1 = 4 + 3$ olduğundan $R = 2R \oplus 3R$ ve $R = 0 \oplus R$.
 2. $M$ bir $R$-modül, $I$, $R = I \oplus J$ olan bir ideal ve $f: I \to M$ doğrusal olsun. $g(i + j) = f(i)$ tanımlayın. O zaman $g$ doğrusaldır ve $f$'yi genişletir. Yani @thm:injf-baer koşulu $M$ için sağlanır.
-3. 2. madde gereğince evet. Hayır, çünkü $\mathbb{Z}/2$ bölünebilir değildir.
+3. 2\. madde gereğince evet. Hayır, çünkü $\mathbb{Z}/2$ bölünebilir değildir.
 :::
 
 ::: solution exr:injf-local-groups

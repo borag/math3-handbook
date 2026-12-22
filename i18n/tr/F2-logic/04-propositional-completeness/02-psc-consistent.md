@@ -38,7 +38,7 @@ Her $\Gamma$ formül kümesi ve her $\varphi$ formülü için:
 ::: lean prop:psc-consistent-iff
 :::
 
-2. madde, tamlık ispatında RAA kuralının devreye girdiği tek yerdir. Bu kural çelişkiyle ispatın biçimsel hâlidir: $\varphi$'yi türetmek için $\neg \varphi$'nin $\bot$'a götürdüğünü gösterin. RAA olmadan 2. madde çöker ve $0$ ile $1$ değerleri için tamlık da çöker. @prop:psc-peirce-not-intuitionistic gereğince $p \vee \neg p$ totolojisinin sezgici bir türetimi yoktur.
+2\. madde, tamlık ispatında RAA kuralının devreye girdiği tek yerdir. Bu kural çelişkiyle ispatın biçimsel hâlidir: $\varphi$'yi türetmek için $\neg \varphi$'nin $\bot$'a götürdüğünü gösterin. RAA olmadan 2. madde çöker ve $0$ ile $1$ değerleri için tamlık da çöker. @prop:psc-peirce-not-intuitionistic gereğince $p \vee \neg p$ totolojisinin sezgici bir türetimi yoktur.
 
 ## Sağlanabilir ve tutarlı
 

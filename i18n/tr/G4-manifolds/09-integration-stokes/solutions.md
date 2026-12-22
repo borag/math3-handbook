@@ -78,7 +78,7 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 ::: solution exr:stk-sphere-radius
 1. $p \in S_r$ noktasında dış birim normal $p / r$'dir ve $\Phi_p(v, w) = \det(p, v, w) = r \det(p/r, v, w)$ olur, bu da alan formunun $r$ katıdır.
 2. $d\Phi = 3 \, dx \wedge dy \wedge dz$ olduğundan @prop:stk-gauss gereğince alan $\frac{1}{r} \cdot 3 \cdot \frac{4}{3}\pi r^3 = 4\pi r^2$ olur. Küresel haritada alan formu $r^2 \sin\varphi \, d\varphi \wedge d\theta$'dır ve integrali aynıdır.
-3. 2. madde gereğince integral $r \cdot 4\pi r^2 / r^3 = 4\pi$ olur. $\mathbb{R}^3 \setminus \{0\}$ üzerindeki $\eta = \Phi / |x|^3$ formu $S_r$ üzerine $\Phi / r^3$ olarak kısıtlanır. $f = |x|^{-3}$ ile $d(f\Phi) = (x \cdot \nabla f + 3f) \, dx \wedge dy \wedge dz = 0$ olur, çünkü $f$ $-3$ dereceli homojendir. Kabuğun sınırı, dış yönlendirmeli $S_{r_2}$ ile iç yönlendirmeli $S_{r_1}$'dir. Dolayısıyla @thm:stk-stokes gereğince $0 = \int_{S_{r_2}} \eta - \int_{S_{r_1}} \eta$ olur.
+3. 2\. madde gereğince integral $r \cdot 4\pi r^2 / r^3 = 4\pi$ olur. $\mathbb{R}^3 \setminus \{0\}$ üzerindeki $\eta = \Phi / |x|^3$ formu $S_r$ üzerine $\Phi / r^3$ olarak kısıtlanır. $f = |x|^{-3}$ ile $d(f\Phi) = (x \cdot \nabla f + 3f) \, dx \wedge dy \wedge dz = 0$ olur, çünkü $f$ $-3$ dereceli homojendir. Kabuğun sınırı, dış yönlendirmeli $S_{r_2}$ ile iç yönlendirmeli $S_{r_1}$'dir. Dolayısıyla @thm:stk-stokes gereğince $0 = \int_{S_{r_2}} \eta - \int_{S_{r_1}} \eta$ olur.
 :::
 
 ::: solution exr:stk-torus-angles
@@ -127,7 +127,7 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 :::
 
 ::: solution exr:stk-katz1979
-1. 8. soru, bir $\mathbf{F} = (X, Y, Z)$ alanı, $\mathbf{N}$ normaline sahip sınırlı bir $S$ yüzeyi ve onun kenarı için $\iint_S (\operatorname{curl} \mathbf{F}) \cdot \mathbf{N} \, dA = \int_{\partial S} \mathbf{F} \cdot \mathbf{T} \, ds$ olduğunu göstermeyi ister. @prop:stk-classical-stokes dilinde bu, $\int_S d\omega_{\mathbf{F}} = \int_{\partial S} \omega_{\mathbf{F}}$'dir.
+1. 8\. soru, bir $\mathbf{F} = (X, Y, Z)$ alanı, $\mathbf{N}$ normaline sahip sınırlı bir $S$ yüzeyi ve onun kenarı için $\iint_S (\operatorname{curl} \mathbf{F}) \cdot \mathbf{N} \, dA = \int_{\partial S} \mathbf{F} \cdot \mathbf{T} \, ds$ olduğunu göstermeyi ister. @prop:stk-classical-stokes dilinde bu, $\int_S d\omega_{\mathbf{F}} = \int_{\partial S} \omega_{\mathbf{F}}$'dir.
 2. Klasik ifadeler, yüzeyin iki yüzlü ve kompakt olduğunu, yüzeyin ve kenarının pürüzsüz olduğunu ve kenarın yönünün normalle nasıl eşleştiğini açıkça söylemez. @thm:stk-stokes teoremi, sınırı olan yönlendirilmiş bir manifold ve kompakt destekli bir form ister ve @def:stk-boundary-orientation yönü belirler: dışa doğru vektör önce gelir.
 3. $\mathbf{F} = (P, Q, R)$ için Ostrogradsky formülü $\iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} (P \cos\lambda + Q \cos\mu + R \cos\nu) \, dA$'dır; burada $\cos\lambda$, $\cos\mu$ ve $\cos\nu$, $\mathbf{N}$'nin bileşenleridir. @lem:stk-dictionary gereğince sağ taraf $\int_{\partial D} \Phi_{\mathbf{F}}$, sol taraf $\int_D d\Phi_{\mathbf{F}}$'dir.
 :::

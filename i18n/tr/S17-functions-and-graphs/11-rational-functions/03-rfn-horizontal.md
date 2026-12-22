@@ -68,7 +68,7 @@ $y = c$ doğrusu sağ uçta yatay asimptot olsaydı, $\varepsilon = 1$ alabilir 
 
 ## Asimptotun üstünde mi, altında mı
 
-2. maddede fark $f(x) - \frac ab = \frac{r(x)}{q(x)}$ olur. Farkın işareti, grafiğin asimptotun hangi yanında kaldığını; farkın kökleri ise grafiğin asimptotla nerede kesiştiğini söyler.
+2\. maddede fark $f(x) - \frac ab = \frac{r(x)}{q(x)}$ olur. Farkın işareti, grafiğin asimptotun hangi yanında kaldığını; farkın kökleri ise grafiğin asimptotla nerede kesiştiğini söyler.
 
 ::: proposition prop:rfn-side (Asimptotun hangi yanında)
 $f = \frac pq$ ve dereceler eşit olsun, ayrıca $c = \frac ab$ ve $\frac rq$ basit olmak üzere $f(x) = c + \frac{r(x)}{q(x)}$ olsun. O zaman $f$ fonksiyonunun grafiği $y = c$ doğrusuyla tam olarak tanım kümesindeki $r(x) = 0$ olan $x$ sayılarında kesişir. Grafik, $\frac{r(x)}{q(x)} > 0$ olan yerde doğrunun üstünde, $\frac{r(x)}{q(x)} < 0$ olan yerde altındadır. $r \ne 0$ ise büyük $|x|$ için bu işaret, $r$ ve $q$ polinomlarının baş terimlerinin bölümünün işaretidir.

@@ -96,7 +96,7 @@ $Y$, $\varphi$ bir formül ve $x \in X$ olmak üzere $(\varphi, x)$ ikililerinin
 ::: solution exr:plf-depth
 1. $\varphi$ üzerinde tümevarımla. Atomik $\varphi$ için $\ell = 1 = 2^{2} - 3$. $\neg \psi$ için $d(\psi) = d - 1$ olur, bu yüzden $\ell = 1 + \ell(\psi) \leq 1 + 2^{d+1} - 3 \leq 2^{d+2} - 3$. $(\psi \circ \chi)$ için iki parçanın da derinliği en çok $d - 1$'dir ve sınır derinlikle birlikte büyür, bu yüzden $\ell \leq 3 + 2(2^{d+1} - 3) = 2^{d+2} - 3$.
 2. Atomik $\varphi$ için $0 \leq 0$. $\neg \psi$ için $d = d(\psi) + 1 \leq \ell(\psi) = \ell - 1$. $(\psi \circ \chi)$ için $d = \max(d(\psi), d(\chi)) + 1 \leq \max(\ell(\psi), \ell(\chi)) \leq \ell - 1$, çünkü $\ell = \ell(\psi) + \ell(\chi) + 3$.
-3. 1. maddede eşitlik: $\varphi_0 = p$ ve $\varphi_{d+1} = (\varphi_d \wedge \varphi_d)$; aynı hesapla uzunluğu $2^{d+2} - 3$ olur. 2. maddede eşitlik: önünde $d$ tane $\neg$ sembolü bulunan $p$.
+3. 1\. maddede eşitlik: $\varphi_0 = p$ ve $\varphi_{d+1} = (\varphi_d \wedge \varphi_d)$; aynı hesapla uzunluğu $2^{d+2} - 3$ olur. 2. maddede eşitlik: önünde $d$ tane $\neg$ sembolü bulunan $p$.
 :::
 
 ::: solution exr:plf-equivalences

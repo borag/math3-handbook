@@ -76,5 +76,5 @@ $(2x - 3)^4$ içinde $k = 1$ olan terim $4(2x)^3(-3)$'tür ve $(2x)^3 = 8x^3$'t�
 1. $(x + 1)^6$ ifadesini Pascal üçgeninin 6. satırıyla açın.
 2. $(x - 2)^3$ ve $(3 + y)^4$ ifadelerini açın.
 3. Tümevarım ispatında $(a + b)^3$ içindeki hangi iki terim toplanarak $(a + b)^4$ içindeki $6a^2 b^2$ terimini verir?
-4. 2. sorunun cevabını $x = 1$ ve $y = 1$ ile deneyin.
+4. 2\. sorunun cevabını $x = 1$ ve $y = 1$ ile deneyin.
 :::

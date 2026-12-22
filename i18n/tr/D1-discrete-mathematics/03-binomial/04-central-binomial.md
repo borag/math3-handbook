@@ -74,6 +74,6 @@ Birkaç farklı asal bir sayıyı bölüyorsa çarpımları da onu böler (F1 B�
 
 ::: check chk:bin-central
 1. @prop:central-binomial-bounds önermesini $n = 4$ için kontrol edin.
-2. 9. satırın hangi elemanları en büyüktür? @prop:bin-unimodal ile bulun.
+2. 9\. satırın hangi elemanları en büyüktür? @prop:bin-unimodal ile bulun.
 3. $\binom{8}{4}$ sayısını @eq:bin-central-product ile hesaplayın.
 :::

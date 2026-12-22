@@ -17,12 +17,12 @@ reviewed_by: ""
 ::: answer chk:luc-lu
 1. Çarpanlar $4/2 = 2$ ve $8/2 = 4$'tür. Etkin blok $\begin{pmatrix} 3 & 3 \\ 7 & 9 \end{pmatrix} - \begin{pmatrix} 2 \\ 4 \end{pmatrix} (1, 1) = \begin{pmatrix} 1 & 1 \\ 3 & 5 \end{pmatrix}$ olur.
 2. Her eleman için bir çarpma ve bir çıkarma yapar, yani $2n^{2}$ flop harcar. $A$, $x$ ve $y$'yi okur, $A$'yı yazar. Bu $2n^{2} + 2n$ sayı eder. 2. düzeydir ve oranı 1'in altındadır.
-3. 3. düzeydir. $T$'yi okur, bu yaklaşık $n^{2}/2$ sayıdır. $B$'yi okur ve $X$'i yazar. Böylece yaklaşık $\frac{5}{2} n^{2}$ sayı taşır ve oran yaklaşık $2n/5$ olur.
+3. 3\. düzeydir. $T$'yi okur, bu yaklaşık $n^{2}/2$ sayıdır. $B$'yi okur ve $X$'i yazar. Böylece yaklaşık $\frac{5}{2} n^{2}$ sayı taşır ve oran yaklaşık $2n/5$ olur.
 :::
 
 ::: answer chk:luc-pivoting
 1. Kısmi pivotlama satırları değiştirir ve $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ elde eder. Çarpan $\frac12$, $u_{22} = \frac32$'dir. Bütün aşamaların en büyük elemanı $A$'daki gibi 2'dir, yani $\rho_2 = 1$. Tam pivotlama pivot olarak büyüklüğü 2 olan ilk elemanı, yani $(1, 2)$ elemanını alır ve sütunları değiştirir. Aynı matrisi ve $\rho_2 = 1$'i elde eder.
-2. 1. sütunun taranması $(2, 1)$ konumunda 2 elemanını verir. 2. satırın taranması daha büyük bir eleman bulmaz, bu yüzden arama 2 taramadan sonra pivot 2 ile durur. Bu, matrisin en büyük elemanı olan 3 değildir.
+2. 1\. sütunun taranması $(2, 1)$ konumunda 2 elemanını verir. 2. satırın taranması daha büyük bir eleman bulmaz, bu yüzden arama 2 taramadan sonra pivot 2 ile durur. Bu, matrisin en büyük elemanı olan 3 değildir.
 3. $f(3) = \sqrt{3} \, (2 \cdot 3^{1/2})^{1/2} \approx 3.22$.
 :::
 
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:luc-symmetric
-1. 1. sütunda $r = 2$ ile $\lambda = 1$'dir ve $\lvert a_{11} \rvert = 0$'dır, bu yüzden 1. ve 2. durum tutmaz. 2. sütunda $\sigma = 1$'dir ve $\lvert a_{22} \rvert = 0 < \alpha$, bu yüzden 3. durum tutmaz. 4. durum $J$'nin kendisini 2. mertebeden bir pivot olarak alır: $L = I$ ve $D = J$.
+1. 1\. sütunda $r = 2$ ile $\lambda = 1$'dir ve $\lvert a_{11} \rvert = 0$'dır, bu yüzden 1. ve 2. durum tutmaz. 2. sütunda $\sigma = 1$'dir ve $\lvert a_{22} \rvert = 0 < \alpha$, bu yüzden 3. durum tutmaz. 4. durum $J$'nin kendisini 2. mertebeden bir pivot olarak alır: $L = I$ ve $D = J$.
 2. $\alpha = (1 + 4.1231)/8 \approx 0.6404$ ve $1 + 1/\alpha \approx 2.56$.
 3. $A^{\mathsf T} = A$ ise $(P A P^{\mathsf T})^{\mathsf T} = P A^{\mathsf T} P^{\mathsf T} = P A P^{\mathsf T}$.
 :::
@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:luc-two-by-two
 1. $l_{21} = 6/4 = \frac32$ ve $u_{22} = 3 - \frac32 \cdot 3 = -\frac32$, yani $L = \begin{pmatrix} 1 & 0 \\ \frac32 & 1 \end{pmatrix}$ ve $U = \begin{pmatrix} 4 & 3 \\ 0 & -\frac32 \end{pmatrix}$.
-2. 1. sütunun büyük elemanı 6'dır, bu yüzden $P = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ ve $P A = \begin{pmatrix} 6 & 3 \\ 4 & 3 \end{pmatrix}$. Sonra $l_{21} = \frac23$ ve $u_{22} = 3 - \frac23 \cdot 3 = 1$, yani $L = \begin{pmatrix} 1 & 0 \\ \frac23 & 1 \end{pmatrix}$ ve $U = \begin{pmatrix} 6 & 3 \\ 0 & 1 \end{pmatrix}$.
+2. 1\. sütunun büyük elemanı 6'dır, bu yüzden $P = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ ve $P A = \begin{pmatrix} 6 & 3 \\ 4 & 3 \end{pmatrix}$. Sonra $l_{21} = \frac23$ ve $u_{22} = 3 - \frac23 \cdot 3 = 1$, yani $L = \begin{pmatrix} 1 & 0 \\ \frac23 & 1 \end{pmatrix}$ ve $U = \begin{pmatrix} 6 & 3 \\ 0 & 1 \end{pmatrix}$.
 3. $P b = (9, 7)$. İleri yerine koyma $y = (9, 7 - 6) = (9, 1)$ verir, geriye doğru yerine koyma $x_2 = 1$ ve $x_1 = (9 - 3)/6 = 1$ verir. Kontrol: $4 + 3 = 7$ ve $6 + 3 = 9$.
 :::
 
@@ -90,8 +90,8 @@ reviewed_by: ""
 
 ::: solution exr:luc-wilkinson-four
 1. @thm:luc-wilkinson-matrix gereğince $U$'nun son sütunu $(1, 2, 4, 8)$'dir ve öteki bütün elemanların büyüklüğü en çok 1'dir. Yani $\rho_4 = 8/1 = 8$.
-2. 1. sütunun her elemanının büyüklüğü 1'dir, bu yüzden arama $a_{11}$'i alır. 1. satırın taranması $a_{14} = 1$ bulur, bu daha büyük değildir, bu yüzden ilk pivot $a_{11}$'dir. 1. adımdan sonra etkin blok, 2. ile 4. sütunlarda $\begin{pmatrix} 1 & 0 & 2 \\ -1 & 1 & 2 \\ -1 & -1 & 2 \end{pmatrix}$ olur. 2. sütunun taranması 2. satırdaki 1 elemanını alır. 2. satırın taranması 4. sütunda 2'yi bulur ve 4. sütunun taranması daha büyük bir eleman bulmaz. Yani ikinci pivot $W_4$'ün $(2, 4)$ konumunda 2'dir. Kalan adımların pivotları $-2$ ve $-2$'dir ve hiçbir aşamanın hiçbir elemanının büyüklüğü 2'yi aşmaz. Yani $\rho_4 = 2$.
-3. 1. adımda bütün elemanların büyüklüğü 1'dir ve ilki $a_{11}$'dir. 2. adımda en büyük elemanların büyüklüğü 2'dir, hepsi 4. sütundadır ve ilki 2. satırdadır. Buradan sonra tam pivotlama kale pivotlamayla aynı seçimleri yapar ve $\rho_4 = 2$ olur. Yani kısmi pivotlama 8, kale ve tam pivotlama 2 verir.
+2. 1\. sütunun her elemanının büyüklüğü 1'dir, bu yüzden arama $a_{11}$'i alır. 1. satırın taranması $a_{14} = 1$ bulur, bu daha büyük değildir, bu yüzden ilk pivot $a_{11}$'dir. 1. adımdan sonra etkin blok, 2. ile 4. sütunlarda $\begin{pmatrix} 1 & 0 & 2 \\ -1 & 1 & 2 \\ -1 & -1 & 2 \end{pmatrix}$ olur. 2. sütunun taranması 2. satırdaki 1 elemanını alır. 2. satırın taranması 4. sütunda 2'yi bulur ve 4. sütunun taranması daha büyük bir eleman bulmaz. Yani ikinci pivot $W_4$'ün $(2, 4)$ konumunda 2'dir. Kalan adımların pivotları $-2$ ve $-2$'dir ve hiçbir aşamanın hiçbir elemanının büyüklüğü 2'yi aşmaz. Yani $\rho_4 = 2$.
+3. 1\. adımda bütün elemanların büyüklüğü 1'dir ve ilki $a_{11}$'dir. 2. adımda en büyük elemanların büyüklüğü 2'dir, hepsi 4. sütundadır ve ilki 2. satırdadır. Buradan sonra tam pivotlama kale pivotlamayla aynı seçimleri yapar ve $\rho_4 = 2$ olur. Yani kısmi pivotlama 8, kale ve tam pivotlama 2 verir.
 :::
 
 ::: solution exr:luc-alpha

@@ -13,7 +13,7 @@ Bu test, kitabın N2 Çok Değişkenli Analiz, N3 Gerçek Analiz, A1 Doğrusal C
 ## Analiz
 
 1. $f(x, y) = x^3 + y^3 - 3xy$ fonksiyonunun gradyanını ve Hesse matrisini bulun.
-2. 1. sorudaki $f$ fonksiyonunun kritik noktalarını bulun ve her biri için Hesse matrisiyle yerel minimum mu, yerel maksimum mu, yoksa eyer noktası mı olduğuna karar verin.
+2. 1\. sorudaki $f$ fonksiyonunun kritik noktalarını bulun ve her biri için Hesse matrisiyle yerel minimum mu, yerel maksimum mu, yoksa eyer noktası mı olduğuna karar verin.
 3. $x^2 + y^2 \le 1$ dairesinin $x + y \ge 1$ doğrusuyla kesilen parçası, dairenin doğru üzerindeki ya da doğrunun üstündeki noktalarının oluşturduğu $D$ kümesidir. $f(x, y) = 2x + y$ fonksiyonunun $D$ üzerindeki en büyük ve en küçük değerini ve bu değerlerin alındığı noktaları bulun. Çember yayı üzerinde bir Lagrange çarpanı kullanın.
 4. $x^2 + y^2 \le 1$ kapalı dairesi üzerindeki her sürekli fonksiyonun orada bir minimumu olduğunu açıklayın. $x^2 + y^2 < 1$ açık dairesi üzerinde minimumu olmayan bir sürekli fonksiyon ve $\mathbb{R}^2$ üzerinde alttan sınırlı olup minimumu olmayan bir sürekli fonksiyon verin.
 5. $g(t) = t \log t$ fonksiyonunun $(0, \infty)$ üzerinde dışbükey olduğunu gösterin ve minimumunu bulun. $h(t) = \log(1 + e^t)$ fonksiyonunun $\mathbb{R}$ üzerinde dışbükey olduğunu gösterin.

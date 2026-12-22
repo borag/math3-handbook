@@ -104,8 +104,8 @@ $$ \operatorname{vol}(P_t) = V + At + \frac{t^2}{2}\sum_e \ell_e(\pi - \beta_e) 
 Gauss, 1827 tarihli Disquisitiones'inin [@gauss1827] 6. maddesinde, bir bölgenin integral eğriliğini küre üzerindeki karşılık gelen şeklin alanı olarak tanımlar. Bir noktadaki eğrilik ölçüsü, karşılık gelen küçük elemanların alanlarının oranıdır. Küre üzerindeki şeklin konumu benzerse pozitif, ters ise negatiftir. 7. maddede, $z = z(x, y)$ yüzeyi için $k = (TV - U^2)/(1 + t^2 + u^2)^2$ bulur; burada $t = \partial z/\partial x$, $u = \partial z/\partial y$, $T$, $U$, $V$ ise $z$'nin ikinci türevleridir. 8. maddede eksenleri, $\Omega$ ikinciden yüksek dereceli olmak üzere $z = \frac12 Tx^2 + \frac12 Vy^2 + \Omega$ olacak biçimde döndürür.
 
 1. Gauss'un 7. maddedeki $k$ değerinin @prop:gcv-graph içindeki $K$ olduğunu gösterin.
-2. 6. maddedeki işaret kuralının, @lem:gcv-normal-cross sonrasındaki işaret kuralı olduğunu gösterin. İşaret, normalin yüzeyin hangi tarafından çizildiğine neden bağlı değildir?
-3. 8. maddedeki eksenlerde, $1/T$ ve $1/V$ değerlerinin $xz$ ve $yz$ düzlemlerindeki normal kesitlerin yarıçapları olduğunu gösterin. $k = TV$ değerinin asli eğriliklerin çarpımı olduğunu gösterin.
+2. 6\. maddedeki işaret kuralının, @lem:gcv-normal-cross sonrasındaki işaret kuralı olduğunu gösterin. İşaret, normalin yüzeyin hangi tarafından çizildiğine neden bağlı değildir?
+3. 8\. maddedeki eksenlerde, $1/T$ ve $1/V$ değerlerinin $xz$ ve $yz$ düzlemlerindeki normal kesitlerin yarıçapları olduğunu gösterin. $k = TV$ değerinin asli eğriliklerin çarpımı olduğunu gösterin.
 :::
 
 ::: exercise exr:gcv-steiner1840 {level=4 source=steiner1840}

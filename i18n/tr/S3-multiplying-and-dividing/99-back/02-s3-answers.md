@@ -28,12 +28,12 @@ Her satır, @sec:s3-milestone-check kısmındaki bir sorunun cevabını verir. S
 
 ## Bazı cevaplar üzerine notlar
 
-4. soru. İki dizilimde de aynı noktalar vardır, bu yüzden yer değiştirme kuralına göre $9 \times 3 = 3 \times 9 = 27$. Yeniden saymanız gerekmez.
+4\. soru. İki dizilimde de aynı noktalar vardır, bu yüzden yer değiştirme kuralına göre $9 \times 3 = 3 \times 9 = 27$. Yeniden saymanız gerekmez.
 
-5. soru. $7 \times 8$ için 7'yi üç kez 2 ile çarpın: 14, 28, 56. $9 \times 6$ için $10 \times 6$ işleminden bir 6 çıkarın: $60 - 6 = 54$ (@sec:table-of-nine).
+5\. soru. $7 \times 8$ için 7'yi üç kez 2 ile çarpın: 14, 28, 56. $9 \times 6$ için $10 \times 6$ işleminden bir 6 çıkarın: $60 - 6 = 54$ (@sec:table-of-nine).
 
-9. soru. Yedi masa 28 çocuğu alır ve 2 çocuğun hâlâ oturacak yere ihtiyacı vardır. Bu yüzden sınıfın bir masaya daha ihtiyacı var: 8 masa.
+9\. soru. Yedi masa 28 çocuğu alır ve 2 çocuğun hâlâ oturacak yere ihtiyacı vardır. Bu yüzden sınıfın bir masaya daha ihtiyacı var: 8 masa.
 
-11. soru. $6 \times 37$ için: $6 \times 30 = 180$ ve $6 \times 7 = 42$, yani $180 + 42 = 222$.
+11\. soru. $6 \times 37$ için: $6 \times 30 = 180$ ve $6 \times 7 = 42$, yani $180 + 42 = 222$.
 
-12. soru. Şekli iki dikdörtgene ayırın: 5'er kareli 2 satır ve 2'şer kareli 2 satır. Bu $10 + 4 = 14$ kare eder.
+12\. soru. Şekli iki dikdörtgene ayırın: 5'er kareli 2 satır ve 2'şer kareli 2 satır. Bu $10 + 4 = 14$ kare eder.

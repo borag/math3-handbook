@@ -165,7 +165,7 @@ $(1, 0, 1)$'i $(0 + 0 + 1, 1 + 0 - 1, 1) = (1, 0, 1)$'e gönderir, yani $(1, 0)$
 
 ::: hint exr:trace-ab
 1. $\operatorname{tr}(AB) = \sum_{i=1}^m \sum_{j=1}^n a_{ij}b_{ji}$ ve $\operatorname{tr}(BA) = \sum_{j=1}^n \sum_{i=1}^m b_{ji}a_{ij}$. İki çift toplamın terimleri aynıdır.
-2. 1. kısma göre $\operatorname{tr}(AB - BA) = 0$, ama $\operatorname{tr} I = n$.
+2. 1\. kısma göre $\operatorname{tr}(AB - BA) = 0$, ama $\operatorname{tr} I = n$.
 3. $A = \begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix}$, $B = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ ve $C = \begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix}$ deneyin. O zaman $ABC = A$ olur ve izi 1'dir; $AC = 0$ olduğundan $ACB = 0$'dır. $ABC$'den $BCA$'ya dairesel bir değişiklik izi asla değiştirmez: bu, $A$ ve $BC$ çarpanlarına uygulanan 1. kısımdır.
 :::
 

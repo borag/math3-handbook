@@ -80,7 +80,7 @@ Her $A$ tipi, her $f : A \to A$ ve $a : A$ kapalı terimi ve her $m, n \ge 0$ i�
 ::: proof
 1. Bir $\beta\forall$ adımı ve iki $\beta$ adımı.
 2. $\mathrm{succ}\,\overline{n}$, $\Lambda X.\lambda f.\lambda x.f\,(\overline{n}\,[X]\,f\,x)$ terimine indirgenir ve bağlayıcıların altında 1. madde $\overline{n + 1}$ verir. 1. madde gereğince $\mathrm{add}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta \mathrm{succ}^m\,\overline{n}$ olur. Bu da, ilk iddia $m$ kez kullanılarak $\overline{m + n}$'ye indirgenir. Aynı şekilde $\mathrm{mul}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta (\mathrm{add}\,\overline{n})^m\,\overline{0}$ olur. Bu da $m$ üzerinde tümevarımla $\overline{m n}$'ye indirgenir.
-3. 1. madde gereğince $\mathrm{iszero}\,\overline{n} \twoheadrightarrow_\beta (\lambda b{:}\mathrm{Bool}.\mathrm{false})^n\,\mathrm{true}$ olur. Bu, $n = 0$ için $\mathrm{true}$'dur, aksi hâlde $\mathrm{false}$'a indirgenir.
+3. 1\. madde gereğince $\mathrm{iszero}\,\overline{n} \twoheadrightarrow_\beta (\lambda b{:}\mathrm{Bool}.\mathrm{false})^n\,\mathrm{true}$ olur. Bu, $n = 0$ için $\mathrm{true}$'dur, aksi hâlde $\mathrm{false}$'a indirgenir.
 :::
 
 Bölüm 2'deki sayı terimleri, sabit tek bir $A$ için $N_A = (A \to A) \to A \to A$ tipindedir ve @prop:stlc-no-predecessor bunlar üzerinde öncelin tanımlanamadığını göstermişti. F sisteminde tek bir sayı terimi her tipte kullanılır ve $\mathrm{Nat}$ üzerindeki bir fonksiyon, $\mathrm{Nat}$'ın kendisinden kurulan bir tipte yineleme yapabilir. Öncel, ikililer üzerinde yineleme yapar: $(0, 0)$'dan başlayıp $(a, b) \mapsto (b, b + 1)$ adımını $n$ kez uygulamak, $n \ge 1$ için $(n - 1, n)$ verir ve cevap birinci bileşendir.

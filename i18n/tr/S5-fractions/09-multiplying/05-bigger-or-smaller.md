@@ -57,7 +57,7 @@ Oyun için bazı kartlar: beyaz sayı kartları ve boyalı kesir kartları.
 :::
 
 1. İki desteyi yüzü aşağı koyun.
-2. 1. oyuncu bir sayı kartı çevirir. 2. oyuncu bir kesir kartı çevirir.
+2. 1\. oyuncu bir sayı kartı çevirir. 2. oyuncu bir kesir kartı çevirir.
 3. İki oyuncu aynı anda “daha büyük”, “daha küçük” ya da “aynı” der. Bu, iki kartın çarpımını sayı kartındaki sayıyla karşılaştırır.
 4. Çarpımı birlikte hesaplayın. Doğru sözcüğü söyleyen oyuncu 1 puan alır.
 5. Çarpımı önce doğru hesaplayan oyuncu 1 puan daha alır.

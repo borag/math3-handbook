@@ -29,7 +29,7 @@ $ABC$, $A$, $B$ ve $C$ köşelerindeki açıları $\alpha$, $\beta$ ve $\gamma$ 
 | 4. $\angle DCA + \angle ACB + \angle BCE = 180^\circ$ | $D$, $C$, $E$ bir doğru üzerindedir; açıların toplanması ve komşu bütünler açılar, @def:prf-axiom-protractor |
 | 5. $\alpha + \gamma + \beta = 180^\circ$ | 2, 3 ve 4 |
 
-4. adım, $A$ ve $B$ noktalarının $DE$ doğrusunun aynı tarafında olduğunu kullanır; bu doğrudur, çünkü $AB$ doğru parçası kendisine paralel olan $DE$ doğrusunu kesmez. Böylece $CA$ ve $CB$ ışınları $DCE$ doğru açısını üç parçaya ayırır.
+4\. adım, $A$ ve $B$ noktalarının $DE$ doğrusunun aynı tarafında olduğunu kullanır; bu doğrudur, çünkü $AB$ doğru parçası kendisine paralel olan $DE$ doğrusunu kesmez. Böylece $CA$ ve $CB$ ışınları $DCE$ doğru açısını üç parçaya ayırır.
 :::
 
 Aksiyom 6 yalnızca 2. ve 3. adımda, @thm:pll-parallel-alternate aracılığıyla devreye girer. 1. adım yeni bir aksiyom gerektirmez: paralel, @cor:pll-parallel-exists ile zaten vardır.

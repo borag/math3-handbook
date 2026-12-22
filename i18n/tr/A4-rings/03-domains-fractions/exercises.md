@@ -19,7 +19,7 @@ Bu halkalardan hangileri tamlık bölgesidir? Her cevap için bir gerekçe verin
 ::: exercise exr:idom-char-product {level=1}
 1. $\mathbb{Z}/4 \times \mathbb{Z}/6$, $\mathbb{Z}/5 \times \mathbb{Z}/5$ ve $\mathbb{Z} \times \mathbb{Z}/2$ halkalarının karakteristiğini bulun.
 2. $R$ ve $S$, karakteristikleri pozitif ve sırasıyla $m$ ile $n$ olan halkalar olsun. $\operatorname{char}(R \times S) = \operatorname{lcm}(m, n)$ olduğunu gösterin.
-3. 1. maddedeki üç halkadan hangileri tamlık bölgesidir?
+3. 1\. maddedeki üç halkadan hangileri tamlık bölgesidir?
 :::
 
 ::: exercise exr:idom-units-sqrt-minus-two {level=1}

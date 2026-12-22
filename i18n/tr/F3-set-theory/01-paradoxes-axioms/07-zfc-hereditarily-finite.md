@@ -113,7 +113,7 @@ Kısım 1.3 ve 1.4'teki işlemler, kodlar üzerinde bit işlemlerine dönüşür
 5. kuvvet kümesi: $\mathcal{P}(x)$ kümesinin kodu, $s \mathbin{\&} x = s$ olan bütün $s$ üzerinden $\sum 2^s$'dir; burada $\&$ bit düzeyinde “ve”dir
 :::
 
-3. adım doğrudur, çünkü $y_i$'nin bitleri $y_i$'nin elemanlarıdır; bu yüzden sonucun bir biti ancak ve ancak $x$'in bir elemanının elemanıysa 1'dir. 5. adım doğrudur, çünkü $x$'in alt kümeleri, bitleri $x$'in bitlerinden bazıları olan kodlardır. Program bu alt maskeleri $s \mapsto (s - 1) \mathbin{\&} x$ kuralıyla dolaşır. Bu kural her alt maskeyi bir kez, $x$'ten 0'a doğru verir.
+3\. adım doğrudur, çünkü $y_i$'nin bitleri $y_i$'nin elemanlarıdır; bu yüzden sonucun bir biti ancak ve ancak $x$'in bir elemanının elemanıysa 1'dir. 5. adım doğrudur, çünkü $x$'in alt kümeleri, bitleri $x$'in bitlerinden bazıları olan kodlardır. Program bu alt maskeleri $s \mapsto (s - 1) \mathbin{\&} x$ kuralıyla dolaşır. Bu kural her alt maskeyi bir kez, $x$'ten 0'a doğru verir.
 
 ```go file=examples/F3/hfset/hfset.go region=union
 var u uint64

@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:ide-errors
 1. (i) Tip uyuşmazlığı: `Nat.le_refl 3`, `3 ≤ 3` ispatlar, beklenen ise `2 ≤ 3`'tür. (ii) Bilinmeyen tanımlayıcı, `add_zeroo`; doğru ad `add_zero`'dur. (iii) Çözülmemiş hedefler: `left` geriye `p` hedefini bırakır ve onu hiçbir şey ispatlamaz. `left`'ten sonra `exact hp` ekleyin.
-2. 12. satır, ilk hata. Sonraki bir hata onun sonucu olabilir ve 12. satır düzeltilince ortadan kalkabilir.
+2. 12\. satır, ilk hata. Sonraki bir hata onun sonucu olabilir ve 12. satır düzeltilince ortadan kalkabilir.
 3. `main` ispatı, doğrudan ya da başka teoremler aracılığıyla, `sorry` içeren bir bildirimi kullanır. `main`'in kullandığı teoremlerde `#print axioms` çalıştırın ve `sorryAx` listeleyenleri, uyarısı olan bildirime kadar izleyin. Projenin dosyalarında `sorry` sözcüğünü aramak da onu bulur.
 :::
 

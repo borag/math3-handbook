@@ -28,7 +28,7 @@ $0 \to \mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/3 \to 0$ kısa tam dizisi. Üstt
 
 ## Parçalanan diziler
 
-3. ve 5. örnekler birbirine benzer: ikisinde de ortadaki modül iki uçtan kurulur. 5. örnekte bu modül iki ucun direkt toplamıdır. 3. örnekte değildir: $n \geq 2$ için $\mathbb{Z}$, $\mathbb{Z} \oplus \mathbb{Z}/n$ ile izomorf değildir, çünkü $\mathbb{Z}$'de $na = 0$ olan sıfırdan farklı bir $a$ elemanı yoktur.
+3\. ve 5. örnekler birbirine benzer: ikisinde de ortadaki modül iki uçtan kurulur. 5. örnekte bu modül iki ucun direkt toplamıdır. 3. örnekte değildir: $n \geq 2$ için $\mathbb{Z}$, $\mathbb{Z} \oplus \mathbb{Z}/n$ ile izomorf değildir, çünkü $\mathbb{Z}$'de $na = 0$ olan sıfırdan farklı bir $a$ elemanı yoktur.
 
 ::: definition def:modh-split (Parçalanan tam dizi)
 $g s = \mathrm{id}_P$ olacak şekilde bir $s: P \to M$ homomorfizması varsa $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ kısa tam dizisine **parçalanan tam dizi** (split exact sequence) denir ve dizinin *parçalandığı* söylenir.

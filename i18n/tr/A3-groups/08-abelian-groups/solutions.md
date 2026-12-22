@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fab-smith
-1. 2. satırdan 1. satırın 3 katını çıkarmak $\begin{pmatrix} 2 & 4 \\ 0 & -4 \end{pmatrix}$ verir. 2. sütundan 1. sütunun 2 katını çıkarmak $\operatorname{diag}(2, -4)$ verir. 2. satırı $-1$ ile çarpmak $\operatorname{diag}(2, 4)$ verir. Minörler $\Delta_1 = 2$ ve $\Delta_2 = 8$ verir, dolayısıyla $d_2 = 4$'tür.
+1. 2\. satırdan 1. satırın 3 katını çıkarmak $\begin{pmatrix} 2 & 4 \\ 0 & -4 \end{pmatrix}$ verir. 2. sütundan 1. sütunun 2 katını çıkarmak $\operatorname{diag}(2, -4)$ verir. 2. satırı $-1$ ile çarpmak $\operatorname{diag}(2, 4)$ verir. Minörler $\Delta_1 = 2$ ve $\Delta_2 = 8$ verir, dolayısıyla $d_2 = 4$'tür.
 2. Elemanların $\gcd$ değeri $1$'dir, bu yüzden Smith biçimi $\begin{pmatrix} 1 & 0 & 0 \end{pmatrix}$'dir. İşlemlerle: $(6, 10, 15) \to (6, 4, 15) \to (2, 4, 15) \to (2, 0, 15) \to (2, 0, 1) \to (1, 0, 2) \to (1, 0, 0)$.
 3. $\det A = \pm 1$ ise @prop:fab-smith-minors uyarınca $d_1 \cdots d_n = \Delta_n(A) = 1$ olur. Bu yüzden her $d_i = 1$'dir.
 :::
@@ -67,7 +67,7 @@ Elemanter bölenler şöyledir: $\mathbb{Z}/6 \times \mathbb{Z}/12$ için $2, 4,
 :::
 
 ::: solution exr:fab-smith-two
-2. satırdan 1. satırı çıkarmak $(4, 6)$ ve $(2, -2)$ satırlarını verir. Satırları değiştirin ve 2. satırdan yeni 1. satırın 2 katını çıkarın: satırlar $(2, -2)$ ve $(0, 10)$ olur. 1. sütunu 2. sütuna ekleyin: satırlar $(2, 0)$ ve $(0, 10)$ olur. Yani $D = \operatorname{diag}(2, 10)$'dur. Minörler $\Delta_1 = 2$ ve $\Delta_2 = |16 - 36| = 20 = 2 \cdot 10$ verir. Grup, mertebesi 20 olan $\mathbb{Z}/2 \times \mathbb{Z}/10$'dur.
+2\. satırdan 1. satırı çıkarmak $(4, 6)$ ve $(2, -2)$ satırlarını verir. Satırları değiştirin ve 2. satırdan yeni 1. satırın 2 katını çıkarın: satırlar $(2, -2)$ ve $(0, 10)$ olur. 1. sütunu 2. sütuna ekleyin: satırlar $(2, 0)$ ve $(0, 10)$ olur. Yani $D = \operatorname{diag}(2, 10)$'dur. Minörler $\Delta_1 = 2$ ve $\Delta_2 = |16 - 36| = 20 = 2 \cdot 10$ verir. Grup, mertebesi 20 olan $\mathbb{Z}/2 \times \mathbb{Z}/10$'dur.
 :::
 
 ::: solution exr:fab-torsion-examples
@@ -85,11 +85,11 @@ $1000 = 2^3 \cdot 5^3$ için $p(3)^2 = 9$. $360 = 2^3 \cdot 3^2 \cdot 5$ için $
 :::
 
 ::: solution exr:fab-smith-three
-1. ve 3. satırları değiştirerek $(1, 1)$ yerine pivot $2$'yi getirin: satırlar $(2, 6, 10)$, $(4, 8, 6)$, $(6, 4, 2)$ olur. 2. satırdan 1. satırın 2 katını, 3. satırdan 1. satırın 3 katını çıkarın, sonra ilk satırı sütunlarla temizleyin: geriye $\begin{pmatrix} -4 & -14 \\ -14 & -28 \end{pmatrix}$ kalır. İki satırın işaretini değiştirin: $\begin{pmatrix} 4 & 14 \\ 14 & 28 \end{pmatrix}$. 2. sütundan 1. sütunun 3 katını çıkarmak $\begin{pmatrix} 4 & 2 \\ 14 & -14 \end{pmatrix}$ verir. Sütunları değiştirin, sonra 2. sütundan 1. sütunun 2 katını çıkarın ve 2. satıra 1. satırın 7 katını ekleyin: $\operatorname{diag}(2, 42)$ elde edilir. Yani $D = \operatorname{diag}(2, 2, 42)$ ve $\mathbb{Z}^3 / R(A) \cong \mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/42$'dir. Mertebesi $168 = \det A$'dır.
+1\. ve 3. satırları değiştirerek $(1, 1)$ yerine pivot $2$'yi getirin: satırlar $(2, 6, 10)$, $(4, 8, 6)$, $(6, 4, 2)$ olur. 2. satırdan 1. satırın 2 katını, 3. satırdan 1. satırın 3 katını çıkarın, sonra ilk satırı sütunlarla temizleyin: geriye $\begin{pmatrix} -4 & -14 \\ -14 & -28 \end{pmatrix}$ kalır. İki satırın işaretini değiştirin: $\begin{pmatrix} 4 & 14 \\ 14 & 28 \end{pmatrix}$. 2. sütundan 1. sütunun 3 katını çıkarmak $\begin{pmatrix} 4 & 2 \\ 14 & -14 \end{pmatrix}$ verir. Sütunları değiştirin, sonra 2. sütundan 1. sütunun 2 katını çıkarın ve 2. satıra 1. satırın 7 katını ekleyin: $\operatorname{diag}(2, 42)$ elde edilir. Yani $D = \operatorname{diag}(2, 2, 42)$ ve $\mathbb{Z}^3 / R(A) \cong \mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/42$'dir. Mertebesi $168 = \det A$'dır.
 :::
 
 ::: solution exr:fab-z3-quotient
-2. ve 3. sütundan 1. sütunu çıkarın, sonra 3. sütundan 2. sütunu çıkarın: $\operatorname{diag}(2, 4, 6)$ elde edilir. $4 \nmid 6$ olduğundan bu Smith biçiminde değildir. @thm:sdp-crt uyarınca $\mathbb{Z}/4 \times \mathbb{Z}/6 \cong \mathbb{Z}/4 \times \mathbb{Z}/2 \times \mathbb{Z}/3 \cong \mathbb{Z}/2 \times \mathbb{Z}/12$'dir. Yani değişmez çarpanlar $2, 2, 12$ ve elemanter bölenler $2, 2, 4, 3$'tür. Mertebe $48 = 2 \cdot 4 \cdot 6$'dır. $L$'nin elemanları $(2a, 2a + 4b, 2a + 4b + 6c)$ biçimindedir. $k(0, 1, 0)$ katı, $a = 0$, $k = 4b$ ve $4b + 6c = 0$ olduğunda, yani $k$ hem 4'ün hem 6'nın katı olduğunda $L$'dedir. Bu yüzden $(0, 1, 0)$'ın yan kümesinin mertebesi 12'dir ve bu sayı üstür.
+2\. ve 3. sütundan 1. sütunu çıkarın, sonra 3. sütundan 2. sütunu çıkarın: $\operatorname{diag}(2, 4, 6)$ elde edilir. $4 \nmid 6$ olduğundan bu Smith biçiminde değildir. @thm:sdp-crt uyarınca $\mathbb{Z}/4 \times \mathbb{Z}/6 \cong \mathbb{Z}/4 \times \mathbb{Z}/2 \times \mathbb{Z}/3 \cong \mathbb{Z}/2 \times \mathbb{Z}/12$'dir. Yani değişmez çarpanlar $2, 2, 12$ ve elemanter bölenler $2, 2, 4, 3$'tür. Mertebe $48 = 2 \cdot 4 \cdot 6$'dır. $L$'nin elemanları $(2a, 2a + 4b, 2a + 4b + 6c)$ biçimindedir. $k(0, 1, 0)$ katı, $a = 0$, $k = 4b$ ve $4b + 6c = 0$ olduğunda, yani $k$ hem 4'ün hem 6'nın katı olduğunda $L$'dedir. Bu yüzden $(0, 1, 0)$'ın yan kümesinin mertebesi 12'dir ve bu sayı üstür.
 :::
 
 ::: solution exr:fab-units-small
@@ -135,7 +135,7 @@ $G$'yi $\mathbb{Z}/p_i^{a_i}$ gruplarının çarpımı olarak yazın. O zaman $m
 ::: solution exr:fab-exponent-element
 1. $mn(g + h) = n(mg) + m(nh) = 0$ olduğundan, $g + h$'nin mertebesi $r$, $mn$'yi böler. $r(g + h) = 0$ eşitliğinden $rg = -rh \in \langle g \rangle \cap \langle h \rangle$ çıkar. Bu alt grubun mertebesi $m$'yi ve $n$'yi böler, dolayısıyla alt grup $\{0\}$'dır. Yani $rg = 0$ ve $rh = 0$'dır, bu da $m \mid r$ ve $n \mid r$ demektir. $\gcd(m, n) = 1$ olduğundan $mn \mid r$'dir.
 2. Üs, mertebelerin en küçük ortak katıdır. Bu yüzden bir $g$ elemanının mertebesi, $p_i^{a_i}$ ile bölünebilen $p_i^{a_i} s$ biçimindedir. O zaman @prop:grp-order-of-power uyarınca $s g$'nin mertebesi tam olarak $p_i^{a_i}$'dir.
-3. 2. maddedeki elemanların mertebeleri ikişer ikişer aralarında asaldır. 1. madde $k - 1$ kez uygulanınca toplamlarının mertebesi $p_1^{a_1} \cdots p_k^{a_k} = e$ olur.
+3. 2\. maddedeki elemanların mertebeleri ikişer ikişer aralarında asaldır. 1. madde $k - 1$ kez uygulanınca toplamlarının mertebesi $p_1^{a_1} \cdots p_k^{a_k} = e$ olur.
 :::
 
 ::: solution exr:fab-units-two

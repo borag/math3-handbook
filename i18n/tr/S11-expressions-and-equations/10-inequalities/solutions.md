@@ -69,7 +69,7 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: solution exr:ine-find-error
-1. adım doğrudur. 2. adımda öğrenci $-2$'ye bölüyor ve işaretin yönünü değiştirmiyor. $x = 0$ ile deneyin: ilk eşitsizlik $4 > 10$ verir ve bu yanlıştır, ama cevaptaki $0 > -3$ eşitsizliği doğrudur. Demek ki cevap, çözüm olmayan bir sayı içeriyor. $-2$'ye bölmek işaretin yönünü değiştirir: $x < -3$. $x = -4$ için kontrol edin: $4 + 8 = 12$ ve $12 > 10$ doğrudur.
+1\. adım doğrudur. 2. adımda öğrenci $-2$'ye bölüyor ve işaretin yönünü değiştirmiyor. $x = 0$ ile deneyin: ilk eşitsizlik $4 > 10$ verir ve bu yanlıştır, ama cevaptaki $0 > -3$ eşitsizliği doğrudur. Demek ki cevap, çözüm olmayan bir sayı içeriyor. $-2$'ye bölmek işaretin yönünü değiştirir: $x < -3$. $x = -4$ için kontrol edin: $4 + 8 = 12$ ve $12 > 10$ doğrudur.
 :::
 
 ::: solution exr:ine-two-step

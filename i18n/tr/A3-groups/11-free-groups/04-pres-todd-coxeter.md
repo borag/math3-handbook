@@ -42,7 +42,7 @@ $u_i$ kelimeleri, her satırın neden bir yan kümeyi temsil ettiğini kaydeder.
 
 $G = \langle a, b \mid a^2, b^2, (ab)^3 \rangle$ ve $H = \langle a \rangle$ olsun. $a^2 = b^2 = e$ olduğundan $G$ içinde $a^{-1} = a$ ve $b^{-1} = b$ olur. Bu yüzden $a$ için bir sütun ve $b$ için bir sütun tutarız ve $i \cdot a = j$ aynı zamanda $j \cdot a = i$ demektir.
 
-1. 1. satır $H$'yi temsil eder ve $u_1 = 1$. $a \in H$ olduğundan $Ha = H$ olur, yani $1 \cdot a = 1$.
+1. 1\. satır $H$'yi temsil eder ve $u_1 = 1$. $a \in H$ olduğundan $Ha = H$ olur, yani $1 \cdot a = 1$.
 2. $1 \cdot b$ hücresi boştur. Yeni bir satır tanımlarız: $2 = 1 \cdot b$ ve $u_2 = b$. O zaman $2 \cdot b = 1$.
 3. $(ab)^3 = ababab$ bağıntı sözcüğünü 1. satırdan okuyun: $1 \xrightarrow{a} 1 \xrightarrow{b} 2$ ve $2 \cdot a$ boştur. $3 = 2 \cdot a$ tanımlarız, $u_3 = ba$ olur ve $3 \cdot a = 2$.
 4. Aynı bağıntı sözcüğünü 1. satırdan geriye doğru okuyun. Son harf $b$'dir ve $2 \cdot b = 1$ olduğundan, son harften önce 2. satırdasınız. $a$ harfinden önce $2 \cdot a = 3$ satırındasınız. İleri doğru, $a b a$ sonrasında 3. satırdasınız. Dördüncü harf $b$ 3. satırdan 3. satıra götürmelidir: $3 \cdot b = 3$ çıkarımını yaparız.
@@ -64,7 +64,7 @@ Todd ve Coxeter yöntemi üç tür adımı tekrarlar. Bir tanımlama, boş bir $
 ::: algorithm alg:pres-todd-coxeter (Yan küme sayımı)
 Girdi: sonlu bir $\langle S \mid R \rangle$ sunumu ve $H$'yi üreten $w_1, \dots, w_m$ kelimeleri. Çıktı: $H$ için bir yan küme tablosu.
 
-1. 1. satırla ve boş bir tabloyla başlayın. Her $w_k$ kelimesini 1. satırdan okuyun ve boşlukları tanımlamalar, çıkarımlar ve çakışmalarla doldurun.
+1. 1\. satırla ve boş bir tabloyla başlayın. Her $w_k$ kelimesini 1. satırdan okuyun ve boşlukları tanımlamalar, çıkarımlar ve çakışmalarla doldurun.
 2. $c = 1, 2, \dots$ satırlarını sırayla alın. $c$ satırı daha önceki bir satırla birleştirilmişse atlayın. Aksi hâlde her bağıntı sözcüğünü $c$ satırından okuyun ve boşlukları aynı biçimde doldurun. Sonra $c$ satırının kalan her boş hücresini bir tanımlamayla doldurun.
 3. Satır kalmadığında durun. Birleştirilmemiş satırlar, sırayla numaralandırılarak tabloyu oluşturur.
 :::

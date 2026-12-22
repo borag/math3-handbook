@@ -107,7 +107,7 @@ Birim kürede $K = 1$ olduğundan $\iint_R K\,dA$, $R$'nin alanıdır. Aşağıd
 
 ::: solution exr:ggb-negative-genus
 1. @prop:ggb-genus-chi gereğince $\iint_S K\,dA = 4\pi(1 - g) \le 0$ olur. @thm:gcv-compact-elliptic gereğince bir noktada $K > 0$ olur, dolayısıyla çevresindeki küçük bir dairede de olur. Her yerde $K \ge 0$ olsaydı integral $> 0$ olurdu. Bu yüzden bir noktada $K < 0$ olur.
-2. 1. maddeye göre cins $0$'dır ve @thm:ggb-classification gereğince yüzey küreye difeomorftur.
+2. 1\. maddeye göre cins $0$'dır ve @thm:ggb-classification gereğince yüzey küreye difeomorftur.
 3. $\mathbf{x}(u, v) = \big( (a + r\cos v)\cos u, \ (a + r\cos v)\sin u, \ r\sin v \big)$ için eğrilik $K = \dfrac{\cos v}{r(a + r\cos v)}$ ve $dA = r(a + r\cos v)\,du\,dv$ olur. $a + r\cos v > 0$ olduğundan $K < 0$ ancak ve ancak $\cos v < 0$, yani $\frac{\pi}{2} < v < \frac{3\pi}{2}$ ise geçerlidir. Bu, simidin eksene bakan yarısıdır. Alanı şudur:
 $$ \int_0^{2\pi} \int_{\pi/2}^{3\pi/2} r(a + r\cos v)\,dv\,du = 2\pi r(\pi a - 2r) . $$
 Bu küme üzerinde $K\,dA = \cos v\,du\,dv$ olur, bu yüzden $\iint_{K < 0} K\,dA = 2\pi \cdot (-2) = -4\pi$ bulunur.

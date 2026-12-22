@@ -25,7 +25,7 @@ $0 < p < 100$ olsun. Değerlerin en az $\%p$'si $\le c$ ve en az $\%(100 - p)$'s
 ::: example ex:zsc-height-percentiles (20 boyun yüzdelikleri)
 @ex:nor-heights örneğindeki uydurma 20 boy, sıralı olarak 156, 160, 162, 164, 165, 166, 167, 168, 169, 170, 170, 171, 172, 173, 174, 176, 178, 180, 184, 185 cm'dir.
 
-90. yüzdelik için en az 18 değer $\le c$ ve en az 2 değer $\ge c$ olmalıdır. 180 ile 184 arasındaki her $c$ sayısı uygundur, başka hiçbir sayı uygun değildir. 50. yüzdelik için en az 10 değer $\le c$ ve en az 10 değer $\ge c$ olmalıdır. Yalnızca $c = 170$ uygundur ve 170 ortancadır.
+90\. yüzdelik için en az 18 değer $\le c$ ve en az 2 değer $\ge c$ olmalıdır. 180 ile 184 arasındaki her $c$ sayısı uygundur, başka hiçbir sayı uygun değildir. 50. yüzdelik için en az 10 değer $\le c$ ve en az 10 değer $\ge c$ olmalıdır. Yalnızca $c = 170$ uygundur ve 170 ortancadır.
 
 S13'teki çeyrekler $Q_1 = 165.5$ ve $Q_3 = 175$'tir. Beş değer $\le 165.5$, on beş değer $\ge 165.5$ olduğundan $Q_1$ bir 25. yüzdeliktir. Aynı biçimde $Q_3$ bir 75. yüzdeliktir.
 :::

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:cons-bound-and-example
 1. @ex:cons-kings içindeki her blokta en çok bir şah vardır. 16 blok ve 16 şah var, bu yüzden hiçbir blok boş değildir ve her blokta tam olarak bir şah vardır.
 2. $n = 9$ için $\lfloor \sqrt{8} \rfloor = 2$, $n = 10$ için 3, $n = 17$ için 4 bulunur.
-3. 0. satır $0 \cdot 2 + 0$ olduğundan kalesi 0. sütundadır. 1, 2 ve 3. satırların kaleleri 2, 1 ve 3. sütunlardadır. 0 ve 1. satırlar 0 ve 2. sütunlarda, 1 ve 2. satırlar 2 ve 1. sütunlarda, 2 ve 3. satırlar 1 ve 3. sütunlarda kale tutar. Bu ikililerin her biri $\{0, 1\}$, $\{1, 2\}$ ve $\{2, 3\}$ sütun ikililerinin her biriyle kesişir.
+3. 0\. satır $0 \cdot 2 + 0$ olduğundan kalesi 0. sütundadır. 1, 2 ve 3. satırların kaleleri 2, 1 ve 3. sütunlardadır. 0 ve 1. satırlar 0 ve 2. sütunlarda, 1 ve 2. satırlar 2 ve 1. sütunlarda, 2 ve 3. satırlar 1 ve 3. sütunlarda kale tutar. Bu ikililerin her biri $\{0, 1\}$, $\{1, 2\}$ ve $\{2, 3\}$ sütun ikililerinin her biriyle kesişir.
 4. Sütun blokları, 1. sütunun yanındaki 2 ile $k^2 + 1$ arasındaki sütunlardır. Bunlar yalnızca $k^2 + 1 \le n$ olduğunda vardır.
 :::
 

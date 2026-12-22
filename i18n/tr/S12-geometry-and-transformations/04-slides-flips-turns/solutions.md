@@ -146,7 +146,7 @@ Her yansımanın kuralını yazın ve bir $(x, y)$ noktasını iki yansımadan g
 ::: solution exr:mov-order-matters
 1. $(x, y) \mapsto (x, -y) \mapsto (-x, -y)$ ve ters sırada $(x, y) \mapsto (-x, y) \mapsto (-x, -y)$. Sıra önemli değildir: ikisi de yarım dönüş verir.
 2. $(x, y) \mapsto (x, -y) \mapsto (-y, x)$, çeyrek dönüş. Ters sırada $(x, y) \mapsto (y, x) \mapsto (y, -x)$, $270^\circ$'lik dönme. Sıra önemlidir.
-3. 1. maddede $m$ doğrusundan $n$ doğrusuna açı iki sırada da $90^\circ$'dir, bu yüzden iki sıra da $180^\circ$'lik dönme verir. 2. maddede $x$ ekseninden $y = x$ doğrusuna açı $45^\circ$'dir ve bu $90^\circ$ verir. $y = x$ doğrusundan $x$ eksenine saat yönünün tersine açı $135^\circ$'dir ve bu $270^\circ$ verir.
+3. 1\. maddede $m$ doğrusundan $n$ doğrusuna açı iki sırada da $90^\circ$'dir, bu yüzden iki sıra da $180^\circ$'lik dönme verir. 2. maddede $x$ ekseninden $y = x$ doğrusuna açı $45^\circ$'dir ve bu $90^\circ$ verir. $y = x$ doğrusundan $x$ eksenine saat yönünün tersine açı $135^\circ$'dir ve bu $270^\circ$ verir.
 :::
 
 ::: hint exr:mov-turn-fixed

@@ -51,7 +51,7 @@ $x \ne 0$ için $f(x) = \frac1x$ olsun.
 4. $0 < |x| < \frac1M$ ise $|f(x)| = \frac{1}{|x|} > M$. $|x| > M$ ise $|f(x)| = \frac{1}{|x|} < \frac1M$.
 :::
 
-1. madde, $f$'nin kendisinin ters fonksiyonu olduğunu söyler (@prop:finv-self). Bu yüzden grafik, $y = x$ doğrusuna göre kendi ayna görüntüsüdür. 4. madde asıl olgudur. 0'ın yakınında değerler mutlak değerce büyüktür, 0'dan uzakta küçüktür. Grafik pozitif $y$ ekseni boyunca yukarı çıkar, negatif $y$ ekseni boyunca aşağı iner ve iki uçta da $x$ eksenine yaklaşır. Eksenlerin hiçbiriyle kesişmez. Bu eğri bir hiperboldür ve iki parçasına kolları denir.
+1\. madde, $f$'nin kendisinin ters fonksiyonu olduğunu söyler (@prop:finv-self). Bu yüzden grafik, $y = x$ doğrusuna göre kendi ayna görüntüsüdür. 4. madde asıl olgudur. 0'ın yakınında değerler mutlak değerce büyüktür, 0'dan uzakta küçüktür. Grafik pozitif $y$ ekseni boyunca yukarı çıkar, negatif $y$ ekseni boyunca aşağı iner ve iki uçta da $x$ eksenine yaklaşır. Eksenlerin hiçbiriyle kesişmez. Bu eğri bir hiperboldür ve iki parçasına kolları denir.
 
 $g(x) = \frac{1}{x^2}$ fonksiyonu 0'ın yakınında ve uzağında aynı biçimde davranır, yalnızca bir farkla. Çift ve pozitiftir, bu yüzden iki kolu da $x$ ekseninin üstündedir. @fig:rfn-reciprocal iki grafiği gösteriyor.
 

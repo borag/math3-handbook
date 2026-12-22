@@ -48,7 +48,7 @@ Bu önerme bir test verir. Kesri en sade biçimde yazın. Sonra:
 2. Sonra aynı biçimde tekrar tekrar 5'e bölün.
 3. 1'e ulaşırsanız ondalık gösterim sonlanır. 1'den büyük bir sayıda kalırsanız ondalık gösterim sonlanmaz.
 
-3. adımın son kısmı da doğrudur ama nedeni, S10'da tanışacağınız asal sayıları kullanır. Sonraki kısımda payda 3 için nedeni göreceksiniz.
+3\. adımın son kısmı da doğrudur ama nedeni, S10'da tanışacağınız asal sayıları kullanır. Sonraki kısımda payda 3 için nedeni göreceksiniz.
 
 @fig:rep-test, 40 ve 12 paydaları için testi gösteriyor.
 

@@ -11,7 +11,7 @@ Bu kümelerden hangilerinin olağan metriklerle kompakt olduğuna karar verin.
 
 1. $\mathbb{R}$ içinde: $[0, 1] \cup [2, 3]$, $\mathbb{Q} \cap [0, 1]$, $[0, \infty)$ ve $\{ (-1)^n + 1/n : n \ge 1 \}$.
 2. $\mathbb{R}^2$ içinde: birim çember, $\{ (x, x^2) : |x| \le 1 \}$ yayı, açık birim daire, köşeleri $(0, 0)$, $(1, 0)$ ve $(0, 1)$ olan kapalı üçgen ve $\{ (x, y) : xy \ge 1 \}$ kümesi.
-3. 1. maddedeki kompakt olmayan her küme için, varsa, onu içeren en küçük kompakt kümeyi bulun.
+3. 1\. maddedeki kompakt olmayan her küme için, varsa, onu içeren en küçük kompakt kümeyi bulun.
 :::
 
 ::: exercise exr:cpt-finite-subcover {level=1}
@@ -83,7 +83,7 @@ $H$, @def:cpt-hilbert-cube tanımındaki Hilbert küpü olsun.
 
 1. $H$ içindeki bir $(x^{(k)})$ dizisinin, ancak ve ancak her $n$ için $x^{(k)}_n \to x_n$ ise $d_2$ metriğine göre $x \in H$ noktasına yakınsadığını gösterin.
 2. @thm:cpt-countable-product teoremini kullanarak $H$ kümesinin kompakt olduğunun ikinci bir ispatını verin.
-3. 1. maddenin $\ell^2$ uzayının kapalı birim yuvarında bozulduğunu gösterin: bu yuvarda, her terimi yakınsayan ama $d_2$ metriğine göre yakınsamayan bir dizi bulun.
+3. 1\. maddenin $\ell^2$ uzayının kapalı birim yuvarında bozulduğunu gösterin: bu yuvarda, her terimi yakınsayan ama $d_2$ metriğine göre yakınsamayan bir dizi bulun.
 :::
 
 ::: exercise exr:cpt-l2-tails {level=3}
@@ -128,5 +128,5 @@ $K$ boş olmayan kompakt bir metrik uzay olsun. $C$ içinde $x_k \to x$ iken $K$
 ::: exercise exr:cpt-box-count {level=2 compute=true}
 1. $C_m$ kümesinin $2^m$ aralığının sol uç noktalarını $3^m$ paydalı tam sayılar olarak listeleyen bir program yazın. $m = 10$ ve $n = 0, \dots, 10$ için, bir sol uç nokta içeren $[j 3^{-n}, (j + 1) 3^{-n})$ kutularını sayın ve sayının $2^n$ olduğunu kontrol edin.
 2. $m = 14$ için, $n = 4, \dots, 20$ olmak üzere, bir sol uç nokta içeren $2^{-n}$ kenarlı kutuları sayın. $(n \log 2, \log N_n)$ noktalarına bir doğru uydurun ve eğimini $\log 2 / \log 3$ ile karşılaştırın.
-3. 2. maddeyi, @exr:cpt-box-dimension alıştırmasındaki $D$ kümesi için, sol uç noktaları 4 tabanında 0 ve 3 basamaklarıyla yazarak tekrarlayın.
+3. 2\. maddeyi, @exr:cpt-box-dimension alıştırmasındaki $D$ kümesi için, sol uç noktaları 4 tabanında 0 ve 3 basamaklarıyla yazarak tekrarlayın.
 :::

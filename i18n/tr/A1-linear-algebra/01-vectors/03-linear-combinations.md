@@ -77,7 +77,7 @@ $\mathbf{v}_1, \dots, \mathbf{v}_k$, $\mathbb{R}^n$ içinde vektörler ve $S = \
 :::
 
 ::: proof
-1. kısım için bütün ağırlıkları 0 alın, $\mathbf{0}$ elde edersiniz. $\mathbf{v}_i$ üzerinde ağırlığı 1, diğerlerinde 0 alın, $\mathbf{v}_i$ elde edersiniz. 2. kısım için $\mathbf{x} = a_1\mathbf{v}_1 + \dots + a_k\mathbf{v}_k$ ve $\mathbf{y} = b_1\mathbf{v}_1 + \dots + b_k\mathbf{v}_k$ yazın. @prop:vector-arithmetic içindeki kurallara göre
+1\. kısım için bütün ağırlıkları 0 alın, $\mathbf{0}$ elde edersiniz. $\mathbf{v}_i$ üzerinde ağırlığı 1, diğerlerinde 0 alın, $\mathbf{v}_i$ elde edersiniz. 2. kısım için $\mathbf{x} = a_1\mathbf{v}_1 + \dots + a_k\mathbf{v}_k$ ve $\mathbf{y} = b_1\mathbf{v}_1 + \dots + b_k\mathbf{v}_k$ yazın. @prop:vector-arithmetic içindeki kurallara göre
 $$ \mathbf{x} + \mathbf{y} = (a_1 + b_1)\mathbf{v}_1 + \dots + (a_k + b_k)\mathbf{v}_k , $$
 olur. Bu bir doğrusal bileşimdir, dolayısıyla $S$ içindedir. 3. kısım için aynı kurallar $c\mathbf{x} = (c a_1)\mathbf{v}_1 + \dots + (c a_k)\mathbf{v}_k$ verir ve bu da $S$ içindedir.
 :::

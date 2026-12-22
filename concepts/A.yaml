@@ -6162,9 +6162,11 @@
   term:
     en: double coset
     vi: lớp kép
+    tr: çift yan küme
   forms:
     en: [double cosets, double coset decomposition]
     vi: [các lớp kép, lớp ghép kép]
+    tr: [çift yan kümeler, çift yan küme ayrışımı]
   home: A8/06-mackey-theory/01-mck-opening
   prerequisites: [coset, subgroup, orbit]
   mathlib: DoubleCoset.doubleCoset
@@ -6172,90 +6174,110 @@
   term:
     en: conjugate representation
     vi: biểu diễn liên hợp
+    tr: eşlenik temsil
   forms:
     en: [conjugate representations, conjugate character, conjugate characters]
     vi: [các biểu diễn liên hợp, đặc trưng liên hợp]
+    tr: [eşlenik temsiller, eşlenik karakter, eşlenik karakterler]
   home: A8/06-mackey-theory/02-mck-formula
   prerequisites: [irreducible-representation, conjugate-element, class-function]
 - id: mackey-formula
   term:
     en: Mackey formula
     vi: công thức Mackey
+    tr: Mackey formülü
   forms:
     en: [Mackey's formula, Mackey decomposition formula]
     vi: [công thức của Mackey]
+    tr: [Mackey ayrışım formülü]
   home: A8/06-mackey-theory/02-mck-formula
   prerequisites: [double-coset, induced-character, restricted-representation, conjugate-representation]
 - id: mackey-criterion
   term:
     en: Mackey's irreducibility criterion
     vi: tiêu chuẩn bất khả quy Mackey
+    tr: Mackey indirgenemezlik ölçütü
   forms:
     en: [Mackey criterion, Mackey's criterion]
     vi: [tiêu chuẩn Mackey]
+    tr: [Mackey ölçütü]
   home: A8/06-mackey-theory/03-mck-criterion
   prerequisites: [mackey-formula, irreducible-character, frobenius-reciprocity, character-inner-product]
 - id: inertia-group-character
   term:
     en: inertia group of a character
     vi: nhóm quán tính của một đặc trưng
+    tr: karakterin eylemsizlik grubu
   forms:
     en: [inertia group, inertia groups, inertia subgroup]
     vi: [nhóm quán tính]
+    tr: [eylemsizlik grubu, eylemsizlik grupları, eylemsizlik alt grubu]
   home: A8/06-mackey-theory/04-mck-clifford
   prerequisites: [normal-subgroup, irreducible-character, stabilizer, conjugate-representation]
 - id: clifford-theorem
   term:
     en: Clifford's theorem
     vi: định lý Clifford
+    tr: Clifford teoremi
   forms:
     en: [Clifford theorem, Clifford theory, Clifford correspondence]
     vi: [lý thuyết Clifford, tương ứng Clifford]
+    tr: [Clifford teorisi, Clifford karşılık gelmesi]
   home: A8/06-mackey-theory/04-mck-clifford
   prerequisites: [normal-subgroup, restricted-representation, inertia-group-character, mackey-formula]
 - id: little-group-method
   term:
     en: little group method
     vi: phương pháp nhóm nhỏ
+    tr: küçük gruplar yöntemi
   forms:
     en: [little groups, little group, method of little groups]
     vi: [nhóm nhỏ]
+    tr: [küçük grup, küçük gruplar]
   home: A8/06-mackey-theory/05-mck-little-group
   prerequisites: [semidirect-product, abelian-group, linear-character, clifford-theorem]
 - id: principal-series-representation
   term:
     en: principal series representation
     vi: biểu diễn chuỗi chính
+    tr: esas seri temsili
   forms:
     en: [principal series, principal series representations, principal series character]
     vi: [chuỗi chính]
+    tr: [esas seri, esas seri temsilleri, esas seri karakteri]
   home: A8/06-mackey-theory/06-mck-gl2
   prerequisites: [general-linear-group, finite-field, induced-character, linear-character]
 - id: steinberg-representation
   term:
     en: Steinberg representation
     vi: biểu diễn Steinberg
+    tr: Steinberg temsili
   forms:
     en: [Steinberg character, Steinberg characters]
     vi: [đặc trưng Steinberg]
+    tr: [Steinberg karakteri, Steinberg karakterleri]
   home: A8/06-mackey-theory/06-mck-gl2
   prerequisites: [general-linear-group, finite-field, permutation-character, doubly-transitive-action]
 - id: cuspidal-representation
   term:
     en: cuspidal representation
     vi: biểu diễn cusp
+    tr: kuspidal temsil
   forms:
     en: [cuspidal, cuspidal character, cuspidal characters, cuspidal representations]
     vi: [đặc trưng cusp]
+    tr: [kuspidal, kuspidal temsiller, kuspidal karakter, kuspidal karakterler]
   home: A8/06-mackey-theory/06-mck-gl2
   prerequisites: [general-linear-group, principal-series-representation, irreducible-representation]
 - id: young-diagram
   term:
     en: Young diagram
     vi: biểu đồ Young
+    tr: Young diyagramı
   forms:
     en: [Young diagrams, diagram of a partition]
     vi: [các biểu đồ Young]
+    tr: [Young diyagramları, bölüntünün diyagramı]
   home: A8/08-symmetric-group/01-symr-opening
   prerequisites: [integer-partition, conjugate-partition]
   mathlib: YoungDiagram
@@ -6263,105 +6285,128 @@
   term:
     en: Young subgroup
     vi: nhóm con Young
+    tr: Young alt grubu
   forms:
     en: [Young subgroups]
     vi: [các nhóm con Young]
+    tr: [Young alt grupları]
   home: A8/08-symmetric-group/02-symr-young-modules
   prerequisites: [symmetric-group, integer-partition, subgroup]
 - id: tabloid
   term:
     en: tabloid
     vi: tabloid
+    tr: tabloit
   forms:
     en: [tabloids]
     vi: [các tabloid]
+    tr: [tabloitler]
   home: A8/08-symmetric-group/02-symr-young-modules
   prerequisites: [young-diagram, young-subgroup]
 - id: young-permutation-module
   term:
     en: Young permutation module
     vi: môđun hoán vị Young
+    tr: Young permütasyon modülü
   forms:
     en: [Young permutation modules]
     vi: [các môđun hoán vị Young]
+    tr: [Young permütasyon modülleri]
   home: A8/08-symmetric-group/02-symr-young-modules
   prerequisites: [tabloid, permutation-representation, induced-character]
 - id: dominance-order
   term:
     en: dominance order
     vi: thứ tự trội
+    tr: baskınlık sıralaması
   forms:
     en: [dominance, dominance ordering]
     vi: [quan hệ trội]
+    tr: [baskınlık]
   home: A8/08-symmetric-group/03-symr-dominance
   prerequisites: [integer-partition, partial-order]
 - id: young-tableau
   term:
     en: Young tableau
     vi: bảng Young
+    tr: Young tablosu
   forms:
     en: [Young tableaux, tableau, tableaux]
     vi: [các bảng Young]
+    tr: [Young tabloları, tablo, tablolar]
   home: A8/09-young-tableaux/01-ytab-opening
   prerequisites: [young-diagram]
 - id: standard-young-tableau
   term:
     en: standard Young tableau
     vi: bảng Young chuẩn
+    tr: standart Young tablosu
   forms:
     en: [standard Young tableaux, standard tableau, standard tableaux]
     vi: [các bảng Young chuẩn, bảng chuẩn]
+    tr: [standart Young tabloları, standart tablo, standart tablolar]
   home: A8/09-young-tableaux/01-ytab-opening
   prerequisites: [young-tableau]
 - id: polytabloid
   term:
     en: polytabloid
     vi: polytabloid
+    tr: politabloit
   forms:
     en: [polytabloids]
     vi: [các polytabloid]
+    tr: [politabloitler]
   home: A8/09-young-tableaux/02-ytab-specht
   prerequisites: [tabloid, permutation-sign, young-tableau]
 - id: specht-module
   term:
     en: Specht module
     vi: môđun Specht
+    tr: Specht modülü
   forms:
     en: [Specht modules]
     vi: [các môđun Specht]
+    tr: [Specht modülleri]
   home: A8/09-young-tableaux/02-ytab-specht
   prerequisites: [polytabloid, young-permutation-module, irreducible-representation]
 - id: garnir-relation
   term:
     en: Garnir relation
     vi: hệ thức Garnir
+    tr: Garnir bağıntısı
   forms:
     en: [Garnir relations]
     vi: [các hệ thức Garnir]
+    tr: [Garnir bağıntıları]
   home: A8/09-young-tableaux/04-ytab-basis
   prerequisites: [polytabloid, standard-young-tableau]
 - id: branching-rule
   term:
     en: branching rule
     vi: quy tắc rẽ nhánh
+    tr: dallanma kuralı
   forms:
     en: [branching rules]
     vi: [các quy tắc rẽ nhánh]
+    tr: [dallanma kuralları]
   home: A8/09-young-tableaux/05-ytab-rules
   prerequisites: [specht-module, restricted-representation, young-diagram]
 - id: kostka-number
   term:
     en: Kostka number
     vi: số Kostka
+    tr: Kostka sayısı
   forms:
     en: [Kostka numbers]
     vi: [các số Kostka]
+    tr: [Kostka sayıları]
   home: A8/09-young-tableaux/05-ytab-rules
   prerequisites: [semistandard-tableau, young-diagram]
 - id: young-rule
   term:
     en: Young's rule
     vi: quy tắc Young
+    tr: Young kuralı
   forms:
     en: [Young rule]
   home: A8/09-young-tableaux/05-ytab-rules
@@ -6370,43 +6415,53 @@
   term:
     en: hook length
     vi: độ dài móc
+    tr: kanca uzunluğu
   forms:
     en: [hook lengths, hook]
     vi: [móc]
+    tr: [kanca uzunlukları, kanca]
   home: A8/09-young-tableaux/06-ytab-hooks
   prerequisites: [young-diagram]
 - id: hook-length-formula
   term:
     en: hook length formula
     vi: công thức độ dài móc
+    tr: kanca uzunluğu formülü
   forms:
     en: [hook formula]
+    tr: [kanca formülü]
   home: A8/09-young-tableaux/06-ytab-hooks
   prerequisites: [hook-length, standard-young-tableau, specht-module]
 - id: border-strip
   term:
     en: border strip
     vi: dải biên
+    tr: sınır şeridi
   forms:
     en: [border strips, rim hook, rim hooks]
     vi: [các dải biên, móc viền]
+    tr: [sınır şeritleri, kenar kancası, kenar kancaları]
   home: A8/09-young-tableaux/07-ytab-mn
   prerequisites: [young-diagram, hook-length]
 - id: murnaghan-nakayama-rule
   term:
     en: Murnaghan-Nakayama rule
     vi: quy tắc Murnaghan-Nakayama
+    tr: Murnaghan-Nakayama kuralı
   forms:
     en: [Murnaghan-Nakayama formula]
+    tr: [Murnaghan-Nakayama formülü]
   home: A8/09-young-tableaux/07-ytab-mn
   prerequisites: [border-strip, irreducible-character, branching-rule]
 - id: algebraic-integer
   term:
     en: algebraic integer
     vi: số nguyên đại số
+    tr: cebirsel tam sayı
   forms:
     en: [algebraic integers]
     vi: [các số nguyên đại số]
+    tr: [cebirsel tam sayılar]
   home: A8/07-burnside-paqb/02-bpq-integers
   prerequisites: [algebraic-number, monic-polynomial, module]
   mathlib: IsIntegral
@@ -6414,153 +6469,187 @@
   term:
     en: Burnside's $p^a q^b$ theorem
     vi: định lý $p^a q^b$ của Burnside
+    tr: "Burnside'ın $p^a q^b$ teoremi"
   forms:
     en: [Burnside's theorem, $p^a q^b$ theorem]
     vi: [định lý Burnside về nhóm cấp $p^a q^b$]
+    tr: [Burnside teoremi, $p^a q^b$ teoremi]
   home: A8/07-burnside-paqb/05-bpq-milestone
   prerequisites: [solvable-group, sylow-subgroup, irreducible-character, algebraic-integer]
 - id: frobenius-group
   term:
     en: Frobenius group
     vi: nhóm Frobenius
+    tr: Frobenius grubu
   forms:
     en: [Frobenius groups]
     vi: [các nhóm Frobenius]
+    tr: [Frobenius grupları]
   home: A8/07-burnside-paqb/06-bpq-frobenius
   prerequisites: [subgroup, conjugate-element, normal-subgroup]
 - id: frobenius-complement
   term:
     en: Frobenius complement
     vi: phần bù Frobenius
+    tr: Frobenius tümleyeni
   forms:
     en: [Frobenius complements]
     vi: [các phần bù Frobenius]
+    tr: [Frobenius tümleyenleri]
   home: A8/07-burnside-paqb/06-bpq-frobenius
   prerequisites: [frobenius-group, subgroup]
 - id: frobenius-kernel
   term:
     en: Frobenius kernel
     vi: hạt nhân Frobenius
+    tr: Frobenius çekirdeği
   forms:
     en: [Frobenius kernels]
     vi: [các hạt nhân Frobenius]
+    tr: [Frobenius çekirdekleri]
   home: A8/07-burnside-paqb/06-bpq-frobenius
   prerequisites: [frobenius-group, normal-subgroup, induced-character]
 - id: frobenius-schur-indicator
   term:
     en: Frobenius-Schur indicator
     vi: chỉ số Frobenius-Schur
+    tr: Frobenius-Schur göstergesi
   forms:
     en: [Frobenius-Schur indicators]
     vi: [chỉ số Frobenius-Schur của đặc trưng]
+    tr: [Frobenius-Schur göstergeleri]
   home: A8/10-frobenius-schur/03-fsi-indicator
   prerequisites: [irreducible-character, character-table, conjugacy-class]
 - id: real-type-representation
   term:
     en: representation of real type
     vi: biểu diễn kiểu thực
+    tr: gerçek tipli temsil
   forms:
     en: [real type, representations of real type]
     vi: [kiểu thực]
+    tr: [gerçek tip, gerçek tipli, gerçek tipli temsiller]
   home: A8/10-frobenius-schur/01-fsi-opening
   prerequisites: [irreducible-representation, irreducible-character]
 - id: complex-type-representation
   term:
     en: representation of complex type
     vi: biểu diễn kiểu phức
+    tr: karmaşık tipli temsil
   forms:
     en: [complex type, representations of complex type]
     vi: [kiểu phức]
+    tr: [karmaşık tip, karmaşık tipli, karmaşık tipli temsiller]
   home: A8/10-frobenius-schur/01-fsi-opening
   prerequisites: [irreducible-representation, irreducible-character]
 - id: quaternionic-type-representation
   term:
     en: representation of quaternionic type
     vi: biểu diễn kiểu quaternion
+    tr: kuaterniyonik tipli temsil
   forms:
     en: [quaternionic type, representations of quaternionic type]
     vi: [kiểu quaternion]
+    tr: [kuaterniyonik tip, kuaterniyonik tipli, kuaterniyonik tipli temsiller]
   home: A8/10-frobenius-schur/01-fsi-opening
   prerequisites: [irreducible-representation, irreducible-character, quaternion-algebra]
 - id: real-conjugacy-class
   term:
     en: real conjugacy class
     vi: lớp liên hợp thực
+    tr: gerçek eşlenik sınıfı
   forms:
     en: [real class, real classes, real element]
     vi: [lớp thực, phần tử thực]
+    tr: [gerçek sınıf, gerçek sınıflar, gerçek eleman]
   home: A8/10-frobenius-schur/05-fsi-real-classes
   prerequisites: [conjugacy-class]
 - id: schur-index
   term:
     en: Schur index
     vi: chỉ số Schur
+    tr: Schur indeksi
   forms:
     en: [Schur indices]
     vi: [các chỉ số Schur]
+    tr: [Schur indeksleri]
   home: A8/10-frobenius-schur/06-fsi-real-algebra
   prerequisites: [irreducible-character, group-algebra, division-algebra]
 - id: modular-representation
   term:
     en: modular representation
     vi: biểu diễn modular
+    tr: modüler temsil
   forms:
     en: [modular representations]
     vi: [các biểu diễn modular]
+    tr: [modüler temsiller]
   home: A8/11-modular-representations/index
   prerequisites: [group-representation, group-algebra, characteristic]
 - id: p-regular-element
   term:
     en: p-regular element
     vi: phần tử p-chính quy
+    tr: p-düzenli eleman
   forms:
     en: [p-regular elements]
     vi: [các phần tử p-chính quy]
+    tr: [p-düzenli elemanlar]
   home: A8/11-modular-representations/03-modr-count
   prerequisites: [order-of-element, conjugacy-class]
 - id: brauer-character
   term:
     en: Brauer character
     vi: đặc trưng Brauer
+    tr: Brauer karakteri
   forms:
     en: [Brauer characters]
     vi: [các đặc trưng Brauer]
+    tr: [Brauer karakterleri]
   home: A8/11-modular-representations/04-modr-brauer
   prerequisites: [p-regular-element, finite-field, cyclotomic-polynomial, eigenvalue]
 - id: reduction-of-representation
   term:
     en: reduction modulo p of a representation
     vi: rút gọn modulo p của một biểu diễn
+    tr: temsilin mod p indirgemesi
   forms:
     en: [reductions modulo p of a representation]
     vi: [các rút gọn modulo p của một biểu diễn]
+    tr: [temsilin mod p indirgemeleri]
   home: A8/11-modular-representations/04-modr-brauer
   prerequisites: [group-representation, finite-field, brauer-character]
 - id: decomposition-matrix
   term:
     en: decomposition matrix
     vi: ma trận phân tích
+    tr: ayrışım matrisi
   forms:
     en: [decomposition matrices]
     vi: [các ma trận phân tích]
+    tr: [ayrışım matrisleri]
   home: A8/11-modular-representations/05-modr-decomposition
   prerequisites: [irreducible-character, simple-module, composition-series, reduction-of-representation]
 - id: cartan-matrix-group
   term:
     en: Cartan matrix of a group algebra
     vi: ma trận Cartan của một đại số nhóm
+    tr: grup cebirinin Cartan matrisi
   forms:
     en: [Cartan invariants]
     vi: [các bất biến Cartan]
+    tr: [Cartan değişmezleri]
   home: A8/11-modular-representations/06-modr-cartan
   prerequisites: [principal-indecomposable-module, composition-series, decomposition-matrix]
 - id: block-of-group-algebra
   term:
     en: block of a group algebra
     vi: khối của một đại số nhóm
+    tr: grup cebirinin bloğu
   forms:
     en: [blocks of a group algebra]
     vi: [các khối của một đại số nhóm]
+    tr: [grup cebirinin blokları, blok, bloklar]
   home: A8/11-modular-representations/07-modr-blocks
   prerequisites: [group-algebra, idempotent-element, ideal]
 
@@ -6569,9 +6658,11 @@
   term:
     en: prime spectrum
     vi: phổ nguyên tố
+    tr: asal spektrum
   forms:
     en: [prime spectra, spectrum of a ring, spectra of rings, Spec]
     vi: [phổ của một vành]
+    tr: [asal spektrumlar, halkanın spektrumu, halkaların spektrumları, Spec]
   home: A7/01-prime-spectrum/01-prsp-opening
   prerequisites: [prime-ideal, commutative-ring]
   mathlib: PrimeSpectrum
@@ -6579,8 +6670,10 @@
   term:
     en: nilradical
     vi: căn lũy linh
+    tr: nilradikal
   forms:
     en: [nilradicals]
+    tr: [nilradikaller]
   home: A7/01-prime-spectrum/02-prsp-radical
   prerequisites: [nilpotent-element, ideal]
   mathlib: nilradical
@@ -6588,9 +6681,11 @@
   term:
     en: radical of an ideal
     vi: căn của iđêan
+    tr: idealin radikali
   forms:
     en: [radicals of ideals]
     vi: [căn của một iđêan]
+    tr: [ideallerin radikalleri]
   home: A7/01-prime-spectrum/02-prsp-radical
   prerequisites: [ideal, nilradical]
   mathlib: Ideal.radical
@@ -6598,9 +6693,11 @@
   term:
     en: radical ideal
     vi: iđêan căn
+    tr: radikal ideal
   forms:
     en: [radical ideals]
     vi: [các iđêan căn]
+    tr: [radikal idealler]
   home: A7/01-prime-spectrum/02-prsp-radical
   prerequisites: [radical-of-ideal]
   mathlib: Ideal.IsRadical
@@ -6608,9 +6705,11 @@
   term:
     en: reduced ring
     vi: vành rút gọn
+    tr: indirgenmiş halka
   forms:
     en: [reduced rings]
     vi: [các vành rút gọn]
+    tr: [indirgenmiş halkalar]
   home: A7/01-prime-spectrum/02-prsp-radical
   prerequisites: [nilradical]
   mathlib: IsReduced
@@ -6618,6 +6717,7 @@
   term:
     en: Zariski topology
     vi: tôpô Zariski
+    tr: Zariski topolojisi
   home: A7/01-prime-spectrum/03-prsp-zariski
   prerequisites: [prime-spectrum, topological-space]
   mathlib: PrimeSpectrum.zariskiTopology
@@ -6625,9 +6725,11 @@
   term:
     en: irreducible topological space
     vi: không gian tôpô bất khả quy
+    tr: indirgenemez topolojik uzay
   forms:
     en: [irreducible topological spaces, irreducible space, irreducible spaces]
     vi: [không gian bất khả quy]
+    tr: [indirgenemez topolojik uzaylar, indirgenemez uzay, indirgenemez uzaylar]
   home: A7/01-prime-spectrum/05-prsp-irreducible
   prerequisites: [topological-space]
   mathlib: IrreducibleSpace
@@ -6635,9 +6737,11 @@
   term:
     en: irreducible component
     vi: thành phần bất khả quy
+    tr: indirgenemez bileşen
   forms:
     en: [irreducible components]
     vi: [các thành phần bất khả quy]
+    tr: [indirgenemez bileşenler]
   home: A7/01-prime-spectrum/05-prsp-irreducible
   prerequisites: [irreducible-space]
   mathlib: irreducibleComponents
@@ -6645,9 +6749,11 @@
   term:
     en: generic point
     vi: điểm tổng quát
+    tr: jenerik nokta
   forms:
     en: [generic points]
     vi: [các điểm tổng quát]
+    tr: [jenerik noktalar]
   home: A7/01-prime-spectrum/05-prsp-irreducible
   prerequisites: [irreducible-space, top-closure]
   mathlib: IsGenericPoint
@@ -6655,9 +6761,11 @@
   term:
     en: minimal prime ideal
     vi: iđêan nguyên tố tối tiểu
+    tr: minimal asal ideal
   forms:
     en: [minimal prime ideals, minimal prime, minimal primes]
     vi: [các iđêan nguyên tố tối tiểu]
+    tr: [minimal asal idealler, minimal asal, minimal asallar]
   home: A7/01-prime-spectrum/05-prsp-irreducible
   prerequisites: [prime-ideal, irreducible-component]
   mathlib: minimalPrimes
@@ -6665,9 +6773,11 @@
   term:
     en: Noetherian topological space
     vi: không gian tôpô Noether
+    tr: Noether topolojik uzayı
   forms:
     en: [Noetherian topological spaces, Noetherian space, Noetherian spaces]
     vi: [không gian Noether]
+    tr: [Noether topolojik uzayları, Noether uzayı, Noether uzayları]
   home: A7/01-prime-spectrum/06-prsp-noetherian
   prerequisites: [topological-space, irreducible-component]
   mathlib: TopologicalSpace.NoetherianSpace
@@ -6675,18 +6785,22 @@
   term:
     en: chain of prime ideals
     vi: xích iđêan nguyên tố
+    tr: asal idealler zinciri
   forms:
     en: [chains of prime ideals]
     vi: [các xích iđêan nguyên tố]
+    tr: [asal idealler zincirleri]
   home: A7/01-prime-spectrum/07-prsp-dimension
   prerequisites: [prime-ideal]
 - id: krull-dimension
   term:
     en: Krull dimension
     vi: chiều Krull
+    tr: Krull boyutu
   forms:
     en: [Krull dimensions, dimension of a ring]
     vi: [chiều của một vành]
+    tr: [Krull boyutları, halkanın boyutu]
   home: A7/01-prime-spectrum/07-prsp-dimension
   prerequisites: [prime-chain]
   mathlib: ringKrullDim
@@ -6694,9 +6808,11 @@
   term:
     en: height of a prime ideal
     vi: độ cao của iđêan nguyên tố
+    tr: asal idealin yüksekliği
   forms:
     en: [heights of prime ideals]
     vi: [độ cao của một iđêan nguyên tố]
+    tr: [asal ideallerin yükseklikleri]
   home: A7/01-prime-spectrum/07-prsp-dimension
   prerequisites: [prime-chain]
   mathlib: Ideal.primeHeight
@@ -6704,9 +6820,11 @@
   term:
     en: localization of a ring
     vi: địa phương hóa của một vành
+    tr: halkanın yerelleştirmesi
   forms:
     en: [localizations of rings, localization at a prime ideal, localization at an element]
     vi: [địa phương hóa tại một iđêan nguyên tố, địa phương hóa tại một phần tử]
+    tr: [halkaların yerelleştirmeleri, asal idealde yerelleştirme, elemanda yerelleştirme, yerelleştirme]
   home: A7/02-localization/01-lclz-opening
   prerequisites: [multiplicative-set, ring-of-fractions]
   mathlib: Localization
@@ -6714,9 +6832,11 @@
   term:
     en: total ring of fractions
     vi: vành các thương toàn phần
+    tr: tam kesirler halkası
   forms:
     en: [total rings of fractions]
     vi: [các vành thương toàn phần]
+    tr: [tam kesirler halkaları]
   home: A7/02-localization/02-lclz-examples
   prerequisites: [ring-localization]
   mathlib: FractionRing
@@ -6724,9 +6844,11 @@
   term:
     en: extended ideal
     vi: iđêan mở rộng
+    tr: genişletilmiş ideal
   forms:
     en: [extended ideals, extension of an ideal]
     vi: [mở rộng của một iđêan]
+    tr: [genişletilmiş idealler, idealin genişletilmesi]
   home: A7/02-localization/03-lclz-ideals
   prerequisites: [ring-localization]
   mathlib: Ideal.map
@@ -6734,9 +6856,11 @@
   term:
     en: contracted ideal
     vi: iđêan co
+    tr: daraltılmış ideal
   forms:
     en: [contracted ideals, contraction of an ideal]
     vi: [co của một iđêan]
+    tr: [daraltılmış idealler, idealin daraltılması]
   home: A7/02-localization/03-lclz-ideals
   prerequisites: [ring-localization]
   mathlib: Ideal.comap
@@ -6744,18 +6868,22 @@
   term:
     en: local property
     vi: tính chất địa phương
+    tr: yerel özellik
   forms:
     en: [local properties]
     vi: [các tính chất địa phương]
+    tr: [yerel özellikler]
   home: A7/02-localization/05-lclz-local
   prerequisites: [ring-localization, localized-module]
 - id: module-annihilator
   term:
     en: annihilator of a module
     vi: linh hóa tử của một môđun
+    tr: modülün sıfırlayanı
   forms:
     en: [annihilators of modules]
     vi: [các linh hóa tử của môđun]
+    tr: [modüllerin sıfırlayanları]
   home: A7/02-localization/06-lclz-support
   prerequisites: [torsion-element]
   mathlib: Module.annihilator
@@ -6763,9 +6891,11 @@
   term:
     en: support of a module
     vi: giá của một môđun
+    tr: modülün desteği
   forms:
     en: [supports of modules]
     vi: [các giá của môđun]
+    tr: [modüllerin destekleri]
   home: A7/02-localization/06-lclz-support
   prerequisites: [localized-module, prime-spectrum]
   mathlib: Module.support
@@ -6773,9 +6903,11 @@
   term:
     en: residue field of a prime ideal
     vi: trường thặng dư của một iđêan nguyên tố
+    tr: asal idealin kalan sınıfı cismi
   forms:
     en: [residue fields of prime ideals]
     vi: [các trường thặng dư của iđêan nguyên tố]
+    tr: [asal ideallerin kalan sınıfı cisimleri, kalan sınıfı cismi]
   home: A7/02-localization/07-lclz-fibres
   prerequisites: [ring-localization, local-ring]
   mathlib: Ideal.ResidueField
@@ -6783,15 +6915,18 @@
   term:
     en: fibre of a ring homomorphism
     vi: thớ của một đồng cấu vành
+    tr: halka homomorfizmasının lifi
   forms:
     en: [fibres of ring homomorphisms]
     vi: [các thớ của đồng cấu vành]
+    tr: [halka homomorfizmalarının lifleri, lif]
   home: A7/02-localization/07-lclz-fibres
   prerequisites: [prime-spectrum, residue-field-of-prime]
 - id: lie-derived-series
   term:
     en: derived series of a Lie algebra
     vi: dãy dẫn xuất của đại số Lie
+    tr: Lie cebirinin türetilmiş serisi
   home: A9/03-nilpotent-solvable/02-nsol-solvable
   prerequisites: [derived-series]
   mathlib: LieAlgebra.derivedSeries
@@ -6799,9 +6934,11 @@
   term:
     en: solvable Lie algebra
     vi: đại số Lie giải được
+    tr: çözülebilir Lie cebiri
   forms:
     en: [solvable Lie algebras]
     vi: [các đại số Lie giải được]
+    tr: [çözülebilir Lie cebirleri]
   home: A9/03-nilpotent-solvable/02-nsol-solvable
   prerequisites: [lie-derived-series, solvable-group]
   mathlib: LieAlgebra.IsSolvable
@@ -6809,9 +6946,11 @@
   term:
     en: radical of a Lie algebra
     vi: căn của đại số Lie
+    tr: Lie cebirinin radikali
   forms:
     en: [solvable radical]
     vi: [căn giải được]
+    tr: [çözülebilir radikal]
   home: A9/03-nilpotent-solvable/02-nsol-solvable
   prerequisites: [solvable-lie-algebra]
   mathlib: LieAlgebra.radical
@@ -6819,6 +6958,7 @@
   term:
     en: lower central series of an algebra
     vi: dãy tâm dưới của đại số Lie
+    tr: cebirin alt merkezî serisi
   home: A9/03-nilpotent-solvable/03-nsol-nilpotent
   prerequisites: [lower-central-series]
   mathlib: LieModule.lowerCentralSeries
@@ -6826,9 +6966,11 @@
   term:
     en: nilpotent Lie algebra
     vi: đại số Lie lũy linh
+    tr: nilpotent Lie cebiri
   forms:
     en: [nilpotent Lie algebras]
     vi: [các đại số Lie lũy linh]
+    tr: [nilpotent Lie cebirleri]
   home: A9/03-nilpotent-solvable/03-nsol-nilpotent
   prerequisites: [lie-lower-central-series, nilpotent-group]
   mathlib: LieRing.IsNilpotent
@@ -6836,15 +6978,18 @@
   term:
     en: ad-nilpotent element
     vi: phần tử ad-lũy linh
+    tr: ad-nilpotent eleman
   forms:
     en: [ad-nilpotent, ad-nilpotent elements]
     vi: [ad-lũy linh]
+    tr: [ad-nilpotent, ad-nilpotent elemanlar]
   home: A9/03-nilpotent-solvable/03-nsol-nilpotent
   prerequisites: [nilpotent-operator]
 - id: engel-theorem
   term:
     en: Engel's theorem
     vi: định lý Engel
+    tr: Engel teoremi
   home: A9/03-nilpotent-solvable/04-nsol-engel
   prerequisites: [nilpotent-lie-algebra, ad-nilpotent-element, flag]
   mathlib: LieAlgebra.isNilpotent_iff_forall
@@ -6852,6 +6997,7 @@
   term:
     en: Lie's theorem
     vi: định lý Lie
+    tr: Lie teoremi
   home: A9/03-nilpotent-solvable/05-nsol-lie
   prerequisites: [solvable-lie-algebra, eigenvector, triangularizable]
   mathlib: LieModule.exists_nontrivial_weightSpace_of_isSolvable
@@ -6859,9 +7005,11 @@
   term:
     en: semisimple Lie algebra
     vi: đại số Lie nửa đơn
+    tr: yarı basit Lie cebiri
   forms:
     en: [semisimple Lie algebras]
     vi: [các đại số Lie nửa đơn]
+    tr: [yarı basit Lie cebirleri]
   home: A9/03-nilpotent-solvable/08-nsol-semisimple
   prerequisites: [lie-radical]
   mathlib: LieAlgebra.HasTrivialRadical
@@ -6869,9 +7017,11 @@
   term:
     en: Noetherian induction
     vi: quy nạp Noether
+    tr: Noether tümevarımı
   forms:
     en: [induction on ideals of a Noetherian ring]
     vi: [quy nạp trên các iđêan của vành Noether]
+    tr: [Noether halkasının idealleri üzerinde tümevarım]
   home: A7/03-noetherian-artinian/02-nart-noetherian
   prerequisites: [noetherian-ring]
   mathlib: IsNoetherian.induction
@@ -6879,9 +7029,11 @@
   term:
     en: structure theorem for Artinian rings
     vi: định lý cấu trúc cho vành Artin
+    tr: Artin halkaları için yapı teoremi
   forms:
     en: [structure theorem of Artinian rings]
     vi: [định lý cấu trúc của vành Artin]
+    tr: [Artin halkalarının yapı teoremi]
   home: A7/03-noetherian-artinian/06-nart-structure
   prerequisites: [artinian-ring, ring-chinese-remainder, ring-localization]
   mathlib: MaximalSpectrum.toPiLocalizationEquiv
@@ -6889,9 +7041,11 @@
   term:
     en: Artinian local ring
     vi: vành địa phương Artin
+    tr: yerel Artin halkası
   forms:
     en: [Artinian local rings]
     vi: [các vành địa phương Artin]
+    tr: [yerel Artin halkaları]
   home: A7/03-noetherian-artinian/07-nart-local
   prerequisites: [artinian-ring, local-ring]
 
@@ -6900,8 +7054,10 @@
   term:
     en: Lie algebra over a field
     vi: đại số Lie trên một trường
+    tr: cisim üzerinde Lie cebiri
   forms:
     en: [Lie algebras over a field]
+    tr: [cisim üzerinde Lie cebirleri]
   home: A9/01-lie-algebras/02-lalg-definition
   prerequisites: [vector-space, bilinear-map]
   mathlib: LieAlgebra
@@ -6909,18 +7065,22 @@
   term:
     en: structure constants
     vi: hằng số cấu trúc
+    tr: yapı sabitleri
   forms:
     en: [structure constant]
     vi: [các hằng số cấu trúc]
+    tr: [yapı sabiti]
   home: A9/01-lie-algebras/02-lalg-definition
   prerequisites: [lie-algebra-over-field, basis]
 - id: abelian-lie-algebra
   term:
     en: abelian Lie algebra
     vi: đại số Lie abel
+    tr: değişmeli Lie cebiri
   forms:
     en: [abelian Lie algebras]
     vi: [các đại số Lie abel]
+    tr: [değişmeli Lie cebirleri]
   home: A9/01-lie-algebras/02-lalg-definition
   prerequisites: [lie-algebra-over-field]
   mathlib: IsLieAbelian
@@ -6928,12 +7088,14 @@
   term:
     en: general linear Lie algebra
     vi: đại số Lie tuyến tính tổng quát
+    tr: genel doğrusal Lie cebiri
   home: A9/01-lie-algebras/03-lalg-classical
   prerequisites: [lie-algebra-over-field, linear-map]
 - id: special-linear-lie-algebra
   term:
     en: special linear Lie algebra
     vi: đại số Lie tuyến tính đặc biệt
+    tr: özel doğrusal Lie cebiri
   home: A9/01-lie-algebras/03-lalg-classical
   prerequisites: [general-linear-lie-algebra, trace]
   mathlib: LieAlgebra.SpecialLinear.sl
@@ -6941,9 +7103,11 @@
   term:
     en: orthogonal Lie algebra
     vi: đại số Lie trực giao
+    tr: ortogonal Lie cebiri
   forms:
     en: [orthogonal Lie algebras]
     vi: [các đại số Lie trực giao]
+    tr: [ortogonal Lie cebirleri]
   home: A9/01-lie-algebras/03-lalg-classical
   prerequisites: [general-linear-lie-algebra, bilinear-form]
   mathlib: LieAlgebra.Orthogonal.so
@@ -6951,9 +7115,11 @@
   term:
     en: symplectic Lie algebra
     vi: đại số Lie symplectic
+    tr: simplektik Lie cebiri
   forms:
     en: [symplectic Lie algebras]
     vi: [các đại số Lie symplectic]
+    tr: [simplektik Lie cebirleri]
   home: A9/01-lie-algebras/03-lalg-classical
   prerequisites: [general-linear-lie-algebra, alternating-form]
   mathlib: LieAlgebra.Symplectic.sp
@@ -6961,18 +7127,22 @@
   term:
     en: Heisenberg Lie algebra
     vi: đại số Lie Heisenberg
+    tr: Heisenberg Lie cebiri
   forms:
     en: [Heisenberg algebra]
     vi: [đại số Heisenberg]
+    tr: [Heisenberg cebiri]
   home: A9/01-lie-algebras/03-lalg-classical
   prerequisites: [general-linear-lie-algebra]
 - id: lie-subalgebra
   term:
     en: Lie subalgebra
     vi: đại số Lie con
+    tr: Lie alt cebiri
   forms:
     en: [Lie subalgebras]
     vi: [các đại số Lie con]
+    tr: [Lie alt cebirleri]
   home: A9/01-lie-algebras/04-lalg-ideals
   prerequisites: [lie-algebra-over-field]
   mathlib: LieSubalgebra
@@ -6980,9 +7150,11 @@
   term:
     en: Lie ideal
     vi: iđêan Lie
+    tr: Lie ideali
   forms:
     en: [Lie ideals, ideal of a Lie algebra]
     vi: [các iđêan Lie, iđêan của đại số Lie]
+    tr: [Lie idealleri, Lie cebirinin ideali]
   home: A9/01-lie-algebras/04-lalg-ideals
   prerequisites: [lie-subalgebra]
   mathlib: LieIdeal
@@ -6990,12 +7162,14 @@
   term:
     en: quotient Lie algebra
     vi: đại số Lie thương
+    tr: bölüm Lie cebiri
   home: A9/01-lie-algebras/04-lalg-ideals
   prerequisites: [lie-ideal, quotient-space]
 - id: center-of-lie-algebra
   term:
     en: center of a Lie algebra
     vi: tâm của đại số Lie
+    tr: Lie cebirinin merkezi
   home: A9/01-lie-algebras/04-lalg-ideals
   prerequisites: [lie-ideal]
   mathlib: LieAlgebra.center
@@ -7003,15 +7177,18 @@
   term:
     en: derived algebra
     vi: đại số dẫn xuất
+    tr: türetilmiş cebir
   home: A9/01-lie-algebras/04-lalg-ideals
   prerequisites: [lie-ideal]
 - id: simple-lie-algebra
   term:
     en: simple Lie algebra
     vi: đại số Lie đơn
+    tr: basit Lie cebiri
   forms:
     en: [simple Lie algebras]
     vi: [các đại số Lie đơn]
+    tr: [basit Lie cebirleri]
   home: A9/01-lie-algebras/04-lalg-ideals
   prerequisites: [lie-ideal]
   mathlib: LieAlgebra.IsSimple
@@ -7019,9 +7196,11 @@
   term:
     en: homomorphism of Lie algebras
     vi: đồng cấu đại số Lie
+    tr: Lie cebirlerinin homomorfizması
   forms:
     en: [Lie algebra homomorphism, isomorphism of Lie algebras]
     vi: [đẳng cấu đại số Lie]
+    tr: [Lie cebiri homomorfizması, Lie cebirlerinin izomorfizması]
   home: A9/01-lie-algebras/05-lalg-homomorphisms
   prerequisites: [lie-algebra-over-field, linear-map]
   mathlib: LieHom
@@ -7029,9 +7208,11 @@
   term:
     en: derivation of a Lie algebra
     vi: phép suy dẫn của đại số Lie
+    tr: Lie cebirinin türetmesi
   forms:
     en: [derivations of a Lie algebra]
     vi: [phép suy dẫn]
+    tr: [Lie cebirinin türetmeleri, türetme, türetmeler]
   home: A9/01-lie-algebras/06-lalg-derivations
   prerequisites: [lie-algebra-over-field]
   mathlib: LieDerivation
@@ -7039,9 +7220,11 @@
   term:
     en: inner derivation
     vi: phép suy dẫn trong
+    tr: iç türetme
   forms:
     en: [inner derivations]
     vi: [các phép suy dẫn trong]
+    tr: [iç türetmeler]
   home: A9/01-lie-algebras/06-lalg-derivations
   prerequisites: [lie-derivation]
   mathlib: LieDerivation.ad
@@ -7049,6 +7232,7 @@
   term:
     en: adjoint representation
     vi: biểu diễn phụ hợp
+    tr: adjoint temsil
   home: A9/01-lie-algebras/07-lalg-representations
   prerequisites: [lie-representation]
   mathlib: LieAlgebra.ad
@@ -7056,18 +7240,22 @@
   term:
     en: representation of a Lie algebra
     vi: biểu diễn của đại số Lie
+    tr: Lie cebirinin temsili
   forms:
     en: [representations of a Lie algebra, Lie algebra representation]
     vi: [các biểu diễn của đại số Lie]
+    tr: [Lie cebirinin temsilleri, Lie cebiri temsili]
   home: A9/01-lie-algebras/07-lalg-representations
   prerequisites: [lie-algebra-homomorphism, general-linear-lie-algebra]
 - id: lie-module
   term:
     en: Lie module
     vi: môđun Lie
+    tr: Lie modülü
   forms:
     en: [Lie modules, module of a Lie algebra]
     vi: [các môđun Lie, môđun của đại số Lie]
+    tr: [Lie modülleri, Lie cebirinin modülü]
   home: A9/01-lie-algebras/07-lalg-representations
   prerequisites: [lie-algebra-over-field]
   mathlib: LieModule
@@ -7075,9 +7263,11 @@
   term:
     en: irreducible Lie module
     vi: môđun Lie bất khả quy
+    tr: indirgenemez Lie modülü
   forms:
     en: [irreducible Lie modules]
     vi: [các môđun Lie bất khả quy]
+    tr: [indirgenemez Lie modülleri]
   home: A9/01-lie-algebras/07-lalg-representations
   prerequisites: [lie-module]
   mathlib: LieModule.IsIrreducible
@@ -7085,9 +7275,11 @@
   term:
     en: trace form
     vi: dạng vết
+    tr: iz formu
   forms:
     en: [trace forms, trace form of a representation]
     vi: [các dạng vết, dạng vết của một biểu diễn]
+    tr: [iz formları, temsilin iz formu]
   home: A9/04-killing-form/02-kill-trace-forms
   prerequisites: [bilinear-form]
   mathlib: LieModule.traceForm
@@ -7095,18 +7287,22 @@
   term:
     en: invariant bilinear form
     vi: dạng song tuyến bất biến
+    tr: değişmez çift doğrusal form
   forms:
     en: [invariant bilinear forms, invariant form, invariant forms, associative bilinear form]
     vi: [các dạng song tuyến bất biến, dạng bất biến]
+    tr: [değişmez çift doğrusal formlar, değişmez form, değişmez formlar]
   home: A9/04-killing-form/02-kill-trace-forms
   prerequisites: [bilinear-form]
 - id: killing-form
   term:
     en: Killing form
     vi: dạng Killing
+    tr: Killing formu
   forms:
     en: [Killing forms]
     vi: [các dạng Killing]
+    tr: [Killing formları]
   home: A9/04-killing-form/02-kill-trace-forms
   prerequisites: [trace-form, invariant-bilinear-form]
   mathlib: killingForm
@@ -7114,9 +7310,11 @@
   term:
     en: Cartan's criterion for solvability
     vi: tiêu chuẩn Cartan cho tính giải được
+    tr: çözülebilirlik için Cartan ölçütü
   forms:
     en: [Cartan's criterion for solvable Lie algebras]
     vi: [tiêu chuẩn giải được của Cartan]
+    tr: [çözülebilir Lie cebirleri için Cartan ölçütü]
   home: A9/04-killing-form/04-kill-solvability
   prerequisites: [trace-form, solvable-lie-algebra, engel-theorem]
   mathlib: LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero
@@ -7124,9 +7322,11 @@
   term:
     en: Cartan's criterion for semisimplicity
     vi: tiêu chuẩn Cartan cho tính nửa đơn
+    tr: yarı basitlik için Cartan ölçütü
   forms:
     en: [Cartan's criterion for semisimple Lie algebras]
     vi: [tiêu chuẩn nửa đơn của Cartan]
+    tr: [yarı basit Lie cebirleri için Cartan ölçütü]
   home: A9/04-killing-form/05-kill-semisimplicity
   prerequisites: [killing-form, semisimple-lie-algebra, nondegenerate-form]
   mathlib: LieAlgebra.hasTrivialRadical_iff_isKilling
@@ -7134,9 +7334,11 @@
   term:
     en: primitive vector
     vi: vectơ nguyên thủy
+    tr: ilkel vektör
   forms:
     en: [primitive vectors]
     vi: [các vectơ nguyên thủy]
+    tr: [ilkel vektörler]
   home: A9/02-sl2-representations/02-sltw-weights
   prerequisites: [lie-module, eigenvector, special-linear-lie-algebra]
   mathlib: IsSl2Triple.HasPrimitiveVectorWith
@@ -7144,9 +7346,11 @@
   term:
     en: sl2-triple
     vi: bộ ba sl2
+    tr: sl2-üçlüsü
   forms:
     en: [sl2-triples]
     vi: [các bộ ba sl2]
+    tr: [sl2-üçlüleri]
   home: A9/02-sl2-representations/05-sltw-triples
   prerequisites: [special-linear-lie-algebra, lie-algebra-homomorphism]
   mathlib: IsSl2Triple
@@ -7154,35 +7358,44 @@
   term:
     en: Clebsch-Gordan formula
     vi: công thức Clebsch-Gordan
+    tr: Clebsch-Gordan formülü
   forms:
     en: [Clebsch-Gordan rule]
     vi: [quy tắc Clebsch-Gordan]
+    tr: [Clebsch-Gordan kuralı]
   home: A9/02-sl2-representations/06-sltw-tensor
   prerequisites: [tensor-product, irreducible-lie-module, primitive-vector]
 - id: abstract-jordan-decomposition
   term:
     en: abstract Jordan decomposition
+    tr: soyut Jordan ayrışımı
   forms:
     en: [abstract Jordan decompositions]
+    tr: [soyut Jordan ayrışımları]
   home: A9/05-semisimple-weyl/02-ssla-jordan
   prerequisites: [semisimple-lie-algebra, jordan-chevalley-decomposition, lie-derivation]
 - id: semisimple-element-lie
   term:
     en: semisimple element of a Lie algebra
+    tr: Lie cebirinin yarı basit elemanı
   forms:
     en: [semisimple elements of a Lie algebra, ad-semisimple element, ad-semisimple elements]
+    tr: [Lie cebirinin yarı basit elemanları, ad-yarı basit eleman, ad-yarı basit elemanlar]
   home: A9/05-semisimple-weyl/02-ssla-jordan
   prerequisites: [semisimple-lie-algebra, diagonalizable]
 - id: casimir-element
   term:
     en: Casimir element
+    tr: Casimir elemanı
   forms:
     en: [Casimir elements, Casimir operator, Casimir operators]
+    tr: [Casimir elemanları, Casimir operatörü, Casimir operatörleri]
   home: A9/05-semisimple-weyl/04-ssla-casimir
   prerequisites: [invariant-bilinear-form, dual-basis, lie-module]
 - id: weyl-complete-reducibility
   term:
     en: Weyl's theorem on complete reducibility
+    tr: tam indirgenebilirlik üzerine Weyl teoremi
   forms:
     en: [Weyl's complete reducibility theorem]
   home: A9/05-semisimple-weyl/05-ssla-weyl
@@ -7192,9 +7405,11 @@
   term:
     en: universal enveloping algebra
     vi: đại số bao phổ dụng
+    tr: evrensel zarf cebiri
   forms:
     en: [universal enveloping algebras, enveloping algebra, enveloping algebras]
     vi: [các đại số bao phổ dụng, đại số bao]
+    tr: [evrensel zarf cebirleri, zarf cebiri, zarf cebirleri]
   home: A9/10-enveloping-pbw/02-pbw-universal
   prerequisites: [lie-algebra-over-field, tensor-algebra]
   mathlib: UniversalEnvelopingAlgebra
@@ -7202,45 +7417,55 @@
   term:
     en: filtered algebra
     vi: đại số lọc
+    tr: filtrelenmiş cebir
   forms:
     en: [filtered algebras, filtration of an algebra]
     vi: [các đại số lọc, lọc của một đại số]
+    tr: [filtrelenmiş cebirler, cebirin filtrasyonu]
   home: A9/10-enveloping-pbw/03-pbw-filtrations
   prerequisites: [algebra-over-ring]
 - id: associated-graded-algebra
   term:
     en: associated graded algebra
     vi: đại số phân bậc liên kết
+    tr: ilişkili dereceli cebir
   forms:
     en: [associated graded algebras]
     vi: [các đại số phân bậc liên kết]
+    tr: [ilişkili dereceli cebirler]
   home: A9/10-enveloping-pbw/03-pbw-filtrations
   prerequisites: [filtered-algebra]
 - id: pbw-theorem
   term:
     en: Poincaré-Birkhoff-Witt theorem
     vi: định lý Poincaré-Birkhoff-Witt
+    tr: Poincaré-Birkhoff-Witt teoremi
   forms:
     en: [PBW theorem]
     vi: [định lý PBW]
+    tr: [PBW teoremi]
   home: A9/10-enveloping-pbw/04-pbw-theorem
   prerequisites: [universal-enveloping-algebra, associated-graded-algebra, symmetric-algebra]
 - id: pbw-basis
   term:
     en: PBW basis
     vi: cơ sở PBW
+    tr: PBW tabanı
   forms:
     en: [PBW bases]
     vi: [các cơ sở PBW]
+    tr: [PBW tabanları]
   home: A9/10-enveloping-pbw/04-pbw-theorem
   prerequisites: [pbw-theorem]
 - id: free-lie-algebra
   term:
     en: free Lie algebra
     vi: đại số Lie tự do
+    tr: serbest Lie cebiri
   forms:
     en: [free Lie algebras]
     vi: [các đại số Lie tự do]
+    tr: [serbest Lie cebirleri]
   home: A9/10-enveloping-pbw/06-pbw-free
   prerequisites: [lie-algebra-over-field, free-algebra]
   mathlib: FreeLieAlgebra

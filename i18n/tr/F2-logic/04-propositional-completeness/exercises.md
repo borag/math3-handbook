@@ -95,7 +95,7 @@ Burada bir çizge, bir sayılabilir $V$ köşe kümesi ile bir $E$ ayrıt kümes
 $\models \varphi \to \psi$ olsun ve $q_1, \dots, q_m$, hem $\varphi$'de hem $\psi$'de bulunan değişkenler olsun. Bir ara formül, değişkenleri $q_1, \dots, q_m$ arasında olan ve $\models \varphi \to \chi$ ile $\models \chi \to \psi$ koşullarını sağlayan bir $\chi$ formülüdür. $\neg \bot$ için $\top$ yazın.
 
 1. $p$ değişkeni $\varphi$'de bulunsun, $\psi$'de bulunmasın. @sec:plf-substitution kısmındaki yerine koymayla $\varphi' = \varphi[\top/p] \vee \varphi[\bot/p]$ olsun. $\models \varphi \to \varphi'$ ve $\models \varphi' \to \psi$ olduğunu gösterin.
-2. 1. maddedeki adımı, $\varphi$'nin $\psi$'de bulunmayan her değişkeni için yineleyin ve bir ara formülün var olduğu sonucuna varın.
+2. 1\. maddedeki adımı, $\varphi$'nin $\psi$'de bulunmayan her değişkeni için yineleyin ve bir ara formülün var olduğu sonucuna varın.
 3. $\varphi$ ve $\psi$'nin ortak değişkeni yoksa ara formül nedir?
 :::
 
@@ -104,7 +104,7 @@ Bu alıştırma her totolojinin bir türetimini kurar ve böylece zayıf tamlı�
 
 1. $\varphi$'nin değişkenleri $p_1, \dots, p_n$ olsun. $\varphi$ üzerinde tümevarımla her $v$ için $p_1^v, \dots, p_n^v \vdash \varphi^v$ olduğunu gösterin.
 2. $\varphi$ bir totoloji olsun. $p_n \vee \neg p_n$ üzerinde ${\vee}\mathrm{E}$ kullanarak (@prop:pnd-excluded-middle) her $v$ için $p_1^v, \dots, p_{n - 1}^v \vdash \varphi$ olduğunu gösterin. Bunu yineleyin ve $\vdash \varphi$ sonucuna varın.
-3. 2. madde, $n$ değişken için 1. maddenin kaç türetimini kullanır?
+3. 2\. madde, $n$ değişken için 1. maddenin kaç türetimini kullanır?
 :::
 
 ::: exercise exr:psc-craig {level=4 source=craig1957}

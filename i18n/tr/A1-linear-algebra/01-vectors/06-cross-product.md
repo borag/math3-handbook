@@ -36,7 +36,7 @@ $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbb{R}^3$ içinde vektörler ve $
 :::
 
 ::: proof
-1. kural için tanımda $\mathbf{u}$ ve $\mathbf{v}$ yerlerini değiştirin: 1. eleman $v_2 u_3 - v_3 u_2 = -(u_2 v_3 - u_3 v_2)$ olur ve diğer iki elemanın işareti de aynı biçimde değişir. $\mathbf{v} = \mathbf{u}$ alınca $\mathbf{u} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{u})$ elde edilir, yani $\mathbf{u} \times \mathbf{u} = \mathbf{0}$ olur. 2. ve 3. kurallar geçerlidir, çünkü $\mathbf{u} \times \mathbf{v}$ vektörünün her elemanı $\pm u_i v_j$ çarpımlarının toplamıdır ve böyle bir ifade $\mathbf{u}$'ya göre doğrusaldır: örneğin $(u_2 + v_2) w_3 - (u_3 + v_3) w_2 = (u_2 w_3 - u_3 w_2) + (v_2 w_3 - v_3 w_2)$.
+1\. kural için tanımda $\mathbf{u}$ ve $\mathbf{v}$ yerlerini değiştirin: 1. eleman $v_2 u_3 - v_3 u_2 = -(u_2 v_3 - u_3 v_2)$ olur ve diğer iki elemanın işareti de aynı biçimde değişir. $\mathbf{v} = \mathbf{u}$ alınca $\mathbf{u} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{u})$ elde edilir, yani $\mathbf{u} \times \mathbf{u} = \mathbf{0}$ olur. 2. ve 3. kurallar geçerlidir, çünkü $\mathbf{u} \times \mathbf{v}$ vektörünün her elemanı $\pm u_i v_j$ çarpımlarının toplamıdır ve böyle bir ifade $\mathbf{u}$'ya göre doğrusaldır: örneğin $(u_2 + v_2) w_3 - (u_3 + v_3) w_2 = (u_2 w_3 - u_3 w_2) + (v_2 w_3 - v_3 w_2)$.
 :::
 
 ## Ortogonallik ve alan
@@ -53,18 +53,18 @@ $\mathbf{u}$ ve $\mathbf{v}$, $\mathbf{0}$'dan farklıysa ve $\theta$ aralarınd
 :::
 
 ::: proof
-1. kısım için açın:
+1\. kısım için açın:
 $$ (\mathbf{u} \times \mathbf{v}) \cdot \mathbf{u} = (u_2 v_3 - u_3 v_2) u_1 + (u_3 v_1 - u_1 v_3) u_2 + (u_1 v_2 - u_2 v_1) u_3 . $$
 Altı çarpım ikişer ikişer birbirini götürür: $u_1 u_2 v_3$ ile $-u_1 u_2 v_3$ gibi. $\mathbf{v}$ ile çarpım aynı sayımla ya da @prop:cross-rules içindeki 1. kuralla 0'dır, çünkü $(\mathbf{u} \times \mathbf{v}) \cdot \mathbf{v} = -(\mathbf{v} \times \mathbf{u}) \cdot \mathbf{v}$.
 
-2. kısım için sol taraf, üç $i < j$ yer çiftinin $(u_i v_j - u_j v_i)^2$ karelerinin toplamıdır. Sağ tarafta çarpımları açın:
+2\. kısım için sol taraf, üç $i < j$ yer çiftinin $(u_i v_j - u_j v_i)^2$ karelerinin toplamıdır. Sağ tarafta çarpımları açın:
 $$ \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 - (\mathbf{u} \cdot \mathbf{v})^2 = \sum_{i, j} u_i^2 v_j^2 - \sum_{i, j} u_i v_i u_j v_j . $$
 $i = j$ olan terimler birbirini götürür. Her $i < j$ çifti $u_i^2 v_j^2 + u_j^2 v_i^2 - 2 u_i v_i u_j v_j = (u_i v_j - u_j v_i)^2$ terimini korur, böylece iki taraf eşit olur.
 
 Alan için @def:angle, $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$ eşitliğini verir ve 2. kısım $\lVert \mathbf{u} \times \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 (1 - \cos^2\theta) = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 \sin^2\theta$ olur. $0 \leq \theta \leq \pi$ olduğundan $\sin\theta \geq 0$'dır ve karekök alabiliriz. Paralelkenarın tabanı $\lVert \mathbf{u} \rVert$, yüksekliği $\lVert \mathbf{v} \rVert \sin\theta$ olduğundan bu değer alanıdır.
 :::
 
-2. kısım [Lagrange özdeşliği]{.idx}dir. @thm:cauchy-schwarz ile birlikte bu özdeşlik, $(1, 2, 3)$ ve $(2, 4, 6)$ örneğindeki gibi, $\mathbf{u} \times \mathbf{v} = \mathbf{0}$ olmasının ancak ve ancak vektörlerden biri ötekinin katı olduğunda gerçekleştiğini gösterir.
+2\. kısım [Lagrange özdeşliği]{.idx}dir. @thm:cauchy-schwarz ile birlikte bu özdeşlik, $(1, 2, 3)$ ve $(2, 4, 6)$ örneğindeki gibi, $\mathbf{u} \times \mathbf{v} = \mathbf{0}$ olmasının ancak ve ancak vektörlerden biri ötekinin katı olduğunda gerçekleştiğini gösterir.
 
 ::: lean prop:cross-orthogonal
 :::

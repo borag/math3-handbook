@@ -54,7 +54,7 @@ $A$, $B$, $C$ aynı doğru üzerinde olmayan üç nokta olsun.
 :::
 
 ::: proof
-2. maddeyi ispatlarız; 1. madde $g = \mathrm{id}$ halidir. $X$ bir nokta olsun ve $f(X) \ne g(X)$ olduğunu varsayalım. $f(X)$'in $f(A)$, $f(B)$, $f(C)$'ye uzaklıkları $|XA|$, $|XB|$, $|XC|$'dir. $g(X)$'in $g(A) = f(A)$, $g(B) = f(B)$, $g(C) = f(C)$'ye uzaklıkları da aynıdır. Yani $f(A)$, $f(B)$, $f(C)$ noktalarının her biri $f(X)$'e ve $g(X)$'e aynı uzaklıktadır. @lem:ipl-bisector gereğince hepsi $f(X)$ ve $g(X)$ noktalarının orta dikmesi üzerindedir. $A$, $B$, $C$ aynı doğru üzerinde olmadığından bu, @lem:ipl-lines-to-lines lemmasının 2. maddesiyle çelişir.
+2\. maddeyi ispatlarız; 1. madde $g = \mathrm{id}$ halidir. $X$ bir nokta olsun ve $f(X) \ne g(X)$ olduğunu varsayalım. $f(X)$'in $f(A)$, $f(B)$, $f(C)$'ye uzaklıkları $|XA|$, $|XB|$, $|XC|$'dir. $g(X)$'in $g(A) = f(A)$, $g(B) = f(B)$, $g(C) = f(C)$'ye uzaklıkları da aynıdır. Yani $f(A)$, $f(B)$, $f(C)$ noktalarının her biri $f(X)$'e ve $g(X)$'e aynı uzaklıktadır. @lem:ipl-bisector gereğince hepsi $f(X)$ ve $g(X)$ noktalarının orta dikmesi üzerindedir. $A$, $B$, $C$ aynı doğru üzerinde olmadığından bu, @lem:ipl-lines-to-lines lemmasının 2. maddesiyle çelişir.
 :::
 
 @fig:ipl-three-point içindeki resim bu gerekçeyi gösterir. Dördüncü bir $X$ noktasının görüntüsü, merkezleri $f(A)$, $f(B)$, $f(C)$ olan üç çember üzerindedir. İki çember en çok iki noktada kesişir. Bu noktalar, merkezlerin doğrusuna göre birbirinin ayna görüntüsüdür ve üçüncü çember bunlardan birini seçer.

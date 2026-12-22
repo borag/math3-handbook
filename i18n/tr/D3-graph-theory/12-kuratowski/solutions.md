@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:kur-kuratowski
 1. $H_2$ çiziminin, $xy$ ayrıtında $H_1$'in bir yüzüne konduğu adım. $H_2$ çiziminin tamamı $xy$'nin bir yanında kalmalıdır, böylece $xy$'nin yanında $H_1$'in bir yüzüne sığar.
-2. 1. durum, çünkü iki köşe de $P_i$ yolu üzerindedir.
+2. 1\. durum, çünkü iki köşe de $P_i$ yolu üzerindedir.
 3. $G/e - z$ çizgesinde $z$'nin çevresindeki yüz bir $C$ döngüsüyle sınırlanmalıdır. $G/e$ 3-bağlantılı olduğunda $G/e - z$ 2-bağlantılı olur, bu yüzden bu, @prop:kur-face-cycles ile sağlanır.
 :::
 

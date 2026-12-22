@@ -49,7 +49,7 @@ $W + h(y)$'nin dağılımı $N(h(y), v)$'dir, yani bu, @eq:cexp-regular eşitli�
 
 $m = 1$ ve korelasyonu $\rho$ olan standart değişkenler için $a = \rho$ ve $v = 1 - \rho^2$ bulunur. $\rho = 0.8$ için bu, tablodaki doğru ve @fig:cexp-gaussian içindeki $0.36$ varyansıdır. Koşullu varyans $v$, $y$'ye bağlı değildir ve $c = 0$ olmadıkça $\operatorname{Var} X$'ten küçüktür. Gauss bir ölçüm her zaman yardımcı olur ve ne gösterirse göstersin aynı miktarda yardımcı olur.
 
-1. madde daha fazlasını gösterir. $\mathbb{E}[X \mid Y]$, $Y$'ye göre afin olduğu için @thm:cexp-l2-projection izdüşümünün tüm $L^2(\sigma(Y))$ üzerindeki hâli ile $1, Y_1, \ldots, Y_m$ tarafından gerilen $m + 1$ boyutlu uzay üzerindeki hâli aynıdır. Gauss vektörlerinde en iyi tahmin, en iyi afin tahmindir ve onu doğrusal cebir hesaplar.
+1\. madde daha fazlasını gösterir. $\mathbb{E}[X \mid Y]$, $Y$'ye göre afin olduğu için @thm:cexp-l2-projection izdüşümünün tüm $L^2(\sigma(Y))$ üzerindeki hâli ile $1, Y_1, \ldots, Y_m$ tarafından gerilen $m + 1$ boyutlu uzay üzerindeki hâli aynıdır. Gauss vektörlerinde en iyi tahmin, en iyi afin tahmindir ve onu doğrusal cebir hesaplar.
 
 ## Kalman filtresi
 

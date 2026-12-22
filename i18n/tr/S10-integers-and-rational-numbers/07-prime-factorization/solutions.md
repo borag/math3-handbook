@@ -125,7 +125,7 @@ $360 = 2^3 \times 3^2 \times 5$. Tek sayı olan bir bölende 2 çarpanı yoktur,
 :::
 
 ::: hint exr:prm-endless
-1. bentte 2, 3, 5 ve 7 asal sayılarının her biri çarpımı böler; bu yüzden çarpımın 1 fazlasını böldüğünde kalan 1 olur. 2. bentte @prop:prm-prime-divisor kullanın.
+1\. bentte 2, 3, 5 ve 7 asal sayılarının her biri çarpımı böler; bu yüzden çarpımın 1 fazlasını böldüğünde kalan 1 olur. 2. bentte @prop:prm-prime-divisor kullanın.
 :::
 
 ::: solution exr:prm-endless

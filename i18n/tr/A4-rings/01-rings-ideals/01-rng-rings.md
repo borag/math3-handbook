@@ -66,9 +66,9 @@ $R$ bir halka ve $a, b, c \in R$ olsun. O zaman:
 
 ::: proof
 1. Dağılma özelliğine göre $0a = (0 + 0)a = 0a + 0a$. İki tarafa $-(0a)$ ekleyin: $0 = 0a$ bulunur. $a0 = 0$ ispatı, öbür dağılma özelliğiyle aynıdır.
-2. 1. maddeye göre $ab + (-a)b = (a + (-a))b = 0b = 0$. Demek ki $(-a)b$, $ab$'nin toplamsal tersidir ve bu ters $(R, +)$ grubunda tektir. Böylece $(-a)b = -(ab)$. Aynı biçimde $a(-b) = -(ab)$.
-3. 2. maddeyi iki kez kullanırsak $(-a)(-b) = -(a(-b)) = -(-(ab)) = ab$.
-4. 2. maddeye göre $(-1)a = -(1a) = -a$.
+2. 1\. maddeye göre $ab + (-a)b = (a + (-a))b = 0b = 0$. Demek ki $(-a)b$, $ab$'nin toplamsal tersidir ve bu ters $(R, +)$ grubunda tektir. Böylece $(-a)b = -(ab)$. Aynı biçimde $a(-b) = -(ab)$.
+3. 2\. maddeyi iki kez kullanırsak $(-a)(-b) = -(a(-b)) = -(-(ab)) = ab$.
+4. 2\. maddeye göre $(-1)a = -(1a) = -a$.
 5. $1 = 0$ ise 1. maddeye göre her $a$ için $a = 1a = 0a = 0$.
 6. Dağılma özelliği ve 2. maddeye göre $a(b - c) = ab + a(-c) = ab - ac$. İkinci kural benzerdir.
 :::

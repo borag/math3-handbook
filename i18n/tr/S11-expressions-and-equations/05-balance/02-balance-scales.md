@@ -63,7 +63,7 @@ Bir torba 3 kilogram gelir.
 Pazarcının bilmecesi, dengedeki dört terazi olarak. Her terazide üzeri çizili nesneler, bir sonraki teraziyi elde etmek için her iki kefeden de alınır. (c)'den (d)'ye geçerken her iki kefe de yarıya bölünür.
 :::
 
-1. adımda her iki kefeden de birer kutu aldık. Kutunun ağırlığı bilinmiyor ama iki kefedeki ağırlığı aynıdır. Bu yüzden, her iki taraftan da aldığımız sürece bilinmeyen bir ağırlığı çıkarabiliriz.
+1\. adımda her iki kefeden de birer kutu aldık. Kutunun ağırlığı bilinmiyor ama iki kefedeki ağırlığı aynıdır. Bu yüzden, her iki taraftan da aldığımız sürece bilinmeyen bir ağırlığı çıkarabiliriz.
 
 ## Terazinin sınırı
 
@@ -75,6 +75,6 @@ Bir öğrenci $2x + 3 = 9$ denklemini çözerken bir sonraki satıra $2x = 9$ ya
 
 ::: check chk:bal-scales
 1. Bir terazinin sol kefesinde 4 kutu ve 2 birim, sağ kefesinde 2 kutu ve 8 birim var. Denklemi yazın.
-2. 1. sorudaki denklemi her iki kefede hamleler yaparak çözün. Cevabınızı kontrol edin.
-3. 1. sorudaki denklem için, her kutu 1 gelirse hangi kefe aşağı iner?
+2. 1\. sorudaki denklemi her iki kefede hamleler yaparak çözün. Cevabınızı kontrol edin.
+3. 1\. sorudaki denklem için, her kutu 1 gelirse hangi kefe aşağı iner?
 :::
