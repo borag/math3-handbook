@@ -12,7 +12,7 @@ J. von Neumann ve H. Goldstine, ilk elektronik bilgisayarlar için matris tersin
 
 Sayısal çalışmalar için norm teorisi Almanya'da F. Bauer çevresinde gelişti. F. Bauer, J. Stoer ve C. Witzgall mutlak ve monoton normları inceledi ve @prop:cond-absolute-monotone önermesini ispatladı [@bauerstoerwitzgall1961]. Bauer'in en iyi ölçeklenmiş matrisler üzerine makalesi [@bauer1963] @thm:cond-bauer-scaling teoremini içerir. N. Gastinel tekilliğe uzaklığı tezinde buldu, W. Kahan ise teoremi her operatör normu için kısa bir ispatla verdi [@kahan1966]. R. Skeel, ölçeklemenin ve yinelemeli iyileştirmenin neden işe yaradığını açıklamak için bileşen bazında koşul sayılarını ortaya koydu [@skeel1979].
 
-Yalnızca tekil değerlere bağlı normlar, onları 1937'de simetrik ölçü fonksiyonlarıyla tanımlayan von Neumann'a dayanır. Ky Fan, normlarının arkasındaki maksimum ilkelerini ispatladı [@fan1951], R. Schatten ise 1950'den itibaren kendi adını taşıyan normları inceledi. Vandermonde matrislerinin koşul sayılarının büyümesini W. Gautschi buldu [@gautschi1974], gerçek düğümler için üstel alt sınırı B. Beckermann ispatladı [@beckermann2000]. N. Higham'ın kitabı [@higham2002] bu teoriyi tarihçesiyle birlikte toplar.
+Yalnızca tekil değerlere bağlı normlar, onları 1937'de simetrik ayar fonksiyonlarıyla tanımlayan von Neumann'a dayanır. Ky Fan, normlarının arkasındaki maksimum ilkelerini ispatladı [@fan1951], R. Schatten ise 1950'den itibaren kendi adını taşıyan normları inceledi. Vandermonde matrislerinin koşul sayılarının büyümesini W. Gautschi buldu [@gautschi1974], gerçek düğümler için üstel alt sınırı B. Beckermann ispatladı [@beckermann2000]. N. Higham'ın kitabı [@higham2002] bu teoriyi tarihçesiyle birlikte toplar.
 
 ## Buradan nereye
 
