@@ -16,7 +16,7 @@ $S$ tersinir olduğu için her doğru tek bir noktanın kutup doğrusudur: $[l]$
 
 ::: proposition prop:pmap-polar-symmetry (Kutup doğruları ve teğet doğrular)
 1. $Q$ noktası, ancak ve ancak $P$ noktası $Q$'nun kutup doğrusu üzerinde ise $P$'nin kutup doğrusu üzerindedir.
-2. $P$ noktası $C$ üzerindeyse, kutup doğrusu $C$ ile yalnızca $P$'de kesişir ve $P$'den geçen her başka doğru $C$'yi ikinci bir noktada keser. Yani $P$'nin kutup doğrusu, $P$ noktasındaki teğet doğrudur.
+2. $P$ noktası $C$ üzerindeyse, kutup doğrusu $C$ ile yalnızca $P$'de kesişir ve $P$'den geçen başka her doğru $C$'yi ikinci bir noktada keser. Yani $P$'nin kutup doğrusu, $P$ noktasındaki teğet doğrudur.
 3. $P$ noktası $C$ üzerinde değilse ve kutup doğrusu $C$ ile $T_1$ ve $T_2$ noktalarında kesişiyorsa, $PT_1$ ve $PT_2$ doğruları sırasıyla $T_1$ ve $T_2$ noktalarındaki teğet doğrulardır.
 :::
 
@@ -56,7 +56,7 @@ Yani $X$, $Y$ ve $Z$ bir doğru üzerindedir.
 Bir elips üzerindeki altı nokta için Pascal teoremi. $ABCDEF$ altıgeni kendini keser. Üç karşılıklı kenar çifti $X$, $Y$ ve $Z$'de kesişir ve bu noktalar bir doğru üzerindedir.
 :::
 
-@thm:pmap-pascal teoremine **Pascal teoremi** (Pascal's theorem) deriz; $X$, $Y$, $Z$'den geçen doğru da altıgenin Pascal doğrusudur. Pascal teoremi on altı yaşında bir çember için buldu ve çemberden izdüşümle bütün koniklere geçti [@pascal1640]. Konik, $A$, $C$, $E$ bir doğru üzerinde ve $B$, $D$, $F$ öteki doğru üzerinde olacak şekilde bir doğru çiftiyle değiştirilirse, aynı ifade Pappus teoremi olur. Bu teoremi @thm:rpp-pappus olarak ispatlamıştık. $\mathbb{R}$ üzerinde onu Pascal teoreminden bir limitle yeniden elde etmeyi @exr:pmap-pappus alıştırmasında göreceksiniz.
+@thm:pmap-pascal teoremine **Pascal teoremi** (Pascal's theorem) deriz; $X$, $Y$, $Z$'den geçen doğru da altıgenin Pascal doğrusudur. Pascal bu teoremi on altı yaşında bir çember için buldu ve çemberden izdüşümle bütün koniklere geçti [@pascal1640]. Konik, $A$, $C$, $E$ bir doğru üzerinde ve $B$, $D$, $F$ öteki doğru üzerinde olacak şekilde bir doğru çiftiyle değiştirilirse, aynı ifade Pappus teoremi olur. Bu teoremi @thm:rpp-pappus olarak ispatlamıştık. $\mathbb{R}$ üzerinde onu Pascal teoreminden bir limitle yeniden elde etmeyi @exr:pmap-pappus alıştırmasında göreceksiniz.
 
 Bir $[l]$ doğrusu, $C_S$ üzerindeki bir $[p]$ noktası için $l = Sp$ ise $C_S$'ye teğettir. $p = S^{-1}l$ olduğundan bu, $l^{\mathsf T} S^{-1} l = 0$ demektir. Yani $C_S$'nin teğet doğruları, dual düzlemin $C_{S^{-1}}$ koniğini oluşturur. Pascal teoreminin duali artık kendi başına bir teoremdir; @fig:pmap-brianchon içindeki resim onu gösterir.
 

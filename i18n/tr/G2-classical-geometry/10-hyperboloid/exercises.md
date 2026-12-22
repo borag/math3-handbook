@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:hyb-distance-example {level=1}
-Düzlemin $(1, 0)$ ve $(0, 1)$ noktalarını $\mathbf{H}^2$'ye taşıyın ve uzaklıklarını bulun.
+Düzlemin $(1, 0)$ ve $(0, 1)$ noktalarını $\mathbf{H}^2$'ye yükseltin ve uzaklıklarını bulun.
 :::
 
 ::: exercise exr:hyb-vector-type {level=1}

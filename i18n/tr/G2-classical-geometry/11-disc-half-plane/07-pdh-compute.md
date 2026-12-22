@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümün resimleri birkaç formülle çizilir: bir üçlüye göre evirtim, iki noktadan geçen doğru ve uzaklık. examples/G2/disc paketi bunları Go ile içerir; hiperboloit için Bölüm 10'daki examples/G2/hyper paketini kullanır. Paketin testleri, hiperboloidin, diskin ve yarı düzlemin aynı uzaklıkları verdiğini test eder.
+Bu bölümün resimleri birkaç formülle çizilir: bir üçlüye göre evirtim, iki noktadan geçen doğru ve uzaklık. examples/G2/disc paketi bunları Go ile içerir; hiperboloit için Bölüm 10'daki examples/G2/hyper paketini kullanır. Paketin testleri, hiperboloidin, diskin ve yarı düzlemin aynı uzaklıkları verdiğini kontrol eder.
 
 ## Bir üçlüye göre evirtim
 
@@ -37,7 +37,7 @@ func (g GCircle) Value(z complex128) float64 {
 }
 ```
 
-Testler, bir noktanın bir çember üzerinde olduğunu Value ile test eder. Ayrıca her evirtimin bir involüsyon olduğunu ve kendi çemberine dik her çemberi sabit tuttuğunu test eder (@thm:pdh-orthogonal-fixed).
+Testler, bir noktanın bir çember üzerinde olduğunu Value ile kontrol eder. Ayrıca her evirtimin bir involüsyon olduğunu ve kendi çemberine dik her çemberi sabit tuttuğunu kontrol eder (@thm:pdh-orthogonal-fixed).
 
 ## İki noktadan geçen doğru
 
@@ -137,7 +137,7 @@ func seen(tiles []Tile, c complex128) bool {
 }
 ```
 
-$\{7, 3\}$ için program $0$'dan $5$'e kadar olan derinliklerde $1$, $8$, $29$, $85$, $232$ ve $617$ karo bulur. Katmanlarda $7$, $21$, $56$, $147$ ve $385$ karo vardır; bunlar $1$, $3$, $8$, $21$, $55$ Fibonacci sayılarının $7$ katıdır. Her katman bir öncekinin yaklaşık $2.6$ katıdır; bu, @prop:pdh-circumference önermesindeki üstel büyümenin karolarda görünmesidir. Test bu sayıları ve bütün karoların bütün kenarlarının aynı hiperbolik uzunlukta olduğunu test eder.
+$\{7, 3\}$ için program $0$'dan $5$'e kadar olan derinliklerde $1$, $8$, $29$, $85$, $232$ ve $617$ karo bulur. Katmanlarda $7$, $21$, $56$, $147$ ve $385$ karo vardır; bunlar $1$, $3$, $8$, $21$, $55$ Fibonacci sayılarının $7$ katıdır. Her katman bir öncekinin yaklaşık $2.6$ katıdır; bu, @prop:pdh-circumference önermesindeki üstel büyümenin karolarda görünmesidir. Test bu sayıları ve bütün karoların bütün kenarlarının aynı hiperbolik uzunlukta olduğunu kontrol eder.
 
 Birim çembere yakın merkezler dikkat ister. $|z| = 1 - \varepsilon$ olan iki noktanın hiperbolik uzaklığını @prop:pdh-distance-disc önermesindeki formül $1 - |z|^2 \approx 2\varepsilon$ değerinden hesaplar ve $|z|^2$ içindeki $10^{-16}$'lık bir yuvarlama hatası orada $10^{-16}/\varepsilon$'luk bir bağıl hatadır. $5$ derinliğinde merkezlerin $\varepsilon$ değeri $10^{-3}$'ün üzerindedir, bu yüzden tekrar testi güvenlidir. Büyük derinlikli döşemeler için bir program, Bölüm 10'daki gibi karoları $\mathrm{O}^+(2,1)$ matrisleri olarak saklamalı ve yalnızca çizerken izdüşüm almalıdır.
 

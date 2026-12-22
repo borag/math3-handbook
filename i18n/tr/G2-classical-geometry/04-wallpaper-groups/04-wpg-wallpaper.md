@@ -12,7 +12,7 @@ reviewed_by: ""
 $E(2)$'nin, öteleme alt grubunda vektörleri doğrusal bağımsız iki öteleme bulunan ayrık bir $G$ alt grubuna **duvar kâğıdı grubu** (wallpaper group) denir.
 :::
 
-$G$ bir duvar kâğıdı grubu olsun. $O$ noktasının $T$ altındaki yörüngesi $\Lambda$ kümesidir, bu yüzden her dairede $\Lambda$'nın yalnızca sonlu sayıda vektörü bulunur. @lem:wpg-discrete-translations gereğince $\Lambda$ bir düzlem kafesidir; buna $G$'nin kafesi deriz. @ex:wpg-chessboard içindeki satranç tahtasının grubu bir duvar kâğıdı grubudur. Bir friz grubu ise duvar kâğıdı grubu değildir, çünkü vektörleri tek bir doğru üzerindedir. @thm:ipl-leonardo içindeki sonlu gruplar da duvar kâğıdı grubu değildir.
+$G$ bir duvar kâğıdı grubu olsun. $O$ noktasının $T$ altındaki yörüngesi $\Lambda$ kümesidir, bu yüzden her diskte $\Lambda$'nın yalnızca sonlu sayıda vektörü bulunur. @lem:wpg-discrete-translations gereğince $\Lambda$ bir düzlem kafesidir; buna $G$'nin kafesi deriz. @ex:wpg-chessboard içindeki satranç tahtasının grubu bir duvar kâğıdı grubudur. Bir friz grubu ise duvar kâğıdı grubu değildir, çünkü vektörleri tek bir doğru üzerindedir. @thm:ipl-leonardo içindeki sonlu gruplar da duvar kâğıdı grubu değildir.
 
 ::: theorem thm:wpg-ten-point-groups (On nokta grubu)
 $G$, $\Lambda$ kafesine sahip bir duvar kâğıdı grubu olsun.
@@ -31,7 +31,7 @@ $C_1$, $C_2$, $C_3$, $C_4$, $C_6$, $D_1$, $D_2$, $D_3$, $D_4$ ve $D_6$ grupları
 On nokta grubu, her biri tek bir bayrağın kopyalarından oluşan bir rozetin grubu olarak. Üst satırda $C_1$, $C_2$, $C_3$, $C_4$ ve $C_6$ devirli grupları var. Alt satırda $D_1$, $D_2$, $D_3$, $D_4$ ve $D_6$ dihedral grupları var.
 :::
 
-$T$ ve $G_0$ ile bu biçimde oluşturulan gruplar en basit olanlardır. Bunlarda $G_0$'ın her matrisine sahip bir eleman bir noktayı sabit tutar.
+$T$ ve $G_0$ ile bu biçimde oluşturulan gruplar en basit olanlardır. Bunlarda öyle bir nokta vardır ki $G_0$'ın her matrisi için, matrisi bu olan bir eleman o noktayı sabit tutar.
 
 ::: definition def:wpg-symmorphic (Simorfik grup)
 Bir $G$ duvar kâğıdı grubunda şu koşulu sağlayan bir $P$ noktası varsa $G$'ye **simorfik** (symmorphic) denir: $G_0$ içindeki her $A$ için, $G$'nin doğrusal kısmı $A$ olan bir elemanı $P$'yi sabit tutar.
@@ -42,7 +42,7 @@ $G$ simorfik olsun, $P$ tanımdaki nokta olsun ve $G_P$, $P$'nin sabitleyeni ols
 :::
 
 ::: proof
-$P$'yi sabit tutan ve doğrusal kısmı $I$ olan bir izometri özdeşliktir, bu yüzden $p$, $G_P$ üzerinde birebirdir. Tanım gereği $G_0$ üzerine örtendir. $g \in G$ olsun ve $h \in G_P$ aynı doğrusal kısma sahip olsun. O zaman $p(gh^{-1}) = I$, yani $gh^{-1} \in T$ ve $g \in T G_P$. Ayrıca sabit noktası olan bir öteleme özdeşlik olduğundan $T \cap G_P = \{1\}$ ve @prop:wpg-exact-sequence gereğince $T$ normaldir. Böylece @def:sdp-semidirect gereğince $G = T \rtimes G_P$.
+$P$'yi sabit tutan ve doğrusal kısmı $I$ olan bir izometri birim dönüşümdür, bu yüzden $p$, $G_P$ üzerinde birebirdir. Tanım gereği $G_0$ üzerine örtendir. $g \in G$ olsun ve $h \in G_P$ aynı doğrusal kısma sahip olsun. O zaman $p(gh^{-1}) = I$, yani $gh^{-1} \in T$ ve $g \in T G_P$. Ayrıca sabit noktası olan bir öteleme birim dönüşüm olduğundan $T \cap G_P = \{1\}$ ve @prop:wpg-exact-sequence gereğince $T$ normaldir. Böylece @def:sdp-semidirect gereğince $G = T \rtimes G_P$.
 :::
 
 ::: example ex:wpg-symmorphic (Simorfik ve simorfik olmayan)
@@ -52,7 +52,7 @@ Satranç tahtasının grubu simorfiktir. Bir karenin merkezi $P$, o karenin seki
 Bu örnekteki grup pg'dir. @sec:wpg-seventeen kısmında on yedi duvar kâğıdı grubundan tam dördünün simorfik olmadığını buluruz: pg, pmg, pgg ve p4g.
 
 ::: pitfall pit:wpg-symmorphic-mirror
-Aynaları olan bir grubun simorfik olması gerekmez. @fig:wpg-opening içindeki p4g grubunun aynaları ve çeyrek dönüşleri vardır, ama hiçbir ayna bir çeyrek dönüşün merkezinden geçmez. Bu yüzden hiçbir nokta, matrisi $R_{\pi/2}$ olan bir eleman ve matrisi bir yansıma matrisi olan bir eleman tarafından birlikte sabit tutulmaz. Bir grubun simorfik olduğunu ispatlamak için $G_0$'ın tamamı için aynı anda işe yarayan tek bir nokta bulun.
+Aynaları olan bir grubun simorfik olmayabilir. @fig:wpg-opening içindeki p4g grubunun aynaları ve çeyrek dönüşleri vardır, ama hiçbir ayna bir çeyrek dönüşün merkezinden geçmez. Bu yüzden hiçbir nokta, matrisi $R_{\pi/2}$ olan bir eleman ve matrisi bir yansıma matrisi olan bir eleman tarafından birlikte sabit tutulmaz. Bir grubun simorfik olduğunu ispatlamak için $G_0$'ın tamamı için aynı anda işe yarayan tek bir nokta bulun.
 :::
 
 ::: check chk:wpg-wallpaper

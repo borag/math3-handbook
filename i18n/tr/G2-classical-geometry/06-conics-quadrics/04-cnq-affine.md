@@ -27,7 +27,7 @@ Her konik için, onu sıfırdan farklı bir çarpan farkıyla tablodaki dokuz ko
 :::
 
 ::: proof
-Önce koniği Öklid normal biçimine götürün (@thm:cnq-euclidean-normal-form). $(x, y) \mapsto (a x, b y)$ afin dönüşümü $x^2/a^2 \pm y^2/b^2$ ifadesini $x^2 \pm y^2$ ifadesine çevirir. Bu dönüşüm elipsi, sanal elipsi, hiperbolü, noktayı ve birbirini kesen doğruları tablodaki biçimlere götürür. $(x, y) \mapsto (a x, y)$ dönüşümü aynısını paralel doğrular ve sanal paralel doğrular için yapar. $y^2 - 2px$ parabolü için $x$ ile $y$'yi değiştirin ve $y$'yi $2p$ ile ölçekleyin.
+Önce koniği Öklid normal biçimine götürün (@thm:cnq-euclidean-normal-form). $(x, y) \mapsto (a x, b y)$ afin dönüşümü $x^2/a^2 \pm y^2/b^2$ ifadesini $x^2 \pm y^2$ ifadesine çevirir. Bu dönüşüm elipsi, sanal elipsi, hiperbolü, noktayı ve birbirini kesen doğruları tablodaki biçimlere götürür. $(x, y) \mapsto (a x, y)$ dönüşümü aynısını paralel doğrular ve sanal paralel doğrular için yapar. $y^2 - 2px$ parabolü için $x$ ile $y$'nin yerini değiştirin ve $y$'yi $2p$ ile ölçekleyin.
 
 Tablodaki her konik köşegendir ya da köşegene yakındır ve imzaları doğrudan okunabilir. Köşegen olmayan tek konik paraboldür. Onun $\hat A$ matrisi, $\operatorname{diag}(1)$ ile satırları $(0, -1/2)$ ve $(-1/2, 0)$ olan bloğun yan yana gelmesidir ve bu bloğun imzası $(1, 1)$'dir. Hiperbol için $\hat A = \operatorname{diag}(1, -1, -1)$ matrisinde $n_+ < n_-$ olur. $A$'da $n_+ = n_-$ olduğundan $-q$ kullanırız; onun $\hat A$ matrisinin imzası $(2, 1)$'dir. Dokuz imza çifti birbirinden farklıdır, bu yüzden hiçbir afin dönüşüm tablodaki bir koniği bir başkasına götürmez. İmza çifti verilen bir konik, tablodaki aynı imza çiftli koniğe götürülür.
 :::
@@ -47,11 +47,11 @@ Her elips, birim çemberin bir afin dönüşüm altındaki görüntüsüdür. He
 Bir afin dönüşüm doğruları, paralel doğruları, orta noktaları ve paralel doğru parçalarının oranlarını korur (@prop:afg-ratio-kept). Bu yüzden yalnızca bu kavramları kullanan, çemberler hakkındaki bir olgu bütün elipsler için geçerlidir.
 
 ::: example ex:cnq-diameters (Paralel kirişler)
-Bir çemberin paralel kirişler ailesinin orta noktaları, simetri gereği, kirişlere dik olan çap üzerinde yer alır. Bir $f$ afin dönüşümü çemberi herhangi bir elips üzerine götürür, paralel kirişleri paralel kirişlere ve orta noktaları orta noktalara götürür. Bu yüzden bir elipsin paralel kirişlerinin orta noktaları, merkezinden geçen bir doğru üzerinde yer alır. Kirişlerle bu doğru arasındaki açının dik açı olması gerekmez.
+Bir çemberin paralel kirişler ailesinin orta noktaları, simetri gereği, kirişlere dik olan çap üzerinde yer alır. Bir $f$ afin dönüşümü çemberi herhangi bir elips üzerine götürür, paralel kirişleri paralel kirişlere ve orta noktaları orta noktalara götürür. Bu yüzden bir elipsin paralel kirişlerinin orta noktaları, merkezinden geçen bir doğru üzerinde yer alır. Kirişlerle bu doğru arasındaki açının dik açı olmayabilir.
 :::
 
 ::: example ex:cnq-ellipse-area (Bir elipsin alanı)
-$(x, y) \mapsto (a x, b y)$ dönüşümü birim daireyi $x^2/a^2 + y^2/b^2 \le 1$ bölgesi üzerine götürür. @exr:afg-area-ratio gereğince, alanları $\det \operatorname{diag}(a, b) = ab$ ile çarpar. Bu yüzden elipsin alanı $\pi a b$'dir.
+$(x, y) \mapsto (a x, b y)$ dönüşümü birim diski $x^2/a^2 + y^2/b^2 \le 1$ bölgesi üzerine götürür. @exr:afg-area-ratio gereğince, alanları $\det \operatorname{diag}(a, b) = ab$ ile çarpar. Bu yüzden elipsin alanı $\pi a b$'dir.
 :::
 
 ::: check chk:cnq-affine

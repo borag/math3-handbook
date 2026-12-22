@@ -12,8 +12,8 @@ reviewed_by: ""
 Şu dört önermeye **sıralama aksiyomları** (axioms of order) denir.
 
 - B1: $B$, $A$ ile $C$ arasındaysa, $A$, $B$, $C$ birbirinden farklı üç doğrusal noktadır ve $B$ aynı zamanda $C$ ile $A$ arasındadır.
-- B2: birbirinden farklı her $A$ ve $B$ noktası için, $B$'nin $A$ ile $C$ arasında olduğu bir $C$ noktası vardır.
-- B3: bir doğrunun birbirinden farklı üç noktasından tek biri, öbür ikisinin arasındadır.
+- B2: birbirinden farklı herhangi iki $A$ ve $B$ noktası için, $B$'nin $A$ ile $C$ arasında olduğu bir $C$ noktası vardır.
+- B3: bir doğrunun birbirinden farklı üç noktasından tam olarak biri, öbür ikisinin arasındadır.
 - B4: Pasch aksiyomu, aşağıda @def:hax-pasch tanımında.
 :::
 
@@ -64,7 +64,7 @@ Geçişkenlik. $A$, $B$, $C$ birbirinden farklı olmak üzere $A \sim B$ ve $B \
 
 En az iki sınıf. I3 gereğince $\ell$ üzerinde olmayan bir $A$ noktası vardır. $D$, $\ell$ üzerinde bir nokta olsun; B2 gereğince $D$'nin $A$ ile $E$ arasında olduğu bir $E$ noktası vardır. $AE$ doğrusu $\ell$ ile yalnızca $D$'de kesişir, bu yüzden $E$, $\ell$ üzerinde değildir. $AE$ doğru parçası $\ell$ ile $D$'de kesişir, dolayısıyla $A$ ve $E$ farklı sınıflardadır.
 
-En çok iki sınıf. $A \not\sim B$ ve $B \not\sim C$ olsun; $A \sim C$ olduğunu gösterelim. $A$, $B$, $C$ doğrusal değilse $\ell$, $ABC$ üçgeninin $AB$ ve $BC$ kenarlarıyla kesişir, bu yüzden @lem:hax-pasch-two-sides gereğince $AC$ ile kesişmez. Doğrusal üç nokta durumu @exr:hax-separation-collinear alıştırmasında ele alınır. Böylece $\ell$ üzerinde olmayan bir nokta $A$'nın sınıfında ya da $E$'nin sınıfındadır ve bunlar tek sınıflardır.
+En çok iki sınıf. $A \not\sim B$ ve $B \not\sim C$ olsun; $A \sim C$ olduğunu gösterelim. $A$, $B$, $C$ doğrusal değilse $\ell$, $ABC$ üçgeninin $AB$ ve $BC$ kenarlarıyla kesişir, bu yüzden @lem:hax-pasch-two-sides gereğince $AC$ ile kesişmez. Doğrusal üç nokta durumu @exr:hax-separation-collinear alıştırmasında ele alınır. Böylece $\ell$ üzerinde olmayan bir nokta $A$'nın sınıfında ya da $E$'nin sınıfındadır ve başka sınıf yoktur.
 :::
 
 ## Açılar ve çapraz çubuk teoremi

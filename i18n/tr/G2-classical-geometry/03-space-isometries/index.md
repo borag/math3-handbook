@@ -12,7 +12,7 @@ Bir zar, masanın üzerinde $24$ biçimde durabilir. Her biçim, küpü kendisin
 Beş Platon cismi: dörtyüzlü $\{3, 3\}$, küp $\{4, 3\}$, sekizyüzlü $\{3, 4\}$, onikiyüzlü $\{5, 3\}$ ve yirmiyüzlü $\{3, 5\}$. Görünmeyen ayrıtlar kesikli çizilmiştir.
 :::
 
-Uzayın bir izometrisi, $A$ matrisi $O(3)$ içinde olan $x \mapsto Ax + b$ dönüşümüdür ve en çok dört düzlem yansımasının çarpımıdır. Euler teoremi, bir nokta etrafındaki her dönmenin bir eksen etrafında bir dönme olduğunu söyler ve onunla bütün türleri buluruz. Dönmeler, ötelemeler ve vida hareketleri vardır; yansımalar, kayan yansımalar ve dönel yansımalar da vardır. Sonra Platon cisimlerine döneriz. Euler formülü $V - E + F = 2$ bunlardan yalnızca beşine izin verir ve bunların dönme grupları $A_4$, $S_4$ ve $A_5$'tir. Küre üzerindeki sabit noktaların sayımı, bu üç grubun, devirli grupların ve dihedral grupların uzayın bütün sonlu dönme grupları olduğunu gösterir. Bölüm, grupları tam olarak üreten bir programla biter.
+Uzayın bir izometrisi, $A$ matrisi $O(3)$ içinde olan $x \mapsto Ax + b$ dönüşümüdür ve en çok dört düzlem yansımasının çarpımıdır. Euler teoremi, bir nokta etrafındaki her dönmenin bir eksen etrafında bir dönme olduğunu söyler ve onunla bütün türleri buluruz. Dönmeler, ötelemeler ve vida hareketleri vardır; yansımalar, kayan yansımalar ve dönel yansımalar da vardır. Sonra Platon cisimlerine döneriz. Euler formülü $V - E + F = 2$ bunlardan yalnızca beşine izin verir ve bunların dönme grupları $A_4$, $S_4$ ve $A_5$'tir. Küre üzerindeki sabit noktaların sayımı, bu üç grubun, devirli grupların ve dihedral grupların uzayın bütün sonlu dönme grupları olduğunu gösterir. Bölüm, grupları kesin hesapla üreten bir programla biter.
 
 ## Hedefler
 
@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 2 bu bölümün modelidir ve onun düzlemdeki sonuçlarından @prop:ipl-o2 ile @thm:ipl-leonardo sonuçlarını kullanırız. A1'den [[orthogonal-matrix|ortogonal matris]], [[cross-product|vektörel çarpım]], [[trace|iz]] ve [[eigenvalue|özdeğer]] konularına ihtiyacınız var. A3'ten yörünge-sabitleyen teoremiyle birlikte [[group-action|grup etkisi]], [[conjugacy-class|eşlenik sınıfı]], [[alternating-group|alterne grup]] ve [[simple-group|basit grup]] konularına ihtiyacınız var. Bölüm 7'nin küresel alanlarla ispatladığı çokyüzlüler için Euler formülünü kullanırız.
+Bölüm 2 bu bölümün modelidir ve onun düzlemdeki sonuçlarından @prop:ipl-o2 ile @thm:ipl-leonardo sonuçlarını kullanırız. A1'den [[orthogonal-matrix|ortogonal matris]], [[cross-product|vektörel çarpım]], [[trace|iz]] ve [[eigenvalue|özdeğer]] konularına ihtiyacınız var. A3'ten yörünge-sabitleyen teoremiyle birlikte [[group-action|grup etkisi]], [[conjugacy-class|eşlenik sınıfı]], [[alternating-group|alterne grup]] ve [[simple-group|basit grup]] konularına ihtiyacınız var. Çokyüzlüler için, Bölüm 7'nin küresel alanlarla ispatladığı Euler formülünü kullanırız.

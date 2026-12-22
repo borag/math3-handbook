@@ -24,9 +24,9 @@ $$\sigma_C(x) = x - 2 \langle x, n \rangle n$$
 dönüşümüne $C$'ye göre yansıma, yani bir **büyük çembere göre yansıma** (reflection in a great circle) denir.
 :::
 
-$\sigma_C$ dönüşümü $C$'nin her noktasını sabit tutar ve $\sigma_C \circ \sigma_C$ özdeşlik dönüşümüdür. Bu dönüşüm determinantı $-1$ olan bir ortogonal matristir, bu yüzden iç çarpımları korur ve bir izometridir. Ekvator için $\sigma_C(x_1, x_2, x_3) = (x_1, x_2, -x_3)$ olur.
+$\sigma_C$ dönüşümü $C$'nin her noktasını sabit tutar ve $\sigma_C \circ \sigma_C$ birim dönüşümdür. Bu dönüşüm determinantı $-1$ olan bir ortogonal matristir, bu yüzden iç çarpımları korur ve bir izometridir. Ekvator için $\sigma_C(x_1, x_2, x_3) = (x_1, x_2, -x_3)$ olur.
 
-::: lemma lem:sph-swap (İki noktayı yer değiştiren yansıma)
+::: lemma lem:sph-swap (İki noktanın yerini değiştiren yansıma)
 $x \ne y$, $S^2$'nin iki noktası olsun ve $C$, kutbu $n = (x - y)/|x - y|$ olan büyük çember olsun. O zaman $\sigma_C(x) = y$ ve $\sigma_C(y) = x$ olur. $S^2$'nin bir $z$ noktası ancak ve ancak $C$ üzerindeyse $d(z, x) = d(z, y)$ eşitliğini sağlar.
 :::
 
@@ -50,7 +50,7 @@ $$\langle g(x), e_i \rangle = \langle g(x), g(e_i) \rangle = \langle x, e_i \ran
 Böylece $g(x)$ ile $x$'in koordinatları aynıdır ve $g(x) = x$ olur. Yani her $x$ için $f(x) = A x$ olur. Matrisin sütunları $f(e_1)$, $f(e_2)$, $f(e_3)$ olduğundan matris tektir.
 :::
 
-İspat daha fazlasını gösterir: aynı büyük çemberin üzerinde olmayan üç noktayı sabit tutan bir izometri özdeşlik dönüşümüdür (@exr:sph-fix-three). Determinantı $1$ olan izometriler dönmelerin $\mathrm{SO}(3)$ alt grubunu oluşturur. Bölüm 3 bu grubu ayrıntılı olarak inceler. Antipodal dönüşüm, determinantı $-1$ olan $-I$ matrisidir.
+İspat daha fazlasını gösterir: aynı büyük çemberin üzerinde olmayan üç noktayı sabit tutan bir izometri birim dönüşümdür (@exr:sph-fix-three). Determinantı $1$ olan izometriler dönmelerin $\mathrm{SO}(3)$ alt grubunu oluşturur. Bölüm 3 bu grubu ayrıntılı olarak inceler. Antipodal dönüşüm, determinantı $-1$ olan $-I$ matrisidir.
 
 ## Üç yansıma
 
@@ -61,21 +61,21 @@ $S^2$'nin her izometrisi, büyük çemberlere göre en çok üç yansımanın ç
 :::
 
 ::: proof
-$f$ bir izometri olsun. $f(e_1) \ne e_1$ ise $\sigma_1$, @lem:sph-swap lemmasındaki, $f(e_1)$ ile $e_1$'i yer değiştiren yansıma olsun ve $f_1 = \sigma_1 \circ f$ alalım. Aksi hâlde $f_1 = f$ olsun. Her iki durumda da $f_1$, $e_1$'i sabit tutar.
+$f$ bir izometri olsun. $f(e_1) \ne e_1$ ise $\sigma_1$, @lem:sph-swap lemmasındaki, $f(e_1)$ ile $e_1$'in yerini değiştiren yansıma olsun ve $f_1 = \sigma_1 \circ f$ alalım. Aksi hâlde $f_1 = f$ olsun. Her iki durumda da $f_1$, $e_1$'i sabit tutar.
 
-Aynı biçimde $\sigma_2$, $f_1(e_2)$ ile $e_2$'yi yer değiştirsin ve $f_2 = \sigma_2 \circ f_1$ olsun. $\sigma_2$'nin kutbu $f_1(e_2) - e_2$ vektörünün bir katıdır ve bu vektör $e_1$'e ortogonaldir. Bu yüzden $f_2$, $e_1$ ve $e_2$'yi sabit tutar.
+Aynı biçimde $\sigma_2$, $f_1(e_2)$ ile $e_2$'nin yerini değiştirsin ve $f_2 = \sigma_2 \circ f_1$ olsun. $\sigma_2$'nin kutbu $f_1(e_2) - e_2$ vektörünün bir katıdır ve bu vektör $e_1$'e ortogonaldir. Bu yüzden $f_2$, $e_1$ ve $e_2$'yi sabit tutar.
 
-$f_2(e_3)$ noktası $e_1$ ve $e_2$'ye ortogonal bir birim vektördür, yani $e_3$ ya da $-e_3$'tür. @thm:sph-isometries teoremindeki teklik gereğince $f_2$ ya özdeşlik dönüşümüdür ya da ekvatora göre $\sigma_3$ yansımasıdır. Her yansıma kendisinin tersi olduğundan $f = \sigma_1 \circ \sigma_2 \circ f_2$ olur ve bu, en çok üç yansımanın çarpımıdır.
+$f_2(e_3)$ noktası $e_1$ ve $e_2$'ye ortogonal bir birim vektördür, yani $e_3$ ya da $-e_3$'tür. @thm:sph-isometries teoremindeki teklik gereğince $f_2$ ya birim dönüşümdür ya da ekvatora göre $\sigma_3$ yansımasıdır. Her yansıma kendisinin tersi olduğundan $f = \sigma_1 \circ \sigma_2 \circ f_2$ olur ve bu, en çok üç yansımanın çarpımıdır.
 :::
 
 ::: figure fig:sph-reflections {fig=g2-sph-reflections width=1}
-Bir $XYZ$ üçgeni ve determinantı $-1$ olan bir $f$ izometrisi altındaki görüntüsü için @thm:sph-three-reflections teoreminin ispatı. (a) $\sigma_1$ yansıması $f(X)$ ile $X$'i yer değiştirir. (b) $\sigma_2$ yansıması $X$'i sabit tutar ve ikinci köşeyi $Y$'ye taşır. (c) Görüntü artık $XY$ kenarını $XYZ$ ile paylaşır ve $XY$ büyük çemberine göre $\sigma_3$ yansıması onu $XYZ$ üzerine taşır.
+Bir $XYZ$ üçgeni ve determinantı $-1$ olan bir $f$ izometrisi altındaki görüntüsü için @thm:sph-three-reflections teoreminin ispatı. (a) $\sigma_1$ yansıması $f(X)$ ile $X$'in yerini değiştirir. (b) $\sigma_2$ yansıması $X$'i sabit tutar ve ikinci köşeyi $Y$'ye taşır. (c) Görüntü artık $XY$ kenarını $XYZ$ ile paylaşır ve $XY$ büyük çemberine göre $\sigma_3$ yansıması onu $XYZ$ üzerine taşır.
 :::
 
 Bir yansımanın determinantı $-1$'dir, bu yüzden $k$ yansımanın çarpımının determinantı $(-1)^k$ olur. Bu nedenle bir dönme sıfır ya da iki yansımanın çarpımıdır ve determinantı $-1$ olan bir izometri bir ya da üç yansımanın çarpımıdır. $\pm u$ noktalarında $\theta$ açısıyla kesişen büyük çemberlere göre iki yansıma, $u$ etrafında $2\theta$ kadar dönmeyi verir (@exr:sph-two-reflections).
 
 ::: check chk:sph-isometries
-1. $(1, 0, 0)$ ile $(0, 1, 0)$'ı yer değiştiren yansımayı yazın. Aynası hangi büyük çemberdir?
+1. $(1, 0, 0)$ ile $(0, 1, 0)$'ın yerini değiştiren yansımayı yazın. Aynası hangi büyük çemberdir?
 2. Antipodal dönüşüm büyük çembere göre bir yansıma mıdır? Kaç yansıma gerektirir?
-3. Bir izometri $e_1$ ve $e_2$'yi sabit tutuyor ve özdeşlik dönüşümü değil. Bu izometri nedir?
+3. Bir izometri $e_1$ ve $e_2$'yi sabit tutuyor ve birim dönüşüm değil. Bu izometri nedir?
 :::

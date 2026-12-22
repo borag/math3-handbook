@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Okul geometrisinden üçgenleri, derece cinsinden açıları ve eşlik kurallarını, @sec:g2-are-you-ready kısmındaki testteki gibi bilmeniz gerekir. A1'den, @sec:hax-cartesian için iç çarpımı ve vektörler için kosinüs teoremini bilmeniz gerekir. A3'ten ya da A1'den sonlu cisimleri bilmeniz gerekir: testteki Soru 9 gibi, $p$ asalı modülünde tam sayılar bir $\mathbb{F}_p$ cismi oluşturur. @sec:hax-finite-models kısmında dört elemanlı bir [[field]] kullanırız ve onu orada kurarız.
+Okul geometrisinden üçgenleri, derece cinsinden açıları ve eşlik kurallarını, @sec:g2-are-you-ready kısmındaki testteki gibi bilmeniz gerekir. A1'den, @sec:hax-cartesian için iç çarpımı ve vektörler için kosinüs teoremini bilmeniz gerekir. A3'ten ya da A1'den sonlu cisimleri bilmeniz gerekir: testteki Soru 9'da olduğu gibi, $p$ asalı modülünde tam sayılar bir $\mathbb{F}_p$ cismi oluşturur. @sec:hax-finite-models kısmında dört elemanlı bir [[field]] kullanırız ve onu orada kurarız.

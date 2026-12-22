@@ -156,7 +156,7 @@ func KleinDist(p, q [2]float64) float64 {
 }
 ```
 
-Testler bölümün her iddiasını $10^{-9}$ duyarlılıkla test eder. $\operatorname{diag}(1, 1, 1)$, $\operatorname{diag}(1, 1, -1)$ formları ve $4$ ve $5$ boyutlu üç form için her yansımanın $\mathrm{O}(B)$ içinde olduğunu, karesinin $I$ olduğunu, $v$'yi $-v$'ye götürdüğünü ve $v^{\perp}$'yi sabit tuttuğunu, @lem:erl-reflection-moves-vector lemmasının da geçerli olduğunu test ederler. Her grubun en az $300$ rastgele elemanı için Decompose, yansımalarının çarpımı yine elemanı veren en çok $n$ vektör verir ve $-I$ tam $n$ vektör gerektirir. Her düzlemin $1000$ rastgele izometrisi için ikinci Decompose en çok üç kovektör verir ve antipodal dönüşüm üç kovektör gerektirir. KleinDist, noktaların yükseltmeleri üzerinde hyper paketinin uzaklığıyla uyuşur ve $d_K(0, \tfrac12) = \tfrac12 \log 3$ olur.
+Testler bölümün her iddiasını $10^{-9}$ duyarlılıkla kontrol eder. $\operatorname{diag}(1, 1, 1)$, $\operatorname{diag}(1, 1, -1)$ formları ve $4$ ve $5$ boyutlu üç form için her yansımanın $\mathrm{O}(B)$ içinde olduğunu, karesinin $I$ olduğunu, $v$'yi $-v$'ye götürdüğünü ve $v^{\perp}$'yi sabit tuttuğunu, @lem:erl-reflection-moves-vector lemmasının da geçerli olduğunu kontrol ederler. Her grubun en az $300$ rastgele elemanı için Decompose, yansımalarının çarpımı yine elemanı veren en çok $n$ vektör verir ve $-I$ tam $n$ vektör gerektirir. Her düzlemin $1000$ rastgele izometrisi için ikinci Decompose en çok üç kovektör verir ve antipodal dönüşüm üç kovektör gerektirir. KleinDist, noktaların yükseltmeleri üzerinde hyper paketinin uzaklığıyla uyuşur ve $d_K(0, \tfrac12) = \tfrac12 \log 3$ olur.
 
 ::: check chk:erl-compute
 1. $\varepsilon = 0$ ve $(0, 2)$ ötelemesi için @alg:erl-three-reflections ne verir?

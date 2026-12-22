@@ -80,7 +80,7 @@ $F$ noktası $\angle ACD$ açısının iç bölgesindedir. $F$, $AC$ doğrusunun
 [Dış açı teoremi]{.idx} Öklid'in I.16 önermesidir ve Öklid'in ispatı yukarıdaki ispattır. Bu ispat beşinci postulatı kullanmaz. Teoremin sık kullandığımız iki sonucu vardır.
 
 ::: proposition prop:hax-alternate-angles (İç ters açılar)
-Bir $t$ doğrusu $\ell$ ve $m$ doğrularını farklı $P$ ve $Q$ noktalarında kesişsin. $t$'nin $\ell$ ve $m$ ile yaptığı iç ters açılar eşse $\ell \parallel m$ olur. Böylece bir doğru üzerinde olmayan her noktadan bu doğruya paralel bir doğru geçer.
+Bir $t$ doğrusu $\ell$ ve $m$ doğrularıyla farklı $P$ ve $Q$ noktalarında kesişsin. $t$'nin $\ell$ ve $m$ ile yaptığı iç ters açılar eşse $\ell \parallel m$ olur. Böylece bir doğru üzerinde olmayan her noktadan bu doğruya paralel bir doğru geçer.
 :::
 
 ::: proof

@@ -16,7 +16,7 @@ burada $P$ bir nokta ve $W$, $V$'nin bir alt uzayıdır. $W$ uzayı $S$'nin yön
 
 $W$ yönü, $Q, R \in S$ için $Q - R$ farklarının kümesidir. $Mx = b$ denkleminin çözümleri, varsa, $F^n$ içinde yönü $\{ x : Mx = 0 \}$ olan bir afin alt uzay oluşturur.
 
-::: proposition prop:afg-subspace-combinations (Alt uzaylar ve kombinasyonlar)
+::: proposition prop:afg-subspace-combinations (Alt uzaylar ve bileşimler)
 Boş olmayan bir $S$ nokta kümesi, ancak ve ancak kendi noktalarından oluşan her sonlu listenin her afin bileşimini içeriyorsa bir afin alt uzaydır.
 :::
 
@@ -66,7 +66,7 @@ $$ \dim (S \vee T) = \begin{cases} \dim(W + U) & \text{eğer } S \cap T \ne \emp
 ::: proof
 Önce, $S$ ile $T$ ancak ve ancak $Q - P \in W + U$ ise kesişir. $X$ ikisinde de ise $Q - P = (X - P) - (X - Q)$ vektörü $W + U$ içindedir. $w \in W$ ve $u \in U$ için $Q - P = w - u$ ise $P + w = Q + u$ noktası ikisinde de bulunur.
 
-$D = W + U + F (Q - P)$ olsun. $S \vee T = P + D$ olduğunu gösterelim. $P + D$ kümesi bir afin alt uzaydır. $S = P + W$ kümesini içerir ve $Q + u = P + (Q - P) + u$ olduğundan $T$'yi de içerir. Tersine, $S$ ve $T$'yi içeren bir afin alt uzay $P + D'$ biçimindedir. Yönsu olan $D'$, $W$'yi, $Q - P$ vektörünü ve her $u \in U$ için $(Q + u) - P$ vektörünü içerir. Bu yüzden $U$'yu içerir ve $D'$, $D$'yi içerir.
+$D = W + U + F (Q - P)$ olsun. $S \vee T = P + D$ olduğunu gösterelim. $P + D$ kümesi bir afin alt uzaydır. $S = P + W$ kümesini içerir ve $Q + u = P + (Q - P) + u$ olduğundan $T$'yi de içerir. Tersine, $S$ ve $T$'yi içeren bir afin alt uzay $P + D'$ biçimindedir. Yönü olan $D'$, $W$'yi, $Q - P$ vektörünü ve her $u \in U$ için $(Q + u) - P$ vektörünü içerir. Bu yüzden $U$'yu içerir ve $D'$, $D$'yi içerir.
 
 Böylece $\dim(S \vee T) = \dim D$ olur. Bu değer, $Q - P \in W + U$ ise $\dim (W + U)$, değilse $\dim(W + U) + 1$ olur.
 :::

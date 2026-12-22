@@ -61,7 +61,7 @@ Doğru $2x - y + 1 = 0$'dır, bu yüzden sonsuzdaki noktası $[-1 : -2 : 0] = [1
 :::
 
 ::: solution exr:rpp-f5-count
-$31$ nokta ve $31$ doğru vardır. Her doğruda $6$ nokta vardır ve bu noktalardan $6$ tanesi $z = 0$ üzerindedir: $x$'in beş değeri için $[x : 1 : 0]$ noktaları ve $[1 : 0 : 0]$.
+$31$ nokta ve $31$ doğru vardır. Her doğruda $6$ nokta vardır ve düzlemin noktalarından $6$ tanesi $z = 0$ üzerindedir: $x$'in beş değeri için $[x : 1 : 0]$ noktaları ve $[1 : 0 : 0]$.
 :::
 
 ::: solution exr:rpp-dual-pappus
@@ -87,7 +87,7 @@ Lines ve LineOf kullanın. Her doğruda $8$ nokta vardır ve bunların $7$ tanes
 :::
 
 ::: hint exr:rpp-desargues-lift
-$S$, $O$, $B$, $B'$ ve $B''$ noktaları tek bir düzlemdedir: $S$ ile $OB$ doğrusundan geçen düzlem. Bu yüzden $OB''$ ve $SB'$ doğruları kesişir. $AB''C$ ve $A'B'''C'$ üçgenleri $O$'dan perspektiftir ve düzlemleri birbirinden ve $w = 0$ düzleminden farklıdır. $S$'den izdüşüm, $B''$'yü $B$'ye, $B'''$'yü $B'$'ye gönderir ve $w = 0$'ın noktalarını sabit tutar. Doğruları doğrulara gönderir, bu yüzden önermedeki doğrusal üç noktayı $P$, $Q$ ve $R$'ye gönderir.
+$S$, $O$, $B$, $B'$ ve $B''$ noktaları aynı düzlemdedir: $S$ ile $OB$ doğrusundan geçen düzlem. Bu yüzden $OB''$ ve $SB'$ doğruları kesişir. $AB''C$ ve $A'B'''C'$ üçgenleri $O$'dan perspektiftir ve düzlemleri birbirinden ve $w = 0$ düzleminden farklıdır. $S$'den izdüşüm, $B''$'yü $B$'ye, $B'''$'yü $B'$'ye gönderir ve $w = 0$'ın noktalarını sabit tutar. Doğruları doğrulara gönderir, bu yüzden önermedeki doğrusal üç noktayı $P$, $Q$ ve $R$'ye gönderir.
 :::
 
 ::: solution exr:rpp-moulton-fails
@@ -105,11 +105,11 @@ Dört köşeye $e_1$, $e_2$, $e_3$, $d$ diyelim. $e_1 e_2$ kenarı $z = 0$'dır 
 :::
 
 ::: hint exr:rpp-desargues-space-converse
-$AB$ ve $A'B'$ doğruları kesişir, bu yüzden $A$, $B$, $A'$, $B'$ tek bir düzlemdedir ve $AA'$ ile $BB'$ doğruları kesişir. Böylece üç doğru ikişer ikişer kesişir. Tek bir düzlemde değildirler, çünkü o düzlem $A$, $B$, $C$ ile $A'$, $B'$, $C'$ noktalarını içerirdi. Şimdi $Z = BB' \cap CC'$ olsun. $Z$, $AA'$ üzerinde değilse, $AA'$ ve $Z$'den geçen düzlem $BB'$ ve $CC'$ doğrularını içerir, çünkü her biri $AA'$ ile kesişir ve $Z$'den geçer.
+$AB$ ve $A'B'$ doğruları kesişir, bu yüzden $A$, $B$, $A'$, $B'$ aynı düzlemdedir ve $AA'$ ile $BB'$ doğruları kesişir. Böylece üç doğru ikişer ikişer kesişir. Üçü aynı düzlemde değildir, çünkü o düzlem $A$, $B$, $C$ ile $A'$, $B'$, $C'$ noktalarını içerirdi. Şimdi $Z = BB' \cap CC'$ olsun. $Z$, $AA'$ üzerinde değilse, $AA'$ ve $Z$'den geçen düzlem $BB'$ ve $CC'$ doğrularını içerir, çünkü her biri $AA'$ ile kesişir ve $Z$'den geçer.
 :::
 
 ::: hint exr:rpp-moulton-affine
-$(x_1, y_1)$ ve $(x_2, y_2)$ için $x_1 < x_2$ olsun. Sıradan eğim en az $0$ ise sıradan doğruyu kullanın. İki nokta da eksen üzerinde ya da üstündeyse, üst eğimi $(y_2 - y_1)/(x_2 - x_1)$ olan kırık doğruyu kullanın. İkisi de eksen üzerinde ya da altındaysa bu eğimin iki katını kullanın. $y_1 > 0 > y_2$ ise üst eğim $m = (2y_2 - y_1)/(x_2 - x_1)$ olmalıdır ve bu negatiftir. Paraleller için, üst eğimleri aynı olan iki kırık doğru birbirinin yatay ötelemesidir. Eğimleri farklı iki doğru, ara değer teoremi gereğince en az bir kez, ilk kısım gereğince en çok bir kez kesişir.
+$(x_1, y_1)$ ve $(x_2, y_2)$ için $x_1 < x_2$ olsun. Sıradan eğim en az $0$ ise sıradan doğruyu kullanın. İki nokta da eksen üzerinde ya da üstündeyse, üst eğimi $(y_2 - y_1)/(x_2 - x_1)$ olan kırık doğruyu kullanın. İkisi de eksen üzerinde ya da altındaysa bu eğimin iki katını kullanın. $y_1 > 0 > y_2$ ise üst eğim $m = (2y_2 - y_1)/(x_2 - x_1)$ olmalıdır ve bu negatiftir. Paraleller için, üst eğimleri aynı olan iki kırık doğru birbirinin yatay ötelemesidir. Eğimleri farklı iki doğru, ara değer teoremi gereğince en az bir kez, ispatın ilk parçası gereğince en çok bir kez kesişir.
 :::
 
 ::: solution exr:rpp-bruck-ryser

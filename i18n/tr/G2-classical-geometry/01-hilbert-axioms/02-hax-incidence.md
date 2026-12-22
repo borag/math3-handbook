@@ -11,7 +11,7 @@ Hilbert, noktaların ve doğruların ne olduğunu söylemez. “Nokta”, “do�
 ::: definition def:hax-incidence-geometry (Geliş geometrisi)
 Elemanlarına nokta denen bir küme ile bu kümenin doğru denen alt kümelerinden oluşan bir aile şu koşulları sağlıyorsa bu yapıya **geliş geometrisi** (incidence geometry) denir:
 
-- I1: birbirinden farklı her iki $A$ ve $B$ noktası için ikisini de içeren tek bir doğru vardır;
+- I1: birbirinden farklı herhangi iki $A$ ve $B$ noktası için ikisini de içeren tek bir doğru vardır;
 - I2: her doğru en az iki nokta içerir;
 - I3: doğrusal olmayan üç nokta vardır.
 :::
@@ -46,10 +46,10 @@ Fano düzlemi. Yedi doğrusu üç kenar, üç kenarortay ve iç teğet çemberdi
 
 ## Modellerde paraleller
 
-Üç model, paralellik sorusuna üç ayrı cevap verir. Üç noktalı modelde $\{ A, B \}$ doğrusunu ve $C$ noktasını alın. $C$'den geçen doğrular $\{ A, C \}$ ve $\{ B, C \}$'dir ve ikisi de $\{ A, B \}$ ile kesişir. Yani paralel yoktur. Dört noktalı modelde $C$'den geçen doğrular $\{ A, C \}$, $\{ B, C \}$ ve $\{ C, D \}$'dir ve bunlardan yalnızca $\{ C, D \}$, $\{ A, B \}$ ile kesişmez. Her doğru ve üzerinde olmayan her nokta aynı biçimde davranır, bu yüzden dört noktalı model Playfair aksiyomunu tek bir paralelle sağlar. Beş noktalı ve iki noktalı bütün on doğruyu içeren modelde $\{ A, B \}$ doğrusunun $C$'den geçen iki paraleli vardır: $\{ C, D \}$ ve $\{ C, E \}$.
+Üç model, paralellik sorusuna üç ayrı cevap verir. Üç noktalı modelde $\{ A, B \}$ doğrusunu ve $C$ noktasını alın. $C$'den geçen doğrular $\{ A, C \}$ ve $\{ B, C \}$'dir ve ikisi de $\{ A, B \}$ ile kesişir. Yani paralel yoktur. Dört noktalı modelde $C$'den geçen doğrular $\{ A, C \}$, $\{ B, C \}$ ve $\{ C, D \}$'dir ve bunlardan yalnızca $\{ C, D \}$, $\{ A, B \}$ ile kesişmez. Her doğru ve üzerinde olmayan her nokta aynı biçimde davranır, bu yüzden dört noktalı model Playfair aksiyomunu tek bir paralelle sağlar. Beş noktası olan ve her biri iki noktalı on doğrunun hepsini içeren modelde $\{ A, B \}$ doğrusunun $C$'den geçen iki paraleli vardır: $\{ C, D \}$ ve $\{ C, E \}$.
 
 ::: proposition prop:hax-fano-no-parallels (Fano düzleminde paralel yoktur)
-Fano düzleminde her iki doğru kesişir.
+Fano düzleminde herhangi iki doğru kesişir.
 :::
 
 ::: proof
@@ -70,7 +70,7 @@ Bir model, bir aksiyom sistemi hakkında iki soruyu cevaplar. Birincisi tutarlı
 Her önerme yukarıdaki modellerin bazılarında doğru, bazılarında yanlıştır. (a) önermesi üç noktalı modelde ve Fano düzleminde, (b) dört noktalı modelde, (c) beş noktalı modelde doğrudur.
 :::
 
-Yani geliş aksiyomları paralellik sorusunu açık bırakır. Öklid düzlemi, karşıt noktaları özdeşleştirilmiş Bölüm 7'deki küre ve Bölüm 11'deki disk, I1, I2 ve I3 aksiyomlarını sağlar; bunlarda sırasıyla tek bir paralel, hiç paralel ve çok sayıda paralel vardır.
+Yani geliş aksiyomları paralellik sorusunu açık bırakır. Öklid düzlemi, Bölüm 7'deki, antipodal noktaları özdeşleştirilmiş küre ve Bölüm 11'deki disk, I1, I2 ve I3 aksiyomlarını sağlar; bunlarda sırasıyla tek bir paralel, hiç paralel ve çok sayıda paralel vardır.
 
 İki model, yalnızca noktalarının adlarında farklıysa izomorftur. Geliş geometrilerinin bir izomorfizması, nokta kümeleri arasında, her doğruyu bir doğruya götüren ve tersi de aynısını yapan birebir örten bir fonksiyondur. Üç noktalı her geliş geometrisi üç noktalı modelle izomorftur; @exr:hax-seven-points alıştırmasında Fano düzlemine benzeyen her geometrinin noktaları ve doğruları sayılır.
 

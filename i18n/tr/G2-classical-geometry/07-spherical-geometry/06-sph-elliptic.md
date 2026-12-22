@@ -29,7 +29,7 @@ Uzaklık, $d(x, y)$ ile $d(x, -y)$ değerlerinden küçüğüdür, bu yüzden $[
 :::
 
 ::: figure fig:sph-elliptic {fig=g2-sph-elliptic width=1}
-(a) Eliptik düzlemin bir noktası, burada $0$'dan geçen noktalı bir doğruyla birleştirilmiş bir $x$, $-x$ çiftidir. İki büyük çember $u$ ve $-u$ noktalarında kesişir ve bu iki nokta tek bir nokta oluşturur. (b) Her çiftin kapalı üst yarım kürede bir temsilcisi vardır; yarım küre burada yukarıdan, bir daire olarak görülüyor. Sınır çemberinin karşıt noktaları, örneğin $P$ ve $P'$, tek bir nokta oluşturur. Her doğru, sınır çemberinin bir noktasından onun karşıt noktasına giden bir büyük çemberin yarısıdır ve iki doğru bir kez kesişir.
+(a) Eliptik düzlemin bir noktası, burada $0$'dan geçen noktalı bir doğruyla birleştirilmiş bir $x$, $-x$ çiftidir. İki büyük çember $u$ ve $-u$ noktalarında kesişir ve bu iki nokta tek bir nokta oluşturur. (b) Her çiftin kapalı üst yarım kürede bir temsilcisi vardır; yarım küre burada yukarıdan, bir disk olarak görülüyor. Sınır çemberinin karşıt noktaları, örneğin $P$ ve $P'$, tek bir nokta oluşturur. Her doğru bir büyük çemberin yarısıdır ve sınır çemberinin bir noktasından onun karşıt noktasına gider; iki doğru bir kez kesişir.
 :::
 
 ## Bir Hilbert düzlemi değil

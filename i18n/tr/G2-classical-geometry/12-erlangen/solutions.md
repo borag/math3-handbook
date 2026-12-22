@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:erl-beyond
-1. Keskinlik akıl yürütmesi gereğince beş. Özdeşlik hiç yansıma gerektirmez: boş çarpımdır.
+1. Keskinlik akıl yürütmesi gereğince beş. Birim dönüşüm hiç yansıma gerektirmez: boş çarpımdır.
 2. $B(v, v) = 1$, yani $r_v(x) = x - 2 x_1 (1, 0) = (-x_1, x_2)$'dir. O zaman $B(r_v x, r_v y) = (-x_1)(-y_1) - x_2 y_2 = B(x, y)$ olur.
 3. $S^3$, $\mathrm{E}^3$ ve $\mathbf{H}^3$.
 :::

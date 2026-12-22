@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Hazır mısınız?
 
-Bunlar, kitabın başındaki @sec:g2-are-you-ready testinin cevaplarıdır. Her cevabın ardından parantez içinde, o beceriyi öğreten kısmın adı verilir. Bir soruyu kaçırdıysanız o kısmı okuyun, sonra soruyu yeniden çözün.
+Bunlar, kitabın başındaki @sec:g2-are-you-ready testinin cevaplarıdır. Her cevabın ardından parantez içinde, o beceriyi öğreten kısmın adı verilir. Bir soruyu yanlış yaptıysanız o kısmı okuyun, sonra soruyu yeniden çözün.
 
 1. $R_\theta = \begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}$: sütunları $\mathbf{e}_1$ ve $\mathbf{e}_2$ vektörlerinin görüntüleridir. $R_\alpha R_\beta$ çarpımının sol üst köşesindeki eleman $\cos\alpha\cos\beta - \sin\alpha\sin\beta = \cos(\alpha + \beta)$, onun altındaki eleman $\sin\alpha\cos\beta + \cos\alpha\sin\beta = \sin(\alpha + \beta)$ olur ve ikinci sütun da aynı yolla bulunur. Demek ki $R_\alpha R_\beta = R_{\alpha + \beta}$. (A1, Kısım 3.1 ve 3.2.)
 2. $S\mathbf{u} = 2\mathbf{u}(\mathbf{u}^{\mathsf{T}}\mathbf{u}) - \mathbf{u} = \mathbf{u}$, çünkü $\mathbf{u}^{\mathsf{T}}\mathbf{u} = 1$. $\mathbf{w} = (-4/5, 3/5)$ için $\mathbf{u}^{\mathsf{T}}\mathbf{w} = 0$ olduğundan $S\mathbf{w} = -\mathbf{w}$ bulunur. Demek ki $S$, $\mathbf{u}$ vektöründen geçen doğruya göre yansımadır. $S = \frac{1}{25}\begin{bmatrix} -7 & 24 \\ 24 & 7 \end{bmatrix}$, $S^{\mathsf{T}} S = I$ ve $\det S = (-49 - 576)/625 = -1$. (A1, Kısım 10.6.)

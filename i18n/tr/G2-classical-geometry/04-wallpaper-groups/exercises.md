@@ -44,7 +44,7 @@ Bir duvar $2 \times 1$ boyutunda tuğlalarla örülmüştür. $k \le y \le k + 1
 :::
 
 ::: exercise exr:wpg-no-translations {level=3}
-$G$, tek ötelemesi özdeşlik olan bir ayrık izometri grubu olsun. $G$'nin sonlu olduğunu ve bu yüzden @thm:ipl-leonardo içindeki gruplardan biri olduğunu gösterin.
+$G$, tek ötelemesi birim dönüşüm olan bir ayrık izometri grubu olsun. $G$'nin sonlu olduğunu ve bu yüzden @thm:ipl-leonardo içindeki gruplardan biri olduğunu gösterin.
 :::
 
 ::: exercise exr:wpg-crystallographic-cyclotomic {level=3}
@@ -60,7 +60,7 @@ pm ve pg gruplarının aynı nokta grubuna ve aynı kafese sahip olmalarına ra�
 :::
 
 ::: exercise exr:wpg-domain-p4g {level=3}
-p4g grubunun üçgen biçiminde bir temel bölgesini bulun ve alanını @prop:wpg-domain-area gereğince kontrol edin.
+p4g grubunun üçgen biçiminde bir temel bölgesini bulun ve alanını @prop:wpg-domain-area ile kontrol edin.
 :::
 
 ::: exercise exr:wpg-compute-name {level=3 compute=true}

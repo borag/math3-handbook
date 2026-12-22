@@ -45,7 +45,7 @@ $x = x' + t$ ötelemesi doğrusal kısmı $A t + b$ yapar ve sabiti $q(t)$ yapar
 Karmaşık katsayılı, birinci dereceden iki $\ell_1$, $\ell_2$ polinomu için $q = \ell_1 \ell_2$ ise $q$ koniğine **dejenere konik** (degenerate conic) denir. Aksi hâlde $q$ dejenere olmayan bir koniktir.
 :::
 
-Dejenere konikler arasında birbirini kesen iki doğru $x^2 - y^2 = (x - y)(x + y)$, iki paralel doğru $x^2 - 1$ ve çift doğru $x^2$ vardır. Bunlara tek gerçek noktası $0$ olan $x^2 + y^2 = (x + iy)(x - iy)$ ve gerçek noktası olmayan $x^2 + 1 = (x + i)(x - i)$ de bunlar arasındadır.
+Dejenere konikler arasında birbirini kesen iki doğru $x^2 - y^2 = (x - y)(x + y)$, iki paralel doğru $x^2 - 1$ ve çift doğru $x^2$ vardır. Tek gerçek noktası $0$ olan $x^2 + y^2 = (x + iy)(x - iy)$ ve gerçek noktası olmayan $x^2 + 1 = (x + i)(x - i)$ de bunlar arasındadır.
 
 ::: proposition prop:cnq-degenerate-det (Dejenere konikler ve determinant)
 Bir $q$ koniği ancak ve ancak $\det \hat A = 0$ ise dejeneredir.

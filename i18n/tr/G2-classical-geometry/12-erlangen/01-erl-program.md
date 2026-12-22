@@ -21,12 +21,12 @@ $(X, G)$ bir Klein geometrisi olsun ve $\mathcal{F}$, her $F \in \mathcal{F}$ ve
 Tam bir değişmez şekilleri sınıflandırır: her yörüngede sabittir ve farklı yörüngelerde farklı değerler alır.
 
 ::: example ex:erl-triangles (Dört geometride üçgenler)
-$\mathcal{F}$, düzlemde bir doğru üzerinde olmayan $(A, B, C)$ noktaları üçlülerinin kümesi olsun.
+$\mathcal{F}$, düzlemde aynı doğru üzerinde olmayan $(A, B, C)$ noktaları üçlülerinin kümesi olsun.
 
 1. $\mathrm{E}(2)$ için üç kenar uzunluğu, @cor:ipl-triangles gereğince bir tam değişmezdir.
 2. @def:ipl-similarity tanımındaki benzerlikler için üç açı bir tam değişmezdir: açılar aynıysa, oranı $|A'B'| / |AB|$ olan bir benzerlik $ABC$'yi kenarları $A'B'C'$'ninkiler olan bir üçgene götürür.
-3. $\mathrm{AGL}_2(\mathbb{R})$ afin grubu için, @thm:afg-maps-basis gereğince, her iki üçgen eştir. $\mathcal{F}$ üzerinde yalnızca sabit dönüşümler değişmezdir.
-4. $\mathbb{RP}^2$ üzerinde etki eden $\mathrm{PGL}_3(\mathbb{R})$ için, @thm:pmap-frame gereğince, hiçbir üçü bir doğru üzerinde olmayan dört noktadan oluşan her iki liste bile eştir.
+3. $\mathrm{AGL}_2(\mathbb{R})$ afin grubu için, @thm:afg-maps-basis gereğince, herhangi iki üçgen eştir. $\mathcal{F}$ üzerinde yalnızca sabit dönüşümler değişmezdir.
+4. $\mathbb{RP}^2$ üzerinde etki eden $\mathrm{PGL}_3(\mathbb{R})$ için, @thm:pmap-frame gereğince, hiçbir üçü bir doğru üzerinde olmayan dört noktadan oluşan herhangi iki liste bile eştir.
 :::
 
 Grup ne kadar büyükse değişmezler o kadar azdır. Tablo bu cildin geometrilerini bir araya getirir. Her grup kendi kümesi üzerinde geçişli etki eder: küre için bu @thm:sph-isometries teoremidir, $\mathbf{H}^2$ için de @lem:hyb-transitive lemmasıdır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kuzey kutbundan ekvatora doğru güneye yürüyün ve dik açıyla sola dönün. Ekvatorun dörtte biri boyunca yürüyün, yeniden sola dönün ve kutba geri yürüyün. Yolunuz @fig:sph-opening içindeki üçgendir. Üç açısı da diktir, bu yüzden açı toplamı $3\pi/2$ olur.
+Kuzey kutbundan ekvatora kadar güneye yürüyün ve dik açıyla sola dönün. Ekvatorun dörtte biri boyunca yürüyün, yeniden sola dönün ve kutba geri yürüyün. Yolunuz @fig:sph-opening içindeki üçgendir. Üç açısı da diktir, bu yüzden açı toplamı $3\pi/2$ olur.
 
 ::: figure fig:sph-opening {fig=g2-sph-opening width=0.5}
 Köşeleri üç pozitif eksen üzerinde olan oktant üçgeni. Her açısı $\pi/2$'dir ve alanı $4\pi/8 = \pi/2$, yani açı toplamı eksi $\pi$'dir.

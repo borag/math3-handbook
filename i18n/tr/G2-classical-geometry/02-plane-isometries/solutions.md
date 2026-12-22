@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:ipl-isometries
 1. Hayır. $(0, 0)$ ve $(0, 1)$ noktalarının uzaklığı $1$'dir, görüntüleri $(0, 0)$ ve $(0, 2)$ noktalarının uzaklığı ise $2$'dir. Dönüşüm doğrusal bir birebir örten dönüşümdür, bu yüzden @lem:ipl-lines-to-lines lemmasının üç maddesini de sağlar. Lemma izometrileri karakterize etmez.
-2. $f(3, 5) = (3, 5)$. Üç nokta aynı doğru üzerinde değildir, bu yüzden @thm:ipl-three-point gereğince $f$ özdeşlik dönüşümüdür.
+2. $f(3, 5) = (3, 5)$. Üç nokta aynı doğru üzerinde değildir, bu yüzden @thm:ipl-three-point gereğince $f$ birim dönüşümdür.
 3. $Q - P = (2, 4)$ ve $\lVert Q \rVert^2 - \lVert P \rVert^2 = 34 - 2 = 32$. $2X \cdot (2, 4) = 32$ denklemi $x + 2y = 8$ olur. $(2, 3)$ orta noktası bu denklemi sağlar.
 :::
 
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:ipl-compute
 1. Matris koordinatların yerini değiştirir, determinantı $-1$'dir ve $b = (1, 1)$'dir. O zaman $Ab + b = (2, 2) \ne 0$ olur, yani $f$ bir kayan yansımadır. Vektörü $(1, 1)$, ekseni $y = x$ doğrusudur.
-2. Önce $g(O) = (2, 0)$ olur ve $r_1$, $x = 1$ doğrusuna göre yansımadır. Sonra $r_1 \tau_{(2, 0)}$ dönüşümü $(x, y) \mapsto (-x, y)$ olur, bu $\mathbf{e}_1$'i $(-1, 0)$ noktasına götürür ve $r_2$, $x = 0$ doğrusuna göre yansımadır. Artık $g$ özdeşlik dönüşümüdür ve liste $\sigma_{x = 1}, \sigma_{x = 0}$ olur.
+2. Önce $g(O) = (2, 0)$ olur ve $r_1$, $x = 1$ doğrusuna göre yansımadır. Sonra $r_1 \tau_{(2, 0)}$ dönüşümü $(x, y) \mapsto (-x, y)$ olur, bu $\mathbf{e}_1$'i $(-1, 0)$ noktasına götürür ve $r_2$, $x = 0$ doğrusuna göre yansımadır. Artık $g$ birim dönüşümdür ve liste $\sigma_{x = 1}, \sigma_{x = 0}$ olur.
 3. $\det A = -1$ ise $A \ne I$ olur. Yön değiştiren iki tür, yani yansıma ve kayan yansıma, yalnızca $f$'nin karesiyle ayrılır.
 :::
 
@@ -90,13 +90,13 @@ $1 + i = \sqrt{2}\, e^{i\pi/4}$ yazın. Oran $\sqrt{2}$, açı $\pi/4$'tür. Mer
 :::
 
 ::: solution exr:ipl-segment-isometries
-Uç noktalar, $s$ üzerinde aralarındaki uzaklık $2$ olan tek nokta çiftidir, bu yüzden $f$ onları uç noktalara götürür. @lem:ipl-lines-to-lines gereğince $f$, $O$ orta noktasını sabit bırakır. $f$ iki uç noktayı da sabit bırakıyorsa $O$ ve $(1, 0)$ noktalarını sabit bırakır ve @exr:ipl-two-fixed gereğince özdeşlik dönüşümüdür ya da $x$ eksenine göre yansımadır. $f$ uç noktaların yerini değiştiriyorsa, $\sigma$ $y$ eksenine göre yansıma olmak üzere $\sigma f$ onları sabit bırakır, bu yüzden $f$ ya $\sigma$ ya da $O$ etrafında yarım dönüştür. Bu dört dönüşümün hepsi $s$'yi $s$'ye götürür.
+Uç noktalar, $s$ üzerinde aralarındaki uzaklık $2$ olan tek nokta çiftidir, bu yüzden $f$ onları uç noktalara götürür. @lem:ipl-lines-to-lines gereğince $f$, $O$ orta noktasını sabit bırakır. $f$ iki uç noktayı da sabit bırakıyorsa $O$ ve $(1, 0)$ noktalarını sabit bırakır ve @exr:ipl-two-fixed gereğince birim dönüşümdür ya da $x$ eksenine göre yansımadır. $f$ uç noktaların yerini değiştiriyorsa, $\sigma$ $y$ eksenine göre yansıma olmak üzere $\sigma f$ onları sabit bırakır, bu yüzden $f$ ya $\sigma$ ya da $O$ etrafında yarım dönüştür. Bu dört dönüşümün hepsi $s$'yi $s$'nin üzerine götürür.
 
-$s$'yi $s$'ye götüren izometriler bir grup oluşturur, çünkü çarpımlar ve tersler bu özelliği korur. Dört elemanın her biri kendi tersidir, yani bu, $4$ elemanlı $D_2$ dihedral grubudur.
+$s$'yi $s$'nin üzerine götüren izometriler bir grup oluşturur, çünkü çarpımlar ve tersler bu özelliği korur. Dört elemanın her biri kendi tersidir, yani bu, $4$ elemanlı $D_2$ dihedral grubudur.
 :::
 
 ::: solution exr:ipl-two-fixed
-$PQ$ doğrusunun dışında bir $C$ noktası alın. $f(C) = C$ ise @thm:ipl-three-point gereğince $f$ özdeşlik dönüşümüdür. Değilse, $f$ onları sabit bıraktığından $P$ ve $Q$ noktalarının $C$'ye ve $f(C)$'ye uzaklıkları aynıdır. @lem:ipl-bisector gereğince ikisi de $C$ ve $f(C)$ noktalarının orta dikmesi üzerindedir, yani bu orta dikme $PQ$ doğrusudur. O zaman @prop:ipl-reflection-facts gereğince $\sigma_{PQ}$, $C$'yi $f(C)$'ye götürür ve $P$, $Q$, $C$ noktalarında $f$ ile aynıdır. Dolayısıyla @thm:ipl-three-point gereğince $f = \sigma_{PQ}$ olur.
+$PQ$ doğrusunun dışında bir $C$ noktası alın. $f(C) = C$ ise @thm:ipl-three-point gereğince $f$ birim dönüşümdür. Değilse, $f$ onları sabit bıraktığından $P$ ve $Q$ noktalarının $C$'ye ve $f(C)$'ye uzaklıkları aynıdır. @lem:ipl-bisector gereğince ikisi de $C$ ve $f(C)$ noktalarının orta dikmesi üzerindedir, yani bu orta dikme $PQ$ doğrusudur. O zaman @prop:ipl-reflection-facts gereğince $\sigma_{PQ}$, $C$'yi $f(C)$'ye götürür ve $P$, $Q$, $C$ noktalarında $f$ ile aynıdır. Dolayısıyla @thm:ipl-three-point gereğince $f = \sigma_{PQ}$ olur.
 :::
 
 ::: solution exr:ipl-three-concurrent
@@ -110,7 +110,7 @@ $f = \sigma_n \sigma_m \sigma_\ell$ olsun. Önce $m$ ve $n$ doğruları bir $Q$ 
 $$f = \sigma_{n'} \sigma_p \sigma_q = \sigma_p \sigma_{n'} \sigma_q,$$
 çünkü dik doğrulara göre yansımalar değişmelidir. $\sigma_{n'} \sigma_q$ çarpımı $n'$'ye dik, yani $p$'ye paralel bir öteleme olduğundan $f$, ekseni $p$ olan bir kayan yansımadır.
 
-Öteleme özdeşlik değildir. $q = n'$ ise $n'$ doğrusu $R$ ve $Q$ noktalarından geçer. $R \ne Q$ için bu $n' = m'$ verir, yani $\sigma_n \sigma_m = \mathrm{id}$ ve $m = n$ olur, o zaman $\ell$, $m$, $n$ ya aynı noktadan geçer ya da hepsi paraleldir. $R = Q$ için $\ell$ doğrusu $Q$'dan geçer ve üç doğru da $Q$'dan geçer. İki durum da dışarıda bırakılmıştır.
+Öteleme birim dönüşüm değildir. $q = n'$ ise $n'$ doğrusu $R$ ve $Q$ noktalarından geçer. $R \ne Q$ için bu $n' = m'$ verir, yani $\sigma_n \sigma_m = \mathrm{id}$ ve $m = n$ olur, o zaman $\ell$, $m$, $n$ ya aynı noktadan geçer ya da hepsi paraleldir. $R = Q$ için $\ell$ doğrusu $Q$'dan geçer ve üç doğru da $Q$'dan geçer. İki durum da dışarıda bırakılmıştır.
 
 $m$ ve $n$ paralelse, üç doğru birden paralel olmadığından $\ell$ ve $m$ kesişir. İlk durumu $f^{-1} = \sigma_\ell \sigma_m \sigma_n$ için uygulayın. $\tau_{\mathbf{v}} \sigma_k$ kayan yansımasının tersi, $\tau_{-\mathbf{v}} \sigma_k$ kayan yansımasıdır.
 :::
@@ -120,7 +120,7 @@ Dönme yönünü, $\ell$'den $m$'ye açı $\pi/k$ olacak biçimde seçin. O zama
 :::
 
 ::: solution exr:ipl-finite-order
-@thm:ipl-chasles teoremindeki türleri sırayla gözden geçirin. $\mathbf{v} \ne 0$ olan bir $\tau_{\mathbf{v}}$ ötelemesi için $\tau_{\mathbf{v}}^n = \tau_{n\mathbf{v}} \ne \mathrm{id}$ olur. Vektörü $\mathbf{v}$ olan bir $g$ kayan yansıması için $g^{2n} = \tau_{2n\mathbf{v}} \ne \mathrm{id}$ ve $g^{2n + 1}$ yön değiştirir, yani hiçbir kuvvet özdeşlik değildir. Bir yansımanın mertebesi $2$'dir. Bir dönme için $\rho_{P, \theta}^n = \rho_{P, n\theta}$ olur ve bu, ancak ve ancak $n\theta$, $2\pi$'nin katıysa, yani bir $j$ tam sayısı için $\theta = 2\pi j/n$ ise özdeşliktir.
+@thm:ipl-chasles teoremindeki türleri sırayla gözden geçirin. $\mathbf{v} \ne 0$ olan bir $\tau_{\mathbf{v}}$ ötelemesi için $\tau_{\mathbf{v}}^n = \tau_{n\mathbf{v}} \ne \mathrm{id}$ olur. Vektörü $\mathbf{v}$ olan bir $g$ kayan yansıması için $g^{2n} = \tau_{2n\mathbf{v}} \ne \mathrm{id}$ ve $g^{2n + 1}$ yön değiştirir, yani hiçbir kuvvet birim dönüşüm değildir. Bir yansımanın mertebesi $2$'dir. Bir dönme için $\rho_{P, \theta}^n = \rho_{P, n\theta}$ olur ve bu, ancak ve ancak $n\theta$, $2\pi$'nin katıysa, yani bir $j$ tam sayısı için $\theta = 2\pi j/n$ ise birim dönüşümdür.
 :::
 
 ::: hint exr:ipl-decompose-random
@@ -132,9 +132,9 @@ Rastgele çarpımları, `TestRandomProducts` içindeki gibi `Product` ve küçü
 :::
 
 ::: hint exr:ipl-bounded-orbit
-$X$ yörüngesi sınırlıdır ve $G$'deki her $g$, $X$'i $X$'e götürür. $X$'i içeren, en küçük $r$ yarıçaplı ve merkezleri farklı iki kapalı daire varsa $X$ bunların kesişiminde yer alır. Bu kesişim, merkezlerin orta noktası etrafında yarıçapı $r$'den küçük bir dairenin içindedir. Böylece en küçük daire tektir. Her $g$ onu $X$'i içeren $r$ yarıçaplı bir daireye götürür, bu yüzden $g$ onun merkezini sabit bırakır.
+$X$ yörüngesi sınırlıdır ve $G$'deki her $g$, $X$'i $X$'in üzerine götürür. $X$'i içeren, en küçük $r$ yarıçaplı ve merkezleri farklı iki kapalı disk varsa $X$ bunların kesişiminde yer alır. Bu kesişim, merkezlerin orta noktası etrafında yarıçapı $r$'den küçük bir diskin içindedir. Böylece en küçük disk tektir. Her $g$ onu $X$'i içeren $r$ yarıçaplı bir diske götürür, bu yüzden $g$ onun merkezini sabit bırakır.
 :::
 
 ::: hint exr:ipl-napoleon
-$P$, $Q$, $R$, sırasıyla $AB$, $BC$, $CA$ üzerindeki üçgenlerin merkezleri olsun ve $ABC$'nin yönünü, $2\pi/3$ kadar $\rho_P$, $\rho_Q$, $\rho_R$ dönmeleri $A \mapsto B$, $B \mapsto C$ ve $C \mapsto A$ yapacak biçimde seçin. $\rho_R \rho_Q \rho_P$ çarpımının açısı $2\pi$'dir ve $A$'yı sabit bırakır, yani özdeşliktir. O zaman $\rho_Q \rho_P = \rho_R^{-1} = \rho_{R, 4\pi/3}$ olur. Şimdi @prop:ipl-rotation-product, $PQR$ üçgeninin $P$ ve $Q$ köşelerindeki açılarının $\pi/3$ olduğunu söyler.
+$P$, $Q$, $R$, sırasıyla $AB$, $BC$, $CA$ üzerindeki üçgenlerin merkezleri olsun ve $ABC$'nin yönünü, $2\pi/3$ kadar $\rho_P$, $\rho_Q$, $\rho_R$ dönmeleri $A \mapsto B$, $B \mapsto C$ ve $C \mapsto A$ yapacak biçimde seçin. $\rho_R \rho_Q \rho_P$ çarpımının açısı $2\pi$'dir ve $A$'yı sabit bırakır, yani birim dönüşümdür. O zaman $\rho_Q \rho_P = \rho_R^{-1} = \rho_{R, 4\pi/3}$ olur. Şimdi @prop:ipl-rotation-product, $PQR$ üçgeninin $P$ ve $Q$ köşelerindeki açılarının $\pi/3$ olduğunu söyler.
 :::

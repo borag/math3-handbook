@@ -28,7 +28,7 @@ $\langle x, x \rangle = 0$, yani $x_1^2 + x_2^2 = x_3^2$ olan $x$ vektörlerinin
 $x' = (x_1, x_2)$ yazın. Bir vektör, @fig:hyb-light-cone içindeki çift koninin içinde kalıyorsa, yani $|x'| < |x_3|$ ise zaman benzeridir. Koninin dışında kalıyorsa, yani $|x'| > |x_3|$ ise uzay benzeridir. Adlar fizikten gelir. Hermann Minkowski 1908'de böyle bir formla uzayı ve zamanı tek bir uzayda birleştirdi ve zaman olarak $x_3$'ü aldı [@minkowski1909]. $0$ noktasından çıkan ışık koni boyunca yayılır, daha yavaş bir cisim ise koninin içinde hareket eder.
 
 ::: figure fig:hyb-light-cone {fig=g2-hyb-light-cone width=0.62}
-$x_2 = 0$ düzlemi. Işık konisi bu düzlemi iki kesikli doğruda keser ve taralı bölge $x_3 > 0$ olan zaman benzeri vektörleri içerir. $e_3 = (0, 0, 1)$ noktasından geçen üst kol, @sec:hyb-model kısmındaki $\mathbf{H}^2$ kanadının bir parçasıdır.
+$x_2 = 0$ düzlemi. Işık konisi bu düzlemi iki kesikli doğruda keser ve gölgeli bölge $x_3 > 0$ olan zaman benzeri vektörleri içerir. $e_3 = (0, 0, 1)$ noktasından geçen üst kol, @sec:hyb-model kısmındaki $\mathbf{H}^2$ kanadının bir parçasıdır.
 :::
 
 $x$ vektörünün ortogonal tümleyeni $x^{\perp} = \{ y : \langle x, y \rangle = 0 \}$ kümesidir. $x \ne 0$ için bu küme $0$'dan geçen bir düzlemdir. Standart iç çarpımdakinden farklı olarak, $x$ ışık benzeri ise $x$ kendi $x^{\perp}$ düzleminin içindedir.

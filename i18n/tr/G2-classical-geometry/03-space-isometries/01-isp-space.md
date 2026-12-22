@@ -34,7 +34,7 @@ Böylece Bölüm 2'deki $(A, b)(A', b') = (AA', Ab' + b)$ kuralı uzayda da geç
 
 $\Pi$ bir düzlem, $P$ bu düzlemin bir noktası ve $\mathbf{n}$ de $\Pi$ düzleminin bir birim normal vektörü olsun. $\Pi$ düzlemine göre yansıma şu dönüşümdür:
 $$\sigma_\Pi(x) = x - 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n}.$$
-Doğrusal kısmı, A1'deki $I - 2 \mathbf{n} \mathbf{n}^{\mathsf{T}}$ Householder matrisidir (@def:householder-reflection) ve determinantı $-1$'dir. @prop:ipl-reflection-facts önermesinin ispatı kelimesi kelimesine geçerlidir. $\sigma_\Pi$ dönüşümü yön değiştiren bir izometridir, sabit tuttuğu noktalar tam olarak $\Pi$ düzleminin noktalarıdır ve $\sigma_\Pi \sigma_\Pi = \mathrm{id}$ olur. $P \ne Q$ ise $|xP| = |xQ|$ olan noktalar bir düzlem oluşturur. Bu düzlem $PQ$ doğru parçasının orta dikme düzlemidir ve ona göre yansıma $P$ ile $Q$ noktalarını yer değiştirir.
+Doğrusal kısmı, A1'deki $I - 2 \mathbf{n} \mathbf{n}^{\mathsf{T}}$ Householder matrisidir (@def:householder-reflection) ve determinantı $-1$'dir. @prop:ipl-reflection-facts önermesinin ispatı kelimesi kelimesine geçerlidir. $\sigma_\Pi$ dönüşümü yön değiştiren bir izometridir, sabit tuttuğu noktalar tam olarak $\Pi$ düzleminin noktalarıdır ve $\sigma_\Pi \sigma_\Pi = \mathrm{id}$ olur. $P \ne Q$ ise $|xP| = |xQ|$ olan noktalar bir düzlem oluşturur. Bu düzlem $PQ$ doğru parçasının orta dikme düzlemidir ve ona göre yansıma $P$ ile $Q$ noktalarının yerini değiştirir.
 
 ::: theorem thm:isp-four-reflections (Dört yansıma teoremi)
 Uzayın her izometrisi, düzlemlere göre en çok dört yansımanın çarpımıdır.
@@ -45,7 +45,7 @@ $f$ bir izometri olsun ve $p_0 = 0$, $p_1 = \mathbf{e}_1$, $p_2 = \mathbf{e}_2$,
 
 $g_{k+1}$ dönüşümünün $p_0, \ldots, p_k$ noktalarını sabit tuttuğunu tümevarımla gösteririz. Her $j < k$ için $g_k$ dönüşümünün $p_j$ noktasını sabit tuttuğunu varsayalım. O zaman $|p_j\, g_k(p_k)| = |g_k(p_j)\, g_k(p_k)| = |p_j p_k|$ olur, yani $p_j$ noktası $g_k(p_k)$ ve $p_k$ noktalarına aynı uzaklıktadır. Bu nokta $r_k$ yansımasının aynası üzerindedir ve $r_k$ onu sabit tutar. Ayrıca $r_k$, $g_k(p_k)$ noktasını $p_k$ noktasına taşır. Böylece $g_{k+1}$, $p_0, \ldots, p_k$ noktalarını sabit tutar.
 
-Şimdi $g_4 = r_3 r_2 r_1 r_0 f$ dönüşümü $0$ noktasını ve üç taban vektörünü sabit tutar. @prop:isp-affine gereğince bu dönüşüm $x \mapsto Ax + b$ biçimindedir ve $b = g_4(0) = 0$, $A \mathbf{e}_i = \mathbf{e}_i$ olduğundan özdeşlik dönüşümüdür. Dolayısıyla $f = r_0 r_1 r_2 r_3$ olur.
+Şimdi $g_4 = r_3 r_2 r_1 r_0 f$ dönüşümü $0$ noktasını ve üç taban vektörünü sabit tutar. @prop:isp-affine gereğince bu dönüşüm $x \mapsto Ax + b$ biçimindedir ve $b = g_4(0) = 0$, $A \mathbf{e}_i = \mathbf{e}_i$ olduğundan birim dönüşümdür. Dolayısıyla $f = r_0 r_1 r_2 r_3$ olur.
 :::
 
 İspat, dört yansımanın yeterli olduğunu gösterir, çünkü aynı düzlemde olmayan dört nokta bir izometriyi belirler. Böyle dört noktada aynı değerleri alan iki izometri eşittir ve ispat aynıdır.
@@ -74,7 +74,7 @@ Uzayda [kayan yansıma]{.idx sub="uzayda"}, bir $\Pi$ düzlemine göre yansıman
 Bir üçgen ve onun, $s$ vida hareketinin $s, s^2, \ldots, s^6$ kuvvetleri altındaki görüntüleri. Burada $s$, düşey $\ell$ ekseni etrafında $\pi/3$ kadar döner ve sabit bir adım kadar yükselir. Gri eğri, bir köşenin helisidir.
 :::
 
-Bir sonraki kısmın sonundaki @thm:isp-classification, listenin eksiksiz olduğunu gösterir. Uzayın yön koruyan bir izometrisi özdeşlik, öteleme, dönme ya da vida hareketidir. Yön değiştiren bir izometrisi ise yansıma, kayan yansıma ya da dönel yansımadır.
+Bir sonraki kısmın sonundaki @thm:isp-classification, listenin eksiksiz olduğunu gösterir. Uzayın yön koruyan bir izometrisi birim dönüşüm, öteleme, dönme ya da vida hareketidir. Yön değiştiren bir izometrisi ise yansıma, kayan yansıma ya da dönel yansımadır.
 
 ::: check chk:isp-space
 1. $x + y + z = 3$ düzlemine göre yansımayı bir formül olarak bulun.

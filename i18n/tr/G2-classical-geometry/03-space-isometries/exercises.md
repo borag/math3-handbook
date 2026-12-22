@@ -55,7 +55,7 @@ $(\pm 1, \pm 1, \pm 1)$ küpünün tam simetri grubunun $\mathcal{O} \times \{\p
 :::
 
 ::: exercise exr:isp-five-solids-unique {level=3}
-Schläfli simgesi aynı olan iki düzgün çokyüzlünün benzer olduğunu gösterin. İkisini de ayrıtları eşit olacak biçimde ölçekleyin. Birincinin bir köşesini ve ayrıtlarını ikincinin köşesine ve ayrıtlarına götürün ve bu izometrinin birinci cismin tamamını ikinci cisme gönderdiğini gösterin.
+Schläfli simgesi aynı olan iki düzgün çokyüzlünün benzer olduğunu gösterin. İkisini de ayrıtları eşit olacak biçimde ölçekleyin. Birincinin bir köşesini ve ayrıtlarını ikincinin köşesine ve ayrıtlarına götürün ve bu izometrinin birinci cismin tamamını ikinci cismin üzerine gönderdiğini gösterin.
 :::
 
 ::: exercise exr:isp-pole-icosahedron {level=3}

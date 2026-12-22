@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - noktaları, doğruları ve uzaklıkları hiperboloit, Poincaré diski ve yarı düzlem arasında taşımak;
 - diskin ve yarı düzlemin izometrilerini bulmak ve her ikisinde uzaklıkları hesaplamak;
 - uzunlukları ve alanları hesaplamak ve bir üçgenin alanının onun eksikliği olduğunu ispatlamak;
-- horosiklleri, eşuzaklık eğrilerini ve $\{p, q\}$ düzgün döşemelerini anlatmak ve bilgisayarla bir döşeme kurmak.
+- horosiklleri, eşuzaklık eğrilerini ve $\{p, q\}$ düzgün döşemelerini betimlemek ve bilgisayarla bir döşeme kurmak.
 
 ## Ön koşullar
 

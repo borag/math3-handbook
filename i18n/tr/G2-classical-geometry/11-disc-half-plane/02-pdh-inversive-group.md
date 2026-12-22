@@ -20,7 +20,7 @@ Dolayısıyla grup bütün benzerlik dönüşümlerini içerir.
 
 @sec:pdh-inversion kısmındaki formül gereğince her evirtim $z \mapsto M(\overline{z})$ biçimindedir; burada
 $$M(w) = \frac{a w + b}{c w + d}, \qquad \begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{pmatrix} -B & -C \\ A & \overline{B} \end{pmatrix}.$$
-Bu matrisin determinantı $AC - |B|^2 < 0$'dır. Karmaşık katsayılı ve $ad - bc \ne 0$ olan bir $z \mapsto (az + b)/(cz + d)$ dönüşümüne Möbius dönüşümü denir. Birbirinden bir çarpan kadar farklı iki matris aynı dönüşümü verir ve iki Möbius dönüşümünün bileşkesi, matrislerin çarpımının Möbius dönüşümüdür. Böylece Möbius dönüşümleri $\mathbb{C} \cup \{ \infty \}$ üzerinde, $\mathrm{PGL}_2(\mathbb{C})$ projektif grubunun $\mathbf{P}^1(\mathbb{C})$ projektif doğrusu üzerinde etki ettiği gibi etki eder (@def:pmap-pgl); burada $z$, $[z : 1]$ noktasıdır ve $\infty = [1 : 0]$'dır. $M$ bir Möbius dönüşümü olmak üzere $z \mapsto M(\overline{z})$ dönüşümüne anti-Möbius dönüşümü denir.
+Bu matrisin determinantı $AC - |B|^2 < 0$'dır. Karmaşık katsayılı ve $ad - bc \ne 0$ olan bir $z \mapsto (az + b)/(cz + d)$ dönüşümüne Möbius dönüşümü denir. Biri ötekinin bir katı olan iki matris aynı dönüşümü verir ve iki Möbius dönüşümünün bileşkesi, matrislerin çarpımının Möbius dönüşümüdür. Böylece Möbius dönüşümleri $\mathbb{C} \cup \{ \infty \}$ üzerinde, $\mathrm{PGL}_2(\mathbb{C})$ projektif grubunun $\mathbf{P}^1(\mathbb{C})$ projektif doğrusu üzerinde etki ettiği gibi etki eder (@def:pmap-pgl); burada $z$, $[z : 1]$ noktasıdır ve $\infty = [1 : 0]$'dır. $M$ bir Möbius dönüşümü olmak üzere $z \mapsto M(\overline{z})$ dönüşümüne anti-Möbius dönüşümü denir.
 
 ::: theorem thm:pdh-inversive-mobius (Evirtim grubu)
 Evirtim grubu, Möbius dönüşümlerinden ve anti-Möbius dönüşümlerinden oluşur. Möbius dönüşümleri, çift sayıda evirtimin çarpımlarıdır ve yönü korurlar.
@@ -59,5 +59,5 @@ $z \mapsto \overline{z}$ dönüşümü gibi, bir anti-Möbius dönüşümü de �
 ::: check chk:pdh-inversive-group
 1. $|z - 1| = 1$ çemberine göre evirtimi $z \mapsto M(\overline{z})$ biçiminde yazın ve $M$'nin matrisini verin.
 2. $0$, $1$, $\infty$ noktalarını $1$, $i$, $-1$ noktalarına gönderen Möbius dönüşümünü bulun.
-3. $1$, $i$, $-1$ ve $2i$ noktaları tek bir çember üzerinde midir?
+3. $1$, $i$, $-1$ ve $2i$ noktaları aynı çember üzerinde midir?
 :::

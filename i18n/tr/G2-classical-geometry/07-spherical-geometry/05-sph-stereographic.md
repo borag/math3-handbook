@@ -15,7 +15,7 @@ $$s(x) = \frac{(x_1, x_2)}{1 - x_3}.$$
 
 Doğrunun $N + t(x - N)$ noktasının üçüncü koordinatı $t = 1/(1 - x_3)$ için $0$ olur ve bu, formülü verir. $r^2 = u^2 + v^2$ olsun. Ters dönüşüm şudur:
 $$s^{-1}(u, v) = \frac{(2u, \, 2v, \, r^2 - 1)}{r^2 + 1}.$$
-Bunu kontrol etmek için sağdaki vektörün uzunluğunun $1$ olduğuna bakın, çünkü $4r^2 + (r^2 - 1)^2 = (r^2 + 1)^2$'dir. Bu vektörün üçüncü koordinatından $1 - x_3 = 2/(r^2 + 1)$ çıkar, bu yüzden $s$ onu $(u, v)$ noktasına götürür. Demek ki $s$, $S^2 \setminus \{ N \}$ kümesinden düzleme birebir ve örten bir dönüşümdür. Ekvatoru sabit tutar ve güney yarım küreyi birim dairenin içine götürür. @fig:sph-stereographic içindeki resim dönüşümü gösterir.
+Bunu kontrol etmek için sağdaki vektörün uzunluğunun $1$ olduğuna bakın, çünkü $4r^2 + (r^2 - 1)^2 = (r^2 + 1)^2$'dir. Bu vektörün üçüncü koordinatından $1 - x_3 = 2/(r^2 + 1)$ çıkar, bu yüzden $s$ onu $(u, v)$ noktasına götürür. Demek ki $s$, $S^2 \setminus \{ N \}$ kümesinden düzleme birebir ve örten bir dönüşümdür. Ekvatoru sabit tutar ve güney yarım küreyi birim diskin içine götürür. @fig:sph-stereographic içindeki resim dönüşümü gösterir.
 
 ::: figure fig:sph-stereographic {fig=g2-sph-stereographic width=1}
 (a) $N$ noktasından geçen bir kesit: $N$'den $x$'e çizilen doğru $x_3 = 0$ düzlemiyle $s(x)$ noktasında kesişir. (b) $N$'den geçen $C_1$ çemberi bir doğruya, $C_2$ çemberi bir çembere gider. Resmi çizen program iki görüntüyü de kontrol eder.
@@ -46,7 +46,7 @@ Bir büyük çemberin görüntüsü, $0$ noktasından geçen bir doğru ya da bi
 
 ## Açılar korunur
 
-İki eğri arasındaki ortak bir noktadaki açı, o noktadaki teğet vektörleri arasındaki açıdır. Bu açıları koruyan bir dönüşüme konform denir.
+İki eğrinin ortak bir noktadaki açısı, eğrilerin o noktadaki teğet vektörleri arasındaki açıdır. Bu açıları koruyan bir dönüşüme konform denir.
 
 ::: theorem thm:sph-stereographic-conformal (Stereografik izdüşüm açıları korur)
 $S^2 \setminus \{ N \}$ üzerinde iki eğri $\theta$ açısıyla kesişiyorsa bunların $s$ altındaki görüntüleri de $\theta$ açısıyla kesişir.
@@ -57,7 +57,7 @@ Aynı iddiayı $F = s^{-1}$ için ispatlamak yeterlidir, çünkü o zaman $s \ci
 $$\frac{\partial F}{\partial u} = \frac{2}{D^2} \bigl( 1 + v^2 - u^2, \, -2uv, \, 2u \bigr), \qquad \frac{\partial F}{\partial v} = \frac{2}{D^2} \bigl( -2uv, \, 1 + u^2 - v^2, \, 2v \bigr).$$
 $p = 1 + v^2$ ve $q = u^2$ ile, birinci vektörün çarpanı atılmış hâlinin karesi $(p - q)^2 + 4u^2 v^2 + 4u^2 = (p - q)^2 + 4pq = (p + q)^2 = D^2$ olur. Yani iki vektörün de uzunluğu $2/D$'dir. İç çarpımları şudur:
 $$\frac{4}{D^4} \bigl( -2uv(1 + v^2 - u^2) - 2uv(1 + u^2 - v^2) + 4uv \bigr) = 0.$$
-Demek ki $F$'nin $(u, v)$ noktasındaki türevi, uzunlukları ve açıları koruyan bir doğrusal dönüşümün $2/D$ katıdır. Zincir kuralı gereğince bu dönüşüm, ortak bir noktadaki iki eğrinin teğet vektörlerini görüntülerinin teğet vektörlerine götürür, bu yüzden açı aynı kalır.
+Demek ki $F$'nin $(u, v)$ noktasındaki türevi, uzunlukları ve açıları koruyan bir doğrusal dönüşümün $2/D$ katıdır. Zincir kuralı gereğince bu dönüşüm, iki eğrinin ortak bir noktadaki teğet vektörlerini görüntülerinin teğet vektörlerine götürür, bu yüzden açı aynı kalır.
 :::
 
 $2/(r^2 + 1)$ çarpanı birim çember üzerinde $1$'dir ve uzaklaştıkça $0$'a yakınsar, bu yüzden izdüşüm uzunlukları korumaz.

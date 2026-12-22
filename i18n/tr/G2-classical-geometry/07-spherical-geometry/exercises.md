@@ -45,8 +45,8 @@ Düzgün bir küresel beşgenin beş eşit kenarı ve beş eşit $\alpha$ açıs
 :::
 
 ::: exercise exr:sph-fix-three {level=3}
-1. Kürenin, aynı büyük çember üzerinde olmayan üç noktayı sabit tutan bir izometrisinin özdeşlik dönüşümü olduğunu ispatlayın.
-2. $x$ ve $y$, $S^2$'nin $y \ne \pm x$ koşulunu sağlayan noktaları olsun. $x$ ve $y$'yi sabit tutan bir izometrinin özdeşlik dönüşümü ya da $x$ ile $y$'den geçen büyük çembere göre yansıma olduğunu ispatlayın. $A \in \mathrm{O}(3)$ için $A(p \times q) = \det(A) \, (Ap \times Aq)$ eşitliğini kullanın.
+1. Kürenin, aynı büyük çember üzerinde olmayan üç noktayı sabit tutan bir izometrisinin birim dönüşüm olduğunu ispatlayın.
+2. $x$ ve $y$, $S^2$'nin $y \ne \pm x$ koşulunu sağlayan noktaları olsun. $x$ ve $y$'yi sabit tutan bir izometrinin birim dönüşüm ya da $x$ ile $y$'den geçen büyük çembere göre yansıma olduğunu ispatlayın. $A \in \mathrm{O}(3)$ için $A(p \times q) = \det(A) \, (Ap \times Aq)$ eşitliğini kullanın.
 :::
 
 ::: exercise exr:sph-twelve-pentagons {level=3}

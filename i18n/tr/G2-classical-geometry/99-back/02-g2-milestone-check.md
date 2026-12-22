@@ -40,4 +40,4 @@ Bu kontrol, kitabın dönüm noktasını sınar: Öklid düzleminin, kürenin ve
 
 ## Nereden başlamalı
 
-13 ile 15 arasındaki sorular da içlerinde olmak üzere 12 ya da daha fazla doğru cevabınız varsa dönüm noktasına ulaştınız ve @sec:g2-where-next kısmındaki ciltlere hazırsınız. Bir soruyu yanlış yaptıysanız cevabının belirttiği kısımları okuyun ve soruyu yeniden çözün. Bir gruptan iki ya da daha fazla soruyu yanlış yaptıysanız o kesimin bölümlerini, ikinci basamaktaki alıştırmalarıyla birlikte yeniden okuyun.
+13, 14 ve 15. sorular da içlerinde olmak üzere 12 ya da daha fazla doğru cevabınız varsa dönüm noktasına ulaştınız ve @sec:g2-where-next kısmındaki ciltlere hazırsınız. Bir soruyu yanlış yaptıysanız cevabının belirttiği kısımları okuyun ve soruyu yeniden çözün. Bir gruptan iki ya da daha fazla soruyu yanlış yaptıysanız o kesimin bölümlerini, ikinci basamaktaki alıştırmalarıyla birlikte yeniden okuyun.

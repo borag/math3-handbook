@@ -20,14 +20,14 @@ $F^3$'ün boyutu $2$ olan bir alt uzayı, $(a, b, c) \ne 0$ olmak üzere tek bir
 $$ax + by + cz = 0.$$
 Bu koşul simetriktir: $\mathbf{P}^2(F)$'nin doğruları, $F^3$'ün dual uzayının noktaları olan ikinci bir projektif düzlem oluşturur. @sec:rpp-duality bu simetriye geri döner.
 
-A1'deki vektörel çarpım (@def:cross-product) her cisim üzerinde aynı formülle tanımlanır. @prop:cross-rules içindeki kuralları polinom özdeşlikleridir, bu yüzden her cisim üzerinde geçerlidir. Özellikle $u \cdot (u \times v) = v \cdot (u \times v) = 0$ ve $u \times v = 0$ ancak ve ancak $u$ ile $v$ doğrusal bağımlı ise geçerlidir. İkinci olgu her cisim üzerinde geçerlidir. $u \ne 0$ ise, örneğin $u_1 \ne 0$ ve $u \times v = 0$ ise, üç $u_i v_j = u_j v_i$ denklemi gereğince $v = (v_1 / u_1) u$ olur.
+A1'deki vektörel çarpım (@def:cross-product) her cisim üzerinde aynı formülle tanımlanır. @prop:cross-rules içindeki kuralları polinom özdeşlikleridir, bu yüzden her cisim üzerinde geçerlidir. Özellikle $u \cdot (u \times v) = v \cdot (u \times v) = 0$ olur; $u \times v = 0$ eşitliği ise ancak ve ancak $u$ ile $v$ doğrusal bağımlı ise geçerlidir. İkinci olgu her cisim üzerinde geçerlidir. $u \ne 0$ ise, örneğin $u_1 \ne 0$ ve $u \times v = 0$ ise, üç $u_i v_j = u_j v_i$ denklemi gereğince $v = (v_1 / u_1) u$ olur.
 
 ::: theorem thm:rpp-join-meet (Birleştirme ve kesişme)
 $P = [u]$ ve $Q = [v]$, $\mathbf{P}^2(F)$'nin farklı noktaları olsun. $P$ ve $Q$'dan geçen doğru $[u \times v]$'dir. Aynı biçimde, farklı iki $[l]$ ve $[m]$ doğrusunun ortak noktası $[l \times m]$'dir.
 :::
 
 ::: proof
-$P \ne Q$ olduğundan $u$ ve $v$ doğrusal bağımsızdır, dolayısıyla $u \times v \ne 0$. Bu vektör hem $u$'ya hem $v$'ye ortogonaldir, bu yüzden $[u \times v]$ doğrusu $P$ ve $Q$'yu içerir. $u$ ve $v$'nin gerdiği alt uzayın boyutu $2$'dir, dolayısıyla $P$ ve $Q$'dan geçen tek doğru odur. İkinci ifade, rolleri değiştirilmiş aynı hesaptır: $[l \times m]$ iki doğru üzerinde de yer alır ve $F^3$'ün boyutu $2$ olan iki farklı alt uzayı, boyutu tam $1$ olan bir alt uzayda kesişir.
+$P \ne Q$ olduğundan $u$ ve $v$ doğrusal bağımsızdır, dolayısıyla $u \times v \ne 0$. Bu vektör hem $u$'ya hem $v$'ye ortogonaldir, bu yüzden $[u \times v]$ doğrusu $P$ ve $Q$'yu içerir. $u$ ve $v$'nin gerdiği alt uzayın boyutu $2$'dir, dolayısıyla $P$ ve $Q$'dan geçen tek doğru odur. İkinci ifade, rollerin yer değiştirdiği aynı hesaptır: $[l \times m]$ iki doğru üzerinde de yer alır ve $F^3$'ün boyutu $2$ olan iki farklı alt uzayı, boyutu tam $1$ olan bir alt uzayda kesişir.
 :::
 
 ::: example ex:rpp-join-meet (Bir birleştirme ve bir kesişme)
@@ -60,6 +60,6 @@ $z \ne 0$ haritasında $xy = 1$ hiperbolünün homojen denklemi $xy = z^2$'dir. 
 
 ::: check chk:rpp-homogeneous
 1. $\mathbf{P}^2(\mathbb{Q})$'de $[1 : 2 : 3]$ ve $[1 : 1 : 1]$ noktalarından geçen doğruyu bulun.
-2. $[1 : 0 : 1]$, $[2 : 1 : 3]$ ve $[0 : 1 : 1]$ noktaları tek bir doğru üzerinde midir?
+2. $[1 : 0 : 1]$, $[2 : 1 : 3]$ ve $[0 : 1 : 1]$ noktaları aynı doğru üzerinde midir?
 3. $z \ne 0$ haritasında $2x - 3y + 5 = 0$ doğrusunun sonsuzdaki noktasını bulun.
 :::

@@ -22,7 +22,7 @@ $$d_K(P, Q) = \tfrac12 \left| \log (A, B; P, Q) \right|,$$
 ayrıca $d_K(P, P) = 0$ alınır.
 :::
 
-$A$ ile $B$'yi değiştirmek çapraz oranı tersine çevirir (@thm:pmap-six-values); bu yalnızca logaritmanın işaretini değiştirir, bu yüzden $d_K$ uçların adlarına bağlı değildir. $A, P, Q, B$ doğru üzerinde bu sırayla, $a < p < q < b$ koordinatlarıyla yer alıyorsa, @lem:pmap-cross-ratio-coordinates gereğince
+$A$ ile $B$'nin yerlerini değiştirmek çapraz oranı çarpmaya göre tersine çevirir (@thm:pmap-six-values); bu yalnızca logaritmanın işaretini değiştirir, bu yüzden $d_K$ uçların adlarına bağlı değildir. $A, P, Q, B$ doğru üzerinde bu sırayla, $a < p < q < b$ koordinatlarıyla yer alıyorsa, @lem:pmap-cross-ratio-coordinates gereğince
 $$(A, B; P, Q) = \frac{(p - a)(b - q)}{(b - p)(q - a)},$$
 olur ve bu $0$ ile $1$ arasında bir sayıdır. $Q$, $B$'ye doğru hareket ettikçe $b - q$ çarpanı $0$'a yakınsar ve uzaklık sınırsız büyür.
 
@@ -75,7 +75,7 @@ $P = [x]$ ve $Q = [y]$, $\mathbb{RP}^2$'nin eliptik uzaklığı $\theta = \arcco
 ::: proof
 $x$ ve $y$'yi $x \cdot y \ge 0$ olan birim vektörlere ölçekleyin; $e = x$ ve $f$, gerdikleri uzayın, $0 < \theta \le \pi/2$ olmak üzere $y = \cos \theta \, e + \sin \theta \, f$ olan bir ortonormal tabanı olsun. Doğrunun $\mathbb{C}$ üzerindeki noktaları, $w \in \mathbb{C}$ için $[e + w f]$ noktaları ve $[f]$'dir. O zaman $P$'nin koordinatı $w = 0$, $Q$'nunki ise $w = \tan \theta$'dır ($\theta = \pi/2$ ise $\infty$). $[e + w f]$ noktası ancak ve ancak $(e + w f) \cdot (e + w f) = 1 + w^2 = 0$, yani $w = \pm i$ ise konik üzerindedir; $[f]$ ise konik üzerinde değildir. $a = i$ ve $b = -i$ ile, her cisim üzerinde geçerli olan @lem:pmap-cross-ratio-coordinates şunu verir:
 $$(A, B; P, Q) = \frac{(0 - i)(\tan \theta + i)}{(0 + i)(\tan \theta - i)} = -\frac{\sin \theta + i \cos \theta}{\sin \theta - i \cos \theta} = -\frac{i e^{-i\theta}}{-i e^{i\theta}} = e^{-2 i \theta}.$$
-$\theta = \pi/2$ için $\infty$ içeren çarpanlar düşer ve değer $(0 - i)/(0 + i) = -1 = e^{-i\pi}$ olur. $A$ ile $B$'yi değiştirmek $e^{2 i \theta}$ verir.
+$\theta = \pi/2$ için $\infty$ içeren çarpanlar düşer ve değer $(0 - i)/(0 + i) = -1 = e^{-i\pi}$ olur. $A$ ile $B$'nin yerlerini değiştirmek $e^{2 i \theta}$ verir.
 :::
 
 Cayley iki durumu tek bir formülle yazdı. Uzaklık, mutlakla alınan bir çapraz oranın logaritmasının bir sabit katıdır; çarpan hiperbolik düzlem için $\tfrac12$, eliptik düzlem için $\tfrac{1}{2i}$'dir. Öklid düzlemi bu şemaya, mutlakın sonsuza gittiği bir limit olarak uyar.

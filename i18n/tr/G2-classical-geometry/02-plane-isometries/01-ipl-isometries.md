@@ -16,7 +16,7 @@ $\mathbf{v}$ vektörü kadar [öteleme]{.idx}, $\tau_{\mathbf{v}}(x) = x + \math
 $$R_\theta = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}.$$
 $P$ noktası etrafında $\theta$ ile dönme $\rho_{P, \theta}(x) = P + R_\theta (x - P)$ dönüşümüdür. Bu bir izometridir, çünkü $R_\theta$ bir ortogonal matristir ve bu yüzden uzunlukları korur. Doğrulara göre yansımalar @sec:ipl-reflections kısmında gelir. İki izometrinin bileşkesi $g f$, yani $x \mapsto g(f(x))$ dönüşümü, bir izometridir. Tanım birebir örtenlik istemez. Her izometrinin birebir örten olduğunu @thm:ipl-three-reflections teoreminde ispatlarız.
 
-İlk araç, üçgen eşitsizliğinin eşitlik halidir. $A$, $B$, $C$ üç noktası için $|AC| \le |AB| + |BC|$ olur. Eşitlik ancak ve ancak $B$ noktası $AC$ doğru parçası üzerindeyse, yani $0 \le t \le 1$ olmak üzere $B = A + t(C - A)$ ise geçerlidir. Bu, $B - A$ ve $C - B$ vektörlerine uygulanan Cauchy-Schwarz eşitsizliğinin eşitlik halinden çıkar.
+İlk araç, üçgen eşitsizliğinin eşitlik hâlidir. $A$, $B$, $C$ üç noktası için $|AC| \le |AB| + |BC|$ olur. Eşitlik ancak ve ancak $B$ noktası $AC$ doğru parçası üzerindeyse, yani $0 \le t \le 1$ olmak üzere $B = A + t(C - A)$ ise geçerlidir. Bu, $B - A$ ve $C - B$ vektörlerine uygulanan Cauchy-Schwarz eşitsizliğinin eşitlik hâlinden çıkar.
 
 ::: lemma lem:ipl-lines-to-lines (İzometriler doğruları korur)
 $f$ düzlemin bir izometrisi olsun.
@@ -49,12 +49,12 @@ Bu doğru, $PQ$'nin [orta dikmesi]{.idx}dir. Şimdi üç noktanın görüntüler
 ::: theorem thm:ipl-three-point (Üç nokta bir izometriyi belirler)
 $A$, $B$, $C$ aynı doğru üzerinde olmayan üç nokta olsun.
 
-1. $A$, $B$ ve $C$'yi sabit bırakan bir izometri özdeşlik dönüşümüdür.
+1. $A$, $B$ ve $C$'yi sabit bırakan bir izometri birim dönüşümdür.
 2. $f(A) = g(A)$, $f(B) = g(B)$ ve $f(C) = g(C)$ olan iki izometri $f$ ve $g$ eşittir.
 :::
 
 ::: proof
-2\. maddeyi ispatlarız; 1. madde $g = \mathrm{id}$ halidir. $X$ bir nokta olsun ve $f(X) \ne g(X)$ olduğunu varsayalım. $f(X)$'in $f(A)$, $f(B)$, $f(C)$'ye uzaklıkları $|XA|$, $|XB|$, $|XC|$'dir. $g(X)$'in $g(A) = f(A)$, $g(B) = f(B)$, $g(C) = f(C)$'ye uzaklıkları da aynıdır. Yani $f(A)$, $f(B)$, $f(C)$ noktalarının her biri $f(X)$'e ve $g(X)$'e aynı uzaklıktadır. @lem:ipl-bisector gereğince hepsi $f(X)$ ve $g(X)$ noktalarının orta dikmesi üzerindedir. $A$, $B$, $C$ aynı doğru üzerinde olmadığından bu, @lem:ipl-lines-to-lines lemmasının 2. maddesiyle çelişir.
+2\. maddeyi ispatlarız; 1. madde $g = \mathrm{id}$ hâlidir. $X$ bir nokta olsun ve $f(X) \ne g(X)$ olduğunu varsayalım. $f(X)$'in $f(A)$, $f(B)$, $f(C)$'ye uzaklıkları $|XA|$, $|XB|$, $|XC|$'dir. $g(X)$'in $g(A) = f(A)$, $g(B) = f(B)$, $g(C) = f(C)$'ye uzaklıkları da aynıdır. Yani $f(A)$, $f(B)$, $f(C)$ noktalarının her biri $f(X)$'e ve $g(X)$'e aynı uzaklıktadır. @lem:ipl-bisector gereğince hepsi $f(X)$ ve $g(X)$ noktalarının orta dikmesi üzerindedir. $A$, $B$, $C$ aynı doğru üzerinde olmadığından bu, @lem:ipl-lines-to-lines lemmasının 2. maddesiyle çelişir.
 :::
 
 @fig:ipl-three-point içindeki resim bu gerekçeyi gösterir. Dördüncü bir $X$ noktasının görüntüsü, merkezleri $f(A)$, $f(B)$, $f(C)$ olan üç çember üzerindedir. İki çember en çok iki noktada kesişir. Bu noktalar, merkezlerin doğrusuna göre birbirinin ayna görüntüsüdür ve üçüncü çember bunlardan birini seçer.
@@ -63,7 +63,7 @@ $A$, $B$, $C$ aynı doğru üzerinde olmayan üç nokta olsun.
 Üç noktanın görüntüleri $A'$, $B'$, $C'$, dördüncü bir $X$ noktasının $X'$ görüntüsünü belirler. Merkezleri $A'$ ve $B'$, yarıçapları $|AX|$ ve $|BX|$ olan çemberler $X'$ noktasında ve onun $A'B'$ doğrusuna göre ayna görüntüsü olan $X''$ noktasında kesişir. Merkezi $C'$, yarıçapı $|CX|$ olan çember bunlardan yalnızca $X'$ noktasından geçer.
 :::
 
-Demek ki bir izometri, aynı doğru üzerinde olmayan üç noktanın görüntüleri bilindiğinde bilinir. İki nokta yetmez. Özdeşlik dönüşümü ve $x$ eksenine göre yansıma $(0, 0)$ ve $(1, 0)$ noktalarını sabit bırakır ama birbirinden farklıdır.
+Demek ki bir izometri, aynı doğru üzerinde olmayan üç noktanın görüntüleri bilindiğinde bilinir. İki nokta yetmez. Birim dönüşüm ve $x$ eksenine göre yansıma $(0, 0)$ ve $(1, 0)$ noktalarını sabit bırakır ama birbirinden farklıdır.
 
 ::: check chk:ipl-isometries
 1. $(x, y) \mapsto (x, 2y)$ dönüşümü bir izometri midir? @lem:ipl-lines-to-lines lemmasının hangi maddesini sağlar?

@@ -15,7 +15,7 @@ $\mathbb{R}^2$ içindeki $y = 2x + 1$ doğrusunun sonsuzdaki noktasını bulun. 
 :::
 
 ::: exercise exr:rpp-f5-count {level=1}
-$\mathbf{P}^2(\mathbb{F}_5)$ düzleminin kaç noktası ve kaç doğrusu vardır? Her doğrunun kaç noktası vardır ve bu noktalardan kaçı $z = 0$ doğrusu üzerindedir?
+$\mathbf{P}^2(\mathbb{F}_5)$ düzleminin kaç noktası ve kaç doğrusu vardır? Her doğrunun kaç noktası vardır ve düzlemin noktalarından kaçı $z = 0$ doğrusu üzerindedir?
 :::
 
 ::: exercise exr:rpp-dual-pappus {level=2}
@@ -43,7 +43,7 @@ $\mathbf{P}^2(\mathbb{F}_7)$ içindeki $57$ doğruyu noktalarıyla birlikte list
 :::
 
 ::: exercise exr:rpp-moulton-fails {level=3}
-@ex:rpp-moulton-plane örneğindeki Moulton düzleminde $O = (-2, 1)$, $A = (-2, 2)$, $B = (0, 5)$, $C = (1, 3)$ ve $A' = (-2, 4)$, $B' = (2, 9)$, $C' = (\frac{5}{2}, 4)$ olsun. Üçgenlerin Moulton düzleminde $O$ noktasından perspektif olduğunu gösterin. $P$, $Q$ ve $R$ noktalarını bulun ve bunların tek bir Moulton doğrusu üzerinde olmadığını gösterin.
+@ex:rpp-moulton-plane örneğindeki Moulton düzleminde $O = (-2, 1)$, $A = (-2, 2)$, $B = (0, 5)$, $C = (1, 3)$ ve $A' = (-2, 4)$, $B' = (2, 9)$, $C' = (\frac{5}{2}, 4)$ olsun. Üçgenlerin Moulton düzleminde $O$ noktasından perspektif olduğunu gösterin. $P$, $Q$ ve $R$ noktalarını bulun ve bunların aynı Moulton doğrusu üzerinde olmadığını gösterin.
 :::
 
 ::: exercise exr:rpp-counting-axioms {level=3}
@@ -55,7 +55,7 @@ Bir tam dörtgenin dört köşesi ve altı kenarı vardır. Üç köşegen nokta
 :::
 
 ::: exercise exr:rpp-desargues-space-converse {level=4 source=field1987}
-Desargues önce uzayda çalıştı. $ABC$ ve $A'B'C'$, $\mathbf{P}^3(F)$ içindeki iki farklı düzlemde bulunan üçgenler olsun ve $A \ne A'$, $B \ne B'$, $C \ne C'$ olsun. $AB$ ile $A'B'$ doğrularının, $AC$ ile $A'C'$ doğrularının ve $BC$ ile $B'C'$ doğrularının kesiştiğini varsayın. $AA'$, $BB'$, $CC'$ doğrularının tek bir noktadan geçtiğini ispatlayın.
+Desargues önce uzayda çalıştı. $ABC$ ve $A'B'C'$, $\mathbf{P}^3(F)$ içindeki iki farklı düzlemde bulunan üçgenler olsun ve $A \ne A'$, $B \ne B'$, $C \ne C'$ olsun. $AB$ ile $A'B'$ doğrularının, $AC$ ile $A'C'$ doğrularının ve $BC$ ile $B'C'$ doğrularının kesiştiğini varsayın. $AA'$, $BB'$, $CC'$ doğrularının ortak bir noktadan geçtiğini ispatlayın.
 :::
 
 ::: exercise exr:rpp-moulton-affine {level=4 source=moulton1902}

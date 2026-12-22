@@ -13,9 +13,9 @@ Bir program, birkaç üreteçten bir duvar kâğıdı grubu kurabilir, desenleri
 ::: algorithm alg:wpg-lattice-reduce (Bir düzlem kafesinin tabanını indirgemek)
 Girdi: bir düzlem kafesinin $\mathbf{u}, \mathbf{v}$ tabanı. Çıktı: aynı kafesin indirgenmiş bir tabanı.
 
-1. $\lVert \mathbf{v} \rVert < \lVert \mathbf{u} \rVert$ ise $\mathbf{u}$ ile $\mathbf{v}$'yi değiştirin.
+1. $\lVert \mathbf{v} \rVert < \lVert \mathbf{u} \rVert$ ise $\mathbf{u}$ ile $\mathbf{v}$'nin yerini değiştirin.
 2. $k$, $\mathbf{u} \cdot \mathbf{v} / \lVert \mathbf{u} \rVert^2$ sayısına en yakın bir tam sayı olsun ve $\mathbf{v}$ yerine $\mathbf{v} - k\mathbf{u}$ yazın.
-3. $\lVert \mathbf{v} \rVert \ge \lVert \mathbf{u} \rVert$ ise $\mathbf{u}, \mathbf{v}$ ikilisini döndürün. Değilse $\mathbf{u}$ ile $\mathbf{v}$'yi değiştirin ve 2. adıma gidin.
+3. $\lVert \mathbf{v} \rVert \ge \lVert \mathbf{u} \rVert$ ise $\mathbf{u}, \mathbf{v}$ ikilisini döndürün. Değilse $\mathbf{u}$ ile $\mathbf{v}$'nin yerini değiştirin ve 2. adıma gidin.
 :::
 
 ```go file=examples/G2/wallpaper/wallpaper.go region=lattice-reduce
@@ -37,7 +37,7 @@ func Reduce(u, v Vec) (Vec, Vec) {
 }
 ```
 
-Adım 3'teki her değiştirme $\lVert \mathbf{u} \rVert$ değerini küçültür. Kafesin ilk $\mathbf{u}$ vektöründen daha kısa yalnızca sonlu sayıda vektörü vardır, bu yüzden algoritma durur. Test dosyası algoritmayı $(101, 37)$, $(30, 11)$ gibi tabanlarda çalıştırır ve sonucun indirgenmiş olduğunu ve aynı kafesi gerdiğini kontrol eder. `LatticeType` fonksiyonu sonra tipi @thm:wpg-five-lattices teoremindeki tablodan okur.
+Adım 3'teki her yer değiştirme $\lVert \mathbf{u} \rVert$ değerini küçültür. Kafesin ilk $\mathbf{u}$ vektöründen daha kısa yalnızca sonlu sayıda vektörü vardır, bu yüzden algoritma durur. Test dosyası algoritmayı $(101, 37)$, $(30, 11)$ gibi tabanlarda çalıştırır ve sonucun indirgenmiş olduğunu ve aynı kafesi gerdiğini kontrol eder. `LatticeType` fonksiyonu sonra tipi @thm:wpg-five-lattices teoremindeki tablodan okur.
 
 İkinci algoritma, @fig:wpg-flowchart içindeki şemadır.
 

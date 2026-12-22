@@ -45,17 +45,17 @@ $\mathbb{RP}^2$ uzayının her kolineasyonu bir projektif dönüşümdür.
 :::
 
 ::: proof
-$f$ bir kolineasyon olsun ve $\ell_\infty$, $z = 0$ doğrusu olsun. $f(\ell_\infty)$ doğrusu, $\ell_\infty$ doğrusunun bir $g$ projektif dönüşümü altındaki görüntüsüdür, çünkü $\mathrm{PGL}_3(\mathbb{R})$ her doğruyu her doğruya götürür (her birinden iki nokta içeren çatılar seçin). Bu yüzden $h = g^{-1} \circ f$, $\ell_\infty$ doğrusunu kendi üzerine götüren bir kolineasyondur.
+$f$ bir kolineasyon olsun ve $\ell_\infty$, $z = 0$ doğrusu olsun. $f(\ell_\infty)$ doğrusu, $\ell_\infty$ doğrusunun bir $g$ projektif dönüşümü altındaki görüntüsüdür, çünkü $\mathrm{PGL}_3(\mathbb{R})$ herhangi bir doğruyu başka herhangi bir doğruya götürür (her birinden iki nokta içeren çatılar seçin). Bu yüzden $h = g^{-1} \circ f$, $\ell_\infty$ doğrusunu kendi üzerine götüren bir kolineasyondur.
 
-O zaman $h$, $\ell_\infty$ doğrusunun tümleyenini, yani $\mathbb{R}^2$ haritasını, kendi üzerine götürür. $\mathbb{R}^2$ içindeki bir doğru, $\ell_\infty$ dışındaki bir projektif doğrudan sonsuzdaki noktasının çıkarılmasıyla elde edilir. Bu yüzden $h$, $\mathbb{R}^2$ doğrularını $\mathbb{R}^2$ doğrularına götürür. Afin geometrinin temel teoremi (@thm:afg-fundamental) gereğince $h$, $\mathbb{R}^2$ üzerinde bir $a$ afin dönüşümüyle çakışır. @prop:pmap-affine-maps gereğince $a$ bir projektif dönüşümdür.
+O zaman $h$, $\ell_\infty$ doğrusunun tümleyenini, yani $\mathbb{R}^2$ haritasını, kendi üzerine götürür. $\mathbb{R}^2$ içindeki bir doğru, $\ell_\infty$ dışındaki bir projektif doğrudan sonsuzdaki noktasının çıkarılmasıyla elde edilir. Bu yüzden $h$, $\mathbb{R}^2$ doğrularını $\mathbb{R}^2$ doğrularının üzerine götürür. Afin geometrinin temel teoremi (@thm:afg-fundamental) gereğince $h$, $\mathbb{R}^2$ üzerinde bir $a$ afin dönüşümüyle çakışır. @prop:pmap-affine-maps gereğince $a$ bir projektif dönüşümdür.
 
-$k = a^{-1} \circ h$ kolineasyonu $\mathbb{R}^2$'nin her noktasını sabit tutar ve $\ell_\infty$ doğrusunu kendi üzerine götürür. $P$, $\ell_\infty$ üzerinde bir nokta, $m$ de $P$'den geçen ve $\ell_\infty$'dan farklı bir doğru olsun. $m$ doğrusunun $\mathbb{R}^2$ içinde $X$ ve $Y$ gibi iki noktası vardır ve $k$ bunları sabit tutar; bu yüzden $k(m) = m$ olur. O zaman $k(P) = k(m \cap \ell_\infty) = m \cap \ell_\infty = P$. Demek ki $k$ özdeşlik dönüşümüdür ve $f = g \circ a$ projektiftir.
+$k = a^{-1} \circ h$ kolineasyonu $\mathbb{R}^2$'nin her noktasını sabit tutar ve $\ell_\infty$ doğrusunu kendi üzerine götürür. $P$, $\ell_\infty$ üzerinde bir nokta, $m$ de $P$'den geçen ve $\ell_\infty$'dan farklı bir doğru olsun. $m$ doğrusunun $\mathbb{R}^2$ içinde $X$ ve $Y$ gibi iki noktası vardır ve $k$ bunları sabit tutar; bu yüzden $k(m) = m$ olur. O zaman $k(P) = k(m \cap \ell_\infty) = m \cap \ell_\infty = P$. Demek ki $k$ birim dönüşümdür ve $f = g \circ a$ projektiftir.
 :::
 
 Teorem $\mathbb{C}$ üzerinde geçersizdir; @sec:pmap-transformations kısmındaki eşlenik alma dönüşümü bunu gösterir. Genel ifade için cismin otomorfizmaları gerekir: $\sigma(a + b) = \sigma(a) + \sigma(b)$ ve $\sigma(ab) = \sigma(a)\sigma(b)$ koşullarını sağlayan $\sigma \colon F \to F$ birebir örten dönüşümleri.
 
 ::: remark rem:pmap-semilinear (Başka cisimler üzerinde kolineasyonlar)
-$F$ bir cisim olsun. $\mathbf{P}^2(F)$'nin her kolineasyonu $[v] \mapsto [A\sigma(v)]$ biçimindedir; burada $A$ tersinir bir matris, $\sigma$ ise $F$'nin her koordinata uygulanan bir otomorfizmasıdır [@artin1957]. $\mathbb{R}$ cisminin özdeşlikten başka otomorfizması yoktur, $\mathbb{F}_p$ cisminin de yoktur. Bu yüzden bu cisimler üzerinde her kolineasyon projektiftir. $\mathbb{C}$ cisminde eşlenik alma vardır, $k \ge 2$ için $\mathbb{F}_{p^k}$ cisminde ise $x \mapsto x^p$ dönüşümü vardır.
+$F$ bir cisim olsun. $\mathbf{P}^2(F)$'nin her kolineasyonu $[v] \mapsto [A\sigma(v)]$ biçimindedir; burada $A$ tersinir bir matris, $\sigma$ ise $F$'nin her koordinata uygulanan bir otomorfizmasıdır [@artin1957]. $\mathbb{R}$ cisminin birim dönüşümden başka otomorfizması yoktur, $\mathbb{F}_p$ cisminin de yoktur. Bu yüzden bu cisimler üzerinde her kolineasyon projektiftir. $\mathbb{C}$ cisminde eşlenik alma vardır, $k \ge 2$ için $\mathbb{F}_{p^k}$ cisminde ise $x \mapsto x^p$ dönüşümü vardır.
 :::
 
 ::: check chk:pmap-frames

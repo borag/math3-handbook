@@ -11,7 +11,7 @@ $\ell$ bir doğru, $P$ bu doğrunun bir noktası ve $\mathbf{n}$ da $\ell$'ye di
 ::: definition def:ipl-reflection (Yansıma)
 $\ell$ doğrusuna göre **düzlemin yansıması** (reflection of the plane) şu dönüşümdür:
 $$\sigma_\ell(x) = x - 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n}.$$
-$\ell$ doğrusuna bu yansımanın [ayna]{.idx} denir.
+$\ell$ doğrusuna bu yansımanın [aynası]{.idx} denir.
 :::
 
 $\sigma_\ell(x)$ noktası, $x$'ten $\ell$'ye inen dikmenin üzerinde, $\ell$'nin öbür tarafında ve aynı uzaklıktadır. $x$ ekseni için, $P = O$ ve $\mathbf{n} = (0, 1)$ alınırsa yansıma $(x, y) \mapsto (x, -y)$ olur.
@@ -20,7 +20,7 @@ $\sigma_\ell(x)$ noktası, $x$'ten $\ell$'ye inen dikmenin üzerinde, $\ell$'nin
 $\ell$ bir doğru olsun.
 
 1. $\sigma_\ell$ bir izometridir ve sabit noktaları $\ell$ doğrusunun noktalarıdır.
-2. $\sigma_\ell \sigma_\ell$ özdeşlik dönüşümüdür, yani $\sigma_\ell$ birebir örtendir ve kendisinin tersidir.
+2. $\sigma_\ell \sigma_\ell$ birim dönüşümdür, yani $\sigma_\ell$ birebir örtendir ve kendisinin tersidir.
 3. $P \ne Q$ ve $m$, $PQ$ doğru parçasının orta dikmesi ise $\sigma_m$, $P$ ile $Q$'nun yerini değiştirir.
 :::
 
@@ -41,7 +41,7 @@ Düzlemin her izometrisi en çok üç yansımanın çarpımıdır. Özellikle he
 :::
 
 ::: proof
-$f$ bir izometri olsun ve aynı doğru üzerinde olmayan üç nokta $A$, $B$, $C$ sabitleyelim. Her biri özdeşlik de olabilecek $r_1$, $r_2$, $r_3$ yansımalarını, $g = r_3 r_2 r_1 f$ dönüşümü $A$, $B$ ve $C$'yi sabit bırakacak biçimde kuralım.
+$f$ bir izometri olsun ve aynı doğru üzerinde olmayan üç nokta $A$, $B$, $C$ sabitleyelim. Her biri birim dönüşüm de olabilecek $r_1$, $r_2$, $r_3$ yansımalarını, $g = r_3 r_2 r_1 f$ dönüşümü $A$, $B$ ve $C$'yi sabit bırakacak biçimde kuralım.
 
 Adım 1. $f(A) = A$ ise $r_1 = \mathrm{id}$ olsun. Değilse $r_1$, $f(A)$ ile $A$'nın orta dikmesine göre yansıma olsun. İki durumda da @prop:ipl-reflection-facts önermesinin 3. maddesi gereğince $g_1 = r_1 f$, $A$'yı sabit bırakır.
 
@@ -49,7 +49,7 @@ Adım 2. $g_1(B) = B$ ise $r_2 = \mathrm{id}$ olsun. Değilse $r_2$, $g_1(B)$ il
 
 Adım 3. $g_2(C) = C$ ise $r_3 = \mathrm{id}$ olsun. Değilse $r_3$, $g_2(C)$ ile $C$'nin orta dikmesi $n$'ye göre yansıma olsun. $g_2$, $A$ ve $B$'yi sabit bıraktığı için ikisi de $n$ üzerindedir, dolayısıyla $r_3$ onları sabit bırakır. O zaman $g = r_3 g_2$, $A$, $B$ ve $C$'yi sabit bırakır.
 
-@thm:ipl-three-point gereğince $g$ özdeşlik dönüşümüdür. $r_3 r_2 r_1 f = \mathrm{id}$ eşitliğini soldan önce $r_3$ ile, sonra $r_2$ ile, sonra $r_1$ ile çarpın ve $r_i r_i = \mathrm{id}$ eşitliğini kullanın. Bu, $f = r_1 r_2 r_3$ verir. Birebir örten dönüşümlerin çarpımı birebir örtendir ve $f^{-1} = r_3 r_2 r_1$ bir izometridir.
+@thm:ipl-three-point gereğince $g$ birim dönüşümdür. $r_3 r_2 r_1 f = \mathrm{id}$ eşitliğini soldan önce $r_3$ ile, sonra $r_2$ ile, sonra $r_1$ ile çarpın ve $r_i r_i = \mathrm{id}$ eşitliğini kullanın. Bu, $f = r_1 r_2 r_3$ verir. Birebir örten dönüşümlerin çarpımı birebir örtendir ve $f^{-1} = r_3 r_2 r_1$ bir izometridir.
 :::
 
 @fig:ipl-three-reflections içindeki resim, ispatı bir $ABC$ üçgeni ve ters yönlü eş bir $A'B'C'$ üçgeni için izler. Aynı üç adım $ABC$'den $A'B'C'$'ye doğru uygulandığında, $A \mapsto A'$, $B \mapsto B'$ ve $C \mapsto C'$ olan bir izometri bulunur.

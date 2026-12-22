@@ -1,5 +1,5 @@
 ---
-title: Projektif düzlemde koniklar
+title: Projektif düzlemde konikler
 source: content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md
 source_hash: "af96ed93"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -16,7 +16,7 @@ $x^{\mathsf T} S x = 0$ koşulu, $x$'in sınıfı içinden seçimine bağlı de�
 
 Bir $[A]$ projektif dönüşümü $C_S$'yi bir koniğe götürür. Gerçekten de $y = Ax$ için $S' = A^{-\mathsf T} S A^{-1}$ olmak üzere $x^{\mathsf T} S x = y^{\mathsf T} S' y$ olur, dolayısıyla $[A](C_S) = C_{S'}$ bulunur. $S'$ matrisi yine simetrik ve tersinirdir.
 
-::: theorem thm:pmap-conic-normal-form (Projektif dönüşümler altında tek bir konik)
+::: theorem thm:pmap-conic-normal-form (Projektif dönüşümler farkıyla tek bir konik)
 $F$ üzerindeki her projektif konik, $xz = y^2$ koniğinin bir projektif dönüşüm altındaki görüntüsüdür.
 :::
 

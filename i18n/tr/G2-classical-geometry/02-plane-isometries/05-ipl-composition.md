@@ -66,10 +66,10 @@ $G$'nin dönmeleri, $m$ elemanlı bir $H$ alt grubu oluşturur. $m = 1$ ise $\th
 $G = H$ ise bu, 1. durumdur. Aksi durumda $G$'nin bir $s$ yansıması vardır. $G$ içindeki yön değiştiren her $g$ için $s^{-1} g$ çarpımı $H$ içindedir. Dolayısıyla $G = H \cup sH$ ve $n = 2m$ olur. $sH$'nin elemanları $O$'yu sabit bırakan yön değiştiren matrislerdir: $O$'dan geçen $m$ doğruya göre yansımalar. $R_\theta$ dönmesi ve $s$ yansıması, @prop:ipl-conjugation gereğince $s R_\theta s = R_\theta^{-1}$ eşitliğini sağlar, dolayısıyla $G$, @def:grp-dihedral tanımındaki $D_m$ dihedral grubudur.
 :::
 
-Teorem, Leonardo da Vinci'nin (1452-1519) adını taşır. Hermann Weyl, 1952 tarihli simetri derslerinde Leonardo'nun merkezi bir yapının sahip olabileceği simetrileri sıraladığını ve devirli ile dihedral grupları bulduğunu anlatır [@weyl1952]. @fig:ipl-leonardo içindeki resim her türden birer örüntü gösterir.
+Teorem, Leonardo da Vinci'nin (1452-1519) adını taşır. Hermann Weyl, 1952 tarihli simetri derslerinde Leonardo'nun merkezî bir yapının sahip olabileceği simetrileri sıraladığını ve devirli ile dihedral grupları bulduğunu anlatır [@weyl1952]. @fig:ipl-leonardo içindeki resim her türden birer desen gösterir.
 
 ::: figure fig:ipl-leonardo {fig=g2-ipl-leonardo width=0.7}
-(a) Grubu mertebesi $5$ olan devirli grup olan bir örüntü: $72^\circ$'nin katları kadar dönmeler vardır, ayna yoktur. (b) Grubu mertebesi $10$ olan dihedral grup olan bir örüntü: merkezden geçen beş ayna vardır.
+(a) Grubu mertebesi $5$ olan devirli grup olan bir desen: $72^\circ$'nin katları kadar dönmeler vardır, ayna yoktur. (b) Grubu mertebesi $10$ olan dihedral grup olan bir desen: merkezden geçen beş ayna vardır.
 :::
 
 ::: check chk:ipl-composition

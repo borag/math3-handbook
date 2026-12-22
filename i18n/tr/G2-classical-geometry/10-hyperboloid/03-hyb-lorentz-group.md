@@ -62,7 +62,7 @@ $\langle x - y, x - y \rangle = -2 - 2 \langle x, y \rangle = 2(\cosh d(x, y) - 
 Demek ki $L_n$, $x$'ten $y$'ye giden doğru parçasının orta dikmesidir (@fig:hyb-reflection).
 
 ::: figure fig:hyb-reflection {fig=g2-hyb-reflection width=0.62}
-$x_2 = 0$ düzleminde $x = p(1.2)$ ve $y = p(-0.4)$ noktaları. Bunları değiştiren yansımanın aynası $\langle v, x - y \rangle = 0$ düzlemidir. Bu düzlem çizimi, $0$ noktasından ve $m = p(0.4)$ orta noktasından geçen doğruda keser. Bu doğru, $x - y$ doğrusunun $x_3 = x_1$ ışık doğrusuna göre yansımasıdır.
+$x_2 = 0$ düzleminde $x = p(1.2)$ ve $y = p(-0.4)$ noktaları. Bunların yerlerini değiştiren yansımanın aynası $\langle v, x - y \rangle = 0$ düzlemidir. Bu düzlem çizimi, $0$ noktasından ve $m = p(0.4)$ orta noktasından geçen doğruda keser. Bu doğru, $x - y$ vektörünün doğrultusundaki doğrunun $x_3 = x_1$ ışık doğrusuna göre yansımasıdır.
 :::
 
 ::: theorem thm:hyb-isometries (Hiperbolik düzlemin izometrileri)

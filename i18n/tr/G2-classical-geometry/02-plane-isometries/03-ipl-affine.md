@@ -20,7 +20,7 @@ $$\lVert g(x) - g(y) \rVert^2 = \lVert g(x) \rVert^2 - 2\, g(x) \cdot g(y) + \lV
 ve $g$ olmadan yazılmış aynı eşitlikten $g(x) \cdot g(y) = x \cdot y$ buluruz. $\mathbf{e}_1 = (1, 0)$ ve $\mathbf{e}_2 = (0, 1)$ olsun. $g(\mathbf{e}_1)$ ve $g(\mathbf{e}_2)$ vektörleri ortonormaldir, bu yüzden bu vektörleri sütun olarak alan $A$ matrisi ortogonaldir. $g(x)$'in bu tabandaki koordinatları $g(x) \cdot g(\mathbf{e}_i) = x \cdot \mathbf{e}_i = x_i$'dir. Böylece $g(x) = x_1 g(\mathbf{e}_1) + x_2 g(\mathbf{e}_2) = Ax$ ve $f(x) = Ax + b$ olur. $b$ ve sütunlar için verilen formüller ikilinin tek olduğunu gösterir.
 :::
 
-İspatta işi iç çarpım gördü. Stanisław Mazur ve Stanisław Ulam 1932'de, bir gerçek normlu uzaydan bir başkasının üzerine her izometrinin afin olduğunu, hiç iç çarpım kullanmadan ispatladı [@mazurulam1932].
+İspatta işi iç çarpım gördü. Stanisław Mazur ve Stanisław Ulam 1932'de, bir gerçek normlu uzaydan bir başkasının üzerine giden her izometrinin afin olduğunu, hiç iç çarpım kullanmadan ispatladı [@mazurulam1932].
 
 ::: definition def:ipl-orthogonal-group (Ortogonal gruplar)
 Matris çarpımıyla birlikte ortogonal $2 \times 2$ matrislerin kümesine **ortogonal grup** (orthogonal group) denir ve $O(2)$ ile gösterilir. Bu grubun determinantı $1$ olan matrislerden oluşan alt grubuna **özel ortogonal grup** (special orthogonal group) denir ve $SO(2)$ ile gösterilir.

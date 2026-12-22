@@ -18,7 +18,7 @@ Felix Klein 1872'de bir geometriyi grubuyla tanımlamayı önerdi. Bir özellik,
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir geometriyi bir grupla birlikte bir küme olarak tanımlamak ve bir grubun değişmezlerini bulmak;
+- bir geometriyi bir grupla birlikte bir küme olarak betimlemek ve bir grubun değişmezlerini bulmak;
 - Öklid, benzerlik, afin ve projektif grupları tek bir zincire yerleştirmek ve bir ispatı zincirde aşağı taşımak;
 - $\mathrm{E}^2$, $S^2$ ve $\mathbf{H}^2$ için bir homojen uzay $X$'i $G / G_x$ ile özdeşleştirmek;
 - Klein modelinde uzaklıkları bir çapraz oranın logaritmasının yarısı olarak hesaplamak ve eliptik düzlemin ile Öklid düzleminin aynı şemaya nasıl uyduğunu açıklamak;

@@ -13,11 +13,11 @@ $\Pi$ projektif düzleminin duali, noktaları $\Pi$'nin doğruları ve doğrular
 :::
 
 ::: theorem thm:rpp-duality (Dualite ilkesi)
-Bir projektif düzlemin duali bir projektif düzlemdir. Dolayısıyla noktalar, doğrular ve geliş hakkındaki bir önerme P1, P2 ve P3'ten çıkıyorsa, onun dual önermesi de bunlardan çıkar. Dual önerme, nokta ve doğru sözcüklerini, “üzerinde yer alır” ve “içinden geçer” ifadelerini, “doğrusal” ve “noktadaş” sözcüklerini birbiriyle değiştirir.
+Bir projektif düzlemin duali bir projektif düzlemdir. Dolayısıyla noktalar, doğrular ve geliş hakkındaki bir önerme P1, P2 ve P3'ten çıkıyorsa, onun dual önermesi de bunlardan çıkar. Dual önermede nokta ile doğru sözcükleri, “üzerinde yer alır” ile “içinden geçer” ifadeleri, “doğrusal” ile “noktadaş” sözcükleri yer değiştirir.
 :::
 
 ::: proof
-$\Pi^*$ içinde P1 aksiyomu, $\Pi$'nin birbirinden farklı iki doğrusunun tek bir noktada kesiştiğini söyler. Bu, $\Pi$ için P2'dir. Aynı biçimde $\Pi^*$ için P2, $\Pi$ için P1'dir. P3 için, hiçbir üçü bir noktadan geçmeyen $\Pi$'nin dört doğrusuna ihtiyacımız var. $A$, $B$, $C$, $D$, $\Pi$ için P3'ün dört noktası olsun ve $AB$, $BC$, $CD$, $DA$ doğrularını alalım. Bunların herhangi üçü, dört noktadan birinde kesişen iki doğru içerir ve üçüncü doğru bu noktadan geçmez. Örneğin $AB$ ve $BC$ doğruları $B$'de kesişir ve $B$, $CD$ ya da $DA$ üzerinde değildir, çünkü dört noktanın hiçbir üçü doğrusal değildir.
+$\Pi^*$ içinde P1 aksiyomu, $\Pi$'nin birbirinden farklı iki doğrusunun tek bir noktada kesiştiğini söyler. Bu, $\Pi$ için P2'dir. Aynı biçimde $\Pi^*$ için P2, $\Pi$ için P1'dir. P3 için, $\Pi$'nin, hiçbir üçü bir noktadan geçmeyen dört doğrusuna ihtiyacımız var. $A$, $B$, $C$, $D$, $\Pi$ için P3'ün dört noktası olsun ve $AB$, $BC$, $CD$, $DA$ doğrularını alalım. Bunların herhangi üçü, dört noktadan birinde kesişen iki doğru içerir ve üçüncü doğru bu noktadan geçmez. Örneğin $AB$ ve $BC$ doğruları $B$'de kesişir ve $B$, $CD$ ya da $DA$ üzerinde değildir, çünkü dört noktanın hiçbir üçü doğrusal değildir.
 
 Şimdi $S$, aksiyomlardan ispatlanmış bir önerme olsun. Onun ispatı her projektif düzlemde, özellikle $\Pi^*$ içinde geçerlidir. $\Pi$'nin sözcükleriyle $\Pi^*$ içinde okunduğunda, $\Pi^*$ için $S$ önermesi, $\Pi$ için dual önermedir.
 :::
@@ -33,7 +33,7 @@ Buna **projektif dualite** (projective duality) denir. Bir teoremin ispatı, dua
 
 ## $\mathbf{P}^2(F)$'nin duali
 
-Bir cisim üzerindeki düzlemde dual yine aynı düzlemdir. $[x : y : z]$ noktası, $ax + by + cz = 0$ ise $[a : b : c]$ doğrusu üzerinde yer alır. İki üçlünün rolleri değişince bu koşul değişmez. Bu yüzden $[a : b : c]$ noktasını $[a : b : c]$ doğrusuna, $[a : b : c]$ doğrusunu da $[a : b : c]$ noktasına gönderen dönüşüm, $\mathbf{P}^2(F)^*$'dan $\mathbf{P}^2(F)$'ye bir izomorfizmadır. Doğrusal cebir diliyle bir doğru, $F^3$'ün boyutu $2$ olan bir $W$ alt uzayıdır. Bu alt uzay, $F^3$'ün [[dual-space]]ındaki sıfırdan farklı bir elemanın çekirdeğidir ve bu eleman bir skaler farkıyla tektir. Böylece $\mathbf{P}^2(F)$'nin doğruları, dual uzayın projektif uzayının noktalarıdır.
+Bir cisim üzerindeki düzlemde dual yine aynı düzlemdir. $[x : y : z]$ noktası, $ax + by + cz = 0$ ise $[a : b : c]$ doğrusu üzerinde yer alır. İki üçlünün rolleri yer değiştirince bu koşul değişmez. Bu yüzden $[a : b : c]$ noktasını $[a : b : c]$ doğrusuna, $[a : b : c]$ doğrusunu da $[a : b : c]$ noktasına gönderen dönüşüm, $\mathbf{P}^2(F)^*$'dan $\mathbf{P}^2(F)$'ye bir izomorfizmadır. Doğrusal cebir diliyle bir doğru, $F^3$'ün boyutu $2$ olan bir $W$ alt uzayıdır. Bu alt uzay, $F^3$'ün [[dual-space]]ındaki sıfırdan farklı bir elemanın çekirdeğidir ve bu eleman bir skaler farkıyla tektir. Böylece $\mathbf{P}^2(F)$'nin doğruları, dual uzayın projektif uzayının noktalarıdır.
 
 Böylece $\mathbf{P}^2(F)$ içinde noktalar ve doğrular hakkındaki her doğru önermenin duali, önerme aksiyomlardan fazlasını kullansa bile doğrudur. @cor:rpp-dual-desargues ilk uygulamadır.
 

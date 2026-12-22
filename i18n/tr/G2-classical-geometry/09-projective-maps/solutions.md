@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:pmap-frames
 1. Hayır. İlk üç nokta $z = 0$ doğrusu üzerindedir.
 2. $\operatorname{diag}(1, 2, 3)$. Bu matris $e_1$, $e_2$, $e_3$'ü kendilerine, $(1, 1, 1)$'i ise $(1, 2, 3)$'e götürür.
-3. Bir kolineasyon tanım gereği her doğruyu bir doğruya götürür, bu yüzden $f(\ell_\infty)$ bir doğrudur.
+3. Bir kolineasyon tanım gereği her doğruyu bir doğrunun üzerine götürür, bu yüzden $f(\ell_\infty)$ bir doğrudur.
 :::
 
 ::: answer chk:pmap-cross-ratio
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:pmap-perspectivities
 1. Evet, $\ell \ne m$ olduğunda. Bu @exr:pmap-perspectivity-fixed alıştırmasıdır.
 2. $x \mapsto 1/(1 - x)$.
-3. Tek bir tane. @thm:pmap-three-points gereğince $A \mapsto A$, $B \mapsto B$, $C \mapsto D$ olan bir projektif dönüşüm vardır. Bu dönüşüm $D$'yi, $(A, B; D, D') = (A, B; C, D) = -1$ olan $D'$ noktasına götürür. $(A, B; D, C) = 1/(-1) = -1$ de olduğundan $D' = C$ olur.
+3. Tek bir tane. @thm:pmap-three-points gereğince $A \mapsto A$, $B \mapsto B$, $C \mapsto D$ olan tek bir projektif dönüşüm vardır. Bu dönüşüm $D$'yi, $(A, B; D, D') = (A, B; C, D) = -1$ olan $D'$ noktasına götürür. $(A, B; D, C) = 1/(-1) = -1$ de olduğundan $D' = C$ olur.
 :::
 
 ::: answer chk:pmap-conics
@@ -85,7 +85,7 @@ $a_3 \ne 0$ olmak üzere $A = [0 : a_2 : a_3]$ için $A_\varepsilon = [\varepsil
 :::
 
 ::: solution exr:pmap-conjugation
-$\sigma$ dönüşümü standart çatının dört noktasını sabit bırakır, çünkü bu noktaların koordinatları gerçektir. $\sigma$ projektif olsaydı, @thm:pmap-frame gereğince özdeşlik dönüşümü olurdu. Ama $\sigma([i : 0 : 1]) = [-i : 0 : 1]$ ve bu farklı bir noktadır.
+$\sigma$ dönüşümü standart çatının dört noktasını sabit bırakır, çünkü bu noktaların koordinatları gerçektir. $\sigma$ projektif olsaydı, @thm:pmap-frame gereğince birim dönüşüm olurdu. Ama $\sigma([i : 0 : 1]) = [-i : 0 : 1]$ ve bu farklı bir noktadır.
 :::
 
 ::: solution exr:pmap-pgl-count
@@ -97,7 +97,7 @@ $\ell$ üzerinde $X_0$'dan ve birbirinden farklı $A$, $B$ noktaları seçin ve 
 :::
 
 ::: solution exr:pmap-five-points
-Noktalara $P$, $Q$, $A$, $B$, $C$ deyin. $PA$, $PB$, $PC$ doğruları farklıdır ve $PQ$'dan farklıdır; aynısı $Q$ için de geçerlidir. Bir demet dual düzlemin bir doğrusudur, bu yüzden @thm:pmap-three-points gereğince demetler arasında $PA \mapsto QA$, $PB \mapsto QB$ ve $PC \mapsto QC$ olan tek bir $\varphi$ projektif dönüşümü vardır. $\varphi(PQ) = PQ$ olsaydı, @exr:pmap-perspectivity-fixed alıştırmasının duali, $\ell \cap \varphi(\ell)$ noktalarının bir doğru üzerinde olduğunu söylerdi. O zaman $A$, $B$, $C$ doğrusal olurdu ve bu yanlıştır. Böylece @thm:pmap-steiner beş noktadan geçen bir konik verir. $C'$ bu noktalardan geçen herhangi bir konik olsun. @thm:pmap-steiner teoremindeki ters yön gereğince $C'$ bir $\varphi'$ dönüşümünden gelir. $X = A$ için $\varphi'(PA)$ doğrusu $A$ ve $Q$'dan geçer, yani $QA$'dır. Aynısı $B$ ve $C$ için de geçerlidir. Böylece $\varphi' = \varphi$ ve $C' = C$ olur.
+Noktalara $P$, $Q$, $A$, $B$, $C$ deyin. $PA$, $PB$, $PC$ doğruları farklıdır ve $PQ$'dan farklıdır; aynısı $Q$ için de geçerlidir. Bir demet dual düzlemin bir doğrusudur, bu yüzden @thm:pmap-three-points gereğince demetler arasında $PA \mapsto QA$, $PB \mapsto QB$ ve $PC \mapsto QC$ olan tek bir $\varphi$ projektif dönüşümü vardır. $\varphi(PQ) = PQ$ olsaydı, @exr:pmap-perspectivity-fixed alıştırmasının duali, $\ell \cap \varphi(\ell)$ noktalarının bir doğru üzerinde olduğunu söylerdi. O zaman $A$, $B$, $C$ doğrusal olurdu ve bu yanlıştır. Böylece @thm:pmap-steiner beş noktadan geçen bir konik verir. $C'$ bu noktalardan geçen herhangi bir konik olsun. @thm:pmap-steiner teoremindeki karşıt gereğince $C'$ bir $\varphi'$ dönüşümünden gelir. $X = A$ için $\varphi'(PA)$ doğrusu $A$ ve $Q$'dan geçer, yani $QA$'dır. Aynısı $B$ ve $C$ için de geçerlidir. Böylece $\varphi' = \varphi$ ve $C' = C$ olur.
 :::
 
 ::: solution exr:pmap-polar-ruler
@@ -117,7 +117,7 @@ $720$ sıra, $12$'şerli sınıflara ayrılır: $6$ dönme ve bunların ters çe
 :::
 
 ::: solution exr:pmap-von-staudt
-$f(\infty) = \infty$ ve $m$ orta noktası için $(x, y; m, \infty) = -1$ olduğundan, $f(m)$ noktası $f(x)$ ile $f(y)$'nin orta noktasıdır. $y = 0$ ile bu $f(x/2) = f(x)/2$ verir, sonra $f(x + y) = 2f((x + y)/2) = f(x) + f(y)$ olur. Yani $f(-x) = -f(x)$. $x > 0$, $x \ne 1$ için $(x, -x; 1, x^2)$ dörtlüsü harmoniktir ve $(f(x), -f(x); 1, f(x^2))$ dörtlüsü de öyledir. $(f(x), -f(x); 1, f(x)^2) = -1$ olduğundan $f(x^2) = f(x)^2$ olur. Böylece $f$ kareleri karelere götürür ve $y > x$ için $f(y) - f(x) = f(y - x) \ge 0$ olur. Sırayı koruyan ve $1$'i sabit bırakan toplamsal bir dönüşüm her rasyonel sayıyı, dolayısıyla her gerçek sayıyı sabit bırakır.
+$f(\infty) = \infty$ ve $m$ orta noktası için $(x, y; m, \infty) = -1$ olduğundan, $f(m)$ noktası $f(x)$ ile $f(y)$'nin orta noktasıdır. $y = 0$ ile bu $f(x/2) = f(x)/2$ verir, sonra $f(x + y) = 2f((x + y)/2) = f(x) + f(y)$ olur. Yani $f(-x) = -f(x)$. $x > 0$, $x \ne 1$ için $(x, -x; 1, x^2)$ dörtlüsü harmoniktir ve $(f(x), -f(x); 1, f(x^2))$ dörtlüsü de öyledir. $(f(x), -f(x); 1, f(x)^2) = -1$ de olduğundan $f(x^2) = f(x)^2$ olur. Böylece $f$ kareleri karelere götürür ve $y > x$ için $f(y) - f(x) = f(y - x) \ge 0$ olur. Sırayı koruyan ve $1$'i sabit bırakan toplamsal bir dönüşüm her rasyonel sayıyı, dolayısıyla her gerçek sayıyı sabit bırakır.
 :::
 
 ::: solution exr:pmap-poncelet-reciprocal

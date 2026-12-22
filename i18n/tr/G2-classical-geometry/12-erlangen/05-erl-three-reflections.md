@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu cilt üç yansıma teoremini üç kez ispatladı: düzlem için (@thm:ipl-three-reflections), küre için (@thm:sph-three-reflections) ve hiperbolik düzlem için (@thm:hyb-three-reflections). Üç ispatın biçimi aynıdır. Bir yansıma, bir taban noktasının görüntüsünü yeniden o noktaya götürür; geriye kalan, $\mathrm{O}(2)$ sabitleyeninin bir elemanıdır ve en çok iki yansıma daha gerektirir. @sec:erl-homogeneous kısmı bunun nedenini açıklar: üç düzlem, aynı $\mathrm{O}(2)$'ye sahip üç $G$ grubu için $G / \mathrm{O}(2)$'dir. Bu kısımda tek bir ispat üçünü birden kapsar.
 
-$V$, $n$ boyutlu bir gerçek vektör uzayı ve $B$, $V$ üzerinde dejenere olmayan simetrik bir çift doğrusal form olsun (@def:form-nondegenerate). $\mathrm{O}(B)$ grubu, her $x$ ve $y$ için $B(A x, A y) = B(x, y)$ olan $V$'nin $A$ doğrusal dönüşümlerinin kümesidir. $B(v, v) \ne 0$ ise $v$ vektörüne **anizotrop** (anisotropic) denir.
+$V$, $n$ boyutlu bir gerçek vektör uzayı ve $B$, $V$ üzerinde dejenere olmayan simetrik bir çift doğrusal form olsun (@def:form-nondegenerate). $\mathrm{O}(B)$ grubu, $V$'nin, her $x$ ve $y$ için $B(A x, A y) = B(x, y)$ olan $A$ doğrusal dönüşümlerinin kümesidir. $B(v, v) \ne 0$ ise $v$ vektörüne **anizotrop** (anisotropic) denir.
 
 ::: definition def:erl-form-reflection (Formun yansıması)
 $v$ anizotrop olsun. $B$'nin $v$'ye göre yansıması şu doğrusal dönüşümdür:
@@ -16,7 +16,7 @@ $$r_v(x) = x - 2 \frac{B(x, v)}{B(v, v)} v.$$
 Bu türden bir dönüşüme **formun yansıması** (reflection of a form) denir.
 :::
 
-$r_v$ dönüşümü $v$'yi $-v$'ye götürür ve $v^{\perp} = \{x : B(x, v) = 0\}$'nin her vektörünü sabit tutar. $B(v, v) \ne 0$ olduğundan her $x$, $\lambda = B(x, v) / B(v, v)$ ve $x'$, $v^{\perp}$ içinde olmak üzere $\lambda v + x'$ biçiminde yazılır. Böylece $r_v r_v$ özdeşlik dönüşümüdür ve $\det r_v = -1$'dir. $B(r_v x, r_v y)$ ifadesini açın: ortadaki iki terim $-4 B(x, v) B(y, v) / B(v, v)$, son terim de $+4 B(x, v) B(y, v) / B(v, v)$ verir. Böylece $r_v$, $\mathrm{O}(B)$ içindedir. Standart iç çarpım için $r_v$, Householder yansımasıdır (@def:householder-reflection); $S^2$ üzerinde ise kutbu $v / |v|$ olan büyük çembere göre yansımadır (@def:sph-reflection). Lorentz formu ve uzay benzeri bir $v$ için @def:hyb-reflection tanımındaki hiperbolik yansımadır.
+$r_v$ dönüşümü $v$'yi $-v$'ye götürür ve $v^{\perp} = \{x : B(x, v) = 0\}$'nin her vektörünü sabit tutar. $B(v, v) \ne 0$ olduğundan her $x$, $\lambda = B(x, v) / B(v, v)$ ve $x'$, $v^{\perp}$ içinde olmak üzere $\lambda v + x'$ biçiminde yazılır. Böylece $r_v r_v$ birim dönüşümdür ve $\det r_v = -1$'dir. $B(r_v x, r_v y)$ ifadesini açın: ortadaki iki terim $-4 B(x, v) B(y, v) / B(v, v)$, son terim de $+4 B(x, v) B(y, v) / B(v, v)$ verir. Böylece $r_v$, $\mathrm{O}(B)$ içindedir. Standart iç çarpım için $r_v$, Householder yansımasıdır (@def:householder-reflection); $S^2$ üzerinde ise kutbu $v / |v|$ olan büyük çembere göre yansımadır (@def:sph-reflection). Lorentz formu ve uzay benzeri bir $v$ için @def:hyb-reflection tanımındaki hiperbolik yansımadır.
 
 ::: algorithm alg:erl-form-reflection (Formun yansımasının matrisi)
 1. bir tabanda $B$'nin $G$ simetrik matrisi ve bir vektörün $v$ koordinatları verilince $w = G v$ ve $q = v^{\mathsf T} w$ değerlerini hesaplayın
@@ -31,7 +31,7 @@ $x$ ve $y$, $B(x, x) = B(y, y)$ ve $B(x - y, x - y) \ne 0$ olan vektörler olsun
 :::
 
 ::: proof
-$v = x - y$ olsun. O zaman $B(v, v) = B(x, x) - 2 B(x, y) + B(y, y) = 2 B(x, x) - 2 B(x, y) = 2 B(x, v)$ olur. Böylece $r_v(x) = x - v = y$ olur. $r_v r_v$ özdeşlik dönüşümü olduğundan $r_v(y) = x$'tir.
+$v = x - y$ olsun. O zaman $B(v, v) = B(x, x) - 2 B(x, y) + B(y, y) = 2 B(x, x) - 2 B(x, y) = 2 B(x, v)$ olur. Böylece $r_v(x) = x - v = y$ olur. $r_v r_v$ birim dönüşüm olduğundan $r_v(y) = x$'tir.
 :::
 
 ## Tek tip ispat
@@ -77,5 +77,5 @@ O zaman $A_1 = r_{m_1} f$, $e_3$ etrafında $\pi - 1$ açısıyla dönmedir, bu 
 ::: check chk:erl-three-reflections
 1. $\mathbb{R}^3$ üzerindeki standart iç çarpım ve $v = (1, 1, 0)$ için $r_v$'nin matrisini yazın.
 2. Lorentz formu için $v = (1, 0, 1)$ olan bir $r_v$ yansıması var mı?
-3. @ex:erl-milestone örneğinde $m_1 = (1, 0, -\tfrac12)$'nin $\mathrm{E}^2$ içinde $u_1 = \tfrac12$ doğrusu olduğunu ve $m_1$'in $\mathbf{H}^2$ içindeki doğrusunun Klein modelinin $u_1 = \tanh \tfrac12$ kirişi olduğunu test edin.
+3. @ex:erl-milestone örneğinde $m_1 = (1, 0, -\tfrac12)$'nin $\mathrm{E}^2$ içinde $u_1 = \tfrac12$ doğrusu olduğunu ve $m_1$'in $\mathbf{H}^2$ içindeki doğrusunun Klein modelinin $u_1 = \tanh \tfrac12$ kirişi olduğunu kontrol edin.
 :::

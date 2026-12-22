@@ -10,9 +10,9 @@ $\mathbb{RP}^2$ gerçek projektif düzlemi bir yüzeydir ve biçimi düzlemin bi
 
 ## Kenarları yapıştırılmış bir disk
 
-$\mathbb{R}^3$ içinde $0$'dan geçen her doğru, birim küre $S^2$'yi $v$ ve $-v$ olmak üzere iki zıt noktada keser. Yani $\mathbb{RP}^2$'nin bir noktası, $S^2$'nin bir antipodal nokta çiftidir ve $\mathbb{RP}^2$, her noktası kendi antipoduna yapıştırılmış küredir. $\mathbb{RP}^2$ içindeki bir yol, kürede bu yapıştırmaya göre okunan bir yoldur.
+$\mathbb{R}^3$ içinde $0$'dan geçen her doğru, birim küre $S^2$'yi $v$ ve $-v$ olmak üzere iki zıt noktada keser. Yani $\mathbb{RP}^2$'nin bir noktası, $S^2$'nin bir antipodal nokta çiftidir ve $\mathbb{RP}^2$, her noktası kendi antipoduna yapıştırılmış küredir. $\mathbb{RP}^2$ içindeki bir yol, kürede, bu yapıştırma farkıyla okunan bir yoldur.
 
-Her $\{ v, -v \}$ çiftinin, kürenin kapalı üst yarısında, yani $z \ge 0$ bölgesinde bir noktası vardır. $z \ne 0$ ise orada bir noktası vardır. $z = 0$ ise ekvator üzerinde iki noktası vardır. Kapalı üst yarıyı doğrudan aşağıya, $x^2 + y^2 \le 1$ diskine izdüşürün. O zaman $\mathbb{RP}^2$, @fig:rpp-disc-model içindeki resimde olduğu gibi, her $P$ sınır noktasının karşısındaki $P'$ sınır noktasına yapıştırıldığı kapalı disktir.
+Her $\{ v, -v \}$ çiftinin, kürenin kapalı üst yarısında, yani $z \ge 0$ bölgesinde bir noktası vardır. $z \ne 0$ ise orada tek bir noktası vardır. $z = 0$ ise ekvator üzerinde iki noktası vardır. Kapalı üst yarıyı doğrudan aşağıya, $x^2 + y^2 \le 1$ diskine izdüşürün. O zaman $\mathbb{RP}^2$, @fig:rpp-disc-model içindeki resimde olduğu gibi, her $P$ sınır noktasının karşısındaki $P'$ sınır noktasına yapıştırıldığı kapalı disktir.
 
 ::: figure fig:rpp-disc-model {fig=g2-rpp-disc-model width=0.5}
 Karşıt sınır noktaları yapıştırılmış bir disk olarak $\mathbb{RP}^2$. Bir çap boyunca uzanan gölgeli şeridin iki ucu, oklarda görüldüğü gibi yarım dönüşle yapıştırılmıştır, bu yüzden şerit bir Möbius şeridi olur. Renkli yarım elips, yapıştırılmış iki $P$ ve $P'$ noktasını birleştirir ve $\mathbb{RP}^2$'nin kapalı bir doğrusudur.

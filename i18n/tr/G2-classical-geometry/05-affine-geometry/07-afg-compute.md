@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-examples/G2/affine paketi, düzlemin rasyonel koordinatlı noktalarıyla Go'nun `math/big` paketindeki tam kesirlerle hesap yapar. Bu yüzden bir noktanın bir doğru üzerinde olup olmadığının testi yuvarlama hatası içermez. Programlar şu vektörel çarpıma dayanır:
+examples/G2/affine paketi, düzlemin rasyonel koordinatlı noktalarıyla Go'nun `math/big` paketindeki kesin kesirlerle hesap yapar. Bu yüzden bir noktanın bir doğru üzerinde olup olmadığının testi yuvarlama hatası içermez. Programlar şu vektörel çarpıma dayanır:
 $$ (B - A) \times (C - A) = (b_1 - a_1)(c_2 - a_2) - (b_2 - a_2)(c_1 - a_1) . $$
 Bu, $ABC$ üçgeninin işaretli alanının iki katıdır. $A$, $B$, $C$ saat yönünün tersine dönüyorsa pozitiftir, bir doğru üzerindeyse sıfırdır.
 
@@ -84,7 +84,7 @@ func chain(p []Point) []Point {
 }
 ```
 
-Her nokta her yola bir kez girer ve en çok bir kez çıkar. Bu yüzden geçişler, $N$ nokta sayısıyla orantılı bir zaman alır, sıralama ise $N \log N$ ile orantılı bir zaman alır. Bir afin dönüşüm dışbükey örtüleri korur. Bir test, @ex:afg-map-triangle örneğindeki dönüşüm altında görüntünün örtüsünün, örtünün görüntüsü olduğunu kontrol eder. @exr:afg-helly-discs alıştırması Helly teoremini rastgele daireler üzerinde test eder.
+Her nokta her yola bir kez girer ve en çok bir kez çıkar. Bu yüzden geçişler, $N$ nokta sayısıyla orantılı bir zaman alır, sıralama ise $N \log N$ ile orantılı bir zaman alır. Bir afin dönüşüm dışbükey örtüleri korur. Bir test, @ex:afg-map-triangle örneğindeki dönüşüm altında görüntünün örtüsünün, örtünün görüntüsü olduğunu kontrol eder. @exr:afg-helly-discs alıştırması Helly teoremini rastgele diskler üzerinde test eder.
 
 ::: check chk:afg-compute
 1. $A = (0, 0)$, $B = (2, 1)$, $C = (1, 3)$ için $(B - A) \times (C - A)$ değerini hesaplayın. Noktalar saat yönünün tersine mi dönüyor?

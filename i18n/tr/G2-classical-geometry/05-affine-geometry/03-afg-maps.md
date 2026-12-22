@@ -53,7 +53,7 @@ $(1, 1) = -P_0 + P_1 + P_2$ noktası $-Q_0 + Q_1 + Q_2 = (4, 5)$ noktasına gide
 Bir afin birebir örten dönüşümün tersi afin bileşimleri korur, dolayısıyla afindir.
 
 ::: definition def:afg-affine-group (Afin grup)
-$\mathcal{A} \to \mathcal{A}$ afin birebir örten dönüşümlerinin grubuna $\mathcal{A}$'nın **afin grup** (affine group) denir. $\mathcal{A} = F^n$ için bu grup $\mathrm{AGL}_n(F)$'dir. Bu grubun $x \mapsto Mx + t$ elemanını, $M \in \mathrm{GL}_n(F)$ ve $t \in F^n$ olmak üzere $(M, t)$ diye yazarız.
+$\mathcal{A} \to \mathcal{A}$ afin birebir örten dönüşümlerinin grubuna $\mathcal{A}$ için **afin grup** (affine group) denir. $\mathcal{A} = F^n$ için bu grup $\mathrm{AGL}_n(F)$'dir. Bu grubun $x \mapsto Mx + t$ elemanını, $M \in \mathrm{GL}_n(F)$ ve $t \in F^n$ olmak üzere $(M, t)$ diye yazarız.
 :::
 
 $M(Nx + s) + t = MNx + (Ms + t)$ kuralı şu çarpımı verir:
@@ -74,7 +74,7 @@ $n = 1$ ve $F = \mathbb{F}_p$ için bu, A3'ün @sec:sdp-semidirect kısmındaki 
 
 ## Paralel doğru parçalarının oranı
 
-$(x, y) \mapsto (x + y, y)$ kayması uzunlukları ve dik açıları değiştirir. Geriye kalan, aynı yöndeki iki doğru parçasının oranıdır.
+$(x, y) \mapsto (x + y, y)$ kayması uzunlukları ve dik açıları değiştirir. Değişmeden kalan, aynı yöndeki iki doğru parçasının oranıdır.
 
 ::: definition def:afg-ratio (Paralel doğru parçalarının oranı)
 $A \ne B$ olsun ve $C$, $D$ noktaları bir $\lambda \in F$ için $D - C = \lambda (B - A)$ olacak biçimde seçilsin. $\lambda$ sayısı $CD$'nin $AB$'ye oranıdır; buna **paralel doğru parçalarının oranı** (ratio of parallel segments) denir ve $\lambda = \overline{CD} / \overline{AB}$ yazılır.

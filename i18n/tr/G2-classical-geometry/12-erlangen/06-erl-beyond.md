@@ -13,7 +13,7 @@ $B$, $n$ boyutlu bir $V$ gerçek vektör uzayı üzerinde dejenere olmayan simet
 :::
 
 ::: proof
-$n$ üzerinden tümevarım kullanırız. $n = 1$ için $\mathrm{O}(B) = \{1, -1\}$ olur; özdeşlik boş çarpımdır ve her $v \ne 0$ için $-1 = r_v$'dir. $n \ge 2$ olsun ve $f$, $\mathrm{O}(B)$ içinde olsun. Üç durum vardır.
+$n$ üzerinden tümevarım kullanırız. $n = 1$ için $\mathrm{O}(B) = \{1, -1\}$ olur; birim dönüşüm boş çarpımdır ve her $v \ne 0$ için $-1 = r_v$'dir. $n \ge 2$ olsun ve $f$, $\mathrm{O}(B)$ içinde olsun. Üç durum vardır.
 
 (a) $f$, anizotrop bir $x$ vektörünü sabit tutar. O zaman $V = \mathbb{R} x \oplus x^{\perp}$ olur ve $B$, $x^{\perp}$ üzerinde dejenere değildir. $B(f y, x) = B(f y, f x) = B(y, x)$ olduğundan $f$, $x^{\perp}$'yi korur. Tümevarım gereğince $f$'nin $x^{\perp}$'ye kısıtlaması, $u$, $x^{\perp}$ içinde olmak üzere en çok $n - 1$ tane $r_u$ yansımasının çarpımıdır. Her $r_u$, $x$'i sabit tuttuğundan aynı çarpım bütün $V$ üzerinde $f$'ye eşittir.
 
@@ -32,12 +32,12 @@ $(n, 0)$ ve $(n - 1, 1)$ imzaları için @sec:erl-three-reflections kısmındaki
 
 ## Üç boyutta Klein geometrileri
 
-Thurston anlamında bir model geometri, kompakt sabitleyenlerle geçişli etki eden bir $G$ Lie difeomorfizma grubuyla birlikte basit bağlantılı bir $X$ manifoldudur. $G$ bu türden gruplar arasında maksimal olmalıdır ve $X$ üzerine modellenmiş en az bir kompakt manifold bulunmalıdır. $2$ boyutta üç tane vardır: $S^2$, $\mathrm{E}^2$ ve $\mathbf{H}^2$, yani bu bölümün üç geometrisi. Thurston $3$ boyutta sekiz tane buldu [@thurston1982]:
+Thurston anlamında bir model geometri, kompakt sabitleyenlerle geçişli etki eden, difeomorfizmalardan oluşan bir $G$ Lie grubuyla birlikte basit bağlantılı bir $X$ manifoldudur. $G$ bu türden gruplar arasında maksimal olmalıdır ve $X$ üzerine modellenmiş en az bir kompakt manifold bulunmalıdır. $2$ boyutta üç tane vardır: $S^2$, $\mathrm{E}^2$ ve $\mathbf{H}^2$, yani bu bölümün üç geometrisi. Thurston $3$ boyutta sekiz tane buldu [@thurston1982]:
 $$S^3, \quad \mathrm{E}^3, \quad \mathbf{H}^3, \quad S^2 \times \mathbb{R}, \quad \mathbf{H}^2 \times \mathbb{R}, \quad \mathrm{Nil}, \quad \mathrm{Sol}, \quad \widetilde{\mathrm{SL}_2(\mathbb{R})}.$$
 İlk üçü sabit eğrilikli uzaylardır ve izometri grupları $\mathrm{O}(4)$, $\mathrm{E}(3)$ ve $\mathrm{O}^+(3,1)$'dir. Sonraki ikisi çarpımlardır. Son üçü, ek dönmelerle kendi üzerlerine etki eden Lie gruplarıdır. Perelman'ın 2003'te ispatladığı Thurston geometrizasyon varsayımı, her kompakt $3$-manifoldun küreler ve simitler boyunca parçalara kesilebileceğini ve her parçanın sekiz geometriden birini taşıdığını söyler.
 
 ::: check chk:erl-beyond
-1. $\mathrm{O}(5)$ içinde $-1$ kaç yansıma gerektirir? Özdeşlik kaç yansıma gerektirir?
-2. $\mathbb{R}^2$ üzerindeki $x_1 y_1 - x_2 y_2$ formu için $v = (1, 0)$ için $r_v$ yansımasını yazın ve $B$'yi koruduğunu test edin.
+1. $\mathrm{O}(5)$ içinde $-1$ kaç yansıma gerektirir? Birim dönüşüm kaç yansıma gerektirir?
+2. $\mathbb{R}^2$ üzerindeki $x_1 y_1 - x_2 y_2$ formu ve $v = (1, 0)$ vektörü için $r_v$ yansımasını yazın ve $B$'yi koruduğunu kontrol edin.
 3. Thurston'ın sekiz geometrisinden hangilerinin izometri grubu sabit eğrilikli uzayınkidir?
 :::

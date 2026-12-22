@@ -83,11 +83,11 @@ $a \ne 0$ olmak üzere $x \mapsto ax + b$ biçiminde $p(p - 1)$ dönüşüm vard
 :::
 
 ::: solution exr:afg-helly-nonconvex
-Üç ayrık daire ve bunlardan ikisinin birleşimleri olan üç kümeyi alın. Dört bağlantılı küme için $p_1, p_2, p_3, p_4$ bir karenin sırayla köşeleri olsun ve $S_i$, karenin $p_i$ noktasında bitmeyen iki kenarı boyunca giden yol olsun. O zaman $S_1 \cap S_3 = \{ p_2, p_4 \}$ ve $S_2 \cap S_4 = \{ p_1, p_3 \}$'tür. İspatta $\operatorname{conv} \{ X_i : i \in I \} \subseteq C_k$ sonucuna varmak için $C_k$'nin dışbükey olması gerekir.
+Üç ayrık disk ve bunlardan ikisinin birleşimleri olan üç kümeyi alın. Dört bağlantılı küme için $p_1, p_2, p_3, p_4$ bir karenin sırayla köşeleri olsun ve $S_i$, karenin $p_i$ noktasında bitmeyen iki kenarı boyunca giden yol olsun. O zaman $S_1 \cap S_3 = \{ p_2, p_4 \}$ ve $S_2 \cap S_4 = \{ p_1, p_3 \}$'tür. İspatta $\operatorname{conv} \{ X_i : i \in I \} \subseteq C_k$ sonucuna varmak için $C_k$'nin dışbükey olması gerekir.
 :::
 
 ::: hint exr:afg-fundamental-rationals
-Adım 1, 2 ve 3 yalnızca cisim işlemlerini ve $2 \ne 0$ koşulunu kullanır, bu yüzden $\mathbb{Q}$ üzerinde de geçerlidir. Adım 3, $\mathbb{Q}$'nun bir $\varphi$ otomorfizmasını verir. O zaman $\varphi(1) = 1$ ve $q \varphi(p/q) = \varphi(p) = p$'dir, bu yüzden $\varphi$ özdeşlik dönüşümüdür.
+Adım 1, 2 ve 3 yalnızca cisim işlemlerini ve $2 \ne 0$ koşulunu kullanır, bu yüzden $\mathbb{Q}$ üzerinde de geçerlidir. Adım 3, $\mathbb{Q}$'nun bir $\varphi$ otomorfizmasını verir. O zaman $\varphi(1) = 1$ ve $q \varphi(p/q) = \varphi(p) = p$'dir, bu yüzden $\varphi$ birim dönüşümdür.
 :::
 
 ::: hint exr:afg-caratheodory
@@ -95,15 +95,15 @@ $k \ge n + 2$ noktanın, bazı $c_i > 0$ olan bir bağımlılığı vardır. $t$
 :::
 
 ::: hint exr:afg-helly-infinite
-(1) İkişer ikişer kesişen $[a_i, b_i]$ aralıkları için her $a_i$, her $b_j$'den küçük ya da eşittir, bu yüzden $\max_i a_i$ hepsinin içinde yer alır. (2) Ailede bir $K$ seçin. $K \cap C$ kümeleri kompakt $K$ kümesinde kapalıdır ve @thm:afg-helly gereğince bunların sonlu sayıda olanı her zaman kesişir. (3) Her $k$ için $k$'ye eşit ya da ondan büyük olan bir sayı yoktur.
+(1) İkişer ikişer kesişen $[a_i, b_i]$ aralıkları için her $a_i$, her $b_j$'den küçük ya da eşittir, bu yüzden $\max_i a_i$ hepsinin içinde yer alır. (2) Ailede bir $K$ seçin. $K \cap C$ kümeleri kompakt $K$ kümesinde kapalıdır ve @thm:afg-helly gereğince bunlardan alınan her sonlu sayıda küme kesişir. (3) Her $k$ için $k$'ye eşit ya da ondan büyük olan bir sayı yoktur.
 :::
 
 ::: hint exr:afg-f2-bijections
-(1) $4! = 24$ birebir örten fonksiyon ve $24$ afin birebir örten fonksiyon vardır. (2) Dönüşüm $(0, 1, 0)$, $(0, 0, 1)$, $(1, 1, 0)$, $(0, 1, 1)$ afin tabanını sabit tutar ve özdeşlik dönüşümü değildir. (3) $\mathbb{F}_2$ üzerinde her küme, herhangi iki noktasından geçen doğruyu içerir ve Adım 1 $2$'ye böler. Bir düzlemin dört noktasının toplamı $0$'dır. $x = 0$ düzleminin görüntüsünün toplamı $(1, 0, 0)$'dır.
+(1) $4! = 24$ birebir örten fonksiyon ve $24$ afin birebir örten fonksiyon vardır. (2) Dönüşüm $(0, 1, 0)$, $(0, 0, 1)$, $(1, 1, 0)$, $(0, 1, 1)$ afin tabanını sabit tutar ve birim dönüşüm değildir. (3) $\mathbb{F}_2$ üzerinde her küme, herhangi iki noktasından geçen doğruyu içerir ve Adım 1 $2$'ye böler. Bir düzlemin dört noktasının toplamı $0$'dır. $x = 0$ düzleminin görüntüsünün toplamı $(1, 0, 0)$'dır.
 :::
 
 ::: hint exr:afg-helly-discs
-Daireler kesişiyorsa en soldaki ortak nokta, bir dairenin en sol noktasıdır ya da iki çemberin bir kesim noktasıdır. Bu noktaları küçük bir toleransla bütün dairelere karşı test edin.
+Diskler kesişiyorsa en soldaki ortak nokta, bir diskin en sol noktasıdır ya da iki çemberin bir kesim noktasıdır. Bu noktaları küçük bir toleransla bütün disklere karşı test edin.
 :::
 
 ::: hint exr:afg-mobius-areas

@@ -95,7 +95,7 @@ $|z|^2 = (1 + x_3)/(1 - x_3)$ eşitliğini kullanın, bu yüzden $1/\bar{z} = z/
 :::
 
 ::: hint exr:sph-twelve-pentagons
-Her açı $2\pi/3$'tür, bu yüzden @exr:sph-pentagon gereğince her beşgenin alanı $\pi/3$'tür ve $F \pi/3 = 4\pi$. Euler formülü için sayarak $E = 5F/2$ ve $V = 5F/3$ bulun; bu yüzden $F/6 = 2$ olur. Düzgün dodekahedron örtüyü verir.
+Her açı $2\pi/3$'tür, bu yüzden @exr:sph-pentagon gereğince her beşgenin alanı $\pi/3$'tür ve $F \pi/3 = 4\pi$. Euler formülü için sayarak $E = 5F/2$ ve $V = 5F/3$ bulun; bu yüzden $F/6 = 2$ olur. Düzgün onikiyüzlü örtüyü verir.
 :::
 
 ::: hint exr:sph-angle-sum-range

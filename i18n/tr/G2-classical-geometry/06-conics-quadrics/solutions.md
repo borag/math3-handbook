@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:cnq-compute
 1. Bütün köşegen elemanları $0$'dır, bu yüzden 2. satırı ve sütunu 1. satıra ve sütuna ekleyin. Bu, $(2, 1)$ ve $(1, 0)$ satırlarını verir. $2$ pivotu pozitiftir ve satırı ile sütununu temizlemek $-1/2$ bırakır. İmza $(1, 1)$'dir.
-2. $A$ matrisinin imzası $(0, 2)$'dir, bu yüzden program işaretleri değiştirir ve $(2, 0)$ ile $(2, 1)$ bulur: bir elips.
+2. $A$ matrisinin imzası $(0, 2)$'dir, bu yüzden program işaretlerin yerini değiştirir ve $(2, 0)$ ile $(2, 1)$ bulur: bir elips.
 3. $\alpha = 1$, $\beta = 0$, $\gamma = -1$ ve $\beta^2 - \alpha \gamma = 1 > 0$. Doğru, parabolle $(\pm 1, 1)$ noktalarında, yani iki noktada kesişir.
 :::
 
@@ -69,7 +69,7 @@ $\hat A$ matrisinin satırları $(1, 0, 1)$, $(0, -1, 0)$, $(1, 0, t)$'dir ve $\
 :::
 
 ::: solution exr:cnq-normal-form
-$A$ matrisinin satırları $(1, 2)$ ve $(2, 1)$'dir. $(1, 1)/\sqrt2$ üzerinde özdeğeri $3$, $(1, -1)/\sqrt2$ üzerinde özdeğeri $-1$'dir. Merkez $A t = (3, 3)$ denkleminin çözümüdür, yani $t = (1, 1)$ ve $q(t) = 2$. Böylece $q = 3 s_1^2 - s_2^2 + 2$. $-1/2$ ile çarpın ve eksenleri değiştirin: normal biçim $x^2/2 - y^2/(2/3) - 1$'dir. Bu, merkezi $(1, 1)$ olan ve odak ekseni $(1, -1)$ boyunca uzanan bir hiperboldür. Kontrol: $\operatorname{tr} A = 2 = 3 - 1$, $\det A = -3$ ve $\det \hat A = -6$, bu yüzden $k = -6 / -3 = 2$.
+$A$ matrisinin satırları $(1, 2)$ ve $(2, 1)$'dir. $(1, 1)/\sqrt2$ üzerinde özdeğeri $3$, $(1, -1)/\sqrt2$ üzerinde özdeğeri $-1$'dir. Merkez $A t = (3, 3)$ denkleminin çözümüdür, yani $t = (1, 1)$ ve $q(t) = 2$. Böylece $q = 3 s_1^2 - s_2^2 + 2$. $-1/2$ ile çarpın ve eksenlerin yerini değiştirin: normal biçim $x^2/2 - y^2/(2/3) - 1$'dir. Bu, merkezi $(1, 1)$ olan ve odak ekseni $(1, -1)$ boyunca uzanan bir hiperboldür. Kontrol: $\operatorname{tr} A = 2 = 3 - 1$, $\det A = -3$ ve $\det \hat A = -6$, bu yüzden $k = -6 / -3 = 2$.
 :::
 
 ::: solution exr:cnq-five-concrete
@@ -85,7 +85,7 @@ $|PF_1| - |PF_2| = 2a$ olsun, $\ell$ de $F_1 P F_2$ açısının açıortayı ol
 :::
 
 ::: hint exr:cnq-two-spheres
-İkinci küre $\Pi$ düzleminin öbür yüzüne $F_2$ noktasında değer ve $K$ konisine bir $C_2$ çemberi boyunca değer. Elips üzerindeki $P$ için $|PF_1| = |PQ_1|$ ve $|PF_2| = |PQ_2|$ olur. Burada $Q_1$, $Q_2$, $VP$ doğrusunun $C_1$ ve $C_2$ ile kesiştiği noktalardır, çünkü bir noktadan bir küreye çizilen iki teğet doğru parçası eşittir. $P$, $Q_1$ ile $Q_2$ arasındadır.
+İkinci küre $\Pi$ düzleminin öbür yüzüne $F_2$ noktasında değer ve $K$ konisine bir $C_2$ çemberi boyunca değer. Elips üzerindeki $P$ için $|PF_1| = |PQ_1|$ ve $|PF_2| = |PQ_2|$ olur, çünkü bir noktadan bir küreye çizilen iki teğet doğru parçası eşittir. Burada $Q_1$, $Q_2$, $VP$ doğrusunun $C_1$ ve $C_2$ ile kesiştiği noktalardır. $P$, $Q_1$ ile $Q_2$ arasındadır.
 :::
 
 ::: hint exr:cnq-invariant-shape

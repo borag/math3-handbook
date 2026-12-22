@@ -25,7 +25,7 @@ Bir $f$ dönüşümü ancak ve ancak bir ortogonal $A$ matrisi ve bir $b$ vektö
 :::
 
 ::: proof
-$f$, oranı $k$ olan bir benzerlik dönüşümüyse $g = \delta_{O, 1/k} f$ bir izometridir, dolayısıyla @thm:ipl-affine gereğince $g(x) = Ax + b'$ olur. O zaman $f = \delta_{O, k} g$ ve $f(x) = kAx + kb'$ bulunur. Karşıt yön doğrudan bir hesaptır.
+$f$, oranı $k$ olan bir benzerlik dönüşümüyse $g = \delta_{O, 1/k} f$ bir izometridir, dolayısıyla @thm:ipl-affine gereğince $g(x) = Ax + b'$ olur. O zaman $f = \delta_{O, k} g$ ve $f(x) = kAx + kb'$ bulunur. Karşıtı doğrudan bir hesapla görülür.
 :::
 
 Demek ki bir benzerlik dönüşümü, $\det A$'nın işaretine göre yön koruyan ya da yön değiştiren bir dönüşümdür ve açıları korur. Oranı $k \ne 1$ olan bir benzerlik dönüşümünün bir merkezi vardır.
@@ -44,7 +44,7 @@ $f$, oranı $k \ne 1$ ve sabit noktası $c$ olan, yön koruyan bir benzerlik dö
 Merkezi $c$, açısı $30^\circ$ ve oranı $0.8$ olan bir $f$ sarmal benzerliği. $T$, $f(T)$, $f^2(T)$ ve devamındaki üçgenler $c$ etrafında döner ve ona doğru küçülür. $x$, $f(x)$, $f^2(x)$ noktaları $c$'den geçen bir sarmal üzerinde yer alır.
 :::
 
-Benzerlik dönüşümlerinin karmaşık sayılarla kısa bir yazımı vardır. $(x, y)$ noktasını $z = x + iy$ ile özdeşleyin. $R_\theta$ dönmesi, $e^{i\theta}$ ile çarpmadır ve $x$ eksenine göre yansıma, $z \mapsto \overline{z}$ eşlenik alma dönüşümüdür.
+Benzerlik dönüşümlerinin karmaşık sayılarla kısa bir yazımı vardır. $(x, y)$ noktasını $z = x + iy$ ile özdeşleştirin. $R_\theta$ dönmesi, $e^{i\theta}$ ile çarpmadır ve $x$ eksenine göre yansıma, $z \mapsto \overline{z}$ eşlenik alma dönüşümüdür.
 
 ::: proposition prop:ipl-complex-form (Karmaşık yazımda benzerlik dönüşümleri)
 Yön koruyan benzerlik dönüşümleri, $a \ne 0$ olmak üzere $z \mapsto az + b$ dönüşümleridir. Yön değiştiren benzerlik dönüşümleri ise $a \ne 0$ olmak üzere $z \mapsto a\overline{z} + b$ dönüşümleridir. Oran $|a|$'dır, dolayısıyla izometriler $|a| = 1$ olan dönüşümlerdir. $a \ne 1$ ise $z \mapsto az + b$ dönüşümünün sabit noktası $b/(1 - a)$'dır.

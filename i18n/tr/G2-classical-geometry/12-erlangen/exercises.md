@@ -11,7 +11,7 @@ $\mathrm{E}(2)$ içinde $p = (3, 0)$ noktasının sabitleyenini $u \mapsto Q u +
 :::
 
 ::: exercise exr:erl-affine-triangles {level=1}
-$(0, 0)$, $(1, 0)$ ve $(0, 1)$ noktalarını $(1, 1)$, $(3, 2)$ ve $(2, 4)$ noktalarına götüren afin dönüşümü bulun. Bu dönüşümü kullanarak “$A$ köşesindeki açı bir dik açıdır” özelliğinin afin geometrinin bir değişmezi olmadığını gösterin.
+$(0, 0)$, $(1, 0)$ ve $(0, 1)$ noktalarını $(1, 1)$, $(3, 2)$ ve $(2, 4)$ noktalarına götüren afin dönüşümü bulun. Bu dönüşümü kullanarak “$A$ köşesindeki açı bir dik açıdır” özelliğinin afin geometrinin değişmez bir özelliği olmadığını gösterin.
 :::
 
 ::: exercise exr:erl-klein-half {level=1}
@@ -23,7 +23,7 @@ $\sigma(x) = (x_1, x_2) / (1 + x_3)$, @exr:hyb-stereographic alıştırmasındak
 :::
 
 ::: exercise exr:erl-elliptic-distance {level=2}
-$P = [1 : 0 : 1]$ ve $Q = [0 : 1 : 1]$ olsun. Bu noktaların eliptik uzaklığını bulun. $PQ$ doğrusunun $x_1^2 + x_2^2 + x_3^2 = 0$ koniğini kestiği iki karmaşık $A$ ve $B$ noktasını bulun ve @prop:erl-elliptic-cayley-klein önermesini bu ikili için test edin.
+$P = [1 : 0 : 1]$ ve $Q = [0 : 1 : 1]$ olsun. Bu noktaların eliptik uzaklığını bulun. $PQ$ doğrusunun $x_1^2 + x_2^2 + x_3^2 = 0$ koniğini kestiği iki karmaşık $A$ ve $B$ noktasını bulun ve @prop:erl-elliptic-cayley-klein önermesini bu ikili için kontrol edin.
 :::
 
 ::: exercise exr:erl-affine-from-euclidean {level=2}
@@ -35,11 +35,11 @@ $\mathrm{SO}(3)$'ün $S^2$ üzerinde geçişli etki ettiğini, $e_3$'ün sabitle
 :::
 
 ::: exercise exr:erl-form-reflection-example {level=2}
-$\mathbb{R}^2$ üzerinde $B(x, y) = x_1 y_1 - x_2 y_2$ ve $v = (2, 1)$ olsun. @alg:erl-form-reflection algoritmasıyla $r_v$'nin matrisini yazın. $r_v$'nin $(1, 2)$'yi sabit tuttuğunu ve $v$'yi $-v$'ye götürdüğünü test edin. $r_v$, hiperbolün $x_1^2 - x_2^2 = 1$, $x_1 > 0$ kolunu kendi üzerine götürür mü?
+$\mathbb{R}^2$ üzerinde $B(x, y) = x_1 y_1 - x_2 y_2$ ve $v = (2, 1)$ olsun. @alg:erl-form-reflection algoritmasıyla $r_v$'nin matrisini yazın. $r_v$'nin $(1, 2)$'yi sabit tuttuğunu ve $v$'yi $-v$'ye götürdüğünü kontrol edin. $r_v$, hiperbolün $x_1^2 - x_2^2 = 1$, $x_1 > 0$ kolunu kendi üzerine götürür mü?
 :::
 
 ::: exercise exr:erl-compute-decompose {level=2 compute=true}
-erlangen paketinin Decompose fonksiyonunu, $\varepsilon = 0$ ile $u \mapsto (u_1 + 2, -u_2)$ kayan yansımasına, $\varepsilon = -1$ ile de $B_1 R_{\pi/2}$ dönüşümüne uygulayın. Yansımaların doğrularını adlandırın, her durumda yansıma sayısını açıklayın ve yansımaları yeniden çarpın.
+erlangen paketinin Decompose fonksiyonunu, $\varepsilon = 0$ ile $u \mapsto (u_1 + 2, -u_2)$ kayan yansımasına, $\varepsilon = -1$ ile de $B_1 R_{\pi/2}$ dönüşümüne uygulayın. Yansımaların doğrularını belirtin, her durumda yansıma sayısını açıklayın ve yansımaları yeniden çarpın.
 :::
 
 ::: exercise exr:erl-three-reflections-axis {level=3}

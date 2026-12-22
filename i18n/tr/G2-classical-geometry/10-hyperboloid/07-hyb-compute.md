@@ -95,7 +95,7 @@ func Decompose(a Mat, tol float64) []Vec {
 1. $\mathrm{O}^+(2,1)$ içinde bir $A$ ve bir $\varepsilon$ toleransı verilince $\det A$ ve $\operatorname{tr} A$ değerlerini hesaplayın
 2. $\det A < 0$ ise $A$'nın yönü ters çevirdiğini bildirin
 3. $\operatorname{tr} A < 3 - \varepsilon$ ise eliptik olduğunu bildirin; $\operatorname{tr} A > 3 + \varepsilon$ ise bir öteleme olduğunu bildirin
-4. değilse, $A$ ile $I$ arasındaki fark $\varepsilon$ içindeyse özdeşlik olduğunu, değilse parabolik olduğunu bildirin
+4. değilse, $A$ ile $I$ arasındaki fark $\varepsilon$ içindeyse birim dönüşüm olduğunu, değilse parabolik olduğunu bildirin
 :::
 
 Bu, @thm:hyb-classification teoremidir. Yuvarlama, parabolik bir matrisin izini $3$'ten uzaklaştırır, bu yüzden testin bir toleransa ihtiyacı vardır.

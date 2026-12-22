@@ -48,7 +48,7 @@ Bir metrik geometride uzaklık, ikililerin bir değişmezidir.
 
 ::: proposition prop:erl-invariants-pairs (İkililerin ve dört noktanın değişmezleri)
 1. $\mathrm{E}^2$, $S^2$ ve $\mathbf{H}^2$ geometrilerinin her birinde, $(x, y)$ ve $(x', y')$ nokta ikilileri ancak ve ancak $d(x, y) = d(x', y')$ ise eştir.
-2. $\mathrm{PGL}_3(\mathbb{R})$ ile birlikte $\mathbb{RP}^2$ içinde, farklı noktalardan oluşan her iki ikili eştir. Her biri bir doğru üzerinde olan, farklı dört noktadan oluşan $(A, B, C, D)$ ve $(A', B', C', D')$ listeleri ancak ve ancak $(A, B; C, D) = (A', B'; C', D')$ ise eştir.
+2. $\mathrm{PGL}_3(\mathbb{R})$ ile birlikte $\mathbb{RP}^2$ içinde, farklı noktalardan oluşan herhangi iki ikili eştir. Her biri bir doğru üzerinde olan, farklı dört noktadan oluşan $(A, B, C, D)$ ve $(A', B', C', D')$ listeleri ancak ve ancak $(A, B; C, D) = (A', B'; C', D')$ ise eştir.
 :::
 
 ::: proof

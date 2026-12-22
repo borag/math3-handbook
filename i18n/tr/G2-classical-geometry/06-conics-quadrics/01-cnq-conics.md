@@ -52,7 +52,7 @@ $|F_1 F_2| = 2c$ olan $F_1 \ne F_2$ noktaları verilsin ve $a > 0$ olsun.
 ::: proof
 $F_1 = (c, 0)$ ve $F_2 = (-c, 0)$ alalım ve $e = c/a$ olsun. Her $P = (x, y)$ noktası için
 $$ |PF_2|^2 - |PF_1|^2 = (x + c)^2 - (x - c)^2 = 4 c x . $$
-Madde 1'de $|PF_1| + |PF_2| = 2a$ olsun. Toplama bölünce $|PF_2| - |PF_1| = 2 c x / a = 2 e x$ verir, yani $|PF_1| = a - e x$. Bunun karesini alın:
+Madde 1'de $|PF_1| + |PF_2| = 2a$ olsun. Toplama bölünce $|PF_2| - |PF_1| = 2 c x / a = 2 e x$, yani $|PF_1| = a - e x$ elde edilir. Bunun karesini alın:
 $$ x^2 - 2 c x + c^2 + y^2 = a^2 - 2 a e x + e^2 x^2 . $$
 $a e = c$ olduğundan $x$'li terimler sadeleşir ve $(1 - e^2) x^2 + y^2 = a^2 - c^2$ bulunur. Bu, $b^2 = a^2 - c^2$ ile $x^2/a^2 + y^2/b^2 = 1$ denklemidir. Tersine, bu elipsin bir noktasında $|x| \le a < a/e$ olduğundan, $x = a/e$ doğrultmanına uzaklığı $a/e - x$'tir. Dolayısıyla $|PF_1| = e (a/e - x) = a - e x$ olur ve aynı şekilde $|PF_2| = a + e x$ olur. Toplam $2a$'dır.
 
@@ -102,7 +102,7 @@ Madde 1 için $\ell$, $P$'den geçen ve $PF_1$ ile $PF_2$ ile eşit açılar yap
 $$ |XF_1| + |XF_2| = |XF_1| + |XF_2'| > |F_1 F_2'| = |PF_1| + |PF_2| = 2a $$
 olur. Şimdi standart koordinatlarda $g(X) = x^2/a^2 + y^2/b^2 - 1$ olsun. $g(X) \le 0$ ise $F_1$'den çıkıp $X$'ten geçen ışın, $g \le 0$ dışbükey bölgesinden elipsin bir $Y$ noktasında çıkar ve $X$, $F_1 Y$ doğru parçası üzerindedir. O zaman $|XF_1| + |XF_2| \le |XF_1| + |XY| + |YF_2| = 2a$ olur. Demek ki $\ell$ üzerinde $P$ dışında $g > 0$'dır ve $\ell$, $P$'deki teğettir.
 
-Madde 2 için $\ell$, $FPD$ açısının açıortayı olsun. $|PF| = |PD|$ olduğundan $\ell$'ye göre yansıma $F$ ile $D$'yi yer değiştirir. $X \in \ell$ ve $X \ne P$ için $|XF| = |XD| > \operatorname{dist}(X, d)$ bulunur, çünkü $XD$, $d$'ye dik değildir. Böylece ikinci dereceden bir polinom olan $q(X) = |XF|^2 - \operatorname{dist}(X, d)^2$, $\ell$ üzerinde $P$ dışında pozitiftir.
+Madde 2 için $\ell$, $FPD$ açısının açıortayı olsun. $|PF| = |PD|$ olduğundan $\ell$'ye göre yansıma $F$ ile $D$'nin yerini değiştirir. $X \in \ell$ ve $X \ne P$ için $|XF| = |XD| > \operatorname{dist}(X, d)$ bulunur, çünkü $XD$, $d$'ye dik değildir. Böylece ikinci dereceden bir polinom olan $q(X) = |XF|^2 - \operatorname{dist}(X, d)^2$, $\ell$ üzerinde $P$ dışında pozitiftir.
 :::
 
 Yani eliptik bir aynanın bir odağından çıkan ışık ışını öbür odağa gider ve parabolik bir aynanın eksenine paralel ışınlar odakta buluşur. @fig:cnq-reflective içindeki resim ikisini de gösterir. Hiperbolün de bir yansıma özelliği vardır (@exr:cnq-hyperbola-reflect).

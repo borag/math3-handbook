@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir çit direği sırasını çizen ressam, direkleri gözden tuvale izdüşürür. Düzlemde aynı işlem, bir doğrunun noktalarını sabit bir merkez üzerinden başka bir doğruya taşır.
 
 ::: definition def:pmap-perspectivity (Perspektivite)
-$\ell$ ve $m$, bir projektif düzlemin farklı doğruları olsun; $O$ da ikisinin üzerinde olmayan bir nokta olsun. $\ell$ doğrusundan $m$ doğrusuna $O$ merkezli **perspektivite** (perspectivity), $\ell$ üzerindeki her $X$ noktasını $OX \cap m$ noktasına götürür.
+$\ell$ ve $m$, bir projektif düzlemin farklı doğruları olsun; $O$ da ikisinin de üzerinde olmayan bir nokta olsun. $\ell$ doğrusundan $m$ doğrusuna $O$ merkezli **perspektivite** (perspectivity), $\ell$ üzerindeki her $X$ noktasını $OX \cap m$ noktasına götürür.
 :::
 
 Perspektivite birebir örtendir ve tersi, $m$'den $\ell$'ye aynı merkezli perspektivitedir. Perspektivite $\ell \cap m$ noktasını sabit bırakır.
@@ -19,13 +19,13 @@ $\mathbf{P}^2(F)$ içinde her perspektivite, doğrular arasında bir projektif d
 :::
 
 ::: proof
-$\ell = \mathbf{P}(U)$, $m = \mathbf{P}(W)$ ve $O = [o]$ olsun. $O$ iki doğrunun da üzerinde olmadığı için $F^3 = U \oplus Fo = W \oplus Fo$ olur. $\pi \colon F^3 \to W$, $Fo$ boyunca izdüşüm olsun. Bunun $U$'ya kısıtlanışı doğrusaldır ve birebirdir, çünkü çekirdeği olan $Fo$, $U$ ile yalnızca $0$'da kesişir. Dolayısıyla bu kısıtlanış birebir örten doğrusal bir $T \colon U \to W$ dönüşümüdür. $u \in U$ için $Tu = u - so$ vektörü hem $o$ ile $u$'nun gerdiği alt uzaydadır hem de $W$ içindedir. Yani $X = [u]$ için $[Tu] = OX \cap m$ olur. Çapraz oranın korunduğu @thm:pmap-cross-ratio-invariant gereğincedir.
+$\ell = \mathbf{P}(U)$, $m = \mathbf{P}(W)$ ve $O = [o]$ olsun. $O$ iki doğrunun da üzerinde olmadığı için $F^3 = U \oplus Fo = W \oplus Fo$ olur. $\pi \colon F^3 \to W$, $Fo$ boyunca izdüşüm olsun. Bunun $U$'ya kısıtlanışı doğrusaldır ve birebirdir, çünkü çekirdeği olan $Fo$, $U$ ile yalnızca $0$'da kesişir. Dolayısıyla bu kısıtlanış birebir örten doğrusal bir $T \colon U \to W$ dönüşümüdür. $u \in U$ için $Tu = u - so$ vektörü hem $o$ ile $u$'nun gerdiği alt uzaydadır hem de $W$ içindedir. Yani $X = [u]$ için $[Tu] = OX \cap m$ olur. Çapraz oran @thm:pmap-cross-ratio-invariant gereğince korunur.
 :::
 
-Böylece @fig:pmap-cross-ratio içindeki dört noktanın çapraz oranı yalnızca $O$ üzerinden geçen dört doğruya bağlıdır. Bu, dual düzlemin noktaları olarak dört doğrunun çapraz oranıdır.
+Böylece @fig:pmap-cross-ratio içindeki dört noktanın çapraz oranı yalnızca $O$'dan geçen dört doğruya bağlıdır. Bu, dual düzlemin noktaları olarak dört doğrunun çapraz oranıdır.
 
 ::: figure fig:pmap-cross-ratio {fig=g2-pmap-cross-ratio width=0.65}
-$O$ üzerinden geçen dört doğru, $\ell$ doğrusunu $A$, $B$, $C$, $D$ noktalarında ve $m$ doğrusunu $A'$, $B'$, $C'$, $D'$ noktalarında keser. $O$ merkezli perspektivite bir nokta kümesini ötekine götürür, bu yüzden $(A, B; C, D) = (A', B'; C', D')$ olur.
+$O$'dan geçen dört doğru, $\ell$ doğrusunu $A$, $B$, $C$, $D$ noktalarında ve $m$ doğrusunu $A'$, $B'$, $C'$, $D'$ noktalarında keser. $O$ merkezli perspektivite bir nokta kümesini ötekine götürür, bu yüzden $(A, B; C, D) = (A', B'; C', D')$ olur.
 :::
 
 ::: definition def:pmap-projectivity (Projektivite)
@@ -42,14 +42,14 @@ $A$, $B$, $C$, bir $\ell$ doğrusunun farklı noktaları; $A'$, $B'$, $C'$ de bi
 Bir doğrunun üç farklı noktası, o doğrunun bir projektif çatısını oluşturur. @thm:pmap-frame teoreminin $n = 1$ için ispatı, bu noktaları $A'$, $B'$, $C'$ noktalarına götüren birebir örten doğrusal bir $T$ dönüşümü verir ve $T$'nin bir çarpan farkıyla tek olduğunu gösterir. İkinci ifade @thm:pmap-cross-ratio-invariant teoreminden çıkar, çünkü çapraz oran dördüncü noktayı belirler.
 :::
 
-Özel olarak, bir doğruyu kendi üzerine götüren ve üç noktayı sabit bırakan bir projektif dönüşüm özdeşlik dönüşümüdür.
+Özel olarak, bir doğruyu kendi üzerine götüren ve üç noktayı sabit bırakan bir projektif dönüşüm birim dönüşümdür.
 
 ::: theorem thm:pmap-perspectivity-product (Perspektivitelerin çarpımı olarak projektif dönüşümler)
 $F$ cisminin en az dört elemanı olsun. $\mathbf{P}^2(F)$'nin farklı iki doğrusu arasındaki bir $\varphi \colon \ell \to m$ projektif dönüşümü iki perspektivitenin çarpımıdır. Bir doğruyu kendi üzerine götüren bir projektif dönüşüm ise üç perspektivitenin çarpımıdır.
 :::
 
 ::: proof
-$X_0 = \ell \cap m$ olsun. Bir doğrunun en az beş noktası vardır. Bu yüzden $\ell$ üzerinde, $A, B, C \ne X_0$ olan ve görüntüleri $A' = \varphi(A)$, $B'$, $C'$ noktaları $X_0$'dan farklı olan $A$, $B$, $C$ farklı noktalarını seçebiliriz.
+$X_0 = \ell \cap m$ olsun. Bir doğrunun en az beş noktası vardır. Bu yüzden $\ell$ üzerinde, $A, B, C \ne X_0$ olan ve görüntüleri $A' = \varphi(A)$, $B'$, $C'$ de $X_0$'dan farklı olan, birbirinden farklı $A$, $B$, $C$ noktalarını seçebiliriz.
 
 @fig:pmap-perspectivity içindeki gibi $P = A'B \cap AB'$ ve $Q = A'C \cap AC'$ olsun ve $n$, $PQ$ doğrusu olsun. $P$ noktası $A$ değildir, çünkü $A'B$ doğrusu $\ell$ doğrusunu yalnızca $B$ noktasında keser. $AP = AB'$ ve $AQ = AC'$ doğruları farklıdır, bu yüzden $A$ noktası $n$ üzerinde değildir. Aynı biçimde $A'$ noktası da $n$ üzerinde değildir. $\pi_1$, $\ell$ doğrusundan $n$ doğrusuna $A'$ merkezli perspektivite, $\pi_2$ de $n$ doğrusundan $m$ doğrusuna $A$ merkezli perspektivite olsun.
 

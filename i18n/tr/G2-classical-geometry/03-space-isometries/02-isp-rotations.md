@@ -28,7 +28,7 @@ $A \ne I$ ise $\theta \ne 0$ olur, dolayısıyla $R_\theta - I$ tersinirdir ve $
 $SO(3)$ içinde $A \ne I$ için, @thm:isp-euler içindeki $\mathbb{R}\mathbf{u}$ doğrusuna $A$'nın **dönme ekseni** (axis of rotation) denir ve $\theta$ onun açısıdır.
 :::
 
-@fig:isp-euler içindeki resim bu türden bir dönmeyi gösterir. İspatın ikinci bir sonucu daha vardır. Boyut tek olduğunda aynı determinant hilesi $1$ özdeğerini bulur, bu yüzden $\mathbb{R}^3$'ün bir dönmesi her zaman bir doğruyu sabit bırakır. $\mathbb{R}^2$ ve $\mathbb{R}^4$'te ise yalnızca $0$'ı sabit bırakabilir.
+@fig:isp-euler içindeki resim bu türden bir dönmeyi gösterir. İspatın ikinci bir sonucu daha vardır. Boyut tek sayı olduğunda aynı determinant hilesi $1$ özdeğerini bulur, bu yüzden $\mathbb{R}^3$'ün bir dönmesi her zaman bir doğruyu sabit bırakır. $\mathbb{R}^2$ ve $\mathbb{R}^4$'te ise yalnızca $0$'ı sabit bırakabilir.
 
 ::: figure fig:isp-euler {fig=g2-isp-euler width=0.55}
 Uzayın $\mathbb{R}\mathbf{u}$ ekseni çevresinde bir dönmesi. $\mathbf{u}$'ya dik düzlem kendi içinde $\theta$ açısı kadar döner ve bir $x$ noktası eksen çevresindeki bir çember üzerinde $Ax$ noktasına gider.
@@ -84,11 +84,11 @@ Demek ki her dönme, ekseninden geçen ve aralarındaki açı kendi açısının
 ## Sınıflandırma
 
 ::: theorem thm:isp-classification (Uzayın izometrilerinin sınıflandırılması)
-Uzayın yön koruyan her izometrisi özdeşlik, öteleme, bir doğru çevresinde dönme ya da vida hareketidir. Yön değiştiren her izometri, bir düzleme göre yansıma, kayan yansıma ya da dönel yansımadır.
+Uzayın yön koruyan her izometrisi birim dönüşüm, öteleme, bir doğru çevresinde dönme ya da vida hareketidir. Yön değiştiren her izometri, bir düzleme göre yansıma, kayan yansıma ya da dönel yansımadır.
 :::
 
 ::: proof
-$f(x) = Ax + b$ olsun. Önce $A$ yön koruyan olsun. $A = I$ ise $f$ özdeşlik ya da ötelemedir. Aksi hâlde @thm:isp-euler gereğince $\theta \ne 0$ olmak üzere $A = R_{\mathbf{u}, \theta}$. $b = t\mathbf{u} + b_\perp$ yazın, burada $b_\perp$, $\mathbf{u}^\perp$ içindedir. $\mathbf{u}^\perp$ üzerinde $I - A$ tersinirdir, dolayısıyla $\mathbf{u}^\perp$ içinde $c - Ac = b_\perp$ olan bir $c$ vardır. O zaman
+$f(x) = Ax + b$ olsun. Önce $A$ yön koruyan olsun. $A = I$ ise $f$ birim dönüşüm ya da ötelemedir. Aksi hâlde @thm:isp-euler gereğince $\theta \ne 0$ olmak üzere $A = R_{\mathbf{u}, \theta}$. $b = t\mathbf{u} + b_\perp$ yazın, burada $b_\perp$, $\mathbf{u}^\perp$ içindedir. $\mathbf{u}^\perp$ üzerinde $I - A$ tersinirdir, dolayısıyla $\mathbf{u}^\perp$ içinde $c - Ac = b_\perp$ olan bir $c$ vardır. O zaman
 $$f(x) = A(x - c) + c + t\mathbf{u}.$$
 $x \mapsto A(x - c) + c$ dönüşümü, $c$'den geçen ve yönü $\mathbf{u}$ olan doğru çevresinde dönmedir. $t = 0$ ise bu $f$'dir. $t \ne 0$ ise $f$, bu dönmenin ardından eksen boyunca $t\mathbf{u}$ kadar ötelemedir, yani bir vida hareketidir.
 

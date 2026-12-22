@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - her izometriyi en çok üç yansımanın çarpımı olarak yazmak ve onu izine göre sınıflandırmak;
 - bir hiperbolik üçgeni çözmek ve açı toplamının $\pi$'den küçük olduğunu ispatlamak;
 - bir noktadan geçip verilen bir doğruyu kesmeyen doğruları bulmak ve paralellik açısını hesaplamak;
-- paralellik aksiyomunun bir Hilbert düzleminin öteki aksiyomlarından bağımsız olduğunu açıklamak.
+- paralellik aksiyomunun bir Hilbert düzleminin öteki aksiyomlarından neden bağımsız olduğunu açıklamak.
 
 ## Ön koşullar
 

@@ -13,11 +13,11 @@ Bir program, bir izometriyi @thm:ipl-affine teoremindeki $(A, b)$ ikilisi olarak
 ::: algorithm alg:ipl-classify (Bir izometrinin türü)
 Girdi: $A$ matrisi $O(2)$ içinde olan bir $f(x) = Ax + b$ izometrisi. Çıktı: @thm:ipl-chasles teoremine göre türü.
 
-1. $\det A = 1$ ise: $A \ne I$ olduğunda dönmeyi, $b = 0$ olduğunda özdeşliği, aksi hâlde ötelemeyi döndürün.
+1. $\det A = 1$ ise: $A \ne I$ olduğunda dönmeyi, $b = 0$ olduğunda birim dönüşümü, aksi hâlde ötelemeyi döndürün.
 2. $\det A = -1$ ise: $Ab + b = 0$ olduğunda yansımayı, aksi hâlde kayan yansımayı döndürün.
 :::
 
-2\. adım $f$'nin karesini kullanır. Yön değiştiren bir $f$ için $A$ matrisi bir $S_\varphi$'dir ve $S_\varphi^2 = I$ olduğundan $f(f(x)) = x + (Ab + b)$ olur. Bir yansımanın karesi özdeşliktir. $\mathbf{v}$ vektörlü bir kayan yansımanın karesi ise $\tau_{2\mathbf{v}}$'dir ve bu özdeşlik değildir.
+2\. adım $f$'nin karesini kullanır. Yön değiştiren bir $f$ için $A$ matrisi bir $S_\varphi$'dir ve $S_\varphi^2 = I$ olduğundan $f(f(x)) = x + (Ab + b)$ olur. Bir yansımanın karesi birim dönüşümdür. $\mathbf{v}$ vektörlü bir kayan yansımanın karesi ise $\tau_{2\mathbf{v}}$'dir ve bu birim dönüşüm değildir.
 
 ```go file=examples/G2/isom/isom.go region=classify
 // Classify returns the type of the isometry f, by the theorem of Chasles.
@@ -70,7 +70,7 @@ func Decompose(f Isometry) []Isometry {
 }
 ```
 
-Liste olabildiğince kısadır. $f$ bir yansıma ise ve $f(O) \ne O$ ise, $f$'nin aynası $O$ ile $f(O)$'nun orta dikmesidir. Bu yüzden ilk adım $f$'nin kendisini bulur ve durur. Aynısı sonraki adımlar için de geçerlidir. Yön koruyan ve özdeşlikten farklı bir $f$ için, @cor:ipl-orientation gereğince çift sayıda yansıma, yani iki yansıma bulunur. Bir kayan yansıma üç yansıma alır ve @sec:ipl-classification kısmındaki tabloya göre bu en azdır.
+Liste olabildiğince kısadır. $f$ bir yansıma ise ve $f(O) \ne O$ ise, $f$'nin aynası $O$ ile $f(O)$'nun orta dikmesidir. Bu yüzden ilk adım $f$'nin kendisini bulur ve durur. Aynısı sonraki adımlar için de geçerlidir. Yön koruyan ve birim dönüşümden farklı bir $f$ için, @cor:ipl-orientation gereğince çift sayıda yansıma, yani iki yansıma bulunur. Bir kayan yansıma üç yansıma alır ve @sec:ipl-classification kısmındaki tabloya göre bu en azdır.
 
 Paketin test dosyası, iki algoritmayı da @thm:ipl-chasles teoremindeki her tür üzerinde kontrol eder. Ayrıca küçük tam sayı verileriyle, en çok altı yansımanın $200$ rastgele çarpımını oluşturur. Her çarpım için matrisin ortogonal olduğunu, determinantın @cor:ipl-orientation sonucundaki işarete sahip olduğunu ve `Decompose` yansımalarının çarpıldığında dönüşümü geri verdiğini kontrol eder.
 

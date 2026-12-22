@@ -43,7 +43,7 @@ $p$, $q$, $r$, $\mathbb{U}$ içindeki köşeler olsun. @prop:pdh-three-points is
 :::
 
 ::: figure fig:pdh-ideal {fig=g2-pdh-ideal width=0.62}
-$\mathbb{U}$ içinde köşeleri $-1$, $1$ ve $\infty$ olan ideal üçgen (taralı). Sonsuza uzanır ama alanı $\int_{-1}^{1} dx / \sqrt{1 - x^2} = \pi$'dir.
+$\mathbb{U}$ içinde köşeleri $-1$, $1$ ve $\infty$ olan ideal üçgen (gölgeli). Sonsuza uzanır ama alanı $\int_{-1}^{1} dx / \sqrt{1 - x^2} = \pi$'dir.
 :::
 
 Bir ideal üçgenin küçültülebilecek açısı yoktur, bu yüzden $\pi$ bir üçgenin alabileceği en büyük alandır.
@@ -67,7 +67,7 @@ olur ve bu, ancak ve ancak $1/p + 1/q < 1/2$ ise pozitiftir.
 
 Tersine, $1/p + 1/q < 1/2$ olsun. O zaman $\pi/p + \pi/q < \pi/2$ olur, dolayısıyla $\tan(\pi/p) \tan(\pi/q) < 1$ olur ve $\cosh R = \cot(\pi/p) \cot(\pi/q)$ olan bir $R > 0$ vardır. $\mathbb{D}$ içinde $0$'a uzaklığı $R$ olan $p$ tane $V_k = \tanh(R/2) e^{2\pi i k/p}$ noktası alın ve onları sırayla doğru parçalarıyla birleştirin. $M$, $V_0 V_1$'in orta noktası olsun. $OM$ doğrusuna göre yansıma $V_0$ ile $V_1$'in yerini değiştirir, bu yüzden $O M V_0$ üçgeninin $M$'deki açısı dik açıdır ve $O$'daki açısı $\pi/p$'dir. $\theta$, bu üçgenin $V_0$'daki açısı olsun. Dik açı $O V_0$ kenarının karşısında olmak üzere açılar için kosinüs teoremi (@thm:hyb-dual-law-cosines) şunu verir:
 $$0 = -\cos \frac{\pi}{p} \cos \theta + \sin \frac{\pi}{p} \sin \theta \cosh R,$$
-dolayısıyla $\cot \theta = \tan(\pi/p) \cosh R = \cot(\pi/q)$ ve $\theta = \pi/q$ olur. Demek ki çokgenin açıları $2\pi/q$'dur. $0$ etrafında $2\pi/p$ kadar dönmeler ve kenarlarına göre yansımalar bir izometri grubu üretir. Poincaré'nin çokgen teoremi [@poincare1882; @ratcliffe2019], çokgenin bu grup altındaki görüntülerinin $\mathbb{D}$'yi kapladığını ve yalnızca kenarlarda ve köşelerde buluştuğunu gösterir. Bu teoremi burada ispatlamıyoruz. @fig:pdh-opening içindeki resim $\{7, 3\}$ durumunu gösterir.
+dolayısıyla $\cot \theta = \tan(\pi/p) \cosh R = \cot(\pi/q)$ ve $\theta = \pi/q$ olur. Demek ki çokgenin açıları $2\pi/q$'dur. $0$ etrafında $2\pi/p$ kadar dönmeler ve çokgenin kenarlarına göre yansımalar bir izometri grubu üretir. Poincaré'nin çokgen teoremi [@poincare1882; @ratcliffe2019], çokgenin bu grup altındaki görüntülerinin $\mathbb{D}$'yi kapladığını ve yalnızca kenarlarda ve köşelerde buluştuğunu gösterir. Bu teoremi burada ispatlamıyoruz. @fig:pdh-opening içindeki resim $\{7, 3\}$ durumunu gösterir.
 :::
 
 $\{7, 3\}$ için formül $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$ verir, yani $R \approx 0.621$ olur ve köşeler $|z| = \tanh(R/2) \approx 0.301$ çemberi üzerindedir. Her karonun alanı $5\pi - 14\pi/3 = \pi/3$'tür. Düzlemde aynı açı sayımı $1/p + 1/q = 1/2$ koşulunu ve $\{3, 6\}$, $\{4, 4\}$ ve $\{6, 3\}$ biçimindeki üç döşemeyi verir.

@@ -30,7 +30,7 @@ Satranç tahtası kafesinin $(1, 1)$, $(1, -1)$ tabanı indirgenmiştir. $\mathb
 :::
 
 ::: proof
-(1) Herhangi bir tabandan başlayın. $\mathbf{v}$ daha kısaysa $\mathbf{u}$ ile $\mathbf{v}$'yi değiştirin. $k$, $\mathbf{u} \cdot \mathbf{v} / \lVert \mathbf{u} \rVert^2$ sayısına en yakın tam sayı olsun ve $\mathbf{v}$ yerine $\mathbf{v} - k\mathbf{u}$ yazın. Bu yine bir tabandır ve artık $|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2 / 2$ olur. $\lVert \mathbf{v} \rVert \ge \lVert \mathbf{u} \rVert$ ise taban indirgenmiştir. Değilse yerlerini değiştirin ve işlemi tekrarlayın. Her değiştirme $\mathbf{u}$'yu kesin olarak kısaltır ve bir daire $\Lambda$'nın yalnızca sonlu sayıda vektörünü içerir, bu yüzden işlem durur.
+(1) Herhangi bir tabandan başlayın. $\mathbf{v}$ daha kısaysa $\mathbf{u}$ ile $\mathbf{v}$'nin yerini değiştirin. $k$, $\mathbf{u} \cdot \mathbf{v} / \lVert \mathbf{u} \rVert^2$ sayısına en yakın tam sayı olsun ve $\mathbf{v}$ yerine $\mathbf{v} - k\mathbf{u}$ yazın. Bu yine bir tabandır ve artık $|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2 / 2$ olur. $\lVert \mathbf{v} \rVert \ge \lVert \mathbf{u} \rVert$ ise taban indirgenmiştir. Değilse yerlerini değiştirin ve işlemi tekrarlayın. Her yer değiştirme $\mathbf{u}$'yu kesin olarak kısaltır ve bir disk $\Lambda$'nın yalnızca sonlu sayıda vektörünü içerir, bu yüzden işlem durur.
 
 (2) $a$ ve $b$ tam sayı olmak üzere $\mathbf{w} = a\mathbf{u} + b\mathbf{v}$ olsun. $2|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2$ koşulundan şunu elde ederiz:
 $$\lVert \mathbf{w} \rVert^2 = a^2 \lVert \mathbf{u} \rVert^2 + 2ab\, \mathbf{u} \cdot \mathbf{v} + b^2 \lVert \mathbf{v} \rVert^2 \ge (a^2 - |ab|) \lVert \mathbf{u} \rVert^2 + b^2 \lVert \mathbf{v} \rVert^2.$$
@@ -38,7 +38,7 @@ $b \ne 0$ olsun. $|a| \ge |b|$ ise sağ taraf en az $b^2 \lVert \mathbf{v} \rVer
 :::
 
 ::: example ex:wpg-reduce (Elle indirgenen bir taban)
-$\mathbf{u} = (5, 3)$ ve $\mathbf{v} = (8, 5)$ alın. O zaman $\mathbf{u} \cdot \mathbf{v} / \lVert \mathbf{u} \rVert^2 = 55/34$ olur, yani $k = 2$ ve $\mathbf{v} - 2\mathbf{u} = (-2, -1)$ bulunur. Bu vektör $\mathbf{u}$'dan kısadır, bu yüzden yerlerini değiştiririz: $\mathbf{u} = (-2, -1)$, $\mathbf{v} = (5, 3)$. Şimdi oran $-13/5$, $k = -3$ ve $\mathbf{v} + 3\mathbf{u} = (-1, 0)$ olur. Yine değiştirin: $\mathbf{u} = (-1, 0)$, $\mathbf{v} = (-2, -1)$. Oran $2$ ve $\mathbf{v} - 2\mathbf{u} = (0, -1)$ olur, bu da $\mathbf{u}$'dan kısa değildir. $(-1, 0)$, $(0, -1)$ indirgenmiş tabanı kafesin $\mathbb{Z}^2$ olduğunu gösterir. Bu, $\det(\mathbf{u}, \mathbf{v}) = 25 - 24 = 1$ ile uyuşur.
+$\mathbf{u} = (5, 3)$ ve $\mathbf{v} = (8, 5)$ alın. O zaman $\mathbf{u} \cdot \mathbf{v} / \lVert \mathbf{u} \rVert^2 = 55/34$ olur, yani $k = 2$ ve $\mathbf{v} - 2\mathbf{u} = (-2, -1)$ bulunur. Bu vektör $\mathbf{u}$'dan kısadır, bu yüzden yerlerini değiştiririz: $\mathbf{u} = (-2, -1)$, $\mathbf{v} = (5, 3)$. Şimdi oran $-13/5$, $k = -3$ ve $\mathbf{v} + 3\mathbf{u} = (-1, 0)$ olur. Yerlerini yine değiştirin: $\mathbf{u} = (-1, 0)$, $\mathbf{v} = (-2, -1)$. Oran $2$ ve $\mathbf{v} - 2\mathbf{u} = (0, -1)$ olur, bu da $\mathbf{u}$'dan kısa değildir. $(-1, 0)$, $(0, -1)$ indirgenmiş tabanı kafesin $\mathbb{Z}^2$ olduğunu gösterir. Bu, $\det(\mathbf{u}, \mathbf{v}) = 25 - 24 = 1$ ile uyuşur.
 :::
 
 İndirgenmiş bir taban bize kafesin grubunu söyler. @fig:wpg-lattices içindeki resim beş durumu gösteriyor.
@@ -54,7 +54,7 @@ $\mathbf{u}, \mathbf{v}$, bir $\Lambda$ düzlem kafesinin indirgenmiş bir taban
 | kare | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ ve $\mathbf{u} \cdot \mathbf{v} = 0$ | $D_4$ |
 | altıgen | $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ ve $2\lvert \mathbf{u} \cdot \mathbf{v} \rvert = \lVert \mathbf{u} \rVert^2$ | $D_6$ |
 
-Dikdörtgensel durumda $\Lambda$'nın, $H(\Lambda)$'nın aynalarındaki vektörlerden oluşan bir tabanı vardır. Merkezli dikdörtgen durumda $\Lambda$'nın aynalar üzerindeki vektörleri, yalnızca indeksi $2$ olan bir alt grubu gerer.
+Dikdörtgen durumda $\Lambda$'nın, $H(\Lambda)$'nın aynalarındaki vektörlerden oluşan bir tabanı vardır. Merkezli dikdörtgen durumda $\Lambda$'nın aynalar üzerindeki vektörleri, yalnızca indeksi $2$ olan bir alt grubu gerer.
 :::
 
 ::: proof
@@ -68,7 +68,7 @@ $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ olsun. $2\mathbf{u} \cdot 
 :::
 
 ::: figure fig:wpg-lattices {fig=g2-wpg-lattices width=1}
-Düzlem kafeslerinin beş tipi. Her panelde iki ok indirgenmiş bir tabanı gösterir ve taralı paralelkenar bu tabanın gerdiği hücredir.
+Düzlem kafeslerinin beş tipi. Her panelde iki ok indirgenmiş bir tabanı gösterir ve gölgeli paralelkenar bu tabanın gerdiği hücredir.
 :::
 
 ::: definition def:wpg-lattice-type (Kafes tipi)

@@ -16,7 +16,7 @@ $$\sigma(x) = \frac{x_1 + i x_2}{1 + x_3}.$$
 
 $\sigma(x)$ noktası, @fig:pdh-projection içindeki resimde olduğu gibi, $(0, 0, -1)$ noktasından $x$ noktasına giden doğru parçasının $x_3 = 0$ düzlemini kestiği noktadır. $x_3 \ge 1$ ve $x_1^2 + x_2^2 = x_3^2 - 1$ olduğundan $|\sigma(x)|^2 = (x_3 - 1)/(x_3 + 1) < 1$ olur. Dönüşüm $\mathbb{D}$ üzerine birebir örtendir ve tersi şudur:
 $$\sigma^{-1}(z) = \frac{1}{1 - |z|^2} \big( 2 \operatorname{Re} z, \ 2 \operatorname{Im} z, \ 1 + |z|^2 \big).$$
-Bunu test etmek için sağdaki vektörün $\langle x, x \rangle = (4|z|^2 - (1 + |z|^2)^2)/(1 - |z|^2)^2 = -1$ ve $x_3 > 0$ koşullarını sağladığına ve $1 + x_3 = 2/(1 - |z|^2)$ olduğuna dikkat edin.
+Bunu kontrol etmek için sağdaki vektörün $\langle x, x \rangle = (4|z|^2 - (1 + |z|^2)^2)/(1 - |z|^2)^2 = -1$ ve $x_3 > 0$ koşullarını sağladığına ve $1 + x_3 = 2/(1 - |z|^2)$ olduğuna dikkat edin.
 
 ::: figure fig:pdh-projection {fig=g2-pdh-projection width=0.62}
 Hiperboloidin $x_2 = 0$ kesiti. $(0, 0, -1)$ noktasından $\mathbf{H}^2$ üzerindeki bir $x$ noktasına çizilen doğru parçası, $x_3 = 0$ düzlemini birim diskin içinde $\sigma(x)$ noktasında keser. Hiperboloit üzerinde uzaktaki noktalar birim çembere yakın bir yere gider, asimptotlar ise çemberin $\pm 1$ noktalarına gider.
@@ -62,7 +62,7 @@ $C_n$, $0$'dan geçen bir doğruysa $\iota$ bir Öklid yansımasıdır ve $|z|$ 
 $$1 - |\iota z|^2 = \frac{\rho^2 (1 - |z|^2)}{|z - a|^2}, \qquad |\iota z - \iota w| = \frac{\rho^2 |z - w|}{|z - a| \, |w - a|}.$$
 İkinci özdeşlik, $\iota z - \iota w = \rho^2 (\overline{w} - \overline{z}) / ((\overline{z} - \overline{a})(\overline{w} - \overline{a}))$ olduğu için doğrudur. Birincisi, $\iota$'nın $\mathbb{D}$'yi kendi üzerine götürdüğünü gösterir. İkisini de @prop:pdh-distance-disc önermesinde yerine koyun: $\rho^2$, $|z - a|$ ve $|w - a|$ çarpanları sadeleşir, dolayısıyla $\iota$ uzaklığı korur.
 
-Böylece $f = \sigma^{-1} \iota \sigma$ bir hiperbolik izometridir ve @thm:hyb-isometries gereğince $\mathrm{O}^+(2,1)$ içinde bir $A$ matrisidir. $\iota$, $C_n$'nin her noktasını sabit tuttuğu için $f$ de $L_n$'nin her noktasını sabit tutar. $L_n$ doğrusu $n^{\perp}$ düzlemini gerer, bu yüzden $A$, $n^{\perp}$ düzleminin her noktasını sabit tutar ve $n$'yi $n^{\perp}$'ye dik bir birim vektöre, yani $n$ ya da $-n$'ye götürür. İlk durumda $A = I$ olur, ama $\iota$, $\mathbb{D}$ üzerinde özdeşlik dönüşümü değildir. Demek ki $A n = -n$ ve $A = r_n$ olur.
+Böylece $f = \sigma^{-1} \iota \sigma$ bir hiperbolik izometridir ve @thm:hyb-isometries gereğince $\mathrm{O}^+(2,1)$ içinde bir $A$ matrisidir. $\iota$, $C_n$'nin her noktasını sabit tuttuğu için $f$ de $L_n$'nin her noktasını sabit tutar. $L_n$ doğrusu $n^{\perp}$ düzlemini gerer, bu yüzden $A$, $n^{\perp}$ düzleminin her noktasını sabit tutar ve $n$'yi $n^{\perp}$'ye dik bir birim vektöre, yani $n$ ya da $-n$'ye götürür. İlk durumda $A = I$ olur, ama $\iota$, $\mathbb{D}$ üzerinde birim dönüşüm değildir. Demek ki $A n = -n$ ve $A = r_n$ olur.
 :::
 
 @thm:hyb-three-reflections gereğince $\mathbb{D}$'nin her izometrisi, birim çembere dik çemberlere göre en çok üç evirtimin çarpımıdır, bu yüzden bir Möbius ya da anti-Möbius dönüşümüdür (@thm:pdh-inversive-mobius). Bu dönüşümler Öklid açılarını korur ve @def:hyb-angle tanımındaki hiperbolik açıları da verir. $e_3$ noktasında yönü $u$ olan doğru parçası $\cosh t \, e_3 + \sinh t \, u$ olur ve $\sigma$ onu $\tanh(t/2) (u_1 + i u_2)$ yarıçapına götürür. Demek ki $0$ noktasında iki doğru parçası arasındaki hiperbolik açı, onların Öklid açısıdır. Bir izometri her noktayı $0$'a götürür (@lem:hyb-transitive) ve iki tür açıyı da korur, dolayısıyla $\mathbb{D}$'nin her noktasında hiperbolik açı Öklid açısına eşittir.
@@ -84,7 +84,7 @@ $g(z) = e^{i\theta} \overline{z}$ durumu ikinci biçimi verir. Birinci türdeki 
 :::
 
 ::: example ex:pdh-disc-distance (Diskte bir uzaklık)
-$z = 1/2$ ve $w = i/2$ için $|z - w|^2 = 1/2$ ve $1 - |z|^2 = 1 - |w|^2 = 3/4$ olur. Buradan $\cosh d = 1 + 1/(9/16) = 25/9$ ve $d \approx 1.681$ çıkar. Bunu Bölüm 10 ile test edebiliriz. İki noktanın her biri $0$'a $\ln 3$ uzaklıktadır ve $0$ noktasındaki açı $\pi/2$'dir, çünkü $0$ noktasında hiperbolik açı Öklid açısıdır. Dolayısıyla hiperbolik Pisagor teoremi (@thm:hyb-pythagoras) de $\cosh d = \cosh^2(\ln 3) = (5/3)^2 = 25/9$ verir.
+$z = 1/2$ ve $w = i/2$ için $|z - w|^2 = 1/2$ ve $1 - |z|^2 = 1 - |w|^2 = 3/4$ olur. Buradan $\cosh d = 1 + 1/(9/16) = 25/9$ ve $d \approx 1.681$ çıkar. Bunu Bölüm 10 ile kontrol edebiliriz. İki noktanın her biri $0$'a $\ln 3$ uzaklıktadır ve $0$ noktasındaki açı $\pi/2$'dir, çünkü $0$ noktasında hiperbolik açı Öklid açısıdır. Dolayısıyla hiperbolik Pisagor teoremi (@thm:hyb-pythagoras) de $\cosh d = \cosh^2(\ln 3) = (5/3)^2 = 25/9$ verir.
 :::
 
 ::: check chk:pdh-disc

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbf{P}^2(F)$ düzlemi, yalnızca noktaları, doğruları ve gelişi kullanan üç özelliği vardır. Bölüm 1'de geliş geometrileri için yapıldığı gibi bunları aksiyom olarak alırız.
+$\mathbf{P}^2(F)$ düzleminin, yalnızca noktaları, doğruları ve gelişi kullanan üç özelliği vardır. Bölüm 1'de geliş geometrileri için yapıldığı gibi bunları aksiyom olarak alırız.
 
 ::: definition def:rpp-projective-plane (Projektif düzlem)
 Bir **projektif düzlem** (projective plane), bir nokta kümesi, bir doğru kümesi ve “$P$ noktası $\ell$ doğrusu üzerindedir” bağıntısından oluşur ve şu koşulları sağlar:

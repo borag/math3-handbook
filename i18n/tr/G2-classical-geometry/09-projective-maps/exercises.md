@@ -19,7 +19,7 @@ $(2, 0)$ noktasının birim çembere göre kutup doğrusunu bulun. Bu doğrunun 
 :::
 
 ::: exercise exr:pmap-six-values-example {level=2}
-$\mathbb{C}$ içinde hangi $\lambda \ne 0, 1$ değerleri için @thm:pmap-six-values teoremindeki altı değerin hepsi farklı değildir? Bu değerlerden hangileri gerçektir?
+$\mathbb{C}$ içinde hangi $\lambda \ne 0, 1$ değerleri için @thm:pmap-six-values teoremindeki altı değerin en az ikisi birbirine eşittir? Bu değerlerden hangileri gerçektir?
 :::
 
 ::: exercise exr:pmap-fourth-harmonic {level=2}
@@ -67,7 +67,7 @@ Bir koniğin altı farklı noktası, her sırayla alındığında $6!$ altıgen 
 :::
 
 ::: exercise exr:pmap-von-staudt {level=4 source=staudt1847}
-Von Staudt, gerçek doğrunun bir projektivitesini, harmonik dörtlüleri harmonik dörtlülere götüren birebir örten bir dönüşüm olarak tanımladı. $f$, $\mathbf{P}^1(\mathbb{R})$'nin $f(\infty) = \infty$, $f(0) = 0$ ve $f(1) = 1$ olan böyle bir birebir örten dönüşümü olsun. $f$'nin orta noktaları orta noktalara götürdüğünü göstermek için @ex:pmap-midpoint örneğini kullanın ve $f(x + y) = f(x) + f(y)$ eşitliğini çıkarın. $x > 0$ için $(x, -x; 1, x^2)$ harmonik dörtlüsünü kullanarak $f(x^2) = f(x)^2$ olduğunu gösterin. $f$'nin $\mathbb{R}$'deki sıralamayı koruduğu ve dolayısıyla $f$'nin özdeşlik dönüşümü olduğu sonucuna varın.
+Von Staudt, gerçek doğrunun bir projektivitesini, harmonik dörtlüleri harmonik dörtlülere götüren birebir örten bir dönüşüm olarak tanımladı. $f$, $\mathbf{P}^1(\mathbb{R})$'nin $f(\infty) = \infty$, $f(0) = 0$ ve $f(1) = 1$ olan böyle bir birebir örten dönüşümü olsun. $f$'nin orta noktaları orta noktalara götürdüğünü göstermek için @ex:pmap-midpoint örneğini kullanın ve $f(x + y) = f(x) + f(y)$ eşitliğini çıkarın. $x > 0$ için $(x, -x; 1, x^2)$ harmonik dörtlüsünü kullanarak $f(x^2) = f(x)^2$ olduğunu gösterin. $f$'nin $\mathbb{R}$'deki sıralamayı koruduğu ve dolayısıyla $f$'nin birim dönüşüm olduğu sonucuna varın.
 :::
 
 ::: exercise exr:pmap-poncelet-reciprocal {level=4 source=poncelet1822}

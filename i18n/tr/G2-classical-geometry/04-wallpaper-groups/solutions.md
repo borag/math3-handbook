@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:wpg-discrete
-1. Hayır. $O$ noktasının $(t, 0)$ görüntüleri $x$ eksenini doldurur, bu yüzden $O$ merkezli her dairede bunların sonsuz tanesi bulunur.
+1. Hayır. $O$ noktasının $(t, 0)$ görüntüleri $x$ eksenini doldurur, bu yüzden $O$ merkezli her diskte bunların sonsuz tanesi bulunur.
 2. @prop:ipl-conjugation gereğince bu eleman $\tau_{-(2, 0)} = \tau_{(-2, 0)}$ olur.
 3. İkisi için de evet. Yarım dönüş $[m, m + 1] \times [n, n + 1]$ karosunu $[-m - 1, -m] \times [-n - 1, -n]$ karosuna götürür ve $(-m - 1) + (-n - 1)$ sayısı $m + n$ ile aynı paritededir. $(2, 0)$ vektörünün bileşenleri toplamı çifttir.
 :::
@@ -70,7 +70,7 @@ $n = 2$, $3$ ve $6$ için. @thm:wpg-five-lattices gereğince $H(\Lambda_6) = D_6
 :::
 
 ::: solution exr:wpg-reduce-hand
-Burada $\mathbf{u} \cdot \mathbf{v} / \lVert \mathbf{u} \rVert^2 = 63/37$ olur, yani $k = 2$ ve $\mathbf{v} - 2\mathbf{u} = (-2, 1)$ daha kısadır. Yer değiştirin: $\mathbf{u} = (-2, 1)$, $\mathbf{v} = (6, 1)$. Şimdi oran $-11/5$, $k = -2$ ve $\mathbf{v} + 2\mathbf{u} = (2, 3)$ olur ve $13 \ge 5$. İndirgenmiş taban $(-2, 1)$, $(2, 3)$'tür. $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ ve $2\lvert\mathbf{u} \cdot \mathbf{v}\rvert = 2$ sayısı ne $0$ ne de $5$ olduğundan kafes eğiktir. Alanı $\lvert 6 \cdot 3 - 1 \cdot 10 \rvert = 8$'dir.
+Burada $\mathbf{u} \cdot \mathbf{v} / \lVert \mathbf{u} \rVert^2 = 63/37$ olur, yani $k = 2$ ve $\mathbf{v} - 2\mathbf{u} = (-2, 1)$ daha kısadır. Yerlerini değiştirin: $\mathbf{u} = (-2, 1)$, $\mathbf{v} = (6, 1)$. Şimdi oran $-11/5$, $k = -2$ ve $\mathbf{v} + 2\mathbf{u} = (2, 3)$ olur ve $13 \ge 5$. İndirgenmiş taban $(-2, 1)$, $(2, 3)$'tür. $\lVert \mathbf{u} \rVert < \lVert \mathbf{v} \rVert$ ve $2\lvert\mathbf{u} \cdot \mathbf{v}\rvert = 2$ sayısı ne $0$ ne de $5$ olduğundan kafes eğiktir. Alanı $\lvert 6 \cdot 3 - 1 \cdot 10 \rvert = 8$'dir.
 :::
 
 ::: solution exr:wpg-p4g-point-group

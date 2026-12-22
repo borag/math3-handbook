@@ -36,7 +36,7 @@ Yalnızca doğrular arasındaki açı ve aralarındaki uzaklık önemlidir. Bu y
 Bir $\ell$ doğrusu ve $\ell$'ye paralel bir $\mathbf{v} \ne 0$ vektörü için $\tau_{\mathbf{v}} \sigma_\ell$ dönüşümüne **kayan yansıma** (glide reflection) denir. $\ell$ doğrusu onun [eksen]{.idx sub="kayan yansımanın"}idir.
 :::
 
-$\mathbf{v}$, $\ell$'ye paralel olduğunda $\sigma_\ell(x + \mathbf{v}) = \sigma_\ell(x) + \mathbf{v}$ olduğundan yansıma ile öteleme değişmelidir. Kayan yansımanın sabit noktası yoktur, çünkü $\ell$ üzerindeki her noktayı $\mathbf{v}$ kadar, diğer her noktayı da $\ell$'nin karşı tarafına taşır. Karesi $\tau_{2\mathbf{v}}$ ötelemesidir. Kumdaki bir ayak izi dizisi, @fig:ipl-glide içindeki resimde olduğu gibi, bir kayan yansımanın örüntüsüdür.
+$\mathbf{v}$, $\ell$'ye paralel olduğunda $\sigma_\ell(x + \mathbf{v}) = \sigma_\ell(x) + \mathbf{v}$ olduğundan yansıma ile öteleme değişmelidir. Kayan yansımanın sabit noktası yoktur, çünkü $\ell$ üzerindeki her noktayı $\mathbf{v}$ kadar, diğer her noktayı da $\ell$'nin karşı tarafına taşır. Karesi $\tau_{2\mathbf{v}}$ ötelemesidir. Kumdaki bir ayak izi dizisi, @fig:ipl-glide içindeki resimde olduğu gibi, bir kayan yansımanın desenidir.
 
 ::: figure fig:ipl-glide {fig=g2-ipl-glide width=0.85}
 $g$ kayan yansımasının $\ell$ ekseni boyunca ayak izleri. $g$ dönüşümü her sol ayağı bir sonraki sağ ayağa, her sağ ayağı bir sonraki sol ayağa taşır. $g^2$ dönüşümü, her ayağı aynı taraftaki bir sonraki ayağa taşıyan ötelemedir.
@@ -45,7 +45,7 @@ $g$ kayan yansımasının $\ell$ ekseni boyunca ayak izleri. $g$ dönüşümü h
 ::: theorem thm:ipl-chasles (Düzlem izometrilerinin sınıflandırılması)
 Düzlemin her izometrisi aşağıdakilerden biridir, ve yalnızca biridir:
 
-1. özdeşlik dönüşümü;
+1. birim dönüşüm;
 2. $\mathbf{v} \ne 0$ olan bir $\tau_{\mathbf{v}}$ ötelemesi;
 3. $\theta$ sayısı $2\pi$'nin katı olmayan bir $\rho_{P, \theta}$ dönmesi;
 4. bir $\sigma_\ell$ yansıması;
@@ -55,20 +55,20 @@ Düzlemin her izometrisi aşağıdakilerden biridir, ve yalnızca biridir:
 ::: proof
 @thm:ipl-affine gereğince izometriyi $f(x) = Ax + b$ biçiminde yazın.
 
-$f$ yön koruyan olsun. @prop:ipl-o2 gereğince $A = R_\theta$ olur. $R_\theta = I$ ise $f$ özdeşlik dönüşümüdür ya da bir ötelemedir. Aksi halde $\det(I - R_\theta) = 2 - 2\cos\theta > 0$ olur, dolayısıyla $x = R_\theta x + b$ denkleminin tek bir $c$ çözümü vardır. O zaman $b = c - R_\theta c$ ve $f(x) = c + R_\theta(x - c) = \rho_{c, \theta}(x)$ olur.
+$f$ yön koruyan olsun. @prop:ipl-o2 gereğince $A = R_\theta$ olur. $R_\theta = I$ ise $f$ birim dönüşümdür ya da bir ötelemedir. Aksi hâlde $\det(I - R_\theta) = 2 - 2\cos\theta > 0$ olur, dolayısıyla $x = R_\theta x + b$ denkleminin tek bir $c$ çözümü vardır. O zaman $b = c - R_\theta c$ ve $f(x) = c + R_\theta(x - c) = \rho_{c, \theta}(x)$ olur.
 
 $f$ yön değiştiren olsun. @prop:ipl-o2 gereğince $A = S_\varphi$ olur. Bu dönüşüm, $\varphi$ yönündeki $\mathbf{u}$ birim vektörünü sabit bırakır ve $\mathbf{n}$ birim normalini ters çevirir. $b = s\mathbf{u} + t\mathbf{n}$ yazın. $\ell$, $a \in \mathbb{R}$ olmak üzere $a\mathbf{u} + (t/2)\mathbf{n}$ noktalarından oluşan doğru olsun. $(t/2)\mathbf{n}$ noktası $\ell$ üzerindedir ve $\mathbf{n}$, $\ell$'nin bir birim normalidir. Böylece @def:ipl-reflection gereğince şu olur:
 $$\sigma_\ell(x) = x - 2 (x \cdot \mathbf{n}) \mathbf{n} + t\mathbf{n} = Ax + t\mathbf{n},$$
 çünkü $x \mapsto x - 2(x \cdot \mathbf{n})\mathbf{n}$ dönüşümü, $O$ noktasından geçen ve yönü $\mathbf{u}$ olan doğruya göre yansımadır. O zaman $f = \tau_{s\mathbf{u}} \sigma_\ell$ olur. $s = 0$ ise bu bir yansımadır, $s \ne 0$ ise ekseni $\ell$ olan bir kayan yansımadır.
 
-Beş tür, sabit noktaları ve $\det A$'nın işareti bakımından birbirinden ayrılır. Özdeşlik dönüşümü her noktayı, dönme bir noktayı, yansıma bir doğruyu sabit bırakır; öteleme ve kayan yansıma ise hiçbir noktayı sabit bırakmaz. Sabit noktası olmayan iki türden öteleme yön koruyan, kayan yansıma yön değiştirendir.
+Beş tür, sabit noktaları ve $\det A$'nın işareti bakımından birbirinden ayrılır. Birim dönüşüm her noktayı, dönme bir noktayı, yansıma bir doğruyu sabit bırakır; öteleme ve kayan yansıma ise hiçbir noktayı sabit bırakmaz. Sabit noktası olmayan iki türden öteleme yön koruyan, kayan yansıma yön değiştirendir.
 :::
 
 Teorem, 1830'da uzayda katı bir cismin yer değiştirmelerini sınıflandıran Michel Chasles'ın adını taşır [@chasles1830]. Tablo, her türün gerektirdiği yansıma sayısını verir. @cor:ipl-orientation gereğince yön koruyan bir izometri çift sayıda, yön değiştiren bir izometri tek sayıda yansıma ister. Kayan yansımanın sabit noktası olmadığından tek bir yansıma olamaz, bu yüzden üç yansıma gerektirir.
 
 | Tür | Sabit noktalar | $\det A$ | En az yansıma |
 | --- | --- | --- | --- |
-| özdeşlik | hepsi | $1$ | $0$ |
+| birim dönüşüm | hepsi | $1$ | $0$ |
 | öteleme | yok | $1$ | $2$ |
 | dönme | bir tane | $1$ | $2$ |
 | yansıma | bir doğru | $-1$ | $1$ |

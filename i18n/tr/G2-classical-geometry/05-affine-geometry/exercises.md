@@ -35,11 +35,11 @@ $p$ asal sayısı için $|\mathrm{AGL}_1(\mathbb{F}_p)| = p(p - 1)$ olduğunu is
 :::
 
 ::: exercise exr:afg-helly-nonconvex {level=2}
-$\mathbb{R}^2$ içinde, her biri iki dairenin birleşimi olan, her ikisi kesişen ama üçünün ortak noktası olmayan üç küme bulun. Sonra $\mathbb{R}^2$ içinde, her üçü kesişen ama dördünün ortak noktası olmayan dört bağlantılı küme bulun. @thm:afg-helly teoreminin ispatının hangi adımı bozulur?
+$\mathbb{R}^2$ içinde, her biri iki diskin birleşimi olan, her ikisi kesişen ama üçünün ortak noktası olmayan üç küme bulun. Sonra $\mathbb{R}^2$ içinde, her üçü kesişen ama dördünün ortak noktası olmayan dört bağlantılı küme bulun. @thm:afg-helly teoreminin ispatının hangi adımı bozulur?
 :::
 
 ::: exercise exr:afg-fundamental-rationals {level=3}
-$\mathbb{Q}^2$ üzerinde her doğruyu bir doğruya götüren bir birebir örten fonksiyonun afin olduğunu ispatlayın. @thm:afg-fundamental teoreminin ispatını uyarlayın.
+$\mathbb{Q}^2$ üzerinde her doğruyu bir doğrunun üzerine götüren bir birebir örten fonksiyonun afin olduğunu ispatlayın. @thm:afg-fundamental teoreminin ispatını uyarlayın.
 :::
 
 ::: exercise exr:afg-caratheodory {level=3}
@@ -53,15 +53,15 @@ $\mathbb{Q}^2$ üzerinde her doğruyu bir doğruya götüren bir birebir örten 
 :::
 
 ::: exercise exr:afg-f2-bijections {level=3}
-$\mathbb{F}_2^n$ içinde her doğrunun tam iki noktası vardır, bu yüzden her birebir örten fonksiyon doğruları doğrulara götürür.
+$\mathbb{F}_2^n$ içinde her doğrunun tam iki noktası vardır, bu yüzden her birebir örten fonksiyon doğruları doğruların üzerine götürür.
 
 1. $\mathbb{F}_2^2$ üzerindeki her birebir örten fonksiyonun afin olduğunu gösterin.
-2. $\mathbb{F}_2^3$ üzerinde $(0, 0, 0)$ ile $(1, 0, 0)$ noktalarını değiştirip diğer altı noktayı sabit bırakan birebir örten fonksiyonun afin olmadığını gösterin.
-3. @thm:afg-fundamental teoreminin ispatının hangi adımı $\mathbb{F}_2$ üzerinde bozulur? Madde 2'deki fonksiyonun her düzlemi bir düzleme götürmediğini gösterin.
+2. $\mathbb{F}_2^3$ üzerinde $(0, 0, 0)$ ile $(1, 0, 0)$ noktalarının yerini değiştirip diğer altı noktayı sabit bırakan birebir örten fonksiyonun afin olmadığını gösterin.
+3. @thm:afg-fundamental teoreminin ispatının hangi adımı $\mathbb{F}_2$ üzerinde bozulur? Madde 2'deki fonksiyonun her düzlemi bir düzlemin üzerine götürmediğini gösterin.
 :::
 
 ::: exercise exr:afg-helly-discs {level=3 compute=true}
-$m$ rastgele daire çizen ve bu dairelerin her üçünün ortak bir noktası olup olmadığına ve $m$ dairenin hepsinin ortak bir noktası olup olmadığına karar veren bir program yazın. Programı birçok kez çalıştırın ve @thm:afg-helly teoremini kontrol edin.
+$m$ rastgele disk çizen ve bu disklerin her üçünün ortak bir noktası olup olmadığına ve $m$ diskin hepsinin ortak bir noktası olup olmadığına karar veren bir program yazın. Programı birçok kez çalıştırın ve @thm:afg-helly teoremini kontrol edin.
 :::
 
 ::: exercise exr:afg-mobius-areas {level=4 source=mobius1827}
@@ -76,7 +76,7 @@ $X_1$, $X_2$, $X_3$ noktalarının $ABC$ üçgenine göre barisentrik koordinatl
 :::
 
 ::: exercise exr:afg-radon-sharp {level=4 source=radon1921}
-$n + 2$ sayısının olabilecek en küçük sayı olduğunu gösterin: $\mathbb{R}^n$ içindeki $n + 1$ afin bağımsız noktanın Radon ayrımı yoktur. Sonra hiçbir üçü bir doğru üzerinde olmayan düzlemdeki dört noktanın tek bir Radon ayrımı olduğunu ve bunun @fig:afg-radon içindeki (a) ya da (b) biçiminde olduğunu gösterin.
+$n + 2$ sayısının olabilecek en küçük sayı olduğunu gösterin: $\mathbb{R}^n$ içindeki $n + 1$ afin bağımsız noktanın Radon ayrımı yoktur. Sonra düzlemdeki, hiçbir üçü bir doğru üzerinde olmayan dört noktanın tek bir Radon ayrımı olduğunu ve bunun @fig:afg-radon içindeki (a) ya da (b) biçiminde olduğunu gösterin.
 :::
 
 ## Konuşalım

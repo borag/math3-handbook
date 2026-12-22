@@ -11,7 +11,7 @@ $\operatorname{Re} z = 1$ doğrusunun birim çembere göre evirtim altındaki g�
 :::
 
 ::: exercise exr:pdh-distance-disc {level=1}
-$\mathbb{D}$ içinde $d(0, 1/2)$ ve $d(-1/2, 1/2)$ uzaklıklarını bulun. İkincinin birincinin iki katı olduğunu test edin.
+$\mathbb{D}$ içinde $d(0, 1/2)$ ve $d(-1/2, 1/2)$ uzaklıklarını bulun. İkincinin birincinin iki katı olduğunu kontrol edin.
 :::
 
 ::: exercise exr:pdh-distance-half {level=1}
@@ -23,7 +23,7 @@ Bir $\iota$ evirtiminin dört farklı noktayı, çapraz oranı eşlenik olan dö
 :::
 
 ::: exercise exr:pdh-half-turn {level=2}
-$0 < |a| < 1$ ve $h(z) = (a - z)/(1 - \overline{a} z)$ olsun. $h$'nin $0$ ile $a$'nın yerini değiştiren bir $\mathbb{D}$ izometrisi olduğunu ve $h \circ h$'nin özdeşlik dönüşümü olduğunu gösterin. Bu hangi izometridir?
+$0 < |a| < 1$ ve $h(z) = (a - z)/(1 - \overline{a} z)$ olsun. $h$'nin $0$ ile $a$'nın yerini değiştiren bir $\mathbb{D}$ izometrisi olduğunu ve $h \circ h$'nin birim dönüşüm olduğunu gösterin. Bu hangi izometridir?
 :::
 
 ::: exercise exr:pdh-orthogonal-through-two {level=2}

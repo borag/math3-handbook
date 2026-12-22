@@ -13,7 +13,7 @@ Her Hilbert düzleminde geçerli olan teoremlerin incelenmesine **nötr geometri
 Bir üçgenin açılarını toplamak için sayılara ihtiyacımız var. Bir Hilbert düzleminde doğru parçalarını sayılarla ölçmemizi sağlayan özellik şudur.
 
 ::: definition def:hax-archimedes (Arşimet aksiyomu)
-Şu önermeye **Arşimet aksiyomu** (axiom of Archimedes) denir: her $AB$ ve $CD$ doğru parçası için şu özelliği olan bir $n$ doğal sayısı vardır. $A$'dan çıkıp $B$'den geçen ışın üzerine $CD$'ye eş $n$ doğru parçasını art arda koyun; o zaman son uç nokta $B$'nin ötesinde kalır.
+Şu önermeye **Arşimet aksiyomu** (axiom of Archimedes) denir: herhangi iki $AB$ ve $CD$ doğru parçası için şu özelliği olan bir $n$ doğal sayısı vardır. $A$'dan çıkıp $B$'den geçen ışın üzerine $CD$'ye eş $n$ doğru parçasını art arda koyun; o zaman son uç nokta $B$'nin ötesinde kalır.
 :::
 
 Açılar için derece cinsinden bir ölçü sabitleriz. Bir Hilbert düzleminde bir derece ölçüsü, her açıya $(0, 180)$ aralığından bir gerçek sayıyı şu koşullar sağlanacak biçimde verir:

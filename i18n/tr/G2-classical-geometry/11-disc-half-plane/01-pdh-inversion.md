@@ -14,7 +14,7 @@ $$OP \cdot OP' = r^2.$$
 Bu dönüşümü $\iota_C$ ile, $C$'nin merkezi $a$ ve yarıçapı $r$ ise $\iota_{a,r}$ ile gösteririz.
 :::
 
-$C$'nin bir noktası sabit kalır, $C$'nin içindeki bir nokta dışarı gider, $O$'ya yakın bir nokta da çok uzağa gider. $OP' \cdot OP = r^2$ de olduğundan $\iota_C(P') = P$ olur, yani $\iota_C \circ \iota_C$ özdeşlik dönüşümüdür. Merkezin görüntüsü yoktur. Düzleme bir $\infty$ noktası ekler ve $\iota_C(O) = \infty$, $\iota_C(\infty) = O$ alırız. O zaman $\iota_C$, $\mathbb{C} \cup \{ \infty \}$ kümesinin birebir örten bir dönüşümü olur.
+$C$'nin bir noktası sabit kalır, $C$'nin içindeki bir nokta dışarı gider, $O$'ya yakın bir nokta da çok uzağa gider. $OP' \cdot OP = r^2$ de olduğundan $\iota_C(P') = P$ olur, yani $\iota_C \circ \iota_C$ birim dönüşümdür. Merkezin görüntüsü yoktur. Düzleme bir $\infty$ noktası ekler ve $\iota_C(O) = \infty$, $\iota_C(\infty) = O$ alırız. O zaman $\iota_C$, $\mathbb{C} \cup \{ \infty \}$ kümesinin birebir örten bir dönüşümü olur.
 
 ## Formül
 
@@ -60,7 +60,7 @@ Demek ki $w$, $(C, B, A)$ üçlüsünün üzerindedir ve $|B|^2 > CA$ hâlâ ge�
 Böylece $O$ merkezinden geçen bir çember $O$'dan geçmeyen bir doğruya, $O$'dan geçmeyen bir çember $O$'dan geçmeyen bir çembere gider; $O$'dan geçen doğrular ise küme olarak sabit kalır.
 
 ::: figure fig:pdh-inversion {fig=g2-pdh-inversion width=0.62}
-Birim çembere göre evirtim. $P$ noktası ve görüntüsü $P'$, $O$'dan çıkan bir ışın üzerindedir ve $OP \cdot OP' = 1$ olur. $\operatorname{Re} z = 1/2$ doğrusu $O$'dan geçen $|z - 1| = 1$ çemberine gider; $1.6 i$ etrafındaki küçük çember de içeride bir çembere gider.
+Birim çembere göre evirtim. $P$ noktası ve görüntüsü $P'$, $O$'dan çıkan aynı ışın üzerindedir ve $OP \cdot OP' = 1$ olur. $\operatorname{Re} z = 1/2$ doğrusu $O$'dan geçen $|z - 1| = 1$ çemberine gider; $1.6 i$ etrafındaki küçük çember de içeride bir çembere gider.
 :::
 
 ::: example ex:pdh-inversion-line (Bir doğru çember olur)
@@ -116,7 +116,7 @@ $C$, merkezi $O$ olan bir çember olsun.
 
 ::: proof
 1. $D$, $C$'ye dik olsun. @lem:pdh-power-of-point gereğince $O$'nun $D$'ye göre kuvveti $r^2 > 0$'dır, yani $O$, $D$'nin dışındadır. $P$, $D$ üzerinde olsun. $OP$ doğrusu $D$'yi $P$'de ve ikinci bir $Q$ noktasında keser; doğru teğetse $Q = P$ olur. @prop:cir-power gereğince $OP \cdot OQ = r^2$ olur. $O$, $D$'nin dışında olduğundan $Q$, $O$'dan çıkıp $P$'den geçen ışın üzerindedir. Demek ki $Q = \iota_C(P)$ olur ve $\iota_C$, $D$'yi $D$'nin içine götürür. $\iota_C$ kendi tersi olduğundan $D$'yi $D$'nin üzerine götürür.
-2. $D$, $P$ ve $P' = \iota_C(P)$ noktalarından geçsin. $P$ ve $P'$, $O$'dan çıkan bir ışın üzerindedir, dolayısıyla $O$, $D$'nin dışındadır ve @prop:cir-power gereğince $O$'nun kuvveti $OP \cdot OP' = r^2$ olur. Böylece @lem:pdh-power-of-point gereğince $D$, $C$'ye diktir.
+2. $D$, $P$ ve $P' = \iota_C(P)$ noktalarından geçsin. $P$ ve $P'$, $O$'dan çıkan aynı ışın üzerindedir, dolayısıyla $O$, $D$'nin dışındadır ve @prop:cir-power gereğince $O$'nun kuvveti $OP \cdot OP' = r^2$ olur. Böylece @lem:pdh-power-of-point gereğince $D$, $C$'ye diktir.
 :::
 
 ::: figure fig:pdh-orthogonal {fig=g2-pdh-orthogonal width=0.6}
