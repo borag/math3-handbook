@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık fonksiyonların ve operatörlerin normlarını hesaplayabilir, bir normlu uzayın tam ya da refleksif olup olmadığına karar verebilirsiniz. Hahn-Banach teoremini, düzgün sınırlılık ilkesini ve açık dönüşüm teoremini kullanabilir, zayıf ve zayıf-yıldız topolojilerini biliyorsunuz. Bir operatörün spektrumunu hesaplayabilir, Fredholm alternatifini ve kompakt öz-eşlenik operatörler için spektral teoremi ispatlayabilirsiniz. Gelfand dönüşümüyle birlikte Banach cebirleriyle ve dağılımlarla tanıştınız. Bu beceriler birkaç yol açar.
+Artık fonksiyonların ve operatörlerin normlarını hesaplayabilir, bir normlu uzayın tam ya da refleksif olup olmadığına karar verebilirsiniz. Hahn-Banach teoremini, düzgün sınırlılık ilkesini ve açık dönüşüm teoremini kullanabilir, zayıf ve zayıf-yıldız topolojilerini biliyorsunuz. Bir operatörün spektrumunu hesaplayabilir, Fredholm alternatifini ve kompakt öz-eşlenik operatörler için spektral teoremi ispatlayabilirsiniz. Gelfand dönüşümüyle birlikte Banach cebirleriyle ve distribüsyonlarla tanıştınız. Bu beceriler birkaç yol açar.
 
 ## N8 Fourier Analizi
 
-Bölüm 2 bir fonksiyonu ortonormal tabanda açtı, Bölüm 12 ise dağılımları kurdu. N8 ikisini de daha ileri götürür. Fourier dönüşümünün $L^2(\mathbb{R}^n)$ uzayında üniter bir dönüşüm olduğunu söyleyen Plancherel teoremini ispatlar. Dönüşümü, Bölüm 12'deki dağılımlardan daha küçük bir sınıf olan ılımlı dağılımlara genişletir. Ayrıca, Bölüm 11'deki $\ell^1(\mathbb{Z})$ için Gelfand dönüşümünün başlattığı, yerel kompakt değişmeli grupların Pontryagin dualitesini kurar. Bu kitabın yanında N5 Karmaşık Analiz de gerekir.
+Bölüm 2 bir fonksiyonu ortonormal tabanda açtı, Bölüm 12 ise distribüsyonları kurdu. N8 ikisini de daha ileri götürür. Fourier dönüşümünün $L^2(\mathbb{R}^n)$ uzayında üniter bir dönüşüm olduğunu söyleyen Plancherel teoremini ispatlar. Dönüşümü, Bölüm 12'deki distribüsyonlardan daha küçük bir sınıf olan ılımlı distribüsyonlara genişletir. Ayrıca, Bölüm 11'deki $\ell^1(\mathbb{Z})$ için Gelfand dönüşümünün başlattığı, yerel kompakt değişmeli grupların Pontryagin dualitesini kurar. Bu kitabın yanında N5 Karmaşık Analiz de gerekir.
 
 ## N12 Spektral Teori
 
@@ -18,7 +18,7 @@ Bölüm 10 kompakt öz-eşlenik operatörler için spektral teoremi ispatladı. 
 
 ## N9 Kısmi Diferansiyel Denklemler ve N11 Eliptik Denklemler
 
-Bölüm 12 düzlemde Laplace operatörünün esas çözümünü buldu. N9 üç model denklemi, yani Laplace, ısı ve dalga denklemlerini çözer, N11 ise eliptik denklemlerin Sobolev uzaylarındaki zayıf çözümlerini inceler. N11, Kısım 2.7'deki Lax-Milgram teoremini ve Bölüm 9'daki kompakt operatörleri kullanır. N9, N8 ve N4 Adi Diferansiyel Denklemler'den, N11 ise N9'dan başlar.
+Bölüm 12 düzlemde Laplace operatörünün temel çözümünü buldu. N9 üç model denklemi, yani Laplace, ısı ve dalga denklemlerini çözer, N11 ise eliptik denklemlerin Sobolev uzaylarındaki zayıf çözümlerini inceler. N11, Kısım 2.7'deki Lax-Milgram teoremini ve Bölüm 9'daki kompakt operatörleri kullanır. N9, N8 ve N4 Adi Diferansiyel Denklemler'den, N11 ise N9'dan başlar.
 
 ## N15 Çok Değişkenli Karmaşık Analiz
 
@@ -50,4 +50,4 @@ Kapanışın dışındaki üç kitap, Bağlantı kısımlarında bu kitapla bulu
 
 ## Kitaplar
 
-Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations, Bölüm 1-10'un çoğunu aynı düzeyde işler ve Sobolev uzaylarına ve eliptik denklemlere devam eder. Rudin, Functional Analysis, topolojik vektör uzaylarından başlar ve dağılımları, Fourier dönüşümünü, Banach cebirlerini ve bir Hilbert uzayındaki operatörlerin spektral teorisini işler. Lax, Functional Analysis, bu kitapla aynı alanı ve çok daha fazlasını kapsar, analizde ve diferansiyel denklemlerde birçok kullanım gösterir.
+Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations, Bölüm 1-10'un çoğunu aynı düzeyde işler ve Sobolev uzaylarına ve eliptik denklemlere devam eder. Rudin, Functional Analysis, topolojik vektör uzaylarından başlar ve distribüsyonları, Fourier dönüşümünü, Banach cebirlerini ve bir Hilbert uzayındaki operatörlerin spektral teorisini işler. Lax, Functional Analysis, bu kitapla aynı alanı ve çok daha fazlasını kapsar, analizde ve diferansiyel denklemlerde birçok kullanım gösterir.

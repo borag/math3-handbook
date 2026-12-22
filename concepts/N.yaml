@@ -10208,11 +10208,11 @@
   term:
     en: tempered distribution
     vi: phân bố ôn hòa
-    tr: temperli distribüsyon
+    tr: ılımlı distribüsyon
   forms:
     en: [tempered distributions]
     vi: [các phân bố ôn hòa]
-    tr: [temperli distribüsyonlar]
+    tr: [ılımlı distribüsyonlar]
   home: N8/08-tempered-distributions/02-tdis-definition
   prerequisites: [schwartz-space]
   mathlib: TemperedDistribution
@@ -10232,11 +10232,11 @@
   term:
     en: Fourier transform of a tempered distribution
     vi: biến đổi Fourier của phân bố ôn hòa
-    tr: temperli distribüsyonun Fourier dönüşümü
+    tr: ılımlı distribüsyonun Fourier dönüşümü
   forms:
     en: [Fourier transforms of tempered distributions]
     vi: [các biến đổi Fourier của phân bố ôn hòa]
-    tr: [temperli distribüsyonların Fourier dönüşümleri]
+    tr: [ılımlı distribüsyonların Fourier dönüşümleri]
   home: N8/08-tempered-distributions/04-tdis-fourier
   prerequisites: [tempered-distribution, fourier-transform, fourier-inversion-formula]
   mathlib: TemperedDistribution.fourier_apply
