@@ -40,17 +40,18 @@ ALT = ("Two panels. (a) The complex plane from -0.5 to 4.5 with the 40 eigenvalu
        "and then drops to 0 at step 40, while the line 0.5^k falls to 10^{-12}.")
 
 
-@figure("c3-gmr-pseudospectra", size=(WIDE, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
+@figure("c3-gmr-pseudospectra", size=(WIDE, 3.0), panels=2, share=False, aspect="auto", alt=ALT)
 def pseudospectra(a, b):
     a.axes(-0.5, 4.5, -1.6, 1.6, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2, 3, 4],
-           yticks=[-1, 1], origin=(0, 0), zero="0", grid=False, over=0.2)
+           yticks=[-1, 1], origin=(0, 0), zero="0", grid=False, over=0.2,
+           halo=["x4"])
     for e, col in zip(LEVELS, ("ink", "accent", "muted", "accent")):
         for line in LINES[e]:
             a.path(line, color=col, width=0.6)
     for z in EV:
         a.point((z, 0), r=0.8, color="ink")
     a.label((2, 1.08), r"10^{-2}", pos="above", size="footnotesize")
-    a.label((2, 0.33), r"10^{-8}", pos="above", size="footnotesize")
+    a.label((2, 0.33), r"10^{-8}", pos="above", size="footnotesize", gap=3)
     ylog_axes(b, 0, 41, -12, 0.5, "k", "", [0, 10, 20, 30, 40], [-12, -8, -4, 0], over=0.3)
     b.polyline([(k, math.log10(max(v, 1e-16))) for k, v in enumerate(RES) if v > 1e-12], color="accent",
                width=1.0)

@@ -1,7 +1,7 @@
 ---
 title: "Hàm Green"
 source: content/N4-ordinary-differential-equations/07-boundary-value/03-bvp-green.md
-source_hash: "3c1b8fc1"
+source_hash: "93ffde31"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Dữ kiện khác không $\gamma_a$, $\gamma_b$ không làm mất tính tổng q
 ::: definition def:bvp-green (Hàm Green)
 Giả sử bài toán thuần nhất $L y = 0$ với @eq:bvp-homogeneous-conditions chỉ có nghiệm $y = 0$. Một **hàm Green** của bài toán là một hàm liên tục $G$ trên hình vuông $[a, b] \times [a, b]$ sao cho với mỗi $g$ liên tục, nghiệm của $L y = g$ với @eq:bvp-homogeneous-conditions là
 $$ y(t) = \int_a^b G(t, s) \, g(s) \, ds . $$ {#eq:bvp-green-integral}
+:::
+
+::: lean def:bvp-green
 :::
 
 Có nhiều nhất một hàm $G$ như vậy. Nếu $G_1$ và $G_2$ đều có tính chất này, thì với $t$ cố định, hàm liên tục $H(s) = G_1(t, s) - G_2(t, s)$ có $\int_a^b H g \, ds = 0$ với mỗi $g$ liên tục, và $g = H$ cho $\int_a^b H^2 \, ds = 0$, nên $H = 0$.
@@ -42,9 +45,9 @@ vì $u v' - u' v = W$. Với $L u = L v = 0$, điều này cho $L y = A \, L v +
 Với $s$ cố định, hàm $t \mapsto G(t, s)$ là một bội của $u$ trên $[a, s]$ và một bội của $v$ trên $[s, b]$, điều này cho phương trình và các điều kiện. Bước nhảy của đạo hàm tại $t = s$ là $\frac{u(s) v'(s) - u'(s) v(s)}{W(s)} = 1$.
 :::
 
-Nhân của phép biến thiên hằng số, @eq:lvar-green, bằng không với $s > t$: nghiệm của một bài toán giá trị ban đầu tại thời điểm $t$ chỉ phụ thuộc vào lực trước $t$. Hàm Green của một bài toán biên không bằng không ở phía nào của đường chéo. Một nguồn tại bất kỳ điểm nào của thanh đều làm thay đổi nhiệt độ tại mọi điểm.
+Nhân của phép biến thiên hằng số, @eq:lvar-green, bằng không với $s > t$: nghiệm của một bài toán giá trị ban đầu tại thời điểm $t$ chỉ phụ thuộc vào lực trước $t$. Hàm Green của một bài toán biên không bằng không ở phía nào của đường chéo.
 
-Phần cuối của định lý cho một cách hiểu vật lý. Nếu $g$ tập trung gần $s$, với $\int g = 1$, thì $y$ gần với $G(\cdot, s)$. Vậy $G(\cdot, s)$ là đáp ứng với một nguồn đơn vị tại $s$: một nghiệm của phương trình thuần nhất ở cả hai phía của $s$ mà hệ số góc của nó nhảy một lượng $1$ tại $s$. Đây là ý tưởng của Green năm 1828, cho thế điện của một điện tích đơn vị gần một vật dẫn [@green1828].
+Phần cuối của định lý cho một cách hiểu vật lý. Nếu $g$ tập trung gần $s$, với $\int g = 1$, thì $y$ gần với $G(\cdot, s)$. Vậy $G(\cdot, s)$ là đáp ứng với một nguồn đơn vị tại $s$.
 
 ## Sợi dây và thanh
 
@@ -58,7 +61,7 @@ $$ \int_0^1 G_0(t, s) \, ds = (1 - t) \int_0^t s \, ds + t \int_t^1 (1 - s) \, d
 chính là nhiệt độ của @ex:bvp-rod. Trên một khoảng $[a, b]$, hàm Green của $-y''$ là $G_0(t, s) = \frac{(t - a)(b - s)}{b - a}$ với $t \le s$ và $\frac{(s - a)(b - t)}{b - a}$ với $s \le t$, và $\int_a^b G_0(t, s) \, ds = \frac12 (t - a)(b - t)$.
 :::
 
-@fig:bvp-green cho thấy ba cái lều, và @fig:bvp-green-3d cho thấy $G_0$ trên toàn bộ hình vuông qua các đường mức của nó. Với thanh, $G_0(t, s)$ là nhiệt độ tại $t$ khi một đơn vị nhiệt đi vào tại điểm $s$. Với một sợi dây có lực căng đơn vị, nó là hình dạng của sợi dây dưới một tải điểm đơn vị tại $s$, điều này giải thích góc nhọn.
+@fig:bvp-green cho thấy ba cái lều, và @fig:bvp-green-3d cho thấy $G_0$ trên toàn bộ hình vuông qua các đường mức của nó. Với một sợi dây có lực căng đơn vị, $G_0(\cdot, s)$ là hình dạng của sợi dây dưới một tải điểm đơn vị tại $s$, điều này giải thích góc nhọn.
 
 ::: figure fig:bvp-green {fig=n4-bvp-green width=1.0}
 Hàm Green $G_0(t, s)$ của $-y''$ trên $[0, 1]$ với $y(0) = y(1) = 0$, như một hàm của $t$ với $s = 0.2$, $0.5$ và $0.8$. Mỗi đồ thị là một cái lều với góc nhọn tại $t = s$, nơi độ cao của nó là $s(1 - s)$ và hệ số góc của nó giảm đi $1$.
@@ -90,7 +93,10 @@ $$ y(t) = \int_a^b \frac{u(\min(t, s)) \, v(\max(t, s))}{W(s)} \, \frac{g(s)}{P(
 và $W(s) P(s) = C$.
 :::
 
-Ánh xạ $g \mapsto y$ là toán tử tích phân $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ với một nhân liên tục. Theo @thm:asc-integral-operator, nó là một toán tử compact trên $C[a, b]$, và theo mệnh đề trên nó đối xứng: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. Như vậy bài toán biên $L y = g$ tương đương với $y = \mathcal{G} g$, và một bài toán $L y + \lambda y = g$ trở thành [[integral-equation|phương trình tích phân]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ thuộc loại trong @def:cmap-integral-equation. Chương 8 xây dựng lý thuyết trị riêng trên toán tử này.
+::: lean prop:bvp-green-symmetric
+:::
+
+Ánh xạ $g \mapsto y$ là toán tử tích phân $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ với một nhân liên tục. Theo @thm:asc-integral-operator, nó là một toán tử compact trên $C[a, b]$, và theo mệnh đề trên nó đối xứng: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. Một bài toán $L y + \lambda y = g$ trở thành [[integral-equation|phương trình tích phân]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ thuộc loại trong @def:cmap-integral-equation.
 
 ::: check chk:bvp-green
 1. Dùng @eq:bvp-green-tent để giải $-y'' = t$ trên $[0, 1]$ với $y(0) = y(1) = 0$, và tìm $y(\frac12)$.

@@ -1,7 +1,7 @@
 ---
 title: Sai số của một phương pháp một bước
 source: content/N4-ordinary-differential-equations/04-dependence/06-dep-one-step.md
-source_hash: "18d60111"
+source_hash: "ec82854f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v},
 với mọi $t \in [t_0, T]$, mọi $\mathbf{u}, \mathbf{v} \in \mathbb{R}^n$ và mọi $h \in (0, h_0]$.
 :::
 
+::: lean def:dep-increment
+:::
+
 Khi $\mathbf{f}$ thỏa một điều kiện Lipschitz với hằng số $L$, hàm số gia của mỗi phương pháp trong ba phương pháp trên cũng vậy. Với phương pháp Euler, $\Lambda = L$. Với phương pháp Heun, bất đẳng thức tam giác cho
 $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v}, h) \rVert \le \tfrac12 L \lVert \mathbf{u} - \mathbf{v} \rVert + \tfrac12 L \big( \lVert \mathbf{u} - \mathbf{v} \rVert + hL \lVert \mathbf{u} - \mathbf{v} \rVert \big) , $$
 nên $\Lambda = L(1 + \tfrac12 hL)$. Cách đếm tương tự cho bốn hệ số góc của phương pháp Runge-Kutta cho $\Lambda = L\big(1 + \tfrac12 hL + \tfrac16 h^2L^2 + \tfrac1{24} h^3L^3\big)$ (@exr:dep-rk4-lipschitz). Với $hL \le 1$ cả hai đều nhỏ hơn $2L$.
@@ -34,6 +37,9 @@ Cho $\mathbf{x}$ là nghiệm chính xác trên $[t_0, T]$. Sai số địa phư
 Sai số địa phương của phương pháp tại thời điểm $t$ với bước $h$ là
 $$ \boldsymbol{\tau}(t, h) = \mathbf{x}(t + h) - \mathbf{x}(t) - h \, \boldsymbol{\Phi}\big(t, \mathbf{x}(t), h\big) . $$ {#eq:dep-local-error}
 Phương pháp có cấp $p$ nếu với mỗi $\mathbf{f}$ thuộc lớp $C^p$ có các số $C$ và $h_0 > 0$ sao cho $\lVert \boldsymbol{\tau}(t, h) \rVert \le C h^{p+1}$ với mọi $t \in [t_0, T - h]$ và $h \in (0, h_0]$.
+:::
+
+::: lean def:dep-order
 :::
 
 Số mũ là $p + 1$ chứ không phải $p$. Một phương pháp thực hiện $N = (T - t_0)/h$ bước, và $N$ sai số địa phương cỡ $h^{p+1}$ cộng lại thành một sai số cỡ $h^p$. Định lý dưới đây làm cho cách đếm này chính xác.
@@ -77,7 +83,8 @@ $$ e_k \le (1 + a)^k e_0 + b \big( 1 + (1 + a) + \dots + (1 + a)^{k-1} \big) = (
 Thật vậy, bước từ $k$ sang $k + 1$ nhân chặn này với $1 + a$ và cộng thêm $b$, điều đó cho chặn với $k + 1$. Vì $1 + a \le e^a$ nên $(1 + a)^k \le e^{ka}$, và vế phải tăng khi $(1 + a)^k$ tăng.
 :::
 
-Chặn này có cùng dạng với @eq:dep-gronwall-affine, với $ka$ thay cho $L(t - a)$. Phiên bản liên tục suy ra từ phiên bản rời rạc bằng một giới hạn, và phiên bản rời rạc là công cụ cho các phương pháp số.
+::: lean prop:dep-discrete-gronwall
+:::
 
 ## Sai số toàn cục
 
@@ -92,7 +99,10 @@ $$ \mathbf{y}_{k+1} - \mathbf{x}(t_{k+1}) = \mathbf{y}_k - \mathbf{x}(t_k) + h \
 Vậy $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$. @prop:dep-discrete-gronwall với $a = h\Lambda$ và $b = Ch^{p+1}$ cho @eq:dep-global-error, vì $b/a = Ch^p/\Lambda$ và $ka = \Lambda(t_k - t_0)$.
 :::
 
-Với một điểm xuất phát chính xác, một phương pháp cấp $p$ có sai số toàn cục không quá một hằng số nhân $h^p$ trên một khoảng cố định. Chia đôi bước sẽ chia sai số cho khoảng $2^p$. Hằng số chứa thừa số $e^{\Lambda (T - t_0)}$, như trong @thm:dep-continuous, và trên một khoảng dài nó có thể rất lớn. Định lý không nói gì về bước làm cho sai số nhỏ. Nó nói sai số giảm như thế nào khi bước giảm.
+::: lean thm:dep-global-error
+:::
+
+Với một điểm xuất phát chính xác, một phương pháp cấp $p$ có sai số toàn cục không quá một hằng số nhân $h^p$ trên một khoảng cố định. Chia đôi bước sẽ chia sai số cho khoảng $2^p$. Hằng số chứa thừa số $e^{\Lambda (T - t_0)}$, như trong @thm:dep-continuous, và trên một khoảng dài nó có thể rất lớn.
 
 Điều kiện Lipschitz toàn cục quá mạnh với hầu hết các phương trình, nhưng chứng minh của @lem:dep-near bỏ được nó. Lấy một ống compact bán kính $r$ quanh đồ thị của $\mathbf{x}$ và một hằng số $\Lambda$ cho $\boldsymbol{\Phi}$ trên ống đó. Chừng nào các điểm $\mathbf{y}_k$ còn ở trong ống, chứng minh cho @eq:dep-global-error, và với $h$ nhỏ chặn này nhỏ hơn $r$, nên theo quy nạp mọi điểm ở lại trong ống.
 
@@ -138,7 +148,7 @@ Với lò xo $x' = v$, $v' = -x$ trên $[0, 2]$ với $(x, v)(0) = (1, 0)$ chư�
 | 40 | 1.041 | 2.013 | 4.013 | 5.025 |
 | 80 | 1.021 | 2.007 | 4.007 | 5.019 |
 
-Các cấp đo được dần tới $1$, $2$, $4$ và $5$ khi $n$ tăng. Với $n$ nhỏ, số hạng tiếp theo của sai số, cỡ $h^{p+1}$, vẫn còn đáng kể. Một cấp đo được không ổn định gần một số nguyên là dấu hiệu của một lỗi trong chương trình, hoặc của một trường không đủ trơn.
+Các cấp đo được dần tới $1$, $2$, $4$ và $5$ khi $n$ tăng. Với $n$ nhỏ, số hạng tiếp theo của sai số, cỡ $h^{p+1}$, vẫn còn đáng kể.
 
 @fig:dep-order so sánh ba phương pháp của Chương 1 theo chi phí của chúng. Khối lượng tính toán của một phương pháp là số lần tính $\mathbf{f}$: một lần mỗi bước với phương pháp Euler, hai lần với phương pháp Heun và bốn lần với phương pháp Runge-Kutta. Trên thang lôgarit, sai số theo khối lượng tính toán là một đường thẳng có hệ số góc $-p$. Với con lắc trên $[0, 10]$, phương pháp Runge-Kutta với $1600$ lần tính chính xác hơn phương pháp Euler với $6400$ lần tính, hơn $10^5$ lần. Một phương pháp cấp cao tốn nhiều hơn cho mỗi bước nhưng tốn ít hơn cho một độ chính xác cho trước, chừng nào nghiệm còn trơn.
 

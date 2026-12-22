@@ -2,7 +2,7 @@
 title: Genus and the classification of surfaces
 ---
 
-Take a sphere, cut two small round holes in it, and join the edges of the holes by a tube. The result looks like a torus. Each such tube is a handle. A sphere with two handles looks like a pretzel with two holes. In this section we count what a handle does to the Euler characteristic, and we state the theorem that every compact surface in space is a sphere with handles.
+Take a sphere, cut two small round holes in it, and join the edges of the holes by a tube. The result looks like a torus. Each such tube is a handle.
 
 ## Gluing regions
 
@@ -26,7 +26,7 @@ $$ \chi(P_k) = 2 - k . $$ {#eq:ggb-holes}
 Let $S$ be a compact connected surface. A **handle** of $S$ is a regular region $H \subseteq S$ with two smooth boundary curves, such that a diffeomorphism from a neighbourhood of $H$ onto a neighbourhood of the band $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ of the cylinder maps $H$ onto $Z$. The surface $S$ has **genus** $g$ if it contains $g$ disjoint handles $H_1, \dots, H_g$ such that $S$ without the insides of the handles is diffeomorphic, in the same sense, to the sphere with $2g$ holes $P_{2g}$.
 :::
 
-The sphere has genus $0$, with no handles. The torus of revolution has genus $1$: its inner half $\cos v \le 0$ is a handle, and its outer half $\cos v \ge 0$ is a band, which is diffeomorphic to $P_2$. A cube with a square hole bored through it, with its edges rounded off, has genus $1$. A set that is not a compact surface has no genus in this sense. Two spheres that touch at one point do not form a surface, since no neighbourhood of the point of contact is the graph of a function over a plane.
+The sphere has genus $0$, with no handles. The torus of revolution has genus $1$: its inner half $\cos v \le 0$ is a handle, and its outer half $\cos v \ge 0$ is a band, which is diffeomorphic to $P_2$. A cube with a square hole bored through it, with its edges rounded off, has genus $1$.
 
 For each $g \ge 1$ there is a surface $\Sigma_g$ of genus $g$ in $\mathbb{R}^3$. Take $g$ tori of revolution with their centres on the $x$-axis, each one so close to the next that they overlap, and round off the edges where they meet. @fig:ggb-genus shows these surfaces for $g = 0, 1, 2, 3$. The inner wall of each hole is a handle, and the rest is a sphere with $2g$ holes.
 
@@ -43,11 +43,14 @@ $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 Each handle $H_i$ has $\chi(H_i) = \chi(Z) = 0$, by @thm:ggb-chi-invariant and item 4 of @ex:ggb-chi-values. The rest $P$ of $S$ has $\chi(P) = \chi(P_{2g}) = 2 - 2g$, by @thm:ggb-chi-invariant and @eq:ggb-holes. Glue the handles to $P$ one at a time. Each handle meets the rest along its two boundary curves, which are smooth. By @lem:ggb-gluing each step adds $0$, so $\chi(S) = 2 - 2g$. Then $g = (2 - \chi(S))/2$ depends only on $S$, and @thm:ggb-gauss-bonnet gives @eq:ggb-genus-total.
 :::
 
+::: lean prop:ggb-genus-chi
+:::
+
 The counts of the voxel surfaces in @sec:ggb-discrete show the same law for meshes. A count of triangles shows why a handle costs $2$. Remove two triangles that do not touch from a triangulated surface, and join their boundaries by a tube made of six triangles, as on the side of a prism. The tube adds no vertices, it adds $3$ edges along the tube and $3$ diagonals, and it adds $6$ triangles while $2$ triangles go. So $V - E + F$ changes by $0 - 6 + 4 = -2$.
 
 ## The classification
 
-Is every compact surface a sphere with handles? Yes, and this statement is the **classification of compact surfaces**. It was found in the nineteenth century, by Möbius [@mobius1863] among others, and its first complete proofs use the triangulations of Radó. We state it, and the proof is in Volume G5.
+Is every compact surface a sphere with handles? Yes, and this statement is the **classification of compact surfaces**. It was found in the nineteenth century, by Möbius [@mobius1863] among others. We state it, and the proof is in Volume G5.
 
 ::: theorem thm:ggb-classification (Classification of compact surfaces)
 Every compact connected surface in $\mathbb{R}^3$ has a genus $g \ge 0$. Two compact connected surfaces in $\mathbb{R}^3$ are diffeomorphic if and only if they have the same genus, or equivalently the same Euler characteristic.

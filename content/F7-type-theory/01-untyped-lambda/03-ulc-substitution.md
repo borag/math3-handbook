@@ -2,7 +2,7 @@
 title: Substitution
 ---
 
-The rule β puts the argument of a function for its bound variable. This section defines that operation, substitution, for all terms. The difficulty is the one that F2 met for formulas: a free variable of the argument can fall under a $\lambda$ and be bound by it. Here the remedy is to rename the $\lambda$ first.
+The rule β puts the argument of a function for its bound variable. This section defines that operation, substitution, for all terms.
 
 ## Capture
 
@@ -80,7 +80,7 @@ In the second line the first new name $y'$ is free in $N = y y'$, so clause 5 ta
 
 ## The substitution lemma
 
-Two substitutions done one after the other can be exchanged, if the second is pushed into the first. The lemma is about syntax only, unlike the substitution lemma of F2, which is about the values of formulas. The proofs of confluence below rest on it.
+Two substitutions done one after the other can be exchanged, if the second is pushed into the first. The proofs of confluence below rest on this lemma.
 
 ::: theorem thm:ulc-substitution-lemma (Substitution lemma)
 Let $x \neq y$ be variables with $x \notin \operatorname{FV}(L)$. Then for all terms $M$ and $N$,
@@ -90,7 +90,7 @@ $$ M[x := N][y := L] = M[y := L][x := N[y := L]]. $$ {#eq:ulc-substitution-lemma
 ::: proof
 Two facts come first, each by induction on the size of $M$. If $x \notin \operatorname{FV}(M)$, then $M[x := N] = M$. And if $M =_\alpha M'$, then $M[x := N] =_\alpha M'[x := N]$, so substitution is well defined on terms up to α (@exr:ulc-substitution-alpha).
 
-By the second fact, both sides change only up to α when $M$ is replaced by an α-equivalent term, so by the convention of @sec:ulc-terms we may take the bound variables of $M$ different from $x$ and $y$ and not free in $N$ or $L$. For such a bound variable $z$, for $u$ equal to $x$ or $y$, and for each term $Q$ in which $z$ is not free,
+By the second fact, both sides change only up to α when $M$ is replaced by an α-equivalent term. So by the convention of @sec:ulc-terms we may take the bound variables of $M$ different from $x$ and $y$ and not free in $N$ or $L$. For such a bound variable $z$, for $u$ equal to $x$ or $y$, and for each term $Q$ in which $z$ is not free,
 $$ (\lambda z.P)[u := Q] = \lambda z.(P[u := Q]), $$ {#eq:ulc-under-lambda}
 by clause 4 of @def:ulc-substitution if $u \in \operatorname{FV}(P)$, and by clause 3 and the first fact if $u \notin \operatorname{FV}(P)$. So clause 5 is not needed at a $\lambda$ of $M$.
 

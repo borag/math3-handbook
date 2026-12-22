@@ -1,12 +1,12 @@
 ---
 title: Phép thế
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "d71a4b92"
+source_hash: "a50aa24e"
 translator: agent
 reviewed_by: ""
 ---
 
-Quy tắc β đặt đối số của một hàm vào chỗ biến ràng buộc của nó. Mục này định nghĩa phép toán đó, phép thế, cho mọi hạng thức. Khó khăn là khó khăn mà F2 đã gặp với các công thức: một biến tự do của đối số có thể rơi vào dưới một $\lambda$ và bị nó ràng buộc. Ở đây cách khắc phục là đổi tên $\lambda$ trước.
+Quy tắc β đặt đối số của một hàm vào chỗ biến ràng buộc của nó. Mục này định nghĩa phép toán đó, phép thế, cho mọi hạng thức.
 
 ## Bắt biến
 
@@ -84,7 +84,7 @@ func SubstNamed(m *Named, x string, n *Named, log *[]string) *Named {
 
 ## Bổ đề thế
 
-Hai phép thế làm lần lượt có thể đổi chỗ cho nhau, nếu phép thế thứ hai được đẩy vào trong phép thế thứ nhất. Bổ đề này chỉ nói về cú pháp, khác với bổ đề thế của F2, bổ đề nói về giá trị của các công thức. Các chứng minh tính hợp lưu dưới đây dựa trên nó.
+Hai phép thế làm lần lượt có thể đổi chỗ cho nhau, nếu phép thế thứ hai được đẩy vào trong phép thế thứ nhất. Các chứng minh tính hợp lưu dưới đây dựa trên bổ đề này.
 
 ::: theorem thm:ulc-substitution-lemma (Bổ đề thế)
 Cho $x \neq y$ là các biến với $x \notin \operatorname{FV}(L)$. Khi đó với mọi hạng thức $M$ và $N$,
@@ -94,7 +94,7 @@ $$ M[x := N][y := L] = M[y := L][x := N[y := L]]. $$ {#eq:ulc-substitution-lemma
 ::: proof
 Hai sự kiện đến trước, mỗi sự kiện bằng quy nạp theo kích thước của $M$. Nếu $x \notin \operatorname{FV}(M)$, thì $M[x := N] = M$. Và nếu $M =_\alpha M'$, thì $M[x := N] =_\alpha M'[x := N]$, nên phép thế được định nghĩa tốt trên các hạng thức sai khác α (@exr:ulc-substitution-alpha).
 
-Theo sự kiện thứ hai, cả hai vế chỉ thay đổi sai khác α khi $M$ được thay bằng một hạng thức tương đương α, nên theo quy ước của @sec:ulc-terms ta có thể lấy các biến ràng buộc của $M$ khác $x$ và $y$ và không tự do trong $N$ hay $L$. Với một biến ràng buộc $z$ như vậy, với $u$ bằng $x$ hoặc $y$, và với mỗi hạng thức $Q$ mà $z$ không tự do trong đó,
+Theo sự kiện thứ hai, cả hai vế chỉ thay đổi sai khác α khi $M$ được thay bằng một hạng thức tương đương α. Vậy theo quy ước của @sec:ulc-terms, ta có thể lấy các biến ràng buộc của $M$ khác $x$ và $y$ và không tự do trong $N$ hay $L$. Với một biến ràng buộc $z$ như vậy, với $u$ bằng $x$ hoặc $y$, và với mỗi hạng thức $Q$ mà $z$ không tự do trong đó,
 $$ (\lambda z.P)[u := Q] = \lambda z.(P[u := Q]), $$ {#eq:ulc-under-lambda}
 theo điều kiện 4 của @def:ulc-substitution nếu $u \in \operatorname{FV}(P)$, và theo điều kiện 3 và sự kiện thứ nhất nếu $u \notin \operatorname{FV}(P)$. Vậy không cần điều kiện 5 tại một $\lambda$ của $M$.
 

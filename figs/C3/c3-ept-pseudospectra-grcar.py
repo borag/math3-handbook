@@ -71,10 +71,11 @@ ALT = ("The complex plane from -1 to 3 across and -3.5 to 3.5 up. Thirty-two bla
        "10^{-1} is a large kidney shape from -0.5 to 2.6 that reaches height 2.9.")
 
 
-@figure("c3-ept-pseudospectra-grcar", size=(WIDE, 2.8), alt=ALT)
+@figure("c3-ept-pseudospectra-grcar", size=(WIDE, 3.6), alt=ALT)
 def pseudospectra_grcar(c):
     c.axes(-1, 3, -3.4, 3.4, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1, 2],
-           yticks=[-3, -2, -1, 1, 2, 3], origin=(0, 0), zero="", grid=False, over=0.3)
+           yticks=[-3, -2, -1, 1, 2, 3], origin=(0, 0), zero="", grid=False, over=0.3,
+           halo=["x1"])  # the outer contour passes the 1
     for e, col in zip(LEVELS, ("ink", "accent", "muted")):
         for line in LINES[e]:
             c.path(line, color=col, width=0.7)
@@ -82,4 +83,4 @@ def pseudospectra_grcar(c):
         c.point((z.real, z.imag), r=0.9, color="ink")
     c.label((2.3, 2.3), r"10^{-1}", pos="right", size="scriptsize")
     c.label((1.1, 2.05), r"10^{-3}", pos="right", size="scriptsize")
-    c.label((0.75, -1.8), r"10^{-5}", pos="right", size="scriptsize")
+    c.label((0.9, -1.78), r"10^{-5}", pos="center", size="scriptsize")

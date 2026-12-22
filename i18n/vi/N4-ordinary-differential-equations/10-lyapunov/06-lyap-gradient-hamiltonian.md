@@ -1,12 +1,12 @@
 ---
 title: "Hệ gradient và hệ Hamilton"
 source: content/N4-ordinary-differential-equations/10-lyapunov/06-lyap-gradient-hamiltonian.md
-source_hash: "6b585581"
+source_hash: "c57f2bbc"
 translator: agent
 reviewed_by: ""
 ---
 
-Với hầu hết các hệ, rất khó tìm một hàm Lyapunov. Có hai lớp hệ lớn đi kèm sẵn một hàm như vậy. Trong một hệ gradient, trường hướng xuống dốc của một hàm $V$, nên $V$ giảm dọc theo mọi nghiệm. Trong một hệ Hamilton, trường chạy dọc theo các tập mức của một hàm $H$, nên $H$ không đổi. Con lắc thuộc lớp thứ hai, và ma sát đẩy nó về phía lớp thứ nhất.
+Có hai lớp hệ lớn đi kèm sẵn một hàm Lyapunov. Trong một hệ gradient, trường hướng xuống dốc của một hàm $V$, nên $V$ giảm dọc theo mọi nghiệm. Trong một hệ Hamilton, trường chạy dọc theo các tập mức của một hàm $H$, nên $H$ không đổi. Con lắc thuộc lớp thứ hai, và ma sát đẩy nó về phía lớp thứ nhất.
 
 ## Hệ gradient
 
@@ -14,6 +14,9 @@ Với hầu hết các hệ, rất khó tìm một hàm Lyapunov. Có hai lớp 
 Cho $V \colon W \to \mathbb{R}$ thuộc lớp $C^2$ trên một tập mở $W \subseteq \mathbb{R}^n$. Hệ
 $$ \mathbf{x}' = -\nabla V(\mathbf{x}) $$ {#eq:lyap-gradient}
 được gọi là **hệ gradient** của $V$.
+:::
+
+::: lean def:lyap-gradient-system
 :::
 
 Trường $-\nabla V$ thuộc lớp $C^1$, nên nghiệm tồn tại và duy nhất. Các điểm cân bằng là các điểm tới hạn của $V$, nơi [[gradient|gradient]] triệt tiêu. Theo @eq:lyap-vdot,
@@ -36,6 +39,9 @@ Cho $\mathbf{x}' = -\nabla V(\mathbf{x})$ là một hệ gradient trên $W$.
 3. Cho $\mathbf{x}(t)$ ở lại trong tập compact $K$. Như trong chứng minh @thm:lyap-lasalle, $V(\mathbf{x}(t))$ giảm tới một giới hạn $L$, $V = L$ trên $\omega(\boldsymbol{\xi})$, và $\dot V = 0$ tại mỗi điểm của $\omega(\boldsymbol{\xi})$, vì $\omega(\boldsymbol{\xi})$ bất biến (@lem:lyap-limit-set). Theo @eq:lyap-gradient-vdot, $\nabla V = \mathbf{0}$ ở đó.
 :::
 
+::: lean prop:lyap-gradient
+:::
+
 Tuyến tính hóa tại một điểm cân bằng $\mathbf{p}$ là $A = -D^2 V(\mathbf{p})$, tức là đối của [[hessian-matrix|ma trận Hesse]] của $V$. Nó đối xứng (@prop:hessian-symmetric), nên các trị riêng của nó là thực. Do đó một hệ gradient không có điểm tiêu và không có tâm gần một điểm cân bằng mà tại đó ma trận Hesse khả nghịch. Khi ma trận Hesse xác định dương, $\mathbf{p}$ là một cực tiểu địa phương chặt (@thm:second-derivative-test-rn), và mọi trị riêng của $A$ đều âm.
 
 ::: example ex:lyap-gradient-two-wells (Hai giếng)
@@ -52,7 +58,7 @@ Hệ gradient của $V = x_1^4 - 2 x_1^2 + x_2^2$. Các đường mức của $V
 
 ## Hệ Hamilton
 
-Cho $n = 2m$, và viết $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ với $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. Trong cơ học, $\mathbf{u}$ chứa các vị trí và $\mathbf{v}$ chứa các động lượng. Cho
+Cho $n = 2m$, và viết $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ với $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. Cho
 $$ J = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix} , $$
 với các khối $0$ và $I$ cỡ $m \times m$. Khi đó $J^{\mathsf T} = -J$.
 
@@ -60,6 +66,9 @@ với các khối $0$ và $I$ cỡ $m \times m$. Khi đó $J^{\mathsf T} = -J$.
 Cho $H \colon W \to \mathbb{R}$ thuộc lớp $C^2$ trên một tập mở $W \subseteq \mathbb{R}^{2m}$. Hệ
 $$ \mathbf{x}' = J \nabla H(\mathbf{x}) , \qquad \text{tức là} \qquad \mathbf{u}' = \frac{\partial H}{\partial \mathbf{v}} , \quad \mathbf{v}' = -\frac{\partial H}{\partial \mathbf{u}} , $$ {#eq:lyap-hamiltonian}
 được gọi là **hệ Hamilton** của $H$. Hàm $H$ là hàm Hamilton của hệ.
+:::
+
+::: lean def:lyap-hamiltonian
 :::
 
 Con lắc $x_1' = x_2$, $x_2' = -\sin x_1$ là hệ Hamilton của năng lượng $H = \frac12 x_2^2 + 1 - \cos x_1$, với $m = 1$. Trong mặt phẳng, $J \nabla H$ là gradient quay đi một góc vuông, nên trường tiếp xúc với các đường mức của $H$.
@@ -79,6 +88,9 @@ Cho $\mathbf{x}' = J \nabla H(\mathbf{x})$ là một hệ Hamilton trên $W$.
 Giả sử $\mathbf{p}$ ổn định tiệm cận, với mọi nghiệm xuất phát từ $B_\eta$ dần tới $\mathbf{p}$. Với $\boldsymbol{\xi} \in B_\eta$, $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$, nên $H(\boldsymbol{\xi}) = H(\mathbf{p})$. Với $\boldsymbol{\xi} \ne \mathbf{p}$ gần $\mathbf{p}$, điều này mâu thuẫn với tính chặt của cực trị.
 :::
 
+::: lean prop:lyap-hamiltonian
+:::
+
 Mệnh đề nói nhiều hơn tuyến tính hóa. Tại một điểm cân bằng, tuyến tính hóa là $A = J \, D^2 H(\mathbf{p})$. Với $m = 1$, vết của nó bằng $0$, nên các trị riêng của nó là $\pm \lambda$ với $\lambda$ thực hoặc thuần ảo. Khi ma trận Hesse xác định, chúng thuần ảo, và tuyến tính hóa không quyết định được (Mục 10.1). Divergence của $J \nabla H$ cũng bằng $0$, nên theo @thm:dep-liouville mọi ánh xạ thời gian $t$ có đạo hàm với định thức $1$: dòng bảo toàn diện tích.
 
 ::: example ex:lyap-double-well (Một hạt trong giếng kép)
@@ -92,8 +104,6 @@ Tại $\mathbf{0}$ tuyến tính hóa là $x_1' = x_2$, $x_2' = x_1$, với các
 ::: figure fig:lyap-hamiltonian {fig=n4-lyap-hamiltonian width=1.0}
 Hệ Hamilton của $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. Các quỹ đạo là các đường mức $H = -0.2$ và $-0.1$ bên trong hai giếng và $H = 0.15$ và $0.6$ bao quanh cả hai giếng. Chúng chạy theo chiều kim đồng hồ. Hình số tám $H = 0$ (màu nhấn) gồm điểm yên ngựa tại $\mathbf{0}$ và hai quỹ đạo dần tới nó khi $t \to \infty$ và khi $t \to -\infty$.
 :::
-
-Ma sát biến một hệ Hamilton thành một hệ có $H$ giảm. Với con lắc tắt dần của @ex:lyap-damped-pendulum, $\dot H = -b x_2^2$, và điểm cân bằng ổn định trở thành ổn định tiệm cận.
 
 ::: pitfall pit:lyap-euler-energy (Một phương pháp số có thể làm thay đổi tính ổn định)
 Một quỹ đạo tính bằng máy của một hệ Hamilton không nhất thiết giữ $H$ không đổi. Với $x_1' = x_2$, $x_2' = -x_1$, một bước của phương pháp Euler với bước $h$ biến $(x_1, x_2)$ thành $(x_1 + h x_2, x_2 - h x_1)$. Một phép tính ngắn cho $(x_1 + h x_2)^2 + (x_2 - h x_1)^2 = (1 + h^2)(x_1^2 + x_2^2)$. Vậy các điểm tính được xoắn ốc ra ngoài, và tâm ổn định trông như không ổn định. Phương pháp Runge-Kutta cổ điển (@alg:foe-rk4) làm $H$ thay đổi ít hơn nhiều, nhưng cũng không giữ nó chính xác. Hãy kiểm tra giá trị của $H$ dọc theo một quỹ đạo tính được trước khi tin vào hình vẽ của nó.

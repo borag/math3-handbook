@@ -1,7 +1,7 @@
 ---
 title: Phương trình biến phân
 source: content/N4-ordinary-differential-equations/04-dependence/03-dep-variational.md
-source_hash: "e67801b8"
+source_hash: 42ca3ee2
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,14 @@ $$ X' = A(t) X , \qquad A(t) = D_{\mathbf{x}} \mathbf{f}\big(t, \mathbf{x}(t)\bi
 với một ma trận $n \times n$ $X(t)$, là **phương trình biến phân** dọc theo $\mathbf{x}$.
 :::
 
+::: lean def:dep-variational
+:::
+
 Ma trận $A(t)$ liên tục trên $J$, vì $D_{\mathbf{x}} \mathbf{f}$ và $\mathbf{x}$ liên tục. Hệ @eq:dep-variational là một hệ tuyến tính cho $n^2$ phần tử của $X$, và nó thỏa điều kiện tăng trưởng @eq:exu-linear-growth với $a = 0$ và $b = \lVert A(t) \rVert$. Vậy theo @prop:exu-linear-growth nó có đúng một nghiệm trên toàn $J$. Cột thứ $j$ của nó $\mathbf{v}(t) = X(t) \mathbf{e}_j$ là nghiệm của hệ $\mathbf{v}' = A(t) \mathbf{v}$ với $\mathbf{v}(t_0) = \mathbf{e}_j$, và $X(t) \mathbf{h}$ là nghiệm của hệ này với giá trị ban đầu $\mathbf{h}$.
 
 Hệ $\mathbf{v}' = A(t) \mathbf{v}$ là phần tuyến tính của phương trình dọc theo nghiệm. Nếu $\mathbf{y} = \mathbf{x} + \mathbf{v}$ là một nghiệm thứ hai thì
 $$ \mathbf{v}' = \mathbf{f}(t, \mathbf{x} + \mathbf{v}) - \mathbf{f}(t, \mathbf{x}) = A(t) \mathbf{v} + \mathbf{r}(t) , $$
-trong đó $\mathbf{r}$ nhỏ so với $\mathbf{v}$ theo định nghĩa của đạo hàm. Bỏ $\mathbf{r}$ ta được phương trình biến phân. Tên gọi này đến từ phép tính biến phân, nơi một thay đổi nhỏ của một đường cong được gọi là một biến phân.
+trong đó $\mathbf{r}$ nhỏ so với $\mathbf{v}$ theo định nghĩa của đạo hàm. Bỏ $\mathbf{r}$ ta được phương trình biến phân.
 
 Tại một điểm cân bằng $\mathbf{f}(\mathbf{x}^*) = \mathbf{0}$ của một hệ ôtônôm, nghiệm là hằng và $A = D\mathbf{f}(\mathbf{x}^*)$ cũng vậy. Khi đó phương trình biến phân là hệ tuyến tính $X' = AX$ của Chương 2, với nghiệm $X(t) = e^{(t - t_0) A}$. Chương 9 so sánh các nghiệm gần $\mathbf{x}^*$ với các nghiệm của hệ tuyến tính này. Dọc theo một nghiệm chuyển động, $A(t)$ phụ thuộc vào $t$, và nói chung ta cần lý thuyết của Chương 5 để nói thêm. Trong các ví dụ dưới đây ta giải được nó.
 

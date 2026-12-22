@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/F7-type-theory/01-untyped-lambda/notes.md
-source_hash: "980d1c51"
+source_hash: "fca60f9a"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Church đưa ra ký hiệu λ năm 1932, như một phần của một hệ logic trong đó các công thức và các hàm đều là các hạng thức [@church1932]. Kleene và Rosser, các học trò của ông, đã chứng minh năm 1935 rằng hệ này và logic tổ hợp của Curry là mâu thuẫn [@kleenerosser1935]. Phần còn lại của hệ là phép tính của chương này. Năm 1936 Church và Rosser chứng minh tính phi mâu thuẫn của nó dưới dạng @prop:ulc-unique-normal-form, với định lý nay mang tên họ [@churchrosser1936]. Cùng năm đó Church dùng tính λ-định nghĩa được để cho “tính được một cách hiệu quả” một nghĩa chính xác, và chứng minh, theo nghĩa này, rằng không có thuật toán nào quyết định một hạng thức có dạng chuẩn tắc hay không [@church1936a]. Turing chỉ ra rằng các hàm λ-định nghĩa được là các hàm mà các máy của ông tính được [@turing1937]. Trình bày của chính Church về phép tính là cuốn sách năm 1941 của ông [@church1941], cuốn sách xét phép tính λI của @exr:ulc-church1941 bên cạnh phép tính đầy đủ.
+Church đưa ra ký hiệu λ năm 1932, như một phần của một hệ logic trong đó các công thức và các hàm đều là các hạng thức [@church1932]. Kleene và Rosser, các học trò của ông, đã chứng minh năm 1935 rằng hệ này và logic tổ hợp của Curry là mâu thuẫn [@kleenerosser1935]. Phần còn lại của hệ là phép tính của chương này. Năm 1936 Church và Rosser chứng minh tính phi mâu thuẫn của nó dưới dạng @prop:ulc-unique-normal-form, với định lý nay mang tên họ [@churchrosser1936]. Cùng năm đó Church dùng tính λ-định nghĩa được để cho “tính được một cách hiệu quả” một nghĩa chính xác, và chứng minh, theo nghĩa này, rằng không có thuật toán nào quyết định một hạng thức có dạng chuẩn tắc hay không [@church1936a]. Trình bày của chính Church về phép tính là cuốn sách năm 1941 của ông [@church1941], cuốn sách xét phép tính λI của @exr:ulc-church1941 bên cạnh phép tính đầy đủ.
 
 Curry và Feys đã viết chuyên khảo về logic tổ hợp và phép tính λ [@curry1958]. Định nghĩa phép thế theo các trường hợp của họ, với phép đổi tên của điều kiện 5, là định nghĩa của @def:ulc-substitution, và họ đã đưa ra định lý tiêu chuẩn hóa đằng sau @thm:ulc-normalization. Tait và Martin-Löf tìm ra chứng minh tính hợp lưu bằng phép rút gọn song song vào đầu những năm 1970, và Takahashi thêm khai triển đầy đủ $M^*$ và tính chất tam giác, làm chứng minh ngắn lại thành chứng minh của @sec:ulc-confluence [@takahashi1995]. De Bruijn đưa ra các chỉ số của ông năm 1972, cho bộ kiểm tra chứng minh Automath [@debruijn1972]. Cuốn sách năm 1984 của Barendregt trở thành tài liệu tham khảo của lĩnh vực [@barendregt1984]; quy ước về biến của @sec:ulc-terms là của ông.
 
@@ -18,6 +18,6 @@ Chương 2 gán cho mỗi hạng thức một kiểu, loại bỏ $\lambda x.x x
 
 ## Sách khác
 
-[@hindley2008, Chapter 1 and Appendices A1 and A2] xét các hạng thức, phép thế, phép chuyển đổi α và các chứng minh tính hợp lưu ở mức của chương này, và Chương 2 của nó xét logic tổ hợp, hệ của @exr:ulc-takahashi. [@barendregt1984] là tài liệu tham khảo: các Chương 2 và 3 cho phép chuyển đổi và phép rút gọn, và Phần III cho lý thuyết phép rút gọn, với định lý Church-Rosser, định lý bảo toàn cho phép tính λI và phép tiêu chuẩn hóa trong Chương 11, và các chiến lược trong Chương 13.
+[@hindley2008, Chapter 1 and Appendices A1 and A2] xét các hạng thức, phép thế, phép chuyển đổi α và các chứng minh tính hợp lưu ở mức của chương này, và Chương 2 của nó xét logic tổ hợp, hệ của @exr:ulc-takahashi. [@barendregt1984] là tài liệu tham khảo, với các Chương 2 và 3 cho phép chuyển đổi và phép rút gọn. Phần III của nó là lý thuyết phép rút gọn, với định lý Church-Rosser, định lý bảo toàn cho phép tính λI và phép tiêu chuẩn hóa trong Chương 11, và các chiến lược trong Chương 13.
 
-Lean 4 được de Moura và Ullrich mô tả [@demoura2021]. Mathlib có lý thuyết về các quan hệ của @sec:ulc-confluence [@mathlib2026]. `Relation.ReflTransGen r` là không hoặc nhiều bước của một quan hệ `r`, `Relation.ReflGen r` là nhiều nhất một bước, và `Relation.Join r a b` nói rằng `a` và `b` có một kết quả rút gọn `r` chung. Định lý `Relation.church_rosser` là @lem:ulc-tiling ở một dạng mạnh hơn, với một giả thiết yếu hơn: nếu một bước của `r` và một bước luôn có thể được nối bằng nhiều nhất một bước ở một bên và một số bước bất kỳ ở bên kia, thì hai phép rút gọn bất kỳ có thể được nối.
+Lean 4 được de Moura và Ullrich mô tả [@demoura2021]. Mathlib có lý thuyết về các quan hệ của @sec:ulc-confluence [@mathlib2026]. `Relation.ReflTransGen r` là không hoặc nhiều bước của một quan hệ `r`, `Relation.ReflGen r` là nhiều nhất một bước, và `Relation.Join r a b` nói rằng `a` và `b` có một kết quả rút gọn `r` chung. Định lý `Relation.church_rosser` là @lem:ulc-tiling ở một dạng mạnh hơn, với một giả thiết yếu hơn. Giả thiết của nó là một bước của `r` và một bước luôn có thể được nối bằng nhiều nhất một bước ở một bên và một số bước bất kỳ ở bên kia. Kết luận của nó là hai phép rút gọn bất kỳ có thể được nối.

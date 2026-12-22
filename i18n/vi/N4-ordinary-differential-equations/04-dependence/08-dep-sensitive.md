@@ -1,12 +1,12 @@
 ---
 title: Sự phụ thuộc nhạy cảm
 source: content/N4-ordinary-differential-equations/04-dependence/08-dep-sensitive.md
-source_hash: "f474cfd1"
+source_hash: d48d64b0
 translator: agent
 reviewed_by: ""
 ---
 
-Các định lý của chương này đúng trên mỗi khoảng thời gian bị chặn. Một thay đổi nhỏ của điểm xuất phát cho một thay đổi nhỏ của nghiệm cho tới một thời điểm $T$ cho trước. Một phương pháp với bước nhỏ cho một sai số nhỏ cho tới $T$. Cả hai chặn đều chứa thừa số $e^{LT}$. Mục này xem xét một phương trình mà ở đó thừa số này là có thật: các nghiệm tách xa nhau với tốc độ mũ, nhưng vẫn ở trong một tập bị chặn. Hình mở đầu của chương cho thấy hai nghiệm của nó.
+Các định lý của chương này đúng tới một thời điểm $T$ cho trước, và các cận của chúng chứa thừa số $e^{LT}$. Mục này xem xét một phương trình mà ở đó thừa số này là có thật: các nghiệm tách xa nhau với tốc độ mũ, nhưng vẫn ở trong một tập bị chặn. Hình mở đầu của chương cho thấy hai nghiệm của nó.
 
 ## Phương trình Lorenz
 
@@ -36,11 +36,14 @@ Các số hạng chứa $xy$ là $2\sigma xy + 2\rho xy - 2(\sigma + \rho) xy = 
 Tập $E$ nơi $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ là một ellipsoid, nên nó compact, và $V$ có một giá trị lớn nhất $M$ trên nó. Ngoài $E$, $\frac{d}{dt}V < 0$. Đặt $c = \max(V(\mathbf{x}(0)), M)$, và giả sử $V(\mathbf{x}(t)) > c$ với một $t > 0$ nào đó trong khoảng cực đại. Gọi $s$ là thời điểm cuối cùng trước $t$ với $V(\mathbf{x}(s)) = c$. Trên $(s, t]$, $V(\mathbf{x}) > c \ge M$, nên $\mathbf{x}$ nằm ngoài $E$, và $V$ giảm ở đó. Khi đó $V(\mathbf{x}(t)) < V(\mathbf{x}(s)) = c$, điều này sai. Vậy nghiệm ở lại trong tập compact $\{V \le c\}$, và theo @thm:exu-blowup nó tồn tại với mọi $t \ge 0$.
 :::
 
+::: lean prop:dep-lorenz-bounded
+:::
+
 ::: figure fig:dep-lorenz {fig=n4-dep-lorenz width=0.55}
 Một nghiệm của phương trình Lorenz với $0 \le t \le 40$, từ một điểm xuất phát gần tập hút, vẽ trong mặt phẳng $(x, z)$. Các chấm đánh dấu các điểm cân bằng $C_\pm$ với $z = 27$, mà nghiệm lần lượt đi vòng quanh. Gốc tọa độ là điểm cân bằng thứ ba.
 :::
 
-Mệnh đề nói rằng mỗi nghiệm đi vào miền $\{V \le M\}$ và bị chặn. Cùng với sự mất thể tích, điều này có nghĩa là các nghiệm dồn lên một tập bị chặn có thể tích $0$. Tập này được gọi là tập hút Lorenz, và hình vẽ cho thấy một phần của nó. Hình dạng của nó là chủ đề của N10.
+Cùng với sự mất thể tích, mệnh đề có nghĩa là các nghiệm dồn lên một tập bị chặn có thể tích $0$. Tập này được gọi là tập hút Lorenz, và hình vẽ cho thấy một phần của nó. Hình dạng của nó là chủ đề của N10.
 
 ## Hai điểm xuất phát
 
@@ -56,6 +59,9 @@ Hành vi trong hình có một tên gọi.
 
 ::: definition def:dep-sensitive (Sự phụ thuộc nhạy cảm vào điều kiện ban đầu)
 Cho $A$ là một tập bất biến của một dòng $\varphi$ mà trên đó mọi nghiệm tồn tại với $t \ge 0$. Dòng có **sự phụ thuộc nhạy cảm vào điều kiện ban đầu** trên $A$ nếu có một $\delta > 0$ với tính chất sau. Với mỗi $\boldsymbol{\xi} \in A$ và mỗi $\varepsilon > 0$ có một điểm $\boldsymbol{\eta} \in A$ với $\lVert \boldsymbol{\eta} - \boldsymbol{\xi} \rVert < \varepsilon$ và một thời điểm $t \ge 0$ với $\lVert \varphi_t(\boldsymbol{\eta}) - \varphi_t(\boldsymbol{\xi}) \rVert \ge \delta$.
+:::
+
+::: lean def:dep-sensitive
 :::
 
 Định nghĩa này không mâu thuẫn với @prop:dep-flow-continuous. Tính liên tục cố định thời điểm $T$ trước, rồi mới đòi một $\varepsilon$ nhỏ. Sự phụ thuộc nhạy cảm cố định $\varepsilon$ trước, rồi để thời gian tăng. Theo @eq:dep-two-starts thời điểm $t$ trong định nghĩa ít nhất là $\tfrac1L \log(\delta/\varepsilon)$, nên nó chỉ tăng như lôgarit của độ chính xác.

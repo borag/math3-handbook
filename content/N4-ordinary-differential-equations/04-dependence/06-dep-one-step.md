@@ -18,6 +18,9 @@ $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v},
 for all $t \in [t_0, T]$, all $\mathbf{u}, \mathbf{v} \in \mathbb{R}^n$ and all $h \in (0, h_0]$.
 :::
 
+::: lean def:dep-increment
+:::
+
 When $\mathbf{f}$ satisfies a Lipschitz condition with the constant $L$, the increment function of each of the three methods does too. For Euler's method $\Lambda = L$. For Heun's method the triangle inequality gives
 $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v}, h) \rVert \le \tfrac12 L \lVert \mathbf{u} - \mathbf{v} \rVert + \tfrac12 L \big( \lVert \mathbf{u} - \mathbf{v} \rVert + hL \lVert \mathbf{u} - \mathbf{v} \rVert \big) , $$
 so $\Lambda = L(1 + \tfrac12 hL)$. The same count for the four slopes of the Runge-Kutta method gives $\Lambda = L\big(1 + \tfrac12 hL + \tfrac16 h^2L^2 + \tfrac1{24} h^3L^3\big)$ (@exr:dep-rk4-lipschitz). For $hL \le 1$ both are less than $2L$.
@@ -30,6 +33,9 @@ Let $\mathbf{x}$ be the exact solution on $[t_0, T]$. The local error measures h
 The local error of the method at the time $t$ with the step $h$ is
 $$ \boldsymbol{\tau}(t, h) = \mathbf{x}(t + h) - \mathbf{x}(t) - h \, \boldsymbol{\Phi}\big(t, \mathbf{x}(t), h\big) . $$ {#eq:dep-local-error}
 The method has the order $p$ if for each $\mathbf{f}$ of class $C^p$ there are numbers $C$ and $h_0 > 0$ with $\lVert \boldsymbol{\tau}(t, h) \rVert \le C h^{p+1}$ for all $t \in [t_0, T - h]$ and $h \in (0, h_0]$.
+:::
+
+::: lean def:dep-order
 :::
 
 The exponent is $p + 1$ and not $p$. A method makes $N = (T - t_0)/h$ steps, and $N$ local errors of the size $h^{p+1}$ add up to a size $h^p$. The theorem below makes this count precise.
@@ -73,7 +79,8 @@ $$ e_k \le (1 + a)^k e_0 + b \big( 1 + (1 + a) + \dots + (1 + a)^{k-1} \big) = (
 Indeed, the step from $k$ to $k + 1$ multiplies this bound by $1 + a$ and adds $b$, which gives the bound for $k + 1$. Since $1 + a \le e^a$, $(1 + a)^k \le e^{ka}$, and the right side grows when $(1 + a)^k$ does.
 :::
 
-The bound has the same shape as @eq:dep-gronwall-affine, with $ka$ in place of $L(t - a)$. The continuous version follows from the discrete one by a limit, and the discrete one is the tool for methods.
+::: lean prop:dep-discrete-gronwall
+:::
 
 ## The global error
 
@@ -88,7 +95,10 @@ $$ \mathbf{y}_{k+1} - \mathbf{x}(t_{k+1}) = \mathbf{y}_k - \mathbf{x}(t_k) + h \
 So $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$. @prop:dep-discrete-gronwall with $a = h\Lambda$ and $b = Ch^{p+1}$ gives @eq:dep-global-error, since $b/a = Ch^p/\Lambda$ and $ka = \Lambda(t_k - t_0)$.
 :::
 
-With an exact start, a method of order $p$ has a global error of at most a constant times $h^p$ on a fixed interval. Halving the step divides the error by about $2^p$. The constant contains the factor $e^{\Lambda (T - t_0)}$, as in @thm:dep-continuous, and on a long interval it may be huge. The theorem says nothing about the step that makes the error small. It says how the error falls when the step falls.
+::: lean thm:dep-global-error
+:::
+
+With an exact start, a method of order $p$ has a global error of at most a constant times $h^p$ on a fixed interval. Halving the step divides the error by about $2^p$. The constant contains the factor $e^{\Lambda (T - t_0)}$, as in @thm:dep-continuous, and on a long interval it may be huge.
 
 The global Lipschitz condition is too strong for most equations, but the proof of @lem:dep-near removes it. Take a compact tube of radius $r$ about the graph of $\mathbf{x}$ and a constant $\Lambda$ for $\boldsymbol{\Phi}$ on it. While the points $\mathbf{y}_k$ stay in the tube the proof gives @eq:dep-global-error, and for small $h$ this bound is less than $r$, so by induction all points stay in the tube.
 
@@ -134,7 +144,7 @@ For the spring $x' = v$, $v' = -x$ on $[0, 2]$ with $(x, v)(0) = (1, 0)$ the pro
 | 40 | 1.041 | 2.013 | 4.013 | 5.025 |
 | 80 | 1.021 | 2.007 | 4.007 | 5.019 |
 
-The measured orders tend to $1$, $2$, $4$ and $5$ as $n$ grows. For small $n$ the next term of the error, of the size $h^{p+1}$, still matters. A measured order that does not settle near an integer is a sign of an error in the program, or of a field that is not smooth enough.
+The measured orders tend to $1$, $2$, $4$ and $5$ as $n$ grows. For small $n$ the next term of the error, of the size $h^{p+1}$, still matters.
 
 @fig:dep-order compares the three methods of Chapter 1 by their cost. The work of a method is the number of evaluations of $\mathbf{f}$: one per step for Euler's method, two for Heun's method and four for the Runge-Kutta method. In logarithmic scales the error against the work is a line of slope $-p$. For the pendulum on $[0, 10]$, the Runge-Kutta method with $1600$ evaluations is more accurate than Euler's method with $6400$ evaluations, by a factor of more than $10^5$. A method of high order costs more per step but less for a given accuracy, as long as the solution is smooth.
 

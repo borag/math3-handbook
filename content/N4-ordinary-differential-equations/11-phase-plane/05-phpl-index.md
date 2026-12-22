@@ -2,13 +2,13 @@
 title: The index of a closed curve
 ---
 
-Walk once around a closed curve and watch the arrow of the field. When you come back to the start the arrow points the same way as before, so it has turned by an integer number of full turns. Poincaré called this number the index of the curve. It does not change when the curve moves, as long as it does not pass an equilibrium. So it detects equilibria inside a curve, and @sec:phpl-equilibrium-index shows that it detects the equilibria inside a closed orbit.
+Walk once around a closed curve and watch the arrow of the field. When you come back to the start the arrow points the same way as before, so it has turned by an integer number of full turns, the index of the curve. It does not change when the curve moves, as long as it does not pass an equilibrium. So it detects equilibria inside a curve, and @sec:phpl-equilibrium-index shows that it detects the equilibria inside a closed orbit.
 
 In this section and the next we identify $\mathbb{R}^2$ with $\mathbb{C}$ when it helps, and we write $S^1$ for the unit circle. A closed curve is a continuous map $\gamma \colon [0, 1] \to \mathbb{R}^2$ with $\gamma(0) = \gamma(1)$.
 
 ## A continuous angle
 
-The angle of a point of $S^1$ is defined only up to a multiple of $2\pi$. Along a path the choice can be made continuous, and then it is unique up to the start. For piecewise smooth curves the proof of @thm:winding-integer in N2 builds this angle as a line integral of the angle field. We need it for continuous curves, and the proof is shorter.
+The angle of a point of $S^1$ is defined only up to a multiple of $2\pi$. For piecewise smooth curves the proof of @thm:winding-integer in N2 builds a continuous angle as a line integral of the angle field. We need it for continuous curves, and the proof is shorter.
 
 ::: lemma lem:phpl-lift (A continuous angle)
 Let $u \colon [0, 1] \to S^1$ be continuous and let $\theta_0$ be a number with $u(0) = (\cos\theta_0, \sin\theta_0)$. There is exactly one continuous $\theta \colon [0, 1] \to \mathbb{R}$ with $\theta(0) = \theta_0$ and $u(s) = (\cos\theta(s), \sin\theta(s))$ for all $s$.
@@ -25,6 +25,9 @@ Let $\gamma$ be a closed curve in $W$ on which the field $\mathbf{f}$ has no zer
 $$ I_{\mathbf{f}}(\gamma) = \frac{\theta(1) - \theta(0)}{2\pi} . $$ {#eq:phpl-index}
 :::
 
+::: lean def:phpl-index-curve
+:::
+
 Since $u(1) = u(0)$, the index is an integer. By the uniqueness in @lem:phpl-lift, a change of $\theta_0$ by $2\pi k$ adds $2\pi k$ to all of $\theta$, so the index does not depend on it. The same definition gives the winding number of any closed curve $\alpha$ in $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ about the origin, with $u = \alpha / \lVert \alpha \rVert$. So $I_{\mathbf{f}}(\gamma)$ is the winding number of the curve $\mathbf{f} \circ \gamma$ about $\mathbf{0}$, and when this curve is piecewise smooth it is the [[winding-number]] $w(\mathbf{f} \circ \gamma, \mathbf{0})$ of @def:winding-number, by the proof of @thm:winding-integer. @fig:phpl-index-curve shows both pictures for the field $\mathbf{f}(z) = z^2$ and the unit circle: as $\gamma$ goes around once, $\mathbf{f} \circ \gamma$ goes around twice, and the index is $2$.
 
 ::: figure fig:phpl-index-curve {fig=n4-phpl-index-curve panels=2 width=1.0}
@@ -37,7 +40,7 @@ In the last form $df$ and $dg$ are the differentials of $f$ and $g$ on $W$, and 
 
 ## Invariance
 
-Two closed curves in $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ that stay close, compared with their distance from the origin, wind equally often. Think of a person who walks around a tree with a dog on a leash: if the leash is shorter than the distance of the person from the tree, the dog goes around the tree as often as the person.
+Think of a person who walks around a tree with a dog on a leash: if the leash is shorter than the distance of the person from the tree, the dog goes around the tree as often as the person.
 
 ::: lemma lem:phpl-dog (The dog on a leash)
 Let $\alpha$ and $\beta$ be closed curves in $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ with $\lVert \beta(s) - \alpha(s) \rVert < \lVert \alpha(s) \rVert$ for all $s$. Then $\alpha$ and $\beta$ have the same winding number about $\mathbf{0}$.

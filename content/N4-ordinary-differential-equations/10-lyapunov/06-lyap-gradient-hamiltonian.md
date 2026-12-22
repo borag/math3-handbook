@@ -2,7 +2,7 @@
 title: Gradient and Hamiltonian systems
 ---
 
-For most systems a Lyapunov function is hard to find. Two large classes of systems come with one. In a gradient system the field points down the slope of a function $V$, so $V$ decreases along every solution. In a Hamiltonian system the field runs along the level sets of a function $H$, so $H$ stays constant. The pendulum belongs to the second class, and friction moves it towards the first.
+Two large classes of systems come with a Lyapunov function. In a gradient system the field points down the slope of a function $V$, so $V$ decreases along every solution. In a Hamiltonian system the field runs along the level sets of a function $H$, so $H$ stays constant. The pendulum belongs to the second class, and friction moves it towards the first.
 
 ## Gradient systems
 
@@ -10,6 +10,9 @@ For most systems a Lyapunov function is hard to find. Two large classes of syste
 Let $V \colon W \to \mathbb{R}$ be of class $C^2$ on an open set $W \subseteq \mathbb{R}^n$. The system
 $$ \mathbf{x}' = -\nabla V(\mathbf{x}) $$ {#eq:lyap-gradient}
 is the **gradient system** of $V$.
+:::
+
+::: lean def:lyap-gradient-system
 :::
 
 The field $-\nabla V$ is of class $C^1$, so solutions exist and are unique. The equilibria are the critical points of $V$, where the [[gradient|gradient]] vanishes. By @eq:lyap-vdot,
@@ -32,6 +35,9 @@ Let $\mathbf{x}' = -\nabla V(\mathbf{x})$ be a gradient system on $W$.
 3. Let $\mathbf{x}(t)$ stay in the compact set $K$. As in the proof of @thm:lyap-lasalle, $V(\mathbf{x}(t))$ decreases to a limit $L$, $V = L$ on $\omega(\boldsymbol{\xi})$, and $\dot V = 0$ at each point of $\omega(\boldsymbol{\xi})$, since $\omega(\boldsymbol{\xi})$ is invariant (@lem:lyap-limit-set). By @eq:lyap-gradient-vdot, $\nabla V = \mathbf{0}$ there.
 :::
 
+::: lean prop:lyap-gradient
+:::
+
 The linearization at an equilibrium $\mathbf{p}$ is $A = -D^2 V(\mathbf{p})$, minus the [[hessian-matrix|Hessian]] of $V$. It is symmetric (@prop:hessian-symmetric), so its eigenvalues are real. Thus a gradient system has no spirals and no centers near an equilibrium where the Hessian is invertible. When the Hessian is positive definite, $\mathbf{p}$ is a strict local minimum (@thm:second-derivative-test-rn), and all eigenvalues of $A$ are negative.
 
 ::: example ex:lyap-gradient-two-wells (Two wells)
@@ -48,7 +54,7 @@ The gradient system of $V = x_1^4 - 2 x_1^2 + x_2^2$. The level curves of $V$ ar
 
 ## Hamiltonian systems
 
-Let $n = 2m$, and write $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ with $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. In mechanics $\mathbf{u}$ holds the positions and $\mathbf{v}$ the momenta. Let
+Let $n = 2m$, and write $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ with $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. Let
 $$ J = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix} , $$
 with the $m \times m$ blocks $0$ and $I$. Then $J^{\mathsf T} = -J$.
 
@@ -56,6 +62,9 @@ with the $m \times m$ blocks $0$ and $I$. Then $J^{\mathsf T} = -J$.
 Let $H \colon W \to \mathbb{R}$ be of class $C^2$ on an open set $W \subseteq \mathbb{R}^{2m}$. The system
 $$ \mathbf{x}' = J \nabla H(\mathbf{x}) , \qquad \text{that is,} \qquad \mathbf{u}' = \frac{\partial H}{\partial \mathbf{v}} , \quad \mathbf{v}' = -\frac{\partial H}{\partial \mathbf{u}} , $$ {#eq:lyap-hamiltonian}
 is the **Hamiltonian system** of $H$. The function $H$ is its Hamiltonian.
+:::
+
+::: lean def:lyap-hamiltonian
 :::
 
 The pendulum $x_1' = x_2$, $x_2' = -\sin x_1$ is the Hamiltonian system of the energy $H = \frac12 x_2^2 + 1 - \cos x_1$, with $m = 1$. In the plane, $J \nabla H$ is the gradient turned by a right angle, so the field is tangent to the level curves of $H$.
@@ -75,6 +84,9 @@ Let $\mathbf{x}' = J \nabla H(\mathbf{x})$ be a Hamiltonian system on $W$.
 Suppose $\mathbf{p}$ were asymptotically stable, with every solution from $B_\eta$ tending to $\mathbf{p}$. For $\boldsymbol{\xi} \in B_\eta$, $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$, so $H(\boldsymbol{\xi}) = H(\mathbf{p})$. For $\boldsymbol{\xi} \ne \mathbf{p}$ close to $\mathbf{p}$ this contradicts the strict extremum.
 :::
 
+::: lean prop:lyap-hamiltonian
+:::
+
 The proposition says more than the linearization. At an equilibrium the linearization is $A = J \, D^2 H(\mathbf{p})$. For $m = 1$ its trace is $0$, so its eigenvalues are $\pm \lambda$ with $\lambda$ real or purely imaginary. When the Hessian is definite they are purely imaginary, and the linearization does not decide (Section 10.1). The divergence of $J \nabla H$ is also $0$, so by @thm:dep-liouville every time-$t$ map has a derivative with the determinant $1$: the flow preserves area.
 
 ::: example ex:lyap-double-well (A particle in a double well)
@@ -88,8 +100,6 @@ At $\mathbf{0}$ the linearization is $x_1' = x_2$, $x_2' = x_1$, with the eigenv
 ::: figure fig:lyap-hamiltonian {fig=n4-lyap-hamiltonian width=1.0}
 The Hamiltonian system of $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$. The orbits are the level curves $H = -0.2$ and $-0.1$ inside the two wells and $H = 0.15$ and $0.6$ around both. They run clockwise. The figure eight $H = 0$ (accent) consists of the saddle at $\mathbf{0}$ and two orbits that tend to it as $t \to \infty$ and as $t \to -\infty$.
 :::
-
-Friction turns a Hamiltonian system into a system with a decreasing $H$. For the damped pendulum of @ex:lyap-damped-pendulum, $\dot H = -b x_2^2$, and the stable equilibrium becomes asymptotically stable.
 
 ::: pitfall pit:lyap-euler-energy (A numerical method can change the stability)
 A computed orbit of a Hamiltonian system need not keep $H$ constant. For $x_1' = x_2$, $x_2' = -x_1$, one step of Euler's method with the step $h$ maps $(x_1, x_2)$ to $(x_1 + h x_2, x_2 - h x_1)$. A short computation gives $(x_1 + h x_2)^2 + (x_2 - h x_1)^2 = (1 + h^2)(x_1^2 + x_2^2)$. So the computed points spiral outwards, and the stable center looks unstable. The classical Runge-Kutta method (@alg:foe-rk4) changes $H$ much less, but it does not keep it exactly either. Check the value of $H$ along a computed orbit before you trust a picture of it.

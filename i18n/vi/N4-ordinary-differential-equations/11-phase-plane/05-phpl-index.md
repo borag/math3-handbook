@@ -1,18 +1,18 @@
 ---
 title: "Chỉ số của một đường cong đóng"
 source: content/N4-ordinary-differential-equations/11-phase-plane/05-phpl-index.md
-source_hash: "0361138b"
+source_hash: "0d1658fa"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy đi một vòng quanh một đường cong đóng và quan sát mũi tên của trường. Khi bạn trở lại điểm xuất phát, mũi tên chỉ cùng một hướng như trước, nên nó đã quay một số nguyên vòng trọn. Poincaré gọi số này là chỉ số của đường cong. Nó không thay đổi khi đường cong di chuyển, miễn là đường cong không đi qua một điểm cân bằng. Vì vậy nó phát hiện các điểm cân bằng bên trong một đường cong, và @sec:phpl-equilibrium-index cho thấy nó phát hiện các điểm cân bằng bên trong một quỹ đạo đóng.
+Hãy đi một vòng quanh một đường cong đóng và quan sát mũi tên của trường. Khi bạn trở lại điểm xuất phát, mũi tên chỉ cùng một hướng như trước, nên nó đã quay một số nguyên vòng trọn, và số này gọi là chỉ số của đường cong. Nó không thay đổi khi đường cong di chuyển, miễn là đường cong không đi qua một điểm cân bằng. Vì vậy nó phát hiện các điểm cân bằng bên trong một đường cong, và @sec:phpl-equilibrium-index cho thấy nó phát hiện các điểm cân bằng bên trong một quỹ đạo đóng.
 
 Trong mục này và mục sau, ta đồng nhất $\mathbb{R}^2$ với $\mathbb{C}$ khi điều đó có ích, và ta viết $S^1$ cho đường tròn đơn vị. Một đường cong đóng là một ánh xạ liên tục $\gamma \colon [0, 1] \to \mathbb{R}^2$ có $\gamma(0) = \gamma(1)$.
 
 ## Một góc liên tục
 
-Góc của một điểm của $S^1$ chỉ được xác định sai khác một bội của $2\pi$. Dọc theo một đường đi, ta có thể chọn góc một cách liên tục, và khi đó nó duy nhất khi đã cố định giá trị ban đầu. Với các đường cong trơn từng khúc, chứng minh @thm:winding-integer trong N2 dựng góc này dưới dạng một tích phân đường của trường góc. Ta cần nó cho các đường cong liên tục, và chứng minh ngắn hơn.
+Góc của một điểm của $S^1$ chỉ được xác định sai khác một bội của $2\pi$. Với các đường cong trơn từng khúc, chứng minh @thm:winding-integer trong N2 dựng một góc liên tục dưới dạng một tích phân đường của trường góc. Ta cần nó cho các đường cong liên tục, và chứng minh ngắn hơn.
 
 ::: lemma lem:phpl-lift (Một góc liên tục)
 Cho $u \colon [0, 1] \to S^1$ liên tục và cho $\theta_0$ là một số có $u(0) = (\cos\theta_0, \sin\theta_0)$. Có đúng một hàm liên tục $\theta \colon [0, 1] \to \mathbb{R}$ với $\theta(0) = \theta_0$ và $u(s) = (\cos\theta(s), \sin\theta(s))$ với mọi $s$.
@@ -29,6 +29,9 @@ Cho $\gamma$ là một đường cong đóng trong $W$ mà trên đó trường 
 $$ I_{\mathbf{f}}(\gamma) = \frac{\theta(1) - \theta(0)}{2\pi} . $$ {#eq:phpl-index}
 :::
 
+::: lean def:phpl-index-curve
+:::
+
 Vì $u(1) = u(0)$, chỉ số là một số nguyên. Theo tính duy nhất trong @lem:phpl-lift, việc đổi $\theta_0$ thêm $2\pi k$ cộng $2\pi k$ vào toàn bộ $\theta$, nên chỉ số không phụ thuộc vào nó. Cùng định nghĩa đó cho số vòng quấn của một đường cong đóng bất kỳ $\alpha$ trong $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ quanh gốc tọa độ, với $u = \alpha / \lVert \alpha \rVert$. Vậy $I_{\mathbf{f}}(\gamma)$ là số vòng quấn của đường cong $\mathbf{f} \circ \gamma$ quanh $\mathbf{0}$, và khi đường cong này trơn từng khúc, nó là [[winding-number]] $w(\mathbf{f} \circ \gamma, \mathbf{0})$ của @def:winding-number, theo chứng minh @thm:winding-integer. @fig:phpl-index-curve cho thấy cả hai bức tranh với trường $\mathbf{f}(z) = z^2$ và đường tròn đơn vị: khi $\gamma$ đi một vòng, $\mathbf{f} \circ \gamma$ đi hai vòng, và chỉ số là $2$.
 
 ::: figure fig:phpl-index-curve {fig=n4-phpl-index-curve panels=2 width=1.0}
@@ -41,7 +44,7 @@ Trong dạng cuối, $df$ và $dg$ là các vi phân của $f$ và $g$ trên $W$
 
 ## Tính bất biến
 
-Hai đường cong đóng trong $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ luôn ở gần nhau, so với khoảng cách của chúng tới gốc tọa độ, thì quấn quanh gốc cùng một số lần. Hãy nghĩ tới một người đi quanh một cái cây với một con chó buộc dây: nếu sợi dây ngắn hơn khoảng cách từ người đó tới cái cây, con chó đi quanh cái cây cùng số lần với người.
+Hãy nghĩ tới một người đi quanh một cái cây với một con chó buộc dây: nếu sợi dây ngắn hơn khoảng cách từ người đó tới cái cây, con chó đi quanh cái cây cùng số lần với người.
 
 ::: lemma lem:phpl-dog (Con chó buộc dây)
 Cho $\alpha$ và $\beta$ là các đường cong đóng trong $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ với $\lVert \beta(s) - \alpha(s) \rVert < \lVert \alpha(s) \rVert$ với mọi $s$. Khi đó $\alpha$ và $\beta$ có cùng số vòng quấn quanh $\mathbf{0}$.
