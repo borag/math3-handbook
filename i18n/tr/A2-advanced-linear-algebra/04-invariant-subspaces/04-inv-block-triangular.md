@@ -40,7 +40,7 @@ $U$, $T$ altında değişmez olsun. $(T/U)(v + U) = Tv + U$ ile verilen $T/U \co
 Formül, $v$'nin kendi yan kümesindeki seçimine bağlı değildir. $v + U = v' + U$ ise $v - v'$, $U$'dadır, bu yüzden $Tv - Tv' = T(v - v')$ da $U$'dadır ve $Tv + U = Tv' + U$ olur. Burada $U$'nun değişmez olduğunu kullanırız. $T/U$ operatörü, $T$ doğrusal olduğu için doğrusaldır.
 
 ::: proposition prop:inv-quotient-block (Bölüm operatörünün bloğu)
-$U$, @eq:inv-block ile birlikte $T$ altında değişmez olsun. $w_1 + U, \dots, w_{n-m} + U$ yan kümeleri $V/U$'nun bir tabanıdır ve $D$, $T/U$'nun bu tabandaki matrisidir.
+$U$, $T$ altında değişmez olsun ve matris @eq:inv-block biçiminde olsun. $w_1 + U, \dots, w_{n-m} + U$ yan kümeleri $V/U$'nun bir tabanıdır ve $D$, $T/U$'nun bu tabandaki matrisidir.
 :::
 
 ::: proof

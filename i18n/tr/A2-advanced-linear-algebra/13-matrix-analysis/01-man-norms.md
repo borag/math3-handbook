@@ -18,10 +18,10 @@ $F$ üzerinde bir $V$ vektör uzayında norm, $V$'den $[0, \infty)$'a giden ve h
 
 $F^n$ üzerinde üç norm kullanırız:
 $$ \lVert x \rVert_1 = \sum_{i=1}^n |x_i| , \qquad \lVert x \rVert_2 = \Big( \sum_{i=1}^n |x_i|^2 \Big)^{1/2} , \qquad \lVert x \rVert_\infty = \max_i |x_i| . $$ {#eq:man-p-norms}
-2-norm, A1'deki ve Bölüm 8'deki uzunluktur. Kurallar 1-norm ve maksimum normu için hemen sağlanır. 2-norm için kural 3, Bölüm 8'deki üçgen eşitsizliğidir. @fig:man-unit-balls, $\mathbb{R}^2$ içindeki birim topları gösterir.
+2-norm, A1'deki ve Bölüm 8'deki uzunluktur. Kurallar 1-norm ve maksimum normu için hemen sağlanır. 2-norm için kural 3, Bölüm 8'deki üçgen eşitsizliğidir. @fig:man-unit-balls, $\mathbb{R}^2$ içindeki birim yuvarları gösterir.
 
 ::: figure fig:man-unit-balls {fig=a2-man-unit-balls width=0.5}
-$\mathbb{R}^2$ içinde üç normun $\lVert x \rVert \le 1$ birim topları: 1-normun eşkenar dörtgeni, 2-normun diski ve maksimum normunun karesi. $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1$ olduğu için iç içedirler.
+$\mathbb{R}^2$ içinde üç normun $\lVert x \rVert \le 1$ birim yuvarları: 1-normun eşkenar dörtgeni, 2-normun diski ve maksimum normunun karesi. $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1$ olduğu için iç içedirler.
 :::
 
 Üç norm birbirine yakındır:

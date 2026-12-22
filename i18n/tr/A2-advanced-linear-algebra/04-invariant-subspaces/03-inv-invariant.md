@@ -36,7 +36,7 @@ Doğru, ancak ve ancak $Tv$, $\operatorname{span}(v)$ içinde olduğunda, yani b
 Özvektör olmayan bir $v$ vektörü kendi doğrusundan çıkar. O zaman $v$'yi içeren her değişmez alt uzay $Tv$'yi, sonra $T^2 v$'yi içerir ve bu böyle devam eder. Sıradaki önerme bu özellikteki en küçük alt uzayı bulur.
 
 ::: proposition prop:inv-smallest-invariant (Bir vektörün değişmez alt uzayı)
-$V$ sonlu boyutlu olsun, $v \neq 0$ olsun ve $d$, $T^d v$'nin $\operatorname{span}(v, Tv, \dots, T^{d-1} v)$ içinde olduğu ilk indeks olsun. O zaman $U = \operatorname{span}(v, Tv, \dots, T^{d-1} v)$, $T$ altında değişmezdir, boyutu $d$'dir ve $v$'yi içeren $T$'nin her değişmez alt uzayının içinde yer alır.
+$V$ sonlu boyutlu olsun, $v \neq 0$ olsun ve $d$, $T^d v$'nin $\operatorname{span}(v, Tv, \dots, T^{d-1} v)$ içinde olduğu ilk indeks olsun. O zaman $U = \operatorname{span}(v, Tv, \dots, T^{d-1} v)$, $T$ altında değişmezdir, boyutu $d$'dir ve $T$'nin $v$'yi içeren her değişmez alt uzayının içinde yer alır.
 :::
 
 ::: proof

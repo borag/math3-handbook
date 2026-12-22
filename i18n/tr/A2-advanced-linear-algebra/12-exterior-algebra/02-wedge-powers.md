@@ -64,7 +64,7 @@ $\binom{n}{k}$ boyutları Pascal üçgeninin bir satırını oluşturur ve topla
 (a) $V = F^3$ için $e_S$ taban elemanları: $\{1, 2, 3\}$ kümesinin her $S$ alt kümesi için bir tane, $S$'nin eleman sayısına göre satırlara dizilmiş. $T$'nin $S$'den bir fazla elemanı varsa $e_S$ ile $e_T$ bir çizgiyle birleştirilir. Satırlarda $1, 3, 3, 1$ eleman vardır. (b) $n = 0, \dots, 6$ için $\binom{n}{k}$ boyutları; $n = 3$ satırı (a) içindeki satırdır ve sağdaki sayılar $2^n$ toplamlarıdır.
 :::
 
-::: pitfall pit:wedge-not-every (Her $k$-vektör bir kama çarpımı değildir)
+::: pitfall pit:wedge-not-every (Her $k$-vektör bir kama çarpımı olmak zorunda değildir)
 $\Lambda^k V$'nin bir elemanı kama çarpımlarının bir toplamıdır ve tek bir kama çarpımı olmak zorunda değildir. $\Lambda^2 F^4$ içinde $e_1 \wedge e_2 + e_3 \wedge e_4$ elemanı hiçbir $u, v$ için $u \wedge v$'ye eşit değildir: @thm:wedge-decomposable bunun için bir test verir. $k = 1$ ve $k = n - 1$ için her eleman bir kama çarpımıdır (@exr:wedge-n-minus-one).
 :::
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$A$'nın değişmez çarpanları, elemanları polinom olan $xI - A$ matrisinden gelir. Bu kısım, A1'in sayılardan oluşan matrisleri indirgemesi gibi, bu tür matrisleri satır ve sütun işlemleriyle indirger. Fark şudur: yalnızca sıfırdan farklı sabitlere, yani $0$ dereceli polinomlara bölebiliriz. Bu yüzden hedef birim matris değil, polinomlardan oluşan bir köşegen matristir.
+$A$'nın değişmezleri, elemanları polinom olan $xI - A$ matrisinden gelir. Bu kısım, A1'in sayılardan oluşan matrisleri indirgemesi gibi, bu tür matrisleri satır ve sütun işlemleriyle indirger. Fark şudur: yalnızca sıfırdan farklı sabitlere, yani $0$ dereceli polinomlara bölebiliriz. Bu yüzden hedef birim matris değil, polinomlardan oluşan bir köşegen matristir.
 
 ## F[x] üzerinde elemanter işlemler
 
@@ -36,7 +36,7 @@ $M \approx N$ ise her $j$ için $D_j(M) = D_j(N)$ olur.
 :::
 
 ::: proof
-Bir satır işlemini kontrol etmek yeterlidir; sütunlar aynıdır. Bir yer değiştirme ya da bir sabitle çarpma, her $j \times j$ minörü en çok bir sabit çarpanla değiştirir. $N$, $M$'den $s$ satırının $q$ katının $t$ satırına eklenmesiyle elde edilsin. $N$'nin $t$ satırını kullanmayan ya da hem $s$ hem $t$ satırlarını kullanan bir $j \times j$ minörü, $M$'nin aynı minörüne eşittir. $t$ satırını kullanan ama $s$ satırını kullanmayan bir minör, bir satırdaki toplam kuralına (A1, @thm:det-unique) göre, $M$'nin minörü ile $M$'nin bir minörünün $q$ katının toplamına eşittir. Her durumda $N$'nin minörü, $M$'nin minörlerinin $F[x]$ üzerinde bir bileşimidir, bu yüzden $D_j(M)$, $D_j(N)$'yi böler. Ters işlem karşıtını verir ve ikisi de monik olduğundan eşitlik çıkar.
+Tek bir satır işlemini kontrol etmek yeterlidir; sütunlar için durum aynıdır. Bir yer değiştirme ya da bir sabitle çarpma, her $j \times j$ minörü en çok bir sabit çarpanla değiştirir. $N$, $M$'den $s$ satırının $q$ katının $t$ satırına eklenmesiyle elde edilsin. $N$'nin $t$ satırını kullanmayan ya da hem $s$ hem $t$ satırlarını kullanan bir $j \times j$ minörü, $M$'nin aynı minörüne eşittir. $t$ satırını kullanan ama $s$ satırını kullanmayan bir minör, bir satırdaki toplam kuralına (A1, @thm:det-unique) göre, $M$'nin minörü ile $M$'nin bir minörünün $q$ katının toplamına eşittir. Her durumda $N$'nin minörü, $M$'nin minörlerinin $F[x]$ üzerinde bir bileşimidir, bu yüzden $D_j(M)$, $D_j(N)$'yi böler. Ters işlem karşıtını verir ve ikisi de monik olduğundan eşitlik çıkar.
 :::
 
 ::: theorem thm:rcf-smith-form (Smith biçimi)
@@ -64,9 +64,9 @@ Varlık ispatı bir algoritmadır. Yalnızca kalanlı bölmeyi kullanır, bu yü
 :::
 
 ::: example ex:rcf-smith-two (2 × 2 bir Smith biçimi)
-$\mathbb{Q}[x]$ üzerinde $M = \begin{bmatrix} x^2 & x + 1 \\ x - 1 & x^2 \end{bmatrix}$ olsun. Pivot, derecesi $1$ olan $x + 1$'dir. Sütunları değiştirin. $x^2 = (x - 1)(x + 1) + 1$ olduğundan, $2$. satırdan $1$. satırın $x - 1$ katını, $2$. sütundan da $1$. sütunun $x - 1$ katını çıkarın:
+$\mathbb{Q}[x]$ üzerinde $M = \begin{bmatrix} x^2 & x + 1 \\ x - 1 & x^2 \end{bmatrix}$ olsun. Pivot, derecesi $1$ olan $x + 1$'dir. Sütunların yerini değiştirin. $x^2 = (x - 1)(x + 1) + 1$ olduğundan, $2$. satırdan $1$. satırın $x - 1$ katını, $2$. sütundan da $1$. sütunun $x - 1$ katını çıkarın:
 $$ \begin{bmatrix} x + 1 & x^2 \\ x^2 & x - 1 \end{bmatrix} \approx \begin{bmatrix} x + 1 & 1 \\ 1 & x^2 - x^3 \end{bmatrix}. $$
-Kalanlar $0$ dereceli $1$'dir, bu yüzden yeni pivot $1$ olur. Satırları değiştirin, $2$. satırdan $1$. satırın $x + 1$ katını çıkarın ve $1$. satırı temizleyin:
+Kalanlar $0$ dereceli $1$'dir, bu yüzden yeni pivot $1$ olur. Satırların yerini değiştirin, $2$. satırdan $1$. satırın $x + 1$ katını çıkarın ve $1$. satırı temizleyin:
 $$ \begin{bmatrix} 1 & x^2 - x^3 \\ x + 1 & 1 \end{bmatrix} \approx \begin{bmatrix} 1 & 0 \\ 0 & x^4 - x^2 + 1 \end{bmatrix}. $$
 Kontrol olarak $D_1 = 1$ ve $D_2 = \det M = x^4 - x^2 + 1$'dir. @fig:rcf-smith-steps dereceleri izler.
 :::
@@ -75,7 +75,7 @@ Kontrol olarak $D_1 = 1$ ve $D_2 = \det M = x^4 - x^2 + 1$'dir. @fig:rcf-smith-s
 @ex:rcf-smith-two içindeki $M$'nin elemanlarının algoritma boyunca dereceleri. Çizgi, sıfır elemanı gösterir. Çerçeveli pivotun derecesi önce $1$, sonra $0$'dır. $(2, 2)$ elemanı $4 = \deg \det M$ derecesini alır.
 :::
 
-Daha büyük matrisler için $d_j = D_j / D_{j-1}$ formülü iyi bir kontroldür, küçük matrisler için de çoğu zaman en hızlı yöntemdir. @fig:rcf-smith-diagonal, içindeki resim, bir Smith biçiminin şeklini EBOB'larıyla gösterir.
+Daha büyük matrisler için $d_j = D_j / D_{j-1}$ formülü iyi bir kontroldür, küçük matrisler için de çoğu zaman en hızlı yöntemdir. @fig:rcf-smith-diagonal içindeki resim, bir Smith biçiminin şeklini EBOB'larıyla gösterir.
 
 ::: example ex:rcf-smith-jordan (xI - J matrisinin Smith biçimi)
 $J = J_2(2) \oplus J_1(2)$ olsun. O zaman şu matrisi elde ederiz:

@@ -68,7 +68,7 @@ $Q$, $\det Q = 1$ olan gerçek bir ortogonal $3 \times 3$ matris olsun.
 $T^* = -T$ ise $T$ operatörüne çarpık eşlenik denir.
 
 1. $T$'nin normal olduğunu ve özdeğerlerinin sanal eksen üzerinde bulunduğunu gösterin.
-2. $T$, $n$ tek olmak üzere gerçek bir çarpık simetrik $n \times n$ matris olsun. @cor:spec-real-normal-form sonucunu kullanarak $\det T = 0$ olduğunu gösterin.
+2. $T$, $n$ tek sayı olmak üzere gerçek bir çarpık simetrik $n \times n$ matris olsun. @cor:spec-real-normal-form sonucunu kullanarak $\det T = 0$ olduğunu gösterin.
 3. $I - T$'nin tersinir olduğunu ve $(I + T)(I - T)^{-1}$ matrisinin üniter olduğunu gösterin.
 :::
 

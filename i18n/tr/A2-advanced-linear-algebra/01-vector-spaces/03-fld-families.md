@@ -49,7 +49,7 @@ $(v_k)_{k \in \mathbb{N}}$ ailesinin $F^{\mathbb{N}}$'i gerdiğini varsayalım; 
 ::: lean prop:fld-sequences-no-countable-basis
 :::
 
-Sonuç her cisim üzerinde geçerlidir. Erdős ve Kaplansky'ye ait genel ispat, $F^{\mathbb{N}}$'in boyutunun $F^{\mathbb{N}}$'in kendi kardinalitesi olduğunu gösterir. Bölüm 3 bu uzayla $F[x]$'in dualı olarak yeniden karşılaşır ve $F[x]$ ile $F^{\mathbb{N}}$ arasındaki fark, bir uzayla dualı arasındaki farktır.
+Sonuç her cisim üzerinde geçerlidir. Erdős ve Kaplansky'ye ait genel ispat, $F^{\mathbb{N}}$'in boyutunun $F^{\mathbb{N}}$'in kendi kardinalitesi olduğunu gösterir. Bölüm 3 bu uzayla $F[x]$'in duali olarak yeniden karşılaşır ve $F[x]$ ile $F^{\mathbb{N}}$ arasındaki fark, bir uzayla duali arasındaki farktır.
 
 ## Koordinatlar
 

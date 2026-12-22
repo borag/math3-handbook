@@ -26,7 +26,7 @@ $$ S_Nf(x) = \sin x + \frac{\sin 2x}{2} + \dots + \frac{\sin Nx}{N} . $$
 @fig:cip-fourier-sums içindeki resim $S_1f$, $S_3f$ ve $S_{10}f$ toplamlarını çizer. $N$ büyüdükçe toplamlar $f$'ye yaklaşır ve sıçramaların arasında $f$'ye yakınsar. Her sıçramanın yakınında, her $N$ için toplamlar $f$'yi sıçramanın yaklaşık $\%9$'u kadar aşar. Buna [Gibbs olgusu]{.idx} denir. Aşımın olduğu bölge daralır, bu yüzden bu bölgenin $|f - S_Nf|^2$ integralindeki payı 0'a yakınsar.
 
 ::: figure fig:cip-fourier-sums {fig=a2-cip-fourier-sums width=0.95}
-$[0, 2\pi]$ üzerinde $f(x) = (\pi - x)/2$ testere dişinin (gri) $S_1f$, $S_3f$ ve $S_{10}f$ Fourier toplamları (renkli). Her toplam, $f$'nin kendi derecesindeki trigonometrik polinomlar üzerindeki ortogonal izdüşümüdür. $0$ ve $2\pi$ noktalarındaki sıçramaların yakınında toplamlar $f$'yi aşar.
+$[0, 2\pi]$ üzerinde $f(x) = (\pi - x)/2$ testere dişinin (gri) $S_1f$, $S_3f$ ve $S_{10}f$ Fourier toplamları (renkli). Her toplam, $f$'nin, derecesi bu toplamın derecesini aşmayan trigonometrik polinomlar üzerindeki ortogonal izdüşümüdür. $0$ ve $2\pi$ noktalarındaki sıçramaların yakınında toplamlar $f$'yi aşar.
 :::
 
 Testere dişi sürekli değildir ama @eq:cip-integral onun için yine de anlamlıdır. @eq:cip-projection ve @prop:cip-bessel ispatları tanımın 3. maddesini kullanmaz, bu yüzden burada da geçerlidir.
@@ -41,12 +41,12 @@ Testere dişi için $|c_k|^2 = 1/(4k^2)$ ve $\lVert f \rVert^2 = \frac{1}{2\pi}\
 $$ \sum_{k=1}^{\infty} \frac{1}{k^2} = \frac{\pi^2}{6} . $$
 
 ::: figure fig:cip-bessel-bars {fig=a2-cip-bessel-bars width=0.95}
-Testere dişi için Bessel eşitsizliği. Solda: $-8 \le k \le 8$ için $|c_k|^2 = 1/(4k^2)$ çubukları, 10 kat uzun çizilmiştir. Sağda: $N = 1, \dots, 20$ için $|k| \le N$ üzerindeki çubuk toplamları (renkli noktalar, aynı ölçekte), $\lVert f \rVert^2 = \pi^2/12$ düzeyindeki kesikli çizginin altında kalır ve ona yaklaşır.
+Testere dişi için Bessel eşitsizliği. Solda: $-8 \le k \le 8$ için $|c_k|^2 = 1/(4k^2)$ sütunları, boyları 10 katına çıkarılarak çizilmiştir. Sağda: $N = 1, \dots, 20$ için $|k| \le N$ üzerindeki sütun toplamları (renkli noktalar, aynı ölçekte), $\lVert f \rVert^2 = \pi^2/12$ düzeyindeki kesikli çizginin altında kalır ve ona yaklaşır.
 :::
 
 ## $\mathbb{C}^N$ Fourier tabanı
 
-Bir bilgisayar bir sinyali, 0'dan başlayarak numaralanan $N$ örnek değer olarak, $\mathbb{C}^N$ içinde $x = (x_0, \dots, x_{N-1})$ biçiminde saklar. $\omega = e^{2\pi i/N}$ olsun; bu, birimin ilkel bir $N$. köküdür. $e_k$ fonksiyonunu $2\pi j/N$ noktalarında örnekleyin ve $\sqrt N$'ye bölün. Bu, elemanları şunlar olan $f_k$ vektörünü verir:
+Bir bilgisayar bir sinyali, 0'dan başlayarak numaralanan $N$ örnek değer olarak, $\mathbb{C}^N$ içinde $x = (x_0, \dots, x_{N-1})$ biçiminde saklar. $\omega = e^{2\pi i/N}$ olsun; bu, ilkel bir $N$. dereceden birim köktür. $e_k$ fonksiyonunu $2\pi j/N$ noktalarında örnekleyin ve $\sqrt N$'ye bölün. Bu, elemanları şunlar olan $f_k$ vektörünü verir:
 $$ f_k(j) = \frac{\omega^{jk}}{\sqrt N} = \frac{e^{2\pi ijk/N}}{\sqrt N}, \qquad j = 0, \dots, N - 1 . $$
 $\omega^N = 1$ olduğu için $f_k$ ve $f_{k+N}$ vektörleri eşittir, dolayısıyla $f_0, \dots, f_{N-1}$ olmak üzere $N$ farklı vektör vardır. @fig:cip-opening içindeki resim bunları $N = 8$ için çizer.
 
@@ -83,7 +83,7 @@ Kontrol olarak $\lVert X \rVert^2 = 25 + 2 + 1 + 2 = 30 = 1 + 4 + 9 + 16 = \lVer
 $\mathbb{C}^N$ içindeki $x = (1, 1, \dots, 1)$ sabit vektörünün ayrık Fourier dönüşümünü bulun.
 :::
 
-Aralarında numpy'ın da bulunduğu birçok program dönüşüme hiçbir çarpan koymaz, tersine $1/N$ koyar. Bu programların dönüşümü $\sqrt N\,X$ olur ve matrisi üniter değildir. Her iki yanda $1/\sqrt N$ bulunan bizim biçimimiz, dönüşümü üniter yapan tek ölçeklemedir.
+Aralarında numpy'ın da bulunduğu birçok program dönüşüme hiçbir çarpan koymaz, ters dönüşüme ise $1/N$ koyar. Bu programların dönüşümü $\sqrt N\,X$ olur ve matrisi üniter değildir. Her iki yanda $1/\sqrt N$ bulunan bizim biçimimiz, dönüşümü üniter yapan tek ölçeklemedir.
 
 ## Dönüşümü hesaplamak
 

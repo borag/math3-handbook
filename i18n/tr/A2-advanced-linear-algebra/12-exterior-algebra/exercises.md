@@ -86,7 +86,7 @@ $B_k$, $V^{\otimes k}$'nın, birbirinden iki çarpanın yer değiştirmesiyle ay
 :::
 
 ::: exercise exr:wedge-hodge-unique {level=2}
-$\gamma \in \Lambda^{n-k} V$ ve her $\alpha \in \Lambda^k V$ için $\alpha \wedge \gamma = 0$ olsun. $\gamma = 0$ olduğunu ispatlayın ve buradan @prop:wedge-hodge-exists önermesinin teklik kısmını çıkarın.
+$\gamma \in \Lambda^{n-k} V$ ve her $\alpha \in \Lambda^k V$ için $\alpha \wedge \gamma = 0$ olsun. $\gamma = 0$ olduğunu ispatlayın ve buradan @prop:wedge-hodge-exists önermesinin teklik iddiasını çıkarın.
 :::
 
 ::: exercise exr:wedge-lean-finrank {level=2 lean=true}

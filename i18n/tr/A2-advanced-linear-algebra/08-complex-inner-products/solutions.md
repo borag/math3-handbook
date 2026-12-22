@@ -129,7 +129,7 @@ $$ Q = \begin{pmatrix} 1/\sqrt2 & i/\sqrt6 & i/\sqrt3 \\ 0 & 2/\sqrt6 & -1/\sqrt
 ::: hint exr:cip-convolution
 1. $\sqrt N\,Z_k = \sum_j \omega^{-jk}\sum_m x_my_{j-m}$ ifadesinde $l = j - m$ (mod $N$) alın ve $\omega^{-jk} = \omega^{-mk}\omega^{-lk}$ özelliğini kullanın. Çift toplam, $\sqrt N X_k$ ile $\sqrt N Y_k$'nın çarpımına ayrılır.
 2. $(Cf_k)_j = \frac{1}{\sqrt N}\sum_l c_l\,\omega^{(j - l)k} = \left(\sum_l c_l\omega^{-lk}\right) f_k(j)$. Yani $f_k$, özdeğeri $\sum_l c_l\omega^{-lk}$ olan bir özvektördür ve bu özdeğer, $c$'nin $k$ noktasındaki dönüşümünün $\sqrt N$ katıdır. Başka bir deyişle $U^*CU$ köşegendir.
-3. İki tarafı $10^{-12}$ içinde karşılaştırın.
+3. İki tarafı $10^{-12}$ hata payıyla karşılaştırın.
 :::
 
 ::: hint exr:cip-numerical-range

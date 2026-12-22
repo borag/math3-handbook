@@ -21,7 +21,7 @@ $\psi \circ T$ bileşkesi $V$'den $F$'ye doğrusaldır, bu yüzden $V^{*}$ için
 Dual dönüşüm. $W$ üzerindeki bir $\psi$ fonksiyoneli ile $T$ dönüşümü birleşerek $V$ üzerinde $\psi \circ T$ fonksiyonelini oluşturur, bu eğri oktur. Dual dönüşüm $T'$, $\psi \mapsto \psi \circ T$ kuralıdır ve $W^{*}$'dan $V^{*}$'a geri doğru gider.
 :::
 
-Dual dönüşüme $T$'nin devriği de denir. Birçok kitap onun için $T^{*}$ ya da $T^{t}$ yazar. Bu cilt $T^{*}$ gösterimini, iç çarpım gerektiren Bölüm 8'deki eşlenik operatör için saklar.
+Dual dönüşüme $T$'nin devriği de denir. Birçok kitap onun için $T^{*}$ ya da $T^{t}$ yazar. Bu cilt $T^{*}$ gösterimini, Bölüm 8'deki, iç çarpım gerektiren eşlenik operatör için saklar.
 
 ::: example ex:dual-map-matrix-example (R^2'den R^3'e bir dönüşümün duali)
 $T \colon \mathbb{R}^2 \to \mathbb{R}^3$, $T(x, y) = (x + y, 2y, x)$ olsun ve $\mathbb{R}^3$ üzerinde $\psi(u, v, w) = u - w$ olsun. O zaman

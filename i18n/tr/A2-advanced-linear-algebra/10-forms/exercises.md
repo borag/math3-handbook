@@ -67,7 +67,7 @@ $A$, $\det A \neq 0$ olan gerçek simetrik bir $n \times n$ matris olsun. Öyle 
 :::
 
 ::: exercise exr:form-odd-skew {level=3 lean=true}
-$F$, $1 + 1 \neq 0$ olan bir cisim olsun ve $A$, $F$ üzerinde $A^{\mathsf T} = -A$ koşulunu sağlayan ve $n$ tek olan bir $n \times n$ matris olsun. @thm:form-symplectic-basis teoremini kullanmadan $\det A = 0$ olduğunu ispatlayın. İddianın $\mathbb{F}_2$ üzerinde geçersiz olduğunu gösterin ve alterne $A$ için @thm:form-symplectic-basis teoreminin orada yine de $\det A = 0$ verdiğini açıklayın.
+$F$, $1 + 1 \neq 0$ olan bir cisim olsun ve $A$, $n$ tek sayı olmak üzere, $F$ üzerinde $A^{\mathsf T} = -A$ koşulunu sağlayan bir $n \times n$ matris olsun. @thm:form-symplectic-basis teoremini kullanmadan $\det A = 0$ olduğunu ispatlayın. İddianın $\mathbb{F}_2$ üzerinde geçersiz olduğunu gösterin ve alterne $A$ için @thm:form-symplectic-basis teoreminin orada neden yine de $\det A = 0$ verdiğini açıklayın.
 :::
 
 ::: exercise exr:form-trace-signature {level=3}

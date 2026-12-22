@@ -58,7 +58,7 @@ Tek bir operatör ile onun modülü arasındaki sözlük. Her satır, $V$ üzeri
 Madde 5'teki modül, bir sonraki kısmın devirli alt uzayıdır. Bölüm 4'teki direkt toplamlar da çevrilir. $V = W_1 \oplus W_2$ ise ve her iki $W_i$ de değişmezse, $V_T$ modülü $W_1$ ve $W_2$ alt modüllerinin direkt toplamıdır. $W_1$ ve $W_2$'nin tabanlarından oluşan bir tabanda $T$'nin matrisi blok köşegendir (@thm:inv-block-triangular). Yani $V_T$'nin alt modüllere ayrılması, matrisin bloklara ayrılmasıdır. Bölümün amacı, $V_T$'yi olabildiğince basit parçalara ayırmaktır.
 
 ::: pitfall pit:rcf-not-vector-space (F[x] üzerinde bir modül, F[x] üzerinde bir vektör uzayı değildir)
-$F[x]$ halkası bir cisim değildir: $x$'in tersi yoktur. Bu yüzden tabanlarla ilgili olgular buraya taşınmaz. Örneğin $V = 0$ değilse $V_T$'nin $F[x]$ üzerinde tabanı yoktur, çünkü her $v$ için $m_T \cdot v = 0$ olur ve bu yüzden hiçbir tek vektör $F[x]$ üzerinde bağımsız değildir. Sonlu boyutlu bir $V_T$'nin $F$ üzerinde tabanı vardır, ama bu bölümün gösterdiği gibi, $F[x]$ üzerindeki yapısı devirli parçaların direkt toplamıdır.
+$F[x]$ halkası bir cisim değildir: $x$'in tersi yoktur. Bu yüzden tabanlarla ilgili olgular buraya taşınmaz. Örneğin $V = 0$ değilse $V_T$'nin $F[x]$ üzerinde tabanı yoktur, çünkü her $v$ için $m_T \cdot v = 0$ olur ve bu yüzden tek başına alınan hiçbir vektör $F[x]$ üzerinde bağımsız değildir. Sonlu boyutlu bir $V_T$'nin $F$ üzerinde tabanı vardır, ama bu bölümün gösterdiği gibi, $F[x]$ üzerindeki yapısı devirli parçaların direkt toplamıdır.
 :::
 
 ::: check chk:rcf-module

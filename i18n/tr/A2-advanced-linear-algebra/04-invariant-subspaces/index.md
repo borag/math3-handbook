@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$A$, aşağıdaki $3 \times 3$ matris olsun. $A$, $z = 0$ düzleminin her vektörünü aynı düzlemin bir vektörüne gönderir: $A(x, y, 0)$ vektörünün üçüncü elemanı $0$'dır. Bu düzlemde $A$, her vektörü $45^\circ$ döndürür ve $\sqrt{2}$ ile uzatır. Bu yüzden düzlemin hiçbir doğrusu kendine gitmez ve düzlemde gerçek özvektör yoktur. $e_3 = (0, 0, 1)$ vektörü doğrusunun dışına çıkar: $Ae_3 = (1, 0, 2)$. Ama $(1, 1, 2)$ vektörü $2$ özdeğerli bir özvektördür ve doğrusu düzlemle birlikte $\mathbb{R}^3$'ü doldurur. @fig:inv-opening içindeki resim düzlemi, doğruyu ve doğrusunun dışına çıkan vektörü gösteriyor.
+$A$, aşağıdaki $3 \times 3$ matris olsun. $A$, $z = 0$ düzleminin her vektörünü aynı düzlemin bir vektörüne gönderir: $A(x, y, 0)$ vektörünün üçüncü elemanı $0$'dır. Bu düzlemde $A$, her vektörü $45^\circ$ döndürür ve $\sqrt{2}$ katına uzatır. Bu yüzden düzlemin hiçbir doğrusu kendine gitmez ve düzlemde gerçek özvektör yoktur. $e_3 = (0, 0, 1)$ vektörü doğrusunun dışına çıkar: $Ae_3 = (1, 0, 2)$. Ama $(1, 1, 2)$ vektörü $2$ özdeğerli bir özvektördür ve doğrusu düzlemle birlikte $\mathbb{R}^3$'ü doldurur. @fig:inv-opening içindeki resim düzlemi, doğruyu ve doğrusunun dışına çıkan vektörü gösteriyor.
 $$ A = \begin{bmatrix} 1 & -1 & 1 \\ 1 & 1 & 0 \\ 0 & 0 & 2 \end{bmatrix}, \qquad [A]_{\mathcal{B}} = \begin{bmatrix} 1 & -1 & 0 \\ 1 & 1 & 0 \\ 0 & 0 & 2 \end{bmatrix}. $$
 $\mathcal{B} = (e_1, e_2, (1, 1, 2))$ tabanında $A$'nın matrisi, düzlem için bir $2 \times 2$ bloğa ve doğru için bir $1 \times 1$ bloğa ayrılır. Düzlemin bloğu, A1'deki dönme ve ölçekleme matrisidir ve $A$'nın karakteristik polinomu $(x^2 - 2x + 2)(x - 2)$'dir.
 
@@ -14,7 +14,7 @@ $\mathcal{B} = (e_1, e_2, (1, 1, 2))$ tabanında $A$'nın matrisi, düzlem için
 $z = 0$ düzlemi $A$ altında kendi içine gider: düzlemin bir $u$ vektörü ve görüntüsü $Au$ ikisi de düzlemdedir. $e_3$ vektörü doğrusunun dışına çıkar, $(1, 1, 2)$ vektörünün doğrusu ise kendi içine gider.
 :::
 
-Özvektörlerden oluşan bir tabanı olan bir matris, uzayı matrisin sabit tuttuğu doğrulara ayırır. Düzlemin bir dönmesi hiçbir doğruyu sabit tutmaz ve gerçek bir matrisin özvektörleri yetersiz olabilir. O zaman daha büyük parçalar ararız: operatörün kendi içine gönderdiği alt uzaylar. Bu değişmez alt uzaylar, Jordan biçimine götürdükleri Kesim II'nin ana aracıdır. Bu bölüm bunların dilini verir: çok sayıda alt uzayın direkt toplamları, bir vektörü parçalarına ayıran izdüşümler, değişmez alt uzaylar ve bunların verdiği blok matrisler. Ayrıca karmaşık sayılar üzerinde her operatörün bir üst üçgen matrisi olduğunu ispatlar.
+Özvektörlerden oluşan bir tabanı olan bir matris, uzayı matrisin koruduğu doğrulara ayırır. Düzlemin bir dönmesi hiçbir doğruyu korumaz ve gerçek bir matrisin özvektörleri yetersiz olabilir. O zaman daha büyük parçalar ararız: operatörün kendi içine gönderdiği alt uzaylar. Bu değişmez alt uzaylar, Jordan biçimine götürdükleri Kesim II'nin ana aracıdır. Bu bölüm bunların dilini verir: çok sayıda alt uzayın direkt toplamları, bir vektörü parçalarına ayıran izdüşümler, değişmez alt uzaylar ve bunların verdiği blok matrisler. Ayrıca karmaşık sayılar üzerinde her operatörün bir üst üçgen matrisi olduğunu ispatlar.
 
 ## Hedefler
 

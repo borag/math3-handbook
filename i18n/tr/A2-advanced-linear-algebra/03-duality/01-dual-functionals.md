@@ -55,7 +55,7 @@ $\mathbb{R}^2$ üzerindeki sıfırdan farklı bir fonksiyonel, $(a, b) \neq (0, 
 
 Yani düzlemdeki bir fonksiyonel paralel doğrulardan oluşan bir yığındır, bir vektör bir oktur ve $\varphi(v)$, $v$'nin kestiği doğruları işaretiyle birlikte sayar. Doğrular ne kadar sıksa fonksiyonel o kadar büyüktür. $\varphi$'yi iki katına çıkarmak doğrularının aralığını yarıya indirir.
 
-Fonksiyonellerin toplamının da bir resmi vardır. @fig:dual-functional-sum içindeki resimde dikey doğrular $\varphi(x, y) = x$ fonksiyonelinin, yatay doğrular $\psi(x, y) = y$ fonksiyonelinin seviye doğrularıdır. $\varphi = i$ doğrusunun $\psi = j$ doğrusuyla kesiştiği nokta, $\varphi + \psi$ için $i + j$ değerini verir. Böylece $\varphi + \psi = k$ seviye doğrusu, $i + j = k$ olan bütün kesişimlerden geçer ve ızgaranın bir köşegenidir.
+Fonksiyonellerin toplamının da bir resmi vardır. @fig:dual-functional-sum içindeki resimde düşey doğrular $\varphi(x, y) = x$ fonksiyonelinin, yatay doğrular $\psi(x, y) = y$ fonksiyonelinin seviye doğrularıdır. $\varphi = i$ doğrusunun $\psi = j$ doğrusuyla kesiştiği nokta, $\varphi + \psi$ için $i + j$ değerini verir. Böylece $\varphi + \psi = k$ seviye doğrusu, $i + j = k$ olan bütün kesişimlerden geçer ve ızgaranın bir köşegenidir.
 
 ::: figure fig:dual-functional-sum {fig=a2-dual-functional-sum width=0.6}
 $\varphi(x, y) = x$ ve $\psi(x, y) = y$ fonksiyonellerinin toplamı. $\varphi + \psi$ fonksiyonelinin seviye doğruları, ızgaranın kesişimlerinden geçen köşegenlerdir. İşaretli $\varphi + \psi = 1$ doğrusu $(0, 1)$, $(1, 0)$ ve $(2, -1)$ noktalarından geçer.
@@ -65,7 +65,7 @@ $\varphi(x, y) = x$ ve $\psi(x, y) = y$ fonksiyonellerinin toplamı. $\varphi + 
 
 Sıfırdan farklı bir $\varphi$ fonksiyoneli, sıfırdan farklı bir $\varphi(v) = c$ değeri alır. O zaman her $a$ skaleri için $\varphi(a c^{-1} v) = a$ olur, yani $\varphi$, $F$ üzerine örtendir. Birinci izomorfizma teoremi (@thm:quo-first-isomorphism) gereğince $V / \ker \varphi \cong F$. Dolayısıyla sıfırdan farklı bir fonksiyonelin çekirdeğinin [[codimension|koboyutu]] 1'dir. $\mathbb{R}^3$ içinde çekirdek orijinden geçen bir düzlemdir, $\mathbb{R}^n$ içinde ise boyutu $n - 1$ olan bir alt uzaydır. @sec:dual-interpolation kısmında bu, koboyutu 1 olan bütün alt uzayların bir betimlemesine dönüştürülür.
 
-::: pitfall pit:dual-not-vectors (Bir fonksiyonel uzayın bir vektörü değildir)
+::: pitfall pit:dual-not-vectors (Bir fonksiyonel, uzayın bir vektörü değildir)
 $\mathbb{R}^n$ üzerinde $\varphi(x) = a \cdot x$ fonksiyoneli ile $a$ vektörünün elemanları aynıdır, bu yüzden ikisinin aynı olduğunu söylemek cazip gelir. Aynı değillerdir. Vektör bir oktur, fonksiyonel ise seviye kümelerinden oluşan bir yığındır. $a \mapsto (x \mapsto a \cdot x)$ eşleşmesi standart iç çarpımı kullanır ve standart iç çarpımı korumayan bir taban değişimi bu eşleşmeyi bozar. $F[x]$ ya da $\mathbb{F}_5^3$ gibi iç çarpımı olmayan bir uzayda ayrıcalıklı hiçbir eşleşme yoktur. Bölüm 8, bir iç çarpımın böyle bir eşleşme verdiğini ve yalnızca o zaman verdiğini gösterir.
 :::
 

@@ -14,7 +14,7 @@ Yuvarlama hatalarının çözümlemesini J. Wilkinson kurdu. 1961 tarihli makale
 
 ## Buradan nereye
 
-Bu bölümün yöntemleri, LAPACK ve ARPACK gibi kütüphanelerin ve bilimsel hesaplama için kullanılan her sistemdeki doğrusal cebirin çekirdeğidir. Sayısal analizde ön koşullandırma, @eq:nla-cg-bound hızlı yakınsama versin diye $Ax = b$ sistemini koşul sayısı daha küçük olan bir sisteme dönüştürür. GMRES, simetrik olmayan matrisler için eşlenik gradyan yönteminin Arnoldi benzeridir. Ortogonalliğin kaybolduğu ve Ritz değerlerinin tekrarlandığı kayan noktalı aritmetikte Lanczos yönteminin çözümlemesi başlı başına bir alandır. Matrislerin rastgele eskizleri artık veri biliminin ve makine öğrenmesinin standart araçlarıdır. Hikâyeyi sürdüren bu el kitabının ciltlerini @sec:nla-next sayar.
+Bu bölümün yöntemleri, LAPACK ve ARPACK gibi kütüphanelerin ve bilimsel hesaplama için kullanılan her sistemdeki doğrusal cebirin çekirdeğidir. Sayısal analizde ön koşullandırma, @eq:nla-cg-bound hızlı yakınsama versin diye $Ax = b$ sistemini koşul sayısı daha küçük olan bir sisteme dönüştürür. GMRES, simetrik olmayan matrisler için eşlenik gradyan yönteminin Arnoldi benzeridir. Ortogonalliğin kaybolduğu ve Ritz değerlerinin tekrarlandığı kayan noktalı aritmetikte Lanczos yönteminin çözümlemesi başlı başına bir alandır. Matrislerin rastgele eskizleri artık veri biliminin ve makine öğrenmesinin standart araçlarıdır. Bu el kitabının hikâyeyi sürdüren ciltlerini @sec:nla-next sayar.
 
 ## Başka kitaplar
 

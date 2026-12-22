@@ -22,7 +22,7 @@ $Su = 0$ ise $S(Tu) = T(Su) = T0 = 0$ olur, yani $Tu$, $\ker S$ içindedir. $v =
 @fig:inv-commuting-eigenspaces içindeki resim bir örnek gösteriyor: $A$'nın bir düzlem olan bir özuzayı, $AB = BA$ olan bir $B$ matrisi tarafından kendi içine taşınıyor.
 
 ::: figure fig:inv-commuting-eigenspaces {fig=a2-inv-commuting-eigenspaces width=0.6}
-$A = \operatorname{diag}(1, 1, 2)$ matrisinin $1$ özdeğeri için özuzayı $E$, yani $z = 0$ düzlemidir. $A$ ile değişmeli olan bir $B$ matrisi, $E$'nin her $u$ vektörünü $E$'nin bir $Bu$ vektörüne götürür. Burada $B$ düzlemi $60^\circ$ döndürür ve $z$ eksenini $\tfrac{3}{2}$ kat uzatır.
+$A = \operatorname{diag}(1, 1, 2)$ matrisinin $1$ özdeğeri için özuzayı $E$, yani $z = 0$ düzlemidir. $A$ ile değişmeli olan bir $B$ matrisi, $E$'nin her $u$ vektörünü $E$'nin bir $Bu$ vektörüne götürür. Burada $B$ düzlemi $60^\circ$ döndürür ve $z$ eksenini $\tfrac{3}{2}$ katına uzatır.
 :::
 
 ::: proposition prop:inv-common-eigenvector (Ortak bir özvektör)
@@ -59,7 +59,7 @@ $S$ ve $T$, sonlu boyutlu bir $V$ uzayında köşegenleştirilebilir operatörle
 Aynı taban ikisine de köşegen matrisler veriyorsa bu matrisler değişmelidir, yani $ST = TS$ olur. Şimdi $ST = TS$ olsun ve $V = E_1 \oplus \dots \oplus E_r$, $S$'nin özuzaylarına ayrışması olsun. @prop:inv-commuting-eigenspaces gereğince her $E_l$, $T$ altında değişmezdir. @lem:inv-restriction-diagonalizable gereğince $E_l$'nin $T$'nin özvektörlerinden oluşan bir tabanı vardır. Bunların her biri $E_l$ içinde olduğu için aynı zamanda $S$'nin özvektörüdür. @thm:inv-direct-sum-many içindeki test 5 gereğince bu tabanlar uç uca eklenince $V$'nin bir tabanı elde edilir.
 :::
 
-::: example ex:inv-commuting-pair (Değişen iki matris)
+::: example ex:inv-commuting-pair (Değişmeli iki matris)
 $S = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ ve $T = \begin{bmatrix} a & b \\ b & a \end{bmatrix}$ olsun. $ST$ ve $TS$ çarpımlarının ikisi de $\begin{bmatrix} b & a \\ a & b \end{bmatrix}$ olur. $S$'nin $1$ ve $-1$ özdeğerli $(1, 1)$ ve $(1, -1)$ özvektörleri, $a + b$ ve $a - b$ özdeğerleriyle $T$'nin de özvektörleridir.
 :::
 
@@ -70,5 +70,5 @@ $ST = TS$ ise $S$'nin bir özvektörü $T$'nin özvektörü olmak zorunda değil
 Sonuçlar, ikişer ikişer değişmeli olan her operatör ailesine genişler (@exr:inv-common-eigenvector-family). Bölüm 9 bir iç çarpım ekler ve ortak tabanı ortonormal yapar.
 
 ::: check chk:inv-commuting
-Hangi $2 \times 2$ matrisleri $T$, $S = \begin{bmatrix} 1 & 0 \\ 0 & 2 \end{bmatrix}$ ile değişmelidir? @prop:inv-commuting-eigenspaces önermesini kullanın.
+$2 \times 2$ boyutlu hangi $T$ matrisleri $S = \begin{bmatrix} 1 & 0 \\ 0 & 2 \end{bmatrix}$ ile değişmelidir? @prop:inv-commuting-eigenspaces önermesini kullanın.
 :::

@@ -25,4 +25,4 @@ reviewed_by: ""
 | $\lVert v \rVert$ | bir vektörün uzunluğu, $\sqrt{\langle v, v \rangle}$ | @sec:cip-hermitian |
 | $A^{*}$ | bir matrisin eşlenik devriği | @sec:cip-hermitian |
 | $T^{*}$ | bir doğrusal dönüşümün eşleniği | @sec:cip-adjoint |
-| $\omega$ | Fourier tabanının $e^{2\pi i/N}$ birim kökü | @sec:cip-fourier |
+| $\omega$ | Fourier tabanının $e^{2\pi i/N}$ birim kök | @sec:cip-fourier |

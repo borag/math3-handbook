@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Karmaşık bir $A$ matrisi için @eq:cip-move formülü $A$'yı iç çarpımın bir yuvasından diğerine taşır: $\langle Az, w \rangle = \langle z, A^*w \rangle$. Bu kısımda aynısını, sonlu boyutlu karmaşık iç çarpım uzaylarının $T : V \to W$ doğrusal dönüşümü için yaparız. $T^*$ eşlenik operatörü $W$'den $V$'ye geri gider ve ortonormal tabanlarda matrisi eşlenik devriktir. Bölümün geri kalanı ve Bölüm 9, operatörleri $T$ ile $T^*$'ın birbirine nasıl bağlandığına göre sınıflandırır.
+Karmaşık bir $A$ matrisi için @eq:cip-move formülü $A$'yı iç çarpımın bir yuvasından diğerine taşır: $\langle Az, w \rangle = \langle z, A^*w \rangle$. Bu kısımda aynısını, sonlu boyutlu karmaşık iç çarpım uzayları arasındaki bir $T : V \to W$ doğrusal dönüşümü için yaparız. $T^*$ eşlenik operatörü $W$'den $V$'ye geri gider ve ortonormal tabanlarda matrisi eşlenik devriktir. Bölümün geri kalanı ve Bölüm 9, operatörleri $T$ ile $T^*$'ın birbirine nasıl bağlandığına göre sınıflandırır.
 
 ## Varlık
 

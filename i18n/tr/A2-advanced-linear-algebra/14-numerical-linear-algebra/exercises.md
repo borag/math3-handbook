@@ -37,7 +37,7 @@ $A = \begin{bmatrix} 4 & 1 \\ 1 & 3 \end{bmatrix}$ ve $b = (1, 2)$ için $Ax = b
 :::
 
 ::: exercise exr:nla-outer-product {level=2}
-`float64` biçiminde $\varepsilon = 2^{-52}$ ve $x = y = (1, 1 + \varepsilon)$ olsun. $\operatorname{fl}(x y^{\mathsf T})$ matrisini eleman eleman hesaplayın ve rankının 2 olduğunu gösterin. Dış çarpımın her elemanda küçük bir bağıl hatayla hesaplandığını ama geriye doğru kararlı olmadığını açıklayın.
+`float64` biçiminde $\varepsilon = 2^{-52}$ ve $x = y = (1, 1 + \varepsilon)$ olsun. $\operatorname{fl}(x y^{\mathsf T})$ matrisini eleman eleman hesaplayın ve rankının 2 olduğunu gösterin. Dış çarpımın neden her elemanda küçük bir bağıl hatayla hesaplandığını ama yine de geriye doğru kararlı olmadığını açıklayın.
 :::
 
 ::: exercise exr:nla-ritz-bounds {level=2}

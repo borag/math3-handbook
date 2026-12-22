@@ -65,17 +65,17 @@ $f$ için Hesse matrisi $\begin{pmatrix} 2 & 3 \\ 3 & 2 \end{pmatrix}$ matrisidi
 :::
 
 ::: solution exr:form-perp-dim
-$n = \dim V$ ve $k = \dim W$ olsun. $V$ içindeki her $v$ vektörünü $W$ üzerindeki $w \mapsto B(w, v)$ doğrusal forma gönderin. Bu $V \to W^*$ dönüşümü örtendir: $B$ dejenere olmadığı için $V$'den $V^*$'a giden $v \mapsto B(\cdot, v)$ dönüşümü bir izomorfizmadır ve $W$ üzerindeki her doğrusal form, $V$ üzerindeki bir doğrusal forma genişletilebilir. Çekirdeği $W^\perp$ olduğundan $\dim W^\perp = n - k$ olur. $W^\perp$ içindeki $v$ için her $w \in W$ vektörü $B(v, w) = \pm B(w, v) = 0$ sağlar, bu yüzden $W \subseteq (W^\perp)^\perp$ olur. İkisinin de boyutu $n - (n - k) = k$ olduğundan eşittirler. Son olarak $W \cap W^\perp$, $B$'nin $W$'ye kısıtlamasının radikalidir. Bu 0 ise boyut sayımı $V = W \oplus W^\perp$ verir, 0 değilse toplam direkt değildir.
+$n = \dim V$ ve $k = \dim W$ olsun. $V$ içindeki her $v$ vektörünü $W$ üzerindeki $w \mapsto B(w, v)$ doğrusal forma gönderin. Bu $V \to W^*$ dönüşümü örtendir: $B$ dejenere olmadığı için $V$'den $V^*$'a giden $v \mapsto B(\cdot, v)$ dönüşümü bir izomorfizmadır ve $W$ üzerindeki her doğrusal form, $V$ üzerindeki bir doğrusal forma genişletilebilir. Çekirdeği $W^\perp$ olduğundan $\dim W^\perp = n - k$ olur. $W$ içindeki her $w$ ve $W^\perp$ içindeki $v$ için $B(v, w) = \pm B(w, v) = 0$ olur, bu yüzden $W \subseteq (W^\perp)^\perp$ olur. İkisinin de boyutu $n - (n - k) = k$ olduğundan eşittirler. Son olarak $W \cap W^\perp$, $B$'nin $W$'ye kısıtlamasının radikalidir. Bu 0 ise boyut sayımı $V = W \oplus W^\perp$ verir, 0 değilse toplam direkt değildir.
 :::
 
 ::: solution exr:form-quadratic-polynomial
 $Q$ bir kuadratik form olsun. $B_Q$ tanımı gereğince $Q(u + v) = Q(u) + Q(v) + B_Q(u, v)$ olur. Bunu $u = x_1e_1$ ve $v = x_2e_2 + \dots + x_ne_n$ için uygulayın ve aynısını $v$ için tekrarlayın:
 $$ Q(x) = \sum_i x_i^2Q(e_i) + \sum_{i < j} x_ix_jB_Q(e_i, e_j) . $$
-Böylece $c_{ii} = Q(e_i)$ ve $i < j$ için $c_{ij} = B_Q(e_i, e_j)$ olur. Hiçbir bölme yoktur, bu yüzden bu karakteristik 2'de de çalışır. Tersine, bu biçimdeki bir $Q$ polinomu için $Q(ax) = a^2Q(x)$ olur ve $Q(x + y) - Q(x) - Q(y) = \sum_{i \le j} c_{ij}(x_iy_j + y_ix_j)$ çift doğrusaldır.
+Böylece $c_{ii} = Q(e_i)$ ve $i < j$ için $c_{ij} = B_Q(e_i, e_j)$ olur. Hiçbir bölme yoktur, bu yüzden yöntem karakteristik 2'de de çalışır. Tersine, bu biçimdeki bir $Q$ polinomu için $Q(ax) = a^2Q(x)$ olur ve $Q(x + y) - Q(x) - Q(y) = \sum_{i \le j} c_{ij}(x_iy_j + y_ix_j)$ çift doğrusaldır.
 :::
 
 ::: solution exr:form-two-squares
-$a^2 = b^2$ ise $(a - b)(a + b) = 0$ olur, yani $b = \pm a$. $a \neq 0$ için $a$ ve $-a$ sayıları farklıdır, çünkü $p$ tektir. Böylece $p - 1$ sıfırdan farklı sayı $(p - 1)/2$ sıfırdan farklı kare verir ve 0 ile birlikte $(p + 1)/2$ kare vardır. $\{a^2\}$ kümesinin ve $\{c - b^2\}$ kümesinin her birinin $\mathbb{F}_p$ içinde $(p + 1)/2$ elemanı vardır. Eleman sayılarının toplamı $p + 1 > p$ olduğundan kesişirler: bazı $a$ ve $b$ için $a^2 = c - b^2$ olur. $\mathbb{F}_2$ içinde de doğrudur, çünkü $0 = 0^2 + 0^2$ ve $1 = 1^2 + 0^2$.
+$a^2 = b^2$ ise $(a - b)(a + b) = 0$ olur, yani $b = \pm a$. $a \neq 0$ için $a$ ve $-a$ sayıları farklıdır, çünkü $p$ tek sayıdır. Böylece $p - 1$ sıfırdan farklı sayı $(p - 1)/2$ sıfırdan farklı kare verir ve 0 ile birlikte $(p + 1)/2$ kare vardır. $\{a^2\}$ kümesinin ve $\{c - b^2\}$ kümesinin her birinin $\mathbb{F}_p$ içinde $(p + 1)/2$ elemanı vardır. Eleman sayılarının toplamı $p + 1 > p$ olduğundan kesişirler: bazı $a$ ve $b$ için $a^2 = c - b^2$ olur. $\mathbb{F}_2$ içinde de doğrudur, çünkü $0 = 0^2 + 0^2$ ve $1 = 1^2 + 0^2$.
 :::
 
 ::: solution exr:form-jacobi-minors

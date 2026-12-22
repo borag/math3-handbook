@@ -46,6 +46,6 @@ Bu kısımdaki yöntemler, kesin olarak değil, yüksek olasılıkla doğru olan
 
 ::: check chk:nla-randomized
 1. $10^6 \times 10^4$ boyutlu bir matrisin rankı 30'dur. @prop:nla-range-exact önermesi için kaç rastgele örnek gerekir?
-2. $\ell$ sütunlu hiçbir $Q$ seçimi, $\lVert A - QQ^{\mathsf T} A \rVert_2$ değerini $\sigma_{\ell + 1}$'den neden küçük yapamaz?
+2. $\ell$ sütunlu hiçbir $Q$ seçimi, neden $\lVert A - QQ^{\mathsf T} A \rVert_2$ değerini $\sigma_{\ell + 1}$'den küçük yapamaz?
 3. $A$'nın tekil değerleri $1, 0.9, 0.8$ ise $(A A^{\mathsf T})^2 A$'nın tekil değerleri nelerdir?
 :::

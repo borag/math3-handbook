@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:inv-direct-sums
-Hayır. $(1, 1, 0)$ vektörü ilk iki doğrunun toplamındadır, bu yüzden test 3, $j = 3$ için sağlanmaz. Sınama 4 de sağlanmaz: üç doğru, boyutu $3$ değil $2$ olan $z = 0$ düzlemini verir. Her doğru çifti yalnızca $0$'da kesişir, @pit:inv-pairwise içindeki gibi.
+Hayır. $(1, 1, 0)$ vektörü ilk iki doğrunun toplamındadır, bu yüzden test 3, $j = 3$ için sağlanmaz. Test 4 de sağlanmaz: üç doğru, boyutu $3$ değil $2$ olan $z = 0$ düzlemini verir. Her doğru çifti yalnızca $0$'da kesişir, @pit:inv-pairwise içindeki gibi.
 :::
 
 ::: answer chk:inv-projections
@@ -64,7 +64,7 @@ $Ae_1 = 2e_1$, bu yüzden $\operatorname{span}(e_1)$ değişmezdir ve kısıtlam
 :::
 
 ::: solution exr:inv-derivative
-Her $\mathcal{P}_k$, @ex:inv-derivative gereğince değişmezdir. $U \neq \{0\}$ değişmez olsun ve $p$, $U$'nun en büyük dereceli $k$ olan bir polinomu olsun. O zaman $p, Dp, \dots, D^k p$, $U$ içindedir ve dereceleri $k, k - 1, \dots, 0$'dır. Farklı dereceli polinomlar bağımsızdır, bu yüzden bu $k + 1$ polinom $\mathcal{P}_k$'nin bir tabanıdır ve $\mathcal{P}_k \subseteq U$. $U$'nun her polinomunun derecesi en çok $k$'dir, bu yüzden $U \subseteq \mathcal{P}_k$. Böylece $U = \mathcal{P}_k$.
+Her $\mathcal{P}_k$, @ex:inv-derivative gereğince değişmezdir. $U \neq \{0\}$ değişmez olsun ve $p$, $U$'nun en büyük dereceli polinomlarından biri ve derecesi $k$ olsun. O zaman $p, Dp, \dots, D^k p$, $U$ içindedir ve dereceleri $k, k - 1, \dots, 0$'dır. Farklı dereceli polinomlar bağımsızdır, bu yüzden bu $k + 1$ polinom $\mathcal{P}_k$'nin bir tabanıdır ve $\mathcal{P}_k \subseteq U$. $U$'nun her polinomunun derecesi en çok $k$'dir, bu yüzden $U \subseteq \mathcal{P}_k$. Böylece $U = \mathcal{P}_k$.
 :::
 
 ::: solution exr:inv-shift
@@ -101,7 +101,7 @@ $P_1 + \dots + P_k = I$ eşitliğini $P_j$ ile çarparak $P_j^2 = P_j$ elde edin
 :::
 
 ::: hint exr:inv-real-odd
-1. Karakteristik polinomun derecesi tektir ve katsayıları gerçektir, bu yüzden hem pozitif hem negatif değerler alır ve bir gerçek kökü vardır. 2. Özvektör $(1, \omega^2, \omega)$'dır. Gerçek ve sanal kısımları $(1, -\tfrac{1}{2}, -\tfrac{1}{2})$ ve $(0, -\tfrac{\sqrt{3}}{2}, \tfrac{\sqrt{3}}{2})$'dir. Bunlar $x + y + z = 0$ düzlemini gerer.
+1. Karakteristik polinomun derecesi tek sayıdır ve katsayıları gerçektir, bu yüzden hem pozitif hem negatif değerler alır ve bir gerçek kökü vardır. 2. Özvektör $(1, \omega^2, \omega)$'dır. Gerçek ve sanal kısımları $(1, -\tfrac{1}{2}, -\tfrac{1}{2})$ ve $(0, -\tfrac{\sqrt{3}}{2}, \tfrac{\sqrt{3}}{2})$'dir. Bunlar $x + y + z = 0$ düzlemini gerer.
 :::
 
 ::: hint exr:inv-quotient-diagonalizable

@@ -72,7 +72,7 @@ $A = \begin{bmatrix} B & 0 \\ 0 & C \end{bmatrix}$ olsun; burada $B$ ve $C$ kare
 :::
 
 ::: exercise exr:minp-roots-of-unity {level=3}
-1. $A$, bir $k \geq 1$ için $A^k = I$ olan karmaşık bir matris olsun. $A$'nın köşegenleştirilebilir olduğunu ve özdeğerlerinin birimin $k$. kökleri olduğunu gösterin.
+1. $A$, bir $k \geq 1$ için $A^k = I$ olan karmaşık bir matris olsun. $A$'nın köşegenleştirilebilir olduğunu ve özdeğerlerinin $k$. dereceden birim kökler olduğunu gösterin.
 2. $A^3 = I$ olan ve $\mathbb{R}$ üzerinde köşegenleştirilemeyen gerçek bir $2 \times 2$ matris bulun.
 3. $\mathbb{F}_3$ üzerinde $A^3 = I$ olan ve $\mathbb{F}_3$'ü içeren hiçbir cisim üzerinde köşegenleştirilemeyen bir matris bulun.
 :::

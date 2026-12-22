@@ -75,7 +75,7 @@ $\mathbb{R}^4$ içinde $U = \operatorname{span}((1, 0, 1, 0), (0, 1, 0, 1))$ ve 
 :::
 
 ::: exercise exr:inv-lean-kernel {level=2 lean=true}
-$S$ ve $T$, $V$ üzerinde $ST = TS$ olan operatörler olsun. $\ker T$ ve $\operatorname{im} T$ alt uzaylarının $S$ altında değişmez olduğunu ispatlayın. $\mathbb{R}^2$ üzerinde, birbiriyle değişmeyen ve $\ker T$'nin $S$ altında değişmez olmadığı $S$ ve $T$ operatörlerine bir örnek verin.
+$S$ ve $T$, $V$ üzerinde $ST = TS$ olan operatörler olsun. $\ker T$ ve $\operatorname{im} T$ alt uzaylarının $S$ altında değişmez olduğunu ispatlayın. $\mathbb{R}^2$ üzerinde, birbiriyle değişmeli olmayan ve $\ker T$'nin $S$ altında değişmez olmadığı $S$ ve $T$ operatörlerine bir örnek verin.
 :::
 
 ::: exercise exr:inv-projection-family {level=3}
@@ -104,7 +104,7 @@ $P$ ve $Q$, $V$ üzerinde $PQ = QP$ olan izdüşümler olsun. $PQ$'nun, görünt
 :::
 
 ::: exercise exr:inv-common-eigenvector-family {level=4 source=axler2024}
-$\mathcal{F}$, sonlu boyutlu karmaşık bir $V \neq \{0\}$ uzayında, bir küme olarak sonsuz da olabilen ve $\mathcal{F}$ içindeki her $S, T$ için $ST = TS$ koşulunu sağlayan operatörler kümesi olsun. $\mathcal{F}$'nin bütün operatörlerinin ortak bir özvektörü olduğunu ispatlayın. $V$'nin tek bir tabanının hepsini birden üst üçgen yaptığını çıkarın.
+$\mathcal{F}$, sonlu boyutlu karmaşık bir $V \neq \{0\}$ uzayında, bir küme olarak sonsuz da olabilen ve $\mathcal{F}$ içindeki her $S, T$ için $ST = TS$ koşulunu sağlayan operatörler kümesi olsun. $\mathcal{F}$'nin bütün operatörlerinin ortak bir özvektörü olduğunu ispatlayın. $V$'nin bir tabanının hepsini birden üst üçgen yaptığını çıkarın.
 :::
 
 ::: exercise exr:inv-nilpotent-chain {level=4 source=roman2008}

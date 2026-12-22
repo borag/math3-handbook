@@ -53,7 +53,7 @@ Her tensör $t = \frac{1}{2}(t + \tau t) + \frac{1}{2}(t - \tau t)$ biçimindedi
 Matrislerle, Bölüm 11'deki gibi $u \otimes v$'yi $u v^{\mathsf T}$ olarak okursak, yer değiştirme devrik almadır ve önerme, bir kare matrisin bir simetrik ve bir çarpık simetrik parçaya ayrılmasıdır: $M = \frac{1}{2}(M + M^{\mathsf T}) + \frac{1}{2}(M - M^{\mathsf T})$. $k \ge 3$ için simetrik ve alterne tensörler artık $V^{\otimes k}$'yı doldurmaz.
 
 ::: check chk:wedge-symmetric
-1. $\dim S^2 F^3$'ü ve $\dim S^3 F^2$'yi bulun ve $S^2 F^3$'ün $e^a$ taban elemanlarını sıralayın.
+1. $\dim S^2 F^3$'ü ve $\dim S^3 F^2$'yi bulun ve $S^2 F^3$'ün $e^a$ taban elemanlarını listeleyin.
 2. $q(x) = x_1^2 + 4 x_1 x_2 + 3 x_2^2$ kuadratik formuna hangi simetrik matris karşılık gelir?
 3. $M = \begin{bmatrix} 1 & 2 \\ 0 & 3 \end{bmatrix}$ matrisini bir simetrik ve bir çarpık simetrik parçaya ayırın.
 :::

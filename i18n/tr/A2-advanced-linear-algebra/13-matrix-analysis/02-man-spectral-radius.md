@@ -23,7 +23,7 @@ $\lVert \cdot \rVert$, $\mathbb{C}^n$ üzerinde bir norm olsun. Her $n \times n$
 $x \ne 0$ olmak üzere $Ax = \lambda x$ olsun. O zaman $|\lambda| \, \lVert x \rVert = \lVert Ax \rVert \le \lVert A \rVert \, \lVert x \rVert$ olur, dolayısıyla $|\lambda| \le \lVert A \rVert$ olur.
 :::
 
-Sınır, $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$ matrisinde olduğu gibi zayıf olabilir. Ama her matris için ona yakın kalan bir norm vardır.
+Sınır, $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$ matrisinde olduğu gibi zayıf olabilir. Ama her matris için spektral yarıçapa yakın kalan bir norm vardır.
 
 ::: lemma lem:man-norm-near-rho (Spektral yarıçapa yakın bir norm)
 $A$, $n \times n$ boyutlu karmaşık bir matris ve $\varepsilon > 0$ olsun. $\mathbb{C}^n$ üzerinde, operatör normu $\lVert A \rVert \le \rho(A) + \varepsilon$ koşulunu sağlayan bir norm vardır.

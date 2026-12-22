@@ -155,6 +155,6 @@ $\langle n, n, n \rangle$ tensörünün $r$ terimli bir ayrışımı, $n^2 \time
 ## Konuşalım
 
 - Üç indisli bir tensör, sayılardan oluşan bir kutudur ve matrisler için doğru olan pek çok önerme kutular için yanlıştır: rankı hesaplamak zordur, rank cisme bağlıdır ve limitler rankı yükseltebilir. Matrislerin hangi özelliğini en çok arayacağınızı ve matrisler için yapılan ispatların neden aktarılamadığını tartışın.
-- Strassen yöntemi büyük matrislerde daha hızlıdır ama bazı elemanlarda doğruluktan kaybeder, $\omega$ için bulunan daha hızlı algoritmalar da hiç kullanılmaz. Üssü daha küçük bir yöntemin pratikte maliyetine değip değmediğini tartışın.
+- Strassen yöntemi büyük matrislerde daha hızlıdır ama bazı elemanlarda doğruluktan kaybeder, $\omega$ için bulunan daha hızlı algoritmalar da hiç kullanılmaz. Üssü daha küçük bir yöntemin pratikte maliyetine ne zaman değdiğini tartışın.
 - $\operatorname{tr}(ST) = \operatorname{tr}(TS)$ özdeşliğini, indis ve toplam kullanmadan, @fig:tp-contraction içindeki ip resimleriyle birine öğretin.
 - Küçük proje: Strassen'in yedi çarpımını @fig:tp-strassen-products içindeki gibi bir afişe çizin ve $C$'nin dört elemanının bunları nasıl topladığını renklerle gösterin. Ya da Strassen yöntemini bilgisayarınızda ölçün (@exr:tp-strassen-speed) ve geçiş noktasının grafiğini gösterin.

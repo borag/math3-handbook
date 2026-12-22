@@ -39,11 +39,11 @@ $xI - C(p)$ matrisinin $1$. satırını ve $d$. sütununu silin. Geriye kalan ma
 Bir blok köşegen matrisin karakteristik matrisi de blok köşegendir ve bir blok üzerindeki işlemler diğerlerine dokunmaz. Bir sonraki önerme bunu kullanır.
 
 ::: proposition prop:rcf-block-companion (Bir blok eşlik matrisinin değişmez çarpanları)
-$d_1 \mid d_2 \mid \dots \mid d_s$ en az $1$ dereceli moniklerse, $C(d_1) \oplus \dots \oplus C(d_s)$ matrisinin değişmez çarpanları $d_1, \dots, d_s$'dir.
+$d_1 \mid d_2 \mid \dots \mid d_s$ en az $1$ dereceli monik polinomlarsa, $C(d_1) \oplus \dots \oplus C(d_s)$ matrisinin değişmez çarpanları $d_1, \dots, d_s$'dir.
 :::
 
 ::: proof
-$xI - (C(d_1) \oplus \dots \oplus C(d_s))$ matrisinin her bloğunu @lem:rcf-companion-smith ile indirgeyin. Sonuç, elemanları $d_1, \dots, d_s$ ve birler olan bir köşegen matristir. Birleri öne taşımak için satırları ve aynı sütunları yer değiştirin. $d_1 \mid \dots \mid d_s$ olduğundan $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ matrisi Smith biçimindedir.
+$xI - (C(d_1) \oplus \dots \oplus C(d_s))$ matrisinin her bloğunu @lem:rcf-companion-smith ile indirgeyin. Sonuç, elemanları $d_1, \dots, d_s$ ve birler olan bir köşegen matristir. Birleri öne taşımak için satırların ve aynı numaralı sütunların yerini değiştirin. $d_1 \mid \dots \mid d_s$ olduğundan $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ matrisi Smith biçimindedir.
 :::
 
 Bölünebilirlik önemlidir. $p = x$ ve $q = x + 1$ için $C(x) \oplus C(x + 1) = \operatorname{diag}(0, -1)$ matrisinin karakteristik matrisi $\operatorname{diag}(x, x + 1)$'dir. Bunun Smith biçimi, @chk:rcf-smith gereğince $\operatorname{diag}(1, x(x + 1))$'dir, $\operatorname{diag}(x, x + 1)$ değil. Yani tek değişmez çarpanı $x^2 + x$'tir ve matris $C(x^2 + x)$'e benzerdir.
@@ -56,7 +56,7 @@ Bölünebilirlik önemlidir. $p = x$ ve $q = x + 1$ için $C(x) \oplus C(x + 1) 
 $\mathbb{Q}$ üzerinde $8 \times 8$ bir matrisin $d_1 = x - 1$, $d_2 = (x - 1)(x^2 + 1)$ ve $d_3 = (x - 1)^2 (x^2 + 1)$ değişmez çarpanları. Merdivende yukarı doğru her adım bir polinomla çarpmadır, bu yüzden her $d_i$ bir sonrakini böler. En üstteki $m_A$'dır ve üçünün çarpımı $\chi_A$'dır.
 :::
 
-Değişmez çarpanlar $m_A$ ve $\chi_A$'yı hemen verir. Sonuncusu $m_A$'dır: bu, bir sonraki kısımdaki rasyonel kanonik biçimden çıkar (@thm:rcf-rational-form). Çarpım ise @eq:rcf-product gereğince $\chi_A$'dır. Bu iki polinomdan daha fazlasını verirler: bölümün başındaki $A$ ve $B$ $\chi$'leri aynıdır ve $x^2 + 1, x^2 + 1$ ile $(x^2 + 1)^2$ değişmez çarpanları onları birbirinden ayırır.
+Değişmez çarpanlar $m_A$ ve $\chi_A$'yı hemen verir. Sonuncusu $m_A$'dır: bu, bir sonraki kısımdaki rasyonel kanonik biçimden çıkar (@thm:rcf-rational-form). Çarpım ise @eq:rcf-product gereğince $\chi_A$'dır. Bu iki polinomdan daha fazlasını verirler: bölümün başındaki $A$ ve $B$ matrislerinin $\chi$'leri aynıdır ve $x^2 + 1, x^2 + 1$ ile $(x^2 + 1)^2$ değişmez çarpanları onları birbirinden ayırır.
 
 ::: check chk:rcf-invariant-factors
 $7 \times 7$ bir $A$ matrisinin üç değişmez çarpanı var. İlk ikisi $x - 3$ ve $(x - 3)(x^2 + 1)$, ayrıca $\chi_A = (x - 3)^3 (x^2 + 1)^2$. Üçüncüsünü ve $m_A$'yı bulun.

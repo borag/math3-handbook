@@ -20,7 +20,7 @@ Bir hesabın verileri nadiren kesindir. Veriler ölçümlerden ya da kendi hatal
 $$ \text{bağıl ileri hata} \lesssim \kappa \times \text{bağıl geri hata} . $$ {#eq:nla-rule}
 Bir doğrusal denklem sistemi için bu, @thm:man-perturbation teoreminin $E = \hat{A} - A$ ve $e = 0$ durumudur. Dolayısıyla geriye doğru kararlı bir çözücü, @fig:man-error-bound içindeki resimde görüldüğü gibi, `float64` biçiminin 16 ondalık basamağından yaklaşık $\log_{10} \kappa(A)$ kadarını kaybeder ve bu kayıp çözücüden değil, problemden gelir.
 
-Doğruluğu yüksek her algoritma geriye doğru kararlı değildir. $x y^{\mathsf T}$ dış çarpımı her elemanında en çok $u$ bağıl hatayla hesaplanır, ama hesaplanan matrisin rankı genellikle 2'dir (@exr:nla-outer-product); bu yüzden bu matris hiçbir $\hat{x}, \hat{y}$ vektörleri için $\hat{x} \hat{y}^{\mathsf T}$ biçiminde değildir.
+Doğruluğu yüksek her algoritma geriye doğru kararlı olmak zorunda değildir. $x y^{\mathsf T}$ dış çarpımı her elemanında en çok $u$ bağıl hatayla hesaplanır, ama hesaplanan matrisin rankı genellikle 2'dir (@exr:nla-outer-product); bu yüzden bu matris hiçbir $\hat{x}, \hat{y}$ vektörleri için $\hat{x} \hat{y}^{\mathsf T}$ biçiminde değildir.
 
 ## Householder QR ve yok etme
 
@@ -49,7 +49,7 @@ $n = 2, \dots, 40$ için kısmi pivotlamalı yok etmenin büyüme çarpanı. Wil
 $n = 60$ için $2^{59}$ çarpı $u$ değeri 1'den büyüktür, bu yüzden sınır hiçbir şey vaat etmez. @fig:nla-growth-factor, uygulamada karşılaşılan matrislerin çok daha iyi davrandığını gösteriyor. Büyük büyümenin neden bu kadar nadir olduğu hâlâ tam olarak anlaşılmış değildir. Bu soruyu [@trefethenbau1997], Ders 22 tartışır. Kütüphaneler kısmi pivotlamayı kullanır, çünkü ucuzdur ve uygulamada kararlıdır.
 
 ::: check chk:nla-stability
-1. $\kappa(A) = 10^{8}$ olan bir $Ax = b$ çözücüsü, $c = 10$ ile geriye doğru kararlıdır. `float64` ile kaç doğru basamak bekleyebilirsiniz?
+1. $\kappa(A) = 10^{8}$ olan bir $Ax = b$ sistemi için kullanılan çözücü, $c = 10$ ile geriye doğru kararlıdır. `float64` ile kaç doğru basamak bekleyebilirsiniz?
 2. $W_3$ üzerinde kısmi pivotlamalı yok etmeyi uygulayın ve $\rho_3$ değerini bulun.
 3. Ortogonal bir $Q$ için neden $\lVert Q (v + e) - Qv \rVert_2 = \lVert e \rVert_2$ olur?
 :::

@@ -25,7 +25,7 @@ yani $45^\circ$'lik bir dönmenin $\sqrt{2}$ katıdır. Genel olarak $a + bi$ il
 :::
 
 ::: figure fig:fld-c-over-r {fig=a2-fld-c-over-r width=0.95}
-$\mathbb{R}$ üzerinde bir uzay olarak karmaşık sayılar. (a) $1$, $i$ tabanı ve koordinatları $(3, 2)$ olan $z = 3 \cdot 1 + 2 \cdot i$. (b) $1 + i$ ile çarpma $\mathbb{R}$-doğrusaldır. Köşeleri $0$, $1$, $1 + i$, $i$ olan kesikli birim kareyi, köşeleri $0$, $1 + i$, $2i$, $-1 + i$ olan kareye gönderir: $45^\circ$ dönme ve $\sqrt{2}$ kadar uzatma.
+$\mathbb{R}$ üzerinde bir uzay olarak karmaşık sayılar. (a) $1$, $i$ tabanı ve koordinatları $(3, 2)$ olan $z = 3 \cdot 1 + 2 \cdot i$. (b) $1 + i$ ile çarpma $\mathbb{R}$-doğrusaldır. Köşeleri $0$, $1$, $1 + i$, $i$ olan kesikli birim kareyi, köşeleri $0$, $1 + i$, $2i$, $-1 + i$ olan kareye gönderir: $45^\circ$ dönme ve $\sqrt{2}$ katına uzatma.
 :::
 
 Aynısı $\mathbb{C}^n$ için de işler. $e_1, \dots, e_n$, $\mathbb{C}$ üzerinde bir taban ise $e_1, ie_1, \dots, e_n, ie_n$, $\mathbb{R}$ üzerinde bir tabandır ve $\mathbb{R}$ üzerinde $\mathbb{C}^n$, $\mathbb{R}^{2n}$'nin bir kopyasıdır. Karmaşık bir $n \times n$ matris, yukarıdaki biçimde $2 \times 2$ bloklardan oluşan gerçek bir $2n \times 2n$ matrise dönüşür. Bölüm 8, gerçek ve karmaşık iç çarpımları karşılaştırırken bunu kullanır.

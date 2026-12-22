@@ -21,7 +21,7 @@ Bölüm 8'deki operatörlerin çoğu normaldir:
 - üniter bir operatör, çünkü $U^*U = I = UU^*$;
 - normal bir $T$ operatörünün her $p(T)$ polinomu (@exr:spec-normal-poly).
 
-Ama normal operatörlerin bu türlerden olması gerekmez. $\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$ matrisi normaldir. Ne öz-eşlenik ne de çarpık eşleniktir ve her vektörü $\sqrt2$ kadar uzattığı için üniter de değildir. $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ matrisi normal değildir: $A^*A = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$ ama $AA^* = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$.
+Ama normal operatörlerin bu türlerden olması gerekmez. $\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$ matrisi normaldir. Ne öz-eşlenik ne de çarpık eşleniktir ve her vektörü $\sqrt2$ katına uzattığı için üniter de değildir. $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ matrisi normal değildir: $A^*A = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$ ama $AA^* = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$.
 
 @eq:cip-cartesian ile verilen $T = A + iB$ Kartezyen ayrışımı ikinci bir bakış sunar. Kısa bir hesap $T^*T - TT^* = 2i(AB - BA)$ verir. Yani $T$, ancak ve ancak iki öz-eşlenik parçası değişmeliyse normaldir (@exr:spec-normal-parts). Karmaşık sayılar dilinde, $z = x + iy$ sayısının parçaları değişmelidir, çünkü bütün sayılar değişmelidir. Operatörlerde bu yalnızca normal olanlar için geçerlidir.
 
@@ -51,7 +51,7 @@ $T$ normal olsun. O zaman:
 :::
 
 ::: proof
-Madde 1 norm testinden çıkar: $Tv = 0$ olur ancak ve ancak $T^*v = 0$ ise. Madde 2 için, $T - \lambda I$ operatörü normaldir, çünkü eşleniği $T^* - \overline{\lambda}I$'dır ve bu ikisi değişmelidir. Ona madde 1'i uygulayın: $(T - \lambda I)v = 0$ olması $(T^* - \overline{\lambda}I)v = 0$ verir. Madde 3 için $\lambda \neq \mu$ olmak üzere $Tu = \lambda u$ ve $Tv = \mu v$ olsun. Madde 2 gereğince $T^*u = \overline{\lambda}u$ olur, bu yüzden
+Madde 1 norm testinden çıkar: ancak ve ancak $T^*v = 0$ ise $Tv = 0$ olur. Madde 2 için, $T - \lambda I$ operatörü normaldir, çünkü eşleniği $T^* - \overline{\lambda}I$'dır ve bu ikisi değişmelidir. Ona madde 1'i uygulayın: $(T - \lambda I)v = 0$ olması $(T^* - \overline{\lambda}I)v = 0$ verir. Madde 3 için $\lambda \neq \mu$ olmak üzere $Tu = \lambda u$ ve $Tv = \mu v$ olsun. Madde 2 gereğince $T^*u = \overline{\lambda}u$ olur, bu yüzden
 $$ \lambda\langle u, v \rangle = \langle \overline{\lambda}u, v \rangle = \langle T^*u, v \rangle = \langle u, Tv \rangle = \mu\langle u, v \rangle . $$
 Böylece $(\lambda - \mu)\langle u, v \rangle = 0$ ve $\langle u, v \rangle = 0$ bulunur.
 :::

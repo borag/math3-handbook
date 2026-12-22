@@ -7,9 +7,9 @@ reviewed_by: ""
 ---
 
 - $F^n$ üzerindeki bir norm, $\lVert A \rVert = \max_{\lVert x \rVert = 1} \lVert Ax \rVert$ operatör normunu verir (@def:man-operator-norm). Bu norm alt çarpımsaldır (@prop:man-operator-norm-rules). 1-norm ve maksimum normu sırasıyla en büyük sütun ve satır toplamlarıdır, 2-norm ise $\sigma_1$'dir (@prop:man-norm-formulas).
-- Spektral yarıçap $\rho(A)$, bir özdeğerin en büyük büyüklüğüdür (@def:man-spectral-radius). Her operatör normundan küçük ya da ona eşittir (@prop:man-rho-norm) ve bir normda $A$'nın normu ona $\varepsilon$ kadar yakındır (@lem:man-norm-near-rho).
+- Spektral yarıçap $\rho(A)$, özdeğerlerin büyüklüklerinin en büyüğüdür (@def:man-spectral-radius). Her operatör normundan küçük ya da ona eşittir (@prop:man-rho-norm) ve bir normda $A$'nın normu onu en çok $\varepsilon$ kadar aşar (@lem:man-norm-near-rho).
 - Gelfand formülü $\rho(A) = \lim \lVert A^k \rVert^{1/k}$ (@thm:man-gelfand), ancak ve ancak $\rho(A) < 1$ ise $A^k \to 0$ olduğunu gösterir. O zaman $I - A$ tersinirdir ve tersi Neumann serisidir (@prop:man-neumann).
-- $\kappa(A) \lVert E \rVert / \lVert A \rVert < 1$ ise verilerin $\lVert E \rVert / \lVert A \rVert$ ve $\lVert e \rVert / \lVert b \rVert$ bağıl miktarlarıyla değişmesi, çözümü en çok bu toplamın yaklaşık $\kappa(A)$ katı kadar değiştirir (@thm:man-perturbation).
+- $\kappa(A) \lVert E \rVert / \lVert A \rVert < 1$ ise verilerin $\lVert E \rVert / \lVert A \rVert$ ve $\lVert e \rVert / \lVert b \rVert$ bağıl miktarlarıyla değişmesi, çözümü en çok bu iki miktarın toplamının yaklaşık $\kappa(A)$ katı kadar değiştirir (@thm:man-perturbation).
 - Hesaplanan bir $y$, $A$'nın $\lVert r \rVert_2 / \lVert y \rVert_2$ büyüklüğünde bir değişimiyle elde edilen bir sistemi kesin olarak çözer (@prop:man-backward-error). Bağıl olarak hata en çok $\kappa(A) \lVert r \rVert / \lVert b \rVert$ kadardır (@eq:man-residual-bound).
 - Özdeğerler Gershgorin disklerinin birleşiminde yer alır ve diğerlerinden ayrık $k$ diskten oluşan bir grup, özdeğerlerden tam olarak $k$ tanesini içerir (@thm:man-gershgorin). Kesin olarak köşegen baskın bir matris tersinirdir (@cor:man-diagonally-dominant).
 - $A = V \Lambda V^{-1}$ için $A + E$ matrisinin özdeğerleri, $A$'nın özdeğerlerine en çok $\kappa(V) \lVert E \rVert$ uzaklıktadır (@prop:man-bauer-fike). Normal bir matris için $\kappa_2(V) = 1$'dir.

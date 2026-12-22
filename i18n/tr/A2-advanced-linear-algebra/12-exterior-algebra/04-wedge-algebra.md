@@ -27,7 +27,7 @@ $\alpha \in \Lambda^k V$, $\beta \in \Lambda^l V$ ve $\gamma \in \Lambda^m V$ ol
 
 1. Çarpım birleşmelidir: $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.
 2. Çarpım dereceli değişmelidir: $\beta \wedge \alpha = (-1)^{kl} \, \alpha \wedge \beta$.
-3. $k$ tek ise ve $F$ içinde $1 + 1 \ne 0$ ise $\alpha \wedge \alpha = 0$ olur.
+3. $k$ tek sayı ise ve $F$ içinde $1 + 1 \ne 0$ ise $\alpha \wedge \alpha = 0$ olur.
 4. $\{1, \dots, n\}$ kümesinin $S$ ve $T$ alt kümeleri için, $S$ ile $T$ kesişiyorsa $e_S \wedge e_T = 0$ olur. Kesişmiyorsa $e_S \wedge e_T = (-1)^m e_{S \cup T}$ olur; burada $m$, $s \in S$, $t \in T$ ve $s > t$ olan $(s, t)$ ikililerinin sayısıdır.
 :::
 
@@ -65,7 +65,7 @@ func merge(s, t []int) ([]int, float64, bool) {
 ```
 
 ::: pitfall pit:wedge-square (Bir 2-vektörün kendisiyle çarpımı)
-@prop:wedge-product-rules önermesinin 3. maddesi yalnızca tek $k$ içindir. Bir $u \wedge v$ kama çarpımının karesi 0'dır, ama kama çarpımlarının bir toplamının karesi sıfırdan farklı olabilir. $\Lambda^2 F^4$ içindeki $\omega = e_1 \wedge e_2 + e_3 \wedge e_4$ için şu olur:
+@prop:wedge-product-rules önermesinin 3. maddesi yalnızca tek sayı olan $k$ değerleri içindir. Bir $u \wedge v$ kama çarpımının karesi 0'dır, ama kama çarpımlarının bir toplamının karesi sıfırdan farklı olabilir. $\Lambda^2 F^4$ içindeki $\omega = e_1 \wedge e_2 + e_3 \wedge e_4$ için şu olur:
 $$ \omega \wedge \omega = e_1 \wedge e_2 \wedge e_3 \wedge e_4 + e_3 \wedge e_4 \wedge e_1 \wedge e_2 = 2\, e_1 \wedge e_2 \wedge e_3 \wedge e_4 , $$
 son adım 2. madde gereğincedir. @sec:wedge-plucker kısmında bu eşitlik, $\omega$'nın iki vektörün kama çarpımı olmadığını göstermek için kullanılır.
 :::
@@ -95,7 +95,7 @@ Vektörler bağımlıysa, @prop:wedge-alternating-rules önermesinin 4. maddesi 
 ::: lean thm:wedge-independence
 :::
 
-Koordinatlarla söylersek: $[v_1 \; \cdots \; v_k]$ matrisinin rankı ancak ve ancak $k \times k$ minörlerinden biri 0'dan farklı ise $k$'dir.
+Koordinatlarla söylersek: $[v_1 \; \cdots \; v_k]$ matrisinin rankı ancak ve ancak $k \times k$ minörlerinden en az biri 0'dan farklı ise $k$'dir.
 
 ::: corollary cor:wedge-span (Germeye ait olma)
 $v_1, \dots, v_k$ doğrusal bağımsız ve $\omega = v_1 \wedge \dots \wedge v_k$ olsun. Bir $v$ vektörü ancak ve ancak $v \wedge \omega = 0$ ise $v_1, \dots, v_k$'nın germesindedir.

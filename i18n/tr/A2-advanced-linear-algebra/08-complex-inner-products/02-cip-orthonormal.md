@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Pisagor teoremi, Cauchy-Schwarz eşitsizliği ve ortonormal tabanlar A1'den küçük düzeltmelerle aktarılır ve bu düzeltmelerin hepsi tek bir formülden gelir. $u$ ve $v$ vektörleri için @def:cip-hermitian-inner-product içindeki kurallar şunu verir:
 $$ \lVert u + v \rVert^2 = \langle u + v, u + v \rangle = \lVert u \rVert^2 + \langle u, v \rangle + \langle v, u \rangle + \lVert v \rVert^2 = \lVert u \rVert^2 + 2\operatorname{Re}\langle u, v \rangle + \lVert v \rVert^2 , $$ {#eq:cip-expand}
-çünkü $a + \overline{a} = 2\operatorname{Re} a$. Yalnızca $\langle u, v \rangle$ sayısının gerçek kısmı görünür ve bu değişiklik bölüm boyunca sürer.
+çünkü $a + \overline{a} = 2\operatorname{Re} a$. Yalnızca $\langle u, v \rangle$ sayısının gerçek kısmı görünür ve bu değişiklik kısım boyunca sürer.
 
 ## Uzunluklar ve Pisagor
 

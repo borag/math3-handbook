@@ -14,7 +14,7 @@ Birim çember (gri) ve özdeğerleri 1 ve 3 olan iki matris altındaki görünt�
 
 A1, bir gerçek matrisin ancak ve ancak simetrik ise özvektörlerden oluşan ortonormal bir tabanı olduğunu ispatladı. $\mathbb{C}$ üzerinde cevap daha geniştir. Bir karmaşık operatörün ancak ve ancak eşleniğiyle değişmeli ise, yani $T^*T = TT^*$ ise, özvektörlerden oluşan ortonormal bir tabanı vardır. Böyle bir operatör normaldir. Öz-eşlenik, çarpık eşlenik ve üniter operatörler normaldir, bu yüzden tek bir teorem üçünü de kapsar. Yol, her karmaşık operatörü ortonormal bir tabanda üçgen biçime getiren Schur teoreminden geçer.
 
-Bölümün ikinci yarısı spektral teorem üzerine kurulur. Pozitif operatörlerin tek pozitif karekökleri vardır. Her operatör, bir karmaşık sayı için $z = e^{i\theta}r$ yazılışında olduğu gibi, bir üniter operatör çarpı bir pozitif operatördür. Bu kutupsal ayrışım, A1'deki tekil değer ayrışımını koordinatlardan bağımsız bir biçimde verir.
+Bölümün ikinci yarısı spektral teorem üzerine kurulur. Her pozitif operatörün tek bir pozitif karekökü vardır. Her operatör, bir karmaşık sayı için $z = e^{i\theta}r$ yazılışında olduğu gibi, bir üniter operatör çarpı bir pozitif operatördür. Bu kutupsal ayrışım, A1'deki tekil değer ayrışımını koordinatlardan bağımsız bir biçimde verir.
 
 ## Hedefler
 
@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir operatörün normal olup olmadığını test etmek ve $\lVert Tv \rVert = \lVert T^*v \rVert$ norm testini kullanmak;
 - karmaşık spektral teoremi ifade etmek ve ispatlamak, ayrıca bir normal matrisi bir üniter matrisle köşegenleştirmek;
 - bir gerçek normal operatörün gerçek normal biçimini bulmak;
-- değişmeli normal operatörlerden oluşan bir ailenin tamamını tek bir ortonormal tabanla köşegenleştirmek;
+- değişmeli normal operatörlerden oluşan bir ailenin tamamını ortak bir ortonormal tabanla köşegenleştirmek;
 - bir pozitif operatörün pozitif karekökünü bulmak;
 - bir operatörün kutupsal ayrışımını ve tekil değer ayrışımını bulmak ve üniter çarpanı Newton yöntemiyle hesaplamak.
 

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:quo-cosets
 1. $(5, 5) - (3, 1) = (2, 4) = 2(1, 2)$ farkı $W$ içinde olduğundan ilk iki yan küme eşittir. $(4, 4) - (3, 1) = (1, 3)$ farkı $(1, 2)$'nin katı değildir, bu yüzden son ikisi eşit değildir.
-2. Bunlar, $z = 0$ düzleminin her $(a, b)$ noktası için bir tane olmak üzere $\{(a, b, t) : t \in \mathbb{R}\}$ dikey doğrularıdır.
+2. Bunlar, $z = 0$ düzleminin her $(a, b)$ noktası için bir tane olmak üzere $\{(a, b, t) : t \in \mathbb{R}\}$ düşey doğrularıdır.
 3. Alt uzayda $2^2 = 4$ vektör vardır ve yan kümeler $\mathbb{F}_2^4$ içindeki 16 vektörü, her biri 4 vektörlü $16/4 = 4$ yan kümeye ayırır.
 :::
 
@@ -112,7 +112,7 @@ Farklı $\ell_1, \dots, \ell_m$ asalları için $\sum_{k=1}^m c_k a_{\ell_k}$ if
 ::: solution exr:quo-cardinal-dimension
 1. $W$'nin bir $(w_j)_{j \in J}$ tabanını, yeni $(v_k)_{k \in K}$ vektörleriyle $V$'nin bir tabanına genişletin (@thm:fld-basis-exists). @thm:quo-dimension gereğince $v_k + W$ yan kümeleri $V/W$'nin bir tabanıdır, bu yüzden $\dim V = |J| + |K| = \dim W + \dim V/W$.
 2. $\dim V/W$ sonluysa ve $\dim V$ sonsuzsa $\dim W$ sonsuzdur. Sonsuz bir $\kappa$ kardinali ve sonlu bir $n$ için $\kappa + n = \kappa$ olduğundan $\dim V = \dim W + n = \dim W$.
-3. $1, x^2, x^4, \dots$'in gerdiği çift polinomlar $W$'dir. Tek kuvvetler $V/W$'nin $x + W, x^3 + W, \dots$ tabanını verir ve iki boyut da sayılabilirdir.
+3. $1, x^2, x^4, \dots$'in gerdiği çift polinomlar $W$'dir. Üssü tek olan kuvvetler $V/W$'nin $x + W, x^3 + W, \dots$ tabanını verir ve iki boyut da sayılabilirdir.
 :::
 
 ::: solution exr:quo-modules

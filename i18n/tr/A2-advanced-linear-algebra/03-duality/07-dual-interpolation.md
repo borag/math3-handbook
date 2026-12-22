@@ -27,7 +27,7 @@ $\varphi$ ve $\psi$, çekirdekleri aynı $H$ olan, sıfırdan farklı iki fonksi
 
 Şimdi $n$ boyutlu bir $V$ uzayı üzerinde $m$ tane $\varphi_1, \dots, \varphi_m$ fonksiyoneli alın. Şu homojen sistemin çözüm kümesi
 $$ \varphi_1(v) = 0, \quad \dots, \quad \varphi_m(v) = 0 $$
-çekirdeklerin kesişimidir, yani $\varphi_i$'lerin gerdiği $U$ uzayının $Z(U)$ ortak sıfır kümesidir. @prop:dual-annihilator-match ispatı gereğince boyutu $n - \dim U$'dur. Sözle: öncekilerden bağımsız olan her denklem boyutu 1 azaltır. Öncekilerin bileşimi olan denklemler boyutu hiç azaltmaz. Bu, denklemler tarafından bakılan rank-sıfırlık teoremidir.
+çekirdeklerin kesişimidir, yani $\varphi_i$'lerin gerdiği $U$ uzayının $Z(U)$ ortak sıfır kümesidir. @prop:dual-annihilator-match ispatı gereğince boyutu $n - \dim U$'dur. Sözle: öncekilerden bağımsız olan her denklem boyutu 1 azaltır. Öncekilerin bileşimi olan denklemler boyutu hiç azaltmaz. Bu yine rank-sıfırlık teoremidir, bu kez denklemler tarafından bakılmıştır.
 
 ::: example ex:dual-two-planes (İki düzlem bir doğruda kesişir)
 $\mathbb{R}^3$ içinde $\varphi_1 = x - z$ ve $\varphi_2 = y - z$ alın. Bunlar bağımsızdır, bu yüzden $\varphi_1 = \varphi_2 = 0$ sisteminin çözüm kümesinin boyutu $3 - 2 = 1$'dir. Bu küme, iki çekirdeğin de içinde yer alan, $(1, 1, 1)$'in gerdiği doğrudur. $x - y = 0$ denklemini eklemek hiçbir şeyi değiştirmez, çünkü $x - y = \varphi_1 - \varphi_2$'dir. @fig:dual-hyperplanes-meet içindeki resim iki düzlemi ve kesişim doğrularını gösteriyor.
@@ -120,12 +120,12 @@ eşitliği derecesi en çok 2 olan her $p$ için geçerlidir. Bu, N1'deki [[simp
 Kural üçüncü derece polinomlarda da kesin sonuç verir ve dualite bunun nedenini açıkça gösterir. $c(x) = x(x - \frac12)(x - 1)$ üçüncü derece polinomu üç düğümün hepsinde 0'dır, bu yüzden kural onun için 0 verir. İntegrali de $\frac14 - \frac12 + \frac14 = 0$'dır. Derecesi en çok 2 olan polinomlar $c$ ile birlikte $\mathcal{P}_3$'ü gerer ve kuralın iki tarafı da doğrusaldır. Böylece kural $\mathcal{P}_3$ üzerinde kesindir. $x^4$ için kesin değildir: kural $\frac{0 + 4/16 + 1}{6} = \frac{5}{24}$ verir, integral ise $\frac15$'tir.
 
 ::: figure fig:dual-simpson {fig=a2-dual-simpson width=0.8}
-Üçüncü derece bir $g = \frac12 + 3x - 6x^2 + \frac72 x^3$ polinomu ve $0$, $\frac12$, $1$ noktalarında $g$ ile aynı değerleri alan $p$ parabolü. $g - p$ farkı $x(x - \frac12)(x - 1)$'in bir katıdır ve bu polinomun $[0, 1]$ üzerindeki integrali 0'dır. Bu yüzden $g$'nin altındaki taralı alan $p$'nin altındaki alana eşittir ve Simpson kuralı ikisini de verir.
+Üçüncü derece bir $g = \frac12 + 3x - 6x^2 + \frac72 x^3$ polinomu ve $0$, $\frac12$, $1$ noktalarında $g$ ile aynı değerleri alan $p$ parabolü. $g - p$ farkı $x(x - \frac12)(x - 1)$'in bir katıdır ve bu polinomun $[0, 1]$ üzerindeki integrali 0'dır. Bu yüzden $g$'nin altındaki gölgeli alan $p$'nin altındaki alana eşittir ve Simpson kuralı ikisini de verir.
 :::
 
 Resim bunu tek bir üçüncü derece polinom için gösteriyor. Go paketinin testleri $\frac16, \frac23, \frac16$ ağırlıklarını, $1, x, x^2, x^3$ üzerindeki kesinliği ve $x^4$ için $\frac{5}{24}$ değerini, hepsini kesin rasyonel aritmetikle kontrol eder.
 
-::: pitfall pit:dual-equal-nodes (Daha çok düğüm her zaman işe yaramaz)
+::: pitfall pit:dual-equal-nodes (Daha çok düğüm her zaman daha iyi sonuç vermez)
 @eq:dual-quadrature, herhangi $n + 1$ farklı düğüm için $\mathcal{P}_n$ üzerinde kesindir. Eşit aralıklı çok sayıda düğüm almak cazip görünür. Büyük $n$ için bazı ağırlıklar negatif ve büyük olur ve bu durumda $p(t_i)$ değerlerindeki yuvarlama hataları büyük sayılarla çarpılır. Pratikte kullanılan kurallar çok sayıda kısa aralık üzerinde az düğüm kullanır ya da düğümleri, düzeyi 3 olan bir alıştırmadaki Gauss kurallarında olduğu gibi, özenle yerleştirir.
 :::
 

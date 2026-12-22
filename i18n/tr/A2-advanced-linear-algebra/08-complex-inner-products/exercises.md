@@ -67,7 +67,7 @@ Her vektörün 4. mertebeden ayrık Fourier dönüşümünü bulun ve her cevab�
 
 ::: exercise exr:cip-parallelogram {level=2}
 1. Karmaşık bir iç çarpım uzayında $\lVert u + v \rVert^2 + \lVert u - v \rVert^2 = 2\lVert u \rVert^2 + 2\lVert v \rVert^2$ paralelkenar yasasını ispatlayın.
-2. $\mathbb{C}^2$ üzerinde $\lVert z \rVert_\infty = \max(|z_1|, |z_2|)$ tanımlayın. $u = (1, 0)$ ve $v = (0, 1)$ için paralelkenar yasasının sağlanmadığını gösterin. Uzunluğu $\lVert \cdot \rVert_\infty$ olan hiçbir Hermitsel iç çarpım bulunmadığını açıklayın.
+2. $\mathbb{C}^2$ üzerinde $\lVert z \rVert_\infty = \max(|z_1|, |z_2|)$ tanımlayın. $u = (1, 0)$ ve $v = (0, 1)$ için paralelkenar yasasının sağlanmadığını gösterin. Uzunluğu $\lVert \cdot \rVert_\infty$ olan neden hiçbir Hermitsel iç çarpım bulunmadığını açıklayın.
 :::
 
 ::: exercise exr:cip-polarization-real {level=3 lean=true}
@@ -123,4 +123,4 @@ $$ X_k = \frac{E_k + \omega^{-k}O_k}{\sqrt2}, \qquad X_{k + N/2} = \frac{E_k - \
 
 - Bir arkadaşınıza, $(1, i)$ vektörüyle, A1'deki standart iç çarpımın karmaşık uzunlukları neden ölçemediğini açıklayın.
 - Eşlenik operatörün neden bir iç çarpıma ihtiyaç duyduğunu, Bölüm 3'teki dual dönüşümün ise neden ihtiyaç duymadığını tartışın.
-- Küçük bir proje: kısa bir sesin ayrık Fourier dönüşümünü `fourier` paketiyle alın, katsayıların en büyük onda birini tutun ve geri dönüştürün. Neyi kaybettiğinizi açıklamak için @eq:cip-parseval kullanın.
+- Küçük bir proje: kısa bir sesin ayrık Fourier dönüşümünü `fourier` paketiyle alın, katsayıların en büyük onda birini tutun ve geri dönüştürün. Neyi kaybettiğinizi açıklamak için @eq:cip-parseval eşitliğini kullanın.

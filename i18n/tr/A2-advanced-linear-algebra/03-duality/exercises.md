@@ -31,7 +31,7 @@ $\mathcal{P}_2$ uzayından $\mathbb{R}$'ye giden aşağıdaki dönüşümlerden 
 :::
 
 ::: exercise exr:dual-derivative {level=2}
-$D$, $\mathcal{P}_3$ üzerindeki türev olsun. $\varphi_0, \dots, \varphi_3$ de $1, x, x^2, x^3$ tabanının dual tabanı olsun; yani $\varphi_k$, $x^k$ katsayısını okur.
+$D$, $\mathcal{P}_3$ üzerindeki türev olsun. $\varphi_0, \dots, \varphi_3$ de $1, x, x^2, x^3$ tabanının dual tabanı olsun; yani $\varphi_k$, $x^k$'nin katsayısını okur.
 
 1. $D'(\operatorname{ev}_1)$ fonksiyonelini $\varphi_0, \dots, \varphi_3$ tabanında yazın.
 2. $D'$ dönüşümünün matrisini $\varphi_0, \dots, \varphi_3$ tabanında bulun ve bunun $D$ matrisinin devriği olduğunu kontrol edin.
@@ -59,7 +59,7 @@ $V$ ve $W$ vektör uzayları olsun.
 :::
 
 ::: exercise exr:dual-quadrature-compute {level=2 compute=true}
-$[0, 3]$ aralığında $0, 1, 2, 3$ düğümleri için `examples/A2/dual` programını ya da kendi programınızı, tam rasyonel aritmetikle kullanın.
+$[0, 3]$ aralığında $0, 1, 2, 3$ düğümleri için `examples/A2/dual` programını ya da kendi programınızı, kesin rasyonel aritmetikle kullanın.
 
 1. $\mathcal{P}_3$ üzerinde kesin olan $\int_0^3 p = \sum_i w_i p(i)$ kuralının ağırlıklarını bulun.
 2. Kuralın $x^3$ için kesin olduğunu kontrol edin ve $x^4$ için hatayı hesaplayın.

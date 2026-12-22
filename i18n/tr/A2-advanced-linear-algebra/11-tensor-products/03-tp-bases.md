@@ -68,7 +68,7 @@ Her dönüşüm, evrensel özellik gereğince bir çift doğrusal dönüşümden
 
 Bu izomorfizmalar her boyuttaki uzaylar için de geçerlidir; ispatlar aynıdır ve tabanların yerine ters dönüşümler kullanılır [@roman2008, Bölüm 14]. İkincisi sayesinde $U \otimes V \otimes W$ ve $u \otimes v \otimes w$ ifadelerini parantezsiz yazarız.
 
-$W = V$ olduğunda birinci izomorfizma, birim olmayan bir $V \otimes V \to V \otimes V$ dönüşümüdür: katsayı matrislerinde bu dönüşüm devrik alma işlemidir. Bölüm 12, onun sabit bıraktığı ve işaretini değiştirdiği tensörleri inceler.
+$W = V$ olduğunda birinci izomorfizma, birim dönüşümden farklı bir $V \otimes V \to V \otimes V$ dönüşümüdür: katsayı matrislerinde bu dönüşüm devrik alma işlemidir. Bölüm 12, onun sabit bıraktığı ve işaretini değiştirdiği tensörleri inceler.
 
 ## Üç çarpan
 

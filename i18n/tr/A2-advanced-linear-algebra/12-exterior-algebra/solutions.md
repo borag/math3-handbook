@@ -83,7 +83,7 @@ $AB = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$, bu yüzden $\det(AB) = 5$. 
 :::
 
 ::: solution exr:wedge-planes-meet
-1. Tabanlar $u_1, \dots, u_k$ ve $w_1, \dots, w_l$ olsun. $U \cap W$ içinde bir $x \ne 0$ varsa, hepsi 0 olmayan katsayılarla $x = \sum a_i u_i = \sum b_j w_j$ olur ve $k + l$ vektör bağımlıdır. Tersine, katsayılarının hepsi 0 olmayan bir $\sum a_i u_i + \sum b_j w_j = 0$ bağımlılığı $U \cap W$ içinde bir $x = \sum a_i u_i = -\sum b_j w_j$ verir ve her taban bağımsız olduğu için $x \ne 0$'dır. Dolayısıyla $U \cap W = 0$ ancak ve ancak $k + l$ vektör bağımsız ise geçerlidir; @thm:wedge-independence ispatı tamamlar.
+1. Tabanlar $u_1, \dots, u_k$ ve $w_1, \dots, w_l$ olsun. $U \cap W$ içinde bir $x \ne 0$ varsa, en az biri 0'dan farklı katsayılarla $x = \sum a_i u_i = \sum b_j w_j$ olur ve $k + l$ vektör bağımlıdır. Tersine, katsayılarının en az biri 0'dan farklı olan bir $\sum a_i u_i + \sum b_j w_j = 0$ bağımlılığı $U \cap W$ içinde bir $x = \sum a_i u_i = -\sum b_j w_j$ verir ve her taban bağımsız olduğu için $x \ne 0$'dır. Dolayısıyla $U \cap W = 0$ ancak ve ancak $k + l$ vektör bağımsız ise geçerlidir; @thm:wedge-independence ispatı tamamlar.
 2. $\omega_U = e_{13} + e_{14} + e_{23} + e_{24}$. İlk ikili kesişir: $e_1 + e_2 + e_3 + e_4$ iki düzlemde de bulunur ve $\omega_U \wedge (e_1 + e_3) \wedge (e_2 + e_4)$ kama çarpımı 0'dır. $e_1$ ve $e_3$'ün düzlemi için yalnızca $e_{24} \wedge e_{13} = -e_{1234}$ kalır, bu yüzden düzlemler yalnızca 0'da kesişir.
 3. Koordinatları $p_{ij}$ olan bir düzlem ancak ve ancak $\omega \wedge \omega_U = 0$ ise $U$ ile kesişir. @thm:wedge-decomposable teoremindeki işaretlerle bu, $(-p_{13} + p_{14} + p_{23} - p_{24})\, e_{1234} = 0$, yani tek bir doğrusal denklem olur: $p_{14} + p_{23} - p_{13} - p_{24} = 0$. 2. maddedeki iki düzlem için sol taraf $0$ ve $-1$'dir.
 :::
@@ -107,7 +107,7 @@ $AB = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$, bu yüzden $\det(AB) = 5$. 
 
 ::: solution exr:wedge-plucker-proof
 1. Burada $p_{ij} = u_i v_j - u_j v_i$'dir. $u_a v_b u_c v_d$ terimi $p_{ab} p_{cd}$'den $+$ işaretiyle, $p_{ad} p_{bc}$'den de $u_a v_d$ ile $-u_c v_b$'nin çarpımı olarak $-$ işaretiyle gelir. Diğer on terim de aynı biçimde birbirini götürür, bu yüzden $R = 0$'dır.
-2. $a$ ile $b$'yi yer değiştirirseniz üç terim $-p_{ab} p_{cd}$, $-p_{ad} p_{bc}$ ve $+p_{ac} p_{bd}$ olur, yani $R$ işaret değiştirir. $b$ ile $c$'nin ve $c$ ile $d$'nin yer değiştirmesi de işareti değiştirir ve bu üç yer değiştirme bütün permütasyonları üretir.
+2. $a$ ile $b$'nin yerini değiştirirseniz üç terim $-p_{ab} p_{cd}$, $-p_{ad} p_{bc}$ ve $+p_{ac} p_{bd}$ olur, yani $R$ işaret değiştirir. $b$ ile $c$'nin ve $c$ ile $d$'nin yer değiştirmesi de işareti değiştirir ve bu üç yer değiştirme bütün permütasyonları üretir.
 3. $u \wedge v$ içinde $e_i \wedge e_j$'nin katsayısı $p_{ai} p_{bj} - p_{aj} p_{bi}$'dir. $i$ ve $j$, $\{a, b\}$ içinde değilse 2. madde gereğince $R(a, b, i, j) = 0$'dır ve $p_{ab} = 1$ ile bu, $p_{ij} = p_{ai} p_{bj} - p_{aj} p_{bi}$ demektir. $i = a$ ise katsayı $p_{aa} p_{bj} - p_{aj} p_{ba} = p_{aj}$'dir; $i = b$ ise $p_{ab} p_{bj} - p_{aj} p_{bb} = p_{bj}$'dir. $j \in \{a, b\}$ durumu aynıdır.
 4. @prop:wedge-product-rules önermesinin 4. maddesi gereğince tekrarlanan indisi olan bir terim 0'dır. Altı terim $e_a \wedge e_b \wedge e_c \wedge e_d$ verir: $\{a, b\}$ ve $\{c, d\}$ ikilileri iki sırada da $+$ işaretiyle, $\{a, c\}$ ve $\{b, d\}$ ikilileri $-$ işaretiyle, $\{a, d\}$ ve $\{b, c\}$ ikilileri de $+$ işaretiyle. Toplam $2 R(a, b, c, d)$'dir.
 :::

@@ -57,7 +57,7 @@ $v = e_3$ alın. O zaman $Nv = (1, 1, 0)$ ve $N^2 v = (1, 0, 0) \neq 0$. $S = \b
 ::: solution exr:jor-rank-data
 1. Rank dizisi $8, 5, 2, 0$'dır. Nokta diyagramının satırlarında $3$, $3$ ve $2$ nokta vardır, bu yüzden sütunlarda $3$, $3$ ve $2$ nokta vardır: $J_3(0) \oplus J_3(0) \oplus J_2(0)$.
 2. Bir sınıf, $\lambda = 1$ için $4$'ün bir bölüntüsünün ve $\lambda = -1$ için $2$'nin bir bölüntüsünün seçilmesidir. $5 \cdot 2 = 10$ sınıf vardır.
-3. En büyük parçası $2$ olan $4$'ün bölüntüleri $2 + 2$ ve $2 + 1 + 1$'dir. En büyük parçası $1$ olan $2$'nin bölüntüsü $1 + 1$'dir. Yani $2$ sınıf vardır.
+3. $4$'ün en büyük parçası $2$ olan bölüntüleri $2 + 2$ ve $2 + 1 + 1$'dir. $2$'nin en büyük parçası $1$ olan bölüntüsü $1 + 1$'dir. Yani $2$ sınıf vardır.
 :::
 
 ::: solution exr:jor-exp
@@ -108,7 +108,7 @@ Lean satırları ve sütunları $0$'dan saymaya başlar, bu yüzden $(0, 2)$ ele
 :::
 
 ::: hint exr:jor-nilpotent-partitions
-@cor:jor-nilpotent-classes gereğince sınıflar, parçaları en çok $3$ olan $6$'nın bölüntüleridir. Bunlardan $7$ tane vardır. $k_i$ boyutları için $\operatorname{rank} N = 6 - (\text{blok sayısı})$ ve $\operatorname{rank} N^2 = \sum_i \max(k_i - 2, 0)$. Çiftler şunlardır: $3 + 3$: $(4, 2)$. $3 + 2 + 1$: $(3, 1)$. $3 + 1 + 1 + 1$: $(2, 1)$. $2 + 2 + 2$: $(3, 0)$. $2 + 2 + 1 + 1$: $(2, 0)$. $2 + 1 + 1 + 1 + 1$: $(1, 0)$. $1 + \dots + 1$: $(0, 0)$.
+@cor:jor-nilpotent-classes gereğince sınıflar, $6$'nın, parçaları en çok $3$ olan bölüntüleridir. Bunlardan $7$ tane vardır. $k_i$ boyutları için $\operatorname{rank} N = 6 - (\text{blok sayısı})$ ve $\operatorname{rank} N^2 = \sum_i \max(k_i - 2, 0)$. Çiftler şunlardır: $3 + 3$: $(4, 2)$. $3 + 2 + 1$: $(3, 1)$. $3 + 1 + 1 + 1$: $(2, 1)$. $2 + 2 + 2$: $(3, 0)$. $2 + 2 + 1 + 1$: $(2, 0)$. $2 + 1 + 1 + 1 + 1$: $(1, 0)$. $1 + \dots + 1$: $(0, 0)$.
 :::
 
 ::: hint exr:jor-bounded

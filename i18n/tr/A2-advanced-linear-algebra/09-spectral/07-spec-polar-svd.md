@@ -40,7 +40,7 @@ Kayma, iki ortogonal doğru boyunca bir $P$ uzatması ve ardından $-45$ derecel
 @fig:spec-polar içindeki resim iki adımı gösterir.
 
 ::: figure fig:spec-polar {fig=a2-spec-polar width=0.95}
-$T = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ kaymasının $T = UP$ kutupsal ayrışımı. Solda: $P$'nin ortonormal özvektörleri $e_1$ ve $e_2$ ile birim çember. Ortada: $P$, $e_1$'i $\sqrt2 + 1$ kat uzatır, $e_2$'yi $\sqrt2 - 1$ çarpanıyla kısaltır. Sağda: $U$ elipsi $-45$ derece döndürür ve sonuç, çemberin $T$ altındaki görüntüsüdür.
+$T = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ kaymasının $T = UP$ kutupsal ayrışımı. Solda: $P$'nin ortonormal özvektörleri $e_1$ ve $e_2$ ile birim çember. Ortada: $P$, $e_1$'i $\sqrt2 + 1$ katına uzatır, $e_2$'yi $\sqrt2 - 1$ çarpanıyla kısaltır. Sağda: $U$ elipsi $-45$ derece döndürür ve sonuç, çemberin $T$ altındaki görüntüsüdür.
 :::
 
 ## Tekil değer ayrışımı
@@ -63,7 +63,7 @@ Matrislerle: $V$'nin sütunları $e_k$, $W$'nin sütunları $f_k$ olsun ve $\Sig
 
 Higham, $T$ tersinir olduğunda $U$ için hızlı bir yöntem buldu [@higham1986]. $X_0 = T$ ile başlayın ve
 $$ X_{k+1} = \tfrac12\left(X_k + X_k^{-*}\right) , $$ {#eq:spec-newton}
-adımını tekrarlayın. Burada $X^{-*}$, $X^*$'nin tersidir. Yöntemin neden işe yaradığını görmek için $T = W\Sigma V^*$ yazın. $\Sigma_k$ köşegen ve pozitif olmak üzere $X_k = W\Sigma_kV^*$ ise $X_k^{-*} = W\Sigma_k^{-1}V^*$ olur, bu yüzden $X_{k+1} = W\Sigma_{k+1}V^*$ yine aynı biçimdedir. Her tekil değer $s \mapsto \frac12(s + 1/s)$ kuralını izler. Bu, $s^2 = 1$ denklemi için Newton yöntemidir ve her $s > 0$ için 1'e yakınsar. Böylece $X_k$, $WV^* = U$'ya yakınsar. Limitin yakınında doğru basamak sayısı her adımda yaklaşık iki katına çıkar.
+adımını tekrarlayın. Burada $X^{-*}$, $X^*$'ın tersidir. Yöntemin neden işe yaradığını görmek için $T = W\Sigma V^*$ yazın. $\Sigma_k$ köşegen ve pozitif olmak üzere $X_k = W\Sigma_kV^*$ ise $X_k^{-*} = W\Sigma_k^{-1}V^*$ olur, bu yüzden $X_{k+1} = W\Sigma_{k+1}V^*$ yine aynı biçimdedir. Her tekil değer $s \mapsto \frac12(s + 1/s)$ kuralını izler. Bu, $s^2 = 1$ denklemi için Newton yöntemidir ve her $s > 0$ için 1'e yakınsar. Böylece $X_k$, $WV^* = U$'ya yakınsar. Limitin yakınında doğru basamak sayısı her adımda yaklaşık iki katına çıkar.
 
 ::: algorithm alg:spec-polar-newton (Kutupsal ayrışım için Newton yinelemesi)
 1. girdi: tersinir bir $n \times n$ $T$ matrisi ve bir $\varepsilon$ toleransı

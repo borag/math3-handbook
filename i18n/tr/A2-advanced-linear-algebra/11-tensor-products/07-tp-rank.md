@@ -45,7 +45,7 @@ Strassen'in yedi çarpımı. $k$ satırı, $A$'nın, $B$'nin ve $C$'nin bloklar�
 ::: algorithm alg:tp-strassen (Strassen çarpımı)
 1. $A$ ve $B$, $n \times n$ boyutlu olsun ve $c$ bir kesme boyutu olsun
 2. $n \le c$ ise okul yöntemiyle $AB$'yi döndürün
-3. $n$ tek ise $A$'ya ve $B$'ye bir sıfır satırı ve bir sıfır sütunu ekleyin, bu algoritmayı uygulayın ve sonucun son satırını ve sütununu silin
+3. $n$ tek sayı ise $A$'ya ve $B$'ye bir sıfır satırı ve bir sıfır sütunu ekleyin, bu algoritmayı uygulayın ve sonucun son satırını ve sütununu silin
 4. $A$ ve $B$'yi $n/2$ boyutunda dört bloğa bölün
 5. @eq:tp-strassen-products eşitliklerindeki $M_1, \dots, M_7$ çarpımlarını, her birini bu algoritmayla hesaplayın
 6. $C$'nin dört bloğunu @eq:tp-strassen-sums ile oluşturun ve $C$'yi döndürün

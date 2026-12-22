@@ -53,7 +53,7 @@ $T \colon V \to V$ doğrusal olsun ve $W$, $T(W) \subseteq W$ koşulunu sağlaya
 $H$, $\mathbb{F}_2$ üzerinde $3 \times 7$ bir matris olsun; $j$. sütunu $j$ sayısının ikilik basamaklarından oluşsun. $C = \ker H$ Hamming kodu olsun.
 
 1. $H$'nin rankının 3 olduğunu gösterin ve $\dim C$ değerini ve kod kelimelerinin sayısını bulun.
-2. @thm:quo-first-isomorphism ile, iki vektörün ancak ve ancak $H$ onlara aynı değeri, yani sendromu, verdiğinde $C$'nin aynı yan kümesinde olduğunu açıklayın.
+2. @thm:quo-first-isomorphism ile, iki vektörün neden ancak ve ancak $H$ onlara aynı değeri, yani sendromu, verdiğinde $C$'nin aynı yan kümesinde olduğunu açıklayın.
 3. $C$'nin 8 yan kümesinin her birinin, en çok bir elemanı 1 olan tek bir vektör içerdiğini gösterin.
 4. Bir kod kelimesi gönderiliyor ve bir biti değişiyor. Sendromun değişen biti nasıl bulduğunu açıklayın.
 :::
@@ -101,13 +101,13 @@ Değişmeli bir $R$ halkası üzerindeki bir modül, skalerleri $R$'den olmak ü
 :::
 
 ::: exercise exr:quo-normal-form-compute {level=2 compute=true}
-$\mathbb{F}_5^4$ içinde $W$, $(1, 2, 3, 4)$ ve $(0, 1, 1, 1)$ vektörlerinin gerdiği alt uzay olsun. `examples/A2/quotient` programını ya da kendi programınızı kullanarak $\mathbb{F}_5^4$ içindeki 625 vektörü normal biçimlerine göre sıralayın. Yan kümeleri ve büyüklüklerini sayın ve sayımın @thm:quo-dimension ile uyuştuğunu kontrol edin.
+$\mathbb{F}_5^4$ içinde $W$, $(1, 2, 3, 4)$ ve $(0, 1, 1, 1)$ vektörlerinin gerdiği alt uzay olsun. `examples/A2/quotient` programını ya da kendi programınızı kullanarak $\mathbb{F}_5^4$ içindeki 625 vektörü normal biçimlerine göre sınıflandırın. Yan kümeleri ve büyüklüklerini sayın ve sayımın @thm:quo-dimension ile uyuştuğunu kontrol edin.
 :::
 
 ::: exercise exr:quo-lean-first-iso {level=2 lean=true}
 Mathlib ile Lean içinde `f.quotKerEquivRange`, bir `f` doğrusal dönüşümü için @thm:quo-first-isomorphism izomorfizmasıdır ve `Submodule.finrank_quotient_add_finrank`, @eq:quo-dimension formülüdür. Bir `K` cismi ve üzerinde `V`, `W` uzayları için bunları kullanarak aşağıdakileri ifade edin ve ispatlayın.
 
 1. `V ⧸ LinearMap.ker f`, `LinearMap.range f` ile izomorftur.
-2. İzomorfizma, `v` sınıfını `f v` elemanına gönderir.
+2. İzomorfizma, `v` elemanının sınıfını `f v` elemanına gönderir.
 3. `V` sonlu boyutluysa ve `U` bir alt uzaysa `finrank K (V ⧸ U) + finrank K U = finrank K V` olur.
 :::

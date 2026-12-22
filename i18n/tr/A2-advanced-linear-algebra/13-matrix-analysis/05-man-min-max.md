@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hermitsel bir matris için son kısmın cevapları keskinleşir. Özdeğerler @thm:cip-self-adjoint-real gereğince gerçek sayılardır, bu yüzden onları sıralayabiliriz ve $\lambda_1(A) \ge \lambda_2(A) \ge \dots \ge \lambda_n(A)$ yazarız. Araç, A1'deki Rayleigh bölümüdür ve bu kez karmaşık iç çarpımla yazılır:
+Hermitsel bir matris için bir önceki kısmın cevapları keskinleşir. Özdeğerler @thm:cip-self-adjoint-real gereğince gerçek sayılardır, bu yüzden onları sıralayabiliriz ve $\lambda_1(A) \ge \lambda_2(A) \ge \dots \ge \lambda_n(A)$ yazarız. Araç, A1'deki Rayleigh bölümüdür ve bu kez karmaşık iç çarpımla yazılır:
 $$ R_A(x) = \frac{\langle x, Ax \rangle}{\langle x, x \rangle}, \qquad x \ne 0 . $$
 @thm:spec-complex gereğince $A$ matrisinin, $A u_i = \lambda_i u_i$ olacak şekilde özvektörlerden oluşan bir ortonormal tabanı $u_1, \dots, u_n$ vardır. $x = \sum_i c_i u_i$ yazın. O zaman
 $$ R_A(x) = \frac{\sum_i \lambda_i |c_i|^2}{\sum_i |c_i|^2} , $$ {#eq:man-rayleigh-average}
@@ -47,7 +47,7 @@ $$ \lambda_1(A) \ge \lambda_1(B) \ge \lambda_2(A) \ge \lambda_2(B) \ge \dots \ge
 $W$, $x_i = 0$ olan $x \in \mathbb{C}^n$ vektörlerinin alt uzayı olsun. Böyle bir $x$ vektöründen $i$. elemanı silerek $y \in \mathbb{C}^{n - 1}$ elde edin. O zaman $R_B(y) = R_A(x)$ olur. Yani $\lambda_k(B)$, @eq:man-courant-fischer içindeki maksimin değeridir ve $W$ içindeki $k$ boyutlu alt uzaylar üzerinden alınır. Boyutu $k$ olan bütün alt uzaylar üzerindeki maksimum daha büyük ya da eşittir, bu yüzden $\lambda_k(B) \le \lambda_k(A)$ olur. $\lambda_k(B)$ için minimaks biçimi, $W$ içindeki $(n - 1) - k + 1 = n - k$ boyutlu alt uzayları alır. $\mathbb{C}^n$ içindeki boyutu $n - k$ olan bütün alt uzaylar üzerinde minimaks $\lambda_{k + 1}(A)$ değeridir, bu yüzden $\lambda_k(B) \ge \lambda_{k + 1}(A)$ olur.
 :::
 
-Sonucu tekrar tekrar uygulayın. baştaki $A_1, A_2, \dots, A_n = A$ alt matrislerinin özdeğerleri o zaman @fig:man-interlacing içindeki örüntüyü oluşturur. Burada her satır, üstündeki satırın boşluklarını doldurur. Bölüm 14'teki Lanczos yöntemi çalışırken bu örüntüyü görür.
+Sonucu tekrar tekrar uygulayın. Baştaki $A_1, A_2, \dots, A_n = A$ alt matrislerinin özdeğerleri o zaman @fig:man-interlacing içindeki örüntüyü oluşturur. Burada her satır, üstündeki satırın boşluklarını doldurur. Bölüm 14'teki Lanczos yöntemi çalışırken bu örüntüyü görür.
 
 ::: figure fig:man-interlacing {fig=a2-man-interlacing width=0.95}
 Simetrik bir $5 \times 5$ $A$ matrisinin baştaki $k \times k$ alt matrisleri olan $A_k$ matrislerinin özdeğerleri, her $k$ için bir satır. $A_{k-1}$ matrisinin her özdeğeri, $A_k$ matrisinin birbirine komşu iki özdeğeri arasında yer alır (noktalı çizgiler). En büyük özdeğer $a_{11} = 2$ değerinden $5.79$ değerine çıkar, en küçük özdeğer ise $2$ değerinden $-0.69$ değerine düşer.

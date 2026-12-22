@@ -81,7 +81,7 @@ $c = m_T(0)$ olmak üzere $m_T = x g(x) + c$ yazın. $c \neq 0$ ise $T g(T) = -c
 ::: solution exr:minp-same-factors
 1. $p(S^{-1} A S) = S^{-1} p(A) S$ ifadesi ancak ve ancak $p(A) = 0$ ise $0$'dır.
 2. $N_1$'in sıfırdan farklı elemanları yalnızca $(N_1)_{12} = (N_1)_{34} = 1$ olsun, $N_2$'nin sıfırdan farklı tek elemanı da $(N_2)_{12} = 1$ olsun. İkisinin de karesi $0$'dır ve ikisi de $0$ değildir, bu yüzden ikisi için de $m = x^2$ ve $\chi = x^4$ olur. Rankları $2$ ve $1$'dir, bu yüzden benzer değillerdir.
-3. $W$, bir $v \neq 0$ için Krylov dizisinin gerdiği alt uzay olsun. @exr:minp-special alıştırmasındaki 3. madde gereğince $v, Tv, \dots$ tabanında $T|_W$ kısıtlamasının bir eşlik matrisi vardır, bu yüzden $\chi_{T|_W} = m_{T, v}$. Bölüm 4'e göre $\chi_T = \chi_{T|_W} \chi_{T/W}$. $\chi_T$'nin indirgenemez bir $p$ çarpanı ya $m_T$'yi bölen $m_{T,v}$'yi böler ya da $\chi_{T/W}$'yi böler. O zaman boyut üzerinden tümevarımla $p$, $m_{T/W}$'yi böler; $m_T$ de $T/W$'yi sıfırladığından $m_{T/W}$, $m_T$'yi böler.
+3. $W$, bir $v \neq 0$ için Krylov dizisinin gerdiği alt uzay olsun. @exr:minp-special alıştırmasındaki 3. madde gereğince $v, Tv, \dots$ tabanında $T|_W$ kısıtlamasının matrisi bir eşlik matrisidir, bu yüzden $\chi_{T|_W} = m_{T, v}$. Bölüm 4'e göre $\chi_T = \chi_{T|_W} \chi_{T/W}$. $\chi_T$'nin indirgenemez bir $p$ çarpanı ya $m_T$'yi bölen $m_{T,v}$'yi böler ya da $\chi_{T/W}$'yi böler. O zaman boyut üzerinden tümevarımla $p$, $m_{T/W}$'yi böler; $m_T$ de $T/W$'yi sıfırladığından $m_{T/W}$, $m_T$'yi böler.
 :::
 
 ::: solution exr:minp-krylov-compute

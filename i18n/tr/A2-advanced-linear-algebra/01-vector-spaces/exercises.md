@@ -49,7 +49,7 @@ $A = \begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{bmatrix}$ olsun.
 
 1. $\det A$ değerini ve $A$ matrisinin $\mathbb{Q}$ üzerindeki rankını bulun.
 2. Hangi $p$ asal sayıları için $A$ matrisinin $\mathbb{F}_p$ üzerindeki rankı daha küçüktür? Bu rankı bulun.
-3. Bir tam sayı matrisinin $\mathbb{F}_p$ üzerindeki rankının, $\mathbb{Q}$ üzerindeki rankından hiçbir zaman büyük olmadığını açıklayın.
+3. Bir tam sayı matrisinin $\mathbb{F}_p$ üzerindeki rankının, $\mathbb{Q}$ üzerindeki rankından neden hiçbir zaman büyük olmadığını açıklayın.
 :::
 
 ::: exercise exr:fld-gaussian-binomial {level=3}

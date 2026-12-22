@@ -49,7 +49,7 @@ Yani $A^{-1}$, $A$'nın bir polinomudur. Aynı yol $\chi_A$ yerine $m_A$ ile de 
 Yüksek kuvvetler de aynı yolla indirgenir. $A^N$'yi bulmak için $x^N$'yi $m_A$'ya (ya da $\chi_A$'ya) bölün: $\deg r < \deg m_A$ olmak üzere $x^N = q(x) m_A(x) + r(x)$. O zaman $A^N = q(A) m_A(A) + r(A) = r(A)$ olur.
 
 ::: example ex:minp-power (Bir kaymanın yüzüncü kuvveti)
-$A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ olsun ve $m_A = (x - 1)^2$ olsun. $x^{100}$'ü $(x - 1)^2$'ye bölün. $r(x) = \alpha + \beta x$ kalanı, $x^{100}$'ün $1$'deki değeri olan $r(1) = 1$ eşitliğini sağlar. $x^{100} = q(x)(x - 1)^2 + r(x)$ eşitliğinin türevini alın ve $x = 1$ koyun: $\beta = r'(1) = 100$. Böylece $r(x) = 100x - 99$ olur ve
+$A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ olsun; bu matris için $m_A = (x - 1)^2$'dir. $x^{100}$'ü $(x - 1)^2$'ye bölün. $r(x) = \alpha + \beta x$ kalanı, $x^{100}$'ün $1$'deki değeri olan $r(1) = 1$ eşitliğini sağlar. $x^{100} = q(x)(x - 1)^2 + r(x)$ eşitliğinin türevini alın ve $x = 1$ koyun: $\beta = r'(1) = 100$. Böylece $r(x) = 100x - 99$ olur ve
 $$ A^{100} = 100A - 99I = \begin{bmatrix} 1 & 100 \\ 0 & 1 \end{bmatrix}. $$
 :::
 

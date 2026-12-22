@@ -12,7 +12,7 @@ reviewed_by: ""
 Üç kuadratik formun $Q = 1$ (renkli) ve $Q = -1$ (siyah, kesikli) seviye eğrileri. Solda: $x^2 + y^2$, $Q = -1$ eğrisi yok. Ortada: $x^2 - y^2$. Sağda: $2xy$, yani ortadaki formun 45 derece döndürülmüş hâli. Gri doğrular: $Q = 0$ olan vektörler.
 :::
 
-A1'de kuadratik form, gerçek simetrik bir $A$ matrisi için $x^{\mathsf T}Ax$ idi ve spektral teorem esas eksenleri verdi. Burada bu varsayımlardan ikisini bırakıyoruz. Cisim herhangi bir cisim olabilir ve taban değişimlerinin ortogonal olması gerekmez. $P$ matrisiyle yapılan bir taban değişimi $A$'yı $P^{-1}AP$ ile değil, $P^{\mathsf T}AP$ ile değiştirir. Dolayısıyla soru, hangi matrislerin kongrüent olduğu ve kongrüentlik altında nelerin değişmediğidir. $\mathbb{R}$ üzerinde cevap Sylvester'ın eylemsizlik yasasıdır: pozitif, negatif ve sıfır karelerin sayıları. Bölüm $u_1v_2 - u_2v_1$ işaretli alan gibi alterne formları ve karmaşık uzayların Hermitsel formlarını da ele alır.
+A1'de kuadratik form, gerçek simetrik bir $A$ matrisi için $x^{\mathsf T}Ax$ idi ve spektral teorem esas eksenleri verdi. Burada bu varsayımlardan ikisini bırakıyoruz. Cisim herhangi bir cisim olabilir ve taban değişimlerinin ortogonal olması gerekmez. $P$ matrisiyle yapılan bir taban değişimi $A$'yı $P^{-1}AP$ ile değil, $P^{\mathsf T}AP$ ile değiştirir. Dolayısıyla soru, hangi matrislerin kongrüent olduğu ve kongrüentlik altında nelerin değişmediğidir. $\mathbb{R}$ üzerinde cevap Sylvester'ın eylemsizlik yasasıdır: pozitif, negatif ve sıfır karelerin sayıları. Bölüm, $u_1v_2 - u_2v_1$ işaretli alanı gibi alterne formları ve karmaşık uzayların Hermitsel formlarını da ele alır.
 
 ## Hedefler
 

@@ -18,7 +18,7 @@ $$ \operatorname{im} T' = (\ker T)^0 \qquad \text{ve} \qquad \operatorname{rank}
 ::: proof
 @prop:dual-map-kernel gereğince $\ker T' = (\operatorname{im} T)^0$. $T'$ için rank-sıfırlık teoremini ve $W$ içindeki $\operatorname{im} T$ için @thm:dual-annihilator-dimension teoremini uygularsak
 $$ \operatorname{rank} T' = \dim W^{*} - \dim (\operatorname{im} T)^0 = \dim W - (\dim W - \operatorname{rank} T) = \operatorname{rank} T . $$
-Görüntü için: $\psi$, $W^{*}$ içinde ve $v$, $\ker T$ içinde ise $T'(\psi)(v) = \psi(Tv) = 0$ olur. Yani $\operatorname{im} T' \subseteq (\ker T)^0$. $T$ için rank-sıfırlık teoremine ve @eq:dual-annihilator-dimension eşitliği gereğince $\dim (\ker T)^0 = \dim V - \dim \ker T = \operatorname{rank} T$. Bu, $\operatorname{rank} T'$ ile eşittir, dolayısıyla iki alt uzay eşittir.
+Görüntü için: $\psi$, $W^{*}$ içinde ve $v$, $\ker T$ içinde ise $T'(\psi)(v) = \psi(Tv) = 0$ olur. Yani $\operatorname{im} T' \subseteq (\ker T)^0$. $T$ için rank-sıfırlık teoremi ve @eq:dual-annihilator-dimension eşitliği gereğince $\dim (\ker T)^0 = \dim V - \dim \ker T = \operatorname{rank} T$. Bu, $\operatorname{rank} T'$ ile eşittir, dolayısıyla iki alt uzay eşittir.
 :::
 
 ::: lean thm:dual-map-rank

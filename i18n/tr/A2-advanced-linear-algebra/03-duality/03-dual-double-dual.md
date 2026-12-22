@@ -10,7 +10,7 @@ $V^{*}$ dual uzayı bir vektör uzayıdır, bu yüzden onun da kendi dual uzayı
 
 ## Bir vektörde değerlendirme
 
-Bir $v$ vektörü her fonksiyonele verilebilir. “$v$'yi $\varphi$'ye ver” kuralı $\varphi$'nin bir fonksiyonudur.
+Bir $v$ vektörü her fonksiyonele verilebilir. “$v$'yi $\varphi$'ye verin” kuralı $\varphi$'nin bir fonksiyonudur.
 
 ::: definition def:dual-evaluation-map (Değerlendirme dönüşümü)
 $V$ içindeki bir $v$ için $\operatorname{ev}_v \colon V^{*} \to F$ dönüşümü $\operatorname{ev}_v(\varphi) = \varphi(v)$ olsun. Aşağıdaki
@@ -43,7 +43,7 @@ $V$ sonlu boyutluysa $E \colon V \to V^{**}$ değerlendirme dönüşümü bir iz
 
 ## Taban gerekmez
 
-Teorem $V \cong V^{**}$ demekten fazlasını söyler. Aynı sonlu boyutlu iki uzay zaten izomorftur ve $b_i \mapsto \varphi_i$ ile $V \cong V^{*}$ de geçerlidir. Asıl nokta, $E$'nin taban kullanılmadan tanımlanmasıdır, oysa $V \to V^{*}$ dönüşümü böyle değildir. @fig:dual-double-dual içindeki resim üç uzayı ve üç dönüşümü gösteriyor.
+Teorem $V \cong V^{**}$ demekten fazlasını söyler. Boyutları sonlu ve eşit olan herhangi iki uzay zaten izomorftur ve $b_i \mapsto \varphi_i$ ile $V \cong V^{*}$ de geçerlidir. Asıl nokta, $E$'nin taban kullanılmadan tanımlanmasıdır, oysa $V \to V^{*}$ dönüşümü böyle değildir. @fig:dual-double-dual içindeki resim üç uzayı ve üç dönüşümü gösteriyor.
 
 ::: figure fig:dual-double-dual {fig=a2-dual-double-dual width=0.8}
 $V$ uzayı, dual uzayı $V^{*}$ ve ikinci dual uzayı $V^{**}$. Altta yer alan $v \mapsto \operatorname{ev}_v$ dönüşümü hiçbir seçim gerektirmez. Bir tabanı dual tabanına gönderen kesikli $V \to V^{*}$ ve $V^{*} \to V^{**}$ dönüşümleri ise bir taban gerektirir ve taban değişince değişirler.

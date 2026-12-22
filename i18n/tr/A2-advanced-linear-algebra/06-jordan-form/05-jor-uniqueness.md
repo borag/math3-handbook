@@ -37,7 +37,7 @@ $A$ ve $B$, karakteristik polinomları $F$ üzerinde parçalanan $n \times n$ ma
 :::
 
 ::: proof
-$B = P^{-1} A P$ ise $(B - \lambda I)^k = P^{-1} (A - \lambda I)^k P$ olur, dolayısıyla ranklar ve karakteristik polinomlar aynıdır. Bu, 1 ⇒ 3'ü verir. 3 verildiğinde @thm:jor-uniqueness aynı ranklardan aynı blokları okur ve $\chi_A$'nın kökleri tek özdeğerlerdir. Bu, 3 ⇒ 2'yi verir. 2 verildiğinde $A$ ve $B$ aynı bir $J$ Jordan matrisine benzerdir, dolayısıyla birbirlerine benzerdir. Bu, 2 ⇒ 1'i verir.
+$B = P^{-1} A P$ ise $(B - \lambda I)^k = P^{-1} (A - \lambda I)^k P$ olur, dolayısıyla ranklar ve karakteristik polinomlar aynıdır. Bu, 1 ⇒ 3'ü verir. 3 verildiğinde @thm:jor-uniqueness aynı ranklardan aynı blokları okur ve $\chi_A$'nın köklerinden başka özdeğer yoktur. Bu, 3 ⇒ 2'yi verir. 2 verildiğinde $A$ ve $B$ aynı bir $J$ Jordan matrisine benzerdir, dolayısıyla birbirlerine benzerdir. Bu, 2 ⇒ 1'i verir.
 :::
 
 Test hiçbir taban gerektirmez. Özdeğerlere ve bazı ranklara ihtiyaç duyar ve $\mathbb{Q}$ üzerinde ikisi de kesin olarak hesaplanabilir. $k > a_\lambda$ için ranklar bir şey katmaz, çünkü dizi o noktada durmuştur.
@@ -75,7 +75,7 @@ $$ A \sim J_3(1) \oplus J_1(1) \oplus J_1(1) \oplus J_2(-3), \qquad m_A = (x - 1
 Nilpotent matrisler için teorem benzerlik sınıflarını sayar. Nilpotent bir $n \times n$ matrisin tek özdeğeri $0$'dır ve blok boyutları $k_1 \geq k_2 \geq \dots$ toplamı $n$ olan sayılardır: $n$'nin bir [bölüntü]{.idx}sü. Her bölüntü, bir Jordan matrisinin boyutları olarak ortaya çıkar ve farklı bölüntüler benzer olmayan matrisler verir.
 
 ::: corollary cor:jor-nilpotent-classes (Nilpotent sınıflar ve bölüntüler)
-Bir $F$ cismi üzerindeki nilpotent $n \times n$ matrislerin benzerlik sınıfları, $n$'nin bölüntüleriyle birebir karşılık gelir. Sınıfların sayısı $n$'nin bölüntü sayısı $p(n)$'dir ve $F$'ye bağlı değildir.
+Bir $F$ cismi üzerindeki nilpotent $n \times n$ matrislerin benzerlik sınıfları, $n$'nin bölüntülerine birebir karşılık gelir. Sınıfların sayısı $n$'nin bölüntü sayısı $p(n)$'dir ve $F$'ye bağlı değildir.
 :::
 
 $n = 4$ için $p(4) = 5$ sınıf vardır, bunlar @fig:jor-opening içindeki beş matristir. $n = 1, \dots, 7$ için sayılar $1, 2, 3, 5, 7, 11, 15$'tir. Nokta diyagramı ikinci bir karşılığı görünür kılar: sütunlar blok boyutlarını, satırlar $r_{k-1} - r_k$ sayılarını verir. $n$'nin her bölüntüsü, tek bir diyagramın satır uzunluklarının listesidir. Dolayısıyla nilpotent bir matrisin rank verileri, sınıfını adlandırmanın başka bir yoludur.

@@ -64,7 +64,7 @@ Simetrik ya da çarpık simetrik bir $B$ formunun **radikal**i (radical), $V$'de
 
 Radikal, $\beta$'nın çekirdeğidir ve koordinatlarda aynı zamanda $A$'nın sıfır uzayıdır. Bu yüzden sonlu boyutlu $V$ için şunlar denktir: $B$ dejenere olmayan bir formdur, $\beta : V \to V^*$ bir izomorfizmadır ve $\det A \neq 0$ olur. Standart iç çarpım dejenere olmayan bir formdur. $F^2$ üzerindeki $x_1y_1$ formu dejeneredir ve radikali $(0, 1)$ tarafından gerilir. Formun rankı $A$'nın rankıdır, yani $n - \dim \operatorname{rad} B$'dir.
 
-Dejenere olmayan bir form, her $W$ alt uzayına $W^\perp = \{ v : B(w, v) = 0 \text{ her } w \text{ için, } W \text{ içinde} \}$ ortogonal uzayını verir ve $\dim W + \dim W^\perp = \dim V$ olur (@exr:form-perp-dim). Ama $W \cap W^\perp$ sıfırdan farklı olabilir. $x^2 - y^2$ için $(1, 1)$'den geçen doğru kendisine ortogonaldir. $B(v, v) = 0$ olan bir $v \neq 0$ vektörüne [izotrop vektör]{.idx} denir. @fig:form-opening içindeki gri doğrular izotrop vektörlerden oluşur.
+Dejenere olmayan bir form, her $W$ alt uzayına $W^\perp = \{ v : B(w, v) = 0 \text{ her } w \text{ için (} W \text{ uzayından alınan)} \}$ ortogonal uzayını verir ve $\dim W + \dim W^\perp = \dim V$ olur (@exr:form-perp-dim). Ama $W \cap W^\perp$ sıfırdan farklı olabilir. $x^2 - y^2$ için $(1, 1)$'den geçen doğru kendisine ortogonaldir. $B(v, v) = 0$ olan bir $v \neq 0$ vektörüne [izotrop vektör]{.idx} denir. @fig:form-opening içindeki gri doğrular izotrop vektörlerden oluşur.
 
 ::: check chk:form-bilinear
 $\mathbb{R}^2$ üzerinde $B(x, y) = x_1y_2 + x_2y_1 + 3x_2y_2$ formunun matrisini bulun. $B$ simetrik midir? Dejenere olmayan bir form mudur? Formun $(1, 0)$, $(1, 1)$ tabanındaki matrisini bulun.

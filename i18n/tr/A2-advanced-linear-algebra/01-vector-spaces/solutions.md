@@ -103,7 +103,7 @@ bu ifade $k$ ile $n - k$ yer değiştirdiğinde değişmez.
 :::
 
 ::: solution exr:fld-r-over-q
-1. @ex:fld-tower-sqrt2-sqrt3 gereğince $1$, $\sqrt{2}$, $\sqrt{3}$, $\sqrt{6}$, $\mathbb{Q}$ üzerinde bir cismin tabanıdır. Bağımsız bir ailenin bir parçası bağımsızdır.
+1. @ex:fld-tower-sqrt2-sqrt3 gereğince $1$, $\sqrt{2}$, $\sqrt{3}$, $\sqrt{6}$, bir cismin $\mathbb{Q}$ üzerindeki tabanıdır. Bağımsız bir ailenin bir parçası bağımsızdır.
 2. Rasyonel $a$, $b$ için $a\ln 2 + b\ln 3 = 0$ olsun. $a$, $b$ tam sayı olsun diye ortak bir paydayla çarpın. O zaman $2^a3^b = 1$ olur ve tek türlü çarpanlara ayırma $a = b = 0$ verir.
 3. $c_p$ katsayıları tam sayı olmak üzere $\sum c_p \ln p = 0$ sonlu bileşimi $\prod p^{c_p} = 1$ verir, dolayısıyla tek türlü çarpanlara ayırmayla bütün $c_p = 0$ olur. Sonsuz sayıda asal vardır, yani $\mathbb{R}$'nin $\mathbb{Q}$ üzerinde sonsuz bir bağımsız ailesi vardır. Değişim lemması gereğince hiçbir sonlu liste onu germez.
 :::

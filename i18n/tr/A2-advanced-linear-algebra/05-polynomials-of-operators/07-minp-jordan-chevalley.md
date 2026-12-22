@@ -18,7 +18,7 @@ $F$ üzerindeki sonlu boyutlu bir uzayda bir $S$ operatörünün minimal polinom
 $\mathbb{C}$ üzerinde indirgenemez polinomların derecesi $1$'dir. Bu yüzden @thm:minp-diagonalizable gereğince karmaşık bir uzaydaki bir operatör ancak ve ancak köşegenleştirilebilir ise yarı basittir. $\mathbb{R}$ üzerinde dik açı kadar dönme, $m = x^2 + 1$ ile yarı basittir ama köşegenleştirilebilir değildir. Bir gerçek matris ancak ve ancak $\mathbb{C}$ üzerinde köşegenleştirilebilir ise yarı basittir (@exr:minp-semisimple-real). Ad, Bölüm 7'deki modüller teorisinden gelir: bir operatör ancak ve ancak her değişmez alt uzayının değişmez bir tümleyeni varsa yarı basittir.
 
 ::: theorem thm:minp-jordan-chevalley (Jordan-Chevalley ayrışımı)
-$V$, $F$ üzerinde sonlu boyutlu bir uzay ve $T$, karakteristik polinomu $F$ üzerinde parçalanan bir operatör olsun. Şu koşulları sağlayan tek $S$ ve $N$ operatörleri vardır:
+$V$, $F$ üzerinde sonlu boyutlu bir uzay ve $T$, karakteristik polinomu $F$ üzerinde parçalanan bir operatör olsun. Şu koşulları sağlayan $S$ ve $N$ operatörleri vardır ve bunlar tektir:
 
 1. $T = S + N$;
 2. $S$ köşegenleştirilebilir ve $N$ nilpotent;
@@ -35,14 +35,14 @@ $E_i$ operatörleri $T$'nin polinomu olduğu için ikisi de $T$'nin polinomudur,
 Teklik. $T = S' + N'$ böyle ikinci bir çift olsun. O zaman $S'$, $T = S' + N'$ ile değişmelidir, dolayısıyla $T$'nin her polinomuyla, özellikle $S$ ve $N$ ile de değişmelidir. Aynı biçimde $N'$ de $S$ ve $N$ ile değişmelidir. Şimdi $S - S' = N' - N$ olur. Sol taraf köşegenleştirilebilirdir, çünkü $S$ ve $S'$ köşegenleştirilebilir ve değişmelidir, yani ortak bir özvektör tabanları vardır (Bölüm 4, @thm:inv-simultaneous-diagonal). Sağ taraf nilpotenttir: $N^a = 0$ ve $N'^b = 0$ ise, değişmeli $N'$ ve $-N$ için binom formülü $(N' - N)^{a + b} = 0$ olduğunu gösterir. Tek özdeğeri $0$ olan köşegenleştirilebilir bir operatör $0$'dır. Demek ki $S = S'$ ve $N = N'$.
 :::
 
-$(S, N)$ çiftine $T$'nin **Jordan-Chevalley ayrışımı** (Jordan-Chevalley decomposition) denir. $S$ ve $N$ onun yarı basit parçası ve nilpotent parçasıdır. Her $V_i$ birincil bileşeni üzerinde yarı basit parça $\lambda_i$ oranında uzatma, nilpotent parça ise kayma uygular (@fig:minp-stretch-shear).
+$(S, N)$ çiftine $T$'nin **Jordan-Chevalley ayrışımı** (Jordan-Chevalley decomposition) denir. $S$ ve $N$ onun yarı basit parçası ve nilpotent parçasıdır. Her $V_i$ birincil bileşeni üzerinde yarı basit parça $\lambda_i$ çarpanıyla uzatma, nilpotent parça ise kayma uygular (@fig:minp-stretch-shear).
 
 ::: figure fig:minp-stretch-shear {fig=a2-minp-stretch-shear width=0.95}
-$m_A = (x - 2)^2$ olan $A = \begin{bmatrix} 3 & 1 \\ -1 & 1 \end{bmatrix}$ matrisi, $S = 2I$ ve $N = A - 2I$ ile $S + N$ biçimindedir ve $N^2 = 0$'dır. Bir birim kare ve görüntüleri: $S$ altında ($2$ kat uzatma), $N$ altında ($(1, -1)$ vektörünün doğrusu üzerine bir dönüşüm, $N^2 = 0$) ve $A = S + N$ altında.
+$m_A = (x - 2)^2$ olan $A = \begin{bmatrix} 3 & 1 \\ -1 & 1 \end{bmatrix}$ matrisi, $S = 2I$ ve $N = A - 2I$ ile $S + N$ biçimindedir ve $N^2 = 0$'dır. Bir birim kare ve görüntüleri: $S$ altında ($2$ katına uzatma), $N$ altında ($(1, -1)$ vektörünün doğrusu üzerine bir dönüşüm, $N^2 = 0$) ve $A = S + N$ altında.
 :::
 
 ::: example ex:minp-jordan-chevalley (3'e 3'lük bir ayrışım)
-$A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$ olsun ve $m_A = (x - 2)^2 (x - 3)$ olsun. $(x - 2)^2$ ve $x - 3$ için Bézout özdeşliği $(x - 2)^2 - (x - 1)(x - 3) = 1$'dir. Böylece $E_1 = -(A - I)(A - 3I) = \operatorname{diag}(1, 1, 0)$ ve $E_2 = (A - 2I)^2 = \operatorname{diag}(0, 0, 1)$ olur. Sonra $S = 2E_1 + 3E_2 = \operatorname{diag}(2, 2, 3)$ ve $N = A - S$ olur. $N$'nin sıfırdan farklı tek elemanı, $1$. satır ve $2$. sütundaki $1$'dir.
+$A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$ olsun; bu matris için $m_A = (x - 2)^2 (x - 3)$'tür. $(x - 2)^2$ ve $x - 3$ için Bézout özdeşliği $(x - 2)^2 - (x - 1)(x - 3) = 1$'dir. Böylece $E_1 = -(A - I)(A - 3I) = \operatorname{diag}(1, 1, 0)$ ve $E_2 = (A - 2I)^2 = \operatorname{diag}(0, 0, 1)$ olur. Sonra $S = 2E_1 + 3E_2 = \operatorname{diag}(2, 2, 3)$ ve $N = A - S$ olur. $N$'nin sıfırdan farklı tek elemanı, $1$. satır ve $2$. sütundaki $1$'dir.
 :::
 
 ::: pitfall pit:minp-diagonal-part (Köşegen, yarı basit parça değildir)

@@ -17,7 +17,7 @@ $$ \deg(pq) = \deg p + \deg q. $$
 ## Kalanlı bölme
 
 ::: proposition prop:minp-division (Kalanlı bölme)
-$a$ ve $b$, $F$ üzerinde polinomlar olsun ve $b \neq 0$ olsun. Şu koşulu sağlayan tek $q$ ve $r$ polinomları vardır:
+$a$ ve $b$, $F$ üzerinde polinomlar olsun ve $b \neq 0$ olsun. Şu koşulu sağlayan $q$ ve $r$ polinomları vardır ve bunlar tektir:
 $$ a = qb + r, \qquad \deg r < \deg b. $$
 :::
 
@@ -126,7 +126,7 @@ $\mathbb{Q}$ üzerinde $a = x^3 - 1$ ve $b = x^2 - 1$ olsun. İlk bölme $x^3 - 
 $F$ üzerinde derecesi en az $1$ olan bir $p$ polinomu, $F$ üzerinde daha küçük dereceli iki polinomun çarpımı değilse, $p$'ye $F$ üzerinde **indirgenemez polinom** (irreducible polynomial) denir.
 :::
 
-İndirgenemezlik cisme bağlıdır. $1$ dereceli her polinom indirgenemezdir. İndirgenemez olmayan $2$ ya da $3$ dereceli bir polinomun $1$ dereceli bir çarpanı vardır; bu yüzden böyle bir polinom ancak ve ancak $F$ içinde kökü yoksa $F$ üzerinde indirgenemezdir.
+İndirgenemezlik cisme bağlıdır. $1$ dereceli her polinom indirgenemezdir. İndirgenemez olmayan $2$ ya da $3$ dereceli bir polinomun $1$ dereceli bir çarpanı vardır; bu yüzden bu derecelerdeki bir polinom ancak ve ancak $F$ içinde kökü yoksa $F$ üzerinde indirgenemezdir.
 
 ::: example ex:minp-irreducible (Aynı polinom, dört cisim)
 1. $\mathbb{Q}$ üzerinde $x^2 - 2$ indirgenemezdir, çünkü $\sqrt{2}$ rasyonel değildir. $\mathbb{R}$ üzerinde $(x - \sqrt{2})(x + \sqrt{2})$ olur.

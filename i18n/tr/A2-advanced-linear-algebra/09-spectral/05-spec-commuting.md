@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bölüm 4, köşegenleştirilebilir iki operatörün ancak ve ancak değişmeli iseler ortak bir özvektör tabanı olduğunu gösterdi (@thm:inv-simultaneous-diagonal). Normal operatörler için bu ortak taban ortonormal olabilir. Bu da bir normal matrisi yalnızca Hermitsel matrisler için olan araçlarla köşegenleştirmenin bir yolunu verir.
 
-## Bir aile için tek bir ortonormal taban
+## Bir aile için ortak bir ortonormal taban
 
 ::: theorem thm:spec-commuting (Değişmeli normal operatörler)
 $\mathcal{F}$, sonlu boyutlu bir karmaşık iç çarpım uzayı $V$ üzerindeki normal operatörlerin bir kümesi olsun ve $\mathcal{F}$ içindeki her $S$ ve $T$ için $ST = TS$ olsun. O zaman $V$'nin, $\mathcal{F}$ içindeki her operatörün özvektörü olan vektörlerden oluşan bir ortonormal tabanı vardır. Tersine, özvektörlerden oluşan ortak bir ortonormal tabanı olan operatörler normaldir ve birbiriyle değişmelidir.
@@ -30,7 +30,7 @@ Değişmeli iki normal operatörün toplamı ve çarpımı normaldir: ortak taba
 
 ## Hermitsel kısımlar yoluyla köşegenleştirme
 
-$T = A + iB$, bir normal operatörün Kartezyen ayrışımı olsun. @sec:spec-normal kısmında gördüğümüz gibi $A$ ile $B$ değişmelidir. @thm:spec-commuting, $Au_k = a_ku_k$ ve $Bu_k = b_ku_k$ olan tek bir $u_1, \dots, u_n$ ortonormal tabanı verir ve o zaman $Tu_k = (a_k + ib_k)u_k$ olur. Bu yüzden $A$ ve $B$ Hermitsel matrislerini birlikte köşegenleştirmek yeterlidir.
+$T = A + iB$, bir normal operatörün Kartezyen ayrışımı olsun. @sec:spec-normal kısmında gördüğümüz gibi $A$ ile $B$ değişmelidir. @thm:spec-commuting, $Au_k = a_ku_k$ ve $Bu_k = b_ku_k$ olan ortak bir $u_1, \dots, u_n$ ortonormal tabanı verir ve o zaman $Tu_k = (a_k + ib_k)u_k$ olur. Bu yüzden $A$ ve $B$ Hermitsel matrislerini birlikte köşegenleştirmek yeterlidir.
 
 Bunun kısa bir yolu var. Bir $c$ gerçek sayısı sabitleyin ve Hermitsel bir matris olan $H = A + cB$ matrisini alın. Her $u_k$, $H$'nin $a_k + cb_k$ özdeğeri için bir özvektörüdür. $T$'nin $a_k + ib_k \neq a_l + ib_l$ olan iki farklı özdeğeri, $H$'nin aynı özdeğerini yalnızca $c = (a_k - a_l)/(b_l - b_k)$ olduğunda verir. $c$'yi bu değerlerden uzak seçin. O zaman $H$'nin her özuzayı $T$'nin bir özuzayıdır ve $H$'nin özvektörlerinden oluşan herhangi bir ortonormal taban $T$'yi köşegenleştirir.
 
@@ -81,7 +81,7 @@ Testler @ex:spec-complex-2 örneğindeki matrisi, özdeğerleri tekrarlanan rast
 
 Her satırı bir üstteki satırın bir yer sağa kaydırılmış hâli olan (sondaki eleman başa döner) matrise [dolaşımlı matris]{.idx} denir:
 $$ C = \begin{pmatrix} c_0 & c_1 & c_2 & c_3 \\ c_3 & c_0 & c_1 & c_2 \\ c_2 & c_3 & c_0 & c_1 \\ c_1 & c_2 & c_3 & c_0 \end{pmatrix} = c_0I + c_1S + c_2S^2 + c_3S^3 , $$
-burada $S$, $c_1 = 1$ ve diğer bütün $c_j = 0$ olan dolaşımlı matristir. $S$ kaydırması üniterdir, dolayısıyla normaldir ve her dolaşımlı matris $S$'nin bir polinomudur. Bu yüzden mertebesi $N$ olan bütün dolaşımlı matrisler normaldir ve birbiriyle değişmelidir. @thm:spec-commuting gereğince özvektörlerden oluşan tek bir ortonormal tabanı paylaşırlar. @exr:spec-circulant alıştırmasında gösterildiği gibi bu taban, @sec:cip-fourier kısmındaki Fourier tabanıdır. Ayrık Fourier dönüşümü her dolaşımlı matrisi aynı anda köşegenleştirir; hızlı Fourier dönüşümünün polinomları hızlı çarpmasının nedeni budur.
+burada $S$, $c_1 = 1$ ve diğer bütün $c_j = 0$ olan dolaşımlı matristir. $S$ kaydırması üniterdir, dolayısıyla normaldir ve her dolaşımlı matris $S$'nin bir polinomudur. Bu yüzden mertebesi $N$ olan bütün dolaşımlı matrisler normaldir ve birbiriyle değişmelidir. @thm:spec-commuting gereğince özvektörlerden oluşan ortak bir ortonormal tabanları vardır. @exr:spec-circulant alıştırmasında gösterildiği gibi bu taban, @sec:cip-fourier kısmındaki Fourier tabanıdır. Ayrık Fourier dönüşümü her dolaşımlı matrisi aynı anda köşegenleştirir; hızlı Fourier dönüşümünün polinomları hızlı çarpmasının nedeni budur.
 
 ::: check chk:spec-commuting
 $\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ ve $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ matrisleri değişmeli midir? Öyleyse, ortak özvektörlerden oluşan bir ortonormal taban bulun.

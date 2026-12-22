@@ -58,7 +58,7 @@ $P$'nin $(1, 1)$ üzerinde özdeğeri 16, $(1, -1)$ üzerinde özdeğeri 4'tür.
 :::
 
 ::: solution exr:spec-polar-2
-$T^{\mathsf T}T = \operatorname{diag}(1, 4)$, bu yüzden $P = \operatorname{diag}(1, 2)$ ve $U = TP^{-1} = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ olur. $P$ çarpanı ikinci ekseni 2 kat uzatır, $U$ ise düzlemi saat yönünün tersine 90 derece döndürür. Tekil değerler 2 ve 1'dir.
+$T^{\mathsf T}T = \operatorname{diag}(1, 4)$, bu yüzden $P = \operatorname{diag}(1, 2)$ ve $U = TP^{-1} = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ olur. $P$ çarpanı ikinci ekseni 2 katına uzatır, $U$ ise düzlemi saat yönünün tersine 90 derece döndürür. Tekil değerler 2 ve 1'dir.
 :::
 
 ::: solution exr:spec-normal-parts
@@ -76,19 +76,19 @@ $T^{\mathsf T}T = \operatorname{diag}(1, 4)$, bu yüzden $P = \operatorname{diag
 ::: solution exr:spec-positive-tests
 1. $P + Q$ öz-eşleniktir ve $\langle v, (P + Q)v \rangle = \langle v, Pv \rangle + \langle v, Qv \rangle \ge 0$.
 2. $\langle v, Pv \rangle = \langle \sqrt Pv, \sqrt Pv \rangle = \lVert \sqrt Pv \rVert^2$. Bu 0 ise $\sqrt Pv = 0$ olur, dolayısıyla $Pv = \sqrt P\sqrt Pv = 0$.
-3. @thm:spec-commuting gereğince $Pu_k = p_ku_k$ ve $Qu_k = q_ku_k$ olan tek bir $u_k$ ortonormal tabanı vardır; burada $p_k$ ve $q_k$ en az 0'dır. O zaman $PQ$ öz-eşleniktir ve özdeğerleri $p_kq_k \ge 0$'dır, bu yüzden @thm:spec-square-root gereğince pozitiftir.
+3. @thm:spec-commuting gereğince $Pu_k = p_ku_k$ ve $Qu_k = q_ku_k$ olan ortak bir $u_k$ ortonormal tabanı vardır; burada $p_k$ ve $q_k$ en az 0'dır. O zaman $PQ$ öz-eşleniktir ve özdeğerleri $p_kq_k \ge 0$'dır, bu yüzden @thm:spec-square-root gereğince pozitiftir.
 4. Çarpım $\begin{pmatrix} 1 & 0 \\ 1 & 0 \end{pmatrix}$'dir ve simetrik değildir.
 :::
 
 ::: solution exr:spec-rotation-axis
-1. $Q$'nun bütün özdeğerleri birim çember üzerindedir, bu yüzden gerçek normal biçiminde $\pm1$ elemanları ve $r = 1$ olan dönme blokları bulunur. Her bloğun determinantı 1'dir. 3 tek olduğu için en az bir $\pm1$ elemanı vardır. Tek blokla, bu eleman $\det Q = 1$'dir. Üç elemanla, çarpımları 1'dir, bu yüzden biri 1'dir. Demek ki 1 bir özdeğerdir. Özvektörü eksendir ve ortogonal düzlemde $Q$ bir dönme bloğu gibi davranır.
+1. $Q$'nun bütün özdeğerleri birim çember üzerindedir, bu yüzden gerçek normal biçiminde $\pm1$ elemanları ve $r = 1$ olan dönme blokları bulunur. Her bloğun determinantı 1'dir. 3 tek sayı olduğu için en az bir $\pm1$ elemanı vardır. Tek blokla, bu eleman $\det Q = 1$'dir. Üç elemanla, çarpımları 1'dir, bu yüzden biri 1'dir. Demek ki 1 bir özdeğerdir. Özvektörü eksendir ve ortogonal düzlemde $Q$ bir dönme bloğu gibi davranır.
 2. İz, $Q \mapsto O^{\mathsf T}QO$ altında değişmez, bu yüzden $\operatorname{tr} Q = 1 + 2\cos\theta$.
 3. $\operatorname{tr} Q = 2$, bu yüzden $\cos\theta = \frac12$ ve $\theta = 60$ derecedir. $3Q$'nun her satırının toplamı 3'tür, bu yüzden $Q(1, 1, 1) = (1, 1, 1)$ olur ve eksen $(1, 1, 1)$ noktasından geçen doğrudur.
 :::
 
 ::: solution exr:spec-skew
 1. $T^*T = -T^2 = TT^*$. $\lVert v \rVert = 1$ olmak üzere $Tv = \lambda v$ ise $\overline{\lambda} = \langle Tv, v \rangle = \langle v, T^*v \rangle = -\lambda$. Demek ki $\lambda$ sanal eksen üzerindedir.
-2. Madde 1 gereğince $T$'nin gerçek özdeğerleri 0'dır ve dönme bloklarında $a = 0$'dır. $n$ tek olduğu için gerçek normal biçimde bloklar dışında köşegen üzerinde en az bir eleman vardır ve bu eleman 0'dır. Bu yüzden $\det T = 0$.
+2. Madde 1 gereğince $T$'nin gerçek özdeğerleri 0'dır ve dönme bloklarında $a = 0$'dır. $n$ tek sayı olduğu için gerçek normal biçimde bloklar dışında köşegen üzerinde en az bir eleman vardır ve bu eleman 0'dır. Bu yüzden $\det T = 0$.
 3. $I - T$'nin $1 - \lambda$ özdeğerleri 0 değildir, bu yüzden $I - T$ tersinirdir. $W = (I + T)(I - T)^{-1}$ olsun. Çarpanlar $T$'nin polinomlarıdır, bu yüzden değişmelidir. O zaman $W^* = (I + T)^{-1}(I - T)$ ve $W^*W = (I + T)^{-1}(I - T)(I + T)(I - T)^{-1} = I$ olur.
 :::
 
@@ -110,7 +110,7 @@ $A = QTQ^*$ yazın; burada $T$ üst üçgendir. Frobenius normu üniter matrisle
 
 ::: hint exr:spec-polar-unique
 1. $\sqrt{T^*T} = T$ ve $U = I$ ile $U = \operatorname{diag}(1, -1)$ ikisi de işe yarar.
-2. @thm:spec-polar teoremini $T^*$'ye uygulayın; $T^* = V\sqrt{TT^*}$ elde edilir. Sonra eşlenikleri alın.
+2. @thm:spec-polar teoremini $T^*$'a uygulayın; $T^* = V\sqrt{TT^*}$ elde edilir. Sonra eşlenikleri alın.
 3. $UP = PU$ ise $TT^* = UP^2U^* = P^2 = T^*T$. Tersine, $T$ normalse $P^2 = UP^2U^*$. $UPU^*$ operatörü pozitiftir ve karesi $UP^2U^*$'dir, bu yüzden @thm:spec-square-root içindeki teklik gereğince $UPU^* = P$.
 :::
 
@@ -122,8 +122,8 @@ $A = QTQ^*$ yazın; burada $T$ üst üçgendir. Frobenius normu üniter matrisle
 
 ::: hint exr:spec-numerical-range-normal
 1. $Q^*TQ = \begin{pmatrix} \lambda_1 & c \\ 0 & \lambda_2 \end{pmatrix}$ biçimindeki bir Schur biçiminde Frobenius normu $T$'ninkiyle aynıdır.
-2. Elips ancak ve ancak $c = 0$ ise doğru parçasıdır ve @lem:spec-triangular-normal gereğince $c = 0$ olur ancak ve ancak $T$ normal ise.
-3. İki odak da 0'dır ve küçük eksen 2'dir, bu yüzden $W(T)$, merkezi 0 ve yarıçapı 1 olan kapalı dairedir. Bu, Toeplitz'in yoludur [@toeplitz1918].
+2. Elips ancak ve ancak $c = 0$ ise doğru parçasıdır ve @lem:spec-triangular-normal gereğince ancak ve ancak $T$ normal ise $c = 0$ olur.
+3. İki odak da 0'dır ve küçük eksen 2'dir, bu yüzden $W(T)$, merkezi 0 ve yarıçapı 1 olan kapalı disktir. Bu, Toeplitz'in yoludur [@toeplitz1918].
 :::
 
 ::: hint exr:spec-newton-converges

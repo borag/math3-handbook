@@ -9,7 +9,7 @@ reviewed_by: ""
 $W$, düzlemde orijinden geçen bir doğru olsun. $W$'ye paralel doğrular düzlemi doldurur ve her nokta bu doğrulardan tek birinin üzerindedir. @fig:quo-opening içindeki resim bunlardan beşini gösteriyor. Orijinden geçen ve $W$'ye eşit olmayan ikinci bir $L$ doğrusu, her paralel doğruyu tek bir noktada keser. Böylece paralel doğrular $L$'nin noktalarıyla eşleşir ve paralel doğruların kümesi, kesin bir anlamda, bir doğrudur. Bu bölüm o anlamı kesinleştirir. Paralel doğrular $W$'nin yan kümeleridir, bir $V/W$ vektör uzayı oluştururlar ve $L$ ile eşleme bir izomorfizmadır.
 
 ::: figure fig:quo-opening {fig=a2-quo-opening width=0.85}
-Düzlem, $(2, 1)$ vektörünün gerdiği $W$ doğrusuna paralel doğrulara bölünmüş. Her paralel doğru bir $v + W$ yan kümesidir. Dikey $L$ doğrusu her yan kümeyi bir kez keser. $v$ ve $v'$ noktaları aynı yan kümenin üzerindedir, bu yüzden $v + W$ ve $v' + W$, $\mathbb{R}^2/W$ kümesinin tek bir elemanının iki adıdır.
+Düzlem, $(2, 1)$ vektörünün gerdiği $W$ doğrusuna paralel doğrulara bölünmüş. Her paralel doğru bir $v + W$ yan kümesidir. Düşey $L$ doğrusu her yan kümeyi bir kez keser. $v$ ve $v'$ noktaları aynı yan kümenin üzerindedir, bu yüzden $v + W$ ve $v' + W$, $\mathbb{R}^2/W$ kümesinin tek bir elemanının iki adıdır.
 :::
 
 Bölüm uzayı, bir vektörün $W$ içinde kalan kısmını unutur. “$T$, çekirdeğini yok saydığımızda birebirdir” biçimindeki önermeler için bir araçtır ve A1'deki boyut formüllerine ortak bir ispat verir. Ayrıca bir seçim gerektirmez: A1'in ve Bölüm 1'in aynı amaçla kullandığı $W$ tümleyeni seçilmek zorundadır, oysa $V/W$ yalnızca $V$ ve $W$'ye bağlıdır. Sonraki ciltlerde halkalara, gruplara ve modüllere taşınanın tümleyenler değil, bölüm uzayları olmasının nedeni budur.

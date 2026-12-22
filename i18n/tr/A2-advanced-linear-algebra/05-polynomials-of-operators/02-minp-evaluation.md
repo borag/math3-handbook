@@ -32,7 +32,7 @@ $$ (p + q)(T) = p(T) + q(T), \qquad (cp)(T) = c\,p(T), \qquad (pq)(T) = p(T)\,q(
 Önerme çarpanlara ayırmamıza izin verir. Örneğin $T^2 - 5T + 6I = (T - 2I)(T - 3I) = (T - 3I)(T - 2I)$ olur, tıpkı sayılarda olduğu gibi. Ama operatörler genel olarak değişmeli değildir: $S$ ve $T$ gibi iki operatör için $p(S, T)$ biçiminde bir ifadede böyle kurallar yoktur. İspat yalnızca tek bir operatörün kuvvetlerini kullanır ve bunlar değişmelidir.
 
 ::: corollary cor:minp-kernel-invariant (T'nin polinomlarının çekirdekleri)
-Her $p$ polinomu için $\ker p(T)$ ve $\operatorname{im} p(T)$ alt uzayları, $T$ altında ve $T$ ile değişen her operatör altında değişmezdir.
+Her $p$ polinomu için $\ker p(T)$ ve $\operatorname{im} p(T)$ alt uzayları, $T$ altında ve $T$ ile değişmeli olan her operatör altında değişmezdir.
 :::
 
 ::: proof

@@ -77,7 +77,7 @@ Payda sıfır değildir. $b \neq 0$ için $a^2 = 2b^2$ olsaydı $(a/b)^2 = 2$ ol
 :::
 
 ::: example ex:fld-rational-functions (Rasyonel fonksiyonlar)
-Bir $F$ cismi için $F[x]$, katsayıları $F$ içinde olan $a_0 + a_1x + \dots + a_nx^n$ polinomlarının kümesi olsun. Bu küme bir cisim değildir, çünkü $x$'in bu kümede tersi yoktur. $q \neq 0$ olan $p/q$ polinom oranları, [rasyonel fonksiyonlar]{.idx} cismi olan $F(x)$'i oluşturur. $ps = qr$ olduğunda $p/q$ ve $r/s$ bölümleri eşittir ve bu oranlar kesirler gibi toplanır ve çarpılır. $F(x)$ içinde $x$'in tersi $1/x$'tir.
+Bir $F$ cismi için $F[x]$, katsayıları $F$ içinde olan $a_0 + a_1x + \dots + a_nx^n$ polinomlarının kümesi olsun. Bu küme bir cisim değildir, çünkü $x$'in bu kümede tersi yoktur. $q \neq 0$ olan $p/q$ polinom oranları, [rasyonel fonksiyonlar]{.idx} cismi olan $F(x)$'i oluşturur. $ps = qr$ olduğunda $p/q$ ve $r/s$ oranları eşittir ve bu oranlar kesirler gibi toplanır ve çarpılır. $F(x)$ içinde $x$'in tersi $1/x$'tir.
 :::
 
 ## Karakteristik
@@ -104,13 +104,13 @@ Karakteristik 2'de $1 + 1 = 0$ kuralı her $a$ için $a + a = 0$ ve $-a = a$ ver
 Karakteristiği $p$ olan bir cismin $p$ elemanı olması gerekmez ve sonlu olması da gerekmez. $\mathbb{F}_2(x)$ cismi sonsuzdur ve karakteristiği 2'dir. @sec:fld-change-of-field kısmında, karakteristiği $p$ olan bir sonlu cismin bir $n$ için $p^n$ elemanı olduğu gösterilir. @exr:fld-four-elements alıştırmasında dört elemanlı bir cisim kurulur. Bu cisim $\mathbb{Z}/4\mathbb{Z}$ değildir, çünkü $\mathbb{Z}/4\mathbb{Z}$ bir cisim değildir.
 :::
 
-$m \cdot 1$ katları bir cismin en küçük parçasını oluşturur. Karakteristik $p$ iken bunlar $0, 1, \dots, (p - 1) \cdot 1$'dir ve $p$ modülüne göre kalanlar gibi toplanıp çarpılır, yani $F$ içinde $\mathbb{F}_p$'nin bir kopyasını oluştururlar. Karakteristik 0 iken $\mathbb{Z}$'nin bir kopyasını oluştururlar ve $(m \cdot 1)(k \cdot 1)^{-1}$ bölümleri $\mathbb{Q}$'nun bir kopyasını oluşturur.
+$m \cdot 1$ katları bir cismin en küçük parçasını oluşturur. Karakteristik $p$ iken bunlar $0, 1, \dots, (p - 1) \cdot 1$'dir ve $p$ modülüne göre kalanlar gibi toplanıp çarpılır, yani $F$ içinde $\mathbb{F}_p$'nin bir kopyasını oluştururlar. Karakteristik 0 iken $\mathbb{Z}$'nin bir kopyasını oluştururlar ve $(m \cdot 1)(k \cdot 1)^{-1}$ oranları $\mathbb{Q}$'nun bir kopyasını oluşturur.
 
 ::: definition def:fld-prime-field (Asal cisim)
-Bir $F$ cisminin **asal cisim**i (prime field), $m$, $k$ tam sayıları ve $k \cdot 1 \neq 0$ olmak üzere $(m \cdot 1)(k \cdot 1)^{-1}$ bölümlerinin kümesidir. Bu, $F$'nin en küçük alt cismidir ve $\operatorname{char} F = p$ olduğunda $\mathbb{F}_p$'nin, $\operatorname{char} F = 0$ olduğunda $\mathbb{Q}$'nun bir kopyasıdır.
+Bir $F$ cisminin **asal cisim**i (prime field), $m$, $k$ tam sayıları ve $k \cdot 1 \neq 0$ olmak üzere $(m \cdot 1)(k \cdot 1)^{-1}$ oranlarının kümesidir. Bu, $F$'nin en küçük alt cismidir ve $\operatorname{char} F = p$ olduğunda $\mathbb{F}_p$'nin, $\operatorname{char} F = 0$ olduğunda $\mathbb{Q}$'nun bir kopyasıdır.
 :::
 
-Her alt cisim 1'i ve dolayısıyla bütün bu bölümleri içerir. Asal cismin en küçük alt cisim olması bu yüzdendir. Böylece her cisim $\mathbb{F}_p$'nin ya da $\mathbb{Q}$'nun bir kopyasını içerir ve @sec:fld-change-of-field kısmında bu, bir sonlu cismin elemanlarını saymak için kullanılır.
+Her alt cisim 1'i ve dolayısıyla bütün bu oranları içerir. Asal cismin en küçük alt cisim olması bu yüzdendir. Böylece her cisim $\mathbb{F}_p$'nin ya da $\mathbb{Q}$'nun bir kopyasını içerir ve @sec:fld-change-of-field kısmında bu, bir sonlu cismin elemanlarını saymak için kullanılır.
 
 ::: check chk:fld-fields
 1. $\mathbb{F}_7$ içinde $5 + 4$, $5 \cdot 4$, $-3$ ve $3^{-1}$ değerlerini hesaplayın.

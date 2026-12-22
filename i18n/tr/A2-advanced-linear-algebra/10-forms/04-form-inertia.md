@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## İmza
 
-$\mathbb{R}$ üzerinde @thm:form-orthogonal-basis, her simetrik forma $\operatorname{diag}(d_1, \dots, d_n)$ köşegen matrisini verir. Her $d_k \neq 0$ için $v_k$ vektörünü $\sqrt{|d_k|}$ sayısına bölmek, her elemanı $1$, $-1$ ya da $0$ yapar. @fig:form-congruence içindeki resimde görüldüğü gibi, farklı ortogonal tabanlar farklı $d_k$ sayıları verir. Sylvester yasası, her ortogonal tabanda her işaretten aynı sayıda olduğunu söyler.
+$\mathbb{R}$ üzerinde @thm:form-orthogonal-basis, her simetrik forma $\operatorname{diag}(d_1, \dots, d_n)$ köşegen matrisini verir. Her $d_k \neq 0$ için $v_k$ vektörünü $\sqrt{|d_k|}$ sayısına bölmek, her elemanı $1$, $-1$ ya da $0$ yapar. @fig:form-congruence içindeki resimde görüldüğü gibi, farklı ortogonal tabanlar farklı $d_k$ sayıları verir. Sylvester yasası, her bir işaretin sayısının bütün ortogonal tabanlarda aynı olduğunu söyler.
 
 ::: definition def:form-signature (İmza)
 $B$, $n$ boyutlu gerçek bir uzayda simetrik bir çift doğrusal form olsun ve bir ortogonal tabandaki matrisi $\operatorname{diag}(d_1, \dots, d_n)$ köşegen matrisi olsun. $n_+$, $n_-$ ve $n_0$ ile $d_k$ sayılarından pozitif, negatif ve sıfır olanların sayısını gösterelim. $(n_+, n_-)$ ikilisine $B$ formunun, kuadratik formunun ve matrisinin **imza**sı (signature) denir.
@@ -35,7 +35,7 @@ Bu, $n_+$ için iddiayı ispatlar. $n_-$ için bunu $-Q$ formuna uygulayın. Bir
 $Q(x, y) = x^2 - y^2$ formunun $Q > 0$ (renkli) ve $Q < 0$ (gri) bölgeleri; bölgeleri $y = \pm x$ izotrop doğruları ayırır. Siyah: standart taban. Renkli: $B$ için ortogonal olan $w_1 = (2, 1)$, $w_2 = (1, 2)$ tabanı; $Q(w_1) = 3$ ve $Q(w_2) = -3$. İki vektör, $y = x$ doğrusuna göre birbirinin yansımasıdır. Her ortogonal tabanın her bölgede bir vektörü vardır.
 :::
 
-::: theorem thm:form-real-classification (Kongrüentliğe göre gerçek simetrik matrisler)
+::: theorem thm:form-real-classification (Kongrüentlik farkıyla gerçek simetrik matrisler)
 Her gerçek simetrik $A$ matrisi, şu biçimdeki tek bir matrise kongrüenttir:
 $$ \begin{pmatrix} I_{n_+} & & \\ & -I_{n_-} & \\ & & 0 \end{pmatrix} . $$
 Yani iki gerçek simetrik $n \times n$ matris, ancak ve ancak imzaları aynıysa kongrüenttir. Rank, $n_+ + n_-$ sayısıdır.

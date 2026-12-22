@@ -78,7 +78,7 @@ Bu matris tekildir, bu yüzden $I + K$ tekildir ve $-1$, $K$ matrisinin bir özd
 Normal bir matris için $V$ üniter olabilir, yani $\kappa_2(V) = 1$ olur: her özdeğer en çok $\lVert E \rVert_2$ kadar kayar. Normallikten uzak bir matris için $\kappa(V)$ büyüktür ve köşegenleştirilemeyen bir matrisin hiç $V$ matrisi yoktur. @prop:jor-perturbation içindeki Jordan bloğu, $|\varepsilon|$ büyüklüğündeki bir değişiklik için $0$ özdeğerini $|\varepsilon|^{1/n}$ kadar kaydırır. @fig:man-bauer-fike iki durumu karşılaştırıyor.
 
 ::: figure fig:man-bauer-fike {fig=a2-man-bauer-fike width=0.95}
-$\lVert E \rVert_2 = 10^{-4}$ olan 60 rastgele karmaşık $E$ için, 8. mertebeden iki matrisin $A + E$ özdeğerleri. (a) $C$ devirli kaydırma olmak üzere $A = 0.3 C$ normaldir ve $A + E$ matrisinin özdeğerleri $A$ matrisinin sekiz özdeğerinin üzerinde durur. (b) $A = J_8(0)$: $0$ özdeğeri, yarıçapı $(10^{-4})^{1/8} \approx 0.32$ olan çemberin (kesikli) yakınında sekiz değere ayrılır.
+$\lVert E \rVert_2 = 10^{-4}$ olan 60 rastgele karmaşık $E$ için, 8. mertebeden iki $A$ matrisi için $A + E$'nin özdeğerleri. (a) $C$ devirli kaydırma olmak üzere $A = 0.3 C$ normaldir ve $A + E$ matrisinin özdeğerleri $A$ matrisinin sekiz özdeğerinin üzerinde durur. (b) $A = J_8(0)$: $0$ özdeğeri, yarıçapı $(10^{-4})^{1/8} \approx 0.32$ olan çemberin (kesikli) yakınında sekiz değere ayrılır.
 :::
 
 ::: check chk:man-gershgorin

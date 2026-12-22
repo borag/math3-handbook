@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$V$ üzerindeki operatörler, boyutu $n^2$ olan bir $\operatorname{End}(V)$ vektör uzayı oluşturur: bir tabanda bunlar $n \times n$ matrislerdir. Bu yüzden $n^2 + 1$ tane $I, T, T^2, \dots, T^{n^2}$ operatörü doğrusal bağımlıdır. Bazı $a_i \neq 0$ olmak üzere $a_0 I + a_1 T + \dots + a_{n^2} T^{n^2} = 0$ bağımlılığı, $p(T) = 0$ olan sıfırdan farklı bir $p$ polinomudur. $p$ polinomunun $T$'yi sıfırladığını söyleriz.
+$V$ üzerindeki operatörler, boyutu $n^2$ olan bir $\operatorname{End}(V)$ vektör uzayı oluşturur: bir tabanda bunlar $n \times n$ matrislerdir. Bu yüzden $n^2 + 1$ tane $I, T, T^2, \dots, T^{n^2}$ operatörü doğrusal bağımlıdır. En az bir $a_i \neq 0$ olmak üzere $a_0 I + a_1 T + \dots + a_{n^2} T^{n^2} = 0$ bağımlılığı, $p(T) = 0$ olan sıfırdan farklı bir $p$ polinomudur. $p$ polinomunun $T$'yi sıfırladığını söyleriz.
 
 ::: lemma lem:minp-killing (T'yi sıfırlayan polinomlar)
 $m$, $T$'yi sıfırlayan sıfırdan farklı polinomlar arasında derecesi en küçük olan bir monik polinom olsun. O zaman bir $p$ polinomu ancak ve ancak $m$ onu bölüyorsa $T$'yi sıfırlar. Özel olarak $m$ tektir.

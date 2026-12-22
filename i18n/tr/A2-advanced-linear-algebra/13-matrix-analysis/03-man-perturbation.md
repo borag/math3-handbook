@@ -38,7 +38,7 @@ $\lVert x \rVert$'e bölün ve $\lVert b \rVert \le \lVert A \rVert \, \lVert x 
 Verinin bağıl değişimleri küçük olduğunda öndeki çarpan $\kappa(A)$'ya yakındır. Yani çözümün bağıl hatası, verinin bağıl hatasının en çok yaklaşık $\kappa(A)$ katıdır. @fig:man-perturbed-solutions sınırın işleyişini gösterir. Çözümlerin yayıldığı yön, $A$'nın en çok küçülttüğü yöndür.
 
 ::: figure fig:man-perturbed-solutions {fig=a2-man-perturbed-solutions width=0.95}
-$\lVert E \rVert_2 = 0.01$ olan 400 rastgele $E$ için $(A + E) y = b$ sistemlerinin $y$ çözümleri; $b = A(1, 1)$ olduğundan $x = (1, 1)$. (a) $A = \begin{bmatrix} 1 & 0.2 \\ 0.2 & 1 \end{bmatrix}$ ve $\kappa_2 = 1.5$: küçük, yuvarlak bir bulut. (b) $A = \begin{bmatrix} 1 & 0.9 \\ 0.9 & 1 \end{bmatrix}$ ve $\kappa_2 = 19$: $(1, -1)$ yönünde yaklaşık sekiz kat daha uzun, ince bir bulut. Her $y$, @eq:man-perturbation eşitsizliğini sağlar.
+$\lVert E \rVert_2 = 0.01$ olan 400 rastgele $E$ için $(A + E) y = b$ sistemlerinin $y$ çözümleri; $b = A(1, 1)$ olduğundan $x = (1, 1)$. (a) $A = \begin{bmatrix} 1 & 0.2 \\ 0.2 & 1 \end{bmatrix}$ ve $\kappa_2 = 1.5$: küçük, yuvarlak bir bulut. (b) $A = \begin{bmatrix} 1 & 0.9 \\ 0.9 & 1 \end{bmatrix}$ ve $\kappa_2 = 19$: $(1, -1)$ yönünde uzanan, uzunluğu öncekinin yaklaşık sekiz katı olan ince bir bulut. Her $y$, @eq:man-perturbation eşitsizliğini sağlar.
 :::
 
 ## Artık ve geri hata
@@ -63,7 +63,7 @@ $\kappa_2$ değeri 1 ile $10^{12}$ arasında olan, 12. mertebeden 41 matris üze
 
 ## Koşul sayısını tahmin etmek
 
-Sınırlar $\kappa(A)$'ya ihtiyaç duyar ve $\lVert A^{-1} \rVert$ için $A^{-1}$ gerekiyor gibi görünür; bu da çözümün kendisinden daha pahalıdır. W. Hager, 1-normu için bunun bir yolunu buldu [@hager1984]. $x \mapsto \lVert A^{-1} x \rVert_1$ fonksiyonu dışbükeydir ve $\lVert x \rVert_1 \le 1$ topundaki en büyük değeri $\lVert A^{-1} \rVert_1$'dir; bu değere @eq:man-norm-formulas gereğince bir $e_j$ köşesinde ulaşılır. Hager yöntemi, $A$ ve $A^{\mathsf T}$ ile yapılan çözümlerle köşeden köşeye tırmanır. A1'deki LU çarpanları bilindikten sonra her adım yaklaşık $n^2$ işlem gerektirir ve birkaç adım yeter. `examples/A2/cond` içindeki `Cond1Estimate` fonksiyonu bunu yapar. A1'deki $H_2, \dots, H_{10}$ Hilbert matrislerinde, 27'den $3.5 \times 10^{13}$'e kadar, kesin $\kappa_1$ değerini bulur. 200 rastgele matriste 177 kez kesin değeri buldu ve hiçbir zaman gerçek değerin 0.58 katının altına düşmedi. Kaybolan basamakları saymak için bu yeterlidir.
+Sınırlar $\kappa(A)$'ya ihtiyaç duyar ve $\lVert A^{-1} \rVert$ için $A^{-1}$ gerekiyor gibi görünür; bu da çözümün kendisinden daha pahalıdır. W. Hager, 1-norm için bunun bir yolunu buldu [@hager1984]. $x \mapsto \lVert A^{-1} x \rVert_1$ fonksiyonu dışbükeydir ve $\lVert x \rVert_1 \le 1$ yuvarındaki en büyük değeri $\lVert A^{-1} \rVert_1$'dir; bu değere @eq:man-norm-formulas gereğince bir $e_j$ köşesinde ulaşılır. Hager yöntemi, $A$ ve $A^{\mathsf T}$ ile yapılan çözümlerle köşeden köşeye tırmanır. A1'deki LU çarpanları bilindikten sonra her adım yaklaşık $n^2$ işlem gerektirir ve birkaç adım yeter. `examples/A2/cond` içindeki `Cond1Estimate` fonksiyonu bunu yapar. A1'deki $H_2, \dots, H_{10}$ Hilbert matrislerinde, 27'den $3.5 \times 10^{13}$'e kadar, kesin $\kappa_1$ değerini bulur. 200 rastgele matriste 177 kez kesin değeri buldu ve hiçbir zaman gerçek değerin 0.58 katının altına düşmedi. Kaybolan basamakları saymak için bu yeterlidir.
 
 ::: check chk:man-perturbation
 1. $A = \begin{bmatrix} 1 & 1 \\ 1 & 1.01 \end{bmatrix}$ için $\kappa_\infty(A)$ değerini bulun.

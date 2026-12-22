@@ -12,7 +12,7 @@ reviewed_by: ""
 Karmaşık bir $6 \times 6$ matrisin Gershgorin diskleri. $D_i$ diskinin merkezi $a_{ii}$'dir ve yarıçapı, $i$. satırın öbür elemanlarının büyüklüklerinin toplamıdır. Altı özdeğer (noktalar) disklerin birleşiminde yer alır. Birleşim dört parçadan oluşur ve bu parçalar 2, 2, 1 ve 1 özdeğer içerir; parçanın her diski için bir özdeğer.
 :::
 
-Araçlar normlardır. Matrislerin bir normu bir matrisin uzatmasını ölçer; spektral yarıçap, yani bir özdeğerin en büyük büyüklüğü, ise büyük $k$ için $A^k$ kuvvetlerini denetler. Bunlarla bir doğrusal denklem sisteminin hatasını koşul sayısıyla sınırlarız, özdeğerlerin yerini disklerle belirleriz ve Hermitsel matrislerin özdeğerlerini min-max ilkesiyle karşılaştırırız. Son iki kısım, A1'in Markov zincirleri için ispatsız kullandığı, negatif olmayan matrisler üzerine Perron ve Frobenius teoremini ispatlar ve bir zincirin durağan durumuna yaklaşma hızını bulur.
+Araçlar normlardır. Matrislerin bir normu bir matrisin uzatmasını ölçer; spektral yarıçap, yani özdeğerlerin büyüklüklerinin en büyüğü ise büyük $k$ için $A^k$ kuvvetlerini denetler. Bunlarla bir doğrusal denklem sisteminin hatasını koşul sayısıyla sınırlarız, özdeğerlerin yerini disklerle belirleriz ve Hermitsel matrislerin özdeğerlerini min-max ilkesiyle karşılaştırırız. Son iki kısım, A1'in Markov zincirleri için ispatsız kullandığı, negatif olmayan matrisler üzerine Perron ve Frobenius teoremini ispatlar ve bir zincirin durağan durumuna yaklaşma hızını bulur.
 
 ## Hedefler
 

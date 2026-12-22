@@ -18,7 +18,7 @@ $x = (1, -2, 2)$ ve $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ olsun.
 $A = \begin{bmatrix} 4 & 2 & 0 \\ 0.1 & 1 & 0.1 \\ 0 & 0.2 & 0.5 \end{bmatrix}$ olsun.
 
 1. Satır disklerini ve sütun disklerini çizin. Her satır diski kaç özdeğer içerir?
-2. Bir özdeğer içeren her diskin gerçek bir özdeğer içerdiğini açıklayın.
+2. Bir özdeğer içeren her diskin neden gerçek bir özdeğer içerdiğini açıklayın.
 3. $S = \operatorname{diag}(10, 1, 1)$ için $S^{-1} A S$ matrisinin disklerini bulun. Bu diskler en büyük özdeğer hakkında ne söylüyor?
 :::
 
@@ -48,7 +48,7 @@ $0 < a, b \le 1$ olmak üzere $P = \begin{bmatrix} 1 - a & b \\ a & 1 - b \end{b
 
 1. $P$ matrisinin özdeğerlerini ve durağan durum $q$ vektörünü bulun.
 2. Her olasılık vektörü $x$ için $P^k x - q = (1 - a - b)^k (x - q)$ olduğunu gösterin.
-3. $a$ ve $b$ hangi değerler için $P$ ilkeldir? $a = b = 1$ için ne olur?
+3. $P$, $a$ ve $b$'nin hangi değerleri için ilkeldir? $a = b = 1$ için ne olur?
 :::
 
 ::: exercise exr:man-one-norm {level=2}
@@ -94,7 +94,7 @@ $A \ge 0$ indirgenemez olsun.
 $P$ indirgenemez bir stokastik matris olsun.
 
 1. $P$ matrisinin tek bir durağan durumu olduğunu ve bunun pozitif olduğunu ispatlamak için @thm:man-perron-frobenius teoremini kullanın.
-2. 4 durumlu bir çember üzerindeki sade yürüyüşün durağan durumunu bulun ve $P^k e_1$ dizisinin yakınsamadığını gösterin.
+2. 4 durumlu bir döngü üzerindeki sade yürüyüşün durağan durumunu bulun ve $P^k e_1$ dizisinin yakınsamadığını gösterin.
 :::
 
 ::: exercise exr:man-hilbert-digits {level=2 compute=true}
@@ -137,7 +137,7 @@ $$ \sum_i |\lambda_i - \mu_{\pi(i)}|^2 \le \lVert A - B \rVert_F^2 . $$
 
 ## Konuşalım
 
-- Küçük bir artığın küçük bir hata anlamına gelmediğini, @fig:man-error-bound ve @exr:man-cond-compute içindeki sayıları kullanarak bir arkadaşınıza açıklayın.
+- Küçük bir artığın neden küçük bir hata anlamına gelmediğini, @fig:man-error-bound ve @exr:man-cond-compute içindeki sayıları kullanarak bir arkadaşınıza açıklayın.
 - @thm:man-gelfand, $\rho(A) < 1$ koşulunun $A^k \to 0$ yaptığını söyler, ama @fig:man-gelfand önce büyüme gösterir. Bir yinelemeyi 20 adım çalıştıran bir mühendis için bu iki bilginin ne anlama geldiğini tartışın.
 - Web'in bağlantı matrisinin Perron vektörü, bir arama motorunda sayfaları sıralar. Motorun vektörü hesaplamadan önce bağlantı matrisine küçük bir pozitif matris eklemesinin nedenini tartışın.
 - Küçük proje: $3 \times 3$ bir matrisin Gershgorin disklerini kâğıda çizin, sonra `examples/A2/gershgorin` ile bir elemanı adım adım değiştirin ve iki diskin tek bir grupta birleşmesini izleyin.

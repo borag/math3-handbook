@@ -80,7 +80,7 @@ $p = a + bx + cx^2$ yazın.
 
 ::: solution exr:dual-derivative
 1. $p = a_0 + a_1 x + a_2 x^2 + a_3 x^3$ için $D'(\operatorname{ev}_1)(p) = p'(1) = a_1 + 2a_2 + 3a_3$. Böylece $D'(\operatorname{ev}_1) = \varphi_1 + 2\varphi_2 + 3\varphi_3$.
-2. $D'(\varphi_k)(x^j) = \varphi_k(j x^{j - 1})$ değeri $j = k + 1$ olduğunda $j$, diğer durumlarda 0'dır. Böylece $k \le 2$ için $D'(\varphi_k) = (k + 1) \varphi_{k + 1}$ ve $D'(\varphi_3) = 0$. $D'$ matrisinin 1, 2, 3 elemanları köşegenin altındadır. $D$ matrisinde bunlar köşegenin üstündedir, bu yüzden iki matris birbirinin devrikidir.
+2. $D'(\varphi_k)(x^j) = \varphi_k(j x^{j - 1})$ değeri $j = k + 1$ olduğunda $j$, diğer durumlarda 0'dır. Böylece $k \le 2$ için $D'(\varphi_k) = (k + 1) \varphi_{k + 1}$ ve $D'(\varphi_3) = 0$. $D'$ matrisinin 1, 2, 3 elemanları köşegenin altındadır. $D$ matrisinde bunlar köşegenin üstündedir, bu yüzden iki matris birbirinin devriğidir.
 3. $\varphi_1, 2\varphi_2, 3\varphi_3$ görüntüleri bağımsızdır, bu yüzden $D'$ dönüşümünün rankı 3'tür ve $\ker D'$, $\varphi_3$ tarafından gerilir. Diğer yandan $\operatorname{im} D = \mathcal{P}_2$ ve @eq:dual-kernel eşitliğinin söylediği gibi $\mathcal{P}_2^0$, $\varphi_3$ tarafından gerilir.
 :::
 
@@ -140,8 +140,8 @@ Bir $A$ matrisi için $\tau_A(X) = \operatorname{tr}(AX)$ olsun. Her $\tau_A$ bi
 
 ::: solution exr:dual-gauss-two-point
 1. 1 üzerinde kesinlik $w_0 + w_1 = 2$ verir. $x$ üzerinde kesinlik $s(w_1 - w_0) = 0$ verir, bu yüzden $w_0 = w_1 = 1$.
-2. İki taraf da doğrusaldır, bu yüzden kural, ancak ve ancak $1, x, x^2, x^3$ üzerinde kesinse $\mathcal{P}_3$ üzerinde kesindir. $x^3$ üzerinde fonksiyon tek ve düğümler simetrik olduğundan iki taraf da 0'dır. $x^2$ üzerinde kural $2s^2$ verir ve integral $\frac23$'tür. Böylece $s^2 = \frac13$.
-3. $q = (x - t_0)^2 (x - t_1)^2$ polinomunun derecesi 4'tür ve iki düğümde de sıfırdır, bu yüzden kural 0 verir. Ama $q \ge 0$ ve $q$ düğümlerden uzakta pozitiftir, bu yüzden $\int_{-1}^{1} q > 0$.
+2. İki taraf da doğrusaldır, bu yüzden kural, ancak ve ancak $1, x, x^2, x^3$ üzerinde kesinse $\mathcal{P}_3$ üzerinde kesindir. $x^3$ üzerinde bu fonksiyon tek fonksiyon ve düğümler simetrik olduğundan iki taraf da 0'dır. $x^2$ üzerinde kural $2s^2$ verir ve integral $\frac23$'tür. Böylece $s^2 = \frac13$.
+3. $q = (x - t_0)^2 (x - t_1)^2$ polinomunun derecesi 4'tür ve iki düğümde de sıfırdır, bu yüzden kural 0 verir. Ama $q \ge 0$ ve $q$ düğümlerin dışında pozitiftir, bu yüzden $\int_{-1}^{1} q > 0$.
 :::
 
 ::: solution exr:dual-intersection-annihilator

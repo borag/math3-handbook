@@ -48,7 +48,7 @@ $V = F^m$ ve $W = F^n$ için @ex:tp-bilinear-maps örneğindeki dış çarpım b
 
 Dış çarpımın görüntüsü bir alt uzay değildir. Bu görüntü $v w^{\mathsf T}$ matrislerinin, yani rankı en çok 1 olan matrislerin kümesidir ve bu tür iki matrisin toplamının rankı 2 olabilir:
 $$ e_1 e_1^{\mathsf T} + e_2 e_2^{\mathsf T} = \begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix} + \begin{bmatrix} 0 & 0 \\ 0 & 1 \end{bmatrix} = I. $$
-Yani $T$ uzayı $v \otimes w$ değerleri tarafından gerilir ama elemanlarının çoğu bu biçimde değildir. @fig:tp-rank-one-cone içindeki resim bunu simetrik $2 \times 2$ matrisler için çiziyor. Rankı en çok 1 olan matrisler bir koni oluşturur ve koninin iki noktasının toplamı koninin içinde kalır.
+Yani $T$ uzayı $v \otimes w$ değerleri tarafından gerilir ama elemanlarının çoğu bu biçimde değildir. @fig:tp-rank-one-cone içindeki resim bunu simetrik $2 \times 2$ matrisler için çiziyor. Rankı en çok 1 olan matrisler bir koni oluşturur ve koninin iki noktasının toplamı koninin iç bölgesine düşer.
 
 ::: figure fig:tp-rank-one-cone {fig=a2-tp-rank-one-cone width=0.5}
 Gerçek simetrik $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ matrisleri, uzayın $\bigl(\tfrac{a - c}{2}, b, \tfrac{a + c}{2}\bigr)$ noktaları olarak. Rankı en çok 1 olan ve $a, c \ge 0$ koşulunu sağlayanlar, yani $v v^{\mathsf T}$ matrisleri, $ac = b^2$ konisini doldurur. $P = e_1 e_1^{\mathsf T}$ ve $Q = e_2 e_2^{\mathsf T}$ noktaları koni üzerindedir ama $P + Q = I$ koninin içinde yer alır ve rankı 2'dir.

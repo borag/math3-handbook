@@ -42,7 +42,7 @@ $$ (V/U) / (W/U) \cong V/W . $$ {#eq:quo-third-iso}
 :::
 
 ::: proof
-$w \in W$ için $w + U$ yan kümelerinden oluşan $W/U$ kümesi, $V/U$'nun işlemleri altında kapalıdır, dolayısıyla bir alt uzaydır. $T \colon V/U \to V/W$ dönüşümü $v + U$'yu $v + W$'ye göndersin. Bu dönüşüm iyi tanımlıdır; bunu @thm:quo-universal ile $V \to V/W$ bölüm dönüşümüne uygulayarak görürüz, çünkü $U \subseteq W$ olduğundan bu dönüşüm $U$ üzerinde sıfırdır. Dönüşüm örtendir. Çekirdeği, $v \in W$ olan $v + U$ yan kümelerinin kümesidir, yani $W/U$. Şimdi @thm:quo-first-isomorphism uygulayın.
+$w \in W$ için $w + U$ yan kümelerinden oluşan $W/U$ kümesi, $V/U$'nun işlemleri altında kapalıdır, dolayısıyla bir alt uzaydır. $T \colon V/U \to V/W$ dönüşümü $v + U$'yu $v + W$'ye göndersin. Bu dönüşüm iyi tanımlıdır; bunu @thm:quo-universal teoremini $V \to V/W$ bölüm dönüşümüne uygulayarak görürüz, çünkü $U \subseteq W$ olduğundan bu dönüşüm $U$ üzerinde sıfırdır. Dönüşüm örtendir. Çekirdeği, $v \in W$ olan $v + U$ yan kümelerinin kümesidir, yani $W/U$. Şimdi @thm:quo-first-isomorphism uygulayın.
 :::
 
 Sözle: önce $U$'ya, sonra $W$'nin görüntüsüne göre bölüm almak, doğrudan $W$'ye göre bölüm almakla aynıdır. @fig:quo-third-isomorphism içindeki resim üç dönüşümü gösteriyor.
@@ -56,7 +56,7 @@ Sözle: önce $U$'ya, sonra $W$'nin görüntüsüne göre bölüm almak, doğrud
 @thm:quo-third-isomorphism ispatında, $U$ ile $V$ arasındaki her $W$ alt uzayının $V/U$'nun $W/U$ alt uzayını verdiği kullanıldı. $V/U$'nun her alt uzayı bu biçimdedir.
 
 ::: theorem thm:quo-correspondence (Bir bölüm uzayının alt uzayları)
-$U$, $V$'nin bir alt uzayı ve $q \colon V \to V/U$ bölüm dönüşümü olsun. $W \mapsto W/U = q(W)$ ve $S \mapsto q^{-1}(S)$ dönüşümleri, $U$'yu içeren $V$'nin $W$ alt uzayları ile $V/U$'nun $S$ alt uzayları arasında birbirinin tersi olan birebir örten eşlemelerdir. İçermeyi korurlar.
+$U$, $V$'nin bir alt uzayı ve $q \colon V \to V/U$ bölüm dönüşümü olsun. $W \mapsto W/U = q(W)$ ve $S \mapsto q^{-1}(S)$ dönüşümleri, $V$'nin $U$'yu içeren $W$ alt uzayları ile $V/U$'nun $S$ alt uzayları arasında birbirinin tersi olan birebir örten eşlemelerdir. İçermeyi korurlar.
 :::
 
 ::: proof

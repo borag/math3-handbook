@@ -29,7 +29,7 @@ $(1, 1)$ ile gerilen $W$ doğrusunun $u + W$ ve $v + W$ yan kümelerinin toplanm
 :::
 
 ::: definition def:quo-quotient-space (Bölüm uzayı)
-$V$ içindeki $W$'nin yan kümelerinin @eq:quo-operations işlemleriyle oluşturduğu kümeye **bölüm uzayı** (quotient space) denir ve $V/W$ ile gösterilir, “$V$ modulo $W$” diye okunur.
+$W$'nin $V$ içindeki yan kümelerinin @eq:quo-operations işlemleriyle oluşturduğu kümeye **bölüm uzayı** (quotient space) denir ve $V/W$ ile gösterilir, “$V$ modulo $W$” diye okunur.
 :::
 
 Bir vektör uzayının sekiz kuralı (@def:vector-space) $V/W$ içinde de geçerlidir, çünkü $V$ içinde geçerlidir: yan kümeler için her kural, temsilciler için aynı kuraldır. $V/W$'nin sıfırı $0 + W = W$ yan kümesidir ve $v + W$'nin negatifi $-v + W$'dir. Şuna dikkat edin: ancak ve ancak $v$, $W$ içindeyse $v + W$ yan kümesi $V/W$'nin sıfırıdır.
@@ -91,7 +91,7 @@ Algoritma $W$'nin vektörlerini çıkarır, bu yüzden sonuç $v + W$ içindedir
 Normal biçimin pivot olmayan elemanları, $v + W$'nin, $j$ bir pivot sütunu olmamak üzere $e_j + W$ yan kümelerinin oluşturduğu tabandaki koordinatlarıdır. Bu, $r_1, \dots, r_k$ vektörlerinin bu $e_j$ vektörleriyle genişletilmesi için @thm:quo-dimension içindeki tabandır. Basamak biçimi bilindikten sonra her vektör için maliyet $O(nk)$ işlemdir.
 
 ::: example ex:quo-normal-form-f5 (Beş elemanlı cisim üzerinde bir doğrunun yan kümeleri)
-$\mathbb{F}_5^2$ içinde $W$, pivotu 1. sütunda olan $(1, 2)$ ile gerilen alt uzay olsun. $(x, y)$'nin normal biçimi $(x, y) - x(1, 2) = (0, y - 2x)$'tir. $(1, 4)$ ve $(3, 3)$ vektörlerinin normal biçimleri $(0, 4 - 2) = (0, 2)$ ve $(0, 3 - 6) = (0, 2)$'dir, yani aynı yan kümededirler. Gerçekten de farkları $(-2, 1) = (3, 1)$, $\mathbb{F}_5$ içinde $3 \cdot (1, 2)$'dir. Düzlemin 25 vektörü, her biri 5 vektörlü 5 yan kümeye ayrılır; her $y - 2x$ değeri için bir yan küme vardır, @fig:quo-normal-form içindeki resim bunu gösterir. $\mathbb{F}_5^2 / W$ bölümünün $5 = 5^{2 - 1}$ elemanı vardır, @thm:quo-dimension tam bunu öngörür.
+$\mathbb{F}_5^2$ içinde $W$, pivotu 1. sütunda olan $(1, 2)$ ile gerilen alt uzay olsun. $(x, y)$'nin normal biçimi $(x, y) - x(1, 2) = (0, y - 2x)$'tir. $(1, 4)$ ve $(3, 3)$ vektörlerinin normal biçimleri $(0, 4 - 2) = (0, 2)$ ve $(0, 3 - 6) = (0, 2)$'dir, yani aynı yan kümededirler. Gerçekten de farkları $(-2, 1) = (3, 1)$, $\mathbb{F}_5$ içinde $3 \cdot (1, 2)$'dir. Düzlemin 25 vektörü, her biri 5 vektörlü 5 yan kümeye ayrılır; her $y - 2x$ değeri için bir yan küme vardır, @fig:quo-normal-form içindeki resim bunu gösterir. $\mathbb{F}_5^2 / W$ bölüm uzayının $5 = 5^{2 - 1}$ elemanı vardır, @thm:quo-dimension tam bunu öngörür.
 :::
 
 ::: figure fig:quo-normal-form {fig=a2-quo-normal-form width=0.7}

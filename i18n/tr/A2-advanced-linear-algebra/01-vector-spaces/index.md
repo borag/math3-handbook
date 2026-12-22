@@ -20,7 +20,7 @@ Bölüm önce $\mathbb{F}_p$ sonlu cisimlerini kurar ve bir cismin karakteristi�
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- $\mathbb{F}_p$ içinde hesap yapmak, genişletilmiş Öklid algoritması ile terslerini bulmak ve $\mathbb{Z}/n\mathbb{Z}$'nin ancak ve ancak $n$ asal olduğunda bir cisim olduğunu ispatlamak;
+- $\mathbb{F}_p$ içinde hesap yapmak, genişletilmiş Öklid algoritması ile elemanların terslerini bulmak ve $\mathbb{Z}/n\mathbb{Z}$'nin ancak ve ancak $n$ asal olduğunda bir cisim olduğunu ispatlamak;
 - bir cismin karakteristiğini ve asal cismini bulmak;
 - $\mathbb{F}_p$ ve $\mathbb{Q}$ üzerinde doğrusal denklem sistemlerini çözmek ve rankları bulmak, tam sayılardan oluşan bir matrisin rankının neden cisme bağlı olabileceğini açıklamak;
 - sonsuz bir kümeyle indislenen vektör aileleriyle ve sonlu destekli bileşimlerle çalışmak;

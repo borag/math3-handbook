@@ -19,7 +19,7 @@ Kısmi sıralı bir $P$ kümesinde bir **zincir** (chain), herhangi iki elemanı
 İçerme ile sıralanmış kümelerde zincir, herhangi ikisinin iç içe olduğu, yani birinin ötekinin içinde kaldığı bir küme ailesidir. $F[x]$ içindeki $S_n = \{1, x, \dots, x^{n - 1}\}$ kümeleri bir zincir oluşturur ve bu zincir @fig:fld-zorn-chain içindeki resimde çizilmiştir. Kümelerden oluşan bir zincirin birleşimi, her üyeyi içerdiği için zincirin bir üst sınırıdır.
 
 ::: figure fig:fld-zorn-chain {fig=a2-fld-zorn-chain width=0.95}
-$F[x]$ içinde $S_1 \subseteq S_2 \subseteq S_3 \subseteq \cdots$ bağımsız kümeler zinciri ve birleşimi. Birleşimin daire içine alınmış sonlu kümesi $\{1, x^2, x^3\}$ zaten $S_4$ adlı tek bir üyenin içindedir. $S_4$ bağımsız olduğu için bu sonlu küme de bağımsızdır. Bağımsız kümelerden oluşan bir zincirin birleşiminin bağımsız olmasının nedeni budur.
+$F[x]$ içinde $S_1 \subseteq S_2 \subseteq S_3 \subseteq \cdots$ bağımsız kümeler zinciri ve birleşimi. Birleşimin daire içine alınmış sonlu kümesi $\{1, x^2, x^3\}$ zaten zincirin bir üyesinin, $S_4$'ün, içindedir. $S_4$ bağımsız olduğu için bu sonlu küme de bağımsızdır. Bağımsız kümelerden oluşan bir zincirin birleşiminin bağımsız olmasının nedeni budur.
 :::
 
 ::: theorem thm:fld-zorn (Zorn lemması)
@@ -59,7 +59,7 @@ Bir Hamel tabanının ünlü bir kullanımı vardır. Taban üzerindeki değerle
 
 ## Tümleyenler
 
-$V$'nin bir $U$ alt uzayının tümleyeni, A1, Kısım 4.6'daki gibi $V = U \oplus W$ direkt toplamını veren bir $W$ alt uzayıdır. Sonlu boyutta tümleyen vardır ve aynısı her uzayda geçerlidir. $U$'nun bir $(u_j)$ tabanını alın, onu @thm:fld-basis-exists teoreminin 1. kısmıyla $V$'nin bir tabanına genişletin ve $W$ yeni vektörlerin germesi olsun. Ayrıntılar @exr:fld-complements alıştırmasında kontrol edilir. Tümleyen tek değildir: $\mathbb{R}^2$ içinde, $U$'nun kendisi dışındaki her doğru, $U$ doğrusunun bir tümleyenidir. Bölüm 2'de tek olan bir yedek bulunur: $V/U$ bölüm uzayı.
+$V$'nin bir $U$ alt uzayının tümleyeni, A1, Kısım 4.6'daki gibi $V = U \oplus W$ direkt toplamını veren bir $W$ alt uzayıdır. Sonlu boyutta tümleyen vardır ve aynısı her uzayda geçerlidir. $U$'nun bir $(u_j)$ tabanını alın, onu @thm:fld-basis-exists teoreminin 1. maddesiyle $V$'nin bir tabanına genişletin ve $W$ yeni vektörlerin germesi olsun. Ayrıntılar @exr:fld-complements alıştırmasında kontrol edilir. Tümleyen tek değildir: $\mathbb{R}^2$ içinde, $U$'nun kendisi dışındaki her doğru, $U$ doğrusunun bir tümleyenidir. Bölüm 2'de onun yerini tutan ve tek olan bir uzay bulunur: $V/U$ bölüm uzayı.
 
 ::: pitfall pit:fld-zorn-not-algorithm (Zorn lemması bir algoritma değildir)
 @thm:fld-basis-exists teoreminin ispatı bir taban kurmaz. $F[x]$ için bir tanesini adıyla söyleyebiliriz: tek terimliler. $F^{\mathbb{N}}$ için, $\mathbb{Q}$ üzerinde $\mathbb{R}$ için ve $[0, 1]$ üzerindeki sürekli fonksiyonlar için kimse bir tanesini adıyla söyleyemez. Orada sonraki ciltlerin analizi başka araçlar kullanır: bileşimlerin limitleri, ortonormal tabanlar ve Fourier serileri.

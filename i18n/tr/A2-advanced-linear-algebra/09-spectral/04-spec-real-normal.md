@@ -12,7 +12,7 @@ Gerçek bir iç çarpım uzayında bir matrisin eşleniği onun devriğidir ve g
 
 $a + ib$ karmaşık sayısı $\mathbb{R}^2 = \mathbb{C}$ düzlemine çarpma ile etki eder. $1, i$ tabanında bu dönüşümün matrisi şudur:
 $$ \begin{pmatrix} a & -b \\ b & a \end{pmatrix} = r\begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}, \qquad a + ib = re^{i\theta} , $$ {#eq:spec-rotation-block}
-Bu, $\theta$ kadar bir dönme ve ardından $r$ kadar bir uzatmadır. Özdeğerleri $a \pm ib$'dir. Bu bloklar gerçek normal operatörlerin yapı taşlarıdır.
+Bu, $\theta$ kadar bir dönme ve ardından $r$ çarpanıyla bir uzatmadır. Özdeğerleri $a \pm ib$'dir. Bu bloklar gerçek normal operatörlerin yapı taşlarıdır.
 
 ::: corollary cor:spec-real-normal-form (Gerçek normal biçim)
 $T$, sonlu boyutlu gerçek bir $V$ iç çarpım uzayında normal bir operatör olsun. O zaman $V$'nin, $T$'nin matrisinin blok köşegen olduğu bir ortonormal tabanı vardır. Her blok ya 1. mertebeden gerçek bir özdeğerdir ya da $b > 0$ olan ve $a \pm ib$ sayılarının $T$'nin özdeğerleri olduğu bir @eq:spec-rotation-block bloğudur.
@@ -31,7 +31,7 @@ Böylece $x \perp y$ ve $\lVert x \rVert = \lVert y \rVert$ olur; $z$'yi, $x$ ve
 @fig:spec-real-block içindeki resim, bir normal bloğu özdeğerleri aynı olan ama normal olmayan bir matrisle karşılaştırır.
 
 ::: figure fig:spec-real-block {fig=a2-spec-real-block width=0.95}
-Birim çemberin sekiz noktası (siyah) ve $1 \pm i$ özdeğerlerine sahip iki gerçek matris altındaki görüntüleri (renkli). Solda: $N$ normal bloğu her noktayı 45 derece döndürür ve $\sqrt2$ kadar uzatır, bu yüzden çember bir çembere gider. Sağda: $M$ normal değildir ve çember bir elipse gider.
+Birim çemberin sekiz noktası (siyah) ve $1 \pm i$ özdeğerlerine sahip iki gerçek matris altındaki görüntüleri (renkli). Solda: $N$ normal bloğu her noktayı 45 derece döndürür ve $\sqrt2$ katına uzatır, bu yüzden çember bir çembere gider. Sağda: $M$ normal değildir ve çember bir elipse gider.
 :::
 
 ## Üç özel durum
