@@ -28,10 +28,10 @@ Neden tam sekiz tane vardır? Bir simetri uzaklıkları korur, dolayısıyla dü
 
 $g$ ve $h$, $F$'nin simetrileriyse bileşkeleri $gh = g \circ h$ de bir simetridir. F1'e göre birebir örtendir (@cor:fun-comp-bijective), $g$ ve $h$ uzaklıkları koruduğu için uzaklıkları korur ve $F$'yi $F$'nin üzerine gönderir. Bir simetrinin $g^{-1}$ tersi de bir simetridir. Düzlemin $e$ birim fonksiyonu her şeklin simetrisidir.
 
-Bir eşkenar üçgenin iki simetrisini bileştirin. Yerlerini tepeden başlayarak saat yönünün tersine 1, 2, 3 diye numaralandırın. $r$, saat yönünün tersine $120$ derecelik dönme, $s$ de 1 numaralı yerden geçen dikey eksene göre yansıma olsun. @fig:grp-compose-symmetries içindeki resim önce $r$'yi, sonra $s$'yi uygular. Sonuç, 2 numaralı yerdeki köşeyi yerinde bırakır ve öbür ikisinin yerini değiştirir. Yani $sr$, 2 numaralı yerden geçen eksene göre yansımadır.
+Bir eşkenar üçgenin iki simetrisini bileştirin. Yerlerini tepeden başlayarak saat yönünün tersine 1, 2, 3 diye numaralandırın. $r$, saat yönünün tersine $120$ derecelik dönme, $s$ de 1 numaralı yerden geçen düşey eksene göre yansıma olsun. @fig:grp-compose-symmetries içindeki resim önce $r$'yi, sonra $s$'yi uygular. Sonuç, 2 numaralı yerdeki köşeyi yerinde bırakır ve öbür ikisinin yerini değiştirir. Yani $sr$, 2 numaralı yerden geçen eksene göre yansımadır.
 
 ::: figure fig:grp-compose-symmetries {fig=a3-grp-compose-symmetries width=0.95}
-Bir dönmeyi izleyen yansıma bir yansımadır. Üst satır: $120$ derecelik $r$ dönmesi, sonra sabit dikey eksene göre $s$ yansıması. Alt satır: 2 numaralı yerden geçen eksene göre yansıma aynı üçgeni tek adımda verir, yani $sr$ bu yansımadır. $r^2 s$'ye eşittir.
+Bir dönmeyi izleyen yansıma bir yansımadır. Üst satır: $120$ derecelik $r$ dönmesi, sonra sabit düşey eksene göre $s$ yansıması. Alt satır: 2 numaralı yerden geçen eksene göre yansıma aynı üçgeni tek adımda verir, yani $sr$ bu yansımadır. $r^2 s$'ye eşittir.
 :::
 
 Öbür sıra farklı bir simetri verir. Önce $s$, 2 ve 3 numaralı yerlerdeki köşelerin yerini değiştirir; sonra $r$ döndürür. 3'ten başlayan köşe $s$'den sonra 2 numaralı yerdedir ve $r$ onu 3 numaralı yere taşır. 1 numaralı köşe 2 numaralı yere, 2 numaralı köşe 1 numaralı yere gider. Yani $rs$, 3 numaralı köşeyi sabit bırakır ve 3 numaralı yerden geçen eksene göre yansımadır. Böylece $rs \neq sr$: hareketlerin sırası önemlidir.

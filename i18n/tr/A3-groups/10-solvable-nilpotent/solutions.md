@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:solv-nilpotent
 1. Alt merkezî seri $D_4 \supseteq \{e, r^2\} \supseteq \{e\}$ olur. Üst merkezî seri $\{e\} \subseteq \{e, r^2\} \subseteq D_4$ olur, çünkü $D_4/\{e, r^2\}$ mertebesi 4 olan değişmeli bir gruptur.
-2. $\gamma_2 = S_4' = A_4$. $\gamma_3 = [S_4, A_4]$ alt grubu $S_4$ içinde normaldir ve $A_4$ içinde yer alır. $[(1\ 2), (1\ 2\ 3)]$ 3-devirini içerir, bu yüzden $S_4$ içinde eşlenik olan bütün 3-devirleri içerir ve $\gamma_3 = A_4$ olur. Seri hiçbir zaman $\{e\}$'ye ulaşmaz, bu yüzden $S_4$ nilpotent değildir.
+2. $\gamma_2 = S_4' = A_4$. $\gamma_3 = [S_4, A_4]$ alt grubu $S_4$ içinde normaldir ve $A_4$ içinde yer alır. $[(1\ 2), (1\ 2\ 3)]$ 3-devrini içerir, bu yüzden $S_4$ içinde eşlenik olan bütün 3-devirleri içerir ve $\gamma_3 = A_4$ olur. Seri hiçbir zaman $\{e\}$'ye ulaşmaz, bu yüzden $S_4$ nilpotent değildir.
 3. $16 = 2^4$ olduğu için @ex:solv-dihedral örneğine göre $D_{16}$'nın sınıfı 4'tür.
 :::
 
@@ -67,7 +67,7 @@ Sınıf ancak ve ancak $\gamma_2 = G' = \{e\}$ ise, yani $G$ değişmeli ise en 
 :::
 
 ::: solution exr:solv-dihedral
-@ex:solv-dihedral örneğinden önceki hesaplara göre $D_n$'nin her komütatörü $r^2$'nin bir kuvvetidir ve $[r, s] = r^2$'dir. Yani $D_n' = \langle r^2 \rangle$. $n$ tek ise $r^2$, $\langle r \rangle$'yi üretir ve $|D_n'| = n$ olur. $n$ çift ise $|D_n'| = n/2$ olur. $D_n'$ devirlidir, bu yüzden $D_n'' = \{e\}$ olur. $n \geq 3$ için $D_n$ değişmeli olmadığından $D_n' \neq \{e\}$ olur ve türetilmiş uzunluk 2'dir.
+@ex:solv-dihedral örneğinden önceki hesaplara göre $D_n$'nin her komütatörü $r^2$'nin bir kuvvetidir ve $[r, s] = r^2$'dir. Yani $D_n' = \langle r^2 \rangle$. $n$ tek sayı ise $r^2$, $\langle r \rangle$'yi üretir ve $|D_n'| = n$ olur. $n$ çift ise $|D_n'| = n/2$ olur. $D_n'$ devirlidir, bu yüzden $D_n'' = \{e\}$ olur. $n \geq 3$ için $D_n$ değişmeli olmadığından $D_n' \neq \{e\}$ olur ve türetilmiş uzunluk 2'dir.
 :::
 
 ::: solution exr:solv-p2q
@@ -77,18 +77,18 @@ Sınıf ancak ve ancak $\gamma_2 = G' = \{e\}$ ise, yani $G$ değişmeli ise en 
 
 ::: solution exr:solv-s4-series
 1. Bir transpozisyonun tersi kendisidir, bu yüzden $[(1\ 2), (1\ 3)] = ((1\ 2)(1\ 3))^2$ olur. $(1\ 2)(1\ 3)$ çarpımı bir 3-devirdir ve karesi de öyledir. Bir komütatörün eşleniği bir komütatördür ve bütün 3-devirler $S_4$ içinde eşleniktir, bu yüzden $S_4'$ bütün 3-devirleri içerir. Bunlar $A_4$'ü üretir (@prop:alt-three-cycles-generate), yani $A_4 \subseteq S_4'$. $S_4/A_4$ değişmeli olduğu için $S_4' \subseteq A_4$ olur.
-2. İki çift permütasyonun komütatörü çifttir ve kısa bir hesap $[(1\ 2\ 3), (1\ 2\ 4)]$'ün iki ayrık transpozisyonun çarpımı olduğunu gösterir. $A_4/V$ mertebesi 3 olan değişmeli bir gruptur, bu yüzden $A_4' \subseteq V$ olur. @lem:solv-derived-normal lemmasını $S_4$'ün elemanlarıyla eşlemeye uygularsak $A_4'$'nin $S_4$ içinde normal olduğunu buluruz, bu yüzden iki ayrık transpozisyonun üç çarpımını da içerir. Dolayısıyla $A_4' = V$.
+2. İki çift permütasyonun komütatörü çift permütasyondur ve kısa bir hesap $[(1\ 2\ 3), (1\ 2\ 4)]$'ün iki ayrık transpozisyonun çarpımı olduğunu gösterir. $A_4/V$ mertebesi 3 olan değişmeli bir gruptur, bu yüzden $A_4' \subseteq V$ olur. @lem:solv-derived-normal lemmasını $S_4$'ün elemanlarıyla eşlemeye uygularsak $A_4'$'nin $S_4$ içinde normal olduğunu buluruz, bu yüzden iki ayrık transpozisyonun çarpımı olan üç elemanın hepsini içerir. Dolayısıyla $A_4' = V$.
 :::
 
 ::: solution exr:solv-heisenberg-class
 1. Tümevarımla: $(na, nb + \binom{n}{2} ac, nc)(a, b, c) = ((n+1)a, (n+1)b + (\binom{n}{2} + n) ac, (n+1)c)$ ve $\binom{n}{2} + n = \binom{n+1}{2}$.
-2. $n = p$ tek ise $p$, $\binom{p}{2} = p(p-1)/2$'yi böler, bu yüzden her $x$ için $x^p = e$ olur.
+2. $n = p$ tek sayı ise $p$, $\binom{p}{2} = p(p-1)/2$'yi böler, bu yüzden her $x$ için $x^p = e$ olur.
 3. $H_2$ içinde $(1, 0, 1)^2 = (0, 1, 0) \neq e$ olur, bu yüzden $(1, 0, 1)$'in mertebesi 4'tür. Mertebesi 4 olan elemanlar $(1, b, 1)$ biçimindedir ve iki tanedir. Değişmeli olmayan ve mertebesi 4 olan tam iki elemanı bulunan 8 mertebeli grup $D_4$'tür, çünkü $Q_8$'in altı tane vardır.
 :::
 
 ::: solution exr:solv-upper-d8
-1. $r^j$, $s$ ile ancak ve ancak $r^{2j} = e$ ise, yani $j = 0$ ya da $j = 4$ ise değişir. Hiçbir yansıma merkezde değildir, çünkü $r \, r^j s = r^{j+1} s$ ile $r^j s \, r = r^{j-1} s$ birbirinden farklıdır.
-2. $D_8/\{e, r^4\}$ mertebesi 8 olan bir dihedral gruptur ve merkezi $r^2$'nin görüntüsü tarafından üretilir, bu yüzden $Z_2 = \langle r^2 \rangle$ olur ve mertebesi 4'tür. $D_8/\langle r^2 \rangle$ bölümünün mertebesi 4'tür, bu yüzden değişmelidir ve $Z_3 = D_8$ olur.
+1. $r^j$, $s$ ile ancak ve ancak $r^{2j} = e$ ise, yani $j = 0$ ya da $j = 4$ ise değişmelidir. Hiçbir yansıma merkezde değildir, çünkü $r \, r^j s = r^{j+1} s$ ile $r^j s \, r = r^{j-1} s$ birbirinden farklıdır.
+2. $D_8/\{e, r^4\}$ mertebesi 8 olan bir dihedral gruptur ve merkezi $r^2$'nin görüntüsü tarafından üretilir, bu yüzden $Z_2 = \langle r^2 \rangle$ olur ve mertebesi 4'tür. $D_8/\langle r^2 \rangle$ bölüm grubunun mertebesi 4'tür, bu yüzden değişmelidir ve $Z_3 = D_8$ olur.
 3. Alt merkezî seri $D_8 \supseteq \langle r^2 \rangle \supseteq \langle r^4 \rangle \supseteq \{e\}$ olur. İki seri aynı alt grupları ters sırayla kullanır.
 :::
 
@@ -106,7 +106,7 @@ Sınıf ancak ve ancak $\gamma_2 = G' = \{e\}$ ise, yani $G$ değişmeli ise en 
 
 ::: solution exr:solv-series-proof
 1. $H \cap G_{i+1} = (H \cap G_i) \cap G_{i+1}$ ve $G_{i+1}$, $G_i$ içinde normaldir, bu yüzden $H \cap G_i$ içinde de normaldir. $H \cap G_i \to G_i/G_{i+1}$, $x \mapsto x G_{i+1}$ dönüşümü çekirdeği $H \cap G_{i+1}$ olan bir homomorfizmadır. Birinci izomorfizma teoremine göre $(H \cap G_i)/(H \cap G_{i+1})$, görüntüsüne, yani değişmeli bir grubun bir alt grubuna izomorftur.
-2. $N$ normal olduğu için $G_i N$ bir alt gruptur. $g \in G_i$ için $g G_{i+1} N g^{-1} = G_{i+1} N$ olur ve $N$'nin elemanları $G_{i+1}N$ içindedir, bu yüzden $G_{i+1}N$, $G_i N$ içinde normaldir. Karşılık ve üçüncü izomorfizma teoremlerine göre $(G_i N/N)/(G_{i+1}N/N) \cong G_i N / G_{i+1} N$ olur. $G_i \to G_i N/G_{i+1} N$, $g \mapsto g G_{i+1} N$ dönüşümü örtendir ve çekirdeği $G_{i+1}$'i içerir, bu yüzden çarpan $G_i/G_{i+1}$'in bir bölümüdür ve değişmelidir.
+2. $N$ normal olduğu için $G_i N$ bir alt gruptur. $g \in G_i$ için $g G_{i+1} N g^{-1} = G_{i+1} N$ olur ve $N$'nin elemanları $G_{i+1}N$ içindedir, bu yüzden $G_{i+1}N$, $G_i N$ içinde normaldir. Karşılık ve üçüncü izomorfizma teoremlerine göre $(G_i N/N)/(G_{i+1}N/N) \cong G_i N / G_{i+1} N$ olur. $G_i \to G_i N/G_{i+1} N$, $g \mapsto g G_{i+1} N$ dönüşümü örtendir ve çekirdeği $G_{i+1}$'i içerir, bu yüzden çarpan $G_i/G_{i+1}$'in bir bölüm grubudur ve değişmelidir.
 :::
 
 ::: solution exr:solv-order-p-cubed
@@ -128,14 +128,14 @@ $|G| = p_1^{a_1} \cdots p_k^{a_k}$ ve $e_j \leq a_j$ olmak üzere $d = p_1^{e_1}
 ::: solution exr:solv-below-sixty
 1. Üç farklı asalın çarpımları $30 = 2 \cdot 3 \cdot 5$, $42 = 2 \cdot 3 \cdot 7$, sonra $66$ ve daha büyükleridir; bir de $2^2 \cdot 3 \cdot 5 = 60$ vardır. Yani mertebeler 30 ve 42'dir.
 2. $n_3$, 10'u böler ve $1 \bmod 3$'tür, bu yüzden $n_3 \in \{1, 10\}$ olur ve $n_5 \in \{1, 6\}$ olur. $n_3 = 10$ ve $n_5 = 6$ ise $G$'nin mertebesi 3 olan $20$ ve mertebesi 5 olan $24$ elemanı olur, bu da 30'dan fazladır. Yani bir Sylow alt grubu $N$ normaldir ve mertebesi 3 ya da 5'tir. O zaman $G/N$'nin mertebesi 10 ya da 6'dır, bu yüzden çözülebilirdir (@cor:solv-pq) ve $G$ çözülebilirdir (@thm:solv-closure).
-3. $n_7$, 6'yı böler ve $1 \bmod 7$'dir, bu yüzden $n_7 = 1$ olur. Mertebesi 7 olan normal alt grubun bölümünün mertebesi 6'dır ve $G$ çözülebilirdir.
+3. $n_7$, 6'yı böler ve $1 \bmod 7$'dir, bu yüzden $n_7 = 1$ olur. Mertebesi 7 olan normal alt gruba göre bölüm grubunun mertebesi 6'dır ve $G$ çözülebilirdir.
 4. 60'tan küçük bir mertebe 1, bir asal kuvveti, $p^a q^b$ çarpımı, 30 ya da 42'dir. Asal kuvvet mertebeli gruplar nilpotenttir, bu yüzden çözülebilirdir. Burnside $p^a q^b$'yi kapsar, 2. ve 3. maddeler 30 ile 42'yi kapsar.
 :::
 
 ::: solution exr:solv-burnside-proof
 1. $z$'nin merkezleyeni $Q$'yu içerir, bu yüzden $z$'nin sınıfının büyüklüğü $[G : C_G(z)]$, $[G : Q] = p^a$'yı böler.
 2. Sınıfın bir elemanı varsa $z \in Z(G)$ olur, yani $Z(G) \neq \{e\}$. Ya $Z(G) \neq G$ olur ve $\{e\}$ ile $G$ dışında bir normal alt grup elde ederiz, ya da $G$ mertebesi asal olmayan değişmeli bir gruptur. İki durumda da $G$ basit değildir. Sınıfın $p^k > 1$ elemanı varsa lemma uygulanır.
-3. $|G|$ üzerinden tümevarım. $a = 0$ ya da $b = 0$ ise $G$ bir $p$-grubu ya da bir $q$-grubudur ve nilpotenttir, dolayısıyla çözülebilirdir. Aksi hâlde $G$, 2. maddeye göre basit değildir, bu yüzden $\{e\}$ ve $G$ dışında bir normal alt grubu $N$ vardır. $N$ ve $G/N$ iki grubun da mertebeleri $p^{a'} q^{b'}$ biçiminde ve daha küçüktür, bu yüzden tümevarımla çözülebilirdirler ve @thm:solv-closure teoreminin 3. maddesine göre $G$ çözülebilirdir.
+3. $|G|$ üzerinden tümevarım. $a = 0$ ya da $b = 0$ ise $G$ bir $p$-grubu ya da bir $q$-grubudur ve nilpotenttir, dolayısıyla çözülebilirdir. Aksi hâlde $G$, 2. maddeye göre basit değildir, bu yüzden $\{e\}$ ve $G$ dışında bir normal alt grubu $N$ vardır. $N$ ve $G/N$ gruplarının ikisinin de mertebeleri $p^{a'} q^{b'}$ biçiminde ve daha küçüktür, bu yüzden tümevarımla çözülebilirdirler ve @thm:solv-closure teoreminin 3. maddesine göre $G$ çözülebilirdir.
 :::
 
 ::: solution exr:solv-hall
@@ -146,6 +146,6 @@ $|G| = p_1^{a_1} \cdots p_k^{a_k}$ ve $e_j \leq a_j$ olmak üzere $d = p_1^{e_1}
 
 ::: solution exr:solv-twice-odd
 1. Cauchy teoremine göre (@thm:act-cauchy) $G$'nin mertebesi 2 olan bir $t$ elemanı vardır. $t$ ile soldan çarpmanın sabit noktası yoktur, çünkü $tx = x$ olursa $t = e$ olur, ve mertebesi 2'dir. Bu yüzden $2m$ elemanı $\{x, tx\}$ biçiminde $m$ çifte ayırır ve $m$ ayrık transpozisyonun çarpımıdır.
-2. $m$ tek olduğu için $t$'nin etkisi tek permütasyondur. Etkinin işareti $G \to \{\pm 1\}$ örten bir homomorfizmadır ve çekirdeği indeksi 2 olan, yani mertebesi $m$ olan normal bir alt gruptur.
-3. Çekirdeğin mertebesi $m$ tektir, bu yüzden @thm:solv-feit-thompson teoremine göre çözülebilirdir. Bölümün mertebesi 2'dir. @thm:solv-closure teoreminin 3. maddesine göre $G$ çözülebilirdir.
+2. $m$ tek sayı olduğu için $t$'nin etkisi tek permütasyondur. Etkinin işareti $G \to \{\pm 1\}$ örten bir homomorfizmadır ve çekirdeği indeksi 2 olan, yani mertebesi $m$ olan normal bir alt gruptur.
+3. Çekirdeğin mertebesi olan $m$ tek sayıdır, bu yüzden @thm:solv-feit-thompson teoremine göre çözülebilirdir. Bölüm grubunun mertebesi 2'dir. @thm:solv-closure teoreminin 3. maddesine göre $G$ çözülebilirdir.
 :::

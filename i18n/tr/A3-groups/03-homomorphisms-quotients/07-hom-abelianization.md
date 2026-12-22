@@ -14,7 +14,7 @@ $S_3$ değişmeli değildir ama $S_3/A_3$ bölümü değişmelidir. $D_4$ deği�
 Bir $G$ grubunun $a$ ve $b$ elemanları için $[a, b] = aba^{-1}b^{-1}$ elemanına bu iki elemanın **komütatör**ü (commutator) denir. Bütün komütatörlerin ürettiği $G'$ alt grubuna $G$'nin **komütatör alt grubu** (commutator subgroup) denir. $G/G'$ bölümüne $G$'nin **değişmelileştirme**si (abelianization) denir.
 :::
 
-Komütatör, $a$ ve $b$'nin değişme durumundan ne kadar uzak olduğunu ölçer: $ab = [a, b]\,ba$ olduğundan ancak ve ancak $[a, b] = e$ ise $ab = ba$ olur. Bir grup, ancak ve ancak $G' = \{e\}$ ise değişmelidir. Bir komütatörün tersi bir komütatördür, $[a, b]^{-1} = [b, a]$, ama iki komütatörün çarpımı komütatör olmak zorunda değildir. Bu yüzden $G'$, üretilen bir alt grup olarak tanımlanır.
+Komütatör, $a$ ve $b$'nin değişmeli olmaktan ne kadar uzak olduğunu ölçer: $ab = [a, b]\,ba$ olduğundan ancak ve ancak $[a, b] = e$ ise $ab = ba$ olur. Bir grup, ancak ve ancak $G' = \{e\}$ ise değişmelidir. Bir komütatörün tersi bir komütatördür, $[a, b]^{-1} = [b, a]$, ama iki komütatörün çarpımı komütatör olmak zorunda değildir. Bu yüzden $G'$, üretilen bir alt grup olarak tanımlanır.
 
 ::: example ex:hom-commutators (Komütatör alt grupları)
 1. $S_3$ içinde $[(1\ 2), (1\ 3)] = (1\ 2)(1\ 3)(1\ 2)(1\ 3) = (1\ 3\ 2)(1\ 3\ 2) = (1\ 2\ 3)$. Demek ki $S_3'$, $A_3$'ü içerir. Her komütatör çifttir, çünkü $\operatorname{sgn}[a, b] = \operatorname{sgn} a \operatorname{sgn} b \operatorname{sgn} a \operatorname{sgn} b = 1$. Böylece $S_3' = A_3$.

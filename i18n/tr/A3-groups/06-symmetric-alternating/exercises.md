@@ -16,12 +16,12 @@ Her permütasyonu ayrık devirlerin çarpımı olarak yazın ve mertebesini ve i
 
 ::: exercise exr:alt-classes-s4 {level=1}
 1. $S_4$ grubunun beş eşlenik sınıfının büyüklüklerini bulmak için @prop:alt-class-size sonucunu kullanın ve toplamlarının 24 ettiğini kontrol edin.
-2. $S_4$ içinde $(1\ 2\ 3\ 4)$ elemanının merkezleyeninin mertebesini bulun ve elemanlarını sıralayın.
+2. $S_4$ içinde $(1\ 2\ 3\ 4)$ elemanının merkezleyeninin mertebesini bulun ve elemanlarını listeleyin.
 :::
 
 ::: exercise exr:alt-sign-cycle-type {level=1}
-1. $S_6$ grubunun devir tiplerini sıralayın ve hangilerinin çift olduğunu söyleyin.
-2. Mertebesi tek olan bir permütasyonun çift olduğunu gösterin.
+1. $S_6$ grubunun devir tiplerini listeleyin ve hangilerinin çift olduğunu söyleyin.
+2. Mertebesi tek sayı olan bir permütasyonun çift olduğunu gösterin.
 3. Her çift permütasyonun mertebesi tek midir? Bir ispat ya da bir örnek verin.
 :::
 
@@ -34,20 +34,20 @@ On beş bulmacasının her tahtasında taşlar anlatıldığı gibi yerleştiril
 :::
 
 ::: exercise exr:alt-s6-counts {level=2}
-1. $S_6$ grubunun on bir devir tipini, sınıflarının büyüklükleriyle birlikte sıralayın ve büyüklüklerin toplamının 720 ettiğini kontrol edin.
+1. $S_6$ grubunun on bir devir tipini, sınıflarının büyüklükleriyle birlikte listeleyin ve büyüklüklerin toplamının 720 ettiğini kontrol edin.
 2. $A_6$ grubunun sınıflarını ve büyüklüklerini bulun ve toplamlarının 360 ettiğini kontrol edin.
 :::
 
 ::: exercise exr:alt-max-order-s10 {level=2}
-1. $S_{10}$ grubunun bir elemanının en büyük mertebesini ve bu mertebeye sahip bir eleman bulun.
-2. $A_{10}$ grubunun bir elemanının en büyük mertebesini bulun.
+1. $S_{10}$ grubunun elemanlarının mertebelerinin en büyüğünü ve mertebesi bu olan bir eleman bulun.
+2. $A_{10}$ grubunun elemanlarının mertebelerinin en büyüğünü bulun.
 :::
 
 ::: exercise exr:alt-conjugators {level=2}
 $\tau = (1\ 2\ 3)(4\ 5)$ ve $\rho = (2\ 5\ 4)(1\ 3)$ olsun.
 
 1. $\sigma\tau\sigma^{-1} = \rho$ olan $\sigma \in S_5$ permütasyonlarının bir $\sigma_0 C_{S_5}(\tau)$ sol yan kümesi oluşturduğunu ve bunların 6 tane olduğunu gösterin.
-2. Bunları sıralayın ve kaçının çift olduğunu söyleyin.
+2. Bunları listeleyin ve kaçının çift olduğunu söyleyin.
 :::
 
 ::: exercise exr:alt-two-generators {level=2}
@@ -60,7 +60,7 @@ $c$ bir $k$-devir, $m$ bir tam sayı ve $d = \gcd(k, m)$ olsun.
 
 1. $c^m$ elemanının, uzunluğu $k/d$ olan $d$ tane ayrık devrin çarpımı olduğunu gösterin.
 2. Hangi $m$ değerleri için $c^m$ yine bir $k$-devirdir?
-3. $k$ tek olduğunda bir $k$-devrin bir permütasyonun karesi olduğunu gösterin. Bir transpozisyon bir permütasyonun karesi midir?
+3. $k$ tek sayı olduğunda bir $k$-devrin bir permütasyonun karesi olduğunu gösterin. Bir transpozisyon bir permütasyonun karesi midir?
 :::
 
 ::: exercise exr:alt-compute {level=2 compute=true}
@@ -100,7 +100,7 @@ $S_4$ grubunun bütün normal alt gruplarını bulun. $1, 3, 8, 6, 6$ sınıf b�
 :::
 
 ::: exercise exr:alt-icosahedron-a5 {level=3}
-Yirmiyüzlünün karşılıklı ayrıtlarının orta noktalarından geçen 15 eksen, birbirine dik 5 eksen üçlüsüne ayrılır. Bu olguyu verilmiş kabul edin. $I$, yirmiyüzlünün dönme grubu olsun.
+Yirmiyüzlünün karşılıklı ayrıtlarının orta noktalarından geçen 15 eksen, eksenleri birbirine dik olan 5 üçlüye ayrılır. Bu olguyu verilmiş kabul edin. $I$, yirmiyüzlünün dönme grubu olsun.
 
 1. $I$ grubunun 5 üçlü üzerinde etki ettiğini ve bir köşe ekseni çevresinde $2\pi/5$ kadar dönmenin bunları bir 5-devir olarak permüte ettiğini gösterin.
 2. $I$ grubunun basit olmasını kullanarak, bu etkinin görüntüsü $A_5$ içinde olan, birebir bir $I \to S_5$ homomorfizması verdiğini gösterin.

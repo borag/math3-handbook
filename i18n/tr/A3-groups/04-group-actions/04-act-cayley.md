@@ -50,7 +50,7 @@ $n = 2$ için bu, $[G : K] \leq 2 = [G : H]$ verir, yani $K = H$ olur ve @prop:h
 $G$ sonlu bir grup ve $p$, $|G|$'yi bölen en küçük asal olsun. $G$ içinde indeksi $p$ olan her alt grup normaldir.
 :::
 
-İspat @exr:act-smallest-prime-proof alıştırmasındadır: $[H : K]$'yi bölen asalları $(p - 1)!$'i bölen asallarla karşılaştırın. $p$ üzerindeki koşul gereklidir. $S_4$ içinde bir karenin simetrilerinden oluşan $D_4$ alt grubunun indeksi 3'tür ama normal değildir. $S_4$'ün böyle üç alt grubu vardır, dört köşeyi iki köşegen olacak biçimde eşlemenin her yolu için bir tane. Burada 24'ü bölen en küçük asal 3 değil, 2'dir.
+İspat @exr:act-smallest-prime-proof alıştırmasındadır: $[H : K]$'yi bölen asalları $(p - 1)!$'i bölen asallarla karşılaştırın. $p$ üzerindeki koşul gereklidir. $S_4$ içinde bir karenin simetrilerinden oluşan $D_4$ alt grubunun indeksi 3'tür ama normal değildir. $S_4$'ün böyle üç alt grubu vardır, dört köşeyi iki köşegen olacak biçimde ikişerli ayırmanın her yolu için bir tane. Burada 24'ü bölen en küçük asal 3 değil, 2'dir.
 
 ::: example ex:act-order-15 (İndeksi 3 olan bir alt grup)
 $G$'nin mertebesi 15 olsun ve $H$, mertebesi 5 olan, yani indeksi 3 olan bir alt grup olsun. 15'i bölen en küçük asal 3'tür, bu yüzden $H$ normaldir. Bölüm 5 böyle bir $H$'nin var olduğunu, Bölüm 12 ise mertebesi 15 olan her grubun devirli olduğunu gösterir.

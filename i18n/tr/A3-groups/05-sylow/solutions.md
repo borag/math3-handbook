@@ -23,7 +23,7 @@ reviewed_by: ""
 
 ::: answer chk:syl-conjugacy
 1. Mertebesi 7 olan bir alt grubun eşleniği de mertebesi 7 olan bir alt gruptur, bu yüzden alt grup bütün eşleniklerine eşittir. Bu aynı zamanda @cor:syl-normal-iff-unique sonucudur, çünkü 7, 21'i bölen en büyük 7 kuvvetidir.
-2. $48 = 16 \cdot 3$. Bu yüzden $n_2$, 3'ü böler ve tektir: $n_2 \in \{1, 3\}$. Ayrıca $n_3$, 16'yı böler ve 3 modülünde 1'e denktir: $n_3 \in \{1, 4, 16\}$.
+2. $48 = 16 \cdot 3$. Bu yüzden $n_2$, 3'ü böler ve tek sayıdır: $n_2 \in \{1, 3\}$. Ayrıca $n_3$, 16'yı böler ve 3 modülünde 1'e denktir: $n_3 \in \{1, 4, 16\}$.
 3. $n_3 = [G : N_G(P)]$, bu yüzden $|N_G(P)| = 24/4 = 6$.
 4. Kesişimleri her ikisinin de alt grubudur, bu yüzden mertebesi 5'i böler. Alt gruplar farklı olduğu için mertebe 5 değildir. Yani 1'dir.
 :::
@@ -50,9 +50,9 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:syl-small-groups
-1. @ex:syl-examples içindeki gibi: $n_2 = 3$ ve alt gruplar $\{e, (1\ 2)\}$, $\{e, (1\ 3)\}$, $\{e, (2\ 3)\}$'tür. $n_3 = 1$ ve alt grup $A_3$'tür. Burada 3, 3'ü böler ve tektir, 1 de 2'yi böler.
-2. $|D_5| = 10$. Sylow 2-alt grupları $i = 0, \dots, 4$ için $\{e, sr^i\}$'dir, yani $n_2 = 5$ olur; bu sayı 5'i böler ve tektir. Sylow 5-alt grubu $\langle r \rangle$'dir, yani $n_5 = 1$.
-3. $\mathbb{Z}/12$ devirlidir, bu yüzden her mertebe için bir alt grubu vardır. Sylow 2-alt grubu $\{0, 3, 6, 9\}$, Sylow 3-alt grubu $\{0, 4, 8\}$'dir.
+1. @ex:syl-examples içindeki gibi: $n_2 = 3$ ve alt gruplar $\{e, (1\ 2)\}$, $\{e, (1\ 3)\}$, $\{e, (2\ 3)\}$'tür. $n_3 = 1$ ve alt grup $A_3$'tür. Burada 3, 3'ü böler ve tek sayıdır, 1 de 2'yi böler.
+2. $|D_5| = 10$. Sylow 2-alt grupları $i = 0, \dots, 4$ için $\{e, sr^i\}$'dir, yani $n_2 = 5$ olur; bu sayı 5'i böler ve tek sayıdır. Sylow 5-alt grubu $\langle r \rangle$'dir, yani $n_5 = 1$.
+3. $\mathbb{Z}/12$ devirlidir, bu yüzden her mertebe için tek bir alt grubu vardır. Sylow 2-alt grubu $\{0, 3, 6, 9\}$, Sylow 3-alt grubu $\{0, 4, 8\}$'dir.
 :::
 
 ::: solution exr:syl-admissible-orders
@@ -89,18 +89,18 @@ $U(28) = \{1, 3, 5, 9, 11, 13, 15, 17, 19, 23, 25, 27\}$. $x^2 \equiv 1 \pmod{28
 :::
 
 ::: solution exr:syl-gl2-f3
-1. $U_2(\mathbb{F}_3)$, $b = 0, 1, 2$ için $\begin{bmatrix} 1 & b \\ 0 & 1 \end{bmatrix}$ matrislerinden oluşur. Kendi tersi olan $W$ yer değiştirme matrisiyle eşlemek hem satırları hem sütunları değiştirir, bu yüzden eşlenik, $b = 0, 1, 2$ için $\begin{bmatrix} 1 & 0 \\ b & 1 \end{bmatrix}$ matrislerinden oluşur.
+1. $U_2(\mathbb{F}_3)$, $b = 0, 1, 2$ için $\begin{bmatrix} 1 & b \\ 0 & 1 \end{bmatrix}$ matrislerinden oluşur. Kendi tersi olan $W$ yer değiştirme matrisiyle eşlemek hem satırların hem sütunların yerini değiştirir, bu yüzden eşlenik, $b = 0, 1, 2$ için $\begin{bmatrix} 1 & 0 \\ b & 1 \end{bmatrix}$ matrislerinden oluşur.
 2. 4 Sylow 3-alt grubunun her birinde mertebesi 3 olan 2 eleman vardır ve herhangi ikisi yalnızca $I$ içinde kesişir. Yani $G$'de mertebesi 3 olan 8 eleman vardır.
-3. $48 = 16 \cdot 3$, bu yüzden $n_2$, 3'ü böler ve tektir: $n_2 \in \{1, 3\}$. 3 değerine izin verilir.
+3. $48 = 16 \cdot 3$, bu yüzden $n_2$, 3'ü böler ve tek sayıdır: $n_2 \in \{1, 3\}$. 3 değerine izin verilir.
 :::
 
 ::: solution exr:syl-dihedral
-1. $|D_n| = 2n$ ve $n$ tektir. Mertebesi $p$'nin bir kuvveti olan her eleman bir dönmedir, çünkü yansımaların mertebesi 2'dir. Bu yüzden Sylow $p$-alt grupları devirli $\langle r \rangle$ grubunun içindedir ve bu grubun her mertebe için yalnızca bir alt grubu vardır. Yani $n_p = 1$. $2n$'yi bölen en büyük 2 kuvveti 2'dir ve $n$ yansımanın her biri mertebesi 2 olan bir $\{e, sr^i\}$ alt grubu verir.
+1. $|D_n| = 2n$ ve $n$ tek sayıdır. Mertebesi $p$'nin bir kuvveti olan her eleman bir dönmedir, çünkü yansımaların mertebesi 2'dir. Bu yüzden Sylow $p$-alt grupları devirli $\langle r \rangle$ grubunun içindedir ve bu grubun her mertebe için yalnızca bir alt grubu vardır. Yani $n_p = 1$. $2n$'yi bölen en büyük 2 kuvveti 2'dir ve $n$ yansımanın her biri mertebesi 2 olan bir $\{e, sr^i\}$ alt grubu verir.
 2. $|D_6| = 12 = 4 \cdot 3$. $r^3$ dönmesi her elemanla değişmelidir, çünkü $sr^3 = r^{-3}s = r^3 s$. Bu yüzden $i = 0, 1, 2$ için $\{e, r^3, sr^i, sr^{i+3}\}$ mertebesi 4 olan bir alt gruptur ve bunlar üç farklı alt gruptur. @thm:syl-third gereğince $n_2 \in \{1, 3\}$, yani $n_2 = 3$ olur. $[D_6 : N] = 3$ olduğundan $|N| = 4$ çıkar, bu yüzden her alt grup kendi normalleyenidir.
 :::
 
 ::: solution exr:syl-compute
-1. Her $n$ için ve `Primes(n)` içindeki her $p$ için `Admissible(n, p)` çağırın. $p = 2$ için en çok değer, yani 12, $n = 630 = 2 \cdot 315$ ve $n = 990 = 2 \cdot 495$ için görülür: tek kısımlar 315 ve 495'in 12'şer böleni vardır ve hepsi tektir, bu yüzden hepsine izin verilir.
+1. Her $n$ için ve `Primes(n)` içindeki her $p$ için `Admissible(n, p)` çağırın. $p = 2$ için en çok değer, yani 12, $n = 630 = 2 \cdot 315$ ve $n = 990 = 2 \cdot 495$ için görülür: tek kısımlar 315 ve 495'in 12'şer böleni vardır ve hepsi tek sayıdır, bu yüzden hepsine izin verilir.
 2. `Open(999)` 12 ile 992 arasında 92 mertebe döndürür. 60, 168, 360, 504 ve 660 mertebeleri bunların arasındadır.
 :::
 
@@ -141,7 +141,7 @@ $G$'nin mertebesi 132 olan basit bir grup olduğunu varsayın. O zaman $n_{11} \
 1. Sonlu bir $G$ grubu, @thm:act-cayley gereğince bir $G'$ permütasyon grubuna izomorftur. Bir izomorfizma alt grupları aynı mertebeli alt gruplara, eşlenikleri eşleniklere taşır. Bu yüzden $G'$ için her ifade $G$ için aynı ifadeyi verir.
 2. $S_p$ grubunun bir Sylow $p$-alt grubunun mertebesi $p$'dir, çünkü $p!$ sayısını bölen en büyük $p$ kuvveti $p$'dir. $S_p$ içinde mertebesi $p$ olan elemanlar $p$-devirleridir ve bunlardan $(p - 1)!$ tane vardır. Mertebesi $p$ olan her alt grup bunlardan $p - 1$ tanesini içerir ve böyle iki alt grup yalnızca $e$ içinde kesişir. Yani $n_p = (p - 1)!/(p - 1) = (p - 2)!$. @thm:syl-third gereğince $(p - 2)! \equiv 1 \pmod p$. $p - 1 \equiv -1$ ile çarpın: $(p - 1)! \equiv -1 \pmod p$.
 3. $\{1, \dots, p^2\}$ içindeki $p$'nin katları $p, 2p, \dots, p \cdot p$'dir. Her biri bir $p$ çarpanı verir ve sonuncusu olan $p^2$ bir tane daha verir. Diğerleri Öklid lemması gereğince $p$ ile aralarında asaldır. Yani kuvvet $p^{p + 1}$'dir.
-4. $c_i$ ayrık blokları hareket ettirir, bu yüzden değişmelidirler ve $0 \leq a_i < p$ için $c_1^{a_1} \cdots c_p^{a_p}$ çarpımları farklıdır. Bunlar her bloğu sabit tutan, mertebesi $p^p$ olan bir $C$ alt grubunu oluşturur. $t$ permütasyonu $i$ bloğunu devirli olarak $i + 1$ bloğuna taşır ve $t c_i t^{-1} = c_{i+1}$, bu yüzden $tCt^{-1} = C$. $0 < j < p$ için $t^j$ kuvvetleri her bloğu hareket ettirir, bu yüzden $C$ içinde değildir. Dolayısıyla $C, tC, \dots, t^{p-1}C$ yan kümeleri farklıdır ve $t$, $C$'yi normallediği ve $t^p = e$ olduğu için $C \langle t \rangle = \bigcup_j t^j C$ bir alt gruptur. Mertebesi $p \cdot p^p = p^{p+1}$'dir ve 3. madde gereğince bu bir Sylow $p$-alt grubunun mertebesidir.
+4. $c_i$ ayrık blokları hareket ettirir, bu yüzden değişmelidirler ve $0 \leq a_i < p$ için $c_1^{a_1} \cdots c_p^{a_p}$ çarpımları farklıdır. Bunlar her bloğu kendisine götüren, mertebesi $p^p$ olan bir $C$ alt grubunu oluşturur. $t$ permütasyonu $i$ bloğunu devirli olarak $i + 1$ bloğuna taşır ve $t c_i t^{-1} = c_{i+1}$, bu yüzden $tCt^{-1} = C$. $0 < j < p$ için $t^j$ kuvvetleri her bloğu hareket ettirir, bu yüzden $C$ içinde değildir. Dolayısıyla $C, tC, \dots, t^{p-1}C$ yan kümeleri farklıdır ve $t$, $C$'yi normallediği ve $t^p = e$ olduğu için $C \langle t \rangle = \bigcup_j t^j C$ bir alt gruptur. Mertebesi $p \cdot p^p = p^{p+1}$'dir ve 3. madde gereğince bu bir Sylow $p$-alt grubunun mertebesidir.
 :::
 
 ::: solution exr:syl-wielandt-general

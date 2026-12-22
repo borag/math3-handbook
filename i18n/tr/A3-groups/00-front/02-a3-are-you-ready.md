@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandığı becerileri denetler. 15 soru içerir. Soruları bilgisayar kullanmadan, kurşun kalemle çözün. Çoğu kişinin yaklaşık 40 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:a3-answers kısmındadır ve her cevap, o beceriyi öğreten F1 ya da A1 kısmının adını verir.
 
-12 ya da daha fazla soruya doğru cevap verirseniz Bölüm 1'den başlayın. Bir soruyu yapamazsanız, bu kitabın o soruyu gerektiren bölümüne gelmeden önce cevabında adı geçen kısmı okuyun. 1 ile 4 arası ve 7 ile 11 arası sorular Bölüm 1'den başlayarak gerekir. Soru 5 ve 6, Bölüm 4 ve 5 için gerekir. Soru 12 ile 15 arası, Bölüm 1, 3 ve 6 için gerekir; soru 7 de Bölüm 8 için yeniden gerekir.
+12 ya da daha fazla soruya doğru cevap verirseniz Bölüm 1'den başlayın. Bir soruyu yapamazsanız, bu kitabın o soruyu gerektiren bölümüne gelmeden önce cevabında adı geçen kısmı okuyun. Soru 1-4 ve 7-11, Bölüm 1'den başlayarak gerekir. Soru 5 ve 6, Bölüm 4 ve 5 için gerekir. Soru 12-15, Bölüm 1, 3 ve 6 için gerekir; soru 7 de Bölüm 8 için yeniden gerekir.
 
 ## Fonksiyonlar ve bağıntılar
 

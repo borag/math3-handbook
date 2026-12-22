@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$S_4$ grubunun 24 elemanını devir yapılarına göre sıralayın: birim eleman, 6 transpozisyon, ayrık iki transpozisyonun 3 çarpımı, 8 üç devir ve 6 dört devir (@fig:act-classes-s4). Eşleme bu yapıyı korur, çünkü $\sigma\tau\sigma^{-1}$, $\tau$'nun sayılarının $\sigma$ ile yeniden adlandırılmış hâlidir (@ex:hom-conjugate-permutations). Üstelik $S_4$'te aynı yapıya sahip iki permütasyon eşleniktir, çünkü bir $\sigma$, birinin sayılarını ötekinin sayılarına yeniden adlandırır. Yani beş kutu, $S_4$'ün kendi üzerinde eşlemeyle etki etmesinin yörüngeleridir ve boyutlarının toplamı 24 eder.
+$S_4$ grubunun 24 elemanını devir yapılarına göre ayırın: birim eleman, 6 transpozisyon, ayrık iki transpozisyonun 3 çarpımı, 8 tane 3-devir ve 6 tane 4-devir (@fig:act-classes-s4). Eşleme bu yapıyı korur, çünkü $\sigma\tau\sigma^{-1}$, $\tau$'nun sayılarının $\sigma$ ile yeniden adlandırılmış hâlidir (@ex:hom-conjugate-permutations). Üstelik $S_4$'te aynı yapıya sahip herhangi iki permütasyon eşleniktir, çünkü bir $\sigma$, birinin sayılarını ötekinin sayılarına yeniden adlandırır. Yani beş kutu, $S_4$'ün kendi üzerinde eşlemeyle etki etmesinin yörüngeleridir ve boyutlarının toplamı 24 eder.
 
 ::: figure fig:act-classes-s4 {fig=a3-act-classes-s4 width=0.95}
 $S_4$'ün elemanları eşlenik sınıflarında. Her sınıfın boyutu üstte, devir yapısı altta yazılıdır. $1, 6, 3, 8, 6$ boyutları 24'ü böler ve toplamları 24'tür.
@@ -19,12 +19,12 @@ $G$ kendi üzerinde eşleme ile etki etsin: $g \cdot x = gxg^{-1}$. $x$'in yör�
 $$ \operatorname{cl}(x) = \{ gxg^{-1} : g \in G \} . $$
 :::
 
-@prop:act-orbits-partition gereğince eşlenik sınıfları $G$'nin bir bölüntüsünü oluşturur. $x$'in sınıfı, ancak ve ancak $x$ her elemanla değişiyorsa, yani $x$ merkez $Z(G)$ içindeyse $\{x\}$ olur. Değişmeli bir grupta her sınıfın tek elemanı vardır.
+@prop:act-orbits-partition gereğince eşlenik sınıfları $G$'nin bir bölüntüsünü oluşturur. $x$'in sınıfı, ancak ve ancak $x$ her elemanla değişmeliyse, yani $x$ merkez $Z(G)$ içindeyse $\{x\}$ olur. Değişmeli bir grupta her sınıfın tek elemanı vardır.
 
 ::: definition def:act-centralizer (Merkezleyen ve normalleyen)
 $G$ bir grup olsun.
 
-1. $x \in G$ elemanının **merkezleyen**i (centralizer), $x$ ile değişen elemanların kümesi olan $C_G(x) = \{ g \in G : gx = xg \}$ kümesidir. Bu, eşleme altında $x$'in sabitleyenidir.
+1. $x \in G$ elemanının **merkezleyen**i (centralizer), $x$ ile değişmeli olan elemanların kümesi olan $C_G(x) = \{ g \in G : gx = xg \}$ kümesidir. Bu, eşleme altında $x$'in sabitleyenidir.
 2. Bir $H$ alt grubunun **normalleyen**i (normalizer), $N_G(H) = \{ g \in G : gHg^{-1} = H \}$ kümesidir. $G$ kendi alt gruplarının kümesi üzerinde eşlemeyle etki ederken bu, $H$'nin sabitleyenidir.
 :::
 
@@ -45,7 +45,7 @@ $G$ sonlu bir grup olsun.
 1. $D_4$ içinde, $r$ çeyrek dönüş olmak üzere, sınıflar $\{e\}$, $\{r^2\}$, $\{r, r^3\}$, $\{s, r^2 s\}$ ve $\{rs, r^3 s\}$'dir. Boyutlar $1, 1, 2, 2, 2$'dir. Örneğin $C_{D_4}(r) = \langle r \rangle$ indeksi 2 olan bir alt gruptur ve $rsr^{-1} = r^2 s$ olur (@sec:hom-automorphisms).
 2. $n$ tek iken $D_n$ içinde sınıflar şunlardır: $\{e\}$, $(n - 1)/2$ tane $\{r^k, r^{-k}\}$ çifti ve $n$ yansımanın hepsinden oluşan tek bir sınıf. $D_5$ için: $10 = 1 + 2 + 2 + 5$.
 3. $n$ çift iken $D_n$ içinde sınıflar şunlardır: $\{e\}$, $\{r^{n/2}\}$, $(n - 2)/2$ tane $\{r^k, r^{-k}\}$ çifti ve her biri $n/2$ yansımadan oluşan iki sınıf. $D_6$ için: $12 = 1 + 1 + 2 + 2 + 3 + 3$.
-4. $S_4$ içinde sınıflar @fig:act-classes-s4 içindeki resimde görülenlerdir. $(1\ 2\ 3)$'ün merkezleyeni $\langle (1\ 2\ 3) \rangle$'tür. İndeksi $24/3 = 8$ olur ve bu, üç devirler sınıfının boyutudur.
+4. $S_4$ içinde sınıflar @fig:act-classes-s4 içindeki resimde görülenlerdir. $(1\ 2\ 3)$'ün merkezleyeni $\langle (1\ 2\ 3) \rangle$'tür. İndeksi $24/3 = 8$ olur ve bu, 3-devirler sınıfının boyutudur.
 5. $S_4$ içinde $\langle (1\ 2\ 3\ 4) \rangle$'in normalleyeni, onu içeren $D_4$ kopyasıdır. Dolayısıyla bu devirli alt grubun $24/8 = 3$ eşleniği vardır. Bunların her biri, altı 4-devirden ikisini, yani bir 4-devri ve onun tersini içerir.
 :::
 
@@ -65,7 +65,7 @@ ve her $[G : C_G(x_i)]$ indeksi 1'den büyüktür ve $|G|$'yi böler.
 Sınıflar $G$'yi bölüntüler. Tek elemanlı sınıflar, $z \in Z(G)$ için $\{z\}$ sınıflarıdır ve $|Z(G)|$ terimini verir. $x_i$'nin sınıfı @prop:act-class-size gereğince $[G : C_G(x_i)]$ elemanlıdır ve $x_i$'nin seçimi gereğince bu sayı 1'den büyüktür.
 :::
 
-@fig:act-class-equation-bars içindeki resim iki sınıf denklemi çizer. $S_3$ için denklem $6 = 1 + 2 + 3$ olur: merkez aşikârdır, iki üç devir bir sınıf oluşturur ve üç transpozisyon bir sınıf oluşturur. Denklem, boyutlar üzerinde güçlü bir koşuldur; bunu sonraki sonuçlar ve @exr:act-order-p-cubed gösterir.
+@fig:act-class-equation-bars içindeki resim iki sınıf denklemi çizer. $S_3$ için denklem $6 = 1 + 2 + 3$ olur: merkez aşikârdır, iki tane 3-devir bir sınıf oluşturur ve üç transpozisyon bir sınıf oluşturur. Denklem, boyutlar üzerinde güçlü bir koşuldur; bunu sonraki sonuçlar ve @exr:act-order-p-cubed gösterir.
 
 ::: figure fig:act-class-equation-bars {fig=a3-act-class-equation-bars width=0.85}
 $D_6$ ve $S_4$ için sınıf denklemleri çubuklar olarak. Koyu parçalar merkezdir. $D_6$ için: $12 = 2 + 2 + 2 + 3 + 3$. $S_4$ için: $24 = 1 + 3 + 6 + 6 + 8$.
@@ -89,7 +89,7 @@ Yörüngeler $X$'i bölüntüler. Tek noktalı yörüngeler $X^P$'nin noktaları
 :::
 
 ::: proposition prop:act-p-group-center (Bir p-grubunun merkezi)
-$|P| > 1$ olan bir $p$-grubunun merkezi birden fazla elemanlıdır.
+$|P| > 1$ olan bir $P$ $p$-grubunun merkezi birden fazla elemanlıdır.
 :::
 
 ::: proof

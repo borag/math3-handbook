@@ -30,7 +30,7 @@ $D_5$, $\mathbb{Z}/10$ ve $\mathbb{Z}/2 \times \mathbb{Z}/5$ gruplarının merte
 :::
 
 ::: exercise exr:cls-order-nine {level=2}
-$G$, 9 mertebeli ve 9 mertebeli elemanı olmayan bir grup olsun. $G$'nin sınıf denklemini kullanmadan değişmeli olduğunu gösterin. $a \neq e$ ve $H = \langle a \rangle$ alın ve $H$'nin normal olduğunu göstermek için @cor:act-smallest-prime-index sonucunu kullanın. Sonra herhangi bir $b \in G$ ile eşlemenin $H$'nin mertebesi 3'ü bölen bir otomorfizması olduğunu ve $\operatorname{Aut}(H)$ grubunun mertebesinin 2 olduğunu gösterin.
+$G$, 9 mertebeli ve 9 mertebeli elemanı olmayan bir grup olsun. Sınıf denklemini kullanmadan $G$'nin değişmeli olduğunu gösterin. $a \neq e$ ve $H = \langle a \rangle$ alın ve $H$'nin normal olduğunu göstermek için @cor:act-smallest-prime-index sonucunu kullanın. Sonra herhangi bir $b \in G$ ile eşlemenin $H$'nin mertebesi 3'ü bölen bir otomorfizması olduğunu ve $\operatorname{Aut}(H)$ grubunun mertebesinin 2 olduğunu gösterin.
 :::
 
 ::: exercise exr:cls-order-21 {level=2}
@@ -61,7 +61,7 @@ Her maddede iki matrisin ürettiği grubu adlandırın ve mertebe profilini veri
 
 1. `All` içindeki 28 grup için `Profile`, `Center` ve `Subgroups` çıktılarını yazdırın ve çıktıyı @sec:cls-table kısmındaki tabloyla karşılaştırın.
 2. Aynı mertebeli her grup çifti için `Isomorphism` çalıştırın ve hiçbir izomorfizma bulmadığını kontrol edin.
-3. $U(21)$ için çarpım tablosunu oluşturun ve tablonun eşleştiği grubu bulmak için `Isomorphism` kullanın.
+3. $U(21)$ için çarpım tablosunu oluşturun ve `Isomorphism` kullanarak bunun gruplar tablosundaki hangi grupla eşleştiğini bulun.
 :::
 
 ::: exercise exr:cls-pq-choice {level=3}
@@ -69,11 +69,11 @@ $p < q$ asal sayılar olsun, $p \mid q - 1$ olsun ve $b$ ile $c$, $U(q)$ içinde
 :::
 
 ::: exercise exr:cls-abelian-p-cubed {level=3}
-$p$ bir asal olsun. $\mathbb{Z}/p^3$, $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ ve $(\mathbb{Z}/p)^3$ gruplarının her birinde $p x = 0$ koşulunu sağlayan $x$ elemanlarını sayın. Bu üç grubun ikişer ikişer izomorf olmadığı sonucuna varın ve $p^3$ mertebeli her değişmeli grubun bunlardan birine izomorf olduğunu göstermek için @thm:fab-structure teoremini kullanın.
+$p$ bir asal olsun. $\mathbb{Z}/p^3$, $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ ve $(\mathbb{Z}/p)^3$ gruplarının her birinde $p x = 0$ koşulunu sağlayan $x$ elemanlarını sayın. Bu üç grubun hiçbir ikisinin izomorf olmadığı sonucuna varın ve $p^3$ mertebeli her değişmeli grubun bunlardan birine izomorf olduğunu göstermek için @thm:fab-structure teoremini kullanın.
 :::
 
 ::: exercise exr:cls-dic3-order {level=3}
-$G = \langle a, x \mid a^6, \ x^2 = a^3, \ x a x^{-1} = a^{-1} \rangle$ olsun. $G$'nin her elemanının $0 \leq m < 6$ ve $0 \leq n \leq 1$ için $a^m x^n$ biçiminde olduğunu gösterin. $|G| = 12$ ve $G \cong \mathrm{Dic}_3$ olduğunu göstermek için @sec:cls-order-twelve kısmındaki $\mathrm{Dic}_3$ üzerine homomorfizmayı kullanın.
+$G = \langle a, x \mid a^6, \ x^2 = a^3, \ x a x^{-1} = a^{-1} \rangle$ olsun. $G$'nin her elemanının $0 \leq m < 6$ ve $0 \leq n \leq 1$ için $a^m x^n$ biçiminde olduğunu gösterin. $|G| = 12$ ve $G \cong \mathrm{Dic}_3$ olduğunu göstermek için @sec:cls-order-twelve kısmındaki $\mathrm{Dic}_3$'e örten homomorfizmayı kullanın.
 :::
 
 ::: exercise exr:cls-twelve-no-six {level=3}
@@ -85,7 +85,7 @@ $G$, dört Sylow 3-alt grubu olan 12 mertebeli bir grup olsun. @thm:cls-order-tw
 :::
 
 ::: exercise exr:cls-abelianization {level=3}
-12 mertebeli beş grubun her biri $G$ için komütatör alt grubu $G'$ ve @prop:hom-abelianization içindeki $G / G'$ bölümünü bulun. Beş bölümün $A_4$, $D_6$ ve $\mathrm{Dic}_3$ gruplarını birbirinden ayırdığını gösterin.
+12 mertebeli beş $G$ grubunun her biri için komütatör alt grubu $G'$ ve @prop:hom-abelianization içindeki $G / G'$ bölüm grubunu bulun. Beş bölüm grubunun $A_4$, $D_6$ ve $\mathrm{Dic}_3$ gruplarını birbirinden ayırdığını gösterin.
 :::
 
 ::: exercise exr:cls-sixteen-compute {level=3 compute=true}

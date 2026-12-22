@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bir $N$ alt grubu, her $g$ için $gNg^{-1} = N$ ise ya da sol ve sağ yan kümeleri aynıysa normaldir. Çekirdekler, merkezler ve indeksi 2 olan alt gruplar normaldir. Normal bir alt grubun normal alt grubu normal olmak zorunda değildir. Üreteçleri test etmek yeter (@alg:hom-normal-test).
 - Normal bir $N$ alt grubu için yan kümeler, $(aN)(bN) = abN$ kuralıyla bölüm grubunu oluşturur ve bu kural yalnızca $N$ normal olduğunda iyi tanımlıdır. Normal alt gruplar tam olarak çekirdeklerdir.
 - Birinci izomorfizma teoremi: $G/\ker \varphi \cong \operatorname{im} \varphi$ (@thm:hom-first-isomorphism). Böylece $\mathbb{R}/\mathbb{Z}$ çember grubudur, $\mathrm{GL}_n(\mathbb{R})/\mathrm{SL}_n(\mathbb{R}) \cong \mathbb{R}^{\times}$ olur, $S_n/A_n$'nin mertebesi 2'dir ve her devirli grup $\mathbb{Z}$ ya da $\mathbb{Z}/m$'dir.
-- İkinci teorem: $HN/N \cong H/(H \cap N)$, dolayısıyla $S_4/V \cong S_3$. Üçüncü teorem: $(G/K)/(N/K) \cong G/N$. Karşılık: $G/N$'nin alt grupları, $N$'yi içeren $G$ alt gruplarına karşılık gelir. İçerme, indeks ve normallik korunur.
+- İkinci teorem: $HN/N \cong H/(H \cap N)$, dolayısıyla $S_4/V \cong S_3$. Üçüncü teorem: $(G/K)/(N/K) \cong G/N$. Karşılık: $G/N$'nin alt grupları, $G$'nin $N$'yi içeren alt gruplarına karşılık gelir. Kapsama, indeks ve normallik korunur.
 - Komütatör alt grubu $G'$, $[a, b] = aba^{-1}b^{-1}$ komütatörleriyle üretilir. Normaldir, $G/N$ ancak ve ancak $G' \subseteq N$ ise değişmelidir ve $G/G'$ en büyük değişmeli bölümdür.
 - A2'deki bölüm uzayları, bir vektör uzayının toplamsal grubunun bölüm gruplarıdır ve skalerler korunur.
 
@@ -23,7 +23,7 @@ reviewed_by: ""
 | $\ker \varphi$ | bir homomorfizmanın çekirdeği | @sec:hom-homomorphisms |
 | $\operatorname{im} \varphi$ | bir homomorfizmanın görüntüsü | @sec:hom-homomorphisms |
 | $\operatorname{Aut}(G)$ | G'nin otomorfizmaları | @sec:hom-automorphisms |
-| $c_g$ | g ile eşleme, x'i g x g ters eşleyen fonksiyon | @sec:hom-automorphisms |
+| $c_g$ | g ile eşleme, x'i g x g ters elemanına götüren dönüşüm | @sec:hom-automorphisms |
 | $\operatorname{Inn}(G)$ | G'nin iç otomorfizmaları | @sec:hom-automorphisms |
 | $Z(G)$ | G'nin merkezi | @sec:hom-automorphisms |
 | $N \trianglelefteq G$ | N, G'nin normal alt grubudur | @sec:hom-normal |

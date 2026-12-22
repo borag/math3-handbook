@@ -33,7 +33,7 @@ $G$ grubunun bir $N$ alt grubu için aşağıdakiler denktir:
 ($4 \Rightarrow 1$) Bir $g'$ için $gN = Ng'$ olsun. $gN$ yan kümesi $g$ elemanını içerir, $Ng$ sağ yan kümesi de $g$ elemanını içerir. Sağ yan kümeler bir bölüntü oluşturur, bu yüzden $Ng' = Ng$ ve $gN = Ng$ olur. O zaman $N$ içindeki bir $n$ için, $N$ içindeki bir $n'$ ile $gn = n'g$ yazılır ve $gng^{-1} = n' \in N$ olur.
 :::
 
-Uygulamada kullanılacak olan 1. testtir. Bu test, $N$'nin $G$'nin tüm elemanlarıyla eşleme altında kapalı olduğunu söyler: normal bir alt grup, tam eşlenik sınıflarının birleşimidir. @fig:hom-conjugation içindeki resimde altıgenin $s$ yansımasının eşleniği $r^2 s$ olur, dolayısıyla $\langle s \rangle$, $D_6$ içinde normal değildir.
+Uygulamada kullanılacak olan 1. testtir. Bu test, $N$'nin $G$'nin tüm elemanlarıyla eşleme altında kapalı olduğunu söyler: normal bir alt grup, tam eşlenik sınıflarının birleşimidir. @fig:hom-conjugation içindeki resimde altıgenin $s$ yansımasının bir eşleniği $r^2 s$'dir, dolayısıyla $\langle s \rangle$, $D_6$ içinde normal değildir.
 
 ::: proposition prop:hom-kernel-normal (Çekirdekler normaldir)
 $\varphi : G \to H$ homomorfizmasının çekirdeği, $G$'nin normal bir alt grubudur.

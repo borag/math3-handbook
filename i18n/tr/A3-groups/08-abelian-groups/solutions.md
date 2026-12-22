@@ -67,7 +67,7 @@ Elemanter bölenler şöyledir: $\mathbb{Z}/6 \times \mathbb{Z}/12$ için $2, 4,
 :::
 
 ::: solution exr:fab-smith-two
-2\. satırdan 1. satırı çıkarmak $(4, 6)$ ve $(2, -2)$ satırlarını verir. Satırları değiştirin ve 2. satırdan yeni 1. satırın 2 katını çıkarın: satırlar $(2, -2)$ ve $(0, 10)$ olur. 1. sütunu 2. sütuna ekleyin: satırlar $(2, 0)$ ve $(0, 10)$ olur. Yani $D = \operatorname{diag}(2, 10)$'dur. Minörler $\Delta_1 = 2$ ve $\Delta_2 = |16 - 36| = 20 = 2 \cdot 10$ verir. Grup, mertebesi 20 olan $\mathbb{Z}/2 \times \mathbb{Z}/10$'dur.
+2\. satırdan 1. satırı çıkarmak $(4, 6)$ ve $(2, -2)$ satırlarını verir. Satırların yerini değiştirin ve 2. satırdan yeni 1. satırın 2 katını çıkarın: satırlar $(2, -2)$ ve $(0, 10)$ olur. 1. sütunu 2. sütuna ekleyin: satırlar $(2, 0)$ ve $(0, 10)$ olur. Yani $D = \operatorname{diag}(2, 10)$'dur. Minörler $\Delta_1 = 2$ ve $\Delta_2 = |16 - 36| = 20 = 2 \cdot 10$ verir. Grup, mertebesi 20 olan $\mathbb{Z}/2 \times \mathbb{Z}/10$'dur.
 :::
 
 ::: solution exr:fab-torsion-examples
@@ -85,11 +85,11 @@ $1000 = 2^3 \cdot 5^3$ için $p(3)^2 = 9$. $360 = 2^3 \cdot 3^2 \cdot 5$ için $
 :::
 
 ::: solution exr:fab-smith-three
-1\. ve 3. satırları değiştirerek $(1, 1)$ yerine pivot $2$'yi getirin: satırlar $(2, 6, 10)$, $(4, 8, 6)$, $(6, 4, 2)$ olur. 2. satırdan 1. satırın 2 katını, 3. satırdan 1. satırın 3 katını çıkarın, sonra ilk satırı sütunlarla temizleyin: geriye $\begin{pmatrix} -4 & -14 \\ -14 & -28 \end{pmatrix}$ kalır. İki satırın işaretini değiştirin: $\begin{pmatrix} 4 & 14 \\ 14 & 28 \end{pmatrix}$. 2. sütundan 1. sütunun 3 katını çıkarmak $\begin{pmatrix} 4 & 2 \\ 14 & -14 \end{pmatrix}$ verir. Sütunları değiştirin, sonra 2. sütundan 1. sütunun 2 katını çıkarın ve 2. satıra 1. satırın 7 katını ekleyin: $\operatorname{diag}(2, 42)$ elde edilir. Yani $D = \operatorname{diag}(2, 2, 42)$ ve $\mathbb{Z}^3 / R(A) \cong \mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/42$'dir. Mertebesi $168 = \det A$'dır.
+1\. ve 3. satırların yerini değiştirerek $(1, 1)$ yerine pivot $2$'yi getirin: satırlar $(2, 6, 10)$, $(4, 8, 6)$, $(6, 4, 2)$ olur. 2. satırdan 1. satırın 2 katını, 3. satırdan 1. satırın 3 katını çıkarın, sonra ilk satırı sütunlarla temizleyin: geriye $\begin{pmatrix} -4 & -14 \\ -14 & -28 \end{pmatrix}$ kalır. İki satırın işaretini değiştirin: $\begin{pmatrix} 4 & 14 \\ 14 & 28 \end{pmatrix}$. 2. sütundan 1. sütunun 3 katını çıkarmak $\begin{pmatrix} 4 & 2 \\ 14 & -14 \end{pmatrix}$ verir. Sütunların yerini değiştirin, sonra 2. sütundan 1. sütunun 2 katını çıkarın ve 2. satıra 1. satırın 7 katını ekleyin: $\operatorname{diag}(2, 42)$ elde edilir. Yani $D = \operatorname{diag}(2, 2, 42)$ ve $\mathbb{Z}^3 / R(A) \cong \mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/42$'dir. Mertebesi $168 = \det A$'dır.
 :::
 
 ::: solution exr:fab-z3-quotient
-2\. ve 3. sütundan 1. sütunu çıkarın, sonra 3. sütundan 2. sütunu çıkarın: $\operatorname{diag}(2, 4, 6)$ elde edilir. $4 \nmid 6$ olduğundan bu Smith biçiminde değildir. @thm:sdp-crt gereğince $\mathbb{Z}/4 \times \mathbb{Z}/6 \cong \mathbb{Z}/4 \times \mathbb{Z}/2 \times \mathbb{Z}/3 \cong \mathbb{Z}/2 \times \mathbb{Z}/12$'dir. Yani değişmez çarpanlar $2, 2, 12$ ve elemanter bölenler $2, 2, 4, 3$'tür. Mertebe $48 = 2 \cdot 4 \cdot 6$'dır. $L$'nin elemanları $(2a, 2a + 4b, 2a + 4b + 6c)$ biçimindedir. $k(0, 1, 0)$ katı, $a = 0$, $k = 4b$ ve $4b + 6c = 0$ olduğunda, yani $k$ hem 4'ün hem 6'nın katı olduğunda $L$'dedir. Bu yüzden $(0, 1, 0)$'ın yan kümesinin mertebesi 12'dir ve bu sayı üstür.
+2\. ve 3. sütundan 1. sütunu çıkarın, sonra 3. sütundan 2. sütunu çıkarın: $\operatorname{diag}(2, 4, 6)$ elde edilir. $4 \nmid 6$ olduğundan bu Smith biçiminde değildir. @thm:sdp-crt gereğince $\mathbb{Z}/4 \times \mathbb{Z}/6 \cong \mathbb{Z}/4 \times \mathbb{Z}/2 \times \mathbb{Z}/3 \cong \mathbb{Z}/2 \times \mathbb{Z}/12$'dir. Yani değişmez çarpanlar $2, 2, 12$ ve elemanter bölenler $2, 2, 4, 3$'tür. Mertebe $48 = 2 \cdot 4 \cdot 6$'dır. $L$'nin elemanları $(2a, 2a + 4b, 2a + 4b + 6c)$ biçimindedir. $k(0, 1, 0)$ katı, $a = 0$, $k = 4b$ ve $4b + 6c = 0$ olduğunda, yani $k$ hem 4'ün hem 6'nın katı olduğunda $L$'dedir. Bu yüzden $(0, 1, 0)$'ın yan kümesinin mertebesi 12'dir ve bu sayı grubun üssüdür.
 :::
 
 ::: solution exr:fab-units-small
@@ -125,7 +125,7 @@ Smith biçimi $D = \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 2 & 0 & 0 \\ 0 & 0 & 0 &
 
 ::: solution exr:fab-full-rank
 1. @thm:fab-subgroup-free gereğince $H$'nin $k \leq n$ vektörden oluşan bir tabanı vardır. Satırları bu vektörler olan $k \times n$ matrisi $A$ olarak alın ve $PAQ = D$ onun Smith biçimi olsun. @lem:fab-change-presentation lemmasının ispatına göre $H = R(A) = R(D) Q^{-1}$'dir. $D$'nin satırları $d_1 e_1, \dots, d_k e_k$'dir. Bu yüzden $d_i e_i Q^{-1}$ vektörleri $H$'yi gerer. $f_i = e_i Q^{-1}$ alın, yani $Q^{-1}$'in satırları. @prop:fab-unimodular gereğince bunlar $\mathbb{Z}^n$'nin bir tabanını oluşturur. $d_i$'ler $0$ değildir, çünkü $d_i f_i$ biçimindeki $k$ vektör rankı $k$ olan bir grubu gerer.
-2. $f_1, \dots, f_n$ tabanında bölüm $\mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_k \times \mathbb{Z}^{n-k}$'dir. Bu grup ancak ve ancak $k = n$ ise sonludur.
+2. $f_1, \dots, f_n$ tabanında bölüm grubu $\mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_k \times \mathbb{Z}^{n-k}$'dir. Bu grup ancak ve ancak $k = n$ ise sonludur.
 :::
 
 ::: solution exr:fab-subgroups-all-orders
@@ -139,9 +139,9 @@ $G$'yi $\mathbb{Z}/p_i^{a_i}$ gruplarının çarpımı olarak yazın. O zaman $m
 :::
 
 ::: solution exr:fab-units-two
-1. $j = 0$ için $5 = 1 + 4$'tür. $u$ tek olmak üzere $5^{2^j} = 1 + 2^{j+2} u$ ise şu elde edilir:
+1. $j = 0$ için $5 = 1 + 4$'tür. $u$ tek sayı olmak üzere $5^{2^j} = 1 + 2^{j+2} u$ ise şu elde edilir:
 $$ 5^{2^{j+1}} = 1 + 2^{j+3} u + 2^{2j+4} u^2 \equiv 1 + 2^{j+3} u \pmod{2^{j+4}} , $$
-çünkü $2j + 4 \geq j + 4$'tür. $u$ tek olduğundan $2^{j+3} u \equiv 2^{j+3} \pmod{2^{j+4}}$'tür.
+çünkü $2j + 4 \geq j + 4$'tür. $u$ tek sayı olduğundan $2^{j+3} u \equiv 2^{j+3} \pmod{2^{j+4}}$'tür.
 2. $j = k - 2$ ile 1. madde $5^{2^{k-2}} \equiv 1 \pmod{2^k}$ verir. $j = k - 3$ ile $5^{2^{k-3}} \equiv 1 + 2^{k-1} \not\equiv 1 \pmod{2^k}$ verir. Yani mertebe $2^{k-2}$'dir.
 3. $\mathbb{Z}/2 \times \mathbb{Z}/2^{k-2}$ grubunda mertebesi 2 olan elemanlar $(1, 0)$, $(0, 2^{k-3})$ ve $(1, 2^{k-3})$'tür. Bunlar $2^k$ modülünde $-1$, $5^{2^{k-3}} \equiv 2^{k-1} + 1$ ve $-(2^{k-1} + 1) \equiv 2^{k-1} - 1$'dir.
 :::

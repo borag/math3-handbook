@@ -22,7 +22,7 @@ Bir matris ancak ve ancak $n$ sütunu doğrusal bağımsız ise tersinirdir. Sü
 Örneğin Bölüm 1'deki gibi $|\mathrm{GL}_2(\mathbb{F}_2)| = 3 \cdot 2 = 6$ olur; ayrıca şu eşitlikler geçerlidir:
 $$ |\mathrm{GL}_2(\mathbb{F}_3)| = 8 \cdot 6 = 48, \qquad |\mathrm{GL}_3(\mathbb{F}_2)| = 7 \cdot 6 \cdot 4 = 168, \qquad |\mathrm{GL}_2(\mathbb{F}_5)| = 24 \cdot 20 = 480 . $$
 
-Her terimden $p^i$ çarpanını çıkarın: $p^n - p^i = p^i (p^{n-i} - 1)$. İkinci çarpan $p$'nin katı değildir, bu yüzden $|\mathrm{GL}_n(\mathbb{F}_p)|$ sayısını bölen $p$'nin en büyük kuvveti şudur:
+Her terimde $p^i$ çarpanını dışarı alın: $p^n - p^i = p^i (p^{n-i} - 1)$. İkinci çarpan $p$'nin katı değildir, bu yüzden $|\mathrm{GL}_n(\mathbb{F}_p)|$ sayısını bölen en büyük $p$ kuvveti şudur:
 $$ p^{0 + 1 + \dots + (n - 1)} = p^{n(n-1)/2} . $$
 Bu, bir Sylow $p$-alt grubunun mertebesidir. Bu kadar elemanlı bir alt grup arayın: $n \times n$ bir matrisin köşegeninin üstünde $n(n-1)/2$ eleman vardır.
 
@@ -49,12 +49,12 @@ $$ M(a, b, c) = \begin{bmatrix} 1 & a & c \\ 0 & 1 & b \\ 0 & 0 & 1 \end{bmatrix
 biçimindedir ve bunları 3'e 3'e 3'lük bir kutunun noktaları olarak çizebilirsiniz (@fig:syl-heisenberg). Bu, @exr:act-heisenberg alıştırmasındaki gruptur. Merkezi, üç $M(0, 0, c)$ matrisinin kümesidir.
 
 ::: figure fig:syl-heisenberg {fig=a3-syl-heisenberg width=0.55}
-$U_3(\mathbb{F}_3)$ grubunun 27 $M(a, b, c)$ matrisi, bir kutunun noktaları olarak. $a = b = 0$ dikey doğrusu üzerindeki üç büyük nokta merkezi oluşturur. $U_3(\mathbb{F}_3)$, mertebesi $26 \cdot 24 \cdot 18 = 11232 = 27 \cdot 416$ olan $\mathrm{GL}_3(\mathbb{F}_3)$ grubunun bir Sylow 3-alt grubudur.
+$U_3(\mathbb{F}_3)$ grubunun 27 $M(a, b, c)$ matrisi, bir kutunun noktaları olarak. $a = b = 0$ düşey doğrusu üzerindeki üç büyük nokta merkezi oluşturur. $U_3(\mathbb{F}_3)$, mertebesi $26 \cdot 24 \cdot 18 = 11232 = 27 \cdot 416$ olan $\mathrm{GL}_3(\mathbb{F}_3)$ grubunun bir Sylow 3-alt grubudur.
 :::
 
 ::: example ex:syl-gl-counts (Matris gruplarının Sylow alt gruplarını saymak)
 1. $\mathrm{GL}_2(\mathbb{F}_3)$ grubunun mertebesi $48 = 16 \cdot 3$'tür ve $U_2(\mathbb{F}_3)$, $\begin{bmatrix} 1 & b \\ 0 & 1 \end{bmatrix}$ matrislerinden oluşan, mertebesi 3 olan alt gruptur. Bu matrisler, $(1, 0)$ noktasından geçen doğrunun her vektörünü sabit tutar. Bir Sylow 3-alt grubu $gU_2g^{-1}$, $g$'nin ilk sütunundan geçen doğrunun vektörlerini sabit tutar ve farklı doğrular farklı alt gruplar verir. $\mathbb{F}_3^2$ uzayında orijinden geçen $8/2 = 4$ doğru vardır, yani $n_3 = 4$. Gerçekten de $4$ sayısı 16'yı böler ve $4 \equiv 1 \pmod 3$.
-2. $\mathrm{GL}_3(\mathbb{F}_2)$ grubunun mertebesi $168 = 8 \cdot 3 \cdot 7$'dir. @sec:syl-conjugacy kısmındaki program, bu grubun $\mathbb{F}_2^3$ uzayının 7 sıfırdan farklı vektörü üzerindeki etkisine uygulandığında $n_2 = 21$, $n_3 = 28$ ve $n_7 = 8$ bulur. Bunları @thm:syl-third ile kontrol edin: $21$ sayısı 21'i böler ve tektir, $28$ sayısı 56'yı böler ve $28 \equiv 1 \pmod 3$, $8$ sayısı 24'ü böler ve $8 \equiv 1 \pmod 7$.
+2. $\mathrm{GL}_3(\mathbb{F}_2)$ grubunun mertebesi $168 = 8 \cdot 3 \cdot 7$'dir. @sec:syl-conjugacy kısmındaki program, bu grubun $\mathbb{F}_2^3$ uzayının 7 sıfırdan farklı vektörü üzerindeki etkisine uygulandığında $n_2 = 21$, $n_3 = 28$ ve $n_7 = 8$ bulur. Bunları @thm:syl-third ile kontrol edin: $21$ sayısı 21'i böler ve tek sayıdır, $28$ sayısı 56'yı böler ve $28 \equiv 1 \pmod 3$, $8$ sayısı 24'ü böler ve $8 \equiv 1 \pmod 7$.
 :::
 
 İkinci örnekteki $n_7$ sayısı mertebesi 7 olan $8 \cdot 6 = 48$ eleman verir, çünkü mertebesi 7 olan iki alt grup yalnızca $e$ elemanında kesişir. @sec:syl-not-simple bu türden sayımları kullanır.

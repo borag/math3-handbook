@@ -12,7 +12,7 @@ reviewed_by: ""
 - Cayley teoremi: mertebesi $n$ olan her grup, kendi üzerindeki soldan çarpma etkisi aracılığıyla $S_n$ grubunun bir alt grubudur. İndeksi $n$ olan bir alt grubun yan kümeleri üzerindeki etki, $S_n$ grubuna bir homomorfizma verir. Bu yüzden indeksi $|G|$ sayısını bölen en küçük asal olan bir alt grup normaldir.
 - Eşleme etkisinde yörüngeler eşlenik sınıflarıdır ve $|\operatorname{cl}(x)| = [G : C_G(x)]$ olur. Bir $H$ alt grubunun $[G : N_G(H)]$ tane eşleniği vardır. Sınıf denklemi $|G| = |Z(G)| + \sum [G : C_G(x_i)]$ biçimindedir.
 - $X$ üzerinde etki eden bir $p$-grubu için $|X| \equiv |X^P| \pmod p$ olur. Bu yüzden $\{e\}$'den farklı bir $p$-grubunun merkezi de $\{e\}$'den farklıdır ve mertebesi $p^2$ olan her grup değişmelidir.
-- Burnside lemması: yörünge sayısı, sabit nokta sayılarının ortalamasıdır (@thm:act-burnside). Bu lemma, 2'ye 2'lik bir ızgaranın 6 boyanışını, iki renkli altı boncuktan oluşan 14 kolyeyi ve bir küpün yüzlerinin iki renkle 10 boyanışını sayar.
+- Burnside lemması: yörünge sayısı, sabit nokta sayılarının ortalamasıdır (@thm:act-burnside). Bu lemma, 2'ye 2'lik bir ızgaranın 6 boyanışını, iki renkten altı boncuklu 14 kolyeyi ve bir küpün yüzlerinin iki renkle 10 boyanışını sayar.
 - Cauchy teoremi: bir $p$ asalı $|G|$ sayısını bölüyorsa, $G$ grubunda mertebesi $p$ olan bir eleman vardır (@thm:act-cauchy). İspatta $\mathbb{Z}/p$ grubu, çarpımı $e$ olan $p$-demetlerini döndürür.
 
 ## Semboller

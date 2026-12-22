@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yarı direkt çarpımda bir normal alt grup $N$ ve $H \cong G/N$ olan bir tümleyen $H$ vardır. Bir normal alt grubu $N$ olan her grubun $G/N$ bölüm grubu vardır, ama bölüm grubu bir alt grup olarak geri gelmek zorunda değildir. $\mathbb{Z}/4$ içinde $N = \{0, 2\}$ alt grubunun bölümü $\mathbb{Z}/4 / N \cong \mathbb{Z}/2$ olur. Bir tümleyen, $N$ ile yalnızca $0$'da kesişen mertebesi 2 olan bir alt grup olurdu. Mertebesi 2 olan tek eleman $2$'dir ve bu eleman $N$ içindedir, bu yüzden tümleyen yoktur. Bu kısım sorunu adlandırır ve başlıca örnekleri verir.
+Bir yarı direkt çarpımda bir normal alt grup $N$ ve $H \cong G/N$ olan bir tümleyen $H$ vardır. Bir normal alt grubu $N$ olan her grubun $G/N$ bölüm grubu vardır, ama bölüm grubu bir alt grup olarak geri gelmek zorunda değildir. $\mathbb{Z}/4$ içinde $N = \{0, 2\}$ alt grubuna göre bölüm grubu $\mathbb{Z}/4 / N \cong \mathbb{Z}/2$ olur. Bir tümleyen, $N$ ile yalnızca $0$'da kesişen mertebesi 2 olan bir alt grup olurdu. Mertebesi 2 olan tek eleman $2$'dir ve bu eleman $N$ içindedir, bu yüzden tümleyen yoktur. Bu kısım sorunu adlandırır ve başlıca örnekleri verir.
 
 ## Genişlemeler
 
@@ -18,7 +18,7 @@ Bazı kitaplar $N$ ve $Q$'yu ters sırada koyar ve $Q$'nun $N$ ile genişlemesin
 
 ::: example ex:sdp-extensions (Küçük grupların genişlemeleri)
 1. *$\mathbb{Z}/2$'nin $\mathbb{Z}/2$ ile genişlemeleri.* Mertebesi 4 olan bir grubun mertebesi 2 olan bir alt grubu vardır ve mertebesi 4 olan her grup değişmeli olduğundan bu alt grup normaldir. Yani genişlemeler $\mathbb{Z}/4$ ve $V_4$'tür. $V_4 \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ grubu parçalanır, $\mathbb{Z}/4$ parçalanmaz.
-2. *$\mathbb{Z}/4$'ün $\mathbb{Z}/2$ ile genişlemeleri.* Bunlar, mertebesi 4 olan devirli bir alt grubu bulunan mertebesi 8 olan gruplardır. Bu alt grubun indeksi 2 olduğundan normaldir. $\mathbb{Z}/4 \times \mathbb{Z}/2$ direkt çarpımı ve $D_4 \cong \mathbb{Z}/4 \rtimes \mathbb{Z}/2$ parçalanır. $\mathbb{Z}/8$ içinde $\langle 2 \rangle$ alt grubu mertebesi 4 olan devirli bir gruptur ve mertebesi 2 olan tek eleman $4 \in \langle 2 \rangle$ olduğundan $\mathbb{Z}/8$ bu alt grup üzerinde parçalanmaz. @def:cos-quaternion içindeki kuaterniyon grubu $Q_8$ içinde $\langle i \rangle$ alt grubunun mertebesi 4'tür ve aşağıdaki önermeye göre $Q_8$ onun üzerinde de parçalanmaz.
+2. *$\mathbb{Z}/4$'ün $\mathbb{Z}/2$ ile genişlemeleri.* Bunlar, mertebesi 4 olan devirli bir alt grubu bulunan, mertebesi 8 olan gruplardır. Bu alt grubun indeksi 2 olduğundan normaldir. $\mathbb{Z}/4 \times \mathbb{Z}/2$ direkt çarpımı ve $D_4 \cong \mathbb{Z}/4 \rtimes \mathbb{Z}/2$ parçalanır. $\mathbb{Z}/8$ içinde $\langle 2 \rangle$ alt grubu mertebesi 4 olan devirli bir gruptur ve mertebesi 2 olan tek eleman $4 \in \langle 2 \rangle$ olduğundan $\mathbb{Z}/8$ bu alt grup üzerinde parçalanmaz. @def:cos-quaternion içindeki kuaterniyon grubu $Q_8$ içinde $\langle i \rangle$ alt grubunun mertebesi 4'tür ve aşağıdaki önermeye göre $Q_8$ onun üzerinde de parçalanmaz.
 :::
 
 İkinci örnek, genişleme parçalanmasa bile $N$ ve $Q$'nun genişlemeyi belirlemediğini gösterir. $\mathbb{Z}/8$ ve $Q_8$ ikisi de $\mathbb{Z}/4$'ün $\mathbb{Z}/2$ ile parçalanmayan genişlemeleridir ve yalnızca ilki değişmelidir.
@@ -43,7 +43,7 @@ Solda $D_4$'ün, sağda $Q_8$'in alt grupları. Her alt grup, onu içeren daha b
 
 Bölüm 9, her sonlu $G$ grubunun
 $$ \{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \dots \trianglelefteq G_r = G $$
-biçiminde bir alt grup zincirine sahip olduğunu gösterir. Bu zincirde her $G_{i-1}$, $G_i$ içinde normaldir ve her $G_i / G_{i-1}$ bölümü basittir. Her $G_i$, $G_{i-1}$'in bir basit grupla genişlemesidir. Bu yüzden bütün sonlu grupları bilmek için ilkesel olarak sonlu basit grupları bilmek ve genişleme problemini çözmek yeterlidir: $N$ ve $Q$ verilince, $N$'nin $Q$ ile bütün genişlemelerini bulun. Parçalanan genişlemeler yarı direkt çarpımlardır ve $Q \to \operatorname{Aut}(N)$ homomorfizmaları onları betimler. $\mathbb{Z}/4$ ve $Q_8$ gibi parçalanmayan genişlemeler için grup kohomolojisi gibi başka araçlar gerekir ve bu kitap onları işlemez. Problemin tamamı erişilemezdir: mertebesi 16 olan 14 grup, mertebesi 256 olan 56\,092 grup vardır.
+biçiminde bir alt grup zincirine sahip olduğunu gösterir. Bu zincirde her $G_{i-1}$, $G_i$ içinde normaldir ve her $G_i / G_{i-1}$ bölüm grubu basittir. Her $G_i$, $G_{i-1}$'in bir basit grupla genişlemesidir. Bu yüzden bütün sonlu grupları bilmek için ilkesel olarak sonlu basit grupları bilmek ve genişleme problemini çözmek yeterlidir: $N$ ve $Q$ verilince, $N$'nin $Q$ ile bütün genişlemelerini bulun. Parçalanan genişlemeler yarı direkt çarpımlardır ve $Q \to \operatorname{Aut}(N)$ homomorfizmaları onları betimler. $\mathbb{Z}/4$ ve $Q_8$ gibi parçalanmayan genişlemeler için grup kohomolojisi gibi başka araçlar gerekir ve bu kitap onları işlemez. Problemin tamamı erişilemezdir: mertebesi 16 olan 14 grup, mertebesi 256 olan 56\,092 grup vardır.
 
 Mertebelerle ilgili bir koşul parçalanmayı zorunlu kılar.
 

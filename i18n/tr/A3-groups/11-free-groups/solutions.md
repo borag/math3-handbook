@@ -57,17 +57,17 @@ Yani 2, 3 ve 4. kelimeler $1$'e eşittir.
 
 ::: solution exr:pres-small-orders
 1. Mertebesi 6 olan $\mathbb{Z}/6$ devirli grubu.
-2. Üreteçler değişir ve mertebeleri en çok 2'dir. Bu yüzden her eleman, $i, j \in \{0, 1\}$ için $a^i b^j$ biçimindedir. $\mathbb{Z}/2 \times \mathbb{Z}/2$ grubu bağıntıları sağlar. Böylece von Dyck teoremi grubun mertebesi 4 olan $\mathbb{Z}/2 \times \mathbb{Z}/2$ olduğunu gösterir.
+2. Üreteçler değişmelidir ve mertebeleri en çok 2'dir. Bu yüzden her eleman, $i, j \in \{0, 1\}$ için $a^i b^j$ biçimindedir. $\mathbb{Z}/2 \times \mathbb{Z}/2$ grubu bağıntıları sağlar. Böylece von Dyck teoremi grubun mertebesi 4 olan $\mathbb{Z}/2 \times \mathbb{Z}/2$ olduğunu gösterir.
 3. $a$ bağıntı sözcüğü $a = e$ yapar. Grup, mertebesi 3 olan $\langle b \mid b^3 \rangle \cong \mathbb{Z}/3$ olur.
 4. $b$ bağıntı sözcüğü $b = e$ yapar ve o zaman $(ab)^2 = a^2$ olur. Grup, mertebesi 2 olan $\langle a \mid a^2 \rangle \cong \mathbb{Z}/2$ olur.
 :::
 
 ::: solution exr:pres-dihedral-check
-$2\pi/5$ kadar bir dönmenin mertebesi 5, bir yansımanın mertebesi 2'dir. $s r$ elemanı yönü tersine çevirir, yani bir yansımadır ve $(s r)^2 = e$ olur. Bu aynı zamanda $s r s = r^{-1}$ verir, dolayısıyla $s r^2 s = (s r s)^2 = r^{-2}$ olur. Böylece $r s r^2 s r = r \cdot r^{-2} \cdot r = e = r^0 s^0$.
+$2\pi/5$ kadar bir dönmenin mertebesi 5, bir yansımanın mertebesi 2'dir. $s r$ elemanı yönelimi tersine çevirir, yani bir yansımadır ve $(s r)^2 = e$ olur. Bu aynı zamanda $s r s = r^{-1}$ verir, dolayısıyla $s r^2 s = (s r s)^2 = r^{-2}$ olur. Böylece $r s r^2 s r = r \cdot r^{-2} \cdot r = e = r^0 s^0$.
 :::
 
 ::: solution exr:pres-rank-count
-$F_2$ içinde indeks 4, $4 \cdot 1 + 1 = 5$ rankı verir. $F_5$ içinde indeks 2, $2 \cdot 4 + 1 = 9$ rankı verir. $F_3$ içinde rank $2n + 1$ olur ve bu tektir, yani hiçbir zaman 4 olmaz.
+$F_2$ içinde indeks 4, $4 \cdot 1 + 1 = 5$ rankı verir. $F_5$ içinde indeks 2, $2 \cdot 4 + 1 = 9$ rankı verir. $F_3$ içinde rank $2n + 1$ olur ve bu bir tek sayıdır, yani hiçbir zaman 4 olmaz.
 :::
 
 ::: solution exr:pres-torsion-free
@@ -102,7 +102,7 @@ Yani $[G : H] = 2$ ve $|G| \leq 2 \cdot 3 = 6$ olur. $S_3$ içinde $(1\ 2\ 3)$ v
 :::
 
 ::: solution exr:pres-braid-center
-Örgü bağıntısıyla $\sigma_2 \Delta = \sigma_2 \sigma_1 \sigma_2 \sigma_1 = \sigma_1 \sigma_2 \sigma_1 \sigma_1 = \Delta \sigma_1$ ve $\sigma_1 \Delta = \sigma_1 \sigma_1 \sigma_2 \sigma_1 = \sigma_1 \sigma_2 \sigma_1 \sigma_2 = \Delta \sigma_2$ olur. Yani $\Delta^2 \sigma_1 = \Delta \sigma_2 \Delta = \sigma_1 \Delta^2$ ve aynı biçimde $\Delta^2 \sigma_2 = \sigma_2 \Delta^2$ olur. $\sigma_1$ ve $\sigma_2$ elemanları $B_3$'ü ürettiğinden $\Delta^2$, her elemanla değişir. Açık yazılırsa $\Delta^2 = \sigma_1 \sigma_2 \sigma_1 \sigma_2 \sigma_1 \sigma_2 = (\sigma_1 \sigma_2)^3$ olur. $\mathbb{Z}$'ye giden dönüşüm altındaki görüntüsü 6'dır, yani $\Delta^2 \neq e$.
+Örgü bağıntısıyla $\sigma_2 \Delta = \sigma_2 \sigma_1 \sigma_2 \sigma_1 = \sigma_1 \sigma_2 \sigma_1 \sigma_1 = \Delta \sigma_1$ ve $\sigma_1 \Delta = \sigma_1 \sigma_1 \sigma_2 \sigma_1 = \sigma_1 \sigma_2 \sigma_1 \sigma_2 = \Delta \sigma_2$ olur. Yani $\Delta^2 \sigma_1 = \Delta \sigma_2 \Delta = \sigma_1 \Delta^2$ ve aynı biçimde $\Delta^2 \sigma_2 = \sigma_2 \Delta^2$ olur. $\sigma_1$ ve $\sigma_2$ elemanları $B_3$'ü ürettiğinden $\Delta^2$, her elemanla değişmelidir. Açık yazılırsa $\Delta^2 = \sigma_1 \sigma_2 \sigma_1 \sigma_2 \sigma_1 \sigma_2 = (\sigma_1 \sigma_2)^3$ olur. $\mathbb{Z}$'ye giden dönüşüm altındaki görüntüsü 6'dır, yani $\Delta^2 \neq e$.
 :::
 
 ::: solution exr:pres-compute
@@ -120,7 +120,7 @@ Bir $\theta : F(S) \to F(T)$ izomorfizması komütatörleri komütatörlere gön
 :::
 
 ::: solution exr:pres-index-two
-İndeksi 2 olan bir alt grup normaldir ve $\mathbb{Z}/2$ bölümüne giden örten homomorfizmanın çekirdeğidir. Bir $F_2 \to \mathbb{Z}/2$ homomorfizması $a$ ve $b$'nin görüntüleriyle belirlenir ve dört seçimden üçü örtendir. Yani indeksi 2 olan tam üç alt grup vardır.
+İndeksi 2 olan bir alt grup normaldir ve $\mathbb{Z}/2$ bölüm grubuna giden örten homomorfizmanın çekirdeğidir. Bir $F_2 \to \mathbb{Z}/2$ homomorfizması $a$ ve $b$'nin görüntüleriyle belirlenir ve dört seçimden üçü örtendir. Yani indeksi 2 olan tam üç alt grup vardır.
 
 1. $a \mapsto 1$, $b \mapsto 0$ dönüşümünün çekirdeği. Schreier çizgesinin köşeleri $H$ ve $Ha$'dır, aralarında iki $a$ oku vardır ve her köşede bir $b$ ilmeği vardır. $H \xrightarrow{a} Ha$ ağacıyla taban $a^2$, $b$, $a b a^{-1}$ olur.
 2. $a \mapsto 0$, $b \mapsto 1$ dönüşümünün çekirdeği. Aynı biçimde taban $b^2$, $a$, $b a b^{-1}$ olur.
@@ -140,8 +140,8 @@ Her birinin rankı 3'tür. @eq:pres-schreier-rank, $n = 2$ ve $k = 2$ için bunu
    - $S_3$: $a = (1\ 2)$ ve $b = (1\ 2\ 3)$, çarpımları bir transpozisyondur.
    - $A_4$: $a = (1\ 2)(3\ 4)$ ve $b = (1\ 2\ 3)$, çarpımlarının mertebesi 3'tür.
    - $S_4$: $a = (1\ 2)$ ve $b = (2\ 3\ 4)$, çarpımları bir 4-devirdir. Mertebesi 3 ve 4 olan elemanlar ile tek permütasyon olan bir eleman içeren bir alt grup üretirler, bu da $S_4$'tür.
-   - $A_5$: $a = (1\ 2)(3\ 4)$ ve $b = (1\ 3\ 5)$, çarpımları bir 5-devirdir. Mertebesi 2, 3 ve 5'e bölünen bir $A_5$ alt grubunu üretirler. Mertebesi 30 olan bir alt grubun indeksi 2 olur ve normal olurdu, ama $A_5$ basittir. Yani alt grup $A_5$'tir.
-2. $\alpha$ ve $\beta$ dönüşümleri $\mathbb{C}$'nin birebir örten dönüşümleridir ve $\alpha^2 = \beta^3 = \mathrm{id}$ sağlarlar. İki sıradaki çarpımları da $z \mapsto c - \omega z$ biçimindedir ve $-\omega$ ilkel bir altıncı birim köktür. $\mu \neq 1$ olan bir $z \mapsto \mu z + c$ dönüşümü $z_0 = c/(1 - \mu)$ noktasını sabit bırakır ve $z - z_0 \mapsto \mu (z - z_0)$ olarak etki eder. Yani mertebesi $\mu$'nün mertebesidir, burada 6'dır. Böylece $a \mapsto \alpha$, $b \mapsto \beta$ dönüşümü $G_6$'nın bağıntılarına uyar. Görüntü $\beta \alpha \beta^{-1} : z \mapsto \omega - z$ dönüşümünü içerir, sonra da $\alpha \circ \beta \alpha \beta^{-1} : z \mapsto z + 1 - \omega$ dönüşümünü içerir. Bu öteleme sonsuz mertebelidir, dolayısıyla $G_6$ sonsuzdur. $G_6$'nın görüntüleri, düzlemin eşkenar üçgenlerle döşemesinin, köşelerinin her renk sınıfını koruyan simetrileri olarak etki eder.
+   - $A_5$: $a = (1\ 2)(3\ 4)$ ve $b = (1\ 3\ 5)$, çarpımları bir 5-devirdir. Mertebesi 2, 3 ve 5'e bölünen bir $A_5$ alt grubunu üretirler. Mertebesi 30 olan bir alt grubun indeksi 2 olurdu ve bu alt grup normal olurdu, ama $A_5$ basittir. Yani alt grup $A_5$'tir.
+2. $\alpha$ ve $\beta$ dönüşümleri $\mathbb{C}$'nin birebir örten dönüşümleridir ve $\alpha^2 = \beta^3 = \mathrm{id}$ sağlarlar. İki sıradaki çarpımları da $z \mapsto c - \omega z$ biçimindedir ve $-\omega$ altıncı dereceden ilkel bir birim köktür. $\mu \neq 1$ olan bir $z \mapsto \mu z + c$ dönüşümü $z_0 = c/(1 - \mu)$ noktasını sabit bırakır ve $z - z_0 \mapsto \mu (z - z_0)$ olarak etki eder. Yani mertebesi $\mu$'nün mertebesidir, burada 6'dır. Böylece $a \mapsto \alpha$, $b \mapsto \beta$ dönüşümü $G_6$'nın bağıntılarına uyar. Görüntü $\beta \alpha \beta^{-1} : z \mapsto \omega - z$ dönüşümünü içerir, sonra da $\alpha \circ \beta \alpha \beta^{-1} : z \mapsto z + 1 - \omega$ dönüşümünü içerir. Bu öteleme sonsuz mertebelidir, dolayısıyla $G_6$ sonsuzdur. $G_6$'nın görüntüleri, düzlemin eşkenar üçgenlerle döşemesinin, köşelerinin her renk sınıfını koruyan simetrileri olarak etki eder.
 :::
 
 ::: solution exr:pres-schreier-transversal

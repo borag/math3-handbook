@@ -24,7 +24,7 @@ $$ F(n_1, h_1) F(n_2, h_2) = (\beta(n_1) \, \psi_{\alpha(h_1)}(\beta(n_2)), \ \a
 @eq:sdp-twist gereğince $\psi_{\alpha(h_1)}(\beta(n_2)) = \beta(\varphi_{h_1}(n_2))$ olur, yani ikisi aynıdır.
 :::
 
-En çok kullanılan iki durum vardır. $\beta$ birim fonksiyon ise $\psi = \varphi \circ \alpha^{-1}$ olur: $H$'nin elemanlarını yeniden adlandırırız. $\alpha$ birim fonksiyon ise her $\psi_h$, $\varphi_h$'nin $\operatorname{Aut}(N)$ içinde $\beta$ ile eşleniğidir: $N$'nin elemanlarını yeniden adlandırırız.
+En çok kullanılan iki durum vardır. $\beta$ birim dönüşüm ise $\psi = \varphi \circ \alpha^{-1}$ olur: $H$'nin elemanlarını yeniden adlandırırız. $\alpha$ birim dönüşüm ise her $\psi_h$, $\varphi_h$'nin $\operatorname{Aut}(N)$ içinde $\beta$ ile eşleniğidir: $N$'nin elemanlarını yeniden adlandırırız.
 
 $H = \mathbb{Z}/m$ olsun. Bir $\varphi \colon \mathbb{Z}/m \to \operatorname{Aut}(N)$ homomorfizması, $a^m = \mathrm{id}$ sağlayan $a = \varphi_1$ otomorfizmasıyla belirlenir ve o zaman $\varphi_h = a^h$ olur. $\psi_1 = a^k$ olsun, $\gcd(k, m) = 1$ olsun ve $l$, $k$'nin $m$ modülündeki tersi olsun. $\mathbb{Z}/m$'nin $\alpha(h) = lh$ otomorfizması $\psi_{\alpha(1)} = a^{kl} = a = \varphi_1$ verir. Yani @eq:sdp-twist, $\beta = \mathrm{id}$ ile sağlanır. Sözle: $\operatorname{Aut}(N)$'nin aynı devirli alt grubunun $a$ ve $a^k$ üreteçleri izomorf çarpımlar verir. $\mathbb{Z}/7 \rtimes \mathbb{Z}/3$ için $4 = 2^2$ ve $\gcd(2, 3) = 1$ olduğundan 2 ve 4 tersinir elemanları aynı grubu verir.
 
@@ -66,10 +66,10 @@ Bu çarpım değişmeli değildir: $(0, 1)(1, 0) = (b, 1)$ iken $(1, 0)(0, 1) = 
 | 5 | 4 | 3 | 8 | değişmeli değil |
 | 7 | 2 | 9 | 4 | $D_8$ |
 
-Sayıları farklı olan iki grup izomorf değildir, çünkü bir izomorfizma merkezleri ve mertebeleri korur. Yani dört grubun ikişer ikişer izomorf olmadığı görülür (@exr:sdp-eight-by-two). Son satır, @prop:sdp-dihedral gereğince sekizgenin dihedral grubudur. Bu dört çarpım, mertebesi 16 olan on dört grubun dördüdür.
+Sayıları farklı olan iki grup izomorf değildir, çünkü bir izomorfizma merkezleri ve mertebeleri korur. Yani dört grubun hiçbir ikisinin birbirine izomorf olmadığı görülür (@exr:sdp-eight-by-two). Son satır, @prop:sdp-dihedral gereğince sekizgenin dihedral grubudur. Bu dört çarpım, mertebesi 16 olan on dört grubun dördüdür.
 
 ::: check chk:sdp-classify
-1. $U(13)$ içinde $a^3 = 1$ sağlayan $a$ değerlerini sıralayın ve bunlardan hangilerinin izomorf $\mathbb{Z}/13 \rtimes \mathbb{Z}/3$ çarpımları verdiğini söyleyin.
+1. $U(13)$ içinde $a^3 = 1$ sağlayan $a$ değerlerini listeleyin ve bunlardan hangilerinin izomorf $\mathbb{Z}/13 \rtimes \mathbb{Z}/3$ çarpımları verdiğini söyleyin.
 2. Mertebesi 15 olan kaç grup vardır? Mertebesi 57 olan kaç grup vardır?
 3. $G_7 = \mathbb{Z}/8 \rtimes \mathbb{Z}/2$ içinde $(1, 1)^2$ ve $(0, 1)(1, 0)(0, 1)^{-1}$ elemanlarını hesaplayın.
 :::

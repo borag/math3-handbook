@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birim permütasyondan sonraki en basit permütasyonlar iki noktayı değiş tokuş eder. Her permütasyon, birçok farklı biçimde, bu tür değişimlerin çarpımıdır. Değişim sayısı sabit değildir ama A1, bu sayının çiftliğinin sabit olduğunu bulmuştu (@lem:sign-exchange). Bu kısım, işaretin bir homomorfizma olduğunu determinantlar olmadan yeniden ispatlar ve işareti devir tipinden okur.
+Birim permütasyondan sonraki en basit permütasyonlar iki noktayı değiş tokuş eder. Her permütasyon, birçok farklı biçimde, bu tür değişimlerin çarpımıdır. Değişim sayısı sabit değildir ama A1, bu sayının eşliğinin sabit olduğunu bulmuştu (@lem:sign-exchange). Bu kısım, işaretin bir homomorfizma olduğunu determinantlar olmadan yeniden ispatlar ve işareti devir tipinden okur.
 
 ## Transpozisyonlar üretir
 
@@ -22,7 +22,7 @@ Bunu kontrol etmek için bir noktayı sağdan sola doğru izleyin. $a_1$ noktas�
 $n \geq 2$ olsun.
 
 1. $S_n$ içindeki her permütasyon transpozisyonların çarpımıdır.
-2. $S_n$ içindeki her permütasyon, $(1\ 2), (2\ 3), \dots, (n-1\ n)$ biçimindeki $n - 1$ komşu transpozisyonun çarpımıdır.
+2. $S_n$ içindeki her permütasyon, çarpanları $(1\ 2), (2\ 3), \dots, (n-1\ n)$ biçimindeki $n - 1$ komşu transpozisyon arasından alınan bir çarpımdır.
 :::
 
 ::: proof
@@ -35,7 +35,7 @@ $$ (i\ j) = (i\ i{+}1)\,(i{+}1\ j)\,(i\ i{+}1) , $$
 Komşu transpozisyonların çarpımları, @fig:alt-adjacent-swaps içindeki bağlantı diyagramlarıdır. Her kesişme, iki komşu yerdeki telleri değiş tokuş eder. Bu, A1'deki iplerin (@fig:permutation-sign) her seferinde bir kesişme çizilmiş hâlidir.
 
 ::: figure fig:alt-adjacent-swaps {fig=a3-alt-adjacent-swaps width=0.7}
-Komşuların üç değişimi $1\ 2\ 3\ 4$ listesini $3\ 1\ 4\ 2$ listesine götürür: önce 2 ve 3. yerlerde, sonra 3 ve 4. yerlerde, sonra 1 ve 2. yerlerde. $3\ 1\ 4\ 2$ listesinin $3 > 1$, $3 > 2$ ve $4 > 2$ olmak üzere üç inversiyonu vardır ve değişimlerle yapılan her sıralama bunların tek sayıda tanesini kullanır.
+Komşuların üç değişimi $1\ 2\ 3\ 4$ listesini $3\ 1\ 4\ 2$ listesine götürür: önce 2 ve 3. yerlerde, sonra 3 ve 4. yerlerde, sonra 1 ve 2. yerlerde. $3\ 1\ 4\ 2$ listesinin $3 > 1$, $3 > 2$ ve $4 > 2$ olmak üzere üç inversiyonu vardır ve değişimlerle yapılan her sıralama tek sayıda değişim kullanır.
 :::
 
 ## İşaret bir homomorfizmadır
@@ -54,7 +54,7 @@ $i < j$ olmak üzere $t = (i\ j)$ olsun. $\sigma t$ listesi $\sigma(t(1)), \dots
 Şimdi $\tau = t_1 t_2 \cdots t_m$ diye transpozisyonların çarpımı olarak yazın (@prop:alt-transpositions-generate). İlk adımı $m$ kez uygulamak $\operatorname{sgn}(\sigma t_1 \cdots t_m) = (-1)^m \operatorname{sgn} \sigma$ verir. $\sigma = e$ için bu $\operatorname{sgn} \tau = (-1)^m$ olur ve böylece $\operatorname{sgn}(\sigma\tau) = \operatorname{sgn} \sigma \operatorname{sgn} \tau$ elde edilir. Bir $k$-devir, @eq:alt-cycle-transpositions gereğince $k - 1$ transpozisyonun çarpımıdır, bu yüzden işareti $(-1)^{k-1}$'dir.
 :::
 
-Demek ki bir permütasyon hem çift sayıda hem de tek sayıda transpozisyonun çarpımı olamaz. Bir permütasyonun işareti artık devir tipinden okunabilir: çift uzunluklu bir devir tektir, tek uzunluklu bir devir çifttir. Tipi $4 + 3 + 2$ olan @fig:alt-cycle-arrows içindeki permütasyonun işareti $(-1)^3 (-1)^2 (-1)^1 = 1$'dir. Genel olarak $\sigma \in S_n$ permütasyonunun sabit noktalar dâhil $c$ devri varsa $\operatorname{sgn} \sigma = (-1)^{n - c}$ olur, çünkü $k$ uzunluklu bir devir üsse $k - 1$ katar.
+Demek ki bir permütasyon hem çift sayıda hem de tek sayıda transpozisyonun çarpımı olamaz. Bir permütasyonun işareti artık devir tipinden okunabilir: uzunluğu çift olan bir devir tek permütasyondur, uzunluğu tek olan bir devir çift permütasyondur. Tipi $4 + 3 + 2$ olan @fig:alt-cycle-arrows içindeki permütasyonun işareti $(-1)^3 (-1)^2 (-1)^1 = 1$'dir. Genel olarak $\sigma \in S_n$ permütasyonunun sabit noktalar dâhil $c$ devri varsa $\operatorname{sgn} \sigma = (-1)^{n - c}$ olur, çünkü $k$ uzunluklu bir devir üsse $k - 1$ katar.
 
 ## Alterne grup
 
@@ -63,11 +63,11 @@ $\operatorname{sgn} \sigma = 1$ ise $\sigma$ permütasyonuna **çift permütasyo
 $$ A_n = \ker(\operatorname{sgn} : S_n \to \{1, -1\}) . $$
 :::
 
-Bir çekirdek olarak $A_n$, $S_n$'nin normal alt grubudur. $n \geq 2$ için işaret örtendir, çünkü $\operatorname{sgn}(1\ 2) = -1$'dir. Böylece birinci izomorfizma teoremi (@thm:hom-first-isomorphism) gereğince $S_n / A_n$'nin mertebesi 2'dir ve $|A_n| = n!/2$ olur. Tek permütasyonlar diğer yan kümeyi, $(1\ 2) A_n$'i oluşturur.
+Bir çekirdek olarak $A_n$, $S_n$'nin bir normal alt grubudur. $n \geq 2$ için işaret örtendir, çünkü $\operatorname{sgn}(1\ 2) = -1$'dir. Böylece birinci izomorfizma teoremi (@thm:hom-first-isomorphism) gereğince $S_n / A_n$'nin mertebesi 2'dir ve $|A_n| = n!/2$ olur. Tek permütasyonlar diğer yan kümeyi, $(1\ 2) A_n$'i oluşturur.
 
 Küçük durumlar $A_2 = \{e\}$ ve $A_3 = \{e, (1\ 2\ 3), (1\ 3\ 2)\}$'tür; $A_3$ mertebesi 3 olan devirli bir gruptur. $A_4$ grubunun 12 elemanı vardır: birim eleman, iki ayrık transpozisyonun üç çarpımı ve sekiz 3-devir. $S_5$ içinde çift sınıflar, @fig:alt-classes-s5 içindeki gölgeli dört kutudur; tipleri $1+1+1+1+1$, $2+2+1$, $3+1+1$ ve $5$'tir ve $1 + 15 + 20 + 24 = 60$ olur.
 
-$\sigma \mapsto M_\sigma$ ile permütasyon matrislerine giden dönüşümde $\operatorname{sgn} \sigma = \det M_\sigma$ olur. Dolayısıyla $A_n$, matrisi $\mathrm{SL}_n$ içinde olan permütasyonların kümesidir. @sec:act-orbit-stabilizer kısmındaki gibi, küpün dönme grubu dört köşegen üzerinde etki etsin. Köşegenlerin çift permütasyonlarını veren dönmeler şunlardır: birim eleman, bir köşe ekseni etrafındaki üçte birlik 8 dönüş ve bir yüz ekseni etrafındaki 3 yarım dönüştür.
+$\sigma \mapsto M_\sigma$ ile permütasyon matrislerine giden dönüşümde $\operatorname{sgn} \sigma = \det M_\sigma$ olur. Dolayısıyla $A_n$, matrisi $\mathrm{SL}_n$ içinde olan permütasyonların kümesidir. @sec:act-orbit-stabilizer kısmındaki gibi, küpün dönme grubu dört köşegen üzerinde etki etsin. Köşegenlerin çift permütasyonlarını veren dönmeler şunlardır: birim eleman, köşe eksenleri etrafındaki üçte birlik 8 dönüş ve yüz eksenleri etrafındaki 3 yarım dönüştür.
 
 ::: check chk:alt-sign
 1. $(1\ 2\ 3\ 4)$, $(1\ 2)(3\ 4\ 5)$ ve $(1\ 2\ 3)(4\ 5\ 6\ 7\ 8)$ permütasyonlarının işaretlerini bulun.

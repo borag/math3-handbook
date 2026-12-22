@@ -12,7 +12,7 @@ Düzlemin tam sayı koordinatlı noktalarını işaretleyin ve @fig:fab-opening 
 $\mathbb{Z}^2$ içindeki $(x, y)$ noktasının etiketi $x + 2y \bmod 5$ sayısıdır. Etiketi $0$ olan büyük noktalar, oklarla çizilen ve $(3, 1)$ ile $(1, 2)$ tarafından gerilen $L$ alt kafesini oluşturur. Gölgeli paralelkenar her etiketten bir nokta içerir ve alanı $\det = 5$'tir.
 :::
 
-Her sonlu üreteçli değişmeli grup bu biçimde ortaya çıkar: bir $\mathbb{Z}^n$ ızgarasının, daha küçük bir bağıntı ızgarasına göre bölümü olarak. Bu bölüm bütün bu grupları bulur. Öklid algoritmasının matris biçimi olan tam sayılı satır ve sütun işlemleri, bağıntıları köşegen bir biçime, yani Smith biçimine getirir. Gruba bu biçimden bakarak, her $d_i$ bir sonrakini böleceği biçimde, $\mathbb{Z}^s \times \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ devirli grupların çarpımı olarak okuruz. Çin kalan teoremi çarpanları, mertebesi asal kuvvet olan devirli gruplara daha da ayırır. Elemanları sayarak iki listenin de grup tarafından belirlendiğini gösteririz. Bir uygulama olarak $n$ modülündeki tersinir elemanların $U(n)$ gruplarının yapısını buluruz ve hangi $n$ değerleri için devirli olduklarına karar veririz.
+Her sonlu üreteçli değişmeli grup bu biçimde ortaya çıkar: bir $\mathbb{Z}^n$ ızgarasının, daha küçük bir bağıntı ızgarasına göre bölüm grubu olarak. Kitabın bu bölümü bu grupların hepsini bulur. Öklid algoritmasının matris biçimi olan tam sayılı satır ve sütun işlemleri, bağıntıları köşegen bir biçime, yani Smith biçimine getirir. Bu biçimden grubu, her $d_i$ bir sonrakini bölmek üzere, $\mathbb{Z}^s \times \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ devirli grupların çarpımı olarak okuruz. Çin kalan teoremi çarpanları, mertebesi asal kuvvet olan devirli gruplara daha da ayırır. Elemanları sayarak iki listenin de grup tarafından belirlendiğini gösteririz. Bir uygulama olarak $n$ modülündeki tersinir elemanların $U(n)$ gruplarının yapısını buluruz ve hangi $n$ değerleri için devirli olduklarına karar veririz.
 
 ## Hedefler
 
@@ -23,9 +23,9 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir vektör listesinin $\mathbb{Z}^n$ için taban olup olmadığına karar vermek ve rankın neden iyi tanımlı olduğunu açıklamak;
 - tam sayılardan oluşan bir matrisin Smith biçimini dönüştürücü matrisleriyle birlikte hesaplamak ve minörlerle kontrol etmek;
 - bir bağıntı matrisinden sonlu üreteçli bir değişmeli grubu okumak ve bir alt kafesin indeksini bulmak;
-- değişmez çarpanlar ile elemanter bölenler arasında dönüşüm yapmak ve verilen mertebedeki değişmeli grupları sıralamak;
+- değişmez çarpanlar ile elemanter bölenler arasında dönüşüm yapmak ve verilen mertebedeki değişmeli grupları listelemek;
 - $U(n)$ grubunun yapısını ve üssünü bulmak ve devirli olup olmadığına karar vermek.
 
 ## Ön koşullar
 
-F1'den kalanlı bölmeyi (@thm:division-algorithm), [[greatest-common-divisor|en büyük ortak böleni]] ve Bézout özdeşliğini (@thm:bezout), tek türlü çarpanlara ayırmayı (@thm:fundamental-theorem-arithmetic) ve Euler fonksiyonunu (@def:euler-phi) bilmeniz gerekir. A1'den [[elementary-matrix|elemanter matrisleri]] (@def:elementary-matrix), [[determinant|determinantları]] (@def:determinant) ve ek matrisi (@prop:adjugate) bilmeniz gerekir. 1 ile 7 arasındaki bölümlerden [[cyclic-group|devirli grupları]], [[quotient-group|bölüm gruplarını]], birinci izomorfizma teoremini ve $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ biçimindeki Çin kalan teoremini (@thm:sdp-crt) bilmeniz gerekir.
+F1'den kalanlı bölmeyi (@thm:division-algorithm), [[greatest-common-divisor|en büyük ortak böleni]] ve Bézout özdeşliğini (@thm:bezout), tek türlü çarpanlara ayırmayı (@thm:fundamental-theorem-arithmetic) ve Euler fonksiyonunu (@def:euler-phi) bilmeniz gerekir. A1'den [[elementary-matrix|elemanter matrisleri]] (@def:elementary-matrix), [[determinant|determinantları]] (@def:determinant) ve ek matrisi (@prop:adjugate) bilmeniz gerekir. Bölüm 1-7'den [[cyclic-group|devirli grupları]], [[quotient-group|bölüm gruplarını]], birinci izomorfizma teoremini ve $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ biçimindeki Çin kalan teoremini (@thm:sdp-crt) bilmeniz gerekir.

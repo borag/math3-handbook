@@ -54,7 +54,7 @@ $G = \mathrm{GL}_2(\mathbb{F}_3)$ olsun, mertebesi 48'dir.
 :::
 
 ::: exercise exr:syl-dihedral {level=2}
-1. $n$ tek olsun ve $p$, $n$'yi bölen bir tek asal olsun. $D_n$'nin Sylow $p$-alt grubunun normal olduğunu ve $D_n$'nin $n$ tane Sylow 2-alt grubu olduğunu gösterin.
+1. $n$ tek sayı olsun ve $p$, $n$'yi bölen, tek sayı olan bir asal olsun. $D_n$'nin Sylow $p$-alt grubunun normal olduğunu ve $D_n$'nin $n$ tane Sylow 2-alt grubu olduğunu gösterin.
 2. Mertebesi 12 olan $D_6$'nın Sylow 2-alt gruplarını bulun. Üç tane olduğunu gösterin ve bunlardan birinin normalleyenini verin.
 :::
 

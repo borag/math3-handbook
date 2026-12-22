@@ -14,10 +14,10 @@ Bir grubun alt grupları kapsama ile sıralanır ve bu sıranın resmi grubun ya
 Bir $G$ grubunun **alt grup kafesi** (lattice of subgroups), $G$'nin bütün alt gruplarının kapsama ile kısmen sıralanmış kümesidir. Resmi, bu sıranın Hasse diyagramıdır (@def:hasse-diagram): her alt grup için bir düğüm vardır ve $H < K$ olup aralarında kesin olarak yer alan bir alt grup bulunmuyorsa $H$'den $K$'ye yukarı doğru bir çizgi çizilir.
 :::
 
-İki alt grup $H$ ve $K$, bu sırada bir en büyük ortak alt sınıra sahiptir: kesişim $H \cap K$ (@prop:cos-intersection). Ayrıca bir en küçük ortak üst sınıra sahiptir: ikisinin birlikte ürettiği $\langle H \cup K \rangle$ alt grubu. Her iki elemanının böyle sınırları olduğu bir kısmi sıraya kafes denir, adın nedeni budur. Aynı mertebedeki alt grupları aynı düzeye çizeriz, böylece diyagram Lagrange teoremini de gösterir: her düzey $|G|$'nin bir bölenidir.
+İki alt grup $H$ ve $K$, bu sırada bir en büyük ortak alt sınıra sahiptir: kesişim $H \cap K$ (@prop:cos-intersection). Ayrıca bir en küçük ortak üst sınıra sahiptir: ikisinin birlikte ürettiği $\langle H \cup K \rangle$ alt grubu. Herhangi iki elemanının böyle sınırları olduğu bir kısmi sıraya kafes denir, adın nedeni budur. Aynı mertebedeki alt grupları aynı düzeye çizeriz, böylece diyagram Lagrange teoremini de gösterir: her düzey $|G|$'nin bir bölenidir.
 
 ::: example ex:cos-lattices (Dört kafes)
-1. $\mathbb{Z}/12$ grubunda kafes, @thm:cos-cyclic-subgroups gereğince 12'nin bölenlerinin kafesidir (@fig:cos-lattice-z12). $\langle 4 \rangle$ ile $\langle 6 \rangle$'nın kesişimi $\langle 0 \rangle$, birleşimleri ise $\langle 2 \rangle$'dir: iki bölenin kesişimi en büyük ortak bölenleri, birleşimi en küçük ortak katlarıdır.
+1. $\mathbb{Z}/12$ grubunda kafes, @thm:cos-cyclic-subgroups gereğince 12'nin bölenlerinin kafesidir (@fig:cos-lattice-z12). $\langle 4 \rangle$ ile $\langle 6 \rangle$'nın kesişimi $\langle 0 \rangle$, en küçük ortak üst sınırları ise $\langle 2 \rangle$'dir: iki bölenin en büyük ortak alt sınırı en büyük ortak bölenleri, en küçük ortak üst sınırı en küçük ortak katlarıdır.
 2. $S_3$'ün altı alt grubu vardır: $\{e\}$, mertebesi 2 olan üç alt grup $\langle (1\ 2) \rangle$, $\langle (1\ 3) \rangle$, $\langle (2\ 3) \rangle$, mertebesi 3 olan dönmeler $\langle (1\ 2\ 3) \rangle$ ve $S_3$. Mertebesi 2 olan birbirinden farklı herhangi iki alt grup $S_3$'ü üretir.
 3. $D_4$'ün on alt grubu vardır ve @fig:cos-opening içindeki resimde çizilmiştir: mertebesi 2 olan beş, mertebesi 4 olan üç alt grup, aşikâr grup ve $D_4$.
 4. $Q_8$'in altı alt grubu vardır (@fig:cos-q8-lattice). Mertebesi 2 olan tek elemanı $-1$'dir, bu yüzden $\{1, -1\}$ mertebesi 2 olan tek alt grubudur. $\langle i \rangle$, $\langle j \rangle$ ve $\langle k \rangle$ alt gruplarının her birinin mertebesi 4'tür ve $-1$'i içerir.
@@ -84,13 +84,13 @@ $$ |HK| = \frac{|H| \, |K|}{|H \cap K|} . $$ {#eq:cos-product-formula}
 :::
 
 ::: proof
-$HK$ kümesi, $h$ elemanı $H$'de değişirken $hK$ sol yan kümelerinin birleşimidir. Bunların her birinin $|K|$ elemanı vardır ve ikisi ya eşittir ya da ayrıktır. $H$'nin $h$, $h'$ elemanları için @prop:cos-cosets-partition gereğince ancak ve ancak $h^{-1}h' \in K$ ise $hK = h'K$ olur. $h^{-1}h'$ her zaman $H$'de bulunduğundan bu, ancak ve ancak $h^{-1}h' \in H \cap K$ ise, yani $h$ ve $h'$, $H \cap K$'nin $H$ içindeki aynı sol yan kümesinde bulunuyorsa olur. Böylece farklı $hK$ yan kümelerinin sayısı $[H : H \cap K] = |H|/|H \cap K|$ olur ve $|HK| = |K| \cdot |H|/|H \cap K|$ bulunur.
+$HK$ kümesi, $h$ elemanı $H$'de değişirken $hK$ sol yan kümelerinin birleşimidir. Bunların her birinin $|K|$ elemanı vardır ve herhangi ikisi ya eşittir ya da ayrıktır. $H$'nin $h$, $h'$ elemanları için @prop:cos-cosets-partition gereğince ancak ve ancak $h^{-1}h' \in K$ ise $hK = h'K$ olur. $h^{-1}h'$ her zaman $H$'de bulunduğundan bu, ancak ve ancak $h^{-1}h' \in H \cap K$ ise, yani $h$ ve $h'$, $H \cap K$'nin $H$ içindeki aynı sol yan kümesinde bulunuyorsa olur. Böylece farklı $hK$ yan kümelerinin sayısı $[H : H \cap K] = |H|/|H \cap K|$ olur ve $|HK| = |K| \cdot |H|/|H \cap K|$ bulunur.
 :::
 
 $HK$ kümesi bir alt grup olmak zorunda değildir. $S_3$ içinde $H = \langle (1\ 2) \rangle$ ve $K = \langle (1\ 3) \rangle$ olsun. O zaman $H \cap K = \{e\}$ ve formül $|HK| = 2 \cdot 2/1 = 4$ verir. Gerçekten $HK = \{e, (1\ 2), (1\ 3), (1\ 3\ 2)\}$ olur. 4, 6'yı bölmediği için $HK$ bir alt grup değildir. Formül hızlı bir sınır da verir: mertebesi 8 olan bir grupta mertebesi 4 olan iki alt grup en az $4 \cdot 4/8 = 2$ elemanda kesişir, $D_4$'ün mertebesi 4 olan üç alt grubunun yaptığı gibi.
 
 ::: check chk:cos-lattice
 1. $\mathbb{Z}/8$ ve $V_4$ gruplarının alt grup kafeslerini çizin.
-2. $D_4$ içinde $\langle s \rangle$ ile $\langle r^2 s \rangle$'nin birleşimi nedir? $\langle s \rangle$ ile $\langle rs \rangle$'nin birleşimi nedir?
+2. $D_4$ içinde $\langle s \rangle$ ile $\langle r^2 s \rangle$'nin en küçük ortak üst sınırı nedir? $\langle s \rangle$ ile $\langle rs \rangle$'nin en küçük ortak üst sınırı nedir?
 3. $\mathbb{Z}/12$ içinde $H = \langle 4 \rangle$ ve $K = \langle 6 \rangle$ için $|H + K|$ değerini çarpım formülüyle bulun ve $H + K$ kümesini listeleyin.
 :::

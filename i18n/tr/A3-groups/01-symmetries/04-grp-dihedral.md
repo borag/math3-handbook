@@ -11,7 +11,7 @@ Karenin 8, üçgenin 6 simetrisi vardır. Düzgün altıgenin simetrilerine sahi
 ## Üç nokta bir simetriyi belirler
 
 ::: lemma lem:grp-three-points (Üç nokta, uzaklıkları koruyan bir dönüşümü belirler)
-$g$, düzlemi kendi üzerine götüren ve uzaklıkları koruyan bir dönüşüm olsun. $g$, bir doğru üzerinde olmayan $A$, $B$, $C$ noktalarını sabit bırakırsa $g$ birim dönüşümdür. Dolayısıyla $A$, $B$ ve $C$ noktalarında aynı değerleri alan, uzaklıkları koruyan iki dönüşüm eşittir.
+$g$, düzlemi kendisine götüren ve uzaklıkları koruyan bir dönüşüm olsun. $g$, bir doğru üzerinde olmayan $A$, $B$, $C$ noktalarını sabit bırakırsa $g$ birim dönüşümdür. Dolayısıyla $A$, $B$ ve $C$ noktalarında aynı değerleri alan, uzaklıkları koruyan iki dönüşüm eşittir.
 :::
 
 ::: proof
@@ -63,7 +63,7 @@ $$ r^a \cdot r^b = r^{a+b}, \quad r^a \cdot r^b s = r^{a+b} s, \quad r^a s \cdot
 Burada üsler $n$ modülünde okunur. Örneğin $D_4$ içinde $(rs)(r^3 s) = r^{1-3} = r^{-2} = r^2$ olur.
 
 ::: figure fig:grp-dihedral-polygon {fig=a3-grp-dihedral-polygon width=0.95}
-Düzgün bir beşgen üzerinde $srs = r^{-1}$ kuralı. Soldan sağa: başlangıç, $s$ sonrası (kesikli dikey eksene göre yansıma), $r$ sonrası (saat yönünün tersine $72$ derecelik dönme) ve yeniden $s$ sonrası. Son beşgen, ilk beşgenin saat yönünde bir adım döndürülmüş hâlidir.
+Düzgün bir beşgen üzerinde $srs = r^{-1}$ kuralı. Soldan sağa: başlangıç, $s$ sonrası (kesikli düşey eksene göre yansıma), $r$ sonrası (saat yönünün tersine $72$ derecelik dönme) ve yeniden $s$ sonrası. Son beşgen, ilk beşgenin saat yönünde bir adım döndürülmüş hâlidir.
 :::
 
 ::: example ex:grp-dihedral-table-rule (Üçgenin tablosunu okumak)
@@ -85,5 +85,5 @@ Aynı kurallar $n = 2$ için de anlamlıdır. İki köşeli bir “çokgen” bi
 ::: check chk:grp-dihedral
 1. $D_5$ içinde $r^3 s r^2$ elemanını $r^a s$ normal biçiminde yazın.
 2. $D_6$ içinde $r^2$ elemanının tersi nedir? $r^2 s$ elemanının tersi nedir?
-3. $D_4$ içindeki hangi elemanlar $D_4$ grubunun her elemanıyla değişir?
+3. $D_4$ içindeki hangi elemanlar $D_4$ grubunun her elemanıyla değişmelidir?
 :::

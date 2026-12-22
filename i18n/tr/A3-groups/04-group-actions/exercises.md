@@ -20,7 +20,7 @@ $D_4$ içinde $C_{D_4}(r)$, $C_{D_4}(r^2)$ ve $C_{D_4}(s)$ merkezleyenlerini bul
 :::
 
 ::: exercise exr:act-tetrahedron {level=1}
-Düzgün bir dörtyüzlünün dönmeler grubunun mertebesini üç yolla bulun: 4 köşe üzerindeki etkisinden, 4 yüz üzerindeki etkisinden ve 6 ayrıt üzerindeki etkisinden. Her seferinde sabitleyeni tanımlayın.
+Düzgün bir dörtyüzlünün dönmeler grubunun mertebesini üç yolla bulun: 4 köşe üzerindeki etkisinden, 4 yüz üzerindeki etkisinden ve 6 ayrıt üzerindeki etkisinden. Her seferinde sabitleyeni betimleyin.
 :::
 
 ::: exercise exr:act-check-action {level=1}
@@ -41,7 +41,7 @@ Hangi kuralların grubun küme üzerindeki bir etkisini tanımladığına karar 
 Burnside lemmasını ve @ex:act-cube-colourings örneğindeki sınıfları kullanın.
 
 1. Bir küpün yüzlerini, her yüze bir renk gelecek biçimde altı farklı renkle, dönmeler farkı gözetilmeden kaç yolla boyayabilirsiniz?
-2. Üç yüzü kırmızı, üç yüzü mavi olarak, dönmeler farkı gözetilmeden kaç yolla boyayabilirsiniz? Desenleri tanımlayın.
+2. Üç yüzü kırmızı, üç yüzü mavi olarak, dönmeler farkı gözetilmeden kaç yolla boyayabilirsiniz? Desenleri betimleyin.
 :::
 
 ::: exercise exr:act-normalizers-s4 {level=2}
@@ -49,7 +49,7 @@ $S_4$ içinde $\langle (1\ 2\ 3) \rangle$ ve $\langle (1\ 2\ 3\ 4) \rangle$ alt 
 :::
 
 ::: exercise exr:act-order-p-cubed {level=2}
-$G$, mertebesi $p^3$ olan, $p$ asal ve değişmeli olmayan bir grup olsun.
+$p$ asal olmak üzere, $G$ mertebesi $p^3$ olan ve değişmeli olmayan bir grup olsun.
 
 1. $|Z(G)| = p$ olduğunu gösterin.
 2. $G/Z(G)$ grubunun değişmeli olduğunu ve devirli olmadığını gösterin. $G/Z(G) \cong \mathbb{Z}/p \times \mathbb{Z}/p$ olduğu sonucuna varın.
@@ -91,11 +91,11 @@ Bir küpün dönmeleri, üç yüz eksenini, yani karşılıklı yüzlerin merkez
 :::
 
 ::: exercise exr:act-index-two-odd {level=3}
-$|G| = 2m$ olsun ve $m$ tek olsun.
+$|G| = 2m$ olsun ve $m$ tek sayı olsun.
 
 1. Cauchy teoremine göre $G$ grubunun mertebesi 2 olan bir $t$ elemanı vardır. $G$ grubunun kendi üzerindeki soldan çarpma etkisinde $t$ elemanının $m$ tane ayrık transpozisyonun çarpımı olarak etki ettiğini gösterin.
 2. $G$ grubunun indeksi 2 olan bir normal alt grubu olduğunu göstermek için işareti (@def:permutation-sign) kullanın.
-3. $m > 1$ tek olmak üzere mertebesi $2m$ olan hiçbir grubun basit olmadığı sonucuna varın ve iddiayı $D_5$ için kontrol edin.
+3. $m > 1$ tek sayı olmak üzere mertebesi $2m$ olan hiçbir grubun basit olmadığı sonucuna varın ve iddiayı $D_5$ için kontrol edin.
 :::
 
 ::: exercise exr:act-cauchy-count {level=3}
@@ -129,6 +129,6 @@ Sonlu bir $G$ grubundan $x$ ve $y$ elemanlarını rastgele, bağımsız ve düzg
 
 1. $xy = yx$ olan ikililerin sayısının $\sum_x |C_G(x)| = k \, |G|$ olduğunu gösterin. $G$ grubunun kendi üzerindeki eşleme etkisi için Burnside lemmasını kullanın.
 2. $G$ değişmeli olmasın. @exr:hom-center-cyclic-quotient alıştırmasını kullanarak $|Z(G)| \leq |G|/4$ olduğunu gösterin.
-3. $k \leq |Z(G)| + (|G| - |Z(G)|)/2$ olduğunu gösterin ve $x$ ile $y$ elemanlarının değişme olasılığının en çok $5/8$ olduğu sonucuna varın.
+3. $k \leq |Z(G)| + (|G| - |Z(G)|)/2$ olduğunu gösterin ve $x$ ile $y$ elemanlarının değişmeli olma olasılığının en çok $5/8$ olduğu sonucuna varın.
 4. $D_4$ ve $Q_8$ gruplarının $5/8$ sınırına ulaştığını gösterin ve $S_3$ ile $S_4$ için olasılığı bulun.
 :::

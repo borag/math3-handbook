@@ -25,7 +25,7 @@ $gh = hg$ ise $(gh)^n = g^n h^n$ olur.
 
 $m = -n$ ile birinci kural $g^n g^{-n} = g^0 = e$ verir, bu da üçüncü kuraldır. İkinci kural için $n \geq 0$ durumu, birinci kuraldan $n$ üzerinde tümevarımla çıkar: $(g^m)^{n+1} = g^m (g^m)^n = g^m g^{mn} = g^{m(n+1)}$. $n = -k < 0$ için $(g^m)^{-k} = ((g^m)^{-1})^k = (g^{-m})^k = g^{-mk}$ olur.
 
-$gh = hg$ ise $(gh)(gh) \cdots (gh)$ çarpımının çarpanları birbirinin yanından geçirilebilir ve $n \geq 0$ için çarpım $g^n h^n$ olur. $n < 0$ için bunu $g^{-1}$ ve $h^{-1}$'e uygulayın; bunlar da birbiriyle değişir.
+$gh = hg$ ise $(gh)(gh) \cdots (gh)$ çarpımının çarpanları birbirinin yanından geçirilebilir ve $n \geq 0$ için çarpım $g^n h^n$ olur. $n < 0$ için bunu $g^{-1}$ ve $h^{-1}$'e uygulayın; bunlar da birbiriyle değişmelidir.
 :::
 
 ::: pitfall pit:grp-power-of-product
@@ -82,14 +82,14 @@ Mertebesi 12 olan elemanlar $1, 5, 7, 11$'dir, yani 12 modülündeki tersinir el
 
 ## Bir permütasyonun mertebesi
 
-Uzunluğu $l$ olan bir devrin mertebesi $l$'dir: devirdeki her sayının geri dönmesi için $l$ adım gerekir. Ayrık iki $c$ ve $d$ devri birbiriyle değişir. $c$'nin oynattığı bir sayıyı $d$ sabit tutar ve $c$ onu, $d$'nin de sabit tuttuğu bir sayıya götürür. Bu yüzden $cd$ ve $dc$ ikisi de onu $c(x)$'e gönderir. $c$ ve $d$ yer değiştirince de aynısı geçerlidir ve ikisinin de oynatmadığı sayıları iki çarpım da sabit tutar.
+Uzunluğu $l$ olan bir devrin mertebesi $l$'dir: devirdeki her sayının geri dönmesi için $l$ adım gerekir. Ayrık iki $c$ ve $d$ devri birbiriyle değişmelidir. $c$'nin oynattığı bir sayıyı $d$ sabit tutar ve $c$ onu, $d$'nin de sabit tuttuğu bir sayıya götürür. Bu yüzden $cd$ ve $dc$ ikisi de onu $c(x)$'e gönderir. $c$ ve $d$ yer değiştirince de aynısı geçerlidir ve ikisinin de oynatmadığı sayıları iki çarpım da sabit tutar.
 
 ::: proposition prop:grp-permutation-order (Bir permütasyonun mertebesi)
 $\sigma$, uzunlukları $l_1, \dots, l_m$ olan ayrık devirlerin çarpımı olsun. O zaman $\operatorname{ord}(\sigma) = \operatorname{lcm}(l_1, \dots, l_m)$.
 :::
 
 ::: proof
-$\sigma = c_1 c_2 \cdots c_m$ yazın. Devirler birbiriyle değişir, bu yüzden @prop:grp-exponent-laws gereğince $\sigma^k = c_1^k c_2^k \cdots c_m^k$ olur. $c_i^k$ kuvveti yalnızca $c_i$ devrinin sayılarını oynatır, bu yüzden $\sigma^k$ bu sayılarda $c_i^k$ ile aynıdır. Dolayısıyla ancak ve ancak her $i$ için $c_i^k = e$ ise, yani her $l_i$, $k$'yi bölüyorsa $\sigma^k = e$ olur. Böyle $k \geq 1$ sayılarının en küçüğü en küçük ortak kattır (@prop:div-lcm-divides).
+$\sigma = c_1 c_2 \cdots c_m$ yazın. Devirler birbiriyle değişmelidir, bu yüzden @prop:grp-exponent-laws gereğince $\sigma^k = c_1^k c_2^k \cdots c_m^k$ olur. $c_i^k$ kuvveti yalnızca $c_i$ devrinin sayılarını oynatır, bu yüzden $\sigma^k$ bu sayılarda $c_i^k$ ile aynıdır. Dolayısıyla ancak ve ancak her $i$ için $c_i^k = e$ ise, yani her $l_i$, $k$'yi bölüyorsa $\sigma^k = e$ olur. Böyle $k \geq 1$ sayılarının en küçüğü en küçük ortak kattır (@prop:div-lcm-divides).
 :::
 
 ::: algorithm alg:grp-order (Bir permütasyonun mertebesi)
@@ -112,7 +112,7 @@ return k
 Maliyet, devirleri bulmak için $O(n)$ adım ve her devir için bir gcd hesabıdır. $\sigma$'yı $e$'ye dönene kadar kendisiyle çarpmak, her biri $n$ adım olan $\operatorname{ord}(\sigma)$ çarpım gerektirirdi ve mertebe çok büyük olabilir. $S_{30}$ içinde, uzunlukları $2, 3, 5, 7$ ve $13$ olan ayrık devirlerden oluşan permütasyon 30 noktanın hepsini kullanır ve mertebesi $2 \cdot 3 \cdot 5 \cdot 7 \cdot 13 = 2730$'dur.
 
 ::: example ex:grp-order-of-permutation ($S_5$ içinde mertebeler)
-@fig:grp-permutation-arrows içindeki $\sigma = (1\ 3\ 5)(2\ 4)$ permütasyonunun mertebesi $\operatorname{lcm}(3, 2) = 6$'dır. Karesi $\sigma^2 = (1\ 5\ 3)$'ün mertebesi $3$, küpü $\sigma^3 = (2\ 4)$'ün mertebesi $2$'dir. @prop:grp-order-of-power da bunu öngörür: $6/\gcd(6, 2) = 3$ ve $6/\gcd(6, 3) = 2$. Ayrık devirlerin uzunlukları en çok 5 eder, bu yüzden $S_5$ içinde hiçbir elemanın mertebesi 6'dan büyük değildir.
+@fig:grp-permutation-arrows içindeki $\sigma = (1\ 3\ 5)(2\ 4)$ permütasyonunun mertebesi $\operatorname{lcm}(3, 2) = 6$'dır. Karesi $\sigma^2 = (1\ 5\ 3)$'ün mertebesi $3$, küpü $\sigma^3 = (2\ 4)$'ün mertebesi $2$'dir. @prop:grp-order-of-power da bunu öngörür: $6/\gcd(6, 2) = 3$ ve $6/\gcd(6, 3) = 2$. Ayrık devirlerin uzunluklarının toplamı en çok 5'tir, bu yüzden $S_5$ içinde hiçbir elemanın mertebesi 6'dan büyük değildir.
 :::
 
 ::: check chk:grp-order

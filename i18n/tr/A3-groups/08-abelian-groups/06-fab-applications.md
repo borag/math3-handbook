@@ -8,7 +8,7 @@ reviewed_by: ""
 
 7 modülünde her tersinir eleman 3'ün bir kuvvetidir:
 $$ 3^1 = 3, \quad 3^2 = 2, \quad 3^3 = 6, \quad 3^4 = 4, \quad 3^5 = 5, \quad 3^6 = 1 \pmod 7 . $$
-Demek ki $U(7)$, mertebesi 6 olan bir devirli gruptur. 8 modülünde her $u$ tersinir elemanı için $u^2 = 1$ olur, çünkü $1^2 = 1$, $3^2 = 9$, $5^2 = 25$ ve $7^2 = 49$ sayılarının hepsi 8 modülünde $1$'e denktir. Demek ki $U(8)$ devirli değildir ve $U(8) \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ olur. Bu kısım her $U(n)$ grubunun yapısını bulur. Ana araç, bir elemanın en büyük mertebesidir.
+Demek ki $U(7)$, mertebesi 6 olan bir devirli gruptur. 8 modülünde her $u$ tersinir elemanı için $u^2 = 1$ olur, çünkü $1^2 = 1$, $3^2 = 9$, $5^2 = 25$ ve $7^2 = 49$ sayılarının hepsi 8 modülünde $1$'e denktir. Demek ki $U(8)$ devirli değildir ve $U(8) \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ olur. Bu kısım her $U(n)$ grubunun yapısını bulur. Ana araç, elemanların mertebelerinin en büyüğüdür.
 
 ## Üs
 
@@ -54,7 +54,7 @@ Bu yüzden asal kuvvetler için $U(p^k)$'yi bulmak yeterlidir. $U(p^k)$ grubunun
    $$ U(2^k) = \langle -1 \rangle \times \langle 5 \rangle \cong \mathbb{Z}/2 \times \mathbb{Z}/2^{k-2} . $$
 :::
 
-1\. maddesinin ispatı $1 + p$'nin mertebesine ihtiyaç duyar.
+1\. maddenin ispatı $1 + p$'nin mertebesine ihtiyaç duyar.
 
 ::: lemma lem:fab-one-plus-p ($1 + p$'nin kuvvetleri)
 $p$ bir tek asal olsun. Her $j \geq 0$ için
@@ -64,7 +64,7 @@ $$ (1 + p)^{p^j} \equiv 1 + p^{j+1} \pmod{p^{j+2}} . $$
 ::: proof
 $j = 0$ için iki taraf da $1 + p$'dir. $(1 + p)^{p^j} = 1 + p^{j+1} u$ ve $u \equiv 1 \pmod p$ olsun. İki tarafın $p$. kuvvetini binom teoremiyle alalım:
 $$ (1 + p^{j+1} u)^p = 1 + p \cdot p^{j+1} u + \binom{p}{2} p^{2j+2} u^2 + \dots + p^{p(j+1)} u^p . $$
-$p$ tek olduğu için $p$, $\binom{p}{2} = p(p-1)/2$'yi böler, bu yüzden üçüncü terim $p^{2j+3}$ ile bölünür. Sonraki terimler $p^{3j+3}$ ile bölünür. İki üs de en az $j + 3$'tür. Böylece kuvvet $p^{j+3}$ modülünde $1 + p^{j+2} u$ olur ve $u \equiv 1 \pmod p$ olduğundan $p^{j+2} u \equiv p^{j+2}$ olur ($p^{j+3}$ modülünde).
+$p$ tek sayı olduğu için $p$, $\binom{p}{2} = p(p-1)/2$'yi böler, bu yüzden üçüncü terim $p^{2j+3}$ ile bölünür. Sonraki terimler $p^{3j+3}$ ile bölünür. İki üs de en az $j + 3$'tür. Böylece kuvvet $p^{j+3}$ modülünde $1 + p^{j+2} u$ olur ve $u \equiv 1 \pmod p$ olduğundan $p^{j+2} u \equiv p^{j+2}$ olur ($p^{j+3}$ modülünde).
 :::
 
 ::: proof

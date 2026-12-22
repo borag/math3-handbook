@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Soyut bir grubu ilk kez tanımlayan 1854 tarihli makalesinde [@cayley1854] Cayley, bir grubun tablosunun satırlarının elemanlarının permütasyonları olduğunu ve farklı elemanların farklı permütasyonlar verdiğini gözlemledi. Bu eşlemenin çarpımları koruduğunu açıkça söylemedi ve Burnside'ın kitabı teoremi Jordan'a atfeder [@burnside1897]. Cayley teoremi adı artık yerleşmiştir.
+Soyut bir grubu ilk kez tanımlayan 1854 tarihli makalesinde [@cayley1854] Cayley, bir grubun tablosundaki satırların, grubun elemanlarının permütasyonları olduğunu ve farklı elemanların farklı permütasyonlar verdiğini gözlemledi. Bu eşleştirmenin çarpımları koruduğunu açıkça söylemedi ve Burnside'ın kitabı teoremi Jordan'a atfeder [@burnside1897]. Cayley teoremi adı artık yerleşmiştir.
 
 Cauchy 1845'te, mertebesi bir $p$ asalına bölünen bir permütasyon grubunun mertebesi $p$ olan bir eleman içerdiğini ispatladı. @sec:act-cauchy kısmındaki, demetler ve bir döndürme kullanan kısa ispat, McKay'in 1959 tarihli tek sayfalık bir notunda yer aldı [@mckay1959].
 

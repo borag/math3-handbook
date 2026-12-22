@@ -28,13 +28,13 @@ Bir $G$ değişmeli grubunda $G = \langle g_1, \dots, g_n \rangle$ olacak biçim
 5. Rasyonel sayıların toplama altındaki $\mathbb{Q}$ grubu sonlu üreteçli değildir (@exr:fab-q-not-fg). $\mathbb{R}$ de değildir, çünkü sonlu üreteçli bir grup sayılabilirdir.
 :::
 
-## Her sonlu üreteçli grup bir kafesin bölümüdür
+## Her sonlu üreteçli grup bir kafesin bölüm grubudur
 
 $G$, $g_1, \dots, g_n$ ile üretilsin. Şunu tanımlayın:
 $$ \varphi \colon \mathbb{Z}^n \to G, \qquad \varphi(a_1, \dots, a_n) = a_1 g_1 + \dots + a_n g_n . $$
 Yukarıdaki kurallar $\varphi$'nin bir homomorfizma olduğunu gösterir. $g_i$'ler $G$'yi ürettiği için $\varphi$ örtendir. Çekirdeği $K$, $a_1 g_1 + \dots + a_n g_n = 0$ olan $(a_1, \dots, a_n)$ vektörlerinin kümesidir. Bu vektörlere üreteçler arasındaki *bağıntılar* diyoruz. Birinci izomorfizma teoremi (@thm:hom-first-isomorphism) şunu verir.
 
-::: proposition prop:fab-quotient-of-zn ($\mathbb{Z}^n$'nin bölümleri)
+::: proposition prop:fab-quotient-of-zn ($\mathbb{Z}^n$'nin bölüm grupları)
 Bir $G$ değişmeli grubu ancak ve ancak $\mathbb{Z}^n$'nin bir $K$ alt grubu için $G \cong \mathbb{Z}^n / K$ ise $n$ elemanla üretilir.
 :::
 
@@ -67,18 +67,18 @@ yani $g - h \in T(G)$. Bu adım $n(g + h) = ng + nh$ kuralını kullanır, bu y�
 4. Sıfırdan farklı karmaşık sayıların çarpma altındaki $\mathbb{C}^\times$ grubunda burulma elemanları birim köklerdir.
 :::
 
-::: proposition prop:fab-torsion-quotient (Burulmaya göre bölüm burulmasızdır)
-Her $G$ değişmeli grubu için $G / T(G)$ bölümü burulmasızdır.
+::: proposition prop:fab-torsion-quotient (Burulmaya göre bölüm grubu burulmasızdır)
+Her $G$ değişmeli grubu için $G / T(G)$ bölüm grubu burulmasızdır.
 :::
 
 ::: proof
-$g + T(G)$, $G / T(G)$ içinde sonlu $n$ mertebesine sahip olsun. O zaman $ng \in T(G)$, yani bir $m \geq 1$ için $m(ng) = 0$. Dolayısıyla $(mn) g = 0$ ve $g \in T(G)$. Böylece $g + T(G)$, bölümün birim elemanıdır.
+$g + T(G)$, $G / T(G)$ içinde sonlu $n$ mertebesine sahip olsun. O zaman $ng \in T(G)$, yani bir $m \geq 1$ için $m(ng) = 0$. Dolayısıyla $(mn) g = 0$ ve $g \in T(G)$. Böylece $g + T(G)$, bölüm grubunun birim elemanıdır.
 :::
 
 @sec:fab-structure kısmındaki yapı teoremi, sonlu üreteçli bir değişmeli grubun, sonlu olan burulma alt grubu ile bir $\mathbb{Z}^s$ grubunun çarpımı olduğunu gösterir. Burulma alt grubu sayabildiğimiz kısımdır, $\mathbb{Z}^s$ ise çizebildiğimiz kısımdır.
 
 ::: check chk:fab-additive
-1. $\mathbb{Z}/4 \times \mathbb{Z}/6$ grubunu $\mathbb{Z}^2$'nin bir bölümü olarak yazın ve çekirdeği üreten iki bağıntı verin.
+1. $\mathbb{Z}/4 \times \mathbb{Z}/6$ grubunu $\mathbb{Z}^2$'nin bir bölüm grubu olarak yazın ve çekirdeği üreten iki bağıntı verin.
 2. $\mathbb{Z}^2 \times \mathbb{Z}/6$ grubunun ve çarpma altında sıfırdan farklı gerçek sayılar olan $\mathbb{R}^\times$ grubunun burulma alt grubunu bulun.
-3. $\mathbb{Z} \times \mathbb{Z}/2$ grubunun $(1, 1)$ elemanının mertebesinin sonsuz olduğunu ve $2 (1, 1)$ elemanının da burulma olmadığını gösterin.
+3. $\mathbb{Z} \times \mathbb{Z}/2$ grubunun $(1, 1)$ elemanının mertebesinin sonsuz olduğunu ve $2 (1, 1)$ elemanının da burulma elemanı olmadığını gösterin.
 :::

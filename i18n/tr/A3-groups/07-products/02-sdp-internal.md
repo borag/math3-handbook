@@ -58,7 +58,7 @@ Tanımdaki koşulların her biri gereklidir. $S_3$ içinde $A_3 = \langle (1\ 2\
 
 Düzgün altıgenin dihedral grubu $D_6$'nın 12 elemanı vardır: $e, r, \dots, r^5$ dönmeleri ve $s, rs, \dots, r^5 s$ yansımaları (@thm:grp-dihedral-elements). İçinde iki normal alt grup buluruz.
 
-Yarım dönüş $r^3$ her elemanla değişir. Dönmelerle değişir ve @prop:grp-dihedral-relations içindeki $s r^k = r^{-k} s$ kuralı ile, $r^6 = e$ olduğundan, $s r^3 = r^{-3} s = r^3 s$ olur. Yani $K = \{e, r^3\}$, mertebesi 2 olan bir normal alt gruptur.
+Yarım dönüş $r^3$ her elemanla değişmelidir. Dönmelerle değişmelidir ve @prop:grp-dihedral-relations içindeki $s r^k = r^{-k} s$ kuralı ile, $r^6 = e$ olduğundan, $s r^3 = r^{-3} s = r^3 s$ olur. Yani $K = \{e, r^3\}$, mertebesi 2 olan bir normal alt gruptur.
 
 $H = \{e, r^2, r^4, s, r^2 s, r^4 s\}$ olsun. $120$ ve $240$ derecelik dönmeler ile $H$ içindeki üç yansıma, $p_1, p_3, p_5$ köşelerinin oluşturduğu üçgeni kendi üzerine taşır. Yani $H$ bu üçgenin $D_3$ grubudur ve üç köşe üzerindeki etkisiyle $D_3 \cong S_3$ olur. $H$ alt grubunun $D_6$ içindeki indeksi 2'dir, bu yüzden @prop:hom-index-two gereğince normaldir. Son olarak $r^3 \notin H$ olduğundan $H \cap K = \{e\}$ olur ve $|H| \cdot |K| = 12$ olur.
 
@@ -66,10 +66,10 @@ $H = \{e, r^2, r^4, s, r^2 s, r^4 s\}$ olsun. $120$ ve $240$ derecelik dönmeler
 $D_6 \cong S_3 \times \mathbb{Z}/2$. $S_3$ çarpanı $p_1 p_3 p_5$ üçgeninin grubudur ve $\mathbb{Z}/2$ çarpanı yarım dönüşle üretilir.
 :::
 
-İspat, yukarıdaki sayımın @thm:sdp-internal-direct ile birleşmesidir. Aynı yöntem, $n = 2m$ ve $m$ tek olan $D_n$ için de işe yarar (@exr:sdp-dihedral-product). $D_4$ için işe yaramaz. $D_4$ içinde mertebesi 4 olan her alt grup $r^2$ yarım dönüşünü içerir ve mertebesi 2 olan tek normal alt grup $\{e, r^2\}$'dir. Aslında $D_4$, iki has alt grubunun direkt çarpımı hiç değildir (@chk:sdp-internal).
+İspat, yukarıdaki sayımın @thm:sdp-internal-direct ile birleşmesidir. Aynı yöntem, $n = 2m$ ve $m$ tek sayı olan $D_n$ için de işe yarar (@exr:sdp-dihedral-product). $D_4$ için işe yaramaz. $D_4$ içinde mertebesi 4 olan her alt grup $r^2$ yarım dönüşünü içerir ve mertebesi 2 olan tek normal alt grup $\{e, r^2\}$'dir. Aslında $D_4$, hiçbir iki has alt grubunun direkt çarpımı değildir (@chk:sdp-internal).
 
 ::: check chk:sdp-internal
 1. $\mathbb{Z}/12$ içinde $\langle 4 \rangle$ ve $\langle 3 \rangle$ alt gruplarının bir iç direkt çarpım verdiğini gösterin. Bu, devirli grupların hangi çarpımıdır?
 2. $U(8) = \{1, 3, 5, 7\}$ grubunu, mertebesi 2 olan iki alt grubun iç direkt çarpımı olarak yazın.
-3. $D_4$'ün, mertebesi 4 olan hiçbir $H$ ve mertebesi 2 olan hiçbir $K$ grubu için $H \times K$ ile izomorf olmadığını açıklayın.
+3. $D_4$'ün, mertebesi 4 olan hiçbir $H$ ve mertebesi 2 olan hiçbir $K$ grubu için $H \times K$ ile neden izomorf olmadığını açıklayın.
 :::

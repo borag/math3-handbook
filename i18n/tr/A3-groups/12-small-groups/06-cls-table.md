@@ -71,7 +71,7 @@ Mertebesi 8 veya 12 olan bir grubu profilinden adlandırmak. Mertebesi 2 olan el
 
 ## İzomorfizmayı program ile test etmek
 
-Profil, mertebe 15'e kadar her soruyu çözer, ama izomorfizmayı doğrudan test eden bir program küçük iki grubun herhangi biri için çalışır. $S$'den $T$'ye bir $f$ izomorfizması, $S$'nin $g_1, \dots, g_k$ üreteçlerinin görüntüleriyle belirlenir ve her $f(g_i)$ elemanının mertebesi $g_i$'nin mertebesiyle aynı olmalıdır. Bu yüzden bir program, mertebeleri doğru olan bütün görüntü seçimlerini deneyebilir. Her seçim için tek olası dönüşümü kurar ve onu kontrol eder.
+Profil, mertebe 15'e kadar her soruyu çözer, ama izomorfizmayı doğrudan test eden bir program herhangi iki küçük grup için çalışır. $S$'den $T$'ye bir $f$ izomorfizması, $S$'nin $g_1, \dots, g_k$ üreteçlerinin görüntüleriyle belirlenir ve her $f(g_i)$ elemanının mertebesi $g_i$'nin mertebesiyle aynı olmalıdır. Bu yüzden bir program, mertebeleri doğru olan bütün görüntü seçimlerini deneyebilir. Her seçim için tek olası dönüşümü kurar ve onu kontrol eder.
 
 ::: algorithm alg:cls-isomorphic (Küçük grupların izomorfizması)
 Girdi: iki sonlu $S$ ve $T$ grubunun tabloları. Çıktı: bir $S \to T$ izomorfizması ya da böyle bir izomorfizma olmadığı cevabı.

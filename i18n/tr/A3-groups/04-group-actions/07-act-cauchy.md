@@ -50,7 +50,7 @@ Sonlu bir $G$ grubu, ancak ve ancak her elemanının mertebesi $p$'nin bir kuvve
 $|G| = p^k$ ise @cor:cos-order-divides gereğince her elemanın mertebesi $p^k$'yı böler, dolayısıyla $p$'nin bir kuvvetidir. Tersine, $p$'den farklı bir $q$ asalı $|G|$'yi bölseydi, @thm:act-cauchy gereğince mertebesi $q$ olan bir eleman olurdu ve bu mertebe $p$'nin bir kuvveti değildir.
 :::
 
-Cauchy teoremi, mertebesi $p$ olan devirli alt gruplar verir. Bölüm 5 çok daha ileri gider. $p^k$, $|G|$'yi bölen $p$'nin en büyük kuvveti olduğunda, Sylow teoremleri mertebesi $p^k$ olan alt gruplar verir. Bu alt grupları aynı araçla sayarlar: bir $p$-grubunun $p$ modülünde sabit noktaları.
+Cauchy teoremi, mertebesi $p$ olan devirli alt gruplar verir. Bölüm 5 çok daha ileri gider. $p^k$, $p$'nin $|G|$'yi bölen en büyük kuvveti olduğunda, Sylow teoremleri mertebesi $p^k$ olan alt gruplar verir. Bu alt grupları aynı araçla sayarlar: bir $p$-grubunun $p$ modülünde sabit noktaları.
 
 [Augustin-Louis Cauchy]{.idx} teoremi 1845'te ispatladı. Buradaki demetli ve döndürmeli ispat [James McKay]{.idx} tarafından bulundu [@mckay1959].
 

@@ -16,7 +16,7 @@ $N$ normal olduğu için $h_1 n_2 h_1^{-1}$, $N$ içinde yer alır. Böylece $N$
 $N$, bir $G$ grubunun normal alt grubu olsun. $N \cap H = \{e\}$ ve $NH = G$ koşullarını sağlayan bir $H$ alt grubuna $N$'nin bir **tümleyen**i (complement) denir.
 :::
 
-$H$, $N$'nin bir tümleyeni ise $G$'nin her elemanı, $n \in N$ ve $h \in H$ olmak üzere tek bir biçimde bir $nh$ çarpımıdır. $n_1 h_1 = n_2 h_2$ ise $n_2^{-1} n_1 = h_2 h_1^{-1}$, $N \cap H = \{e\}$ içinde yer alır. $nhN = hN$ yan kümesini $h$'ye gönderen $G/N \to H$ dönüşümü iyi tanımlıdır ve bir izomorfizmadır. Yani bir tümleyen, $G$ içindeki $G/N$'nin bir kopyasıdır.
+$H$, $N$'nin bir tümleyeni ise $G$'nin her elemanı, $n \in N$ ve $h \in H$ olmak üzere tek bir biçimde bir $nh$ çarpımıdır. $n_1 h_1 = n_2 h_2$ ise $n_2^{-1} n_1 = h_2 h_1^{-1}$, $N \cap H = \{e\}$ içinde yer alır. $nhN = hN$ yan kümesini $h$'ye gönderen $G/N \to H$ dönüşümü iyi tanımlıdır ve bir izomorfizmadır. Yani bir tümleyen, $G$ içinde bulunan bir $G/N$ kopyasıdır.
 
 Her $h \in H$ için, $h$ ile eşleme (@def:hom-conjugation), $N$ normal olduğundan $N$'yi $N$'ye gönderir. Kısıtlaması
 $$ \varphi_h \colon N \to N, \qquad \varphi_h(n) = h n h^{-1} $$
@@ -97,7 +97,7 @@ $D_n$ içinde dönmelerin $N = \langle r \rangle$ alt grubunun indeksi 2'dir, bu
 @fig:sdp-dihedral-twist üçgen için etkiyi gösteriyor. $s$ yansıması bir aynadır ve aynada saat yönünün tersine bir dönme, saat yönünde bir dönmeye dönüşür.
 
 ::: figure fig:sdp-dihedral-twist {fig=a3-sdp-dihedral-twist width=0.9}
-Solda: $r$ dönmesi üçgenin köşelerini saat yönünün tersine taşır, $p_1 \to p_2 \to p_3$. Sağda: kesikli doğrudaki $s$ yansıması ile eşledikten sonra dönme köşeleri saat yönünde taşır, $p_1 \to p_3 \to p_2$. Yani $s r s^{-1} = r^{-1}$ olur ve $\mathbb{Z}/2$, $\mathbb{Z}/3$ üzerinde $x \mapsto -x$ ile etki eder.
+Solda: $r$ dönmesi üçgenin köşelerini saat yönünün tersine taşır, $p_1 \to p_2 \to p_3$. Sağda: kesikli doğruya göre $s$ yansıması ile eşledikten sonra dönme köşeleri saat yönünde taşır, $p_1 \to p_3 \to p_2$. Yani $s r s^{-1} = r^{-1}$ olur ve $\mathbb{Z}/2$, $\mathbb{Z}/3$ üzerinde $x \mapsto -x$ ile etki eder.
 :::
 
 ::: example ex:sdp-examples (Yarı direkt çarpımlar)
@@ -111,7 +111,7 @@ bu, afin gruptaki örüntünün aynısıdır. Yani $E \cong \mathbb{R}^2 \rtimes
 :::
 
 ::: figure fig:sdp-affine-line {fig=a3-sdp-affine-line width=0.95}
-$\mathbb{Z}/5$'in afin grubunun üç elemanı; her $x$'ten görüntüsüne bir ok çizilmiştir. $x \mapsto x + 1$ ötelemesi bir 5-devirdir. $x \mapsto 2x$ çarpması 0'ı sabit tutar ve geri kalanlar üzerinde bir 4-devirdir. $x \mapsto 2x + 1$ dönüşümü 4'ü sabit tutar ve diğer kalanları $(0\ 1\ 3\ 2)$ 4-devri içinde taşır.
+$\mathbb{Z}/5$'in afin grubunun üç elemanı; her $x$'ten görüntüsüne bir ok çizilmiştir. $x \mapsto x + 1$ ötelemesi bir 5-devirdir. $x \mapsto 2x$ çarpması 0'ı sabit tutar ve geri kalanlar üzerinde bir 4-devirdir. $x \mapsto 2x + 1$ dönüşümü 4'ü sabit tutar ve diğer kalanları $(0\ 1\ 3\ 2)$ 4-devri hâlinde taşır.
 :::
 
 ::: figure fig:sdp-plane-isometries {fig=a3-sdp-plane-isometries width=0.65}

@@ -32,7 +32,7 @@ Bu sınıflandırmanın ispatı, birçok yazarın kaleminden çıkmış, binlerc
 
 Bileşim çarpanları grubu belirlemez (@fig:jh-factor-bars). İki çarpan olsa bile seçenekler farklıdır. $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ gruplarının ikisinin de çarpanları $\mathbb{Z}/2, \mathbb{Z}/2$'dir. $\mathbb{Z}/6$ ve $S_3$ gruplarının ikisinin de çarpanları $\mathbb{Z}/2, \mathbb{Z}/3$'tür. $S_5$ ve $A_5 \times \mathbb{Z}/2$ gruplarının ikisinin de çarpanları $\mathbb{Z}/2, A_5$'tir.
 
-Bu yüzden sonlu grupların incelenmesi iki parçaya ayrılır: basit gruplar ve bir normal alt grup $N$ ile bir bölüm $G/N$'den bir $G$ grubu kurmanın yolları. Bölüm 7 bu tür grupları direkt ve yarı direkt çarpımlar olarak kurdu. Bölüm 12, mertebesi en çok 15 olan bütün grupları sıralar ve bu iki parçayı da küçük ölçekte ele alır.
+Bu yüzden sonlu grupların incelenmesi iki parçaya ayrılır: basit gruplar ve bir $N$ normal alt grubu ile bir $G/N$ bölüm grubundan bir $G$ grubu kurmanın yolları. Bölüm 7 bu tür grupları direkt ve yarı direkt çarpımlar olarak kurdu. Bölüm 12, mertebesi en çok 15 olan bütün grupları listeler ve bu iki parçayı da küçük ölçekte ele alır.
 
 ::: check chk:jh-simple
 1. Hangi sonlu grupların tek bir bileşim çarpanı vardır?

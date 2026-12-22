@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{Z}/60$ grubunun 12 bileşim serisi vardır. @fig:jh-opening bunlardan ikisini çizer: birinde çarpanlar $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/3, \mathbb{Z}/5$ sırasıyla, ötekinde $\mathbb{Z}/5, \mathbb{Z}/3, \mathbb{Z}/2, \mathbb{Z}/2$ sırasıyla gelir. Öbür on seri aynı dört çarpanı başka sıralarla verir. Bu kısmın teoremi, çarpanların listesinin her sonlu grubun her bileşim serisi için aynı olduğunu söyler.
+$\mathbb{Z}/60$ grubunun 12 bileşim serisi vardır. @fig:jh-opening bunlardan ikisini çizer: birinde çarpanlar $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/3, \mathbb{Z}/5$ sırasıyla, ötekinde $\mathbb{Z}/5, \mathbb{Z}/3, \mathbb{Z}/2, \mathbb{Z}/2$ sırasıyla gelir. Öbür on seri aynı dört çarpanı başka sıralarla verir. Bu kısmın teoremi, sonlu bir grubun bütün bileşim serilerinde çarpanların listesinin aynı olduğunu söyler.
 
 ## Denk seriler
 
@@ -15,7 +15,7 @@ Bir $G$ grubunun $G = G_0 \supseteq \dots \supseteq G_m = \{e\}$ ve $G = H_0 \su
 $$ G_i / G_{i+1} \cong H_{\sigma(i)} / H_{\sigma(i)+1} \qquad \text{şu değerler için: } i = 0, 1, \dots, n - 1 . $$
 :::
 
-Sözle söylersek, iki serinin çarpanları sıra ve izomorfizma farkıyla, her çarpan kaç kez geçiyorsa o kadar sayılarak aynıysa bu iki seri denktir. Serilerin denkliği bir denklik bağıntısıdır: $\sigma$ için birim fonksiyonu, sonra $\sigma^{-1}$'i, sonra iki birebir örten fonksiyonun bileşkesini alın. @fig:jh-z12-paths içindeki $\mathbb{Z}/12$'nin üç bileşim serisi birbirine denktir.
+Sözle söylersek, iki serinin çarpanları sıra ve izomorfizma farkıyla, her çarpan kaç kez geçiyorsa o kadar sayılarak aynıysa bu iki seri denktir. Serilerin denkliği bir denklik bağıntısıdır: $\sigma$ için birim dönüşümü, sonra $\sigma^{-1}$'i, sonra iki birebir örten fonksiyonun bileşkesini alın. @fig:jh-z12-paths içindeki $\mathbb{Z}/12$'nin üç bileşim serisi birbirine denktir.
 
 ## Teorem
 
@@ -71,7 +71,7 @@ zincirinde $\langle p_1 \cdots p_{i-1} \rangle / \langle p_1 \cdots p_i \rangle$
 :::
 
 ::: check chk:jh-theorem
-1. $\mathbb{Z}/36$'nın bileşim çarpanlarını sıralayın ve bileşim serilerini sayın.
+1. $\mathbb{Z}/36$'nın bileşim çarpanlarını listeleyin ve bileşim serilerini sayın.
 2. Bir sonlu $G$ grubunun çarpanları $\mathbb{Z}/2$, $\mathbb{Z}/3$, $\mathbb{Z}/2$ olan bir bileşim serisi var. $|G|$'yi bulun. $G$'nin uzunluğu 2 olan bir bileşim serisi olabilir mi?
 3. Bir sonlu grubun ancak ve ancak bileşim uzunluğu 1 ise basit olduğunu gösterin.
 :::

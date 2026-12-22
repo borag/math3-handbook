@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir pozitif tam sayı asal sayılara ayrılır ve bir asal sayı daha fazla ayrılmaz. Sonlu bir grup da benzer biçimde parçalara ayrılır. $G = \mathbb{Z}/12$ alın. $\langle 2 \rangle = \{0, 2, 4, 6, 8, 10\}$ alt grubunun indeksi 2'dir ve onun içinde $\langle 4 \rangle = \{0, 4, 8\}$ alt grubunun indeksi yine 2'dir. Bu bir zincir verir:
 $$ \mathbb{Z}/12 \supseteq \langle 2 \rangle \supseteq \langle 4 \rangle \supseteq \{0\} $$
-Bölümler sırasıyla $(\mathbb{Z}/12)/\langle 2 \rangle \cong \mathbb{Z}/2$, sonra $\langle 2 \rangle / \langle 4 \rangle \cong \mathbb{Z}/2$, sonra $\langle 4 \rangle / \{0\} \cong \mathbb{Z}/3$ olur. Değişmeli bir grubun her alt grubu normaldir, bu yüzden her bölüm bir gruptur. $\mathbb{Z}/12 \supseteq \langle 2 \rangle \supseteq \langle 6 \rangle \supseteq \{0\}$ zinciri $\mathbb{Z}/2$, $\mathbb{Z}/3$, $\mathbb{Z}/2$ bölümlerini, $\mathbb{Z}/12 \supseteq \langle 3 \rangle \supseteq \langle 6 \rangle \supseteq \{0\}$ zinciri ise $\mathbb{Z}/3$, $\mathbb{Z}/2$, $\mathbb{Z}/2$ bölümlerini verir. Parçaların sırası değişir, parçalar aynı kalır. Bu bölüm, bunun her zaman olduğunu ispatlar.
+Bölüm grupları sırasıyla $(\mathbb{Z}/12)/\langle 2 \rangle \cong \mathbb{Z}/2$, sonra $\langle 2 \rangle / \langle 4 \rangle \cong \mathbb{Z}/2$, sonra $\langle 4 \rangle / \{0\} \cong \mathbb{Z}/3$ olur. Değişmeli bir grubun her alt grubu normaldir, bu yüzden bu bölümlerin her biri bir gruptur. $\mathbb{Z}/12 \supseteq \langle 2 \rangle \supseteq \langle 6 \rangle \supseteq \{0\}$ zinciri $\mathbb{Z}/2$, $\mathbb{Z}/3$, $\mathbb{Z}/2$ bölüm gruplarını, $\mathbb{Z}/12 \supseteq \langle 3 \rangle \supseteq \langle 6 \rangle \supseteq \{0\}$ zinciri ise $\mathbb{Z}/3$, $\mathbb{Z}/2$, $\mathbb{Z}/2$ bölüm gruplarını verir. Parçaların sırası değişir, parçalar aynı kalır. Bu bölüm, bunun her zaman olduğunu ispatlar.
 
 ## Alt normal seri
 
@@ -35,14 +35,14 @@ zinciri bir alt normal seridir: her adımın indeksi 2'dir ve indeksi 2 olan bir
 Bazı seriler uzatılabilir. $\mathbb{Z}/12 \supseteq \langle 4 \rangle \supseteq \{0\}$ zincirinde ilk çarpan $\mathbb{Z}/4$'tür ve $\langle 2 \rangle$ alt grubu $\mathbb{Z}/12$ ile $\langle 4 \rangle$ arasına sığar. Çarpanı basit grup (@def:alt-simple-group) olan bir adıma hiçbir alt grup sığmaz:
 
 ::: lemma lem:jh-maximal-simple (Basit çarpanlar)
-$N$, $G$'nin $N \neq G$ olan bir normal alt grubu olsun. $G/N$ bölümü, ancak ve ancak $N \subsetneq M \subsetneq G$ sağlayan hiçbir $M$ normal alt grubu $G$'de yoksa basittir.
+$N$, $G$'nin $N \neq G$ olan bir normal alt grubu olsun. $G/N$ bölüm grubu, ancak ve ancak $N \subsetneq M \subsetneq G$ sağlayan hiçbir $M$ normal alt grubu $G$'de yoksa basittir.
 :::
 
 ::: proof
 Karşılık teoremine (@thm:hom-correspondence) göre $M \mapsto M/N$, $G$'nin $N$'yi içeren normal alt gruplarından $G/N$'nin normal alt gruplarına birebir örten bir fonksiyondur. $N$ ve $G$ alt grupları $\{N\}$ ve $G/N$'ye gider ve $N \neq G$ olduğundan $G/N \neq \{N\}$ olur. Bu yüzden $G/N$'nin bu ikisinden başka normal alt grubu olmaması, ancak ve ancak $G$'nin $N$ ile $G$ arasında kesin olarak yer alan bir normal alt grubunun olmamasıyla aynıdır.
 :::
 
-Bu özelliği taşıyan $N \neq G$ normal alt grubu, $G$'nin bir maksimal normal alt grubudur. $\mathbb{Z}/12$ içinde maksimal normal alt gruplar, indeksi asal olan $\langle 2 \rangle$ ve $\langle 3 \rangle$ alt gruplarıdır.
+Bu özelliği taşıyan bir $N \neq G$ normal alt grubuna $G$'nin bir maksimal normal alt grubu denir. $\mathbb{Z}/12$ içinde maksimal normal alt gruplar, indeksi asal olan $\langle 2 \rangle$ ve $\langle 3 \rangle$ alt gruplarıdır.
 
 ::: definition def:jh-composition-series (Bileşim serisi)
 Bir $G$ grubunun **bileşim serisi** (composition series), bütün çarpanları basit grup olan bir alt normal seridir. Bu serinin çarpanları, serinin **bileşim çarpanı**larıdır (composition factors).
@@ -73,7 +73,7 @@ $\mathbb{Z}$ grubu sonsuzdur ve bir bileşim serisi yoktur (@prop:jh-z-no-series
 ::: algorithm alg:jh-maximal-normal (Maksimal normal alt gruplar)
 Girdi: sonlu bir $G$ grubunun tablosu, alt gruplarının listesi ve bir $K$ alt grubu. Çıktı: $K$'nin maksimal normal alt grupları.
 
-1. $G$'nin $N \subseteq K$, $N \neq K$ ve her $x \in K$ ile $y \in N$ için $x y x^{-1} \in N$ olan alt gruplarını $N$ olarak tutun.
+1. $G$'nin $N \subseteq K$, $N \neq K$ ve her $x \in K$ ile $y \in N$ için $x y x^{-1} \in N$ koşullarını sağlayan $N$ alt gruplarını tutun.
 2. Tutulan alt gruplardan, tutulan daha büyük bir alt grubun içinde yer almayanları döndürün.
 :::
 

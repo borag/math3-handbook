@@ -28,7 +28,7 @@ $G$, $X$ üzerinde etki etsin. Bir $g \in G$ için $y = g \cdot x$ olduğunda $x
 Bağıntı yansıyandır, çünkü $x = e \cdot x$. Simetriktir: $y = g \cdot x$ ise $x = g^{-1} \cdot y$. Geçişkendir: $y = g \cdot x$ ve $z = h \cdot y$ ise $z = (hg) \cdot x$. $x$'in sınıfı, bütün $g \cdot x$ noktalarının kümesidir, yani $G \cdot x$ yörüngesidir. Bir denklik bağıntısının sınıfları bir bölüntü oluşturur (@thm:equivalence-partition).
 :::
 
-İspat, bir grubun her kuralını bir kez kullanır: yansıma için birim eleman, simetri için ters elemanlar, geçişkenlik için çarpımlar. Bir alt grubun yan kümeleri özel bir durumdur. $H$ alt grubu $G$ üzerinde $h \cdot x = xh^{-1}$ ile etki eder (@pit:act-right-multiplication) ve $x$'in yörüngesi $xH$ sol yan kümesidir. Böylece @prop:act-orbits-partition, @prop:cos-cosets-partition önermesini yeniden ispatlar.
+İspat, bir grubun her kuralını bir kez kullanır: yansıyan olması için birim eleman, simetrik olması için ters elemanlar, geçişken olması için çarpımlar. Bir alt grubun yan kümeleri özel bir durumdur. $H$ alt grubu $G$ üzerinde $h \cdot x = xh^{-1}$ ile etki eder (@pit:act-right-multiplication) ve $x$'in yörüngesi $xH$ sol yan kümesidir. Böylece @prop:act-orbits-partition, @prop:cos-cosets-partition önermesini yeniden ispatlar.
 
 ## Sabitleyenler ve sabit noktalar
 
@@ -76,7 +76,7 @@ Bir $x$ noktası, ancak ve ancak yörüngesi $\{x\}$ ise, yani $G_x = G$ ise $X^
 Bazı permütasyonların ürettiği grup altında $x$'in yörüngesini bulmak için grubu listelememiz gerekmez. $x$'ten başlarız ve yeni nokta çıkmayana kadar üreteçleri uygularız. Grubun her elemanı, üreteçlerden ve onların terslerinden oluşan bir kelimedir (@prop:cos-words). Sonlu bir grupta $s$'nin tersi, $m$, $s$'nin mertebesi olmak üzere $s^{m - 1}$ kuvvetidir. Bu yüzden üreteçlerle yazılan kelimeler her $g \cdot x$ noktasına ulaşır ve arama bütün yörüngeyi bulur. Yol boyunca her yeni nokta için ona ulaşan üreteci ve geldiği noktayı kaydederiz. Bu kayıt Schreier vektörüdür.
 
 ::: algorithm alg:act-orbit (Yörünge ve Schreier vektörü)
-Girdi: $X$'in bir permütasyon grubunun $s_1, \dots, s_k$ üreteçleri ve bir $x$ noktası. Çıktı: $G \cdot x$ yörüngesi ve $x$'ten farklı her $y$ noktası için, $s_{\mathrm{gen}(y)}(\mathrm{from}(y)) = y$ olacak biçimde bir $\mathrm{gen}(y)$ üreteç indeksi ve bir $\mathrm{from}(y)$ noktası.
+Girdi: $X$'in bir permütasyon grubunun $s_1, \dots, s_k$ üreteçleri ve bir $x$ noktası. Çıktı: $G \cdot x$ yörüngesi ve bu yörüngenin $x$'ten farklı her $y$ noktası için, $s_{\mathrm{gen}(y)}(\mathrm{from}(y)) = y$ olacak biçimde bir $\mathrm{gen}(y)$ üreteç indeksi ve bir $\mathrm{from}(y)$ noktası.
 
 1. $x$'i $O$ listesine koyun ve görüldü diye işaretleyin.
 2. $O$'nun noktalarını sırayla alın. Her $s_j$ üreteci için:

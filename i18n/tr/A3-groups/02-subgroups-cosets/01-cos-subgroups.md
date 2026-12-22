@@ -24,7 +24,7 @@ Alt grup, $G$'nin işleminin $H$'ye kısıtlanmasıyla elde edilen bir gruptur. 
 5. $\mathbb{Z}/12$ içinde $\{0, 4, 8\}$ kümesi bir alt gruptur: $4 + 4 = 8$, $4 + 8 = 0$, $8 + 8 = 4$ ve $4$ ile $8$ birbirinin tersidir.
 :::
 
-Şimdi alt grup olmayan kümelere bakalım. Tek tam sayılar $\mathbb{Z}$'nin alt grubu değildir: $1 + 1 = 2$ çifttir ve $0$ yoktur. Doğal sayılar $\{0, 1, 2, \dots\}$ kümesi $0$'ı ve bütün toplamları içerir ama $1$'in negatifi olan $-1$'i içermez. $D_n$'nin yansımalar kümesi birim elemanı içermez. $\{1, -1\}$ kümesi $\mathbb{R}^\times$'nin bir alt grubudur ama toplama altında $\mathbb{R}$'nin alt grubu değildir, çünkü işlemler farklıdır. Bir alt grup her zaman daha büyük grubun işlemini kullanır.
+Şimdi alt grup olmayan kümelere bakalım. Tek sayılar $\mathbb{Z}$'nin alt grubu değildir: $1 + 1 = 2$ çifttir ve $0$ yoktur. Doğal sayılar $\{0, 1, 2, \dots\}$ kümesi $0$'ı ve bütün toplamları içerir ama $1$'in negatifi olan $-1$'i içermez. $D_n$'nin yansımalar kümesi birim elemanı içermez. $\{1, -1\}$ kümesi $\mathbb{R}^\times$'nin bir alt grubudur ama toplama altında $\mathbb{R}$'nin alt grubu değildir, çünkü işlemler farklıdır. Bir alt grup her zaman daha büyük grubun işlemini kullanır.
 
 ## Alt grup testi
 

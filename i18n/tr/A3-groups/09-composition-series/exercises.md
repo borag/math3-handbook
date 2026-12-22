@@ -71,7 +71,7 @@ $N$, sonlu bir $G$ grubunun normal alt grubu olsun ve $G = G_0 \supseteq \dots \
 $G$, $p$ asal olmak üzere $p^n$ mertebeli bir grup olsun ve $0 \leq k \leq n$ olsun.
 
 1. $G$ grubunun $p^k$ mertebeli bir normal alt grubu olduğunu gösterin.
-2. $G$ grubunun her $H$ alt grubunun, $G$'nin her çarpanının mertebesi $p$ olan bir alt normal serisinin terimi olduğunu gösterin.
+2. $G$ grubunun her $H$ alt grubunun, $G$ için yazılan ve her çarpanının mertebesi $p$ olan bir alt normal serinin terimi olduğunu gösterin.
 :::
 
 ::: exercise exr:jh-direct-cancel {level=3}
@@ -92,7 +92,7 @@ $G$ grubunun bir esas serisi, $G$ grubunun normal alt gruplarından oluşan $G =
 :::
 
 ::: exercise exr:jh-zassenhaus-cyclic {level=4 source=zassenhaus1934}
-$\mathbb{Z}/n$ grubunda, $n$ sayısını bölen her $d$ mertebesi için bir alt grup vardır. Bu alt grubu $\langle d \rangle'$ ile yazın; böylece $\langle a \rangle'$ ile $\langle b \rangle'$ alt gruplarının toplamı $\langle \operatorname{lcm}(a, b) \rangle'$, kesişimleri $\langle \gcd(a, b) \rangle'$ olur.
+$\mathbb{Z}/n$ grubunda, $n$ sayısını bölen her $d$ mertebesi için tek bir alt grup vardır. Bu alt grubu $\langle d \rangle'$ ile yazın; böylece $\langle a \rangle'$ ile $\langle b \rangle'$ alt gruplarının toplamı $\langle \operatorname{lcm}(a, b) \rangle'$, kesişimleri $\langle \gcd(a, b) \rangle'$ olur.
 
 1. $a^* \mid a$ ve $b^* \mid b$ olmak üzere $A = \langle a \rangle'$, $A^* = \langle a^* \rangle'$, $B = \langle b \rangle'$ ve $B^* = \langle b^* \rangle'$ olsun. @lem:jh-zassenhaus içindeki iki bölüm grubunun mertebelerinin şunlar olduğunu gösterin:
 $$ \frac{\operatorname{lcm}(a^*, \gcd(a, b))}{\operatorname{lcm}(a^*, \gcd(a, b^*))} \quad \text{ve} \quad \frac{\operatorname{lcm}(b^*, \gcd(a, b))}{\operatorname{lcm}(b^*, \gcd(a^*, b))} . $$
@@ -104,6 +104,6 @@ $$ \frac{\operatorname{lcm}(a^*, \gcd(a, b))}{\operatorname{lcm}(a^*, \gcd(a, b^
 $G$ sonlu bir grup olsun.
 
 1. $G$ grubunun her alt normal serisinin bir bileşim serisine inceltilebileceğini gösterin.
-2. Tekrarlanan terimi olmayan bir alt normal serinin uzunluğunun en çok $G$ grubunun bileşim uzunluğu kadar olduğunu gösterin.
+2. $G$ grubunun, tekrarlanan terimi olmayan bir alt normal serisinin uzunluğunun en çok $G$ grubunun bileşim uzunluğu kadar olduğunu gösterin.
 3. $N$, $G$ grubunun normal alt grubu olsun. $G$ grubunun bileşim uzunluğunun, $N$ ve $G/N$ gruplarının bileşim uzunluklarının toplamı olduğunu gösterin.
 :::

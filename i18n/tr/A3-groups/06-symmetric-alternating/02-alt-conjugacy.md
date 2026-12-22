@@ -42,7 +42,7 @@ ve $\sigma$'yı okuyun: $1 \mapsto 2$, $2 \mapsto 5$, $3 \mapsto 4$, $4 \mapsto 
 
 ## Bir sınıfın büyüklüğü
 
-Verilen bir devir tipindeki permütasyonları saymak için bir şablonu doldurun. $S_5$ içinde $3 + 2$ tipi için şablon $(\cdot\ \cdot\ \cdot)(\cdot\ \cdot)$ olur. $1, \dots, 5$ sayılarını beş yere yazmanın $5! = 120$ yolu vardır. Bu tipteki her permütasyon $3 \cdot 2 = 6$ doldurmadan gelir, çünkü 3-devri 3 noktasından herhangi birinde, transpozisyon da 2 noktasından herhangi birinde başlayabilir. Yani $3 + 2$ tipinde $120/6 = 20$ permütasyon vardır. Birkaç devrin uzunluğu aynıysa, doldurmalar bütün devirlerin yerini de değiştirebilir.
+Verilen bir devir tipindeki permütasyonları saymak için bir şablonu doldurun. $S_5$ içinde $3 + 2$ tipi için şablon $(\cdot\ \cdot\ \cdot)(\cdot\ \cdot)$ olur. $1, \dots, 5$ sayılarını beş yere yazmanın $5! = 120$ yolu vardır. Bu tipteki her permütasyon $3 \cdot 2 = 6$ doldurmadan gelir, çünkü 3-devri 3 noktasından herhangi birinde, transpozisyon da 2 noktasından herhangi birinde başlayabilir. Yani $3 + 2$ tipinde $120/6 = 20$ permütasyon vardır. Birkaç devrin uzunluğu aynıysa, doldurmalar, devirleri bütün olarak birbirleriyle de değiş tokuş edebilir.
 
 ::: proposition prop:alt-class-size (Bir sınıfın büyüklüğü)
 $n$'nin bir bölüntüsünde, $k = 1, \dots, n$ için $k$'ye eşit $m_k$ parça olsun. $S_n$ içinde bu devir tipine sahip permütasyonların sayısı şudur:
@@ -51,7 +51,7 @@ Bu tipteki her permütasyonun merkezleyeninin $\prod_k k^{m_k} m_k!$ elemanı va
 :::
 
 ::: proof
-Her $k$ için uzunluğu $k$ olan $m_k$ boş devirli bir şablon yapın; sabit noktalar uzunluğu 1 olan devirler olarak dâhildir. $n$ yeri $1, \dots, n$ ile $n!$ yolun hepsinde doldurmak, bu tipteki her permütasyonu verir. @thm:alt-cycle-decomposition içindeki teklik uyarınca iki doldurma, ancak ve ancak bazı devirlerin başlangıç noktaları ve eşit uzunluktaki devirlerin sırası bakımından farklıysa aynı permütasyonu verir. Uzunluğu $k$ olan her devrin $k$ başlangıç noktası vardır ve uzunluğu $k$ olan $m_k$ devir $m_k!$ sırayla dizilebilir. Böylece her permütasyon tam olarak $\prod_k k^{m_k} m_k!$ doldurmadan gelir ve bu @eq:alt-class-size sonucunu verir. @thm:alt-conjugacy gereğince bu tipteki permütasyonlar tek bir eşlenik sınıfı oluşturur ve @prop:act-class-size gereğince büyüklüğü $[S_n : C_{S_n}(\sigma)]$'dır. Yani $|C_{S_n}(\sigma)| = \prod_k k^{m_k} m_k!$ olur.
+Her $k$ için uzunluğu $k$ olan $m_k$ boş devirli bir şablon yapın; sabit noktalar uzunluğu 1 olan devirler olarak dâhildir. $n$ yeri $1, \dots, n$ ile $n!$ yolun hepsinde doldurmak, bu tipteki her permütasyonu verir. @thm:alt-cycle-decomposition içindeki teklik uyarınca iki doldurma, ancak ve ancak yalnızca bazı devirlerin başlangıç noktaları ve eşit uzunluktaki devirlerin sırası bakımından farklıysa aynı permütasyonu verir. Uzunluğu $k$ olan her devrin $k$ başlangıç noktası vardır ve uzunluğu $k$ olan $m_k$ devir $m_k!$ sırayla dizilebilir. Böylece her permütasyon tam olarak $\prod_k k^{m_k} m_k!$ doldurmadan gelir ve bu @eq:alt-class-size sonucunu verir. @thm:alt-conjugacy gereğince bu tipteki permütasyonlar tek bir eşlenik sınıfı oluşturur ve @prop:act-class-size gereğince büyüklüğü $[S_n : C_{S_n}(\sigma)]$'dır. Yani $|C_{S_n}(\sigma)| = \prod_k k^{m_k} m_k!$ olur.
 :::
 
 $S_5$ için yedi bölüntü, @fig:alt-classes-s5 içindeki sınıfları verir. Büyüklükleri şu toplamı verir:
@@ -63,11 +63,11 @@ $S_5$'in yedi eşlenik sınıfı, 5'in her bölüntüsü için bir tane. Her kut
 :::
 
 ::: example ex:alt-centralizer (Bir merkezleyen)
-$S_5$ içinde $(1\ 2\ 3)$ elemanının sınıfı $3 + 1 + 1$ tipindedir ve $120/(3 \cdot 1 \cdot 2!) = 20$ elemanı vardır. Yani merkezleyeninin $120/20 = 6$ elemanı vardır. Altısını bulmak kolaydır: $(1\ 2\ 3)$'ün kuvvetleri onunla değişir, ondan ayrık olan $(4\ 5)$ de öyle. Böylece merkezleyen $\{ (1\ 2\ 3)^i (4\ 5)^j : 0 \leq i \leq 2,\ 0 \leq j \leq 1 \}$ kümesidir ve $(1\ 2\ 3)(4\ 5)$ tarafından üretilen, mertebesi 6 olan devirli bir gruptur.
+$S_5$ içinde $(1\ 2\ 3)$ elemanının sınıfı $3 + 1 + 1$ tipindedir ve $120/(3 \cdot 1 \cdot 2!) = 20$ elemanı vardır. Yani merkezleyeninin $120/20 = 6$ elemanı vardır. Altısını bulmak kolaydır: $(1\ 2\ 3)$'ün kuvvetleri onunla değişmelidir, ondan ayrık olan $(4\ 5)$ de öyle. Böylece merkezleyen $\{ (1\ 2\ 3)^i (4\ 5)^j : 0 \leq i \leq 2,\ 0 \leq j \leq 1 \}$ kümesidir ve $(1\ 2\ 3)(4\ 5)$ tarafından üretilen, mertebesi 6 olan devirli bir gruptur.
 :::
 
 ::: check chk:alt-conjugacy
-1. $(1\ 2)(3\ 4\ 5)$ ve $(1\ 4\ 2)(3\ 5)$ permütasyonları $S_5$ içinde eşlenik midir? Birincisini ikinciye eşleyen bir $\sigma$ bulun.
+1. $(1\ 2)(3\ 4\ 5)$ ve $(1\ 4\ 2)(3\ 5)$ permütasyonları $S_5$ içinde eşlenik midir? Birinciyi ikinciye eşleyen bir $\sigma$ bulun.
 2. $S_6$ içinde kaç tane 4-devir vardır?
-3. $S_4$ içinde $(1\ 2)(3\ 4)$ elemanının merkezleyeninin kaç elemanı vardır? Hepsini sıralayın.
+3. $S_4$ içinde $(1\ 2)(3\ 4)$ elemanının merkezleyeninin kaç elemanı vardır? Hepsini listeleyin.
 :::

@@ -69,7 +69,7 @@ Girdi: sonlu bir $\langle S \mid R \rangle$ sunumu ve $H$'yi üreten $w_1, \dots
 3. Satır kalmadığında durun. Birleştirilmemiş satırlar, sırayla numaralandırılarak tabloyu oluşturur.
 :::
 
-Bu çalışma sırası, Haselgrove, Leech ve Trotter'ın stratejisidir. Her adım @prop:pres-todd-coxeter özelliğini korur: bir $i \cdot x = j$ hücresi yalnızca $G$ içinde $H u_i x = H u_j$ geçerliyse doldurulur. Yöntem durduğunda tablo 1. ile 4. koşulları sağlar ve satır sayısı $[G : H]$ olur. $[G : H]$ sonlu olduğunda yöntem sonlu sayıda adımdan sonra durur. Bunu ispatlamıyoruz ve adım sayısı indeksten çok daha büyük olabilir. `toddcoxeter` paketi bir kelimeyi bir satırdan her iki yönde şöyle okur.
+Bu çalışma sırası, Haselgrove, Leech ve Trotter'ın stratejisidir. Her adım @prop:pres-todd-coxeter özelliğini korur: bir $i \cdot x = j$ hücresi yalnızca $G$ içinde $H u_i x = H u_j$ geçerliyse doldurulur. Yöntem durduğunda tablo 1., 2., 3. ve 4. koşulları sağlar ve satır sayısı $[G : H]$ olur. $[G : H]$ sonlu olduğunda yöntem sonlu sayıda adımdan sonra durur. Bunu ispatlamıyoruz ve adım sayısı indeksten çok daha büyük olabilir. `toddcoxeter` paketi bir kelimeyi bir satırdan her iki yönde şöyle okur.
 
 ```go file=examples/A3/toddcoxeter/toddcoxeter.go region=scan
 f, i := c, 0        // the forward trace has reached f after i letters
@@ -134,7 +134,7 @@ for c := 0; c < len(e.table); c++ {
 $G = \langle a, b \mid a^2, b^3, (ab)^3 \rangle$ ve $H = \langle a \rangle$ için program yedi satır tanımlar. Bunlardan biri daha önceki bir satırla aynı yan kümeyi temsil ettiği için birleşir ve altı satır kalır. @fig:pres-coset-table tabloyu ve Schreier çizgesini gösterir.
 
 ::: figure fig:pres-coset-table {fig=a3-pres-coset-table width=0.95}
-(a) $\langle a, b \mid a^2, b^3, (ab)^3 \rangle$ içinde $\langle a \rangle$ alt grubunun yan küme tablosu. (b) Aynı tablo bir çizge olarak. Oklar $b$ hücrelerindeki değerlerdir ve $1 \to 2 \to 3$ ile $4 \to 5 \to 6$ üçgenlerini oluşturur. Doğrular $a$ hücrelerindeki değerlerdir, $a^2 = e$ olduğundan çiftler hâlinde gelirler ve 1. ile 6. satırlarda ilmekler vardır.
+(a) $\langle a, b \mid a^2, b^3, (ab)^3 \rangle$ içinde $\langle a \rangle$ alt grubunun yan küme tablosu. (b) Aynı tablo bir çizge olarak. Oklar $b$ hücrelerindeki değerlerdir ve $1 \to 2 \to 3$ ile $4 \to 5 \to 6$ üçgenlerini oluşturur. Çizgiler $a$ hücrelerindeki değerlerdir, $a^2 = e$ olduğundan çiftler hâlinde gelirler ve 1. ile 6. satırlarda ilmekler vardır.
 :::
 
 Tabloda $(ab)^3$ kelimesini 1. satırdan okuyun: $1 \xrightarrow{a} 1 \xrightarrow{b} 2 \xrightarrow{a} 4 \xrightarrow{b} 5 \xrightarrow{a} 3 \xrightarrow{b} 1$. Böylece $[G : \langle a \rangle] = 6$ ve $|G| \leq 6 \cdot 2 = 12$. $A_4$'ten gelen alt sınırla birlikte $|G| = 12$ ve $G \cong A_4$ elde ederiz. Satırlar üzerinde $a$, $(2\ 4)(3\ 5)$ gibi ve $b$, $(1\ 2\ 3)(4\ 5\ 6)$ gibi etki eder. Bu iki permütasyon mertebesi 12 olan bir grubu üretir: $A_4$'ün, mertebesi 2 olan bir alt grubun altı yan kümesi üzerindeki etkisi.

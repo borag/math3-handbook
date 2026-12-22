@@ -24,7 +24,7 @@ kurallarının temsilcilere bağlı olmadığını gösterdi (@ex:rel-addition-m
 $n$ modülündeki sınıflar, toplama altında $n$ mertebeli bir değişmeli grup oluşturur. Birleşme ve değişme özellikleri temsilciler için geçerli olduğundan sınıflar için de geçerlidir: $([a] + [b]) + [c] = [(a + b) + c] = [a + (b + c)] = [a] + ([b] + [c])$. Birim eleman $[0]$'dır ve $[a]$'nın tersi $[-a] = [n - a]$'dır. İki sınıfın toplamı, toplamın $n$'ye bölümünden kalandır.
 :::
 
-Bir saatte saatler $\mathbb{Z}/12$'yi oluşturur: saat 7'den sekiz saat sonra saat 3'tür, çünkü $7 + 8 = 15 = 12 + 3$. @fig:grp-clock içindeki resim bu toplamı çizer. $\mathbb{Z}/12$ grubu, bir saat akrebinin onu bir saat işaretinde tutan on iki dönüşünün grubudur. @sec:grp-symmetries kısmındaki üçgenin dönüşleri de aynı biçimde $\mathbb{Z}/3$ gibi davranır.
+Bir saatte saatler $\mathbb{Z}/12$'yi oluşturur: saat 7'den sekiz saat sonra saat 3'tür, çünkü $7 + 8 = 15 = 12 + 3$. @fig:grp-clock içindeki resim bu toplamı çizer. $\mathbb{Z}/12$ grubu, bir saat akrebini bir saat işaretinde tutan on iki dönmenin grubudur. @sec:grp-symmetries kısmındaki üçgenin dönüşleri de aynı biçimde $\mathbb{Z}/3$ gibi davranır.
 
 ::: figure fig:grp-clock {fig=a3-grp-clock width=0.4}
 Bir saat olarak $\mathbb{Z}/12$ grubu. 7'ye 8 eklemek için 7'den saat yönünde sekiz adım gidin: yay 3'te biter, yani $\mathbb{Z}/12$ içinde $7 + 8 = 3$.

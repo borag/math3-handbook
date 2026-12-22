@@ -36,7 +36,7 @@ $r$ ve $s$ üreteçleriyle $D_n$ için $r^k$ elemanlarını iç bir $n$-genin k�
 $D_6$'nın $r$ (oklar) ve $s$ (kesikli) üreteçleri için Cayley çizgesi. Oklar, dönmelerin oluşturduğu iç altıgende saat yönünün tersine, yansımaların oluşturduğu dış altıgende saat yönünde gider.
 :::
 
-Bir grubun çok sayıda üreteç kümesi vardır ve her biri kendi çizgesini verir. @fig:cos-cayley-s3 içindeki resim $S_3$'ü iki kez çizer. $(1\ 2\ 3)$ ve $(1\ 2)$ için çizge, $D_3$'ün çizgesidir: zıt yönlü oklara sahip iki üçgen. $(1\ 2)$ ve $(2\ 3)$ transpozisyonları için çizge, kenarları iki üreteç arasında dönüşümlü olan bir altıgendir. Altıgenin çevresinde bir tur yürüyüş $(1\ 2)(2\ 3)(1\ 2)(2\ 3)(1\ 2)(2\ 3) = e$ okur ve bu, üreteçler arasında bir bağıntıdır.
+Bir grubun çok sayıda üreteç kümesi vardır ve her biri kendi çizgesini verir. @fig:cos-cayley-s3 içindeki resim $S_3$'ü iki kez çizer. $(1\ 2\ 3)$ ve $(1\ 2)$ için çizge, $D_3$'ün çizgesidir: zıt yönlü oklara sahip iki üçgen. $(1\ 2)$ ve $(2\ 3)$ transpozisyonları için çizge, kenarları iki üreteç arasında dönüşümlü olan bir altıgendir. Altıgenin çevresinde bir tur yürüyüş $(1\ 2)(2\ 3)(1\ 2)(2\ 3)(1\ 2)(2\ 3) = e$ verir ve bu, üreteçler arasında bir bağıntıdır.
 
 ::: figure fig:cos-cayley-s3 {fig=a3-cos-cayley-s3 width=0.95}
 $S_3$'ün iki Cayley çizgesi. Solda üreteçler $(1\ 2\ 3)$ (oklar) ve $(1\ 2)$ (kesikli). Sağda $(1\ 2)$ (düz) ve $(2\ 3)$ (kesikli). Bir ayrıt $x$'i, $x$ ile üretecin çarpımına bağlar.
@@ -55,14 +55,14 @@ Hamilton'un kuaterniyonları, $D_4$ olmayan, mertebesi 8 olan bir grup verir.
 ::: definition def:cos-quaternion (Kuaterniyon grubu)
 Çarpımı şu kurallarla verilen $\{1, -1, i, -i, j, -j, k, -k\}$ kümesine **kuaterniyon grubu** (quaternion group) denir ve bu grup $Q_8$ ile gösterilir:
 $$ i^2 = j^2 = k^2 = -1, \qquad ij = k, \quad jk = i, \quad ki = j, \qquad ji = -k, \quad kj = -i, \quad ik = -j , $$ {#eq:cos-quaternion-rules}
-Burada $1$ birim elemandır, $-1$ her elemanla değişir, $(-1)^2 = 1$ ve $-x$, $(-1)x$ demektir.
+Burada $1$ birim elemandır, $-1$ her elemanla değişmelidir, $(-1)^2 = 1$ ve $-x$, $(-1)x$ demektir.
 :::
 
 Kurallardan çarpımın birleşmeli olduğu açık değildir. Bir model bunu çözer. Karmaşık elemanlı şu $2 \times 2$ matrisleri alın:
 $$ \mathbf{1} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}, \quad \mathbf{i} = \begin{bmatrix} i & 0 \\ 0 & -i \end{bmatrix}, \quad \mathbf{j} = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}, \quad \mathbf{k} = \begin{bmatrix} 0 & i \\ i & 0 \end{bmatrix} , $$
-Burada matrislerin içinde $i^2 = -1$'dir. Kısa bir hesap $\mathbf{i}^2 = \mathbf{j}^2 = \mathbf{k}^2 = -\mathbf{1}$, $\mathbf{i}\mathbf{j} = \mathbf{k}$, $\mathbf{j}\mathbf{k} = \mathbf{i}$ ve $\mathbf{k}\mathbf{i} = \mathbf{j}$ sonuçlarını verir, diğer kurallar bunlardan çıkar. Böylece $\pm\mathbf{1}$, $\pm\mathbf{i}$, $\pm\mathbf{j}$, $\pm\mathbf{k}$ matrisleri @eq:cos-quaternion-rules kurallarıyla çarpılır. Çarpım altında kapalıdırlar ve matris çarpımı birleşmelidir. Demek ki $Q_8$ bir gruptur ve tersinir karmaşık $2 \times 2$ matrislerin bir alt grubudur.
+Burada matrislerin içinde $i^2 = -1$'dir. Kısa bir hesap $\mathbf{i}^2 = \mathbf{j}^2 = \mathbf{k}^2 = -\mathbf{1}$, $\mathbf{i}\mathbf{j} = \mathbf{k}$, $\mathbf{j}\mathbf{k} = \mathbf{i}$ ve $\mathbf{k}\mathbf{i} = \mathbf{j}$ sonuçlarını verir, diğer kurallar bunlardan çıkar. Böylece $\pm\mathbf{1}$, $\pm\mathbf{i}$, $\pm\mathbf{j}$, $\pm\mathbf{k}$ ile gösterilen sekiz matris @eq:cos-quaternion-rules kurallarıyla çarpılır. Çarpım altında kapalıdırlar ve matris çarpımı birleşmelidir. Demek ki $Q_8$ bir gruptur ve tersinir karmaşık $2 \times 2$ matrislerin bir alt grubudur.
 
-$Q_8$'de $-1$ elemanının mertebesi 2'dir ve $\pm i$, $\pm j$, $\pm k$ altı elemanının mertebesi 4'tür, çünkü kareleri $-1$'dir. Yani $Q_8$'in mertebesi 2 olan tek bir elemanı varken $D_4$'ün beş elemanı vardır. @prop:grp-isomorphism-invariants gereğince $Q_8 \not\cong D_4$. İki grubun da mertebesi 8'dir ve ikisi de değişmeli değildir, çünkü $ij = k \neq -k = ji$. Grup $i$ ve $j$ ile üretilir, çünkü $k = ij$ ve $-1 = i^2$.
+$Q_8$'de $-1$ elemanının mertebesi 2'dir ve $\pm i$, $\pm j$, $\pm k$ altı elemanının mertebesi 4'tür, çünkü kareleri $-1$'dir. Yani $Q_8$'in mertebesi 2 olan tek bir elemanı varken $D_4$'ün böyle beş elemanı vardır. @prop:grp-isomorphism-invariants gereğince $Q_8 \not\cong D_4$. İki grubun da mertebesi 8'dir ve ikisi de değişmeli değildir, çünkü $ij = k \neq -k = ji$. Grup $i$ ve $j$ ile üretilir, çünkü $k = ij$ ve $-1 = i^2$.
 
 ## Üretilen alt grubu hesaplamak
 

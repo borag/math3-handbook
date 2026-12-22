@@ -20,7 +20,7 @@ Tam sayılardan oluşan bir matris üzerinde *tam sayı satır işlemi* şunlard
 2. bir satırı $-1$ ile çarpmak;
 3. bir satıra, başka bir satırın tam sayı katını eklemek.
 
-Tam sayı sütun işlemleri de aynı biçimde tanımlanır. Bir cisim üzerinde bir satırı sıfırdan farklı bir sayıya da bölebiliriz. $\mathbb{Z}$ üzerinde bölebileceğimiz tek sayılar $1$ ve $-1$'dir. $m \times n$ türünde bir $A$ matrisinin satırları üzerindeki her işlem, $m \times m$ boyutunda bir elemanter matris $E$ ile $EA$ çarpımıdır (@prop:row-operation-product). Sütunlar üzerindeki her işlem ise $AE$ çarpımıdır. $E$ matrisinin elemanları tam sayıdır ve determinantı $\pm 1$'dir. Tersi işlemi geri alır ve aynı türdendir. Böylece bir tam sayı satır işlemleri dizisi $A$'yı soldan bir unimodüler $P$ matrisiyle, bir sütun işlemleri dizisi ise sağdan bir unimodüler $Q$ matrisiyle çarpar.
+Tam sayı sütun işlemleri de aynı biçimde tanımlanır. Bir cisim üzerinde bir satırı sıfırdan farklı bir sayıya da bölebiliriz. $\mathbb{Z}$ üzerinde ise yalnızca $1$ ve $-1$ sayılarına bölebiliriz. $m \times n$ türünde bir $A$ matrisinin satırları üzerindeki her işlem, $m \times m$ boyutunda bir elemanter matris $E$ ile $EA$ çarpımıdır (@prop:row-operation-product). Sütunlar üzerindeki her işlem ise $AE$ çarpımıdır. $E$ matrisinin elemanları tam sayıdır ve determinantı $\pm 1$'dir. Bu matrisin tersi, işlemi geri alır ve aynı türdendir. Böylece bir tam sayı satır işlemleri dizisi $A$'yı soldan bir unimodüler $P$ matrisiyle, bir sütun işlemleri dizisi ise sağdan bir unimodüler $Q$ matrisiyle çarpar.
 
 ::: definition def:fab-smith-form (Smith biçimi)
 Aşağıdaki koşulları sağlayan, tam sayılardan oluşan $m \times n$ türünde bir $D$ matrisine **Smith biçimi**nde (Smith form) denir: $i \neq j$ için $d_{ij} = 0$ olur, $r = \min(m, n)$ olmak üzere $d_1 = d_{11}, \dots, d_r = d_{rr}$ köşegen elemanları en az $0$'dır ve şu bölünebilirlik sağlanır:
@@ -101,7 +101,7 @@ $$ D = \operatorname{diag}(2, 6, 12) , $$
 ve $2 \mid 6 \mid 12$ sağlanır.
 
 ::: figure fig:fab-smith-steps {fig=a3-fab-smith-steps width=1.0}
-$3 \times 3$ bir matrisin Smith biçimi. Her ok, bir grup tam sayı satır ve sütun işlemidir. Gölgeli hücreler köşegen dışındaki sıfırdan farklı elemanlardır. $\operatorname{diag}(2, 6, 12)$ köşegen biçimine dört adımda ulaşılır.
+$3 \times 3$ bir matrisin Smith biçimi. Her ok, birkaç tam sayı satır ve sütun işlemidir. Gölgeli hücreler köşegen dışındaki sıfırdan farklı elemanlardır. $\operatorname{diag}(2, 6, 12)$ köşegen biçimine dört adımda ulaşılır.
 :::
 
 ## Smith biçimi tektir
@@ -117,7 +117,7 @@ Dolayısıyla $A$'nın Smith biçimi tektir.
 ::: proof
 $PA$'nın her satırı, $A$'nın satırlarının bir tam sayı bileşimidir. $PA$'nın bir $k \times k$ minörünü alın ve satırlarının her birini böyle bir bileşim olarak yazın. Determinant her satırda doğrusaldır (@def:determinant), bu yüzden minör, satırları $A$'nın satırları olan ve seçilen $k$ sütuna indirgenen $k \times k$ matrislerin determinantlarının bir tam sayı bileşimidir. Bunların her biri ya $A$'nın bir $k \times k$ minörüdür, ya bir satır tekrar ediyorsa $0$'dır, ya da satırlar başka bir sırada geliyorsa işaret farkıyla $A$'nın bir minörüdür. Böylece $\Delta_k(A)$, $PA$'nın her $k \times k$ minörünü böler ve $\Delta_k(A) \mid \Delta_k(PA)$ olur. $A = P^{-1}(PA)$ ve $P^{-1}$ unimodüler olduğundan $\Delta_k(PA) \mid \Delta_k(A)$ da olur. İkisi de en az $0$'dır, bu yüzden eşittirler. Aynı argüman sütunlarla $\Delta_k(AQ) = \Delta_k(A)$ verir.
 
-Smith biçimindeki $D$ için bir $k \times k$ minör, satırları ve sütunları aynı $i_1 < \dots < i_k$ indisleri olmadıkça $0$'dır. O zaman $d_{i_1} \cdots d_{i_k}$ olur. Her $j$ için $d_j \mid d_{i_j}$ olduğundan böyle her çarpım, kendisi de bir minör olan $d_1 \cdots d_k$'nın katıdır. Böylece $\Delta_k(D) = d_1 \cdots d_k$ olur. $D$ ve $D'$, $A$'nın iki Smith biçimi ise her $k$ için $d_1 \cdots d_k = d'_1 \cdots d'_k$ olur. $k$ arttıkça, ya belli bir $k$'dan sonra iki çarpım da $0$'dır, ya da bölmeyle $d_k = d'_k$ olur. Her iki durumda da $D = D'$.
+Smith biçimindeki $D$ için bir $k \times k$ minör, satırları ve sütunları aynı $i_1 < \dots < i_k$ indisleri olmadıkça $0$'dır. Aynı olduklarında ise $d_{i_1} \cdots d_{i_k}$ olur. Her $j$ için $d_j \mid d_{i_j}$ olduğundan böyle her çarpım, kendisi de bir minör olan $d_1 \cdots d_k$'nın katıdır. Böylece $\Delta_k(D) = d_1 \cdots d_k$ olur. $D$ ve $D'$, $A$'nın iki Smith biçimi ise her $k$ için $d_1 \cdots d_k = d'_1 \cdots d'_k$ olur. $k$ arttıkça, ya belli bir $k$'dan sonra iki çarpım da $0$'dır, ya da bölmeyle $d_k = d'_k$ olur. Her iki durumda da $D = D'$.
 :::
 
 Yukarıdaki örnekte $A$'nın elemanlarının $\gcd$ değeri $2$'dir, bu yüzden $d_1 = 2$. $2 \times 2$ minörlerin $\gcd$ değeri $12$'dir ve $\det A = -144$'tür. Böylece $d_2 = 12/2 = 6$ ve $d_3 = 144/12 = 12$ olur, bulduğumuz gibi. $\begin{pmatrix} 2 & 4 \\ 6 & 8 \end{pmatrix}$ için minörler $d_1 = 2$ ve $d_1 d_2 = |16 - 24| = 8$ verir, yani Smith biçimi $P$ ve $Q$'yu hesaplamadan $\operatorname{diag}(2, 4)$ olur. Minörler iyi bir kontroldür ama büyük matrislerde yavaştır, çünkü çok sayıda minör vardır.

@@ -40,25 +40,25 @@ O zaman $\sigma\tau$, $1$'i $\sigma(\tau(1)) = \sigma(2) = 4$'e gönderir ve ayn
 
 Bir sayıdan başlayın ve $\sigma$'nın oklarını izleyin: $1 \mapsto 3 \mapsto 5 \mapsto 1$. $X$ sonlu ve $\sigma$ birebir olduğu için yürüyüş başladığı yere döner. $2$ ve $4$ sayıları ikinci bir halka oluşturur: $2 \mapsto 4 \mapsto 2$. Şöyle yazarız:
 $$ \sigma = (1\ 3\ 5)(2\ 4) . $$
-Birbirinden farklı $a_i$ sayılarıyla $(a_1\ a_2\ \dots\ a_k)$ simgesi, $a_1$'i $a_2$'ye, $a_2$'yi $a_3$'e gönderen ve böyle sürdürerek $a_k$'yi yeniden $a_1$'e gönderen, diğer bütün sayıları sabit bırakan [devir]{.idx}dir. Uzunluğu $k$'dir. Uzunluğu 2 olan devir bir [transpozisyon]{.idx}dur. @fig:grp-permutation-arrows içindeki sağ panel $\sigma$'nın iki devrini çizer.
+Birbirinden farklı $a_i$ sayılarıyla $(a_1\ a_2\ \dots\ a_k)$ sembolü, $a_1$'i $a_2$'ye, $a_2$'yi $a_3$'e gönderen ve böyle sürdürerek $a_k$'yi yeniden $a_1$'e gönderen, diğer bütün sayıları sabit bırakan [devir]{.idx}dir. Uzunluğu $k$'dir. Uzunluğu 2 olan devir bir [transpozisyon]{.idx}dur. @fig:grp-permutation-arrows içindeki sağ panel $\sigma$'nın iki devrini çizer.
 
 ::: figure fig:grp-permutation-arrows {fig=a3-grp-permutation-arrows width=0.95}
 Alt satırı $3\ 4\ 5\ 2\ 1$ olan $\sigma$ permütasyonu. Solda: her sayıdan görüntüsüne giden bir ok. Sağda: aynı oklar halkalar hâlinde sıralanmış, yani $(1\ 3\ 5)$ ve $(2\ 4)$ devirleri.
 :::
 
-Aynı yürüyüş sonlu bir kümenin her permütasyonu için işe yarar. En küçük sayıdan başlayın, yürüyüş geri dönene kadar okları izleyin ve devri yazın. Sonra henüz kullanılmamış en küçük sayıdan yeniden başlayın. Bu yolla bulunan devirler [ayrık]{.idx}tır: hiçbir sayı ikisinde birden bulunmaz. Sabit noktalar uzunluğu 1 olan devirlerdir ve onları yazmayız. Böylece sonlu bir kümenin her permütasyonu ayrık devirlerin çarpımıdır. Bölüm 6, bu çarpımın devirlerin sırası farkıyla tek olduğunu ve ayrık devirlerin birbiriyle değiştiğini ispatlar.
+Aynı yürüyüş sonlu bir kümenin her permütasyonu için işe yarar. En küçük sayıdan başlayın, yürüyüş geri dönene kadar okları izleyin ve devri yazın. Sonra henüz kullanılmamış en küçük sayıdan yeniden başlayın. Bu yolla bulunan devirler [ayrık]{.idx}tır: hiçbir sayı ikisinde birden bulunmaz. Sabit noktalar uzunluğu 1 olan devirlerdir ve onları yazmayız. Böylece sonlu bir kümenin her permütasyonu ayrık devirlerin çarpımıdır. Bölüm 6, bu çarpımın devirlerin sırası farkıyla tek olduğunu ve ayrık devirlerin birbiriyle değişmeli olduğunu ispatlar.
 
 Bir devir, kendi sayılarından herhangi biriyle başlayarak yazılabilir: $(1\ 3\ 5) = (3\ 5\ 1) = (5\ 1\ 3)$. Ayrık olmayan devirler de sağdan sola çarpılabilir. Örneğin $S_3$ içinde
 $$ (1\ 2)(2\ 3) = (1\ 2\ 3), \qquad (2\ 3)(1\ 2) = (1\ 3\ 2) . $$
 İlk çarpımda $1$, $(2\ 3)$ tarafından sabit tutulur ve sonra $(1\ 2)$ tarafından $2$'ye gönderilir. $2$, $3$'e gider ve orada kalır. $3$, $2$'ye ve sonra $1$'e gider. İki çarpım farklıdır, bu yüzden $S_3$ değişmeli değildir. $n \geq 3$ olan her $S_n$ de değişmeli değildir, çünkü aynı iki transpozisyon onun içindedir.
 
 ::: pitfall pit:grp-left-to-right
-Bazı kitaplar ve programlar permütasyonları soldan sağa çarpar: onlara göre $\sigma\tau$ önce $\sigma$, sonra $\tau$ demektir. GAP bilgisayar cebir sistemi böyle yapar. Bir $\sigma_1 \sigma_2 \cdots \sigma_k$ çarpımını bu sıradan bizim sıramıza çevirmek için çarpanları ters çevirin: bu, bizim $\sigma_k \cdots \sigma_2 \sigma_1$ çarpımımızdır. Tek bir permütasyonun devir yazımı iki sırada da aynıdır. Tersler ve bir elemanın mertebesi (@sec:grp-order) de değişmez.
+Bazı kitaplar ve programlar permütasyonları soldan sağa çarpar: onlara göre $\sigma\tau$ önce $\sigma$, sonra $\tau$ demektir. GAP bilgisayar cebir sistemi böyle yapar. Bir $\sigma_1 \sigma_2 \cdots \sigma_k$ çarpımını bu sıradan bizim sıramıza çevirmek için çarpanları ters çevirin: bu, bizim $\sigma_k \cdots \sigma_2 \sigma_1$ çarpımımızdır. Tek bir permütasyonun devir gösterimi iki sırada da aynıdır. Tersler ve bir elemanın mertebesi (@sec:grp-order) de değişmez.
 :::
 
 ## Bir programda permütasyonlar
 
-`examples/A3/perm` paketi, $0, 1, \dots, n - 1$ noktalarının bir permütasyonunu, `p[i]` değeri `i`'nin görüntüsü olan bir `p` dilimi olarak saklar. Metotları, kitaptaki gibi $1, \dots, n$ noktalarıyla devir yazımını yazdırır ve okur. Çarpım sağdan sola kuralını izler:
+`examples/A3/perm` paketi, $0, 1, \dots, n - 1$ noktalarının bir permütasyonunu, `p[i]` değeri `i`'nin görüntüsü olan bir `p` dilimi olarak saklar. Metotları, kitaptaki gibi $1, \dots, n$ noktalarıyla devir gösterimini yazdırır ve okur. Çarpım sağdan sola kuralını izler:
 
 ```go file=examples/A3/perm/perm.go region=compose
 r := make(Perm, len(p))
@@ -99,7 +99,7 @@ for next := 0; next < len(g.Elems); next++ {
 }
 ```
 
-$L$ listesi, verilen permütasyonların her çarpımıyla biter. $L$'nin her elemanı yapısı gereğince böyle bir çarpımdır. Tersine, bir $g_1 g_2 \cdots g_k$ çarpımı $k$ üzerinde tümevarımla $L$'dedir, çünkü $g_2 \cdots g_k$, $L$'dedir ve işlenir. Tersler kendiliğinden gelir: bir $g$ permütasyonunun @prop:grp-finite-order gereğince bir $m$ mertebesi vardır, bu yüzden $g^{-1} = g^{m-1}$, $g$'nin kopyalarının çarpımıdır. `cayley` paketi elemanları bir indeksle saklar, bu yüzden Cayley tablosunu da yazabilir ve her mertebeden kaç eleman olduğunu sayabilir. @exr:grp-closure-compute alıştırması bunu kullanır.
+Sonunda $L$ listesi, verilen permütasyonların bütün çarpımlarını içerir. $L$'nin her elemanı yapısı gereğince böyle bir çarpımdır. Tersine, bir $g_1 g_2 \cdots g_k$ çarpımı $k$ üzerinde tümevarımla $L$'dedir, çünkü $g_2 \cdots g_k$, $L$'dedir ve işlenir. Tersler kendiliğinden gelir: bir $g$ permütasyonunun @prop:grp-finite-order gereğince bir $m$ mertebesi vardır, bu yüzden $g^{-1} = g^{m-1}$, $g$'nin kopyalarının çarpımıdır. `cayley` paketi elemanları bir indeksle saklar, bu yüzden Cayley tablosunu da yazabilir ve her mertebeden kaç eleman olduğunu sayabilir. @exr:grp-closure-compute alıştırması bunu kullanır.
 
 ## Permütasyon matrisleri
 
@@ -115,6 +115,6 @@ A1 bir permütasyon matrisini satırlarıyla tanımlar: matrisin $i$. satırı, 
 
 ::: check chk:grp-permutations
 1. $S_4$ içinde $(1\ 2\ 3)(3\ 4)$ çarpımını hesaplayın ve ayrık devirlerin çarpımı olarak yazın.
-2. $(1\ 3\ 5)(2\ 4)$ permütasyonunun tersini devir yazımıyla yazın.
+2. $(1\ 3\ 5)(2\ 4)$ permütasyonunun tersini devir gösterimiyle yazın.
 3. Soldan sağa çarpan bir programda, $(1\ 2)$ ile $(2\ 3)$'ün bu sıradaki çarpımı yazdırılıyor. Bu hangi permütasyondur?
 :::

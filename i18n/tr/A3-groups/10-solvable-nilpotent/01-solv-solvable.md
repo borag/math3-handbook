@@ -75,7 +75,7 @@ $S_n$ simetrik grubu ancak ve ancak $n \leq 4$ ise çözülebilirdir. $n \geq 5$
 :::
 
 ::: proof
-$n \leq 4$ için yukarıda değişmeli çarpanlı bir seri bulduk. $n \geq 5$ olsun. $S_n/A_n$ bölüm grubunun mertebesi 2'dir, bu yüzden değişmelidir ve @prop:hom-abelianization gereğince $S_n' \subseteq A_n$ olur. $S_n'$ alt grubu $S_n$ içinde normaldir ve $S_n$ değişmeli olmadığı için $\{e\}$ değildir. @cor:alt-normal-sn gereğince $S_n' = A_n$ olur. Sonra $A_n'$, $A_n$'in normal bir alt grubudur ve $A_n$ basittir (@thm:alt-an-simple). Yani $A_n' = \{e\}$ ya da $A_n' = A_n$ olur. Birincisi $A_n$'i değişmeli yapardı, ama $(1\ 2\ 3)$ ve $(1\ 2\ 4)$ değişmez. Dolayısıyla $A_n' = A_n$ olur. O zaman bütün $i \geq 1$ için $S_n^{(i)} = A_n \neq \{e\}$ olur ve @prop:solv-derived-criterion gereğince $S_n$ çözülebilir değildir.
+$n \leq 4$ için yukarıda değişmeli çarpanlı bir seri bulduk. $n \geq 5$ olsun. $S_n/A_n$ bölüm grubunun mertebesi 2'dir, bu yüzden değişmelidir ve @prop:hom-abelianization gereğince $S_n' \subseteq A_n$ olur. $S_n'$ alt grubu $S_n$ içinde normaldir ve $S_n$ değişmeli olmadığı için $\{e\}$ değildir. @cor:alt-normal-sn gereğince $S_n' = A_n$ olur. Sonra $A_n'$, $A_n$'nin normal bir alt grubudur ve $A_n$ basittir (@thm:alt-an-simple). Yani $A_n' = \{e\}$ ya da $A_n' = A_n$ olur. Birincisi $A_n$'yi değişmeli yapardı, ama $(1\ 2\ 3)$ ve $(1\ 2\ 4)$ birbiriyle değişmeli değildir. Dolayısıyla $A_n' = A_n$ olur. O zaman bütün $i \geq 1$ için $S_n^{(i)} = A_n \neq \{e\}$ olur ve @prop:solv-derived-criterion gereğince $S_n$ çözülebilir değildir.
 :::
 
 ::: figure fig:solv-s5-stuck {fig=a3-solv-s5-stuck width=0.85}
@@ -84,9 +84,9 @@ $S_5$ grubunun türetilmiş serisi. İlk adım 120'den 60'a iner ve bölüm grub
 
 ## Türetilmiş serinin hesaplanması
 
-Üreteçlerle verilen bir permütasyon grubu için türetilmiş seriyi, elemanları sıralamadan hesaplarız. İki olgu bunu mümkün kılar. $G = \langle S \rangle$ olsun.
+Üreteçlerle verilen bir permütasyon grubu için türetilmiş seriyi, elemanları listelemeden hesaplarız. İki olgu bunu mümkün kılar. $G = \langle S \rangle$ olsun.
 
-1. $G'$ komütatör alt grubu, $s, t \in S$ için $[s, t]$ komütatörlerini içeren, $G$'nin en küçük normal alt grubudur. Ona $N$ deyin. $G'$ normaldir ve bu komütatörleri içerir, bu yüzden $N \subseteq G'$ olur. $G/N$ içinde üreteçlerin görüntüleri ikişer ikişer değişir, bu yüzden $G/N$ değişmelidir ve @prop:hom-abelianization gereğince $G' \subseteq N$ olur.
+1. $G'$ komütatör alt grubu, $s, t \in S$ için $[s, t]$ komütatörlerini içeren, $G$'nin en küçük normal alt grubudur. Ona $N$ deyin. $G'$ normaldir ve bu komütatörleri içerir, bu yüzden $N \subseteq G'$ olur. $G/N$ içinde üreteçlerin görüntüleri ikişer ikişer birbiriyle değişmelidir, bu yüzden $G/N$ değişmelidir ve @prop:hom-abelianization gereğince $G' \subseteq N$ olur.
 2. $H = \langle T \rangle$ alt grubu, her $s \in S$ ve $t \in T$ için $s t s^{-1} \in H$ ise $G$ içinde normaldir. O zaman her $s$ üreteci için $sHs^{-1} \subseteq H$ olur. Sonlu bir grupta $s^{-1}$, $s$'nin bir kuvvetidir, bu yüzden aynısı $s^{-1}$ için de geçerlidir ve dolayısıyla $G$'nin her elemanı için de geçerlidir.
 
 ::: algorithm alg:solv-derived-series (Türetilmiş seri)
@@ -148,7 +148,7 @@ for {
 | 3 modülünde Heisenberg grubu | $27, 3, 1$ |
 | küp grubu | $43\,252\,003\,274\,489\,856\,000$, $21\,626\,001\,637\,244\,928\,000$, sonra $G'' = G'$ |
 
-Küp grubunun komütatör alt grubunun indeksi 2'dir ve kendi komütatör alt grubudur. Yani küp grubu çözülebilir değildir. İndeksin 2 olmasının küpün üzerinde görebileceğiniz bir nedeni var. Bir çeyrek tur, dört köşeyi bir 4-devirde hareket ettirir, bu yüzden sekiz köşenin permütasyonunun işareti, küp grubundan $\{\pm 1\}$ üzerine bir homomorfizmadır. Çekirdeğinin indeksi 2'dir ve @prop:hom-abelianization gereğince $G'$'yi içerir, dolayısıyla çekirdek $G'$'dir.
+Küp grubunun komütatör alt grubunun indeksi 2'dir ve bu alt grup, kendisinin komütatör alt grubuna eşittir. Yani küp grubu çözülebilir değildir. İndeksin 2 olmasının küpün üzerinde görebileceğiniz bir nedeni var. Bir çeyrek tur, dört köşeyi bir 4-devir hâlinde hareket ettirir, bu yüzden sekiz köşenin permütasyonunun işareti, küp grubundan $\{\pm 1\}$ üzerine bir homomorfizmadır. Çekirdeğinin indeksi 2'dir ve @prop:hom-abelianization gereğince $G'$'yi içerir, dolayısıyla çekirdek $G'$'dir.
 
 ::: check chk:solv-solvable
 1. $D_4$ grubunun ve $\mathbb{Z}/2 \times S_3$ grubunun türetilmiş serisini yazın.

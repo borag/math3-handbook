@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:grp-dihedral
 1. @eq:grp-dihedral-products eşitliklerinden $r^3 s \cdot r^2 = r^{3-2} s = rs$.
 2. $r^2 r^4 = r^6 = e$ olduğu için $r^2$'nin tersi $r^4$'tür. $r^2 s$ bir yansımadır, bu yüzden tersi kendisidir: $(r^2 s)(r^2 s) = r^0 = e$.
-3. $e$ ve $r^2$. Bir $r^a$ dönmesi $s$ ile yalnızca $r^a s = s r^a = r^{-a} s$ olduğunda, yani $2a \equiv 0 \pmod 4$ olduğunda değişir. Bir $r^a s$ yansıması $r$ ile değişmez, çünkü $r \cdot r^a s = r^{a+1} s$ ve $r^a s \cdot r = r^{a-1} s$.
+3. $e$ ve $r^2$. Bir $r^a$ dönmesi $s$ ile yalnızca $r^a s = s r^a = r^{-a} s$ olduğunda, yani $2a \equiv 0 \pmod 4$ olduğunda değişmelidir. Bir $r^a s$ yansıması $r$ ile değişmeli değildir, çünkü $r \cdot r^a s = r^{a+1} s$ ve $r^a s \cdot r = r^{a-1} s$.
 :::
 
 ::: answer chk:grp-permutations
@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: solution exr:grp-test-axioms
 1. Grup değil: çıkarma birleşme özelliğine sahip değildir, çünkü $(1 - 2) - 3 = -4$ ve $1 - (2 - 3) = 2$.
 2. Grup. Birim eleman $1$'dir ve ters $1/x$'tir.
-3. Grup değil: $1 + 1 = 2$ tek değildir, bu yüzden küme kapalı değildir.
+3. Grup değil: $1 + 1 = 2$ tek sayı değildir, bu yüzden küme kapalı değildir.
 4. Grup değil: $0$ ve $2$'nin tersi yoktur, çünkü 4 modülünde $0 \cdot x$ ve $2 \cdot x$ çifttir.
 5. Grup. $a * b = (1 + a)(1 + b) - 1$ olduğuna dikkat edin. $a \neq -1$ ve $b \neq -1$ ise $(1 + a)(1 + b) \neq 0$ olur, yani küme kapalıdır. $a \mapsto 1 + a$ dönüşümü $*$ işlemini sıfırdan farklı gerçek sayıların çarpımına çevirir. Bu yüzden $*$ birleşmelidir, birim eleman $0$'dır ve $a$'nın tersi $1/(1 + a) - 1 = -a/(1 + a)$'dır.
 :::

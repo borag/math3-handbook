@@ -19,7 +19,7 @@ Bunlardan hangileri gruptur? Grup olmayan her biri için sağlanmayan bir aksiyo
 
 1. Çıkarma altında $\mathbb{Z}$.
 2. Çarpma altında pozitif rasyonel sayılar.
-3. Toplama altında tek tam sayılar.
+3. Toplama altında tek sayılar.
 4. 4 modülünde çarpma altında $\{0, 1, 2, 3\}$.
 5. $-1$ dışındaki gerçek sayılar ve $a * b = a + b + ab$ işlemi.
 :::
@@ -89,7 +89,7 @@ $G$, birleşme özelliği olan bir işlemle donatılmış ve iki sadeleştirme k
 :::
 
 ::: exercise exr:grp-cube-rotations {level=3}
-Bir küpün dönmesi, küpün merkezinden geçen bir eksen etrafında bir dönme olan bir simetrisidir.
+Bir küpün bir dönmesi, küpü merkezinden geçen bir eksen etrafında döndüren bir simetridir.
 
 1. Küpün 24 dönmesi olduğunu gösterin. Bir yüzün konumlarını, sonra o yüzün ekseni etrafındaki dönüşleri sayın.
 2. Dönmeleri eksenlerine göre ayırın: karşılıklı iki yüzün merkezlerinden geçen, karşılıklı iki köşeden geçen ve karşılıklı iki ayrıtın orta noktalarından geçen eksenler. Her dönmenin mertebesini bulun.

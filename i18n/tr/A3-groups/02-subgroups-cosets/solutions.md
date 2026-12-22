@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:cos-lattice
 1. $\mathbb{Z}/8$'in alt grupları $\{0\} < \langle 4 \rangle < \langle 2 \rangle < \mathbb{Z}/8$ zincirini oluşturur. $V_4$'ün kafesinde en altta $\{e\}$, ortada üç alt grup $\{e, a\}$, $\{e, b\}$, $\{e, c\}$ ve en üstte $V_4$ vardır.
-2. $s \cdot r^2 s = s r^2 s = r^{-2} = r^2$, bu yüzden $\langle s \rangle$ ile $\langle r^2 s \rangle$'nin birleşimi $\{e, r^2, s, r^2 s\}$'dir. $s \cdot rs = r^3$ olduğundan $\langle s \rangle$ ile $\langle rs \rangle$'nin birleşimi $r^3$ ve $s$'yi içerir, yani $D_4$'ün tamamıdır.
+2. $s \cdot r^2 s = s r^2 s = r^{-2} = r^2$, bu yüzden $\langle s \rangle$ ile $\langle r^2 s \rangle$'nin en küçük ortak üst sınırı $\{e, r^2, s, r^2 s\}$'dir. $s \cdot rs = r^3$ olduğundan $\langle s \rangle$ ile $\langle rs \rangle$'nin en küçük ortak üst sınırı $r^3$ ve $s$'yi içerir, yani $D_4$'ün tamamıdır.
 3. $|H| = 3$, $|K| = 2$ ve $H \cap K = \{0\}$, bu yüzden $|H + K| = 6$. Gerçekten $H + K = \{0, 4, 8, 6, 10, 2\} = \langle 2 \rangle$.
 :::
 
@@ -73,7 +73,7 @@ $1$'in mertebesi 1'dir. $5^2 = 25$, $7^2 = 49$ ve $11^2 = 121$, 12 modülünde $
 
 ::: solution exr:cos-which-subgroups
 1. Evet, bu $\langle 4 \rangle$'tür.
-2. Evet. Küme sonludur ve iki elemanının çarpımı kümenin içindedir: $(1\ 2)(3\ 4)$, $(1\ 2)$ ile $(3\ 4)$'ün çarpımıdır ve $(1\ 2)(3\ 4)$ ile $(1\ 2)$'nin çarpımı $(3\ 4)$ verir. Bu yüzden @prop:cos-finite-subgroup uygulanır.
+2. Evet. Küme sonludur ve herhangi iki elemanının çarpımı kümenin içindedir: $(1\ 2)(3\ 4)$, $(1\ 2)$ ile $(3\ 4)$'ün çarpımıdır ve $(1\ 2)(3\ 4)$ ile $(1\ 2)$'nin çarpımı $(3\ 4)$ verir. Bu yüzden @prop:cos-finite-subgroup uygulanır.
 3. Hayır. $(1\ 2)(1\ 3) = (1\ 3\ 2)$ kümenin içinde değildir.
 4. Evet. Böyle iki matrisin çarpımı pozitif elemanlı bir köşegen matristir ve $\mathrm{diag}(a, b)$'nin tersi $\mathrm{diag}(1/a, 1/b)$'dir.
 5. Hayır. $2 \cdot 2 = 4$'ün modülü 4'tür ve $1$ eksiktir.
@@ -102,7 +102,7 @@ $H \subseteq K$ ise $H \cup K = K$ bir alt gruptur ve $K \subseteq H$ olduğunda
 
 ::: solution exr:cos-cayley-z2-z4
 1. $(0, 1)$ için oklar iki kare oluşturur: $(0, 0) \to (0, 1) \to (0, 2) \to (0, 3) \to (0, 0)$ ve ilk koordinatı 1 olan aynı kare. $(1, 0)$ için çizgiler $(0, b)$ ile $(1, b)$'yi birleştirir. Çizge, bir küp gibi çizilen kare bir prizmadır.
-2. $(0, 0)$'ın mertebesi 1'dir. $(1, 0)$, $(0, 2)$ ve $(1, 2)$'nin mertebesi 2'dir. $b$ tek olan dört $(a, b)$ elemanının mertebesi 4'tür. Hiçbir elemanın mertebesi 8 değildir, bu yüzden $G$ devirli değildir. $G$ değişmelidir, $D_4$ değildir, dolayısıyla $G \not\cong D_4$. Mertebesi 2 olan eleman sayıları da farklıdır: burada 3, $D_4$'te 5.
+2. $(0, 0)$'ın mertebesi 1'dir. $(1, 0)$, $(0, 2)$ ve $(1, 2)$'nin mertebesi 2'dir. $b$ bileşeni tek sayı olan dört $(a, b)$ elemanının mertebesi 4'tür. Hiçbir elemanın mertebesi 8 değildir, bu yüzden $G$ devirli değildir. $G$ değişmelidir, $D_4$ değildir, dolayısıyla $G \not\cong D_4$. Mertebesi 2 olan eleman sayıları da farklıdır: burada 3, $D_4$'te 5.
 :::
 
 ::: solution exr:cos-product-formula-s3
@@ -122,12 +122,12 @@ Paketin test dosyasındaki gibi üreteçlerden `cayley.Closure` ile tabloyu kuru
 | Alt gruplar | 1 | 9 | 4 | 7 | 4 | 3 | 1 | 1 |
 
 1. Toplam 30 tanedir. Mertebesi 2 olan 9 alt grubu 6 transpozisyon ve ayrık iki transpozisyonun 3 çarpımı üretir. Mertebesi 3 olan 4 alt grubu 3-devirler üretir, her alt grupta ikişer tane.
-2. 24'ün her böleni ortaya çıkar. Mertebesi 6 olan 4 alt grup dört noktadan birini sabit tutar. Mertebesi 8 olan 3 alt grup $D_4$'ün kopyalarıdır, 1, 2, 3, 4'ü bir karenin köşelerine yerleştirmenin her yolu için bir tane. Mertebesi 12 olan $A_4$'tür.
+2. 24'ün her böleni ortaya çıkar. Mertebesi 6 olan 4 alt grup dört noktadan birini sabit tutar. Mertebesi 8 olan 3 alt grup $D_4$'ün kopyalarıdır, 1, 2, 3, 4'ü bir karenin köşelerine yerleştirmenin her yolu için bir tane. Mertebesi 12 olan alt grup $A_4$'tür.
 3. Yedi alt grubun üçü devirlidir ve altı 4-devir tarafından üretilir, her alt grupta ikişer tane. Diğer dördü devirli değildir: sorudaki alt grup ve $\{e, (1\ 2), (3\ 4), (1\ 2)(3\ 4)\}$ biçimindeki üç alt grup.
 :::
 
 ::: solution exr:cos-finite-order-test
-1. $h \in H$ elemanının mertebesi $n$ olsun. O zaman $e = h^n \in H$ ve $h^0 = e$ olmak üzere $h^{-1} = h^{n-1} \in H$. Yani $H$, $e$'yi ve terslerini içerir ve @prop:cos-subgroup-test gereğince bir alt gruptur.
+1. $h \in H$ elemanının mertebesi $n$ olsun. O zaman $e = h^n \in H$ ve $h^0 = e$ olmak üzere $h^{-1} = h^{n-1} \in H$. Yani $H$, $e$'yi ve kendi elemanlarının terslerini içerir ve @prop:cos-subgroup-test gereğince bir alt gruptur.
 2. $H = \{1, 2, 3, \dots\}$ toplamaya göre kapalıdır ama alt grup değildir. Her elemanının mertebesi sonsuzdur.
 :::
 
@@ -151,7 +151,7 @@ Her $g$'yi $g^{-1}$ ile eşleyin. $g \ne g^{-1}$ olan $\{g, g^{-1}\}$ ikililerin
 :::
 
 ::: solution exr:cos-q8-cosets
-1. Alt gruplar $\{1\}$, $\{1, -1\}$, $\langle i \rangle$, $\langle j \rangle$, $\langle k \rangle$ ve $Q_8$'dir (@fig:cos-q8-lattice). $\{1\}$ ve $Q_8$ için iddia açıktır. $-1$ her elemanla değişir, bu yüzden $g\{1, -1\} = \{g, -g\} = \{1, -1\}g$. Diğer üç alt grubun indeksi 2'dir. Böyle bir $H$ ve $g \in H$ için $gH = H = Hg$. $g \notin H$ için iki sol yan küme $H$ ve $gH$'dir, bu yüzden $gH$, $H$'nin tümleyenidir ve aynı şekilde $Hg$ de $H$'nin tümleyenidir.
+1. Alt gruplar $\{1\}$, $\{1, -1\}$, $\langle i \rangle$, $\langle j \rangle$, $\langle k \rangle$ ve $Q_8$'dir (@fig:cos-q8-lattice). $\{1\}$ ve $Q_8$ için iddia açıktır. $-1$ her elemanla değişmelidir, bu yüzden $g\{1, -1\} = \{g, -g\} = \{1, -1\}g$. Diğer üç alt grubun indeksi 2'dir. Böyle bir $H$ ve $g \in H$ için $gH = H = Hg$. $g \notin H$ için iki sol yan küme $H$ ve $gH$'dir, bu yüzden $gH$, $H$'nin tümleyenidir ve aynı şekilde $Hg$ de $H$'nin tümleyenidir.
 2. $D_4$ içindeki $\langle s \rangle$ için $r\langle s \rangle = \{r, rs\}$ ama $\langle s \rangle r = \{r, r^3 s\}$.
 :::
 

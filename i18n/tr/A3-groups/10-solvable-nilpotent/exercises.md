@@ -29,7 +29,7 @@ Bir grubun ancak ve ancak değişmeli ise nilpotentlik sınıfının en çok 1 o
 :::
 
 ::: exercise exr:solv-dihedral {level=2}
-Her $n \geq 3$ için $D_n' = \langle r^2 \rangle$ olduğunu gösterin. $n$ tek ve $n$ çift olduğunda $D_n'$ grubunun mertebesini bulun ve $D_n$ grubunun türetilmiş uzunluğunun 2 olduğunu gösterin.
+Her $n \geq 3$ için $D_n' = \langle r^2 \rangle$ olduğunu gösterin. $n$ tek sayı olduğunda ve $n$ çift sayı olduğunda $D_n'$ grubunun mertebesini bulun ve $D_n$ grubunun türetilmiş uzunluğunun 2 olduğunu gösterin.
 :::
 
 ::: exercise exr:solv-p2q {level=2}
@@ -45,10 +45,10 @@ $S_4$ grubunun türetilmiş serisini elle bulun.
 :::
 
 ::: exercise exr:solv-heisenberg-class {level=2}
-$H_p$, @eq:solv-heisenberg çarpımıyla tanımlanan mod $p$ Heisenberg grubu olsun.
+$H_p$, @eq:solv-heisenberg çarpımıyla tanımlanan, $p$ modülündeki Heisenberg grubu olsun.
 
 1. $n \geq 1$ için $(a, b, c)^n = (na, \; nb + \tbinom{n}{2} ac, \; nc)$ olduğunu gösterin.
-2. $p$ tek ise $e$ dışındaki her elemanın mertebesinin $p$ olduğunu gösterin.
+2. $p$ tek sayı ise $e$ dışındaki her elemanın mertebesinin $p$ olduğunu gösterin.
 3. $H_2$ grubunun mertebesi 4 olan bir elemanı olduğunu gösterin. $H_2$ mertebesi 8 olan hangi gruptur?
 :::
 
@@ -80,7 +80,7 @@ $S_5$ içinde $\sigma$ bir 5-devir, $\tau$ bir transpozisyon olsun.
 Bu alıştırma, @thm:solv-closure teoreminin 1. ve 2. maddelerini türetilmiş seri yerine herhangi bir seriyle ispatlar. $G = G_0 \supseteq \dots \supseteq G_n = \{e\}$, çarpanları değişmeli olan bir alt normal seri olsun.
 
 1. $H$, $G$ grubunun bir alt grubu olsun. $H \cap G_{i+1}$ alt grubunun $H \cap G_i$ içinde normal olduğunu ve $(H \cap G_i)/(H \cap G_{i+1})$ bölüm grubunun $G_i/G_{i+1}$ grubunun bir alt grubuna izomorf olduğunu gösterin. Birinci izomorfizma teoremini (@thm:hom-first-isomorphism) kullanın.
-2. $N$, $G$ grubunun bir normal alt grubu olsun. $G_i N / N$ görüntülerinin, çarpanları $G_i/G_{i+1}$ gruplarının bölümleri olan, $G/N$ grubunun bir alt normal serisini oluşturduğunu gösterin.
+2. $N$, $G$ grubunun bir normal alt grubu olsun. $G_i N / N$ görüntülerinin, çarpanları $G_i/G_{i+1}$ gruplarının bölüm grupları olan, $G/N$ grubunun bir alt normal serisini oluşturduğunu gösterin.
 :::
 
 ::: exercise exr:solv-order-p-cubed {level=3}
@@ -100,13 +100,13 @@ $G$ sonlu bir nilpotent grup olsun ve $M$ bir maksimal alt grup olsun: $M \neq G
 :::
 
 ::: exercise exr:solv-every-order {level=3}
-$G$ sonlu bir nilpotent grup olsun ve $d$, $|G|$ sayısını bölsün. $G$ grubunun mertebesi $d$ olan bir alt grubu olduğunu gösterin. @thm:solv-finite-nilpotent ve @prop:jh-p-group-series sonuçlarını kullanın. Çözülebilir olan $A_4$ grubunun, 12'yi bölen bir mertebede alt grubu olmadığını bir örnekle gösterin.
+$G$ sonlu bir nilpotent grup olsun ve $d$, $|G|$ sayısını bölsün. $G$ grubunun mertebesi $d$ olan bir alt grubu olduğunu gösterin. @thm:solv-finite-nilpotent ve @prop:jh-p-group-series sonuçlarını kullanın. Çözülebilir olan $A_4$ grubunun, 12'yi bölen mertebelerden en az birinde alt grubu olmadığını bir örnekle gösterin.
 :::
 
 ::: exercise exr:solv-below-sixty {level=3}
 Burnside teoremini (@thm:solv-burnside) kabul edin.
 
-1. En az üç farklı asal çarpanı olan $n < 60$ mertebelerini sıralayın.
+1. En az üç farklı asal çarpanı olan $n < 60$ mertebelerini listeleyin.
 2. $|G| = 30$ olsun. Elemanları sayarak $n_3 = 1$ ya da $n_5 = 1$ olduğunu gösterin. $G$ grubunun çözülebilir olduğu sonucuna varın.
 3. $|G| = 42$ olsun. $n_7 = 1$ olduğunu gösterin ve $G$ grubunun çözülebilir olduğu sonucuna varın.
 4. Mertebesi 60'tan küçük her grubun çözülebilir olduğu sonucuna varın.
@@ -129,7 +129,7 @@ Hall, mertebesi $mn$ olan ve $\gcd(m, n) = 1$ koşulunu sağlayan sonlu bir çö
 :::
 
 ::: exercise exr:solv-twice-odd {level=4 source=feitthompson1963}
-$G$, mertebesi $2m$ olan bir grup olsun; burada $m$ tektir.
+$G$, mertebesi $2m$ olan bir grup olsun; burada $m$ tek sayıdır.
 
 1. $G$ kendi üzerinde soldan çarpmayla etki etsin. Bu, bir $G \to S_{2m}$ homomorfizması verir (Cayley teoremi). Mertebesi 2 olan bir $t$ elemanının, $m$ tane ayrık transpozisyonun çarpımı olarak etki ettiğini gösterin.
 2. Çift permütasyon olarak etki eden elemanların, mertebesi $m$ olan bir normal alt grup oluşturduğu sonucuna varın.

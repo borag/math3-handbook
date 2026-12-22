@@ -110,10 +110,10 @@ $k - 1$ durumu, $a_2, \dots, a_n$ olan $n - 1$ çarpana uygulanınca son parante
 Şimdi önermeyi $n$ üzerinde güçlü tümevarımla ispatlayalım (@thm:strong-induction). $n \leq 2$ için parantez yerleştirmenin tek bir yolu vardır. $n \geq 3$ için parantezli bir çarpımın en dıştaki bir çarpması vardır, yani çarpım $XY$ biçimindedir. Burada $1 \leq k < n$ olan bir $k$ için $X$, $a_1, \dots, a_k$ elemanlarının parantezli bir çarpımı, $Y$ ise $a_{k+1}, \dots, a_n$ elemanlarının parantezli bir çarpımıdır. İkisinin de $n$'den az çarpanı vardır, bu yüzden tümevarım hipotezine göre $X = [a_1 \cdots a_k]$ ve $Y = [a_{k+1} \cdots a_n]$ olur. @eq:grp-split eşitliğinden $XY = [a_1 \cdots a_n]$.
 :::
 
-Bundan sonra çok çarpanlı çarpımları parantezsiz yazacağız. Grup değişmeli değilse çarpanların sırası yine de önemlidir. Değişmeli bir grupta $n$ çarpanlı bir çarpım, çarpanların sırasına da bağlı değildir: her sıraya komşuları değiştirerek ulaşılabilir ve her değiştirme çarpımı aynı bırakır.
+Bundan sonra çok çarpanlı çarpımları parantezsiz yazacağız. Grup değişmeli değilse çarpanların sırası yine de önemlidir. Değişmeli bir grupta $n$ çarpanlı bir çarpım, çarpanların sırasına da bağlı değildir: her sıraya komşu çarpanların yerini değiştirerek ulaşılabilir ve her yer değiştirme çarpımı aynı bırakır.
 
 ::: example ex:grp-not-a-group (Grup olmayan kümeler)
-Toplama altında doğal sayıların birim elemanı $0$'dır ama $1$'in tersi yoktur. Çıkarma altında tam sayılar birleşme özelliğini sağlamaz: $(1 - 1) - 1 = -1$, oysa $1 - (1 - 1) = 1$. Çarpma altında tam sayıların birim elemanı $1$'dir ama $2$'nin $\mathbb{Z}$ içinde tersi yoktur. Toplama altında tek tam sayılar kapalılığı sağlamaz, çünkü $1 + 1 = 2$.
+Toplama altında doğal sayıların birim elemanı $0$'dır ama $1$'in tersi yoktur. Çıkarma altında tam sayılar birleşme özelliğini sağlamaz: $(1 - 1) - 1 = -1$, oysa $1 - (1 - 1) = 1$. Çarpma altında tam sayıların birim elemanı $1$'dir ama $2$'nin $\mathbb{Z}$ içinde tersi yoktur. Toplama altında tek sayılar kapalılığı sağlamaz, çünkü $1 + 1 = 2$.
 :::
 
 ::: check chk:grp-axioms

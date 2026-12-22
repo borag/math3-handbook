@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cls-prime-squares
-1. $\mathbb{Z}/25$ içinde $5, 10, 15, 20$ katlarının dördünün mertebesi 5'tir ve $0$ dışındaki diğer 20 elemanın mertebesi 25'tir. Profil $1{:}1 \ 5{:}4 \ 25{:}20$'dir. $\mathbb{Z}/5 \times \mathbb{Z}/5$ içinde $0$ dışındaki her elemanın mertebesi 5'tir, bu yüzden profil $1{:}1 \ 5{:}24$'tür.
+1. $\mathbb{Z}/25$ içinde 5'in dört katı olan $5, 10, 15, 20$ elemanlarının mertebesi 5'tir ve $0$ dışındaki diğer 20 elemanın mertebesi 25'tir. Profil $1{:}1 \ 5{:}4 \ 25{:}20$'dir. $\mathbb{Z}/5 \times \mathbb{Z}/5$ içinde $0$ dışındaki her elemanın mertebesi 5'tir, bu yüzden profil $1{:}1 \ 5{:}24$'tür.
 2. $U(10) = \{1, 3, 7, 9\}$ ve $3^2 = 9$, $3^4 = 81 = 1$, yani $3$'ün mertebesi 4'tür ve $U(10) \cong \mathbb{Z}/4$. $U(12) = \{1, 5, 7, 11\}$ içinde $25$, $49$ ve $121$ karelerinin hepsi $1$'dir, yani $U(12) \cong \mathbb{Z}/2 \times \mathbb{Z}/2$.
 3. Mertebesi $p$ olan $p^2 - 1$ eleman vardır ve mertebesi $p$ olan her alt grup bunlardan $p - 1$ tanesini içerir. Mertebesi $p$ olan iki farklı alt grup yalnızca $0$'da kesişir. Böylece $(p^2 - 1)/(p - 1) = p + 1$ alt grup vardır.
 :::
@@ -60,7 +60,7 @@ reviewed_by: ""
 ::: solution exr:cls-name-shapes
 1. Dönmeler, birim eleman ile karşılıklı yüzlerin merkezlerinden geçen üç eksen etrafındaki yarım dönüşlerdir. Yarım dönüşlerin mertebesi 2'dir, yani grup $\mathbb{Z}/2 \times \mathbb{Z}/2$'dir.
 2. $r = (1\ 2\ 3\ 4)$ ve $s = (1\ 3)$ olsun. O zaman $s r s^{-1} = (3\ 2\ 1\ 4) = r^{-1}$ ve $s \notin \langle r \rangle$. Yani grup, mertebesi 8 olan ve değişmeli olmayan $\{r^i s^j\}$ kümesidir. Mertebesi 2 olan $s$ ve $r^2$ elemanları vardır, bu yüzden $Q_8$ değildir ve @thm:cls-order-eight gereğince $D_4$'tür.
-3. Tersinir bir matrisin birinci sütunu $0$ dışındaki 3 vektörden biridir ve ikinci sütun, birincinin germesi dışındaki 2 vektörden biridir. Yani grubun 6 elemanı vardır. $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ ve $\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$ matrisleri değişmez, bu yüzden grup @prop:cls-2p gereğince $D_3 \cong S_3$'tür.
+3. Tersinir bir matrisin birinci sütunu $0$ dışındaki 3 vektörden biridir ve ikinci sütun, birincinin germesi dışındaki 2 vektörden biridir. Yani grubun 6 elemanı vardır. $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ ve $\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$ matrisleri değişmeli değildir, bu yüzden grup @prop:cls-2p gereğince $D_3 \cong S_3$'tür.
 :::
 
 ::: solution exr:cls-profiles-ten
@@ -99,7 +99,7 @@ Mertebesi 2 olan tek eleman $t$ olsun. Her $g$ için $g t g^{-1}$ elemanının m
 :::
 
 ::: solution exr:cls-compute
-`All()` üzerinde bir döngü 28 satırı yazdırır. Her profil, merkez ve alt grup sayısı tabloyla uyuşur, örneğin `Dic_3` için `1:1 2:1 3:2 4:6 6:2`, merkez 2 ve 8 alt grup çıkar. Paketin `TestPairwise` testi aynı mertebedeki ikililer üzerinde `Isomorphism` çalıştırır ve hiçbir izomorfizma bulmaz. 3. madde için $U(21)$'in 12 elemanını $0, \dots, 11$ olarak sıralayın ve tabloyu 21 modülünde çarparak doldurun. `Isomorphism`, $\mathbb{Z}/2 \times \mathbb{Z}/6$'ya bir dönüşüm bulur ve $\mathbb{Z}/12$'ye hiçbir dönüşüm bulmaz. Bu, $U(21) \cong U(3) \times U(7) \cong \mathbb{Z}/2 \times \mathbb{Z}/6$ ile ve $1{:}1 \ 2{:}3 \ 3{:}2 \ 6{:}6$ profiliyle uyuşur.
+`All()` üzerinde bir döngü 28 satırı yazdırır. Her profil, merkez ve alt grup sayısı tabloyla uyuşur, örneğin `Dic_3` için `1:1 2:1 3:2 4:6 6:2`, merkez 2 ve 8 alt grup çıkar. Paketin `TestPairwise` testi aynı mertebedeki ikililer üzerinde `Isomorphism` çalıştırır ve hiçbir izomorfizma bulmaz. 3. madde için $U(21)$'in 12 elemanını $0, \dots, 11$ olarak numaralandırın ve tabloyu 21 modülünde çarparak doldurun. `Isomorphism`, $\mathbb{Z}/2 \times \mathbb{Z}/6$'ya bir dönüşüm bulur ve $\mathbb{Z}/12$'ye hiçbir dönüşüm bulmaz. Bu, $U(21) \cong U(3) \times U(7) \cong \mathbb{Z}/2 \times \mathbb{Z}/6$ ile ve $1{:}1 \ 2{:}3 \ 3{:}2 \ 6{:}6$ profiliyle uyuşur.
 :::
 
 ::: solution exr:cls-pq-choice
@@ -109,7 +109,7 @@ Yani $f$ bir homomorfizmadır. $j$, $p$ modülünde tersinir olduğundan birebir
 :::
 
 ::: solution exr:cls-abelian-p-cubed
-$\mathbb{Z}/p^3$ içinde $p x = 0$ denkleminin çözümleri $p^2$'nin $p$ tane katıdır. $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ içinde çözümler, $u$'su $p$'nin katı olan $(u, v)$ ikilileridir ve bu $p \cdot p = p^2$ eleman verir. $(\mathbb{Z}/p)^3$ içinde her eleman bir çözümdür, yani $p^3$ eleman vardır. Bir izomorfizma, $p x = 0$ çözümlerini çözümlere götürür, bu yüzden üç grup ikişer ikişer izomorf değildir. @thm:fab-structure gereğince mertebesi $p^3$ olan bir değişmeli grup, asal kuvvet mertebeli devirli grupların çarpımıdır. Bunların mertebeleri çarpımı $p^3$ olan $p$ kuvvetleridir, yani üsler $3$, $2 + 1$ ve $1 + 1 + 1$ bölüntülerinden biridir ve bunlar üç grubu verir.
+$\mathbb{Z}/p^3$ içinde $p x = 0$ denkleminin çözümleri $p^2$'nin $p$ tane katıdır. $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ içinde çözümler, $u$'su $p$'nin katı olan $(u, v)$ ikilileridir ve bu $p \cdot p = p^2$ eleman verir. $(\mathbb{Z}/p)^3$ içinde her eleman bir çözümdür, yani $p^3$ eleman vardır. Bir izomorfizma, $p x = 0$ çözümlerini çözümlere götürür, bu yüzden üç grubun hiçbir ikisi izomorf değildir. @thm:fab-structure gereğince mertebesi $p^3$ olan bir değişmeli grup, asal kuvvet mertebeli devirli grupların çarpımıdır. Bunların mertebeleri çarpımı $p^3$ olan $p$ kuvvetleridir, yani üsler $3$, $2 + 1$ ve $1 + 1 + 1$ bölüntülerinden biridir ve bunlar üç grubu verir.
 :::
 
 ::: solution exr:cls-dic3-order
@@ -119,19 +119,19 @@ $x a x^{-1} = a^{-1}$ bağıntısı $x a^m = a^{-m} x$ verir, yani bir kelimedek
 ::: solution exr:cls-twelve-no-six
 1. Dört Sylow 3-alt grubunun her birinin mertebesi 3 olan iki elemanı vardır ve bu alt grupların herhangi ikisi yalnızca $e$'de kesişir. Yani bunlarda mertebesi 3 olan 8 eleman vardır ve mertebesi 3 olan her eleman bir Sylow 3-alt grubu üretir.
 2. Bir Sylow 2-alt grubunun 4 elemanı vardır ve bunların hiçbirinin mertebesi 3 değildir. Yani o, mertebesi 3 olmayan dört elemandan oluşur. Her Sylow 2-alt grubu bu kümedir, bu yüzden $n_2 = 1$ ve o normaldir.
-3. $g$'nin mertebesi 6 ve $P = \langle g^2 \rangle$ (mertebesi 3) olsun. $g$ elemanı $g^2$ ile değişir, yani $\langle g \rangle \subseteq N_G(P)$ ve $|N_G(P)| \geq 6$. Ama @thm:syl-third gereğince $|N_G(P)| = 12 / n_3 = 3$. Bu bir çelişkidir.
+3. $g$'nin mertebesi 6 ve $P = \langle g^2 \rangle$ (mertebesi 3) olsun. $g$ elemanı $g^2$ ile değişmelidir, yani $\langle g \rangle \subseteq N_G(P)$ ve $|N_G(P)| \geq 6$. Ama @thm:syl-third gereğince $|N_G(P)| = 12 / n_3 = 3$. Bu bir çelişkidir.
 :::
 
 ::: solution exr:cls-abelianization
 $\mathbb{Z}/12$ ve $\mathbb{Z}/2 \times \mathbb{Z}/6$ değişmeli grupları için $G' = \{e\}$ ve $G/G' = G$.
 
-$A_4$ için, $V = \{e, (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3)\}$ ile bölümün mertebesi 3'tür, yani değişmelidir ve @prop:hom-abelianization gereğince $A_4' \subseteq V$. $A_4'$ normaldir ve $\{e\}$ değildir. $(1\ 2\ 3)$ ile eşleme, $V$'nin mertebesi 2 olan üç elemanını bir devir içinde hareket ettirir, bu yüzden mertebesi 2 olan hiçbir alt grup normal değildir. Yani $A_4' = V$ ve $A_4 / A_4' \cong \mathbb{Z}/3$.
+$A_4$ için $V = \{e, (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3)\}$ alın. $V$'ye göre bölüm grubunun mertebesi 3'tür, yani değişmelidir ve @prop:hom-abelianization gereğince $A_4' \subseteq V$. $A_4'$ normaldir ve $\{e\}$ değildir. $(1\ 2\ 3)$ ile eşleme, $V$'nin mertebesi 2 olan üç elemanını bir devir içinde hareket ettirir, bu yüzden mertebesi 2 olan hiçbir alt grup normal değildir. Yani $A_4' = V$ ve $A_4 / A_4' \cong \mathbb{Z}/3$.
 
-$D_6$ için $s r s^{-1} r^{-1} = r^{-2}$, yani $\langle r^2 \rangle \subseteq D_6'$. $D_6 / \langle r^2 \rangle$ içinde $r$ ve $s$'nin görüntülerinin mertebesi 2'dir ve değişirler, çünkü $s r s^{-1} = r^{-1} = r \cdot r^{-2}$. Yani bölüm değişmelidir, $D_6' = \langle r^2 \rangle$ mertebesi 3'tür ve $D_6 / D_6' \cong \mathbb{Z}/2 \times \mathbb{Z}/2$.
+$D_6$ için $s r s^{-1} r^{-1} = r^{-2}$, yani $\langle r^2 \rangle \subseteq D_6'$. $D_6 / \langle r^2 \rangle$ içinde $r$ ve $s$'nin görüntülerinin mertebesi 2'dir ve bunlar değişmelidir, çünkü $s r s^{-1} = r^{-1} = r \cdot r^{-2}$. Yani bölüm grubu değişmelidir, $D_6' = \langle r^2 \rangle$ olur ve mertebesi 3'tür ve $D_6 / D_6' \cong \mathbb{Z}/2 \times \mathbb{Z}/2$.
 
-$\mathrm{Dic}_3$ için $y b y^{-1} b^{-1} = b^{-2} = b$, yani $\langle b \rangle \subseteq \mathrm{Dic}_3'$. $\langle b \rangle$ ile bölüm, $\langle y \rangle$'nin görüntüsüdür; bu $\mathbb{Z}/4$'tür ve değişmelidir. Yani $\mathrm{Dic}_3' = \langle b \rangle$ ve $\mathrm{Dic}_3 / \mathrm{Dic}_3' \cong \mathbb{Z}/4$.
+$\mathrm{Dic}_3$ için $y b y^{-1} b^{-1} = b^{-2} = b$, yani $\langle b \rangle \subseteq \mathrm{Dic}_3'$. $\langle b \rangle$'ye göre bölüm grubu, $\langle y \rangle$'nin görüntüsüdür; bu $\mathbb{Z}/4$'tür ve değişmelidir. Yani $\mathrm{Dic}_3' = \langle b \rangle$ ve $\mathrm{Dic}_3 / \mathrm{Dic}_3' \cong \mathbb{Z}/4$.
 
-$\mathbb{Z}/3$, $\mathbb{Z}/2 \times \mathbb{Z}/2$ ve $\mathbb{Z}/4$ bölümleri ikişer ikişer izomorf değildir, bu yüzden $A_4$, $D_6$ ve $\mathrm{Dic}_3$ gruplarını birbirinden ayırırlar.
+$\mathbb{Z}/3$, $\mathbb{Z}/2 \times \mathbb{Z}/2$ ve $\mathbb{Z}/4$ bölüm gruplarının hiçbir ikisi izomorf değildir, bu yüzden $A_4$, $D_6$ ve $\mathrm{Dic}_3$ gruplarını birbirinden ayırırlar.
 :::
 
 ::: solution exr:cls-sixteen-compute
@@ -152,14 +152,14 @@ Profiller şunlardır:
 | `Twist(4, 4, 3)` | $1{:}1 \ 2{:}3 \ 4{:}12$ | 4 | 15 |
 
 1. Sekiz farklı profil vardır. $\mathbb{Z}/8 \times \mathbb{Z}/2$ ve `Twist(8, 2, 5)` bir profili paylaşır. $\mathbb{Z}/4 \times \mathbb{Z}/4$, $Q_8 \times \mathbb{Z}/2$ ve `Twist(4, 4, 3)` bir başkasını paylaşır.
-2. İlk ikilide merkezler 16 ve 4 elemanlıdır. Üçlüde $\mathbb{Z}/4 \times \mathbb{Z}/4$ grubunun merkezi 16 elemanlıdır, diğer ikisinin 4 elemanlıdır ve $Q_8 \times \mathbb{Z}/2$ grubunun 19 alt grubu varken `Twist(4, 4, 3)` grubunun 15'tir. Yani on bir grup ikişer ikişer izomorf değildir. Üç grup daha, mertebesi 16 olan on dördü tamamlar.
+2. İlk ikilide merkezler 16 ve 4 elemanlıdır. Üçlüde $\mathbb{Z}/4 \times \mathbb{Z}/4$ grubunun merkezi 16 elemanlıdır, diğer ikisinin 4 elemanlıdır ve $Q_8 \times \mathbb{Z}/2$ grubunun 19 alt grubu varken `Twist(4, 4, 3)` grubunun 15'tir. Yani on bir grubun hiçbir ikisi izomorf değildir. Üç grup daha, mertebesi 16 olan on dördü tamamlar.
 :::
 
 ::: solution exr:cls-p-cubed
 1. @prop:act-p-group-center gereğince $Z(G) \neq \{e\}$ ve $Z(G) \neq G$. $|Z(G)| = p^2$ ise $G/Z(G)$'nin mertebesi $p$'dir, yani devirlidir ve @exr:hom-center-cyclic-quotient gereğince $G$ değişmelidir. Yani $|Z(G)| = p$. O zaman $G/Z(G)$'nin mertebesi $p^2$'dir ve devirli değildir, bu yüzden @prop:cls-p-squared gereğince $\mathbb{Z}/p \times \mathbb{Z}/p$'dir.
 2. $G/Z(G)$ değişmelidir, bu yüzden $[x, y]$ birim elemana gider ve $Z(G)$ içindedir. $c = [y, x]$ olsun, yani $y x y^{-1} = c x$ ve $y^n x = c^n x y^n$. Tümevarımla $(x y)^{n+1} = x^n y^n c^{n(n-1)/2} x y = x^{n+1} y^{n+1} c^{n(n+1)/2}$. $n = p$ için $c^p = e$ ve $p - 1$ çift olduğundan $p$, $p(p - 1)/2$'yi böler. Yani $(x y)^p = x^p y^p$. $G/Z(G)$'nin üssü $p$ olduğundan $x^p \in Z(G)$, yani $x \mapsto x^p$ dönüşümü $Z(G)$'ye bir homomorfizmadır.
-3. $z = [x, y]$ olsun. $z = e$ ise $x$ ve $y$ değişir ve $x$, $y$ ile $Z(G)$ tarafından üretilen $G$ değişmelidir. Yani $z \neq e$ ve $Z(G) = \langle z \rangle$. O zaman $\langle x, y \rangle$, $Z(G)$'yi içerir ve $G/Z(G)$'nin üzerine gider, yani $G$'dir. $x^p = y^p = z^p = e$, $z = x y x^{-1} y^{-1}$ ve $z$'nin merkezî olması bağıntıları her kelimeyi $x^a y^b z^c$ biçiminde yazmanızı sağlar, bu yüzden sunumla verilen grubun en çok $p^3$ elemanı vardır. $U_3(\mathbb{F}_p)$ içinde $a = 1$ olan $X$ ve $b = 1$ olan $Y$ matrislerinin komütatörü $c = 1$ olan $Z$'dir ve aynı bağıntıları sağlarlar (@exr:act-heisenberg). Von Dyck teoremi gereğince sunumla verilen grup hem $G$'nin hem $U_3(\mathbb{F}_p)$'nin üzerine gider ve ikisinin de mertebesi $p^3$'tür. Yani iki dönüşüm de izomorfizmadır ve $G \cong U_3(\mathbb{F}_p)$.
-4. Bir $a$ için $a^p \neq e$ ve $G$ devirli olmadığından $a$'nın mertebesi $p^2$'dir. $N = \langle a \rangle$ indeksi $p$ olduğundan normaldir. $x \mapsto x^p$ dönüşümünün görüntüsü $a^p \neq e$'yi içerir, yani $Z(G) = \langle a^p \rangle$'dir ve çekirdek $K$'nin mertebesi $p^2$'dir. $K \cap N = \langle a^p \rangle$ mertebesi $p$'dir, bu yüzden $b \in K$ ve $b \notin N$ olan bir $b$ vardır ve $b$'nin mertebesi $p$'dir. O zaman $N \cap \langle b \rangle = \{e\}$ ve $G = N \rtimes \langle b \rangle$ (@thm:sdp-internal-semidirect). $[b, a] \in Z(G) = \langle a^p \rangle$ olduğundan $b a b^{-1} = a^{1 + jp}$ ve $G$ değişmeli olmadığından $j \not\equiv 0 \pmod p$. $m j \equiv 1 \pmod p$ olacak şekilde $m$ seçin. O zaman @chk:cls-beyond içindeki gibi $b^m a b^{-m} = a^{(1 + jp)^m} = a^{1 + p}$ ve $b^m$ da $K$ içindedir, $N$ içinde değildir. Yani $G \cong \mathbb{Z}/p^2 \rtimes_\varphi \mathbb{Z}/p$ ve $\varphi_1(x) = (1 + p) x$.
+3. $z = [x, y]$ olsun. $z = e$ ise $x$ ve $y$ değişmelidir ve $x$, $y$ ile $Z(G)$ tarafından üretilen $G$ değişmelidir. Yani $z \neq e$ ve $Z(G) = \langle z \rangle$. O zaman $\langle x, y \rangle$, $Z(G)$'yi içerir ve $G/Z(G)$'ye örten biçimde gider, yani $G$'dir. $x^p = y^p = z^p = e$, $z = x y x^{-1} y^{-1}$ ve $z$'nin merkezî olması bağıntıları her kelimeyi $x^a y^b z^c$ biçiminde yazmanızı sağlar, bu yüzden sunumla verilen grubun en çok $p^3$ elemanı vardır. $U_3(\mathbb{F}_p)$ içinde $a = 1$ olan $X$ ve $b = 1$ olan $Y$ matrislerinin komütatörü $c = 1$ olan $Z$'dir ve aynı bağıntıları sağlarlar (@exr:act-heisenberg). Von Dyck teoremi gereğince sunumla verilen grup hem $G$'ye hem $U_3(\mathbb{F}_p)$'ye örten biçimde gider ve ikisinin de mertebesi $p^3$'tür. Yani iki dönüşüm de izomorfizmadır ve $G \cong U_3(\mathbb{F}_p)$.
+4. Bir $a$ için $a^p \neq e$ ve $G$ devirli olmadığından $a$'nın mertebesi $p^2$'dir. $N = \langle a \rangle$ indeksi $p$ olduğundan normaldir. $x \mapsto x^p$ dönüşümünün görüntüsü $a^p \neq e$'yi içerir, yani $Z(G) = \langle a^p \rangle$'dir ve çekirdek $K$'nin mertebesi $p^2$'dir. $K \cap N = \langle a^p \rangle$ olur ve mertebesi $p$'dir, bu yüzden $b \in K$ ve $b \notin N$ olan bir $b$ vardır ve $b$'nin mertebesi $p$'dir. O zaman $N \cap \langle b \rangle = \{e\}$ ve $G = N \rtimes \langle b \rangle$ (@thm:sdp-internal-semidirect). $[b, a] \in Z(G) = \langle a^p \rangle$ olduğundan $b a b^{-1} = a^{1 + jp}$ ve $G$ değişmeli olmadığından $j \not\equiv 0 \pmod p$. $m j \equiv 1 \pmod p$ olacak şekilde $m$ seçin. O zaman @chk:cls-beyond içindeki gibi $b^m a b^{-m} = a^{(1 + jp)^m} = a^{1 + p}$ ve $b^m$ da $K$ içindedir, $N$ içinde değildir. Yani $G \cong \mathbb{Z}/p^2 \rtimes_\varphi \mathbb{Z}/p$ ve $\varphi_1(x) = (1 + p) x$.
 5. 3\. maddedeki grupta $e$ dışındaki her elemanın mertebesi $p$'dir. 4. maddedeki grupta mertebesi $p^2$ olan $a$ elemanı vardır.
 :::
 

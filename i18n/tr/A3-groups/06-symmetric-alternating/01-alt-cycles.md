@@ -11,7 +11,7 @@ Bölüm 1'de permütasyonları devirlerin çarpımı olarak bir yürüyüşle ya
 ## Devirler
 
 ::: definition def:alt-cycle (Devir)
-$X$ sonlu bir küme olsun ve $a_1, \dots, a_k$, $X$'in $k \geq 2$ farklı noktası olsun. $i < k$ için $a_i$'yi $a_{i+1}$'e, $a_k$'yi $a_1$'e gönderen ve diğer her noktayı sabit bırakan $X$ permütasyonuna **devir** (cycle) denir ve bu permütasyon $(a_1\ a_2\ \dots\ a_k)$ ile gösterilir. Uzunluğu $k$'dir ve uzunluğu $k$ olan bir devre [$k$-devir]{.idx} denir. $\{a_1, \dots, a_k\}$ kümesi devrin [destek]{.idx} kümesidir. İki devrin destekleri ayrıksa bu devirlere [ayrık]{.idx} denir.
+$X$ sonlu bir küme olsun ve $a_1, \dots, a_k$, $X$'in $k \geq 2$ farklı noktası olsun. $i < k$ için $a_i$'yi $a_{i+1}$'e, $a_k$'yi $a_1$'e gönderen ve diğer her noktayı sabit bırakan $X$ kümesi permütasyonuna **devir** (cycle) denir ve bu permütasyon $(a_1\ a_2\ \dots\ a_k)$ ile gösterilir. Uzunluğu $k$'dir ve uzunluğu $k$ olan bir devre [$k$-devir]{.idx} denir. $\{a_1, \dots, a_k\}$ kümesi devrin [destek]{.idx} kümesidir. İki devrin destekleri ayrıksa bu devirlere [ayrık]{.idx} denir.
 :::
 
 Aynı devrin, her başlangıç noktası için bir tane olmak üzere $k$ adı vardır: $(1\ 5\ 9\ 4) = (5\ 9\ 4\ 1) = (9\ 4\ 1\ 5) = (4\ 1\ 5\ 9)$. Bir devrin desteği, onun yerinden oynattığı noktaların kümesidir. Bir $k$-devrin mertebesi $k$'dir ve tersi öbür yönde döner: $(a_1\ a_2\ \dots\ a_k)^{-1} = (a_k\ \dots\ a_2\ a_1)$. Ayrık devirler, @sec:grp-order kısmında gördüğümüz gibi, değişmelidir.
@@ -38,7 +38,7 @@ devriyle uyuşur.
 
 $O_1, \dots, O_r$, en az iki noktası olan yörüngeler olsun. $c_{O_1}, \dots, c_{O_r}$ devirleri ayrıktır, bu yüzden değişmelidir. Çarpımları, $O_i$'nin bir $x$ noktasını $c_{O_i}(x) = \sigma(x)$'e gönderir, çünkü diğer devirler $x$'i ve $c_{O_i}(x)$'i sabit bırakır. Hiçbir $O_i$'de olmayan bir noktayı sabit bırakır ve $\sigma$ da öyle yapar. Dolayısıyla $\sigma = c_{O_1} \cdots c_{O_r}$.
 
-Teklik için $\sigma = d_1 \cdots d_s$ olsun ve $d_j$ ayrık devirler olsun. $d_j$'nin $D_j$ desteği üzerinde diğer devirler birim fonksiyon gibi davranır, bu yüzden $\sigma$, $D_j$ üzerinde $d_j$ ile uyuşur. Böylece $D_j$, $\sigma$ altında kapalıdır ve $d_j$'nin bir halkasıdır, yani $\langle \sigma \rangle$'nın bir yörüngesidir ve $d_j = c_{D_j}$ olur. $\sigma$'nın yerinden oynattığı her nokta bir $D_j$'dedir, bu yüzden iki ya da daha fazla noktalı her yörünge bir $D_j$'dir. Dolayısıyla $d_j$'ler, bir sırayla, $c_{O_i}$'lerdir.
+Teklik için $\sigma = d_1 \cdots d_s$ olsun ve $d_j$ ayrık devirler olsun. $d_j$'nin $D_j$ desteği üzerinde diğer devirler birim dönüşüm gibi davranır, bu yüzden $\sigma$, $D_j$ üzerinde $d_j$ ile uyuşur. Böylece $D_j$, $\sigma$ altında kapalıdır ve $d_j$'nin bir halkasıdır, yani $\langle \sigma \rangle$'nın bir yörüngesidir ve $d_j = c_{D_j}$ olur. $\sigma$'nın yerinden oynattığı her nokta bir $D_j$'dedir, bu yüzden iki ya da daha fazla noktalı her yörünge bir $D_j$'dir. Dolayısıyla $d_j$'ler, bir sırayla, $c_{O_i}$'lerdir.
 :::
 
 Teorem, Bölüm 1'de vaat edilen ayrışımdır. Büyüklüğü 1 olan yörüngeler $\sigma$'nın sabit noktalarıdır. Onları çarpımın dışında bırakırız ama @sec:alt-conjugacy kısmında $\sigma$'nın biçimini anlatırken onları sayarız. Bölüm 1'deki program, yani `perm` paketindeki `Cycles`, ispattaki yürüyüştür. Ayrışımla birlikte @prop:grp-permutation-order mertebeyi verir: yukarıdaki $\sigma$'nın mertebesi $\operatorname{lcm}(4, 3, 2) = 12$'dir.

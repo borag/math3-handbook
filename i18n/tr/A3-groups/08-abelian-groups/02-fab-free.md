@@ -35,7 +35,7 @@ Tam sayılardan oluşan $n \times n$ boyutlu bir $B$ matrisinin satırları anca
 ::: proof
 Satırların bir taban oluşturduğunu varsayın. Her $e_i$, satırların tam sayı katsayılı bir bileşimidir. Bu yüzden tam sayılardan oluşan öyle bir $C$ matrisi vardır ki $CB = I$ olur. Çarpım kuralına (@thm:det-product) göre $\det C \cdot \det B = 1$. İki çarpan da tam sayıdır, bu yüzden $\det B = \pm 1$.
 
-Tersine, $\det B = \pm 1$ olsun. @prop:adjugate gereğince $B^{-1} = (\det B)^{-1} \operatorname{adj} B = \pm \operatorname{adj} B$. Ek matris, $B$'nin kofaktörlerinden oluşur ve kofaktörler tam sayıdır. Yani $C = B^{-1}$ tam sayılardan oluşan bir matristir. Her $x \in \mathbb{Z}^n$ için $x = (xC) B$ yazılır. Bu, satırların $xC$ katsayılarıyla tam sayı katsayılı bir bileşimidir. Birleşim tektir, çünkü $aB = a'B$ eşitliği $C$ ile çarpınca $a = a'$ verir.
+Tersine, $\det B = \pm 1$ olsun. @prop:adjugate gereğince $B^{-1} = (\det B)^{-1} \operatorname{adj} B = \pm \operatorname{adj} B$. Ek matris, $B$'nin kofaktörlerinden oluşur ve kofaktörler tam sayıdır. Yani $C = B^{-1}$ tam sayılardan oluşan bir matristir. Her $x \in \mathbb{Z}^n$ için $x = (xC) B$ yazılır. Bu, satırların $xC$ katsayılarıyla tam sayı katsayılı bir bileşimidir. Bileşim tektir, çünkü $aB = a'B$ eşitliği $C$ ile çarpınca $a = a'$ verir.
 :::
 
 Determinantı $\pm 1$ olan, tam sayılardan oluşan bir kare matrise *unimodüler* denir. Bu matrisler çarpma altında $\mathrm{GL}_n(\mathbb{Z})$ grubunu oluşturur, çünkü bunlardan birinin tersi yine determinantı $\pm 1$ olan, tam sayılardan oluşan bir matristir. $u = (2, 1)$ ve $v = (3, 2)$ için determinant $2 \cdot 2 - 1 \cdot 3 = 1$'dir ve bu kısmın başındaki $a$ ile $b$ formülü ters matristir. $(2, 1)$ ve $(1, 3)$ için determinant $5$'tir.
@@ -51,7 +51,7 @@ $\mathbb{Z}^m \cong \mathbb{Z}^n$ ise $m = n$ olur. Yani serbest bir Abel grubun
 ::: proof
 $\varphi \colon \mathbb{Z}^m \to \mathbb{Z}^n$ bir izomorfizma olsun. $\varphi(2x) = 2\varphi(x)$ olduğundan ve $\varphi$ örten olduğundan, $\varphi$, $2x$ biçimindeki katların kümesi olan $2\mathbb{Z}^m$'yi $2\mathbb{Z}^n$ üzerine gönderir. Böylece $\varphi$ şu izomorfizmayı indükler:
 $$ \mathbb{Z}^m / 2\mathbb{Z}^m \to \mathbb{Z}^n / 2\mathbb{Z}^n . $$
-$\mathbb{Z}^m$'nin bir vektörü, ancak ve ancak bütün koordinatları çift ise $2\mathbb{Z}^m$ içindedir. Yani iki vektör, koordinatları 2 modülünde denk olduğunda aynı yan kümededir ve bölümün $2^m$ elemanı vardır. Aynı biçimde ikinci bölümün $2^n$ elemanı vardır. Dolayısıyla $2^m = 2^n$ ve $m = n$.
+$\mathbb{Z}^m$'nin bir vektörü, ancak ve ancak bütün koordinatları çift ise $2\mathbb{Z}^m$ içindedir. Yani iki vektör, koordinatları 2 modülünde denk olduğunda aynı yan kümededir ve bölüm grubunun $2^m$ elemanı vardır. Aynı biçimde ikinci bölüm grubunun $2^n$ elemanı vardır. Dolayısıyla $2^m = 2^n$ ve $m = n$.
 :::
 
 ::: definition def:fab-rank (Rank)

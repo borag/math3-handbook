@@ -27,6 +27,6 @@ Demek ki A2'nin her teoremi bu bölümün bir teoremidir. Tek fark, izomorfizman
 Vektör uzaylarından gruplara geçerken iki şey değişir. Birincisi, her alt uzay normaldir, bu yüzden A2 normallik varsayımına hiç ihtiyaç duymaz. Gruplarda ise bütün zorluk budur. İkincisi, bir vektör uzayı $V \cong W \oplus V/W$ biçiminde ayrışır, ama bir grubun aynı biçimde ayrışması gerekmez. A2, @pit:quo-groups-do-not-split uyarısında bu konuya dikkat çeker. $\mathbb{Z}/4$ grubunun mertebesi 2 olan $\{0, 2\}$ alt grubu vardır ve bölümün mertebesi 2'dir. Ama $\mathbb{Z}/4$ devirlidir, bu yüzden $\mathbb{Z}/2 \times \mathbb{Z}/2$ ile izomorf değildir. Bir grubun ne zaman bir normal alt gruptan ve bir bölümden kurulduğunu Bölüm 7 inceler.
 
 ::: check chk:hom-linear
-1. $T : \mathbb{R}^3 \to \mathbb{R}$, $T(x, y, z) = x + y + z$ olsun. $\ker T$ çekirdeğinin yan kümelerini ve $\mathbb{R}^3/\ker T$ grubunu tanımlayın.
+1. $T : \mathbb{R}^3 \to \mathbb{R}$, $T(x, y, z) = x + y + z$ olsun. $\ker T$ çekirdeğinin yan kümelerini ve $\mathbb{R}^3/\ker T$ grubunu betimleyin.
 2. $(\mathbb{Z}/2)^3$ içinde $W$, $(1, 1, 0)$ ile gerilsin. $(\mathbb{Z}/2)^3/W$ kaç elemanlıdır ve $\mathbb{Z}/2$ üzerinde bir vektör uzayı mıdır?
 :::

@@ -26,7 +26,7 @@ Sol: $\mathbb{Z}/3 \times \mathbb{Z}/4$ grubu bir ızgara olarak. Düz ok $(1, 0
 
 İki çarpan, çarpımın içinde şu alt gruplar olarak yer alır:
 $$ G \times \{e\} = \{(g, e) : g \in G\} \quad\text{ve}\quad \{e\} \times H = \{(e, h) : h \in H\} . $$
-$g \mapsto (g, e)$ ve $h \mapsto (e, h)$ dönüşümleri birebir homomorfizmalardır, bu yüzden bu alt gruplar $G$ ve $H$'nin kopyalarıdır. $(g, h) \mapsto g$ ve $(g, h) \mapsto h$ izdüşümleri örten homomorfizmalardır. İkinci izdüşümün çekirdeği $G \times \{e\}$'dir, dolayısıyla $G \times \{e\}$ normaldir ve birinci izomorfizma teoremi (@thm:hom-first-isomorphism) $(G \times H)/(G \times \{e\}) \cong H$ sonucunu verir. Aynı biçimde $\{e\} \times H$ normaldir ve bölümü $G$'dir. $G \times \{e\}$'nin her elemanı $\{e\} \times H$'nin her elemanıyla değişir, çünkü $(g, e)(e, h) = (g, h) = (e, h)(g, e)$.
+$g \mapsto (g, e)$ ve $h \mapsto (e, h)$ dönüşümleri birebir homomorfizmalardır, bu yüzden bu alt gruplar $G$ ve $H$'nin kopyalarıdır. $(g, h) \mapsto g$ ve $(g, h) \mapsto h$ izdüşümleri örten homomorfizmalardır. İkinci izdüşümün çekirdeği $G \times \{e\}$'dir, dolayısıyla $G \times \{e\}$ normaldir ve birinci izomorfizma teoremi (@thm:hom-first-isomorphism) $(G \times H)/(G \times \{e\}) \cong H$ sonucunu verir. Aynı biçimde $\{e\} \times H$ normaldir ve bölüm grubu $G$'dir. $G \times \{e\}$'nin her elemanı $\{e\} \times H$'nin her elemanıyla değişmelidir, çünkü $(g, e)(e, h) = (g, h) = (e, h)(g, e)$.
 
 ## Mertebeler
 

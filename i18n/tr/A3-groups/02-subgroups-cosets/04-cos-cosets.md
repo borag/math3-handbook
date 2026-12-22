@@ -40,7 +40,7 @@ $H \le G$ olsun. $a^{-1} b \in H$ ile tanımlanan $a \sim b$ bağıntısı $G$ �
 ::: proof
 Bağıntı yansıyandır, çünkü $a^{-1}a = e \in H$. Simetriktir: $a^{-1}b \in H$ ise $b^{-1}a = (a^{-1}b)^{-1} \in H$ olur. Geçişkendir: $a^{-1}b$ ve $b^{-1}c$ elemanları $H$'de ise çarpımları $a^{-1}c$ de $H$'dedir. $a$'nın sınıfı, bir $h \in H$ için $a^{-1}b = h$ olan, yani $b = ah$ olan $b$'lerin kümesidir. Bu küme $aH$'dir.
 
-Bir denklik bağıntısının sınıfları kümeyi böler (@thm:equivalence-partition). Bu yüzden her eleman tek bir sınıfta bulunur ve iki sınıf ya eşittir ya da ayrıktır (@prop:class-equal-or-disjoint). İki sınıf, ancak ve ancak elemanları ilişkiliyse eşittir. Bu da üçüncü iddiadır.
+Bir denklik bağıntısının sınıfları kümenin bir bölüntüsünü oluşturur (@thm:equivalence-partition). Bu yüzden her eleman tek bir sınıfta bulunur ve iki sınıf ya eşittir ya da ayrıktır (@prop:class-equal-or-disjoint). İki sınıf, ancak ve ancak elemanları ilişkiliyse eşittir. Bu da üçüncü iddiadır.
 :::
 
 ::: proposition prop:cos-coset-size (Bütün yan kümeler alt grubun büyüklüğündedir)

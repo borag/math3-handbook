@@ -64,7 +64,7 @@ $n \geq 3$ olsun. $D_n' = \langle r^2 \rangle$ olduğunu gösterin. Tek ve çift
 :::
 
 ::: exercise exr:hom-correspondence-proof {level=3}
-@thm:hom-correspondence teoremini ispatlayın. $\pi(H)$'nin bir alt grup olduğunu, $\pi^{-1}(\bar H)$'nin $N$'yi içeren bir alt grup olduğunu, iki dönüşümün birbirinin tersi olduğunu ve bunların içermeyi, indeksi ve normalliği koruduğunu gösterin.
+@thm:hom-correspondence teoremini ispatlayın. $\pi(H)$'nin bir alt grup olduğunu, $\pi^{-1}(\bar H)$'nin $N$'yi içeren bir alt grup olduğunu, iki dönüşümün birbirinin tersi olduğunu ve bunların kapsamayı, indeksi ve normalliği koruduğunu gösterin.
 :::
 
 ::: exercise exr:hom-second-proof {level=3}

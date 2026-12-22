@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:sdp-orders {level=1}
-1. $\mathbb{Z}/4 \times \mathbb{Z}/6$ içinde $(1, 1)$, $(2, 3)$ ve $(3, 2)$ elemanlarının mertebelerini bulun. Bir elemanın en büyük mertebesi kaçtır?
+1. $\mathbb{Z}/4 \times \mathbb{Z}/6$ içinde $(1, 1)$, $(2, 3)$ ve $(3, 2)$ elemanlarının mertebelerini bulun. Elemanların mertebelerinin en büyüğü kaçtır?
 2. $\mathbb{Z}/2 \times \mathbb{Z}/4$ devirli midir? $\mathbb{Z}/4 \times \mathbb{Z}/9$ devirli midir?
 3. $S_3 \times \mathbb{Z}/2$ içinde mertebesi 6 olan bir eleman bulun.
 :::
@@ -45,7 +45,7 @@ Genişlemenin parçalanıp parçalanmadığına karar verin ve parçalanıyorsa 
 :::
 
 ::: exercise exr:sdp-dihedral-product {level=2}
-$n = 2m$ olsun ve $m \geq 3$ tek olsun. $D_n$ içinde $H = \langle r^2, s \rangle$ ve $K = \{e, r^m\}$ alın.
+$n = 2m$ olsun ve $m \geq 3$ tek sayı olsun. $D_n$ içinde $H = \langle r^2, s \rangle$ ve $K = \{e, r^m\}$ alın.
 
 1. $H$'nin mertebesinin $2m$ olduğunu ve $D_m$'ye izomorf olduğunu gösterin.
 2. $H$ ve $K$'nin normal olduğunu ve $H \cap K = \{e\}$ olduğunu gösterin.
@@ -86,7 +86,7 @@ $R$, $B_3$ içindeki determinantı 1 olan matrislerin alt grubu, yani küpün d�
 :::
 
 ::: exercise exr:sdp-rubik-positions {level=2}
-@sec:sdp-wreath kısmındaki $G = K$ sonucunu kullanarak Rubik küpünün çözülmüş küpten hangi konumlara ulaşılabileceğine karar verin. Her durumda adı geçmeyen her küçük küp kendi yerinde ve çevrilmemiş durumdadır.
+@sec:sdp-wreath kısmındaki $G = K$ sonucunu kullanarak Rubik küpünün hangi konumlarına çözülmüş küpten ulaşılabileceğine karar verin. Her durumda adı geçmeyen her küçük küp kendi yerinde ve çevrilmemiş durumdadır.
 
 1. Bir köşe $1$ kadar, başka bir köşe $2$ kadar bükülmüş.
 2. On iki kenarın hepsi ters çevrilmiş.
@@ -105,7 +105,7 @@ $G$, mertebesi $mn$ olan bir değişmeli grup olsun ve $\gcd(m, n) = 1$ olsun. $
 ::: exercise exr:sdp-projection {level=3}
 $G = N \rtimes_\varphi H$ olsun. Aşağıdakilerin denk olduğunu gösterin.
 
-1. $\varphi$ etkisi aşikârdır: her $h$ için $\varphi_h$ birim fonksiyondur.
+1. $\varphi$ etkisi aşikârdır: her $h$ için $\varphi_h$ birim dönüşümdür.
 2. $\{(e, h) : h \in H\}$ alt grubu $G$ içinde normaldir.
 3. $(n, h) \mapsto n$ dönüşümü $G$'den $N$'ye bir homomorfizmadır.
 
@@ -118,7 +118,7 @@ $a \in U(8)$ için $G_a = \mathbb{Z}/8 \rtimes \mathbb{Z}/2$ olsun ve çarpım $
 1. $(n, 1)^2 = ((1 + a) n, 0)$ olduğunu gösterin.
 2. $a = 1, 3, 5, 7$ için $G_a$ içindeki 2 mertebeli elemanları sayın.
 3. $a = 1, 3, 5, 7$ için $G_a$'nın merkezini bulun.
-4. Bu dört grubun ikişer ikişer izomorf olmadığını çıkarın.
+4. Bu dört grubun hiçbir ikisinin izomorf olmadığını çıkarın.
 :::
 
 ::: exercise exr:sdp-many-factors {level=3}

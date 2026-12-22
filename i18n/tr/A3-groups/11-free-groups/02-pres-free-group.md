@@ -39,15 +39,15 @@ $G$ bir grup ve $f : S \to G$ herhangi bir fonksiyon olsun. Her $s \in S$ için 
 :::
 
 ::: proof
-$f$'yi harflere $f(s^{-1}) = f(s)^{-1}$ ile genişletin. Her $w = x_1 \cdots x_n$ kelimesi için $G$ içinde $\Phi(w) = f(x_1) \cdots f(x_n)$ alın. Bir temel indirgeme bir $x x^{-1}$ ikilisini siler ve $G$ içinde $f(x) f(x^{-1}) = e$ olduğundan $\Phi(w)$ değişmez. Dolayısıyla $\Phi(w) = \Phi(\operatorname{red}(w))$ olur. $\varphi$, $\Phi$'nin indirgenmiş kelimelerdeki hâli olsun. O zaman
+$f$'yi harflere $f(s^{-1}) = f(s)^{-1}$ ile genişletin. Her $w = x_1 \cdots x_n$ kelimesi için $G$ içinde $\Phi(w) = f(x_1) \cdots f(x_n)$ alın. Bir temel indirgeme bir $x x^{-1}$ çiftini siler ve $G$ içinde $f(x) f(x^{-1}) = e$ olduğundan $\Phi(w)$ değişmez. Dolayısıyla $\Phi(w) = \Phi(\operatorname{red}(w))$ olur. $\varphi$, $\Phi$'nin indirgenmiş kelimelerdeki hâli olsun. O zaman
 $$ \varphi(u v) = \Phi(\operatorname{red}(u v)) = \Phi(u v) = \Phi(u) \Phi(v) = \varphi(u) \varphi(v), $$
 yani $\varphi$, $\varphi(s) = f(s)$ olan bir homomorfizmadır. $S$ üzerinde uyuşan iki homomorfizma, $S$'nin ürettiği grupta da uyuşur ve bu grup $F(S)$'dir.
 :::
 
 Teorem, $F(S)$'nin $S$'nin elemanları arasında, bir grupta bozulan hiçbir bağıntıyı sağlamadığını söyler. Örneğin $F_2$ içinde $a b a^{-1} b^{-1} \neq 1$ olur ve $a \mapsto (1\ 2)$, $b \mapsto (1\ 3)$ iken bu eleman $S_3$ içinde $(1\ 2)(1\ 3)(1\ 2)(1\ 3) \neq e$ elemanına gider.
 
-::: proposition prop:pres-every-group (Her grup bir serbest grubun bölümüdür)
-$G$, bir $T$ alt kümesi tarafından üretilen bir grup olsun. O zaman $F(T)$'nin bir $N$ normal alt grubu için $G \cong F(T)/N$ olur. Özel olarak, $k$ elemanla üretilen her grup $F_k$'nin bir bölümüdür.
+::: proposition prop:pres-every-group (Her grup bir serbest grubun bölüm grubudur)
+$G$, bir $T$ alt kümesi tarafından üretilen bir grup olsun. O zaman $F(T)$'nin bir $N$ normal alt grubu için $G \cong F(T)/N$ olur. Özel olarak, $k$ elemanla üretilen her grup $F_k$'nin bir bölüm grubudur.
 :::
 
 ::: proof
@@ -70,6 +70,6 @@ $S$ ve $T$ sonlu kümeler için $F(S) \cong F(T)$ ise $|S| = |T|$ olur.
 
 ::: check chk:pres-free-group
 1. $F_2$ içinde $(a b^{-1})(b a^2)$ ve $(a b)^{-1}$ elemanlarını hesaplayın.
-2. $\varphi(a) = 2$ ve $\varphi(b) = 3$ olan $\varphi : F_2 \to \mathbb{Z}/6$ homomorfizması olsun. $\varphi(a^3 b a^{-1} b)$ değerini bulun. $\varphi$ örten midir?
+2. $\varphi : F_2 \to \mathbb{Z}/6$, $\varphi(a) = 2$ ve $\varphi(b) = 3$ olan homomorfizma olsun. $\varphi(a^3 b a^{-1} b)$ değerini bulun. $\varphi$ örten midir?
 3. $F_3$'ün Cayley çizgesinde $1$'e uzaklığı 2 olan kaç köşe vardır?
 :::

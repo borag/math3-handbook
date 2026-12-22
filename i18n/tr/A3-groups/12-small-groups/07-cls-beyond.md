@@ -39,12 +39,12 @@ Böylece @prop:cls-profiles-differ, tablonun aralığından sonraki ilk mertebe 
 
 ## Daha büyük mertebeler
 
-Sayılar 2'nin kuvvetlerinde hızla büyür. Mertebesi 32 olan 51, 64 olan 267, 128 olan 2328, 256 olan 56 092 ve 512 olan 10 494 213 grup vardır. Mertebesi 1024 için sayı yaklaşık $4.9 \cdot 10^{10}$'dur. Bu değerler, On-Line Encyclopedia of Integer Sequences içindeki A000001 dizisidir.
+Sayılar 2'nin kuvvetlerinde hızla büyür. Mertebesi 32 olan 51, 64 olan 267, 128 olan 2328, 256 olan 56 092 ve 512 olan 10 494 213 grup vardır. 1024 mertebesi için sayı yaklaşık $4.9 \cdot 10^{10}$'dur. Bu değerler, On-Line Encyclopedia of Integer Sequences içindeki A000001 dizisidir.
 
 Besche, Eick ve O'Brien, 2000'e kadar her mertebeden grupları bilgisayarla oluşturdu [@besche2002]. Sonuçları, GAP ve Magma bilgisayar cebir sistemlerinin küçük gruplar kütüphanesidir. Bu kütüphane 1024 dışında 2000'e kadar her mertebeden grupları listeler. Bu sistemlerde mertebesi 24 olan grupları isterseniz 15 grubun hepsini alırsınız.
 
 ::: check chk:cls-beyond
 1. Mertebesi 32 olan kaç değişmeli grup vardır? Mertebesi 24 olan kaç tane?
-2. @ex:cls-sixteen içindeki gibi $\mathbb{Z}/4 \rtimes \mathbb{Z}/4$ grubunda $x$ ve $y$'nin değişmediğini gösterin.
+2. @ex:cls-sixteen içindeki gibi $\mathbb{Z}/4 \rtimes \mathbb{Z}/4$ grubunda $x$ ve $y$'nin değişmeli olmadığını gösterin.
 3. $(1 + p)^k$ ifadesini binom teoremiyle açarak $1 + p$ elemanının $U(p^2)$ içinde mertebesinin $p$ olduğunu gösterin.
 :::

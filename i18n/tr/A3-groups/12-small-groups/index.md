@@ -19,7 +19,7 @@ Araçlar önceki bölümlerdeki araçlardır: Lagrange teoremi, Cauchy teoremi, 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - küçük bir grubun mertebe profilini hesaplamak ve iki grubun izomorf olmadığını göstermek için kullanmak;
-- $p$ ve $q$ asal olmak üzere mertebesi $p$, $p^2$ ve $pq$ olan grupları sıralamak ve listenin eksiksiz olduğunu ispatlamak;
+- $p$ ve $q$ asal olmak üzere mertebesi $p$, $p^2$ ve $pq$ olan grupları listelemek ve listenin eksiksiz olduğunu ispatlamak;
 - mertebesi 8 olan tam beş grup ile mertebesi 12 olan tam beş grup bulunduğunu ispatlamak ve her birini simetriler, permütasyonlar ve bir sunum olarak betimlemek;
 - mertebesi en çok 15 olan bir grubu, örneğin $U(15)$'i ya da bir kutunun dönmelerini, mertebe profilinden adlandırmak;
 - iki küçük grubun izomorf olup olmadığını program ile test etmek;

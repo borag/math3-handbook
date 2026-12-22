@@ -132,7 +132,7 @@ $$ 24,\ 21,\ 18,\ 15,\ 24,\ 12,\ 9,\ 6,\ 22,\ 20,\ 18,\ 16,\ 14,\ 12,\ 10,\ 8,\ 
 Aynı paket bu bölümün daha küçük olgularını da kontrol eder: $n \leq 9$ için $\langle (1\ 2), (1\ 2\ \dots\ n) \rangle$ grubunun mertebesi $n!$'dir, $(1\ 2\ k)$ 3-devirleri mertebesi $n!/2$ olan bir grup üretir ve dihedral grubun mertebesi $2n$'dir. Algoritmanın rastgele elemanlı ve işin miktarı için daha iyi sınırlı modern biçimleri, Seress'in kitabının [@seress2003] konusudur.
 
 ::: check chk:alt-schreier-sims
-1. Bir permütasyon grubunun yörünge büyüklükleri 5, 4, 3 olan bir sabitleyen zinciri var. Mertebesi kaçtır? 5 noktanın permütasyonlarından hangi grup olabilir?
+1. Bir permütasyon grubunun yörünge büyüklükleri 5, 4, 3 olan bir sabitleyen zinciri var. Mertebesi kaçtır? 5 noktanın permütasyonlarından oluşan hangi grup olabilir?
 2. @fig:alt-stabilizer-chain içindeki küpte, 2. köşenin $G_1$ altındaki yörüngesi neden $\{2, \dots, 8\}$'in tamamı değildir?
 3. @lem:alt-schreier içinde $H = \langle (1\ 2\ 3) \rangle$ ve $b = 1$ olsun; $u_1 = e$, $u_2 = (1\ 2\ 3)$ ve $u_3 = (1\ 3\ 2)$ alın. Üç Schreier üretecini hesaplayın.
 :::

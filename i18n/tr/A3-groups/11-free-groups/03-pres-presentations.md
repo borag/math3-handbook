@@ -71,12 +71,12 @@ $P$ içinde $\sigma^{-1} = \sigma$ ve $\rho^{-1} = \rho^{n-1}$ eşitlikleri vard
 
 $n = 4$ için bu, @fig:pres-dihedral-relations ile gösterilen iddiadır. İki yansımayı üreteç alan ikinci bir sunum $D_n \cong \langle a, b \mid a^2, b^2, (ab)^n \rangle$ sunumudur (@exr:pres-two-reflections).
 
-## Izgara ve bölümleri
+## Izgara ve bölüm grupları
 
 $\mathbb{Z}^2$ grubu, değişmeli olan $(1, 0)$ ve $(0, 1)$ elemanlarıyla üretilir. Cayley çizgesinde $a b a^{-1} b^{-1}$ okuyan yürüyüş, @fig:pres-z2-cells içindeki gibi ızgaranın bir karesini dolanır.
 
 ::: figure fig:pres-z2-cells {fig=a3-pres-z2-cells width=0.7}
-$\mathbb{Z}^2$ grubunun $a = (1, 0)$ (yatay oklar) ve $b = (0, 1)$ (dikey oklar) için Cayley çizgesi. $(i, j)$ köşesi $a^i b^j$ elemanıdır. Her karenin sınırı, $e$ noktasındaki gölgeli karede olduğu gibi $a b a^{-1} b^{-1}$ okur.
+$\mathbb{Z}^2$ grubunun $a = (1, 0)$ (yatay oklar) ve $b = (0, 1)$ (düşey oklar) için Cayley çizgesi. $(i, j)$ köşesi $a^i b^j$ elemanıdır. Her karenin sınırı, $e$ noktasındaki gölgeli karede olduğu gibi $a b a^{-1} b^{-1}$ okur.
 :::
 
 ::: proposition prop:pres-z2 (Izgaranın bir sunumu)
@@ -87,7 +87,7 @@ $\mathbb{Z}^2 \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle$.
 $P$ sunumla verilen grup olsun. $(1, 0)$ ve $(0, 1)$ değişmeli olduğundan von Dyck, $a \mapsto (1, 0)$ ve $b \mapsto (0, 1)$ olan örten bir $\bar\varphi : P \to \mathbb{Z}^2$ homomorfizması verir. $P$ içinde üreteçler değişmelidir, bu yüzden her eleman $i, j \in \mathbb{Z}$ için $a^i b^j$ biçiminde yazılabilir. O zaman $\bar\varphi(a^i b^j) = (i, j)$ olur ve $\bar\varphi$ birebirdir.
 :::
 
-Bağıntı sözcükleri eklemek bölümler verir. $\langle a, b \mid a^3, b^3, a b a^{-1} b^{-1} \rangle$ grubu, $(3, 0)$ ve $(0, 3)$ elemanları aşikâr yapılmış $\mathbb{Z}^2$ grubudur, yani $\mathbb{Z}/3 \times \mathbb{Z}/3$ grubudur. Cayley çizgesi katlanmış ızgaradır: $(i, j)$ köşesi $(i \bmod 3, j \bmod 3)$ olur, @fig:pres-cayley-quotient içindeki gibi. $a^3$ okuyan bir yürüyüş katlanmayı bir kez dolanır.
+Bağıntı sözcükleri eklemek bölüm grupları verir. $\langle a, b \mid a^3, b^3, a b a^{-1} b^{-1} \rangle$ grubu, $(3, 0)$ ve $(0, 3)$ elemanları aşikâr yapılmış $\mathbb{Z}^2$ grubudur, yani $\mathbb{Z}/3 \times \mathbb{Z}/3$ grubudur. Cayley çizgesi katlanmış ızgaradır: $(i, j)$ köşesi $(i \bmod 3, j \bmod 3)$ olur, @fig:pres-cayley-quotient içindeki gibi. $a^3$ okuyan bir yürüyüş katlanmayı bir kez dolanır.
 
 ::: figure fig:pres-cayley-quotient {fig=a3-pres-cayley-quotient width=0.95}
 (a) Her köşesi, 3 modülünde koordinatlarıyla etiketlenmiş $\mathbb{Z}^2$ ızgarası. Gölgeli blok her etiketten bir köşe içerir. (b) $a = (1, 0)$ ve $b = (0, 1)$ için $\mathbb{Z}/3 \times \mathbb{Z}/3$ grubunun Cayley çizgesi. Bloğun sağından çıkan kesikli oklar solundan geri gelir, üstünden çıkanlar altından geri gelir.

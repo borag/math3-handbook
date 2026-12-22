@@ -10,7 +10,7 @@ reviewed_by: ""
 
 [William Rowan Hamilton]{.idx}, 1856'da bir grubun sunumunun ilk örneklerinden birini verdi. İkosiyan hesabı, yirmiyüzlünün dönme grubunu iki üreteç ve $a^2 = b^3 = (ab)^5 = e$ türünden bağıntılarla anlatır. Bu, @exr:pres-von-dyck alıştırmasındaki $G_5$ grubudur.
 
-[Walther von Dyck]{.idx}, Felix Klein'ın öğrencisiydi. 1882'de üreteçler ve bağıntılarla tanımlanan grupların ilk sistematik incelemesini yaptı [@dyck1882]. Bir sunumun grubunu, bağıntısız bir grubun bölümü olarak tanımladı ve adını taşıyan teoremi ispatladı.
+[Walther von Dyck]{.idx}, Felix Klein'ın öğrencisiydi. 1882'de üreteçler ve bağıntılarla tanımlanan grupların ilk sistematik incelemesini yaptı [@dyck1882]. Bir sunumun grubunu, bağıntısız bir grubun bölüm grubu olarak tanımladı ve adını taşıyan teoremi ispatladı.
 
 [Max Dehn]{.idx}, 1911'de kelime problemini, eşlenik problemi ve izomorfizma problemiyle birlikte ortaya koydu. Bu problemler topolojideki yüzeylerin ve başka uzayların grupları içindi [@dehn1911]. [Emil Artin]{.idx}, 1925'te örgü gruplarını tanıttı [@artin1925].
 

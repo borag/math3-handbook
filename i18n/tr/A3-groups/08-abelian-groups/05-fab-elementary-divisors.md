@@ -14,7 +14,7 @@ $k = 0, 1, 2, \dots$ için $k(1, 1)$ katları, $(k \bmod m, k \bmod n)$ hücresi
 
 ## Asallara göre ayırma
 
-$d \geq 2$ sayısının farklı asallara çarpanlara ayrılışı $d = p_1^{a_1} \cdots p_k^{a_k}$ olsun (@thm:fundamental-theorem-arithmetic). $p_i^{a_i}$ asal kuvvetleri ikişer ikişer aralarında asaldır, bu yüzden @thm:sdp-crt teoremini $k - 1$ kez uygulamak şunu verir:
+$d \geq 2$ sayısının farklı asallarla çarpanlara ayrılışı $d = p_1^{a_1} \cdots p_k^{a_k}$ olsun (@thm:fundamental-theorem-arithmetic). $p_i^{a_i}$ asal kuvvetleri ikişer ikişer aralarında asaldır, bu yüzden @thm:sdp-crt teoremini $k - 1$ kez uygulamak şunu verir:
 $$ \mathbb{Z}/d \cong \mathbb{Z}/p_1^{a_1} \times \dots \times \mathbb{Z}/p_k^{a_k} . $$
 Örneğin $\mathbb{Z}/360 \cong \mathbb{Z}/8 \times \mathbb{Z}/9 \times \mathbb{Z}/5$. Her değişmez çarpanı bu biçimde ayırırsak aşağıdaki biçimi elde ederiz.
 
@@ -54,7 +54,7 @@ ve yine $2, 6, 12$ değişmez çarpanlarını buluruz. Her satır sağa doğru b
 Mertebesi $72 = 2^3 \cdot 3^2$ olan altı değişmeli grup. Her tabloda üst satır 2'nin kuvveti olan elemanter bölenleri, orta satır 3'ün kuvveti olan elemanter bölenleri gösterir. Alt satır sütun çarpımlarını, yani $d_i$ değişmez çarpanlarını verir.
 :::
 
-## $p^j$ ile yok edilen elemanlar
+## $p^j$ ile sıfırlanan elemanlar
 
 Şimdi elemanter bölenlerin grup tarafından belirlendiğini ispatlıyoruz. Fikir, elemanları saymaktır. Değişmeli bir $G$ grubu ve bir $m \geq 1$ tam sayısı için şunu tanımlayın:
 $$ G[m] = \{ g \in G : mg = 0 \} . $$
@@ -62,18 +62,18 @@ Bu bir alt gruptur ve bir $G \to H$ izomorfizması $G[m]$'yi $H[m]$ üzerine gö
 
 $\mathbb{Z}/p^a$ içinde bir $x$ elemanı için ancak ve ancak $p^a$, $p^j x$'i bölüyorsa $p^j x = 0$ olur. $j \leq a$ için bu, $p^{a - j}$'nin $x$'i bölmesi anlamına gelir ve böyle $p^j$ kalan vardır. $j \geq a$ için her $x$ koşulu sağlar. Bu yüzden şu eşitlik elde edilir:
 $$ |(\mathbb{Z}/p^a)[p^j]| = p^{\min(a, j)} . $$ {#eq:fab-killed}
-$q \neq p$ asalı için $\mathbb{Z}/q^b$ içinde $p^j$ tarafından yok edilen yalnızca $0$'dır, çünkü $p^j$, $q^b$ modülünde tersinir bir elemandır.
+$q \neq p$ asalı için $\mathbb{Z}/q^b$ içinde $p^j$ ile sıfırlanan yalnızca $0$'dır, çünkü $p^j$, $q^b$ modülünde tersinir bir elemandır.
 
 ::: theorem thm:fab-uniqueness (Elemanter bölenlerin tekliği)
 $G$, bir $p$ asalı için $p^{a_1}, \dots, p^{a_k}$ elemanter bölenlerine ve başka asalların kuvveti olan elemanter bölenlere sahip sonlu bir değişmeli grup olsun. O zaman her $j \geq 1$ için şu eşitlik sağlanır:
 $$ |G[p^j]| = p^{\min(a_1, j) + \dots + \min(a_k, j)} , $$
-ve $a_i \geq j$ olan $i$ indekslerinin sayısı şudur:
+ve $a_i \geq j$ olan $i$ indislerinin sayısı şudur:
 $$ c_j = \log_p |G[p^j]| - \log_p |G[p^{j-1}]| . $$
 Dolayısıyla $a_1, \dots, a_k$ üsleri $G$ tarafından belirlenir; elemanter bölenler ve değişmez çarpanlar da öyle.
 :::
 
 ::: proof
-Bir çarpımda $(g_1, \dots, g_l)$ elemanı ancak ve ancak her $g_i$, $p^j$ ile yok ediliyorsa $p^j$ ile yok edilir. Yani $G[p^j]$, çarpanların $(\mathbb{Z}/q^b)[p^j]$ alt gruplarının çarpımıdır. @eq:fab-killed ve ondan sonraki not gereğince mertebesi $p^{\sum_i \min(a_i, j)}$ olur. Şimdi $\min(a_i, j) - \min(a_i, j - 1)$, $a_i \geq j$ ise $1$, değilse $0$'dır ve bu $c_j$ formülünü verir. $c_1 \geq c_2 \geq \dots$ sayıları yalnızca $G$'ye bağlıdır. $j$ üssü, $a_i$'ler arasında tam olarak $c_j - c_{j+1}$ kez bulunur. Bunu her asal için yapmak bütün elemanter bölenleri verir. @thm:fab-structure içindeki değişmez çarpanlar bu elemanter bölenlere ayrılır ve önceki alt kısımdaki kural değişmez çarpanları elemanter bölenlerden geri verir. Dolayısıyla değişmez çarpanlar da belirlenmiştir.
+Bir çarpımda $(g_1, \dots, g_l)$ elemanı ancak ve ancak her $g_i$, $p^j$ ile sıfırlanıyorsa $p^j$ ile sıfırlanır. Yani $G[p^j]$, çarpanların $(\mathbb{Z}/q^b)[p^j]$ alt gruplarının çarpımıdır. @eq:fab-killed ve ondan sonraki not gereğince mertebesi $p^{\sum_i \min(a_i, j)}$ olur. Şimdi $\min(a_i, j) - \min(a_i, j - 1)$, $a_i \geq j$ ise $1$, değilse $0$'dır ve bu $c_j$ formülünü verir. $c_1 \geq c_2 \geq \dots$ sayıları yalnızca $G$'ye bağlıdır. $j$ üssü, $a_i$'ler arasında tam olarak $c_j - c_{j+1}$ kez bulunur. Bunu her asal için yapmak bütün elemanter bölenleri verir. @thm:fab-structure içindeki değişmez çarpanlar bu elemanter bölenlere ayrılır ve önceki alt kısımdaki kural değişmez çarpanları elemanter bölenlerden geri verir. Dolayısıyla değişmez çarpanlar da belirlenmiştir.
 :::
 
 Örneğin mertebesi 8 olan üç değişmeli grup $|G[2]|$ ile ayırt edilir:

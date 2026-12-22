@@ -30,7 +30,7 @@ Son toplamı yörüngelere göre ayırın. Bir $O$ yörüngesinde $|O|$ nokta va
 Burada $X/G$, yörüngelerin kümesini gösterir. Lemma, zor bir sayımı (yörüngeleri) kolay sayımlarla (her elemanın sabit noktalarıyla) değiştirir. Aynı eşlenik sınıfındaki elemanların sabit nokta sayısı da aynıdır, çünkü $X^{hgh^{-1}} = h \cdot X^g$ olur. Böylece her sınıf için bir kez sayarsınız.
 
 ::: example ex:act-burnside-grid (Izgara)
-@fig:act-square-colourings içindeki ızgara için birim eleman 16 deseni de sabit tutar. Çeyrek dönüş her hücreyi 4-devirdeki sonrakine götürür, bu yüzden sabit bir desende dört hücre de aynıdır: 2 desen. Yarım dönüş hücreleri iki çift hâlinde yer değiştirir, bu yüzden sabit bir desende her çift tek renktir: 4 desen. Böylece
+@fig:act-square-colourings içindeki ızgara için birim eleman 16 deseni de sabit tutar. Çeyrek dönüş her hücreyi 4-devirdeki sonrakine götürür, bu yüzden sabit bir desende dört hücre de aynıdır: 2 desen. Yarım dönüş iki çift hâlinde hücrelerin yerini değiştirir, bu yüzden sabit bir desende her çift tek renktir: 4 desen. Böylece
 $$ \frac{16 + 2 + 4 + 2}{4} = 6 . $$
 :::
 
@@ -52,7 +52,7 @@ $$ N(6, 2) = \frac{64 + 2 + 4 + 8 + 4 + 2}{6} = \frac{84}{6} = 14 . $$
 İki renkten altı boncuklu 14 kolye. Her halkanın altında yörüngesinin boyutu yazılıdır: halkayı döndürünce o halkayı veren dizilerin sayısı.
 :::
 
-$n = p$ asal olduğunda $0 < i < p$ için $\gcd(i, p) = 1$ olur ve @eq:act-necklaces, $N(p, k) = (k^p + (p - 1)k) / p$ biçimini alır. Bu bir tam sayıdır, dolayısıyla $p$, $k^p - k$'yi böler. Bu, Fermat'nın küçük teoremidir (@thm:fermat-little). F1'deki ardından gelen boncuk ispatı, yani @fig:necklaces içindeki resimde gösterilen ve @exr:pc-necklace-proof alıştırmasında ayrıntılı yazılan ispat, bu yörünge sayımının aynısıdır.
+$n = p$ asal olduğunda $0 < i < p$ için $\gcd(i, p) = 1$ olur ve @eq:act-necklaces, $N(p, k) = (k^p + (p - 1)k) / p$ biçimini alır. Bu bir tam sayıdır, dolayısıyla $p$, $k^p - k$'yi böler. Bu, Fermat'nın küçük teoremidir (@thm:fermat-little). F1'de bu teoremin ardından gelen boncuk ispatı, yani @fig:necklaces içindeki resimde gösterilen ve @exr:pc-necklace-proof alıştırmasında ayrıntılı yazılan ispat, bu yörünge sayımının aynısıdır.
 
 ## Küp
 

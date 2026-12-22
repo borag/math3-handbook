@@ -18,7 +18,7 @@ reviewed_by: ""
 $\varphi_1(x) = -x$ olmak üzere $\mathbb{Z}/3 \rtimes_\varphi \mathbb{Z}/4$ yarı direkt çarpımına **disiklik grup** (dicyclic group) denir ve $\mathrm{Dic}_3$ ile gösterilir. Bu grupta $b = (1, 0)$ elemanının mertebesi 3, $y = (0, 1)$ elemanının mertebesi 4'tür ve $y b y^{-1} = b^{-1}$ olur. Her eleman, $0 \leq i < 3$ ve $0 \leq j < 4$ olmak üzere $b^i y^j$ biçimindedir.
 :::
 
-$y^2$ elemanı $\langle b \rangle$ üzerinde $\varphi_2 = \varphi_1^2$ ile etki eder ve bu, birim dönüşümdür. Yani $y^2$, $b$ ile ve $y$ ile değişir, dolayısıyla merkezdedir. Mertebesi 2 olan tek elemandır: $j$ tek olan bir $b^i y^j$ elemanının mertebesi 4'tür, $j = 2$ ve $i \neq 0$ olan bir elemanın mertebesi ise 6'dır. Böylece $\mathrm{Dic}_3$ grubunun profili $1{:}1 \ 2{:}1 \ 3{:}2 \ 4{:}6 \ 6{:}2$ olur. Merkez $\{e, y^2\}$ kümesidir. Merkeze göre bölüm, değişmeli olmayan 6. mertebeden bir gruptur, yani $S_3$'tür.
+$y^2$ elemanı $\langle b \rangle$ üzerinde $\varphi_2 = \varphi_1^2$ ile etki eder ve bu, birim dönüşümdür. Yani $y^2$, $b$ ile ve $y$ ile değişmelidir, dolayısıyla merkezdedir. Mertebesi 2 olan tek elemandır: $j$ üssü tek sayı olan bir $b^i y^j$ elemanının mertebesi 4'tür, $j = 2$ ve $i \neq 0$ olan bir elemanın mertebesi ise 6'dır. Böylece $\mathrm{Dic}_3$ grubunun profili $1{:}1 \ 2{:}1 \ 3{:}2 \ 4{:}6 \ 6{:}2$ olur. Merkez $\{e, y^2\}$ kümesidir. Merkeze göre bölüm grubu, değişmeli olmayan 6. mertebeden bir gruptur, yani $S_3$'tür.
 
 @fig:cls-dicyclic, $b$ ve $y$ üreteçleri için $\mathrm{Dic}_3$ grubunun Cayley çizgesini çizer. $\langle b \rangle$ alt grubunun dört yan kümesi üçgendir. $b^i y b = b^{i - 1} y$ olduğundan, $b$ ile sağdan çarpma $\langle b \rangle$ ve $\langle b \rangle y^2$ yan kümelerinin üçgenlerini bir yönde, diğer iki üçgeni öbür yönde döndürür.
 
@@ -26,7 +26,7 @@ $y^2$ elemanı $\langle b \rangle$ üzerinde $\varphi_2 = \varphi_1^2$ ile etki 
 $b$ (mavi oklar) ve $y$ (turuncu oklar) üreteçleri için $\mathrm{Dic}_3$ grubunun Cayley çizgesi. Üçer noktalık dört küme, $\langle b \rangle y^j$ yan kümeleridir. Turuncu oklar üç halka çizer ve $y^4 = e$ olduğundan bunlar boyunca dört adım sizi başa getirir.
 :::
 
-$a = b y^2$ elemanının mertebesi 6'dır ve $x = y$ ile birlikte $x^2 = y^2 = a^3$ ve $x a x^{-1} = a^{-1}$ koşullarını sağlar. Dolayısıyla von Dyck teoremine göre $\mathrm{Dic}_3$, $\langle a, x \mid a^6, \ x^2 = a^3, \ x a x^{-1} = a^{-1} \rangle$ grubunun bir bölümüdür. $a^6$ ve $x^2 = a^3$ yerine $a^4$ ve $x^2 = a^2$ alınırsa aynı bağıntılar $Q_8$ grubunu verir (@exr:pres-quaternion). Her $n \geq 2$ için $a^{2n}$, $x^2 = a^n$ ve $x a x^{-1} = a^{-1}$ bağıntıları $4n$ mertebeli bir grubu, yani $\mathrm{Dic}_n$ disiklik grubunu tanımlar. $\mathrm{Dic}_2 = Q_8$ olur.
+$a = b y^2$ elemanının mertebesi 6'dır ve $x = y$ ile birlikte $x^2 = y^2 = a^3$ ve $x a x^{-1} = a^{-1}$ koşullarını sağlar. Dolayısıyla von Dyck teoremine göre $\mathrm{Dic}_3$, $\langle a, x \mid a^6, \ x^2 = a^3, \ x a x^{-1} = a^{-1} \rangle$ grubunun bir bölüm grubudur. $a^6$ ve $x^2 = a^3$ yerine $a^4$ ve $x^2 = a^2$ alınırsa aynı bağıntılar $Q_8$ grubunu verir (@exr:pres-quaternion). Her $n \geq 2$ için $a^{2n}$, $x^2 = a^n$ ve $x a x^{-1} = a^{-1}$ bağıntıları $4n$ mertebeli bir grubu, yani $\mathrm{Dic}_n$ disiklik grubunu tanımlar. $\mathrm{Dic}_2 = Q_8$ olur.
 
 ## Sınıflandırma
 
@@ -46,7 +46,7 @@ $$ \mathbb{Z}/12, \qquad \mathbb{Z}/2 \times \mathbb{Z}/6, \qquad A_4, \qquad D_
 :::
 
 ::: proof
-@fig:cls-profiles-twelve içindeki profillerin hepsi farklıdır, bu yüzden beş grubun hiçbir ikisi izomorf değildir. $|G| = 12 = 2^2 \cdot 3$ olsun. @thm:syl-third gereğince Sylow 3-alt gruplarının sayısı $n_3$, 4'ü böler ve 3'e göre 1'e denktir, yani $n_3 = 1$ ya da $n_3 = 4$ olur.
+@fig:cls-profiles-twelve içindeki profillerin hepsi farklıdır, bu yüzden beş grubun hiçbir ikisi izomorf değildir. $|G| = 12 = 2^2 \cdot 3$ olsun. @thm:syl-third gereğince Sylow 3-alt gruplarının sayısı $n_3$, 4'ü böler ve 3 modülünde 1'e denktir, yani $n_3 = 1$ ya da $n_3 = 4$ olur.
 
 *$n_3 = 1$ durumu.* Sylow 3-alt grubu $N$ normaldir. 4. mertebeden bir Sylow 2-alt grubu $H$ ile kesişimi $\{e\}$ olduğundan $H$ bir tümleyendir ve $G \cong \mathbb{Z}/3 \rtimes_\varphi H$ olur (@thm:sdp-internal-semidirect). @prop:cls-p-squared gereğince $H$, $\mathbb{Z}/4$ ya da $\mathbb{Z}/2 \times \mathbb{Z}/2$ grubudur ve $\varphi$, $H$'den $\operatorname{Aut}(\mathbb{Z}/3) = \{x \mapsto x, \ x \mapsto -x\}$ grubuna bir homomorfizmadır. @ex:sdp-order-12 bu seçimleri tek tek gözden geçirir. $H = \mathbb{Z}/4$ için aşikâr $\varphi$, $\mathbb{Z}/12$ grubunu verir, $\varphi_1(x) = -x$ ise $\mathrm{Dic}_3$ grubunu verir. $H = \mathbb{Z}/2 \times \mathbb{Z}/2$ için aşikâr $\varphi$, $\mathbb{Z}/3 \times \mathbb{Z}/2 \times \mathbb{Z}/2 \cong \mathbb{Z}/2 \times \mathbb{Z}/6$ verir. Diğer üç seçimin hepsi $D_6$ verir.
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fab-order-36 {level=1}
-Mertebesi 36 olan değişmeli grupları izomorfizma farkıyla sıralayın. Her birini elemanter bölenleriyle ve değişmez çarpanlarıyla verin.
+Mertebesi 36 olan değişmeli grupları izomorfizma farkıyla listeleyin. Her birini elemanter bölenleriyle ve değişmez çarpanlarıyla verin.
 :::
 
 ::: exercise exr:fab-which-iso {level=1}
@@ -85,7 +85,7 @@ $$ A = \begin{pmatrix} 4 & 6 & 8 & 2 \\ 2 & 6 & 4 & 8 \\ 6 & 12 & 12 & 10 \end{p
 
 1. $\varphi(x) = xB$ ve $\varphi^{-1}(y) = yC$ olacak biçimde $m \times n$ boyutlu bir $B$ ve $n \times m$ boyutlu bir $C$ tam sayı matrisinin var olduğunu gösterin.
 2. $BC = I_m$ ve $CB = I_n$ olduğunu gösterin.
-3. $B$ ve $C$'yi $\mathbb{Q}$ üzerinde matris olarak düşünün ve A1'deki matrisin rankını kullanarak $m = n$ olduğu sonucunu çıkarın.
+3. $B$ ve $C$'yi $\mathbb{Q}$ üzerinde matris olarak düşünün ve A1'deki matris rankını kullanarak $m = n$ olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:fab-full-rank {level=3}

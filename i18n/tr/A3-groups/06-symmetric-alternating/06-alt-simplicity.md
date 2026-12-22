@@ -9,7 +9,7 @@ reviewed_by: ""
 $G$ grubunun bir normal alt grubu $N$, $G$'yi daha küçük $N$ ve $G/N$ gruplarına ayırır. Böyle bir ayrımı olmayan gruplar, Bölüm 9'un kesinleştireceği anlamda, bütün sonlu grupların yapı taşlarıdır. Bu kısım $A_n$'nin $n \geq 5$ için bu yapı taşlarından biri olduğunu ispatlar.
 
 ::: definition def:alt-simple-group (Basit grup)
-Yalnızca $\{e\}$ ve $G$ normal alt grupları olan $G \neq \{e\}$ grubuna **basit grup** (simple group) denir.
+Normal alt grupları yalnızca $\{e\}$ ve $G$ olan $G \neq \{e\}$ grubuna **basit grup** (simple group) denir.
 :::
 
 Mertebesi asal olan bir grup basittir, çünkü Lagrange teoremine göre alt grupları yalnızca $\{e\}$ ve grubun kendisidir. Tersine, bir değişmeli grupta her alt grup normaldir. Bu yüzden basit bir değişmeli grubun $\{e\}$ ve kendisinden başka alt grubu yoktur ve grup mertebesi asal olan devirli bir gruptur. $A_2 = \{e\}$, $A_3$ ve $A_4$ grupları aşağıdaki teoreme karşı örnek değildir: $A_2$ aşikârdır, $A_3$ mertebesi 3 olan devirli ve basit bir gruptur, $A_4$'ün ise mertebesi 4 olan normal bir alt grubu $V$ vardır (@ex:alt-classes-a4).
@@ -57,7 +57,7 @@ $n \geq 5$ olsun. Herhangi iki 3-devir $A_n$ içinde eşleniktir.
 :::
 
 ::: proof
-$\tau$ ve $\rho$ iki 3-devir olsun. @thm:alt-conjugacy gereğince $\sigma\tau\sigma^{-1} = \rho$ olacak biçimde $\sigma \in S_n$ vardır. $\sigma$ çift ise işimiz biter. $\sigma$ tek ise $\tau$'nun desteği dışında iki nokta $d, e$ seçin; $n \geq 5$ olduğu için bu mümkündür. $(d\ e)$ transpozisyonu $\tau$ ile değişir, bu yüzden $\sigma' = \sigma(d\ e)$ çifttir ve $\sigma'\tau\sigma'^{-1} = \sigma\tau\sigma^{-1} = \rho$ olur.
+$\tau$ ve $\rho$ iki 3-devir olsun. @thm:alt-conjugacy gereğince $\sigma\tau\sigma^{-1} = \rho$ olacak biçimde $\sigma \in S_n$ vardır. $\sigma$ çift ise işimiz biter. $\sigma$ tek permütasyon ise $\tau$'nun desteği dışında iki nokta $d, e$ seçin; $n \geq 5$ olduğu için bu mümkündür. $(d\ e)$ transpozisyonu $\tau$ ile değişmelidir, bu yüzden $\sigma' = \sigma(d\ e)$ çifttir ve $\sigma'\tau\sigma'^{-1} = \sigma\tau\sigma^{-1} = \rho$ olur.
 :::
 
 ::: theorem thm:alt-an-simple ($A_n$ basittir)
@@ -65,13 +65,13 @@ $n \geq 5$ için $A_n$ alterne grubu basittir.
 :::
 
 ::: proof
-$N \neq \{e\}$, $A_n$'in bir normal alt grubu olsun. $N$'nin bir 3-devir içerdiğini göstereceğiz. O zaman @lem:alt-three-cycles-conjugate gereğince $N$ bütün 3-devirleri içerir ve @prop:alt-three-cycles-generate gereğince $N = A_n$ olur.
+$N \neq \{e\}$, $A_n$'nin bir normal alt grubu olsun. $N$'nin bir 3-devir içerdiğini göstereceğiz. O zaman @lem:alt-three-cycles-conjugate gereğince $N$ bütün 3-devirleri içerir ve @prop:alt-three-cycles-generate gereğince $N = A_n$ olur.
 
 Tek bir araç kullanırız. $\sigma \in N$ ve $\rho \in A_n$ ise $\rho\sigma\rho^{-1} \in N$ olur, dolayısıyla $\rho\sigma\rho^{-1}\sigma^{-1}$ komütatörü $N$ içindedir. $N$ içinde $\sigma \neq e$ seçin ve noktaları, $\sigma$'nın devirleri en uzun devirden başlayarak $1, 2, 3, \dots$ ile başlayacak biçimde numaralandırın. Aşağıdaki her durumda noktalar sağdan sola izlenir.
 
 1. *Uzunluğu en az 4 olan bir devir.* O zaman $\sigma = (1\ 2\ 3\ 4\ \dots)\cdots$ olur. $\rho = (1\ 2\ 3)$ ile komütatör $\rho\sigma\rho^{-1}\sigma^{-1} = (1\ 2\ 4)$ olur; bu bir 3-devirdir.
 2. *Uzunluğu 3 olan en az iki devir ve daha uzun devir yok.* O zaman $\sigma = (1\ 2\ 3)(4\ 5\ 6)\cdots$ olur. $\rho = (1\ 2\ 4)$ ile komütatör $(1\ 2\ 5\ 3\ 4)$ 5-devridir. Bu devir $N$ içindedir ve ona 1. durumu uygulamak bir 3-devir verir.
-3. *Uzunluğu 3 olan bir devir, diğerlerinin uzunluğu en çok 2.* O zaman $\sigma = (1\ 2\ 3)\tau$ olur; burada $\tau$, $(1\ 2\ 3)$ ile değişen ayrık transpozisyonların çarpımıdır. $\tau^2 = e$ olduğu için $\sigma^2 = (1\ 2\ 3)^2 = (1\ 3\ 2)$ elde ederiz; bu bir 3-devirdir.
+3. *Uzunluğu 3 olan bir devir, diğerlerinin uzunluğu en çok 2.* O zaman $\sigma = (1\ 2\ 3)\tau$ olur; burada $\tau$, ayrık transpozisyonların $(1\ 2\ 3)$ ile değişmeli olan bir çarpımıdır. $\tau^2 = e$ olduğu için $\sigma^2 = (1\ 2\ 3)^2 = (1\ 3\ 2)$ elde ederiz; bu bir 3-devirdir.
 4. *Yalnızca uzunluğu 2 olan devirler.* $\sigma$ çift olduğu için bunlardan en az iki tane vardır: $\sigma = (1\ 2)(3\ 4)\cdots$. $\rho = (1\ 2\ 3)$ ile komütatör $\xi = (1\ 3)(2\ 4)$ olur. $n \geq 5$ gerektiren $\eta = (1\ 3\ 5)$ ile $\eta\xi\eta^{-1}\xi^{-1}$ komütatörü $(1\ 5\ 3)$ olur.
 
 Her durumda $N$ bir 3-devir içerir.
@@ -86,7 +86,7 @@ $n \geq 5$ için $S_n$'nin normal alt grupları yalnızca $\{e\}$, $A_n$ ve $S_n
 :::
 
 ::: proof
-$N$, $S_n$ içinde normal olsun. O zaman $N \cap A_n$, $A_n$ içinde normaldir, dolayısıyla $\{e\}$ ya da $A_n$'dir. $N \cap A_n = A_n$ ise $A_n \subseteq N$ olur ve $A_n$'in indeksi 2 olduğu için $N = A_n$ ya da $N = S_n$ olur.
+$N$, $S_n$ içinde normal olsun. O zaman $N \cap A_n$, $A_n$ içinde normaldir, dolayısıyla $\{e\}$ ya da $A_n$'dir. $N \cap A_n = A_n$ ise $A_n \subseteq N$ olur ve $A_n$'nin indeksi 2 olduğu için $N = A_n$ ya da $N = S_n$ olur.
 
 $N \cap A_n = \{e\}$ ise işaret $N$ üzerinde birebirdir, dolayısıyla $|N| \leq 2$ olur. $N = \{e, t\}$ olsun. O zaman $t$'nin sınıfı $\{t\}$'dir, yani $t$, $S_n$'nin merkezindedir. Ama $n \geq 3$ için $S_n$'nin merkezi aşikârdır. $\sigma \neq e$ ise $b = \sigma(a) \neq a$ olacak biçimde bir $a$ ve $a, b$'den farklı üçüncü bir $c$ noktası seçin. O zaman @eq:alt-relabel gereğince $(b\ c)\sigma(b\ c)^{-1}$, $a$'yı $c$'ye gönderir, yani $\sigma$ değildir. Demek ki $N = \{e\}$.
 :::

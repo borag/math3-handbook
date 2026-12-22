@@ -25,7 +25,7 @@ Buna göre $a b^{-1} a$ ve $a a b^{-1}$ uzunluğu 3 olan farklı kelimelerdir ve
 ## İndirgeme
 
 ::: definition def:pres-reduced (İndirgenmiş kelime)
-İçindeki hiçbir harf eşinin yanında durmuyorsa, yani içinde hiç $x x^{-1}$ yoksa, kelimeye **indirgenmiş kelime** (reduced word) denir. Bir temel indirgeme, kelimeden böyle bir $x x^{-1}$ çiftini siler. Bir $w$ kelimesinin indirgenmiş biçimi, $w$'den temel indirgemelerle ulaştığınız indirgenmiş kelimedir.
+İçindeki hiçbir harf eşinin yanında durmuyorsa, yani içinde hiç $x x^{-1}$ yoksa, kelimeye **indirgenmiş kelime** (reduced word) denir. Bir temel indirgeme, kelimeden böyle bir $x x^{-1}$ çiftini siler. Bir $w$ kelimesinin bir indirgenmiş biçimi, $w$'den temel indirgemelerle ulaştığınız bir indirgenmiş kelimedir.
 :::
 
 Her temel indirgeme kelimeyi 2 kısaltır, bu yüzden en çok $n/2$ adım sonra indirgenmiş bir kelimeye ulaşırsınız. Çiftleri farklı seçmek, @fig:pres-reduction içindeki gibi farklı yollar verir. Teorem, bütün yolların aynı yerde bittiğini söyler.

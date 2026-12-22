@@ -16,8 +16,8 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-Bölüm 10, bütün bileşim çarpanları asal mertebeli devirli gruplar olan grupları inceler. Bunlar çözülebilir gruplardır ve @prop:jh-p-group-series gereğince her $p$-grubu bunlardan biridir. A5 cildi bu grupları denklemlerin köklerle çözümüne bağlar: bir polinom, ancak ve ancak Galois grubu çözülebilir olduğunda köklerle çözülebilir. $S_5$ grubunun $A_5$ bileşim çarpanı, 5. dereceden genel denklemin böyle bir çözümü olmamasının nedenidir. Bölüm 12, küçük mertebeli grupları sıralamak için bileşim çarpanlarını ve genişleme problemini kullanır.
+Bölüm 10, bütün bileşim çarpanları asal mertebeli devirli gruplar olan grupları inceler. Bunlar çözülebilir gruplardır ve @prop:jh-p-group-series gereğince her $p$-grubu bunlardan biridir. A5 cildi bu grupları denklemlerin köklerle çözümüne bağlar: bir polinom, ancak ve ancak Galois grubu çözülebilir olduğunda köklerle çözülebilir. $S_5$ grubunun $A_5$ bileşim çarpanı, 5. dereceden genel denklemin böyle bir çözümü olmamasının nedenidir. Bölüm 12, küçük mertebeli grupları listelemek için bileşim çarpanlarını ve genişleme problemini kullanır.
 
 ## Başka kitaplar
 
-[@dummitfoote2004, Kısım 3.4] Jordan-Hölder teoremini ispatlar ve sonlu basit grupları sıralar. [@rotman1995, Bölüm 5] Zassenhaus lemmasını ve Schreier inceltme teoremini ispatlar ve @cor:jh-any-group içindeki gibi Jordan-Hölder teoremini bunlardan çıkarır.
+[@dummitfoote2004, Kısım 3.4] Jordan-Hölder teoremini ispatlar ve sonlu basit grupları listeler. [@rotman1995, Bölüm 5] Zassenhaus lemmasını ve Schreier inceltme teoremini ispatlar ve @cor:jh-any-group içindeki gibi Jordan-Hölder teoremini bunlardan çıkarır.

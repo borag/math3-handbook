@@ -15,10 +15,10 @@ $H$, $G$'nin bir alt grubu ve $N$, $G$'nin normal bir alt grubu olsun. O zaman $
 $$ HN/N \cong H/(H \cap N) . $$
 :::
 
-İspat @exr:hom-second-proof alıştırmasındadır. Plan, birinci izomorfizma teoremini $H \to HN/N$, $h \mapsto hN$ dönüşümüne uygulamaktır. Bu dönüşüm örtendir ve çekirdeği $H \cap N$'dir. @fig:hom-diamond içindeki resim dört alt grubu bir baklava biçiminde çizer. Teorem, iki kalın kenarın izomorf bölümler verdiğini söyler. Sonlu gruplar için $|HN| = |H|\,|N|/|H \cap N|$ elde edilir. Bu, @prop:cos-product-formula önermesinin $N$'nin normal olduğu durumudur.
+İspat @exr:hom-second-proof alıştırmasındadır. Plan, birinci izomorfizma teoremini $H \to HN/N$, $h \mapsto hN$ dönüşümüne uygulamaktır. Bu dönüşüm örtendir ve çekirdeği $H \cap N$'dir. @fig:hom-diamond içindeki resim dört alt grubu bir elmas biçiminde çizer. Teorem, iki kalın kenarın izomorf bölümler verdiğini söyler. Sonlu gruplar için $|HN| = |H|\,|N|/|H \cap N|$ elde edilir. Bu, @prop:cos-product-formula önermesinin $N$'nin normal olduğu durumudur.
 
 ::: figure fig:hom-diamond {fig=a3-hom-diamond width=0.95}
-İkinci izomorfizma teoreminin baklavası. Solda: $HN$, $H$, $N$ ve $H \cap N$ alt grupları ve kalın kenarlarda iki izomorf bölüm. Sağda: $S_4$ durumu. Burada $H = S_3$, 4'ü sabit bırakan permütasyonlardır ve $N = V$'dir. İki bölümün de mertebesi 6'dır.
+İkinci izomorfizma teoreminin elması. Solda: $HN$, $H$, $N$ ve $H \cap N$ alt grupları ve kalın kenarlarda iki izomorf bölüm. Sağda: $S_4$ durumu. Burada $H = S_3$, 4'ü sabit bırakan permütasyonlardır ve $N = V$'dir. İki bölümün de mertebesi 6'dır.
 :::
 
 ::: example ex:hom-s4-mod-v ($S_4$'ün $V$'ye bölümü)
@@ -43,7 +43,7 @@ $\pi_N : G \to G/N$ bölüm dönüşümünün çekirdeği $N$'dir ve $N$, $K$'yi
 ## Bir bölüm grubunun alt grupları
 
 ::: theorem thm:hom-correspondence (Karşılık teoremi)
-$N$, $G$'nin normal bir alt grubu olsun ve bölüm dönüşümü $\pi : G \to G/N$ olsun. $H \mapsto H/N = \pi(H)$ dönüşümü, $N$'yi içeren $G$'nin $H$ alt gruplarından $G/N$'nin alt gruplarına birebir örten bir fonksiyondur. Tersi, $G/N$'nin bir $\bar H$ alt grubunu $\pi^{-1}(\bar H)$'ye götürür. Bu karşılık içerme ilişkisini korur, indeksi korur, yani $[G : H] = [G/N : H/N]$ olur, ve $H$, ancak ve ancak $H/N$, $G/N$ içinde normalse $G$ içinde normaldir.
+$N$, $G$'nin normal bir alt grubu olsun ve bölüm dönüşümü $\pi : G \to G/N$ olsun. $H \mapsto H/N = \pi(H)$ dönüşümü, $G$'nin $N$'yi içeren $H$ alt gruplarından $G/N$'nin alt gruplarına birebir örten bir fonksiyondur. Tersi, $G/N$'nin bir $\bar H$ alt grubunu $\pi^{-1}(\bar H)$'ye götürür. Bu karşılık kapsama ilişkisini korur, indeksi korur, yani $[G : H] = [G/N : H/N]$ olur, ve $H$, ancak ve ancak $H/N$, $G/N$ içinde normalse $G$ içinde normaldir.
 :::
 
 İspat @exr:hom-correspondence-proof alıştırmasındadır. Durumu @fig:hom-correspondence içindeki resim gösterir. $\mathbb{Z}/24$ içinde $N = \langle 4 \rangle$'in üstünde üç alt grup vardır: $\langle 4 \rangle$, $\langle 2 \rangle$ ve $\langle 1 \rangle$. $\mathbb{Z}/4$ bölüm grubunun da bir zincir oluşturan tam olarak üç alt grubu vardır. $\mathbb{Z}/24$ kafesinin geri kalanı bölüm grubunda görünmez.
@@ -52,7 +52,7 @@ $N$, $G$'nin normal bir alt grubu olsun ve bölüm dönüşümü $\pi : G \to G/
 $G = \mathbb{Z}/24$ ve $N = \langle 4 \rangle$ için karşılık teoremi. Solda: $\mathbb{Z}/24$'ün sekiz alt grubu; $N$'yi içeren üçü dolu çizilmiştir. Sağda: $(\mathbb{Z}/24)/N \cong \mathbb{Z}/4$'ün üç alt grubu ve mertebeleri. Soldaki dolu zincir sağdaki zincirle eşleşir.
 :::
 
-Karşılık teoremi, bir bölüm grubu hakkındaki soruları $G$ hakkındaki sorulara çevirir. Örneğin $V$'yi içeren $S_4$ alt grupları, $S_4/V \cong S_3$ grubunun alt gruplarıyla eşleşir. Bunlardan altı tane vardır. $S_3$'ün üç normal alt grubu $\{e\}$, $A_3$ ve $S_3$, $S_4$'ün $V$, $A_4$ ve $S_4$ normal alt gruplarıyla eşleşir.
+Karşılık teoremi, bir bölüm grubu hakkındaki soruları $G$ hakkındaki sorulara çevirir. Örneğin $S_4$'ün $V$'yi içeren alt grupları, $S_4/V \cong S_3$ grubunun alt gruplarıyla eşleşir. Bunlardan altı tane vardır. $S_3$'ün üç normal alt grubu $\{e\}$, $A_3$ ve $S_3$, $S_4$'ün $V$, $A_4$ ve $S_4$ normal alt gruplarıyla eşleşir.
 
 ::: check chk:hom-correspondence
 1. $\mathbb{Z}$'nin hangi alt grupları $12\mathbb{Z}$'yi içerir? Bunları $\mathbb{Z}/12$'nin alt gruplarıyla eşleştirin.

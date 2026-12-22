@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-4 modülünde $0, 1, \dots, 11$ sayılarını indirgeyin. İki sayının 12 modülünde toplamını 4 modülünde indirgersek, indirgenmiş sayıların 4 modülünde toplamını buluruz, çünkü 4, 12'yi böler. Yani indirgeme, $\mathbb{Z}/12$ içindeki toplamayı $\mathbb{Z}/4$ içindeki toplamaya taşır. Bu dönüşüm birebir değildir: her sınıfa üç sayı gider ve @fig:hom-fibres içindeki resim üçlü dört grubu gösterir. Çarpımları çarpımlara taşıyan, iki grup arasındaki bir dönüşüm bir homomorfizmadır. Bu dönüşümün birim elemana gönderdiği elemanlar, dönüşümün ne kadarını unuttuğunu bize söyler.
+4 modülünde $0, 1, \dots, 11$ sayılarını indirgeyin. İki sayının 12 modülünde toplamını 4 modülünde indirgersek, indirgenmiş sayıların 4 modülünde toplamını buluruz, çünkü 4, 12'yi böler. Yani indirgeme, $\mathbb{Z}/12$ içindeki toplamayı $\mathbb{Z}/4$ içindeki toplamaya taşır. Bu dönüşüm birebir değildir: her sınıfa üç sayı gider ve @fig:hom-fibres içindeki resim üçlü dört grubu gösterir. Çarpımları çarpımlara taşıyan, iki grup arasındaki bir dönüşüm bir homomorfizmadır. Bu dönüşümün birim elemana gönderdiği elemanlar, dönüşümün ne kadar bilgiyi unuttuğunu bize söyler.
 
 ::: figure fig:hom-fibres {fig=a3-hom-fibres width=0.75}
 $a \mapsto a \bmod 4$ ile verilen $\mathbb{Z}/12 \to \mathbb{Z}/4$ indirgemesi. On iki eleman, her biri $\mathbb{Z}/4$ içindeki bir elemanın üzerinde duran, üçer elemanlı dört sütuna ayrılır. $0$ üzerindeki sütun $\{0, 4, 8\}$ çekirdeğidir, diğer sütunlar onun yan kümeleridir.
 :::
 
-## Çarpımlara saygı gösteren dönüşümler
+## Çarpımları koruyan dönüşümler
 
 ::: definition def:hom-homomorphism (Homomorfizma)
 $G$ ve $H$ birer grup olsun. Şu koşulu sağlayan bir $\varphi : G \to H$ dönüşümüne $G$'den $H$'ye bir **homomorfizma** (homomorphism) denir:
@@ -74,7 +74,7 @@ $\varphi : G \to H$ bir homomorfizma olsun ve $a, b \in G$ alalım. O zaman anca
 :::
 
 ::: proof
-Ancak ve ancak $e = \varphi(a)^{-1}\varphi(b) = \varphi(a^{-1}b)$ ise $\varphi(a) = \varphi(b)$ olur. @prop:cos-cosets-partition gereğince $a^{-1}b$ elemanı $K = \ker \varphi$ içinde olan $b$ elemanları $aK$ elemanlarıdır. $K = \{e\}$ ise her $aK = \{a\}$ lifinin bir elemanı vardır, yani $\varphi$ birebirdir. $\varphi$ birebir ise yalnızca $e$, $e$'ye gider, yani $K = \{e\}$ olur.
+Ancak ve ancak $e = \varphi(a)^{-1}\varphi(b) = \varphi(a^{-1}b)$ ise $\varphi(a) = \varphi(b)$ olur. @prop:cos-cosets-partition gereğince $a^{-1}b$ elemanı $K = \ker \varphi$ içinde olan $b$ elemanları $aK$ elemanlarıdır. $K = \{e\}$ ise her $aK = \{a\}$ lifinin tek bir elemanı vardır, yani $\varphi$ birebirdir. $\varphi$ birebir ise yalnızca $e$, $e$'ye gider, yani $K = \{e\}$ olur.
 :::
 
 Böylece bir homomorfizma, çekirdeğinin her yan kümesindeki elemanları birbirine yapıştırır ve başka eleman yapıştırmaz. Sonlu bir $G$ grubu için her lifin $|\ker \varphi|$ elemanı vardır (@prop:cos-coset-size) ve görüntünün her elemanı için bir lif vardır. Bu nedenle

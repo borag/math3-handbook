@@ -22,7 +22,7 @@ $u$ ve $v$ kelimeleri $G$ içinde ancak ve ancak $u v^{-1} = e$ olduğunda eşit
 
 *Sonlu gruplar.* $G$'nin sonlu olduğunu bildiğinizi varsayın. Todd-Coxeter yöntemini $\{e\}$ alt grubu üzerinde çalıştırın. Yöntem, @alg:pres-todd-coxeter sonrasındaki açıklama gereğince durur ve tablosunda $G$'nin her elemanı için bir satır bulunur. 1. satır birimdir ve bir $w$ kelimesi, ancak ve ancak $w$'nin 1. satırdan başlayan yürüyüşü 1. satıra döndüğünde $e$'ye eşittir. `toddcoxeter` paketindeki `Trace` fonksiyonu böyle bir yürüyüşü izler. $\langle a, b \mid a^2, b^3, (ab)^3 \rangle \cong A_4$ için $(ab^{-1})^3$ kelimesi 1. satıra döner, $(ab)^2$ dönmez.
 
-Sonlu durumun bir eksiği var: yöntem durana kadar hiçbir cevap vermez ve durup durmayacağını önceden her zaman söyleyemezsiniz.
+Sonlu durumun bir eksiği var: yöntem durana kadar hiçbir cevap vermez ve durup durmayacağını önceden söylemek her zaman mümkün değildir.
 
 ## Çözülemediği gruplar
 
@@ -32,7 +32,7 @@ Kelime problemi çözülemeyen sonlu bir $\langle S \mid R \rangle$ sunumu vard�
 
 Novikov bunu 1955'te ispatladı, Boone da bağımsız olarak ispatladı [@boone1959]. İki yapı da Turing makineleri için durma problemini bağıntılara kodlar ve bunları burada vermiyoruz. Adian 1955'te, Rabin 1958'de ilişkili bir sonucu ispatladı: sonlu bir sunumun aşikâr grubu verip vermediğine karar veren hiçbir algoritma yoktur.
 
-Bu sonuç Todd-Coxeter yöntemini sınırlar. Aşikâr grubun her sonlu sunumu için $\{e\}$ üzerindeki sayım durur. Bir sunumun uzunluğunun hesaplanabilir bir fonksiyonunun, tanımladığı satır sayısını sınırladığını varsayın. O zaman aşikârlığa karar verebilirdiniz: yöntemi bu sınıra kadar çalıştırır ve tek satır kalıp kalmadığına bakardınız. Demek ki böyle bir sınır yoktur ve @sec:pres-presentations kısmındaki 12 satırlı aşikâr grup hafif bir örnektir.
+Bu sonuç Todd-Coxeter yöntemini sınırlar. Aşikâr grubun her sonlu sunumu için $\{e\}$ üzerindeki sayım durur. Sayımın tanımladığı satır sayısının, sunumun uzunluğunun hesaplanabilir bir fonksiyonuyla sınırlı olduğunu varsayın. O zaman aşikârlığa karar verebilirdiniz: yöntemi bu sınıra kadar çalıştırır ve tek satır kalıp kalmadığına bakardınız. Demek ki böyle bir sınır yoktur ve @sec:pres-presentations kısmındaki 12 satırlı aşikâr grup hafif bir örnektir.
 
 ## Örgüler
 
@@ -47,8 +47,8 @@ $$ B_3 = \langle \sigma_1, \sigma_2 \mid \sigma_1 \sigma_2 \sigma_1 = \sigma_2 \
 
 Von Dyck teoreminden gelen iki homomorfizma, $B_3$'ün neler içerdiğini gösterir.
 
-1. *$S_3$ üzerine.* $\sigma_1 \mapsto (1\ 2)$, $\sigma_2 \mapsto (2\ 3)$ dönüşümü bağıntıyı korur, çünkü iki taraf da $(1\ 3)$'e gider. Her ipin nerede bittiğini kaydeder. $\sigma_1^2 = \sigma_2^2 = e$ bağıntılarını eklerseniz $\langle a, b \mid a^2, b^2, (ab)^3 \rangle \cong S_3$ elde edersiniz (@exr:pres-two-reflections).
-2. *$\mathbb{Z}$ üzerine.* $\sigma_1, \sigma_2 \mapsto 1$ dönüşümü bağıntıyı korur, çünkü iki tarafta da üç harf vardır. Çaprazlamaları işaretiyle sayar. Böylece $\sigma_1^m \mapsto m$ olur ve $\sigma_1$, $B_3$ içinde sonsuz mertebelidir.
+1. *$S_3$'e örten.* $\sigma_1 \mapsto (1\ 2)$, $\sigma_2 \mapsto (2\ 3)$ dönüşümü bağıntıyı korur, çünkü iki taraf da $(1\ 3)$'e gider. Her ipin nerede bittiğini kaydeder. $\sigma_1^2 = \sigma_2^2 = e$ bağıntılarını eklerseniz $\langle a, b \mid a^2, b^2, (ab)^3 \rangle \cong S_3$ elde edersiniz (@exr:pres-two-reflections).
+2. *$\mathbb{Z}$'ye örten.* $\sigma_1, \sigma_2 \mapsto 1$ dönüşümü bağıntıyı korur, çünkü iki tarafta da üç harf vardır. Çaprazlamaları işaretiyle sayar. Böylece $\sigma_1^m \mapsto m$ olur ve $\sigma_1$, $B_3$ içinde sonsuz mertebelidir.
 
 Örgü grupları için kelime problemi çözülebilir ve bunun için hızlı algoritmalar bilinir. Yani $B_3$, içinde hesap yapabildiğiniz sonsuz bir gruptur, oysa Todd-Coxeter yöntemi onun için hiç durmaz.
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:pres-reduce-words {level=1}
-$F_2$ içindeki her kelimenin indirgenmiş biçimini bulun ve hangilerinin $1$'e eşit olduğunu söyleyin.
+$F_2$ içindeki aşağıdaki kelimelerin her birinin indirgenmiş biçimini bulun ve hangilerinin $1$'e eşit olduğunu söyleyin.
 
 1. $a b b^{-1} a^{-1} b$.
 2. $a^{-1} b a b^{-1} b a^{-1} b^{-1} a$.
@@ -45,7 +45,7 @@ $Q_8 \cong \langle i, j \mid i^4, \ i^2 = j^2, \ j i j^{-1} = i^{-1} \rangle$ ol
 :::
 
 ::: exercise exr:pres-abelianize-free {level=2}
-$F_n$ grubunun değişmelileştirmesi $F_n / F_n'$ grubunun $\mathbb{Z}^n$ ile izomorf olduğunu gösterin. $F_n \to \mathbb{Z}^n$ homomorfizması için evrensel özelliği, geri dönen homomorfizma için bölümün evrensel özelliğini kullanın.
+$F_n$ grubunun değişmelileştirmesi $F_n / F_n'$ grubunun $\mathbb{Z}^n$ ile izomorf olduğunu gösterin. $F_n \to \mathbb{Z}^n$ homomorfizması için evrensel özelliği, geri dönen homomorfizma için bölüm grubunun evrensel özelliğini kullanın.
 :::
 
 ::: exercise exr:pres-tc-small {level=2}
@@ -53,7 +53,7 @@ $G = \langle a, b \mid a^3, b^2, abab \rangle$ olsun. Todd-Coxeter yöntemini $H
 :::
 
 ::: exercise exr:pres-braid-center {level=2}
-$B_3$ içinde $\Delta = \sigma_1 \sigma_2 \sigma_1$ alın. $\Delta \sigma_1 = \sigma_2 \Delta$ ve $\Delta \sigma_2 = \sigma_1 \Delta$ olduğunu gösterin. Buradan $\Delta^2 = (\sigma_1 \sigma_2)^3$ elemanının $B_3$ içindeki her elemanla değiştiğini ve $\Delta^2 \neq e$ olduğunu çıkarın.
+$B_3$ içinde $\Delta = \sigma_1 \sigma_2 \sigma_1$ alın. $\Delta \sigma_1 = \sigma_2 \Delta$ ve $\Delta \sigma_2 = \sigma_1 \Delta$ olduğunu gösterin. Buradan $\Delta^2 = (\sigma_1 \sigma_2)^3$ elemanının $B_3$ içindeki her elemanla değişmeli olduğunu ve $\Delta^2 \neq e$ olduğunu çıkarın.
 :::
 
 ::: exercise exr:pres-compute {level=2 compute=true}
@@ -92,7 +92,7 @@ $G_n = \langle a, b \mid a^2, b^3, (ab)^n \rangle$ olsun.
 :::
 
 ::: exercise exr:pres-schreier-transversal {level=4 source=schreier1927}
-$H$, $F_k$ grubunun indeksi sonlu bir alt grubu olsun. Schreier transversali, her biri $H$'nin bir sağ yan kümesinde olan indirgenmiş kelimelerden oluşan ve $T$ içindeki her kelimenin her başlangıç parçasının da $T$ içinde olduğu bir $T$ kümesidir.
+$H$, $F_k$ grubunun indeksi sonlu bir alt grubu olsun. Schreier transversali, $H$'nin her sağ yan kümesinden tek bir kelime içeren, indirgenmiş kelimelerden oluşan ve $T$ içindeki her kelimenin her başlangıç parçasının da $T$ içinde olduğu bir $T$ kümesidir.
 
 1. @prop:pres-schreier-index önermesindeki gibi bir kapsayan ağacın $t_v$ kelimelerinin bir Schreier transversali oluşturduğunu gösterin.
 2. Her Schreier transversalinin bu biçimde bir kapsayan ağaçtan geldiğini gösterin.

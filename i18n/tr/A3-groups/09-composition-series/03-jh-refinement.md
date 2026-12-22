@@ -32,13 +32,13 @@ Burada $c \in A$ ve $A^*$, $A$ içinde normal olduğundan $c a' c^{-1} \in A^*$ 
 
 $f$'nin çekirdeği, $c \in D$ olan $ac$ elemanlarının kümesidir. Böyle bir $c$'yi $u \in A^* \cap B$ ve $v \in A \cap B^*$ ile $c = uv$ diye yazın. O zaman $ac = (au)v$ elemanı $A^*(A \cap B^*)$ içindedir. Tersine, $a \in A^*$ ve $v \in A \cap B^*$ olan bir $av$ elemanı için, $v \in D$ olduğundan $f(av) = vD = D$ olur. Yani çekirdek $A^*(A \cap B^*)$'dır, dolayısıyla bu küme $A^*C$ içinde normaldir ve birinci izomorfizma teoremi (@thm:hom-first-isomorphism) şunu verir:
 $$ A^*(A \cap B) / A^*(A \cap B^*) \cong (A \cap B)/D . $$
-$A$ ile $B$'yi, $A^*$ ile $B^*$'yi birbiriyle değiştirdiğimizde $D$ değişmez. Bu yüzden aynı akıl yürütme $B^*(A \cap B)/B^*(A^* \cap B) \cong (A \cap B)/D$ sonucunu verir ve iki bölüm izomorftur.
+$A$ ile $B$'nin, $A^*$ ile $B^*$'nin yerlerini değiştirdiğimizde $D$ değişmez. Bu yüzden aynı akıl yürütme $B^*(A \cap B)/B^*(A^* \cap B) \cong (A \cap B)/D$ sonucunu verir ve iki bölüm grubu izomorftur.
 :::
 
-@fig:jh-butterfly içindeki resim lemmaya öbür adını, kelebek lemmasını verir. İspat, iki kanadın $(A \cap B)/D$ gövdesine izomorf olduğunu gösterir.
+@fig:jh-butterfly içindeki resim lemmaya öbür adını, yani kelebek lemması adını verir. İspat, iki kanadın $(A \cap B)/D$ gövdesine izomorf olduğunu gösterir.
 
 ::: figure fig:jh-butterfly {fig=a3-jh-butterfly width=0.75}
-Zassenhaus lemmasındaki alt gruplar. Her biri yanındaki daha büyük alt gruplara bir çizgiyle bağlanmıştır ve $D = (A^* \cap B)(A \cap B^*)$'dır. Üç kalın çizgi kelebeğin sol kanadı, gövdesi ve sağ kanadıdır. Bu üç bölüm grubu izomorftur.
+Zassenhaus lemmasındaki alt gruplar. Her biri yanındaki daha büyük alt gruplara bir çizgiyle bağlanmıştır ve $D = (A^* \cap B)(A \cap B^*)$'dır. Üç kalın çizgi kelebeğin sol kanadı, gövdesi ve sağ kanadıdır. Bunlara karşılık gelen üç bölüm grubu birbirine izomorftur.
 :::
 
 ## Schreier teoremi

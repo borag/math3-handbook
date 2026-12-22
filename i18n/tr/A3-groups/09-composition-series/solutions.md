@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:jh-cyclic-count
-$\mathbb{Z}/105 \supseteq \langle 3 \rangle \supseteq \langle 15 \rangle \supseteq \{0\}$, mertebeleri $105, 35, 7, 1$ olur ve çarpanları $\mathbb{Z}/3, \mathbb{Z}/5, \mathbb{Z}/7$'dir. $105 = 3 \cdot 5 \cdot 7$ olduğu için $3! = 6$ bileşim serisi vardır. $\mathbb{Z}/16$ grubunun $16, 8, 4, 2, 1$ mertebelerinin her birinden bir alt grubu vardır, bu yüzden tek bir bileşim serisi vardır: $\mathbb{Z}/16 \supseteq \langle 2 \rangle \supseteq \langle 4 \rangle \supseteq \langle 8 \rangle \supseteq \{0\}$. Dört tane $\mathbb{Z}/2$ çarpanı vardır.
+$\mathbb{Z}/105 \supseteq \langle 3 \rangle \supseteq \langle 15 \rangle \supseteq \{0\}$, mertebeleri $105, 35, 7, 1$ olur ve çarpanları $\mathbb{Z}/3, \mathbb{Z}/5, \mathbb{Z}/7$'dir. $105 = 3 \cdot 5 \cdot 7$ olduğu için $3! = 6$ bileşim serisi vardır. $\mathbb{Z}/16$ grubunun $16, 8, 4, 2, 1$ mertebelerinin her birinden tek bir alt grubu vardır, bu yüzden tek bir bileşim serisi vardır: $\mathbb{Z}/16 \supseteq \langle 2 \rangle \supseteq \langle 4 \rangle \supseteq \langle 8 \rangle \supseteq \{0\}$. Dört tane $\mathbb{Z}/2$ çarpanı vardır.
 :::
 
 ::: solution exr:jh-which-series
@@ -60,7 +60,7 @@ $Q_8$'de mertebesi 2 olan tek eleman $-1$'dir. Bu yüzden her bileşim serisi $\
 :::
 
 ::: solution exr:jh-pq-squared
-$\mathbb{Z}/p^2 q$ grubunun, $p^2 q$'yu bölen her mertebeden bir alt grubu vardır. Bir bileşim serisi mertebeyi bir sırayla $p, p, q$ ile böler ve üç sıra vardır. Serilerin mertebeleri
+$\mathbb{Z}/p^2 q$ grubunun, $p^2 q$'yu bölen her mertebeden tek bir alt grubu vardır. Bir bileşim serisi mertebeyi bir sırayla $p, p, q$ ile böler ve üç sıra vardır. Serilerin mertebeleri
 $$ p^2 q, \ pq, \ q, \ 1; \qquad p^2 q, \ pq, \ p, \ 1; \qquad p^2 q, \ p^2, \ p, \ 1 . $$
 olur. Her birinde iki tane $\mathbb{Z}/p$ ve bir tane $\mathbb{Z}/q$ çarpanı vardır, bu yüzden seriler denktir.
 :::
@@ -83,7 +83,7 @@ Basit bir değişmeli grup $S$, asal mertebeli devirli bir gruptur. $S$'nin her 
 
 ::: solution exr:jh-series-compute
 1. Sayılar $D_4$ için 7, $A_4$ için 3 ve $\mathbb{Z}/2 \times \mathbb{Z}/6$ için 9'dur.
-2. $D_4$'ün indeksi 2 olan üç alt grubu vardır: $\langle r \rangle$ ve iki Klein dörtlü grubu $\{e, r^2, s, r^2 s\}$ ile $\{e, r^2, rs, r^3 s\}$. Her biri normaldir. Devirli $\langle r \rangle$ grubunun indeksi 2 olan bir alt grubu, her Klein dörtlü grubunun ise üç alt grubu vardır. Böylece $1 + 3 + 3 = 7$ seri vardır.
+2. $D_4$'ün indeksi 2 olan üç alt grubu vardır: $\langle r \rangle$ ve iki Klein dörtlü grubu $\{e, r^2, s, r^2 s\}$ ile $\{e, r^2, rs, r^3 s\}$. Her biri normaldir. Devirli $\langle r \rangle$ grubunun indeksi 2 olan bir alt grubu, her Klein dörtlü grubunun ise indeksi 2 olan üç alt grubu vardır. Böylece $1 + 3 + 3 = 7$ seri vardır.
 3. Her seride çarpanların mertebeleri $2, 2, 3$ ya da $2, 3, 2$ ya da $3, 2, 2$'dir.
 :::
 
@@ -94,7 +94,7 @@ Basit bir değişmeli grup $S$, asal mertebeli devirli bir gruptur. $S$'nin her 
 :::
 
 ::: solution exr:jh-quotient-series
-$G_i \to G_i N / G_{i+1} N$, $g \mapsto g G_{i+1} N$ dönüşümü örtendir, çünkü $G_i N = G_i (G_{i+1} N)$. Burada $G_{i+1} N$, $G_i N$'de normaldir, çünkü $G_i$ ve $N$ ikisi de onu normalize eder. Çekirdek $G_{i+1}$'i içerir. Demek ki $G_i N/G_{i+1} N$, basit $G_i/G_{i+1}$ grubunun bir bölümüdür ve bu bölüm aşikârdır ya da ona izomorftur. Üçüncü izomorfizma teoremi gereğince $(G_i N/N)/(G_{i+1} N/N)$'ye izomorftur. Tekrarlanan terimleri çıkarmak $G/N$'nin bir bileşim serisini verir. Böylece aşikâr olmayan çarpanların sayısı $G/N$'nin bileşim uzunluğudur ve @prop:jh-normal-factors gereğince aşikâr olanların sayısı $N$'nin bileşim uzunluğudur.
+$G_i \to G_i N / G_{i+1} N$, $g \mapsto g G_{i+1} N$ dönüşümü örtendir, çünkü $G_i N = G_i (G_{i+1} N)$. Burada $G_{i+1} N$, $G_i N$'de normaldir, çünkü $G_i$ ve $N$ ikisi de onu normalleştirir. Çekirdek $G_{i+1}$'i içerir. Demek ki $G_i N/G_{i+1} N$, basit $G_i/G_{i+1}$ grubunun bir bölüm grubudur, bu yüzden ya aşikârdır ya da ona izomorftur. Üçüncü izomorfizma teoremi gereğince $(G_i N/N)/(G_{i+1} N/N)$'ye izomorftur. Tekrarlanan terimleri çıkarmak $G/N$'nin bir bileşim serisini verir. Böylece aşikâr olmayan çarpanların sayısı $G/N$'nin bileşim uzunluğudur ve @prop:jh-normal-factors gereğince aşikâr olanların sayısı $N$'nin bileşim uzunluğudur.
 :::
 
 ::: solution exr:jh-p-group-orders
@@ -119,8 +119,8 @@ $G_i \to G_i N / G_{i+1} N$, $g \mapsto g G_{i+1} N$ dönüşümü örtendir, ç
 
 ::: solution exr:jh-zassenhaus-cyclic
 1. $A^*(A \cap B)$ alt grubu, mertebeleri $a^*$ ve $\gcd(a, b)$ olan alt grupların toplamıdır, bu yüzden mertebesi $\operatorname{lcm}(a^*, \gcd(a, b))$'dir. Diğer üç alt grup da aynı biçimde bulunur.
-2. Birinci bölümün mertebesi $\operatorname{lcm}(4, 30) / \operatorname{lcm}(4, 5) = 60/20 = 3$, ikincisinin mertebesi $\operatorname{lcm}(5, 30)/\operatorname{lcm}(5, \gcd(4, 30)) = 30/10 = 3$'tür.
-3. Bir asal sabitleyin ve $\alpha^* \leq \alpha$ ile $\beta^* \leq \beta$, bu asalın $a^*, a, b^*, b$ içindeki üsleri olsun. Birinci mertebedeki üs $\max(\alpha^*, \min(\alpha, \beta)) - \max(\alpha^*, \min(\alpha, \beta^*))$'dır. $\min(\alpha, \beta) \leq \max(\alpha^*, \beta^*)$ ise bunun $0$ olduğunu kontrol edin. Değilse $\min(\alpha, \beta) - \max(\alpha^*, \beta^*)$'dır. İkinci mertebe simetriyle aynı değeri verir, çünkü $\max(0, \min(\alpha, \beta) - \max(\alpha^*, \beta^*))$ formülü $\alpha$ ile $\beta$'yı ve $\alpha^*$ ile $\beta^*$'ı değiştirdiğimizde değişmez.
+2. Birinci bölüm grubunun mertebesi $\operatorname{lcm}(4, 30) / \operatorname{lcm}(4, 5) = 60/20 = 3$, ikincisinin mertebesi $\operatorname{lcm}(5, 30)/\operatorname{lcm}(5, \gcd(4, 30)) = 30/10 = 3$'tür.
+3. Bir asal sabitleyin ve $\alpha^* \leq \alpha$ ile $\beta^* \leq \beta$, bu asalın $a^*, a, b^*, b$ içindeki üsleri olsun. Birinci mertebedeki üs $\max(\alpha^*, \min(\alpha, \beta)) - \max(\alpha^*, \min(\alpha, \beta^*))$'dır. $\min(\alpha, \beta) \leq \max(\alpha^*, \beta^*)$ ise bunun $0$ olduğunu kontrol edin. Değilse $\min(\alpha, \beta) - \max(\alpha^*, \beta^*)$'dır. İkinci mertebe simetriyle aynı değeri verir, çünkü $\max(0, \min(\alpha, \beta) - \max(\alpha^*, \beta^*))$ formülü $\alpha$ ile $\beta$'nın ve $\alpha^*$ ile $\beta^*$'ın yerlerini değiştirdiğimizde değişmez.
 :::
 
 ::: solution exr:jh-refine-to-composition

@@ -33,7 +33,7 @@ Burnside bunu 1904'te [@burnside1904] grup temsillerinin karakterleriyle ispatla
 ## Feit-Thompson teoremi
 
 ::: theorem thm:solv-feit-thompson (Feit-Thompson teoremi)
-Mertebesi tek olan her sonlu grup çözülebilirdir.
+Mertebesi tek sayı olan her sonlu grup çözülebilirdir.
 :::
 
 Feit ve Thompson bunu 1963'te [@feitthompson1963] ispatladı. Makaleleri 255 sayfadır. @lem:solv-simple ile birlikte teorem, değişmeli olmayan her sonlu basit grubun mertebesinin çift olduğunu ve bu yüzden mertebesi 2 olan bir eleman içerdiğini söyler. Burnside bunu bir varsayım olarak ortaya atmıştı. Sonlu basit grupların sınıflandırılması (@sec:jh-simple), bir basit grubu mertebesi 2 olan elemanlarının merkezleyenleri üzerinden inceler ve teorem bu tür elemanların var olduğunu garanti eder.

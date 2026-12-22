@@ -18,15 +18,15 @@ $H$'nin indeksi $n$ olduğunda çizgenin $n$ köşesi ve $nk$ oku vardır. Çizg
 
 ## İndeksi 3 olan bir örnek
 
-$F_2$, $1, 2, 3$ noktaları üzerinde sağdan etki etsin. Burada $a$, 1 ile 2'yi, $b$ ise 2 ile 3'ü değiştirir ve bir kelime soldan sağa harf harf etki eder. $H$, 1'in sabitleyeni olsun. 1'in yörüngesi üç noktalıdır, bu yüzden yörünge-sabitleyen teoremine (@thm:act-orbit-stabilizer) göre $[F_2 : H] = 3$ olur. Yan kümeler $H$, $Ha$ ve $Hab$'dir, çünkü $a$, 1'i 2'ye; $ab$ ise 1'i 3'e götürür. @fig:pres-schreier-graph, Schreier çizgesini $H \xrightarrow{a} Ha \xrightarrow{b} Hab$ ağacıyla çizer. Böylece $t_H = 1$, $t_{Ha} = a$ ve $t_{Hab} = ab$ olur.
+$F_2$, $1, 2, 3$ noktaları üzerinde sağdan etki etsin. Burada $a$, 1 ile 2'nin, $b$ ise 2 ile 3'ün yerini değiştirir ve bir kelime soldan sağa harf harf etki eder. $H$, 1'in sabitleyeni olsun. 1'in yörüngesi üç noktalıdır, bu yüzden yörünge-sabitleyen teoremine (@thm:act-orbit-stabilizer) göre $[F_2 : H] = 3$ olur. Yan kümeler $H$, $Ha$ ve $Hab$'dir, çünkü $a$, 1'i 2'ye; $ab$ ise 1'i 3'e götürür. @fig:pres-schreier-graph, Schreier çizgesini $H \xrightarrow{a} Ha \xrightarrow{b} Hab$ ağacıyla çizer. Böylece $t_H = 1$, $t_{Ha} = a$ ve $t_{Hab} = ab$ olur.
 
 ::: figure fig:pres-schreier-graph {fig=a3-pres-schreier-graph width=0.85}
 $a = (1\ 2)$ ve $b = (2\ 3)$ için 1 noktasının sabitleyeni $H$'nin Schreier çizgesi. Düz oklar bir kapsayan ağaç oluşturur. Kesikli her ok ağacın dışındadır ve $H$'nin $t_v x t_{v'}^{-1}$ serbest üretecini taşır.
 :::
 
-Çizgenin $3 \cdot 2 = 6$ oku vardır, bunların 2'si ağaçtadır. $v$'den $v'$'ye giden ve $x$ etiketli, diğer 4 okun her biri $t_v x t_{v'}^{-1}$ elemanını verir:
+Çizgenin $3 \cdot 2 = 6$ oku vardır, bunların 2'si ağaçtadır. Öbür 4 okun her biri, $v$'den $v'$'ye gidiyorsa ve etiketi $x$ ise, $t_v x t_{v'}^{-1}$ elemanını verir:
 $$ a \cdot a \cdot 1 = a^2, \qquad 1 \cdot b \cdot 1 = b, \qquad ab \cdot b \cdot a^{-1} = a b^2 a^{-1}, \qquad ab \cdot a \cdot (ab)^{-1} = a b a b^{-1} a^{-1} . $$
-Bunların her biri 1 noktasını sabit tutar, bu yüzden $H$ içindedir. Sonraki sonuç, $H$'nin bu dört elemanla serbest olduğunu gösterir.
+Bunların her biri 1 noktasını sabit tutar, bu yüzden $H$ içindedir. Sonraki sonuç, $H$'nin bu dört eleman üzerinde serbest olduğunu gösterir.
 
 ## Nielsen ve Schreier teoremi
 

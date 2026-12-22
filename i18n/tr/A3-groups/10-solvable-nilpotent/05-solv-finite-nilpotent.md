@@ -46,14 +46,14 @@ $G$ sonlu bir grup olsun ve $p_1, \dots, p_k$, $|G|$'yi bölen farklı asallar o
 :::
 
 ::: corollary cor:solv-coprime-commute (Aralarında asal mertebeli elemanlar)
-Sonlu bir nilpotent grupta mertebeleri aralarında asal olan iki eleman değişir.
+Sonlu bir nilpotent grupta mertebeleri aralarında asal olan iki eleman birbiriyle değişmelidir.
 :::
 
 ::: proof
-@thm:solv-finite-nilpotent teoremindeki gibi $G = P_1 \times \dots \times P_k$ yazın. $x$'in mertebesi $m$ olsun. $x$'in $P_j$ içindeki koordinatının mertebesi $m$'yi böler ve $p_j$'nin bir kuvvetidir, bu yüzden $p_j$, $m$'yi bölmedikçe o koordinat $e$'dir. $y$'nin mertebesi $m$ ile aralarında asal ise, $x$ ve $y$'nin $e$'den farklı olduğu koordinatlar farklı çarpanlarda bulunur. Farklı çarpanların elemanları değişir, dolayısıyla $xy = yx$ olur.
+@thm:solv-finite-nilpotent teoremindeki gibi $G = P_1 \times \dots \times P_k$ yazın. $x$'in mertebesi $m$ olsun. $x$'in $P_j$ içindeki koordinatının mertebesi $m$'yi böler ve $p_j$'nin bir kuvvetidir, bu yüzden $p_j$, $m$'yi bölmedikçe o koordinat $e$'dir. $y$'nin mertebesi $m$ ile aralarında asal ise, $x$ ve $y$'nin $e$'den farklı olduğu koordinatlar farklı çarpanlarda bulunur. Farklı çarpanların elemanları birbiriyle değişmelidir, dolayısıyla $xy = yx$ olur.
 :::
 
-Teorem hızlı bir test verir. $S_3$ içinde üç Sylow 2-alt grubu vardır, bu yüzden $S_3$ nilpotent değildir. Mertebesi 12 olan $D_6$ içinde, $j = 0, 1, 2$ için $\{e, r^3, r^j s, r^{j+3} s\}$ alt grupları üç farklı Sylow 2-alt grubudur. Bu yüzden $D_6$ nilpotent değildir. Bunu @ex:solv-dihedral içinde de bulmuştuk. $A_4$ içinde mertebesi 2 olan $(1\ 2)(3\ 4)$ elemanı ile mertebesi 3 olan $(1\ 2\ 3)$ elemanı değişmez, bu yüzden $A_4$ de nilpotent değildir. Bu bölümde karşılaştığımız dört grup sınıfı, @fig:solv-nested-classes ile gösterildiği gibi iç içedir.
+Teorem hızlı bir test verir. $S_3$ içinde üç Sylow 2-alt grubu vardır, bu yüzden $S_3$ nilpotent değildir. Mertebesi 12 olan $D_6$ içinde, $j = 0, 1, 2$ için $\{e, r^3, r^j s, r^{j+3} s\}$ alt grupları üç farklı Sylow 2-alt grubudur. Bu yüzden $D_6$ nilpotent değildir. Bunu @ex:solv-dihedral içinde de bulmuştuk. $A_4$ içinde mertebesi 2 olan $(1\ 2)(3\ 4)$ elemanı ile mertebesi 3 olan $(1\ 2\ 3)$ elemanı birbiriyle değişmeli değildir, bu yüzden $A_4$ de nilpotent değildir. Bu bölümde karşılaştığımız dört grup sınıfı, @fig:solv-nested-classes ile gösterildiği gibi iç içedir.
 
 ::: figure fig:solv-nested-classes {fig=a3-solv-nested-classes width=0.85}
 Her biri bir sonrakinin içinde olan dört sonlu grup sınıfı: değişmeli, nilpotent, çözülebilir, bütün sonlu gruplar. $\mathbb{Z}/6$ grubu değişmelidir, $Q_8$ nilpotenttir ve değişmeli değildir, $S_3$ çözülebilirdir ve nilpotent değildir, $A_5$ ise çözülebilir değildir.
@@ -62,5 +62,5 @@ Her biri bir sonrakinin içinde olan dört sonlu grup sınıfı: değişmeli, ni
 ::: check chk:solv-finite-nilpotent
 1. $\mathbb{Z}/4 \times S_3$ nilpotent midir? Sylow alt gruplarını kullanın.
 2. Mertebesi 45 olan sonlu bir nilpotent grubun değişmeli olduğunu gösterin.
-3. $S_4$ içinde mertebeleri aralarında asal olan ve değişmeyen iki eleman bulun.
+3. $S_4$ içinde mertebeleri aralarında asal olan ve birbiriyle değişmeli olmayan iki eleman bulun.
 :::

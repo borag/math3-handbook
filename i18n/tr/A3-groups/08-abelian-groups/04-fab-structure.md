@@ -31,7 +31,7 @@ $A$ üzerindeki bir satır işlemi, bağıntıları aynı alt grubu geren başka
 
 $D = PAQ$, $A$'nın Smith biçimi olsun. Köşegen elemanları $d_1, \dots, d_r$ olsun ve $r = \min(m, n)$ olsun. $D$'nin satırları $d_1 e_1, \dots, d_r e_r$ ve belki sıfır satırlardır, dolayısıyla şu eşitlik vardır:
 $$ R(D) = d_1 \mathbb{Z} \times \dots \times d_r \mathbb{Z} \times \{0\} \times \dots \times \{0\} , $$
-burada $n > r$ ise $n - r$ tane $\{0\}$ çarpanı vardır. Bir çarpımın, alt grupların çarpımına bölümü, bölümlerin çarpımıdır. Yani şu izomorfizma elde edilir:
+burada $n > r$ ise $n - r$ tane $\{0\}$ çarpanı vardır. Bir çarpımın, alt grupların çarpımına göre bölüm grubu, bölüm gruplarının çarpımıdır. Yani şu izomorfizma elde edilir:
 $$ \mathbb{Z}^n / R(A) \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_r \times \mathbb{Z}^{n - r} . $$ {#eq:fab-quotient}
 $d_i = 1$ olan çarpan aşikârdır ve atılabilir. $d_i = 0$ olan çarpan ise $\mathbb{Z}/0 = \mathbb{Z}$'dir.
 
@@ -51,7 +51,7 @@ Teklik. Çarpımda burulma alt grubu $\{0\} \times \mathbb{Z}/d_1 \times \dots \
 @thm:fab-structure içindeki $d_1, \dots, d_t$ sayıları $G$'nin **değişmez çarpanlar**ıdır (invariant factors) ve $s$, $G$'nin *rank*ıdır.
 :::
 
-Serbest bir değişmeli grup için rankın iki anlamı örtüşür. Yapı teoreminin sık kullandığımız üç sonucu vardır.
+Serbest bir Abel grubu için rankın iki anlamı örtüşür. Yapı teoreminin sık kullandığımız üç sonucu vardır.
 
 ::: corollary cor:fab-torsion-free (Burulmasız gruplar serbesttir)
 $G$, rankı $s$ olan sonlu üreteçli bir değişmeli grup olsun.
@@ -92,7 +92,7 @@ $A$, tam sayılardan oluşan $n \times n$ türünde bir matris olsun. $\det A \n
 :::
 
 ::: proof
-$D = PAQ$ Smith biçimi olsun. O zaman $\det D = \det P \det A \det Q = \pm \det A$ olur. $\det A \neq 0$ ise bütün $d_i$ pozitiftir ve @eq:fab-quotient gereğince bölümün $d_1 \cdots d_n = |\det A|$ elemanı vardır. $\det A = 0$ ise $d_n = 0$ olur ve bölümün bir $\mathbb{Z}$ çarpanı vardır.
+$D = PAQ$ Smith biçimi olsun. O zaman $\det D = \det P \det A \det Q = \pm \det A$ olur. $\det A \neq 0$ ise bütün $d_i$ pozitiftir ve @eq:fab-quotient gereğince bölüm grubunun $d_1 \cdots d_n = |\det A|$ elemanı vardır. $\det A = 0$ ise $d_n = 0$ olur ve bölüm grubunun bir $\mathbb{Z}$ çarpanı vardır.
 :::
 
 Önermenin bir resmi vardır. $A$'nın satırları bir paralelkenarı, daha yüksek boyutlarda bir paralelyüzü gerer ve hacmi @thm:det-volume gereğince $|\det A|$'dır. $a_1, \dots, a_n$ satırlar olmak üzere, $0 \leq s_i < 1$ olan $s_1 a_1 + \dots + s_n a_n$ noktalarını alın. $R(A)$'nın her yan kümesi bu kutuyla tek bir noktada kesişir: $v$'den $s_i$ koordinatlarının tam kısımlarını çıkarın. Böylece kutu, $\mathbb{Z}^n$'nin $|\det A|$ noktasını içerir. Bunların her biri $\mathbb{Z}^n / R(A)$'nın bir elemanına karşılık gelir. @fig:fab-opening içinde kutu 5 nokta içerir, @fig:fab-torus içinde 12 nokta içerir.
@@ -104,7 +104,7 @@ $$ f(x, y) = (x \bmod 2, \ (y - 2x) \bmod 6) $$
 dönüşümü, $\mathbb{Z}^2$'yi çekirdeği $L$ olacak biçimde $\mathbb{Z}/2 \times \mathbb{Z}/6$ üzerine gönderir. @fig:fab-torus, kutudaki 12 noktayı görüntülerine göre etiketler. Kutunun karşılıklı kenarlarını yapıştırırsak bir simit elde ederiz ve üzerindeki 12 nokta $\mathbb{Z}/2 \times \mathbb{Z}/6$ grubunu oluşturur.
 
 ::: figure fig:fab-torus {fig=a3-fab-torus width=1.0}
-$L$, $(2, 4)$ ve $(4, 2)$ ile gerildiğinde $\mathbb{Z}^2 / L$ bölümü. (a) İki vektörün gerdiği kutudaki $\mathbb{Z}^2$'nin 12 noktası, $f(x, y) = (x \bmod 2, (y - 2x) \bmod 6)$ ile etiketlenmiştir. Hiçbir etiket tekrarlanmaz. (b) $\mathbb{Z}/2 \times \mathbb{Z}/6$ grubu. Kesikli oklar $(0, 1)$ ekler ve bir satırın sonunda başa sarar, düz çizgiler $(1, 0)$ ekler.
+$L$, $(2, 4)$ ve $(4, 2)$ ile gerildiğinde $\mathbb{Z}^2 / L$ bölüm grubu. (a) $\mathbb{Z}^2$'nin, iki vektörün gerdiği kutudaki 12 noktası, $f(x, y) = (x \bmod 2, (y - 2x) \bmod 6)$ ile etiketlenmiştir. Hiçbir etiket tekrarlanmaz. (b) $\mathbb{Z}/2 \times \mathbb{Z}/6$ grubu. Kesikli oklar $(0, 1)$ ekler ve bir satırın sonunda başa sarar, düz çizgiler $(1, 0)$ ekler.
 :::
 
 ::: check chk:fab-structure

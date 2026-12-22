@@ -59,15 +59,15 @@ Kare için $r = (1\ 2\ 3\ 4)$ ve $s = (2\ 4)$ alınırsa $rsr^{-1} = (1\ 3)$ olu
 ## Merkez
 
 ::: definition def:hom-center (Merkez)
-Bir $G$ grubunun **merkez**i (center), her elemanla değişen elemanların kümesi olan $Z(G) = \{ z \in G : zg = gz \text{ şu elemanların her biri için: } g \in G \}$ kümesidir.
+Bir $G$ grubunun **merkez**i (center), her elemanla değişmeli olan elemanların kümesi olan $Z(G) = \{ z \in G : zg = gz \text{ şu elemanların her biri için: } g \in G \}$ kümesidir.
 :::
 
 Bir $z$ elemanı, ancak ve ancak her $g$ için $gzg^{-1} = z$ ise, yani $c_z$ birim dönüşüm ise merkezdedir. Demek ki $Z(G)$, $g \mapsto c_g$ dönüşümünün çekirdeğidir ve @prop:hom-kernel-image gereğince bir alt gruptur. Bir grup, ancak ve ancak $Z(G) = G$ ise değişmelidir.
 
 ::: example ex:hom-centers (Merkezler)
-1. $D_4$ içinde $r^2$ yarım dönüşü $r$ ile değişir ve $sr^2 = r^{-2}s = r^2 s$ olduğundan $r^2$ üreteçlerle ve dolayısıyla her elemanla değişir. $r$ ve $r^3$ dönmeleri $s$ ile değişmez, çünkü $rsr^{-1} = r^2 s \neq s$. Bir $r^k s$ yansıması $r$ ile değişmez, çünkü $r(r^k s)r^{-1} = r^{k+2} s$. Demek ki $Z(D_4) = \{e, r^2\}$.
-2. $S_3$ içinde $e$ dışında hiçbir eleman her elemanla değişmez. Transpozisyonlar $(1\ 2\ 3)$ ile değişmez ve $(1\ 2\ 3)$ de $(1\ 2)$ ile değişmez. Demek ki $Z(S_3) = \{e\}$.
-3. $Q_8$ içinde $1$ ve $-1$ elemanları her elemanla değişir ve $ij = k \neq -k = ji$ olur. Demek ki $Z(Q_8) = \{1, -1\}$.
+1. $D_4$ içinde $r^2$ yarım dönüşü $r$ ile değişmelidir ve $sr^2 = r^{-2}s = r^2 s$ olduğundan $r^2$ üreteçlerle ve dolayısıyla her elemanla değişmelidir. $r$ ve $r^3$ dönmeleri $s$ ile değişmeli değildir, çünkü $rsr^{-1} = r^2 s \neq s$. Bir $r^k s$ yansıması $r$ ile değişmeli değildir, çünkü $r(r^k s)r^{-1} = r^{k+2} s$. Demek ki $Z(D_4) = \{e, r^2\}$.
+2. $S_3$ içinde $e$ dışında, her elemanla değişmeli olan bir eleman yoktur. Transpozisyonlar $(1\ 2\ 3)$ ile değişmeli değildir ve $(1\ 2\ 3)$ de $(1\ 2)$ ile değişmeli değildir. Demek ki $Z(S_3) = \{e\}$.
+3. $Q_8$ içinde $1$ ve $-1$ elemanları her elemanla değişmelidir ve $ij = k \neq -k = ji$ olur. Demek ki $Z(Q_8) = \{1, -1\}$.
 :::
 
 ::: check chk:hom-automorphisms

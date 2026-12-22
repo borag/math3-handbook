@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir grubun bileşim çarpanlarını bulmak için önce grubu bir normal alt grupta kesmek işe yarar.
 
-::: proposition prop:jh-normal-factors (Bir normal alt grubun ve bölümünün çarpanları)
+::: proposition prop:jh-normal-factors (Bir normal alt grubun ve bölüm grubunun çarpanları)
 $N$, sonlu bir $G$ grubunun normal alt grubu olsun. $G$'nin bileşim çarpanları, $N$'nin bileşim çarpanlarıyla $G/N$'nin bileşim çarpanlarının, katlılıklarıyla sayılmış birleşimidir.
 :::
 
@@ -23,7 +23,7 @@ $G$ ve $H$ sonlu gruplar olmak üzere $G \times H$'nin bileşim çarpanları, $G
 :::
 
 ::: proof
-$(g, h) \mapsto h$ izdüşümü, $G \times H$'den $H$'ye çekirdeği $G \times \{e\}$ olan bir homomorfizmadır (@sec:sdp-external). Yani $G \times \{e\}$ normaldir, $G$'ye izomorftur ve bölüm, birinci izomorfizma teoremine (@thm:hom-first-isomorphism) göre $H$'ye izomorftur. @prop:jh-normal-factors önermesini uygulayın.
+$(g, h) \mapsto h$ izdüşümü, $G \times H$'den $H$'ye çekirdeği $G \times \{e\}$ olan bir homomorfizmadır (@sec:sdp-external). Yani $G \times \{e\}$ normaldir, $G$'ye izomorftur ve bölüm grubu, birinci izomorfizma teoremine (@thm:hom-first-isomorphism) göre $H$'ye izomorftur. @prop:jh-normal-factors önermesini uygulayın.
 :::
 
 ## Devirli gruplar
@@ -37,7 +37,7 @@ tane bileşim serisi vardır. $n = 60 = 2^2 \cdot 3 \cdot 5$ için bu $4!/(2! \,
 ::: example ex:jh-s4 ($S_4$'ün bileşim serileri)
 @fig:jh-s4-series şu bileşim serisini gösterir:
 $$ S_4 \supseteq A_4 \supseteq V \supseteq \langle (1\ 2)(3\ 4) \rangle \supseteq \{e\} , $$
-burada $V = \{e, (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3)\}$'dir. $A_4$'ün $S_4$ içindeki indeksi 2'dir, $V$ grubu $A_4$ içinde normaldir (@ex:alt-classes-a4) ve bölümün mertebesi 3'tür, son iki adımın indeksi 2'dir. $S_4$'ün bileşim çarpanları $\mathbb{Z}/2, \mathbb{Z}/3, \mathbb{Z}/2, \mathbb{Z}/2$'dir. @sec:jh-series kısmındaki program, $S_4$'ün tek maksimal normal alt grubunun $A_4$ olduğunu, $A_4$'ün tek maksimal normal alt grubunun da $V$ olduğunu bulur. Yani $S_4$'ün tam üç bileşim serisi vardır, $V$'nin mertebesi 2 olan her alt grubu için bir tane.
+burada $V = \{e, (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3)\}$'dir. $A_4$'ün $S_4$ içindeki indeksi 2'dir, $V$ grubu $A_4$ içinde normaldir (@ex:alt-classes-a4) ve bölüm grubunun mertebesi 3'tür, son iki adımın indeksi 2'dir. $S_4$'ün bileşim çarpanları $\mathbb{Z}/2, \mathbb{Z}/3, \mathbb{Z}/2, \mathbb{Z}/2$'dir. @sec:jh-series kısmındaki program, $S_4$'ün tek maksimal normal alt grubunun $A_4$ olduğunu, $A_4$'ün tek maksimal normal alt grubunun da $V$ olduğunu bulur. Yani $S_4$'ün tam üç bileşim serisi vardır, $V$'nin mertebesi 2 olan her alt grubu için bir tane.
 :::
 
 ::: figure fig:jh-s4-series {fig=a3-jh-s4-series width=0.9}
@@ -59,7 +59,7 @@ biçiminde, $|G_i| = p^{n-i}$ olan normal alt grupları vardır. Özellikle $G$'
 :::
 
 ::: proof
-$n$ üzerinden tümevarım kullanırız. $n = 0$ için ispatlanacak bir şey yoktur. $n \geq 1$ olsun. $Z(G)$ merkezinin birden fazla elemanı vardır (@prop:act-p-group-center) ve mertebesi $p$'nin bir kuvvetidir, bu yüzden Cauchy teoremine (@thm:act-cauchy) göre mertebesi $p$ olan bir $z$ elemanı vardır. $N = \langle z \rangle$ alt grubu $G$ içinde normaldir, çünkü $z$ her elemanla yer değiştirir. $G/N$ bölümünün mertebesi $p^{n-1}$'dir. Tümevarım hipotezine göre $|Q_i| = p^{n-1-i}$ olan $G/N = Q_0 \supseteq \dots \supseteq Q_{n-1} = \{N\}$ normal alt grupları vardır. Karşılık teoremine göre, $N$'yi içeren ve $G$ içinde normal olan bir $G_i$ alt grubu için $Q_i = G_i/N$ olur ve $|G_i| = p \cdot |Q_i| = p^{n-i}$ bulunur. $G_n = \{e\}$ alın. Her çarpanın mertebesi $p$'dir, yani $\mathbb{Z}/p$'dir ve bu basittir.
+$n$ üzerinden tümevarım kullanırız. $n = 0$ için ispatlanacak bir şey yoktur. $n \geq 1$ olsun. $Z(G)$ merkezinin birden fazla elemanı vardır (@prop:act-p-group-center) ve mertebesi $p$'nin bir kuvvetidir, bu yüzden Cauchy teoremine (@thm:act-cauchy) göre mertebesi $p$ olan bir $z$ elemanı vardır. $N = \langle z \rangle$ alt grubu $G$ içinde normaldir, çünkü $z$ her elemanla değişmelidir. $G/N$ bölüm grubunun mertebesi $p^{n-1}$'dir. Tümevarım hipotezine göre $|Q_i| = p^{n-1-i}$ olan $G/N = Q_0 \supseteq \dots \supseteq Q_{n-1} = \{N\}$ normal alt grupları vardır. Karşılık teoremine göre, $N$'yi içeren ve $G$ içinde normal olan bir $G_i$ alt grubu için $Q_i = G_i/N$ olur ve $|G_i| = p \cdot |Q_i| = p^{n-i}$ bulunur. $G_n = \{e\}$ alın. Her çarpanın mertebesi $p$'dir, yani $\mathbb{Z}/p$'dir ve bu basittir.
 :::
 
 Mertebesi 8 olan $D_4$ için ispat, merkez olan $\langle r^2 \rangle$'den başlar ve @fig:jh-p-group-series içindeki seriyi verebilir. Üç adımın hepsi yalnızca kendinden önceki terimde değil, $D_4$ içinde de normaldir.
