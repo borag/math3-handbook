@@ -63,7 +63,7 @@ $$ h(f(x)) = g^{k+1}\big( h_0( f^{-k-1}(f(x)) ) \big) = g\big( g^k( h_0( f^{-k}(
 İkinci durum, $f^{-1}$ ve $g^{-1}$ için birinci durumdur.
 :::
 
-İspat, bir eşlenikliğin ne kadar serbest olduğunu gösterir: $[x_0, f(x_0)]$ temel bölgesi üzerindeki $h_0$ keyfidir. Bu yüzden $f$ ve $g$ pürüzsüz olsa bile $h$'nin $a$ ve $b$ noktalarında türevlenebilir olması gerekmez.
+İspat, bir eşlenikliğin ne kadar serbest olduğunu gösterir: $[x_0, f(x_0)]$ temel bölgesi üzerindeki $h_0$ keyfîdir. Bu yüzden $f$ ve $g$ pürüzsüz olsa bile $h$'nin $a$ ve $b$ noktalarında türevlenebilir olması gerekmez.
 
 ::: theorem thm:sst-interval (Bir aralığın kararlı difeomorfizmaları)
 $f$, $[0, 1]$ aralığının, bütün sabit noktaları hiperbolik olan artan bir $C^1$ difeomorfizması olsun, yani her $p$ sabit noktasında $f'(p) \ne 1$ olsun. O zaman $f$ yapısal kararlıdır.

@@ -74,7 +74,7 @@ $$ w = dF(v - u, 0) + \big( dF(u, e) + z \big) = d(F_s)_p(v - u) + z' , \qquad z
 Bu her $w$ için geçerlidir, yani $F_s$, $p$ noktasında $Z$'ye transversaldır.
 :::
 
-Önerme $F$ bir batırma olduğunda uygulanır, çünkü bir batırma her altmanifolda transversaldır. Her pürüzsüz $f \colon M \to \mathbb{R}^k$ için $F(p, \mathbf{s}) = f(p) + \mathbf{s}$, $\mathbf{s} \in \mathbb{R}^k$, ailesi bir batırmadır. Bu yüzden $\mathbb{R}^k$'nin her gömülü $Z$ altmanifoldu için $f + \mathbf{s}$ ötelemesi hemen hemen her $\mathbf{s}$ için, özellikle keyfi küçük $\mathbf{s}$ için $Z$'ye transversaldır. @fig:pou-transverse içindeki parabol için $F(x, c) = (x, x^2 - c)$ bir batırmadır ve tek kötü parametre $c = 0$'dır.
+Önerme $F$ bir batırma olduğunda uygulanır, çünkü bir batırma her altmanifolda transversaldır. Her pürüzsüz $f \colon M \to \mathbb{R}^k$ için $F(p, \mathbf{s}) = f(p) + \mathbf{s}$, $\mathbf{s} \in \mathbb{R}^k$, ailesi bir batırmadır. Bu yüzden $\mathbb{R}^k$'nin her gömülü $Z$ altmanifoldu için $f + \mathbf{s}$ ötelemesi hemen hemen her $\mathbf{s}$ için, özellikle keyfî küçük $\mathbf{s}$ için $Z$'ye transversaldır. @fig:pou-transverse içindeki parabol için $F(x, c) = (x, x^2 - c)$ bir batırmadır ve tek kötü parametre $c = 0$'dır.
 
 ## Yaklaştırma: yalnızca ifade
 

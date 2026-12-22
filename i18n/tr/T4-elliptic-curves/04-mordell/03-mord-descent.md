@@ -40,7 +40,7 @@ Demek ki algoritma çalıştığı sürece $h(P_j)$ yükseklikleri kesin olarak 
 
 Şimdi zincir boyunca geri dönün. Her $P_j = Q_{i_j} + 2P_{j+1}$ eşitliğini bir öncekinde yerine koymak şunu verir:
 $$ P = Q_{i_0} + 2Q_{i_1} + 4Q_{i_2} + \dots + 2^{m-1}Q_{i_{m-1}} + 2^mP_m . $$
-Yani $P$, $Q_i$'ler ve $S$ tarafından üretilen alt grupta yer alır. $P$ keyfi olduğundan bunlar $\Gamma$'yı üretir. (a) gereğince $S$ sonludur, dolayısıyla $\Gamma$ sonlu üreteçlidir.
+Yani $P$, $Q_i$'ler ve $S$ tarafından üretilen alt grupta yer alır. $P$ keyfî olduğundan bunlar $\Gamma$'yı üretir. (a) gereğince $S$ sonludur, dolayısıyla $\Gamma$ sonlu üreteçlidir.
 :::
 
 $2\Gamma$'nın yan kümeleri bilindiğinde ispat yapıcıdır. $2P_{j+1} = P_j - Q_{i_j}$ olacak biçimde $P_{j+1}$'yi bulmak bir noktayı yarıya bölmek demektir. Bir eğri üzerinde bu, $x(P_{j+1})$ için dördüncü dereceden bir denklem çözmektir.

@@ -67,7 +67,7 @@ Hardy ve Littlewood [@hardylittlewood1930], bir ucu $x$ noktasında olan aralık
 :::
 
 ::: exercise exr:ldiff-vitali1908 {level=4 source=vitali1908}
-Vitali [@vitali1908], bir Vitali örtüsü için bir örtü teoremi ispatladı: $\mathcal{V}$, her $x \in E$ noktasının keyfi küçük uzunlukta $\mathcal{V}$ aralıkları içinde bulunduğu, pozitif uzunluklu kapalı aralıklardan oluşan bir ailedir. $E \subseteq \mathbb{R}$ sınırlı olsun. $\mathcal{V}$ içinde, $m(E \setminus \bigcup_k I_k) = 0$ olacak şekilde ayrık $I_1, I_2, \dots$ aralıkları olduğunu gösterin. $I_{k+1}$ aralığını, hâlâ mümkün olan en büyük uzunluğun yarısından büyük uzunlukta seçin ve $5 I_k$ aralıklarını kullanın.
+Vitali [@vitali1908], bir Vitali örtüsü için bir örtü teoremi ispatladı: $\mathcal{V}$, her $x \in E$ noktasının keyfî küçük uzunlukta $\mathcal{V}$ aralıkları içinde bulunduğu, pozitif uzunluklu kapalı aralıklardan oluşan bir ailedir. $E \subseteq \mathbb{R}$ sınırlı olsun. $\mathcal{V}$ içinde, $m(E \setminus \bigcup_k I_k) = 0$ olacak şekilde ayrık $I_1, I_2, \dots$ aralıkları olduğunu gösterin. $I_{k+1}$ aralığını, hâlâ mümkün olan en büyük uzunluğun yarısından büyük uzunlukta seçin ve $5 I_k$ aralıklarını kullanın.
 :::
 
 ::: exercise exr:ldiff-compute {level=2 compute=true}

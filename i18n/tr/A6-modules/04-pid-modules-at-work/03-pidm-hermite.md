@@ -109,7 +109,7 @@ $D = PAQ$, $A$'nın sıfırdan farklı köşegen elemanları $d_1, \dots, d_r$ o
 
 1. $Ax = b$ sisteminin ancak ve ancak $i \leq r$ için $d_i \mid c_i$ ve $r < i \leq m$ için $c_i = 0$ ise $R^n$ içinde çözümü vardır.
 2. Bu durumda çözümler şunlardır:
-$$ x = Q y, \qquad y = (c_1/d_1, \dots, c_r/d_r, t_{r+1}, \dots, t_n), \qquad t_{r+1}, \dots, t_n \in R \text{ keyfi} , $$ {#eq:pidm-solutions}
+$$ x = Q y, \qquad y = (c_1/d_1, \dots, c_r/d_r, t_{r+1}, \dots, t_n), \qquad t_{r+1}, \dots, t_n \in R \text{ keyfî} , $$ {#eq:pidm-solutions}
 yani çözümler $x_0 + Rq_{r+1} + \dots + Rq_n$ kümesini oluşturur; burada $x_0 = Q(c_1/d_1, \dots, c_r/d_r, 0, \dots, 0)$ ve $q_{r+1}, \dots, q_n$, $Q$'nun son $n - r$ sütunudur.
 3. Bu sütunlar, $\{x \in R^n : Ax = 0\}$ modülünün bir tabanını oluşturur.
 :::

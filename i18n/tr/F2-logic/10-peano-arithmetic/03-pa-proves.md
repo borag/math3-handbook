@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tümevarım şemasıyla, F1'de tümevarımla ispatlanan aritmetik yasaları $\mathsf{PA}$'nın teoremleri olur. Bunları $\mathsf{PA}$'nın keyfi bir $\mathfrak{M}$ modelinde ispatlarız, sonra @sec:pa-axioms içindeki gibi tamlık teoremini kullanırız. $\mathrm{I}_\varphi$ aksiyomunu uygulamak için, parametrelerin sabit değerleri için $\varphi(0)$'ı ve $\varphi(x)$'ten $\varphi(S(x))$'e geçiş adımını kontrol ederiz. Bir $\varphi$ formülü için, $\mathsf{PA}$ onun evrensel kapanışını türetiyorsa $\mathsf{PA} \vdash \varphi$ yazarız.
+Tümevarım şemasıyla, F1'de tümevarımla ispatlanan aritmetik yasaları $\mathsf{PA}$'nın teoremleri olur. Bunları $\mathsf{PA}$'nın keyfî bir $\mathfrak{M}$ modelinde ispatlarız, sonra @sec:pa-axioms içindeki gibi tamlık teoremini kullanırız. $\mathrm{I}_\varphi$ aksiyomunu uygulamak için, parametrelerin sabit değerleri için $\varphi(0)$'ı ve $\varphi(x)$'ten $\varphi(S(x))$'e geçiş adımını kontrol ederiz. Bir $\varphi$ formülü için, $\mathsf{PA}$ onun evrensel kapanışını türetiyorsa $\mathsf{PA} \vdash \varphi$ yazarız.
 
 ## Toplama ve çarpma yasaları
 

@@ -15,7 +15,7 @@ $Q$, $\mathbb{R}^n$ içinde bir kutu olsun ve $f \colon Q \to \mathbb{R}$ sürek
 ::: proof
 $Q$ kompakttır, bu yüzden $f$, @thm:extreme-value-rn gereğince $Q$ üzerinde sınırlıdır ve @thm:uniform-continuity-rn gereğince düzgün süreklidir. $\varepsilon > 0$ olsun ve $\lVert \mathbf{x} - \mathbf{y} \rVert < \delta$ koşulunu sağlayan, $Q$ içindeki bütün $\mathbf{x}, \mathbf{y}$ için $|f(\mathbf{x}) - f(\mathbf{y})| < \varepsilon$ olacak biçimde bir $\delta > 0$ seçin. $P$, alt kutularının çapı $\delta$'dan küçük olan bir bölüntü olsun. Her $R$ alt kutusu kompakttır, bu yüzden @thm:extreme-value-rn gereğince $R$ içinde $f(\mathbf{x}) = M_R(f)$ ve $f(\mathbf{y}) = m_R(f)$ olan $\mathbf{x}$ ve $\mathbf{y}$ noktaları vardır. Aralarındaki uzaklık $\delta$'dan küçüktür, bu yüzden $M_R(f) - m_R(f) < \varepsilon$ olur. Dolayısıyla
 $$ U(f, P) - L(f, P) = \sum_R \big( M_R(f) - m_R(f) \big) v(R) \le \varepsilon \sum_R v(R) = \varepsilon \, v(Q) , $$
-eşitsizliği @lem:mult-volume-sum gereğince geçerlidir. Küçük alt kutulu bölüntüler vardır: her kenarı $k$ eşit parçaya bölün ve $k$'yi $\operatorname{diam} Q / k < \delta$ olacak kadar büyük seçin. $\varepsilon$ keyfi olduğundan, @prop:mult-riemann-criterion gereğince $f$ integrallenebilirdir.
+eşitsizliği @lem:mult-volume-sum gereğince geçerlidir. Küçük alt kutulu bölüntüler vardır: her kenarı $k$ eşit parçaya bölün ve $k$'yi $\operatorname{diam} Q / k < \delta$ olacak kadar büyük seçin. $\varepsilon$ keyfî olduğundan, @prop:mult-riemann-criterion gereğince $f$ integrallenebilirdir.
 :::
 
 ::: lean thm:continuous-integrable-box
@@ -42,7 +42,7 @@ $f$ ve $g$, $Q$ kutusu üzerinde integrallenebilir olsun ve $c$ bir gerçek say�
 ::: proof
 1'den 3'e kadar olan maddelerin ispatları, aralıklar yerine alt kutular alınarak @thm:integral-properties teoremindeki ispatlardır. 4. madde, 2. maddeden ve @chk:mult-boxes içindeki 2. maddeden çıkar. 5. madde için $\varepsilon > 0$ olsun ve $U(f, P') - L(f, P') < \varepsilon$ olan bir $P'$ bölüntüsü seçin. @lem:mult-refinement gereğince $P'$ yerine onun $P$ ile ortak inceltmesini alabiliriz, yani $P'$ bölüntüsünü $P$'nin bir inceltmesi olarak alabiliriz. $P'$ bölüntüsünün, $P$'nin bir $R$ alt kutusu içinde kalan alt kutuları, $R$'nin bir $P'_R$ bölüntüsünü oluşturur ve
 $$ L(f, P') = \sum_R L(f, P'_R) , \qquad U(f, P') = \sum_R U(f, P'_R) . $$
-Her $U(f, P'_R) - L(f, P'_R)$ terimi en az 0'dır ve bu terimlerin toplamı $\varepsilon$'dan küçüktür, bu yüzden her terim $\varepsilon$'dan küçüktür ve $f$, $R$ üzerinde integrallenebilirdir. $\int_Q f$ ve $\sum_R \int_R f$ sayılarının ikisi de $L(f, P')$ ile $U(f, P')$ arasında yer alır, bu yüzden aralarındaki fark $\varepsilon$'dan küçüktür. $\varepsilon$ keyfi olduğundan bu sayılar eşittir.
+Her $U(f, P'_R) - L(f, P'_R)$ terimi en az 0'dır ve bu terimlerin toplamı $\varepsilon$'dan küçüktür, bu yüzden her terim $\varepsilon$'dan küçüktür ve $f$, $R$ üzerinde integrallenebilirdir. $\int_Q f$ ve $\sum_R \int_R f$ sayılarının ikisi de $L(f, P')$ ile $U(f, P')$ arasında yer alır, bu yüzden aralarındaki fark $\varepsilon$'dan küçüktür. $\varepsilon$ keyfî olduğundan bu sayılar eşittir.
 :::
 
 ::: pitfall pit:mult-bounded-needed

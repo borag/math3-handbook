@@ -54,7 +54,7 @@ Temel teoremin birinci biçimine (@thm:ftc-first) ve zincir kuralına göre $G'(
 
 $H$ için $h(t, x) = e^{-t^2 (1 + x^2)}/(1 + x^2)$ olsun. @thm:exp-derivative ve zincir kuralıyla şunlar bulunur:
 $$ \dot h(t, x) = -2t \, e^{-t^2 (1 + x^2)} , \qquad \ddot h(t, x) = \big( 4t^2 (1 + x^2) - 2 \big) e^{-t^2 (1 + x^2)} . $$
-$J = (-T, T)$ üzerinde ve $x \in [0, 1]$ için $\lvert \ddot h \rvert \le 8T^2 + 2$ olur, çünkü üstel çarpan en çok 1'dir. @lem:tech-differentiate-under lemmasının öbür varsayımları da sağlanır, çünkü $h$ ve $\dot h$ sürekli fonksiyonlardan kurulmuştur. $T$ keyfi olduğundan lemma her gerçek $t$ için şunu verir:
+$J = (-T, T)$ üzerinde ve $x \in [0, 1]$ için $\lvert \ddot h \rvert \le 8T^2 + 2$ olur, çünkü üstel çarpan en çok 1'dir. @lem:tech-differentiate-under lemmasının öbür varsayımları da sağlanır, çünkü $h$ ve $\dot h$ sürekli fonksiyonlardan kurulmuştur. $T$ keyfî olduğundan lemma her gerçek $t$ için şunu verir:
 $$ H'(t) = -2t \int_0^1 e^{-t^2} e^{-t^2 x^2} \, dx = -2 e^{-t^2} \int_0^1 t \, e^{-(tx)^2} \, dx = -2 e^{-t^2} \int_0^t e^{-u^2} \, du . $$
 Son adım, $t \ne 0$ için $u = tx$ değişken değiştirmesidir (@cor:ftc-linear-substitution). $t = 0$ için iki taraf da 0'dır. Böylece her $t$ için $G'(t) + H'(t) = 0$ olur ve @prop:zero-derivative-constant ile $G + H$ sabittir. $t = 0$ alınca şunu elde ederiz:
 $$ G(t) + H(t) = G(0) + H(0) = 0 + \int_0^1 \frac{dx}{1 + x^2} = \arctan 1 = \frac\pi4 , $$

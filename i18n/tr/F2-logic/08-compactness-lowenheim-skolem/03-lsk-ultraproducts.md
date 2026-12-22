@@ -93,7 +93,7 @@ $\varphi \to \psi$, $\varphi \leftrightarrow \psi$ ve $\forall y \, \varphi$ dur
 @fig:lsk-los-step içindeki resim durum 5'i gösterir. İspatta seçim yapılan tek yer burasıdır: her sütunda bir tanık seçilir ve bu, seçim aksiyomunun bir kullanımıdır.
 
 ::: figure fig:lsk-los-step {fig=f2-lsk-los-step width=0.9}
-Łoś teoreminde $\exists y \, \varphi$ adımı. $X = \| \exists y \, \varphi[\vec{a}] \|$ büyük kümesinin her $i$ sütununda bir $b(i)$ tanığı seçilir (dolu noktalar). $X$ dışında $b(i)$ keyfidir (boş noktalar). $\varphi$, $X$'in bütün sütunlarında doğru olduğundan ultraçarpımın $[b]$ elemanı, $[\vec{a}]$ ile birlikte $\varphi$'yi sağlar.
+Łoś teoreminde $\exists y \, \varphi$ adımı. $X = \| \exists y \, \varphi[\vec{a}] \|$ büyük kümesinin her $i$ sütununda bir $b(i)$ tanığı seçilir (dolu noktalar). $X$ dışında $b(i)$ keyfîdir (boş noktalar). $\varphi$, $X$'in bütün sütunlarında doğru olduğundan ultraçarpımın $[b]$ elemanı, $[\vec{a}]$ ile birlikte $\varphi$'yi sağlar.
 :::
 
 Bir $\mathfrak{B}^I / U$ ultrakuvveti için bir cümle ya bütün sütunlarda doğrudur ya da hiçbirinde. Dolayısıyla ultrakuvvet, tam olarak $\mathfrak{B}$'nin sağladığı cümleleri sağlar. @ex:lsk-ultrapower-n örneğinde $\mathfrak{M}$ ultrakuvveti, bütün sayı terimlerinin üstünde bir elemanı olan bir $\operatorname{Th}(\mathfrak{N})$ modelidir: hiçbir türetim ve kompaktlık kullanılmadan kurulmuş standart olmayan bir model.

@@ -41,7 +41,7 @@ $f$'nin integrallenebilir olduğu varsayımı atlanamaz: Dirichlet fonksiyonu he
 Lebesgue integralinin kurulduğu fonksiyonlar, N1'deki basamak fonksiyonlarıdır (@exr:ri-step-functions).
 
 ::: definition def:leb-step-function (Aralık üzerinde basamak fonksiyonu)
-Bir $\varphi \colon [a, b] \to \mathbb{R}$ fonksiyonu için, her açık $(x_{i-1}, x_i)$ parçasındaki bütün $x$ noktalarında $\varphi(x) = c_i$ olacak biçimde bir $a = x_0 < \dots < x_m = b$ bölüntüsü ve $c_1, \dots, c_m$ sayıları varsa, $\varphi$'ye $[a, b]$ üzerinde bir **aralık üzerinde basamak fonksiyonu** (step function on an interval) denir. $\varphi(x_i)$ değerleri keyfidir.
+Bir $\varphi \colon [a, b] \to \mathbb{R}$ fonksiyonu için, her açık $(x_{i-1}, x_i)$ parçasındaki bütün $x$ noktalarında $\varphi(x) = c_i$ olacak biçimde bir $a = x_0 < \dots < x_m = b$ bölüntüsü ve $c_1, \dots, c_m$ sayıları varsa, $\varphi$'ye $[a, b]$ üzerinde bir **aralık üzerinde basamak fonksiyonu** (step function on an interval) denir. $\varphi(x_i)$ değerleri keyfîdir.
 :::
 
 ::: lean def:leb-step-function

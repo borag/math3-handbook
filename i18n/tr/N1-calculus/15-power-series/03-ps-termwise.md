@@ -21,7 +21,7 @@ $x \ne 0$ için türev serisi $\frac1x \sum n c_n x^n$, integral serisi ise $x \
 $$ \rho = \limsup \sqrt[n]{|c_n|} , \qquad \limsup \sqrt[n]{n} \sqrt[n]{|c_n|} , \qquad \limsup \frac{\sqrt[n]{|c_n|}}{\sqrt[n]{n + 1}} . $$
 Burada @prop:seq-nth-root-n gereğince $\sqrt[n]{n} \to 1$'dir. Ayrıca $\sqrt[n]{n} \le \sqrt[n]{n + 1} \le \sqrt[n]{2} \sqrt[n]{n}$ olduğundan ve @prop:seq-root-of-constant gereğince $\sqrt[n]{2} \to 1$ olduğundan $\sqrt[n]{n + 1} \to 1$'dir.
 
-Şunu ispatlamak kalıyor: $u_n \ge 0$ ve $v_n \to 1$ ise $\limsup u_n v_n = \limsup u_n = \rho$. $0 < \varepsilon < 1$ olsun. Belli bir indisten itibaren $(1 - \varepsilon) u_n \le u_n v_n \le (1 + \varepsilon) u_n$ olur. Bu yüzden $\rho < \infty$ iken $(1 - \varepsilon)\rho \le \limsup u_n v_n \le (1 + \varepsilon)\rho$ elde edilir ve $\varepsilon$ keyfidir. $\rho = \infty$ iken soldaki eşitsizlik, ikisinin de $\infty$ olduğunu gösterir.
+Şunu ispatlamak kalıyor: $u_n \ge 0$ ve $v_n \to 1$ ise $\limsup u_n v_n = \limsup u_n = \rho$. $0 < \varepsilon < 1$ olsun. Belli bir indisten itibaren $(1 - \varepsilon) u_n \le u_n v_n \le (1 + \varepsilon) u_n$ olur. Bu yüzden $\rho < \infty$ iken $(1 - \varepsilon)\rho \le \limsup u_n v_n \le (1 + \varepsilon)\rho$ elde edilir ve $\varepsilon$ keyfîdir. $\rho = \infty$ iken soldaki eşitsizlik, ikisinin de $\infty$ olduğunu gösterir.
 :::
 
 ::: lean lem:ps-derived-radius

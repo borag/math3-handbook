@@ -85,7 +85,7 @@ Tersine, $G$ limitleri korusun ve çözüm kümesi koşulunu sağlasın; $\mathc
 3. $(E, x)$, $(X \downarrow G)$'de $(P, p)$'nin bütün endomorfizmalarının ortak eşitleyicisi olsun.
 4. @thm:aft-initial ispatı gereğince $(E, x)$, $(X \downarrow G)$'nin bir başlangıç nesnesidir.
 
-@lem:aft-comma-initial gereğince $(E, x)$, $X$'ten $G$'ye bir evrensel oktur. $X$ keyfi olduğundan, @thm:adj-universal-arrows gereğince $G$'nin bir sol eşleniği vardır.
+@lem:aft-comma-initial gereğince $(E, x)$, $X$'ten $G$'ye bir evrensel oktur. $X$ keyfî olduğundan, @thm:adj-universal-arrows gereğince $G$'nin bir sol eşleniği vardır.
 :::
 
 ::: lean thm:aft-general
@@ -103,7 +103,7 @@ Sol eşlenik izomorfizma farkıyla tektir (@thm:adj-unique), dolayısıyla sonu�
 
 $Q$, her alt kümesinin bir en büyük alt sınırı olan bir kısmi sıralı küme, $G \colon Q \to P$ de bir $P$ kısmi sıralı kümesine giden monoton bir fonksiyon olsun. Kategori olarak $Q$ tamdır ve $G$, ancak ve ancak bütün en büyük alt sınırları koruyorsa limitleri korur. Çözüm kümesi koşulu yukarıdaki birinci örnek gereğince sağlanır. Dolayısıyla @thm:aft-general, $G$'nin ancak ve ancak bütün en büyük alt sınırları koruyorsa bir sol eşleniği olduğunu söyler. İspat şunu verir:
 $$ F(x) = \bigwedge \{ y \in Q : x \le G(y) \} , $$
-yani $(x \downarrow G)$ virgül kategorisinin çarpımını, çünkü eşitleyici adımı hiçbir şey yapmaz. Bu, $P$ keyfi bir kısmi sıralı küme olmak üzere @prop:adj-galois-meets önermesidir. Bir uzayın kapalı kümelerinin bütün alt kümelerine içerme fonksiyonu için $F$, @fig:aft-general içindeki gibi kapanıştır.
+yani $(x \downarrow G)$ virgül kategorisinin çarpımını, çünkü eşitleyici adımı hiçbir şey yapmaz. Bu, $P$ keyfî bir kısmi sıralı küme olmak üzere @prop:adj-galois-meets önermesidir. Bir uzayın kapalı kümelerinin bütün alt kümelerine içerme fonksiyonu için $F$, @fig:aft-general içindeki gibi kapanıştır.
 
 ::: algorithm alg:aft-poset (Sonlu kısmi sıralı kümeler arasındaki bir fonksiyonun sol eşleniği, en büyük alt sınırlarla)
 1. her $x \in P$ için:

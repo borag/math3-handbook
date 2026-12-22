@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:sst-cat-map
 1. $A(0.3, 0.9) = (1.5, 1.2)$, yani $f_A(0.3, 0.9) = (0.5, 0.2)$. $A^{-1}(0.3, 0.9) = (-0.6, 1.5)$, yani $f_A^{-1}(0.3, 0.9) = (0.4, 0.5)$.
 2. $A^2 = \left(\begin{smallmatrix} 5 & 3 \\ 3 & 2 \end{smallmatrix}\right)$ ve $A^3 = \left(\begin{smallmatrix} 13 & 8 \\ 8 & 5 \end{smallmatrix}\right)$, yani $\det(A^3 - I) = 12 \cdot 4 - 8 \cdot 8 = -16$. $A^3$'ün izi $18 = \lambda^3 + \lambda^{-3}$ ve $18 - 2 = 16$'dır; @eq:sst-cat-count de bunu söyler.
-3. Hayır. Tek özdeğeri $1$'dir ve modülü $1$'dir. Dönüşüm $(x, y) \mapsto (x + y, y)$ olduğundan $f^k(x, y) = (x + ky, y)$ olur. Bir nokta, ancak ve ancak bir $k \ge 1$ için $ky \in \mathbb{Z}$ ise, yani $y$ rasyonel ise periyodiktir. $x$ keyfidir.
+3. Hayır. Tek özdeğeri $1$'dir ve modülü $1$'dir. Dönüşüm $(x, y) \mapsto (x + y, y)$ olduğundan $f^k(x, y) = (x + ky, y)$ olur. Bir nokta, ancak ve ancak bir $k \ge 1$ için $ky \in \mathbb{Z}$ ise, yani $y$ rasyonel ise periyodiktir. $x$ keyfîdir.
 :::
 
 ::: answer chk:sst-expanding
@@ -63,7 +63,7 @@ ardından yeniden $(1, 0)$ gelir. Yani asal periyot $10$'dur ve $G_5$'in $25$ no
 ::: solution exr:sst-linear-line
 1. $f'(x) = 1 + a(1 - 2x)$ ifadesi $1 - |a|$ ile $1 + |a|$ arasındadır, yani $f' > 0$. $f(0) = 0$ ve $f(1) = 1$ ile $f$, $[0, 1]$'in artan bir difeomorfizmasıdır. Sabit noktaları $a x(1 - x) = 0$ denklemini çözer; bunlar $0$ ve $1$'dir ve çarpanları $f'(0) = 1 + a$ ve $f'(1) = 1 - a$'dır.
 2. İki çarpan da $1$'den farklıdır, yani iki sabit nokta da hiperbolik olur ve @thm:sst-interval uygulanır. $a > 0$ için $(0, 1)$ üzerinde $f(x) > x$ olur, yani içerideki her yörünge, $f'(1) = 1 - a < 1$ olan çeken $1$ sabit noktasına doğru artar.
-3. $a = 0$ için $f$ birim dönüşümdür. Her nokta $1$ çarpanıyla sabittir, bu yüzden teorem uygulanmaz ve birim dönüşüm yapısal kararlı değildir: madde 1'deki dönüşümler ona keyfi olarak yakındır ve yalnızca iki sabit noktası vardır.
+3. $a = 0$ için $f$ birim dönüşümdür. Her nokta $1$ çarpanıyla sabittir, bu yüzden teorem uygulanmaz ve birim dönüşüm yapısal kararlı değildir: madde 1'deki dönüşümler ona keyfî olarak yakındır ve yalnızca iki sabit noktası vardır.
 :::
 
 ::: solution exr:sst-cat-period-two
@@ -75,7 +75,7 @@ ardından yeniden $(1, 0)$ gelir. Yani asal periyot $10$'dur ve $G_5$'in $25$ no
 ::: solution exr:sst-cubic
 1. $g_\varepsilon - f = -\varepsilon x$ ifadesinin $[-1, 1]$ üzerinde supremumu $|\varepsilon|$'dur ve türevi $-\varepsilon$'dur. Böylece $d_1(f, g_\varepsilon) = 2|\varepsilon|$.
 2. Sabit noktalar $x^3 = \varepsilon x$ denklemini çözer, yani $0$ ve $\pm\sqrt\varepsilon$'dir. $g_\varepsilon'(x) = 1 + 3x^2 - \varepsilon$ olduğundan çarpanlar $g_\varepsilon'(0) = 1 - \varepsilon \in (0, 1)$ ve $g_\varepsilon'(\pm\sqrt\varepsilon) = 1 + 2\varepsilon > 1$'dir. Üçü de hiperboliktir; $0$ çeker, $\pm\sqrt\varepsilon$ iter.
-3. $\varepsilon < 0$ için $x(x^2 - \varepsilon) = 0$ denkleminin yalnızca $0$ kökü vardır, çünkü $x^2 - \varepsilon > 0$. Böylece $g_\varepsilon$ dönüşümleri $f$'ye keyfi olarak yakındır; $\varepsilon < 0$ için $0$ yakınında bir sabit nokta, $\varepsilon > 0$ için $0$ merkezli, yarıçapı $\sqrt\varepsilon$'dan büyük her yuvarda üç sabit nokta vardır. @thm:sst-persistence teoremindeki hiçbir $r$ ve $\varepsilon$ seçimi bunların hepsi için yuvarda tek bir sabit nokta veremez. Hiperbolik olmayan bir sabit nokta yakınındaki sabit nokta sayısı kararlı değildir.
+3. $\varepsilon < 0$ için $x(x^2 - \varepsilon) = 0$ denkleminin yalnızca $0$ kökü vardır, çünkü $x^2 - \varepsilon > 0$. Böylece $g_\varepsilon$ dönüşümleri $f$'ye keyfî olarak yakındır; $\varepsilon < 0$ için $0$ yakınında bir sabit nokta, $\varepsilon > 0$ için $0$ merkezli, yarıçapı $\sqrt\varepsilon$'dan büyük her yuvarda üç sabit nokta vardır. @thm:sst-persistence teoremindeki hiçbir $r$ ve $\varepsilon$ seçimi bunların hepsi için yuvarda tek bir sabit nokta veremez. Hiperbolik olmayan bir sabit nokta yakınındaki sabit nokta sayısı kararlı değildir.
 :::
 
 ::: solution exr:sst-pendulum-connection

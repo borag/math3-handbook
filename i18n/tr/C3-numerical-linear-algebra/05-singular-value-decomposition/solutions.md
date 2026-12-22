@@ -81,7 +81,7 @@ Gram matrisi $A^{\mathsf T} A + \lambda^{2} I = V (\Sigma^{\mathsf T} \Sigma + \
 :::
 
 ::: solution exr:svdc-tsvd-min
-$y = V^{\mathsf T} x$ ve $c = U^{\mathsf T} b$ ile $\lVert A_k x - b \rVert^{2} = \sum_{i \le k} (\sigma_i y_i - c_i)^{2} + \sum_{i > k} c_i^{2}$ olur. En küçük yapan vektörlerde $i \le k$ için $y_i = c_i / \sigma_i$ ve $i > k$ için $y_i$ keyfidir. Böylece $x = x_k + w$ olur; burada $w$, $v_{k + 1}, \dots, v_n$ vektörlerinin gerdiği uzaydadır ve $\lVert x \rVert^{2} = \lVert x_k \rVert^{2} + \lVert w \rVert^{2}$.
+$y = V^{\mathsf T} x$ ve $c = U^{\mathsf T} b$ ile $\lVert A_k x - b \rVert^{2} = \sum_{i \le k} (\sigma_i y_i - c_i)^{2} + \sum_{i > k} c_i^{2}$ olur. En küçük yapan vektörlerde $i \le k$ için $y_i = c_i / \sigma_i$ ve $i > k$ için $y_i$ keyfîdir. Böylece $x = x_k + w$ olur; burada $w$, $v_{k + 1}, \dots, v_n$ vektörlerinin gerdiği uzaydadır ve $\lVert x \rVert^{2} = \lVert x_k \rVert^{2} + \lVert w \rVert^{2}$.
 :::
 
 ::: solution exr:svdc-chan

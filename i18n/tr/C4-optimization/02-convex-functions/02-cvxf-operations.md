@@ -54,7 +54,7 @@ $f(x, y)$, $\mathbb{R}^n \times \mathbb{R}^m$ üzerinde dışbükey olsun ve $g(
 ::: proof
 $x_1, x_2 \in \operatorname{dom} g$, $0 \le t \le 1$ ve $\varepsilon > 0$ olsun. $f(x_i, y_i) \le g(x_i) + \varepsilon$ olacak biçimde $y_1, y_2$ seçin. O zaman
 $$ g((1 - t) x_1 + t x_2) \le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \le (1 - t) g(x_1) + t g(x_2) + \varepsilon . $$
-$\varepsilon > 0$ keyfi olduğundan $g$, @eq:cvxf-convex eşitsizliğini sağlar. $x_1$ ya da $x_2$ noktası $\operatorname{dom} g$ içinde değilse eşitsizlik açıktır.
+$\varepsilon > 0$ keyfî olduğundan $g$, @eq:cvxf-convex eşitsizliğini sağlar. $x_1$ ya da $x_2$ noktası $\operatorname{dom} g$ içinde değilse eşitsizlik açıktır.
 :::
 
 Boş olmayan bir dışbükey $C$ kümesine olan uzaklık bir örnektir. $f(x, y) = \lVert x - y \rVert + \iota_C(y)$ fonksiyonu birlikte dışbükeydir ve $y$ üzerinden infimumu $d(x, C) = \inf_{y \in C} \lVert x - y \rVert$ olur. Bu yüzden $d(\cdot, C)$ dışbükeydir. $C$ kapalı olduğunda infimum, @thm:cvxs-projection içindeki $P_C(x)$ izdüşümünde alınır.
