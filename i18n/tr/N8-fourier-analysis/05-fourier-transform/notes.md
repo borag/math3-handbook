@@ -1,0 +1,23 @@
+---
+title: "Notlar"
+source: content/N8-fourier-analysis/05-fourier-transform/notes.md
+source_hash: "620da162"
+translator: agent:tr-claude-opus-5-6-2026-12
+reviewed_by: ""
+---
+
+## Tarihçe
+
+Fourier integrale, Théorie analytique de la chaleur'ün, ısının sonsuz bir doğruda ve sonsuz bir cisimde serbest hareketi üzerine olan IX. bölümünde ulaştı [@fourier1822]. 346\. maddede bir fonksiyonu $Q \cos qx$'in $q$ üzerinden bir integrali olarak yazdı ve $Q$'yu, büyük ölçüde @eq:ftr-riemann-sum eşitliğindeki gibi, integralin yerine $q$'ya göre küçük adımlı bir toplam koyarak buldu. Bu, bir çift fonksiyonu kosinüslerin iki katlı bir integrali olarak yazar (@exr:ftr-fourier-integral). Toplam ile integral arasındaki geçiş biçimseldi. Poisson, dalgalar üzerine 1816 tarihli incelemesinde, @exr:ftr-abel-inversion alıştırmasındaki araçla, yani $k \to 0$ olmak üzere bir $e^{-kq}$ çarpanıyla bir ispat verdi. Belirli integraller ve seriler üzerine 1823 tarihli incelemesi, @thm:ftr-inversion teoreminin ispatındaki gibi, $e^{-kq^2}$ çarpanıyla bir ispat ekledi [@poisson1823; @annaratone1997].
+
+Riemann, 1854 tarihli Habilitationsschrift'inde integrallenebilir bir fonksiyonun katsayılarının $0$'a yakınsadığını gösterdi [@riemann1867], Lebesgue de bunu kendi integraline genişletti [@lebesgue1906]; @thm:ftr-riemann-lebesgue iki adı da taşır. Wiener'in 1933 tarihli kitabı $L^1$ ve $L^2$ üzerindeki dönüşümü, Hermite fonksiyonları ve Tauber türü teoremlerle, sistemli biçimde geliştirdi [@wiener1933]. Bochner'in 1932 tarihli dersleri Fourier integrallerini pozitif tanımlı fonksiyonlarla ele aldı [@bochner1932]. Schwartz, $\mathcal{S}$ uzayını 1947-48 tarihli bir makalede tanıttı ve orada dönüşümün onu kendi üzerine götürdüğünü, dolayısıyla dualite yoluyla ılımlı distribüsyonlara genişlediğini ispatladı [@schwartz1948]. Théorie des distributions'un 1951 tarihli ikinci cildi, VII. bölümünde ikisini de ele alır [@schwartz1950].
+
+## Buradan nereye
+
+Bölüm 6, $\mathcal{S}(\mathbb{R}^n)$ üzerinde Plancherel teoremini çarpma formülüyle ispatlar ve dönüşümü $L^2(\mathbb{R}^n)$'nin üniter bir dönüşümüne genişletir. $1$, $-i$, $-1$ ve $i$ özdeğerleriyle Hermite fonksiyonlarını bulur. Bölüm 7, yamuk kuralının Kısım 5.4 ve 5.7'deki doğruluğunu açıklayan Poisson toplama formülünü ispatlar. Bölüm 8, bir ılımlı distribüsyonun dönüşümünü $\hat T(\varphi) = T(\hat\varphi)$ ile tanımlar ve temel çözümler bulur; bunlardan biri $\mathbb{R}^3$'te $1 - \Delta$ için $\frac{e^{-|x|}}{4\pi |x|}$'tir. Bölüm 11, @fig:ftr-dilation içindeki, bir fonksiyon ile dönüşümü arasındaki takası Heisenberg ve Hardy'nin belirsizlik ilkelerine dönüştürür ve Paley-Wiener teoremini ispatlar. Olasılık cildi P3, Kısım 5.8'in açıkladığı gibi, aynı dönüşümü karakteristik fonksiyon olarak kullanır.
+
+## Başka kitaplar
+
+[@steinshakarchi2003a, Bölüm 5 ve 6], $\mathbb{R}$ ve $\mathbb{R}^n$ üzerindeki dönüşümü Schwartz uzayı yoluyla, bu bölümün düzeyinde ele alır. [@katznelson2004, Bölüm VI], $L^1(\mathbb{R})$ üzerindeki dönüşümü toplanabilirlik çekirdekleriyle geliştirir. [@folland1999, Bölüm 8], ters çevirme teoremini, buradaki gibi, Gauss ortalamalarıyla ispatlar. [@steinweiss1971, Bölüm IV], radyal fonksiyonların dönüşümlerini Bessel fonksiyonlarıyla hesaplar; [@watson1922] ve [@olver2026, Bölüm 10], $J_\nu$ üzerine Kısım 5.7'de kullanılan olguları verir.
+
+Mathlib, sonlu boyutlu bir gerçek iç çarpım uzayı üzerindeki `f : V → E`'nin dönüşümü için `𝓕 f` yazar; `Real.fourier_eq`'in ifade ettiği gibi, çekirdek `Real.fourierChar` ile verilen `𝐞 (-⟪v, w⟫)`'dir [@mathlib2026]. Genel integral `VectorFourier.fourierIntegral`, sürekliliği `VectorFourier.fourierIntegral_continuous`'tur. @thm:ftr-riemann-lebesgue teoreminin sınırı `Real.norm_fourier_le_integral_norm`, limiti ise doğru üzerinde `Real.zero_at_infty_fourier`, genel durumda `tendsto_integral_exp_inner_smul_cocompact`'tır. Gauss fonksiyonu `fourierIntegral_gaussian`, `fourier_gaussian_pi` ve `fourier_gaussian_innerProductSpace`'tir. @prop:ftr-derivative önermesinin kuralları `Real.fourier_fderiv` ve `Real.fderiv_fourier`, evrişim teoremi `Real.fourier_mul_convolution_eq`'dir. Schwartz uzayı, `SchwartzMap.seminorm` yarı normları ve `schwartz_withSeminorms` ile birlikte `SchwartzMap`, dönüşüm `SchwartzMap.fourierTransformCLM`, evrişim kuralı `SchwartzMap.fourier_convolution`'dır. $\mathcal{S}$ üzerinde çarpma formülü `SchwartzMap.integral_fourier_mul_eq`'dir. Ters çevirme, süreklilik noktalarında `MeasureTheory.Integrable.fourierInv_fourier_eq`, sürekli $f$ için `Continuous.fourierInv_fourier_eq`'dir. Bu bölüm için bir Lean modülü `Math3/N8/Ch05FourierTransform.lean` olurdu.
