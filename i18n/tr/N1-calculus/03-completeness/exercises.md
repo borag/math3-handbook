@@ -67,7 +67,7 @@ Heron yinelemesini kesin kesirler üzerinde, elle ya da @sec:cpl-monotone içind
 ::: exercise exr:cpl-pell-recursion {level=2}
 $a_1 = 0$ ve $a_{n+1} = 1/(2 + a_n)$ olsun.
 
-1. $a_1$ ile $a_6$ arasındaki terimleri kesir olarak hesaplayın. Dizi monoton mudur?
+1. $a_1$'den $a_6$'ya kadar olan terimleri kesir olarak hesaplayın. Dizi monoton mudur?
 2. $0 \le a_n \le \tfrac12$ ve $n \ge 2$ için $\lvert a_{n+1} - a_n \rvert \le \tfrac14 \lvert a_n - a_{n-1} \rvert$ olduğunu gösterin.
 3. @prop:cpl-geometric-steps yardımıyla $(a_n)$ dizisinin yakınsadığını gösterin ve limitini bulun.
 :::
@@ -124,5 +124,5 @@ $[-1, 1]$ aralığındaki her $y$ sayısının $(\sin n)$ dizisinin bir alt dizi
 - Monoton yakınsaklık teoreminin $\mathbb{Q}$ içinde neden geçerli olmadığını bir arkadaşınıza açıklayın. Örnek olarak Heron'un $\tfrac32, \tfrac{17}{12}, \tfrac{577}{408}$ sayılarını kullanın.
 - Bileşik faiz $(1 + 1/n)^n$ ifadesini verir. Banka faizi her saniye eklerse ne ödeyeceğini ve tutarın neden sınırsız büyümediğini tartışın.
 - @thm:bolzano-weierstrass için ikiye bölmeyle yapılan ispat limiti hesaplamak için bir yöntem vermez. Böyle bir ispatın hesaplayan bir ispat kadar iyi olup olmadığını tartışın. Bir bilgisayar bu ispatı izleyebilir mi?
-- Bu bölümdeki tamlığın üç biçimini karşılaştırın: monoton yakınsaklık, Bolzano-Weierstrass ve Cauchy ölçütü. Aksiyom olarak hangisini seçerdiniz ve neden?
+- Tamlığın bu bölümdeki üç biçimini karşılaştırın: monoton yakınsaklık, Bolzano-Weierstrass ve Cauchy ölçütü. Aksiyom olarak hangisini seçerdiniz ve neden?
 - Küçük bir proje: $\sqrt{2}$ için Heron yinelemesini kayan noktalı sayılarla çalıştırın ve $x_n^2 - 2$ sapmasını izleyin. Kaç adımdan sonra düşmeyi bırakır ve neden?

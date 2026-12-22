@@ -54,7 +54,7 @@ Bir $F$ sıralı cisminin üstten sınırlı ve boş olmayan her alt kümesinin 
 $\mathbb{R}$ ile gösterilen **gerçek sayı** (real number) sistemi bir tam sıralı cisimdir. Elemanları gerçek sayılardır.
 :::
 
-Bu tanım, bu bölümde ispatlamadığımız iki olgu ister: bir tam sıralı cisim vardır ve herhangi iki tam sıralı cisim, elemanlarının adlandırılması farkıyla aynıdır. @sec:constructions-of-r bir tanesini $\mathbb{Q}$'dan kurar ve ikinci olguyu @prop:reals-unique-field olarak ifade eder. Bundan sonra $\mathbb{R}$ hakkında kullandığımız tek şey A1'den O4'e kadar olan aksiyomlar ve tamlıktır. Bu ciltteki gerçek sayılara dair her olgu, bunlardan çıkan bir teoremdir.
+Bu tanım, bu bölümde ispatlamadığımız iki olgu ister: bir tam sıralı cisim vardır ve herhangi iki tam sıralı cisim, elemanlarının yeniden adlandırılması farkıyla aynıdır. @sec:constructions-of-r bir tanesini $\mathbb{Q}$'dan kurar ve ikinci olguyu @prop:reals-unique-field olarak ifade eder. Bundan sonra $\mathbb{R}$ hakkında kullandığımız tek şey A1'den O4'e kadar olan aksiyomlar ve tamlıktır. Bu ciltteki gerçek sayılara dair her olgu, bunlardan çıkan bir teoremdir.
 
 Tamlık üst sınırlar için ifade edilmiştir ama alt sınırları bedavaya verir. Doğruyu 0 etrafında ters çevirin.
 

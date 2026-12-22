@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@lem:ri-lower-upper gereğince her üst toplam, bütün alt toplamlar kümesinin bir üst sınırıdır. Bu küme boş değildir, bu yüzden tamlık gereğince bir supremumu vardır ve bu supremum her üst toplamdan büyük değildir. Aynı biçimde bütün üst toplamlar kümesinin bir infimumu vardır.
+@lem:ri-lower-upper gereğince her üst toplam, bütün alt toplamlar kümesinin bir üst sınırıdır. Bu küme boş değildir, bu yüzden tamlık gereğince bir supremumu vardır ve bu supremum her üst toplamdan küçük ya da ona eşittir. Aynı biçimde bütün üst toplamlar kümesinin bir infimumu vardır.
 
 ::: definition def:ri-lower-upper-integral (Alt ve üst integral)
 $f$, $[a, b]$ üzerinde sınırlı olsun. $f$'nin $[a, b]$ üzerindeki **alt integral**i (lower integral) ve **üst integral**i (upper integral) şunlardır:
@@ -102,7 +102,7 @@ upper.Mul(upper, h)
 return lower, upper
 ```
 
-$[0, 1]$ üzerinde $x^2$ için program @ex:ri-squares içindeki kesin kesirleri verir. $n = 10$ için $L = \tfrac{57}{200} = 0.285$ ve $U = \tfrac{77}{200} = 0.385$ olur. $n = 1000$ için $L = 0.3328335$ ve $U = 0.3338335$ olur. Fark her $n$ için $\tfrac1n$'dir ve testler bunu $n \le 60$ için kontrol eder. Fark yavaş küçülür: doğru üç basamak daha için bin kat daha fazla parça gerekir. Bölüm 13 daha hızlı yöntemler bulur.
+$[0, 1]$ üzerinde $x^2$ için program @ex:ri-squares içindeki kesin kesirleri verir. $n = 10$ için $L = \tfrac{57}{200} = 0.285$ ve $U = \tfrac{77}{200} = 0.385$ olur. $n = 1000$ için $L = 0.3328335$ ve $U = 0.3338335$ olur. Fark her $n$ için $\tfrac1n$'dir ve testler bunu $n \le 60$ için kontrol eder. Fark yavaş küçülür: doğru üç basamak daha için parça sayısının bin katına çıkması gerekir. Bölüm 13 daha hızlı yöntemler bulur.
 
 ::: check chk:ri-definition
 1. $[a, b]$ üzerinde sınırlı olmayan bir fonksiyon, @def:riemann-integrable tanımına göre neden Riemann integrallenebilir değildir?

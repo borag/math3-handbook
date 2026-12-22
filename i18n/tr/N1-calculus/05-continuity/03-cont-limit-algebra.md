@@ -46,7 +46,7 @@ $x \to 0$ iken $\sqrt{1 + x} \to 1$ olduğunu bildiğimizde (aşağıdaki @ex:co
 4. Sonsuzda bir limit. $x \ne 0$ için
 $$ \frac{3x^2 + x}{x^2 + 5} = \frac{3 + 1/x}{1 + 5/x^2} , $$
 ve $x \to \infty$ iken $1/x \to 0$ olur. Kurallar $3/1 = 3$ limitini verir.
-5. Bir sıkıştırma. @ex:cont-sequential-no-limit içindeki Dirichlet fonksiyonu $D$ ile $x D(x)$ fonksiyonu, rasyonel $x$'te $x$, irrasyonel $x$'te 0'dır. $-|x| \le x D(x) \le |x|$ olduğundan ve $x \to 0$ iken $|x| \to 0$ olduğundan @prop:cont-squeeze, $\lim_{x \to 0} x D(x) = 0$ sonucunu verir. Oysa $D$'nin kendisinin 0'da limiti yoktur.
+5. Bir sıkıştırma. @ex:cont-sequential-no-limit içindeki $D$ Dirichlet fonksiyonu alınırsa $x D(x)$ fonksiyonunun değeri rasyonel $x$'te $x$, irrasyonel $x$'te 0'dır. $-|x| \le x D(x) \le |x|$ olduğundan ve $x \to 0$ iken $|x| \to 0$ olduğundan @prop:cont-squeeze, $\lim_{x \to 0} x D(x) = 0$ sonucunu verir. Oysa $D$'nin kendisinin 0'da limiti yoktur.
 :::
 
 Bilgisayar 3. örneğe başka bir açıdan bakar. `float64` aritmetiğinde $(\sqrt{1 + x} - 1)/x$ formülü $x = 10^{-6}$ için $0.49999987\dots$ verir, ama $x = 10^{-12}$ için $0.50004\dots$ ve $x = 10^{-16}$ için 0 verir. Nedeni sadeleşmedir: $\sqrt{1 + x}$ ve 1 sayıları hemen hemen bütün basamaklarında aynıdır ve çıkarma işlemi geriye yalnızca yuvarlama hatalarını bırakır. $1/(\sqrt{1 + x} + 1)$ biçiminde çıkarma yoktur ve tam duyarlıkla $0.5$ verir. Limit kesin sayılar hakkında bir önermedir; @exr:cont-cancellation bunu daha ayrıntılı inceler.

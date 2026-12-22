@@ -22,7 +22,7 @@ $f$, $[a, b]$ üzerinde sürekli ve $(a, b)$ üzerinde türevlenebilir olsun; $a
 @fig:mvt-rolle içinde teorem iki nokta verir.
 
 ::: figure fig:mvt-rolle {fig=n1-rolle width=0.8}
-$f(x) = 1 + \tfrac15 x(x - 2.6)(x - 4)$ fonksiyonunun $[0, 4]$ üzerindeki grafiği; $f(0) = f(4) = 1$. Rolle teoremi yatay teğetli en az bir nokta verir. Bu fonksiyonun iki noktası vardır: $1.03$ civarında bir yerel maksimum ve $3.37$ civarında bir yerel minimum. Teğet doğruları renkli olarak işaretlenmiştir.
+$f(x) = 1 + \tfrac15 x(x - 2.6)(x - 4)$ fonksiyonunun $[0, 4]$ üzerindeki grafiği; $f(0) = f(4) = 1$. Rolle teoremi yatay teğetli en az bir nokta verir. Bu fonksiyonun böyle iki noktası vardır: $1.03$ civarında bir yerel maksimum ve $3.37$ civarında bir yerel minimum. Teğet doğruları renkli olarak işaretlenmiştir.
 :::
 
 Teorem bütün varsayımlarına ihtiyaç duyar. $[-1, 1]$ üzerinde $|x|$ fonksiyonunun uçlardaki değerleri eşittir ama türevi $-1$ ya da $1$'dir ve hiçbir zaman 0 değildir; fonksiyon 0 noktasında türevlenebilir değildir. $[0, 1]$ üzerinde, $x < 1$ için $f(x) = x$ ve $f(1) = 0$ olan fonksiyon $(0, 1)$ üzerinde türevlenebilirdir ve $f' = 1$ olur; fonksiyon 1 noktasında sürekli değildir. Teorem bir $c$ noktasının var olduğunu söyler, ama nerede olduğunu söylemez. @fig:mvt-rolle içinde iki nokta bir ikinci dereceden denklemin kökleridir, ama çoğu fonksiyon için bunların bir formülü yoktur.

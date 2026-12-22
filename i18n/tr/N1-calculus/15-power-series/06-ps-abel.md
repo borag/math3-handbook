@@ -16,7 +16,7 @@ $$ \lim_{x \to 1^-} f(x) = s . $$
 ::: proof
 Seri $x = 1$ noktasında yakınsar, bu yüzden @lem:ps-domination ile $|x| < 1$ için mutlak yakınsar. $s_n = c_0 + \dots + c_n$ olsun ve $s_{-1} = 0$ alalım. Böylece her $n \ge 0$ için $c_n = s_n - s_{n-1}$ olur.
 
-Önce parçalı toplama yaparız. $|x| < 1$ ve $N \ge 1$ için
+Önce kısmi toplama yaparız. $|x| < 1$ ve $N \ge 1$ için
 $$ \sum_{n=0}^N c_n x^n = \sum_{n=0}^N s_n x^n - x \sum_{n=0}^{N-1} s_n x^n = (1 - x) \sum_{n=0}^{N-1} s_n x^n + s_N x^N . $$
 $(s_n)$ dizisi yakınsaktır, bu yüzden sınırlıdır: $|s_n| \le B$. O hâlde $\sum s_n x^n$ serisi, $\sum B |x|^n$ ile karşılaştırılarak mutlak yakınsar ve $s_N x^N \to 0$ olur. $N \to \infty$ yapalım:
 $$ f(x) = (1 - x) \sum_{n=0}^\infty s_n x^n . $$
@@ -58,11 +58,11 @@ $$ \frac{\pi}{4} = 4 \arctan \frac15 - \arctan \frac{1}{239} . $$ {#eq:ps-machin
 $x - x^3/3 + x^5/5 - \cdots$ serisinin 1, 3, 9 ve 21. dereceden kısmi toplamları ve $A(x) = \arctan x$ toplamı. $x = \frac15$ noktasında hepsi gözle $A$ ile uyuşur. $x = 1$ noktasında $\pi/4$'e yavaş yaklaşırlar, $|x| > 1$ için ise fonksiyondan uzaklaşıp salınırlar.
 :::
 
-$\arctan(1/m) = \sum_{k \ge 0} (-1)^k / \bigl((2k + 1) m^{2k+1}\bigr)$ olduğundan, $m = 5$ için her terim bir öncekinden yaklaşık $25$ kat, $m = 239$ için yaklaşık $57\,000$ kat küçüktür. Bilgisayar tam sayılarla çalışır: her şeyi $S = 10^{n + g}$ ile çarpar. Burada $n$ basamak sayısı, $g$ koruyucu basamak sayısıdır. Her terimi aşağı yuvarlar.
+$\arctan(1/m) = \sum_{k \ge 0} (-1)^k / \bigl((2k + 1) m^{2k+1}\bigr)$ olduğundan, $m = 5$ için her terim bir öncekinin yaklaşık $25$'te biri, $m = 239$ için yaklaşık $57\,000$'de biridir. Bilgisayar tam sayılarla çalışır: her şeyi $S = 10^{n + g}$ ile çarpar. Burada $n$ basamak sayısı, $g$ koruyucu basamak sayısıdır. Her terimi aşağı yuvarlar.
 
 ::: algorithm alg:machin (Machin formülüyle $\pi$ basamakları)
-1. basamak sayısı $n$ verilsin; $g = 10$ ve $S = 10^{n + g}$ olsun
-2. $m = 5$ ve $m = 239$ için
+1. girdi: basamak sayısı $n$; $g = 10$ ve $S = 10^{n + g}$ olsun
+2. $m = 5$ ve $m = 239$ için:
 3. | $t = \lfloor S/m \rfloor$, $a_m = 0$ ve $k = 0$ olsun
 4. | $t > 0$ olduğu sürece
 5. | | $a_m$'ye $(-1)^k \lfloor t/(2k + 1) \rfloor$ ekleyin
@@ -80,7 +80,7 @@ $\arctan(1/m) = \sum_{k \ge 0} (-1)^k / \bigl((2k + 1) m^{2k+1}\bigr)$ olduğund
 $u \ge 0$ ve $b, c \ge 1$ tam sayıları için $\lfloor \lfloor u/b \rfloor / c \rfloor = \lfloor u/(bc) \rfloor$ olur. Bu yüzden döngüde $t = \lfloor S/m^{2k+1} \rfloor$ olur ve 5. adımda eklenen sayı $\lfloor S/((2k + 1) m^{2k+1}) \rfloor$ olur. Bu sayı, $S \arctan(1/m)$ toplamının kesin terimi olan $S/((2k + 1) m^{2k+1})$ sayısının aşağı yuvarlanmış hâlidir ve hatası $[0, 1)$ aralığındadır. Döngü $t = 0$ olduğunda durur, yani $k = K_m$ için $S/m^{2k+1} < 1$ olduğunda. Serinin terimlerinin işareti sırayla değişir ve terimler azalır, bu yüzden @eq:ser-alternating-bound ile $K_m$ indisli terimden başlayan kuyruk, $K_m$ indisli terimin kendisinden küçüktür, o da 1'den küçüktür. Bunlar birlikte $|a_m - S \arctan(1/m)| < K_m + 1$ olur. @eq:ps-machin ile $S\pi = 16 S \arctan \frac15 - 4 S \arctan \frac{1}{239}$ olur, dolayısıyla $|P - S\pi| < E$ çıkar. $10^g$'ye bölün: $10^n \pi$ sayısı, $(P - E)/10^g$ ile $(P + E)/10^g$ arasında, ikisine de eşit olmadan yer alır. Böylece $\lfloor 10^n \pi \rfloor$, 9. adımdaki birbirine eşit iki tam kısım arasında kalır.
 :::
 
-Go dilindeki `ArctanInv` fonksiyonu, `math/big` tam sayılarıyla 3 ile 6 arasındaki adımların döngüsüdür.
+Go dilindeki `ArctanInv` fonksiyonu, `math/big` tam sayılarıyla 3. adımdan 6. adıma kadar olan adımların döngüsüdür.
 
 ```go file=examples/N1/machin/machin.go region=arctan
 m2 := big.NewInt(m * m)

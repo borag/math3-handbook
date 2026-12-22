@@ -29,7 +29,7 @@ $0 \neq 1$ olan iki elemanı, $+$ ve $\cdot$ adlı iki işlemi ve bir $<$ bağı
 
 A1 ile D arasındaki kurallar $F$'yi bir cisim yapar: toplama, çıkarma, çarpma ve bölme yapmanızı sağlar. O1 ile O4 arasındaki kurallar $F$'yi sıralı bir cisim yapar. $x + (-y)$ yerine $x - y$, $x y^{-1}$ yerine $x / y$, $y < x$ yerine $x > y$ ve “$x < y$ ya da $x = y$” yerine $x \le y$ yazarız. $x > 0$ ise $x$ sayısı pozitiftir, $x < 0$ ise negatiftir.
 
-Rasyonel sayılar $\mathbb{Q}$, olağan işlemler ve sıralamayla sıralı bir cisim oluşturur. Sonraki kısmın getirdiği gerçek sayılar cismi de öyledir. $1 + 1 = 0$ olan $\{0, 1\}$ kümesi bir cisimdir, ama @ex:reals-no-order ile gösterildiği gibi O1 ile O4'ü sağlayan bir sıralaması yoktur.
+Rasyonel sayılar $\mathbb{Q}$, olağan işlemler ve sıralamayla sıralı bir cisim oluşturur. Sonraki kısmın getirdiği gerçek sayılar cismi de öyledir. $1 + 1 = 0$ olan $\{0, 1\}$ kümesi bir cisimdir, ama @ex:reals-no-order ile gösterildiği gibi O1-O4 aksiyomlarını sağlayan bir sıralaması yoktur.
 
 ## Bunlardan çıkan kurallar
 
@@ -56,7 +56,7 @@ Sıralı bir cisimde, bütün $x, y, z$ için:
 :::
 
 ::: example ex:reals-no-order (Sıralaması olmayan bir cisim)
-$F = \{0, 1\}$ olsun ve $1 + 1 = 0$ olsun. $F$'nin O1 ile O4'ü sağlayan bir sıralaması olduğunu varsayın. @prop:reals-order-rules içindeki madde 3 $1 > 0$ verir. Sonra O3, $1 + 1 > 0 + 1 = 1 > 0$ verir, yani O2 ile $1 + 1 > 0$. Ama $1 + 1 = 0$ ve O1, $0 > 0$ olmasına izin vermez. Demek ki böyle bir sıralama yoktur. Aynı akıl yürütme, sıralı bir cisimde $1$, $1 + 1$, $1 + 1 + 1$ ve benzeri sayıların hepsinin farklı ve pozitif olduğunu gösterir. Yani sıralı bir cisim $\mathbb{N}$'nin, $\mathbb{Z}$'nin ve $\mathbb{Q}$'nun bir kopyasını içerir.
+$F = \{0, 1\}$ olsun ve $1 + 1 = 0$ olsun. $F$'nin O1-O4 aksiyomlarını sağlayan bir sıralaması olduğunu varsayın. @prop:reals-order-rules içindeki madde 3 $1 > 0$ verir. Sonra O3, $1 + 1 > 0 + 1 = 1 > 0$ verir, yani O2 ile $1 + 1 > 0$. Ama $1 + 1 = 0$ ve O1, $0 > 0$ olmasına izin vermez. Demek ki böyle bir sıralama yoktur. Aynı akıl yürütme, sıralı bir cisimde $1$, $1 + 1$, $1 + 1 + 1$ ve benzeri sayıların hepsinin farklı ve pozitif olduğunu gösterir. Yani sıralı bir cisim $\mathbb{N}$'nin, $\mathbb{Z}$'nin ve $\mathbb{Q}$'nun bir kopyasını içerir.
 :::
 
 ## Mutlak değer
@@ -69,7 +69,7 @@ $$ \lvert x \rvert = \begin{cases} x & \text{eğer } x \ge 0, \\ -x & \text{eğe
 $x$ ile $y$ arasındaki uzaklık $\lvert x - y \rvert$ sayısıdır.
 :::
 
-Böylece $\lvert 3 \rvert = 3$, $\lvert -3 \rvert = 3$ ve $\lvert 0 \rvert = 0$ olur. $-2$ ile $3$ arasındaki uzaklık $\lvert -2 - 3 \rvert = 5$ sayısıdır ve bu, birinden ötekine birim adımların sayısıdır. @fig:reals-abs-distance iki uzaklığı ve bir noktaya verilen bir uzaklıktan daha yakın noktaların kümesini çiziyor.
+Böylece $\lvert 3 \rvert = 3$, $\lvert -3 \rvert = 3$ ve $\lvert 0 \rvert = 0$ olur. $-2$ ile $3$ arasındaki uzaklık $\lvert -2 - 3 \rvert = 5$ sayısıdır ve bu, birinden ötekine giden birim adımların sayısıdır. @fig:reals-abs-distance iki uzaklığı ve bir noktaya verilen bir uzaklıktan daha yakın noktaların kümesini çiziyor.
 
 ::: figure fig:reals-abs-distance {fig=n1-abs-distance width=1}
 Uzaklık olarak mutlak değer. (a) $\lvert x - y \rvert$, hangi sırayla alınırsa alınsın, $x$'ten $y$'ye giden doğru parçasının uzunluğudur: $\lvert -2 - 3 \rvert = \lvert 3 - (-2) \rvert = 5$. (b) $\lvert x - 1 \rvert < 2$ olan $x$ noktaları, 1 çevresinde yarıçapı 2 olan, $-1$ ile $3$ arasındaki açık aralığı doldurur.

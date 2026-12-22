@@ -20,4 +20,4 @@ Bölüm 3, bir dizinin limitini bilmeden yakınsak olduğunu ispatlamayı göste
 
 ## Başka kitaplar
 
-[@abbott2015, Bölüm 2] aynı konuları pek çok iyi alıştırmayla işler ve sırası değiştirilmiş serilerle ilgili bir bilmeceyle başlar. [@spivak2008, Bölüm 22], fonksiyonların limitlerinden sonra dizileri ele alır ve uzun bir problem takımı verir. [@rudin1976, Bölüm 3], sonuçları metrik uzaylar için kısa ve eksiksiz biçimde verir. [@polya1972, Birinci Kısım], diziler üzerine daha zor problemlerden oluşan bir derlemedir ve @exr:seq-sine-iteration bunlardan biridir.
+[@abbott2015, Bölüm 2] aynı konuları pek çok iyi alıştırmayla işler ve sırası değiştirilmiş serilerle ilgili bir bilmeceyle başlar. [@spivak2008, Bölüm 22], fonksiyonların limitlerinden sonra dizileri ele alır ve uzun bir problem takımı verir. [@rudin1976, Bölüm 3], sonuçları metrik uzaylar için kısa ve eksiksiz biçimde verir. [@polya1972, Birinci Kesim], diziler üzerine daha zor problemlerden oluşan bir derlemedir ve @exr:seq-sine-iteration bunlardan biridir.

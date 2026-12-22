@@ -47,7 +47,7 @@ $$ f(x) = T_n(x) + o\big((x - a)^n\big) \quad \text{şu durumda: } x \to a . $$ 
 ::: proof
 $n$ üzerinden tümevarım kullanırız. $n = 1$ için ifade $f(x) - f(a) - f'(a)(x - a) = o(x - a)$ olur ve bu, $f'(a)$'nın tanımıdır.
 
-$n \ge 2$ olsun ve teorem $n - 1$ için, bütün fonksiyonlarda geçerli olsun. O zaman $f$, $I$ üzerinde türevlenebilirdir, $f'$ fonksiyonu $I$ üzerinde $n - 2$ kez türevlenebilirdir ve $(f')^{(n-1)}(a) = f^{(n)}(a)$ vardır. @eq:tay-polynomial denklemini terim terim türevleyin: $f$'nin $T_n$ polinomunun türevi, $f'$'nin $T_{n-1}$ polinomudur. Böylece $R_n' = f' - T_{n-1} f'$, $f'$'nin $n - 1$. mertebeden kalanıdır ve $n - 1$ için teorem $R_n'(t) = o\big((t - a)^{n-1}\big)$ verir.
+$n \ge 2$ olsun ve teorem $n - 1$ için, bütün fonksiyonlarda geçerli olsun. O zaman $f$, $I$ üzerinde türevlenebilirdir, $f'$ fonksiyonu $I$ üzerinde $n - 2$ kez türevlenebilirdir ve $(f')^{(n-1)}(a) = f^{(n)}(a)$ vardır. @eq:tay-polynomial eşitliğinin terim terim türevini alın: $f$'nin $T_n$ polinomunun türevi, $f'$'nin $T_{n-1}$ polinomudur. Böylece $R_n' = f' - T_{n-1} f'$, $f'$'nin $n - 1$. mertebeden kalanıdır ve $n - 1$ için teorem $R_n'(t) = o\big((t - a)^{n-1}\big)$ verir.
 
 $\varepsilon > 0$ olsun. $0 < |t - a| < \delta$ için $|R_n'(t)| \le \varepsilon |t - a|^{n-1}$ olacak biçimde $\delta > 0$ alın. $0 < |x - a| < \delta$ olsun. $R_n(a) = 0$ olduğundan @thm:mean-value, $a$ ile $x$ arasında, ikisinden de farklı ve $R_n(x) = R_n'(\xi)(x - a)$ eşitliğini sağlayan bir $\xi$ verir. O zaman
 $$ |R_n(x)| \le \varepsilon |\xi - a|^{n-1} |x - a| \le \varepsilon |x - a|^n . $$
@@ -63,7 +63,7 @@ $p$ ve $q$, derecesi en çok $n$ olan polinomlar olsun ve $x \to a$ iken $p(x) -
 :::
 
 ::: proof
-$p(x) - q(x) = \sum_{k=0}^{n} c_k (x - a)^k$ yazın ve bazı $c_k \ne 0$ olduğunu varsayın. $m$, $c_k \ne 0$ olan en küçük $k$ olsun. O zaman $x \to a$ iken şu geçerlidir:
+$p(x) - q(x) = \sum_{k=0}^{n} c_k (x - a)^k$ yazın ve en az bir $c_k \ne 0$ olduğunu varsayın. $m$, $c_k \ne 0$ olan en küçük $k$ olsun. O zaman $x \to a$ iken şu geçerlidir:
 $$ \frac{p(x) - q(x)}{(x - a)^m} = c_m + c_{m+1}(x - a) + \dots + c_n (x - a)^{n-m} \to c_m \ne 0 $$
 Ama sol taraf $(x - a)^{n-m} \big(p(x) - q(x)\big)/(x - a)^n$ ifadesidir ve bu 0'a yakınsar. Bu bir çelişkidir, dolayısıyla $p = q$ olur. İkinci ifade için, @thm:taylor-peano ve @prop:tay-o-rules gereğince $p - T_n = (f - T_n) - (f - p) = o\big((x - a)^n\big)$ olur.
 :::

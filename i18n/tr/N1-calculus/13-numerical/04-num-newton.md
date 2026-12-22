@@ -85,7 +85,7 @@ $$ \lvert x_n - p \rvert \le 2 \lvert x_{n+1} - x_n \rvert \qquad\text{ve}\qquad
 ::: algorithm alg:newton (Newton yöntemi)
 1. girdi: $f$ ve $f'$, bir $x$ başlangıç değeri, bir $\tau > 0$ toleransı ve bir $N$ adım sınırı
 2. $n = 1, 2, \ldots, N$ için:
-3. | $f'(x) = 0$ ise düz bir teğet olduğunu bildirin ve durun
+3. | $f'(x) = 0$ ise yatay bir teğet olduğunu bildirin ve durun
 4. | $y = x - f(x)/f'(x)$ ve $s = \lvert y - x \rvert$ olsun
 5. | $x = y$ olsun
 6. | $s \le \tau$ ise $x$ değerini döndürün
@@ -116,7 +116,7 @@ for n = 1; n <= maxSteps; n++ {
 Köke uzakken Newton yöntemi, @fig:num-newton-failures ile gösterildiği gibi, başarısız olabilir. (a) durumunda yineleme, $-1.769$ kökünden uzakta 0 ile 1'i sonsuza kadar tekrarlar. (c) durumunda küpkök fonksiyonu $N(x) = -2x$ verir, bu yüzden her adım, $f'$ türevinin tanımlı olmadığı 0 köküne olan uzaklığı iki katına çıkarır.
 
 ::: figure fig:num-newton-failures {fig=n1-newton-failures width=0.9}
-Newton yönteminin üç başarısızlığı. (a) Bir çevrim: $x^3 - 2x + 2$ için adımlar 0'dan 1'e ve tekrar 0'a gider. (b) Neredeyse düz bir teğet: $x^3 - x - 1$ için $0.5$ noktasından atılan adım $-5$ noktasına düşer. (c) Kaçış: küpkök fonksiyonu için $1, -2, 4$ yinelemeleri 0 kökünden uzaklaşır.
+Newton yönteminin üç başarısızlığı. (a) Bir çevrim: $x^3 - 2x + 2$ için adımlar 0'dan 1'e ve tekrar 0'a gider. (b) Neredeyse yatay bir teğet: $x^3 - x - 1$ için $0.5$ noktasından atılan adım $-5$ noktasına düşer. (c) Kaçış: küpkök fonksiyonu için $1, -2, 4$ yinelemeleri 0 kökünden uzaklaşır.
 :::
 
 Katlı bir kök yöntemi yavaşlatır. $f(x) = (x - 1)^2$ için $f'(1) = 0$ ve $N(x) = x - (x - 1)/2 = (x + 1)/2$ olur. $x_0 = 2$ noktasından yinelemeler $2, 1.5, 1.25, 1.125$ olur: hata her adımda yarıya iner. Bu, oranı $\tfrac12$ olan doğrusal yakınsamadır ve ikiye bölme yönteminden daha iyi değildir.

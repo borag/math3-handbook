@@ -15,7 +15,7 @@ $$ \big( e^{P(x)} y \big)' = e^{P(x)} \big( y' + p(x) y \big) . $$
 Yani @eq:ode-linear denkleminin sol tarafı $e^{P(x)}$ ile çarpıldığında $e^{P} y$ ifadesinin türevi olur. $e^{P(x)}$ çarpanı bir **integrasyon çarpanı**dır (integrating factor).
 
 ::: theorem thm:linear-first-order (Birinci mertebeden doğrusal denklemler)
-$p$ ve $q$, bir $I$ aralığında sürekli olsun, $x_0 \in I$ ve $y_0 \in \mathbb{R}$ olsun ve $P(x) = \int_{x_0}^x p(t)\,dt$ olsun. $y' + p(x)y = q(x)$, $y(x_0) = y_0$ problemi $I$ üzerinde tek bir çözümü vardır ve bu çözüm şudur:
+$p$ ve $q$, bir $I$ aralığında sürekli olsun, $x_0 \in I$ ve $y_0 \in \mathbb{R}$ olsun ve $P(x) = \int_{x_0}^x p(t)\,dt$ olsun. $y' + p(x)y = q(x)$, $y(x_0) = y_0$ probleminin $I$ üzerinde tek bir çözümü vardır ve bu çözüm şudur:
 $$ y(x) = e^{-P(x)} \left( y_0 + \int_{x_0}^x e^{P(t)} q(t)\,dt \right) . $$ {#eq:ode-linear-solution}
 :::
 
@@ -46,7 +46,7 @@ $Ce^{-x}$ terimi başlangıç değerini hatırlar ve sönümlenir. $x$ birkaç b
 $y(0) = -2, -1, 0, 1, 2$ için $[0, 12]$ üzerinde $y' + y = \sin x$ denkleminin çözümleri ve $\tfrac12(\sin x - \cos x)$ periyodik çözümü (renkli). Bir çözüm ile periyodik çözüm arasındaki fark $Ce^{-x}$'tir, bu yüzden bütün eğriler renkli eğriye yaklaşır.
 :::
 
-Bu türden bir model, sıcaklığı $y$, dış sıcaklığı bir gecikmeyle izleyen, güneşin ısıttığı bir odadır. Bir başkası, sıcaklığı $A$ olan bir odadaki cisim için Newton'un soğuma yasası $T' = -k(T - A)$ denklemidir (@exr:ode-cooling).
+Bu türden bir model, güneşin ısıttığı bir odadır: odanın $y$ sıcaklığı dış sıcaklığı bir gecikmeyle izler. Bir başkası, sıcaklığı $A$ olan bir odadaki cisim için Newton'un soğuma yasası $T' = -k(T - A)$ denklemidir (@exr:ode-cooling).
 
 ::: check chk:ode-linear
 1. $y' + 2y = 4$, $y(0) = 0$ problemini çözün.

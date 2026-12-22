@@ -54,7 +54,7 @@ $0 \le t \le 2.5$ için $(0, 0)$ noktasından $(1.25, 2.5)$ noktasına giden $t 
 $g(x) = x$ için teorem, ortalama değer teoremidir. Teoremi, ortalama değer teoremini $f$'ye ve $g$'ye ayrı ayrı uygulayarak ispatlayamayız: bu, genelde farklı olan iki nokta $c_1$ ve $c_2$ verir ve @exr:mvt-cauchy-practice bir örnek gösterir. Cauchy'nin biçimi, @sec:mvt-lhopital kısmındaki L'Hôpital kuralının aracıdır.
 
 ::: check chk:mvt-mean-value
-1. $x^3$ fonksiyonunun $[0, 3]$ üzerinde ortalama değer teoreminin verdiği bütün $c$ noktalarını bulun.
+1. $[0, 3]$ üzerinde $x^3$ fonksiyonu için ortalama değer teoreminin verdiği bütün $c$ noktalarını bulun.
 2. Ortalama değer teoremini kullanarak $x > 0$ için $\sqrt{1 + x} < 1 + \tfrac x2$ olduğunu ispatlayın.
 3. Bir araba 70 dakikada 100 kilometre gidiyor. Belli bir anda hızının saatte 85 kilometrenin üstünde olduğunu ispatlayın.
 :::

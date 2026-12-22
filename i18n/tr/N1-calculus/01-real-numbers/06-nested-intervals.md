@@ -55,7 +55,7 @@ Aynı biçimde $t = \inf_m b_m$ sayısı her $I_n$ aralığındadır ve $s$, $\{
 3. Rasyonel aralıklar: @alg:reals-bisection-sqrt içindeki ikiye bölme aralıkları $\mathbb{Q}$ içinde alınırsa, $\mathbb{Q}$ içinde iç içe kapalı ve sınırlı aralıklardır. $\mathbb{R}$ içindeki tek ortak noktaları $\sqrt{2}$'dir, bu yüzden $\mathbb{Q}$ içinde ortak noktaları yoktur. Özellik $\mathbb{Q}$ içinde sağlanmaz, çünkü ispattaki supremum orada var olmayabilir.
 :::
 
-Üçüncü madde, iç içe aralık özelliğinin tamlığın bir biçimi olduğunu gösterir. @exr:reals-nested-implies-complete tersini ispatlar: iç içe aralık özelliğini sağlayan ve Arşimet özelliği olan bir sıralı cisim tamdır. Bu özellik varken ikiye bölme yöntemi, $n = 2$ durumunda @thm:reals-nth-root için ikinci bir ispat verir. $\sqrt{x}$ için ikiye bölme aralıkları iç içedir ve $(b - a)/2^k$ uzunlukları her $\varepsilon$ sayısından küçük olur, bu yüzden aralıklar tek bir $y$ noktasında kesişir. @exr:reals-bisection-proof $y^2 = x$ olduğunu gösterir.
+Üçüncü madde, iç içe aralık özelliğinin tamlığın bir biçimi olduğunu gösterir. @exr:reals-nested-implies-complete karşıtını ispatlar: iç içe aralık özelliğini sağlayan ve Arşimet özelliği olan bir sıralı cisim tamdır. Bu özellik varken ikiye bölme yöntemi, $n = 2$ durumunda @thm:reals-nth-root için ikinci bir ispat verir. $\sqrt{x}$ için ikiye bölme aralıkları iç içedir ve $(b - a)/2^k$ uzunlukları her $\varepsilon$ sayısından küçük olur, bu yüzden aralıklar tek bir $y$ noktasında kesişir. @exr:reals-bisection-proof $y^2 = x$ olduğunu gösterir.
 
 ## Ondalık gösterim
 
@@ -68,7 +68,7 @@ ve $[D_k, D_k + 10^{-k}]$ aralıkları iç içedir, çünkü $k + 1$ ondalık ba
 Tersine, her $d_0 . d_1 d_2 \dots$ basamak listesi bir gerçek sayının ondalık gösterimidir: $D_k = d_0 . d_1 \dots d_k$ olmak üzere $[D_k, D_k + 10^{-k}]$ aralıkları iç içedir, çünkü $D_{k+1} + 10^{-(k+1)} \le D_k + 10^{-k}$ olur ($d_{k+1}$ en çok 9'dur). Böylece @prop:reals-nested-intervals gereğince tek bir noktada kesişirler. İki liste aynı noktayı verebilir: $0.999\dots$ için aralıklar $[0.9, 1]$, $[0.99, 1]$, $[0.999, 1]$ ve böyle devam eder ve tek ortak noktaları 1'dir. Yani $0.999\dots = 1$ ve yukarıdaki kesme kuralı $1.000\dots$ gösterimini seçer.
 
 ::: example ex:reals-decimal-intervals (1/7 sayısının ondalık basamakları)
-$x = 1/7$ için ilk kesmeler $D_1 = 0.1$, $D_2 = 0.14$, $D_3 = 0.142$, $D_4 = 0.1428$ olur, çünkü $10^4/7 = 1428.57\dots$. Basamaklar 6 basamaklık bir periyotla tekrar eder: $1/7 = 0.142857\,142857\dots$. F1, Bölüm 11, her rasyonel sayının ondalık basamaklarının sonunda tekrar ettiğini gösterir. Dolayısıyla hiç tekrar etmeyen bir ondalık gösterim irrasyonel bir sayıdır. Her blokta bir 0 daha olan $0.101001000100001\dots$ bir örnektir.
+$x = 1/7$ için ilk kesmeler $D_1 = 0.1$, $D_2 = 0.14$, $D_3 = 0.142$, $D_4 = 0.1428$ olur, çünkü $10^4/7 = 1428.57\dots$. Basamaklar 6 basamaklık bir periyotla tekrar eder: $1/7 = 0.142857\,142857\dots$. F1, Bölüm 11, her rasyonel sayının ondalık basamaklarının bir yerden sonra tekrar ettiğini gösterir. Dolayısıyla hiç tekrar etmeyen bir ondalık gösterim irrasyonel bir sayıdır. Her blokta bir 0 daha olan $0.101001000100001\dots$ bir örnektir.
 :::
 
 ::: check chk:nested-intervals

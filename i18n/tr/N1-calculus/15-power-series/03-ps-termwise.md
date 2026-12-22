@@ -40,7 +40,7 @@ $|x_0| < R$ olan bir $x_0$ seçin ve $|x_0| < r < R$ olacak şekilde bir $r$ al�
 Türev serisi yine yarıçapı $R$ olan bir kuvvet serisidir, bu yüzden teorem ona yeniden uygulanabilir.
 
 ::: corollary cor:ps-smooth (Kuvvet serileri pürüzsüzdür)
-$f(x) = \sum c_n x^n$ serisinin yarıçapı $R > 0$ olsun. O zaman $f$, $(-R, R)$ üzerinde her mertebeden türevi vardır, bu yüzden her $k$ için $C^k$ sınıfındandır (@def:class-ck) ve şu eşitlik geçerlidir:
+$f(x) = \sum c_n x^n$ serisinin yarıçapı $R > 0$ olsun. O zaman $f$'nin $(-R, R)$ üzerinde her mertebeden türevi vardır, bu yüzden her $k$ için $C^k$ sınıfındandır (@def:class-ck) ve şu eşitlik geçerlidir:
 $$ f^{(k)}(x) = \sum_{n=k}^\infty n(n - 1) \cdots (n - k + 1) \, c_n x^{n-k} . $$
 Özel olarak $f^{(k)}(0) = k! \, c_k$ olur, yani
 $$ c_k = \frac{f^{(k)}(0)}{k!} \qquad\text{şu değerler için: } k = 0, 1, 2, \dots $$ {#eq:ps-coefficient}

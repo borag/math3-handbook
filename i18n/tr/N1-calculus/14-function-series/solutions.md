@@ -37,7 +37,7 @@ olduğundan yakınsaklık düzgündür. @thm:uniform-limit-integral gereğince i
 ::: answer chk:fs-m-test
 1. Her $x \in \mathbb{R}$ için $0 < \dfrac{1}{k^2 + x^2} \le \dfrac{1}{k^2}$ olur ve $\sum 1/k^2$, @prop:p-series gereğince yakınsar. M-testi $\mathbb{R}$ üzerinde düzgün yakınsaklığı verir. Her terim süreklidir, bu yüzden toplam @cor:fs-termwise gereğince her $[a, b]$ üzerinde, dolayısıyla $\mathbb{R}$ üzerinde süreklidir.
 2. $M_k = 1/k^2$ ile @eq:fs-m-tail, $\sum_{k > 10} 1/k^2$ sınırını verir. $\dfrac{1}{k^2} < \dfrac{1}{k - 1} - \dfrac1k$ olduğundan toplam teleskopik biçimde $\tfrac{1}{10}$'dan küçük olur. Yani her $x \in [-1, 1]$ için $|f(x) - s_{10}(x)| < 0.1$ olur.
-3. $[-\tfrac12, \tfrac12]$ üzerinde evet: $|x^k/k| \le 2^{-k} = M_k$ ve $\sum 2^{-k}$ yakınsar. $[-1, 1]$ üzerinde hayır: mümkün olan en küçük $M_k$, $\sup_{[-1, 1]} |x^k/k| = 1/k$ değeridir ve $\sum 1/k$ ıraksar. Seri $x = 1$'de bile ıraksar.
+3. $[-\tfrac12, \tfrac12]$ üzerinde evet: $|x^k/k| \le 2^{-k} = M_k$ ve $\sum 2^{-k}$ yakınsar. $[-1, 1]$ üzerinde hayır: mümkün olan en küçük $M_k$, $\sup_{[-1, 1]} |x^k/k| = 1/k$ değeridir ve $\sum 1/k$ ıraksar. Üstelik seri $x = 1$'de ıraksar.
 :::
 
 ::: answer chk:fs-nowhere-differentiable
@@ -172,5 +172,5 @@ $\varepsilon > 0$ olsun ve $\lVert f_n - f \rVert < \varepsilon/(3(b - a))$ olac
 :::
 
 ::: hint exr:fs-weierstrass-nowhere
-Süreklilik, $M_k = a^k$ ile M-testinden çıkar. $x$'teki türev için $m$ sabitleyin, $\alpha_m$ tam sayısını $b^m x - \alpha_m \in [-\tfrac12, \tfrac12)$ olacak şekilde alın ve $x$'teki $W$ değerini $y_m = (\alpha_m \pm 1)/b^m$'deki değerle karşılaştırın. Toplamı $k = m$'de ayırın. $k < m$ olan terimler, @thm:mean-value gereğince, en fazla $\pi a^m b^m/(ab - 1)$ çarpı $|y_m - x|$ kadar değişir. $k \ge m$ için $b$ tek olduğundan $\cos(b^k \pi y_m) = -(-1)^{\alpha_m}$ olur, yani bu terimlerin hepsi aynı işaretlidir ve bunların ilki tek başına en az $\tfrac23 a^m b^m$ çarpı $|y_m - x|$ verir. $ab > 1 + \tfrac{3\pi}{2}$ koşulu ikinci kısmın ağır basmasını sağlar; iki taraftaki eğimlerin işaretleri zıttır ve sınırsız büyür [@duboisreymond1875].
+Süreklilik, $M_k = a^k$ ile M-testinden çıkar. $x$'teki türev için $m$ sabitleyin, $\alpha_m$ tam sayısını $b^m x - \alpha_m \in [-\tfrac12, \tfrac12)$ olacak şekilde alın ve $x$'teki $W$ değerini $y_m = (\alpha_m \pm 1)/b^m$'deki değerle karşılaştırın. Toplamı $k = m$'de ayırın. $k < m$ olan terimler, @thm:mean-value gereğince, en fazla $\pi a^m b^m/(ab - 1)$ çarpı $|y_m - x|$ kadar değişir. $k \ge m$ için $b$ tek olduğundan $\cos(b^k \pi y_m) = -(-1)^{\alpha_m}$ olur, yani bu terimlerin hepsi aynı işaretlidir ve bunların ilki tek başına en az $\tfrac23 a^m b^m$ çarpı $|y_m - x|$ verir. $ab > 1 + \tfrac{3\pi}{2}$ koşulu ikinci parçanın ağır basmasını sağlar; iki taraftaki eğimlerin işaretleri zıttır ve sınırsız büyür [@duboisreymond1875].
 :::

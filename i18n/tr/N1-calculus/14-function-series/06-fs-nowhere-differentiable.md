@@ -9,7 +9,7 @@ reviewed_by: ""
 $|x|$ fonksiyonu süreklidir ve 0'da türevi yoktur. $|x| + |x - 1| + |x - 2|$ gibi ötelenmiş kopyaları toplamak daha çok köşe verir, ama köşelerin sayısı sonludur. On dokuzuncu yüzyılın ortasına kadar birçok matematikçi, sürekli bir fonksiyonun çoğu noktada türevinin olduğuna inanıyordu. Weierstrass 1872'de bir karşı örnek verdi: her adımda daha hızlı ve daha küçük olan kosinüs dalgalarından oluşan bir serinin toplamı. @fig:fs-weierstrass-function onun kısmi toplamlarını gösteriyor.
 
 ::: figure fig:fs-weierstrass-function {fig=n1-weierstrass-function width=1}
-Weierstrass fonksiyonunun $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ kısmi toplamları, $[0, 2]$ üzerinde. (a) İlk 1 (noktalı), 2 (kesikli) ve 3 (düz) terimin toplamları. Her yeni terim, yarı yükseklikte üç kat daha fazla dalga ekler. (b) İlk 6 terimin toplamı. Kalan terimlerin toplamı en çok $2^{-6} + 2^{-7} + \cdots = 2^{-5}$ eder, bu yüzden bu grafik $W$'nin grafiğine $0.032$'den daha yakındır.
+Weierstrass fonksiyonunun $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ kısmi toplamları, $[0, 2]$ üzerinde. (a) İlk 1 (noktalı), 2 (kesikli) ve 3 (düz) terimin toplamları. Her yeni terim, yarı yükseklikte üç katı kadar dalga ekler. (b) İlk 6 terimin toplamı. Kalan terimlerin toplamı en çok $2^{-6} + 2^{-7} + \cdots = 2^{-5}$ eder, bu yüzden bu grafik $W$'nin grafiğine $0.032$'den daha yakındır.
 :::
 
 $M_k = 2^{-k}$ ile M-testi, $W$'nin sürekli olduğunu hemen gösterir. Türevinin olmadığının ispatı daha zordur (@exr:fs-weierstrass-nowhere). Aynı sonucu, kosinüs yerine bir testere dişinden kurulan bir fonksiyon için ispatlıyoruz. Orada eğimleri saymak kolaydır. $s(x)$, $x$'ten en yakın tam sayıya olan uzaklık olsun. Yani $[0, \tfrac12]$ üzerinde $s(x) = x$, $[\tfrac12, 1]$ üzerinde $s(x) = 1 - x$ ve $s(x + 1) = s(x)$. $m$ bir tam sayı olmak üzere her $[\tfrac m2, \tfrac{m+1}2]$ aralığında $s$ doğrusaldır ve eğimi $1$ ya da $-1$'dir.
@@ -28,7 +28,7 @@ Terimler $0 \le s(2^k x)/2^k \le 2^{-k-1}$ eşitsizliğini sağlar ve $\sum_{k \
 :::
 
 ::: figure fig:fs-blancmange {fig=n1-blancmange width=1}
-Takagi fonksiyonu. (a) @eq:fs-takagi serisinin ilk 1, 2 ve 3 teriminin toplamları $T_1$, $T_2$ ve $T_3$ (kesikli, noktalı, nokta-çizgili) ve $T$ (düz). Her kısmi toplam kırık bir çizgidir; köşeler hiç bitmez. (b) $T$'nin $[\tfrac14, \tfrac12]$ üzerindeki grafiği. Orada $t \in [0, 1]$ için $T(\tfrac14 + \tfrac t4) = \tfrac12 + \tfrac14 T(t)$ olur, bu yüzden pencere, $\tfrac12$ yüksekliğindeki kesikli doğru üzerinde, dörtte bir yüksekliğinde bütün grafiğin bir kopyasını taşır.
+Takagi fonksiyonu. (a) @eq:fs-takagi serisinin ilk 1, 2 ve 3 teriminin toplamları $T_1$, $T_2$ ve $T_3$ (kesikli, noktalı, nokta-çizgili) ve $T$ (düz). Her kısmi toplam kırık bir çizgidir; köşeler hiç bitmez. (b) $T$'nin $[\tfrac14, \tfrac12]$ üzerindeki grafiği. Orada $t \in [0, 1]$ için $T(\tfrac14 + \tfrac t4) = \tfrac12 + \tfrac14 T(t)$ olur, bu yüzden pencere, $\tfrac12$ yüksekliğindeki kesikli doğru üzerinde, bütün grafiğin dörtte bir yükseklikte bir kopyasını taşır.
 :::
 
 $T$'nin türevi olmadığını göstermek için kirişlerin eğimlerini karşılaştırırız. Uçları $x$'in iki yanında bulunan bir kirişin eğimi, türevlenebilir bir fonksiyon için $f'(x)$'e yakındır.

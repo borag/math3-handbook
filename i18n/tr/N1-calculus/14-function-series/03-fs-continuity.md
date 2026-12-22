@@ -30,9 +30,9 @@ $D$ üzerinde sürekli $f_n$ fonksiyonları, $D$ üzerinde sürekli olmayan bir 
 Düzgün olsaydı, limit @thm:uniform-limit-continuous ile sürekli olurdu.
 :::
 
-Örneğin $[-1, 1]$ üzerinde $f_n(x) = 1/(1 + nx^2)$, 0 noktasında 1'e, başka yerlerde 0'a yakınsar, bu yüzden yakınsaklık düzgün değildir. Sonucun tersi yanlıştır. @ex:fs-uniform içindeki $h_n$ tümsekleri süreklidir, sürekli limitleri 0'dır ve yakınsaklık düzgün değildir.
+Örneğin $[-1, 1]$ üzerinde $f_n(x) = 1/(1 + nx^2)$, 0 noktasında 1'e, başka yerlerde 0'a yakınsar, bu yüzden yakınsaklık düzgün değildir. Sonucun karşıtı yanlıştır. @ex:fs-uniform içindeki $h_n$ tümsekleri süreklidir, sürekli limitleri 0'dır ve yakınsaklık düzgün değildir.
 
-Kapalı ve sınırlı bir aralıkta bir ek koşul tersini verir: dizi her noktada monoton olmalıdır. Örnek olarak polinomları şöyle tanımlayın:
+Kapalı ve sınırlı bir aralıkta bir ek koşul karşıtını verir: dizi her noktada monoton olmalıdır. Örnek olarak polinomları şöyle tanımlayın:
 $$ p_0(x) = 0 , \qquad p_{n+1}(x) = p_n(x) + \tfrac12\big(x - p_n(x)^2\big) . $$ {#eq:fs-sqrt-iteration}
 Böylece $p_1(x) = x/2$ ve $p_2(x) = x - x^2/8$ olur. $x \in [0, 1]$ için $0 \le p_n(x) \le p_{n+1}(x) \le \sqrt x$ olduğunu iddia ediyoruz. $0 \le p_n(x) \le \sqrt x$ olduğunu varsayın. O zaman $x - p_n(x)^2 \ge 0$ olur, dolayısıyla $p_{n+1}(x) \ge p_n(x)$ olur ve şu eşitsizlik sağlanır:
 $$ \sqrt x - p_{n+1}(x) = \big(\sqrt x - p_n(x)\big)\Big(1 - \tfrac12\big(\sqrt x + p_n(x)\big)\Big) \ge 0 , $$

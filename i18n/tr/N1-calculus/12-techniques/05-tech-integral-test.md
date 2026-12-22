@@ -39,7 +39,7 @@ Teorem, her $m$ tam sayısı için $[m, \infty)$ üzerindeki $f$ ve $\sum_{k \ge
 
 ::: example ex:tech-p-series-real (Kuvvetlerin ve logaritmaların serileri)
 1. $p > 0$ gerçek sayısı için $x^{-p}$ fonksiyonu $[1, \infty)$ üzerinde azalır. @ex:tech-power-integrals ve teorem gereğince $\sum_{k=1}^\infty k^{-p}$ ancak ve ancak $p > 1$ ise yakınsar. $p \le 0$ için terimler 0'a yakınsamaz. Bu, her gerçek $p$ için @prop:p-series sonucudur.
-2. $f(x) = \frac{1}{x \ln x}$ fonksiyonu $[2, \infty)$ üzerinde azalır. $u = \ln x$ değişken değiştirmesi $\int_2^b \frac{dx}{x \ln x} = \ln \ln b - \ln \ln 2$ verir ve bu sonsuza ıraksar. Bu yüzden $\sum_{k \ge 2} \frac{1}{k \ln k}$ ıraksar, oysa terimleri harmonik serininkilerden büyüyen $\ln k$ çarpanı oranında küçüktür.
+2. $f(x) = \frac{1}{x \ln x}$ fonksiyonu $[2, \infty)$ üzerinde azalır. $u = \ln x$ değişken değiştirmesi $\int_2^b \frac{dx}{x \ln x} = \ln \ln b - \ln \ln 2$ verir ve bu sonsuza ıraksar. Bu yüzden $\sum_{k \ge 2} \frac{1}{k \ln k}$ ıraksar, oysa terimleri, harmonik serinin terimlerinin giderek büyüyen $\ln k$ çarpanına bölünmüş hâlidir.
 3. $f(x) = \frac{1}{x (\ln x)^2}$ için aynı değişken değiştirme $\int_2^b f = \frac{1}{\ln 2} - \frac{1}{\ln b} \to \frac{1}{\ln 2}$ verir. Bu yüzden $\sum_{k \ge 2} \frac{1}{k (\ln k)^2}$ yakınsar.
 :::
 

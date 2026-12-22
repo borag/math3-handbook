@@ -53,7 +53,7 @@ $$ \int_1^x \ln t \, dt = \big[ t \ln t \big]_1^x - \int_1^x t \cdot \frac1t \, 
 :::
 
 ::: pitfall pit:tech-different-forms
-İki yöntem birbirinden farklı görünen ters türevler verebilir. $2 \sin x \cos x$ için, $g = \sin$ ile kural 3 $\sin^2 x$ verir, $g = \cos$ ile kural 3 ise $-\cos^2 x$ verir. İkisi de doğrudur. Aralarındaki fark $\sin^2 x + \cos^2 x = 1$ sabitidir (@prop:sin-sq-add-cos-sq) ve @prop:antiderivatives-differ-by-constant bunun böyle olması gerektiğini söyler. Hata aramadan önce iki cevabın bir sabitle farklı olup olmadığına bakın.
+İki yöntem birbirinden farklı görünen ters türevler verebilir. $2 \sin x \cos x$ için, $g = \sin$ ile kural 3 $\sin^2 x$ verir, $g = \cos$ ile kural 3 ise $-\cos^2 x$ verir. İkisi de doğrudur. Aralarındaki fark $\sin^2 x + \cos^2 x = 1$ sabitidir (@prop:sin-sq-add-cos-sq) ve @prop:antiderivatives-differ-by-constant bunun böyle olması gerektiğini söyler. Hata aramadan önce iki cevabın bir sabit kadar farklı olup olmadığına bakın.
 :::
 
 ## Ters türevi için formül olmayan fonksiyonlar

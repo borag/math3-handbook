@@ -101,7 +101,7 @@ $n$ üzerinden tümevarımla ispatlayın. $\binom nk + \binom n{k-1} = \binom{n+
 $f$, $a$ noktasında türevlenebilir olsun.
 
 1. $h \to 0$ iken $\big(f(a + h) - f(a - h)\big)/(2h) \to f'(a)$ olduğunu ispatlayın. $|x|$ fonksiyonuyla, bu limitin $f$ fonksiyonunun türevlenebilir olmadığı bir noktada da var olabileceğini gösterin.
-2. $x_n < a < y_n$ olsun ve $x_n \to a$, $y_n \to a$ olsun. $\big(f(y_n) - f(x_n)\big)/(y_n - x_n) \to f'(a)$ olduğunu ispatlayın. Bölümü, $a$ noktasındaki iki fark bölümünün ağırlıklı ortalaması olarak yazın.
+2. $x_n < a < y_n$ olsun ve $x_n \to a$, $y_n \to a$ olsun. $\big(f(y_n) - f(x_n)\big)/(y_n - x_n) \to f'(a)$ olduğunu ispatlayın. Bu oranı, $a$ noktasındaki iki fark bölümünün ağırlıklı ortalaması olarak yazın.
 3. Madde 2'nin $a < x_n < y_n$ olduğunda geçersiz olabileceğini gösterin. 0 noktasına yakın uygun noktalarda $f(0) = 0$ olan $f(x) = x^2 \sin(1/x)$ fonksiyonunu ve Bölüm 16'daki $\sin$ fonksiyonunu kullanın.
 :::
 

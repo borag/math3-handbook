@@ -62,7 +62,7 @@ $$ L(f, P) \le L(f, P') \le U(f, P') \le U(f, P) . $$
 ::: proof
 Ortadaki eşitsizlik, $P'$ için @eq:ri-sum-bounds ifadesinin bir parçasıdır. Dıştaki ikisi için önce $P'$ bölüntüsünün $P$'den bir nokta fazla olduğunu varsayalım: $x_{k-1} < y < x_k$ olan bir $y$ noktası. $P$'nin $k$-inci dışındaki bütün parçaları $P'$'nin de parçalarıdır ve iki toplamda aynı terimleri verir. $P$'nin $k$-inci parçası, $P'$'nin $[x_{k-1}, y]$ ve $[y, x_k]$ olmak üzere iki parçası olur. $M'$ ve $M''$, $f$'nin bu iki parça üzerindeki supremumları olsun. İki parçanın her biri $[x_{k-1}, x_k]$ aralığının bir alt kümesidir ve bir alt kümenin supremumu kümenin supremumundan büyük olamaz, dolayısıyla $M' \le M_k$ ve $M'' \le M_k$ olur. Buradan şu elde edilir:
 $$ M'(y - x_{k-1}) + M''(x_k - y) \le M_k (y - x_{k-1}) + M_k (x_k - y) = M_k \Delta x_k , $$
-dolayısıyla $U(f, P') \le U(f, P)$ olur. En büyük alt sınırlar için aynı biçimde $m' \ge m_k$ ve $m'' \ge m_k$ olur ve $L(f, P') \ge L(f, P)$ bulunur.
+dolayısıyla $U(f, P') \le U(f, P)$ olur. İnfimumlar için aynı biçimde $m' \ge m_k$ ve $m'' \ge m_k$ olur ve $L(f, P') \ge L(f, P)$ bulunur.
 
 Genel bir inceltme sonlu sayıda noktayı birer birer ekler. Her adım iki eşitsizliği de korur, bu yüzden eklenen noktaların sayısı üzerinden tümevarımla eşitsizlikler $P'$ için de geçerlidir.
 :::

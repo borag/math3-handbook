@@ -130,5 +130,5 @@ $(a + h)^n$ ifadesini binom teoremiyle açın. Mutlak değerlerin çift serisini
 :::
 
 ::: hint exr:ps-tauber
-$s_N = \sum_{n \le N} c_n$ olsun. O zaman $s_N - f(x) = \sum_{n \le N} c_n (1 - x^n) - \sum_{n > N} c_n x^n$. Birinci toplam için $1 - x^n \le n(1 - x)$ eşitsizliğini, ikinci toplamda büyük $n$ için $|c_n| \le \varepsilon/n$ eşitsizliğini kullanın ve $x = 1 - \frac1N$ koyun. $n c_n \to 0$ olduğundan $\frac1N \sum_{n \le N} n |c_n|$ ortalaması 0'a yakınsar. Madde 2 için $n$ bir tam kare iken $c_n = \frac1n$, diğer durumlarda $c_n = 0$ alın.
+$s_N = \sum_{n \le N} c_n$ olsun. O zaman $s_N - f(x) = \sum_{n \le N} c_n (1 - x^n) - \sum_{n > N} c_n x^n$. Birinci toplam için $1 - x^n \le n(1 - x)$ eşitsizliğini, ikinci toplamda büyük $n$ için $|c_n| \le \varepsilon/n$ eşitsizliğini kullanın ve $x = 1 - \frac1N$ koyun. $n c_n \to 0$ olduğundan $\frac1N \sum_{n \le N} n |c_n|$ ortalaması 0'a yakınsar. Alıştırmanın ikinci yarısı için $n$ bir tam kare iken $c_n = \frac1n$, diğer durumlarda $c_n = 0$ alın.
 :::

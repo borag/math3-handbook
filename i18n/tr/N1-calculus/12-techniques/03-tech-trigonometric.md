@@ -38,16 +38,16 @@ Aynı adımlar $[0, x]$ üzerinde uygulanırsa $\frac12 e^x (\sin x - \cos x)$ t
 
 ## x = sin θ değişken değiştirmesi
 
-Yarıçapı 1 olan dairenin dörtte birinin alanı $\int_0^1 \sqrt{1 - x^2} \, dx$ olur ve bunun $\pi/4$ olması gerekir. İntegrandın tablodaki hiçbir ters türevi yoktur. $x = \sin \theta$ değişken değiştirmesi karekökü ortadan kaldırır, çünkü $1 - \sin^2 \theta = \cos^2 \theta$ olur. @fig:tech-trig-substitution bunun arkasındaki üçgeni gösterir.
+Yarıçapı 1 olan diskin dörtte birinin alanı $\int_0^1 \sqrt{1 - x^2} \, dx$ olur ve bunun $\pi/4$ olması gerekir. İntegrandın tablodaki hiçbir ters türevi yoktur. $x = \sin \theta$ değişken değiştirmesi karekökü ortadan kaldırır, çünkü $1 - \sin^2 \theta = \cos^2 \theta$ olur. @fig:tech-trig-substitution bunun arkasındaki üçgeni gösterir.
 
 ::: figure fig:tech-trig-substitution {fig=n1-trig-substitution width=1}
-(a) Birim çember üzerindeki $(\cos \theta, \sin \theta)$ noktası, $\theta = 0.7$ için. Hipotenüsü 1 olan dik üçgende $\theta$'nın karşısındaki kenar $x = \sin \theta \approx 0.644$, öbür kenar $\sqrt{1 - x^2} = \cos \theta \approx 0.765$ olur. (b) Dörtte bir daire, $[0, 1]$ üzerinde $\sqrt{1 - x^2}$ eğrisinin altındaki bölge olarak. Alanı $\int_0^1 \sqrt{1 - x^2} \, dx = \pi/4 \approx 0.785$ olur.
+(a) Birim çember üzerindeki $(\cos \theta, \sin \theta)$ noktası, $\theta = 0.7$ için. Hipotenüsü 1 olan dik üçgende $\theta$'nın karşısındaki kenar $x = \sin \theta \approx 0.644$, öbür kenar $\sqrt{1 - x^2} = \cos \theta \approx 0.765$ olur. (b) Çeyrek disk, $[0, 1]$ üzerinde $\sqrt{1 - x^2}$ eğrisinin altındaki bölge olarak. Alanı $\int_0^1 \sqrt{1 - x^2} \, dx = \pi/4 \approx 0.785$ olur.
 :::
 
-::: example ex:tech-quarter-disk (Dörtte bir dairenin alanı)
-@thm:substitution sonucunu $[0, \pi/2]$ üzerinde $g(\theta) = \sin \theta$ ve $[0, 1]$ üzerinde $f(x) = \sqrt{1 - x^2}$ ile uygulayın. $g$ fonksiyonunun türevi sürekli olan $\cos$ fonksiyonudur, $[0, \pi/2]$ aralığını $[0, 1]$ içine gönderir ve $g(0) = 0$, $g(\pi/2) = 1$ olur. $[0, \pi/2]$ üzerinde kosinüs negatif değildir (@prop:elem-periodic), dolayısıyla $\sqrt{1 - \sin^2 \theta} = \cos \theta$ olur. Böylece şunu buluruz:
+::: example ex:tech-quarter-disk (Çeyrek diskin alanı)
+@thm:substitution sonucunu $[0, \pi/2]$ üzerinde $g(\theta) = \sin \theta$ ve $[0, 1]$ üzerinde $f(x) = \sqrt{1 - x^2}$ ile uygulayın. $g$ fonksiyonunun türevi, sürekli bir fonksiyon olan $\cos$ fonksiyonudur; $g$, $[0, \pi/2]$ aralığını $[0, 1]$ içine gönderir ve $g(0) = 0$, $g(\pi/2) = 1$ olur. $[0, \pi/2]$ üzerinde kosinüs negatif değildir (@prop:elem-periodic), dolayısıyla $\sqrt{1 - \sin^2 \theta} = \cos \theta$ olur. Böylece şunu buluruz:
 $$ \int_0^1 \sqrt{1 - x^2} \, dx = \int_0^{\pi/2} \sqrt{1 - \sin^2 \theta} \, \cos \theta \, d\theta = \int_0^{\pi/2} \cos^2 \theta \, d\theta = \Big[ \frac\theta2 + \frac{\sin 2\theta}{4} \Big]_0^{\pi/2} = \frac\pi4 . $$
-@cor:ftc-linear-substitution ile, yarıçapı $r$ olan dairenin alanı $4 \int_0^r \sqrt{r^2 - x^2} \, dx = 4 r^2 \int_0^1 \sqrt{1 - u^2} \, du = \pi r^2$ olur. Demek ki Bölüm 16'da kosinüs serisiyle tanımlanan $\pi$ sayısı, okul geometrisindeki sayıdır.
+@cor:ftc-linear-substitution ile, yarıçapı $r$ olan diskin alanı $4 \int_0^r \sqrt{r^2 - x^2} \, dx = 4 r^2 \int_0^1 \sqrt{1 - u^2} \, du = \pi r^2$ olur. Demek ki Bölüm 16'da kosinüs serisiyle tanımlanan $\pi$ sayısı, okul geometrisindeki sayıdır.
 :::
 
 Başka karekökler başka değişken değiştirmeler ister. $1 + x^2$ için $x = \tan \theta$ alın, çünkü @eq:elem-tan-derivative ile $1 + \tan^2 \theta = 1/\cos^2 \theta$ olur. $x^2 - 1$ için Bölüm 16'daki hiperbolik fonksiyonlarla $x = \cosh t$ alın, çünkü $\cosh^2 t - 1 = \sinh^2 t$ olur (@prop:elem-hyperbolic).

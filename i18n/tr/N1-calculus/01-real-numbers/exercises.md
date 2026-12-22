@@ -100,7 +100,7 @@ $F$ ve $G$ sıralı cisimler olsun ve $\phi : F \to G$, $\phi(x + y) = \phi(x) +
 
 1. $\phi(0) = 0$ ve $\phi(-x) = -\phi(x)$ olduğunu, $x \neq 0$ için de $\phi(x^{-1}) = \phi(x)^{-1}$ olduğunu ispatlayın.
 2. $m$ ve $n \ge 1$ tam sayıları için $\phi(m/n) = m/n$ olduğunu ispatlayın. Burada soldaki $m/n$, $F$ cisminin elemanı, sağdaki $m/n$ ise $G$ cisminin elemanıdır.
-3. $F = G = \mathbb{R}$ olsun. ancak ve ancak $x$ bir kare ise $x \ge 0$ olduğunu kullanarak $\phi$ dönüşümünün sıralamayı koruduğunu, sonra da her $x$ için $\phi(x) = x$ olduğunu ispatlayın.
+3. $F = G = \mathbb{R}$ olsun. Ancak ve ancak $x$ bir kare ise $x \ge 0$ olduğunu kullanarak $\phi$ dönüşümünün sıralamayı koruduğunu, sonra da her $x$ için $\phi(x) = x$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:reals-dedekind {level=4 source=rudin1976}

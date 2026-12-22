@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $m$ bir doğal sayı olduğunda binom teoremi $(1 + x)^m = \sum_{n=0}^m \binom{m}{n} x^n$ eşitliğini verir. Burada
 $$ \binom{m}{n} = \frac{m(m - 1) \cdots (m - n + 1)}{n!} . $$
-Payın anlamı her gerçek $m$ için vardır. $m = -1$ için pay $(-1)^n$ verir ve $|x| < 1$ için $\sum (-1)^n x^n = (1 + x)^{-1}$ olur. Demek ki formül, $-1$ üssü için sonsuz bir seri olarak işe yarar. Bu kısım formülü her rasyonel üs için ispatlar.
+Payın anlamı her gerçek $m$ için vardır. $m = -1$ için formül $(-1)^n$ verir ve $|x| < 1$ için $\sum (-1)^n x^n = (1 + x)^{-1}$ olur. Demek ki formül, $-1$ üssü için sonsuz bir seri olarak işe yarar. Bu kısım formülü her rasyonel üs için ispatlar.
 
 ::: definition def:ps-binomial-series (Binom serisi)
 $\alpha$ bir gerçek sayı ve $n \ge 0$ bir tam sayı olsun. Binom katsayısı şudur:

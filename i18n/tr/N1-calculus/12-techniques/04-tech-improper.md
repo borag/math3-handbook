@@ -37,7 +37,7 @@ Limitler, @def:limit-at-infinity ve @def:one-sided-limit içindeki gibi, $b$ ve 
 Has olmayan bir integral, @def:improper-integral içindeki limit $\mathbb{R}$ içinde varsa *yakınsar*, yoksa *ıraksar*. $\lvert f \rvert$ fonksiyonunun integrali yakınsıyorsa, $f$ fonksiyonunun integrali *mutlak olarak* yakınsar. $f$'nin integrali bir $(a, b)$ aralığının iki ucunda da has olmayan bir integralse ($a$ değeri $-\infty$, $b$ değeri $\infty$ olabilir), bir $m \in (a, b)$ noktası seçin. O zaman $\int_a^m f$ ve $\int_m^b f$ ikisi de yakınsıyorsa $\int_a^b f$ yakınsar ve değeri bunların toplamıdır.
 :::
 
-Son kısımdaki değer, integralin toplamsallığı (@thm:integral-properties) sayesinde $m$'ye bağlı değildir. Aynı kural, $f$'nin sınırsız olduğu bir iç noktada da aralığı ikiye böler.
+Tanımın sonundaki değer, integralin toplamsallığı (@thm:integral-properties) sayesinde $m$'ye bağlı değildir. Aynı kural, $f$'nin sınırsız olduğu bir iç noktada da aralığı ikiye böler.
 
 ::: example ex:tech-power-integrals (x'in kuvvetleri)
 $p$ bir gerçek sayı olsun. Bölüm 16'daki gerçek üslü kuvvetleri kullanıyoruz (@def:real-power).

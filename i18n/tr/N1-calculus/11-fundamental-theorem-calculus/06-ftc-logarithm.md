@@ -69,7 +69,7 @@ upper.Mul(upper, h)
 return lower, upper
 ```
 
-Toplamlar @thm:monotone-integrable ispatındaki gibi sadeleşir. Farkları şudur:
+Toplamlar @thm:monotone-integrable ispatındaki gibi teleskopiktir. Farkları şudur:
 $$ U - L = h \Big( 1 - \frac1x \Big) = \frac{(x - 1)(1 - 1/x)}{n} . $$
 $x = 2$ için fark $1/(2n)$'dir. Tablo, iki toplamı altı basamağa yuvarlanmış olarak veriyor.
 

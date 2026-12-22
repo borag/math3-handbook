@@ -91,7 +91,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mvt-poly-roots
-1. $n = 0$ için polinom 0 olmayan bir sabittir ve kökü yoktur. İddia $n$ için doğru olsun ve $p$ polinomunun derecesi $n + 1$ olsun. $p$'nin $r_0 < r_1 < \dots < r_{n+1}$ olmak üzere $n + 2$ kökü olduğunu varsayalım. Her $[r_{i-1}, r_i]$ üzerinde @thm:rolle gereğince $p'$ türevinin, $n + 1$ tane açık aralığın $(r_{i-1}, r_i)$ her birinde bir kökü vardır ve bu kökler birbirinden farklıdır. Ama $p'$ polinomunun derecesi $n$'dir ve $a$, $p$'nin baş katsayısı ise $p'$ polinomunun baş katsayısı $(n + 1)a \ne 0$'dır. Bu, $n$ için iddiayla çelişir.
+1. $n = 0$ için polinom 0 olmayan bir sabittir ve kökü yoktur. İddia $n$ için doğru olsun ve $p$ polinomunun derecesi $n + 1$ olsun. $p$'nin $r_0 < r_1 < \dots < r_{n+1}$ olmak üzere $n + 2$ kökü olduğunu varsayalım. Her $[r_{i-1}, r_i]$ üzerinde @thm:rolle gereğince $p'$ türevinin, $n + 1$ tane $(r_{i-1}, r_i)$ açık aralığının her birinde bir kökü vardır ve bu kökler birbirinden farklıdır. Ama $p'$ polinomunun derecesi $n$'dir ve $a$, $p$'nin baş katsayısı ise $p'$ polinomunun baş katsayısı $(n + 1)a \ne 0$'dır. Bu, $n$ için iddiayla çelişir.
 2. $f(x) = x^4 + 4x + c$ olsun. O zaman $f'(x) = 4x^3 + 4 = 4(x + 1)(x^2 - x + 1)$ olur ve $x^2 - x + 1 = (x - \tfrac12)^2 + \tfrac34 > 0$'dır. Yani $f'$ türevinin tek kökü $-1$'dir. $f$'nin üç kökü olsaydı Rolle teoremi $f'$ için iki kök verirdi.
 :::
 

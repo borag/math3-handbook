@@ -35,7 +35,7 @@ $$ 2 > \tfrac{3}{2} > \tfrac{10}{7} > \tfrac{17}{12} > \tfrac{58}{41} \approx 1.
 ::: proof
 $q \in A$ olsun. O zaman $q^2 < 2$ olur ve @eq:reals-improve-facts, $p > q$ ve $p^2 < 2$ olan bir $p$ rasyonel sayısı verir. Yani $p \in A$ ve $q$, $A$'nın en büyük elemanı değildir.
 
-Şimdi $b$, $A$'nın rasyonel bir üst sınırı olsun. $1 \in A$ olduğu için $b > 0$ olur. $b^2 > 2$ olduğunu iddia ediyoruz. $b^2 = 2$ durumu olanaksızdır, çünkü karesi 2 olan rasyonel sayı yoktur. $b^2 < 2$ ise $b \in A$ olur ve ilk kısım $A$'da $b$'den büyük bir eleman verir. Bu, $b$'nin seçimiyle çelişir. Demek ki $b^2 > 2$. $p$, $b$'nin @eq:reals-improve altındaki görüntüsü olsun. @eq:reals-improve-facts gereğince $p < b$ ve $p^2 > 2$ olur. Her $q \in A$ için $q^2 < 2 < p^2$ olur ve bu yüzden $q < p$ çıkar, çünkü $0 < p \le q$ olsaydı $p^2 \le q^2$ olurdu. Yani $p$, $A$'nın $b$'den küçük bir üst sınırıdır ve $b$ en küçük üst sınır değildir.
+Şimdi $b$, $A$'nın rasyonel bir üst sınırı olsun. $1 \in A$ olduğu için $b > 0$ olur. $b^2 > 2$ olduğunu iddia ediyoruz. $b^2 = 2$ durumu olanaksızdır, çünkü karesi 2 olan rasyonel sayı yoktur. $b^2 < 2$ ise $b \in A$ olur ve ispatın ilk yarısı $A$'da $b$'den büyük bir eleman verir. Bu, $b$'nin seçimiyle çelişir. Demek ki $b^2 > 2$. $p$, $b$'nin @eq:reals-improve altındaki görüntüsü olsun. @eq:reals-improve-facts gereğince $p < b$ ve $p^2 > 2$ olur. Her $q \in A$ için $q^2 < 2 < p^2$ olur ve bu yüzden $q < p$ çıkar, çünkü $0 < p \le q$ olsaydı $p^2 \le q^2$ olurdu. Yani $p$, $A$'nın $b$'den küçük bir üst sınırıdır ve $b$ en küçük üst sınır değildir.
 :::
 
 ::: lean prop:reals-rationals-gap

@@ -63,7 +63,7 @@ Kökü $\sqrt[n]{x}$ ya da $x^{1/n}$ olarak yazarız, $n = 2$ için $\sqrt{x}$ y
 5. $[a, b]$ aralığını döndürün
 :::
 
-Adımlar $a^2 < x \le b^2$ kuralını korur, bu yüzden @thm:reals-nth-root içindeki teklik kısmı gereğince $\sqrt{x}$ kökü $[a, b]$ içinde kalır. $k$ adım sonra aralığın uzunluğu $(b - a)/2^k$ olur. $[1, 2]$ aralığından başlayan $\sqrt{2}$ için ilk adımlar şunlardır:
+Adımlar $a^2 < x \le b^2$ kuralını korur, bu yüzden @thm:reals-nth-root içindeki teklik iddiası gereğince $\sqrt{x}$ kökü $[a, b]$ içinde kalır. $k$ adım sonra aralığın uzunluğu $(b - a)/2^k$ olur. $[1, 2]$ aralığından başlayan $\sqrt{2}$ için ilk adımlar şunlardır:
 
 | $k$ | $a_k$ | $b_k$ | $b_k - a_k$ |
 | --- | --- | --- | --- |

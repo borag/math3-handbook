@@ -18,11 +18,11 @@ Bölüm önce “bir fonksiyon dizisi yakınsar” ifadesini iki biçimde kesinl
 
 ## Hedefler
 
-Bu bölümden sonra şunları yapabilirsiniz:
+Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir fonksiyon dizisinin noktasal limitini bulmak ve $\lVert f_n - f \rVert_D$ düzgün normuyla yakınsaklığın düzgün olup olmadığına karar vermek: bir sınırla ya da limitten uzak kalan noktalarla;
 - sürekli fonksiyonların düzgün limitinin sürekli olduğunu ispatlamak ve monoton yakınsaklıktan düzgün yakınsaklık elde etmek için Dini teoremini kullanmak;
-- teoremlerin koşulları altında bir limiti bir integralle, bir limiti de bir türevle değiştirmek ve koşullar sağlanmadığında karşı örnekler vermek;
+- teoremlerin koşulları altında bir limit ile bir integralin, bir limit ile bir türevin yerini değiştirmek ve koşullar sağlanmadığında karşı örnekler vermek;
 - bir fonksiyon serisinin düzgün yakınsaklığını Weierstrass M-testiyle, bir kısmi toplamın hatası için bir sınırla birlikte ispatlamak;
 - Takagi fonksiyonunun neden sürekli olduğunu ve hiçbir noktada türevi olmadığını açıklamak;
 - Bernstein polinomlarını de Casteljau algoritmasıyla hesaplamak ve onlarla Weierstrass yaklaşım teoremini ispatlamak.

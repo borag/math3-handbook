@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Augustin-Louis Cauchy, 1821 tarihli Cours d'analyse adlı kitabında sürekli fonksiyonu şöyle tanımladı: değişkenin sonsuz küçük bir artışı, fonksiyonun da her zaman sonsuz küçük bir artışını verir [@bradley2009]. Bernard Bolzano dört yıl önce, 1817 tarihli ara değer teoremi makalesinde hemen hemen aynı tanımı vermişti. Sonsuz küçük nicelikler kullanmadı: $f(x + \omega) - f(x)$ farkı, $\omega$ yeterince küçük alınarak verilen her niceliğin altına indirilebilir [@russ1980]. Makale, analizi geometriden ve sonsuz küçüklerden kurtarma çabasının bir parçasıydı [@oconnor2005b], ama uzun süre çok az kişi tarafından okundu.
 
-Bu bölümün kullandığı $\varepsilon$ ve $\delta$ ile yazılan biçim, Karl Weierstrass'ın Berlin'deki derslerinden sonra standart oldu. 1859 ile 1860 yılları arasındaki Analize giriş dersi temeller üzerine ilk incelemesiydi ve onun titizlik ölçütleri sonraki analizi biçimlendirdi [@oconnor1998w].
+Bu bölümün kullandığı $\varepsilon$ ve $\delta$ ile yazılan biçim, Karl Weierstrass'ın Berlin'deki derslerinden sonra standart oldu. 1859-1860 yıllarındaki Analize giriş dersi temeller üzerine ilk incelemesiydi ve onun titizlik ölçütleri sonraki analizi biçimlendirdi [@oconnor1998w].
 
 Rasyonel sayılarda 1, irrasyonel sayılarda 0 olan fonksiyon Lejeune Dirichlet'nin adını taşır. Dirichlet bu fonksiyonu Fourier serileri üzerine çalışmasında, integrali olmayan bir fonksiyon örneği olarak verdi. Dirichlet ayrıca 1837'de fonksiyonun modern tanımını, her $x$ için tek bir $y$ değeri veren bir kural olarak önerdi [@oconnor2000l]. Onun örneği, bu anlamdaki bir fonksiyonun bir formülden ne kadar uzak olabileceğini gösterir.
 

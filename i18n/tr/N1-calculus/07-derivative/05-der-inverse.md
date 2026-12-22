@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ters fonksiyonun grafiği, fonksiyonun grafiğinin $y = x$ doğrusuna göre yansımasıdır. Yansıma iki koordinatı yer değiştirir, bu yüzden her kesenin dikey değişimi ile yatay değişimini de yer değiştirir. Eğimi $m \ne 0$ olan bir kesen, eğimi $1/m$ olan bir kesene dönüşür ve aynısı teğetler için de geçerlidir. @fig:der-inverse-derivative bunu $x^2$ ve $\sqrt x$ için gösteriyor.
+Bir ters fonksiyonun grafiği, fonksiyonun grafiğinin $y = x$ doğrusuna göre yansımasıdır. Yansıma iki koordinatın yerini değiştirir, bu yüzden her kesenin düşey değişimi ile yatay değişiminin de yerini değiştirir. Eğimi $m \ne 0$ olan bir kesen, eğimi $1/m$ olan bir kesene dönüşür ve aynısı teğetler için de geçerlidir. @fig:der-inverse-derivative bunu $x^2$ ve $\sqrt x$ için gösteriyor.
 
 ::: figure fig:der-inverse-derivative {fig=n1-inverse-derivative width=0.7}
 $f(x) = x^2$ fonksiyonunun $[0, 2]$ üzerindeki grafiği ve tersi $\sqrt x$ fonksiyonunun $[0, 4]$ üzerindeki grafiği; noktalı $y = x$ doğrusuna göre birbirinin yansımasıdır. $f$ fonksiyonunun $(1.5, 2.25)$ noktasındaki teğetinin eğimi 3'tür. Yansıması, $\sqrt x$ fonksiyonunun $(2.25, 1.5)$ noktasındaki teğetidir ve eğimi $\tfrac13$'tür.

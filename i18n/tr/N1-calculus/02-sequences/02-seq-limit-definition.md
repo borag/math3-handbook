@@ -51,7 +51,7 @@ Bu ispatların ortak bir kalıbı var. Önce $\lvert a_n - L \rvert$ ifadesini s
 
 ## Bir dizinin ıraksadığı nasıl gösterilir
 
-F1, Bölüm 2'ye göre @eq:seq-limit-quantifiers ifadesinin değillemesini almak için her niceleyiciyi öbür niceleyiciye çevirir ve eşitsizliğin değillemesini alırsınız. Demek ki $(a_n)$ dizisi $L$'ye yakınsamaz ancak ve ancak şu sağlanırsa:
+F1, Bölüm 2'ye göre @eq:seq-limit-quantifiers ifadesinin değillemesini almak için her niceleyiciyi öbür niceleyiciye çevirir ve eşitsizliğin değillemesini alırsınız. Demek ki $(a_n)$ dizisinin $L$'ye yakınsamaması şu demektir:
 $$ \exists \varepsilon > 0 \;\; \forall N \;\; \exists n \ge N : \;\; \lvert a_n - L \rvert \ge \varepsilon . $$ {#eq:seq-not-limit}
 Sözle: ne kadar geç başlarsanız başlayın, $L$ çevresindeki bir bandın dışına tekrar tekrar çıkılır. @fig:seq-epsilon-game içindeki resmin (b) paneli bunu gösterir.
 

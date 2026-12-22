@@ -20,8 +20,8 @@ Lewis Fry Richardson, 1911'de bir taş duvar barajındaki gerilmeleri iki ızgar
 
 Bölüm 14 ve 15, fonksiyonların limitlerini ve kuvvet serilerini inceler. Orada Taylor polinomları bir hesaplama yöntemi olur ve kalanları, bu bölümün ispatladığı türden hata sınırlarıdır. Bölüm 16, $\exp$, $\ln$, $\sin$ ve $\cos$ fonksiyonlarını tanımlar ve bu bölümün yöntemleri onların değerlerini hesaplar. Bölüm 17, diferansiyel denklemlerin yaklaşık çözümlerini bir adım uzunluğu ve bir yakınsama mertebesiyle, adım adım kurar.
 
-Pürüzsüz bir periyodik fonksiyonda, tam bir periyot üzerinde Euler-Maclaurin formülünün terimleri birbirini götürür ve yamuk kuralı $h$'nin herhangi bir kuvvetinden daha hızlı yakınsar [@trefethen2014]. Gauss kuadratürü, bir aralık üzerindeki pürüzsüz fonksiyonlar için aynı hıza ulaşır [@trefethen2019]. Sayısal analiz üzerine olan C1 cildi bu kuralları ve bütün algoritmaların yuvarlama hatalarını ele alır.
+Pürüzsüz bir periyodik fonksiyonda, tam bir periyot üzerinde Euler-Maclaurin formülünün terimleri birbirini götürür ve yamuk kuralı $h$'nin her kuvvetinden daha hızlı yakınsar [@trefethen2014]. Gauss kuadratürü, bir aralık üzerindeki pürüzsüz fonksiyonlar için aynı hıza ulaşır [@trefethen2019]. Sayısal analiz üzerine olan C1 cildi bu kuralları ve algoritmaların bütünündeki yuvarlama hatalarını ele alır.
 
 ## Başka kitaplar
 
-Süli ve Mayers [@suli2003], tam ispatlar içeren, sayısal analize giriş niteliğinde bir derstir. Higham [@higham2002], yuvarlama hataları konusunda başvuru kaynağıdır. Ortega ve Rheinboldt [@ortega2000], Newton yöntemini birçok değişkenli durumda, @exr:num-kantorovich içindeki Kantorovich teoremiyle birlikte ele alır.
+Süli ve Mayers [@suli2003], tam ispatlar içeren, sayısal analize giriş niteliğinde bir ders kitabıdır. Higham [@higham2002], yuvarlama hataları konusunda başvuru kaynağıdır. Ortega ve Rheinboldt [@ortega2000], Newton yöntemini çok değişkenli durumda, @exr:num-kantorovich içindeki Kantorovich teoremiyle birlikte ele alır.

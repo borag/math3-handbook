@@ -21,10 +21,10 @@ $h \to 0$ iken birinci çarpan $f'(a)$'ya, ikinci çarpan 0'a yakınsar. @prop:c
 ::: lean thm:differentiable-continuous
 :::
 
-Bunun tersi yanlıştır. Sürekli bir fonksiyonun türevi üç yolla olmayabilir ve @fig:der-corner bunlardan ikisini gösterir.
+Bunun karşıtı yanlıştır. Sürekli bir fonksiyonun türevi üç yolla olmayabilir ve @fig:der-corner bunlardan ikisini gösterir.
 
 ::: figure fig:der-corner {fig=n1-corner width=1}
-0'da türevi olmayan iki sürekli fonksiyon. (a) $|x|$: sağdan gelen kesenlerin hepsinin eğimi 1, soldan gelenlerin eğimi $-1$'dir ve tek bir doğru teğet değildir. (b) $\sqrt[3]{x}$: orijinden geçen kesenler giderek dikleşir ve grafiğin düşey bir teğeti vardır; bu teğet $y = mx + c$ biçiminde bir doğru değildir.
+0'da türevi olmayan iki sürekli fonksiyon. (a) $|x|$: sağdan gelen kesenlerin hepsinin eğimi 1, soldan gelenlerin eğimi $-1$'dir ve teğet olan tek bir doğru yoktur. (b) $\sqrt[3]{x}$: orijinden geçen kesenler giderek dikleşir ve grafiğin düşey bir teğeti vardır; bu teğet $y = mx + c$ biçiminde bir doğru değildir.
 :::
 
 **Bir köşe.** $f(x) = |x|$ için 0'daki fark bölümü $|h|/h$ olur. Bu, $h > 0$ iken $1$, $h < 0$ iken $-1$'dir. Tek yönlü limitler vardır ve birbirinden farklıdır, bu yüzden limit yoktur (@prop:cont-two-sides). Sağ türev $f'_+(0) = 1$ ve sol türev $f'_-(0) = -1$, grafiğin iki yarısının eğimleridir. Genel olarak, $f$ bir iç nokta olan $a$'da ancak ve ancak iki tek yönlü türev de var ve eşitse türevlenebilirdir. Bu da yine @prop:cont-two-sides sonucudur.
@@ -44,5 +44,5 @@ $a$'dan farklı $x$ noktalarında $f'(x)$ için bulunan bir formül, $f'(a)$ hak
 ::: check chk:der-continuity
 1. $f(x) = |x^2 - 4|$ fonksiyonunun 2'deki tek yönlü türevlerini bulun. $f$, 2'de türevlenebilir mi?
 2. $x \le 1$ için $f(x) = x^2$ ve $x > 1$ için $f(x) = 2x - 1$ olsun. $f$, 1'de türevlenebilir mi?
-3. $x|x|$ fonksiyonu 0'da türevlenebilir mi? Bölümü kullanın.
+3. $x|x|$ fonksiyonu 0'da türevlenebilir mi? Fark bölümünü kullanın.
 :::

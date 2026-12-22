@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - doğrusal yakınsamayı karesel yakınsamadan ayırmak ve bir yöntemin verilen bir doğruluk için kaç adım gerektirdiğini saymak;
 - bir aralıkta büzülme dönüşümü teoremini hata sınırlarıyla birlikte ispatlamak;
 - Newton yönteminin basit bir kökün yakınında karesel yakınsadığını ispatlamak ve yöntemin başarısız olduğu durumları tanımak;
-- yamuk kuralının ve Simpson kuralının hata sınırlarını ispatlamak ve parça sayısını seçmek;
+- yamuk kuralının ve Simpson kuralının hata sınırlarını ispatlamak ve dilim sayısını seçmek;
 - bir sonucu Richardson ekstrapolasyonuyla iyileştirmek ve bir Romberg tablosu kurmak.
 
 ## Ön koşullar

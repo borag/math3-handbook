@@ -15,7 +15,7 @@ Gerçek sayılardan oluşan her $x_1, x_2, x_3, \dots$ dizisi için $[0, 1]$ ara
 ::: proof
 $I_n$ aralığının uzunluğu $3^{-n}$ olan ve $x_n \notin I_n$ koşulunu sağlayan iç içe $I_0 \supseteq I_1 \supseteq I_2 \supseteq \dots$ kapalı aralıklarını kuruyoruz. $I_0 = [0, 1]$ olsun. $I_{n-1} = [a, b]$ aralığının kurulduğunu varsayalım. Onu üç kapalı üçte bire bölelim:
 $$ [a, a + h], \quad [a + h, a + 2h], \quad [a + 2h, b], \qquad h = (b - a)/3 . $$
-Üçte birlerden ikisi yalnızca bir noktada buluşur, birinci ile sonuncu ise hiç buluşmaz. Bu yüzden $x_n$ noktası üçte birlerin en çok ikisinde bulunur. $I_n$, $x_n$'yi içermeyen en soldaki üçte bir olsun.
+Komşu iki üçte bir yalnızca bir noktada buluşur, birinci ile sonuncu ise hiç buluşmaz. Bu yüzden $x_n$ noktası üçte birlerin en çok ikisinde bulunur. $I_n$, $x_n$'yi içermeyen en soldaki üçte bir olsun.
 
 $I_n$ aralıkları iç içe, kapalı ve sınırlıdır. $n \ge 1$ için $3^{-n} < 1/n$ olduğundan @cor:reals-one-over-n gereğince uzunlukları her $\varepsilon > 0$ sayısından küçük olur. @prop:reals-nested-intervals gereğince bu aralıkların tek bir $y$ ortak noktası vardır ve $y \in [0, 1]$ olur. Her $n$ için $y \in I_n$ ve $x_n \notin I_n$ olduğundan $y \neq x_n$ olur. Yani $y$, dizinin terimi değildir.
 

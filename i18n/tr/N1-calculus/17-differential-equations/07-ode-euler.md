@@ -40,7 +40,7 @@ $[0, 2]$ üzerinde $y' = y$, $y(0) = 1$ için $h = 0.5$, $0.25$ ve $0.1$ adımla
 $x_k$ noktasındaki hatanın iki kaynağı vardır. Yöntem her adımda bir doğru boyunca ilerler, oysa çözüm eğrilir; bu yerel hatadır. İkinci adımdan itibaren yöntem, $(x_k, y(x_k))$ noktasındaki eğim yerine $(x_k, y_k)$ noktasındaki eğimi kullanır, bu yüzden önceki adımların hataları taşınır. İkinci kaynağı Lipschitz koşulu denetler.
 
 ::: proposition prop:euler-method-error (Euler yönteminin hatası)
-$f$, $[x_0, x_0 + T] \times \mathbb{R}$ üzerinde $y$ değişkeninde $L > 0$ sabitiyle bir Lipschitz koşulunu sağlasın. $y$, @eq:ode-ivp probleminin $[x_0, x_0 + T]$ üzerinde iki kez türevlenebilen bir çözümü olsun ve orada $|y''| \le K$ olsun. $h > 0$ ve $nh \le T$ olsun. O zaman Euler değerleri, $k = 0, 1, \dots, n$ için şu eşitsizliği sağlar:
+$f$, $[x_0, x_0 + T] \times \mathbb{R}$ üzerinde $y$'ye göre $L > 0$ sabitiyle bir Lipschitz koşulunu sağlasın. $y$, @eq:ode-ivp probleminin $[x_0, x_0 + T]$ üzerinde iki kez türevlenebilen bir çözümü olsun ve orada $|y''| \le K$ olsun. $h > 0$ ve $nh \le T$ olsun. O zaman Euler değerleri, $k = 0, 1, \dots, n$ için şu eşitsizliği sağlar:
 $$ |y(x_k) - y_k| \le \frac{Kh}{2L} \left( e^{L(x_k - x_0)} - 1 \right) . $$ {#eq:ode-euler-bound}
 :::
 
@@ -80,7 +80,7 @@ for k := 0; k < n; k++ {
 }
 ```
 
-$f$ yeterince düzgünse Heun yönteminin sabit bir $x$ noktasındaki hatası en çok $h^2$'nin bir sabitle çarpımı kadardır. İspat, @prop:euler-method-error ispatını izler ve yerel hata $h^3$ büyüklüğündedir. Örnek programın testleri $y' = y$, $y(0) = 1$ için iki yöntemi de hesaplar ve $h = 1/n$ için $x = 1$ noktasındaki hatayı yazdırır. Bu çalıştırma Go 1.26 yüklü bir Linux sunucusunda yapıldı:
+$f$ yeterince pürüzsüzse Heun yönteminin sabit bir $x$ noktasındaki hatası en çok $h^2$'nin bir sabitle çarpımı kadardır. İspat, @prop:euler-method-error ispatını izler ve yerel hata $h^3$ büyüklüğündedir. Örnek programın testleri $y' = y$, $y(0) = 1$ için iki yöntemi de hesaplar ve $h = 1/n$ için $x = 1$ noktasındaki hatayı yazdırır. Bu çalıştırma Go 1.26 yüklü bir Linux sunucusunda yapıldı:
 
 | $n$ | $h$ | Euler hatası | oran | Heun hatası | oran |
 | --- | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ $f$ yeterince düzgünse Heun yönteminin sabit bir $x$ noktasındaki hatası en
 Tablo $n = 80, 160, 320$ satırlarını içermez. Oran, $2h$ adımı için hatanın $h$ adımı için hataya bölünmesidir. Euler için 2'ye, Heun için 4'e yakınsar. $n = 1280$ için program Euler'de $n \cdot \text{hata} = 1.3582$ yazdırır ($e/2 = 1.3591$), Heun'da $n^2 \cdot \text{hata} = 0.4528$ yazdırır ($e/6 = 0.4530$). @fig:ode-euler-error aynı hataları, eğimleri 1 ve 2 olan doğrular üzerinde yer aldıkları logaritmik ölçeklerde gösteriyor.
 
 ::: figure fig:ode-euler-error {fig=n1-euler-error width=0.8}
-$y' = y$, $y(0) = 1$ için $x = 1$ noktasındaki hata, $h$ adımına karşı, logaritmik ölçeklerde: Euler yöntemi (dolu noktalar) ve Heun yöntemi (içi boş noktalar, renkli), $h = 0.1 \cdot 2^{-j}$, $j = 0, \dots, 7$ için. Kesikli doğruların eğimleri 1 ve 2'dir. Bir doğru basamak daha kazanmak için Euler'in 10 kat, Heun'un yaklaşık 3.2 kat adım sayısına ihtiyacı vardır.
+$y' = y$, $y(0) = 1$ için $x = 1$ noktasındaki hata, $h$ adımına karşı, logaritmik ölçeklerde: Euler yöntemi (dolu noktalar) ve Heun yöntemi (içi boş noktalar, renkli), $h = 0.1 \cdot 2^{-j}$, $j = 0, \dots, 7$ için. Kesikli doğruların eğimleri 1 ve 2'dir. Bir doğru basamak daha kazanmak için adım sayısının Euler'de 10 katına, Heun'da yaklaşık 3.2 katına çıkması gerekir.
 :::
 
 $y' = y(1 - y)$, $y(0) = 0.1$ lojistik denklemi de aynı durumu gösterir. Gerçek değer $y(4) = 0.858486$'dır. $h = 0.1$ ile aynı çalıştırma Euler için $1.96 \times 10^{-3}$, Heun için $3.46 \times 10^{-4}$ hatalarını, $h = 0.01$ ile $1.84 \times 10^{-4}$ ve $3.49 \times 10^{-6}$ hatalarını yazdırdı.
@@ -107,5 +107,5 @@ $y' = -20y$, $y(0) = 1$ için $e^{-20x}$ çözümü hızla azalır. Euler yönte
 ::: check chk:ode-euler
 1. $y' = x + y$, $y(0) = 1$ için $h = 0.5$ ile iki Euler adımı atın ve $x = 1$ noktasında $y = 2e^x - x - 1$ çözümüyle karşılaştırın.
 2. $y' = y$ için Heun yönteminin bir adımının $y_1 = 1 + h + h^2/2$ verdiğini gösterin ve $e^h$ ile karşılaştırın.
-3. Euler yönteminde bir doğru basamak kazanmak için $h$ hangi çarpanla küçülmelidir? Heun yönteminde?
+3. Euler yönteminde bir doğru basamak kazanmak için $h$ kaça bölünmelidir? Heun yönteminde?
 :::

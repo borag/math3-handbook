@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:elem-tan
-1. $\big(\arctan(1/x)\big)' = \dfrac{1}{1 + 1/x^2} \cdot \Bigl(-\dfrac1{x^2}\Bigr) = -\dfrac{1}{1 + x^2}$. Bu, $\pi/2 - \arctan x$ fonksiyonunun türevidir. İki fonksiyon $(0, \infty)$ üzerinde bir sabitle farklıdır ve $x = 1$ için ikisi de $\pi/4$ olduğundan $\arctan(1/x) = \pi/2 - \arctan x$.
+1. $\big(\arctan(1/x)\big)' = \dfrac{1}{1 + 1/x^2} \cdot \Bigl(-\dfrac1{x^2}\Bigr) = -\dfrac{1}{1 + x^2}$. Bu, $\pi/2 - \arctan x$ fonksiyonunun türevidir. İki fonksiyon $(0, \infty)$ üzerinde bir sabit kadar farklıdır ve $x = 1$ için ikisi de $\pi/4$ olduğundan $\arctan(1/x) = \pi/2 - \arctan x$.
 2. $1/(2n + 1) < 10^{-4}$ olmalı, yani $n \ge 5000$.
 3. $\tfrac12 - \tfrac1{24} + \tfrac1{160} = 0.4645833$. Seri alterne ve terimleri azalan olduğundan hata, bir sonraki terim olan $(1/2)^7/7 = 0.0011161$'den küçüktür. Gerçek değer $0.4636476$'dır, hata $0.00094$'tür.
 :::

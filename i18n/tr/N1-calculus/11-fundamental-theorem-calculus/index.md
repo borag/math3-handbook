@@ -19,7 +19,7 @@ Bölüm 7 türevi fark bölümlerinin limiti olarak, Bölüm 10 ise integrali al
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $x \mapsto \int_a^x f$ integral fonksiyonunun sürekli olduğunu ve $f$'nin sürekli olduğu her noktada türevlenebilir olup türevinin $f(x)$ olduğunu ispatlamak;
-- ters türevlerle integral hesaplamak ve bir aralıkta iki ters türevin bir sabitle farklı olmasının nedenini açıklamak;
+- ters türevlerle integral hesaplamak ve bir aralıkta iki ters türevin bir sabit kadar farklı olmasının nedenini açıklamak;
 - sınırları $x$'e bağlı olan integrallerin türevini almak;
 - kısmi integrasyon ve değişken değiştirme ile integral almak ve her kuralın hangi koşullarda geçerli olduğunu belirtmek;
 - $\ell(x) = \int_1^x dt/t$ için logaritma kurallarını ispatlamak ve $\ell(2)$'yi toplamlarla sınırlamak.

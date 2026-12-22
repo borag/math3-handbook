@@ -32,7 +32,7 @@ $$ s_2 \le s_4 \le \dots \le s_{2k} \le s_{2k+1} \le \dots \le s_3 \le s_1 . $$
 ::: lean thm:alternating-series-test
 :::
 
-@eq:ser-alternating-bound ile verilen sınır, teoremin uygulamada işe yarayan kısmıdır: $n$ terimden sonraki hata en çok atlanan ilk terim kadardır. Ayrıca $L - s_n$ farkının işareti, atlanan ilk terimin işareti olan $(-1)^{n} a_{n+1}$ ile aynıdır.
+@eq:ser-alternating-bound ile verilen sınır, teoremin uygulamada işe yarayan kısmıdır: $n$ terimden sonraki hata en çok atlanan ilk terim kadardır. Ayrıca $L - s_n$ farkının işareti, atlanan ilk terimin, yani $(-1)^{n} a_{n+1}$ teriminin işaretiyle aynıdır.
 
 ::: example ex:ser-alternating (Alterne seriler ve hataları)
 1. $1 - \frac12 + \frac13 - \cdots$ serisi teste göre yakınsar. Toplamı $10^{-3}$ hata payıyla bildiğimizden emin olmak için $a_{n+1} = \frac{1}{n + 1} \le 10^{-3}$ gerekir, yani $n = 999$ terim gerekir.
@@ -65,7 +65,7 @@ Fonksiyon, alterne harmonik seri için şu değerleri döndürür. Gerçek hata 
 | $10^{-3}$ | 999 | 0.693647 | $1.0 \times 10^{-3}$ | $5.0 \times 10^{-4}$ |
 | $10^{-4}$ | 9999 | 0.693197 | $1.0 \times 10^{-4}$ | $5.0 \times 10^{-5}$ |
 
-Her yeni ondalık basamak on kat fazla terime mal olur. Bunu @ex:ser-e-digits içinde $e$ sayısının on ondalık basamağı için gereken 14 terimle karşılaştırın: terimleri $1/n$ gibi küçülen bir seri yavaş yakınsar, terimleri $1/n!$ gibi küçülen bir seri hızlı yakınsar.
+Her yeni ondalık basamak on katı kadar terime mal olur. Bunu @ex:ser-e-digits içinde $e$ sayısının on ondalık basamağı için gereken 14 terimle karşılaştırın: terimleri $1/n$ gibi küçülen bir seri yavaş yakınsar, terimleri $1/n!$ gibi küçülen bir seri hızlı yakınsar.
 
 ::: example ex:ser-alternating-not-decreasing (İşareti değişen ama azalmayan terimler)
 Terimler $1, -1, \tfrac12, -\tfrac14, \tfrac13, -\tfrac19, \tfrac14, -\tfrac1{16}, \dots$ olsun; yani pozitif terimler $\tfrac1k$, negatif terimler $-\tfrac1{k^2}$ olsun. İşaretler sırayla değişir ve terimler 0'a yakınsar, ama büyüklükleri azalmaz. $2k$ terimden sonraki kısmi toplam için şu geçerlidir:

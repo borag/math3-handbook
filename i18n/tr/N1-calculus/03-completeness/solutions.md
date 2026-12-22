@@ -17,7 +17,7 @@ $$ a_n - a_{n+1} = \frac{n((n+1)^2 + 1) - (n+1)(n^2 + 1)}{(n^2 + 1)((n+1)^2 + 1)
 
 ::: answer chk:cpl-number-e
 1. $e_2 = \tfrac94 = 2.25$, $e_3 = \tfrac{64}{27} \approx 2.370$, $f_3 = \tfrac{256}{81} \approx 3.160$, $f_2 = \tfrac{27}{8} = 3.375$.
-2. $n > 30000$ için $3/n < 10^{-4}$ olur, bu yüzden $n = 30001$ yeterlidir.
+2. $n > 30\,000$ için $3/n < 10^{-4}$ olur, bu yüzden $n = 30\,001$ yeterlidir.
 3. $n = 1$ için $f_{n-1} = f_0$ terimi tanımsızdır, çünkü $1/0$ içerir. Ayrıca $n^2 - 1 = 0$ olur.
 :::
 

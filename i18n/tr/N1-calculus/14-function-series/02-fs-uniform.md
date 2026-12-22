@@ -53,7 +53,7 @@ Bu, verilen bir dizi için yöntemi verir. Önce noktasal limit $f$'yi bulun. So
 
 ::: example ex:fs-uniform (Düzgün yakınsaklığa karar vermek)
 1. $0 < a < 1$ için $[0, a]$ üzerinde $x^n$. Limit 0'dır ve $x^n$ artan olduğundan $\lVert x^n \rVert_{[0, a]} = a^n \to 0$ olur. Yakınsaklık düzgündür. $[0, 1)$ üzerinde norm her $n$ için 1'dir, bu yüzden orada yakınsaklık düzgün değildir.
-2. $[-1, 1]$ üzerinde $f_n(x) = \sqrt{x^2 + 1/n^2}$, limiti $|x|$. Pay ve paydayı $\sqrt{x^2 + 1/n^2} + |x| \ge 1/n$ ile çarpın ve bölün:
+2. $[-1, 1]$ üzerinde $f_n(x) = \sqrt{x^2 + 1/n^2}$, limiti $|x|$. İfadeyi $\sqrt{x^2 + 1/n^2} + |x| \ge 1/n$ ile çarpın ve bölün:
 $$ 0 \le f_n(x) - |x| = \frac{1/n^2}{\sqrt{x^2 + 1/n^2} + |x|} \le \frac{1/n^2}{1/n} = \frac1n , $$
 eşitlik $x = 0$ noktasında sağlanır. Böylece $\lVert f_n - |x| \rVert = 1/n \to 0$ olur ve yakınsaklık düzgündür.
 3. $[0, 1]$ üzerinde $h_n(x) = \dfrac{nx}{1 + n^2x^2}$. $x = 0$ noktasında bütün değerler 0'dır ve $x > 0$ için $0 \le h_n(x) \le nx/(n^2x^2) = 1/(nx) \to 0$ olur. Yani $h_n \to 0$ noktasal olarak gerçekleşir. Ama her $n$ için $h_n(1/n) = \tfrac12$ olduğundan, $x_n = 1/n$ noktaları ve $\varepsilon = \tfrac12$, yakınsaklığın düzgün olmadığını gösterir. $a > 0$ olmak üzere $[a, 1]$ üzerinde $1/(nx) \le 1/(na)$ sınırı $\lVert h_n \rVert_{[a, 1]} \le 1/(na) \to 0$ verir, yani orada yakınsaklık düzgündür.

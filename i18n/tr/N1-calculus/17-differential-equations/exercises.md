@@ -59,7 +59,7 @@ $\omega > 0$ olsun.
 ::: exercise exr:ode-blow-up {level=2}
 1. $y' = y^3$, $y(0) = 1$ problemini çözün. Çözüm nerede sonsuza ıraksar?
 2. $c > 0$ için $y' = y^3$, $y(0) = c$ problemini çözün ve çözümün $(-\infty, 1/(2c^2))$ üzerinde var olduğunu gösterin.
-3. @thm:linear-first-order ile, $\mathbb{R}$ üzerinde sürekli $p$ ve $q$ olan hiçbir doğrusal denklemin bu türden bir çözümü olmadığını açıklayın.
+3. @thm:linear-first-order ile, $\mathbb{R}$ üzerinde sürekli $p$ ve $q$ olan hiçbir doğrusal denklemin neden bu türden bir çözümü olmadığını açıklayın.
 :::
 
 ::: exercise exr:ode-picard-practice {level=2}

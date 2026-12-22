@@ -122,7 +122,7 @@ Lebesgue ölçütünü (@rem:ri-lebesgue) ispatlayın: $[a, b]$ üzerinde sını
 ## Konuşalım
 
 - Okulda $f$'nin integrali “bir ters türevin değişimi”dir. Bu bölümün tanımının buna ne kattığını bir arkadaşınızla tartışın ve integrali olan, ama okul kuralıyla integralini alamayacağınız bir fonksiyon verin.
-- @fig:ri-refinement ile bir bölüntüye eklenen yeni bir noktanın üst toplamı yalnızca azaltabileceğini ve bunun her alt toplamı her üst toplamdan neden küçük yaptığını bir arkadaşınıza açıklayın.
+- @fig:ri-refinement ile bir bölüntüye eklenen yeni bir noktanın üst toplamı neden yalnızca azaltabileceğini ve bunun her alt toplamı her üst toplamdan neden küçük yaptığını bir arkadaşınıza açıklayın.
 - Darboux tanımı supremumları ve infimumları, Riemann tanımı ise etiketlerdeki değerleri kullanır. Hangisinin ispat için, hangisinin bilgisayar için daha kolay olduğunu ve @thm:riemann-sums-converge teoreminin bu seçim hakkında ne söylediğini tartışın.
 - Sonsuz sayıda sıçraması olan bir fonksiyon integrallenebilir olabilir, ama Dirichlet fonksiyonu olamaz. Farkı neyin yarattığını ve bir kümenin büyüklüğünün aralıklarla ölçülüp ölçülemeyeceğini @rem:ri-lebesgue ile tartışın.
 - Küçük bir proje: $n = 10, 100, 1000, 10000$ için, $[0, 1]$ üzerinde $\sqrt{x}$ fonksiyonunun $n$ eşit parçalı Riemann toplamlarını, etiket olarak sol uçları, sağ uçları ve orta noktaları alarak hesaplayan bir program yazın. İntegral, Bölüm 11'in gösterdiği gibi $\tfrac23$'tür. Her toplamın hatasını $n$'ye karşı logaritmik ölçekte çizin ve eğimleri $x^2$ için bulunanlarla karşılaştırın.

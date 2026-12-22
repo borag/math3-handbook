@@ -1,5 +1,5 @@
 ---
-title: Tekliği ve sınırlılık
+title: Teklik ve sınırlılık
 source: content/N1-calculus/02-sequences/03-seq-unique-bounded.md
 source_hash: "ad8cb8fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12

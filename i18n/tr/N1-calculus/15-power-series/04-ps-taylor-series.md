@@ -17,7 +17,7 @@ Serinin $n$. dereceden kısmi toplamı, $f$ fonksiyonunun $a$ noktasındaki $T_n
 ::: definition def:analytic-at (Analitik fonksiyon)
 Bir $\delta > 0$ ve şu eşitliği sağlayan $c_n$ katsayıları varsa $f$ fonksiyonuna $a$ noktasında **analitik** (analytic) denir:
 $$ f(x) = \sum_{n=0}^\infty c_n (x - a)^n \qquad\text{şu koşulu sağlayan her } x \text{ için: } |x - a| < \delta . $$
- $I$ açık aralığının her noktasında analitikse, $f$ fonksiyonu $I$ üzerinde analitiktir.
+$f$ fonksiyonu bir $I$ açık aralığının her noktasında analitikse $I$ üzerinde analitiktir.
 :::
 
 $f$ fonksiyonu $a$ noktasında analitikse, merkezi $a$ noktasına kaydırılmış hâliyle @cor:ps-smooth gereğince tanımdaki seri, $f$ fonksiyonunun $a$ noktasındaki Taylor serisidir. Yani $f$ fonksiyonu $a$ noktasında ancak ve ancak $a$ noktasındaki Taylor serisi $a$ çevresindeki bir aralıkta $f$'ye yakınsıyorsa analitiktir.

@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:ode-euler
 1. $y_1 = 1 + 0.5 \cdot 1 = 1.5$ ve $y_2 = 1.5 + 0.5 \cdot (0.5 + 1.5) = 2.5$. Çözümde $y(1) = 2e - 2 = 3.4366$, yani hata $0.94$'tür.
 2. $s_1 = 1$ ve $s_2 = 1 + h$, yani $y_1 = 1 + \tfrac12 h (2 + h) = 1 + h + h^2/2$. Bu, $e^h$ serisinin başlangıcıdır ve fark yaklaşık $h^3/6$'dır.
-3. Euler yönteminin hatası yaklaşık $ch$'dir, bu yüzden $h$ 10 çarpanıyla küçülmelidir. Heun yönteminde hata yaklaşık $ch^2$'dir ve çarpan $\sqrt{10} = 3.16$'dır.
+3. Euler yönteminin hatası yaklaşık $ch$'dir, bu yüzden $h$ 10'a bölünmelidir. Heun yönteminde hata yaklaşık $ch^2$'dir ve $h$, $\sqrt{10} = 3.16$'ya bölünmelidir.
 :::
 
 ## Alıştırmalar

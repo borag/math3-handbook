@@ -29,7 +29,7 @@ Tersine, bu tür bütün noktalar için $s(x, z) \le s(z, y)$ ise $f$ dışbüke
 :::
 
 ::: proof
-$z = tx + (1 - t)y$ yazın; burada $t = (y - z)/(y - x) \in (0, 1)$. O zaman $z - x = (1 - t)(y - x)$ ve $y - z = t(y - x)$ olur. Dışbükeylikten $f(z) \le t f(x) + (1 - t) f(y)$ olur. İki taraftan $f(x)$ çıkarın: $f(z) - f(x) \le (1 - t)\big(f(y) - f(x)\big)$. $z - x = (1 - t)(y - x)$ ile bölün ve $s(x, z) \le s(x, y)$ bulun. Şimdi eşitsizliği $f(y)$'den çıkarın: $f(y) - f(z) \ge t\big(f(y) - f(x)\big)$. $y - z = t(y - x)$ ile bölün ve $s(x, y) \le s(z, y)$ bulun. Tersi için, $s(x, z) \le s(z, y)$ eşitsizliği $t(1 - t)(y - x)$ ile çarpıldıktan sonra $t\big(f(z) - f(x)\big) \le (1 - t)\big(f(y) - f(z)\big)$ biçimini alır. Bu da $f(z) \le t f(x) + (1 - t) f(y)$ demektir.
+$z = tx + (1 - t)y$ yazın; burada $t = (y - z)/(y - x) \in (0, 1)$. O zaman $z - x = (1 - t)(y - x)$ ve $y - z = t(y - x)$ olur. Dışbükeylikten $f(z) \le t f(x) + (1 - t) f(y)$ olur. İki taraftan $f(x)$ çıkarın: $f(z) - f(x) \le (1 - t)\big(f(y) - f(x)\big)$. $z - x = (1 - t)(y - x)$ ile bölün ve $s(x, z) \le s(x, y)$ bulun. Şimdi eşitsizliği $f(y)$'den çıkarın: $f(y) - f(z) \ge t\big(f(y) - f(x)\big)$. $y - z = t(y - x)$ ile bölün ve $s(x, y) \le s(z, y)$ bulun. Karşıtı için, $s(x, z) \le s(z, y)$ eşitsizliği $t(1 - t)(y - x)$ ile çarpıldıktan sonra $t\big(f(z) - f(x)\big) \le (1 - t)\big(f(y) - f(z)\big)$ biçimini alır. Bu da $f(z) \le t f(x) + (1 - t) f(y)$ demektir.
 :::
 
 ::: lean lem:mvt-three-chords
@@ -44,7 +44,7 @@ $f$, açık bir $I$ aralığında türevlenebilir olsun.
 :::
 
 ::: proof
-1. $f$ dışbükey olsun ve $I$ içinde $x < y$ alın. @lem:mvt-three-chords gereğince $x < z < y$ için $s(x, z) \le s(x, y)$ olur. $z \to x^+$ iken sol taraf $f'(x)$ değerine yakınsar. Limitler zayıf eşitsizlikleri korur, bu yüzden $f'(x) \le s(x, y)$ olur. Aynı biçimde $s(x, y) \le s(z, y)$ ve $z \to y^-$ ifadeleri $s(x, y) \le f'(y)$ verir. Böylece $f'(x) \le f'(y)$ olur. Tersine, $f'$ artan olsun ve $x < z < y$ alın. @thm:mean-value gereğince $\xi_1 < z < \xi_2$ olacak biçimde $s(x, z) = f'(\xi_1)$ ve $s(z, y) = f'(\xi_2)$ vardır. Böylece $s(x, z) \le s(z, y)$ olur ve @lem:mvt-three-chords gereğince $f$ dışbükeydir.
+1. $f$ dışbükey olsun ve $I$ içinde $x < y$ alın. @lem:mvt-three-chords gereğince $x < z < y$ için $s(x, z) \le s(x, y)$ olur. $z \to x^+$ iken sol taraf $f'(x)$ değerine yakınsar. Limitler zayıf eşitsizlikleri korur, bu yüzden $f'(x) \le s(x, y)$ olur. Aynı biçimde $s(x, y) \le s(z, y)$ ve $z \to y^-$ ifadeleri $s(x, y) \le f'(y)$ verir. Böylece $f'(x) \le f'(y)$ olur. Tersine, $f'$ artan olsun ve $x < z < y$ alın. @thm:mean-value gereğince $\xi_1 < z < \xi_2$ olmak üzere $s(x, z) = f'(\xi_1)$ ve $s(z, y) = f'(\xi_2)$ olur. Böylece $s(x, z) \le s(z, y)$ olur ve @lem:mvt-three-chords gereğince $f$ dışbükeydir.
 2. @prop:derivative-sign-monotone önermesini $f'$ türevine uygulayın: $f'$, ancak ve ancak $I$ üzerinde $f'' \ge 0$ ise $I$ üzerinde artandır. Sonra madde 1'i kullanın.
 3. $x > c$ için madde 1'in ispatı $f'(c) \le s(c, x)$ verir; bunu $x - c > 0$ ile çarpın. $x < c$ için $s(x, c) \le f'(c)$ verir; bunu $x - c < 0$ ile çarpın, bu eşitsizliğin yönünü çevirir. Her iki durumda da $f(x) - f(c) \ge f'(c)(x - c)$ olur.
 :::

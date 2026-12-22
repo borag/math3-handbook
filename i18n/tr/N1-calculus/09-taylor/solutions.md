@@ -79,7 +79,7 @@ $h = x - a$ olsun:
 ::: solution exr:tay-sin-cubic
 1. $\sin$ fonksiyonunun 0'daki Taylor polinomları $T_3 = T_4 = x - x^3/6$ eşitliğini sağlar ve beşinci türev $\cos$'tür, $|\cos| \le 1$. $n = 4$ ile @cor:tay-bound gereğince hata en çok $|x|^5/120 \le 0.5^5/120 = 2.604 \times 10^{-4}$ olur.
 2. $T_3(0.5) = 0.4791667$, dolayısıyla gerçek hata $2.589 \times 10^{-4}$'tür. $\cos$ fonksiyonu $[0, 0.5]$ üzerinde 1'e yakın olduğundan sınır yakındır.
-3. 4\. dereceden terim 0'dır, dolayısıyla $T_3 = T_4$ ve $R_4$'ü kullanabiliriz. Dördüncü türev için $|\sin| \le 1$ sınırıyla $R_3$ kalanı yalnızca $0.5^4/24 = 2.6 \times 10^{-3}$ verir, yani on kat fazla.
+3. 4\. dereceden terim 0'dır, dolayısıyla $T_3 = T_4$ ve $R_4$'ü kullanabiliriz. Dördüncü türev için $|\sin| \le 1$ sınırıyla $R_3$ kalanı yalnızca $0.5^4/24 = 2.6 \times 10^{-3}$ verir, yani on katı.
 :::
 
 ::: solution exr:tay-limits

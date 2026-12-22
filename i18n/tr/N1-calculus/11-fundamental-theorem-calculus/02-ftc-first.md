@@ -64,7 +64,7 @@ Alt sınırı $x$'e bağlı olan bir integralde önce $\int_{u(x)}^{c} f = -\int
 Bu örnekte $F$ fonksiyonunu hiç hesaplamadık ve okul fonksiyonlarıyla yazılmış hiçbir formül onu vermez. Birinci biçim yine de $F$ fonksiyonunun türevini verir.
 
 ::: pitfall pit:ftc-not-a-formula
-Birinci biçim, sürekli bir fonksiyonun, türevi $f$ olan bir fonksiyonu olduğunu, yani $F$ fonksiyonunu ispatlar. $F$ için polinomlar, kökler, $\exp$, $\ln$, $\sin$ ve $\cos$ cinsinden bir formül sözü vermez. $\sqrt{1 + t^4}$ için ya da $\exp(-t^2)$ için böyle bir formül yoktur ve bu, Liouville'in 1830'lardan kalma bir teoremidir. Yine de $F$ fonksiyonu vardır ve toplamlarla hesaplayabileceğiniz değerleri vardır.
+Birinci biçim, sürekli bir $f$ fonksiyonu için türevi $f$ olan bir fonksiyonun, yani $F$'nin, bulunduğunu ispatlar. $F$ için polinomlar, kökler, $\exp$, $\ln$, $\sin$ ve $\cos$ cinsinden bir formül sözü vermez. $\sqrt{1 + t^4}$ için ya da $\exp(-t^2)$ için böyle bir formül yoktur ve bu, Liouville'in 1830'lardan kalma bir teoremidir. Yine de $F$ fonksiyonu vardır ve toplamlarla hesaplayabileceğiniz değerleri vardır.
 :::
 
 ::: check chk:ftc-first

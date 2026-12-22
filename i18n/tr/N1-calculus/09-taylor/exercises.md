@@ -93,7 +93,7 @@ Bu, Fourier'nin verdiği ve $e$ sayısının irrasyonel olduğunu gösteren ispa
 
 1. $s_n = \sum_{k=0}^{n} 1/k!$ olsun. Her $n$ için $n!\, s_n$ sayısının bir tam sayı olduğunu ispatlayın.
 2. $0 < n!\,(e - s_n) < 3/(n + 1)$ olduğunu ispatlamak için @eq:tay-e-error eşitsizliğini kullanın.
-3. $p, q \ge 1$ tam sayıları için $e = p/q$ olduğunu varsayın. 2. şıkkı $n = \max(q, 2)$ ile uygulayın ve bir çelişki elde edin.
+3. $p, q \ge 1$ tam sayıları için $e = p/q$ olduğunu varsayın. Madde 2'yi $n = \max(q, 2)$ ile uygulayın ve bir çelişki elde edin.
 :::
 
 ::: exercise exr:tay-log-series {level=3}

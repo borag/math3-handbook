@@ -14,7 +14,7 @@ reviewed_by: ""
 - Her $x > 0$ sayısının tek bir pozitif $n$. dereceden kökü vardır (@thm:reals-nth-root). Kesin rasyonel aritmetikle ikiye bölme yöntemi $\sqrt{2}$ değerini istenen sayıda basamağa kadar hesaplar.
 - İç içe, kapalı ve sınırlı aralıkların bir ortak noktası vardır; uzunlukları 0'a küçüldüğünde ise tek bir ortak noktası vardır (@prop:reals-nested-intervals). Ondalık gösterimler, uzunluğu $10^{-k}$ olan iç içe aralıklardır.
 - $\mathbb{R}$ sayılamazdır (@thm:reals-uncountable), bu yüzden gerçek sayıların çoğu irrasyoneldir.
-- Dedekind kesimleri ya da Cauchy dizileri $\mathbb{R}$'yi $\mathbb{Q}$'dan kurar ve herhangi iki tam sıralı cisim, bir yeniden adlandırma farkıyla aynıdır (@prop:reals-unique-field).
+- Dedekind kesimleri ya da Cauchy dizileri $\mathbb{R}$'yi $\mathbb{Q}$'dan kurar ve herhangi iki tam sıralı cisim, tek bir yeniden adlandırma farkıyla aynıdır (@prop:reals-unique-field).
 
 ## Semboller
 

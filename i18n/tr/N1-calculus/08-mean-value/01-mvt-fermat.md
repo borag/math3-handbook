@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kenarı 12 santimetre olan kare biçimli bir kartonun her köşesinden kenarı $x$ olan bir kare kesin ve dört kanadı yukarı katlayın. Üstü açık kutunun hacmi $0 \le x \le 6$ için $V(x) = x(12 - 2x)^2$ olur. Ekstremum değer teoremine (@thm:extreme-value) göre sürekli $V$ fonksiyonunun $[0, 6]$ aralığında bir en büyük değeri vardır. Bu kısım türevin bu değeri nasıl bulduğunu gösterir: pürüzsüz bir tepenin zirvesinde teğet doğru yataydır.
+Kenarı 12 santimetre olan kare biçimli bir kartonun her köşesinden kenarı $x$ olan bir kare kesin ve dört kanadı yukarı katlayın. Üstü açık kutunun hacmi $0 \le x \le 6$ için $V(x) = x(12 - 2x)^2$ olur. Uç değer teoremine (@thm:extreme-value) göre sürekli $V$ fonksiyonunun $[0, 6]$ aralığında bir en büyük değeri vardır. Bu kısım türevin bu değeri nasıl bulduğunu gösterir: pürüzsüz bir tepenin zirvesinde teğet doğru yataydır.
 
 ::: definition def:local-maximum (Yerel maksimum)
 $f : D \to \mathbb{R}$ ve $c \in D$ olsun. $|x - c| < \delta$ koşulunu sağlayan her $x \in D$ için $f(x) \le f(c)$ olacak şekilde bir $\delta > 0$ varsa $f$ fonksiyonunun $c$ noktasında bir **yerel maksimum** (local maximum) vardır.

@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 1'e ihtiyacınız var: mutlak değer ve üçgen eşitsizliği (@thm:reals-triangle), Arşimet özelliği ve onun sonucu olan, büyük $n$ için $1/n < \varepsilon$ eşitsizliği (@cor:reals-one-over-n) ve $n$. dereceden kökler (@thm:reals-nth-root). F1'den niceleyiciler ve değillemeleri (F1, Bölüm 2), doğal sayılar üzerinde tanımlı fonksiyonlar olarak diziler (F1, Bölüm 5) ve Bernoulli eşitsizliği ile binom teoremiyle birlikte tümevarım (F1, Bölüm 7) gerekiyor.
+Bölüm 1'e ihtiyacınız var: mutlak değer ve üçgen eşitsizliği (@thm:reals-triangle), Arşimet özelliği ve onun sonucu olan, büyük $n$ için $1/n < \varepsilon$ eşitsizliği (@cor:reals-one-over-n) ve $n$. dereceden kökler (@thm:reals-nth-root). F1'den niceleyiciler ve değillemeleri (F1, Bölüm 2), doğal sayılar üzerinde tanımlı fonksiyonlar olarak diziler (F1, Bölüm 5) ve Bernoulli eşitsizliği ve binom teoremiyle birlikte tümevarım (F1, Bölüm 7) gerekiyor.

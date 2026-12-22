@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Alt ve üst toplamlar, $f$ fonksiyonunun her parçadaki infimumunu ve supremumunu gerektirir. Çoğu fonksiyon için bunları hesaplamak zordur. Bir bilgisayar ya da bir değer tablosu olan biri bunun yerine her parçada $f$ fonksiyonunun tek bir değerini alır. Bu, integralin Riemann'ın 1854'teki kendi biçimidir.
+Alt ve üst toplamlar, $f$ fonksiyonunun her parçadaki infimumunu ve supremumunu gerektirir. Çoğu fonksiyon için bunları hesaplamak zordur. Bir bilgisayar ya da bir değer tablosu olan biri bunun yerine her parçada $f$ fonksiyonunun tek bir değerini alır. Bu, Riemann'ın 1854'te integrale kendi verdiği biçimdir.
 
 ::: definition def:riemann-sum (Riemann toplamı)
 $P = \{x_0, \dots, x_n\}$, $[a, b]$ aralığının bir bölüntüsü olsun. Her parçadan birer tane olmak üzere seçilen $t_k \in [x_{k-1}, x_k]$ noktalarına etiket denir. $P$ bölüntüsü ve $t = (t_1, \dots, t_n)$ etiketleri birlikte bir **etiketli bölüntü** (tagged partition) oluşturur. $f$ fonksiyonunun bu etiketli bölüntü için **Riemann toplamı** (Riemann sum) şudur:
@@ -21,11 +21,11 @@ Artan bir fonksiyonda etiket olarak sol uçlar alt toplamı, sağ uçlar üst to
 $f(x) = 0.6 + 1.2x - 0.35x^2$ fonksiyonu, $[0, 3]$ aralığında beş eşit parçayla. Her dikdörtgenin yüksekliği, grafik üzerindeki nokta olan etiketteki $f(t_k)$ değeridir. (a) Sol uçlar, (b) sağ uçlar, (c) orta noktalar, (d) etiketler parçaların $0.15$, $0.8$, $0.45$, $0.9$, $0.3$ kesirlerinde. İntegral $4.05$'tir ve dört toplam $3.8520$, $4.1220$, $4.0815$ ve $3.9950$'dir.
 :::
 
-Dört toplam birbirinden farklıdır ama dördü de Bölüm 11'in hesapladığı $4.05$ integralinin $0.2$ yakınında kalır. En yakın olan, $0.0315$ hatayla orta nokta toplamıdır. $[0, 1]$ aralığında $x^2$ için ve $n$ eşit parçayla orta nokta toplamı şudur:
+Dört toplam birbirinden farklıdır ama dördü de Bölüm 11'in hesapladığı $4.05$ integralinden en çok $0.2$ uzaktadır. En yakın olan, $0.0315$ hatayla orta nokta toplamıdır. $[0, 1]$ aralığında $x^2$ için ve $n$ eşit parçayla orta nokta toplamı şudur:
 $$ \frac1n \sum_{k=1}^{n} \Big( \frac{k - \tfrac12}{n} \Big)^2 = \frac13 - \frac{1}{12 n^2} , $$
 ve Go programının testleri bunu $n \le 40$ için kontrol eder. Hatası $1/n^2$ gibi azalır, alt ve üst toplamların hatası ise $1/n$ gibi azalır. Farkı Bölüm 13 açıklar.
 
-Riemann toplamlarının “parçalar küçüldükçe integrale yöneldiğini” söyleyebilmek için parçaların büyüklüğünü ölçen bir niceliğe ihtiyacımız var.
+Riemann toplamlarının “parçalar küçüldükçe integrale yakınsadığını” söyleyebilmek için parçaların büyüklüğünü ölçen bir niceliğe ihtiyacımız var.
 
 ::: definition def:mesh (İncelik)
 Bir $P$ bölüntüsü için **incelik** (mesh), en geniş parçasının genişliğidir:
@@ -52,7 +52,7 @@ $$ U(f, P) - L(f, P) < U(f, P_0) - L(f, P_0) + 4NB\delta < \frac{\varepsilon}{2}
 
 Şimdi 2'nin 1'i gerektirdiğini gösterelim. $\varepsilon > 0$ olsun, $\delta$ değerini 2'deki gibi alalım ve $\operatorname{mesh}(P) < \delta$ olan bir $P$ bölüntüsü seçelim. Her parçada $M_k - \varepsilon/(b - a)$ sayısı değerlerin bir üst sınırı değildir. Bu yüzden $f(t_k) > M_k - \varepsilon/(b - a)$ olan bir $t_k$ etiketi vardır (@prop:reals-sup-approx). Bu etiketler için şu olur:
 $$ S(f, P, t) > \sum_{k=1}^{n} \Big( M_k - \frac{\varepsilon}{b - a} \Big) \Delta x_k = U(f, P) - \varepsilon , $$
-dolayısıyla $U(f, P) < S(f, P, t) + \varepsilon < I + 2\varepsilon$ bulunur. En büyük alt sınırlara yakın etiketlerle aynı biçimde $L(f, P) > I - 2\varepsilon$ olur. Böylece $U(f, P) - L(f, P) < 4\varepsilon$ olur ve $f$, @thm:riemann-criterion gereğince integrallenebilirdir. İntegrali, her $\varepsilon > 0$ için $[L(f, P), U(f, P)] \subseteq (I - 2\varepsilon, I + 2\varepsilon)$ aralığında yer alır, yani integral $I$'dır.
+dolayısıyla $U(f, P) < S(f, P, t) + \varepsilon < I + 2\varepsilon$ bulunur. İnfimumlara yakın etiketlerle aynı biçimde $L(f, P) > I - 2\varepsilon$ olur. Böylece $U(f, P) - L(f, P) < 4\varepsilon$ olur ve $f$, @thm:riemann-criterion gereğince integrallenebilirdir. İntegrali, her $\varepsilon > 0$ için $[L(f, P), U(f, P)] \subseteq (I - 2\varepsilon, I + 2\varepsilon)$ aralığında yer alır, yani integral $I$'dır.
 :::
 
 ::: lean thm:riemann-sums-converge

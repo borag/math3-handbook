@@ -19,7 +19,7 @@ Her $n$ için $a_n \ge 0$ olsun. O zaman $\sum a_n$ ancak ve ancak kısmi toplam
 :::
 
 ::: proof
-$s_{n+1} = s_n + a_{n+1} \ge s_n$ olduğundan kısmi toplamlar artar. Üstten sınırlı artan bir dizi, @thm:monotone-convergence gereğince yakınsar. Yakınsak bir dizi sınırlıdır (@prop:convergent-bounded), bu da karşıt yönü verir. Kısmi toplamlar sınırlı değilse her $M$ için bir $s_N$, $M$'den büyüktür ve $n \ge N$ olan bütün $s_n$ de öyledir. Dolayısıyla $s_n \to \infty$ olur.
+$s_{n+1} = s_n + a_{n+1} \ge s_n$ olduğundan kısmi toplamlar artar. Üstten sınırlı artan bir dizi, @thm:monotone-convergence gereğince yakınsar. Yakınsak bir dizi sınırlıdır (@prop:convergent-bounded), bu da karşıtını verir. Kısmi toplamlar sınırlı değilse her $M$ için bir $s_N$, $M$'den büyüktür ve $n \ge N$ olan bütün $s_n$ de öyledir. Dolayısıyla $s_n \to \infty$ olur.
 :::
 
 ::: lean prop:ser-nonneg-bounded

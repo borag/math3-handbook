@@ -73,7 +73,7 @@ $[0, 1]$ üzerinde $f_n(x) = nx(1 - x^2)^n$ olsun.
 
 1. $[0, 1]$ üzerinde noktasal olarak $f_n \to 0$ olduğunu gösterin.
 2. $\int_0^1 f_n$ integralini $-\dfrac{n(1 - x^2)^{n+1}}{2(n+1)}$ ters türeviyle ve @thm:ftc-second ile hesaplayın ve limitini bulun.
-3. Bunun @thm:uniform-limit-integral ile çelişmediğini açıklayın. Bernoulli eşitsizliğini kullanarak $f_n(1/n) \ge 1 - 1/n$ olduğunu gösterin ve böylece bunu doğrulayın.
+3. Bunun @thm:uniform-limit-integral ile neden çelişmediğini açıklayın. Bernoulli eşitsizliğini kullanarak $f_n(1/n) \ge 1 - 1/n$ olduğunu gösterin ve böylece bunu doğrulayın.
 :::
 
 ::: exercise exr:fs-termwise {level=2}
@@ -121,7 +121,7 @@ $f_n$, $[a, b]$ üzerinde Riemann integrallenebilir olsun (@def:riemann-integral
 ::: exercise exr:fs-takagi-modulus {level=3}
 $T$ Takagi fonksiyonu olsun ve $m \ge 1$ için $|x - y| \le 2^{-m}$ olsun. Şunu ispatlayın:
 $$ |T(x) - T(y)| \le m|x - y| + 2^{-m} \le (m + 1)\,2^{-m} . $$
-@def:uniformly-continuous içindeki her $\varepsilon$ için bir $\delta$ çıkarın. Her $x, y$ için $|T(x) - T(y)| \le K|x - y|$ biçiminde hiçbir sınırın geçerli olmadığını gösterin.
+@def:uniformly-continuous içindeki her $\varepsilon$ için bir $\delta$ çıkarın. Hiçbir $K$ için $|T(x) - T(y)| \le K|x - y|$ sınırının bütün $x, y$ için birden geçerli olmadığını gösterin.
 :::
 
 ::: exercise exr:fs-bernstein-lipschitz {level=3}

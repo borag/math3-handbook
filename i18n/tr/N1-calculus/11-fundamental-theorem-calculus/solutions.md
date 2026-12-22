@@ -146,7 +146,7 @@ Buradaki son adım madde 1'den gelir.
 :::
 
 ::: solution exr:ftc-young
-1. $f$'nin grafiğinin $[0, a]$ üzerindeki altında kalan bölgenin alanı $\int_0^a f$'dir. Grafiğin solunda, dikey eksendeki $[0, b]$ üzerinde kalan bölgenin alanı $\int_0^b f^{-1}$'dir, çünkü $f^{-1}$'in grafiği, $f$'nin grafiğinin $y = x$ doğrusuna göre yansımasıdır. İki bölge birlikte $[0, a] \times [0, b]$ dikdörtgenini örter. $b = f(a)$ ise dikdörtgeni tam doldururlar, değilse biri dikdörtgenin dışına taşar.
+1. $f$'nin grafiğinin altında, $[0, a]$ üzerinde kalan bölgenin alanı $\int_0^a f$'dir. Grafiğin solunda, düşey eksendeki $[0, b]$ üzerinde kalan bölgenin alanı $\int_0^b f^{-1}$'dir, çünkü $f^{-1}$'in grafiği, $f$'nin grafiğinin $y = x$ doğrusuna göre yansımasıdır. İki bölge birlikte $[0, a] \times [0, b]$ dikdörtgenini örter. $b = f(a)$ ise dikdörtgeni tam doldururlar, değilse biri dikdörtgenin dışına taşar.
 2. Ters fonksiyon $f^{-1}$ süreklidir (Bölüm 6). $[0, a]$ üzerinde $g = f$ ile @thm:substitution ve sonra kısmi integrasyonla şunu elde ederiz:
 $$ \int_0^{f(a)} f^{-1}(y) \, dy = \int_0^a f^{-1}\big( f(x) \big) f'(x) \, dx = \int_0^a x f'(x) \, dx = a f(a) - \int_0^a f . $$
 3. $b > f(a)$ olsun. $y > f(a)$ için $f^{-1}(y) > a$, bu yüzden @prop:ri-positive-integral gereğince $\int_{f(a)}^{b} f^{-1} > a (b - f(a))$. Madde 2 ile $\int_0^a f + \int_0^b f^{-1} > a f(a) + a (b - f(a)) = ab$. $b < f(a)$ için $(b, f(a))$ üzerinde $f^{-1}(y) < a$, bu yüzden $\int_b^{f(a)} f^{-1} < a (f(a) - b)$ ve $\int_0^a f + \int_0^b f^{-1} = a f(a) - \int_b^{f(a)} f^{-1} > ab$.

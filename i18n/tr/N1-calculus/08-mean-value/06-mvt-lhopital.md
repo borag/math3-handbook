@@ -26,7 +26,7 @@ $\varepsilon > 0$ olsun ve $a < t < a + \delta$ için $|f'(t)/g'(t) - L| < \vare
 @fig:mvt-lhopital, kuralı 0'ın yakınında $f(x) = \sqrt{1 + x} - 1$ ve $g(x) = x$ için gösterir.
 
 ::: figure fig:mvt-lhopital {fig=n1-lhopital width=1}
-(a) 0'ın yakınında $f(x) = \sqrt{1 + x} - 1$ ve $g(x) = x$ fonksiyonları. İkisi de 0'a yakınsar ve 0'ın yakınında $f$ grafiği, kesikli çizilen $\tfrac12 x$ doğrusuna yakındır. (b) 0'da değeri olmayan $f(x)/g(x)$ oranı ve renkli çizilen $f'(x)/g'(x) = 1/\big(2\sqrt{1 + x}\big)$ türevlerin oranı. İkisi de $x \to 0$ iken $\tfrac12$'ye yakınsar.
+(a) 0'ın yakınında $f(x) = \sqrt{1 + x} - 1$ ve $g(x) = x$ fonksiyonları. İkisi de 0'a yakınsar ve 0'ın yakınında $f$ grafiği, kesikli çizilen $\tfrac12 x$ doğrusuna yakındır. (b) 0'da değeri olmayan $f(x)/g(x)$ oranı ve türevlerin renkli çizilen $f'(x)/g'(x) = 1/\big(2\sqrt{1 + x}\big)$ oranı. İkisi de $x \to 0$ iken $\tfrac12$'ye yakınsar.
 :::
 
 ::: example ex:mvt-lhopital (L'Hôpital kuralıyla limitler)

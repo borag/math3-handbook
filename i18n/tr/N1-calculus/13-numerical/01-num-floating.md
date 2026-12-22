@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Go'ya, Python'a ya da bütün basamakları gösteren bir hesap tablosuna `0.1 + 0.2` yazın. Cevap `0.30000000000000004` çıkar ve `0.1 + 0.2 == 0.3` testi yanlış sonuç verir. Bilgisayar gerçek sayıların çoğunu küçük bir hatayla saklar ve her işlem bir küçük hata daha ekler. Bu kısım bu hatalar için bir sınır ispatlar ve bölümün geri kalanı yalnızca bu sınırı kullanır.
+Go'ya, Python'a ya da bütün basamakları gösteren bir hesap tablosuna `0.1 + 0.2` yazın. Cevap `0.30000000000000004` çıkar ve `0.1 + 0.2 == 0.3` testi “yanlış” (false) değerini verir. Bilgisayar gerçek sayıların çoğunu küçük bir hatayla saklar ve her işlem bir küçük hata daha ekler. Bu kısım bu hatalar için bir sınır ispatlar ve bölümün geri kalanı yalnızca bu sınırı kullanır.
 
 Go'da bir program, bir gerçek sayıyı `float64` tipinde saklar. Bu tip, IEEE 754 standardının binary64 biçimidir. Biçim 64 bitten oluşur: biri işaret için, 11'i 2'nin bir kuvveti için, 52'si basamaklar için.
 
@@ -48,12 +48,12 @@ $$ q(h) = \frac{(1 + h)^3 - 1}{h} = 3 + 3h + h^2 $$
 fark bölümü, $h \to 0$ iken $f'(1) = 3$'e yakınsar. $3h + h^2$ kesme hatası, $h$ azaldıkça azalır. `float64` içinde $(1 + h)^3$ sayısı yaklaşık $u$ kadar bir hata taşır, çıkarma bu hatayı korur ve $h$'ye bölme onu yaklaşık $u/h$ büyüklüğünde bir yuvarlama hatasına çevirir. Bu hata $h$ azaldıkça büyür (@fig:num-float-difference).
 
 ::: figure fig:num-float-difference {fig=n1-float-difference width=0.75}
-`float64` içinde hesaplanan $q(h) = ((1 + h)^3 - 1)/h$ fark bölümünün $\lvert q(h) - 3 \rvert$ hatası; $h$ değeri $1$'den $10^{-15}$'e kadar, iki eksen de on'un kuvvetleri ölçeğinde. Sağda hata $3h$ kesme hatasını izler. Solda $2u/h$ yuvarlama hatasını izler. En küçük hata olan $4.0 \cdot 10^{-9}$, $\sqrt{u}$ yakınındaki $h = 10^{-8}$ noktasındadır. $h = 10^{-15}$ noktasında hata $0.33$'tür.
+`float64` içinde hesaplanan $q(h) = ((1 + h)^3 - 1)/h$ fark bölümünün $\lvert q(h) - 3 \rvert$ hatası; $h$ değeri $1$'den $10^{-15}$'e kadar, iki eksen de 10'un kuvvetleri ölçeğinde. Sağda hata $3h$ kesme hatasını izler. Solda $2u/h$ yuvarlama hatasını izler. En küçük hata olan $4.0 \cdot 10^{-9}$, $\sqrt{u}$ yakınındaki $h = 10^{-8}$ noktasındadır. $h = 10^{-15}$ noktasında hata $0.33$'tür.
 :::
 
 En iyi adım iki hatayı dengeler: $3h \approx u/h$ eşitliği $h \approx \sqrt{u/3} \approx 6 \cdot 10^{-9}$ verir ve hata $\sqrt{u} \approx 10^{-8}$ civarındadır. Yani `float64` içinde bir fark bölümü, $h$ ne kadar küçük alınırsa alınsın, 16 değil yaklaşık 8 doğru basamak verir.
 
-Her sayısal yöntemde bu iki tür hata vardır. Bu bölümün teoremleri yöntem hatasını sınırlar; bu, tam gerçek sayılar hakkında bir ifadedir. Bu bölümdeki yöntemlerin çoğunun yuvarlama hataları sayıların büyüklüğünün $u$ katı civarında kalır. Kalmadıkları yerde metin bunu belirtir.
+Her sayısal yöntemde bu iki tür hata vardır. Bu bölümün teoremleri yöntem hatasını sınırlar; bu, kesin gerçek sayılar hakkında bir ifadedir. Bu bölümdeki yöntemlerin çoğunun yuvarlama hataları sayıların büyüklüğünün $u$ katı civarında kalır. Kalmadıkları yerde metin bunu belirtir.
 
 ::: pitfall pit:num-equality
 Hesaplanan iki sayının eşitliğini test etmeyin. `x == 0.3` testi `x = 0.1 + 0.2` için başarısız olur ve 0'dan başlayan bir `for x != 1 { x += 0.1 }` döngüsü hiç durmaz. Sayıların büyüklüğüne uygun bir toleransla karşılaştırın: $\tau$, $u \lvert y \rvert$ değerinin birkaç katı ya da daha fazlası olmak üzere $\lvert x - y \rvert \le \tau$ koşulunu kullanın. Döngüleri bir sayaçla ya da bir eşitsizlikle durdurun.

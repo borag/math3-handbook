@@ -13,7 +13,7 @@ $f : [0, 1] \to \mathbb{R}$ ve $n \ge 1$ olsun. $f$ fonksiyonunun $n$. dereceden
 $$ B_n f(x) = \sum_{k=0}^n f\!\left(\frac kn\right) b_{n,k}(x) , \qquad b_{n,k}(x) = \binom nk x^k (1 - x)^{n-k} . $$
 :::
 
-$B_n f$ yalnızca $f(0), f(\tfrac1n), \dots, f(1)$ olmak üzere $n + 1$ değeri kullanır ve en çok $n$ dereceli bir polinomdur. $x \in [0, 1]$ için $b_{n,k}(x)$ ağırlıkları en az 0'dır. Biraz olasılık biliyorsanız: $b_{n,k}(x)$, yazı gelme olasılığı $x$ olan bir madenî paranın $n$ atışında tam $k$ kez yazı gelme olasılığıdır. O zaman yazı sayısı $nx$ civarındadır, yani $k/n$ sayısı $x$'e yakındır ve $B_n f(x)$, $x$'e yakın noktalardaki $f(k/n)$ değerlerinin bir ortalamasıdır. Sonraki lemma “yakın” sözünü kesinleştirir.
+$B_n f$ yalnızca $f(0), f(\tfrac1n), \dots, f(1)$ olmak üzere $n + 1$ değeri kullanır ve en çok $n$ dereceli bir polinomdur. $x \in [0, 1]$ için $b_{n,k}(x)$ ağırlıkları en az 0'dır. Biraz olasılık biliyorsanız: $b_{n,k}(x)$, tura gelme olasılığı $x$ olan bir madenî paranın $n$ atışında tam $k$ kez tura gelme olasılığıdır. O zaman tura sayısı $nx$ civarındadır, yani $k/n$ sayısı $x$'e yakındır ve $B_n f(x)$, $x$'e yakın noktalardaki $f(k/n)$ değerlerinin bir ortalamasıdır. Sonraki lemma “yakın” sözünü kesinleştirir.
 
 ::: lemma lem:fs-bernstein-moments (Üç toplam)
 $n \ge 1$ ve her $x$ için
@@ -56,7 +56,7 @@ ve @eq:fs-moments içindeki üçüncü toplama göre bu grup en çok $\dfrac{2M}
 $$ \lVert f - B_n f \rVert_{[0, 1]} \le \frac\varepsilon2 + \frac{M}{2n\delta^2} , $$ {#eq:fs-bernstein-bound}
 ve bu, $n > M/(\varepsilon\delta^2)$ olan her $n$ için $\varepsilon$'nin altındadır. Sınır $x$'e bağlı değildir, dolayısıyla $B_n f \to f$ yakınsaklığı düzgündür.
 
-Genel bir $[a, b]$ için $t \in [0, 1]$ olmak üzere $g(t) = f(a + t(b - a))$ alın. O zaman $g$ süreklidir ve birinci kısım, $\lVert g - q \rVert_{[0, 1]} < \varepsilon$ olan bir $q$ polinomu verir. $p(x) = q\big((x - a)/(b - a)\big)$ fonksiyonu bir polinomdur ve $x \in [a, b]$ için $t = (x - a)/(b - a)$ sayısı $[0, 1]$ içinde kalır, dolayısıyla $|f(x) - p(x)| = |g(t) - q(t)| < \varepsilon$ olur.
+Genel bir $[a, b]$ için $t \in [0, 1]$ olmak üzere $g(t) = f(a + t(b - a))$ alın. O zaman $g$ süreklidir ve ispatın ilk yarısı, $\lVert g - q \rVert_{[0, 1]} < \varepsilon$ olan bir $q$ polinomu verir. $p(x) = q\big((x - a)/(b - a)\big)$ fonksiyonu bir polinomdur ve $x \in [a, b]$ için $t = (x - a)/(b - a)$ sayısı $[0, 1]$ içinde kalır, dolayısıyla $|f(x) - p(x)| = |g(t) - q(t)| < \varepsilon$ olur.
 :::
 
 $B_n f(x)$ değerini hesaplamak için binom katsayılarını açmamız gerekmez. Otomobil üreticisi Citroën'de mühendis olan Paul de Casteljau, 1959'da yinelenen ortalamalardan oluşan bir şema buldu. Bu şema, bilgisayar grafiğinde Bézier eğrilerini çizmenin standart yoludur.

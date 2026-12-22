@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Riemann ölçütü, farkı küçük olan bir bölüntü ister. İki büyük fonksiyon sınıfı için böyle bir bölüntüyü bulmak kolaydır: monoton fonksiyonlar ve sürekli fonksiyonlar. İki ispat da eşit parçalar kullanır. Bir $n$ pozitif tam sayısı için $P_n$, $[a, b]$ aralığının $h = (b - a)/n$ genişliğinde $n$ parçaya ve $x_k = a + kh$ noktalarına göre bölüntüsü olsun.
+Riemann ölçütü, farkı küçük olan bir bölüntü ister. İki büyük fonksiyon sınıfı için böyle bir bölüntüyü bulmak kolaydır: monoton fonksiyonlar ve sürekli fonksiyonlar. İki ispat da eşit parçalar kullanır. Bir $n$ pozitif tam sayısı için $P_n$, $[a, b]$ aralığının $h = (b - a)/n$ genişliğinde $n$ parçaya bölüntüsü olsun; noktaları $x_k = a + kh$'dir.
 
 ## Monoton fonksiyonlar
 
@@ -46,7 +46,7 @@ $[a, b]$ üzerindeki her sürekli fonksiyon $[a, b]$ üzerinde integrallenebilir
 :::
 
 ::: proof
-Ekstremum değer teoremiyle (@thm:extreme-value) $f$ sınırlıdır. $\varepsilon > 0$ olsun. Heine-Cantor teoremiyle (@thm:heine-cantor) $f$, $[a, b]$ üzerinde düzgün süreklidir, bu yüzden şunu sağlayan bir $\delta > 0$ vardır:
+Uç değer teoremiyle (@thm:extreme-value) $f$ sınırlıdır. $\varepsilon > 0$ olsun. Heine-Cantor teoremiyle (@thm:heine-cantor) $f$, $[a, b]$ üzerinde düzgün süreklidir, bu yüzden şunu sağlayan bir $\delta > 0$ vardır:
 $$ |f(x) - f(y)| < \frac{\varepsilon}{b - a} \qquad\text{şu koşulu sağlayan her } x, y \in [a, b] \text{ için: } |x - y| < \delta . $$
 $h = (b - a)/n < \delta$ olacak şekilde $n$ seçin. $[x_{k-1}, x_k]$ parçasında fonksiyon süreklidir, bu yüzden @thm:extreme-value gereğince supremumunu ve infimumunu değer olarak alır: parçanın bazı $s_k, t_k$ noktaları için $M_k = f(s_k)$ ve $m_k = f(t_k)$ olur. O zaman $|s_k - t_k| \le h < \delta$ olduğundan $M_k - m_k < \varepsilon/(b - a)$ bulunur. Buradan şu elde edilir:
 $$ U(f, P_n) - L(f, P_n) = \sum_{k=1}^{n} (M_k - m_k) \, h < \frac{\varepsilon}{b - a} \sum_{k=1}^{n} h = \varepsilon , $$
@@ -65,7 +65,7 @@ $$ |x^2 - y^2| = |x + y| \, |x - y| \le 6 |x - y| . $$
 İspat, $|x - y| < \delta$ olduğunda $|f(x) - f(y)| < 0.01/3$ ister, bu yüzden $\delta = 0.01/18$ işe yarar. O zaman $n > 3/\delta = 5400$ parça yeterlidir. Fonksiyon artan olduğundan @thm:monotone-integrable ispatı da uygulanır ve $3 \cdot 9/n$ farkını verir; bu fark $n > 2700$ için $0.01$'den küçüktür. Sürekli fonksiyonlar için sınır daha kabadır, çünkü değerlerin sırasını kullanmaz.
 :::
 
-Bu iki teorem, ilk bir dersin çoğu fonksiyonunu kapsar: polinomlar, $\sqrt x$ ve Bölüm 16'daki $\exp$, $\ln$, $\sin$, $\cos$ fonksiyonları tanım kümelerinin kapalı aralıklarında. Ayrıca bir sonraki kısmın kurallarıyla birleşirler. Sonlu sayıda sıçrama dışında sürekli olan bir fonksiyon integrallenebilirdir (@exr:ri-finitely-many-discontinuities), bir basamak fonksiyonu da öyledir (@exr:ri-step-functions).
+Bu iki teorem, ilk bir analiz dersindeki fonksiyonların çoğunu kapsar: polinomlar, $\sqrt x$ ve Bölüm 16'daki $\exp$, $\ln$, $\sin$, $\cos$ fonksiyonları tanım kümelerinin kapalı aralıklarında. Ayrıca bir sonraki kısmın kurallarıyla birleşirler. Sonlu sayıda sıçrama dışında sürekli olan bir fonksiyon integrallenebilirdir (@exr:ri-finitely-many-discontinuities), bir basamak fonksiyonu da öyledir (@exr:ri-step-functions).
 
 ::: pitfall pit:ri-continuity-needs-closed
 @thm:continuous-integrable ispatı, $f$ fonksiyonunun uçlar dâhil $[a, b]$ kapalı aralığında sürekli olmasını gerektirir. $1/x$ fonksiyonu $(0, 1]$ üzerinde süreklidir; $[0, 1]$ üzerinde ise 0'daki değeri ne olursa olsun sınırsızdır, dolayısıyla integrallenebilir değildir. $(a, b)$ üzerinde sürekli ve sınırlı olan bir fonksiyon $[a, b]$ üzerinde integrallenebilirdir, ama bunun için ek bir akıl yürütme gerekir (@exr:ri-finitely-many-discontinuities).

@@ -43,7 +43,7 @@ Her Cauchy dizisi sınırlıdır.
 Tanımda $\varepsilon = 1$ alın. Her $n \ge N$ için $\lvert a_n - a_N \rvert < 1$ olacak şekilde bir $N$ vardır, dolayısıyla bu $n$ değerleri için $\lvert a_n \rvert < \lvert a_N \rvert + 1$ olur. O zaman her $n$ için $\lvert a_n \rvert \le \max\{ \lvert a_1 \rvert, \dots, \lvert a_{N-1} \rvert, \lvert a_N \rvert + 1 \}$ olur.
 :::
 
-@prop:cpl-convergent-cauchy ifadesinin karşıtı bu kısmın ana sonucudur. Bu sonuç tamlığı gerektirir.
+@prop:cpl-convergent-cauchy önermesinin karşıtı bu kısmın ana sonucudur. Bu sonuç tamlığı gerektirir.
 
 ::: theorem thm:cauchy-criterion (Cauchy ölçütü)
 Bir gerçek sayı dizisi ancak ve ancak bir Cauchy dizisiyse yakınsar.

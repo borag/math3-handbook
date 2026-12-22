@@ -52,7 +52,7 @@ $[0, 1]$ üzerinde integrand 0 ile $t^{2n}$ arasındadır. Bu yüzden @thm:integ
 ::: lean prop:leibniz-pi
 :::
 
-Seri, hesaplama için pek işe yaramaz. $n$ terimden sonraki hatası $\pi/4$ için yaklaşık $1/(4n)$, yani $\pi$ için yaklaşık $1/n$'dir. $\pi$'nin her yeni basamağı on kat daha fazla terime mal olur. @fig:elem-leibniz-partial-sums bu yavaş zikzakı gösteriyor. $4 S_n$ sayıları şunlardır:
+Seri, hesaplama için pek işe yaramaz. $n$ terimden sonraki hatası $\pi/4$ için yaklaşık $1/(4n)$, yani $\pi$ için yaklaşık $1/n$'dir. $\pi$'nin her yeni basamağı on katı kadar terime mal olur. @fig:elem-leibniz-partial-sums bu yavaş zikzakı gösteriyor. $4 S_n$ sayıları şunlardır:
 
 | $n$ | 1 | 2 | 3 | 4 | 10 | 100 | 1000 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

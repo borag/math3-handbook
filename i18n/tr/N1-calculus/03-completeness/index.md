@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - monoton ve sınırlı bir dizinin yakınsadığını ispatlamak ve bunu bir özyinelemeyle verilen dizilerde kullanmak;
 - $e$ sayısını $(1 + 1/n)^n$ ifadesinin limiti olarak tanımlamak ve onun için sınırlar vermek;
 - alt diziler bulmak ve bir dizinin ıraksadığını onlarla ispatlamak;
-- Bolzano-Weierstrass teoremini iki yolla ifade etmek ve ispatlamak;
+- Bolzano-Weierstrass teoremini ifade etmek ve iki yolla ispatlamak;
 - bir dizinin Cauchy dizisi olup olmadığına karar vermek ve Cauchy ölçütünü kullanmak;
 - sınırlı bir dizinin üst limitini ve alt limitini hesaplamak;
 - Heron yinelemesini kesin rasyonel sayılarla çalıştırmak ve neden yakınsadığını açıklamak.

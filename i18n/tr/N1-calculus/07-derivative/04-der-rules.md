@@ -16,11 +16,11 @@ $$ \Big( \frac fg \Big)'(a) = \frac{f'(a) g(a) - f(a) g'(a)}{g(a)^2} . $$
 :::
 
 ::: proof
-$f + g$ fonksiyonunun fark bölümü $f$ ve $g$ fonksiyonlarının fark bölümlerinin toplamıdır, $cf$ fonksiyonunun fark bölümü ise $f$ fonksiyonununkinin $c$ katıdır. Bu yüzden ilk iki kural @prop:cont-limit-algebra sonucundan çıkar. Çarpım için payda $f(a) g(a + h)$ ekleyip çıkarırız:
+$f + g$ fonksiyonunun fark bölümü $f$ ve $g$ fonksiyonlarının fark bölümlerinin toplamıdır, $cf$ fonksiyonunun fark bölümü ise $f$ fonksiyonununkinin $c$ katıdır. Bu yüzden ilk iki kural @prop:cont-limit-algebra sonucundan çıkar. Çarpım için paya $f(a) g(a + h)$ ekleyip çıkarırız:
 $$ \frac{f(a + h) g(a + h) - f(a) g(a)}{h} = \frac{f(a + h) - f(a)}{h} \, g(a + h) + f(a) \, \frac{g(a + h) - g(a)}{h} . $$
 $h \to 0$ iken iki fark bölümü $f'(a)$ ve $g'(a)$ değerlerine yakınsar. Ayrıca @thm:differentiable-continuous gereğince $g$, $a$ noktasında sürekli olduğu için $g(a + h) \to g(a)$ olur. Limit kuralları $f'(a) g(a) + f(a) g'(a)$ sonucunu verir.
 
-Bölüm için $g$, $a$ noktasında sürekli ve $g(a) \ne 0$ olduğundan, @prop:cont-sign gereğince $|x - a| < \delta$ için $g(x) \ne 0$ olacak şekilde bir $\delta > 0$ vardır. Bu aralıkta $1/g$ tanımlıdır ve $0 < |h| < \delta$ için şu eşitlik sağlanır:
+Oran için $g$, $a$ noktasında sürekli ve $g(a) \ne 0$ olduğundan, @prop:cont-sign gereğince $|x - a| < \delta$ için $g(x) \ne 0$ olacak şekilde bir $\delta > 0$ vardır. Bu aralıkta $1/g$ tanımlıdır ve $0 < |h| < \delta$ için şu eşitlik sağlanır:
 $$ \frac1h \Big( \frac{1}{g(a + h)} - \frac{1}{g(a)} \Big) = - \frac{g(a + h) - g(a)}{h} \cdot \frac{1}{g(a + h) \, g(a)} . $$
 Bu ifade $-g'(a)/g(a)^2$ değerine yakınsar. Yani $(1/g)'(a) = -g'(a)/g(a)^2$ olur. Sonra $f \cdot (1/g)$ için çarpım kuralı şunu verir:
 $$ \Big( \frac fg \Big)'(a) = \frac{f'(a)}{g(a)} - \frac{f(a) g'(a)}{g(a)^2} = \frac{f'(a) g(a) - f(a) g'(a)}{g(a)^2} . $$

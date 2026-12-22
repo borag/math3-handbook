@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:int-roots-intervals {level=1}
 Her denklemin verilen aralıkta bir çözümü olduğunu gösterin.
 
-1. $[0, 1]$ aralığında $x^3 + x - 1 = 0$. Çözümü uzunluğu $\tfrac14$ olan bir aralığa yerleştirin.
+1. $[0, 1]$ aralığında $x^3 + x - 1 = 0$. Çözümün içinde bulunduğu, uzunluğu $\tfrac14$ olan bir aralık bulun.
 2. $[1, 2]$ aralığında $x^4 = x + 1$.
 3. $[1, 2]$ aralığında $x^2 = \sqrt{x + 1}$.
 :::

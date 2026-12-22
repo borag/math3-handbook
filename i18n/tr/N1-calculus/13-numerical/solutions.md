@@ -73,7 +73,7 @@ $[1, 3]$ üzerinde $1/x$ için $M_2 = 2$ ve $M_4 = 24$. Yamuk kuralının sını
 :::
 
 ::: solution exr:num-exactness
-1. $t \mapsto t - c$ değişken değiştirmesi derecesi korur, bu yüzden $c = 0$ alın. $1$ için: $\int_{-h}^h 1 = 2h = \tfrac{h}{3}(1 + 4 + 1)$. $t$ için: iki taraf da 0'dır. $t^2$ için: $\int_{-h}^h t^2 = \tfrac{2h^3}{3} = \tfrac{h}{3}(h^2 + 0 + h^2)$. İki taraf da fonksiyonun doğrusal bir ifadesidir, bu yüzden formül her $q = \alpha + \beta t + \gamma t^2$ için geçerlidir.
+1. $t \mapsto t - c$ değişken değiştirmesi dereceyi korur, bu yüzden $c = 0$ alın. $1$ için: $\int_{-h}^h 1 = 2h = \tfrac{h}{3}(1 + 4 + 1)$. $t$ için: iki taraf da 0'dır. $t^2$ için: $\int_{-h}^h t^2 = \tfrac{2h^3}{3} = \tfrac{h}{3}(h^2 + 0 + h^2)$. İki taraf da fonksiyonun doğrusal bir ifadesidir, bu yüzden formül her $q = \alpha + \beta t + \gamma t^2$ için geçerlidir.
 2. $t^3$ için iki taraf da 0'dır, çünkü $t^3$ tektir. $t^4$ için sol taraf $\tfrac{2h^5}{5}$, sağ taraf $\tfrac{2h^5}{3}$'tür.
 :::
 
@@ -90,7 +90,7 @@ $[1, 3]$ üzerinde $1/x$ için $M_2 = 2$ ve $M_4 = 24$. Yamuk kuralının sını
 
 ::: solution exr:num-compute
 1. Yinelemeler $2.1$, $2.094568121104185$, $2.094551481698199$, $2.0945514815423265$'tir ve beşinci adım hiçbir şeyi değiştirmez: dört adım bütün basamakları verir. $[2, 3]$ üzerinde ikiye bölme yöntemi, uçlar komşu olana kadar 51 adım ister.
-2. $T_n$ için hata birçok basamağa kadar $-1/(6n^2)$'dir, bu yüzden yaklaşık 41 000 dilim gerekir. $S_n$ için $n = 28$ yeter ve hata $-8.2 \cdot 10^{-11}$'dir. $f'''(0) = f'''(1) = 0$ olduğundan yamuk hatasının $h^4$ terimi 0 olur ve $n$ her ikiye katlandığında hatalar 64 kat azalır. Romberg yöntemi hedefe 5. satırda, $f$'nin 33 değerinden ulaşır. $R(5, 3)$ değerinin hatası $2.4 \cdot 10^{-13}$'tür.
+2. $T_n$ için hata birçok basamağa kadar $-1/(6n^2)$'dir, bu yüzden yaklaşık 41 000 dilim gerekir. $S_n$ için $n = 28$ yeter ve hata $-8.2 \cdot 10^{-11}$'dir. $f'''(0) = f'''(1) = 0$ olduğundan yamuk hatasının $h^4$ terimi 0 olur ve $n$ her ikiye katlandığında hatalar 64'e bölünür. Romberg yöntemi hedefe 5. satırda, $f$'nin 33 değerinden ulaşır. $R(5, 3)$ değerinin hatası $2.4 \cdot 10^{-13}$'tür.
 :::
 
 ::: solution exr:num-simpson-sharp

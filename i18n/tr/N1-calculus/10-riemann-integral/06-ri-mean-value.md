@@ -22,7 +22,7 @@ $$ \int_a^b f = f(c) \, (b - a) . $$
 :::
 
 ::: proof
-@thm:continuous-integrable gereğince $f$ integrallenebilirdir. Ekstremum değer teoremine (@thm:extreme-value) göre, her $x \in [a, b]$ için $f(s) \le f(x) \le f(t)$ olacak şekilde $s, t \in [a, b]$ noktaları vardır. @eq:ri-integral-bounds gereğince şu olur:
+@thm:continuous-integrable gereğince $f$ integrallenebilirdir. Uç değer teoremine (@thm:extreme-value) göre, her $x \in [a, b]$ için $f(s) \le f(x) \le f(t)$ olacak şekilde $s, t \in [a, b]$ noktaları vardır. @eq:ri-integral-bounds gereğince şu olur:
 $$ f(s) \le \mu = \frac{1}{b - a} \int_a^b f \le f(t) . $$
 $s$ ile $t$ arasındaki kapalı aralıkta ara değer teoremi (@thm:intermediate-value) gereğince, bu ikisi arasında $f(c) = \mu$ olan bir $c$ noktası vardır. $s = t$ ise $c = s$ alın. O zaman $\int_a^b f = \mu (b - a) = f(c)(b - a)$ olur.
 :::

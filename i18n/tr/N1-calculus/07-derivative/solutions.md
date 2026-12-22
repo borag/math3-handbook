@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:der-continuity
 1. 2'ye yakın $x > 2$ için $f(x) = x^2 - 4$ olur ve fark bölümü $(4h + h^2)/h \to 4$ olur. 2'ye yakın $x < 2$ için $f(x) = 4 - x^2$ olur ve fark bölümü $(-4h - h^2)/h \to -4$ olur. Yani $f'_+(2) = 4$ ve $f'_-(2) = -4$ olur ve $f$ fonksiyonu 2'de türevlenebilir değildir.
 2. $f(1) = 1$. Sağdan fark bölümü $\big(2(1 + h) - 1 - 1\big)/h = 2$ olur, soldan ise $\big((1 + h)^2 - 1\big)/h = 2 + h \to 2$ olur. Yani $f'(1) = 2$.
-3. Evet. Bölüm $h|h|/h = |h|$ olur ve bu 0'a yakınsar. Yani 0'daki türev 0'dır.
+3. Evet. Fark bölümü $h|h|/h = |h|$ olur ve bu 0'a yakınsar. Yani 0'daki türev 0'dır.
 :::
 
 ::: answer chk:der-rules
@@ -42,7 +42,7 @@ $$ \frac{(3x^2 - 2)(x^2 + 1) - (x^3 - 2x) \cdot 2x}{(x^2 + 1)^2} = \frac{x^4 + 5
 ::: answer chk:der-higher
 1. $f(x) = (1 - x)^{-1}$ olduğundan $f'(x) = (1 - x)^{-2}$, $f''(x) = 2(1 - x)^{-3}$ olur ve tümevarımla $f^{(n)}(x) = n!/(1 - x)^{n + 1}$ bulunur.
 2. $x > 0$ için $f'(x) = 3x^2$, $x < 0$ için $0$ olur. 0'da fark bölümü $h^2$ ya da 0 olduğundan $f'(0) = 0$ olur. Sonra $f'(h)/h$ değeri $3h$ ya da 0 olduğundan $x > 0$ için $f''(x) = 6x$, $x \le 0$ için $0$ olur. Yani $f''$ süreklidir ve $f$ fonksiyonu $C^2$ sınıfındadır. 0'da $f''(h)/h$ fark bölümü $h > 0$ için 6, $h < 0$ için 0 olur, bu yüzden $f'''(0)$ yoktur ve $f$ fonksiyonu $C^3$ sınıfında değildir.
-3. $(fg)'' = f''g + 2f'g' + fg''$ ifadesini çarpım kuralıyla türetin: $f'''g + f''g' + 2f''g' + 2f'g'' + f'g'' + fg''' = f'''g + 3f''g' + 3f'g'' + fg'''$.
+3. $(fg)'' = f''g + 2f'g' + fg''$ ifadesinin türevini çarpım kuralıyla alın: $f'''g + f''g' + 2f''g' + 2f'g'' + f'g'' + fg''' = f'''g + 3f''g' + 3f'g'' + fg'''$.
 :::
 
 ## Alıştırmalar
@@ -94,14 +94,14 @@ $n \ge 1$ için kural @prop:power-rule ile verilir, $n = 0$ için iki taraf da 0
 :::
 
 ::: solution exr:der-quotient-compute
-1. Go ya da Python ile yapılan bir çalıştırma $3.1 \cdot 10^{-1}$, $3.0 \cdot 10^{-2}$ gibi hatalar verir. Hatalar her adımda 10 kat azalır ve $h = 10^{-8}$ için yaklaşık $4 \cdot 10^{-9}$ olur. Sonra büyürler: $h = 10^{-9}$ ile $10^{-11}$ arasında yaklaşık $2.5 \cdot 10^{-7}$, $h = 10^{-13}$ için yaklaşık $2.4 \cdot 10^{-3}$, $h = 10^{-16}$ için $3$ olur. Bu son değerde $1 + h$ yuvarlanıp 1 olur ve fark bölümü 0 olur. Büyük $h$ için kesin fark bölümünün hatası baskındır. Küçük $h$ için $f(1 + h) - f(1)$ çıkarması neredeyse bütün basamakları kaybettirir ve $h$'ye bölme yuvarlama hatasını büyütür.
+1. Go ya da Python ile yapılan bir çalıştırma $3.1 \cdot 10^{-1}$, $3.0 \cdot 10^{-2}$ gibi hatalar verir. Hatalar her adımda onda birine iner ve $h = 10^{-8}$ için yaklaşık $4 \cdot 10^{-9}$ olur. Sonra büyürler: $h = 10^{-9}$ ile $10^{-11}$ arasında yaklaşık $2.5 \cdot 10^{-7}$, $h = 10^{-13}$ için yaklaşık $2.4 \cdot 10^{-3}$, $h = 10^{-16}$ için $3$ olur. Bu son değerde $1 + h$ yuvarlanıp 1 olur ve fark bölümü 0 olur. Büyük $h$ için kesin fark bölümünün hatası baskındır. Küçük $h$ için $f(1 + h) - f(1)$ çıkarması neredeyse bütün basamakları kaybettirir ve $h$'ye bölme yuvarlama hatasını büyütür.
 2. Kesin fark bölümü $\big((1 + h)^3 - 1\big)/h = 3 + 3h + h^2$ olur, bu yüzden hatası $3h + h^2$ olur. $1 + h$, $f(1 + h)$ ve $f(1)$ sayıları 1'e yakındır ve her biri yaklaşık $10^{-16}$ yuvarlama hatası taşır. Bu hatalar farkta birbirini götürmez ve $h$'ye bölmeden sonra $10^{-16}/h$ büyüklüğünde olurlar. $3h + 10^{-16}/h$ toplamı $3h = 10^{-16}/h$ olduğunda, yani $h \approx 6 \cdot 10^{-9}$ için en küçüktür ve toplam hata $10^{-8}$ civarındadır. Bu, madde 1 ile uyuşur.
 3. $(1 + h)^3 - (1 - h)^3 = 6h + 2h^3$ olur, bu yüzden simetrik fark bölümü tam olarak $3 + h^2$ olur ve hatası $h^2$'dir. $h^2 + 10^{-16}/h$ toplamı $h \approx 4 \cdot 10^{-6}$ civarında en küçüktür ve hata yaklaşık $10^{-10}$ olur. Bir çalıştırma, $h$ için $10^{-5}$ ile $10^{-7}$ arasında $10^{-10}$ civarında hatalar verir. Bu, en iyi tek yönlü fark bölümünden yüz kat daha iyidir.
 :::
 
 ::: solution exr:der-even-odd
-1. $f(-x) = f(x)$ eşitliğini zincir kuralıyla türetin: $-f'(-x) = f'(x)$, yani $f'$ tektir. $f$ tek ise $f(-x) = -f(x)$ eşitliği $-f'(-x) = -f'(x)$ verir, yani $f'$ çifttir.
-2. $f(x + p) = f(x)$ eşitliğini zincir kuralıyla türetin: $f'(x + p) \cdot 1 = f'(x)$.
+1. $f(-x) = f(x)$ eşitliğinin iki tarafının türevini zincir kuralıyla alın: $-f'(-x) = f'(x)$, yani $f'$ tektir. $f$ tek ise $f(-x) = -f(x)$ eşitliği $-f'(-x) = -f'(x)$ verir, yani $f'$ çifttir.
+2. $f(x + p) = f(x)$ eşitliğinin iki tarafının türevini zincir kuralıyla alın: $f'(x + p) \cdot 1 = f'(x)$.
 3. $f(x) = x + 1$ fonksiyonunun türevi çift olan 1'dir ve $f(-x) = 1 - x \ne -f(x)$.
 :::
 
@@ -122,7 +122,7 @@ $n \ge 1$ için kural @prop:power-rule ile verilir, $n = 0$ için iki taraf da 0
 :::
 
 ::: hint exr:der-leibniz
-1. $n$'den $n + 1$'e geçişte her $f^{(k)} g^{(n - k)}$ terimini çarpım kuralıyla türetin ve $f^{(k)} g^{(n + 1 - k)}$ içeren terimleri toplayın. Bunların katsayısı $\binom nk + \binom n{k-1}$ olur.
+1. $n$'den $n + 1$'e geçişte her $f^{(k)} g^{(n - k)}$ teriminin türevini çarpım kuralıyla alın ve $f^{(k)} g^{(n + 1 - k)}$ içeren terimleri toplayın. Bunların katsayısı $\binom nk + \binom n{k-1}$ olur.
 2. $f(x) = x^2$ ve $g(x) = 1/(1 - x)$ alın, burada $g^{(j)}(x) = j!/(1 - x)^{j + 1}$. Yalnızca $k \le 2$ olan terimler kalır ve toplamları $\dfrac{n!}{(1 - x)^{n + 1}}\big(x^2 + 2x(1 - x) + (1 - x)^2\big) = \dfrac{n!}{(1 - x)^{n + 1}}$ olur.
 :::
 

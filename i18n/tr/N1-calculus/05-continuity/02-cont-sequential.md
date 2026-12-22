@@ -28,7 +28,7 @@ $(x_n)$ dizisi $D$ içindedir, $x_n \ne a$ sağlar ve sıkıştırma teoremi (@t
 İspatın ilk yarısı doğrudan bir kontroldür. İkinci yarısı her $n$ için bir $x_n$ ister ve sonsuz sayıda boş olmayan kümenin her birinden bir eleman seçer; bu, F1, Bölüm 10'daki sayılabilir seçimdir. Teoremin iki kullanımı vardır, her yön için bir tane.
 
 ::: corollary cor:cont-no-limit-test (Limitin olmadığını gösteren bir test)
-$D$ içinde, bütün terimleri $a$'dan farklı olan ve ikisi de $a$'ya yakınsayan $(x_n)$ ve $(y_n)$ gibi iki dizi varsa ve $f(x_n)$ ile $f(y_n)$ farklı limitlere yakınsıyorsa, $\lim_{x \to a} f(x)$ yoktur. $f(x_n)$'in yakınsamadığı böyle tek bir dizi olduğunda da aynısı geçerlidir.
+$D$ içinde, bütün terimleri $a$'dan farklı olan ve ikisi de $a$'ya yakınsayan $(x_n)$ ve $(y_n)$ gibi iki dizi varsa ve $f(x_n)$ ile $f(y_n)$ farklı limitlere yakınsıyorsa, $\lim_{x \to a} f(x)$ yoktur. $f(x_n)$'in yakınsamadığı böyle bir dizi varsa da aynısı geçerlidir.
 :::
 
 ::: proof

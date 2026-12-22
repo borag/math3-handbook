@@ -68,7 +68,7 @@ $L = \limsup a_n$ olsun ve $\varepsilon > 0$ alalım. $S_n$ dizisi $L$'ye azalar
 
 Sözle söylersek: yalnızca sonlu sayıda terim $L + \varepsilon$'un üstündedir ama sonsuz sayıda terim $L - \varepsilon$'un üstündedir. Alt limit için de eşitsizlikler ters çevrilerek aynısı geçerlidir.
 
-## Bir alt dizinin en büyük limiti
+## Alt dizi limitlerinin en büyüğü
 
 ::: proposition prop:cpl-limsup-subsequence (Alt dizilerin en büyük ve en küçük limiti)
 $(a_n)$ sınırlı olsun. O zaman bir alt dizi $\limsup a_n$ değerine, bir alt dizi de $\liminf a_n$ değerine yakınsar. Bir alt dizi $x$ değerine yakınsıyorsa $\liminf a_n \le x \le \limsup a_n$ olur.
@@ -80,7 +80,7 @@ $L = \limsup a_n$ olsun. $n_1 < n_2 < \dots$ indislerini adım adım seçeriz. $
 $a_{n_k} \to x$ ise her $k$ için $I_{n_k} \le a_{n_k} \le S_{n_k}$ olur. $(S_{n_k})$ ve $(I_{n_k})$ alt dizileri, @prop:cpl-subsequence-limit gereğince sırasıyla $\limsup a_n$ ve $\liminf a_n$ değerlerine yakınsar. Eşitsizlikleri @prop:limit-preserves-le verir.
 :::
 
-Böylece $\limsup a_n$, yakınsak bir alt dizinin en büyük limitidir ve $\liminf a_n$ en küçüğüdür. Bu önerme @thm:bolzano-weierstrass için üçüncü bir ispat verir ve bu ispat limiti adlandırır.
+Böylece $\limsup a_n$, yakınsak alt dizilerin limitlerinin en büyüğüdür, $\liminf a_n$ ise en küçüğüdür. Bu önerme @thm:bolzano-weierstrass için üçüncü bir ispat verir ve bu ispat limiti adlandırır.
 
 ::: proposition prop:cpl-converges-iff-equal (Üst limit ve alt limit ile yakınsaklık)
 Sınırlı bir $(a_n)$ dizisi ancak ve ancak $\limsup a_n = \liminf a_n$ ise yakınsar. O zaman ortak değer dizinin limitidir.

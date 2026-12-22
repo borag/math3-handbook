@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Ters türev tablosundaki her satırın bir gerekçesi vardır: Bölüm 8 ya da Bölüm 16'daki bir türev (@prop:tech-table). Doğrusal kural, $g'/g$ için kural ve $g^r g'$ için kural tabloyu genişletir. Aynı integralin, birbirinden görünüşte farklı ama bir sabitle ayrılan ters türevleri olabilir.
+- Ters türev tablosundaki her satırın bir gerekçesi vardır: Bölüm 8 ya da Bölüm 16'daki bir türev (@prop:tech-table). Doğrusal kural, $g'/g$ için kural ve $g^r g'$ için kural tabloyu genişletir. Aynı integralin, birbirinden görünüşte farklı ama bir sabit kadar farklı olan ters türevleri olabilir.
 - Her rasyonel fonksiyon, bir polinom ile $\frac{A}{(x - a)^k}$ ve $\frac{Bx + C}{(x^2 + px + q)^k}$ biçimindeki basit parçaların toplamıdır (@thm:partial-fractions). Bu yüzden rasyonel fonksiyonlardan, $\ln$ ve $\arctan$ fonksiyonlarından oluşan bir ters türevi vardır (@cor:tech-rational-antiderivative). Payın derecesi küçük değilse önce bölün.
 - Yarım açı formülleri $\sin$ ve $\cos$ kuvvetlerinin integralini verir. $x = \sin \theta$ değişken değiştirmesi $\sqrt{1 - x^2}$ ifadesini, $x = \tan \theta$ değişken değiştirmesi ise $1 + x^2$ ifadesini ortadan kaldırır. Karekökün işaretini kontrol edin.
 - Has olmayan integral, $[a, b]$ üzerindeki integrallerin $b \to \infty$ iken ya da bir uç, $f$'nin sınırsız olduğu bir noktaya yakınsarken limitidir (@def:improper-integral). İki ucu da has olmayan bir integralde aralığı bölün ve iki bağımsız limit alın. $\int_1^\infty x^{-p}$ integrali $p > 1$ için yakınsar, $\int_0^1 x^{-p}$ integrali ise $p < 1$ için yakınsar.

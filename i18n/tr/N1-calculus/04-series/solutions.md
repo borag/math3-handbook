@@ -113,7 +113,7 @@ $\sum b_k$ serisinin kısmi toplamları $B_k = b_1 + \dots + b_k = s_{n_k}$'dir.
 | $10^{-4}$ | 5000 | 0.78534816 | $1.0 \times 10^{-4}$ | $5.0 \times 10^{-5}$ |
 | $10^{-6}$ | 500 000 | 0.78539766 | $1.0 \times 10^{-6}$ | $5.0 \times 10^{-7}$ |
 
-$\ln 2$ örneğinde olduğu gibi gerçek hata sınırın yaklaşık yarısıdır ve her yeni ondalık basamak on kat daha fazla terim ister.
+$\ln 2$ örneğinde olduğu gibi gerçek hata sınırın yaklaşık yarısıdır ve her yeni ondalık basamak on katı kadar terim ister.
 
 2. $a_n = \frac{1}{n^2 2^n}$ için her $n \ge 1$ değerinde $\frac{a_{n+1}}{a_n} = \frac12 \bigl(\frac{n}{n + 1}\bigr)^2 \le \frac12$ olur, bu yüzden $q = \tfrac12$ ve $m = 1$ geçerlidir. Program $n = 24$'te durur; $s = 0.582240526376$ ve sınır $9.5 \times 10^{-11}$'dir. (Toplam $0.5822405264650\ldots$'dir, yani gerçek hata $8.9 \times 10^{-11}$'dir; burada sınır keskindir, çünkü oranlar $\tfrac12$'ye yakındır.)
 :::

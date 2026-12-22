@@ -16,7 +16,7 @@ Pierre-François Verhulst, lojistik denklemi 1838'de, Fransa'nın, Belçika'nın
 
 ## Buradan nereye
 
-Çok değişkenli kalkülüs cildi $\mathbf y' = \mathbf f(x, \mathbf y)$ sistemlerini ele alır. Orada @thm:picard-lindelof için verilen ispat, sayıların yerine vektörlerle aynen işler. Bir vektör alanının akış çizgileri, böyle bir sistemin çözümleridir. A1, Bölüm 9'daki doğrusal cebir, $\mathbf x' = A\mathbf x$ doğrusal sistemlerini özvektörlerle çözer. Adi diferansiyel denklemler üzerine sonraki bir cilt maksimal çözümleri, kararlılığı, faz düzlemini ve sınır değer problemlerini inceler. Sayısal analiz üzerine bir cilt, Runge ve Kutta'nın yöntemlerini ve @pit:ode-euler-unstable içindeki katı denklemleri inceler. Mathlib'in Lean kütüphanesi Picard ve Lindelöf teoremini ve tekliği Grönwall eşitsizliği yoluyla ispatlar.
+Çok değişkenli analiz cildi $\mathbf y' = \mathbf f(x, \mathbf y)$ sistemlerini ele alır. Orada @thm:picard-lindelof için verilen ispat, sayıların yerine vektörlerle aynen işler. Bir vektör alanının akış çizgileri, böyle bir sistemin çözümleridir. A1, Bölüm 9'daki doğrusal cebir, $\mathbf x' = A\mathbf x$ doğrusal sistemlerini özvektörlerle çözer. Adi diferansiyel denklemler üzerine sonraki bir cilt maksimal çözümleri, kararlılığı, faz düzlemini ve sınır değer problemlerini inceler. Sayısal analiz üzerine bir cilt, Runge ve Kutta'nın yöntemlerini ve @pit:ode-euler-unstable içindeki katı denklemleri inceler. Lean'in Mathlib kütüphanesi Picard ve Lindelöf teoremini ve tekliği Grönwall eşitsizliği yoluyla ispatlar.
 
 ## Başka kitaplar
 

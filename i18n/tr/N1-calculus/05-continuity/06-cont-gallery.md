@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Sürekli fonksiyonu kalemi kaldırmadan çizilen bir grafik olarak düşünmek, okuldaki fonksiyonlar için iyi bir kılavuzdur. $\varepsilon$ ve $\delta$ ile verilen tanım çok daha tuhaf fonksiyonlara izin verir ve bu kısım bunlardan üçünü gösterir. Her biri tanımı farklı bir biçimde test eder ve her biri kitabın ilerleyen yerlerinde yeniden karşımıza çıkar.
 
-Birincisi @ex:cont-sequential-no-limit içindeki Dirichlet fonksiyonudur: rasyonel $x$ için $D(x) = 1$, irrasyonel $x$ için $D(x) = 0$. @fig:cont-dirichlet onu çizmeye çalışıyor. Bir çizim yalnızca sonlu sayıda nokta gösterebilir, bu yüzden iki noktalı doğru gösteriyor. Gerçek grafiğin iki doğrusunda da görebileceğimiz bir boşluk yoktur, çünkü her aralık iki türden de noktalar içerir.
+Birincisi @ex:cont-sequential-no-limit içindeki Dirichlet fonksiyonudur: rasyonel $x$ için $D(x) = 1$, irrasyonel $x$ için $D(x) = 0$. @fig:cont-dirichlet onu çizmeye çalışıyor. Bir çizim yalnızca sonlu sayıda nokta gösterebilir, bu yüzden noktalardan oluşan iki doğru gösteriyor. Gerçek grafiğin iki doğrusunda da görebileceğimiz bir boşluk yoktur, çünkü her aralık iki türden de noktalar içerir.
 
 ::: figure fig:cont-dirichlet {fig=n1-dirichlet width=0.8}
 $[0, 1]$ üzerinde Dirichlet fonksiyonu: rasyonel sayılarda değer 1 (burada paydası en çok 30 olan kesirler), irrasyonel sayılarda değer 0 (burada $\sqrt2$'nin $[0, 1]$'e indirgenmiş 120 katı). Her aralık iki doğrunun da noktalarını içerir, bu yüzden fonksiyonun hiçbir noktada limiti yoktur.

@@ -82,7 +82,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ri-change-one-point
-$h = g - f$ olsun. $h$, $p_1, \dots, p_m$ noktaları dışında 0'dır ve $B$, $|h|$ için bir sınırdır. $\eta > 0$ olsun ve $P$, $\operatorname{mesh}(P) < \eta$ olan bir bölüntü olsun. Her $p_j$ en fazla iki parçada bulunur, bu yüzden bu noktalardan birini içeren parça sayısı en fazla $2m$'dir. Diğer parçalarda $h = 0$ olduğundan $m_k = M_k = 0$ olur. En fazla $2m$ olan parçaların her birinde $-B \le m_k \le M_k \le B$. Dolayısıyla $U(h, P) \le 2mB\eta$ ve $L(h, P) \ge -2mB\eta$. @thm:riemann-criterion gereğince $h$ integrallenebilirdir ve integrali her $\eta > 0$ için $[-2mB\eta, 2mB\eta]$ aralığındadır, yani 0'dır. Doğrusallık gereğince $g = f + h$ integrallenebilirdir ve $\int g = \int f + 0$.
+$h = g - f$ olsun. $h$, $p_1, \dots, p_m$ noktaları dışında 0'dır ve $B$, $|h|$ için bir sınırdır. $\eta > 0$ olsun ve $P$, $\operatorname{mesh}(P) < \eta$ olan bir bölüntü olsun. Her $p_j$ en fazla iki parçada bulunur, bu yüzden bu noktalardan birini içeren parça sayısı en fazla $2m$'dir. Diğer parçalarda $h = 0$ olduğundan $m_k = M_k = 0$ olur. Sayısı en fazla $2m$ olan bu parçaların her birinde $-B \le m_k \le M_k \le B$. Dolayısıyla $U(h, P) \le 2mB\eta$ ve $L(h, P) \ge -2mB\eta$. @thm:riemann-criterion gereğince $h$ integrallenebilirdir ve integrali her $\eta > 0$ için $[-2mB\eta, 2mB\eta]$ aralığındadır, yani 0'dır. Doğrusallık gereğince $g = f + h$ integrallenebilirdir ve $\int g = \int f + 0$.
 :::
 
 ::: solution exr:ri-step-functions
@@ -133,7 +133,7 @@ Bir bölüntünün her parçası, $T = 0$ olan irrasyonel noktalar içerir, bu y
 :::
 
 ::: hint exr:ri-finitely-many-discontinuities
-$|f| \le B$ olsun ve $f$, $(a, b]$ üzerinde sürekli olsun. $\varepsilon > 0$ verildiğinde, $0 < \eta < b - a$ ve $2B\eta < \varepsilon/2$ olan bir $\eta$ alın. $[a + \eta, b]$ üzerinde fonksiyon süreklidir, dolayısıyla integrallenebilirdir ve $[a + \eta, b]$ aralığının bir bölüntüsünün farkı $\varepsilon/2$'den küçük olabilir. $a$ noktasını ekleyin: $[a, a + \eta]$ parçası farka en fazla $2B\eta$ ekler. $b$'deki bir süreksizlik için akıl yürütme aynıdır. Genel durumda $[a, b]$ aralığını süreksizliklerin arasındaki noktalardan ayırın; böylece her parçanın süreksizlikleri yalnızca uçlarında olur. Sonra toplamsallığı kullanın.
+$|f| \le B$ olsun ve $f$, $(a, b]$ üzerinde sürekli olsun. $\varepsilon > 0$ verildiğinde, $0 < \eta < b - a$ ve $2B\eta < \varepsilon/2$ olan bir $\eta$ alın. $[a + \eta, b]$ üzerinde fonksiyon süreklidir, dolayısıyla integrallenebilirdir ve $[a + \eta, b]$ aralığının, farkı $\varepsilon/2$'den küçük olan bir bölüntüsü vardır. $a$ noktasını ekleyin: $[a, a + \eta]$ parçası farka en fazla $2B\eta$ ekler. $b$'deki bir süreksizlik için akıl yürütme aynıdır. Genel durumda $[a, b]$ aralığını süreksizliklerin arasındaki noktalardan ayırın; böylece her parçanın süreksizlikleri yalnızca uçlarında olur. Sonra toplamsallığı kullanın.
 :::
 
 ::: hint exr:ri-darboux-mesh

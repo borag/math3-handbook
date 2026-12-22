@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çoğu integralin bir formülü yoktur. Bir Riemann toplamı (@def:riemann-integral), $f$'nin sonlu sayıda değerinden bir sayı verir ama yavaş yakınsar. $\int_1^2 dx/x = \ln 2$ için $n$ eşit parçalı sol Riemann toplamının hatası $n = 100$ için $2.5 \cdot 10^{-3}$, $n = 1000$ için $2.5 \cdot 10^{-4}$'tür: bir basamak daha doğruluk, on kat daha fazla değer ister.
+Çoğu integralin bir formülü yoktur. Bir Riemann toplamı (@def:riemann-integral), $f$'nin sonlu sayıda değerinden bir sayı verir ama yavaş yakınsar. $\int_1^2 dx/x = \ln 2$ için $n$ eşit parçalı sol Riemann toplamının hatası $n = 100$ için $2.5 \cdot 10^{-3}$, $n = 1000$ için $2.5 \cdot 10^{-4}$'tür: bir basamak daha doğruluk, on katı kadar değer ister.
 
 Bu kısımda $[a, b]$ aralığı, $h = (b - a)/n$ eşit genişliğinde $n$ dilime bölünür. Düğümler $x_k = a + kh$, değerler $k = 0, \ldots, n$ için $f_k = f(x_k)$'dır.
 
@@ -123,7 +123,7 @@ n=16  0.6933912022  2.4e-04  0.6931476528  4.7e-07
 n=32  0.6932082083  6.1e-05  0.6931472103  3.0e-08
 ```
 
-@fig:num-quadrature-errors içindeki resimde görüldüğü gibi hatalar her satırda yaklaşık 4 ve 16 kat azalır.
+@fig:num-quadrature-errors içindeki resimde görüldüğü gibi hatalar her satırda yaklaşık 4'e ve 16'ya bölünür.
 
 ::: figure fig:num-quadrature-errors {fig=n1-quadrature-errors width=0.7}
 $\int_1^2 dx/x$ için $T_n$ ve $S_n$ hataları, logaritmik ölçekte, $n$ 1'den 128'e kadar. Kesikli doğrular, @thm:trapezoidal-error teoremindeki $h^2/6$ ve @thm:simpson-error teoremindeki $2h^4/15$ sınırlarıdır. $n$ her ikiye katlandığında yamuk hatası yaklaşık 4'e, Simpson hatası yaklaşık 16'ya bölünür.

@@ -94,7 +94,7 @@ $\sqrt{2} > 0$ olduğundan $x/\sqrt{2} < y/\sqrt{2}$. $0$, $(x/\sqrt{2}, y/\sqrt
 :::
 
 ::: solution exr:reals-reverse-triangle
-@thm:reals-triangle gereğince $\lvert x \rvert = \lvert (x - y) + y \rvert \le \lvert x - y \rvert + \lvert y \rvert$, yani $\lvert x \rvert - \lvert y \rvert \le \lvert x - y \rvert$. $x$ ile $y$'yi değiştirin: $\lvert y \rvert - \lvert x \rvert \le \lvert x - y \rvert$. @prop:reals-abs-rules içindeki madde 4 iki eşitsizliği birleştirir. $x = 1$, $y = -1$ için sol taraf 0, sağ taraf 2'dir. Eşitlik ancak ve ancak $x$ ve $y$ 0'ın aynı tarafında ise, yani $xy \ge 0$ ise sağlanır.
+@thm:reals-triangle gereğince $\lvert x \rvert = \lvert (x - y) + y \rvert \le \lvert x - y \rvert + \lvert y \rvert$, yani $\lvert x \rvert - \lvert y \rvert \le \lvert x - y \rvert$. $x$ ile $y$'nin yerini değiştirin: $\lvert y \rvert - \lvert x \rvert \le \lvert x - y \rvert$. @prop:reals-abs-rules içindeki madde 4 iki eşitsizliği birleştirir. $x = 1$, $y = -1$ için sol taraf 0, sağ taraf 2'dir. Eşitlik ancak ve ancak $x$ ve $y$ 0'ın aynı tarafında ise, yani $xy \ge 0$ ise sağlanır.
 :::
 
 ::: solution exr:reals-sup-scaled

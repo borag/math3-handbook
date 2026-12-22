@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$t(x) = f(a) + f'(a)(x - a)$ teğet doğrusu, $a$ noktasında $f$ ile aynı değere ve aynı türeve sahip, derecesi en çok 1 olan polinomdur. Derecesi $n$ olan bir polinomun $n + 1$ katsayısı vardır, bu yüzden $a$ noktasında $f$'nin değeri ve ilk $n$ türeviyle eşleşebilir. Katsayılar, $x - a$'nın kuvvetlerinde kısa bir biçim alır.
+$t(x) = f(a) + f'(a)(x - a)$ teğet doğrusu, $a$ noktasında $f$ ile aynı değere ve aynı türeve sahip, derecesi en çok 1 olan polinomdur. Derecesi $n$ olan bir polinomun $n + 1$ katsayısı vardır, bu yüzden $a$ noktasında $f$'nin değeri ve ilk $n$ türeviyle eşleşebilir. Katsayılar, $x - a$'nın kuvvetleriyle yazılınca kısa bir biçim alır.
 
 ::: lemma lem:tay-coefficients (Türevlerden katsayılar)
 $p(x) = \sum_{k=0}^{n} c_k (x - a)^k$ olsun. O zaman $0 \le k \le n$ için $p^{(k)}(a) = k!\, c_k$ olur ve $k > n$ için $p^{(k)} = 0$ olur.
@@ -36,7 +36,7 @@ Bölümün geri kalanı $R_n(x)$'in büyüklüğü hakkındadır. Önce birkaç 
 
 ::: example ex:tay-polynomials (Polinomlar ve geometrik seri)
 1. $f$, derecesi en çok $n$ olan bir polinom olsun. O zaman $f - T_n$, derecesi en çok $n$ olan ve $a$ noktasındaki ilk $n$ türevi 0 olan bir polinomdur, bu yüzden @lem:tay-coefficients gereğince 0'dır. Yani $T_n = f$ ve $R_n = 0$ olur. Örneğin $a = 1$ noktasında $x^3$ polinomu $1 + 3(x - 1) + 3(x - 1)^2 + (x - 1)^3$ olur, çünkü türevlerinin 1'deki değerleri $1$, $3$, $6$ ve $6$'dır.
-2. $f(x) = 1/(1 - x)$ olsun, tanım aralığı $(-\infty, 1)$ ve $a = 0$ olsun. Tümevarımla $f^{(k)}(x) = k!/(1 - x)^{k+1}$ bulunur, bu yüzden $f^{(k)}(0)/k! = 1$ ve $T_n(x) = 1 + x + x^2 + \dots + x^n$ olur. Geometrik toplam kalanı kesin olarak verir: $R_n(x) = x^{n+1}/(1 - x)$. $|x| < 1$ için $n \to \infty$ iken bu kalan 0'a yakınsar ve $x$, 1'e yakınsa kalan büyüktür.
+2. $f(x) = 1/(1 - x)$ olsun, tanım aralığı $(-\infty, 1)$ ve $a = 0$ olsun. Tümevarımla $f^{(k)}(x) = k!/(1 - x)^{k+1}$ bulunur, bu yüzden $f^{(k)}(0)/k! = 1$ ve $T_n(x) = 1 + x + x^2 + \dots + x^n$ olur. Geometrik toplam kalanı kesin olarak verir: $R_n(x) = x^{n+1}/(1 - x)$. $|x| < 1$ için $n \to \infty$ iken bu kalan 0'a yakınsar ve $x$, 1'e yakın olduğunda kalan büyüktür.
 3. $f(x) = \sqrt{1 + x}$ olsun, tanım aralığı $(-1, \infty)$ ve $a = 0$ olsun. O zaman $f'(x) = \tfrac12 (1 + x)^{-1/2}$, $f''(x) = -\tfrac14 (1 + x)^{-3/2}$ ve $f'''(x) = \tfrac38 (1 + x)^{-5/2}$ olur. Böylece şunu buluruz:
 $$ T_3(x) = 1 + \frac x2 - \frac{x^2}{8} + \frac{x^3}{16} . $$
 :::

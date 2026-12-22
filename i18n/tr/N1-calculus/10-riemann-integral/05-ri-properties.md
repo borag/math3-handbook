@@ -46,7 +46,7 @@ Sağdaki iki terim de en az 0'dır, bu yüzden her biri $\varepsilon$'dan küç�
 
 3. $g - f$ fonksiyonu madde 1 gereğince integrallenebilirdir ve en az 0'dır, bu yüzden her alt toplamı en az 0'dır ve $\int (g - f) \ge 0$ olur. Madde 1 gereğince $\int g - \int f \ge 0$ olur.
 
-4. Her $x$ ve $y$ için, üçgen eşitsizliği (@thm:reals-triangle) gereğince $\big| |f(x)| - |f(y)| \big| \le |f(x) - f(y)|$ olur. @lem:ri-oscillation ve ondan sonraki gözlem gereğince her $P$ için $U(|f|, P) - L(|f|, P) \le U(f, P) - L(f, P)$ olur. $f$ için farkı küçük olan bir bölüntü, $|f|$ için de farkı küçüktür ve @thm:riemann-criterion uygulanır.
+4. Her $x$ ve $y$ için, üçgen eşitsizliği (@thm:reals-triangle) gereğince $\big| |f(x)| - |f(y)| \big| \le |f(x) - f(y)|$ olur. @lem:ri-oscillation ve ondan sonraki gözlem gereğince her $P$ için $U(|f|, P) - L(|f|, P) \le U(f, P) - L(f, P)$ olur. $f$ için farkı küçük olan bir bölüntünün $|f|$ için farkı da küçüktür ve @thm:riemann-criterion uygulanır.
 :::
 
 İntegrallenebilir fonksiyonların çarpımı da integrallenebilirdir. İspat, @lem:ri-oscillation lemmasını aynı biçimde kullanır ve @exr:ri-product alıştırmasıdır. Madde 4 ve madde 3 ile @exr:ri-abs-integral alıştırmasında $\big| \int_a^b f \big| \le \int_a^b |f|$ eşitsizliğini ispatlarsınız. @fig:ri-integral-additivity, madde 2'yi gösteriyor.

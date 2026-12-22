@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: definition def:power-series (Kuvvet serisi)
 $c_0, c_1, c_2, \dots$ gerçek sayılar ve $a \in \mathbb{R}$ olsun. Katsayıları $c_n$ ve merkezi $a$ olan **kuvvet serisi** (power series) şu seridir:
 $$ \sum_{n=0}^\infty c_n (x - a)^n = c_0 + c_1 (x - a) + c_2 (x - a)^2 + \cdots , $$
-burada $x \in \mathbb{R}$ ve $x = a$ için de $(x - a)^0 = 1$ alınır. Serinin toplamı $f(x)$, seri yakınsadığı her $x$ noktasında tanımlıdır.
+burada $x \in \mathbb{R}$ ve $x = a$ için de $(x - a)^0 = 1$ alınır. Serinin toplamı $f(x)$, serinin yakınsadığı her $x$ noktasında tanımlıdır.
 :::
 
 Bir kuvvet serisi merkezinde yakınsar ve toplamı $c_0$ olur. $y = x - a$ değişken değiştirmesi merkezi 0'a taşır, bu yüzden teoremleri $a = 0$ için ifade ederiz. Polinom, katsayılarından yalnızca sonlu sayıda tanesi $\ne 0$ olan bir kuvvet serisidir.

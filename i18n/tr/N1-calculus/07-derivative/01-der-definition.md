@@ -8,10 +8,10 @@ reviewed_by: ""
 
 $f$, $a$ noktasını içeren bir açık aralıkta tanımlı olsun. $a + h$ aralıkta kalacak biçimde bir $h \ne 0$ adımı için, grafiğin $(a, f(a))$ ve $(a + h, f(a + h))$ noktalarından geçen doğrunun eğimi şudur:
 $$ \frac{f(a + h) - f(a)}{h} . $$
-Bu, $f$ fonksiyonunun $a$ noktasında $h$ adımıyla **fark bölümü**dür (difference quotient): grafiğin dikey değişiminin yatay değişime bölümüdür, @fig:der-difference-quotient içindeki gibi. $f$ fonksiyonunun $a$ ile $a + h$ arasındaki ortalama değişim hızıdır. Fark bölümü, 0'a yakın her $h \ne 0$ için tanımlıdır; $h = 0$ için tanımlı değildir, orada $0/0$ olur. Bu yüzden değeri $h = 0$ “noktasında” ancak bir limit olabilir, @def:function-limit anlamında.
+Bu, $f$ fonksiyonunun $a$ noktasında $h$ adımıyla **fark bölümü**dür (difference quotient): grafiğin düşey değişiminin yatay değişime bölümüdür, @fig:der-difference-quotient içindeki gibi. $f$ fonksiyonunun $a$ ile $a + h$ arasındaki ortalama değişim hızıdır. Fark bölümü, 0'a yakın her $h \ne 0$ için tanımlıdır; $h = 0$ için tanımlı değildir, orada $0/0$ olur. Bu yüzden değeri $h = 0$ “noktasında” ancak bir limit olabilir, @def:function-limit anlamında.
 
 ::: figure fig:der-difference-quotient {fig=n1-difference-quotient width=0.8}
-Fark bölümü, $(a, f(a))$ ve $(a + h, f(a + h))$ noktalarından geçen kesen doğrunun eğimidir: $f(a + h) - f(a)$ dikey değişiminin $h$ yatay değişimine bölümü. $h < 0$ için ikinci nokta $a$'nın solunda yer alır ve fark bölümü yine iki noktadan geçen doğrunun eğimidir.
+Fark bölümü, $(a, f(a))$ ve $(a + h, f(a + h))$ noktalarından geçen kesen doğrunun eğimidir: $f(a + h) - f(a)$ düşey değişiminin $h$ yatay değişimine bölümü. $h < 0$ için ikinci nokta $a$'nın solunda yer alır ve fark bölümü yine iki noktadan geçen doğrunun eğimidir.
 :::
 
 ::: definition def:derivative (Türev)

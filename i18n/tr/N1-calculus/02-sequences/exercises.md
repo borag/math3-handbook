@@ -109,7 +109,7 @@ Her $n$ için $a_n > 0$ olsun ve $q > 0$ olmak üzere $a_{n+1}/a_n \to q$ olsun.
 :::
 
 ::: exercise exr:seq-sine-iteration {level=4 source=polya1972}
-$0 < a_1 < \pi$ ve $a_{n+1} = \sin a_n$ olsun. $a_n \to 0$ ve $\sqrt{n} \, a_n \to \sqrt{3}$ olduğunu ispatlayın. Bu problem Pólya ile Szegő'nün problem derlemesinde yer alır [@polya1972, Birinci Kısım]. $x > 0$ için $\sin x < x$ eşitsizliğini ve $x > 0$ için $\lvert \sin x - x + x^3/6 \rvert \le x^5/120$ sınırını kullanabilirsiniz.
+$0 < a_1 < \pi$ ve $a_{n+1} = \sin a_n$ olsun. $a_n \to 0$ ve $\sqrt{n} \, a_n \to \sqrt{3}$ olduğunu ispatlayın. Bu problem Pólya ile Szegő'nün problem derlemesinde yer alır [@polya1972, Birinci Kesim]. $x > 0$ için $\sin x < x$ eşitsizliğini ve $x > 0$ için $\lvert \sin x - x + x^3/6 \rvert \le x^5/120$ sınırını kullanabilirsiniz.
 :::
 
 ## Konuşalım

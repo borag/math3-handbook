@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $a$ noktasının yakınında, türevlenebilir bir fonksiyonun grafiği teğet doğrusuna yakındır. Ne kadar yakın olduğunu söylemek için $f$'nin $a + h$ noktasındaki değerini, teğet doğrunun değeri artı bir hata olarak yazalım:
 $$ f(a + h) = f(a) + f'(a) h + E(h) . $$
-$f(x) = x^2$ için hata $E(h) = (a + h)^2 - a^2 - 2ah = h^2$ olur. Hata yalnızca $h$ küçükken küçük değildir; $h$'ye göre de küçüktür, çünkü $E(h)/h = h$ ifadesi 0'a yakınsar. Türevi belirleyen özellik budur.
+$f(x) = x^2$ için hata $E(h) = (a + h)^2 - a^2 - 2ah = h^2$ olur. $h$ küçükken hata yalnızca küçük olmakla kalmaz, $h$'ye göre de küçüktür, çünkü $E(h)/h = h$ ifadesi 0'a yakınsar. Türevi belirleyen özellik budur.
 
 ::: proposition prop:linear-approximation (Doğrusal yaklaşım)
 $f$, $a$ noktasını içeren bir açık aralıkta tanımlı olsun ve $L$ bir sayı olsun. O zaman $f$, ancak ve ancak $a + h$ aralıkta olacak biçimdeki $h$ değerleri için tanımlı ve şu koşulları sağlayan bir $\varepsilon$ fonksiyonu varsa $a$ noktasında türevlenebilir ve $f'(a) = L$ olur:
@@ -29,7 +29,7 @@ $\varepsilon(0) = 0$ ve $\varepsilon(h) \to 0$ koşulları birlikte, $\varepsilo
 Bu önerme, teğet doğrunun neden $f$'nin $a$ noktasındaki **doğrusal yaklaşım**ı (linear approximation) olduğunu ve neden en iyisi olduğunu açıklar. $(a, f(a))$ noktasından geçen ve eğimi $M$ olan bir doğrunun hatası $f(a + h) - f(a) - Mh = (L - M)h + h\,\varepsilon(h)$ olur. Bu ifade $h$'ye bölününce $L - M$'ye yakınsar. Demek ki teğet doğru, hatası $h$'ye göre küçük olan ve $(a, f(a))$ noktasından geçen tek doğrudur. Diğer her doğrunun hatası, küçük $h$ için $|L - M|\,|h|$ büyüklüğündedir. @fig:der-linear-approximation karekök için hatayı gösteriyor.
 
 ::: figure fig:der-linear-approximation {fig=n1-linear-approximation width=0.8}
-$\sqrt x$ fonksiyonunun grafiği ve $a = 4$ noktasındaki, eğimi $\tfrac14$ olan teğet doğrusu. $x = 4 + h$ noktasında teğet doğru $h/4$ kadar yükselir ve grafik, taralı $|E(h)|$ hatası kadar onun altında kalır. Küçük $h$ için hata yaklaşık $h^2/64$'tür, yani $h$'den çok daha hızlı küçülür.
+$\sqrt x$ fonksiyonunun grafiği ve $a = 4$ noktasındaki, eğimi $\tfrac14$ olan teğet doğrusu. $x = 4 + h$ noktasında teğet doğru $h/4$ kadar yükselir ve grafik, boyalı $|E(h)|$ hatası kadar onun altında kalır. Küçük $h$ için hata yaklaşık $h^2/64$'tür, yani $h$'den çok daha hızlı küçülür.
 :::
 
 ::: example ex:der-estimates (Teğet doğrudan tahminler)

@@ -73,7 +73,7 @@ Yani $t_m \to L$ olur. $|a_{\sigma(n)}|$ terimleri için aynı akıl yürütme, 
 Koşullu yakınsak seriler için bunun tersi, en güçlü biçimiyle geçerlidir. @fig:ser-rearrangement içindeki resim, $1 - \frac12 + \frac13 - \cdots$ serisinin toplamı 2 olan bir yeniden düzenlemesini gösteriyor. Kural açgözlüdür: toplam 2'yi geçene kadar pozitif terimleri sırasıyla alın, sonra toplam 2'ye ya da altına düşene kadar negatif terimleri alın ve bunu yineleyin.
 
 ::: figure fig:ser-rearrangement {fig=n1-rearrangement width=1}
-$1 - \tfrac12 + \tfrac13 - \cdots$ serisinin 240 terim için toplamı 2 olan bir yeniden düzenlemesi. Toplam 2'yi geçene kadar $1, \tfrac13, \tfrac15, \dots$ pozitif terimlerini alır (sekiz terimden sonra, $\tfrac1{15}$ ile), sonra toplam geri düşene kadar $-\tfrac12, -\tfrac14, \dots$ negatif terimlerini alır ve böyle sürer. Gri eğri, kendi sırasındaki seridir ve $\ln 2$ değerine yakınsar (Bölüm 16).
+$1 - \tfrac12 + \tfrac13 - \cdots$ serisinin toplamı 2 olan bir yeniden düzenlemesinin ilk 240 terimi. Toplam 2'yi geçene kadar $1, \tfrac13, \tfrac15, \dots$ pozitif terimlerini alır (sekiz terimden sonra, $\tfrac1{15}$ ile), sonra toplam geri düşene kadar $-\tfrac12, -\tfrac14, \dots$ negatif terimlerini alır ve böyle sürer. Gri eğri, kendi sırasındaki seridir ve $\ln 2$ değerine yakınsar (Bölüm 16).
 :::
 
 ::: theorem thm:riemann-rearrangement (Riemann yeniden düzenleme teoremi)
