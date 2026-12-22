@@ -11,7 +11,7 @@ N1, rasyonel fonksiyonların integralini basit kesirlerle aldı (@thm:partial-fr
 ## Ayrışım
 
 ::: corollary cor:laur-partial-fractions (Basit kesirler)
-$P$ ve $Q$, ortak sıfırı olmayan polinomlar olsun ve $Q$ sabit olmasın. $a_1, \dots, a_k$, $Q$'nun farklı sıfırları olsun ve mertebeleri $m_1, \dots, m_k$ olsun. O zaman bir $S$ polinomu ve $A_{jn}$ sayıları vardır öyle ki şu eşitlik geçerlidir:
+$P$ ve $Q$, ortak sıfırı olmayan polinomlar olsun ve $Q$ sabit olmasın. $a_1, \dots, a_k$, $Q$'nun birbirinden farklı bütün sıfırları olsun ve mertebeleri $m_1, \dots, m_k$ olsun. O zaman şu eşitliği sağlayan bir $S$ polinomu ve $A_{jn}$ sayıları vardır:
 $$ \frac{P(z)}{Q(z)} = S(z) + \sum_{j = 1}^{k} \sum_{n = 1}^{m_j} \frac{A_{jn}}{(z - a_j)^n} . $$ {#eq:laur-partial-fractions}
 Burada $S$, $P$'nin $Q$'ya bölünmesindeki bölümdür ve $\sum_n A_{jn} (z - a_j)^{-n}$, $P/Q$'nun $a_j$ noktasındaki esas kısmıdır. Ayrışım tektir.
 :::
@@ -34,7 +34,7 @@ $$ \frac{1}{(z - 1)^2 (z + 1)} = \frac{1/4}{z + 1} - \frac{1/4}{z - 1} + \frac{1
 $z = 0$ için iki taraf da $1$'dir.
 :::
 
-@fig:laur-partial-fractions, @ex:laur-partial-fractions örneğindeki fonksiyonu ve onun iki esas kısmını gerçek doğru üzerinde gösterir. Her kutbun yakınında fonksiyonla o kutuptaki esas kısım, sınırlı bir farkla aynı grafiğe sahiptir.
+@fig:laur-partial-fractions, @ex:laur-partial-fractions örneğindeki fonksiyonu ve onun iki esas kısmını gerçek sayı doğrusu üzerinde gösterir. Her kutbun yakınında fonksiyonla o kutuptaki esas kısım, sınırlı bir farkla aynı grafiğe sahiptir.
 
 ::: figure fig:laur-partial-fractions {fig=n5-laur-partial-fractions width=0.6}
 $-3 \le x \le 3$ aralığında $f(x) = 1/((x - 1)^2 (x + 1))$ fonksiyonu (düz çizgi), $-1$ noktasındaki esas kısmı $\frac{1}{4(x + 1)}$ (kesik çizgi) ve $1$ noktasındaki esas kısmı $-\frac{1}{4(x - 1)} + \frac{1}{2(x - 1)^2}$ (noktalı çizgi). Fonksiyon, iki esas kısmın toplamıdır ve polinom kısmı $S$, $0$'dır.
@@ -49,7 +49,7 @@ $$ \frac{1}{z^n - 1} = \frac{1}{n} \sum_{k = 0}^{n - 1} \frac{\omega^k}{z - \ome
 
 $P$ ve $Q$ gerçek katsayılı olsun. O zaman $\overline{f(\bar z)} = f(z)$ olur. Bu yüzden gerçek olmayan kutuplar $a$ ve $\bar a$ çiftleri hâlinde gelir ve $\bar a$ noktasındaki esas kısım, $a$ noktasındaki esas kısmın eşleniğidir. Katsayısı $A$ olan basit bir $a$ kutbu için terim çifti şunu verir:
 $$ \frac{A}{z - a} + \frac{\bar A}{z - \bar a} = \frac{2 \operatorname{Re}(A) \, z - 2 \operatorname{Re}(A \bar a)}{z^2 - 2 \operatorname{Re}(a) \, z + |a|^2} . $$
-Gerçek $x$ için bu, @eq:tech-partial-fractions eşitliğindeki, indirgenemez ikinci dereceden bir polinomlu $(Bx + C)/(x^2 + px + q)$ terimidir. Örneğin $1/(x^2 + 1) = \frac{-i/2}{x - i} + \frac{i/2}{x + i}$ olur ve çift yeniden $1/(x^2 + 1)$ ifadesine toplanır. Karmaşık biçim ikinci dereceden çarpanlar gerektirmez ve katsayıları, doğrusal denklem sistemi çözmeden @eq:laur-pf-coefficients ile bulunur.
+Gerçek $x$ için bu, @eq:tech-partial-fractions eşitliğindeki, indirgenemez ikinci dereceden bir polinomlu $(Bx + C)/(x^2 + px + q)$ terimidir. Örneğin $1/(x^2 + 1) = \frac{-i/2}{x - i} + \frac{i/2}{x + i}$ olur ve çiftin toplamı yeniden $1/(x^2 + 1)$ olur. Karmaşık biçim ikinci dereceden çarpanlar gerektirmez ve katsayıları, doğrusal denklem sistemi çözmeden @eq:laur-pf-coefficients ile bulunur.
 
 ::: check chk:laur-partial-fractions
 1. $\frac{z^3}{z^2 - 1}$ ifadesini bir polinom artı esas kısımlar olarak yazın.

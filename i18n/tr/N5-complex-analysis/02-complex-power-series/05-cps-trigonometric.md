@@ -35,12 +35,12 @@ $$ \sin(z + w) = \sin z \cos w + \cos z \sin w , \qquad \cos(z + w) = \cos z \co
 $$ \sin(x + iy) = \sin x \cosh y + i \cos x \sinh y , \qquad \cos(x + iy) = \cos x \cosh y - i \sin x \sinh y . $$ {#eq:cps-sin-parts}
 $\cosh^2 y = 1 + \sinh^2 y$ ve $\sin^2 x + \cos^2 x = 1$ ile modüller şöyledir:
 $$ |\sin(x + iy)|^2 = \sin^2 x + \sinh^2 y , \qquad |\cos(x + iy)|^2 = \cos^2 x + \sinh^2 y . $$ {#eq:cps-sin-modulus}
-Gerçek doğru üzerinde her iki fonksiyon da $1$ ile sınırlıdır. Düzlemde ise hiç sınırlı değildirler: sanal eksen üzerinde $|\sin(iy)| = |\sinh y|$ olur ve bu, $e^{|y|}/2$ gibi büyür. Genel olarak $|\sin z| \le \cosh(\operatorname{Im} z)$ olur. Bölüm 4, $\mathbb{C}$ üzerinde sınırlı bir holomorf fonksiyonun sabit olduğunu ispatlar, bu yüzden böyle olması gerekir.
+Gerçek sayı doğrusu üzerinde her iki fonksiyon da $1$ ile sınırlıdır. Düzlemde ise hiç sınırlı değildirler: sanal eksen üzerinde $|\sin(iy)| = |\sinh y|$ olur ve bu, $e^{|y|}/2$ gibi büyür. Genel olarak $|\sin z| \le \cosh(\operatorname{Im} z)$ olur. Bölüm 4, $\mathbb{C}$ üzerinde sınırlı bir holomorf fonksiyonun sabit olduğunu ispatlar, bu yüzden böyle olması gerekir.
 
 @fig:cps-sin-rectangle bir dikdörtgenin sinüs altındaki görüntüsünü gösteriyor. @eq:cps-sin-parts gereğince $y = b > 0$ yatay doğrusu, yarı eksenleri $\cosh b$ ve $\sinh b$ olan ve odakları $\pm 1$ olan elipsin üst yarısına gider.
 
 ::: figure fig:cps-sin-rectangle {fig=n5-cps-sin-rectangle width=0.8}
-(a) Izgarası olan $-\pi/2 \le x \le \pi/2$, $0 \le y \le 1$ dikdörtgeni. (b) Onun $\sin z$ altındaki görüntüsü: yarı eksenleri $\cosh 1 = 1.543$ ve $\sinh 1 = 1.175$ olan elipsin üst yarısı. Yatay ızgara doğruları odakları $\pm 1$ olan yarım elipslere, dikey olanlar ise aynı odaklara sahip hiperbol yaylarına gider.
+(a) Izgarası olan $-\pi/2 \le x \le \pi/2$, $0 \le y \le 1$ dikdörtgeni. (b) Onun $\sin z$ altındaki görüntüsü: yarı eksenleri $\cosh 1 = 1.543$ ve $\sinh 1 = 1.175$ olan elipsin üst yarısı. Yatay ızgara doğruları odakları $\pm 1$ olan yarım elipslere, düşey olanlar ise aynı odaklara sahip hiperbol yaylarına gider.
 :::
 
 ## Sıfırlar

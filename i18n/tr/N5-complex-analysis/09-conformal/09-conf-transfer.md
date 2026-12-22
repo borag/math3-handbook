@@ -51,7 +51,7 @@ $z = \frac{i}{2}$ noktasında bu, $\frac{2}{\pi} \arg \frac{(1 + i/2)^2}{5/4} = 
 Girdapsız ideal bir akışkanın düzlemsel akışında hız alanı, $F$ holomorf fonksiyonu için $\overline{F'(z)}$ ile verilir; $F$ karmaşık potansiyeldir. Akım çizgileri $\operatorname{Im} F$ fonksiyonunun seviye eğrileridir ve katı bir duvar bir akım çizgisi olmalıdır. $F(z) = z + \frac1z$ potansiyeli için birim çember üzerinde $\operatorname{Im} F = 0$ olur ve $\infty$ noktasında $F'(z) \to 1$ olur; bu yüzden birim diskin çevresindeki düzgün bir akışı tanımlar. $g$ dönüşümü bir kanat profilinin dışını konform olarak diskin dışı üzerine gönderiyorsa, $F \circ g$ kanat çevresindeki akıştır. Kutta ve Joukowski, keskin kenardaki hızı sonlu yapmak için $F$ fonksiyonuna bir girdap terimi ekledi ve kanadın kaldırma kuvvetini bundan türetti.
 
 ::: check chk:conf-transfer
-1. $\{ \operatorname{Re} z > 0, \operatorname{Im} z > 0 \}$ bölgesinde, pozitif gerçek eksende $0$ ve pozitif sanal eksende $1$ değerini alan sınırlı harmonik fonksiyonu bulun.
+1. $\{ \operatorname{Re} z > 0, \operatorname{Im} z > 0 \}$ çeyrek düzleminde, pozitif gerçek eksende $0$ ve pozitif sanal eksende $1$ değerini alan sınırlı harmonik fonksiyonu bulun.
 2. $u(w) = |w|^2$ ve $f(z) = z^2$ için @eq:conf-laplacian-chain eşitliğini kontrol edin.
 3. Gerçek eksenin $|x| \ge 1$ parçalarının $F(z) = z + \frac1z$ için akım çizgileri olduğunu gösterin ve akışın $\pm i$ noktalarındaki hızını, yani $|F'(z)|$ değerini bulun.
 :::

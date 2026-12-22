@@ -17,7 +17,7 @@ $U$ açık olsun. $U$ üzerindeki fonksiyonlardan oluşan bir $\mathcal{F}$ aile
 ::: lean def:rmt-locally-bounded
 :::
 
-Her noktanın yakınında bir sınır istemek de aynı şeydir: her $a \in U$ için, $\mathcal{F}$ ailesinin bütün üyelerinin ortak bir sayıyla sınırlı olduğu bir $D(a, r)$ diski vardır. Gerçekten de kompakt bir küme, bu tür sonlu sayıda diskle örtülür. Bütün $U$ üzerinde ortak bir sayıyla sınırlı olan bir aile bir **yerel sınırlı aile**dir, ama bunun tersi geçerli değildir. $\mathbb{D}$ üzerindeki $\{ n z^n : n \ge 1 \}$ ailesi $\bar D(0, r)$ üzerinde $\max_n n r^n$ ile sınırlıdır ve $\mathbb{D}$ üzerinde sınırlı değildir.
+Her noktanın yakınında bir sınır istemek de aynı şeydir: her $a \in U$ için, $\mathcal{F}$ ailesinin bütün üyelerinin ortak bir sayıyla sınırlı olduğu bir $D(a, r)$ diski vardır. Gerçekten de kompakt bir küme, bu tür sonlu sayıda diskle örtülür. Bütün $U$ üzerinde ortak bir sayıyla sınırlı olan bir aile bir **yerel sınırlı aile**dir, ama karşıtı geçerli değildir. $\mathbb{D}$ üzerindeki $\{ n z^n : n \ge 1 \}$ ailesi $\bar D(0, r)$ üzerinde $\max_n n r^n$ ile sınırlıdır ve $\mathbb{D}$ üzerinde sınırlı değildir.
 
 ::: definition def:rmt-normal-family (Normal aile)
 Bir $\mathcal{F} \subseteq H(U)$ ailesinin her dizisinin $U$ üzerinde yerel düzgün yakınsayan bir alt dizisi varsa, $\mathcal{F}$ bir **normal aile**dir (normal family).
@@ -63,7 +63,7 @@ Aynı yolla $(f_{1, k})$ dizisinin, $K_2$ üzerinde düzgün yakınsayan bir $(f
 ::: lean thm:rmt-montel
 :::
 
-@thm:rmt-montel ile verilen teoreme **Montel teoremi** (Montel's theorem) denir. Bir sınır bilindiğinde kompaktlığı kendiliğinden verir. Dönüşüm teoremindeki sınırlar diskten gelir: $\mathbb{D}$ içine giden dönüşümlerden oluşan bir aile $1$ ile sınırlıdır. Bunun tersi de geçerlidir: normal bir aile yerel sınırlıdır (@exr:rmt-montel-converse). Yani $H(U)$ içinde bir kümenin kapanışı ancak ve ancak küme yerel sınırlı ise kompakttır; tıpkı $\mathbb{C}^n$ içinde bir kümenin kapanışının ancak ve ancak küme sınırlı ise kompakt olması gibi.
+@thm:rmt-montel ile verilen teoreme **Montel teoremi** (Montel's theorem) denir. Bir sınır bilindiğinde kompaktlığı kendiliğinden verir. Dönüşüm teoremindeki sınırlar diskten gelir: $\mathbb{D}$ içine giden dönüşümlerden oluşan bir aile $1$ ile sınırlıdır. Karşıtı da geçerlidir: normal bir aile yerel sınırlıdır (@exr:rmt-montel-converse). Yani $H(U)$ içinde bir kümenin kapanışı ancak ve ancak küme yerel sınırlı ise kompakttır; tıpkı $\mathbb{C}^n$ içinde bir kümenin kapanışının ancak ve ancak küme sınırlı ise kompakt olması gibi.
 
 ::: example ex:rmt-normal-families (Normal olan ve olmayan aileler)
 Bütün holomorf $f \colon \mathbb{D} \to \mathbb{D}$ fonksiyonlarının ailesi $1$ ile sınırlıdır, bu yüzden normaldir. $\mathbb{D}$ üzerindeki $\{ n z : n \ge 1 \}$ ailesi normal değildir: $z = 1/2$ noktasında $n/2$ değerlerinin yakınsak bir alt dizisi yoktur. $\mathbb{D}$ üzerinde $|p| \le 1$ olan $p$ polinomlarının ailesi normaldir ve limitleri arasında polinom olmayan $e^{z - 1}$ de vardır. Yani normal bir ailenin limiti aileden çıkabilir.

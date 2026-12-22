@@ -43,7 +43,7 @@ $f(z) = z^2 - 1$ fonksiyonunu $Q = [-1.5, 1.5]^2$ kapalı karesinde alın. @fig:
 :::
 
 ::: figure fig:cif-maximum {fig=n5-cif-maximum width=0.45}
-$[-1.5, 1.5]^2$ karesi üzerinde $|z^2 - 1| = c$ seviye eğrileri: $c = 0.5$ (merkezleri $\pm 1$ olan iki küçük oval), $c = 1$ ($0$ noktasından geçen lemniskat) ve $c = 1.5$, $2$, $3$. $|z^2 - 1|$ fonksiyonunun kare üzerindeki en büyük değeri $4.61$, noktalarla işaretlenmiş dört köşededir. En küçük değeri $0$, içerideki $\pm 1$ sıfırlarındadır.
+$[-1.5, 1.5]^2$ karesi üzerinde $|z^2 - 1| = c$ seviye eğrileri: $c = 0.5$ ($\pm 1$ noktalarının çevresinde iki küçük oval), $c = 1$ ($0$ noktasından geçen lemniskat) ve $c = 1.5$, $2$, $3$. $|z^2 - 1|$ fonksiyonunun kare üzerindeki en büyük değeri $4.61$, noktalarla işaretlenmiş dört köşededir. En küçük değeri $0$, içerideki $\pm 1$ sıfırlarındadır.
 :::
 
 ## Minimum modül ilkesi

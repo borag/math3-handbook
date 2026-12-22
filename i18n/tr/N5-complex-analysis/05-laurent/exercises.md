@@ -14,16 +14,16 @@ reviewed_by: ""
 ::: exercise exr:laur-types {level=1}
 Tekil noktayı sınıflandırın ve kaldırılabilir olduğunda genişlemenin değerini verin.
 
-1. $\frac{z^2 - 1}{z - 1}$ fonksiyonunun $1$ noktasında, $\frac{\sin z}{z^2}$ fonksiyonunun $0$ noktasında.
-2. $z^2 \sin \frac1z$ ve $\cos \frac1z$ fonksiyonlarının $0$ noktasında.
-3. $\frac{1}{e^z - 1} - \frac{1}{z}$ fonksiyonunun $0$ noktasında.
+1. $\frac{z^2 - 1}{z - 1}$ fonksiyonu, $1$ noktasında, $\frac{\sin z}{z^2}$ fonksiyonu, $0$ noktasında.
+2. $z^2 \sin \frac1z$ ve $\cos \frac1z$ fonksiyonları, $0$ noktasında.
+3. $\frac{1}{e^z - 1} - \frac{1}{z}$ fonksiyonu, $0$ noktasında.
 :::
 
 ::: exercise exr:laur-pole-orders {level=1}
 Her kutbun mertebesini bulun.
 
-1. $\frac{1}{(z^2 + 1)^2}$ fonksiyonunun $i$ noktasında, $\frac{z}{\sin^2 z}$ fonksiyonunun $0$ noktasında.
-2. $\frac{1}{z (e^z - 1)}$ fonksiyonunun $0$ noktasında, $\frac{z - \pi}{\sin^2 z}$ fonksiyonunun $\pi$ noktasında.
+1. $\frac{1}{(z^2 + 1)^2}$ fonksiyonu, $i$ noktasında, $\frac{z}{\sin^2 z}$ fonksiyonu, $0$ noktasında.
+2. $\frac{1}{z (e^z - 1)}$ fonksiyonu, $0$ noktasında, $\frac{z - \pi}{\sin^2 z}$ fonksiyonu, $\pi$ noktasında.
 :::
 
 ::: exercise exr:laur-principal-parts {level=1}
@@ -83,7 +83,7 @@ $f$ fonksiyonunun $a$ noktasında bir esaslı tekil noktası olsun.
 
 1. Her $w \in \mathbb{C}$ için $z_n \to a$ ve $f(z_n) \to w$ olan noktaların bulunduğunu gösterin.
 2. $f$ tam fonksiyon olsun ve polinom olmasın. Her $w \in \mathbb{C}$ için $|z_n| \to \infty$ ve $f(z_n) \to w$ olan $z_n$ noktalarının bulunduğunu gösterin.
-3. $f^2$ fonksiyonunun $a$ noktasında bir esaslı tekil noktası olduğunu gösterin. Üç türün $|f|$ fonksiyonunun davranışıyla tanımını kullanın.
+3. $f^2$ fonksiyonunun $a$ noktasında bir esaslı tekil noktası olduğunu gösterin. Üç türün, $|f|$ fonksiyonunun davranışıyla verilen betimlemesini kullanın.
 :::
 
 ::: exercise exr:laur-rational-proof {level=3}

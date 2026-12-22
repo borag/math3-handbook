@@ -46,17 +46,17 @@ $m \ge 1$ olsun. $f$ fonksiyonunun $a$ noktasında mertebesi $m$ olan bir kutbu 
 ::: lean prop:laur-reciprocal
 :::
 
-@fig:laur-pole iki mertebe için büyümeyi gösteriyor. mertebesi $m$ olan bir kutba giden bir ışın boyunca $|f(z)|$, $|c_{-m}|/|z - a|^m$ gibi davranır. Bu yüzden logaritmik ölçekte grafiği, eğimi $-m$ olan bir doğruya yakındır.
+@fig:laur-pole iki mertebe için büyümeyi gösteriyor. Mertebesi $m$ olan bir kutba giden bir ışın boyunca $|f(z)|$, $|c_{-m}|/|z - a|^m$ gibi davranır. Bu yüzden logaritmik ölçekte grafiği, eğimi $-m$ olan bir doğruya yakındır.
 
 ::: figure fig:laur-pole {fig=n5-laur-pole width=0.6}
 $10^{-3} \le t \le 1$ için $\log_{10} t$ değerlerine karşı $\log_{10} |f(t e^{i\pi/4})|$ değerleri. $1/\sin z$ fonksiyonunun $0$ noktasında basit bir kutbu vardır ve eğimi $-1$ olan bir doğru verir. $1/(1 - \cos z)$ fonksiyonunun $0$ noktasında çift katlı bir kutbu vardır ve eğimi $-2$ olan, $\log_{10} 2 = 0.301$ kadar yukarı kaymış bir doğru verir.
 :::
 
-## Bölümlerin sıfırları ve kutupları
+## Oranların sıfırları ve kutupları
 
 Çoğu kutup, paydanın sıfırlarından doğar. $g$ ve $h$ fonksiyonları $a$ yakınında holomorf olsun, özdeş olarak $0$ olmasınlar ve $a$ noktasında sırasıyla $j \ge 0$ ve $k \ge 0$ mertebeden sıfırlara sahip olsunlar (mertebe $0$, sıfır yok demektir). @prop:cif-factor gereğince $g = (z - a)^j g_1$ ve $h = (z - a)^k h_1$ yazılır; burada $g_1(a) \ne 0$ ve $h_1(a) \ne 0$'dır. Böylece $a$ yakınında şu eşitlik geçerlidir:
 $$ \frac{g(z)}{h(z)} = (z - a)^{j - k} \, \frac{g_1(z)}{h_1(z)} , $$ {#eq:laur-quotient}
-Burada $g_1/h_1$ fonksiyonu $a$ yakınında holomorftur, $a$ noktasında da sıfırdan farklıdır. $j \ge k$ ise bölümün kaldırılabilir bir tekil noktası vardır ve orada mertebesi $j - k$ olan bir sıfırı vardır. $j < k$ ise mertebesi $k - j$ olan bir kutbu vardır.
+Burada $g_1/h_1$ fonksiyonu $a$ yakınında holomorftur, $a$ noktasında da sıfırdan farklıdır. $j \ge k$ ise oranın kaldırılabilir bir tekil noktası vardır ve orada mertebesi $j - k$ olan bir sıfırı vardır. $j < k$ ise mertebesi $k - j$ olan bir kutbu vardır.
 
 ::: example ex:laur-quotients (Formülden mertebeler)
 1. $\sin z$ fonksiyonunun $k\pi$ noktalarında basit sıfırları vardır, çünkü türevi $\cos k\pi = \pm 1$, sıfır değildir. Bu yüzden $1/\sin z$ fonksiyonunun $k\pi$ noktalarında basit kutupları vardır ve başka tekil noktası yoktur.
@@ -77,7 +77,7 @@ $U$ açık bir küme olsun. $U$ içinde yığılma noktası olmayan bir $P \subs
 ::: lean def:laur-meromorphic
 :::
 
-$P$ kümesinin $U$ içinde yığılma noktası olmadığından $U \setminus P$ kümesi açıktır. Her holomorf fonksiyon, $P$ boş olmak üzere meromorftur. @eq:laur-quotient gereğince, $g$ ve $h$ fonksiyonları bir $U$ bölgesi üzerinde holomorfsa ve $h$ özdeş olarak $0$ değilse, kaldırılabilir tekil noktalarını çıkardıktan sonra $g/h$ fonksiyonu $U$ üzerinde meromorftur. Kutupları, $h$ fonksiyonunun sıfırları arasındadır ve bunların @prop:cif-zeros-isolated gereğince $U$ içinde yığılma noktası yoktur. Rasyonel fonksiyonlar, $\tan z = \sin z/\cos z$ ve $\cot z$, $\mathbb{C}$ üzerinde meromorftur. Meromorf fonksiyonların toplamları, çarpımları ve türevleri, kaldırılabilir tekil noktaları çıkardıktan sonra meromorftur.
+$P$ kümesinin $U$ içinde yığılma noktası olmadığından $U \setminus P$ kümesi açıktır. Her holomorf fonksiyon, $P$ boş olmak üzere meromorftur. @eq:laur-quotient gereğince, $g$ ve $h$ fonksiyonları bir $U$ bölgesi üzerinde holomorfsa ve $h$ özdeş olarak $0$ değilse, kaldırılabilir tekil noktalarını giderdikten sonra $g/h$ fonksiyonu $U$ üzerinde meromorftur. Kutupları, $h$ fonksiyonunun sıfırları arasındadır ve bunların @prop:cif-zeros-isolated gereğince $U$ içinde yığılma noktası yoktur. Rasyonel fonksiyonlar, $\tan z = \sin z/\cos z$ ve $\cot z$, $\mathbb{C}$ üzerinde meromorftur. Meromorf fonksiyonların toplamları, çarpımları ve türevleri, kaldırılabilir tekil noktaları giderdikten sonra meromorftur.
 
 ::: pitfall pit:laur-meromorphic-limit (Kutuplar yığılmamalıdır)
 $1/\sin(1/z)$ fonksiyonunun $1/(k\pi)$ noktalarında kutupları vardır ve bu noktalar $0$'a yakınsar. Fonksiyon $\mathbb{C} \setminus \{0\}$ üzerinde meromorftur ama $\mathbb{C}$ üzerinde değildir. $0$ noktası hiç de yalıtılmış bir tekil nokta değildir, bu yüzden üç türden hiçbiri ona uygulanmaz.

@@ -10,19 +10,19 @@ Möbius dönüşümleri diskleri ve yarı düzlemleri disklere ve yarı düzleml
 
 ## Kuvvetler ve daire dilimleri
 
-$0 < \theta \le 2\pi$ olsun ve $\Sigma_\theta = \{ z \ne 0 : 0 < \arg z < \theta \}$, açısı $\theta$ olan açık daire dilimi olsun. Burada $\arg z$, $(0, 2\pi)$ aralığında alınır. $\alpha \theta \le 2\pi$ olan $\alpha > 0$ için, [[complex-power|karmaşık kuvvet]] (@def:cps-power) fonksiyonunun bir dalı olan $z^\alpha = |z|^\alpha e^{i \alpha \arg z}$ kuvveti, $\Sigma_\theta$ kümesini $\Sigma_{\alpha\theta}$ kümesinin üzerine götürür. Bu kuvvet burada birebirdir, çünkü $z$'nin modülü ve argümanı, $z^\alpha$'nın modülü ve argümanı ile belirlenir. Türevi $\alpha z^{\alpha - 1}$ de hiç sıfır olmaz. Böylece $z \mapsto z^{\pi/\theta}$ dönüşümü $\Sigma_\theta$ kümesini $\mathbb{H}$ üzerine konform olarak götürür. Örneğin $z^2$ birinci bölgeyi $\mathbb{H}$ üzerine götürür ve esas karekök $\mathbb{C} \setminus (-\infty, 0]$ kümesini sağ yarı düzlem üzerine götürür.
+$0 < \theta \le 2\pi$ olsun ve $\Sigma_\theta = \{ z \ne 0 : 0 < \arg z < \theta \}$, açısı $\theta$ olan açık daire dilimi olsun. Burada $\arg z$, $(0, 2\pi)$ aralığında alınır. $\alpha \theta \le 2\pi$ olan $\alpha > 0$ için, [[complex-power|karmaşık kuvvet]] (@def:cps-power) fonksiyonunun bir dalı olan $z^\alpha = |z|^\alpha e^{i \alpha \arg z}$ kuvveti, $\Sigma_\theta$ kümesini $\Sigma_{\alpha\theta}$ kümesinin üzerine götürür. Bu kuvvet burada birebirdir, çünkü $z$'nin modülü ve argümanı, $z^\alpha$'nın modülü ve argümanı ile belirlenir. Türevi $\alpha z^{\alpha - 1}$ de hiç sıfır olmaz. Böylece $z \mapsto z^{\pi/\theta}$ dönüşümü $\Sigma_\theta$ kümesini $\mathbb{H}$ üzerine konform olarak götürür. Örneğin $z^2$ birinci çeyrek düzlemi $\mathbb{H}$ üzerine götürür ve esas karekök $\mathbb{C} \setminus (-\infty, 0]$ kümesini sağ yarı düzlem üzerine götürür.
 
 ## Üstel fonksiyon ve şeritler
 
-@prop:cps-exp-strip gereğince üstel fonksiyon $\{ 0 < \operatorname{Im} z < \pi \}$ şeridini $\mathbb{H}$ üzerine götürür. $\operatorname{Im} z = t$ yatay doğrusu $\arg w = t$ ışınına, $\operatorname{Re} z = s$ düşey doğru parçası ise $|w| = e^s$ yarım çemberine gider. Sol yarı şerit $\{ \operatorname{Re} z < 0, \ 0 < \operatorname{Im} z < \pi \}$, $\mathbb{D}$ kümesinin üst yarısı üzerine gider. @fig:conf-exp-strip ikisini de gösteriyor. Ters dönüşümler logaritmanın dalarıdır (@def:cps-branch-log) ve $\operatorname{Log}$, $\mathbb{H}$ kümesini şerit üzerine götürür.
+@prop:cps-exp-strip gereğince üstel fonksiyon $\{ 0 < \operatorname{Im} z < \pi \}$ şeridini $\mathbb{H}$ üzerine götürür. $\operatorname{Im} z = t$ yatay doğrusu $\arg w = t$ ışınına, $\operatorname{Re} z = s$ düşey doğru parçası ise $|w| = e^s$ yarım çemberine gider. Sol yarım şerit $\{ \operatorname{Re} z < 0, \ 0 < \operatorname{Im} z < \pi \}$, $\mathbb{D}$ kümesinin üst yarısı üzerine gider. @fig:conf-exp-strip ikisini de gösteriyor. Ters dönüşümler logaritmanın dallarıdır (@def:cps-branch-log) ve $\operatorname{Log}$, $\mathbb{H}$ kümesini şerit üzerine götürür.
 
 ::: figure fig:conf-exp-strip {fig=n5-conf-exp-strip width=0.66 panels=2}
-(a) $0 < \operatorname{Im} z < \pi$ şeridi, $\operatorname{Im} z = k\pi/6$ doğruları ve $s = -1.5, -1, -0.5, 0, 0.5$ için $\operatorname{Re} z = s$ doğru parçaları. Sol yarı şerit boyalıdır. (b) Bunların $e^z$ altındaki görüntüleri: $k\pi/6$ açılarındaki ışınlar ve $0.223$ ile $1.649$ arasında değişen $e^s$ yarıçaplı yarım çemberler. Sol yarı şerit, üst yarı disk üzerine gider (boyalı).
+(a) $0 < \operatorname{Im} z < \pi$ şeridi, $\operatorname{Im} z = k\pi/6$ doğruları ve $s = -1.5, -1, -0.5, 0, 0.5$ için $\operatorname{Re} z = s$ doğru parçaları. Sol yarım şerit boyalıdır. (b) Bunların $e^z$ altındaki görüntüleri: $k\pi/6$ açılarındaki ışınlar ve $0.223$ ile $1.649$ arasında değişen $e^s$ yarıçaplı yarım çemberler. Sol yarım şerit, üst yarım disk üzerine gider (boyalı).
 :::
 
-## Sinüs ve yarı şeritler
+## Sinüs ve yarım şeritler
 
-Sinüs, $P = \{ -\frac{\pi}{2} < \operatorname{Re} z < \frac{\pi}{2}, \ \operatorname{Im} z > 0 \}$ yarı şeridini $\mathbb{H}$ üzerine konform olarak götürür. Bunu görmek için $\sin z = \frac{1}{2i} (e^{iz} - e^{-iz})$ ifadesini bir bileşke olarak yazın. $\zeta = e^{iz}$ dönüşümü $P$ kümesini $\mathbb{D}$ kümesinin sağ yarısı üzerine gönderir, çünkü $|e^{iz}| = e^{-\operatorname{Im} z} < 1$ ve $\arg e^{iz} = \operatorname{Re} z$ olur. $\eta = -i\zeta$ dönmesi $\mathbb{D}$ kümesinin sağ yarısını $\mathbb{D}$ kümesinin alt yarısı üzerine gönderir. Sonra şu eşitlik elde edilir:
+Sinüs, $P = \{ -\frac{\pi}{2} < \operatorname{Re} z < \frac{\pi}{2}, \ \operatorname{Im} z > 0 \}$ yarım şeridini $\mathbb{H}$ üzerine konform olarak götürür. Bunu görmek için $\sin z = \frac{1}{2i} (e^{iz} - e^{-iz})$ ifadesini bir bileşke olarak yazın. $\zeta = e^{iz}$ dönüşümü $P$ kümesini $\mathbb{D}$ kümesinin sağ yarısı üzerine gönderir, çünkü $|e^{iz}| = e^{-\operatorname{Im} z} < 1$ ve $\arg e^{iz} = \operatorname{Re} z$ olur. $\eta = -i\zeta$ dönmesi $\mathbb{D}$ kümesinin sağ yarısını $\mathbb{D}$ kümesinin alt yarısı üzerine gönderir. Sonra şu eşitlik elde edilir:
 $$ \sin z = \frac12 \Big( \eta + \frac1\eta \Big) , $$ {#eq:conf-sine-joukowski}
 Sıradaki önerme $\eta \mapsto \eta + \frac1\eta$ dönüşümünün $\mathbb{D}$ kümesinin alt yarısını $\mathbb{H}$ üzerine götürdüğünü gösterir. $P$ kümesinin kenarları $(-\infty, -1]$ ve $[1, \infty)$ ışınlarına, $[-\frac{\pi}{2}, \frac{\pi}{2}]$ doğru parçası ise $[-1, 1]$ aralığına gider.
 
@@ -55,11 +55,11 @@ $J(z) = z + \frac1z$ **Joukowski dönüşümü** (Joukowski map) şu özellikler
 
 ## Bileşkeyle dönüşümler
 
-::: example ex:conf-half-disc (Yarı diskin yarı düzleme götürülmesi)
-$U = \{ |z| < 1, \ \operatorname{Im} z > 0 \}$ üst yarı disk olsun. $\zeta = \frac{1 + z}{1 - z}$ Möbius dönüşümü $-1, 0, 1$ noktalarını $0, 1, \infty$ noktalarına gönderir, dolayısıyla $(-1, 1)$ doğru parçasını pozitif gerçek eksene gönderir. Yayı, $0$ ve $\infty$ noktalarından geçen ve gerçek ekseni dik kesen bir doğruya gönderir ve $i$ noktası $i$ noktasına gider. Böylece $\zeta$, $U$ kümesini birinci bölge üzerine götürür ve $w = \zeta^2 = \big( \frac{1 + z}{1 - z} \big)^2$, $U$ kümesini $\mathbb{H}$ üzerine konform olarak götürür.
+::: example ex:conf-half-disc (Yarım diskin yarı düzleme götürülmesi)
+$U = \{ |z| < 1, \ \operatorname{Im} z > 0 \}$ üst yarım disk olsun. $\zeta = \frac{1 + z}{1 - z}$ Möbius dönüşümü $-1, 0, 1$ noktalarını $0, 1, \infty$ noktalarına gönderir, dolayısıyla $(-1, 1)$ doğru parçasını pozitif gerçek eksene gönderir. Yayı, $0$ ve $\infty$ noktalarından geçen ve gerçek ekseni dik kesen bir doğruya gönderir ve $i$ noktası $i$ noktasına gider. Böylece $\zeta$, $U$ kümesini birinci çeyrek düzlem üzerine götürür ve $w = \zeta^2 = \big( \frac{1 + z}{1 - z} \big)^2$, $U$ kümesini $\mathbb{H}$ üzerine konform olarak götürür.
 :::
 
-Aynı adımlar genel olarak da işler. İki noktada $\theta$ açısıyla kesişen iki çember yayıyla sınırlı bölge bir küresel ikigendir. İki köşeyi $0$ ve $\infty$ noktalarına gönderen bir Möbius dönüşümü küresel ikigeni açısı $\theta$ olan bir daire dilimi üzerine götürür ve bir kuvvet bu daire dilimini $\mathbb{H}$ üzerine götürür. Bir şerit üstel fonksiyonla, disk ise bir Möbius dönüşümüyle $\mathbb{H}$ üzerine gider.
+Aynı adımlar genel olarak da işler. İki noktada $\theta$ açısıyla kesişen iki çember yayıyla sınırlı bölge bir ikigendir. İki köşeyi $0$ ve $\infty$ noktalarına gönderen bir Möbius dönüşümü bu ikigeni açısı $\theta$ olan bir daire dilimi üzerine götürür ve bir kuvvet bu daire dilimini $\mathbb{H}$ üzerine götürür. Bir şerit üstel fonksiyonla, disk ise bir Möbius dönüşümüyle $\mathbb{H}$ üzerine gider.
 
 ::: check chk:conf-catalogue
 1. $0 < \arg z < \frac{\pi}{3}$ daire dilimini $\mathbb{D}$ üzerine götüren bir konform dönüşüm bulun.

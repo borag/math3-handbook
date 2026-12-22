@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:ent-weierstrass
 1. Burada $E_1(w) = (1 - w) e^{w} = 1 - \frac{w^2}{2} - \frac{w^3}{3} - \cdots$ ve $E_2(w) = (1 - w) e^{w + w^2/2}$ olur.
 2. $\frac{2(p + 1)}{3} > 1$ olmalıdır, bu yüzden $p = 1$ olur.
-3. Burada $m = 0$ ve çarpım boştur, bu yüzden bir tam $g$ için $f = e^{g}$ olur.
+3. Burada $m = 0$ ve çarpım boştur, bu yüzden bir $g$ tam fonksiyonu için $f = e^{g}$ olur.
 :::
 
 ::: answer chk:ent-mittag-leffler
@@ -62,7 +62,7 @@ reviewed_by: ""
 1. $\frac{n^3 - 1}{n^3 + 1} = \frac{n - 1}{n + 1} \cdot \frac{n^2 + n + 1}{n^2 - n + 1}$ yazın. $n^2 + n + 1 = (n + 1)^2 - (n + 1) + 1$ olduğundan ikinci kesirlerin çarpımı teleskopik olarak sadeleşir:
 $$ \prod_{n=2}^{N} \frac{n - 1}{n + 1} = \frac{1 \cdot 2}{N(N + 1)} , \qquad \prod_{n=2}^{N} \frac{n^2 + n + 1}{n^2 - n + 1} = \frac{N^2 + N + 1}{3} . $$
 İkisinin çarpımı $\frac{2}{3}$'e yakınsar.
-2. $|1 + i/n| = (1 + 1/n^2)^{1/2}$ modüllerinin çarpımı yakınsaktır. $\arctan(1/n) \ge \frac{1}{2n}$ olduğundan $\arctan(1/n)$ argümanlarının toplamı $\infty$ olur. Bu yüzden kısmi çarpımların modülleri $1$ ile $\sqrt{\sinh(\pi)/\pi}$ arasındadır ve kısmi çarpımlar bir limite yakınsamadan $0$ etrafında döner. Çarpım ıraksar.
+2. $|1 + i/n| = (1 + 1/n^2)^{1/2}$ modüllerinin çarpımı yakınsaktır. $\arctan(1/n) \ge \frac{1}{2n}$ olduğundan $\arctan(1/n)$ argümanlarının toplamı $\infty$ olur. Bu yüzden kısmi çarpımların modülleri $1$ ile $\sqrt{\sinh(\pi)/\pi}$ arasındadır ve kısmi çarpımlar $0$ etrafında durmadan döner. Çarpım ıraksar.
 3. $n = 2k$ ve $2k + 1$ için iki çarpanın çarpımı $1 + \frac{1}{\sqrt{2k}} - \frac{1}{\sqrt{2k + 1}} - \frac{1}{\sqrt{2k(2k + 1)}} = 1 - \frac{1}{2k} + O(k^{-3/2})$ olur. Bu sayılar büyük $k$ için $(0, 1)$ içindedir ve $\frac{1}{2k}$ toplamı ıraksar. Bu yüzden kısmi çarpımlar $0$'a yakınsar ve çarpım ıraksar.
 :::
 
@@ -84,7 +84,7 @@ Genel olgu: $|a| > r$ için $z - a$ fonksiyonunun kapalı diskte sıfırı yoktu
 :::
 
 ::: solution exr:ent-cos-product
-1. $2z$ ile @eq:ent-sine-product uygulanırsa $\sin 2\pi z = 2\pi z \prod_{m \ge 1} (1 - 4z^2/m^2)$ olur. $m = 2N$ değerine kadar kısmi çarpımı alın ve bunu, $1 - z^2/k^2$ çarpanlarını veren çift $m = 2k$ değerlerine ve tek $m = 2k - 1$ değerlerine göre ikiye ayırın. $N \to \infty$ iken çift kısım $\frac{\sin \pi z}{\pi z}$ değerine yakınsar. Bu yüzden tam sayı olmayan $z$ için tek kısım $\frac{\sin 2\pi z}{2 \sin \pi z} = \cos \pi z$ değerine yakınsar. Tam sayılarda, @thm:ent-product-holomorphic gereğince, iki taraf da süreklidir.
+1. $2z$ ile @eq:ent-sine-product uygulanırsa $\sin 2\pi z = 2\pi z \prod_{m \ge 1} (1 - 4z^2/m^2)$ olur. $m = 2N$ değerine kadar kısmi çarpımı alın ve bunu, $1 - z^2/k^2$ çarpanlarını veren çift $m = 2k$ değerlerine ve tek $m = 2k - 1$ değerlerine göre ikiye ayırın. $N \to \infty$ iken $m$ çift olan çarpanların çarpımı $\frac{\sin \pi z}{\pi z}$ değerine yakınsar. Bu yüzden tam sayı olmayan $z$ için $m$ tek olan çarpanların çarpımı $\frac{\sin 2\pi z}{2 \sin \pi z} = \cos \pi z$ değerine yakınsar. Tam sayılarda, @thm:ent-product-holomorphic gereğince, iki taraf da süreklidir.
 2. Sağ taraftaki $z^2$ katsayısı $-4 \sum_k \frac{1}{(2k - 1)^2}$ olur, @sec:ent-sine içindeki sinüs için olduğu gibi. Sol tarafta bu katsayı $-\frac{\pi^2}{2}$ olur. Bu yüzden toplam $\frac{\pi^2}{8}$ olur.
 3. @eq:ent-log-derivative gereğince $-\pi \tan \pi z = \sum_k \frac{-8z/(2k - 1)^2}{1 - 4z^2/(2k - 1)^2}$ olur. Bu yüzden $\pi \tan \pi z = \sum_{k \ge 1} \frac{8z}{(2k - 1)^2 - 4z^2}$ olur.
 :::
@@ -99,18 +99,18 @@ Genel olgu: $|a| > r$ için $z - a$ fonksiyonunun kapalı diskte sıfırı yoktu
 ::: solution exr:ent-blaschke-two
 1. Burada $B(z) = e^{i\theta} \frac{(z - 1/2)(z + 1/2)}{(1 - z/2)(1 + z/2)} = e^{i\theta} \frac{z^2 - 1/4}{1 - z^2/4}$ olur. $0$'da değer $-\frac{1}{4} e^{i\theta}$ olur, bu yüzden $e^{i\theta} = -1$ ve $B(z) = \frac{1/4 - z^2}{1 - z^2/4}$ olur.
 2. $B(z) = \varphi(z^2)$ olur, burada $\varphi(w) = \frac{1/4 - w}{1 - w/4} = -\varphi_{1/4}(w)$ diskin bir otomorfizmasıdır.
-3. Türev $B'(z) = 2z \varphi'(z^2)$ olur ve $\varphi'$ fonksiyonunun sıfırı yoktur. Bu yüzden $B' = 0$ yalnızca $z = 0$ noktasında olur. $\mathbb{D}$ içindeki $\frac{1}{4}$ olmayan her $w$ değeri $\pm z$ gibi iki noktada alınır, $w = \frac{1}{4}$ ise yalnızca $0$'da, çift katlı bir değer olarak alınır. Her iki durumda da mertebeyle birlikte sayım $2$'dir.
+3. Türev $B'(z) = 2z \varphi'(z^2)$ olur ve $\varphi'$ fonksiyonunun sıfırı yoktur. Bu yüzden $B' = 0$ yalnızca $z = 0$ noktasında olur. $\mathbb{D}$ içindeki $\frac{1}{4}$'ten farklı her $w$ değeri $\pm z$ gibi iki noktada alınır, $w = \frac{1}{4}$ ise yalnızca $0$'da, çift katlı bir değer olarak alınır. Her iki durumda da mertebeyle birlikte sayım $2$'dir.
 :::
 
 ::: solution exr:ent-sinh-product
 1. @chk:ent-sine içindeki gibi, $\prod (1 + 1/n^2) = \frac{\sinh \pi}{\pi} \approx 3.676$ olur.
 2. $z = ix$ ile, gerçek $x$ için $\sinh \pi x = \pi x \prod (1 + x^2/n^2)$ olur, $x > 0$ için çarpanlar pozitiftir. Logaritma alın ve terim terim türev alın, @eq:ent-log-derivative içindeki gibi: $\pi \coth \pi x = \frac{1}{x} + \sum_n \frac{2x}{n^2 + x^2}$. Böylece
 $$ \sum_{n \ge 1} \frac{1}{n^2 + x^2} = \frac{\pi x \coth \pi x - 1}{2x^2} . $$
-3. $\pi x \coth \pi x = 1 + \frac{\pi^2 x^2}{3} + O(x^4)$ olduğundan limit $\frac{\pi^2}{6} = \sum 1/n^2$ olur. Seri $x$ üzerinden düzgün yakınsar, bu yüzden limit terim terim alınabilir. Bu, @prop:res-basel için üçüncü bir ispat verir.
+3. $\pi x \coth \pi x = 1 + \frac{\pi^2 x^2}{3} + O(x^4)$ olduğundan limit $\frac{\pi^2}{6} = \sum 1/n^2$ olur. Seri $x$'e göre düzgün yakınsar, bu yüzden limit terim terim alınabilir. Bu, @prop:res-basel için üçüncü bir ispat verir.
 :::
 
 ::: solution exr:ent-gamma-preview
-1. Faktörler $E_1(-z/n)$ olur. $\sum 1/n^2 < \infty$ olduğundan, $p_n = 1$ ile @thm:ent-weierstrass uygulanır. $\sum 1/n = \infty$ olduğundan cins $1$'dir. Sıfırlar $0$ ve $-n$ noktalarıdır, hepsi basittir.
+1. Çarpanlar $E_1(-z/n)$ olur. $\sum 1/n^2 < \infty$ olduğundan, $p_n = 1$ ile @thm:ent-weierstrass uygulanır. $\sum 1/n = \infty$ olduğundan cins $1$'dir. Sıfırlar $0$ ve $-n$ noktalarıdır, hepsi basittir.
 2. $G(z) G(-z) = -z^2 \prod (1 + z/n)(1 - z/n) e^{-z/n} e^{z/n} = -z^2 \prod (1 - z^2/n^2) = -\frac{z \sin \pi z}{\pi}$ olur.
 3. $G(z - 1)$ fonksiyonunun sıfırları $z - 1 \in \{0, -1, -2, \dots\}$ olan noktalardır, yani $1, 0, -1, \dots$, hepsi basit. $(z - 1) G(z)$ fonksiyonunun da aynı basit sıfırları vardır. Bu yüzden oranın kaldırılabilir tekil noktaları vardır ve sıfırı yoktur.
 :::
@@ -129,7 +129,7 @@ $$ \sum_{n \ge 1} \frac{1}{n^2 + x^2} = \frac{\pi x \coth \pi x - 1}{2x^2} . $$
 :::
 
 ::: solution exr:ent-lean-euler
-Birinci ifade Mathlib teoremidir. İkincisi için $\pi \cdot \frac{1}{2}$ ifadesini $\pi/2$ gerçek sayısı olarak yeniden yazın ve $\sin(\pi/2) = 1$ eşitliğini kullanın. Dosya, planın Mathlib sürümüne karşı `lake env lean` ile kontrol edildi.
+Birinci ifade Mathlib teoremidir. İkincisi için $\pi \cdot \frac{1}{2}$ ifadesini $\pi/2$ gerçek sayısı olarak yeniden yazın ve $\sin(\pi/2) = 1$ eşitliğini kullanın. Dosya, planda belirtilen Mathlib sürümüyle, `lake env lean` komutuyla kontrol edildi.
 
 ```lean
 import Mathlib

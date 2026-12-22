@@ -58,7 +58,7 @@ $z, z_1, z_2, z_3$, $\mathbb{C}$ içinde birbirinden farklı noktalar olsun.
 :::
 
 ::: exercise exr:conf-finite-order {level=2}
-1. $T$, çarpanı $e^{i\alpha}$ olan eliptik bir dönüşüm olsun. $T^n$'nin ancak ve ancak $n \alpha$, $2\pi$'nin bir katı ise özdeşlik dönüşümü olduğunu gösterin.
+1. $T$, çarpanı $e^{i\alpha}$ olan eliptik bir dönüşüm olsun. $T^n$'nin ancak ve ancak $n \alpha$, $2\pi$'nin bir katı ise birim dönüşüm olduğunu gösterin.
 2. $T(z) = \frac{1}{1 - z}$ dönüşümünün $T^3 = \operatorname{id}$ eşitliğini sağladığını gösterin ve sabit noktalarını ve izini bulun.
 3. Matrisi gerçek, determinantı $1$ ve izi $\tau$ olan, $|\tau| < 2$ koşulunu sağlayan bir Möbius dönüşümünün, bir Möbius dönüşümü aracılığıyla bir dönmeye eşlenik olduğunu gösterin.
 :::

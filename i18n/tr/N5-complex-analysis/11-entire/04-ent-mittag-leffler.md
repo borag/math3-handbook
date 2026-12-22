@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Weierstrass teoremi sıfırları belirler. Aynı soru kutuplar için sorulduğunda, verilen kutupları ve verilen esas kısımları olan bir meromorf fonksiyon aranır. Yanıtın biçimi de aynıdır: esas kısımların bir toplamı; seri yakınsasın diye her biri bir polinomla düzeltilir.
+Weierstrass teoreminde sıfırlar önceden verilir. Aynı soru kutuplar için sorulduğunda, verilen kutupları ve verilen esas kısımları olan bir meromorf fonksiyon aranır. Yanıtın biçimi de aynıdır: esas kısımların bir toplamı; seri yakınsasın diye her biri bir polinomla düzeltilir.
 
 ## Verilen esas kısımlar
 
@@ -45,7 +45,7 @@ $n$ ile $-n$ terimlerini gruplamak düzeltmeleri götürür ve yeniden @eq:ent-c
 ::: example ex:ent-sine-squares (Sinüsün karesinin tersi)
 $z \in \mathbb{C} \setminus \mathbb{Z}$ için şu eşitlik geçerlidir:
 $$ \frac{\pi^2}{\sin^2 \pi z} = \sum_{n \in \mathbb{Z}} \frac{1}{(z - n)^2} . $$ {#eq:ent-sine-squares}
-@prop:ent-cotangent ispatı bunu Bölüm 6'dan aldı. Burada, bu türden serilerin çoğunu özdeşleştirmeye yarayan yöntemle ikinci bir ispat veriyoruz. $g$, sol taraftan sağ tarafın çıkarılmasıyla elde edilen fonksiyon olsun. Sağ taraf, $\sum 1/n^2$ ile karşılaştırma sayesinde $\mathbb{Z}$ dışında yerel düzgün yakınsar.
+@prop:ent-cotangent ispatı bunu Bölüm 6'dan aldı. Burada, bu türden serilerin çoğunun hangi fonksiyona eşit olduğunu bulmaya yarayan yöntemle ikinci bir ispat veriyoruz. $g$, sol taraftan sağ tarafın çıkarılmasıyla elde edilen fonksiyon olsun. Sağ taraf, $\sum 1/n^2$ ile karşılaştırma sayesinde $\mathbb{Z}$ dışında yerel düzgün yakınsar.
 
 Önce, $g$ bir tam fonksiyondur. İki tarafın da periyodu $1$'dir. $0$ noktasında @eq:res-cot-series serisi $\pi \cot \pi z = \frac{1}{z} - \frac{\pi^2}{3} z + \cdots$ verir. $\pi \cot \pi z$ fonksiyonunun türevi $-\pi^2/\sin^2 \pi z$ olduğundan sol taraf $\frac{1}{z^2} + \frac{\pi^2}{3} + \cdots$ olur ve esas kısmı $\frac{1}{z^2}$'dir. Sağ tarafın esas kısmı da aynıdır. Periyot sayesinde aynısı her tam sayıda geçerlidir, dolayısıyla $g$ fonksiyonunun bütün tekil noktaları kaldırılabilirdir.
 
@@ -59,11 +59,11 @@ Sonra, $g$ sınırlıdır. $0 \le x \le 1$ olmak üzere $z = x + iy$ olsun. O za
 $\mathbb{C}$ üzerindeki bir meromorf fonksiyonun, $\pi \cot \pi z$ gibi, sonsuz sayıda kutbu olabilir. Yine de iki tam fonksiyonun oranıdır.
 
 ::: theorem thm:ent-quotient (Meromorf fonksiyonlar tam fonksiyonların oranıdır)
-$f$, $\mathbb{C}$ üzerinde meromorf olsun. O zaman $g$ ve $h$ tam olmak üzere $f = g/h$ yazılır ve $h$, sıfırları tam da $f$'nin kutupları olacak ve mertebeleri aynı olacak biçimde seçilebilir.
+$f$, $\mathbb{C}$ üzerinde meromorf olsun. O zaman $g$ ve $h$ tam fonksiyon olmak üzere $f = g/h$ yazılır ve $h$, sıfırları tam da $f$'nin kutupları olacak ve mertebeleri aynı olacak biçimde seçilebilir.
 :::
 
 ::: proof
-$f$ fonksiyonunun kutuplarının $\mathbb{C}$ içinde yığılma noktası yoktur, bu yüzden her diskte sonlu sayıdadır ve onları $|b_n| \to \infty$ olacak biçimde $b_n$ diye sıralayabiliriz. @thm:ent-weierstrass gereğince, sıfırları kutupların mertebeleriyle birlikte $b_n$ noktaları olan bir $h$ tam fonksiyonu vardır. O zaman $g = fh$ fonksiyonu $b_n$ noktaları dışında holomorftur. $b_n$ noktasında $f$ fonksiyonunun $k$ mertebeli kutbu, $h$ fonksiyonunun $k$ mertebeli sıfırıyla karşılaşır, dolayısıyla $g$ fonksiyonunun tekil noktası kaldırılabilirdir. Böylece $g$ tamdır ve $f = g/h$ olur.
+$f$ fonksiyonunun kutuplarının $\mathbb{C}$ içinde yığılma noktası yoktur, bu yüzden her diskte sonlu sayıdadır ve onları $|b_n| \to \infty$ olacak biçimde $b_n$ diye sıralayabiliriz. @thm:ent-weierstrass gereğince, sıfırları kutupların mertebeleriyle birlikte $b_n$ noktaları olan bir $h$ tam fonksiyonu vardır. O zaman $g = fh$ fonksiyonu $b_n$ noktaları dışında holomorftur. $b_n$ noktasında $f$ fonksiyonunun $k$ mertebeli kutbu, $h$ fonksiyonunun $k$ mertebeli sıfırıyla karşılaşır, dolayısıyla $g$ fonksiyonunun tekil noktası kaldırılabilirdir. Böylece $g$ bir tam fonksiyondur ve $f = g/h$ olur.
 :::
 
 Aynısı, tam fonksiyonlar yerine bölge üzerindeki holomorf fonksiyonlarla, herhangi bir bölgede de geçerlidir (@exr:ent-quotient-region). $f = \pi \cot \pi z$ için $h = \sin \pi z$ ve $g = \pi \cos \pi z$ alabiliriz.
@@ -71,5 +71,5 @@ Aynısı, tam fonksiyonlar yerine bölge üzerindeki holomorf fonksiyonlarla, he
 ::: check chk:ent-mittag-leffler
 1. $\mathbb{C}$ üzerinde, her $n \ge 1$ tam sayısında çift katlı bir kutbu ve $\frac{1}{(z - n)^2}$ esas kısmı olan, başka kutbu olmayan bir meromorf fonksiyon verin.
 2. $n \ge 1$ için $\frac{1}{z - n}$ terimleri neden düzeltme ister, ama $\frac{1}{(z - n)^2}$ terimleri istemez?
-3. $\tan z$ fonksiyonunu tam fonksiyonların oranı olarak yazın ve kutuplarını sıralayın.
+3. $\tan z$ fonksiyonunu tam fonksiyonların oranı olarak yazın ve kutuplarını listeleyin.
 :::

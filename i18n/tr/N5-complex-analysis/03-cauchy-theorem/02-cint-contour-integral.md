@@ -143,7 +143,7 @@ for k := 0; k < n; k++ {
 return s * complex(0, 2*math.Pi/float64(n))
 ```
 
-$f(z) = (z - c)^m$ için @eq:cint-trapezoid toplamı $\frac{2\pi i}{N} r^{m+1} \sum_k \omega^{k(m+1)}$ olur. $\omega^{m+1}$ kuvvetlerinin toplamı, $N$ sayısı $m + 1$'i bölüyorsa $N$, aksi hâlde $0$'dır; Bölüm 1'deki birim kökler için olduğu gibi. $f(z) = \sum_{m \ge 0} a_m (z - c)^m$ olsun ve bu seri $\rho > r$ yarıçaplı bir disk üzerinde geçerli olsun. Tam integral $0$'dır ve kural şunu verir:
+$f(z) = (z - c)^m$ için @eq:cint-trapezoid toplamı $\frac{2\pi i}{N} r^{m+1} \sum_k \omega^{k(m+1)}$ olur. $\omega^{m+1}$ kuvvetlerinin toplamı, $N$ sayısı $m + 1$'i bölüyorsa $N$, aksi hâlde $0$'dır; Bölüm 1'deki birim kökler için olduğu gibi. $f(z) = \sum_{m \ge 0} a_m (z - c)^m$ olsun ve bu seri $\rho > r$ yarıçaplı bir disk üzerinde geçerli olsun. İntegralin kesin değeri $0$'dır ve kural şunu verir:
 $$ T_N = 2\pi i \sum_{j \ge 1} a_{jN - 1} \, r^{jN} . $$ {#eq:cint-trapezoid-error}
 Her $m$ için $|a_m| \le K / \rho^m$ ise hata en çok $2\pi K \rho \, q^N / (1 - q^N)$ olur; burada $q = r/\rho < 1$'dir. Hata $N$ ile geometrik olarak azalır.
 

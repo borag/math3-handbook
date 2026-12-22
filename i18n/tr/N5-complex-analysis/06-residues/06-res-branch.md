@@ -10,7 +10,7 @@ $a$ tam sayı olmadığında $\int_0^\infty \frac{x^{a-1}}{1 + x} \, dx$ gibi in
 
 ## Kesilmiş düzlemde kuvvetler
 
-$\log$, $\mathbb{C} \setminus [0, \infty)$ üzerinde $0 < \arg z < 2\pi$ olan logaritmanın dalı olsun (@def:cps-branch-log). Böylece $\log z = \ln |z| + i \arg z$ olur. Aynı küme üzerinde $z^{a-1} = e^{(a-1) \log z}$ olsun (@def:cps-power). $x > 0$ için kesimin iki yanından limitler şunlardır:
+$\log$, logaritmanın $\mathbb{C} \setminus [0, \infty)$ üzerinde $0 < \arg z < 2\pi$ olan dalı olsun (@def:cps-branch-log). Böylece $\log z = \ln |z| + i \arg z$ olur. Aynı küme üzerinde $z^{a-1} = e^{(a-1) \log z}$ olsun (@def:cps-power). $x > 0$ için kesimin iki yanından limitler şunlardır:
 $$ \lim_{y \to 0^+} (x + iy)^{a-1} = x^{a-1} , \qquad \lim_{y \to 0^-} (x + iy)^{a-1} = x^{a-1} e^{2\pi i (a - 1)} = x^{a-1} e^{2\pi i a} , $$ {#eq:res-two-edges}
 çünkü yukarıdan yaklaşırken $\arg z \to 0$, aşağıdan yaklaşırken $\arg z \to 2\pi$ olur.
 
@@ -41,7 +41,7 @@ Aynı yöntem, $[0, \infty)$ üzerinde kutbu olmayan rasyonel bir $R$ ile $\int_
 İntegrandda bir logaritma bulunması farklı bir sıçrama verir ve onunla birlikte çoğu zaman ikinci bir bilinmeyen integral ortaya çıkar. O zaman tek bir kontur iki integral verir.
 
 ::: example ex:res-log-integral ($\ln x/(1 + x^2)$ integrali)
-$I = \int_0^\infty \frac{\ln x}{1 + x^2} \, dx$ integralini hesaplayalım. $\log$, $\mathbb{C}$'den negatif sanal eksen çıkarılarak elde edilen kümede $-\frac{\pi}{2} < \arg z < \frac{3\pi}{2}$ olan dal olsun. $x > 0$ için $\log x = \ln x$ ve $\log(-x) = \ln x + i\pi$ olur. $f(z) = \frac{\log z}{1 + z^2}$ fonksiyonunu @fig:res-indented içindeki girintili kontur boyunca integralini alın. İçerideki tek kutup $i$ noktasıdır ve rezidüsü $\frac{\log i}{2i} = \frac{i\pi/2}{2i} = \frac{\pi}{4}$ olur. İki doğru parçası birlikte şunu verir:
+$I = \int_0^\infty \frac{\ln x}{1 + x^2} \, dx$ integralini hesaplayalım. $\log$, $\mathbb{C}$'den negatif sanal eksen çıkarılarak elde edilen kümede $-\frac{\pi}{2} < \arg z < \frac{3\pi}{2}$ olan dal olsun. $x > 0$ için $\log x = \ln x$ ve $\log(-x) = \ln x + i\pi$ olur. $f(z) = \frac{\log z}{1 + z^2}$ fonksiyonunun, @fig:res-indented içindeki girintili kontur boyunca integralini alın. İçerideki tek kutup $i$ noktasıdır ve rezidüsü $\frac{\log i}{2i} = \frac{i\pi/2}{2i} = \frac{\pi}{4}$ olur. İki doğru parçası birlikte şunu verir:
 $$ \int_\varepsilon^R \frac{\ln x}{1 + x^2} \, dx + \int_\varepsilon^R \frac{\ln x + i\pi}{1 + x^2} \, dx = \int_\varepsilon^R \frac{2\ln x + i\pi}{1 + x^2} \, dx . $$
 $S_R$ üzerinde $|f| \le \frac{\ln R + 3\pi/2}{R^2 - 1}$ olur ve uzunluğu $\pi R$ olan yay, $0$'a yakınsayan bir terim verir. Küçük yarım çember üzerinde $|f| \le \frac{|\ln \varepsilon| + 3\pi/2}{1 - \varepsilon^2}$ olur ve $\pi \varepsilon$ uzunluğu bu terimin de $0$'a yakınsamasını sağlar. Böylece
 $$ \int_0^\infty \frac{2 \ln x + i\pi}{1 + x^2} \, dx = 2\pi i \cdot \frac{\pi}{4} = \frac{i\pi^2}{2} . $$

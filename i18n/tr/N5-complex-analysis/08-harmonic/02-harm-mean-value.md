@@ -42,8 +42,8 @@ $u = e^x \cos y$ harmonik fonksiyonunun, $a = 0.5 + 0.3i$ merkezli birim çember
 ::: theorem thm:harm-maximum (Maksimum ilkesi)
 $U$ bir bölge ve $u$, $U$ üzerinde harmonik olsun.
 
-1. $u$, $U$ içindeki bir noktada yerel maksimumu ya da yerel minimumu varsa, $u$ bütün $U$ üzerinde sabittir.
-2. $U$ sınırlıysa ve $u$, $\bar U$ üzerinde sürekli bir fonksiyona genişliyorsa, $u$ maksimumunu ve minimumunu $\bar U$ üzerinde $\partial U$ sınırının noktalarında alır.
+1. $u$'nun, $U$ içindeki bir noktada yerel maksimumu ya da yerel minimumu varsa, $u$ bütün $U$ üzerinde sabittir.
+2. $U$ sınırlıysa ve $u$, $\bar U$ üzerinde sürekli bir fonksiyona genişliyorsa, $u$, $\bar U$ üzerindeki maksimumunu ve minimumunu $\partial U$ sınırının noktalarında alır.
 :::
 
 ::: proof

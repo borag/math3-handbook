@@ -1,5 +1,5 @@
 ---
-title: Ters teorem ve yansıma
+title: Karşıt teorem ve yansıma
 source: content/N5-complex-analysis/08-harmonic/06-harm-reflection.md
 source_hash: "03bb1fba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -42,19 +42,19 @@ $U$, $U^+$, $U^-$ ve $I$ yukarıdaki gibi olsun.
 
 2. $F$ fonksiyonu $U^+$ üzerinde holomorftur, $U^-$ üzerinde de @exr:harm-reflection-proof gereğince holomorftur. $a \in I$ ve $D = D(a, \rho) \subseteq U$ olsun. 1. madde $v = \operatorname{Im} f$ için uygulanır ve $U$ üzerinde $V(\bar z) = -V(z)$ özelliğine sahip harmonik bir $V$ verir. @thm:harm-conjugate-exists gereğince $D$ üzerinde $\operatorname{Re} h = V$ olan holomorf bir $h$ vardır. $G = ih$ olsun, böylece $\operatorname{Im} G = V$ olur.
 
-$D \cap U^+$ üzerinde $G - f$ holomorftur ve sanal kısmı $0$'dır, dolayısıyla gerçek bir sabittir (@prop:hol-modulus-constant). $G$'yi bu sabitle değiştirin; o zaman $D \cap U^+$ üzerinde $G = f$ olur. $\tilde G(z) = \overline{G(\bar z)}$ fonksiyonu $D$ üzerinde holomorftur ve $\operatorname{Im} \tilde G(z) = -V(\bar z) = V(z)$ olur. Böylece $G - \tilde G$, $D$ üzerinde gerçek bir sabittir ve $z = a$ noktasında $2i \operatorname{Im} G(a) = 2i V(a) = 0$ olur. Dolayısıyla $D$ üzerinde $G(z) = \overline{G(\bar z)}$ olur. $D \cap U^-$ üzerinde bu, $G(z) = \overline{f(\bar z)} = F(z)$ verir ve $D \cap I$ üzerinde süreklilik gereğince $G = F$ olur. Böylece $F = G$, $D$ üzerinde holomorftur.
+$D \cap U^+$ üzerinde $G - f$ holomorftur ve sanal kısmı $0$'dır, dolayısıyla gerçek bir sabittir (@prop:hol-modulus-constant). $G$'den bu sabiti çıkarın; o zaman $D \cap U^+$ üzerinde $G = f$ olur. $\tilde G(z) = \overline{G(\bar z)}$ fonksiyonu $D$ üzerinde holomorftur ve $\operatorname{Im} \tilde G(z) = -V(\bar z) = V(z)$ olur. Böylece $G - \tilde G$, $D$ üzerinde gerçek bir sabittir ve $z = a$ noktasında $2i \operatorname{Im} G(a) = 2i V(a) = 0$ olur. Dolayısıyla $D$ üzerinde $G(z) = \overline{G(\bar z)}$ olur. $D \cap U^-$ üzerinde bu, $G(z) = \overline{f(\bar z)} = F(z)$ verir ve $D \cap I$ üzerinde süreklilik gereğince $G = F$ olur. Böylece $F = G$, $D$ üzerinde holomorftur.
 :::
 
-Teoremin 2. maddesi, **yansıma ilkesi**nin (reflection principle) olağan biçimidir. Bir doğru parçasının bir yanında holomorf olan ve parça üzerinde gerçek olan bir fonksiyon, parçanın ötesine genişler. Bölüm 9'da Möbius dönüşümleri gerçek ekseni çemberlere gönderir ve ilke o zaman fonksiyonları çember yayları boyunca yansıtır.
+Teoremin 2. maddesi, **yansıma ilkesi**nin (reflection principle) olağan biçimidir. Bir doğru parçasının bir yanında holomorf olan ve parça üzerinde gerçek olan bir fonksiyon, parçanın ötesine genişler. Bölüm 9'da Möbius dönüşümleri gerçek ekseni çemberlere gönderir ve ilke o zaman fonksiyonları çember yaylarına göre yansıtır.
 
 ::: example ex:harm-reflect-real (Gerçek eksende gerçek olan fonksiyonlar)
-$f$ tam fonksiyon olsun ve $\mathbb{R}$ üzerinde gerçek olsun. O zaman $g(z) = \overline{f(\bar z)}$, 2. madde gereğince tamdır ve $\mathbb{R}$ üzerinde $f$'ye eşittir. [[identity-theorem]] gereğince her $z$ için $f(\bar z) = \overline{f(z)}$ olur. $f = \sin$ için bu, $\sin \bar z = \overline{\sin z}$ verir. Böyle bir fonksiyonun sıfırları ve değerleri eşlenik çiftler hâlinde gelir.
+$f$ tam fonksiyon olsun ve $\mathbb{R}$ üzerinde gerçek olsun. O zaman $g(z) = \overline{f(\bar z)}$, 2. madde gereğince tam fonksiyondur ve $\mathbb{R}$ üzerinde $f$'ye eşittir. [[identity-theorem]] gereğince her $z$ için $f(\bar z) = \overline{f(z)}$ olur. $f = \sin$ için bu, $\sin \bar z = \overline{\sin z}$ verir. Böyle bir fonksiyonun sıfırları ve değerleri eşlenik çiftler hâlinde gelir.
 :::
 
 İkinci bir örnek, “$I$ üzerinde gerçek” varsayımının neden kullanıldığını gösterir. Esas dalıyla $f(z) = \sqrt z$ fonksiyonu kapalı üst yarı düzlemde süreklidir ve açık üst yarı düzlemde holomorftur. $[0, \infty)$ üzerinde gerçektir ama $(-\infty, 0)$ üzerinde gerçek değildir. İlke onu pozitif gerçek eksenin ötesine, yarıklı düzlem üzerindeki esas dala genişletir, ama negatif gerçek eksenin ötesine genişletmez.
 
 ::: check chk:harm-reflection
 1. Üst yarı düzlemde $v = \operatorname{Im}(z^2) = 2xy$ olsun. Alt yarı düzlemdeki yansıtılmış $V$ fonksiyonu nedir?
-2. $f$, $\{ z \in \mathbb{D} : \operatorname{Im} z > 0 \}$ üst yarı diskinde holomorf olsun, $(-1, 1)$ aralığına kadar sürekli olsun ve orada gerçek olsun. $f$'nin $[-1/2, 1/2]$ üzerinde sonsuz sayıda sıfırı varsa $f = 0$ olduğunu gösterin.
+2. $f$, $\{ z \in \mathbb{D} : \operatorname{Im} z > 0 \}$ üst yarım diskinde holomorf olsun, $(-1, 1)$ aralığına kadar sürekli olsun ve orada gerçek olsun. $f$'nin $[-1/2, 1/2]$ üzerinde sonsuz sayıda sıfırı varsa $f = 0$ olduğunu gösterin.
 3. Ortalama değer özelliği, $I$ üzerindeki noktalarda $V$'nin türevleriyle neden kontrol edilemez?
 :::

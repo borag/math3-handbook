@@ -58,7 +58,7 @@ $$ |f(z) - g(z)| < |f(z)| + |g(z)| \qquad \text{şu değerlerin her biri için: 
 :::
 
 ::: exercise exr:argp-open-minimum {level=3}
-@thm:argp-open-mapping teoremini argüman ilkesini kullanmadan ispatlayın. $f$, $\bar D(a, r)$ çevresinde holomorf ve sabit olmayan bir fonksiyon olsun, $C(a, r)$ üzerinde $f(z) \ne f(a)$ olsun ve $\delta = \frac12 \min_{C(a, r)} |f - f(a)|$ alın. $|w - f(a)| < \delta$ için @cor:cif-minimum-modulus sonucunu $D(a, r)$ üzerinde $f - w$ fonksiyonuna uygulayarak $f - w$ fonksiyonunun $D(a, r)$ içinde bir sıfırı olduğunu gösterin.
+@thm:argp-open-mapping teoremini argüman ilkesini kullanmadan ispatlayın. $f$, $\bar D(a, r)$ yakınında holomorf ve sabit olmayan bir fonksiyon olsun, $C(a, r)$ üzerinde $f(z) \ne f(a)$ olsun ve $\delta = \frac12 \min_{C(a, r)} |f - f(a)|$ alın. $|w - f(a)| < \delta$ için @cor:cif-minimum-modulus sonucunu $D(a, r)$ üzerinde $f - w$ fonksiyonuna uygulayarak $f - w$ fonksiyonunun $D(a, r)$ içinde bir sıfırı olduğunu gösterin.
 :::
 
 ::: exercise exr:argp-hurwitz-integral {level=3}

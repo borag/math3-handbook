@@ -101,5 +101,5 @@ $f$, $P_a$ içinde iki basit kutbu $b_1, b_2$ olan, mertebesi $2$ olan bir fonks
 :::
 
 ::: check chk:ell-liouville
-$f$, mertebesi $3$ olan bir eliptik fonksiyon olsun. (a) $f(z) = 5$ denkleminin $P_a$ içinde kaç çözümü vardır? (b) $P_a$ içindeki kutuplar $b$ noktasındaki üçlü bir kutuptan ibaretse, üç sıfırın toplamı hakkında ne söyleyebilirsiniz? (c) $f$'nin $b_1$ noktasında çift katlı bir kutbu ve $b_2$ noktasında basit bir kutbu olabilir mi; $b_2$'deki rezidü $1$, $b_1$'deki rezidü $0$ olsun?
+$f$, mertebesi $3$ olan bir eliptik fonksiyon olsun. (a) $f(z) = 5$ denkleminin $P_a$ içinde kaç çözümü vardır? (b) $P_a$ içindeki kutuplar $b$ noktasındaki üç katlı bir kutuptan ibaretse, üç sıfırın toplamı hakkında ne söyleyebilirsiniz? (c) $f$'nin $b_1$ noktasında rezidüsü $0$ olan çift katlı bir kutbu ve $b_2$ noktasında rezidüsü $1$ olan basit bir kutbu olabilir mi?
 :::

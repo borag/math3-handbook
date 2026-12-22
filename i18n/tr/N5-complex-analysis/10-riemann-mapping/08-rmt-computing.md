@@ -1,5 +1,5 @@
 ---
-title: Haritanın hesaplanması
+title: Dönüşümün hesaplanması
 source: content/N5-complex-analysis/10-riemann-mapping/08-rmt-computing.md
 source_hash: "c44ba4fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -29,7 +29,7 @@ $$ |T_n'(0)| = \frac{1 + r_n}{2 \sqrt{r_n}} = 1 + \frac{(1 - \sqrt{r_n})^2}{2 \s
 :::
 
 ::: proof
-İlk üç iddia, @prop:rmt-onto ispatındaki gibi, $f$ yerine $U_n$ üzerindeki özdeşlik dönüşümü ve $c$ yerine $c_n$ alınarak çıkar. O ispat özdeşliği ayrıca $|Q'(0)| = \frac{2 \sqrt{|c|}}{1 + |c|}$ olan $Q \circ T_n$ biçiminde yazar (@eq:rmt-koebe-derivative). Böylece $|T_n'(0)| = 1/|Q'(0)|$ olur, bu da ilk ifadedir. İkincisi, $1 + r = 2 \sqrt{r} + (1 - \sqrt{r})^2$ özdeşliğidir.
+İlk üç iddia, @prop:rmt-onto ispatındaki gibi, $f$ yerine $U_n$ üzerindeki birim dönüşüm ve $c$ yerine $c_n$ alınarak çıkar. O ispat birim dönüşümü ayrıca $|Q'(0)| = \frac{2 \sqrt{|c|}}{1 + |c|}$ olan $Q \circ T_n$ biçiminde yazar (@eq:rmt-koebe-derivative). Böylece $|T_n'(0)| = 1/|Q'(0)|$ olur, bu da ilk ifadedir. İkincisi, $1 + r = 2 \sqrt{r} + (1 - \sqrt{r})^2$ özdeşliğidir.
 :::
 
 Demek ki her adım $a$ noktasındaki türevi $1$'den büyük bir çarpanla çarpar ve çarpan yalnızca $r_n$, $1$'e yakın olduğunda $1$'e yakındır. Schwarz lemması, aranan türev için her adımda iki yönlü sınırlar verir.
@@ -121,7 +121,7 @@ $F_0(z) = z$ ile $Q$ karesi üzerinde Koebe yinelemesi. Solda kare ve sınırın
 
 $Q$ karesi için taban noktası $0$ olan Riemann dönüşümü kapalı biçimde bilinir. Schwarz-Christoffel formülünün disk biçimine göre (@exr:conf-lemniscate) tersi şudur:
 $$ G(z) = A \int_0^z \frac{dt}{\sqrt{1 + t^4}}, \qquad A = \frac{1}{\sqrt{2} K}, \qquad K = \int_0^1 \frac{dt}{\sqrt{1 - t^4}} = \frac{\Gamma(\frac14)^2}{4 \sqrt{2 \pi}}. $$ {#eq:rmt-square}
-$t = e^{i\theta}$, $|\theta| < \frac{\pi}{4}$ yayı üzerinde $1 + t^4 = 2 \cos(2\theta) \, e^{2i\theta}$ olur, dolayısıyla $dG = \frac{A i \, d\theta}{\sqrt{2 \cos 2\theta}}$ bulunur. Böylece $G$ bu yayı dikey bir doğru parçasına ve $G(iz) = i G(z)$ simetrisiyle bir karenin sınırına gönderir. @fig:rmt-square içindeki resim, $G$ dönüşümünün bir kutupsal ızgarayı nasıl taşıdığını gösteriyor. Riemann dönüşümünün $0$'daki türevi $f'(0) = 1/G'(0) = \sqrt{2} K = 1.854075$'tir.
+$t = e^{i\theta}$, $|\theta| < \frac{\pi}{4}$ yayı üzerinde $1 + t^4 = 2 \cos(2\theta) \, e^{2i\theta}$ olur, dolayısıyla $dG = \frac{A i \, d\theta}{\sqrt{2 \cos 2\theta}}$ bulunur. Böylece $G$ bu yayı düşey bir doğru parçasına ve $G(iz) = i G(z)$ simetrisiyle bir karenin sınırına gönderir. @fig:rmt-square içindeki resim, $G$ dönüşümünün bir kutupsal ızgarayı nasıl taşıdığını gösteriyor. Riemann dönüşümünün $0$'daki türevi $f'(0) = 1/G'(0) = \sqrt{2} K = 1.854075$'tir.
 
 ::: figure fig:rmt-square {fig=n5-rmt-square width=1}
 $Q$ karesinin Riemann dönüşümü, @eq:rmt-square ile hesaplanmıştır. Solda diskteki $|z| = 0.25, 0.5, 0.75, 0.9$ çemberleri ve on altı yarıçap; sağda bunların $G$ altındaki görüntüleri. $e^{i\pi/4} i^k$ yönündeki yarıçaplar köşegenlere gider ve köşelerde biter.
@@ -138,7 +138,7 @@ Tablo, ayrık yinelemeyi bu değerle karşılaştırır. $400$ örnekle başlar 
 
 Adım sayısı iki katına çıkınca $1 - r_n$ değeri yarıya iner; bu, $1/n$ hızıyla uyumludur. Sınırlar yalnızca örnekleme hatası payıyla güvencelidir. Program $r_n$ değerini örnek noktalarında ölçer ve böylece gerçek uzaklığı biraz büyük bulur. $800$ adımdan sonra bu hata görünür: $1.8536$ olan üst sınır, $1.8541$ olan gerçek değerin altına düşer. Yarıçapı $\frac12$ olan disk için ve $0.2$ merkezli, yarıçapı $\frac12$ olan disk için `riemannmap_test.go` içindeki testler aynı davranışı bulur.
 
-Daha hızlı yöntemler vardır. Çokgenler için sayısal Schwarz-Christoffel yöntemleri ön köşeleri çözer, sonra @eq:rmt-square formülünü ya da benzerlerini yüksek doğrulukla hesaplar. Geometrik bir yöntem çember paketlemelerini kullanır. Thurston, Riemann dönüşümüne, birbirine teğet çemberlerin iki örüntüsü arasındaki bir dönüşümle yaklaşmayı önerdi. Rodin ve Sullivan, çemberler küçüldükçe bu dönüşümlerin Riemann dönüşümüne yakınsadığını ispatladı [@rodinsullivan1987].
+Daha hızlı yöntemler vardır. Çokgenler için sayısal Schwarz-Christoffel yöntemleri önce ön köşeleri denklem çözerek bulur, sonra @eq:rmt-square formülünü ya da benzerlerini yüksek doğrulukla hesaplar. Geometrik bir yöntem çember paketlemelerini kullanır. Thurston, Riemann dönüşümüne, birbirine teğet çemberlerin iki örüntüsü arasındaki bir dönüşümle yaklaşmayı önerdi. Rodin ve Sullivan, çemberler küçüldükçe bu dönüşümlerin Riemann dönüşümüne yakınsadığını ispatladı [@rodinsullivan1987].
 
 ::: check chk:rmt-computing
 @alg:rmt-koebe içinde bir adımda $r_n = 0.64$ olsun. Bu adımda $|F_n'(a)|$ hangi çarpanla büyür?

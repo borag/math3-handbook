@@ -54,7 +54,7 @@ Burada $\rho$, $r < \rho < R$ koşulunu sağlayan herhangi bir yarıçaptır. Ka
 :::
 
 ::: proof
-Her $n$ için $\zeta \mapsto f(\zeta) (\zeta - a)^{-n - 1}$ fonksiyonu $A$ üzerinde holomorftur. @eq:cint-annulus gereğince, merkezi $a$ olan ve $A$ içinde kalan iki çember üzerindeki integralleri eşittir, bu yüzden $c_n$, $\rho$'ya bağlı değildir.
+Her $n$ için $\zeta \mapsto f(\zeta) (\zeta - a)^{-n - 1}$ fonksiyonu $A$ üzerinde holomorftur. @eq:cint-annulus gereğince, merkezi $a$ olan ve $A$ içinde kalan herhangi iki çember üzerindeki integralleri eşittir, bu yüzden $c_n$, $\rho$'ya bağlı değildir.
 
 $z \in A$ olsun ve $r < \rho_1 < |z - a| < \rho_2 < R$ olacak biçimde $\rho_1$ ile $\rho_2$'yi seçin. $C_1 = C(a, \rho_1)$ ve $C_2 = C(a, \rho_2)$ yazalım. @eq:cif-annulus gereğince, $c$ yerine $a$ alınarak şunu buluruz:
 $$ f(z) = \frac{1}{2\pi i} \oint_{C_2} \frac{f(\zeta)}{\zeta - z} \, d\zeta - \frac{1}{2\pi i} \oint_{C_1} \frac{f(\zeta)}{\zeta - z} \, d\zeta . $$
@@ -82,7 +82,7 @@ Seri $A$ üzerinde yakınsar, bu yüzden yukarıdaki gibi, $r < \rho < R$ olan h
 $$ \frac{1}{2\pi i} \oint_{C(a, \rho)} \frac{f(z)}{(z - a)^{k + 1}} \, dz = \sum_{n} b_n \, \frac{1}{2\pi i} \oint_{C(a, \rho)} (z - a)^{n - k - 1} \, dz = b_k . $$
 :::
 
-Yani $f$'nin dairesel halka üzerindeki bir Laurent serisini veren her yöntem, o Laurent serisini verir. Sonraki kısım bunu, serileri integral almadan, bilinen kuvvet serilerinden hesaplamak için kullanır.
+Yani $f$'nin dairesel halka üzerinde bir Laurent serisini veren her yöntem, fonksiyonun o halkadaki tek Laurent serisini verir. Sonraki kısım bunu, serileri integral almadan, bilinen kuvvet serilerinden hesaplamak için kullanır.
 
 Katsayılar, bu kez pozitif ve negatif $n$ için, Cauchy kestirimlerine uyar.
 

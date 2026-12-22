@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir polinom, bir sabit çarpan farkıyla sıfırlarıyla belirlenir: $p(z) = c \prod_k (z - a_k)$. Euler, aynı şeyin sinüs için de geçerli olup olmadığını sordu. Sinüsün sıfırları tam sayılardır ve Euler şunu yazdı:
 $$ \sin \pi z = \pi z \Big( 1 - \frac{z^2}{1^2} \Big) \Big( 1 - \frac{z^2}{2^2} \Big) \Big( 1 - \frac{z^2}{3^2} \Big) \cdots , $$
-yani sonsuz dereceli bir polinom. @fig:ent-opening içindeki resim, gerçek doğru üzerinde ilk kısmi çarpımları gösteriyor. Her birinin sıfırları doğru yerdedir ve daha çok çarpan girdikçe çarpımlar $\sin \pi x$'e yaklaşır.
+yani sonsuz dereceli bir polinom. @fig:ent-opening içindeki resim, gerçek sayı doğrusu üzerinde ilk kısmi çarpımları gösteriyor. Her birinin sıfırları doğru yerdedir ve daha çok çarpan girdikçe çarpımlar $\sin \pi x$'e yaklaşır.
 
 ::: figure fig:ent-opening {fig=n5-ent-opening width=0.58}
 $N = 1$, $3$ ve $10$ için $P_N(x) = \pi x \prod_{n=1}^{N} (1 - x^2/n^2)$ kısmi çarpımları (ince) ve $\sin \pi x$ (kalın), $-3 \le x \le 3$ için. $P_N$ çarpımının sıfırları $0, \pm 1, \dots, \pm N$'dir. $x = 1/2$ noktasında değerler $1.178$, $1.074$ ve $1.024$'tür, limit ise $1$'dir.
@@ -29,7 +29,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - verilen sıfırlara sahip bir tam fonksiyon ile verilen kutuplara ve esas kısımlara sahip bir meromorf fonksiyon kurmak;
 - sıfırları saymak için Jensen formülünü kullanmak;
 - bir tam fonksiyonun mertebesini bulmak ve onu bir çarpım olarak yazmak için Hadamard teoremini kullanmak;
-- çembere kadar sürekli olan, diski kendi üzerine örten holomorf dönüşümleri betimlemek;
+- çembere kadar sürekli olan, diski kendi üzerine gönderen holomorf dönüşümleri betimlemek;
 - sinüsün kısmi çarpımlarını hatalarıyla birlikte hesaplamak ve Jensen formülünü yamuk kuralıyla kontrol etmek.
 
 ## Ön koşullar

@@ -34,7 +34,7 @@ Limit verilmişse $h \neq 0$ için $r(h) = (f(a + h) - f(a))/h - c$ alın. Tersi
 ::: lean prop:hol-linear-approximation
 :::
 
-Yani $a$ yakınında $f$ fonksiyonu, $z \mapsto f(a) + c(z - a)$ dönüşümüne yakındır. @sec:hol-polar kısmına göre, $c \neq 0$ olduğunda bu dönüşüm $c$ sayısının bir argümanı kadar döndürür ve $|c|$ kadar ölçekler. Karmaşık türev, $f$ fonksiyonunun $a$ yakınında bir dönme ve bir ölçekleme gibi görünmesini ister ve gücü buradan gelir.
+Yani $a$ yakınında $f$ fonksiyonu, $z \mapsto f(a) + c(z - a)$ dönüşümüne yakındır. @sec:hol-polar kısmına göre, $c \neq 0$ olduğunda bu dönüşüm $c$ sayısının bir argümanı kadar döndürür ve $|c|$ ile ölçekler. Karmaşık türev, $f$ fonksiyonunun $a$ yakınında bir dönme ve bir ölçekleme gibi görünmesini ister ve gücü buradan gelir.
 
 ## Kurallar
 
@@ -71,7 +71,7 @@ Fark bölümü $(\overline{a + h} - \bar a)/h = \bar h / h$ olur. Gerçek $h$ i�
 Aynı test, $\operatorname{Re} z$, $\operatorname{Im} z$ ve $|z|$ fonksiyonlarının hiçbir yerde karmaşık türevi olmadığını gösterir: gerçek yönde ve sanal yönde fark bölümlerinin limitleri farklıdır. Nedeni geometriktir. @fig:hol-conjugate küçük bir kareyi ve onun $z \mapsto \bar z$ altındaki görüntüsünü gösterir. Görüntü yansıtılmış bir karedir ve köşeleri ters yönde dizilir. $z \mapsto cz$ dönüşümü döndürür ve ölçekler, ama asla yansıtmaz.
 
 ::: figure fig:hol-conjugate {fig=n5-hol-conjugate width=0.35}
-Gerçek eksenin üstünde, $1$ ile $4$ arasındaki köşeleri saat yönünün tersine sıralanmış bir kare ve onun $z \mapsto \bar z$ altındaki görüntüsü. Görüntünün köşeleri saat yönünde dizilir. İki karenin işaretli alanları $0.36$ ve $-0.36$'dır.
+Gerçek eksenin üstünde, $1$'den $4$'e kadar numaralı köşeleri saat yönünün tersine sıralanmış bir kare ve onun $z \mapsto \bar z$ altındaki görüntüsü. Görüntünün köşeleri saat yönünde dizilir. İki karenin işaretli alanları $0.36$ ve $-0.36$'dır.
 :::
 
 ::: pitfall

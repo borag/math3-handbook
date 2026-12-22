@@ -54,7 +54,7 @@ Bu alıştırma @thm:harm-poisson-formula sonucunu Cauchy integral formülünden
 1. $z^* = 1/\bar z$ koyun. $\oint_{|\zeta| = 1} \frac{f(\zeta)}{\zeta - z^*} \, d\zeta = 0$ olduğunu gösterin.
 2. $|\zeta| = 1$ için şunu gösterin:
 $$ \frac{1}{\zeta - z} - \frac{1}{\zeta - z^*} = \frac{1}{\zeta} \cdot \frac{1 - |z|^2}{|\zeta - z|^2} . $$
-3. $f(z) = \frac{1}{2\pi} \int_0^{2\pi} \frac{1 - |z|^2}{|e^{it} - z|^2} f(e^{it}) \, dt$ olduğunu sonuçlandırın ve $u = \operatorname{Re} f$ için @eq:harm-poisson eşitliğini çıkarın.
+3. $f(z) = \frac{1}{2\pi} \int_0^{2\pi} \frac{1 - |z|^2}{|e^{it} - z|^2} f(e^{it}) \, dt$ olduğu sonucuna varın ve $u = \operatorname{Re} f$ için @eq:harm-poisson eşitliğini çıkarın.
 :::
 
 ::: exercise exr:harm-dirichlet-proof {level=3}
@@ -91,7 +91,7 @@ Bir $U$ açık kümesi üzerinde sürekli bir $v$ fonksiyonuna, her $a \in U$ i�
 $u$, delinmiş $D'(0, 1)$ diski üzerinde harmonik ve sınırlı olsun.
 
 1. $w$, $D(0, 1/2)$ üzerinde $u$'nun sınır değerleriyle Dirichlet problemini çözsün ve $0 < |z| \le 1/2$ üzerinde $h = u - w$ koyun. $\delta < |z| < 1/2$ dairesel halkalarında maksimum ilkesini kullanarak, $\varepsilon > 0$ için $h + \varepsilon \log(2|z|) \le 0$ olduğunu gösterin.
-2. $\varepsilon \to 0$ yapın ve aynısını $-h$ için yapın. $u = w$ olduğunu, yani $u$'nun $D(0, 1)$ üzerinde harmonik bir fonksiyona genişlediğini sonuçlandırın.
+2. $\varepsilon \to 0$ yapın ve aynısını $-h$ için yapın. $u = w$ olduğu, yani $u$'nun $D(0, 1)$ üzerinde harmonik bir fonksiyona genişlediği sonucuna varın.
 3. $\log |z|$ fonksiyonunun genişlemediğini gösterin. Hangi varsayım sağlanmıyor?
 :::
 

@@ -45,7 +45,7 @@ Dolayısıyla $e_1 + e_2 + e_3 = 0$ olur ve $\Delta = g_2^3 - 27 g_3^2$ diskrimi
 :::
 
 ::: proof
-$u$ bir yarım periyot olsun, yani $2u \in \Lambda$ ve $u \notin \Lambda$. O zaman $-u \equiv u$ olur ve $\wp'$ tek ve eliptik olduğundan $\wp'(u) = \wp'(-u) = -\wp'(u)$ elde edilir. Yani $\wp'(u) = 0$. Üç yarım periyot birbirine denk değildir. $\wp'$ fonksiyonunun mertebesi $3$ olduğundan, @thm:ell-zeros-poles gereğince bir temel paralelkenarda tam üç sıfırı vardır. Dolayısıyla bunlar bütün sıfırlarıdır ve her biri basittir.
+$u$ bir yarım periyot olsun, yani $2u \in \Lambda$ ve $u \notin \Lambda$. O zaman $-u \equiv u$ olur ve $\wp'$ eliptik bir tek fonksiyon olduğundan $\wp'(u) = \wp'(-u) = -\wp'(u)$ elde edilir. Yani $\wp'(u) = 0$. Üç yarım periyot birbirine denk değildir. $\wp'$ fonksiyonunun mertebesi $3$ olduğundan, @thm:ell-zeros-poles gereğince bir temel paralelkenarda tam üç sıfırı vardır. Dolayısıyla bunlar bütün sıfırlarıdır ve her biri basittir.
 
 $\wp - e_1$ fonksiyonu $\frac{\omega_1}{2}$ noktasında sıfır olur ve türevi $\wp'$ de öyle. Yani $\frac{\omega_1}{2}$ en az $2$ mertebeden bir sıfırdır. $\wp - e_1$ fonksiyonunun mertebesi $2$ olduğundan, @thm:ell-zeros-poles gereğince bir temel paralelkenarda başka sıfırı yoktur. Özellikle $\wp(\frac{\omega_1 + \omega_2}{2}) \ne e_1$ ve $\wp(\frac{\omega_2}{2}) \ne e_1$ olur. Aynı akıl yürütme $e_2$ için de uygulanırsa $e_2 \ne e_3$ görülür.
 
@@ -57,7 +57,7 @@ $\wp - e_1$ fonksiyonu $\frac{\omega_1}{2}$ noktasında sıfır olur ve türevi 
 
 $\bar\Lambda = \Lambda$ olan bir kafes için, örneğin $\omega_1 > 0$ ve $\omega_2 \in i \mathbb{R}$ olmak üzere $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ dikdörtgen kafesi için, $g_2$ ve $g_3$ değişmezleri gerçektir. @fig:ell-wp-real içindeki resimde üç kök $e_1 > e_2 > e_3$ biçimindedir ve $e_1$, $\wp$ fonksiyonunun gerçek eksen üzerindeki en küçük değeridir.
 
-## Her eliptik fonksiyon ℘'dan gelir
+## Her eliptik fonksiyon ℘'den gelir
 
 ::: theorem thm:ell-rational-in-wp (Eliptik fonksiyonlar ℘ ve ℘′ cinsinden rasyoneldir)
 $\Lambda$ için her eliptik $f$ fonksiyonu, $R_1$ ve $R_2$ rasyonel fonksiyonlar olmak üzere şu biçimde yazılabilir:
@@ -66,16 +66,16 @@ $f$ çift ise $f = R_1(\wp)$ olur.
 :::
 
 ::: proof
-$f(z) = \frac{f(z) + f(-z)}{2} + \frac{f(z) - f(-z)}{2}$ yazın. Birinci kısım çifttir. İkinci kısım tektir ve tek $\wp'$ fonksiyonuna oranı çifttir. Dolayısıyla sıfır fonksiyonu olmayan her çift $f$ eliptik fonksiyonunun $\wp$ fonksiyonunun rasyonel bir fonksiyonu olduğunu göstermek yeterlidir.
+$f(z) = \frac{f(z) + f(-z)}{2} + \frac{f(z) - f(-z)}{2}$ yazın. Birinci kısım çift fonksiyondur. İkinci kısım tek fonksiyondur ve yine tek fonksiyon olan $\wp'$ ile bölümü çift fonksiyondur. Dolayısıyla sıfır fonksiyonu olmayan her çift $f$ eliptik fonksiyonunun $\wp$ fonksiyonunun rasyonel bir fonksiyonu olduğunu göstermek yeterlidir.
 
-$f$ fonksiyonunun kafes noktası olmayan sıfırlarına ve kutuplarına bakın. $a$ noktasındaki bir sıfırın mertebesini ya da bir kutbun mertebesinin eksilisini $\operatorname{ord}_a f$ ile yazın. $f$ çift olduğundan $\operatorname{ord}_{-a} f = \operatorname{ord}_a f$ olur. $a$ bir yarım periyot ise $f(a + u) = f(-a - u) = f(a - u)$ olur, yani $u \mapsto f(a + u)$ çifttir ve $\operatorname{ord}_a f$ çifttir.
+$f$ fonksiyonunun kafes noktası olmayan sıfırlarına ve kutuplarına bakın. $a$ noktasındaki bir sıfırın mertebesini ya da bir kutbun mertebesinin eksilisini $\operatorname{ord}_a f$ ile yazın. $f$ çift olduğundan $\operatorname{ord}_{-a} f = \operatorname{ord}_a f$ olur. $a$ bir yarım periyot ise $f(a + u) = f(-a - u) = f(a - u)$ olur, yani $u \mapsto f(a + u)$ çift fonksiyondur ve $\operatorname{ord}_a f$ çift sayıdır.
 
 Şimdi çarpanları bir araya getirin. Bir temel paralelkenarda, yarım periyot olmayan ve birbirine denk olmayan sıfır ya da kutup $\{ a, -a \}$ çiftlerinin her birinden bir $a$ noktası alın. Ona $(\wp - \wp(a))^{\operatorname{ord}_a f}$ çarpanını verin. $\operatorname{ord}_u f \ne 0$ olan her yarım periyot $u$ için $(\wp - \wp(u))^{\operatorname{ord}_u f / 2}$ çarpanını alın. $g$, bütün bu çarpanların çarpımı olsun. Yarım periyot olmayan $a$ için $\wp - \wp(a)$ fonksiyonunun, birbirine denk olmayan $a$ ve $-a$ noktalarında basit sıfırları vardır. Bir yarım periyot $u$ için $u$ noktasında çift katlı bir sıfırı vardır. Her iki durumda da tek kutupları kafes noktalarıdır.
 
 Böylece $f/g$ eliptiktir ve sıfırları ile kutupları yalnızca kafes noktaları olabilir. Sabit olmasaydı $0$ noktasında bir kutbu olurdu ve @thm:ell-zeros-poles gereğince temel paralelkenarda bir sıfırı da olurdu. Bu sıfırın da $0$ noktasında olması gerekirdi ki bu imkânsızdır. Yani $f/g$ bir $c$ sabitidir ve $f = c \, g$, $\wp$ fonksiyonunun rasyonel bir fonksiyonudur.
 :::
 
-İspat yapıcıdır: yalnızca $f$ fonksiyonunun sıfırlarına ve kutuplarına ihtiyaç duyar. Örneğin $\wp(2z)$ çift ve eliptiktir, dolayısıyla $\wp(z)$ fonksiyonunun rasyonel bir fonksiyonudur; bu fonksiyon @exr:ell-duplication alıştırmasında bulunuyor. Tek $\wp'(z)^{-1}$ fonksiyonu $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$ değerine eşittir ve bu, $R_1 = 0$ olan @eq:ell-rational-in-wp biçimidir.
+İspat yapıcıdır: yalnızca $f$ fonksiyonunun sıfırlarına ve kutuplarına ihtiyaç duyar. Örneğin $\wp(2z)$ çift ve eliptiktir, dolayısıyla $\wp(z)$ fonksiyonunun rasyonel bir fonksiyonudur; bu fonksiyon @exr:ell-duplication alıştırmasında bulunuyor. Tek fonksiyon olan $\wp'(z)^{-1}$, $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$ değerine eşittir ve bu, $R_1 = 0$ olan @eq:ell-rational-in-wp biçimidir.
 
 ::: check chk:ell-differential-equation
 $\mathbb{Z} + \mathbb{Z} i$ kare kafesi için $e_2 = 0$ ve $e_3 = -e_1$ bulmuştuk. (a) $g_2$ ve $g_3$ değerlerini $e_1$ cinsinden ifade edin. (b) @fig:ell-wp-real içindeki $e_1 \approx 6.8752$ ile $g_2$ değerini hesaplayın. (c) $\frac12$ yarım periyodunda $\wp''$ kaçtır?

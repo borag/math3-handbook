@@ -45,7 +45,7 @@ $$ \Lambda(s) = \frac{1}{s - 1} - \frac{1}{s} + \int_1^\infty \psi(t) \big( t^{s
 $t \ge 1$ için $0 < \psi(t) \le \sum_{n \ge 1} e^{-\pi n t} \le 2 e^{-\pi t}$ olur. Bu yüzden son integral her $s$ için, kompakt kümeler üzerinde düzgün olarak yakınsar ve @prop:gz-gamma-holomorphic ispatındaki gibi $s$ değişkeninin bir tam fonksiyonudur.
 
 ::: theorem thm:gz-functional-equation (Fonksiyonel denklem)
-$\Lambda$ fonksiyonu, $\mathbb C$ üzerinde yalnızca $0$ ve $1$ noktalarında basit kutupları olan ve rezidüleri $-1$ ile $1$ olan meromorf bir fonksiyona genişletilebilir ve şu eşitlik geçerlidir:
+$\Lambda$ fonksiyonu, $\mathbb C$ üzerinde yalnızca $0$ ve $1$ noktalarında basit kutupları olan ve bu noktalardaki rezidüleri sırasıyla $-1$ ile $1$ olan meromorf bir fonksiyona genişletilebilir ve şu eşitlik geçerlidir:
 $$ \Lambda(s) = \Lambda(1 - s) . $$ {#eq:gz-functional-equation}
 Zeta fonksiyonu, tek kutbu $1$ noktasındaki basit kutup olan, $\mathbb C$ üzerinde meromorf bir fonksiyona genişletilebilir. $s \ne 0, 1$ olan her $s$ için şu eşitlik geçerlidir:
 $$ \zeta(1 - s) = 2 \, (2\pi)^{-s} \cos\Big( \frac{\pi s}{2} \Big) \, \Gamma(s) \, \zeta(s) . $$ {#eq:gz-asymmetric}
@@ -67,7 +67,7 @@ Sonra, @cor:gz-gamma-no-zeros gereğince $1/\Gamma$ bir tam fonksiyondur, bu yü
 $s = 0$ noktasında $\Lambda(s) \sim -\frac1s$ ve $\Gamma(\frac s2) \sim \frac2s$ olur, bu yüzden $\zeta(0) = -\frac12$ bulunur. $k \ge 1$ için $s = -2k$ noktasında $1/\Gamma(\frac s2)$ fonksiyonunun basit bir sıfırı vardır ve $\Lambda(-2k) = \Lambda(1 + 2k)$ sonludur ve sıfır değildir. Bu yüzden $\zeta$ fonksiyonunun $-2, -4, -6$ noktalarında ve bütün negatif çift tam sayılarda basit sıfırları vardır. Bunlar aşikâr sıfırlardır. @fig:gz-zeta-real içindeki resim bunları gösteriyor.
 
 ::: figure fig:gz-zeta-real {fig=n5-gz-zeta-real width=0.82}
-(a) Gerçek doğru üzerinde $-10$ ile $10$ arasında zeta fonksiyonu; $-3$ ve $4$ noktalarında kesilmiştir ve $1$ noktasındaki kutbu, $\zeta(0) = -\frac12$ değerini ve $\zeta(2) = \frac{\pi^2}{6} = 1.645$ değerini gösterir. (b) $-10 \le x \le 0$ için $100 \, \zeta(x)$ değerleri; aşikâr sıfırlar $-2, -4, -6, -8$ ve $-10$ noktalarındadır. Ardışık iki sıfır arasındaki yerel ekstremum değerleri küçüktür: $-2.72$ yakınında $0.0092$, $-4.94$ yakınında $-0.0040$, $-7.08$ yakınında $0.0042$ ve $-9.17$ yakınında $-0.0079$.
+(a) Gerçek sayı doğrusu üzerinde $-10$ ile $10$ arasında zeta fonksiyonu; grafik $-3$ ve $4$ yüksekliklerinde kesilmiştir ve $1$ noktasındaki kutbu, $\zeta(0) = -\frac12$ değerini ve $\zeta(2) = \frac{\pi^2}{6} = 1.645$ değerini gösterir. (b) $-10 \le x \le 0$ için $100 \, \zeta(x)$ değerleri; aşikâr sıfırlar $-2, -4, -6, -8$ ve $-10$ noktalarındadır. Ardışık iki sıfır arasındaki yerel ekstremum değerleri küçüktür: $-2.72$ yakınında $0.0092$, $-4.94$ yakınında $-0.0040$, $-7.08$ yakınında $0.0042$ ve $-9.17$ yakınında $-0.0079$.
 :::
 
 $2k \ge 2$ çift tam sayılarında değerleri @prop:laur-bernoulli içindeki Bernoulli sayıları verir. $|z| < 1$ için @eq:res-cot-series denkleminin her terimini bir geometrik seriye açın:

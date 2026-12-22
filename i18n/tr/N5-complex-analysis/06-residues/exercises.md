@@ -17,8 +17,8 @@ reviewed_by: ""
 $a > 1$ olsun.
 
 1. $\int_0^{2\pi} \frac{d\theta}{a + \cos \theta} = \frac{2\pi}{\sqrt{a^2 - 1}}$ olduğunu gösterin.
-2. @prop:res-trigonometric içindeki $F$ fonksiyonunun kutuplarından tek birinin birim diskin içinde olduğunu açıklayın.
-3. $a$ üzerinden türev alarak $\int_0^{2\pi} \frac{d\theta}{(a + \cos \theta)^2}$ integralini bulun.
+2. @prop:res-trigonometric içindeki $F$ fonksiyonunun kutuplarından neden tam olarak birinin birim diskin içinde olduğunu açıklayın.
+3. $a$'ya göre türev alarak $\int_0^{2\pi} \frac{d\theta}{(a + \cos \theta)^2}$ integralini bulun.
 :::
 
 ::: exercise exr:res-rational-integrals {level=1}
@@ -42,7 +42,7 @@ $a > 1$ olsun.
 :::
 
 ::: exercise exr:res-cube-root {level=2}
-1. $\int_0^\infty \frac{x^{1/3}}{1 + x^2} \, dx$ integralini $t = x^2$ dönüşümüyle @prop:res-keyhole sonucuna indirgeyin ve değerinin $\frac{\pi}{\sqrt3}$ olduğunu gösterin.
+1. $\int_0^\infty \frac{x^{1/3}}{1 + x^2} \, dx$ integralini $t = x^2$ değişken değiştirmesiyle @prop:res-keyhole sonucuna indirgeyin ve değerinin $\frac{\pi}{\sqrt3}$ olduğunu gösterin.
 2. Aynı integrali bir anahtar deliği konturu ve $\frac{z^{1/3}}{1 + z^2}$ fonksiyonuyla, @eq:res-two-edges içindeki dalı kullanarak hesaplayın.
 :::
 
@@ -61,7 +61,7 @@ $P$, baş katsayısı $c$ ve basit sıfırları $z_1, \dots, z_n$ olan, derecesi
 :::
 
 ::: exercise exr:res-sector-cubic {level=2}
-1. $\frac{1}{1 + z^3}$ fonksiyonunu kenarları $[0, R]$ ve $[0, R e^{2\pi i/3}]$ olan daire diliminin çevresi boyunca integralini alın ve yay integralinin $0$'a yakınsadığını gösterin.
+1. $\frac{1}{1 + z^3}$ fonksiyonunun, kenarları $[0, R]$ ve $[0, R e^{2\pi i/3}]$ olan daire diliminin çevresi boyunca integralini alın ve yay integralinin $0$'a yakınsadığını gösterin.
 2. $\int_0^\infty \frac{dx}{1 + x^3} = \frac{2\pi}{3\sqrt3}$ olduğunu çıkarın.
 3. $\int_{-\infty}^{\infty} \frac{dx}{1 + |x|^3}$ integralinin değerini bulun.
 :::
@@ -107,7 +107,7 @@ burada esas değer her gerçek sıfırda alınır.
 ::: exercise exr:res-gamma-reflection {level=4 source=steinshakarchi2003}
 $0 < a < 1$ olsun ve $\Gamma$, [[gamma-function|gama fonksiyonu]] olsun.
 
-1. $\Gamma(a) \Gamma(1 - a)$ çarpımını $(0, \infty)^2$ üzerinde bir çift katlı integral olarak yazın ve iç integralde $s = tx$ dönüşümünü yapın.
+1. $\Gamma(a) \Gamma(1 - a)$ çarpımını $(0, \infty)^2$ üzerinde bir çift katlı integral olarak yazın ve iç integralde $s = tx$ değişken değiştirmesini yapın.
 2. $\Gamma(a) \Gamma(1 - a) = \int_0^\infty \frac{x^{a-1}}{1 + x} \, dx$ olduğunu gösterin ve @prop:res-keyhole sonucundan $\Gamma(a) \Gamma(1 - a) = \frac{\pi}{\sin \pi a}$ eşitliğini çıkarın.
 3. $\Gamma(\frac12) = \sqrt\pi$ olduğunu çıkarın ve @thm:gaussian-integral ile karşılaştırın.
 :::
@@ -117,7 +117,7 @@ Bu alıştırma [@mitrinovic1984] içindeki iki yöntemi izler.
 
 1. @sec:res-sums içindeki $C_N$ kareleri üzerinde $|\frac{1}{\sin \pi z}| \le 1$ olduğunu gösterin. Tam sayılarda kutbu olmayan ve @thm:res-series-sum içindeki gibi olan $f$ için $\sum_{n \in \mathbb{Z}} (-1)^n f(n) = -\sum_j \operatorname{Res}\big( \frac{\pi f(z)}{\sin \pi z}, a_j \big)$ olduğunu ispatlayın.
 2. $\sum_{n \in \mathbb{Z}} \frac{(-1)^n}{n^2 + 1} = \frac{\pi}{\sinh \pi}$ olduğunu çıkarın.
-3. $\frac{(\log z)^2}{(z + 1)(z + 2)}$ fonksiyonunu, $0 < \arg z < 2\pi$ olacak şekilde bir anahtar deliği konturu boyunca integralini alın. $\int_0^\infty \frac{dx}{(x + 1)(x + 2)} = \ln 2$ ve $\int_0^\infty \frac{\ln x \, dx}{(x + 1)(x + 2)} = \frac{(\ln 2)^2}{2}$ olduğunu gösterin.
+3. $\frac{(\log z)^2}{(z + 1)(z + 2)}$ fonksiyonunun, $0 < \arg z < 2\pi$ olacak şekilde bir anahtar deliği konturu boyunca integralini alın. $\int_0^\infty \frac{dx}{(x + 1)(x + 2)} = \ln 2$ ve $\int_0^\infty \frac{\ln x \, dx}{(x + 1)(x + 2)} = \frac{(\ln 2)^2}{2}$ olduğunu gösterin.
 :::
 
 ::: exercise exr:res-quadrature-compute {level=2 compute=true}

@@ -45,7 +45,7 @@ Doğrudan toplamlar yaklaşık $N (m + 1)$ işlem ister. Hızlı Fourier dönü�
 
 ## Örtüşme hatası
 
-@eq:cif-discrete formülünün hatası tam bir biçime sahiptir. $a_n$ katsayısı, $N$ örnek noktasını $a_{n + N}, a_{n + 2N}, \dots$ katsayılarıyla paylaşır ve toplam bunları birbirinden ayıramaz. Buna [örtüşme]{.idx} denir.
+@eq:cif-discrete formülünün hatası için kesin bir ifade vardır. $a_n$ katsayısı, $N$ örnek noktasını $a_{n + N}, a_{n + 2N}, \dots$ katsayılarıyla paylaşır ve toplam bunları birbirinden ayıramaz. Buna [örtüşme]{.idx} denir.
 
 ::: proposition prop:cif-trapezoid-error (Ayrık formülün hatası)
 $f$, $D(a, R)$ üzerinde holomorf olsun, $0 < r < \rho < R$ olsun ve $M = \max_{C(a, \rho)} |f|$ olsun. $f(z) = \sum_m a_m (z - a)^m$ olsun. O zaman $0 \le n < N$ için

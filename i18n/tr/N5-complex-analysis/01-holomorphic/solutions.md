@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hol-pictures
-1. Gerçek $t$ ile $z = t(1 + i)$ için $z^2 = 2t^2 i$ olur, bu yüzden $z^2$ altındaki görüntü, iki kez örtülen $\{ si : s \ge 0 \}$ ışınıdır. $t \neq 0$ için $1/z = (1 - i)/(2t)$ olur, bu yüzden $1/z$ altındaki görüntü $0$ olmayan $y = -x$ doğrusudur. Doğrunun $0$ noktası $\infty$'a gider.
+1. Gerçek $t$ ile $z = t(1 + i)$ için $z^2 = 2t^2 i$ olur, bu yüzden $z^2$ altındaki görüntü, iki kez örtülen $\{ si : s \ge 0 \}$ ışınıdır. $t \neq 0$ için $1/z = (1 - i)/(2t)$ olur, bu yüzden $1/z$ altındaki görüntü, $0$ noktası çıkarılmış $y = -x$ doğrusudur. Doğrunun $0$ noktası $\infty$'a gider.
 2. $1/z = (x - iy)/(x^2 + y^2)$. $c \neq 0$ için $x/(x^2 + y^2) = c$ eğrisi, merkezi $\frac{1}{2c}$ ve yarıçapı $\frac{1}{2|c|}$ olan, $0$ noktası çıkarılmış çemberdir. $d \neq 0$ için $-y/(x^2 + y^2) = d$ eğrisi, merkezi $-\frac{i}{2d}$ ve yarıçapı $\frac{1}{2|d|}$ olan, $0$ noktası çıkarılmış çemberdir. $0$ seviyeleri, $0$ noktası çıkarılmış iki eksendir. Merkezleri gerçek eksende $p$ ve sanal eksende $q$, yarıçapları $|p|$ ve $|q|$ olan iki çember $|p - q|^2 = |p|^2 + |q|^2$ eşitliğini sağlar. Bu yüzden her ortak noktada yarıçaplar ortogonaldir ve çemberler de öyledir. $(1/z)' = -1/z^2 \neq 0$ olduğundan bu, @cor:hol-orthogonal-levels ile uyumludur.
 3. $k = n/2$ adımı, $1/z$'nin sonlu olmadığı $z = 0$ noktasını verir. Program parçayı orada kapatır ve gerçek eksenin $[-\frac n2, -1]$ ve $[1, \frac n2]$ doğru parçaları üzerinde iki parça çizer. $0$'a en yakın noktalar görüntüde uzun adımlar verir ve bir adım $J$'den uzun olduğunda orada da bir parça kapatılır, tek noktalı parçalar atılır. Program iki parçayı hiçbir zaman $\infty$ üzerinden birleştirmez.
 :::
@@ -91,7 +91,7 @@ reviewed_by: ""
 ::: solution exr:hol-inversion-sphere
 1. $1/z = \bar z / |z|^2 = (x - iy)/|z|^2$ ve $|1/z|^2 = 1/|z|^2$. Önceki çözümdeki gibi pay ve paydayı $|z|^2$ ile çarpın:
 $$ P(1/z) = \frac{(2x, \; -2y, \; 1 - |z|^2)}{|z|^2 + 1} = R(P(z)) . $$
-Ayrıca $R(0, 0, -1) = (0, 0, 1)$, bu yüzden $R$, $P(0)$ ile $P(\infty) = N$ noktalarını değiştirir.
+Ayrıca $R(0, 0, -1) = (0, 0, 1)$, bu yüzden $R$, $P(0)$ ile $P(\infty) = N$ noktalarının yerini değiştirir.
 2. $J$, $\hat{\mathbb{C}}$ üzerindeki $z \mapsto 1/z$ dönüşümü olsun. Madde 1, $P \circ J = R \circ P$ verir. $R$ dönmesi uzaklıkları korur, bu yüzden $\chi(Jz, Jw) = |R P(z) - R P(w)| = |P(z) - P(w)| = \chi(z, w)$.
 3. $C$, $\mathbb{C}$ içinde bir çember ya da $\infty$ ile birlikte bir doğru olsun. @thm:hol-stereographic-circles ile $P(C)$, $S$ üzerinde bir çemberdir, yani bir $\Pi$ düzleminin kesitidir. O zaman $R(P(C))$, $S$'nin $R(\Pi)$ düzlemiyle kesitidir, yine bir çemberdir. Teoremi yeniden kullanırsak $J(C) = P^{-1}(R(P(C)))$, $\mathbb{C}$ içinde bir çember ya da $\infty$ ile birlikte bir doğrudur. $J(C)$, ancak ve ancak $\infty = J(0)$ noktasını içeriyorsa, yani $C$, $0$'dan geçiyorsa bir doğrudur.
 :::
@@ -110,7 +110,7 @@ Ayrıca $R(0, 0, -1) = (0, 0, 1)$, bu yüzden $R$, $P(0)$ ile $P(\infty) = N$ no
 
 ::: solution exr:hol-grid-compute
 1. Dönüşüm, kutbu $-1$ olan $f(z) = 1 - 2/(z + 1)$ dönüşümüdür ve $f(-1) = \infty$, $f(\infty) = 1$. $x = -1$ ve $y = 0$ doğruları kutuptan geçer. Bu doğrular üzerinde program sonlu olmayan değerlerle ya da kutba yakın uzun adımlarla karşılaşır ve orada bir parçayı kapatır, böylece her görüntüyü iki parça olarak çizer. Örneğin $f(-1 + iy) = 1 + 2i/y$, bu yüzden $x = -1$ doğrusu $\operatorname{Re} w = 1$ doğrusuna gider ve program $\operatorname{Im} w \ge \frac12$ ve $\operatorname{Im} w \le -\frac12$ olan iki parçayı çizer. Gerçek eksen gerçek eksene gider. Diğer doğrular, @exr:hol-inversion-sphere ve $f$'nin biçimi gereğince $1$'den geçen çemberlere gider.
-2. Sanal eksen, $1$ noktası çıkarılmış birim çembere, sağ yarı düzlem ise açık birim diske gider. Gerçekten de ancak ve ancak $|z - 1| < |z + 1|$, yani $\operatorname{Re} z > 0$ ise $|f(z)| < 1$ olur ve ancak ve ancak $\operatorname{Re} z = 0$ ise $|f(z)| = 1$ olur. Tersine, $w \neq 1$ için $z = (1 + w)/(1 - w)$ sayısının $f(z) = w$ ve $\operatorname{Re} z = (1 - |w|^2)/|1 - w|^2$ değeri vardır. Bu değer $|w| < 1$ için pozitif, $|w| = 1$ için $0$'dır.
+2. Sanal eksen, $1$ noktası çıkarılmış birim çembere, sağ yarı düzlem ise açık birim diske gider. Gerçekten de ancak ve ancak $|z - 1| < |z + 1|$, yani $\operatorname{Re} z > 0$ ise $|f(z)| < 1$ olur ve ancak ve ancak $\operatorname{Re} z = 0$ ise $|f(z)| = 1$ olur. Tersine, $w \neq 1$ için $z = (1 + w)/(1 - w)$ sayısı için $f(z) = w$ ve $\operatorname{Re} z = (1 - |w|^2)/|1 - w|^2$ olur. Bu gerçek kısım $|w| < 1$ için pozitif, $|w| = 1$ için $0$'dır.
 3. Burada $f'(z) = 2/(z + 1)^2$ ve $f'(2 + i) = 2/(8 + 6i) = 0.16 - 0.12i$. Program yaklaşık $5.0 \cdot 10^{-6}$, $5.0 \cdot 10^{-10}$ ve $4.2 \cdot 10^{-11}$ sapmalarını verir. Merkezî fark bölümünün Taylor formülünden gelen hatası $h^2$ mertebesindedir, bu yüzden $h$ $10^{-2}$ katına inince sapma önce $10^{-4}$ katına iner. Küçük $h$ için $10^{-16}/h$ mertebesindeki yuvarlama hatası daha büyüktür ve $h = 10^{-8}$ için sapma yeniden yaklaşık $7 \cdot 10^{-9}$'a çıkar.
 :::
 
@@ -155,8 +155,8 @@ example (z w : ℂ) : ‖z + w‖ ^ 2 + ‖z - w‖ ^ 2 = 2 * ‖z‖ ^ 2 + 2 * 
 :::
 
 ::: solution exr:hol-looman
-1. Kısmi türevler sürekli ise @thm:hol-cr-sufficient uygulanır. Genel durumda dört kısmi türevin sürekli olması gerekmez ve kısmi türevleri olan bir fonksiyonun tam türevi olmayabilir. Bu yüzden ispat @thm:hol-cauchy-riemann teoremini kullanamaz. Looman ve Menchoff ispatı Baire kategori teoremini kullanır.
-2. $E$, @ex:hol-exponential-cr içindeki fonksiyon olsun. O zaman $g(w) = E(-w)$, bu yüzden @prop:hol-rules ile $g$ tamdır. $z \mapsto 1/z^4$ dönüşümü $\mathbb{C} \setminus \{0\}$ üzerinde holomorftur ve @prop:hol-rules içindeki zincir kuralıyla $f$ de öyledir.
+1. Kısmi türevler sürekli ise @thm:hol-cr-sufficient uygulanır. Genel durumda dört kısmi türev sürekli olmayabilir ve kısmi türevleri olan bir fonksiyonun tam türevi olmayabilir. Bu yüzden ispat @thm:hol-cauchy-riemann teoremini kullanamaz. Looman ve Menchoff ispatı Baire kategori teoremini kullanır.
+2. $E$, @ex:hol-exponential-cr içindeki fonksiyon olsun. O zaman $g(w) = E(-w)$, bu yüzden @prop:hol-rules ile $g$ tam fonksiyondur. $z \mapsto 1/z^4$ dönüşümü $\mathbb{C} \setminus \{0\}$ üzerinde holomorftur ve @prop:hol-rules içindeki zincir kuralıyla $f$ de öyledir.
 3. Gerçek $t \neq 0$ için $t^4$ ve $(it)^4$ ikisi de gerçek $t^4$ sayısıdır, bu yüzden $f(t) = f(it) = g(t^{-4}) = e^{-1/t^4}$. $s > 0$ için $e^s \ge s$ olduğundan $0 < e^{-1/t^4} \le t^4$. Bu yüzden $f(t)/t$ ve $f(it)/t$ oranları $0$'a yakınsar ve $0$'da $u_x = v_x = u_y = v_y = 0$ olur. Diğer noktalarda @eq:hol-cauchy-riemann, madde 2 ve @thm:hol-cauchy-riemann ile sağlanır.
 4. $z = t(1 + i)/\sqrt2$ için $z^2 = t^2 i$ ve $z^4 = -t^4$. Bu yüzden $f(z) = g(-t^{-4}) = e^{1/t^4}$ ve bu, $t \to 0$ iken $\infty$'a gider. Yani $f$, $0$'da sürekli değildir ve @prop:hol-linear-approximation ile orada karmaşık türevlenebilir değildir.
 :::

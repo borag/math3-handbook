@@ -61,7 +61,7 @@ $f$ tam fonksiyon olsun ve her $z$ için $|f(z)| \le A + B |z|^N$ olacak biçimd
 
 ## Cebirin temel teoremi
 
-S23, derecesi en az $1$ olan her polinomun karmaşık bir kökü olduğunu, yani cebirin temel teoremini söyler. Liouville teoremi kısa bir ispat verir. Bu ispatı önermeden ayırt etmek için **temel teoremin Liouville ispatı** (Liouville's proof of the fundamental theorem) diye adlandırıyoruz.
+S23, derecesi en az $1$ olan her polinomun karmaşık bir kökü olduğunu, yani cebirin temel teoremini söyler. Liouville teoremi kısa bir ispat verir. Bu ispatı teoremin ifadesinden ayırt etmek için **temel teoremin Liouville ispatı** (Liouville's proof of the fundamental theorem) diye adlandırıyoruz.
 
 ::: theorem thm:cif-fta (Cebirin temel teoremi)
 Karmaşık katsayılı, $n \ge 1$ ve $c_n \neq 0$ olan her $p(z) = c_n z^n + \dots + c_1 z + c_0$ polinomunun $\mathbb{C}$ içinde bir kökü vardır. Dolayısıyla bazı $z_1, \dots, z_n \in \mathbb{C}$ için $p(z) = c_n (z - z_1) \cdots (z - z_n)$ olur.

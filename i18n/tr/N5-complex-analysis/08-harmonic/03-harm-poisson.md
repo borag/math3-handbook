@@ -49,7 +49,7 @@ $0 \le r < 1$ olsun.
 @fig:harm-poisson-kernel çekirdeği gösteriyor. $r \to 1$ iken çekirdek ortalamasını $1$ olarak korur ve kütlesini $t = 0$ yakınında toplar. Bu durumda $P_r$ ile alınan integraller $t = 0$ noktasındaki değeri seçer. Sonraki kısmın içeriği budur.
 
 ::: figure fig:harm-poisson-kernel {fig=n5-harm-poisson-kernel width=0.6}
-$-\pi \le t \le \pi$ için ve $r = 0.5$, $0.8$, $0.95$ değerlerinde Poisson çekirdeği $P_r(t)$. $t = 0$ noktasındaki tepe değerleri $3$, $9$ ve $39$'dur. Her eğrinin ortalaması $1$'dir ve $t = 0$'dan uzakta eğriler $r$ büyüdükçe $0$'a doğru düşer.
+$-\pi \le t \le \pi$ için ve $r = 0.5$, $0.8$, $0.95$ değerlerinde Poisson çekirdeği $P_r(t)$. $t = 0$ noktasındaki tepe değerleri $3$, $9$ ve $39$'dur. Her eğrinin ortalaması $1$'dir ve $t = 0$ dışında eğriler $r$ büyüdükçe $0$'a doğru düşer.
 :::
 
 ## Poisson formülü
@@ -66,7 +66,7 @@ $$ \frac{1}{2\pi} \int_0^{2\pi} f(e^{it}) e^{int} \, dt = \frac{1}{2\pi i} \oint
 $$ u(re^{i\theta}) = \operatorname{Re} \sum_{n \ge 0} a_n r^n e^{in\theta} = \sum_{n \in \mathbb{Z}} c_n r^{|n|} e^{in\theta} , $$
 yani @eq:harm-series elde edilir. $c_n$ integrallerini yerine koyun:
 $$ u(re^{i\theta}) = \sum_{n \in \mathbb{Z}} \frac{1}{2\pi} \int_0^{2\pi} r^{|n|} e^{in(\theta - t)} u(e^{it}) \, dt = \frac{1}{2\pi} \int_0^{2\pi} P_r(\theta - t) \, u(e^{it}) \, dt . $$
-$P_r(\theta - t)$ serisi $t$'ye göre düzgün yakınsar ve $u$ çember üzerinde sınırlıdır, bu yüzden toplam ile integralin yeri değiştirilebilir.
+$P_r(\theta - t)$ serisi $t$'ye göre düzgün yakınsar ve $u$ çember üzerinde sınırlıdır, bu yüzden toplam ile integral yer değiştirebilir.
 :::
 
 ::: lean thm:harm-poisson-formula

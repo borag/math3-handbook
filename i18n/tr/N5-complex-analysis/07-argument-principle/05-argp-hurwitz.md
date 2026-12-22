@@ -26,7 +26,7 @@ Madde 2. $f(a) = 0$ olsun. $f$, $U$ bölgesinde özdeş olarak $0$ olmadığınd
 @thm:argp-hurwitz teoremine **Hurwitz teoremi** (Hurwitz's theorem) deriz. Küçük $r$ ile 1. madde şunu söyler: $f_n$'nin sıfırları $f$'nin sıfırlarına yakınsar ve $f$'nin her sıfırı, kendi mertebesi kadar $f_n$ sıfırını çeker.
 
 ::: example ex:argp-hurwitz-examples (Varsayımlar gereklidir)
-$f_n(z) = z^2 + 1/n$ fonksiyonlarının $\pm i/\sqrt n$ biçiminde iki basit sıfırı vardır ve bu fonksiyonlar, $0$'da mertebesi $2$ olan bir sıfırı bulunan $z^2$'ye yakınsar. 1. maddenin söylediği gibi, $f_n$'nin iki sıfırı da $0$'a yakınsar. $f_n(z) = e^{z}/n$ fonksiyonlarının sıfırı yoktur ve $0$'a yakınsar. Bu yüzden 2. maddedeki $f = 0$ istisnası gereklidir. Gerçek doğruda teorem geçerli değildir: $x^2 + 1/n$'nin gerçek sıfırı yoktur, limiti $x^2$'nin ise bir sıfırı vardır.
+$f_n(z) = z^2 + 1/n$ fonksiyonlarının $\pm i/\sqrt n$ biçiminde iki basit sıfırı vardır ve bu fonksiyonlar, $0$'da mertebesi $2$ olan bir sıfırı bulunan $z^2$'ye yakınsar. 1. maddenin söylediği gibi, $f_n$'nin iki sıfırı da $0$'a yakınsar. $f_n(z) = e^{z}/n$ fonksiyonlarının sıfırı yoktur ve $0$'a yakınsar. Bu yüzden 2. maddedeki $f = 0$ istisnası gereklidir. Gerçek sayı doğrusunda teorem geçerli değildir: $x^2 + 1/n$'nin gerçek sıfırı yoktur, limiti $x^2$'nin ise bir sıfırı vardır.
 :::
 
 ## Yalınkat fonksiyonların limitleri

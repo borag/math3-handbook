@@ -63,7 +63,7 @@ reviewed_by: ""
 2. Polinomun bir ilkeli vardır, bu yüzden birinci integral $0$'dır. İkincisi @prop:cint-circle-powers gereğince $2\pi i$'dir.
 3. Sağ kenarda,
 $$ \int_{-1}^{1} \frac{i \, dy}{1 + iy} = i \int_{-1}^{1} \frac{1 - iy}{1 + y^2} \, dy = i \int_{-1}^{1} \frac{dy}{1 + y^2} = \frac{\pi i}{2} , $$
-çünkü tek kısmın integrali $0$'dır. $z \mapsto iz$ dönüşümü her kenarı bir sonrakine götürür ve $\frac{d(iz)}{iz} = \frac{dz}{z}$'dir. Böylece her kenar $\frac{\pi i}{2}$ verir ve bütün integral $2\pi i$'dir. Bu, karenin $0$ etrafındaki $1$ indisiyle uyuşur.
+çünkü tek kısmın integrali $0$'dır. $z \mapsto iz$ dönüşümü her kenarı bir sonrakine götürür ve $\frac{d(iz)}{iz} = \frac{dz}{z}$'dir. Böylece her kenar $\frac{\pi i}{2}$ verir ve bütün integral $2\pi i$'dir. Bu, karenin $0$ noktasına göre $1$ olan indisiyle uyuşur.
 :::
 
 ::: solution exr:cint-length-estimates
@@ -93,13 +93,13 @@ $$ \int_{-1}^{1} \frac{i \, dy}{1 + iy} = i \int_{-1}^{1} \frac{1 - iy}{1 + y^2}
 ::: solution exr:cint-primitive-gauss
 1. Bir ilkel $F(z) = \frac12 e^{z^2}$'dir. İntegral $F(-1) - F(1) = \frac12 (e - e) = 0$'dır.
 2. Eğri $\gamma(0) = 0$'dan $\gamma(1) = 1$'e gider, bu yüzden integral $\frac12 (e - 1)$'dir.
-3. $e^{z^2}$ fonksiyonu tamdır ve $\mathbb{C}$ yıldız biçimlidir, bu yüzden @thm:cint-cauchy-disc bir ilkel verir. $(p e^{z^2})' = e^{z^2}$ ise $p' + 2zp = 1$'dir. Derecesi $d$ olan $p \ne 0$ için sol tarafın derecesi $d + 1 \ge 1$'dir, $p = 0$ için ise $0$'dır. İkisi de $1$ sabitine eşit değildir.
+3. $e^{z^2}$ bir tam fonksiyondur ve $\mathbb{C}$ yıldız biçimlidir, bu yüzden @thm:cint-cauchy-disc bir ilkel verir. $(p e^{z^2})' = e^{z^2}$ ise $p' + 2zp = 1$'dir. Derecesi $d$ olan $p \ne 0$ için sol tarafın derecesi $d + 1 \ge 1$'dir, $p = 0$ için ise $0$'dır. İkisi de $1$ sabitine eşit değildir.
 :::
 
 ::: solution exr:cint-two-paths
 1. Sağ yarı düzlemde esas logaritma bir ilkeldir, bu yüzden sağ yarı $\log i - \log(-i) = \pi i$ verir. Sol yarı, $t$'nin $-\frac{\pi}{2}$'den $-\frac{3\pi}{2}$'ye inmesiyle $e^{it}$'dir ve $\int i \, dt = -\pi i$ verir.
 2. $z = |z| e^{i\theta}$ ve $0 < \theta < 2\pi$ için $L(z) = \log |z| + i\theta$ olsun. Bu fonksiyon $[0, \infty)$ boyunca yarıklı düzlemde holomorftur, $L' = 1/z$ ve $L(-1) = \pi i$'dir. Çemberin sol yarısı bu düzlemdedir. Böylece integral $L(i) - L(-i) = \frac{\pi i}{2} - \frac{3\pi i}{2} = -\pi i$ olur.
-3. İntegral $\int_{-\pi/2}^{5\pi/2} i \, dt = 3\pi i$'dir. $\gamma_1$ ve $\gamma_2$ eğrileri $-i$'den $i$'ye gidiyorsa $\gamma_1 - \gamma_2$ kapalıdır ve integrali, $0$ etrafındaki indisinin $2\pi i$ katıdır. Böylece bütün değerler $\pi i + 2\pi i \mathbb{Z}$ içindedir. Her $\pi i + 2\pi i k$ değeri elde edilir: sağ yarıyı, $-i$'den başlayarak $C(0, 1)$ etrafında $k$ tur attıktan sonra ekleyin; $k < 0$ ise geriye doğru dolanın.
+3. İntegral $\int_{-\pi/2}^{5\pi/2} i \, dt = 3\pi i$'dir. $\gamma_1$ ve $\gamma_2$ eğrileri $-i$'den $i$'ye gidiyorsa $\gamma_1 - \gamma_2$ kapalıdır ve integrali, $0$ noktasına göre indisinin $2\pi i$ katıdır. Böylece bütün değerler $\pi i + 2\pi i \mathbb{Z}$ içindedir. Her $\pi i + 2\pi i k$ değeri elde edilir: sağ yarıyı, $-i$'den başlayarak $C(0, 1)$ etrafında $k$ tur attıktan sonra ekleyin; $k < 0$ ise geriye doğru dolanın.
 :::
 
 ::: solution exr:cint-index-components
@@ -143,7 +143,7 @@ Birinci lemma, @prop:cint-circle-powers önermesindeki gibi $R \ne 0$ ister, ç�
 ::: solution exr:cint-goursat-rectangle
 1. Dört sınır birlikte $\partial Q$ boyunca bir kez, her iç doğru parçası boyunca ise zıt yönlerde iki kez dolanır. Bu integraller birbirini götürür.
 2. $d$, $Q$'nun köşegeni ve $\ell$ çevre uzunluğu olsun. Dört parçadan birinde, $Q_1$ için, $|\oint_{\partial Q_1} f| \ge \frac14 |\oint_{\partial Q} f|$ olur. Tekrarlamak, köşegeni $d/2^n$, çevre uzunluğu $\ell/2^n$ ve $|\oint_{\partial Q} f| \le 4^n |\oint_{\partial Q_n} f|$ olan iç içe $Q_n$ dikdörtgenlerini verir. Ortak $z_0$ noktaları $U$ içindedir. $f(z) = f(z_0) + f'(z_0)(z - z_0) + \eta(z)(z - z_0)$ yazın; burada $\eta(z) \to 0$'dır. Doğrusal kısmın ilkeli vardır, bu yüzden $|\oint_{\partial Q_n} f| \le \max_{Q_n} |\eta| \cdot \frac{d}{2^n} \cdot \frac{\ell}{2^n}$ olur. Dolayısıyla $|\oint_{\partial Q} f| \le d \ell \max_{Q_n} |\eta| \to 0$. $Q$'nun köşegeni ve çevre uzunluğu, $T$'nin çapının ve çevre uzunluğunun yerini alır.
-3. $U$ içindeki bir diskte @exr:cint-primitive-rectangles bir ilkel verir, bu yüzden diskteki her üçgen için $\partial T$ boyunca integral $0$'dır. $T \subseteq U$ üçgeni için, $U$ içindeki diskler kompakt $T$ kümesini örter. Bu örtünün bir Lebesgue sayısı $\lambda$ olsun (@thm:cpt-lebesgue-number). Her küçük üçgenin çapı $\lambda$'dan küçük olana kadar $T$'yi orta nokta bölmesiyle kesin. Her biri bir diskin içindedir ve sınır integralleri, @eq:cint-four-triangles içindeki gibi, $\oint_{\partial T} f$'ye toplanır.
+3. $U$ içindeki bir diskte @exr:cint-primitive-rectangles bir ilkel verir, bu yüzden diskteki her üçgen için $\partial T$ boyunca integral $0$'dır. $T \subseteq U$ üçgeni için, $U$ içindeki diskler kompakt $T$ kümesini örter. Bu örtünün bir Lebesgue sayısı $\lambda$ olsun (@thm:cpt-lebesgue-number). Her küçük üçgenin çapı $\lambda$'dan küçük olana kadar $T$'yi orta nokta bölmesiyle kesin. Her biri bir diskin içindedir ve sınır integrallerinin toplamı, @eq:cint-four-triangles içindeki gibi, $\oint_{\partial T} f$ olur.
 :::
 
 ::: solution exr:cint-primitive-rectangles
@@ -176,13 +176,13 @@ Uzunluk kestirimi burada yalnızca $\frac{\pi R}{4}$ sınırını verir, çünk�
 ::: solution exr:cint-dixon
 1. Köşegen dışında $g$ süreklidir. $(w_0, w_0)$ noktasının yakınında, $w_0$ etrafında $U$ içinde bir $D$ diski alın. $z, w \in D$ için $f$, $f'$ fonksiyonunun bir ilkelidir, yani $f(z) - f(w) = \int_{[w, z]} f'$ ve
 $$ g(z, w) = \int_0^1 f'(w + s(z - w)) \, ds , $$
-Bu eşitlik $z = w$ için de geçerlidir. $f'$ sürekli olduğundan bu, $(z, w)$ içinde süreklidir.
+Bu eşitlik $z = w$ için de geçerlidir. $f'$ sürekli olduğundan bu, $(z, w)$'ye göre süreklidir.
 2. $w \in U \cap V$ için $h(w) = \oint_\Gamma \frac{f(z)}{z - w} \, dz - 2\pi i \, n(\Gamma, w) f(w)$'dir ve son terim $0$'dır. $U$ dışındaki bir nokta $\Gamma^*$ üzerinde değildir ve indisi $0$'dır, bu yüzden $V$ içindedir. @thm:cint-index-integer gereğince $V$ kümesi açıktır.
 3. $U$ üzerinde $h$ süreklidir ve her üçgenin sınırı boyunca integrali, Fubini teoremi ve $g(\cdot, w)$ için Goursat teoremi gereğince $0$'dır. Bölüm 4'teki Morera teoremi gereğince holomorftur. $V$ üzerinde Cauchy türünden bir integraldir ve Bölüm 4 gereğince holomorftur. $V$ kümesi $|w|$ büyük olan bütün $w$'leri içerir ve orada $|h(w)| \le L(\Gamma) \max |f| / \operatorname{dist}(w, \Gamma^*) \to 0$'dır. Böylece $h$, limiti $0$ olan sınırlı bir tam fonksiyondur ve Liouville teoremi gereğince $h = 0$'dır. $w \in U \setminus \Gamma^*$ için bu, integral formülüdür. $F(z) = (z - w) f(z)$'ye uygulanınca $0 = n(\Gamma, w) F(w) = \frac{1}{2\pi i} \oint_\Gamma f(z) \, dz$ verir.
 :::
 
 ::: solution exr:cint-pringsheim
 1. Böyle bir bölmesi olan kareye iyi diyelim. Bir karenin dört çeyreği iyiyse kare iyidir. $Q$ iyi olmasın. O zaman bir çeyrek iyi değildir ve tekrar, iyi olmayan, ortak noktası $z_0 \in U$ olan iç içe $Q_n$ kareleri verir. $f$, $z_0$'da türevlenebilir olduğundan, $|z - z_0| < r$ için $|f(z) - f(z_0) - f'(z_0)(z - z_0)| < \varepsilon |z - z_0|$ olan bir $r > 0$ vardır. Büyük $n$ için $Q_n \subseteq D(z_0, r)$'dir ve $Q_n$, $z_0$ noktasıyla kendi iyi bölmesidir; bu bir çelişkidir.
-2. İç kenarlar zıt yönlerde iki kez dolanıldığından $Q_j$'lerin sınır integralleri $\oint_{\partial Q} f$'ye toplanır. $Q_j$ üzerinde, ilkeli olan $f(z_j) + f'(z_j)(z - z_j)$ doğrusal fonksiyonunu çıkarın. Geriye kalan, $\partial Q_j$ üzerinde en çok $\varepsilon \operatorname{diam}(Q_j)$'dir, bu yüzden $|\oint_{\partial Q_j} f| \le 4\varepsilon \sqrt2 \, s_j^2$. Toplam en çok $4\sqrt2 \, \varepsilon \operatorname{Area}(Q)$'dur ve $\varepsilon$ keyfîdir.
+2. İç kenarlar zıt yönlerde iki kez dolanıldığından $Q_j$'lerin sınır integrallerinin toplamı $\oint_{\partial Q} f$ olur. $Q_j$ üzerinde, ilkeli olan $f(z_j) + f'(z_j)(z - z_j)$ doğrusal fonksiyonunu çıkarın. Geriye kalan, $\partial Q_j$ üzerinde en çok $\varepsilon \operatorname{diam}(Q_j)$'dir, bu yüzden $|\oint_{\partial Q_j} f| \le 4\varepsilon \sqrt2 \, s_j^2$. Toplam en çok $4\sqrt2 \, \varepsilon \operatorname{Area}(Q)$'dur ve $\varepsilon$ keyfîdir.
 3. Üçgen ispatı her adımda integrali en büyük olan parçayı seçer, bu yüzden tek bir iç içe diziyi izler ve $T$'nin sonlu bir örtüsüne ihtiyaç duymaz. Bir köşesi $c$'de olan üçgenler, yıldız biçimli bir kümede @cor:cint-primitive-star sonucunun gerektirdiği şeydir. Dikdörtgenler bir ilkeli yalnızca eksenlere paralel yollarla verir, @exr:cint-primitive-rectangles alıştırmasındaki gibi; bu bir diskte işe yarar ama her yıldız biçimli kümede yaramaz.
 :::

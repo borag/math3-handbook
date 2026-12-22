@@ -12,13 +12,13 @@ N1, gerçek bir kuvvet serisinin yakınsadığı kümeyi bulmuştu: merkez çevr
 
 ## Cauchy ve Hadamard teoremi
 
-Hatırlayın: $x_n \ge 0$ olan bir dizinin $\limsup x_n$ değeri, bir alt dizinin en büyük limitidir. $\rho = \limsup x_n$ sonluysa, her $q > \rho$ için yeterince büyük bütün $n$ değerlerinde $x_n < q$ olur. Her $q < \rho$ için de sonsuz sayıda $n$ değerinde $x_n > q$ olur (@prop:limsup-characterization).
+Hatırlayın: $x_n \ge 0$ olan bir dizinin $\limsup x_n$ değeri, alt dizilerin limitlerinin en büyüğüdür. $\rho = \limsup x_n$ sonluysa, her $q > \rho$ için yeterince büyük bütün $n$ değerlerinde $x_n < q$ olur. Her $q < \rho$ için de sonsuz sayıda $n$ değerinde $x_n > q$ olur (@prop:limsup-characterization).
 
 ::: theorem thm:cps-cauchy-hadamard (Cauchy-Hadamard formülü)
 $\rho = \limsup_{n \to \infty} |a_n|^{1/n}$ olsun ve $R = 1/\rho$ olsun; burada $1/0 = \infty$ ve $1/\infty = 0$ alınır.
 
 1. $|z - c| < R$ ise @eq:cps-power-series serisi mutlak yakınsar.
-2. $|z - c| > R$ ise serinin terimleri $0$'a yaklaşmaz ve seri ıraksar.
+2. $|z - c| > R$ ise serinin terimleri $0$'a yakınsamaz ve seri ıraksar.
 3. $0 \le r < R$ olan her $r$ için seri, $|z - c| \le r$ kapalı diskinde düzgün yakınsar.
 :::
 
@@ -27,7 +27,7 @@ $c = 0$ alın. $0 \le r < R$ olsun ve $r < s < R$ olacak biçimde bir $s$ seçin
 $$ |a_n z^n| \le \left( \frac{r}{s} \right)^n , $$
 ve $\sum (r/s)^n$ yakınsak bir geometrik seridir. @prop:cps-m-test ile verilen M-testini $n \ge N$ olan terimlere uygularsak, her noktada mutlak yakınsaklığı ve $|z| \le r$ üzerinde düzgün yakınsaklığı buluruz. $|z| < R$ olan her $z$ böyle bir diskin içindedir, dolayısıyla madde 1 ve 3 çıkar.
 
-$|z| > R$ olsun. O zaman $1/|z| < \rho$ olur, dolayısıyla sonsuz sayıda $n$ için $|a_n|^{1/n} > 1/|z|$ olur. Bu $n$ değerleri için $|a_n z^n| > 1$ olur. Yani terimler $0$'a yaklaşmaz ve seri ıraksar.
+$|z| > R$ olsun. O zaman $1/|z| < \rho$ olur, dolayısıyla sonsuz sayıda $n$ için $|a_n|^{1/n} > 1/|z|$ olur. Bu $n$ değerleri için $|a_n z^n| > 1$ olur. Yani terimler $0$'a yakınsamaz ve seri ıraksar.
 :::
 
 ::: definition def:cps-disc-of-convergence (Yakınsaklık diski)
@@ -47,7 +47,7 @@ Teorem, yakınsaklık çemberi üzerindeki noktalar hakkında bir şey söylemez
 
 ## Gerçek serilerin neden durduğu
 
-$1/(1 + x^2)$ fonksiyonu gerçek doğru üzerinde pürüzsüzdür ama $0$ etrafındaki serisi yalnızca $|x| < 1$ için yakınsar. Karmaşık değişken bunun nedenini açıklar.
+$1/(1 + x^2)$ fonksiyonu gerçek sayı doğrusu üzerinde pürüzsüzdür ama $0$ etrafındaki serisi yalnızca $|x| < 1$ için yakınsar. Karmaşık değişken bunun nedenini açıklar.
 
 ::: example ex:cps-disc ($1/(1 + z^2)$ fonksiyonunun diski)
 $|z| < 1$ için $-z^2$ cinsinden geometrik seri şunu verir:

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Yalıtılmış bir tekil nokta yakınında holomorf bir fonksiyonun Laurent serisi vardır. Fonksiyonun bu noktanın çevresindeki küçük bir çember üzerindeki integrali, serinin yalnızca bir katsayısını, yani $1/(z - a)$ teriminin katsayısını korur. Bu sayı rezidüdür. Rezidü teoremi şunu söyler: kapalı bir eğri boyunca integral, içerideki rezidülerin toplamının $2\pi i$ katıdır ve her rezidü eğrinin indisiyle sayılır. Böylece bir integral, cebirle bulunan birkaç sayının toplamına dönüşür.
 
-Teorem, N1 yöntemlerinin ulaşamadığı gerçek integraller ve toplamlar için bir araçtır. @fig:res-opening ilk örneği gösteriyor. $1/(1 + x^4)$ fonksiyonunun gerçek doğru üzerindeki integrali büyük bir yarım çemberle kapatılır. Bu yarım çember dört kutuptan ikisini içine alır. Yarım çember üzerindeki integral $0$'a yakınsar ve iki rezidü $\pi/\sqrt2$ değerini verir.
+Teorem, N1 yöntemlerinin ulaşamadığı gerçek integraller ve toplamlar için bir araçtır. @fig:res-opening ilk örneği gösteriyor. $1/(1 + x^4)$ fonksiyonunun gerçek sayı doğrusu üzerindeki integrali büyük bir yarım çemberle kapatılır. Bu yarım çember dört kutuptan ikisini içine alır. Yarım çember üzerindeki integral $0$'a yakınsar ve iki rezidü $\pi/\sqrt2$ değerini verir.
 
 ::: figure fig:res-opening {fig=n5-res-opening width=0.55}
 $[-R, R]$ aralığını ve ardından $C(0, R)$ çemberinin üst yarısını izleyen kapalı eğri (burada $R = 2$) ve $\frac{1}{1 + z^4}$ fonksiyonunun dört kutbu $e^{i\pi(2k+1)/4}$. $e^{i\pi/4}$ ve $e^{3i\pi/4}$ kutupları içeridedir ve rezidüleri $-\frac14 e^{i\pi/4}$ ile $-\frac14 e^{3i\pi/4}$'tür. Toplamın $2\pi i$ katı $\frac{\pi}{\sqrt2} \approx 2.2214$ eder. Bu, $\frac{1}{1 + x^4}$ fonksiyonunun $\mathbb{R}$ üzerindeki integralidir.

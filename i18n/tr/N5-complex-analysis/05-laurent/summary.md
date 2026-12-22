@@ -12,5 +12,5 @@ reviewed_by: ""
 - Bir yalıtılmış tekil nokta, esas kısmın $0$, sonlu ya da sonsuz olmasına göre kaldırılabilir tekil nokta, kutup ya da esaslı tekil noktadır (@def:laur-removable, @def:laur-pole, @def:laur-essential). $f$ bu noktanın yakınında sınırlıysa tekil nokta kaldırılabilirdir (@thm:laur-riemann-removable).
 - Mertebesi $m$ olan bir kutupta $f = g/(z - a)^m$ ve $g(a) \ne 0$ olur, ayrıca $|f| \to \infty$ olur (@thm:laur-pole-order). $f$ fonksiyonunun kutupları, $1/f$ fonksiyonunun aynı mertebeden sıfırlarıdır (@prop:laur-reciprocal).
 - Esaslı tekil noktanın yakınında değerler $\mathbb{C}$ içinde yoğundur (@thm:laur-casorati-weierstrass) ve Picard teoremi gereğince alınmayan değer en çok bir tanedir (@thm:laur-picard).
-- $\infty$ noktasında pozitif ve negatif kuvvetlerin rolleri değişir (@def:laur-infinity). $\infty$ noktasında kutbu olan bir tam fonksiyon polinomdur (@thm:laur-entire-polynomial) ve küre üzerindeki bir meromorf fonksiyon rasyoneldir (@thm:laur-rational).
+- $\infty$ noktasında pozitif ve negatif kuvvetlerin rolleri yer değiştirir (@def:laur-infinity). $\infty$ noktasında kutbu olan bir tam fonksiyon polinomdur (@thm:laur-entire-polynomial) ve küre üzerindeki bir meromorf fonksiyon rasyoneldir (@thm:laur-rational).
 - Rasyonel bir fonksiyon, bir polinom ile esas kısımlarının toplamıdır (@cor:laur-partial-fractions).

@@ -21,7 +21,7 @@ $f$, bir $R \ge 0$ için $\{ |z| > R \}$ kümesinde holomorf olsun. O zaman $f$'
 ::: lean def:laur-infinity
 :::
 
-$f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$, $|z| > R$ üzerinde Laurent serisi ise $g(w) = \sum_n c_n w^{-n}$ olur ve $g$'nin $0$ noktasındaki esas kısmı $n \ge 1$ olan terimlerden gelir. Yani iki kısmın rolleri değişir. $f$'nin $\infty$ noktasındaki esas kısmı $\sum_{n \ge 1} c_n z^n$ olup pozitif kuvvetli kısımdır. Her $n \ge 1$ için $c_n = 0$ ise $\infty$ kaldırılabilirdir. @thm:laur-riemann-removable gereğince bu, ancak ve ancak $f$ büyük $|z|$ için sınırlıysa olur. O zaman $z \to \infty$ iken $f(z) \to c_0$ olur ve $f(\infty) = c_0$ alırız.
+$f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$, $|z| > R$ üzerinde Laurent serisi ise $g(w) = \sum_n c_n w^{-n}$ olur ve $g$'nin $0$ noktasındaki esas kısmı $n \ge 1$ olan terimlerden gelir. Yani iki kısmın rolleri yer değiştirir. $f$'nin $\infty$ noktasındaki esas kısmı $\sum_{n \ge 1} c_n z^n$ olup pozitif kuvvetli kısımdır. Her $n \ge 1$ için $c_n = 0$ ise $\infty$ kaldırılabilirdir. @thm:laur-riemann-removable gereğince bu, ancak ve ancak $f$ büyük $|z|$ için sınırlıysa olur. O zaman $z \to \infty$ iken $f(z) \to c_0$ olur ve $f(\infty) = c_0$ alırız.
 
 ::: example ex:laur-at-infinity ($\infty$ noktasında üç fonksiyon)
 1. $|z| > 1$ üzerinde $\frac{z}{z - 1} = \frac{1}{1 - 1/z} = 1 + z^{-1} + z^{-2} + \cdots$ fonksiyonunun $\infty$ noktasında kaldırılabilir bir tekil noktası vardır ve değeri $1$'dir.
@@ -33,7 +33,7 @@ $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$, $|z| > R$ üzerinde Laurent serisi ise
 
 Bir tam fonksiyonun $f(z) = \sum_{n \ge 0} a_n z^n$ Taylor serisi bütün düzlemde yakınsar (@thm:cif-analytic). Bu seri aynı zamanda $|z| > 0$ üzerinde Laurent serisidir. Yani $f$'nin $\infty$ noktasındaki esas kısmı $\sum_{n \ge 1} a_n z^n$ olur ve üç tür aşağıdaki teoremi hemen verir.
 
-::: theorem thm:laur-entire-polynomial (Sonsuzdaki tam fonksiyonlar)
+::: theorem thm:laur-entire-polynomial (Tam fonksiyonların sonsuzdaki davranışı)
 $f$ tam fonksiyon olsun.
 
 1. $\infty$ noktası, ancak ve ancak $f$ sabitse $f$'nin kaldırılabilir bir tekil noktasıdır.
@@ -41,7 +41,7 @@ $f$ tam fonksiyon olsun.
 3. Bütün diğer durumlarda $\infty$, $f$'nin esaslı bir tekil noktasıdır.
 :::
 
-Madde 1, @thm:laur-riemann-removable ile birlikte yeniden [[liouville-theorem|Liouville teoremidir]]. @thm:laur-casorati-weierstrass gereğince polinom olmayan sabit olmayan bir tam fonksiyon, her $\{ |z| > R \}$ kümesinde her karmaşık sayıya istediği kadar yaklaşır. Örneğin $e^z$, $w \neq 0$ değerini bütün $k$ tam sayıları için $\operatorname{Log} w + 2\pi i k$ noktalarında alır ve bu noktalar $\infty$'a ıraksar.
+Madde 1, @thm:laur-riemann-removable ile birlikte yeniden [[liouville-theorem|Liouville teoremidir]]. @thm:laur-casorati-weierstrass gereğince polinom olmayan ve sabit olmayan bir tam fonksiyon, her $\{ |z| > R \}$ kümesinde her karmaşık sayıya istediği kadar yaklaşır. Örneğin $e^z$, $w \neq 0$ değerini bütün $k$ tam sayıları için $\operatorname{Log} w + 2\pi i k$ noktalarında alır ve bu noktalar $\infty$'a ıraksar.
 
 ## Küre üzerinde meromorf fonksiyonlar
 

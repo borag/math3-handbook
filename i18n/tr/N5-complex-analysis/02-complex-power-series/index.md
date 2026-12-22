@@ -9,10 +9,10 @@ reviewed_by: ""
 Üstel fonksiyonun $1 + z + z^2/2! + \cdots$ serisi her karmaşık $z$ sayısı için anlamlıdır. @fig:cps-opening, bu serinin kısmi toplamları altında birim çemberin görüntüsünü çiziyor. Sonraki kısmi toplamlar, çemberin $e^z$ altındaki görüntüsüne yaklaşır.
 
 ::: figure fig:cps-opening {fig=n5-cps-opening width=0.65}
-Birim çemberin $|z| = 1$, $n = 1, 2, 3, 5$ için $s_n(z) = \sum_{k=0}^{n} z^k/k!$ kısmi toplamları altındaki görüntüleri ve $e^z$ altındaki görüntüsü (mürekkep). Çember üzerinde $s_n(z)$ ile $e^z$ arasındaki en büyük uzaklık $e - s_n(1)$ değeridir. Bu dört $n$ değeri için bu uzaklık $0.718$, $0.218$, $0.052$ ve $0.0016$'dır.
+$|z| = 1$ birim çemberinin, $n = 1, 2, 3, 5$ için $s_n(z) = \sum_{k=0}^{n} z^k/k!$ kısmi toplamları altındaki görüntüleri ve $e^z$ altındaki görüntüsü (mürekkep rengi). Çember üzerinde $s_n(z)$ ile $e^z$ arasındaki en büyük uzaklık $e - s_n(1)$ değeridir. Bu dört $n$ değeri için bu uzaklık $0.718$, $0.218$, $0.052$ ve $0.0016$'dır.
 :::
 
-Bir kuvvet serisi bir disk üzerinde yakınsar ve toplamının orada karmaşık türevi vardır. Euler formülü $e^{iy} = \cos y + i \sin y$, üstel fonksiyonun, sinüsün ve kosinüsün serilerinden çıkar. Üstel fonksiyonun periyodu $2\pi i$'dir, bu yüzden onun tersi olan logaritma için bir seçim gerekir. Bir ışın boyunca kesilmiş düzlemde sürekli bir seçim vardır ama $0$ çıkarılmış düzlemde yoktur. Son kısım, bir kuvvet serisinin toplamının diskinde analitik olduğunu ispatlar. Bölüm 4 bunun karşıtını ispatlar: her holomorf fonksiyon analitiktir.
+Bir kuvvet serisi bir disk üzerinde yakınsar ve toplamının orada karmaşık türevi vardır. Euler formülü $e^{iy} = \cos y + i \sin y$, üstel fonksiyonun, sinüsün ve kosinüsün serilerinden çıkar. Üstel fonksiyonun periyodu $2\pi i$'dir, bu yüzden onun tersi olan logaritma için bir seçim gerekir. Bir ışın boyunca kesilmiş düzlemde sürekli bir seçim vardır ama $0$ çıkarılmış düzlemde yoktur. Son kısım, bir kuvvet serisinin toplamının kendi diskinde analitik olduğunu ispatlar. Bölüm 4 bunun karşıtını ispatlar: her holomorf fonksiyon analitiktir.
 
 ## Hedefler
 

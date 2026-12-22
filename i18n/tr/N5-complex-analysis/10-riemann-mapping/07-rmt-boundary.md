@@ -20,7 +20,7 @@ Teoremi burada ispatlamıyoruz. Ana adım, küçük dairesel yayların görünt�
 
 Bu genişletme, $J$'yi birim çember üzerine gönderir ve çember boyunca noktaların sırasını korur. Bu yüzden bir Jordan bölgesinin Riemann dönüşümü üç sınır değeriyle belirlenir. $J$ üzerinde pozitif sırada üç nokta ve birim çember üzerinde pozitif sırada üç nokta seçin. O zaman $U$'dan $\mathbb{D}$ üzerine, birinci üçlüyü ikinciye gönderen tek bir konform dönüşüm vardır, çünkü diskin otomorfizmaları sınır noktalarının üçlüleri üzerinde @thm:conf-disc-automorphisms içindeki Möbius dönüşümleri gibi etki eder.
 
-Bir $P$ çokgeni için teorem, Schwarz-Christoffel formülünün (@thm:conf-schwarz-christoffel) varsayımını verir. $P$'nin bir Riemann dönüşümünü Cayley dönüşümüyle bileştirin. Sonuç, $P$'nin içinden $\mathbb{H}$ üzerine, sınıra genişletilebilen bir konform dönüşümdür ve tersi, gerçek doğrunun bazı $x_1 < \dots < x_n$ noktalarını köşelere gönderir. Demek ki her çokgen, $\mathbb{H}$'nin bir Schwarz-Christoffel integrali altındaki görüntüsüdür. Teorem, uygun $x_k$ ön köşelerinin var olduğunu ispatlar ama onları hesaplamaz.
+Bir $P$ çokgeni için teorem, Schwarz-Christoffel formülünün (@thm:conf-schwarz-christoffel) varsayımını verir. $P$'nin bir Riemann dönüşümünü Cayley dönüşümüyle bileştirin. Sonuç, $P$'nin içinden $\mathbb{H}$ üzerine, sınıra genişletilebilen bir konform dönüşümdür ve tersi, gerçek sayı doğrusunun bazı $x_1 < \dots < x_n$ noktalarını köşelere gönderir. Demek ki her çokgen, $\mathbb{H}$'nin bir Schwarz-Christoffel integrali altındaki görüntüsüdür. Teorem, uygun $x_k$ ön köşelerinin var olduğunu ispatlar ama onları hesaplamaz.
 
 ## Koebe fonksiyonu
 
@@ -50,7 +50,7 @@ $z \mapsto \frac{1 + z}{1 - z}$ Möbius dönüşümü, $\mathbb{D}$'yi sağ yar�
 @fig:rmt-koebe-function içindeki resim, çemberlerin ve yarıçapların görüntüsünü gösteriyor. Sınıra yakın çemberler yarığın etrafında katlanır ve $0$'dan $-1$'e giden yarıçap, yarığın $-\frac14$ ucunda biter.
 
 ::: figure fig:rmt-koebe-function {fig=n5-rmt-koebe-function width=1}
-Koebe fonksiyonu, birim diskin $|z| = 0.2, 0.4, 0.6, 0.8$ çemberlerini ve on iki yarıçapını, düzlemin $(-\infty, -\frac14]$ ışını çıkarılmış hâli üzerine gönderir. Kesikli çemberin yarıçapı $\frac14$'tür. $0$'dan $-1$'e giden yarıçapın görüntüsü, onun $-\frac14$ noktasında biter.
+Koebe fonksiyonu, birim diskin $|z| = 0.2, 0.4, 0.6, 0.8$ çemberlerini ve on iki yarıçapını, düzlemin $(-\infty, -\frac14]$ ışını çıkarılmış hâli üzerine gönderir. Kesikli çemberin yarıçapı $\frac14$'tür. $0$'dan $-1$'e giden yarıçapın görüntüsü, bu çemberin $-\frac14$ noktasında biter.
 :::
 
 Demek ki Koebe fonksiyonu, görüntüsü $D(0, \frac14)$ diskini içeren ve $0$ merkezli daha büyük hiçbir diski içermeyen, normalleştirilmiş yalınkat bir dönüşümdür. Sıradaki teorem, bunun en kötü durum olduğunu söyler.

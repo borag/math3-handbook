@@ -9,7 +9,7 @@ reviewed_by: ""
 $\sin z$ ve $e^{z}$ fonksiyonları tek bir yön boyunca kendini yineler: $e^{z + 2\pi i} = e^z$. Sabit olmayan bir tam fonksiyon iki bağımsız yön boyunca kendini yineleyemez, çünkü bir paralelkenar üzerinde sınırlı olurdu ve böylece bütün $\mathbb{C}$ üzerinde de sınırlı olurdu. Meromorf bir fonksiyon yineleyebilir. @fig:ell-opening içindeki resim, böyle bir fonksiyonun kendini yinelediği $m \omega_1 + n \omega_2$ noktalarından oluşan ızgarayı ve ızgaranın bütün değerleri taşıyan bir hücresini gösteriyor.
 
 ::: figure fig:ell-opening {fig=n5-ell-opening width=0.6}
-Bir $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ kafesi, bir $P$ temel paralelkenarı (taralı) ve bu paralelkenarın kafes noktaları kadar ötelenmiş bazı kopyaları. Bir eliptik fonksiyon, $z$ noktasında ve her $z + \omega$, $\omega \in \Lambda$ noktasında aynı değeri alır.
+Bir $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ kafesi, bir $P$ temel paralelkenarı (gölgeli) ve bu paralelkenarın kafes noktaları kadar ötelenmiş bazı kopyaları. Bir eliptik fonksiyon, $z$ noktasında ve her $z + \omega$, $\omega \in \Lambda$ noktasında aynı değeri alır.
 :::
 
 Bu fonksiyonlara eliptik denir, çünkü ilk olarak bir elipsin uzunluğunu veren integrallerin ters fonksiyonları olarak ortaya çıkmışlardır. Bir sarkacın salınımı, bir elipsin uzunluğu ve bir kübik eğri üzerindeki grup yasası tek bir fonksiyondan, Weierstrass $\wp$ fonksiyonundan çıkar.

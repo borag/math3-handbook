@@ -17,7 +17,7 @@ $U \subseteq \mathbb{C}$ açık olsun ve $f \colon U \to \mathbb{C}$ sürekli ol
 ::: lean def:cint-primitive
 :::
 
-Bir bölgede $f$'nin iki ilkeli bir sabitle farklıdır, çünkü farklarının türevi $0$'dır (@thm:hol-zero-derivative). Her polinomun $\mathbb{C}$ üzerinde bir ilkeli vardır. Her kuvvet serisinin de yakınsaklık diskinin içinde, terim terim integral alarak bulunan bir ilkeli vardır (@thm:cps-holomorphic). $n \ne -1$ tam sayısı için $z^{n+1}/(n+1)$ fonksiyonu $z^n$'nin bir ilkelidir: $n \ge 0$ için $\mathbb{C}$ üzerinde, $n \le -2$ için $\mathbb{C} \setminus \{0\}$ üzerinde. Bir bölgede logaritmanın bir dalı, orada $1/z$'nin bir ilkelidir (@def:cps-branch-log).
+Bir bölgede $f$'nin iki ilkeli bir sabit kadar farklıdır, çünkü farklarının türevi $0$'dır (@thm:hol-zero-derivative). Her polinomun $\mathbb{C}$ üzerinde bir ilkeli vardır. Her kuvvet serisinin de yakınsaklık diskinin içinde, terim terim integral alarak bulunan bir ilkeli vardır (@thm:cps-holomorphic). $n \ne -1$ tam sayısı için $z^{n+1}/(n+1)$ fonksiyonu $z^n$'nin bir ilkelidir: $n \ge 0$ için $\mathbb{C}$ üzerinde, $n \le -2$ için $\mathbb{C} \setminus \{0\}$ üzerinde. Bir bölgede logaritmanın bir dalı, orada $1/z$'nin bir ilkelidir (@def:cps-branch-log).
 
 ::: theorem thm:cint-primitive-integral (Türevlerin integralleri)
 $f$'nin açık bir $U$ kümesinde bir $F$ ilkeli olsun ve $\gamma \colon [a, b] \to U$ parçalı pürüzsüz bir eğri olsun. O zaman
@@ -37,7 +37,7 @@ $j$ üzerinden toplam teleskopik olarak sadeleşir ve $F(\gamma(b)) - F(\gamma(a
 Bu, N2'deki gradyan teoreminin (@thm:gradient-theorem) karmaşık biçimidir. Bu teoremle, $0$'dan $1 + i$'ye giden herhangi bir eğri boyunca $z^2$'nin integrali $\frac{(1 + i)^3}{3} = \frac{-2 + 2i}{3}$ olur.
 
 ::: example ex:cint-no-log ($1/z$ fonksiyonunun delinmiş düzlemde ilkeli yoktur)
-@prop:cint-circle-powers gereğince $\oint_{C(0,1)} dz/z = 2\pi i \ne 0$ olur. Yani $1/z$'nin $\mathbb{C} \setminus \{0\}$ üzerinde ilkeli yoktur ve logaritmanın tüm $\mathbb{C} \setminus \{0\}$ üzerinde tanımlı bir dalı yoktur. Bu, @prop:cps-no-global-log sonucudur ve şimdi bir integralle ispatlanmıştır. Yarıklı düzlem $\mathbb{C} \setminus (-\infty, 0]$ üzerinde esas logaritma $1/z$'nin bir ilkelidir ve çember yarığı keser.
+@prop:cint-circle-powers gereğince $\oint_{C(0,1)} dz/z = 2\pi i \ne 0$ olur. Yani $1/z$'nin $\mathbb{C} \setminus \{0\}$ üzerinde ilkeli yoktur ve logaritmanın tüm $\mathbb{C} \setminus \{0\}$ üzerinde tanımlı bir dalı yoktur. Bu, @prop:cps-no-global-log önermesidir ve şimdi bir integralle ispatlanmıştır. Yarıklı düzlem $\mathbb{C} \setminus (-\infty, 0]$ üzerinde esas logaritma $1/z$'nin bir ilkelidir ve çember yarığı keser.
 :::
 
 ## Karşıtı

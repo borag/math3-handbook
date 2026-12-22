@@ -29,7 +29,7 @@ Bir program her dönüşüm için böyle resimler çizer. Her ızgara doğrusund
 6. en az iki noktası olan parçaları döndürün
 :::
 
-2 ile 5 arasındaki adımların döngüsü şu koddur.
+Algoritmanın 2., 3., 4. ve 5. adımlarındaki döngü şu koddur.
 
 ```go file=examples/N5/cplx/cplx.go region=sample
 for k := 0; k <= n; k++ {
@@ -55,7 +55,7 @@ Paketin testleri $x = 1$ doğrusunun $z^2$ ve $1/z$ altındaki görüntülerini 
 İkinci resim, birkaç sabit için $u = c$ ve $v = d$ eğrilerini çizer. $f(z) = z^2$ için bunlar, @fig:hol-level-curves içindeki gibi, $x^2 - y^2 = c$ ve $2xy = d$ hiperbolleridir.
 
 ::: figure fig:hol-level-curves {fig=n5-hol-level-curves width=0.42}
-$0$, $\pm\tfrac12$, $\pm1$ ve $\pm2$ seviyeleri için $u = x^2 - y^2$ ve $v = 2xy$ fonksiyonlarının seviye eğrileri. $0$'dan uzakta her $u = c$ eğrisi her $v = d$ eğrisiyle dik açıyla kesişir. Türev $2z$'nin sıfır olduğu $0$'da $u = 0$ (köşegenler) ve $v = 0$ (eksenler) seviye kümeleri $\pi/4$ açısıyla kesişir.
+$0$, $\pm\tfrac12$, $\pm1$ ve $\pm2$ seviyeleri için $u = x^2 - y^2$ ve $v = 2xy$ fonksiyonlarının seviye eğrileri. $0$ dışında her $u = c$ eğrisi her $v = d$ eğrisiyle dik açıyla kesişir. $2z$ türevinin sıfır olduğu $0$'da $u = 0$ (köşegenler) ve $v = 0$ (eksenler) seviye kümeleri $\pi/4$ açısıyla kesişir.
 :::
 
 ::: corollary cor:hol-orthogonal-levels (Seviye eğrileri dik açıyla kesişir)

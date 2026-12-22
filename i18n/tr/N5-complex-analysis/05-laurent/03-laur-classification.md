@@ -30,27 +30,27 @@ $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$
 @def:laur-laurent-series sonrasındaki tartışmada $r = 0$ alınırsa, @eq:laur-punctured serisinin negatif kısmının $|z - a| > 0$ için yakınsadığı görülür. Yani esas kısım $P(z)$, $\mathbb{C} \setminus \{a\}$ üzerinde holomorftur ve $f - P$, $D'(a, r)$ üzerinde bir kuvvet serisinin toplamıdır. $a$'da $c_0$ değeri verilirse $f - P$ fonksiyonu bütün $D(a, r)$ diski üzerinde holomorf olur. $f$'nin $a$'daki bütün kötü davranışı esas kısımda toplanır ve aşağıdaki üç tür yalnızca bu kısımda birbirinden ayrılır.
 
 ::: definition def:laur-removable (Kaldırılabilir tekil nokta)
-$f$'nin $a$ yalıtılmış tekil noktası, $D(a, r)$ üzerinde holomorf olan ve $D'(a, r)$ üzerinde $g = f$ koşulunu sağlayan bir $g$ fonksiyonu varsa bu noktaya bir **kaldırılabilir tekil nokta** (removable singularity) denir.
+$D(a, r)$ üzerinde holomorf olan ve $D'(a, r)$ üzerinde $g = f$ koşulunu sağlayan bir $g$ fonksiyonu varsa, $f$'nin $a$ yalıtılmış tekil noktasına bir **kaldırılabilir tekil nokta** (removable singularity) denir.
 :::
 
 ::: lean def:laur-removable
 :::
 
 ::: definition def:laur-pole (Kutup)
-$f$'nin $a$ yalıtılmış tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı en az bir ve yalnızca sonlu sayıda terim varsa bu noktaya bir **kutup** (pole) denir.
+$f$'nin $a$'daki esas kısmında sıfırdan farklı en az bir ve yalnızca sonlu sayıda terim varsa, $f$'nin $a$ yalıtılmış tekil noktasına bir **kutup** (pole) denir.
 :::
 
 ::: lean def:laur-pole
 :::
 
 ::: definition def:laur-essential (Esaslı tekil nokta)
-$f$'nin $a$ yalıtılmış tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı sonsuz sayıda terim varsa bu noktaya bir **esaslı tekil nokta** (essential singularity) denir.
+$f$'nin $a$'daki esas kısmında sıfırdan farklı sonsuz sayıda terim varsa, $f$'nin $a$ yalıtılmış tekil noktasına bir **esaslı tekil nokta** (essential singularity) denir.
 :::
 
 ::: lean def:laur-essential
 :::
 
-Bir tekil nokta, ancak ve ancak esas kısmı $0$ ise kaldırılabilirdir. Esas kısım $0$ ise $g(a) = c_0$ olmak üzere $g = f - P$ genişlemedir. Bir $g$ genişlemesi varsa, $g$'nin $a$ çevresindeki Taylor serisi $D'(a, r)$ üzerinde $f$'ye yakınsar. Bu yüzden @prop:laur-uniqueness gereğince bu seri Laurent serisidir ve negatif kuvvet içermez. Böylece her yalıtılmış tekil nokta üç türden yalnızca birine aittir.
+Bir tekil nokta, ancak ve ancak esas kısmı $0$ ise kaldırılabilirdir. Esas kısım $0$ ise $g(a) = c_0$ olmak üzere $g = f - P$ genişlemedir. Bir $g$ genişlemesi varsa, $g$'nin $a$ çevresindeki Taylor serisi $D'(a, r)$ üzerinde $f$'ye yakınsar. Bu yüzden @prop:laur-uniqueness gereğince bu seri Laurent serisidir ve negatif kuvvet içermez. Böylece her yalıtılmış tekil nokta üç türden tam olarak birine aittir.
 
 ::: example ex:laur-types ($0$'da üç tür)
 1. $z \neq 0$ için sinüs serisi $\frac{\sin z}{z} = 1 - \frac{z^2}{3!} + \frac{z^4}{5!} - \cdots$ verir. Esas kısım $0$'dır, bu yüzden $0$ bir kaldırılabilir tekil noktadır. Genişlemenin $0$'daki değeri $1$'dir.
@@ -83,7 +83,7 @@ Sağ taraf $0$'a yakınsar ve $c_{-n}$, $\rho$'ya bağlı değildir. Bu yüzden 
 
 Teoremin kullanışlı bir biçimi vardır. $f$, $D'(a, r)$ üzerinde holomorf olsun ve $a$'da sürekli olsun ya da yalnızca $a$ yakınında sınırlı olsun. O zaman $f$, $D(a, r)$ üzerinde holomorf bir fonksiyona genişler ve genişleme $a$'da analitiktir. $a$'daki türevler üzerine hiçbir koşul gerekmez.
 
-::: example ex:laur-riemann (Kaldırılabilir noktası olan bir bölüm)
+::: example ex:laur-riemann (Kaldırılabilir noktası olan bir oran)
 $z \neq 0$ için $f(z) = (e^z - 1 - z)/z^2$ olsun. $0$ yakınında seri $|e^z - 1 - z| \le |z|^2 \sum_{n \ge 2} |z|^{n-2}/n! \le |z|^2 e^{|z|}$ verir. Bu yüzden $0 < |z| < 1$ için $|f(z)| \le e$ olur ve @thm:laur-riemann-removable, $0$'ın kaldırılabilir olduğunu gösterir. Seri, genişlemenin $0$'daki değerini $\frac12$ olarak verir.
 :::
 

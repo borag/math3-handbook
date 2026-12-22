@@ -12,7 +12,7 @@ Bu kısım, hangi gerçek türevlerin karmaşık türev olduğunu araştırır.
 
 ## Denklemler
 
-@sec:hol-polar kısmına göre $c = p + iq$ ile çarpma, matrisi @eq:hol-rotation-matrix olan $\mathbb{R}^2$ doğrusal dönüşümüdür. Bu matrisin köşegen elemanları eşit, köşegen dışındaki elemanları ise birbirinin ters işaretlisidir. Bir $\mathbb{R}^2 \to \mathbb{R}^2$ doğrusal dönüşümü, ancak ve ancak matrisi bu biçimdeyse bir karmaşık sayıyla çarpmadır.
+@sec:hol-polar kısmına göre $c = p + iq$ ile çarpma, $\mathbb{R}^2$'nin, matrisi @eq:hol-rotation-matrix eşitliğindeki matris olan doğrusal dönüşümüdür. Bu matrisin köşegen elemanları eşit, köşegen dışındaki elemanları ise birbirinin ters işaretlisidir. Bir $\mathbb{R}^2 \to \mathbb{R}^2$ doğrusal dönüşümü, ancak ve ancak matrisi bu biçimdeyse bir karmaşık sayıyla çarpmadır.
 
 ::: theorem thm:hol-cauchy-riemann (Cauchy-Riemann denklemleri)
 $U$ açık kümesi üzerinde $f = u + iv$ olsun ve $a \in U$ olsun. O zaman $f$, ancak ve ancak $a$'da bir tam türevi varsa ve $a$'daki kısmi türevleri
@@ -29,7 +29,7 @@ Tersine, tam türev var olsun ve @eq:hol-cauchy-riemann sağlansın. $p = u_x(a)
 ::: lean thm:hol-cauchy-riemann
 :::
 
-@eq:hol-cauchy-riemann denklemlerine **Cauchy-Riemann denklemleri** (Cauchy-Riemann equations) denir. Bu denklemler, gerçek türevin bir dönme ve bir ölçeklemeden oluştuğunu söyler. @fig:hol-small-square, bir $z_0$ noktasının yakınındaki küçük bir kare için bunun ne demek olduğunu gösterir: karenin $z^2$ altındaki görüntüsü, $f'(z_0)$'ın bir argümanı kadar döndürülmüş ve $|f'(z_0)|$ kadar ölçeklenmiş bir kareye yakındır.
+@eq:hol-cauchy-riemann denklemlerine **Cauchy-Riemann denklemleri** (Cauchy-Riemann equations) denir. Bu denklemler, gerçek türevin bir dönme ve bir ölçeklemeden oluştuğunu söyler. @fig:hol-small-square, bir $z_0$ noktasının yakınındaki küçük bir kare için bunun ne demek olduğunu gösterir: karenin $z^2$ altındaki görüntüsü, $f'(z_0)$'ın bir argümanı kadar döndürülmüş ve $|f'(z_0)|$ ile ölçeklenmiş bir kareye yakındır.
 
 ::: figure fig:hol-small-square {fig=n5-hol-small-square width=0.8}
 (a) Köşeleri $z_0 = 1 + 0.5i$, $z_0 + h$, $z_0 + h + ih$ ve $z_0 + ih$ olan kare. Burada $h = 0.3$. (b) Karenin $f(z) = z^2$ altındaki görüntüsü ve kesikli çizgiyle $z \mapsto f(z_0) + f'(z_0)(z - z_0)$ altındaki görüntüsü. Burada $f'(z_0) = 2 + i$ olup modülü $\sqrt 5 = 2.236$, esas argümanı $\arctan \tfrac12 = 0.464$'tür. İki görüntü $(z - z_0)^2$ kadar farklıdır. Bu fark köşelerde en çok $2h^2 = 0.18$ olur.

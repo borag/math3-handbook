@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$f$, delikli $0 < |z - a| < r$ diski üzerinde holomorf olsun. Laurent teoremine (@thm:laur-laurent) göre fonksiyonun şu açılımı vardır:
+$f$, $0 < |z - a| < r$ delinmiş diski üzerinde holomorf olsun. Laurent teoremine (@thm:laur-laurent) göre fonksiyonun şu açılımı vardır:
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n , \qquad 0 < |z - a| < r , $$ {#eq:res-laurent}
 Bu seri, $0 < \rho < r$ olan her $C(a, \rho)$ çemberi üzerinde düzgün yakınsar. Serinin böyle bir çember üzerinde terim terim integralini alın (@prop:cint-uniform-limit). @prop:cint-circle-powers gereğince $n \ne -1$ olan her terim $0$ verir, $n = -1$ terimi ise $2\pi i \, c_{-1}$ verir. Böylece $f$'nin çember üzerindeki integrali, serinin tek bir katsayısına bağlıdır.
 

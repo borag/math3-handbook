@@ -16,19 +16,19 @@ reviewed_by: ""
 
 ::: answer chk:argp-principle
 1. $D(0, 4)$ içinde $\tan z$ fonksiyonunun $0$ ve $\pm \pi$ basit sıfırları ile $\pm \pi/2$ basit kutupları vardır. Sonraki $\pm 3\pi/2$ kutuplarının modülü $4$'ten büyüktür. İntegral $3 - 2 = 1$'dir.
-2. Bir polinomun kutbu yoktur ve sıfırları sonludur. $R$, bütün sıfırların modüllerinden büyük olduğunda çember hepsini içine alır ve mertebeleri toplamı $n$ eder.
+2. Bir polinomun kutbu yoktur ve sıfırlarının sayısı sonludur. $R$, bütün sıfırların modüllerinden büyük olduğunda çember hepsini içine alır ve mertebeleri toplamı $n$ eder.
 3. $f$'nin sıfırları $-1/10$'un beşinci kökleridir ve modülleri $10^{-1/5} \approx 0.63 < 1$'dir. Yani çemberin görüntüsü $0$ etrafında $5$ kez dolanır.
 :::
 
 ::: answer chk:argp-rouche
 1. $|z| = 1$ üzerinde $|z^4 + 3| \le 4 < 6 = |6z|$ olduğundan polinomun $\mathbb{D}$ içindeki sıfır sayısı $6z$ ile aynıdır, yani birdir. $|z| = 2$ üzerinde $|6z + 3| \le 15 < 16 = |z^4|$ olduğundan $D(0, 2)$ içinde dört sıfırı vardır.
 2. $|z| = 1$ üzerinde $|z^6 + z - 1| \le 3 < 5 = |{-5z^4}|$. Yani $\mathbb{D}$ içinde dört sıfır vardır.
-3. $f(z) = z$ ve $g(z) = 2z$ ile çember üzerinde $|f - g| = 1 = |f|$ olur, yani kesin eşitsizlik sağlanmaz. Roller değişince $|g - f| = 1 < 2 = |g|$ olur ve teorem uygulanır. İki fonksiyonun da $\mathbb{D}$ içinde bir sıfırı vardır.
+3. $f(z) = z$ ve $g(z) = 2z$ ile çember üzerinde $|f - g| = 1 = |f|$ olur, yani kesin eşitsizlik sağlanmaz. Roller yer değiştirince $|g - f| = 1 < 2 = |g|$ olur ve teorem uygulanır. İki fonksiyonun da $\mathbb{D}$ içinde bir sıfırı vardır.
 :::
 
 ::: answer chk:argp-open-mapping
 1. $0$'ı içeren bir disk, küçük $\varepsilon > 0$ için $\varepsilon$ ve $-\varepsilon$ sayılarını içerir ve bunların kareleri aynıdır. Sağ yarı düzlemde $z^2 = w^2$ ise $z = \pm w$ olur ve $w$ yarı düzlemdeyse $-w$ orada değildir.
-2. $f(U)$ görüntüsü bir $|w| = c$ çemberi üzerindedir ve hiçbir disk bir çemberin içine sığmaz. $f$ sabit olmasaydı @thm:argp-open-mapping ile $f(U)$ açık ve boş olmayan bir küme olurdu, bu mümkün değildir. Yani $f$ sabittir.
+2. $f(U)$ görüntüsü bir $|w| = c$ çemberi üzerindedir ve hiçbir disk bir çemberin üzerine sığmaz, yani bir çemberin alt kümesi değildir. $f$ sabit olmasaydı @thm:argp-open-mapping ile $f(U)$ açık ve boş olmayan bir küme olurdu, bu mümkün değildir. Yani $f$ sabittir.
 3. $|w| < 1$ olan her $w$'nin $|z| = |w|^{1/2} < 1$ olan bir karekökü $z$ vardır. Yani görüntü birim disktir ve açıktır.
 :::
 
@@ -79,12 +79,12 @@ $f(z) = 3z^n$ ve $g(z) = 3z^n - e^z$ olsun. $|z| = 1$ üzerinde $|f - g| = |e^z|
 :::
 
 ::: solution exr:argp-injective-entire
-1. Birebir bir fonksiyon sabit değildir. @thm:argp-open-mapping ile $f(\mathbb{D})$ açıktır. $g(z) = f(1/z)$ fonksiyonunun $0$'da esaslı tekil noktası olsun. @thm:laur-casorati-weierstrass ile $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ kümesi $\mathbb{C}$ içinde yoğundur, yani açık $f(\mathbb{D})$ kümesiyle kesişir. O zaman $|z| > 1 > |w|$ olan $f(z) = f(w)$ bulunur, bu birebirliğe aykırıdır.
+1. Birebir bir fonksiyon sabit değildir. @thm:argp-open-mapping ile $f(\mathbb{D})$ açıktır. $g(z) = f(1/z)$ fonksiyonunun $0$'da esaslı tekil noktası olsun. @thm:laur-casorati-weierstrass ile $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ kümesi $\mathbb{C}$ içinde yoğundur, yani açık $f(\mathbb{D})$ kümesiyle kesişir. O zaman $|z| > 1 > |w|$ olan bir $z$ ve bir $w$ için $f(z) = f(w)$ olur. Bu, birebirliğe aykırıdır.
 2. Demek ki $g$'nin $0$'da kaldırılabilir tekil noktası ya da kutbu vardır. Kaldırılabilirse $f$, $\mathbb{D}$'nin dışında ve $\bar{\mathbb{D}}$ üzerinde sınırlıdır, yani @thm:cif-liouville ile sabittir, bu mümkün değildir. Yani $f$'nin $\infty$'da kutbu vardır ve @thm:laur-entire-polynomial ile polinomdur. Derecesi $d \ge 2$ ise $f - f(0)$'ın mertebeleriyle sayılmış $d$ sıfırı vardır. Birebirlik yalnızca mertebesi $d \ge 2$ olan $0$ sıfırını bırakır, yani $f'(0) = 0$ olur ve bu @prop:argp-univalent-derivative ile çelişir. Yani $d = 1$.
 :::
 
 ::: solution exr:argp-open-z2
-1. $|z| < r$ ise $|z^2| < r^2$. $w = \rho e^{i\theta}$ ve $\rho < r^2$ ise $z = \rho^{1/2} e^{i\theta/2}$ için $z^2 = w$ ve $|z| < r$. Yarım diskte $z = \rho e^{i\theta}$, $0 < \rho < 1$ ve $|\theta| < \pi/2$ olur ve $z^2 = \rho^2 e^{2i\theta}$ için $|2\theta| < \pi$. Bunlar $\mathbb{D}$'nin $(-1, 0]$ yarı doğrusu dışındaki noktalarıdır ve her biri tek bir $z$'den gelir.
+1. $|z| < r$ ise $|z^2| < r^2$. $w = \rho e^{i\theta}$ ve $\rho < r^2$ ise $z = \rho^{1/2} e^{i\theta/2}$ için $z^2 = w$ ve $|z| < r$. Yarım diskte $z = \rho e^{i\theta}$, $0 < \rho < 1$ ve $|\theta| < \pi/2$ olur ve $z^2 = \rho^2 e^{2i\theta}$ için $|2\theta| < \pi$. Bunlar $\mathbb{D}$'nin $(-1, 0]$ yarım doğrusu dışındaki noktalarıdır ve her biri tek bir $z$'den gelir.
 2. $|w - a^2| < r(2|a| - r)$ olsun ve $\pm z$, $w$'nin kareköklerini göstersin. $u = z - a$ ve $v = -z - a$ alın. O zaman $uv = a^2 - w$ ve $u + v = -2a$, yani $|u| + |v| \ge 2|a|$. $m = \min(|u|, |v|)$ olsun. $m \ge r$ ise ya $m \le |a|$ ve $t(2|a| - t)$ fonksiyonu $[0, |a|]$ üzerinde arttığı için $|uv| \ge m(2|a| - m) \ge r(2|a| - r)$ olur, ya da $m > |a|$ ve $|uv| \ge m^2 > |a|^2 \ge r(2|a| - r)$ olur. İkisi de $|uv| = |w - a^2| < r(2|a| - r)$ ile çelişir. Yani $w$'nin bir karekökü $D(a, r)$ içindedir.
 3. $(-1, 1)$ aralığının görüntüsü $[0, 1)$'dir ve $0$ etrafındaki hiçbir aralık onun içinde değildir. Gerçek durumda karşılığı olmayan adım sayımdır: $f(a)$ yakınındaki $w$ için $f(z) = w$ denkleminin $a$ yakınında @thm:argp-local-form ile $m$ karmaşık çözümü vardır, ama $w < 0$ için $x^2 = w$ denkleminin gerçek çözümü yoktur.
 :::
@@ -102,7 +102,7 @@ $e^{z}$ ile çarpın: çözümler $g(z) = e^{\lambda} z - e^{z}$ fonksiyonunun s
 :::
 
 ::: solution exr:argp-principle-direct
-$f$, $\bar D(c, r)$ yakınında meromorf olsun ve $C(c, r)$ üzerinde sıfırı ya da kutbu olmasın. Sıfırlar ve kutuplar yalıtılmıştır, yani $\bar D(c, r)$ içinde sonlu sayıdadır ve $r \le |z - c| < r'$ içinde hiçbiri olmayacak bir $r' > r$ vardır. $a_j$ sıfırlar, $b_k$ da $D(c, r)$ içindeki kutuplar olsun, mertebeleri kadar tekrarlanmış olarak. O zaman $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ bu noktalarda kaldırılabilir tekil noktalara sahiptir ve kaldırıldıktan sonra $g$, $D(c, r')$ üzerinde sıfırsız holomorftur. @eq:argp-log-rules ile
+$f$, $\bar D(c, r)$ yakınında meromorf olsun ve $C(c, r)$ üzerinde sıfırı ya da kutbu olmasın. Sıfırlar ve kutuplar yalıtılmıştır, yani $\bar D(c, r)$ içinde sonlu sayıdadır ve $r \le |z - c| < r'$ içinde hiçbiri olmayacak bir $r' > r$ vardır. $a_j$, $D(c, r)$ içindeki sıfırlar, $b_k$ da $D(c, r)$ içindeki kutuplar olsun; her biri mertebesi kadar tekrarlansın. O zaman $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ bu noktalarda kaldırılabilir tekil noktalara sahiptir ve bunlar giderildikten sonra $g$, $D(c, r')$ üzerinde sıfırsız holomorftur. @eq:argp-log-rules ile
 $$ \frac{f'}{f} = \frac{g'}{g} + \sum_j \frac{1}{z - a_j} - \sum_k \frac{1}{z - b_k} . $$
 $g'/g$ fonksiyonu $D(c, r')$ üzerinde holomorftur, yani $C(c, r)$ üzerindeki integrali @thm:cint-cauchy-disc ile $0$'dır. $|a - c| < r$ için $\oint_{C(c, r)} dz/(z - a) = 2\pi i$, çünkü $C(c, r)$'nin $a$ etrafındaki indisi $1$'dir. Yani $f'/f$ integrali, sıfır sayısı eksi kutup sayısının $2\pi i$ katıdır.
 :::
@@ -137,7 +137,7 @@ ve parantezdeki ikinci terim $0$'a yakınsar. $K_3$ üzerinde $|z e^{1 - z}| \ge
 :::
 
 ::: solution exr:argp-delves-lyness
-1. $|z| = r$ için $\frac{z^{p + 1}}{z - a} = \sum_{m \ge 0} a^m z^{p - m}$. $(r\omega^k)^{p - m}$ ifadesinin $k$ üzerinden ortalaması, $N$, $p - m$'yi bölüyorsa $r^{p - m}$, bölmüyorsa $0$'dır. $0 \le p < N$ olduğundan sayılan indisler $m = p + jN$, $j \ge 0$'dır. Toplam $\sum_j a^{p + jN} r^{-jN} = a^p/(1 - (a/r)^N)$ olur.
+1. $|z| = r$ için $\frac{z^{p + 1}}{z - a} = \sum_{m \ge 0} a^m z^{p - m}$. $(r\omega^k)^{p - m}$ ifadesinin $k$ üzerinden ortalaması, $N$, $p - m$'yi bölüyorsa $r^{p - m}$, bölmüyorsa $0$'dır. $0 \le p < N$ olduğundan katkı veren indisler $m = p + jN$, $j \ge 0$'dır. Toplam $\sum_j a^{p + jN} r^{-jN} = a^p/(1 - (a/r)^N)$ olur.
 2. @eq:argp-log-rules ile $f'/f = \sum_j 1/(z - a_j) + h$ olur, burada $h = g'/g$ ve $g = f / \prod_j (z - a_j)$ fonksiyonunun $D(0, \rho)$ içinde sıfırı yoktur. $c = 0$ ile @eq:argp-trapezoid toplamı, $z_k^{p + 1} f'(z_k)/f(z_k)$ ifadesinin ortalamasıdır. 1. madde gereğince birinci parça $\sum_j a_j^p / (1 - (a_j/r)^N)$ verir. Bu, $s_p$'den en çok $q = \max_j |a_j|/r$ olmak üzere $\sum_j |a_j|^p \, q^N / (1 - q^N)$ kadar farklıdır. İkinci parça, $D(0, \rho)$ üzerinde holomorf ve $H(0) = 0$ olan $H(z) = z^{p + 1} h(z)$ fonksiyonunun ayrık ortalamasıdır. $n = 0$ ve $\rho' < \rho$ yarıçapı ile @prop:cif-trapezoid-error gereğince bu, $M' = \max_{C(0, \rho')} |H|$ olmak üzere en çok $M' (r/\rho')^N / (1 - (r/\rho')^N)$'dir.
 3. $s_0$ büyükse 6. adımdaki polinomun derecesi yüksektir ve sıfırları, toplamların hatalarını taşıyan katsayılara duyarlı biçimde bağlıdır. Bu yüzden Delves ve Lyness, her parçada birkaç sıfır kalana kadar diski böler. Bir sıfır çembere yakınsa $q$, $1$'e yakındır ve hata $N$ ile yavaş azalır. Ayrıca sıfırın yakınında $f'/f$ büyüktür, bu yüzden toplamın terimleri doğruluğunu yitirir.
 :::

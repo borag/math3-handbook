@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Riemann, dönüşüm teoremini 1851 tarihli doktora tezinde ifade etti [@riemann1851]. İspatında dönüşümü bir sınır değer probleminin çözümünden buldu. Bu çözümün varlığını ise Dirichlet integrali için bir minimum ilkesinden aldı. Weierstrass, bir minimuma ulaşılmasının gerekmediğini söyleyerek itiraz etti. Elli yıl boyunca teorem yalnızca özel bölgeler için ispatlandı, örneğin sınırı pürüzsüz ya da çokgen olan bölgeler için.
+Riemann, dönüşüm teoremini 1851 tarihli doktora tezinde ifade etti [@riemann1851]. İspatında dönüşümü bir sınır değer probleminin çözümünden buldu. Bu çözümün varlığını ise Dirichlet integrali için bir minimum ilkesinden aldı. Weierstrass, bir minimuma ulaşılmayabileceğini söyleyerek itiraz etti. Elli yıl boyunca teorem yalnızca özel bölgeler için ispatlandı, örneğin sınırı pürüzsüz ya da çokgen olan bölgeler için.
 
 William Fogg Osgood, 1900'de keyfî bir basit bağlantılı bölge için ilk ispatı verdi [@osgood1900]. Bölgenin Green fonksiyonunu, bölgeyi çokgensel bölgelerle tüketerek kurdu. Paul Koebe ve Henri Poincaré 1907'de, dönüşüm teoremini özel bir durum olarak içeren uniformizasyon teoremini ispatladı [@koebe1907]. Koebe 1912'de, dönüşümü art arda karekökler ve disk dönüşümleriyle kuran bir yöntemi anlattı [@koebe1912]. Bu, @alg:rmt-koebe içindeki yinelemedir.
 
@@ -26,7 +26,7 @@ Bölüm 9, birçok bölge çifti arasında açık dönüşümler verdi. Bu böl�
 
 [@ahlfors1979, Bölüm 5 ve 6], Bölüm 5'te normal aileleri ele alır ve Bölüm 6'da dönüşüm teoremini ekstremal yöntemle ispatlar ve çokgenleri dönüştürür. [@steinshakarchi2003, Bölüm 8], Montel teoremini ve dönüşüm teoremini ispatlar, çokgenleri de Schwarz-Christoffel integraliyle dönüştürür.
 
-Mathlib'de [@mathlib2026], yerel düzgün yakınsaklık `TendstoLocallyUniformlyOn` ile gösterilir ve `TendstoLocallyUniformlyOn.differentiableOn`, holomorf fonksiyonların limitinin holomorf olduğunu söyler. Arzelà-Ascoli teoremi `BoundedContinuousFunction.arzela_ascoli` olarak geçer, @exr:rmt-lean alıştırmasındaki gibi. Schwarz lemması `Complex.dist_le_div_mul_dist_of_mapsTo_ball` olarak geçer. `Mathlib/Analysis/Complex/RiemannMapping.lean` dosyası, dönüşüm teoreminin ispatının ilk adımlarını özel lemmalar olarak içerir. Montel teoremi, dönüşüm teoremi, Carathéodory teoremi ve çeyrek teoremi henüz Mathlib'de yoktur.
+Mathlib'de [@mathlib2026], yerel düzgün yakınsaklık `TendstoLocallyUniformlyOn` ile gösterilir ve `TendstoLocallyUniformlyOn.differentiableOn`, holomorf fonksiyonların limitinin holomorf olduğunu söyler. Arzelà-Ascoli teoremi `BoundedContinuousFunction.arzela_ascoli` olarak geçer, @exr:rmt-lean alıştırmasındaki gibi. Schwarz lemması `Complex.dist_le_div_mul_dist_of_mapsTo_ball` olarak geçer. `Mathlib/Analysis/Complex/RiemannMapping.lean` dosyası, dönüşüm teoreminin ispatının ilk adımlarını dosya dışından kullanılamayan (private) lemmalar olarak içerir. Montel teoremi, dönüşüm teoremi, Carathéodory teoremi ve çeyrek teoremi henüz Mathlib'de yoktur.
 
 ## Bağlantılar
 

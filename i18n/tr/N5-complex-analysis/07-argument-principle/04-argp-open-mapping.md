@@ -42,7 +42,7 @@ $a \in V$ olsun. $f - f(a)$, $a$ çevresindeki bir disk üzerinde $0$ olsaydı, 
 ::: lean thm:argp-open-mapping
 :::
 
-@thm:argp-open-mapping teoremine **holomorf fonksiyonlar için açık dönüşüm teoremi** (open mapping theorem for holomorphic functions) deriz. @fig:argp-open, ispatın verdiği görüntü diskini gösteriyor.
+@thm:argp-open-mapping teoremine **holomorf fonksiyonlar için açık dönüşüm teoremi** (open mapping theorem for holomorphic functions) deriz. @fig:argp-open, görüntünün içinde, ispatın verdiği diski gösteriyor.
 
 ::: figure fig:argp-open {fig=n5-argp-open width=1}
 (a) Birim diskte $a = 0.3 + 0.3i$ noktası ve $D(a, 0.25)$ diski. (b) Birim çemberin $f(z) = z^2 + z$ altındaki görüntüsü, $C(a, 0.25)$ çemberinin görüntüsü ve $D(f(a), \delta)$ diski; $\delta \approx 0.36$, $f(a)$ noktasının bu görüntüye uzaklığıdır. Küçük diskin görüntüsü $D(f(a), \delta)$ diskini içerir.

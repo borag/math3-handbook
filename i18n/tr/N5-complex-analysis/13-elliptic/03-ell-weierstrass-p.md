@@ -44,7 +44,7 @@ burada toplam artık bütün $\Lambda$ üzerinden alınır ve @prop:ell-lattice-
 ## Periyodiklik
 
 ::: theorem thm:ell-wp-elliptic (℘ eliptiktir)
-$\wp$ fonksiyonu çifttir ve $\Lambda$ için mertebesi $2$ olan eliptik bir fonksiyondur. Türevi $\wp'$ tektir ve $\Lambda$ için mertebesi $3$ olan eliptik bir fonksiyondur.
+$\wp$ bir çift fonksiyondur ve $\Lambda$ için mertebesi $2$ olan eliptik bir fonksiyondur. Türevi $\wp'$ bir tek fonksiyondur ve $\Lambda$ için mertebesi $3$ olan eliptik bir fonksiyondur.
 :::
 
 ::: proof
@@ -80,7 +80,7 @@ $$ G_k(\Lambda) = {\sum_{\omega \in \Lambda}}' \frac{1}{\omega^k} . $$ {#eq:ell-
 ::: lean def:ell-eisenstein
 :::
 
-Seri @prop:ell-lattice-sum gereğince mutlak yakınsaktır. Tek $k$ için $\omega$ ve $-\omega$ terimleri birbirini götürür, bu yüzden $G_k = 0$ olur. Ölçek değişimi seriyi bir kuvvetle çarpar: $c \ne 0$ için $G_k(c\Lambda) = c^{-k} G_k(\Lambda)$.
+Seri @prop:ell-lattice-sum gereğince mutlak yakınsaktır. $k$ tek sayı ise $\omega$ ve $-\omega$ terimleri birbirini götürür, bu yüzden $G_k = 0$ olur. Ölçek değişimi seriyi bir kuvvetle çarpar: $c \ne 0$ için $G_k(c\Lambda) = c^{-k} G_k(\Lambda)$.
 
 ::: proposition prop:ell-wp-laurent (℘ fonksiyonunun Laurent serisi)
 $r = \min \{ |\omega| : \omega \in \Lambda, \omega \ne 0 \}$ olsun. $0 < |z| < r$ için şu eşitlik geçerlidir:
@@ -90,7 +90,7 @@ $$ \wp(z) = \frac{1}{z^2} + \sum_{n = 1}^{\infty} (2n + 1) \, G_{2n + 2} \, z^{2
 ::: proof
 $|z| < |\omega|$ için geometrik seri, $u = z/\omega$ ile $\frac{1}{(1 - u)^2} = \sum_{k \ge 0} (k + 1) u^k$ verir, dolayısıyla şu eşitlik geçerlidir:
 $$ \frac{1}{(z - \omega)^2} - \frac{1}{\omega^2} = \frac{1}{\omega^2} \left( \frac{1}{(1 - z/\omega)^2} - 1 \right) = \sum_{k = 1}^{\infty} (k + 1) \frac{z^k}{\omega^{k + 2}} . $$
-$|z| = \rho < r$ olacak biçimde bir $z$ seçin. $\sum'_\omega \sum_k (k + 1) \rho^k |\omega|^{-k-2}$ çift serisi yakınsar. Gerçekten, $k \ge 1$ için $|\omega|^{-k-2} \le r^{-k+1} |\omega|^{-3}$ olur ve $\sum_k (k + 1)(\rho/r)^k$ ile $\sum'_\omega |\omega|^{-3}$ serilerinin ikisi de yakınsar. Böylece önce $\omega$ üzerinden toplayabiliriz ve bu, $z^k$ için $(k + 1) G_{k + 2}$ katsayısını verir. Tek $k$ değerleri düşer, çünkü onlar için $G_{k + 2} = 0$ olur.
+$|z| = \rho < r$ olacak biçimde bir $z$ seçin. $\sum'_\omega \sum_k (k + 1) \rho^k |\omega|^{-k-2}$ çift serisi yakınsar. Gerçekten, $k \ge 1$ için $|\omega|^{-k-2} \le r^{-k+1} |\omega|^{-3}$ olur ve $\sum_k (k + 1)(\rho/r)^k$ ile $\sum'_\omega |\omega|^{-3}$ serilerinin ikisi de yakınsar. Böylece önce $\omega$ üzerinden toplayabiliriz ve bu, $z^k$ için $(k + 1) G_{k + 2}$ katsayısını verir. Tek sayı olan $k$ değerleri düşer, çünkü onlar için $G_{k + 2} = 0$ olur.
 :::
 
 Serinin sabit terimi $0$'dır. Bu, @cor:ell-same-poles sonucunun açık bıraktığı toplamsal sabiti belirler: $\wp$, esas kısımları $(z - \omega)^{-2}$ olan ve $z \to 0$ iken $\wp(z) - z^{-2} \to 0$ koşulunu sağlayan tek eliptik fonksiyondur.

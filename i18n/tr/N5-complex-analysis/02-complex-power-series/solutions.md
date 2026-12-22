@@ -91,7 +91,7 @@ reviewed_by: ""
 
 ::: solution exr:cps-log-series
 1. Katsayıların modülü $1/n$'dir ve $n^{1/n} \to 1$, yani yarıçap $1$'dir. Terimler $-(-z)^n/n$ biçimindedir. @ex:cps-boundary gereğince $\sum w^n/n$ serisi $|w| = 1$, $w \ne 1$ için yakınsar, dolayısıyla seri $|z| = 1$, $z \ne -1$ için yakınsar. $z = -1$ noktasında seri $-\sum 1/n$ olur ve ıraksar.
-2. @prop:cps-log-series gereğince $\operatorname{Log}(1 + z) - \operatorname{Log}(1 - z) = \sum (-1)^{n-1} z^n/n + \sum z^n/n = 2 \sum_k z^{2k+1}/(2k + 1)$. $1 \pm z$ sayılarının gerçek kısmı pozitiftir, dolayısıyla esas argümanları $(-\pi/2, \pi/2)$ aralığındadır. İki logaritmanın farkı, sanal kısmı $(-\pi, \pi)$ aralığında olan, $(1 + z)/(1 - z)$ sayısının bir logaritmasıdır, dolayısıyla esas logaritmadır.
+2. @prop:cps-log-series gereğince $\operatorname{Log}(1 + z) - \operatorname{Log}(1 - z) = \sum (-1)^{n-1} z^n/n + \sum z^n/n = 2 \sum_k z^{2k+1}/(2k + 1)$. $1 \pm z$ sayılarının gerçek kısmı pozitiftir, dolayısıyla esas argümanları $(-\pi/2, \pi/2)$ aralığındadır. İki logaritmanın farkı $(1 + z)/(1 - z)$ sayısının bir logaritmasıdır ve sanal kısmı $(-\pi, \pi)$ aralığındadır, dolayısıyla esas logaritmadır.
 3. $z = 1/3$ için $(1 + z)/(1 - z) = 2$ olur, dolayısıyla $\ln 2 = 2 \sum_k 3^{-(2k+1)}/(2k + 1)$. Beş terim $0.6931460$ verir, hata $1.1 \times 10^{-6}$'dır. Altı terim $0.6931471$ verir, hata $1.1 \times 10^{-7}$'dir ve bu altı ondalığı sabitler: $\ln 2 = 0.693147$.
 :::
 
@@ -124,7 +124,7 @@ $$ \cos^2 z + \sin^2 z = \frac{e^{2iz} + 2 + e^{-2iz}}{4} - \frac{e^{2iz} - 2 + 
 | $-30$ | 6 | 14 | $8.9 \times 10^{-13}$ | $9.4 \times 10^{-16}$ |
 
 1. Sınır her durumda geçerlidir ve gerçek hatanın yaklaşık $100$ katıdır. $1000i$ için değer $0.562379076290622 + 0.826879540531934 i$'dir.
-2. Düz seri, $z = 30i$ için $0.154354 - 0.988034 i$ verir ve bağıl hata $10^{-4}$'tür. $z = 100i$ için $1.2 \times 10^{26}$, $z = -30$ için $6.1 \times 10^{-6}$ verir; oysa gerçek değerlerin modülü $1$ ve $9.36 \times 10^{-14}$'tür. En büyük terim yaklaşık $e^{|z|}/\sqrt{2\pi |z|}$ büyüklüğündedir ve büyüklüğünün $2^{-53}$ katı olan yuvarlama hatası sönmez.
+2. Düz seri, $z = 30i$ için $0.154354 - 0.988034 i$ verir ve bağıl hata $10^{-4}$'tür. $z = 100i$ için $1.2 \times 10^{26}$, $z = -30$ için $6.1 \times 10^{-6}$ verir; oysa gerçek değerlerin modülü $1$ ve $9.36 \times 10^{-14}$'tür. En büyük terim yaklaşık $e^{|z|}/\sqrt{2\pi |z|}$ büyüklüğündedir ve büyüklüğünün $2^{-53}$ katı olan yuvarlama hatası yok olmaz.
 3. Döngü, $|z|/2^k \le 1/2$ olan ilk $k$ değerinde durur, dolayısıyla $|z| > 1/2$ için $2|z| \le 2^k < 4|z|$ olur. Her kare alma bağıl hatayı ikiye katlar, çünkü $(1 + \varepsilon)^2 \approx 1 + 2\varepsilon$. Böylece toplamın bağıl hatası yaklaşık $2^k$ ile çarpılır ve bu çarpan $2|z|$ ile $4|z|$ arasındadır. Hiçbir yöntem bundan çok daha iyisini yapamaz: $z$'yi $\delta$ bağıl hatasıyla yuvarlamak $e^z$'yi $|z| \delta$ bağıl miktarı kadar değiştirir.
 :::
 
@@ -173,7 +173,7 @@ dolayısıyla $|e^w - 1| \ge 0.7 |w| \ge |w|/2$. Yani $0 < |w| \le 1/2$ için $e
 ::: solution exr:cps-recentering-radius
 1. $|z - b| < |1 - b|$ için $\frac{1}{1 - z} = \frac{1}{(1 - b) - (z - b)} = \sum_{k \ge 0} \frac{(z - b)^k}{(1 - b)^{k+1}}$ olur ve kök testi gereğince yarıçap $|1 - b|$'dir. $|1 - b| \ge 1 - |b|$ olduğundan ve eşitlik ancak ve ancak $b$ negatif olmayan bir gerçek sayı ise sağlandığından, vaat edilen yarıçap ancak ve ancak $b \in [0, 1)$ ise gerçek yarıçapa eşittir.
 2. Katsayıları $0$ ve $1$ olduğundan serinin yarıçapı $1$'dir. $n \ge m$ için $\eta^{2^n} = 1$ olur, dolayısıyla $f(t\eta) = \sum_{n < m} (t\eta)^{2^n} + \sum_{n \ge m} t^{2^n}$. İlk toplam $m$ ile sınırlıdır, ikincisi $t \to 1$ iken sonsuza ıraksar. Şimdi $g$, $f$ serisinin $b = r\eta$ çevresindeki toplamı olsun ve yarıçapının $\rho > 1 - r$ olduğunu varsayın. @thm:cps-recentering gereğince $|z - b| < 1 - r$ üzerinde $g = f$ olur ve bu küme, $r \le t < 1$ için $t\eta$ noktalarını içerir. $\eta$ noktası $|z - b| < \rho$ diskindedir, dolayısıyla $f(t\eta) = g(t\eta) \to g(\eta)$ olur ve bu bir çelişkidir.
-3. @ex:cps-log-analytic içindeki $F$ serisinin katsayıları $(-1)^{n-1}/(n c^n)$'dir, dolayısıyla yarıçapı $|c|$'dir. $\operatorname{Re} c < 0$ olduğunda $c$'den kesime uzaklık $|\operatorname{Im} c| < |c|$ olur ve $F$ diski kesimi keser. $F$ toplamı süreklidir, oysa $\operatorname{Log}$ kesim boyunca sıçrar, dolayısıyla kesimin öbür yanında $F \ne \operatorname{Log}$. Orada $F$, $\operatorname{Log} + 2\pi i$ dalıdır; $c = -1 + \frac{i}{10}$ ve $z = -1 - \frac{i}{10}$ için $0.005 + 3.241 i$ verir.
+3. @ex:cps-log-analytic içindeki $F$ serisinin katsayıları $(-1)^{n-1}/(n c^n)$'dir, dolayısıyla yarıçapı $|c|$'dir. $\operatorname{Re} c < 0$ olduğunda $c$'den kesime uzaklık $|\operatorname{Im} c| < |c|$ olur ve $F$ diski kesimi keser. $F$ toplamı süreklidir, oysa $\operatorname{Log}$ kesimi geçerken sıçrar, dolayısıyla kesimin öbür yanında $F \ne \operatorname{Log}$. Orada $F$, $\operatorname{Log} + 2\pi i$ dalıdır; $c = -1 + \frac{i}{10}$ ve $z = -1 - \frac{i}{10}$ için $0.005 + 3.241 i$ verir.
 :::
 
 ::: solution exr:cps-fejer
@@ -182,7 +182,7 @@ $$ \sum_{k=1}^{p} \frac{w^k}{k} = \frac{W_p}{p} + \sum_{k=1}^{p-1} W_k \left( \f
 dolayısıyla modül en fazla $\frac{2}{|1 - w|} \left( \frac1p + 1 - \frac1p \right) = \frac{2}{|1 - w|}$ olur.
 2. $V_n(w) = \sum_{k=1}^{n} w^k/k - \sum_{k=1}^{n} w^{n+k}/k$. $p \le n$ için kısmi toplam $\sum_{k \le p} w^k/k$ olur ve madde 1 gereğince modülü en fazla $\min(H_n, 2/|1 - w|)$'dir. $1 \le q \le n$ için $p = n + q$ alınırsa kısmi toplam $L_n(w) - w^n \sum_{k \le q} w^k/k$ olur ve modülü en fazla $\min(2H_n, 4/|1 - w|)$'dir.
 3. Her katsayının modülü en fazla $\varepsilon_j/k \le 1$ olur, dolayısıyla yarıçap en az $1$'dir. $z^{m_j + 1}$ katsayısı $\varepsilon_j e^{-i\alpha_j}$'dir, modülü $1/j^2$'dir ve $(1/j^2)^{1/(m_j + 1)} \to 1$. Yani yarıçap $1$'dir. $|z| = 1$ ve $w_j = z e^{-i\alpha_j}$ olsun. Madde 2 gereğince bir kısmi toplamın tam ya da kısmi her $j$ bloğunun modülü en fazla $4\varepsilon_j/|1 - w_j|$'dir. Dolayısıyla Cauchy ölçütü gereğince $\sum_j \varepsilon_j/|1 - w_j| < \infty$ ise seri yakınsar. $z \ne 1$ için $|1 - w_j| = |e^{i\alpha_j} - z| \to |1 - z| > 0$ olur, dolayısıyla büyük $j$ için terimler en fazla bir sabit çarpı $1/j^2$ kadardır. $z = 1$ için $|1 - w_j| = 2\sin(\alpha_j/2) \ge 2\alpha_j/\pi$ olur, çünkü $[0, \pi/2]$ üzerinde $\sin x \ge 2x/\pi$. O zaman $\varepsilon_j/|1 - w_j| \le \frac{\pi}{2} j^{-3/2}$ olur ve bu terimler de toplanabilirdir.
-4. $z = e^{i\alpha_j}$ noktasında $w_j = 1$ olur. Serinin $m_j + 1$ ile $m_j + n_j$ arasındaki dereceli terimlerinin toplamı $\varepsilon_j H_{n_j} \ge \varepsilon_j \ln n_j \ge \varepsilon_j j^2 = 1$ eder. Yani kısmi toplamlar çember üzerinde düzgün Cauchy değildir.
+4. $z = e^{i\alpha_j}$ noktasında $w_j = 1$ olur. Serinin derecesi $m_j + 1$'den $m_j + n_j$'ye kadar olan terimlerinin toplamı $\varepsilon_j H_{n_j} \ge \varepsilon_j \ln n_j \ge \varepsilon_j j^2 = 1$ eder. Yani kısmi toplamlar çember üzerinde düzgün Cauchy değildir.
 :::
 
 ::: solution exr:cps-exp-unique

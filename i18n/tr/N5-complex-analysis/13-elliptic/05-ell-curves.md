@@ -75,7 +75,7 @@ ve @eq:ell-wp-second ile birlikte bu, $\wp(z)$'nin rasyonel bir fonksiyonudur. B
 $y^2 = 4x^3 - 4x + 4$ üzerinde kiriş çizimi. $P$ ve $Q$'dan geçen doğru eğriyi üçüncü bir $R$ noktasında keser. $R$'nin $x$-eksenine göre yansıması $P + Q$'dur.
 :::
 
-Bazı durumlar dikkat ister. $P = Q$ ise doğru $P$ noktasındaki teğettir. $Q$, $P$'nin yansıması ise doğru dikeydir ve üçüncü noktası $O$'dur, dolayısıyla $P + Q = O$ olur. $O$ noktası etkisiz elemandır ve $(x, y)$ noktasının tersi $(x, -y)$ noktasıdır.
+Bazı durumlar dikkat ister. $P = Q$ ise doğru $P$ noktasındaki teğettir. $Q$, $P$'nin yansıması ise doğru düşeydir ve üçüncü noktası $O$'dur, dolayısıyla $P + Q = O$ olur. $O$ noktası etkisiz elemandır ve $(x, y)$ noktasının tersi $(x, -y)$ noktasıdır.
 
 @prop:ell-torus-curve ve @thm:ell-addition ispatı gereğince kiriş çizimi şunu sağlar:
 $$ \Phi(z + w) = \Phi(z) + \Phi(w) . $$ {#eq:ell-group-law}

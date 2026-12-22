@@ -60,9 +60,9 @@ ve seri orada yerel düzgün yakınsar.
 $$ |F_M - F_N| \le |F_N| \, \Big| \prod_{n = N + 1}^{M} f_n - 1 \Big| \le e^{S} \big( e^{\sum_{n > N} \sup_K |g_n|} - 1 \big) \quad \text{şu küme üzerinde: } K . $$
 Demek ki $(F_N)$, $K$ üzerinde düzgün Cauchy'dir. $F$ limiti @thm:cif-weierstrass gereğince holomorftur.
 
-2. $a \in U$ olsun ve $U$ içinde $a$ merkezli kapalı bir $K$ diski alın. $\sum_{n \ge n_0} \sup_K |g_n| \le \frac{1}{2}$ olacak biçimde $n_0$ seçin. @thm:ent-product-convergence ispatı, $Q_N = \prod_{n = n_0}^{N} f_n$ çarpımının $K$ üzerinde $|Q| \ge 0.35$ olan bir $Q$ fonksiyonuna düzgün yakınsadığını gösterir. $K$'nin içinde $F = f_1 \cdots f_{n_0 - 1} \, Q$ olur ve $Q$'nun sıfırı yoktur. Dolayısıyla $a$ yakınındaki $F$'nin sıfırları ilk $n_0 - 1$ çarpanın sıfırlarıdır ve mertebeleri toplanır (@prop:cif-factor).
+2. $a \in U$ olsun ve $U$ içinde $a$ merkezli kapalı bir $K$ diski alın. $\sum_{n \ge n_0} \sup_K |g_n| \le \frac{1}{2}$ olacak biçimde $n_0$ seçin. @thm:ent-product-convergence ispatı, $Q_N = \prod_{n = n_0}^{N} f_n$ çarpımının $K$ üzerinde $|Q| \ge 0.35$ olan bir $Q$ fonksiyonuna düzgün yakınsadığını gösterir. $K$'nin iç kısmında $F = f_1 \cdots f_{n_0 - 1} \, Q$ olur ve $Q$'nun sıfırı yoktur. Dolayısıyla $F$'nin $a$ yakınındaki sıfırları ilk $n_0 - 1$ çarpanın sıfırlarıdır ve mertebeleri toplanır (@prop:cif-factor).
 
-3. $K$'nin içinde, $f_1, \dots, f_{n_0 - 1}$ çarpanlarının sıfırları dışında şu eşitlikler geçerlidir:
+3. $K$'nin iç kısmında, $f_1, \dots, f_{n_0 - 1}$ çarpanlarının sıfırları dışında şu eşitlikler geçerlidir:
 $$ \frac{F'}{F} = \sum_{n < n_0} \frac{f_n'}{f_n} + \frac{Q'}{Q} , \qquad \frac{Q_N'}{Q_N} = \sum_{n = n_0}^{N} \frac{f_n'}{f_n} . $$
 @thm:cif-weierstrass gereğince $Q_N' \to Q'$ yerel düzgün yakınsar. $|Q_N| \ge 0.35$ olduğundan $Q_N'/Q_N$ oranları $Q'/Q$'ya yerel düzgün yakınsar.
 :::

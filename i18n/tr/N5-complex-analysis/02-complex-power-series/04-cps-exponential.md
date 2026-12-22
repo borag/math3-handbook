@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N1, [[exponential-function|üstel fonksiyonu]] gerçek doğru üzerinde serisiyle tanımladı (@def:exp). Serinin yakınsaklık yarıçapı sonsuzdur, bu yüzden seri her karmaşık sayı için de yakınsar.
+N1, [[exponential-function|üstel fonksiyonu]] gerçek sayı doğrusu üzerinde serisiyle tanımladı (@def:exp). Serinin yakınsaklık yarıçapı sonsuzdur, bu yüzden seri her karmaşık sayı için de yakınsar.
 
 ::: definition def:cps-exp (Karmaşık üstel fonksiyon)
 Şu eşitlikle tanımlanan $\exp \colon \mathbb{C} \to \mathbb{C}$ fonksiyonuna **karmaşık üstel fonksiyon** (complex exponential function) denir:
@@ -16,9 +16,9 @@ $$ \exp z = e^z = \sum_{n=0}^{\infty} \frac{z^n}{n!} = 1 + z + \frac{z^2}{2} + \
 ::: lean def:cps-exp
 :::
 
-Gerçek doğru üzerinde karmaşık üstel fonksiyon gerçek olanla aynıdır. @thm:cps-holomorphic gereğince $\mathbb{C}$ üzerinde holomorftur ve türev serisi serinin kendisidir:
+Gerçek sayı doğrusu üzerinde karmaşık üstel fonksiyon gerçek olanla aynıdır. @thm:cps-holomorphic gereğince $\mathbb{C}$ üzerinde holomorftur ve türev serisi serinin kendisidir:
 $$ \frac{d}{dz} e^z = \sum_{n=1}^{\infty} \frac{n z^{n-1}}{n!} = \sum_{m=0}^{\infty} \frac{z^m}{m!} = e^z . $$
-Katsayılar gerçektir, bu yüzden bir kısmi toplamın $z$'deki eşleniği, kısmi toplamın $\bar z$'deki değeridir ve $\overline{e^z} = e^{\bar z}$ olur.
+Katsayılar gerçektir, bu yüzden bir kısmi toplamın $z$'deki değerinin eşleniği, kısmi toplamın $\bar z$'deki değeridir ve $\overline{e^z} = e^{\bar z}$ olur.
 
 ## Toplama kuralı
 
@@ -58,10 +58,10 @@ Sonra @eq:cps-euler, @thm:cps-exp-add teoreminden çıkar. $\cos^2 y + \sin^2 y 
 
 Böylece her $w \ne 0$ için, $w$'nin bir argümanı $\theta$ olmak üzere $w = |w| e^{i\theta}$ olur ve $e^{i\pi} = -1$ olur.
 
-@fig:cps-exp-grid, $e^z$'nin doğrulara ne yaptığını gösteriyor. Yatay bir $y = b$ doğrusu, $0$'dan çıkan ve $b$ açısını yapan ışına gider. Dikey bir $x = a$ doğrusu, yarıçapı $e^a$ olan çembere gider.
+@fig:cps-exp-grid, $e^z$'nin doğrulara ne yaptığını gösteriyor. Yatay bir $y = b$ doğrusu, $0$'dan çıkan ve $b$ açısını yapan ışına gider. Düşey bir $x = a$ doğrusu, yarıçapı $e^a$ olan çembere gider.
 
 ::: figure fig:cps-exp-grid {fig=n5-cps-exp-grid width=0.75}
-(a) Düzlemin bir ızgarası: $k = -3, \dots, 4$ için $y = k\pi/4$ doğruları ve $x = -1, -1/2, 0, 1/2, 1$ doğruları. (b) Bunların $e^z$ altındaki görüntüleri. Yatay doğrular $k\pi/4$ açılarındaki ışınlara, dikey doğrular ise $e^{-1} = 0.368$, $0.607$, $1$, $1.649$ ve $e = 2.718$ yarıçaplı çemberlere gider. Doğrular ve görüntüleri dik açıyla kesişir.
+(a) Düzlemin bir ızgarası: $k = -3, \dots, 4$ için $y = k\pi/4$ doğruları ve $x = -1, -1/2, 0, 1/2, 1$ doğruları. (b) Bunların $e^z$ altındaki görüntüleri. Yatay doğrular $k\pi/4$ açılarındaki ışınlara, düşey doğrular ise $e^{-1} = 0.368$, $0.607$, $1$, $1.649$ ve $e = 2.718$ yarıçaplı çemberlere gider. Doğrular ve görüntüleri dik açıyla kesişir.
 :::
 
 ## $2\pi i$ periyodu
@@ -106,7 +106,7 @@ $S = \{ z : -\pi < \operatorname{Im} z \le \pi \}$ olsun. Üstel fonksiyon $S$'y
 5. $w$'yi ve bağıl hatası için $(1 + \delta)^{2^k} - 1$ sınırını döndürün; burada $\delta$, toplamın bağıl hatasının sınırıdır
 :::
 
-$|u| \le 1/2$ için kuyruk, en çok $17$ terimden sonra $2^{-53}$ birim yuvarlama hatasının altına iner. Her kare alma bağıl hatayı iki katına çıkarır, bu yüzden hata yaklaşık $2^k < 4|z|$ kat büyür. @exr:cps-exp-compute, hiçbir yöntemin bundan çok daha iyi olamadığını gösterir.
+$|u| \le 1/2$ için kuyruk, en çok $17$ terimden sonra $2^{-53}$ birim yuvarlama hatasının altına iner. Her kare alma bağıl hatayı iki katına çıkarır, bu yüzden hata yaklaşık $2^k < 4|z|$ katına çıkar. @exr:cps-exp-compute, hiçbir yöntemin bundan çok daha iyi olamadığını gösterir.
 
 $z = 100i$ için program $8$ kez yarılar ve $14$ terim toplar; bağıl hata $1.1 \times 10^{-14}$ olur. Düz seri aynı sayı için $1.2 \times 10^{26}$ verir.
 

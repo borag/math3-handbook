@@ -24,12 +24,12 @@ Holomorflik her noktadaki bir özelliktir, bu yüzden bunu $U$ içindeki her $D$
 Bu, **Morera teoremi**dir (Morera's theorem). Goursat teoremiyle birlikte şunu söyler: sürekli bir fonksiyon, ancak ve ancak küçük üçgenler üzerindeki integralleri sıfırsa holomorftur. Karmaşık türevlenebilirlikten farklı olarak bu koşul integraller hakkındadır ve integraller limit altında iyi davranır.
 
 ::: example ex:cif-morera-line (Bir doğru önemli değildir)
-$f$, bir gerçek nokta çevresindeki $D$ diski üzerinde sürekli ve $D \setminus \mathbb{R}$ üzerinde holomorf olsun. O zaman $f$, $D$ üzerinde holomorftur. $T \subseteq D$, gerçek eksene değen bir kapalı üçgen olsun ve $T_\varepsilon^{\pm}$, $T$'nin $\pm \operatorname{Im} z \ge \varepsilon$ olan parçaları olsun. Her parça, $f$'nin holomorf olduğu dışbükey açık $D \cap \{ \pm \operatorname{Im} z > 0 \}$ kümesinin içinde bir dışbükey çokgendir, bu yüzden sınır integrali @thm:cint-cauchy-disc gereğince $0$'dır. $\varepsilon \to 0$ iken bu integraller, $f$'nin $T$ üzerindeki düzgün sürekliliği sayesinde, $T$'nin eksenin üstündeki ve altındaki parçaları üzerindeki integrallere yakınsar. Eksen boyunca iki yol birbirini götürdüğü için bunların toplamı $\oint_{\partial T} f$ olur. Böylece Morera teoremi uygulanır. Bölüm 8 bu olguyu yansıma ilkesi için kullanır.
+$f$, bir gerçek nokta çevresindeki $D$ diski üzerinde sürekli ve $D \setminus \mathbb{R}$ üzerinde holomorf olsun. O zaman $f$, $D$ üzerinde holomorftur. $T \subseteq D$, gerçek ekseni kesen bir kapalı üçgen olsun ve $T_\varepsilon^{\pm}$, $T$'nin $\pm \operatorname{Im} z \ge \varepsilon$ olan parçaları olsun. Her parça, $f$'nin holomorf olduğu dışbükey açık $D \cap \{ \pm \operatorname{Im} z > 0 \}$ kümesinin içinde bir dışbükey çokgendir, bu yüzden sınır integrali @thm:cint-cauchy-disc gereğince $0$'dır. $\varepsilon \to 0$ iken bu integraller, $f$'nin $T$ üzerindeki düzgün sürekliliği sayesinde, $T$'nin eksenin üstündeki ve altındaki parçaları üzerindeki integrallere yakınsar. Eksen boyunca iki yol birbirini götürdüğü için bunların toplamı $\oint_{\partial T} f$ olur. Böylece Morera teoremi uygulanır. Bölüm 8 bu olguyu yansıma ilkesi için kullanır.
 :::
 
 ## Yerel düzgün yakınsaklık
 
-Geometrik seri $\sum_n z^n$, $\mathbb{D}$ üzerinde $1/(1 - z)$'ye yakınsar ama düzgün yakınsamaz: her $n$ için $|z|^n / |1 - z|$ hatası $\mathbb{D}$ üzerinde sınırsızdır. $\rho < 1$ olan her daha küçük $\bar D(0, \rho)$ diski üzerinde hata en fazla $\rho^n/(1 - \rho)$'dur ve bu $0$'a yakınsar. @fig:cif-weierstrass bunu gerçek doğru parçası üzerinde gösterir. Bu türden yakınsaklık, holomorf fonksiyonlar için doğal olandır.
+Geometrik seri $\sum_n z^n$, $\mathbb{D}$ üzerinde $1/(1 - z)$'ye yakınsar ama düzgün yakınsamaz: her $n$ için $|z|^n / |1 - z|$ hatası $\mathbb{D}$ üzerinde sınırsızdır. $\rho < 1$ olan her daha küçük $\bar D(0, \rho)$ diski üzerinde hata en fazla $\rho^n/(1 - \rho)$'dur ve bu $0$'a yakınsar. @fig:cif-weierstrass bunu gerçek eksenin $[0, 1)$ parçası üzerinde gösterir. Bu türden yakınsaklık, holomorf fonksiyonlar için doğal olandır.
 
 ::: figure fig:cif-weierstrass {fig=n5-cif-weierstrass width=0.62}
 Geometrik serinin $1 + x + \dots + x^{n-1}$ kısmi toplamının $x \in [0, 1)$ için $x^n/(1 - x)$ hatası; $n = 4$, $8$ ve $16$ için. Gölgeli $[0, 0.8]$ kısmında en büyük hata $0.8^n/0.2$'dir ve bu $0$'a yakınsar. $1$ yakınında hata her $n$ için sınırsızdır.
@@ -61,7 +61,7 @@ Böylece $\bar D(a, \rho)$ üzerinde $f_n' \to f'$ düzgün yakınsar, dolayıs�
 ::: lean thm:cif-weierstrass
 :::
 
-Teoremin gerçek doğruda bir benzeri yoktur. N3'teki Weierstrass teoremine (@thm:sw-weierstrass) göre $[-1, 1]$ üzerinde $|x|$ fonksiyonu polinomların düzgün limitidir ve $0$'da türevi yoktur. Gerçek türevlenebilir fonksiyonların düzgün limitleri hiçbir yerde türevlenemez olabilir. Holomorf fonksiyonlarda ise limit bütün yapıyı korur.
+Teoremin gerçek sayı doğrusunda bir benzeri yoktur. N3'teki Weierstrass teoremine (@thm:sw-weierstrass) göre $[-1, 1]$ üzerinde $|x|$ fonksiyonu polinomların düzgün limitidir ve $0$'da türevi yoktur. Gerçek türevlenebilir fonksiyonların düzgün limitleri hiçbir yerde türevlenemez olabilir. Holomorf fonksiyonlarda ise limit bütün yapıyı korur.
 
 ::: corollary cor:cif-series (Holomorf fonksiyonların serileri)
 $f_n$ fonksiyonları $U$ üzerinde holomorf olsun ve $U$ içindeki her noktanın, $\sum_n \max_{\bar D} |f_n| < \infty$ olacak şekilde bir $\bar D \subseteq U$ kapalı diski olsun. O zaman $f = \sum_n f_n$, $U$ üzerinde holomorftur ve her $k$ için $f^{(k)} = \sum_n f_n^{(k)}$ olur.

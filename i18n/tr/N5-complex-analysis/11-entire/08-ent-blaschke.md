@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birim disk $\mathbb{D}$ üzerinde $\varphi_a(z) = \frac{z - a}{1 - \bar a z}$ [[disc-automorphism]], $z - a$ çarpanının rolünü oynar. Tek sıfırı $a$ noktasındadır ve çember üzerinde modülü $1$'dir. Bu tür çarpanların çarpımları, verilen sıfırlara sahip ve çember üzerinde modülü $1$ olan fonksiyonlar verir.
+Birim disk $\mathbb{D}$ üzerinde $\varphi_a(z) = \frac{z - a}{1 - \bar a z}$ [[disc-automorphism]], $z - a$ çarpanının rolünü oynar. Tek sıfırı $a$ noktasındadır ve çember üzerinde modülü $1$'dir. Bu tür çarpanların çarpımları, disk üzerinde, verilen sıfırlara sahip ve çember üzerinde modülü $1$ olan fonksiyonlar verir.
 
 ## Sonlu çarpımlar
 
@@ -41,7 +41,7 @@ $f/B$ ve $B/f$ oranları, @prop:cif-factor gereğince sıfırlarda kaldırılabi
 $B$'nin derecesi $n$ ve $|w| < 1$ olsun. $1$'e yakın $|z| = r$ çemberi üzerinde $|B| \to 1$ olduğundan $|B| > |w|$'dir. [[rouche-theorem]] (@thm:argp-rouche) gereğince $B - w$ ve $B$, $D(0, r)$ içinde aynı sayıda sıfıra sahiptir. Bu sayı, $1$'e yakın $r$ için $n$'dir.
 :::
 
-Demek ki sonlu Blaschke çarpımları, çembere kadar sürekli olan ve çemberi kendi üzerine gönderen, $\mathbb{D}$'yi $\mathbb{D}$ üzerine gönderen dönüşümlerdir. $n$ dereceli bir polinom $\mathbb{C}$'yi $\mathbb{C}$ üzerine $n$ katlı olarak gönderir; $n$ dereceli bir sonlu Blaschke çarpımı da $\mathbb{D}$ için aynısını yapar.
+Demek ki sonlu Blaschke çarpımları, $\mathbb{D}$'yi $\mathbb{D}$ üzerine gönderen, çembere kadar sürekli olan ve çemberi kendisine götüren dönüşümlerdir. $n$ dereceli bir polinom $\mathbb{C}$'yi $\mathbb{C}$ üzerine $n$ katlı olarak gönderir; $n$ dereceli bir sonlu Blaschke çarpımı da $\mathbb{D}$ için aynısını yapar.
 
 ## Sınırlı fonksiyonların sıfırları
 

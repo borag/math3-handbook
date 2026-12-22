@@ -60,10 +60,10 @@ Dolayısıyla $\Gamma$, $\mathbb{C}$ üzerinde bir [[meromorphic-function]] olur
 
 ## Gama fonksiyonunun resimleri
 
-@fig:gz-gamma-real içindeki resim, $\Gamma$ fonksiyonunu gerçek doğru üzerinde gösteriyor. İki kutup arasında işaret sabittir ve @eq:gz-gamma-shift eşitliğinden görüldüğü gibi bir aralıktan ötekine değişir. $x \to -\infty$ iken yerel ekstremum değerleri küçülür.
+@fig:gz-gamma-real içindeki resim, $\Gamma$ fonksiyonunu gerçek sayı doğrusu üzerinde gösteriyor. İki kutup arasında işaret sabittir ve @eq:gz-gamma-shift eşitliğinden görüldüğü gibi bir aralıktan ötekine değişir. $x \to -\infty$ iken yerel ekstremum değerleri küçülür.
 
 ::: figure fig:gz-gamma-real {fig=n5-gz-gamma-real width=0.52}
-Gerçek doğru üzerinde gama fonksiyonu ve $0, -1, -2, -3, -4$ noktalarındaki kutuplar (kesikli). İki kutup arasında grafiğin tek bir yerel ekstremum noktası vardır: $(-0.504, -3.545)$, $(-1.573, 2.302)$, $(-2.611, -0.888)$ ve $(-3.635, 0.245)$. Pozitif eksende minimum $(1.462, 0.886)$ noktasıdır.
+Gerçek sayı doğrusu üzerinde gama fonksiyonu ve $0, -1, -2, -3, -4$ noktalarındaki kutuplar (kesikli). İki kutup arasında grafiğin tek bir yerel ekstremum noktası vardır: $(-0.504, -3.545)$, $(-1.573, 2.302)$, $(-2.611, -0.888)$ ve $(-3.635, 0.245)$. Pozitif eksende minimum $(1.462, 0.886)$ noktasıdır.
 :::
 
 Karmaşık düzlemde $|\Gamma|$, kutuplar yakınında büyüktür ve gerçek eksenden uzakta küçüktür. @eq:gz-euler-integral gereğince $x > 0$ için $|\Gamma(x + iy)| \le \Gamma(x)$ olur. @fig:gz-gamma-modulus içindeki resim, $|\Gamma|$ fonksiyonunun seviye eğrilerini gösteriyor.

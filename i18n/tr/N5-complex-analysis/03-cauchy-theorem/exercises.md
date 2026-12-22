@@ -94,7 +94,7 @@ $f$, $U$ açık kümesi üzerinde holomorf olsun ve $Q \subseteq U$, kenarları 
 ::: exercise exr:cint-primitive-rectangles {level=3}
 $f$, $D = D(c, R)$ diski üzerinde sürekli olsun ve kenarları eksenlere paralel, $D$ içindeki her $Q$ dikdörtgeni için $\oint_{\partial Q} f = 0$ olsun.
 
-1. $z \in D$ için $\sigma_z$, $c$ noktasından önce yatay olarak $\operatorname{Re} z + i \operatorname{Im} c$ noktasına, sonra dikey olarak $z$ noktasına giden yol olsun. $\sigma_z$ yolunun $D$ içinde kaldığını gösterin ve $F(z) = \int_{\sigma_z} f$ tanımını yapın.
+1. $z \in D$ için $\sigma_z$, $c$ noktasından önce yatay olarak $\operatorname{Re} z + i \operatorname{Im} c$ noktasına, sonra düşey olarak $z$ noktasına giden yol olsun. $\sigma_z$ yolunun $D$ içinde kaldığını gösterin ve $F(z) = \int_{\sigma_z} f$ tanımını yapın.
 2. Küçük gerçek $h$ ve küçük saf sanal $h$ için $F(z + h) - F(z) = \int_{[z, z + h]} f$ olduğunu gösterin.
 3. $\partial F/\partial x = f$ ve $\partial F/\partial y = i f$ olduğunu, ayrıca Cauchy-Riemann denklemleriyle (@thm:hol-cr-sufficient) $F$ fonksiyonunun holomorf ve $F' = f$ olduğunu çıkarın.
 :::
@@ -116,7 +116,7 @@ $U$ basit bağlantılı bir bölge ve $f$, $U$ üzerinde sıfırı olmayan holom
 :::
 
 ::: exercise exr:cint-fresnel {level=3}
-$e^{-z^2}$ fonksiyonunu $\{ re^{i\theta} : 0 \le r \le R, \ 0 \le \theta \le \frac{\pi}{4} \}$ daire diliminin sınırı boyunca integralini alın.
+$e^{-z^2}$ fonksiyonunun $\{ re^{i\theta} : 0 \le r \le R, \ 0 \le \theta \le \frac{\pi}{4} \}$ daire diliminin sınırı boyunca integralini alın.
 
 1. $[0, \frac{\pi}{4}]$ üzerinde $\cos 2\theta \ge 1 - \frac{4\theta}{\pi}$ eşitsizliğini ve uzunluk kestiriminden daha keskin bir sınırı kullanarak, yay üzerindeki integralin $R \to \infty$ iken $0$'a yakınsadığını gösterin.
 2. $\int_0^\infty e^{-i t^2} \, dt = \frac{\sqrt{\pi}}{2} e^{-i\pi/4}$ olduğunu çıkarın.
@@ -128,7 +128,7 @@ Bu alıştırma, @thm:cint-general için Dixon'ın ispatını izler. $f$, $U$ ü
 
 1. $z \ne w$ için $g(z, w) = \frac{f(z) - f(w)}{z - w}$ ve $g(w, w) = f'(w)$ olsun. $g$ fonksiyonunun $U \times U$ üzerinde sürekli olduğunu gösterin.
 2. $V = \{ w \notin \Gamma^* : n(\Gamma, w) = 0 \}$ olsun. $w \in U$ için $h(w) = \oint_\Gamma g(z, w) \, dz$ ve $w \in V$ için $h(w) = \oint_\Gamma \frac{f(z)}{z - w} \, dz$ tanımlayın. İki formülün $U \cap V$ üzerinde uyuştuğunu ve $U \cup V = \mathbb{C}$ olduğunu gösterin.
-3. $h$ fonksiyonunun tam olduğunu ve sonsuzda $0$'a yakınsadığını, böylece Liouville teoremi gereğince $h = 0$ olduğunu gösterin. $n(\Gamma, w) f(w) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(z)}{z - w} \, dz$ integral formülünü çıkarın, sonra bunu $(z - w) f(z)$ fonksiyonuna uygulayarak @eq:cint-general sonucuna ulaşın.
+3. $h$ fonksiyonunun tam fonksiyon olduğunu ve sonsuzda $0$'a yakınsadığını, böylece Liouville teoremi gereğince $h = 0$ olduğunu gösterin. $n(\Gamma, w) f(w) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(z)}{z - w} \, dz$ integral formülünü çıkarın, sonra bunu $(z - w) f(z)$ fonksiyonuna uygulayarak @eq:cint-general sonucuna ulaşın.
 :::
 
 ::: exercise exr:cint-pringsheim {level=4 source=goursat1900}

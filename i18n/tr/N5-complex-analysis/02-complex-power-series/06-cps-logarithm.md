@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gerçek doğruda üstel fonksiyon birebirdir ve tersi [[natural-logarithm|doğal logaritma]] olan $\ln$ fonksiyonudur (@def:log). Karmaşık üstel fonksiyon, @thm:cps-exp-periodic gereğince birebir değildir, bu yüzden $e^w = z$ denkleminin birçok çözümü vardır. $z \ne 0$ için $z = |z| e^{i\theta}$ yazın; burada $\theta$, $z$'nin bir argümanıdır. O zaman
+Gerçek sayı doğrusunda üstel fonksiyon birebirdir ve tersi [[natural-logarithm|doğal logaritma]] olan $\ln$ fonksiyonudur (@def:log). Karmaşık üstel fonksiyon, @thm:cps-exp-periodic gereğince birebir değildir, bu yüzden $e^w = z$ denkleminin birçok çözümü vardır. $z \ne 0$ için $z = |z| e^{i\theta}$ yazın; burada $\theta$, $z$'nin bir argümanıdır. O zaman
 $$ e^w = z \iff w = \ln |z| + i(\theta + 2\pi k) \text{ şu tam sayılardan biri için: } k . $$ {#eq:cps-all-logs}
 Gerçekten de $e^w = z$, $e^{\operatorname{Re} w} = |z|$ demektir ve $\operatorname{Im} w$, $z$'nin bir argümanıdır. Bu sayılar $z$'nin logaritmalarıdır. Bir düşey doğru üzerinde, birbirinden $2\pi$ uzaklıkta dururlar. $0$ sayısının logaritması yoktur. Bir fonksiyon elde etmek için her $z$ için bir logaritma seçmeliyiz ve seçimin sürekli olmasını isteriz.
 
@@ -23,7 +23,7 @@ $U \subseteq \mathbb{C} \setminus \{0\}$ açık bir küme olsun. Her $z \in U$ i
 $L$, açık bir $U$ kümesi üzerinde logaritmanın bir dalı olsun.
 
 1. $L$ fonksiyonu $U$ üzerinde holomorftur ve $L'(z) = 1/z$ olur.
-2. $U$ bir bölgeyse ve $L_1$, $U$ üzerinde başka bir dal ise, bir $k$ tam sayısı için $L_1 = L + 2\pi i k$ olur.
+2. $U$ bir bölgeyse ve $L_1$, $U$ üzerinde başka bir dal ise, tek bir $k$ tam sayısı için $L_1 = L + 2\pi i k$ olur.
 :::
 
 ::: proof
@@ -64,7 +64,7 @@ Başka kesimler başka dallar verir. Gerçek bir $\alpha$ için $\arg_\alpha z$,
 @fig:cps-log-branch, $t$, $0$'dan $2\pi$'ye giderken $e^{it}$ noktasının argümanını sürekli olarak izler. Argüman $0$'da başlar ve $2\pi$'de biter, oysa nokta $1$'e geri dönmüştür. Sürekli bir logaritmanın ilk değerine geri dönmesi gerekirdi. İspat bu resmi bir akıl yürütmeye çevirir.
 
 ::: figure fig:cps-log-branch {fig=n5-cps-log-branch width=0.65}
-Birim çemberin $e^{it}$ noktasının argümanı, $0 \le t \le 2\pi$ için. Sürekli izlendiğinde $t$ olur ve bir turdan sonra $2\pi = 6.283$ kazanır (mürekkep). Esas argüman $\operatorname{Arg} e^{it}$ (seri 1) $t = \pi$'ye kadar onunla aynıdır, sonra $2\pi$ aşağı sıçrar.
+Birim çemberin $e^{it}$ noktasının argümanı, $0 \le t \le 2\pi$ için. Sürekli izlendiğinde $t$ olur ve bir turdan sonra $2\pi = 6.283$ kazanır (mürekkep rengi). Esas argüman $\operatorname{Arg} e^{it}$ (kesikli) $t = \pi$'ye kadar onunla aynıdır, sonra $2\pi$ aşağı sıçrar.
 :::
 
 ::: proposition prop:cps-no-global-log (Delinmiş düzlemde logaritma yoktur)

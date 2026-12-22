@@ -66,7 +66,7 @@ Böylece karmaşık sayıların her dizisinin, $\hat{\mathbb{C}}$ içinde bir ka
 
 ## Çemberler çemberlere gider
 
-$S$ üzerindeki bir çember, $S$'nin $0$ merkezine uzaklığı $1$'den küçük olan bir düzlemle kesişimidir. $\mathbb{C}$ içindeki doğruları $\infty$'dan geçen çemberler olarak sayarız; böylece bir $L$ doğrusu $L \cup \{\infty\}$ kümesini temsil eder. @fig:hol-sphere-circles düzlemin bir doğrusunu ve bir çemberini, görüntüleriyle birlikte $S$ üzerinde gösteriyor.
+$S$ üzerindeki bir çember, $S$'nin $0$ merkezine uzaklığı $1$'den küçük olan bir düzlemle kesişimidir. $\mathbb{C}$ içindeki doğruları $\infty$'dan geçen çemberler olarak sayarız; böylece bir $L$ doğrusu $L \cup \{\infty\}$ kümesini temsil eder. @fig:hol-sphere-circles düzlemin bir doğrusunu ve bir çemberini, $S$ üzerindeki görüntüleriyle birlikte gösteriyor.
 
 ::: figure fig:hol-sphere-circles {fig=n5-hol-sphere-circles width=0.6}
 $X_3 = 0$ düzleminin üstündeki $S$ küresi. $x = \tfrac12$ doğrusu, $S$ üzerinde $N$'den geçen bir çembere gider. Bu çember $X_1 + X_3/2 = \tfrac12$ düzlemi üzerindedir. $|z - \tfrac32| = \tfrac12$ çemberi, $N$'den geçmeyen bir çembere gider. Kürenin arkasında kalan parçalar kesikli çizilmiştir.

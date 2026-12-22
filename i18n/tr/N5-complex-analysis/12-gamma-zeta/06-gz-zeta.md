@@ -31,7 +31,7 @@ burada $p$, asalları artan sırayla dolaşır. Ayrıca $\operatorname{Re} s > 1
 :::
 
 ::: proof
-Bir $p$ asalı için $|p^{-s}| < 1$ olur ve geometrik seri $\frac{1}{1 - p^{-s}} = \sum_{k \ge 0} p^{-ks}$ verir. $p \le N$ olan asallar için bu mutlak yakınsak serileri çarpın. Bir terim çarpımı $(p_1^{k_1} \cdots p_r^{k_r})^{-s}$ biçimindedir ve [[fundamental-theorem-of-arithmetic]] gereğince asal çarpanlarının hepsi en çok $N$ olan her tam sayı yalnızca bir kez ortaya çıkar. Böylece şu eşitlik elde edilir:
+Bir $p$ asalı için $|p^{-s}| < 1$ olur ve geometrik seri $\frac{1}{1 - p^{-s}} = \sum_{k \ge 0} p^{-ks}$ verir. $p \le N$ olan asallar için bu mutlak yakınsak serileri çarpın. Bir terim çarpımı $(p_1^{k_1} \cdots p_r^{k_r})^{-s}$ biçimindedir ve [[fundamental-theorem-of-arithmetic]] gereğince asal çarpanlarının hepsi en çok $N$ olan her tam sayı tam olarak bir kez ortaya çıkar. Böylece şu eşitlik elde edilir:
 $$ \prod_{p \le N} \frac{1}{1 - p^{-s}} = \sum_{n \in S_N} \frac{1}{n^s} , $$
 burada $S_N$, bütün asal çarpanları en çok $N$ olan $n \ge 1$ tam sayılarının kümesidir. Her $n \le N$ sayısı $S_N$ içindedir. Bu yüzden $\zeta(s)$ ile fark en çok $\sum_{n > N} n^{-\sigma}$ kadardır ve bu toplam $0$'a yakınsar.
 

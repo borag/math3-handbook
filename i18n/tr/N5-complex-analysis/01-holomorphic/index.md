@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - düzlemi bir metrik uzay olarak kullanmak, bölgeleri tanımak ve bir bölgenin noktalarını çokgensel yollarla birleştirmek;
 - stereografik izdüşümü ve kiriş uzaklığını hesaplamak ve çemberleri ile doğruları küre üzerinde çemberlere götürdüğünü ispatlamak;
 - bir fonksiyonun nerede karmaşık türevlenebilir olduğuna Cauchy-Riemann denklemleriyle ya da $\partial / \partial \bar z$ Wirtinger türeviyle karar vermek;
-- türevi sıfır, modülü sabit ya da gerçek kısmı sabit olan bir bölgedeki holomorf fonksiyonun sabit olduğunu ispatlamak;
+- bir bölgede holomorf olan ve türevi sıfır, modülü sabit ya da gerçek kısmı sabit olan bir fonksiyonun sabit olduğunu ispatlamak;
 - bir holomorf fonksiyonun ızgara görüntülerini ve seviye eğrilerini bir programla çizmek ve eğrilerin neden dik açıyla kesiştiğini açıklamak.
 
 ## Ön koşullar

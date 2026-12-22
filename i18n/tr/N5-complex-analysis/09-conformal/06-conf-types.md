@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir Möbius dönüşümü üç noktayla belirlenir ve üç sabit noktası olan tek dönüşüm özdeşlik dönüşümüdür. Bu yüzden diğer her Möbius dönüşümünün $\hat{\mathbb{C}}$ içinde bir ya da iki sabit noktası vardır ve dönüşümün nasıl göründüğünü bu sabit noktalar belirler.
+Bir Möbius dönüşümü üç noktayla belirlenir ve üç sabit noktası olan tek dönüşüm birim dönüşümdür. Bu yüzden diğer her Möbius dönüşümünün $\hat{\mathbb{C}}$ içinde bir ya da iki sabit noktası vardır ve dönüşümün nasıl göründüğünü bu sabit noktalar belirler.
 
 ## Sabit noktalar
 
-$T(z) = \frac{az + b}{cz + d}$ olsun, $ad - bc = 1$ olsun ve $T$ özdeşlik dönüşümü olmasın. $z \in \mathbb{C}$ noktası, $cz^2 + (d - a) z - b = 0$ olduğunda sabittir. $c \ne 0$ ise bu ikinci dereceden denklemin çözümleri şunlardır:
+$T(z) = \frac{az + b}{cz + d}$ olsun, $ad - bc = 1$ olsun ve $T$ birim dönüşüm olmasın. $z \in \mathbb{C}$ noktası, $cz^2 + (d - a) z - b = 0$ olduğunda sabittir. $c \ne 0$ ise bu ikinci dereceden denklemin çözümleri şunlardır:
 $$ z = \frac{a - d \pm \sqrt{(a + d)^2 - 4}}{2c} , $$ {#eq:conf-fixed-points}
 Bu durumda $\infty$ sabit değildir. $c = 0$ ise $\infty$ sabittir ve $a \ne d$ olduğunda $T(z) = \frac{a}{d} z + \frac{b}{d}$ dönüşümünün bir sabit noktası daha vardır. Her iki durumda da $(a + d)^2 = 4$ olduğunda $T$'nin tek bir sabit noktası, aksi hâlde iki sabit noktası vardır. $\tau = a + d$ sayısı matrisin [[trace|izidir]]. Bu sayı işaret farkıyla belirlidir, bu yüzden $\tau^2$ yalnızca $T$'ye bağlıdır.
 
@@ -22,12 +22,12 @@ $k$ sayısı $T$'nin $p$ noktasındaki çarpanıdır. $T$'nin $\mathbb{C}$ için
 $$ \frac{1}{T(z) - p} = \frac{1}{z - p} + \beta . $$ {#eq:conf-normal-one}
 Bir sabit nokta $\infty$ ise bu dönüşümlerin yerine $S(z) = z - p$ kullanırız.
 
-İz, çarpanı sabit noktalar olmadan bulur. $w \mapsto k w$ dönüşümünün matrisi, determinantı $1$ olan $\operatorname{diag}(\sqrt k, 1/\sqrt k)$ matrisidir. Eşlenik alma bir matrisin izini değiştirmez, bu yüzden şu eşitlik sağlanır:
+İz, çarpanı sabit noktalar olmadan bulur. $w \mapsto k w$ dönüşümünün matrisi, determinantı $1$ olan $\operatorname{diag}(\sqrt k, 1/\sqrt k)$ matrisidir. Benzer matrislerin izleri eşittir, bu yüzden şu eşitlik sağlanır:
 $$ \tau^2 = \Big( \sqrt k + \frac{1}{\sqrt k} \Big)^2 = k + 2 + \frac1k . $$ {#eq:conf-trace-multiplier}
 Bu denklemin $k$ için iki çözümü $k$ ve $\frac1k$'dır. Bunlar $p$ ve $q$ noktalarındaki çarpanlardır.
 
 ::: theorem thm:conf-types (Möbius dönüşümlerinin türleri)
-$T$, determinantı $1$ ve izi $\tau$ olan bir matrisle verilen, özdeşlik dönüşümünden farklı bir Möbius dönüşümü olsun. O zaman $T$ aşağıdaki türlerden yalnızca birindendir.
+$T$, determinantı $1$ ve izi $\tau$ olan bir matrisle verilen, birim dönüşümden farklı bir Möbius dönüşümü olsun. O zaman $T$ aşağıdaki türlerden tam olarak birindendir.
 
 1. Parabolik: $\tau^2 = 4$. O zaman $T$'nin bir sabit noktası vardır ve $T$ bir ötelemeyle eşleniktir.
 2. Eliptik: $\tau^2$ gerçektir ve $0 \le \tau^2 < 4$. O zaman çarpan $0 < \alpha < 2\pi$ olmak üzere $k = e^{i\alpha}$ olur ve $T$ bir dönmeyle eşleniktir.

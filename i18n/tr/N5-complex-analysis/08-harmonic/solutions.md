@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:harm-conjugates
-1. $e^z = e^x \cos y + i e^x \sin y$ fonksiyonu tamdır, bu yüzden $v = e^x \sin y$ bir harmonik eşleniktir.
+1. $e^z = e^x \cos y + i e^x \sin y$ tam fonksiyondur, bu yüzden $v = e^x \sin y$ bir harmonik eşleniktir.
 2. Hayır. $x^2 + y^2$ fonksiyonunun [[laplacian]] değeri $4$'tür, yani fonksiyon harmonik değildir. Holomorf bir fonksiyonun gerçek kısmı ise harmoniktir.
 3. $w = (z - 1)/(z + 1)$ olsun. Gerçek bir $w = t \le 0$ değeri $z = (1 + t)/(1 - t) \in (-1, 1]$ verir ve $z = -1$ kümede değildir. Bu yüzden $\mathbb{C} \setminus [-1, 1]$ üzerinde $w$ değeri $(-\infty, 0]$ içinde değildir ve $\operatorname{Log} w$ orada holomorftur. Gerçek kısmı verilen fonksiyondur ve $\operatorname{Arg} w$ bir harmonik eşleniktir.
 :::

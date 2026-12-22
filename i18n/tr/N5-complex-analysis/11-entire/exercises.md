@@ -115,12 +115,12 @@ Bu seri, @thm:ent-mittag-leffler teoremindeki $q_n$ polinomlarından hangilerini
 :::
 
 ::: exercise exr:ent-hadamard-borel {level=4 source=titchmarsh1939}
-Bu alıştırma, Titchmarsh'ın kitabındaki @thm:ent-hadamard teoreminin ispatının taslağını verir.
+Bu alıştırma, @thm:ent-hadamard teoreminin Titchmarsh'ın kitabındaki ispatının taslağını verir.
 
 1. Borel ile Carathéodory'nin lemmasını ispatlayın. $g$, $\bar D(0, R)$ kümesinin bir komşuluğunda holomorf olsun ve $A(R) = \max_{|z| = R} \operatorname{Re} g(z)$ olsun. O zaman $r < R$ için şu eşitsizlik geçerlidir:
 $$ \max_{|z| = r} |g(z)| \le \frac{2r}{R - r} A(R) + \frac{R + r}{R - r} |g(0)| . $$
 İpucu: @prop:harm-schwarz-formula önermesini uygulayın ya da $g(0) = 0$ iken $(g - g(0)) / (2A - g)$ fonksiyonuna Schwarz lemmasını uygulayın.
-2. $P$, mertebesi $\rho$ olan bir tam fonksiyonun sıfırlarının kanonik çarpımı olsun. sonsuza ıraksayan bir $r$ yarıçap dizisi üzerinde, $|z| = r$ için $\log |P(z)| \ge -|z|^{\rho + \varepsilon}$ olduğunu gösterin.
+2. $P$, mertebesi $\rho$ olan bir tam fonksiyonun sıfırlarının kanonik çarpımı olsun. Sonsuza ıraksayan bir $r$ yarıçap dizisi üzerinde, $|z| = r$ için $\log |P(z)| \ge -|z|^{\rho + \varepsilon}$ olduğunu gösterin.
 3. Madde 1'i $g = \log(f/P)$ fonksiyonuna uygulayarak bu çemberler üzerinde $|g(z)| \le C r^{\rho + \varepsilon}$ olduğunu gösterin ve Cauchy kestirimleriyle sonuçlandırın.
 :::
 

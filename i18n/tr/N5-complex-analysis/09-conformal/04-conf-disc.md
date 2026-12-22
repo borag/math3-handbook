@@ -62,7 +62,7 @@ $\mathbb{D}$'yi $\mathbb{D}$'nin üzerine taşıyan bir konform dönüşüme **d
 ::: lean def:conf-disc-automorphism
 :::
 
-Sonraki kısım, diskin her otomorfizmasının bir $\theta$ ve $a$ için $e^{i\theta} \varphi_a$ olduğunu ispatlar (@thm:conf-disc-automorphisms). Yani otomorfizmalar her noktayı her başka noktaya taşır: $\varphi_{-b} \circ \varphi_a$, $a$'yı $b$'ye gönderir. @fig:conf-disc-automorphism, $\varphi_a$'nın diski nasıl hareket ettirdiğini gösteriyor. $a$'ya yakın noktalar $0$'a gider ve yayılır, öbür taraftaki noktalar ise çembere yaklaşır.
+Sonraki kısım, diskin her otomorfizmasının bir $\theta$ ve $a$ için $e^{i\theta} \varphi_a$ olduğunu ispatlar (@thm:conf-disc-automorphisms). Yani herhangi bir noktayı herhangi bir başka noktaya taşıyan bir otomorfizma vardır: $\varphi_{-b} \circ \varphi_a$, $a$'yı $b$'ye gönderir. @fig:conf-disc-automorphism, $\varphi_a$'nın diski nasıl hareket ettirdiğini gösteriyor. $a$'ya yakın noktalar $0$'a gider ve yayılır, öbür taraftaki noktalar ise çembere yaklaşır.
 
 ::: figure fig:conf-disc-automorphism {fig=n5-conf-disc-automorphism width=0.66 panels=2}
 (a) $\mathbb{D}$ içinde $|z| = 0.2, 0.4, 0.6, 0.8$ çemberleri ve on iki yarıçap. (b) Bunların $a = 0.5$ için $\varphi_a$ altındaki görüntüleri. Çemberler çemberlere, yarıçaplar ise $\varphi_a(0) = -0.5$ ve $\varphi_a(\infty) = -\frac{1}{\bar a} = -2$ noktalarından geçen çember yaylarına gider.

@@ -24,7 +24,7 @@ $U_0$, $U$'nun $\Gamma^*$ ile kesişen bileşenlerinin birleşimi olsun. $U_0$ a
 
 @thm:argp-rouche teoremine **Rouché teoremi** (Rouché's theorem) deriz. Teorem çoğu zaman $g = f + h$ ile ifade edilir: eğri üzerinde $|h| < |f|$ ise $f + h$ fonksiyonunun içeride $f$ kadar sıfırı vardır. $h$ fonksiyonu, sayımı değiştiremeyecek kadar küçük bir pertürbasyondur.
 
-Bunu $0$ noktasındaki bir direğin çevresinde yapılan bir yürüyüş olarak düşünebilirsiniz. Bir adam $f(\gamma)$ boyunca yürür, köpeği ise $g(\gamma)$ boyunca yürür. Köpeğin tasması her zaman adamdan direğe olan uzaklıktan kısadır. O zaman köpek direğin çevresini adam kadar dolanır. @fig:argp-rouche böyle bir yürüyüşü gösteriyor.
+Bunu $0$ noktasındaki bir direğin çevresinde yapılan bir yürüyüş olarak düşünebilirsiniz. Bir adam $f(\gamma)$ boyunca yürür, köpeği ise $g(\gamma)$ boyunca yürür. Köpeğin tasması her zaman adamdan direğe olan uzaklıktan kısadır. O zaman köpek direğin çevresinde adamla aynı sayıda dolanır. @fig:argp-rouche böyle bir yürüyüşü gösteriyor.
 
 ::: figure fig:argp-rouche {fig=n5-argp-rouche width=0.5}
 Birim çemberin $f(z) = z^3 - 3z/10$ (adam) ve $g(z) = f(z) + 7/20 + z/4$ (köpek) altındaki görüntüleri. $f(z)$'den $g(z)$'ye giden tasma $40$ noktada çizilmiştir. Çember üzerinde $|f| \ge 7/10$ ve tasma en fazla $3/5$ uzunluğundadır, bu yüzden $0$'dan hiç geçmez. İki eğri de $0$ çevresinde üç kez dolanır.
@@ -61,5 +61,5 @@ Küçük bir değişiklikle çift katlı bir sıfır iki basit sıfıra ayrılab
 ::: check chk:argp-rouche
 1. $z^4 + 6z + 3$ polinomunun birim diskte bir, $D(0, 2)$ içinde dört sıfırı olduğunu gösterin.
 2. $z^6 - 5z^4 + z - 1$ polinomunun birim diskte kaç sıfırı vardır?
-3. Birim çember üzerinde, $f(z) = z$ ve $g(z) = 2z$ için @eq:argp-rouche geçerli midir? $f$ ile $g$'nin rolleri değiştirilince geçerli midir?
+3. Birim çember üzerinde, $f(z) = z$ ve $g(z) = 2z$ için @eq:argp-rouche geçerli midir? $f$ ile $g$'nin rolleri yer değiştirince geçerli midir?
 :::

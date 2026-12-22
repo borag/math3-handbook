@@ -19,7 +19,7 @@ $(\omega_1, \omega_2)$ ikilisi $\Lambda$'nın bir tabanıdır.
 ::: lean def:ell-lattice
 :::
 
-Bir kafes, $\mathbb{C}$ toplamsal grubunun bir alt grubudur. $\omega_2 / \omega_1$ üzerindeki koşul, noktaları gerçek doğru üzerinde duran ve $0$'a istenildiği kadar yaklaşan $\mathbb{Z} + \mathbb{Z} \sqrt2$ gibi kümeleri dışarıda bırakır. Şu gösterimleri kullanıyoruz:
+Bir kafes, $\mathbb{C}$ toplamsal grubunun bir alt grubudur. $\omega_2 / \omega_1$ üzerindeki koşul, noktaları gerçek sayı doğrusu üzerinde duran ve $0$'a istenildiği kadar yaklaşan $\mathbb{Z} + \mathbb{Z} \sqrt2$ gibi kümeleri dışarıda bırakır. Şu gösterimleri kullanıyoruz:
 $$ A = |\operatorname{Im}(\bar\omega_1 \omega_2)| , \qquad h = \frac{A}{\max(|\omega_1|, |\omega_2|)} . $$ {#eq:ell-height}
 $A$ sayısı, kenarları $\omega_1$ ve $\omega_2$ olan paralelkenarın alanıdır ve bağımsızlık nedeniyle $A > 0$'dır.
 
@@ -55,7 +55,7 @@ Bir tabanın iki periyodu olan $\omega_1$ ve $\omega_2$'yi denetlemek yeterlidir
 ## Temel paralelkenarlar
 
 ::: definition def:ell-fundamental-parallelogram (Temel paralelkenar)
-$(\omega_1, \omega_2)$, $\Lambda$'nın bir tabanı ve $a \in \mathbb{C}$ olsun. köşesi $a$ olan **temel paralelkenar** (fundamental parallelogram) şudur:
+$(\omega_1, \omega_2)$, $\Lambda$'nın bir tabanı ve $a \in \mathbb{C}$ olsun. Köşesi $a$ olan **temel paralelkenar** (fundamental parallelogram) şudur:
 $$ P_a = \{ a + s \omega_1 + t \omega_2 : 0 \le s < 1 , \ 0 \le t < 1 \} . $$ {#eq:ell-parallelogram}
 :::
 

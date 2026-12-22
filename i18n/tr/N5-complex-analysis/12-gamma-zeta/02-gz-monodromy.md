@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Uçları sabit yollar
 
-$a$ noktasından $b$ noktasına giden $\gamma_0, \gamma_1 \colon [0, 1] \to U$ yolları, $H(s, 0) = \gamma_0(s)$, $H(s, 1) = \gamma_1(s)$, $H(0, t) = a$ ve $H(1, t) = b$ olacak biçimde sürekli bir $H \colon [0, 1] \times [0, 1] \to U$ dönüşümü varsa $U$ içinde *uçları sabit homotopiktir*. Bu durumda her $\gamma_t = H(\cdot, t)$, $U$ içinde $a$'dan $b$'ye giden bir yoldur. @def:cint-homotopy içindeki kapalı eğriler başlangıç noktalarını oynatır, bu yollar ise oynatmaz. Basit bağlantılı bir bölgede (@def:cint-simply-connected) uçları aynı olan her iki yol, uçları sabit homotopiktir. $\gamma_0$ yolunun ardından $\gamma_1$ yolunun tersi bir kapalı eğridir ve bu eğrinin bir sıfıra homotopisi, böyle bir $H$ dönüşümüne çevrilebilir.
+$a$ noktasından $b$ noktasına giden $\gamma_0, \gamma_1 \colon [0, 1] \to U$ yolları, $H(s, 0) = \gamma_0(s)$, $H(s, 1) = \gamma_1(s)$, $H(0, t) = a$ ve $H(1, t) = b$ olacak biçimde sürekli bir $H \colon [0, 1] \times [0, 1] \to U$ dönüşümü varsa $U$ içinde *uçları sabit homotopiktir*. Bu durumda her $\gamma_t = H(\cdot, t)$, $U$ içinde $a$'dan $b$'ye giden bir yoldur. @def:cint-homotopy içindeki kapalı eğriler başlangıç noktalarını oynatır, bu yollar ise oynatmaz. Basit bağlantılı bir bölgede (@def:cint-simply-connected) uçları aynı olan herhangi iki yol, uçları sabit homotopiktir. $\gamma_0$ yolunun ardından $\gamma_1$ yolunun tersi bir kapalı eğridir ve bu eğrinin sabit bir eğriye homotopisi, böyle bir $H$ dönüşümüne çevrilebilir.
 
 ::: theorem thm:gz-monodromy (Monodromi teoremi)
 $U$ bir bölge olsun ve $(f, D)$, merkezi $U$ içindeki $a$ noktası olan bir fonksiyon elemanı olsun. $(f, D)$ elemanının, $U$ içinde $a$'dan başlayan her yol boyunca devam ettirilebildiğini varsayın.
@@ -42,7 +42,7 @@ $\mathbb{C} \setminus \{0\}$ içinde $1$'den $-1$'e giden iki yol: birim çember
 $z^\alpha = e^{\alpha \log z}$ kuvveti için (@def:cps-power), kapalı bir yol boyunca devam, başlangıç değerini $e^{2\pi i \alpha \, n(\gamma, 0)}$ ile çarpar. $\alpha = \frac12$ için bir tur $\sqrt z$ fonksiyonunun işaretini değiştirir, iki tur onu geri getirir. $\alpha = \frac13$ için üç tur gerekir. İrrasyonel bir $\alpha$ için değerler hiçbir zaman geri dönmez.
 
 ::: example ex:gz-sqrt-two-points (İki dal noktalı bir kök)
-$f(0) = 1$ olacak biçimde $f(z) = \sqrt{1 - z^2}$ olsun. Yalnızca $1$ çevresinde, $-1$ çevresinde değil, bir tur, $\sqrt{1 - z}$ fonksiyonunun işaretini değiştirir ama $\sqrt{1 + z}$ fonksiyonunun işaretini değiştirmez, dolayısıyla $f$ fonksiyonunun işaretini değiştirir. Büyük bir çember hem $1$ hem $-1$ çevresinde döner ve iki işaret birbirini götürür. Böylece $f$ fonksiyonunun $C(0, 2)$ boyunca devamı $f$ fonksiyonuna döner. Demek ki bu bölge basit bağlantılı olmadığı hâlde, $f$ fonksiyonunun $\mathbb{C} \setminus [-1, 1]$ üzerinde tek değerli bir dalı vardır.
+$f(0) = 1$ olacak biçimde $f(z) = \sqrt{1 - z^2}$ olsun. $-1$ çevresinde dönmeden yalnızca $1$ çevresinde atılan bir tur, $\sqrt{1 - z}$ fonksiyonunun işaretini değiştirir ama $\sqrt{1 + z}$ fonksiyonunun işaretini değiştirmez, dolayısıyla $f$ fonksiyonunun işaretini değiştirir. Büyük bir çember hem $1$ hem $-1$ çevresinde döner ve iki işaret birbirini götürür. Böylece $f$ fonksiyonunun $C(0, 2)$ boyunca devamı $f$ fonksiyonuna döner. Demek ki bu bölge basit bağlantılı olmadığı hâlde, $f$ fonksiyonunun $\mathbb{C} \setminus [-1, 1]$ üzerinde tek değerli bir dalı vardır.
 :::
 
 ## Bir resim olarak Riemann yüzeyleri

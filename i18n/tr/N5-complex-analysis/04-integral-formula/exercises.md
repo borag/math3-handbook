@@ -85,7 +85,7 @@ $f(z) = \sum_n a_n z^n$, $D(0, R)$ üzerinde holomorf olsun ve $0 < r < R$ olsun
 ::: exercise exr:cif-poisson {level=3}
 $f$, kapalı birim diskin bir komşuluğunda holomorf olsun ve $|z| < 1$ olsun. Şu eşitliği gösterin:
 $$ f(z) = \frac{1}{2\pi} \int_0^{2\pi} f(e^{it}) \, \frac{1 - |z|^2}{|e^{it} - z|^2} \, dt . $$
-İpucu: Cauchy formülüne, değeri $0$ olan $f(\zeta) \bar z/(1 - \bar z \zeta)$ integralini ekleyin. Bölüm 8 bu formülü harmonik fonksiyonlar için kullanır.
+İpucu: Cauchy formülüne $f(\zeta) \bar z/(1 - \bar z \zeta)$ fonksiyonunun değeri $0$ olan integralini ekleyin. Bölüm 8 bu formülü harmonik fonksiyonlar için kullanır.
 :::
 
 ::: exercise exr:cif-real-on-real {level=3}

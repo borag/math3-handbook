@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:laur-annulus
 1. $\sum_{n \ge 0} 2^{-n} z^n$ kısmı $|z| < 2$ için yakınsar, $\sum_{n \ge 1} 2^{-n} z^{-n}$ kısmı ise $|z| > \frac12$ için yakınsar. Böylece seri $\frac12 < |z| < 2$ üzerinde yakınsar ve toplamı $\frac{2}{2 - z} + \frac{1}{2z - 1}$ olur.
 2. @eq:laur-estimate eşitsizliğinde $\rho = 2$ alın. O zaman $M(2) \le 5$ olur, yani $|c_n| \le 5 \cdot 2^{-n}$.
-3. $|z| > 2$ olan bir noktada yakınsaklık, negatif olmayan kısım için $R > 2$ verir. $0$'a yakın noktalarda yakınsaklık ise negatif kısım için küçük bir $r$ verir. Böylece seri $r < |z| < R$ üzerinde yakınsar ve bu aralık $1 < |z| < 2$ bölgesini içerir.
+3. $|z| > 2$ olan bir noktada yakınsaklık, negatif olmayan kısım için $R > 2$ verir. $0$'a yakın noktalarda yakınsaklık ise negatif kısım için küçük bir $r$ verir. Böylece seri $r < |z| < R$ üzerinde yakınsar ve bu halka $1 < |z| < 2$ bölgesini içerir.
 :::
 
 ::: answer chk:laur-examples
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:laur-infinity
 1. $\frac{z^3 + 1}{z - 2}$ ifadesinin $\infty$'da mertebesi $2$ olan bir kutbu vardır. $\sin z$ ifadesinin orada esaslı tekil noktası vardır. $e^{1/z}$ ifadesinin kaldırılabilir tekil noktası vardır ve değeri $1$'dir.
-2. $g(w) = f(1/w)$ koyun. O zaman $0 < |w| \le 1$ için $|w^3 g(w)| \le 5$ olur, bu yüzden $w^3 g(w)$ ifadesinin $0$'da kaldırılabilir tekil noktası vardır. Böylece $g$ orada en çok mertebesi $3$ olan bir kutba ya da kaldırılabilir tekil noktaya sahiptir. @thm:laur-entire-polynomial teoremine göre $f$, derecesi en çok $3$ olan bir polinomdur.
+2. $g(w) = f(1/w)$ koyun. O zaman $0 < |w| \le 1$ için $|w^3 g(w)| \le 5$ olur, bu yüzden $w^3 g(w)$ ifadesinin $0$'da kaldırılabilir tekil noktası vardır. Böylece $g$ orada mertebesi en çok $3$ olan bir kutba ya da kaldırılabilir tekil noktaya sahiptir. @thm:laur-entire-polynomial teoremine göre $f$, derecesi en çok $3$ olan bir polinomdur.
 3. $|z| > 1$ için $\frac{z^3}{z^2 - 1} = z + \frac{z}{z^2 - 1} = z + z^{-1} + z^{-3} + \cdots$ olur, bu yüzden $\infty$'daki esas kısım $z$'dir.
 :::
 
@@ -89,7 +89,7 @@ reviewed_by: ""
 1. $n = 6$ ile: $1 - \frac72 + \frac{21}{6} - \frac{35}{30} + 7B_6 = 0$, yani $B_6 = \frac{1}{42}$. $n = 8$ ile: $1 - \frac92 + 6 - \frac{126}{30} + \frac{84}{42} + 9B_8 = 0$, yani $B_8 = -\frac{1}{30}$.
 2. $c = \cot z$ ile $2 \cot 2z = (c^2 - 1)/c$ olur, yani $\cot z - 2\cot 2z = 1/c = \tan z$. @eq:laur-cot ile
 $$ \tan z = \sum_{k \ge 1} \frac{(-4)^k (1 - 4^k) B_{2k}}{(2k)!} z^{2k - 1} = z + \frac{z^3}{3} + \frac{2z^5}{15} + \cdots , $$
-her iki serinin de yakınsadığı $0 < |z| < \pi/2$ için geçerlidir. $k = 0$ terimi birbirini götürür.
+her iki serinin de yakınsadığı $0 < |z| < \pi/2$ için geçerlidir. $k = 0$ terimleri birbirini götürür.
 3. Yarıçap $\pi/2$'dir. $\tan z$ fonksiyonu $|z| < \pi/2$ üzerinde holomorftur ve $\pm \pi/2$'nin yakınında sınırlı değildir.
 :::
 

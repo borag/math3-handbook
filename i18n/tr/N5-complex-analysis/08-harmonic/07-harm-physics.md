@@ -19,7 +19,7 @@ Harmonik fonksiyonlar denge durumlarını anlatır. Bu kısım düzlemde üç mo
 ## Karmaşık potansiyel
 
 ::: definition def:harm-complex-potential (Karmaşık potansiyel)
-$\varphi$, bir $U$ bölgesinde harmonik olsun ve $\psi$, $\varphi$'nin bir harmonik eşleniği olsun. $\Phi = \varphi + i\psi$ holomorf fonksiyonuna, hız alanı $\nabla \varphi$ olan akışın **karmaşık potansiyel** (complex potential) denir. $\varphi$ fonksiyonu hız potansiyeli, $\psi$ ise akım fonksiyonudur.
+$\varphi$, bir $U$ bölgesinde harmonik olsun ve $\psi$, $\varphi$'nin bir harmonik eşleniği olsun. $\Phi = \varphi + i\psi$ holomorf fonksiyonuna, hız alanı $\nabla \varphi$ olan akışın **karmaşık potansiyel**i (complex potential) denir. $\varphi$ fonksiyonu hız potansiyeli, $\psi$ ise akım fonksiyonudur.
 :::
 
 ::: lean def:harm-complex-potential
@@ -71,6 +71,6 @@ fonksiyonu $\mathbb{H}$ üzerinde harmoniktir, $|u| \le \sup |g|$ olur ve $z$, $
 
 ::: check chk:harm-physics
 1. $\Phi(z) = z + 1/z$ akışı için durgunluk noktalarını ve $z = 2$ noktasındaki hızı bulun.
-2. Birinci bölgede $\Phi(z) = z^2$ karmaşık potansiyeline sahip akış hangisidir? Akım çizgilerini anlatın.
-3. @prop:harm-half-plane ile, $\mathbb{H}$ üzerinde sınır değerleri $(0, \infty)$ üzerinde $1$ ve $(-\infty, 0)$ üzerinde $0$ olan sınırlı harmonik fonksiyonu bulun. Veride $0$'da bir sıçrama vardır, ama formül $0$'dan uzakta yine de çalışır.
+2. Birinci çeyrek düzlemde $\Phi(z) = z^2$ karmaşık potansiyeline sahip akış hangisidir? Akım çizgilerini anlatın.
+3. @prop:harm-half-plane ile, $\mathbb{H}$ üzerinde sınır değerleri $(0, \infty)$ üzerinde $1$ ve $(-\infty, 0)$ üzerinde $0$ olan sınırlı harmonik fonksiyonu bulun. Veride $0$'da bir sıçrama vardır, ama formül $0$ dışında yine de çalışır.
 :::

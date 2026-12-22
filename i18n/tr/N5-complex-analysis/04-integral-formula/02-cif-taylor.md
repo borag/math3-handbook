@@ -66,10 +66,10 @@ $$ \oint_{|\zeta| = 1} \frac{e^{\zeta}}{\zeta^3} \, d\zeta = \frac{2\pi i}{2!} \
 @thm:cif-analytic, $a$ çevresindeki Taylor serisinin yakınsaklık yarıçapı için bir alt sınır verir: yarıçap, $a$ çevresinde $U$ içinde kalan en büyük diskin yarıçapından küçük değildir. $U \neq \mathbb{C}$ olduğunda bu, $a$'dan $U$'nun tümleyenine olan uzaklıktır. Bir tam fonksiyon için yarıçap $\infty$'dur, bu yüzden $e^z$, $\sin z$ ve her polinomun serisi bütün $\mathbb{C}$ üzerinde yakınsar.
 
 ::: example ex:cif-radius ($1/(1 + x^2)$ serisi neden $1$'de durur)
-Gerçek doğruda $f(x) = 1/(1 + x^2)$ fonksiyonunun her mertebeden türevi vardır ve grafiğinde $|x| = 1$ noktasında bir sorun görünmez. Yine de $0$ çevresindeki $\sum_n (-1)^n x^{2n}$ serisinin yarıçapı $1$'dir. Karmaşık düzlemde nedeni açıktır. $1/(1 + z^2)$ fonksiyonu $\mathbb{C} \setminus \{i, -i\}$ üzerinde holomorftur ve $|\pm i| = 1$'dir. Seri daha büyük bir diskte yakınsayamaz, çünkü bir kuvvet serisi daha küçük kapalı disklerde sınırlıdır, oysa $z \to i$ iken $|f(z)| \to \infty$ olur. $a = 1.5$ çevresinde yarıçap $|1.5 - i| = \sqrt{3.25} \approx 1.80$ olur.
+Gerçek sayı doğrusunda $f(x) = 1/(1 + x^2)$ fonksiyonunun her mertebeden türevi vardır ve grafiğinde $|x| = 1$ noktasında bir sorun görünmez. Yine de $0$ çevresindeki $\sum_n (-1)^n x^{2n}$ serisinin yarıçapı $1$'dir. Karmaşık düzlemde nedeni açıktır. $1/(1 + z^2)$ fonksiyonu $\mathbb{C} \setminus \{i, -i\}$ üzerinde holomorftur ve $|\pm i| = 1$'dir. Seri daha büyük bir diskte yakınsayamaz, çünkü bir kuvvet serisi daha küçük kapalı disklerde sınırlıdır, oysa $z \to i$ iken $|f(z)| \to \infty$ olur. $a = 1.5$ çevresinde yarıçap $|1.5 - i| = \sqrt{3.25} \approx 1.80$ olur.
 :::
 
-@fig:cif-taylor-disc iki diski gösteriyor. Aynı akıl yürütme birçok durumda tam yarıçapı verir: $f$, $D(a, R)$ üzerinde holomorfsa ve $C(a, R)$ çemberinin bir noktasının yakınında sınırsızsa, $a$ çevresindeki serisinin yarıçapı tam $R$'dir.
+@fig:cif-taylor-disc iki diski gösteriyor. Aynı akıl yürütme birçok durumda yarıçapın kesin değerini verir: $f$, $D(a, R)$ üzerinde holomorfsa ve $C(a, R)$ çemberinin bir noktasının yakınında sınırsızsa, $a$ çevresindeki serisinin yarıçapı tam olarak $R$'dir.
 
 ::: figure fig:cif-taylor-disc {fig=n5-cif-taylor-disc width=0.55}
 $1/(1 + z^2)$ fonksiyonu, delik olarak çizilen $\pm i$ noktaları dışında holomorftur. Bölgede $0$ çevresindeki en büyük diskin yarıçapı $1$'dir, $1.5$ çevresindeki en büyük diskin, gölgeli olanın, yarıçapı $\sqrt{3.25} \approx 1.80$'dir. Bunlar iki Taylor serisinin yarıçaplarıdır.

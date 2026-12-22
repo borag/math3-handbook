@@ -108,7 +108,7 @@ reviewed_by: ""
 
 ::: solution exr:gz-eta
 1. $\frac{d}{dx} x^{-s} = -s x^{-s - 1}$ olduğundan özdeşlik, analizin temel teoremidir. Bu ikilinin modülü en fazla $|s| (2m - 1)^{-\sigma - 1}$'dir. $\operatorname{Re} s > 0$ içindeki bir kompakt kümede $\sigma \ge \sigma_0 > 0$ ve $|s| \le R$ olur ve M-testi uygulanır.
-2. Kompakt küme üzerinde terimler düzgün olarak $0$'a yakınsar, çünkü $|n^{-s}| \le n^{-\sigma_0}$'dır. Bu yüzden tek uzunluklu kısmi toplamlar da düzgün yakınsar. Toplam, @thm:cif-weierstrass gereğince holomorftur.
+2. Kompakt küme üzerinde terimler düzgün olarak $0$'a yakınsar, çünkü $|n^{-s}| \le n^{-\sigma_0}$'dır. Bu yüzden tek sayıda terim içeren kısmi toplamlar da düzgün yakınsar. Toplam, @thm:cif-weierstrass gereğince holomorftur.
 3. @eq:gz-eta eşitliğinin iki tarafı da @thm:gz-zeta-continuation gereğince $\operatorname{Re} s > 0$ yarı düzleminden $1$ çıkarılarak elde edilen küme üzerinde holomorftur. $\operatorname{Re} s > 1$ için eşittirler, bu yüzden özdeşlik teoremi gereğince orada eşittirler. $s_k \ne 1$ noktasında çarpan sıfırlanır ve $\zeta$ sonludur.
 :::
 

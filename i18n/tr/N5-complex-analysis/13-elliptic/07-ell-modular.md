@@ -24,7 +24,7 @@ $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \
 ::: lean def:ell-modular-group
 :::
 
-Sanal kısım formülü, $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ eşitliğinden ve $ad - bc = 1$ koşulundan çıkar. Böylece $g$, $\mathbb{H}$'yi kendi içine dönüştürür ve @thm:conf-mobius-group gereğince etki çarpımlara uyar. $\pm I$ matrisleri özdeşlik olarak etki eder. İki eleman özel bir rol oynar:
+Sanal kısım formülü, $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ eşitliğinden ve $ad - bc = 1$ koşulundan çıkar. Böylece $g$, $\mathbb{H}$'yi kendi içine dönüştürür ve @thm:conf-mobius-group gereğince etki çarpımlara uyar. $\pm I$ matrisleri birim dönüşüm olarak etki eder. İki eleman özel bir rol oynar:
 $$ T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \quad T\tau = \tau + 1 , \qquad S = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} , \quad S\tau = -\frac{1}{\tau} . $$
 
 ::: proposition prop:ell-similar-lattices (Benzer kafesler)
@@ -34,7 +34,7 @@ $\tau, \tau' \in \mathbb{H}$ için $\Lambda_\tau$ ve $\Lambda_{\tau'}$ kafesleri
 ::: proof
 $\tau' = g\tau$ olsun. O zaman $(c\tau + d) \Lambda_{\tau'} = \mathbb{Z}(a\tau + b) + \mathbb{Z}(c\tau + d)$ olur. $g$ matrisi $\mathbb{Z}$ üzerinde tersinirdir, bu yüzden bu kafes $\Lambda_\tau$'dur.
 
-Tersine, $\Lambda_{\tau'} = \lambda \Lambda_\tau$ olsun. O zaman $\lambda \tau$ ve $\lambda$, $\tau'$ ile $1$'in tam sayı bileşimleridir ve tersi de doğrudur. Yani $\lambda\tau = a \tau' + b$ ve $\lambda = c\tau' + d$ olur. Buradaki tam sayı matrisi $\mathbb{Z}$ üzerinde tersinirdir ve determinantı $\pm 1$'dir. O zaman $h = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ için $\tau = h\tau'$ olur ve @eq:ell-modular-action hesabı $\operatorname{Im} \tau = (ad - bc) \operatorname{Im} \tau' / |c\tau' + d|^2$ verir. İki sanal kısım da pozitiftir, bu yüzden $ad - bc = 1$ ve $\tau' = h^{-1} \tau$ olur.
+Tersine, $\Lambda_{\tau'} = \lambda \Lambda_\tau$ olsun. O zaman $\lambda \tau$ ve $\lambda$, $\tau'$ ile $1$'in tam sayı bileşimleridir ve karşıt olarak $\tau'$ ile $1$ de $\lambda \tau$ ile $\lambda$'nın tam sayı bileşimleridir. Yani $\lambda\tau = a \tau' + b$ ve $\lambda = c\tau' + d$ olur. Buradaki tam sayı matrisi $\mathbb{Z}$ üzerinde tersinirdir ve determinantı $\pm 1$'dir. O zaman $h = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ için $\tau = h\tau'$ olur ve @eq:ell-modular-action hesabı $\operatorname{Im} \tau = (ad - bc) \operatorname{Im} \tau' / |c\tau' + d|^2$ verir. İki sanal kısım da pozitiftir, bu yüzden $ad - bc = 1$ ve $\tau' = h^{-1} \tau$ olur.
 :::
 
 ## Temel bölge

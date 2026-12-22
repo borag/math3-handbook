@@ -70,7 +70,7 @@ $J(a_1, b_1)$ içinde $t = \frac12 (s - \frac{ab}{s})$ yerine koyun. $s$, $(0, \
 $$ t^2 + a_1^2 = \frac{(s^2 + a^2)(s^2 + b^2)}{4 s^2} , \qquad t^2 + b_1^2 = \frac14 \left( s + \frac{ab}{s} \right)^2 . $$
 Böylece şu eşitlik elde edilir:
 $$ \frac{dt}{\sqrt{(t^2 + a_1^2)(t^2 + b_1^2)}} = \frac{2 \, ds}{\sqrt{(s^2 + a^2)(s^2 + b^2)}} . $$
-$J$'nin integrandı $t$'ye göre çifttir, bu yüzden $2 J(a_1, b_1) = \int_{-\infty}^{\infty} = 2 J(a, b)$ olur.
+$J$'nin integrandı $t$'nin çift fonksiyonudur, bu yüzden $2 J(a_1, b_1) = \int_{-\infty}^{\infty} = 2 J(a, b)$ olur.
 
 Tümevarımla her $n$ için $J(a, b) = J(a_n, b_n)$ olur. $b_n \le a_n$ olduğundan $J(a_n, b_n)$'nin integrandı $(t^2 + a_n^2)^{-1}$ ile $(t^2 + b_n^2)^{-1}$ arasındadır. $\int_0^\infty \frac{dt}{t^2 + c^2} = \frac{\pi}{2c}$ eşitliğini kullanarak $\frac{\pi}{2 a_n} \le J(a, b) \le \frac{\pi}{2 b_n}$ elde ederiz. $n \to \infty$ iken iki sınır da $\frac{\pi}{2 M(a, b)}$ değerine yakınsar.
 :::

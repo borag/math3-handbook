@@ -22,7 +22,7 @@ $$ u(z) - g(\theta_0) = \frac{1}{2\pi} \int_{\theta - \pi}^{\theta + \pi} P_r(\t
 İntegrali bölün. $|t - \theta| < \delta$ olan yerde $|t - \theta_0| < 2\delta$ olur. $P_r > 0$ ve ortalaması $1$ olduğu için bu kısmın mutlak değeri en çok $\varepsilon$'dur. Geri kalan yerde $|g(t) - g(\theta_0)| \le 2M$ olur ve bu kısım en çok $2M \max_{\delta \le |s| \le \pi} P_r(s)$ kadardır. @prop:harm-kernel-properties önermesinin 3. maddesi gereğince, $r$, $1$'e yakınken bu değer $\varepsilon$'dan küçüktür. Böylece diskte $e^{i\theta_0}$'a yakın her $z$ için $|u(z) - g(\theta_0)| < 2\varepsilon$ olur. $g$'nin çember üzerindeki sürekliliğiyle birlikte bu, $u$'nun $e^{i\theta_0}$'da sürekli olduğunu gösterir.
 :::
 
-İspat, çekirdeğin yalnızca üç özelliğini kullanır. Ortalaması $1$ olan ve kütlesini $0$ civarında toplayan pozitif fonksiyonlardan oluşan bir aileye yaklaşık birim denir. N8, Fourier serileri teorisinde başka yaklaşık birimlerle karşılaşır.
+İspat, çekirdeğin yalnızca bu üç özelliğini kullanır. Ortalaması $1$ olan ve kütlesini $0$ civarında toplayan pozitif fonksiyonlardan oluşan bir aileye yaklaşık birim denir. N8, Fourier serileri teorisinde başka yaklaşık birimlerle karşılaşır.
 
 ## Sıçramalı sınır değerleri
 
@@ -79,7 +79,7 @@ return s / float64(n), nil
 
 $t \mapsto P_r(\theta - t)$ fonksiyonunun Fourier katsayıları $r^{|n|} e^{-in\theta}$'dir. Bu yüzden derecesi $d$ olan bir trigonometrik polinom $g$ için hata en çok $r^{N - d}$'nin bir sabitle çarpımı kadardır ve $r$, $1$'e yakın değilse hızla azalır. Testler $u = x$, $x^2 - y^2$ ve $1 + 3x^2 y - y^3$ fonksiyonlarını üç noktada $N = 64$ ile kontrol eder. Hatalar $10^{-11}$'in altındadır.
 
-Sıçrama varsa doğruluğu çekirdek belirler. $r = 1$ yakınında çekirdeğin tepesinin genişliği $1 - r$'dir ve düğümler bunu çözebilmelidir. @eq:harm-step içindeki basamak için $z = ir$ noktasında, $N = 64$ ile $r = 0.9$ için hata $2 \cdot 10^{-3}$ olur. Ama $r = 0.99$ için değer $0.997$ yerine $3.2$ çıkar. $N = 256$ ile $r = 0.99$ için hata hâlâ $0.17$'dir. $N$'nin $1/(1 - r)$'ye göre büyük olması gerekir.
+Sıçrama varsa doğruluğu çekirdek belirler. $r = 1$ yakınında çekirdeğin tepesinin genişliği $1 - r$'dir ve düğümler bu tepeyi ayırt edecek kadar sık olmalıdır. @eq:harm-step içindeki basamak için $z = ir$ noktasında, $N = 64$ ile $r = 0.9$ için hata $2 \cdot 10^{-3}$ olur. Ama $r = 0.99$ için değer $0.997$ yerine $3.2$ çıkar. $N = 256$ ile $r = 0.99$ için hata hâlâ $0.17$'dir. $N$'nin $1/(1 - r)$'ye göre büyük olması gerekir.
 
 ## Izgarada gevşetme
 

@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:res-trigonometric
 1. @eq:res-circle-substitution ile integral $\oint_{C(0, 1)} \frac{2 \, dz}{z^2 + 6iz - 1}$ olur.
-2. Kutuplar $i(-3 \pm 2\sqrt2)$ noktalarıdır ve diskin içinde yalnızca $i(-3 + 2\sqrt2)$ vardır. Burada $F = \frac{2i}{z^2 + 6iz - 1}$ fonksiyonunun rezidüsü $\frac{2i}{4\sqrt2 \, i} = \frac{1}{2\sqrt2}$'dir ve integral $\frac{2\pi}{2\sqrt2} = \frac{\pi}{\sqrt2}$'dir.
+2. Kutuplar $i(-3 \pm 2\sqrt2)$ noktalarıdır ve diskin içinde yalnızca $i(-3 + 2\sqrt2)$ vardır. Burada $F = \frac{2i}{z^2 + 6iz - 1}$ fonksiyonunun bu noktadaki rezidüsü $\frac{2i}{4\sqrt2 \, i} = \frac{1}{2\sqrt2}$'dir ve integral $\frac{2\pi}{2\sqrt2} = \frac{\pi}{\sqrt2}$'dir.
 3. İntegrand $\theta \mapsto 2\pi - \theta$ dönüşümü altında simetriktir, bu yüzden değer @ex:res-two-plus-cos değerinin yarısıdır: $\frac{\pi}{\sqrt3}$.
 :::
 
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:res-sums
 1. @eq:res-simple-pole ve $\cot(2\pi i) = -i \coth 2\pi$ ile rezidü $\frac{\pi \cot 2\pi i}{4i} = -\frac{\pi \coth 2\pi}{4}$ olur.
 2. $\frac{1}{n^2}$ terimi, $f$ fonksiyonunun kutbunun bulunduğu $n = 0$ noktasında tanımlı değildir. Bu kutup bunun yerine $-\frac{\pi^2}{3}$ rezidüsünü katar.
-3. $z^3$ katsayısı $-\frac{\pi^4}{45}$'tir. Bu, $\frac{\pi \cot \pi z}{z^4}$ fonksiyonunun $0$ noktasındaki rezidüsüdür.
+3. $z^3$'ün katsayısı $-\frac{\pi^4}{45}$'tir. Bu katsayı, $\frac{\pi \cot \pi z}{z^4}$ fonksiyonunun $0$ noktasındaki rezidüsüdür.
 :::
 
 ::: answer chk:res-fresnel
@@ -78,7 +78,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:res-principal-values
-1. İntegrand tektir, bu yüzden $\int_{-R}^{R} = 0$. Ama $\int_0^R \frac{x^3 \, dx}{1 + x^4} = \frac14 \ln(1 + R^4) \to \infty$.
+1. İntegrand tek fonksiyondur, bu yüzden $\int_{-R}^{R} = 0$. Ama $\int_0^R \frac{x^3 \, dx}{1 + x^4} = \frac14 \ln(1 + R^4) \to \infty$.
 2. Parçalar $\ln \varepsilon - \ln 1$ ve $\ln 2 - \ln \varepsilon$ verir, bu yüzden değer $\ln 2$'dir.
 3. $u = x - 1$ ile bu, $\operatorname{PV} \int_{-1}^{2} \frac{du}{u} = \ln 2$ olur.
 :::
@@ -121,11 +121,11 @@ reviewed_by: ""
 ::: solution exr:res-prove-jordan
 1. $h(\theta) = \sin \theta - \frac{2\theta}{\pi}$ fonksiyonu içbükeydir, çünkü $h'' = -\sin \theta \le 0$ ve $h(0) = h(\frac{\pi}{2}) = 0$. İçbükey bir fonksiyon kirişinin üstünde kalır, bu yüzden $h \ge 0$.
 2. Simetri ve madde 1 gereğince $\int_0^\pi e^{-R \sin \theta} \, d\theta \le 2\int_0^{\pi/2} e^{-2R\theta/\pi} \, d\theta = \frac{\pi}{R} (1 - e^{-R}) < \frac{\pi}{R}$.
-3. $a < 0$ ve alt yarı çember $z = R e^{-i\theta}$, $0 \le \theta \le \pi$ için $|e^{iaz}| = e^{a R \sin \theta} = e^{-|a| R \sin \theta}$ olur. @thm:res-jordan-lemma ispatı $|\int f(z) e^{iaz} \, dz| \le \frac{\pi}{|a|} M(R)$ verir.
+3. $a < 0$ ve alt yarım çember $z = R e^{-i\theta}$, $0 \le \theta \le \pi$ için $|e^{iaz}| = e^{a R \sin \theta} = e^{-|a| R \sin \theta}$ olur. @thm:res-jordan-lemma ispatı $|\int f(z) e^{iaz} \, dz| \le \frac{\pi}{|a|} M(R)$ verir.
 :::
 
 ::: solution exr:res-prove-keyhole
-1. $\varepsilon$ değerini tüm kutupların modüllerinden küçük, $R$ değerini büyük alın. Anahtar deliği konturunun her kutba göre indisi $1$'dir ve iki kenar $(1 - e^{2\pi i a}) \int_\varepsilon^R x^{a-1} R(x) \, dx$ verir. $C(0, R)$ üzerinde integrand en çok $K R^{a-2}$'dir ve integral en çok $2\pi K R^{a-1} \to 0$'dır. $C(0, \varepsilon)$ üzerinde $R$ fonksiyonu $K'$ ile sınırlıdır ve integral en çok $2\pi K' \varepsilon^a \to 0$'dır.
+1. $\varepsilon$ değerini bütün kutupların modüllerinden küçük, $R$ değerini ise bu modüllerin hepsinden büyük alın. Anahtar deliği konturunun her kutba göre indisi $1$'dir ve iki kenar $(1 - e^{2\pi i a}) \int_\varepsilon^R x^{a-1} R(x) \, dx$ verir. $C(0, R)$ üzerinde integrand en çok $K R^{a-2}$'dir ve integral en çok $2\pi K R^{a-1} \to 0$'dır. $C(0, \varepsilon)$ üzerinde $R$ fonksiyonu $K'$ ile sınırlıdır ve integral en çok $2\pi K' \varepsilon^a \to 0$'dır.
 2. Üst kenarda $z = x + i\delta$, alt kenarda $z = x - i\delta$ alınır. Kuvvet, $0$ çıkarılmış kapalı üst yarı düzlemde süreklidir ve sınır değerleri $x^{a-1}$'dir. Aşağıda da benzer ifade geçerlidir. $[\varepsilon, R]$ üzerinde yakınsama düzgündür, bu yüzden integraller yakınsar. $C(0, R)$ ve $C(0, \varepsilon)$ çemberlerinin kesime yakın kısa yaylarının uzunlukları $0$'a yakınsar.
 3. $-1 = e^{i\pi}$ kutbunun mertebesi $2$'dir. @eq:res-higher-pole gereğince rezidü, $z^{a-1}$ fonksiyonunun $-1$ noktasındaki türevidir: $(a - 1) e^{i\pi(a-2)} = (a - 1) e^{i\pi a}$. Böylece integral $\frac{2\pi i (a - 1) e^{i\pi a}}{1 - e^{2\pi i a}} = \frac{2\pi i (a - 1)}{-2i \sin \pi a} = \frac{(1 - a)\pi}{\sin \pi a}$ olur.
 :::
@@ -138,8 +138,8 @@ reviewed_by: ""
 
 ::: solution exr:res-small-arc
 1. $f = \frac{b}{z - c} + g$ yazın, $c$ yakınında $|g| \le K$. İlk terim $\int_{\theta_0}^{\theta_0 + \alpha} i b \, dt = i\alpha b$ verir, ikincisi en çok $\alpha \varepsilon K$ verir.
-2. Gerçek kutuplarda küçük üst yarı çemberlerle girintilenmiş $[-R, R]$ kullanın ve $S_R$ ile kapatın. Yarım çemberler saat yönünde dolaşılır ve her biri, $\alpha = \pi$ ile madde 1 gereğince, limitte $-\pi i \operatorname{Res}$ verir. Rezidü teoremi ve yay kestirimi formülü verir.
-3. $i$ noktasındaki rezidü $-\frac{1 - i}{4}$, $1$ noktasındaki rezidü $\frac12$'dir. Formül $2\pi i \cdot (-\frac{1 - i}{4}) + \frac{\pi i}{2} = -\frac{\pi}{2}$ verir. $\frac{1}{(x - 1)(x^2 + 1)} = \frac{1}{2(x - 1)} - \frac{x + 1}{2(x^2 + 1)}$ ile ilk terimin esas değeri $0$'dır, tek olan $\frac{x}{x^2 + 1}$ kısmı $0$, $\frac{1}{x^2 + 1}$ ise $\pi$ verir. Böylece değer $-\frac{\pi}{2}$'dir.
+2. Gerçek kutuplarda küçük üst yarım çemberlerle girintilenmiş $[-R, R]$ kullanın ve $S_R$ ile kapatın. Yarım çemberler saat yönünde dolaşılır ve her biri, $\alpha = \pi$ ile madde 1 gereğince, limitte $-\pi i \operatorname{Res}$ verir. Rezidü teoremi ve yay kestirimi formülü verir.
+3. $i$ noktasındaki rezidü $-\frac{1 - i}{4}$, $1$ noktasındaki rezidü $\frac12$'dir. Formül $2\pi i \cdot (-\frac{1 - i}{4}) + \frac{\pi i}{2} = -\frac{\pi}{2}$ verir. $\frac{1}{(x - 1)(x^2 + 1)} = \frac{1}{2(x - 1)} - \frac{x + 1}{2(x^2 + 1)}$ ile ilk terimin esas değeri $0$'dır, tek fonksiyon olan $\frac{x}{x^2 + 1}$ kısmı $0$, $\frac{1}{x^2 + 1}$ ise $\pi$ verir. Böylece değer $-\frac{\pi}{2}$'dir.
 :::
 
 ::: solution exr:res-gamma-reflection
@@ -149,7 +149,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:res-mitrinovic
-1. Dikey kenarlarda $|\sin \pi z| = \cosh \pi y \ge 1$ olur. Yatay kenarlarda $|\sin \pi z| \ge \sinh(\pi |y|) \ge \sinh \frac{\pi}{2} > 1$ olur. $\frac{\pi}{\sin \pi z}$ fonksiyonunun $n$ noktasındaki rezidüsü $(-1)^n$'dir (@ex:res-cot) ve @thm:res-series-sum ispatı aynen işler.
+1. Düşey kenarlarda $|\sin \pi z| = \cosh \pi y \ge 1$ olur. Yatay kenarlarda $|\sin \pi z| \ge \sinh(\pi |y|) \ge \sinh \frac{\pi}{2} > 1$ olur. $\frac{\pi}{\sin \pi z}$ fonksiyonunun $n$ noktasındaki rezidüsü $(-1)^n$'dir (@ex:res-cot) ve @thm:res-series-sum ispatı aynen işler.
 2. $f = \frac{1}{z^2 + 1}$ ile $\frac{\pi}{(z^2 + 1) \sin \pi z}$ fonksiyonunun $i$ noktasındaki rezidüsü $\frac{\pi}{2i \sin(i\pi)} = \frac{\pi}{2i \cdot i \sinh \pi} = -\frac{\pi}{2\sinh \pi}$'dir ve $-i$ noktasında da aynıdır. Böylece toplam $\frac{\pi}{\sinh \pi} \approx 0.2720$ olur.
 3. $R(z) = \frac{1}{(z + 1)(z + 2)}$ olsun. Alt kenarda $(\log z)^2 = (\ln x + 2\pi i)^2$ olur, bu yüzden kenarlar $\int_0^\infty (4\pi^2 - 4\pi i \ln x) R(x) \, dx$ verir ve çemberler limitte $0$ verir. $(\log z)^2 R$ fonksiyonunun rezidüleri $-1$ noktasında $(i\pi)^2 = -\pi^2$, $-2$ noktasında $-(\ln 2 + i\pi)^2$'dir ve toplamları $-(\ln 2)^2 - 2\pi i \ln 2$'dir. $2\pi i$ ile çarpınca $4\pi^2 \ln 2 - 2\pi i (\ln 2)^2$ olur. Gerçek kısımlar $\int R = \ln 2$ verir, sanal kısımlar $4\pi \int R \ln x = 2\pi (\ln 2)^2$ verir.
 :::

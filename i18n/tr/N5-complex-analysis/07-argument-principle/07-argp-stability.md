@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y''' + a y'' + b y' + c y = 0$ doğrusal diferansiyel denkleminin çözümleri, $p(z) = z^3 + a z^2 + b z + c$ polinomunun her $\lambda$ kökü için $e^{\lambda t}$ fonksiyonlarıdır. Bu denklemin bütün çözümleri, ancak ve ancak bütün köklerin gerçek kısmı negatifse $t \to \infty$ iken $0$'a yakınsar. Mühendisler böyle bir polinoma kararlı der. Argüman ilkesi, kökleri hesaplamadan, kararlılığa $p$'nin sanal eksen üzerindeki değerlerinden karar verir.
+$y''' + a y'' + b y' + c y = 0$ doğrusal diferansiyel denkleminin, $p(z) = z^3 + a z^2 + b z + c$ polinomunun her $\lambda$ kökü için bir $e^{\lambda t}$ çözümü vardır. Bu denklemin bütün çözümleri, ancak ve ancak bütün köklerin gerçek kısmı negatifse $t \to \infty$ iken $0$'a yakınsar. Mühendisler böyle bir polinoma kararlı der. Argüman ilkesi, kökleri hesaplamadan, kararlılığa $p$'nin sanal eksen üzerindeki değerlerinden karar verir.
 
 ## Sanal eksen boyunca argüman değişimi
 
@@ -20,7 +20,7 @@ $p(z) = c \prod_j (z - z_j)$ yazalım. Bir çarpımın argümanı, çarpanların
 
 Önerme, $\rho \to \infty$ limitinde $\{ |z| < \rho, \operatorname{Re} z < 0 \}$ yarım diski üzerindeki argüman ilkesidir. Büyük yarım çember üzerinde $p$'nin argümanı yaklaşık $n\pi$ kadar değişir. Bu yüzden derecesi $n$ olan bir polinom, $p(iy)$'nin argümanı olabilecek en büyük değer olan $n \pi$ kadar arttığında kararlıdır. O zaman sanal eksenin görüntüsü, $0$ çevresinde saat yönünün tersine olabildiğince hızlı dönmelidir.
 
-::: example ex:argp-two-cubics (Kararlı ve kararsız bir üçüncü derece polinom)
+::: example ex:argp-two-cubics (Biri kararlı, biri kararsız iki üçüncü derece polinom)
 $p(z) = z^3 + 2z^2 + 2z + 1 = (z + 1)(z^2 + z + 1)$ polinomunun sıfırları $-1$ ve $(-1 \pm i\sqrt 3)/2$'dir ve hepsi sol yarı düzlemdedir. Eksen üzerinde $p(iy) = (1 - 2y^2) + i (2y - y^3)$ olur. $q(z) = z^3 + z^2 + z + 2$ polinomunun bir sıfırı $-1.35$ yakınındadır, iki sıfırının gerçek kısmı ise $0.18$'dir. Eksen üzerinde $q(iy) = (2 - y^2) + i (y - y^3)$ olur. @fig:argp-nyquist iki görüntü eğrisini gösteriyor. $p(iy)$'nin argümanı $3\pi$ kadar, $q(iy)$'nin argümanı ise $\pi (1 - 2) = -\pi$ kadar artar.
 :::
 

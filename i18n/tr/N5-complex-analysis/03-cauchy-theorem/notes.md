@@ -16,7 +16,7 @@ Augustin-Louis Cauchy, 1825'te basılan bir incelemesinde, karmaşık değişken
 
 ## Buradan nereye
 
-Bölüm 4, Cauchy integral formülünü ispatlamak için Cauchy teoremini disklerde kullanır. @thm:cint-general ispatı da bu formülden çıkar. Bölüm 5, bir dairesel halka üzerinde holomorf olan bir fonksiyonu Laurent serisine açar. Bölüm 6, gerçek integralleri rezidü teoremi, uzunluk kestirimi ve anahtar deliği konturlarıyla hesaplar. Bölüm 7'deki argüman ilkesi, $f \circ \gamma$ görüntü eğrisinin $0$ noktası etrafındaki indisidir. Bölüm 10, basit bağlantılı bölgeler için Riemann dönüşüm teoremini ispatlar.
+Bölüm 4, Cauchy integral formülünü ispatlamak için Cauchy teoremini disklerde kullanır. @thm:cint-general ispatı da bu formülden çıkar. Bölüm 5, bir dairesel halka üzerinde holomorf olan bir fonksiyonu Laurent serisine açar. Bölüm 6, gerçek integralleri rezidü teoremi, uzunluk kestirimi ve anahtar deliği konturlarıyla hesaplar. Bölüm 7'deki argüman ilkesi, $f \circ \gamma$ görüntü eğrisinin $0$ noktasına göre indisidir. Bölüm 10, basit bağlantılı bölgeler için Riemann dönüşüm teoremini ispatlar.
 
 ## Başka kitaplar
 

@@ -87,7 +87,7 @@ for k := 1; k <= n; k++ {
 return p
 ```
 
-$z = \frac{1}{2}$ noktasında $N = 1$, $10$, $100$ ve $1000$ için hatalar $0.178$, $0.0241$, $0.00249$ ve $0.000250$'dir. $N$ her $10$ kat arttığında bir basamak kazanılır. $z = 2.5$ ve $z = 0.5 + i$ noktalarında, $N = 1000$ için $N$ çarpı bağıl hata $6.27$ ve $1.249$'dur; bunlar $|z|^2 = 6.25$ ve $1.25$'e yakındır. Çarpım ispatlar için bir araçtır, sinüsü hesaplamak için değil.
+$z = \frac{1}{2}$ noktasında $N = 1$, $10$, $100$ ve $1000$ için hatalar $0.178$, $0.0241$, $0.00249$ ve $0.000250$'dir. $N$ her $10$ katına çıktığında bir basamak kazanılır. $z = 2.5$ ve $z = 0.5 + i$ noktalarında, $N = 1000$ için $N$ çarpı bağıl hata $6.27$ ve $1.249$'dur; bunlar $|z|^2 = 6.25$ ve $1.25$'e yakındır. Çarpım ispatlar için bir araçtır, sinüsü hesaplamak için değil.
 
 ::: check chk:ent-sine
 1. @eq:ent-sine-product içine $z = i$ koyun. $\prod_{n \ge 1} (1 + \frac{1}{n^2})$ kaçtır?

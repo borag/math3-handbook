@@ -13,7 +13,7 @@ Bölüm 3, Cauchy teoremini çevrimler için verdi (@thm:cint-general) ve ispat�
 @eq:cint-cycle eşitliğinden hatırlayalım: bir $\Gamma$ çevrimi, kapalı parçalı pürüzsüz eğrilerin biçimsel toplamıdır ve integral ile indis onun eğrileri üzerinden toplanır. Teoremin koşulu, $\Gamma$'nın $U$ dışındaki hiçbir noktanın etrafında dolanmamasıdır. @fig:cif-cycle, iki delikli bir bölgedeki bir çevrimi gösteriyor.
 
 ::: figure fig:cif-cycle {fig=n5-cif-cycle width=0.55}
-$U$ bölgesi, $|z| < 2.5$ diskidir (kesikli çizgi) ve gri çizilen, yarıçapı $0.3$ olan iki kapalı diskten yoksundur. $\Gamma = C(0, 2) - C(-1, 0.6) - C(1, 0.6)$ çevrimi büyük çember boyunca saat yönünün tersine, iki küçük çember boyunca saat yönünde dolanır. İndisi gölgeli kümede $1$'dir, küçük çemberlerin içinde ve büyük çemberin dışında $0$'dır. Bu yüzden $U$ dışındaki her noktada $0$'dır.
+$U$ bölgesi, $|z| < 2.5$ diskinden (kesikli çizgi), gri çizilen, yarıçapı $0.3$ olan iki kapalı diskin çıkarılmasıyla elde edilir. $\Gamma = C(0, 2) - C(-1, 0.6) - C(1, 0.6)$ çevrimi büyük çember boyunca saat yönünün tersine, iki küçük çember boyunca saat yönünde dolanır. İndisi gölgeli kümede $1$'dir, küçük çemberlerin içinde ve büyük çemberin dışında $0$'dır. Bu yüzden $U$ dışındaki her noktada $0$'dır.
 :::
 
 ::: theorem thm:cif-general-formula (Çevrimler için Cauchy teoremi ve formülü)
@@ -45,11 +45,11 @@ $z \in U \setminus \Gamma^*$ için indisin tanımı şunu verir:
 $$ h(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta - n(\Gamma, z) f(z) , $$ {#eq:cif-dixon-h}
 Bu yüzden @eq:cif-general formülü, $U \setminus \Gamma^*$ üzerinde $h = 0$ olduğunu söyler. $h$'nin, sonsuzda $0$'a yakınsayan sınırlı bir tam fonksiyonun kısıtlaması olduğunu göstereceğiz.
 
-Adım 1: $h$, $U$ üzerinde holomorftur. $\Gamma$'nın her eğrisini $\gamma \colon [\alpha, \beta] \to U$ biçiminde pürüzsüz parçalara bölün. Her parçada $g(\gamma(t), z) \gamma'(t)$ integrandı, @lem:cif-difference-quotient gereğince $(t, z)$ içinde sürekli ve $z$ içinde holomorftur. Bu yüzden @prop:cif-integral-holomorphic her parçaya uygulanır ve $h$, $U$ üzerinde holomorftur.
+Adım 1: $h$, $U$ üzerinde holomorftur. $\Gamma$'nın her eğrisini $\gamma \colon [\alpha, \beta] \to U$ biçiminde pürüzsüz parçalara bölün. Her parçada $g(\gamma(t), z) \gamma'(t)$ integrandı, @lem:cif-difference-quotient gereğince $(t, z)$'ye göre sürekli ve $z$'ye göre holomorftur. Bu yüzden @prop:cif-integral-holomorphic her parçaya uygulanır ve $h$, $U$ üzerinde holomorftur.
 
 Adım 2: bir genişletme. $V = \{ z \in \mathbb{C} \setminus \Gamma^* : n(\Gamma, z) = 0 \}$ olsun. $V$ açıktır, çünkü indis, $\mathbb{C} \setminus \Gamma^*$ açık kümesinin bileşenleri üzerinde sabittir (@thm:cint-index-integer). Varsayım gereğince $V$, $U$ dışındaki her noktayı içerir. Böylece $U \cup V = \mathbb{C}$ olur. $V$ üzerinde şunu tanımlayın:
 $$ h_1(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta . $$
-Bu fonksiyon yine @prop:cif-integral-holomorphic gereğince $V$ üzerinde holomorftur. $U \cap V$ üzerinde indis $0$'dır, bu yüzden @eq:cif-dixon-h gereğince orada $h = h_1$ olur. Böylece $U$ üzerinde $h$'ye, $V$ üzerinde $h_1$'e eşit olan $\varphi$ fonksiyonu iyi tanımlıdır ve tamdır.
+Bu fonksiyon yine @prop:cif-integral-holomorphic gereğince $V$ üzerinde holomorftur. $U \cap V$ üzerinde indis $0$'dır, bu yüzden @eq:cif-dixon-h gereğince orada $h = h_1$ olur. Böylece $U$ üzerinde $h$'ye, $V$ üzerinde $h_1$'e eşit olan $\varphi$ fonksiyonu iyi tanımlıdır ve bir tam fonksiyondur.
 
 Adım 3: $\varphi$ fonksiyonu $0$'dır. $V$ kümesi $\mathbb{C} \setminus \Gamma^*$'nın sınırsız bileşenini içerir. Dolayısıyla bir $\rho$ için $|z| > \rho$ olan her $z$'yi içerir. Böyle $z$ için uzunluk kestirimi şunu verir:
 $$ |\varphi(z)| = |h_1(z)| \le \frac{L(\Gamma) \max_{\Gamma^*} |f|}{2\pi \, \operatorname{dist}(z, \Gamma^*)} \to 0 \quad (|z| \to \infty) , $$

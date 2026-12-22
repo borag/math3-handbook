@@ -13,7 +13,7 @@ $z \mapsto z^{\alpha}$ dönüşümü, $0$ noktasındaki açıyı açar ya da kap
 $P$, köşeleri saat yönünün tersi sırayla $w_1, \dots, w_n$ olan sınırlı bir çokgen olsun. $w_k$ köşesindeki iç açı $(1 - \alpha_k)\pi$ olsun ve $-1 < \alpha_k < 1$ olsun. Yani $\alpha_k \pi$, sınırın $w_k$ köşesinde döndüğü açıdır. Sınır bir kez tam dönüş yaptığı için $\sum_k \alpha_k = 2$ olur.
 
 ::: theorem thm:conf-schwarz-christoffel (Schwarz-Christoffel formülü)
-$f$, $\mathbb{H}$ kümesini $P$ çokgeninin içine örten ve gerçek eksene sürekli olarak genişleyen bir konform dönüşüm olsun. $x_1 < x_2 < \dots < x_n$ gerçek noktalarında $f(x_k) = w_k$ olsun ve $f(\infty)$, $P$'nin bir kenarı üzerinde olsun. O zaman şu eşitliği sağlayan $A \ne 0$ ve $B$ sabitleri vardır:
+$f$, $\mathbb{H}$ kümesini $P$ çokgeninin iç bölgesinin üzerine götüren ve gerçek eksene sürekli olarak genişleyen bir konform dönüşüm olsun. $x_1 < x_2 < \dots < x_n$ gerçek noktalarında $f(x_k) = w_k$ olsun ve $f(\infty)$, $P$'nin bir kenarı üzerinde olsun. O zaman şu eşitliği sağlayan $A \ne 0$ ve $B$ sabitleri vardır:
 $$ f(z) = A \int_0^z \prod_{k=1}^n (\zeta - x_k)^{-\alpha_k} \, d\zeta + B , $$ {#eq:conf-schwarz-christoffel}
 Burada her kuvvet, $\mathbb{H}$ üzerinde $\zeta - x_k$ argümanının $(0, \pi)$ içinde olduğu daldır.
 :::
@@ -24,9 +24,9 @@ $$ \frac{f''(z)}{f'(z)} = -\sum_{k=1}^n \frac{\alpha_k}{z - x_k} , $$
 olur. Bunun integrali $f'(z) = A \prod_k (z - x_k)^{-\alpha_k}$ verir ve bir integral daha almak @eq:conf-schwarz-christoffel sonucunu verir.
 :::
 
-Teoremdeki **Schwarz-Christoffel formülü** (Schwarz-Christoffel formula) dönüşümün biçimini verir, ama $x_k$ sayılarını, yani ön köşeleri vermez. Bunlardan üçü serbestçe seçilebilir, çünkü $\mathbb{H}$ kümesinin bir otomorfizması, üç gerçek noktayı aynı sırayla herhangi üç gerçek noktaya gönderir (@prop:conf-half-plane-automorphisms). Diğer $n - 3$ tanesi $P$ çokgeninin şekliyle belirlenir ve kenar uzunlukları için denklemler çözülerek bulunmalıdır. Bu, parametre problemidir. Bir üçgen için parametre problemi yoktur. Bir dikdörtgen için simetri problemi tek bir sayıya indirir. Formül, bir köşe $\infty$ noktasında olduğunda ya da $f(\infty)$ bir köşe olduğunda da geçerlidir; bu durumda o köşenin çarpanı atılır.
+Teoremdeki **Schwarz-Christoffel formülü** (Schwarz-Christoffel formula) dönüşümün biçimini verir, ama $x_k$ sayılarını, yani ön köşeleri vermez. Bunlardan üçü serbestçe seçilebilir, çünkü $\mathbb{H}$ kümesinin bir otomorfizması, üç gerçek noktayı aynı sırayla herhangi üç gerçek noktaya gönderir (@prop:conf-half-plane-automorphisms). Diğer $n - 3$ tanesi $P$ çokgeninin şekliyle belirlenir ve kenar uzunlukları için denklemler çözülerek bulunmalıdır. Bu, parametre problemidir. Bir üçgen için parametre problemi yoktur. Bir dikdörtgen için simetri, bu problemi tek bir sayıya indirir. Formül, bir köşe $\infty$ noktasında olduğunda ya da $f(\infty)$ bir köşe olduğunda da geçerlidir; bu durumda o köşenin çarpanı atılır.
 
-$\mathbb{H}$ kümesinden $P$ çokgenine bir konform dönüşümün varlığı, Bölüm 10'daki Riemann dönüşüm teoremi ile Bölüm 10'un ispatsız verdiği sınıra genişleme sonucundan gelir. Tersine, $\sum \alpha_k = 2$ olan her @eq:conf-schwarz-christoffel integralinin, kenar uzunlukları uyduğunda $\mathbb{H}$ kümesini bir çokgenin içine örttüğü doğrudan kontrol edilebilir.
+$\mathbb{H}$ kümesini $P$ çokgeninin üzerine götüren bir konform dönüşümün varlığı, Bölüm 10'daki Riemann dönüşüm teoremi ile Bölüm 10'un ispatsız verdiği sınıra genişleme sonucundan gelir. Tersine, $\sum \alpha_k = 2$ olan her @eq:conf-schwarz-christoffel integralinin, kenar uzunlukları uyduğunda $\mathbb{H}$ kümesini bir çokgenin iç bölgesinin üzerine götürdüğü doğrudan kontrol edilebilir.
 
 ## Dikdörtgen
 
@@ -34,7 +34,7 @@ $0 < k < 1$ olsun ve tüm $\alpha_j = \frac12$ olacak şekilde $-\frac1k, -1, 1,
 $$ f(z) = \int_0^z \frac{d\zeta}{\sqrt{1 - \zeta^2} \sqrt{1 - k^2 \zeta^2}} , $$ {#eq:conf-rectangle}
 Burada $\mathbb{H}$ üzerinde holomorf olan esas karekökler kullanılır. $[0, 1]$ üzerinde integrand pozitiftir. $(1, \frac1k)$ üzerinde, $\zeta$, $\mathbb{H}$ tarafından geldiğinde $\sqrt{1 - \zeta^2}$ çarpanı $-i \sqrt{\zeta^2 - 1}$ olur. Bu yüzden integrand $\frac{i}{\sqrt{(\zeta^2 - 1)(1 - k^2 \zeta^2)}}$ olur ve $f$ yukarı doğru hareket eder. $(\frac1k, \infty)$ üzerinde integrand negatiftir ve $f$ sola doğru hareket eder. Şu sayıları tanımlayalım:
 $$ K = \int_0^1 \frac{dt}{\sqrt{(1 - t^2)(1 - k^2 t^2)}} , \qquad K' = \int_1^{1/k} \frac{dt}{\sqrt{(t^2 - 1)(1 - k^2 t^2)}} , $$ {#eq:conf-k}
-O zaman köşeler $f(\pm 1) = \pm K$ ve $f(\pm \frac1k) = \pm K + i K'$ olur ve $f(\infty) = i K'$ olur. Böylece $f$, $\mathbb{H}$ kümesini bu köşelere sahip dikdörtgene örter. $K$ ve $K'$ sayıları, $k$ modülünün ve $k' = \sqrt{1 - k^2}$ modülünün birinci türden tam eliptik integralleridir. @fig:conf-schwarz-christoffel dönüşümü $k = \frac12$ için gösterir.
+O zaman köşeler $f(\pm 1) = \pm K$ ve $f(\pm \frac1k) = \pm K + i K'$ olur ve $f(\infty) = i K'$ olur. Böylece $f$, $\mathbb{H}$ kümesini bu köşelere sahip dikdörtgenin üzerine götürür. $K$ ve $K'$ sayıları, $k$ modülünün ve $k' = \sqrt{1 - k^2}$ modülünün birinci türden tam eliptik integralleridir. @fig:conf-schwarz-christoffel dönüşümü $k = \frac12$ için gösterir.
 
 ::: figure fig:conf-schwarz-christoffel {fig=n5-conf-schwarz-christoffel width=0.66 panels=2}
 (a) $\pm 1$ ve $\pm 2$ ön köşeleriyle üst yarı düzlem, $|z| = r$ yarım çemberleri ve $0$ noktasından çıkan ışınlar. (b) Bunların @eq:conf-rectangle altındaki görüntüleri, $k = \frac12$ için: köşeleri $\pm K$ ve $\pm K + i K'$ olan dikdörtgenin içindeki eğriler; burada $K = 1.6858$ ve $K' = 2.1565$. $|z| = \sqrt{1/k} = \sqrt2$ yarım çemberi, $K + \frac{i}{2} K'$ noktasından $-K + \frac{i}{2} K'$ noktasına giden doğru parçasına gider.

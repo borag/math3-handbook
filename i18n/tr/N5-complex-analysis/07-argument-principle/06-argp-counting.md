@@ -71,7 +71,7 @@ $f(z) = e^{z} - 5z^2$ olsun. Birim çember üzerinde $|5z^2| = 5 > e \ge |e^{z}|
 Hata $0.605^{N_q}$ gibi azalır. $N_q = 64$ için polinom $z^2 - 0.233849 z - 0.224807$ olur ve gösterilen bütün basamaklar doğrudur.
 :::
 
-Bu hız, @exr:argp-delves-lyness alıştırmasında görüldüğü gibi, @prop:cif-trapezoid-error içindeki örtüşme hatasından gelir. Çemberin içindeki bir $a$ sıfırı $(|a|/r)^{N_q}$ büyüklüğünde, dışındaki bir sıfır ise $(r/|a|)^{N_q}$ büyüklüğünde hata ekler. Bu yüzden çember bütün sıfırlardan bir pay bırakmalıdır.
+Bu hız, @exr:argp-delves-lyness alıştırmasında görüldüğü gibi, @prop:cif-trapezoid-error içindeki örtüşme hatasından gelir. Çemberin içindeki bir $a$ sıfırı $(|a|/r)^{N_q}$ büyüklüğünde, dışındaki bir sıfır ise $(r/|a|)^{N_q}$ büyüklüğünde hata ekler. Bu yüzden çember ile bütün sıfırlar arasında bir pay bırakılmalıdır.
 
 $N$ büyük olduğunda Newton özdeşlikleri doğruluğunu yitirir, çünkü verilen sıfırlara sahip polinom kötü koşulludur. Delves ve Lyness yöntemi her seferinde birkaç sıfır için önerdi. $s_0$ büyükse diski daha küçük disklere bölün ve her birini ayrı ele alın.
 

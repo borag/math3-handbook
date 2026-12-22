@@ -21,7 +21,7 @@ $$ f(z) = \frac{1}{z^2} + \frac{1}{z^3} + \frac{1}{z^4} + \cdots . $$
 $$ f(z) = \frac{1}{z - 1} - 1 + (z - 1) - (z - 1)^2 + \cdots . $$
 :::
 
-Bu üç seri, $f$'nin @fig:laur-opening içindeki resimde gösterilen üç halka üzerindeki Laurent serileridir. Birincisinde bir negatif kuvvet vardır, ikincisinde yalnızca negatif kuvvetler vardır, üçüncüsünde yine bir negatif kuvvet vardır. Negatif kuvvetler, iç çemberin içinde kalan noktalarda olanı kaydeder: birincide $0$ noktası, ikincide $0$ ve $1$ noktalarının ikisi, üçüncüde $1$ noktası.
+Bu üç seri, $f$'nin @fig:laur-opening içindeki resimde gösterilen üç halka üzerindeki Laurent serileridir. Birincisinde tek bir negatif kuvvet vardır, ikincisinde yalnızca negatif kuvvetler vardır, üçüncüsünde yine tek bir negatif kuvvet vardır. Negatif kuvvetler, iç çemberin içinde kalan noktalarda olanı kaydeder: birincide $0$ noktası, ikincide $0$ ve $1$ noktalarının ikisi, üçüncüde $1$ noktası.
 
 ## Üstel fonksiyondan seriler
 
@@ -45,7 +45,7 @@ $$ \frac{z}{e^z - 1} = \sum_{n = 0}^{\infty} \frac{B_n}{n!} \, z^n \quad (|z| < 
 ::: proposition prop:laur-bernoulli (Bernoulli sayıları)
 1. @eq:laur-bernoulli serisinin yakınsaklık yarıçapı $2\pi$'dir.
 2. $B_0 = 1$ ve her $n \ge 1$ için $\sum_{k = 0}^{n} \binom{n + 1}{k} B_k = 0$.
-3. $B_1 = -\frac12$ ve her tek $n \ge 3$ için $B_n = 0$.
+3. $B_1 = -\frac12$ ve tek sayı olan her $n \ge 3$ için $B_n = 0$.
 4. $0 < |z| < \pi$ için, $\cot z = \cos z / \sin z$ olmak üzere,
 $$ \cot z = \sum_{k = 0}^{\infty} \frac{(-4)^k B_{2k}}{(2k)!} \, z^{2k - 1} = \frac{1}{z} - \frac{z}{3} - \frac{z^3}{45} - \cdots . $$ {#eq:laur-cot}
 :::
@@ -59,7 +59,7 @@ $(n + 1)!$ ile çarpın. Sabit terim $B_0 = 1$ verir.
 
 3. Madde 2'de $n = 1$ için $B_0 + 2B_1 = 0$ olur, yani $B_1 = -\frac12$. Sonra
 $$ \frac{z}{e^z - 1} + \frac{z}{2} = \frac{z}{2} \cdot \frac{e^z + 1}{e^z - 1} . $$
-$z$ yerine $-z$ yazın ve kesrin payını ve paydasını $-e^z$ ile çarpın. Sağ taraf değişmez, yani çift bir fonksiyondur. Serisinde tek kuvvet yoktur ve katsayıları, $n = 1$ dışında, @eq:laur-bernoulli katsayılarıdır. Bu yüzden her tek $n \ge 3$ için $B_n = 0$.
+$z$ yerine $-z$ yazın ve kesrin payını ve paydasını $-e^z$ ile çarpın. Sağ taraf değişmez, yani çift bir fonksiyondur. Serisinde üssü tek olan kuvvet yoktur ve katsayıları, $n = 1$ dışında, @eq:laur-bernoulli katsayılarıdır. Bu yüzden tek sayı olan her $n \ge 3$ için $B_n = 0$.
 
 4. Madde 3'teki çift fonksiyonda $z = 2iw$ alın. $e^{2iw} + 1 = 2 e^{iw} \cos w$ ve $e^{2iw} - 1 = 2i e^{iw} \sin w$ olduğundan (@eq:cps-sin-cos-exp), fonksiyon $iw \cos w / (i \sin w) = w \cot w$ olur. Serisi, $|2iw| < 2\pi$, yani $|w| < \pi$ için $\sum_k B_{2k} (2iw)^{2k}/(2k)!$ olur. $w$'ye bölün.
 :::
@@ -101,7 +101,7 @@ for j := -m; j <= m; j++ {
 }
 ```
 
-Hatanın biçimi Bölüm 4'tekiyle aynıdır (@prop:cif-trapezoid-error). Laurent serisini toplamın içine koyun. $\omega^{kj}$ kuvvetleri, $N$ sayısı $j$'yi bölüyorsa $N$'ye, bölmüyorsa $0$'a toplanır. Böylece
+Hatanın biçimi Bölüm 4'tekiyle aynıdır (@prop:cif-trapezoid-error). Laurent serisini toplamın içine koyun. $\omega^{kj}$ kuvvetlerinin toplamı, $N$ sayısı $j$'yi bölüyorsa $N$, bölmüyorsa $0$ olur. Böylece
 $$ \tilde c_n = \sum_{l \in \mathbb{Z}} c_{n + lN} \, \rho^{lN} = c_n + c_{n + N} \rho^N + c_{n - N} \rho^{-N} + \cdots . $$ {#eq:laur-aliasing}
 Dairesel halkada $\rho_1 < \rho < \rho_2$ seçin. @eq:laur-estimate gereğince $l \ge 1$ için $|c_{n + lN} \rho^{lN}| \le M(\rho_2) \rho_2^{-n} (\rho/\rho_2)^{lN}$ olur ve $l \le -1$ için $\rho_1/\rho$ ile benzer bir sınır geçerlidir. Bu yüzden hata $N$ arttıkça geometrik olarak azalır ve en iyi çember, yarıçap oranlarıyla ölçüldüğünde dairesel halkanın ortasına yakın durur.
 

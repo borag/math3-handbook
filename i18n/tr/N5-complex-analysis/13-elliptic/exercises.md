@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:ell-periods-orders {level=1}
-$\Lambda$ için her eliptik fonksiyonun mertebesini bulun: (a) $\wp^2$; (b) $\wp'^2$; (c) $\wp(2z)$; (d) $\frac{1}{\wp - e_1}$; (e) $\wp(z) + \wp(z + \frac{\omega_1}{2})$. Her durumda bir temel paralelkenardaki kutupları verin.
+$\Lambda$ için şu eliptik fonksiyonların her birinin mertebesini bulun: (a) $\wp^2$; (b) $\wp'^2$; (c) $\wp(2z)$; (d) $\frac{1}{\wp - e_1}$; (e) $\wp(z) + \wp(z + \frac{\omega_1}{2})$. Her durumda bir temel paralelkenardaki kutupları verin.
 :::
 
 ::: exercise exr:ell-laurent {level=1}

@@ -96,7 +96,7 @@ Bir $U$ açık kümesi üzerinde analitik olan fonksiyon $U$ üzerinde holomorft
 ::: lean cor:cps-analytic-holomorphic
 :::
 
-Bölüm 4 bunun karşıtını ispatlar. Gerçek doğruda karşıtı geçersizdir (@pit:cps-real-series).
+Bölüm 4 bunun karşıtını ispatlar. Gerçek sayı doğrusunda karşıtı geçersizdir (@pit:cps-real-series).
 
 ::: check chk:cps-analytic
 1. $1/(1 - z)$ fonksiyonunu $b = i$ etrafında açın ve yeni serinin yarıçapını bulun.

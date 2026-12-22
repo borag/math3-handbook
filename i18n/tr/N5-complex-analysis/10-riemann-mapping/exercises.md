@@ -59,7 +59,7 @@ $U$ bir bölge olsun ve $(f_n)$, $H(U)$ içinde yerel sınırlı bir dizi olsun.
 $U \ne \mathbb{C}$ basit bağlantılı olsun, $a \in U$ olsun ve $f$, taban noktası $a$ olan Riemann dönüşümü olsun.
 
 1. $U$'nun otomorfizmalarının, $T$ bir $\mathbb{D}$ otomorfizması olmak üzere $f^{-1} \circ T \circ f$ biçimindeki dönüşümler olduğunu gösterin.
-2. $S(a) = a$ olan bir $S$ otomorfizmasının, bir gerçek $\theta$ için $f^{-1}(e^{i\theta} f)$ olduğunu ve ayrıca $S'(a) > 0$ ise $S$'nin özdeşlik olduğunu gösterin.
+2. $S(a) = a$ olan bir $S$ otomorfizmasının, bir gerçek $\theta$ için $f^{-1}(e^{i\theta} f)$ olduğunu ve ayrıca $S'(a) > 0$ ise $S$'nin birim dönüşüm olduğunu gösterin.
 3. $U$'nun otomorfizmalarının $U$ üzerinde geçişli etki ettiğini gösterin.
 :::
 

@@ -30,7 +30,7 @@ Bu yüzden $M \binom{z}{1}$ vektörü $T_M(z)$ noktasını, $M \binom{1}{0} = \b
 ::: theorem thm:conf-mobius-group (Möbius dönüşümleri ve matrisler)
 $M$ ve $N$, $2 \times 2$ tersinir karmaşık matrisler olsun.
 
-1. $T_M \circ T_N = T_{MN}$ ve $T_I$ özdeşlik dönüşümüdür.
+1. $T_M \circ T_N = T_{MN}$ ve $T_I$ birim dönüşümdür.
 2. $T_M$, $\hat{\mathbb{C}}$'nin birebir örten bir dönüşümüdür ve tersi $T_{M^{-1}}$'dir. $\frac{az + b}{cz + d}$ dönüşümünün tersi $\frac{dw - b}{-cw + a}$'dır.
 3. $T_M = T_N$ eşitliği ancak ve ancak sıfırdan farklı bir $\lambda$ sayısı için $N = \lambda M$ ise sağlanır.
 
@@ -43,9 +43,9 @@ Demek ki Möbius dönüşümleri bileşke ve ters alma altında kapalıdır. Her
 3. $N = \lambda M$ ise $Nv$ ve $Mv$ vektörleri orantılıdır. Tersine, $T_M = T_N$ olsun. O zaman $P = M^{-1} N$ için $T_P = T_I$ olur. $T_P$ dönüşümü $0$, $\infty$ ve $1$ noktalarını sabit bırakır. Bu yüzden $P \binom01$ vektörü $\binom01$'in, $P \binom10$ vektörü $\binom10$'ın bir katıdır ve $P$ köşegendir: $P = \operatorname{diag}(\lambda, \mu)$. Sonra $T_P(1) = \frac{\lambda}{\mu} = 1$ olur, yani $P = \lambda I$ ve $N = \lambda M$ bulunur. $\det M = 1$ ise $\lambda M$ matrisinin determinantı ancak ve ancak $\lambda^2 = 1$ ise $1$ olur.
 :::
 
-Cebir diliyle, Möbius dönüşümleri bileşke altında bir grup oluşturur. Bu grup, tersinir matrislerin sıfırdan farklı skaler matrislere göre bölümüdür. Bölümün programı bir Möbius dönüşümünü $2 \times 2$ karmaşık bir matris olarak saklar, dönüşümleri [[matrix-product]] ile bileşke yapar ve 2. maddedeki matrisle tersini alır.
+Cebir diliyle, Möbius dönüşümleri bileşke altında bir grup oluşturur. Bu grup, tersinir matrislerin sıfırdan farklı skaler matrislere göre bölüm grubudur. Bölümün programı bir Möbius dönüşümünü $2 \times 2$ karmaşık bir matris olarak saklar, dönüşümleri [[matrix-product]] ile bileşke yapar ve 2. maddedeki matrisle tersini alır.
 
-## Dört türden çarpanlar
+## Dört tür çarpan
 
 Her Möbius dönüşümü, dört basit türden dönüşümün bileşkesidir: $z \mapsto z + b$ ötelemeleri, $r > 0$ için $z \mapsto r z$ ölçeklemeleri, $z \mapsto e^{i\theta} z$ dönmeleri ve $z \mapsto \frac{1}{z}$ evirmesi. $c = 0$ ise $T(z) = \frac{a}{d} z + \frac{b}{d}$ olur; bu, bir dönme ve bir ölçeklemenin ardından bir öteleme demektir. $c \ne 0$ ise bölme işlemi şunu verir:
 $$ \frac{az + b}{cz + d} = \frac{a}{c} - \frac{ad - bc}{c^2} \cdot \frac{1}{z + d/c} , $$ {#eq:conf-mobius-factors}

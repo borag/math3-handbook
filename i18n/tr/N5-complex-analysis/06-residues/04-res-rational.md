@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bütün gerçek doğru üzerindeki bir integral, $[-R, R]$ üzerindeki integrallerin limitidir. Bu doğru parçası kapalı bir eğri değildir, bu yüzden onu $C(0, R)$ çemberinin üst yarısıyla kapatırız:
+Bütün gerçek sayı doğrusu üzerindeki bir integral, $[-R, R]$ üzerindeki integrallerin limitidir. Bu doğru parçası kapalı bir eğri değildir, bu yüzden onu $C(0, R)$ çemberinin üst yarısıyla kapatırız:
 $$ S_R(t) = R e^{it} , \qquad 0 \le t \le \pi . $$
 $\Gamma_R = [-R, R] + S_R$ kapalı eğrisi, @fig:res-opening içindeki gibi, $\{|z| < R, \operatorname{Im} z > 0\}$ yarım diskinin çevresinde saat yönünün tersine bir kez döner. Eğrinin indisi yarım diskin her noktası için $1$, kapalı yarım diskin dışındaki her nokta için $0$'dır. $S_R$ üzerindeki integral $0$'a yakınsarsa, üst yarı düzlemdeki rezidüler doğru üzerindeki integrali verir.
 
@@ -46,10 +46,10 @@ Büyük $R$ için $S_R$ üzerinde $|P/Q| \le K/R^2$ olur, yani $R M(R) \to 0$ ve
 ::: example ex:res-quartic-integral ($1/(1 + x^4)$ integrali)
 $1 + z^4$'ün üst yarı düzlemdeki sıfırları $a_0 = e^{i\pi/4}$ ve $a_1 = e^{3i\pi/4}$'tür. Bunların rezidüleri $-\frac{a_0}{4}$ ve $-\frac{a_1}{4}$'tür (@ex:res-quartic). Burada $a_0 + a_1 = i\sqrt2$ olur ve
 $$ \int_{-\infty}^{\infty} \frac{dx}{1 + x^4} = 2\pi i \Big( -\frac{i\sqrt2}{4} \Big) = \frac{\pi}{\sqrt2} \approx 2.2214 . $$
-Integrand çifttir, bu yüzden $\int_0^\infty \frac{dx}{1 + x^4} = \frac{\pi}{2\sqrt2}$ olur. N1'de bu integral, iki ikinci dereceden çarpanla basit kesirlere ayırmayı gerektirir.
+Integrand çifttir, bu yüzden $\int_0^\infty \frac{dx}{1 + x^4} = \frac{\pi}{2\sqrt2}$ olur. N1'de bu integral, ikinci dereceden iki çarpanla basit kesirlere ayırmayı gerektirir.
 :::
 
-::: example ex:res-two-quadratics (İki ikinci dereceden çarpan)
+::: example ex:res-two-quadratics (İkinci dereceden iki çarpan)
 $f(z) = \frac{1}{(z^2 + 1)(z^2 + 4)}$ olsun. Üst yarı düzlemdeki kutuplar $i$ ve $2i$'dir ve ikisi de basittir. @eq:res-simple-pole gereğince
 $$ \operatorname{Res}(f, i) = \frac{1}{2i \cdot 3} = \frac{1}{6i} , \qquad \operatorname{Res}(f, 2i) = \frac{1}{(-3) \cdot 4i} = -\frac{1}{12i} . $$
 Toplam $\frac{1}{12i}$'dir ve @eq:res-rational gereğince $\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 1)(x^2 + 4)} = \frac{2\pi i}{12i} = \frac{\pi}{6}$ bulunur. Kontrol için: $\frac{1}{(x^2 + 1)(x^2 + 4)} = \frac13 \big( \frac{1}{x^2 + 1} - \frac{1}{x^2 + 4} \big)$ ve iki integral $\pi$ ile $\frac{\pi}{2}$'dir, bu yüzden değer $\frac13 \cdot \frac{\pi}{2} = \frac{\pi}{6}$ olur.
@@ -71,7 +71,7 @@ Limit yoksa esas değer tanımsızdır.
 ::: lean def:res-principal-value
 :::
 
-İkisi de bir **Cauchy esas değeri** (Cauchy principal value) tanımıdır. N1 anlamındaki has olmayan integral (@def:improper-integral), iki ucun birbirinden bağımsız hareket etmesine izin verir. Bu integral yakınsaksa esas değer vardır ve değeri aynıdır. Karşıtı yanlıştır. $\frac{x}{1 + x^2}$ fonksiyonu tektir, bu yüzden $\int_{-R}^{R} = 0$ ve esas değer $0$'dır. Ama $\int_0^R \frac{x \, dx}{1 + x^2} = \frac12 \ln(1 + R^2) \to \infty$ olur. Aynı biçimde $\operatorname{PV} \int_{-1}^{1} \frac{dx}{x} = 0$ iken $\int_0^1 \frac{dx}{x}$ ıraksar.
+İkisi de bir **Cauchy esas değeri** (Cauchy principal value) tanımıdır. N1 anlamındaki has olmayan integral (@def:improper-integral), iki ucun birbirinden bağımsız hareket etmesine izin verir. Bu integral yakınsaksa esas değer vardır ve değeri aynıdır. Karşıtı yanlıştır. $\frac{x}{1 + x^2}$ tek fonksiyondur, bu yüzden $\int_{-R}^{R} = 0$ ve esas değer $0$'dır. Ama $\int_0^R \frac{x \, dx}{1 + x^2} = \frac12 \ln(1 + R^2) \to \infty$ olur. Aynı biçimde $\operatorname{PV} \int_{-1}^{1} \frac{dx}{x} = 0$ iken $\int_0^1 \frac{dx}{x}$ ıraksar.
 
 $\Gamma_R$ üzerindeki kontur integralleri $[-R, R]$ gibi simetrik aralıklar kullanır, bu yüzden esas değerleri hesaplar. İntegrand yalnızca $\frac1x$ gibi azalıyorsa yarım çember artık $0$ vermez.
 

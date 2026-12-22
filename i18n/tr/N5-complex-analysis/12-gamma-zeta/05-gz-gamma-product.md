@@ -58,7 +58,7 @@ Son integral, @prop:res-keyhole içindeki anahtar deliği konturu gereğince $\f
 ::: lean thm:gz-reflection
 :::
 
-@fig:gz-reflection içindeki resim iki tarafı gerçek doğru üzerinde karşılaştırıyor. $z = \frac12$ için formül yine $\Gamma(\frac12)^2 = \pi$ verir. Yansıma formülü sayesinde $\Gamma$ fonksiyonunun $\operatorname{Re} z < \frac12$ üzerindeki değerleri, $\operatorname{Re} z > \frac12$ üzerindeki değerlerinden elde edilir. Aşağıdaki program bunu kullanır.
+@fig:gz-reflection içindeki resim iki tarafı gerçek sayı doğrusu üzerinde karşılaştırıyor. $z = \frac12$ için formül yine $\Gamma(\frac12)^2 = \pi$ verir. Yansıma formülü sayesinde $\Gamma$ fonksiyonunun $\operatorname{Re} z < \frac12$ üzerindeki değerleri, $\operatorname{Re} z > \frac12$ üzerindeki değerlerinden elde edilir. Aşağıdaki program bunu kullanır.
 
 ::: figure fig:gz-reflection {fig=n5-gz-reflection width=0.5}
 $-1.5 < x < 2.5$ üzerinde $\frac{\pi}{\sin \pi x}$ fonksiyonu (vurgulu), $|y| = 8$ düzeyinde kesilmiş, ve tam sayı olmayan $x = \frac{k}{10}$ noktalarında $\Gamma(x) \Gamma(1 - x)$ çarpımları (noktalar). Noktalar eğrinin üzerindedir. $x = \frac12$ noktasında ikisi de $\pi$'dir.
@@ -137,7 +137,7 @@ t := z + complex(lanczosG+0.5, 0)
 return complex(math.Sqrt(2*math.Pi), 0) * cmplx.Pow(t, z+0.5) * cmplx.Exp(-t) * x
 ```
 
-Paketin testleri şunları kontrol eder: $n \le 15$ için $\Gamma(n) = (n - 1)!$ ve $10^{-13}$ bağıl hatayla $\Gamma(\frac12) = \sqrt\pi$, yansıma formülü birkaç noktada, gerçek eksenin dışında $\Gamma(z + 1) = z \Gamma(z)$ ve @exr:gz-gamma-critical içindeki $|\Gamma(\frac12 + it)|^2 = \frac{\pi}{\cosh \pi t}$ özdeşliği.
+Paketin testleri şunları kontrol eder: $10^{-13}$ bağıl hatayla, $n \le 15$ için $\Gamma(n) = (n - 1)!$ ve $\Gamma(\frac12) = \sqrt\pi$ eşitlikleri, yansıma formülü birkaç noktada, gerçek eksenin dışında $\Gamma(z + 1) = z \Gamma(z)$ ve @exr:gz-gamma-critical içindeki $|\Gamma(\frac12 + it)|^2 = \frac{\pi}{\cosh \pi t}$ özdeşliği.
 
 ::: check chk:gz-gamma-product
 1. @eq:gz-gauss eşitliğini $z = 1$ noktasında kullanarak limitin $\Gamma(1) = 1$ olduğunu kontrol edin.

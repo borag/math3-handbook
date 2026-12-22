@@ -84,7 +84,7 @@ $A$ üzerinde $g^2 = z$ olduğunu varsayın. O zaman $g$'nin sıfırı yoktur ve
 :::
 
 ::: solution exr:rmt-real-symmetric
-$g(z) = \overline{f(\bar z)}$ olsun. $g$, $U$ üzerinde holomorfdur, çünkü her noktadaki kuvvet serileri $f$'nin eşlenik serileridir. $g$, $U$'yu $\mathbb{D}$ üzerine birebir örten biçimde gönderir ve $g(a) = \overline{f(a)} = 0$, $g'(a) = \overline{f'(a)} = f'(a) > 0$ olur. @thm:rmt-uniqueness gereğince $g = f$ olur. $U$ içindeki gerçek $x$ için bu $f(x) = \overline{f(x)}$ verir, yani $f(x)$ gerçektir.
+$g(z) = \overline{f(\bar z)}$ olsun. $g$, $U$ üzerinde holomorftur, çünkü her noktadaki kuvvet serileri $f$'nin eşlenik serileridir. $g$, $U$'yu $\mathbb{D}$ üzerine birebir örten biçimde gönderir ve $g(a) = \overline{f(a)} = 0$, $g'(a) = \overline{f'(a)} = f'(a) > 0$ olur. @thm:rmt-uniqueness gereğince $g = f$ olur. $U$ içindeki gerçek $x$ için bu $f(x) = \overline{f(x)}$ verir, yani $f(x)$ gerçektir.
 :::
 
 ::: solution exr:rmt-montel-converse
@@ -97,8 +97,8 @@ Montel teoremiyle $(f_n)$'nin her alt dizisinin yerel düzgün yakınsayan bir a
 
 ::: solution exr:rmt-automorphisms
 1. $T$, $\mathbb{D}$'nin bir otomorfizması ise $f^{-1} \circ T \circ f$, $U$'nun kendi üzerine holomorf birebir örten bir dönüşümüdür. Tersine, $U$'nun bir $S$ otomorfizması için $T = f \circ S \circ f^{-1}$, $\mathbb{D}$'nin bir otomorfizmasıdır ve $S = f^{-1} \circ T \circ f$ olur.
-2. $S(a) = a$ ise $T(0) = 0$ olur, bu yüzden @thm:conf-disc-automorphisms gereğince $T(w) = e^{i\theta} w$ olur. Zincir kuralıyla $S'(a) = (f^{-1})'(0) \, e^{i\theta} f'(a) = e^{i\theta}$ bulunur. $S'(a) > 0$ ise $e^{i\theta} = 1$ olur ve $S$ özdeşlik dönüşümüdür.
-3. $b \in U$ için $S = f^{-1} \circ \varphi_{-f(b)} \circ f$ dönüşümü $U$'nun bir otomorfizmasıdır ve $\varphi_{-f(b)}(0) = f(b)$ olduğundan $S(a) = b$ olur. Bu dönüşüme $S_b$ deyin. O zaman $S_c \circ S_b^{-1}$, $b$'yi $c$'ye götüren bir otomorfizmadır.
+2. $S(a) = a$ ise $T(0) = 0$ olur, bu yüzden @thm:conf-disc-automorphisms gereğince $T(w) = e^{i\theta} w$ olur. Zincir kuralıyla $S'(a) = (f^{-1})'(0) \, e^{i\theta} f'(a) = e^{i\theta}$ bulunur. $S'(a) > 0$ ise $e^{i\theta} = 1$ olur ve $S$ birim dönüşümdür.
+3. $b \in U$ için $S = f^{-1} \circ \varphi_{-f(b)} \circ f$ dönüşümü $U$'nun bir otomorfizmasıdır ve $\varphi_{-f(b)}(0) = f(b)$ olduğundan $S(a) = b$ olur. Bu dönüşüme $S_b$ deyin. O zaman $S_c \circ S_b^{-1}$, $U$'nun $b$'yi $c$'ye götüren bir otomorfizmasıdır.
 :::
 
 ::: solution exr:rmt-quarter
@@ -112,7 +112,7 @@ $g$ birebir olduğundan çemberin görüntüsü bir Jordan eğrisidir ve integra
 ::: solution exr:rmt-caratheodory
 1. $z = z_0 + \rho e^{i\theta}$ yazın. $C_\rho$ yayı, uzunluğu $\pi$'den küçük bir $\theta$ aralığına karşılık gelir. Cauchy-Schwarz eşitsizliğinden şu çıkar:
 $$ L(\rho)^2 = \Big( \int |g'(z)| \, \rho \, d\theta \Big)^2 \le \pi \rho^2 \int |g'(z)|^2 \, d\theta. $$
-$\rho$'ya bölün ve $\rho \in (\delta, \sqrt\delta)$ üzerinden integralini alın. Sağ taraf, $|g'|^2$'nin $\mathbb{D}$'nin bir parçası üzerindeki integralinin $\pi$ katı olur. Bu, görüntüsünün alanıdır ve en çok $\operatorname{area}(U)$ kadardır. $\int_\delta^{\sqrt\delta} \frac{d\rho}{\rho} = \frac12 \log \frac1\delta$ olduğundan, aralıkta $L(\rho)^2$'nin en küçük değeri en çok $\frac{2\pi \operatorname{area}(U)}{\log(1/\delta)}$ kadardır.
+$\rho$'ya bölün ve $\rho \in (\delta, \sqrt\delta)$ üzerinden integralini alın. Sağ taraf, $|g'|^2$'nin $\mathbb{D}$'nin bir parçası üzerindeki integralinin $\pi$ katı olur. Bu integral, o parçanın görüntüsünün alanıdır ve en çok $\operatorname{area}(U)$ kadardır. $\int_\delta^{\sqrt\delta} \frac{d\rho}{\rho} = \frac12 \log \frac1\delta$ olduğundan, aralıkta $L(\rho)^2$'nin en küçük değeri en çok $\frac{2\pi \operatorname{area}(U)}{\log(1/\delta)}$ kadardır.
 2. $g$'nin düzgün sürekli olmadığını varsayın. O zaman $\varepsilon > 0$ ve $|z_n - z_n'| \to 0$, $|g(z_n) - g(z_n')| \ge \varepsilon$ olan $z_n, z_n'$ vardır. Bir alt diziye geçince ikisi de bir $z_0$ noktasına yakınsar ve $g$, $\mathbb{D}$'nin kompakt alt kümelerinde düzgün sürekli olduğundan $|z_0| = 1$ olur. $\varepsilon < \operatorname{dist}(g(0), J)$ alabiliriz. $\frac{\varepsilon}{3}$ için ipucundaki gibi $\eta < \frac{\varepsilon}{3}$ seçin, sonra $\delta$'yı madde 1'deki sınır $\eta^2$'den küçük olacak ve $0 \notin D(z_0, \sqrt\delta)$ olacak kadar küçük alın. $\rho$'yu madde 1'deki gibi seçin. $g(C_\rho)$ eğrisinin uzunluğu $\eta$'dan küçüktür, bu yüzden uç noktaları $p, q$ vardır. Bunlar $J$ üzerindedir, çünkü $|z| \to 1$ iken $g(z)$, $U$'nun her kompakt alt kümesinden çıkar. Böylece $|p - q| < \eta$ olur ve $J$'nin $p$'den $q$'ya giden bir $\beta$ yayının çapı $\frac{\varepsilon}{3}$'ten küçüktür. $g(C_\rho)$ eğrisi $U$'yu iki parçaya ayırır: biri $g(C_\rho) \cup \beta$ ile, öbürü $g(C_\rho)$ ve diğer yay ile sınırlanır. Parçalardan biri $g(D(z_0, \rho) \cap \mathbb{D})$'dir, diğeri $g(0)$'ı içerir. $g(C_\rho) \cup \beta$ içindeki parçanın çapı $\frac{2\varepsilon}{3}$'ten küçüktür ve sınırı $J$ ile kesişir, bu yüzden $\varepsilon < \operatorname{dist}(g(0), J)$ olduğundan $g(0)$'ı içermez. Dolayısıyla $g(D(z_0, \rho) \cap \mathbb{D})$ bu parçadır. Büyük $n$ için hem $z_n$ hem $z_n'$, $D(z_0, \rho)$ içindedir, bu yüzden $|g(z_n) - g(z_n')| < \varepsilon$ olur ve bu bir çelişkidir. $\mathbb{D}$ üzerinde düzgün sürekli bir fonksiyon $\bar{\mathbb{D}}$ üzerine sürekli olarak genişletilebilir, çünkü Cauchy dizilerini Cauchy dizilerine götürür ve $\mathbb{C}$ tamdır (@def:cmpl-complete).
 :::
 

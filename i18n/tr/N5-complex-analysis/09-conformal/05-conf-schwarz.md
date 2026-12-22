@@ -26,7 +26,7 @@ Sıfırdan farklı bir $z_0$ için $|f(z_0)| = |z_0|$ ise ya da $|f'(0)| = 1$ is
 @thm:conf-schwarz-lemma ile verilen sonuca **Schwarz lemması** (Schwarz lemma) denir. @fig:conf-schwarz bunu diski kendi içine götüren bir dönüşüm için gösteriyor: her $|z| = r$ çemberi, aynı çemberin içinde kalan bir eğriye gider.
 
 ::: figure fig:conf-schwarz {fig=n5-conf-schwarz width=0.45}
-$|z| = 0.3, 0.6, 0.9$ çemberleri (kesikli) ve bunların $f(z) = z \frac{z + 0.5}{1 + 0.5 z}$ altındaki görüntüleri. Bu $f$, $\mathbb{D}$'yi $\mathbb{D}$'ye götürür ve $f(0) = 0$'dır. Üç çember üzerinde $|f|$'nin en büyük değerleri $0.209$, $0.508$ ve $0.869$'dur ve $r > 0$ noktalarında alınır. Burada $f'(0) = 0.5$'tir.
+$|z| = 0.3, 0.6, 0.9$ çemberleri (kesikli) ve bunların $f(z) = z \frac{z + 0.5}{1 + 0.5 z}$ altındaki görüntüleri. Bu $f$, $\mathbb{D}$'yi $\mathbb{D}$'nin içine götürür ve $f(0) = 0$'dır. Üç çember üzerinde $|f|$'nin en büyük değerleri $0.209$, $0.508$ ve $0.869$'dur ve $r > 0$ noktalarında alınır. Burada $f'(0) = 0.5$'tir.
 :::
 
 ## Diskin otomorfizmaları
@@ -52,7 +52,7 @@ Birinci eşitsizlikte $z \ne w$ olan bir çift için ya da ikincisinde bir $z$ i
 :::
 
 ::: proof
-$w$'yi sabitleyin ve $g = \varphi_{f(w)} \circ f \circ \varphi_{-w}$ alın. Bu $g$, $\mathbb{D}$'yi $\mathbb{D}$'ye götürür ve $g(0) = \varphi_{f(w)}(f(w)) = 0$ olur. Schwarz lemmasına göre $|g(\zeta)| \le |\zeta|$ olur. $\zeta = \varphi_w(z)$ koyun. O zaman $g(\zeta) = \varphi_{f(w)}(f(z))$ olur ve eşitsizlik $|\varphi_{f(w)}(f(z))| \le |\varphi_w(z)|$ biçimini alır. Bu, @eq:conf-schwarz-pick içindeki birinci eşitsizliktir. İkinci eşitsizlik için $|g'(0)| \le 1$ eşitsizliğini ve @eq:conf-phi-derivative ile zincir kuralını kullanın:
+$w$'yi sabitleyin ve $g = \varphi_{f(w)} \circ f \circ \varphi_{-w}$ alın. Bu $g$, $\mathbb{D}$'yi $\mathbb{D}$'nin içine götürür ve $g(0) = \varphi_{f(w)}(f(w)) = 0$ olur. Schwarz lemmasına göre $|g(\zeta)| \le |\zeta|$ olur. $\zeta = \varphi_w(z)$ koyun. O zaman $g(\zeta) = \varphi_{f(w)}(f(z))$ olur ve eşitsizlik $|\varphi_{f(w)}(f(z))| \le |\varphi_w(z)|$ biçimini alır. Bu, @eq:conf-schwarz-pick içindeki birinci eşitsizliktir. İkinci eşitsizlik için $|g'(0)| \le 1$ eşitsizliğini ve @eq:conf-phi-derivative ile zincir kuralını kullanın:
 $$ g'(0) = \varphi_{f(w)}'(f(w)) \, f'(w) \, \varphi_{-w}'(0) = \frac{f'(w) (1 - |w|^2)}{1 - |f(w)|^2} . $$
 Eşitlik durumunda Schwarz lemmasına göre $g$ bir dönmedir, bu yüzden $f = \varphi_{-f(w)} \circ g \circ \varphi_w$ bir otomorfizmadır.
 :::
@@ -69,7 +69,7 @@ $$ d(z, w) = \log \frac{1 + \rho(z, w)}{1 - \rho(z, w)} = 2 \operatorname{artanh
 ::: lean def:conf-hyperbolic-distance
 :::
 
-$0 \le r < 1$ için $d(0, r) = \log \frac{1 + r}{1 - r}$ bulunur ve bu, $r \to 1$ iken sonsuza ıraksar. Yani birim çember, diskin her noktasından sonsuz uzaktadır. Aynı sayı, $[0, r]$ doğru parçasının hiperbolik uzunluğu olan $\int_0^r \frac{2 \, dt}{1 - t^2}$ integralidir. $d(z, w)$'nin, $z$'den $w$'ye giden bir eğrinin en küçük hiperbolik uzunluğu $\int_\gamma \frac{2 |dz|}{1 - |z|^2}$ olduğu ve $d$'nin $\mathbb{D}$ üzerinde bir [[metric]] olduğu gösterilebilir. Bu bilgileri ispatsız kullanırız.
+$0 \le r < 1$ için $d(0, r) = \log \frac{1 + r}{1 - r}$ bulunur ve bu, $r \to 1$ iken sonsuza ıraksar. Yani birim çember, diskin her noktasından sonsuz uzaktadır. Aynı sayı, $[0, r]$ doğru parçasının hiperbolik uzunluğu olan $\int_0^r \frac{2 \, dt}{1 - t^2}$ integralidir. $d(z, w)$'nin, $z$'den $w$'ye giden eğrilerin hiperbolik uzunluklarının en küçüğü, yani en küçük $\int_\gamma \frac{2 |dz|}{1 - |z|^2}$ olduğu ve $d$'nin $\mathbb{D}$ üzerinde bir [[metric]] olduğu gösterilebilir. Bu bilgileri ispatsız kullanırız.
 
 ::: corollary cor:conf-hyperbolic-contraction (Holomorf dönüşümler uzaklıkları artırmaz)
 $f \colon \mathbb{D} \to \mathbb{D}$ holomorf olsun. O zaman her $z, w \in \mathbb{D}$ için $d(f(z), f(w)) \le d(z, w)$ olur. $\mathbb{D}$'nin otomorfizmaları $d$'yi korur, yani $(\mathbb{D}, d)$'nin izometrileridir.

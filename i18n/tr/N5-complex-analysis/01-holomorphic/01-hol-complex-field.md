@@ -99,7 +99,7 @@ Sıralı bir cisimde her kare en az $0$'dır ve $1 = 1^2 > 0$'dır. Böylece $-1
 Bu yüzden bu kitaptaki her eşitsizlik gerçek sayılar arasındadır: modüller, gerçek kısımlar, sanal kısımlar ya da argümanlar.
 
 ::: pitfall
-$i$ sayısı, bir formülün kullanabileceği hiçbir anlamda $-1$'in biricik karekökü değildir. $-i$ ikinci bir köktür ve karmaşık eşlenik alma bu ikisini yer değiştirir ve bütün işlemleri korur. $\sqrt{zw} = \sqrt z \sqrt w$ gibi bir kural bu nedenle bozulur: $\sqrt{-1} = i$ alınırsa $1 = \sqrt{(-1)(-1)} = i \cdot i = -1$ çıkar. Bir kökün seçimini @sec:hol-polar kesinleştirir.
+$i$ sayısı, bir formülün kullanabileceği hiçbir anlamda $-1$'in biricik karekökü değildir. $-i$ ikinci bir köktür ve karmaşık eşlenik alma bu ikisinin yerini değiştirir ve bütün işlemleri korur. $\sqrt{zw} = \sqrt z \sqrt w$ gibi bir kural bu nedenle bozulur: $\sqrt{-1} = i$ alınırsa $1 = \sqrt{(-1)(-1)} = i \cdot i = -1$ çıkar. Bir kökün seçimini @sec:hol-polar kesinleştirir.
 :::
 
 ::: check chk:hol-complex-field

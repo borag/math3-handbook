@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cif-computing
-1. Noktalar $1$ ve $-1$'dir ve ikisinde de $f = 1$. Böylece $\tilde a_0 = (1 + 1)/2 = 1$ ve $\tilde a_1 = (1 - 1)/2 = 0$. Gerçek $a_0$ değeri $0$'dır: @eq:cif-aliasing $j = 1$ için söylediği gibi $a_2 = 1$ katsayısı $a_0$ ile örtüşür.
+1. Noktalar $1$ ve $-1$'dir ve ikisinde de $f = 1$. Böylece $\tilde a_0 = (1 + 1)/2 = 1$ ve $\tilde a_1 = (1 - 1)/2 = 0$. Gerçek $a_0$ değeri $0$'dır: @eq:cif-aliasing eşitliğinin $j = 1$ için söylediği gibi $a_2 = 1$ katsayısı $a_0$ ile örtüşür.
 2. Burada $a_m = 2^{-m-1}$, bu yüzden @eq:cif-aliasing gereğince $a_0$'daki hata $\sum_{j \ge 1} 2^{-jN - 1} = 1/(2(2^N - 1))$ olur. $2^N > 5 \cdot 10^9 + 1$ olduğunda, yani $N = 33$'ten itibaren $10^{-10}$'un altına iner.
 3. @eq:cif-rounding gereğince $a_{20} = 1/20!$ değerine göre yuvarlama hatası yaklaşık $\varepsilon \, e^{0.1} \, 20!/0.1^{20} \approx 3 \cdot 10^{22}$ olur. Sonuç tamamen gürültüdür.
 :::
@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:cif-integrals
-1. $\zeta e^\zeta$ fonksiyonu tamdır ve $1$ çemberin içindedir. @eq:cif-formula gereğince integral $2\pi i \cdot 1 \cdot e = 2\pi i e$ olur.
+1. $\zeta e^\zeta$ bir tam fonksiyondur ve $1$ çemberin içindedir. @eq:cif-formula gereğince integral $2\pi i \cdot 1 \cdot e = 2\pi i e$ olur.
 2. $f = \sin$, $z = 0$ ve $n = 3$ ile @eq:cif-derivatives gereğince integral $2\pi i \sin'''(0)/3! = -2\pi i/6 = -\pi i/3$ olur.
 3. $\frac{1}{(\zeta - 1)(\zeta - 2)} = \frac{1}{\zeta - 2} - \frac{1}{\zeta - 1}$ yazın. $|\zeta| = 3$ üzerinde iki nokta da içeridedir ve integral $2\pi i - 2\pi i = 0$ olur. $|\zeta| = 3/2$ üzerinde $1/(\zeta - 2)$ fonksiyonu çemberi içeren bir disk üzerinde holomorftur, integrali $0$'dır ve toplam integral $-2\pi i$ olur.
 :::
@@ -98,12 +98,12 @@ $\sin(x + iy) = \sin x \cosh y + i \cos x \sinh y$ eşitliğinden $|\sin(x + iy)
 :::
 
 ::: solution exr:cif-zeta-series
-Her $n^{-z} = e^{-z \ln n}$ terimi tamdır ve $|n^{-z}| = n^{-\operatorname{Re} z}$. $c > 1$ olsun. $\operatorname{Re} z \ge c$ yarı düzleminde terimler en çok $n^{-c}$'dir ve $\sum n^{-c}$ yakınsar, bu yüzden seri orada @prop:cps-m-test gereğince düzgün yakınsar. $\operatorname{Re} z > 1$ içindeki her kompakt küme böyle bir yarı düzlemin içindedir, çünkü $\operatorname{Re} z$ fonksiyonunun onun üzerinde bir en küçük değeri vardır. @thm:cif-weierstrass gereğince $\zeta$ holomorftur ve @cor:cif-series gereğince türevi, $-(\ln n) \, n^{-z}$ türevlerinin toplamıdır.
+Her $n^{-z} = e^{-z \ln n}$ terimi bir tam fonksiyondur ve $|n^{-z}| = n^{-\operatorname{Re} z}$. $c > 1$ olsun. $\operatorname{Re} z \ge c$ yarı düzleminde terimler en çok $n^{-c}$'dir ve $\sum n^{-c}$ yakınsar, bu yüzden seri orada @prop:cps-m-test gereğince düzgün yakınsar. $\operatorname{Re} z > 1$ içindeki her kompakt küme böyle bir yarı düzlemin içindedir, çünkü $\operatorname{Re} z$ fonksiyonunun onun üzerinde bir en küçük değeri vardır. @thm:cif-weierstrass gereğince $\zeta$ holomorftur ve @cor:cif-series gereğince türevi, $-(\ln n) \, n^{-z}$ türevlerinin toplamıdır.
 :::
 
 ::: solution exr:cif-real-part-bounded
-1. $g = e^f$ fonksiyonu tamdır ve $|g| = e^{\operatorname{Re} f} \le 1$. @thm:cif-liouville gereğince $g$ sabittir. Dolayısıyla $0 = g' = f' e^f$ ve $e^f$'nin sıfırı olmadığından $f' = 0$. @thm:hol-zero-derivative gereğince $f$ sabittir.
-2. $f$ hiçbir zaman $w$ değerini almadığı için $g = 1/(f - w)$ fonksiyonu tamdır ve $|f - w| \ge \delta$ olduğundan $|g| \le 1/\delta$. Böylece $g$ sabittir ve $f = w + 1/g$ de sabittir.
+1. $g = e^f$ bir tam fonksiyondur ve $|g| = e^{\operatorname{Re} f} \le 1$. @thm:cif-liouville gereğince $g$ sabittir. Dolayısıyla $0 = g' = f' e^f$ ve $e^f$'nin sıfırı olmadığından $f' = 0$. @thm:hol-zero-derivative gereğince $f$ sabittir.
+2. $f$ hiçbir zaman $w$ değerini almadığı için $g = 1/(f - w)$ bir tam fonksiyondur ve $|f - w| \ge \delta$ olduğundan $|g| \le 1/\delta$. Böylece $g$ sabittir ve $f = w + 1/g$ de sabittir.
 :::
 
 ::: solution exr:cif-periodic
@@ -145,7 +145,7 @@ example (p : Polynomial ℂ) (hp : 0 < p.degree) : ∃ z, p.IsRoot z :=
 ::: solution exr:cif-mean-square
 1. Çember üzerinde $f(r e^{it}) = \sum_n a_n r^n e^{int}$ ve $r$ yakınsaklık yarıçapından küçük olduğu için $\sum_n |a_n| r^n$ yakınsar. Dolayısıyla
 $$ |f(r e^{it})|^2 = \sum_{m, n} a_m \bar a_n r^{m + n} e^{i(m - n)t} $$
-çift serisi $t$'de düzgün yakınsar ve terim terim integrallenebilir. $e^{i(m - n)t}$ ifadesinin $[0, 2\pi]$ üzerindeki integrali $m = n$ için $2\pi$, diğer durumlarda $0$'dır.
+çift serisi $t$'ye göre düzgün yakınsar ve terim terim integrallenebilir. $e^{i(m - n)t}$ ifadesinin $[0, 2\pi]$ üzerindeki integrali $m = n$ için $2\pi$, diğer durumlarda $0$'dır.
 2. Toplamın her terimi toplamdan küçük ya da ona eşittir ve $|f|^2$ ortalaması en çok $\max_{C(0, r)} |f|^2$'dir.
 3. $M = |f(0)| = |a_0|$ olsun. Her $r < R$ için madde 1, $\sum_n |a_n|^2 r^{2n} \le M^2 = |a_0|^2$ verir. Böylece $n \ge 1$ için $a_n = 0$ ve $D(0, R)$ üzerinde $f = a_0$ olur.
 :::
@@ -162,7 +162,7 @@ $$ \frac{\zeta}{\zeta - z} + \frac{\bar z}{\bar \zeta - \bar z} = \frac{\zeta (\
 ::: solution exr:cif-real-on-real
 @thm:cif-analytic gereğince her $z$ için $f(z) = \sum_n a_n z^n$ ve $a_n = f^{(n)}(0)/n!$. Gerçek eksen üzerinde karmaşık türev, gerçek fark bölümlerinin limitidir, bu yüzden $f$'nin türevleri eksen üzerinde gerçektir ve her $a_n$ gerçektir. Aynısı herhangi bir gerçek $c$ noktasındaki katsayılar için de geçerlidir. Böylece $f(\bar z) = \sum_n a_n \bar z^n = \overline{\sum_n a_n z^n} = \overline{f(z)}$.
 
-İkinci bir ispat @thm:cif-identity kullanır: $g(z) = \overline{f(\bar z)}$ fonksiyonu tamdır, çünkü $z$'deki fark bölümü, $f$'nin $\bar z$'deki fark bölümünün eşleniğidir. $g$, $\mathbb{R}$ üzerinde $f$ ile aynıdır, dolayısıyla $g = f$.
+İkinci bir ispat @thm:cif-identity kullanır: $g(z) = \overline{f(\bar z)}$ bir tam fonksiyondur, çünkü $z$'deki fark bölümü, $f$'nin $\bar z$'deki fark bölümünün eşleniğidir. $g$, $\mathbb{R}$ üzerinde $f$ ile aynıdır, dolayısıyla $g = f$.
 :::
 
 ::: solution exr:cif-polynomial-bound
@@ -184,5 +184,5 @@ ve bu, $z \to z_0$ iken $0$'a yakınsar. Dolayısıyla $h$ süreklidir.
 2. $T \subseteq U$ kapalı bir üçgen olsun. $\partial T$'nin kenarlarını ve $\Gamma$'nın pürüzsüz parçalarını kompakt aralıklar üzerinde parametrelendirin. Çift integralin integrandı, böyle iki aralığın her çarpımı üzerinde süreklidir. @thm:fubini-box gereğince
 $$ \oint_{\partial T} h(z) \, dz = \frac{1}{2\pi i} \oint_\Gamma \Big( \oint_{\partial T} g(\zeta, z) \, dz \Big) d\zeta . $$
 Her $\zeta$ için $z \mapsto g(\zeta, z)$ fonksiyonu $U$ üzerinde süreklidir ve $\zeta$ dışında holomorftur, bu yüzden iç integral @thm:cint-goursat gereğince $0$'dır. @thm:cif-morera gereğince $h$ holomorftur.
-3. Ters yön için $a \notin U$ olsun. $1/(z - a)$ fonksiyonu $U$ üzerinde holomorftur ve $\Gamma$ boyunca integrali $2\pi i \, n(\Gamma, a)$'dır. Dolayısıyla $U$ üzerinde holomorf her $f$ için $\oint_\Gamma f = 0$ ise $n(\Gamma, a) = 0$ olur.
+3. Karşıtı için $a \notin U$ olsun. $1/(z - a)$ fonksiyonu $U$ üzerinde holomorftur ve $\Gamma$ boyunca integrali $2\pi i \, n(\Gamma, a)$'dır. Dolayısıyla $U$ üzerinde holomorf her $f$ için $\oint_\Gamma f = 0$ ise $n(\Gamma, a) = 0$ olur.
 :::

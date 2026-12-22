@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ell-liouville
-(a) $f - 5$ fonksiyonuna uygulanan @thm:ell-zeros-poles gereğince katlılıkla sayılan üç çözüm vardır. (b) @thm:ell-abel gereğince sıfırların toplamı $3b$ ile denktir. (c) Hayır. $P_a$ içindeki rezidüler $1 \ne 0$ olarak toplanırdı ve bu @thm:ell-residue-sum ile çelişir.
+(a) $f - 5$ fonksiyonuna uygulanan @thm:ell-zeros-poles gereğince katlılıkla sayılan üç çözüm vardır. (b) @thm:ell-abel gereğince sıfırların toplamı $3b$ ile denktir. (c) Hayır. $P_a$ içindeki rezidülerin toplamı $1 \ne 0$ olurdu ve bu @thm:ell-residue-sum ile çelişir.
 :::
 
 ::: answer chk:ell-wp
@@ -25,7 +25,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ell-curves
-(a) Burada $g_2 = 4$ ve $g_3 = -4$, yani $g_2^3 - 27 g_3^2 = 64 - 432 = -368 \ne 0$. (b) $P$ ve $Q$ noktalarından geçen doğru $y = 2$'dir, yani $m = 0$ ve üçüncü noktanın $x$ değeri $0 - 0 - 1 = -1$ olur. Böylece $R = (-1, 2)$ eğri üzerindedir ve $P + Q = (-1, -2)$. (c) $P + P = O$ demek $P = -P$ demektir, yani $y = 0$ ve $x^3 - x + 1 = 0$. Bu üçüncü dereceden denklemin bir gerçek kökü vardır, bu yüzden cevap tek bir $(x_0, 0)$ noktasıdır ve $x_0 \approx -1.3247$.
+(a) Burada $g_2 = 4$ ve $g_3 = -4$, yani $g_2^3 - 27 g_3^2 = 64 - 432 = -368 \ne 0$. (b) $P$ ve $Q$ noktalarından geçen doğru $y = 2$'dir, yani $m = 0$ ve üçüncü noktanın $x$ değeri $0 - 0 - 1 = -1$ olur. Böylece $R = (-1, 2)$ eğri üzerindedir ve $P + Q = (-1, -2)$. (c) $P + P = O$ demek $P = -P$ demektir, yani $y = 0$ ve $x^3 - x + 1 = 0$. Bu üçüncü dereceden denklemin tek bir gerçek kökü vardır, bu yüzden cevap tek bir $(x_0, 0)$ noktasıdır ve $x_0 \approx -1.3247$.
 :::
 
 ::: answer chk:ell-integrals
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ell-modular
-(a) $|\tau|^2 = \frac12 < 1$, bu yüzden $S$ uygulayın: $-1/\tau = -\frac{2}{1 + i} = -1 + i$. Sonra $T$ uygulayınca $i \in F$ elde edilir ve $j(\frac{1 + i}{2}) = j(i) = 1728$. (b) $\tau = (\tau + 1) - 1$ ve $\tau + 1$, $1$ ile $\tau$'nun tam sayı katsayılı bileşimleridir ve tersi de doğrudur. (c) $T^{-5}$ uygulayınca $3i \in F$ elde edilir.
+(a) $|\tau|^2 = \frac12 < 1$, bu yüzden $S$ uygulayın: $-1/\tau = -\frac{2}{1 + i} = -1 + i$. Sonra $T$ uygulayınca $i \in F$ elde edilir ve $j(\frac{1 + i}{2}) = j(i) = 1728$. (b) $\tau = (\tau + 1) - 1$ ve $\tau + 1$, $1$ ile $\tau$'nun tam sayı katsayılı bileşimleridir ve karşıtı da geçerlidir. (c) $T^{-5}$ uygulayınca $3i \in F$ elde edilir.
 :::
 
 ## Alıştırmalar
@@ -71,7 +71,7 @@ $a_0 = 1$, $b_0 = 0.7071068$ ile: $a_1 = 0.8535534$, $b_1 = 0.8408964$; $a_2 = 0
 :::
 
 ::: solution exr:ell-g8
-$\wp = z^{-2} + \sum_{n \ge 1} c_n z^{2n}$ yazın, $c_n = (2n + 1) G_{2n+2}$. $z^4$'e kadar,
+$\wp = z^{-2} + \sum_{n \ge 1} c_n z^{2n}$ yazın, $c_n = (2n + 1) G_{2n+2}$. $z^4$ terimine kadar şu açılımlar geçerlidir:
 $$ \wp'' = 6 z^{-4} + 2 c_1 + 12 c_2 z^2 + 30 c_3 z^4 , \qquad \wp^2 = z^{-4} + 2 c_1 + 2 c_2 z^2 + (2 c_3 + c_1^2) z^4 . $$
 @eq:ell-wp-second içindeki $z^4$ katsayıları $30 c_3 = 12 c_3 + 6 c_1^2$ verir, yani $c_3 = \frac13 c_1^2$. Bu $7 G_8 = 3 G_4^2$, yani $G_8 = \frac37 G_4^2$ demektir. Genel olarak $n \ge 3$ için $z^{2n - 2}$ katsayıları şu eşitliği verir:
 $$ (2n(2n - 1) - 12) \, c_n = 6 \sum_{i + j = n - 1, \ i, j \ge 1} c_i c_j . $$
@@ -91,19 +91,19 @@ $$ \int_a^{a + \omega_1} (\zeta(z) - \zeta(z + \omega_2)) \, dz + \int_a^{a + \o
 ::: solution exr:ell-period-group
 Sınırlı bir küme, $G$'nin yalnızca sonlu sayıda noktasını içerir. Aksi hâlde bu noktaların bir yığılma noktası olurdu ve yakın noktaların farkları, $0$'a istenildiği kadar yakın $G \setminus \{ 0 \}$ elemanları olurdu, yani $G$ $0$'da ayrık olmazdı. Bu yüzden ipucundaki en küçük modüller vardır. $t \notin \mathbb{Z}$ iken $t\omega_1 \in G$ olsaydı $(t - \lfloor t \rfloor)\omega_1$ daha küçük modüllü bir eleman olurdu. Yani $G \cap \mathbb{R}\omega_1 = \mathbb{Z}\omega_1$ ve $G \subseteq \mathbb{R}\omega_1$ ise iş bitmiştir.
 
-Aksi hâlde $\omega_2$'yi ipucundaki gibi ve $g \in G$ alın. $g = x\omega_1 + y\omega_2$ yazın, $x, y$ gerçek olsun ve $g' = s\omega_1 + t\omega_2$ olsun, $s = x - \lfloor x \rfloor$ ve $t = y - \lfloor y \rfloor$. O zaman $g' \in G$. $t > 0$ olsun. $s + t \le 1$ ise $|g'| < s|\omega_1| + t|\omega_2| \le (s + t)|\omega_2| \le |\omega_2|$. İlk eşitsizlik katıdır, çünkü $\omega_1$ ve $\omega_2$ farklı yönlere bakar ve $s > 0$; $s = 0$ ise $|g'| = t|\omega_2| < |\omega_2|$. $g' \notin \mathbb{R}\omega_1$ olduğundan bu, $\omega_2$'nin seçimiyle çelişir. $s + t > 1$ ise aynı akıl yürütme $\omega_1 + \omega_2 - g'$ için uygulanır. Yani $t = 0$, sonra $g' \in \mathbb{Z}\omega_1$ ve $s = 0$, ve $g \in \mathbb{Z}\omega_1 + \mathbb{Z}\omega_2$.
+Aksi hâlde $\omega_2$'yi ipucundaki gibi ve $g \in G$ alın. $g = x\omega_1 + y\omega_2$ yazın, $x, y$ gerçek olsun ve $g' = s\omega_1 + t\omega_2$ olsun, $s = x - \lfloor x \rfloor$ ve $t = y - \lfloor y \rfloor$. O zaman $g' \in G$. $t > 0$ olsun. $s + t \le 1$ ise $|g'| < s|\omega_1| + t|\omega_2| \le (s + t)|\omega_2| \le |\omega_2|$. İlk eşitsizlik kesindir, çünkü $\omega_1$ ve $\omega_2$ farklı yönlere bakar ve $s > 0$; $s = 0$ ise $|g'| = t|\omega_2| < |\omega_2|$. $g' \notin \mathbb{R}\omega_1$ olduğundan bu, $\omega_2$'nin seçimiyle çelişir. $s + t > 1$ ise aynı akıl yürütme $\omega_1 + \omega_2 - g'$ için uygulanır. Yani $t = 0$, sonra $g' \in \mathbb{Z}\omega_1$ ve $s = 0$, ve $g \in \mathbb{Z}\omega_1 + \mathbb{Z}\omega_2$.
 :::
 
 ::: solution exr:ell-rectangle
-$\bar\Lambda = \Lambda$ olduğundan $\wp(\bar z) = \overline{\wp(z)}$. Çiftlik ve periyodiklikle birlikte $\wp$, $\operatorname{Re} z \in \frac{\omega_1}{2}\mathbb{Z}$ ve $\operatorname{Im} z \in \frac{|\omega_2|}{2}\mathbb{Z}$ doğruları üzerinde gerçektir. Örneğin $\overline{\wp(\frac{\omega_1}{2} + it)} = \wp(\frac{\omega_1}{2} - it) = \wp(-\frac{\omega_1}{2} + it) = \wp(\frac{\omega_1}{2} + it)$. $R$, $-R$, $\bar R$, $-\bar R$ açık dikdörtgenlerinin dördü de, köşeleri $\pm\frac{\omega_1}{2} \pm \frac{\omega_2}{2}$ olan açık paralelkenarın içindedir ve orada hiçbir iki nokta denk değildir.
+$\bar\Lambda = \Lambda$ olduğundan $\wp(\bar z) = \overline{\wp(z)}$. $\wp$ periyodik bir çift fonksiyon olduğundan, $\operatorname{Re} z \in \frac{\omega_1}{2}\mathbb{Z}$ ve $\operatorname{Im} z \in \frac{|\omega_2|}{2}\mathbb{Z}$ doğruları üzerinde gerçektir. Örneğin $\overline{\wp(\frac{\omega_1}{2} + it)} = \wp(\frac{\omega_1}{2} - it) = \wp(-\frac{\omega_1}{2} + it) = \wp(\frac{\omega_1}{2} + it)$. $R$, $-R$, $\bar R$, $-\bar R$ açık dikdörtgenlerinin dördü de, köşeleri $\pm\frac{\omega_1}{2} \pm \frac{\omega_2}{2}$ olan açık paralelkenarın içindedir ve orada hiçbir iki nokta denk değildir.
 
 $R$ içindeki bir $z$ için $\wp(z) = x$ gerçek olsaydı, $z, -z, \bar z, -\bar z$ noktaları mertebesi $2$ olan $\wp - x$ fonksiyonunun dört sıfırı olurdu ve bu imkânsızdır. Yani $\wp(R)$ gerçek nokta içermeyen bağlantılı bir kümedir ve tek bir yarı düzlemde bulunur. $0 < \theta < \frac{\pi}{2}$ ve küçük $\epsilon$ için $z = \epsilon e^{i\theta}$ alırsak $\wp(z) = \epsilon^{-2} e^{-2i\theta} + O(\epsilon^2)$ negatif sanal kısma sahiptir. Yani $\wp(R)$ alt yarı düzlemdedir, $\wp(\bar R)$ ve $\wp(-\bar R)$ ise üst yarı düzlemdedir.
 
-$\operatorname{Im} w < 0$ olsun. O zaman $\wp - w$ fonksiyonunun bir temel paralelkenarda tam iki sıfırı vardır, $z_0$ ve $-z_0$, ve bunlar $\wp$'nin gerçek olduğu doğrular üzerinde değildir. Yani $R \cup (-R)$ içindedirler ve bunlardan yalnızca biri $R$ içindedir. Dolayısıyla $\wp$, $R$'yi alt yarı düzlemin üzerine birebir ve örten biçimde gönderir. Ters dönüşüm yarı düzlemi bir dikdörtgene taşır, @alg:conf-schwarz-christoffel içindeki Schwarz-Christoffel dönüşümünün yaptığı gibi, ve dört köşe $\infty, e_1, e_2, e_3$ noktalarına gider.
+$\operatorname{Im} w < 0$ olsun. O zaman $\wp - w$ fonksiyonunun bir temel paralelkenarda tam iki sıfırı vardır, $z_0$ ve $-z_0$, ve bunlar $\wp$'nin gerçek olduğu doğrular üzerinde değildir. Yani $R \cup (-R)$ içindedirler ve bunlardan tam olarak biri $R$ içindedir. Dolayısıyla $\wp$, $R$'yi alt yarı düzlemin üzerine birebir ve örten biçimde gönderir. Ters dönüşüm yarı düzlemi bir dikdörtgene taşır, @alg:conf-schwarz-christoffel içindeki Schwarz-Christoffel dönüşümünün yaptığı gibi, ve dört köşe $\infty, e_1, e_2, e_3$ noktalarına gider.
 :::
 
 ::: solution exr:ell-group-law
-(a) $z$ yarım periyot olmayan bir nokta ve $w \equiv z$ olsun, yani $\wp'(z) \ne 0$. $\Phi(z)$ noktasındaki teğetin eğimi $m = \frac{12 \wp(z)^2 - g_2}{2\wp'(z)} = \frac{\wp''(z)}{\wp'(z)}$'dir. O zaman $f(u) = \wp'(u) - m\wp(u) - b$ için $f(z) = 0$ ve $f'(z) = \wp''(z) - m\wp'(z) = 0$, yani $z$'de çift katlı bir sıfır vardır. @thm:ell-abel gereğince üçüncü sıfırı $-2z$'dir. Böylece teğet eğriyi $\Phi(-2z)$ noktasında yeniden keser ve $\Phi(z) + \Phi(z) = \Phi(2z)$. $z$ bir yarım periyotsa teğet dikeydir ve $\Phi(z) + \Phi(z) = O = \Phi(2z)$. $w \equiv -z$ ise $\Phi(w)$, $\Phi(z)$'nin yansımasıdır ve toplam $O = \Phi(0)$'dır. $w \equiv 0$ ise $\Phi(z) + O = \Phi(z)$, çünkü $\Phi(z)$'den geçen dikey doğru eğriyi yeniden onun yansımasında keser.
+(a) $z$ yarım periyot olmayan bir nokta ve $w \equiv z$ olsun, yani $\wp'(z) \ne 0$. $\Phi(z)$ noktasındaki teğetin eğimi $m = \frac{12 \wp(z)^2 - g_2}{2\wp'(z)} = \frac{\wp''(z)}{\wp'(z)}$'dir. O zaman $f(u) = \wp'(u) - m\wp(u) - b$ için $f(z) = 0$ ve $f'(z) = \wp''(z) - m\wp'(z) = 0$, yani $z$'de çift katlı bir sıfır vardır. @thm:ell-abel gereğince üçüncü sıfırı $-2z$'dir. Böylece teğet eğriyi $\Phi(-2z)$ noktasında yeniden keser ve $\Phi(z) + \Phi(z) = \Phi(2z)$. $z$ bir yarım periyotsa teğet düşeydir ve $\Phi(z) + \Phi(z) = O = \Phi(2z)$. $w \equiv -z$ ise $\Phi(w)$, $\Phi(z)$'nin yansımasıdır ve toplam $O = \Phi(0)$'dır. $w \equiv 0$ ise $\Phi(z) + O = \Phi(z)$, çünkü $\Phi(z)$'den geçen düşey doğru eğriyi yeniden onun yansımasında keser.
 
 (b) (a) ve @thm:ell-addition gereğince, @prop:ell-torus-curve içindeki $\Phi$ birebir örten dönüşümüyle, tüm $P, Q \in E$ için $P + Q = \Phi(\Phi^{-1}(P) + \Phi^{-1}(Q))$. Yani $E$ üzerindeki toplam, $\mathbb{C}/\Lambda$ grubunun $\Phi$ ile taşınmış hâlidir. Birleşmeli ve değişmelidir, $O$ etkisiz elemandır ve $(x, -y)$, $(x, y)$'nin tersidir.
 
@@ -119,11 +119,11 @@ $$ \int_0^r \frac{dt}{\sqrt{1 - t^4}} = \int_{1/r^2}^{\infty} \frac{ds}{2\sqrt{s
 :::
 
 ::: solution exr:ell-wp-compute
-Program, $z = 0.3 + 0.2i$ ve $n = 200$ için şunları verir: $\wp(z) \approx 2.962327 - 6.241745 i$ ve hata sınırı $9.6 \cdot 10^{-5}$, $\wp'(z) \approx 10.58319 + 47.06282 i$ ve hata sınırı $7.1 \cdot 10^{-4}$, $g_2 \approx 104.8414 + 17.9890 i$ ve $g_3 \approx 399.1063 - 79.6318 i$. Kalan $|\wp'^2 - 4\wp^3 + g_2\wp + g_3|$, $n = 25, 50, 100, 200$ için $0.024$, $0.0061$, $0.0015$ ve $0.00039$'dur. $n$ iki katına çıkınca $4$ kat azalır, yani $n^{-2}$ gibi davranır ve bu hata sınırlarının hızıdır. $\frac12$, $\frac{1.4 + 1.1i}{2}$ ve $\frac{0.4 + 1.1i}{2}$ yarım periyotlarında $n = 200$ için $|\wp'|$ değerleri $2.0 \cdot 10^{-5}$, $3.6 \cdot 10^{-5}$ ve $2.3 \cdot 10^{-5}$'tir ve $1.0 \cdot 10^{-3}$, $1.8 \cdot 10^{-3}$ ve $1.2 \cdot 10^{-3}$ sınırlarının oldukça içindedir.
+Program, $z = 0.3 + 0.2i$ ve $n = 200$ için şunları verir: $\wp(z) \approx 2.962327 - 6.241745 i$ ve hata sınırı $9.6 \cdot 10^{-5}$, $\wp'(z) \approx 10.58319 + 47.06282 i$ ve hata sınırı $7.1 \cdot 10^{-4}$, $g_2 \approx 104.8414 + 17.9890 i$ ve $g_3 \approx 399.1063 - 79.6318 i$. Kalan $|\wp'^2 - 4\wp^3 + g_2\wp + g_3|$, $n = 25, 50, 100, 200$ için $0.024$, $0.0061$, $0.0015$ ve $0.00039$'dur. $n$ iki katına çıkınca dörtte birine iner, yani $n^{-2}$ gibi davranır ve bu hata sınırlarının hızıdır. $\frac12$, $\frac{1.4 + 1.1i}{2}$ ve $\frac{0.4 + 1.1i}{2}$ yarım periyotlarında $n = 200$ için $|\wp'|$ değerleri $2.0 \cdot 10^{-5}$, $3.6 \cdot 10^{-5}$ ve $2.3 \cdot 10^{-5}$'tir ve $1.0 \cdot 10^{-3}$, $1.8 \cdot 10^{-3}$ ve $1.2 \cdot 10^{-3}$ sınırlarının oldukça içindedir.
 :::
 
 ::: solution exr:ell-lean
-Çiftlik `PeriodPair.weierstrassP_neg` ile gelir. Yarım periyot için $\wp'$ tektir ve $\omega_1$ periyoduna sahiptir, yani $\wp'(\frac{\omega_1}{2}) = \wp'(-\frac{\omega_1}{2} + \omega_1) = \wp'(-\frac{\omega_1}{2}) = -\wp'(\frac{\omega_1}{2})$. Aşağıdaki ispat Mathlib ile kontrol edildi.
+$\wp$ fonksiyonunun çift olduğunu `PeriodPair.weierstrassP_neg` verir. Yarım periyot için $\wp'$ bir tek fonksiyondur ve $\omega_1$ periyoduna sahiptir, yani $\wp'(\frac{\omega_1}{2}) = \wp'(-\frac{\omega_1}{2} + \omega_1) = \wp'(-\frac{\omega_1}{2}) = -\wp'(\frac{\omega_1}{2})$. Aşağıdaki ispat Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass

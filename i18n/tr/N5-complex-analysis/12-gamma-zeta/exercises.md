@@ -41,7 +41,7 @@ $B_6 = \frac{1}{42}$ ve $B_8 = -\frac{1}{30}$ değerlerini kullanın.
 $\log 1 = 0$ elemanıyla başlayın ve $\log z$ fonksiyonunu her yol boyunca devam ettirin. Yolun sonundaki değeri verin.
 
 1. Birim çemberin üst yarısı boyunca $1$'den $-1$'e.
-2. $1$'den $i$, $-1$, $-i$, $1$ noktalarına giden ve sonra $i$'ye uzanan kapalı çokgen boyunca.
+2. $1$'den $i$, $-1$, $-i$, $1$ noktalarına giden kapalı çokgen boyunca, ardından $i$'ye kadar.
 3. $0$ etrafında saat yönünde iki kez dönen ve $e$'de biten bir yol boyunca.
 4. $\sqrt{z} = \exp(\frac12 \log z)$ fonksiyonunu $\sqrt 1 = 1$ değerinden başlayarak madde 2 ve 3'teki yollar boyunca devam ettirin.
 :::
@@ -83,7 +83,7 @@ Mathlib yansıma formülünü `Complex.Gamma_mul_Gamma_one_sub` ile ifade eder: 
 
 1. $\Gamma(\frac12)^2 = \pi$ eşitliğini bu lemmadan Lean'de ispatlayın.
 2. Gerçek gama fonksiyonu için $\Gamma(\frac14) \Gamma(\frac34) = \pi \sqrt 2$ eşitliğini `Real.Gamma_mul_Gamma_one_sub` ile ispatlayın.
-3. Lemmada $s \notin \mathbb{Z}$ varsayımı yoktur. Mathlib'de $\Gamma(-n) = 0$ ve $\frac{\pi}{0} = 0$ olduğu için lemmanın yine de doğru olduğunu açıklayın.
+3. Lemmada $s \notin \mathbb{Z}$ varsayımı yoktur. Mathlib'de $\Gamma(-n) = 0$ ve $\frac{\pi}{0} = 0$'dır. Lemmanın orada neden yine de doğru olduğunu açıklayın.
 :::
 
 ::: lean exr:gz-lean

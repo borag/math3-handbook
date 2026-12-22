@@ -11,7 +11,7 @@ Montel teoremi, holomorf fonksiyonların kompakt kümeleri hakkında bir ifadedi
 ## Tükenişler
 
 ::: definition def:rmt-exhaustion (Kompakt kümelerle tükeniş)
-$U$ açık kümesinin bir *tükenişi* (exhaustion), birleşimi $U$ olan ve her $K_n$'nin $K_{n+1}$'in içinde kaldığı $K_1, K_2, \dots$ kompakt kümeler dizisidir.
+$U$ açık kümesinin bir *tükenişi* (exhaustion), birleşimi $U$ olan ve her $K_n$'nin $K_{n+1}$'in iç kısmında (iç noktalarının kümesinde) kaldığı $K_1, K_2, \dots$ kompakt kümeler dizisidir.
 :::
 
 ::: lean def:rmt-exhaustion
@@ -25,7 +25,7 @@ Kapalı $\mathbb{C} \setminus U$ kümesine olan uzaklık $z$'nin sürekli bir fo
 $U = \mathbb{C} \setminus (-\infty, 0]$ yarıklı düzlemi için @eq:rmt-exhaustion içindeki $K_2$, $K_3$ ve $K_5$ kümeleri. Her biri, ışın boyunca bir kanalı ve $0$ çevresinde küçük bir diski çıkarılmış kapalı bir disktir.
 :::
 
-Bir tükeniş her kompakt kümeyi yakalar. $K \subseteq U$ kompaktsa, $K_n$ kümelerinin içleri $K$'nin bir açık örtüsünü oluşturur ve bu örtünün sonlu bir alt örtüsü vardır. İçler artan olduğundan $K$, bir $K_n$'nin içinde kalır.
+Bir tükeniş her kompakt kümeyi yakalar. $K \subseteq U$ kompaktsa, $K_n$ kümelerinin içleri $K$'nin bir açık örtüsünü oluşturur ve bu örtünün sonlu bir alt örtüsü vardır. İçler artan olduğundan $K$, bir $K_n$'nin iç kısmında kalır.
 
 ## Metrik
 
@@ -50,7 +50,7 @@ $C(U)$ metrik uzayı tamdır ve $H(U)$ onun kapalı bir alt kümesidir. Dolayıs
 :::
 
 ::: proof
-$(f_k)$, $\rho$ için bir Cauchy dizisi olsun. Her $n$ ve her $\varepsilon \in (0, 1)$ için, $k, l \ge N$ iken $\rho(f_k, f_l) < 2^{-n} \varepsilon$ olacak şekilde bir $N$ vardır ve o zaman $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ olur. Demek ki $K_n$ üzerindeki kısıtlamalar, maksimum normuna göre bir Cauchy dizisi oluşturur. Her $z \in U$ için $f_k(z)$ sayıları bir Cauchy dizisi oluşturur ve bunun bir limiti $f(z)$ vardır. $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ eşitsizliğinde $l \to \infty$ alınca $k \ge N$ için $\lVert f_k - f \rVert_{K_n} \le \varepsilon$ elde edilir. Yani her $K_n$ üzerinde $f_k \to f$ düzgün yakınsar. $U$'nun her noktası bir $K_n$'nin içindedir. Orada $f$, sürekli fonksiyonların düzgün limitidir, bu yüzden $f$ süreklidir. Her kompakt küme bir $K_n$ içinde kalır, bu yüzden $f_k \to f$ yerel düzgün yakınsar ve @prop:rmt-metric gereğince $\rho(f_k, f) \to 0$ olur. Böylece $C(U)$ tamdır (@def:cmpl-complete).
+$(f_k)$, $\rho$ için bir Cauchy dizisi olsun. Her $n$ ve her $\varepsilon \in (0, 1)$ için, $k, l \ge N$ iken $\rho(f_k, f_l) < 2^{-n} \varepsilon$ olacak şekilde bir $N$ vardır ve o zaman $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ olur. Demek ki $K_n$ üzerindeki kısıtlamalar, maksimum normuna göre bir Cauchy dizisi oluşturur. Her $z \in U$ için $f_k(z)$ sayıları bir Cauchy dizisi oluşturur ve bunun bir limiti $f(z)$ vardır. $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ eşitsizliğinde $l \to \infty$ alınca $k \ge N$ için $\lVert f_k - f \rVert_{K_n} \le \varepsilon$ elde edilir. Yani her $K_n$ üzerinde $f_k \to f$ düzgün yakınsar. $U$'nun her noktası bir $K_n$'nin iç kısmındadır. Orada $f$, sürekli fonksiyonların düzgün limitidir, bu yüzden $f$ süreklidir. Her kompakt küme bir $K_n$ içinde kalır, bu yüzden $f_k \to f$ yerel düzgün yakınsar ve @prop:rmt-metric gereğince $\rho(f_k, f) \to 0$ olur. Böylece $C(U)$ tamdır (@def:cmpl-complete).
 
 $f_k \in H(U)$ ve $C(U)$ içinde $f_k \to f$ ise, Weierstrass teoremi (@thm:cif-weierstrass) gereğince $f$ holomorftur. Böylece $H(U)$ kapalıdır ve tam bir metrik uzayın kapalı alt kümeleri de tamdır.
 :::

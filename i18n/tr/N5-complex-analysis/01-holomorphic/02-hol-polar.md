@@ -45,9 +45,9 @@ Yani $\theta + \varphi$, $zw$'nin bir argümanıdır ve küme olarak $\arg(zw) =
 ::: lean prop:hol-polar-product
 :::
 
-Sabit bir $w \neq 0$ ile çarpma, düzlemin bir dönüşümüdür. @prop:hol-polar-product gereğince bu dönüşüm her noktayı $0$ çevresinde $w$'nin bir argümanı kadar döndürür ve $0$'a uzaklığını $|w|$ ile ölçekler. @fig:hol-multiplication dönüşümü $w = 1 + i$ için gösteriyor. A1'in diliyle, $w = c + di$ ile çarpma, matrisi
+Sabit bir $w \neq 0$ ile çarpma, düzlemin bir dönüşümüdür. @prop:hol-polar-product gereğince bu dönüşüm her noktayı $0$ çevresinde $w$'nin bir argümanı kadar döndürür ve $0$'a uzaklığını $|w|$ ile ölçekler. @fig:hol-multiplication dönüşümü $w = 1 + i$ için gösteriyor. A1'in diliyle, $w = c + di$ ile çarpma, $\mathbb{R}^2$'nin, matrisi
 $$ \begin{pmatrix} c & -d \\ d & c \end{pmatrix} = |w| \begin{pmatrix} \cos\varphi & -\sin\varphi \\ \sin\varphi & \cos\varphi \end{pmatrix} , $$ {#eq:hol-rotation-matrix}
-olan $\mathbb{R}^2$'nin doğrusal dönüşümüdür: bir dönme ve ardından bir ölçekleme. Bu matrisler @sec:hol-cauchy-riemann kısmında yeniden karşımıza çıkar.
+olan doğrusal dönüşümüdür: bir dönme ve ardından bir ölçekleme. Bu matrisler @sec:hol-cauchy-riemann kısmında yeniden karşımıza çıkar.
 
 ::: figure fig:hol-multiplication {fig=n5-hol-multiplication width=0.45}
 $w = 1 + i$ ile çarpma, düzlemi $0$ çevresinde $\pi/4$ kadar döndürür ve $|w| = \sqrt2$ ile ölçekler. Köşeleri $0$, $1$ ve $z = 0.5 + 0.75i$ olan üçgen, köşeleri $0$, $w$ ve $wz = -0.25 + 1.25i$ olan üçgene gider. Her kenar $\sqrt 2$ ile çarpılır.

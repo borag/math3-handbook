@@ -10,7 +10,7 @@ $a_1, a_2, \dots$ sıfırdan farklı karmaşık sayılar olsun ve $|a_n| \to \in
 
 ## Temel çarpanlar
 
-Fikir, $1 - w$ ifadesini, logaritmasının ilk terimlerini yok eden bir üstel ifadeyle çarpmaktır. $|w| < 1$ için $\operatorname{Log}(1 - w) = -w - \frac{w^2}{2} - \cdots$ olduğundan, $(1 - w) e^{w + w^2/2 + \cdots + w^p/p}$ çarpanı, $w^{p + 1}$ ile başlayan bir kuvvet serisinin $e$ üssüdür.
+Fikir, $1 - w$ ifadesini, logaritmasının ilk terimlerini yok eden bir üstel ifadeyle çarpmaktır. $|w| < 1$ için $\operatorname{Log}(1 - w) = -w - \frac{w^2}{2} - \cdots$ olduğundan, $(1 - w) e^{w + w^2/2 + \cdots + w^p/p}$ çarpanı, $w^{p + 1}$ ile başlayan bir kuvvet serisinin üstelidir.
 
 ::: definition def:ent-elementary-factor (Temel çarpan)
 Şu tam fonksiyonlara **temel çarpan** (elementary factor) denir:
@@ -20,7 +20,7 @@ $$ E_0(w) = 1 - w , \qquad E_p(w) = (1 - w) \exp \Big( w + \frac{w^2}{2} + \cdot
 ::: lean def:ent-elementary-factor
 :::
 
-Her $E_p$ fonksiyonunun yalnızca bir sıfırı vardır: $w = 1$ noktasında, basit bir sıfır. $w = 0$ yakınında $E_p(w)$, $p + 1$ mertebesine kadar $1$'e yakındır; bunu ifade eden sınır kapalı diskin tamamında geçerlidir.
+Her $E_p$ fonksiyonunun yalnızca bir sıfırı vardır: $w = 1$ noktasında, basit bir sıfır. $w = 0$ yakınında $E_p(w)$ ile $1$ arasındaki fark $p + 1$ mertebesindedir; bunu ifade eden sınır kapalı diskin tamamında geçerlidir.
 
 ::: proposition prop:ent-elementary-bound (Temel çarpanlar için sınır)
 $p \ge 0$ ve $|w| \le 1$ için şu eşitsizlik geçerlidir:

@@ -115,7 +115,7 @@ Looman ve Menchoff teoremi şunu söyler: dört kısmi türevi her noktada var o
 :::
 
 ::: exercise exr:hol-no-three {level=4 source=hurwitz1898}
-Hurwitz, $|xy| = |x||y|$ koşulunu sağlayan $\mathbb{R}^n$ üzerinde bir çift doğrusal çarpımın yalnızca $n = 1, 2, 4, 8$ için var olduğunu ispatladı. Bu alıştırma onun $n = 3$ için var olmadığını ispatlar. $\mathbb{R}^3$ üzerinde, bütün $x, y$ için $|xy| = |x||y|$ koşulunu sağlayan çift doğrusal bir çarpım olduğunu varsayın. Burada $|\cdot|$ Öklid normudur.
+Hurwitz, $\mathbb{R}^n$ üzerinde $|xy| = |x||y|$ koşulunu sağlayan çift doğrusal bir çarpımın yalnızca $n = 1, 2, 4, 8$ için var olduğunu ispatladı. Bu alıştırma onun $n = 3$ için var olmadığını ispatlar. $\mathbb{R}^3$ üzerinde, bütün $x, y$ için $|xy| = |x||y|$ koşulunu sağlayan çift doğrusal bir çarpım olduğunu varsayın. Burada $|\cdot|$ Öklid normudur.
 
 1. $x \in \mathbb{R}^3$ için $L_x$, $y \mapsto xy$ doğrusal dönüşümü olsun. $L_x^{\mathsf T} L_x = |x|^2 I$ olduğunu gösterin.
 2. $u, v$ ortonormal olsun. Madde 1'i gerçek $t$ için $x = u + tv$ vektörüne uygulayın ve $L_u^{\mathsf T} L_v + L_v^{\mathsf T} L_u = 0$ sonucunu çıkarın.

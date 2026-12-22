@@ -40,7 +40,7 @@ $1/z$ fonksiyonu, $C(2, 1)$ çemberini içeren $D(2, \frac32)$ diski üzerinde h
 Cauchy'nin 1846 tarihli kendi ispatı Green teoremini kullandı. Bu ispat sürekli bir türev ister, Goursat'nın ispatı istemez. Buna karşılık Green teoreminin uygulanabildiği her bölge için, yıldız biçimli olsun olmasın, geçerlidir. [[wirtinger-derivatives|Wirtinger türevleriyle]], burada @def:hol-wirtinger içindeki $\frac{\partial f}{\partial \bar z} = \frac12 \big( \frac{\partial f}{\partial x} + i \frac{\partial f}{\partial y} \big)$ ile, ispat şöyle yazılır.
 
 ::: proposition prop:cint-green (Green teoremiyle Cauchy teoremi)
-$D$, sınırı $\partial D$ sonlu sayıda parçalı pürüzsüz kapalı eğriden oluşan ve @thm:green-general teoremindeki gibi yönlendirilmiş, sınırlı bir bölge olsun. $f$, $D$ ile $\partial D$'yi içeren açık bir küme üzerinde sürekli kısmi türevleri olsun. O zaman
+$D$, sınırı $\partial D$, @thm:green-general teoremindeki gibi yönlendirilmiş, sonlu sayıda parçalı pürüzsüz kapalı eğriden oluşan sınırlı bir bölge olsun. $f$'nin, $D$ ile $\partial D$'yi içeren açık bir küme üzerinde sürekli kısmi türevleri olsun. O zaman
 $$ \oint_{\partial D} f(z) \, dz = 2i \iint_D \frac{\partial f}{\partial \bar z} \, dA . $$ {#eq:cint-green}
 $f$ holomorf ise integral $0$'dır.
 :::

@@ -20,7 +20,7 @@ $f$, $U$ açık kümesi üzerinde holomorf olsun, $a \in U$ olsun ve $f$, $a$ me
 :::
 
 ::: proposition prop:cif-factor (Bir sıfırı dışarı çıkarmak)
-$f$, $U$ üzerinde holomorf olsun ve $a$ noktasında mertebesi $m$ olan bir sıfıra sahip olsun. O zaman $f(z) = (z - a)^m g(z)$ olur; burada $g$, $U$ üzerinde holomorftur ve $g(a) \neq 0$ olur. $f$'nin $a$ dışında sıfırı olmayan bir $D(a, r)$ diski vardır.
+$f$, $U$ üzerinde holomorf olsun ve $a$ noktasında mertebesi $m$ olan bir sıfıra sahip olsun. O zaman $f(z) = (z - a)^m g(z)$ olur; burada $g$, $U$ üzerinde holomorftur ve $g(a) \neq 0$ olur. Öyle bir $D(a, r)$ diski vardır ki $f$'nin bu disk üzerinde $a$ dışında sıfırı yoktur.
 :::
 
 ::: proof

@@ -33,7 +33,7 @@ $i$ sayısının esas logaritması $i\pi/2$'dir, bu yüzden esas değer $i^i = e
 
 ## Esas karekök
 
-Esas karekök, esas argümanı yarıya böler. Kesilmiş düzlemde $\operatorname{Arg} z \in (-\pi, \pi)$ olduğundan $\sqrt{z}$ kökünün argümanı $(-\pi/2, \pi/2)$ aralığındadır. Yani kök, sağ yarı düzlemde, $\operatorname{Re} w > 0$ bölgesinde yer alır.
+Esas karekök, esas argümanı yarıya böler. Yarıklı düzlemde $\operatorname{Arg} z \in (-\pi, \pi)$ olduğundan $\sqrt{z}$ kökünün $(-\pi/2, \pi/2)$ aralığında bir argümanı vardır. Yani kök, sağ yarı düzlemde, $\operatorname{Re} w > 0$ bölgesinde yer alır.
 
 ::: proposition prop:cps-sqrt (Karekök, yarıklı düzlemi bir yarı düzleme dönüştürür)
 Esas karekök, $\mathbb{C}^-$ yarıklı düzlemini $H = \{ w : \operatorname{Re} w > 0 \}$ yarı düzlemi üzerine birebir olarak dönüştürür ve tersi $w \mapsto w^2$ dönüşümüdür. Türevi $1/(2\sqrt{z})$ olur.

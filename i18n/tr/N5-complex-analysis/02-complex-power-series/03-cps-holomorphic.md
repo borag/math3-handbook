@@ -34,7 +34,7 @@ $$ f'(z) = \sum_{n=1}^{\infty} n a_n (z - c)^{n-1} \qquad \text{şu değerler i�
 ::: proof
 $c = 0$ alalım ve $g(z)$, türev serisinin toplamı olsun. Bu seri @lem:cps-derived-radius gereğince $D(0, R)$ üzerinde yakınsar. $|z| < R$ olacak biçimde bir $z$ sabitleyelim, $|z| < r < R$ olacak biçimde bir $r$ seçelim ve $0 < |h| \le r - |z|$ olsun. Binom formülüne göre
 $$ (z + h)^n - z^n - n z^{n-1} h = \sum_{k=2}^{n} \binom{n}{k} z^{n-k} h^k . $$
-$k \ge 2$ için $\binom{n}{k} = \frac{n(n-1)}{k(k-1)} \binom{n-2}{k-2} \le \frac{n(n-1)}{2} \binom{n-2}{k-2}$ olur. Bu yüzden sağ tarafın modülü en çok şu değere eşittir:
+$k \ge 2$ için $\binom{n}{k} = \frac{n(n-1)}{k(k-1)} \binom{n-2}{k-2} \le \frac{n(n-1)}{2} \binom{n-2}{k-2}$ olur. Bu yüzden sağ tarafın modülü en çok şudur:
 $$ \frac{n(n-1)}{2} |h|^2 \sum_{j=0}^{n-2} \binom{n-2}{j} |z|^{n-2-j} |h|^{j} = \frac{n(n-1)}{2} |h|^2 \big( |z| + |h| \big)^{n-2} \le \frac{n(n-1)}{2} |h|^2 r^{n-2} . $$
 $a_n$ ile çarpın, $n$ üzerinden toplayın ve $h$'ye bölün:
 $$ \left| \frac{f(z + h) - f(z)}{h} - g(z) \right| \le \frac{|h|}{2} \sum_{n=2}^{\infty} n(n - 1) |a_n| r^{n-2} . $$
@@ -47,7 +47,7 @@ Sağdaki toplam sonludur, çünkü ikinci türev serisi $r < R$ noktasında mutl
 Türev serisi yine $R$ yarıçaplı bir kuvvet serisidir. Bu yüzden teoremi istediğimiz kadar kez yeniden uygulayabiliriz.
 
 ::: corollary cor:cps-smooth (Bütün türevler)
-Yarıçapı $R > 0$ olan bir kuvvet serisinin toplamı $f$, $D(c, R)$ üzerinde her mertebeden karmaşık türevi vardır ve
+Yarıçapı $R > 0$ olan bir kuvvet serisinin toplamı $f$'nin, $D(c, R)$ üzerinde her mertebeden karmaşık türevi vardır ve
 $$ f^{(k)}(z) = \sum_{n=k}^{\infty} n(n - 1) \cdots (n - k + 1) \, a_n (z - c)^{n-k} . $$
 :::
 
@@ -63,7 +63,7 @@ $f(z) = \sum a_n (z - c)^n$ serisinin yarıçapı $R > 0$ olsun.
 ::: proof
 @cor:cps-smooth sonucunda $z = c$ koyun. $n > k$ olan bütün terimler sıfır olur ve $n = k$ terimi $k! \, a_k$ değerine eşittir. Bu, madde 1'i ispatlar.
 
-Madde 2 için $d_n = a_n - b_n$ olsun ve bir $d_n$ değerinin $0$ olmadığını varsayalım. $m$, bu özelliği taşıyan en küçük $n$ olsun. $c$ yakınında şu eşitlik vardır:
+Madde 2 için $d_n = a_n - b_n$ olsun ve $d_n$ sayılarından en az birinin $0$ olmadığını varsayalım. $m$, bu özelliği taşıyan en küçük $n$ olsun. $c$ yakınında şu eşitlik vardır:
 $$ f(z) - g(z) = (z - c)^m \, q(z) , \qquad q(z) = \sum_{n=m}^{\infty} d_n (z - c)^{n-m} . $$
 $q$ kuvvet serisinin yarıçapı pozitiftir, bu yüzden $q$, $c$ noktasında süreklidir ve $q(c) = d_m \ne 0$ olur. Dolayısıyla $c$ yakınındaki $z$ için $q(z) \ne 0$ olur. $c$ yakınında $z \ne c$ için $f(z) \ne g(z)$ buluruz. Bu, büyük $k$ için $f(z_k) = g(z_k)$ olmasıyla çelişir.
 :::
@@ -74,11 +74,11 @@ $q$ kuvvet serisinin yarıçapı pozitiftir, bu yüzden $q$, $c$ noktasında sü
 Madde 2, N1'deki teklik teoreminden (@cor:ps-uniqueness) daha güçlüdür. Bölüm 4 bunu, özdeşlik teoremi olarak bölgelere genişletir.
 
 ::: pitfall pit:cps-real-series
-Yarıçapı $R$ olan bir gerçek kuvvet serisi, aynı katsayılara sahip ve $D(c, R)$ diski üzerinde yakınsayan bir karmaşık kuvvet serisinin kısıtlamasıdır. Bu yüzden gerçek toplam, disk üzerinde holomorf bir fonksiyona genişler. Gerçek doğru üzerindeki pürüzsüzlük, böyle bir genişleme için yeterli değildir. $0$'da değeri $0$ alınan $e^{-1/x^2}$ gerçek fonksiyonu pürüzsüzdür ama $0$'da ona eşit olan bir kuvvet serisi yoktur. Onun genişlemesi olan $e^{-1/z^2}$, $0$ yakınında sınırlı değildir, çünkü $z = it$ için $e^{1/t^2}$ değerine eşittir.
+Yarıçapı $R$ olan bir gerçek kuvvet serisi, aynı katsayılara sahip ve $D(c, R)$ diski üzerinde yakınsayan bir karmaşık kuvvet serisinin kısıtlamasıdır. Bu yüzden gerçek toplam, disk üzerinde holomorf bir fonksiyona genişler. Gerçek sayı doğrusu üzerindeki pürüzsüzlük, böyle bir genişleme için yeterli değildir. $0$'da değeri $0$ alınan $e^{-1/x^2}$ gerçek fonksiyonu pürüzsüzdür ama $0$ merkezli hiçbir kuvvet serisi ona eşit değildir. Onun genişlemesi olan $e^{-1/z^2}$, $0$ yakınında sınırlı değildir, çünkü $z = it$ için $e^{1/t^2}$ değerine eşittir.
 :::
 
 ::: check chk:cps-holomorphic
 1. Geometrik serinin türevini alarak $|z| < 1$ üzerinde $\sum_{n \ge 1} n z^{n-1}$ serisinin toplamını bulun.
 2. $f(z) = \sum_{n \ge 0} z^{2n}/(2n)!$ olsun. $f''(z)$ ifadesini seri olarak hesaplayın ve $f$ ile karşılaştırın.
-3. $f(z) = \sum_{n \ge 0} z^n/2^n$ fonksiyonunun, seriyi toplamadan $f^{(5)}(0) = 120/32$ eşitliğini sağladığını gösterin.
+3. Seriyi toplamadan, $f(z) = \sum_{n \ge 0} z^n/2^n$ fonksiyonunun $f^{(5)}(0) = 120/32$ eşitliğini sağladığını gösterin.
 :::

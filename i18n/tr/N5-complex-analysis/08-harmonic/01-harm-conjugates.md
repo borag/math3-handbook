@@ -61,7 +61,7 @@ $u = x^3 - 3xy^2$ olsun, yani $\Delta u = 6x - 6x = 0$. O zaman $g = u_x - iu_y 
 
 ## Modülün logaritması
 
-$U$ üzerindeki varsayım gereklidir. $u = \log |z| = \frac{1}{2} \log(x^2 + y^2)$ fonksiyonu $\mathbb{C} \setminus \{0\}$ üzerinde harmoniktir. Yarılmış düzlem üzerinde esas logaritmanın gerçek kısmıdır (@def:cps-principal-log). Ama delinmiş düzlemin tamamında harmonik eşleniği yoktur.
+$U$ üzerindeki varsayım gereklidir. $u = \log |z| = \frac{1}{2} \log(x^2 + y^2)$ fonksiyonu $\mathbb{C} \setminus \{0\}$ üzerinde harmoniktir. Yarıklı düzlem üzerinde esas logaritmanın gerçek kısmıdır (@def:cps-principal-log). Ama delinmiş düzlemin tamamında harmonik eşleniği yoktur.
 
 ::: example ex:harm-log-modulus ($\log |z|$ için eşlenik yoktur)
 $v$'nin, $\mathbb{C} \setminus \{0\}$ üzerinde $\log |z|$'nin bir harmonik eşleniği olduğunu varsayalım ve $f = \log |z| + iv$ alalım. Yukarıdaki ispattaki gibi,
@@ -69,10 +69,10 @@ $$ f'(z) = u_x - iu_y = \frac{x - iy}{x^2 + y^2} = \frac{\bar z}{|z|^2} = \frac{
 Yani $f$, delinmiş düzlemde $1/z$'nin bir ilkelidir ve $\oint_{|z| = 1} dz/z = 0$ olur. Ama bu integral @prop:cint-circle-powers gereğince $2\pi i$'dir. Bu yüzden böyle bir $v$ yoktur.
 :::
 
-Her yarılmış düzlemde, argümanın sürekli bir seçimiyle $\arg z$ fonksiyonu, $\log |z|$'nin bir harmonik eşleniğidir. Orijin çevresinde $\arg z$, $2\pi$ kadar artar ve delinmiş düzlemin tamamında sürekli bir seçim yoktur. @fig:harm-conjugate, iki fonksiyonun seviye eğrilerini gösteriyor.
+Her yarıklı düzlemde, argümanın sürekli bir seçimiyle $\arg z$ fonksiyonu, $\log |z|$'nin bir harmonik eşleniğidir. Orijin çevresinde $\arg z$, $2\pi$ kadar artar ve delinmiş düzlemin tamamında sürekli bir seçim yoktur. @fig:harm-conjugate, iki fonksiyonun seviye eğrilerini gösteriyor.
 
 ::: figure fig:harm-conjugate {fig=n5-harm-conjugate width=0.45}
-$\log |z|$'nin seviye eğrileri olan $|z| = 0.5, 1, 1.5, 2$ çemberleri ve $\arg z$'nin seviye eğrileri olan $k\pi/6$ açılarındaki ışınlar. Dik açıyla kesişirler. Kesikli çizilen negatif gerçek eksen çıkarılmış yarılmış düzlemde $\operatorname{Arg} z$, $\log |z|$'nin bir harmonik eşleniğidir. Yarık boyunca $2\pi$ kadar sıçrar.
+$\log |z|$'nin seviye eğrileri olan $|z| = 0.5, 1, 1.5, 2$ çemberleri ve $\arg z$'nin seviye eğrileri olan $k\pi/6$ açılarındaki ışınlar. Dik açıyla kesişirler. Kesikli çizilen negatif gerçek eksen çıkarılmış yarıklı düzlemde $\operatorname{Arg} z$, $\log |z|$'nin bir harmonik eşleniğidir. Yarığın bir yanından öbür yanına geçerken $2\pi$ kadar sıçrar.
 :::
 
 Basit bağlantılı olmayan bir bölgede de eşlenik bulunabilir. $\mathbb{C} \setminus \{0\}$ üzerinde $u = x/(x^2 + y^2) = \operatorname{Re}(1/z)$ fonksiyonunun eşleniği $-y/(x^2 + y^2)$'dir. Teorem, gerekli olmayan ama yeterli olan bir koşul verir.

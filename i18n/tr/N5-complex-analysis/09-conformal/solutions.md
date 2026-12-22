@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:conf-catalogue
 1. $z^3$ dönüşümü dilimi $\mathbb{H}$ üzerine götürür, bu yüzden $\frac{z^3 - i}{z^3 + i}$ işe yarar.
-2. Birinci bölge.
+2. Birinci çeyrek düzlem.
 3. $\frac{u^2}{(10/3)^2} + \frac{v^2}{(8/3)^2} = 1$ elipsi.
 :::
 
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:conf-transfer
-1. $z^2$ dönüşümü bölgeyi $\mathbb{H}$ üzerine götürür, bu yüzden $u = \frac{1}{\pi} \arg z^2 = \frac{2}{\pi} \arg z$ olur.
+1. $z^2$ dönüşümü çeyrek düzlemi $\mathbb{H}$ üzerine götürür, bu yüzden $u = \frac{1}{\pi} \arg z^2 = \frac{2}{\pi} \arg z$ olur.
 2. $u \circ f = |z|^4 = (x^2 + y^2)^2$ ifadesinin Laplace operatörü $16 |z|^2$ olur ve $|f'|^2 \Delta u = |2z|^2 \cdot 4 = 16 |z|^2$ olur.
 3. $\operatorname{Im} F = y (1 - \frac{1}{x^2 + y^2})$ ifadesi gerçek eksende sıfır olur. $\pm i$ noktalarında $F'(z) = 1 - \frac{1}{z^2} = 2$ olur, bu yüzden hız, $\infty$ noktasındaki hızın iki katıdır.
 :::
@@ -87,7 +87,7 @@ $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ ve $T(1) = \frac{a + b}{c + d}$ 
 
 ::: solution exr:conf-concyclic
 1. Bir çarpımın argümanı, argümanların $2\pi$ modülünde toplamıdır.
-2. Noktalar bir çember üzerinde olsun. $z$ ve $z_2$ noktaları, $z_1$ ile $z_3$ arasındaki aynı yay üzerinde olsun. O zaman $z_1 z_3$ kirişi üzerindeki $z$ ve $z_2$ noktalarındaki açılar çevre açı teoremi gereğince eşittir, bu yüzden 1. maddedeki fark $0$ olur. Farklı yaylar üzerindelerse açıların toplamı $\pi$ olur ve fark $2\pi$ modülünde $\pi$ olur. Her iki durumda da çapraz oran gerçektir.
+2. Noktalar bir çember üzerinde olsun. $z$ ve $z_2$ noktaları, $z_1$ ile $z_3$ arasındaki aynı yay üzerinde olsun. O zaman $z$ ve $z_2$ noktalarında $z_1 z_3$ kirişini gören açılar çevre açı teoremi gereğince eşittir, bu yüzden 1. maddedeki fark $0$ olur. Farklı yaylar üzerindelerse açıların toplamı $\pi$ olur ve fark $2\pi$ modülünde $\pi$ olur. Her iki durumda da çapraz oran gerçektir.
 3. Bütün farklar, tek bir $e^{i\theta}$ yönünün gerçek katlarıdır, bu yüzden her oran gerçektir.
 :::
 
@@ -110,7 +110,7 @@ $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ ve $T(1) = \frac{a + b}{c + d}$ 
 :::
 
 ::: solution exr:conf-finite-order
-1. $S \circ T^n \circ S^{-1}$ dönüşümü $w \mapsto e^{in\alpha} w$ olur ve bu dönüşüm ancak ve ancak $e^{in\alpha} = 1$ ise özdeşlik dönüşümüdür.
+1. $S \circ T^n \circ S^{-1}$ dönüşümü $w \mapsto e^{in\alpha} w$ olur ve bu dönüşüm ancak ve ancak $e^{in\alpha} = 1$ ise birim dönüşümdür.
 2. $T^2(z) = \frac{z - 1}{z}$ ve $T^3(z) = z$ olur. $\begin{pmatrix} 0 & 1 \\ -1 & 1 \end{pmatrix}$ matrisinin determinantı $1$, izi $1$ olur ve sabit noktalar $e^{\pm i\pi/3}$'tür.
 3. Sabit noktalar, diskriminantı $\tau^2 - 4 < 0$ olan gerçek katsayılı ikinci dereceden bir denklemin kökleridir, bu yüzden $p$ ve $\bar p$ olur. @thm:conf-types gereğince dönüşüm eliptiktir ve $S(z) = \frac{z - p}{z - \bar p}$ dönüşümü onu bir dönmeye eşlenik yapar.
 :::
@@ -147,12 +147,12 @@ $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ ve $T(1) = \frac{a + b}{c + d}$ 
 ::: solution exr:conf-symmetry-orthogonal
 1. Ortak bir $P$ noktasında çemberler ancak ve ancak $P - c$ ve $P - m$ yarıçapları dik ise dik kesişir. Pisagor teoremi gereğince bu, $|m - c|^2 = R^2 + \rho^2$ demektir.
 2. $c = 0$ ve $R = 1$ alın, bu durumda $z^* = z/|z|^2$ olur. $z$ ve $z^*$ noktalarından geçen doğru $0$'dan geçer. Merkezi $m$ ve yarıçapı $\rho$ olan, $z$ ve $z^*$ noktalarından geçen bir çember için $0$'ın kuvveti $|m|^2 - \rho^2$ olur ve bu değer $|z| \, |z^*| = 1$'dir, böylece 1. madde uygulanır. Tersine, aynı kuvvet argümanı $z$ noktasından geçen ışın üzerinde $|w| = 1/|z|$ verir, bu yüzden $w = z^*$ olur.
-3. $T$, $z$ ve $z^*$ noktalarından geçen çemberleri $Tz$ ve $Tz^*$ noktalarından geçen çemberlere götürür ve $C$ üzerindeki kutup dışındaki noktalarda dik açıları korur. Böylece $Tz$ ve $Tz^*$ noktaları, $T(C)$ için 2. maddedeki özelliğe sahiptir.
+3. $T$, $z$ ve $z^*$ noktalarından geçen çemberleri $Tz$ ve $Tz^*$ noktalarından geçen çemberlere götürür ve $C$'nin kutup dışındaki noktalarında dik açıları korur. Böylece $Tz$ ve $Tz^*$ noktaları, $T(C)$ için 2. maddedeki özelliğe sahiptir.
 :::
 
 ::: solution exr:conf-lorentz
 1. $(AXA^*)^* = AXA^*$ ve $\det (AXA^*) = |\det A|^2 \det X = \det X$ olur. Dönüşüm $X$'te doğrusaldır.
-2. $A v v^* A^* = (Av)(Av)^*$ olur ve $Av$, $T_A(\xi/\eta)$ anlamına gelir. $\zeta = \xi/\eta$ alınırsa ışının yönü $\frac{(x, y, w)}{t} = \big( \frac{2\zeta}{1 + |\zeta|^2}, \frac{|\zeta|^2 - 1}{|\zeta|^2 + 1} \big)$ olur; bu, $\zeta$'nın stereografik izdüşümüdür.
+2. $A v v^* A^* = (Av)(Av)^*$ olur ve $Av$, $T_A(\xi/\eta)$ noktasını gösterir. $\zeta = \xi/\eta$ alınırsa ışının yönü $\frac{(x, y, w)}{t} = \big( \frac{2\zeta}{1 + |\zeta|^2}, \frac{|\zeta|^2 - 1}{|\zeta|^2 + 1} \big)$ olur; bu, $\zeta$'nın stereografik izdüşümüdür.
 :::
 
 ::: solution exr:conf-lemniscate
@@ -164,7 +164,7 @@ $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ ve $T(1) = \frac{a + b}{c + d}$ 
 ::: solution exr:conf-three-points-compute
 1. Matris bir çarpan farkıyla $\begin{pmatrix} -i & i \\ 1 & 1 \end{pmatrix}$ olur, yani $S(z) = -i \frac{z - 1}{z + 1}$ ve $S(1) = 0$, $S(i) = 1$, $S(-1) = \infty$ olur.
 2. $S(-i) = -1$ gerçektir, bu yüzden $-i$ çember üzerindedir. $S(2) = -\frac{i}{3}$ ve $S(\frac{1 + i}{2}) = \frac{2 + i}{5}$ gerçek değildir.
-3. İki çapraz oran, büyüklüklerinin yaklaşık $10^{-15}$ katı kadar bir farkla birbirine uyar; bu, birkaç çarpım ve bölümün yuvarlama hatasıdır.
+3. İki çapraz oran, büyüklüklerinin yaklaşık $10^{-15}$ katı kadar bir farkla birbirine uyar; bu, birkaç çarpma ve bölme işleminin yuvarlama hatasıdır.
 :::
 
 ::: solution exr:conf-lean

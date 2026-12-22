@@ -35,7 +35,7 @@ Buna **Jordan lemması** (Jordan's lemma) denir. Uzunluk kestirimi $\pi R M(R)$ 
 ::: example ex:res-cauchy-fourier ($\cos ax/(1 + x^2)$ integrali)
 $a > 0$ ve $f(z) = \frac{e^{iaz}}{1 + z^2}$ olsun. Üst yarı düzlemdeki tek kutup $i$'dir ve rezidüsü $\frac{e^{-a}}{2i}$'dir. $S_R$ üzerinde $\frac{1}{1 + z^2}$ çarpanı en çok $\frac{1}{R^2 - 1}$ olur, bu yüzden yay integrali $0$'a yakınsar. Dolayısıyla
 $$ \int_{-\infty}^{\infty} \frac{e^{iax}}{1 + x^2} \, dx = 2\pi i \cdot \frac{e^{-a}}{2i} = \pi e^{-a} . $$
-Gerçek kısım $\int_{-\infty}^{\infty} \frac{\cos ax}{1 + x^2} \, dx = \pi e^{-a}$ verir. Sinüs kısmı tek olduğu için sanal kısım $0$'dır. İntegral $a$'ya göre çifttir, bu yüzden değeri her gerçek $a$ için $\pi e^{-|a|}$'dır.
+Gerçek kısım $\int_{-\infty}^{\infty} \frac{\cos ax}{1 + x^2} \, dx = \pi e^{-a}$ verir. Sinüs kısmı tek fonksiyon olduğu için sanal kısım $0$'dır. İntegral $a$'ya göre çifttir, bu yüzden değeri her gerçek $a$ için $\pi e^{-|a|}$'dır.
 :::
 
 $\frac{\cos az}{1 + z^2}$ fonksiyonunun kendisinin integralini almayız. Üst yarı düzlemde $\cos az = \frac12 (e^{iaz} + e^{-iaz})$ olur ve ikinci terim $e^{ay}$ gibi büyür. Olasılıkta bu sonuç, $\frac{1}{\pi(1 + x^2)}$ Cauchy yoğunluğunun karakteristik fonksiyonunun $e^{-|a|}$ olduğunu söyler.
@@ -82,9 +82,9 @@ $$ \int_{-\infty}^{\infty} e^{-x^2} e^{-i\xi x} \, dx = \sqrt\pi \, e^{-\xi^2/4}
 :::
 
 ::: proof
-$b = \frac{\xi}{2}$ olsun ve $e^{-z^2}$ tam fonksiyonunu, @fig:res-rectangle içindeki köşeleri $-R$, $R$, $R + ib$ ve $-R + ib$ olan dikdörtgen boyunca integralini alın. Cauchy teoremi (@thm:cint-cauchy-disc) gereğince integral $0$'dır. $b$ yüksekliğindeki kenarda $z = x + ib$ olur ve
+$b = \frac{\xi}{2}$ olsun ve $e^{-z^2}$ tam fonksiyonunun, @fig:res-rectangle içindeki köşeleri $-R$, $R$, $R + ib$ ve $-R + ib$ olan dikdörtgen boyunca integralini alın. Cauchy teoremi (@thm:cint-cauchy-disc) gereğince integral $0$'dır. $b$ yüksekliğindeki kenarda $z = x + ib$ olur ve
 $$ e^{-z^2} = e^{-x^2 + b^2 - 2ibx} = e^{b^2} e^{-x^2} e^{-i\xi x} . $$
-Dikey kenarlarda $z = \pm R + it$ ve $t$, $0$ ile $b$ arasındadır; $|e^{-z^2}| = e^{-R^2 + t^2} \le e^{-R^2 + b^2}$ olur. Kenarların uzunluğu $|b|$ olduğundan integralleri $0$'a yakınsar. Üst kenar sağdan sola gider, dolayısıyla
+Düşey kenarlarda $z = \pm R + it$ ve $t$, $0$ ile $b$ arasındadır; $|e^{-z^2}| = e^{-R^2 + t^2} \le e^{-R^2 + b^2}$ olur. Kenarların uzunluğu $|b|$ olduğundan integralleri $0$'a yakınsar. Üst kenar sağdan sola gider, dolayısıyla
 $$ \int_{-R}^{R} e^{-x^2} \, dx - e^{b^2} \int_{-R}^{R} e^{-x^2} e^{-i\xi x} \, dx \to 0 . $$
 İlk integral $\sqrt\pi$'ye yakınsar ve $e^{-b^2} = e^{-\xi^2/4}$'tür.
 :::
@@ -93,7 +93,7 @@ $$ \int_{-R}^{R} e^{-x^2} \, dx - e^{b^2} \int_{-R}^{R} e^{-x^2} e^{-i\xi x} \, 
 :::
 
 ::: figure fig:res-rectangle {fig=n5-res-rectangle width=0.6}
-Köşeleri $\pm R$ ve $\pm R + ib$ olan dikdörtgen; burada $R = 3$ ve $b = 0.8$'dir ve saat yönünün tersine dolaşılır. Dikey kenarlarda $|e^{-z^2}| \le e^{-R^2 + b^2} \approx 2.3 \cdot 10^{-4}$ olur. Üst kenar boyunca integral, Gauss fonksiyonunun $\xi = 2b = 1.6$ noktasındaki Fourier integralinin $e^{b^2} \approx 1.896$ katıdır.
+Köşeleri $\pm R$ ve $\pm R + ib$ olan dikdörtgen; burada $R = 3$ ve $b = 0.8$'dir ve saat yönünün tersine dolaşılır. Düşey kenarlarda $|e^{-z^2}| \le e^{-R^2 + b^2} \approx 2.3 \cdot 10^{-4}$ olur. Üst kenar boyunca integral, Gauss fonksiyonunun $\xi = 2b = 1.6$ noktasındaki Fourier integralinin $e^{b^2} \approx 1.896$ katıdır.
 :::
 
 Böylece Fourier dönüşümü bir Gauss fonksiyonunu yine bir Gauss fonksiyonuna götürür. N8 bu olguyu başlangıcında kullanır. @eq:res-gaussian-fourier eşitliğinin gerçek kısmı $\int_{-\infty}^{\infty} e^{-x^2} \cos \xi x \, dx = \sqrt\pi \, e^{-\xi^2/4}$ olur.

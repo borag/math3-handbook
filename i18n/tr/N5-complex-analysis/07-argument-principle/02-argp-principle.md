@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$f'/f$ fonksiyonunun rezidüleri, sıfırların mertebeleri ile kutupların mertebelerinin eksilisidir. Rezidü teoremi bunları toplar. Sonuç, kapalı bir eğrinin içindeki sıfır sayısı ile kutup sayısının farkını sayar ve @eq:argp-substitution bu sayıyı görüntü eğrisinin $0$ etrafındaki dolanımına çevirir.
+$f'/f$ fonksiyonunun rezidüsü, bir sıfırda sıfırın mertebesine, bir kutupta ise kutbun mertebesinin eksi işaretlisine eşittir. Rezidü teoremi bunları toplar. Sonuç, kapalı bir eğrinin içindeki sıfır sayısı ile kutup sayısının farkını sayar ve @eq:argp-substitution bu sayıyı görüntü eğrisinin $0$ etrafındaki dolanımına çevirir.
 
 ## Teorem
 
@@ -37,7 +37,7 @@ $$ Z_f - P_f = n(f \circ \gamma, 0) = \frac{1}{2\pi} \Delta_\gamma \arg f . $$ {
 $\gamma$ içindeki sıfır sayısı ile kutup sayısının farkı, $t$ parametre aralığını dolaşırken $f(\gamma(t))$ noktasının $0$ etrafında kaç kez döndüğüne eşittir. Ad buradan gelir. @fig:argp-count, birim çemberin içinde iki, dışında bir sıfırı olan bir üçüncü dereceden polinomu ve çemberin görüntüsünü gösteriyor.
 
 ::: figure fig:argp-count {fig=n5-argp-count width=1}
-(a) $f(z) = (z - 1/2)(z + 2i/5)(z - 9/5)$ fonksiyonunun $1/2$, $-2i/5$ ve $9/5$ sıfırları; ikisi birim çemberin içindedir. (b) Birim çemberin $f$ altındaki görüntüsü, saat yönünün tersine çizilmiştir. Pozitif gerçek ışını her seferinde aşağıdan yukarıya doğru iki kez keser, bu yüzden $0$ etrafında iki kez dolanır.
+(a) $f(z) = (z - 1/2)(z + 2i/5)(z - 9/5)$ fonksiyonunun $1/2$, $-2i/5$ ve $9/5$ sıfırları; ikisi birim çemberin içindedir. (b) Birim çemberin $f$ altındaki görüntüsü, saat yönünün tersine çizilmiştir. Pozitif gerçek ışını iki kez, ikisinde de aşağıdan yukarıya doğru keser, bu yüzden $0$ etrafında iki kez dolanır.
 :::
 
 İndis, Bölüm 3'teki gibi resimden okunabilir. $0$ noktasından çıkan ve görüntü eğrisinin sonlu sayıda noktada, hiçbir zaman bir teğet boyunca olmayacak biçimde kestiği bir ışın alın. Saat yönünün tersindeki kesişimleri $+1$, diğerlerini $-1$ diye sayın. Toplam indistir. @fig:argp-count içinde pozitif gerçek ışının iki kesişimi de saat yönünün tersindedir ve sayı $2$ olur.

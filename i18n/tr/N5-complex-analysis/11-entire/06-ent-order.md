@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ::: definition def:ent-order (Tam fonksiyonun mertebesi)
 Bir $f$ tam fonksiyonu için şu koşulu sağlayan bir $\lambda \ge 0$ varsa, $f$'ye **sonlu mertebe**li denir:
-$$ M(r) \le e^{r^{\lambda}} \qquad \text{büyük değerler için: } r . $$
+$$ M(r) \le e^{r^{\lambda}} \qquad \text{yeterince büyük her değer için: } r . $$
 Böyle bütün $\lambda$ sayılarının infimumu olan $\rho$ sayısına, $f$ için **tam fonksiyonun mertebesi** (order of an entire function) denir. Böyle bir $\lambda$ yoksa $f$ fonksiyonunun mertebesi $\rho = \infty$'dur.
 :::
 
@@ -26,7 +26,7 @@ Gerçekten, $M(r) \le e^{r^{\lambda}}$ koşulu $\log \log M(r) \le \lambda \log 
 ::: proposition prop:ent-order-examples (Bazı tam fonksiyonların mertebeleri)
 1. Bir polinomun mertebesi $0$'dır.
 2. Her $k \ge 1$ tam sayısı için $e^{z^k}$ fonksiyonunun mertebesi $k$'dir. $\sin z$ ve $\cos z$ fonksiyonlarının mertebesi $1$'dir.
-3. $\cos \sqrt{z} = \sum_{n \ge 0} \frac{(-1)^n z^n}{(2n)!}$ fonksiyonu tamdır ve mertebesi $\frac{1}{2}$'dir.
+3. $\cos \sqrt{z} = \sum_{n \ge 0} \frac{(-1)^n z^n}{(2n)!}$ bir tam fonksiyondur ve mertebesi $\frac{1}{2}$'dir.
 4. $e^{e^z}$ fonksiyonunun mertebesi $\infty$'dur.
 :::
 
@@ -35,7 +35,7 @@ Gerçekten, $M(r) \le e^{r^{\lambda}}$ koşulu $\log \log M(r) \le \lambda \log 
 
 2. $|z| = r$ üzerinde $|e^{z^k}| = e^{\operatorname{Re} z^k} \le e^{r^k}$ olur ve eşitlik $z = r$ noktasında sağlanır. Yani $M(r) = e^{r^k}$ ve $\rho = k$ bulunur. Sinüs için $|z| = r$ üzerinde $|\sin z| \le \frac{1}{2}(|e^{iz}| + |e^{-iz}|) \le e^{r}$ olur. $z = ir$ noktasında, $r \ge 1$ için $|\sin z| = \sinh r \ge e^{r}/4$ olur. Bu değer, $\lambda < 1$ ve büyük $r$ için $e^{r^{\lambda}}$ değerinden büyüktür, dolayısıyla $\rho = 1$ olur. Kosinüs de aynı şekilde incelenir.
 
-3. Serinin yarıçapı $\infty$ olduğundan fonksiyon tamdır. $|z| = r$ üzerinde fonksiyon en çok $\sum r^n/(2n)! = \cosh \sqrt{r} \le e^{\sqrt{r}}$ olur. $z = -r$ noktasında her terim pozitiftir ve değer $\cosh \sqrt{r} \ge e^{\sqrt{r}}/2$ olur. Böylece madde 2'deki gibi $\rho = \frac{1}{2}$ bulunur.
+3. Serinin yarıçapı $\infty$ olduğundan fonksiyon bir tam fonksiyondur. $|z| = r$ üzerinde fonksiyon en çok $\sum r^n/(2n)! = \cosh \sqrt{r} \le e^{\sqrt{r}}$ olur. $z = -r$ noktasında her terim pozitiftir ve değer $\cosh \sqrt{r} \ge e^{\sqrt{r}}/2$ olur. Böylece madde 2'deki gibi $\rho = \frac{1}{2}$ bulunur.
 
 4. $z = r$ noktasında değer $e^{e^{r}}$ olur. Bu değer, her $\lambda$ için ve büyük $r$ için $e^{r^{\lambda}}$ değerinden büyüktür.
 :::
@@ -44,7 +44,7 @@ Gerçekten, $M(r) \le e^{r^{\lambda}}$ koşulu $\log \log M(r) \le \lambda \log 
 $e \le r \le e^5$ için $e^z$, $\sin z$ ve $\cos \sqrt{z}$ fonksiyonlarının $\log \log M(r)$ değerlerinin $\log r$'ye göre grafiği. İlk ikisinin eğimi $1$, üçüncünün eğimi $\frac{1}{2}$'dir. $r = 100$ için üç değer $4.605$, $4.598$ ve $2.231$'dir.
 :::
 
-Her $\rho \in [0, \infty]$ mertebesinde tam fonksiyonlar vardır. Aşkın bir fonksiyonun mertebesi $0$ olabilir: $\prod_{n \ge 1} (1 - z/2^n)$ çarpımı bunun bir örneğidir (@exr:ent-zeros-order). Mertebe, daha küçük mertebeli fonksiyonların toplamları ve çarpımlarıyla değişmez (@exr:ent-order-sum-product).
+Her $\rho \in [0, \infty]$ mertebesinde tam fonksiyonlar vardır. Aşkın bir fonksiyonun mertebesi $0$ olabilir: $\prod_{n \ge 1} (1 - z/2^n)$ çarpımı bunun bir örneğidir (@exr:ent-zeros-order). Bir fonksiyona mertebesi daha küçük fonksiyonlar eklemek ya da onu böyle fonksiyonlarla çarpmak mertebeyi değiştirmez (@exr:ent-order-sum-product).
 
 ## Sıfırlar ve büyüme
 
@@ -82,7 +82,7 @@ Büyük $r$ için sağ taraf $r^{\rho + \varepsilon} \log 2$ değerinden küçü
 $\sin z$ fonksiyonunun $k\pi$ sıfırlarının sayma fonksiyonu $n(r)$ ve $\frac{2r}{\pi}$ doğrusu, $0 \le r \le 20$ için. $n(r)$, $\pi, 2\pi, 3\pi, \dots$ noktalarında $2$ sıçrayan bir basamak fonksiyonudur. $r = 20$ için $n(20) = 13$ ve $\frac{40}{\pi} = 12.73$'tür.
 :::
 
-$\lambda \le \rho$ eşitsizliği kesin olabilir: $e^{z}$ fonksiyonunun mertebesi $1$'dir ve sıfırı yoktur, yani $\lambda = 0$ olur. Sonraki kısım, $\lambda < \rho$ durumunun yalnızca $\rho$ bir tam sayı olduğunda mümkün olduğunu gösterir.
+$\lambda \le \rho$ eşitsizliğinde eşitlik sağlanmayabilir: $e^{z}$ fonksiyonunun mertebesi $1$'dir ve sıfırı yoktur, yani $\lambda = 0$ olur. Sonraki kısım, $\lambda < \rho$ durumunun yalnızca $\rho$ bir tam sayı olduğunda mümkün olduğunu gösterir.
 
 ::: check chk:ent-order
 1. $z^3 e^{2z}$, $e^{z^2} + z$ ve $\sin(z^2)$ fonksiyonlarının mertebelerini bulun.

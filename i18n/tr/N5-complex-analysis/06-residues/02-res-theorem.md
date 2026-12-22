@@ -58,7 +58,7 @@ Bu, N1'deki basit kesirlerin (@thm:partial-fractions) karmaşık biçimidir. Her
 ::: example ex:res-partial-fractions (İki ayrıştırma)
 $\frac{1}{z^2 - 1}$ için $a = \pm 1$ noktalarındaki $\frac{1}{2a}$ değerleri şunu verir:
 $$ \frac{1}{z^2 - 1} = \frac12 \cdot \frac{1}{z - 1} - \frac12 \cdot \frac{1}{z + 1} . $$
-$\frac{1}{1 + z^4}$ için @ex:res-quartic içindeki rezidüler $\frac{1}{1 + z^4} = -\frac14 \sum_{k=0}^{3} \frac{a_k}{z - a_k}$ verir; burada $a_k = e^{i\pi(2k+1)/4}$'tür. $a_k$ ve $\bar a_k$ terimlerini toplarsak N1'deki, iki ikinci dereceden çarpanlı gerçek ayrıştırmayı elde ederiz.
+$\frac{1}{1 + z^4}$ için @ex:res-quartic içindeki rezidüler $\frac{1}{1 + z^4} = -\frac14 \sum_{k=0}^{3} \frac{a_k}{z - a_k}$ verir; burada $a_k = e^{i\pi(2k+1)/4}$'tür. $a_k$ ve $\bar a_k$ terimlerini toplarsak N1'deki, ikinci dereceden iki çarpanlı gerçek ayrıştırmayı elde ederiz.
 :::
 
 ::: check chk:res-theorem

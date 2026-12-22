@@ -10,9 +10,9 @@ N2, Bölüm 12, $\mathbb{R}^n$ içindeki her [[piecewise-smooth-curve]] boyunca 
 
 ## Karmaşık fonksiyonlar olarak eğriler
 
-$\mathbb{C}$ içinde bir eğri, sürekli bir $\gamma \colon [a, b] \to \mathbb{C}$ dönüşümüdür. $\gamma(t) = x(t) + i y(t)$ yazarız; burada $x$ ve $y$ gerçek fonksiyonlardır. Böylece $\gamma$, $\mathbb{R}^2$ içindeki $t \mapsto (x(t), y(t))$ eğrisi olur. $x$ ve $y$ sınıf $C^1$ ise eğri de sınıf $C^1$'dir ve türevi şöyledir:
+$\mathbb{C}$ içinde bir eğri, sürekli bir $\gamma \colon [a, b] \to \mathbb{C}$ dönüşümüdür. $\gamma(t) = x(t) + i y(t)$ yazarız; burada $x$ ve $y$ gerçek fonksiyonlardır. Böylece $\gamma$, $\mathbb{R}^2$ içindeki $t \mapsto (x(t), y(t))$ eğrisi olur. $x$ ve $y$, $C^1$ sınıfından ise eğri de $C^1$ sınıfındandır ve türevi şöyledir:
 $$ \gamma'(t) = x'(t) + i y'(t) = \lim_{h \to 0} \frac{\gamma(t + h) - \gamma(t)}{h} , $$ {#eq:cint-curve-derivative}
-burada $h$ gerçektir. Bu, N2'deki hız vektörünün karmaşık sayı olarak yazılmış hâlidir. $a = t_0 < t_1 < \dots < t_k = b$ biçiminde bir bölüntü varsa ve $\gamma$ her $[t_{j-1}, t_j]$ üzerinde, uçlarda tek yönlü türevleriyle birlikte, sınıf $C^1$ ise eğri parçalı pürüzsüzdür (@def:piecewise-smooth-curve). $\gamma(a) = \gamma(b)$ olduğunda eğri bir [[closed-curve|kapalı eğridir]]. $\gamma([a, b])$ görüntüsüne $\gamma$'nın izi denir ve onu $\gamma^*$ ile gösteririz. @thm:mcont-compact-image gereğince iz, kompakt bir kümedir.
+burada $h$ gerçektir. Bu, N2'deki hız vektörünün karmaşık sayı olarak yazılmış hâlidir. $a = t_0 < t_1 < \dots < t_k = b$ biçiminde bir bölüntü varsa ve $\gamma$ her $[t_{j-1}, t_j]$ üzerinde, uçlarda tek yönlü türevleriyle birlikte, $C^1$ sınıfından ise eğri parçalı pürüzsüzdür (@def:piecewise-smooth-curve). $\gamma(a) = \gamma(b)$ olduğunda eğri bir [[closed-curve|kapalı eğridir]]. $\gamma([a, b])$ görüntüsüne $\gamma$'nın izi denir ve onu $\gamma^*$ ile gösteririz. @thm:mcont-compact-image gereğince iz, kompakt bir kümedir.
 
 Bundan sonra, aksini söylemedikçe eğri parçalı pürüzsüzdür. Gerçek değişkenli, karmaşık değerli fonksiyonların türev kuralları, gerçek ve sanal kısımlara uygulanan gerçek fonksiyon kurallarıdır. Çarpım kuralı geçerlidir. $\gamma(t)$ noktasında karmaşık türevi olan bir $F$ fonksiyonu için $\frac{d}{dt} F(\gamma(t)) = F'(\gamma(t)) \gamma'(t)$ zincir kuralı da N1'deki ispatla geçerlidir.
 
@@ -25,19 +25,19 @@ Dört eğri defalarca karşımıza çıkacak.
 
 Burada üçgen kapalı bir kümedir: üç köşesinin dışbükey örtüsüdür, dolayısıyla iç bölgesini ve sınırını içerir. $\partial T$'nin yönlendirmesi köşelerin sırasına bağlıdır ve sırayı değiştirmek yönlendirmeyi tersine çevirebilir.
 
-## Ters ve eklenmiş eğriler
+## Ters ve birleştirilmiş eğriler
 
-$\gamma \colon [a, b] \to \mathbb{C}$ eğrisinin ters eğrisi $-\gamma$'dır ve $(-\gamma)(t) = \gamma(a + b - t)$ ile tanımlanır. Aynı ize sahiptir ve ters yönde ilerler. $\gamma_1$ eğrisi $\gamma_2$'nin başladığı yerde bitiyorsa, $\gamma_1 + \gamma_2$ eklenmiş eğrisi, N2'deki gibi önce $\gamma_1$ boyunca, sonra $\gamma_2$ boyunca ilerler. @fig:cint-curves iki işlemi de gösteriyor.
+$\gamma \colon [a, b] \to \mathbb{C}$ eğrisinin ters eğrisi $-\gamma$'dır ve $(-\gamma)(t) = \gamma(a + b - t)$ ile tanımlanır. Aynı ize sahiptir ve ters yönde ilerler. $\gamma_1$ eğrisi $\gamma_2$'nin başladığı yerde bitiyorsa, $\gamma_1 + \gamma_2$ birleştirilmiş eğrisi, N2'deki gibi önce $\gamma_1$ boyunca, sonra $\gamma_2$ boyunca ilerler. @fig:cint-curves iki işlemi de gösteriyor.
 
 ::: figure fig:cint-curves {fig=n5-cint-curves width=1}
-(a) $\gamma_1 = [0, 2]$ doğru parçası ve $2$'den $0$'a giden, $\gamma_2$ adlı $C(1, 1)$ çemberinin üst yarısı. Birleştirilince uzunluğu $2 + \pi \approx 5.142$ olan $\gamma_1 + \gamma_2$ kapalı eğrisini oluştururlar. (b) Aynı çember yayı ve onun, aynı iz üzerinde $0$'dan $2$'ye giden $-\gamma_2$ tersi. Her ikisi de görülebilsin diye ters eğri yayın biraz içinde çizilmiştir.
+(a) $\gamma_1 = [0, 2]$ doğru parçası ve $C(1, 1)$ çemberinin $2$'den $0$'a giden, $\gamma_2$ adlı üst yarısı. Birleştirilince uzunluğu $2 + \pi \approx 5.142$ olan $\gamma_1 + \gamma_2$ kapalı eğrisini oluştururlar. (b) Aynı çember yayı ve onun, aynı iz üzerinde $0$'dan $2$'ye giden $-\gamma_2$ tersi. Her ikisi de görülebilsin diye ters eğri yayın biraz içinde çizilmiştir.
 :::
 
-Kapalı eğriler için, $\gamma_1$ ve $\gamma_2$ kesişmiyorsa $\gamma_1 + \gamma_2$ gibi biçimsel toplamlara da izin veririz. @sec:cint-general içindeki çevrimler bu toplamlara bir anlam verir. O zamana kadar eğrilerin toplamı, eklenmiş bir eğridir.
+Kapalı eğriler için, $\gamma_1$ ve $\gamma_2$ kesişmiyorsa $\gamma_1 + \gamma_2$ gibi biçimsel toplamlara da izin veririz. @sec:cint-general içindeki çevrimler bu toplamlara bir anlam verir. O zamana kadar eğrilerin toplamı, birleştirilmiş bir eğridir.
 
 ## Yeniden parametrizasyon
 
-$\varphi \colon [c, d] \to [a, b]$, sınıf $C^1$ olan ve $\varphi' > 0$ koşulunu sağlayan birebir örten bir dönüşüm olsun. O zaman $\gamma \circ \varphi$, $\gamma$'nın bir yeniden parametrizasyonudur. Aynı noktalardan aynı sırayla, ama başka bir hızla geçer. Örneğin $C(0, 1)$, $[0, 2\pi]$ üzerinde $e^{it}$'dir ve $[0, 1]$ üzerinde $e^{2\pi i s}$, $\varphi(s) = 2\pi s$ ile onun bir yeniden parametrizasyonudur. $\varphi' < 0$ olduğunda bileşke eğri ters yönde ilerler ve $-\gamma$'nın bir yeniden parametrizasyonu olur.
+$\varphi \colon [c, d] \to [a, b]$, $C^1$ sınıfından olan ve $\varphi' > 0$ koşulunu sağlayan birebir örten bir dönüşüm olsun. O zaman $\gamma \circ \varphi$, $\gamma$'nın bir yeniden parametrizasyonudur. Aynı noktalardan aynı sırayla, ama başka bir hızla geçer. Örneğin $C(0, 1)$, $[0, 2\pi]$ üzerinde $e^{it}$'dir ve $[0, 1]$ üzerinde $e^{2\pi i s}$, $\varphi(s) = 2\pi s$ ile onun bir yeniden parametrizasyonudur. $\varphi' < 0$ olduğunda bileşke eğri ters yönde ilerler ve $-\gamma$'nın bir yeniden parametrizasyonu olur.
 
 $[0, 2\pi]$ üzerinde $e^{2it}$ eğrisi, $C(0, 1)$'in bir yeniden parametrizasyonu değildir. Çemberin çevresinde iki kez döner ve @sec:cint-index içindeki indis iki eğriyi birbirinden ayırır.
 

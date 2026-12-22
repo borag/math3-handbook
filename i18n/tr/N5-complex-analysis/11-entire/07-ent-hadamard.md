@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Weierstrass teoremindeki $e^{g}$ çarpanı, sıfırı olmayan herhangi bir tam fonksiyon olabilir. Hadamard, sonlu mertebeli fonksiyonlar için $g$'nin bir polinom olduğunu ve çarpımın sabit bir temel çarpanla alınabileceğini gösterdi. Böylece sıfırlar, fonksiyonu sonlu sayıda sabit farkıyla belirler.
+Weierstrass teoremindeki $e^{g}$ çarpanı, sıfırı olmayan herhangi bir tam fonksiyon olabilir. Hadamard, sonlu mertebeli fonksiyonlar için $g$'nin bir polinom olduğunu ve çarpımın hep aynı temel çarpanla (tek bir $p$ ile) kurulabileceğini gösterdi. Böylece sıfırlar, fonksiyonu sonlu sayıda sabit farkıyla belirler.
 
 ## Cins
 
@@ -17,7 +17,7 @@ $a_1, a_2, \dots$, $|a_n| \to \infty$ olan sıfırdan farklı karmaşık sayıla
 ::: lean def:ent-genus
 :::
 
-Tüm $p_n = p$ alınarak @thm:ent-weierstrass uygulanırsa kanonik çarpım yakınsar ve tamdır. $\lambda$ yakınsaklık üssü ise $p \le \lambda \le p + 1$ olur. $\sin \pi z$ fonksiyonunun $0$ dışındaki sıfırlarının cinsi $1$, $\cos \sqrt{z}$ fonksiyonunun sıfırlarının cinsi $0$'dır.
+Tüm $p_n = p$ alınarak @thm:ent-weierstrass uygulanırsa kanonik çarpım yakınsar ve bir tam fonksiyondur. $\lambda$ yakınsaklık üssü ise $p \le \lambda \le p + 1$ olur. $\sin \pi z$ fonksiyonunun $0$ dışındaki sıfırlarının cinsi $1$, $\cos \sqrt{z}$ fonksiyonunun sıfırlarının cinsi $0$'dır.
 
 ## Teorem
 
@@ -28,7 +28,7 @@ olur; burada $g$, derecesi en çok $p$ olan bir polinomdur.
 :::
 
 ::: proof
-$f_0(z) = f(z)/z^m$ olsun. Bu fonksiyon tamdır ve $f_0(0) \ne 0$ olur. $|z| = r \ge 1$ üzerinde $|f_0| \le |f|$ olduğundan $f_0$ da aynı $M(r) \le e^{r^{\lambda}}$ sınırlarını sağlar. $\rho < \lambda < p + 1$ olacak biçimde $\lambda$ seçin. @prop:ent-zero-count gereğince $\sum |a_n|^{-(p + 1)} < \infty$ olur ve büyük $R$ için $n(R) \le R^{\lambda}$ olur. $p_n = p$ ile @thm:ent-weierstrass uygulanırsa $f_0 = e^{g} P$ bulunur; burada $P = \prod E_p(z/a_n)$ ve $g$ tamdır.
+$f_0(z) = f(z)/z^m$ olsun. Bu bir tam fonksiyondur ve $f_0(0) \ne 0$ olur. $|z| = r \ge 1$ üzerinde $|f_0| \le |f|$ olduğundan $f_0$ da aynı $M(r) \le e^{r^{\lambda}}$ sınırlarını sağlar. $\rho < \lambda < p + 1$ olacak biçimde $\lambda$ seçin. @prop:ent-zero-count gereğince $\sum |a_n|^{-(p + 1)} < \infty$ olur ve büyük $R$ için $n(R) \le R^{\lambda}$ olur. $p_n = p$ ile @thm:ent-weierstrass uygulanırsa $f_0 = e^{g} P$ bulunur; burada $P = \prod E_p(z/a_n)$ ve $g$ bir tam fonksiyondur.
 
 Adım 1. @prop:ent-elementary-bound ispatından $E_p'(w)/E_p(w) = -w^p/(1 - w)$ olur. Böylece @eq:ent-log-derivative, sıfırların dışında şunu verir:
 $$ \frac{f_0'}{f_0}(z) = g'(z) + \sum_n \frac{(z/a_n)^p}{z - a_n} . $$
@@ -51,7 +51,7 @@ Bu teorem, yani **Hadamard çarpanlara ayırma teoremi** (Hadamard factorization
 
 Sinüs ilk örnektir. $\sin \pi z$ fonksiyonunun mertebesi @prop:ent-order-examples gereğince $1$'dir ve tam sayılarda basit sıfırları vardır. Burada $p = 1$ olduğundan şu eşitlik geçerlidir:
 $$ \sin \pi z = z e^{az + b} \prod_{n \ne 0} \Big( 1 - \frac{z}{n} \Big) e^{z/n} = z e^{az + b} \prod_{n \ge 1} \Big( 1 - \frac{z^2}{n^2} \Big) . $$
-Sinüs ve $z \prod (1 - z^2/n^2)$ tek fonksiyonlardır, bu yüzden $e^{az + b}$ çifttir ve $a = 0$ olur. $z \to 0$ iken $z$'ye oranın limiti sol tarafta $\pi$, sağ tarafta $e^{b}$ olur. Bu, @thm:ent-sine-product için ikinci bir ispattır.
+Sinüs ve $z \prod (1 - z^2/n^2)$ tek fonksiyonlardır, bu yüzden $e^{az + b}$ çift fonksiyondur ve $a = 0$ olur. $z \to 0$ iken $z$'ye oranın limiti sol tarafta $\pi$, sağ tarafta $e^{b}$ olur. Bu, @thm:ent-sine-product için ikinci bir ispattır.
 
 $\cos \sqrt{z}$ için mertebe $\frac{1}{2}$ ve $p = 0$ olur. Sıfırlar $k \ge 1$ için $a_k = ((k - \frac{1}{2})\pi)^2$ sayılarıdır ve $0$'daki değer $1$'dir, dolayısıyla şu eşitlik geçerlidir:
 $$ \cos \sqrt{z} = \prod_{k = 1}^{\infty} \Big( 1 - \frac{4z}{(2k - 1)^2 \pi^2} \Big) . $$
@@ -64,12 +64,12 @@ $-3 \le x \le 130$ için $\cos \sqrt{x}$ fonksiyonu; mertebesi $\frac{1}{2}$ ola
 Derecesi $d$ olan bir $g$ polinomu, mertebesi $d$ olan bir $e^{g}$ verir; bu bir tam sayıdır. Demek ki sonlu mertebeli ve sonlu sayıda sıfırı olan bir fonksiyonun mertebesi tam sayıdır. Bu şu sonucu verir.
 
 ::: corollary cor:ent-noninteger-order (Mertebesi tam sayı olmayan fonksiyonlar)
-Mertebesi $\rho$ olan ve $\rho$ tam sayı olmayan sonlu mertebeli bir tam fonksiyonun sonsuz sayıda sıfırı vardır. Her $w \in \mathbb{C}$ değerini sonsuz kez alır.
+Bir tam fonksiyonun $\rho$ mertebesi sonluysa ve tam sayı değilse, bu fonksiyonun sonsuz sayıda sıfırı vardır. Her $w \in \mathbb{C}$ değerini sonsuz kez alır.
 :::
 
 İspat @exr:ent-noninteger-proof alıştırmasında yapılıyor. $\cos \sqrt{z}$ fonksiyonu bir örnektir. Tam sayı mertebeler için sonuç geçersizdir: $e^{z}$ fonksiyonunun mertebesi $1$'dir ve $0$ değerini almaz.
 
-Sıfırı olmayan sonlu mertebeli bir fonksiyon, çarpım olmadan @eq:ent-hadamard gereğince, bir $g$ polinomu için $e^{g}$ biçimindedir. Bu, sonlu mertebeli fonksiyonlar için Picard'ın küçük teoremini verir: sabit olmayan sonlu mertebeli bir tam fonksiyon en çok bir değeri almaz. Bölüm 5'teki @exr:laur-little-picard alıştırmasında ispat yapılıyor.
+Sıfırı olmayan sonlu mertebeli bir fonksiyon, çarpım olmadan @eq:ent-hadamard gereğince, bir $g$ polinomu için $e^{g}$ biçimindedir. Bu, sonlu mertebeli fonksiyonlar için Picard'ın küçük teoremini verir: sabit olmayan sonlu mertebeli bir tam fonksiyonun almadığı en çok bir değer vardır. Bölüm 5'teki @exr:laur-little-picard alıştırmasında ispat yapılıyor.
 
 ::: check chk:ent-hadamard
 1. $\cos \pi z$ fonksiyonunu @eq:ent-hadamard biçiminde yazın. $m$, $p$ ve $g$ nedir?

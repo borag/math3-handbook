@@ -55,12 +55,12 @@ $s_j$ noktalarıyla $(f_0, D_0), \dots, (f_n, D_n)$ ve $t_k$ noktalarıyla $(g_0
 ::: proof
 $j < n$ için $I_j = [s_j, s_{j+1}]$ ve $I_n = \{1\}$ olsun, $J_k$'yi de $t_k$ noktalarından aynı biçimde tanımlayalım. Şu iddiayı $j + k$ üzerinden tümevarımla ispatlarız: $I_j \cap J_k \ne \emptyset$ ise $D_j \cap E_k$ üzerinde $f_j = g_k$ olur. Bu küme dışbükeydir ve yolun bir noktasını içerir, dolayısıyla bir bölgedir. Özdeşlik teoremi gereğince, içindeki küçük bir disk üzerinde $f_j = g_k$ olduğunu göstermek yeterlidir.
 
-$j + k = 0$ için bu, varsayımın kendisidir. $I_j \cap J_k \ne \emptyset$ olmak üzere $j + k > 0$ olsun ve $s_j \ge t_k$ varsayalım. Diğer durum, rollerin değiştirilmesiyle aynıdır. O zaman $j \ge 1$ ve $s_j \in J_k$ olur, bu yüzden $s_j$'de biten $I_{j-1}$ aralığı $J_k$ ile kesişir. Tümevarım hipotezi gereğince $D_{j-1} \cap E_k$ üzerinde $f_{j-1} = g_k$ olur. $p = \gamma(s_j)$ noktası $D_{j-1}$, $D_j$ ve $E_k$ içindedir. Bu üç kümenin hepsinde yer alan, $p$ çevresindeki küçük bir disk üzerinde $f_j = f_{j-1} = g_k$ olur. Böylece $D_j \cap E_k$ üzerinde $f_j = g_k$ olur.
+$j + k = 0$ için bu, varsayımın kendisidir. $I_j \cap J_k \ne \emptyset$ olmak üzere $j + k > 0$ olsun ve $s_j \ge t_k$ varsayalım. Diğer durum, rollerin yer değiştirmesiyle aynı biçimde ele alınır. O zaman $j \ge 1$ ve $s_j \in J_k$ olur, bu yüzden $s_j$'de biten $I_{j-1}$ aralığı $J_k$ ile kesişir. Tümevarım hipotezi gereğince $D_{j-1} \cap E_k$ üzerinde $f_{j-1} = g_k$ olur. $p = \gamma(s_j)$ noktası $D_{j-1}$, $D_j$ ve $E_k$ içindedir. Bu üç kümenin hepsinde yer alan, $p$ çevresindeki küçük bir disk üzerinde $f_j = f_{j-1} = g_k$ olur. Böylece $D_j \cap E_k$ üzerinde $f_j = g_k$ olur.
 
 Sonda $I_n = J_m = \{1\}$ olur ve iddia $D_n \cap E_m$ üzerinde $f_n = g_m$ sonucunu verir.
 :::
 
-Yani uç eleman, $\gamma(1)$ yakınında başlangıç elemanı ve yol tarafından belirlenir. Mathlib'de burada kullanılan özdeşlik teoremi `AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq` teoremidir.
+Yani son eleman, $\gamma(1)$ yakınında başlangıç elemanı ve yol tarafından belirlenir. Mathlib'de burada kullanılan özdeşlik teoremi `AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq` teoremidir.
 
 ::: example ex:gz-log-chain (Çember boyunca logaritma)
 $j = 0, \dots, 8$ için $D_j = D(e^{2\pi i j/8}, 1)$ olsun ve $f_0$, $D_0$ üzerinde esas logaritma olsun (@def:cps-principal-log). Hiçbir $D_j$, $0$'ı içermez, bu yüzden her $D_j$ üzerinde $\log z$'nin bir dalı vardır. $f_{j+1}$'i, $D_j \cap D_{j+1}$ üzerinde $f_j$'ye eşit olan dal olarak seçin. $\gamma(s) = e^{2\pi i s}$ ve $s_j = j/8$ ile bu, $\gamma$ boyunca bir devamdır, çünkü $\frac{\pi}{4}$ açılı her yay, ilk noktasından en fazla $2 \sin \frac{\pi}{8} < 1$ uzaklıkta kalır. Her adım merkezdeki değere $\frac{\pi i}{4}$ ekler, bu yüzden $f_8(1) = 2\pi i$ olur. $D_0$ ve $D_8$ diskleri eşittir ama $f_8 = f_0 + 2\pi i$'dir. Demek ki kapalı bir yol boyunca devam, yeni değerlerle geri dönebilir.
