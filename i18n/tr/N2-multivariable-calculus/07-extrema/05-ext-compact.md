@@ -1,7 +1,7 @@
 ---
 title: Kompakt kümelerde global ekstremumlar
 source: content/N2-multivariable-calculus/07-extrema/05-ext-compact.md
-source_hash: "3e90a3ac"
+source_hash: "645c78ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $c = \cos\theta \in [-1, 1]$ alınırsa bu $p(c) = 2 - c^2 - c$ olur. Türevi $-
 $x^2 + 2y^2 - x$ fonksiyonu kapalı birim daire üzerinde. (a) Yüksekliği $1/2$ ile ölçeklenmiş grafik ve sınır eğrisi. $-\tfrac14$ minimumu bir iç noktadadır, $\tfrac94$ maksimumu ise sınırın iki noktasındadır. (b) Düzey eğrileri $(\tfrac12, 0)$ çevresinde elipslerdir. Kesikli çizgiyle gösterilen $f = \tfrac94$ elipsi çembere maksimumun iki noktasında değer.
 :::
 
-Maksimum noktasında gradyan sıfır değildir: $(-\tfrac12, \tfrac{\sqrt3}{2})$ noktasında gradyan $(-2, 2\sqrt3)$'tür ve yarıçap boyunca daireden dışarı doğru bakar. Fonksiyon dışarıda daha da büyürdü ama daire onu durdurur. Bölüm 9 bu gözlemi Lagrange çarpanları yöntemine dönüştürür.
+Maksimum noktasında gradyan sıfır değildir: $(-\tfrac12, \tfrac{\sqrt3}{2})$ noktasında gradyan $(-2, 2\sqrt3)$'tür ve yarıçap boyunca daireden dışarı doğru bakar. Bölüm 9 bu gözlemi Lagrange çarpanları yöntemine dönüştürür.
 
 ## Koersif fonksiyonlar
 
@@ -63,7 +63,7 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$ sürekli ve koersif olsun. O zaman $f$'ni
 Herhangi bir $\mathbf{p}$ noktası alın ve $M = f(\mathbf{p})$ olsun. $\lVert \mathbf{x} \rVert > R$ için $f(\mathbf{x}) > M$ olacak şekilde bir $R$ seçin. O zaman $\lVert \mathbf{p} \rVert \le R$ olur. $\overline{B}(\mathbf{0}, R)$ kapalı yuvarı kompakttır, bu yüzden $f$ onun üzerinde bir $\mathbf{q}$ noktasında en küçük değerini alır (@thm:extreme-value-rn). O zaman $f(\mathbf{q}) \le f(\mathbf{p}) = M$ olur ve yuvarın dışında $f > M \ge f(\mathbf{q})$ olur. Yani $f(\mathbf{q})$, $f$'nin $\mathbb{R}^n$ üzerindeki en küçük değeridir. Global bir minimum, $\mathbb{R}^n$ açık kümesinde yerel bir minimumdur, bu yüzden @thm:fermat-rn gereğince bir kritik noktadır.
 :::
 
-Demek ki koersif ve türevlenebilir bir fonksiyonda global minimum, değeri en küçük olan kritik noktadır. Bütün kritik noktaları bulur ve değerlerini karşılaştırırsınız, kontrol edilecek bir sınır yoktur.
+Demek ki koersif ve türevlenebilir bir fonksiyonda global minimum, değeri en küçük olan kritik noktadır ve kontrol edilecek bir sınır yoktur.
 
 ::: example ex:ext-coercive (İki minimumu olan koersif bir fonksiyon)
 $f(x, y) = x^4 + y^4 - 4xy$ olsun. $r = \lVert (x, y) \rVert$ olsun. $(a + b)^2 \le 2(a^2 + b^2)$ olduğundan $r^4 = (x^2 + y^2)^2 \le 2(x^4 + y^4)$ elde ederiz. Ayrıca $|4xy| \le 2(x^2 + y^2) = 2r^2$ olur. Böylece $f \ge \tfrac12 r^4 - 2r^2$ olur; sağ taraf sonsuza ıraksar, dolayısıyla $f$ koersiftir.

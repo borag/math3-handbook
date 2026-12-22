@@ -1,12 +1,12 @@
 ---
 title: Cins ve yüzeylerin sınıflandırılması
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "5927bdc6"
+source_hash: "a288b59f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir küre alın, üzerine iki küçük yuvarlak delik açın ve deliklerin kenarlarını bir tüple birleştirin. Ortaya çıkan şekil bir simide benzer. Böyle her tüp bir kulptur. İki kulplu bir küre, iki delikli bir pretzele benzer. Bu kısımda bir kulpun Euler karakteristiğine ne yaptığını sayarız ve uzaydaki her kompakt yüzeyin kulplu bir küre olduğunu söyleyen teoremi veririz.
+Bir küre alın, üzerine iki küçük yuvarlak delik açın ve deliklerin kenarlarını bir tüple birleştirin. Ortaya çıkan şekil bir simide benzer. Böyle her tüp bir kulptur.
 
 ## Bölgeleri yapıştırmak
 
@@ -18,7 +18,7 @@ $$ \chi(R) = \chi(R_1) + \chi(R_2) . $$ {#eq:ggb-gluing}
 :::
 
 ::: proof
-Ortak bir $C$ eğrisinin yakınında $R_1$ bölgesi $C$'nin bir yanında, $R_2$ ise öbür yanında yer alır. Bu yüzden $C$, $R$'nin içinde kalır ve $R$'nin sınır eğrileri, $R_1$ ve $R_2$'nin geri kalan sınır eğrileridir. Yani $R$ bir regüler bölgedir. @eq:ggb-gauss-bonnet-region eşitliğini $R_1$ ve $R_2$ için toplayın. Her bölge pozitif yönlendirilmiş sınırının solunda yer alır, bu yüzden iki bölge $C$ boyunca zıt yönlerde dolaşır ve @thm:ggb-gauss-bonnet-region ispatındaki gibi $\kappa_g$'nin $C$ boyunca integralleri birbirini götürür. Pürüzsüz bir eğrinin $0$'dan başka dış açısı yoktur. $K$'nin $R_1$ ve $R_2$ üzerindeki integrallerinin toplamı $R$ üzerindeki integrale eşittir, çünkü $C$'nin alanı $0$'dır. Geriye, sağ tarafında $2\pi(\chi(R_1) + \chi(R_2))$ bulunan ve $R$ için yazılmış @eq:ggb-gauss-bonnet-region eşitliği kalır. @thm:ggb-chi-invariant gereğince bu, $2\pi\chi(R)$'dir.
+Ortak bir $C$ eğrisinin yakınında $R_1$ bölgesi $C$'nin bir yanında, $R_2$ ise öbür yanında yer alır. Bu yüzden $C$, $R$'nin içinde kalır ve $R$'nin sınır eğrileri, $R_1$ ve $R_2$'nin geri kalan sınır eğrileridir. Yani $R$ bir regüler bölgedir. @eq:ggb-gauss-bonnet-region eşitliğini $R_1$ ve $R_2$ için toplayın. Her bölge pozitif yönlendirilmiş sınırının solunda yer alır, bu yüzden iki bölge $C$ boyunca zıt yönlerde dolaşır. Dolayısıyla @thm:ggb-gauss-bonnet-region ispatındaki gibi $\kappa_g$'nin $C$ boyunca integralleri birbirini götürür. Pürüzsüz bir eğrinin $0$'dan başka dış açısı yoktur. $K$'nin $R_1$ ve $R_2$ üzerindeki integrallerinin toplamı $R$ üzerindeki integrale eşittir, çünkü $C$'nin alanı $0$'dır. Geriye, sağ tarafında $2\pi(\chi(R_1) + \chi(R_2))$ bulunan ve $R$ için yazılmış @eq:ggb-gauss-bonnet-region eşitliği kalır. @thm:ggb-chi-invariant gereğince bu, $2\pi\chi(R)$'dir.
 :::
 
 Örneğin birim küre, iki kalota yapıştırılmış, iki enlem arasındaki bir şerittir. Lemma $2 = \chi(\text{şerit}) + 1 + 1$ verir, yani bir şerit için $\chi = 0$'dır. Bunu @ex:ggb-region-worked örneğinde de bulmuştuk. Aynı biçimde $P_k$, $k$ ayrık kalotun içleri çıkarılmış birim küre olsun. O zaman $S^2$, $k$ kalota yapıştırılmış $P_k$'dir, dolayısıyla şu eşitlik geçerlidir:
@@ -30,7 +30,7 @@ $$ \chi(P_k) = 2 - k . $$ {#eq:ggb-holes}
 $S$ kompakt ve bağlantılı bir yüzey olsun. İki pürüzsüz sınır eğrisi olan ve şu özelliği taşıyan bir $H \subseteq S$ regüler bölgesine $S$ üzerinde bir **kulp** (handle) denir: $H$'nin bir komşuluğundan silindirin $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ şeridinin bir komşuluğu üzerine giden ve $H$'yi $Z$'nin üzerine götüren bir difeomorfizma vardır. $S$, ayrık $g$ tane $H_1, \dots, H_g$ kulbu içeriyorsa ve kulpların içleri çıkarılmış $S$, aynı anlamda, $2g$ delikli $P_{2g}$ küresine difeomorfsa $S$'nin **cins**i (genus) $g$'dir.
 :::
 
-Kürenin cinsi $0$'dır, kulbu yoktur. Dönel simidin cinsi $1$'dir: iç yarısı $\cos v \le 0$ bir kulptur, dış yarısı $\cos v \ge 0$ ise $P_2$'ye difeomorf bir şerittir. İçinden kare biçiminde bir delik açılmış ve kenarları yuvarlatılmış bir küpün cinsi $1$'dir. Kompakt bir yüzey olmayan bir kümenin bu anlamda cinsi yoktur. Bir noktada değen iki küre bir yüzey oluşturmaz, çünkü değme noktasının hiçbir komşuluğu bir düzlem üzerindeki bir fonksiyonun grafiği değildir.
+Kürenin cinsi $0$'dır, kulbu yoktur. Dönel simidin cinsi $1$'dir: iç yarısı $\cos v \le 0$ bir kulptur, dış yarısı $\cos v \ge 0$ ise $P_2$'ye difeomorf bir şerittir. İçinden kare biçiminde bir delik açılmış ve kenarları yuvarlatılmış bir küpün cinsi $1$'dir.
 
 Her $g \ge 1$ için $\mathbb{R}^3$ içinde cinsi $g$ olan bir $\Sigma_g$ yüzeyi vardır. Merkezleri $x$ ekseni üzerinde olan $g$ dönel simit alın, her biri bir sonrakine örtüşecek kadar yakın olsun ve birleştikleri yerlerin kenarlarını yuvarlayın. @fig:ggb-genus içindeki resim bu yüzeyleri $g = 0, 1, 2, 3$ için gösteriyor. Her deliğin iç duvarı bir kulptur, geri kalan kısım ise $2g$ delikli bir küredir.
 
@@ -47,11 +47,14 @@ $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 @thm:ggb-chi-invariant ve @ex:ggb-chi-values örneğinin 4. maddesi gereğince her $H_i$ kulbu için $\chi(H_i) = \chi(Z) = 0$'dır. $S$'nin geri kalan $P$ kısmı için, @thm:ggb-chi-invariant ve @eq:ggb-holes gereğince $\chi(P) = \chi(P_{2g}) = 2 - 2g$'dir. Kulpları $P$'ye teker teker yapıştırın. Her kulp, geri kalanla pürüzsüz olan iki sınır eğrisi boyunca buluşur. @lem:ggb-gluing gereğince her adım $0$ ekler, dolayısıyla $\chi(S) = 2 - 2g$ olur. O zaman $g = (2 - \chi(S))/2$ yalnızca $S$'ye bağlıdır ve @thm:ggb-gauss-bonnet, @eq:ggb-genus-total eşitliğini verir.
 :::
 
+::: lean prop:ggb-genus-chi
+:::
+
 @sec:ggb-discrete kısmındaki voksel yüzeylerin sayımları, ağlar için aynı yasayı gösterir. Üçgenlerin bir sayımı, bir kulbun neden $2$'ye mal olduğunu gösterir. Üçgenlenmiş bir yüzeyden birbirine değmeyen iki üçgeni çıkarın ve sınırlarını, bir prizmanın yan yüzü gibi altı üçgenden oluşan bir tüple birleştirin. Tüp köşe eklemez, tüp boyunca $3$ ayrıt ve $3$ köşegen ekler, $2$ üçgen giderken $6$ üçgen ekler. Böylece $V - E + F$ değeri $0 - 6 + 4 = -2$ kadar değişir.
 
 ## Sınıflandırma
 
-Her kompakt yüzey kulplu bir küre midir? Evet, ve bu önermeye **kompakt yüzeylerin sınıflandırılması** (classification of compact surfaces) denir. Bu sonuç on dokuzuncu yüzyılda, diğerlerinin yanı sıra Möbius [@mobius1863] tarafından bulundu ve ilk tam ispatları Radó'nun üçgenlemelerini kullanır. Teoremi söylüyoruz, ispatı G5 cildindedir.
+Her kompakt yüzey kulplu bir küre midir? Evet, ve bu önermeye **kompakt yüzeylerin sınıflandırılması** (classification of compact surfaces) denir. Bu sonuç on dokuzuncu yüzyılda, diğerlerinin yanı sıra Möbius [@mobius1863] tarafından bulundu. Teoremi söylüyoruz, ispatı G5 cildindedir.
 
 ::: theorem thm:ggb-classification (Kompakt yüzeylerin sınıflandırılması)
 $\mathbb{R}^3$ içindeki her kompakt ve bağlantılı yüzeyin $g \ge 0$ olan bir cinsi vardır. $\mathbb{R}^3$ içindeki iki kompakt ve bağlantılı yüzey ancak ve ancak aynı cinse, ya da buna denk olarak aynı Euler karakteristiğine sahipse difeomorftur.

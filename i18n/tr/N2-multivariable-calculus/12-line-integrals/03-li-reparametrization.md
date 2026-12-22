@@ -1,12 +1,12 @@
 ---
 title: Parametreyi değiştirmek
 source: content/N2-multivariable-calculus/12-line-integrals/03-li-reparametrization.md
-source_hash: "88001cbf"
+source_hash: "ad094b4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir eğri bir dönüşümdür, ama çoğu problemde bizi ilgilendiren, eğrinin çizdiği yol ve gittiği yöndür. $0 \le t \le 2\pi$ için $(\cos t, \sin t)$ çemberi ile $0 \le u \le \pi$ için $(\cos 2u, \sin 2u)$ çemberi aynı yolu aynı yönde, farklı hızlarda çizer. Bu kısım, bir eğrisel integralin hızı görmediğini gösterir. Yönü ise yalnızca bir işaret olarak görür.
+$0 \le t \le 2\pi$ için $(\cos t, \sin t)$ çemberi ile $0 \le u \le \pi$ için $(\cos 2u, \sin 2u)$ çemberi aynı yolu aynı yönde, farklı hızlarda çizer. Bir eğrisel integral hızı görmez, yönü ise yalnızca bir işaret olarak görür.
 
 ## Yeniden parametrizasyon
 
@@ -38,7 +38,7 @@ $\varphi$ yönü koruyorsa sınırlar $a$ ve $b$ olur ve $\int_a^b g(t) \, dt = 
 ::: lean thm:line-integral-reparametrization
 :::
 
-Demek ki bir vektör alanının eğrisel integrali izin yanı sıra bir yöne de bağlıdır. Bu yöne eğrinin yönlendirmesi diyoruz. Bir fonksiyonun eğrisel integrali ise yalnızca ize bağlıdır. @fig:li-reversal nedenini gösteriyor. Yön değişince her hız vektörü ters döner ve her $\mathbf{F} \cdot \boldsymbol{\gamma}'$ iç çarpımı işaret değiştirir, ama $\lVert \boldsymbol{\gamma}' \rVert$ hızı aynı kalır.
+Demek ki bir vektör alanının eğrisel integrali izin yanı sıra bir yöne de bağlıdır. Bu yöne eğrinin yönlendirmesi diyoruz. Bir fonksiyonun eğrisel integrali ise yalnızca ize bağlıdır. @fig:li-reversal nedenini gösteriyor: yön değişince her hız vektörü ters döner ve her $\mathbf{F} \cdot \boldsymbol{\gamma}'$ iç çarpımı işaret değiştirir, ama $\lVert \boldsymbol{\gamma}' \rVert$ hızı aynı kalır.
 
 ::: figure fig:li-reversal {fig=n2-reversal width=0.85}
 Birim çemberin iki yönde dolaşılan üst yarısı boyunca $\mathbf{F}(x, y) = (-y, x)$ dönme alanı. Üç noktada hız (kısa, siyah) ve alan (uzun, renkli) eğriden başlar. Solda eğri $(1, 0)$ noktasından $(-1, 0)$ noktasına saat yönünün tersine gider, her hız $\mathbf{F}$ ile aynı yönü gösterir ve eğrisel integral $\pi$ olur. Sağda aynı yarım çember saat yönünde dolaşılır, her hız $\mathbf{F}$'nin ters yönünü gösterir ve eğrisel integral $-\pi$ olur.
@@ -52,7 +52,7 @@ bu da @fig:li-reversal içindeki $0 \le t \le \pi$ için $(\cos t, \sin t)$ eğr
 
 ## Yönlendirilmiş yollar ve toplamlar
 
-@thm:line-integral-reparametrization nedeniyle bir eğriyi izi ve yönüyle verebiliriz ve bir parametrenin adını vermemiz gerekmez. “$\mathbf{p}$ noktasından $\mathbf{q}$ noktasına giden doğru parçası”, o yöndeki herhangi bir parametrizasyon demektir. Biz $0 \le t \le 1$ için $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ parametrizasyonunu kullanırız. “Birim çember, saat yönünün tersine”, $0 \le t \le 2\pi$ için $(\cos t, \sin t)$ demektir ya da aynı yönde çemberin çevresinde bir kez dolanan herhangi bir parametrizasyon demektir. Kapalı bir eğri için eğrinin kapalı olduğunu göstermek amacıyla bazen $\oint_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ yazarız.
+@thm:line-integral-reparametrization nedeniyle bir eğriyi izi ve yönüyle verebiliriz. “$\mathbf{p}$ noktasından $\mathbf{q}$ noktasına giden doğru parçası”, o yöndeki herhangi bir parametrizasyon demektir; örneğin $0 \le t \le 1$ için $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$. “Birim çember, saat yönünün tersine”, $0 \le t \le 2\pi$ için $(\cos t, \sin t)$ demektir ya da aynı yönde çemberin çevresinde bir kez dolanan herhangi bir parametrizasyon demektir. Kapalı bir eğri için bazen $\oint_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ yazarız.
 
 @prop:li-rules ile, parçalardan oluşan bir yol boyunca integral, her biri kendi yönüyle parçalar boyunca alınan integrallerin toplamıdır. Bir parça boyunca gidip sonra aynı parça boyunca geri dönen bir yol, teoremin 2. maddesi gereğince hiçbir şey eklemez.
 

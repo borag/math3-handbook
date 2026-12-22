@@ -1,7 +1,7 @@
 ---
 title: Kritik noktalar
 source: content/N2-multivariable-calculus/07-extrema/01-ext-critical.md
-source_hash: "8833178c"
+source_hash: "035ce7aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Teorem, yerel ekstremumlar için kısa bir aday listesi verir. N1'deki gibi bu n
 $U \subseteq \mathbb{R}^n$ açık bir küme olsun ve $f \colon U \to \mathbb{R}$ fonksiyonu $\mathbf{a} \in U$ noktasında türevlenebilir olsun. $\nabla f(\mathbf{a}) = \mathbf{0}$ ise $\mathbf{a}$ noktasına $f$ fonksiyonunun bir **kritik nokta**sı (critical point) denir. O zaman $f(\mathbf{a})$ değerine $f$ fonksiyonunun bir kritik değeri denir.
 :::
 
-Yani $f$ fonksiyonunun türevlenebilir olduğu ve bir yerel ekstremumu bulunduğu nokta bir kritik noktadır. Kritik noktaları bulmak için $n$ bilinmeyenli $n$ denklemden oluşan $\partial_1 f = 0, \dots, \partial_n f = 0$ sistemini çözersiniz. Sistem çoğu zaman doğrusal değildir ve genel bir yöntem yoktur. Yapabildiğiniz yerde çarpanlara ayırın ve bir denklemi kullanarak diğerlerinden bir bilinmeyeni yok edin.
+Kritik noktaları bulmak için $n$ bilinmeyenli $n$ denklemden oluşan $\partial_1 f = 0, \dots, \partial_n f = 0$ sistemini çözersiniz. Sistem çoğu zaman doğrusal değildir ve genel bir yöntem yoktur. Yapabildiğiniz yerde çarpanlara ayırın ve bir denklemi kullanarak diğerlerinden bir bilinmeyeni yok edin.
 
 ::: example ex:ext-four-critical (Dört kritik nokta)
 $\mathbb{R}^2$ üzerinde $f(x, y) = x^3 - 3x + y^3 - 3y$ olsun. O zaman şu olur:
@@ -45,8 +45,6 @@ Burada $g(t) = t^3 - 3t$ için $f(x, y) = g(x) + g(y)$ yazılır ve $g$ fonksiyo
 
 Dört noktanın hiçbiri global ekstremum değildir: $f(x, 0) = x^3 - 3x$, $x \to \infty$ iken $+\infty$'a, $x \to -\infty$ iken $-\infty$'a ıraksar.
 :::
-
-Düzey eğrileri kritik noktaların türlerini birbirinden ayırır. Bir yerel minimum ya da maksimum yakınında düzey eğrileri noktanın çevresinde küçük kapalı eğrilerdir. Diğer iki noktanın yakınında, noktadan geçen düzey eğrisi kendini keser ve kolları arasındaki dört bölge sırayla kritik değerin üstünde ve altında kalır.
 
 ::: example ex:ext-box (Yüzeyi en az olan bir kutu)
 Kapaksız açık bir kutunun hacmi 32'dir. Tabanı $x$ çarpı $y$, yüksekliği $z = 32/(xy)$ olsun. Tabanının ve dört yan yüzünün alanı şudur:

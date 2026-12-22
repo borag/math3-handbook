@@ -1,12 +1,12 @@
 ---
 title: Korunumlu alanlar
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "4ec7b26f"
+source_hash: "b756833e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gradyan teoremi, gradyanların eğrisel integrallerini kolaylaştırır. Bu kısım hangi alanların bir gradyan olduğunu soruyor. Kısmi türevlerle yapılan bir test vardır ve her gradyan bu testi geçer. Deliği olmayan bir kümede, testi geçen her alan bir gradyandır. Sonraki kısım, delikli bir kümede testi geçen ama gradyan olmayan bir alan gösterir.
+Bu kısım hangi alanların bir gradyan olduğunu soruyor. Her gradyan, kısmi türevlerle yapılan bir testi geçer. Deliği olmayan bir kümede, testi geçen her alan bir gradyandır. Sonraki kısım, delikli bir kümede testi geçen ama gradyan olmayan bir alan gösterir.
 
 ## Potansiyeller ve yoldan bağımsızlık
 
@@ -59,7 +59,7 @@ Demek ki $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. $f$'nin kı
 ::: lean thm:conservative-iff-path-independent
 :::
 
-“2'den 1 çıkar” ispatı, birinci temel teoremin (@thm:ftc-first) çok değişkenli hâlinin ispatıdır. Potansiyel, bir ucu değişen bir integraldir. @fig:li-path-independence, eğrisel integralleri yoldan bağımsız olan bir alanla olmayan bir alanı karşılaştırır.
+“2'den 1 çıkar” ispatı, birinci temel teoremin (@thm:ftc-first) çok değişkenli hâlinin ispatıdır. @fig:li-path-independence, eğrisel integralleri yoldan bağımsız olan bir alanla olmayan bir alanı karşılaştırır.
 
 ::: figure fig:li-path-independence {fig=n2-path-independence width=0.9}
 $O = (0, 0)$ noktasından $P = (1, 2)$ noktasına giden iki eğri: doğru parçası $\boldsymbol{\gamma}_1$ ve $x$ ekseni boyunca $(1, 0)$'a, sonra yukarı giden $\boldsymbol{\gamma}_2$ yolu. Solda $\mathbf{F} = (y, x)$, yani $xy$'nin gradyanı; iki eğrisel integral de $2$'dir. Sağda $\mathbf{F} = (-y, x)$; $\boldsymbol{\gamma}_1$ boyunca eğrisel integral $0$, $\boldsymbol{\gamma}_2$ boyunca $2$'dir.
@@ -107,7 +107,7 @@ Bir [[convex-set|dışbükey küme]], kendi her noktasına göre yıldız biçim
 (a) Beş köşeli bir yıldızın içi, merkezi $\mathbf{c}$'ye göre yıldız biçimlidir: $\mathbf{c}$'den yıldızın her noktasına giden doğru parçası yıldızın içinde kalır. Dışbükey değildir. (b) Bir halka yıldız biçimli değildir. Halkanın her $\mathbf{c}$ noktası için deliğin öbür tarafında bir $\mathbf{x}$ noktası vardır ve $\mathbf{c}$'den $\mathbf{x}$'e giden doğru parçası deliği keser.
 :::
 
-Tersinin ispatı, potansiyeli $\mathbf{c}$'den çıkan doğru parçaları boyunca bir integral olarak tanımlar ve onun uç noktaya göre türevini alır. Bunun için bir integralin, integral değişkeni olmayan bir değişkene göre türevini almamız gerekir.
+Tersinin ispatı, $\mathbf{c}$'den çıkan doğru parçaları boyunca bir integralin uç noktaya göre, yani integral değişkeni olmayan bir değişkene göre türevini alır.
 
 ::: lemma lem:li-differentiate-under (İntegralin altında türev alma)
 $V \subseteq \mathbb{R}^n$ açık olsun ve $\varphi \colon [0, 1] \times V \to \mathbb{R}$ sürekli olsun. $\mathbf{x} \in V$ noktasının $i$'inci koordinatına göre $\partial \varphi / \partial x_i$ kısmi türevi var olsun ve $[0, 1] \times V$ üzerinde sürekli olsun. O zaman $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ fonksiyonunun kısmi türevi vardır ve şudur:

@@ -1,7 +1,7 @@
 ---
 title: Gradyan teoremi
 source: content/N2-multivariable-calculus/12-line-integrals/04-li-gradient.md
-source_hash: "2b19ae4f"
+source_hash: "809adadf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Toplam teleskop gibi sadeleşir: her iç değer bir kez eklenir ve bir kez çık
 ::: lean thm:gradient-theorem
 :::
 
-@fig:li-gradient-contours teoremin iş başında olduğunu gösteriyor. Gradyan, $f$'nin düzey eğrilerine diktir ve daha büyük değerlere doğru yönelir. Bir eğri her kısa sürede $\nabla f \cdot \boldsymbol{\gamma}' \, dt$ kazanır. Bu, $f$'nin o kısa parça boyunca değişimidir. Toplam kazanç, $f$'nin başlangıçtan sona değişimidir ve aradaki yola bağlı değildir.
+@fig:li-gradient-contours teoremin iş başında olduğunu gösteriyor. Gradyan, $f$'nin düzey eğrilerine diktir ve daha büyük değerlere doğru yönelir. Bir eğri her kısa sürede $\nabla f \cdot \boldsymbol{\gamma}' \, dt$ kazanır. Bu, $f$'nin o kısa parça boyunca değişimidir.
 
 ::: figure fig:li-gradient-contours {fig=n2-gradient-field-contours width=0.85}
 $f(x, y) = \frac{x^2}{2} + y^2$ fonksiyonunun gradyan alanı ve $f$'nin düzey eğrileri. İki eğri, $f = 0.5$ olan $A = (1, 0)$ noktasından $f = 2$ olan $B = (-1, \sqrt{1.5})$ noktasına gider. $\nabla f$ okları düzey eğrilerini dik açıyla keser. Her eğri boyunca $\nabla f$'nin eğrisel integrali $f(B) - f(A) = 1.5$'tir.
@@ -54,7 +54,7 @@ $g$, $(0, \infty)$ üzerinde sürekli olsun, $h$ onun bir ters türevi olsun ve 
 $r(\mathbf{x}) = \lVert \mathbf{x} \rVert = \sqrt{x_1^2 + \dots + x_n^2}$ fonksiyonu $\mathbb{R}^n \setminus \{\mathbf{0}\}$ üzerinde $C^1$ sınıfındandır ve $\partial r / \partial x_i = x_i / r$'dir, yani $\nabla r = \mathbf{x} / \lVert \mathbf{x} \rVert$. Zincir kuralına göre $\nabla (h \circ r) = h'(r) \, \nabla r = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert = \mathbf{F}$. Bu gradyan süreklidir, bu yüzden $f$, $C^1$ sınıfındandır ve @thm:gradient-theorem işi verir.
 :::
 
-Kütle çekimi için $g(r) = -GMm/r^2$ ve $h(r) = GMm/r$'dir. Kütlesi $m$ olan bir cisim, Dünya'nın merkezinden $r_1$ uzaklığından $r_2$ uzaklığına giderse, hangi yoldan giderse gitsin $GMm(1/r_2 - 1/r_1)$ işini alır. $r_2 < r_1$ ise iş pozitiftir: cisim düşer ve hız kazanır. $-h(r) = -GMm/r$ fonksiyonu fiziğin potansiyel enerjisidir. Fizikçiler potansiyelin önüne bir eksi işareti koyar, böylece kuvvet daha düşük potansiyel enerjiye doğru yönelir.
+Kütle çekimi için $g(r) = -GMm/r^2$ ve $h(r) = GMm/r$'dir. Kütlesi $m$ olan bir cisim, Dünya'nın merkezinden $r_1$ uzaklığından $r_2$ uzaklığına giderse, hangi yoldan giderse gitsin $GMm(1/r_2 - 1/r_1)$ işini alır. $r_2 < r_1$ ise iş pozitiftir: cisim düşer ve hız kazanır. $-h(r) = -GMm/r$ fonksiyonu fiziğin potansiyel enerjisidir.
 
 ::: remark rem:li-energy (Enerjinin korunumu)
 Kütlesi $m$ olan bir parçacık, $\mathbf{F} = \nabla f$ kuvveti altında $C^2$ sınıfından bir $\boldsymbol{\gamma}$ eğrisi boyunca hareket etsin, öyle ki Newton yasası $m \boldsymbol{\gamma}'' = \nabla f(\boldsymbol{\gamma})$ geçerli olsun. $a$ anından $b$ anına kadar yapılan iş şudur:

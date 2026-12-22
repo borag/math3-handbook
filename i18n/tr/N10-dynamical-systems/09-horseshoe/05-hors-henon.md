@@ -1,7 +1,7 @@
 ---
 title: Hénon dönüşümü
 source: content/N10-dynamical-systems/09-horseshoe/05-hors-henon.md
-source_hash: "e519db4f"
+source_hash: "ccade7d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ $a = 5$ ve $b = 0.3$ için $0$ ve $1$ kodları, $u^2 + (1 - b) u - a = 0$ denkle
 1. $Q$ kutusuyla başlayın.
 2. Bir kutuyu aralık aritmetiğiyle $n$ kez ileri ve geri dönüştürün; bunun için @eq:hors-henon-f kullanın ve her işlemi aralıklar üzerindeki değeriyle değiştirin. Görüntülerden biri $Q$'yu kesmezse kutuyu atın.
 3. Görüntülerin birinci koordinatlarının işaretlerini $s_{-n} \ldots s_{n-1}$ kodu olarak kaydedin; bir aralık $0$ içeriyorsa oraya bir işaret koyun.
-4. Kutu toleranstan büyükse ya da kodunda işaret varsa ve kutu toleransın altmış dörtte birinden büyükse, kutuyu uzun kenarı boyunca ikiye bölün ve her yarı için 2. adıma gidin. Aksi hâlde kutuyu çıktı olarak verin.
+4. Kutu toleranstan büyükse kutuyu uzun kenarı boyunca ikiye bölün ve her yarı için 2. adıma gidin. Kodunda işaret varsa ve kutu toleransın altmış dörtte birinden büyükse de aynısını yapın. Aksi hâlde kutuyu çıktı olarak verin.
 
 ```go file=examples/N10/horseshoe/horseshoe.go region=boxes
 var visit func(B Box)

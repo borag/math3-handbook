@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/summary.md
-source_hash: "989f4cc3"
+source_hash: "7cbdf18a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,5 +11,5 @@ reviewed_by: ""
 - Regüler bir bölge için $\sum \int_{C_i} \kappa_g\,ds + \iint_R K\,dA + \sum \theta_l = 2\pi\chi(\mathcal{T})$ olur (@thm:ggb-gauss-bonnet-region). Kompakt yönlendirilmiş bir yüzey için $\iint_S K\,dA = 2\pi\chi(S)$ olur (@thm:ggb-gauss-bonnet). Demek ki $\chi$ üçgenlemeye bağlı değildir ve bir difeomorfizma onu korur (@thm:ggb-chi-invariant).
 - Küreye difeomorf her yüzeyin toplam eğriliği $4\pi$'dir. Simide difeomorf her yüzeyin toplam eğriliği $0$'dır ve yüzeyde $K < 0$ olan noktalar vardır (@prop:ggb-torus-total). Pürüzsüz çemberler boyunca yapıştırılan bölgelerin Euler karakteristikleri toplanır (@lem:ggb-gluing) ve $k$ delikli küre için $\chi = 2 - k$'dir.
 - Cinsi $g$ olan kompakt bağlantılı bir yüzey, yani $g$ kulplu bir küre (@def:ggb-genus), $\chi = 2 - 2g$ ve $\iint K\,dA = 4\pi(1 - g)$ değerlerine sahiptir (@prop:ggb-genus-chi). Cins, yüzeyi difeomorfizma farkıyla belirler (@thm:ggb-classification). $K > 0$ ise $S$ küreye difeomorftur (@prop:ggb-positive-sphere) ve iki basit kapalı jeodezik kesişir (@prop:ggb-closed-geodesics-meet).
-- Bir vektör alanının yalıtılmış bir sıfırının indeksi, alanın bir haritada küçük bir çember boyunca dolanım sayısıdır (@def:ggb-index) ve çembere ya da haritaya bağlı değildir (@prop:ggb-index-independent). Kompakt yönlendirilmiş bir yüzeydeki bir alanın indeksleri toplanınca $\chi(S)$ eder (@thm:ggb-poincare-hopf). Bu yüzden küre gibi $\chi \ne 0$ olan bir yüzeydeki her alanın bir sıfırı vardır (@thm:ggb-hairy-ball). Simidin ise hiç sıfırı olmayan alanları vardır.
+- Bir vektör alanının yalıtılmış bir sıfırının indeksi, alanın bir haritada küçük bir çember boyunca dolanım sayısıdır (@def:ggb-index). Bu indeks çembere ya da haritaya bağlı değildir (@prop:ggb-index-independent). Kompakt yönlendirilmiş bir yüzeydeki bir alanın indeksleri toplanınca $\chi(S)$ eder (@thm:ggb-poincare-hopf). Bu yüzden küre gibi $\chi \ne 0$ olan bir yüzeydeki her alanın bir sıfırı vardır (@thm:ggb-hairy-ball). Simidin ise hiç sıfırı olmayan alanları vardır.
 - Dışbükey bir çokyüzlünün açı eksiklikleri toplanınca $4\pi$ eder (@thm:ggb-descartes). Kapalı bir ağda toplamları $2\pi(V - E + F)$ olur (@thm:ggb-discrete-gauss-bonnet). @alg:ggb-discrete, $V$, $E$, $F$ değerlerini ve açı eksikliklerini sayar. Cinsi $0$ ile $3$ arasında olan ağlarda $\chi = 2, 0, -2, -4$ ve $2\pi\chi$ toplamlarını yuvarlama hatası farkıyla bulur.

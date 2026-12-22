@@ -1,7 +1,7 @@
 ---
 title: Kesişen kirişler ve noktanın kuvveti
 source: content/S16-euclidean-geometry/08-circle-theorems/05-cir-power.md
-source_hash: "4e320c1f"
+source_hash: "60bb2c75"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

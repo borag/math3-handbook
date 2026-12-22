@@ -1,12 +1,12 @@
 ---
 title: Morse-Smale sistemleri
 source: content/N10-dynamical-systems/04-structural-stability/06-sst-morse-smale.md
-source_hash: "2524ef23"
+source_hash: "07fe3238"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yüzey üzerinde kararlı bir akışın sonlu sayıda denge noktası ve periyodik yörüngesi vardır, bunların hepsi hiperboliktir ve eyer bağlantısı yoktur. Daha yüksek boyutlarda bir kararlı manifold ile bir kararsız manifold, transversal olarak kesişmeleri koşuluyla, kırılganlık yaratmadan kesişebilir. Bu kısım koşulları genel olarak verir, bunları simit üzerindeki bir gradyan akışı için kontrol eder ve kararlı sistemlerin yine de neden karmaşık olabileceğini açıklar.
+Daha yüksek boyutlarda bir kararlı manifold ile bir kararsız manifold, transversal olarak kesişmeleri koşuluyla, kırılganlık yaratmadan kesişebilir.
 
 ## Koşullar
 
@@ -47,9 +47,9 @@ Her gradyan akışı Morse-Smale değildir. Dönel bir simidi bir masanın üzer
 Kompakt bir manifold üzerindeki Morse-Smale akışı ve kompakt bir manifoldun Morse-Smale difeomorfizması yapısal kararlıdır.
 :::
 
-Teorem Palis ve Smale'e aittir [@palis1970] ve burada ispatsız verilmiştir. İspat, Peixoto'nun @thm:sst-peixoto için verdiği ispatı genişletir. Her denge noktası ve periyodik yörünge yakınında Hartman-Grobman teoremi bir eşleniklik verir. Transversallik, yakındaki bir sistemin manifoldları da transversal kaldığından, bu eşlenikliği kararlı ve kararsız manifoldlar boyunca kaynaklardan çukurlara doğru genişletmeyi sağlar. Düzlemde ve yönlendirilebilir yüzeylerde Morse-Smale akışları, Peixoto teoremi gereğince yoğundur.
+Teorem Palis ve Smale'e aittir [@palis1970] ve burada ispatsız verilmiştir. İspat, Peixoto'nun @thm:sst-peixoto için verdiği ispatı genişletir. Her denge noktası ve periyodik yörünge yakınında Hartman-Grobman teoremi bir eşleniklik verir. Transversallik, yakındaki bir sistemin manifoldları da transversal kaldığından, bu eşlenikliği kararlı ve kararsız manifoldlar boyunca kaynaklardan çukurlara doğru genişletmeyi sağlar.
 
-Daha yüksek boyutlarda yoğun değildirler ve kararlı sistemler çok daha karmaşık olabilir. Kedi dönüşümü @thm:sst-cat-map gereğince yapısal kararlıdır, ama periyodik noktaları yoğundur; bu yüzden her nokta gezgin olmayan bir noktadır ve dönüşüm Morse-Smale değildir. Her noktada hiperbolik olan bir difeomorfizmanın en basit örneğidir. Anosov [@anosov1967], negatif eğrilikli yüzeylerin jeodezik akışları da dahil olmak üzere, bu türden bütün difeomorfizmaların ve akışların yapısal kararlı olduğunu ispatladı. Transversal bir homoklinik nokta (@sec:stm-homoclinic) bir dönüşümün küçük bir değişikliğinde varlığını korur. Bölüm 9, bu noktanın yakınında sonsuz sayıda periyodik noktası olan bir at nalı bulunduğunu gösterir. Yani transversal bir homoklinik noktası olan dönüşümler açık bir küme oluşturur ve hiçbiri Morse-Smale değildir. Smale'in tarama makalesi [@smale1967], kararlılığın koşulu olarak sonluluğu değil, gezgin olmayan noktalar kümesinin hiperbolikliğini önerdi. Bu program, sonraki on yıllarda alana yön verdi.
+Daha yüksek boyutlarda Morse-Smale sistemleri yoğun değildir ve kararlı sistemler çok daha karmaşık olabilir. Kedi dönüşümü @thm:sst-cat-map gereğince yapısal kararlıdır, ama periyodik noktaları yoğundur; bu yüzden her nokta gezgin olmayan bir noktadır ve dönüşüm Morse-Smale değildir. Her noktada hiperbolik olan bir difeomorfizmanın en basit örneğidir. Anosov [@anosov1967], bu türden bütün difeomorfizmaların ve akışların yapısal kararlı olduğunu ispatladı. Transversal bir homoklinik nokta (@sec:stm-homoclinic) bir dönüşümün küçük bir değişikliğinde varlığını korur. Bölüm 9, bu noktanın yakınında sonsuz sayıda periyodik noktası olan bir at nalı bulunduğunu gösterir. Yani transversal bir homoklinik noktası olan dönüşümler açık bir küme oluşturur ve hiçbiri Morse-Smale değildir. Smale'in tarama makalesi [@smale1967], kararlılığın koşulu olarak sonluluğu değil, gezgin olmayan noktalar kümesinin hiperbolikliğini önerdi.
 
 ::: check chk:sst-morse-smale
 1. Simit üzerinde $V(x, y) = \cos 2\pi x$ fonksiyonunun kritik noktalarını bulun. Dejenere olmayan noktalar mıdır?

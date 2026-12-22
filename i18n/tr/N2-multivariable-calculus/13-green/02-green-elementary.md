@@ -1,12 +1,12 @@
 ---
 title: Temel bölgeler
 source: content/N2-multivariable-calculus/13-green/02-green-elementary.md
-source_hash: "162b22d3"
+source_hash: "420f2b51"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Dikdörtgen en basit bölgedir, ama bir daire, bir üçgen ve ilgi çeken çoğu bölge dikdörtgen değildir. Bölüm 10'da iki grafik arasında kalan bölgeler üzerinde integral aldık. Bu grafikler ya $x$-ekseni üzerindeki ya da $y$-ekseni üzerindeki grafiklerdi. Önceki kısımdaki ispat, her iki türden olan bir bölge için de işler.
+Bölüm 10'da iki grafik arasında kalan bölgeler üzerinde integral aldık. Bu grafikler ya $x$-ekseni üzerindeki ya da $y$-ekseni üzerindeki grafiklerdi. Önceki kısımdaki ispat, her iki türden olan bir bölge için de işler.
 
 ::: definition def:elementary-region (Temel bölge)
 Aşağıdaki üç özelliğe sahip bir $D \subseteq \mathbb{R}^2$ kümesine **temel bölge** (elementary region) denir.

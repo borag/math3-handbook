@@ -1,7 +1,7 @@
 ---
 title: Basit bölgeler
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/02-lgb-simple-regions.md
-source_hash: "4535b9f7"
+source_hash: "234a485f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ Yerel Gauss-Bonnet teoremi, bir yüzeyin, köşeli kapalı bir eğriyle sınırl
 $S$ yönlendirilmiş bir yüzey olsun. $S$ üzerinde bir **eğrisel çokgen** (curvilinear polygon), $0 \le s < s' < \ell$ için $\boldsymbol{\alpha}(s) \ne \boldsymbol{\alpha}(s')$ olan sürekli bir kapalı $\boldsymbol{\alpha} \colon [0, \ell] \to S$ eğrisi ile bir $0 = s_0 < s_1 < \dots < s_k = \ell$ bölüntüsünden oluşur. Her $i$ için $\boldsymbol{\alpha}$'nın $[s_{i-1}, s_i]$ üzerindeki $\boldsymbol{\alpha}_i$ kısıtlaması $C^2$ sınıfından olmalı ve $\lVert \boldsymbol{\alpha}_i' \rVert = 1$ olmalıdır. $\boldsymbol{\alpha}(s_i)$ noktaları eğrisel çokgenin [köşeleri]{.idx}, $\boldsymbol{\alpha}_i$ eğrileri ise [kenarlarıdır]{.idx}.
 :::
 
+::: lean def:lgb-curvilinear-polygon
+:::
+
 Yani parametre, her kenarda yay uzunluğudur. $\boldsymbol{\alpha}(s_i)$ köşesine eğri $\mathbf{T}_i^- = \boldsymbol{\alpha}_i'(s_i)$ birim teğetiyle gelir ve $\mathbf{T}_i^+ = \boldsymbol{\alpha}_{i+1}'(s_i)$ ile ayrılır. Burada son kenardan sonraki kenar birinci kenardır ve $s_k$, $s_0$ yerine geçer. $\mathbf{T}_i^+ = -\mathbf{T}_i^-$ olduğunda köşe bir sivri uçtur.
 
 ::: definition def:lgb-exterior-angle (Dış açı)
 $\boldsymbol{\alpha}(s_i)$, sivri uç olmayan bir eğrisel çokgen köşesi olsun. Bu köşedeki **eğrisel çokgenin dış açısı** (exterior angle of a curvilinear polygon), şu eşitliği sağlayan $\theta_i \in (-\pi, \pi)$ sayısıdır:
 $$ \mathbf{T}_i^+ = \cos\theta_i \, \mathbf{T}_i^- + \sin\theta_i \, (\mathbf{N} \times \mathbf{T}_i^-) . $$ {#eq:lgb-exterior-angle}
+:::
+
+::: lean def:lgb-exterior-angle
 :::
 
 $\lvert \theta_i \rvert$ sayısı $\mathbf{T}_i^-$ ile $\mathbf{T}_i^+$ arasındaki açıdır. Eğri köşede sola, yani $\mathbf{N} \times \mathbf{T}_i^-$ yönüne dönüyorsa $\theta_i > 0$ olur. Düzlemde $\mathbf{N} = (0, 0, 1)$ alınırsa $\mathbf{N} \times \mathbf{T}$ vektörü, $\mathbf{T}$'nin saat yönünün tersine $\pi/2$ döndürülmüşüdür ve $\theta_i$, @sec:gpc-turning-tangents kısmındaki $\varepsilon_i$ dış açısıdır. Eğrinin dönmediği bir köşede $\theta_i = 0$ olur. Bu yüzden bir çokgene köşe eklemek aşağıdaki toplamları değiştirmez. $\pi - \theta_i \in (0, 2\pi)$ sayısı, köşedeki [iç açıdır]{.idx}.
@@ -53,9 +59,9 @@ $0 \le \tau \le 1$ ve $(u, v) \in U$ için $g_\tau$, $\mathbb{R}^2$ üzerinde ma
 $$ (1 - \tau) \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + \tau \begin{pmatrix} E & F \\ F & G \end{pmatrix} . $$
 İki matris de pozitif tanımlı olduğundan bu iç çarpım da pozitif tanımlıdır. $\mathbf{f}_1$, $(1, 0)$'ın $g_\tau$ için uzunluğu $1$ olan katı olsun. $\mathbf{f}_2$ ise $g_\tau$ için uzunluğu $1$ olan, $\mathbf{f}_1$'e $g_\tau$ için ortogonal olan ve $\mathbf{f}_1$, $\mathbf{f}_2$'yi $\mathbb{R}^2$'nin pozitif bir tabanı yapan vektör olsun. Bu vektörler $\tau$ ve $(u, v)$'ye sürekli olarak bağlıdır. $\boldsymbol{\beta}$'nın hızını bu çatıda ölçün: $i$ kenarında şu olsun:
 $$ \mathbf{c}_i(\tau, s) = \frac{\big( g_\tau(\boldsymbol{\beta}', \mathbf{f}_1), \ g_\tau(\boldsymbol{\beta}', \mathbf{f}_2) \big)}{\sqrt{g_\tau(\boldsymbol{\beta}', \boldsymbol{\beta}')}} \in S^1 , $$
-Burada $\mathbf{f}_1$, $\mathbf{f}_2$ ve $g_\tau$, $\boldsymbol{\beta}(s)$ noktasında alınır ve $\boldsymbol{\beta}' = \boldsymbol{\beta}_i'(s)$'dir. Bu, kompakt ve dışbükey olan $[0, 1] \times [s_{i-1}, s_i]$ dikdörtgeni üzerinde süreklidir. @thm:gpc-lifting gereğince bunun sürekli bir $\varphi_i(\tau, s)$ açı fonksiyonu vardır. Bir köşede $\theta_i(\tau) \in (-\pi, \pi)$, $\mathbf{c}_i(\tau, s_i)$'den $\mathbf{c}_{i+1}(\tau, s_i)$'ye olan açı olsun. Bu iyi tanımlıdır, çünkü iki vektör hiçbir zaman zıt yönlü değildir: iki vektör ancak ve ancak $\boldsymbol{\beta}_{i+1}'(s_i)$, $\boldsymbol{\beta}_i'(s_i)$'nın negatif bir katı ise zıt yönlüdür. Bu koşul $\tau$'ya bağlı değildir ve $\tau = 1$ için köşeyi bir sivri uç yapardı. Zıt yönlü olmayan iki birim vektörün açısı onlara sürekli olarak bağlıdır, bu yüzden $\theta_i$ süreklidir. Şunu tanımlayın:
+Burada $\mathbf{f}_1$, $\mathbf{f}_2$ ve $g_\tau$, $\boldsymbol{\beta}(s)$ noktasında alınır ve $\boldsymbol{\beta}' = \boldsymbol{\beta}_i'(s)$'dir. Bu, kompakt ve dışbükey olan $[0, 1] \times [s_{i-1}, s_i]$ dikdörtgeni üzerinde süreklidir. @thm:gpc-lifting gereğince bunun sürekli bir $\varphi_i(\tau, s)$ açı fonksiyonu vardır. Bir köşede $\theta_i(\tau) \in (-\pi, \pi)$, $\mathbf{c}_i(\tau, s_i)$'den $\mathbf{c}_{i+1}(\tau, s_i)$'ye olan açı olsun. Bu iyi tanımlıdır, çünkü iki vektör hiçbir zaman zıt yönlü değildir. Gerçekten de iki vektör ancak ve ancak $\boldsymbol{\beta}_{i+1}'(s_i)$, $\boldsymbol{\beta}_i'(s_i)$'nın negatif bir katı ise zıt yönlüdür. Bu koşul $\tau$'ya bağlı değildir ve $\tau = 1$ için köşeyi bir sivri uç yapardı. Zıt yönlü olmayan iki birim vektörün açısı onlara sürekli olarak bağlıdır, bu yüzden $\theta_i$ süreklidir. Şunu tanımlayın:
 $$ I(\tau) = \sum_{i=1}^{k} \big( \varphi_i(\tau, s_i) - \varphi_i(\tau, s_{i-1}) \big) + \sum_{i=1}^{k} \theta_i(\tau) . $$
-Bu, $\tau$'nun sürekli bir fonksiyonudur. Her $\tau$ için $2\pi$'nin bir katıdır: $\varphi_i(\tau, s_i) + \theta_i(\tau)$ sayısı $\mathbf{c}_{i+1}(\tau, s_i)$'nin bir açısıdır, bu yüzden $\varphi_{i+1}(\tau, s_i)$'den $2\pi$'nin bir katı kadar farklıdır. Toplam, $\mathbf{c}_1(\tau, 0)$'ın bir açısından aynı vektörün başka bir açısına kadar sadeleşir. Bir aralık üzerinde değerleri $2\pi\mathbb{Z}$ içinde olan sürekli bir fonksiyon sabittir, yani $I(0) = I(1)$.
+Bu, $\tau$'nun sürekli bir fonksiyonudur. Her $\tau$ için $2\pi$'nin bir katıdır. Gerçekten de $\varphi_i(\tau, s_i) + \theta_i(\tau)$ sayısı $\mathbf{c}_{i+1}(\tau, s_i)$'nin bir açısıdır, bu yüzden $\varphi_{i+1}(\tau, s_i)$'den $2\pi$'nin bir katı kadar farklıdır. Toplam, $\mathbf{c}_1(\tau, 0)$'ın bir açısından aynı vektörün başka bir açısına kadar sadeleşir. Bir aralık üzerinde değerleri $2\pi\mathbb{Z}$ içinde olan sürekli bir fonksiyon sabittir, yani $I(0) = I(1)$.
 
 $\tau = 0$ için çatı standart tabandır, $\mathbf{c}_i$ düzlemde $\boldsymbol{\beta}$'nın birim teğetidir ve $\theta_i(0)$ onun dış açısıdır. Yani $I(0)$, $\boldsymbol{\beta}$ için @eq:gpc-hopf-piecewise eşitliğinin sol tarafıdır. $\boldsymbol{\beta}$ saat yönünün tersine döndüğü için bu değer $2\pi$'dir.
 

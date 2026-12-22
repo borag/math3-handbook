@@ -1,7 +1,7 @@
 ---
 title: Holonomi
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/05-lgb-holonomy.md
-source_hash: "36c23039"
+source_hash: "b802d072"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,10 @@ Paralel bir alan uzunluğunu korur, çünkü $(\mathbf{w} \cdot \mathbf{w})' = 2
 Şimdi $\boldsymbol{\alpha} \colon [0, \ell] \to S$, yönlendirilmiş bir yüzey üzerinde kapalı bir eğrisel çokgen olsun ve $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$ olsun. $\mathbf{v}$, bir $\mathbf{v}(0)$ birim vektörüyle başlayan paralel alan olsun. $\Delta$ da $T_{\mathbf{p}}S$ teğet düzleminde $\mathbf{v}(0)$'dan $\mathbf{v}(\ell)$'ye bir açı olsun, öyle ki $\mathbf{v}(\ell)$, $\mathbf{v}(0)$'ın $\Delta$ kadar döndürülmüş hâli olsun. İkinci bir birim paralel alan $\mathbf{w}$ için, $\mathbf{v}$'den $\mathbf{w}$'ye açı $0$'da ve $\ell$'de aynıdır. Dolayısıyla $\mathbf{w}(\ell)$, $\mathbf{w}(0)$'ın aynı $\Delta$ kadar döndürülmüş hâlidir. Paralel taşıma uzunlukları koruduğundan, bu $\mathbf{p}$ noktasındaki her teğet vektör için, uzunluğu ne olursa olsun, geçerlidir.
 
 ::: definition def:lgb-holonomy (Holonomi açısı)
-$\boldsymbol{\alpha}$, yönlendirilmiş bir yüzey üzerinde kapalı bir eğrisel çokgen olsun ve $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$ olsun. $\boldsymbol{\alpha}$'nın **holonomi açısı** (holonomy angle), $2\pi$'nin katı farkıyla tanımlı öyle bir $\Delta$ sayısıdır ki, $\boldsymbol{\alpha}$ boyunca paralel taşıma, $\mathbf{p}$ noktasındaki her teğet vektörü $T_{\mathbf{p}}S$ içinde $\Delta$ kadar döndürülmüş aynı vektöre götürür.
+$\boldsymbol{\alpha}$, yönlendirilmiş bir yüzey üzerinde kapalı bir eğrisel çokgen olsun ve $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$ olsun. $\boldsymbol{\alpha}$'nın **holonomi açısı** (holonomy angle) öyle bir $\Delta$ sayısıdır ki, $\boldsymbol{\alpha}$ boyunca paralel taşıma, $\mathbf{p}$ noktasındaki her teğet vektörü $T_{\mathbf{p}}S$ içinde $\Delta$ kadar döndürülmüş aynı vektöre götürür. Bu sayı $2\pi$'nin bir katı farkıyla tanımlıdır.
+:::
+
+::: lean def:lgb-holonomy
 :::
 
 Düzlemde paralel bir alan sabittir, bu yüzden her kapalı eğrinin holonomi açısı $0$'dır. Bir yüzeyde holonomi açısı, yüzeyin eğrinin içinde bir düzlemden ne kadar uzak olduğunu ölçer.
@@ -73,6 +76,9 @@ Girdi: bir $\mathbf{x}$ haritası, parçalar hâlinde verilen kapalı bir eğri 
 1. İlk noktada $\mathbf{w} = \mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ ile başlayın.
 2. Her parçada, @eq:lgb-transport-ode için klasik Runge-Kutta yönteminin $n$ adımını atın; $\mathbf{N}'$'yü merkezî farklarla hesaplayın. Her adımdan sonra yeni noktada $\mathbf{w}$'nin normal kısmını çıkarın ve eski uzunluğuna getirin.
 3. İlk $\mathbf{w}_0$ vektöründen son $\mathbf{w}_1$ vektörüne açıyı $\operatorname{atan2}(\mathbf{N} \cdot (\mathbf{w}_0 \times \mathbf{w}_1), \ \mathbf{w}_0 \cdot \mathbf{w}_1)$ olarak döndürün.
+:::
+
+::: lean alg:lgb-holonomy
 :::
 
 ```go file=examples/G3/holonomy/holonomy.go region=transport

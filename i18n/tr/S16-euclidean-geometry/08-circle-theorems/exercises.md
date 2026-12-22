@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/S16-euclidean-geometry/08-circle-theorems/exercises.md
-source_hash: "df32a51d"
+source_hash: "349256ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ $AB$ bir çemberin kirişi, $C$ çemberin bir noktası ve $T$, $AB$ doğrusunun 
 :::
 
 ::: exercise exr:cir-all-isosceles {level=4}
-Bu alıştırma @pit:cgr-all-isosceles konusunu tamamlar. $ABC$, $AB \ne AC$ olan bir üçgen olsun ve $\angle A$ açısının açıortayı, $A$, $B$, $C$'den geçen çemberi $BC$ doğrusunun $A$'ya göre öbür tarafında tekrar $P$'de kessin. $E$ ve $F$, $P$'den $AB$ ve $AC$ doğrularına indirilen dikmelerin ayakları olsun.
+Bu alıştırma @pit:cgr-all-isosceles konusunu tamamlar. $ABC$, $AB \ne AC$ olan bir üçgen olsun. $\angle A$ açısının açıortayı, $A$, $B$, $C$'den geçen çemberi $BC$ doğrusunun $A$'ya göre öbür tarafında tekrar $P$'de kessin. $E$ ve $F$, $P$'den $AB$ ve $AC$ doğrularına indirilen dikmelerin ayakları olsun.
 
 (a) $PB = PC$ olduğunu, yani $P$'nin $BC$'nin orta dikmesi üzerinde olduğunu ispatlayın. $P$'nin neden açıortay ile orta dikmenin kesiştiği nokta olduğunu açıklayın.
 

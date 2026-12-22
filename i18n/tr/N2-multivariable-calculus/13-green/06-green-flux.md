@@ -1,7 +1,7 @@
 ---
 title: Dolaşım ve akı
 source: content/N2-multivariable-calculus/13-green/06-green-flux.md
-source_hash: "b1819959"
+source_hash: "2e504e27"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bir vektör alanı, daireler çizerek akmadan da kanatlı çarkı döndürebilir
 
 ## Akı
 
-Bir eğriden geçen akışkanı ölçmek için eğrinin normal vektörüne ihtiyacımız vardır. Bir bölgenin etrafında saat yönünün tersine dolaşan bir eğri için bölgeden dışarı bakan birim normal, $\mathbf{T}$ vektörünün saat yönünde çeyrek tur döndürülmüş hâlidir:
+Bir bölgenin etrafında saat yönünün tersine dolaşan bir eğri için bölgeden dışarı bakan birim normal, $\mathbf{T}$ vektörünün saat yönünde çeyrek tur döndürülmüş hâlidir:
 $$ \mathbf{n} = (T_2, -T_1) . $$
 Gerçekten de @def:positively-oriented-boundary gereğince, $\mathbf{T}$ vektörünün saat yönünün tersine döndürülmüş hâli bölgenin içine bakar, dolayısıyla $\mathbf{n}$ bu vektörün tersidir.
 
@@ -66,8 +66,6 @@ $\mathbf{F} = (x, y)$ radyal alanı için $\operatorname{div} \mathbf{F} = 2$ ve
 
 $\mathbf{G} = (-y, x)$ dönme alanı için roller değişir: $\operatorname{div} \mathbf{G} = 0$ ve $\operatorname{curl} \mathbf{G} = 2$. Çember üzerinde vektör alanı $r\mathbf{T}$ olur, bu yüzden akı 0, dolaşım $2\pi r^2$ olur.
 :::
-
-Bölüm 15'te Green teoreminin iki biçimi de uzayda birer teorem olur. Dolaşım biçimi, bir yüzey ve onun sınır eğrisi için Stokes teoremi olur. Akı biçimi ise bir cisim ve onun sınır yüzeyi için Gauss teoremi olur.
 
 ::: check chk:green-flux
 1. $\mathbf{F} = (x^2 - y, \ xy)$ için $\operatorname{div} \mathbf{F}$ ve $\operatorname{curl} \mathbf{F}$ değerlerini hesaplayın.

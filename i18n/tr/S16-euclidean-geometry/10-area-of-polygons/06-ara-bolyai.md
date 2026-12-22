@@ -1,7 +1,7 @@
 ---
 title: Bir çokgeni başka bir çokgene kesmek
 source: content/S16-euclidean-geometry/10-area-of-polygons/06-ara-bolyai.md
-source_hash: "695ac047"
+source_hash: "ede0f4fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Çokyüzlüler ve ağlar
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "ff95d934"
+source_hash: "1f8aef88"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,10 @@ Dışbükey bir çokyüzlünün açı eksiklikleri toplamı $4\pi$ eder.
 $n_f$ kenarlı bir yüz dışbükey bir çokgendir, bu yüzden açıları toplamı $(n_f - 2)\pi$ eder. Bunu bütün yüzler üzerinden toplayın. $\sum_f n_f = 2E$ olduğundan bütün yüz açılarının toplamı $2\pi E - 2\pi F$ olur. Açı eksiklikleri toplamı, $2\pi V$ eksi bu toplamdır. Bu da @thm:ggb-euler-polyhedra gereğince $2\pi(V - E + F) = 4\pi$ eder.
 :::
 
-Teorem, Euler formülünden eskidir. Descartes'ın 1630 dolaylarına ait bir el yazmasında yer alır. Bu el yazması yalnızca Leibniz'in yaptığı bir kopyadan bilinir ve iki yüzyıl sonra yayımlanmıştır [@federico1982]. @exr:ggb-euler-from-descartes alıştırması ispatı tersten yürütür: Descartes teoreminin doğrudan bir ispatı, Euler formülünün bir ispatını verir.
+::: lean thm:ggb-descartes
+:::
+
+Teorem, Euler formülünden eskidir: Descartes'ın 1630 dolaylarına ait bir el yazmasında yer alır [@federico1982]. @exr:ggb-euler-from-descartes alıştırması ispatı tersten yürütür: Descartes teoreminin doğrudan bir ispatı, Euler formülünün bir ispatını verir.
 
 Eksikliklerin pozitif olması gerekmez. Dışbükey olmayan bir çokyüzlünün bir köşesinde yüzlerin açıları $2\pi$'den fazla olabilir. Bu, eksikliği negatif olan bir eyer köşesidir. Bir resim çerçevesinin deliğinin iç tarafındaki köşeler buna örnektir. Dışbükey bir çokyüzlünün her dışbükey köşesinin eksikliği pozitiftir, çünkü dışbükey bir köşedeki yüz açıları toplamı $2\pi$'den azdır.
 
@@ -41,9 +44,12 @@ $$ \sum_{i=1}^{V} D_i = 2\pi(V - E + F) . $$ {#eq:ggb-discrete-gauss-bonnet}
 Her üçgenin açıları toplamı $\pi$ eder, bu yüzden bütün köşelerdeki açıların toplamı $\pi F$ eder ve $\sum_i D_i = 2\pi V - \pi F$ olur. Her üçgenin üç ayrıtı vardır ve her ayrıt iki üçgende bulunur, bu yüzden $3F = 2E$ olur ve $\pi F = 2\pi E - 2\pi F$ bulunur. Dolayısıyla $\sum_i D_i = 2\pi V - 2\pi E + 2\pi F$.
 :::
 
-İspat üç satırdır ve hiç limit kullanmaz. @thm:ggb-gauss-bonnet-region teoreminin ispatının ayrık ikizidir: orada da açılar köşelere göre gruplanmıştı ve $3F = 2E_i + E_b$ sayımı gerisini yapmıştı. Aşağıdaki $g$ delikli katıların yüzeylerinin ağları için sayım, $g$ cinsli pürüzsüz bir yüzeydeki gibi $\chi = 2 - 2g$ verir ve toplam $4\pi(1 - g)$ olur.
+::: lean thm:ggb-discrete-gauss-bonnet
+:::
 
-Teorem, Bölüm 6'nın deneyle bulduğu bir şeyi gösterir. $D_i/A_i$ oranı, bir köşede $K$'ye yalnızca düzenli bir örüntüsü olan ağlarda yaklaşır. Ama $D_i$'lerin toplamı, ne kadar kaba ya da düzensiz olursa olsun her kapalı ağda kesindir. Bir yüzeyin toplam eğriliği, şeklinin bir bütün olarak özelliğidir ve bir ağ bunu korur.
+Bu ispat, @thm:ggb-gauss-bonnet-region teoreminin ispatının ayrık ikizidir: orada da açılar köşelere göre gruplanmıştı ve $3F = 2E_i + E_b$ sayımı gerisini yapmıştı.
+
+Teorem, Bölüm 6'nın deneyle bulduğu bir şeyi gösterir. $D_i/A_i$ oranı, bir köşede $K$'ye yalnızca düzenli bir örüntüsü olan ağlarda yaklaşır. Ama $D_i$'lerin toplamı, ne kadar kaba ya da düzensiz olursa olsun her kapalı ağda kesindir.
 
 ## Bilgisayarla bir kontrol
 
@@ -54,6 +60,9 @@ Girdi: $\mathbf{x}_i$ köşeleri ve üçgenleriyle bir ağ.
 2. Her sayaç $2$ ise ağ kapalıdır. $E$ sayısı, sayacı olan ayrıtların sayısıdır.
 3. $\chi = V - E + F$ değerini ve @alg:gcv-discrete algoritmasındaki $D_i$ açı eksikliklerinin toplamını döndürün.
 4. Kapalı bir ağ için $\lvert \sum_i D_i - 2\pi\chi \rvert$ değerinin yuvarlama hatası farkıyla $0$ olduğunu kontrol edin.
+:::
+
+::: lean alg:ggb-discrete
 :::
 
 Adım 1'deki sayım, indeks çiftlerinden tam sayılara giden bir dönüşümdür. Her ayrıt, iki üçgeninin her birinden bir kez bulunur.

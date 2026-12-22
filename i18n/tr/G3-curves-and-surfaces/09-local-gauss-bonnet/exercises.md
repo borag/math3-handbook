@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/exercises.md
-source_hash: "e4725311"
+source_hash: "19c9ca06"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,18 +84,18 @@ $\mathbf{x}(u, v) = ((2 + \cos v)\cos u, \ (2 + \cos v)\sin u, \ \sin v)$ simidi
 :::
 
 ::: exercise exr:lgb-gauss1827 {level=4 source=gauss1827}
-Gauss, 1827 tarihli Disquisitiones adlı eserinin 20. maddesinde [@gauss1827], eğri bir yüzey üzerinde en kısa çizgilerle oluşturulan bir üçgende açılar toplamının iki dik açıyı aşan kısmının, üçgenin integral eğriliğine eşit olduğunu ispatlar. Onun bir bölgenin integral eğriliği, bölgenin Gauss dönüşümü altında yardımcı küre üzerindeki görüntüsünün işaretli alanıdır.
+Gauss, 1827 tarihli Disquisitiones adlı eserinin 20. maddesinde [@gauss1827], eğri bir yüzey üzerinde en kısa çizgilerle oluşturulan bir üçgeni inceler. Açılar toplamının iki dik açıyı aşan kısmının, üçgenin integral eğriliğine eşit olduğunu ispatlar. Onun bir bölgenin integral eğriliği, bölgenin Gauss dönüşümü altında yardımcı küre üzerindeki görüntüsünün işaretli alanıdır.
 
 1. @thm:gcv-area-ratio gereğince onun integral eğriliğinin $\iint K\,dA$ olduğunu gösterin.
 2. Onun teoremini @thm:lgb-angle-sum teoreminin terimleriyle ifade edin.
-3. Gauss, 26. ile 29. maddelerde küçük bir jeodezik üçgeni, kenarları aynı olan düzlem üçgenle karşılaştırır; @thm:lgb-legendre teoreminde olduğu gibi. $r$ yarıçaplı küre üzerinde, kenar uzunlukları yaklaşık $\ell$ olan bir üçgenin açı fazlalığının $\ell^2/r^2$ mertebesinde olduğunu gösterin ve $6371$ km yarıçaplı bir küre üzerinde üç kenarı $100$ km olan bir üçgenin açı fazlalığını bulun.
+3. Gauss, 26. ile 29. maddelerde küçük bir jeodezik üçgeni, kenarları aynı olan düzlem üçgenle karşılaştırır; @thm:lgb-legendre teoreminde olduğu gibi. $r$ yarıçaplı küre üzerinde, kenar uzunlukları yaklaşık $\ell$ olan bir üçgenin açı fazlalığının $\ell^2/r^2$ mertebesinde olduğunu gösterin. $6371$ km yarıçaplı bir küre üzerinde üç kenarı $100$ km olan bir üçgenin açı fazlalığını bulun.
 :::
 
 ::: exercise exr:lgb-bonnet1848 {level=4 source=bonnet1848}
 Bonnet, 1848 tarihli makalesinde [@bonnet1848] bir yüzey üzerindeki eğrinin jeodezik eğriliğini tanımlar. Geometrisi bir daire gibi olan, köşesiz kapalı bir eğriyle sınırlanmış bir yüzey parçası alın. Bonnet, sınır boyunca jeodezik eğriliğin integrali ile parçanın integral eğriliğinin toplamının $2\pi$ olduğunu ispatlar.
 
 1. Bunun, pürüzsüz sınırlı bir basit bölge için @thm:lgb-gauss-bonnet teoremi olduğunu gösterin.
-2. Üçgenin köşeleri bir haritadaki küçük çember yaylarıyla yuvarlatılır ve yaylar köşelere doğru küçültülürse, jeodezik üçgen için teoremin (@thm:lgb-angle-sum) Bonnet'nin ifadesinden çıktığını gösterin.
+2. Jeodezik üçgen için teoremin (@thm:lgb-angle-sum) Bonnet'nin ifadesinden çıktığını gösterin. Üçgenin köşelerini bir haritadaki küçük çember yaylarıyla yuvarlatın ve yayları köşelere doğru küçültün.
 3. Bonnet'nin ifadesinin neden parçanın geometrisine ilişkin koşula ihtiyaç duyduğunu, @exr:lgb-annulus alıştırmasındaki küre kuşağı örneğiyle açıklayın.
 :::
 
@@ -124,4 +124,7 @@ example (A B C : EuclideanSpace ℝ (Fin 2)) (hAB : A ≠ B) (hBC : B ≠ C) (hC
     (Real.pi - ∠ C A B) + (Real.pi - ∠ A B C) + (Real.pi - ∠ B C A) = 2 * Real.pi := by
   sorry
 ```
+:::
+
+::: lean exr:lgb-lean
 :::

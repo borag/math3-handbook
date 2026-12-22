@@ -1,12 +1,12 @@
 ---
 title: Hiperbolik sabit noktaların kalıcılığı
 source: content/N10-dynamical-systems/04-structural-stability/02-sst-persistence.md
-source_hash: "7a039f05"
+source_hash: "a4a2f162"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$f$ fonksiyonunun bir sabit noktası, $f(x) - x$ fonksiyonunun bir sıfırıdır. Bu fonksiyonun türevi $Df(p) - I$, $p$ sıfırında tersinir ise fonksiyondaki küçük bir değişiklik sıfırı biraz kaydırır ama yok etmez. Bu, kapalı fonksiyon teoreminin içeriğidir ve $Df(p) - I$ matrisinin tersinir olması, $1$'in $Df(p)$ matrisinin bir özdeğeri olmaması demektir. Hiperbolik bir sabit nokta bunu sağlar ve hiperbolik kalır. Bu kısım her iki olguyu da bir büzülme ile ispatlar, sonra hiperbolik sabit noktaları olan bir aralık difeomorfizmasının yapısal kararlı olduğunu ispatlar.
+$f$ fonksiyonunun bir sabit noktası, $f(x) - x$ fonksiyonunun bir sıfırıdır. $Df(p) - I$, $p$ sıfırında tersinir ise, yani $1$, $Df(p)$ matrisinin bir özdeğeri değilse, fonksiyondaki küçük bir değişiklik sıfırı biraz kaydırır ama yok etmez. Bu, kapalı fonksiyon teoremidir. Bu kısım bunu hiperbolik bir sabit nokta için bir büzülme ile ispatlar ve noktanın hiperbolik kaldığını gösterir.
 
 ## Sabit noktalar sürekli kayar
 
@@ -29,7 +29,7 @@ $$ \lVert \Phi(x) - p \rVert \le \lVert \Phi(x) - \Phi(p) \rVert + \lVert \Phi(p
 yani $\Phi$, tam olan $B$ kümesini kendi içine gönderir. @thm:cmap-banach gereğince $\Phi$'nin $B$ içinde tek bir $p_g$ sabit noktası vardır. Aynı tahmin $x = p_g$ için $\lVert p_g - p \rVert \le \frac12 \lVert p_g - p \rVert + \lVert L \rVert \delta$ verir ve bu @eq:sst-move eşitsizliğidir. Son olarak $\lVert Dg(p_g) - A \rVert \le \eta + \delta \le 2m(A)/3 < m(A)$ olduğundan, teoremden önceki açıklama gereğince $Dg(p_g)$ hiperboliktir ve çemberin içinde $A$ ile aynı sayıda özdeğeri vardır.
 :::
 
-Özellikle bir çukur çukur olarak, bir eyer de aynı boyutlarla eyer olarak kalır ve sabit nokta $g$'ye sürekli bağlıdır. İspat bir algoritma da verir: $\Phi$'yi $p$'den başlayarak yineleyin. Bu, türevi $p$'de sabitlenmiş Newton yöntemidir ve $\frac12$ ya da daha iyi bir hızla yakınsar.
+Özellikle bir çukur çukur olarak, bir eyer de aynı boyutlarla eyer olarak kalır ve sabit nokta $g$'ye sürekli bağlıdır. İspat bir algoritma da verir: $\Phi$'yi $p$'den başlayarak yineleyin. Bu yineleme $\frac12$ ya da daha iyi bir hızla yakınsar.
 
 Bir dönüşüm ailesi için kapalı fonksiyon teoremi daha fazlasını söyler. $f_\mu(x)$, $(\mu, x) \in \mathbb{R} \times U$ için $C^1$ olsun ve $p_0$, $f_{\mu_0}$ dönüşümünün, $D_x f_{\mu_0}(p_0)$ matrisinin özdeğeri $1$ olmayan bir sabit noktası olsun. @thm:bder-implicit-function teoremini, $x$'e göre türevi $(\mu_0, p_0)$ noktasında tersinir olan $F(\mu, x) = f_\mu(x) - x$ fonksiyonuna uygulayın. $\mu_0$ yakınında, $f_\mu$ dönüşümünün $p_0$ yakınındaki sabit noktaları bir $C^1$ eğrisi $p(\mu)$ oluşturur ve $f_\mu(p(\mu)) = p(\mu)$ eşitliğinin türevi alınarak şu bulunur:
 $$ p'(\mu) = -\big( D_x f_\mu(p(\mu)) - I \big)^{-1} \, \partial_\mu f_\mu(p(\mu)) . $$ {#eq:sst-branch}
@@ -39,7 +39,7 @@ Formül, $D_x f_\mu - I$ matrisinin tekil olduğu yerde geçersizdir. Orada, son
 $\mathbb{R}$ üzerinde $f_\mu(x) = x + 0.2(\mu + x - x^3)$ olsun. Sabit noktaları $\mu = x^3 - x$ denkleminin çözümleridir ve $f_\mu'(x) = 1 + 0.2(1 - 3x^2)$ olur. $|x| < \sqrt{11/3}$ olan, yani $|\mu| < 5.1$ olan bir sabit nokta, $\mu = \mp 2/(3\sqrt3) = \mp 0.385$ olduğu $x = \pm 1/\sqrt3$ dışında hiperboliktir. $x = \pm\sqrt{11/3}$ noktasında türev $-1$'dir. $|\mu| < 0.385$ için üç sabit nokta vardır: dıştaki ikisi çeker, ortadaki iter. $|\mu| > 0.385$ için bir tane vardır. Her dal boyunca @eq:sst-branch, $p'(\mu) = 1/(3p^2 - 1)$ verir ve bu, katlanmalarda sonsuza gider (@exr:sst-persistence-family).
 :::
 
-@fig:sst-persistence içindeki resim, sabit noktaları $(\mu, x)$-düzleminde gösterir. İki katlanmadan uzakta her sabit nokta hiperboliktir ve @thm:sst-persistence teoreminin söylediği gibi $\mu$ ile düzgün biçimde kayar. Bir katlanmada çeken bir sabit nokta ile iten bir sabit nokta buluşur ve katlanmanın ötesindeki $\mu$ değerleri için ikisi de yoktur. Bunlar Bölüm 5'teki eyer-düğüm çatallanmalarıdır.
+@fig:sst-persistence içindeki resim, sabit noktaları $(\mu, x)$-düzleminde gösterir. Bir katlanmada çeken bir sabit nokta ile iten bir sabit nokta buluşur ve katlanmanın ötesindeki $\mu$ değerleri için ikisi de yoktur.
 
 ::: figure fig:sst-persistence {fig=n10-sst-persistence width=0.65}
 $f_\mu(x) = x + 0.2(\mu + x - x^3)$ dönüşümünün sabit noktalarının $\mu$'ye göre çizimi, yani $\mu = x^3 - x$ kübiği: çeken (vurgulu) ve iten (kesik çizgili). Program dalları $\mu$ boyunca @thm:sst-persistence büzülmesiyle izler ve kübik üzerinde olduklarını kontrol eder. Hiperbolik oldukları sürece sürekli kayarlar ve $f_\mu'(x) = 1$ olan $\mu = \pm 0.385$ katlanmalarında (kesik dikeylerle açık noktalar) çarpışırlar.
@@ -49,7 +49,7 @@ Teorem, asal periyodu $k$ olan hiperbolik bir $p$ periyodik noktasına da uygula
 
 ## Bir aralığın difeomorfizmaları
 
-Bir aralıkta, artan bir dönüşümün dinamiğini sabit noktaları belirler. İki komşu sabit nokta arasında her yörünge tek yönde, bunlardan birine doğru hareket eder. Sabit noktaları aynı örüntüde olan iki böyle dönüşüm eşleniktir.
+Bir aralıkta, artan bir dönüşümün dinamiğini sabit noktaları belirler. İki komşu sabit nokta arasında her yörünge tek yönde, bunlardan birine doğru hareket eder.
 
 ::: lemma lem:sst-fundamental-domain (İçinde sabit nokta yok)
 $f$, $[a, b]$ aralığının artan bir homeomorfizması, $g$ de $[c, d]$ aralığının artan bir homeomorfizması olsun. $a < x < b$ için $f(x) > x$ ve $c < y < d$ için $g(y) > y$ olsun. O zaman $[a, b]$ aralığını $[c, d]$ aralığı üzerine gönderen ve $h \circ f = g \circ h$ eşitliğini sağlayan artan bir $h$ homeomorfizması vardır. Aralıkların içinde $f(x) < x$ ve $g(y) < y$ ise de aynısı geçerlidir.
@@ -63,7 +63,7 @@ $$ h(f(x)) = g^{k+1}\big( h_0( f^{-k-1}(f(x)) ) \big) = g\big( g^k( h_0( f^{-k}(
 İkinci durum, $f^{-1}$ ve $g^{-1}$ için birinci durumdur.
 :::
 
-İspat, bir eşlenikliğin ne kadar serbest olduğunu gösterir: $[x_0, f(x_0)]$ temel bölgesi üzerindeki $h_0$ keyfidir. Özellikle $f$ ve $g$ pürüzsüz olsa bile eşlenikliğin pürüzsüz olması gerekmez, çünkü $h$'nin $a$ ve $b$ noktalarında türevlenebilir olması için bir neden yoktur.
+İspat, bir eşlenikliğin ne kadar serbest olduğunu gösterir: $[x_0, f(x_0)]$ temel bölgesi üzerindeki $h_0$ keyfidir. Bu yüzden $f$ ve $g$ pürüzsüz olsa bile $h$'nin $a$ ve $b$ noktalarında türevlenebilir olması gerekmez.
 
 ::: theorem thm:sst-interval (Bir aralığın kararlı difeomorfizmaları)
 $f$, $[0, 1]$ aralığının, bütün sabit noktaları hiperbolik olan artan bir $C^1$ difeomorfizması olsun, yani her $p$ sabit noktasında $f'(p) \ne 1$ olsun. O zaman $f$ yapısal kararlıdır.
@@ -77,7 +77,7 @@ $r > 0$ sayısını $p_i$ noktaları arasındaki aralıkların yarısından kü�
 @lem:sst-fundamental-domain, $[p_{i-1}, p_i]$ üzerinde $f$'ye ve $[q_{i-1}, q_i]$ üzerinde $g$'ye uygulandığında, $[p_{i-1}, p_i]$ aralığını $[q_{i-1}, q_i]$ aralığı üzerine gönderen ve $h_i \circ f = g \circ h_i$ eşitliğini sağlayan artan bir $h_i$ homeomorfizması verir. $h_i$ dönüşümleri ortak uç noktalarda uyuşur, çünkü her biri $p_i$'yi $q_i$'ye gönderir. Birlikte, $h \circ f = g \circ h$ eşitliğini sağlayan $[0, 1]$ aralığının bir $h$ homeomorfizmasını oluştururlar.
 :::
 
-Koşul çıkarılamaz. $f'(p) = 1$ olan bir sabit nokta yakınında, $f$'de yapılan küçük bir değişiklik sabit noktalar yaratabilir ya da yok edebilir (@exr:sst-cubic, @exr:sst-linear-line). Bu, @sec:sst-morse-smale kısmındaki Morse-Smale sistemlerinin bir boyutlu durumudur.
+Koşul çıkarılamaz. $f'(p) = 1$ olan bir sabit nokta yakınında, $f$'de yapılan küçük bir değişiklik sabit noktalar yaratabilir ya da yok edebilir (@exr:sst-cubic, @exr:sst-linear-line).
 
 ::: check chk:sst-persistence
 1. $f(x) = 2x$ ve $g(x) = 2x + \delta \cos x$ için, $g$'nin $0$ yakınındaki sabit noktasını @eq:sst-move ile tahmin edin ve bunu $\Phi$'nin $0$'dan başlayan yinelemesinin bir adımıyla karşılaştırın.

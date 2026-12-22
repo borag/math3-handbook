@@ -1,12 +1,12 @@
 ---
 title: Regüler bölgeler ve üçgenlemeler
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/01-ggb-triangulations.md
-source_hash: "5887f978"
+source_hash: "9e49c2a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yerel Gauss-Bonnet teoremi basit bölge için geçerlidir: tek bir sınır eğrisi olan ve içi tek bir haritada yer alan bir bölge. Küre basit bölge değildir, simit çevresindeki bir şerit de değildir. Bunlara ulaşmak için onları parçalara keseriz. Her parça, üç köşesi olan basit bir bölgedir. Bu kısım hangi bölgeleri keseceğimizi ve üçgenlere kesmenin ne olduğunu söyler. Bölüm boyunca $S$, Gauss dönüşümü $\mathbf{N}$ olan yönlendirilmiş bir yüzeydir.
+Yerel Gauss-Bonnet teoremi basit bölge için geçerlidir: tek bir sınır eğrisi olan ve içi tek bir haritada yer alan bir bölge. Küre basit bölge değildir, simit çevresindeki bir şerit de değildir. Bunlara ulaşmak için onları parçalara keseriz. Her parça, üç köşesi olan basit bir bölgedir. Bölüm boyunca $S$, Gauss dönüşümü $\mathbf{N}$ olan yönlendirilmiş bir yüzeydir.
 
 ## Regüler bölgeler
 
@@ -14,7 +14,7 @@ Yerel Gauss-Bonnet teoremi basit bölge için geçerlidir: tek bir sınır eğri
 $S$ içindeki sınırı sonlu sayıda ayrık basit kapalı eğrinin birleşimi olan ve bu eğrilerin her biri bir eğrisel çokgen (@def:lgb-curvilinear-polygon) olan bir $R \subseteq S$ [[compact-set|kompakt kümesine]] $S$'nin bir **regüler bölge**si (regular region) denir. Sınır boş olabilir.
 :::
 
-Kompakt bir yüzey, sınırı boş olan bir regüler bölgedir. Basit bölge, tek sınır eğrisi olan bir regüler bölgedir. Bir kürenin iki enlemi arasındaki kapalı şerit iki sınır eğrisi olan bir regüler bölgedir, iki küçük dairesi çıkarılmış bir simit de öyledir. Kapalı bir yarı düzlem regüler bölge değildir, çünkü kompakt değildir. Kuzey kutbu çıkarılmış kapalı üst yarım küre de değildir: kompakt değildir ve sınırında bir eğri üzerinde olmayan bir nokta vardır.
+Kompakt bir yüzey, sınırı boş olan bir regüler bölgedir. Basit bölge, tek sınır eğrisi olan bir regüler bölgedir. Bir kürenin iki enlemi arasındaki kapalı şerit iki sınır eğrisi olan bir regüler bölgedir, iki küçük dairesi çıkarılmış bir simit de öyledir. Kapalı bir yarı düzlem regüler bölge değildir, çünkü kompakt değildir.
 
 Her sınır eğrisini, $R$ solunda kalacak biçimde yönlendiririz, @def:lgb-simple-region tanımındaki gibi: bir kenarın her noktasında $\mathbf{N} \times \boldsymbol{\alpha}'$ vektörü $R$'nin içine doğru bakar. Bu yönlendirmeyle eğriler, $R$'nin [pozitif yönlendirilmiş sınır]{.idx}ını oluşturur. Birim kürenin iki enlemi arasındaki şeritte, dış normalle, alt enlem doğuya, üst enlem batıya doğru ilerler.
 
@@ -32,19 +32,19 @@ Bir $R$ regüler bölgesinin **üçgenleme**si (triangulation), $S$'nin $T_1, \d
 Üçgenlemenin köşeleri ve ayrıtları, üçgenlerinin köşeleri ve ayrıtlarıdır. Köşe, ayrıt ve üçgen sayılarını $V$, $E$ ve $F$ ile yazarız.
 :::
 
-Koşul 2, bir üçgenin köşesinin başka bir üçgenin ayrıtının ortasında olmasını yasaklar ve iki ortak ayrıtı olan iki üçgeni de yasaklar. Koşul 3, üçgenlerin, $R$'nin sınırı boyunca dışında, kapalı bir çokyüzlünün yüzleri gibi birbirine oturduğunu söyler. Bir üçgen bir haritanın görüntüsünde yer aldığı için, kompakt bir yüzeyin üçgenlemesi için birkaç üçgen gerekir: küre tek bir haritanın görüntüsü değildir, dolayısıyla üçgen değildir.
+Koşul 2, bir üçgenin köşesinin başka bir üçgenin ayrıtının ortasında olmasını yasaklar ve iki ortak ayrıtı olan iki üçgeni de yasaklar.
 
-Ortak ayrıtı olan iki üçgen, her biri pozitif yönlendirilmiş sınırını taşırken bu ayrıtı zıt yönlerde dolaşır. Her üçgen sınırının solunda kalır ve iki üçgen ayrıtın iki yanında bulunur. Bu yüzden $\mathbf{N}$'nin gösterdiği taraftan bakınca biri ayrıtı bir yönde, öbürü geri yönde dolaşır. Bütün bölüm bu olguya dayanır. @sec:ggb-theorem kısmındaki @fig:ggb-proof içindeki resim bunu gösteriyor.
+Ortak ayrıtı olan iki üçgen, her biri pozitif yönlendirilmiş sınırını taşırken bu ayrıtı zıt yönlerde dolaşır. Her üçgen sınırının solunda kalır ve iki üçgen ayrıtın iki yanında bulunur. Bu yüzden $\mathbf{N}$'nin gösterdiği taraftan bakınca biri ayrıtı bir yönde, öbürü geri yönde dolaşır. @sec:ggb-theorem kısmındaki @fig:ggb-proof içindeki resim bunu gösteriyor.
 
-İlk soru, üçgenlemelerin var olup olmadığıdır. Vardır ve istediğimiz kadar ince yapılabilirler. Teorem topolojik yüzeyler için 1925'te Radó tarafından ispatlandı [@rado1925]. Pürüzsüz bir yüzeyin regüler bölgesi için, bizim yaptığımız gibi, ayrıtların pürüzsüz eğriler olması da istenebilir. Teoremi söyleriz ama ispatlamayız.
+Üçgenlemeler vardır ve istediğimiz kadar ince yapılabilirler. Teorem topolojik yüzeyler için 1925'te Radó tarafından ispatlandı [@rado1925]. Pürüzsüz bir yüzeyin regüler bölgesi için, bizim yaptığımız gibi, ayrıtların pürüzsüz eğriler olması da istenebilir. Teoremi söyleriz ama ispatlamayız.
 
 ::: theorem thm:ggb-triangulations-exist (Üçgenlemeler vardır)
-$R$, $S$'nin bir regüler bölgesi olsun, $\{W_j\}$, $R$'yi örten $S$'nin açık kümelerinden oluşan bir aile olsun ve $P$, $R$'nin sınırında olmayan noktalarından oluşan sonlu bir küme olsun. O zaman $R$'nin öyle bir üçgenlemesi vardır ki her üçgen $W_j$ kümelerinden birinde yer alır, $R$'nin bir sınır eğrisinin her köşesi bir köşedir ve $P$'nin her noktası bir üçgenin içindedir, bir ayrıtın üzerinde değildir.
+$R$, $S$'nin bir regüler bölgesi olsun ve $\{W_j\}$, $S$'nin $R$'yi örten açık kümelerinden oluşan bir aile olsun. $P$, $R$'nin sınırında olmayan noktalarından oluşan sonlu bir küme olsun. O zaman $R$'nin öyle bir üçgenlemesi vardır ki her üçgen $W_j$ kümelerinden birinde yer alır ve $R$'nin bir sınır eğrisinin her köşesi bir köşedir. Aynı üçgenlemede $P$'nin her noktası bir üçgenin içindedir, bir ayrıtın üzerinde değildir.
 :::
 
 ## İki örnek
 
-Küre. $\Delta$, merkezi orijinde olan düzgün bir dörtyüzlü olsun ve yüzeyini orijinden birim küre $S^2$'ye, $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ile izdüşürelim. $\Delta$'nın bir ayrıtı orijinden geçen bir düzlemde yer alır, bu yüzden bir büyük çember yayına gider. Dört yüz, her birinin alanı $\pi$, yani kürenin dörtte biri olan dört üçgene gider. Her biri, yüzünün merkezinin görüntüsünde merkezlenen açık bir yarım kürede yer alır ve orijinden o merkezdeki teğet düzleme izdüşüm, onu içeren bir haritadır. İki üçgen bir ayrıtta buluşur, bu yüzden dört üçgen $S^2$'nin şu sayılarla bir üçgenlemesini oluşturur:
+Küre. $\Delta$, merkezi orijinde olan düzgün bir dörtyüzlü olsun ve yüzeyini orijinden birim küre $S^2$'ye, $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ile izdüşürelim. $\Delta$'nın bir ayrıtı orijinden geçen bir düzlemde yer alır, bu yüzden bir büyük çember yayına gider. Dört yüz, her birinin alanı $\pi$, yani kürenin dörtte biri olan dört üçgene gider. Her biri, yüzünün merkezinin görüntüsünde merkezlenen açık bir yarım kürede yer alır. Orijinden o merkezdeki teğet düzleme izdüşüm, onu içeren bir haritadır. İki üçgen bir ayrıtta buluşur, bu yüzden dört üçgen $S^2$'nin şu sayılarla bir üçgenlemesini oluşturur:
 $$ V = 4 , \qquad E = 6 , \qquad F = 4 . $$
 Aynı izdüşüm, üçgen yüzlü her dışbükey çokyüzlü için, ve yüzleri üçgenlere kesildikten sonra her dışbükey çokyüzlü için çalışır. Sekizyüzlü, $6$, $12$ ve $8$ olan bir $S^2$ üçgenlemesi verir, yirmiyüzlü ise $12$, $30$ ve $20$ olanı verir.
 

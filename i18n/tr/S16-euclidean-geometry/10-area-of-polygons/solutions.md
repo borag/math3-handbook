@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/S16-euclidean-geometry/10-area-of-polygons/solutions.md
-source_hash: "cb5baf4b"
+source_hash: "c6cba0fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Alan $\tfrac12 \cdot 14 \cdot 12 = 84$ cm²'dir. @cor:ara-heights gereği 13'e a
 :::
 
 ::: solution exr:ara-grid
-Köşeleri $(1, 1)$ ve $(7, 6)$ olan dikdörtgenin alanı 30'dur. Dörtgenin dışında şu üçgenler kalır: altta dik kenarları 6 ve 1, sağda 4 ve 1, üstte 4 ve 1, solda 1 ve 4 olan üçgenler ve $(1, 5)$ noktasındaki birim kare. Bunların alanı $3 + 2 + 2 + 2 + 1 = 10$'dur, bu yüzden dörtgenin alanı 20'dir. Kontrol edin: $(1, 1)$ noktasından $(6, 6)$ noktasına giden köşegen, alanları 12.5 ve 7.5 olan üçgenleri verir. Örneğin @exr:ara-shoelace ile deneyebilirsiniz.
+Köşeleri $(1, 1)$ ve $(7, 6)$ olan dikdörtgenin alanı 30'dur. Dörtgenin dışında dört üçgen ve $(1, 5)$ noktasındaki birim kare kalır. Üçgenlerin dik kenarları altta 6 ve 1, sağda 4 ve 1, üstte 4 ve 1, solda 1 ve 4'tür. Bunların alanı $3 + 2 + 2 + 2 + 1 = 10$'dur, bu yüzden dörtgenin alanı 20'dir. Kontrol edin: $(1, 1)$ noktasından $(6, 6)$ noktasına giden köşegen, alanları 12.5 ve 7.5 olan üçgenleri verir. Örneğin @exr:ara-shoelace ile deneyebilirsiniz.
 :::
 
 ::: solution exr:ara-perimeter

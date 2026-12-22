@@ -1,12 +1,12 @@
 ---
 title: Çemberin genişleyen dönüşümleri
 source: content/N10-dynamical-systems/04-structural-stability/04-sst-expanding.md
-source_hash: "1c69518d"
+source_hash: "691bdc78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1'deki $E_2(x) = 2x \bmod 1$ ikiye katlama dönüşümü, çemberin her yayını $2$ kat uzatır. Periyodik noktaları yoğundur ve yörüngeleri ikili basamaklarla betimlenir (@eq:orb-doubling-binary). $E_2$'nin küçük bir değişikliği de yine her yayı uzatan bir dönüşümdür. Bu kısım, böyle bir dönüşümün $E_2$'ye eşlenik olduğunu periyodik fonksiyonlar uzayındaki bir büzülmeyle gösterir ve eşlenikliği ikili basamaklardan hesaplar.
+Bölüm 1'deki $E_2(x) = 2x \bmod 1$ ikiye katlama dönüşümü, çemberin her yayını $2$ kat uzatır. Yörüngeleri ikili basamaklarla betimlenir (@eq:orb-doubling-binary). $E_2$'nin küçük bir değişikliği de yine her yayı uzatan bir dönüşümdür. Bu kısım, böyle bir dönüşümün $E_2$'ye eşlenik olduğunu gösterir ve eşlenikliği ikili basamaklardan hesaplar.
 
 ## Genişleyen dönüşümler
 
@@ -18,7 +18,7 @@ $|d| \ge 2$ olan bir $d$ tam sayısı için $E_d(x) = dx \bmod 1$ yazın. Yükse
 
 Çember kompakttır, bu yüzden genişleyen bir dönüşüm için bir $\mu > 1$ ile $|f'| \ge \mu$ olur. Türevin sıfırı yoktur, bu yüzden işareti sabittir. $F' \ge \mu$ ise $d = F(x + 1) - F(x) \ge \mu > 1$ olur, yani $f$'nin derecesi en az $2$'dir. $F' \le -\mu$ ise derece en çok $-2$'dir. $E_d$ dönüşümü genişleyendir, türevi $f' = d$'dir. @fig:orb-lift içindeki $F(x) = 2x + 0.12 \sin 2\pi x$ yükseltmesi için $F' \ge 2 - 0.24\pi > 1.24$ olur, yani bu dönüşüm derecesi $2$ olan genişleyen bir dönüşümdür.
 
-Genişleyen bir dönüşüm birebir değildir: her noktanın $|d|$ tane ters görüntüsü vardır. Her $x$'in, uzaklıkları uzatan bir yörüngesi vardır. $x$ ve $y$ yakınsa ve $f^n$, aralarındaki kısa yayı $n = 0, \ldots, k$ için kısa bir yaya gönderiyorsa, $f^k(x)$ ile $f^k(y)$ arasındaki yayın uzunluğu ilk uzunluğun en az $\mu^k$ katıdır. Yani yakın noktalar, aralarındaki uzaklık $1$ mertebesine gelene kadar üstel hızla birbirinden ayrılır.
+Genişleyen bir dönüşüm birebir değildir: her noktanın $|d|$ tane ters görüntüsü vardır.
 
 ## Eşleniklik
 
@@ -44,13 +44,13 @@ Bir $x < y$ için $H(x) = H(y)$ olduğunu varsayın. O zaman $H$, $[x, y]$ üzer
 Son iddia için $\mu > 1$, $f'$ türevinin minimumu olsun ve $g$, $d_1(f, g) < \mu - 1$ olan bir $C^1$ dönüşüm olsun. O zaman $g' > 1$ olur ve $d_1(f, g)$ sonlu olduğu için $g$, $f$ ile aynı dereceye sahiptir. İlk kısım gereğince hem $f$ hem $g$, $E_d$'ye eşleniktir, dolayısıyla birbirlerine eşleniktir.
 :::
 
-$f' < -1$ olan, yani derecesi $d \le -2$ olan bir dönüşüm için aynı ispat, yine artan olan $H_n = F^n/d^n$ ile işler (@exr:sst-expanding-reversing). Eşleniklik yalnızca bir homeomorfizmadır. $f$'nin bir $p$ sabit noktasında bir $C^1$ eşleniklik $f'(p) = d$ verirdi; bu yüzden, $f$'nin her periyodik noktasının çarpanı $E_d$'ninkiyle aynı olmadıkça $h$ bir $C^1$ difeomorfizma değildir.
+$f' < -1$ olan, yani derecesi $d \le -2$ olan bir dönüşüm için aynı ispat, yine artan olan $H_n = F^n/d^n$ ile işler (@exr:sst-expanding-reversing).
 
 ## Eşlenikliği ikili basamaklarla hesaplamak
 
 $d = 2$ olsun ve $F(0) = 0$ olduğunu varsayın; bir sabit nokta her zaman vardır, çünkü $F(x) - x$ her gerçek değeri alır; bir dönme de onu $0$'a taşır. O zaman $u(0) = u(0)/2$ olur, yani $H(0) = 0$. $F(c) = 1$ koşulunu sağlayan tek bir $c \in (0, 1)$ vardır ve $H(c) = H(F(c))/2 = H(1)/2 = \frac12$ olur. Böylece $h$, $[0, c)$ aralığını $[0, \frac12)$ üzerine, $[c, 1)$ aralığını $[\frac12, 1)$ üzerine gönderir. $h(x)$'in ilk ikili basamağı ancak ve ancak $x \in [c, 1)$ ise $1$'dir. $h(f(x)) = 2h(x) \bmod 1$ eşitliği ikili basamakları kaydırdığı için, $h(x)$'in $k$ numaralı basamağı ancak ve ancak $f^k(x) \in [c, 1)$ ise $1$'dir. Dolayısıyla şu bulunur:
 $$ h(x) = \sum_{k \ge 0} b_k 2^{-k-1} , \qquad b_k = \begin{cases} 1 & f^k(x) \in [c, 1) , \\ 0 & f^k(x) \in [0, c) . \end{cases} $$ {#eq:sst-coding}
-$b_k$ basamakları, yörüngenin her adımda $[0, c)$ ve $[c, 1)$ ters görüntü yaylarından hangisine uğradığını kaydeder. Bu, noktaların ters görüntüleriyle kodlanmasıdır. İlk $n$ basamağı verilmiş noktalar uzunluğu en çok $\mu^{-n}$ olan tek bir yay oluşturur, çünkü $f^n$ bu yayı en az $\mu^n$ kat uzatarak çemberin tamamına gönderir.
+$b_k$ basamakları, yörüngenin her adımda $[0, c)$ ve $[c, 1)$ ters görüntü yaylarından hangisine uğradığını kaydeder. İlk $n$ basamağı verilmiş noktalar uzunluğu en çok $\mu^{-n}$ olan tek bir yay oluşturur, çünkü $f^n$ bu yayı en az $\mu^n$ kat uzatarak çemberin tamamına gönderir.
 
 ::: algorithm alg:sst-circle-conjugacy (İkiye katlama dönüşümüne eşleniklik)
 1. girdi: derecesi $2$ olan genişleyen bir dönüşümün $F(0) = 0$ koşulunu sağlayan artan bir $F$ yükseltmesi, bir $x \in [0, 1)$ noktası, bir $n$ basamak sayısı

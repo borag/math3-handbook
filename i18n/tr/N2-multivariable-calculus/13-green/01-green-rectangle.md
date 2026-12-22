@@ -1,18 +1,16 @@
 ---
 title: Dikdörtgen için Green teoremi
 source: content/N2-multivariable-calculus/13-green/01-green-rectangle.md
-source_hash: "36011d03"
+source_hash: "e797133c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümde düzlemdeki bir vektör alanı, $U \subseteq \mathbb{R}^2$ açık kümesinden $\mathbb{R}^2$'ye giden bir $\mathbf{F} = (P, Q)$ dönüşümüdür. Bölüm 12'deki eğrisel integrali hatırlayalım. $\boldsymbol{\gamma}(t) = (x(t), y(t))$, $a \le t \le b$ için $U$ içinde parçalı $C^1$ bir eğri ve $\mathbf{F}$ sürekli ise şu eşitlik geçerlidir:
+Bu bölümde düzlemdeki bir vektör alanı, $U \subseteq \mathbb{R}^2$ açık kümesinden $\mathbb{R}^2$'ye giden bir $\mathbf{F} = (P, Q)$ dönüşümüdür. $\boldsymbol{\gamma}(t) = (x(t), y(t))$, $a \le t \le b$ için $U$ içinde parçalı $C^1$ bir eğri ve $\mathbf{F}$ sürekli ise şu eşitlik geçerlidir:
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}} P \, dx + Q \, dy = \int_a^b \big( P(\boldsymbol{\gamma}(t)) \, x'(t) + Q(\boldsymbol{\gamma}(t)) \, y'(t) \big) \, dt . $$ {#eq:green-line-integral}
 @thm:line-integral-reparametrization gereğince bu sayı, yönü koruyan bir yeniden parametrizasyonda değişmez. Eğriyi ters yönde dolaştığımızda ise işareti değişir. Birkaç parçadan oluşan bir eğrinin integrali, parçalar üzerindeki integrallerin toplamıdır. $Q = 0$ olduğunda integrali $\int_{\boldsymbol{\gamma}} P \, dx$ ile, $P = 0$ olduğunda $\int_{\boldsymbol{\gamma}} Q \, dy$ ile de göstereceğiz.
 
 ## Sınırın yönlendirilmesi
-
-$[a, b]$ aralığının sınırı $a$ ve $b$ noktalarından oluşur ve analizin temel teoremi bu noktalara $+$ ve $-$ işaretlerini verir. Düzlemdeki bir bölgenin sınırı bir eğridir ve işaret, eğri üzerinde bir yöne dönüşür.
 
 ::: definition def:positively-oriented-boundary (Pozitif yönlendirilmiş sınır)
 $D \subseteq \mathbb{R}^2$, sınırı birbiriyle kesişmeyen sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olan, kapalı ve sınırlı bir küme olsun. Bu eğrilerin her birinin üzerinde seçilen yönlere, $D$ her eğrinin solunda kalıyorsa $D$'nin **pozitif yönlendirilmiş sınır**ı (positively oriented boundary) denir. Yani bir eğrinin, $\mathbf{v}$ hızının var olduğu ve $\mathbf{0}$ olmadığı her $\mathbf{p}$ noktasında, yeterince küçük her $s > 0$ için $\mathbf{p} + s(-v_2, v_1)$ noktaları $D$ içindedir. Bu yönle sınırı $\partial D$ ile, eğrileri üzerindeki eğrisel integrallerin toplamını $\int_{\partial D}$ ile göstereriz.
@@ -34,7 +32,7 @@ $\mathbf{F} = (P, Q)$, $U \subseteq \mathbb{R}^2$ açık kümesi üzerinde $C^1$
 $$ \operatorname{curl} \mathbf{F} = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \quad \text{şu küme üzerinde: } U . $$
 :::
 
-$\mathbf{F} = (-y, x)$ için $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$ buluruz. Bu alan orijin çevresinde saat yönünün tersine döner. $f$, $C^2$ sınıfından olmak üzere $\mathbf{F} = \nabla f$ gradyan alanı için, ikinci türevlerin simetrisinden $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ buluruz. @sec:green-flux kısmında skaler rotasyonelin, vektör alanının her noktanın çevresinde ne kadar döndüğünü ölçtüğünü göreceğiz.
+$\mathbf{F} = (-y, x)$ için $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$ buluruz. $f$, $C^2$ sınıfından olmak üzere $\mathbf{F} = \nabla f$ gradyan alanı için, ikinci türevlerin simetrisinden $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ buluruz. @sec:green-flux kısmında skaler rotasyonelin, vektör alanının her noktanın çevresinde ne kadar döndüğünü ölçtüğünü göreceğiz.
 
 ## Dikdörtgen için teorem
 
@@ -46,7 +44,7 @@ $$ \int_{\partial R} P \, dx + Q \, dy = \iint_R \Big( \frac{\partial Q}{\partia
 ::: lean thm:green-rectangle
 :::
 
-@eq:green-formula ile verilen formül **Green teoremi**dir (Green's theorem). Bunu burada bir dikdörtgen için ispatlıyoruz ve sonraki kısımlarda diğer bölgelere genişletiyoruz. @fig:green-rectangle içindeki resim dört kenarı ve ispatın fikrini gösteriyor.
+@eq:green-formula ile verilen formül **Green teoremi**dir (Green's theorem). @fig:green-rectangle içindeki resim dört kenarı ve ispatın fikrini gösteriyor.
 
 ::: proof
 Şu iki formülü ispatlayacağız:
@@ -66,8 +64,6 @@ $$ \int_{\partial R} Q \, dy = \int_c^d \big( Q(b, y) - Q(a, y) \big) \, dy = \i
 ::: figure fig:green-rectangle {fig=n2-green-rectangle width=0.75}
 $R = [a, b] \times [c, d]$ dikdörtgeni ve pozitif yönlendirilmiş sınırı, her kenarda bir okla. $x$ noktasındaki düşey şerit alt kenarla $(x, c)$ noktasında, üst kenarla $(x, d)$ noktasında kesişir. Şerit boyunca temel teorem $P(x, d) - P(x, c) = \int_c^d P_y(x, y) \, dy$ verir.
 :::
-
-İspat, $\mathbf{F}$'nin $R$'yi içeren bir açık küme üzerinde $C^1$ sınıfından olmasını gerektirir. O zaman kısmi türevler $R$'nin kenarlarında da vardır ve $R$ üzerinde süreklidir, bu yüzden integralleri vardır.
 
 ::: example ex:green-rectangle-check (Formülün iki tarafı)
 $R = [0, 2] \times [0, 1]$ ve $\mathbf{F} = (y^2, 3xy)$ olsun. O zaman $\operatorname{curl} \mathbf{F} = 3y - 2y = y$ olur ve şunu buluruz:

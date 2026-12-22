@@ -1,12 +1,12 @@
 ---
 title: Vektör alanları ve Poincaré-Hopf teoremi
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/06-ggb-poincare-hopf.md
-source_hash: "65f998f7"
+source_hash: "8ed9b695"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Dünya üzerinde her an her yerde rüzgârın bir yönü ve bir hızı vardır. Rüzgârın hiç esmediği bir yer her zaman var mıdır? Cevap evet ve nedeni $\chi(S^2) = 2$ sayısıdır. Simit biçimli bir gezegende rüzgâr her yerde aynı anda esebilirdi. Bu kısım bunun nedenini açıklıyor. Araç, bir vektör alanının sıfırının indeksidir. Bu, alanın sıfırın çevresinde nasıl döndüğünü sayan bir tam sayıdır. Teorem, bu sayıların toplamının $\chi(S)$ olduğunu söyler.
+Dünya üzerinde her an her yerde rüzgârın bir yönü ve bir hızı vardır. Rüzgârın hiç esmediği bir yer her zaman var mıdır? Cevap evet ve nedeni $\chi(S^2) = 2$ sayısıdır. Simit biçimli bir gezegende rüzgâr her yerde aynı anda esebilirdi. Araç, bir vektör alanının sıfırının indeksidir. Bu, alanın sıfırın çevresinde nasıl döndüğünü sayan bir tam sayıdır. Teorem, bu sayıların toplamının $\chi(S)$ olduğunu söyler.
 
 ## Düzlemde sıfırlar
 
@@ -36,7 +36,7 @@ $\mathbf{p}$, yönlendirilmiş bir yüzey üzerindeki $\mathbf{w}$ vektör alan�
 $$ I_{\mathbf{p}}(\mathbf{w}) = w(\mathbf{c} \circ \boldsymbol{\beta}_r, \mathbf{0}) . $$ {#eq:ggb-index}
 :::
 
-@thm:winding-integer gereğince bu bir tam sayıdır. $\mathbf{p}$ etrafında saat yönünün tersine bir kez dolaşırken $\mathbf{w}$'nin çatıya göre kaç kez döndüğünü sayar. $\mathbf{w}(\mathbf{p}) \ne \mathbf{0}$ olan bir $\mathbf{p}$ noktasında aynı sayı $0$'dır, çünkü küçük $r$ için $\mathbf{c} \circ \boldsymbol{\beta}_r$ eğrisi, $\mathbf{c}(\mathbf{q}) \ne \mathbf{0}$ yakınında, $\mathbf{0}$ içermeyen bir açık yarı düzlemde kalır (@prop:li-winding-rules). Tanım bir harita, bir çatı ve bir yarıçap kullanır. Sonraki sonuçlar indeksin bunlara bağlı olmadığını gösterir.
+@thm:winding-integer gereğince bu bir tam sayıdır. $\mathbf{p}$ etrafında saat yönünün tersine bir kez dolaşırken $\mathbf{w}$'nin çatıya göre kaç kez döndüğünü sayar. $\mathbf{w}(\mathbf{p}) \ne \mathbf{0}$ olan bir $\mathbf{p}$ noktasında aynı sayı $0$'dır, çünkü küçük $r$ için $\mathbf{c} \circ \boldsymbol{\beta}_r$ eğrisi, $\mathbf{c}(\mathbf{q}) \ne \mathbf{0}$ yakınında, $\mathbf{0}$ içermeyen bir açık yarı düzlemde kalır (@prop:li-winding-rules).
 
 $\mathbf{c} = (c_1, c_2)$ yazın. $\mathbf{c} \ne \mathbf{0}$ olan yerlerde şunları tanımlayın:
 $$ P = \frac{c_1 \, \partial_u c_2 - c_2 \, \partial_u c_1}{c_1^2 + c_2^2} , \qquad Q = \frac{c_1 \, \partial_v c_2 - c_2 \, \partial_v c_1}{c_1^2 + c_2^2} . $$
@@ -87,7 +87,7 @@ $$ 2\pi \sum_{\mathbf{p}_j \in T_i} I_{\mathbf{p}_j}(\mathbf{w}) = \oint_{\parti
 Burada $\mathbf{u} = \mathbf{w}/\lVert \mathbf{w} \rVert$'dir. Bu $F$ denklemi toplayın. Her sıfır tek bir üçgenin içindedir, bu yüzden sol taraflar bütün indekslerin toplamının $2\pi$ katını verir. Her ayrıt iki üçgenin içindedir ve bu üçgenler ayrıttan ters yönlerde geçer. $\tilde{\boldsymbol{\alpha}}(s) = \boldsymbol{\alpha}(\ell - s)$ ve $\tilde{\mathbf{u}}(s) = \mathbf{u}(\ell - s)$ ise $\tilde{\mathbf{u}}' = -\mathbf{u}'$ olur ve @eq:lgb-algebraic gereğince $[D\tilde{\mathbf{u}}/ds] = -[D\mathbf{u}/ds]$ çıkar. Böylece eğrisel integraller ikişerli olarak birbirini götürür. $K$'nin integralleri toplanınca $\iint_S K\,dA$ elde edilir ve bu, @thm:ggb-gauss-bonnet gereğince $2\pi\chi(S)$'dir.
 :::
 
-İspat, Gauss-Bonnet teoreminin iki tarafının nasıl buluştuğunu gösterir. Üzerinde sıfır olmayan bir üçgende vektör alanı, içerideki eğriliğin dayattığı kadar çatıya göre döner. Sıfırlar, alanın farkı kapatmak zorunda kaldığı yerlerdir. Düzlemde çatı sabittir, $K = 0$'dır ve @lem:ggb-index-region lemmasının 1. maddesi, büyük bir eğri boyunca dolanım sayısının içerideki indekslerin toplamı olduğu bilinen kuralıdır.
+Düzlemde çatı sabittir, $K = 0$'dır ve @lem:ggb-index-region lemmasının 1. maddesi, büyük bir eğri boyunca dolanım sayısının içerideki indekslerin toplamı olduğu bilinen kuralıdır.
 
 Sonraki teoreme **tüylü top teoremi** (hairy ball theorem) denir: bir topun tüylerini, tüylerin dik durduğu bir tepe noktası olmadan düz taramak mümkün değildir.
 
@@ -99,7 +99,7 @@ $S$, $\chi(S) \ne 0$ olan kompakt yönlendirilmiş bir yüzey olsun, örneğin k
 $\mathbf{w}$'nin sıfırı olmasaydı sıfırları yalıtılmış olurdu, çünkü hiç sıfır yoktur ve @eq:ggb-poincare-hopf $0 = \chi(S)$ olarak okunurdu.
 :::
 
-Yani Dünya üzerinde rüzgârın hiç esmediği bir yer her zaman vardır ve düz taranmış tüylerle kaplı bir topun bir yerinde bir girdap bulunur. Cinsi $g \ge 2$ olan kompakt bir yüzeyde $\chi(S) < 0$'dır. Onun üzerindeki her alanın da sıfırları vardır ve bunlar yalıtılmışsa en az birinin indeksi negatiftir.
+Cinsi $g \ge 2$ olan kompakt bir yüzeyde $\chi(S) < 0$'dır. Onun üzerindeki her alanın da sıfırları vardır ve bunlar yalıtılmışsa en az birinin indeksi negatiftir.
 
 ## Örnekler
 

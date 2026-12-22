@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N10-dynamical-systems/05-bifurcations/solutions.md
-source_hash: "3621faec"
+source_hash: "8e39c6f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -168,7 +168,7 @@ $d < 0$ ve küçük $\beta > 0$ olmak üzere kesilmiş normal biçim $r \mapsto 
 Çarpınca $\mu x(1 - x) = x$ denklemi $x(\mu(1 - x) - 1) = 0$ olur. İkinci çarpan ancak ve ancak $1 - x = 1/\mu$ ise sıfırdır. Aşağıdaki ispat bunu izler. Lean 4 ve Mathlib ile kontrol edilmiştir.
 
 ```lean
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.LinearCombination

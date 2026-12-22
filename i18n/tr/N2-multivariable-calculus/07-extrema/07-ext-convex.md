@@ -1,12 +1,12 @@
 ---
 title: Dışbükey fonksiyonlar ve gradyan inişi
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "3af43844"
+source_hash: "7ccd7c87"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çoğu fonksiyonda bir kritik nokta minimum, maksimum ya da eyer noktası olabilir ve yerel bir minimum global olmak zorunda değildir. Bir fonksiyon sınıfında bu sorunların hiçbiri yoktur. Bu fonksiyonların grafiği her kirişin altında kalır, tıpkı N1'deki dışbükey fonksiyonlar gibi (@def:convex-function).
+Genel olarak bir kritik nokta minimum, maksimum ya da eyer noktası olabilir ve yerel bir minimum global olmak zorunda değildir. Bir fonksiyon sınıfında bu sorunların hiçbiri yoktur: N1'deki gibi, grafiği her kirişin altında kalan dışbükey fonksiyonlar (@def:convex-function).
 
 ## $\mathbb{R}^n$ üzerinde dışbükey fonksiyonlar
 
@@ -66,7 +66,7 @@ Tersine, $f$ dışbükey olsun, $\mathbf{x} \in C$ ve $\mathbf{h} \in \mathbb{R}
 
 ## Dışbükey bir fonksiyonun kritik noktası
 
-Dışbükey fonksiyonları incelememizin başlıca nedeni sıradaki teoremdir. Bu fonksiyonlar için Fermat'nın yerel testi global minimumu bulur.
+Dışbükey fonksiyonlar için Fermat'nın yerel testi global minimumu bulur.
 
 ::: theorem thm:convex-critical-global (Dışbükey bir fonksiyonun kritik noktası global minimumdur)
 $C \subseteq \mathbb{R}^n$ açık ve dışbükey olsun, $f \colon C \to \mathbb{R}$ dışbükey ve türevlenebilir olsun, $\mathbf{a} \in C$ de $f$'nin bir kritik noktası olsun. O zaman her $\mathbf{x} \in C$ için $f(\mathbf{a}) \le f(\mathbf{x})$ olur. $f$ kesin dışbükeyse $f$ bu değeri yalnızca $\mathbf{a}$ noktasında alır.
@@ -79,11 +79,11 @@ $C \subseteq \mathbb{R}^n$ açık ve dışbükey olsun, $f \colon C \to \mathbb{
 ::: lean thm:convex-critical-global
 :::
 
-Yani dışbükey ve türevlenebilir bir fonksiyon için $\nabla f = \mathbf{0}$ denklemi her şeyi söyler: her çözüm global bir minimum noktasıdır ve ikinci türevlere gerek yoktur. @ex:ext-three-variables örneğindeki minimum ve @prop:least-squares-minimum önermesindeki en küçük kareler çözümleri örnektir. $A$ pozitif tanımlı olduğunda @ex:ext-convex-examples örneğindeki kuadratik fonksiyon için $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$ olur ve tek minimum noktası $A^{-1}\mathbf{b}$'dir.
+Yani dışbükey ve türevlenebilir bir fonksiyon için $\nabla f = \mathbf{0}$ denkleminin her çözümü global bir minimum noktasıdır ve ikinci türevlere gerek yoktur. @ex:ext-three-variables örneğindeki minimum ve @prop:least-squares-minimum önermesindeki en küçük kareler çözümleri örnektir. $A$ pozitif tanımlı olduğunda @ex:ext-convex-examples örneğindeki kuadratik fonksiyon için $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$ olur ve tek minimum noktası $A^{-1}\mathbf{b}$'dir.
 
 ## Gradyan inişi
 
-Çok değişkenli bir fonksiyonda $\nabla f = \mathbf{0}$ sistemini elle çözmek çok zor, hatta yok etme ile çözmek için fazla büyük olabilir. O zaman yokuş aşağı yürürüz. @thm:gradient-steepest gereğince $-\nabla f(\mathbf{x})$, $f$'nin en hızlı düştüğü yönü gösterir. Bu yönde uzunluğu $\lVert \nabla f(\mathbf{x}) \rVert$ ile orantılı bir adım atarız ve bunu tekrarlarız:
+$\nabla f = \mathbf{0}$ sistemi çözülemeyecek kadar zor ya da büyük olduğunda yokuş aşağı yürürüz. @thm:gradient-steepest gereğince $-\nabla f(\mathbf{x})$, $f$'nin en hızlı düştüğü yönü gösterir. Bu yönde uzunluğu $\lVert \nabla f(\mathbf{x}) \rVert$ ile orantılı bir adım atarız ve bunu tekrarlarız:
 $$ \mathbf{x}_{k+1} = \mathbf{x}_k - t_k \nabla f(\mathbf{x}_k) , \qquad k = 0, 1, 2, \dots $$ {#eq:ext-descent-step}
 Bu yönteme **gradyan inişi** (gradient descent) denir. $t_k > 0$ sayısı adımdır. $t_k$ çok küçükse yürüyüş yavaştır. Çok büyükse yürüyüş vadiyi aşabilir ve karşı yamaca tırmanabilir. Güvenli bir kural, bir deneme adımı $t_0$ ile başlar ve $f$ yeterince düşene kadar onu yarıya böler. Bu, Armijo'nun geri izleme kuralıdır.
 

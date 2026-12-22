@@ -1,7 +1,7 @@
 ---
 title: "Yerel Gauss-Bonnet teoremi"
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/index.md
-source_hash: "b8cdd606"
+source_hash: "4e3c9410"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Birim küre üzerinde üç büyük çemberle kesilen bir jeodezik üçgen. $A$, 
 
 Bu bölümde yerel Gauss-Bonnet teoremini ispatlayacağız: yüzeyin köşeli bir eğriyle sınırlanan basit bir $R$ bölgesi için
 $$ \oint \kappa_g\,ds + \iint_R K\,dA + \sum \theta_i = 2\pi , $$
-eşitliği geçerlidir. Burada $\theta_i$ değerleri köşelerdeki dış açılardır. İspat, bir harita üzerinde bir çatı alır, sınırın dönüşünü bu çatıya göre ölçer ve çatının bükülmesini $K$'nin integraline çevirmek için Green teoremini kullanır. Teorem sonra şunları verir: jeodezik üçgenlerin açı toplamı, küresel bir üçgenin alanı için Girard formülü, bir döngü boyunca taşınan vektörün dönüşü, Foucault sarkacının yavaş dönüşü ve $K \le 0$ olan yerlerde jeodezikler üzerindeki sınırlamalar.
+eşitliği geçerlidir. Burada $\theta_i$ değerleri köşelerdeki dış açılardır. İspat, bir harita üzerinde bir çatı alır, sınırın dönüşünü bu çatıya göre ölçer ve çatının bükülmesini $K$'nin integraline çevirmek için Green teoremini kullanır. Teorem sonra şunları verir: jeodezik üçgenlerin açı toplamı, küresel bir üçgenin alanı için Girard formülü ve bir döngü boyunca taşınan vektörün dönüşü. Ayrıca Foucault sarkacının yavaş dönüşünü ve $K \le 0$ olan yerlerde jeodezikler üzerindeki sınırlamaları da verir.
 
 ## Hedefler
 

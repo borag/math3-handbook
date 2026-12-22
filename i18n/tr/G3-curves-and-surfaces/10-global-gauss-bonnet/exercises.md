@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/exercises.md
-source_hash: "3fcb5e86"
+source_hash: "5bc449df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Düzlemi karmaşık sayılarla, $z = x + iy$, bir alanı da karmaşık bir fonks
 :::
 
 ::: exercise exr:ggb-bonnet1848 {level=4 source=bonnet1848}
-Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un jeodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın jeodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır ve bu eğriliğin sınır boyunca integralinin, bölgenin integral eğriliğiyle toplamının, daire tipindeki bir bölge için $2\pi$ olduğunu bulur.
+Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un jeodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın jeodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır. Bu eğriliğin sınır boyunca integralinin, bölgenin integral eğriliğiyle toplamının, daire tipindeki bir bölge için $2\pi$ olduğunu bulur.
 
 1. Bonnet'nin ifadesini @thm:lgb-gauss-bonnet teoremindeki gösterimle yazın. Köşelerin bu ifadedeki rolü nedir?
 2. Bundan Gauss'un, bir jeodezik üçgenin açılarının toplamının $\pi$ artı integral eğrilik olduğunu söyleyen teoremini çıkarın.
@@ -149,4 +149,7 @@ example (V E F : ℤ) (hV : 0 < V) (hF : 3 * F = 2 * E) (hχ : V - E + F = 0)
     (hK : 2 * E ≤ V * (V - 1)) : E = 3 * V ∧ 7 ≤ V := by
   sorry
 ```
+:::
+
+::: lean exr:ggb-lean
 :::

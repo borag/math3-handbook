@@ -1,7 +1,7 @@
 ---
 title: Kirişler ve merkez
 source: content/S16-euclidean-geometry/08-circle-theorems/01-cir-chords.md
-source_hash: "3c47fbb3"
+source_hash: "9c99af20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $AB$, merkezi $O$ olan bir çemberin kirişi olsun ve $M$, $AB$'nin orta noktas�
 ::: proof
 (a) $OA = OB = r$ olur. Yani $O$, $A$ ve $B$'ye eşit uzaklıktadır ve @thm:iso-perp-bisector gereği $AB$'nin orta dikmesi üzerindedir.
 
-(b) Önce $O$'nun $AB$ doğrusu üzerinde olmadığını gösterelim. Üzerinde olsaydı $O$, doğrunun $OA = OB$ olan bir noktası olurdu ve böyle tek nokta orta nokta $M$'dir (doğrunun $A$'nın ya da $B$'nin ötesindeki bir noktası uçlardan birine öbüründen daha yakındır). O zaman $AB$ bir çap olurdu. Yani $O \ne M$. $AB$'nin orta dikmesi $M$'den ve (a) gereği $O$'dan geçer, bu yüzden $OM$ doğrusudur. Yani $OM \perp AB$. @thm:pll-perpendicular-exists gereği $O$'dan geçen ve $AB$ doğrusuna dik olan tek bir doğru vardır, bu yüzden dikme ayağı $M$'dir.
+(b) Önce $O$'nun $AB$ doğrusu üzerinde olmadığını gösterelim. Üzerinde olsaydı $O$, doğrunun $OA = OB$ olan bir noktası olurdu ve böyle tek nokta orta nokta $M$'dir. (Doğrunun $A$'nın ya da $B$'nin ötesindeki bir noktası uçlardan birine öbüründen daha yakındır.) O zaman $AB$ bir çap olurdu. Yani $O \ne M$. $AB$'nin orta dikmesi $M$'den ve (a) gereği $O$'dan geçer, bu yüzden $OM$ doğrusudur. Yani $OM \perp AB$. @thm:pll-perpendicular-exists gereği $O$'dan geçen ve $AB$ doğrusuna dik olan tek bir doğru vardır, bu yüzden dikme ayağı $M$'dir.
 :::
 
 Sözcüklerle: merkezden bir kirişe inen dikme kirişi orta noktasında keser ve merkezden bir kirişin orta noktasına giden doğru kirişe diktir.

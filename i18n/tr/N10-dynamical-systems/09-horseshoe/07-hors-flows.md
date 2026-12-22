@@ -1,7 +1,7 @@
 ---
 title: Akışlarda at nalları
 source: content/N10-dynamical-systems/09-horseshoe/07-hors-flows.md
-source_hash: "227c9f2a"
+source_hash: "41b9c738"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ At nalı, yönlendirmeyi koruyan bir düzlem difeomorfizmasına genişletilebili
 
 ## Neden üç boyut
 
-Düzlemde, sonlu sayıda denge noktası olan otonom bir akışın sınırlı bir yörüngesinin limit kümesi bir denge noktası, bir periyodik yörünge ya da denge noktalarının ve onları birleştiren yörüngelerin birleşimidir (@cor:pbt-general). Böyle hiçbir akışın, kaydırma gibi davrandığı değişmez bir Cantor kümesi yoktur. Periyodik bir kuvvet bunu bozar. $g$, $t$ değişkenine göre $T$ periyotluysa $x'' = g(x, x', t)$ denklemi, $t$ modulo $T$ alınarak, $(x, x', t)$ üç değişkenli otonom bir sistemdir. Bu sistemin $0, T, 2T, \ldots$ zamanlarındaki Poincaré dönüşümü düzlemin bir difeomorfizmasıdır ve Kısım 9.6 orada at nalları bulmuştu. Duffing denklemi için at nalları, zorlama @eq:stm-duffing-threshold içindeki sönümü aşar aşmaz ortaya çıkar.
+Düzlemde, sonlu sayıda denge noktası olan otonom bir akış alın. Akışın sınırlı bir yörüngesinin limit kümesi bir denge noktası, bir periyodik yörünge ya da denge noktalarının ve onları birleştiren yörüngelerin birleşimidir (@cor:pbt-general). Böyle hiçbir akışın, kaydırma gibi davrandığı değişmez bir Cantor kümesi yoktur. Periyodik bir kuvvet bunu bozar. $g$, $t$ değişkenine göre $T$ periyotluysa $x'' = g(x, x', t)$ denklemi, $t$ modulo $T$ alınarak, $(x, x', t)$ üç değişkenli otonom bir sistemdir. Bu sistemin $0, T, 2T, \ldots$ zamanlarındaki Poincaré dönüşümü düzlemin bir difeomorfizmasıdır ve Kısım 9.6 orada at nalları bulmuştu. Duffing denklemi için at nalları, zorlama @eq:stm-duffing-threshold içindeki sönümü aşar aşmaz ortaya çıkar.
 
 $\mathbb{R}^3$ içindeki otonom bir akış için kuvvete gerek yoktur. Akışa transversal bir kesit bir yüzeyin Poincaré dönüşümünü taşır ve bu dönüşümün transversal bir homoklinik noktası @thm:hors-smale-birkhoff gereğince bir at nalı verir. İki sonuç, bir denge noktasına dönen yörüngelerin yakınında bu tür noktaları bulur.
 

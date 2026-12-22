@@ -1,7 +1,7 @@
 ---
 title: Açılar ve açıölçer
 source: content/S16-euclidean-geometry/01-what-is-a-proof/04-prf-angles.md
-source_hash: "36e6e256"
+source_hash: "06bb84e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Aksiyom 4 (d)'ye göre, komşu bütünler açıların toplamı $180^\circ$'dir. 
 İki doğru bir $O$ noktasında kesişsin. $O$ noktasındaki iki açıdan birinin kolları, ötekinin kollarının zıt ışınlarıysa bu iki açı *ters açılar*dır.
 :::
 
-@fig:prf-vertical içinde (sonraki kısımda) 1 ve 3 numaralı açılar ters açılardır: 1 numaralı açının $OA$ kolu 3 numaralı açının $OB$ koluna zıttır ve $OC$, $OD$'ye zıttır. S12, Bölüm 1'de kullanılan ad budur. Birçok kitap bunlara düşey açılar der.
+@fig:prf-vertical içinde (sonraki kısımda) 1 numaralı açının $OA$ kolu 3 numaralı açının $OB$ koluna zıttır ve $OC$, $OD$'ye zıttır. Yani 1 ve 3 numaralı açılar ters açılardır. S12, Bölüm 1'de kullanılan ad budur. Birçok kitap bunlara düşey açılar der.
 
 ::: example ex:prf-linear-pair-algebra (Komşu bütünler açılardan bir denklem)
 $\angle AOC = (3x + 10)^\circ$ ve $\angle COB = (2x - 5)^\circ$ açıları komşu bütünler açılardır. Bu açıları bulun.

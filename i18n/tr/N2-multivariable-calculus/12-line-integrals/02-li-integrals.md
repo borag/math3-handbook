@@ -1,12 +1,12 @@
 ---
 title: Eğrisel integraller
 source: content/N2-multivariable-calculus/12-line-integrals/02-li-integrals.md
-source_hash: "18eb5d2b"
+source_hash: "b9295978"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İnce bir tel bir eğri boyunca bükülmüştür ve yoğunluğu noktadan noktaya değişir. Telin kütlesi, eğri boyunca uzunluğa göre alınan bir integraldir. Bir parçacığı eğri boyunca iten bir kuvvet iş yapar. Bu iş, kuvvetin hareket yönündeki bileşeninin eğri boyunca integralidir. Bu kısmın iki eğrisel integrali bunlardır: birincisi bir fonksiyonun, ikincisi bir vektör alanının integralidir.
+Yoğunluğu noktadan noktaya değişen ince bir telin kütlesi, eğri boyunca uzunluğa göre alınan bir integraldir. Bir kuvvetin bir eğri boyunca yaptığı iş, kuvvetin hareket yönündeki bileşeninin integralidir. Bu kısmın iki eğrisel integrali bunlardır: birincisi bir fonksiyonun, ikincisi bir vektör alanının integralidir.
 
 ## Parçalı pürüzsüz eğriler
 
@@ -36,7 +36,7 @@ $$ \int_{\boldsymbol{\gamma}} f \, ds = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} f(\b
 
 Her integrand kendi kapalı aralığında süreklidir, bu yüzden her integral vardır. Daha ince bir bölüntü, yani $\boldsymbol{\gamma}$'nın zaten pürüzsüz olduğu yerlerde daha fazla nokta, aynı toplamı verir. Çünkü bir aralık üzerindeki integral, parçaları üzerindeki integrallerin toplamıdır. $f = 1$ için eğrisel integral, her parçada @thm:arc-length-integral gereğince $\boldsymbol{\gamma}$'nın uzunluğudur. $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ simgesi yay uzunluğu elemanıdır.
 
-$f \ge 0$ ise eğrisel integral bir çitin alanıdır. Çit, $(x, y)$ düzleminde $\boldsymbol{\gamma}$'nın izi üzerinde durur ve $f$'nin grafiğine kadar yükselir (@fig:li-fence). Genişliği $\Delta s$, yüksekliği $f$ olan bir çit şeridinin alanı $f \, \Delta s$'dir.
+$f \ge 0$ ise eğrisel integral bir çitin alanıdır. Çit, $(x, y)$ düzleminde $\boldsymbol{\gamma}$'nın izi üzerinde durur ve $f$'nin grafiğine kadar yükselir (@fig:li-fence).
 
 ::: figure fig:li-fence {fig=n2-line-integral-fence width=0.6}
 Bir fonksiyonun yay uzunluğuna göre eğrisel integrali, bir çitin alanı olarak. Çit, yarıçapı 2 olan $\boldsymbol{\gamma}$ çeyrek çemberi üzerinde durur ve $f(x, y) = 1 + \frac{xy}{4}$ yüksekliğine kadar çıkar. Genişliği $\Delta s$ olan ince bir şeridin alanı yaklaşık $f \, \Delta s$'dir. Çitin tamamının alanı $\pi + 1$'dir (@ex:li-fence).
@@ -53,7 +53,7 @@ Sabit yoğunluklu bir tel, birim çemberin üst yarısı boyunca uzanıyor: $0 \
 
 ## Bir vektör alanının eğrisel integrali
 
-Bir parçacığı $\mathbf{p}$ noktasından $\mathbf{q}$ noktasına giden doğru parçası boyunca hareket ettiren sabit bir $\mathbf{F}$ kuvveti $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$ işini yapar. Yalnızca kuvvetin hareket yönündeki bileşeni sayılır. Kuvvet değişiyorsa ve yol eğriyse, eğriyi $t_0 < t_1 < \dots < t_m$ anlarında kesin. Kısa bir parçada kuvvet neredeyse sabittir ve yer değiştirme $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$ olur. Böylece iş şu değere yakındır:
+Bir parçacığı $\mathbf{p}$ noktasından $\mathbf{q}$ noktasına giden doğru parçası boyunca hareket ettiren sabit bir $\mathbf{F}$ kuvveti $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$ işini yapar. Kuvvet değişiyorsa ve yol eğriyse, eğriyi $t_0 < t_1 < \dots < t_m$ anlarında kesin. Kısa bir parçada kuvvet neredeyse sabittir ve yer değiştirme $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$ olur. Böylece iş şu değere yakındır:
 $$ \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \big( \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \big) \approx \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \boldsymbol{\gamma}'(t_i) \, (t_i - t_{i-1}) , $$
 bu da $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$ fonksiyonunun integralinin bir Riemann toplamıdır.
 
@@ -116,8 +116,6 @@ Aynı noktalar arasındaki $\boldsymbol{\gamma}_2(t) = (t, t^2)$ parabolü boyun
 $$ \int_{\boldsymbol{\gamma}_2} y^2 \, dx + x \, dy = \int_0^1 (t^4 + 2t^2) \, dt = \frac15 + \frac23 = \frac{13}{15} . $$
 İki değer farklıdır. Genel olarak bir eğrisel integral yalnızca yolun uçlarına değil, yola bağlıdır. @sec:li-conservative kısmında, eğrisel integralin yalnızca uçlara bağlı olduğu alanları buluyoruz.
 :::
-
-Sonraki kurallar, tek değişkenli integralin kurallarından çıkar.
 
 ::: proposition prop:li-rules (Eğrisel integralin kuralları)
 $\mathbf{F}$ ve $\mathbf{G}$, $U$ açık kümesi üzerinde sürekli vektör alanları olsun, $c \in \mathbb{R}$ olsun ve $\boldsymbol{\gamma}$, $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$, $U$ içinde parçalı pürüzsüz eğriler olsun.

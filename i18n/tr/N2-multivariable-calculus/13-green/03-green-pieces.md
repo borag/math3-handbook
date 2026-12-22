@@ -1,12 +1,12 @@
 ---
 title: Parçalara kesilen bölgeler
 source: content/N2-multivariable-calculus/13-green/03-green-pieces.md
-source_hash: "ce9eb42b"
+source_hash: "63ef66cd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok bölge temel bölge değildir ama onları sonlu sayıda temel parçaya kesebiliriz. L biçimli bir bölge iki dikdörtgenin birleşimidir, bir dairesel halka da dört çeyreğin birleşimidir. Green teoremi her parça için geçerlidir ve sonuçları toplarız.
+Birçok bölge temel bölge değildir ama onları sonlu sayıda temel parçaya kesebiliriz. L biçimli bir bölge iki dikdörtgenin birleşimidir, bir dairesel halka da dört çeyreğin birleşimidir.
 
 ::: proposition prop:green-pieces (Parçalara kesilen bir bölge için Green teoremi)
 $D$, sınırı birbiriyle kesişmeyen sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olan, kapalı ve sınırlı bir küme olsun. $D = D_1 \cup \dots \cup D_k$ olsun. Burada her $D_i$ bir temel bölgedir ve iki parça en çok sınırlarının sonlu sayıda parçalı $C^1$ eğrisinde kesişir. $\mathbf{F} = (P, Q)$, $D$'yi içeren açık bir kümede $C^1$ sınıfından olsun. O zaman şu eşitlik sağlanır:
@@ -29,7 +29,7 @@ Kesikli bir doğru parçasıyla $D_1$ ve $D_2$ dikdörtgenlerine kesilmiş L bi�
 
 $A = \{ \mathbf{x} \in \mathbb{R}^2 : 1 \le \lVert \mathbf{x} \rVert \le 2 \}$ olsun. İki eksen $A$'yı dört çeyreğe keser ve her çeyrek bir temel bölgedir. Örneğin birinci bölgedeki çeyrek, $0 \le x \le 2$ için $\varphi_1$ ve $\varphi_2(x) = \sqrt{4 - x^2}$ fonksiyonlarının grafikleri arasındaki bölgedir. Burada $x \le 1$ için $\varphi_1(x) = \sqrt{1 - x^2}$, $x \ge 1$ için $\varphi_1(x) = 0$'dır.
 
-Bölge sınırının solunda kalır. Dış çemberde bu, saat yönünün tersi demektir. İç çemberde bölge çemberin dışında kalır, bu yüzden iç çember saat yönünde ilerler. @fig:green-annulus içindeki resim bunu gösteriyor. Orijin merkezli, $r$ yarıçaplı, saat yönünün tersine dolaşılan çembere $C_r$ diyelim. O zaman $A$'yı içeren açık bir kümede $C^1$ sınıfından bir $\mathbf{F}$ alanı için şu eşitlik geçerlidir:
+Bölge sınırının solunda ve iç çemberin dışında kaldığından, @fig:green-annulus içindeki resmin gösterdiği gibi iç çember saat yönünde, dış çember saat yönünün tersine ilerler. Orijin merkezli, $r$ yarıçaplı, saat yönünün tersine dolaşılan çembere $C_r$ diyelim. O zaman $A$'yı içeren açık bir kümede $C^1$ sınıfından bir $\mathbf{F}$ alanı için şu eşitlik geçerlidir:
 $$ \int_{C_2} \mathbf{F} \cdot d\mathbf{r} - \int_{C_1} \mathbf{F} \cdot d\mathbf{r} = \iint_A \operatorname{curl} \mathbf{F} \, dA . $$ {#eq:green-annulus}
 
 ::: figure fig:green-annulus {fig=n2-green-annulus width=0.6}
@@ -44,7 +44,7 @@ $$ \int_0^{2\pi} \big( r^4 \sin^4 t + r^4 \cos^4 t \big) \, dt = r^4 \cdot \frac
 çünkü $\int_0^{2\pi} \cos^4 t \, dt = \int_0^{2\pi} \sin^4 t \, dt = 3\pi/4$ olur. Böylece sol taraf $16 \cdot 3\pi/2 - 3\pi/2 = 45\pi/2$ olur.
 :::
 
-@eq:green-annulus formülünün yararlı bir sonucu vardır. Halka üzerinde $\operatorname{curl} \mathbf{F} = 0$ ise iki çember üzerindeki eğrisel integraller eşittir. Vektör alanının iç çemberin içinde tanımlı olması gerekmez. Bunu bir sonraki kısımda, orijinde tanımlı olmayan açı alanı için kullanacağız.
+@eq:green-annulus gereğince, halka üzerinde $\operatorname{curl} \mathbf{F} = 0$ ise iki çember üzerindeki eğrisel integraller eşittir. Vektör alanının iç çemberin içinde tanımlı olması gerekmez. Bunu bir sonraki kısımda, orijinde tanımlı olmayan açı alanı için kullanacağız.
 
 ::: pitfall pit:green-hole-orientation (İç sınır saat yönünde ilerler)
 Delikli bir bölgede, bütün sınır eğrilerini saat yönünün tersine dolanmak sık yapılan bir hatadır. O zaman dairesel halka formülü $\int_{C_2} + \int_{C_1}$ biçiminde olurdu ve bu, $\mathbf{F} = (-y, x)$ için bile bozulur: çift katlı integral $2 \operatorname{area}(A) = 6\pi$ iken $\int_{C_2} + \int_{C_1} = 8\pi + 2\pi = 10\pi$ olur. İç çember saat yönünde alınırsa $8\pi - 2\pi = 6\pi$ buluruz.

@@ -1,12 +1,12 @@
 ---
 title: Kedi dönüşümü
 source: content/N10-dynamical-systems/04-structural-stability/03-sst-cat-map.md
-source_hash: "aa767845"
+source_hash: "2e1149aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:sst-persistence kısmındaki dönüşümlerin sonlu sayıda periyodik noktası vardır ve kararlılıkları bu noktalar hakkında bir ifadedir. Sonsuz sayıda periyodik noktası olan ve bu noktaların hepsi hiperbolik olup yoğun bir küme oluşturan bir dönüşüm de kararlı olabilir. İlk örnek, simidin doğrusal bir dönüşümüdür: her noktada bir yönde uzatır, başka bir yönde kısaltır. Arnold ve Avez onun etkisini bir kedi resmi üzerinde çizdiler ve dönüşüm o zamandan beri kedi dönüşümü diye anılır.
+Sonsuz sayıda periyodik noktası olan ve bu noktaların hepsi hiperbolik olup yoğun bir küme oluşturan bir dönüşüm de kararlı olabilir. İlk örnek, simidin doğrusal bir dönüşümüdür: her noktada bir yönde uzatır, başka bir yönde kısaltır.
 
 ## Simidin doğrusal bir dönüşümü
 
@@ -19,7 +19,7 @@ $$ A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} , \qquad A^{-1} = \begin{pma
 
 $\det A = \pm 1$ olduğundan $A^{-1}$ matrisinin elemanları da tam sayıdır, bu yüzden $f_A$, simidin bir difeomorfizmasıdır ve tersi $f_{A^{-1}}$'dir. Yükseltmesi $A$ doğrusal dönüşümüdür ve her noktadaki türevi $A$'dır. Kedi dönüşümü için iz $3$, determinant $1$'dir, dolayısıyla özdeğerler şunlardır:
 $$ \lambda = \frac{3 + \sqrt5}{2} = 2.618 , \qquad \lambda^{-1} = \frac{3 - \sqrt5}{2} = 0.382 , $$
-özvektörler de $s = (\sqrt5 - 1)/2 = 0.618$ olmak üzere $e_u = (1, s)$ ve $e_s = (1, -1/s)$'dir. Yani her nokta, türevin $e_u$'yu $\lambda$ kadar genişletmesi ve $e_s$'yi $\lambda^{-1}$ kadar daraltması anlamında hiperboliktir. @fig:sst-cat-map içindeki resim, $A$'nın kare üzerinde nasıl etki ettiğini gösterir: $A$, kareyi bir kayma ile alanı $1$ olan bir paralelkenara dönüştürür, yapıştırma da bu paralelkenarı parçalara ayırıp yerine koyar.
+özvektörler de $s = (\sqrt5 - 1)/2 = 0.618$ olmak üzere $e_u = (1, s)$ ve $e_s = (1, -1/s)$'dir. Yani her nokta, türevin $e_u$'yu $\lambda$ kadar genişletmesi ve $e_s$'yi $\lambda^{-1}$ kadar daraltması anlamında hiperboliktir. @fig:sst-cat-map içindeki resim, $A$'nın kare üzerinde nasıl etki ettiğini gösterir.
 
 ::: figure fig:sst-cat-map {fig=n10-sst-cat-map panels=2 width=1.0}
 Kedi dönüşümü. (a) Birim kare (gri) ve $A$ altındaki görüntüsü, köşeleri $(0, 0)$, $(2, 1)$, $(3, 2)$ ve $(1, 1)$ olan paralelkenar. (b) $x = 1$, $x = 2$ ve $y = 1$ doğruları paralelkenarı dört parçaya keser. Bu parçalar tam sayı vektörleriyle geri kaydırılınca kareyi yeniden döşer. Bu, $T^2$ üzerinde $f_A$'dır.
@@ -27,7 +27,7 @@ Kedi dönüşümü. (a) Birim kare (gri) ve $A$ altındaki görüntüsü, köşe
 
 ## Periyodik noktalar
 
-$f_A$'nın bir periyodik noktası, $\mathbb{Z}^2$ modülünde $A^k x \equiv x$ denkleminin bir çözümüdür. Çözümleri saymak kafesler hakkında bir sorudur.
+$f_A$'nın bir periyodik noktası, $\mathbb{Z}^2$ modülünde $A^k x \equiv x$ denkleminin bir çözümüdür.
 
 ::: lemma lem:sst-lattice-count (Determinantla sayma)
 $B$, $\det B \ne 0$ olan $2 \times 2$ tam sayı matrisi olsun. $Bx \in \mathbb{Z}^2$ koşulunu sağlayan $x \in T^2$ noktalarının sayısı $|\det B|$'dir.
@@ -51,9 +51,9 @@ $x = (a/N, b/N)$ olsun; burada $a, b$ tam sayı ve $N \ge 1$'dir. $T^2$'nin $(i/
 @lem:sst-lattice-count, $B = A^k - I$ ile uygulanırsa $f_A^k$'nın sabit noktalarının sayısı $|\det(A^k - I)| = |(\lambda^k - 1)(\lambda^{-k} - 1)| = \lambda^k + \lambda^{-k} - 2$ olur. $A^k$'nın izi $t_k = \lambda^k + \lambda^{-k}$, $t_0 = 2$, $t_1 = 3$ ve $t_{k+1} = 3t_k - t_{k-1}$ eşitliklerini sağlar, çünkü $\lambda$ ve $\lambda^{-1}$ sayıları $z^2 = 3z - 1$ denkleminin kökleridir. Bundan $t_k = 3, 7, 18, 47, 123$ bulunur. $f_A^k$'nın türevi hiperbolik olan $A^k$ matrisidir.
 :::
 
-$k = 1$ için tek sabit nokta $0$'dır. $k = 2$ için asal periyodu $2$ olan dört nokta iki yörünge oluşturur (@exr:sst-cat-period-two). Sayı $\lambda^k$ gibi büyür. Dolayısıyla $f_A$'nın büyük periyotlu periyodik noktalarının sayısı üstel olarak büyür; @thm:sst-interval teoremindeki dönüşümlerde durum bunun tersidir.
+$k = 1$ için tek sabit nokta $0$'dır. $k = 2$ için asal periyodu $2$ olan dört nokta iki yörünge oluşturur (@exr:sst-cat-period-two).
 
-$G_N$ ızgarası simidin sonlu bir resmidir. $N \times N$ piksellik sayısal bir görüntü $f_A$ ile hareket ettirilince karışır ve $f_A$'nın $G_N$ üzerindeki periyodundan, yani $N$ modülünde $A^k \equiv I$ olan en küçük $k$ değerinden sonra geri döner. $A$ matrisi, $M = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$ matrisinin karesidir ve $M$'nin kuvvetleri şunlardır:
+$N \times N$ piksellik sayısal bir görüntü $f_A$ ile hareket ettirilince karışır ve $f_A$'nın $G_N$ üzerindeki periyodundan, yani $N$ modülünde $A^k \equiv I$ olan en küçük $k$ değerinden sonra geri döner. $A$ matrisi, $M = \left(\begin{smallmatrix} 1 & 1 \\ 1 & 0 \end{smallmatrix}\right)$ matrisinin karesidir ve $M$'nin kuvvetleri şunlardır:
 $$ M^k = \begin{pmatrix} F_{k+1} & F_k \\ F_k & F_{k-1} \end{pmatrix} $$
 Burada $F_0 = 0$, $F_1 = 1$, $F_{k+1} = F_k + F_{k-1}$ Fibonacci sayılarıdır. Dolayısıyla $N$ modülünde $M^k \equiv I$ olur ancak ve ancak $F_k \equiv 0$ ve $F_{k+1} \equiv 1$ ise; $M$'nin $N$ modülündeki mertebesi de Fibonacci sayılarının $N$ modülündeki periyodu $\pi(N)$, yani Pisano periyodudur. $A = M^2$'nin mertebesi, $\pi(N)$ çiftse $\pi(N)/2$, değilse $\pi(N)$'dir. @alg:sst-cat-period algoritması ızgaradaki yörüngeleri izler; sonuç @fig:sst-cat-periods içindeki resimde çizilmiştir.
 
@@ -111,7 +111,7 @@ $0$'ın kararlı ve kararsız kümeleri yoğun bir nokta kümesinde birbirini ke
 
 ## Yapısal kararlılık
 
-Bölüm 2'deki Hartman-Grobman teoreminin ispatı, $\mathbb{R}^n$'nin hiperbolik bir $A$ doğrusal dönüşümünü, $F$ sınırlı ve Lipschitz sabiti küçük olmak üzere $A + F$ pertürbasyonuyla karşılaştırmıştı. $f_A$'ya yakın bir simit dönüşümünün yükseltmesi tam da bu biçimdedir ve bu $F$ periyodiktir. Aynı büzülme eşlenikliği kurar ve o da periyodiktir.
+Bölüm 2'deki Hartman-Grobman teoreminin ispatı, $\mathbb{R}^n$'nin hiperbolik bir $A$ doğrusal dönüşümünü, $F$ sınırlı ve Lipschitz sabiti küçük olmak üzere $A + F$ pertürbasyonuyla karşılaştırmıştı. $f_A$'ya yakın bir simit dönüşümünün yükseltmesi, $F$ periyodik olmak üzere bu biçimdedir ve aynı büzülme periyodik bir eşleniklik kurar.
 
 ::: theorem thm:sst-cat-map (Kedi dönüşümü yapısal kararlıdır)
 Her hiperbolik tor otomorfizması $f_A$ yapısal kararlıdır. Daha açık söylersek, şu özelliği taşıyan bir $\varepsilon > 0$ vardır: $T^2$'nin $d_1(f_A, g) < \varepsilon$ koşulunu sağlayan her $C^1$ difeomorfizması $g$, $T^2$'nin $h \circ g = f_A \circ h$ eşitliğini sağlayan bir $h$ homeomorfizmasıyla $f_A$'ya eşleniktir. $h$ eşlenikliğinin yükseltmesi, $u$ sınırlı ve periyodik olmak üzere $I + u$ biçimindedir.
@@ -125,9 +125,9 @@ $P \subseteq C_b$, $C_b$ içindeki periyodik dönüşümlerin kümesi olsun; bu 
 Aynı biçimde, $f = A$ ve $g = G$ için @lem:hgr-unique, $v$ periyodik olmak üzere $K \circ A = G \circ K$ eşitliğini sağlayan bir $K = I + v$ verir. $H \circ K = I + v + u \circ K$ bileşkesi, $I$ artı sınırlı bir dönüşümdür ve $H \circ K \circ A = H \circ G \circ K = A \circ H \circ K$ olur. Birim dönüşüm de bu denklemi sağlar. Dolayısıyla, iki pertürbasyon da $0$ iken @lem:hgr-unique lemmasındaki teklikten $H \circ K = I$ bulunur. Aynı şekilde $K \circ H \circ G = K \circ A \circ H = G \circ K \circ H$ olur ve iki pertürbasyon da $\Phi$ iken teklik $K \circ H = I$ verir. Böylece $h$, $T^2$'nin, tersi $K$ tarafından tanımlanan bir homeomorfizmasıdır.
 :::
 
-Eşleniklik birim dönüşüme yakındır: $\kappa < 1$ büzülme sabiti olmak üzere $\lVert u \rVert_\infty \le \lVert T(0) \rVert_\infty / (1 - \kappa)$ olur ve $T(0)$ yalnızca $\Phi$'den kurulur, dolayısıyla $g \to f_A$ iken $u \to 0$. İspatta kedi dönüşümü hakkında, $A$'nın hiperbolikliğinden ve $A$ ile $A^{-1}$ matrislerinin elemanlarının tam sayı olmasından başka hiçbir şey kullanılmadı.
+Eşleniklik birim dönüşüme yakındır: $\kappa < 1$ büzülme sabiti olmak üzere $\lVert u \rVert_\infty \le \lVert T(0) \rVert_\infty / (1 - \kappa)$ olur ve $T(0)$ yalnızca $\Phi$'den kurulur, dolayısıyla $g \to f_A$ iken $u \to 0$.
 
-Birim dönüşüme yakın bir eşleniklik tektir; bunun nedeni ayrıca ele almaya değer. Simidin farklı noktaları, kedi dönüşümü tarafından ileri ya da geri zamanda birbirinden uzaklaştırılır.
+Birim dönüşüme yakın bir eşleniklik tektir, çünkü kedi dönüşümü simidin farklı noktalarını ileri ya da geri zamanda birbirinden uzaklaştırır.
 
 ::: definition def:sst-expansive (Ekspansif dönüşüm)
 Kompakt bir $X$ metrik uzayının bir $f$ homeomorfizması için, $X$'in $x \ne y$ olan her iki noktası için $d(f^n(x), f^n(y)) > c$ koşulunu sağlayan bir $n \in \mathbb{Z}$ bulunacak biçimde bir $c > 0$ varsa $f$'ye **ekspansif dönüşüm** (expansive map) denir. $c$ sayısı $f$'nin bir ekspansiflik sabitidir.

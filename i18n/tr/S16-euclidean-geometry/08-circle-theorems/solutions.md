@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/S16-euclidean-geometry/08-circle-theorems/solutions.md
-source_hash: "f5c52d4a"
+source_hash: "05a2a167"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ $ACD$ ve $BDC$ üçgenlerinin ortak kenarı $CD$'dir, $\angle ACD = \angle BDC$ 
 :::
 
 ::: solution exr:cir-tangent-angle
-@thm:cir-equal-tangents (c) ile $OP$ doğrusu $AB$'nin orta dikmesidir. Bu doğru $AB$'yi $Y$ orta noktasında kessin. $OAP$ dik üçgeninde $O$ ve $P$'deki açılar dardır, bu yüzden $A$'dan inen dikmenin ayağı $Y$, $O$ ile $P$ arasındadır. (Değilse $AYO$ ve $AYP$ üçgenlerinden birinin $90^\circ$ ya da daha büyük iki açısı olurdu, bu da @cor:pll-one-obtuse ile çelişir.) $Y$, $A$ ile $B$ arasında olduğundan hem $\angle AOB$ hem $\angle APB$ açısının içindedir, bu yüzden
+@thm:cir-equal-tangents (c) ile $OP$ doğrusu $AB$'nin orta dikmesidir. Bu doğru $AB$'yi $Y$ orta noktasında kessin. $OAP$ dik üçgeninde $O$ ve $P$'deki açılar dardır, bu yüzden $A$'dan inen dikmenin ayağı $Y$, $O$ ile $P$ arasındadır. Öyle olmasaydı $AYO$ ve $AYP$ üçgenlerinden birinin $90^\circ$ ya da daha büyük iki açısı olurdu, bu da @cor:pll-one-obtuse ile çelişir. $Y$, $A$ ile $B$ arasında olduğundan hem $\angle AOB$ hem $\angle APB$ açısının içindedir, bu yüzden
 $$\angle AOB + \angle APB = (\angle AOY + \angle YOB) + (\angle APY + \angle YPB).$$
 $OAP$ ve $OBP$ dik üçgenlerinde dar açıların toplamı $90^\circ$'dir (@cor:pll-angle-facts), yani $\angle AOP + \angle APO = 90^\circ$ ve $\angle BOP + \angle BPO = 90^\circ$. Toplam $180^\circ$ olur.
 

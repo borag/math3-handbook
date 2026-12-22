@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/11-change-of-variables/exercises.md
-source_hash: "a77f3570"
+source_hash: "185586dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -115,4 +115,4 @@ Bu alıştırma @thm:change-of-variables ispatını tamamlar. Jacobi determinant
 - $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ dönüşümünün Jacobi determinantı hiçbir yerde 0 değildir ama dönüşüm birebir değildir. Teoremin hangi varsayımını bozar? Bunu yok sayarsanız formülde ne ters gider?
 - $\mathbb{R}^{20}$ içindeki birim yuvar, çevresindeki küpün on milyonda birinden azını doldurur. Bunun, 20 parametrelik bir uzayı rastgele noktalarla tarayan bir bilgisayar için ne anlama geldiğini konuşun.
 - $dA = r \, dr \, d\theta$ ifadesindeki $r$ çarpanını, yalnızca Kartezyen koordinatları bilen birine, bir kutupsal dikdörtgen çizerek öğretin.
-- Küçük proje: bir elipsin alanını, bir yuvarın hacmini ve bir daire üzerinde $e^{-x^2 - y^2}$ integralini Monte Carlo ile hesaplayan bir program yazın ve sonuçları bu bölümdeki kesin değerlerin yanında gösterin.
+- Küçük proje: bir elipsin alanını, bir yuvarın hacmini ve bir daire üzerinde $e^{-x^2 - y^2}$ integralini Monte Carlo ile hesaplayan bir program yazın. Sonuçları bu bölümdeki kesin değerlerin yanında gösterin.

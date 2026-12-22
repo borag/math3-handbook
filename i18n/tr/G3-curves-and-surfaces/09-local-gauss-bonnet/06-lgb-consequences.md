@@ -1,7 +1,7 @@
 ---
 title: Sonuçlar
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/06-lgb-consequences.md
-source_hash: "3106c135"
+source_hash: "7057c9ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $S$, her noktasında $K \le 0$ olan yönlendirilmiş bir yüzey olsun. O zaman $
 $P$, dış açıları $\theta_1$ ve $\theta_2$ olan, ikisi de $(-\pi, \pi)$ içinde bulunan, iki köşeli bir jeodezik çokgen olsun. Kenarlarda $\kappa_g = 0$ olduğundan @thm:lgb-gauss-bonnet şunu verir:
 $$ \iint_P K\,dA = 2\pi - \theta_1 - \theta_2 > 0 , $$
 ama $P$ üzerinde $K \le 0$ olduğundan integral en çok $0$'dır.
+:::
+
+::: lean prop:lgb-no-digon
 :::
 
 @fig:lgb-digon içindeki resim bu karşıtlığı gösteriyor. Önerme, $K \le 0$ olan yerde bir noktadan çıkan iki jeodeziğin bir daha asla buluşmadığını söylemez. Silindirde, bir noktadan geçen düşey doğru ve bir helis, helis bir kez dolandıktan sonra yeniden buluşur (@exr:lgb-cylinder-geodesics). Ama iki yay basit bir bölgeyi sınırlamaz: oluşturdukları eğri silindirin çevresini dolanır.
@@ -55,7 +58,7 @@ $$ K(\mathbf{p}) = \lim_{n \to \infty} \frac{\Delta_n}{A(R_n)} . $$ {#eq:lgb-sma
 $m_n$ ve $M_n$, kompakt olan $R_n$ üzerinde $K$'nin en küçük ve en büyük değeri olsun. O zaman $m_n A(R_n) \le \iint_{R_n} K\,dA \le M_n A(R_n)$ olur ve $K$ sürekli olduğundan $m_n$ ve $M_n$, $K(\mathbf{p})$'ye yakınsar. Bölgeler $\mathbf{p}$ çevresindeki bir haritanın gitgide küçülen parçalarında yer aldığından alanlar $0$'a yakınsar. Böylece büyük $n$ için integral $(-\pi, \pi)$ içinde kalır. @thm:lgb-holonomy gereğince integral $\Delta_n$'den $2\pi$'nin bir katı kadar farklıdır ve ikisi de $(-\pi, \pi]$ içinde olduğundan eşittirler. O zaman $m_n \le \Delta_n/A(R_n) \le M_n$ olur ve limit buradan çıkar.
 :::
 
-Paralel taşıma yalnızca birinci temel forma bağlıdır, bu yüzden bu, $K$'nin içsel olduğunun bir ispatı daha olur. Eğriliğin daha yüksek boyutlarda tanımlanma yolu da budur: Riemann geometrisinde (G8) bir noktadaki eğrilik, her doğrultu düzlemi için paralel taşımanın küçük döngüler boyunca, birim alan başına dönüşüdür.
+Paralel taşıma yalnızca birinci temel forma bağlıdır, bu yüzden bu, $K$'nin içsel olduğunun bir ispatı daha olur. Eğriliğin daha yüksek boyutlarda tanımlanma yolu da budur. Riemann geometrisinde (G8) bir noktadaki eğrilik, her doğrultu düzlemi için paralel taşımanın küçük döngüler boyunca, birim alan başına dönüşüdür.
 
 @fig:lgb-small-loop içindeki resim, @sec:lgb-holonomy kısmındaki simit üzerinde limiti gösteriyor. $(u, v)$ düzleminde üç nokta çevresindeki $\rho$ yarıçaplı çemberler için program, çemberin görüntüsü boyunca bir paralel alanın dönüşünü bulur ve alana böler. Burada $E = (2 + \cos v)^2$, $F = 0$ ve $G = 1$ olduğundan @eq:lgb-ab $a = \sin v$ ve $b = 0$ verir. @eq:lgb-frame-derivative gereğince bir paralel alan için $\psi' = -u'\sin v$ olur ve program bu denklemi çember boyunca çözer. Değerler @alg:lgb-holonomy algoritmasının değerleriyle uyuşur. $\rho \to 0$ iken oranlar, üç merkezdeki $K = \cos v/(2 + \cos v)$ değerlerine gider. Birim kürede oran her kalot için hemen $1$'dir, çünkü orada $\iint K\,dA$ alandır.
 

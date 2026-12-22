@@ -1,14 +1,14 @@
 ---
 title: Kuadratik formlar
 source: content/N2-multivariable-calculus/07-extrema/02-ext-quadratic.md
-source_hash: "49a8f351"
+source_hash: "9c804db9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir $\mathbf{a}$ kritik noktasının yakınında ikinci mertebeden Taylor formülü (@thm:taylor-second-order-rn) şunu verir:
 $$ f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + \tfrac12 \, \mathbf{h}^{\mathsf T} H_f(\mathbf{a}) \, \mathbf{h} + o(\lVert \mathbf{h} \rVert^2) , $$ {#eq:ext-taylor-critical}
-çünkü $\nabla f(\mathbf{a}) \cdot \mathbf{h}$ doğrusal terimi sıfırdır. Bu yüzden küçük $\mathbf{h}$ için $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ farkının işareti önce $\mathbf{h}^{\mathsf T} H \mathbf{h}$ kuadratik formunun işaretine bağlıdır. Bu kısım, bir kuadratik formun işaretlerinin A1'deki gibi nasıl bulunduğunu hatırlatır ve analizden bir olgu ekler.
+çünkü $\nabla f(\mathbf{a}) \cdot \mathbf{h}$ doğrusal terimi sıfırdır. Bu yüzden küçük $\mathbf{h}$ için $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ farkının işareti önce $\mathbf{h}^{\mathsf T} H \mathbf{h}$ kuadratik formunun işaretine bağlıdır.
 
 ## Dört tür
 
@@ -20,7 +20,7 @@ Yani $A$'nın türünü özdeğerlerin işaretleri belirler. Bütün $\lambda_i 
 
 ## Düzgün bir sınır
 
-Tek değişkende $f''(a) > 0$ tek bir pozitif sayıdır. $\mathbb{R}^n$ içinde form her yönde pozitiftir ve bütün yönler için aynı anda geçerli bir sınıra ihtiyacımız vardır. Bu sınırı kompaktlık verir.
+Tek değişkende $f''(a) > 0$ tek bir pozitif sayıdır. $\mathbb{R}^n$ içinde ise bütün yönler için aynı anda geçerli bir sınıra ihtiyacımız vardır ve bu sınırı kompaktlık verir.
 
 ::: lemma lem:ext-definite-bound (Pozitif tanımlı bir form alttan sınırlıdır)
 $A$, simetrik ve pozitif tanımlı bir $n \times n$ matris olsun. O zaman öyle bir $m > 0$ vardır ki

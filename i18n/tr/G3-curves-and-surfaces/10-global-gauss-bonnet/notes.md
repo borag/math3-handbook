@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/notes.md
-source_hash: "b5d98e01"
+source_hash: "798ab39e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 
 Bölümün en eski sonucu, dışbükey bir çokyüzlünün açı eksikliklerinin toplamının sekiz dik açıya, yani bizim birimlerimizle $4\pi$'ye eşit olduğunu söyleyen Descartes teoremidir (@thm:ggb-descartes). Bu teorem, 1630 dolaylarından kalma, katıların elemanları hakkındaki kısa bir el yazmasında yer alır. El yazması kaybolmuştur. Leibniz'in 1676'da Paris'te çıkardığı bir kopyadan bilinir. Bu kopya on dokuzuncu yüzyılda bulunmuş ve basılmıştır. Federico'nun kitabında metin, bir çeviri ve bir yorum vardır [@federico1982]. Descartes'ta ayrıca köşelerin, yüzlerin ve düzlem açıların sayıları arasında bir bağıntı da vardır. Bu bağıntı özenle okunursa $V - E + F = 2$ verir. Descartes ayrıtlara ad vermemiş ve formülü bu biçimde yazmamıştır.
 
-Euler, $V - E + F = 2$ formülünü 1750'de Goldbach'a yazdığı bir mektupta ileri sürdü ve Elementa doctrinae solidorum adlı yapıtında yayımladı [@euler1758]. Ayrıtlar onun kendi buluşudur: onlara acies der ve onları ilk sayan odur. Aynı ciltteki ikinci bir makale, formülü çokyüzlünün köşelerini birer birer keserek ispatlamaya çalışır ve bu ispatta boşluklar vardır. İlk tam ispatı Legendre, Éléments de géométrie adlı kitabında verdi [@legendre1794]. Legendre çokyüzlüyü iç bir noktadan küreye izdüşürür ve küresel çokgenlerin alanlarını toplar, tıpkı @thm:ggb-euler-polyhedra içinde yapıldığı gibi. Richeson'ın kitabı formülün ve onun pek çok ispatının uzun hikâyesini anlatır [@richeson2008].
+Euler, $V - E + F = 2$ formülünü 1750'de Goldbach'a yazdığı bir mektupta ileri sürdü ve Elementa doctrinae solidorum adlı yapıtında yayımladı [@euler1758]. Ayrıtlar onun kendi buluşudur: onlara acies der ve onları ilk sayan odur. Aynı ciltteki ikinci bir makale, formülü çokyüzlünün köşelerini birer birer keserek ispatlamaya çalışır ve bu ispatta boşluklar vardır. İlk tam ispatı Legendre, Éléments de géométrie adlı kitabında verdi [@legendre1794]. Legendre çokyüzlüyü iç bir noktadan küreye izdüşürür ve küresel çokgenlerin alanlarını toplar, tıpkı @thm:ggb-euler-polyhedra içinde yapıldığı gibi.
 
-Gauss 1827'de bir jeodezik üçgenin açılarının toplamının $\pi$ artı integral eğriliğine eşit olduğunu ispatladı. Bonnet, 1848 tarihli yüzeylerin genel teorisi üzerine yazdığı makalede, bir yüzey üzerindeki eğrinin jeodezik eğriliğini tanıttı ve teoremi daire tipindeki her bölgeye genişletti [@bonnet1848]. Bu, önceki bölümdeki yerel teoremdir. Kompakt bir yüzey için olan biçim, yani @thm:ggb-gauss-bonnet, bir yüzeyin Euler karakteristiğini gerektirir ve yüzyılın ilerleyen yıllarında ortaya çıktı.
+Gauss 1827'de bir jeodezik üçgenin açılarının toplamının $\pi$ artı integral eğriliğine eşit olduğunu ispatladı. Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde bir yüzey üzerindeki eğrinin jeodezik eğriliğini tanıttı. Teoremi daire tipindeki her bölgeye genişletti [@bonnet1848]. Bu, önceki bölümdeki yerel teoremdir. Kompakt bir yüzey için olan biçim, yani @thm:ggb-gauss-bonnet, bir yüzeyin Euler karakteristiğini gerektirir ve yüzyılın ilerleyen yıllarında ortaya çıktı.
 
 Möbius 1863'te, uzaydaki her kapalı yönlendirilebilir yüzeyin, onun temel ilişki dediği bir ilişkiyle, kulplu bir küreye bağlı olduğunu gösterdi [@mobius1863]. Sınıflandırmanın bugünkü ölçütlere uyan ispatları üçgenlemeleri kullanır. Radó 1925'te her yüzeyin bir üçgenlemesi olduğunu ispatladı [@rado1925].
 
@@ -20,7 +20,7 @@ Poincaré, diferansiyel denklemlerle tanımlanan eğriler üzerine yazdığı ma
 
 ## Buradan nereye
 
-G5 cildi (Cebirsel Topoloji), kompakt bir yüzeyin Euler karakteristiğinin pürüzsüz yapıya bağlı olmadığını ispatlar, onu her sonlu hücre kompleksi için tanımlar ve bu bölümün yalnızca ifade ettiği kompakt yüzeylerin sınıflandırmasını ispatlar. G8 cildi (Riemann Geometrisi), Gauss-Bonnet teoremini yalnızca $\mathbb{R}^3$ içindeki yüzeyler için değil, herhangi bir Riemann metriği olan kompakt yüzeyler için ispatlar ve onu karşılaştırma teoremlerinde kullanır. G11 cildi (Karakteristik Sınıflar), Chern ile Gauss ve Bonnet'nin teoremini ispatlar: çift boyutlu, kompakt, yönlendirilmiş bir Riemann manifoldunda, eğrilikteki bir polinomun integrali Euler karakteristiğinin bir katıdır. D1 cildinin Bölüm 13'ü Euler formülünü düzlem çizgeleri için ispatlar. D3 cildinin Bölüm 12'si ise bir çizgenin cinsini tanımlamak için bir yüzeyin Euler karakteristiğini kullanır. Geometri işlemede, @sec:ggb-discrete kısmındaki ayrık teorem, bir ağın kapalı olduğunu kontrol etmek ve cinsini bulmak için kullanılır.
+G5 cildi (Cebirsel Topoloji), kompakt bir yüzeyin Euler karakteristiğinin pürüzsüz yapıya bağlı olmadığını ispatlar ve onu her sonlu hücre kompleksi için tanımlar. Ayrıca bu bölümün yalnızca ifade ettiği kompakt yüzeylerin sınıflandırmasını ispatlar. G8 cildi (Riemann Geometrisi), Gauss-Bonnet teoremini yalnızca $\mathbb{R}^3$ içindeki yüzeyler için değil, herhangi bir Riemann metriği olan kompakt yüzeyler için ispatlar ve onu karşılaştırma teoremlerinde kullanır. G11 cildi (Karakteristik Sınıflar), Chern ile Gauss ve Bonnet'nin teoremini ispatlar. Çift boyutlu, kompakt, yönlendirilmiş bir Riemann manifoldunda, eğrilikteki bir polinomun integrali Euler karakteristiğinin bir katıdır. D1 cildinin Bölüm 13'ü Euler formülünü düzlem çizgeleri için ispatlar. D3 cildinin Bölüm 12'si ise bir çizgenin cinsini tanımlamak için bir yüzeyin Euler karakteristiğini kullanır. Geometri işlemede, @sec:ggb-discrete kısmındaki ayrık teorem, bir ağın kapalı olduğunu kontrol etmek ve cinsini bulmak için kullanılır.
 
 ## Başka kitaplar
 

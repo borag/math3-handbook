@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/N10-dynamical-systems/04-structural-stability/notes.md
-source_hash: "aaa32e81"
+source_hash: "5ab0ab94"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Andronov ve Pontryagin, yapısal kararlılığı 1937'de “kaba sistemler” adıyla ortaya koydu [@andronov1937]. Andronov radyo mühendisliğindeki osilatörler üzerinde çalışıyordu ve faz portrelerine bir fizikçinin güvenebileceği modelleri istiyordu. Notları, bir daire üzerindeki akış için koşulları belirtiyordu: hiperbolik denge noktaları ve çevrimler olacak, eyerden eyere giden hiçbir yörünge olmayacaktı. Peixoto teoremi kompakt yönlendirilebilir yüzeyler üzerinde, kararlı alanların yoğunluğuyla birlikte 1962'de ispatladı [@peixoto1962]; @thm:sst-peixoto teoreminin içeriği budur.
+Andronov ve Pontryagin, yapısal kararlılığı 1937'de “kaba sistemler” adıyla ortaya koydu [@andronov1937]. Andronov radyo mühendisliğindeki osilatörler üzerinde çalışıyordu ve faz portrelerine bir fizikçinin güvenebileceği modelleri istiyordu. Peixoto teoremi kompakt yönlendirilebilir yüzeyler üzerinde, kararlı alanların yoğunluğuyla birlikte 1962'de ispatladı [@peixoto1962]; @thm:sst-peixoto teoreminin içeriği budur.
 
 Smale başlangıçta, yüzeylerde olduğu gibi, Morse-Smale sistemlerinin her boyutta yoğun olacağını umuyordu. Onun at nalı, kararlı bir difeomorfizmanın sonsuz sayıda periyodik noktası olabileceğini gösterdi. Kedi dönüşümü ise periyodik noktaları yoğun olan kararlı bir örnek verdi. Anosov 1967'de, her noktada hiperbolik olan her difeomorfizmanın ve akışın yapısal kararlı olduğunu ve negatif eğrilikteki jeodezik akışların bu türden olduğunu ispatladı [@anosov1967]. Arnold ve Avez, bir kedi resmiyle tor otomorfizmasını standart örnek hâline getirdi [@arnoldavez1968]. Smale'in 1967 tarihli tarama makalesi [@smale1967] hiperbolik dinamiğin programını belirledi. Palis ve Smale 1970'te Morse-Smale sistemlerinin kararlılığını ispatladı [@palis1970], Shub ise 1969'da genişleyen dönüşümlerin kararlı olduğunu ispatladı [@shub1969].
 

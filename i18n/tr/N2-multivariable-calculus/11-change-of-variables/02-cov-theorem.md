@@ -1,7 +1,7 @@
 ---
 title: Değişken değiştirme teoremi
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "552d7275"
+source_hash: "aa1d306a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Yukarıdaki ispat, yalnızca taslağını verdiğimiz bir nokta dışında tamd�
 
 ## Önemi olmayan kenarlar
 
-Kutupsal koordinatlar $[0, R] \times [0, 2\pi]$ dikdörtgenini yarıçapı $R$ olan daireye götürür, ama bu dönüşüm bir difeomorfizma değildir: $r = 0$ kenarının tamamı orijine gider ve $\theta = 0$ ile $\theta = 2\pi$ kenarları aynı doğru parçasına gider. Bu kötü noktalar dikdörtgenin kenarında, içeriği sıfır olan bir kümede yer alır ve zarar vermez.
+Kutupsal koordinatlar $[0, R] \times [0, 2\pi]$ dikdörtgenini yarıçapı $R$ olan daireye götürür, ama bu dönüşüm bir difeomorfizma değildir. $r = 0$ kenarının tamamı orijine gider ve $\theta = 0$ ile $\theta = 2\pi$ kenarları aynı doğru parçasına gider. Bu kötü noktalar dikdörtgenin kenarında, içeriği sıfır olan bir kümede yer alır ve zarar vermez.
 
 ::: corollary cor:cov-boundary (Kötü kenarlı değişken değiştirme)
 $U \subseteq \mathbb{R}^n$ açık, $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ $C^1$ sınıfından ve $D \subseteq U$ kompakt ve Jordan ölçülebilir olsun. $\boldsymbol{\Phi}$'nin $D$'nin içi üzerinde birebir olduğunu ve orada $\det J_{\boldsymbol{\Phi}} \ne 0$ olduğunu varsayalım. O zaman $\boldsymbol{\Phi}(D)$ Jordan ölçülebilirdir ve $\boldsymbol{\Phi}(D)$ üzerinde sürekli her $f$ için @eq:cov-formula geçerlidir.

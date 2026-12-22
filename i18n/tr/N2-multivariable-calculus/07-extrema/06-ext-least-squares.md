@@ -1,12 +1,12 @@
 ---
 title: En küçük kareler
 source: content/N2-multivariable-calculus/07-extrema/06-ext-least-squares.md
-source_hash: "1866b0ba"
+source_hash: "97190772"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A1, denklem sayısı bilinmeyen sayısından fazla olan $A\mathbf{x} = \mathbf{b}$ sistemini en küçük kareler anlamında çözdü (@def:least-squares-solution). Bir en küçük kareler çözümü $\lVert A\mathbf{x} - \mathbf{b} \rVert$ hatasını olabildiğince küçük yapar. A1 bunu ortogonal izdüşümlerle buldu ve $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ normal denklemlerine ulaştı (@thm:normal-equations). Burada aynı denklemleri kalkülüsle buluruz: $n$ değişkenli bir fonksiyonun kritik noktaları olarak.
+A1, denklem sayısı bilinmeyen sayısından fazla olan $A\mathbf{x} = \mathbf{b}$ sistemini en küçük kareler anlamında çözdü (@def:least-squares-solution): bir en küçük kareler çözümü $\lVert A\mathbf{x} - \mathbf{b} \rVert$ hatasını olabildiğince küçük yapar. A1 bunu ortogonal izdüşümlerle buldu ve $A^{\mathsf T}A\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b}$ normal denklemlerine ulaştı (@thm:normal-equations). Burada kalkülüs aynı denklemleri yeniden bulur: $n$ değişkenli bir fonksiyonun kritik noktaları olarak.
 
 ## Fonksiyon olarak hata
 
@@ -35,7 +35,7 @@ Yani $\hat{\mathbf{x}}$ bir global minimum noktasıdır. Tersine, $E$'nin $\math
 ::: lean prop:least-squares-minimum
 :::
 
-İspat ikinci türev testini kullanmaz. İkinci dereceden bir polinom için Taylor formülü kesindir ve @eq:ext-lsq-expansion bütün fonksiyonu bir kerede gösterir. $2A^{\mathsf T}A$ Hesse matrisi her $A$ için pozitif yarı tanımlıdır. @sec:ext-convex kısmının diliyle bu, $E$'nin dışbükey olduğu anlamına gelir ve her kritik noktanın neden bir global minimum olduğunu açıklar.
+İspat ikinci türev testini kullanmaz: ikinci dereceden bir polinom için Taylor formülü kesindir ve @eq:ext-lsq-expansion bütün fonksiyonu bir kerede gösterir. $2A^{\mathsf T}A$ pozitif yarı tanımlı olduğundan $E$ dışbükeydir ve @sec:ext-convex her kritik noktanın neden bir global minimum olduğunu açıklar.
 
 ## Bir düzlem uydurmak
 

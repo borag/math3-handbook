@@ -1,12 +1,12 @@
 ---
 title: Jeodezik üçgenler
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/04-lgb-triangles.md
-source_hash: "af61ef9e"
+source_hash: "e364affe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemde bir üçgenin açıları toplamı $\pi$'dir. Bir top üzerine büyük çemberlerin üç yayıyla bir üçgen çizerseniz toplam daha büyük olur: bir köşesi kuzey kutbunda, iki köşesi ekvatorda ve boylamları $90^\circ$ farklı olan üçgenin üç dik açısı vardır. Eyer biçimli bir yüzeyde toplam daha küçüktür. Yerel Gauss-Bonnet teoremi tam miktarı verir ve @fig:lgb-triangles içindeki resim üç durumu gösteriyor.
+Düzlemde bir üçgenin açıları toplamı $\pi$'dir. Bir top üzerine büyük çemberlerin üç yayıyla bir üçgen çizerseniz toplam daha büyük olur. Örneğin bir köşesi kuzey kutbunda, iki köşesi ekvatorda ve boylamları $90^\circ$ farklı olan üçgenin üç dik açısı vardır. Eyer biçimli bir yüzeyde toplam daha küçüktür. Yerel Gauss-Bonnet teoremi tam miktarı verir ve @fig:lgb-triangles içindeki resim üç durumu gösteriyor.
 
 ## Açılar toplamı
 
@@ -26,10 +26,13 @@ $$ \alpha_1 + \dots + \alpha_n = (n - 2)\pi + \iint_P K\,dA . $$ {#eq:lgb-angle-
 Kenarlarda $\kappa_g = 0$ olduğundan @thm:lgb-gauss-bonnet, $\iint_P K\,dA + \sum_{i=1}^{n} (\pi - \alpha_i) = 2\pi$ eşitliğini verir. $\alpha_i$'lerin toplamını yalnız bırakın.
 :::
 
+::: lean thm:lgb-angle-sum
+:::
+
 Demek ki farkın işaretini $K$'nin işareti belirler. $K > 0$ olan yerde bir jeodezik üçgenin açıları toplamı $\pi$'den büyük, $K < 0$ olan yerde küçüktür. $K = 0$ olan bir yüzeyde ise tam $\pi$'dir. Açılar ve eğrilik içsel olduğundan, arazide büyük üçgenlerin açılarını ölçen bir haritacı, araziden ayrılmadan üçgenlerin içindeki toplam eğriliği bulabilir.
 
 ::: figure fig:lgb-triangles {fig=g3-lgb-triangles width=1.0}
-Üç jeodezik üçgen. (a) Birim küre üzerinde, köşeleri kuzey kutbunda ve ekvatorun $0^\circ$ ile $70^\circ$ boylamlarında olan üçgen: açılar $70^\circ$, $90^\circ$ ve $90^\circ$'dir, toplam $180^\circ$'yi $70^\circ$ aşar; bu da $7\pi/18$ alanına eşittir. (b) Bir silindir üzerinde: kenarlar iki helis ve bir çemberdir, toplam $180^\circ$'dir. (c) Psödoküre üzerinde, @ex:lgb-pseudosphere-triangle içindeki üçgen: toplam $164.9^\circ$'dir ve $180^\circ$'den $0.264$ alanı kadar eksiktir.
+Üç jeodezik üçgen. (a) Birim küre üzerinde, köşeleri kuzey kutbunda ve ekvatorun $0^\circ$ ile $70^\circ$ boylamlarında olan üçgen. Açılar $70^\circ$, $90^\circ$ ve $90^\circ$'dir, toplam $180^\circ$'yi $70^\circ$ aşar; bu da $7\pi/18$ alanına eşittir. (b) Bir silindir üzerinde: kenarlar iki helis ve bir çemberdir, toplam $180^\circ$'dir. (c) Psödoküre üzerinde, @ex:lgb-pseudosphere-triangle içindeki üçgen: toplam $164.9^\circ$'dir ve $180^\circ$'den $0.264$ alanı kadar eksiktir.
 :::
 
 ::: example ex:lgb-cylinder-triangle (Silindir üzerinde bir üçgen)
@@ -49,7 +52,10 @@ $$ A(T) = r^2\,(\alpha + \beta + \gamma - \pi) . $$ {#eq:lgb-girard}
 @thm:lgb-angle-sum gereğince $\alpha + \beta + \gamma - \pi = \iint_T r^{-2}\,dA = A(T)/r^2$.
 :::
 
-$\alpha + \beta + \gamma - \pi$ sayısı, üçgenin [küresel fazlalık]{.idx} değeridir. Teoremin eğriliği hiç kullanmayan ikinci bir ispatı vardır ve @fig:lgb-girard içindeki resim bu ispatı gösteriyor. Bir $\mathbf{p}$ noktasından karşıt $-\mathbf{p}$ noktasına giden iki büyük yarım çember küreyi iki [küresel ikigen]{.idx}e ayırır. Köşelerindeki açısı $\alpha$ olan bir küresel ikigenin alanı $2\alpha r^2$'dir: $\mathbf{p}$'den geçen eksen etrafındaki bir dönme, küresel ikigenleri aynı açılı küresel ikigenlere taşır, bu yüzden bir küresel ikigenin alanı $\alpha$ ile orantılıdır ve $\alpha = \pi$ için küresel ikigen bir yarım küredir, alanı $2\pi r^2$'dir.
+::: lean thm:lgb-girard
+:::
+
+$\alpha + \beta + \gamma - \pi$ sayısı, üçgenin [küresel fazlalık]{.idx} değeridir. Teoremin eğriliği hiç kullanmayan ikinci bir ispatı vardır ve @fig:lgb-girard içindeki resim bu ispatı gösteriyor. Bir $\mathbf{p}$ noktasından karşıt $-\mathbf{p}$ noktasına giden iki büyük yarım çember küreyi iki [küresel ikigen]{.idx}e ayırır. Köşelerindeki açısı $\alpha$ olan bir küresel ikigenin alanı $2\alpha r^2$'dir. Gerçekten de $\mathbf{p}$'den geçen eksen etrafındaki bir dönme, küresel ikigenleri aynı açılı küresel ikigenlere taşır, bu yüzden bir küresel ikigenin alanı $\alpha$ ile orantılıdır. $\alpha = \pi$ için küresel ikigen bir yarım küredir, alanı $2\pi r^2$'dir.
 
 Şimdi $T$'nin üç kenarını büyük çemberlere uzatın. Bu çemberlerin her çifti küreyi dört küresel ikigene ayırır. Açısı $\alpha$ olan köşede, $T$'yi içeren küresel ikigeni ve karşıt $-T$ üçgenini içeren karşıt küresel ikigeni alın. Böylece açısı $\alpha$ olan iki küresel ikigen elde edilir. Aynı yolla açısı $\beta$ olan iki ve $\gamma$ olan iki küresel ikigen bulunur. Bu altı küresel ikigen küreyi örter. $T$'nin ve $-T$'nin her noktasını üç kez, alanı olmayan üç çemberin yayları dışında kalan her noktayı bir kez örterler. Bu yüzden şu eşitlik geçerlidir:
 $$ 2(2\alpha r^2 + 2\beta r^2 + 2\gamma r^2) = 4\pi r^2 + 2A(T) + 2A(-T) = 4\pi r^2 + 4A(T) , $$

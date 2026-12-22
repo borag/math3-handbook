@@ -1,7 +1,7 @@
 ---
 title: Eğrisel integralle alan
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "d515ac5d"
+source_hash: "a4368463"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Toplamları 40'tır, yani alan 20'dir.
 6. $s/2$ değerini döndürün
 :::
 
-Algoritma $2n$ çarpım kullanır ve karekök kullanmaz. Sonuç işaretli alandır: köşeler saat yönünün tersine dizilmişse pozitif, saat yönünde dizilmişse negatiftir. Örneklerdeki `Area` fonksiyonu algoritmayı izler.
+Sonuç işaretli alandır: köşeler saat yönünün tersine dizilmişse pozitif, saat yönünde dizilmişse negatiftir. Örneklerdeki `Area` fonksiyonu algoritmayı izler.
 
 ```go file=examples/N2/shoelace/shoelace.go region=shoelace
 n := len(x)

@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/S16-euclidean-geometry/08-circle-theorems/notes.md
-source_hash: "9c5bc7f7"
+source_hash: "40ab9e4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Öklid'in *Elemanlar* adlı eserinin III. Kitabı çemberin kitabıdır ve bu bölümün çoğu onun içindedir [@heath1908, Cilt 2]. 1. önerme, bir kirişin orta dikmesiyle verilen bir çemberin merkezini bulur. 3. önerme, merkezden geçen bir doğrunun bir kirişi ancak ve ancak ona dik ise ikiye böldüğünü söyler. Bu, @thm:cir-chord-perp ile aynı şeydir. 16 ile 19 arasındaki önermeler teğet hakkındadır: bir çapa ucunda dik olan doğru çemberin dışına düşer ve teğet, değme noktasındaki yarıçapa diktir. Öklid'de bir eğriyi bir kez kesen doğru için genel bir sözcük yoktur. Bir çembere “değen” doğru için verdiği tanım bizim kullandığımız tanımdır ve yalnızca çemberler için işe yarar, nitekim @pit:cir-touch-cross bunu gösterir.
+Öklid'in *Elemanlar* adlı eserinin III. Kitabı çemberin kitabıdır ve bu bölümün çoğu onun içindedir [@heath1908, Cilt 2]. 1. önerme, bir kirişin orta dikmesiyle verilen bir çemberin merkezini bulur. 3. önerme, merkezden geçen bir doğrunun bir kirişi ancak ve ancak ona dik ise ikiye böldüğünü söyler. Bu, @thm:cir-chord-perp ile aynı şeydir. 16 ile 19 arasındaki önermeler teğet hakkındadır. Bir çapa ucunda dik olan doğru çemberin dışına düşer ve teğet, değme noktasındaki yarıçapa diktir. Öklid'de bir eğriyi bir kez kesen doğru için genel bir sözcük yoktur. Bir çembere “değen” doğru için verdiği tanım bizim kullandığımız tanımdır ve yalnızca çemberler için işe yarar, nitekim @pit:cir-touch-cross bunu gösterir.
 
 20\. önerme çevre açı teoremidir: aynı yay üzerinde duran merkez açı, çevre açının iki katıdır. Öklid, bizim ispatımızın yaptığı gibi köşeden geçen çapı çizer ve şekilleri merkezin açının hem içinde hem dışında olduğu durumları gösterir. Heath'in yorumu, Öklid'in dışarıda bıraktığı durumları tartışır. 21. önerme @cor:cir-same-arc sonucunu, 22. önerme @thm:cir-cyclic teoremini, 31. önerme yarım çemberdeki açıyı, 32. önerme @thm:cir-tangent-chord teoremini verir. 35. ve 36. önermeler kesişen kirişleri ve bir teğetle bir keseni ele alır. Öklid bunları dikdörtgenlerle ifade eder: kenarları $PA$ ve $PB$ olan dikdörtgenin alanı, kenarları $PC$ ve $PD$ olan dikdörtgenin alanına eşittir. Bunları benzer üçgenlerle değil, Pisagor bağıntısı ve alanlarla ispatlar, çünkü orantı teorisi daha sonra, V. Kitapta gelir.
 

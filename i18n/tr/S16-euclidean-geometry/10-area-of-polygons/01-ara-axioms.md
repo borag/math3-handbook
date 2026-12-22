@@ -1,7 +1,7 @@
 ---
 title: Çokgensel bölgeler ve alan aksiyomları
 source: content/S16-euclidean-geometry/10-area-of-polygons/01-ara-axioms.md
-source_hash: "683fd832"
+source_hash: "945a444c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

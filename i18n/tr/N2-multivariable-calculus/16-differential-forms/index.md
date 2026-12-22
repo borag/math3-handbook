@@ -1,7 +1,7 @@
 ---
 title: Diferansiyel formlara ilk bakış
 source: content/N2-multivariable-calculus/16-differential-forms/index.md
-source_hash: "fe3b191b"
+source_hash: "a446ec83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,3 +29,9 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - geri çekmeleri hesaplamak ve değişken değiştirme formülünü bir integralin geri çekme altında değişmezliği olarak yazmak;
 - bir formun bir tekil küp üzerindeki integralini almak, bir küpün sınırını hesaplamak ve küpler için Stokes teoremini ispatlamak;
 - Poincaré lemmasını ifade etmek ve kapalı bir formun tam olmak zorunda olmadığını açı formuyla göstermek.
+
+## Ön koşullar
+
+Bölüm 4, 5 ve 6'dan toplam türevi (@def:total-derivative), zincir kuralını (@thm:chain-rule-rn) ve karışık kısmi türevler için Schwarz teoremini (@thm:schwarz) bilmeniz gerekir. Bölüm 10 ve 11'den kutular üzerinde Fubini teoremini (@thm:fubini-box) ve değişken değiştirme teoremini (@thm:change-of-variables) bilmeniz gerekir.
+
+Bölüm 12'den eğrisel integralleri (@def:line-integral-vector), gradyan teoremini (@thm:gradient-theorem), yıldız biçimli kümeleri ve alanlar için Poincaré lemmasını (@def:star-shaped, @thm:poincare-lemma) bilmeniz gerekir. Ayrıca açı formunu (@prop:angle-form-not-exact) bilmeniz gerekir. Bölüm 13'ten Green teoremini (@thm:green-general), Bölüm 14'ten akı integralini (@def:flux-integral) bilmeniz gerekir. Bölüm 15'ten Stokes ve Gauss teoremlerini (@thm:stokes-surface, @thm:gauss-general) ve $\operatorname{curl} \nabla f = \mathbf{0}$ ile $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ kurallarını (@prop:curl-grad-zero, @prop:div-curl-zero) bilmeniz gerekir. A1'den işaretli hacim olarak determinantı (@def:determinant, @thm:det-volume) bilmeniz gerekir.

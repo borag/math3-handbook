@@ -1,7 +1,7 @@
 ---
 title: Global Gauss-Bonnet teoremi
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/03-ggb-theorem.md
-source_hash: "67732a93"
+source_hash: "9a5d4b02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir üçgenlemenin, bir iç köşe $\mathbf{v}$ çevresindeki beş üçgeni, dü
 
 ## Bir bölge için teorem
 
-$R$, yönlendirilmiş $S$ yüzeyinin, pozitif yönlendirilmiş $C_1, \dots, C_n$ sınır eğrilerine sahip bir regüler bölgesi olsun. $C_i$'nin kenarları üzerinde jeodezik eğriliğin integrallerinin toplamını $\int_{C_i} \kappa_g\,ds$ ile, bütün $C_i$ eğrilerinin bütün köşelerindeki dış açıları da $\theta_1, \dots, \theta_m$ ile gösteriyoruz.
+Sıradaki teoremde $\int_{C_i} \kappa_g\,ds$, jeodezik eğriliğin $C_i$'nin kenarları üzerindeki integrallerinin toplamıdır; $\theta_1, \dots, \theta_m$ ise bütün $C_i$ eğrilerinin bütün köşelerindeki dış açılardır.
 
 ::: theorem thm:ggb-gauss-bonnet-region (Bir bölge için Gauss-Bonnet teoremi)
 $R$, yönlendirilmiş bir $S$ yüzeyinin, pozitif yönlendirilmiş $C_1, \dots, C_n$ sınır eğrilerine ve bunların köşelerinde $\theta_1, \dots, \theta_m$ dış açılarına sahip bir regüler bölgesi olsun. $\mathcal{T}$, $R$'nin bir üçgenlemesi olsun. O zaman
@@ -30,7 +30,7 @@ $K$'nin integralleri. İki üçgen en çok bir ayrıtta buluşur ve bir ayrıtı
 
 $\kappa_g$'nin integralleri. $e$, $R$'nin sınırında yer almayan bir ayrıt olsun. @def:ggb-triangulation tanımının 3. koşulu gereğince $e$ tam iki üçgenin ayrıtıdır ve bu üçgenler ondan zıt yönlerde geçer (@sec:ggb-triangulations). $\boldsymbol{\alpha}(s)$, $e$ boyunca $s \in [0, \ell]$ yay uzunluğuyla gidiyorsa, $\tilde{\boldsymbol{\alpha}}(s) = \boldsymbol{\alpha}(\ell - s)$ geri gider ve $\tilde{\boldsymbol{\alpha}}' = -\boldsymbol{\alpha}'$, $\tilde{\boldsymbol{\alpha}}'' = \boldsymbol{\alpha}''$ olur. @eq:lgb-algebraic gereğince $\boldsymbol{\alpha}'' \cdot (\mathbf{N} \times \boldsymbol{\alpha}')$ jeodezik eğriliği işaret değiştirir. Böylece $e$ boyunca iki integral birbirini götürür. $R$'nin sınırındaki bir ayrıt tek bir üçgenin ayrıtıdır. Bu üçgen $R$'nin içindedir ve kendi sınırının solunda kalır, bu yüzden ayrıttan $R$'nin pozitif yönlendirilmiş sınırının yönünde geçer. Bu ayrıtlar $C_i$ eğrilerini oluşturur, dolayısıyla $\kappa_g$'nin bütün integrallerinin toplamı $\sum_i \int_{C_i} \kappa_g\,ds$ olur.
 
-Açılar. $\iota_{jk} = \pi - \theta_{jk}$ üçgenlerin iç açıları olsun ve bunları köşelerine göre gruplayın. $R$'nin içindeki bir köşeye iç köşe, bir $C_i$ eğrisi üzerindeki bir köşeye sınır köşesi diyelim. Sayıları $V_i$ ve $V_b$ olsun. Bir $\mathbf{p}$ iç köşesinde, köşesi $\mathbf{p}$ olan üçgenler $\mathbf{p}$'nin bir komşuluğunu örter ve ayrıtları $\mathbf{p}$'den $T_{\mathbf{p}}S$'nin farklı yönlerinde çıkar, bu yüzden bunların $\mathbf{p}$'deki iç açılarının toplamı $2\pi$ eder. Bir sınır köşesinde üçgenler, $R$ tarafında iki sınır ayrıtı arasındaki açıyı doldurur. Bu açı $\pi - \theta$'dır; burada $\theta$ sınır eğrisinin orada dış açısıdır ve nokta sınır eğrisinin bir köşesi değilse $\theta = 0$'dır. Bir $C_i$ eğrisinin köşesi her zaman $\mathcal{T}$'nin de köşesidir, çünkü bir üçgenin kenarı $C^2$ sınıfındadır ve bir köşeden geçemez. Böylece şunu elde ederiz:
+Açılar. $\iota_{jk} = \pi - \theta_{jk}$ üçgenlerin iç açıları olsun ve bunları köşelerine göre gruplayın. $R$'nin içindeki bir köşeye iç köşe, bir $C_i$ eğrisi üzerindeki bir köşeye sınır köşesi diyelim. Sayıları $V_i$ ve $V_b$ olsun. Bir $\mathbf{p}$ iç köşesinde, köşesi $\mathbf{p}$ olan üçgenler $\mathbf{p}$'nin bir komşuluğunu örter ve ayrıtları $\mathbf{p}$'den $T_{\mathbf{p}}S$'nin farklı yönlerinde çıkar. Bu yüzden bunların $\mathbf{p}$'deki iç açılarının toplamı $2\pi$ eder. Bir sınır köşesinde üçgenler, $R$ tarafında iki sınır ayrıtı arasındaki açıyı doldurur. Bu açı $\pi - \theta$'dır; burada $\theta$ sınır eğrisinin orada dış açısıdır ve nokta sınır eğrisinin bir köşesi değilse $\theta = 0$'dır. Bir $C_i$ eğrisinin köşesi her zaman $\mathcal{T}$'nin de köşesidir, çünkü bir üçgenin kenarı $C^2$ sınıfındadır ve bir köşeden geçemez. Böylece şunu elde ederiz:
 $$ \sum_{j, k} \iota_{jk} = 2\pi V_i + \pi V_b - \sum_{l=1}^{m} \theta_l , \qquad \sum_{j, k} \theta_{jk} = 3\pi F - 2\pi V_i - \pi V_b + \sum_{l=1}^{m} \theta_l . $$
 Şimdi bir üçgen ile bir ayrıtından oluşan ikilileri sayalım. Bunların sayısı $3F$'dir ve koşul 3 gereğince aynı zamanda $2E_i + E_b$'dir; burada $E_i$ ve $E_b$ iç ayrıtların ve sınır ayrıtlarının sayılarıdır. Her kapalı $C_i$ eğrisi üzerinde köşeler ve ayrıtlar dönüşümlü sıralanır, bu yüzden $E_b = V_b$. Buradan şunu elde ederiz:
 $$ 3\pi F = 2\pi E_i + \pi E_b = 2\pi E - \pi E_b = 2\pi E - \pi V_b , $$
@@ -42,11 +42,9 @@ $$ \sum_{i=1}^{n} \int_{C_i} \kappa_g\,ds + \iint_R K\,dA + 2\pi E - 2\pi V + \s
 Bu da @eq:ggb-gauss-bonnet-region eşitliğidir.
 :::
 
-@eq:ggb-gauss-bonnet-region denkleminin sol tarafı $\mathcal{T}$'den söz etmez. @sec:ggb-consequences bu gözlemi tekrar tekrar kullanır. $R$ basit bir bölgeyse sol taraf, yerel teorem gereğince $2\pi$ eder, bu yüzden basit bir bölgenin her üçgenlemesinde $\chi = 1$ olur.
+@eq:ggb-gauss-bonnet-region denkleminin sol tarafı $\mathcal{T}$'den söz etmez. $R$ basit bir bölgeyse sol taraf, yerel teorem gereğince $2\pi$ eder, bu yüzden basit bir bölgenin her üçgenlemesinde $\chi = 1$ olur.
 
 ## Kompakt bir yüzey için teorem
-
-Kompakt bir $S$ yüzeyi, sınır eğrisi olmayan, kendisinin bir regüler bölgesidir. O zaman @eq:ggb-gauss-bonnet-region eşitliğindeki ilk ve son toplamlar boştur.
 
 ::: theorem thm:ggb-gauss-bonnet (Global Gauss-Bonnet teoremi)
 $S$ kompakt, yönlendirilmiş bir yüzey ve $\mathcal{T}$, $S$'nin bir üçgenlemesi olsun. O zaman
@@ -57,7 +55,7 @@ $$ \iint_S K\,dA = 2\pi\chi(\mathcal{T}) . $$ {#eq:ggb-gauss-bonnet}
 Bu, $R = S$ için @thm:ggb-gauss-bonnet-region teoremidir; $S$'nin $n = 0$ sınır eğrisi ve bunların üzerinde $m = 0$ köşe vardır.
 :::
 
-@eq:ggb-gauss-bonnet önermesine **global Gauss-Bonnet teoremi** (global Gauss-Bonnet theorem) denir. Sol tarafı, @def:gcv-total-curvature tanımındaki toplam eğriliktir, yani $S$'nin biçiminden hesaplanan bir sayıdır. Sağ tarafı, sayarak bulduğumuz bir tam sayının $2\pi$ katıdır. $S$'yi bükersek eğrilik yerden yere kayar ama toplamı aynı kalır.
+@eq:ggb-gauss-bonnet önermesine **global Gauss-Bonnet teoremi** (global Gauss-Bonnet theorem) denir. Sol tarafı, @def:gcv-total-curvature tanımındaki toplam eğriliktir, yani $S$'nin biçiminden hesaplanan bir sayıdır. Sağ tarafı, sayarak bulduğumuz bir tam sayının $2\pi$ katıdır.
 
 ::: example ex:ggb-ellipsoid (Elipsoit)
 $S$, $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ elipsoidi olsun. $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ışınsal izdüşümü $S$'yi birim küreye gönderir. Tersi ise $S^2$ üzerindeki dörtyüzlünün dört üçgenini, $\chi = 2$ olan bir üçgenleme oluşturan $S$ üzerindeki dört üçgene gönderir. Bu yüzden her $a, b, c > 0$ için $\iint_S K\,dA = 4\pi$ olur. Uzun ve ince bir elipsoidin iki ucuna yakın yerlerde $K$ büyük, orta kısmı boyunca küçüktür ve iki kısım her zaman toplam $4\pi$ eder.

@@ -1,7 +1,7 @@
 ---
 title: Green teoremi
 source: content/N2-multivariable-calculus/13-green/index.md
-source_hash: "263f91a8"
+source_hash: "6f09f7b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partia
 Kenarı $1/2$ olan bir ızgaranın karelerine bölünmüş bir bölge. Her kare, saat yönünün tersinde dönen küçük bir ok çemberi taşır. İki karenin paylaştığı bir kenarda iki ok zıt yönleri gösterir ve eğrisel integralleri birbirini götürür. Kalın eğri, karelerin birleşiminin sınırıdır ve geriye kalan oklarla birlikte çizilmiştir.
 :::
 
-Teoremi önce bir dikdörtgen için ispatlarız. Bu durumda teorem Fubini teoreminden ve analizin temel teoreminden çıkar. Sonra Bölüm 10'daki, her iki yönde de iki grafikle sınırlanan bölgeler için ve sonlu sayıda böyle parçaya kesebildiğimiz bölgeler için ispatlarız. Buna dairesel halka gibi delikli bölgeler de dahildir. Parçalı $C^1$ basit kapalı bir eğriyle sınırlanan bir bölge için genel teorem Jordan eğri teoremine ihtiyaç duyar ve biz onu ispatsız ifade ederiz. Sonra teoremi, eğrisel integrallerle alan hesaplamak için kullanırız. Planimetre ve çokgenler için ayakkabı bağı formülü böyle çalışır. En sonda teoremi ikinci kez, bir vektör alanının bir eğriden geçen akısı hakkında bir önerme olarak okuruz.
+Teoremi önce bir dikdörtgen için ispatlarız. Bu durumda teorem Fubini teoreminden ve analizin temel teoreminden çıkar. Sonra Bölüm 10'daki, her iki yönde de iki grafikle sınırlanan bölgeler için ispatlarız. Onu ayrıca, delikli bölgeler de dahil olmak üzere, sonlu sayıda böyle parçaya kesebildiğimiz bölgeler için ispatlarız. Parçalı $C^1$ basit kapalı bir eğriyle sınırlanan bir bölge için genel teorem Jordan eğri teoremine ihtiyaç duyar ve biz onu ispatsız ifade ederiz. Sonra, planimetrenin ve ayakkabı bağı formülünün yaptığı gibi, eğrisel integrallerle alan hesaplarız. En sonda teoremi, bir vektör alanının bir eğriden geçen akısı hakkında bir önerme olarak okuruz.
 
 ## Hedefler
 

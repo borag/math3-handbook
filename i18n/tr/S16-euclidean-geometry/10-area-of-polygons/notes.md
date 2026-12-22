@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S16-euclidean-geometry/10-area-of-polygons/notes.md
-source_hash: "1362bdaf"
+source_hash: "9b44bb74"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

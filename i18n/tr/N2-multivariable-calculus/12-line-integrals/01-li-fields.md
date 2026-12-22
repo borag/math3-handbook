@@ -1,7 +1,7 @@
 ---
 title: Vektör alanları ve akış çizgileri
 source: content/N2-multivariable-calculus/12-line-integrals/01-li-fields.md
-source_hash: "73ba0ab1"
+source_hash: "f0c035ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,6 @@ $U$, $\mathbb{R}^n$ içinde bir açık küme olsun. $U$ üzerinde bir **vektör 
 :::
 
 Bir vektör alanını okları ile çizeriz: bir $\mathbf{p}$ noktasında, $\mathbf{F}(\mathbf{p})$ vektörünü kuyruğu $\mathbf{p}$ noktasında olacak biçimde çizeriz. Gerçek bir alanın okları çoğu zaman resim için çok uzundur. Bu yüzden bütün resim için sabit bir $c > 0$ çarpanıyla $c \, \mathbf{F}(\mathbf{p})$ çizeriz. Düzlemde $\mathbf{F} = (P, Q)$ yazarız; burada $P, Q \colon U \to \mathbb{R}$ iki fonksiyondur. Uzayda $\mathbf{F} = (P, Q, R)$ yazarız.
-
-Bir vektör alanı ile $U \to \mathbb{R}^n$ dönüşümü aynı şeydir. Sözcükler, dönüşümü nasıl düşündüğümüzü gösterir: dönüşüm bir noktayı bir noktaya gönderir, vektör alanı ise her noktaya bir ok bağlar.
 
 ::: example ex:li-gallery (Düzlemde dört alan)
 @fig:li-gallery, $\mathbb{R}^2$ üzerinde dört alan gösteriyor.
@@ -41,8 +39,6 @@ Uzayın orijininde bulunan bir $M$ kütlesi, $\mathbf{x} \ne \mathbf{0}$ noktas�
 $$ \mathbf{F}(\mathbf{x}) = -\frac{G M m}{\lVert \mathbf{x} \rVert^3} \, \mathbf{x} , $$ {#eq:li-gravity}
 kuvvetiyle çeker. Burada $G$ kütle çekimi sabitidir. Bu, $\mathbb{R}^3 \setminus \{ \mathbf{0} \}$ açık kümesi üzerinde $C^1$ sınıfından bir vektör alanıdır. Okları orijine doğrudur ve uzunlukları $GMm / \lVert \mathbf{x} \rVert^2$, uzaklığın karesiyle azalır. $\mathbf{F}(\mathbf{x}) = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert$ biçimindeki bir alana merkezî alan denir. Burada $g(r) = -GMm/r^2$'dir.
 :::
-
-Vektör veren her kural, @def:vector-field anlamında bir vektör alanı değildir. Birim çemberin birim teğeti çemberin her noktasında bir vektör verir, ama çember açık bir küme değildir ve kural düzlemin öbür noktaları için bir şey söylemez. Dönme alanı bunu genişletir: çember üzerinde $(-y, x)$ birim teğettir.
 
 ## Akış çizgileri
 
@@ -68,7 +64,7 @@ $\mathbf{F} = (x, -y)$ için sistem $x' = x$, $y' = -y$ olur ve çözümler $x(t
 İki alanın akış çizgileri; alanın okları gri çizilmiştir. (a) Dönme alanında akış çizgileri, saat yönünün tersine dolaşılan çemberlerdir. (b) $(x, -y)$ alanında akış çizgileri, $xy = c$ hiperbollerinin parçaları ve dört yarı eksendir. Ok uçları hareketin yönünü gösterir. Orijinde iki alan da 0'dır ve oradan geçen akış çizgisi orada kalır.
 :::
 
-Bir $\nabla f$ gradyan alanının akış çizgileri, $f$'nin en dik çıkış eğrileridir. Böyle bir eğri boyunca zincir kuralına göre $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ olur, yani $f$ akış çizgisi boyunca artar. Yağmur, bir tepeden $-\nabla h$ alanının akış çizgileri boyunca aşağı akar; burada $h$ yüksekliktir.
+Bir $\nabla f$ gradyan alanının akış çizgileri, $f$'nin en dik çıkış eğrileridir. Böyle bir eğri boyunca zincir kuralına göre $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ olur, yani $f$ akış çizgisi boyunca artar.
 
 ::: remark rem:li-flow-existence (Akış çizgileri var mıdır?)
 $C^1$ sınıfından bir alan için her noktadan bir akış çizgisi geçer ve aynı anda aynı noktadan geçen iki akış çizgisi çakışır. Bu, diferansiyel denklemlere ilişkin Picard ve Lindelöf teoremidir ve bu bölümün kapsamı dışındadır. Biz onu kullanmıyoruz: bu bölümde akış çizgileri bir alanı görmemize yardım eder ve her örnekte onları bir formülle buluruz.

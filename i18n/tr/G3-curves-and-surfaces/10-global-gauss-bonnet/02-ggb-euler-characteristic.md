@@ -1,12 +1,12 @@
 ---
 title: Euler karakteristiği
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/02-ggb-euler-characteristic.md
-source_hash: "9edd725d"
+source_hash: "342249d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir küpün köşelerini, ayrıtlarını ve yüzlerini sayın: $8$, $12$ ve $6$. O zaman $8 - 12 + 6 = 2$ olur. @sec:ggb-triangulations kısmındaki dörtyüzlü için $4 - 6 + 4 = 2$, sekizyüzlü için $6 - 12 + 8 = 2$ buluruz. Simit üzerindeki ızgara için $mn - 3mn + 2mn = 0$, yedi köşeli simit için $7 - 21 + 14 = 0$ buluruz. $V - E + F$ sayısı, bir yüzeyi nasıl kestiğimizi önemsemiyor gibi görünür. Yalnızca yüzeyi önemsiyor gibi görünür.
+Bir küpün köşelerini, ayrıtlarını ve yüzlerini sayın: $8$, $12$ ve $6$. O zaman $8 - 12 + 6 = 2$ olur. @sec:ggb-triangulations kısmındaki dörtyüzlü ve sekizyüzlü için de $2$, simidin iki üçgenlemesi için $0$ buluruz. $V - E + F$ sayısı, bir yüzeyi nasıl kestiğimizi değil, yalnızca yüzeyi önemsiyor gibi görünür.
 
 ## Tanım
 
@@ -15,7 +15,10 @@ $\mathcal{T}$, $V$ köşesi, $E$ ayrıtı ve $F$ üçgeni olan bir $R$ regüler 
 $$ \chi(\mathcal{T}) = V - E + F . $$ {#eq:ggb-chi}
 :::
 
-$\chi$ ile Yunanca khi harfini yazarız. @sec:ggb-consequences kısmında $R$ bölgesinin bütün üçgenlemelerinin aynı Euler karakteristiğine sahip olduğunu ispatlarız ve o zaman $\chi(R)$ yazarız. O zamana kadar sayı üçgenlemeye aittir. Şimdiye kadar bildiğimiz değerler şunlardır.
+::: lean def:ggb-euler-characteristic
+:::
+
+@sec:ggb-consequences kısmında $R$ bölgesinin bütün üçgenlemelerinin aynı Euler karakteristiğine sahip olduğunu ispatlarız ve o zaman $\chi(R)$ yazarız. O zamana kadar sayı üçgenlemeye aittir. Şimdiye kadar bildiğimiz değerler şunlardır.
 
 ::: example ex:ggb-chi-values (İlk değerler)
 1. Küre: @sec:ggb-triangulations kısmındaki dörtyüzlü, sekizyüzlü ve yirmiyüzlü $4 - 6 + 4$, $6 - 12 + 8$ ve $12 - 30 + 20$ verir. Hepsi $2$'ye eşittir.
@@ -28,7 +31,7 @@ Bir karşı örnek, sayımın @def:ggb-triangulation koşullarına ihtiyaç duyd
 
 ## İnceltme
 
-$V - E + F$ sayısının değişmemesinin ilk nedeni, bir üçgenlemeyi daha ince kesmenin en basit yollarının onu değiştirmemesidir. @fig:ggb-refinement içindeki resim üç hareketi gösteriyor.
+Bir üçgenlemeyi daha ince kesmenin en basit yolları $V - E + F$ sayısını değiştirmez. @fig:ggb-refinement içindeki resim üç hareketi gösteriyor.
 
 ::: figure fig:ggb-refinement {fig=g3-ggb-refinement width=1.0}
 Bir üçgenlemeyi incelten üç hareket. Sol: bir üçgenin içinde yeni bir köşe, üç köşesine bağlanır. Orta: iki üçgen arasındaki bir ayrıtın içinde yeni bir köşe, üçgenlerin karşı köşelerine bağlanır. Sağ: $R$ bölgesinin sınırındaki bir ayrıtın içinde yeni bir köşe, karşı köşeye bağlanır. Her panelin altında $V$, $E$ ve $F$ değerlerinin değişimleri vardır. Her durumda $V - E + F$ değişimi $0$'dır.
@@ -38,8 +41,8 @@ Bir üçgenlemeyi incelten üç hareket. Sol: bir üçgenin içinde yeni bir kö
 $\mathcal{T}$, bir $R$ regüler bölgesinin üçgenlemesi olsun. $\mathcal{T}'$ de $R$ bölgesinin, $\mathcal{T}$ üçgenlemesinden şu hareketlerden biriyle elde edilen bir üçgenlemesi olsun:
 
 1. Bir $T$ üçgeninin içinde bir $\mathbf{p}$ noktası seçin ve $T$ üçgenini, her biri $T$ üçgeninin bir ayrıtı ile $\mathbf{p}$ noktasından o ayrıtın uçlarına giden iki yeni ayrıtla sınırlanan üç üçgenle değiştirin;
-2. $T_1$ ve $T_2$ üçgenlerinde bulunan bir $e$ ayrıtının içinde bir $\mathbf{p}$ noktası seçin ve her $T_i$ üçgenini, $\mathbf{p}$ noktasından $T_i$ üçgeninin $e$ üzerinde olmayan köşesine giden yeni bir ayrıtla kesilmiş iki üçgenle değiştirin;
-3. $R$ bölgesinin sınırındaki, $T$ üçgeninde bulunan bir $e$ ayrıtının içinde bir $\mathbf{p}$ noktası seçin ve $T$ üçgenini, $\mathbf{p}$ noktasından $T$ üçgeninin $e$ üzerinde olmayan köşesine giden yeni bir ayrıtla kesilmiş iki üçgenle değiştirin.
+2. $T_1$ ve $T_2$ üçgenlerinde bulunan bir $e$ ayrıtının içinde bir $\mathbf{p}$ noktası seçin ve her $T_i$ üçgenini, $\mathbf{p}$ noktasından üçgenin $e$ üzerinde olmayan köşesine giden yeni bir ayrıtla ikiye kesin;
+3. $R$ bölgesinin sınırındaki, $T$ üçgeninde bulunan bir $e$ ayrıtının içinde bir $\mathbf{p}$ noktası seçin ve $T$ üçgenini, $\mathbf{p}$ noktasından üçgenin $e$ üzerinde olmayan köşesine giden yeni bir ayrıtla ikiye kesin.
 
 O zaman $\chi(\mathcal{T}') = \chi(\mathcal{T})$ olur. Dolayısıyla $\mathcal{T}$ üçgenlemesinden sonlu sayıda hareketle elde edilen her üçgenleme, $\mathcal{T}$ üçgenlemesinin Euler karakteristiğine sahiptir.
 :::
@@ -54,13 +57,16 @@ Her hareketin neyi eklediğini ve neyi çıkardığını sayarız.
 Son iddia, hareket sayısı üzerinden tümevarımla çıkar.
 :::
 
+::: lean thm:ggb-refinement
+:::
+
 Teorem, yeni ayrıtların $\mathcal{T}'$ bir üçgenleme olacak biçimde seçilebileceğini varsayar. Üçgenin dışbükey olduğu bir haritada düz doğru parçaları bunu sağlar.
 
-Teorem henüz $R$ bölgesinin bütün üçgenlemelerinin aynı Euler karakteristiğine sahip olduğunu göstermez. Bunun için iki üçgenlemenin bir ortak inceltmesi olduğunu, yani her birinden hareketlerle elde edilen üçüncü bir üçgenleme olduğunu göstermek yeter. Bu doğrudur ama ispatı incedir, çünkü iki üçgenlemenin ayrıtları birbirini sonsuz kez kesebilir. Biz başka bir yol izleriz. @sec:ggb-consequences kısmında Gauss-Bonnet teoremi değişmezliği hemen gösterir.
+Teorem henüz $R$ bölgesinin bütün üçgenlemelerinin aynı Euler karakteristiğine sahip olduğunu göstermez. Bunun için iki üçgenlemenin bir ortak inceltmesi olduğunu, yani her birinden hareketlerle elde edilen üçüncü bir üçgenleme olduğunu göstermek yeter. Bu doğrudur ama ispatı incedir, çünkü iki üçgenlemenin ayrıtları birbirini sonsuz kez kesebilir. Bunun yerine @sec:ggb-consequences kısmında Gauss-Bonnet teoremi değişmezliği hemen gösterir.
 
 ## Dışbükey çokyüzlüler için Euler formülü
 
-Dışbükey çokyüzlü, sonlu sayıda kapalı yarı uzayın kesişimi olan ve bir iç noktası bulunan, sınırlı bir $P \subseteq \mathbb{R}^3$ kümesidir. Sınırı, yüzler denen ve ayrıtlar boyunca ve köşelerde buluşan dışbükey çokgenlerden oluşur. Euler 1758'de her dışbükey çokyüzlü için $V - E + F = 2$ olduğunu belirtti [@euler1758]. Hepsi için geçerli olan ilk ispat Legendre'a aittir [@legendre1794] ve alan üzerinden yapılan bir ispattır. Onu önceki bölümün diliyle veririz.
+Dışbükey çokyüzlü, sonlu sayıda kapalı yarı uzayın kesişimi olan ve bir iç noktası bulunan, sınırlı bir $P \subseteq \mathbb{R}^3$ kümesidir. Sınırı, yüzler denen ve ayrıtlar boyunca ve köşelerde buluşan dışbükey çokgenlerden oluşur. Euler 1758'de her dışbükey çokyüzlü için $V - E + F = 2$ olduğunu belirtti [@euler1758]. Hepsi için geçerli olan ilk ispat Legendre'a aittir [@legendre1794] ve alan üzerinden yapılan bir ispattır.
 
 ::: theorem thm:ggb-euler-polyhedra (Dışbükey çokyüzlüler için Euler formülü)
 $P$, $V$ köşesi, $E$ ayrıtı ve $F$ yüzü olan bir dışbükey çokyüzlü olsun. O zaman
@@ -68,7 +74,7 @@ $$ V - E + F = 2 . $$ {#eq:ggb-euler-polyhedra}
 :::
 
 ::: proof
-$P$ çokyüzlüsünü, orijin $P$'nin bir iç noktası olacak biçimde kaydırın. $\pi(\mathbf{p}) = \mathbf{p}/\lVert \mathbf{p} \rVert$, birim küre $S^2$ üzerine ışınsal izdüşüm olsun. Orijinden çıkan her ışın $P$ çokyüzlüsünün sınırını tek bir noktada keser: ışın sınırlı $P$ kümesinden bir noktada çıkar ve bir iç noktadan dışbükey bir kümenin bir noktasına giden açık doğru parçasının her noktası bir iç noktadır. Böylece $\pi$, $P$'nin sınırını $S^2$ üzerine birebir ve örten olarak eşler.
+$P$ çokyüzlüsünü, orijin $P$'nin bir iç noktası olacak biçimde kaydırın. $\pi(\mathbf{p}) = \mathbf{p}/\lVert \mathbf{p} \rVert$, birim küre $S^2$ üzerine ışınsal izdüşüm olsun. Orijinden çıkan her ışın $P$ çokyüzlüsünün sınırını tek bir noktada keser. Gerçekten de ışın sınırlı $P$ kümesinden bir noktada çıkar ve bir iç noktadan dışbükey bir kümenin bir noktasına giden açık doğru parçasının her noktası bir iç noktadır. Böylece $\pi$, $P$'nin sınırını $S^2$ üzerine birebir ve örten olarak eşler.
 
 $f$, $n_f$ kenarlı bir yüz olsun. $f$ yüzü $c > 0$ olmak üzere $\mathbf{n} \cdot \mathbf{p} = c$ düzleminde yer alır, çünkü orijin $P$'nin içindedir ve dolayısıyla bu düzlemde değildir. $f$ yüzünün bir ayrıtı orijinden geçen bir düzlemde yer alır, bu yüzden $\pi$ onu bir büyük çember yayına, yani $S^2$ üzerinde bir jeodezik yayına eşler. $f$ yüzünü, bir köşesinden çıkan köşegenlerle $n_f - 2$ üçgene kesin. Bu üçgenler $f$ içinde yer alır, çünkü $f$ dışbükeydir. Bu üçgenlerin her birinin görüntüsü $S^2$ üzerinde bir jeodezik üçgendir ve $\mathbf{n} \cdot \mathbf{p} > 0$ açık yarım küresinde yer alır. Bu yarım kürede $f$ düzlemine merkezî izdüşüm, görüntünün düz kenarlı bir üçgen olduğu bir haritadır, yani görüntü basit bir bölgedir. Birim kürede $K = 1$ olur ve @thm:lgb-angle-sum, bir jeodezik $\Delta$ üçgeninin iç açılarının toplamının $\pi + \iint_{\Delta} K\,dA = \pi + \operatorname{area}(\Delta)$ olduğunu söyler. $n_f - 2$ üçgenin açılarının toplamı $\pi(f)$ görüntüsünün açılarının toplamına eşittir, çünkü ortak köşedeki açılar orada $\pi(f)$ görüntüsünün açısını verir. Böylece
 $$ \operatorname{area}(\pi(f)) = (\text{şu bölgenin iç açılarının toplamı: } \pi(f)) - (n_f - 2)\pi . $$
@@ -77,8 +83,6 @@ $$ 4\pi = 2\pi V - \pi \sum_f n_f + 2\pi F = 2\pi V - 2\pi E + 2\pi F , $$
 ve dolayısıyla $V - E + F = 2$ olur.
 :::
 
-İspat, sayımda yüzlerin hiçbir üçgenlemesini kullanmaz: $n_f$ kenarlı bir yüz bir kez sayılır. Her yüzü köşegenlerle üçgenlere keserseniz her köşegen bir ayrıt ve bir yüz ekler ve $V - E + F$ yine $2$ kalır. Böylece kesilmiş çokyüzlünün ışınsal izdüşümü, @ex:ggb-chi-values örneğindeki gibi, $\chi = 2$ olan $S^2$ üçgenlemesidir.
-
 ::: example ex:ggb-chi-worked (Çalışılmış bir sayım: kesik küp)
 Bir küpün her köşesini, köşedeki üç ayrıtı uzunluklarının üçte birinde kesen bir düzlemle kesin. Yeni cismin, her eski köşede bir tane olmak üzere $8$ üçgeni ve her eski yüzde bir tane olmak üzere $6$ sekizgeni vardır, yani $F = 14$. Her üçgenin $3$ köşesi vardır ve yeni cismin her köşesi tek bir üçgen üzerindedir, yani $V = 8 \cdot 3 = 24$. Her köşe $3$ ayrıt üzerindedir ve her ayrıtın $2$ ucu vardır, yani $E = 24 \cdot 3/2 = 36$. O zaman $V - E + F = 24 - 36 + 14 = 2$ olur, @thm:ggb-euler-polyhedra de bunu söyler. Ayrıtların yüzlerden sayımı bunu kontrol eder: yüzlerin $8 \cdot 3 + 6 \cdot 8 = 72$ kenarı vardır ve her ayrıt iki yüzün kenarıdır.
 :::
@@ -86,10 +90,6 @@ Bir küpün her köşesini, köşedeki üç ayrıtı uzunluklarının üçte bir
 ::: pitfall pit:ggb-nonconvex
 $V - E + F = 2$ formülü, çokyüzlünün dışbükey olmasını ya da en azından bir küre biçiminde olmasını ister. Dört kare kirişten yapılmış bir resim çerçevesinin bir deliği vardır. Yüzeyini $16$ dışbükey yüze kesin: üstte dört yamuk, altta dört yamuk ve yanlarda sekiz dikdörtgen. $16$ köşe ve $32$ ayrıt vardır. O zaman $V - E + F = 16 - 32 + 16 = 0$ olur, bu simidin değeridir. Gauss-Bonnet teoremi bunu açıklar: karar veren toplam eğriliktir.
 :::
-
-## Çift simit
-
-Küre için $2$ ve simit için $0$ değerlerinin üçüncü bir arkadaşı vardır. @sec:ggb-genus iki delikli bir yüzey olan çift simidi kurar ve onun için $\chi = -2$ bulur. Aynı sayım, birim küplerden yapılmış, iki kare delikli bir bloğun yüzeyi için de işe yarar: @sec:ggb-discrete kısmındaki program $48$ köşe, $150$ ayrıt ve $100$ üçgen sayar ve $48 - 150 + 100 = -2$ olur. Her yeni delik $V - E + F$ değerini $2$ düşürür.
 
 ::: check chk:ggb-euler-characteristic
 1. Bir piramidin tabanı karedir. $V$, $E$ ve $F$ değerlerini bulun ve @eq:ggb-euler-polyhedra formülünü kontrol edin.

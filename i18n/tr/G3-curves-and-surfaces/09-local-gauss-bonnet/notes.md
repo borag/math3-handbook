@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/notes.md
-source_hash: "a57f7f78"
+source_hash: "fbae6a64"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Girard 1629'da, küresel bir üçgenin alanının yarım küreye oranının, aç
 
 Gauss, yüzeyler için teoremi 1827 tarihli Disquisitiones adlı eserinin 20. maddesinde verdi [@gauss1827]. En kısa çizgilerle oluşan bir üçgende, açılar toplamının iki dik açıdan fazlası, üçgenin integral eğriliğine eşittir. Bu da üçgenin yardımcı küre üzerindeki görüntüsünün işaretli alanıdır. İspatında bir köşe etrafında jeodezik kutupsal koordinatlar ve bu koordinatlarda bir jeodezik boyunca açının değişimi için formül kullanılır. 26. ile 29. maddeler arasında küçük bir jeodezik üçgeni, aynı kenarlara sahip düzlem üçgeniyle karşılaştırır ve Legendre'ın kuralını her yüzeye genişletir. Bunu, Hannover ölçümünden Brocken, Hohehagen ve Inselsberg üçgenine uygular. Bu üçgenin fazlalığı yaklaşık 15 yay saniyesidir (@exr:lgb-gauss1827).
 
-Bonnet, 1848 tarihli makalesinde teoremi herhangi eğrilerle sınırlanan bölgelere genişletti [@bonnet1848]. Bir eğrinin teğet düzleme izdüşümünün eğriliğine jeodezik eğrilik adını verdi. Daire geometrisine sahip ve sınırında köşe olmayan bir yüzey parçası için, sınır boyunca jeodezik eğriliğin integrali ile integral eğriliğin toplamının $2\pi$ olduğunu ispatladı (@exr:lgb-bonnet1848). @thm:lgb-gauss-bonnet teoreminin dış açılı biçimi ve bir çatı ile Green teoremi kullanan ispat, modern kitaplardaki gibidir. Bir haritada teğetin dönmesi, Hopf'un 1935'te ispatladığı dönen teğetler teoremini kullanır [@hopf1935].
+Bonnet, 1848 tarihli makalesinde teoremi herhangi eğrilerle sınırlanan bölgelere genişletti [@bonnet1848]. Bir eğrinin teğet düzleme izdüşümünün eğriliğine jeodezik eğrilik adını verdi. Daire geometrisine sahip ve sınırında köşe olmayan bir yüzey parçası için basit bir toplam buldu. Sınır boyunca jeodezik eğriliğin integrali ile integral eğriliğin toplamı $2\pi$'dir (@exr:lgb-bonnet1848). @thm:lgb-gauss-bonnet teoreminin dış açılı biçimi ve bir çatı ile Green teoremi kullanan ispat, modern kitaplardaki gibidir. Bir haritada teğetin dönmesi, Hopf'un 1935'te ispatladığı dönen teğetler teoremini kullanır [@hopf1935].
 
 Foucault, 1851'de Paris'te Dünya'nın dönüşünü bir sarkaçla gösterdi [@foucault1851]. Önce mahzeninde $2$ m'lik bir tel, sonra Gözlemevi'nde $11$ m'lik bir tel, Mart 1851'de de Panthéon'un kubbesi altında $67$ m'lik bir tel kullandı. Akademi'ye sunduğu notta, $v_0$ enleminde dönme hızını, Dünya'nın dönme hızı çarpı $\sin v_0$ olarak verir (@exr:lgb-foucault1851). Burada hız, bir enlem boyunca paralel taşımadan çıkar (@prop:lgb-foucault). Dünya'ya bağlı çatıdaki Coriolis kuvvetiyle birlikte sarkacın fiziği bu ciltte yoktur.
 

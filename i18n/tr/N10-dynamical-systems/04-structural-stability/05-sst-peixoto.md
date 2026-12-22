@@ -1,12 +1,12 @@
 ---
 title: Düzlemde akışlar
 source: content/N10-dynamical-systems/04-structural-stability/05-sst-peixoto.md
-source_hash: "5d597465"
+source_hash: "490e15fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Akışlar için sorular dönüşümlerdekiyle aynıdır; tek fark, “aynı dinamik” sayılan şeydedir. Bu kısım doğru kavramı verir ve düzlemsel bir akışın kararlı olmayabileceği iki durumu gösterir. Sonra bir yüzeydeki bütün durumları sıralayan Andronov, Pontryagin ve Peixoto teoremini ifade eder.
+Akışlar için sorular dönüşümlerdekiyle aynıdır, ama “aynı dinamik” sayılan şey değişir. Bu kısım doğru kavramı verir, düzlemsel bir akışın kararlı olmayabileceği iki durumu gösterir ve Andronov, Pontryagin ve Peixoto teoremini ifade eder.
 
 ## Akışların denkliği
 
@@ -20,7 +20,7 @@ Bir denklik denge noktalarını denge noktalarına götürür, çünkü bunlar t
 Düzlemsel bir akışın, bir $p$ eyerinin kararsız manifoldunda ve bir $q$ eyerinin kararlı manifoldunda bulunan bir yörüngesine **eyer bağlantısı** (saddle connection) denir. $p = q$ ise bu yörünge homoklinik bir yörüngedir.
 :::
 
-Eyer bağlantısı, $\alpha$-limiti ve $\omega$-limiti eyer olan bir yörüngedir. Bir denklik onu aynı türden bir yörüngeye götürür. Bölümün başındaki @fig:sst-opening içindeki resim, eyer bağlantılarının neden kırılgan olduğunu sezdirir. Bir eyerin kararsız manifoldu ile öbür eyerin kararlı manifoldu düzlemde iki eğridir ve küçük bir değişiklik bunları birbirinden ayırır.
+Bir eyer bağlantısının $\alpha$-limiti ve $\omega$-limiti eyerdir, bu yüzden bir denklik onu bir eyer bağlantısına götürür.
 
 ::: proposition prop:sst-saddle-connection (Eyer bağlantısı kırılır)
 Her $\varepsilon \in \mathbb{R}$ için aşağıdaki sistemin tam olarak iki denge noktası vardır, bunlar $(-1, \varepsilon)$ ve $(1, -\varepsilon)$ eyerleridir:
@@ -38,11 +38,9 @@ $$ y = \varepsilon \cosh t \gamma(t) , \qquad y = -\varepsilon \cosh t \, \big( 
 bunlar $x = 0$ doğrusunu $y = \frac{\pi}{2}\varepsilon$ ve $y = -\frac{\pi}{2}\varepsilon$ noktalarında keser. İkisi yalnızca $\varepsilon = 0$ için aynı yörüngedir; o zaman ikisi de $y = 0$ olur. $\varepsilon = 0$ akışından $\varepsilon \ne 0$ akışına giden bir denklik, eyer bağlantısını bir eyer bağlantısına götürürdü ve böyle bir bağlantı yoktur.
 :::
 
-$x = 0$ doğrusu üzerinde iki dal arasındaki açıklık $\pi\varepsilon$'dur; vektör alanındaki değişiklik ise herhangi bir sınırlı bölgede $C^1$ uzaklığında $\varepsilon$'dur. @fig:sst-opening içindeki resimde olduğu gibi, $\varepsilon > 0$ için kararsız dal kararlı dalın üstünden, $\varepsilon < 0$ için altından geçer. İki dalın arasındaki yörüngeler taraf değiştirir. $\varepsilon > 0$ için, sol eyerin biraz üstünden, $x = -1$ kararlı doğrusunun yakınından başlayan bir yörünge, sağ eyerin üstünde $x = 1$ doğrusunun yakınında biter. $\varepsilon < 0$ için altında biter.
+$x = 0$ doğrusu üzerinde iki dal arasındaki açıklık $\pi\varepsilon$'dur; vektör alanındaki değişiklik ise herhangi bir sınırlı bölgede $C^1$ uzaklığında $\varepsilon$'dur. @fig:sst-opening içindeki resimde olduğu gibi, $\varepsilon > 0$ için kararsız dal kararlı dalın üstünden, $\varepsilon < 0$ için altından geçer.
 
 ## Bir merkez kırılır
-
-Doğrusal bir sistemin merkezi kapalı yörüngelerle çevrilidir. Matristeki küçük bir değişiklik onu bir odağa çevirir ve kapalı yörüngeler kaybolur.
 
 ::: proposition prop:sst-center (Bir merkez kararlı değildir)
 $\varepsilon \in \mathbb{R}$ için şu sistem verilsin:
@@ -60,7 +58,7 @@ Kutupsal koordinatlarda sistem $r' = \varepsilon r$, $\theta' = 1$ olur, buradan
 @eq:sst-center-family ailesi. (a) $\varepsilon = -0.1$ için kararlı bir odak: iki yörünge $1$ yarıçapından dört turda içe doğru spiral çizer. (b) $\varepsilon = 0$ için bir merkez: $0.3$, $0.6$ ve $0.9$ yarıçaplı çemberler. (c) $\varepsilon = 0.1$ için kararsız bir odak: iki yörünge dört turda $1$ yarıçapına doğru dışa spiral çizer.
 :::
 
-Aynı şey doğrusal olmayan merkezlerde de olur. N4'teki Lotka-Volterra çevrimleri bir merkezi çevreler ve avlar arasına rekabet eklemek hepsini yok eder (@pit:phpl-lv-fragile). @prop:lzn-center-fails önermesinde $\varepsilon$ büyüklüğünde doğrusal olmayan bir terim bir merkezi odağa çevirir. Orada doğrusallaştırma merkez olarak kalır, burada ise doğrusal kısmın kendisi değişir.
+Aynı şey doğrusal olmayan merkezlerde de olur: avlar arasına rekabet eklemek N4'teki Lotka-Volterra çevrimlerinin hepsini yok eder (@pit:phpl-lv-fragile) ve @prop:lzn-center-fails önermesinde $\varepsilon$ büyüklüğünde doğrusal olmayan bir terim bir merkezi odağa çevirir.
 
 ## Andronov, Pontryagin ve Peixoto teoremi
 
@@ -76,9 +74,9 @@ $X$, kapalı yönlendirilebilir bir yüzey üzerinde ya da düzlemdeki kapalı b
 Yapısal kararlı alanlar, $C^1$ uzaklığında açık ve yoğun bir küme oluşturur.
 :::
 
-Teorem burada ispatsız verilmiştir. Andronov ve Pontryagin [@andronov1937] daire durumunu 1937'de duyurdu. Orada, sonlu sayıda denge noktası olan bir alan için her limit kümesi bir denge noktası, bir periyodik yörünge ya da yörüngelerle birleştirilmiş denge noktalarıdır (@cor:pbt-general). Peixoto [@peixoto1962] teoremi 1962'de kapalı yönlendirilebilir yüzeyler için, yoğunluk kısmı da dahil olmak üzere ispatladı. Daire üzerinde 3. koşul 1. ve 2. koşullardan çıkar. Simit üzerinde çıkmaz: irrasyonel eğimli bir akışın denge noktası, periyodik yörüngesi ve eyer bağlantısı yoktur, ama her nokta gezgin olmayan bir noktadır ve her yörünge yoğundur.
+Daire için Andronov ve Pontryagin'e [@andronov1937], yüzeyler için Peixoto'ya [@peixoto1962] ait olan teorem burada ispatsız verilmiştir. Daire üzerinde, sonlu sayıda denge noktası olan bir alan için her limit kümesi bir denge noktası, bir periyodik yörünge ya da yörüngelerle birleştirilmiş denge noktalarıdır (@cor:pbt-general) ve 3. koşul 1. ve 2. koşullardan çıkar. Simit üzerinde çıkmaz: irrasyonel eğimli bir akışın denge noktası, periyodik yörüngesi ve eyer bağlantısı yoktur, ama her nokta gezgin olmayan bir noktadır ve her yörünge yoğundur.
 
-Koşullar, son cümlenin anlamında jeneriktir. Tipik bir vektör alanı bunları sağlar ve bunları sağlamayan bir alan, keyfi derecede küçük bir değişiklikle bunları sağlayan bir alana taşınabilir. “Eğer” kısmının ispatı denkliği parça parça kurar: denge noktaları yakınında Hartman-Grobman teoremiyle, periyodik yörüngeler yakınında Poincaré dönüşümleriyle, aralarda ise yörüngeler boyunca. Yoğunluğun ispatı, @prop:sst-saddle-connection önermesindeki gibi, alanın küçük döndürmeleriyle eyer bağlantılarını ortadan kaldırır.
+“Eğer” kısmının ispatı denkliği parça parça kurar: denge noktaları yakınında Hartman-Grobman teoremiyle, periyodik yörüngeler yakınında Poincaré dönüşümleriyle, aralarda ise yörüngeler boyunca. Yoğunluğun ispatı, @prop:sst-saddle-connection önermesindeki gibi, alanın küçük döndürmeleriyle eyer bağlantılarını ortadan kaldırır.
 
 N4, Bölüm 11'deki portreler için teorem bir test verir. $x'' = -\sin x$ sarkacının $(2k\pi, 0)$ noktalarında merkezleri vardır ve ayırıcı eğriler $(\pm\pi, 0)$ eyerlerini birleştirir, bu yüzden sarkaç koşulları iki yerden bozar. Sönümlü sarkacın (@ex:lyap-damped-pendulum) $0$ noktasında bir çukuru ve $(\pm\pi, 0)$ noktalarında eyerleri vardır. Ayırıcı eğriler çukurlara gider, bu yüzden portresinin bu kısmı küçük değişikliklerde korunur. Bir gradyan sisteminin periyodik yörüngesi yoktur (@prop:phpl-gradient-no-cycle) ve @sec:sst-morse-smale kısmı onun ne zaman kararlı olduğunu gösterir.
 

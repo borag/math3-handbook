@@ -1,7 +1,7 @@
 ---
 title: Kirişler dörtgenleri
 source: content/S16-euclidean-geometry/08-circle-theorems/04-cir-cyclic.md
-source_hash: "86fff680"
+source_hash: "573df91b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

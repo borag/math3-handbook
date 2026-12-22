@@ -1,7 +1,7 @@
 ---
 title: "Üçgenlemeler, Euler karakteristiği ve global Gauss-Bonnet teoremi"
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/index.md
-source_hash: "9aa45ed5"
+source_hash: "ad44ed7f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,4 +28,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 9'dan basit bölgelerle (@def:lgb-simple-region), eğrisel çokgenlerle (@def:lgb-curvilinear-polygon) ve bunların dış açılarıyla (@def:lgb-exterior-angle) yerel Gauss-Bonnet teoremini (@thm:lgb-gauss-bonnet) ve çatı lemmasını (@lem:lgb-frame) bilmeniz gerekir. Bölüm 8'den bir eğri boyunca kovaryant türevi, jeodezik eğriliği ve jeodezikleri bilmeniz gerekir. Bölüm 6'dan Gauss eğriliğini (@def:gcv-gauss-curvature), kürenin ve simidin toplam eğriliğini (@def:gcv-total-curvature, @prop:gcv-torus-total), kompakt bir yüzeyin eliptik noktasını (@thm:gcv-compact-elliptic) ve bir ağın açı eksikliğini (@def:gcv-angle-defect) bilmeniz gerekir. Bölüm 3'ten yönlendirilebilir yüzeyleri (@def:rsf-orientable) bilmeniz gerekir. N2'den Green teoremini (@thm:green-general) ve bir düzlem eğrisinin dolanım sayısını (@def:winding-number) bilmeniz gerekir.
+Bölüm 9'dan basit bölgelerle (@def:lgb-simple-region), eğrisel çokgenlerle (@def:lgb-curvilinear-polygon) ve bunların dış açılarıyla (@def:lgb-exterior-angle) yerel Gauss-Bonnet teoremini (@thm:lgb-gauss-bonnet) ve çatı lemmasını (@lem:lgb-frame) bilmeniz gerekir. Bölüm 8'den bir eğri boyunca kovaryant türevi, jeodezik eğriliği ve jeodezikleri bilmeniz gerekir. Bölüm 6'dan Gauss eğriliğini (@def:gcv-gauss-curvature) ve kürenin ve simidin (@prop:gcv-torus-total) toplam eğriliğini (@def:gcv-total-curvature) bilmeniz gerekir. Ayrıca kompakt bir yüzeyin eliptik noktasını (@thm:gcv-compact-elliptic) ve bir ağın açı eksikliğini (@def:gcv-angle-defect) bilmeniz gerekir. Bölüm 3'ten yönlendirilebilir yüzeyleri (@def:rsf-orientable) bilmeniz gerekir. N2'den Green teoremini (@thm:green-general) ve bir düzlem eğrisinin dolanım sayısını (@def:winding-number) bilmeniz gerekir.

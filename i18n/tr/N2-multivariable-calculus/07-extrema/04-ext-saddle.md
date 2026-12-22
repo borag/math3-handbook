@@ -1,7 +1,7 @@
 ---
 title: Eyer noktaları ve dejenere durumlar
 source: content/N2-multivariable-calculus/07-extrema/04-ext-saddle.md
-source_hash: "6ef0ef53"
+source_hash: "1d53bc10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,15 +27,13 @@ $z = x^2 - y^2$ eyeri. $x$ ekseni boyunca grafik, yukarı doğru açılan $z = x
 
 ## Dejenere kritik noktalar
 
-Dejenere bir kritik noktada üçüncü ya da dördüncü mertebeden terimler belirleyicidir. Aşağıdaki örneklerin hepsi orijindedir ve her fonksiyonun orijinde gradyanı $\mathbf{0}$'dır.
+Aşağıdaki örneklerde orijin dejenere bir kritik noktadır ve üçüncü ya da dördüncü mertebeden terimler belirleyicidir.
 
 ::: example ex:ext-same-hessian (Hesse matrisleri aynı olan üç fonksiyon)
 Şu fonksiyonları alın:
 $$ x^2 + y^4, \qquad x^2 - y^4, \qquad x^2 + y^3 $$
 Bunların hepsinin orijinde Hesse matrisi $\operatorname{diag}(2, 0)$'dır. Birincisi orijin dışında pozitiftir, bu yüzden orada kesin minimumu vardır. İkincisi $y$ ekseninde $-y^4 < 0$, $x$ ekseninde $x^2 > 0$ olur, bu yüzden orijin bir eyer noktasıdır. Üçüncüsü $y$ ekseninde $y^3$ olur ve bu iki işareti de alır, bu yüzden orijin yine bir eyer noktasıdır. İkinci türevler bu üç durumu birbirinden ayıramaz.
 :::
-
-Hesse matrisi sıfır bile olabilir. O zaman orijinde $x^4 + y^4$ fonksiyonunun kesin minimumu, $-x^4 - y^4$ fonksiyonunun kesin maksimumu vardır, $x^4 - y^4$ fonksiyonunun ise eyer noktası vardır.
 
 ::: example ex:ext-monkey-saddle (Maymun eyeri)
 $f(x, y) = x^3 - 3xy^2$ olsun. Gradyanı $(3x^2 - 3y^2, \ -6xy)$ yalnızca orijinde sıfırdır ve bütün ikinci kısmi türevleri orada sıfırdır. $x = r\cos\theta$ ve $y = r\sin\theta$ kutupsal koordinatlarında
@@ -49,7 +47,7 @@ $x^3 - 3xy^2 = r^3 \cos 3\theta$ maymun eyeri. (a) Birim daire üzerindeki grafi
 
 ## Doğrular yetmez
 
-Bir kritik noktanın kesin yerel minimum olduğunu göstermek için, noktadan geçen her doğruyu kontrol etmek akla yatkın görünür. $f$ fonksiyonunun $\mathbf{a}$ noktasından geçen her doğru boyunca $\mathbf{a}$ noktasında kesin minimumu varsa, $f$ fonksiyonunun $\mathbf{a}$ noktasında kesin yerel minimumu olmak zorunda mıdır? Peano'nun bir örneği cevabın hayır olduğunu gösterir.
+$f$ fonksiyonunun $\mathbf{a}$ noktasından geçen her doğru boyunca $\mathbf{a}$ noktasında kesin minimumu varsa, $f$ fonksiyonunun $\mathbf{a}$ noktasında kesin yerel minimumu olmak zorunda mıdır? Peano'nun bir örneği cevabın hayır olduğunu gösterir.
 
 ::: example ex:ext-peano (Her doğruda minimum var, ama minimum yok)
 Şu fonksiyonu alın:

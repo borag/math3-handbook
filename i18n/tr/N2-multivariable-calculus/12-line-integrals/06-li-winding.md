@@ -1,12 +1,12 @@
 ---
 title: Açı alanı ve dolanım sayısı
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "394829db"
+source_hash: "3fd92f41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, orijin çıkarılmış düzlemde tanımlı tek bir alanı inceler. Bu alan kapalıdır ama korunumlu değildir. Böylece @thm:poincare-lemma teoreminin küme üzerinde bir koşula ihtiyaç duyduğunu gösterir. Alanın kapalı bir eğri boyunca eğrisel integrali, eğrinin orijin etrafında kaç kez döndüğünü sayar. Bu sayı, yani dolanım sayısı, bir tam sayıdır ve topolojinin ilk araçlarından biridir.
+Orijin çıkarılmış düzlemdeki açı alanı kapalıdır ama korunumlu değildir, bu yüzden @thm:poincare-lemma küme üzerinde bir koşula ihtiyaç duyar. Alanın kapalı bir eğri boyunca eğrisel integrali, eğrinin orijin etrafında kaç kez döndüğünü sayar. Bu sayı, yani dolanım sayısı, bir tam sayıdır.
 
 ## Açı alanı
 
@@ -36,17 +36,17 @@ $\mathbf{A}$ açı alanı $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde kapa
 $\mathbf{A}$'nın kapalı olduğunu yukarıda gösterdik. $\mathbf{A}$ korunumlu olsaydı, @thm:gradient-theorem gereğince her kapalı eğri boyunca eğrisel integrali 0 olurdu. @eq:li-angle-circle gereğince birim çember boyunca eğrisel integrali $2\pi$'dir.
 :::
 
-Demek ki @thm:poincare-lemma, $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde geçerli değildir ve nedeni orijindeki deliktir. Deliği olmayan bir kümede alanın bir potansiyeli vardır ve bu potansiyel kutupsal koordinatların açısıdır. Alanın adı da buradan gelir.
+Demek ki @thm:poincare-lemma, $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde geçerli değildir. Deliği olmayan bir kümede alanın bir potansiyeli vardır ve bu potansiyel kutupsal koordinatların açısıdır. Alanın adı da buradan gelir.
 
 ::: proposition prop:li-angle-potential (Açı bir potansiyeldir)
 $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$, negatif $x$ ekseni ve orijin çıkarılmış düzlem olsun. $U$'nun her noktası, $r > 0$ ve $\theta \in (-\pi, \pi)$ olmak üzere $(r\cos\theta, r\sin\theta)$ biçimindedir ve bu $\theta$ tektir. $\theta \colon U \to (-\pi, \pi)$ fonksiyonu $C^1$ sınıfındandır ve $U$ üzerinde $\nabla \theta = \mathbf{A}$ olur.
 :::
 
 ::: proof
-$U$ kümesi açıktır ve $(1, 0)$ noktasına göre yıldız biçimlidir: $(1, 0)$ noktasından $U$'nun bir noktasına giden doğru parçası $x$ ekseniyle yalnızca başlangıç noktasında kesişebilir ya da pozitif $x$ ekseni üzerinde yatar. @thm:poincare-lemma gereğince $\mathbf{A}$'nın $U$ üzerinde bir $f$ potansiyeli vardır ve $f(1, 0) = 0$ seçebiliriz. @thm:conservative-iff-path-independent gereğince $f(r\cos\theta, r\sin\theta)$ değerini, $U$ içinde $(1, 0)$ noktasından başlayan herhangi bir eğri boyunca hesaplayabiliriz. $(1, 0)$ noktasından $(r, 0)$ noktasına $x$ ekseni boyunca gidelim. Orada $\mathbf{A} = (0, 1/x)$ yola ortogonaldir, dolayısıyla integral 0'dır. Sonra $(r\cos s, r\sin s)$ yayı boyunca $s = 0$ değerinden $s = \theta$ değerine gidelim. $|\theta| < \pi$ olduğu için bu yay $U$ içinde kalır. Yay üzerinde integrand, @eq:li-angle-circle içindeki gibi 1'dir, bu yüzden bu integral $\theta$ olur. Böylece $f = \theta$ bulunur ve $\theta$, $C^1$ sınıfındandır ve $\nabla \theta = \mathbf{A}$ olur.
+$U$ kümesi açıktır ve $(1, 0)$ noktasına göre yıldız biçimlidir. Gerçekten de $(1, 0)$ noktasından $U$'nun bir noktasına giden doğru parçası $x$ ekseniyle yalnızca başlangıç noktasında kesişebilir ya da pozitif $x$ ekseni üzerinde yatar. @thm:poincare-lemma gereğince $\mathbf{A}$'nın $U$ üzerinde bir $f$ potansiyeli vardır ve $f(1, 0) = 0$ seçebiliriz. @thm:conservative-iff-path-independent gereğince $f(r\cos\theta, r\sin\theta)$ değerini, $U$ içinde $(1, 0)$ noktasından başlayan herhangi bir eğri boyunca hesaplayabiliriz. $(1, 0)$ noktasından $(r, 0)$ noktasına $x$ ekseni boyunca gidelim. Orada $\mathbf{A} = (0, 1/x)$ yola ortogonaldir, dolayısıyla integral 0'dır. Sonra $(r\cos s, r\sin s)$ yayı boyunca $s = 0$ değerinden $s = \theta$ değerine gidelim. $|\theta| < \pi$ olduğu için bu yay $U$ içinde kalır. Yay üzerinde integrand, @eq:li-angle-circle içindeki gibi 1'dir, bu yüzden bu integral $\theta$ olur. Böylece $f = \theta$ bulunur ve $\theta$, $C^1$ sınıfındandır ve $\nabla \theta = \mathbf{A}$ olur.
 :::
 
-Aynı yöntem, orijinden çıkan herhangi bir kapalı yarı doğrunun çıkarıldığı düzlemde de çalışır. Bu durumda açı, uzunluğu $2\pi$ olan uygun bir aralıkta ölçülür. Yani $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ kümesinin her noktasının yakınında açı alanı, bir açı fonksiyonunun gradyanıdır. Ama $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ kümesinin tamamında bir açı fonksiyonu yoktur: açı, orijin etrafındaki bir çember boyunca $2\pi$ artar ve ilk değerine dönemez. $\mathbf{A}$'nın bir eğri boyunca eğrisel integrali, hareket eden noktanın açısındaki toplam değişimdir ve bu değişim işaretiyle sayılır. Sonraki teoremin içeriği budur.
+Aynı yöntem, orijinden çıkan herhangi bir kapalı yarı doğrunun çıkarıldığı düzlemde de çalışır. Bu durumda açı, uzunluğu $2\pi$ olan uygun bir aralıkta ölçülür. Yani $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ kümesinin her noktasının yakınında açı alanı, bir açı fonksiyonunun gradyanıdır.
 
 ## Dolanım sayısı
 
@@ -83,7 +83,7 @@ Demek ki $\mathbf{q}$ her parçada sabittir ve sürekli olduğu için $[a, b]$ �
 Eğri kapalıdır, yani $\boldsymbol{\gamma}(b) = \boldsymbol{\gamma}(a)$ ve $(\cos\theta(b), \sin\theta(b)) = (\cos\theta_0, \sin\theta_0)$ olur. Kosinüsü ve sinüsü aynı olan iki açı, $2\pi$'nin bir tam sayı katı kadar farklıdır. Bu yüzden $k \in \mathbb{Z}$ için $\theta(b) - \theta_0 = 2\pi k$ olur. Ama $\theta(b) - \theta_0 = \oint_{\boldsymbol{\gamma}} \mathbf{A} \cdot d\mathbf{r}$ olduğundan $w(\boldsymbol{\gamma}, \mathbf{0}) = k$ bulunur.
 :::
 
-İspattaki $\theta$ fonksiyonu, eğri boyunca sürekli bir açıdır. Dolanım sayısı, bu açının toplam değişiminin $2\pi$'ye bölümüdür. @fig:li-winding-number içindeki limaçon için, $\mathbf{p}_1$ noktasından bakıldığında hareket eden nokta geri gelmeden önce $\mathbf{p}_1$ etrafında iki kez döner.
+İspattaki $\theta$ fonksiyonu, eğri boyunca sürekli bir açıdır. Dolanım sayısı, bu açının toplam değişiminin $2\pi$'ye bölümüdür.
 
 ::: proposition prop:li-winding-rules (Dolanım sayısı için kurallar)
 $\boldsymbol{\gamma}$, $\mathbb{R}^2$ içinde kapalı ve parçalı pürüzsüz bir eğri olsun, $\mathbf{p}$ de izi üzerinde olmayan bir nokta olsun.
