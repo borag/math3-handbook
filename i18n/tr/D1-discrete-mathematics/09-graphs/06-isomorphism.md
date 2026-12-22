@@ -13,7 +13,7 @@ Bir çizge, köşelerden oluşan bir küme ile ikililerden oluşan bir kümedir 
 @fig:isomorphic-pair içindeki resim bir çizgeyi iki kez çizer. Solda bu çizge $K_{3,3}$'tür: tek etiketler bir sırada, çift etiketler öbür sırada durur. Sağda aynı altı köşe bir altıgenin çevresinde durur. Ayrıtlar altı kenar ile üç uzun köşegendir ve bunlar yine tek ve çift etiketlerden oluşan dokuz ikilidir. Yani iki çizim aynı köşe kümesini ve aynı ayrıt kümesini gösterir: bunlar tek bir çizgedir.
 
 ::: figure fig:isomorphic-pair {fig=d1-isomorphic-pair width=0.85}
-$K_{3,3}$'ün iki çizimi. Solda: $\{1, 3, 5\}$ ve $\{2, 4, 6\}$ tarafları iki sırada. Sağda: köşeler bir altıgenin çevresinde, altı kenar ve üç uzun köşegen $14$, $25$, $36$ ile. Her ayrıt bir tek etiketi bir çift etikete bağlar.
+$K_{3,3}$'ün iki çizimi. Solda: $\{1, 3, 5\}$ ve $\{2, 4, 6\}$ tarafları iki sırada. Sağda: köşeler bir altıgenin çevresinde, altı kenar ve üç uzun köşegen $14$, $25$, $36$ ile. Her ayrıt, etiketi tek sayı olan bir köşeyi etiketi çift sayı olan bir köşeye bağlar.
 :::
 
 Şimdi altıgenin köşelerini sırayla $a, b, c, d, e, f$ olarak yeniden adlandırın. Yeni çizge $H$'nin köşeleri başka olduğu için $K_{3,3}$'e eşit değildir, ama $1 \mapsto a$, $2 \mapsto b$, ..., $6 \mapsto f$ fonksiyonu birinin ayrıtlarını tam olarak ötekinin ayrıtlarına taşır. Sonraki tanım bu fikre dayanır.

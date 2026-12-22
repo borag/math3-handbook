@@ -87,7 +87,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:qan-minus-one
-$q = -1$ için kural $\binom{n}{k}_{-1} = \binom{n-1}{k-1}_{-1} + (-1)^k \binom{n-1}{k}_{-1}$ biçiminde okunur. $n = 2m$ olsun. $k = 2c + 1$ için iki terim $\binom{m-1}{c}$ ve $-\binom{m-1}{c}$'dir ve toplam 0'dır. $k = 2c$ için toplam $\binom{m-1}{c-1} + \binom{m-1}{c} = \binom{m}{c}$'dir. $n = 2m + 1$ olsun. O zaman $n - 1$ çifttir ve alt indisi tek olan terim 0'dır. Geriye $k = 2c$ ve $k = 2c + 1$ için $\binom{m}{c}$ kalır.
+$q = -1$ için kural $\binom{n}{k}_{-1} = \binom{n-1}{k-1}_{-1} + (-1)^k \binom{n-1}{k}_{-1}$ biçiminde okunur. $n = 2m$ olsun. $k = 2c + 1$ için iki terim $\binom{m-1}{c}$ ve $-\binom{m-1}{c}$'dir ve toplam 0'dır. $k = 2c$ için toplam $\binom{m-1}{c-1} + \binom{m-1}{c} = \binom{m}{c}$'dir. $n = 2m + 1$ olsun. O zaman $n - 1$ çift sayıdır ve alt indisi tek sayı olan terim 0'dır. Geriye $k = 2c$ ve $k = 2c + 1$ için $\binom{m}{c}$ kalır.
 :::
 
 ::: hint exr:qan-rref-proof

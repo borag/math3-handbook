@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## İki parçalı çizgelerde eşlemeler ve örtüler
 
-@sec:matchings-covers kısmında her çizge için $\nu(G) \le \beta(G)$ olduğunu ve tek uzunlukta döngülerde iki sayının farklı olduğunu görmüştük. İki parçalı çizgelerde bu iki sayı eşittir. Kőnig bunu 1931'de ispatladı [@konig1931]. Egerváry de aynı yıl ağırlıklı bir biçimini verdi [@egervary1931].
+@sec:matchings-covers kısmında her çizge için $\nu(G) \le \beta(G)$ olduğunu ve uzunluğu tek sayı olan döngülerde iki sayının farklı olduğunu görmüştük. İki parçalı çizgelerde bu iki sayı eşittir. Kőnig bunu 1931'de ispatladı [@konig1931]. Egerváry de aynı yıl ağırlıklı bir biçimini verdi [@egervary1931].
 
 ::: theorem thm:konig (Kőnig teoremi)
 İki parçalı bir $G$ çizgesinde bir eşlemenin büyüklüğünün en büyük değeri, bir köşe örtüsünün büyüklüğünün en küçük değerine eşittir: $\nu(G) = \beta(G)$.

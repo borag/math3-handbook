@@ -36,10 +36,10 @@ Sıradaki teorem olimpiyattan daha eskidir ve ispatı dikkatli bir tümevarımd�
 Her çizgenin köşeleri $A$ ve $B$ gibi iki kümeye öyle ayrılabilir ki $A$ ile üretilen alt çizgede ve $B$ ile üretilen alt çizgede her derece çift olur.
 :::
 
-İki kümeden biri boş olabilir. $G$'nin her derecesi çiftse $A = V$ ve $B = \varnothing$ işe yarar. Tümevarım, derecesi tek olan bir köşeyi çıkarır ve parite tutsun diye çizgeyi onun yakınında değiştirir.
+İki kümeden biri boş olabilir. $G$'nin her derecesi çiftse $A = V$ ve $B = \varnothing$ işe yarar. Tümevarım, derecesi tek sayı olan bir köşeyi çıkarır ve parite tutsun diye çizgeyi onun yakınında değiştirir.
 
 ::: proof
-Köşe sayısı $n$ üzerinden tümevarım kullanırız. $n = 0$ için ispatlanacak bir şey yoktur. $n \ge 1$ olsun. Her derece çiftse $A = V$ ve $B = \varnothing$ alın. Değilse $v$, derecesi tek olan bir köşe olsun.
+Köşe sayısı $n$ üzerinden tümevarım kullanırız. $n = 0$ için ispatlanacak bir şey yoktur. $n \ge 1$ olsun. Her derece çiftse $A = V$ ve $B = \varnothing$ alın. Değilse $v$, derecesi tek sayı olan bir köşe olsun.
 
 Diğer $n - 1$ köşe üzerinde bir $G'$ çizgesi kurun. $N(v)$ içindeki iki köşe $G'$'de ancak ve ancak $G$'de komşu değillerse komşudur. Diğer her köşe ikilisi $G'$'de ancak ve ancak $G$'de komşuysa komşudur. Tümevarım hipotezine göre $G'$'nin köşeleri, ürettikleri $G'$ alt çizgelerinde bütün dereceler çift olacak biçimde $A'$ ve $B'$ olarak ayrılır.
 
@@ -52,7 +52,7 @@ $$ x - (a - 1 - x) + 1 = 2x - a + 2 , $$
 kadar değişir ve $a$ çift olduğu için bu sayı çifttir. Son olarak $u \in N(v) \cap B'$ olsun. Aynı sayım, $a - 1$ yerine $b - 1$ alınarak ve $B$ içinde $v$'ye giden ayrıt olmadan yapılırsa $x - (b - 1 - x) = 2x - b + 1$ değişimini verir. $b$ tek sayı olduğu için bu sayı çifttir. Böylece $A$ içindeki ve $B$ içindeki bütün dereceler çifttir.
 :::
 
-@fig:ogr-even-split böyle bir ayrımı gösteriyor. İspat, derecesi tek olan köşeleri tek tek çıkararak onu hesaplamanın bir yolunu verir.
+@fig:ogr-even-split böyle bir ayrımı gösteriyor. İspat, derecesi tek sayı olan köşeleri tek tek çıkararak onu hesaplamanın bir yolunu verir.
 
 ::: figure fig:ogr-even-split {fig=d11-ogr-even-split}
 Dereceleri $4, 3, 3, 5, 3, 2, 3, 5$ olan 8 köşeli bir çizge, @thm:ogr-gallai-even ispatındaki tümevarımla ayrılmış. Soldaki dört köşe bir döngü üretir, sağdaki dört köşe de öyle, bu yüzden bir küme içindeki her derece 2'dir. Kesikli gri ayrıtlar iki küme arasındadır ve sayılmaz.

@@ -17,7 +17,7 @@ $n \ge 3$ için $[n]$'nin farklı iki permütasyonu ikilileri farklı biçimde h
 ::: proposition prop:pol-pairs-cycle-index (İkili grubun devir indeksi)
 $\sigma \in S_n$ elemanının devir tipi $m$ olsun. O zaman $\sigma$ ikilileri şöyle hareket ettirir.
 
-1. $\sigma$'nın uzunluğu $j$ olan bir devri, $j$ tek ise, kendi içindeki ikililer üzerinde uzunluğu $j$ olan $(j - 1)/2$ devir verir.
+1. $\sigma$'nın uzunluğu $j$ olan bir devri, $j$ tek sayı ise, kendi içindeki ikililer üzerinde uzunluğu $j$ olan $(j - 1)/2$ devir verir.
 2. Uzunluğu $j$ olan bir devir, $j$ çift ise, kendi içindeki ikililer üzerinde uzunluğu $j$ olan $j/2 - 1$ devir ve uzunluğu $j/2$ olan bir devir verir.
 3. Uzunlukları $j$ ve $l$ olan iki devir, her birinden bir köşe içeren ikililer üzerinde uzunluğu $\operatorname{lcm}(j, l)$ olan $\gcd(j, l)$ devir verir.
 

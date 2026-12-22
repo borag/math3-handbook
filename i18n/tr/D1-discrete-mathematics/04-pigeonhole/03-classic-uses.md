@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım ilkenin dört klasik kullanımını bir araya getirir. Her biri farklı bir kutu seçimi gösterir: kısmi toplamların kalanları, alt kümelerin toplamları, sayıların tek çarpanları ve küçük kareler.
+Bu kısım ilkenin dört klasik kullanımını bir araya getirir. Her biri farklı bir kutu seçimi gösterir: kısmi toplamların kalanları, alt kümelerin toplamları, sayıların tek sayı çarpanları ve küçük kareler.
 
 ## $n$'ye bölünen toplamlar
 
@@ -36,16 +36,16 @@ $\{1, 2, \dots, 2n\}$ kümesinden alınan herhangi $n + 1$ sayı arasında biri 
 :::
 
 ::: proof
-Her $x$ pozitif tam sayısı, $m$ tek ve $k \ge 0$ olmak üzere tek bir biçimde $x = m \cdot 2^k$ olarak yazılır: sonuç tek olana kadar 2'ye bölün. $m$'ye $x$'in tek çarpanı deyin. $x \le 2n$ için tek çarpan, $1, 3, \dots, 2n - 1$ biçimindeki $n$ tek sayıdan biridir. Kutular bunlardır. $n + 1$ sayı arasında ikisinin tek çarpanı aynı $m$'dir, örneğin $k < l$ olmak üzere $x = m 2^k$ ve $y = m 2^l$. O zaman $y = 2^{l - k} x$ olur, yani $x$, $y$'yi böler.
+Her $x$ pozitif tam sayısı, $m$ tek sayı ve $k \ge 0$ olmak üzere tek bir biçimde $x = m \cdot 2^k$ olarak yazılır: sonuç tek sayı olana kadar 2'ye bölün. $m$'ye $x$'in tek sayı çarpanı deyin. $x \le 2n$ için tek sayı çarpanı, $1, 3, \dots, 2n - 1$ biçimindeki $n$ tek sayıdan biridir. Kutular bunlardır. $n + 1$ sayı arasında ikisinin tek sayı çarpanı aynı $m$'dir, örneğin $k < l$ olmak üzere $x = m 2^k$ ve $y = m 2^l$. O zaman $y = 2^{l - k} x$ olur, yani $x$, $y$'yi böler.
 :::
 
 @fig:divisor-chains içindeki resim $n = 10$ için on kutuyu gösterir. Bir kutunun içindeki sayılar, her birinin bir sonrakini böldüğü bir zincir oluşturur, bu yüzden aynı kutudaki herhangi iki sayı bir bölen ikilisidir. Sınır keskindir. $n + 1, n + 2, \dots, 2n$ biçimindeki $n$ sayıda bölen ikilisi yoktur, çünkü her biri için $2x > 2n$ olur ve hiçbiri daha büyük bir sayıyı bölmez. Bu sayılar $n$ farklı kutuda, her birinde bir tane yer alır.
 
 ::: figure fig:divisor-chains {fig=d1-divisor-chains width=0.95}
-1'den 20'ye kadar sayılar, tek çarpanları $m$'ye göre sınıflanmış. $m$ sütunu, 20'ye kadar $m, 2m, 4m, \dots$ sayılarını içerir ve her sayı üstündeki bütün sayıları böler. 1'den 20'ye kadar herhangi on bir sayının ikisi aynı sütuna düşer.
+1'den 20'ye kadar sayılar, tek sayı çarpanları $m$'ye göre sınıflanmış. $m$ sütunu, 20'ye kadar $m, 2m, 4m, \dots$ sayılarını içerir ve her sayı üstündeki bütün sayıları böler. 1'den 20'ye kadar herhangi on bir sayının ikisi aynı sütuna düşer.
 :::
 
-`examples/D1/lis` paketinde, bu ispatla ikiliyi bulan bir `DivisorPair` fonksiyonu vardır. Sayılar üzerinden bir kez geçer ve bir tek çarpanlar tablosu kullanır. Testi bu fonksiyonu 2000 rastgele küme üzerinde kontrol eder.
+`examples/D1/lis` paketinde, bu ispatla ikiliyi bulan bir `DivisorPair` fonksiyonu vardır. Sayılar üzerinden bir kez geçer ve tek sayı çarpanlarından oluşan bir tablo kullanır. Testi bu fonksiyonu 2000 rastgele küme üzerinde kontrol eder.
 
 ## Bir karedeki noktalar
 

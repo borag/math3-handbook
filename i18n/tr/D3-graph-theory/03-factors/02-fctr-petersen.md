@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-D1'de Petersen teoremi ispatlandı: köprüsü olmayan kübik bir çizgenin bir mükemmel eşlemesi vardır (@thm:match-petersen). İspat, bir $S$ kümesi ile $G - S$ çizgesinin köşe sayısı tek olan bileşenleri arasındaki ayrıtları sayar. Aynı sayım bütün düzenli çizgeler için işe yarar ve verilen bazı ayrıtlardan kaçınan bir mükemmel eşleme verir.
+D1'de Petersen teoremi ispatlandı: köprüsü olmayan kübik bir çizgenin bir mükemmel eşlemesi vardır (@thm:match-petersen). İspat, bir $S$ kümesi ile $G - S$ çizgesinin tek sayıda köşesi olan bileşenleri arasındaki ayrıtları sayar. Aynı sayım bütün düzenli çizgeler için işe yarar ve verilen bazı ayrıtlardan kaçınan bir mükemmel eşleme verir.
 
 ## Ayrıt bağlantılılığı yüksek düzenli çizgeler
 
@@ -17,7 +17,7 @@ $r \ge 2$ olsun ve $G$, köşe sayısı çift olan, $r$-düzenli ve $(r - 1)$-ay
 :::
 
 ::: proof
-$G - F$ için Tutte teoreminin (@thm:gmat-tutte) koşulunu kontrol ederiz. $S$ bir köşe kümesi olsun ve $q$, $G - F - S$ çizgesinin tek bileşenlerinin (köşe sayısı tek olanların) sayısı olsun. $K$, bunlardan birinin köşe kümesi olsun. $K$'nin köşelerinin $G$ içindeki derecelerinin toplamı $r \lvert K \rvert = 2 e(K) + \lvert [K, \overline{K}] \rvert$ olur; burada $e(K)$, $G$'nin $K$ içindeki ayrıtlarının sayısıdır. $\lvert K \rvert$ tek sayı olduğu için $\lvert [K, \overline{K}] \rvert \equiv r \pmod 2$ olur.
+$G - F$ için Tutte teoreminin (@thm:gmat-tutte) koşulunu kontrol ederiz. $S$ bir köşe kümesi olsun ve $q$, $G - F - S$ çizgesinin tek sayıda köşesi olan bileşenlerinin sayısı olsun. $K$, bunlardan birinin köşe kümesi olsun. $K$'nin köşelerinin $G$ içindeki derecelerinin toplamı $r \lvert K \rvert = 2 e(K) + \lvert [K, \overline{K}] \rvert$ olur; burada $e(K)$, $G$'nin $K$ içindeki ayrıtlarının sayısıdır. $\lvert K \rvert$ tek sayı olduğu için $\lvert [K, \overline{K}] \rvert \equiv r \pmod 2$ olur.
 
 $n$ çift ve $\lvert K \rvert$ tek sayı olduğundan $K \ne V(G)$ olur. Bu yüzden $[K, \overline{K}]$, $K$'yi öbür köşelerden ayırır ve ayrıt bağlantılılığı gereğince $\lvert [K, \overline{K}] \rvert \ge r - 1$ olur. Pariteyle birlikte $\lvert [K, \overline{K}] \rvert \ge r$ bulunur.
 

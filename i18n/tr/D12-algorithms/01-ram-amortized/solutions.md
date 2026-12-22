@@ -128,7 +128,7 @@ Bir $\pi$ permütasyonu verilsin. Her devri en büyük elemanı başta olacak ş
 :::
 
 ::: solution exr:amz-knuth-omega
-1. Çift $n$ için $f(n) = n^2 \geq n$ olur, bu yüzden sonsuz çoklukta $n$ için $f(n) \geq n$ ve Hardy ile Littlewood anlamında $f(n) = \Omega(n)$ olur. $n$ tek sayıysa $f(n) = 1$ olur ve $1 \geq Cn$ her $C > 0$ için ve her tek $n > 1/C$ için bozulur. Bu yüzden $f$, Knuth anlamında $\Omega(n)$ değildir. $O(n)$ de değildir, çünkü $n^2 \le Cn$ her çift $n > C$ için bozulur.
+1. Çift $n$ için $f(n) = n^2 \geq n$ olur, bu yüzden sonsuz çoklukta $n$ için $f(n) \geq n$ ve Hardy ile Littlewood anlamında $f(n) = \Omega(n)$ olur. $n$ tek sayıysa $f(n) = 1$ olur ve $1 \geq Cn$ her $C > 0$ için ve tek sayı olan her $n > 1/C$ için bozulur. Bu yüzden $f$, Knuth anlamında $\Omega(n)$ değildir. $O(n)$ de değildir, çünkü $n^2 \le Cn$ her çift $n > C$ için bozulur.
 2. $f(n) = o(g(n))$, her $C > 0$ için büyük tüm $n$ değerlerinde $f(n) < C g(n)$ olması demektir. Değillemesi, bir $C > 0$ için sonsuz çoklukta $n$ değerinde $f(n) \geq C g(n)$ olmasıdır. Bu, Hardy ve Littlewood'un $\Omega$ tanımıdır.
 3. Hardy ve Littlewood anlamında $T(n) \geq C n \log n$ yalnızca sonsuz çoklukta $n$ için, örneğin yalnızca 2'nin kuvvetleri için geçerli olabilir ve sınır diğer büyüklükler hakkında hiçbir şey söylemez. Knuth anlamında her $n \geq n_0$ için geçerlidir. Her büyük girdi büyüklüğü için alt sınır veren yalnızca bu anlamdır ve $O$'nun üst sınırlarıyla eşleşen de budur.
 :::

@@ -30,7 +30,7 @@ $A$ ve $B$ sayılabilir ise $A \cup B$ sayılabilirdir.
 ::: proof
 $f \colon A \to \mathbb{N}$ ve $g \colon B \to \mathbb{N}$ birebir fonksiyonlarını alın. $h \colon A \cup B \to \mathbb{N}$ fonksiyonunu şöyle tanımlayın:
 $$ h(x) = \begin{cases} 2 f(x) & \text{eğer } x \in A, \\ 2 g(x) + 1 & \text{eğer } x \in B \setminus A. \end{cases} $$
-İki durum çakışmadığı için $A \cup B$ kümesinin her elemanı tek bir değer alır. $h(x) = h(y)$ olsun. Değer çift ise $x, y \in A$ ve $2f(x) = 2f(y)$ olur, yani $x = y$ bulunur. Değer tek ise $x, y \in B$ ve $2g(x) + 1 = 2g(y) + 1$ olur, yani $x = y$ bulunur. Demek ki $h$ birebirdir.
+İki durum çakışmadığı için $A \cup B$ kümesinin her elemanı tek bir değer alır. $h(x) = h(y)$ olsun. Değer çift sayı ise $x, y \in A$ ve $2f(x) = 2f(y)$ olur, yani $x = y$ bulunur. Değer tek sayı ise $x, y \in B$ ve $2g(x) + 1 = 2g(y) + 1$ olur, yani $x = y$ bulunur. Demek ki $h$ birebirdir.
 :::
 
 İspat, iki otel için kış planıdır. Tümevarımla, sonlu sayıda sayılabilir kümenin birleşimi sayılabilirdir.

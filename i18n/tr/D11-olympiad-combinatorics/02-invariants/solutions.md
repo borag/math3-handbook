@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:ivt-permutations
 1. $2\,4\,1\,3$ içinde inversiyonlar $(2, 1)$, $(4, 1)$ ve $(4, 3)$'tür, yani 3 tanedir. $4\,3\,2\,1$ içinde her ikili bir inversiyondur, yani $\binom42 = 6$ tanedir.
 2. Hayır. Liste $15, 14, \dots, 1, 16$ biçimindedir. İlk 15 bileşen ters sıradadır, bu $\binom{15}{2} = 105$ inversiyon verir ve sondaki 16 bileşeni hiç inversiyon eklemez. $d = 0$ ile toplam 105'tir ve bu tek sayıdır.
-3. $1\,2\,3$ içinde ilk iki bileşeni takas ederek $2\,1\,3$ elde edin, sonra son ikisini takas ederek $2\,3\,1$ elde edin. İki takas gerekir: tek bir takas tek permütasyon verirdi. İnversiyonlar $(2, 1)$ ve $(3, 1)$'dir, yani ikidir ve bu çifttir.
+3. $1\,2\,3$ içinde ilk iki bileşeni takas ederek $2\,1\,3$ elde edin, sonra son ikisini takas ederek $2\,3\,1$ elde edin. İki takas gerekir: yalnızca bir takas tek permütasyon verirdi. İnversiyonlar $(2, 1)$ ve $(3, 1)$'dir, yani ikidir ve bu çifttir.
 :::
 
 ::: answer chk:ivt-complete
@@ -121,7 +121,7 @@ Lambaları çemberin etrafında $0, 1, \dots, n - 1$ diye numaralayın ve sayıl
 
 $3 \nmid n$ olsun. $\{k, k + 1, k + 2\}$ ve $\{k + 1, k + 2, k + 3\}$ üzerindeki hamleler birlikte yalnızca $k$ ve $k + 3$ lambalarını çevirir. $3 \nmid n$ olduğundan çember etrafındaki 3'er 3'er adımlar her lambaya uğrar, bu yüzden bu tür ikililerin bir zinciri, başka hiçbir lambaya dokunmadan herhangi iki lambayı çevirir. Bir hamle $k$, $k + 1$, $k + 2$ lambalarını çevirir ve $\{k + 1, k + 2\}$ ikilisi bunların ikisini geri çevirir, bu yüzden $k$ lambası başka hiçbir lamba olmadan çevrilebilir. O zaman her duruma ulaşılabilir.
 
-$3 \mid n$ olsun. O zaman bir lambanın 3 modülündeki sınıfı bütün çember boyunca tanımlıdır ve bir hamle her sınıftan bir lamba çevirir. @prop:ivt-lamps içindeki gibi, 2 modülünde $c_0 + c_1$ ve $c_1 + c_2$ değişmezdir; bu yüzden yalnızca $c_0$, $c_1$, $c_2$ değerlerinin üçünün de aynı pariteye sahip olduğu durumlara ulaşılabilir ve bunlar durumların dörtte biridir, yani $2^{n-2}$ tanedir. Hepsine ulaşılabilir. Aynı sınıftan iki lamba, 3'er 3'er adımlardan oluşan bir zincirle bağlanır. Bu yüzden yukarıdaki ikili hamleler bir sınıfın herhangi iki lambasını çevirir ve üç sayısı da çift olan her duruma ulaşır. Bir hamle daha üç sayıyı da tek yapar ve ikili hamleler üç sayısı da tek olan her duruma ulaşır.
+$3 \mid n$ olsun. O zaman bir lambanın 3 modülündeki sınıfı bütün çember boyunca tanımlıdır ve bir hamle her sınıftan bir lamba çevirir. @prop:ivt-lamps içindeki gibi, 2 modülünde $c_0 + c_1$ ve $c_1 + c_2$ değişmezdir; bu yüzden yalnızca $c_0$, $c_1$, $c_2$ değerlerinin üçünün de aynı pariteye sahip olduğu durumlara ulaşılabilir ve bunlar durumların dörtte biridir, yani $2^{n-2}$ tanedir. Hepsine ulaşılabilir. Aynı sınıftan iki lamba, 3'er 3'er adımlardan oluşan bir zincirle bağlanır. Bu yüzden yukarıdaki ikili hamleler bir sınıfın herhangi iki lambasını çevirir ve üç sayısı da çift sayı olan her duruma ulaşır. Bir hamle daha üç sayıyı da tek sayı yapar ve ikili hamleler üç sayısı da tek sayı olan her duruma ulaşır.
 :::
 
 ::: solution exr:ivt-chameleon-rule

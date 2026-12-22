@@ -40,7 +40,7 @@ Küçük bir sözcük kümesi bir ispatın mantığını taşır. Her birini ken
 | Sözcükler | İş | Örnek |
 | --- | --- | --- |
 | olsun, alalım, sabitleyelim | keyfî bir nesne tanıtmak | $x \in A$ olsun. |
-| varsayalım | bir hipotez tanıtmak | $n$'nin tek olduğunu varsayalım. |
+| varsayalım | bir hipotez tanıtmak | $n$'nin tek sayı olduğunu varsayalım. |
 | o zaman, yani, dolayısıyla, bu yüzden | önceki söylenenlerin bir sonucunu belirtmek | Dolayısıyla $p \mid 1$. |
 | çünkü, ... gereğince | bir adımın gerekçesini vermek | @thm:strong-induction gereğince ... |
 | vardır, seçelim | bir varlık önermesini kullanmak | $n = 2k + 1$ olan bir $k$ seçelim. |

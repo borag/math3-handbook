@@ -55,7 +55,7 @@ $F_n$, @def:fibonacci tanımındaki Fibonacci sayıları olsun.
 :::
 
 ::: exercise exr:div-remainders {level=2}
-1. Her tek tam sayının karesinin 8'e bölümünden kalanın 1 olduğunu ispatlayın.
+1. Tek sayı olan her tam sayının karesinin 8'e bölümünden kalanın 1 olduğunu ispatlayın.
 2. Her $n$ tam sayısı için $n^3 - n$ sayısının 6 ile bölünebildiğini, $n \bmod 6$ üzerinden durumlara ayırarak ya da @cor:div-coprime-product ile daha kısa bir akıl yürütmeyle ispatlayın.
 3. $8k + 7$ biçimindeki hiçbir tam sayının üç karenin toplamı olmadığını ispatlayın. (Önce karelerin 8'e bölümünden kalanlarını bulun.)
 :::

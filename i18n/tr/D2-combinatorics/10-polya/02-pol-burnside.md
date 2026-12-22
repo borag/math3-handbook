@@ -111,7 +111,7 @@ $$ \frac{1}{2} N_k(n) + \begin{cases} \tfrac{1}{2} k^{(n+1)/2} & n \text{ tek} ,
 ::: proof
 $D_n$'nin $n$ çevirmesi, @thm:pol-necklaces ispatı gereğince @eq:pol-burnside toplamında $n N_k(n)$ sabit kelime verir. $\lvert D_n \rvert = 2n$'ye bölününce bu $N_k(n)/2$ olur.
 
-$\tau_r$ yansıması $i$'yi $r - i$'ye gönderir ve $\tau_r^2 = e$'dir. Böylece $\tau_r$'nin her devri 1 ya da 2 yer içerir ve $2i \equiv r \pmod{n}$ ise $i$ sabit bir yerdir. $n$ tek sayı ise bu denkliğin tek bir çözümü vardır, bu yüzden $\tau_r$'nin $1 + (n - 1)/2 = (n + 1)/2$ devri olur. $n$ çift ise $r$ çiftken 2 çözümü vardır, $r$ tekken hiç çözümü yoktur. Böylece yansımaların $n/2$ tanesinin $2 + (n - 2)/2 = n/2 + 1$ devri, diğer $n/2$ tanesinin $n/2$ devri olur. @lem:pol-fixed-colourings lemmasını uygulayın ve $2n$'ye bölün.
+$\tau_r$ yansıması $i$'yi $r - i$'ye gönderir ve $\tau_r^2 = e$'dir. Böylece $\tau_r$'nin her devri 1 ya da 2 yer içerir ve $2i \equiv r \pmod{n}$ ise $i$ sabit bir yerdir. $n$ tek sayı ise bu denkliğin tek bir çözümü vardır, bu yüzden $\tau_r$'nin $1 + (n - 1)/2 = (n + 1)/2$ devri olur. $n$ çift sayı ise $r$ çift sayıyken 2 çözümü vardır, $r$ tek sayıyken hiç çözümü yoktur. Böylece yansımaların $n/2$ tanesinin $2 + (n - 2)/2 = n/2 + 1$ devri, diğer $n/2$ tanesinin $n/2$ devri olur. @lem:pol-fixed-colourings lemmasını uygulayın ve $2n$'ye bölün.
 :::
 
 $n = 6$ ve $k = 2$ için $7 + (8 + 16)/4 = 13$ bilezik vardır. 14 kolyeden biri eksilir: @fig:pol-bracelets içindeki çift. $n \le 5$ ve iki renk için her kolye kendi ayna görüntüsüdür ve bilezikler kolyelerle aynıdır.

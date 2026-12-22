@@ -23,15 +23,15 @@ $$ \sum_{v \in V} \deg(v) = 2 \lvert E \rvert . $$ {#eq:graph-handshake}
 :::
 
 ::: figure fig:handshake {fig=d1-handshake width=0.6}
-Her ayrıtın iki ucu vardır ve uçlar kısa kalın parçalarla işaretlenmiştir. $d$ dereceli bir köşe $d$ uç taşır ve her köşenin yanındaki sayı onun derecesidir. Derecelerin toplamı $2 + 3 + 2 + 2 + 4 + 1 = 14$, yani ayrıt sayısı olan 7'nin iki katıdır. Derecesi tek olan iki köşe içi boştur.
+Her ayrıtın iki ucu vardır ve uçlar kısa kalın parçalarla işaretlenmiştir. $d$ dereceli bir köşe $d$ uç taşır ve her köşenin yanındaki sayı onun derecesidir. Derecelerin toplamı $2 + 3 + 2 + 2 + 4 + 1 = 14$, yani ayrıt sayısı olan 7'nin iki katıdır. Derecesi tek sayı olan iki köşe içi boştur.
 :::
 
-::: theorem thm:odd-degree-even (Tek dereceler çiftler hâlinde gelir)
-Her çizgede derecesi tek olan köşelerin sayısı çifttir.
+::: theorem thm:odd-degree-even (Tek sayı olan dereceler çiftler hâlinde gelir)
+Her çizgede derecesi tek sayı olan köşelerin sayısı çift sayıdır.
 :::
 
 ::: proof
-@eq:graph-handshake toplamını, derecesi çift olan köşeler ve derecesi tek olan köşeler diye ikiye ayırın. Toplam çifttir ve çift derecelerin toplamı da çifttir, bu yüzden tek derecelerin toplamı çifttir. Tek sayıların toplamı ancak terim sayısı çift olduğunda çifttir.
+@eq:graph-handshake toplamını, derecesi çift sayı olan köşeler ve derecesi tek sayı olan köşeler diye ikiye ayırın. Toplam çifttir ve çift derecelerin toplamı da çifttir, bu yüzden tek derecelerin toplamı çifttir. Tek sayıların toplamı ancak terim sayısı çift olduğunda çifttir.
 :::
 
 Bu iki sonuç, bir çizgenin var olmadığını gösteren hızlı sınamalar verir. Dereceleri $3, 3, 3, 3, 3, 3, 3$ olan bir çizgenin $21/2$ ayrıtı olurdu, bu yüzden 7 köşeli 3-düzenli çizge yoktur. Genel olarak, $n$ köşeli $k$-düzenli bir çizgenin $nk/2$ ayrıtı vardır, bu yüzden $nk$ çift olmalıdır.

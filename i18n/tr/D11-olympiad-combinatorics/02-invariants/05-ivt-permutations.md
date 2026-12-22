@@ -62,11 +62,11 @@ Dörde dört kutunun karelerini sol üstten başlayarak satır satır 1'den 16'y
 Bir hamle, bir taşı boşluğa kaydırır. Listede bu, 16 bileşenini komşu bir karenin bileşeniyle takas etmektir. Bu bir takastır, bu yüzden @thm:ivt-swap-parity gereğince her hamle $\operatorname{inv}$'in paritesini değiştirir. Aynı anda boşluk bir kare yukarı, aşağı, sola ya da sağa gider. $d$, boşlukla sağ alt köşe arasındaki satır sayısı ile sütun sayısının toplamı olsun. Her hamle $d$'yi tam 1 değiştirir, yani $d$'nin paritesini de değiştirir.
 
 ::: theorem thm:ivt-fifteen (On beş bulmacası)
-On beş bulmacasının bir konumu için $\operatorname{inv}$, listesinin inversiyon sayısı ve $d$, yukarıdaki gibi boşluğun sağ alt köşeye uzaklığı olsun. $\operatorname{inv} + d$ sayısının paritesi bir değişmezdir. $\operatorname{inv} + d$ tek olan bir konum çözülemez.
+On beş bulmacasının bir konumu için $\operatorname{inv}$, listesinin inversiyon sayısı ve $d$, yukarıdaki gibi boşluğun sağ alt köşeye uzaklığı olsun. $\operatorname{inv} + d$ sayısının paritesi bir değişmezdir. $\operatorname{inv} + d$ tek sayı olan bir konum çözülemez.
 :::
 
 ::: proof
-Bir hamle $\operatorname{inv}$ değerini tek sayı kadar, $d$'yi $\pm 1$ kadar değiştirir, bu yüzden $\operatorname{inv} + d$'yi çift sayı kadar değiştirir. Çözülmüş konumda $\operatorname{inv} = 0$ ve $d = 0$'dır. Değişmez testi, yani @prop:ivt-unreachable gereğince, $\operatorname{inv} + d$ tek olan bir konum ona ulaşamaz.
+Bir hamle $\operatorname{inv}$ değerini tek sayı kadar, $d$'yi $\pm 1$ kadar değiştirir, bu yüzden $\operatorname{inv} + d$'yi çift sayı kadar değiştirir. Çözülmüş konumda $\operatorname{inv} = 0$ ve $d = 0$'dır. Değişmez testi, yani @prop:ivt-unreachable gereğince, $\operatorname{inv} + d$ tek sayı olan bir konum ona ulaşamaz.
 :::
 
 @fig:ivt-opening içinde sağda duran 1880 konumunda 14 ve 15 numaralı taşların yerleri değişmiştir ve boşluk köşesindedir. Listesinde tek bir inversiyon vardır: $(15, 14)$ çifti. $d = 0$ olduğundan $\operatorname{inv} + d = 1$ tek sayıdır. Hiçbir hamle dizisi bunu çözmez.

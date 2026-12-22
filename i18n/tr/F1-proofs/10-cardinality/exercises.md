@@ -165,14 +165,14 @@ $A$ sonsuz bir küme olsun.
 ::: exercise exr:card-divisor-pigeonhole {level=3}
 $n \geq 1$ olsun ve $\{1, 2, \dots, 2n\}$ kümesinden $n + 1$ farklı sayı seçin.
 
-1. Seçilen her sayıyı, $k \in \mathbb{N}$ ve $m$ tek olmak üzere $2^k m$ biçiminde yazın. $m$ kaç değer alabilir?
+1. Seçilen her sayıyı, $k \in \mathbb{N}$ ve $m$ tek sayı olmak üzere $2^k m$ biçiminde yazın. $m$ kaç değer alabilir?
 2. Seçilen sayılardan birinin bir başkasını böldüğünü ispatlayın.
 3. $n$ sayının yetmediğini gösterin: $\{1, \dots, 2n\}$ içinde hiçbiri bir başkasını bölmeyen $n$ sayı bulun.
 4. Seçilen sayılardan ikisinin 1'den büyük ortak böleni olmadığını ispatlayın.
 :::
 
 ::: exercise exr:card-lean-odd {level=3 lean=true}
-@sec:cardinality-in-lean içindeki `evenEquiv` örneğini izleyin ve $\mathbb{N}$ ile tek doğal sayılar arasındaki birebir örten fonksiyonu tamamlayın:
+@sec:cardinality-in-lean içindeki `evenEquiv` örneğini izleyin ve $\mathbb{N}$ ile tek sayı olan doğal sayılar arasındaki birebir örten fonksiyonu tamamlayın:
 
 ```lean
 def oddEquiv : ℕ ≃ {n : ℕ // Odd n} where

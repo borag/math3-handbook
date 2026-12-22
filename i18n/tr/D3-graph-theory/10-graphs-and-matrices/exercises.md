@@ -77,7 +77,7 @@ $p$, sıfır olmayan bir polinom olsun ve $x_i$ değişkeninde derecesi en çok 
 :::
 
 ::: exercise exr:gmx-wilf-equality {level=4}
-$G$ bağlantılı olsun. Ancak ve ancak $G$ tam çizge ya da tek uzunlukta bir döngü ise $\chi(G) = 1 + \lambda_1(G)$ olduğunu gösterin [@wilf1967]. Önce @prop:gmx-perron-graph ile, $G$ çizgesinin her üretilmiş öz alt çizgesi $H$ için $\lambda_1(H) < \lambda_1(G)$ olduğunu gösterin.
+$G$ bağlantılı olsun. Ancak ve ancak $G$ tam çizge ya da uzunluğu tek sayı olan bir döngü ise $\chi(G) = 1 + \lambda_1(G)$ olduğunu gösterin [@wilf1967]. Önce @prop:gmx-perron-graph ile, $G$ çizgesinin her üretilmiş öz alt çizgesi $H$ için $\lambda_1(H) < \lambda_1(G)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:gmx-fiedler-paper {level=4}

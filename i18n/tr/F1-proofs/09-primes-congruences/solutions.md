@@ -87,7 +87,7 @@ $13^2 = 169 > 150$ olduğundan 150'ye kadar olan bir bileşik sayının en çok 
 
 ::: solution exr:pc-4k3
 1. $(4a + 1)(4b + 1) = 4(4ab + a + b) + 1$. Tümevarımla bu, istenen sayıda çarpana genişler.
-2. $p_1, \dots, p_r$, $4k + 3$ biçiminde asallar olsun ve $N = 4 p_1 \cdots p_r - 1$ olsun. O zaman $N \equiv 3 \pmod{4}$ ve $N$ tektir, bu yüzden $N$'nin her asal çarpanı $4k + 1$ veya $4k + 3$ biçimindedir. 1. maddeye göre hepsi $4k + 1$ biçiminde olamaz. Demek ki $q \equiv 3 \pmod{4}$ olan bir $q$ asalı $N$'yi böler. $q = p_i$ ise $q$, $4 p_1 \cdots p_r - N = 1$ sayısını böler ve bu olanaksızdır. Bu yüzden $q$, $4k + 3$ biçiminde yeni bir asaldır. Yalnızca 3'ten oluşan listeyle başlayın.
+2. $p_1, \dots, p_r$, $4k + 3$ biçiminde asallar olsun ve $N = 4 p_1 \cdots p_r - 1$ olsun. O zaman $N \equiv 3 \pmod{4}$ ve $N$ tek sayıdır, bu yüzden $N$'nin her asal çarpanı $4k + 1$ veya $4k + 3$ biçimindedir. 1. maddeye göre hepsi $4k + 1$ biçiminde olamaz. Demek ki $q \equiv 3 \pmod{4}$ olan bir $q$ asalı $N$'yi böler. $q = p_i$ ise $q$, $4 p_1 \cdots p_r - N = 1$ sayısını böler ve bu olanaksızdır. Bu yüzden $q$, $4k + 3$ biçiminde yeni bir asaldır. Yalnızca 3'ten oluşan listeyle başlayın.
 3. $4k + 1$ biçimindeki bir sayının $4k + 1$ biçiminde bir asal çarpanı olmak zorunda değildir: örneğin $21 = 3 \cdot 7$. Bu yüzden bu yöntem o biçimde yeni bir asal bulamaz.
 :::
 
@@ -117,7 +117,7 @@ Sözle: $p$, $n! + 1$ sayısının en küçük asal çarpanı olsun. $n! + 1 \ne
 ::: solution exr:pc-rsa-compute
 1. $n = 11\,413$, $\varphi(n) = 100 \cdot 112 = 11\,200$ ve $3 \cdot 7467 = 22\,401 = 2 \cdot 11\,200 + 1$ olduğundan $d = 7467$.
 2. Bütün $m < 11\,413$ üzerindeki döngü hiçbir başarısızlık bulmaz, tıpkı @prop:pc-rsa-correct sonucunun vaat ettiği gibi.
-3. Böyle 9 mesaj vardır: 0, 1, 1920, 4746, 4747, 6666, 6667, 9493 ve 11 412. Her zaman $0^e = 0$ ve $1^e = 1$. $e$ tek olduğundan $(n - 1)^e \equiv (-1)^e = -1 \equiv n - 1$.
+3. Böyle 9 mesaj vardır: 0, 1, 1920, 4746, 4747, 6666, 6667, 9493 ve 11 412. Her zaman $0^e = 0$ ve $1^e = 1$. $e$ tek sayı olduğundan $(n - 1)^e \equiv (-1)^e = -1 \equiv n - 1$.
 4. $\gcd(5, 11\,200) = 5$, bu yüzden 5'in 11 200 modülünde tersi yoktur ve `NewKey` bir hata döndürür. $e = 5$ ile şifreleme ayrıca farklı mesajları aynı $c$ değerine gönderir, bu yüzden hiçbir $d$ onu geri alamaz.
 :::
 
@@ -132,7 +132,7 @@ Sözle: $p$, $n! + 1$ sayısının en küçük asal çarpanı olsun. $n! + 1 \ne
 :::
 
 ::: hint exr:pc-divisor-count
-@prop:pc-divisors sonucunu kullanın: bir bölen, her $b_i$ üssünün $0, \dots, a_i$ arasından seçilmesidir. 2. madde için $(a_1 + 1) \cdots (a_r + 1)$ çarpımı ancak ve ancak her $a_i$ çiftse tektir. $d \leftrightarrow n/d$ eşleştirmesinin sabit noktası yalnızca $d^2 = n$ iken vardır. 3. madde için çarpımı açın: her terim bir bölendir. $\sigma(28) = 56$ ve $\tau(n) = 12$ olan en küçük $n$ sayısı 60'tır.
+@prop:pc-divisors sonucunu kullanın: bir bölen, her $b_i$ üssünün $0, \dots, a_i$ arasından seçilmesidir. 2. madde için $(a_1 + 1) \cdots (a_r + 1)$ çarpımı ancak ve ancak her $a_i$ çift sayıysa tek sayıdır. $d \leftrightarrow n/d$ eşleştirmesinin sabit noktası yalnızca $d^2 = n$ iken vardır. 3. madde için çarpımı açın: her terim bir bölendir. $\sigma(28) = 56$ ve $\tau(n) = 12$ olan en küçük $n$ sayısı 60'tır.
 :::
 
 ::: hint exr:pc-necklace-proof

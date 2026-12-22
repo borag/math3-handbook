@@ -83,7 +83,7 @@ $$ \varphi(pq) = (p - 1)(q - 1) . $$
 Bu durum, bir sonraki kısmın temelidir.
 
 ::: pitfall pit:pc-crt-coprime
-Teorem, aralarında asal modüller ister. $x \equiv 1 \pmod{4}$ ve $x \equiv 2 \pmod{6}$ denkliklerinin ortak çözümü yoktur: ilki $x$'i tek, ikincisi çift yapar. Aralarında asal olmayan modüller için bir çözüm varsa, bu çözüm çarpım modülünde değil, yalnızca en küçük ortak kat modülünde tektir. Ayrıca koşul olmadan $\varphi(mn) = \varphi(m) \varphi(n)$ geçerli değildir: $\varphi(4) = 2$ ama $\varphi(2) \varphi(2) = 1$.
+Teorem, aralarında asal modüller ister. $x \equiv 1 \pmod{4}$ ve $x \equiv 2 \pmod{6}$ denkliklerinin ortak çözümü yoktur: ilki $x$'i tek sayı, ikincisi çift sayı yapar. Aralarında asal olmayan modüller için bir çözüm varsa, bu çözüm çarpım modülünde değil, yalnızca en küçük ortak kat modülünde tektir. Ayrıca koşul olmadan $\varphi(mn) = \varphi(m) \varphi(n)$ geçerli değildir: $\varphi(4) = 2$ ama $\varphi(2) \varphi(2) = 1$.
 :::
 
 ::: check chk:pc-crt

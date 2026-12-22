@@ -32,7 +32,7 @@ Bazı kitaplar yolu ayrıtlarıyla sayar ve $n$ ayrıtlı, $n + 1$ köşeli yol 
 $G = (V, E)$ çizgesinde $V$, iki ayrık $X$ ve $Y$ kümesinin birleşimiyse ve her ayrıtın bir ucu $X$'te, bir ucu $Y$'de ise $G$ çizgesine **iki parçalı çizge** (bipartite graph) denir. $(X, Y)$ ikilisi $G$'nin bir [iki parçalı bölüntü]{.idx}südür, $X$ ve $Y$ de onun [taraf]{.idx}larıdır.
 :::
 
-İki parçalı bir çizgenin hiçbir ayrıtının iki ucu aynı tarafta değildir. @sec:graphs-as-models kısmındaki işçiler ve işler çizgesi iki parçalıdır: işçiler bir tarafta, işler öbür taraftadır. $P_n$ yol çizgesi iki parçalıdır: alt indisi tek olan köşeleri $X$'e, çift olanları $Y$'ye koyun. $C_n$ döngü çizgesi $n$ çiftse iki parçalıdır, $n$ tekse değildir. Bölüm 10 genel kuralı ispatlar: bir çizge ancak ve ancak tek uzunlukta döngüsü yoksa iki parçalıdır.
+İki parçalı bir çizgenin hiçbir ayrıtının iki ucu aynı tarafta değildir. @sec:graphs-as-models kısmındaki işçiler ve işler çizgesi iki parçalıdır: işçiler bir tarafta, işler öbür taraftadır. $P_n$ yol çizgesi iki parçalıdır: alt indisi tek sayı olan köşeleri $X$'e, çift sayı olanları $Y$'ye koyun. $C_n$ döngü çizgesi $n$ çiftse iki parçalıdır, $n$ tekse değildir. Bölüm 10 genel kuralı ispatlar: bir çizge ancak ve ancak uzunluğu tek sayı olan döngüsü yoksa iki parçalıdır.
 
 ::: definition def:graph-complete-bipartite (Tam iki parçalı çizge)
 $p, q \ge 1$ olsun. $p$ köşeli $X$ ve $q$ köşeli $Y$ olmak üzere iki ayrık tarafı olan ve $x \in X$, $y \in Y$ olan $pq$ tane $xy$ ikilisinin hepsini ayrıt olarak içeren $K_{p,q}$ çizgesine **tam iki parçalı çizge** (complete bipartite graph) denir.

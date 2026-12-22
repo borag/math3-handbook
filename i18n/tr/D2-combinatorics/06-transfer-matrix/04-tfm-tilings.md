@@ -17,7 +17,7 @@ Domino, $1 \times 2$ ya da $2 \times 1$ birim karelik bir dikdörtgendir. $m$ sa
 ::: lean def:tfm-domino-tiling
 :::
 
-Bir döşeme, D1'in eşlemeler üzerine alıştırmalarında olduğu gibi, köşeleri kareler olan ızgara çizgesinin bir [[perfect-matching|mükemmel eşlemesidir]]. $mn$ tek ise tahtanın döşemesi yoktur, çünkü her domino iki kareyi örter.
+Bir döşeme, D1'in eşlemeler üzerine alıştırmalarında olduğu gibi, köşeleri kareler olan ızgara çizgesinin bir [[perfect-matching|mükemmel eşlemesidir]]. $mn$ tek sayı ise tahtanın döşemesi yoktur, çünkü her domino iki kareyi örter.
 
 Satırları $0, 1, \dots, m - 1$ ve sütunları $1, \dots, n$ diye numaralayın. Tahtayı $j$. ve $j + 1$. sütunlar arasındaki çizgiden kesin. Yatay duran bir domino kesimi geçebilir ve kesimin durumu, kesimi bir dominonun geçtiği satırların kümesidir. Bir durumu $m$ bitlik bir kelime olarak ya da ikili basamakları bu bitler olan sayı olarak yazarız; $r$ satırı $2^r$ basamağındaki bittir. İlk sütundan önceki kesimin ve son sütundan sonraki kesimin durumu 0'dır, çünkü hiçbir domino tahtanın dışına çıkmaz.
 
@@ -107,7 +107,7 @@ $m$ satır ve $n$ sütunlu bir tahtanın domino döşemelerinin sayısı şudur:
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \Bigl( 4 \cos^2 \frac{j \pi}{m + 1} + 4 \cos^2 \frac{k \pi}{n + 1} \Bigr) . $$ {#eq:tfm-kasteleyn}
 :::
 
-Teoremi ispatlamıyoruz. $m$ ve $n$ ikisi de tek olduğunda, $j = (m + 1)/2$ ve $k = (n + 1)/2$ olan çarpan 0'dır ve olması gereken de budur. $m = n = 2$ için çarpım tek çarpandan oluşur: $4 \cdot \tfrac14 + 4 \cdot \tfrac14 = 2$. $m = n = 8$ için çarpım $12\,988\,816$'dır, bu da transfer matrisinin sayısıdır. @fig:tfm-kasteleyn içindeki resim bu döşemelerden birini gösteriyor. `examples/D2/transfer` testleri, $m, n \le 8$ olan tüm değerler için @eq:tfm-kasteleyn ile `Domino` sonuçlarını karşılaştırır.
+Teoremi ispatlamıyoruz. $m$ ve $n$ ikisi de tek sayı olduğunda, $j = (m + 1)/2$ ve $k = (n + 1)/2$ olan çarpan 0'dır ve olması gereken de budur. $m = n = 2$ için çarpım tek çarpandan oluşur: $4 \cdot \tfrac14 + 4 \cdot \tfrac14 = 2$. $m = n = 8$ için çarpım $12\,988\,816$'dır, bu da transfer matrisinin sayısıdır. @fig:tfm-kasteleyn içindeki resim bu döşemelerden birini gösteriyor. `examples/D2/transfer` testleri, $m, n \le 8$ olan tüm değerler için @eq:tfm-kasteleyn ile `Domino` sonuçlarını karşılaştırır.
 
 ::: figure fig:tfm-kasteleyn {fig=d2-tfm-kasteleyn width=0.55}
 $8 \times 8$ tahtanın 12 988 816 domino döşemesinden biri. Yatay dominolar bir renkle, dik olanlar başka bir renkle boyanmıştır.

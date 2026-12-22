@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 9'a ihtiyacınız var: çizgeler, iki parçalı çizgeler (@def:bipartite-graph) ve düzenli çizgeler (@def:graph-regular). Bölüm 10'dan yollar, döngüler ve bileşenler ile bir çizgenin ancak ve ancak tek uzunlukta döngüsü yoksa iki parçalı olduğu olgusu gerekir (@thm:bipartite-odd-cycle). İspatlar F1'deki [[strong-induction|güçlü tümevarımı]] ve iki yoldan saymayı kullanır.
+Bölüm 9'a ihtiyacınız var: çizgeler, iki parçalı çizgeler (@def:bipartite-graph) ve düzenli çizgeler (@def:graph-regular). Bölüm 10'dan yollar, döngüler ve bileşenler ile bir çizgenin ancak ve ancak uzunluğu tek sayı olan döngüsü yoksa iki parçalı olduğu olgusu gerekir (@thm:bipartite-odd-cycle). İspatlar F1'deki [[strong-induction|güçlü tümevarımı]] ve iki yoldan saymayı kullanır.

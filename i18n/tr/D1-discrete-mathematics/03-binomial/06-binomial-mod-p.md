@@ -9,7 +9,7 @@ reviewed_by: ""
 Pascal üçgeninde tek sayı olan elemanları koyu, çift sayı olan elemanları açık renge boyayın. Sonuç, @fig:sierpinski-pascal içindeki resim, üçgenlerin içinde üçgenlerden oluşan bir örüntüdür. 0 ile 3 arasındaki satırlar küçük bir üçgen oluşturur, 0 ile 7 arasındaki satırlar boş bir ortanın çevresinde bu üçgenin üç kopyasını içerir, 0 ile 15 arasındaki satırlar bunun üç kopyasını içerir ve bu böyle sürer. Bu kısım örüntüyü açıklar ve her elemanı herhangi bir asal modülünde veren E. Lucas kuralını ifade eder.
 
 ::: figure fig:sierpinski-pascal {fig=d1-sierpinski-pascal width=0.8}
-Pascal üçgeninin 0 ile 63 arasındaki satırları, 2 modülünde. Tek sayı olan bir eleman koyu bir hücredir, çift sayı olan eleman boş bırakılır. $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, 0 ile $2^j - 1$ arasındaki satırların her yanda bir tane olmak üzere iki kopyasını içerir; aralarında çift elemanlar vardır. 63. satırın bütün elemanları tektir, 64. satır ise yalnızca iki ucunda tek olurdu.
+Pascal üçgeninin 0 ile 63 arasındaki satırları, 2 modülünde. Tek sayı olan bir eleman koyu bir hücredir, çift sayı olan eleman boş bırakılır. $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, 0 ile $2^j - 1$ arasındaki satırların her yanda bir tane olmak üzere iki kopyasını içerir; aralarında çift elemanlar vardır. 63. satırın bütün elemanları tek sayıdır, 64. satır ise yalnızca iki ucunda tek sayı olurdu.
 :::
 
 ## Bir asalın satırı
@@ -40,7 +40,7 @@ $$ (1 + x)^{p^{j+1}} = \bigl((1 + x)^{p^j}\bigr)^p \equiv \bigl(1 + x^{p^j}\bigr
 $j \ge 0$ olsun.
 
 1. $0 < k < 2^j$ olan $\binom{2^j}{k}$ elemanları çifttir.
-2. $0 \le k \le 2^j - 1$ olan bütün $\binom{2^j - 1}{k}$ elemanları tektir.
+2. $0 \le k \le 2^j - 1$ olan bütün $\binom{2^j - 1}{k}$ elemanları tek sayıdır.
 3. $0 \le r < 2^j$ ve bütün $k$ için $\binom{2^j + r}{k} \equiv \binom{r}{k} + \binom{r}{k - 2^j} \pmod{2}$ olur.
 :::
 
@@ -56,12 +56,12 @@ Sağ tarafta $x^k$'nin katsayısı $\binom{r}{k} + \binom{r}{k - 2^j}$, sol tara
 
 Madde 3, @fig:sierpinski-pascal içindeki resmin örüntüsüdür. $r < 2^j$ olduğundan $\binom{r}{k}$ terimi $k > r$ için 0'dır ve $\binom{r}{k - 2^j}$ terimi $k < 2^j$ için 0'dır. Böylece $2^j + r$. satırın sol ucunda $r$. satır, sağ ucunda $r$. satırın bir kopyası, aralarında da çift elemanlar vardır. Yani $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, en üstteki $2^j$ satırı, çift elemanlardan oluşan bir üçgenin iki yanında, yan yana iki kez tekrarlar.
 
-::: corollary cor:bin-odd-entries (Bir satırın tek elemanları)
+::: corollary cor:bin-odd-entries (Bir satırın tek sayı olan elemanları)
 $s(n)$, $n$ sayısının ikili yazılışındaki 1 basamaklarının sayısı olsun. Pascal üçgeninin $n$. satırında tek sayı olan tam olarak $2^{s(n)}$ eleman vardır.
 :::
 
 ::: proof
-$n$ üzerinden güçlü tümevarımla. 0. satırın tek bir elemanı vardır, 1, ve $s(0) = 0$ olur. $n \ge 1$ için $2^j$, $2^j \le n$ olan en büyük 2 kuvveti olsun ve $0 \le r < 2^j$ ile $n = 2^j + r$ yazın. $n$ sayısının ikili yazılışı, bir 1 basamağını $r$ sayısının ikili yazılışının izlemesidir, bu yüzden $s(n) = s(r) + 1$ olur. @prop:pascal-mod-2 içindeki madde 3 ve ondan sonraki açıklama gereğince, $n$. satırın tek elemanları, $r$. satırın tek elemanları ile bunların $2^j$ kadar kaydırılmış kopyalarıdır ve bu iki küme kesişmez. Böylece $n$. satırdaki tek elemanların sayısı $r$. satırdakilerin iki katıdır, yani $2 \cdot 2^{s(r)} = 2^{s(n)}$ olur.
+$n$ üzerinden güçlü tümevarımla. 0. satırın tek bir elemanı vardır, 1, ve $s(0) = 0$ olur. $n \ge 1$ için $2^j$, $2^j \le n$ olan en büyük 2 kuvveti olsun ve $0 \le r < 2^j$ ile $n = 2^j + r$ yazın. $n$ sayısının ikili yazılışı, bir 1 basamağını $r$ sayısının ikili yazılışının izlemesidir, bu yüzden $s(n) = s(r) + 1$ olur. @prop:pascal-mod-2 içindeki madde 3 ve ondan sonraki açıklama gereğince, $n$. satırın tek sayı olan elemanları, $r$. satırın tek sayı olan elemanları ile bunların $2^j$ kadar kaydırılmış kopyalarıdır ve bu iki küme kesişmez. Böylece $n$. satırdaki tek sayı olan elemanların sayısı $r$. satırdakilerin iki katıdır, yani $2 \cdot 2^{s(r)} = 2^{s(n)}$ olur.
 :::
 
 Örneğin ikili yazılışta $10 = 1010$ olur, bu yüzden 10. satırda tek sayı olan $2^2 = 4$ eleman vardır: $\binom{10}{0} = 1$, $\binom{10}{2} = 45$, $\binom{10}{8} = 45$ ve $\binom{10}{10} = 1$.
@@ -77,7 +77,7 @@ burada bütün $n_i, k_i$ basamakları $\{0, 1, \dots, p - 1\}$ kümesindedir. O
 $$ \binom{n}{k} \equiv \binom{n_0}{k_0} \binom{n_1}{k_1} \cdots \binom{n_r}{k_r} \pmod{p} . $$
 :::
 
-Teoremi @exr:bin-lucas alıştırmasında, @prop:pascal-mod-2 içindeki madde 3'ü ispatladığımız gibi, @prop:bin-prime-row önermesinden ispatlıyoruz. $k_i > n_i$ olduğunda $\binom{n_i}{k_i}$ çarpanı 0'dır. Yani $p$, ancak ve ancak $k$ sayısının bir basamağı $n$ sayısının aynı konumdaki basamağından büyükse $\binom{n}{k}$ sayısını böler. $p = 2$ için basamaklar 0 ve 1'dir ve $k_i = 1$ ile $n_i = 0$ olmadıkça her çarpan 1'dir. Dolayısıyla $\binom{n}{k}$, ancak ve ancak $k$ sayısının 1'leri $n$ sayısının 1 bulunan basamaklarında duruyorsa tektir ve böyle $2^{s(n)}$ tane $k$ vardır; bu, yine @cor:bin-odd-entries sonucudur.
+Teoremi @exr:bin-lucas alıştırmasında, @prop:pascal-mod-2 içindeki madde 3'ü ispatladığımız gibi, @prop:bin-prime-row önermesinden ispatlıyoruz. $k_i > n_i$ olduğunda $\binom{n_i}{k_i}$ çarpanı 0'dır. Yani $p$, ancak ve ancak $k$ sayısının bir basamağı $n$ sayısının aynı konumdaki basamağından büyükse $\binom{n}{k}$ sayısını böler. $p = 2$ için basamaklar 0 ve 1'dir ve $k_i = 1$ ile $n_i = 0$ olmadıkça her çarpan 1'dir. Dolayısıyla $\binom{n}{k}$, ancak ve ancak $k$ sayısının 1'leri $n$ sayısının 1 bulunan basamaklarında duruyorsa tek sayıdır ve böyle $2^{s(n)}$ tane $k$ vardır; bu, yine @cor:bin-odd-entries sonucudur.
 
 ::: example ex:bin-lucas (3 ve 5 modülünde iki eleman)
 3 tabanında $10 = 101_3$ ve $4 = 011_3$ olur. 4'ün ortadaki basamağı 1, 10'unki 0'dır, bu yüzden 3, $\binom{10}{4}$ sayısını böler; gerçekten de $\binom{10}{4} = 210 = 3 \cdot 70$ olur. 5 tabanında $47 = 142_5$ ve $12 = 022_5$ olur, bu yüzden

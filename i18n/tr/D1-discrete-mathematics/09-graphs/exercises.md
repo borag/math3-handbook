@@ -11,7 +11,7 @@ Bir çizgenin köşeleri $a, b, c, d, e, f$ ve ayrıtları $ab$, $ac$, $bc$, $bd
 
 1. Her köşenin derecesini, derece dizisini, $\delta(G)$ ve $\Delta(G)$ değerlerini bulun.
 2. @thm:handshake teoremini bu çizge için kontrol edin.
-3. Hangi köşelerin derecesi tektir? Bu köşelerin sayısının çift olduğunu kontrol edin.
+3. Hangi köşelerin derecesi tek sayıdır? Bu köşelerin sayısının çift sayı olduğunu kontrol edin.
 :::
 
 ::: exercise exr:graph-complement-count {level=1}

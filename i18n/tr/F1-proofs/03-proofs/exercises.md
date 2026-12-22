@@ -17,7 +17,7 @@ $m$ ve $n$ birer tam sayı olsun. Her önermeyi @def:even ve @def:odd kullanarak
 :::
 
 ::: exercise exr:pf-odd-square {level=1}
-@prop:pf-odd-product kullanmadan, bir tek tam sayının karesinin tek olduğunu doğrudan ispatlayın. Sonra her tek $n$ tam sayısı için $n^2 + 3n$ sayısının çift olduğunu ispatlayın.
+@prop:pf-odd-product kullanmadan, tek sayı olan bir tam sayının karesinin tek sayı olduğunu doğrudan ispatlayın. Sonra tek sayı olan her $n$ tam sayısı için $n^2 + 3n$ sayısının çift sayı olduğunu ispatlayın.
 :::
 
 ::: exercise exr:sum-of-two-evens {level=1 lean=true}
@@ -35,7 +35,7 @@ Mathlib'in `Even m` ifadesini “`m = r + r` olacak şekilde bir `r` vardır” 
 ::: exercise exr:pf-write-contrapositive {level=1}
 Her önermenin karşıt tersini yazın. Sonra iki biçimden hangisinin ispatının daha kolay olduğunu söyleyin ve onu ispatlayın.
 
-1. $n^2$ tek ise $n$ tektir.
+1. $n^2$ tek sayı ise $n$ tek sayıdır.
 2. $3n + 1$ çift ise $n$ tektir.
 3. $x$ bir gerçek sayı olsun. $x^2 + x < 0$ ise $x < 0$ olur.
 :::

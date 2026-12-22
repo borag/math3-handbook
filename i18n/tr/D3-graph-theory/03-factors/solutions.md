@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fctr-petersen
-1. $\lvert F \rvert \le r - 1$ sınırı $rq - 2 \lvert F \rvert \ge rq - 2(r - 1)$ verir. Ayrıt bağlantılılığı her $K$ tek bileşeni için $\lvert [K, \overline{K}] \rvert \ge r - 1$ verir.
+1. $\lvert F \rvert \le r - 1$ sınırı $rq - 2 \lvert F \rvert \ge rq - 2(r - 1)$ verir. Ayrıt bağlantılılığı tek sayıda köşesi olan her $K$ bileşeni için $\lvert [K, \overline{K}] \rvert \ge r - 1$ verir.
 2. Yalnızca $z'$ köşesiyle. @prop:fctr-bridge-no-matching gereğince her mükemmel eşleme köprüyü içerir.
 3. Örneğin $\{0\,1, 2\,3, 4\,9, 5\,7, 6\,8\}$.
 :::
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:fctr-claw-free
 1. $K_{2,3}$ pençesiz değildir: iki köşeli parçadaki bir köşenin üç komşusu vardır ve bunlar birbirine komşu değildir. Sekizyüzlü pençesizdir: bir köşenin dört komşusu bir 4-döngü oluşturur ve bir 4-döngünün herhangi üç köşesi arasında komşu iki köşe bulunur.
-2. Yeni bileşende $s$'den gelen $1$ köşe, köşe sayısı tek olan $a$ bileşenin her birinden tek sayıda köşe ve öbür bileşenlerden çift sayıda köşe vardır. Bu yüzden köşe sayısının paritesi $1 + a$'nın paritesiyle aynıdır.
+2. Yeni bileşende $s$'den gelen $1$ köşe, tek sayıda köşesi olan $a$ bileşenin her birinden tek sayıda köşe ve öbür bileşenlerden çift sayıda köşe vardır. Bu yüzden köşe sayısının paritesi $1 + a$'nın paritesiyle aynıdır.
 3. Petersen çizgesinde üçgen yoktur, bu yüzden bir köşenin üç komşusu ikişer ikişer komşu değildir ve köşeyle birlikte bir pençe oluşturur. @fig:fctr-every-edge içindeki resim bir mükemmel eşleme gösteriyor.
 :::
 

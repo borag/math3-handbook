@@ -76,7 +76,7 @@ $G$'nin köşeleri $1, \dots, n$ olsun. $G$'nin Tutte matrisi $T$'de, $i < j$ ol
 :::
 
 ::: exercise exr:gmat-anderson {level=4}
-Anderson'ın yaptığı gibi [@anderson1971], @thm:gmat-tutte teoremini Hall teoreminden ispatlayın. $G$, Tutte koşulunu sağlasın ve $S$, $\operatorname{odd}(G - S) = \lvert S \rvert$ olan en büyük küme olsun. $G - S$ çizgesinin çift bileşeni olmadığını, her tek bileşenin faktör-kritik olduğunu ve Hall koşulunun $S$ ile tek bileşenler arasında sağlandığını ispatlayın.
+Anderson'ın yaptığı gibi [@anderson1971], @thm:gmat-tutte teoremini Hall teoreminden ispatlayın. $G$, Tutte koşulunu sağlasın ve $S$, $\operatorname{odd}(G - S) = \lvert S \rvert$ olan en büyük küme olsun. $G - S$ çizgesinin çift sayıda köşesi olan bileşeni olmadığını, tek sayıda köşesi olan her bileşenin faktör-kritik olduğunu ve Hall koşulunun $S$ ile tek bileşenler arasında sağlandığını ispatlayın.
 :::
 
 ::: exercise exr:gmat-blocks {level=4}

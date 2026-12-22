@@ -33,7 +33,7 @@ $K_5$ tam çizgesi ve $K_{3,3}$ tam iki parçalı çizgesi düzlemsel değildir.
 :::
 
 ::: proof
-$K_5$ çizgesi bağlantılıdır ve onun için $v = 5$, $e = 10$ olur. Ama $3v - 6 = 9 < 10$ olduğundan @eq:col-planar-edges sağlanmaz ve $K_5$ düzlemsel değildir. $K_{3,3}$ çizgesi bağlantılıdır ve onun için $v = 6$, $e = 9$ olur; ayrıca üçgen içermez, çünkü iki parçalıdır ve üçgen tek uzunlukta bir döngüdür. Ama $2v - 4 = 8 < 9$ olduğundan $K_{3,3}$ düzlemsel değildir.
+$K_5$ çizgesi bağlantılıdır ve onun için $v = 5$, $e = 10$ olur. Ama $3v - 6 = 9 < 10$ olduğundan @eq:col-planar-edges sağlanmaz ve $K_5$ düzlemsel değildir. $K_{3,3}$ çizgesi bağlantılıdır ve onun için $v = 6$, $e = 9$ olur; ayrıca üçgen içermez, çünkü iki parçalıdır ve üçgen, uzunluğu tek sayı olan bir döngüdür. Ama $2v - 4 = 8 < 9$ olduğundan $K_{3,3}$ düzlemsel değildir.
 :::
 
 ::: pitfall pit:col-edge-bound-one-way (Ayrıt sınırı düzlemsellik için bir test değildir)

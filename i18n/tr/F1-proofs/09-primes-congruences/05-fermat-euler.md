@@ -97,7 +97,7 @@ $$ a^m \cdot r_1 \cdots r_m \equiv r_1 \cdots r_m \pmod{n} . $$
 $r_1 \cdots r_m$ çarpımı $n$ ile aralarında asaldır, bu yüzden onu sadeleştirebiliriz ve geriye $a^m \equiv 1$ kalır.
 :::
 
-Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teoremidir. $n = 10$ için, $a$ tek olduğunda ve 5'in katı olmadığında $a^4 \equiv 1 \pmod{10}$ olduğunu söyler. @ex:pc-last-digit içindeki $7^{100}$ sayısının son basamağının 1 olmasının nedeni budur. Şimdi @pit:pc-no-division anlam kazanır: $\gcd(a, n) = 1$ olduğunda $a$'nın üsleri $n$ modülünde değil, $\varphi(n)$ modülünde indirgenebilir.
+Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teoremidir. $n = 10$ için, $a$ tek sayı olduğunda ve 5'in katı olmadığında $a^4 \equiv 1 \pmod{10}$ olduğunu söyler. @ex:pc-last-digit içindeki $7^{100}$ sayısının son basamağının 1 olmasının nedeni budur. Şimdi @pit:pc-no-division anlam kazanır: $\gcd(a, n) = 1$ olduğunda $a$'nın üsleri $n$ modülünde değil, $\varphi(n)$ modülünde indirgenebilir.
 
 ## Büyük kuvvetleri hesaplamak
 
@@ -107,7 +107,7 @@ Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teore
 1. girdi: $a \geq 0$, $k \geq 0$ ve $n \geq 2$ tam sayıları
 2. $r = 1$ ve $s = a \bmod n$ olsun
 3. $k > 0$ iken:
-4. | $k$ tekse $r$ yerine $rs \bmod n$ yazın
+4. | $k$ tek sayıysa $r$ yerine $rs \bmod n$ yazın
 5. | $s$ yerine $s^2 \bmod n$, $k$ yerine $\lfloor k/2 \rfloor$ yazın
 6. $a^k \bmod n$ olan $r$ değerini döndürün
 :::

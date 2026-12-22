@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lp-write
-1. “$n$ tek olsun. O zaman bir $k$ tam sayısı için $n = 2k + 1$ olur. Demek ki $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$ ve $2k^2 + 2k$ bir tam sayı olduğundan $n^2$ tektir.”
+1. “$n$ tek sayı olsun. O zaman bir $k$ tam sayısı için $n = 2k + 1$ olur. Demek ki $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$ ve $2k^2 + 2k$ bir tam sayı olduğundan $n^2$ tek sayıdır.”
 2. “Varsayalım” (“çelişki elde etmek için” ile birlikte) ispatı açar, “bu ... ile çelişir” ispatı kapatır.
 3. Üçüncü cümle: “$f$ örten olduğundan $f(x) = y$ olacak biçimde bir $x \in A$ vardır.”
 :::
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:lp-checks
 1. Hayır. $n = 0$ için `ℕ` içinde `0 - 1` değeri `0`'dır ve `0 < 0` yanlıştır. Doğru bir önerme `∀ n : ℕ, 0 < n → n - 1 < n` olur ve `omega` bunu ispatlar.
-2. Örneğin `theorem all_primes_odd : ∃ p : ℕ, p.Prime ∧ p % 2 = 1 := ⟨3, by norm_num⟩`. Bu, her asalın değil, bir asalın tek olduğunu söyler.
+2. Örneğin `theorem all_primes_odd : ∃ p : ℕ, p.Prime ∧ p % 2 = 1 := ⟨3, by norm_num⟩`. Bu, her asalın değil, bir asalın tek sayı olduğunu söyler.
 3. 1 sayısı. 0 sayısı kabul edilmez: 2, 0'ı böler ve 2 ne 1'dir ne de 0.
 :::
 
@@ -54,7 +54,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lp-find-fault
-1. İspat, “$n$ tek ise $n^2$ tektir” karşıtını ispatlıyor. İddia doğrudur: karşıt tersi olan “$n$ çift ise $n^2$ çifttir” önermesinin doğrudan bir ispatı vardır.
+1. İspat, “$n$ tek sayı ise $n^2$ tek sayıdır” karşıtını ispatlıyor. İddia doğrudur: karşıt tersi olan “$n$ çift ise $n^2$ çifttir” önermesinin doğrudan bir ispatı vardır.
 2. “$A$'yı atın” birleşim için bir kural değildir; $\cup$ sanki $+$ imiş gibi sadeleştirir. İddia yanlıştır: $A = \{1\}$, $B = \{1\}$, $C = \varnothing$ için $A \cup B = A \cup C = \{1\}$ olur ama $B \neq C$.
 3. $x - 2$'ye bölmek $x \neq 2$ varsayar, $x - 3$'e bölmek $x \neq 3$ varsayar. İddia doğrudur. Doğru bir ispat: bir çarpım ancak ve ancak çarpanlardan biri 0 ise 0'dır, bu yüzden $x = 2$ veya $x = 3$.
 4. Niceleyicilerin sırası yanlıştır. İspat, doğru olan $\forall x > 0 \; \exists y > 0 \; y < x$ önermesini gösterir. En küçük pozitif gerçek sayıyı vermez ve böyle bir sayı yoktur: aynı ispat her pozitif sayının daha küçük bir pozitif sayısı olduğunu gösterir.

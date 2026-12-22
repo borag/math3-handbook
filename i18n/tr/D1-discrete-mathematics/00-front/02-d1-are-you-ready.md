@@ -33,7 +33,7 @@ Bu test, bu kitabın F1 İspatlar'dan ve okul cebirinden kullandığı beceriler
 ## Sonlu ve sonsuz kümeler
 
 12. Güvercin yuvası ilkesini ifade edin. Herhangi 5 tam sayı arasında, 4'e bölündüğünde aynı kalanı veren iki tanesinin bulunduğunu ispatlayın. $\lfloor 17/5 \rfloor$ ve $\lfloor -17/5 \rfloor$ değerlerini hesaplayın.
-13. $\mathbb{N} = \{0, 1, 2, \dots\}$ kümesinden tek doğal sayıların $\{1, 3, 5, \dots\}$ kümesine birebir örten bir fonksiyon verin. $\{1, \dots, 5\}$ kümesinden $\{1, \dots, 4\}$ kümesine neden birebir bir fonksiyon yoktur?
+13. $\mathbb{N} = \{0, 1, 2, \dots\}$ kümesinden tek sayı olan doğal sayıların $\{1, 3, 5, \dots\}$ kümesine birebir örten bir fonksiyon verin. $\{1, \dots, 5\}$ kümesinden $\{1, \dots, 4\}$ kümesine neden birebir bir fonksiyon yoktur?
 
 ## Okul cebiri
 

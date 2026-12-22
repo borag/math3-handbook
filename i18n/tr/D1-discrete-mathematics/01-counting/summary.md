@@ -13,7 +13,7 @@ reviewed_by: ""
 - $n$ elemanlı bir kümenin $2^n$ alt kümesi vardır (@thm:count-subsets). Bu sonuç, alt kümeler ile ikili kelimeler arasındaki birebir örten fonksiyondan çıkar. Bir program, ikili düzende 0'dan $2^n - 1$'e kadar sayarak bunları listeler (@alg:enumerate-subsets).
 - Eşleme yoluyla ispat, iki kümenin aynı büyüklükte olduğunu aralarındaki birebir örten bir fonksiyonla gösterir. 1 elemanını ekleyip çıkarmak, $[n]$ kümesinin çift sayıda elemanlı ve tek sayıda elemanlı alt kümelerinin eşit sayıda olduğunu gösterir (@prop:cnt-even-odd).
 - İki yoldan sayma, bir ikililer kümesini satırlara göre ve sütunlara göre sayar ve iki toplam birbirine eşittir (@thm:double-counting). Her iki tarafın da saydığı kümeyi her zaman adlandırın.
-- El sıkışma sayımı: derecelerin toplamı, el sıkışma sayısının iki katıdır (@prop:handshake-count). Bu yüzden el sıkışma sayısı tek olan kişilerin sayısı çifttir.
+- El sıkışma sayımı: derecelerin toplamı, el sıkışma sayısının iki katıdır (@prop:handshake-count). Bu yüzden el sıkışma sayısı tek sayı olan kişilerin sayısı çift sayıdır.
 
 ## Semboller
 

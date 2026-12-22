@@ -51,7 +51,7 @@ $s_1 \le \dots \le s_n$, bir $T$ turnuvasının puan dizisi olsun. $T$'nin ancak
 :::
 
 ::: exercise exr:dig-richardson-strong {level=3}
-$D$, tek uzunlukta yönlü döngüsü olmayan güçlü bağlantılı bir yönlü çizge olsun. Bir $r$ köşesi seçin. $r$'den bir $v$ köşesine giden bütün yönlü yürüyüşlerin uzunluklarının paritesinin aynı olduğunu gösterin. Sonra $r$'den çift uzaklıktaki köşelerin kümesinin bir çekirdek olduğunu gösterin.
+$D$, uzunluğu tek sayı olan yönlü döngüsü olmayan güçlü bağlantılı bir yönlü çizge olsun. Bir $r$ köşesi seçin. $r$'den bir $v$ köşesine giden bütün yönlü yürüyüşlerin uzunluklarının paritesinin aynı olduğunu gösterin. Sonra $r$'den çift uzaklıktaki köşelerin kümesinin bir çekirdek olduğunu gösterin.
 :::
 
 ::: exercise exr:dig-insertion-count {level=3}

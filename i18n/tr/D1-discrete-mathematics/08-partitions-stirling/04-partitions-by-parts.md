@@ -82,7 +82,7 @@ $$ \sum_{n \ge 0} p_k(n) \, x^n = \frac{x^k}{(1 - x) (1 - x^2) \cdots (1 - x^k)}
 $k = 2$ için bu $x^2 / ((1 - x)(1 - x^2))$'dir ve basit kesirlere ayırma yine $\lfloor n/2 \rfloor$ verir.
 
 ::: example ex:ptn-self-conjugate (Kendine eşlenik bölüntüler)
-$\lambda' = \lambda$ ise bölüntü kendine eşleniktir, yani diyagramı köşegene göre simetriktir. 8'in bölüntüleri arasında bunlar $4 + 2 + 1 + 1$ ve $3 + 3 + 2$'dir. $4 + 2 + 1 + 1$ diyagramını, her biri geriye kalan ilk satırdan ve ilk sütundan oluşan kancalara ayırın: kancalar $7$ ve $1$ hücrelidir. $3 + 3 + 2$ için kancalar $5$ ve $3$ hücrelidir. Simetrik bir kancanın hücre sayısı tektir ve kancalar küçülür. @exr:ptn-self-conjugate alıştırması bunu, parçaları farklı ve tek olan bölüntülerle bir birebir eşlemeye dönüştürür.
+$\lambda' = \lambda$ ise bölüntü kendine eşleniktir, yani diyagramı köşegene göre simetriktir. 8'in bölüntüleri arasında bunlar $4 + 2 + 1 + 1$ ve $3 + 3 + 2$'dir. $4 + 2 + 1 + 1$ diyagramını, her biri geriye kalan ilk satırdan ve ilk sütundan oluşan kancalara ayırın: kancalar $7$ ve $1$ hücrelidir. $3 + 3 + 2$ için kancalar $5$ ve $3$ hücrelidir. Simetrik bir kancanın hücre sayısı tek sayıdır ve kancalar küçülür. @exr:ptn-self-conjugate alıştırması bunu, parçaları farklı tek sayılar olan bölüntülerle bir birebir eşlemeye dönüştürür.
 :::
 
 ::: check chk:ptn-parts

@@ -25,7 +25,7 @@ Her $G$ çizgesi için $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$ olur.
 ::: lean thm:col-vizing
 :::
 
-İspat için bkz. [@west2001, Kısım 7.1]. İki değer de ortaya çıkar. Çift uzunlukta bir döngüde $\chi' = 2 = \Delta$ olur. Tek uzunlukta bir $C_n$ döngüsünde $\chi' = 3 = \Delta + 1$ olur, çünkü her renk sınıfı $n$ ayrıttan en çok $(n - 1)/2$ tanesini içeren bir eşlemedir, bu yüzden iki sınıf hepsini alamaz.
+İspat için bkz. [@west2001, Kısım 7.1]. İki değer de ortaya çıkar. Uzunluğu çift sayı olan bir döngüde $\chi' = 2 = \Delta$ olur. Uzunluğu tek sayı olan bir $C_n$ döngüsünde $\chi' = 3 = \Delta + 1$ olur, çünkü her renk sınıfı $n$ ayrıttan en çok $(n - 1)/2$ tanesini içeren bir eşlemedir, bu yüzden iki sınıf hepsini alamaz.
 
 ## Herkesin herkesle oynadığı turnuva
 
@@ -34,9 +34,9 @@ $n \ge 2$ olsun. O zaman $n$ çift ise $\chi'(K_n) = n - 1$, $n$ tek ise $\chi'(
 :::
 
 ::: proof
-$n$ çift olsun ve $m = n - 1$ olsun; $m$ tektir. Köşeleri $0, 1, \dots, m - 1$ ve $\infty$ diye adlandırın. Her $r \in \{0, \dots, m - 1\}$ turu için $M_r$ kümesi, $i \ne j$, $i, j < m$ ve $i + j \equiv 2r \pmod{m}$ koşullarını sağlayan $\{i, j\}$ ayrıtlarından ve $\{r, \infty\}$ ayrıtından oluşsun.
+$n$ çift olsun ve $m = n - 1$ olsun; $m$ tek sayıdır. Köşeleri $0, 1, \dots, m - 1$ ve $\infty$ diye adlandırın. Her $r \in \{0, \dots, m - 1\}$ turu için $M_r$ kümesi, $i \ne j$, $i, j < m$ ve $i + j \equiv 2r \pmod{m}$ koşullarını sağlayan $\{i, j\}$ ayrıtlarından ve $\{r, \infty\}$ ayrıtından oluşsun.
 
-$M_r$'nin bir mükemmel eşleme olduğunu gösterelim. $m$ tek olduğu için 2'nin $m$ modülünde tersi vardır. $i < m$ olan bir köşe alın. $M_r$ içindeki eşi, $j \equiv 2r - i \pmod m$ koşulunu sağlayan $j$ olmak zorundadır ve böyle yalnızca bir $j$ vardır. Bu $j$, ancak ve ancak $2i \equiv 2r$ ise, yani $i = r$ ise $i$'ye eşittir. Böylece $r$'den farklı her $i$'nin $m$'nin altında $i$'den farklı tek bir eşi vardır, $r$'nin ise orada eşi yoktur; $r$, $\infty$ ile eşlenir. Her ayrıt tek bir $M_r$ içinde yer alır, çünkü $r$, $2r \equiv i + j$ ile belirlenir, $\{i, \infty\}$ ayrıtı için ise $r = i$ ile belirlenir. Böylece $m$ tur, $m = n - 1$ renkli bir ayrıt boyaması verir. @eq:col-index-lower eşitsizliğinden $\chi'(K_n) \ge \Delta = n - 1$ olur.
+$M_r$'nin bir mükemmel eşleme olduğunu gösterelim. $m$ tek sayı olduğu için 2'nin $m$ modülünde tersi vardır. $i < m$ olan bir köşe alın. $M_r$ içindeki eşi, $j \equiv 2r - i \pmod m$ koşulunu sağlayan $j$ olmak zorundadır ve böyle yalnızca bir $j$ vardır. Bu $j$, ancak ve ancak $2i \equiv 2r$ ise, yani $i = r$ ise $i$'ye eşittir. Böylece $r$'den farklı her $i$'nin $m$'nin altında $i$'den farklı tek bir eşi vardır, $r$'nin ise orada eşi yoktur; $r$, $\infty$ ile eşlenir. Her ayrıt tek bir $M_r$ içinde yer alır, çünkü $r$, $2r \equiv i + j$ ile belirlenir, $\{i, \infty\}$ ayrıtı için ise $r = i$ ile belirlenir. Böylece $m$ tur, $m = n - 1$ renkli bir ayrıt boyaması verir. @eq:col-index-lower eşitsizliğinden $\chi'(K_n) \ge \Delta = n - 1$ olur.
 
 $n$ tek olsun. $K_n$ içindeki bir eşleme en çok $(n - 1)/2$ ayrıt içerir, bu yüzden $k$ eşleme en çok $k(n - 1)/2$ ayrıt içerir. $n(n - 1)/2$ ayrıtın hepsi örtülmelidir, bu yüzden $k \ge n$ olur. Üst sınır için bir köşe ekleyerek $K_{n+1}$'i elde edin, ayrıtlarını $n$ renkle boyayın ve yeni köşeyi yeniden silin.
 :::

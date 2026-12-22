@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tur-stability
-1. İspat, $C$'nin kirişi olmadığını ve $w$'den geçen döngünün $C$'den kısa olmadığını kullanır. İkisi de en kısa tek uzunlukta döngü ister.
+1. İspat, $C$'nin kirişi olmadığını ve $w$'den geçen döngünün $C$'den kısa olmadığını kullanır. İkisi de uzunluğu tek sayı olan en kısa döngüyü ister.
 2. Petersen çizgesinin çevresi 5'tir, yani üçgeni yoktur ve 5-döngüleri iki parçalı olmadığını gösterir. En küçük derecesi $3 \le 2 \cdot 10/5 = 4$'tür.
 3. $C_5 = v_1 \dots v_5$ alın ve $v_1$ ile $v_3$'e bağlı bir $w$ köşesi ekleyin.
 :::
@@ -85,7 +85,7 @@ $f$, kapalı ve sınırlı $\Delta$ kümesinde süreklidir, yani bir maksimumu v
 :::
 
 ::: solution exr:tur-odd-girth
-@thm:tur-andrasfai ispatını, uzunluğu $\ell \ge 2k + 1 \ge 5$ olan en kısa tek uzunlukta döngü $C$ ile izleyin. Döngünün kirişi yoktur ve $C$ dışındaki her köşenin $C$ üzerinde aynı argümanla en çok iki komşusu vardır. Yani $\sum_{v \in C} \deg v \le 2n$. Ama toplam $\ell \cdot \frac{2n}{2k+1} \ge 2n$'den büyüktür. $C_{2k+1}$ çizgesinin, parçaları $t$ boyutlu olan şişirilmesinde en kısa tek uzunlukta döngünün uzunluğu $2k + 1$'dir ve her derece $2t = \frac{2n}{2k+1}$'dir.
+@thm:tur-andrasfai ispatını, uzunluğu tek sayı olan en kısa döngü $C$ ile izleyin; bu döngünün uzunluğu $\ell \ge 2k + 1 \ge 5$ olsun. Döngünün kirişi yoktur ve $C$ dışındaki her köşenin $C$ üzerinde aynı argümanla en çok iki komşusu vardır. Yani $\sum_{v \in C} \deg v \le 2n$. Ama toplam $\ell \cdot \frac{2n}{2k+1} \ge 2n$'den büyüktür. $C_{2k+1}$ çizgesinin, parçaları $t$ boyutlu olan şişirilmesinde uzunluğu tek sayı olan en kısa döngünün uzunluğu $2k + 1$'dir ve her derece $2t = \frac{2n}{2k+1}$'dir.
 :::
 
 ::: solution exr:tur-polarity

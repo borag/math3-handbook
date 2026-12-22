@@ -136,7 +136,7 @@ reviewed_by: ""
 :::
 
 ::: hint exr:ptid-sudler
-1. Çarpanlar, tek pozitif sayılardan oluşan $A$ ve $B$ adlı iki küme verir ve ağırlık $x^{|A| - |B|} q^{\Sigma A + \Sigma B}$ olur.
+1. Çarpanlar, pozitif tek sayılardan oluşan $A$ ve $B$ adlı iki küme verir ve ağırlık $x^{|A| - |B|} q^{\Sigma A + \Sigma B}$ olur.
 2. $A$ kümesini $\{(a + 1)/2\}$ kümesine, $B$ kümesini $\{(b - 1)/2\}$ kümesine eşleyin, @lem:ptid-wright lemmasını uygulayın ve sonucun parçalarını ikiyle çarpın.
 3. [@sudler1966] kaynağına bakın.
 :::

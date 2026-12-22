@@ -28,7 +28,7 @@ Bloklar türce dönüşümlüdür; bu yüzden ilk ve son blok, ancak ve ancak $c
 
 - $X$ ilk bloktur. Hiçbir şey değişmez ve hiçbir zaman da değişmeyecektir, çünkü $k$. madenî para ilk blokta kalır.
 - $X$, ilk ve son blokların kesinlikle arasındadır. İki komşusu aynı türdendir ve $X$ ayrılınca birleşirler: $c$ 2 azalır. Önde $X$, eski ilk blokla aynı türdense onunla birleşir; değilse $X$ yeni bir bloktur. Yani $c$ 1 ya da 2 azalır.
-- $X$ son bloktur ve $c \ge 2$. Onu çıkarmak $c$'yi 1 azaltır ve hiçbir blok birleşmez. Önde $X$, ancak ve ancak iki blok aynı türdense, yani $c$ tekse, eski ilk blokla birleşir. Yani $c$ tekse 1 azalır, çiftse aynı kalır.
+- $X$ son bloktur ve $c \ge 2$. Onu çıkarmak $c$'yi 1 azaltır ve hiçbir blok birleşmez. Önde $X$, ancak ve ancak iki blok aynı türdense, yani $c$ tek sayıysa, eski ilk blokla birleşir. Yani $c$ tek sayıysa 1 azalır, çift sayıysa aynı kalır.
 
 Her durumda $c$ hiç artmaz, dolayısıyla $c$ bir monovaryanttır. Bir doğal sayıdır, bu yüzden belli bir hamleden sonra sabit kalır. Sonraki her hamle ya ilk bloğu alır ve satır bir daha hiç değişmez, ya da $c$ çiftken son bloğu alır. İkinci durumda hamle son bloğu öne koyar ve diğerlerini bir yer sağa kaydırır; böylece blokların sırasını bir adım döndürür.
 

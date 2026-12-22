@@ -32,8 +32,8 @@ example : ∀ m n : ℤ, Odd m → Odd n → Even (m + n) := by
 
 Satır satır:
 
-1. `intro m n hm hn`, “$m$ ve $n$ tam sayı olsun ve bunların tek olduğunu varsayalım” demektir. Hedefteki “her” niceleyicisini ve hipotezleri bağlama taşır.
-2. `rcases hm with ⟨k, hk⟩`, “$m$ tektir” hipotezini parçalar. Bir `k` tanığı ve `hk : m = 2 * k + 1` bilgisini verir. Bu, “@def:odd gereğince $m = 2k + 1$ olacak şekilde bir $k$ tam sayısı vardır” demektir.
+1. `intro m n hm hn`, “$m$ ve $n$ tam sayı olsun ve bunların tek sayı olduğunu varsayalım” demektir. Hedefteki “her” niceleyicisini ve hipotezleri bağlama taşır.
+2. `rcases hm with ⟨k, hk⟩`, “$m$ tek sayıdır” hipotezini parçalar. Bir `k` tanığı ve `hk : m = 2 * k + 1` bilgisini verir. Bu, “@def:odd gereğince $m = 2k + 1$ olacak şekilde bir $k$ tam sayısı vardır” demektir.
 3. Sonraki satır aynı işi `l` harfiyle $n$ için yapar. Lean de iki harfe ihtiyaç duyar (@pit:pf-same-letter).
 4. `exact ⟨k + l + 1, by omega⟩`, “$m + n$ çifttir” için $k + l + 1$ tanığını ve $m + n = (k + l + 1) + (k + l + 1)$ denkleminin ispatını verir. `omega` taktiği, `hk` ve `hl` hipotezlerinden yola çıkarak tam sayılarla ilgili bu türden denklemleri ve eşitsizlikleri ispatlar.
 
@@ -41,7 +41,7 @@ Satır satır:
 
 ## apply
 
-`apply` taktiği, hükmü hedefle eşleşen bir teoremi kullanır. Geriye kalan hedefler, teoremin hipotezleridir. Mathlib'de `Odd.mul`, @prop:pf-odd-product gibi iki tek sayının çarpımının tek olduğunu söyler.
+`apply` taktiği, hükmü hedefle eşleşen bir teoremi kullanır. Geriye kalan hedefler, teoremin hipotezleridir. Mathlib'de `Odd.mul`, @prop:pf-odd-product gibi iki tek sayının çarpımının tek sayı olduğunu söyler.
 
 ```lean
 example (n : ℤ) (h : Odd n) : Odd (n * n) := by
@@ -78,7 +78,7 @@ example (n : ℤ) (h : Even (n ^ 2)) : Even n := by
   exact h2 h
 ```
 
-İkinci satır, kâğıt üzerinde @prop:even-or-odd önermesinin yaptığı gibi “$n$ çift değildir” ifadesini “$n$ tektir” ifadesine çevirir. Üçüncü satır, bir tek sayının karesinin tek olduğunu söyler. Dördüncü satır bunu “$n^2$ çift değildir” ifadesine çevirir. Son satır bunu, $n^2$'nin çift olduğunu söyleyen `h` ile birleştirir. Bir önerme ve onun değillemesi birlikte `False` ispatlar.
+İkinci satır, kâğıt üzerinde @prop:even-or-odd önermesinin yaptığı gibi “$n$ çift değildir” ifadesini “$n$ tektir” ifadesine çevirir. Üçüncü satır, tek sayı olan bir tam sayının karesinin tek sayı olduğunu söyler. Dördüncü satır bunu “$n^2$ çift değildir” ifadesine çevirir. Son satır bunu, $n^2$'nin çift olduğunu söyleyen `h` ile birleştirir. Bir önerme ve onun değillemesi birlikte `False` ispatlar.
 
 @sec:proof-by-contradiction kısmındaki teorem, Mathlib'de `irrational_sqrt_two` olarak bulunur. Önermesi `Irrational √2`'dir. Burada `Irrational x`, $x$'in hiçbir rasyonel sayıya eşit olmadığı anlamına gelir. Mathlib'deki ispatı, asal sayılarla ilgili daha genel olguları kullanır.
 

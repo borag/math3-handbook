@@ -101,7 +101,7 @@ reviewed_by: ""
 ::: solution exr:lbl-even-cycles
 1. $L = \sum_{m \ge 1} x^{2m}/(2m)$ olsun. O zaman $L' = x/(1 - x^2)$, dolayısıyla $B' = L' B$. Ayrıca $2L = \log \frac{1}{1 - x^2}$, bu yüzden @lem:smb-exp-log gereğince $B^2 = \exp(2L) = 1/(1 - x^2)$.
 2. $(1 - x^2) B' = x B$ içindeki $x^n/n!$'in katsayıları $b_{n+1} - n (n - 1) b_{n-1} = n \, b_{n-1}$ verir, yani $b_{n+1} = n^2 b_{n-1}$. $b_0 = 1$ ve $b_1 = 0$ ile bu, iddiaları verir.
-3. $n = 4$ için: 6 tane 4-devir ve iki 2-devirden oluşan 3 permütasyon, devirleri çift uzunluklu 9 permütasyon verir. Birim permütasyon ve bir 3-devri olan 8 permütasyon, devirleri tek uzunluklu 9 permütasyon verir.
+3. $n = 4$ için: 6 tane 4-devir ve iki 2-devirden oluşan 3 permütasyon, bütün devirlerinin uzunluğu çift sayı olan 9 permütasyon verir. Birim permütasyon ve bir 3-devri olan 8 permütasyon, bütün devirlerinin uzunluğu tek sayı olan 9 permütasyon verir.
 :::
 
 ::: hint exr:lbl-exp-formula-proof

@@ -101,7 +101,7 @@ for len(s.queue) > 0 {
 }
 ```
 
-`shrink` fonksiyonu tabanı, $u$ ve $v$'den köke giden yollardaki ilk ortak taban olarak bulur. Döngü boyunca ebeveyn işaretçilerini kaydeder, böylece `flip` daha sonra bir artırıcı yolu çiçekten yükseltebilir. @fig:gmat-blossom içinde kuyrukta önce $r$ ve $f$ bulunur. $b$ köşesi $c_1$ ve $c_4$'ü tek yapar, sonra $c_2$ kendi ağacındaki $c_3$ çift köşesini bulur. Daraltmadan sonra $c_1$ çifttir ve $f$'nin ağacındaki $h$ çift köşesine giden ayrıtı, @fig:gmat-shrink içindeki yolu verir.
+`shrink` fonksiyonu tabanı, $u$ ve $v$'den köke giden yollardaki ilk ortak taban olarak bulur. Döngü boyunca ebeveyn işaretçilerini kaydeder, böylece `flip` daha sonra bir artırıcı yolu çiçekten yükseltebilir. @fig:gmat-blossom içinde kuyrukta önce $r$ ve $f$ bulunur. $b$ köşesi $c_1$ ve $c_4$'ü tek köşe yapar, sonra $c_2$ kendi ağacındaki $c_3$ çift köşesini bulur. Daraltmadan sonra $c_1$ çifttir ve $f$'nin ağacındaki $h$ çift köşesine giden ayrıtı, @fig:gmat-shrink içindeki yolu verir.
 
 ::: theorem thm:gmat-blossom-correct (Çiçek algoritması doğrudur)
 @alg:gmat-blossom bir en büyük $M$ eşlemesi döndürür. Son ormanının tek köşelerinin $A$ kümesi bir engeldir.

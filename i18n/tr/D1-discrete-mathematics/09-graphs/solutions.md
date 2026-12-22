@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:graph-models
 1. Bu, kasabadan çıkan yolların sayısıdır, yani kasabanın derecesidir.
-2. Tek-çift argümanı bunu yasaklamaz. Yalnızca 3 ve 5 köprüsü olan iki parçanın köprü sayısı tektir, bu yüzden böyle bir yürüyüş bu parçalardan birinde başlamalı ve ötekinde bitmelidir. Hierholzer'in ispatladığı karşıt gereğince, her parçadan her öbür parçaya köprülerle gidilebiliyorsa yürüyüş vardır.
+2. Tek-çift argümanı bunu yasaklamaz. Yalnızca 3 ve 5 köprüsü olan iki parçanın köprü sayısı tek sayıdır, bu yüzden böyle bir yürüyüş bu parçalardan birinde başlamalı ve ötekinde bitmelidir. Hierholzer'in ispatladığı karşıt gereğince, her parçadan her öbür parçaya köprülerle gidilebiliyorsa yürüyüş vardır.
 3. Bir ayrıt yalnızca en az bir öğrencinin her iki sınava da girdiğini kaydeder, bu da aynı zaman diliminin kullanılmasını yasaklar. Bir öğrenci de çok öğrenci de aynı kuralı verir, bu yüzden bir ayrıt yeterlidir.
 :::
 
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:graph-handshake
 1. Derecelerin toplamı $16$'dır, bu yüzden $8$ ayrıt vardır.
-2. Hayır. Derecesi tek olan beş köşe, derecesi tek olan köşelerin sayısının tek olması demektir; bu @thm:odd-degree-even ile çelişir.
+2. Hayır. Derecesi tek sayı olan beş köşe, derecesi tek sayı olan köşelerin sayısının tek sayı olması demektir; bu @thm:odd-degree-even ile çelişir.
 3. $(3, 3, 3, 3)$: 3'ü atınca $(2, 2, 2)$, sonra 2'yi atınca $(1, 1)$, sonra $(0)$ elde edilir. Liste çizgeseldir ve çizge $K_4$'tür. $(3, 3, 1, 1)$: 3'ü atınca $(2, 0, 0)$ elde edilir; sonra 2'yi atın: sonraki iki terim 0'dır ve $-1$ olur. Liste çizgesel değildir.
 :::
 
@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:graph-degrees
 1. $\deg a = 2$, $\deg b = 3$, $\deg c = 3$, $\deg d = 3$, $\deg e = 2$, $\deg f = 1$. Derece dizisi $(3, 3, 3, 2, 2, 1)$'dir; $\delta(G) = 1$ ve $\Delta(G) = 3$.
 2. Toplam $14 = 2 \cdot 7$'dir ve 7 ayrıt vardır.
-3. Derecesi tek olan köşeler $b$, $c$, $d$, $f$'dir: dört tane, yani çift sayıda.
+3. Derecesi tek sayı olan köşeler $b$, $c$, $d$, $f$'dir: dört tane, yani çift sayıda.
 :::
 
 ::: solution exr:graph-complement-count
@@ -103,7 +103,7 @@ $K_n$: $n$ köşe, $\binom{n}{2}$ ayrıt, her derece $n - 1$. $P_n$: $n$ köşe,
 :::
 
 ::: solution exr:graph-regular-exists
-$n$ köşeli bir $r$-düzenli çizge varsa @thm:handshake gereğince $nr = 2m$'dir, yani $nr$ çifttir. Tersine, $0, \dots, n - 1$ köşelerini bir çemberin çevresine yerleştirin. $r = 2s$ çiftse, her $i$ köşesini $i \pm 1, \dots, i \pm s$ köşelerine bağlayın; sayılar mod $n$ alınır. $2s \le n - 1$ olduğundan bunlar $2s$ farklı köşedir, dolayısıyla her derece $r$'dir. $r = 2s + 1$ tekse $n$ çifttir. Her $i$'yi önceki gibi ve ayrıca $i + n/2$'ye bağlayın. $2s + 1 \le n - 1$ olduğundan $s < n/2$'dir, bu yüzden karşıdaki köşe yenidir ve her derece $2s + 1$'dir.
+$n$ köşeli bir $r$-düzenli çizge varsa @thm:handshake gereğince $nr = 2m$'dir, yani $nr$ çifttir. Tersine, $0, \dots, n - 1$ köşelerini bir çemberin çevresine yerleştirin. $r = 2s$ çiftse, her $i$ köşesini $i \pm 1, \dots, i \pm s$ köşelerine bağlayın; sayılar mod $n$ alınır. $2s \le n - 1$ olduğundan bunlar $2s$ farklı köşedir, dolayısıyla her derece $r$'dir. $r = 2s + 1$ tek sayıysa $n$ çift sayıdır. Her $i$'yi önceki gibi ve ayrıca $i + n/2$'ye bağlayın. $2s + 1 \le n - 1$ olduğundan $s < n/2$'dir, bu yüzden karşıdaki köşe yenidir ve her derece $2s + 1$'dir.
 :::
 
 ::: solution exr:graph-petersen
@@ -118,7 +118,7 @@ $n$ köşeli bir $r$-düzenli çizge varsa @thm:handshake gereğince $nr = 2m$'d
 :::
 
 ::: solution exr:graph-self-complementary
-1. $G$ ve $\overline{G}$'nin ayrıt sayısı aynı $m$'dir ve $2m = \binom{n}{2}$'dir. Demek ki $m = n(n-1)/4$ ve 4, $n(n - 1)$'i böler. $n$ ile $n - 1$'den biri tektir, dolayısıyla 4 diğerini böler ve $n \equiv 0$ ya da $1 \pmod 4$'tür.
+1. $G$ ve $\overline{G}$'nin ayrıt sayısı aynı $m$'dir ve $2m = \binom{n}{2}$'dir. Demek ki $m = n(n-1)/4$ ve 4, $n(n - 1)$'i böler. $n$ ile $n - 1$'den biri tek sayıdır, dolayısıyla 4 diğerini böler ve $n \equiv 0$ ya da $1 \pmod 4$'tür.
 2. @chk:graph-isomorphism gereğince $P_4$ ve @ex:graph-c5-self-complementary gereğince $C_5$.
 3. Her biri iki köşeli dört küme $A$, $B$, $C$, $D$ alın. $B$'nin iki köşesini ve $C$'nin iki köşesini birleştirin. $A$'nın her köşesini $B$'nin her köşesine, $B$'nin her köşesini $C$'nin her köşesine ve $C$'nin her köşesini $D$'nin her köşesine bağlayın. Bu, $1 + 1 + 4 + 4 + 4 = 14 = 28/2$ ayrıt verir. Tümleyende, iç ayrıtı olan kümeler $A$ ve $D$'dir ve kümeler $C$, $A$, $D$, $B$ sırasıyla bağlıdır. Dolayısıyla $A, B, C, D$ kümelerini bu sırayla $C, A, D, B$ kümelerine, ikişer ikişer gönderen fonksiyon, $G$'den $\overline{G}$'ye bir izomorfizmadır.
 :::

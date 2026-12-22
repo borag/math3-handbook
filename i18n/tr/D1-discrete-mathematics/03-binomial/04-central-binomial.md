@@ -33,7 +33,7 @@ Oran ancak ve ancak $n - k > k + 1$, yani $k < (n-1)/2$ ise 1'den büyüktür ve
 ::: lean prop:bin-unimodal
 :::
 
-Demek ki @fig:binomial-rows içindeki resimde olduğu gibi her satır ortasına kadar yükselir, sonra alçalır. Çift numaralı $2n$. satırda yükseliş $k = n$ noktasında biter ve $\binom{2n}{n}$, satırın bütün öbür elemanlarından büyüktür. Tek numaralı bir satırda ortadaki iki eleman eşit ve en büyüktür. Önce artıp sonra azalan bir diziye tek tepeli (unimodal) dizi denir.
+Demek ki @fig:binomial-rows içindeki resimde olduğu gibi her satır ortasına kadar yükselir, sonra alçalır. Çift numaralı $2n$. satırda yükseliş $k = n$ noktasında biter ve $\binom{2n}{n}$, satırın bütün öbür elemanlarından büyüktür. Numarası tek sayı olan bir satırda ortadaki iki eleman eşit ve en büyüktür. Önce artıp sonra azalan bir diziye tek tepeli (unimodal) dizi denir.
 
 ## 4'ün kuvvetleriyle sınırlar
 

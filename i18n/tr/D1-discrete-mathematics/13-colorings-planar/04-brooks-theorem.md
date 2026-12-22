@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tam çizgeler ve tek uzunlukta döngüler, açgözlü $\chi(G) \le \Delta(G) + 1$ sınırına ulaşır. R. L. Brooks 1941'de, bağlantılı başka hiçbir çizgenin bu sınıra ulaşmadığını ispatladı [@brooks1941]. Teoremini ifade edeceğiz ve önemli bir özel durumunu ispatlayacağız.
+Tam çizgeler ve uzunluğu tek sayı olan döngüler, açgözlü $\chi(G) \le \Delta(G) + 1$ sınırına ulaşır. R. L. Brooks 1941'de, bağlantılı başka hiçbir çizgenin bu sınıra ulaşmadığını ispatladı [@brooks1941]. Teoremini ifade edeceğiz ve önemli bir özel durumunu ispatlayacağız.
 
 ## İfade
 
 ::: theorem thm:brooks (Brooks teoremi)
-$G$ bağlantılı bir çizge olsun. $G$ ne bir tam çizge ne de tek uzunlukta bir döngü ise şu eşitsizlik geçerlidir:
+$G$ bağlantılı bir çizge olsun. $G$ ne bir tam çizge ne de uzunluğu tek sayı olan bir döngü ise şu eşitsizlik geçerlidir:
 $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 :::
 
@@ -38,7 +38,7 @@ Aynı fikir, tam teoremin L. Lovász'a ait ispatının da başlangıcıdır. Bu 
 :::
 
 ::: pitfall pit:col-brooks-connected (Brooks teoreminin varsayımlarını okuyun)
-Teorem bağlantılı çizgeler hakkındadır. İki bileşeni olan, biri üçgen diğeri uzun bir yol olan bir çizgede $\Delta = 2$'dir ve bu çizge 3 renk gerektirir. Bu bir çelişki değildir: üçgen, tam bir bileşendir. Ayrıca istisna, tek uzunlukta bir döngünün kendisidir, böyle bir döngü içeren bir çizge değildir: $W_5$ tekerleği bir 5-döngüsü içerir, yine de teorem ona uygulanır.
+Teorem bağlantılı çizgeler hakkındadır. İki bileşeni olan, biri üçgen diğeri uzun bir yol olan bir çizgede $\Delta = 2$'dir ve bu çizge 3 renk gerektirir. Bu bir çelişki değildir: üçgen, tam bir bileşendir. Ayrıca istisna, uzunluğu tek sayı olan bir döngünün kendisidir, böyle bir döngü içeren bir çizge değildir: $W_5$ tekerleği bir 5-döngüsü içerir, yine de teorem ona uygulanır.
 :::
 
 ::: check chk:col-brooks

@@ -18,7 +18,7 @@ Her iddia için hedefi “... olsun. O zaman ...” biçiminde yazın, ona uyan 
 ::: exercise exr:lp-find-fault {level=1}
 Her ispatta bir hata var. Hatalı satırı bulun, hatayı @sec:common-faults içindeki sözcüklerle adlandırın ve iddianın doğru olup olmadığını söyleyin.
 
-1. İddia: $n^2$ tek ise $n$ tektir. “İspat: $n$ tek olsun, $n = 2k + 1$. O zaman $n^2 = 4k^2 + 4k + 1$ tektir.”
+1. İddia: $n^2$ tek sayı ise $n$ tek sayıdır. “İspat: $n$ tek sayı olsun, $n = 2k + 1$. O zaman $n^2 = 4k^2 + 4k + 1$ tek sayıdır.”
 2. İddia: bütün $A$, $B$, $C$ kümeleri için $A \cup B = A \cup C$ ise $B = C$ olur. “İspat: iki taraftan da $A$'yı çıkarın.”
 3. İddia: $x^2 - 5x + 6 = 0$ denkleminin çözümleri 2 ve 3'tür, başka çözüm yoktur. “İspat: $x^2 - 5x + 6 = (x - 2)(x - 3)$. $x - 2$ ile bölerek $x = 3$ bulunur, $x - 3$ ile bölerek $x = 2$ bulunur.”
 4. İddia: her $x > 0$ gerçek sayısı için $y < x$ olan bir $y > 0$ gerçek sayısı vardır, o hâlde en küçük pozitif gerçek sayı vardır. “İspat: $x > 0$ olsun ve $y = x / 2$ alın.”
@@ -29,7 +29,7 @@ Aşağıdaki ispatı @sec:writing-proofs içindeki sözcüklerle yeniden yazın:
 :::
 
 ::: exercise exr:lp-lean-odd-square {level=1 lean=true}
-Tek sayı olan bir tam sayının karesinin de tek olduğunun ispatını tamamlayın. Mathlib, `Odd n` ifadesini “`n = 2 * k + 1` olan bir `k` vardır” diye yazar.
+Tek sayı olan bir tam sayının karesinin de tek sayı olduğunun ispatını tamamlayın. Mathlib, `Odd n` ifadesini “`n = 2 * k + 1` olan bir `k` vardır” diye yazar.
 
 ```lean
 example (n : ℤ) (h : Odd n) : Odd (n ^ 2) := by

@@ -12,7 +12,7 @@ Bu kısımda hamleler her zaman geri alınabilir. O zaman durum çizgesi bileşe
 
 ## Yine lambalar
 
-Kısım 2'deki $n \ge 3$ lambalık sıraya dönün. Başlangıçta bütün lambalar sönüktür. @prop:ivt-lamps gereğince, $c_0 + c_1$ ya da $c_1 + c_2$ tek olan bir duruma ulaşılamaz. Karşıtı da doğrudur.
+Kısım 2'deki $n \ge 3$ lambalık sıraya dönün. Başlangıçta bütün lambalar sönüktür. @prop:ivt-lamps gereğince, $c_0 + c_1$ ya da $c_1 + c_2$ tek sayı olan bir duruma ulaşılamaz. Karşıtı da doğrudur.
 
 ::: proposition prop:ivt-lamps-complete (Lamba değişmezi tamdır)
 $n \ge 3$ lambalık bir sırada, başlangıçta hepsi sönük olmak üzere ve @prop:ivt-lamps içindeki hamlelerle, bir duruma ancak ve ancak $c_0 + c_1$ ve $c_1 + c_2$ ikisi de çiftse ulaşılabilir. Böyle $2^{n-2}$ durum vardır.

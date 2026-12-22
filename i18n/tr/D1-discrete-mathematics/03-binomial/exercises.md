@@ -23,7 +23,7 @@ Her toplamı terimleri tek tek toplamadan hesaplayın.
 :::
 
 ::: exercise exr:bin-lucas-small {level=1}
-1. 12\. satırın hangi elemanları tektir? (İkili yazılışta $12 = 1100$.)
+1. 12\. satırın hangi elemanları tek sayıdır? (İkili yazılışta $12 = 1100$.)
 2. $\binom{20}{7}$ sayısını 3 modülünde Lucas teoremiyle bulun.
 3. $\binom{30}{12}$ sayısını 5 modülünde Lucas teoremiyle bulun ve $\binom{30}{12} = 86\,493\,225$ ile kontrol edin.
 :::
@@ -71,9 +71,9 @@ $[n]$ kümesinin alt kümelerinden oluşan bir maksimal zincir, $\lvert S_i \rve
 :::
 
 ::: exercise exr:bin-odd-entries {level=2}
-1. $p = 2$ için Lucas teoremini kullanarak $\binom{13}{k}$ sayısını tek yapan $k$ değerlerini listeleyin.
-2. $n$. satırın bütün elemanlarının ancak ve ancak bir $j \ge 0$ için $n = 2^j - 1$ ise tek olduğunu gösterin.
-3. 0 ile $2^j - 1$ arasındaki satırların birlikte $3^j$ tek eleman içerdiğini gösterin. Bu satırların bütün elemanlarının hangi oranı tektir ve $j$ büyüdükçe bu orana ne olur?
+1. $p = 2$ için Lucas teoremini kullanarak $\binom{13}{k}$ değerini tek sayı yapan $k$ değerlerini listeleyin.
+2. $n$. satırın bütün elemanlarının ancak ve ancak bir $j \ge 0$ için $n = 2^j - 1$ ise tek sayı olduğunu gösterin.
+3. 0 ile $2^j - 1$ arasındaki satırların birlikte tek sayı olan $3^j$ eleman içerdiğini gösterin. Bu satırların bütün elemanlarının hangi oranı tek sayıdır ve $j$ büyüdükçe bu orana ne olur?
 :::
 
 ::: exercise exr:bin-pascal-image {level=2 compute=true}

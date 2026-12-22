@@ -46,7 +46,7 @@ Doğrudan ispat zahmetlidir, çünkü ikisinden hangisinin geçerli olduğunu bi
 :::
 
 ::: check chk:pf-contrapositive
-1. “$n^2$ tek ise $n$ tektir” önermesinin karşıt tersini yazın. İspatlayın.
-2. $m$ ve $n$ tam sayılar olsun. “$mn$ tek ise $m$ tektir ve $n$ tektir” önermesinin karşıt tersini yazın ve ispatlayın.
+1. “$n^2$ tek sayı ise $n$ tek sayıdır” önermesinin karşıt tersini yazın. İspatlayın.
+2. $m$ ve $n$ tam sayılar olsun. “$mn$ tek sayı ise $m$ tek sayıdır ve $n$ tek sayıdır” önermesinin karşıt tersini yazın ve ispatlayın.
 3. Bir öğrenci “$n$ çift ise $n + 1$ tektir” önermesini ispatlıyor ve bunun “$n + 1$ tek ise $n$ çifttir” önermesini ispatladığını söylüyor. Bu akıl yürütmede ne yanlış? İkinci önerme doğru mu?
 :::

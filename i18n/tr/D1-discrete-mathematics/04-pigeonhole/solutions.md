@@ -50,7 +50,7 @@ reviewed_by: ""
 1. Dört çorap: 3 renk kutulardır. İki siyah çorap aldığınızdan emin olmak için 22 çorap gerekir, çünkü ilk 20 çorap bütün beyaz ve kırmızı çoraplar olabilir.
 2. Öğrenciler nesneler, 11 puan da kutulardır. $\lceil 30/11 \rceil = 3$ olduğundan bir puanı en az 3 öğrenci almıştır.
 3. Kutular, @ex:pig-remainders içindeki gibi 4'e bölümden kalan 4 değerdir.
-4. Kutular çift ve tektir. 3 tam sayıdan ikisinin paritesi aynıdır ve paritesi aynı iki sayının toplamı çifttir.
+4. Kutular çift sayılar ve tek sayılardır. 3 tam sayıdan ikisinin paritesi aynıdır ve paritesi aynı iki sayının toplamı çifttir.
 :::
 
 ::: solution exr:pig-ceiling

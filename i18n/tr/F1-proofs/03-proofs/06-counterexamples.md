@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir arkadaşınız şöyle diyor: “Her tek sayı asaldır.” Siz de “Peki 9?” diye cevap veriyorsunuz. Cevabınız konuyu çözer. 9 sayısı tektir ve $9 = 3 \cdot 3$ asal değildir. Bu türden tek bir nesne, “her” içeren bir önermenin yanlış olduğunu göstermeye yeter.
+Bir arkadaşınız şöyle diyor: “Her tek sayı asaldır.” Siz de “Peki 9?” diye cevap veriyorsunuz. Cevabınız konuyu çözer. 9 sayısı tek sayıdır ve $9 = 3 \cdot 3$ asal değildir. Bu türden tek bir nesne, “her” içeren bir önermenin yanlış olduğunu göstermeye yeter.
 
 Bunun nedeni @sec:negating-quantifiers kısmındaki yer değiştirme kuralıdır. $\forall x \, P(x)$ önermesinin değillemesi $\exists x \, \neg P(x)$ olur. “Vardır” içeren bir önermeyi ispatlamak için bir tanık verirsiniz. Bu yüzden $\forall x \, P(x)$ önermesini çürütmek için, $P(a)$ yanlış olan bir $a$ nesnesi verirsiniz. Böyle bir nesneye karşı örnek denir.
 
-“Her $x$ için, $P(x)$ ise $Q(x)$” biçimindeki bir önermenin değillemesi, “$P(x)$ doğru ve $Q(x)$ yanlış olan bir $x$ vardır” biçimindedir. Bu yüzden bir karşı örnek, hipotezi sağlamalı ve hükmü sağlamamalıdır. “Her tek sayı asaldır” için 9 sayısı tektir ve asal değildir. 4 sayısı bir karşı örnek değildir: asal değildir ama tek de değildir.
+“Her $x$ için, $P(x)$ ise $Q(x)$” biçimindeki bir önermenin değillemesi, “$P(x)$ doğru ve $Q(x)$ yanlış olan bir $x$ vardır” biçimindedir. Bu yüzden bir karşı örnek, hipotezi sağlamalı ve hükmü sağlamamalıdır. “Her tek sayı asaldır” için 9 sayısı tek sayıdır ve asal değildir. 4 sayısı bir karşı örnek değildir: asal değildir ama tek de değildir.
 
 ::: example ex:pf-simple-counterexamples (Üç yanlış iddia)
 1. “Her $x$ gerçek sayısı için $x^2 \ge x$.” Yanlış: $x = \frac12$ için $x^2 = \frac14 < \frac12$ bulunur.
-2. “$mn$ çift ise $m$ ve $n$ çifttir.” Yanlış: $m = 2$ ve $n = 3$ için $mn = 6$ çifttir ama 3 tektir.
+2. “$mn$ çift ise $m$ ve $n$ çifttir.” Yanlış: $m = 2$ ve $n = 3$ için $mn = 6$ çifttir ama 3 tek sayıdır.
 3. “Her $a$ ve $b$ gerçek sayısı için $\sqrt{a^2 + b^2} = a + b$.” Yanlış: $a = 3$ ve $b = 4$ için $\sqrt{25} = 5 \ne 7$ bulunur.
 :::
 
@@ -52,6 +52,6 @@ Bir iddianın doğru olup olmadığını bilmiyorsanız, bir karşı örneği ve
 
 ::: check chk:pf-counterexamples
 1. “Her $a$ ve $b$ gerçek sayısı için, $a^2 = b^2$ ise $a = b$” önermesine bir karşı örnek verin.
-2. 4 sayısı, “$n$ asal ise $n$ tektir” önermesine bir karşı örnek midir? Bir karşı örnek bulun.
+2. 4 sayısı, “$n$ asal ise $n$ tek sayıdır” önermesine bir karşı örnek midir? Bir karşı örnek bulun.
 3. “$n^2 + n + 41$ sayısının asal olmadığı bir $n$ doğal sayısı vardır” önermesi doğru mu? Bunu nasıl ispatlarsınız?
 :::

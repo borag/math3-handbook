@@ -9,8 +9,8 @@ reviewed_by: ""
 - $k$ renkli bir boyama, köşelere $\{1, \dots, k\}$ kümesinden renkler verir ve her ayrıtın iki ucunun renkleri farklı olur (@def:coloring). Kromatik sayı $\chi(G)$, böyle en küçük $k$ sayısıdır (@def:chromatic-number).
 - Bir klik $\chi(G) \ge \omega(G)$ eşitsizliğini zorunlu kılar, küçük bağımsız kümeler ise $\chi(G) \ge n / \alpha(G)$ eşitsizliğini zorunlu kılar (@prop:col-lower-bounds).
 - Açgözlü algoritma köşeleri belirli bir sırayla boyar ve her köşeye boş olan en küçük rengi verir (@alg:greedy-coloring). En çok $\Delta(G) + 1$ renk kullanır (@thm:greedy-bound). Sıra önemlidir (@ex:col-crown).
-- Bir çizge ancak ve ancak iki parçalıysa 2-boyanabilir; bu da ancak ve ancak çizgenin tek uzunlukta döngüsü yoksa olur (@thm:col-two-colorable). $C_n$ döngüsü için çift $n$ olduğunda $\chi = 2$, tek $n$ olduğunda $\chi = 3$ olur (@prop:odd-cycle-chromatic).
-- Brooks teoremi: ne tam çizge ne de tek uzunlukta döngü olan bağlantılı bir çizge için $\chi(G) \le \Delta(G)$ olur (@thm:brooks).
+- Bir çizge ancak ve ancak iki parçalıysa 2-boyanabilir; bu da ancak ve ancak çizgenin, uzunluğu tek sayı olan döngüsü yoksa olur (@thm:col-two-colorable). $C_n$ döngüsü için çift $n$ olduğunda $\chi = 2$, tek $n$ olduğunda $\chi = 3$ olur (@prop:odd-cycle-chromatic).
+- Brooks teoremi: tam çizge de uzunluğu tek sayı olan bir döngü de olmayan bağlantılı bir çizge için $\chi(G) \le \Delta(G)$ olur (@thm:brooks).
 - Düzlem çizgesi, kesişmeden çizilmiş bir çizgedir ve çizimi düzlemi yüzlere böler (@def:plane-graph, @def:face).
 - Euler formülü: bağlantılı bir düzlem çizgesi için $v - e + f = 2$ olur (@thm:euler-formula).
 - $v \ge 3$ olan bağlantılı bir düzlemsel çizgede $e \le 3v - 6$ olur, üçgensiz ise $e \le 2v - 4$ olur (@prop:planar-edge-bound). Bu yüzden $K_5$ ve $K_{3,3}$ düzlemsel değildir (@cor:col-k5-k33) ve her düzlemsel çizgenin derecesi en çok 5 olan bir köşesi vardır (@cor:col-degree-five).

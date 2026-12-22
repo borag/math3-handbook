@@ -52,14 +52,14 @@ Hiçbir niceleyicinin bağlamadığı bir harf cümleyi açık bırakır. “$\e
 
 ## Koşullu niceleyiciler
 
-Bir önerme çoğu zaman tanım kümesinin yalnızca bir kısmı hakkında konuşur. “2'den büyük her asal sayı tektir” tam sayılar hakkında konuşur ama yalnızca 2'den büyük asallar hakkındadır. Simgelerle koşulu bir koşullu önermenin içine koyarız:
+Bir önerme çoğu zaman tanım kümesinin yalnızca bir kısmı hakkında konuşur. “2'den büyük her asal sayı tek sayıdır” tam sayılar hakkında konuşur ama yalnızca 2'den büyük asallar hakkındadır. Simgelerle koşulu bir koşullu önermenin içine koyarız:
 $$ \forall n \in \mathbb{Z}, \; \bigl( n \text{ asaldır} \wedge n > 2 \bigr) \Rightarrow n \text{ tektir} . $$
 Koşulu sağlamayan $n$ sayıları için hipotez yanlıştır, bu yüzden koşullu önerme doğrudur ve bu $n$ sayıları zarar vermez. “Vardır” ise “gerektirir” yerine “ve” ile çalışır. “En az bir asal sayı çifttir” önermesi şöyle yazılır:
 $$ \exists n \in \mathbb{Z}, \; n \text{ asaldır} \wedge n \text{ çifttir} . $$
 Böyle önermeleri çoğu zaman kısaltırız. $\forall x, \; x > 0 \Rightarrow P(x)$ yerine $\forall x > 0, \; P(x)$ yazarız. $\exists x, \; x > 0 \wedge P(x)$ yerine de $\exists x > 0, \; P(x)$ yazarız.
 
 ::: pitfall pit:quant-wrong-connective (Koşulla birlikte yanlış bağlaç)
-“En az bir asal sayı çifttir” önermesi $\exists n, \; n \text{ asaldır} \Rightarrow n \text{ çifttir}$ değildir. O önerme saçma bir nedenle doğrudur: $n = 9$ alın. O zaman “9 asaldır” yanlıştır, bu yüzden koşullu önerme doğrudur. Aynı biçimde “her asal sayı tektir” önermesi, her tam sayının hem asal hem tek olduğunu söyleyen $\forall n, \; n \text{ asaldır} \wedge n \text{ tektir}$ değildir. $\forall$ ile “gerektirir”, $\exists$ ile “ve” kullanın.
+“En az bir asal sayı çifttir” önermesi $\exists n, \; n \text{ asaldır} \Rightarrow n \text{ çifttir}$ değildir. O önerme saçma bir nedenle doğrudur: $n = 9$ alın. O zaman “9 asaldır” yanlıştır, bu yüzden koşullu önerme doğrudur. Aynı biçimde “her asal sayı tek sayıdır” önermesi, her tam sayının hem asal hem tek sayı olduğunu söyleyen $\forall n, \; n \text{ asaldır} \wedge n \text{ tektir}$ değildir. $\forall$ ile “gerektirir”, $\exists$ ile “ve” kullanın.
 :::
 
 ## Niceleyicili bir önerme nasıl ispatlanır
@@ -76,6 +76,6 @@ Kaç tane olursa olsun, örnekler sonsuz bir tanım kümesinde “her” içeren
 ::: check chk:quant-for-all-exists
 1. Her önermenin doğruluk değerini verin. (a) $\forall n \in \mathbb{N}, \; n + 1 > n$. (b) $\exists x \in \mathbb{Z}, \; x^2 = 2$. (c) $\forall x \in \mathbb{R}, \; x^3 \ge x$. (d) $\exists x \in \mathbb{Q}, \; 3x = 2$.
 2. 1, 2, 3, 4 tanım kümesinde $\exists x, \; x^2 = x + 2$ önermesini dört önermenin “veya”sı olarak yazın ve doğru olup olmadığına karar verin.
-3. “Her tek tam sayının karesi tektir” önermesini, koşulu doğru bağlaçla kullanarak simgelerle yazın.
+3. “Tek sayı olan her tam sayının karesi tek sayıdır” önermesini, koşulu doğru bağlaçla kullanarak simgelerle yazın.
 4. $\forall y \in \mathbb{R}, \; x + y > y$ cümlesinde hangi harfler bağlıdır, hangileri değildir? Cümle hangi $x$ değerleri için doğrudur?
 :::

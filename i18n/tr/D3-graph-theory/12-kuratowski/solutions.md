@@ -78,7 +78,7 @@ Petersen çizgesinin bir çizimi olduğunu varsayın. Çizgede daha kısa döng�
 :::
 
 ::: solution exr:kur-k44-matching
-Parçalar $\{a_1, \dots, a_4\}$ ve $\{b_1, \dots, b_4\}$ olsun ve $a_i b_i$ ayrıtlarını silin. $Q_3$'ü 3 bitlik kelimelerle yazın: ağırlığı çift olan her kelime, tümleyeni dışında ağırlığı tek olan üç kelimeye komşudur. Demek ki bir mükemmel eşlemesi silinmiş $K_{4,4}$, düzlemsel olan $Q_3$'tür. Bir mükemmel eşlemesi silinmiş $K_6$ da düzlemsel olan sekizyüzlüdür.
+Parçalar $\{a_1, \dots, a_4\}$ ve $\{b_1, \dots, b_4\}$ olsun ve $a_i b_i$ ayrıtlarını silin. $Q_3$'ü 3 bitlik kelimelerle yazın: ağırlığı çift sayı olan her kelime, tümleyeni dışında ağırlığı tek sayı olan üç kelimeye komşudur. Demek ki bir mükemmel eşlemesi silinmiş $K_{4,4}$, düzlemsel olan $Q_3$'tür. Bir mükemmel eşlemesi silinmiş $K_6$ da düzlemsel olan sekizyüzlüdür.
 :::
 
 ::: solution exr:kur-cubic-minor

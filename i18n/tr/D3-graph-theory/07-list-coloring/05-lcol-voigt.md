@@ -76,7 +76,7 @@ $D$, $G$'nin bir yönlendirmesi olsun ve $D$'nin çift Euler alt çizgelerinin s
 
 İspat, $D$'nin $uv$ yayları üzerinden $\prod (x_u - x_v)$ polinomunu inceler. Burada vermiyoruz; [@alon1992] içindedir.
 
-$D$'de yönlü döngü yoksa tek Euler alt çizgesi boş kümedir. Bir tane çift Euler alt çizgesi vardır, tek olan yoktur ve teorem açgözlü sınırı yeniden verir. İki parçalı bir çizgede her Euler alt çizgesi, ortak yayı olmayan yönlü döngülerin birleşimidir ve her döngünün uzunluğu çifttir. Bu yüzden her Euler alt çizgesi çifttir, tek olan yoktur ve teorem her yönlendirme için geçerlidir.
+$D$'de yönlü döngü yoksa boş kümeden başka Euler alt çizgesi yoktur. Bir tane çift Euler alt çizgesi vardır, tek olan yoktur ve teorem açgözlü sınırı yeniden verir. İki parçalı bir çizgede her Euler alt çizgesi, ortak yayı olmayan yönlü döngülerin birleşimidir ve her döngünün uzunluğu çifttir. Bu yüzden her Euler alt çizgesi çifttir, tek olan yoktur ve teorem her yönlendirme için geçerlidir.
 
 ::: corollary cor:lcol-planar-bipartite (Düzlemsel iki parçalı çizgeler)
 Her düzlemsel iki parçalı çizge 3-seçilebilirdir.

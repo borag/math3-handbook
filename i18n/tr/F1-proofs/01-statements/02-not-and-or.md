@@ -48,7 +48,7 @@ $p$, “6 çifttir”; $q$, “6, 4'e bölünür”; $r$ de “6, 3'e bölünür
 2. $p \wedge q$, “6 çifttir ve 6, 4'e bölünür” önermesidir. Tablonun D, Y satırına göre yanlıştır.
 3. $p \wedge r$, “6 çifttir ve 3'e bölünür” önermesidir. Doğrudur.
 4. $q \vee r$, “6, 4'e veya 3'e bölünür” önermesidir. Y, D satırına göre doğrudur.
-5. $q \vee \neg p$, “6, 4'e bölünür veya 6 tektir” önermesidir. İki parçası da yanlıştır, bu yüzden yanlıştır.
+5. $q \vee \neg p$, “6, 4'e bölünür veya 6 tek sayıdır” önermesidir. İki parçası da yanlıştır, bu yüzden yanlıştır.
 :::
 
 ## Formüller ve doğruluk tabloları
@@ -145,7 +145,7 @@ Günlük konuşmada “veya” çoğu kez “ikisinden biri, ama ikisi birden de
 :::
 
 ::: check chk:stmt-not-and-or
-1. $p$, “$5 < 3$” ve $q$, “$5$ tektir” olsun. $\neg p$, $p \wedge q$, $p \vee q$ ve $\neg p \wedge \neg q$ önermelerinin doğruluk değerlerini bulun.
+1. $p$, “$5 < 3$” ve $q$, “$5$ tek sayıdır” olsun. $\neg p$, $p \wedge q$, $p \vee q$ ve $\neg p \wedge \neg q$ önermelerinin doğruluk değerlerini bulun.
 2. $p$, $q$, $r$, $s$ harflerini içeren bir formülün doğruluk tablosunda kaç satır vardır? İlk üç satırını ve son satırını yazın.
 3. $\neg p \vee q$ formülünün tablosunu yazın.
 4. Bir $x$ gerçek sayısı için “$1 \le x \le 2$” önermesini bağlaçlarla ve $x < 1$ ile $x > 2$ önermeleriyle yazın. Sonra değillemesini aynı biçimde yazın.

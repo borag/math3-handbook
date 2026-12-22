@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tile-moves
-1. $4 \times 4$ bloğunda $x + y$ toplamı, $0, 1, \dots, 6$ değerlerini sırasıyla $1, 2, 3, 4, 3, 2, 1$ hücrede alır. Böylece $a_0 = 1 + 4 + 1 = 6$, $a_1 = 2 + 3 = 5$ ve $a_2 = 3 + 2 = 5$ olur. Burada $a_0 - a_1$ tek, $a_1 - a_2$ çifttir. $1, 0, 0$ son konumunda pariteler aynıdır, bu yüzden boyama tek taşa inmeyi yasaklamaz. Boyama, son taşın 0 renkli bir hücrede durduğunu gösterir ve $(3, 3)$ bu renktedir.
+1. $4 \times 4$ bloğunda $x + y$ toplamı, $0, 1, \dots, 6$ değerlerini sırasıyla $1, 2, 3, 4, 3, 2, 1$ hücrede alır. Böylece $a_0 = 1 + 4 + 1 = 6$, $a_1 = 2 + 3 = 5$ ve $a_2 = 3 + 2 = 5$ olur. Burada $a_0 - a_1$ tek sayı, $a_1 - a_2$ çift sayıdır. $1, 0, 0$ son konumunda pariteler aynıdır, bu yüzden boyama tek taşa inmeyi yasaklamaz. Boyama, son taşın 0 renkli bir hücrede durduğunu gösterir ve $(3, 3)$ bu renktedir.
 2. $(0, 0)$ hücresinden $(2, 0)$ hücresine sıçrama $(1, 0)$ taşını kaldırır ve $(2, 0)$, $(0, 1)$, $(1, 1)$ taşlarını bırakır. $(0, 1)$ hücresinden $(2, 1)$ hücresine sıçrama $(1, 1)$ taşını kaldırır ve $(2, 0)$ ile $(2, 1)$ taşlarını bırakır. $(2, 1)$ hücresinden $(2, -1)$ hücresine sıçrama $(2, 0)$ taşını kaldırır ve $(2, -1)$ hücresinde tek bir taş bırakır.
 3. Dış satırdaki bir at yine bir iç satıra iner. Ama $2n$ dış ve $3n$ iç hücre vardır, bu yüzden dış hücrelerin ardılları, $3n$ iç hücrenin yalnızca $2n$ tanesidir. Bazı iç hücrelerin ardılları iç hücrelerdir ve dış ile iç hücrelerin dönüşümlü gelmesi gerekmez.
 :::

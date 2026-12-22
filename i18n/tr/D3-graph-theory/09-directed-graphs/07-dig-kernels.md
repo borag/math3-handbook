@@ -25,10 +25,10 @@ Her yönlü döngüsüz çizgenin tek bir çekirdeği vardır.
 Özellikle her kuyu çekirdeğin içindedir. `examples/D3/digraph` içindeki `AcyclicKernel` fonksiyonu ispatı izler. M. Richardson 1953'te varlık kısmını çok daha geniş bir sınıfa genişletti [@richardson1953]. Teoremini ispatsız veriyoruz. @exr:dig-richardson-strong alıştırması güçlü bağlantılı bir çizgenin durumunu ispatlar.
 
 ::: theorem thm:dig-richardson (Richardson teoremi)
-Tek uzunlukta yönlü döngüsü olmayan her yönlü çizgenin bir çekirdeği vardır.
+Uzunluğu tek sayı olan yönlü döngüsü olmayan her yönlü çizgenin bir çekirdeği vardır.
 :::
 
-Uzunluğu 3 olan yönlü döngü, tek uzunlukta döngülerin dışarıda bırakılması gerektiğini gösterir. Bir turnuvada çekirdek, diğer bütün köşelerin yendiği tek bir köşedir, bu yüzden çoğu turnuvanın çekirdeği yoktur.
+Uzunluğu 3 olan yönlü döngü, uzunluğu tek sayı olan döngülerin dışarıda bırakılması gerektiğini gösterir. Bir turnuvada çekirdek, diğer bütün köşelerin yendiği tek bir köşedir, bu yüzden çoğu turnuvanın çekirdeği yoktur.
 
 ## Yarı çekirdekler
 

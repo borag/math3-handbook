@@ -22,7 +22,7 @@ D1'in araması; $r\,a\,b\,c\,d$ 5-döngüsü, ek $f$ köşesi ve $M = \{ab, cd\}
 
 ## Tek bileşenler ve eksiklik
 
-$H$ çizgesinin tek sayıda köşesi olan bir [[connected-component|bileşen]]ine $H$'nin bir **tek bileşen**i (odd component) denir. $\operatorname{odd}(H)$, $H$'nin tek bileşenlerinin sayısıdır. D1, mükemmel eşlemesi olan bir çizge için Tutte koşulunu @eq:match-tutte-condition ispatladı: $G - S$'nin her tek bileşeni, $S$ içindeki kendi eşine bir köşe gönderir. Aynı sayım her eşlemeyi sınırlar.
+$H$ çizgesinin tek sayıda köşesi olan bir [[connected-component|bileşen]]ine $H$'nin bir **tek bileşen**i (odd component) denir. $\operatorname{odd}(H)$, $H$'nin tek bileşenlerinin sayısıdır. D1, mükemmel eşlemesi olan bir çizge için Tutte koşulunu @eq:match-tutte-condition ispatladı: $G - S$'nin tek sayıda köşesi olan her bileşeni, $S$ içindeki kendi eşine bir köşe gönderir. Aynı sayım her eşlemeyi sınırlar.
 
 ::: definition def:gmat-deficiency (Eksiklik)
 $G$ çizgesinin bir $S$ köşe kümesi için $\operatorname{def}_G(S) = \operatorname{odd}(G - S) - \lvert S \rvert$ olsun. $G$'nin **eksiklik** (deficiency) değeri şudur:
@@ -45,7 +45,7 @@ $G$'nin $n$ köşesi olsun ve $S$ bir köşe kümesi olsun.
 ::: proof
 Köşe sayısı, $G - S$'nin $K$ bileşenleri üzerinden toplanarak $n = \lvert S \rvert + \sum_K \lvert K \rvert$ olur. 2 modülünde bu toplam $\operatorname{odd}(G - S)$'ye denktir ve $\lvert S \rvert \equiv -\lvert S \rvert$ olur. Bu, 1. maddeyi verir.
 
-$M$ bir eşleme olsun. Bir $K$ tek bileşeni $K$ içindeki $M$ ayrıtlarıyla örtülürse $\lvert K \rvert$ çift olur. Bu yüzden her tek bileşenin ya serbest olan ya da $K$ dışındaki bir köşeyle eşleşen bir köşesi vardır. $G - S$'nin iki bileşenini birleştiren ayrıt olmadığından $K$ dışındaki bu köşe $S$ içindedir. En çok $\lvert S \rvert$ tek bileşen $S$ içinde bir eş bulur, bu yüzden en az $\operatorname{odd}(G - S) - \lvert S \rvert$ tanesi serbest bir köşe içerir. Bir eşleme $2\lvert M \rvert$ köşeyi örter, bu yüzden her $S$ için $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ olur.
+$M$ bir eşleme olsun. Tek sayıda köşesi olan bir $K$ bileşeni $K$ içindeki $M$ ayrıtlarıyla örtülürse $\lvert K \rvert$ çift olur. Bu yüzden tek sayıda köşesi olan her bileşenin ya serbest olan ya da $K$ dışındaki bir köşeyle eşleşen bir köşesi vardır. $G - S$'nin iki bileşenini birleştiren ayrıt olmadığından $K$ dışındaki bu köşe $S$ içindedir. Tek sayıda köşesi olan en çok $\lvert S \rvert$ bileşen $S$ içinde bir eş bulur, bu yüzden en az $\operatorname{odd}(G - S) - \lvert S \rvert$ tanesi serbest bir köşe içerir. Bir eşleme $2\lvert M \rvert$ köşeyi örter, bu yüzden her $S$ için $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ olur.
 :::
 
 ::: example

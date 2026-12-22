@@ -96,7 +96,7 @@ $p$ bir asal olsun. Wilson teoremini ispatlayın: $(p - 1)! \equiv -1 \pmod{p}$.
 $n = p_1^{a_1} \cdots p_r^{a_r}$ olsun. $\tau(n)$, $n$'nin pozitif bölenlerinin sayısı, $\sigma(n)$ ise bu bölenlerin toplamı olsun.
 
 1. $\tau(n) = (a_1 + 1) \cdots (a_r + 1)$ olduğunu ispatlayın.
-2. $\tau(n)$ sayısının ancak ve ancak $n$ tam kare ise tek olduğunu ispatlayın. Her $d$ bölenini $n / d$ ile eşleyen ikinci bir ispat verin.
+2. $\tau(n)$ sayısının ancak ve ancak $n$ tam kare ise tek sayı olduğunu ispatlayın. Her $d$ bölenini $n / d$ ile eşleyen ikinci bir ispat verin.
 3. $\sigma(n) = \prod_i (1 + p_i + \dots + p_i^{a_i})$ olduğunu ispatlayın ve $\sigma(28)$ değerini hesaplayın.
 4. $\tau(n) = 12$ olan en küçük $n$ sayısını bulun.
 :::

@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pf-cases
-1. $n = 2k$ ise $n^2 + n + 1 = 2(2k^2 + k) + 1$. $n = 2k + 1$ ise $n^2 + n + 1 = 4k^2 + 6k + 3 = 2(2k^2 + 3k + 1) + 1$. Her iki durumda da sayı tektir.
+1. $n = 2k$ ise $n^2 + n + 1 = 2(2k^2 + k) + 1$. $n = 2k + 1$ ise $n^2 + n + 1 = 4k^2 + 6k + 3 = 2(2k^2 + 3k + 1) + 1$. Her iki durumda da sonuç tek sayıdır.
 2. İki durum vardır. $x \ge 0$ ise $|x| = x \ge x$. $x < 0$ ise $|x| = -x > 0 > x$. Her gerçek sayı iki durumdan birindedir.
 3. Hayır. $4444447 = 4 \cdot 1111111 + 3$ sayısı $4j + 3$ biçimindedir ve 7 basamağıyla biter. İki olgunun her biri onun bir kare olmadığını gösterir.
 :::
@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pf-odd-square
-$n = 2k + 1$ olsun. O zaman $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$ olur ve bu tektir.
+$n = 2k + 1$ olsun. O zaman $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$ olur ve bu tek sayıdır.
 
 İkinci parça için $n^2 + 3n = n(n + 3)$. $n = 2k + 1$ ile $n + 3 = 2(k + 2)$ bulunur, bu yüzden $n(n + 3) = 2(2k + 1)(k + 2)$ çifttir.
 :::
@@ -109,7 +109,7 @@ $x = \frac{p}{q}$ olsun; $p$ ve $q$ ikisi birden çift olmasın ve $x^2 = 6$ ols
 :::
 
 ::: solution exr:pf-two-and-three
-$a$ ve $b$ pozitif tam sayılar olsun. O zaman $2^a = 2 \cdot 2^{a-1}$ çifttir. $3^b$ sayısı $b$ tane 3 çarpanının çarpımıdır ve her çarpan tektir. @prop:pf-odd-product tekrar tekrar kullanılırsa $3^b$ tektir. @prop:even-or-odd gereğince hiçbir tam sayı hem çift hem tek değildir, bu yüzden $2^a \ne 3^b$.
+$a$ ve $b$ pozitif tam sayılar olsun. O zaman $2^a = 2 \cdot 2^{a-1}$ çifttir. $3^b$ sayısı $b$ tane 3 çarpanının çarpımıdır ve her çarpan tek sayıdır. @prop:pf-odd-product tekrar tekrar kullanılırsa $3^b$ tek sayıdır. @prop:even-or-odd gereğince hiçbir tam sayı hem çift hem tek değildir, bu yüzden $2^a \ne 3^b$.
 
 “Pozitif” koşulu önemlidir: $a = b = 0$ için iki taraf da 1'dir.
 :::

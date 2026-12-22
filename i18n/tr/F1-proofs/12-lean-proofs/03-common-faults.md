@@ -58,6 +58,6 @@ Listede olmasa da adını koymaya değecek kadar sık görülen bir hata daha va
 
 ::: check chk:lp-faults
 1. Bu ispatta hangi hata var? “İddia: $n^2$ çift ise $n$ çifttir. İspat: $n$ çift ise $n = 2k$ ve $n^2 = 4k^2$ çifttir.”
-2. Eksik durumu bulun: “Her $p$ asalı tektir, çünkü 2, çift bir $2k$ sayısının bir bölenidir.”
+2. Eksik durumu bulun: “Her $p$ asalı tek sayıdır, çünkü 2, çift bir $2k$ sayısının bir bölenidir.”
 3. “$\forall \varepsilon > 0 \; \exists \delta > 0 \; \delta < \varepsilon$” doğru mu? “$\exists \delta > 0 \; \forall \varepsilon > 0 \; \delta < \varepsilon$” doğru mu?
 :::

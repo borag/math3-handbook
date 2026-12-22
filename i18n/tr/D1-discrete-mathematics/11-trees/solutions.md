@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:tree-forests
 1. @prop:tree-forest-edges gereğince $n$ köşeli ve $c$ bileşenli bir ormanın $n - c$ ayrıtı vardır. Yani $c = 50 - 42 = 8$ ağaç vardır.
 2. Hayır. Çizgenin $m = 5 = n - 1$ ayrıtı vardır, ama $\{1, 2, 3\}$ bir üçgendir ve $\{4, 5, 6\}$ ikinci bir bileşendir. Bu yüzden altı önermenin hiçbiri sağlanmaz; denk oldukları için böyle olması gerekir. 1'den 4'e giden bir yol yoktur ve 1'den 2'ye giden iki yol vardır. Madde 3 ve 4, $m = n - 1$ olduğu hâlde sağlanmaz ve üçgenin ayrıtları köprü değildir.
-3. Bir $r$ köşesi seçin ve $v$ köşesini $d(r, v)$ uzaklığının tek ya da çift oluşuna göre bir tarafa koyun. Komşu $u$ ve $v$ köşelerinin uzaklıklarının ikisi de tek ya da ikisi de çift olsaydı, $r$'den $u$'ya ve $v$'ye giden yollar $uv$ ayrıtıyla birlikte tek uzunlukta bir döngü içerirdi. Bir ağaçta döngü yoktur, bu yüzden her ayrıt iki tarafı birleştirir.
+3. Bir $r$ köşesi seçin ve $v$ köşesini $d(r, v)$ uzaklığının tek ya da çift oluşuna göre bir tarafa koyun. Komşu $u$ ve $v$ köşelerinin uzaklıklarının ikisi de tek ya da ikisi de çift olsaydı, $r$'den $u$'ya ve $v$'ye giden yollar $uv$ ayrıtıyla birlikte uzunluğu tek sayı olan bir döngü içerirdi. Bir ağaçta döngü yoktur, bu yüzden her ayrıt iki tarafı birleştirir.
 :::
 
 ::: answer chk:tree-leaves

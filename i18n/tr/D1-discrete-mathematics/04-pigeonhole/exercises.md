@@ -109,7 +109,7 @@ $\pi$, $1, \dots, n$ sayılarının rastgele bir permütasyonu olsun ve $n!$ per
 ## Konuşalım
 
 - Güvercin yuvası ilkesi, bir şehirde iki kişinin saç telinin sayısının aynı olduğunu ispatlar ama o kişileri adlandıramaz. Hiçbir şeyi adlandırmayan bir ispat tam bir ispat mıdır? Kısım 4'teki gibi bir algoritma veren bir ispatla karşılaştırın.
-- Bu bölümün her kullanımında zor adım kutuların seçimiydi: kalanlar, tek çarpanlar, küçük kareler, ikili etiketler, desteler. İki kullanım seçin ve bir insanın bu kutuları nasıl bulmuş olabileceğini tartışın.
+- Bu bölümün her kullanımında zor adım kutuların seçimiydi: kalanlar, tek sayı çarpanları, küçük kareler, ikili etiketler, desteler. İki kullanım seçin ve bir insanın bu kutuları nasıl bulmuş olabileceğini tartışın.
 - Sabır sıralaması bir kart oyunudur ve aynı zamanda kendi problemi için en hızlı algoritmalardan biridir. Bir algoritma saklayan başka oyunları ya da bulmacaları tartışın.
 - @fig:monotone-subsequence ve @exr:pig-random-lis, tipik bir permütasyonun en kötü durumdan çok daha uzun monoton alt dizilere sahip olduğunu gösterir. En kötü durum ne zaman önemlidir, tipik durum ne zaman?
 - Sonsuz güvercin yuvası ilkesi, bir basamağın $\pi$ içinde sonsuz kez göründüğünü söyler ama hangisi olduğunu kimse bilmez. $\pi$ sayısının basamakları hakkında neyi bildiğimizi ve neyi bilmediğimizi tartışın.

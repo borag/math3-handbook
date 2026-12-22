@@ -14,7 +14,7 @@ reviewed_by: ""
 - Landau: puanı en büyük olan köşe bir kraldır. $s_1 \le \dots \le s_n$ tam sayıları ancak ve ancak her $k$ için $s_1 + \dots + s_k \ge \binom{k}{2}$ ise ve $k = n$ için eşitlik varsa bir puan dizisidir.
 - Gallai-Roy: $G$'nin her $D$ yönlendirmesi için $\ell(D) \ge \chi(G) - 1$ olur ve bir yönlendirmede eşitlik sağlanır. Döngüsüz yönlendirmeler için $a(G) = a(G - e) + a(G / e)$ özyinelemesi Stanley teoremini ispatlar.
 - Altta yatan çizgesi bağlantılı olan bir yönlü çizgenin ancak ve ancak her köşede $\deg^{+}(v) = \deg^{-}(v)$ ise bir Euler devresi vardır. $B(k, n)$ çizgesinin bir Euler devresi bir de Bruijn dizisi verir.
-- Yönlü döngüsüz bir çizgenin tek bir çekirdeği vardır ve Richardson varlığı tek uzunlukta yönlü döngüsü olmayan çizgelere genişletir. Chvátal-Lovász: her yönlü çizgenin bir yarı çekirdeği vardır.
+- Yönlü döngüsüz bir çizgenin tek bir çekirdeği vardır ve Richardson varlığı uzunluğu tek sayı olan yönlü döngüsü olmayan çizgelere genişletir. Chvátal-Lovász: her yönlü çizgenin bir yarı çekirdeği vardır.
 
 ## Semboller
 

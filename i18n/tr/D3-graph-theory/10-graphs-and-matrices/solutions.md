@@ -121,9 +121,9 @@ $m$ üzerinden tümevarım. $p = \sum_{i=0}^{t} x_1^i q_i$ yazın; burada $q_t \
 :::
 
 ::: solution exr:gmx-wilf-equality
-Tam çizgeler ve tek uzunlukta döngüler sınıra ulaşır. Karşıtı için önce $H$ üretilmiş bir öz alt çizge olsun. $H$'nin $\lambda_1(H)$ için elemanları negatif olmayan bir birim özvektörünü alın; @eq:gmx-perron-chain gereğince böyle bir vektör vardır. Bunu sıfırlarla genişletip $\mathbf{z}$ yapın. O zaman $R_A(\mathbf{z}) = \lambda_1(H)$. $\lambda_1(H) = \lambda_1(G)$ ise $\mathbf{z}$, $G$'nin $\lambda_1$ için sıfır elemanı olan bir özvektörüdür ve bu @prop:gmx-perron-graph ile çelişir. Böylece $\lambda_1(H) < \lambda_1(G)$.
+Tam çizgeler ve uzunluğu tek sayı olan döngüler sınıra ulaşır. Karşıtı için önce $H$ üretilmiş bir öz alt çizge olsun. $H$'nin $\lambda_1(H)$ için elemanları negatif olmayan bir birim özvektörünü alın; @eq:gmx-perron-chain gereğince böyle bir vektör vardır. Bunu sıfırlarla genişletip $\mathbf{z}$ yapın. O zaman $R_A(\mathbf{z}) = \lambda_1(H)$. $\lambda_1(H) = \lambda_1(G)$ ise $\mathbf{z}$, $G$'nin $\lambda_1$ için sıfır elemanı olan bir özvektörüdür ve bu @prop:gmx-perron-graph ile çelişir. Böylece $\lambda_1(H) < \lambda_1(G)$.
 
-Şimdi $\chi(G) = 1 + \lambda_1(G)$ olsun. @thm:vcol-szekeres-wilf gereğince bir üretilmiş $H$ için $\chi(G) \le 1 + \delta(H)$ olur. Böylece $\delta(H) \ge \lambda_1(G) \ge \lambda_1(H) \ge \bar d(H) \ge \delta(H)$ ve hepsi eşittir. O zaman $H = G$ olur ve $G$, $\lambda_1$ derecesiyle düzenlidir, $\chi = \Delta + 1$. Brooks teoremiyle (@thm:vcol-brooks) $G$ tam çizge ya da tek uzunlukta bir döngüdür.
+Şimdi $\chi(G) = 1 + \lambda_1(G)$ olsun. @thm:vcol-szekeres-wilf gereğince bir üretilmiş $H$ için $\chi(G) \le 1 + \delta(H)$ olur. Böylece $\delta(H) \ge \lambda_1(G) \ge \lambda_1(H) \ge \bar d(H) \ge \delta(H)$ ve hepsi eşittir. O zaman $H = G$ olur ve $G$, $\lambda_1$ derecesiyle düzenlidir, $\chi = \Delta + 1$. Brooks teoremiyle (@thm:vcol-brooks) $G$ tam çizge ya da uzunluğu tek sayı olan bir döngüdür.
 :::
 
 ::: solution exr:gmx-fiedler-paper

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:lcol-lists
-1. $K_n$ için @prop:lcol-choice-bounds ile $n = \chi(K_n) \le \operatorname{ch}(K_n) \le \Delta + 1 = n$ bulunur. Tek uzunlukta bir döngü için $3 = \chi \le \operatorname{ch} \le \Delta + 1 = 3$.
+1. $K_n$ için @prop:lcol-choice-bounds ile $n = \chi(K_n) \le \operatorname{ch}(K_n) \le \Delta + 1 = n$ bulunur. Uzunluğu tek sayı olan bir döngü için $3 = \chi \le \operatorname{ch} \le \Delta + 1 = 3$.
 2. Çizgenin hiç ayrıtı yoksa, büyüklüğü 1 olan her liste bir boyama verir. $uv$ ayrıtı varsa, $L(u) = L(v) = \{1\}$ listeleri hiçbir boyama vermez.
 3. $G - v$ $k$-seçilebilir ise, onu listelerden boyayın, sonra $v$'yi boyayın: $k$'den az komşu, $L(v)$ içindeki en çok $k - 1$ rengi engeller. $G$ $k$-seçilebilir ise, $v$'ye büyüklüğü $k$ olan herhangi bir liste verin. $G$'nin bir boyaması, $G - v$'nin bir boyamasına kısıtlanır.
 :::
@@ -82,7 +82,7 @@ Bir ağacın her alt çizgesi bir ormandır ve ayrıtı olan bir ormanın derece
 :::
 
 ::: solution exr:lcol-even-cycle-kernel
-Yaylar $v_i \to v_{i+1}$ olsun, indisler $2n$ modülünde alınsın. Köşelerin öz bir alt kümesi üzerindeki üretilmiş alt çizge, yönlü yolların birleşimidir, bu yüzden @exr:lcol-acyclic-kernel ile bir çekirdeği vardır. Döngünün tamamının çekirdeği $\{v_2, v_4, \dots, v_{2n}\}$'dir: bu köşelerden hiçbir ikisini bir yay birleştirmez ve her $v_{2i-1}$'in $v_{2i}$'ye yayı vardır. Bütün çıkış dereceleri 1'dir, bu yüzden büyüklüğü 2 olan listeler yeterlidir. Tek uzunlukta bir döngü için, bütün çıkış dereceleri en çok 1 olan bir yönlendirmede her köşeden tam olarak bir yay çıkar, çünkü yay ve köşe sayıları eşittir. Yani yönlendirme döngüsel yönlendirmedir ve @exr:lcol-kernel-small alıştırmasındaki argümanla çekirdeği yoktur.
+Yaylar $v_i \to v_{i+1}$ olsun, indisler $2n$ modülünde alınsın. Köşelerin öz bir alt kümesi üzerindeki üretilmiş alt çizge, yönlü yolların birleşimidir, bu yüzden @exr:lcol-acyclic-kernel ile bir çekirdeği vardır. Döngünün tamamının çekirdeği $\{v_2, v_4, \dots, v_{2n}\}$'dir: bu köşelerden hiçbir ikisini bir yay birleştirmez ve her $v_{2i-1}$'in $v_{2i}$'ye yayı vardır. Bütün çıkış dereceleri 1'dir, bu yüzden büyüklüğü 2 olan listeler yeterlidir. Uzunluğu tek sayı olan bir döngü için, bütün çıkış dereceleri en çok 1 olan bir yönlendirmede her köşeden tam olarak bir yay çıkar, çünkü yay ve köşe sayıları eşittir. Yani yönlendirme döngüsel yönlendirmedir ve @exr:lcol-kernel-small alıştırmasındaki argümanla çekirdeği yoktur.
 :::
 
 ::: solution exr:lcol-precolor

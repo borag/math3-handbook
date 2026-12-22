@@ -75,7 +75,7 @@ Bir döngünün $e$ ayrıtını içerdiğini varsayalım. Döngünün geri kalan
 $e$ ayrıtının bir köprü olmadığını varsayalım. O zaman $u$ ve $v$ köşeleri $G - e$ çizgesinin aynı bileşenindedir, çünkü $G$ çizgesinde aynı bileşendedirler ve $G$ çizgesinin bileşenleri bütün kalır. Yani $G - e$ çizgesinde $v$ köşesinden $u$ köşesine giden bir $(v, \dots, u)$ yolu vardır. Bu yol $uv$ ayrıtıyla birlikte bir döngüdür: köşeleri birbirinden farklıdır ve uzunluğu en az 3'tür, çünkü yol $e$ ayrıtını kullanmaz ve bu yüzden uzunluğu en az 2'dir.
 :::
 
-Bütün dereceleri çift olan bir çizgede köprü yoktur: @exr:conn-bridge-even alıştırmasında bunu iki parçadaki tek dereceleri sayarak gösterirsiniz. Köprüsü olmayan bir yol ağı, herhangi bir yolun kapatılmasına dayanır.
+Bütün dereceleri çift sayı olan bir çizgede köprü yoktur: @exr:conn-bridge-even alıştırmasında bunu iki parçadaki tek sayı olan dereceleri sayarak gösterirsiniz. Köprüsü olmayan bir yol ağı, herhangi bir yolun kapatılmasına dayanır.
 
 ## Köprüleri tek bir aramada bulmak
 

@@ -56,7 +56,7 @@ reviewed_by: ""
 1. $\{-2, -1, 0, 1, 2\}$.
 2. $x^2 = 2x$ demek $x(x - 2) = 0$ demektir, yani küme $\{0, 2\}$'dir.
 3. $\{1, 4, 7, 10\}$.
-4. 30'un bölenleri 1, 2, 3, 5, 6, 10, 15, 30'dur ve tek olanlar $\{1, 3, 5, 15\}$ kümesini oluşturur.
+4. 30'un bölenleri 1, 2, 3, 5, 6, 10, 15, 30'dur ve tek sayı olanlar $\{1, 3, 5, 15\}$ kümesini oluşturur.
 5. $x + 5 = 2$ denkleminden $x = -3$ bulunur ve bu sayı $\mathbb{N}$ içinde değildir. Küme $\varnothing$'dir.
 :::
 

@@ -14,7 +14,7 @@ Bu bölüm bir çizgenin nasıl bir arada durduğunu inceler. Önce yürüyüşl
 Aynı çizgede bir yürüyüş, bir patika ve bir yol. Renkli ayrıtların üzerindeki sayılar, onları kullanan adımlardır. $(1, 2, 5, 2, 3)$ yürüyüşü $25$ ayrıtından iki kez geçer. $(6, 1, 2, 3, 4, 5, 2)$ patikası hiçbir ayrıtı iki kez kullanmaz ama 2 köşesinden iki kez geçer. $(6, 5, 4, 3)$ yolu hiçbir şeyi tekrarlamaz.
 :::
 
-Sonra bölüm Königsberg köprülerine döner. Euler teoremi, bağlantılı bir çizgenin her ayrıtı bir kez kullanan bir yürüyüşe hangi durumlarda sahip olduğunu tam olarak söyler. Hierholzer algoritması da böyle bir yürüyüşü bulur. Ayrıtlar yerine köşeler için sorulan soru, yani her köşeden bir kez geçen bir döngü, benzer görünür ama çok daha zordur: bilinen hızlı bir sınama yoktur ve Dirac teoremi yalnızca yeterli bir koşul verir. Bölüm, iki parçalı çizgeler için bir sınamayla biter: bir çizge ancak ve ancak tek uzunlukta bir döngüsü yoksa iki parçalıdır.
+Sonra bölüm Königsberg köprülerine döner. Euler teoremi, bağlantılı bir çizgenin her ayrıtı bir kez kullanan bir yürüyüşe hangi durumlarda sahip olduğunu tam olarak söyler. Hierholzer algoritması da böyle bir yürüyüşü bulur. Ayrıtlar yerine köşeler için sorulan soru, yani her köşeden bir kez geçen bir döngü, benzer görünür ama çok daha zordur: bilinen hızlı bir sınama yoktur ve Dirac teoremi yalnızca yeterli bir koşul verir. Bölüm, iki parçalı çizgeler için bir sınamayla biter: bir çizge ancak ve ancak uzunluğu tek sayı olan bir döngüsü yoksa iki parçalıdır.
 
 ## Hedefler
 
@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - derinlik öncelikli aramayı çalıştırmak ve bir çizgenin köprülerini bulmak;
 - Euler teoremiyle bir çizgenin Euler patikasına ya da Euler devresine sahip olup olmadığına karar vermek ve Hierholzer algoritmasıyla bir tane bulmak;
 - Dirac teoremini ispatlamak ve basit durumlarda bir çizgenin Hamilton döngüsü olmadığını göstermek;
-- bir çizgenin ancak ve ancak tek uzunlukta döngüsü yoksa iki parçalı olduğunu ispatlamak ve bir program yardımıyla iki renkle bir boyama ya da tek uzunlukta bir döngü bulmak.
+- bir çizgenin ancak ve ancak uzunluğu tek sayı olan döngüsü yoksa iki parçalı olduğunu ispatlamak ve bir program yardımıyla iki renkle bir boyama ya da uzunluğu tek sayı olan bir döngü bulmak.
 
 ## Ön koşullar
 

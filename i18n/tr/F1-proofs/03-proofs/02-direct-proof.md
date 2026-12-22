@@ -58,19 +58,19 @@ $k + l + 1$ sayısı bir tam sayıdır, çünkü tam sayıların toplamı tam sa
 İspatı @fig:pf-even-odd içindeki resimle karşılaştırın. $2k + 1$ içindeki “$+1$”, artan noktadır ve iki “$+1$” birlikte “$+2$” çiftini oluşturur. Cebir resimle aynı şeyi söyler, ama bunu bütün tek tam sayılar için aynı anda söyler.
 
 ::: proposition prop:pf-odd-product (Tek çarpı tek)
-İki tek tam sayının çarpımı tektir.
+İki tek tam sayının çarpımı tek sayıdır.
 :::
 
 ::: proof
 $k$ ve $l$ tam sayıları için $m = 2k + 1$ ve $n = 2l + 1$ olsun. O zaman
 $$ mn = (2k + 1)(2l + 1) = 4kl + 2k + 2l + 1 = 2(2kl + k + l) + 1 . $$
-Burada $2kl + k + l$ bir tam sayıdır, bu yüzden $mn$ tektir.
+Burada $2kl + k + l$ bir tam sayıdır, bu yüzden $mn$ tek sayıdır.
 :::
 
-$m = n$ alınca önerme, bir tek tam sayının karesinin tek olduğunu söyler. Aynı biçimde, bir çift tam sayının herhangi bir tam sayıyla çarpımı çifttir: $m = 2k$ ise $mn = 2(kn)$.
+$m = n$ alınca önerme, tek sayı olan bir tam sayının karesinin tek sayı olduğunu söyler. Aynı biçimde, çift sayı olan bir tam sayının herhangi bir tam sayıyla çarpımı çift sayıdır: $m = 2k$ ise $mn = 2(kn)$.
 
 ::: example ex:pf-scratch (Önce taslak çalışma)
-İddia: $n$ tek ise $n^2 - 1$, 8'in katıdır. Önce bazı sayıları deneyin: $3^2 - 1 = 8$, $5^2 - 1 = 24$ ve $7^2 - 1 = 48$. Bu taslak çalışmadır. İddiayı düşündürür ama ispat değildir.
+İddia: $n$ tek sayı ise $n^2 - 1$, 8'in katıdır. Önce bazı sayıları deneyin: $3^2 - 1 = 8$, $5^2 - 1 = 24$ ve $7^2 - 1 = 48$. Bu taslak çalışmadır. İddiayı düşündürür ama ispat değildir.
 
 İspat. Bir $k$ tam sayısı için $n = 2k + 1$ olsun. O zaman
 $$ n^2 - 1 = 4k^2 + 4k = 4k(k + 1) . $$
@@ -78,11 +78,11 @@ $k$ ve $k + 1$ tam sayılarından biri çifttir, bu yüzden bir $j$ tam sayısı
 :::
 
 ::: pitfall pit:pf-same-letter (İki sayı için tek harf)
-“$m$ ve $n$ tek olsun, yani $m = 2k + 1$ ve $n = 2k + 1$.” Bu yanlıştır: $m$ ile $n$'yi eşit yapar. $m$'nin tanığı ile $n$'nin tanığı farklı olabilir, bu yüzden $k$ ve $l$ gibi farklı harfler gerekir. Tek harfli bir ispat, iddiayı yalnızca $m = n$ için ispatlar.
+“$m$ ve $n$ tek sayı olsun, yani $m = 2k + 1$ ve $n = 2k + 1$.” Bu yanlıştır: $m$ ile $n$'yi eşit yapar. $m$'nin tanığı ile $n$'nin tanığı farklı olabilir, bu yüzden $k$ ve $l$ gibi farklı harfler gerekir. Tek harfli bir ispat, iddiayı yalnızca $m = n$ için ispatlar.
 :::
 
 ::: check chk:pf-direct
 1. $-11$'in tek olduğunu gösteren bir tanık ve 100'ün çift olduğunu gösteren bir tanık verin.
-2. Bir çift tam sayıyla bir tek tam sayının toplamının tek olduğunu ispatlayın.
+2. Çift sayı olan bir tam sayıyla tek sayı olan bir tam sayının toplamının tek sayı olduğunu ispatlayın.
 3. @prop:sum-of-odds-even ispatında hangi adım tam sayıların toplamının tam sayı olduğunu kullanır? Bu adım neden gereklidir?
 :::

@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Bir [[simple-graph|çizge]], bir köşe kümesine ve bir ayrıt kümesine sahiptir ve her ayrıt iki farklı köşeyi birleştirir. Bir $v$ köşesinin [[vertex-degree|derecesi]] $\deg(v)$, $v$ köşesindeki ayrıtların sayısıdır. El sıkışma lemması (@thm:handshake), bir köşeden ve o köşedeki bir ayrıttan oluşan ikilileri iki yoldan sayar:
 $$ \sum_{v} \deg(v) = 2e , $$ {#eq:ogr-handshake}
-Burada $e$ ayrıt sayısıdır. Demek ki derecelerin toplamı çifttir ve derecesi tek olan köşelerin sayısı çifttir (@thm:odd-degree-even). Bu parite çoğu zaman çözümün tamamıdır.
+Burada $e$ ayrıt sayısıdır. Demek ki derecelerin toplamı çifttir ve derecesi tek sayı olan köşelerin sayısı çift sayıdır (@thm:odd-degree-even). Bu parite çoğu zaman çözümün tamamıdır.
 
 ::: example ex:ogr-nine-people (Dokuz kişi, her birinin üç arkadaşı)
 Bir partideki dokuz kişinin her biri, diğerlerinden tam olarak üçünü tanıyabilir mi? Kişileri köşe alın ve birbirini tanıyan iki kişiyi birleştirin. Her derece 3 olurdu ve derecelerin toplamı $9 \cdot 3 = 27$ olurdu. Bu toplam tek sayıdır, bu yüzden @eq:ogr-handshake bunu olanaksız kılar. Dokuz kişinin her biri diğerlerinden tam olarak dördünü tanıyabilir: onları yuvarlak bir masaya oturtun ve her kişi iki yanındaki ikişer kişiyi tanısın.

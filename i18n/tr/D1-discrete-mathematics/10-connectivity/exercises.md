@@ -80,7 +80,7 @@ Uzunluğu $d$ olan $2^d$ ikili kelimenin hepsinden oluşan ve ardışık herhang
 :::
 
 ::: exercise exr:conn-dirac-sharp {level=3}
-@thm:dirac teoremindeki sınırın her $n \ge 3$ için keskin olduğunu gösterin: $n$ köşeli, $\delta = \lceil n/2 \rceil - 1$ olan ve Hamilton çizgesi olmayan bir çizge verin. (İpucu: tek $n$ için tek bir ortak köşesi olan iki tam çizge kullanın; çift $n$ için @prop:conn-hamilton-components kullanın.)
+@thm:dirac teoremindeki sınırın her $n \ge 3$ için keskin olduğunu gösterin: $n$ köşeli, $\delta = \lceil n/2 \rceil - 1$ olan ve Hamilton çizgesi olmayan bir çizge verin. (İpucu: tek sayı olan $n$ için tek bir ortak köşesi olan iki tam çizge kullanın; çift sayı olan $n$ için @prop:conn-hamilton-components kullanın.)
 :::
 
 ::: exercise exr:conn-petersen-hamilton {level=3}

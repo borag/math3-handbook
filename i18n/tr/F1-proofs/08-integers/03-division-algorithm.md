@@ -86,7 +86,7 @@ return q, r
 Test dosyası `DivMod` fonksiyonunu $-50 \leq a \leq 50$ ve $-9 \leq b \leq 9$, $b \neq 0$ olan bütün ikililer üzerinde kontrol eder: her durumda $a = qb + r$ ve $0 \leq r < \lvert b \rvert$ olur.
 
 ::: pitfall pit:div-negative-remainder
-Negatif bir sayının kalanı için farklı diller ve hesap makineleri farklı cevaplar verir. Go, C ve Java `-7 % 5 == -2` verir, Python ise `-7 % 5 == 3` verir. Bu kitapta, @thm:division-algorithm teoremindeki gibi, $a$'nın $b > 0$'a bölümünden kalan her zaman $\{0, 1, \dots, b - 1\}$ kümesindedir. Bir program bir sayının tek olup olmadığını `n % 2 == 1` ile denerse Go'da negatif tek sayılar için başarısız olur, çünkü `-3 % 2 == -1`. Onun yerine `n % 2 != 0` yazın.
+Negatif bir sayının kalanı için farklı diller ve hesap makineleri farklı cevaplar verir. Go, C ve Java `-7 % 5 == -2` verir, Python ise `-7 % 5 == 3` verir. Bu kitapta, @thm:division-algorithm teoremindeki gibi, $a$'nın $b > 0$'a bölümünden kalan her zaman $\{0, 1, \dots, b - 1\}$ kümesindedir. Bir program bir sayının tek sayı olup olmadığını `n % 2 == 1` ile denerse Go'da negatif tek sayılar için başarısız olur, çünkü `-3 % 2 == -1`. Onun yerine `n % 2 != 0` yazın.
 :::
 
 ::: check chk:div-division

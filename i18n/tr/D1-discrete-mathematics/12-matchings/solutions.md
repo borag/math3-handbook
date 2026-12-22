@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:match-tutte
 1. $K_{1,5}$ için $S$ merkez olsun: $\operatorname{odd}(G - S) = 5 > 1$. $P_5$ için $S = \emptyset$ olsun: $P_5$, 5 köşeli tek bir bileşendir, yani $\operatorname{odd}(P_5) = 1 > 0$.
 2. Beş iç köşe uzunluğu 5 olan tek bir döngü oluşturur, yani $\operatorname{odd}(G - S) = 1$.
-3. $G - v$ çizgesinin köşe sayısı tektir. Bileşenlerinin büyüklüklerinin toplamı bu tek sayıdır, bu yüzden bu büyüklüklerin tek sayıda tanesi tektir.
+3. $G - v$ çizgesinin köşe sayısı tek sayıdır. Bileşenlerinin büyüklüklerinin toplamı bu tek sayıdır, bu yüzden bu büyüklüklerin tek sayıda tanesi tek sayıdır.
 :::
 
 ## Alıştırmalar
@@ -126,7 +126,7 @@ reviewed_by: ""
 
 ::: solution exr:match-tree-perfect
 1. $M$ ve $M'$ mükemmel eşlemeler olsun. Her köşe, $M$'nin bir ayrıtının ve $M'$ eşlemesinin bir ayrıtının ucudur, bu yüzden $M \mathbin{\triangle} M'$ içinde her köşenin derecesi 0 ya da 2'dir. Bu küme boş değilse bir döngü içerir ve bir ağaçta döngü yoktur. Yani $M = M'$.
-2. $M$ bir mükemmel eşleme ve $u$, $v$'nin eşi olsun. $uv$ dışındaki bir $M$ ayrıtı, $T - v$ çizgesinin bir bileşeninde yer alır. Yani $u$'yu içermeyen $T - v$ bileşenlerinin her biri kendi içinde eşlenir ve çifttir, $u$'nun bileşeni ise tektir. Tersine, her $v$ için $\operatorname{odd}(T - v) = 1$ olsun. $T$ bir ağaç olduğundan $T - v$ çizgesinin her bileşeni $v$'nin tek bir komşusunu içerir. $u(v)$, köşe sayısı tek olan $C$ bileşenindeki komşu olsun. O zaman $T - v$ çizgesinin köşe sayısı tek olduğundan $T$ çizgesinin köşe sayısı çifttir. $T - u(v)$ çizgesinin $v$'yi içeren bileşeni, $C$ çıkarılmış $T$'dir, yani çift eksi tek sayıda köşesi vardır. Bu yüzden bu bileşen, $T - u(v)$ çizgesinin köşe sayısı tek olan bileşenidir ve $u(u(v)) = v$ olur. Yani $v \, u(v)$ ayrıtları köşeleri çiftler ve bir mükemmel eşleme oluşturur.
+2. $M$ bir mükemmel eşleme ve $u$, $v$'nin eşi olsun. $uv$ dışındaki bir $M$ ayrıtı, $T - v$ çizgesinin bir bileşeninde yer alır. Yani $u$'yu içermeyen $T - v$ bileşenlerinin her biri kendi içinde eşlenir ve çift sayıda köşesi vardır, $u$'nun bileşeninin ise tek sayıda köşesi vardır. Tersine, her $v$ için $\operatorname{odd}(T - v) = 1$ olsun. $T$ bir ağaç olduğundan $T - v$ çizgesinin her bileşeni $v$'nin tek bir komşusunu içerir. $u(v)$, tek sayıda köşesi olan $C$ bileşenindeki komşu olsun. O zaman $T - v$ çizgesinin köşe sayısı tek sayı olduğundan $T$ çizgesinin köşe sayısı çift sayıdır. $T - u(v)$ çizgesinin $v$'yi içeren bileşeni, $C$ çıkarılmış $T$'dir, yani çift eksi tek sayıda köşesi vardır. Bu yüzden bu bileşen, $T - u(v)$ çizgesinin tek sayıda köşesi olan bileşenidir ve $u(u(v)) = v$ olur. Yani $v \, u(v)$ ayrıtları köşeleri çiftler ve bir mükemmel eşleme oluşturur.
 :::
 
 ::: solution exr:match-receiver-lies

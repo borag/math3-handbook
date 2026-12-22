@@ -46,7 +46,7 @@ $D$, yönlü döngüsü olmayan bir yönlü çizge olsun.
 :::
 
 ::: exercise exr:lcol-even-cycle-kernel {level=3}
-Çift uzunlukta bir $C_{2n}$ döngüsünü döngü boyunca bir yönde yönlendirin. Bu yönlendirmenin çekirdek-mükemmel olduğunu gösterin ve @thm:lcol-kernel-coloring sonucundan, çift uzunlukta döngülerin 2-seçilebilir olduğunun ikinci bir ispatını çıkarın. Bu akıl yürütme tek uzunlukta döngülerde neden çöker?
+Uzunluğu çift sayı olan bir $C_{2n}$ döngüsünü döngü boyunca bir yönde yönlendirin. Bu yönlendirmenin çekirdek-mükemmel olduğunu gösterin ve @thm:lcol-kernel-coloring sonucundan, uzunluğu çift sayı olan döngülerin 2-seçilebilir olduğunun ikinci bir ispatını çıkarın. Bu akıl yürütme uzunluğu tek sayı olan döngülerde neden çöker?
 :::
 
 ::: exercise exr:lcol-precolor {level=3}

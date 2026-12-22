@@ -49,14 +49,14 @@ $u$ köşesinden $v$ köşesine giden ve yalnızca verilen yürüyüşün köşe
 
 İspat, yürüyüşün aynı köşeye iki uğrama arasında kalan kısmını kesip çıkarır. Hiçbir köşe iki kez görünmeyene kadar kesmeyi tekrarlayın. @fig:walk-trail-path içindeki $(1, 2, 5, 2, 3)$ yürüyüşünde 2 köşesi 1. ve 3. yerlerde görünür ve kesme $(1, 2, 3)$ yolunu verir.
 
-Aynı fikir kapalı yürüyüşlerde döngüleri bulur. $(u, v, u)$ gösterdiği gibi, bir kapalı yürüyüşte hiç döngü olmayabilir. Tek uzunluklu kapalı yürüyüş ise farklıdır.
+Aynı fikir kapalı yürüyüşlerde döngüleri bulur. $(u, v, u)$ gösterdiği gibi, bir kapalı yürüyüşte hiç döngü olmayabilir. Uzunluğu tek sayı olan kapalı yürüyüş ise farklıdır.
 
-::: proposition prop:conn-odd-closed-walk (Tek uzunlukta kapalı yürüyüşler tek uzunlukta döngü içerir)
-Uzunluğu tek olan her kapalı yürüyüş, uzunluğu tek olan bir döngü içerir: döngünün köşeleri ve ayrıtları yürüyüşün köşeleri ve ayrıtları arasındadır.
+::: proposition prop:conn-odd-closed-walk (Uzunluğu tek sayı olan kapalı yürüyüşler uzunluğu tek sayı olan bir döngü içerir)
+Uzunluğu tek sayı olan her kapalı yürüyüş, uzunluğu tek sayı olan bir döngü içerir: döngünün köşeleri ve ayrıtları yürüyüşün köşeleri ve ayrıtları arasındadır.
 :::
 
 ::: proof
-$(v_0, \dots, v_k = v_0)$ kapalı yürüyüşünün uzunluğu $k$ üzerinde [[strong-induction|güçlü tümevarım]] kullanırız. Uzunluk en az 3'tür, çünkü uzunluğu 1 olan bir kapalı yürüyüş bir ilmek olurdu. $v_0, \dots, v_{k-1}$ hepsi farklıysa yürüyüş, uzunluğu tek olan bir döngüdür. Değilse $0 \le i < j \le k - 1$ için $v_i = v_j$ alın. Yürüyüş iki kapalı yürüyüşe ayrılır: uzunluğu $j - i$ olan $(v_i, v_{i+1}, \dots, v_j)$ ve uzunluğu $k - (j - i)$ olan $(v_j, \dots, v_k = v_0, v_1, \dots, v_i)$. İki uzunluğun toplamı tek sayı $k$ olduğundan biri tektir ve $k$'den kısadır, en az 1'dir. Tümevarım gereğince bu yürüyüş tek uzunlukta bir döngü içerir.
+$(v_0, \dots, v_k = v_0)$ kapalı yürüyüşünün uzunluğu $k$ üzerinde [[strong-induction|güçlü tümevarım]] kullanırız. Uzunluk en az 3'tür, çünkü uzunluğu 1 olan bir kapalı yürüyüş bir ilmek olurdu. $v_0, \dots, v_{k-1}$ hepsi farklıysa yürüyüş, uzunluğu tek sayı olan bir döngüdür. Değilse $0 \le i < j \le k - 1$ için $v_i = v_j$ alın. Yürüyüş iki kapalı yürüyüşe ayrılır: uzunluğu $j - i$ olan $(v_i, v_{i+1}, \dots, v_j)$ ve uzunluğu $k - (j - i)$ olan $(v_j, \dots, v_k = v_0, v_1, \dots, v_i)$. İki uzunluğun toplamı tek sayı $k$ olduğundan biri tek sayıdır ve $k$'den kısadır, en az 1'dir. Tümevarım gereğince bu yürüyüş, uzunluğu tek sayı olan bir döngü içerir.
 :::
 
 ::: pitfall pit:conn-walk-length (Uzunluk ayrıtları sayar)

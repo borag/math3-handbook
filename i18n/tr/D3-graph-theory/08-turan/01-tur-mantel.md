@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Üçgeni olmayan bir çizge yine de çok sayıda ayrıta sahip olabilir: $K_{a,b}$ tam iki parçalı çizgesinde hiç tek uzunlukta döngü yoktur ve $ab$ ayrıtı vardır. Bu kısım, üçgeni olmayan hiçbir çizgenin en iyi $K_{a,b}$'den daha iyisini yapamadığını gösterir.
+Üçgeni olmayan bir çizge yine de çok sayıda ayrıta sahip olabilir: $K_{a,b}$ tam iki parçalı çizgesinde uzunluğu tek sayı olan hiçbir döngü yoktur ve $ab$ ayrıtı vardır. Bu kısım, üçgeni olmayan hiçbir çizgenin en iyi $K_{a,b}$'den daha iyisini yapamadığını gösterir.
 
 ## Ekstremal sayılar
 

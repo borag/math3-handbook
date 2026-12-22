@@ -39,7 +39,7 @@ $\operatorname{inv}(w)$ değerinin $w \in S_n$ üzerinden ortalamasının $n (n 
 :::
 
 ::: exercise exr:pst-sign-sum {level=2 lean=true}
-@eq:pst-inversion-gf ve @eq:pst-macmahon eşitliklerinde $q = -1$ koyun. $n \ge 2$ için $[n]$ kümesinin çift permütasyonlarının sayısının tek permütasyonlarının sayısına eşit olduğu ve majör indeksi çift olan permütasyonların sayısının majör indeksi tek olanların sayısına eşit olduğu sonucunu çıkarın.
+@eq:pst-inversion-gf ve @eq:pst-macmahon eşitliklerinde $q = -1$ koyun. $n \ge 2$ için $[n]$ kümesinin çift permütasyonlarının sayısının tek permütasyonlarının sayısına eşit olduğu ve majör indeksi çift sayı olan permütasyonların sayısının majör indeksi tek sayı olanların sayısına eşit olduğu sonucunu çıkarın.
 :::
 
 ::: lean exr:pst-sign-sum

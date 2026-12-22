@@ -66,7 +66,7 @@ reviewed_by: ""
 ::: solution exr:card-explicit-bijections
 1. $n \mapsto n + 5$, tersi $m \mapsto m - 5$.
 2. $n \mapsto 3n$, tersi $m \mapsto m / 3$.
-3. $n \mapsto 2n + 1$, tersi $m \mapsto \frac{m - 1}{2}$. Her tek tam sayı $m$ için $\frac{m - 1}{2}$ bir tam sayıdır.
+3. $n \mapsto 2n + 1$, tersi $m \mapsto \frac{m - 1}{2}$. Tek sayı olan her $m$ tam sayısı için $\frac{m - 1}{2}$ bir tam sayıdır.
 4. $x \mapsto 3x + 2$, tersi $y \mapsto \frac{y - 2}{3}$.
 5. $(a, b) \mapsto 2(a - 1) + b$. Tersi $k$'yi $(\lceil k/2 \rceil, 2 - (k \bmod 2))$ ikilisine gönderir; burada $\lceil x \rceil$, $x$'ten küçük olmayan en küçük tam sayıdır. Tabloda: $1 \mapsto (1, 1)$, $2 \mapsto (1, 2)$, $3 \mapsto (2, 1)$, $4 \mapsto (2, 2)$, $5 \mapsto (3, 1)$, $6 \mapsto (3, 2)$.
 

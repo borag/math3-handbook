@@ -19,7 +19,7 @@ Dört kutuya gönderilen beş nesne. Oklar nasıl olursa olsun, bir kutu en az i
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - güvercin yuvası ilkesini ve $\lceil m/n \rceil$ tavanıyla yazılan genel biçimini ispatlamak ve sınırın keskin olduğunu göstermek;
-- bir problem için kutuları seçmek: kalanlar, tek çarpanlar, küçük kareler, aralıklar;
+- bir problem için kutuları seçmek: kalanlar, tek sayı çarpanları, küçük kareler, aralıklar;
 - Dirichlet yaklaşım teoremini ispatlamak ve verilen bir gerçek sayı için iyi kesirler bulmak;
 - Erdős-Szekeres teoremini ikili etiketlerle ve sabır sıralamasıyla ispatlamak ve teoremin keskin olduğunu gösteren örnekleri vermek;
 - sabır sıralamasıyla $O(N \log N)$ sürede bir en uzun artan alt dizi bulmak;

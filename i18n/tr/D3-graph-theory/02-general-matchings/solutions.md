@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gmat-tutte
-1. İki tek bileşen birleşip köşe sayısı çift olan bir bileşen olur. Öbür bileşenler değişmez.
+1. Tek sayıda köşesi olan iki bileşen birleşip köşe sayısı çift olan bir bileşen olur. Öbür bileşenler değişmez.
 2. $d$ köşesi $a$ ya da $c$ değildir, çünkü ikisi de $b$'ye komşudur. Bu yüzden $M_1$'in $d$ köşesindeki ayrıtı $ac$ değildir ve $G^*$'nin $ac$'den farklı bir ayrıtıdır.
 3. Bir $uv$ ayrıtı çıkarılmış iki $K_4$ kopyası alın. Her kopyada $u$ ve $v$'ye komşu bir $z$ köşesi ekleyin ve iki $z$ köşesini bir ayrıtla, yani köprüyle birleştirin. Mükemmel bir eşleme köprüyü ve her kopyada $u$ ile $v$'yi öbür iki köşeye bağlayan iki ayrıtı alır.
 :::
@@ -56,7 +56,7 @@ reviewed_by: ""
 1. $\nu = 1$ ve merkez, $\operatorname{def} = 4 - 1 = 3$ olan bir engeldir.
 2. $\nu = 3$ ve $\emptyset$, $\operatorname{def} = 1$ olan bir engeldir.
 3. $\nu = 3$: birleştiren ayrıt ve her üçgende bir ayrıt. Çizgenin mükemmel eşlemesi vardır, bu yüzden $\operatorname{def} = 0$ ve $\emptyset$ bir engeldir.
-4. $\nu = 5$ ve $\{s, t\}$ bir engeldir: $G - \{s, t\}$ içinde $abc$, $def$, $hij$ ve $g$ olmak üzere dört tek bileşen vardır, yani $\operatorname{def} = 4 - 2 = 2$.
+4. $\nu = 5$ ve $\{s, t\}$ bir engeldir: $G - \{s, t\}$ içinde $abc$, $def$, $hij$ ve $g$ olmak üzere tek sayıda köşesi olan dört bileşen vardır, yani $\operatorname{def} = 4 - 2 = 2$.
 5. $\nu = 2$ ve iki köşeli parça, $\operatorname{def} = 5 - 2 = 3$ olan bir engeldir.
 
 `Max` büyüklükleri verir ve her engel için `Odd`, $\nu = (n - \operatorname{odd} + \lvert S \rvert)/2$ değerini verir. `GallaiEdmonds` her durumda $A$ engelini verir.
@@ -65,7 +65,7 @@ reviewed_by: ""
 ::: solution exr:gmat-find-barrier
 $T$'nin her ayrıtının bir ucu $b$ ya da $d$'dir, bu yüzden bir eşlemenin en çok iki ayrıtı vardır ve $\{ab, de\}$ iki ayrıtlıdır. Yani $\nu(T) = 2$. $\{b, d\}$ kümesi çıkarılınca $a$, $f$, $c$, $e$ ve $g$ olmak üzere tek köşeli beş bileşen kalır, yani $\operatorname{def}_T(\{b, d\}) = 3 = 7 - 2 \cdot 2$. Bu bir engeldir.
 
-@fig:gmat-gallai-edmonds içinde $n = 11$ ve $\nu = 5$, yani $\operatorname{def} = 1$. Çizge bağlantılıdır ve köşe sayısı tek sayıdır, bu yüzden $\operatorname{def}(\emptyset) = 1$. Çizgeden $a_1$ çıkarılınca $d_1 d_2 d_3$ ve diğer yedi köşe tek bileşenlerdir, yani değer $2 - 1 = 1$. Çizgeden $a_1$ ve $a_2$ çıkarılınca $d_1 d_2 d_3$, $d_4$ ve $d_5$ tek bileşenlerdir ve $C$ çift bileşendir, yani değer $3 - 2 = 1$.
+@fig:gmat-gallai-edmonds içinde $n = 11$ ve $\nu = 5$, yani $\operatorname{def} = 1$. Çizge bağlantılıdır ve köşe sayısı tek sayıdır, bu yüzden $\operatorname{def}(\emptyset) = 1$. Çizgeden $a_1$ çıkarılınca $d_1 d_2 d_3$ ve diğer yedi köşe, tek sayıda köşesi olan bileşenlerdir, yani değer $2 - 1 = 1$. Çizgeden $a_1$ ve $a_2$ çıkarılınca $d_1 d_2 d_3$, $d_4$ ve $d_5$ tek sayıda köşesi olan bileşenlerdir ve $C$ çift sayıda köşesi olan bileşendir, yani değer $3 - 2 = 1$.
 :::
 
 ::: solution exr:gmat-ge-path-star
@@ -83,7 +83,7 @@ Petersen çizgesinin çapı 2'dir. Otomorfizmaları her ayrıtı her ayrıta ve 
 :::
 
 ::: solution exr:gmat-edge-through
-$G' = G - x - y$ olsun ve $S' \subseteq V(G')$ alın. $S = S' \cup \{x, y\}$ yazın. @cor:gmat-petersen-again ispatındaki gibi, $G - S$'nin her tek bileşeni $S$'ye en az 3 ayrıt gönderir. $S$'nin köşelerinin en çok $3\lvert S \rvert$ ayrıt ucu vardır ve $xy$ ayrıtı bunların ikisini $S$ içinde kullanır. Yani $3 \operatorname{odd}(G - S) \le 3\lvert S \rvert - 2$ ve $\operatorname{odd}(G - S) \le \lvert S \rvert - 1$. $G$'nin köşe sayısı çifttir, bu yüzden $\operatorname{odd}(G - S)$ ile $\lvert S \rvert$ aynı pariteye sahiptir ve $\operatorname{odd}(G - S) \le \lvert S \rvert - 2$ olur. $G' - S' = G - S$ olduğundan bu, $\operatorname{odd}(G' - S') \le \lvert S' \rvert$ demektir. @thm:gmat-tutte gereğince $G'$'nin mükemmel eşlemesi vardır ve $xy$ ile birlikte $G$'nin mükemmel eşlemesi olur.
+$G' = G - x - y$ olsun ve $S' \subseteq V(G')$ alın. $S = S' \cup \{x, y\}$ yazın. @cor:gmat-petersen-again ispatındaki gibi, $G - S$'nin tek sayıda köşesi olan her bileşeni $S$'ye en az 3 ayrıt gönderir. $S$'nin köşelerinin en çok $3\lvert S \rvert$ ayrıt ucu vardır ve $xy$ ayrıtı bunların ikisini $S$ içinde kullanır. Yani $3 \operatorname{odd}(G - S) \le 3\lvert S \rvert - 2$ ve $\operatorname{odd}(G - S) \le \lvert S \rvert - 1$. $G$'nin köşe sayısı çifttir, bu yüzden $\operatorname{odd}(G - S)$ ile $\lvert S \rvert$ aynı pariteye sahiptir ve $\operatorname{odd}(G - S) \le \lvert S \rvert - 2$ olur. $G' - S' = G - S$ olduğundan bu, $\operatorname{odd}(G' - S') \le \lvert S' \rvert$ demektir. @thm:gmat-tutte gereğince $G'$'nin mükemmel eşlemesi vardır ve $xy$ ile birlikte $G$'nin mükemmel eşlemesi olur.
 :::
 
 ::: solution exr:gmat-blossom-run
@@ -115,7 +115,7 @@ $P$'nin $H$ içindeki uçları $x$ ve $y$ olsun (kapalı kulak için $x = y$) ve
 ::: solution exr:gmat-stability
 $a \notin D(G)$ olduğundan $G$'nin her en büyük eşlemesi $M$, $a$'yı örter. $M$'nin $a$'daki ayrıtı çıkarılınca $G - a$'nın $\nu(G) - 1$ ayrıtlı bir eşlemesi kalır. $G - a$'nın $\nu(G)$ ayrıtlı bir eşlemesi, $G$'nin $a$'yı örtmeyen bir en büyük eşlemesi olurdu. Yani $\nu(G - a) = \nu(G) - 1$. Bu akıl yürütme, $v \in D(G)$'yi örtmeyen bir $M$'ye uygulanırsa $v \in D(G - a)$ olduğunu gösterir.
 
-Şimdi $v \in D(G - a)$ olsun ve ipucundaki gibi $M'$, $b$ ve $N$'yi alın. $b = v$ ise iş biter. $M'$ $b$'yi örtmüyorsa $M' + ab$, $G$'nin $v$'yi örtmeyen bir en büyük eşlemesidir. Aksi hâlde $b$, $M' \mathbin{\triangle} N$ içinde $M'$'nin bir ayrıtıyla başlayan bir $Q$ yolunun ucudur. $Q$'nun ayrıt sayısı tek olsaydı $N \mathbin{\triangle} Q$, $N$'den büyük bir eşleme olurdu. Yani $Q$'nun ayrıt sayısı çifttir ve öbür ucu $z$, $M'$ tarafından örtülmez. $z = a$ ise $N \mathbin{\triangle} Q$, $G$'nin $a$'yı örtmeyen bir en büyük eşlemesi olurdu. Yani $Q$, $a$'dan geçmez. $z \ne v$ ise $(M' \mathbin{\triangle} Q) + ab$, $G$'nin $v$'yi örtmeyen bir en büyük eşlemesidir. $z = v$ ise $N \mathbin{\triangle} Q$ böyledir. Her durumda $v \in D(G)$.
+Şimdi $v \in D(G - a)$ olsun ve ipucundaki gibi $M'$, $b$ ve $N$'yi alın. $b = v$ ise iş biter. $M'$ $b$'yi örtmüyorsa $M' + ab$, $G$'nin $v$'yi örtmeyen bir en büyük eşlemesidir. Aksi hâlde $b$, $M' \mathbin{\triangle} N$ içinde $M'$'nin bir ayrıtıyla başlayan bir $Q$ yolunun ucudur. $Q$'nun ayrıt sayısı tek sayı olsaydı $N \mathbin{\triangle} Q$, $N$'den büyük bir eşleme olurdu. Yani $Q$'nun ayrıt sayısı çifttir ve öbür ucu $z$, $M'$ tarafından örtülmez. $z = a$ ise $N \mathbin{\triangle} Q$, $G$'nin $a$'yı örtmeyen bir en büyük eşlemesi olurdu. Yani $Q$, $a$'dan geçmez. $z \ne v$ ise $(M' \mathbin{\triangle} Q) + ab$, $G$'nin $v$'yi örtmeyen bir en büyük eşlemesidir. $z = v$ ise $N \mathbin{\triangle} Q$ böyledir. Her durumda $v \in D(G)$.
 
 Yani $D(G - a) = D(G)$. $G - a$'nın bir köşesi, ancak ve ancak $D$ dışında olup $D$'de bir komşusu varsa $A(G - a)$ içindedir, bu yüzden $A(G - a) = A(G) - a$ ve geri kalan $C(G)$'dir.
 :::
@@ -138,9 +138,9 @@ Tersine, $M$ mükemmel bir eşleme olsun ve $\sigma_M$, $M$'nin her ayrıtının
 ::: solution exr:gmat-anderson
 $n$ üzerinden tümevarım kullanın. $S = \emptyset$ için Tutte koşulu $n$'yi çift yapar, bu yüzden $\operatorname{odd}(G) = 0$ ve en büyük bir $S$ vardır. $G$'nin köşesi varsa $S \ne \emptyset$ olur, çünkü çift bileşen bırakmayan $S = \emptyset$ hiç köşe bırakmaz. @prop:gmat-deficiency-parity içindeki parite gereğince bütün $S'$ için $\operatorname{odd}(G - S') \equiv \lvert S' \rvert$.
 
-$G - S$'nin köşe sayısı çift olan bir $K$ bileşeni olsaydı $v \in K$ ve $S' = S \cup \{v\}$ alın. O zaman $K - v$'nin köşe sayısı tek sayıdır ve köşe sayısı tek olan en az bir bileşeni vardır, yani $\operatorname{odd}(G - S') \ge \lvert S \rvert + 1 = \lvert S' \rvert$. Tutte koşuluyla bu eşitliktir ve $S$ en büyük olmazdı.
+$G - S$'nin köşe sayısı çift olan bir $K$ bileşeni olsaydı $v \in K$ ve $S' = S \cup \{v\}$ alın. O zaman $K - v$'nin köşe sayısı tek sayıdır ve tek sayıda köşesi olan en az bir bileşeni vardır, yani $\operatorname{odd}(G - S') \ge \lvert S \rvert + 1 = \lvert S' \rvert$. Tutte koşuluyla bu eşitliktir ve $S$ en büyük olmazdı.
 
-$K$, köşe sayısı tek olan bir bileşen ve $v \in K$ olsun. $K - v$, bir $T$ için Tutte koşulunu sağlamıyorsa parite gereğince $\operatorname{odd}(K - v - T) \ge \lvert T \rvert + 2$. $S' = S \cup \{v\} \cup T$ için $\operatorname{odd}(G - S') \ge \lvert S \rvert - 1 + \lvert T \rvert + 2 = \lvert S' \rvert$, yani yine $S$ en büyük olmazdı. Demek ki $K - v$ Tutte koşulunu sağlar ve tümevarımla mükemmel bir eşlemesi vardır. Yani $K$ faktör-kritiktir.
+$K$, tek sayıda köşesi olan bir bileşen ve $v \in K$ olsun. $K - v$, bir $T$ için Tutte koşulunu sağlamıyorsa parite gereğince $\operatorname{odd}(K - v - T) \ge \lvert T \rvert + 2$. $S' = S \cup \{v\} \cup T$ için $\operatorname{odd}(G - S') \ge \lvert S \rvert - 1 + \lvert T \rvert + 2 = \lvert S' \rvert$, yani yine $S$ en büyük olmazdı. Demek ki $K - v$ Tutte koşulunu sağlar ve tümevarımla mükemmel bir eşlemesi vardır. Yani $K$ faktör-kritiktir.
 
 $H$, tek bileşenlerle $S$ arasındaki iki parçalı çizge olsun; $s$'nin $K$ içinde bir komşusu varsa $K$ ile $s$ komşudur. Komşuları $N \subseteq S$ olan bir $\mathcal{K}$ bileşen kümesi $G - N$'nin tek bileşenlerinden oluşur. Yani $\lvert \mathcal{K} \rvert \le \operatorname{odd}(G - N) \le \lvert N \rvert$ ve Hall teoremi bütün bileşenleri $S$ içine eşler. İki parçanın da $\lvert S \rvert$ elemanı vardır, bu yüzden bu mükemmel bir eşlemedir. Her $K$'yi, ucu $v_K \in K$ olan bir ayrıtla $S$'deki köşesine eşleyin ve her $K - v_K$ için mükemmel bir eşleme ekleyin.
 :::

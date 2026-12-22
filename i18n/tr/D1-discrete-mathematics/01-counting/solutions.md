@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:cnt-handshake
 1. 6 kişinin her biri 5 el sıkar, yani $2\lvert H \rvert = 6 \cdot 5 = 30$ ve 15 el sıkışma vardır.
-2. Hayır. $1 + 1 + 2 + 2 + 2 + 2 + 1 = 11$ toplamı tektir ve @eq:cnt-handshake bu toplamın çift olması gerektiğini söyler.
+2. Hayır. $1 + 1 + 2 + 2 + 2 + 2 + 1 = 11$ toplamı tek sayıdır ve @eq:cnt-handshake bu toplamın çift sayı olması gerektiğini söyler.
 3. Ayrıtın yüzün üzerinde olduğu (yüz, ayrıt) ikililerini sayın. Yüzlere göre $3f$, ayrıtlara göre $2 \cdot 12 = 24$ ikili vardır. Bu yüzden $f = 8$; bu cisim sekizyüzlüdür.
 :::
 
@@ -83,7 +83,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cnt-even-subsets
-1. $n = 1$ için $\varnothing$ çifttir ve $\{1\}$ tektir. $[n]$ kümesinin çift büyüklükte $2^{n-1}$ ve tek büyüklükte $2^{n-1}$ alt kümesi olduğunu varsayın. $[n + 1]$ kümesinin çift büyüklükteki bir alt kümesi, ya $[n]$ kümesinin çift büyüklükteki bir alt kümesidir ya da $[n]$ kümesinin tek büyüklükteki bir alt kümesine $n + 1$ eklenmiş hâlidir. Bu iki durum ayrıktır, bu yüzden $[n + 1]$ kümesinin çift büyüklükte $2^{n-1} + 2^{n-1} = 2^n$ alt kümesi vardır ve geri kalan $2^{n+1} - 2^n = 2^n$ alt kümenin büyüklüğü tektir.
+1. $n = 1$ için $\varnothing$ çifttir ve $\{1\}$ tektir. $[n]$ kümesinin çift büyüklükte $2^{n-1}$ ve tek büyüklükte $2^{n-1}$ alt kümesi olduğunu varsayın. $[n + 1]$ kümesinin çift büyüklükteki bir alt kümesi, ya $[n]$ kümesinin çift büyüklükteki bir alt kümesidir ya da $[n]$ kümesinin tek büyüklükteki bir alt kümesine $n + 1$ eklenmiş hâlidir. Bu iki durum ayrıktır, bu yüzden $[n + 1]$ kümesinin çift büyüklükte $2^{n-1} + 2^{n-1} = 2^n$ alt kümesi vardır ve geri kalan $2^{n+1} - 2^n = 2^n$ alt kümenin büyüklüğü tek sayıdır.
 2. @prop:cnt-even-odd içindeki $t$ dönüşümü toplama 1 ekler ya da toplamdan 1 çıkarır, bu yüzden toplamın tek ya da çift oluşunu değiştirir. Önermenin ispatındaki gibi, $t$ toplamı çift olan alt kümeleri toplamı tek olan alt kümelerle eşler.
 :::
 

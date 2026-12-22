@@ -34,7 +34,7 @@ $a, b, c \ge 1$ olsun ve bunlardan en çok biri 1'e eşit olsun. $\theta_{a,b,c}
 Bağlantılı bir çizge, ancak ve ancak göbeği $K_1$, çift uzunlukta bir döngü $C_{2m+2}$ ya da bir $m \ge 1$ için $\theta_{2,2,2m}$ ise 2-seçilebilirdir.
 :::
 
-$K_1$, çift uzunlukta döngüler ve $\theta_{2,2,2}$ çizgelerinin 2-seçilebilir olduğunu ispatlıyoruz. $K_1$ için bu açıktır. $m \ge 2$ için $\theta_{2,2,2m}$ ispatı ve başka hiçbir göbeğin 2-seçilebilir olmadığının ispatı [@erdos1979] içindedir. İkinci kısım, öbür her göbek üzerinde kötü listeler kurar. Tek uzunlukta bir döngü 2-boyanabilir bile değildir. Bir köşede ya da bir yolla birleşen iki döngü kötü listeler kabul eder, $\theta_{2,2,2m}$ dışındaki teta çizgeleri de öyle.
+$K_1$, uzunluğu çift sayı olan döngüler ve $\theta_{2,2,2}$ çizgelerinin 2-seçilebilir olduğunu ispatlıyoruz. $K_1$ için bu açıktır. $m \ge 2$ için $\theta_{2,2,2m}$ ispatı ve başka hiçbir göbeğin 2-seçilebilir olmadığının ispatı [@erdos1979] içindedir. İkinci kısım, öbür her göbek üzerinde kötü listeler kurar. Uzunluğu tek sayı olan bir döngü 2-boyanabilir bile değildir. Bir köşede ya da bir yolla birleşen iki döngü kötü listeler kabul eder, $\theta_{2,2,2m}$ dışındaki teta çizgeleri de öyle.
 
 ::: proposition prop:lcol-even-cycle (Çift uzunlukta döngüler 2-seçilebilirdir)
 Uzunluğu çift olan her döngü 2-seçilebilirdir.
@@ -46,7 +46,7 @@ Döngü $v_1 v_2 \dots v_{2n}$ olsun ve $L$ her köşeye 2 boyutlu bir liste ver
 Aksi hâlde ardışık iki köşenin listeleri farklıdır. Döngüyü $L(v_1) \ne L(v_{2n})$ olacak şekilde numaralandırın. İki liste de 2 boyutludur, bu yüzden $L(v_1)$ içinde $L(v_{2n})$ içinde olmayan bir $\alpha$ rengi vardır. $v_1$'e $\alpha$ rengini verin. Sonra $v_2, v_3, \dots, v_{2n}$ köşelerini bu sırayla boyayın. $i \le 2n - 1$ olan her $v_i$'nin boyanmış tek bir komşusu vardır, $v_{i-1}$, bu yüzden iki renginden biri boştur. Son köşe $v_{2n}$'in boyanmış iki komşusu vardır, $v_{2n-1}$ ve $v_1$. Ama $c(v_1) = \alpha$ rengi $L(v_{2n})$ içinde değildir, bu yüzden yalnızca $v_{2n-1}$ bir rengi engeller ve $v_{2n}$ diğer rengi alır.
 :::
 
-Uzunluğun çift ya da tek olması yalnızca bütün listeler eşit olduğunda devreye girer. Bu, tek uzunlukta döngüleri açıklar: eşit listelerle başarısız olurlar ve yalnızca onlarla.
+Uzunluğun çift ya da tek olması yalnızca bütün listeler eşit olduğunda devreye girer. Bu, uzunluğu tek sayı olan döngüleri açıklar: eşit listelerle başarısız olurlar ve yalnızca onlarla.
 
 ::: proposition prop:lcol-k23 ($K_{2,3}$ 2-seçilebilirdir)
 $\theta_{2,2,2} = K_{2,3}$ çizgesi 2-seçilebilirdir.

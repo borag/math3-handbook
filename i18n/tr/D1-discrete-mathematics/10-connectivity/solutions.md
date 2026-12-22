@@ -33,9 +33,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:conn-euler
-1. Tek $n$ için $K_n$, çünkü o zaman bütün $n - 1$ dereceleri çifttir. $p$ ve $q$ ikisi de çift olduğunda $K_{p,q}$, çünkü dereceler $q$ ve $p$'dir.
+1. Tek sayı olan $n$ için $K_n$, çünkü o zaman bütün $n - 1$ dereceleri çifttir. $p$ ve $q$ ikisi de çift olduğunda $K_{p,q}$, çünkü dereceler $q$ ve $p$'dir.
 2. Hayır: Petersen çizgesinin 10 köşesinin hepsinin derecesi tek sayı olan 3'tür. Evet: $Q_4$ bağlantılıdır ve 4-düzenlidir.
-3. İki. Bir patikanın iki ucu vardır ve derecesi tek olan her köşe bir uç olmalıdır, bu yüzden bir patika yetmez. Derecesi tek olan dört köşeyi eşleyen iki yeni ayrıt ekleyin. Sonuçta bir Euler devresi vardır ve iki yeni ayrıt çıkarılınca devre iki patikaya ayrılır.
+3. İki. Bir patikanın iki ucu vardır ve derecesi tek sayı olan her köşe bir uç olmalıdır, bu yüzden bir patika yetmez. Derecesi tek sayı olan dört köşeyi eşleyen iki yeni ayrıt ekleyin. Sonuçta bir Euler devresi vardır ve iki yeni ayrıt çıkarılınca devre iki patikaya ayrılır.
 :::
 
 ::: answer chk:conn-hamilton
@@ -67,7 +67,7 @@ Katmanlar $\{000\}$, $\{100, 010, 001\}$, $\{110, 101, 011\}$ ve $\{111\}$'dir v
 :::
 
 ::: solution exr:conn-euler-given
-$K_6$: altı derecenin hepsi 5'tir, bu yüzden ikisi de yoktur. $K_{2,5}$: küçük taraftaki iki köşenin derecesi 5, diğerlerinin derecesi 2'dir, bu yüzden bu ikisi arasında bir Euler patikası vardır, devre yoktur. Petersen çizgesi: on derecenin hepsi tektir, ikisi de yoktur. Sekizyüzlü: bütün dereceler 4'tür, bu yüzden bir Euler devresi vardır. $W_5$: beş dış köşenin derecesi 3, merkezin derecesi 5'tir, bu yüzden ikisi de yoktur.
+$K_6$: altı derecenin hepsi 5'tir, bu yüzden ikisi de yoktur. $K_{2,5}$: küçük taraftaki iki köşenin derecesi 5, diğerlerinin derecesi 2'dir, bu yüzden bu ikisi arasında bir Euler patikası vardır, devre yoktur. Petersen çizgesi: on derecenin hepsi tek sayıdır, ikisi de yoktur. Sekizyüzlü: bütün dereceler 4'tür, bu yüzden bir Euler devresi vardır. $W_5$: beş dış köşenin derecesi 3, merkezin derecesi 5'tir, bu yüzden ikisi de yoktur.
 :::
 
 ::: solution exr:conn-min-degree-path
@@ -78,8 +78,8 @@ $K_6$: altı derecenin hepsi 5'tir, bu yüzden ikisi de yoktur. $K_{2,5}$: küç
 
 ::: solution exr:conn-dominoes
 1. Her $\{a, b\}$ taşı $a$'dan $b$'ye bir ayrıttır ve bir çift taş bir ilmektir. Her köşenin diğer köşelere 6 ayrıtı ve bir ilmeği vardır, bu yüzden derecesi $6 + 2 = 8$'dir. Çoklu çizge bağlantılıdır, bu yüzden @thm:euler-trail gereğince bir Euler devresi vardır. Devrenin ardışık ayrıtları bir köşeyi paylaşır, bu da iki taşın birbirine değdiği sayıdır.
-2. Şimdi her derece $5 + 2 = 7$'dir, bu yüzden altı köşenin hepsinin derecesi tektir. Bir Euler patikası en çok ikisine izin verir, bu yüzden ne bir sıra ne de bir halka vardır.
-3. Üç. Her sıra bir patikadır ve derecesi tek olan altı köşenin her biri bir sıranın ucu olmalıdır, bu yüzden iki sıra yetmez. $01$, $23$, $45$ ayrıtlarını ekleyin. Bütün dereceler çift olur ve üç yeni ayrıt çıkarılınca bir Euler devresi en çok üç sıraya ayrılır.
+2. Şimdi her derece $5 + 2 = 7$'dir, bu yüzden altı köşenin hepsinin derecesi tek sayıdır. Bir Euler patikası en çok ikisine izin verir, bu yüzden ne bir sıra ne de bir halka vardır.
+3. Üç. Her sıra bir patikadır ve derecesi tek sayı olan altı köşenin her biri bir sıranın ucu olmalıdır, bu yüzden iki sıra yetmez. $01$, $23$, $45$ ayrıtlarını ekleyin. Bütün dereceler çift olur ve üç yeni ayrıt çıkarılınca bir Euler devresi en çok üç sıraya ayrılır.
 :::
 
 ::: solution exr:conn-two-regular
@@ -87,7 +87,7 @@ $K$ bir bileşen ve $(v_0, \dots, v_l)$, $K$'deki en uzun bir yol olsun. $v_l$ k
 :::
 
 ::: solution exr:conn-bridge-even
-$uv$ bir köprü olsun ve $H$, $G - uv$ içinde $u$'nun bileşeni olsun. O zaman $v$, $H$'de değildir. $H$'nin $u$ dışındaki her köşesinin $H$'deki derecesi $G$'deki derecesiyle aynıdır ve çifttir; $u$'nun derecesi ise tek olan $\deg(u) - 1$'dir. Böylece $H$'nin derecesi tek olan tek bir köşesi vardır, bu da @thm:odd-degree-even ile çelişir.
+$uv$ bir köprü olsun ve $H$, $G - uv$ içinde $u$'nun bileşeni olsun. O zaman $v$, $H$'de değildir. $H$'nin $u$ dışındaki her köşesinin $H$'deki derecesi $G$'deki derecesiyle aynıdır ve çift sayıdır; $u$'nun derecesi ise tek sayı olan $\deg(u) - 1$'dir. Böylece $H$'nin derecesi tek sayı olan tek bir köşesi vardır, bu da @thm:odd-degree-even ile çelişir.
 :::
 
 ::: solution exr:conn-gray-code
@@ -102,7 +102,7 @@ $uv$ bir köprü olsun ve $H$, $G - uv$ içinde $u$'nun bileşeni olsun. O zaman
 :::
 
 ::: solution exr:conn-dirac-sharp
-$n = 2k - 1$ tek ve $k \ge 2$ için, $K_k$'nin, bir $w$ köşesini paylaşan iki kopyasını alın. $w$ dışındaki her köşenin derecesi $k - 1 = (n - 1)/2 = \lceil n/2 \rceil - 1$'dir. $w$ olmadan çizgenin 2 bileşeni vardır, bu 1'den çoktur, bu yüzden @prop:conn-hamilton-components gereğince Hamilton çizgesi değildir. $n = 2k$ çift ve $k \ge 2$ için $K_{k-1, k+1}$ alın. En küçük derecesi $k - 1 = n/2 - 1$'dir ve küçük tarafın $k - 1$ köşesi olmadan $k + 1$ bileşeni vardır.
+$n = 2k - 1$ tek sayı ve $k \ge 2$ için, $K_k$'nin, bir $w$ köşesini paylaşan iki kopyasını alın. $w$ dışındaki her köşenin derecesi $k - 1 = (n - 1)/2 = \lceil n/2 \rceil - 1$'dir. $w$ olmadan çizgenin 2 bileşeni vardır, bu 1'den çoktur, bu yüzden @prop:conn-hamilton-components gereğince Hamilton çizgesi değildir. $n = 2k$ çift ve $k \ge 2$ için $K_{k-1, k+1}$ alın. En küçük derecesi $k - 1 = n/2 - 1$'dir ve küçük tarafın $k - 1$ köşesi olmadan $k + 1$ bileşeni vardır.
 :::
 
 ::: solution exr:conn-petersen-hamilton
@@ -118,7 +118,7 @@ Köşelerin iki tarafa her bölünüşü için taraflar arasındaki ayrıtları 
 ::: solution exr:conn-hierholzer-compute
 1. `Complete(7).Edges()` ayrıtlarının sırasıyla `Circuit`, $(0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0)$ verir. 21 komşu ikilisi, $K_7$'nin her biri bir kez olmak üzere 21 ayrıtıdır.
 2. Bir halka $(0, 6, 6, 5, 5, 4, 4, 6, 3, 5, 2, 4, 3, 3, 2, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 1, 0, 0)$'dır: taşlar $06, 66, 65, \dots, 10, 00$'dır.
-3. Königsberg'de dört derecenin hepsi tektir, bu yüzden `Trail` `nil` döndürür. $C$ ile $D$ arasına yeni bir köprü $A$ ve $B$'nin derecelerini tek bırakır ve `Trail` birinden ötekine giden bir patika döndürür.
+3. Königsberg'de dört derecenin hepsi tek sayıdır, bu yüzden `Trail` `nil` döndürür. $C$ ile $D$ arasına yeni bir köprü $A$ ve $B$'nin derecelerini tek sayı olarak bırakır ve `Trail` birinden ötekine giden bir patika döndürür.
 :::
 
 ::: solution exr:conn-ore-closure

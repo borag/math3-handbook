@@ -51,7 +51,7 @@ Bir $G$ çizgesi ancak ve ancak spektrumu 0'a göre simetrik ise iki parçalıd�
 ::: proof
 $G$, $X$ ve $Y$ tarafları olan iki parçalı bir çizge olsun. $A\mathbf{x} = \lambda\mathbf{x}$ ise $\mathbf{x}$'in $Y$ üzerindeki işaretini değiştirin. Her ayrıt $X$ ile $Y$'yi bağlar, bu yüzden yeni $\mathbf{x}'$ vektörü $A\mathbf{x}' = -\lambda\mathbf{x}'$ koşulunu sağlar. $\mathbf{x} \mapsto \mathbf{x}'$ dönüşümü doğrusal ve tersinirdir, bu yüzden $\lambda$ ve $-\lambda$ özuzaylarının boyutları eşittir.
 
-Spektrum simetrik ise tek sayı olan her $k$ için $\operatorname{tr} A^k = \sum_i \lambda_i^k = 0$ olur. @thm:walks gereğince $G$'nin tek uzunlukta kapalı yürüyüşü yoktur, dolayısıyla tek uzunlukta döngüsü yoktur ve @thm:bipartite-odd-cycle gereğince iki parçalıdır.
+Spektrum simetrik ise tek sayı olan her $k$ için $\operatorname{tr} A^k = \sum_i \lambda_i^k = 0$ olur. @thm:walks gereğince $G$'nin, uzunluğu tek sayı olan kapalı yürüyüşü yoktur, dolayısıyla uzunluğu tek sayı olan döngüsü yoktur ve @thm:bipartite-odd-cycle gereğince iki parçalıdır.
 
 $G$ bağlantılı ve $\lambda_n = -\lambda_1$ olsun. $\mathbf{x}$, $\lambda_n$ için bir özvektör olsun. $\lambda = \lambda_n$ için @eq:gmx-perron-chain bir eşitlik zinciridir. @prop:gmx-perron-graph ispatındaki gibi, $\mathbf{x}$'in hiçbir elemanı sıfır değildir. Üçgen eşitsizliğindeki eşitlik ve $\sum a_{uv}x_ux_v = \lambda_n\mathbf{x}^{\mathsf T}\mathbf{x} < 0$ olması, her $uv$ ayrıtı için $x_ux_v < 0$ demektir. Böylece $\mathbf{x}$'in işaretleri $V$'yi, kendi içinde hiç ayrıt bulunmayan iki tarafa ayırır.
 :::

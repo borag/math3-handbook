@@ -70,11 +70,11 @@ Mathlib ile Lean'de `SimpleGraph.cycleGraph n`, `Fin n` üzerindeki döngü çiz
 :::
 
 ::: exercise exr:col-lean-bipartite {level=3 lean=true}
-`SimpleGraph.Walk.three_le_chromaticNumber_of_odd_loop` teoremi, tek uzunlukta kapalı bir yürüyüşü olan bir çizgenin kromatik sayısının en az 3 olduğunu söyler.
+`SimpleGraph.Walk.three_le_chromaticNumber_of_odd_loop` teoremi, uzunluğu tek sayı olan kapalı bir yürüyüşü olan bir çizgenin kromatik sayısının en az 3 olduğunu söyler.
 
-1. Bu teoremi ve `SimpleGraph.Walk` tanımını Mathlib içinde bulun ve tek uzunlukta kapalı bir yürüyüşün ne olduğunu sözle yazın.
+1. Bu teoremi ve `SimpleGraph.Walk` tanımını Mathlib içinde bulun ve uzunluğu tek sayı olan kapalı bir yürüyüşün ne olduğunu sözle yazın.
 2. `Fin 3` üzerindeki tam çizgenin kromatik sayısının en az 3 olduğunu, uzunluğu 3 olan bir kapalı yürüyüşle Lean'de ispatlayın.
-3. Tek uzunlukta kapalı bir yürüyüş bir döngü olmak zorunda değildir. Tek uzunlukta her kapalı yürüyüşün tek uzunlukta bir döngü içerdiğini kâğıt üzerinde ispatlayın. Böylece teorem @cor:col-three-odd-cycle ile uyuşur.
+3. Uzunluğu tek sayı olan kapalı bir yürüyüş bir döngü olmak zorunda değildir. Uzunluğu tek sayı olan her kapalı yürüyüşün, uzunluğu tek sayı olan bir döngü içerdiğini kâğıt üzerinde ispatlayın. Böylece teorem @cor:col-three-odd-cycle ile uyuşur.
 :::
 
 ::: exercise exr:col-degeneracy {level=3}

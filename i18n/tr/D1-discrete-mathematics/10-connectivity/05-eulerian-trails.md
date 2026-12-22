@@ -14,13 +14,13 @@ Bölüm 9, Königsberg'in köprülerinin her birinden tam bir kez geçen bir yü
 Bir $G$ çoklu çizgesinde, $G$'nin her ayrıtını tam bir kez kullanan patikaya **Euler patikası** (Eulerian trail) denir. Kapalı bir Euler patikasına **Euler devresi** (Eulerian circuit) denir.
 :::
 
-@sec:graphs-as-models kısmındaki tek-çift argümanı iki olguyu gösterir. $G$'nin bir Euler devresi varsa her köşenin derecesi çifttir. $G$'nin $x$ köşesinden $y \ne x$ köşesine bir Euler patikası varsa $x$ ve $y$'nin dereceleri tektir ve diğer bütün köşelerin dereceleri çifttir. Teorem, bağlantılı çoklu çizgeler için bu koşulların yeterli olduğunu da söyler.
+@sec:graphs-as-models kısmındaki tek-çift argümanı iki olguyu gösterir. $G$'nin bir Euler devresi varsa her köşenin derecesi çift sayıdır. $G$'nin $x$ köşesinden $y \ne x$ köşesine bir Euler patikası varsa $x$ ve $y$'nin dereceleri tek sayıdır ve diğer bütün köşelerin dereceleri çift sayıdır. Teorem, bağlantılı çoklu çizgeler için bu koşulların yeterli olduğunu da söyler.
 
 ::: theorem thm:euler-trail (Euler teoremi)
 $G$, en az bir ayrıtı olan bağlantılı bir çoklu çizge olsun.
 
 1. $G$'nin ancak ve ancak her köşesinin derecesi çiftse bir Euler devresi vardır.
-2. $G$'nin ancak ve ancak tam iki köşesinin derecesi tekse kapalı olmayan bir Euler patikası vardır. Böyle her patika bu ikisinden birinde başlar, ötekinde biter.
+2. $G$'nin ancak ve ancak tam iki köşesinin derecesi tek sayıysa kapalı olmayan bir Euler patikası vardır. Böyle her patika bu ikisinden birinde başlar, ötekinde biter.
 :::
 
 ::: proof
@@ -34,10 +34,10 @@ Madde 2'nin “yeter” yönü için $x$ ve $y$ tek dereceli iki köşe olsun. Y
 ::: lean thm:euler-trail
 :::
 
-Madde 2, kısmın çoklu çizgelerle çalışmasının nedenidir: eklenen ayrıt $x$ ile $y$ arasındaki ikinci bir ayrıt olabilir. Königsberg'de dört köşenin hepsinin derecesi tektir, bu yüzden Königsberg'in ne Euler devresi ne de Euler patikası vardır.
+Madde 2, kısmın çoklu çizgelerle çalışmasının nedenidir: eklenen ayrıt $x$ ile $y$ arasındaki ikinci bir ayrıt olabilir. Königsberg'de dört köşenin hepsinin derecesi tek sayıdır, bu yüzden Königsberg'in ne Euler devresi ne de Euler patikası vardır.
 
 ::: example ex:conn-nikolaus (Tek çizgiyle ev)
-Köşeleri sırayla $1, 2, 3, 4$ olan bir kare çizin; 1 ve 2 altta olsun. İki köşegen $13$ ve $24$ ile, tepe köşesi 5 olan ve 3 ile 4'e bağlanan bir çatı ekleyin. Evi kalemi kaldırmadan ve hiçbir çizgiyi iki kez çizmeden çizebilir misiniz? Dereceler $3, 3, 4, 4, 2$'dir. Tam ikisi tektir, bu yüzden bir Euler patikası vardır ve 1 ya da 2'de başlayıp ötekinde biter. Bir patika $(1, 2, 4, 3, 1, 4, 5, 3, 2)$'dir. 3, 4 ya da 5'ten başlamak hiçbir zaman işe yaramaz.
+Köşeleri sırayla $1, 2, 3, 4$ olan bir kare çizin; 1 ve 2 altta olsun. İki köşegen $13$ ve $24$ ile, tepe köşesi 5 olan ve 3 ile 4'e bağlanan bir çatı ekleyin. Evi kalemi kaldırmadan ve hiçbir çizgiyi iki kez çizmeden çizebilir misiniz? Dereceler $3, 3, 4, 4, 2$'dir. Bunların tam ikisi tek sayıdır, bu yüzden bir Euler patikası vardır ve 1 ya da 2'de başlayıp ötekinde biter. Bir patika $(1, 2, 4, 3, 1, 4, 5, 3, 2)$'dir. 3, 4 ya da 5'ten başlamak hiçbir zaman işe yaramaz.
 :::
 
 ## Hierholzer algoritması
@@ -85,5 +85,5 @@ Ayrıtı olan iki bileşeni bulunan bir çizge için derece koşulu yeterli değ
 ::: check chk:conn-euler
 1. $K_n$'nin hangi $n$ için Euler devresi vardır? $K_{p,q}$ çizgesinin hangi $p$ ve $q$ için vardır?
 2. Petersen çizgesinin bir Euler patikası var mıdır? $Q_4$'ün bir Euler devresi var mıdır?
-3. Bağlantılı bir çizgenin tam dört köşesinin derecesi tektir. Her ayrıtı birlikte tam bir kez kullanan patikaların en küçük sayısı kaçtır?
+3. Bağlantılı bir çizgenin tam dört köşesinin derecesi tek sayıdır. Her ayrıtı birlikte tam bir kez kullanan patikaların en küçük sayısı kaçtır?
 :::

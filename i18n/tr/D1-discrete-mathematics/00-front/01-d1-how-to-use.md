@@ -27,7 +27,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 - sabit katsayılı doğrusal indirgeme bağıntılarını çözmek ve Fibonacci sayıları için Binet formülünü ispatlamak;
 - formal kuvvet serileriyle hesap yapmak, bir indirgeme bağıntısını bir üreteç fonksiyonla çözmek ve ikili ağaçları, Dyck yollarını ve tam sayı bölüntülerini bir üreteç fonksiyonla saymak;
 - iki türden Stirling sayılarını ve Bell sayılarını indirgeme bağıntılarından hesaplamak;
-- çizgeler hakkındaki ilk teoremleri ispatlamak: el sıkışma lemması, Euler devreleri üzerine Euler teoremi, tek uzunlukta döngülerle iki parçalılık testi ve ağaçların karakterizasyonları;
+- çizgeler hakkındaki ilk teoremleri ispatlamak: el sıkışma lemması, Euler devreleri üzerine Euler teoremi, uzunluğu tek sayı olan döngülerle iki parçalılık testi ve ağaçların karakterizasyonları;
 - genişlik öncelikli aramayı, derinlik öncelikli aramayı ve Kruskal algoritmasını çalıştırmak ve bunların ne bulduğunu ispatlamak;
 - etiketli ağaçlar için $n^{n-2}$ Cayley formülünü Prüfer koduyla ispatlamak;
 - eşlemeler üzerine Hall ve Kőnig teoremlerini ispatlamak, artırıcı yollarla bir en büyük eşleme ve Gale ve Shapley algoritmasıyla bir kararlı eşleme bulmak;

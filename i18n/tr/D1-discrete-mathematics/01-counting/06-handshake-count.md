@@ -33,7 +33,7 @@ Herhangi bir toplantıda, tek sayıda el sıkmış kişilerin sayısı çifttir.
 :::
 
 ::: example ex:cnt-nine-three (Olanaksız bir toplantı)
-9 kişinin her biri tam 3 el sıkabilir mi? O zaman sayıların toplamı $9 \cdot 3 = 27$ olur ve bu tektir. Bu, @prop:handshake-count ile çelişir, bu yüzden böyle bir toplantı yoktur. 10 kişiyle teklik-çiftlik testi geçilir ve @exr:cnt-handshake-parity alıştırmasında böyle bir toplantı kurulur.
+9 kişinin her biri tam 3 el sıkabilir mi? O zaman sayıların toplamı $9 \cdot 3 = 27$ olur ve bu tek sayıdır. Bu, @prop:handshake-count ile çelişir, bu yüzden böyle bir toplantı yoktur. 10 kişiyle teklik-çiftlik testi geçilir ve @exr:cnt-handshake-parity alıştırmasında böyle bir toplantı kurulur.
 :::
 
 Sonuç, her toplantı hakkında bir önermedir ve onu bilmek için tek bir toplantıya bakmak gerekmez. Sayma yoluyla yapılan bir ispatın gücü budur: bütün durumlar için aynı anda geçerli bir olgu verir, bu yüzden bir durumun var olmadığını gösterebilir.

@@ -58,7 +58,7 @@ Her önermenin değillemesini “... olduğu doğru değildir” sözlerini kull
 1. 12, 3'e ve 5'e bölünür.
 2. $x \le 0$ veya $x \ge 1$.
 3. Yağmur yağarsa maç iptal edilir.
-4. Sayı asal ve tektir.
+4. Sayı asaldır ve tek sayıdır.
 5. $n$ çiftse $n^2$ çifttir.
 :::
 

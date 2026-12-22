@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bin-lucas-small
-1. $\binom{12}{k}$, ancak ve ancak $k$'nin ikili yazılışındaki 1 basamakları $1100$'ün 1 basamaklarının bulunduğu yerlerdeyse tektir, yani $k \in \{0, 4, 8, 12\}$. Bu elemanlar $1, 495, 495, 1$'dir.
+1. $\binom{12}{k}$, ancak ve ancak $k$'nin ikili yazılışındaki 1 basamakları $1100$'ün 1 basamaklarının bulunduğu yerlerdeyse tek sayıdır, yani $k \in \{0, 4, 8, 12\}$. Bu elemanlar $1, 495, 495, 1$'dir.
 2. $20 = 202_3$ ve $7 = 021_3$. 7'nin ortadaki basamağı 2, 20'ninki 0'dır, bu yüzden $\binom{20}{7} \equiv 0 \pmod{3}$.
 3. $30 = 110_5$ ve $12 = 022_5$. 12'nin ortadaki basamağı 2'dir ve 30'un aynı yerdeki basamağı olan 1'den büyüktür, bu yüzden $\binom{30}{12} \equiv 0 \pmod{5}$. Gerçekten de $86\,493\,225$ sayısı 5 ile biter.
 :::
@@ -108,8 +108,8 @@ reviewed_by: ""
 
 ::: solution exr:bin-odd-entries
 1. İkili yazılışta $13 = 1101$'dir, bu yüzden $k$ yalnızca 8, 4 ve 1 değerli yerleri kullanabilir: $k \in \{0, 1, 4, 5, 8, 9, 12, 13\}$, yani sekiz değer, $2^3$.
-2. @cor:bin-odd-entries gereğince $n + 1$ elemanın hepsi ancak ve ancak $2^{s(n)} = n + 1$ ise tektir. $n \ge 1$ sayısının ikili yazılışında $b$ basamak olsun, yani $2^{b-1} \le n < 2^b$ ve $s(n) \le b$. $2^{s(n)} = n + 1 > 2^{b-1}$ ise $s(n) = b$ olur: bütün basamaklar 1'dir ve $n = 2^b - 1$. Tersine, $n = 2^b - 1$ için $s(n) = b$ ve $2^b = n + 1$. $n = 0 = 2^0 - 1$ durumu da sağlanır.
-3. @prop:pascal-mod-2 içindeki madde 3 ile $j$ üzerinden tümevarım: $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, 0 ile $2^j - 1$ arasındaki satırların iki kopyasını içerir, bu yüzden sayı $3^j$'den $3^{j+1}$'e üç katına çıkar. Bu satırlarda toplam $2^j(2^j + 1)/2$ eleman vardır, bu yüzden tek elemanların oranı $2 \cdot 3^j / (2^j (2^j + 1))$ olur; bu oran $2 (3/4)^j$'den küçüktür ve 0'a yakınsar.
+2. @cor:bin-odd-entries gereğince $n + 1$ elemanın hepsi ancak ve ancak $2^{s(n)} = n + 1$ ise tek sayıdır. $n \ge 1$ sayısının ikili yazılışında $b$ basamak olsun, yani $2^{b-1} \le n < 2^b$ ve $s(n) \le b$. $2^{s(n)} = n + 1 > 2^{b-1}$ ise $s(n) = b$ olur: bütün basamaklar 1'dir ve $n = 2^b - 1$. Tersine, $n = 2^b - 1$ için $s(n) = b$ ve $2^b = n + 1$. $n = 0 = 2^0 - 1$ durumu da sağlanır.
+3. @prop:pascal-mod-2 içindeki madde 3 ile $j$ üzerinden tümevarım: $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, 0 ile $2^j - 1$ arasındaki satırların iki kopyasını içerir, bu yüzden sayı $3^j$'den $3^{j+1}$'e üç katına çıkar. Bu satırlarda toplam $2^j(2^j + 1)/2$ eleman vardır, bu yüzden tek sayı olan elemanların oranı $2 \cdot 3^j / (2^j (2^j + 1))$ olur; bu oran $2 (3/4)^j$'den küçüktür ve 0'a yakınsar.
 :::
 
 ::: solution exr:bin-pascal-image
@@ -154,7 +154,7 @@ theorem four_pow_le (n : ℕ) (hn : 0 < n) : 4 ^ n ≤ 2 * n * (2 * n).choose n 
 ::: solution exr:bin-primes-product
 1. $m + 1 < p \le 2m + 1$ olan her $p$ asalı $(2m+1)!$ sayısını böler ama $m!$ ya da $(m+1)!$ içindeki çarpanların hiçbirini bölmez, bu yüzden Kısım 4'teki gibi $\binom{2m+1}{m} = \frac{(2m+1)!}{m!\,(m+1)!}$ sayısını böler. O zaman bu farklı asalların çarpımı da onu böler (F1 Bölüm 9).
 2. $\binom{2m+1}{m} = \binom{2m+1}{m+1}$ ve ikisi de toplamı $2^{2m+1}$ olan $2m + 1$. satırın elemanlarıdır. Yani $2\binom{2m+1}{m} \le 2^{2m+1}$.
-3. $x = 1$ ve $x = 2$ için: $1 < 4$ ve $2 < 16$. $x \ge 4$ çift ise $x$ asal değildir, bu yüzden $\Pi(x) = \Pi(x - 1) < 4^{x-1} < 4^x$. $x = 2m + 1 \ge 3$ tek ise, $x$'e kadar olan asallar, $m + 1$'e kadar olanlar ile $(m + 1, 2m + 1]$ aralığındakilerdir. Yani $m + 1 < x$ için tümevarım hipoteziyle $\Pi(x) \le \Pi(m+1)\binom{2m+1}{m} < 4^{m+1} \cdot 4^m = 4^x$.
+3. $x = 1$ ve $x = 2$ için: $1 < 4$ ve $2 < 16$. $x \ge 4$ çift ise $x$ asal değildir, bu yüzden $\Pi(x) = \Pi(x - 1) < 4^{x-1} < 4^x$. $x = 2m + 1 \ge 3$ tek sayı ise, $x$'e kadar olan asallar, $m + 1$'e kadar olanlar ile $(m + 1, 2m + 1]$ aralığındakilerdir. Yani $m + 1 < x$ için tümevarım hipoteziyle $\Pi(x) \le \Pi(m+1)\binom{2m+1}{m} < 4^{m+1} \cdot 4^m = 4^x$.
 4. $N$, $(x/2, x]$ aralığındaki asalların sayısı olsun. Her biri $x/2$'den büyüktür ve çarpımları en çok $\Pi(x) < 4^x$'tir. Yani $(x/2)^N < 4^x$, yani $N \log_2(x/2) < 2x$.
 :::
 

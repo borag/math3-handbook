@@ -55,7 +55,7 @@ $d$ bu biçimdeyse $n = d \cdot p_1^{a_1 - b_1} \cdots p_r^{a_r - b_r}$ olur, ya
 $$ 360 = 2^3 \cdot 3^2 \cdot 5, \quad 84 = 2^2 \cdot 3 \cdot 7, \quad \gcd = 2^2 \cdot 3 = 12, \quad \operatorname{lcm} = 2^3 \cdot 3^2 \cdot 5 \cdot 7 = 2520 . $$
 $\min(x, y) + \max(x, y) = x + y$ olduğundan bu, $\gcd(a, b) \operatorname{lcm}(a, b) = ab$ eşitliğinin ikinci bir ispatını verir (@prop:gcd-times-lcm). Büyük sayılar için Öklid algoritması hâlâ daha iyi yoldur: çarpanlara ayırmayı gerektirmez ve büyük sayıları çarpanlarına ayırmanın hızlı bir yolunu kimse bilmez. @sec:rsa bu olgudan yararlanır.
 
-Teorem ayrıca $\sqrt{2}$ sayısının irrasyonel olduğuna kısa bir ispat verir (@thm:no-rational-square-two). $a$ ve $b$ pozitif tam sayıları için $a^2 = 2b^2$ ise iki tarafta da 2 çarpanlarını sayın. $a^2$ içinde 2'nin üssü, $a$ içindeki üssün iki katıdır, yani çifttir. $2b^2$ içinde ise tektir. Teklikten dolayı iki üs eşittir ve bu bir çelişkidir.
+Teorem ayrıca $\sqrt{2}$ sayısının irrasyonel olduğuna kısa bir ispat verir (@thm:no-rational-square-two). $a$ ve $b$ pozitif tam sayıları için $a^2 = 2b^2$ ise iki tarafta da 2 çarpanlarını sayın. $a^2$ içinde 2'nin üssü, $a$ içindeki üssün iki katıdır, yani çift sayıdır. $2b^2$ içinde ise tek sayıdır. Teklikten dolayı iki üs eşittir ve bu bir çelişkidir.
 
 ::: pitfall pit:pc-uniqueness-not-free
 Tekliğin apaçık olduğunu ve yalnızca varlığın ispat gerektirdiğini düşünmeyin. İşte tekliğin bozulduğu bir sayı sistemi. Yalnızca $2, 4, 6, \dots$ çift sayılarıyla çalışın ve iki çift sayının çarpımı olmayan bir çift sayıya “E-asal” deyin. O zaman 2, 6, 10 ve 30 E-asaldır ve

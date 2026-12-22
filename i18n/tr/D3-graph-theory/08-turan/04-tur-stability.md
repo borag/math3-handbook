@@ -15,11 +15,11 @@ $G$, $n$ köşeli, üçgen içermeyen ve en küçük derecesi $\delta(G) > 2n/5$
 :::
 
 ::: proof
-$G$'nin iki parçalı olmadığını varsayalım. @thm:bipartite-odd-cycle gereğince $G$'nin tek uzunlukta bir döngüsü vardır. $C$, en kısa tek uzunlukta döngü olsun ve uzunluğu $\ell = 2k + 1$ olsun. $G$ üçgen içermediği için $\ell \ge 5$'tir.
+$G$'nin iki parçalı olmadığını varsayalım. @thm:bipartite-odd-cycle gereğince $G$'nin, uzunluğu tek sayı olan bir döngüsü vardır. $C$, uzunluğu tek sayı olan en kısa döngü olsun ve uzunluğu $\ell = 2k + 1$ olsun. $G$ üçgen içermediği için $\ell \ge 5$'tir.
 
-Önce, $C$'nin kirişi yoktur. Bir kiriş $C$'yi iki daha kısa döngüye bölerdi. Uzunlukları toplamı $\ell + 2$ olduğundan bunlardan biri tek uzunlukta olurdu. Bu yüzden $C$'nin her köşesinin $C$ üzerinde tam olarak iki komşusu vardır.
+Önce, $C$'nin kirişi yoktur. Bir kiriş $C$'yi iki daha kısa döngüye bölerdi. Uzunlukları toplamı $\ell + 2$ olduğundan bunlardan birinin uzunluğu tek sayı olurdu. Bu yüzden $C$'nin her köşesinin $C$ üzerinde tam olarak iki komşusu vardır.
 
-İkinci olarak, $C$'nin dışındaki her $w$ köşesinin $C$ üzerinde en çok iki komşusu vardır. $a$ ve $b$, $w$'nin $C$ üzerindeki iki komşusu olsun. Bunlar $C$'yi uzunlukları $p$ ve $q$ olan iki yola böler ve $p + q = \ell$ olur. Dolayısıyla $p$ ve $q$'dan biri tek, öbürü çifttir. Tek uzunlukta yol ile $a w b$ yolu, tek uzunlukta yoldan iki ayrıt daha uzun tek uzunlukta bir döngü oluşturur. Bu döngü $C$'den kısa değildir. Bu yüzden tek uzunlukta yolun uzunluğu en az $\ell - 2$'dir ve çift uzunlukta yolun uzunluğu en çok 2'dir. Uzunluk 0 olamaz, yani 2'dir: $w$'nin $C$ üzerindeki herhangi iki komşusu, $C$ boyunca 2 uzaklıktadır. $C$ boyunca ikişer ikişer 2 uzaklıkta olan üç köşe $\ell = 6$ gerektirirdi, bu ise çifttir. Bu yüzden $w$'nin $C$ üzerinde en çok iki komşusu vardır.
+İkinci olarak, $C$'nin dışındaki her $w$ köşesinin $C$ üzerinde en çok iki komşusu vardır. $a$ ve $b$, $w$'nin $C$ üzerindeki iki komşusu olsun. Bunlar $C$'yi uzunlukları $p$ ve $q$ olan iki yola böler ve $p + q = \ell$ olur. Dolayısıyla $p$ ve $q$'dan biri tek sayı, öbürü çift sayıdır. Uzunluğu tek sayı olan yol, $a w b$ yolu ile birlikte, kendisinden iki ayrıt daha uzun ve uzunluğu yine tek sayı olan bir döngü oluşturur. Bu döngü $C$'den kısa değildir. Bu yüzden uzunluğu tek sayı olan yolun uzunluğu en az $\ell - 2$'dir ve uzunluğu çift sayı olanınki en çok 2'dir. Uzunluk 0 olamaz, yani 2'dir: $w$'nin $C$ üzerindeki herhangi iki komşusu, $C$ boyunca 2 uzaklıktadır. $C$ boyunca ikişer ikişer 2 uzaklıkta olan üç köşe $\ell = 6$ gerektirirdi, bu ise çifttir. Bu yüzden $w$'nin $C$ üzerinde en çok iki komşusu vardır.
 
 Şimdi $C$'nin köşelerindeki ayrıtları sayalım:
 $$ \sum_{v \in C} \deg v \le 2\ell + 2(n - \ell) = 2n . $$
@@ -55,7 +55,7 @@ $r = 2$ için sabit $2/5$'tir. $C_5$'in, parçaları $a$ köşeli olan şişiril
 İkinci bir kararlılık türü dereceleri değil ayrıtları sayar. Erdős ve Simonovits, $K_{r+1}$ içermeyen ve $t_r(n) - o(n^2)$ ayrıtlı bir çizgenin, $o(n^2)$ ayrıt eklenip çıkarılarak $T_r(n)$'e dönüştürülebileceğini ispatladı. Yani ekstremale yakın çizgeler, ekstremal çizgeye yakındır. D7 Ekstremal Kombinatorik bunu düzenlilik lemmasıyla ispatlar.
 
 ::: check chk:tur-stability
-1. @thm:tur-andrasfai ispatı neden tek uzunlukta herhangi bir döngüye değil, bunların en kısasına ihtiyaç duyar?
+1. @thm:tur-andrasfai ispatı neden uzunluğu tek sayı olan herhangi bir döngüye değil, bunların en kısasına ihtiyaç duyar?
 2. Petersen çizgesinin üçgen içermediğini ve iki parçalı olmadığını gösterin. Bu neden @thm:tur-andrasfai ile çelişmez?
 3. 6 köşeli, üçgen içermeyen, $\delta = 2$ olan ve iki parçalı olmayan bir çizge bulun.
 :::

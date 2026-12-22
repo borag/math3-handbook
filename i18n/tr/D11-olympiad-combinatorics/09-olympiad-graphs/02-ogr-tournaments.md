@@ -68,7 +68,7 @@ default:
 
 Döngü, yorumu doğru tutar: `lo` konumundaki oyuncu $v$'yi yener ve $v$, `hi` konumundaki oyuncuyu yener. Böylece arama, okların yön değiştirdiği bir yerde biter. Bütün sıralama en çok yaklaşık $n \log_2 n$ oyun kullanır. Bu, iyi bir sıralama yöntemiyle aynı mertebedir. Programın testleri yolu 2000 rastgele turnuva üzerinde kontrol eder.
 
-L. Rédei, @thm:ogr-redei teoremini 1934'te ispatladı ve daha fazlasını da ispatladı [@redei1934]: bütün oyuncuların üzerinden geçen yolların sayısı her zaman tek sayıdır. Testler bunu da en çok beş oyunculu her turnuva için kontrol eder. İspat daha zordur ve onu vermiyoruz. @fig:ogr-opening içindeki açılış turnuvasında $4, 0, 1, 2, 3, 5$ yolu, sayısı tek olan bu yollardan biridir.
+L. Rédei, @thm:ogr-redei teoremini 1934'te ispatladı ve daha fazlasını da ispatladı [@redei1934]: bütün oyuncuların üzerinden geçen yolların sayısı her zaman tek sayıdır. Testler bunu da en çok beş oyunculu her turnuva için kontrol eder. İspat daha zordur ve onu vermiyoruz. @fig:ogr-opening içindeki açılış turnuvasında $4, 0, 1, 2, 3, 5$ yolu, sayısı tek sayı olan bu yollardan biridir.
 
 ## Krallar
 

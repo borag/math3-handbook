@@ -24,7 +24,7 @@ Tanım kümesi 1'den 12'ye kadar olan doğal sayılardır. Her yüklemin doğrul
 1. $x$, 12'yi böler.
 2. $x^2 > 50$.
 3. $x$ çifttir ve $x$, 12'yi böler.
-4. $x$ tektir veya $x > 9$.
+4. $x$ tek sayıdır veya $x > 9$.
 5. $x^2 - 7x + 12 = 0$.
 6. $x$ çift ise $x > 6$.
 :::
@@ -37,7 +37,7 @@ Her cümleyi simgelerle yazın. Her harfin tanım kümesinin ne olduğunu söyle
 3. Hiçbir doğal sayı negatif değildir.
 4. Her pozitif gerçek sayının bir karekökü vardır.
 5. En küçük bir doğal sayı vardır.
-6. Her asal sayının tek olduğu doğru değildir.
+6. Her asal sayının tek sayı olduğu doğru değildir.
 :::
 
 ::: exercise exr:quant-negate-words {level=1}

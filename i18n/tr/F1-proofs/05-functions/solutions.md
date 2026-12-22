@@ -157,7 +157,7 @@ example {α β γ : Type} (f : α → β) (g : β → γ)
 ::: hint exr:fun-imo-1987
 1. $f(f(f(n)))$ hem $f(n + 1987)$ hem de $f(n) + 1987$'dir.
 2. Madde 1 gereğince her $k \in \mathbb{N}$ için $f(n + 1987k) = f(n) + 1987k$.
-3. $r(r(k))$, $f(f(k)) = k + 1987$ sayısının kalanıdır, bu da $k$'dır. $r(k) \neq k$ olan $k$ elemanları $\{k, r(k)\}$ çiftleri hâlinde gelir, yani bunların sayısı çifttir. 1987 tek olduğundan en az bir $k$ için $r(k) = k$.
+3. $r(r(k))$, $f(f(k)) = k + 1987$ sayısının kalanıdır, bu da $k$'dır. $r(k) \neq k$ olan $k$ elemanları $\{k, r(k)\}$ çiftleri hâlinde gelir, yani bunların sayısı çifttir. 1987 tek sayı olduğundan en az bir $k$ için $r(k) = k$.
 4. O zaman $f(k) \geq 0$ ve $k < 1987$ olduğundan bir $t \in \mathbb{N}$ için $f(k) = k + 1987t$. $f(f(k))$ değerini madde 2 ile hesaplayın ve $k + 1987$ ile karşılaştırın: $2t = 1$ bulursunuz.
 5. Tam da çift $m$ sayıları için. $m = 2j$ için $f(n) = n + j$ alın. Tek $m$ için aynı ispat işler.
 :::

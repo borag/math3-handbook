@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:gmat-opening içinde her tek bileşen, hangi köşesinden vazgeçerse vazgeçsin, mükemmel eşlemeden bir köşe eksik kalır. Bu tür çizgeler, @sec:gmat-gallai-edmonds içindeki yapı teoreminin parçalarıdır.
+@fig:gmat-opening içinde tek sayıda köşesi olan her bileşen, hangi köşesinden vazgeçerse vazgeçsin, mükemmel eşlemeden bir köşe eksik kalır. Bu tür çizgeler, @sec:gmat-gallai-edmonds içindeki yapı teoreminin parçalarıdır.
 
-## Faktör-kritik çizgeler ve ayrıt sayısı tek olan kulaklar
+## Faktör-kritik çizgeler ve ayrıt sayısı tek sayı olan kulaklar
 
 ::: definition def:gmat-factor-critical (Faktör-kritik çizge)
 $G$ çizgesinin her $v$ köşesi için $G - v$ çizgesinin bir mükemmel eşlemesi varsa $G$ çizgesine **faktör-kritik** (factor-critical) denir.
@@ -39,11 +39,11 @@ Bir çizge ancak ve ancak tek kulak ayrışımı varsa faktör-kritiktir. O zama
 :::
 
 ::: proof
-Faktör-kritik bir çizgeye ayrıt sayısı tek olan bir kulak ya da kapalı kulak eklemek faktör-kritik bir çizge verir (@exr:gmat-factor-critical-ears). Kulak sayısı üzerinden tümevarımla, $K_1$ faktör-kritik olduğundan, tek kulak ayrışımı olan bir çizge faktör-kritiktir.
+Faktör-kritik bir çizgeye ayrıt sayısı tek sayı olan bir kulak ya da kapalı kulak eklemek faktör-kritik bir çizge verir (@exr:gmat-factor-critical-ears). Kulak sayısı üzerinden tümevarımla, $K_1$ faktör-kritik olduğundan, tek kulak ayrışımı olan bir çizge faktör-kritiktir.
 
 Karşıtı için $G$ faktör-kritik olsun, $w$ bir köşe olsun ve $M$, $G - w$ çizgesinin bir mükemmel eşlemesi olsun. Bir $H$ alt çizgesine, $P_0 = w$ olan tek kulak ayrışımı varsa ve $M$'nin $H$ içinde bir ucu olan her ayrıtı $H$'nin ayrıtıysa iyi diyelim. $\{w\}$ alt çizgesi iyidir, çünkü $w$ serbesttir. $H$, ayrıt sayısı en büyük olan iyi bir alt çizge olsun. $H = G$ olduğunu göstereceğiz.
 
-$G$'nin $u, v \in H$ olan bir $uv$ ayrıtı $H$ içinde değilse, bu ayrıt $H$ için tek ayrıtlı, yani ayrıt sayısı tek olan bir kulaktır. Ayrıt $M$ içinde değildir, bu yüzden $H + uv$ iyidir ve bu bir çelişkidir. O hâlde $H \ne G$ ise $G$'nin $H$ dışında bir köşesi vardır ve $G$ bağlantılı olduğundan, $u \in H$ ve $v \notin H$ olan bir $uv$ ayrıtı vardır. $v$ köşesi $w$ değildir, bu yüzden $M$ onu örter. $M'$, $G - v$ çizgesinin bir mükemmel eşlemesi olsun.
+$G$'nin $u, v \in H$ olan bir $uv$ ayrıtı $H$ içinde değilse, bu ayrıt $H$ için tek ayrıtlı, yani ayrıt sayısı tek sayı olan bir kulaktır. Ayrıt $M$ içinde değildir, bu yüzden $H + uv$ iyidir ve bu bir çelişkidir. O hâlde $H \ne G$ ise $G$'nin $H$ dışında bir köşesi vardır ve $G$ bağlantılı olduğundan, $u \in H$ ve $v \notin H$ olan bir $uv$ ayrıtı vardır. $v$ köşesi $w$ değildir, bu yüzden $M$ onu örter. $M'$, $G - v$ çizgesinin bir mükemmel eşlemesi olsun.
 
 $M \triangle M'$ simetrik farkında $v$ köşesinin derecesi 1'dir, çünkü onu yalnızca $M$ örter. $w$ köşesinin derecesi de 1'dir. Diğer her köşenin derecesi 0 ya da 2'dir. Bu yüzden $v$'nin bileşeni, $v$'den $w$'ye giden ve ayrıtları dönüşümlü olarak $M$ ve $M'$ içinde bulunan bir $Q$ yoludur. $z$, $Q$'nun $H$ içindeki ilk köşesi olsun. $Q$'nun $z$'ye giren ayrıtı $M$ içinde değildir, çünkü $H$ iyidir, bu yüzden $M'$ içindedir. $Q$'nun $v$'den $z$'ye kadar olan kısmı bir $M$ ayrıtıyla başlar ve bir $M'$ ayrıtıyla biter, bu yüzden ayrıt sayısı çifttir.
 

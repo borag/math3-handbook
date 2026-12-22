@@ -62,6 +62,6 @@ Bir kulüp 5 kişi arasından bir başkan ve bir sekreter seçiyor. Çarpma ilke
 
 ::: check chk:cnt-product
 1. Bir parola, A'dan Z'ye iki harfle başlar ve dört basamakla devam eder. Kaç parola vardır?
-2. 100'den 999'a kadar kaç tam sayının üç basamağı da tektir?
+2. 100'den 999'a kadar kaç tam sayının üç basamağı da tek sayıdır?
 3. $10 \cdot 9 \cdot 8 = 720$ sayısı, 100'den 999'a kadar üç farklı basamaklı tam sayıların sayısı neden değildir? Doğru sayıyı bulun.
 :::

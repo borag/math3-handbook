@@ -22,7 +22,7 @@ Bu kontrol kitabın dönüm noktasını sınar: bir kuvvet serisinin tersini Lag
 
 ## Üreteç fonksiyonlar
 
-7. $t_n$, $3 \times n$ boyutlu bir şeridin domino döşemelerinin sayısı olsun. $n$ tek ise neden $t_n = 0$ olur? $t_n = 4 t_{n-2} - t_{n-4}$ indirgeme bağıntısından $t_4$ ve $t_6$ değerlerini hesaplayın ve $m$ büyürken $t_{2m}$ dizisinin büyüme hızını bulun.
+7. $t_n$, $3 \times n$ boyutlu bir şeridin domino döşemelerinin sayısı olsun. $n$ tek sayı ise neden $t_n = 0$ olur? $t_n = 4 t_{n-2} - t_{n-4}$ indirgeme bağıntısından $t_4$ ve $t_6$ değerlerini hesaplayın ve $m$ büyürken $t_{2m}$ dizisinin büyüme hızını bulun.
 8. Sembolik yöntemi kullanarak $n$'nin bütün parçaları tek sayı olan bileşimlerinin üreteç fonksiyonunu ve $n = 6$ için bunların sayısını bulun. Sonra $n$'nin bütün parçaları en çok 3 olan bölüntülerinin üreteç fonksiyonunu ve $n = 6$ için bunların sayısını bulun.
 9. $[n]$ kümesinin involüsyonlarının üstel üreteç fonksiyonunu ve $[5]$ kümesinin involüsyonlarının sayısını bulun. Sonra bütün etiketli çizgelerin serisinin logaritmasını kullanarak $[4]$ üzerindeki bağlantılı etiketli çizgelerin sayısını bulun.
 

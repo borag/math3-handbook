@@ -30,7 +30,7 @@ D1'deki el sıkışma lemması, @thm:handshake, bir çizgenin derecelerinin topl
 
 On lamba bir sırada duruyor, 1'den 10'a kadar numaralanmış ve hepsi sönük. Bir hamle yan yana üç lamba seçer, $k$, $k + 1$ ve $k + 2$, ve her birinin durumunu değiştirir: yanık olan söner, sönük olan yanar. 1 numaralı lambanın yanık, diğerlerinin sönük olduğu duruma ulaşabilir miyiz?
 
-Yanık lambaların sayısı her hamlede tek miktarda değişir, bu yüzden paritesi bir değişmez değildir. Bir hamlenin üç lambasına daha yakından bakın. $k$, $k + 1$, $k + 2$ numaralarının 3'e bölümünden kalanlar 0, 1 ve 2'dir, her biri bir kez. O hâlde lambaları, @fig:ivt-lamps içindeki tonların yaptığı gibi, 3 modülünde üç [[residue-class|kalan sınıfına]] ayırın. Üç sınıftaki yanık lamba sayılarına $c_0$, $c_1$ ve $c_2$ deyin.
+Yanık lambaların sayısı her hamlede tek sayı kadar değişir, bu yüzden paritesi bir değişmez değildir. Bir hamlenin üç lambasına daha yakından bakın. $k$, $k + 1$, $k + 2$ numaralarının 3'e bölümünden kalanlar 0, 1 ve 2'dir, her biri bir kez. O hâlde lambaları, @fig:ivt-lamps içindeki tonların yaptığı gibi, 3 modülünde üç [[residue-class|kalan sınıfına]] ayırın. Üç sınıftaki yanık lamba sayılarına $c_0$, $c_1$ ve $c_2$ deyin.
 
 ::: figure fig:ivt-lamps {fig=d11-ivt-lamps}
 Numaralarının 3'e bölümünden kalana göre tonlanmış on lamba. Dolu daire yanık bir lambadır. Hamle 4, 5 ve 6 numaralı lambaların durumunu değiştirir, her tondan bir lamba, bu yüzden yanık lamba sayılarının üçü de 1 değişir.

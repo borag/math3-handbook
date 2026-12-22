@@ -20,7 +20,7 @@ Her $G$ çizgesi için $\chi(G) \le 1 + \lambda_1(G)$ olur.
 Szekeres ve Wilf teoremine (@thm:vcol-szekeres-wilf) göre, $G$'nin üretilmiş alt çizgeleri $H$ üzerinden $\chi(G) \le 1 + \max_H \delta(H)$ olur. Böyle her $H$ için en küçük derece ortalama dereceden büyük olamaz. Ortalama derece de @thm:gmx-degree-bounds gereğince en çok $\lambda_1(H)$'tir. @thm:gmx-interlacing ile $i = 1$ alınırsa $\lambda_1(H) \le \lambda_1(G)$ bulunur.
 :::
 
-$K_n$ için ve tek uzunlukta döngüler için sınır kesindir: $\lambda_1 = n - 1$ ve $\lambda_1 = 2$. $K_{1,n-1}$ yıldızı için sınır $1 + \sqrt{n - 1}$ verir. Bu, $\Delta + 1 = n$ değerinden çok daha iyidir, ama yine de $\chi = 2$ değerinden uzaktır.
+$K_n$ için ve uzunluğu tek sayı olan döngüler için sınır kesindir: $\lambda_1 = n - 1$ ve $\lambda_1 = 2$. $K_{1,n-1}$ yıldızı için sınır $1 + \sqrt{n - 1}$ verir. Bu, $\Delta + 1 = n$ değerinden çok daha iyidir, ama yine de $\chi = 2$ değerinden uzaktır.
 
 ## Alt sınırlar
 

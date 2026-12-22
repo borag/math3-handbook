@@ -53,7 +53,7 @@ $k = \operatorname{col}(G)$ olsun ve köşelerin, her köşenin kendinden önce 
 
 Üst sınır, @thm:greedy-bound içindeki gibi açgözlü boyamadır; yalnızca $1, \dots, k$ renkleri yerine listeler kullanılır. Açgözlü yöntem, listelerin hangi renkleri içerdiğine bakmaz. Bu yüzden her ağaç 2-seçilebilirdir, çünkü boyama sayısı 2'dir. Her düzlemsel çizge de 6-seçilebilirdir, çünkü düzlemsel bir çizgenin her alt çizgesinin derecesi en çok 5 olan bir köşesi vardır.
 
-Tam çizge için iki sınır eşittir: $\chi(K_n) = n = \operatorname{col}(K_n)$, dolayısıyla $\operatorname{ch}(K_n) = n$. Tek uzunlukta bir döngü için $\chi = 3 = \operatorname{col}$. İki parçalı çizgelerde iki sınır birbirinden çok uzaktır ve seçim sayısı bunların arasında kalır.
+Tam çizge için iki sınır eşittir: $\chi(K_n) = n = \operatorname{col}(K_n)$, dolayısıyla $\operatorname{ch}(K_n) = n$. Uzunluğu tek sayı olan bir döngü için $\chi = 3 = \operatorname{col}$. İki parçalı çizgelerde iki sınır birbirinden çok uzaktır ve seçim sayısı bunların arasında kalır.
 
 ## İki parçalı bir çizgeyi yenen listeler
 

@@ -87,7 +87,7 @@ $AB$, ayrışımın bir kenarı ya da köşegeni olsun. $L$, $A$ ile $B$ arasın
 ::: proof
 $s$ üzerinden tümevarım kullanırız. $s = 1$ ise $AB$ bir kenardır ve bölgede üçgen yoktur. $s \ge 2$ olsun. Ayrışımın bölge içinde $AB$ üzerinde duran üçgeninin üçüncü köşesi $C$, $L$ üzerindedir. $a$ ve $b$, $L$'nin $A$'dan $C$'ye ve $C$'den $B$'ye kenar sayıları olsun. Böylece $a + b = s$ ve $a, b \ge 1$ olur. Bölgedeki diğer üçgenler $AC$ ve $CB$ bölgelerinde bulunur ve tümevarım hipotezine göre bunlarda en çok $\lfloor a/2 \rfloor$ ve $\lfloor b/2 \rfloor$ iyi-ikiz üçgen vardır.
 
-$ABC$'nin yayları $a$, $b$ ve $2m - s$'dir ve $2m - s \ge m \ge s > a, b$ olur. $ABC$ iyi-ikiz ise eşit ve tek olan iki yayı $a$ ve $b$ olmalıdır. O zaman toplam en çok $\frac{a-1}{2} + \frac{b-1}{2} + 1 = \frac{s}{2}$ olur. $ABC$ iyi-ikiz değilse toplam en çok $\frac{a}{2} + \frac{b}{2} = \frac{s}{2}$ olur.
+$ABC$'nin yayları $a$, $b$ ve $2m - s$'dir ve $2m - s \ge m \ge s > a, b$ olur. $ABC$ iyi-ikiz ise eşit ve tek sayı olan iki yayı $a$ ve $b$ olmalıdır. O zaman toplam en çok $\frac{a-1}{2} + \frac{b-1}{2} + 1 = \frac{s}{2}$ olur. $ABC$ iyi-ikiz değilse toplam en çok $\frac{a}{2} + \frac{b}{2} = \frac{s}{2}$ olur.
 :::
 
 ::: proposition prop:cgeo-isosceles (2006 kenarlı çokgen)

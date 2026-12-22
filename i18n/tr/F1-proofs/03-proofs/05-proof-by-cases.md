@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bazen tek bir akıl yürütme bütün nesnelere uymaz ama iki akıl yürütme uyar: biri çift tam sayılar için, öbürü tek tam sayılar için. @prop:even-or-odd gereğince her tam sayı bu iki gruptan birindedir. O hâlde önerme her grupta doğruysa bütün tam sayılar için doğrudur.
+Bazen tek bir akıl yürütme bütün nesnelere uymaz ama iki akıl yürütme uyar: biri çift sayılar için, öbürü tek sayılar için. @prop:even-or-odd gereğince her tam sayı bu iki gruptan birindedir. O hâlde önerme her grupta doğruysa bütün tam sayılar için doğrudur.
 
 **Durumlara ayırarak ispat** (proof by cases), hipotezi bütün olasılıkları kapsayan durumlara böler ve hükmü her durumda ispatlar. Bunun arkasındaki mantık, Bölüm 1 anlamında bir totolojidir:
 $$ \bigl( (P_1 \Rightarrow Q) \wedge (P_2 \Rightarrow Q) \bigr) \Rightarrow \bigl( (P_1 \vee P_2) \Rightarrow Q \bigr) . $$
@@ -71,7 +71,7 @@ Son basamaklar 0, 1, 4, 5, 6 ve 9'dur. Bunların hiçbiri 2, 3, 7 veya 8 değild
 :::
 
 ::: check chk:pf-cases
-1. Her $n$ tam sayısı için $n^2 + n + 1$ sayısının tek olduğunu iki durumla ispatlayın.
+1. Her $n$ tam sayısı için $n^2 + n + 1$ sayısının tek sayı olduğunu iki durumla ispatlayın.
 2. Her $x$ gerçek sayısı için $|x| \ge x$ olduğunu ispatlayın. Hangi durumları kullanırsınız?
 3. 4444447 bir kare midir? @ex:pf-squares-mod-four ya da @ex:pf-last-digit ile cevaplayın.
 :::

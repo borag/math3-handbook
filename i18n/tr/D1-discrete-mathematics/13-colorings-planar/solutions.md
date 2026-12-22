@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:col-bipartite
-1. 100 çift olduğu için $C_{100}$ 2-boyanabilir. $C_{101}$ ise tek uzunlukta bir döngü olduğu için 2-boyanabilir değildir.
+1. 100 çift olduğu için $C_{100}$ 2-boyanabilir. $C_{101}$ ise uzunluğu tek sayı olan bir döngü olduğu için 2-boyanabilir değildir.
 2. İki köşegeniyle birlikte bir kare $K_4$'tür, bu yüzden kromatik sayısı 4'tür.
 3. Merkezin uzaklığı 0'dır ve 1 rengini alır, dış döngünün beş köşesinin hepsinin uzaklığı 1'dir ve bu köşeler 2 rengini alır. Dış döngünün her ayrıtı 2 renkli iki köşeyi birleştirir ve merkezle birlikte bir üçgen kapatır.
 :::
@@ -123,7 +123,7 @@ example (G : SimpleGraph (Fin 5)) (h : G ≤ SimpleGraph.completeGraph (Fin 5)) 
 :::
 
 ::: hint exr:col-lean-bipartite
-Madde 2 için `0 → 1 → 2 → 0` yürüyüşünü `SimpleGraph.Walk.cons` ve `SimpleGraph.Walk.nil` ile kurun, her komşuluğu `decide` ile ispatlayın ve uzunluğu 3'ün tek olduğunu `⟨1, rfl⟩` ile ispatlayın. Madde 3 için uzunluk üzerinden güçlü tümevarım kullanın: kapalı bir yürüyüş uçları dışında bir köşeyi tekrarlıyorsa iki daha kısa kapalı yürüyüşe ayrılır ve bunlardan birinin uzunluğu tektir.
+Madde 2 için `0 → 1 → 2 → 0` yürüyüşünü `SimpleGraph.Walk.cons` ve `SimpleGraph.Walk.nil` ile kurun, her komşuluğu `decide` ile ispatlayın ve uzunluğu 3'ün tek sayı olduğunu `⟨1, rfl⟩` ile ispatlayın. Madde 3 için uzunluk üzerinden güçlü tümevarım kullanın: kapalı bir yürüyüş uçları dışında bir köşeyi tekrarlıyorsa iki daha kısa kapalı yürüyüşe ayrılır ve bunlardan birinin uzunluğu tek sayıdır.
 :::
 
 ::: hint exr:col-degeneracy

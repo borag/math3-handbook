@@ -137,9 +137,9 @@ theorem schur_13 : ∀ x y : Fin 14, 1 ≤ x.val → 1 ≤ y.val → x.val + y.v
 
 ::: hint exr:ram-r34
 1. $v$'nin 4 kırmızı ayrıtı varsa, dört uç köşe arasında kırmızı ayrıt yoktur, yoksa $v$ ile kırmızı bir üçgen oluşur; yani bunlar mavi bir $K_4$'tür. $v$'nin 6 mavi ayrıtı varsa, @thm:r33 gereğince altı uç köşe kırmızı bir üçgen ya da mavi bir üçgen içerir ve $v$ ile mavi bir üçgen, mavi bir $K_4$ olur.
-2. Her köşenin $8 = 3 + 5$ ayrıtı vardır, bu yüzden tam 3 kırmızı ayrıtı vardır. Kırmızı çizgenin derecesi 3 olan 9 köşesi olurdu ve derecelerin toplamı $27$ tektir.
+2. Her köşenin $8 = 3 + 5$ ayrıtı vardır, bu yüzden tam 3 kırmızı ayrıtı vardır. Kırmızı çizgenin derecesi 3 olan 9 köşesi olurdu ve derecelerin toplamı olan $27$ tek sayıdır.
 3. Kırmızı ayrıtların farkları $1$, $4$ ve $7$'dir. Bir üçgen, 8 modülünde toplamı $0$ olan üç fark ister ve $1, 4, 7$'den hiçbir üçü bunu sağlamaz. Mavi ayrıtların farkları $2, 3, 5, 6$'dır. Mavi bir $K_4$ için ikili farkları $\{2, 3, 5, 6\}$ içinde olan dört köşe gerektiğini kontrol edin ya da `IsGood(Circulant(8, []int{1, 4, 7}), 3, 4)` çalıştırın.
-4. $a = R(s - 1, t)$ ve $b = R(s, t - 1)$ olsun ve $K_{a+b-1}$'in iyi bir boyamasını alın. Madde 1'deki gibi her köşenin tam $a - 1$ kırmızı ayrıtı vardır. $a - 1$ sayısı ve köşe sayısı $a + b - 1$ ikisi de tektir, bu yüzden kırmızı derecelerin toplamı tektir.
+4. $a = R(s - 1, t)$ ve $b = R(s, t - 1)$ olsun ve $K_{a+b-1}$'in iyi bir boyamasını alın. Madde 1'deki gibi her köşenin tam $a - 1$ kırmızı ayrıtı vardır. $a - 1$ sayısı ve köşe sayısı $a + b - 1$ ikisi de tek sayıdır, bu yüzden kırmızı derecelerin toplamı da tek sayıdır.
 :::
 
 ::: hint exr:ram-goodman
