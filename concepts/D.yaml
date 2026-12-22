@@ -5727,72 +5727,88 @@
   term:
     en: perfect code
     vi: mã hoàn hảo
+    tr: mükemmel kod
   forms:
     en: [perfect codes]
     vi: [các mã hoàn hảo]
+    tr: [mükemmel kodlar]
   home: D5/03-hamming-golay/01-hgol-opening
   prerequisites: [block-code, minimum-distance]
 - id: hamming-code
   term:
     en: Hamming code
     vi: mã Hamming
+    tr: Hamming kodu
   forms:
     en: [Hamming codes]
     vi: [các mã Hamming]
+    tr: [Hamming kodları]
   home: D5/03-hamming-golay/02-hgol-hamming
   prerequisites: [parity-check-matrix, perfect-code]
 - id: extended-code
   term:
     en: extended code
     vi: mã mở rộng
+    tr: genişletilmiş kod
   forms:
     en: [extended codes, extension of a code]
     vi: [các mã mở rộng, mở rộng của một mã]
+    tr: [genişletilmiş kodlar, kodun genişletilmesi]
   home: D5/03-hamming-golay/03-hgol-modify
   prerequisites: [linear-code]
 - id: punctured-code
   term:
     en: punctured code
     vi: mã đục lỗ
+    tr: delinmiş kod
   forms:
     en: [punctured codes, puncturing]
     vi: [các mã đục lỗ]
+    tr: [delinmiş kodlar, delme]
   home: D5/03-hamming-golay/03-hgol-modify
   prerequisites: [linear-code]
 - id: shortened-code
   term:
     en: shortened code
     vi: mã rút ngắn
+    tr: kısaltılmış kod
   forms:
     en: [shortened codes, shortening]
     vi: [các mã rút ngắn]
+    tr: [kısaltılmış kodlar, kısaltma]
   home: D5/03-hamming-golay/03-hgol-modify
   prerequisites: [linear-code]
 - id: simplex-code
   term:
     en: simplex code
     vi: mã đơn hình
+    tr: simpleks kodu
   forms:
     en: [simplex codes]
     vi: [các mã đơn hình]
+    tr: [simpleks kodları]
   home: D5/03-hamming-golay/04-hgol-simplex
   prerequisites: [dual-code, hamming-code]
 - id: golay-code
   term:
     en: binary Golay code
     vi: mã Golay nhị phân
+    tr: ikili Golay kodu
   forms:
     en: [Golay code, Golay codes, extended Golay code]
     vi: [mã Golay, các mã Golay, mã Golay mở rộng]
+    tr: [Golay kodu, Golay kodları, genişletilmiş Golay kodu]
   home: D5/03-hamming-golay/05-hgol-golay
   prerequisites: [self-dual-code, extended-code, punctured-code]
 - id: ternary-golay-code
   term:
     en: ternary Golay code
     vi: mã Golay tam phân
+    tr: üçlü Golay kodu
   forms:
     en: [extended ternary Golay code]
     vi: [mã Golay tam phân mở rộng]
+    tr: [genişletilmiş üçlü Golay kodu]
   home: D5/03-hamming-golay/06-hgol-ternary
   prerequisites: [self-dual-code, punctured-code]
 # D5 Coding Theory, Chapter 4
@@ -5800,54 +5816,66 @@
   term:
     en: Singleton bound
     vi: cận Singleton
+    tr: Singleton sınırı
   forms:
     en: [Singleton bounds]
     vi: [các cận Singleton]
+    tr: [Singleton sınırları]
   home: D5/04-bounds/02-cbd-singleton
   prerequisites: [minimum-distance]
 - id: mds-code
   term:
     en: MDS code
     vi: mã MDS
+    tr: MDS kodu
   forms:
     en: [MDS codes, maximum distance separable code]
     vi: [các mã MDS, mã tách được khoảng cách cực đại]
+    tr: [MDS kodları, en büyük uzaklıklı ayrılabilir kod]
   home: D5/04-bounds/02-cbd-singleton
   prerequisites: [singleton-bound]
 - id: hamming-bound
   term:
     en: Hamming bound
     vi: cận Hamming
+    tr: Hamming sınırı
   forms:
     en: [sphere packing bound]
     vi: [cận xếp cầu]
+    tr: [küre paketleme sınırı]
   home: D5/04-bounds/03-cbd-hamming
   prerequisites: [minimum-distance]
 - id: plotkin-bound
   term:
     en: Plotkin bound
     vi: cận Plotkin
+    tr: Plotkin sınırı
   forms:
     en: [Plotkin bounds]
     vi: [các cận Plotkin]
+    tr: [Plotkin sınırları]
   home: D5/04-bounds/04-cbd-plotkin
   prerequisites: [minimum-distance, double-counting]
 - id: gilbert-varshamov-bound
   term:
     en: Gilbert-Varshamov bound
     vi: cận Gilbert-Varshamov
+    tr: Gilbert-Varshamov sınırı
   forms:
     en: [GV bound, Varshamov bound]
     vi: [cận GV, cận Varshamov]
+    tr: [GV sınırı, Varshamov sınırı]
   home: D5/04-bounds/05-cbd-gv
   prerequisites: [minimum-distance, linear-code]
 - id: asymptotically-good-codes
   term:
     en: asymptotically good family of codes
     vi: họ mã tốt tiệm cận
+    tr: asimptotik olarak iyi kod ailesi
   forms:
     en: [asymptotically good codes]
     vi: [các mã tốt tiệm cận]
+    tr: [asimptotik olarak iyi kodlar]
   home: D5/04-bounds/06-cbd-asymptotic
   prerequisites: [gilbert-varshamov-bound]
 # D5 Coding Theory, Chapter 5
@@ -5855,51 +5883,62 @@
   term:
     en: primitive polynomial over a finite field
     vi: đa thức nguyên thủy trên trường hữu hạn
+    tr: sonlu cisim üzerinde ilkel polinom
   forms:
     en: [primitive polynomials over a finite field]
     vi: [các đa thức nguyên thủy trên trường hữu hạn]
+    tr: [sonlu cisim üzerinde ilkel polinomlar]
   home: D5/05-finite-fields-coding/02-ffc-primitive
   prerequisites: [multiplicative-generator, element-minimal-polynomial]
 - id: zech-logarithm
   term:
     en: Zech logarithm
     vi: lôgarit Zech
+    tr: Zech logaritması
   forms:
     en: [Zech logarithms]
     vi: [các lôgarit Zech]
+    tr: [Zech logaritmaları]
   home: D5/05-finite-fields-coding/02-ffc-primitive
   prerequisites: [discrete-logarithm-field]
 - id: cyclotomic-coset
   term:
     en: cyclotomic coset
     vi: lớp kề chia đường tròn
+    tr: siklotomik yan küme
   forms:
     en: [cyclotomic cosets]
     vi: [các lớp kề chia đường tròn]
+    tr: [siklotomik yan kümeler]
   home: D5/05-finite-fields-coding/03-ffc-cyclotomic
   prerequisites: [finite-field]
 - id: trace-dual-basis
   term:
     en: trace dual basis
     vi: cơ sở đối ngẫu theo vết
+    tr: ize göre dual taban
   forms:
     en: [trace dual bases]
     vi: [các cơ sở đối ngẫu theo vết]
+    tr: [ize göre dual tabanlar]
   home: D5/05-finite-fields-coding/04-ffc-trace
   prerequisites: [field-trace, dual-basis]
 - id: finite-field-fourier-transform
   term:
     en: Fourier transform over a finite field
     vi: biến đổi Fourier trên trường hữu hạn
+    tr: sonlu cisim üzerinde Fourier dönüşümü
   forms:
     en: [finite field Fourier transform]
     vi: [các biến đổi Fourier trên trường hữu hạn]
+    tr: [sonlu cisim Fourier dönüşümü]
   home: D5/05-finite-fields-coding/05-ffc-fourier
   prerequisites: [multiplicative-generator, discrete-fourier-transform]
 - id: chien-search
   term:
     en: Chien search
     vi: tìm kiếm Chien
+    tr: Chien araması
   home: D5/05-finite-fields-coding/06-ffc-polynomials
   prerequisites: [multiplicative-generator]
 # D5 Coding Theory, Chapter 6
@@ -5907,63 +5946,77 @@
   term:
     en: cyclic code
     vi: mã cyclic
+    tr: devirli kod
   forms:
     en: [cyclic codes]
     vi: [các mã cyclic]
+    tr: [devirli kodlar]
   home: D5/06-cyclic-codes/01-cycc-opening
   prerequisites: [linear-code, quotient-ring]
 - id: generator-polynomial
   term:
     en: generator polynomial
     vi: đa thức sinh
+    tr: üreteç polinomu
   forms:
     en: [generator polynomials, generator polynomial of a cyclic code]
     vi: [các đa thức sinh, đa thức sinh của mã cyclic]
+    tr: [üreteç polinomları, devirli kodun üreteç polinomu]
   home: D5/06-cyclic-codes/02-cycc-ideals
   prerequisites: [cyclic-code, principal-ideal]
 - id: check-polynomial
   term:
     en: check polynomial
     vi: đa thức kiểm tra
+    tr: denetim polinomu
   forms:
     en: [check polynomials]
     vi: [các đa thức kiểm tra]
+    tr: [denetim polinomları]
   home: D5/06-cyclic-codes/02-cycc-ideals
   prerequisites: [generator-polynomial, parity-check-matrix]
 - id: burst-error
   term:
     en: burst of errors
     vi: cụm lỗi
+    tr: hata patlaması
   forms:
     en: [bursts of errors, burst error, burst errors, cyclic burst]
     vi: [các cụm lỗi, cụm lỗi cyclic]
+    tr: [hata patlamaları, devirli hata patlaması]
   home: D5/06-cyclic-codes/03-cycc-encoding
   prerequisites: [cyclic-code]
 - id: defining-set
   term:
     en: defining set of a cyclic code
     vi: tập xác định của mã cyclic
+    tr: devirli kodun tanımlayıcı kümesi
   forms:
     en: [defining set, defining sets]
     vi: [tập xác định]
+    tr: [tanımlayıcı küme, tanımlayıcı kümeler]
   home: D5/06-cyclic-codes/04-cycc-zeros
   prerequisites: [generator-polynomial, cyclotomic-coset]
 - id: generating-idempotent
   term:
     en: generating idempotent
     vi: lũy đẳng sinh
+    tr: üreten idempotent
   forms:
     en: [generating idempotents]
     vi: [các lũy đẳng sinh]
+    tr: [üreten idempotentler]
   home: D5/06-cyclic-codes/05-cycc-idempotent
   prerequisites: [generator-polynomial, idempotent-element]
 - id: quadratic-residue-code
   term:
     en: quadratic residue code
     vi: mã thặng dư bậc hai
+    tr: karesel kalan kodu
   forms:
     en: [quadratic residue codes]
     vi: [các mã thặng dư bậc hai]
+    tr: [karesel kalan kodları]
   home: D5/06-cyclic-codes/06-cycc-qr
   prerequisites: [defining-set]
 # D5 Coding Theory, Chapter 7
@@ -5971,77 +6024,94 @@
   term:
     en: evaluation code
     vi: mã giá trị
+    tr: değerlendirme kodu
   forms:
     en: [evaluation codes]
     vi: [các mã giá trị]
+    tr: [değerlendirme kodları]
   home: D5/07-reed-solomon-bch/01-rsb-opening
   prerequisites: [linear-code, interpolating-polynomial]
 - id: reed-solomon-code
   term:
     en: Reed-Solomon code
     vi: mã Reed-Solomon
+    tr: Reed-Solomon kodu
   forms:
     en: [Reed-Solomon codes, RS code, RS codes]
     vi: [các mã Reed-Solomon, mã RS]
+    tr: [Reed-Solomon kodları, RS kodu, RS kodları]
   home: D5/07-reed-solomon-bch/02-rsb-rs
   prerequisites: [evaluation-code, minimum-distance]
 - id: generalized-reed-solomon-code
   term:
     en: generalized Reed-Solomon code
     vi: mã Reed-Solomon tổng quát
+    tr: genelleştirilmiş Reed-Solomon kodu
   forms:
     en: [generalized Reed-Solomon codes, GRS code, GRS codes]
     vi: [các mã Reed-Solomon tổng quát, mã GRS]
+    tr: [genelleştirilmiş Reed-Solomon kodları, GRS kodu, GRS kodları]
   home: D5/07-reed-solomon-bch/02-rsb-rs
   prerequisites: [reed-solomon-code]
 - id: bch-bound
   term:
     en: BCH bound
     vi: cận BCH
+    tr: BCH sınırı
   home: D5/07-reed-solomon-bch/04-rsb-bch
   prerequisites: [defining-set, minimum-distance]
 - id: bch-code
   term:
     en: BCH code
     vi: mã BCH
+    tr: BCH kodu
   forms:
     en: [BCH codes]
     vi: [các mã BCH]
+    tr: [BCH kodları]
   home: D5/07-reed-solomon-bch/04-rsb-bch
   prerequisites: [bch-bound, cyclotomic-coset]
 - id: designed-distance
   term:
     en: designed distance
     vi: khoảng cách thiết kế
+    tr: tasarlanan uzaklık
   forms:
     en: [designed distances]
+    tr: [tasarlanan uzaklıklar]
   home: D5/07-reed-solomon-bch/04-rsb-bch
   prerequisites: [bch-bound]
 - id: subfield-subcode
   term:
     en: subfield subcode
     vi: mã con trên trường con
+    tr: alt cisim alt kodu
   forms:
     en: [subfield subcodes]
     vi: [các mã con trên trường con]
+    tr: [alt cisim alt kodları]
   home: D5/07-reed-solomon-bch/05-rsb-subfield
   prerequisites: [linear-code]
 - id: concatenated-code
   term:
     en: concatenated code
     vi: mã nối tiếp
+    tr: zincirleme kod
   forms:
     en: [concatenated codes, concatenation of codes, outer code, inner code, outer codes, inner codes]
     vi: [các mã nối tiếp, mã ngoài, mã trong]
+    tr: [zincirleme kodlar, kodların zincirlenmesi, dış kod, iç kod, dış kodlar, iç kodlar]
   home: D5/07-reed-solomon-bch/06-rsb-concatenation
   prerequisites: [linear-code, reed-solomon-code]
 - id: interleaved-code
   term:
     en: interleaved code
     vi: mã xen kẽ
+    tr: serpiştirilmiş kod
   forms:
     en: [interleaved codes, interleaving, depth of interleaving]
     vi: [các mã xen kẽ, xen kẽ, độ sâu xen kẽ]
+    tr: [serpiştirilmiş kodlar, serpiştirme, serpiştirme derinliği]
   home: D5/07-reed-solomon-bch/07-rsb-practice
   prerequisites: [linear-code, burst-error]
 # D5 Coding Theory, Chapter 8
@@ -6049,54 +6119,65 @@
   term:
     en: bounded distance decoding
     vi: giải mã khoảng cách giới hạn
+    tr: sınırlı uzaklıkla çözme
   forms:
     en: [bounded distance decoder, unique decoding radius]
     vi: [bán kính giải mã duy nhất]
+    tr: [sınırlı uzaklıkla çözücü, tek türlü çözme yarıçapı]
   home: D5/08-berlekamp-welch/01-bwd-opening
   prerequisites: [minimum-distance]
 - id: berlekamp-welch-algorithm
   term:
     en: Berlekamp-Welch algorithm
     vi: thuật toán Berlekamp-Welch
+    tr: Berlekamp-Welch algoritması
   home: D5/08-berlekamp-welch/02-bwd-welch
   prerequisites: [bounded-distance-decoding, reed-solomon-code]
 - id: error-locator-polynomial
   term:
     en: error locator polynomial
     vi: đa thức định vị lỗi
+    tr: hata yeri polinomu
   forms:
     en: [error locator polynomials, error locator]
     vi: [các đa thức định vị lỗi]
+    tr: [hata yeri polinomları]
   home: D5/08-berlekamp-welch/03-bwd-syndromes
   prerequisites: [syndrome, reed-solomon-code]
 - id: error-evaluator-polynomial
   term:
     en: error evaluator polynomial
     vi: đa thức định giá lỗi
+    tr: hata değeri polinomu
   forms:
     en: [error evaluator polynomials, error evaluator]
     vi: [các đa thức định giá lỗi]
+    tr: [hata değeri polinomları]
   home: D5/08-berlekamp-welch/03-bwd-syndromes
   prerequisites: [error-locator-polynomial]
 - id: key-equation
   term:
     en: key equation
     vi: phương trình khóa
+    tr: anahtar denklem
   home: D5/08-berlekamp-welch/03-bwd-syndromes
   prerequisites: [error-locator-polynomial, error-evaluator-polynomial]
 - id: linear-complexity
   term:
     en: linear complexity
     vi: độ phức tạp tuyến tính
+    tr: doğrusal karmaşıklık
   forms:
     en: [linear complexity of a sequence]
     vi: [độ phức tạp tuyến tính của một dãy]
+    tr: [dizinin doğrusal karmaşıklığı]
   home: D5/08-berlekamp-welch/06-bwd-massey
   prerequisites: [linear-feedback-shift-register]
 - id: berlekamp-massey-algorithm
   term:
     en: Berlekamp-Massey algorithm
     vi: thuật toán Berlekamp-Massey
+    tr: Berlekamp-Massey algoritması
   home: D5/08-berlekamp-welch/06-bwd-massey
   prerequisites: [linear-complexity, key-equation]
 # D5 Coding Theory, Chapter 9
@@ -6104,36 +6185,44 @@
   term:
     en: Reed-Muller code
     vi: mã Reed-Muller
+    tr: Reed-Muller kodu
   forms:
     en: [Reed-Muller codes, RM code, RM codes]
     vi: [các mã Reed-Muller, mã RM]
+    tr: [Reed-Muller kodları, RM kodu, RM kodları]
   home: D5/09-reed-muller/02-rmc-definition
   prerequisites: [linear-code, multivariate-polynomial-ring]
 - id: u-u-plus-v-construction
   term:
     en: "(u | u + v) construction"
     vi: "phép dựng (u | u + v)"
+    tr: "(u | u + v) kuruluşu"
   forms:
     en: [Plotkin construction]
     vi: [phép dựng Plotkin]
+    tr: [Plotkin kuruluşu]
   home: D5/09-reed-muller/03-rmc-plotkin
   prerequisites: [linear-code, minimum-distance]
 - id: majority-logic-decoding
   term:
     en: majority logic decoding
     vi: giải mã theo đa số
+    tr: çoğunluk mantığıyla çözme
   forms:
     en: ["Reed's algorithm", majority vote decoding]
     vi: [thuật toán Reed]
+    tr: [Reed algoritması, çoğunluk oyuyla çözme]
   home: D5/09-reed-muller/05-rmc-majority
   prerequisites: [reed-muller-code]
 - id: hadamard-code
   term:
     en: Hadamard code
     vi: mã Hadamard
+    tr: Hadamard kodu
   forms:
     en: [Hadamard codes]
     vi: [các mã Hadamard]
+    tr: [Hadamard kodları]
   home: D5/09-reed-muller/06-rmc-hadamard
   prerequisites: [linear-code]
 # D5 Coding Theory, Chapter 10
@@ -6141,27 +6230,33 @@
   term:
     en: weight distribution
     vi: phân bố trọng số
+    tr: ağırlık dağılımı
   forms:
     en: [weight distributions, weight distribution of a code]
     vi: [các phân bố trọng số, phân bố trọng số của một mã]
+    tr: [ağırlık dağılımları, kodun ağırlık dağılımı]
   home: D5/10-macwilliams/01-macw-opening
   prerequisites: [linear-code, hamming-weight]
 - id: weight-enumerator
   term:
     en: weight enumerator
     vi: đa thức trọng số
+    tr: ağırlık sayacı
   forms:
     en: [weight enumerators, weight enumerator of a code]
     vi: [các đa thức trọng số, đa thức trọng số của một mã]
+    tr: [ağırlık sayaçları, kodun ağırlık sayacı]
   home: D5/10-macwilliams/01-macw-opening
   prerequisites: [weight-distribution]
 - id: additive-character
   term:
     en: additive character of a finite field
     vi: đặc trưng cộng tính của trường hữu hạn
+    tr: sonlu cismin toplamsal karakteri
   forms:
     en: [additive characters of a finite field]
     vi: [các đặc trưng cộng tính của trường hữu hạn]
+    tr: [sonlu cismin toplamsal karakterleri]
   home: D5/10-macwilliams/02-macw-characters
   prerequisites: [field-trace]
   mathlib: AddChar
@@ -6169,42 +6264,51 @@
   term:
     en: MacWilliams identity
     vi: đồng nhất thức MacWilliams
+    tr: MacWilliams özdeşliği
   forms:
     en: [MacWilliams identities]
     vi: [các đồng nhất thức MacWilliams]
+    tr: [MacWilliams özdeşlikleri]
   home: D5/10-macwilliams/03-macw-identity
   prerequisites: [weight-enumerator, dual-code, additive-character]
 - id: krawtchouk-polynomial
   term:
     en: Krawtchouk polynomial
     vi: đa thức Krawtchouk
+    tr: Krawtchouk polinomu
   forms:
     en: [Krawtchouk polynomials]
     vi: [các đa thức Krawtchouk]
+    tr: [Krawtchouk polinomları]
   home: D5/10-macwilliams/04-macw-krawtchouk
   prerequisites: [macwilliams-identity]
 - id: pless-power-moments
   term:
     en: Pless power moments
     vi: các mômen lũy thừa Pless
+    tr: Pless kuvvet momentleri
   forms:
     en: [Pless power moment]
     vi: [mômen lũy thừa Pless]
+    tr: [Pless kuvvet momenti]
   home: D5/10-macwilliams/04-macw-krawtchouk
   prerequisites: [macwilliams-identity, stirling-second-kind]
 - id: gleason-weight-enumerator-theorem
   term:
     en: Gleason's theorem on weight enumerators
     vi: định lý Gleason về đa thức trọng số
+    tr: ağırlık sayaçları üzerine Gleason teoremi
   home: D5/10-macwilliams/05-macw-gleason
   prerequisites: [macwilliams-identity, self-dual-code]
 - id: linear-programming-bound
   term:
     en: linear programming bound
     vi: cận quy hoạch tuyến tính
+    tr: doğrusal programlama sınırı
   forms:
     en: [Delsarte's linear programming bound, linear programming bounds]
     vi: [cận quy hoạch tuyến tính của Delsarte, các cận quy hoạch tuyến tính]
+    tr: ["Delsarte'ın doğrusal programlama sınırı", doğrusal programlama sınırları]
   home: D5/10-macwilliams/06-macw-lp
   prerequisites: [krawtchouk-polynomial]
 # D5 Coding Theory, Chapter 11
@@ -6212,48 +6316,58 @@
   term:
     en: support of a codeword
     vi: giá của một từ mã
+    tr: kod kelimesinin desteği
   forms:
     en: [supports of codewords]
     vi: [giá của các từ mã]
+    tr: [kod kelimelerinin destekleri]
   home: D5/11-assmus-mattson/01-asm-opening
   prerequisites: [linear-code, hamming-weight]
 - id: t-design
   term:
     en: t-design
     vi: t-thiết kế
+    tr: t-tasarımı
   forms:
     en: [t-designs, "t-(v, k, λ) design", blocks of a design]
     vi: [các t-thiết kế, "thiết kế t-(v, k, λ)", các khối của một thiết kế]
+    tr: [t-tasarımları, "t-(v, k, λ) tasarımı", tasarımın blokları]
   home: D5/11-assmus-mattson/02-asm-designs
   prerequisites: [double-counting]
 - id: steiner-system
   term:
     en: Steiner system
     vi: hệ Steiner
+    tr: Steiner sistemi
   forms:
     en: [Steiner systems]
     vi: [các hệ Steiner]
+    tr: [Steiner sistemleri]
   home: D5/11-assmus-mattson/02-asm-designs
   prerequisites: [t-design]
 - id: fisher-inequality
   term:
     en: Fisher's inequality
     vi: bất đẳng thức Fisher
+    tr: Fisher eşitsizliği
   home: D5/11-assmus-mattson/02-asm-designs
   prerequisites: [t-design, rank-of-matrix]
 - id: assmus-mattson-theorem
   term:
     en: Assmus-Mattson theorem
     vi: định lý Assmus-Mattson
+    tr: Assmus-Mattson teoremi
   home: D5/11-assmus-mattson/04-asm-theorem
   prerequisites: [t-design, codeword-support, macwilliams-identity, dual-code]
 - id: witt-design
   term:
     en: Witt design
     vi: thiết kế Witt
+    tr: Witt tasarımı
   forms:
     en: [Witt designs]
     vi: [các thiết kế Witt]
+    tr: [Witt tasarımları]
   home: D5/11-assmus-mattson/06-asm-witt
   prerequisites: [steiner-system, golay-code, ternary-golay-code]
 # D5 Coding Theory, Chapter 12
@@ -6261,54 +6375,66 @@
   term:
     en: Tanner graph
     vi: đồ thị Tanner
+    tr: Tanner çizgesi
   forms:
     en: [Tanner graphs]
     vi: [các đồ thị Tanner]
+    tr: [Tanner çizgeleri]
   home: D5/12-expander-codes/01-expc-opening
   prerequisites: [linear-code, bipartite-graph]
 - id: low-density-parity-check-code
   term:
     en: low-density parity-check code
     vi: mã kiểm tra chẵn lẻ mật độ thấp
+    tr: düşük yoğunluklu parite denetim kodu
   forms:
     en: [low-density parity-check codes, LDPC code, LDPC codes]
     vi: [các mã kiểm tra chẵn lẻ mật độ thấp, mã LDPC]
+    tr: [düşük yoğunluklu parite denetim kodları, LDPC kodu, LDPC kodları]
   home: D5/12-expander-codes/02-expc-ldpc
   prerequisites: [tanner-graph]
 - id: bipartite-expander
   term:
     en: bipartite expander
     vi: đồ thị giãn nở hai phía
+    tr: iki parçalı genişletici
   forms:
     en: [bipartite expanders, bipartite expander graph]
     vi: [các đồ thị giãn nở hai phía]
+    tr: [iki parçalı genişleticiler, iki parçalı genişletici çizge]
   home: D5/12-expander-codes/03-expc-expanders
   prerequisites: [bipartite-graph]
 - id: unique-neighbour
   term:
     en: unique neighbour
     vi: láng giềng duy nhất
+    tr: biricik komşu
   forms:
     en: [unique neighbours, unique neighbor]
     vi: [các láng giềng duy nhất]
+    tr: [biricik komşular]
   home: D5/12-expander-codes/03-expc-expanders
   prerequisites: [bipartite-graph]
 - id: expander-code
   term:
     en: expander code
     vi: mã giãn nở
+    tr: genişletici kod
   forms:
     en: [expander codes]
     vi: [các mã giãn nở]
+    tr: [genişletici kodlar]
   home: D5/12-expander-codes/04-expc-distance
   prerequisites: [tanner-graph, bipartite-expander]
 - id: bit-flipping-algorithm
   term:
     en: bit flipping algorithm
     vi: thuật toán lật bit
+    tr: bit çevirme algoritması
   forms:
     en: [bit flipping, bit flipping decoder]
     vi: [lật bit]
+    tr: [bit çevirme, bit çevirmeli çözücü]
   home: D5/12-expander-codes/05-expc-flipping
   prerequisites: [tanner-graph]
 # D5 Coding Theory, Chapter 13
@@ -6316,64 +6442,77 @@
   term:
     en: decoding radius
     vi: bán kính giải mã
+    tr: çözme yarıçapı
   forms:
     en: [decoding radii]
     vi: [các bán kính giải mã]
+    tr: [çözme yarıçapları]
   home: D5/13-list-decoding/01-ldec-opening
   prerequisites: [bounded-distance-decoding]
 - id: list-decoding
   term:
     en: list decoding
     vi: giải mã danh sách
+    tr: listeyle çözme
   forms:
     en: [list decodable, list decodable code, list decodable codes, list decoder, list decoders]
     vi: [giải mã được theo danh sách, mã giải mã được theo danh sách, bộ giải mã danh sách]
+    tr: [listeyle çözülebilir, listeyle çözülebilir kod, listeyle çözülebilir kodlar, listeyle çözücü]
   home: D5/13-list-decoding/01-ldec-opening
   prerequisites: [decoding-radius]
 - id: johnson-bound
   term:
     en: Johnson bound
     vi: cận Johnson
+    tr: Johnson sınırı
   home: D5/13-list-decoding/02-ldec-johnson
   prerequisites: [list-decoding, minimum-distance]
 - id: list-decoding-capacity
   term:
     en: list decoding capacity
     vi: dung lượng giải mã danh sách
+    tr: listeyle çözme kapasitesi
   home: D5/13-list-decoding/03-ldec-capacity
   prerequisites: [list-decoding, q-ary-entropy-function]
 - id: weighted-degree
   term:
     en: weighted degree
     vi: bậc có trọng số
+    tr: ağırlıklı derece
   forms:
     en: [weighted degrees]
     vi: [các bậc có trọng số]
+    tr: [ağırlıklı dereceler]
   home: D5/13-list-decoding/04-ldec-sudan
 - id: sudan-algorithm
   term:
     en: Sudan's algorithm
     vi: thuật toán Sudan
+    tr: Sudan algoritması
   home: D5/13-list-decoding/04-ldec-sudan
   prerequisites: [list-decoding, weighted-degree, reed-solomon-code]
 - id: hasse-derivative
   term:
     en: Hasse derivative
     vi: đạo hàm Hasse
+    tr: Hasse türevi
   forms:
     en: [Hasse derivatives]
     vi: [các đạo hàm Hasse]
+    tr: [Hasse türevleri]
   home: D5/13-list-decoding/05-ldec-multiplicity
   mathlib: Polynomial.hasseDeriv
 - id: point-multiplicity
   term:
     en: multiplicity at a point
     vi: bội tại một điểm
+    tr: bir noktadaki katlılık
   home: D5/13-list-decoding/05-ldec-multiplicity
   prerequisites: [hasse-derivative, root-multiplicity]
 - id: guruswami-sudan-algorithm
   term:
     en: Guruswami-Sudan algorithm
     vi: thuật toán Guruswami-Sudan
+    tr: Guruswami-Sudan algoritması
   home: D5/13-list-decoding/06-ldec-gs
   prerequisites: [sudan-algorithm, point-multiplicity]

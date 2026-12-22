@@ -10668,9 +10668,11 @@
   term:
     en: seminorm
     vi: nửa chuẩn
+    tr: yarı norm
   forms:
     en: [seminorms]
     vi: [các nửa chuẩn]
+    tr: [yarı normlar]
   home: N7/12-schwartz-distributions/02-lcvx-seminorms
   prerequisites: [vector-space, normed-space]
   mathlib: Seminorm
@@ -10678,18 +10680,22 @@
   term:
     en: topological vector space
     vi: không gian vectơ tôpô
+    tr: topolojik vektör uzayı
   forms:
     en: [topological vector spaces]
     vi: [các không gian vectơ tôpô]
+    tr: [topolojik vektör uzayları]
   home: N7/12-schwartz-distributions/02-lcvx-seminorms
   prerequisites: [vector-space, topological-space, hausdorff-space]
 - id: locally-convex-space
   term:
     en: locally convex space
     vi: không gian lồi địa phương
+    tr: yerel dışbükey uzay
   forms:
     en: [locally convex spaces]
     vi: [các không gian lồi địa phương]
+    tr: [yerel dışbükey uzaylar]
   home: N7/12-schwartz-distributions/02-lcvx-seminorms
   prerequisites: [seminorm, topological-vector-space]
   mathlib: LocallyConvexSpace
@@ -10697,18 +10703,22 @@
   term:
     en: Fréchet space
     vi: không gian Fréchet
+    tr: Fréchet uzayı
   forms:
     en: [Fréchet spaces]
     vi: [các không gian Fréchet]
+    tr: [Fréchet uzayları]
   home: N7/12-schwartz-distributions/03-lcvx-frechet
   prerequisites: [locally-convex-space, complete-metric-space]
 - id: smooth-test-function
   term:
     en: smooth function with compact support
     vi: hàm trơn có giá compact
+    tr: kompakt destekli pürüzsüz fonksiyon
   forms:
     en: [smooth functions with compact support]
     vi: [các hàm trơn có giá compact]
+    tr: [kompakt destekli pürüzsüz fonksiyonlar, test fonksiyonu, test fonksiyonları]
   home: N7/12-schwartz-distributions/04-lcvx-test-functions
   prerequisites: [smooth-function, function-support]
   mathlib: TestFunction
@@ -10716,9 +10726,11 @@
   term:
     en: space of test functions
     vi: không gian các hàm thử
+    tr: test fonksiyonları uzayı
   forms:
     en: [spaces of test functions]
     vi: [các không gian hàm thử]
+    tr: [test fonksiyonları uzayları]
   home: N7/12-schwartz-distributions/04-lcvx-test-functions
   prerequisites: [smooth-test-function, frechet-space, uniform-convergence]
   mathlib: TestFunction
@@ -10726,9 +10738,11 @@
   term:
     en: Schwartz distribution
     vi: phân bố Schwartz
+    tr: Schwartz distribüsyonu
   forms:
     en: [Schwartz distributions]
     vi: [các phân bố Schwartz]
+    tr: [Schwartz distribüsyonları, distribüsyon, distribüsyonlar]
   home: N7/12-schwartz-distributions/05-lcvx-distributions
   prerequisites: [test-function-space, linear-functional]
   mathlib: Distribution
@@ -10736,9 +10750,11 @@
   term:
     en: Dirac delta distribution
     vi: phân bố delta Dirac
+    tr: Dirac delta distribüsyonu
   forms:
     en: [Dirac delta distributions]
     vi: [các phân bố delta Dirac]
+    tr: [Dirac delta distribüsyonları]
   home: N7/12-schwartz-distributions/05-lcvx-distributions
   prerequisites: [schwartz-distribution, dirac-measure]
   mathlib: Distribution.delta
@@ -10746,36 +10762,44 @@
   term:
     en: principal value of 1/x
     vi: giá trị chính của 1/x
+    tr: "1/x'in esas değeri"
   forms:
     en: [principal value distribution]
     vi: [phân bố giá trị chính]
+    tr: [esas değer distribüsyonu]
   home: N7/12-schwartz-distributions/05-lcvx-distributions
   prerequisites: [schwartz-distribution, improper-integral]
 - id: order-of-distribution
   term:
     en: order of a distribution
     vi: cấp của phân bố
+    tr: distribüsyonun mertebesi
   forms:
     en: [orders of distributions]
     vi: [cấp của các phân bố]
+    tr: [distribüsyonların mertebeleri]
   home: N7/12-schwartz-distributions/05-lcvx-distributions
   prerequisites: [schwartz-distribution]
 - id: support-of-distribution
   term:
     en: support of a distribution
     vi: giá của phân bố
+    tr: distribüsyonun desteği
   forms:
     en: [supports of distributions]
     vi: [giá của các phân bố]
+    tr: [distribüsyonların destekleri]
   home: N7/12-schwartz-distributions/05-lcvx-distributions
   prerequisites: [schwartz-distribution, function-support]
 - id: distributional-derivative
   term:
     en: derivative of a distribution
     vi: đạo hàm của phân bố
+    tr: distribüsyonun türevi
   forms:
     en: [derivatives of distributions, distributional derivative]
     vi: [đạo hàm của các phân bố, đạo hàm theo nghĩa phân bố]
+    tr: [distribüsyonların türevleri, distribüsyon türevi]
   home: N7/12-schwartz-distributions/06-lcvx-derivatives
   prerequisites: [schwartz-distribution, partial-derivative]
   mathlib: Distribution.lineDerivCLM
@@ -10783,18 +10807,22 @@
   term:
     en: convergence of distributions
     vi: sự hội tụ của các phân bố
+    tr: distribüsyonların yakınsaması
   forms:
     en: [convergence in the sense of distributions]
     vi: [hội tụ theo nghĩa phân bố]
+    tr: [distribüsyon anlamında yakınsama]
   home: N7/12-schwartz-distributions/06-lcvx-derivatives
   prerequisites: [schwartz-distribution]
 - id: pde-fundamental-solution
   term:
     en: fundamental solution of a differential operator
     vi: nghiệm cơ bản của toán tử vi phân
+    tr: diferansiyel operatörün temel çözümü
   forms:
     en: [fundamental solutions of differential operators]
     vi: [các nghiệm cơ bản của toán tử vi phân]
+    tr: [diferansiyel operatörlerin temel çözümleri, temel çözüm]
   home: N7/12-schwartz-distributions/07-lcvx-fundamental
   prerequisites: [distributional-derivative, dirac-delta-distribution]
 # N9 Partial Differential Equations, Chapter 5
