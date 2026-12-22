@@ -32,11 +32,11 @@ Karşıtı iki kez almak $\mathcal{C}$'yi geri verir: $(\mathcal{C}^{\mathrm{op}
 $\mathsf{3}$ kategorisi ve karşıtı. Solda: $a \colon 0 \to 1$, $b \colon 1 \to 2$ ve $b \circ a$. Sağda: her oku tersine çevrilmiş aynı nesneler; önce $b^{\mathrm{op}}$, sonra $a^{\mathrm{op}}$ bileşkesi $a^{\mathrm{op}} \circ b^{\mathrm{op}} = (b \circ a)^{\mathrm{op}}$'tir. Program, $\mathsf{3}$'ün her okunu tersine çevirmenin $2 < 1 < 0$ sıralamasının kategorisini verdiğini kontrol eder.
 :::
 
-## Düalite
+## Dualite
 
-Kategoriler hakkında bir önerme, nesnelerden, morfizmalardan, kaynaklardan, hedeflerden, bileşkelerden ve birimlerden kurulmuş bir önermedir. Onun *düal önermesi*, her oku tersine çevirince elde ettiğimiz önermedir: kaynakları hedeflerle değiştiririz ve her $g \circ f$ bileşkesini $f \circ g$ ile değiştiririz. Örneğin:
+Kategoriler hakkında bir önerme, nesnelerden, morfizmalardan, kaynaklardan, hedeflerden, bileşkelerden ve birimlerden kurulmuş bir önermedir. Onun *dual önermesi*, her oku tersine çevirince elde ettiğimiz önermedir: kaynaklarla hedeflerin yerlerini değiştiririz ve her $g \circ f$ bileşkesini $f \circ g$ ile değiştiririz. Örneğin:
 
-| Önerme | Düal önerme |
+| Önerme | Dual önerme |
 | --- | --- |
 | $f$ bir monomorfizmadır | $f$ bir epimorfizmadır |
 | $f$ parçalanan bir monomorfizmadır | $f$ parçalanan bir epimorfizmadır |
@@ -44,19 +44,19 @@ Kategoriler hakkında bir önerme, nesnelerden, morfizmalardan, kaynaklardan, he
 | $r$, $m$'nin bir retraksiyonudur | $s$, $e$'nin bir kesitidir |
 | $h = g \circ f$ üçgeni değişmelidir | $h = f \circ g$ üçgeni değişmelidir |
 
-Bir $S$ önermesi, ancak ve ancak düali $\mathcal{C}$ içindeki $f$ için doğru ise $\mathcal{C}^{\mathrm{op}}$ içindeki bir $f^{\mathrm{op}}$ morfizması için doğrudur. Örneğin $f^{\mathrm{op}}$, ancak ve ancak $f$, $\mathcal{C}$'nin bir epimorfizması ise $\mathcal{C}^{\mathrm{op}}$'un bir monomorfizmasıdır, çünkü $f^{\mathrm{op}} \circ g^{\mathrm{op}} = f^{\mathrm{op}} \circ h^{\mathrm{op}}$ eşitliği $g \circ f = h \circ f$ demektir.
+Bir $S$ önermesi, ancak ve ancak duali $\mathcal{C}$ içindeki $f$ için doğru ise $\mathcal{C}^{\mathrm{op}}$ içindeki bir $f^{\mathrm{op}}$ morfizması için doğrudur. Örneğin $f^{\mathrm{op}}$, ancak ve ancak $f$, $\mathcal{C}$'nin bir epimorfizması ise $\mathcal{C}^{\mathrm{op}}$'un bir monomorfizmasıdır, çünkü $f^{\mathrm{op}} \circ g^{\mathrm{op}} = f^{\mathrm{op}} \circ h^{\mathrm{op}}$ eşitliği $g \circ f = h \circ f$ demektir.
 
-::: theorem thm:cat-duality (Düalite ilkesi)
-Kategoriler hakkında bir önerme her kategoride geçerliyse, onun düal önermesi de her kategoride geçerlidir.
+::: theorem thm:cat-duality (Dualite ilkesi)
+Kategoriler hakkında bir önerme her kategoride geçerliyse, onun dual önermesi de her kategoride geçerlidir.
 :::
 
 ::: proof
-$S$ her kategoride geçerli olsun ve $\mathcal{C}$ bir kategori olsun. O zaman $S$, $\mathcal{C}^{\mathrm{op}}$ içinde geçerlidir. $\mathcal{C}^{\mathrm{op}}$ içindeki bir önerme, $\mathcal{C}$ içindeki düal önermedir. Yani $S$'nin düali $\mathcal{C}$ içinde geçerlidir.
+$S$ her kategoride geçerli olsun ve $\mathcal{C}$ bir kategori olsun. O zaman $S$, $\mathcal{C}^{\mathrm{op}}$ içinde geçerlidir. $\mathcal{C}^{\mathrm{op}}$ içindeki bir önerme, $\mathcal{C}$ içindeki dual önermedir. Yani $S$'nin duali $\mathcal{C}$ içinde geçerlidir.
 :::
 
-Bu kural **düalite ilkesi**dir (duality principle). Bu yüzden yalnızca bir kategorinin aksiyomlarını kullanan her ispat iki teorem ispatlar. @thm:cat-split-iso bunu son satırında kullandı. @sec:cat-mono-epi içindeki, parçalanan bir monomorfizmanın monomorfizma olduğu ve $m' \circ m$ monomorfizma olduğunda $m$'nin de monomorfizma olduğu bilgilerinin epimorfizmalar hakkındaki düalleri, yeni bir ispat gerekmeden elde edilir. Bölüm 5'te bir limitin düali bir kolimittir, Bölüm 6'da bir sol eşleniğin düali bir sağ eşleniktir.
+Bu kural **dualite ilkesi**dir (duality principle). Bu yüzden yalnızca bir kategorinin aksiyomlarını kullanan her ispat iki teorem ispatlar. @thm:cat-split-iso bunu son satırında kullandı. @sec:cat-mono-epi içindeki, parçalanan bir monomorfizmanın monomorfizma olduğu ve $m' \circ m$ monomorfizma olduğunda $m$'nin de monomorfizma olduğu bilgilerinin epimorfizmalar hakkındaki dualleri, yeni bir ispat gerekmeden elde edilir. Bölüm 5'te bir limitin duali bir kolimittir, Bölüm 6'da bir sol eşleniğin duali bir sağ eşleniktir.
 
-İlke yalnızca bütün kategorilerde doğru olan önermelere uygulanır. “$\mathsf{Set}$'in her epimorfizması parçalanır” önermesi tek bir kategori hakkındadır ve düali olan “$\mathsf{Set}$'in her monomorfizması parçalanır” önermesi, $\varnothing \to \{0\}$ dönüşümüyle yanlıştır.
+İlke yalnızca bütün kategorilerde doğru olan önermelere uygulanır. “$\mathsf{Set}$'in her epimorfizması parçalanır” önermesi tek bir kategori hakkındadır ve duali olan “$\mathsf{Set}$'in her monomorfizması parçalanır” önermesi, $\varnothing \to \{0\}$ dönüşümüyle yanlıştır.
 
 ## İki kategorinin çarpımı
 
@@ -124,7 +124,7 @@ Bir $\mathcal{D}$ alt kategorisinin bir morfizması, $\mathcal{D}$'nin epimorfiz
 :::
 
 ::: check chk:cat-constructions
-1. “$g \circ f$ bir monomorfizma ise $f$ bir monomorfizmadır” önermesinin düali nedir?
+1. “$g \circ f$ bir monomorfizma ise $f$ bir monomorfizmadır” önermesinin duali nedir?
 2. $\mathsf{2} \times \mathsf{3}$'ün kaç morfizması vardır?
-3. $12$'nin bölenlerinin kategorisinde, $6$ üzerindeki dilimin nesnelerini sıralayın.
+3. $12$'nin bölenlerinin kategorisinde, $6$ üzerindeki dilimin nesnelerini listeleyin.
 :::

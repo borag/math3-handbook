@@ -82,7 +82,7 @@ Doğallık $4\, \theta_V(v) = \theta_V(v)$ verir, yani her $v$ için $\theta_V(v
 
 ## Determinant
 
-$n \ge 1$ olsun. Genel doğrusal grup bir $\mathrm{GL}_n \colon \mathsf{CRing} \to \mathsf{Grp}$ funktörü verir. Bu funktör $R$'yi, $R$ üzerindeki tersi olan $n \times n$ matrislerin $\mathrm{GL}_n(R)$ grubuna gönderir. Bir halka homomorfizması $f$'yi ise $f$'yi her elemana uygulayan dönüşüme gönderir. Birimler grubu bir $\mathsf{CRing} \to \mathsf{Grp}$, $R \mapsto R^{\times}$ funktörü verir ve $f$, tersinir elemanlara kısıtlanışına gider.
+$n \ge 1$ olsun. Genel doğrusal grup bir $\mathrm{GL}_n \colon \mathsf{CRing} \to \mathsf{Grp}$ funktörü verir. Bu funktör $R$'yi, $R$ üzerindeki tersi olan $n \times n$ matrislerin $\mathrm{GL}_n(R)$ grubuna gönderir. Bir halka homomorfizması $f$'yi ise $f$'yi her elemana uygulayan dönüşüme gönderir. Tersinir elemanlar grubu bir $\mathsf{CRing} \to \mathsf{Grp}$, $R \mapsto R^{\times}$ funktörü verir ve $f$, tersinir elemanlara kısıtlanışına gider.
 
 ::: proposition prop:fnt-determinant (Determinant doğaldır)
 $\det_R \colon \mathrm{GL}_n(R) \to R^{\times}$ dönüşümleri, $\mathrm{GL}_n$ funktöründen tersinir elemanlar funktörüne bir doğal dönüşüm oluşturur.
@@ -98,7 +98,7 @@ Her $\det_R$, $\det(AB) = \det A \det B$ olduğundan bir grup homomorfizmasıdı
 @fig:fnt-determinant, $f \colon \mathbb{Z} \to \mathbb{Z}/5$ için kareyi çizer.
 
 ::: figure fig:fnt-determinant {fig=f6-fnt-determinant width=0.6}
-$f \colon \mathbb{Z} \to \mathbb{Z}/5$ indirgemesi için $\det \circ \mathrm{GL}_2(f) = f^{\times} \circ \det$ determinant karesi. Elemanları indirgeyip sonra determinantı almak, determinantı alıp sonra indirgemekle $\mathbb{Z}/5$'in aynı birimini verir. Program bunu, elemanları $-3$ ile $3$ arasında olan $\mathrm{GL}_2(\mathbb{Z})$'nin her matrisi için kontrol eder.
+$f \colon \mathbb{Z} \to \mathbb{Z}/5$ indirgemesi için $\det \circ \mathrm{GL}_2(f) = f^{\times} \circ \det$ determinant karesi. Elemanları indirgeyip sonra determinantı almak, determinantı alıp sonra indirgemekle $\mathbb{Z}/5$'in aynı tersinir elemanını verir. Program bunu, $\mathrm{GL}_2(\mathbb{Z})$'nin, elemanları $-3$'ten $3$'e kadar olan her matrisi için kontrol eder.
 :::
 
 ## Doğal izomorfizmalar

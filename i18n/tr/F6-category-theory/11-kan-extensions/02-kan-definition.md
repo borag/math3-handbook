@@ -43,11 +43,11 @@ $K$ boyunca bütün sol Kan genişlemeleri var olduğunda bunlar bir funktör ol
 ::: theorem thm:kan-adjoint (Kan genişlemeleri kısıtlamanın eşlenikleridir)
 $K \colon \mathcal{C} \to \mathcal{D}$, küçük kategoriler arasında bir funktör, $\mathcal{E}$ de her $F \colon \mathcal{C} \to \mathcal{E}$'nin $K$ boyunca bir $(\operatorname{Lan}_K F, \eta_F)$ sol Kan genişlemesinin bulunduğu bir kategori olsun. O zaman $F \mapsto \operatorname{Lan}_K F$ atamasını, $\eta$ $F$'de doğal olacak biçimde bir $\operatorname{Lan}_K \colon [\mathcal{C}, \mathcal{E}] \to [\mathcal{D}, \mathcal{E}]$ funktörü yapmanın tek bir yolu vardır. Bu funktörle ve $\eta$ birimiyle şu geçerlidir:
 $$ \operatorname{Lan}_K \dashv K^\ast , $$ {#eq:kan-adjoint}
-Düal olarak, her $F$'nin $K$ boyunca bir sağ Kan genişlemesi varsa, $\varepsilon$ kobirimiyle $K^\ast \dashv \operatorname{Ran}_K$ olur.
+Dual olarak, her $F$'nin $K$ boyunca bir sağ Kan genişlemesi varsa, $\varepsilon$ kobirimiyle $K^\ast \dashv \operatorname{Ran}_K$ olur.
 :::
 
 ::: proof
-Bir $\alpha \colon F \Rightarrow K^\ast S$ dönüşümü için, $K^\ast \beta \circ \eta_F = \alpha$ olan bir $\beta \colon \operatorname{Lan}_K F \Rightarrow S$ dönüşümü tam olarak @eq:kan-left içindeki $\beta$'dır. Demek ki $(\operatorname{Lan}_K F, \eta_F)$, $F$'den $K^\ast$'a bir evrensel oktur (@def:adj-universal-arrow) ve @thm:adj-universal-arrows funktörü ve eşlenikliği verir. Sağ Kan genişlemeleri üzerine olan ifade düal ifadedir.
+Bir $\alpha \colon F \Rightarrow K^\ast S$ dönüşümü için, $K^\ast \beta \circ \eta_F = \alpha$ olan bir $\beta \colon \operatorname{Lan}_K F \Rightarrow S$ dönüşümü tam olarak @eq:kan-left içindeki $\beta$'dır. Demek ki $(\operatorname{Lan}_K F, \eta_F)$, $F$'den $K^\ast$'a bir evrensel oktur (@def:adj-universal-arrow) ve @thm:adj-universal-arrows funktörü ve eşlenikliği verir. Sağ Kan genişlemeleri üzerine olan ifade dual ifadedir.
 :::
 
 Tersine, bir eşlenikliğin birimi bir evrensel oktur. Demek ki $K^\ast$'ın birimi $\eta$ olan bir $L$ sol eşleniği varsa, her $(L(F), \eta_F)$, $F$'nin $K$ boyunca bir sol Kan genişlemesidir.
@@ -59,11 +59,11 @@ $i \colon \mathsf{B}H \to \mathsf{B}G$ içermesi için @thm:kan-induced, $i^\ast
 $\mathsf{1}$, bir nesnesi ve bir morfizması olan kategori, $! \colon \mathcal{C} \to \mathsf{1}$ de tek funktör olsun. Bir $\mathsf{1} \to \mathcal{E}$ funktörü, $\mathcal{E}$'nin bir $T$ nesnesidir ve $!^\ast T$ kısıtlaması, değeri $T$ olan $\Delta T$ sabit funktörüdür.
 
 ::: proposition prop:kan-limits (Kan genişlemesi olarak kolimitler ve limitler)
-$F \colon \mathcal{C} \to \mathcal{E}$ bir funktör olsun. Bir $T$ nesnesi ile bir $\eta \colon F \Rightarrow \Delta T$ dönüşümünden oluşan bir $(T, \eta)$ ikilisi, ancak ve ancak $\eta_c \colon F(c) \to T$ morfizmaları $F$'nin bir kolimitini oluşturuyor ise $F$'nin $! \colon \mathcal{C} \to \mathsf{1}$ boyunca bir sol Kan genişlemesidir. Düal olarak, $F$'nin $!$ boyunca sağ Kan genişlemeleri $F$'nin limitleridir.
+$F \colon \mathcal{C} \to \mathcal{E}$ bir funktör olsun. Bir $T$ nesnesi ile bir $\eta \colon F \Rightarrow \Delta T$ dönüşümünden oluşan bir $(T, \eta)$ ikilisi, ancak ve ancak $\eta_c \colon F(c) \to T$ morfizmaları $F$'nin bir kolimitini oluşturuyor ise $F$'nin $! \colon \mathcal{C} \to \mathsf{1}$ boyunca bir sol Kan genişlemesidir. Dual olarak, $F$'nin $!$ boyunca sağ Kan genişlemeleri $F$'nin limitleridir.
 :::
 
 ::: proof
-Bir $\alpha \colon F \Rightarrow \Delta S$ dönüşümü, tepe nesnesi $S$ olan bir kokonidir (@def:lim-cone). $\mathsf{1} \to \mathcal{E}$ funktörlerinin bir $T \Rightarrow S$ dönüşümü tek bir $\beta \colon T \to S$ morfizmasıdır ve $\beta ! \circ \eta$'nın bileşenleri $\beta \circ \eta_c$'dir. Demek ki @eq:kan-left, her kokoninin $\eta$ üzerinden tek bir $\beta$ ile çarpanlara ayrıldığını söyler; bu da bir kolimitin tanımıdır (@def:lim-limit). Düal akıl yürütme limitleri verir.
+Bir $\alpha \colon F \Rightarrow \Delta S$ dönüşümü, tepe nesnesi $S$ olan bir kokonidir (@def:lim-cone). $\mathsf{1} \to \mathcal{E}$ funktörlerinin bir $T \Rightarrow S$ dönüşümü tek bir $\beta \colon T \to S$ morfizmasıdır ve $\beta ! \circ \eta$'nın bileşenleri $\beta \circ \eta_c$'dir. Demek ki @eq:kan-left, her kokoninin $\eta$ üzerinden tek bir $\beta$ ile çarpanlara ayrıldığını söyler; bu da bir kolimitin tanımıdır (@def:lim-limit). Dual akıl yürütme limitleri verir.
 :::
 
 @thm:kan-adjoint ile birlikte önerme, $\mathcal{C}$ biçimindeki bütün kolimitler ve limitler var olduğunda $\operatorname{colim} \dashv \Delta \dashv \lim$ olduğunu söyler. Bu, Kan'ın limitleri @exr:lim-kan alıştırmasındaki betimlemesidir. Üç biçim üç örnek verir.

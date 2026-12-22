@@ -21,7 +21,7 @@ $\mathcal{C}$ bir kategori olsun. $\mathcal{C}$'nin bir **sıfır nesnesi** (zer
 
 $X$ ve $Y$ belli olduğunda $0_{X, Y}$ yerine $0$ yazarız. İki sıfır nesnesi $0$ ve $0'$, ikisi de başlangıç nesnesi olduğundan, tek bir $u \colon 0 \to 0'$ izomorfizmasıyla izomorftur. $X \to 0' \to Y$ bileşkesi $X \to 0 \xrightarrow{u} 0' \to Y$'dir, çünkü $0'$'ne gelen ve $0'$'nden çıkan morfizmalar tektir. Bu da $X \to 0 \to Y$'dir, dolayısıyla sıfır morfizması sıfır nesnesinin seçimine bağlı değildir. $f \colon Y \to Z$ ve $g \colon W \to X$ morfizmaları için şunlar geçerlidir:
 $$ f \circ 0_{X, Y} = 0_{X, Z} , \qquad 0_{X, Y} \circ g = 0_{W, Y} . $$
-Gerçekten $f \circ 0_{X, Y}$, $X \to 0 \to Y \to Z$'dir ve $0 \to Y \to Z$, tek $0 \to Z$ morfizmasıdır. İkinci eşitlik bunun düalidir. Demek ki iki yandan herhangi birinde bir sıfır morfizması bulunan bir bileşke, bir sıfır morfizmasıdır.
+Gerçekten $f \circ 0_{X, Y}$, $X \to 0 \to Y \to Z$'dir ve $0 \to Y \to Z$, tek $0 \to Z$ morfizmasıdır. İkinci eşitlik bunun dualidir. Demek ki iki yandan herhangi birinde bir sıfır morfizması bulunan bir bileşke, bir sıfır morfizmasıdır.
 
 Üç örnek verelim.
 

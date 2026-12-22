@@ -40,7 +40,7 @@ Aynı okuma başka hedeflerle de işler.
 
 ## Kümelerin diyagramları
 
-$P$, bir kategori olarak görülen kısmi sıralı bir küme olsun. Bir $F \colon P \to \mathsf{Set}$ funktörü, her $p \in P$ için bir $F(p)$ kümesi verir ve $p \le q$ olduğunda bir $F(p) \to F(q)$ dönüşümü verir. Yasalar şunu söyler: $p \le p$ için dönüşüm birim dönüşümdür. $p \le r$ için dönüşüm, $p \le q$ ve $q \le r$ için dönüşümlerin bileşkesidir. Yani $F(p)$'den $F(r)$'ye giden dönüşüm yollarının hepsi aynıdır.
+$P$, bir kategori olarak görülen kısmi sıralı bir küme olsun. Bir $F \colon P \to \mathsf{Set}$ funktörü, her $p \in P$ için bir $F(p)$ kümesi verir ve $p \le q$ olduğunda bir $F(p) \to F(q)$ dönüşümü verir. Yasalar şunu söyler: $p \le p$ için dönüşüm birim dönüşümdür. $p \le r$ için dönüşüm, $p \le q$ ve $q \le r$ için dönüşümlerin bileşkesidir. Yani $F(p)$'den $F(r)$'ye giden dönüşüm yollarının hepsi aynı dönüşümü verir.
 
 ::: example ex:fnt-diagrams (Kısmi sıralı bir kümeden çıkan funktörler)
 1. Olağan sıralamasıyla $\mathbb{N}$ kısmi sıralı kümesi. Bir $\mathbb{N} \to \mathsf{Set}$ funktörü, kümelerden ve dönüşümlerden oluşan bir dizidir:

@@ -43,7 +43,7 @@ $X$ ve $Y$, sırasıyla $x_0$ ve $y_0$ noktalı uzaylar olsun. $X \sqcup Y$ üze
 :::
 
 ::: exercise exr:lim-colimits-construction {level=3}
-@thm:lim-products-equalizers teoreminin düalini ispatlayın: kümelerle indekslenen bütün ailelerin koçarpımlarına ve bütün koeşitleyicilere sahip bir kategori kotamdır. $\coprod_{u \colon i \to j} D(i) \to \coprod_i D(i)$ biçimindeki iki morfizmayı yazın ve bunların koeşitleyicisinin evrensel özelliğini kontrol edin. $\mathsf{Set}$ için sonucu @prop:lim-set ile karşılaştırın.
+@thm:lim-products-equalizers teoreminin dualini ispatlayın: kümelerle indekslenen bütün ailelerin koçarpımlarına ve bütün koeşitleyicilere sahip bir kategori kotamdır. $\coprod_{u \colon i \to j} D(i) \to \coprod_i D(i)$ biçimindeki iki morfizmayı yazın ve bunların koeşitleyicisinin evrensel özelliğini kontrol edin. $\mathsf{Set}$ için sonucu @prop:lim-set ile karşılaştırın.
 :::
 
 ::: exercise exr:lim-hom-colimits {level=3}
@@ -51,7 +51,7 @@ $\mathcal{C}$ yerel olarak küçük bir kategori, $X$ bir nesne ve $(S, s)$, $D 
 :::
 
 ::: exercise exr:lim-pushout-pasting {level=3}
-İleri itmeler için yapıştırma lemmasını, yani @prop:lim-pasting önermesinin düalini, ifade edin ve ispatlayın. $A \to B$, $A \to C$ ve $C \to E$ uzaylar arasında sürekli dönüşümler olsun. Lemmayı kullanarak, $B$'yi $C$'ye $A$ boyunca yapıştırıp sonucu $E$'ye $C$ boyunca yapıştırmanın, $B$'yi $E$'ye $A$ boyunca yapıştırmakla aynı uzayı verdiğini gösterin.
+İleri itmeler için yapıştırma lemmasını, yani @prop:lim-pasting önermesinin dualini, ifade edin ve ispatlayın. $A \to B$, $A \to C$ ve $C \to E$ uzaylar arasında sürekli dönüşümler olsun. Lemmayı kullanarak, $B$'yi $C$'ye $A$ boyunca yapıştırıp sonucu $E$'ye $C$ boyunca yapıştırmanın, $B$'yi $E$'ye $A$ boyunca yapıştırmakla aynı uzayı verdiğini gösterin.
 :::
 
 ::: exercise exr:lim-filtered-groups {level=3}
@@ -67,7 +67,7 @@ $\mathbb{F}_4$, $4$ elemanlı cisim olsun. Cisimler kategorisinde $\mathbb{F}_4$
 :::
 
 ::: exercise exr:lim-kan {level=4 source=kan1958}
-Kan limitleri, $T$ nesnesini sabit $\Delta T$ funktörüne gönderen $\Delta \colon \mathcal{C} \to [J, \mathcal{C}]$ köşegen funktörü aracılığıyla tanımladı.
+Kan limitleri, $T$ nesnesini sabit $\Delta T$ funktörüne gönderen $\Delta \colon \mathcal{C} \to [J, \mathcal{C}]$ köşegen funktörü aracılığıyla betimledi.
 
 1. $\Delta$'nın bir funktör olduğunu ve $D$ üzerinde tepe nesnesi $T$ olan konilerin $\Delta T \Rightarrow D$ doğal dönüşümleri olduğunu gösterin.
 2. $J$ biçimindeki her $D$ diyagramının bir limiti olduğunu varsayın. $D \mapsto \lim D$ atamasının bir $[J, \mathcal{C}] \to \mathcal{C}$ funktörüne genişlediğini ve $\operatorname{Hom}(T, \lim D) \cong \operatorname{Hom}(\Delta T, D)$ birebir örten fonksiyonunun hem $T$'de hem $D$'de doğal olduğunu gösterin.
@@ -89,7 +89,7 @@ $f, g \colon \{0, \dots, 4\} \to \{0, \dots, 7\}$ fonksiyonları $f = (0, 1, 2, 
 
 1. $f$ ile $g$'nin koeşitleyicisini elle bulun: sınıfları listeleyin. `Coequalizer(8, f, g)` komutunu çalıştırın ve `TestCoequalizerFiveToEight` testinin yaptığı gibi karşılaştırın.
 2. $A = \{0, 1\}$, $B = \{0\}$ ve $C = \{0, 1, 2\}$, $f = (0, 0)$ ve $g = (0, 2)$ olsun. $f$ ile $g$'nin ileri itmesini elle bulun ve `Pushout(1, 3, f, g)` ile karşılaştırın.
-3. Madde 1'deki $g$'yi, koeşitleyicinin tam $3$ sınıfı olacak biçimde değiştirin ve programla kontrol edin.
+3. Madde 1'deki $g$'yi, koeşitleyicinin tam olarak $3$ sınıfı olacak biçimde değiştirin ve programla kontrol edin.
 :::
 
 ::: exercise exr:lim-lean-terminal {level=2 lean=true}

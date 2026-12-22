@@ -3849,7 +3849,7 @@
   term:
     en: duality principle
     vi: nguyên lý đối ngẫu
-    tr: düalite ilkesi
+    tr: dualite ilkesi
   forms:
     en: [principle of duality, dual statement]
   home: F6/01-categories/06-cat-constructions
@@ -4107,7 +4107,7 @@
   term:
     en: dual equivalence
     vi: tương đương đối ngẫu
-    tr: düal denklik
+    tr: dual denklik
   forms:
     en: [dual equivalences, dually equivalent]
   home: F6/03-equivalences/06-eqv-duality

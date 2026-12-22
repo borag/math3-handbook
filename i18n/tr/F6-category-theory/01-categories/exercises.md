@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:cat-divisors-of-6 {level=1}
-$P = \{1, 2, 3, 6\}$ kümesi bölünebilirlik ile sıralanmış olsun. $P$'nin kategorisinin morfizmalarını sıralayın ve birim olmayan çiftler için bileşke tablosunu yazın. Çiziminde hangi kare değişmelidir ve neden değişmeli olmak zorundadır?
+$P = \{1, 2, 3, 6\}$ kümesi bölünebilirlik ile sıralanmış olsun. $P$'nin kategorisinin morfizmalarını listeleyin ve birim olmayan çiftler için bileşke tablosunu yazın. Çiziminde hangi kare değişmelidir ve neden değişmeli olmak zorundadır?
 :::
 
 ::: exercise exr:cat-n-plus-isos {level=1}
@@ -15,7 +15,7 @@ $\mathsf{B}(\mathbb{N}, +)$, $\mathsf{B}(\mathbb{Z}, +)$ ve $\mathsf{B}(\mathbb{
 :::
 
 ::: exercise exr:cat-two-objects {level=1}
-$a$ ve $b$ olmak üzere iki nesnesi olan ve $a$'dan $b$'ye ya da $b$'den $a$'ya hiç morfizması olmayan bütün kategorileri tanımlayın. Bunlardan hangileri grupoittir? Hangilerinin tam olarak iki morfizması vardır?
+$a$ ve $b$ olmak üzere iki nesnesi olan ve $a$'dan $b$'ye ya da $b$'den $a$'ya hiç morfizması olmayan bütün kategorileri betimleyin. Bunlardan hangileri grupoittir? Hangilerinin tam olarak iki morfizması vardır?
 :::
 
 ::: exercise exr:cat-opposite-poset {level=1}
@@ -81,7 +81,7 @@ Bu önerme, kitabın $g \circ f$ gösteriminde @def:cat-mono-epi içindeki iki s
 :::
 
 ::: exercise exr:cat-epi-dense {level=3}
-@prop:cat-epi-hausdorff önermesinin karşıtını ispatlayın: $\mathsf{Haus}$ içindeki bir $e \colon X \to Y$ epimorfizmasının görüntüsü yoğundur. (İpucu: $C$, $e(X)$'in kapanışı olsun. $Y$'nin iki kopyasını $C$ boyunca yapıştırın, sonucun $Z$ Hausdorff olduğunu gösterin ve $Y \to Z$ olan iki içerme dönüşümünü karşılaştırın.)
+@prop:cat-epi-hausdorff önermesinin karşıtını ispatlayın: $\mathsf{Haus}$ içindeki bir $e \colon X \to Y$ epimorfizmasının görüntüsü yoğundur. (İpucu: $C$, $e(X)$'in kapanışı olsun. $Y$'nin iki kopyasını $C$ boyunca yapıştırın, sonuç olan $Z$'nin Hausdorff olduğunu gösterin ve $Y \to Z$ olan iki içerme dönüşümünü karşılaştırın.)
 :::
 
 ::: exercise exr:cat-localization {level=3}
@@ -93,13 +93,13 @@ $X$ bir küme olsun.
 
 1. $\mathsf{Set}/X$ içinde $p \colon A \to X$'ten $q \colon B \to X$'e giden bir $f$ morfizmasının ancak ve ancak $f$ birebir örten ise $\mathsf{Set}/X$ içinde bir izomorfizma olduğunu gösterin.
 2. $p$ ve $q$'nun ancak ve ancak her $x \in X$ için $p^{-1}(x)$ ve $q^{-1}(x)$ liflerinin kardinalitesi aynı ise $\mathsf{Set}/X$ içinde izomorf nesneler olduğunu çıkarın.
-3. Nesneleri en çok $3$ elemanlı kümelerden gelen dönüşümler olan $\mathsf{Set}/\{0, 1\}$ tam alt kategorisinde kaç izomorf nesne sınıfı vardır?
+3. $\mathsf{Set}/\{0, 1\}$'in, nesneleri en çok $3$ elemanlı kümelerden gelen dönüşümler olan tam alt kategorisinde kaç izomorf nesne sınıfı vardır?
 :::
 
 ::: exercise exr:cat-linderholm {level=4 source=linderholm1970}
 Bu alıştırma @thm:cat-epi-grp teoremini adım adım işler.
 
-1. $H = S_3$ ve $K = A_3$ olsun. İspattaki $X$ kümesini sıralayın ve $h = (1\,2)$ için $g_1(h)$ ile $g_2(h)$'yi $X$'in permütasyonları olarak yazın. $g_1$ ile $g_2$'nin $A_3$ üzerinde aynı olduğunu kontrol edin.
+1. $H = S_3$ ve $K = A_3$ olsun. İspattaki $X$ kümesinin elemanlarını listeleyin ve $h = (1\,2)$ için $g_1(h)$ ile $g_2(h)$'yi $X$'in permütasyonları olarak yazın. $g_1$ ile $g_2$'nin $A_3$ üzerinde aynı olduğunu kontrol edin.
 2. $\mathsf{Ab}$ içinde bir epimorfizmanın örten olduğunu daha kısa bir ispatla gösterin: $H \to H/K$ bölüm dönüşümünü sıfır dönüşümüyle karşılaştırın. Bu ispat $\mathsf{Grp}$ içinde neden işlemez?
 3. @thm:cat-epi-grp ispatının sonlu grupların tam alt kategorisinde de işlediğini gösterin.
 :::
@@ -116,6 +116,6 @@ $\mathsf{hTop}_*$, nesneleri noktalı uzaylar ve morfizmaları noktalı dönüş
 
 - $\mathsf{B}(\mathbb{Z}/3)$ kategorisinde grubun elemanları oklar oldu ve nesne hiçbir bilgi taşımıyor. Bir arkadaşınızla $\mathsf{B}(\mathbb{Z}/3)$ ile $\mathbb{Z}/3$ grubunun aynı şey olup olmadığını ve neyin bir cevap sayılacağını tartışın.
 - $\mathbb{Z} \to \mathbb{Q}$ içerme dönüşümü halkaların bir epimorfizmasıdır. “Epimorfizma” bunun için kötü bir ad mı, yoksa örnek halkalar hakkında doğru bir şey mi söylüyor? Tartışmada $f(m/n) = f(m) f(n)^{-1}$ formülünü kullanın.
-- Düalite bir teoremin bedeline iki teorem ispatlar. A3 ya da G1'de doğru bir düali olan bir teorem ve düali yanlış olan bir teorem bulun, farkı açıklayın.
+- Dualite bir teoremin bedeline iki teorem ispatlar. A3 ya da G1'de doğru bir duali olan bir teorem ve duali yanlış olan bir teorem bulun, farkı açıklayın.
 - $12$'nin bölenlerinin kategorisini, bölünebilirliği bilen ama kategorileri bilmeyen birine öğretin. Hasse diyagramını çizmesine izin verin, sonra @fig:cat-divisors içindeki resmi göstermeden önce birim ve bileşkeler dahil bütün okları saymasını isteyin.
 - Küçük proje: `fincat` paketiyle her $n \le 200$ için $n$'nin bölenlerinin kategorisini kurun ve morfizma sayısını $\sum_{e \mid n} d(e)$ ile karşılaştırın; burada $d(e)$, $e$'nin bölen sayısıdır. Sonra bu sayı için $n$'nin asal çarpanlara ayırmasındaki üslere bağlı bir formül bulun.

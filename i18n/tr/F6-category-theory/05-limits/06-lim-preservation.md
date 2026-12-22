@@ -19,7 +19,7 @@ $F \colon \mathcal{C} \to \mathcal{E}$ bir funktör ve $D \colon J \to \mathcal{
 2. $D$ üzerindeki bir $(T, t)$ konisi, $(F(T), F t)$ konisi $F \circ D$'nin bir limiti olduğunda her zaman bir limit oluyorsa $F$, $D$'nin limitlerini yansıtır.
 3. $F$ bu limitleri yansıtıyorsa ve $F \circ D$'nin her $(M, q)$ limiti için $D$ üzerinde bir $(T, t)$ konisi ile $(F(T), F t)$'den $(M, q)$'ya bir koni izomorfizması varsa $F$, $D$'nin limitlerini yaratır. $F$ böyle her diyagramın limitlerini yaratıyorsa $F$'nin **limitleri yaratır** (creates limits) deriz.
 
-Kolimitleri korumak, yansıtmak ve yaratmak düal özelliklerdir.
+Kolimitleri korumak, yansıtmak ve yaratmak dual özelliklerdir.
 :::
 
 ::: lean def:lim-preserves
@@ -62,7 +62,7 @@ Bu birebir örten fonksiyon bir koni izomorfizmasıdır: $\operatorname{Hom}(X, 
 Teorem, bir limite giden bir morfizmanın, parçalara giden morfizmaların uyumlu bir ailesi olduğunu söyler. Üç durum tanıdıktır.
 
 1. Bir çarpıma giden bir morfizma, bir morfizma çiftidir: $\operatorname{Hom}(X, Y \times Z) \cong \operatorname{Hom}(X, Y) \times \operatorname{Hom}(X, Z)$.
-2. $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktörü $\operatorname{Hom}(\mathbb{Z}, -)$'ye izomorftur, çünkü bir $\mathbb{Z} \to G$ homomorfizması $1$'in görüntüsüyle belirlenir ve her görüntü mümkündür. Dolayısıyla $U$ limitleri korur. $\operatorname{Hom}(\mathbb{Z}[x], -)$'ye izomorf olan $\mathsf{Ring}$'den ve $\operatorname{Hom}(\{\ast\}, -)$'ye izomorf olan $\mathsf{Top}$'tan çıkan unutkan funktörler de limitleri korur. Limitleri koruyan bir funktöre izomorf olan bir funktör de limitleri korur, çünkü doğal izomorfizma bir koni izomorfizması verir.
+2. $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktörü $\operatorname{Hom}(\mathbb{Z}, -)$'ye izomorftur, çünkü bir $\mathbb{Z} \to G$ homomorfizması $1$'in görüntüsüyle belirlenir ve her görüntü mümkündür. Dolayısıyla $U$ limitleri korur. $\mathsf{Ring}$'den çıkan ve $\operatorname{Hom}(\mathbb{Z}[x], -)$'ye izomorf olan unutkan funktör ile $\mathsf{Top}$'tan çıkan ve $\operatorname{Hom}(\{\ast\}, -)$'ye izomorf olan unutkan funktör de limitleri korur. Limitleri koruyan bir funktöre izomorf olan bir funktör de limitleri korur, çünkü doğal izomorfizma bir koni izomorfizması verir.
 3. $\mathsf{Mod}_R$ içinde $R$'den çıkan bir homomorfizma, $1$'in görüntüsüdür. Dolayısıyla modüllerin bir çekirdeğinin, çarpımının ya da geri çekmesinin elemanları, $\mathsf{Set}$ içindeki aynı kurulumun elemanlarıdır.
 
 Kontravaryant hom-funktörü kolimitleri limitlere çevirir: $\operatorname{Hom}(\operatorname{colim} D, X) \cong \lim_i \operatorname{Hom}(D(i), X)$ (@exr:lim-hom-colimits). Bir $Y \sqcup Z$ koçarpımından çıkan bir morfizma, $Y$'den ve $Z$'den çıkan bir morfizma çiftidir ve bir koeşitleyiciden çıkan bir morfizma, iki görüntüde uyuşan bir morfizmadır.
@@ -98,7 +98,7 @@ $U \colon \mathsf{Top} \to \mathsf{Set}$ unutkan funktörü yeni bir biçimde da
 
 1. $\mathbb{R}_d$, ayrık topolojili $\mathbb{R}$ kümesi olsun. $\mathbb{R}_d \to \mathbb{R}$ birim fonksiyonu, tek nesnesi $\mathbb{R}$ ve onun birim morfizması olan diyagram üzerinde bir konidir. $\mathsf{Set}$ içindeki görüntüsü birebir örten bir fonksiyondur, dolayısıyla orada bir limittir. $\mathsf{Top}$ içinde bir limit değildir, çünkü $1_{\mathbb{R}}$ konisi onun üzerinden sürekli bir dönüşümle çarpanlanmaz.
 2. Ayrık topolojili $\mathbb{R}^2$ kümesi ve iki izdüşüm, $\mathbb{R}, \mathbb{R}$ çifti üzerinde bir konidir. Görüntüsü $\mathsf{Set}$ içinde bir çarpımdır. $\mathsf{Top}$ içinde bir çarpım değildir, çünkü çarpım topolojisi ayrık değildir.
-3. Düal olarak, aşikâr topolojiye giden $\mathbb{R} \to \mathbb{R}_i$ birim fonksiyonu, tek nesnesi $\mathbb{R}$ olan diyagram üzerinde bir kokonidir. $\mathsf{Set}$ içinde bir kolimittir, $\mathsf{Top}$ içinde değildir.
+3. Dual olarak, aşikâr topolojiye giden $\mathbb{R} \to \mathbb{R}_i$ birim fonksiyonu, tek nesnesi $\mathbb{R}$ olan diyagram üzerinde bir kokonidir. $\mathsf{Set}$ içinde bir kolimittir, $\mathsf{Top}$ içinde değildir.
 
 Dolayısıyla $U$ ne limitleri ne de kolimitleri yaratır. Bir uzay konisi yalnızca tepe nesnesi doğru topolojiye sahip olduğunda bir limittir ve kümeler topolojiyi görmez.
 
@@ -125,7 +125,7 @@ $$ p_{i, Y} \circ L(f) \circ m_X = D(i)(f) \circ t_{i, X} = t_{i, Y} \circ T(f) 
 ::: lean thm:lim-pointwise
 :::
 
-Düal önerme kolimitleri her nesnede hesaplar, dolayısıyla $[\mathcal{C}, \mathsf{Set}]$ hem tam hem kotamdır. Üç örnek aşağıdadır.
+Dual önerme kolimitleri her nesnede hesaplar, dolayısıyla $[\mathcal{C}, \mathsf{Set}]$ hem tam hem kotamdır. Üç örnek aşağıdadır.
 
 1. *Etkiler.* $G$-kümeleri, $\mathsf{B}G \to \mathsf{Set}$ funktörleridir. İki $G$-kümesi $X$ ve $Y$'nin çarpımı, $g \cdot (x, y) = (g \cdot x, g \cdot y)$ ile $X \times Y$'dir. Koçarpım ayrık birleşimdir ve $G$ her parçaya etki eder.
 2. *Oklar.* $\mathsf{2} \to \mathsf{Set}$ funktörleri, $f \colon A \to B$ fonksiyonlarıdır. $f$ ile $f' \colon A' \to B'$ fonksiyonunun çarpımı $f \times f' \colon A \times A' \to B \times B'$ fonksiyonudur.

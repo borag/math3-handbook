@@ -47,7 +47,7 @@ $H \colon \mathsf{Grp} \to \mathsf{Set}$, $G$ grubunu $ab = ba$ olan $(a, b)$ el
 :::
 
 ::: exercise exr:aft-weakly-terminal {level=3}
-@thm:aft-initial teoreminin düalini yazın ve ispatlayın: zayıf son nesneler kümesi olan kotam bir kategorinin bir son nesnesi vardır. @thm:aft-general teoreminin sağ eşlenikler için düalini yazın. Bunu kullanarak $\mathsf{Top} \to \mathsf{Set}$ unutkan funktörünün bir sağ eşleniği olduğunu gösterin ve bu eşleniği belirleyin.
+@thm:aft-initial teoreminin dualini yazın ve ispatlayın: zayıf son nesneler kümesi olan kotam bir kategorinin bir son nesnesi vardır. @thm:aft-general teoreminin sağ eşlenikler için dualini yazın. Bunu kullanarak $\mathsf{Top} \to \mathsf{Set}$ unutkan funktörünün bir sağ eşleniği olduğunu gösterin ve bu eşleniği belirleyin.
 :::
 
 ::: exercise exr:aft-small-cocomplete {level=3}

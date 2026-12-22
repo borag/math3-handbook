@@ -34,7 +34,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cat-mono-epi
-1. İnce bir kategoride her morfizma monomorfizma ve epimorfizmadır, bu yüzden $2 \to 4$ ikisidir. Parçalanmaz: bir retraksiyon ya da kesit $4 \to 2$ morfizması olurdu ve $4$, $2$'yi bölmez.
+1. İnce bir kategoride her morfizma monomorfizma ve epimorfizmadır, bu yüzden $2 \to 4$ hem monomorfizma hem epimorfizmadır. Parçalanmaz: bir retraksiyon ya da kesit $4 \to 2$ morfizması olurdu ve $4$, $2$'yi bölmez.
 2. Evet. @thm:cat-epi-ring ispatı işler: $\mathbb{Z}[\tfrac12]$'den çıkan bir $f$ halka homomorfizması için $f(1/2^k) = f(2)^{-k}$ olur, yani $f$, $\mathbb{Z}$ üzerindeki değerleriyle belirlenir.
 3. $\varnothing \to \{0\}$ içerme dönüşümü.
 :::
@@ -64,11 +64,11 @@ $\mathsf{B}M$'nin bir izomorfizması, $M$'nin tersinir bir elemanıdır. $(\math
 :::
 
 ::: solution exr:cat-two-objects
-Tek bileşkeler $\mathcal{C}(a, a)$ içinde ve $\mathcal{C}(b, b)$ içindedir ve her biri bileşke altında bir monoiddir. Tersine, iki monoid $M$ ve $N$, $\mathcal{C}(a, a) = M$ ve $\mathcal{C}(b, b) = N$ olan böyle bir kategori verir. Yani bu kategoriler monoid çiftleridir; her biri $\mathsf{B}M$ ve $\mathsf{B}N$ olarak yan yana çizilir. Bunlardan biri ancak ve ancak $M$ ve $N$ grup ise bir grupoittir. Ancak ve ancak $M$ ve $N$ aşikâr ise tam iki morfizması vardır ve o zaman $\{a, b\}$ üzerindeki ayrık kategoridir.
+Tek bileşkeler $\mathcal{C}(a, a)$ içinde ve $\mathcal{C}(b, b)$ içindedir ve her biri bileşke altında bir monoiddir. Tersine, iki monoid $M$ ve $N$, $\mathcal{C}(a, a) = M$ ve $\mathcal{C}(b, b) = N$ olan böyle bir kategori verir. Yani bu kategoriler monoid ikilileridir; her biri $\mathsf{B}M$ ve $\mathsf{B}N$ olarak yan yana çizilir. Bunlardan biri ancak ve ancak $M$ ve $N$ grup ise bir grupoittir. Ancak ve ancak $M$ ve $N$ aşikâr ise tam iki morfizması vardır ve o zaman $\{a, b\}$ üzerindeki ayrık kategoridir.
 :::
 
 ::: solution exr:cat-opposite-poset
-Karşıt kategorinin nesneleri aynıdır ve karşıt kategorinin bir $x \to y$ morfizması, $P$'nin bir $y \to x$ morfizmasıdır. Böyle bir morfizma ancak ve ancak $y \le x$, yani $x \ge y$ ise vardır. İki kategori de incedir, bu yüzden bileşkeler ve birimler örtüşür. $\mathsf{2}$'nin karşıt kategorisi, $1 < 0$ sıralamasının kategorisidir; bu, nesne adları değiştirilmiş olarak $\mathsf{2}$ ile aynı şekle sahiptir.
+Karşıt kategorinin nesneleri aynıdır ve karşıt kategorinin bir $x \to y$ morfizması, $P$'nin bir $y \to x$ morfizmasıdır. Böyle bir morfizma ancak ve ancak $y \le x$, yani $x \ge y$ ise vardır. İki kategori de incedir, bu yüzden bileşkeler ve birimler örtüşür. $\mathsf{2}$'nin karşıt kategorisi, $1 < 0$ sıralamasının kategorisidir; bu, nesnelerin adları yer değiştirmiş olarak $\mathsf{2}$ ile aynı şekle sahiptir.
 :::
 
 ::: solution exr:cat-one-sided-identity
@@ -80,7 +80,7 @@ $g = g \circ 1_Y = g \circ (f \circ h) = (g \circ f) \circ h = 1_X \circ h = h$.
 :::
 
 ::: solution exr:cat-mono-ring
-$m \colon A \to B$ birebir ise ve $m \circ g = m \circ h$ ise, her $w$ için $g(w) = h(w)$ olur, yani $g = h$. Tersine, $m$ bir monomorfizma olsun ve $A$ içinde $a \neq a'$ olsun. Polinom halkasının evrensel özelliğine (A4, @prop:pring-universal) göre $g(t) = a$ ve $h(t) = a'$ olan $g, h \colon \mathbb{Z}[t] \to A$ halka homomorfizmaları vardır ve $g \neq h$. $m(a) = m(a')$ olsaydı, $m \circ g$ ve $m \circ h$, $t$'yi aynı elemana gönderen $\mathbb{Z}[t] \to B$ halka homomorfizmaları olurdu. Aynı özelliğin teklik kısmına göre bunlar eşittir ve $m$ bir monomorfizma olduğundan $g = h$ olur, bu yanlıştır. Demek ki $m(a) \neq m(a')$. İspat, $\mathbb{Z}[t]$ üzerinden çıkan bir halka homomorfizmasının $t$'nin görüntüsüyle belirlendiğini ve her görüntünün ortaya çıkabileceğini kullanır. Bu, $A$ değişmeli olmadığında da geçerlidir, çünkü tam sayılar her elemanla değişir.
+$m \colon A \to B$ birebir ise ve $m \circ g = m \circ h$ ise, her $w$ için $g(w) = h(w)$ olur, yani $g = h$. Tersine, $m$ bir monomorfizma olsun ve $A$ içinde $a \neq a'$ olsun. Polinom halkasının evrensel özelliğine (A4, @prop:pring-universal) göre $g(t) = a$ ve $h(t) = a'$ olan $g, h \colon \mathbb{Z}[t] \to A$ halka homomorfizmaları vardır ve $g \neq h$. $m(a) = m(a')$ olsaydı, $m \circ g$ ve $m \circ h$, $t$'yi aynı elemana gönderen $\mathbb{Z}[t] \to B$ halka homomorfizmaları olurdu. Aynı özelliğin teklik kısmına göre bunlar eşittir ve $m$ bir monomorfizma olduğundan $g = h$ olur, bu yanlıştır. Demek ki $m(a) \neq m(a')$. İspat, $\mathbb{Z}[t]$'den çıkan bir halka homomorfizmasının $t$'nin görüntüsüyle belirlendiğini ve her görüntünün ortaya çıkabileceğini kullanır. Bu, $A$ değişmeli olmadığında da geçerlidir, çünkü tam sayılar her elemanla değişmelidir.
 :::
 
 ::: solution exr:cat-epi-set
@@ -106,7 +106,7 @@ Tersinir elemanların grubunu $G$ ile gösterin.
 
 1. $G$'nin $3$ elemanı vardır: $\mathbb{Z}/3$ grubu.
 2. $G = \{1, a\}$ ve $a^2 = 1$ olur, $b$ tersinir değildir. O zaman $ab$ ve $ba$ tersinir değildir, yani $b$'ye eşittir ve $b^2 = b$. Bu, bir sıfır $b$ eklenmiş $\mathbb{Z}/2$'dir.
-3. $G = \{1\}$ olur ve $\{a, b\}$ çarpım altında kapalıdır. O zaman $\{a, b\}$, mertebesi $2$ olan bir yarı gruptur. İzomorfizma farkıyla bunlardan beş tane vardır ve her biri $1$ eklenerek bir monoid verir. Bunlar şunlardır: $\mathbb{Z}/2$ grubu (kendi biriminiyle, $1$ ile değil); $a^2 = a$, $b^2 = b$ ve $ab = ba = b$ olan zincir; $xy = x$ çarpımları; $xy = y$ çarpımları; ve $a^2 = ab = ba = b^2 = b$ olan sıfır yarı grubu.
+3. $G = \{1\}$ olur ve $\{a, b\}$ çarpım altında kapalıdır. O zaman $\{a, b\}$, mertebesi $2$ olan bir yarı gruptur. İzomorfizma farkıyla bunlardan beş tane vardır ve her biri $1$ eklenerek bir monoid verir. Bunlar şunlardır: $\mathbb{Z}/2$ grubu (kendi birimiyle, $1$ ile değil); $a^2 = a$, $b^2 = b$ ve $ab = ba = b$ olan zincir; $xy = x$ çarpımları; $xy = y$ çarpımları; ve $a^2 = ab = ba = b^2 = b$ olan sıfır yarı grubu.
 
 Durum 2 ve 3'te $ab = 1$ olamaz, çünkü o zaman $a$ tersinir olurdu: sonlu bir monoidde tek yanlı tersi olan bir eleman tersinirdir. $G = \{1, a\}$ olan durum 2'de $b^2$ çarpımı $1$ ya da $a$ olamaz. Bu, $1 + 1 + 5 = 7$ monoid verir; `Monoids(3)` bu sayıyı bulur. $xy = x$ ve $xy = y$ yarı grupları, her biri ötekinin karşıtı olsa da izomorf değildir. `Monoids(4)`, mertebesi $4$ olan $35$ monoid bulur.
 :::
@@ -151,7 +151,7 @@ Dönüşüm birebirdir, çünkü kesirler cisminde $a/1 = 0$ yalnızca $a = 0$ o
 :::
 
 ::: solution exr:cat-linderholm
-1. $K = A_3$'ün $K$ ve $(1\,2)K$ olmak üzere iki yan kümesi vardır, yani $X = \{K, (1\,2)K, \infty\}$. $h = (1\,2)$ için $g_1(h)$, $K$ ile $(1\,2)K$'yi yer değiştirir ve $\infty$'u sabit tutar. $\sigma$, $K$ ile $\infty$'un yer değiştirmesi olsun; $g_2(h) = \sigma g_1(h) \sigma^{-1}$, $\infty$ ile $(1\,2)K$'yi yer değiştirir ve $K$'yi sabit tutar. $k \in A_3$ için $g_1(k)$ üç noktayı da sabit tutar, çünkü $A_3$ normaldir, ve $g_2(k)$ de öyle.
+1. $K = A_3$'ün $K$ ve $(1\,2)K$ olmak üzere iki yan kümesi vardır, yani $X = \{K, (1\,2)K, \infty\}$. $h = (1\,2)$ için $g_1(h)$, $K$ ile $(1\,2)K$'nin yerlerini değiştirir ve $\infty$'u sabit tutar. $\sigma$, $K$ ile $\infty$'un yer değiştirmesi olsun; $g_2(h) = \sigma g_1(h) \sigma^{-1}$, $\infty$ ile $(1\,2)K$'nin yerlerini değiştirir ve $K$'yi sabit tutar. $k \in A_3$ için $g_1(k)$ üç noktayı da sabit tutar, çünkü $A_3$ normaldir, ve $g_2(k)$ de öyle.
 2. $\mathsf{Ab}$ içinde her alt grup $K$ normaldir, bu yüzden $H/K$ bir gruptur ve $q$ bölüm dönüşümü ile $0 \colon H \to H/K$ sıfır dönüşümü $K = f(G)$ üzerinde sıfırdır. Yani $q \circ f = 0 \circ f$. $f$ bir epimorfizma ise $q = 0$, dolayısıyla $H/K = 0$ ve $K = H$. $\mathsf{Grp}$ içinde $f$'nin görüntüsü normal olmak zorunda değildir ve o zaman $H/K$ bir grup değildir. Onun yerine $X$'in permütasyon grubu kullanılır.
 3. $H$ sonluysa $X$ sonludur, bu yüzden $\operatorname{Sym}(X)$ sonlu bir gruptur. Dolayısıyla $g_1$ ve $g_2$ morfizmaları sonlu grupların alt kategorisinde yer alır ve ispat orada da işler.
 :::
@@ -159,5 +159,5 @@ Dönüşüm birebirdir, çünkü kesirler cisminde $a/1 = 0$ yalnızca $a = 0$ o
 ::: solution exr:cat-freyd-outline
 1. Yapılı her kümeyi alttaki kümesine, her morfizmayı da alttaki dönüşümüne gönderin. Aynı uçlara sahip farklı morfizmalar farklı dönüşümlerdir.
 2. $\mathcal{C}$ küçük olsun. $X$'i, hedefi $X$ olan bütün morfizmaların $U(X)$ kümesine, $f \colon X \to Y$ morfizmasını da $U(X) \to U(Y)$, $a \mapsto f \circ a$ fonksiyonuna gönderin. Bu, aksiyomlar gereğince bileşkeleri ve birimleri korur. $f \neq f'$ ise $f \circ 1_X \neq f' \circ 1_X$, yani iki fonksiyon $1_X$'te farklıdır.
-3. Bir $f \colon X \to Y$ morfizması için, $f \circ a = f \circ b$ olan $a, b \colon W \to X$ çiftlerinin sınıfına $f$'nin *genelleştirilmiş çekirdeği* deyin. Somut bir kategoride bu sınıf, $X$'in gönderildiği küme üzerindeki “$f$ altında aynı görüntü” denklik bağıntısıyla belirlenir. Dolayısıyla $X$'ten çıkan morfizmaların genelleştirilmiş çekirdekleri bir küme oluşturur. Freyd, $\mathsf{hTop}_*$ içinde, $X$'ten çıkan morfizmaların bir öz sınıf kadar farklı genelleştirilmiş çekirdeğe sahip olduğu bir $X$ nesnesi kurar. Bu yüzden $\mathsf{Set}$'e giden sadık bir funktör yoktur. Madde 2, büyüklüğün neden önemli olduğunu gösterir: sav $\mathsf{hTop}_*$'ın büyük olduğunu kullanmak zorundadır.
+3. Bir $f \colon X \to Y$ morfizması için, $f \circ a = f \circ b$ olan $a, b \colon W \to X$ ikililerinin sınıfına $f$'nin *genelleştirilmiş çekirdeği* deyin. Somut bir kategoride bu sınıf, $X$'in gönderildiği küme üzerindeki “$f$ altında aynı görüntü” denklik bağıntısıyla belirlenir. Dolayısıyla $X$'ten çıkan morfizmaların genelleştirilmiş çekirdekleri bir küme oluşturur. Freyd, $\mathsf{hTop}_*$ içinde, $X$'ten çıkan morfizmaların bir öz sınıf kadar farklı genelleştirilmiş çekirdeğe sahip olduğu bir $X$ nesnesi kurar. Bu yüzden $\mathsf{Set}$'e giden sadık bir funktör yoktur. Madde 2, büyüklüğün neden önemli olduğunu gösterir: sav $\mathsf{hTop}_*$'ın büyük olduğunu kullanmak zorundadır.
 :::

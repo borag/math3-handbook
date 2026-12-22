@@ -49,7 +49,7 @@ Sonlu çarpımları olan bir $\mathcal{C}$ kategorisinde, her $A$ nesnesi için 
 $$ \operatorname{ev} \circ (\hat{f} \times 1_A) = f . $$ {#eq:mcc-transpose}
 :::
 
-Açık biçim, eşlenikliğin evrensel ok biçiminin (@thm:adj-universal-arrows) düalidir. Demek ki Kartezyen kapalı bir kategori, tensör çarpımı çarpım olan kapalı bir monoidal kategoridir.
+Açık biçim, eşlenikliğin evrensel ok biçiminin (@thm:adj-universal-arrows) dualidir. Demek ki Kartezyen kapalı bir kategori, tensör çarpımı çarpım olan kapalı bir monoidal kategoridir.
 
 ::: theorem thm:mcc-set-ccc (Kümeler Kartezyen kapalıdır)
 $\mathsf{Set}$ kategorisi Kartezyen kapalıdır; $B^A$, bütün $A \to B$ fonksiyonlarının kümesidir ve $\operatorname{ev}(g, a) = g(a)$'dır.

@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Kategoriler üzerine ilk makale, 1945'te Eilenberg ve Mac Lane tarafından yazılmıştı ve @def:eqv-isomorphism içindeki kategorilerin izomorfizmasını zaten içeriyordu [@eilenbergmaclane1945]. Bir uzay ile onun ikinci duali gibi doğal izomorfizma örnekleri, @sec:eqv-duality içindeki düalitelere sözcüğü anmadan yer veriyordu. Yalnızca doğal izomorfizma farkıyla ters olan funktörlerle tanımlanan denklik kavramı, homolojik cebirin ve demetlerin kategorileri geliştikçe izleyen yıllarda kullanılmaya başlandı. Mac Lane'in kitabı [@maclane1998], @thm:eqv-criterion ölçütünü ve iskeletleri bugünkü biçimleriyle verir.
+Kategoriler üzerine ilk makale, 1945'te Eilenberg ve Mac Lane tarafından yazılmıştı ve @def:eqv-isomorphism içindeki kategorilerin izomorfizmasını zaten içeriyordu [@eilenbergmaclane1945]. Bir uzay ile onun ikinci duali gibi doğal izomorfizma örnekleri, @sec:eqv-duality içindeki dualitelere sözcüğü anmadan yer veriyordu. Yalnızca doğal izomorfizma farkıyla ters olan funktörlerle tanımlanan denklik kavramı, homolojik cebirin ve demetlerin kategorileri geliştikçe izleyen yıllarda kullanılmaya başlandı. Mac Lane'in kitabı [@maclane1998], @thm:eqv-criterion ölçütünü ve iskeletleri bugünkü biçimleriyle verir.
 
-Düaliteler kategorilerden daha eskidir. Stone 1936'da her Boole cebirinin bir küme cebiri olduğunu ispatladı ve Boole cebirlerini, @exr:eqv-stone içindeki gibi, halkalar olarak inceledi [@stone1936]. 1937'de temsilin uzaylarını, yani kapalı ve açık kümelerden oluşan bir tabana sahip kompakt Hausdorff uzaylarını betimledi [@stone1937]. Gelfand'ın fonksiyon cebirleri için düalitesi ve Pontryagin'in değişmeli gruplar için düalitesi aynı yıllarda ortaya çıktı. Bu bölümün diliyle bu sonuçların her biri bir düal denkliktir. Morita 1958'de, @exr:eqv-morita içindeki gibi, iki halkanın izomorf olmadan denk modül kategorilerine sahip olabileceğini gösterdi.
+Dualiteler kategorilerden daha eskidir. Stone 1936'da her Boole cebirinin bir küme cebiri olduğunu ispatladı ve Boole cebirlerini, @exr:eqv-stone içindeki gibi, halkalar olarak inceledi [@stone1936]. 1937'de temsilin uzaylarını, yani hem kapalı hem açık kümelerden oluşan bir tabana sahip kompakt Hausdorff uzaylarını betimledi [@stone1937]. Gelfand'ın fonksiyon cebirleri için dualitesi ve Pontryagin'in değişmeli gruplar için dualitesi aynı yıllarda ortaya çıktı. Bu bölümün diliyle bu sonuçların her biri bir dual denkliktir. Morita 1958'de, @exr:eqv-morita içindeki gibi, iki halkanın izomorf olmadan denk modül kategorilerine sahip olabileceğini gösterdi.
 
 ## Buradan nereye
 
@@ -22,4 +22,4 @@ Mathlib'de [@mathlib2026] bir denklik, `C ≌ D` biçiminde yazılan `CategoryTh
 
 ## Başka kitaplar
 
-[@maclane1998, Bölüm IV.4] denklikleri tanımlar, ölçütü ispatlar ve iskeletleri tartışır. [@riehl2016, Bölüm 1] denklikleri, aralarında matrisler ile uzayların denkliğinin de bulunduğu birçok örnekle ele alır. [@leinster2014, Bölüm 1] alıştırmalı temel bir anlatıma sahiptir. [@andersonfuller1992], @exr:eqv-morita içindeki Morita teorisi için standart kaynaktır.
+[@maclane1998, Kısım IV.4] denklikleri tanımlar, ölçütü ispatlar ve iskeletleri tartışır. [@riehl2016, Bölüm 1] denklikleri, aralarında matrisler ile uzayların denkliğinin de bulunduğu birçok örnekle ele alır. [@leinster2014, Bölüm 1] alıştırmalı temel bir anlatıma sahiptir. [@andersonfuller1992], @exr:eqv-morita içindeki Morita teorisi için standart kaynaktır.

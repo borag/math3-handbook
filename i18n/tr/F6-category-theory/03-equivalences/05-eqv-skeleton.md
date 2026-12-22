@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Önceki kısımdaki örnekler, bir kategorinin yerine, izomorf nesnelerin her sınıfından bir nesne içeren daha küçük bir kategori koydu. Bu, her kategori için işe yarar.
+Önceki kısımdaki örnekler, bir kategorinin yerine, izomorf nesnelerin her sınıfından tek bir nesne içeren daha küçük bir kategori koydu. Bu, her kategori için işe yarar.
 
 ## İskeletsel kategoriler ve iskeletler
 
@@ -20,8 +20,8 @@ Herhangi iki izomorf nesnesi eşit olan bir kategoriye **iskeletsel kategori** (
 Yani bir iskelet, $\mathcal{C}$'nin izomorf nesnelerinin her sınıfından tek bir nesne içerir ve $\mathcal{C}$'nin bu nesneler arasındaki bütün morfizmalarını içerir.
 
 ::: example ex:eqv-skeletons (İskeletler)
-1. *Kümeler.* $n \ge 0$ için $\{0, 1, \dots, n - 1\}$ kümeleri üzerindeki $\mathsf{FinSet}$'in tam alt kategorisi bir iskelettir. İki sonlu küme, ancak ve ancak aynı sayıda elemana sahip olduklarında izomorftur.
-2. *Uzaylar.* $K^n$ uzayları üzerindeki $\mathsf{FinVect}_K$'nin tam alt kategorisi, boyuta göre bir iskelettir. @thm:eqv-mat-vect içindeki $M$ funktörü, $\mathrm{Mat}_K$'nin nesnelerinden bu kategoriye birebir örten bir fonksiyondur ve tam sadıktır. Bu yüzden bu iskelet, @prop:eqv-iso-bijective gereğince $\mathrm{Mat}_K$'ye izomorftur.
+1. *Kümeler.* $\mathsf{FinSet}$'in, $n \ge 0$ için $\{0, 1, \dots, n - 1\}$ kümeleri üzerindeki tam alt kategorisi bir iskelettir. İki sonlu küme, ancak ve ancak aynı sayıda elemana sahip olduklarında izomorftur.
+2. *Uzaylar.* $\mathsf{FinVect}_K$'nin $K^n$ uzayları üzerindeki tam alt kategorisi, boyut sayesinde bir iskelettir. @thm:eqv-mat-vect içindeki $M$ funktörü, $\mathrm{Mat}_K$'nin nesnelerinden bu alt kategorinin nesnelerine birebir örten bir fonksiyondur ve tam sadıktır. Bu yüzden bu iskelet, @prop:eqv-iso-bijective gereğince $\mathrm{Mat}_K$'ye izomorftur.
 3. *Sıralamalar.* Bir kısmi sıralama, @prop:cat-poset-iso gereğince iskeletseldir. Bir $P$ ön sıralaması için, sınıfların bir temsilciler kümesi, $P$'nin sıralamasıyla birlikte bir iskelettir ve @ex:eqv-preorder içindeki $P/{\sim}$ kısmi sıralı kümesine izomorftur.
 4. *Grupoitler.* $\mathcal{B}_n$'nin tek $[n]$ kümesi üzerindeki tam alt kategorisi, $\mathcal{B}_n$'nin bir iskeletidir. Bu, $\mathsf{B}S_n$ kategorisidir.
 :::
@@ -49,7 +49,7 @@ Aynı sav genel bir olguyu ispatlar: iki iskeletsel kategori arasındaki bir den
 Sonlu kümelerin en çok üç elemanlı kümeler için çizilmiş bir iskeleti. Solda: eleman sayılarına göre gruplanmış bazı sonlu kümeler. Sağda: her $n$ için bir $\{0, \dots, n - 1\}$ kümesi içeren ve $m$'den $n$'ye giden dönüşümlerin sayısı olan $n^m$ ile etiketlenmiş iskelet. Program, $n \le 4$ için $\{0, \dots, n - 1\}$ kümeleri arasındaki bütün dönüşümleri kurar, $m$'den $n$'ye $n^m$ tane ve toplam $499$ tane olduğunu kontrol eder ve bu kümelerden hiçbir ikisinin izomorf olmadığını kontrol eder.
 :::
 
-Bir iskelet kategoriden küçüktür ve çoğu zaman çok daha küçüktür. $\mathsf{FinSet}$'in nesneleri bir öz sınıf oluşturur, iskeletinin ise her doğal sayı için bir nesnesi vardır. İskelet sayma işini de mümkün kılar. $\mathsf{FinSet}$'in iskeletinde $m$'den $n$'ye $n^m$ morfizma vardır. Boş dönüşüm için $0^0 = 1$ alınır.
+Bir iskelet kategoriden küçüktür ve çoğu zaman çok daha küçüktür. $\mathsf{FinSet}$'in nesneleri bir öz sınıf oluşturur, iskeletinin ise her doğal sayı için tek bir nesnesi vardır. İskelet sayma işini de mümkün kılar. $\mathsf{FinSet}$'in iskeletinde $m$'den $n$'ye $n^m$ morfizma vardır. Boş dönüşüm için $0^0 = 1$ alınır.
 
 İskeletin bir bedeli vardır. Her sınıfta bir seçim gerekir ve bu seçim doğal değildir. Küçük bir kategori için bu, seçim aksiyomudur. Mathlib'de `Skeleton` nesneleri, izomorf nesnelerin sınıflarıdır ve `Quotient.out` morfizmalar için her sınıftan bir üye seçer. Bir ön sıralama için `ThinSkeleton`, sınıfların kısmi sıralı kümesidir ve seçim gerektirmez.
 

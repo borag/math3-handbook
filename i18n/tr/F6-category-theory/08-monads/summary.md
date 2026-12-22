@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-- $\mathsf{Set}$ üzerindeki liste, belki, kuvvet kümesi ve etki monadlarının her birinin, bir birim yasasını ve bir birleşme yasasını sağlayan bir $\eta$ birimi ve bir $\mu$ çarpması vardır (@sec:mnd-examples, @def:mnd-monad). Komonad bunun düalidir.
+- $\mathsf{Set}$ üzerindeki liste, belki, kuvvet kümesi ve etki monadlarının her birinin, bir birim yasasını ve bir birleşme yasasını sağlayan bir $\eta$ birimi ve bir $\mu$ çarpması vardır (@sec:mnd-examples, @def:mnd-monad). Komonad bunun dualidir.
 - Bir kısmi sıralı küme üzerinde bir monad bir kapanış operatörüdür, dolayısıyla bir uzayın Kuratowski kapanışı bir monaddır (@prop:mnd-closure-operator). Her $F \dashv G$ eşlenikliği $G F$ monadını ve $F G$ komonadını verir (@thm:mnd-from-adjunction).
 - $T$'nin bir cebiri, $a \circ \eta = 1$ ve $a \circ \mu = a \circ T(a)$ olan bir $a \colon T(X) \to X$ dönüşümüdür (@def:mnd-algebra). Liste cebirleri monoidlerdir (@thm:mnd-list-monoids), kuvvet kümesi cebirleri tam kafeslerdir (@prop:mnd-power-set-algebras).
 - Kleisli kategorisinin morfizmaları $X \to T(Y)$ morfizmalarıdır (@def:mnd-kleisli). Belki monadı için bu, kısmi fonksiyonların kategorisidir (@prop:mnd-maybe-partial), kuvvet kümesi monadı için bağıntıların kategorisidir.

@@ -1,5 +1,5 @@
 ---
-title: Izomorfizmalar ve grupoitler
+title: İzomorfizmalar ve grupoitler
 source: content/F6-category-theory/01-categories/04-cat-isomorphisms.md
 source_hash: "c24b22d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12

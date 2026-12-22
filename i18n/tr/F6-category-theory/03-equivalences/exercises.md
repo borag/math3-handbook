@@ -77,7 +77,7 @@ $F \colon \mathcal{C} \to \mathcal{D}$ bir funktör olsun; $G$ ve $G'$ ikisi de 
 ::: exercise exr:eqv-groupoid-connected {level=3}
 $\mathcal{G}$ bir grupoit olsun. İzomorf nesnelerin her $c$ sınıfı için sınıfın içinden bir $X_c$ nesnesi seçin ve $G_c$, $X_c$'nin otomorfizmalarının grubu olsun.
 
-1. $\mathcal{G}$'nin, her $c$ sınıfı için bir nesnesi olan, $c$'den $c$'ye morfizmaları $G_c$'nin elemanları olan ve farklı nesneler arasında morfizması olmayan kategoriye denk olduğunu gösterin.
+1. $\mathcal{G}$'nin, her $c$ sınıfı için tek bir nesnesi olan, $c$'den $c$'ye morfizmaları $G_c$'nin elemanları olan ve farklı nesneler arasında morfizması olmayan kategoriye denk olduğunu gösterin.
 2. Buradan, iki grupoidin ancak ve ancak sınıfları arasında izomorf grupları eşleştiren birebir örten bir fonksiyon varsa denk olduğunu çıkarın.
 :::
 
@@ -95,7 +95,7 @@ $R$ bir halka, $n \ge 1$ ve $S = M_n(R)$, $R$ üzerinde $n \times n$ matrislerin
 
 1. $R$ üzerinde bir $M$ modülü için, $M^n$ sütunlarının bir matrisle bir sütunun çarpımıyla $S$ üzerinde bir modül oluşturduğunu gösterin. $M \mapsto M^n$ kuralının bir $\mathsf{Mod}_R \to \mathsf{Mod}_S$ funktörü olduğunu gösterin.
 2. $S$ üzerinde bir $N$ modülü için, $e_{11} N$ kümesinin, $r$ elemanı $r e_{11}$ matrisi olarak etki edecek biçimde $R$ üzerinde bir modül olduğunu gösterin. $N \mapsto e_{11} N$ kuralının bir $\mathsf{Mod}_S \to \mathsf{Mod}_R$ funktörü olduğunu gösterin.
-3. $e_{11}(M^n) \cong M$ ve $N \cong (e_{11} N)^n$ olduğunu, $u \mapsto (e_{11} u, e_{12} u, \dots, e_{1n} u)$ ile ve doğal olarak gösterin. Buradan $\mathsf{Mod}_R \simeq \mathsf{Mod}_S$ olduğunu çıkarın.
+3. $e_{11}(M^n) \cong M$ olduğunu ve $u \mapsto (e_{11} u, e_{12} u, \dots, e_{1n} u)$ ile $N \cong (e_{11} N)^n$ olduğunu gösterin; bu izomorfizmaların doğal olduğunu da gösterin. Buradan $\mathsf{Mod}_R \simeq \mathsf{Mod}_S$ olduğunu çıkarın.
 4. $R = K$ bir cisim ve $n = 2$ olsun. Modül kategorileri denk olduğu hâlde $K$ ve $M_2(K)$ halkalarının izomorf olmadığını gösterin.
 :::
 
@@ -128,7 +128,7 @@ Mathlib bunu `Functor.Faithful.comp` olarak içerir. `C ≌ D` ile yazılan `Equ
 ## Konuşalım
 
 - Doğrusal cebir bilen bir arkadaşınıza “bir matris, bir doğrusal dönüşümle aynı şeydir” cümlesinin neden hem doğru hem yanlış olduğunu açıklayın. Bunun hangi yarısı @prop:eqv-mat-not-iso, hangi yarısı @thm:eqv-mat-vect ile ilgilidir?
-- Denkliğin tanımı $G \circ F = 1$ değil, $G \circ F \cong 1$ ister. Funktörlerin eşitliklerinin neden çok güçlü olduğunu, $\mathsf{FinSet}$ ve iskeletini örnek alarak tartışın.
-- Bir iskeletin her türden bir nesnesi vardır ve izomorfizma farkıyla tektir. Matematikçiler yine de neden $\mathsf{FinVect}_K$'yi $\mathrm{Mat}_K$'ye, $\mathsf{FinSet}$'i de iskeletine tercih eder?
-- “Bir uzay, üzerindeki fonksiyonlarla bilinir” savını tartışın. @sec:eqv-duality içindeki düalitelerden hangileri bunu destekler?
+- Denkliğin tanımı $G \circ F = 1$ değil, $G \circ F \cong 1$ ister. Funktörlerin eşitliklerinin neden gereğinden güçlü olduğunu, $\mathsf{FinSet}$ ve iskeletini örnek alarak tartışın.
+- Bir iskeletin her türden tek bir nesnesi vardır ve izomorfizma farkıyla tektir. Matematikçiler yine de neden $\mathsf{FinVect}_K$'yi $\mathrm{Mat}_K$'ye, $\mathsf{FinSet}$'i de iskeletine tercih eder?
+- “Bir uzay, üzerindeki fonksiyonlarla bilinir” savını tartışın. @sec:eqv-duality içindeki dualitelerden hangileri bunu destekler?
 - Küçük bir proje: `equiv` paketiyle, en çok dört elemanlı sonlu kümelerin ve aralarındaki birebir örten fonksiyonların grupoidini kurun. İskeletini hesaplayın ve otomorfizma gruplarını @exr:eqv-groupoid-connected ile karşılaştırın.

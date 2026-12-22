@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sonsuz bir Boole cebirinin atomu olmayabilir, bu yüzden @thm:bool-finite-representation teoreminin ispatı sonsuz cebirlere genişlemez. M. H. Stone 1936'da her Boole cebirinin bir küme cebirine izomorf olduğunu ispatladı [@stone1936]. Onun ispatı atomların yerine maksimal idealleri koyar, biz de düal kavramı kullanıyoruz. Sonlu bir cebirin $a$ atomu, onun üstündeki elemanların kümesiyle belirlenir ve bu kümelerin, her Boole cebirinde anlamlı olan bir tanımı vardır. Bunlar ultrafiltrelerdir.
+Sonsuz bir Boole cebirinin atomu olmayabilir, bu yüzden @thm:bool-finite-representation teoreminin ispatı sonsuz cebirlere genişlemez. M. H. Stone 1936'da her Boole cebirinin bir küme cebirine izomorf olduğunu ispatladı [@stone1936]. Onun ispatı atomların yerine maksimal idealleri koyar, biz de dual kavramı kullanıyoruz. Sonlu bir cebirin $a$ atomu, onun üstündeki elemanların kümesiyle belirlenir ve bu kümelerin, her Boole cebirinde anlamlı olan bir tanımı vardır. Bunlar ultrafiltrelerdir.
 
 ## Filtreler
 
@@ -23,7 +23,7 @@ Filtre, “büyük” elemanlardan oluşan bir kümedir ve her şeyi içermiyors
 2. $\mathcal{P}(\mathbb{N})$ içinde sonlu tümleyenli kümeler, esas olmayan bir öz filtre oluşturur.
 3. $\mathcal{L}_V$ içinde, bir $\Gamma$ formül kümesi için $\Gamma \models \varphi$ olan $[\varphi]$ sınıfları bir filtre oluşturur. Bu filtre, @prop:plf-consequence-unsat gereğince ancak ve ancak $\Gamma$ sağlanabilirse özdür.
 
-$0$, $\vee$ ve “altında” ile kurulan düal kavram idealdir.
+$0$, $\vee$ ve “altında” ile kurulan dual kavram idealdir.
 
 $F$ bir filtre ve $b \in B$ ise $\{c : u \wedge b \leq c \text{ olacak şekilde bir } u \in F \text{ vardır}\}$ kümesi bir filtredir. Bu, $F$ ile $b$'yi içeren en küçük filtredir, yani $F$ ve $b$ tarafından üretilen filtredir. Bu filtre, ancak ve ancak her $u \in F$ için $u \wedge b \neq 0$ ise özdür.
 

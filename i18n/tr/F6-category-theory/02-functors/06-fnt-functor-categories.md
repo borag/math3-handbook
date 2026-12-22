@@ -30,7 +30,7 @@ Bir kategorinin yasaları bileşen bileşen sağlanır, çünkü $\mathcal{D}$'d
 4. $[\mathsf{1}, \mathcal{D}]$, $\mathcal{D}$'ye izomorftur: $\mathsf{1}$'den çıkan bir funktör bir nesne seçer, bir doğal dönüşüm de bir morfizma.
 :::
 
-Paketin `SetNats` fonksiyonu, iki funktör arasında $[\mathcal{C}, \mathsf{FinSet}]$'in morfizmalarını sayar. $0 \to 1$ okunu, $3$ elemanlı bir kümeden $2$ elemanlı bir kümeye giden ve iki noktayı birleştiren dönüşüme götüren $F \colon \mathsf{2} \to \mathsf{FinSet}$ funktörü için, $F$'den $F$'ye $15$ doğal dönüşüm bulur. @exr:fnt-count-nats alıştırmasında bunları elle bulmanız istenir.
+Paketin `SetNats` fonksiyonu, iki funktör arasında $[\mathcal{C}, \mathsf{FinSet}]$'in morfizmalarını sayar. $0 \to 1$ okunu, $3$ elemanlı bir kümeden $2$ elemanlı bir kümeye giden, örten ve iki noktayı birleştiren dönüşüme götüren $F \colon \mathsf{2} \to \mathsf{FinSet}$ funktörü için, $F$'den $F$'ye $15$ doğal dönüşüm bulur. @exr:fnt-count-nats alıştırmasında bunları elle bulmanız istenir.
 
 ## Yatay bileşke
 

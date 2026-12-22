@@ -47,7 +47,7 @@ for g := range c.Src {
 }
 ```
 
-Epimorfizma testi, bileşkelerin öbür tarafta alınması dışında aynıdır. İnce bir kategoride her morfizma hem mono hem epidir, çünkü uçları verilen en çok bir $g$ vardır. @ex:cat-finite içindeki paralel çiftte $u$ morfizması mono ve epidir ve tersi yoktur. $a^2 = 0$ olan $\{1, a, 0\}$ monoidinde $a$ elemanı ikisi de değildir, çünkü $a \circ a = a \circ 0$ ve $a \circ a = 0 \circ a$. `TestMonoEpiInAMonoid` testi bunu doğrular.
+Epimorfizma testi, bileşkelerin öbür tarafta alınması dışında aynıdır. İnce bir kategoride her morfizma hem mono hem epidir, çünkü uçları verilen en çok bir $g$ vardır. @ex:cat-finite içindeki paralel çiftte $u$ morfizması mono ve epidir ve tersi yoktur. $a^2 = 0$ olan $\{1, a, 0\}$ monoidinde $a$ elemanı ne mono ne de epidir, çünkü $a \circ a = a \circ 0$ ve $a \circ a = 0 \circ a$. `TestMonoEpiInAMonoid` testi bunu doğrular.
 
 ## Yapılı kümelerin kategorilerinde
 
@@ -64,7 +64,7 @@ Karşıtı için $m$ bir monomorfizma olsun ve $X$ içinde $x \neq x'$ olsun. Bi
 
 1. $\mathsf{Set}$ ve $\mathsf{Top}$ içinde $T$ tek noktalı bir küme ya da uzaydır, $g$ ve $h$ değerleri $x$ ve $x'$ olan sabit dönüşümlerdir;
 2. $\mathsf{Grp}$ ve $\mathsf{Ab}$ içinde $T = \mathbb{Z}$, $g(n) = x^n$ ve $h(n) = x'^n$ olur; toplamsal gösterimde bunlar $nx$ ve $nx'$ diye yazılır;
-3. $\mathsf{Ring}$ içinde $T = \mathbb{Z}[t]$ olur ve $g$ ile $h$, $x$ ve $x'$ noktalarında değerlendirme homomorfizmalarıdır (A4, @prop:pring-universal; hedef değişmeli olmadığında da ispat işler, çünkü $\mathbb{Z}$'nin görüntüsü her elemanla değişir);
+3. $\mathsf{Ring}$ içinde $T = \mathbb{Z}[t]$ olur ve $g$ ile $h$, $x$ ve $x'$ noktalarında değerlendirme homomorfizmalarıdır (A4, @prop:pring-universal; hedef değişmeli olmadığında da ispat işler, çünkü $\mathbb{Z}$'nin görüntüsü her elemanla değişmelidir);
 4. $\mathsf{Vect}_K$ ve $\mathsf{Mod}_R$ içinde $T$, $K$ ya da $R$ olur ve $g(\lambda) = \lambda x$, $h(\lambda) = \lambda x'$ alınır.
 
 O zaman $g \neq h$ olur, dolayısıyla $m \circ g \neq m \circ h$. Bu iki dönüşüm $T$'nin üretecini $m(x)$ ve $m(x')$ noktalarına gönderir ve bu değerle belirlenirler. Demek ki $m(x) \neq m(x')$.
@@ -75,14 +75,14 @@ O zaman $g \neq h$ olur, dolayısıyla $m \circ g \neq m \circ h$. Bu iki dönü
 
 Epimorfizmalar için böyle tek tip bir ispat yoktur ve cevaplar değişir. $\mathsf{Set}$ içinde epimorfizma örtendir: $e \colon X \to Y$ dönüşümü $y$ noktasını kaçırıyorsa, $y$'de $1$ ve başka her yerde $0$ olan $g \colon Y \to \{0, 1\}$ dönüşümü ile sabit $h = 0$ dönüşümü $g \circ e = h \circ e$ eşitliğini sağlar ama $g \neq h$ olur. Aynı fikir $\mathsf{Vect}_K$ içinde $Y \to Y / e(X)$ bölüm dönüşümü ve sıfır dönüşümüyle, $\mathsf{Ab}$ içinde de $Y \to Y/e(X)$ ile işler. $\mathsf{Top}$ içinde hedef $\{0, 1\}$ aşikâr topolojiyle donatılarak işler, çünkü aşikâr bir uzaya giden her dönüşüm süreklidir. $\mathsf{Ring}$ içinde işlemez.
 
-::: theorem thm:cat-epi-ring (Z'nin Q içine kapsanması bir epimorfizmadır)
+::: theorem thm:cat-epi-ring (Z'den Q'ya içerme dönüşümü bir epimorfizmadır)
 $\mathsf{Ring}$ içinde $i \colon \mathbb{Z} \to \mathbb{Q}$ içerme dönüşümü bir monomorfizma ve bir epimorfizmadır ve izomorfizma değildir.
 :::
 
 ::: proof
-Kapsama birebirdir, bu yüzden @thm:cat-mono-concrete gereğince monomorfizmadır. Örten olmadığı için ters fonksiyonu yoktur ve izomorfizma değildir.
+İçerme dönüşümü birebirdir, bu yüzden @thm:cat-mono-concrete gereğince monomorfizmadır. Örten olmadığı için ters fonksiyonu yoktur ve izomorfizma değildir.
 
-$f \circ i = g \circ i$ olan $f, g \colon \mathbb{Q} \to R$ halka homomorfizmaları alın; yani $f$ ve $g$, $\mathbb{Z}$ üzerinde aynıdır. $n \neq 0$ bir tam sayı olsun. O zaman $f(n) f(1/n) = f(n \cdot 1/n) = f(1) = 1$ olur ve $n$ ile $1/n$, $\mathbb{Q}$ içinde değiştiği için $f(1/n) f(n) = 1$ de aynı biçimde gelir. Böylece $f(n)$, $R$ içinde tersinirdir ve tersi $f(1/n)$'dir; bu, $R$ değişmeli olmadığında da geçerlidir. Aynısı $g$ için de geçerlidir ve $f(n) = g(n)$ olur. Bir elemanın tek tersi vardır, bu yüzden $f(1/n) = g(1/n)$. O zaman her $m$ ve $n \neq 0$ için şu eşitlik geçerlidir:
+$f \circ i = g \circ i$ olan $f, g \colon \mathbb{Q} \to R$ halka homomorfizmaları alın; yani $f$ ve $g$, $\mathbb{Z}$ üzerinde aynıdır. $n \neq 0$ bir tam sayı olsun. O zaman $f(n) f(1/n) = f(n \cdot 1/n) = f(1) = 1$ olur ve $n$ ile $1/n$, $\mathbb{Q}$ içinde değişmeli olduğu için $f(1/n) f(n) = 1$ de aynı biçimde gelir. Böylece $f(n)$, $R$ içinde tersinirdir ve tersi $f(1/n)$'dir; bu, $R$ değişmeli olmadığında da geçerlidir. Aynısı $g$ için de geçerlidir ve $f(n) = g(n)$ olur. Bir elemanın tek tersi vardır, bu yüzden $f(1/n) = g(1/n)$. O zaman her $m$ ve $n \neq 0$ için şu eşitlik geçerlidir:
 $$ f(m/n) = f(m) f(n)^{-1} = g(m) g(n)^{-1} = g(m/n) $$
 Yani $f = g$. @fig:cat-z-to-q bu savın iki yarısını çizer.
 :::
@@ -118,7 +118,7 @@ $\mathsf{Grp}$ içinde bir morfizma, ancak ve ancak örten ise epimorfizmadır.
 ::: proof
 Örten bir homomorfizma, $\mathsf{Set}$ içindeki gibi sağdan sadeleşir. Karşıtı için $f \colon G \to H$ bir homomorfizma olsun ve görüntüsü $K = f(G)$, $H$'nin tamamı olmasın. $H$'den çıkan, $K$ üzerinde aynı olan ama birbirinden farklı iki $g_1, g_2$ homomorfizması kuracağız [@linderholm1970].
 
-$X$, $K$'nin $H$ içindeki $yK$ sol yan kümelerinin kümesi ile yeni bir $\infty$ noktasının birleşimi olsun. $\operatorname{Sym}(X)$, $X$'in birebir örten dönüşümlerinin grubu olsun. $g_1 \colon H \to \operatorname{Sym}(X)$ dönüşümünü $g_1(h)(yK) = hyK$ ve $g_1(h)(\infty) = \infty$ ile tanımlayın. Bu, $H$'nin kendi yan kümeleri üzerindeki etkisidir, bu yüzden $g_1$ bir homomorfizmadır. $\sigma \in \operatorname{Sym}(X)$, $K$ yan kümesi ile $\infty$ noktasını yer değiştirsin ve öbür noktaları sabit bıraksın. $g_2(h) = \sigma \, g_1(h) \, \sigma^{-1}$ olsun. Bir homomorfizmanın eşlemesi yine bir homomorfizmadır.
+$X$, $K$'nin $H$ içindeki $yK$ sol yan kümelerinin kümesi ile yeni bir $\infty$ noktasının birleşimi olsun. $\operatorname{Sym}(X)$, $X$'in birebir örten dönüşümlerinin grubu olsun. $g_1 \colon H \to \operatorname{Sym}(X)$ dönüşümünü $g_1(h)(yK) = hyK$ ve $g_1(h)(\infty) = \infty$ ile tanımlayın. Bu, $H$'nin kendi yan kümeleri üzerindeki etkisidir, bu yüzden $g_1$ bir homomorfizmadır. $\sigma \in \operatorname{Sym}(X)$, $K$ yan kümesi ile $\infty$ noktasının yerlerini değiştirsin ve öbür noktaları sabit bıraksın. $g_2(h) = \sigma \, g_1(h) \, \sigma^{-1}$ olsun. Bir homomorfizmanın eşleniği yine bir homomorfizmadır.
 
 $k \in K$ için $g_1(k)$ birebir örten dönüşümü $K$'yi ve $\infty$'u sabit bırakır ve öbür yan kümeleri kendi aralarında eşler. Bu yüzden $\sigma$ ile değişmelidir ve $g_2(k) = g_1(k)$ olur. Dolayısıyla $g_1 \circ f = g_2 \circ f$.
 
@@ -145,9 +145,9 @@ Parçalanan bir monomorfizma bir monomorfizmadır: $m \circ g = m \circ h$ ifade
 
 ::: example ex:cat-split (Parçalanmak ve parçalanamamak)
 1. $\mathsf{Vect}_K$ içinde her monomorfizma ve her epimorfizma parçalanır. Birebir doğrusal bir $m \colon V \to W$ dönüşümünün retraksiyonu vardır: $m(V)$'nin bir tabanını $W$'nin bir tabanına genişletin ve yeni taban vektörlerini $0$'a gönderin.
-2. $\mathsf{Ab}$ içinde $\mathbb{Z} \to \mathbb{Z}$, $n \mapsto 2n$ dönüşümü parçalanmayan bir monomorfizmadır. Bir $r$ retraksiyonu $1 = r(2) = 2r(1)$ verirdi ve $1$ çift değildir.
+2. $\mathsf{Ab}$ içinde $\mathbb{Z} \to \mathbb{Z}$, $n \mapsto 2n$ dönüşümü parçalanmayan bir monomorfizmadır. Bir $r$ retraksiyonu $1 = r(2) = 2r(1)$ verirdi ve $1$ çift sayı değildir.
 3. $\mathsf{Ab}$ içinde $\mathbb{Z} \to \mathbb{Z}/2$ bölüm dönüşümü parçalanmayan bir epimorfizmadır. Bir kesit $\mathbb{Z}/2 \to \mathbb{Z}$ homomorfizması olurdu ve tek homomorfizma $0$'dır.
-4. $\mathsf{Top}$ içinde $S^1$ çemberinin kapalı $D^2$ diskine kapsanması bir monomorfizmadır. Parçalanmaz: $D^2 \to S^1$ retraksiyonu yoktur. Bu, Brouwer sabit nokta teoreminin arkasındaki teoremdir ve ispatı cebirsel topoloji ister.
+4. $\mathsf{Top}$ içinde $S^1$ çemberinden kapalı $D^2$ diskine içerme dönüşümü bir monomorfizmadır. Parçalanmaz: $D^2 \to S^1$ retraksiyonu yoktur. Bu, Brouwer sabit nokta teoreminin arkasındaki teoremdir ve ispatı cebirsel topoloji ister.
 :::
 
 $\mathsf{Set}$ içinde parçalanma, seçimle ilgili bir önermedir.
@@ -184,7 +184,7 @@ $f$ bir monomorfizma olduğu için $s \circ f = 1_X$. Demek ki $s$, $f$'nin ters
 ::: lean thm:cat-split-iso
 :::
 
-İspatın son cümlesi, konusu @sec:cat-constructions olan düalitenin ilk örneğidir.
+İspatın son cümlesi, konusu @sec:cat-constructions olan dualitenin ilk örneğidir.
 
 ::: pitfall pit:cat-epi-not-surjective (Epi, örten demek değildir)
 “Epimorfizma” ve “örten”, $\mathsf{Set}$, $\mathsf{Grp}$, $\mathsf{Ab}$, $\mathsf{Vect}_K$ ve $\mathsf{Top}$ içinde aynıdır, $\mathsf{Ring}$ ve $\mathsf{Haus}$ içinde farklıdır. Bir epimorfizmanın örten olduğunu varsaymayın ve hem mono hem epi olan bir morfizmanın tersi olduğunu varsaymayın. Kategoriyi kontrol edin.

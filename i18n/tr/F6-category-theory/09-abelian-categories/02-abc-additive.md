@@ -42,21 +42,21 @@ $n$ tane $A_1, \dots, A_n$ nesnesinin bir biçarpımı, $i_j \colon A_j \to A_1 
 $\mathcal{C}$ ön toplamsal bir kategori, $A$ ve $B$ de nesneler olsun.
 
 1. $(A \oplus B, i_1, i_2, p_1, p_2)$ bir biçarpım ise $(A \oplus B, p_1, p_2)$, $A$ ile $B$'nin bir çarpımıdır ve $(A \oplus B, i_1, i_2)$, $A$ ile $B$'nin bir koçarpımıdır.
-2. $(P, p_1, p_2)$, $A$ ile $B$'nin bir çarpımı olsun; $i_1 \colon A \to P$ ve $i_2 \colon B \to P$ de $p_1 i_1 = 1$, $p_2 i_1 = 0$, $p_1 i_2 = 0$ ve $p_2 i_2 = 1$ olan morfizmalar olsun. O zaman $(P, i_1, i_2, p_1, p_2)$ bir biçarpımdır. Düal önerme bir koçarpım için geçerlidir.
+2. $(P, p_1, p_2)$, $A$ ile $B$'nin bir çarpımı olsun; $i_1 \colon A \to P$ ve $i_2 \colon B \to P$ de $p_1 i_1 = 1$, $p_2 i_1 = 0$, $p_1 i_2 = 0$ ve $p_2 i_2 = 1$ olan morfizmalar olsun. O zaman $(P, i_1, i_2, p_1, p_2)$ bir biçarpımdır. Dual önerme bir koçarpım için geçerlidir.
 :::
 
 ::: proof
 Madde 1 için $f_1 \colon X \to A$ ve $f_2 \colon X \to B$ olsun ve $u = i_1 f_1 + i_2 f_2$ alın. O zaman $p_1 u = p_1 i_1 f_1 + p_1 i_2 f_2 = f_1 + 0 = f_1$ ve aynı biçimde $p_2 u = f_2$ olur. $v \colon X \to A \oplus B$ de $p_1 v = f_1$ ve $p_2 v = f_2$ eşitliklerini sağlıyorsa şu bulunur:
 $$ v = (i_1 p_1 + i_2 p_2) v = i_1 f_1 + i_2 f_2 = u . $$
-Demek ki $A \oplus B$ bir çarpımdır. Bütün morfizmaları ters çevirip $i_k$ ile $p_k$'nin yerlerini değiştirdiğimizde ön toplamsal bir kategorinin ve bir biçarpımın aksiyomları değişmez. Bu yüzden, $g_1 \colon A \to Y$ ve $g_2 \colon B \to Y$ için $u = g_1 p_1 + g_2 p_2$ ile yapılan düal argüman, $A \oplus B$'nin bir koçarpım olduğunu gösterir.
+Demek ki $A \oplus B$ bir çarpımdır. Bütün morfizmaları ters çevirip $i_k$ ile $p_k$'nin yerlerini değiştirdiğimizde ön toplamsal bir kategorinin ve bir biçarpımın aksiyomları değişmez. Bu yüzden, $g_1 \colon A \to Y$ ve $g_2 \colon B \to Y$ için $u = g_1 p_1 + g_2 p_2$ ile yapılan dual argüman, $A \oplus B$'nin bir koçarpım olduğunu gösterir.
 
-Madde 2 için, dört $p_k i_j$ eşitliği $i_1$ ve $i_2$'nin seçimi gereğince geçerlidir. $e = i_1 p_1 + i_2 p_2$ alın. O zaman $p_1 e = p_1 i_1 p_1 + p_1 i_2 p_2 = p_1$ ve aynı biçimde $p_2 e = p_2$ olur. $1_P$ birim morfizması da $p_1 1_P = p_1$ ve $p_2 1_P = p_2$ eşitliklerini sağlar. Çarpımın evrensel özelliğindeki teklik gereğince $e = 1_P$ olur. Düal argüman önermeyi bir koçarpım için ispatlar.
+Madde 2 için, dört $p_k i_j$ eşitliği $i_1$ ve $i_2$'nin seçimi gereğince geçerlidir. $e = i_1 p_1 + i_2 p_2$ alın. O zaman $p_1 e = p_1 i_1 p_1 + p_1 i_2 p_2 = p_1$ ve aynı biçimde $p_2 e = p_2$ olur. $1_P$ birim morfizması da $p_1 1_P = p_1$ ve $p_2 1_P = p_2$ eşitliklerini sağlar. Çarpımın evrensel özelliğindeki teklik gereğince $e = 1_P$ olur. Dual argüman önermeyi bir koçarpım için ispatlar.
 :::
 
 ::: lean thm:abc-biproduct
 :::
 
-Demek ki ön toplamsal bir kategoride aynı nesnelerin sonlu bir çarpımı ile sonlu bir koçarpımı aynı nesnedir. A3'ün gösterdiği gibi $\mathsf{Ab}$'de $A \times B$ çarpımı ile $A \oplus B$ direkt toplamı uyuşur. $\mathsf{Grp}$'de $G \times H$ çarpımı ile $G \ast H$ serbest çarpımı farklıdır ve @exr:abc-grp-not-additive, $\mathsf{Grp}$'nin ön toplamsal bir yapısı olmadığını gösterir. @exr:abc-prove-biproduct, madde 1'in koçarpım yarısını düalite kullanmadan yazar.
+Demek ki ön toplamsal bir kategoride aynı nesnelerin sonlu bir çarpımı ile sonlu bir koçarpımı aynı nesnedir. A3'ün gösterdiği gibi $\mathsf{Ab}$'de $A \times B$ çarpımı ile $A \oplus B$ direkt toplamı uyuşur. $\mathsf{Grp}$'de $G \times H$ çarpımı ile $G \ast H$ serbest çarpımı farklıdır ve @exr:abc-grp-not-additive, $\mathsf{Grp}$'nin ön toplamsal bir yapısı olmadığını gösterir. @exr:abc-prove-biproduct, madde 1'in koçarpım yarısını dualite kullanmadan yazar.
 
 ## Toplamsal kategoriler ve toplamsal funktörler
 

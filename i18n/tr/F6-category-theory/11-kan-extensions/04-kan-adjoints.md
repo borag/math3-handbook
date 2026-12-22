@@ -17,7 +17,7 @@ burada birim $\eta$, kobirim $\varepsilon$'dur.
 :::
 
 ::: proof
-$S \colon \mathcal{D} \to \mathcal{E}$ bir funktör, $\alpha \colon A \Rightarrow S F$ olsun. $\beta F \circ A \eta = \alpha$ olan $\beta$ dönüşümü $\beta_Y = S(\varepsilon_Y) \circ \alpha_{G(Y)}$'dir. @thm:adj-unit-counit teoremindeki iki üçgen özdeşliği, bunun @eq:kan-left eşitliğini sağladığını ve bunu sağlayan tek dönüşüm olduğunu gösterir; @exr:kan-prove-adjoints bunu ayrıntısıyla yazar. $A = 1_{\mathcal{C}}$ için bu, @eq:kan-adjoints içindeki birinci yarıdır. İkinci yarı, $G^{\mathrm{op}} \dashv F^{\mathrm{op}}$ eşlenikliği için düal ifadedir.
+$S \colon \mathcal{D} \to \mathcal{E}$ bir funktör, $\alpha \colon A \Rightarrow S F$ olsun. $\beta F \circ A \eta = \alpha$ olan $\beta$ dönüşümü $\beta_Y = S(\varepsilon_Y) \circ \alpha_{G(Y)}$'dir. @thm:adj-unit-counit teoremindeki iki üçgen özdeşliği, bunun @eq:kan-left eşitliğini sağladığını ve bunu sağlayan tek dönüşüm olduğunu gösterir; @exr:kan-prove-adjoints bunu ayrıntısıyla yazar. $A = 1_{\mathcal{C}}$ için bu, @eq:kan-adjoints içindeki birinci yarıdır. İkinci yarı, $G^{\mathrm{op}} \dashv F^{\mathrm{op}}$ eşlenikliği için dual ifadedir.
 :::
 
 Teoremdeki gibi her $A$ funktörünün koruduğu bir Kan genişlemesine mutlak denir. @eq:kan-adjoints içindeki ikinci yarının bir karşıtı geçerlidir. Bir $G \colon \mathcal{D} \to \mathcal{C}$ funktörünün bir sol eşleniği, ancak ve ancak $\operatorname{Ran}_G 1_{\mathcal{D}}$ var ve $G$ onu koruyor ise vardır ve o zaman sol eşlenik $\operatorname{Ran}_G 1_{\mathcal{D}}$'dir [@maclane1998, Kısım X.7].
@@ -36,7 +36,7 @@ $F(x) = \lceil x/3 \rceil$ Galois bağlantısı için, bir sol Kan genişlemesi 
 ## Sol eşlenikler sol Kan genişlemelerini korur
 
 ::: proposition prop:kan-preserve (Sol eşlenikler sol Kan genişlemelerini korur)
-$(L, \eta)$, $F \colon \mathcal{C} \to \mathcal{E}$'nin $K \colon \mathcal{C} \to \mathcal{D}$ boyunca bir sol Kan genişlemesi, $A \colon \mathcal{E} \to \mathcal{E}'$ de bir sol eşlenik olsun. O zaman $(A L, A \eta)$, $A F$'nin $K$ boyunca bir sol Kan genişlemesidir. Düal olarak, sağ eşlenikler sağ Kan genişlemelerini korur.
+$(L, \eta)$, $F \colon \mathcal{C} \to \mathcal{E}$'nin $K \colon \mathcal{C} \to \mathcal{D}$ boyunca bir sol Kan genişlemesi, $A \colon \mathcal{E} \to \mathcal{E}'$ de bir sol eşlenik olsun. O zaman $(A L, A \eta)$, $A F$'nin $K$ boyunca bir sol Kan genişlemesidir. Dual olarak, sağ eşlenikler sağ Kan genişlemelerini korur.
 :::
 
 ::: proof

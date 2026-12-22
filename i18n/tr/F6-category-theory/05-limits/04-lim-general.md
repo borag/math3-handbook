@@ -61,7 +61,7 @@ $(L, p)$ ve $(L', p')$, aynı $D$ diyagramının limitleri olsun. Her $i$ için 
 :::
 
 ::: proof
-İki limit, $D$ üzerindeki konilerin kategorisinin son nesneleridir. @prop:lim-terminal-unique gereğince tek bir $m \colon (L', p') \to (L, p)$ koni morfizması vardır ve bu bir koni izomorfizmasıdır. Tersi bir koni morfizmasıdır, dolayısıyla $\mathcal{C}$'de bir izomorfizmadır. Kolimitler için durum düal önermedir.
+İki limit, $D$ üzerindeki konilerin kategorisinin son nesneleridir. @prop:lim-terminal-unique gereğince tek bir $m \colon (L', p') \to (L, p)$ koni morfizması vardır ve bu bir koni izomorfizmasıdır. Tersi bir koni morfizmasıdır, dolayısıyla $\mathcal{C}$'de bir izomorfizmadır. Kolimitler için durum dual önermedir.
 :::
 
 ::: lean thm:lim-unique
@@ -184,17 +184,17 @@ Kontrol kapsamlıdır ve yavaştır: $n$ boyutlu bir limit için $n^t$ tane $u$ 
 Kulelerin limitleri, eski nesnelerden yeni nesneler kurar. Bir $p$ asalı sabitleyin ve $n \ge 1$ için, $\mathbb{Z}/p^{n+1} \to \mathbb{Z}/p^n$ indirgeme homomorfizmalarıyla birlikte $D(n) = \mathbb{Z}/p^n$ olsun. @prop:lim-set gereğince $\mathsf{Set}$'teki limit, $x_n \in \mathbb{Z}/p^n$ ve $x_{n+1} \equiv x_n \pmod{p^n}$ olan $(x_n)$ dizilerinin kümesidir. @fig:lim-padic içindeki resim, $p = 2$ için kulenin ilk üç kümesini çizer.
 
 ::: figure fig:lim-padic {fig=f6-lim-padic width=0.7}
-$\mathbb{Z}/8 \to \mathbb{Z}/4 \to \mathbb{Z}/2$ kulesi ve uyumlu bir aile. Her kalan sınıfından, bir sonraki sütundaki kalanına bir çizgi gider. Uyumlu bir aile, çizgilerle birleşen her sütundan bir kalan sınıfı seçer. Vurgu renkli aile, ikili basamaklarının hepsi $1$ olan $-1$'in görüntüsü $(7, 3, 1)$'dir. Program kulenin, mod $8$ her kalan için bir tane olmak üzere tam $8$ uyumlu ailesi olduğunu kontrol eder. $\mathbb{Z}/2^{10}$'a kadar olan kule için $-1$ ailesinin $(2^n - 1)_n$ olduğunu kontrol eder.
+$\mathbb{Z}/8 \to \mathbb{Z}/4 \to \mathbb{Z}/2$ kulesi ve uyumlu bir aile. Her kalan sınıfından, bir sonraki sütundaki kalanına bir çizgi gider. Uyumlu bir aile, her sütundan, çizgilerle birbirine bağlı birer kalan sınıfı seçer. Vurgu renkli aile, ikili basamaklarının hepsi $1$ olan $-1$'in görüntüsü $(7, 3, 1)$'dir. Program kulenin, mod $8$ her kalan için bir tane olmak üzere tam olarak $8$ uyumlu ailesi olduğunu kontrol eder. $\mathbb{Z}/2^{10}$'a kadar olan kule için $-1$'in ailesinin $(2^n - 1)_n$ olduğunu kontrol eder.
 :::
 
-İndirgemeler halka homomorfizması olduğundan diziler terim terim toplanabilir ve çarpılabilir. Bu işlemlerle limit bir halkadır ve @sec:lim-preservation kısmı bunun $\mathsf{Ring}$'teki limit olduğunu gösterir. Uyumlu bir dizinin $c_0, c_1, \dots$ taban-$p$ basamakları vardır ve $x_n = c_0 + c_1 p + \dots + c_{n-1} p^{n-1}$ mod $p^n$ olur. Bunlar, kısmi toplamları $x_n$ olan N3'ün $\mathbb{Z}_p$ [[p-adic-number|p-adik tam sayılarının]] basamaklarıdır (@def:cmpl-p-adic-numbers). Demek ki limit, hiçbir uzaklık kullanılmadan kurulmuş bir $\mathbb{Z}_p$ kopyasıdır. $-1$ tam sayısı, @fig:lim-padic içindeki gibi bütün basamakları $p - 1$ olan $x_n = p^n - 1$ ailesini verir. `TestTwoAdic` testi $\mathbb{Z}/64$'e kadar olan kulenin limitini hesaplar: $\mathbb{Z}/64$'ün her elemanı için bir tane olmak üzere $64$ ailesi vardır ve $-1$ ailesi $(2^n - 1)_n$'dir.
+İndirgemeler halka homomorfizması olduğundan diziler terim terim toplanabilir ve çarpılabilir. Bu işlemlerle limit bir halkadır ve @sec:lim-preservation kısmı bunun $\mathsf{Ring}$'teki limit olduğunu gösterir. Uyumlu bir dizinin $c_0, c_1, \dots$ taban-$p$ basamakları vardır ve $x_n = c_0 + c_1 p + \dots + c_{n-1} p^{n-1}$ mod $p^n$ olur. Bunlar, N3'ün $\mathbb{Z}_p$ [[p-adic-number|p-adik tam sayılarının]] basamaklarıdır (@def:cmpl-p-adic-numbers); bu sayıların kısmi toplamları $x_n$'lerdir. Demek ki limit, hiçbir uzaklık kullanılmadan kurulmuş bir $\mathbb{Z}_p$ kopyasıdır. $-1$ tam sayısı, @fig:lim-padic içindeki gibi bütün basamakları $p - 1$ olan $x_n = p^n - 1$ ailesini verir. `TestTwoAdic` testi $\mathbb{Z}/64$'e kadar olan kulenin limitini hesaplar: $\mathbb{Z}/64$'ün her elemanı için bir tane olmak üzere $64$ ailesi vardır ve $-1$'in ailesi $(2^n - 1)_n$'dir.
 
 Sonlu bir $D(N) \to \dots \to D(1)$ kulesinin limiti, ilk terimi $D(N)$'dir. Bütün $n$'lerin kulesinin limiti her $D(n)$'den büyüktür ve aslında sayılamazdır, çünkü her basamak dizisi bir aile verir.
 
 Zincirlerin kolimitleri birleşimlerdir. $X_0 \subseteq X_1 \subseteq X_2 \subseteq \cdots$ kümeler olsun ve fonksiyonlar içermeler olsun. @prop:lim-set gereğince kolimit, her $x \in X_n$ elemanının $X_{n+1}$ içindeki kopyasıyla özdeşleştirildiği $X_n$ kümelerinin ayrık birleşimidir. Yani $s_n$ fonksiyonları içermeler olmak üzere $\bigcup_n X_n$ birleşimidir. `TestChainColimit` testi, $\{0\} \subseteq \{0, 1\} \subseteq \{0, 1, 2\}$ zincirinin kolimitini hesaplar ve $3$ sınıf bulur. @sec:lim-filtered kısmı bu kolimitleri gruplarda inceler.
 
 ::: check chk:lim-general
-1. Bir $f \colon X \to Y$ morfizması olan $\mathsf{2}$ biçimindeki bir diyagram üzerinde koni nedir? $(X, 1_X, f)$'in bir limit olduğunu gösterin.
+1. Tek morfizması $f \colon X \to Y$ olan $\mathsf{2}$ biçimindeki bir diyagram üzerinde koni nedir? $(X, 1_X, f)$'in bir limit olduğunu gösterin.
 2. $\mathbb{Z}/9 \to \mathbb{Z}/3$ kulesinin $\mathsf{Set}$'teki limitini ve bütün $\mathbb{Z}/3^n$ kulesinde $5$ tam sayısının uyumlu ailesini bulun.
 3. $J$'nin tek bir nesnesi olsun ve morfizmaları bir $G$ grubunun elemanları olsun; böylece bir $D \colon J \to \mathsf{Set}$ diyagramı, $G$'nin bir $X$ kümesi üzerindeki etkisidir. $\lim D$'nin sabit noktaların kümesi, $\operatorname{colim} D$'nin yörüngelerin kümesi olduğunu gösterin.
 :::

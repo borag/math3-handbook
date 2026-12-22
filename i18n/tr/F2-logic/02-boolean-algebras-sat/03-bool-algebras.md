@@ -22,7 +22,7 @@ $\vee$ (birleşim), $\wedge$ (kesişim) ve $a \mapsto a'$ (tümleyen) işlemleri
 ::: lean def:bool-algebra
 :::
 
-Bunlar, E. V. Huntington'ın 1904'te verdiği postulatlara yakındır [@huntington1904]. Birleşme özelliği aralarında yoktur, çünkü diğerlerinden çıkar (@exr:bool-huntington). Her aksiyom bir çift olarak gelir ve her çiftin ikinci yarısı, birinci yarıda $\vee$ ile $\wedge$ sembollerinin ve $0$ ile $1$ sembollerinin yerleri değiştirilerek elde edilir. Bu yüzden aynı yer değiştirme, aksiyomlardan çıkan her yasayı, ispatında da aynı yer değiştirme yapılarak, başka bir yasaya dönüştürür. Bu, düalite ilkesidir.
+Bunlar, E. V. Huntington'ın 1904'te verdiği postulatlara yakındır [@huntington1904]. Birleşme özelliği aralarında yoktur, çünkü diğerlerinden çıkar (@exr:bool-huntington). Her aksiyom bir çift olarak gelir ve her çiftin ikinci yarısı, birinci yarıda $\vee$ ile $\wedge$ sembollerinin ve $0$ ile $1$ sembollerinin yerleri değiştirilerek elde edilir. Bu yüzden aynı yer değiştirme, aksiyomlardan çıkan her yasayı, ispatında da aynı yer değiştirme yapılarak, başka bir yasaya dönüştürür. Bu, dualite ilkesidir.
 
 ## Örnekler
 
@@ -64,7 +64,7 @@ Her Boole cebirinde, bütün $a, b, c$ için:
 :::
 
 ::: proof
-Düaliteyle her maddenin ilk yarısını ispatlarız. (1) $a = a \vee 0 = a \vee (a \wedge a') = (a \vee a) \wedge (a \vee a') = (a \vee a) \wedge 1 = a \vee a$. (2) $a \vee 1 = (a \vee 1) \wedge (a \vee a') = a \vee (1 \wedge a') = a \vee a' = 1$. (3) (2) sayesinde $a \vee (a \wedge b) = (a \wedge 1) \vee (a \wedge b) = a \wedge (1 \vee b) = a \wedge 1 = a$. (4) Şunu elde ederiz:
+Dualiteyle her maddenin ilk yarısını ispatlarız. (1) $a = a \vee 0 = a \vee (a \wedge a') = (a \vee a) \wedge (a \vee a') = (a \vee a) \wedge 1 = a \vee a$. (2) $a \vee 1 = (a \vee 1) \wedge (a \vee a') = a \vee (1 \wedge a') = a \vee a' = 1$. (3) (2) sayesinde $a \vee (a \wedge b) = (a \wedge 1) \vee (a \wedge b) = a \wedge (1 \vee b) = a \wedge 1 = a$. (4) Şunu elde ederiz:
 $$ b = b \wedge (a \vee a') = (b \wedge a) \vee (b \wedge a') = (a \wedge a') \vee (b \wedge a') = (a \vee b) \wedge a' = 1 \wedge a' = a'. $$
 $a'$ ve $a$ elemanları $a' \vee a = 1$ ve $a' \wedge a = 0$ sağlar, bu yüzden $a = a''$. Ayrıca $0 \vee 1 = 1$ ve $0 \wedge 1 = 0$ olduğundan $1 = 0'$ olur. (5) @exr:bool-huntington alıştırmasıdır. (6) (4) sayesinde $(a \vee b) \vee (a' \wedge b') = 1$ ve $(a \vee b) \wedge (a' \wedge b') = 0$ göstermek yeter. (2), (5) ve dağılma özelliğiyle birincisi $(a \vee b \vee a') \wedge (a \vee b \vee b') = 1 \wedge 1$, ikincisi $(a \wedge a' \wedge b') \vee (b \wedge a' \wedge b') = 0 \vee 0$ olur.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@def:cat-category, nesnelerden oluşan bir sınıf ve her iki nesne arasında bir morfizma kümesi istemişti. Bu kısım sınıf ile küme arasındaki farkı açıklar ve kitabın geri kalanında kullanılacak kuralı belirler. Dikkatli olmamızın nedeni, F3'ün ilk bölümünde karşılaşılan Russell paradoksudur.
+@def:cat-category, nesnelerden oluşan bir sınıf ve herhangi iki nesne arasında bir morfizma kümesi istemişti. Bu kısım sınıf ile küme arasındaki farkı açıklar ve kitabın geri kalanında kullanılacak kuralı belirler. Dikkatli olmamızın nedeni, F3'ün ilk bölümünde karşılaşılan Russell paradoksudur.
 
 ## Set kategorisinin nesneleri bir küme oluşturmaz
 

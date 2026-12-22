@@ -49,7 +49,7 @@ $F \colon \mathcal{A} \to \mathcal{B}$, Abel kategorileri arasında bir toplamsa
 ::: lean def:abc-exact-functor
 :::
 
-Soldan tam bir funktör her $0 \to A \to B \to C$ tam dizisini bir tam diziye gönderir. Gerçekten $A \to B \to \operatorname{im}(B \to C) \to 0$ kısa tamdır ve $\operatorname{im}(B \to C) \to C$ monodur. $0 \to A \to B \to B/A \to 0$ durumunun gösterdiği gibi soldan tam bir funktör monomorfizmaları korur. Demek ki $F(\operatorname{im}) \to F(C)$ monodur ve $F(B) \to F(C)$'nin çekirdeği $F(A)$'dır. Demek ki bir funktör ancak ve ancak çekirdekleri koruyorsa soldan tamdır. Düal olarak bir funktör ancak ve ancak koçekirdekleri koruyorsa sağdan tamdır.
+Soldan tam bir funktör her $0 \to A \to B \to C$ tam dizisini bir tam diziye gönderir. Gerçekten $A \to B \to \operatorname{im}(B \to C) \to 0$ kısa tamdır ve $\operatorname{im}(B \to C) \to C$ monodur. $0 \to A \to B \to B/A \to 0$ durumunun gösterdiği gibi soldan tam bir funktör monomorfizmaları korur. Demek ki $F(\operatorname{im}) \to F(C)$ monodur ve $F(B) \to F(C)$'nin çekirdeği $F(A)$'dır. Demek ki bir funktör ancak ve ancak çekirdekleri koruyorsa soldan tamdır. Dual olarak bir funktör ancak ve ancak koçekirdekleri koruyorsa sağdan tamdır.
 
 ::: theorem thm:abc-hom-left-exact (Hom-funktörleri soldan tamdır)
 $\mathcal{A}$ bir Abel kategorisi ve $X$ bir nesne olsun. $0 \to A \xrightarrow{f} B \xrightarrow{g} C$ tam ise
@@ -60,7 +60,7 @@ değişmeli grupların bir tam dizisidir; burada $f_\ast(h) = f h$'dir. $A \xrig
 ::: proof
 $f_\ast$ ve $g_\ast$ dönüşümleri bilineerlik gereğince homomorfizmadır. $f$ mono olduğundan $f h = f h'$, $h = h'$ verir, dolayısıyla $f_\ast$ birebirdir. $g f = 0$ olduğundan $g_\ast f_\ast = 0$ olur, dolayısıyla $f_\ast$'ın görüntüsü $g_\ast$'ın çekirdeğinin içindedir. $h \colon X \to B$, $g h = 0$ eşitliğini sağlasın. $f$ morfizması $g$'nin bir çekirdeğidir, dolayısıyla bir $u \colon X \to A$ için $h = f u$ ve $h = f_\ast(u)$ olur. Demek ki $g_\ast$'ın çekirdeği $f_\ast$'ın görüntüsünün içindedir ve dizi tamdır.
 
-İkinci önerme, birincisinin $\mathcal{A}^{\mathrm{op}}$ Abel kategorisi için olan hâlidir; orada $C \to B \to A \to 0$ ters çevrilince $0 \to C \to B \to A$ olur ve $\operatorname{Hom}_{\mathcal{A}^{\mathrm{op}}}(X, -) = \operatorname{Hom}_{\mathcal{A}}(-, X)$'tir. Bu, düalite ilkesidir (@thm:cat-duality).
+İkinci önerme, birincisinin $\mathcal{A}^{\mathrm{op}}$ Abel kategorisi için olan hâlidir; orada $C \to B \to A \to 0$ ters çevrilince $0 \to C \to B \to A$ olur ve $\operatorname{Hom}_{\mathcal{A}^{\mathrm{op}}}(X, -) = \operatorname{Hom}_{\mathcal{A}}(-, X)$'tir. Bu, dualite ilkesidir (@thm:cat-duality).
 :::
 
 ::: lean thm:abc-hom-left-exact
@@ -79,7 +79,7 @@ $F \colon \mathcal{A} \to \mathcal{B}$ ve $G \colon \mathcal{B} \to \mathcal{A}$
 :::
 
 ::: proof
-$G$ funktörü bir [[right-adjoint|sağ eşleniktir]], dolayısıyla bütün limitleri korur (@thm:adj-preserves-limits). $g \colon B \to C$'nin bir çekirdeği, $g$ ile $0$'ın bir eşitleyicisidir ve $G(0) = 0$'dır. Demek ki $G$, $g$'nin bir çekirdeğini $G(g)$'nin bir çekirdeğine gönderir. $0 \to A \to B \to C$ tam ise $A \to B$, $B \to C$'nin bir çekirdeğidir. Demek ki $G(A) \to G(B)$, $G(B) \to G(C)$'nin bir çekirdeğidir ve $0 \to G(A) \to G(B) \to G(C)$ tamdır. $F$ için olan önerme bunun düalidir ve @exr:abc-prove-adjoint onu ayrıntılı yazar.
+$G$ funktörü bir [[right-adjoint|sağ eşleniktir]], dolayısıyla bütün limitleri korur (@thm:adj-preserves-limits). $g \colon B \to C$'nin bir çekirdeği, $g$ ile $0$'ın bir eşitleyicisidir ve $G(0) = 0$'dır. Demek ki $G$, $g$'nin bir çekirdeğini $G(g)$'nin bir çekirdeğine gönderir. $0 \to A \to B \to C$ tam ise $A \to B$, $B \to C$'nin bir çekirdeğidir. Demek ki $G(A) \to G(B)$, $G(B) \to G(C)$'nin bir çekirdeğidir ve $0 \to G(A) \to G(B) \to G(C)$ tamdır. $F$ için olan önerme bunun dualidir ve @exr:abc-prove-adjoint onu ayrıntılı yazar.
 :::
 
 ::: lean prop:abc-adjoint-exact

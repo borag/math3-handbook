@@ -73,7 +73,7 @@ $(F, G, \eta, \varepsilon)$, $\mathcal{C}$'den $\mathcal{D}$'ye bir denklikse $(
 :::
 
 ::: proof
-Bir doğal izomorfizmanın tersi doğaldır (@thm:fnt-componentwise-iso). Dolayısıyla $\varepsilon^{-1} \colon 1_{\mathcal{D}} \Rightarrow F \circ G$ ve $\eta^{-1} \colon G \circ F \Rightarrow 1_{\mathcal{C}}$ doğal izomorfizmalardır; tanımın $F$ ile $G$'nin rolleri değişmiş olarak istediği de budur. Birim funktör için $G = 1$ alın ve $\eta$ ile $\varepsilon$ için birimleri kullanın.
+Bir doğal izomorfizmanın tersi doğaldır (@thm:fnt-componentwise-iso). Dolayısıyla $\varepsilon^{-1} \colon 1_{\mathcal{D}} \Rightarrow F \circ G$ ve $\eta^{-1} \colon G \circ F \Rightarrow 1_{\mathcal{C}}$ doğal izomorfizmalardır; tanımın $F$ ile $G$'nin rolleri yer değiştirmiş olarak istediği de budur. Birim funktör için $G = 1$ alın ve $\eta$ ile $\varepsilon$ için birimleri kullanın.
 :::
 
 ::: lean prop:eqv-inverse

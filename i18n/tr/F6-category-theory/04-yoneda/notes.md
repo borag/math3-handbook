@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cayley 1854'te, @thm:yon-cayley teoremindeki sol çarpmalarla her grubun bir permütasyon grubu olduğunu gösterdi [@cayley1854]. Bir nesnenin, ona giden morfizmalarla bilindiğinin ispatı, genel bir kategoride aynı argümandır. Yoneda bunu 1950'lerin başında buldu. Modüllerin homolojisi üzerine 1954 tarihli makalesi, @exr:yon-ext alıştırmasındaki gibi, $\operatorname{Ext}^n$ gruplarını tam dizi sınıflarıyla tanımladı ve @thm:yon-lemma teoremindeki birebir örten fonksiyon, modüller üzerindeki funktörler için orada ortaya çıkar [@yoneda1954]. Mac Lane lemmayı Paris'te Yoneda'dan duydu ve ona adını verdi; kitabı lemmayı @thm:yon-lemma teoremindeki biçimde ifade eder [@maclane1998]. Grothendieck, temsil edilebilir funktörleri cebirsel geometrinin başlıca aracı yaptı. Bu geometride bir uzay, noktalarının funktörü aracılığıyla incelenir. Kelly lemmayı, @exr:yon-enriched alıştırmasındaki doğrusal kategoriler gibi zenginleştirilmiş kategoriler için ispatladı [@kelly1982].
 
-Evrensel özellikler lemmadan daha eskidir. @ex:yon-universal örneğindeki serbest grupların, tensör çarpımlarının ve kesirler cisimlerinin her biri 1950'den önce bir evrensel özellikle tanımlanmıştı ve her tekliğin ispatı yeniden yazılmıştı. @thm:yon-unique hepsini kapsayan tek ispattır.
+Evrensel özellikler lemmadan daha eskidir. @ex:yon-universal örneğindeki serbest grupların, tensör çarpımlarının ve kesirler cisimlerinin her biri 1950'den önce bir evrensel özellikle tanımlanmıştı ve her birinin teklik ispatı yeniden yazılmıştı. @thm:yon-unique hepsini kapsayan tek ispattır.
 
 ## Buradan nereye
 

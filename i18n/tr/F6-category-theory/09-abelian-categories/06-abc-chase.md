@@ -25,7 +25,7 @@ Burada iki satır da tamdır.
 ::: proof
 Madde 1 için $x \in A_3$, $a_3(x) = 0$ eşitliğini sağlasın. O zaman $a_4(f_3(x)) = g_3(a_3(x)) = 0$ olur, dolayısıyla $a_4$ mono olduğundan $f_3(x) = 0$'dır. $A_3$'teki tamlık gereğince bir $y \in A_2$ için $x = f_2(y)$ olur. O zaman $g_2(a_2(y)) = a_3(f_2(y)) = 0$ olur, dolayısıyla $B_2$'deki tamlık gereğince bir $z' \in B_1$ için $a_2(y) = g_1(z')$ olur. $a_1$ epi olduğundan bir $z \in A_1$ için $z' = a_1(z)$ olur. O zaman $a_2(f_1(z)) = g_1(a_1(z)) = a_2(y)$ olur, dolayısıyla $a_2$ mono olduğundan $f_1(z) = y$'dir. Demek ki $x = f_2(f_1(z)) = 0$ olur ve $a_3$ monodur.
 
-Madde 2 düal takiptir ve @exr:abc-prove-five onu yürütür. Madde 3, madde 1 ve 2'den çıkar, çünkü modüllerin birebir örten bir homomorfizması bir izomorfizmadır.
+Madde 2 dual takiptir ve @exr:abc-prove-five onu yürütür. Madde 3, madde 1 ve 2'den çıkar, çünkü modüllerin birebir örten bir homomorfizması bir izomorfizmadır.
 :::
 
 ::: lean thm:abc-five

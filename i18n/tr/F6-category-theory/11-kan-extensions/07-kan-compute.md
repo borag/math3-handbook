@@ -55,7 +55,7 @@ for g := 0; g < D.Morphisms(); g++ { // g: d → e sends [(c, a), x] to [(c, g �
 }
 ```
 
-Algoritmanın 5. satırı iyi tanımlıdır: $(K \downarrow d)$'de $(c, a)$'dan $(c', a')$'ye bir $h$ morfizması, $(K \downarrow e)$'de de $(c, g \circ a)$'dan $(c', g \circ a')$'ye bir morfizmadır. `Ran` fonksiyonu bunun düalidir. Uyumlu aileleri @alg:lim-finset ile listeler.
+Algoritmanın 5. satırı iyi tanımlıdır: $(K \downarrow d)$'de $(c, a)$'dan $(c', a')$'ye bir $h$ morfizması, $(K \downarrow e)$'de de $(c, g \circ a)$'dan $(c', g \circ a')$'ye bir morfizmadır. `Ran` fonksiyonu bunun dualidir. Uyumlu aileleri @alg:lim-finset ile listeler.
 
 ::: algorithm alg:kan-ran (Noktasal formülle sağ Kan genişlemesi)
 1. $\mathcal{D}$'nin her $d$ nesnesi için:
@@ -65,7 +65,7 @@ Algoritmanın 5. satırı iyi tanımlıdır: $(K \downarrow d)$'de $(c, a)$'dan 
 5. $\varepsilon_c(t) = t_{(c, 1_{K(c)})}$ olsun ve $(R, \varepsilon)$'u döndürün
 :::
 
-`Nats` fonksiyonu, sonlu kümelere giden iki funktör arasındaki doğal dönüşümleri, bütün fonksiyon aileleri üzerinde bir aramayla listeler. `IsLan` bununla, verilen bir $S$ funktörü için, @eq:kan-left içindeki gibi, $\beta \mapsto \beta K \circ \eta$'nın birebir örten olduğunu kontrol eder. `IsRan` fonksiyonu düal $\beta \mapsto \varepsilon \circ \beta K$ fonksiyonunu kontrol eder. Arama $|S(d)|^{|L(d)|}$ gibi büyür, dolayısıyla testler en çok $3$ elemanlı kümeler kullanır.
+`Nats` fonksiyonu, sonlu kümelere giden iki funktör arasındaki doğal dönüşümleri, bütün fonksiyon aileleri üzerinde bir aramayla listeler. `IsLan` bununla, verilen bir $S$ funktörü için, @eq:kan-left içindeki gibi, $\beta \mapsto \beta K \circ \eta$'nın birebir örten olduğunu kontrol eder. `IsRan` fonksiyonu dual $\beta \mapsto \varepsilon \circ \beta K$ fonksiyonunu kontrol eder. Arama $|S(d)|^{|L(d)|}$ gibi büyür, dolayısıyla testler en çok $3$ elemanlı kümeler kullanır.
 
 ## İndüklenmiş G-kümeleri
 

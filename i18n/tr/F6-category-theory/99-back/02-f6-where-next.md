@@ -14,7 +14,7 @@ Bölüm 9, bir Abel kategorisinde beş lemmasını ve yılan lemmasını ispatla
 
 ## G13 Şemalar
 
-Bölüm 12, bir topolojik uzay üzerindeki demetleri, onların saplarını ve bir ön demetin demetleştirilmesini tanımladı. G13, halkaların demetlerinden başlar. Bir halkanın spektrumunu yerel olarak halkalı bir uzay olarak inşa eder ve spektrumları yapıştırarak şemalar elde eder. Değişmeli halkalar ile afin şemalar arasındaki düalite, Bölüm 3 anlamında bir kategoriler denkliğidir. Şemaların lif çarpımları Bölüm 5'teki limitlerdir ve bir şemanın noktalar funktörü, Bölüm 4'teki Yoneda lemmasının bir uygulamasıdır. Bu kitabın yanında G7 de gerekir.
+Bölüm 12, bir topolojik uzay üzerindeki demetleri, onların saplarını ve bir ön demetin demetleştirilmesini tanımladı. G13, halkaların demetlerinden başlar. Bir halkanın spektrumunu yerel olarak halkalı bir uzay olarak inşa eder ve spektrumları yapıştırarak şemalar elde eder. Değişmeli halkalar ile afin şemalar arasındaki dualite, Bölüm 3 anlamında bir kategoriler denkliğidir. Şemaların lif çarpımları Bölüm 5'teki limitlerdir ve bir şemanın noktalar funktörü, Bölüm 4'teki Yoneda lemmasının bir uygulamasıdır. Bu kitabın yanında G7 de gerekir.
 
 ## F10 Topos Teorisi
 
@@ -22,7 +22,7 @@ Küçük bir kategori üzerindeki ön demetler ve bir uzay üzerindeki demetler 
 
 ## F14 Monoidal Kategoriler
 
-Bölüm 10, monoidal kategorilerin tanımlarını ve tutarlılık teoremini verdi. F14 bunları geliştirir: örgülü ve simetrik monoidal kategoriler, düaller ve rijit kategoriler ve bunlarla çizerek hesap yapan dizgi diyagramları. Dönüm noktası Tannaka yeniden inşasıdır: sonlu bir grup, temsillerinin kategorisinden ve unutkan funktörden geri kazanılır. Bu kitabın yanında A8 Sonlu Grupların Temsilleri de gerekir.
+Bölüm 10, monoidal kategorilerin tanımlarını ve tutarlılık teoremini verdi. F14 bunları geliştirir: örgülü ve simetrik monoidal kategoriler, dualler ve rijit kategoriler ve bunlarla çizerek hesap yapan dizgi diyagramları. Dönüm noktası Tannaka yeniden inşasıdır: sonlu bir grup, temsillerinin kategorisinden ve unutkan funktörden geri kazanılır. Bu kitabın yanında A8 Sonlu Grupların Temsilleri de gerekir.
 
 ## F15 Modern Matematik Tarihi
 

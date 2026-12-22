@@ -13,7 +13,7 @@ Bütün parçalar yerinde. Aşağıdaki ilk ispat Bölüm 9'daki formülleri, ik
 ::: proof (@thm:mrdp-mrdp ispatı)
 $A \subseteq \mathbb{N}^k$ h.s. olsun. @thm:ginc-ce-sigma-one gereğince $A$, $\varphi$ sınırlı olmak üzere (@def:pa-delta-zero) $\exists y_1 \cdots \exists y_n \, \varphi$ formülüyle tanımlanır. @prop:mrdp-closure varlıksal niceleyicilere izin verdiği için, her sınırlı formülün bir Diofant bağıntısı tanımladığını göstermek yeterlidir.
 
-Her değillemeyi $\neg \forall z < t \, \psi \equiv \exists z < t \, \neg \psi$ eşdeğerliği, bunun düali ve De Morgan kuralları ile içeri itin. Sonuç, $\neg$ işaretinin yalnızca atomik formüllerin önünde durduğu sınırlı bir formüldür. Bu tür formüllerin her birinin serbest değişkenlerinin bir Diofant bağıntısını tanımladığını tümevarımla ispatlayacağız. $\mathcal{L}_A$ dilindeki (@def:pa-language) bir terim, katsayıları $\mathbb{N}$ içinde olan bir polinomu gösterir.
+Her değillemeyi $\neg \forall z < t \, \psi \equiv \exists z < t \, \neg \psi$ eşdeğerliği, bunun duali ve De Morgan kuralları ile içeri itin. Sonuç, $\neg$ işaretinin yalnızca atomik formüllerin önünde durduğu sınırlı bir formüldür. Bu tür formüllerin her birinin serbest değişkenlerinin bir Diofant bağıntısını tanımladığını tümevarımla ispatlayacağız. $\mathcal{L}_A$ dilindeki (@def:pa-language) bir terim, katsayıları $\mathbb{N}$ içinde olan bir polinomu gösterir.
 
 Atomik ve değillenmiş atomik formüller. $s = t$ Diofant'tır. $s < t$ de öyledir, çünkü $\exists w \, (s + w + 1 = t)$ biçimindedir. Sonra $s \ne t$ formülü $s < t \vee t < s$, $\neg (s < t)$ formülü ise $t < s \vee s = t$ olur.
 

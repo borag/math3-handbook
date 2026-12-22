@@ -48,7 +48,7 @@ Doğallık birebir örten fonksiyonu da belirler. Yoneda lemması (@cor:yon-cova
 
 ## Üç serbest nesne daha
 
-Bir nesnenin herhangi bir türden tabanı olduğunda aynı ispat işler. Her durumda bir $U$ unutkan funktörünün ters yönde giden bir serbest funktörü vardır. Bir $S$ kümesinden $U(Y)$'ye giden bir fonksiyon, $F(S)$'ten $Y$'ye giden bir morfizmaya tek bir biçimde genişler.
+Bir nesnenin bir tür tabanı olduğunda aynı ispat işler. Her durumda bir $U$ unutkan funktörünün ters yönde giden bir serbest funktörü vardır. Bir $S$ kümesinden $U(Y)$'ye giden bir fonksiyon, $F(S)$'ten $Y$'ye giden bir morfizmaya tek bir biçimde genişler.
 
 ::: example ex:adj-free-three (Serbest Abel grupları, serbest modüller ve polinom halkaları)
 1. *Serbest Abel grupları.* Bir $S$ kümesi için $\mathbb{Z}^{(S)}$, sonlu bir kümenin dışında sıfır olan $S \to \mathbb{Z}$ fonksiyonlarının grubu olsun ve tabanı $e_s$ olsun (@ex:fnt-free). Sonlu $S$ için bu, $|S|$ elemanlı bir tabanı olan [[free-abelian-group|serbest Abel grubudur]] (A3, @def:fab-free-abelian). Bir $A$ Abel grubu için $h \colon \mathbb{Z}^{(S)} \to A$ homomorfizması $h(e_s)$ değerleriyle belirlenir ve her değer seçimi ortaya çıkar. Böylece $h \mapsto (s \mapsto h(e_s))$, $\mathsf{Ab}(\mathbb{Z}^{(S)}, A) \cong \mathsf{Set}(S, U(A))$ yönünde bir birebir örten fonksiyondur.
@@ -62,7 +62,7 @@ Bir durum daha serbest monoiddir. Bir $S$ kümesi için $S^\ast$, $S$'nin harfle
 
 ## Serbest biçimi olmayan nesneler
 
-Her unutkan funktörün bir serbest funktörü olmaz. Bir $S$ kümesi tarafından üretilen bir cisim, bir $S \to K(S)$ fonksiyonuna sahip bir $K(S)$ cismi olurdu ve bir $L$ cismine giden her $S \to L$ fonksiyonu tek bir $K(S) \to L$ cisim homomorfizmasına genişlerdi. $S = \varnothing$ alalım. O zaman $K(\varnothing)$'den her cisme tek bir homomorfizma vardır. Bir cisim homomorfizması birebirdir ve karakteristiği korur. Bu yüzden $K(\varnothing)$, karakteristikleri $2$ ve $0$ olan hem $\mathbb{F}_2$'ye hem de $\mathbb{Q}$'ya gider. Bu mümkün değildir, dolayısıyla cisimlerden kümelere giden unutkan funktörün serbest funktörü yoktur. @sec:adj-preserves bu türden genel bir test verir.
+Serbest funktörü olmayan unutkan funktörler de vardır. Bir $S$ kümesi tarafından üretilen bir cisim, bir $S \to K(S)$ fonksiyonuna sahip bir $K(S)$ cismi olurdu ve bir $L$ cismine giden her $S \to L$ fonksiyonu tek bir $K(S) \to L$ cisim homomorfizmasına genişlerdi. $S = \varnothing$ alalım. O zaman $K(\varnothing)$'den her cisme tek bir homomorfizma vardır. Bir cisim homomorfizması birebirdir ve karakteristiği korur. Bu yüzden $K(\varnothing)$, karakteristikleri $2$ ve $0$ olan hem $\mathbb{F}_2$'ye hem de $\mathbb{Q}$'ya gider. Bu mümkün değildir, dolayısıyla cisimlerden kümelere giden unutkan funktörün serbest funktörü yoktur. @sec:adj-preserves bu türden genel bir test verir.
 
 ::: check chk:adj-free
 1. $3$ harfli serbest gruptan $\mathbb{Z}/2$'ye kaç homomorfizma vardır? Serbest Abel grubu $\mathbb{Z}^3$'ten $\mathbb{Z}/2$'ye kaç homomorfizma vardır?

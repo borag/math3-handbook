@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Mac Lane, alt gruplar ile bölüm gruplarının yerlerini değiştiren bir düalite aradı. 1950'de, bu bölümün aksiyomlarının erken bir biçimi olan Abel ikili kategorilerini (abelian bicategories) tanımladı [@maclane1950]. Buchsbaum 1955'te, aksiyomları bugünkü Abel kategorisininkilere yakın olan tam kategorileri (exact categories) tanımladı [@buchsbaum1955].
+Mac Lane, alt gruplar ile bölüm gruplarının yerlerini değiştiren bir dualite aradı. 1950'de, bu bölümün aksiyomlarının erken bir biçimi olan Abel ikili kategorilerini (abelian bicategories) tanımladı [@maclane1950]. Buchsbaum 1955'te, aksiyomları bugünkü Abel kategorisininkilere yakın olan tam kategorileri (exact categories) tanımladı [@buchsbaum1955].
 
 Grothendieck, 1957 tarihli Tôhoku makalesinde Abel kategorisi adını verdi [@grothendieck1957]. Sonsuz toplamlar üzerine, @exr:abc-grothendieck içindeki AB3'ten AB5'e kadar olan aksiyomları sıraladı. AB5'i sağlayan ve bir üreteci olan bir kategorinin yeterince injektif nesnesi olduğunu, dolayısıyla bir uzay üzerindeki değişmeli grup demetlerinin türetilmiş funktörleri olduğunu ispatladı.
 

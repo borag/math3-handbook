@@ -38,13 +38,13 @@ $g \circ f$ bileşkesi yalnızca $f$'nin hedefi $g$'nin kaynağı olduğunda tan
 Aksiyomlar morfizmalar arasındaki denklemlerdir ve bu tür denklemleri en iyi resimler gösterir. Diyagram, nesnelerin nokta, morfizmaların da aralarındaki ok olarak çizildiği bir resimdir.
 
 ::: definition def:cat-commutative-diagram (Değişmeli diyagram)
-Bir kategorideki diyagram, nesnelerden ve aralarındaki morfizmalardan oluşan, nokta ve ok olarak çizilen bir kümedir. **Değişmeli diyagram** (commutative diagram), aynı başlangıç ve aynı bitişe sahip her iki ok yolunun bileşkesinin aynı olduğu bir diyagramdır.
+Bir kategorideki diyagram, nesnelerden ve aralarındaki morfizmalardan oluşan, nokta ve ok olarak çizilen bir kümedir. **Değişmeli diyagram** (commutative diagram), aynı başlangıç ve aynı bitişe sahip herhangi iki ok yolunun bileşkesinin aynı olduğu bir diyagramdır.
 :::
 
 ::: lean def:cat-commutative-diagram
 :::
 
-Bir diyagram değişmeli diyagramsa diyagramın *değişmeli olduğunu* söyleriz. $f \colon X \to Y$, $g \colon Y \to Z$ ve $h \colon X \to Z$ içeren bir üçgen, $h = g \circ f$ olduğunda değişmelidir. $f \colon A \to B$, $g \colon B \to D$, $u \colon A \to C$ ve $v \colon C \to D$ içeren bir kare, $g \circ f = v \circ u$ olduğunda değişmelidir. Bir nesnedeki sıfır uzunluklu yol onun birimidir. Bu yüzden değişmeli bir diyagramdaki bir $e \colon X \to X$ döngüsü, döngünün dışarıda tutulduğu söylenmedikçe $1_X$ olmalıdır.
+Bir diyagram değişmeli diyagramsa diyagramın *değişmeli olduğunu* söyleriz. $f \colon X \to Y$, $g \colon Y \to Z$ ve $h \colon X \to Z$ içeren bir üçgen, $h = g \circ f$ olduğunda değişmelidir. $f \colon A \to B$, $g \colon B \to D$, $u \colon A \to C$ ve $v \colon C \to D$ içeren bir kare, $g \circ f = v \circ u$ olduğunda değişmelidir. Bir nesnedeki sıfır uzunluklu yol onun birimidir. Bu yüzden değişmeli bir diyagramdaki bir $e \colon X \to X$ ilmeği, ilmeğin dışarıda tutulduğu söylenmedikçe $1_X$ olmalıdır.
 
 @fig:cat-axioms iki aksiyomu değişmeli diyagramlar olarak çiziyor. Sol panelde $W$'den $Z$'ye iki bileşke üzerinden giden yollar, birleşme kuralının iki tarafıdır. Aksiyom, bütün diyagramın değişmeli olduğunu söyler. Sağ panelde her üçgenin bir kenarında bir birim vardır.
 
@@ -96,7 +96,7 @@ Sonlu bir kategori bir tabloyla verilebilir. Nesneleri $0, \dots, n - 1$, morfiz
 
 ::: algorithm alg:cat-check (Sonlu bir kategorinin aksiyomlarını kontrol edin)
 1. her kaynağın ve hedefin bir nesne olduğunu ve $x$'in biriminin $x$'ten $x$'e gittiğini kontrol edin
-2. her $(g, f)$ morfizma çifti için
+2. her $(g, f)$ morfizma ikilisi için
 3. | $g \circ f$'nin ancak ve ancak $f$'nin hedefi $g$'nin kaynağı ise tanımlı olduğunu kontrol edin
 4. | tanımlıysa $g \circ f$'nin $f$'nin kaynağından $g$'nin hedefine gittiğini kontrol edin
 5. her $f \colon x \to y$ morfizması için $1_y \circ f = f$ ve $f \circ 1_x = f$ eşitliklerini kontrol edin

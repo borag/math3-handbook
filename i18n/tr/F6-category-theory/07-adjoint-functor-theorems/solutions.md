@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:aft-question
-1. $\mathsf{Ord}^{\mathrm{op}}$ içindeki bir limit, $\mathsf{Ord}$ içindeki bir en küçük üst sınırdır, bu yüzden limit $\omega$'dır. Ayakları, $\mathsf{Ord}^{\mathrm{op}}$ içindeki $\omega \to 2$, $\omega \to 5$ ve $\omega \to \omega$ morfizmalarıdır. Bunlar $2, 5, \omega \le \omega$ olduğu için vardır. Üçüncü bacak birim morfizmadır.
+1. $\mathsf{Ord}^{\mathrm{op}}$ içindeki bir limit, $\mathsf{Ord}$ içindeki bir en küçük üst sınırdır, bu yüzden limit $\omega$'dır. Bacakları, $\mathsf{Ord}^{\mathrm{op}}$ içindeki $\omega \to 2$, $\omega \to 5$ ve $\omega \to \omega$ morfizmalarıdır. Bunlar $2, 5, \omega \le \omega$ olduğu için vardır. Üçüncü bacak birim morfizmadır.
 2. Bir $k \to j$ morfizması ancak ve ancak $j \le k$ ise vardır. Bu yüzden $n$'den her nesneye bir morfizma vardır ve $n$ başlangıç nesnesidir. $0$'a ise her nesneden bir morfizma gelir ve $0$ son nesnedir.
 3. Görüntüdeki bir $(f(a_i))$ ailesi için $\bigvee_i f(a_i) = f(\bigvee_i a_i)$ olur, çünkü $f$ en küçük üst sınırları korur. Bu yüzden en küçük üst sınır görüntünün içindedir.
 :::
@@ -73,7 +73,7 @@ $G'$ fonksiyonu onları korumaz: $G'(\{0\} \cap \{1\}) = G'(\varnothing) = 0$ am
 :::
 
 ::: solution exr:aft-initial-limit
-$1_{\mathcal{C}}$ üzerinde bir $(L, p)$ konisinin her $X$ için bir $p_X \colon L \to X$ ayağı vardır ve her $f \colon Y \to X$ için $f \circ p_Y = p_X$ olur.
+$1_{\mathcal{C}}$ üzerinde bir $(L, p)$ konisinin her $X$ için bir $p_X \colon L \to X$ bacağı vardır ve her $f \colon Y \to X$ için $f \circ p_Y = p_X$ olur.
 
 $I$ bir başlangıç nesnesi olsun ve $p_X$, tek $I \to X$ morfizması olsun. Koni koşulu teklikten gelir. $(T, t)$ bir koni olsun. $p_X \colon I \to X$ için koni koşulu $p_X \circ t_I = t_X$ verir, bu yüzden $t_I$ bir koni morfizmasıdır. $u \colon T \to I$ başka bir koni morfizması ise $p_I = 1_I$ olduğundan $u = p_I \circ u = t_I$ olur. Böylece $(I, p)$ bir limittir.
 
@@ -103,9 +103,9 @@ $ab = ba$ bağıntısı, bir çarpımda ya da bir alt grupta, ancak ve ancak her
 :::
 
 ::: solution exr:aft-weakly-terminal
-Bir $W$ kümesi $\mathcal{C}$ içinde zayıf son ise $\mathcal{C}^{\mathrm{op}}$ içinde zayıf başlangıçtır ve $\mathcal{C}^{\mathrm{op}}$ tam ise $\mathcal{C}$ kotamdır. Bu yüzden $\mathcal{C}^{\mathrm{op}}$ için @thm:aft-initial düal önermeyi verir. @thm:aft-general teoreminin düali şöyledir: $\mathcal{C}$ kotam ve $F \colon \mathcal{C} \to \mathcal{D}$ bir funktör olsun. O zaman $F$'nin bir sağ eşleniği, ancak ve ancak $F$ kolimitleri koruyorsa ve $\mathcal{D}$'nin her $Y$ nesnesi için, her $g \colon F(X) \to Y$ morfizmasının bir $i$ ve bir $h$ için $g = g_i \circ F(h)$ biçiminde çarpanlarına ayrıldığı bir $g_i \colon F(A_i) \to Y$ morfizmaları kümesi varsa vardır.
+Bir $W$ kümesi $\mathcal{C}$ içinde zayıf son ise $\mathcal{C}^{\mathrm{op}}$ içinde zayıf başlangıçtır ve $\mathcal{C}^{\mathrm{op}}$ tam ise $\mathcal{C}$ kotamdır. Bu yüzden $\mathcal{C}^{\mathrm{op}}$ için @thm:aft-initial dual önermeyi verir. @thm:aft-general teoreminin duali şöyledir: $\mathcal{C}$ kotam ve $F \colon \mathcal{C} \to \mathcal{D}$ bir funktör olsun. O zaman $F$'nin bir sağ eşleniği, ancak ve ancak $F$ kolimitleri koruyorsa ve $\mathcal{D}$'nin her $Y$ nesnesi için, her $g \colon F(X) \to Y$ morfizmasının bir $i$ ve bir $h$ için $g = g_i \circ F(h)$ biçiminde çarpanlarına ayrıldığı bir $g_i \colon F(A_i) \to Y$ morfizmaları kümesi varsa vardır.
 
-$U \colon \mathsf{Top} \to \mathsf{Set}$ için $\mathsf{Top}$ kotamdır ve @thm:lim-top gereğince $U$ kolimitleri korur. $g \colon U(X) \to S$ olsun. $g(X)$ kümesine $g$'nin varış topolojisini verin. O zaman $g$, sürekli bir $X \to g(X)$ dönüşümünün ardından $g(X) \to S$ içerme fonksiyonunun uygulanmasıdır. Böylece $S$'nin alt kümeleri üzerindeki uzaylar, içermeleriyle birlikte düal çözüm kümesini oluşturur. Sağ eşlenik $S$'yi aşikâr topolojili $S$'ye gönderir, çünkü aşikâr bir uzaya giden her fonksiyon süreklidir.
+$U \colon \mathsf{Top} \to \mathsf{Set}$ için $\mathsf{Top}$ kotamdır ve @thm:lim-top gereğince $U$ kolimitleri korur. $g \colon U(X) \to S$ olsun. $g(X)$ kümesine $g$'nin varış topolojisini verin. O zaman $g$, sürekli bir $X \to g(X)$ dönüşümünün ardından $g(X) \to S$ içerme fonksiyonunun uygulanmasıdır. Böylece $S$'nin alt kümeleri üzerindeki uzaylar, içermeleriyle birlikte dual çözüm kümesini oluşturur. Sağ eşlenik $S$'yi aşikâr topolojili $S$'ye gönderir, çünkü aşikâr bir uzaya giden her fonksiyon süreklidir.
 :::
 
 ::: solution exr:aft-small-cocomplete

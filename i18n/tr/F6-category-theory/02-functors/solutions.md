@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fnt-cat
-1. Bir $\mathsf{2} \to \mathsf{2}$ funktörü, @exr:fnt-monotone gereğince, $\{0 \le 1\}$ üzerinde monoton bir dönüşümdür. $3$ tane vardır: iki sabit dönüşüm ve birim dönüşüm. $0$ ile $1$'i değiştiren dönüşüm monoton değildir. $\mathsf{Cat}$ içinde yalnızca birim dönüşüm bir izomorfizmadır.
+1. Bir $\mathsf{2} \to \mathsf{2}$ funktörü, @exr:fnt-monotone gereğince, $\{0 \le 1\}$ üzerinde monoton bir dönüşümdür. $3$ tane vardır: iki sabit dönüşüm ve birim dönüşüm. $0$ ile $1$'in yerlerini değiştiren dönüşüm monoton değildir. $\mathsf{Cat}$ içinde yalnızca birim dönüşüm bir izomorfizmadır.
 2. $\operatorname{Hom}(f, g)(h) = 1_{\mathbb{N}} \circ h \circ f$, yani $0 \mapsto h(1) = 6$ olan $\{0\} \to \mathbb{N}$ dönüşümü.
 3. Evet. $f \colon X \to X'$ ve $g \colon Y \to Y'$ dönüşüm çifti, $f \times g \colon X \times Y \to X' \times Y'$, $(x, y) \mapsto (f(x), g(y))$ dönüşümüne gider. Dönüşüm her koordinata ayrı ayrı etki ettiği için yasalar sağlanır.
 :::
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:fnt-forget-faithful
-Altta yatan dönüşümü aynı olan iki homomorfizma eşittir, bu yüzden $U$ sadıktır. Tam değildir: $\mathbb{Z}/2$'nin $0$ ile $1$'i değiştiren dönüşümü bir homomorfizma değildir, çünkü $0$'ı sabit tutmaz. İki farklı grubun altta yatan kümesi aynı olabilir: $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ ikisi de $\{0, 1, 2, 3\}$ kümesi üzerine kurulabilir. Yani $U$ nesneler üzerinde birebir değildir.
+Altta yatan dönüşümü aynı olan iki homomorfizma eşittir, bu yüzden $U$ sadıktır. Tam değildir: $\mathbb{Z}/2$'nin $0$ ile $1$'in yerlerini değiştiren dönüşümü bir homomorfizma değildir, çünkü $0$'ı sabit tutmaz. İki farklı grubun altta yatan kümesi aynı olabilir: $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ ikisi de $\{0, 1, 2, 3\}$ kümesi üzerine kurulabilir. Yani $U$ nesneler üzerinde birebir değildir.
 :::
 
 ::: solution exr:fnt-monotone
@@ -69,7 +69,7 @@ Birim funktör $1_X$'i $1_X$'e, $g \circ f$'yi $g \circ f$'ye gönderir. Sabit f
 :::
 
 ::: solution exr:fnt-split-mono
-$r \circ m = 1$ ise $F(r) \circ F(m) = F(1) = 1$ olur, bu yüzden $F(m)$ parçalanan bir monomorfizmadır. Şimdi $F$ tam ve sadık olsun ve $F(f) \colon F(X) \to F(Y)$ dönüşümünün tersi $h$ olsun. $F$ tam olduğu için bir $g \colon Y \to X$ için $h = F(g)$'dir. O zaman $F(g \circ f) = h \circ F(f) = 1 = F(1_X)$ olur ve $F$ sadık olduğu için $g \circ f = 1_X$'tir. Aynı biçimde $f \circ g = 1_Y$'dir. Demek ki $f$ bir izomorfizmadır.
+$r \circ m = 1$ ise $F(r) \circ F(m) = F(1) = 1$ olur, bu yüzden $F(m)$ parçalanan bir monomorfizmadır. Şimdi $F$ tam ve sadık olsun ve $F(f) \colon F(X) \to F(Y)$ morfizmasının tersi $h$ olsun. $F$ tam olduğu için bir $g \colon Y \to X$ için $h = F(g)$'dir. O zaman $F(g \circ f) = h \circ F(f) = 1 = F(1_X)$ olur ve $F$ sadık olduğu için $g \circ f = 1_X$'tir. Aynı biçimde $f \circ g = 1_Y$'dir. Demek ki $f$ bir izomorfizmadır.
 :::
 
 ::: solution exr:fnt-pi0
@@ -91,7 +91,7 @@ Değişmeli gruplar arasındaki bir homomorfizma $\mathsf{Ab}$ içinde de $\math
 :::
 
 ::: solution exr:fnt-count-nats
-1. Burada $G(u)$ birim dönüşümdür, bu yüzden koşul $a_0 = a_1 \circ u$'dur. $a_1 \colon \{0, 1\} \to \{0, 1\}$ dönüşümlerinin $4$ tanesinin her biri tek bir $a_0$ verir. Değerler sırayla yazılırsa: $a_1 = (0, 1)$ için $a_0 = (0, 0, 1)$; $a_1 = (1, 0)$ için $a_0 = (1, 1, 0)$; $a_1 = (0, 0)$ için $a_0 = (0, 0, 0)$; $a_1 = (1, 1)$ için $a_0 = (1, 1, 1)$. Yani $4$ tane vardır.
+1. Burada $G(u)$ birim dönüşümdür, bu yüzden koşul $a_0 = a_1 \circ u$'dur. $4$ tane olan $a_1 \colon \{0, 1\} \to \{0, 1\}$ dönüşümlerinin her biri tek bir $a_0$ verir. Değerler sırayla yazılırsa: $a_1 = (0, 1)$ için $a_0 = (0, 0, 1)$; $a_1 = (1, 0)$ için $a_0 = (1, 1, 0)$; $a_1 = (0, 0)$ için $a_0 = (0, 0, 0)$; $a_1 = (1, 1)$ için $a_0 = (1, 1, 1)$. Yani $4$ tane vardır.
 2. Koşul $x = 0, 1, 2$ için $u(a_0(x)) = a_1(u(x))$'tir. Yani $a_0(x)$, $u^{-1}(a_1(u(x)))$ içinde olmalıdır ve $u^{-1}(0) = \{0, 1\}$ kümesinin $2$, $u^{-1}(1) = \{2\}$ kümesinin $1$ elemanı vardır. $a_1 = (0, 1)$ için: $a_0$ için $2 \cdot 2 \cdot 1 = 4$ seçim. $a_1 = (0, 0)$ için: $2 \cdot 2 \cdot 2 = 8$. $a_1 = (1, 1)$ için: $1$. $a_1 = (1, 0)$ için: $1 \cdot 1 \cdot 2 = 2$. Toplam $4 + 8 + 1 + 2 = 15$'tir.
 3. Paketin `TestSetNats` testi iki funktörü de `SetFunctor` türünde değerler olarak kurar ve `SetNats(F, F)` değerinin $15$, `SetNats(F, G)` değerinin $4$ olduğunu kontrol eder.
 :::
@@ -120,7 +120,7 @@ $x^2 - 1$ polinomunun $K$ içinde en çok $1$ ve $-1$ olmak üzere $2$ kökü va
 :::
 
 ::: solution exr:fnt-mono-components
-$\alpha \circ \beta = \alpha \circ \gamma$ olacak biçimde $\beta, \gamma \colon H \Rightarrow F$ olsun. Dikey bileşke bileşenlerle hesaplanır, bu yüzden her $X$ için $\alpha_X \circ \beta_X = \alpha_X \circ \gamma_X$'tir. $\alpha_X$ bir monomorfizma olduğu için $\beta_X = \gamma_X$'tir, yani $\beta = \gamma$'dır. Düal olarak, her $\alpha_X$ bir epimorfizma ise $\beta \circ \alpha = \gamma \circ \alpha$ eşitliği $\beta_X \circ \alpha_X = \gamma_X \circ \alpha_X$ verir, yani $\beta_X = \gamma_X$ olur ve $\alpha$, $[\mathcal{C}, \mathcal{D}]$ içinde bir epimorfizmadır.
+$\alpha \circ \beta = \alpha \circ \gamma$ olacak biçimde $\beta, \gamma \colon H \Rightarrow F$ olsun. Dikey bileşke bileşenlerle hesaplanır, bu yüzden her $X$ için $\alpha_X \circ \beta_X = \alpha_X \circ \gamma_X$'tir. $\alpha_X$ bir monomorfizma olduğu için $\beta_X = \gamma_X$'tir, yani $\beta = \gamma$'dır. Dual olarak, her $\alpha_X$ bir epimorfizma ise $\beta \circ \alpha = \gamma \circ \alpha$ eşitliği $\beta_X \circ \alpha_X = \gamma_X \circ \alpha_X$ verir, yani $\beta_X = \gamma_X$ olur ve $\alpha$, $[\mathcal{C}, \mathcal{D}]$ içinde bir epimorfizmadır.
 :::
 
 ::: solution exr:fnt-whiskering
@@ -131,7 +131,7 @@ $\alpha \circ \beta = \alpha \circ \gamma$ olacak biçimde $\beta, \gamma \colon
 
 ::: solution exr:fnt-transpose-inverse
 1. Satırları $(a, b)$ ve $(c, d)$ olan $A$ için $\det A = ad - bc$'dir. Bir $f$ halka homomorfizması $f(ad - bc) = f(a) f(d) - f(b) f(c) = \det f(A)$ verir.
-2. $\sigma_R(A) = (A^{\mathsf T})^{-1}$ yazın. O zaman $\sigma_R(AB) = (B^{\mathsf T} A^{\mathsf T})^{-1} = (A^{\mathsf T})^{-1} (B^{\mathsf T})^{-1} = \sigma_R(A) \sigma_R(B)$'dir, yani $\sigma_R$ bir homomorfizmadır ve $\sigma_R \circ \sigma_R$ birim dönüşümdür, bu yüzden bir izomorfizmadır. Elemanlara uygulanan bir $f$ halka homomorfizması devrikle sıra değiştirir ve $f(A) f(A^{-1}) = f(A A^{-1}) = 1$ olduğundan tersle de sıra değiştirir. Yani $f(\sigma_R(A)) = \sigma_S(f(A))$'dır ve bu doğallıktır.
+2. $\sigma_R(A) = (A^{\mathsf T})^{-1}$ yazın. O zaman $\sigma_R(AB) = (B^{\mathsf T} A^{\mathsf T})^{-1} = (A^{\mathsf T})^{-1} (B^{\mathsf T})^{-1} = \sigma_R(A) \sigma_R(B)$'dir, yani $\sigma_R$ bir homomorfizmadır ve $\sigma_R \circ \sigma_R$ birim dönüşümdür, bu yüzden bir izomorfizmadır. Elemanlara uygulanan bir $f$ halka homomorfizması devrik almayla değişmelidir ve $f(A) f(A^{-1}) = f(A A^{-1}) = 1$ olduğundan ters almayla da değişmelidir. Yani $f(\sigma_R(A)) = \sigma_S(f(A))$'dır ve bu doğallıktır.
 3. $A$'nın satırları $(1, 1)$ ve $(0, 1)$, $B$'nin satırları $(1, 0)$ ve $(1, 1)$ olsun; $n > 2$ ise birim matrisle tamamlayın. O zaman $AB$'nin satırları $(2, 1)$ ve $(1, 1)$, $BA$'nın satırları $(1, 1)$ ve $(1, 2)$'dir. $R$ içinde $1 \neq 0$ olduğu için $AB \neq BA$'dır ve ayrıca $A^{\mathsf T} B^{\mathsf T} = (BA)^{\mathsf T} \neq (AB)^{\mathsf T}$'dir. Yani $A \mapsto A^{\mathsf T}$ çarpımları korumaz.
 :::
 
@@ -149,6 +149,6 @@ $\alpha \circ \beta = \alpha \circ \gamma$ olacak biçimde $\beta, \gamma \colon
 
 ::: solution exr:fnt-center-category
 1. Birim dönüşüm merkezdedir ve merkezin iki elemanının dikey bileşkesi de merkezdedir, bu yüzden merkez bir monoiddir. $\alpha$ ve $\beta$ merkezde olsun ve $1_{\mathcal{C}}$'nin birim dönüşümünü $1$ ile yazın. @def:fnt-horizontal içindeki bileşenler $\alpha \ast 1 = \alpha = 1 \ast \alpha$ verir. Şimdi @thm:fnt-interchange içindeki bütün funktörleri $1_{\mathcal{C}}$'ye eşit alın. O zaman $\alpha \circ \beta = (\alpha \circ 1) \ast (1 \circ \beta) = (\alpha \ast 1) \circ (1 \ast \beta) = \alpha \ast \beta$ olur ve aynı biçimde $\beta \circ \alpha = (1 \circ \alpha) \ast (\beta \circ 1) = (1 \ast \beta) \circ (\alpha \ast 1) = \alpha \ast \beta$'dır. Yani $\alpha \circ \beta = \beta \circ \alpha$'dır.
-2. $\mathsf{B}G$'nin birim dönüşümünden kendisine bir doğal dönüşüm, @ex:fnt-horizontal gereğince, her $g \in G$ için $g c = c g$ olan tek bir $c$ elemanıdır. Bunlar $G$'nin merkezinin elemanlarıdır ve bileşke çarpımdır.
-3. $r \in R$ için $r$ ile çarpma, $R$ değişmeli olduğu için her modülde $R$-doğrusaldır ve her $R$-doğrusal dönüşümle sıra değiştirir. Yani merkezdedir. Tersine, $\alpha$ merkezde olsun ve $r = \alpha_R(1)$ alın. $m \in M$ için $h_m \colon R \to M$, $s \mapsto sm$ dönüşümü $R$-doğrusaldır ve doğallık $\alpha_M(m) = h_m(\alpha_R(1)) = rm$ verir. Farklı $r$ değerleri $R$ üzerinde farklı dönüşümler verir. Yani merkez ile $R$ arasında birebir örten bir fonksiyon vardır.
+2. $\mathsf{B}G$'nin birim funktöründen kendisine bir doğal dönüşüm, @ex:fnt-horizontal gereğince, her $g \in G$ için $g c = c g$ olan bir $c$ elemanıdır. Bunlar $G$'nin merkezinin elemanlarıdır ve bileşke çarpımdır.
+3. $r \in R$ için $r$ ile çarpma, $R$ değişmeli olduğu için her modülde $R$-doğrusaldır ve her $R$-doğrusal dönüşümle değişmelidir. Yani merkezdedir. Tersine, $\alpha$ merkezde olsun ve $r = \alpha_R(1)$ alın. $m \in M$ için $h_m \colon R \to M$, $s \mapsto sm$ dönüşümü $R$-doğrusaldır ve doğallık $\alpha_M(m) = h_m(\alpha_R(1)) = rm$ verir. Farklı $r$ değerleri $R$ üzerinde farklı dönüşümler verir. Yani merkez ile $R$ arasında birebir örten bir fonksiyon vardır.
 :::

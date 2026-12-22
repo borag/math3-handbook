@@ -32,7 +32,7 @@ Bir parçalanan koeşitleyici ile onun iki kesiti ve bir monadın her cebirinin 
 2. *Örten fonksiyonlar.* $\mathsf{Set}$'te $e \colon B \to C$, $s$ kesiti olan örten bir fonksiyon olsun. $A = \{(b, b') : e(b) = e(b')\}$ kümesinin iki izdüşümü $f$ ve $g$ olsun ve $t(b) = (b, s(e(b)))$ olsun. O zaman $f \circ t = 1$ ve $g \circ t = s \circ e$ olur.
 3. *Parçalanan idempotentler.* $e \circ s = 1_C$ olsun ve $p = s \circ e$ alın. O zaman $1_B, p \colon B \to B$, $e$, $s$ ve $t = 1_B$ bir parçalanan koeşitleyici oluşturur, çünkü $e \circ p = e \circ s \circ e = e$.
 
-$G \colon \mathcal{D} \to \mathcal{C}$ bir funktör olsun. $G(f)$ ile $G(g)$, $\mathcal{C}$'deki bir parçalanan koeşitleyicinin parçası olduğunda $\mathcal{D}$'deki $f, g \colon A \to B$ çiftine $G$-parçalanan çift deriz. Böyle bir çiftin koeşitleyicisini yaratmak, bir limiti yaratmanın düalidir (@def:lim-preserves).
+$G \colon \mathcal{D} \to \mathcal{C}$ bir funktör olsun. $G(f)$ ile $G(g)$, $\mathcal{C}$'deki bir parçalanan koeşitleyicinin parçası olduğunda $\mathcal{D}$'deki $f, g \colon A \to B$ çiftine $G$-parçalanan çift deriz. Böyle bir çiftin koeşitleyicisini yaratmak, bir limiti yaratmanın dualidir (@def:lim-preserves).
 
 ## Monadik funktörler
 

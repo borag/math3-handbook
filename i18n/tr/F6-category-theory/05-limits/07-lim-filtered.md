@@ -10,7 +10,7 @@ Bir küme zincirinin kolimiti onun birleşimidir ve birleşimin her elemanı zin
 
 ## Filtreli kategoriler
 
-Bir [[directed-set|yönlendirilmiş küme]]de her iki elemanın bir üst sınırı vardır. Filtreli bir kategori aynı şeyi nesneler için ister. Ayrıca iki paralel morfizmanın daha sonra eşit olmasını da ister.
+Bir [[directed-set|yönlendirilmiş küme]]de herhangi iki elemanın bir üst sınırı vardır. Filtreli bir kategori aynı şeyi nesneler için ister. Ayrıca iki paralel morfizmanın daha sonra eşit olmasını da ister.
 
 ::: definition def:lim-filtered (Filtreli kategori ve filtreli kolimit)
 Aşağıdaki üç koşul sağlandığında $J$ kategorisine **filtreli kategori** (filtered category) denir.
@@ -76,13 +76,13 @@ Son iddia için, $s_i(x) = s_i(x')$ olsun; $D(u)(x) = D(v)(x')$ olacak şekilde 
 $\frac{1}{n!} \mathbb{Z}$ grup zinciri ve birleşimi $\mathbb{Q}$. Dört satır, $n = 1, 2, 3, 4$ için $\frac{1}{n!} \mathbb{Z}$ grubunun $[0, 1]$ aralığındaki $0, 1/n!, \dots, 1$ noktalarını gösterir. Her satır bir sonrakinin içindedir ve zincirin birleşimi $\mathbb{Q}$'dur. Program, $n \le 6$ için $\frac{1}{n!} \mathbb{Z} \subseteq \frac{1}{(n+1)!} \mathbb{Z}$ olduğunu ve $1 \le q \le 30$ olan her $p/q$ kesrinin $\frac{1}{q!} \mathbb{Z}$ içinde bulunduğunu kontrol eder. Satırların sonlu kümelerinden oluşan zincirin kolimitini birleştir-bul ile hesaplar ve son satırın $25$ noktasını bulur.
 :::
 
-1. *Rasyonel sayılar.* $\frac{1}{n!} \mathbb{Z}$ grupları bir zincir oluşturur, çünkü $\frac{1}{n!} = \frac{n+1}{(n+1)!}$. $q \ge 1$ olan her $p/q$ kesri $\frac{1}{q!} \mathbb{Z}$ içindedir, çünkü $q$, $q!$'i böler. Böylece zincirin $\mathsf{Set}$ içindeki kolimiti $\mathbb{Q}$'dur. Bu, aynı zamanda $\mathsf{Ab}$ içindeki kolimittir. Birleşimin iki elemanı zincirin tek bir grubunda bulunur, bu yüzden toplamları orada tanımlıdır ve homomorfizmalardan oluşan bir kokoni birleşim üzerinde bir homomorfizma verir.
+1. *Rasyonel sayılar.* $\frac{1}{n!} \mathbb{Z}$ grupları bir zincir oluşturur, çünkü $\frac{1}{n!} = \frac{n+1}{(n+1)!}$. $q \ge 1$ olan her $p/q$ kesri $\frac{1}{q!} \mathbb{Z}$ içindedir, çünkü $q$, $q!$'i böler. Böylece zincirin $\mathsf{Set}$ içindeki kolimiti $\mathbb{Q}$'dur. Bu, aynı zamanda $\mathsf{Ab}$ içindeki kolimittir. Birleşimin herhangi iki elemanı zincirin tek bir grubunda bulunur, bu yüzden toplamları orada tanımlıdır ve homomorfizmalardan oluşan bir kokoni birleşim üzerinde bir homomorfizma verir.
 2. *Prüfer grubu.* Bir $p$ asalını sabitleyin ve $D(n) = \mathbb{Z}/p^n$ olsun; homomorfizmalar $\mathbb{Z}/p^n \to \mathbb{Z}/p^{n+1}$, $x \mapsto p x$ olsun. $x \mapsto x / p^n$ homomorfizmaları $\mathbb{Z}/p^n$ grubunu $\mathbb{Q}/\mathbb{Z}$ grubunun $\frac{1}{p^n} \mathbb{Z} / \mathbb{Z}$ alt grubuyla özdeşleştirir. Bu homomorfizmalarla $x \mapsto p x$ homomorfizması içerme olur, çünkü $x / p^n = p x / p^{n+1}$. Yani kolimit, Prüfer grubu olan $\mathbb{Z}[1/p] / \mathbb{Z}$ birleşimidir. Bu grup sonsuzdur ve her elemanının mertebesi $p$'nin bir kuvvetidir.
 3. *Filizler.* $a$, bir $X$ uzayının bir noktası olsun. Kısıtlamalarla birlikte $U \mapsto C(U, \mathbb{R})$ kuralı, $a$'nın açık komşuluklarından oluşan kısmi sıralı kümenin karşıtı üzerinde bir diyagramdır. @prop:lim-filtered-set gereğince kolimiti, $a$ noktasındaki filizlerin kümesidir: iki fonksiyon, $a$'nın daha küçük bir komşuluğunda çakışıyorsa aynı filize sahiptir. Burada kısıtlama fonksiyonları birebir değildir, bu yüzden kolimit bir birleşim değildir. Bölüm 12 bu kolimite sap der.
 
 ## Filtreli kolimitler sonlu limitlerle yer değiştirir
 
-$D \colon J \times K \to \mathsf{Set}$ bir funktör olsun. $D(u, 1_k)$ yerine $D(u, k)$, $D(1_j, e)$ yerine $D(j, e)$ yazın. Her $k$ için $C(k) = \operatorname{colim}_j D(j, k)$ olsun ve $y \in D(j, k)$ sınıfını $[j, y]$ ile yazın. $\lim_k D(j, k)$'dan $\lim_k C(k)$'ya giden $(x_k)_k \mapsto ([j, x_k])_k$ fonksiyonları $j$ bakımından bir kokoni oluşturur. Bu yüzden şu fonksiyonu verirler:
+$D \colon J \times K \to \mathsf{Set}$ bir funktör olsun. $D(u, 1_k)$ yerine $D(u, k)$, $D(1_j, e)$ yerine $D(j, e)$ yazın. Her $k$ için $C(k) = \operatorname{colim}_j D(j, k)$ olsun ve $y \in D(j, k)$ elemanının sınıfını $[j, y]$ ile yazın. $\lim_k D(j, k)$'dan $\lim_k C(k)$'ya giden $(x_k)_k \mapsto ([j, x_k])_k$ fonksiyonları $j$ bakımından bir kokoni oluşturur. Bu yüzden şu fonksiyonu verirler:
 $$ \varphi \colon \operatorname{colim}_j \lim_k D(j, k) \to \lim_k \operatorname{colim}_j D(j, k) . $$
 
 ::: theorem thm:lim-filtered-commute (Filtreli kolimitler sonlu limitlerle yer değiştirir)

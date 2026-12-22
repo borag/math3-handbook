@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:adj-reflective
 1. Burulma alt grubu $\mathbb{Z}/4 \oplus \mathbb{Q}/\mathbb{Z}$'dir, çünkü $\mathbb{Q}/\mathbb{Z}$'nin her elemanının mertebesi sonludur. Bu yüzden yansıma $\mathbb{Z}^2$'dir.
-2. $X$'in boş olmayan her açık kümesi $1$'i içerir, bu yüzden boş olmayan iki açık küme her zaman kesişir. $X$'ten bir Hausdorff uzayına giden sürekli bir $f$ dönüşümü iki değer alsaydı, bu değerlerin ayrık açık komşulukları ayrık ve boş olmayan açık kümelere geri çekilirdi. Yani $f$ sabittir. Bu yüzden Hausdorff yansıması bir noktadır ve $3$ noktalı ayrık bir uzaya $3$ sürekli dönüşüm vardır.
+2. $X$'in boş olmayan her açık kümesi $1$'i içerir, bu yüzden boş olmayan herhangi iki açık küme her zaman kesişir. $X$'ten bir Hausdorff uzayına giden sürekli bir $f$ dönüşümü iki değer alsaydı, bu değerlerin ayrık açık komşulukları ayrık ve boş olmayan açık kümelere geri çekilirdi. Yani $f$ sabittir. Bu yüzden Hausdorff yansıması bir noktadır ve $3$ noktalı ayrık bir uzaya $3$ sürekli dönüşüm vardır.
 3. Birim $S \to U(D(S))$ birim fonksiyondur, yani bir izomorfizmadır, bu yüzden @thm:adj-reflective gereğince $D$ tam sadıktır. Kobirim $D(U(X)) \to X$ yalnızca $X$ ayrık olduğunda bir izomorfizmadır, bu yüzden $U$ tam sadık değildir. Gerçekten de $2$ noktalı aşikâr bir uzaydan $2$ noktalı ayrık bir uzaya giden birim fonksiyon sürekli değildir.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:adj-galois
 1. $3n \le k$ ancak ve ancak $n \le k/3$ ise, yani $n \le \lfloor k/3 \rfloor$ ise doğrudur. Bu yüzden üst eşlenik $k \mapsto \lfloor k/3 \rfloor$'tür. Aynı biçimde $k \le 3n$ ancak ve ancak $\lceil k/3 \rceil \le n$ ise doğrudur, bu yüzden $m$'nin alt eşleniği $k \mapsto \lceil k/3 \rceil$'tür.
-2. Zincir bir tam kafestir. @prop:adj-galois-meets önermesinin düali gereğince, monoton bir fonksiyonun üst eşleniği ancak ve ancak bütün en küçük üst sınırları koruyorsa vardır. Bir zincir üzerindeki monoton bir fonksiyon ikili olanları korur, boş kümenin en küçük üst sınırı ise $0$'dır, bu yüzden koşul $f(0) = 0$'dır. Bu fonksiyonlar $f(0) = 0 \le f(1) \le f(2)$ olanlardır ve bunlar $6$ tanedir.
+2. Zincir bir tam kafestir. @prop:adj-galois-meets önermesinin duali gereğince, monoton bir fonksiyonun üst eşleniği ancak ve ancak bütün en küçük üst sınırları koruyorsa vardır. Bir zincir üzerindeki monoton bir fonksiyon ikili olanları korur, boş kümenin en küçük üst sınırı ise $0$'dır, bu yüzden koşul $f(0) = 0$'dır. Bu fonksiyonlar $f(0) = 0 \le f(1) \le f(2)$ olanlardır ve bunlar $6$ tanedir.
 3. $\{1, 2, 3\}$'ün kapalı alt kümeleri $\varnothing$, $\{1, 2\}$, $\{3\}$ ve $\{1, 2, 3\}$'tür. $\{a, b, c\}$'nin kapalı alt kümeleri $\varnothing$, $\{a\}$, $\{b\}$ ve $\{a, b\}$'dir. O zaman $f_\ast(\{1\} \cap \{2\}) = \varnothing$ ama $f_\ast(\{1\}) \cap f_\ast(\{2\}) = \{a\}$.
 :::
 
@@ -83,7 +83,7 @@ Cisimler arasındaki bütün homomorfizmalar birebirdir, bu yüzden $\mathsf{Fie
 :::
 
 ::: solution exr:adj-ring-forgetful
-Bir sol eşlenik başlangıç nesnesini başlangıç nesnesine gönderir. Başlangıç halkası, kümesi sonsuz olan $\mathbb{Z}$'dir ve başlangıç değişmeli grubu, kümesi tek noktalı olan $\{0\}$'dır. Başlangıç kümesi boştur, bu yüzden iki unutkan funktör de sol eşlenik değildir. $\mathsf{Ab} \to \mathsf{Grp}$ içermesinin @prop:adj-abelianization gereğince $(-)^{\mathrm{ab}}$ sol eşleniği vardır, bu yüzden @thm:adj-preserves-limits gereğince limitleri korur. Doğrudan: değişmeli grupların çarpımı değişmelidir ve $\mathsf{Grp}$ içindeki çarpımdır. İki homomorfizmanın eşitleyicisi her iki kategoride de $\{x : f(x) = g(x)\}$ alt grubudur.
+Bir sol eşlenik başlangıç nesnesini başlangıç nesnesine gönderir. Başlangıç halkası, kümesi sonsuz olan $\mathbb{Z}$'dir ve başlangıç değişmeli grubu, kümesi tek noktalı olan $\{0\}$'dır. Başlangıç kümesi boştur, bu yüzden iki unutkan funktörün hiçbiri sol eşlenik değildir. $\mathsf{Ab} \to \mathsf{Grp}$ içermesinin @prop:adj-abelianization gereğince $(-)^{\mathrm{ab}}$ sol eşleniği vardır, bu yüzden @thm:adj-preserves-limits gereğince limitleri korur. Doğrudan: değişmeli grupların çarpımı değişmelidir ve $\mathsf{Grp}$ içindeki çarpımdır. İki homomorfizmanın eşitleyicisi her iki kategoride de $\{x : f(x) = g(x)\}$ alt grubudur.
 :::
 
 ::: solution exr:adj-mono
@@ -91,7 +91,7 @@ $m \colon Y \to Y'$ bir monomorfizma olsun ve $G(m) \circ a = G(m) \circ b$ olac
 :::
 
 ::: solution exr:adj-two-origins
-İki orijinli doğruda $1/n$ noktalarının dizisi hem $0_1$ hem de $0_2$ orijinlerine yakınsar. Bir Hausdorff uzayında limitler tektir, bu yüzden bir Hausdorff uzayına giden sürekli her dönüşüm $0_1$ ve $0_2$'yi aynı noktaya gönderir. $0_1$ ile $0_2$'yi özdeşleştiren bölüm uzayı, bir Hausdorff uzayı olan $\mathbb{R}$'dir. Yani yansıma, iki orijini de $0$'a gönderen dönüşümle birlikte $\mathbb{R}$'dir. $\mathbb{R}$ üzerindeki sonlu tümleyenler topolojisinde boş olmayan iki açık küme her zaman kesişir. Bir Hausdorff uzayına giden sürekli bir $f$ iki değer alsaydı, bu değerlerin ayrık açık komşulukları ayrık ve boş olmayan açık kümelere geri çekilirdi. Yani $f$ sabittir ve yansıma bir noktadır.
+İki orijinli doğruda $1/n$ noktalarının dizisi hem $0_1$ hem de $0_2$ orijinlerine yakınsar. Bir Hausdorff uzayında limitler tektir, bu yüzden bir Hausdorff uzayına giden sürekli her dönüşüm $0_1$ ve $0_2$'yi aynı noktaya gönderir. $0_1$ ile $0_2$'yi özdeşleştiren bölüm uzayı, bir Hausdorff uzayı olan $\mathbb{R}$'dir. Yani yansıma, iki orijini de $0$'a gönderen dönüşümle birlikte $\mathbb{R}$'dir. $\mathbb{R}$ üzerindeki sonlu tümleyenler topolojisinde boş olmayan herhangi iki açık küme her zaman kesişir. Bir Hausdorff uzayına giden sürekli bir $f$ iki değer alsaydı, bu değerlerin ayrık açık komşulukları ayrık ve boş olmayan açık kümelere geri çekilirdi. Yani $f$ sabittir ve yansıma bir noktadır.
 :::
 
 ::: solution exr:adj-representable
@@ -105,7 +105,7 @@ $F \dashv G$ ise eşleniklik gereğince $\mathcal{C}(X, G(-)) \cong \mathcal{D}(
 :::
 
 ::: solution exr:adj-faithful
-@thm:adj-reflective ispatına göre, $b \colon Y \to Y'$ için $G(b) = \varphi(b \circ \varepsilon_Y)$. $\varphi$ birebir örten olduğundan, $G(b) = G(b')$ ancak ve ancak $b \circ \varepsilon_Y = b' \circ \varepsilon_Y$ ise doğrudur. Yani $G$ ancak ve ancak, bütün $Y'$ için $b \circ \varepsilon_Y = b' \circ \varepsilon_Y$ ifadesi $b = b'$ sonucunu veriyorsa, yani her $\varepsilon_Y$ bir epimorfizma ise sadıktır. Düal olarak $F$ ancak ve ancak her $\eta_X$ bir monomorfizma ise sadıktır. $D \dashv U$ için kobirim $D(U(X)) \to X$ noktalar üzerindeki birim fonksiyondur, örtendir, bu yüzden $\mathsf{Top}$ içinde bir epimorfizmadır. $U$ da, ifadenin öngördüğü gibi, sadıktır.
+@thm:adj-reflective ispatına göre, $b \colon Y \to Y'$ için $G(b) = \varphi(b \circ \varepsilon_Y)$. $\varphi$ birebir örten olduğundan, $G(b) = G(b')$ ancak ve ancak $b \circ \varepsilon_Y = b' \circ \varepsilon_Y$ ise doğrudur. Yani $G$ ancak ve ancak, bütün $Y'$ için $b \circ \varepsilon_Y = b' \circ \varepsilon_Y$ ifadesi $b = b'$ sonucunu veriyorsa, yani her $\varepsilon_Y$ bir epimorfizma ise sadıktır. Dual olarak $F$ ancak ve ancak her $\eta_X$ bir monomorfizma ise sadıktır. $D \dashv U$ için kobirim $D(U(X)) \to X$ noktalar üzerindeki birim fonksiyondur, örtendir, bu yüzden $\mathsf{Top}$ içinde bir epimorfizmadır. $U$ da, ifadenin öngördüğü gibi, sadıktır.
 :::
 
 ::: solution exr:adj-reflective-limits

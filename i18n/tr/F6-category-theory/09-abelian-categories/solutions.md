@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:abc-zero
 1. Değeri $d$ olan sabit fonksiyon: $a$ ile $b$'yi $d$ taban noktasına gönderir.
 2. Hayır. Cisimlerin bir homomorfizması karakteristiği korur, bu yüzden hiçbir cisimden hem $\mathbb{F}_2$'ye hem $\mathbb{Q}$'ya homomorfizma yoktur. Demek ki başlangıç nesnesi ve sıfır nesnesi yoktur.
-3. $\operatorname{Hom}(0, 0)$ kümesinin tek bir elemanı vardır ve bu hem $1_0$ hem $0_{0, 0}$'dır. $1_X = 0_{X, X}$ ise her $f \colon X \to Y$, $f = f \circ 1_X = f \circ 0 = 0$ eşitliğini sağlar, dolayısıyla $\operatorname{Hom}(X, Y)$'nin tek bir elemanı vardır ve $X$ başlangıç nesnesidir. Düal olarak $X$ son nesnedir, dolayısıyla bir sıfır nesnesidir.
+3. $\operatorname{Hom}(0, 0)$ kümesinin tek bir elemanı vardır ve bu hem $1_0$ hem $0_{0, 0}$'dır. $1_X = 0_{X, X}$ ise her $f \colon X \to Y$, $f = f \circ 1_X = f \circ 0 = 0$ eşitliğini sağlar, dolayısıyla $\operatorname{Hom}(X, Y)$'nin tek bir elemanı vardır ve $X$ başlangıç nesnesidir. Dual olarak $X$ son nesnedir, dolayısıyla bir sıfır nesnesidir.
 :::
 
 ::: answer chk:abc-additive
@@ -107,7 +107,7 @@ $i$ mono ise $\ker a \to \ker b$ kısıtlaması monodur. $p'$ epi ise her $w \in
 :::
 
 ::: solution exr:abc-prove-adjoint
-@thm:adj-preserves-limits teoreminin düali gereğince bir sol eşlenik bütün kolimitleri korur. $f$'nin bir koçekirdeği $f$ ile $0$'ın bir koeşitleyicisidir ve $F$ toplamsal olduğundan $F(0) = 0$'dır. Demek ki $F$, $f$'nin bir koçekirdeğini $F(f)$'nin bir koçekirdeğine gönderir. $A \to B \to C \to 0$ tam ise $B \to C$, $A \to B$'nin bir koçekirdeğidir. Demek ki $F(B) \to F(C)$, $F(A) \to F(B)$'nin bir koçekirdeğidir ve $F(A) \to F(B) \to F(C) \to 0$ tamdır.
+@thm:adj-preserves-limits teoreminin duali gereğince bir sol eşlenik bütün kolimitleri korur. $f$'nin bir koçekirdeği $f$ ile $0$'ın bir koeşitleyicisidir ve $F$ toplamsal olduğundan $F(0) = 0$'dır. Demek ki $F$, $f$'nin bir koçekirdeğini $F(f)$'nin bir koçekirdeğine gönderir. $A \to B \to C \to 0$ tam ise $B \to C$, $A \to B$'nin bir koçekirdeğidir. Demek ki $F(B) \to F(C)$, $F(A) \to F(B)$'nin bir koçekirdeğidir ve $F(A) \to F(B) \to F(C) \to 0$ tamdır.
 :::
 
 ::: solution exr:abc-prove-coimage

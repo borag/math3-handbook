@@ -14,12 +14,12 @@ Bu kitabın on üç bölümü, kısa başlıklarla, beş kesimde. Her kesim Kesi
 
 ## Neden okumalı
 
-Aynı inşalar cebirde, topolojide ve mantıkta yeniden karşımıza çıkar: çarpımlar, bölüm yapıları, serbest nesneler, dualler, çekirdekler, parçaların yapıştırılması. Kategori teorisi bunların her birine, onu tek kılan özellik aracılığıyla bir kez ad verir ve onunla ilgili olguları bir kez ispatlar. Bir küme üzerindeki serbest grup, bir grubun değişmelileştirmesi, bir küme üzerindeki serbest modül ve bir uzayın Stone-Čech kompaktlaştırması hep birer sol eşleniktir. Bu yüzden hepsi kolimitleri korur ve tek bir teorem dört ispatın yerini tutar. Yoneda lemması, bir nesneye giden fonksiyonları bildiğinizde o nesneyi bildiğinizi söyler ve bir evrensel özelliğin bir nesneyi tek bir izomorfizma farkıyla belirlemesinin nedeni odur. Kategori teorisi bu kitaptan sonra gelen kitapların da dilidir. Homolojik cebir (A10), şemalar (G13), topos teorisi (F10) ve monoidal kategoriler (F14) bu dille yazılmıştır, araştırma matematiğinin büyük bir kısmı da öyle. Lean kütüphanesi Mathlib'in grupların, halkaların, modüllerin ve uzayların kategorilerini içeren geniş bir kategori teorisi kütüphanesi var ve Bölüm 13 onu okur.
+Aynı inşalar cebirde, topolojide ve mantıkta yeniden karşımıza çıkar: çarpımlar, bölüm yapıları, serbest nesneler, dualler, çekirdekler, parçaların yapıştırılması. Kategori teorisi bunların her birine, onu tek kılan özellik aracılığıyla bir kez ad verir ve onunla ilgili olguları bir kez ispatlar. Bir küme üzerindeki serbest grup, bir grubun değişmelileştirmesi, bir küme üzerindeki serbest modül ve bir uzayın Stone-Čech kompaktlaştırması hep birer sol eşleniktir. Bu yüzden hepsi kolimitleri korur ve tek bir teorem dört ispatın yerini tutar. Yoneda lemması, bir nesneye giden dönüşümleri bildiğinizde o nesneyi bildiğinizi söyler ve bir evrensel özelliğin bir nesneyi tek bir izomorfizma farkıyla belirlemesinin nedeni odur. Kategori teorisi bu kitaptan sonra gelen kitapların da dilidir. Homolojik cebir (A10), şemalar (G13), topos teorisi (F10) ve monoidal kategoriler (F14) bu dille yazılmıştır, araştırma matematiğinin büyük bir kısmı da öyle. Lean kütüphanesi Mathlib'in grupların, halkaların, modüllerin ve uzayların kategorilerini içeren geniş bir kategori teorisi kütüphanesi var ve Bölüm 13 onu okur.
 
 Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 - cebirde, topolojide ve sıralamada bir kategoriyi, bir funktörü ve bir doğal dönüşümü tanımak ve aksiyomları sonlu bir örnekte kontrol etmek;
-- Set, Grp, Ring, Top içinde ve bir kısmi sıralı kümede hangi morfizmaların monomorfizma, epimorfizma ve izomorfizma olduğuna karar vermek ve işi yarıya indirmek için düaliteyi kullanmak;
+- Set, Grp, Ring, Top içinde ve bir kısmi sıralı kümede hangi morfizmaların monomorfizma, epimorfizma ve izomorfizma olduğuna karar vermek ve işi yarıya indirmek için dualiteyi kullanmak;
 - bir funktörün tam ve sadık olduğunu ve nesneler üzerinde izomorfizma farkıyla örten olduğunu ispatlayarak onun bir denklik olduğunu ispatlamak ve bir iskelet hesaplamak;
 - Yoneda lemmasını ifade edip ispatlamak ve onu, evrensel bir özelliği olan bir nesnenin tek bir izomorfizma farkıyla tek olduğunu ispatlamak için kullanmak;
 - Set, Grp, Top içinde ve bir kısmi sıralı kümede limitleri ve kolimitleri hesaplamak, her limiti çarpımlardan ve eşitleyicilerden kurmak ve G1'in çarpımlarını, alt uzaylarını, bölüm uzaylarını ve yapıştırmalarını limit ve kolimit olarak okumak;
@@ -34,14 +34,14 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, A4 Halkalar'ı ve G1 Topoloji'yi bitirmiş üniversite üçüncü sınıf öğrencileri içindir. Kendi başına öğrenen ve üçüncü yıldan sonraki kitapların yazıldığı dili isteyen yetişkinler için de yazılmıştır. Serinin kategori teorisi kitabı budur. A10 Homolojik Cebir, G13 Şemalar, F10 Topos Teorisi, F14 Monoidal Kategoriler ve F15 Modern Matematiğin Tarihi bu kitaptan başlar.
+Kitap, A4 Halkalar'ı ve G1 Topoloji'yi bitirmiş üniversite üçüncü sınıf öğrencileri içindir. Kendi başına öğrenen ve üçüncü yıldan sonraki kitapların yazıldığı dili isteyen yetişkinler için de yazılmıştır. Serinin kategori teorisi kitabı budur. A10 Homolojik Cebir, G13 Şemalar, F10 Topos Teorisi, F14 Monoidal Kategoriler ve F15 Modern Matematik Tarihi bu kitaptan başlar.
 
 Kitap sıfırdan başlamaz. Örneklerinin çoğu zaten bildiğiniz teoremlerdir; kitap onları etiketleriyle hatırlatır ve yeniden ispatlamaz. Şunlara ihtiyacınız var.
 
 - A3 Gruplar'dan: homomorfizmalar, bölüm grupları ve değişmelileştirme üzerine Bölüm 3, grup etkileri üzerine Bölüm 4, serbest Abel grupları üzerine Bölüm 8 ve serbest gruplar üzerine Bölüm 11.
 - A4 Halkalar'dan: idealler ve bölüm halkaları üzerine Bölüm 1 ve 2, kesirler cisimleri üzerine Bölüm 3, polinom halkaları üzerine Bölüm 5 ve modüller, serbest modüller ve parçalanan tam diziler üzerine Bölüm 8.
 - A2 İleri Doğrusal Cebir'den: bölüm uzayları ve tam diziler üzerine Bölüm 2, dual uzay, dual dönüşüm ve ikinci dual üzerine Bölüm 3 ve tensör çarpımı üzerine Bölüm 11.
-- G1 Topoloji'den: uzaylar, sürekli dönüşümler, alt uzaylar, çarpımlar ve bölüm uzayları üzerine Bölüm 1 ile 3 arası ve kompakt uzaylar üzerine Bölüm 5. Ultrafiltreler, Tychonoff teoremi ve Stone-Čech kompaktlaştırması üzerine Bölüm 8 ve 9 ile üstel yasa üzerine Bölüm 12 de gerekir.
+- G1 Topoloji'den: uzaylar, sürekli dönüşümler, alt uzaylar, çarpımlar ve bölüm uzayları üzerine Bölüm 1-3 ve kompakt uzaylar üzerine Bölüm 5. Ultrafiltreler, Tychonoff teoremi ve Stone-Čech kompaktlaştırması üzerine Bölüm 8 ve 9 ile üstel yasa üzerine Bölüm 12 de gerekir.
 - F3 Kümeler Teorisi'nden: sınıflar ve bütün kümelerin bir kümesinin olmadığı olgusu üzerine Bölüm 1 ile kardinaller, Zorn lemması, ultrafiltreler ve Lean'de evrenler üzerine Bölüm 6, 7, 9 ve 11.
 
 Önce @sec:f6-are-you-ready içindeki testi çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten A2, A3, A4, G1 ya da F3 kısmını belirtir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
@@ -60,7 +60,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları klasik makalelerden ve kitaplardan alınmıştır. Her alıştırmanın, kendi bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bölüm 1 ile 12 arasında Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu Lean kütüphanesi Mathlib'de de ispatlanmıştır. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve her bölümde Lean ile yapılan bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir; bu kitabın Bölüm 13'ü ise Mathlib'in kategorileri, funktörleri, limitleri ve eşleniklikleri nasıl yazdığını öğretir. Kitabın birkaç teoremi ifade edilir ama ispatlanmaz ve bölüm bunu her seferinde söyler. Bunlar Mac Lane'in tutarlılık teoremi, Freyd-Mitchell gömme teoremi ve Gaifman ile Hales'in serbest tam Boole cebirleri üzerine teoremidir.
+Bölüm 1-12'de Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu Lean kütüphanesi Mathlib'de de ispatlanmıştır. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve her bölümde Lean ile yapılan bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir; bu kitabın Bölüm 13'ü ise Mathlib'in kategorileri, funktörleri, limitleri ve eşleniklikleri nasıl yazdığını öğretir. Kitabın birkaç teoremi ifade edilir ama ispatlanmaz ve bölüm bunu her seferinde söyler. Bunlar Mac Lane'in tutarlılık teoremi, Freyd-Mitchell gömme teoremi ve Gaifman ile Hales'in serbest tam Boole cebirleri üzerine teoremidir.
 
 ## Nasıl okunmalı
 
@@ -80,7 +80,7 @@ $F \dashv G$, $F$'nin $G$'nin sol eşleniği olduğunu söyler; $\eta$ ve $\vare
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ile 4 arası, dili verir. Gruplardan, halkalardan, uzaylardan ve sıralamalardan yapılan kategorilerle, monomorfizmalarla, epimorfizmalarla ve düaliteyle başlar. Sonra funktörlere, doğal dönüşümlere, kategorilerin denkliklerine ve Yoneda lemmasına geçer. Kesim II, Bölüm 5 ile 7 arası, teorinin çekirdeğidir: limitler ve kolimitler, eşleniklikler ve sağ eşleniklerin limitleri koruduğunu söyleyen teorem. Kitabın ana teoremi olan, Bölüm 7'deki Freyd'in genel eşlenik funktör teoremiyle biter. Kesim III, Bölüm 8 ile 10 arası, bir kategori üzerinde üç tür yapı verir. Bunlar Beck teoremiyle birlikte monadlar ve cebirleri; beş lemması ve yılan lemmasıyla birlikte toplamsal ve Abel kategorileri; monoidal ve Kartezyen kapalı kategorilerdir. Kesim IV, Bölüm 11 ve 12, Kan genişlemelerini ve yoğunluk teoremini, bir topolojik uzay üzerindeki ön demetleri ve demetleri verir. Kesim V, Bölüm 13, kitabın tanımlarını Mathlib'de okur.
+Kesim I, Bölüm 1-4, dili verir. Gruplardan, halkalardan, uzaylardan ve sıralamalardan yapılan kategorilerle, monomorfizmalarla, epimorfizmalarla ve dualiteyle başlar. Sonra funktörlere, doğal dönüşümlere, kategorilerin denkliklerine ve Yoneda lemmasına geçer. Kesim II, Bölüm 5-7, teorinin çekirdeğidir: limitler ve kolimitler, eşleniklikler ve sağ eşleniklerin limitleri koruduğunu söyleyen teorem. Kitabın ana teoremi olan, Bölüm 7'deki Freyd'in genel eşlenik funktör teoremiyle biter. Kesim III, Bölüm 8-10, bir kategori üzerinde üç tür yapı verir. Bunlar Beck teoremiyle birlikte monadlar ve cebirleri; beş lemması ve yılan lemmasıyla birlikte toplamsal ve Abel kategorileri; monoidal ve Kartezyen kapalı kategorilerdir. Kesim IV, Bölüm 11 ve 12, Kan genişlemelerini ve yoğunluk teoremini, bir topolojik uzay üzerindeki ön demetleri ve demetleri verir. Kesim V, Bölüm 13, kitabın tanımlarını Mathlib'de okur.
 
 ## Okuma yolları
 
@@ -92,4 +92,4 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Topos teorisine ve mantığa (F10) giden yol: çekirdek, sonra Bölüm 7, 8, 10 ve 12.
 - Monoidal kategorilere (F14) giden yol: çekirdek, sonra Bölüm 8, 10 ve 11.
 - Biçimsel matematiğe (F7 ve F24) giden yol: Bölüm 1, 2, 4, 5, 6 ve 13.
-- Bir dönemlik ders: Bölüm 1 ile 7 arası ve Bölüm 9.
+- Bir dönemlik ders: Bölüm 1-7 ve Bölüm 9.

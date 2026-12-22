@@ -51,7 +51,7 @@ Teklik için $m' \colon T \to L$ morfizması bütün $i$ için $p_i \circ m' = q
 Çarpımlar arasındaki iki morfizmanın eşitleyicisi olarak bir limit. Bir $D \colon J \to \mathcal{C}$ diyagramı için $L$ limiti, $s, t \colon \prod_i D(i) \to \prod_{u \colon i \to j} D(j)$ morfizmalarının $e$ eşitleyicisidir. $s$'nin $u \colon i \to j$ üzerindeki bileşeni $D(j)$'ye izdüşümdür. $t$'nin $u$ üzerindeki bileşeni ise $D(i)$'ye izdüşümden sonra $D(u)$'dur. Program, kospan ve paralel çift biçimlerinin her biri üzerinde sonlu kümelerden oluşan $300$ rastgele diyagram alır. Limiti hem uyumlu ailelerin kümesi olarak hem de bu eşitleyici olarak hesaplar ve iki kümenin eşit olduğunu kontrol eder.
 :::
 
-Düal önerme kolimitleri kurar. Bütün koçarpımlara ve bütün koeşitleyicilere sahip bir kategori kotamdır ve $\operatorname{colim} D$, $\coprod_{u \colon i \to j} D(i) \to \coprod_i D(i)$ biçimindeki iki morfizmanın koeşitleyicisidir. $u \colon i \to j$ toplanan terimi üzerinde birincisi $D(i)$'nin içermesidir, ikincisi $\iota_j \circ D(u)$'dur. $\mathsf{Set}$ içinde bu, @prop:lim-set önermesindeki bölüm kümesidir.
+Dual önerme kolimitleri kurar. Bütün koçarpımlara ve bütün koeşitleyicilere sahip bir kategori kotamdır ve $\operatorname{colim} D$, $\coprod_{u \colon i \to j} D(i) \to \coprod_i D(i)$ biçimindeki iki morfizmanın koeşitleyicisidir. $u \colon i \to j$ toplanan terimi üzerinde birincisi $D(i)$'nin içermesidir, ikincisi $\iota_j \circ D(u)$'dur. $\mathsf{Set}$ içinde bu, @prop:lim-set önermesindeki bölüm kümesidir.
 
 `finlim` paketinin `ByEqualizer` fonksiyonu ispatı izler. $D(i)$ kümelerinin çarpımı üzerinde dolaşır, $s(x)$ ve $t(x)$ dizilerini hesaplar ve eşit olduklarında $x$'i tutar.
 
@@ -88,7 +88,7 @@ Kolimitler durumu, [[final-topology|varış topolojisi]] ile aynıdır. $S$'den 
 
 Bir çarpım için izdüşümlerin başlangıç topolojisi çarpım topolojisidir. Bir eşitleyici için alt uzay topolojisidir. Bir koeşitleyici için tek bir fonksiyonun varış topolojisi bölüm topolojisidir. Böylece @thm:lim-top teoremi, önceki kısımların kullandığı G1'deki üç evrensel özelliği içerir.
 
-Cebirsel kategoriler @thm:lim-products-equalizers teoreminden ve onun düalinden çıkar.
+Cebirsel kategoriler @thm:lim-products-equalizers teoreminden ve onun dualinden çıkar.
 
 1. *Kümeler.* $\mathsf{Set}$, @prop:lim-set gereğince tam ve kotamdır.
 2. *Gruplar.* $\mathsf{Grp}$ kategorisinin ailelerin çarpımları (işlemleri koordinatlarla tanımlı direkt çarpımlar) ve eşitleyicileri vardır (@ex:lim-equalizers), dolayısıyla tamdır. @ex:lim-coproducts örneğindeki serbest çarpım, $\coprod_i G_i$'nin elemanları üreteç alınarak bir $(G_i)$ ailesi için de işler. @ex:lim-coequalizers örneğindeki koeşitleyicilerle birlikte $\mathsf{Grp}$ kotamdır.
@@ -111,7 +111,7 @@ $P$, bir kategori olarak görülen bir kısmi sıralı küme olsun. Aşağıdaki
 ::: proof
 Bir $D \colon J \to P$ diyagramı üzerinde tepe nesnesi $t$ olan bir koni, ancak ve ancak $t$, $\{D(i)\}$ değerler kümesinin bir alt sınırı ise vardır ve o zaman tektir. $t$'den $t'$'ye bir koni morfizması, ancak ve ancak $t \le t'$ ise vardır. Dolayısıyla $D$'nin bir limiti, değerler kümesinin en büyük alt sınırıdır. Her $A \subseteq P$ alt kümesi, $A$ üzerindeki ayrık diyagramın değerler kümesidir. Böylece madde 1 ile madde 2 denktir.
 
-Madde 2'yi varsayın. $A \subseteq P$ olsun ve $U$ onun üst sınırlarının kümesi olsun. $b$, $U$'nun en büyük alt sınırı olsun. Her $a \in A$, $U$'nun bir alt sınırıdır, dolayısıyla $a \le b$ ve $b$, $A$'nın bir üst sınırıdır. $A$'nın her $c$ üst sınırı $U$'dadır, dolayısıyla $b \le c$. Böylece $b$, $A$'nın en küçük üst sınırıdır ve madde 3 sağlanır. Madde 3, tanım gereğince madde 2'yi gerektirir. Kolimitler en küçük üst sınırlar olduğundan, düal argüman madde 3 ile madde 4'ün denk olduğunu gösterir.
+Madde 2'yi varsayın. $A \subseteq P$ olsun ve $U$ onun üst sınırlarının kümesi olsun. $b$, $U$'nun en büyük alt sınırı olsun. Her $a \in A$, $U$'nun bir alt sınırıdır, dolayısıyla $a \le b$ ve $b$, $A$'nın bir üst sınırıdır. $A$'nın her $c$ üst sınırı $U$'dadır, dolayısıyla $b \le c$. Böylece $b$, $A$'nın en küçük üst sınırıdır ve madde 3 sağlanır. Madde 3, tanım gereğince madde 2'yi gerektirir. Kolimitler en küçük üst sınırlar olduğundan, dual argüman madde 3 ile madde 4'ün denk olduğunu gösterir.
 :::
 
 ::: lean prop:lim-complete-lattice
@@ -121,7 +121,7 @@ Bir kümenin alt kümeleri, içerme ile sıralandığında, sınırları kesişi
 
 ## Cisimler
 
-Cebirdeki kategorilerin hepsinin limitleri yoktur. Morfizmaları halka homomorfizmaları olan cisimler kategorisini düşünün. Cisimlerin bir $f \colon K \to K'$ halka homomorfizması birebirdir, çünkü çekirdeği $K$'nin $1$'i içermeyen bir idealidir, yani $\{0\}$'dır. Dolayısıyla $f$, $K$'nin [[prime-field|asal cismini]] $K'$'nin asal cismine gönderir ve $K$ ile $K'$ aynı karakteristiğe sahiptir.
+Cebirdeki her kategorinin limitleri olduğu doğru değildir. Morfizmaları halka homomorfizmaları olan cisimler kategorisini düşünün. Cisimlerin bir $f \colon K \to K'$ halka homomorfizması birebirdir, çünkü çekirdeği $K$'nin $1$'i içermeyen bir idealidir, yani $\{0\}$'dır. Dolayısıyla $f$, $K$'nin [[prime-field|asal cismini]] $K'$'nin asal cisminin üzerine örten olarak gönderir ve $K$ ile $K'$ aynı karakteristiğe sahiptir.
 
 ::: proposition prop:lim-fields (Cisimlerin az limiti vardır)
 Cisimler kategorisinde $\mathbb{F}_2$ ile $\mathbb{F}_3$'ün çarpımı yoktur, $\mathbb{F}_2$ ile $\mathbb{F}_3$'ün koçarpımı yoktur, başlangıç nesnesi yoktur ve son nesne yoktur.

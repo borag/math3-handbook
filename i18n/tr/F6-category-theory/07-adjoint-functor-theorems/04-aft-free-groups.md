@@ -1,5 +1,5 @@
 ---
-title: Sözcüksüz serbest gruplar
+title: Kelimesiz serbest gruplar
 source: content/F6-category-theory/07-adjoint-functor-theorems/04-aft-free-groups.md
 source_hash: "8b4aeb18"
 translator: agent:tr-claude-sonnet-5-5-2026-12

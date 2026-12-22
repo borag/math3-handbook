@@ -19,7 +19,7 @@ $\mathcal{C}$ bir kategori olsun. Her $X$ nesnesi için $X \to T$ biçiminde tek
 ::: lean def:lim-terminal
 :::
 
-$\mathcal{C}$'nin bir başlangıç nesnesi, $\mathcal{C}^{\mathrm{op}}$'nin bir son nesnesidir. Bu yüzden son nesneler hakkındaki her ifade, düalite ilkesi (@thm:cat-duality) gereğince başlangıç nesneleri hakkında da bir ifade verir.
+$\mathcal{C}$'nin bir başlangıç nesnesi, $\mathcal{C}^{\mathrm{op}}$'nin bir son nesnesidir. Bu yüzden son nesneler hakkındaki her ifade, dualite ilkesi (@thm:cat-duality) gereğince başlangıç nesneleri hakkında da bir ifade verir.
 
 ::: example ex:lim-terminal (Son ve başlangıç nesneleri)
 1. *Kümeler.* Tek elemanlı her $\{\ast\}$ kümesi $\mathsf{Set}$'te sondur, çünkü $X \to \{\ast\}$ biçimindeki tek fonksiyon sabittir. Boş küme başlangıçtır, çünkü boş fonksiyon $\varnothing \to X$ biçimindeki tek fonksiyondur.
@@ -34,7 +34,7 @@ $T$ ve $T'$ bir kategorinin iki son nesnesi olsun. $T \to T'$ biçiminde tek bir
 :::
 
 ::: proof
-$f \colon T \to T'$ ve $g \colon T' \to T$ bu yönlerdeki tek morfizmalar olsun. O zaman $g \circ f$ ve $1_T$ ikisi de $T \to T$ morfizmalarıdır. $T$ son nesne olduğundan böyle yalnızca bir morfizma vardır, yani $g \circ f = 1_T$. Aynı biçimde $f \circ g = 1_{T'}$ olur. Demek ki $f$ bir izomorfizmadır ve $T \to T'$ biçimindeki tek morfizmadır. Başlangıç nesneleri durumu düal önermedir.
+$f \colon T \to T'$ ve $g \colon T' \to T$ bu yönlerdeki tek morfizmalar olsun. O zaman $g \circ f$ ve $1_T$ ikisi de $T \to T$ morfizmalarıdır. $T$ son nesne olduğundan böyle yalnızca bir morfizma vardır, yani $g \circ f = 1_T$. Aynı biçimde $f \circ g = 1_{T'}$ olur. Demek ki $f$ bir izomorfizmadır ve $T \to T'$ biçimindeki tek morfizmadır. Başlangıç nesneleri durumu dual önermedir.
 :::
 
 ::: lean prop:lim-terminal-unique
@@ -55,7 +55,7 @@ Ailenin bir **koçarpım**ı (coproduct), $\iota_i \colon X_i \to S$ morfizmalar
 
 Bir çarpım için $\prod_i X_i$, bir koçarpım için $\coprod_i X_i$ yazarız. İki nesne için $X \times Y$ ve $X \sqcup Y$ yazarız. $f$, $g$ çifti için $u$ morfizması $\langle f, g \rangle \colon T \to X \times Y$, $v$ morfizması ise $[f, g] \colon X \sqcup Y \to T$ olur. $\mathcal{C}$'deki bir koçarpım, $\mathcal{C}^{\mathrm{op}}$'te bir çarpımdır.
 
-Boş ailenin çarpımı, her $T$'den tek bir morfizma alan bir $P$ nesnesidir, çünkü $f_i$ ailesi boştur. Yani bir son nesnedir. Aynı biçimde boş ailenin koçarpımı bir başlangıç nesnesidir. Bir ailenin iki çarpımı, izdüşümleri koruyan tek bir izomorfizmayla izomorftur. İspat @prop:lim-terminal-unique ispatıdır ve @sec:lim-general kısmı bunu bütün limitler için bir kerede ispatlar.
+Boş ailenin çarpımı, her $T$'den tek bir morfizma alan bir $P$ nesnesidir, çünkü $f_i$ ailesi boştur. Yani bir son nesnedir. Aynı biçimde boş ailenin koçarpımı bir başlangıç nesnesidir. Bir ailenin herhangi iki çarpımı, izdüşümleri koruyan tek bir izomorfizmayla izomorftur. İspat @prop:lim-terminal-unique ispatıdır ve @sec:lim-general kısmı bunu bütün limitler için bir kerede ispatlar.
 
 @fig:lim-product içindeki resim bu özelliği iki küme için çizer.
 
@@ -76,14 +76,14 @@ Boş ailenin çarpımı, her $T$'den tek bir morfizma alan bir $P$ nesnesidir, �
 
 ## Koçarpımlar
 
-Koçarpımlar düal kavramdır ve bir kategoriden ötekine daha çok farklılık gösterir.
+Koçarpımlar dual kavramdır ve bir kategoriden ötekine daha çok farklılık gösterir.
 
 ::: example ex:lim-coproducts (Beş kategoride koçarpımlar)
 1. *Kümeler.* $\iota_1(x) = (x, 1)$ ve $\iota_2(y) = (y, 2)$ ile $X \sqcup Y = (X \times \{1\}) \cup (Y \times \{2\})$ ayrık birleşimi, $\mathsf{Set}$'te bir koçarpımdır. $f \colon X \to T$ ve $g \colon Y \to T$ için $[f, g]$ fonksiyonu ilk kopyada $f$, ikinci kopyada $g$'dir ve $v \circ \iota_1 = f$ ile $v \circ \iota_2 = g$ eşitlikleri $v$'yi her kopyada belirler. $2$ elemanlı bir kümenin ve $3$ elemanlı bir kümenin koçarpımı $5$ elemanlı, çarpımı $6$ elemanlıdır.
 2. *Değişmeli gruplar.* $\iota_1(a) = (a, 0)$ ve $\iota_2(b) = (0, b)$ ile $A \times B$ grubu olan $A \oplus B$ direkt toplamı, $\mathsf{Ab}$'de bir koçarpımdır. $f \colon A \to C$ ve $g \colon B \to C$ homomorfizma ise $[f, g](a, b) = f(a) + g(b)$ bir homomorfizmadır, çünkü $C$ değişmelidir. Tek olan da odur, çünkü $(a, b) = \iota_1(a) + \iota_2(b)$. Vektör uzaylarının direkt toplamı da aynı biçimde $\mathsf{Vect}_K$'de bir koçarpımdır.
 3. *Gruplar.* $G$ ve $H$ grup olsun. Bunların $G \ast H$ serbest çarpımı, üreteçleri $G \sqcup H$'nin elemanları olan ve bağıntıları $G$ ile $H$'nin çarpımlarından gelen bir sunumla (A3, @def:pres-presentation) tanımlı gruptur. Bağıntılar, $g, g' \in G$ için $[g][g'] = [g g']$ ve $H$ için aynısıdır. $\iota_1(g) = [g]$ ve $\iota_2(h) = [h]$ fonksiyonları bu bağıntılar gereğince homomorfizmadır. $\varphi \colon G \to K$ ve $\psi \colon H \to K$ homomorfizma olsun. $x \in G$ için $[x]$'i $\varphi(x)$'e, $y \in H$ için $[y]$'yi $\psi(y)$'ye götürün. Üreteçler üzerindeki bu fonksiyon bağıntıları korur, çünkü $\varphi$ ve $\psi$ homomorfizmadır. Böylece von Dyck teoremi (A3, @thm:pres-dyck) onu genişleten tek bir $[\varphi, \psi]$ homomorfizması verir. Demek ki $G \ast H$, $\mathsf{Grp}$'de bir koçarpımdır.
 4. *Uzaylar.* İki içermenin [[final-topology|varış topolojisi]] ile $X \sqcup Y$ ayrık birleşimi, $\mathsf{Top}$'ta bir koçarpımdır. Ondan çıkan bir fonksiyon, ancak ve ancak iki kısıtlaması sürekli ise süreklidir (G1, @thm:tmap-final-universal).
-5. *Kısmi sıralı kümeler.* Çarpımlara düal olarak, bir kısmi sıralı kümede $x$ ve $y$'nin bir koçarpımı, $x \vee y$ [[least-upper-bound|en küçük üst sınırı]]dır. $12$'nin bölenlerinde bu, en küçük ortak kattır.
+5. *Kısmi sıralı kümeler.* Çarpımlara dual olarak, bir kısmi sıralı kümede $x$ ve $y$'nin bir koçarpımı, $x \vee y$ [[least-upper-bound|en küçük üst sınırı]]dır. $12$'nin bölenlerinde bu, en küçük ortak kattır.
 :::
 
 $\mathsf{Grp}$'de çarpım ve koçarpım birbirinden çok uzaktır. $\mathbb{Z} \times \mathbb{Z}$ grubu değişmelidir. $\mathbb{Z} \ast \mathbb{Z}$ grubu, $a$ ve $b$ üreteçleri üzerindeki serbest gruptur. Nedeni şudur: $\mathbb{Z} \ast \mathbb{Z}$'den $K$'ya giden bir homomorfizma $K$'nın bir eleman çiftidir, $a$ ve $b$ üzerindeki serbest gruptan $K$'ya giden bir homomorfizma da öyledir. O zaman @thm:yon-unique iki grubu izomorf yapar. Bu yüzden $\mathbb{Z} \ast \mathbb{Z}$'de $ab \ne ba$. $\mathbb{Z}/2 \ast \mathbb{Z}/2$ grubu, iki çarpanı da sonlu olduğu hâlde sonsuzdur. $\mathbb{Z}$ üzerinde $s(x) = -x$ ve $t(x) = 1 - x$ etki etsin. İkisinin de mertebesi $2$'dir, dolayısıyla her biri $\mathbb{Z}/2$'den $\mathbb{Z}$'nin birebir örten fonksiyonları grubuna bir homomorfizma verir ve $[s, t]$, $\mathbb{Z}/2 \ast \mathbb{Z}/2$'den o gruba bir homomorfizmadır. İki üretecin çarpımının görüntüsü $s \circ t \colon x \mapsto x - 1$'dir ve mertebesi sonsuzdur. Demek ki iki üretecin çarpımının mertebesi $\mathbb{Z}/2 \ast \mathbb{Z}/2$'de de sonsuzdur.
@@ -96,7 +96,7 @@ $\mathsf{Ab}$'de direkt toplam, aynı $A \times B$ nesnesiyle hem çarpım hem k
 Solda: $\mathsf{Set}$'te koçarpım. $X$ ve $Y$ kümeleri $\iota_1$ ve $\iota_2$ ile $X \sqcup Y$'ye girer ve $f \colon X \to T$ ile $g \colon Y \to T$ fonksiyonları, kesikli çizilen tek bir $[f, g]$ fonksiyonunu verir. Sağda: $\mathsf{Ab}$'de $A \oplus B$ direkt toplamının $\iota_1$, $\iota_2$ içermeleri ve $p_1$, $p_2$ izdüşümleri vardır, dolayısıyla hem çarpım hem koçarpımdır. Program, $X \sqcup Y$'nin özelliğini $X = \{a, b\}$, $Y = \{1, 2, 3\}$ ve en çok üç elemanlı her $T$ için, $\mathbb{Z}/2 \oplus \mathbb{Z}/3$'ün özelliğini ise $n \le 6$ olan $\mathbb{Z}/n$'ye giden homomorfizmalar için kontrol eder. Ayrıca $p_1 \iota_1 = 1$, $p_2 \iota_1 = 0$, $p_1 \iota_2 = 0$, $p_2 \iota_2 = 1$ ve $\iota_1 p_1 + \iota_2 p_2 = 1$ eşitliklerini de kontrol eder.
 :::
 
-@fig:lim-coproduct içindeki eşitlikler bu durumu karakterize eder. $A$, $B$ ve $S$ değişmeli gruplar olsun ve $\iota_1 \colon A \to S$, $\iota_2 \colon B \to S$, $p_1 \colon S \to A$ ve $p_2 \colon S \to B$ homomorfizma olsun. $p_1 \iota_1 = 1_A$, $p_2 \iota_2 = 1_B$, $p_2 \iota_1 = 0$, $p_1 \iota_2 = 0$ ve $\iota_1 p_1 + \iota_2 p_2 = 1_S$ olduğunu varsayın. O zaman $(S, p_1, p_2)$ bir çarpımdır. $f \colon T \to A$ ve $g \colon T \to B$ için $u = \iota_1 f + \iota_2 g$ morfizması $p_1 u = f$ ve $p_2 u = g$ eşitliklerini sağlar. $u'$ başka bir morfizma ise $u' = (\iota_1 p_1 + \iota_2 p_2) u' = \iota_1 f + \iota_2 g = u$ olur. Düal ispat $(S, \iota_1, \iota_2)$'nin bir koçarpım olduğunu gösterir. Bölüm 9 böyle bir nesneye biçarpım der ve o, Abel kategorilerinin temelidir.
+@fig:lim-coproduct içindeki eşitlikler bu durumu karakterize eder. $A$, $B$ ve $S$ değişmeli gruplar olsun ve $\iota_1 \colon A \to S$, $\iota_2 \colon B \to S$, $p_1 \colon S \to A$ ve $p_2 \colon S \to B$ homomorfizma olsun. $p_1 \iota_1 = 1_A$, $p_2 \iota_2 = 1_B$, $p_2 \iota_1 = 0$, $p_1 \iota_2 = 0$ ve $\iota_1 p_1 + \iota_2 p_2 = 1_S$ olduğunu varsayın. O zaman $(S, p_1, p_2)$ bir çarpımdır. $f \colon T \to A$ ve $g \colon T \to B$ için $u = \iota_1 f + \iota_2 g$ morfizması $p_1 u = f$ ve $p_2 u = g$ eşitliklerini sağlar. $u'$ başka bir morfizma ise $u' = (\iota_1 p_1 + \iota_2 p_2) u' = \iota_1 f + \iota_2 g = u$ olur. Dual ispat $(S, \iota_1, \iota_2)$'nin bir koçarpım olduğunu gösterir. Bölüm 9 böyle bir nesneye biçarpım der ve o, Abel kategorilerinin temelidir.
 
 $\mathsf{Set}$, $\mathsf{Grp}$ ve $\mathsf{Top}$'ta çarpım ve koçarpım farklıdır. $\mathsf{Ab}$'de sonsuz bir çarpım ile sonsuz bir koçarpım da farklıdır. $(\mathbb{Z})_{n \in \mathbb{N}}$ ailesinin koçarpımı, yalnızca sonlu sayıda terimi sıfırdan farklı olan dizilerin alt grubudur ve $[f_n]$, $(a_n)$'yi $f_n(a_n)$ değerlerinin sonlu toplamına götürür. Bu grup sayılabilirdir, $\mathbb{Z}^{\mathbb{N}}$ çarpımı ise değildir, dolayısıyla ikisi izomorf değildir.
 

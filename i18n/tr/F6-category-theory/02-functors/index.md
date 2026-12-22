@@ -18,7 +18,7 @@ Böyle bir dönüşüm bir funktördür. Funktörler önceki kitaplarda adı kon
 
 $\mathcal{C}$ kategorisinden $\mathcal{D}$ kategorisine giden funktörler, aralarındaki doğal dönüşümlerle birlikte yeni bir kategori, yani funktör kategorisi oluşturur. Bir grup etkisi, grubun tek nesneli kategorisinden çıkan bir funktördür ve bir eşdeğişken dönüşüm bir doğal dönüşümdür; böylece bir grubun etkileri bir funktör kategorisi oluşturur. Bölüm, küçük kategorilerin $\mathsf{Cat}$ kategorisiyle ve $\operatorname{Hom}$ gibi iki değişkenli funktörlerle sona erer.
 
-`functors` adlı bir Go paketi, Bölüm 1'deki `fincat` paketine funktörleri ekler. Bir funktörün yasalarını kontrol eder, bir funktörün sadık mı yoksa tam mı olduğuna karar verir ve iki funktör arasındaki doğal dönüşümleri listeler.
+`functors` adlı bir Go paketi, Bölüm 1'deki `fincat` paketine funktörleri ekler. Bir funktörün yasalarını kontrol eder, bir funktörün sadık olup olmadığına ve tam olup olmadığına karar verir ve iki funktör arasındaki doğal dönüşümleri listeler.
 
 ## Hedefler
 
@@ -29,7 +29,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir funktörün sadık, tam ya da tam sadık olup olmadığına karar vermek ve $\mathsf{Set}$'e giden sadık bir funktörle bir kategoriye somut demek;
 - bir grup etkisini, bir temsili ve kümelerin bir diyagramını funktör olarak okumak;
 - bir dönüşüm ailesinin doğal dönüşüm olduğunu ispatlamak; ikinci dual dönüşümünün doğal olduğunu, $\mathbb{Q}$ üzerinde ise hiçbir $V \to V^{*}$ izomorfizmasının doğal olmadığını göstermek;
-- doğal dönüşümleri dikey ve yatay olarak bileşkesini almak ve değiş tokuş kuralını kullanmak;
+- doğal dönüşümlerin dikey ve yatay bileşkelerini almak ve değiş tokuş kuralını kullanmak;
 - $[\mathcal{C}, \mathcal{D}]$ funktör kategorisinde ve $\mathsf{Cat}$ kategorisinde çalışmak ve iki değişkenli funktörleri ele almak.
 
 ## Ön koşullar

@@ -120,7 +120,7 @@ $[\varphi] \neq 0$ olsun, yani bir $v$, $\varphi$'yi sağlasın ve $p$, $\varphi
 ::: solution exr:bool-huntington
 1. $x = x \wedge (a \vee a') = (x \wedge a) \vee (x \wedge a') = (y \wedge a) \vee (y \wedge a') = y$.
 2. $a \wedge x = a \wedge (a \vee (b \vee c)) = a$, @prop:bool-laws önermesindeki 3. yasa olan yutma yasası gereğince. Ayrıca $a \wedge y = (a \wedge (a \vee b)) \vee (a \wedge c) = a \vee (a \wedge c) = a$.
-3. $a' \wedge x = (a' \wedge a) \vee (a' \wedge (b \vee c)) = a' \wedge (b \vee c)$. Ayrıca $a' \wedge (a \vee b) = (a' \wedge a) \vee (a' \wedge b) = a' \wedge b$, dolayısıyla $a' \wedge y = (a' \wedge b) \vee (a' \wedge c) = a' \wedge (b \vee c)$. 1. madde gereğince $x = y$. Düal ispat $a \wedge (b \wedge c) = (a \wedge b) \wedge c$ eşitliğini verir.
+3. $a' \wedge x = (a' \wedge a) \vee (a' \wedge (b \vee c)) = a' \wedge (b \vee c)$. Ayrıca $a' \wedge (a \vee b) = (a' \wedge a) \vee (a' \wedge b) = a' \wedge b$, dolayısıyla $a' \wedge y = (a' \wedge b) \vee (a' \wedge c) = a' \wedge (b \vee c)$. 1. madde gereğince $x = y$. Dual ispat $a \wedge (b \wedge c) = (a \wedge b) \wedge c$ eşitliğini verir.
 :::
 
 ::: solution exr:bool-stone-ideals

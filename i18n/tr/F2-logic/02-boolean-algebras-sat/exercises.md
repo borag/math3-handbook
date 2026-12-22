@@ -27,7 +27,7 @@ Her formül için bir DNF ve bir CNF bulun. Bunu bir kez tablodan, bir kez de @a
 
 ::: exercise exr:bool-cnf-blowup {level=2}
 1. `product` işleminin, @prop:bool-cnf-blowup önermesindeki $\varphi_n$ için tam olarak $2^n$ tümce verdiğini gösterin.
-2. $\psi_n = (p_1 \vee q_1) \wedge \dots \wedge (p_n \vee q_n)$ olsun. $\psi_n$'ye denk her DNF'nin en az $2^n$ tümel evetleme içerdiğini ispatlayın. @prop:bool-cnf-blowup ispatını ve düaliteyi kullanın.
+2. $\psi_n = (p_1 \vee q_1) \wedge \dots \wedge (p_n \vee q_n)$ olsun. $\psi_n$'ye denk her DNF'nin en az $2^n$ tümel evetleme içerdiğini ispatlayın. @prop:bool-cnf-blowup ispatını ve dualiteyi kullanın.
 :::
 
 ::: exercise exr:bool-iff-incomplete {level=2}
@@ -82,7 +82,7 @@ E. V. Huntington'ın mantık cebiri için ilk postulat kümesi @def:bool-algebra
 
 1. İspatlayın: $a \wedge x = a \wedge y$ ve $a' \wedge x = a' \wedge y$ ise $x = y$.
 2. $x = a \vee (b \vee c)$ ve $y = (a \vee b) \vee c$ olsun. $a \wedge x = a = a \wedge y$ olduğunu gösterin.
-3. $a' \wedge x = a' \wedge (b \vee c) = a' \wedge y$ olduğunu gösterin. $x = y$ sonucunu çıkarın ve düalite ile $\wedge$ işleminin birleşme özelliğini elde edin.
+3. $a' \wedge x = a' \wedge (b \vee c) = a' \wedge y$ olduğunu gösterin. $x = y$ sonucunu çıkarın ve dualite ile $\wedge$ işleminin birleşme özelliğini elde edin.
 :::
 
 ::: exercise exr:bool-stone-ideals {level=4 source=stone1936}

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, herhangi bir kategori üzerinde monadı ve onun düali olan komonadı tanımlar. Bir kısmi sıralı küme üzerinde bir monad, bir kapanış operatörüdür. Her eşleniklik bir monad verir ve serbest monoid eşlenikliği liste monadını verir.
+Bu kısım, herhangi bir kategori üzerinde monadı ve onun duali olan komonadı tanımlar. Bir kısmi sıralı küme üzerinde bir monad, bir kapanış operatörüdür. Her eşleniklik bir monad verir ve serbest monoid eşlenikliği liste monadını verir.
 
 ## Tanım
 
@@ -99,7 +99,7 @@ $3$ nokta üzerindeki bir topolojinin kapanışı, $8$ alt kümenin kısmi sıra
 $F \dashv G$, $F \colon \mathcal{C} \to \mathcal{D}$ ve $G \colon \mathcal{D} \to \mathcal{C}$ olan bir [[adjunction|eşleniklik]] olsun. [[adjunction-unit|Birimi]] $\eta \colon 1 \Rightarrow G F$, [[adjunction-counit|kobirimi]] $\varepsilon \colon F G \Rightarrow 1$'dir. Bunlar $\varepsilon_{F(X)} \circ F(\eta_X) = 1$ ve $G(\varepsilon_Y) \circ \eta_{G(Y)} = 1$ [[triangle-identities|üçgen özdeşliklerini]] sağlar (@thm:adj-unit-counit).
 
 ::: theorem thm:mnd-from-adjunction (Bir eşlenikliğin monadı)
-$F \dashv G$, birimi $\eta$ ve kobirimi $\varepsilon$ olan bir eşleniklik olsun; burada $F \colon \mathcal{C} \to \mathcal{D}$. O zaman $T = G F$, $\eta$ birimi ve $\mu_X = G(\varepsilon_{F(X)})$ çarpmasıyla $\mathcal{C}$ üzerinde bir monaddır. Düal olarak $F G$, $\varepsilon$ kobirimi ve $\delta_Y = F(\eta_{G(Y)})$ ile $\mathcal{D}$ üzerinde bir komonaddır.
+$F \dashv G$, birimi $\eta$ ve kobirimi $\varepsilon$ olan bir eşleniklik olsun; burada $F \colon \mathcal{C} \to \mathcal{D}$. O zaman $T = G F$, $\eta$ birimi ve $\mu_X = G(\varepsilon_{F(X)})$ çarpmasıyla $\mathcal{C}$ üzerinde bir monaddır. Dual olarak $F G$, $\varepsilon$ kobirimi ve $\delta_Y = F(\eta_{G(Y)})$ ile $\mathcal{D}$ üzerinde bir komonaddır.
 :::
 
 ::: proof

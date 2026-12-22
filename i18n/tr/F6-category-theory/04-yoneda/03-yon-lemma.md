@@ -49,7 +49,7 @@ Bütün fikir adım 3'tedir ve @fig:yon-lemma içindeki resim onu çizer. $\alph
 Madde 2'deki iki eşitlik, iki karenin değişmeli olduğunu söyler: biri bir $h$ morfizması için, öbürü bir $\beta$ ön demet morfizması için. @fig:yon-naturality içindeki resim bunları çizer. Sözle: $\theta$, nesnelerin ve ön demetlerin nasıl adlandırıldığına bağlı değildir.
 
 ::: figure fig:yon-naturality {fig=f6-yon-naturality width=0.9}
-$\theta$'nın doğallığı. Solda: $h \colon X' \to X$ için $X$'te. Sağda: $\beta \colon F \Rightarrow G$ için $F$'de. Her karenin solundaki dikey fonksiyonlar, $\operatorname{Hom}(-, h)$ ile ve $\beta$ ile bileşke alır. Program, paralel çift üzerinde ön demetler olarak rastgele çizgeler için her iki kareyi $h = u$ ve $h = v$ için, ayrıca rastgele çizgeler arasında bir aramayla bulunan $10$ tane $\beta$ morfizması için kontrol eder.
+$\theta$'nın doğallığı. Solda: $h \colon X' \to X$ için $X$'te. Sağda: $\beta \colon F \Rightarrow G$ için $F$'de. Her karenin solundaki düşey fonksiyonlar, $\operatorname{Hom}(-, h)$ ile ve $\beta$ ile bileşke alır. Program, paralel çift üzerinde ön demetler olarak rastgele çizgeler için her iki kareyi $h = u$ ve $h = v$ için, ayrıca rastgele çizgeler arasında bir aramayla bulunan $10$ tane $\beta$ morfizması için kontrol eder.
 :::
 
 ## Örnekler
@@ -59,7 +59,7 @@ Lemma her kategoride farklı bir biçim alır.
 ::: example ex:yon-lemma (Yoneda lemması dört kategoride)
 1. *Gruplar.* $\mathcal{C} = \mathsf{B}G$ olsun ve $F$, @ex:yon-presheaves içindeki gibi $G$'nin bir $Y$ kümesi üzerindeki sağ etkisi olsun. $\operatorname{Hom}(-, \ast)$ ön demeti, sağdan çarpmalı $G$'dir ve bir doğal dönüşüm, $\sigma(h g) = \sigma(h) \cdot g$ koşulunu sağlayan bir $\sigma \colon G \to Y$ fonksiyonudur. Lemma, $\sigma$'nın $\sigma(g) = \sigma(1) \cdot g$ ile $\sigma(1)$ tarafından belirlendiğini ve her $y \in Y$ elemanının bir tane verdiğini söyler. $Y = G$ için bu, @thm:yon-cayley teoremidir.
 2. *Kısmi sıralı kümeler.* $P$ bir kısmi sıralı küme ve $D$ bir aşağı küme olsun. $y \in D$ iken $F(y)$ bir elemanlı, aksi hâlde elemansız olsun. $D$ bir aşağı küme olduğu için bu bir ön demettir. Bir $\operatorname{Hom}(-, x) \Rightarrow F$ doğal dönüşümü, her $y \le x$ için bir elemanlı bir kümeden $F(y)$'ye bir fonksiyondur. $\mathord{\downarrow} x \subseteq D$ iken bir tane vardır, aksi hâlde yoktur. Lemma, ancak ve ancak $x \in D$ ise bir tane olduğunu söyler.
-3. *Çizgeler.* Paralel çift üzerinde $\operatorname{Hom}(-, 0)$, bir köşesi olan ve ayrıtı olmayan çizgedir. $\operatorname{Hom}(-, 1)$ ise iki farklı köşe arasında bir ayrıtı olan çizgedir. İlk çizgeden bir $F$ çizgesine giden bir morfizma $F$'nin bir köşesini seçer. İkinciden giden bir morfizma, uçlarıyla birlikte bir ayrıt seçer. Lemma aynı şeyi söyler: $F(0)$ köşeler kümesidir ve $F(1)$ ayrıtlar kümesidir.
+3. *Çizgeler.* Paralel çift üzerinde $\operatorname{Hom}(-, 0)$, tek bir köşesi olan ve ayrıtı olmayan çizgedir. $\operatorname{Hom}(-, 1)$ ise iki farklı köşe arasında tek bir ayrıtı olan çizgedir. İlk çizgeden bir $F$ çizgesine giden bir morfizma $F$'nin bir köşesini seçer. İkinciden giden bir morfizma, uçlarıyla birlikte bir ayrıt seçer. Lemma aynı şeyi söyler: $F(0)$ köşeler kümesidir ve $F(1)$ ayrıtlar kümesidir.
 4. *Kümeler.* $\mathcal{C} = \mathsf{Set}$ ve $F = \mathcal{P}$ olsun. $\operatorname{Hom}(-, X) \Rightarrow \mathcal{P}$ doğal dönüşümleri, $S \subseteq X$ alt kümeleriyle eşleşir. $S$ için olan dönüşüm, $f \colon Y \to X$ fonksiyonunu $f^{-1}(S)$'ye gönderir.
 :::
 
@@ -78,7 +78,7 @@ $\mathcal{C}$ yerel olarak küçük bir kategori olsun. Her $\alpha \colon \oper
 
 ## Kovaryant biçim
 
-$\mathcal{C}$ hakkındaki her önermenin, $\mathcal{C}^{\mathrm{op}}$ hakkında bir düal önermesi vardır (@thm:cat-duality). Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü, $\mathcal{C}^{\mathrm{op}}$ üzerinde bir ön demettir ve $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. Böylece lemmanın ikinci bir biçimi vardır.
+$\mathcal{C}$ hakkındaki her önermenin, $\mathcal{C}^{\mathrm{op}}$ hakkında bir dual önermesi vardır (@thm:cat-duality). Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü, $\mathcal{C}^{\mathrm{op}}$ üzerinde bir ön demettir ve $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. Böylece lemmanın ikinci bir biçimi vardır.
 
 ::: corollary cor:yon-covariant (Kovaryant Yoneda lemması)
 $\mathcal{C}$ yerel olarak küçük bir kategori, $G \colon \mathcal{C} \to \mathsf{Set}$ bir funktör ve $A$ bir nesne olsun. $\alpha \mapsto \alpha_A(1_A)$ fonksiyonu, $\operatorname{Nat}(\operatorname{Hom}(A, -), G)$ kümesinden $G(A)$ kümesine birebir örten bir fonksiyondur. Tersi, $a \in G(A)$ elemanını, $f \colon A \to Y$ için $f \mapsto G(f)(a)$ bileşenlerine sahip dönüşüme gönderir.
@@ -91,10 +91,10 @@ $\mathcal{C}$ yerel olarak küçük bir kategori, $G \colon \mathcal{C} \to \mat
 ::: lean cor:yon-covariant
 :::
 
-Kovaryant biçim, işlemler hakkındaki bir soruyu yanıtlar. $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktör olsun. Bir $\tau \colon U \Rightarrow U$ doğal dönüşümü, her grup için bir $\tau_G \colon G \to G$ fonksiyonudur ve her $\psi$ homomorfizması için $\psi(\tau_G(g)) = \tau_{G'}(\psi(g))$ sağlanır. $g \mapsto g^n$ fonksiyonları bu türden işlemlerdir. Başkaları var mı? @ex:yon-representable gereğince $U \cong \operatorname{Hom}(\mathbb{Z}, -)$. Dolayısıyla @cor:yon-covariant gereğince işlemler, $U(\mathbb{Z}) = \mathbb{Z}$ kümesinin elemanlarıyla eşleşir ve $n$ için olan işlem $g \mapsto g^n$'dir. Bütün gruplar üzerinde tanımlı, bütün homomorfizmalarla değişen tek değişkenli her işlem bir kuvvettir.
+Kovaryant biçim, işlemler hakkındaki bir soruyu yanıtlar. $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktör olsun. Bir $\tau \colon U \Rightarrow U$ doğal dönüşümü, her grup için bir $\tau_G \colon G \to G$ fonksiyonudur ve her $\psi$ homomorfizması için $\psi(\tau_G(g)) = \tau_{G'}(\psi(g))$ sağlanır. $g \mapsto g^n$ fonksiyonları bu türden işlemlerdir. Başkaları var mı? @ex:yon-representable gereğince $U \cong \operatorname{Hom}(\mathbb{Z}, -)$. Dolayısıyla @cor:yon-covariant gereğince işlemler, $U(\mathbb{Z}) = \mathbb{Z}$ kümesinin elemanlarıyla eşleşir ve $n$ için olan işlem $g \mapsto g^n$'dir. Bütün gruplar üzerinde tanımlı, bütün homomorfizmalarla değişmeli olan tek değişkenli her işlem bir kuvvettir.
 
 ::: check chk:yon-lemma
 1. $\mathsf{Set}$ üzerindeki $\mathcal{P}$ ön demeti ve $X = \{1, 2, 3\}$ için, $S = \{1, 2\}$ olmak üzere $\alpha^S$ dönüşümünü, $f(a) = 1$, $f(b) = 3$ olan $f \colon \{a, b\} \to X$ fonksiyonunda yazın.
-2. $F$, bir köşesi ve iki ilmeği olan çizge olsun. $\operatorname{Hom}(-, 1)$'den $F$'ye kaç çizge morfizması vardır?
+2. $F$, tek bir köşesi ve iki ilmeği olan çizge olsun. $\operatorname{Hom}(-, 1)$'den $F$'ye kaç çizge morfizması vardır?
 3. @cor:yon-covariant gereğince, $\mathsf{CRing} \to \mathsf{Set}$ unutkan funktöründen kendisine kaç doğal dönüşüm vardır? Bunları betimleyin.
 :::

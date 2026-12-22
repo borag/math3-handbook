@@ -45,7 +45,7 @@ $\mathsf{Ab} \to \mathsf{Grp}$ içerme funktörünün tam ve sadık olduğunu g�
 ::: exercise exr:fnt-count-nats {level=2 compute=true}
 $F \colon \mathsf{2} \to \mathsf{FinSet}$, $0$'ı $\{0, 1, 2\}$'ye, $1$'i $\{0, 1\}$'e ve $0 \to 1$ okunu, $u(0) = u(1) = 0$ ve $u(2) = 1$ olan $u$ dönüşümüne göndersin. $G$, $0$'ı ve $1$'i $\{0, 1\}$'e, oku da birim dönüşüme göndersin.
 
-1. $F$'den $G$'ye doğal dönüşümleri sıralayın. Bir doğal dönüşüm, $G(u) \circ a_0 = a_1 \circ u$ koşulunu sağlayan $a_0$, $a_1$ dönüşüm çiftidir.
+1. $F$'den $G$'ye doğal dönüşümleri listeleyin. Bir doğal dönüşüm, $G(u) \circ a_0 = a_1 \circ u$ koşulunu sağlayan $a_0$, $a_1$ dönüşüm çiftidir.
 2. $F$'den $F$'ye doğal dönüşümleri, $a_1$'e göre ayırarak elle sayın.
 3. İki cevabı da `functors` paketinin `SetNats` fonksiyonuyla kontrol edin.
 :::
@@ -73,7 +73,7 @@ $K$, $3$'ten çok elemanlı bir cisim olsun. @thm:fnt-no-natural-dual teoremini 
 :::
 
 ::: exercise exr:fnt-mono-components {level=3}
-$\alpha \colon F \Rightarrow G$, $[\mathcal{C}, \mathcal{D}]$ içinde bir morfizma olsun ve her $\alpha_X$ bileşeni $\mathcal{D}$ içinde bir monomorfizma olsun. $\alpha$'nın $[\mathcal{C}, \mathcal{D}]$ içinde bir monomorfizma olduğunu gösterin. Sonra epimorfizmalar için düal önermeyi yazıp ispatlayın.
+$\alpha \colon F \Rightarrow G$, $[\mathcal{C}, \mathcal{D}]$ içinde bir morfizma olsun ve her $\alpha_X$ bileşeni $\mathcal{D}$ içinde bir monomorfizma olsun. $\alpha$'nın $[\mathcal{C}, \mathcal{D}]$ içinde bir monomorfizma olduğunu gösterin. Sonra epimorfizmalar için dual önermeyi yazıp ispatlayın.
 :::
 
 ::: exercise exr:fnt-whiskering {level=3}

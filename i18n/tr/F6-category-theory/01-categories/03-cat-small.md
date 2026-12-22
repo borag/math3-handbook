@@ -104,7 +104,7 @@ Bölünebilirlik altında $12$'nin bölenleri, bir kategori olarak. Düz oklar H
 Paket, sonlu bir ön sıralamanın kategorisini bağıntıdan kurar ve yansımalılık ya da geçişkenlik bozulursa bunu bildirir.
 
 ::: algorithm alg:cat-poset (Sonlu bir ön sıralamanın kategorisi)
-1. $x \le y$ olan her $(x, y)$ çifti için $x$'ten $y$'ye bir morfizma yapın
+1. $x \le y$ olan her $(x, y)$ ikilisi için $x$'ten $y$'ye bir morfizma yapın
 2. her $x$ için birimi $x \le x$ morfizması olarak alın ya da $\le$ yansımalı değilse bunu bildirin
 3. $x \le y$ ve $y \le z$ olan her morfizma çifti için
 4. | bileşkeyi $x \le z$ morfizması olarak alın ya da $\le$ geçişken değilse bunu bildirin

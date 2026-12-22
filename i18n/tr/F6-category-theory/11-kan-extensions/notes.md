@@ -20,7 +20,7 @@ Bölüm 12, bir topolojik uzay üzerindeki ön demetleri ve demetleri inceler. Y
 
 ## Mathlib
 
-Mathlib'de [@mathlib2026] `F`'nin `L` boyunca bir sol Kan genişlemesi bir `Functor.LeftExtension`'dır ve `Functor.IsLeftKanExtension` onun evrensel olduğunu söyler. Seçilmiş genişleme, birimi `Functor.leftKanExtensionUnit` olan `Functor.leftKanExtension`'dır; düalleri `Functor.RightExtension`, `Functor.IsRightKanExtension` ve `Functor.rightKanExtension`'dır. `Functor.lan` ve `Functor.ran` funktörleri, `Functor.lanAdjunction` ve `Functor.ranAdjunction` yoluyla @thm:kan-adjoint teoremini verir.
+Mathlib'de [@mathlib2026] `F`'nin `L` boyunca bir sol Kan genişlemesi bir `Functor.LeftExtension`'dır ve `Functor.IsLeftKanExtension` onun evrensel olduğunu söyler. Seçilmiş genişleme, birimi `Functor.leftKanExtensionUnit` olan `Functor.leftKanExtension`'dır; dualleri `Functor.RightExtension`, `Functor.IsRightKanExtension` ve `Functor.rightKanExtension`'dır. `Functor.lan` ve `Functor.ran` funktörleri, `Functor.lanAdjunction` ve `Functor.ranAdjunction` yoluyla @thm:kan-adjoint teoremini verir.
 
 Bir nesne üzerindeki virgül kategorileri `CostructuredArrow` ve `StructuredArrow`'dur. @def:kan-pointwise tanımındaki noktasal genişlemeler `Functor.LeftExtension.IsPointwiseLeftKanExtension` ve `Functor.HasPointwiseLeftKanExtension`'dır. @eq:kan-pointwise formülü `Functor.leftKanExtensionObjIsoColimit`'tir ve @prop:kan-preserve önermesi `Functor.PreservesLeftKanExtension`'ı kullanır.
 

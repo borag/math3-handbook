@@ -59,7 +59,7 @@ $F$ sadık olduğundan $G(F(f)) \circ \eta_X = \eta_{X'} \circ f$ olur ve $\eta$
 
 ## Seçim
 
-İspat, $\mathcal{D}$'nin her $Y$ nesnesi için bir $G(Y)$ nesnesi ve bir $\varepsilon_Y$ izomorfizması seçer. Küçük bir kategori için bu, boş olmayan kümelerden oluşan bir aile için seçim aksiyomudur. $\mathsf{FinVect}_K$ gibi büyük bir kategori için bu, bir sınıf üzerinde yapılan bir seçimdir. @thm:eqv-mat-vect ispatından sonra açıklandığı gibi bu kitap buna izin verir. Farklı seçimler farklı $G$ funktörleri verir ve @exr:eqv-unique-inverse, bunlardan herhangi ikisinin doğal izomorf olduğunu gösterir. Böylece ters denklik, doğal izomorfizma farkıyla tektir. Tanımın isteyebileceği de budur.
+İspat, $\mathcal{D}$'nin her $Y$ nesnesi için bir $G(Y)$ nesnesi ve bir $\varepsilon_Y$ izomorfizması seçer. Küçük bir kategori için bu, boş olmayan kümelerden oluşan bir aile için seçim aksiyomudur. $\mathsf{FinVect}_K$ gibi büyük bir kategori için bu, bir sınıf üzerinde yapılan bir seçimdir. @thm:eqv-mat-vect ispatından sonra açıklandığı gibi bu kitap buna izin verir. Farklı seçimler farklı $G$ funktörleri verir ve @exr:eqv-unique-inverse, bunlardan herhangi ikisinin doğal izomorf olduğunu gösterir. Böylece ters denklik, doğal izomorfizma farkıyla tektir. Tanımın isteyebileceği en fazla şey de budur.
 
 Teorem ayrıca, bir doğrusal dönüşümün matrisinin bu seçim farkıyla kanonik bir kavram olduğunu söyler. $M$ funktörü @prop:fnt-mat-vect gereğince tam sadıktır ve her $V$ uzayı $K^{\dim V}$'ye izomorftur. Böylece @thm:eqv-criterion, seçilen tabanlardan kurulan $G$ ile @thm:eqv-mat-vect teoremini yeniden verir.
 

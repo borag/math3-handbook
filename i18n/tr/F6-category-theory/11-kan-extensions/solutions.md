@@ -15,15 +15,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:kan-definition
-1. Bir $\alpha \colon F \Rightarrow S K$ dönüşümü $\beta = \alpha K^{-1} \colon F K^{-1} \Rightarrow S$'yi verir ve $\beta K = \alpha$ olur. Tersine $\beta K = \alpha$, $\beta = \alpha K^{-1}$ olmasını zorunlu kılar. Demek ki $\beta \mapsto \beta K$ birebir örtendir; bu, $\eta = 1$ ile @eq:kan-left özelliğidir. Sağ Kan genişlemesi bunun düalidir.
+1. Bir $\alpha \colon F \Rightarrow S K$ dönüşümü $\beta = \alpha K^{-1} \colon F K^{-1} \Rightarrow S$'yi verir ve $\beta K = \alpha$ olur. Tersine $\beta K = \alpha$, $\beta = \alpha K^{-1}$ olmasını zorunlu kılar. Demek ki $\beta \mapsto \beta K$ birebir örtendir; bu, $\eta = 1$ ile @eq:kan-left özelliğidir. Sağ Kan genişlemesi bunun dualidir.
 2. Boş funktörden $S \circ K$'ye tek bir dönüşüm vardır. Her $0 \to S(d)$ bileşeni tek olduğundan $0$ sabit funktöründen $S$'ye de tek bir dönüşüm vardır. Demek ki @eq:kan-left içindeki iki tarafın da tek bir elemanı vardır.
-3. @eq:kan-pointwise içindeki düal formül gereğince $(\operatorname{Ran}_K F)(0)$, tek nesnesi olan $(0 \downarrow K)$ üzerinden limittir, dolayısıyla $1$'dir. $\mathsf{2}$'de hiçbir $1 \to 0$ morfizması yoktur, dolayısıyla $(1 \downarrow K)$ boştur ve $(\operatorname{Ran}_K F)(1)$, $2$ son nesnesidir. Demek ki $\operatorname{Ran}_K F$, $0 \to 1$'i $1 \le 2$'ye gönderir.
+3. @eq:kan-pointwise içindeki dual formül gereğince $(\operatorname{Ran}_K F)(0)$, tek nesnesi olan $(0 \downarrow K)$ üzerinden limittir, dolayısıyla $1$'dir. $\mathsf{2}$'de hiçbir $1 \to 0$ morfizması yoktur, dolayısıyla $(1 \downarrow K)$ boştur ve $(\operatorname{Ran}_K F)(1)$, $2$ son nesnesidir. Demek ki $\operatorname{Ran}_K F$, $0 \to 1$'i $1 \le 2$'ye gönderir.
 :::
 
 ::: answer chk:kan-pointwise
 1. Her $c$ için $0 \le K(c)$ olduğundan nesneler, her biri tek $0 \to K(c)$ morfizmasıyla, $x$, $y$ ve $z$'dir. Morfizmalar $3$ birim morfizma ile $x \to z$ ve $y \to z$'dir. Limit, $a = c$ ve $b = c$ olan $(a, b, c)$ üçlülerinin kümesidir, dolayısıyla $2$ elemanı vardır.
 2. $(K \downarrow d)$ kategorisi boştur, dolayısıyla $(\operatorname{Lan}_K F)(d)$, $\mathcal{E}$'nin bir başlangıç nesnesidir.
-3. $(i \downarrow \ast)$ kategorisi $G$'nin $2$ elemanı üzerindeki ayrık kategoridir, dolayısıyla $(\operatorname{Lan}_i X)(\ast) = G \times X$'in $6$ elemanı vardır. Düal olarak $(\operatorname{Ran}_i X)(\ast)$, $X$'in $2$ kopyasının çarpımıdır ve $3^2 = 9$ elemanı vardır.
+3. $(i \downarrow \ast)$ kategorisi $G$'nin $2$ elemanı üzerindeki ayrık kategoridir, dolayısıyla $(\operatorname{Lan}_i X)(\ast) = G \times X$'in $6$ elemanı vardır. Dual olarak $(\operatorname{Ran}_i X)(\ast)$, $X$'in $2$ kopyasının çarpımıdır ve $3^2 = 9$ elemanı vardır.
 :::
 
 ::: answer chk:kan-adjoints
@@ -77,7 +77,7 @@ $s = (1\,2)$ ve $t = (1\,2\,3)$ olsun. $H$'nin sağ yan kümeleri $H$, $H t$ ve 
 :::
 
 ::: solution exr:kan-discrete-inclusion
-$(K \downarrow 0)$ kategorisinin tek nesnesi $(0, 1_0)$'dır, dolayısıyla $(\operatorname{Lan}_K F)(0) = A$'dır. $(K \downarrow 1)$ kategorisi, nesneleri $(0, u)$ ve $(1, 1_1)$ olan ayrık kategoridir, dolayısıyla $(\operatorname{Lan}_K F)(1) = A \sqcup B$'dir ve $u$ üzerindeki fonksiyon $A$'nın içermesidir. Düal olarak $(0 \downarrow K)$ iki nesneli ayrık bir kategoridir, $(1 \downarrow K)$'nin ise bir nesnesi vardır, dolayısıyla $\operatorname{Ran}_K F$, $A \times B \to B$ izdüşümüdür. Eleman sayıları Lan için $2$ ve $5$, Ran için $6$ ve $3$'tür.
+$(K \downarrow 0)$ kategorisinin tek nesnesi $(0, 1_0)$'dır, dolayısıyla $(\operatorname{Lan}_K F)(0) = A$'dır. $(K \downarrow 1)$ kategorisi, nesneleri $(0, u)$ ve $(1, 1_1)$ olan ayrık kategoridir, dolayısıyla $(\operatorname{Lan}_K F)(1) = A \sqcup B$'dir ve $u$ üzerindeki fonksiyon $A$'nın içermesidir. Dual olarak $(0 \downarrow K)$ iki nesneli ayrık bir kategoridir, $(1 \downarrow K)$'nin ise bir nesnesi vardır, dolayısıyla $\operatorname{Ran}_K F$, $A \times B \to B$ izdüşümüdür. Eleman sayıları Lan için $2$ ve $5$, Ran için $6$ ve $3$'tür.
 :::
 
 ::: solution exr:kan-discrete-presheaf

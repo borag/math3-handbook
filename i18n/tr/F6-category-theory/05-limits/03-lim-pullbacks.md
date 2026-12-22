@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$X$ ile $Y$'nin bir çarpımı bütün ikilileri alır. Çoğu zaman yalnızca bir yerde uyuşan ikilileri isteriz: $f \colon X \to Z$ ve $g \colon Y \to Z$ iki fonksiyon olmak üzere $f(x) = g(y)$ koşulunu sağlayan $x$ ve $y$ noktalarını. Bu bir geri çekmedir. Düali, iki nesneyi üçüncü bir nesne boyunca yapıştırır ve G1'deki kama toplamlarını ve yapıştırma uzaylarını verir.
+$X$ ile $Y$'nin bir çarpımı bütün ikilileri alır. Çoğu zaman yalnızca bir yerde uyuşan ikilileri isteriz: $f \colon X \to Z$ ve $g \colon Y \to Z$ iki fonksiyon olmak üzere $f(x) = g(y)$ koşulunu sağlayan $x$ ve $y$ noktalarını. Bu bir geri çekmedir. Duali, iki nesneyi üçüncü bir nesne boyunca yapıştırır ve G1'deki kama toplamlarını ve yapıştırma uzaylarını verir.
 
 ## Geri çekmeler
 
 ::: definition def:lim-pullback (Geri çekme ve ileri itme)
 $f \colon X \to Z$ ve $g \colon Y \to Z$ bir kategorinin morfizmaları olsun. $f$ ve $g$ için bir **geri çekme karesi** (pullback square), $p_1 \colon P \to X$ ve $p_2 \colon P \to Y$ morfizmalarıyla birlikte bir $P$ nesnesidir; bunlar için $f \circ p_1 = g \circ p_2$ olmalı ve şu özellik sağlanmalıdır. $f \circ a = g \circ b$ koşulunu sağlayan $a \colon T \to X$ ve $b \colon T \to Y$ morfizmalarına sahip her $T$ için, $p_1 \circ u = a$ ve $p_2 \circ u = b$ olacak biçimde tek bir $u \colon T \to P$ vardır.
 
-Düal olarak $f \colon A \to B$ ve $g \colon A \to C$ olsun. $f$ ve $g$ için bir **ileri itme karesi** (pushout square), $j_1 \colon B \to S$ ve $j_2 \colon C \to S$ morfizmalarıyla birlikte bir $S$ nesnesidir; bunlar için $j_1 \circ f = j_2 \circ g$ olmalıdır. Ayrıca $b \circ f = c \circ g$ koşulunu sağlayan her $b \colon B \to T$, $c \colon C \to T$ ikilisi, tek bir $v \colon S \to T$ için $b = v \circ j_1$ ve $c = v \circ j_2$ biçiminde çarpanlara ayrılmalıdır.
+Dual olarak $f \colon A \to B$ ve $g \colon A \to C$ olsun. $f$ ve $g$ için bir **ileri itme karesi** (pushout square), $j_1 \colon B \to S$ ve $j_2 \colon C \to S$ morfizmalarıyla birlikte bir $S$ nesnesidir; bunlar için $j_1 \circ f = j_2 \circ g$ olmalıdır. Ayrıca $b \circ f = c \circ g$ koşulunu sağlayan her $b \colon B \to T$, $c \colon C \to T$ ikilisi, tek bir $v \colon S \to T$ için $b = v \circ j_1$ ve $c = v \circ j_2$ biçiminde çarpanlara ayrılmalıdır.
 :::
 
 ::: lean def:lim-pullback
@@ -22,7 +22,7 @@ Düal olarak $f \colon A \to B$ ve $g \colon A \to C$ olsun. $f$ ve $g$ için bi
 $P$ nesnesini $X \times_Z Y$ ile yazarız ve ona $f$ ile $g$'nin lif çarpımı deriz. $S$ nesnesini $B \sqcup_A C$ ile yazarız. Bir çizimde $P$'deki küçük köşe işareti, karenin bir geri çekme olduğunu söyler. @fig:lim-pullback içindeki resim, kareyi ve sonlu kümelerin bir lif çarpımını çizer.
 
 ::: figure fig:lim-pullback {fig=f6-lim-pullback width=0.9}
-Solda: $f \colon X \to Z$ ve $g \colon Y \to Z$ için geri çekme karesi, köşe işareti $X \times_Z Y$'dedir. $f a = g b$ koşulunu sağlayan $a \colon T \to X$, $b \colon T \to Y$ ikilisi, kesikli çizilen tek bir fonksiyonla bu kareden geçer. Sağda: $X = \{0, 1, 2, 3\}$, $Y = \{0, 1, 2\}$ ve $Z = \{0, 1\}$; $f$ ve $g$ mod $2$ kalanlardır. Lif çarpımı, $f(x) = g(y)$ olan $(x, y)$ ikililerinin kümesidir, yani $X \times Y$ ızgarasının altı vurgulu noktasıdır. Program bunu hesaplar ve özelliğini, en çok iki elemanlı $T$ kümelerinden çıkan bütün fonksiyon ikilileri için kontrol eder.
+Solda: $f \colon X \to Z$ ve $g \colon Y \to Z$ için geri çekme karesi, köşe işareti $X \times_Z Y$'dedir. $f a = g b$ koşulunu sağlayan $a \colon T \to X$, $b \colon T \to Y$ ikilisi, kesikli çizilen tek bir fonksiyonla $X \times_Z Y$'den geçer. Sağda: $X = \{0, 1, 2, 3\}$, $Y = \{0, 1, 2\}$ ve $Z = \{0, 1\}$; $f$ ve $g$ mod $2$ kalanlardır. Lif çarpımı, $f(x) = g(y)$ olan $(x, y)$ ikililerinin kümesidir, yani $X \times Y$ ızgarasının altı vurgulu noktasıdır. Program bunu hesaplar ve özelliğini, en çok iki elemanlı $T$ kümelerinden çıkan bütün fonksiyon ikilileri için kontrol eder.
 :::
 
 ::: example ex:lim-pullbacks (Kümelerde geri çekmeler)
@@ -74,7 +74,7 @@ $g$ bir monomorfizma olduğundan $p_2 \circ u = p_2 \circ u'$ olur. Böylece $u$
 ::: lean prop:lim-mono-pullback
 :::
 
-$\mathsf{Set}$ içinde bu, @ex:lim-pullbacks örneğindeki gibi, bir alt kümenin ters görüntüsünün bir alt küme olduğunu söyler. Düal önerme, bir epimorfizmanın ileri itmesinin bir epimorfizma olduğunu söyler.
+$\mathsf{Set}$ içinde bu, @ex:lim-pullbacks örneğindeki gibi, bir alt kümenin ters görüntüsünün bir alt küme olduğunu söyler. Dual önerme, bir epimorfizmanın ileri itmesinin bir epimorfizma olduğunu söyler.
 
 ## İleri itmeler
 
@@ -89,7 +89,7 @@ Bir ileri itme, $B$ ve $C$'yi $A$'nın görüntüleri boyunca yapıştırır. @s
 
 Grupların ileri itmesi yapıştırmanın cebiridir. G5'teki van Kampen teoremi, yol bağlantılı iki açık kümenin birleşiminin temel grubunun, kesişimleri yol bağlantılı ve taban noktasını içeriyorsa, bu türden bir ileri itme olduğunu söyler. Sekiz biçimi için iki üreteçli serbest grubu, $\mathbb{Z} \ast \mathbb{Z}$'yi verir.
 
-`finlim` paketinin `Pushout` fonksiyonu, $B$'nin elemanlarını $0, \dots, |B| - 1$ olarak, $C$'nin elemanlarını da onlardan sonra numaralandırır. Her $a \in A$ için $f(a)$ ve $|B| + g(a)$ sınıflarını birleştirir. `TestPushout` testi, iki elemanlı iki kümeyi bir noktada yapıştırır ve üç nokta bulur; bu, iki sonlu kümenin kamasıdır. Ayrıca $\{0, 1, 2\}$ kümesinin $0$ ve $2$ noktalarını tek noktalı bir kümeye yapıştırır, iki sınıf bulur ve @sec:lim-general kısmındaki genel kolimitin bu diyagramda aynı sayıyı verdiğini kontrol eder.
+`finlim` paketinin `Pushout` fonksiyonu, $B$'nin elemanlarını $0, \dots, |B| - 1$ olarak, $C$'nin elemanlarını da onlardan sonra numaralandırır. Her $a \in A$ için $f(a)$ ve $|B| + g(a)$ sınıflarını birleştirir. `TestPushout` testi, iki elemanlı iki kümeyi bir noktada yapıştırır ve üç nokta bulur; bu, iki sonlu kümenin kama toplamıdır. Ayrıca $\{0, 1, 2\}$ kümesinin $0$ ve $2$ noktalarını tek noktalı bir kümeye yapıştırır, iki sınıf bulur ve @sec:lim-general kısmındaki genel kolimitin bu diyagramda aynı sayıyı verdiğini kontrol eder.
 
 ::: check chk:lim-pullbacks
 1. $f, g \colon \mathbb{Z} \to \mathbb{Z}/3$ ikisi de mod $3$ indirgeme olsun. $\mathbb{Z} \times_{\mathbb{Z}/3} \mathbb{Z}$ kümesini $\mathbb{Z}^2$'nin bir alt kümesi olarak betimleyin.

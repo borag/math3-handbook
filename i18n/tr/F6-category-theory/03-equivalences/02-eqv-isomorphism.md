@@ -65,7 +65,7 @@ $\mathrm{Mat}_K$ içinde iki izomorf nesne eşittir, çünkü tersinir bir matri
 ::: lean prop:eqv-mat-not-iso
 :::
 
-Aynı sav, $\mathsf{FinSet}$'in $\{0, \dots, n - 1\}$ kümelerinin oluşturduğu tam alt kategorisine izomorf olmadığını da gösterir. Her iki durumda da fark, kopya sayısından kaynaklanır: bir kategori bir nesnenin birçok izomorf kopyasını tutar, öbürü tek bir kopyasını tutar. Sonraki kısım, bu farkı yok sayan bir eşitlik kavramı verir.
+Aynı sav, $\mathsf{FinSet}$'in $\{0, \dots, n - 1\}$ kümelerinin oluşturduğu tam alt kategorisine izomorf olmadığını da gösterir. Her iki durumda da fark, kopya sayısından kaynaklanır: bir kategori bir nesnenin birçok izomorf kopyasını tutar, öbürü tek bir kopyasını tutar. Sonraki kısım, bu farkı yok sayan bir aynılık kavramı verir.
 
 ::: check chk:eqv-isomorphism
 1. Bir kategorinin birim funktörü kategorilerin izomorfizması mıdır? Kategorilerin iki izomorfizmasının bileşkesi de bir izomorfizma mıdır?

@@ -47,7 +47,7 @@ $\mathcal{C}$ küçük, $\mathcal{D}$ yerel olarak küçük ve $\mathcal{E}$ kot
 :::
 
 ::: exercise exr:kan-ran-pointwise {level=3}
-$\operatorname{Ran}_K F$ için noktasal formülü, $(d \downarrow K)$ üzerindeki $\rho^d$ konisi ve kobirimle birlikte, ayrıntılı olarak ifade edin. @thm:kan-pointwise ispatının düalini adım adım alarak bunu ispatlayın ve her bileşkeyi kontrol edin.
+$\operatorname{Ran}_K F$ için noktasal formülü, $(d \downarrow K)$ üzerindeki $\rho^d$ konisi ve kobirimle birlikte, ayrıntılı olarak ifade edin. @thm:kan-pointwise ispatının dualini adım adım alarak bunu ispatlayın ve her bileşkeyi kontrol edin.
 :::
 
 ::: exercise exr:kan-density-covariant {level=3}

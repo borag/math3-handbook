@@ -111,7 +111,7 @@ $\theta$'nın kendisiyle tensör çarpımı yatay bileşkedir: $(\theta \ast \th
 ::: solution exr:mcc-prove-distributive
 Eşlenikliği, $A + B$'nin evrensel özelliğini ve yeniden eşlenikliği kullanın:
 $$ \mathcal{C}((A + B) \times C, X) \cong \mathcal{C}(A + B, X^C) \cong \mathcal{C}(A, X^C) \times \mathcal{C}(B, X^C) \cong \mathcal{C}(A \times C, X) \times \mathcal{C}(B \times C, X) . $$
-Son küme $\mathcal{C}((A \times C) + (B \times C), X)$'tir. @eq:adj-natural gereğince $\hat{h} \circ i_1$'in devriği $h \circ (i_1 \times 1_C)$'dir. Demek ki bileşke, $d$ önermedeki morfizma olmak üzere, $h$'yi $h \circ d$'ye gönderir. $d$ ile bileşke almakla verilen doğal bir birebir örten fonksiyon, @cor:yon-iso sonucunun düali gereğince $d$'yi bir izomorfizma yapar. $0$ için $\mathcal{C}(0 \times C, X) \cong \mathcal{C}(0, X^C)$'nin tek bir elemanı vardır.
+Son küme $\mathcal{C}((A \times C) + (B \times C), X)$'tir. @eq:adj-natural gereğince $\hat{h} \circ i_1$'in devriği $h \circ (i_1 \times 1_C)$'dir. Demek ki bileşke, $d$ önermedeki morfizma olmak üzere, $h$'yi $h \circ d$'ye gönderir. $d$ ile bileşke almakla verilen doğal bir birebir örten fonksiyon, @cor:yon-iso sonucunun duali gereğince $d$'yi bir izomorfizma yapar. $0$ için $\mathcal{C}(0 \times C, X) \cong \mathcal{C}(0, X^C)$'nin tek bir elemanı vardır.
 :::
 
 ::: solution exr:mcc-coherence

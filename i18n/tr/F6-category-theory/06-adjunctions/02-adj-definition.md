@@ -43,7 +43,7 @@ Serbest monoid eşlenikliğinin hom-kümeleri arasındaki doğal birebir örten 
 
 ## Birim ve kobirim
 
-$\varphi$ fonksiyonu birim morfizmaları iki özel morfizma ailesine gönderir. Her $X$ için $F(X)$'in birim morfizması bir $F(X) \to F(X)$ morfizmasıdır ve evriği bir $X \to G(F(X))$ morfizmasıdır. Her $Y$ için $G(Y)$'nin birim morfizması bir $G(Y) \to G(Y)$ morfizmasıdır ve evriği bir $F(G(Y)) \to Y$ morfizmasıdır.
+$\varphi$ fonksiyonu birim morfizmaları iki özel morfizma ailesine gönderir. Her $X$ için $F(X)$'in birim morfizması bir $F(X) \to F(X)$ morfizmasıdır ve devriği bir $X \to G(F(X))$ morfizmasıdır. Her $Y$ için $G(Y)$'nin birim morfizması bir $G(Y) \to G(Y)$ morfizmasıdır ve devriği bir $F(G(Y)) \to Y$ morfizmasıdır.
 
 ::: definition def:adj-unit-counit (Birim ve kobirim)
 $\varphi$, bir $F \dashv G$ eşlenikliği olsun. Şu aileye **eşlenikliğin birimi** (unit of an adjunction) denir:
@@ -126,14 +126,14 @@ for y := 0; y < D.Objects; y++ {
 }
 ```
 
-`TestTriangles` testi, nesneleri $0$, $1$ ve $2$ olan ve morfizmaları $u \colon 0 \to 1$, $v \colon 0 \to 2$ ile $p \circ u = q \circ u = v$ koşulunu sağlayan $p, q \colon 1 \to 2$ olan bir $\mathcal{C}$ kategorisi alır. $0$ nesnesi başlangıç nesnesidir. $\mathsf{1}$, bir nesnesi ve bir morfizması olan kategori olsun, $F \colon \mathsf{1} \to \mathcal{C}$ funktörü $0$ nesnesini seçsin ve $G \colon \mathcal{C} \to \mathsf{1}$ tek funktör olsun. $y$'deki kobirim $0 \to y$ morfizmasıdır ve `Check`, $F \dashv G$ eşlenikliğini kabul eder. $F$ bunun yerine $1$ nesnesini seçerse kobirim olacak bir $1 \to 0$ morfizması yoktur, bu yüzden hiçbir seçim geçemez ve `Check` testin denediği seçimi reddeder. Genel olarak, bir $X$ nesnesini seçen $\mathsf{1} \to \mathcal{C}$ funktörü, ancak ve ancak $X$ başlangıç nesnesi ise $\mathcal{C} \to \mathsf{1}$ funktörünün sol eşleniğidir. Gerçekten, $\mathcal{C}(X, Y) \cong \mathsf{1}(\ast, \ast)$ birebir örten fonksiyonu, her $Y$ için tek bir $X \to Y$ morfizması olduğunu söyler.
+`TestTriangles` testi, nesneleri $0$, $1$ ve $2$ olan ve morfizmaları $u \colon 0 \to 1$, $v \colon 0 \to 2$ ile $p \circ u = q \circ u = v$ koşulunu sağlayan $p, q \colon 1 \to 2$ olan bir $\mathcal{C}$ kategorisi alır. $0$ nesnesi başlangıç nesnesidir. $\mathsf{1}$, bir nesnesi ve bir morfizması olan kategori olsun, $F \colon \mathsf{1} \to \mathcal{C}$ funktörü $0$ nesnesini seçsin ve $G \colon \mathcal{C} \to \mathsf{1}$ bu yöndeki tek funktör olsun. $y$'deki kobirim $0 \to y$ morfizmasıdır ve `Check`, $F \dashv G$ eşlenikliğini kabul eder. $F$ bunun yerine $1$ nesnesini seçerse kobirim olacak bir $1 \to 0$ morfizması yoktur, bu yüzden hiçbir seçim geçemez ve `Check` testin denediği seçimi reddeder. Genel olarak, bir $X$ nesnesini seçen $\mathsf{1} \to \mathcal{C}$ funktörü, ancak ve ancak $X$ başlangıç nesnesi ise $\mathcal{C} \to \mathsf{1}$ funktörünün sol eşleniğidir. Gerçekten, $\mathcal{C}(X, Y) \cong \mathsf{1}(\ast, \ast)$ birebir örten fonksiyonu, her $Y$ için tek bir $X \to Y$ morfizması olduğunu söyler.
 
 ## Evrensel oklar
 
 $\eta_S$ fonksiyonuyla birlikte $F(S)$ serbest grubu bir evrensel oktur: $S$'den bir gruba giden her fonksiyon onun üzerinden tek bir biçimde çarpanlara ayrılır. Bir sol eşlenik, her nesne için bir evrensel okun seçilmesidir.
 
 ::: definition def:adj-universal-arrow (Evrensel ok)
-$G \colon \mathcal{D} \to \mathcal{C}$ bir funktör ve $X$, $\mathcal{C}$'nin bir nesnesi olsun. $X$'ten $G$'ye bir **evrensel ok** (universal arrow), $\mathcal{D}$'nin bir $A$ nesnesi ile bir $\eta \colon X \to G(A)$ morfizmasından oluşan ve şu özelliği taşıyan bir $(A, \eta)$ çiftidir: $\mathcal{D}$'nin her $Y$ nesnesi ve her $f \colon X \to G(Y)$ için $G(h) \circ \eta = f$ olan tek bir $h \colon A \to Y$ vardır. Düal olarak, bir $F \colon \mathcal{C} \to \mathcal{D}$ funktöründen $\mathcal{D}$'nin bir $Y$ nesnesine bir evrensel ok, $\varepsilon \colon F(B) \to Y$ olan ve her $f \colon F(X) \to Y$ morfizmasının tek bir $h \colon X \to B$ için $\varepsilon \circ F(h)$ olduğu bir $(B, \varepsilon)$ çiftidir.
+$G \colon \mathcal{D} \to \mathcal{C}$ bir funktör ve $X$, $\mathcal{C}$'nin bir nesnesi olsun. $X$'ten $G$'ye bir **evrensel ok** (universal arrow), $\mathcal{D}$'nin bir $A$ nesnesi ile bir $\eta \colon X \to G(A)$ morfizmasından oluşan ve şu özelliği taşıyan bir $(A, \eta)$ çiftidir: $\mathcal{D}$'nin her $Y$ nesnesi ve her $f \colon X \to G(Y)$ için $G(h) \circ \eta = f$ olan tek bir $h \colon A \to Y$ vardır. Dual olarak, bir $F \colon \mathcal{C} \to \mathcal{D}$ funktöründen $\mathcal{D}$'nin bir $Y$ nesnesine bir evrensel ok, $\varepsilon \colon F(B) \to Y$ olan ve her $f \colon F(X) \to Y$ morfizmasının tek bir $h \colon X \to B$ için $\varepsilon \circ F(h)$ olduğu bir $(B, \varepsilon)$ çiftidir.
 :::
 
 ::: lean def:adj-universal-arrow
@@ -162,7 +162,7 @@ Demek ki $\varphi$ bir eşlenikliktir ve $\varphi(1_{F(X)}) = \eta_X$ onun birim
 ::: lean thm:adj-universal-arrows
 :::
 
-İspat her nesne için bir evrensel ok seçer. Nesneler $\mathsf{Set}$'te olduğu gibi bir öz sınıf oluşturduğunda bu, seçim aksiyomunun sınıflar için bir biçimini kullanır ve temeller üzerine kitaplar bu noktayı ele alır. Bu bölümün örneklerinde indirgenmiş kelimelerin grubu gibi doğal bir seçim vardır. Düalite gereğince, $F \colon \mathcal{C} \to \mathcal{D}$ funktörünün bir sağ eşleniği, ancak ve ancak her $Y$ için $F$'den gelen bir $(B_Y, \varepsilon_Y)$ evrensel oku varsa vardır.
+İspat her nesne için bir evrensel ok seçer. Nesneler $\mathsf{Set}$'te olduğu gibi bir öz sınıf oluşturduğunda bu, seçim aksiyomunun sınıflar için bir biçimini kullanır ve temeller üzerine kitaplar bu noktayı ele alır. Bu bölümün örneklerinde indirgenmiş kelimelerin grubu gibi doğal bir seçim vardır. Dualite gereğince, $F \colon \mathcal{C} \to \mathcal{D}$ funktörünün bir sağ eşleniği, ancak ve ancak her $Y$ için $F$'den gelen bir $(B_Y, \varepsilon_Y)$ evrensel oku varsa vardır.
 
 ::: check chk:adj-definition
 1. Serbest Abel grubu eşlenikliği $\mathbb{Z}^{(-)} \dashv U$ için $\varepsilon_A \colon \mathbb{Z}^{(U(A))} \to A$ kobirimini tanımlayın ve $A = \mathbb{Z}/7$ için $\varepsilon_A(3 e_1 - 2 e_5)$ değerini hesaplayın.

@@ -46,7 +46,7 @@ $f \colon P \to Q$ ve $g \colon Q \to P$ bir Galois bağlantısı olsun ve $c = 
 ::: lean prop:adj-galois-closure
 :::
 
-Madde 4'e göre bir monoton fonksiyonun en çok bir üst eşleniği ve en çok bir alt eşleniği vardır; bu, kısmi sıralı kümeler için @thm:adj-unique teoremidir. Bir kısmi sıralı kümede limit en büyük alt sınırdır, kolimit ise en küçük üst sınırdır. Bu yüzden @thm:adj-preserves-limits, bir alt eşleniğin var olan bütün en küçük üst sınırları koruduğunu ve bir üst eşleniğin bütün en büyük alt sınırları koruduğunu söyler. Örneğin $f^\ast$'ın iki yanda da eşleniği olduğu için birleşimleri ve kesişimleri korur; $f_\ast$ ise birleşimleri korur ama kesişimleri korumak zorunda değildir. Tam kafesler için bunun karşıtı, hiçbir büyüklük koşulu olmadan geçerlidir.
+Madde 4'e göre bir monoton fonksiyonun en çok bir üst eşleniği ve en çok bir alt eşleniği vardır; bu, kısmi sıralı kümeler için @thm:adj-unique teoremidir. Bir kısmi sıralı kümede limit en büyük alt sınırdır, kolimit ise en küçük üst sınırdır. Bu yüzden @thm:adj-preserves-limits, bir alt eşleniğin var olan bütün en küçük üst sınırları koruduğunu ve bir üst eşleniğin bütün en büyük alt sınırları koruduğunu söyler. Örneğin $f^\ast$, iki yanda da eşleniği olduğu için birleşimleri ve kesişimleri korur; $f_\ast$ ise birleşimleri korur ama kesişimleri korumak zorunda değildir. Tam kafesler için bunun karşıtı, hiçbir büyüklük koşulu olmadan geçerlidir.
 
 ::: proposition prop:adj-galois-meets (Tam kafesler arasındaki eşlenikler)
 $P$ ve $Q$ tam kafesler olsun ve $g \colon Q \to P$, bütün en büyük alt sınırları koruyan bir monoton fonksiyon olsun. O zaman $g$'nin alt eşleniği şudur:
@@ -124,10 +124,10 @@ for x := range F {
 }
 ```
 
-Testler bu kısmın üç örneğini kontrol eder. `TestFloor`, $-5$ ile $5$ arasındaki tam sayıları ve $-5$ ile $5$ arasındaki $k/4$ çeyreklerini iki zincir olarak alır. İçerme fonksiyonunun üst eşleniği olarak tabanı, alt eşleniği olarak tavanı bulur. `TestImages`, en çok $4$ elemanlı kümeler arasındaki $300$ rastgele fonksiyonu alır ve $f_\ast$ ile $\forall_f$ fonksiyonlarını $f^\ast$'ın iki eşleniği olarak bulur. `TestKuratowski`, $3$ nokta üzerindeki $29$ topolojinin her birini alır, kapanışı kapalı kümelerin içerme fonksiyonunun alt eşleniği olarak bulur ve Kuratowski aksiyomlarını kontrol eder. `TestFixedPoints`, rastgele fonksiyonlar için @prop:adj-galois-closure önermesinin 3. maddesini kontrol eder. `TestNoAdjoint`, $0 < 1 < 2$ zincirinde sabit $1$ fonksiyonunun iki eşleniğinin de olmadığını kontrol eder, çünkü bu fonksiyon en küçük elemanı da en büyük elemanı da korumaz.
+Testler bu kısmın üç örneğini kontrol eder. `TestFloor`, $-5$'ten $5$'e kadar olan tam sayıları ve $-5$'ten $5$'e kadar olan $k/4$ çeyreklerini iki zincir olarak alır. İçerme fonksiyonunun üst eşleniği olarak tabanı, alt eşleniği olarak tavanı bulur. `TestImages`, en çok $4$ elemanlı kümeler arasındaki $300$ rastgele fonksiyon alır ve $f_\ast$ ile $\forall_f$ fonksiyonlarını $f^\ast$'ın iki eşleniği olarak bulur. `TestKuratowski`, $3$ nokta üzerindeki $29$ topolojinin her birini alır, kapanışı kapalı kümelerin içerme fonksiyonunun alt eşleniği olarak bulur ve Kuratowski aksiyomlarını kontrol eder. `TestFixedPoints`, rastgele fonksiyonlar için @prop:adj-galois-closure önermesinin 3. maddesini kontrol eder. `TestNoAdjoint`, $0 < 1 < 2$ zincirinde sabit $1$ fonksiyonunun iki eşleniğinin de olmadığını kontrol eder, çünkü bu fonksiyon en küçük elemanı da en büyük elemanı da korumaz.
 
 ::: check chk:adj-galois
 1. $m \colon \mathbb{Z} \to \mathbb{Z}$, $3$ ile çarpma olsun. $m$'nin üst eşleniğini bulun ve $m$'nin bir alt eşleniği olup olmadığına karar verin.
-2. $0 < 1 < 2$ zincirinde hangi $\{0, 1, 2\} \to \{0, 1, 2\}$ monoton fonksiyonlarının üst eşleniği vardır? @prop:adj-galois-meets önermesinin düalini kullanın.
+2. $0 < 1 < 2$ zincirinde hangi $\{0, 1, 2\} \to \{0, 1, 2\}$ monoton fonksiyonlarının üst eşleniği vardır? @prop:adj-galois-meets önermesinin dualini kullanın.
 3. @fig:adj-galois içindeki $f$ için $\{1, 2, 3\}$ ve $\{a, b, c\}$ kümelerinin kapalı alt kümelerini listeleyin ve $f_\ast$'ın $\{1\}$ ile $\{2\}$ kümelerinin kesişimini korumadığını kontrol edin.
 :::

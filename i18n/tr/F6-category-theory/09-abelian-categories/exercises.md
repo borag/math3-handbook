@@ -47,7 +47,7 @@ $F \colon \mathcal{A} \to \mathcal{B}$, Abel kategorileri arasında bir toplamsa
 :::
 
 ::: exercise exr:abc-prove-biproduct {level=3}
-@thm:abc-biproduct teoreminin ispatını düalite ilkesini kullanmadan tamamlayın. Bir $(A \oplus B, i_1, i_2, p_1, p_2)$ biçarpımının $i_1$ ve $i_2$ içermeleriyle bir koçarpım olduğunu doğrudan gösterin. Sonra @sec:abc-additive kısmındaki anlamda $n$ nesnenin bir biçarpımının, bu $n$ nesnenin bir çarpımı ve bir koçarpımı olduğunu gösterin.
+@thm:abc-biproduct teoreminin ispatını dualite ilkesini kullanmadan tamamlayın. Bir $(A \oplus B, i_1, i_2, p_1, p_2)$ biçarpımının $i_1$ ve $i_2$ içermeleriyle bir koçarpım olduğunu doğrudan gösterin. Sonra @sec:abc-additive kısmındaki anlamda $n$ nesnenin bir biçarpımının, bu $n$ nesnenin bir çarpımı ve bir koçarpımı olduğunu gösterin.
 :::
 
 ::: exercise exr:abc-prove-five {level=3}
@@ -67,7 +67,7 @@ $f \colon M \to N$, $R$-modüllerinin bir homomorfizması olsun. @sec:abc-abelia
 :::
 
 ::: exercise exr:abc-grothendieck {level=4 source=grothendieck1957}
-Grothendieck, Abel kategorilerini sonsuz toplamlar üzerine aksiyomlarla sınıflandırdı. Bir Abel kategorisi, nesnelerin her ailesinin bir koçarpımı varsa AB3'ü sağlar. Ayrıca monomorfizmaların bir koçarpımı bir monomorfizma ise AB4'ü sağlar. AB3'ü sağlıyorsa ve kısa tam dizilerin yönlendirilmiş bir küme üzerindeki kolimiti tam ise AB5'i sağlar. AB3\*, AB4\* ve AB5\* aksiyomları bunların düalleridir.
+Grothendieck, Abel kategorilerini sonsuz toplamlar üzerine aksiyomlarla sınıflandırdı. Bir Abel kategorisi, nesnelerin her ailesinin bir koçarpımı varsa AB3'ü sağlar. Ayrıca monomorfizmaların bir koçarpımı bir monomorfizma ise AB4'ü sağlar. AB3'ü sağlıyorsa ve kısa tam dizilerin yönlendirilmiş bir küme üzerindeki kolimiti tam ise AB5'i sağlar. AB3\*, AB4\* ve AB5\* aksiyomları bunların dualleridir.
 
 1. $\mathsf{Ab}$'nin AB5'i, dolayısıyla AB4'ü ve AB3'ü sağladığını gösterin.
 2. $\mathsf{Ab}$'nin AB4\*'ı sağladığını ama AB5\*'ı sağlamadığını gösterin. Son kısım için $0 \to p^n \mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/p^n \to 0$ kısa tam dizilerinin $n$ üzerinden limitini alın.

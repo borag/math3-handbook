@@ -31,7 +31,7 @@ $X$ yerel yol bağlantılı bir uzay olsun ve $\pi_0(X)$ onun yol bileşenlerini
 
 1. $X$'in her yol bileşeninin açık olduğunu ve $X$'ten ayrık bir uzaya giden bir fonksiyonun ancak ve ancak her yol bileşeni üzerinde sabit ise sürekli olduğunu gösterin.
 2. $X$'te ve $S$'de doğal olarak $\mathsf{Top}(X, D(S)) \cong \mathsf{Set}(\pi_0(X), S)$ olduğu sonucunu çıkarın; böylece yerel yol bağlantılı uzaylar üzerinde $\pi_0$, $D$'nin sol eşleniğidir.
-3. Bunun $X = \mathbb{Q}$ için geçerli olmadığını gösterin: yol bileşenleri noktalardır ama her $\mathbb{Q} \to \{0, 1\}$ fonksiyonu sürekli değildir.
+3. Bunun $X = \mathbb{Q}$ için geçerli olmadığını gösterin: yol bileşenleri noktalardır ama sürekli olmayan $\mathbb{Q} \to \{0, 1\}$ fonksiyonları vardır.
 :::
 
 ::: exercise exr:adj-fractions {level=2}
@@ -64,7 +64,7 @@ $$ A' = \{ y : (a, y) \in R \text{ şu elemanların her biri için: } a \in A \}
 :::
 
 ::: exercise exr:adj-faithful {level=3}
-$F \dashv G$ olsun ve kobirim $\varepsilon$ olsun. $G$'nin, ancak ve ancak her $\varepsilon_Y$ bir epimorfizma ise sadık olduğunu gösterin. $F$ ve birim için düal önermeyi yazın. Bu önermeyi kümeler ile uzaylar arasındaki $D \dashv U$ eşlenikliği üzerinde kontrol edin.
+$F \dashv G$ olsun ve kobirim $\varepsilon$ olsun. $G$'nin, ancak ve ancak her $\varepsilon_Y$ bir epimorfizma ise sadık olduğunu gösterin. $F$ ve birim için dual önermeyi yazın. Bu önermeyi kümeler ile uzaylar arasındaki $D \dashv U$ eşlenikliği üzerinde kontrol edin.
 :::
 
 ::: exercise exr:adj-reflective-limits {level=3}
@@ -88,7 +88,7 @@ Lawvere, mantığın niceleyicilerini eşlenikler olarak okudu. $p \colon X \tim
 
 1. $\exists_p \dashv p^\ast \dashv \forall_p$ olduğunu gösterin; burada $\exists_p(A) = \{ y : (x, y) \in A \text{ şu elemanlardan en az biri için: } x \}$ ve $\forall_p(A) = \{ y : (x, y) \in A \text{ şu elemanların her biri için: } x \}$.
 2. $\exists_p$'nin birleşimleri, $\forall_p$'nin ise kesişimleri koruduğunu çıkarın. $X = Y = \{0, 1\}$ ile $\forall_p$'nin bir birleşimi korumadığı bir örnek verin.
-3. $g \colon Y' \to Y$ bir fonksiyon olsun ve $p' \colon X \times Y' \to Y'$ izdüşüm olsun. $g^\ast \circ \exists_p = \exists_{p'} \circ (1_X \times g)^\ast$ olduğunu gösterin. Mantıkta bu, yerine koymanın niceleyiciyle yer değiştirdiği anlamına gelir.
+3. $g \colon Y' \to Y$ bir fonksiyon olsun ve $p' \colon X \times Y' \to Y'$ izdüşüm olsun. $g^\ast \circ \exists_p = \exists_{p'} \circ (1_X \times g)^\ast$ olduğunu gösterin. Mantıkta bu, yerine koymanın niceleyiciyle değişmeli olduğu anlamına gelir.
 :::
 
 ::: exercise exr:adj-galois-compute {level=2 compute=true}
@@ -96,7 +96,7 @@ $f \colon \{0, 1, 2, 3\} \to \{0, 1, 2\}$, tablosu $(0, 0, 1, 2)$ olan fonksiyon
 
 1. `TestImages` testinin yaptığı gibi, `subsets(4)` ve `subsets(3)` ile alt kümelerin kısmi sıralı kümelerini ve $f^\ast$ ters görüntüsünün bit maskeleri üzerindeki tablosunu oluşturun. $f_\ast(\{0, 3\})$ ve $\forall_f(\{0, 1, 2\})$ değerlerini elle bulun ve `LeftAdjoint` ile `RightAdjoint` sonuçlarıyla karşılaştırın.
 2. $\{0, 1, 2, 3\}$ kümesinin kapalı alt kümelerini listelemek için `Closure` kullanın; $\{0, 1, 2\}$ kümesininkileri listelemek için, `TestFixedPoints` testindeki gibi iki fonksiyonun yerini değiştirerek `Closure` kullanın. İki listenin uzunluğunun aynı olduğunu kontrol edin.
-3. $G$, $\{0, 1, 2\}$ kümesinin alt kümelerinden tam $\{0, 1, 2, 3\}$ kümesine giden sabit fonksiyon olsun. `LeftAdjoint` fonksiyonunun bir alt eşlenik bulup bulmayacağını ve bulursa bunun ne olduğunu tahmin edin. Programla kontrol edin.
+3. $G$, $\{0, 1, 2\}$ kümesinin alt kümelerinden $\{0, 1, 2, 3\}$ kümesinin tamamına giden sabit fonksiyon olsun. `LeftAdjoint` fonksiyonunun bir alt eşlenik bulup bulmayacağını ve bulursa bunun ne olduğunu tahmin edin. Programla kontrol edin.
 :::
 
 ::: exercise exr:adj-lean-triangle {level=2 lean=true}
@@ -129,4 +129,4 @@ Mathlib'in bileşkeyi okların sırasıyla yazdığına dikkat edin: `f ≫ g`, 
 - Bir eşleniklik hom-kümeleriyle, bir birim ve kobirimle ya da evrensel oklarla verilebilir. @sec:adj-gallery içindeki örneklerde hangi tanımı kontrol etmek en kolaydır, ispatlarda hangisini kullanmak en kolaydır?
 - Bir sağ eşlenik limitleri korur. Cebirdeki unutkan funktörlerin neden sol eşleniğe sahip olduğunu, cisimlerden kümelere giden unutkan funktörün ise neden sahip olmadığını tartışın.
 - Galois bağlantıları topolojide, cebirde, sıralama teorisinde ve mantıkta görülür. Bildiğiniz bir konuda bir tane daha bulun ve kapalı elemanlarını tanımlayın.
-- Küçük proje: `galois` paketiyle $0 < 1 < 2$ zinciri ile $\{0, 1\}$ kümesinin alt kümelerinin sıralı kümesi arasında Galois bağlantısı oluşturan bütün monoton fonksiyon çiftlerini bulun ve sayın.
+- Küçük proje: `galois` paketiyle $0 < 1 < 2$ zinciri ile $\{0, 1\}$ kümesinin alt kümelerinin kısmi sıralı kümesi arasında Galois bağlantısı oluşturan bütün monoton fonksiyon çiftlerini bulun ve sayın.

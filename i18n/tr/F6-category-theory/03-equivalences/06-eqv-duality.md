@@ -1,28 +1,28 @@
 ---
-title: Düaliteler
+title: Dualiteler
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
 source_hash: "ed52b416"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-En yararlı denkliklerin bazıları okları ters çevirir. Bir uzay ve onun dualı, bir küme ve onun kuvvet kümesi, bir grup ve onun karakterleri: her durumda bir yöndeki dönüşüm, öbür yönde bir dönüşüm verir.
+En yararlı denkliklerin bazıları okları ters çevirir. Bir uzay ve onun duali, bir küme ve onun kuvvet kümesi, bir grup ve onun karakterleri: her durumda bir yöndeki dönüşüm, öbür yönde bir dönüşüm verir.
 
-## Düal denklikler
+## Dual denklikler
 
-::: definition def:eqv-dual (Düal denklik)
-$\mathcal{C}$ ile $\mathcal{D}$ arasında bir $\mathcal{C}^{\mathrm{op}} \simeq \mathcal{D}$ kategorilerin denkliğine **düal denklik** (dual equivalence) denir. O zaman $\mathcal{C}$ ve $\mathcal{D}$ düal denk (dually equivalent) kategorilerdir.
+::: definition def:eqv-dual (Dual denklik)
+$\mathcal{C}$ ile $\mathcal{D}$ arasında bir $\mathcal{C}^{\mathrm{op}} \simeq \mathcal{D}$ kategorilerin denkliğine **dual denklik** (dual equivalence) denir. O zaman $\mathcal{C}$ ve $\mathcal{D}$ dual denk (dually equivalent) kategorilerdir.
 :::
 
 ::: lean def:eqv-dual
 :::
 
-Açık yazılırsa düal denklik, $1_{\mathcal{C}} \cong G \circ F$ ve $1_{\mathcal{D}} \cong F \circ G$ doğal izomorfizmalarıyla birlikte $F \colon \mathcal{C} \to \mathcal{D}$ ve $G \colon \mathcal{D} \to \mathcal{C}$ kontravaryant funktörlerinden oluşan bir çifttir. İki kontravaryant funktörün bileşkesi kovaryanttır, bu yüzden iki bileşke de olağan anlamda funktördür. Ölçüte göre bir kontravaryant funktör ancak ve ancak her $\mathcal{C}(X, Y) \to \mathcal{D}(F(Y), F(X))$ dönüşümü birebir örten ise ve $\mathcal{D}$'nin her nesnesi bir $F(X)$ ile izomorf ise bir düal denkliğin parçasıdır.
+Açık yazılırsa dual denklik, $1_{\mathcal{C}} \cong G \circ F$ ve $1_{\mathcal{D}} \cong F \circ G$ doğal izomorfizmalarıyla birlikte $F \colon \mathcal{C} \to \mathcal{D}$ ve $G \colon \mathcal{D} \to \mathcal{C}$ kontravaryant funktörlerinden oluşan bir çifttir. İki kontravaryant funktörün bileşkesi kovaryanttır, bu yüzden iki bileşke de olağan anlamda funktördür. Ölçüte göre bir kontravaryant funktör ancak ve ancak her $\mathcal{C}(X, Y) \to \mathcal{D}(F(Y), F(X))$ dönüşümü birebir örten ise ve $\mathcal{D}$'nin her nesnesi bir $F(X)$ ile izomorf ise bir dual denkliğin parçasıdır.
 
 ## Sonlu boyutlu uzaylar
 
-::: theorem thm:eqv-dual-vect (Dual uzay bir düalitedir)
-$V \mapsto V^{*}$, $T \mapsto T'$ funktörü, $\mathsf{FinVect}_K$'nin kendisiyle bir düal denkliğidir. Yani $\mathsf{FinVect}_K^{\mathrm{op}} \simeq \mathsf{FinVect}_K$ olur.
+::: theorem thm:eqv-dual-vect (Dual uzay bir dualitedir)
+$V \mapsto V^{*}$, $T \mapsto T'$ funktörü, $\mathsf{FinVect}_K$'nin kendisiyle bir dual denkliğidir. Yani $\mathsf{FinVect}_K^{\mathrm{op}} \simeq \mathsf{FinVect}_K$ olur.
 :::
 
 ::: proof
@@ -32,10 +32,10 @@ $D \colon \mathsf{FinVect}_K^{\mathrm{op}} \to \mathsf{FinVect}_K$ dual uzay fun
 ::: lean thm:eqv-dual-vect
 :::
 
-Doğrusal cebirin iki yönü burada buluşur. Bölüm 2, $\mathbb{Q}$ üzerinde hiçbir $V \to V^{*}$ izomorfizma ailesinin doğal olmadığını gösterdi (@thm:fnt-no-natural-dual). Teorem farklı bir şey söyler: kategori kendi karşıtına denktir ve denklik dual uzay funktörüdür. Bir $U \subseteq V$ alt uzayı bir $V^{*} \to U^{*}$ bölüm dönüşümüne gider, birebir bir dönüşüm örten bir dönüşüme gider ve $T$'nin çekirdeği $T'$'nin eş çekirdeğine karşılık gelir.
+Doğrusal cebirin iki yönü burada buluşur. Bölüm 2, $\mathbb{Q}$ üzerinde hiçbir $V \to V^{*}$ izomorfizma ailesinin doğal olmadığını gösterdi (@thm:fnt-no-natural-dual). Teorem farklı bir şey söyler: kategori kendi karşıtına denktir ve denklik dual uzay funktörüdür. Bir $U \subseteq V$ alt uzayı bir $V^{*} \to U^{*}$ bölüm dönüşümüne gider, birebir bir dönüşüm örten bir dönüşüme gider ve $T$'nin çekirdeği $T'$'nin koçekirdeğine karşılık gelir.
 
 ::: figure fig:eqv-dual-vect {fig=f6-eqv-dual-vect width=0.8}
-Dual uzay okları ters çevirir. Üstte: $T \colon V \to W$ doğrusal dönüşümü. Ortada: onun duali $T' \colon W^{*} \to V^{*}$. Altta: değerlendirme dönüşümleri vurgu renginde olan $T'' \colon V^{**} \to W^{**}$. Program iki elemanlı cisim üzerinde, $V = K^2$ ve $W = K^3$ ile çalışır. $T \mapsto T'$ eşlemesinin $V \to W$ doğrusal dönüşümlerinin $64$ tanesi ile $W^{*} \to V^{*}$ doğrusal dönüşümlerinin $64$ tanesi arasında birebir örten olduğunu ve her biri için $T'' \circ E_V = E_W \circ T$ olduğunu kontrol eder.
+Dual uzay okları ters çevirir. Üstte: $T \colon V \to W$ doğrusal dönüşümü. Ortada: onun duali $T' \colon W^{*} \to V^{*}$. Altta: değerlendirme dönüşümleri vurgu renginde olan $T'' \colon V^{**} \to W^{**}$. Program iki elemanlı cisim üzerinde, $V = K^2$ ve $W = K^3$ ile çalışır. $T \mapsto T'$ eşlemesinin $64$ tane $V \to W$ doğrusal dönüşümü ile $64$ tane $W^{*} \to V^{*}$ doğrusal dönüşümü arasında birebir örten olduğunu ve her biri için $T'' \circ E_V = E_W \circ T$ olduğunu kontrol eder.
 :::
 
 ## Sonlu kümeler ve Boole cebirleri
@@ -45,7 +45,7 @@ Bir Boole cebiri, $\wedge$ ve $\vee$ işlemleri, bir $b \mapsto b'$ tümleyeni v
 Bir $f \colon X \to Y$ dönüşümü, $f^{-1} \colon \mathcal{P}(Y) \to \mathcal{P}(X)$ ters görüntüsünü verir ve $f^{-1}$ kesişimleri, birleşimleri ve tümleyenleri korur. Bu, Bölüm 2'deki kontravaryant kuvvet kümesi funktörüdür, şimdi değerleri $\mathsf{FinBool}$ içindedir.
 
 ::: theorem thm:eqv-boolean (Sonlu kümeler ve sonlu Boole cebirleri)
-$\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}$, $X \mapsto \mathcal{P}(X)$, $f \mapsto f^{-1}$ kontravaryant funktörü bir düal denkliktir. Yani $\mathsf{FinSet}^{\mathrm{op}} \simeq \mathsf{FinBool}$.
+$\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}$, $X \mapsto \mathcal{P}(X)$, $f \mapsto f^{-1}$ kontravaryant funktörü bir dual denkliktir. Yani $\mathsf{FinSet}^{\mathrm{op}} \simeq \mathsf{FinBool}$.
 :::
 
 ::: proof
@@ -90,8 +90,8 @@ for S := range out {
 
 Sonlu bir değişmeli $A$ grubu için karakter grubu, @exr:fnt-character-dual içindeki gibi $\widehat{A} = \operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z})$ grubudur.
 
-::: proposition prop:eqv-finite-abelian (Sonlu değişmeli gruplar kendilerine düaldir)
-$A \mapsto \widehat{A}$ kontravaryant funktörü, sonlu değişmeli grupların kategorisinin kendisiyle düal denkliğidir.
+::: proposition prop:eqv-finite-abelian (Sonlu değişmeli gruplar kendilerine dualdir)
+$A \mapsto \widehat{A}$ kontravaryant funktörü, sonlu değişmeli grupların kategorisinin kendisiyle dual denkliğidir.
 :::
 
 ::: proof
@@ -100,18 +100,18 @@ $A \mapsto \widehat{A}$ kontravaryant funktörü, sonlu değişmeli grupların k
 
 Uzaylarda olduğu gibi, her sonlu değişmeli grup için değişmez çarpanları aracılığıyla $A \cong \widehat{A}$ olur ama böyle bir izomorfizmanın hiçbiri doğal değildir (@exr:fnt-character-dual).
 
-## Üç ünlü düalite
+## Üç ünlü dualite
 
-Bu kısmın düalitelerinin büyük sürümleri vardır ve her biri kendi alanının ana teoremidir. Burada yalnızca adları anılır ve ispatlanmazlar.
+Bu kısmın dualitelerinin büyük sürümleri vardır ve her biri kendi alanının ana teoremidir. Burada yalnızca adları anılır ve ispatlanmazlar.
 
-1. *Stone.* Her Boole cebiri, kompakt bir Hausdorff uzayının, böyle kümelerden bir tabanı olan kapalı ve açık alt kümelerinin cebiriyle izomorftur. Boole cebirleri bu uzaylara düal denktir [@stone1936; @stone1937]. Sonlu bir Boole cebiri için uzay, atomlarının sonlu ayrık uzayıdır; bu da @thm:eqv-boolean teoremidir.
-2. *Gelfand.* Birimli değişmeli $C^{*}$-cebirleri, $X \mapsto C(X, \mathbb{C})$ ile kompakt Hausdorff uzaylarına düal denktir.
-3. *Pontryagin.* Yerel kompakt değişmeli gruplar, değerleri çember içinde olan karakterler aracılığıyla kendilerine düal denktir. Sonlu bir grup için bunlar @prop:eqv-finite-abelian içindeki karakterlerdir, çünkü $\mathbb{R}/\mathbb{Z}$ çemberinin sonlu mertebeli elemanları $\mathbb{Q}/\mathbb{Z}$'yi oluşturur ve sonlu bir grubun karakteri değerlerini bunların arasından alır.
+1. *Stone.* Her Boole cebiri, hem kapalı hem açık kümelerden oluşan bir tabanı olan kompakt bir Hausdorff uzayının hem kapalı hem açık alt kümelerinin cebirine izomorftur. Boole cebirleri bu uzaylara dual denktir [@stone1936; @stone1937]. Sonlu bir Boole cebiri için uzay, atomlarının sonlu ayrık uzayıdır; bu da @thm:eqv-boolean teoremidir.
+2. *Gelfand.* Birimli değişmeli $C^{*}$-cebirleri, $X \mapsto C(X, \mathbb{C})$ ile kompakt Hausdorff uzaylarına dual denktir.
+3. *Pontryagin.* Yerel kompakt değişmeli gruplar, değerleri çember içinde olan karakterler aracılığıyla kendilerine dual denktir. Sonlu bir grup için bunlar @prop:eqv-finite-abelian içindeki karakterlerdir, çünkü $\mathbb{R}/\mathbb{Z}$ çemberinin sonlu mertebeli elemanları $\mathbb{Q}/\mathbb{Z}$'yi oluşturur ve sonlu bir grubun karakteri değerlerini bunların arasından alır.
 
 Her durumda bir uzay, üzerindeki fonksiyonların bir cebiriyle betimlenir; uzayların bir dönüşümü ise onun doğurduğu ve öbür yöne giden cebir dönüşümüyle betimlenir.
 
 ::: check chk:eqv-duality
-1. @thm:eqv-dual-vect düalitesinde birebir bir doğrusal dönüşüm neye dönüşür? Sıfır uzayı neye dönüşür?
+1. @thm:eqv-dual-vect dualitesinde birebir bir doğrusal dönüşüm neye dönüşür? Sıfır uzayı neye dönüşür?
 2. $\mathcal{P}(\{1, 2\})$'den $\mathcal{P}(\{1, 2, 3\})$'e kaç Boole cebiri homomorfizması vardır? $\mathcal{P}(\{1, 2, 3\})$'den $\mathcal{P}(\{1, 2\})$'ye kaç tane vardır?
 3. $2$ elemanlı Boole cebirine hangi sonlu küme karşılık gelir? $1$ elemanlı olana hangisi karşılık gelir?
 :::

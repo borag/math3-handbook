@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:yon-cayley
 1. $\lambda_1$, $h$'yi $1 + h$'ye gönderir, bu yüzden $(0\,1\,2\,3)$ devridir.
-2. Sağdan çarpma $\rho_s \colon h \mapsto h s$. Her $\lambda_g$ ile değişmelidir, çünkü $g (h s) = (g h) s$. $\rho_s = \lambda_g$ olsaydı $g = \lambda_g(1) = \rho_s(1) = s$ olurdu, ama $\rho_s(t) = t s$ ile $\lambda_s(t) = s t$ farklıdır, çünkü $s$ ile $t$ değişmez.
+2. Sağdan çarpma $\rho_s \colon h \mapsto h s$. Her $\lambda_g$ ile değişmelidir, çünkü $g (h s) = (g h) s$. $\rho_s = \lambda_g$ olsaydı $g = \lambda_g(1) = \rho_s(1) = s$ olurdu, ama $\rho_s(t) = t s$ ile $\lambda_s(t) = s t$ farklıdır, çünkü $s$ ile $t$ birbiriyle değişmeli değildir.
 3. $\mathord{\downarrow} 6 = \{1, 2, 3, 6\}$. $\{1, 2, 3\}$ aşağı kümesinin en büyük elemanı yoktur, bu yüzden hiçbir $x$ için $\mathord{\downarrow} x$ değildir.
 :::
 
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:yon-embedding
 1. $\mathsf{y}(1)(0) = \{0 \to 1\}$, $\mathsf{y}(1)(1) = \{1_1\}$ ve $\mathsf{y}(1)(2) = \varnothing$. $0 \le 1$ için fonksiyon $1_1$'i $0 \to 1$'e gönderir, $1 \le 2$ ve $0 \le 2$ için fonksiyonlar boş fonksiyonlardır.
-2. $\mathsf{y}(1) = \lambda_1$, $h$'yi $1 + h$'ye gönderir, yani $0 \mapsto 1 \mapsto 2 \mapsto 0$. Her sağdan çarpmayla değişir, çünkü $1 + (h + g) = (1 + h) + g$.
+2. $\mathsf{y}(1) = \lambda_1$, $h$'yi $1 + h$'ye gönderir, yani $0 \mapsto 1 \mapsto 2 \mapsto 0$. Her sağdan çarpmayla değişmelidir, çünkü $1 + (h + g) = (1 + h) + g$.
 3. $\lambda_m(h) = m h$ olmak üzere $m \mapsto \lambda_m$ fonksiyonu bir monoid homomorfizmasıdır ve $\lambda_m(1) = m$ olduğundan birebirdir. Görüntüsü, $M \to M$ fonksiyonlarından oluşan bir monoiddir. Bu fonksiyonların birebir örten olması gerekmez: $(\mathbb{Z}, \cdot)$ monoidinde $\lambda_0$ her elemanı $0$'a gönderir.
 :::
 
@@ -119,7 +119,7 @@ $j \colon R \to \operatorname{Frac} R$, $a \mapsto a/1$ olsun. $K$'nin özelliğ
 
 ::: solution exr:yon-abelian-elements
 1. Nesneler, bir değişmeli grup ile bir elemandan oluşan $(A, a)$ ikilileridir. $(A, a) \to (B, b)$ morfizması $f(a) = b$ olan bir $f$ homomorfizmasıdır ve bileşke, homomorfizmaların bileşkesidir.
-2. @thm:yon-elements gereğince başlangıç nesneleri evrensel elemanlardır. $(A, a)$, ancak ve ancak her $(B, b)$ için $f(a) = b$ olan tek bir $f$ var ise bir başlangıç nesnesidir. Bu $(\mathbb{Z}, 1)$'e uygulanınca, @thm:yon-unique ve @exr:yon-abelian ile $a$'yı $1$'e gönderen bir $A \to \mathbb{Z}$ izomorfizması verir. Demek ki başlangıç nesneleri, sonsuz devirli bir grup ile bir üretecin ikilileridir; bunların arasında $(\mathbb{Z}, 1)$ ve $(\mathbb{Z}, -1)$ vardır. Bunlardan ikisi arasında tek bir izomorfizma vardır: bir üreteci ötekine gönderen homomorfizma.
+2. @thm:yon-elements gereğince başlangıç nesneleri evrensel elemanlardır. $(A, a)$, ancak ve ancak her $(B, b)$ için $f(a) = b$ olan tek bir $f$ var ise bir başlangıç nesnesidir. Bu $(\mathbb{Z}, 1)$'e uygulanınca, @thm:yon-unique ve @exr:yon-abelian ile $a$'yı $1$'e gönderen bir $A \to \mathbb{Z}$ izomorfizması verir. Demek ki başlangıç nesneleri, sonsuz devirli bir grup ile bir üretecin ikilileridir; bunların arasında $(\mathbb{Z}, 1)$ ve $(\mathbb{Z}, -1)$ vardır. Bunların herhangi ikisi arasında tek bir izomorfizma vardır: bir üreteci ötekine gönderen homomorfizma.
 3. $(T, t)$ bir son nesne olsun. $(0, 0)$'dan tek bir morfizma vardır, bu yüzden $t = 0$. $(\mathbb{Z}, 0) \to (T, 0)$ morfizmaları $\mathbb{Z} \to T$ homomorfizmalarının hepsidir ve sayıları $|T|$'dir, yani $|T| = 1$. Tersine, tek elemanı $t$ olan bir gruba her nesneden tek bir morfizma vardır. Dolayısıyla son nesneler, tek elemanlarıyla birlikte aşikâr gruplardır.
 :::
 
@@ -138,7 +138,7 @@ $E = \mathbb{Z}/p^2$ olsun. $p$ mertebeli elemanlar $c \not\equiv 0$ için $c p$
 
 ::: solution exr:yon-graph-compute
 1. @thm:yon-lemma gereğince $|F(0)| = 2$ ve $|F(1)| = 3$ tane vardır ve `Nats` $2$ ile $3$'ü bulur.
-2. Ayrıtlara $e_0 \colon 0 \to 1$, $e_1 \colon 1 \to 0$ ve $e_2 \colon 1 \to 1$ deyin. Bir çizge dönüşümü her ayrıtı, uçlarının görüntüleri arasındaki bir ayrıta gönderir. İki köşeyi de sabit bırakırsa her ayrıtı aynı uçlara sahip tek ayrıta gönderir, yani birim dönüşümdür. İki köşeyi de $1$'e gönderirse her ayrıtı $e_2$ ilmeğine gönderir ve bu bir dönüşümdür. İki köşeyi de $0$'a gönderirse $e_2$ ilmeğinin görüntüsü olmaz, çünkü $0$'da ilmek yoktur. Köşeleri değiştirirse $e_2$ yine görüntüsüz kalır. Yani $2$ dönüşüm vardır.
+2. Ayrıtlara $e_0 \colon 0 \to 1$, $e_1 \colon 1 \to 0$ ve $e_2 \colon 1 \to 1$ deyin. Bir çizge dönüşümü her ayrıtı, uçlarının görüntüleri arasındaki bir ayrıta gönderir. İki köşeyi de sabit bırakırsa her ayrıtı aynı uçlara sahip tek ayrıta gönderir, yani birim dönüşümdür. İki köşeyi de $1$'e gönderirse her ayrıtı $e_2$ ilmeğine gönderir ve bu bir dönüşümdür. İki köşeyi de $0$'a gönderirse $e_2$ ilmeğinin görüntüsü olmaz, çünkü $0$'da ilmek yoktur. Köşelerin yerini değiştirirse $e_2$ yine görüntüsüz kalır. Yani $2$ dönüşüm vardır.
 3. Nesneler $2$ köşe ve $3$ ayrıttır. Morfizmalar $5$ birim morfizma ve her ayrıt için kaynağından gelen $u$ ile hedefinden gelen $v$ morfizmasıdır, yani $5 + 6 = 11$. @ex:yon-elements örneğindeki gibi hiçbir nesne son değildir. $e_1$ ve $e_2$ ayrıtlarını silin: çizge $\operatorname{Hom}(-, 1)$ olur ve $e_0$ ayrıtı son nesne olur.
 :::
 

@@ -15,7 +15,7 @@ $H \colon \mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{E}$ bir funk
 ::: definition def:kan-coend (Kouç ve uç)
 $H$'nin bir *kokaması*, şu koşulu sağlayan $w_c \colon H(c, c) \to e$ morfizmalarından oluşan bir aile ile birlikte bir $e$ nesnesidir:
 $$ w_c \circ H(f, c) = w_{c'} \circ H(c', f) \quad \text{şu morfizmaların her biri için: } f \colon c \to c' . $$ {#eq:kan-cowedge}
-$H$'nin evrensel bir $(\int^{c} H(c, c), w)$ kokamasına **kouç** (coend) denir: her $(e, v)$ kokaması için, bütün $c$'ler için $u \circ w_c = v_c$ olan tek bir $u \colon \int^{c} H(c, c) \to e$ vardır. Düal olarak, bir *kama*, $H(c, f) \circ w_c = H(f, c') \circ w_{c'}$ olan bir $w_c \colon e \to H(c, c)$ ailesidir ve bir *uç* $\int_{c} H(c, c)$ evrensel bir kamadır.
+$H$'nin evrensel bir $(\int^{c} H(c, c), w)$ kokamasına **kouç** (coend) denir: her $(e, v)$ kokaması için, bütün $c$'ler için $u \circ w_c = v_c$ olan tek bir $u \colon \int^{c} H(c, c) \to e$ vardır. Dual olarak, bir *kama*, $H(c, f) \circ w_c = H(f, c') \circ w_{c'}$ olan bir $w_c \colon e \to H(c, c)$ ailesidir ve bir *uç* $\int_{c} H(c, c)$ evrensel bir kamadır.
 :::
 
 $\mathcal{C}$ küçük ve $\mathcal{E} = \mathsf{Set}$ olduğunda kouç, kuralın ürettiği denklik bağıntısı farkıyla şu kümedir:

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\operatorname{Hom}(-, X)$ funktörü, $\mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ türündeki pek çok funktörden yalnızca biridir. Bu kısım genel türü adlandırır ve bir hom-funktörüne izomorf olan funktörleri ayırır. Tanıdık yapıların çoğu bu ikinci türdendir.
+$\operatorname{Hom}(-, X)$ funktörü, $\mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ türündeki pek çok funktörden yalnızca biridir. Bu kısım genel türü adlandırır ve bir hom-funktörüne izomorf olan funktörleri ayırır. Tanıdık birçok yapı bu ikinci türdendir.
 
 ## Ön demetler
 
@@ -23,8 +23,8 @@ Yani bir ön demet, her $X$ nesnesi için bir $F(X)$ kümesi verir. Her $f \colo
 1. *Hom-funktörleri.* Yerel olarak küçük bir kategorinin her $X$ nesnesi için $\operatorname{Hom}(-, X)$ bir ön demettir ve $\operatorname{Hom}(f, X) \colon h \mapsto h \circ f$ olur (@def:fnt-hom-functors).
 2. *Alt kümeler ve açık kümeler.* Kontravaryant kuvvet kümesi funktörü $\mathcal{P} \colon \mathsf{Set}^{\mathrm{op}} \to \mathsf{Set}$, $f$'yi $T \mapsto f^{-1}(T)$ fonksiyonuna gönderir (@ex:fnt-contravariant). Aynı biçimde, bir $X$ uzayının açık kümelerinin kümesi olan $X \mapsto \mathcal{T}_X$, $\mathsf{Top}$ üzerinde bir $\mathcal{T}$ ön demetidir, çünkü bir açık kümenin sürekli bir dönüşüm altındaki ters görüntüsü açıktır. Dual uzay $V \mapsto V^{*}$, bir küme olarak, $\mathsf{Vect}_K$ üzerinde bir ön demettir.
 3. *Sağ etkiler.* $\mathsf{B}G$ üzerinde bir ön demet, $F(g h) = F(h) \circ F(g)$ olacak biçimde $F(g)$ fonksiyonlarıyla birlikte bir $X = F(\ast)$ kümesidir. $x \cdot g = F(g)(x)$ yazarsak bu, $x \cdot (g h) = (x \cdot g) \cdot h$ ve $x \cdot 1 = x$ olur. Yani $G$'nin $X$ üzerinde bir sağ etkisidir. $\operatorname{Hom}(-, \ast)$ ön demeti, $G$'nin kendi üzerinde sağdan çarpmayla etkisidir: $h \cdot g = h g$.
-4. *Çizgeler.* @ex:cat-finite içindeki paralel çift üzerinde, $u, v \colon 0 \to 1$ ile bir ön demet, iki küme olan $F(0)$ ve $F(1)$ ile iki fonksiyon olan $F(u), F(v) \colon F(1) \to F(0)$ demektir. $F(0)$'a köşeler, $F(1)$'e ayrıtlar deyin. $e$ ayrıtı, $F(u)(e)$ köşesinden $F(v)(e)$ köşesine gider. Böylece bir ön demet, ilmeklere ve iki köşe arasında birden çok ayrıta izin veren yönlü bir çizgedir. Ön demetlerin bir morfizması, her ayrıtın uçlarını koruyan köşeler arasında bir fonksiyon ve ayrıtlar arasında bir fonksiyondur.
-5. *Kısıtlama.* $X$ bir uzay olsun ve açık kümelerini kapsamayla sıralayın. $U \mapsto C(U, \mathbb{R})$ ön demeti, $V \subseteq U$ için fonksiyonların kısıtlamasını, yani $C(U, \mathbb{R}) \to C(V, \mathbb{R})$ fonksiyonuna gönderir. Ön demet adı, Bölüm 12'nin incelediği bu durumdan gelir.
+4. *Çizgeler.* @ex:cat-finite içindeki paralel çift üzerinde, $u, v \colon 0 \to 1$ ile bir ön demet, iki küme olan $F(0)$ ve $F(1)$ ile iki fonksiyon olan $F(u), F(v) \colon F(1) \to F(0)$ demektir. $F(0)$'a köşeler, $F(1)$'e ayrıtlar deyin. $e$ ayrıtı, $F(u)(e)$ köşesinden $F(v)(e)$ köşesine gider. Böylece bir ön demet, ilmeklere ve iki köşe arasında birden çok ayrıta izin veren yönlü bir çizgedir. Ön demetlerin bir morfizması, köşeler arasında bir fonksiyon ile ayrıtlar arasında bir fonksiyondur; bunlar her ayrıtın uçlarını korur.
+5. *Kısıtlama.* $X$ bir uzay olsun ve açık kümelerini kapsamayla sıralayın. $U \mapsto C(U, \mathbb{R})$ ön demeti, $V \subseteq U$ kapsamasını fonksiyonların $C(U, \mathbb{R}) \to C(V, \mathbb{R})$ kısıtlamasına gönderir. Ön demet adı, Bölüm 12'nin incelediği bu durumdan gelir.
 :::
 
 ## Temsil edilebilir funktörler
@@ -96,7 +96,7 @@ Bir homomorfizma $1$'i korur, dolayısıyla tersi $b$ olan bir $a$ tersinir elem
 ::: lean prop:yon-ring-units
 :::
 
-Her örnekte temsil, tek bir elemanla belirlenir. $\mathcal{P}$ için bu, birim fonksiyonun görüntüsü olan $\{0, 1\}$ içindeki $\{1\}$ alt kümesidir. Gruplar üzerindeki $U$ için $1 \in \mathbb{Z}$, tersinir elemanlar için ise $x$'tir. Sonraki kısımdaki Yoneda lemması bunun hep böyle olduğunu gösterir.
+Her örnekte temsil, tek bir elemanla belirlenir. $\mathcal{P}$ için bu, $\{0, 1\}$'in $\{1\}$ alt kümesidir, yani birim fonksiyonun görüntüsüdür. Gruplar üzerindeki $U$ için $1 \in \mathbb{Z}$, tersinir elemanlar için ise $x$'tir. Sonraki kısımdaki Yoneda lemması bunun hep böyle olduğunu gösterir.
 
 ::: check chk:yon-representable
 1. $\mathsf{Set}$ üzerindeki $X \mapsto \mathcal{P}(X) \times \mathcal{P}(X)$ ön demetinin dört elemanlı bir küme tarafından temsil edildiğini gösterin.
