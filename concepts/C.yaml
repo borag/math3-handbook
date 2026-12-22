@@ -5303,10 +5303,10 @@
   term:
     en: coupled oscillators
     vi: các dao động tử ghép
-    tr: bağlaşık salınıcılar
+    tr: bağlaşık osilatörler
   forms:
     en: [coupled oscillator]
-    tr: [bağlaşık salınıcı]
+    tr: [bağlaşık osilatör]
   home: C8/04-small-oscillations/04-sosc-examples
   prerequisites: [normal-mode]
 - id: beats
@@ -5988,7 +5988,7 @@
   term:
     en: Kolmogorov nondegeneracy condition
     vi: điều kiện không suy biến Kolmogorov
-    tr: "Kolmogorov'un yozlaşmama koşulu"
+    tr: "Kolmogorov'un dejenere olmama koşulu"
   home: C8/11-perturbation-kam/05-kam-theorem
   prerequisites: [frequency-map]
 - id: kam-theorem

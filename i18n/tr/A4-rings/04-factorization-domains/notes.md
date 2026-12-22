@@ -20,7 +20,7 @@ Gauss, $\mathbb{Z}[i]$ halkasını 1832'de, dördüncü dereceden kalanlar üzer
 
 Bölüm 5, Gauss lemmasını ispatlar ve $R$ bir UFD ise $R[x]$'in de UFD olduğunu gösterir. Böylece $\mathbb{Z}[x]$ ve $F[x_1, \dots, x_n]$ birer UFD'dir ve PID değildir. Bölüm 6, polinomların indirgenemezliğini test etmek için $F[x]$ içindeki tek türlü çarpanlamayı kullanır. Bölüm 9, bir PID üzerindeki sonlu üreteçli modülleri sınıflandırır. O bölümde, bu bölümün çarpanlaması bir modülün devirli parçalara ayrışmasına dönüşür. Bölüm 11, @lem:ufd-ascending-principal ile bir PID için yapıldığı gibi, ideallerin her artan zincirinin durduğu halkaları inceler.
 
-T2 Cebirsel Sayı Teorisi, sayı cisimlerinin tam sayı halkalarını inceler. Böyle her halkada idealler tek türlü çarpanlanır; @ex:ufd-ideal-factorization bunu $\mathbb{Z}[\sqrt{-5}]$ için gösterir. Sınıf grubu, halkanın bir PID olmaktan ne kadar uzak olduğunu ölçer. $\mathbb{Z}$ içindeki bir $p$ asalı, @thm:ufd-gaussian-primes içindeki gibi, daha büyük halkada ya ayrışır, ya eylemsiz kalır ya da dallanır. İki kare toplamı, ikili kuadratik formlar teorisinin bir özel durumu olur.
+T2 Cebirsel Sayı Teorisi, sayı cisimlerinin tam sayı halkalarını inceler. Böyle her halkada idealler tek türlü çarpanlanır; @ex:ufd-ideal-factorization bunu $\mathbb{Z}[\sqrt{-5}]$ için gösterir. Sınıf grubu, halkanın bir PID olmaktan ne kadar uzak olduğunu ölçer. $\mathbb{Z}$ içindeki bir $p$ asalı, @thm:ufd-gaussian-primes içindeki gibi, daha büyük halkada ya parçalanır, ya atıl kalır ya da dallanır. İki kare toplamı, ikili kuadratik formlar teorisinin bir özel durumu olur.
 
 ## Başka kitaplar
 

@@ -56,15 +56,15 @@ Açı geniş olduğunda izdüşüm $\mathbf{v}$'nin tersini gösterir. Burada $\
 Bu, @fig:dot-no-cancel içindeki durumu da açıklar. $\mathbf{u}$ üzerindeki izdüşümü aynı olan bütün vektörlerin $\mathbf{u}$ ile iç çarpımı aynıdır. $O$ noktasından çıkan okları, $\mathbf{u}$'ya dik olan tek bir doğru üzerinde biter.
 
 ::: example ex:dot-ramp
-Ağırlığı 50 N olan bir kutu, $30^\circ$ eğimle yükselen bir rampanın üzerinde duruyor. Yerçekimi kutuyu rampa boyunca aşağı hangi kuvvetle çeker ve kutu rampaya hangi kuvvetle bastırır?
+Ağırlığı 50 N olan bir kutu, $30^\circ$ eğimle yükselen bir rampanın üzerinde duruyor. Yer çekimi kutuyu rampa boyunca aşağı hangi kuvvetle çeker ve kutu rampaya hangi kuvvetle bastırır?
 
-$\mathbf{e}_1$ zemin boyunca, $\mathbf{e}_2$ yukarı doğru olsun. Yerçekimi $\mathbf{g} = (0, -50)$ vektörüdür ve rampa yukarısını gösteren birim vektör $\mathbf{s} = (\cos 30^\circ, \sin 30^\circ)$ vektörüdür. O zaman $\mathbf{g} \cdot \mathbf{s} = -50 \sin 30^\circ = -25$ olur, dolayısıyla izdüşüm şudur:
+$\mathbf{e}_1$ zemin boyunca, $\mathbf{e}_2$ yukarı doğru olsun. Yer çekimi $\mathbf{g} = (0, -50)$ vektörüdür ve rampa yukarısını gösteren birim vektör $\mathbf{s} = (\cos 30^\circ, \sin 30^\circ)$ vektörüdür. O zaman $\mathbf{g} \cdot \mathbf{s} = -50 \sin 30^\circ = -25$ olur, dolayısıyla izdüşüm şudur:
 $$ \operatorname{proj}_{\mathbf{s}} \mathbf{g} = -25\,\mathbf{s}. $$
-Yerçekimi kutuyu rampa boyunca aşağı doğru 25 N'luk kuvvetle çeker. Geri kalan $\mathbf{g} + 25\,\mathbf{s}$ vektörü rampaya diktir. Pisagor bağıntısına göre büyüklüğü $\sqrt{50^2 - 25^2} \approx 43.3$ N olur ve kutu rampaya bu kuvvetle bastırır (@fig:dot-ramp).
+Yer çekimi kutuyu rampa boyunca aşağı doğru 25 N'luk kuvvetle çeker. Geri kalan $\mathbf{g} + 25\,\mathbf{s}$ vektörü rampaya diktir. Pisagor bağıntısına göre büyüklüğü $\sqrt{50^2 - 25^2} \approx 43.3$ N olur ve kutu rampaya bu kuvvetle bastırır (@fig:dot-ramp).
 :::
 
 ::: figure fig:dot-ramp {fig=s23-dot-ramp width=0.6}
-$30^\circ$ eğimli bir rampadaki kutuya etki eden $\mathbf{g}$ yerçekimi; rampa boyunca $-25\,\mathbf{s}$ izdüşümüne ve rampaya dik bir parçaya ayrılmıştır.
+$30^\circ$ eğimli bir rampadaki kutuya etki eden $\mathbf{g}$ yer çekimi; rampa boyunca $-25\,\mathbf{s}$ izdüşümüne ve rampaya dik bir parçaya ayrılmıştır.
 :::
 
 ## Bir doğrunun en yakın noktası

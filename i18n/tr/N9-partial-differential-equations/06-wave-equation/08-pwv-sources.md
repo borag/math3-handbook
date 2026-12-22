@@ -55,7 +55,7 @@ Bu andan itibaren $u(x, t)$ tam olarak $-\Delta u = \varphi$'nin durağan çöz�
 ::: example ex:pwv-source-line (Bir doğru üzerinde bir kaynak)
 Bir boyutta $s$ anında başlayan dalga $\frac{1}{2c} \int_{x - c(t - s)}^{x + c(t - s)} f(y, s) \, dy$'dir. Demek ki $\mathbb{R} \times [0, \infty)$ üzerinde $C^1$ sınıfından $f$ için, sıfır verilerle çözüm şudur:
 $$ u(x, t) = \frac{1}{2c} \int_0^t \int_{x - c(t - s)}^{x + c(t - s)} f(y, s) \, dy \, ds . $$ {#eq:pwv-source-line}
-Bu, $f$'nin, köşesi $(x, t)$ ve tabanı bağımlılık bölgesi olan üçgen üzerindeki integralinin $\frac{1}{2c}$ katıdır. Ağırlığı altındaki bir tel için, $b$ yerçekimi ivmesi olmak üzere $f = -b$'dir. Üçgenin alanı $ct^2$'dir ve $u = -\frac12 bt^2$'dir. Bırakılan sonsuz bir tel serbestçe düşer.
+Bu, $f$'nin, köşesi $(x, t)$ ve tabanı bağımlılık bölgesi olan üçgen üzerindeki integralinin $\frac{1}{2c}$ katıdır. Ağırlığı altındaki bir tel için, $b$ yer çekimi ivmesi olmak üzere $f = -b$'dir. Üçgenin alanı $ct^2$'dir ve $u = -\frac12 bt^2$'dir. Bırakılan sonsuz bir tel serbestçe düşer.
 :::
 
 ::: check chk:pwv-sources

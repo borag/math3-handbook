@@ -30,7 +30,7 @@ Bu kitap sonlu cisimleri verilmiş kabul etti ya da elle kurdu. @sec:hax-finite-
 
 ## Diğer ciltler
 
-G7 Cebirsel Çeşitler, projektif uzaydaki polinomların sıfır kümelerini inceler; Bölüm 6 ve 9'daki konikler onun ilk örnekleridir. G4 Manifoldlar, G8'deki uzaylar için ve manifold olarak $\mathrm{O}(3)$ ile $\mathrm{O}^+(2,1)$ grupları için dili verir. G5 Cebirsel Topoloji, @sec:rpp-topology kısmındaki gerçek projektif düzlemin temel grubunu, yani mertebesi $2$ olan bir grubu hesaplar ve bunu kullanarak $\mathbb{RP}^2$ uzayının küreye homeomorf olmadığını gösterir.
+G7 Cebirsel Varyeteler, projektif uzaydaki polinomların sıfır kümelerini inceler; Bölüm 6 ve 9'daki konikler onun ilk örnekleridir. G4 Manifoldlar, G8'deki uzaylar için ve manifold olarak $\mathrm{O}(3)$ ile $\mathrm{O}^+(2,1)$ grupları için dili verir. G5 Cebirsel Topoloji, @sec:rpp-topology kısmındaki gerçek projektif düzlemin temel grubunu, yani mertebesi $2$ olan bir grubu hesaplar ve bunu kullanarak $\mathbb{RP}^2$ uzayının küreye homeomorf olmadığını gösterir.
 
 ## Nereden başlamalı
 

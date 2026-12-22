@@ -26,4 +26,4 @@ F6, Kesim I'deki yapıları limitler ve kolimitler olarak okur: çarpımlar ve a
 
 ## Diğer ciltler
 
-N10 Dinamik Sistemler, kompakt ve metrik uzaylar üzerindeki sürekli dönüşümlerin yörüngelerini inceler. G7 Cebirsel Çeşitler, Hausdorff olmayan bir topoloji olan Zariski topolojisini kullanır; A14 Kafesler ve Evrensel Cebir ise Boole cebirlerinin Stone uzaylarını kullanır. F20 Ters Matematik, her teoremin hangi aksiyomlara ihtiyaç duyduğunu sorar. Kısım 9.3'te bu soru Tychonoff teoremi için sorulmuştu; burada küme teorisi aksiyomlarının yerine ikinci mertebeden aritmetik sistemleri kullanılır.
+N10 Dinamik Sistemler, kompakt ve metrik uzaylar üzerindeki sürekli dönüşümlerin yörüngelerini inceler. G7 Cebirsel Varyeteler, Hausdorff olmayan bir topoloji olan Zariski topolojisini kullanır; A14 Kafesler ve Evrensel Cebir ise Boole cebirlerinin Stone uzaylarını kullanır. F20 Ters Matematik, her teoremin hangi aksiyomlara ihtiyaç duyduğunu sorar. Kısım 9.3'te bu soru Tychonoff teoremi için sorulmuştu; burada küme teorisi aksiyomlarının yerine ikinci mertebeden aritmetik sistemleri kullanılır.

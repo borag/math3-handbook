@@ -80,6 +80,6 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Bir dönemlik temel yol: Bölüm 1, 2, 5, Bölüm 7 ile 10 arası ve Bölüm 12.
 - Dönüm noktasına giden kısa yol: Bölüm 2, 7 ve 10, Kısım 12.1, 12.3 ve 12.5 ile birlikte.
 - Kristalografiye ve G25'e giden simetri yolu: Bölüm 2 ile 4 arası.
-- G7 Cebirsel Çeşitler'e ve G25'e giden projektif yol: Bölüm 5, 6, 8 ve 9.
+- G7 Cebirsel Varyeteler'e ve G25'e giden projektif yol: Bölüm 5, 6, 8 ve 9.
 - N5 Karmaşık Analiz'e, G3'e ve G8'e giden hiperbolik yol: Bölüm 7 ve Bölüm 10 ile 12 arası.
 - Hesaplama yolu: her bölümün son kısmı, bölümünde kendinden önceki kısımlardan sonra okunur.

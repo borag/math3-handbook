@@ -95,7 +95,7 @@ $\sqrt{101} \approx 10.05$ (gerçek değer $10.0499$, hata sınırı $\frac{1}{8
 ## İki uygulama
 
 ::: example ex:rfc-pendulum (Sarkaçlı saat)
-Uzunluğu $L$ olan ve küçük açılarla salınan bir sarkacın periyodu $T = 2\pi\sqrt{L/g}$'dir. Burada $g = 9.81$ m/s² olur. $L = 1$ m için $T = 2.006$ s olur. Formülün kendisi, yerçekimi kuvveti için kullanılan [[small-angle-approximation|küçük açı yaklaşımı]] $\sin\theta \approx \theta$ üzerine kuruludur.
+Uzunluğu $L$ olan ve küçük açılarla salınan bir sarkacın periyodu $T = 2\pi\sqrt{L/g}$'dir. Burada $g = 9.81$ m/s² olur. $L = 1$ m için $T = 2.006$ s olur. Formülün kendisi, yer çekimi kuvveti için kullanılan [[small-angle-approximation|küçük açı yaklaşımı]] $\sin\theta \approx \theta$ üzerine kuruludur.
 
 Sıcak bir günde çubuk $\%0.1$ uzar. Yeni periyot şudur:
 $$ T\sqrt{1.001} \approx T\left(1 + \frac{0.001}{2}\right) = 1.0005\,T. $$

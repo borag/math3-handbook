@@ -15,7 +15,7 @@ $\varphi_t$ ise bu sistemin akışıdır (@def:exu-flow). $\mathbf{f}(\mathbf{p}
 ::: example ex:lzn-pendulum (Sönümlü sarkaç)
 En alçak konumdan ölçülen açısı $x_1$, açısal hızı $x_2$ olan ve hızla orantılı sürtünmeye sahip bir sarkaç şu denklemleri sağlar:
 $$ x_1' = x_2 , \qquad x_2' = -\sin x_1 - c \, x_2 $$ {#eq:lzn-pendulum}
-Burada $c \ge 0$ bir sabittir ve birimler, uzunluk ile yerçekiminin çarpanı $1$ verecek biçimde seçilmiştir. Denge noktaları $x_2 = 0$ ve $\sin x_1 = 0$ olan noktalardır, yani tam sayı $k$ değerleri için $(k\pi, 0)$. Çift $k$ için sarkaç aşağıda asılı durur, tek $k$ için yukarıda dik durur.
+Burada $c \ge 0$ bir sabittir ve birimler, uzunluk ile yer çekiminin çarpanı $1$ verecek biçimde seçilmiştir. Denge noktaları $x_2 = 0$ ve $\sin x_1 = 0$ olan noktalardır, yani tam sayı $k$ değerleri için $(k\pi, 0)$. Çift $k$ için sarkaç aşağıda asılı durur, tek $k$ için yukarıda dik durur.
 :::
 
 Açı yalnızca $2\pi$ modülünde tanımlıdır, bu yüzden $(0, 0)$ ve $(2\pi, 0)$ aynı konumdur. Düzlemde bunlar farklı noktalardır; böylece dönüş sayısı da kaydedilmiş olur. @fig:lzn-opening, $c = \frac12$ için yörüngeleri gösteriyor. Çift $k$ değerli denge noktaları komşularını çeker. Tek $k$ değerli olanlar ise iki yörünge dışında bütün yörüngeleri iter. Sürtünme yokken, yani $c = 0$ için, $E = \frac12 x_2^2 - \cos x_1$ enerjisi bir ilk integraldir (@def:exu-first-integral, @ex:exu-pendulum-energy) ve $(0, 0)$ yakınındaki yörüngeler kapalı eğrilerdir. $c > 0$ için enerji azalır: $E' = x_2 x_2' + \sin x_1 \, x_1' = -c \, x_2^2$.

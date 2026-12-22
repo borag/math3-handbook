@@ -68,7 +68,7 @@ Son olarak $\pi$ herhangi bir Gauss asalı ve $p$ onun altındaki asal olsun. O 
 ::: lean thm:ufd-gaussian-primes
 :::
 
-Cebirsel sayı teorisinin dilinde, $2$ asalı $\mathbb{Z}[i]$ içinde *dallanır*, $p \equiv 3 \pmod 4$ olan bir asal *eylemsizdir*, $p \equiv 1 \pmod 4$ olan bir asal ise *ayrışır*. @fig:ufd-split-inert, $p < 50$ için üç türü gösterir. @fig:ufd-gaussian-primes ise normu en çok 400 olan bütün Gauss asallarını gösterir.
+Cebirsel sayı teorisinin dilinde, $2$ asalı $\mathbb{Z}[i]$ içinde *dallanır*, $p \equiv 3 \pmod 4$ olan bir asal *atıldır*, $p \equiv 1 \pmod 4$ olan bir asal ise *parçalanır*. @fig:ufd-split-inert, $p < 50$ için üç türü gösterir. @fig:ufd-gaussian-primes ise normu en çok 400 olan bütün Gauss asallarını gösterir.
 
 ::: figure fig:ufd-split-inert {fig=a4-ufd-split-inert width=0.95}
 $p < 50$ asalları üç satırda. Üst satır: $-i(1 + i)^2$ olarak dallanan $p = 2$. Orta satır: $p \equiv 1 \pmod 4$ asalları; her biri, $a > b > 0$ olmak üzere $a + bi$ ve $a - bi$ çarpanlarının üzerindedir. Alt satır: asal kalan $p \equiv 3 \pmod 4$ asalları.

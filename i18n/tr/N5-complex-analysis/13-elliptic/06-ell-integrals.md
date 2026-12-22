@@ -27,7 +27,7 @@ Yani $z \mapsto \wp(z)$ integralin ters fonksiyonudur ve yarım periyot bir tam 
 
 ## Sarkaç
 
-Uzunluğu $L$ olan bir sarkaç $\theta'' = -\frac{g}{L} \sin \theta$ denklemini sağlar. Burada $\theta$ düşeyle yapılan açıdır ve $g$ yerçekimi ivmesidir. Küçük açılar için $\sin \theta \approx \theta$ olur ve periyot genlikten bağımsız olarak $T_0 = 2\pi \sqrt{L/g}$ olur. Büyük açılar için bu yanlıştır.
+Uzunluğu $L$ olan bir sarkaç $\theta'' = -\frac{g}{L} \sin \theta$ denklemini sağlar. Burada $\theta$ düşeyle yapılan açıdır ve $g$ yer çekimi ivmesidir. Küçük açılar için $\sin \theta \approx \theta$ olur ve periyot genlikten bağımsız olarak $T_0 = 2\pi \sqrt{L/g}$ olur. Büyük açılar için bu yanlıştır.
 
 Sarkaç $-\theta_0$ ile $\theta_0$ arasında salınsın. Denklemi $\theta'$ ile çarpın ve integral alın. $\theta = \theta_0$ iken $\theta' = 0$ olduğundan şu eşitlik elde edilir:
 $$ \theta'^2 = \frac{2g}{L} (\cos \theta - \cos \theta_0) = \frac{4g}{L} \left( k^2 - \sin^2 \frac{\theta}{2} \right) , \qquad k = \sin \frac{\theta_0}{2} . $$
