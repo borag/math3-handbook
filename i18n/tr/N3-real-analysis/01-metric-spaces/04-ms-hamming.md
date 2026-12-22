@@ -45,7 +45,7 @@ ve $m = n$ için ayrıca $d_E(s, t) \le d_H(s, t)$ olur.
 :::
 
 ::: proof
-Hiçbir düzenleme $s$'yi $s$'ye çevirmez, bu yüzden $d_E(s, s) = 0$. $s \ne t$ ise en az bir düzenleme gerekir, yani $d_E(s, t) \ge 1$. Simetri için her düzenleme bir düzenlemeyle geri alınabilir: bir ekleme bir silmeyle, bir silme bir eklemeyle, bir değiştirme bir değiştirmeyle. Böylece $s$'den $t$'ye $k$ düzenlemelik bir liste, ters sırayla geri alındığında $t$'den $s$'ye $k$ düzenlemelik bir listedir. Üçgen eşitsizliği için $r$'den $s$'ye bir en kısa düzenleme listesinin ardından $s$'den $t$'ye bir en kısa listeyi uygulayın. Bu, $r$'den $t$'ye $d_E(r, s) + d_E(s, t)$ düzenlemelik bir listedir ve en kısa liste ondan uzun değildir.
+$s$'yi $s$'ye çevirmek için hiç düzenleme gerekmez, bu yüzden $d_E(s, s) = 0$. $s \ne t$ ise en az bir düzenleme gerekir, yani $d_E(s, t) \ge 1$. Simetri için her düzenleme bir düzenlemeyle geri alınabilir: bir ekleme bir silmeyle, bir silme bir eklemeyle, bir değiştirme bir değiştirmeyle. Böylece $s$'den $t$'ye $k$ düzenlemelik bir liste, ters sırayla geri alındığında $t$'den $s$'ye $k$ düzenlemelik bir listedir. Üçgen eşitsizliği için $r$'den $s$'ye bir en kısa düzenleme listesinin ardından $s$'den $t$'ye bir en kısa listeyi uygulayın. Bu, $r$'den $t$'ye $d_E(r, s) + d_E(s, t)$ düzenlemelik bir listedir ve en kısa liste ondan uzun değildir.
 
 Her düzenleme uzunluğu en çok 1 değiştirir, bu da alt sınırı verir. Üst sınır için $m \le n$ olsun: $s$'nin, $t$'nin ilk $m$ harfinden farklı olan harflerini değiştirin, sonra $t$'nin son $n - m$ harfini ekleyin. Bu en çok $m + (n - m) = n$ düzenleme ister. $m = n$ için farklı harfleri değiştirmek $d_H(s, t)$ düzenleme ister.
 :::

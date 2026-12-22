@@ -49,7 +49,7 @@ Küçük $\eta$ için bu, verilen her $\varepsilon > 0$ sayısından küçüktü
 5. $\beta$ değerini döndürün
 :::
 
-`oscillation` programı algoritmayı izler ve hücreleri $0$'dan başlayarak numaralandırır. Adım 2 ile 5 arası şu satırlardır.
+`oscillation` programı algoritmayı izler ve hücreleri $0$'dan başlayarak numaralandırır. 2'den 5'e kadar olan adımlar şu satırlardır.
 
 ```go file=examples/N3/oscillation/oscillation.go region=bad
 h := (b - a) / float64(n)

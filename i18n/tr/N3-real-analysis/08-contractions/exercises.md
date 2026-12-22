@@ -75,7 +75,7 @@ $X = [1, \infty)$ üzerinde $f(x) = x + 1/x$ olsun.
 ::: exercise exr:cmap-grid-constant {level=2}
 Bu alıştırma @alg:cmap-picard içindeki $q$ sabitini ispatlar. $K = 2L$ olsun, $t_i = a + ih$ olsun ve $\mathbb{R}^n$ noktalarından oluşan $v = (v_0, \dots, v_m)$ vektörleri için $\lVert v \rVert_K = \max_i e^{-K(t_i - a)} |v_i|$ olsun.
 
-1. $e^{Ks}$ için yamuk kuralının tek bir $[t_{j-1}, t_j]$ hücresinde integrali $\tfrac12 Kh \coth(\tfrac12 Kh) = Lh \coth(Lh)$ çarpanı kadar aştığını gösterin.
+1. $e^{Ks}$ için yamuk kuralının tek bir $[t_{j-1}, t_j]$ hücresinde verdiği değerin, integralin $\tfrac12 Kh \coth(\tfrac12 Kh) = Lh \coth(Lh)$ katı olduğunu gösterin.
 2. Adım 5, $y$'yi $z$'ye ve $y'$'yü $z'$'ye göndersin. $q = \tfrac12 Lh \coth(Lh)$ ile $\lVert z - z' \rVert_K \le q \lVert y - y' \rVert_K$ olduğunu gösterin.
 3. $h \to 0$ iken $q \to \tfrac12$ olduğunu ve $Lh \le \tfrac12$ için $q < 0.55$ olduğunu gösterin.
 :::
@@ -85,7 +85,7 @@ $P$ kompakt bir metrik uzay olsun ve $f \colon [a, b] \times \mathbb{R}^n \times
 
 1. Sabit bir $y \in C([a, b], \mathbb{R}^n)$ için, $\mu \mapsto \Phi_\mu y$ dönüşümünün maksimum normuna göre sürekli olduğunu gösterin. Burada $\Phi_\mu$, $f(\cdot, \cdot, \mu)$ için Picard operatörüdür.
 2. @prop:cmap-parameter önermesini kullanarak $\mu \mapsto y_\mu$ dönüşümünün $P$'den $C([a, b], \mathbb{R}^n)$'ye sürekli olduğunu gösterin.
-3. $P = [0, 1]$ ile $[0, 1]$ üzerinde $y' = \mu y$, $y(0) = 1$ için @thm:cmap-dependence teoreminin verilen biçimiyle uygulanamadığını gösterin. $|y_\mu(t) - y_\nu(t)|$ değerini doğrudan sınırlayın.
+3. $P = [0, 1]$ ile $[0, 1]$ üzerinde $y' = \mu y$, $y(0) = 1$ için @thm:cmap-dependence teoreminin verilen biçimiyle uygulanamadığını gösterin. $|y_\mu(t) - y_\nu(t)|$ için doğrudan bir üst sınır bulun.
 :::
 
 ::: exercise exr:cmap-ifs-compute {level=2 compute=true}
@@ -128,14 +128,14 @@ $\mathbb{R}$ üzerinde $f_1(x) = x/3$ ve $f_2(x) = x/3 + \tfrac23$ olsun ve $C$,
 
 1. @prop:cpt-cantor-digits içindeki üçlü tabanlı basamakları kullanarak $f_1(C) \cup f_2(C) = C$ olduğunu gösterin. $C$ kümesinin bu sistemin çekicisi olduğunu çıkarın.
 2. $H^n([0, 1]) = C_n$ olduğunu gösterin ve @thm:cmap-hutchinson teoremini @ex:cmap-hausdorff-cantor ile karşılaştırın.
-3. $x/4$, $x/4 + \tfrac34$ sisteminin çekicisini, noktalarının $4$ tabanındaki basamaklarıyla tanımlayın ve @exr:cpt-box-dimension içindeki $D$ kümesiyle karşılaştırın.
+3. $x/4$, $x/4 + \tfrac34$ sisteminin çekicisini, noktalarının $4$ tabanındaki basamaklarıyla betimleyin ve @exr:cpt-box-dimension içindeki $D$ kümesiyle karşılaştırın.
 :::
 
 ::: exercise exr:cmap-edelstein-iterates {level=3}
 $X$, $f$ ve $p$, @prop:cmap-edelstein içindeki gibi olsun ve $x_n = f^n(x_0)$ olsun.
 
 1. $d(x_n, p)$ dizisinin azaldığını gösterin ve limitine $r$ deyin.
-2. $x_{n_k}$ alt dizisi $q$'ya yakınsasın. $d(q, p) = r$ ve $d(f(q), p) = r$ olduğunu gösterin.
+2. Bir $x_{n_k}$ alt dizisi $q$'ya yakınsasın. $d(q, p) = r$ ve $d(f(q), p) = r$ olduğunu gösterin.
 3. $r = 0$ olduğunu, dolayısıyla $x_n \to p$ olduğunu çıkarın.
 4. $[0, 1]$ üzerinde $f = \sin$ için, hiçbir $L < 1$ sayısının $f$ dönüşümünün $[0, 1]$ üzerinde bir büzülme sabiti olmadığını gösterin.
 :::
@@ -151,7 +151,7 @@ $$ f(t) = g(t) + \int_a^t k(t, s, f(s)) \, ds . $$
 :::
 
 ::: exercise exr:cmap-self-similar {level=4 source=hutchinson1981}
-$f_1, \dots, f_m$, oranları $(0, 1)$ aralığında $r_1, \dots, r_m$ olan $\mathbb{R}^n$ benzerlik dönüşümleri olsun, yani $|f_i(x) - f_i(y)| = r_i |x - y|$ olsun.
+$f_1, \dots, f_m$, $\mathbb{R}^n$'nin, oranları $(0, 1)$ aralığındaki $r_1, \dots, r_m$ sayıları olan benzerlik dönüşümleri olsun, yani $|f_i(x) - f_i(y)| = r_i |x - y|$ olsun.
 
 1. $r_1^s + \cdots + r_m^s = 1$ olacak şekilde tek bir $s \ge 0$ sayısı olduğunu gösterin. Bu, sistemin benzerlik boyutudur.
 2. Cantor kümesi için, Sierpiński üçgeni için, Koch eğrisinin oranı $\tfrac13$ olan dört dönüşümü için ve $\tfrac12$ ile $\tfrac14$ oranları için $s$ değerini bulun.

@@ -105,6 +105,6 @@ Bu küme açıktır ve $x$ noktasını içerir. Bu kümelerden sonlu tanesi, $V_
 
 ::: check chk:sw-lattices
 1. $p_3$ polinomunu ve $t = \frac14$ noktasındaki $\sqrt t - p_3(t)$ hatasını hesaplayın.
-2. $\max(f, g, h)$ ifadesini iki fonksiyonun iki maksimumuyla yazın. $\min(f, g) = -\max(-f, -g)$ olduğunu gösterin.
+2. $\max(f, g, h)$ ifadesini, her biri iki fonksiyonun maksimumu olan iki maksimumla yazın. $\min(f, g) = -\max(-f, -g)$ olduğunu gösterin.
 3. $C[0, 1]$ içindeki artan fonksiyonlar kümesi bir kafes midir? @thm:sw-lattice içindeki koşulu sağlar mı?
 :::

@@ -77,9 +77,9 @@ Mathlib'de `IsClosed s`, bir metrik uzayın `s` kümesinin kapalı olduğunu sö
 :::
 
 ::: exercise exr:mtop-binary-compute {level=2 compute=true}
-1. $n \le 12$ için $\{0, 1\}^n$ kümesinin $2^n$ kelimesini sıralayın ve farklı herhangi iki kelimenin $d_\infty$ uzaklığının 1 olduğunu kontrol edin.
+1. $n \le 12$ için $\{0, 1\}^n$ kümesinin $2^n$ kelimesini listeleyin ve farklı herhangi iki kelimenin $d_\infty$ uzaklığının 1 olduğunu kontrol edin.
 2. Uzunluğu $n$ olan $w_1, \dots, w_n$ kelimelerinden oluşan bir liste verilsin. $v$, $k$. harfi $w_k$ kelimesinin $k$. harfinden farklı olan kelime olsun. Birçok rastgele listede her $k$ için $d_\infty(v, w_k) = 1$ olduğunu kontrol edin.
-3. Madde 2'nin, $\ell^\infty$ içindeki hiçbir nokta dizisinin $s \in \{0, 1\}^{\mathbb{N}}$ için $B(s, \tfrac12)$ yuvarlarının hepsiyle kesişmediğini nasıl gösterdiğini açıklayın.
+3. Madde 2'nin, $\ell^\infty$ içindeki bir nokta dizisinin, $s \in \{0, 1\}^{\mathbb{N}}$ için $B(s, \tfrac12)$ yuvarlarının her birinde bir terim bulunduramayacağını nasıl gösterdiğini açıklayın.
 :::
 
 ::: exercise exr:mtop-countable-base {level=3}

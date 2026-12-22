@@ -57,7 +57,7 @@ $\varepsilon > 0$ olsun. Küçük $k$ için $h$ küçüktür, $\lVert r_x(h) \rV
 ::: lean thm:bder-inverse-function
 :::
 
-İspat, yarıçapları iki sayıdan verir: $A^{-1}$'in normu olan $\beta$ ve $Df$'nin $A$'ya $1/(2\beta)$ kadar yakın kaldığı bir yarıçap. @fig:bder-inverse-balls içindeki resim bunları karmaşık kare alma dönüşümü için gösterir.
+İspat, yarıçapları iki sayıdan verir: $A^{-1}$'in normu olan $\beta$ ve $Df$'nin $A$'ya uzaklığının en çok $1/(2\beta)$ kaldığı bir yarıçap. @fig:bder-inverse-balls içindeki resim bunları karmaşık kare alma dönüşümü için gösterir.
 
 ::: figure fig:bder-inverse-balls {fig=n3-bder-inverse-balls width=0.8}
 $\mathbb{C} = \mathbb{R}^2$ üzerinde $f(z) = z^2$ için $a = 1 + 0.5i$ noktasında ispattaki yarıçaplar. Burada $Df(p) h = 2 p h$, $\beta = 1/|2a| = 1/\sqrt5$ ve $\lVert Df(p) - Df(a) \rVert = 2 |p - a|$'dır, bu yüzden $r = \sqrt5 / 4$ olur. (a) $B(a, r)$ yuvarı ve boyalı olarak $U_0$ kümesi. (b) $f(B(a, r))$ görüntüsü ve $f(a) = 0.75 + i$ etrafında yarıçapı $r/(2\beta) = 5/8$ olan, kesikli çizgiyle gösterilen $V_0$ yuvarı.

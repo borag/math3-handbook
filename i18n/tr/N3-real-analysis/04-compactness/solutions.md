@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:cpt-covers
-1. $n \ge 1$ için $(-1, n)$ aralıkları $[0, \infty)$ kümesini örter. Bunların sonlu sayıdasının birleşimi $(-1, N)$ olur ve bu birleşim $N$'yi içermez. $n \ge 2$ için $(1/n, 1)$ aralıkları $(0, 1)$ kümesini örter. Bunların sonlu sayıdasının birleşimi $(1/N, 1)$ olur ve bu birleşim $1/(2N)$'yi içermez.
+1. $n \ge 1$ için $(-1, n)$ aralıkları $[0, \infty)$ kümesini örter. Bunlardan sonlu sayıda tanesinin birleşimi $(-1, N)$ olur ve bu birleşim $N$'yi içermez. $n \ge 2$ için $(1/n, 1)$ aralıkları $(0, 1)$ kümesini örter. Bunlardan sonlu sayıda tanesinin birleşimi $(1/N, 1)$ olur ve bu birleşim $1/(2N)$'yi içermez.
 2. $L$ kümesi @prop:cpt-closed-bounded gereğince kapalıdır. Bu yüzden $K \cap L$, $X$ içinde kapalı bir kümedir ve kompakt $K$ kümesinin içinde yer alır. @prop:cpt-closed-subset gereğince bu küme kompakttır.
 3. Hayır. $1/n$ noktaları, kümede olmayan $0$'a yakınsar. Bu yüzden küme kapalı değildir ve @prop:cpt-closed-bounded gereğince kompakt da değildir. $1$ noktası, $1/1$ olarak zaten kümededir. $0$ noktası eklenince küme kompakt olur. Bir açık örtüde $0$'ı içeren bir $U$ üyesi ve $1$'i içeren bir $V$ üyesi vardır. O zaman $U$, yeterince büyük her $n$ için $1/n$'yi içerir ve $V$, yeterince büyük her $n$ için $1 + 1/n$'yi içerir. Sonlu sayıda başka üye kalan noktaları örter.
 :::
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:cpt-products
 1. $F_{n+1}$ kümesinin bir noktasında $x_1 = \dots = x_{n+1} = 0$ olur, bu yüzden nokta $F_n$ içindedir. Her $F_n$ kümesi $0$'ı ve $e^{(n+1)}$'i içerir. Kesişimin bir noktasının bütün terimleri $0$'dır, bu yüzden kesişim $\{0\}$'dır.
-2. $e^{(k)}$ noktalarından ikisi arasındaki uzaklık $\sqrt 2$'dir. Bu yüzden yarıçapı $\tfrac12$ olan bir yuvar bunlardan en çok birini içerir ve $G_n$ içindeki farklı noktalardan oluşan hiçbir dizi yakınsamaz. Yani $G_n$'nin kendi dışında yığılma noktası yoktur ve kapalıdır. Her $G_n$ birim yuvarın içindedir, $G_{n+1} \subseteq G_n$ ve $e^{(k)} \notin G_{k+1}$ olduğundan kesişim boştur. $G_n$ kümeleri kompakt olmadığı için bu, @cor:cpt-nested-compact ile çelişmez.
+2. $e^{(k)}$ noktalarından herhangi ikisi arasındaki uzaklık $\sqrt 2$'dir. Bu yüzden yarıçapı $\tfrac12$ olan bir yuvar bunlardan en çok birini içerir ve $G_n$ içindeki farklı noktalardan oluşan hiçbir dizi yakınsamaz. Yani $G_n$'nin kendi dışında yığılma noktası yoktur ve kapalıdır. Her $G_n$ birim yuvarın içindedir, $G_{n+1} \subseteq G_n$ ve $e^{(k)} \notin G_{k+1}$ olduğundan kesişim boştur. $G_n$ kümeleri kompakt olmadığı için bu, @cor:cpt-nested-compact ile çelişmez.
 3. $0, 0, 0, \dots$ ile $1, 1, 1, \dots$ arasındaki uzaklık $\sum_{n \ge 1} 2^{-n} = 1$'dir. Yalnızca $n$'inci yerde farklı olan iki dizi arasındaki uzaklık $2^{-n}$'dir.
 :::
 
@@ -54,13 +54,13 @@ reviewed_by: ""
 
 ::: solution exr:cpt-which-compact
 1. $[0, 1] \cup [2, 3]$ kümesi kapalı ve sınırlıdır, bu yüzden @thm:cpt-heine-borel gereğince kompakttır. $\mathbb{Q} \cap [0, 1]$ kümesi kapalı değildir ve $[0, \infty)$ sınırlı değildir. $\{ (-1)^n + 1/n \}$ kümesinde çift $n$ için $1 + 1/n$, tek $n$ için $-1 + 1/n$ noktaları vardır ve bunlar $1$'e ve $-1$'e yakınsar. Bu limitler kümede değildir, bu yüzden küme kapalı değildir ve kompakt değildir.
-2. Birim çember, yay ve kapalı üçgen kapalı ve sınırlıdır, bu yüzden kompakttır. Açık daire kapalı değildir. $xy \ge 1$ kümesi kapalıdır ve $(n, 1/n)$ noktalarını içerdiği için sınırlı değildir. Bu iki küme kompakt değildir.
+2. Birim çember, yay ve kapalı üçgen kapalı ve sınırlıdır, bu yüzden kompakttır. Açık disk kapalı değildir. $xy \ge 1$ kümesi kapalıdır ve $(n, 1/n)$ noktalarını içerdiği için sınırlı değildir. Bu iki küme kompakt değildir.
 3. Bir $S$ kümesini içeren kompakt bir küme kapalıdır, bu yüzden $S$'nin kapanışını içerir. $S$ sınırlı ise kapanışı kapalı ve sınırlıdır, yani $S$'yi içeren en küçük kompakt kümedir. Bu, $\mathbb{Q} \cap [0, 1]$ için $[0, 1]$'i verir. $\{ (-1)^n + 1/n \}$ için $\pm 1$ noktaları eklenmiş kümeyi verir. $[0, \infty)$ aralığını içeren kompakt küme yoktur.
 :::
 
 ::: solution exr:cpt-finite-subcover
 1. Her $x \in [0, \tfrac12)$ noktası $(-1, \tfrac12)$ içindedir ve her $x \in [\tfrac12, 1]$ noktası $(\tfrac13, 2)$ içindedir. Yani $(-1, \tfrac12)$ ve $(\tfrac13, 2)$ kümeleri $[0, 1]$'i zaten örter.
-2. Her $x \in [0, 1)$ için yeterince büyük $n$ için $x < 1 - 1/n$ olur. Kümeler $n$ ile büyür, bu yüzden bunların sonlu sayıdasının birleşimi $(-1, 1 - 1/N)$ olur ve bu birleşim $[0, 1)$'in $1 - 1/N$ noktasını içermez.
+2. Her $x \in [0, 1)$ için yeterince büyük $n$ için $x < 1 - 1/n$ olur. Kümeler $n$ ile büyür, bu yüzden bunlardan sonlu sayıda tanesinin birleşimi $(-1, 1 - 1/N)$ olur ve bu birleşim $[0, 1)$'in $1 - 1/N$ noktasını içermez.
 3. Merkezi $x_j$ olan aralık $[x_j, x_{j+1})$'i içerir, çünkü $x_{j+1} = x_j + r(x_j)$. Bu yüzden $j < J$ için aralıklar $[0, x_J)$'i örter ve $J$ için aralık $x_J$'yi içerir. $r(x) \ge 0.06$ olduğundan her adım en az $0.06$'dır ve $x_j \ge 0.06j$ olur. $x_{j+1} = 1.08 x_j + 0.06$ özyinelemesi $x_j = 0.75 (1.08^j - 1)$ verir. Böylece $x_{10} + r(x_{10}) = x_{11} \approx 0.9987 < 1$ ve $x_{11} + r(x_{11}) \approx 1.1386 > 1$ olur. En küçük $J$ değeri $11$'dir ve $j = 0, \dots, 11$ için on iki aralık, @fig:cpt-opening içindeki renkli aralıklardır.
 :::
 

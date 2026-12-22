@@ -63,7 +63,7 @@ $(0, 0)$ noktasından başlayan yinelemeler $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025
 :::
 
 ::: figure fig:cmap-jacobi {fig=n3-cmap-jacobi width=0.6}
-$4x + y = 9$, $2x + 5y = 9$ sisteminin orijinden başlayan Jacobi yinelemeleri. İki doğru, iki denklemin çözüm kümeleridir ve $(2, 1)$ noktasında kesişir. Yinelemeler çözümün karşılıklı taraflarına sıçrar ve çözüme olan uzaklık her adımda en çok $\tfrac25$ çarpanıyla küçülür.
+$4x + y = 9$, $2x + 5y = 9$ sisteminin orijinden başlayan Jacobi yinelemeleri. İki doğru, iki denklemin çözüm kümeleridir ve $(2, 1)$ noktasında kesişir. Yinelemeler çözümün karşılıklı taraflarına sıçrar ve çözüme olan uzaklık her adımda bir öncekinin en çok $\tfrac25$ katına iner.
 :::
 
 Her satırında az sayıda sıfırdan farklı eleman olan büyük bir sistem için yinelemenin bir adımı Gauss yok etmesinden çok daha ucuzdur. Gauss ve Seidel'in yöntemi, her yeni değeri bilinir bilinmez kullanır. O da kesin olarak köşegen baskın matrisler için yakınsar (@exr:cmap-jacobi-practice).

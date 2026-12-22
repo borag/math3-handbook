@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:baire-meagre
 1. Evet. $m + 1/n$ sayıları yalnızca tam sayılarda birikir ve $m + 1 = m + 1/1$ olduğundan tam sayılar kümenin içindedir. Yani küme kapalıdır. Küme sayılabilirdir, bu yüzden hiçbir aralık içermez ve içi boştur.
-2. $x$ ekseni kapalıdır ve hiçbir daire içermez, bu yüzden $\mathbb{R}^2$ içinde hiçbir yerde yoğun olmayan bir kümedir. Hiçbir yerde yoğun olmayan bir küme birinci kategoridendir, dolayısıyla $x$ ekseni birinci kategoridendir de.
+2. $x$ ekseni kapalıdır ve hiçbir disk içermez, bu yüzden $\mathbb{R}^2$ içinde hiçbir yerde yoğun olmayan bir kümedir. Hiçbir yerde yoğun olmayan bir küme birinci kategoridendir, dolayısıyla $x$ ekseni birinci kategoridendir de.
 3. $(0, 1)$ aralığı, $n \ge 3$ için $[\tfrac1n, 1 - \tfrac1n]$ kapalı aralıklarının birleşimidir. $[0, 1]$ ise $n \ge 1$ için $(-\tfrac1n, 1 + \tfrac1n)$ açık aralıklarının kesişimidir.
 :::
 
@@ -52,8 +52,8 @@ Yani $L_1 = \tfrac13 + \tfrac{2\sqrt3}{\pi} \approx 1.436$ olur. Bu değer, @eq:
 1. Hiçbir yerde yoğun olmayan bir kümedir. Tek yığılma noktası olan $0$ kümenin içinde olduğundan küme kapalıdır; küme sayılabilir olduğundan da hiçbir aralık içermez.
 2. Hiçbir yerde yoğun olmayan bir küme değildir. Kapanışı $[0, 1]$'dir ve bunun içi olan $(0, 1)$ boş değildir.
 3. Hiçbir yerde yoğun olmayan bir kümedir. @prop:baire-nowhere-dense-balls önermesinin 1. maddesini kullanırız. $U$ boş olmayan bir açık küme olsun ve $U$ içinde bir $[k/10^n, (k + 1)/10^n]$ aralığı seçin. $k/10^n + 5/10^{n+1}$ ile $k/10^n + 6/10^{n+1}$ arasındaki açık $V$ aralığının her sayısının bütün ondalık açılımlarında $n + 1$'inci basamak $5$'tir. Böylece $V \subseteq U$ kümeyle kesişmez.
-4. Hiçbir yerde yoğun olmayan bir kümedir. Grafik, $(x, y) \mapsto y - f(x)$ sürekli fonksiyonunun sıfır kümesi olarak kapalıdır. Grafiğin bir $(x, f(x))$ noktası çevresindeki her daire, $y \ne f(x)$ olan ve dolayısıyla grafik üzerinde olmayan $(x, y)$ noktaları içerir. Yani grafik hiçbir daire içermez.
-5. $\mathbb{R}^2$ içinde çember kapalıdır ve hiçbir daire içermez, bu yüzden hiçbir yerde yoğun olmayan bir kümedir. Kendi içinde ise çember bütün uzaydır ve içi bütün çemberdir, bu yüzden hiçbir yerde yoğun olmayan bir küme değildir.
+4. Hiçbir yerde yoğun olmayan bir kümedir. Grafik, $(x, y) \mapsto y - f(x)$ sürekli fonksiyonunun sıfır kümesi olarak kapalıdır. Grafiğin bir $(x, f(x))$ noktası çevresindeki her disk, $y \ne f(x)$ olan ve dolayısıyla grafik üzerinde olmayan $(x, y)$ noktaları içerir. Yani grafik hiçbir disk içermez.
+5. $\mathbb{R}^2$ içinde çember kapalıdır ve hiçbir disk içermez, bu yüzden hiçbir yerde yoğun olmayan bir kümedir. Kendi içinde ise çember bütün uzaydır ve içi bütün çemberdir, bu yüzden hiçbir yerde yoğun olmayan bir küme değildir.
 :::
 
 ::: solution exr:baire-meagre-sets
@@ -171,6 +171,6 @@ Sol taraf sonsuza ıraksar; bu bir çelişkidir. Yani 1. maddedeki $\alpha$ üss
 
 ::: solution exr:baire-class-one-closed
 1. Her $f_n$ sürekli olmak üzere her noktada $f_n \to f$ olsun. $f_n$ fonksiyonlarının $F$ üzerindeki kısıtlamaları süreklidir ve $f$'nin kısıtlamasına yakınsar, bu yüzden bu kısıtlama $F$ üzerinde birinci Baire sınıfındandır. $F$ kümesi tam bir uzayda kapalıdır, bu yüzden tamdır (@thm:cmpl-closed-subspace). @thm:baire-class-one gereğince kısıtlama, $F$'nin yoğun bir kümesinin noktalarında süreklidir ve $F$ boş olmadığından bu küme boş değildir.
-2. $C$ Cantor kümesi olsun; bu, $E \subseteq C$ olan, boş olmayan kapalı bir kümedir. $x \in C$ ve $r > 0$ olsun ve $3^{-n} < r$ olacak biçimde bir $n$ seçin. $x$ noktası, $C_n$'nin $3^{-n}$ uzunluğundaki bir $I$ aralığındadır, bu yüzden $I \subseteq B(x, r)$ olur. $I$'nın uçları $E$ içindedir. $C \cap I$ kümesi, $C$'nin $3^{-n}$ ile ölçeklenmiş bir kopyasıdır, bu yüzden sayılamazdır ve sayılabilir $E$ kümesinin dışında noktalar içerir. Yani $C$'nin bir noktası çevresindeki her yuvar, $C$'nin $\mathbf{1}_E$'nin $1$ olduğu noktalarını ve $0$ olduğu noktalarını içerir. $\mathbf{1}_E$'nin $C$ üzerindeki kısıtlaması hiçbir noktada sürekli değildir ve 1. madde gereğince $\mathbf{1}_E$ birinci Baire sınıfından değildir.
+2. $C$ Cantor kümesi olsun; bu, $E \subseteq C$ olan, boş olmayan kapalı bir kümedir. $x \in C$ ve $r > 0$ olsun ve $3^{-n} < r$ olacak biçimde bir $n$ seçin. $x$ noktası, $C_n$'nin $3^{-n}$ uzunluğundaki bir $I$ aralığındadır, bu yüzden $I \subseteq B(x, r)$ olur. $I$'nın uçları $E$ içindedir. $C \cap I$ kümesi, $C$'nin $3^{-n}$ ile ölçeklenmiş bir kopyasıdır, bu yüzden sayılamazdır ve sayılabilir $E$ kümesinin dışında noktalar içerir. Yani $C$'nin bir noktası çevresindeki her yuvar, $C$'nin hem $\mathbf{1}_E$'nin $1$ olduğu hem de $0$ olduğu noktalarından bazılarını içerir. $\mathbf{1}_E$'nin $C$ üzerindeki kısıtlaması hiçbir noktada sürekli değildir ve 1. madde gereğince $\mathbf{1}_E$ birinci Baire sınıfından değildir.
 3. $F$, $\mathbb{R}$'nin boş olmayan kapalı bir kümesi olsun. $F$ bir $x$ irrasyonel noktası içeriyorsa Thomae fonksiyonu $x$ noktasında süreklidir (@ex:baire-continuity-sets), $F$ üzerindeki kısıtlaması da öyledir. Aksi hâlde $F$ sayılabilir tam bir uzaydır ve @prop:baire-perfect-uncountable gereğince bir yalıtılmış noktası vardır. $F$ üzerindeki her fonksiyon bir yalıtılmış noktada süreklidir. Yani Thomae fonksiyonunun boş olmayan her kapalı kümeye kısıtlamasının bir süreklilik noktası vardır ve 1. maddenin karşıtı gereğince Thomae fonksiyonu birinci Baire sınıfındandır.
 :::

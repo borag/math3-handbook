@@ -52,12 +52,12 @@ yani $I_w$ ve $I_{w'}$ aralıkları kesişmez.
 Demek ki $C$'nin noktaları, üçlü basamakları arasında $1$ bulunmayan sayılardır. Burada $\tfrac13$ gibi bir uç nokta için $0.0222\dots_3$ yazılışını alırız. Örneğin $\tfrac{1}{10} = 0.\overline{0022}_3$ olur ($0022$ bloğu tekrarlanır), dolayısıyla $\tfrac{1}{10} \in C$ olur. $\tfrac12 = 0.111\dots_3$ sayısının yalnızca bu yazılışı vardır ve ilk orta üçte birin içinde yer aldığı için $C$ içinde değildir. @fig:cpt-cantor-tree basamakları bir ağaç olarak gösterir: $C$'nin her noktası, kökten başlayan sonsuz bir yoldur.
 
 ::: figure fig:cpt-cantor-tree {fig=n3-cpt-cantor-tree width=0.55}
-Cantor kümesinin ilk aşamalarının aralıkları bir ağaç olarak. Her $I_w$ aralığının iki çocuğu vardır: sol üçte biri $I_{w0}$ ve sağ üçte biri $I_{w2}$. Kenarlar yeni basamağı taşır. Cantor kümesinin bir noktası, ağaçta aşağı doğru sonsuz bir yoldur ve basamakları yol üzerindeki etiketlerdir.
+Cantor kümesinin ilk aşamalarının aralıkları bir ağaç olarak. Her $I_w$ aralığının iki çocuğu vardır: sol üçte biri $I_{w0}$ ve sağ üçte biri $I_{w2}$. Ayrıtlar yeni basamağı taşır. Cantor kümesinin bir noktası, ağaçta aşağı doğru sonsuz bir yoldur ve basamakları yol üzerindeki etiketlerdir.
 :::
 
 İkinci madde, $0$ ve $1$'lerden oluşan dizilerin $\{0, 1\}^{\mathbb{N}}$ kümesinden $C$ üzerine birebir örten bir $\varphi$ dönüşümü verir:
 $$ \varphi(\sigma) = \sum_{k \ge 1} 2 \sigma_k 3^{-k} . $$ {#eq:cpt-cantor-map}
-$\sigma$ ve $\tau$ ilk $n$ teriminde aynıysa, $\varphi(\sigma)$ ve $\varphi(\tau)$, $C_n$'nin aynı aralığında yer alır ve $|\varphi(\sigma) - \varphi(\tau)| \le 3^{-n}$ olur. İlk kez $n$'inci yerde farklılaşırlarsa, iki nokta bir aralığın $I_{w0}$ ve $I_{w2}$ üçte birlerinde yer alır ve aralarındaki uzaklık en az $3^{-n}$ olur. Böylece $C$'nin noktalarından oluşan bir dizi, ancak ve ancak basamak dizileri giderek daha uzun baş kelimelerde aynı kalıyorsa yakınsar. Bu, @ex:cpt-products örneğindeki kompakt $\{0, 1\}^{\mathbb{N}}$ uzayındaki yakınsamadır.
+$\sigma$ ve $\tau$ ilk $n$ teriminde aynıysa, $\varphi(\sigma)$ ve $\varphi(\tau)$, $C_n$'nin aynı aralığında yer alır ve $|\varphi(\sigma) - \varphi(\tau)| \le 3^{-n}$ olur. İlk kez $n$'inci yerde farklılaşırlarsa, iki nokta bir aralığın $I_{w0}$ ve $I_{w2}$ üçte birlerinde yer alır ve aralarındaki uzaklık en az $3^{-n}$ olur. Böylece $C$'nin noktalarından oluşan bir dizi, ancak ve ancak basamak dizileri giderek daha uzun başlangıç kelimelerinde aynı kalıyorsa yakınsar. Bu, @ex:cpt-products örneğindeki kompakt $\{0, 1\}^{\mathbb{N}}$ uzayındaki yakınsamadır.
 
 ## Cantor kümesinin özellikleri
 
@@ -72,7 +72,7 @@ $J$, $C$ içinde pozitif uzunlukta bir aralık olsun. Her $n$ için $J$, $C_n$ i
 
 $x \in C$ olsun ve basamakları $a_k \in \{0, 2\}$ olsun. Her $k$ için $x_k$, $k$'inci yer dışında $x$ ile aynı basamaklara sahip olan sayı olsun; $k$'inci yerde $0$ ile $2$ yer değiştirir. O zaman @prop:cpt-cantor-digits gereğince $x_k \in C$ olur, $x_k \ne x$ ve $|x_k - x| = 2 \cdot 3^{-k}$ olur. Böylece $x$ merkezli her yuvar, $C$'nin $x$'ten farklı noktalarını içerir ve $x$, $C$'nin bir yalıtılmış noktası değildir.
 
-$C$ kümesi, tam $\mathbb{R}$ uzayında kapalıdır, bu yüzden @thm:cmpl-closed-subspace gereğince tamdır. Boş değildir ve yalıtılmış noktası yoktur. @sec:cmpl-nested kısmındaki akıl yürütme gereğince hiçbir dizi $C$'nin bütün noktalarını sıralayamaz. Dolayısıyla $C$ sayılamazdır.
+$C$ kümesi, tam $\mathbb{R}$ uzayında kapalıdır, bu yüzden @thm:cmpl-closed-subspace gereğince tamdır. Boş değildir ve yalıtılmış noktası yoktur. @sec:cmpl-nested kısmındaki akıl yürütme gereğince hiçbir dizi $C$'nin bütün noktalarını listeleyemez. Dolayısıyla $C$ sayılamazdır.
 :::
 
 Yalıtılmış noktası olmayan kapalı bir kümeye [mükemmel küme]{.idx} denir, yani Cantor kümesi kompakt bir mükemmel kümedir. Hiçbir aralık içermediği için içi boştur (@def:mtop-interior). @exr:cpt-cantor-uncountable, $C$'nin sayılamaz olduğunun ikinci bir ispatını basamaklar ve köşegen yöntemiyle verir.
@@ -95,7 +95,7 @@ Sayılar, kenarı $\tfrac{1}{16}$ olan $10$ kutudan kenarı $2^{-20}$ olan $11\,
 
 ## Her kompakt metrik uzay Cantor kümesinden gelir
 
-$\{0, 1\}^{\mathbb{N}}$ uzayı ve dolayısıyla Cantor kümesi, kompakt metrik uzaylar arasında evrensel bir rolü vardır. Alexandroff ve Hausdorff'un bir teoremi, boş olmayan her kompakt metrik uzay $K$'nin, $C$'den $K$ üzerine giden sürekli bir dönüşümle $C$'nin görüntüsü olduğunu söyler [@kechris1995]. $[0, 1]$ aralığı, yukarıdaki ikili basamaklı dönüşümle bir örnektir. Bölüm 5 metrik uzaylar arasındaki sürekli dönüşümleri inceler ve @exr:cpt-cantor-image ispatın ana hatlarını verir.
+$\{0, 1\}^{\mathbb{N}}$ uzayının ve dolayısıyla Cantor kümesinin, kompakt metrik uzaylar arasında evrensel bir rolü vardır. Alexandroff ve Hausdorff'un bir teoremi, boş olmayan her kompakt metrik uzay $K$'nin, $C$'den $K$ üzerine giden sürekli bir dönüşümle $C$'nin görüntüsü olduğunu söyler [@kechris1995]. $[0, 1]$ aralığı, yukarıdaki ikili basamaklı dönüşümle bir örnektir. Bölüm 5 metrik uzaylar arasındaki sürekli dönüşümleri inceler ve @exr:cpt-cantor-image ispatın ana hatlarını verir.
 
 ::: check chk:cpt-cantor-set
 1. $\tfrac14$, $\tfrac{3}{10}$, $\tfrac{5}{9}$ ve $\tfrac{7}{9}$ sayılarından hangileri $C$ içindedir?

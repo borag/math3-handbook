@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir gerçek sayı kümesinin ölçüsünün sıfır olup olmadığına karar vermek ve bir aralığın sıfır ölçülü olmadığını ispatlamak;
 - bir fonksiyonun bir noktadaki salınımını hesaplamak ve süreklilik noktalarını betimlemek için kullanmak;
 - Riemann integrallenebilirlik için Lebesgue ölçütünü ispatlamak ve hangi fonksiyonların integrallenebilir olduğuna karar vermek için kullanmak;
-- bir şişman Cantor kümesini betimlemek ve göstergesinin neden Riemann integrallenebilir olmadığını açıklamak;
+- bir şişman Cantor kümesini betimlemek ve gösterge fonksiyonunun neden Riemann integrallenebilir olmadığını açıklamak;
 - hemen her yerde geçerli özellikleri ifade etmek ve basamak fonksiyonlarının $\int |\varphi - \psi|$ uzaklığına göre neden tam olmadığını açıklamak;
 - Lebesgue integralini basamak fonksiyonlarından Riesz yöntemiyle tanımlamak ve Riemann integralini genişlettiğini ispatlamak.
 

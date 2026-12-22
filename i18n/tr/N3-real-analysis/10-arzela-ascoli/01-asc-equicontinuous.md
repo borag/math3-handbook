@@ -9,7 +9,7 @@ reviewed_by: ""
 $C[0, 1]$ içindeki kapalı ve sınırlı bir küme kompakt olmak zorunda değildir (@cor:nsp-compact-ball). $x^n$ fonksiyonları neyin ters gittiğini gösterir. Hepsi kapalı birim yuvarın içindedir ve her noktada yakınsarlar: $[0, 1)$ üzerinde $0$'a, $1$ noktasında $1$'e. Bu limit sürekli değildir, bu yüzden hiçbir alt dizi düzgün yakınsamaz. @fig:asc-power-functions nedeni gösterir: $x = 1$ yakınında grafikler $n$ ile birlikte dikleşir.
 
 ::: figure fig:asc-power-functions {fig=n3-asc-power-functions width=0.55}
-$[0, 1]$ üzerinde $n = 2, 5, 12, 30$ ve $80$ için $x^n$ fonksiyonları. Hepsi $x = 1$ noktasında $1$ değerini alır. $\delta = 0.1$ olmak üzere taralı $[1 - \delta, 1]$ şeridinde sonraki fonksiyonlar neredeyse $0$'dan $1$'e yükselir. Daha küçük bir $\delta$ da daha büyük $n$ için aynı biçimde bozulur.
+$[0, 1]$ üzerinde $n = 2, 5, 12, 30$ ve $80$ için $x^n$ fonksiyonları. Hepsi $x = 1$ noktasında $1$ değerini alır. $\delta = 0.1$ olmak üzere taralı $[1 - \delta, 1]$ şeridinde sonraki fonksiyonlar neredeyse $0$'dan $1$'e yükselir. Daha küçük bir $\delta$ da daha büyük $n$ için aynı biçimde yetersiz kalır.
 :::
 
 $1$ noktasında, verilen bir $\varepsilon$ için gereken $\delta$, $n$ büyüdükçe küçülür. Bunu yasaklayan koşul, ailenin bütün fonksiyonlarına yeten ortak bir $\delta$ ister.

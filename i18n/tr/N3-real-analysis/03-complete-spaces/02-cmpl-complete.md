@@ -15,7 +15,7 @@ $X$ metrik uzayındaki her Cauchy dizisi $X$'in bir noktasına yakınsıyorsa $X
 
 “$X$'in” sözü önemlidir. $\sqrt 2$'nin ondalık yaklaşımlarının dizisi $\mathbb{R}$'de yakınsar ama $\mathbb{Q}$'da limiti yoktur, bu yüzden $\mathbb{Q}$ tam değildir. @prop:cmpl-cauchy-bounded gereğince bir uzay, ancak ve ancak Cauchy dizileri yakınsak dizileriyle aynıysa tamdır.
 
-Gerçek doğru tamdır. Bu, N1'in Cauchy ölçütüdür (@thm:cauchy-criterion) ve N1 onu, Bolzano ve Weierstrass teoremiyle tamlık aksiyomundan (@def:reals-complete-field) çıkarır. Karşıtı da doğrudur: her Cauchy dizisinin yakınsadığı, Arşimet özelliğine sahip sıralı bir cisim tamlık aksiyomunu sağlar (@exr:cmpl-nested-intervals). Demek ki gerçek sayılar için metrik uzaylar anlamındaki tamlık, N1'deki tamlıktır. Ayrık bir uzay tamdır, bunu @ex:cmpl-cauchy-examples örneğinin 2. maddesi gösterir.
+Gerçek sayı doğrusu tamdır. Bu, N1'in Cauchy ölçütüdür (@thm:cauchy-criterion) ve N1 onu, Bolzano ve Weierstrass teoremiyle tamlık aksiyomundan (@def:reals-complete-field) çıkarır. Karşıtı da doğrudur: her Cauchy dizisinin yakınsadığı, Arşimet özelliğine sahip sıralı bir cisim tamlık aksiyomunu sağlar (@exr:cmpl-nested-intervals). Demek ki gerçek sayılar için metrik uzaylar anlamındaki tamlık, N1'deki tamlıktır. Ayrık bir uzay tamdır, bunu @ex:cmpl-cauchy-examples örneğinin 2. maddesi gösterir.
 
 ::: proposition prop:cmpl-rm-complete ($\mathbb{R}^m$ uzayı tamdır)
 $\mathbb{R}^m$ uzayı $d_1$, $d_2$ ve $d_\infty$ metriklerinin her biri için tamdır.
@@ -69,6 +69,6 @@ Demek ki tamlık metriğin bir özelliğidir ve açık kümeler onu belirlemez. 
 
 ::: check chk:cmpl-complete
 1. $\mathbb{R}$'nin şu alt kümelerinden hangileri tamdır: $[1, \infty)$, $\mathbb{N}$, $\{ 1 + 1/n : n \ge 1 \}$, $\mathbb{Q} \cap [0, 1]$?
-2. $\{ (x, y) : xy = 1 \}$ kümesi, düzlemin $d_2$ metriğiyle tam mıdır? Açık daire tam mıdır?
+2. $\{ (x, y) : xy = 1 \}$ kümesi, düzlemin $d_2$ metriğiyle tam mıdır? Açık disk tam mıdır?
 3. $Y$, bir metrik uzayın sonlu bir alt kümesi olsun. $Y$'nin tam olduğunu iki yolla gösterin.
 :::

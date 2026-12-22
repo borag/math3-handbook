@@ -9,7 +9,7 @@ reviewed_by: ""
 N1'deki ara değer teoremi, bir aralık üzerindeki sürekli bir fonksiyonun, kendi iki değeri arasındaki her değeri aldığını söyler. İspatı $\mathbb{R}$'nin tamlığını kullandı ve $[0, 1] \cup [2, 3]$ gibi boşluklu bir kümede teorem geçersizdir. Bu bölüm, teoremin arkasında aralığın hangi özelliğinin yattığını bulur. Bir uzay, ayrık ve boş olmayan iki açık kümeye ayrılmıyorsa bağlantılıdır, @fig:mcon-opening içindeki gibi.
 
 ::: figure fig:mcon-opening {fig=n3-mcon-opening width=1}
-Solda, düzlemin bağlantılı bir $A$ kümesi. Sağda, iki parçadan oluşan bir $B$ kümesi. Kesikli çizgili $U$ ve $V$ daireleri açık ve ayrıktır ve her biri bir parçayı içerir, bu yüzden $B$'yi ikiye ayırırlar ve $B$ bağlantılı değildir.
+Solda, düzlemin bağlantılı bir $A$ kümesi. Sağda, iki parçadan oluşan bir $B$ kümesi. Kesikli çizgili $U$ ve $V$ diskleri açık ve ayrıktır ve her biri bir parçayı içerir, bu yüzden $B$'yi ikiye ayırırlar ve $B$ bağlantılı değildir.
 :::
 
 $\mathbb{R}$'nin bağlantılı alt kümeleri aralıklardır ve sürekli dönüşümler bağlantılı kümeleri bağlantılı kümelere götürür. Bu iki olgu birlikte her metrik uzayda ara değer teoremini verir. Her uzay, en büyük bağlantılı parçalarına, yani bileşenlerine ayrışır. $\mathbb{Q}$'da, Cantor kümesinde ve $\mathbb{Q}_p$'de bu parçalar tek noktalardır.

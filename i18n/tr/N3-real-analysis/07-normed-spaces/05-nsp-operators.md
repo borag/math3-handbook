@@ -68,7 +68,7 @@ Yani $T$, $\lVert T \rVert \le \max_x \int_a^b |k(x, y)| \, dy$ olan sınırlı 
 
 ## Türev sınırlı değildir
 
-$D f = f'$ türevi, $C^1[0, \pi]$ uzayından $C[0, \pi]$ uzayına bir doğrusal dönüşümdür. Sınırlı olup olmaması $C^1[0, \pi]$ uzayının normuna bağlıdır. Sup normuyla, $f_n(x) = \sin(nx)$ fonksiyonları için $\lVert f_n \rVert_\infty = 1$ ve $\lVert D f_n \rVert_\infty = n$ olur; bunu @fig:nsp-unbounded-derivative gösterir. Her $f$ için $\lVert f' \rVert_\infty \le M \lVert f \rVert_\infty$ olacak şekilde bir $M$ sabiti yoktur, bu yüzden $D$ sınırlı değildir ve @thm:nsp-bounded-continuous gereğince sürekli değildir. Gerçekten de $\sin(nx)/n \to 0$ iken, $\cos(nx)$ türevleri $0$'a yakınsamaz.
+$D f = f'$ türevi, $C^1[0, \pi]$ uzayından $C[0, \pi]$ uzayına bir doğrusal dönüşümdür. Sınırlı olup olmaması $C^1[0, \pi]$ uzayının normuna bağlıdır. Sup normuyla, $f_n(x) = \sin(nx)$ fonksiyonları için $\lVert f_n \rVert_\infty = 1$ ve $\lVert D f_n \rVert_\infty = n$ olur; bunu @fig:nsp-unbounded-derivative gösterir. $\lVert f' \rVert_\infty \le M \lVert f \rVert_\infty$ eşitsizliğini bütün $f$ fonksiyonları için birden sağlayan bir $M$ sabiti yoktur, bu yüzden $D$ sınırlı değildir ve @thm:nsp-bounded-continuous gereğince sürekli değildir. Gerçekten de $\sin(nx)/n \to 0$ iken, $\cos(nx)$ türevleri $0$'a yakınsamaz.
 
 ::: figure fig:nsp-unbounded-derivative {fig=n3-nsp-unbounded-derivative width=0.75}
 $[0, \pi]$ üzerinde $\sin 2x$ ve $\sin 6x$ fonksiyonlarının sup normu $1$'dir. Türevlerinin sup normu $2$ ve $6$'dır; bunlar $0$'daki kısa teğetlerin eğimleridir. Yüksekliği küçük olan hızlı bir dalga sup normunda $0$'a yakındır, türevi ise yakın değildir.

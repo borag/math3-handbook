@@ -53,6 +53,6 @@ Teorem, denklemdeki bir parametreyi de denetler. $P$ kompakt bir parametre metri
 
 ::: check chk:cmap-parameters
 1. $p(\mu)$, $\mathbb{R}$ üzerinde $x \mapsto \tfrac12 \cos x + \mu$ dönüşümünün sabit noktası olsun. $|p(\mu) - p(\nu)| \le 2 |\mu - \nu|$ olduğunu gösterin.
-2. $y' = \sin y$ denkleminin $y(0) = 0$ ve $y(0) = 10^{-3}$ başlangıç değerli çözümleri $[0, 5]$ üzerinde karşılaştırılıyor. Farklarını sınırlayın.
+2. $y' = \sin y$ denkleminin $y(0) = 0$ ve $y(0) = 10^{-3}$ başlangıç değerli çözümleri $[0, 5]$ üzerinde karşılaştırılıyor. Farkları için bir üst sınır bulun.
 3. @prop:cmap-parameter, $P = [0, 1]$ olmak üzere $[0, 1]$ üzerinde $f(x, \mu) = \mu x$ için neden geçersizdir?
 :::

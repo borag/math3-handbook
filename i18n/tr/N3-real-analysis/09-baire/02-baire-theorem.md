@@ -15,7 +15,7 @@ $X$ tam bir metrik uzay olsun ve $U_1, U_2, U_3, \dots$ kümeleri $X$'in yoğun 
 ::: proof
 $W$, $X$'in boş olmayan bir açık kümesi olsun. $W$ içinde $\bigcap_n U_n$ kümesinin bir noktasını bulacağız. Kapalı yuvar için $\overline{B}(c, r) = \{ x : d(x, c) \le r \}$ yazarız. Bu, çapı en çok $2r$ olan kapalı bir kümedir. Açık $B(c, 2r)$ yuvarı bir $V$ açık kümesinin içindeyse $\overline{B}(c, r) \subseteq V$ olur.
 
-$U_1$ yoğun olduğu için boş olmayan $W$ açık kümesiyle kesişir ve $W \cap U_1$ açık ve boş değildir. Bu yüzden $0 < r_1 \le 1$ olacak biçimde bir $B(c_1, 2r_1)$ açık yuvarı içerir. $B_1 = \overline{B}(c_1, r_1)$ olsun. Böylece $B_1 \subseteq W \cap U_1$ olur.
+$U_1$ yoğun olduğu için boş olmayan $W$ açık kümesiyle kesişir ve $W \cap U_1$ açıktır ve boş değildir. Bu yüzden $0 < r_1 \le 1$ olacak biçimde bir $B(c_1, 2r_1)$ açık yuvarı içerir. $B_1 = \overline{B}(c_1, r_1)$ olsun. Böylece $B_1 \subseteq W \cap U_1$ olur.
 
 $n \ge 2$ olsun ve $B_{n-1} = \overline{B}(c_{n-1}, r_{n-1})$ seçilmiş olsun. $B(c_{n-1}, r_{n-1})$ açık yuvarı boş değildir ve açıktır, yoğun $U_n$ kümesiyle kesişir. Bu yüzden $B(c_{n-1}, r_{n-1}) \cap U_n$ açık kümesi boş değildir ve $0 < r_n \le r_{n-1}/2$ olacak biçimde bir $B(c_n, 2r_n)$ açık yuvarı içerir. $B_n = \overline{B}(c_n, r_n)$ olsun. O zaman
 $$ B_n \subseteq B_{n-1} \cap U_n , \qquad r_n \le 2^{1-n} . $$ {#eq:baire-nested}
@@ -26,7 +26,7 @@ $B_n$ kümeleri boş değildir, kapalıdır ve iç içedir; çapları en çok $2
 ::: lean thm:baire-category
 :::
 
-@fig:baire-nested-balls içindeki resim, kuruluşu düzlemde gösterir; burada her $U_n$ bir eğrinin tümleyenidir. Eğriler kapalıdır ve hiçbir daire içermez, bu yüzden tümleyenleri yoğun açık kümelerdir.
+@fig:baire-nested-balls içindeki resim, kuruluşu düzlemde gösterir; burada her $U_n$ bir eğrinin tümleyenidir. Eğriler kapalıdır ve hiçbir disk içermez, bu yüzden tümleyenleri yoğun açık kümelerdir.
 
 ::: figure fig:baire-nested-balls {fig=n3-baire-nested-balls width=0.8}
 @thm:baire-category ispatı düzlemde; $U_n$, $C_n$ eğrisinin tümleyenidir. (a) $B_1$ yuvarı $C_1$ eğrisiyle kesişmez, içindeki $B_2$ yuvarı da $C_2$ ile kesişmez. (b) (a)'daki kesikli kare, büyütülmüş: $B_3$, $B_2$ içindedir ve $C_3$ ile kesişmez; $B_4$, $B_3$ içindedir ve $C_4$ ile kesişmez. Her yarıçap bir öncekinin yarısından küçüktür, bu yüzden yuvarlar, eğrilerin hiçbirinin üzerinde olmayan tek bir noktaya doğru daralır.

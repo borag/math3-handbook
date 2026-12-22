@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir fonksiyon ailesinin bir noktada eş sürekli mi, eş sürekli mi, yoksa düzgün eş sürekli mi olduğuna karar vermek ve kompakt bir uzayda eş sürekliliğin düzgün olduğunu göstermek;
 - kompakt bir uzayda, her noktada sınırlı olan eş sürekli bir ailenin düzgün sınırlı olduğunu göstermek;
 - Arzelà-Ascoli teoremini köşegen yöntemiyle ispatlamak ve sürekli fonksiyonlardan oluşan bir kümenin kompakt olup olmadığına karar vermek için kullanmak;
-- Peano varlık teoremini Euler çokgenleriyle ispatlamak ve $0$ noktasından geçen $y' = \sqrt{|y|}$ denkleminin birçok çözümünü bulmak;
+- Peano varlık teoremini Euler çokgenleriyle ispatlamak ve $y' = \sqrt{|y|}$ denkleminin $0$ noktasından geçen çok sayıdaki çözümünü bulmak;
 - eğimlerinin sınırını kontrol eden bir programla Euler çokgenlerini hesaplamak;
 - sürekli çekirdekli integral operatörlerinin kompakt olduğunu ve kompakt operatörlerin norm limitlerinin kompakt olduğunu göstermek;
 - $c_0$ uzayının kompakt kümelerini bulmak ve kompakt bir kümedeki Lipschitz eğrileri arasında uzunluğu en küçük olan bir eğrinin var olduğunu ispatlamak.

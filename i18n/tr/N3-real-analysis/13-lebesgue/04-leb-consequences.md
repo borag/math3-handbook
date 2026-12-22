@@ -22,7 +22,7 @@ $f$ ve $g$, $[a, b]$ üzerinde integrallenebilir olsun.
 $D_f$ ve $D_g$, $f$ ve $g$ fonksiyonlarının süreksizlik kümeleri olsun. @thm:leb-criterion gereğince bunların ölçüsü sıfırdır ve @prop:leb-countable-union gereğince $D_f \cup D_g$ kümesinin de ölçüsü sıfırdır. Listedeki her fonksiyon sınırlıdır ve $D_f \cup D_g$ dışındaki her noktada süreklidir. Örneğin $\varphi$ kompakt bir aralıkta sürekli olduğundan $\varphi \circ f$ sınırlıdır ve $f$'nin sürekli olduğu her yerde $\varphi \circ f$ de süreklidir. Böylece her fonksiyonun süreksizlik kümesi, ölçüsü sıfır olan bir kümenin alt kümesidir. Ölçüsü sıfır olan bir kümenin alt kümesinin ölçüsü sıfırdır ve @thm:leb-criterion sonucu verir.
 :::
 
-N1, $f + g$ ve $|f|$ durumlarını toplamlarla, $f g$ durumunu ise ayrı bir tahminle ispatlamıştı (@exr:ri-product). Ölçütle bütün durumların ispatı aynıdır. İki integrallenebilir fonksiyonun $f \circ g$ bileşkesi, $f$'nin yalnızca bir süreksizlik noktası olsa bile integrallenebilir olmayabilir (@exr:leb-composition-fails). 2. maddedeki $\varphi$'nin sürekliliği integrallenebilirliğe zayıflatılamaz.
+N1, $f + g$ ve $|f|$ durumlarını toplamlarla, $f g$ durumunu ise ayrı bir eşitsizlikle ispatlamıştı (@exr:ri-product). Ölçütle bütün durumların ispatı aynıdır. İki integrallenebilir fonksiyonun $f \circ g$ bileşkesi, $f$'nin yalnızca bir süreksizlik noktası olsa bile integrallenebilir olmayabilir (@exr:leb-composition-fails). 2. maddedeki $\varphi$'nin sürekliliği integrallenebilirliğe zayıflatılamaz.
 
 ## Monoton fonksiyonlar ve Thomae fonksiyonu
 

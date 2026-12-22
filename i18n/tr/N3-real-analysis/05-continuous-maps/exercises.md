@@ -114,11 +114,11 @@ Bir metrik uzayın boş olmayan $A$ ve $B$ kümeleri için $d(A, B) = \inf \{ d(
 :::
 
 ::: exercise exr:mcont-tietze {level=4 source=tietze1915}
-Tietze 1915'te, bir metrik uzayın kapalı bir kümesi üzerinde sürekli bir fonksiyonun, sınırlı olduğunda aynı sınırlarla bütün uzaya genişletilebildiğini ispatladı. $A$, bir $X$ metrik uzayının boş olmayan kapalı bir kümesi olsun ve $f \colon A \to [-1, 1]$ sürekli olsun.
+Tietze 1915'te, bir metrik uzayın kapalı bir kümesi üzerinde sürekli bir fonksiyonun bütün uzaya genişletilebildiğini, sınırlı olduğunda bunun aynı sınırlarla yapılabildiğini ispatladı. $A$, bir $X$ metrik uzayının boş olmayan kapalı bir kümesi olsun ve $f \colon A \to [-1, 1]$ sürekli olsun.
 
 1. $c > 0$ için $u \colon A \to [-c, c]$ sürekli olsun. Her $x \in A$ için $|u(x) - v(x)| \le 2c/3$ olan sürekli bir $v \colon X \to [-c/3, c/3]$ dönüşümü olduğunu gösterin. $u \le -c/3$ ve $u \ge c/3$ olan kümeler için @prop:mcont-urysohn önermesini kullanın ve bunlardan birinin boş olduğu durumu da ele alın.
-2. Madde 1'i önce $f$'ye, sonra hatalara tekrar tekrar uygulayın ve $A$ üzerinde $|v_n| \le \tfrac13 (\tfrac23)^{n-1}$ ve $|f - (v_1 + \dots + v_n)| \le (\tfrac23)^n$ olan sürekli $v_n \colon X \to \mathbb{R}$ dönüşümleri elde edin.
-3. $F = \sum_n v_n$ fonksiyonunun $X$ üzerinde $[-1, 1]$ değerli sürekli bir fonksiyon olduğunu ve $A$ üzerinde $F = f$ olduğunu gösterin. Süreklilik için $F$'yi bir yuvar üzerinde bir kısmi toplamla karşılaştırın ve bir $\varepsilon/3$ akıl yürütmeyi kullanın.
+2. Madde 1'i önce $f$'ye, sonra hatalara tekrar tekrar uygulayın ve $|v_n| \le \tfrac13 (\tfrac23)^{n-1}$ olan, $A$ üzerinde de $|f - (v_1 + \dots + v_n)| \le (\tfrac23)^n$ koşulunu sağlayan sürekli $v_n \colon X \to \mathbb{R}$ dönüşümleri elde edin.
+3. $F = \sum_n v_n$ fonksiyonunun $X$ üzerinde $[-1, 1]$ değerli sürekli bir fonksiyon olduğunu ve $A$ üzerinde $F = f$ olduğunu gösterin. Süreklilik için $F$'yi bir yuvar üzerinde bir kısmi toplamla karşılaştırın ve bir $\varepsilon/3$ akıl yürütmesi kullanın.
 4. $f \colon A \to \mathbb{R}$ sürekli olsun ve sınırlı olmasın. $f$'nin $X$ üzerinde sürekli bir fonksiyona genişletilebildiğini gösterin. Madde 3'ü, $\mathbb{R}$'den $(-1, 1)$ üzerine bir homeomorfizma ile $f$'nin bileşkesine uygulayın ve genişlemeyi, $\pm 1$ değerlerini aldığı kapalı küme üzerinde düzeltin.
 :::
 

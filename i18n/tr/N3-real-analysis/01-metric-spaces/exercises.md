@@ -26,7 +26,7 @@ $k \ge 1$ için $x_k = 2^{1-k}$ ve $z_k = (-1)^{k+1} 2^{1-k}$ olsun. Böylece $x
 
 ::: exercise exr:ms-hamming-practice {level=1}
 1. $d_H(\mathtt{1100110}, \mathtt{1010101})$ ve $d_H(\mathtt{GATTACA}, \mathtt{GACTATA})$ değerlerini hesaplayın.
-2. $\{0, 1\}^3$ içinde $\mathtt{101}$'e uzaklığı tam olarak 2 olan kelimeleri sıralayın.
+2. $\{0, 1\}^3$ içinde $\mathtt{101}$'e uzaklığı tam olarak 2 olan kelimeleri listeleyin.
 3. $\{0, 1\}^4$ içindeki kaç kelime, $\mathtt{0000}$ merkezli 2 yarıçaplı kapalı yuvarın içindedir?
 4. $\{0, 1\}^n$ içindeki $u$ ve $v$ kelimeleri için $u \oplus v$, $u$ ile $v$'nin farklı olduğu yerlerde 1, diğer yerlerde 0 olan kelime olsun. $d_H(u, v)$ değerinin $u \oplus v$ içindeki birlerin sayısı olduğunu gösterin.
 :::
@@ -34,7 +34,7 @@ $k \ge 1$ için $x_k = 2^{1-k}$ ve $z_k = (-1)^{k+1} 2^{1-k}$ olsun. Böylece $x
 ::: exercise exr:ms-p-adic-practice {level=1}
 1. $p = 2$, $3$, $5$ ve $7$ için $|\tfrac{3}{40}|_p$ değerlerini hesaplayın ve bu dört sayının ve $|\tfrac{3}{40}|$ değerinin çarpımının 1 olduğunu kontrol edin.
 2. $|2^{10} - 1|_2$, $|2^{10} - 1|_3$ ve $|2^{10} - 1|_{11}$ değerlerini hesaplayın.
-3. $0 \le x \le 100$ ve $|x - 1|_5 \le \tfrac{1}{25}$ koşullarını sağlayan $x$ tam sayılarını sıralayın.
+3. $0 \le x \le 100$ ve $|x - 1|_5 \le \tfrac{1}{25}$ koşullarını sağlayan $x$ tam sayılarını listeleyin.
 4. Her $n$ tam sayısı ve her $p$ asalı için $|n|_p \le 1$ olduğunu gösterin.
 :::
 
@@ -129,7 +129,7 @@ $s$ ve $t$ dizgileri için $L(s, t)$, bir en uzun ortak alt dizinin uzunluğu ol
 ::: exercise exr:ms-hamming-perfect {level=3}
 $\{0, 1\}^7$ içindeki $x = x_1 x_2 \dots x_7$ kelimesi için şu üç biti hesaplayın:
 $$ s_1 = x_1 + x_3 + x_5 + x_7 , \quad s_2 = x_2 + x_3 + x_6 + x_7 , \quad s_3 = x_4 + x_5 + x_6 + x_7 , $$
-her biri 2 modülünde alınır. $i$ yeri $s_j$ içinde ancak ve ancak $i$'nin ikili gösteriminde $2^{j-1}$ değerli basamaktaki basamak 1 ise yer alır. $C$, $s_1 = s_2 = s_3 = 0$ olan kelimelerin kümesi olsun.
+her biri 2 modülünde alınır. $i$ yeri $s_j$ içinde ancak ve ancak $i$'nin ikili gösteriminde $2^{j-1}$ değerli basamak 1 ise yer alır. $C$, $s_1 = s_2 = s_3 = 0$ olan kelimelerin kümesi olsun.
 
 1. $C$'nin 16 kelimesi olduğunu gösterin: $x_3$, $x_5$, $x_6$ ve $x_7$ bitleri serbestçe seçilebilir ve diğerlerini belirler.
 2. $\oplus$ @exr:ms-hamming-practice alıştırmasındaki gibi olmak üzere, $c, c' \in C$ için $c \oplus c'$ kelimesinin $C$ içinde olduğunu gösterin. $C$'nin en küçük uzaklığının, sıfırdan farklı bir kod kelimesindeki 1'lerin en küçük sayısı olduğunu çıkarın.

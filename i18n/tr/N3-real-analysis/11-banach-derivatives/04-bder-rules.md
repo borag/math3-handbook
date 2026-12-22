@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kalkülüsün kuralları, normlu uzaylar arasındaki dönüşümlere N1'dekiyle aynı ispatlarla taşınır. Ortalama değer teoremi bunun dışındadır. Eşitlik biçimi düzleme giden dönüşümlerde geçersizdir ve onun yerini bir eşitsizlik alır.
+Analizin kuralları, normlu uzaylar arasındaki dönüşümlere N1'dekiyle aynı ispatlarla taşınır. Ortalama değer teoremi bunun dışındadır. Eşitlik biçimi düzleme giden dönüşümlerde geçersizdir ve onun yerini bir eşitsizlik alır.
 
 ## Zincir kuralı
 

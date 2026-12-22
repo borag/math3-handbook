@@ -85,7 +85,7 @@ $X$ bağlantılı, $Y$ tümüyle bağlantısız olsun. Her sürekli $f \colon X 
 Böylece yalnızca rasyonel değerler alan sürekli bir $f \colon \mathbb{R} \to \mathbb{R}$ fonksiyonu sabittir, çünkü değerleri $\mathbb{Q}$'nun bağlantılı bir alt kümesini oluşturur. Aynısı bir aralıktan Cantor kümesine ya da $\mathbb{Q}_p$'ye giden sürekli dönüşümler için de geçerlidir.
 
 ::: check chk:mcon-uses
-1. L harfinin hangi noktaları kesim noktasıdır? E harfinin kaç noktası çıkarıldığında üç bileşen kalır?
+1. L harfinin hangi noktaları kesim noktasıdır? E harfinin, çıkarıldığında geriye üç bileşen bırakan kaç noktası vardır?
 2. $L = ([0, 1) \times \{ 0 \}) \cup (\{ 0 \} \times [0, 1))$ olsun, yani kolları açık bir L. $L$, $(0, 1)$ aralığına homeomorf mudur? $[0, 1)$ aralığına homeomorf mudur?
 3. $(0, 1)$ aralığının sabit nokta özelliği var mıdır? $\mathbb{R}$'nin var mıdır?
 :::

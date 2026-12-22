@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sınırlı bir küme tek bir yuvarın içinde yer alır. $\mathbb{R}^m$ içinde sınırlı bir küme, her $\varepsilon > 0$ için yarıçapı $\varepsilon$ olan sonlu sayıda yuvarın da içinde yer alır, çünkü bir küp küçük küplere bölünebilir. $\ell^2$ uzayının birim yuvarında bu doğru değildir. $\mathbb{R}^m$ içinde geçerli olan bu daha güçlü özellik bu kısmın konusudur.
+Sınırlı bir küme bir yuvarın içinde yer alır. $\mathbb{R}^m$ içinde sınırlı bir küme, her $\varepsilon > 0$ için yarıçapı $\varepsilon$ olan sonlu sayıda yuvarın da içinde yer alır, çünkü bir küp küçük küplere bölünebilir. $\ell^2$ uzayının birim yuvarında bu doğru değildir. $\mathbb{R}^m$ içinde geçerli olan bu daha güçlü özellik bu kısmın konusudur.
 
 ::: definition def:cpt-epsilon-net (ε-ağı)
 $A$, bir $X$ metrik uzayının alt kümesi olsun ve $\varepsilon > 0$ olsun. $A$'nın her noktası $S$ kümesinin bir noktasına $\varepsilon$'dan küçük uzaklıkta ise $S \subseteq X$ kümesine $A$'nın bir **ε-ağı** (ε-net) denir. Başka bir deyişle, $A \subseteq \bigcup_{s \in S} B(s, \varepsilon)$ olur.
@@ -38,7 +38,7 @@ $S$, $A$'nın $n$ noktalı bir $\varepsilon$-ağı olsun. $B(s, \varepsilon)$ yu
 Bir $A$ kümesi ve $\varepsilon > 0$ için, $A$'nın noktalarından oluşan bir $\varepsilon$-ağının en az nokta sayısına [örtü sayısı]{.idx} $N(A, \varepsilon)$ denir. Bu sayı, ancak ve ancak $A$ tümüyle sınırlı ise her $\varepsilon$ için sonludur ve $\varepsilon$ küçüldükçe büyür. $[0, 1]$ aralığında, noktalar iyi seçildiğinde, $n$ noktanın çevresindeki $2\varepsilon$ uzunluklu açık aralıklar ancak ve ancak $2\varepsilon n > 1$ ise $[0, 1]$ aralığını örter. Dolayısıyla $N([0, 1], \varepsilon) = \lfloor 1/(2\varepsilon) \rfloor + 1$ olur. @fig:cpt-epsilon-net içindeki ağ, @prop:cpt-net-inside önermesinin izin verdiği gibi, kümenin kendi noktalarından oluşur.
 
 ::: figure fig:cpt-epsilon-net {fig=n3-cpt-epsilon-net width=0.7}
-Düzlemde bir $K$ hilali ve onun bir $\varepsilon$-ağı. $\varepsilon$ yarıçapı solda işaretlenmiştir. Ağın noktaları $K$ içindedir ve bu noktaların çevresindeki $\varepsilon$ yarıçaplı açık daireler $K$'yi örter. Ağın herhangi iki noktası en az $\varepsilon$ uzaklıktadır, çünkü onları @alg:cpt-greedy-net algoritmasının açgözlü yöntemi seçmiştir.
+Düzlemde bir $K$ hilali ve onun bir $\varepsilon$-ağı. $\varepsilon$ yarıçapı solda işaretlenmiştir. Ağın noktaları $K$ içindedir ve bu noktaların çevresindeki $\varepsilon$ yarıçaplı açık diskler $K$'yi örter. Ağın herhangi iki noktası en az $\varepsilon$ uzaklıktadır, çünkü onları @alg:cpt-greedy-net algoritmasının açgözlü yöntemi seçmiştir.
 :::
 
 ## Sınırlı ve tümüyle sınırlı
@@ -63,7 +63,7 @@ $\ell^2$ uzayının kapalı birim yuvarı $e^{(n)}$ birim vektörlerini içerir 
 :::
 
 ::: figure fig:cpt-l2-unit-vectors {fig=n3-cpt-l2-unit-vectors width=0.6}
-$\ell^2$ uzayının ilk üç birim vektörü $e^{(1)}$, $e^{(2)}$ ve $e^{(3)}$, üç boyutta çizilmiştir. Her birinin uzunluğu $1$'dir ve herhangi ikisi arasındaki uzaklık $\sqrt 2$'dir. Aynısı sonsuz sayıdaki bütün birim vektörler için geçerlidir, bu yüzden yarıçapı $\sqrt 2/2$ olan sonlu bir yuvar ailesi onları örtmez.
+$\ell^2$ uzayının ilk üç birim vektörü $e^{(1)}$, $e^{(2)}$ ve $e^{(3)}$, üç boyutta çizilmiştir. Her birinin uzunluğu $1$'dir ve herhangi ikisi arasındaki uzaklık $\sqrt 2$'dir. Aynısı sonsuz sayıdaki bütün birim vektörler için geçerlidir, bu yüzden yarıçapı $\sqrt 2/2$ olan yuvarlardan oluşan hiçbir sonlu aile onları örtmez.
 :::
 
 ## Açgözlü bir ağ

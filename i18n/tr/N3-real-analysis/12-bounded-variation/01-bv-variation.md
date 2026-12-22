@@ -72,7 +72,7 @@ $a < c < b$ olsun. O zaman $V_a^b(f) = V_a^c(f) + V_c^b(f)$ olur; $\infty$ için
 :::
 
 ::: proof
-$[a, c]$ aralığının bir $P_1$ bölüntüsü ile $[c, b]$ aralığının bir $P_2$ bölüntüsü birlikte, $V(f, P) = V(f, P_1) + V(f, P_2)$ olan bir $P$ bölüntüsü oluşturur. Önce $P_1$ üzerinden, sonra $P_2$ üzerinden supremum alırız ve $V_a^b(f) \ge V_a^c(f) + V_c^b(f)$ buluruz. Tersine, $P$, $[a, b]$ aralığının bir bölüntüsü ve $Q = P \cup \{c\}$ olsun. @eq:bv-refinement gereğince $V(f, P) \le V(f, Q)$ olur ve $Q$, $[a, c]$ ile $[c, b]$ aralıklarının bölüntülerine ayrılır. Böylece $V(f, P) \le V_a^c(f) + V_c^b(f)$ olur ve supremum için de aynısı geçerlidir.
+$[a, c]$ aralığının bir $P_1$ bölüntüsü ile $[c, b]$ aralığının bir $P_2$ bölüntüsü birlikte, $[a, b]$ aralığının $V(f, P) = V(f, P_1) + V(f, P_2)$ olan bir $P$ bölüntüsünü oluşturur. Önce $P_1$ üzerinden, sonra $P_2$ üzerinden supremum alırız ve $V_a^b(f) \ge V_a^c(f) + V_c^b(f)$ buluruz. Tersine, $P$, $[a, b]$ aralığının bir bölüntüsü ve $Q = P \cup \{c\}$ olsun. @eq:bv-refinement gereğince $V(f, P) \le V(f, Q)$ olur ve $Q$, $[a, c]$ ile $[c, b]$ aralıklarının bölüntülerine ayrılır. Böylece $V(f, P) \le V_a^c(f) + V_c^b(f)$ olur ve supremum için de aynısı geçerlidir.
 :::
 
 ::: lean prop:bv-additive

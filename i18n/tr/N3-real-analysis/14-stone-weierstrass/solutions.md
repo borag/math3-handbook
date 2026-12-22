@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:sw-weierstrass
 1. $\int_{-1}^{1} (1 - t^2) \, dt = \frac43$, bu yüzden $c_1 = \frac34$. $\int_0^1 u(1 - u) \, du = \frac16$ ve $\int_0^1 u(1 - u)(u - x)^2 \, du = \frac1{20} - \frac x6 + \frac{x^2}6$ olduğundan,
 $$ P_1(x) = \frac34 \Big( \frac16 - \frac1{20} + \frac x6 - \frac{x^2}6 \Big) = \frac7{80} + \frac x8 - \frac{x^2}8 . $$
-2. Bu, $f(x) = \int_{-1}^{1} f(x) Q_n(t) \, dt$ verir, böylece $P_n(x) - f(x)$, $\big( f(x + t) - f(x) \big) Q_n(t)$ ifadesinin integralidir. Bu, @thm:sw-weierstrass ispatındaki tahminin ilk adımıdır.
+2. Bu, $f(x) = \int_{-1}^{1} f(x) Q_n(t) \, dt$ verir, böylece $P_n(x) - f(x)$, $\big( f(x + t) - f(x) \big) Q_n(t)$ ifadesinin integralidir. Bu, @thm:sw-weierstrass ispatındaki eşitsizliğin ilk adımıdır.
 3. $|k/n - x| \ge \delta$ olan $k/n$ noktalarının $b_{n,k}(x)$ ağırlıkları, @eq:fs-moments içindeki üçüncü toplam gereğince toplamda en çok $x(1 - x)/(n\delta^2)$ olur. Bu sınır $x$'e göre düzgün biçimde $0$'a yakınsar.
 :::
 

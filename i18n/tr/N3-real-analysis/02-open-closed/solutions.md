@@ -33,9 +33,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mtop-dense
-1. Evet: $x < y$ için $x/\sqrt 2$ ile $y/\sqrt 2$ arasında $q \ne 0$ rasyonel sayısı vardır ve $q \sqrt 2$, $(x, y)$ içinde bir irrasyonel sayıdır. Evet: $x < y$ için $2^{-k} < y - x$ olacak şekilde $k$ seçin; bir $m/2^k$ katı $(x, y)$ içinde yer alır.
+1. Evet: $x < y$ için $x/\sqrt 2$ ile $y/\sqrt 2$ arasında bir $q \ne 0$ rasyonel sayısı vardır ve $q \sqrt 2$, $(x, y)$ içinde bir irrasyonel sayıdır. Evet: $x < y$ için $2^{-k} < y - x$ olacak şekilde $k$ seçin; bir $m/2^k$ katı $(x, y)$ içinde yer alır.
 2. $x \in \ell^1$ için $(x_1, \dots, x_N, 0, \dots)$ kesilmiş dizisinin $x$'e $d_1$ uzaklığı $\sum_{k > N} |x_k|$'dir ve bu 0'a yakınsar. $\ell^\infty$ içinde $(1, 1, 1, \dots)$ dizisi, sonlu sayıda sıfırdan farklı terimi olan her diziye en az 1 uzaklıktadır.
-3. Hayır. $n$ tam sayısı için $\tfrac12 - n = \tfrac{1 - 2n}{2}$ olur ve $1 - 2n$ tek olduğundan $|\tfrac12 - n|_2 = 2$ olur. $B(\tfrac12, 1)$ yuvarı hiçbir tam sayı içermez.
+3. Hayır. $n$ tam sayısı için $\tfrac12 - n = \tfrac{1 - 2n}{2}$ olur ve $1 - 2n$ tek sayı olduğundan $|\tfrac12 - n|_2 = 2$ olur. $B(\tfrac12, 1)$ yuvarı hiçbir tam sayı içermez.
 :::
 
 ::: answer chk:mtop-equivalent

@@ -89,7 +89,7 @@ Bu olguları Mathlib ile Lean 4 içinde ifade edin ve her birini kütüphanenin 
 :::
 
 ::: exercise exr:nsp-absolute-series {level=3}
-@thm:nsp-absolute-series içindeki teoremin karşıtını ispatlayın. $V$, her mutlak yakınsak serinin yakınsadığı bir normlu uzay olsun ve $(x_n)$, $V$ içinde bir Cauchy dizisi olsun.
+@thm:nsp-absolute-series içindeki karşıt önermeyi ispatlayın. $V$, her mutlak yakınsak serinin yakınsadığı bir normlu uzay olsun ve $(x_n)$, $V$ içinde bir Cauchy dizisi olsun.
 
 1. Her $m \ge n_j$ için $\lVert x_m - x_{n_j} \rVert < 2^{-j}$ olacak biçimde $n_1 < n_2 < \dots$ seçin.
 2. $\sum_j (x_{n_{j+1}} - x_{n_j})$ serisinin mutlak yakınsadığını gösterin ve $(x_{n_j})$ alt dizisinin yakınsadığını çıkarın.
@@ -129,10 +129,10 @@ Bir $V \to \mathbb{R}$ sınırlı doğrusal dönüşümüne sınırlı doğrusal
 Bir norm, $x \ne 0$ için $\langle x, x \rangle > 0$ olan simetrik bir çift doğrusal form $\langle \cdot, \cdot \rangle$ ile $\lVert x \rVert^2 = \langle x, x \rangle$ sağlanıyorsa bir iç çarpımdan gelir. Jordan ve von Neumann 1935'te bunun ancak ve ancak norm şu paralelkenar yasasını sağlıyorsa geçerli olduğunu ispatladı:
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 . $$
 
-1. Bir iç çarpımdan gelen bir normun bu kuralı sağladığını gösterin.
-2. $\ell^1$, $\ell^\infty$ ve $C[0, 1]$ normlarının bu kuralı sağlamadığını gösterin. $e_1$ ve $e_2$ vektörlerini ve destekleri ayrık iki fonksiyonu deneyin.
-3. Kural geçerli olsun ve $\langle x, y \rangle = \tfrac14 \big( \lVert x + y \rVert^2 - \lVert x - y \rVert^2 \big)$ alın. $\langle x, x \rangle = \lVert x \rVert^2$ olduğunu ve formun simetrik olduğunu gösterin.
-4. Kuralı $(x + y, z)$ ve $(x - y, z)$ çiftlerine uygulayın, taraf tarafa çıkarın ve $\langle x + z, y \rangle + \langle x - z, y \rangle = 2 \langle x, y \rangle$ olduğunu gösterin. $\langle x + x', y \rangle = \langle x, y \rangle + \langle x', y \rangle$ sonucunu çıkarın.
+1. Bir iç çarpımdan gelen bir normun bu yasayı sağladığını gösterin.
+2. $\ell^1$, $\ell^\infty$ ve $C[0, 1]$ normlarının bu yasayı sağlamadığını gösterin. $e_1$ ve $e_2$ vektörlerini ve destekleri ayrık iki fonksiyonu deneyin.
+3. Yasa geçerli olsun ve $\langle x, y \rangle = \tfrac14 \big( \lVert x + y \rVert^2 - \lVert x - y \rVert^2 \big)$ alın. $\langle x, x \rangle = \lVert x \rVert^2$ olduğunu ve formun simetrik olduğunu gösterin.
+4. Yasayı $(x + y, z)$ ve $(x - y, z)$ çiftlerine uygulayın, taraf tarafa çıkarın ve $\langle x + z, y \rangle + \langle x - z, y \rangle = 2 \langle x, y \rangle$ olduğunu gösterin. $\langle x + x', y \rangle = \langle x, y \rangle + \langle x', y \rangle$ sonucunu çıkarın.
 5. $\langle c x, y \rangle = c \langle x, y \rangle$ eşitliğini önce tam sayı $c$ için, sonra rasyonel $c$ için, sonra süreklilikle gerçek $c$ için çıkarın.
 :::
 

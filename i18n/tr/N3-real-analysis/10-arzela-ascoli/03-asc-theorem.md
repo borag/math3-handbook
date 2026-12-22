@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım $C(K)$ uzayının kompakt kümelerini bulur. Kompakt bir küme kapalıdır, bu yüzden doğal fonksiyon kümelerinin çoğu yalnızca kapalı olmadıkları için kompakt değildir. Aşağıdaki terim bu kümeleri kapsar.
+Bu kısım $C(K)$ uzayının kompakt kümelerini bulur. Kompakt bir küme kapalıdır, bu yüzden birçok doğal fonksiyon kümesi yalnızca kapalı olmadığı için kompakt değildir. Aşağıdaki terim bu kümeleri kapsar.
 
 ::: definition def:asc-relatively-compact (Göreli kompakt küme)
 Bir $X$ metrik uzayının $A$ alt kümesinin kapanışı $\overline{A}$ kompaktsa, $A$ kümesine $X$ içinde **göreli kompakt** (relatively compact) denir.
@@ -59,7 +59,7 @@ $(f_n)$, $C(K)$ içinde eş sürekli bir dizi olsun ve yoğun bir $D \subseteq K
 :::
 
 ::: proof
-$\varepsilon > 0$ olsun. @thm:asc-uniform-equicontinuity gereğince dizi düzgün eş süreklidir, bu yüzden $d(x, x') < \delta$ olduğunda her $n$ için $|f_n(x) - f_n(x')| < \varepsilon/3$ olacak şekilde bir $\delta > 0$ vardır. $D$ yoğun olduğundan, $d \in D$ için $B(d, \delta)$ açık yuvarları $K$ kümesini örter ve kompaktlık gereğince bunların sonlu tanesi de örter; bunların merkezleri $d_1, \dots, d_m$ olsun. Tüm $n, k \ge N$ ve tüm $i \le m$ için $|f_n(d_i) - f_k(d_i)| < \varepsilon/3$ olacak şekilde $N$ seçin. $x \in K$ olsun ve $d(x, d_i) < \delta$ olan bir $i$ alın. $n, k \ge N$ için
+$\varepsilon > 0$ olsun. @thm:asc-uniform-equicontinuity gereğince dizi düzgün eş süreklidir, bu yüzden $d(x, x') < \delta$ olduğunda her $n$ için $|f_n(x) - f_n(x')| < \varepsilon/3$ olacak şekilde bir $\delta > 0$ vardır. $D$ yoğun olduğundan, $d \in D$ için $B(d, \delta)$ açık yuvarları $K$ kümesini örter ve kompaktlık gereğince bunlardan sonlu sayıda tanesi de örter; bunların merkezleri $d_1, \dots, d_m$ olsun. Tüm $n, k \ge N$ ve tüm $i \le m$ için $|f_n(d_i) - f_k(d_i)| < \varepsilon/3$ olacak şekilde $N$ seçin. $x \in K$ olsun ve $d(x, d_i) < \delta$ olan bir $i$ alın. $n, k \ge N$ için
 $$ |f_n(x) - f_k(x)| \le |f_n(x) - f_n(d_i)| + |f_n(d_i) - f_k(d_i)| + |f_k(d_i) - f_k(x)| < \varepsilon . $$ {#eq:asc-three-steps}
 Yani $(f_n)$, $C(K)$ içinde bir Cauchy dizisidir. Bu uzay tamdır (@thm:nsp-ck-banach), bu yüzden dizi bu uzayda yakınsar.
 :::

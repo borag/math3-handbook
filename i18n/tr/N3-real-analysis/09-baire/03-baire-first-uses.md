@@ -69,7 +69,7 @@ Tersine, $x \in \bigcap_n G_n$ ve $\varepsilon > 0$ olsun. $\tfrac1n < \varepsil
 3. Thomae fonksiyonu $T$, en sade biçimde yazılmış bir $p/q$ rasyonel sayısında $1/q$, irrasyonel noktalarda $0$ değerini alır. Her irrasyonel noktada sürekli, her rasyonel noktada süreksizdir (@prop:cont-thomae). Böylece süreklilik noktaları, irrasyonel sayıların oluşturduğu $G_\delta$ kümesidir.
 :::
 
-@fig:baire-thomae içindeki resim, Thomae fonksiyonunun bir $x$ irrasyonel noktasında neden sürekli olduğunu gösterir. Grafiğin $[0, 1]$ üzerindeki noktalarından yalnızca sonlu tanesi $y = \tfrac18$ doğrusunun üstündedir. Bu yüzden $x$ çevresindeki bir aralık bu noktaların birinci koordinatlarının hiçbirini içermez ve o aralıkta $0 \le T < \tfrac18$ olur. $\tfrac18$ yerine her $\varepsilon$ için aynısı geçerlidir.
+@fig:baire-thomae içindeki resim, Thomae fonksiyonunun bir $x$ irrasyonel noktasında neden sürekli olduğunu gösterir. Grafiğin $[0, 1]$ üzerindeki noktalarından yalnızca sonlu sayıda tanesi $y = \tfrac18$ doğrusunun üstündedir. Bu yüzden $x$ çevresindeki bir aralık bu noktaların birinci koordinatlarının hiçbirini içermez ve o aralıkta $0 \le T < \tfrac18$ olur. $\tfrac18$ yerine her $\varepsilon$ için aynısı geçerlidir.
 
 ::: figure fig:baire-thomae {fig=n3-baire-thomae width=0.6}
 Thomae fonksiyonu $[0, 1]$ üzerinde: $q \le 30$ olan en sade biçimli kesirler için $(p/q, 1/q)$ noktaları. Kesikli $y = \tfrac18$ doğrusunun üstünde yalnızca $q \le 7$ olan $19$ nokta bulunur, bu yüzden her irrasyonel noktanın yakınında fonksiyon $\tfrac18$'in altındadır.

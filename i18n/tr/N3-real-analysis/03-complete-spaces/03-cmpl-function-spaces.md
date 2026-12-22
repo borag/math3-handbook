@@ -29,7 +29,7 @@ $m \to \infty$ olsun. Sol taraf $|f_n(x) - f(x)|$ değerine yakınsar, dolayıs�
 $[0, 2\pi]$ üzerinde $f_n(x) = \sum_{k=1}^n \sin(kx)/k^2$ kısmi toplamları, düzgün uzaklık için bir Cauchy dizisi oluşturur. $f_3$ etrafında yarı genişliği $\varepsilon = \tfrac13$ olan bant gölgelenmiştir. Sonraki toplamlar $f_6$ ve $f_{40}$ bunun içinde kalır, limit de öyle, çünkü $\sum_{k > 3} 1/k^2 < \tfrac13$.
 :::
 
-Bölüm 1'deki iki uzay özel durumlardır. Sınırlı dizilerin $\ell^\infty$ uzayı $B(\mathbb{N})$'dir, dolayısıyla tamdır. Düzgün uzaklıkla sürekli fonksiyonların $C[a, b]$ uzayı, $B([a, b])$ uzayının bir alt kümesidir, çünkü $[a, b]$ üzerinde sürekli bir fonksiyon sınırlıdır.
+Bölüm 1'deki iki uzay özel durumlardır. Sınırlı dizilerin $\ell^\infty$ uzayı $B(\mathbb{N})$'dir, dolayısıyla tamdır. Sürekli fonksiyonların düzgün uzaklıkla donatılmış $C[a, b]$ uzayı, $B([a, b])$ uzayının bir alt kümesidir, çünkü $[a, b]$ üzerinde sürekli bir fonksiyon sınırlıdır.
 
 ::: corollary cor:cmpl-continuous-functions ($C[a, b]$ uzayı tamdır)
 Düzgün uzaklık $d_\infty$ ile $C[a, b]$ uzayı tamdır.
@@ -78,10 +78,10 @@ Sürekli bir $f$ için $f_n \to f$ olduğunu varsayalım. Şu olguyu iki kez kul
 :::
 
 ::: figure fig:cmpl-tent-l1 {fig=n3-cmpl-tent-l1 width=0.5}
-@prop:cmpl-l1-incomplete içindeki $f_2$, $f_4$ ve $f_{16}$ rampaları. $x = \tfrac12$'ye kadar $0$'dırlar, sonra giderek daha hızlı $1$'e yükselirler. Bunlardan ikisi arasındaki alan ince bir üçgendir, bu yüzden $L^1$ uzaklığı için bir Cauchy dizisi oluştururlar. Alan bakımından, sürekli olmayan kesikli çizgili basamağa yaklaşırlar.
+@prop:cmpl-l1-incomplete içindeki $f_2$, $f_4$ ve $f_{16}$ rampaları. $x = \tfrac12$'ye kadar $0$'dırlar, sonra giderek daha hızlı $1$'e yükselirler. Bunlardan herhangi ikisi arasındaki alan ince bir üçgendir, bu yüzden $L^1$ uzaklığı için bir Cauchy dizisi oluştururlar. Alan bakımından, sürekli olmayan kesikli çizgili basamağa yaklaşırlar.
 :::
 
-Aynı rampalar düzgün uzaklık için bir Cauchy dizisi değildir, çünkü her $n$ için $d_\infty(f_n, f_{2n}) = \tfrac12$ olur. Yani $C[0, 1]$ üzerindeki iki metrik, arctan metriği ile $\mathbb{R}$ üzerindeki olağan metrik gibi, Cauchy dizileri bakımından farklıdır. Basamak fonksiyonu $C[0, 1]$ dışındadır ve $d_1$ için Cauchy dizilerinin birçok başka limiti de öyledir. Bölüm 13, bu dizilerin limitlerinin bulunduğu integrallenebilir fonksiyonlardan oluşan bir uzay kurar; bu, $L^1$ uzayının ilk biçimidir.
+Aynı rampalar düzgün uzaklık için bir Cauchy dizisi değildir, çünkü her $n$ için $d_\infty(f_n, f_{2n}) = \tfrac12$ olur. Yani $C[0, 1]$ üzerindeki iki metrik, $\mathbb{R}$ üzerindeki arctan metriği ile olağan metrik gibi, Cauchy dizileri bakımından farklıdır. Basamak fonksiyonu $C[0, 1]$ dışındadır ve $d_1$ için Cauchy dizilerinin birçok başka limiti de öyledir. Bölüm 13, bu dizilerin limitlerinin bulunduğu integrallenebilir fonksiyonlardan oluşan bir uzay kurar; bu, $L^1$ uzayının ilk biçimidir.
 
 ::: check chk:cmpl-function-spaces
 1. $x^{(n)} = (1, \tfrac12, \dots, \tfrac1n, 0, 0, \dots)$ olsun. $(x^{(n)})$, $\ell^2$ uzayının bir Cauchy dizisi midir? Limitini bulun.

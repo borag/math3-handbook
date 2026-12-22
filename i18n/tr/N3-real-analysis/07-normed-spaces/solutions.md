@@ -81,7 +81,7 @@ Yani $\lVert T \rVert$, her $\varepsilon > 0$ için sınırdan $\varepsilon (b -
 
 ::: solution exr:nsp-dini-fails
 1. $K$ kompakt değil: $[0, 1)$ üzerinde $x^n$, sürekli $0$ limitine azalarak yakınsar ve sup değeri $1$'dir.
-2. $f_n$ sürekli değil: $[0, 1]$ üzerinde $f_n$, $(0, 1/n)$ aralığında $1$, başka yerde $0$ olsun. Dizi $0$'a azalır ve her $f_n$'nin sup değeri $1$'dir.
+2. $f_n$ sürekli değil: $[0, 1]$ üzerinde $f_n$, $(0, 1/n)$ aralığında $1$, başka yerde $0$ olsun. Dizi azalarak $0$'a yakınsar ve her $f_n$'nin sup değeri $1$'dir.
 3. Monoton değil: $[0, 1]$ üzerinde $f_n$, $[0, 2/n]$ üzerinde yüksekliği $1$ olan ve tepesi $1/n$ noktasında bulunan çadır fonksiyonu olsun. O zaman $f_n(0) = 0$ ve $n > 2/x$ için $f_n(x) = 0$. Yani $f_n \to 0$ noktasal olarak ve her $f_n$'nin sup değeri $1$'dir.
 4. Limit sürekli değil: $[0, 1]$ üzerinde $x^n$ azalır ve limiti $1$ noktasında sıçrar. Düzgün bir limit, @thm:nsp-uniform-limit gereğince sürekli olurdu.
 :::
@@ -101,7 +101,7 @@ Yani $\lVert T \rVert$, her $\varepsilon > 0$ için sınırdan $\varepsilon (b -
 ::: solution exr:nsp-volterra
 1. Tümevarımla: $|V^0 f| \le \lVert f \rVert_\infty$ ve $|V^k f(t)| \le \lVert f \rVert_\infty t^k/k!$ ise $|V^{k+1} f(x)| \le \int_0^x \lVert f \rVert_\infty t^k/k! \, dt = \lVert f \rVert_\infty x^{k+1}/(k + 1)!$. $x \in [0, 1]$ üzerinden sup alın.
 2. $1$ sabiti $V1 = x$ verir, dolayısıyla $\lVert V \rVert = 1$ ve $\lVert \lambda V \rVert = |\lambda|$. Yine de $\sum_k \lVert \lambda^k V^k \rVert \le \sum_k |\lambda|^k/k! = e^{|\lambda|}$. $L(C[0, 1])$ uzayı @thm:nsp-bounded-continuous gereğince tamdır, dolayısıyla seri @thm:nsp-absolute-series gereğince yakınsar.
-3. $S_n = \sum_{k \le n} \lambda^k V^k$ olsun. O zaman $(I - \lambda V) S_n = S_n (I - \lambda V) = I - \lambda^{n+1} V^{n+1}$ ve $\lVert \lambda^{n+1} V^{n+1} \rVert \le |\lambda|^{n+1}/(n + 1)! \to 0$. Sabit bir sınırlı dönüşümle bileşke, $\lVert ST \rVert \le \lVert S \rVert \, \lVert T \rVert$ sınırı gereğince $L(C[0, 1])$ üzerinde süreklidir. Yani $(I - \lambda V) S = S (I - \lambda V) = I$. $f - \lambda V f = g$ ise $f = S(I - \lambda V) f = Sg$. Tersine $(I - \lambda V) S g = g$.
+3. $S_n = \sum_{k \le n} \lambda^k V^k$ olsun. O zaman $(I - \lambda V) S_n = S_n (I - \lambda V) = I - \lambda^{n+1} V^{n+1}$ ve $\lVert \lambda^{n+1} V^{n+1} \rVert \le |\lambda|^{n+1}/(n + 1)! \to 0$. Sabit bir sınırlı dönüşümle bileşke, $\lVert ST \rVert \le \lVert S \rVert \, \lVert T \rVert$ sınırı gereğince $L(C[0, 1])$ üzerinde süreklidir. Yani $(I - \lambda V) S = S (I - \lambda V) = I$. $f - \lambda V f = g$ ise $f = S(I - \lambda V) f = Sg$. Tersine, $(I - \lambda V) S g = g$.
 4. Burada $V^k 1 = x^k/k!$, dolayısıyla $f = \sum_k \lambda^k x^k/k! = e^{\lambda x}$. Kontrol: $e^{\lambda x} - \lambda \int_0^x e^{\lambda t} \, dt = 1$.
 :::
 
@@ -165,9 +165,9 @@ example [CompleteSpace E] (x : ℕ → E) (h : Summable fun k => ‖x k‖) : Su
 
 ::: solution exr:nsp-parallelogram
 1. $\langle x \pm y, x \pm y \rangle$ ifadesini açın ve iki sonucu toplayın.
-2. $\ell^1$ içinde $\lVert e_1 + e_2 \rVert^2 + \lVert e_1 - e_2 \rVert^2 = 8$ ve $2 \lVert e_1 \rVert^2 + 2 \lVert e_2 \rVert^2 = 4$. $\ell^\infty$ içinde sol taraf $2$, sağ taraf $4$'tür. $C[0, 1]$ içinde, sup normu $1$ olan ve $f$, $[\tfrac12, 1]$ üzerinde $0$, $g$ ise $[0, \tfrac12]$ üzerinde $0$ olan $f$ ve $g$ alın. O zaman $\lVert f \pm g \rVert_\infty = 1$ ve iki taraf $2$ ve $4$'tür.
+2. $\ell^1$ içinde $\lVert e_1 + e_2 \rVert^2 + \lVert e_1 - e_2 \rVert^2 = 8$ ve $2 \lVert e_1 \rVert^2 + 2 \lVert e_2 \rVert^2 = 4$. $\ell^\infty$ içinde sol taraf $2$, sağ taraf $4$'tür. $C[0, 1]$ içinde, sup normları $1$ olan $f$ ve $g$ alın; $f$, $[\tfrac12, 1]$ üzerinde $0$, $g$ ise $[0, \tfrac12]$ üzerinde $0$ olsun. O zaman $\lVert f \pm g \rVert_\infty = 1$ ve iki taraf $2$ ve $4$'tür.
 3. Form $\tfrac14 \lVert 2x \rVert^2 = \lVert x \rVert^2$ verir. $\lVert x - y \rVert = \lVert y - x \rVert$ olduğundan simetriktir.
-4. $(x + y, z)$ için kural $\lVert x + z + y \rVert^2 + \lVert x - z + y \rVert^2 = 2 \lVert x + y \rVert^2 + 2 \lVert z \rVert^2$ verir. $(x - y, z)$ için kural, $y$ yerine $-y$ ile aynısını verir. İkinci denklemi birinciden çıkarın. Sol taraf $4 \langle x + z, y \rangle + 4 \langle x - z, y \rangle$ olur, sağ taraf $8 \langle x, y \rangle$ olur. $z = x$ ile $\langle 2x, y \rangle = 2 \langle x, y \rangle$ elde edilir, çünkü $\langle 0, y \rangle = 0$. Şimdi $u = x + z$ ve $u' = x - z$ koyun. O zaman $\langle u, y \rangle + \langle u', y \rangle = 2 \langle (u + u')/2, y \rangle = \langle u + u', y \rangle$.
+4. $(x + y, z)$ için yasa $\lVert x + z + y \rVert^2 + \lVert x - z + y \rVert^2 = 2 \lVert x + y \rVert^2 + 2 \lVert z \rVert^2$ verir. $(x - y, z)$ için yasa, $y$ yerine $-y$ ile aynısını verir. İkinci denklemi birinciden çıkarın. Sol taraf $4 \langle x + z, y \rangle + 4 \langle x - z, y \rangle$ olur, sağ taraf $8 \langle x, y \rangle$ olur. $z = x$ ile $\langle 2x, y \rangle = 2 \langle x, y \rangle$ elde edilir, çünkü $\langle 0, y \rangle = 0$. Şimdi $u = x + z$ ve $u' = x - z$ koyun. O zaman $\langle u, y \rangle + \langle u', y \rangle = 2 \langle (u + u')/2, y \rangle = \langle u + u', y \rangle$.
 5. Toplamsallık, pozitif tam sayılar için iddiayı verir ve tanım gereğince $\langle -x, y \rangle = -\langle x, y \rangle$. $c = p/q$ için $q \langle c x, y \rangle = \langle p x, y \rangle = p \langle x, y \rangle$. $\langle cx, y \rangle = c \langle x, y \rangle$ eşitliğinin iki tarafı da $c$'ye göre süreklidir, çünkü norm süreklidir. Rasyonel sayılar $\mathbb{R}$ içinde yoğundur, dolayısıyla iddia gerçek $c$ için de geçerlidir.
 :::
 

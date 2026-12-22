@@ -52,7 +52,7 @@ Bir özelliğe sahip bir uzaya homeomorf her metrik uzay da o özelliğe sahipse
 ::: lean def:mcont-topological-property
 :::
 
-Sınırlı olmak ve tam olmak, @ex:mcont-line-homeomorphism gereğince topolojik özellik değildir. Tümüyle sınırlı olmak da değildir, çünkü $(-1, 1)$ tümüyle sınırlıdır ve $\mathbb{R}$ değildir. Sonraki önerme topolojik olan özellikleri sıralar.
+Sınırlı olmak ve tam olmak, @ex:mcont-line-homeomorphism gereğince topolojik özellik değildir. Tümüyle sınırlı olmak da değildir, çünkü $(-1, 1)$ tümüyle sınırlıdır ve $\mathbb{R}$ değildir. Sonraki önerme topolojik olan özellikleri listeler.
 
 ::: proposition prop:mcont-topological (Homeomorfizmaların koruduğu özellikler)
 $f \colon X \to Y$ bir homeomorfizma olsun. O zaman:

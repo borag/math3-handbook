@@ -45,7 +45,7 @@ $Y$, $X$ içinde açıksa $Y$'nin bir alt kümesi ancak ve ancak $X$ içinde aç
 ::: check chk:mtop-subspaces
 1. $(0, 1]$, $Y = [-1, 1]$ içinde açık mıdır? $Y = [0, 1]$ içinde açık mıdır? $Y = (0, 2)$ içinde kapalı mıdır?
 2. $\mathbb{R}$'nin $\{ 1/n : n \ge 1 \}$ alt uzayında tek noktalı her kümenin açık olduğunu ve $\{0\} \cup \{ 1/n : n \ge 1 \}$ içinde $\{0\}$ kümesinin açık olmadığını gösterin.
-3. Düzlemin $\{ x \in \mathbb{R}^2 : x_2 = 0 \}$ alt uzayında açık kümeleri tanımlayın.
+3. Düzlemin $\{ x \in \mathbb{R}^2 : x_2 = 0 \}$ alt uzayında açık kümeleri betimleyin.
 :::
 
 ## R^n'den metrik uzaylara {#sec:mtop-link-n2 link=N2}

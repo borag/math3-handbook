@@ -30,10 +30,10 @@ $d(x_{n_k}, x) < r/2$ ve $1/n_k < r/2$ olacak biçimde $k$ seçin. $y \in B(x_{n
 ::: lean thm:cpt-lebesgue-number
 :::
 
-@fig:cpt-lebesgue-number, bir dikdörtgenin örtüsünün bir Lebesgue sayısını gösterir. Resmi çizen program, $K$'nin ince bir ızgarasındaki her $x$ noktası için $\max_i (r_i - |x - c_i|)$ sayısını hesaplar. Burada $U_i$, $c_i$ merkezli ve $r_i$ yarıçaplı dairedir. $x$ çevresindeki bu yarıçaplı yuvar, en uygun dairenin içinde kalır. Bu sayıların $K$ üzerindeki en küçüğü en büyük Lebesgue sayısıdır ve yaklaşık $0.14$'tür.
+@fig:cpt-lebesgue-number, bir dikdörtgenin örtüsünün bir Lebesgue sayısını gösterir. Resmi çizen program, $K$'nin ince bir ızgarasındaki her $x$ noktası için $\max_i (r_i - |x - c_i|)$ sayısını hesaplar. Burada $U_i$, $c_i$ merkezli ve $r_i$ yarıçaplı disktir. $x$ çevresindeki bu yarıçaplı yuvar, en uygun diskin içinde kalır. Bu sayıların $K$ üzerindeki en küçüğü en büyük Lebesgue sayısıdır ve yaklaşık $0.14$'tür.
 
 ::: figure fig:cpt-lebesgue-number {fig=n3-cpt-lebesgue-number width=0.75}
-Dört açık daire $U_1, \dots, U_4$ ile örtülmüş bir $K$ dikdörtgeni. Bu örtünün en büyük Lebesgue sayısı $\delta$, bir noktanın onu en iyi içeren dairenin içindeki derinliğinin $K$ üzerindeki en küçük değeridir. Küçük çember, bu derinliğin en az olduğu $x$ noktası çevresindeki $B(x, \delta)$ yuvarıdır. Bu yuvar, renkli çizilen $U_2$'nin içinde kalır ve sınırına değer.
+Dört açık disk $U_1, \dots, U_4$ ile örtülmüş bir $K$ dikdörtgeni. Bu örtünün en büyük Lebesgue sayısı $\delta$, bir noktanın onu en iyi içeren diskin içindeki derinliğinin $K$ üzerindeki en küçük değeridir. Küçük çember, bu derinliğin en az olduğu $x$ noktası çevresindeki $B(x, \delta)$ yuvarıdır. Bu yuvar, renkli çizilen $U_2$'nin içinde kalır ve sınırına değer.
 :::
 
 ## Ana teorem
@@ -53,7 +53,7 @@ Bir $X$ metrik uzayının $K$ alt kümesi için aşağıdakiler denktir.
 
 *(3)'ten (2) çıkar.* $(x_n)$, $K$'de bir dizi olsun. Yarıçapı $1$ olan sonlu sayıda yuvar $K$'yi örter. Bunlardan biri olan $B_1$, sonsuz bir $N_1$ indis kümesindeki her $n$ için $x_n$'yi içerir. Yarıçapı $\tfrac12$ olan sonlu sayıda yuvar $K$'yi örter. Bunlardan biri olan $B_2$, sonsuz bir $N_2 \subseteq N_1$ kümesindeki her $n$ için $x_n$'yi içerir. Böyle sürdürerek, $n \in N_k$ için $x_n \in B_k$ olacak biçimde, yarıçapı $1/k$ olan $B_k$ yuvarları ve $N_1 \supseteq N_2 \supseteq \cdots$ sonsuz kümeleri buluruz. $n_k \in N_k$ olacak biçimde $n_1 < n_2 < \cdots$ seçin. $j, k \ge m$ için $n_j$ ve $n_k$ ikisi de $N_m$'dedir, yani $x_{n_j}$ ve $x_{n_k}$ noktaları $B_m$'dedir ve $d(x_{n_j}, x_{n_k}) < 2/m$ olur. Böylece $(x_{n_k})$, $K$'de bir Cauchy dizisidir ve $K$ tam olduğu için $K$'de yakınsar.
 
-*(2)'den (1) çıkar.* $\mathcal{U}$, $K$'nin bir açık örtüsü olsun. @thm:cpt-lebesgue-number gereğince örtünün bir $\delta$ Lebesgue sayısı vardır. İspatın daha önce ispatlanan kısmı ve @prop:cpt-net-inside gereğince, $K$'nin noktalarından oluşan sonlu bir $\{ s_1, \dots, s_m \}$ $\delta$-ağı vardır. Her $B(s_j, \delta)$ yuvarı, $\mathcal{U}$'nun bir $U_j$ üyesinin içinde kalır. Yuvarlar $K$'yi örttüğü için $U_1, \dots, U_m$ de örter.
+*(2)'den (1) çıkar.* $\mathcal{U}$, $K$'nin bir açık örtüsü olsun. @thm:cpt-lebesgue-number gereğince örtünün bir $\delta$ Lebesgue sayısı vardır. Şimdiye kadar ispatladıklarımız ve @prop:cpt-net-inside gereğince, $K$'nin noktalarından oluşan sonlu bir $\{ s_1, \dots, s_m \}$ $\delta$-ağı vardır. Her $B(s_j, \delta)$ yuvarı, $\mathcal{U}$'nun bir $U_j$ üyesinin içinde kalır. Yuvarlar $K$'yi örttüğü için $U_1, \dots, U_m$ de örter.
 :::
 
 ::: lean thm:cpt-sequential-equivalence
@@ -61,7 +61,7 @@ Bir $X$ metrik uzayının $K$ alt kümesi için aşağıdakiler denktir.
 
 (3)'ten (2)'nin çıktığının ispatı, N1'deki ikiye bölme yönteminin yeni bir biçimidir. Orada bir aralık yarıya bölünüyor ve sonsuz sayıda terim içeren yarısı tutuluyordu. Burada sonsuz sayıda terim içeren, yarıçapı $1/k$ olan bir yuvar tutulur. $\mathbb{R}$'nin tamlığının yerini $K$'nin tamlığı alır.
 
-Tam bir $X$ uzayında bir alt küme, @thm:cmpl-closed-subspace gereğince ancak ve ancak kapalıysa tamdır. Bu, çoğu zaman denetlemesi en kolay olan bir teorem biçimi verir.
+Tam bir $X$ uzayında bir alt küme, @thm:cmpl-closed-subspace gereğince ancak ve ancak kapalıysa tamdır. Bu, teoremin çoğu zaman kontrol edilmesi en kolay olan bir biçimini verir.
 
 ::: corollary cor:cpt-closed-totally-bounded (Tam bir uzayın kompakt kümeleri)
 Tam bir metrik uzayda bir küme, ancak ve ancak kapalı ve tümüyle sınırlıysa kompakttır.
@@ -89,7 +89,7 @@ Teoreme göre $K$ tümüyle sınırlıdır. @prop:cpt-net-inside gereğince, her
 
 Demek ki ayrılabilir olmayan bir uzay, örneğin @thm:mtop-linf-not-separable gereğince $\ell^\infty$, kompakt değildir. İkinci sonuç, Cantor kesişim teoreminin çaplara gerek duymayan bir biçimidir ve @sec:cpt-products kısmında ispatlanır.
 
-Üçüncü sonuç uzaklıklarla ilgilidir. Kompakt bir $K$ kümesinde aralarındaki uzaklık $\operatorname{diam} K$ olan iki nokta vardır. $d(x_n, y_n) \to \operatorname{diam} K$ olacak biçimde $x_n, y_n \in K$ seçin; $K$ sınırlı olduğundan $\operatorname{diam} K$ sonludur. $x_n \to x$ olan bir alt diziye, sonra $y_n \to y$ olan bir alt alt diziye geçin. Üçgen eşitsizliğine göre $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$ olur, dolayısıyla $d(x, y) = \operatorname{diam} K$ bulunur. Aynı biçimde, kompakt bir $K$ kümesi ve bir $p$ noktası için $K$'de $p$'ye en yakın bir nokta vardır. Bölüm 5, bu iki olguyu kompakt kümeler üzerindeki sürekli fonksiyonlarla ilgili bir teoremden çıkarır.
+Üçüncü sonuç uzaklıklarla ilgilidir. Kompakt bir $K$ kümesinde aralarındaki uzaklık $\operatorname{diam} K$ olan iki nokta vardır. $d(x_n, y_n) \to \operatorname{diam} K$ olacak biçimde $x_n, y_n \in K$ seçin; $K$ sınırlı olduğundan $\operatorname{diam} K$ sonludur. $x_n \to x$ olan bir alt diziye, sonra bunun $y_n \to y$ olan bir alt dizisine geçin. Üçgen eşitsizliğine göre $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$ olur, dolayısıyla $d(x, y) = \operatorname{diam} K$ bulunur. Aynı biçimde, kompakt bir $K$ kümesi ve bir $p$ noktası için $K$'de $p$'ye en yakın bir nokta vardır. Bölüm 5, bu iki olguyu kompakt kümeler üzerindeki sürekli fonksiyonlarla ilgili bir teoremden çıkarır.
 
 ::: check chk:cpt-equivalence
 1. $\mathbb{R}$'de $x_n = n$ dizisi için, (1)'den (2)'nin çıktığının ispatındaki hangi adım bozulur? İspatın kurduğu açık örtüyü bulun.

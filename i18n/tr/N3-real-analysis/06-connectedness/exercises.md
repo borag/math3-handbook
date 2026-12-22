@@ -10,7 +10,7 @@ reviewed_by: ""
 $\mathbb{R}^2$'nin bu alt kümelerinden hangileri bağlantılıdır? Bağlantılı olmayan her küme için bir ayrışım verin, bağlantılı olan her küme için bir gerekçe gösterin.
 
 1. $\{ (x, y) : x^2 - y^2 = 1 \}$ hiperbolü.
-2. Kapalı birim daire ile $\{ (x, 0) : 1 \le x \le 2 \}$ doğru parçasının birleşimi.
+2. Kapalı birim disk ile $\{ (x, 0) : 1 \le x \le 2 \}$ doğru parçasının birleşimi.
 3. $\{ (x, y) : y = 0 \text{ veya } x \in \mathbb{Q} \}$ kümesi.
 4. $\{ (x, y) : xy \ge 0 \}$ kümesi.
 5. $x$-ekseni çıkarılmış düzlem.
@@ -35,7 +35,7 @@ $A = \{ x \in \mathbb{R}^2 : 1 < \lVert x \rVert < 2 \}$ olsun.
 
 ::: exercise exr:mcon-closure-interior {level=2}
 1. @prop:mcon-closure önermesini ayrışımlarla yeniden ispatlayın. $U$ ve $V$, $B$'yi ayıran açık kümeler olsun. $A$'nın bunlardan birinde, diyelim $U$'da yer aldığını ve $V$'nin bu durumda $\overline{A}$'nın hiçbir noktasını içermediğini gösterin.
-2. $\mathbb{R}^2$ içinde yarıçapı $1$ olan iki kapalı dairenin merkezleri $(-1, 0)$ ve $(1, 0)$ olsun. Birleşimlerinin bağlantılı, içinin ise bağlantılı olmadığını gösterin.
+2. $\mathbb{R}^2$ içinde yarıçapı $1$ olan iki kapalı diskin merkezleri $(-1, 0)$ ve $(1, 0)$ olsun. Birleşimlerinin bağlantılı olduğunu, bu birleşimin içinin ise bağlantılı olmadığını gösterin.
 3. Bağlantılı bir kümenin sınırının bağlantılı olmak zorunda olmadığını gösterin.
 4. $\mathbb{R}$'nin bağlantılı bir alt kümesinin içinin bağlantılı olduğunu gösterin.
 :::
@@ -126,7 +126,7 @@ $K$ kompakt bir metrik uzay olsun.
 :::
 
 ::: exercise exr:mcon-sierpinski {level=4 source=sierpinski1918}
-Sierpiński 1918'de, kompakt ve bağlantılı bir metrik uzayın, sayılabilir çoklukta ayrık ve boş olmayan kapalı kümenin birleşimi olmadığını, bu kümeler en az iki tane olduğu sürece, ispatladı. Bu alıştırmada sonuç $[0, 1]$ için ispatlanır. $[0, 1] = \bigcup_{k \ge 1} F_k$ olsun; $F_k$ kapalı ve ayrık kümeler olsun ve en az ikisi boş olmasın.
+Sierpiński 1918'de, kompakt ve bağlantılı bir metrik uzayın, en az iki tane olmaları koşuluyla, sayılabilir çoklukta ayrık ve boş olmayan kapalı kümenin birleşimi olmadığını ispatladı. Bu alıştırmada sonuç $[0, 1]$ için ispatlanır. $[0, 1] = \bigcup_{k \ge 1} F_k$ olsun; $F_k$ kapalı ve ayrık kümeler olsun ve en az ikisi boş olmasın.
 
 1. Yalnızca sonlu sayıda $F_k$ boş değilse ispatlanacak bir şey olmadığını gösterin.
 2. $a < b$ ailenin farklı kümelerinde yer alsın ve $k \ge 1$ olsun. $[a, b]$ içinde, ailenin farklı kümelerinde yer alan ve $[a', b'] \cap F_k = \emptyset$ olan $a' < b'$ noktaları olduğunu gösterin. $a \notin F_k$ ise ve $F_k$, $[a, b]$ ile kesişiyorsa $c$, $F_k \cap [a, b]$ kümesinin en küçük noktası olsun, $a \in F_i$ olsun ve $a'$, $F_i \cap [a, c]$ kümesinin en büyük noktası olsun. $b'$ noktasını $(a', c)$ içinden seçin.

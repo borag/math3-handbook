@@ -19,7 +19,7 @@ $X$ bir metrik uzay olsun. Kapanışının içi boşsa, yani $\operatorname{int}
 ::: lean def:baire-nowhere-dense
 :::
 
-Ad, $A$'nın hiçbir yuvarda yoğun olmadığını söyler. $A$ bir $B(x, r)$ yuvarında yoğun olsaydı, yuvarın her noktası $\overline{A}$ içinde olurdu ve yuvar $\overline{A}$'nın içinde kalırdı. Sonraki sonuç, tanımın bu bölümün ispatlarında kullanılan biçimini verir.
+Ad, $A$'nın hiçbir yuvarda yoğun olmadığını söyler. $A$ bir $B(x, r)$ yuvarında yoğun olsaydı, yuvarın her noktası $\overline{A}$ içinde olurdu ve yuvarın tamamı $\overline{A}$'nın iç noktalarından oluşurdu. Sonraki sonuç, tanımın bu bölümün ispatlarında kullanılan biçimini verir.
 
 ::: proposition prop:baire-nowhere-dense-balls (Yuvarlarla hiçbir yerde yoğun olmayan kümeler)
 $A$ ve $A'$, $X$ metrik uzayının alt kümeleri olsun.
@@ -42,7 +42,7 @@ Tümevarımla, hiçbir yerde yoğun olmayan kümelerin sonlu bir birleşimi de h
 
 ::: example ex:baire-nowhere-dense (Hiçbir yerde yoğun olmayan kümeler)
 1. $\mathbb{R}$ içinde $\mathbb{Z}$ kümesi kapalıdır ve hiçbir aralık içermez. Yani hiçbir yerde yoğun olmayan bir kümedir. Her sonlu küme için de aynısı geçerlidir.
-2. $\mathbb{R}^2$ içindeki bir doğru kapalıdır ve hiçbir daire içermez, bu yüzden $\mathbb{R}^2$ içinde hiçbir yerde yoğun olmayan bir kümedir. Doğrunun kendisi olan $\mathbb{R}$ içinde ise bütün doğru hiçbir yerde yoğun olmayan bir küme değildir; yani bu kavram uzaya bağlıdır.
+2. $\mathbb{R}^2$ içindeki bir doğru kapalıdır ve hiçbir disk içermez, bu yüzden $\mathbb{R}^2$ içinde hiçbir yerde yoğun olmayan bir kümedir. Doğrunun kendisi olan $\mathbb{R}$ içinde ise bütün doğru hiçbir yerde yoğun olmayan bir küme değildir; yani bu kavram uzaya bağlıdır.
 3. $A = \{ 1/n : n \ge 1 \}$ kümesi $\mathbb{R}$ içinde kapalı değildir ve $\overline{A} = A \cup \{0\}$ olur. Bu kapanış hiçbir aralık içermez, bu yüzden $A$ hiçbir yerde yoğun olmayan bir kümedir.
 4. Cantor kümesi $C$, $\mathbb{R}$ içinde hiçbir yerde yoğun olmayan bir kümedir. Kapalıdır ve @def:cpt-cantor-set içindeki $C_n$ kümesinin içinde kalır; $C_n$, uzunluğu $3^{-n}$ olan $2^n$ aralığın birleşimidir. Böylece $C$, hiçbir $n$ için uzunluğu $3^{-n}$'den büyük bir aralık içermez, yani hiçbir aralık içermez.
 5. $\mathbb{Q}$ kümesinin $\mathbb{R}$ içinde içi boştur, ama $\overline{\mathbb{Q}} = \mathbb{R}$ olduğu için $\mathbb{Q}$ hiçbir yerde yoğun olmayan bir küme değildir. İçin boş olması yetmez: kapanışın içi boş olmalıdır.

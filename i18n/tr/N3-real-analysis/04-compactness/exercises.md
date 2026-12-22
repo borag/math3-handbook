@@ -10,7 +10,7 @@ reviewed_by: ""
 Bu kümelerden hangilerinin olağan metriklerle kompakt olduğuna karar verin.
 
 1. $\mathbb{R}$ içinde: $[0, 1] \cup [2, 3]$, $\mathbb{Q} \cap [0, 1]$, $[0, \infty)$ ve $\{ (-1)^n + 1/n : n \ge 1 \}$.
-2. $\mathbb{R}^2$ içinde: birim çember, $\{ (x, x^2) : |x| \le 1 \}$ yayı, açık birim daire, köşeleri $(0, 0)$, $(1, 0)$ ve $(0, 1)$ olan kapalı üçgen ve $\{ (x, y) : xy \ge 1 \}$ kümesi.
+2. $\mathbb{R}^2$ içinde: birim çember, $\{ (x, x^2) : |x| \le 1 \}$ yayı, açık birim disk, köşeleri $(0, 0)$, $(1, 0)$ ve $(0, 1)$ olan kapalı üçgen ve $\{ (x, y) : xy \ge 1 \}$ kümesi.
 3. 1\. maddedeki kompakt olmayan her küme için, varsa, onu içeren en küçük kompakt kümeyi bulun.
 :::
 
@@ -36,7 +36,7 @@ $X$ bir metrik uzay olsun.
 
 ::: exercise exr:cpt-separable {level=2}
 1. Her tümüyle sınırlı metrik uzayın ayrılabilir olduğunu gösterin.
-2. $\mathbb{R}$ uzayının ayrılabilir ama tümüyle sınırlı olmadığını gösterin.
+2. $\mathbb{R}$ uzayının ayrılabilir olduğunu ama tümüyle sınırlı olmadığını gösterin.
 3. $\ell^\infty$ uzayının kapalı birim yuvarının, ikişer ikişer uzaklığı $1$ olan sayılamaz sayıda nokta içerdiğini gösterin. Bunun tümüyle sınırlı olmadığını, dolayısıyla kompakt olmadığını çıkarın.
 :::
 
@@ -108,7 +108,7 @@ $N(s)$, $C$ Cantor kümesini örten, uzunluğu $s$ olan aralıkların en küçü
 :::
 
 ::: exercise exr:cpt-borel-countable {level=4 source=borel1895}
-Borel örtü teoremi şunu söyler: sayılabilir sayıda $J_1, J_2, \dots$ açık aralığı kapalı ve sınırlı bir $[a, b]$ aralığını örtüyorsa, bunların sonlu sayıdası da onu örter. Bunu @thm:cpt-heine-borel teoremini kullanmadan, $\mathbb{R}$ uzayının tamlığıyla ispatlayın.
+Borel örtü teoremi şunu söyler: sayılabilir sayıda $J_1, J_2, \dots$ açık aralığı kapalı ve sınırlı bir $[a, b]$ aralığını örtüyorsa, bunlardan sonlu sayıda aralık da onu örter. Bunu @thm:cpt-heine-borel teoremini kullanmadan, $\mathbb{R}$ uzayının tamlığıyla ispatlayın.
 
 1. Hiçbir sonlu alt ailenin $[a, b]$ aralığını örtmediğini varsayın ve $K_n = [a, b] \setminus (J_1 \cup \dots \cup J_n)$ olsun. Her $K_n$ kümesinin boş olmayan kapalı bir küme olduğunu ve $K_1 \supseteq K_2 \supseteq \cdots$ olduğunu gösterin.
 2. $m_n$, $K_n$ kümesinin en küçük elemanı olsun. $m_n$'nin var olduğunu, $(m_n)$ dizisinin azalmadığını ve $m$ limitinin her $K_n$ içinde olduğunu gösterin.

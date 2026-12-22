@@ -30,7 +30,7 @@ Bir homeomorfizma ve tersi, bağlantılı kümeleri bağlantılı kümelere göt
 :::
 
 ::: example ex:mcon-opposite-points (Çemberin karşıt noktaları)
-$f$, $S$ çemberi üzerinde sürekli bir gerçek fonksiyon olsun. Örneğin ekvator boyunca ölçülen sıcaklık olabilir. Karşıt iki noktada $f$'nin aynı değeri aldığını gösterelim. $p \in S$ için $g(p) = f(p) - f(-p)$ olsun. O zaman $g$ süreklidir ve $g(-p) = -g(p)$ olur. Bu yüzden $g$, $\ge 0$ olan bir değer ve $\le 0$ olan bir değer alır. $0$ da bu ikisinin arasındadır. @cor:mcon-ivt gereğince $g(p) = 0$ olan bir $p$ vardır. Bu, $f(p) = f(-p)$ demektir.
+$f$, $S$ çemberi üzerinde sürekli bir gerçek fonksiyon olsun. Örneğin ekvator boyunca ölçülen sıcaklık olabilir. $f$'nin aynı değeri aldığı, birbirine karşıt iki nokta bulunduğunu gösterelim. $p \in S$ için $g(p) = f(p) - f(-p)$ olsun. O zaman $g$ süreklidir ve $g(-p) = -g(p)$ olur. Bu yüzden $g$, $\ge 0$ olan bir değer ve $\le 0$ olan bir değer alır. $0$ da bu ikisinin arasındadır. @cor:mcon-ivt gereğince $g(p) = 0$ olan bir $p$ vardır. Bu, $f(p) = f(-p)$ demektir.
 :::
 
 ## Birleşimler
@@ -55,7 +55,7 @@ Bağlantılı iki kümenin birleşimi parçalara ayrılabilir. $[0, 1] \cup [2, 
 Her biri bağlantılı olan bir $A_1$ doğru parçası, bir $A_2$ çemberi ve bir $A_3$ dalgalı eğrisi, ortak bir $p$ noktasından geçiyor. Birleşimleri bağlantılı bir kümedir.
 :::
 
-Birinci madde, $\mathbb{R}^n$ içinde en çok kullandığımız bağlantılı uzayları verir. $0$ noktasından geçen her $\{ t v : t \in \mathbb{R} \}$ doğrusu $\mathbb{R}$'nin görüntüsüdür. Bu yüzden bağlantılı bir kümedir ve hepsi $0$ noktasını içerir. Böylece $\mathbb{R}^n$ bağlantılı bir uzaydır. Aynı biçimde, merkezi $c$ olan $\mathbb{R}^n$ içindeki açık ya da kapalı bir yuvar, $c$ noktasından yuvarın noktalarına giden doğru parçalarının birleşimidir. Böyle her doğru parçası yuvarın içinde kalır, çünkü $c + t (x - c)$ noktasının $c$ noktasına uzaklığı $t \lVert x - c \rVert \le \lVert x - c \rVert$ olur. Bu yüzden $\mathbb{R}^n$ içindeki her yuvar bağlantılı bir kümedir.
+Birinci madde, $\mathbb{R}^n$ içinde en çok kullandığımız bağlantılı uzayları verir. $0$ noktasından geçen her $\{ t v : t \in \mathbb{R} \}$ doğrusu $\mathbb{R}$'nin görüntüsüdür. Bu yüzden bağlantılı bir kümedir ve hepsi $0$ noktasını içerir. Böylece $\mathbb{R}^n$ bağlantılı bir uzaydır. Aynı biçimde, $\mathbb{R}^n$ içinde merkezi $c$ olan açık ya da kapalı bir yuvar, $c$ noktasından yuvarın noktalarına giden doğru parçalarının birleşimidir. Böyle her doğru parçası yuvarın içinde kalır, çünkü $c + t (x - c)$ noktasının $c$ noktasına uzaklığı $t \lVert x - c \rVert \le \lVert x - c \rVert$ olur. Bu yüzden $\mathbb{R}^n$ içindeki her yuvar bağlantılı bir kümedir.
 
 ## Kapanışlar
 
@@ -72,7 +72,7 @@ $g \colon B \to \{ 0, 1 \}$ sürekli bir dönüşüm olsun. $A$ boşsa $B$ de bo
 
 Bağlantılı bir kümeye yığılma noktaları eklemek onu bağlantılı tutar. $(0, 1)$ aralığı bu yolla $(0, 1]$, $[0, 1)$ ve $[0, 1]$ aralıklarını verir. Daha az uysal bir durum, $0 < x \le 1$ için $\sin(1/x)$ fonksiyonunun $G$ grafiğidir. @ex:mcon-images gereğince bu bir bağlantılı kümedir ve kapanışı da öyledir. @sec:mcon-paths kısmında, bu kapanışta hiçbir sürekli eğrinin birleştirmediği iki nokta bulunduğu gösterilir.
 
-Bağlantılı bir kümenin içi parçalara ayrılabilir. Düzlemde bir noktada birbirine değen iki kapalı daire, bağlantılı bir birleşim oluşturur. Ama birleşimin içi, ortak noktası olmayan iki açık daireden oluşur (@exr:mcon-closure-interior).
+Bağlantılı bir kümenin içi parçalara ayrılabilir. Düzlemde bir noktada birbirine değen iki kapalı disk, bağlantılı bir birleşim oluşturur. Ama birleşimin içi, ortak noktası olmayan iki açık diskten oluşur (@exr:mcon-closure-interior).
 
 ::: check chk:mcon-images
 1. $\{ (x, y) \in \mathbb{R}^2 : y = x^2 \} \cup \{ (x, 0) : x \in \mathbb{R} \}$ kümesinin bir ayrışımı olmadığını gösterin.

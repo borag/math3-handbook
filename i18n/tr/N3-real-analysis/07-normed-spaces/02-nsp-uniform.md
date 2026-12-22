@@ -17,7 +17,7 @@ Her $x \in X$ için $Y$ içinde $f_n(x) \to f(x)$ oluyorsa dizi $f$'ye [noktasal
 ::: lean def:nsp-uniform-convergence
 :::
 
-N1'de olduğu gibi $N$, $\varepsilon$'a bağlıdır, $x$'e bağlı değildir. Düzgün yakınsaklık, aynı limite noktasal yakınsaklığı verir. Değerlerini bir normlu $Y$ uzayında alan dönüşümler için koşul $\sup_{x \in X} \lVert f_n(x) - f(x) \rVert \to 0$ biçiminde yazılır. Sınırlı gerçek fonksiyonlar için bu koşul, $f_n \to f$ olduğunu Bölüm 1'deki $B(X)$ uzayında söyler. Dolayısıyla @ex:nsp-normed-spaces içindeki normlu $B(X)$ uzayında da söyler.
+N1'de olduğu gibi $N$, $\varepsilon$'a bağlıdır, $x$'e bağlı değildir. Düzgün yakınsaklık, aynı limite noktasal yakınsaklığı verir. Değerlerini bir normlu $Y$ uzayında alan dönüşümler için koşul $\sup_{x \in X} \lVert f_n(x) - f(x) \rVert \to 0$ biçiminde yazılır. Sınırlı gerçek fonksiyonlar için bu koşul, Bölüm 1'deki $B(X)$ uzayında, dolayısıyla @ex:nsp-normed-spaces içindeki normlu $B(X)$ uzayında $f_n \to f$ olduğunu söyler.
 
 Sup normlu sınırlı fonksiyonlar uzayında düzgün yakınsaklık, noktaların yakınsamasıdır ve $B(f, \varepsilon)$ yuvarının bir resmi vardır. Yuvar, grafikleri $f$'nin grafiği çevresinde yarı genişliği $\varepsilon$ olan bir bantta kalan fonksiyonların kümesidir. Burada “kalmak”, $\sup |g - f| < \varepsilon$ anlamındadır. @fig:nsp-function-ball, $C[0, 1]$ içindeki yuvarı gösteriyor.
 
@@ -29,7 +29,7 @@ Aşağıdaki iki örnekte düzgün yakınsaklık iki farklı biçimde bozulur. B
 
 ::: example ex:nsp-two-failures (Noktasal ama düzgün değil)
 1. $[0, 1]$ üzerinde $f_n(x) = x^n$ olsun. @fig:nsp-power-functions içinde görüldüğü gibi limit, $x < 1$ için $0$, $x = 1$ için $1$'dir. Her $n$ için $1$'e yakın $x$ noktalarında $x^n > \tfrac12$ olur, bu yüzden $\sup_{x < 1} |f_n(x) - 0| = 1$. Yakınsama ne $[0, 1]$ üzerinde ne de $[0, 1)$ üzerinde düzgündür. $a < 1$ olmak üzere $[0, a]$ üzerinde sup değeri $a^n \to 0$ olur ve orada yakınsama düzgündür.
-2. $b$, $[0, 1]$ üzerinde yüksekliği $1$ olan çadır olsun: orada $b(x) = 1 - |2x - 1|$, başka yerde $b = 0$. $\mathbb{R}$ üzerinde $f_n(x) = b(x - n)$ olsun. Sabit bir $x$ için her $n > x$ için $f_n(x) = 0$ olur, dolayısıyla $f_n$ noktasal olarak $0$'a yakınsar. Ama $f_n(n + \tfrac12) = 1$ olduğundan her $n$ için $\lVert f_n - 0 \rVert_\infty = 1$ olur. @fig:nsp-moving-bump içinde görüldüğü gibi tümsek sağa kayar ve hiç düzleşmez.
+2. $b$, $[0, 1]$ üzerinde yüksekliği $1$ olan çadır olsun: orada $b(x) = 1 - |2x - 1|$, başka yerde $b = 0$. $\mathbb{R}$ üzerinde $f_n(x) = b(x - n)$ olsun. Sabit bir $x$ alındığında her $n > x$ için $f_n(x) = 0$ olur, dolayısıyla $f_n$ noktasal olarak $0$'a yakınsar. Ama $f_n(n + \tfrac12) = 1$ olduğundan her $n$ için $\lVert f_n - 0 \rVert_\infty = 1$ olur. @fig:nsp-moving-bump içinde görüldüğü gibi tümsek sağa kayar ve hiç düzleşmez.
 :::
 
 ::: figure fig:nsp-power-functions {fig=n3-nsp-power-functions width=0.55}

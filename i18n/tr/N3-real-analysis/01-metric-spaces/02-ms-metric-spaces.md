@@ -26,9 +26,9 @@ Bir metriğe **uzaklık fonksiyonu** (distance function) da denir. Metrik bağla
 $d(x, y) = |x - y|$ ile $\mathbb{R}$ doğrusu bir metrik uzaydır ve $\mathbb{R}$'den metrik uzay olarak söz ettiğimizde bu metriği kastederiz. $d_1$, $d_2$ ya da $d_\infty$ ile $\mathbb{R}^n$ uzayı, @prop:ms-euclidean-triangle ve ondan önceki tartışma gereğince bir metrik uzaydır. Metrik belirtmeden $\mathbb{R}^n$'den metrik uzay olarak söz ettiğimizde $d_2$'yi kastederiz.
 
 ::: example ex:ms-metric-from-injection (Birebir fonksiyondan elde edilen metrik)
-$f \colon X \to \mathbb{R}$, bir $X$ kümesi üzerinde birebir bir fonksiyon olsun (@def:injective) ve $d_f(x, y) = |f(x) - f(y)|$ olsun. Bu, $X$ üzerinde bir metriktir. Simetri ve üçgen eşitsizliği gerçek doğrudan gelir. Pozitiflik için birebirlik gerekir: $d_f(x, y) = 0$ demek $f(x) = f(y)$ demektir ve bu $x = y$ sonucunu zorunlu kılar.
+$f \colon X \to \mathbb{R}$, bir $X$ kümesi üzerinde birebir bir fonksiyon olsun (@def:injective) ve $d_f(x, y) = |f(x) - f(y)|$ olsun. Bu, $X$ üzerinde bir metriktir. Simetri ve üçgen eşitsizliği gerçek sayı doğrusundan gelir. Pozitiflik için birebirlik gerekir: $d_f(x, y) = 0$ demek $f(x) = f(y)$ demektir ve bu $x = y$ sonucunu zorunlu kılar.
 
-Örneğin $d(x, y) = |\arctan x - \arctan y|$, $\mathbb{R}$ üzerinde bir metriktir. Bu metrikte her iki gerçek sayı arasındaki uzaklık $\pi$'den küçüktür ve $n$ ile $n + 1$ sayıları $n$ büyüdükçe birbirine gittikçe yaklaşır. Demek ki bir küme, “uzak” kavramları farklı olan iki metrik taşıyabilir. Birebirlik olmazsa ilk kural bozulur: $|x^2 - y^2|$, $x = 1$ ve $y = -1$ için 0'dır.
+Örneğin $d(x, y) = |\arctan x - \arctan y|$, $\mathbb{R}$ üzerinde bir metriktir. Bu metrikte herhangi iki gerçek sayı arasındaki uzaklık $\pi$'den küçüktür ve $n$ ile $n + 1$ sayıları $n$ büyüdükçe birbirine gittikçe yaklaşır. Demek ki bir küme, “uzak” kavramları farklı olan iki metrik taşıyabilir. Birebirlik olmazsa ilk kural bozulur: $|x^2 - y^2|$, $x = 1$ ve $y = -1$ için 0'dır.
 :::
 
 ## Ayrık metrik
@@ -39,7 +39,7 @@ Her küme üzerinde bütün yapıyı yok sayan bir metrik vardır.
 $X$ herhangi bir küme olsun ve $x = y$ için $d(x, y) = 0$, $x \ne y$ için $d(x, y) = 1$ olsun. Bu, $X$ üzerinde **ayrık metrik**tir (discrete metric). Pozitiflik ve simetri tanımdan gelir. Üçgen eşitsizliği için $x \ne z$ olsun; böylece sol taraftaki $d(x, z)$ 1'e eşittir. O zaman $y$, $x$'ten ya da $z$'den farklıdır, dolayısıyla sağ taraftaki terimlerden en az biri 1'dir.
 :::
 
-Ayrık metrik, bütün metrik uzaylar hakkındaki önermeler için yararlı bir testtir. Onda birbirinden farklı her iki nokta 1 uzaklıktadır, bu yüzden farklı noktalardan oluşan hiçbir dizi bir noktaya yaklaşamaz.
+Ayrık metrik, bütün metrik uzaylar hakkındaki önermeler için yararlı bir testtir. Onda birbirinden farklı herhangi iki nokta 1 uzaklıktadır, bu yüzden farklı noktalardan oluşan hiçbir dizi bir noktaya yaklaşamaz.
 
 ## Alt uzaylar
 

@@ -24,7 +24,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 - denklemleri büzülme ilkesiyle çözmek ve Picard-Lindelöf teoremini bütün bir aralıkta ispatlamak;
 - Baire kategori teoremini kullanmak ve çoğu sürekli fonksiyonun hiçbir noktada türevinin olmadığını göstermek;
 - normlu uzaylar arasındaki dönüşümlerin türevini almak ve ters fonksiyon ve kapalı fonksiyon teoremlerini bir büzülme dönüşümüyle ispatlamak;
-- sınırlı değişimli bir fonksiyona göre integralini almak ve hangi sınırlı fonksiyonların Riemann integrallenebilir olduğuna karar vermek (Lebesgue ölçütü);
+- sınırlı değişimli bir fonksiyona göre integral almak ve hangi sınırlı fonksiyonların Riemann integrallenebilir olduğuna karar vermek (Lebesgue ölçütü);
 - basamak fonksiyonlarından bir aralık üzerinde ilk Lebesgue integralini kurmak.
 
 ## Bu kitap kimler için

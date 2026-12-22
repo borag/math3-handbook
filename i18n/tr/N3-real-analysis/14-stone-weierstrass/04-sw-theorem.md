@@ -15,7 +15,7 @@ $K$ kompakt bir metrik uzay olsun ve $A$, $C(K)$'nin noktaları ayıran ve $K$'n
 ::: proof
 $K$ tek bir $x$ noktasından oluşuyorsa bir $g \in A$ için $g(x) \ne 0$ olur. Her $f \in C(K)$, $g$'nin sabit bir katıdır, bu yüzden $A = C(K)$.
 
-$K$'nin en az iki noktası olsun ve $L = \overline A$ olsun. @prop:sw-closure-algebra gereğince $L$ bir cebirdir. @prop:sw-square-root ve @eq:sw-max-min gereğince $L$ bir kafestir. $A$ için uygulanan @lem:sw-two-points gereğince, $A \subseteq L$ kümesi, $x \ne y$ olan her nokta ikilisinde her $a$ ve $b$ değerini alır. Böylece @thm:sw-lattice $L$'ye uygulanabilir ve $L$, $C(K)$ içinde yoğundur. $L$ kapalı olduğundan $L = C(K)$.
+$K$'nin en az iki noktası olsun ve $L = \overline A$ olsun. @prop:sw-closure-algebra gereğince $L$ bir cebirdir. @prop:sw-square-root ve @eq:sw-max-min gereğince $L$ bir kafestir. $A$'ya uygulanan @lem:sw-two-points gereğince, $A \subseteq L$ kümesi, $x \ne y$ olan her nokta ikilisinde her $a$ ve $b$ değerini alır. Böylece @thm:sw-lattice $L$'ye uygulanabilir ve $L$, $C(K)$ içinde yoğundur. $L$ kapalı olduğundan $L = C(K)$.
 :::
 
 ::: lean thm:sw-stone-weierstrass

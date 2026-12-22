@@ -52,7 +52,7 @@ $\mathcal{F}$, bir $X$ metrik uzayı üzerinde gerçek fonksiyonlardan oluşan b
 :::
 
 ::: proof
-$f_n \in \mathcal{F}$ olmak üzere $g = \lim f_n$ noktasal olarak olsun. $\varepsilon > 0$ alın ve $\mathcal{F}$ ailesi için $x_0$ noktasında $\varepsilon/2$'ye yeten bir $\delta$ alın. $d(x, x_0) < \delta$ ise bütün $n$ için $|f_n(x) - f_n(x_0)| < \varepsilon/2$ olur ve limitte $|g(x) - g(x_0)| \le \varepsilon/2 < \varepsilon$ elde edilir. Aynı akıl yürütme düzgün koşul için de işler. $|f_n(x)| \le \sup_{f \in \mathcal{F}} |f(x)|$ sınırı da limite geçer. Düzgün yakınsaklık noktasal yakınsaklığı gerektirir, bu yüzden $C(K)$ içindeki kapanış $\overline{\mathcal{F}}$ içinde kalır.
+$f_n \in \mathcal{F}$ olmak üzere $g = \lim f_n$ noktasal limit olsun. $\varepsilon > 0$ alın ve $\mathcal{F}$ ailesi için $x_0$ noktasında $\varepsilon/2$'ye yeten bir $\delta$ alın. $d(x, x_0) < \delta$ ise bütün $n$ için $|f_n(x) - f_n(x_0)| < \varepsilon/2$ olur ve limitte $|g(x) - g(x_0)| \le \varepsilon/2 < \varepsilon$ elde edilir. Aynı akıl yürütme düzgün koşul için de işler. $|f_n(x)| \le \sup_{f \in \mathcal{F}} |f(x)|$ sınırı da limite geçer. Düzgün yakınsaklık noktasal yakınsaklığı gerektirir, bu yüzden $C(K)$ içindeki kapanış $\overline{\mathcal{F}}$ içinde kalır.
 :::
 
 ::: check chk:asc-bounded

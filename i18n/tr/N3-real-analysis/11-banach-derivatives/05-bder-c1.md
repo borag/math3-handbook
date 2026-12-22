@@ -79,7 +79,7 @@ Bu, @eq:bder-strict ifadesidir. Üçgen eşitsizliği Lipschitz sınırını ver
 ::: lean prop:bder-c1-strict
 :::
 
-İspattaki tahmin, ters fonksiyon teoreminin varsayımı kullandığı biçimdir. Mathlib, ters fonksiyon teoremini kesin türevi olan dönüşümler için ifade eder. Bu, $C^1$'den daha zayıf bir varsayımdır.
+İspattaki eşitsizlik, ters fonksiyon teoreminin varsayımı kullandığı biçimdir. Mathlib, ters fonksiyon teoremini kesin türevi olan dönüşümler için ifade eder. Bu, $C^1$'den daha zayıf bir varsayımdır.
 
 ::: check chk:bder-c1
 1. $f(x) = x |x|$ fonksiyonunun $\mathbb{R}$ üzerinde $C^1$ olduğunu gösterin ve $0$ noktasındaki kesin türevini bulun.

@@ -71,7 +71,7 @@ Her dizisel kompakt metrik uzay tamdır. Özellikle, bir metrik uzayın her dizi
 :::
 
 ::: proof
-$(x_n)$, dizisel kompakt $K$ uzayında bir Cauchy dizisi olsun. Bir alt dizi $x \in K$ noktasına yakınsar. @prop:cmpl-cauchy-bounded önermesinin 3. maddesi gereğince, bütün dizi $x$'e yakınsar.
+$(x_n)$, dizisel kompakt $K$ uzayında bir Cauchy dizisi olsun. Bir alt dizi bir $x \in K$ noktasına yakınsar. @prop:cmpl-cauchy-bounded önermesinin 3. maddesi gereğince, bütün dizi $x$'e yakınsar.
 :::
 
 ::: lean prop:cpt-sequential-complete
@@ -83,10 +83,10 @@ $\ell^1$, $\ell^2$ ve $\ell^\infty$ içinde $e^{(n)}$, $n$'inci yerinde $1$, ba�
 
 $(e^{(n)})$ dizisinin hiçbir alt dizisi yakınsamaz. Yakınsak bir alt dizi, @prop:cmpl-cauchy-bounded gereğince bir Cauchy dizisi olurdu ve terimleri birbirine $\tfrac12$'den daha yakın olurdu, oysa öyle değildir. Bu yüzden $\ell^1$, $\ell^2$ ve $\ell^\infty$ uzaylarının kapalı birim yuvarları kapalıdır, sınırlıdır ve dizisel kompakt değildir. @prop:cpt-rm-sequential önermesinin ispatı burada işlemez, çünkü her koordinat için bir kez alt diziye geçer. Sonsuz sayıda koordinat varsa süreç hiç bitmez. @sec:cpt-products, koordinatlar daha sıkı sınırlandığında köşegen yönteminin süreci yine de bitirebildiğini gösterir.
 
-Düzgün uzaklıkla $C[0, 1]$ içinde benzer bir dizi vardır. $f_n$, $[2^{-n-1}, 2^{-n}]$ aralığının dışında $0$ olan, orta noktasında doğrusal olarak $1$'e yükselen ve yine $0$'a inen çadır fonksiyonu olsun. Aralıklar çakışmaz, bu yüzden $m \ne n$ için $d_\infty(f_m, f_n) = 1$ olur ve $(f_n)$'nin hiçbir alt dizisi yakınsamaz. Dolayısıyla $C[0, 1]$ uzayının kapalı birim yuvarı da dizisel kompakt değildir.
+Düzgün uzaklıkla $C[0, 1]$ içinde benzer bir dizi vardır. $f_n$, $[2^{-n-1}, 2^{-n}]$ aralığının dışında $0$ olan, orta noktasına kadar doğrusal olarak $1$'e yükselen ve sonra yine $0$'a inen çadır fonksiyonu olsun. Aralıklar çakışmaz, bu yüzden $m \ne n$ için $d_\infty(f_m, f_n) = 1$ olur ve $(f_n)$'nin hiçbir alt dizisi yakınsamaz. Dolayısıyla $C[0, 1]$ uzayının kapalı birim yuvarı da dizisel kompakt değildir.
 
 ::: check chk:cpt-sequential
 1. $\mathbb{Z}$'nin dizisel kompakt olmadığını gösterin. $\mathbb{Z}$ içindeki hangi dizilerin yakınsak bir alt dizisi vardır?
 2. Düzlemde $x_n = (\cos n, \sin n)$ olsun. $(x_n)$'nin neden yakınsak bir alt dizisi vardır ve limiti neden birim çember üzerindedir?
-3. Terimlerinin ikişer ikişer uzaklıkları en az $\delta > 0$ olan $\ell^2$ içindeki bir dizinin yakınsak alt dizisi olmadığını gösterin.
+3. $\ell^2$ içinde, terimlerinin ikişer ikişer uzaklıkları en az $\delta > 0$ olan bir dizinin yakınsak alt dizisi olmadığını gösterin.
 :::

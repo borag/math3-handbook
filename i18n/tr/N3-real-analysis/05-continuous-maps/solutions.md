@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: solution exr:mcont-half-line
 1. $x \mapsto x/(1 - x)$ dönüşümü $(0, 1)$ üzerinde süreklidir ve artandır, uçlardaki limitleri $0$ ve $+\infty$'dur. $y = x/(1 - x)$ denklemini çözmek $(0, \infty)$ üzerinde sürekli olan $y \mapsto y/(1 + y)$ tersini verir.
 2. $x \mapsto \log(x/(1 - x))$ dönüşümü, $(0, 1) \to (0, \infty) \to \mathbb{R}$ homeomorfizmalarının bileşkesidir.
-3. $|x| = d_2(x, 0)$ olmak üzere $x \mapsto x/(1 - |x|)$ dönüşümü açık daire üzerinde süreklidir. $0$'dan çıkan her ışını kendi üzerine götürür ve @ex:mcont-line-homeomorphism örneğindeki gibi, uzunluğu $1$ olan doğru parçasını bütün ışına uzatır. Tersi olan $y \mapsto y/(1 + |y|)$, $\mathbb{R}^2$ üzerinde süreklidir.
+3. $|x| = d_2(x, 0)$ olmak üzere $x \mapsto x/(1 - |x|)$ dönüşümü açık disk üzerinde süreklidir. $0$'dan çıkan her ışını kendi üzerine götürür ve @ex:mcont-line-homeomorphism örneğindeki gibi, uzunluğu $1$ olan doğru parçasını bütün ışına uzatır. Tersi olan $y \mapsto y/(1 + |y|)$, $\mathbb{R}^2$ üzerinde süreklidir.
 :::
 
 ::: solution exr:mcont-distance-continuous
@@ -168,5 +168,5 @@ example {X Y : Type*} [MetricSpace X] [MetricSpace Y] {f : X → Y} (hf : Contin
 ::: solution exr:mcont-modulus-compute
 1. `examples/N3/modulus` paketi bunu yapar. Testleri, $k = 1, 2, 4, \dots, 1024$ için $k/1024$ adımlarında $\omega(\delta) = \sqrt{\delta}$ değerini $10^{-15}$ duyarlıkla bulur. $600$ noktalı bir rastgele yürüyüşte, kayan pencere ile bütün çiftlerin denetimi $0$'dan $1000$'e kadar yedi adım için aynı sayıyı verir.
 2. $f$ fonksiyonu dışbükeydir, bu yüzden $f(x + \delta) - f(x)$ ifadesi $x$ ile birlikte artar. En negatif değeri $x = 0$'dadır ve $\delta \log \delta$'dır. En büyük değeri $x = 1 - \delta$'dadır ve yaklaşık $\delta$'dır. Yani bu adımlar için $\omega(\delta) = \delta \log(1/\delta)$ olur ve program bunu beş basamağa kadar bulur: $0.34657, 0.25993, 0.17329, 0.10830, \dots, 0.00677$. Uydurulan eğim $0.72$'dir. $\omega(\delta)/\delta = \log(1/\delta)$ sınırlı olmadığından fonksiyon Lipschitz değildir. $\delta^{1/2} \log(1/\delta)$, $(0, 1]$ üzerinde sınırlı olduğundan $\tfrac12$ üssüyle Hölder süreklidir. Aslında $1$'den küçük her üs için Hölder süreklidir ve adımlar küçüldükçe uydurulan eğim $1$'e doğru yavaşça yaklaşır.
-3. Aynı adımlardaki değerler $3.04, 2.18, 1.62, 1.17, 0.82, 0.56, 0.38, 0.25, 0.17$'dir ve uydurulan eğim $0.52$'dir. Adım her yarıya indiğinde modül yaklaşık $\sqrt 2$ kadar küçülür. Sonsuz sayıda terimle toplam $\tfrac12$ üssüyle Hölder süreklidir, daha büyük bir üsle değildir ve hiçbir noktada türevlenebilir değildir.
+3. Aynı adımlardaki değerler $3.04, 2.18, 1.62, 1.17, 0.82, 0.56, 0.38, 0.25, 0.17$'dir ve uydurulan eğim $0.52$'dir. Adım her yarıya indiğinde modül yaklaşık $\sqrt 2$ ile bölünür. Sonsuz sayıda terimle toplam $\tfrac12$ üssüyle Hölder süreklidir, daha büyük bir üsle değildir ve hiçbir noktada türevlenebilir değildir.
 :::

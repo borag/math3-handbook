@@ -65,7 +65,7 @@ $d_1$ için iki eşitsizliği toplayın. $d_\infty$ için $a'' \le a + a' \le \m
 $$ d_2(p, r) = \sqrt{a''^2 + b''^2} \le \sqrt{(a + a')^2 + (b + b')^2} \le \sqrt{a^2 + b^2} + \sqrt{a'^2 + b'^2} . $$
 Son adım, $(a, b)$ ve $(a', b')$ vektörleri için düzlemdeki $d_2$'nin üçgen eşitsizliğidir (@prop:ms-euclidean-triangle).
 
-Karşılaştırma, @eq:ms-plane-comparison içindeki gibi, $a, b \ge 0$ olan her iki sayı için geçerlidir: $\max(a, b)^2 \le a^2 + b^2 \le (a + b)^2$ ve $a + b \le 2 \max(a, b)$.
+Karşılaştırma, @eq:ms-plane-comparison içindeki gibi, herhangi iki $a, b \ge 0$ sayısı için geçerlidir: $\max(a, b)^2 \le a^2 + b^2 \le (a + b)^2$ ve $a + b \le 2 \max(a, b)$.
 :::
 
 ::: lean prop:ms-product-metric
@@ -77,13 +77,13 @@ Karşılaştırma, @eq:ms-plane-comparison içindeki gibi, $a, b \ge 0$ olan her
 
 Üç çarpım metriği farklı yuvarlar verir, ama birinin her yuvarı, aynı merkezli diğerinin bir yuvarını içerir. @eq:ms-product-comparison gereğince her $p$ noktası ve her $r > 0$ için şu kapsamalar geçerlidir:
 $$ B_1(p, r) \subseteq B_2(p, r) \subseteq B_\infty(p, r) \subseteq B_1(p, 2r) , $$
-burada alt simge yuvarın metriğini gösterir. Daha büyük bir uzaklık daha küçük bir yuvar verir, bu yüzden yuvarların sırası metriklerin sırasının tersidir. Düzlemde bu, @fig:ms-opening içindeki resimde eşkenar dörtgenin dairenin, dairenin de karenin içinde kalmasıdır; kare de iki kat büyük eşkenar dörtgenin içinde kalır.
+burada alt simge yuvarın metriğini gösterir. Daha büyük bir uzaklık daha küçük bir yuvar verir, bu yüzden yuvarların sırası metriklerin sırasının tersidir. Düzlemde bu, @fig:ms-opening içindeki resimde eşkenar dörtgenin dairenin, dairenin de karenin içinde kalmasıdır; kare de boyutu iki katı olan eşkenar dörtgenin içinde kalır.
 
 Genel olarak, bir $X$ kümesi üzerindeki $d$ ve $d'$ metrikleri için şu koşulu sağlayan $c > 0$ ve $C > 0$ sabitleri varsa, bu metriklere çarpanlarla karşılaştırılabilir diyelim:
 $$ c\, d(x, y) \le d'(x, y) \le C\, d(x, y) \quad \text{şu değerlerin her biri için: } x, y \in X . $$ {#eq:ms-comparable}
 O zaman her $x$ noktası ve her $r > 0$ için $B_d(x, r/C) \subseteq B_{d'}(x, r) \subseteq B_d(x, r/c)$ olur. Dolayısıyla bir küme ancak ve ancak $d'$ için sınırlıysa $d$ için sınırlıdır. Bölüm 2, bu tür metriklerin aynı açık kümelere, aynı yakınsak dizilere ve aynı limitlere de sahip olduğunu gösterir. Bu durumda $\mathbb{R}^n$ hakkındaki pek çok önermenin ispatında $d_1$, $d_2$ ve $d_\infty$ içinden en kısa ispatı veren metrik kullanılabilir.
 
-Bir küme üzerindeki her metrik çifti bu biçimde karşılaştırılabilir değildir. $\mathbb{R}$ üzerinde olağan metrik ile @ex:ms-metric-from-injection örneğindeki $|\arctan x - \arctan y|$ metriği karşılaştırılabilir değildir: birincisi $\mathbb{R}$'yi sınırsız, ikincisi sınırlı yapar. @exr:ms-truncated-metric alıştırmasındaki $\min(|x - y|, 1)$ metriği de sınırlıdır, ama olağan metrikle aynı küçük yuvarlara sahiptir. Bölüm 2'de aynı açık kümelere sahip metriklere denk metrikler denir ve bu, @eq:ms-comparable koşulundan daha zayıf bir koşuldur.
+Bir küme üzerindeki herhangi iki metrik bu biçimde karşılaştırılabilir olmak zorunda değildir. $\mathbb{R}$ üzerinde olağan metrik ile @ex:ms-metric-from-injection örneğindeki $|\arctan x - \arctan y|$ metriği karşılaştırılabilir değildir: birincisi $\mathbb{R}$'yi sınırsız, ikincisi sınırlı yapar. @exr:ms-truncated-metric alıştırmasındaki $\min(|x - y|, 1)$ metriği de sınırlıdır, ama olağan metrikle aynı küçük yuvarlara sahiptir. Bölüm 2'de aynı açık kümelere sahip metriklere denk metrikler denir ve bu, @eq:ms-comparable koşulundan daha zayıf bir koşuldur.
 
 ::: check chk:ms-isometries
 1. $x \mapsto 2x$ dönüşümü $\mathbb{R}$'nin kendi içine bir izometrik gömme midir? $x \mapsto (\cos x, \sin x)$ dönüşümü, $\mathbb{R}$'nin $d_2$ ile düzlem içine bir izometrik gömmesi midir?

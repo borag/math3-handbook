@@ -28,14 +28,14 @@ Sayılabilir bir yoğun alt kümesi olan metrik uzaya **ayrılabilir** (separabl
 1. Koordinatları rasyonel olan noktaların $\mathbb{Q}^n$ kümesi, $d_2$ ile $\mathbb{R}^n$'de yoğundur ve @prop:card-product-countable gereğince sayılabilirdir. Her $(x_1 - \tfrac{r}{n}, x_1 + \tfrac{r}{n}) \times \dots \times (x_n - \tfrac{r}{n}, x_n + \tfrac{r}{n})$ kutusu $\mathbb{Q}^n$'den bir nokta içerir ve bu kutu $B(x, r)$ içinde yer alır. Yani $\mathbb{R}^n$ ayrılabilirdir (@fig:mtop-dense-rationals).
 2. Bir ayrık uzay ancak ve ancak sayılabilirse ayrılabilirdir. Her $B(x, \tfrac12) = \{x\}$ yuvarı yoğun bir kümenin bir noktasını içermelidir, bu yüzden tek yoğun alt küme uzayın kendisidir.
 3. $\ell^1$ uzayı ayrılabilirdir. $D$, yalnızca sonlu sayıda terimi sıfırdan farklı olan rasyonel sayı dizilerinin kümesi olsun. O zaman $D$, $\mathbb{Q}^N$ kopyalarının $N$ üzerinden birleşimi olarak @prop:card-countable-union gereğince sayılabilirdir. $x \in \ell^1$ ve $\varepsilon > 0$ verilsin. $\sum_{k > N} |x_k| < \varepsilon/2$ olacak şekilde $N$'yi ve $k \le N$ için $|x_k - q_k| < \varepsilon/(2N)$ olacak şekilde $q_k$ rasyonel sayılarını seçin. $q = (q_1, \dots, q_N, 0, 0, \dots)$ dizisi $D$'dedir ve $d_1(x, q) < \varepsilon$ olur.
-4. $d_\infty$ ile $C[a, b]$ uzayı ayrılabilirdir. Weierstrass yaklaşım teoremine (@thm:weierstrass-approximation) göre polinomlar yoğundur. $M = \max(|a|, |b|, 1)$ olmak üzere $\sum_k |c_k - q_k| M^k < \varepsilon$ ise $c_0 + c_1 x + \dots + c_m x^m$ polinomu, $q_k$ rasyonel katsayılı polinoma uzaklığı $\varepsilon$'dan azdır. Rasyonel katsayılı polinomlar sayılabilir bir küme oluşturur.
+4. $d_\infty$ ile $C[a, b]$ uzayı ayrılabilirdir. Weierstrass yaklaşım teoremine (@thm:weierstrass-approximation) göre polinomlar yoğundur. $M = \max(|a|, |b|, 1)$ olmak üzere $\sum_k |c_k - q_k| M^k < \varepsilon$ ise $c_0 + c_1 x + \dots + c_m x^m$ polinomunun, $q_k$ rasyonel katsayılı polinoma uzaklığı $\varepsilon$'dan azdır. Rasyonel katsayılı polinomlar sayılabilir bir küme oluşturur.
 :::
 
 ::: figure fig:mtop-dense-rationals {fig=n3-mtop-dense-rationals width=0.75}
-Solda: $[0, 1]$ aralığında paydası en çok 8 olan rasyonel sayılar, çizgi işaretleri olarak çizilmiştir. Ne kadar kısa olursa olsun her aralık bunlardan bazılarını içerir. Sağda: birim karede koordinatları rasyonel ve paydaları en çok 6 olan noktalar ve bunlardan birkaçını içeren küçük bir daire.
+Solda: $[0, 1]$ aralığında paydası en çok 8 olan rasyonel sayılar, çizgi işaretleri olarak çizilmiştir. Ne kadar kısa olursa olsun her aralık rasyonel sayılar içerir. Sağda: birim karede koordinatları rasyonel ve paydaları en çok 6 olan noktalar ve bunlardan birkaçını içeren küçük bir daire.
 :::
 
-Her metrik uzay ayrılabilir değildir ve sınırlı dizilerin $\ell^\infty$ uzayı bu türden ilk örnektir.
+Her metrik uzay ayrılabilir olmak zorunda değildir ve sınırlı dizilerin $\ell^\infty$ uzayı bu türden ilk örnektir.
 
 ::: theorem thm:mtop-linf-not-separable (Sınırlı diziler ayrılabilir değildir)
 $\ell^\infty$ uzayı ayrılabilir değildir.

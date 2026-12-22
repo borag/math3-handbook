@@ -61,7 +61,7 @@ Limit toplamlara ve katlara uyduğundan $T$ doğrusaldır. Yakınsak bir dizi s�
 $V$ uzayının tamlığı gereklidir.
 
 ::: example ex:baire-c00 (Tam olmayan bir uzayda her noktada sınırlı bir aile)
-$c_{00}$, yalnızca sonlu tanesi sıfırdan farklı olan gerçek sayı dizilerinin sup normuyla donatılmış uzayı olsun. Bu uzay tam değildir. $T_n x = n x_n$ olsun; bu, $|T_n x| \le n \lVert x \rVert_\infty$ olan bir $c_{00} \to \mathbb{R}$ doğrusal dönüşümüdür. $n$'inci terimi $1$, öbür terimleri $0$ olan $e_n$ dizisi için $|T_n e_n| = n$ olur, dolayısıyla $\lVert T_n \rVert = n$ olur. Sabit bir $x \in c_{00}$ için yeterince büyük her $n$ için $x_n = 0$ olduğundan $\sup_n |T_n x| < \infty$ olur. Aile her noktada sınırlıdır ama normları sınırsızdır. Aile her $B(x_0, r)$ yuvarı üzerinde de sınırsızdır: büyük $n$ için $x_0 + \tfrac{r}{2} e_n$ yuvarın içindedir ve $T_n$ orada $\tfrac{nr}{2}$ değerini alır.
+$c_{00}$, yalnızca sonlu sayıda terimi sıfırdan farklı olan gerçek sayı dizilerinin sup normuyla donatılmış uzayı olsun. Bu uzay tam değildir. $T_n x = n x_n$ olsun; bu, $|T_n x| \le n \lVert x \rVert_\infty$ olan bir $c_{00} \to \mathbb{R}$ doğrusal dönüşümüdür. $n$'inci terimi $1$, öbür terimleri $0$ olan $e_n$ dizisi için $|T_n e_n| = n$ olur, dolayısıyla $\lVert T_n \rVert = n$ olur. Sabit bir $x \in c_{00}$ için yeterince büyük her $n$ için $x_n = 0$ olduğundan $\sup_n |T_n x| < \infty$ olur. Aile her noktada sınırlıdır ama normları sınırsızdır. Aile her $B(x_0, r)$ yuvarı üzerinde de sınırsızdır: büyük $n$ için $x_0 + \tfrac{r}{2} e_n$ yuvarın içindedir ve $T_n$ orada $\tfrac{nr}{2}$ değerini alır.
 :::
 
 ## Fourier serisi ıraksayan sürekli bir fonksiyon
@@ -82,7 +82,7 @@ $$ \lVert \varphi_n \rVert = \frac{1}{2\pi} \int_{-\pi}^{\pi} |D_n(t)| \, dt \ge
 ::: proof
 $L_n = \tfrac{1}{2\pi} \int_{-\pi}^{\pi} |D_n|$ olsun. @eq:baire-dirichlet-kernel eşitliğinden $|\varphi_n(f)| \le L_n \lVert f \rVert_\infty$ olur, dolayısıyla $\lVert \varphi_n \rVert \le L_n$ olur. Ters eşitsizlik için: $D_n$ sonlu tane noktada, yani $[-\pi, \pi]$ içindeki $2n$ sıfırında işaret değiştirir. $g$, $D_n$'nin işareti olsun; ancak bu sıfırların çevresindeki $2\eta$ uzunluğundaki aralıklarda $g$, $-1$'den $1$'e ya da tersine doğrusal olarak geçen sürekli bir fonksiyona dönüştürülsün. $D_n$ çift olduğundan $g \in V$ olur ve $\lVert g \rVert_\infty \le 1$ olur. $|D_n| \le 2n + 1$ olduğundan $|\varphi_n(g) - L_n| \le \tfrac{1}{2\pi} \cdot 2n \cdot 2\eta \cdot 2(2n + 1)$ olur ve bu, $\eta \to 0$ iken $0$'a yakınsar. Böylece $\lVert \varphi_n \rVert \ge L_n$ olur.
 
-Alt sınır için $t \in [0, \pi]$ için $\sin \tfrac{t}{2} \le \tfrac{t}{2}$ eşitsizliğini, $D_n$'nin çift olmasını ve $u = (n + \tfrac12) t$ değişken değiştirmesini kullanın:
+Alt sınırı bulmak üzere, $t \in [0, \pi]$ için $\sin \tfrac{t}{2} \le \tfrac{t}{2}$ eşitsizliğini, $D_n$'nin çift olmasını ve $u = (n + \tfrac12) t$ değişken değiştirmesini kullanın:
 $$ \int_{-\pi}^{\pi} |D_n| = 2 \int_0^\pi \frac{|\sin (n + \frac12) t|}{\sin \frac{t}{2}} \, dt \ge 4 \int_0^\pi \frac{|\sin (n + \frac12) t|}{t} \, dt = 4 \int_0^{(n + \frac12)\pi} \frac{|\sin u|}{u} \, du . $$
 $[(k - 1)\pi, k\pi]$ üzerinde integrali alınan fonksiyon en az $|\sin u|/(k\pi)$'dir ve bunun integrali $2/(k\pi)$'dir. $k = 1, \dots, n$ üzerinden toplayın:
 $$ \int_{-\pi}^{\pi} |D_n| \ge \frac{8}{\pi} \sum_{k=1}^n \frac1k \ge \frac{8}{\pi} \log(n + 1) , $$

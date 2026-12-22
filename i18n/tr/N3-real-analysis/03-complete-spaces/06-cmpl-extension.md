@@ -29,7 +29,7 @@ Teklik için, $A$ üzerinde $h = f$ olan düzgün sürekli bir $h \colon X \to Y
 Teklik ispatında yalnızca $h$'nin dizilerin limitlerini koruduğu kullanıldı. Bu yüzden genişleme, Bölüm 5'teki sürekli dönüşümler arasında bile tektir. Teorem, bir sonraki örneğin gösterdiği gibi, düzgün süreklilik olmadan bozulur.
 
 ::: example ex:cmpl-no-extension (Genişlemesi olmayan sürekli dönüşümler)
-1. $\mathbb{R}$'nin yoğun bir alt kümesi olan $A = \mathbb{Q}$ üzerinde, $q < \sqrt 2$ için $f(q) = 0$ ve $q > \sqrt 2$ için $f(q) = 1$ olsun. Her rasyonel sayının, $f$'nin sabit olduğu bir aralığı vardır. Bu yüzden $f$, $\mathbb{Q}$'daki dizilerin limitlerini korur. Ama $\sqrt 2$'ye aşağıdan ve yukarıdan yaklaşan dizilerin $f$ altındaki limitleri $0$ ve $1$'dir. Bu yüzden hiçbir genişleme $\sqrt 2$'de limitleri korumaz.
+1. $\mathbb{R}$'nin yoğun bir alt kümesi olan $A = \mathbb{Q}$ üzerinde, $q < \sqrt 2$ için $f(q) = 0$ ve $q > \sqrt 2$ için $f(q) = 1$ olsun. Her rasyonel sayının çevresinde, üzerinde $f$'nin sabit olduğu bir aralık vardır. Bu yüzden $f$, $\mathbb{Q}$'daki dizilerin limitlerini korur. Ama $\sqrt 2$'ye aşağıdan ve yukarıdan yaklaşan dizilerin $f$ altındaki limitleri $0$ ve $1$'dir. Bu yüzden hiçbir genişleme $\sqrt 2$'de limitleri korumaz.
 2. $[0, 1]$ içinde yoğun olan $A = (0, 1]$ üzerinde $f(x) = 1/x$ fonksiyonu süreklidir. Bu fonksiyonun $[0, 1]$ üzerine gerçek değerli ve limitleri koruyan bir genişlemesi yoktur, çünkü $f(1/n) = n$ dizisinin limiti yoktur.
 :::
 
@@ -38,7 +38,7 @@ Teklik ispatında yalnızca $h$'nin dizilerin limitlerini koruduğu kullanıldı
 Genişleme teoremi, gerçek üslü kuvvetleri tanımlar. $m \ge 1$ olmak üzere $q = k/m$ rasyonel sayısı için $2^q$, $2^k$'nin pozitif $m$. dereceden kökü olsun (@thm:reals-nth-root). Bu değer, $q$'nun kesir olarak nasıl yazıldığına bağlı değildir ve $2^{q + r} = 2^q 2^r$ kuralı ile $q < r$ için $2^q < 2^r$ kuralı rasyonel üsler için geçerlidir.
 
 ::: example ex:cmpl-power-extension ($2^q$'nun gerçek üslere genişletilmesi)
-$[0, 1]$'in yoğun alt kümesi $A = \mathbb{Q} \cap [0, 1]$ üzerinde $q \mapsto 2^q$ dönüşümü düzgün süreklidir. Önce, binom teoremi gereğince $(1 + \tfrac1n)^n \ge 1 + n \cdot \tfrac1n = 2$ olduğundan $2^{1/n} \le 1 + \tfrac1n$ olur. Şimdi $q - p < \tfrac1n$ olan, $[0, 1]$ içindeki $p < q$ rasyonel sayıları olsun. O zaman
+$[0, 1]$'in yoğun alt kümesi $A = \mathbb{Q} \cap [0, 1]$ üzerinde $q \mapsto 2^q$ dönüşümü düzgün süreklidir. Önce, binom teoremi gereğince $(1 + \tfrac1n)^n \ge 1 + n \cdot \tfrac1n = 2$ olduğundan $2^{1/n} \le 1 + \tfrac1n$ olur. Şimdi $p < q$, $[0, 1]$ içinde $q - p < \tfrac1n$ olan iki rasyonel sayı olsun. O zaman
 $$ 0 < 2^q - 2^p = 2^p (2^{q - p} - 1) < 2 \big(2^{1/n} - 1\big) \le \tfrac2n . $$
 Böylece $\delta = \tfrac1n$, $\varepsilon = \tfrac2n$'e karşılık gelir. @thm:cmpl-extension gereğince, @fig:cmpl-extension içindeki resimde olduğu gibi, rasyonel noktalarda $2^q$ ile uyuşan ve $[0, 1]$ üzerinde düzgün sürekli olan tek bir fonksiyon vardır. Bu fonksiyonun $x$'teki değeri, $x$'e yakınsayan herhangi bir rasyonel $a_n$ dizisi için $2^{a_n}$'nin limitidir.
 :::
@@ -47,7 +47,7 @@ Böylece $\delta = \tfrac1n$, $\varepsilon = \tfrac2n$'e karşılık gelir. @thm
 $[0, 1]$ aralığındaki paydası en çok $12$ olan $q$ rasyonel sayılarında $2^q$ değerleri, nokta olarak çizilmiştir. Noktalar tek bir eğri üzerinde durur. Bu eğri, aralarındaki boşlukları dolduran $2^x$ genişlemesinin grafiğidir.
 :::
 
-Aynı akıl yürütme her sınırlı aralıkta işler ve her gerçek $x$ için $2^x$ değerini verir. N1 ise bunun yerine $2^x = \exp(x \ln 2)$ tanımını yapar (@def:real-power). $\exp(x \ln 2)$ fonksiyonu rasyonel noktalarda $2^q$ ile uyuşur ve $[0, 1]$ üzerinde düzgün süreklidir. Bu yüzden teoremin teklik kısmı gereğince iki tanım aynı fonksiyonu verir.
+Aynı akıl yürütme her sınırlı aralıkta işler ve her gerçek $x$ için $2^x$ değerini verir. N1 ise bunun yerine $2^x = \exp(x \ln 2)$ tanımını yapar (@def:real-power). $\exp(x \ln 2)$ fonksiyonu rasyonel noktalarda $2^q$ ile uyuşur ve $[0, 1]$ üzerinde düzgün süreklidir. Bu yüzden teoremin teklik ifadesi gereğince iki tanım aynı fonksiyonu verir.
 
 ## Tamlamanın tekliği
 

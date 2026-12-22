@@ -22,8 +22,8 @@ Her kümenin bir fonksiyon cebiri olup olmadığına, noktaları ayırıp ayırm
 :::
 
 ::: exercise exr:sw-square-root-line {level=1}
-1. $[0, 1]$ üzerinde $\sqrt x$'e $0$ dereceden en iyi yaklaşımı bulun.
-2. $[0, 1]$ üzerinde $\sqrt x$'e $1$ dereceden en iyi yaklaşımın $x + \frac18$ olduğunu ve hatasının $\frac18$ olduğunu gösterin. Eş salınımın üç noktasını söyleyin.
+1. $[0, 1]$ üzerinde $\sqrt x$'e $0$. dereceden en iyi yaklaşımı bulun.
+2. $[0, 1]$ üzerinde $\sqrt x$'e $1$. dereceden en iyi yaklaşımın $x + \frac18$ olduğunu ve hatasının $\frac18$ olduğunu gösterin. Eş salınımın üç noktasını söyleyin.
 :::
 
 ::: exercise exr:sw-even {level=2}
@@ -58,14 +58,14 @@ $A$, $C(K)$'nin noktaları ayıran bir alt cebiri olsun. $A$'nın bütün fonksi
 
 ::: exercise exr:sw-cosines {level=2}
 1. $\cos k\theta = T_k(\cos\theta)$ olduğunu gösterin.
-2. Her $f \in C[0, \pi]$ fonksiyonunun $\sum_{k=0}^{n} a_k \cos k\theta$ toplamlarının düzgün limiti olduğunu iki yolla ispatlayın: @thm:sw-stone-weierstrass ile ve 1. madde ile $[-1, 1]$ üzerindeki Weierstrass teoremiyle.
+2. Her $f \in C[0, \pi]$ fonksiyonunun $\sum_{k=0}^{n} a_k \cos k\theta$ toplamlarının düzgün limiti olduğunu iki yolla ispatlayın: bir kez @thm:sw-stone-weierstrass ile, bir kez de 1. madde ve $[-1, 1]$ üzerindeki Weierstrass teoremi ile.
 3. $\sum_{k=1}^{n} b_k \sin k\theta$ toplamları $C[0, \pi]$ içinde yoğun mudur?
 :::
 
 ::: exercise exr:sw-abs-best {level=2}
-1. $x^2 + \frac18$ ifadesinin, $[-1, 1]$ üzerinde $|x|$'e $2$ dereceden en iyi yaklaşım olduğunu gösterin. Eş salınım noktalarını söyleyin.
-2. Aynı ifadenin $3$ dereceden en iyi yaklaşım da olduğunu gösterin.
-3. $[-1, 1]$ üzerindeki çift bir $f$ fonksiyonu için $n$ dereceden en iyi yaklaşımın çift olduğunu gösterin. @exr:sw-unique alıştırmasını kullanın.
+1. $x^2 + \frac18$ ifadesinin, $[-1, 1]$ üzerinde $|x|$'e $2$. dereceden en iyi yaklaşım olduğunu gösterin. Eş salınım noktalarını söyleyin.
+2. Aynı ifadenin $3$. dereceden en iyi yaklaşım da olduğunu gösterin.
+3. $[-1, 1]$ üzerindeki çift bir $f$ fonksiyonu için $n$. dereceden en iyi yaklaşımın çift olduğunu gösterin. @exr:sw-unique alıştırmasını kullanın.
 :::
 
 ::: exercise exr:sw-abs-weierstrass {level=2}
@@ -92,7 +92,7 @@ $$ \int_a^b \Big( \int_c^d F(x, y) \, dy \Big) dx = \int_c^d \Big( \int_a^b F(x,
 ::: exercise exr:sw-unique {level=3}
 $f \in C[a, b]$ ve $n \ge 0$ olsun.
 
-1. $f$'ye $n$ dereceden en iyi yaklaşımların dışbükey bir küme oluşturduğunu gösterin.
+1. $f$'ye $n$. dereceden en iyi yaklaşımların dışbükey bir küme oluşturduğunu gösterin.
 2. $p$ ve $q$ en iyi yaklaşımlar olsun ve $r = \frac12 (p + q)$ olsun. @thm:sw-equioscillation teoremini $r$'ye uygulayın ve $p$ ile $q$'nun $n + 2$ noktada aynı değeri aldığını gösterin. En iyi yaklaşımın tek olduğunu çıkarın.
 3. $f$'den en iyi yaklaşımına giden $f \mapsto p^*$ dönüşümünün doğrusal olmadığını gösterin. $n = 0$ ile $[-1, 1]$ üzerinde $f = |x|$ ve $f = x$ fonksiyonlarını kullanın.
 :::

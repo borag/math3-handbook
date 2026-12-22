@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N1, Takagi fonksiyonu $T$'yi testere dişi dalgalarından kurmuş ve onun hiçbir noktada türevi olmadığını ispatlamıştı (@def:fs-takagi, @thm:fs-takagi-nowhere). Bu kısım, N1'in çizdiği ama incelemediği Weierstrass fonksiyonuna döner (@fig:fs-weierstrass-function). Sonra Baire teoremiyle bu tür fonksiyonların seyrek olmadığını gösterir. Tam $C[0, 1]$ uzayında, hiçbir noktada türevi olmayan fonksiyonlar rezidüel bir küme oluşturur.
+N1, Takagi fonksiyonu $T$'yi testere dişi dalgalarından kurmuş ve onun hiçbir noktada türevi olmadığını ispatlamıştı (@def:fs-takagi, @thm:fs-takagi-nowhere). Bu kısım, N1'in çizdiği ama incelemediği Weierstrass fonksiyonuna döner (@fig:fs-weierstrass-function). Sonra Baire teoremiyle bu tür fonksiyonların nadir olmadığını gösterir. Tam $C[0, 1]$ uzayında, hiçbir noktada türevi olmayan fonksiyonlar rezidüel bir küme oluşturur.
 
 ## Takagi fonksiyonu yeniden
 

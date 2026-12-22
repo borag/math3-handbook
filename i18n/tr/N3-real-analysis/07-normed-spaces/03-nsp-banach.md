@@ -29,7 +29,7 @@ Bir Banach uzayının her kapalı alt uzayı, @thm:cmpl-closed-subspace gereğin
 ::: proof
 Madde 1, @thm:cmpl-bounded-functions içindeki teoremdir. Madde 2 için, sınırlı sürekli fonksiyonların toplamları ve katları sınırlı ve süreklidir, dolayısıyla $C_b(X)$, $B(X)$'in bir alt uzayıdır. $f_n \in C_b(X)$ dizisi $B(X)$'te $f$'ye yakınsasın. Bu, $f_n \to f$ yakınsamasının $X$ üzerinde düzgün olduğu anlamına gelir, bu yüzden $f$, @thm:nsp-uniform-limit gereğince süreklidir. Böylece $C_b(X)$, $B(X)$'te kapalıdır ve @thm:cmpl-closed-subspace gereğince tamdır. Madde 3, $X = K$ alınmış madde 2'dir, çünkü $K$ üzerindeki her sürekli fonksiyon sınırlıdır. $\ell^\infty$ uzayı, $X = \{ 1, 2, 3, \dots \}$ için $B(X)$'tir ve $\ell^2$, @prop:cmpl-l2-complete gereğince tamdır.
 
-$\ell^1$ için $(x^{(n)})$ bir Cauchy dizisi olsun ve $\varepsilon > 0$ alın. $m, n \ge N$ için $\lVert x^{(n)} - x^{(m)} \rVert_1 < \varepsilon$ olacak biçimde bir $N$ seçin. Her $k$ için terimler $|x^{(n)}_k - x^{(m)}_k| \le \lVert x^{(n)} - x^{(m)} \rVert_1$ eşitsizliğini sağlar, bu yüzden bir $x_k$ limitine sahip gerçek sayılardan oluşan bir Cauchy dizisi oluştururlar. $n \ge N$ ve bir $K$ tam sayısı seçin. $m \ge N$ için
+$\ell^1$ için $(x^{(n)})$ bir Cauchy dizisi olsun ve $\varepsilon > 0$ alın. $m, n \ge N$ için $\lVert x^{(n)} - x^{(m)} \rVert_1 < \varepsilon$ olacak biçimde bir $N$ seçin. Her $k$ için terimler $|x^{(n)}_k - x^{(m)}_k| \le \lVert x^{(n)} - x^{(m)} \rVert_1$ eşitsizliğini sağlar, bu yüzden gerçek sayılardan oluşan bir Cauchy dizisi oluştururlar; bu dizinin limiti $x_k$ olsun. $n \ge N$ ve bir $K$ tam sayısı seçin. $m \ge N$ için
 $$ \sum_{k = 1}^{K} \big| x^{(n)}_k - x^{(m)}_k \big| < \varepsilon . $$
 Bu sonlu toplamda $m \to \infty$, sonra $K \to \infty$ yapın. Bu, $\sum_k |x^{(n)}_k - x_k| \le \varepsilon$ sonucunu verir. Yani $x^{(n)} - x$, $\ell^1$ içindedir ve $x = x^{(n)} - (x^{(n)} - x)$ de öyledir. Ayrıca her $n \ge N$ için $\lVert x^{(n)} - x \rVert_1 \le \varepsilon$ olur ve $\ell^1$ içinde $x^{(n)} \to x$ olur.
 :::
@@ -53,7 +53,7 @@ $$ \Big\lVert \sum_{k = 1}^\infty x_k \Big\rVert \le \sum_{k = 1}^\infty \lVert 
 ::: proof
 $V$ tam olsun ve $\sum \lVert x_k \rVert$ yakınsasın. $m > n$ için üçgen eşitsizliği şunu verir:
 $$ \lVert s_m - s_n \rVert = \Big\lVert \sum_{k = n+1}^{m} x_k \Big\rVert \le \sum_{k = n+1}^{m} \lVert x_k \rVert \le \sum_{k = n+1}^{\infty} \lVert x_k \rVert . $$
-Sağ taraf, yakınsak bir gerçek sayı serisinin kuyruğudur, bu yüzden $n \to \infty$ iken $0$'a yakınsar. Böylece $(s_n)$ bir Cauchy dizisidir ve $V$ tam olduğu için yakınsar. Her $n$ için $\lVert s_n \rVert \le \sum_{k \le n} \lVert x_k \rVert$ eşitsizliği geçerlidir ve norm süreklidir, bu yüzden toplam için sınır $n \to \infty$ iken çıkar. Ters yön @exr:nsp-absolute-series alıştırmasındadır.
+Sağ taraf, yakınsak bir gerçek sayı serisinin kuyruğudur, bu yüzden $n \to \infty$ iken $0$'a yakınsar. Böylece $(s_n)$ bir Cauchy dizisidir ve $V$ tam olduğu için yakınsar. Her $n$ için $\lVert s_n \rVert \le \sum_{k \le n} \lVert x_k \rVert$ eşitsizliği geçerlidir ve norm süreklidir, bu yüzden toplam için sınır $n \to \infty$ iken çıkar. Karşıtı @exr:nsp-absolute-series alıştırmasındadır.
 :::
 
 ::: lean thm:nsp-absolute-series
@@ -77,7 +77,7 @@ $\sum \lVert u_k \rVert_\infty \le \sum M_k$ olduğundan $\sum u_k$ serisi $B(X)
 ::: example ex:nsp-cosine-series (Kosinüslerden bir seri)
 $[0, 2\pi]$ üzerinde $u_k(x) = \cos(kx)/k^2$ olsun. O zaman $\lVert u_k \rVert_\infty = 1/k^2 = M_k$ ve $\sum 1/k^2$ yakınsar. Yani seri düzgün yakınsar ve toplamı $f$ süreklidir. $s_n$ kısmi toplamı, $f$ çevresinde yarı genişliği $t_n = \sum_{k > n} 1/k^2$ olan bandın içinde kalır. N8'in Fourier serileri teorisi toplamı kapalı biçimde verir:
 $$ f(x) = \sum_{k = 1}^{\infty} \frac{\cos kx}{k^2} = \frac{\pi^2}{6} - \frac{\pi x}{2} + \frac{x^2}{4} \qquad (0 \le x \le 2\pi) . $$
-$x = 0$ noktasında bütün terimler $M_k$'ya eşittir, bu yüzden $s_n$'den $f$'ye uzaklık $t_n$'ye eşittir ve M-testinin sınırı kesin uzaklıktır. @fig:nsp-m-test, $n = 2$ için bandı gösteriyor; burada $t_2 = \pi^2/6 - \tfrac54 \approx 0.395$.
+$x = 0$ noktasında bütün terimler $M_k$'ye eşittir, bu yüzden $s_n$'den $f$'ye uzaklık $t_n$'ye eşittir ve M-testinin sınırı kesin uzaklıktır. @fig:nsp-m-test, $n = 2$ için bandı gösteriyor; burada $t_2 = \pi^2/6 - \tfrac54 \approx 0.395$.
 :::
 
 ::: figure fig:nsp-m-test {fig=n3-nsp-m-test width=0.85}

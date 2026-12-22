@@ -73,7 +73,7 @@ Madde 2, sonraki kısmın genişleme teoreminden çıkar ve onu orada ispatları
 ::: example ex:cmpl-completions (Tamlamalar)
 1. $(0, 1)$ aralığının olağan metrikle tamlaması $[0, 1]$ aralığıdır. Yeni noktalar, $(1/n)$ dizisinin sınıfı olan $0$ ve $(1 - 1/n)$ dizisinin sınıfı olan $1$'dir.
 2. $\mathbb{R}$'nin $|\arctan x - \arctan y|$ metriğiyle tamlaması iki nokta ekler: $(n)$ ve $(-n)$ dizilerinin sınıfları. $x \mapsto \arctan x$ dönüşümü bu uzayı, tam olan $[-\tfrac{\pi}{2}, \tfrac{\pi}{2}]$ uzayının yoğun alt kümesi $(-\tfrac{\pi}{2}, \tfrac{\pi}{2})$ üzerine götüren bir izometrik gömmedir. Dolayısıyla $[-\tfrac{\pi}{2}, \tfrac{\pi}{2}]$ bir tamlamadır.
-3. $[a, b]$ üzerindeki polinomlar, düzgün uzaklıkla, Weierstrass yaklaşım teoremi (@thm:weierstrass-approximation) gereğince tam olan $C[a, b]$ uzayında yoğundur. Yani onların tamlaması $C[a, b]$'dir.
+3. $[a, b]$ üzerindeki polinomlar, düzgün uzaklıkla tam olan $C[a, b]$ uzayında, Weierstrass yaklaşım teoremi (@thm:weierstrass-approximation) gereğince yoğundur. Yani onların tamlaması $C[a, b]$'dir.
 4. $C[0, 1]$'in $L^1$ uzaklığıyla tamlaması yeni bir uzaydır. Bölüm 13, bu uzayın noktalarını integrallenebilir fonksiyon sınıflarıyla özdeşleştirir.
 :::
 

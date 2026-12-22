@@ -65,7 +65,7 @@ $[0, 1]$ üzerindeki fonksiyonlarla ilgili her önermeyi ispatlayın ya da çür
 ::: exercise exr:leb-compute {level=2 compute=true}
 @alg:leb-bad-intervals içindeki `oscillation` programını kullanın ya da kendi programınızı yazın.
 
-1. Thomae fonksiyonunun $\beta_n(0.1)$ kötü uzunluğunu $n = 10^3, 10^4, 10^5$ için hesaplayın. $n \beta_n(0.1) = 48$ olduğunu açıklayın. İpucu: $[0, 1]$ içinde paydası en çok $10$ olan $33$ kesir vardır ve bunlardan bazıları hücrelerin uç noktalarıdır.
+1. Thomae fonksiyonunun $\beta_n(0.1)$ kötü uzunluğunu $n = 10^3, 10^4, 10^5$ için hesaplayın. Neden $n \beta_n(0.1) = 48$ olduğunu açıklayın. İpucu: $[0, 1]$ içinde paydası en çok $10$ olan $33$ kesir vardır ve bunlardan bazıları hücrelerin uç noktalarıdır.
 2. Şişman Cantor kümesinin gösterge fonksiyonu için $n = 4^k$ hücreyle, $k = 2, \dots, 8$ olmak üzere $\beta_n(\frac12)$ değerini hesaplayın. $\beta_n(\frac12) - \frac12$ değerinin $2 / \sqrt n$'ye yakın olduğunu sayısal olarak gösterin.
 3. $s = 4$ ile `Sampled` fonksiyonunu kullanarak, $[0, 1]$ üzerinde $\sin(1/x)$ için ($0$ noktasındaki değeri $0$ olsun) $n = 10^2, \dots, 10^5$ değerlerinde $\beta_n(0.5)$ değerini tahmin edin. $\sqrt n \, \beta_n(0.5)$ değerinin $1.1$'e yakın kaldığını sayısal olarak gösterin ve $\sqrt n$ çarpanını açıklayın. Tahmin neden tam değerden hiçbir zaman büyük olamaz?
 :::

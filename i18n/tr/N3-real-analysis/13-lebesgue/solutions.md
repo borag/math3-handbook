@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:leb-criterion
 1. Fonksiyon sınırlıdır ve $0$ ile $\frac1n$ noktaları dışında her noktada süreklidir. Bu küme sayılabilirdir, dolayısıyla sıfır ölçülüdür ve fonksiyon integrallenebilirdir.
 2. Fonksiyon, kapalı olan Cantor kümesi $C$'nin dışındaki her noktada süreklidir ve $C$ hiçbir aralık içermediğinden $C$'nin her noktasında süreksizdir. $C$ kümesi sıfır ölçülüdür (@ex:leb-cantor-null), bu yüzden fonksiyon integrallenebilirdir. Bir bölüntünün her parçası $C$ dışında noktalar içerir, bu yüzden alt toplamlar $0$'dır ve integral $0$'dır.
-3. @eq:leb-gap ile yapılan akıl yürütme yalnızca içinde $D_{1/n}$'nin bir noktası bulunan parçaları sayar. $P$'nin bir $x_i$ noktasında salınım $\frac1n$ olabilir, oysa yanındaki iki parçanın her birinin salınımı daha küçük olabilir. Örnek: $x_i$'nin solunda $0$, $x_i$'de $\frac{1}{2n}$, sağında $\frac1n$ olan bir fonksiyon. Bu sonlu sayıdaki noktaların kendi aralıklarına ihtiyacı vardır.
+3. @eq:leb-gap ile yapılan akıl yürütme yalnızca iç kısmında $D_{1/n}$'nin bir noktası bulunan parçaları sayar. $P$'nin bir $x_i$ noktasında salınım $\frac1n$ olabilir, oysa yanındaki iki parçanın her birinin salınımı daha küçük olabilir. Örnek: $x_i$'nin solunda $0$, $x_i$'de $\frac{1}{2n}$, sağında $\frac1n$ olan bir fonksiyon. Bu sonlu sayıdaki noktaların kendi aralıklarına ihtiyacı vardır.
 :::
 
 ::: answer chk:leb-consequences
@@ -80,7 +80,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:leb-digit-seven
-1. $7$ dışındaki $n$ basamağı $d_1, \dots, d_n$ seçmenin her biri için, açılımı $0.d_1 \dots d_n$ ile başlayan sayıların aralığını alın. Bu aralık $[0.d_1 \dots d_n, 0.d_1 \dots d_n + 10^{-n}]$'dir. Böyle $9^n$ seçim vardır ve bunlar $A$'yı örter.
+1. $7$'den farklı $n$ basamağın her $d_1, \dots, d_n$ seçimi için, açılımı $0.d_1 \dots d_n$ ile başlayan sayıların aralığını alın. Bu aralık $[0.d_1 \dots d_n, 0.d_1 \dots d_n + 10^{-n}]$'dir. Böyle $9^n$ seçim vardır ve bunlar $A$'yı örter.
 2. Toplam uzunluk $(9/10)^n$'dir ve $0$'a yakınsar. @exr:leb-interval-kinds gereğince kapalı aralıklara izin vardır.
 3. $0$ ve $2$ basamaklarından oluşan her diziyi, bu ondalık basamaklara sahip sayıya eşleyin. $9$ basamağı içermeyen bir açılım tek olduğundan farklı diziler farklı sayılar verir. $0$ ve $2$ dizileri, köşegen yöntemi gereğince sayılamaz bir küme oluşturur, bu yüzden $A$ sayılamazdır.
 :::
@@ -163,7 +163,7 @@ theorem irrationals_unit :
 $$ \frac{(N + 1)^{1 - s} - 1}{(1 - s) N^{1 - s}} \le \int_0^1 s_n = N^{s - 1} \sum_{k=1}^{N} k^{-s} \le \frac{1}{1 - s} , $$
 ve sol taraf $1/(1 - s)$'e yakınsar.
 2. $\min(f, N)$ fonksiyonu sınırlıdır ve $0$ dışında süreklidir, bu yüzden Riemann integrallenebilirdir. İntegrali $s = 1$ için $1 + \ln N$, $s > 1$ için $N^{1 - 1/s} + (N^{1 - 1/s} - 1)/(s - 1)$'dir. İkisi de $\infty$'a ıraksar. $f$ Lebesgue integrallenebilir olsaydı her $N$ için $\int_0^1 f \ge \int_0^1 \min(f, N)$ olurdu ve bu imkânsızdır.
-3. $\delta_n \to 0$ olsun. $f_n = f \mathbf 1_{[\delta_n, 1]}$ fonksiyonu, $f$ $[\delta_n, 1]$ üzerinde sürekli olduğundan sınırlıdır ve en çok bir süreksizliği vardır. Bu yüzden Riemann integrallenebilirdir ve integrali $\int_{\delta_n}^1 f$'dir. Ayrıca $(0, 1]$ üzerinde $f_n \to f$ ve $|f_n| \le |f|$. @thm:leb-dominated-convergence gereğince $\int_{\delta_n}^1 f \to \int_0^1 f$.
+3. $\delta_n \to 0$ olsun. $f_n = f \mathbf 1_{[\delta_n, 1]}$ fonksiyonu, $f$ fonksiyonu $[\delta_n, 1]$ üzerinde sürekli olduğundan sınırlıdır ve en çok bir süreksizliği vardır. Bu yüzden Riemann integrallenebilirdir ve integrali $\int_{\delta_n}^1 f$'dir. Ayrıca $(0, 1]$ üzerinde $f_n \to f$ ve $|f_n| \le |f|$. @thm:leb-dominated-convergence gereğince $\int_{\delta_n}^1 f \to \int_0^1 f$.
 :::
 
 ::: solution exr:leb-volterra

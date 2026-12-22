@@ -16,7 +16,7 @@ Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli), $C(K)$ uzayının hangi alt kü
 
 ## Kitabın kullandıkları
 
-Bu bölümün ispatları kitabın çoğunu kullandı. Kompaktlık, @thm:sw-lattice içindeki sonlu örtüleri ve bir en iyi yaklaşımın varlığını verdi. Tamlık ve Dini teoremi, $\sqrt t$ için yinelemenin limitini verdi. Bunların her biri, gerçek doğrunun değil, bir metrik uzayın özelliğidir.
+Bu bölümün ispatları kitabın çoğunu kullandı. Kompaktlık, @thm:sw-lattice içindeki sonlu örtüleri ve bir en iyi yaklaşımın varlığını verdi. Tamlık ve Dini teoremi, $\sqrt t$ için yinelemenin limitini verdi. Bunların her biri, gerçek sayı doğrusunun değil, bir metrik uzayın özelliğidir.
 
 ## Buradan nereye
 

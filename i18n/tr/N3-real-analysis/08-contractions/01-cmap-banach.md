@@ -17,10 +17,10 @@ Böyle bir $L$ sayısına $f$'nin bir büzülme sabiti denir.
 ::: lean def:cmap-contraction
 :::
 
-Büzülme dönüşümü, sabiti $1$'den küçük olan bir Lipschitz dönüşümüdür (@def:mcont-lipschitz), bu yüzden süreklidir. @fig:cmap-shrinking-images içinde bir dairenin, düzlemin bir büzülme dönüşümü altındaki görüntüleri küçülür ve tek bir noktada toplanır.
+Büzülme dönüşümü, sabiti $1$'den küçük olan bir Lipschitz dönüşümüdür (@def:mcont-lipschitz), bu yüzden süreklidir. @fig:cmap-shrinking-images içinde bir diskin, düzlemin bir büzülme dönüşümü altındaki görüntüleri küçülür ve tek bir noktada toplanır.
 
 ::: figure fig:cmap-shrinking-images {fig=n3-cmap-shrinking-images width=0.55}
-Bir $D$ dairesi ve $f$ dönüşümü altındaki $f(D), \dots, f^5(D)$ görüntüleri. $f$, düzlemi orijin etrafında $40^\circ$ döndürür, $0.6$ çarpanıyla küçültür ve sonra $(1, 0.4)$ vektörüyle öteler. Yarıçaplar her adımda $0.6$ çarpanıyla küçülür ve daireler $f$'nin $p$ sabit noktasında toplanır.
+Bir $D$ diski ve $f$ dönüşümü altındaki $f(D), \dots, f^5(D)$ görüntüleri. $f$, düzlemi orijin etrafında $40^\circ$ döndürür, $0.6$ çarpanıyla küçültür ve sonra $(1, 0.4)$ vektörüyle öteler. Yarıçaplar her adımda $0.6$ çarpanıyla küçülür ve diskler $f$'nin $p$ sabit noktasında toplanır.
 :::
 
 $f$'nin $n$ kopyasının bileşkesine $f^n$ yazarız; $f^0$ birim dönüşümdür. Bir $x_0$ noktası için $x_n = f^n(x_0)$ dizisi, $x_0$'ın yinelemeler dizisidir ve $x_{n+1} = f(x_n)$ olur.
@@ -91,5 +91,5 @@ $\mathbb{R}$ üzerinde $f(x) = \sqrt{x^2 + 1}$ olsun. Türevi $x/\sqrt{x^2 + 1}$
 ::: check chk:cmap-banach
 1. $f(x) = x/2 + 1$, $\mathbb{R}$'nin bir büzülme dönüşümü müdür? Sabit noktasını ve $f^n(0)$ değerini bulun.
 2. $f(x) = x^2$, $[0, \tfrac13]$'ün bir büzülme dönüşümü müdür? $[0, 1]$'in?
-3. $L = \tfrac12$ sabitli bir büzülme dönüşümü $x$ noktasını $d(x, f(x)) = 10^{-3}$ kadar hareket ettiriyor. $x$'ten sabit noktaya olan uzaklığı sınırlayın.
+3. $L = \tfrac12$ sabitli bir büzülme dönüşümü $x$ noktasını $d(x, f(x)) = 10^{-3}$ kadar hareket ettiriyor. $x$'ten sabit noktaya olan uzaklık için bir üst sınır bulun.
 :::

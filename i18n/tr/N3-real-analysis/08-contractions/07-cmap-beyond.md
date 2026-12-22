@@ -31,7 +31,7 @@ $X = [0, 1]$ üzerinde $f = \sin$ olsun. Ortalama değer teoremine göre $x$ ile
 
 ## Brouwer teoremi
 
-Bölüm 6, her sürekli $f \colon [0, 1] \to [0, 1]$ dönüşümünün bir sabit noktasını ara değer teoremiyle buldu (@ex:mcon-fixed-point). Uzaklıklar üzerine hiçbir koşul gerekmedi. Bedeli şudur: sabit nokta, birim dönüşümnde olduğu gibi, tek olmak zorunda değildir ve yinelemeler onu bulmak zorunda değildir. $f(x) = 1 - x$ için $x_0 = 0$'dan başlayan yinelemeler $0$ ile $1$ arasında sıçrar, oysa sabit nokta $\tfrac12$'dir.
+Bölüm 6, her sürekli $f \colon [0, 1] \to [0, 1]$ dönüşümünün bir sabit noktasını ara değer teoremiyle buldu (@ex:mcon-fixed-point). Uzaklıklar üzerine hiçbir koşul gerekmedi. Bedeli şudur: sabit nokta, birim dönüşümde olduğu gibi, tek olmak zorunda değildir ve yinelemeler onu bulmak zorunda değildir. $f(x) = 1 - x$ için $x_0 = 0$'dan başlayan yinelemeler $0$ ile $1$ arasında sıçrar, oysa sabit nokta $\tfrac12$'dir.
 
 Aralık, $\mathbb{R}$'nin kapalı birim yuvarıdır. Brouwer aynı önermeyi her boyutta ispatladı [@brouwer1911].
 

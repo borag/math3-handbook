@@ -122,7 +122,7 @@ Değerlere $D$ için $(\pm 1, 0)$, $E$ için $\pm(1/\sqrt2, 1/\sqrt2)$ ve $(\pm 
 ::: solution exr:ms-railway
 1. $P$'den geçen bir doğru üzerinde $d(x, y) = \lVert x - y \rVert \le \lVert x \rVert + \lVert y \rVert$. Aksi hâlde $d(x, y) = \lVert x \rVert + \lVert y \rVert \ge \lVert x - y \rVert$.
 2. Madde 1 pozitifliği verir ve simetri açıktır. $P$, $x$ ve $z$ aynı doğru üzerindeyse $d(x, z) = \lVert x - z \rVert \le \lVert x - y \rVert + \lVert y - z \rVert \le d(x, y) + d(y, z)$. Değilse $d(x, z) = \lVert x \rVert + \lVert z \rVert$. $y = P$ için sağ taraf aynıdır. $y \ne P$ için $y$, iki doğrudan birinin, diyelim $x$'ten geçen doğrunun dışındadır. O zaman $d(x, y) = \lVert x \rVert + \lVert y \rVert$ ve $d(y, z) \ge \lVert z \rVert - \lVert y \rVert$.
-3. $P$ ile $x$'ten geçen doğrunun dışındaki bir $y$ noktası, ancak ve ancak $\lVert y \rVert < r - \lVert x \rVert$ olduğunda $B(x, r)$ içindedir. $r \le \lVert x \rVert$ için yuvar, merkezi $x$ ve uzunluğu $2r$ olan doğrunun açık parçasıdır; $r > \lVert x \rVert$ için bu parça ile $P$ merkezli, yarıçapı $r - \lVert x \rVert$ olan açık dairenin birleşimidir. $B(P, r)$ yuvarı Öklid dairesidir.
+3. $P$ ile $x$'ten geçen doğrunun dışındaki bir $y$ noktası, ancak ve ancak $\lVert y \rVert < r - \lVert x \rVert$ olduğunda $B(x, r)$ içindedir. $r \le \lVert x \rVert$ için yuvar, doğrunun, merkezi $x$ ve uzunluğu $2r$ olan açık parçasıdır; $r > \lVert x \rVert$ için bu parça ile $P$ merkezli, yarıçapı $r - \lVert x \rVert$ olan açık dairenin birleşimidir. $B(P, r)$ yuvarı Öklid dairesidir.
 :::
 
 ::: solution exr:ms-chord-arc

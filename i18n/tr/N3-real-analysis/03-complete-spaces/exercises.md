@@ -24,7 +24,7 @@ $f_n$, @prop:cmpl-l1-incomplete içindeki rampalar olsun.
 
 1. $m > n$ için $d_1(f_n, f_m)$ ve $d_\infty(f_n, f_m)$ değerlerini hesaplayın.
 2. $(f_n)$ dizisinin $d_\infty$ için bir Cauchy dizisi olmadığını gösterin.
-3. $[0, \tfrac12]$ üzerinde $0$, $(\tfrac12, 1]$ üzerinde $1$ olan $h$ basamağı için $d_1(f_n, h)$ değerini N1 içindeki integralle hesaplayın.
+3. $[0, \tfrac12]$ üzerinde $0$, $(\tfrac12, 1]$ üzerinde $1$ olan $h$ basamak fonksiyonu için $d_1(f_n, h)$ değerini N1 içindeki integralle hesaplayın.
 :::
 
 ::: exercise exr:cmpl-open-interval {level=2}
@@ -54,7 +54,7 @@ $c_0$, $0$'a yakınsayan gerçek dizilerin kümesi olsun ve $c_{00}$, yalnızca 
 ::: exercise exr:cmpl-cauchy-metric-dependence {level=2}
 $\mathbb{N} = \{1, 2, 3, \dots\}$ üzerinde $d(m, n) = |1/m - 1/n|$ olsun.
 
-1. $d$'nin, açık kümeleri $\mathbb{N}$'nin bütün alt kümeleri olan, yani ayrık metrikle aynı olan bir metrik olduğunu gösterin.
+1. $d$'nin bir metrik olduğunu ve açık kümelerinin, ayrık metriğinkiler gibi, $\mathbb{N}$'nin bütün alt kümeleri olduğunu gösterin.
 2. $(n)$ dizisinin $d$ için limiti olmayan bir Cauchy dizisi olduğunu, ayrık metriğin ise $\mathbb{N}$'yi tam yaptığını gösterin.
 3. $(\mathbb{N}, d)$'nin bir tamlamasını bulun.
 :::
@@ -69,7 +69,7 @@ Mathlib içinde `CompleteSpace X`, `X`'in her Cauchy dizisinin yakınsadığın�
 ::: exercise exr:cmpl-hensel-compute {level=2 compute=true}
 1. @alg:cmpl-hensel için bir program yazın ve $\mathbb{Q}_5$ içinde $-1$'in iki karekökünün 5 tabanındaki ilk 20 basamağını hesaplayın.
 2. İki basamak dizisinin, elde ile basamak basamak toplandığında $5^{20}$ modülünde $0$ ettiğini kontrol edin.
-3. $3^2 = 9 \equiv 2 \pmod 7$ eşitliğinden başlayarak $\mathbb{Q}_7$ içinde $2$'nin kareköklerinin 7 tabanındaki ilk 15 basamağını hesaplayın.
+3. $3^2 = 9 \equiv 2 \pmod 7$ denkliğinden başlayarak $\mathbb{Q}_7$ içinde $2$'nin kareköklerinin 7 tabanındaki ilk 15 basamağını hesaplayın.
 :::
 
 ::: exercise exr:cmpl-completion-details {level=3}
@@ -120,6 +120,6 @@ $P$ tam sayı katsayılı bir polinom, $p$ bir asal ve $x_1$, $P(x_1) \equiv 0 \
 
 1. $x$, $t$ tam sayıları ve $k \ge 1$ için $P(x + t p^k) \equiv P(x) + t p^k P'(x) \pmod{p^{k+1}}$ olduğunu gösterin.
 2. $P(x_k) \equiv 0 \pmod{p^k}$ ve $x_{k+1} \equiv x_k \pmod{p^k}$ olan $x_k$ tam sayılarının var olduğunu ve limitleri olan $\xi \in \mathbb{Z}_p$ elemanının $P$'nin bir kökü olduğunu ispatlayın.
-3. $\xi$'nin, $\xi \equiv x_1 \pmod p$ olan $P$'nin $\mathbb{Z}_p$ içindeki tek kökü olduğunu gösterin.
+3. $P$'nin $\mathbb{Z}_p$ içinde $\xi \equiv x_1 \pmod p$ koşulunu sağlayan tek kökünün $\xi$ olduğunu gösterin.
 4. Bunu $P(x) = x^{p-1} - 1$ için uygulayın ve $\mathbb{Z}_p$'nin, mertebesi $p - 1$'i bölen $p - 1$ tane birim kök içerdiği sonucuna varın.
 :::

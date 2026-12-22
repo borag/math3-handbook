@@ -54,7 +54,7 @@ $e^{-K(t - a)}$ ile çarpın ve $t$ üzerinden maksimum alın: $\lVert \Phi y - 
 
 İspat, @eq:cmap-apriori eşitsizliğinden $\lVert \Phi^k y_0 - y \rVert_K \le 2^{1-k} \lVert \Phi y_0 - y_0 \rVert_K$ sınırını verir. @eq:cmap-weighted-equivalent gereğince düzgün hata, bu sınırın en çok $e^{2L(b - a)}$ katıdır. Bu çarpan uzun bir aralıkta büyüktür ama $k$'ye bağlı değildir.
 
-Matris elemanları sürekli ve $g$ sürekli olan bir $y' = A(t) y + g(t)$ doğrusal sistemi, $[a, b]$ üzerinde $L = \max_t \lVert A(t) \rVert$ ile @eq:cmap-lipschitz koşulunu sağlar. Yani bir doğrusal sistem, katsayılarının sürekli olduğu her aralıkta bir çözümü vardır. Aynısı, $y$'ye göre kısmi türevi sınırlı olan her $f$ için de geçerlidir. Sarkacın sağ tarafı $(y_2, -\sin y_1)$ bunun bir örneğidir.
+Matris elemanları sürekli ve $g$ sürekli olan bir $y' = A(t) y + g(t)$ doğrusal sistemi, $[a, b]$ üzerinde $L = \max_t \lVert A(t) \rVert$ ile @eq:cmap-lipschitz koşulunu sağlar. Yani bir doğrusal sistemin, katsayılarının sürekli olduğu her aralıkta bir çözümü vardır. Aynısı, $y$'ye göre kısmi türevi sınırlı olan her $f$ için de geçerlidir. Sarkacın sağ tarafı $(y_2, -\sin y_1)$ bunun bir örneğidir.
 
 ::: example ex:cmap-picard-gauss ($y' = -2ty$ için Picard yinelemeleri)
 $[0, \tfrac32]$ üzerinde $y' = -2ty$, $y(0) = 1$ problemini alın, $L = 3$. $\varphi_0 = 1$ ile başlayan yinelemeler tümevarımla şunlardır:
@@ -95,7 +95,7 @@ Bir bilgisayar bir fonksiyonu saklayamaz ama değerlerini bir ızgara üzerinde 
 8. $y_0, \dots, y_m$ değerlerini döndürün
 :::
 
-Adım 5, $(y_0, \dots, y_m)$ vektörlerinin ağırlıklı maksimum normu için $q$ sabitli bir büzülme dönüşümüdür. $e^{K(t_j - a)}$ toplamının yamuk kuralıyla değeri, integralini $Lh \coth(Lh)$ çarpanı kadar aşar ve bu çarpan $\tfrac12$ yerine $q$ verir (@exr:cmap-grid-constant). $Lh \le \tfrac12$ için $q < 0.55$ olur. Algoritma döndüğünde $y$'nin adım 5'in sabit noktasına ağırlıklı uzaklığı en çok $\tau$'dur. Bu sabit nokta diferansiyel denklem için yamuk yöntemidir ve hatası $h^2$ mertebesindedir.
+Adım 5, $(y_0, \dots, y_m)$ vektörlerinin ağırlıklı maksimum normu için $q$ sabitli bir büzülme dönüşümüdür. $e^{K(t_j - a)}$ değerlerinin yamuk kuralıyla alınan toplamı, integralin $Lh \coth(Lh)$ katıdır ve bu çarpan $\tfrac12$ yerine $q$ verir (@exr:cmap-grid-constant). $Lh \le \tfrac12$ için $q < 0.55$ olur. Algoritma döndüğünde $y$'nin adım 5'in sabit noktasına ağırlıklı uzaklığı en çok $\tau$'dur. Bu sabit nokta diferansiyel denklem için yamuk yöntemidir ve hatası $h^2$ mertebesindedir.
 
 ```go file=examples/N3/picard/picard.go region=step
 z := make([][]float64, m+1)

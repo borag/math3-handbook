@@ -48,14 +48,14 @@ reviewed_by: ""
 
 ::: solution exr:mcon-which-connected
 1. Bağlantılı değil. Hiperbol üzerinde $x^2 = 1 + y^2 \ge 1$ olduğundan $x \ne 0$'dır ve $x > 0$ ile $x < 0$ yarı düzlemleri onu ayırır.
-2. Bağlantılı. @sec:mcon-images kısmında gösterildiği gibi daire ve doğru parçası bağlantılıdır ve $(1, 0)$ noktasını paylaşır.
+2. Bağlantılı. @sec:mcon-images kısmında gösterildiği gibi disk ve doğru parçası bağlantılıdır ve $(1, 0)$ noktasını paylaşır.
 3. Bağlantılı. $x$ ekseni bağlantılıdır ve $q \in \mathbb{Q}$ için her $\{ q \} \times \mathbb{R}$ doğrusu bağlantılıdır ve eksenle kesişir. @prop:mcon-unions önermesinin 2. maddesi uygulanır.
-4. Bağlantılı. Küme, $[0, \infty)^2$ ve $(-\infty, 0]^2$ kapalı çeyrek düzlemlerinin birleşimidir. Her biri, kendi iki noktası arasındaki doğru parçasını içerir, bu yüzden yol bağlantılıdır ve bağlantılıdır. İkisi $(0, 0)$ noktasını paylaşır.
+4. Bağlantılı. Küme, $[0, \infty)^2$ ve $(-\infty, 0]^2$ kapalı çeyrek düzlemlerinin birleşimidir. Her biri, herhangi iki noktası arasındaki doğru parçasını içerir, bu yüzden yol bağlantılıdır ve bağlantılıdır. İkisi $(0, 0)$ noktasını paylaşır.
 5. Bağlantılı değil. $y > 0$ ve $y < 0$ yarı düzlemleri onu ayırır.
 :::
 
 ::: solution exr:mcon-components-practice
-1. Dört açık çeyrek düzlem. Her $Q$ çeyrek düzlemi bağlantılıdır, çünkü kendi iki noktası arasındaki doğru parçasını içerir. Her $Q$ açıktır, diğer üçünün birleşimi de açıktır, bu yüzden $Q$ küme içinde hem açık hem kapalıdır. $Q$ ile kesişen bağlantılı bir küme $Q$ içinde yer alır. Bu yüzden bileşenler çeyrek düzlemlerdir ve açıktır.
+1. Dört açık çeyrek düzlem. Her $Q$ çeyrek düzlemi bağlantılıdır, çünkü herhangi iki noktası arasındaki doğru parçasını içerir. Her $Q$ açıktır, diğer üçünün birleşimi de açıktır, bu yüzden $Q$ küme içinde hem açık hem kapalıdır. $Q$ ile kesişen bağlantılı bir küme $Q$ içinde yer alır. Bu yüzden bileşenler çeyrek düzlemlerdir ve açıktır.
 2. $\{ k \} \times \mathbb{R}$ doğruları. Her biri bağlantılıdır ve her biri kümenin $(k - \tfrac12, k + \tfrac12) \times \mathbb{R}$ açık şeridiyle kesişimidir, bu yüzden küme içinde hem açık hem kapalıdır. Bileşenler doğrulardır ve açıktır.
 3. Tek noktalar, çünkü küme sayılabilirdir (@exr:mcon-countable) ya da içindeki bağlantılı her alt küme bir aralıktır. $1/n$ noktaları yalıtılmıştır, bu yüzden bileşenleri açıktır. $\{ 0 \}$ bileşeni açık değildir.
 4. Küme $\mathbb{R}$ içinde açıktır, bu yüzden @ex:mcon-open-line örneği gereğince bileşenleri açık aralıklardır. $x > 0$ için koşul, bir $k \ge 0$ için $1/x \in (2k\pi, (2k+1)\pi)$ demektir. Bu, $(1/\pi, \infty)$ aralığını ve $k \ge 1$ için $\big( 1/((2k+1)\pi), 1/(2k\pi) \big)$ aralıklarını verir. $x < 0$ için $j \ge 1$ olmak üzere $\big( -1/((2j-1)\pi), -1/(2j\pi) \big)$ aralıklarını verir.
@@ -64,12 +64,12 @@ reviewed_by: ""
 ::: solution exr:mcon-annulus-path
 1. $\gamma(t) = \tfrac32 \big( \cos(\pi(1 - t)), \sin(\pi(1 - t)) \big)$ yolu, yarıçapı $\tfrac32$ olan çemberin üst yarısı boyunca ilerler.
 2. $x \in A$ için, $x$ noktasından $\tfrac32 x / \lVert x \rVert$ noktasına giden doğru parçası bir ışın üzerindedir ve noktalarının normları $\lVert x \rVert$ ile $\tfrac32$ arasındadır, bu yüzden $A$ içinde kalır. Yarıçapı $\tfrac32$ olan çemberin iki noktası, çemberin bir yayıyla birleştirilir. Art arda üç yol, $A$'nın herhangi iki noktasını birleştirir.
-3. İlk doğru parçası olmadan $A$, $(1, 2) \times (0, 2\pi)$ kümesinin $(r, \theta) \mapsto (r \cos \theta, r \sin \theta)$ altındaki görüntüsüdür. Bu küme kendi iki noktası arasındaki doğru parçasını içerir, bu yüzden bağlantılıdır ve görüntüsü de öyledir. İki doğru parçası da çıkarılırsa, $A$'nın $x$ ekseni üzerindeki bütün noktaları kalktığı için $y > 0$ ve $y < 0$ yarı düzlemleri kümeyi ayırır.
+3. İlk doğru parçası olmadan $A$, $(1, 2) \times (0, 2\pi)$ kümesinin $(r, \theta) \mapsto (r \cos \theta, r \sin \theta)$ altındaki görüntüsüdür. Bu küme herhangi iki noktası arasındaki doğru parçasını içerir, bu yüzden bağlantılıdır ve görüntüsü de öyledir. İki doğru parçası da çıkarılırsa, $A$'nın $x$ ekseni üzerindeki bütün noktaları kalktığı için $y > 0$ ve $y < 0$ yarı düzlemleri kümeyi ayırır.
 :::
 
 ::: solution exr:mcon-closure-interior
 1. $U$ ve $V$ kümeleri $A$'yı ayırmaz, bu yüzden $A$ bunlardan birinde, diyelim $U$'da yer alır. O zaman $A \cap V = \emptyset$ olur, çünkü $A \subseteq B$'dir ve $B$'nin hiçbir noktası iki kümede birden değildir. $b \in B \cap V$ alın. $V$ açık olduğundan $b$ çevresinde bir yuvar $V$ içinde kalır ve $b \in \overline{A}$ olduğundan bu yuvar $A$ ile kesişir. Bu, $A \cap V = \emptyset$ ile çelişir.
-2. Daireler bağlantılıdır ve $(0, 0)$ noktasını paylaşır, bu yüzden birleşimleri bağlantılıdır. $(0, 0)$ noktası iç nokta değildir: $y \ne 0$ olan $(0, y)$ noktaları iki merkezden de $\sqrt{1 + y^2} > 1$ uzaklıktadır. Bu yüzden iç, iki açık dairenin birleşimidir; bunlar ayrıktır ve açıktır, ve onu ayırırlar.
+2. Diskler bağlantılıdır ve $(0, 0)$ noktasını paylaşır, bu yüzden birleşimleri bağlantılıdır. $(0, 0)$ noktası iç nokta değildir: $y \ne 0$ olan $(0, y)$ noktaları iki merkezden de $\sqrt{1 + y^2} > 1$ uzaklıktadır. Bu yüzden iç, iki açık diskin birleşimidir; bunlar ayrıktır ve açıktır, ve onu ayırırlar.
 3. $[0, 1]$ aralığı bağlantılıdır ve sınırı olan $\{ 0, 1 \}$ bağlantılı değildir.
 4. $\mathbb{R}$'nin bağlantılı bir alt kümesi bir aralıktır. Uçları $a < b$ olan bir aralığın içi, sonsuz uçlar için olağan kabulle $(a, b)$'dir ve bir noktanın içi boştur. İkisi de bağlantılıdır.
 :::
@@ -83,7 +83,7 @@ reviewed_by: ""
 ::: solution exr:mcon-sphere
 1. Dönüşüm süreklidir ve $S$'nin her noktasını sabit bırakır, bu yüzden $\mathbb{R}^n \setminus \{ 0 \}$ kümesini $S$ üzerine gönderir. $n \ge 2$ için $\mathbb{R}^n \setminus \{ 0 \}$ uzayı @ex:mcon-line-plane örneği gereğince bağlantılıdır, bu yüzden $S$ de @thm:mcon-image gereğince bağlantılıdır.
 2. $S \setminus \{ N \}$ üzerinde $x_n < 1$'dir, bu yüzden $\sigma$ süreklidir. Verilen dönüşüme $\tau(u)$ diyelim. Kısa bir hesap $\lVert \tau(u) \rVert = 1$ verir ve $\tau(u)$'nun son koordinatı $1$'den küçüktür. O zaman $\sigma(\tau(u)) = u$ olur, çünkü $1 - (\lVert u \rVert^2 - 1)/(\lVert u \rVert^2 + 1) = 2/(\lVert u \rVert^2 + 1)$'dir. Tersine, $x \in S \setminus \{ N \}$ ve $u = \sigma(x)$ için, $\sum_{i < n} x_i^2 = 1 - x_n^2$ bağıntısı $\lVert u \rVert^2 + 1 = 2/(1 - x_n)$ verir. Buradan $\tau(u) = x$ çıkar. İki dönüşüm de süreklidir.
-3. $p$ noktasını $N$'ye gönderen $\mathbb{R}^n$'nin bir ortogonal dönüşümü $S$'yi $S$ üzerine gönderir ve bir izometridir. Bu yüzden $S \setminus \{ p \}$, $S \setminus \{ N \}$ ile ve bağlantılı olan $\mathbb{R}^{n-1}$ ile homeomorftur. Bu yüzden $S$'nin kesim noktası yoktur. $n \ge 3$ için $\mathbb{R}^{n-1}$ uzayının @ex:mcon-line-plane örneği gereğince kesim noktası yoktur, oysa $\mathbb{R}$'nin her noktası bir kesim noktasıdır.
+3. $\mathbb{R}^n$'nin, $p$ noktasını $N$'ye gönderen bir ortogonal dönüşümü $S$'yi $S$ üzerine gönderir ve bir izometridir. Bu yüzden $S \setminus \{ p \}$, $S \setminus \{ N \}$ ile ve bağlantılı olan $\mathbb{R}^{n-1}$ ile homeomorftur. Bu yüzden $S$'nin kesim noktası yoktur. $n \ge 3$ için $\mathbb{R}^{n-1}$ uzayının @ex:mcon-line-plane örneği gereğince kesim noktası yoktur, oysa $\mathbb{R}$'nin her noktası bir kesim noktasıdır.
 :::
 
 ::: solution exr:mcon-product
@@ -126,7 +126,7 @@ example {X : Type*} [TopologicalSpace X] {s : Set X} (h : IsPathConnected s) :
 
 ::: solution exr:mcon-injections
 1. $f \colon S \to \mathbb{R}$ sürekli bir birebir dönüşüm olsun. Çember kompakttır, bu yüzden @thm:mcont-compact-bijection gereğince $f$, $f(S)$ üzerine bir homeomorfizmadır. $f(S)$ kümesi kompakt ve bağlantılıdır, bu yüzden bir $[m, M]$ aralığıdır ve $f$ birebir olduğundan $m < M$'dir. Bu, @ex:mcon-intervals-circle ile çelişir.
-2. $\mathbb{R}^2$'den $\mathbb{R}$'ye sürekli bir birebir dönüşümun çembere kısıtlaması da sürekli bir birebir dönüşüm olurdu.
+2. $\mathbb{R}^2$'den $\mathbb{R}$'ye sürekli bir birebir dönüşümün çembere kısıtlaması da sürekli bir birebir dönüşüm olurdu.
 3. $x(t)$ ve $y(t)$ noktaları $I$ içindedir ve $p < q$, $r < s$ olduğundan her $t \in [0, 1]$ için $x(t) < y(t)$'dir. $h(t) = f(y(t)) - f(x(t))$ fonksiyonu süreklidir ve $h(0) = f(q) - f(p) < 0$, $h(1) = f(s) - f(r) > 0$'dır. @cor:mcon-ivt gereğince $h(t) = 0$ olan bir $t$ vardır, yani $f$ iki farklı $x(t)$ ve $y(t)$ noktasında aynı değeri alır. Bu, $f$'nin birebir olmasıyla çelişir.
 :::
 
@@ -152,7 +152,7 @@ example {X : Type*} [TopologicalSpace X] {s : Set X} (h : IsPathConnected s) :
 
 ::: solution exr:mcon-sierpinski
 1. Yalnızca $F_1, \dots, F_m$ kümelerinin boş olmadığını ve $m \ge 2$ olduğunu varsayın. O zaman $F_1$ kapalıdır ve tümleyeni $F_2 \cup \dots \cup F_m$ kapalıdır. Bu yüzden $F_1$, $[0, 1]$ içinde hem açık hem kapalıdır, boş değildir ve $[0, 1]$'in tamamı değildir. Bu, @thm:mcon-intervals ile çelişir.
-2. $F_k$, $[a, b]$ ile kesişmiyorsa $a' = a$ ve $b' = b$ alın. Aksi hâlde $a$ ya da $b$, $F_k$ içinde değildir, çünkü farklı kümelerde yer alırlar; simetriyle $a \notin F_k$ olsun. $F_k \cap [a, b]$ kümesi kapalı, sınırlı ve boş değildir, bu yüzden bir en küçük noktası $c$ vardır ve $c > a$'dır. $a \in F_i$ olsun, $i \ne k$. $F_i \cap [a, c]$ kümesinin bir en büyük noktası $a'$ vardır ve $c \in F_k$ olduğundan $a' < c$'dir. Herhangi bir $b' \in (a', c)$ alın ve $b' \in F_m$ olsun. O zaman $m \ne i$'dir, çünkü $a'$, $F_i$'nin $[a, c]$ içindeki en büyük noktasıdır. $[a', b']$ aralığı $[a, c)$ içinde yer alır, bu yüzden $F_k$ ile kesişmez.
+2. $F_k$, $[a, b]$ ile kesişmiyorsa $a' = a$ ve $b' = b$ alın. Aksi hâlde $a$ ya da $b$, $F_k$ içinde değildir, çünkü farklı kümelerde yer alırlar; simetriyle $a \notin F_k$ olsun. $F_k \cap [a, b]$ kümesi kapalı ve sınırlıdır, ayrıca boş değildir, bu yüzden bir en küçük noktası $c$ vardır ve $c > a$'dır. $a \in F_i$ olsun, $i \ne k$. $F_i \cap [a, c]$ kümesinin bir en büyük noktası $a'$ vardır ve $c \in F_k$ olduğundan $a' < c$'dir. Herhangi bir $b' \in (a', c)$ alın ve $b' \in F_m$ olsun. O zaman $m \ne i$'dir, çünkü $a'$, $F_i$'nin $[a, c]$ içindeki en büyük noktasıdır. $[a', b']$ aralığı $[a, c)$ içinde yer alır, bu yüzden $F_k$ ile kesişmez.
 3. İki farklı kümede yer alan $a_0 < b_0$ alın ve $J_0 = [a_0, b_0]$ olsun. $k = 1, 2, \dots$ için madde 2, $J_k \cap F_k = \emptyset$ olan iç içe kapalı $J_k$ aralıklarını verir. @prop:reals-nested-intervals gereğince bir $x$ noktası her $J_k$ içinde yer alır. O zaman $x$ hiçbir $F_k$ içinde değildir ama $x \in [0, 1]$'dir.
 4. Madde 2 ve 3'te yalnızca uçları farklı kümelerde olan bir $[a, b]$ aralığı kullanıldı, bu yüzden aynı ispat $\mathbb{R}$ için de çalışır. $\mathbb{Q}$ uzayı, $q \in \mathbb{Q}$ için sayılabilir çoklukta $\{ q \}$ kapalı kümesinin birleşimidir, bu yüzden sonuç orada geçersizdir. İspatta, iç içe aralıkların ortak noktasının rasyonel olması gerekmez.
 :::

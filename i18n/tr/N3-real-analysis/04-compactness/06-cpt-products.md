@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir $K$ uzayının açık örtüsü, birleşimi $K$ olan açık kümelerin bir ailesidir. Bu kümelerin tümleyenleri, kesişimi boş olan kapalı kümelerdir. Yani açık kümeler ve birleşimler hakkında bir ifade olan kompaktlık, kapalı kümeler ve kesişimlerle yeniden ifade edilebilir. Bu yeniden ifade, Bölüm 3'ün vaat ettiği iç içe aralıkların kompakt biçimini verir.
+Bir $K$ uzayının açık örtüsü, birleşimi $K$ olan açık kümelerin bir ailesidir. Bu kümelerin tümleyenleri, kesişimi boş olan kapalı kümelerdir. Yani açık kümeler ve birleşimler hakkında bir ifade olan kompaktlık, kapalı kümeler ve kesişimlerle yeniden ifade edilebilir. Bu yeniden ifade, iç içe aralıkların, Bölüm 3'ün söz verdiği kompakt biçimini verir.
 
 ::: definition def:cpt-fip (Sonlu kesişim özelliği)
 Bir $(F_i)_{i \in I}$ kümeler ailesinin her sonlu alt ailesinin kesişimi boş değilse, bu aile **sonlu kesişim özelliği**ni (finite intersection property) taşır: tüm $i_1, \dots, i_n \in I$ için $F_{i_1} \cap \dots \cap F_{i_n} \ne \emptyset$.
@@ -18,11 +18,11 @@ Bir $(F_i)_{i \in I}$ kümeler ailesinin her sonlu alt ailesinin kesişimi boş 
 $n \ge 1$ olmak üzere $\mathbb{R}$ içindeki $[n, \infty)$ kapalı kümeleri sonlu kesişim özelliğini taşır, çünkü bunların sonlu bir kesişimi, $n$'si en büyük olan kümedir. Bunların kesişimi boştur. $(0, 1]$ içinde $(0, 1/n]$ kapalı kümeleri de aynı biçimde davranır. İki uzay da kompakt değildir ve sonraki önerme bunun nedeninin bu olduğunu söyler.
 
 ::: proposition prop:cpt-fip (Kapalı kümelerle kompaktlık)
-Bir $K$ metrik uzayı, ancak ve ancak sonlu kesişim özelliğini taşıyan $K$'nin her kapalı kümeler ailesinin kesişimi boş değilse kompakttır.
+Bir $K$ metrik uzayı, ancak ve ancak $K$'nin sonlu kesişim özelliğini taşıyan her kapalı kümeler ailesinin kesişimi boş değilse kompakttır.
 :::
 
 ::: proof
-$K$ kompakt olsun ve $(F_i)$, sonlu kesişim özelliğini taşıyan $K$'nin kapalı kümelerinden oluşan bir aile olsun. $\bigcap_i F_i$ kümesinin boş olduğunu varsayın. $U_i = K \setminus F_i$ kümeleri açıktır ve birleşimleri $K \setminus \bigcap_i F_i = K$'dir. Sonlu bir alt örtü olan $U_{i_1}, \dots, U_{i_n}$ için $F_{i_1} \cap \dots \cap F_{i_n} = K \setminus (U_{i_1} \cup \dots \cup U_{i_n}) = \emptyset$ olur. Bu, sonlu kesişim özelliğiyle çelişir.
+$K$ kompakt olsun ve $(F_i)$, $K$'nin kapalı kümelerinden oluşan ve sonlu kesişim özelliğini taşıyan bir aile olsun. $\bigcap_i F_i$ kümesinin boş olduğunu varsayın. $U_i = K \setminus F_i$ kümeleri açıktır ve birleşimleri $K \setminus \bigcap_i F_i = K$'dir. Sonlu bir alt örtü olan $U_{i_1}, \dots, U_{i_n}$ için $F_{i_1} \cap \dots \cap F_{i_n} = K \setminus (U_{i_1} \cup \dots \cup U_{i_n}) = \emptyset$ olur. Bu, sonlu kesişim özelliğiyle çelişir.
 
 Tersine, $(U_i)$, $K$'nin sonlu alt örtüsü olmayan bir açık örtüsü olsun. $F_i = K \setminus U_i$ kümeleri kapalıdır. Sonlu bir kesişim $F_{i_1} \cap \dots \cap F_{i_n}$, $U_{i_1} \cup \dots \cup U_{i_n}$ kümesinin tümleyenidir. Bu birleşim $K$'nin tamamı olmadığından kesişim boş değildir. Ama $\bigcap_i F_i = K \setminus \bigcup_i U_i$ boştur. Demek ki koşul sağlanmaz.
 :::
@@ -37,7 +37,7 @@ $K_1 \supseteq K_2 \supseteq K_3 \supseteq \cdots$, bir $X$ metrik uzayının bo
 :::
 
 ::: proof
-Her $K_n$, @prop:cpt-closed-bounded gereğince $X$ içinde kapalıdır, dolayısıyla kompakt $K_1$ uzayının bir kapalı kümesidir. Kümeler iç içe ve boş değildir, bu yüzden sonlu kesişim özelliğini taşırlar. @prop:cpt-fip önermesi $K_1$ uzayına uygulanınca kesişimlerinin boş olmadığı görülür. Kesişim kapalıdır ve $K_1$ içinde yer alır, bu yüzden @prop:cpt-closed-subset gereğince kompakttır.
+Her $K_n$, @prop:cpt-closed-bounded gereğince $X$ içinde kapalıdır, dolayısıyla kompakt $K_1$ uzayının bir kapalı kümesidir. Kümeler iç içedir ve hiçbiri boş değildir, bu yüzden sonlu kesişim özelliğini taşırlar. @prop:cpt-fip önermesi $K_1$ uzayına uygulanınca kesişimlerinin boş olmadığı görülür. Kesişim kapalıdır ve $K_1$ içinde yer alır, bu yüzden @prop:cpt-closed-subset gereğince kompakttır.
 :::
 
 ::: lean cor:cpt-nested-compact
@@ -99,7 +99,7 @@ $d(x^{(k)}, x) \to 0$ ise $\min(d_n(x^{(k)}_n, x_n), 1) \le 2^n d(x^{(k)}, x) \t
 G1'deki Tychonoff teoremi, çarpım üzerinde uygun bir açık küme kavramı için, kompakt uzayların her çarpımının kompakt olduğunu söyler. Sayılamaz sayıda çarpanla bir metrik yoktur ve ispat, köşegenin yerine seçim aksiyomunu gerektirir.
 
 ::: check chk:cpt-products
-1. $F_n = \{ x \in \ell^2 : d_2(x, 0) \le 1, \ x_1 = \dots = x_n = 0 \}$ kapalı kümelerinin iç içe ve boş olmadığını gösterin. Kesişimleri nedir?
-2. $\ell^2$ içinde $G_n = \{ e^{(k)} : k \ge n \}$ olsun. $G_n$ kümelerinin kapalı, sınırlı, iç içe ve boş olmadığını, kesişimlerinin ise boş olduğunu gösterin. Bu neden @cor:cpt-nested-compact ile çelişmez?
+1. $F_n = \{ x \in \ell^2 : d_2(x, 0) \le 1, \ x_1 = \dots = x_n = 0 \}$ kapalı kümelerinin iç içe olduğunu ve boş olmadığını gösterin. Kesişimleri nedir?
+2. $\ell^2$ içinde $G_n = \{ e^{(k)} : k \ge n \}$ olsun. $G_n$ kümelerinin kapalı, sınırlı ve iç içe olduğunu, boş olmadığını, kesişimlerinin ise boş olduğunu gösterin. Bu neden @cor:cpt-nested-compact ile çelişmez?
 3. $\{0, 1\}^{\mathbb{N}}$ içinde $0, 0, 0, \dots$ dizisi ile $1, 1, 1, \dots$ dizisi arasındaki uzaklık nedir? $\sigma$ ile yalnızca $n$'inci yerde $\sigma$'dan farklı olan dizi arasındaki uzaklık nedir?
 :::

@@ -24,7 +24,7 @@ Kompakt bir küme, @prop:cpt-closed-bounded gereğince kapalı ve sınırlıdır
 Ana teorem dizilerden geçtiği için bu ispat da dizilerden geçer. Özgün ispatlar yalnızca örtülerle ve ikiye bölmeyle çalışıyordu. İşte böyle bir ispat. Cantor kesişim teoreminin içindeki kullanım dışında dizi kullanmaz.
 
 ::: proof (İkinci bir ispat, ikiye bölerek)
-@prop:cpt-closed-subset gereğince bir $Q_0 = [-R, R]^m$ küpünün kompakt olduğunu göstermek yeter, çünkü kapalı ve sınırlı her küme böyle bir küpün içinde yer alır. Üç metriğin açık kümeleri aynıdır, dolayısıyla açık örtüleri de aynıdır ve $d_\infty$ kullanabiliriz. Bu metrikte bir küpün çapı kenarına eşittir. $\mathcal{U}$, $Q_0$ için bir açık örtü olsun hiçbir sonlu alt ailenin $Q_0$'ı örtmediğini varsayın.
+@prop:cpt-closed-subset gereğince bir $Q_0 = [-R, R]^m$ küpünün kompakt olduğunu göstermek yeter, çünkü kapalı ve sınırlı her küme böyle bir küpün içinde yer alır. Üç metriğin açık kümeleri aynıdır, dolayısıyla açık örtüleri de aynıdır ve $d_\infty$ kullanabiliriz. Bu metrikte bir küpün çapı kenarına eşittir. $\mathcal{U}$, $Q_0$ için bir açık örtü olsun ve hiçbir sonlu alt ailenin $Q_0$'ı örtmediğini varsayın.
 
 $Q_0$'ın her kenarını ikiye bölün. Bu, $Q_0$'ı kenarı $R$ olan $2^m$ kapalı küpe ayırır. Bunların her birinin sonlu bir alt örtüsü olsaydı, hepsi birlikte $Q_0$ için bir sonlu alt örtü verirdi. Demek ki bu küpler arasında sonlu alt örtüsü olmayan bir $Q_1$ küpü vardır. Bunu yineleyerek $Q_0 \supseteq Q_1 \supseteq Q_2 \supseteq \cdots$ kapalı küplerini buluruz. Burada $Q_k$'nin kenarı $2R/2^k$'dir ve sonlu alt örtüsü yoktur (@fig:cpt-bisection).
 
@@ -53,7 +53,7 @@ Aynısı $\ell^1$ ve $\ell^\infty$ uzaylarının kapalı birim yuvarları için 
 
 ## Hilbert küpü
 
-$\ell^2$ içinde kompakt kümeler vardır ama uzaklarda ince olmaları gerekir. Standart örnek, $n$'inci terimin uzunluğu $n$ ile küçülen bir aralıkta değişmesine izin verir.
+$\ell^2$ içinde kompakt kümeler vardır ama uzaklarda ince olmaları gerekir. Standart örnek, $n$'inci terimin, uzunluğu $n$ büyüdükçe küçülen bir aralıkta değişmesine izin verir.
 
 ::: definition def:cpt-hilbert-cube (Hilbert küpü)
 $\ell^2$ uzayının $d_2$ metriğiyle donatılmış
@@ -67,7 +67,7 @@ kümesine **Hilbert küpü** (Hilbert cube) denir.
 $0 \le x_n \le 1/n$ koşulunu sağlayan her dizi $\ell^2$ içindedir, çünkü $\sum 1/n^2$ yakınsar. Yani $H$, $[0, 1/n]$ aralıklarının çarpımıdır ve $\ell^2$ içine yerleştirilmiştir (@fig:cpt-hilbert-cube).
 
 ::: figure fig:cpt-hilbert-cube {fig=n3-cpt-hilbert-cube width=1}
-Hilbert küpünün bir $x$ noktası. Gri çubuklar $n = 1, \dots, 14$ için $[0, 1/n]$ aralıklarıdır ve renkli noktalar, her çubukta bir tane olmak üzere $x_n$ terimlerini gösterir. Çubuklar küçülür, bu yüzden küpün her noktası için uzaktaki terimler aynı anda küçüktür.
+Hilbert küpünün bir $x$ noktası. Gri çubuklar $n = 1, \dots, 14$ için $[0, 1/n]$ aralıklarıdır ve renkli noktalar, her çubukta bir tane olmak üzere $x_n$ terimlerini gösterir. Çubuklar küçülür, bu yüzden küpün bütün noktaları için uzaktaki terimler aynı anda küçüktür.
 :::
 
 ::: proposition prop:cpt-hilbert-cube (Hilbert küpü kompakttır)
@@ -92,6 +92,6 @@ $N$'inci yerden sonra sıfır olan diziler, $d_2$ metriğiyle $\mathbb{R}^N$ uza
 
 ## R^n içinde kompakt kümeler yeniden {#sec:cpt-link-n2 link=N2}
 
-N2, Bölüm 2, $\mathbb{R}^n$ uzayının kompakt kümesini dizilerle (@def:compact-rn), yani dizisel kompakt küme olarak tanımladı. Bunların kapalı ve sınırlı kümeler olduğunu (@thm:heine-borel), $\mathbb{R}^n$ içindeki Bolzano ve Weierstrass teoremiyle (@thm:bolzano-weierstrass-rn) ispatladı. Oradaki bir not (@rem:top-open-covers) kompaktlığı açık örtülerle anlattı ve @exr:top-lebesgue-number, $\mathbb{R}^n$ içinde Lebesgue sayısı lemmasını ispatlayıp ondan sonlu alt örtüleri çıkardı.
+N2, Bölüm 2, $\mathbb{R}^n$ uzayının kompakt kümesini dizilerle (@def:compact-rn), yani dizisel kompakt küme olarak tanımladı. Bunların kapalı ve sınırlı kümeler olduğunu (@thm:heine-borel), $\mathbb{R}^n$ içindeki Bolzano ve Weierstrass teoremiyle (@thm:bolzano-weierstrass-rn) ispatladı. Oradaki bir açıklama (@rem:top-open-covers) kompaktlığı açık örtülerle anlattı ve @exr:top-lebesgue-number, $\mathbb{R}^n$ içinde Lebesgue sayısı lemmasını ispatlayıp ondan sonlu alt örtüleri çıkardı.
 
 Bu bölüm o sonuçları her metrik uzaya yerleştirir. N2'deki dizisel tanım ile burada kullanılan örtüler yoluyla tanım, @thm:cpt-sequential-equivalence gereğince her metrik uzayda örtüşür. Dizisel kompakt bir kümenin kompakt olduğunun ispatı, @exr:top-lebesgue-number alıştırmasındaki akıl yürütmenin, $\mathbb{R}^n$ küpleri yerine sonlu bir $\delta$-ağı konmuş biçimidir. Taşınmayan şey, sınırlıdan kompakta geçiş adımıdır. $\mathbb{R}^n$ içinde sınırlı bir küme tümüyle sınırlıdır; $\ell^2$, $\ell^\infty$ ve $C[0, 1]$ içinde ise olmak zorunda değildir. Bu yüzden bu uzaylarda kapalı ve sınırlı olmanın yerini kapalı ve tümüyle sınırlı olmak alır; dizi kümeleri için ise kapalı, sınırlı ve kuyrukları düzgün olarak küçük olmak alır.

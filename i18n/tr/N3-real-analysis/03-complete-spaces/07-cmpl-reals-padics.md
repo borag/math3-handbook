@@ -27,7 +27,7 @@ $\mathbb{Q}$'nun $p$-adik uzaklığa göre tamlaması, **p-adik sayı**ların (p
 ::: lean def:cmpl-p-adic-numbers
 :::
 
-Rasyonel sayıların toplamı ve çarpımı, gerçek sayılarda olduğu gibi $\mathbb{Q}_p$'ye genişler. $(x_n)$ ve $(y_n)$ dizilerinin sınıflarının toplamı $(x_n + y_n)$ sınıfıdır, çarpımı ise $(x_n y_n)$ sınıfıdır. Bu işlemlerle $\mathbb{Q}_p$ bir cisimdir ve orada $|\xi \eta|_p = |\xi|_p |\eta|_p$ ile $|\xi + \eta|_p \le \max(|\xi|_p, |\eta|_p)$ kuralları geçerlidir (@exr:cmpl-qp-field). Özellikle $\mathbb{Q}_p$ bir ultrametrik uzaydır. $\mathbb{Q}_p$ cismi $\mathbb{R}$'den birçok bakımdan farklıdır. Bu kısmın son alt başlığı bunlardan birini gösterir: $\mathbb{Q}_5$ içinde $-1$'in bir karekökü vardır, bu yüzden $\mathbb{Q}_5$ sıralı bir cisim değildir.
+Rasyonel sayıların toplamı ve çarpımı, gerçek sayılarda olduğu gibi $\mathbb{Q}_p$'ye genişler. $(x_n)$ ve $(y_n)$ dizilerinin sınıflarının toplamı $(x_n + y_n)$ sınıfıdır, çarpımı ise $(x_n y_n)$ sınıfıdır. Bu işlemlerle $\mathbb{Q}_p$ bir cisimdir ve orada $|\xi \eta|_p = |\xi|_p |\eta|_p$ ile $|\xi + \eta|_p \le \max(|\xi|_p, |\eta|_p)$ kuralları geçerlidir (@exr:cmpl-qp-field). Özellikle $\mathbb{Q}_p$ bir ultrametrik uzaydır. $\mathbb{Q}_p$ cismi $\mathbb{R}$'den birçok bakımdan farklıdır. Bu kısmın sonu bunlardan birini gösterir: $\mathbb{Q}_5$ içinde $-1$'in bir karekökü vardır, bu yüzden $\mathbb{Q}_5$ sıralı bir cisim değildir.
 
 Bir $p$-adik tam sayının, gerçek sayının ondalık basamakları gibi, $p$ tabanında basamakları vardır; tek fark basamakların sola doğru ilerlemesidir. $c_k \in \{0, 1, \dots, p - 1\}$ basamakları için $s_n = c_0 + c_1 p + \dots + c_{n-1} p^{n-1}$ kısmi toplamları, $|s_{n+1} - s_n|_p = |c_n p^n|_p \le p^{-n}$ olan tam sayılardır. @prop:cmpl-geometric-steps gereğince bunlar bir Cauchy dizisi oluşturur, bu yüzden
 $$ c_0 + c_1 p + c_2 p^2 + \cdots $$
@@ -35,7 +35,7 @@ serisi $\mathbb{Q}_p$ içinde yakınsar ve limiti $\mathbb{Z}_p$ içindedir. Ör
 
 ## 5-adik sayılarda $-1$'in bir karekökü
 
-Hiçbir gerçek sayının karesi $-1$ değildir. $\mathbb{Q}_5$ içinde böyle bir sayı vardır ve onu basamak basamak buluruz. İlk basamak $x^2 + 1 \equiv 0 \pmod 5$ denkliğini çözmelidir ve $2^2 + 1 = 5$ olduğundan $x = 2$ çözer. Sonraki adım, $25$ modülünde $2$ ile $5$ modülünde uyuşan bir çözüm bulur ve böyle sürer. Bir çözümü $p^k$ modülünden $p^{k+1}$ modülüne yükselten bu yönteme Hensel lemması denir.
+Hiçbir gerçek sayının karesi $-1$ değildir. $\mathbb{Q}_5$ içinde böyle bir sayı vardır ve onu basamak basamak buluruz. İlk basamak $x^2 + 1 \equiv 0 \pmod 5$ denkliğini çözmelidir ve $2^2 + 1 = 5$ olduğundan $x = 2$ çözer. Sonraki adım, $25$ modülünde bir çözüm bulur; bu çözüm $5$ modülünde $2$ ile uyuşur ve böyle sürer. Bir çözümü $p^k$ modülünden $p^{k+1}$ modülüne yükselten bu yönteme Hensel lemması denir.
 
 ::: proposition prop:cmpl-hensel-five ($\mathbb{Q}_5$ içinde $-1$'in bir karekökü)
 Her $k$ için
@@ -56,7 +56,7 @@ Kuruluşa göre $|x_{k+1} - x_k|_5 \le 5^{-k}$ olur, bu yüzden @prop:cmpl-geome
 
 $\xi$'nin 5 tabanındaki basamakları ispattaki $t$ sayılarıdır, @fig:cmpl-five-adic-digits içindeki gibi:
 $$ \xi = 2 + 1 \cdot 5 + 2 \cdot 5^2 + 1 \cdot 5^3 + 3 \cdot 5^4 + 4 \cdot 5^5 + 2 \cdot 5^6 + 3 \cdot 5^7 + \cdots . $$
-Öbür karekök $-\xi$'dir ve ilk basamağı $3$'tür. $\mathbb{Q}_3$ içinde $-1$'in karekökü yoktur, çünkü daha $x^2 + 1 \equiv 0 \pmod 3$ denkliğinin çözümü yoktur (@exr:cmpl-squares-qp). Böylece $\mathbb{Q}_3$, $\mathbb{Q}_5$ ve $\mathbb{R}$ cisimlerinin hepsi aynı $\mathbb{Q}$ cisminin birbirinden farklı tamlamalarıdır.
+Öbür karekök $-\xi$'dir ve ilk basamağı $3$'tür. $\mathbb{Q}_3$ içinde $-1$'in karekökü yoktur, çünkü $x^2 + 1 \equiv 0 \pmod 3$ denkliğinin bile çözümü yoktur (@exr:cmpl-squares-qp). Böylece $\mathbb{Q}_3$, $\mathbb{Q}_5$ ve $\mathbb{R}$ cisimlerinin hepsi aynı $\mathbb{Q}$ cisminin birbirinden farklı tamlamalarıdır.
 
 ::: figure fig:cmpl-five-adic-digits {fig=n3-cmpl-five-adic-digits width=0.75}
 $2$ basamağıyla başlayan, $-1$'in 5-adik karekökü. $k$. satır, $x^2 + 1$ ifadesinin $5^k$ modülündeki kökü olan $x_k$ değerini, en düşük basamak sağda olacak biçimde 5 tabanında gösterir. Her satır üstündeki satırın basamaklarını korur ve solda, gölgeli bir yeni basamak ekler.
@@ -75,7 +75,7 @@ $2$ basamağıyla başlayan, $-1$'in 5-adik karekökü. $k$. satır, $x^2 + 1$ i
 6. $x$ değerini döndürün, bu $x^2 \equiv a \pmod{p^k}$ denkliğinin bir köküdür
 :::
 
-Adım 4 için $2x$'in $p$ modülünde tersi olmalıdır ve $p$ tek olduğundan ve $x$'i bölmediğinden bu sağlanır. Her adım, $p$ tabanında yaklaşık $k$ basamaklı sayılar üzerinde birkaç işleme mal olur. Go paketi, köklerin kesin olması için `math/big` kütüphanesinin her boyuttaki tam sayılarını kullanır. Döngünün gövdesi şudur:
+Adım 4 için $2x$'in $p$ modülünde tersi olmalıdır ve $p$ tek sayı olduğundan ve $x$'i bölmediğinden bu sağlanır. Her adım, $p$ tabanında yaklaşık $k$ basamaklı sayılar üzerinde birkaç işleme mal olur. Go paketi, köklerin kesin olması için `math/big` kütüphanesinin her boyuttaki tam sayılarını kullanır. Döngünün gövdesi şudur:
 
 ```go file=examples/N3/padic/hensel.go region=lift
 // x^2 - a = p^j c; find t with x + t p^j a root modulo p^(j+1).

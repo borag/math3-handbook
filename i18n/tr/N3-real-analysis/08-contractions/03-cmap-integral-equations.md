@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir integral denkleminde bilinmeyen, integral işaretinin altında görünen bir fonksiyondur. İki standart biçimden birinde integral sabit bir aralık üzerinde alınır, ötekinde integralin üst ucu değişkendir.
+Bir integral denkleminde bilinmeyen, integral işaretinin altında görünen bir fonksiyondur. İki standart biçimden birinde integral sabit bir aralık üzerinde alınır, ötekinde integralin üst ucu değişkenin kendisidir.
 
 ::: definition def:cmap-integral-equation (İkinci tür integral denklemleri)
 $g \in C[a, b]$ ve $\lambda \in \mathbb{R}$ olsun. $k$, $[a, b]^2$ karesi üzerinde sürekli bir fonksiyon olsun. Bilinmeyen $f \in C[a, b]$ için Fredholm **integral denklemi** (integral equation) şudur:

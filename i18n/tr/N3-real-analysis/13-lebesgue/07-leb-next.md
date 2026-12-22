@@ -42,7 +42,7 @@ Bu, @prop:leb-l1-not-complete sorusunu yanıtlar. $(\mathbf 1_{S_k})$ Cauchy diz
 
 Gösterge fonksiyonu Lebesgue integrallenebilir olan bir $A \subseteq [a, b]$ kümesinin Lebesgue ölçüsü şu sayıdır:
 $$ \lambda(A) = \int_a^b \mathbf 1_A $$
-Bir aralığın ölçüsü uzunluğudur, sıfır ölçülü bir kümenin ölçüsü $0$'dır ve şişman Cantor kümesinin ölçüsü $\frac12$'dir. Ölçü sayılabilir toplamsaldır: $A_1, A_2, \dots$ ayrık ise $\lambda(\bigcup_n A_n) = \sum_n \lambda(A_n)$ olur. Bu, @thm:leb-monotone-convergence teoreminin göstergelerin kısmi toplamlarına uygulanmasından çıkar.
+Bir aralığın ölçüsü uzunluğudur, sıfır ölçülü bir kümenin ölçüsü $0$'dır ve şişman Cantor kümesinin ölçüsü $\frac12$'dir. Ölçü sayılabilir toplamsaldır: $A_1, A_2, \dots$ ayrık ise $\lambda(\bigcup_n A_n) = \sum_n \lambda(A_n)$ olur. Bu, @thm:leb-monotone-convergence teoreminin gösterge fonksiyonlarının kısmi toplamlarına uygulanmasından çıkar.
 
 Ölçüyle, integral tanım kümesi yerine görüntü kümesini dilimleyerek hesaplanabilir. Lebesgue integralini bu biçimde anlatmıştı. $f$'nin değerlerini kapsayan $y_0 < y_1 < \dots < y_m$ düzeylerini seçin ve şu toplamı kurun:
 $$ \sum_{i = 1}^{m} y_{i-1} \, \lambda \big( \{ x : y_{i-1} \le f(x) < y_i \} \big) . $$
@@ -55,7 +55,7 @@ Düzey kümelerinin ölçüsü olan sınırlı bir $f$ için, en büyük $y_i - 
 @fig:leb-integrable-classes, bölümün örneklerini şimdiye kadar tanıdığımız fonksiyon sınıflarına yerleştiriyor.
 
 ::: figure fig:leb-integrable-classes {fig=n3-leb-integrable-classes width=0.75}
-$[0, 1]$ üzerindeki fonksiyon sınıfları: sürekli fonksiyonlar, Riemann integrallenebilir fonksiyonların içindedir; onlar da Lebesgue integrallenebilir fonksiyonların içindedir. Thomae fonksiyonu ve basamak fonksiyonları Riemann integrallenebilirdir ve sürekli değildir. Şişman Cantor kümesinin göstergesi, Dirichlet fonksiyonu ve $x^{-1/2}$ Lebesgue integrallenebilirdir ve Riemann integrallenebilir değildir. $0$ noktasında değeri $0$ olan $1/x$ fonksiyonu Lebesgue integrallenebilir değildir.
+$[0, 1]$ üzerindeki fonksiyon sınıfları: sürekli fonksiyonlar, Riemann integrallenebilir fonksiyonların içindedir; onlar da Lebesgue integrallenebilir fonksiyonların içindedir. Thomae fonksiyonu ve basamak fonksiyonları Riemann integrallenebilirdir ve sürekli değildir. Şişman Cantor kümesinin gösterge fonksiyonu, Dirichlet fonksiyonu ve $x^{-1/2}$ Lebesgue integrallenebilirdir ve Riemann integrallenebilir değildir. $0$ noktasında değeri $0$ olan $1/x$ fonksiyonu Lebesgue integrallenebilir değildir.
 :::
 
 ::: check chk:leb-next

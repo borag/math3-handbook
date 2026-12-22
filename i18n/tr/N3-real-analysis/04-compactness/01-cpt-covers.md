@@ -24,7 +24,7 @@ Bir $X$ metrik uzayının bir $K$ alt kümesi için, $K$'nin her açık örtüs�
 ::: lean def:cpt-compact
 :::
 
-Tanım, her açık örtü için sonlu bir alt örtü ister. $K$'nin kompakt olmadığını göstermek için sonlu alt örtüsü olmayan tek bir açık örtü yeterlidir. $K$'nin kompakt olduğunu göstermek için bütün açık örtüleri aynı anda ele almamız gerekir.
+Tanım, her açık örtü için sonlu bir alt örtü ister. $K$'nin kompakt olmadığını göstermek için sonlu alt örtüsü olmayan bir açık örtü yeterlidir. $K$'nin kompakt olduğunu göstermek için bütün açık örtüleri aynı anda ele almamız gerekir.
 
 ::: example ex:cpt-first-examples (Kompakt kümeler ve kompakt olmayan kümeler)
 1. Sonlu bir $K = \{ x_1, \dots, x_n \}$ kümesi kompakttır. Bir açık örtü verildiğinde, her $k$ için $x_k$'yi içeren bir $U_{i_k}$ üyesi seçin. O zaman $U_{i_1}, \dots, U_{i_n}$ kümeleri $K$'yi örter.
@@ -37,7 +37,7 @@ Tanım, her açık örtü için sonlu bir alt örtü ister. $K$'nin kompakt olma
 Renkli çizilen $(0, 1]$ aralığı ve onun $U_n = (1/n, 2)$ aralıklarından oluşan açık örtüsünün bazı üyeleri. $(0, 1]$ aralığının her noktası bir $U_n$ içindedir, ama aralıklar $n$ ile büyür ve bunlardan herhangi sonlu sayıdakinin birleşimi $U_N$'dir. Bu birleşim $0$'a yakın noktaları içermez.
 :::
 
-2\. ve 4. maddeler tek bir noktada ayrılır. $0$ olmadan $\{ 1/n \}$ kümesi kompakt değildir: $(\tfrac{1}{n} - \tfrac{1}{3n^2}, \tfrac1n + \tfrac{1}{3n^2})$ aralıklarının her biri kümenin bir noktasını içerir ve kümeyi örter. $0$ yığılma noktasını eklemek kümeyi kompakt yapar. Sonraki önerme bunu açıklar.
+2\. ve 4. maddeler tek bir noktada ayrılır. $0$ olmadan $\{ 1/n \}$ kümesi kompakt değildir: $(\tfrac{1}{n} - \tfrac{1}{3n^2}, \tfrac1n + \tfrac{1}{3n^2})$ aralıklarının her biri kümenin tek bir noktasını içerir ve bu aralıklar birlikte kümeyi örter. $0$ yığılma noktasını eklemek kümeyi kompakt yapar. Sonraki önerme bunu açıklar.
 
 ## Kompakt kümeler kapalı ve sınırlıdır
 
@@ -46,7 +46,7 @@ Bir $X$ metrik uzayının her kompakt $K$ kümesi kapalı ve sınırlıdır.
 :::
 
 ::: proof
-$K$ boşsa ispatlanacak bir şey yoktur. Değilse bir $a \in K$ noktası sabitleyin. $n \ge 1$ için $B(a, n)$ yuvarları $X$'i örter, dolayısıyla $K$'yi da örter. Sonlu bir alt örtünün en büyük yarıçapı $N$'dir ve yuvarlar $n$ ile büyür, bu yüzden $K \subseteq B(a, N)$ olur. Yani $K$ sınırlıdır.
+$K$ boşsa ispatlanacak bir şey yoktur. Değilse bir $a \in K$ noktası sabitleyin. $n \ge 1$ için $B(a, n)$ yuvarları $X$'i örter, dolayısıyla $K$'yi de örter. Sonlu bir alt örtünün en büyük yarıçapı $N$'dir ve yuvarlar $n$ ile büyür, bu yüzden $K \subseteq B(a, N)$ olur. Yani $K$ sınırlıdır.
 
 Kapalılık için bir $x \notin K$ noktası alın ve $U_n = \{ y \in X : d(y, x) > 1/n \}$ olsun. Her $U_n$ açıktır: $d(y, x) > 1/n$ ise üçgen eşitsizliği $B(y, d(y, x) - 1/n)$ yuvarını $U_n$ içine yerleştirir. Her $y \in K$ noktası $x$'ten farklıdır, bu yüzden $d(y, x) > 0$ olur ve yeterince büyük $n$ için $y \in U_n$ olur. Yani $U_n$ kümeleri $K$'yi örter. Kümeler $n$ ile büyür, bu yüzden sonlu bir alt örtü, bir $N$ için $K \subseteq U_N$ verir. O zaman $B(x, 1/N)$ yuvarı $K$ ile kesişmez. Yani $K$'nin tümleyeni açıktır ve $K$ kapalıdır.
 :::

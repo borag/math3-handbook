@@ -58,7 +58,7 @@ $s = 1$ için bu değer $\frac12$'dir ve bu değer orijine istediğimiz kadar ya
 ::: lean prop:bder-gateaux-not-frechet
 :::
 
-@fig:bder-gateaux-fail içindeki resim seviye eğrilerini gösterir. $f$ fonksiyonu her $y = s x^3$ kübik eğrisi üzerinde sabittir. Eğimi $m \ne 0$ olan bir doğrunun $(x, m x)$ noktası, $s = m / x^2$ olan kübik eğri üzerindedir ve $x \to 0$ iken $s / (1 + s^2) \to 0$ olur. Böylece $f$, her doğru boyunca $0$'a yakınsar; ama kübik eğriler orijine $x$ eksenine teğet olarak girer ve $\frac12$ değerini yanlarında taşır.
+@fig:bder-gateaux-fail içindeki resim düzey eğrilerini gösterir. $f$ fonksiyonu her $y = s x^3$ kübik eğrisi üzerinde sabittir. Eğimi $m \ne 0$ olan bir doğrunun $(x, m x)$ noktası, $s = m / x^2$ olan kübik eğri üzerindedir ve $x \to 0$ iken $s / (1 + s^2) \to 0$ olur. Böylece $f$, her doğru boyunca $0$'a yakınsar; ama kübik eğriler orijine $x$ eksenine teğet olarak girer ve $\frac12$ değerini yanlarında taşır.
 
 ::: figure fig:bder-gateaux-fail {fig=n3-bder-gateaux-fail width=0.95}
 $f(x, y) = x^3 y / (x^6 + y^2)$ fonksiyonu. (a) $f = s/(1 + s^2)$ olan $y = s x^3$ eğrileri; değer $y = x^3$ üzerinde $\frac12$, $y = -x^3$ üzerinde $-\frac12$'dir. (b) $y = x$ doğrusu boyunca $t = 0$ noktasında $0$'a yakınsayan değerler ve $y = x^3$ eğrisi boyunca sabit $\frac12$ değeri.

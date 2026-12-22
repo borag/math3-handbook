@@ -46,7 +46,7 @@ $X$ bir Banach uzayı olsun ve $L(X, X)$ yerine $L(X)$ yazın.
 ::: exercise exr:bder-gateaux-discontinuous {level=2}
 $y = x^2$ ve $x \ne 0$ iken $f(x, y) = 1$, diğer durumlarda $f(x, y) = 0$ olsun.
 
-1. Orijinden geçen her doğrunun $y = x^2$ parabolünü, orijin dışında en çok bir noktada kesiştiğini gösterin.
+1. Orijinden geçen her doğrunun $y = x^2$ parabolüyle, orijin dışında en çok bir noktada kesiştiğini gösterin.
 2. Her $v$ için $\partial_v f(0) = 0$ olduğunu çıkarın. Böylece $f$, orijinde $0$ Gâteaux türevine sahiptir.
 3. $f$ fonksiyonunun orijinde sürekli olmadığını gösterin.
 :::

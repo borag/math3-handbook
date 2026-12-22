@@ -9,7 +9,7 @@ reviewed_by: ""
 Analizdeki pek çok denklem $x = f(x)$ biçimindedir. Burada bilinmeyen $x$ bir sayı, bir vektör, bir fonksiyon ya da bir küme olabilir. Bir çözüm, $f$ fonksiyonunun bir sabit noktasıdır. $f$ noktaları sabit bir çarpanla birbirine yaklaştırıyorsa basit bir yöntem çözümü bulur: herhangi bir yerden başlayın ve $f$ fonksiyonunu tekrar tekrar uygulayın. @fig:cmap-opening içinde kosinüsün $[0, 1]$ üzerindeki yinelemeleri bir sarmal çizer ve grafiğin köşegenle kesiştiği tek noktaya yakınsar.
 
 ::: figure fig:cmap-opening {fig=n3-cmap-opening width=0.6}
-$x_0 = 0$ noktasından başlayan $x_{n+1} = \cos x_n$ yinelemeleri. Dikey bir adım $x_n$ noktasından grafiğe gider, yatay bir adım ise köşegene, $x_{n+1}$ noktasına geri döner. Adımlar en çok $\sin 1 \approx 0.84$ çarpanıyla küçülür ve sarmal $p \approx 0.739$ sabit noktasına kapanır.
+$x_0 = 0$ noktasından başlayan $x_{n+1} = \cos x_n$ yinelemeleri. Dikey bir adım $x_n$ noktasından grafiğe gider, yatay bir adım ise köşegene, $x_{n+1}$ noktasına geri döner. Her adımın boyu bir öncekinin en çok $\sin 1 \approx 0.84$ katıdır ve sarmal $p \approx 0.739$ sabit noktasına kapanır.
 :::
 
 N1 bu yöntemi kapalı bir aralıkta ispatladı. İspat yalnızca uzaklığı ve doğrunun tamlığını kullandı, bu yüzden her tam metrik uzayda işe yarar. Bu, Banach'ın büzülme dönüşümü ilkesidir. Bölüm onu hata için iki sınırla ispatlar, sonra önceki bölümlerin tam uzaylarında uygular.
@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir dönüşümün büzülme olduğunu kontrol etmek ve hata için bir önsel ya da bir sonsal sınırla yineleme yoluyla sabit noktasını bulmak;
 - $I - T$ operatörünü Neumann serisiyle tersine çevirmek ve köşegen baskın bir doğrusal denklem sistemini Jacobi yinelemesiyle çözmek;
 - Fredholm ve Volterra integral denklemlerini yineleme yoluyla çözmek;
-- Picard-Lindelöf teoremini ağırlıklı bir normla bütün aralıkta ispatlamak ve verideki bir değişimin etkisini sınırlamak;
+- Picard-Lindelöf teoremini ağırlıklı bir normla bütün aralıkta ispatlamak ve verideki bir değişimin etkisi için bir üst sınır bulmak;
 - Hausdorff uzaklıklarını hesaplamak ve yinelenen bir fonksiyon sisteminin çekicisini bulmak;
 - bir çekiciyi bir programla, kaos oyunuyla ve kümelerin yinelenmesiyle çizmek.
 

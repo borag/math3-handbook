@@ -38,7 +38,7 @@ $[0, 3]$ üzerinde $y' = t - y^2$, $y(0) = 1$ denkleminin $m = 2, 4, 8$ ve $16$ 
 ## Teorem
 
 ::: theorem thm:asc-peano (Peano varlık teoremi)
-$f$ fonksiyonu @eq:asc-rectangle içindeki $R$ dikdörtgeni üzerinde sürekli olsun ve $R$ üzerinde $|f| \le M$ olsun. O zaman $y' = f(t, y)$, $y(a) = y_0$ problemi, $h = \min(\alpha, r/M)$ olmak üzere $J = [a, a + h]$ üzerinde $y \colon J \to [y_0 - r, y_0 + r]$ biçiminde bir çözümü vardır. $\varphi_m$ Euler çokgenlerinin bir alt dizisi, $J$ üzerinde böyle bir çözüme düzgün yakınsar.
+$f$ fonksiyonu @eq:asc-rectangle içindeki $R$ dikdörtgeni üzerinde sürekli olsun ve $R$ üzerinde $|f| \le M$ olsun. O zaman $y' = f(t, y)$, $y(a) = y_0$ probleminin, $h = \min(\alpha, r/M)$ olmak üzere $J = [a, a + h]$ üzerinde $y \colon J \to [y_0 - r, y_0 + r]$ biçiminde bir çözümü vardır. $\varphi_m$ Euler çokgenlerinin bir alt dizisi, $J$ üzerinde böyle bir çözüme düzgün yakınsar.
 :::
 
 ::: proof
@@ -60,7 +60,7 @@ $$ \varphi(t) = y_0 + \int_a^t f(s, \varphi(s)) \, ds \qquad (t \in J) . $$
 :::
 
 ::: proof
-Öyle olmadığını varsayalım. O zaman bir $\varepsilon > 0$ ve tüm $k$ için $\lVert \varphi_{m_k} - y \rVert_\infty \ge \varepsilon$ olacak şekilde $m_1 < m_2 < \cdots$ indisleri vardır. @thm:asc-peano ispatı, $\varphi_{m_k}$ çokgenlerine uygulandığında, değerleri $[y_0 - r, y_0 + r]$ içinde olan bir çözüme düzgün yakınsayan bir alt dizi daha verir. Bu çözüm $y$'dir ve bu, $m_k$ seçimiyle çelişir.
+Öyle olmadığını varsayalım. O zaman bir $\varepsilon > 0$ ve tüm $k$ için $\lVert \varphi_{m_k} - y \rVert_\infty \ge \varepsilon$ olacak şekilde $m_1 < m_2 < \cdots$ indisleri vardır. @thm:asc-peano ispatı, $\varphi_{m_k}$ çokgenlerine uygulandığında, bunların, değerleri $[y_0 - r, y_0 + r]$ içinde olan bir çözüme düzgün yakınsayan bir alt dizisini verir. Bu çözüm $y$'dir ve bu, $m_k$ seçimiyle çelişir.
 :::
 
 @prop:euler-method-error önermesinden farklı olarak, bu sonuç bir Lipschitz koşulu gerektirmez. Bir hız da vermez.

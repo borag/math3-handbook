@@ -31,7 +31,7 @@ Her uzaklık sonlu bir sayıdır. $\ell^1$ için $|x_k - y_k| \le |x_k| + |y_k|$
 
 Örnekler $\ell^1 \subseteq \ell^2 \subseteq \ell^\infty$ kapsamalarını düşündürür ve bunlar doğrudur. $\ell^2$ içindeki bir dizide $x_k^2 \to 0$ olur, dolayısıyla dizi sınırlıdır. $\ell^1$ içindeki bir dizide yeterince büyük her $k$ için $|x_k| \le 1$ olur. O zaman $x_k^2 \le |x_k|$ olur ve karşılaştırma testi diziyi $\ell^2$ içine koyar.
 
-$\ell^1$ ve $\ell^\infty$ için üçgen eşitsizliği, düzlemdeki gibi gerçek doğrudan gelir. $\ell^1$ için $|x_k - z_k| \le |x_k - y_k| + |y_k - z_k|$ eşitsizliklerini $k$ üzerinden toplayın. $\ell^\infty$ için sağ taraf her $k$ için en çok $d_\infty(x, y) + d_\infty(y, z)$ olur. Bu yüzden sol tarafların supremumu da bu toplamdan büyük olamaz. $\ell^2$ için serilere ilişkin Cauchy-Schwarz eşitsizliğine ihtiyacımız var.
+$\ell^1$ ve $\ell^\infty$ için üçgen eşitsizliği, düzlemdeki gibi gerçek sayı doğrusundan gelir. $\ell^1$ için $|x_k - z_k| \le |x_k - y_k| + |y_k - z_k|$ eşitsizliklerini $k$ üzerinden toplayın. $\ell^\infty$ için sağ taraf her $k$ için en çok $d_\infty(x, y) + d_\infty(y, z)$ olur. Bu yüzden sol tarafların supremumu da bu toplamdan büyük olamaz. $\ell^2$ için serilere ilişkin Cauchy-Schwarz eşitsizliğine ihtiyacımız var.
 
 ::: theorem thm:ms-cauchy-schwarz-sequences (Diziler için Cauchy-Schwarz eşitsizliği)
 $x$ ve $y$, $\ell^2$ içinde olsun. O zaman $\sum_{k=1}^\infty x_k y_k$ serisi mutlak yakınsaktır ve
@@ -53,10 +53,10 @@ $n \to \infty$ olsun. Karekök sürekli olduğu için sol taraf $d_2(x, z)$ değ
 
 $X$ herhangi bir küme olsun ve $B(X)$, $f \colon X \to \mathbb{R}$ biçimindeki sınırlı fonksiyonların kümesi olsun. N1, sınırlı bir fonksiyonun $\lVert f \rVert_X = \sup_{x \in X} |f(x)|$ düzgün normunu tanımladı (@def:uniform-norm) ve onu düzgün yakınsaklığı ölçmek için kullandı. Burada diziler için olduğu gibi bu norm için $\lVert f \rVert_\infty$ yazıyoruz. İki sınırlı fonksiyon arasındaki düzgün uzaklık şudur:
 $$ d_\infty(f, g) = \lVert f - g \rVert_\infty = \sup_{x \in X} |f(x) - g(x)| , $$
-yani iki grafik arasındaki dikey açıklıkların supremumu (@fig:ms-uniform-distance).
+yani iki grafik arasındaki düşey açıklıkların supremumu (@fig:ms-uniform-distance).
 
 ::: figure fig:ms-uniform-distance {fig=n3-ms-uniform-distance width=0.6}
-$[0, 2]$ üzerinde $f(x) = \tfrac32 - (x - 1)^2$ ve $g(x) = \tfrac{x}{2}$ fonksiyonları. Grafikler arasındaki en büyük dikey açıklık $x = \tfrac34$ noktasındadır ve orada $f - g = \tfrac{17}{16}$ olur. Yani $d_\infty(f, g) = \tfrac{17}{16}$.
+$[0, 2]$ üzerinde $f(x) = \tfrac32 - (x - 1)^2$ ve $g(x) = \tfrac{x}{2}$ fonksiyonları. Grafikler arasındaki en büyük düşey açıklık $x = \tfrac34$ noktasındadır ve orada $f - g = \tfrac{17}{16}$ olur. Yani $d_\infty(f, g) = \tfrac{17}{16}$.
 :::
 
 ::: theorem thm:ms-uniform-distance (Sınırlı fonksiyonlar uzayı)
@@ -78,7 +78,7 @@ $$ d_1(f, g) = \int_a^b |f(x) - g(x)| \, dx . $$
 Bu, iki grafik arasındaki alandır (@fig:ms-l1-distance). $|f - g|$ fonksiyonu süreklidir, bu yüzden integral vardır (@thm:continuous-integrable).
 
 ::: figure fig:ms-l1-distance {fig=n3-ms-l1-distance width=0.6}
-@fig:ms-uniform-distance içindeki iki fonksiyonun aynısı. Grafikler arasındaki taralı alan $d_1(f, g)$'ye eşittir. Grafikler birbirini $x = (3 + \sqrt{17})/4$ noktasında keser, bu yüzden alanın iki parçası vardır ve değeri yaklaşık $1.44$ olur.
+@fig:ms-uniform-distance içindeki iki fonksiyonun aynısı. Grafikler arasındaki gölgeli alan $d_1(f, g)$'ye eşittir. Grafikler birbirini $x = (3 + \sqrt{17})/4$ noktasında keser, bu yüzden alanın iki parçası vardır ve değeri yaklaşık $1.44$ olur.
 :::
 
 ::: proposition prop:ms-l1-distance ($L^1$ uzaklığı)
@@ -96,7 +96,7 @@ $$ d_1(f, g) \le (b - a)\, d_\infty(f, g) . $$ {#eq:ms-l1-uniform}
 Diğer yönde hiçbir eşitsizlik geçerli değildir. $[0, 1]$ üzerinde $f_n(x) = x^n$ fonksiyonları için $d_1(f_n, 0) = 1/(n + 1)$ olur ve bu 0'a yakınsar. Oysa her $n$ için $d_\infty(f_n, 0) = 1$ olur. Yani $f_n$ dizisi $d_1$ metriğinde 0'a yakınsar, $d_\infty$ metriğinde yakınsamaz. $\mathbb{R}^n$ üzerindeki üç uzaklıktan farklı olarak, bir fonksiyon uzayı üzerindeki iki doğal metrik, hangi dizilerin yakınsadığı konusunda anlaşmayabilir.
 
 ::: check chk:ms-function-spaces
-1. $x_k = 1/k$ ve $y_k = 1/(k + 1)$ olsun. $\ell^\infty$ içinde $d_\infty(x, y)$ değerini ve $\sum_k |x_k - y_k|$ toplamını teleskopik olarak hesaplayın. Bu toplam neden $\ell^1$ uzayının bir uzaklığı değildir?
+1. $x_k = 1/k$ ve $y_k = 1/(k + 1)$ olsun. $\ell^\infty$ içinde $d_\infty(x, y)$ değerini hesaplayın; $\sum_k |x_k - y_k|$ toplamını da teleskopik olarak hesaplayın. Bu toplam neden $\ell^1$ uzayının bir uzaklığı değildir?
 2. $[0, 1]$ üzerinde $f(x) = x$ ve $g(x) = x^2$ için $d_\infty(f, g)$ ve $d_1(f, g)$ değerlerini hesaplayın.
 3. $x_k = 1/\sqrt{k}$ dizisi $\ell^2$ içinde midir? $\ell^\infty$ içinde midir?
 :::

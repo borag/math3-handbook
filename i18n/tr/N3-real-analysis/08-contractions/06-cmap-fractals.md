@@ -20,10 +20,10 @@ $$ d_H(A, B) = \max \Big( \sup_{a \in A} d(a, B), \ \sup_{b \in B} d(b, A) \Big)
 ::: lean def:cmap-hausdorff-distance
 :::
 
-Yani $d_H(A, B) \le \varepsilon$ eşitsizliği ancak ve ancak $A \subseteq B_\varepsilon$ ve $B \subseteq A_\varepsilon$ ise geçerlidir. Tek bir kapsama yetmez. @fig:cmap-hausdorff-distance içinde daire doğru parçasına yakındır, ama doğru parçasının bir ucu daireden uzaktır.
+Yani $d_H(A, B) \le \varepsilon$ eşitsizliği ancak ve ancak $A \subseteq B_\varepsilon$ ve $B \subseteq A_\varepsilon$ ise geçerlidir. Tek bir kapsama yetmez. @fig:cmap-hausdorff-distance içinde disk doğru parçasına yakındır, ama doğru parçasının bir ucu diskten uzaktır.
 
 ::: figure fig:cmap-hausdorff-distance {fig=n3-cmap-hausdorff-distance width=0.7}
-Birim daire $A$ ve $(-0.8, 0)$ noktasından $(2.8, 0)$ noktasına giden doğru parçası $B$, $\varepsilon = 1.1$ için $A_\varepsilon$ ve $B_\varepsilon$ komşulukları ile birlikte. $B_\varepsilon$ kümesi $A$'yı içerir, $A_\varepsilon$ ise $B$'nin sağ kısmını içermez, bu yüzden $d_H(A, B) > 1.1$ olur. Uzaklık $1.8$'dir: bu, $B$'nin sağ ucundan $A$'nın ona en yakın noktasına çizilen kesikli doğru parçasının uzunluğudur.
+Birim disk $A$ ve $(-0.8, 0)$ noktasından $(2.8, 0)$ noktasına giden doğru parçası $B$, $\varepsilon = 1.1$ için $A_\varepsilon$ ve $B_\varepsilon$ komşulukları ile birlikte. $B_\varepsilon$ kümesi $A$'yı içerir, $A_\varepsilon$ ise $B$'nin sağ kısmını içermez, bu yüzden $d_H(A, B) > 1.1$ olur. Uzaklık $1.8$'dir: bu, $B$'nin sağ ucundan $A$'nın ona en yakın noktasına çizilen kesikli doğru parçasının uzunluğudur.
 :::
 
 ::: proposition prop:cmap-hausdorff-metric (Hausdorff uzaklığı bir metriktir)
@@ -35,7 +35,7 @@ Kompakt kümeler sınırlıdır (@prop:cpt-closed-bounded), bu yüzden $d_H(A, B
 
 Üçgen eşitsizliği için $A, B, C \in \mathcal{K}(X)$ ve $a \in A$ alalım. @cor:mcont-nearest-point gereğince $d(a, b) = d(a, B)$ olan bir $b \in B$ vardır. O zaman şu olur:
 $$ d(a, C) \le d(a, b) + d(b, C) \le d_H(A, B) + d_H(B, C) . $$
-$c \in C$ için $d(c, A)$ sınırı, $A$ ile $C$'nin rolleri değiştirilerek aynı biçimde elde edilir.
+$c \in C$ için $d(c, A)$ sınırı, $A$ ile $C$'nin rollerinin yeri değiştirilerek aynı biçimde elde edilir.
 :::
 
 ::: lean prop:cmap-hausdorff-metric
@@ -82,7 +82,7 @@ Dolayısıyla $H(F) = F$ olan tek bir boş olmayan kompakt $F$ kümesi vardır v
 :::
 
 ::: proof
-@thm:mcont-compact-image gereğince her $f_i(A)$ kompakttır ve kompakt kümelerin sonlu birleşimi kompakttır. Yani $H(A) \in \mathcal{K}(X)$. $d_H(A, B) = r$ olsun ve $y \in H(A)$ alalım, örneğin $a \in A$ için $y = f_i(a)$ olsun. $d(a, b) \le r$ olan bir $b \in B$ vardır, o zaman $f_i(b) \in H(B)$ için $d(y, f_i(b)) \le L_i r \le Lr$ olur. Yani $d(y, H(B)) \le Lr$. $A$ ile $B$ yer değiştirince de aynısı geçerlidir ve bu, sınırı ispatlar. Gerisi @thm:cmap-banach ve @thm:cmap-hausdorff-complete teoremlerinden çıkar.
+@thm:mcont-compact-image gereğince her $f_i(A)$ kompakttır ve kompakt kümelerin sonlu birleşimi kompakttır. Yani $H(A) \in \mathcal{K}(X)$. $d_H(A, B) = r$ olsun ve $y \in H(A)$ alalım, bir $i$ ve bir $a \in A$ için $y = f_i(a)$ olsun. $d(a, b) \le r$ olan bir $b \in B$ vardır, o zaman $f_i(b) \in H(B)$ için $d(y, f_i(b)) \le L_i r \le Lr$ olur. Yani $d(y, H(B)) \le Lr$. $A$ ile $B$ yer değiştirince de aynısı geçerlidir ve bu, sınırı ispatlar. Gerisi @thm:cmap-banach ve @thm:cmap-hausdorff-complete teoremlerinden çıkar.
 :::
 
 ::: definition def:cmap-attractor (Çekici)

@@ -9,7 +9,7 @@ reviewed_by: ""
 N1'de, gerçek sayılardan oluşan bir küme üzerinde tanımlı bir $f$ fonksiyonu, $x$'e yakın her $x'$ için $f(x')$, $f(x)$'e yakın olduğunda $x$ noktasında süreklidir. “Yakın” sözcüğü yalnızca bir uzaklık gerektirir, bu yüzden aynı tanım herhangi iki metrik uzay arasındaki bir dönüşüm için de işe yarar. Bu bölüm bu adımı atar. @fig:mcont-opening içindeki resimde görüldüğü gibi, $f(x)$ çevresindeki her yuvar, $x$ çevresindeki bir yuvarın görüntüsünü içeriyorsa dönüşüm $x$ noktasında süreklidir.
 
 ::: figure fig:mcont-opening {fig=n3-mcont-opening width=1}
-$X$ metrik uzayından $Y$ metrik uzayına giden ve $x$ noktasında sürekli olan bir $f$ dönüşümü. Kesikli çember, $f(x)$ çevresindeki $\varepsilon$ yarıçaplı yuvarı sınırlar. Soldaki taralı daire $x$ çevresindeki $\delta$ yarıçaplı yuvardır ve onun görüntüsü olan sağdaki taralı oval, $f(x)$ çevresindeki yuvarın içinde kalır.
+$X$ metrik uzayından $Y$ metrik uzayına giden ve $x$ noktasında sürekli olan bir $f$ dönüşümü. Kesikli çember, $f(x)$ çevresindeki $\varepsilon$ yarıçaplı yuvarı sınırlar. Soldaki taralı disk $x$ çevresindeki $\delta$ yarıçaplı yuvardır ve onun görüntüsü olan sağdaki taralı oval, $f(x)$ çevresindeki yuvarın içinde kalır.
 :::
 
 Yeni örnekler fonksiyon uzayları üzerindeki dönüşümlerdir. Bir noktada değerlendirme ve integral, $C[a, b]$ uzayından $\mathbb{R}$'ye giden dönüşümlerdir ve bunların sürekli olup olmadığı $C[a, b]$ üzerindeki metriğe bağlıdır. Sonra bölüm, sürekliliğin yalnızca açık kümelere bağlı olduğunu gösterir. Bu, iki uzayın açık kümelerini eşleştiren dönüşümlere, yani homeomorfizmalara ve bunların koruduğu özelliklere götürür.

@@ -96,7 +96,7 @@ $$ y_m(t) = y_0 + \int_a^{t - \tau} f(s, y_m(s)) \, ds \qquad (a + \tau \le t \l
 ::: exercise exr:asc-volterra-compact {level=3}
 $C[0, 1]$ üzerinde $(Vf)(x) = \int_0^x f(t) \, dt$ olsun.
 
-1. $V$'nin kapalı birim yuvarı, Lipschitz sabiti $1$ olan ve $0$'da değeri $0$ olan fonksiyonlar kümesine gönderdiğini gösterin. $V$'nin kompakt olduğu sonucuna varın.
+1. $V$'nin kapalı birim yuvarı, Lipschitz sabiti $1$ olan ve $0$'da değeri $0$ olan fonksiyonlardan oluşan bir kümeye gönderdiğini gösterin. $V$'nin kompakt olduğu sonucuna varın.
 2. $\lVert V^n \rVert = 1/n!$ olduğunu gösterin.
 3. $V$'nin sonlu ranklı olmadığını ve $V$'nin operatör normunda sonlu ranklı operatörlerin limiti olduğunu gösterin. $L_m g$, $g$ ile $j/m$ noktalarında çakışan çokgen olsun ve $L_m V$ ile $V$'yi karşılaştırın.
 :::

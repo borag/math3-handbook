@@ -37,10 +37,10 @@ Teorem, bir kümenin açık ya da kapalı olduğunu görmenin hızlı bir yolunu
 3. $d_\infty$ ile $C[0, 1]$ uzayında, $f(\tfrac12) > 0$ koşulunu sağlayan $f$'lerin kümesi, @ex:mcont-evaluation örneği gereğince açıktır. $d_1$ ile $C[0, 1]$ uzayında aynı küme açık değildir: $f(\tfrac12) > 0$ olsun, $c = f(\tfrac12) + 1$ alalım ve $g_n$, @ex:mcont-evaluation örneğindeki çadır fonksiyonlarının $t = \tfrac12$ çevresindeki biçimi olsun. O zaman $d_1(f - c g_n, f) \le c/n$ olur, bu yüzden $f$ çevresindeki her yuvar bir $f - c g_n$ içerir ve $(f - c g_n)(\tfrac12) = -1$ olur.
 :::
 
-@fig:mcont-preimage, düzlemin bir dönüşümü altındaki ters görüntüyü gösteriyor. Dönüşüm karmaşık sayılarla $f(z) = z^2$'dir ve açık $V$ kümesi $1$ çevresindeki bir dairedir. Ters görüntüsü iki parçadan oluşur, çünkü $z$ ve $-z$ aynı kareye sahiptir. İki parça da açıktır.
+@fig:mcont-preimage, düzlemin bir dönüşümü altındaki ters görüntüyü gösteriyor. Dönüşüm karmaşık sayılarla $f(z) = z^2$'dir ve açık $V$ kümesi $1$ çevresindeki bir disktir. Ters görüntüsü iki parçadan oluşur, çünkü $z$ ve $-z$ aynı kareye sahiptir. İki parça da açıktır.
 
 ::: figure fig:mcont-preimage {fig=n3-mcont-preimage width=0.95}
-Karmaşık sayılarla yazılan, düzlemin $f(z) = z^2$ dönüşümü. Sağda, $1$ çevresinde yarıçapı $0.8$ olan açık $V$ dairesi. Solda, onun ters görüntüsü $f^{-1}(V)$, yani $|z^2 - 1| < 0.8$ koşulunu sağlayan $z$'lerin kümesi. İki açık parçadan oluşur: biri $1$ çevresinde, biri $-1$ çevresinde.
+Karmaşık sayılarla yazılan, düzlemin $f(z) = z^2$ dönüşümü. Sağda, $1$ çevresinde yarıçapı $0.8$ olan açık $V$ diski. Solda, onun ters görüntüsü $f^{-1}(V)$, yani $|z^2 - 1| < 0.8$ koşulunu sağlayan $z$'lerin kümesi. İki açık parçadan oluşur: biri $1$ çevresinde, biri $-1$ çevresinde.
 :::
 
 Açık kümelerin görüntüleri açık olmak zorunda değildir ve kapalı kümelerin görüntüleri kapalı olmak zorunda değildir. $x \mapsto x^2$ fonksiyonu $(-1, 1)$ açık aralığını $[0, 1)$ üzerine gönderir ve bu küme $\mathbb{R}$'de açık değildir. $x \mapsto e^x$ fonksiyonu kapalı $\mathbb{R}$ kümesini $(0, \infty)$ üzerine gönderir ve bu küme kapalı değildir. Bu yüzden teorem yalnızca ters görüntüler hakkındadır.
@@ -50,7 +50,7 @@ Açık kümelerin görüntüleri açık olmak zorunda değildir ve kapalı küme
 @thm:mcont-open-preimage içindeki (2) ve (3) koşulları metriklerden söz etmez, yalnızca açık ve kapalı kümelerden söz eder. Bu yüzden aynı açık kümelere sahip iki metrik aynı sürekli dönüşümleri verir.
 
 ::: corollary cor:mcont-equivalent-metrics (Denk metrikler aynı sürekli dönüşümleri verir)
-$d$ ve $d'$, $X$ üzerinde denk metrikler olsun (@def:mtop-equivalent-metrics), $e$ ve $e'$ de $Y$ üzerinde denk metrikler olsun. Bir $f \colon X \to Y$ dönüşümü ancak ve ancak $d'$ ve $e'$ için sürekli ise $d$ ve $e$ için süreklidir. $X$ üzerindeki $d$ ve $d'$ metrikleri ancak ve ancak $(X, d)$ uzayından $(X, d')$ uzayına birim dönüşüm ve onun tersi sürekli ise denktir.
+$d$ ve $d'$, $X$ üzerinde denk metrikler olsun (@def:mtop-equivalent-metrics), $e$ ve $e'$ de $Y$ üzerinde denk metrikler olsun. Bir $f \colon X \to Y$ dönüşümü ancak ve ancak $d'$ ve $e'$ için sürekli ise $d$ ve $e$ için süreklidir. $X$ üzerindeki $d$ ve $d'$ metrikleri ancak ve ancak $(X, d)$ uzayından $(X, d')$ uzayına birim dönüşüm ve onun tersi, ikisi de sürekli ise denktir.
 :::
 
 ::: proof

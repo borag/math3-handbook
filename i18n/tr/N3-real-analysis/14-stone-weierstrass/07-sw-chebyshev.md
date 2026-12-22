@@ -31,7 +31,7 @@ $$ \lVert f - p \rVert \ge \lVert p \rVert - \lVert f \rVert > \lVert f \rVert =
 çünkü $0 \in B$'dir. Dolayısıyla $p^*$, bütün $P_n$ üzerinde bir minimumdur.
 :::
 
-$n = 0$ için cevap açıktır. $M$ ve $m$, $f$'nin maksimumu ve minimumu olsun. En iyi sabit $c = (M + m)/2$ ve hata $E_0(f) = (M - m)/2$'dir. $f - c$ hatası, $f = M$ olan bir noktada $E_0(f)$, $f = m$ olan bir noktada $-E_0(f)$ değerini alır. Chebyshev teoremi, işaretlerin bu biçimde sırayla değişmesinin her $n$ için en iyi yaklaşımı karakterize ettiğini söyler.
+$n = 0$ için cevap açık bir formülle verilir. $M$ ve $m$, $f$'nin maksimumu ve minimumu olsun. En iyi sabit $c = (M + m)/2$ ve hata $E_0(f) = (M - m)/2$'dir. $f - c$ hatası, $f = M$ olan bir noktada $E_0(f)$, $f = m$ olan bir noktada $-E_0(f)$ değerini alır. Chebyshev teoremi, işaretlerin bu biçimde sırayla değişmesinin her $n$ için en iyi yaklaşımı karakterize ettiğini söyler.
 
 ## Eş salınım
 
@@ -41,7 +41,7 @@ $$ E_n(f) \ge \min_{0 \le i \le n+1} |f(x_i) - p(x_i)| . $$
 :::
 
 ::: proof
-$\mu$ sağdaki minimum olsun ve bir $q \in P_n$ için $\lVert f - q \rVert < \mu$ olduğunu varsayalım. O zaman $r = q - p = (f - p) - (f - q)$ polinomu $P_n$ içindedir. Her $x_i$ noktasında $(f - p)(x_i)$ teriminin mutlak değeri en az $\mu$'dür ve $|(f - q)(x_i)| < \mu$'dür. Dolayısıyla $r(x_i)$, $(f - p)(x_i)$ ile aynı işaretlidir ve bu işaretler sırayla değişir. Ara değer teoremi (@thm:intermediate-value) gereğince $r$, $n + 1$ tane $(x_{i-1}, x_i)$ aralığının her birinde bir sıfırı vardır. Derecesi en çok $n$ olan ve $n + 1$ sıfırı bulunan bir polinom $0$'dır, ama $r(x_0) \ne 0$. Demek ki her $q \in P_n$ için $\lVert f - q \rVert \ge \mu$ olur.
+$\mu$ sağdaki minimum olsun ve bir $q \in P_n$ için $\lVert f - q \rVert < \mu$ olduğunu varsayalım. O zaman $r = q - p = (f - p) - (f - q)$ polinomu $P_n$ içindedir. Her $x_i$ noktasında $(f - p)(x_i)$ teriminin mutlak değeri en az $\mu$'dür ve $|(f - q)(x_i)| < \mu$'dür. Dolayısıyla $r(x_i)$, $(f - p)(x_i)$ ile aynı işaretlidir ve bu işaretler sırayla değişir. Ara değer teoremi (@thm:intermediate-value) gereğince $r$'nin, $n + 1$ tane $(x_{i-1}, x_i)$ aralığının her birinde bir sıfırı vardır. Derecesi en çok $n$ olan ve $n + 1$ sıfırı bulunan bir polinom $0$'dır, ama $r(x_0) \ne 0$. Demek ki her $q \in P_n$ için $\lVert f - q \rVert \ge \mu$ olur.
 :::
 
 ::: theorem thm:sw-equioscillation (Chebyshev eş salınım teoremi)

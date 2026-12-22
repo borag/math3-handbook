@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:bv-uses
 1. $x < 1$ için $F(x) = 0$, $k = 1, \dots, 5$ için $k \le x < k + 1$ üzerinde $F(x) = k/6$, $x \ge 6$ için $F(x) = 1$. @prop:bv-step-integrator gereğince $\int_0^6 x \, dF = (1 + 2 + \dots + 6)/6 = \frac72$.
-2. Burada $\lfloor x \rfloor$ tek iken $A(x) = 1$, çift iken $A(x) = 0$ ve $f'(x) = -1/x^2$'dir. Böylece @eq:bv-abel, $\sum_{n = 1}^N (-1)^{n+1}/n = A(N)/N + \int_1^N A(x)/x^2 \, dx$ verir ve $0 \le A(N)/N \le 1/N$'dir.
+2. Burada $\lfloor x \rfloor$ tek sayı iken $A(x) = 1$, çift sayı iken $A(x) = 0$ ve $f'(x) = -1/x^2$'dir. Böylece @eq:bv-abel, $\sum_{n = 1}^N (-1)^{n+1}/n = A(N)/N + \int_1^N A(x)/x^2 \, dx$ verir ve $0 \le A(N)/N \le 1/N$'dir.
 3. Sol taraf $\frac12$, sağ taraf $0 \cdot \xi + 1 \cdot (1 - \xi)$'dir. Bu yüzden $\xi = \frac12$.
 :::
 
@@ -64,7 +64,7 @@ reviewed_by: ""
 1. $\int_0^2 x^2 \cdot 3x^2 \, dx = \frac{96}{5}$.
 2. Basamak kısmının $1$, $2$ ve $3$'te $1$ sıçramaları vardır ve $1 + 2 + 3 = 6$ verir. Pürüzsüz kısım $\int_0^3 x \, dx = \frac92$ verir. İntegral $\frac{21}{2}$'dir.
 3. @prop:bv-rs-additive ile aralığı $0$'da bölün: $-\int_{-1}^0 e^x \, dx + \int_0^1 e^x \, dx = -(1 - e^{-1}) + (e - 1) = e + e^{-1} - 2$.
-4. İntegratör, $x$ eksi $1$ ve $2$'de $1$ sıçraması olan bir basamak fonksiyonudur. Bu yüzden integral $\int_0^2 x^2 \, dx - (1 + 4) = \frac83 - 5 = -\frac73$.
+4. İntegratör, $1$ ve $2$ noktalarında $1$ sıçraması olan bir basamak fonksiyonunun $x$'ten çıkarılmasıyla elde edilir. Bu yüzden integral $\int_0^2 x^2 \, dx - (1 + 4) = \frac83 - 5 = -\frac73$.
 :::
 
 ::: solution exr:bv-jumps-example
@@ -92,7 +92,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bv-power-sine
-1. $x_k = 1/((k + \frac12)\pi)$ noktalarında $|f_a(x_k)| = x_k^a \ge x_k$ olur ve işaretler değişimlidir. @ex:bv-xsin örneğindeki gibi değişim en az $\sum_k x_k = \infty$'dur.
+1. $x_k = 1/((k + \frac12)\pi)$ noktalarında $|f_a(x_k)| = x_k^a \ge x_k$ olur ve işaretler sırayla değişir. @ex:bv-xsin örneğindeki gibi değişim en az $\sum_k x_k = \infty$'dur.
 2. $[\varepsilon, 1]$ üzerinde $f_a'(x) = a x^{a-1} \sin(1/x) - x^{a-2} \cos(1/x)$, bu yüzden $|f_a'(x)| \le a x^{a-1} + x^{a-2}$. @eq:bv-variation-integral gereğince $V_\varepsilon^1(f_a) \le \int_0^1 (a x^{a-1} + x^{a-2}) \, dx = 1 + 1/(a - 1)$. İlk iç noktası $\varepsilon$ olan bir bölüntü en çok $|f_a(\varepsilon)| + V_\varepsilon^1(f_a) \le 2 + 1/(a - 1)$ verir.
 3. $1/(2k\pi)$ noktalarında türev $-(2k\pi)^{2-a}$'dır ve $a < 2$ için sınırsızdır. $L$ sabitli bir Lipschitz fonksiyonun türevlenebildiği her yerde $|f'| \le L$'dir.
 :::
@@ -179,7 +179,7 @@ bu da $g(y) - g(x)$'tir. Bu yüzden $g - p$ artandır ve $h - n = g - p - f(a)$ 
 ::: solution exr:bv-helly
 1. $g_n(d)$ değerleri $[0, M]$ içindedir, bu yüzden @prop:asc-diagonal sayılabilir $D$ kümesine uygulanır. Artan fonksiyonların limitleri artandır, bu yüzden $\varphi$, $D$ üzerinde artandır.
 2. Alt diziyi $(g_k)$ ile yazın. $x \in (a, b)$, $G$'nin bir süreklilik noktası olsun ve $d, d' \in D$ için $d < x < d'$ olsun. O zaman $g_k(d) \le g_k(x) \le g_k(d')$, bu yüzden $\varphi(d) \le \liminf g_k(x) \le \limsup g_k(x) \le \varphi(d')$. Burada $\varphi(d) = G(d)$ ve $\varphi(d') \le G(d')$. $D$ içinden $d \uparrow x$ ve $d' \downarrow x$ iken iki sınır da $G(x)$'e yakınsar. $a$ ve $b$ uçları $D$ içindedir.
-3. $G$ fonksiyonu artandır, bu yüzden en çok sayılabilir sayıda süreksizlik noktası vardır. Bu noktalarda $g_k(x)$ değerleri sınırlıdır ve @prop:asc-diagonal, orada da yakınsayan bir alt dizi daha verir.
+3. $G$ fonksiyonu artandır, bu yüzden en çok sayılabilir sayıda süreksizlik noktası vardır. Bu noktalarda $g_k(x)$ değerleri sınırlıdır ve @prop:asc-diagonal, bu alt dizinin orada da yakınsayan bir alt dizisini verir.
 4. @thm:bv-jordan gereğince $f_n = f_n(a) + p_n - n_n$ ve $p_n$, $n_n$ artandır, $0 \le p_n, n_n \le v_n(b) \le M$. Önce $f_n(a)$'nın yakınsadığı, sonra $p_n$'nin her yerde yakınsadığı, sonra $n_n$'nin her yerde yakınsadığı bir alt dizi seçin. Bu alt dizi boyunca $f_n$ her noktada yakınsar ve limit $f$, @exr:bv-helly-convergence içindeki madde 1'deki gibi $V_a^b(f) \le M$ sağlar.
 :::
 

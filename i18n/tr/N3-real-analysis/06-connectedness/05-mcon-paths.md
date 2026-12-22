@@ -89,7 +89,7 @@ Böylece $W$, $U$ içinde hem açık hem kapalıdır ve boş değildir. $U$ bağ
 :::
 
 ::: figure fig:mcon-open-path {fig=n3-mcon-open-path width=0.5}
-C harfi biçiminde açık bağlantılı bir $U$ kümesi ve içinde $a$'dan $b$'ye giden bir çokgensel yol. @thm:mcon-open-path-connected ispatındaki gibi, her köşenin çevresinde $U$ içinde kalan küçük bir daire vardır.
+C harfi biçiminde açık bağlantılı bir $U$ kümesi ve içinde $a$'dan $b$'ye giden bir çokgensel yol. @thm:mcon-open-path-connected ispatındaki gibi, her köşenin çevresinde $U$ içinde kalan küçük bir disk vardır.
 :::
 
 Teorem, $U$'nun açık olmasını ister. Topoloğun sinüs eğrisi bağlantılı ve kapalıdır, ama yol bağlantılı değildir. Öbür yönde teorem bir araçtır: $\mathbb{R}^n$'nin açık bir kümesinin bağlantılı olduğunu göstermek için noktalarını yollarla birleştirmek yeter.
@@ -106,4 +106,4 @@ Karmaşık analizde açık bağlantılı bir kümeye [bölge]{.idx} denir. N5, k
 
 N2'nin Bölüm 2'si öbür sırayı izlemişti. Önce $\mathbb{R}^n$'nin yollarını ve [[path-connected]] kümelerini tanımlamış (@def:path-connected), ara değer teoremini bunlar üzerinde bir yolla bileşke alarak ve N1'i kullanarak ispatlamıştı (@prop:path-connected-ivt). Bağlantılı kümeler yalnızca bir açıklamada geçmişti (@rem:top-connected). @exr:top-open-connected, @thm:mcon-open-path-connected teoreminin ispatıydı ve @exr:top-sine-curve topoloğun sinüs eğrisiydi.
 
-Bu bölümün sırası metrik uzaylara daha iyi uyar. Bağlantılılık yalnızca açık kümeleri kullanır, bu yüzden topolojik bir özelliktir ve $\mathbb{Q}_p$ gibi doğru parçası olmayan uzaylarda da uygulanır. O zaman ara değer teoremi yollara ihtiyaç duymaz (@cor:mcon-ivt). N2'deki bir [[convex-set]], kendi iki noktası arasındaki doğru parçasını içerir, bu yüzden yol bağlantılıdır ve dolayısıyla bağlantılıdır. $\mathbb{R}^n$'nin her yuvarı böyle bir kümedir ve @thm:mcon-open-path-connected teoreminin merkezden giden doğru parçasını kullanan adımı buydu.
+Bu bölümün sırası metrik uzaylara daha iyi uyar. Bağlantılılık yalnızca açık kümeleri kullanır, bu yüzden topolojik bir özelliktir ve $\mathbb{Q}_p$ gibi doğru parçası olmayan uzaylarda da uygulanır. O zaman ara değer teoremi yollara ihtiyaç duymaz (@cor:mcon-ivt). N2'deki bir [[convex-set]], herhangi iki noktası arasındaki doğru parçasını içerir, bu yüzden yol bağlantılıdır ve dolayısıyla bağlantılıdır. $\mathbb{R}^n$'nin her yuvarı böyle bir kümedir ve @thm:mcon-open-path-connected teoreminin merkezden giden doğru parçasını kullanan adımı buydu.

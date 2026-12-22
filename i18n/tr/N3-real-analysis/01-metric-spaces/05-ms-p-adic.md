@@ -133,5 +133,5 @@ Testler, @ex:ms-p-adic-values örneğindeki değerleri ve $n \le 40$ için @ex:m
 ::: check chk:ms-p-adic
 1. $|360|_2$, $|360|_3$, $|360|_5$ ve $|360|_7$ değerlerini hesaplayın.
 2. $|\tfrac12 - 5|_3$ ve $|\tfrac12 - \tfrac{1}{11}|_3$ 3-adik uzaklıklarını hesaplayın.
-3. $\mathbb{Z}$ üzerindeki 3-adik uzaklıkta, 4 merkezli $\tfrac19$ yarıçaplı kapalı yuvarın içinde kalan, $-10$ ile $10$ arasındaki tam sayıları sıralayın.
+3. $\mathbb{Z}$ üzerindeki 3-adik uzaklıkta, 4 merkezli $\tfrac19$ yarıçaplı kapalı yuvarın içinde kalan, $-10$ ile $10$ arasındaki tam sayıları listeleyin.
 :::

@@ -13,7 +13,7 @@ Gerçek bir [vektör uzayı]{.idx}, bir $x + y$ toplamı ve $c$ gerçek sayılar
 ::: definition def:nsp-normed-space (Normlu uzay)
 Gerçek bir $V$ vektör uzayı üzerinde bir [norm]{.idx}, her $x, y \in V$ ve $c \in \mathbb{R}$ için şu üç özelliğe sahip, $V$'den $\mathbb{R}$'ye giden bir $x \mapsto \lVert x \rVert$ fonksiyonudur:
 
-1. $\lVert x \rVert \ge 0$ ve $\lVert x \rVert = 0$ yalnızca $x = 0$ için geçerlidir;
+1. $\lVert x \rVert \ge 0$ olur ve $\lVert x \rVert = 0$ eşitliği yalnızca $x = 0$ için geçerlidir;
 2. $\lVert c x \rVert = |c| \, \lVert x \rVert$;
 3. $\lVert x + y \rVert \le \lVert x \rVert + \lVert y \rVert$.
 
@@ -45,11 +45,11 @@ Demek ki her normlu uzay bir metrik uzaydır ve Bölüm 2 ile 6 arasındaki büt
 3. Bir $X$ kümesi üzerindeki sınırlı fonksiyonların $B(X)$ uzayı, $\lVert f \rVert_\infty = \sup_X |f|$ normuyla (@thm:ms-uniform-distance).
 4. $K$ kompakt bir metrik uzay olsun. @thm:mcont-extreme-value gereğince her sürekli $f \colon K \to \mathbb{R}$ sınırlıdır ve sürekli fonksiyonların toplamları ile katları süreklidir. Böylece sürekli fonksiyonlar, $\lVert f \rVert_\infty = \max_K |f|$ normuyla $B(K)$'nin bir $C(K)$ alt uzayını oluşturur. $K = [a, b]$ için bu, $C[a, b]$ uzayıdır.
 5. $\lVert f \rVert_1 = \int_a^b |f|$ normuyla $C[a, b]$ uzayı. Metriği, @prop:ms-l1-distance içindeki $L^1$ uzaklığıdır.
-6. $0$'a yakınsayan diziler $\ell^\infty$'nin bir $c_0$ alt uzayını oluşturur. Yalnızca sonlu sayıda terimi $0$'dan farklı olan diziler daha küçük bir $c_{00}$ alt uzayını oluşturur. İkisi de $\lVert \cdot \rVert_\infty$ normunu taşır.
+6. $0$'a yakınsayan diziler $\ell^\infty$'un bir $c_0$ alt uzayını oluşturur. Yalnızca sonlu sayıda terimi $0$'dan farklı olan diziler daha küçük bir $c_{00}$ alt uzayını oluşturur. İkisi de $\lVert \cdot \rVert_\infty$ normunu taşır.
 7. $[a, b]$ üzerinde sürekli türevi olan fonksiyonlar bir $C^1[a, b]$ vektör uzayı oluşturur. Bu uzay sup normunu, ayrıca $\lVert f \rVert_{C^1} = \lVert f \rVert_\infty + \lVert f' \rVert_\infty$ normunu taşır.
 :::
 
-Bir vektör uzayı üzerindeki her metrik bir normdan gelmez. @prop:nsp-norm-metric gereğince, bir normun metriği $x \mapsto cx$ altında $|c|$ çarpanıyla büyür. $\mathbb{R}$ üzerindeki ayrık metrik için $d(2, 0) = 1 = d(1, 0)$ olduğundan hiçbir normdan gelmez. @exr:ms-truncated-metric içindeki, değerleri $1$'in altında kalan $|x - y|/(1 + |x - y|)$ sınırlı metriği de gelmez.
+Bir vektör uzayı üzerindeki her metriğin bir normdan geldiği doğru değildir. @prop:nsp-norm-metric gereğince, bir normun metriği $x \mapsto cx$ altında $|c|$ çarpanıyla büyür. $\mathbb{R}$ üzerindeki ayrık metrik için $d(2, 0) = 1 = d(1, 0)$ olduğundan hiçbir normdan gelmez. @exr:ms-truncated-metric içindeki, değerleri $1$'in altında kalan $|x - y|/(1 + |x - y|)$ sınırlı metriği de gelmez.
 
 Normlu bir uzayın işlemleri sürekli dönüşümlerdir. Bu, toplamlarda ve katlarda limite geçmemize izin verir.
 
@@ -73,7 +73,7 @@ $$ \lVert t x + (1 - t) y \rVert \le t \lVert x \rVert + (1 - t) \lVert y \rVert
 Yani birim yuvarın biçimi, normun bütün bilgisini taşır. @fig:nsp-unit-balls-sequences, $\ell^1$, $\ell^2$ ve $\ell^\infty$ uzaylarının kapalı birim yuvarlarının, yalnızca iki terimi $0$'dan farklı olan noktalarını gösterir.
 
 ::: figure fig:nsp-unit-balls-sequences {fig=n3-nsp-unit-balls-sequences width=0.45}
-$\ell^1$ (eşkenar dörtgen), $\ell^2$ (daire) ve $\ell^\infty$ (kare) kapalı birim yuvarlarındaki $(x_1, x_2, 0, 0, \dots)$ dizileri. $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1$ olduğundan yuvarlar iç içedir.
+$\ell^1$ (eşkenar dörtgen), $\ell^2$ (disk) ve $\ell^\infty$ (kare) kapalı birim yuvarlarındaki $(x_1, x_2, 0, 0, \dots)$ dizileri. $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1$ olduğundan yuvarlar iç içedir.
 :::
 
 Bir uzay üzerindeki iki norm, yuvarları farklı olsa bile aynı yakınsak dizileri verebilir. $\mathbb{R}^n$ üzerindeki üç norm böyledir.

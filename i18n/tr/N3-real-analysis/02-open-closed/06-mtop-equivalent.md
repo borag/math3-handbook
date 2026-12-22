@@ -41,7 +41,7 @@ Son iddia için $B_{d'}(x, a r) \subseteq B_d(x, r)$ ve $B_d(x, r/b) \subseteq B
 :::
 
 ::: figure fig:mtop-equivalent-balls {fig=n3-mtop-equivalent-balls width=0.5}
-Orijin çevresinde $d_1$ (bir baklava dilimi), $d_2$ (bir daire) ve $d_\infty$ (bir kare) için yarıçapı 1 olan yuvarlar. Baklava dilimi dairenin içinde, daire karenin içindedir. Yarı kenarı $\tfrac12$ olan bir kare baklava diliminin içine sığar, bu yüzden bir metriğin her yuvarı öbür metriklerin her birinden bir yuvar içerir.
+Orijin çevresinde $d_1$ (bir eşkenar dörtgen), $d_2$ (bir daire) ve $d_\infty$ (bir kare) için yarıçapı 1 olan yuvarlar. Eşkenar dörtgen dairenin içinde, daire karenin içindedir. Yarı kenarı $\tfrac12$ olan bir kare eşkenar dörtgenin içine sığar, bu yüzden bir metriğin her yuvarı öbür metriklerin her birinden bir yuvar içerir.
 :::
 
 ::: example ex:mtop-equivalent-examples (Denk metrikler)

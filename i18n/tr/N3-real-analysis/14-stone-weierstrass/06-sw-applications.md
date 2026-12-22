@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Stone-Weierstrass teoremi bir yoğunluk sorusunu noktalarla ilgili iki soruya dönüştürür. Bu kısım bu türden dört yanıt verir.
 
-## Birkaç değişken
+## Çok değişkenli durum
 
-::: corollary cor:sw-several-variables (Birkaç değişkenli polinomlar)
+::: corollary cor:sw-several-variables (Çok değişkenli polinomlar)
 $K$, $\mathbb{R}^n$ içinde kompakt bir alt küme olsun. Her $f \in C(K)$, $K$ üzerinde $x_1, \dots, x_n$ değişkenlerindeki polinomların düzgün limitidir.
 :::
 
