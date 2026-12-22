@@ -11,7 +11,6 @@ En büyük ya da en küçük değeri soran problemlerin çoğu @sec:cons-bound-a
 ## Ninja yolları
 
 ::: proposition prop:cons-japanese (IMO 2023, Problem 5)
-<!-- mhb:allow W003 the problem statement is quoted from the IMO -->
 $n$ pozitif bir tam sayı olsun. Bir Japon üçgeni, eşkenar üçgen biçiminde dizilmiş $1 + 2 + \dots + n$ daireden oluşur. Her $i = 1, 2, \dots, n$ için $i$. satırda tam olarak $i$ daire vardır ve bunlardan tam olarak biri kırmızıya boyanmıştır. Bir Japon üçgenindeki ninja yolu, üst satırdan başlayıp bir daireden hemen altındaki iki daireden birine tekrar tekrar geçerek alt satırda biten $n$ daireden oluşan bir dizidir.
 
 $n$ cinsinden, her Japon üçgeninde en az $k$ kırmızı daire içeren bir ninja yolunun bulunduğu en büyük $k$ değerini bulun.

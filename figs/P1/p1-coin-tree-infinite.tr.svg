@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.89pt" height="180.11pt" viewBox="0 0 368.89 180.11">
 <!-- figure p1-coin-tree-infinite from figs/P1/p1-coin-tree-infinite.py, function tree; fig:ps-coin-tree -->
-<metadata id="m3-figure">{"name": "p1-coin-tree-infinite", "source": "figs/P1/p1-coin-tree-infinite.py", "function": "tree", "labels": ["fig:ps-coin-tree"], "sha256": "496ced88f62914b749c1631f9af4ee9f093f8bc02f1f4b2ac4f871e8b89b83a9", "alt": "A binary tree drawn from the top. The root branches into H and T, and each node branches again, down to 16 nodes at depth 4. Short dotted lines under each of them show that the tree goes on forever. The path T, T, H, T is drawn in the accent and ends at a node marked with probability 1 over 16."}</metadata>
+<metadata id="m3-figure">{"name": "p1-coin-tree-infinite", "source": "figs/P1/p1-coin-tree-infinite.py", "function": "tree", "labels": ["fig:ps-coin-tree"], "sha256": "0c0a197507e5ce4f39dd2ea126e401d13bd59cc3a5f90e00ff315ca53bfcedf4", "alt": "A binary tree drawn from the top. The root branches into H and T, and each node branches again, down to 16 nodes at depth 4. Short dotted lines under each of them show that the tree goes on forever. The path T, T, H, T is drawn in the accent and ends at a node marked with probability 1 over 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,21 +124,27 @@
 <path fill="#2c2c96" d="M 281.48 139.39 C 281.48 138.52 280.77 137.8 279.89 137.8 C 279.02 137.8 278.31 138.52 278.31 139.39 C 278.31 140.27 279.02 140.98 279.89 140.98 C 280.77 140.98 281.48 140.27 281.48 139.39 Z M 281.48 139.39 "/>
 <path fill="#1f2328" d="M 302.29 139.39 C 302.29 138.73 301.76 138.2 301.11 138.2 C 300.45 138.2 299.91 138.73 299.91 139.39 C 299.91 140.05 300.45 140.58 301.11 140.58 C 301.76 140.58 302.29 140.05 302.29 139.39 Z M 302.29 139.39 "/>
 <path fill="#1f2328" d="M 323.54 139.39 C 323.54 138.73 323 138.2 322.34 138.2 C 321.69 138.2 321.16 138.73 321.16 139.39 C 321.16 140.05 321.69 140.58 322.34 140.58 C 323 140.58 323.54 140.05 323.54 139.39 Z M 323.54 139.39 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 117.78 11.13 L 111.25 11.13 C 110.7 11.13 110.26 11.57 110.26 12.12 L 110.26 17.61 C 110.26 18.16 110.7 18.61 111.25 18.61 L 117.78 18.61 C 118.33 18.61 118.77 18.16 118.77 17.61 L 118.77 12.12 C 118.77 11.57 118.33 11.13 117.78 11.13 Z M 117.78 11.13 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="111.747" y="17.105"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 213.61 11.05 L 208.56 11.05 C 208.02 11.05 207.57 11.5 207.57 12.04 L 207.57 17.61 C 207.57 18.16 208.02 18.61 208.56 18.61 L 213.61 18.61 C 214.16 18.61 214.61 18.16 214.61 17.61 L 214.61 12.04 C 214.61 11.5 214.16 11.05 213.61 11.05 Z M 213.61 11.05 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="209.057" y="17.105"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 53.41 50.75 L 46.88 50.75 C 46.34 50.75 45.89 51.19 45.89 51.74 L 45.89 57.23 C 45.89 57.78 46.34 58.23 46.88 58.23 L 53.41 58.23 C 53.96 58.23 54.4 57.78 54.4 57.23 L 54.4 51.74 C 54.4 51.19 53.96 50.75 53.41 50.75 Z M 53.41 50.75 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="47.377" y="56.725"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 108.23 50.71 L 103.18 50.71 C 102.63 50.71 102.19 51.15 102.19 51.7 L 102.19 57.27 C 102.19 57.82 102.63 58.26 103.18 58.26 L 108.23 58.26 C 108.78 58.26 109.22 57.82 109.22 57.27 L 109.22 51.7 C 109.22 51.15 108.78 50.71 108.23 50.71 Z M 108.23 50.71 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="103.674" y="56.763"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 223.16 50.75 L 216.63 50.75 C 216.09 50.75 215.64 51.19 215.64 51.74 L 215.64 57.23 C 215.64 57.78 216.09 58.23 216.63 58.23 L 223.16 58.23 C 223.71 58.23 224.16 57.78 224.16 57.23 L 224.16 51.74 C 224.16 51.19 223.71 50.75 223.16 50.75 Z M 223.16 50.75 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="217.13" y="56.725"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 278.01 50.71 L 272.96 50.71 C 272.41 50.71 271.97 51.15 271.97 51.7 L 271.97 57.27 C 271.97 57.82 272.41 58.26 272.96 58.26 L 278.01 58.26 C 278.56 58.26 279 57.82 279 57.27 L 279 51.7 C 279 51.15 278.56 50.71 278.01 50.71 Z M 278.01 50.71 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="273.455" y="56.763"/>
 </g>

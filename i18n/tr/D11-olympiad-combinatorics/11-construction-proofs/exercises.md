@@ -95,7 +95,6 @@ $k$ sıfırla başlayan $k$. mertebeden de Bruijn dizilerinin sayısının $2^{2
 ::: exercise exr:cons-cape-town {level=4 source=imo2014}
 Bu, Cape Town'da yapılan olimpiyatın 5. problemidir [@imo2014]:
 
-<!-- mhb:allow W003 the problem statement is quoted from the IMO -->
 Her pozitif $n$ tam sayısı için Cape Town Bankası $\frac{1}{n}$ değerinde madenî paralar basar. Toplam değeri en çok $99 + \frac{1}{2}$ olan, değerleri farklı olmak zorunda olmayan sonlu bir madenî para topluluğu verilsin. Bu topluluğun, her grubun toplam değeri en çok 1 olacak biçimde 100 ya da daha az gruba ayrılabileceğini ispatlayın.
 :::
 
