@@ -1,0 +1,8 @@
+# The labels of figs/A9/a9-nsol-dim-three.py in Turkish.
+'$\text{all } 0$': '$\text{hepsi } 0$'
+'$1,\ \text{central}$': '$1,\ \text{merkezî}$'
+'$1,\ \text{not central}$': '$1,\ \text{merkezî değil}$'
+'abelian': 'değişmeli'
+'$[x, y] = y$, plus $\mathbb{C}z$': '$[x, y] = y$, artı $\mathbb{C}z$'
+'Jordan block': 'Jordan bloğu'
+'Heisenberg': 'Heisenberg'

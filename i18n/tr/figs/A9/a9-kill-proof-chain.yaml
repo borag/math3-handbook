@@ -1,0 +1,12 @@
+# The labels of figs/A9/a9-kill-proof-chain.py in Turkish.
+'$\operatorname{tr}(xy) = 0$ for $x \in [L, L]$, $y \in L$': '$x \in [L, L]$, $y \in L$ için $\operatorname{tr}(xy) = 0$'
+'$\operatorname{tr}(xz) = 0$ for $x \in [L, L]$, $z \in M$': '$x \in [L, L]$, $z \in M$ için $\operatorname{tr}(xz) = 0$'
+'every $x \in [L, L]$ is nilpotent': 'her $x \in [L, L]$ nilpotenttir'
+'$[L, L]$ is a nilpotent Lie algebra': '$[L, L]$ nilpotent bir Lie cebiridir'
+'$L$ is solvable': '$L$ çözülebilirdir'
+'the trace form is invariant': 'iz formu değişmezdir'
+'the trace lemma, with Jordan-Chevalley': 'iz lemması, Jordan-Chevalley ile'
+'Engel''s theorem': 'Engel teoremi'
+'$L/[L, L]$ is abelian': '$L/[L, L]$ değişmelidir'
+'the converse,': 'karşıtı,'
+'by Lie''s theorem': 'Lie teoremi ile'
