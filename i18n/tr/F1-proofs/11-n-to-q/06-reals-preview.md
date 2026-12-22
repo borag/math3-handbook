@@ -16,11 +16,11 @@ $\mathbb{Q}$ kümesini içeren bir $\mathbb{R}$ kümesi istiyoruz. Bu kümenin t
 2. $\mathbb{R}$ bir sıralı cisim olmalı: sıralama tam olmalı, toplamayla ve pozitif sayılarla çarpmayla uyumlu olmalı;
 3. $\mathbb{R}$ tam olmalı: $\mathbb{R}$ içindeki üstten sınırlı her boş olmayan alt kümenin $\mathbb{R}$ içinde bir en küçük üst sınırı olmalı.
 
-Rasyonel sayılar 1. ve 2. özelliğe sahiptir, 3. özelliğe sahip değildir. $\mathbb{R}$ içinde @sec:gaps-in-q kısmındaki $A$ kümesinin bir $b$ en küçük üst sınırı vardır ve N1, $b^2 = 2$ olduğunu ispatlar. Böylece $\sqrt2$ bir gerçek sayı olarak vardır. N1 ayrıca bu üç özelliğin $\mathbb{R}$ kümesini belirlediğini söyler (@prop:reals-unique-field): iki tam sıralı cisim, işlemleri ve sıralamayı koruyan birebir örten bir dönüşüm farkıyla aynıdır.
+Rasyonel sayılar 1. ve 2. özelliğe sahiptir, 3. özelliğe sahip değildir. $\mathbb{R}$ içinde @sec:gaps-in-q kısmındaki $A$ kümesinin bir $b$ en küçük üst sınırı vardır ve N1, $b^2 = 2$ olduğunu ispatlar. Böylece $\sqrt2$ bir gerçek sayı olarak vardır. N1 ayrıca bu üç özelliğin $\mathbb{R}$ kümesini belirlediğini söyler (@prop:reals-unique-field): iki tam ve sıralı cisim, işlemleri ve sıralamayı koruyan birebir örten bir dönüşüm farkıyla aynıdır.
 
 ## ℝ kümesini kurmanın iki yolu
 
-N1, $\mathbb{Q}$ kümesinden başlayarak tam sıralı bir cismi iki yolla kurar (@sec:constructions-of-r). İkisi de bu cildin araçlarını kullanır.
+N1, $\mathbb{Q}$ kümesinden başlayarak tam ve sıralı bir cismi iki yolla kurar (@sec:constructions-of-r). İkisi de bu cildin araçlarını kullanır.
 
 Dedekind kesimi (@def:reals-dedekind-cut), rasyonel sayılardan oluşan, boş olmayan, $\mathbb{Q}$ kümesinin tamamı olmayan, her elemanının altındaki her rasyonel sayıyı içeren ve en büyük elemanı olmayan bir kümedir. $A$ kümesi negatif rasyonel sayılarla birlikte bir kesimdir ve $\sqrt2$ sayısını temsil eder. Bir gerçek sayı bir kesimdir, sıralama kümelerin kapsamasıdır ve bir kesim kümesinin en küçük üst sınırı onların birleşimidir. Yani gerçek sayılar rasyonel sayı kümeleridir ve tamlık, Bölüm 4'teki birleşimden gelir.
 

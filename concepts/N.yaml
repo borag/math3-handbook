@@ -162,7 +162,7 @@
   term:
     en: complete ordered field
     vi: trường sắp thứ tự đầy đủ
-    tr: tam sıralı cisim
+    tr: tam ve sıralı cisim
   forms:
     en: [complete ordered fields]
   home: N1/01-real-numbers/03-completeness-axiom

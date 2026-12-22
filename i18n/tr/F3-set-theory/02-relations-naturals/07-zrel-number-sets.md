@@ -40,7 +40,7 @@ $\{q \in \mathbb{Q} : q < 0 \text{ veya } q^2 < 2\}$ kesimi $\sqrt{2}$ sayısın
 $$ \mathbb{R} = \{C \in \mathcal{P}(\mathbb{Q}) : C \text{ bir kesimdir}\} . $$
 Kuvvet kümesi aksiyomuna ihtiyaç duyan adım budur. Büyüklüğün sıçradığı adım da budur. $\omega$, $\mathbb{Z}$ ve $\mathbb{Q}$ kümeleri sayılabilirdir ama F1, Bölüm 10'a göre $\mathbb{R}$ sayılamaz.
 
-$\mathbb{R}$ üzerindeki sıralama kapsamadır: $C \le D$ ifadesi $C \subseteq D$ anlamına gelir. Sınırlı ve boş olmayan bir $\mathcal{S}$ kesimler kümesinin en küçük üst sınırı, bir kesim olan birleşimi $\bigcup \mathcal{S}$'dir. Yani $\mathbb{R}$'nin tamlığı birleşim aksiyomundan gelir. İki kesimin toplamı $C + D = \{q + r : q \in C, r \in D\}$ kümesidir ve çarpım için işaretlerde biraz özen gerekir. $\mathbb{R}$'nin tam sıralı bir cisim olduğunun ispatlarını vermiyoruz. Bunlar rasyonel sayı kümeleri hakkında ispatlardır ve burada adı geçenlerin ötesinde hiçbir aksiyom kullanmazlar.
+$\mathbb{R}$ üzerindeki sıralama kapsamadır: $C \le D$ ifadesi $C \subseteq D$ anlamına gelir. Sınırlı ve boş olmayan bir $\mathcal{S}$ kesimler kümesinin en küçük üst sınırı, bir kesim olan birleşimi $\bigcup \mathcal{S}$'dir. Yani $\mathbb{R}$'nin tamlığı birleşim aksiyomundan gelir. İki kesimin toplamı $C + D = \{q + r : q \in C, r \in D\}$ kümesidir ve çarpım için işaretlerde biraz özen gerekir. $\mathbb{R}$'nin tam ve sıralı bir cisim olduğunun ispatlarını vermiyoruz. Bunlar rasyonel sayı kümeleri hakkında ispatlardır ve burada adı geçenlerin ötesinde hiçbir aksiyom kullanmazlar.
 
 ## Alt küme değil, kopya
 

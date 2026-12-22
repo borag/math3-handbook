@@ -18,7 +18,7 @@ Analiz boşluksuz bir doğruya ihtiyaç duyar. Bir limit, bir denklemin kökü, 
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- tam sıralı bir cismin aksiyomlarını ifade etmek ve eşitsizliklerin ve mutlak değerlerin kurallarını bunlardan ispatlamak;
+- tam ve sıralı bir cismin aksiyomlarını ifade etmek ve eşitsizliklerin ve mutlak değerlerin kurallarını bunlardan ispatlamak;
 - bir sayı kümesinin supremumunu ve infimumunu bulmak ve cevabınızı yaklaşım özelliğiyle ispatlamak;
 - $1/n < \varepsilon$ olan bir $n$ tam sayısını ve iki gerçek sayı arasında bir rasyonel sayıyı bulmak için Arşimet özelliğini kullanmak;
 - $\sqrt{2}$'nin ve pozitif bir sayının her $n$. dereceden kökünün var olduğunu ispatlamak ve bunları ikiye bölme yöntemiyle hesaplamak;

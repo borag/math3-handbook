@@ -41,20 +41,20 @@ Sayı doğrusu üzerinde noktalarla çizilmiş sınırlı bir $A$ kümesi. Üst 
 
 ## Aksiyom
 
-::: definition def:reals-complete-field (Tam sıralı cisim)
-Bir $F$ sıralı cisminin üstten sınırlı ve boş olmayan her alt kümesinin $F$ içinde bir supremumu varsa $F$'ye **tam sıralı cisim** (complete ordered field) denir.
+::: definition def:reals-complete-field (Tam ve sıralı cisim)
+Bir $F$ sıralı cisminin üstten sınırlı ve boş olmayan her alt kümesinin $F$ içinde bir supremumu varsa $F$'ye **tam ve sıralı cisim** (complete ordered field) denir.
 :::
 
 ::: lean def:reals-complete-field
 :::
 
-@prop:reals-rationals-gap gereğince $\mathbb{Q}$ bir tam sıralı cisim değildir. Bir tam sıralı cismin varlığını cildin başlangıç noktası olarak alırız.
+@prop:reals-rationals-gap gereğince $\mathbb{Q}$ bir tam ve sıralı cisim değildir. Bir tam ve sıralı cismin varlığını cildin başlangıç noktası olarak alırız.
 
 ::: definition def:reals-real-numbers (Gerçek sayılar)
-$\mathbb{R}$ ile gösterilen **gerçek sayı** (real number) sistemi bir tam sıralı cisimdir. Elemanları gerçek sayılardır.
+$\mathbb{R}$ ile gösterilen **gerçek sayı** (real number) sistemi bir tam ve sıralı cisimdir. Elemanları gerçek sayılardır.
 :::
 
-Bu tanım, bu bölümde ispatlamadığımız iki olgu ister: bir tam sıralı cisim vardır ve herhangi iki tam sıralı cisim, elemanlarının yeniden adlandırılması farkıyla aynıdır. @sec:constructions-of-r bir tanesini $\mathbb{Q}$'dan kurar ve ikinci olguyu @prop:reals-unique-field olarak ifade eder. Bundan sonra $\mathbb{R}$ hakkında kullandığımız tek şey A1'den O4'e kadar olan aksiyomlar ve tamlıktır. Bu ciltteki gerçek sayılara dair her olgu, bunlardan çıkan bir teoremdir.
+Bu tanım, bu bölümde ispatlamadığımız iki olgu ister: bir tam ve sıralı cisim vardır ve herhangi iki tam ve sıralı cisim, elemanlarının yeniden adlandırılması farkıyla aynıdır. @sec:constructions-of-r bir tanesini $\mathbb{Q}$'dan kurar ve ikinci olguyu @prop:reals-unique-field olarak ifade eder. Bundan sonra $\mathbb{R}$ hakkında kullandığımız tek şey A1'den O4'e kadar olan aksiyomlar ve tamlıktır. Bu ciltteki gerçek sayılara dair her olgu, bunlardan çıkan bir teoremdir.
 
 Tamlık üst sınırlar için ifade edilmiştir ama alt sınırları bedavaya verir. Doğruyu 0 etrafında ters çevirin.
 

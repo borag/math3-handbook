@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@def:reals-real-numbers, tam sıralı bir cismin var olduğunu güvene dayanarak kabul eder. Bu kısım, bu güvene gerek olmadığını gösterir: tam sıralı bir cisim $\mathbb{Q}$'dan inşa edilebilir ve bu cisim tektir. İki klasik inşayı özet olarak veriyoruz. Her birini eksiksiz kontrol etmek birkaç sayfa tutar ve alıştırmalar sizi inşalardan biri boyunca yönlendirir. Ciltte bundan sonraki hiçbir şey bu kısma dayanmaz.
+@def:reals-real-numbers, tam ve sıralı bir cismin var olduğunu güvene dayanarak kabul eder. Bu kısım, bu güvene gerek olmadığını gösterir: tam ve sıralı bir cisim $\mathbb{Q}$'dan inşa edilebilir ve bu cisim tektir. İki klasik inşayı özet olarak veriyoruz. Her birini eksiksiz kontrol etmek birkaç sayfa tutar ve alıştırmalar sizi inşalardan biri boyunca yönlendirir. Ciltte bundan sonraki hiçbir şey bu kısma dayanmaz.
 
 ## Dedekind kesimleri
 
@@ -40,8 +40,8 @@ Bu inşayı kurmak Dedekind'inkinden daha uzundur, ama başka ortamlara genişle
 
 İki inşa farklı nesneler verir: bir kesim rasyonel sayıların bir kümesidir, bir dizi sınıfı ise dizilerin bir kümesidir. Ama önem taşıyan her bakımdan aynı sıralı cismi verirler.
 
-::: proposition prop:reals-unique-field (Tam sıralı cismin tekliği)
-$F$ ve $G$ tam sıralı cisimler olsun. $\phi(x + y) = \phi(x) + \phi(y)$ ve $\phi(xy) = \phi(x)\phi(y)$ olan ve $x < y$ iken $\phi(x) < \phi(y)$ sağlayan tek bir $\phi : F \to G$ birebir örten fonksiyonu vardır.
+::: proposition prop:reals-unique-field (Tam ve sıralı cismin tekliği)
+$F$ ve $G$ tam ve sıralı cisimler olsun. $\phi(x + y) = \phi(x) + \phi(y)$ ve $\phi(xy) = \phi(x)\phi(y)$ olan ve $x < y$ iken $\phi(x) < \phi(y)$ sağlayan tek bir $\phi : F \to G$ birebir örten fonksiyonu vardır.
 :::
 
 ::: proof
@@ -51,7 +51,7 @@ $F$ ve $G$ tam sıralı cisimler olsun. $\phi(x + y) = \phi(x) + \phi(y)$ ve $\p
 ::: lean prop:reals-unique-field
 :::
 
-Demek ki hangi inşayı seçtiğimizin ya da hiçbirini seçip seçmediğimizin önemi yoktur. Herhangi iki tam sıralı cisim birbirinin kopyasıdır ve bütün teoremleri örtüşür. Bu cildin geri kalanının aksiyomlardan yola çıkmasının nedeni budur.
+Demek ki hangi inşayı seçtiğimizin ya da hiçbirini seçip seçmediğimizin önemi yoktur. Herhangi iki tam ve sıralı cisim birbirinin kopyasıdır ve bütün teoremleri örtüşür. Bu cildin geri kalanının aksiyomlardan yola çıkmasının nedeni budur.
 
 ::: check chk:constructions-of-r
 1. $\{ q \in \mathbb{Q} : q \le 1 \}$ bir Dedekind kesimi midir? Varsa hangi kural sağlanmıyor?

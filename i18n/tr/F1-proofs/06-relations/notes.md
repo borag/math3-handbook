@@ -16,7 +16,7 @@ Sıralı kümeler, Felix Hausdorff'un 1914 tarihli küme teorisi kitabıyla baş
 
 ## Buradan nereye
 
-Denklik bağıntıları ve bölüm kümeleri serinin ilerleyen her kesiminde yeniden karşımıza çıkar. Bölüm 9 denklikleri inceler ve $\mathbb{Z}_n$ içinde hesap yapar. Bölüm 10, kümelerin büyüklüklerini karşılaştırmak için “bir birebir örten fonksiyon vardır” bağıntısını kullanır. Bölüm 11 ise @sec:quotient-sets kısmında başlayan $\mathbb{Z}$ ve $\mathbb{Q}$ kuruluşunu tamamlar. Doğrusal cebirde, bir vektör uzayının bir alt uzaya göre bölüm uzayı ve matrislerin satır denkliği denklik bağıntılarıdır. Cebirde bölüm grupları ve bölüm halkaları $\mathbb{Z}_n$'yi genelleştirir. Analiz cildi en küçük üst sınırdan başlar: $\mathbb{R}$'yi, üstten sınırlı her boş olmayan kümenin bir supremumu olduğu tam sıralı bir cisim olarak tanımlar.
+Denklik bağıntıları ve bölüm kümeleri serinin ilerleyen her kesiminde yeniden karşımıza çıkar. Bölüm 9 denklikleri inceler ve $\mathbb{Z}_n$ içinde hesap yapar. Bölüm 10, kümelerin büyüklüklerini karşılaştırmak için “bir birebir örten fonksiyon vardır” bağıntısını kullanır. Bölüm 11 ise @sec:quotient-sets kısmında başlayan $\mathbb{Z}$ ve $\mathbb{Q}$ kuruluşunu tamamlar. Doğrusal cebirde, bir vektör uzayının bir alt uzaya göre bölüm uzayı ve matrislerin satır denkliği denklik bağıntılarıdır. Cebirde bölüm grupları ve bölüm halkaları $\mathbb{Z}_n$'yi genelleştirir. Analiz cildi en küçük üst sınırdan başlar: $\mathbb{R}$'yi, üstten sınırlı her boş olmayan kümenin bir supremumu olduğu tam ve sıralı bir cisim olarak tanımlar.
 
 ## Başka kitaplar
 
