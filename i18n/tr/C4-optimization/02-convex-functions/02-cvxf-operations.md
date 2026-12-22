@@ -32,7 +32,7 @@ Sonsuz da olabilen bir $I$ kümesindeki her $i$ için $f_i$ dışbükey olsun. O
 $f$ fonksiyonunun epigrafı, epigrafların kesişimidir: ancak ve ancak her $i$ için $f_i(x) \le s$ ise $f(x) \le s$ olur. Dışbükey kümelerin kesişimi dışbükeydir, dolayısıyla @prop:cvxf-epigraph-convex uygulanır.
 :::
 
-Bu yüzden afin fonksiyonların supremumu dışbükeydir. @fig:cvxf-max-affine içindeki resim, $\mathbb{R}$ üzerinde beş afin fonksiyon durumunu gösterir. Bölüm 1 bunun tersini verir: @prop:cvxs-intersection-halfspaces gereğince kapalı bir dışbükey küme, onu içeren yarı uzayların kesişimidir ve @sec:cvxf-conjugate bunu epigrafa uygular.
+Bu yüzden afin fonksiyonların supremumu dışbükeydir. @fig:cvxf-max-affine içindeki resim, $\mathbb{R}$ üzerinde beş afin fonksiyon durumunu gösterir. Bölüm 1 bunun karşıtını verir: @prop:cvxs-intersection-halfspaces gereğince kapalı bir dışbükey küme, onu içeren yarı uzayların kesişimidir ve @sec:cvxf-conjugate bunu epigrafa uygular.
 
 ::: figure fig:cvxf-max-affine {fig=c4-cvxf-max-affine width=0.8}
 $-2x - 3$, $-x - 1$, $\frac12$, $x - 1$ ve $2x - 4$ beş afin fonksiyonunun maksimumu, dışbükey parçalı doğrusal bir fonksiyondur. Grafiğinin $(-2, 1)$, $(-\frac32, \frac12)$, $(\frac32, \frac12)$ ve $(3, 2)$ köşeleri vardır; aktif parça bu noktalarda değişir. $-2$, $-1$, $0$, $1$, $2$ eğimleri soldan sağa doğru artar.

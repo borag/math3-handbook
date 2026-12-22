@@ -75,7 +75,7 @@ theorem convexOn_sq_add_norm :
 
 1. @eq:cvxf-first-order eşitsizliği $x \ne y$ için kesin olsun. $x \ne y$, $0 < t < 1$ ve $z = (1 - t) x + t y$ olsun. Kesin eşitsizliği $z$ noktasında $x$ ve $y$ noktalarına uygulayın ve iki sonucu $1 - t$ ve $t$ ağırlıklarıyla toplayın. $f$ fonksiyonunun kesin dışbükey olduğu sonucuna varın.
 2. $f$ kesin dışbükey ve $x \ne y$ olsun. Teoremin 1. maddesini $x$ noktasında, $x$ ile $y$ noktalarının orta noktası $m$ için uygulayın ve $f(m) < \frac12 f(x) + \frac12 f(y)$ ile karşılaştırın.
-3. $x^4$ fonksiyonu kesin dışbükeydir ve $f''(0) = 0$ olur. Teoremin 2. maddesini bu fonksiyon için $x = 0$ noktasında kontrol edin ve @prop:cvxf-hessian-test içindeki Hesse testinin kesin dışbükeylik için neden tersinin olmadığını söyleyin.
+3. $x^4$ fonksiyonu kesin dışbükeydir ve $f''(0) = 0$ olur. Teoremin 2. maddesini bu fonksiyon için $x = 0$ noktasında kontrol edin ve @prop:cvxf-hessian-test içindeki Hesse testinin kesin dışbükeylik için neden karşıtının olmadığını söyleyin.
 :::
 
 ::: exercise exr:cvxf-continuity-proof {level=3}

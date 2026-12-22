@@ -1,0 +1,5 @@
+# The labels of figs/C4/c4-sgd-svrg.py in Turkish.
+'$\text{passes}$': '$\text{geçiş}$'
+'$\text{SGD}$': '$\text{SGD}$'
+'$\text{gradient descent}$': '$\text{gradyan inişi}$'
+'$\text{SVRG}$': '$\text{SVRG}$'

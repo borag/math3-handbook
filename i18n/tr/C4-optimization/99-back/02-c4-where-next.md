@@ -10,7 +10,7 @@ Artık bir kümenin ya da bir fonksiyonun dışbükey olduğunu ispatlayabilir, 
 
 ## C5 Veri Analizi
 
-En küçük kareler, ridge regresyonu, lasso ve lojistik regresyon bu kitabın problemleridir ve Bölüm 6, 8, 10 ve 11'in yöntemleriyle çözülür. C5, bunların çözümlerinin veri hakkında ne söylediğini sorar: bir cezanın ağırlığı çapraz doğrulamayla nasıl seçilir ve iki model nasıl karşılaştırılır. Temel bileşenler, yani Bölüm 12'nin zararsız dışbükey olmayan problemi, bir veri tablosunun ana yönlerini bulan yönteme dönüşür. C5'in dönüm noktası olan Eckart, Young ve Mirsky teoremi, kesilmiş tekil değer ayrışımının tablonun neden en iyi özeti olduğunu söyler. C5, bu kitabın yanı sıra P2 İstatistik, C3 Sayısal Doğrusal Cebir ve D3 Çizge Teorisi'ni gerektirir.
+En küçük kareler, ridge regresyonu, lasso ve lojistik regresyon bu kitabın problemleridir ve Bölüm 6, 8, 10 ve 11'in yöntemleriyle çözülür. C5, bunların çözümlerinin veri hakkında ne söylediğini sorar: bir cezanın ağırlığı çapraz doğrulamayla nasıl seçilir ve iki model nasıl karşılaştırılır. Temel bileşenler, yani Bölüm 12'nin iyi huylu dışbükey olmayan problemi, bir veri tablosunun ana yönlerini bulan yönteme dönüşür. C5'in dönüm noktası olan Eckart, Young ve Mirsky teoremi, kesilmiş tekil değer ayrışımının tablonun neden en iyi özeti olduğunu söyler. C5, bu kitabın yanı sıra P2 İstatistik, C3 Sayısal Doğrusal Cebir ve D3 Çizge Teorisi'ni gerektirir.
 
 ## C7 Kombinatoryal Optimizasyon
 

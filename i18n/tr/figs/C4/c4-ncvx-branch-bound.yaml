@@ -1,0 +1,8 @@
+# The labels of figs/C4/c4-ncvx-branch-bound.py in Turkish.
+'(a)~the relaxation and the first branching': '(a)~gevşetme ve ilk dallanma'
+'95/4, branch': '95/4, dallan'
+'23, integer': '23, tam sayı'
+'70/3, branch': '70/3, dallan'
+'45/2, bound': '45/2, sınır'
+'infeasible': 'olurlu değil'
+'(b)~the tree, explored depth first': '(b)~derinlik öncelikli gezilen ağaç'

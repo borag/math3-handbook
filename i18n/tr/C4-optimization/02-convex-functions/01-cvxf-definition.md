@@ -58,7 +58,7 @@ $$ f\Big( \sum_{i=1}^k \lambda_i x_i \Big) \le \sum_{i=1}^k \lambda_i f(x_i) . $
 $f$ fonksiyonunun $\alpha \in \mathbb{R}$ düzeyindeki **alt düzey kümesi** (sublevel set) $\{ x : f(x) \le \alpha \}$ kümesidir.
 :::
 
-$f$ dışbükeyse ve $f(x), f(y) \le \alpha$ ise $f((1 - t) x + t y) \le (1 - t) \alpha + t \alpha = \alpha$ olur. Yani dışbükey bir fonksiyonun her alt düzey kümesi dışbükeydir. Tersi doğru değildir: $\mathbb{R}$ üzerinde $f(x) = x^3$ fonksiyonunun alt düzey kümeleri $(-\infty, \alpha^{1/3}]$ aralıklarıdır ve bunlar dışbükeydir, ama $f$ dışbükey değildir. @sec:cvxf-quasiconvex, alt düzey kümeleri dışbükey olan fonksiyonları inceler. Dışbükey bir $f$ fonksiyonunun minimum noktalarının kümesi $\min f$ düzeyindeki alt düzey kümesidir, bu yüzden o da dışbükeydir.
+$f$ dışbükeyse ve $f(x), f(y) \le \alpha$ ise $f((1 - t) x + t y) \le (1 - t) \alpha + t \alpha = \alpha$ olur. Yani dışbükey bir fonksiyonun her alt düzey kümesi dışbükeydir. Karşıtı doğru değildir: $\mathbb{R}$ üzerinde $f(x) = x^3$ fonksiyonunun alt düzey kümeleri $(-\infty, \alpha^{1/3}]$ aralıklarıdır ve bunlar dışbükeydir, ama $f$ dışbükey değildir. @sec:cvxf-quasiconvex, alt düzey kümeleri dışbükey olan fonksiyonları inceler. Dışbükey bir $f$ fonksiyonunun minimum noktalarının kümesi $\min f$ düzeyindeki alt düzey kümesidir, bu yüzden o da dışbükeydir.
 
 ## Örnekler
 
