@@ -39,7 +39,7 @@ example (x : ZFSet) : ZFSet.rank (ZFSet.powerset x) = succ (ZFSet.rank x) := ZFS
 example (x y : ZFSet) (h : y ∈ x) : ZFSet.rank y < ZFSet.rank x := ZFSet.rank_lt_of_mem h
 ```
 
-Mathlib `ZFSet.rank` kavramını, @prop:cum-rank-properties önermesinin madde 3'teki gibi, ∈-özyinelemesiyle tanımlar. O hâlde ilk örnek, @def:cum-rank ile verdiğimiz tanımın aynı rankı verdiğini söyler. İkinci örnek @prop:cum-rank-properties önermesinin madde 1'idir, üçüncü örnek @thm:cum-foundation-hierarchy teoremidir. Dördüncü örnek @exr:cum-rank-powerset alıştırmasıdır.
+Mathlib `ZFSet.rank` kavramını, @prop:cum-rank-properties önermesinin madde 3'ündeki gibi, ∈-özyinelemesiyle tanımlar. O hâlde ilk örnek, @def:cum-rank ile verdiğimiz tanımın aynı rankı verdiğini söyler. İkinci örnek @prop:cum-rank-properties önermesinin madde 1'idir, üçüncü örnek @thm:cum-foundation-hierarchy teoremidir. Dördüncü örnek @exr:cum-rank-powerset alıştırmasıdır.
 
 ## Temel aksiyomu ve ∈-tümevarımı
 

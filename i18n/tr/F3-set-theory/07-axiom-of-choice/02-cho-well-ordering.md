@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 6, bir kümenin kardinalini bir iyi sıralama ile tanımladı. Hangi kümelerin bir iyi sıralaması vardır? Seçimle hepsinin. Zermelo bunu 1904'te ispatladı [@zermelo1904]. Fikri kümeyi sıraya dizmektir: bir ilk eleman seçin, sonra kalanlardan bir sonraki elemanı seçin ve hiçbir şey kalmayana kadar ordinaller boyunca sürdürün.
+Bölüm 6, iyi sıralaması olan bir kümenin kardinalini tanımladı. Hangi kümelerin bir iyi sıralaması vardır? Seçimle hepsinin. Zermelo bunu 1904'te ispatladı [@zermelo1904]. Fikri kümeyi sıraya dizmektir: bir ilk eleman seçin, sonra kalanlardan bir sonraki elemanı seçin ve hiçbir şey kalmayana kadar ordinaller boyunca sürdürün.
 
 ::: theorem thm:cho-well-ordering (İyi sıralama teoremi)
 Seçim aksiyomunu varsayın. O zaman her kümenin bir iyi sıralaması vardır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her iyi sıralama bir ordinale izomorftur (@thm:wo-ordinal-type). Bu yüzden geçişken kümeler üzerindeki elemanlık bağıntısı, bütün iyi sıralamaların bir modelidir. Bu kısım sonucu iyi sıralamalardan iyi temelli bağıntılara genişletir. Noktalarını öncülleriyle birbirinden ayıran her iyi temelli bağıntı, bir geçişken küme üzerindeki üyeliğe izomorftur.
+Her iyi sıralama bir ordinale izomorftur (@thm:wo-ordinal-type). Bu yüzden geçişken kümeler üzerindeki elemanlık bağıntısı, bütün iyi sıralamaların bir modelidir. Bu kısım sonucu iyi sıralamalardan iyi temelli bağıntılara genişletir. Noktalarını öncülleriyle birbirinden ayıran her iyi temelli bağıntı, bir geçişken küme üzerindeki elemanlık bağıntısına izomorftur.
 
 ## Genişlemeli bağıntılar
 
@@ -40,7 +40,7 @@ Bu fonksiyon $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$ özyinelemesiyle verilir.
 $\pi$ fonksiyonuna $(A, R)$'nin **Mostowski çöküşü** (Mostowski collapse) denir; $T$ ise $R$'nin çöktüğü geçişken kümedir. @fig:tfr-mostowski içindeki resim çöküşü beş noktalı bir bağıntı için hesaplar.
 
 ::: figure fig:tfr-mostowski {fig=f3-tfr-mostowski width=0.75}
-Solda: $y \mathrel{R} x$ olduğunda $y$'den $x$'e bir okla gösterilen, genişlemeli ve iyi temelli bir $R$ bağıntısı. Sağda, renkli: bağıntının çöküşü. $a$ noktasının öncülü yoktur ve $0 = \emptyset$'e gider. Sonra $b$, $\{0\} = 1$'e, $c$, $\{1\}$'e, $d$, $\{0, 1\} = 2$'ye ve $e$, $\{\{1\}, 2\}$'ye gider. Sağda her ok $\in$ anlamına gelir.
+Solda: $y \mathrel{R} x$ olduğunda $y$'den $x$'e bir okla gösterilen, genişlemeli ve iyi temelli bir $R$ bağıntısı. Sağda, renkli: bağıntının çöküşü. $a$ noktasının öncülü yoktur ve $0 = \emptyset$'ye gider. Sonra $b$, $\{0\} = 1$'e, $c$, $\{1\}$'e, $d$, $\{0, 1\} = 2$'ye ve $e$, $\{\{1\}, 2\}$'ye gider. Sağda her ok $\in$ anlamına gelir.
 :::
 
 ::: proof
@@ -58,7 +58,7 @@ $G(x, g) = \operatorname{ran} g$ alınırsa @thm:tfr-recursion-wf gereğince $A$
 Genişlemelilik olmadan da özyineleme $\pi$'yi tanımlar ve $T = \pi[A]$ yine geçişken bir kümedir. Ama $\pi$'nin birebir olması gerekmez. @fig:tfr-non-extensional içindeki resim en küçük örneği gösterir.
 
 ::: figure fig:tfr-non-extensional {fig=f3-tfr-non-extensional width=0.62}
-Genişlemeli olmayan iyi temelli bir bağıntı. $a$ ve $b$ noktalarının öncülleri aynıdır: ikisinin de öncülü yoktur. Bu yüzden çöküş ikisini de $\emptyset$'e gönderir ve $c$'yi $\{\emptyset\}$'e gönderir. Çöküş birebir değildir: $c$'nin iki öncülü vardır ama $\{\emptyset\}$'nin bir elemanı vardır.
+Genişlemeli olmayan iyi temelli bir bağıntı. $a$ ve $b$ noktalarının öncülleri aynıdır: ikisinin de öncülü yoktur. Bu yüzden çöküş ikisini de $\emptyset$'ye gönderir ve $c$'yi $\{\emptyset\}$'ye gönderir. Çöküş birebir değildir: $c$'nin iki öncülü vardır ama $\{\emptyset\}$'nin tek bir elemanı vardır.
 :::
 
 ::: example ex:tfr-collapse-well-order (Bir iyi sıralamanın çöküşü)
@@ -72,7 +72,7 @@ Sonlu bir bağıntı için çöküş sonlu bir hesaptır. $\pi(x)$ görüntüsü
 ::: algorithm alg:tfr-collapse (Kodlar olarak Mostowski çöküşü)
 1. @alg:tfr-rank algoritmasıyla rankları hesaplayın; bir döngü varsa durun
 2. artan rank sırasıyla her $x$ noktası için:
-3. $\quad$ $c = 0$ olsun; bu, $\emptyset$'in kodudur
+3. $\quad$ $c = 0$ olsun; bu, $\emptyset$'nin kodudur
 4. $\quad$ $x$'in her $y$ öncülü için: $c$'nin $c(\pi(y))$ numaralı bitini 1 yapın
 5. $\quad$ $c(\pi(x)) = c$ olsun
 6. kodları döndürün; $R$ ancak ve ancak kodlar birbirinden farklıysa genişlemelidir

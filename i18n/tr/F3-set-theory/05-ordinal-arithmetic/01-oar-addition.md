@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğal sayılar için $m + n$, $m$'den sonra $n$ adım daha saymanın sonucudur. Aynı fikir ordinaller için de işe yarar; yeter ki bir limit adımı, kendisinden önceki adımların supremumunu alsın. Bu kısım tanımı özyinelemeyle verir, bir toplamın bir iyi sıralamanın ardına konan başka bir iyi sıralamanın sıra tipi olduğunu gösterir ve toplamanın yasalarını ispatlar.
+Doğal sayılar için $m + n$, $m$'den sonra $n$ adım daha saymanın sonucudur. Aynı fikir ordinaller için de işe yarar; yeter ki bir limit adımı, kendisinden önceki adımların supremumunu alsın. Bu kısım tanımı özyinelemeyle verir, bir toplamın, bir iyi sıralamanın ardına bir başkası konarak elde edilen sıralamanın sıra tipi olduğunu gösterir ve toplamanın yasalarını ispatlar.
 
 ## Tanım
 

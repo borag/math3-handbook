@@ -1,5 +1,5 @@
 ---
-title: Beth sayıları ve analizin büyüklükleri
+title: Bet sayıları ve analizin büyüklükleri
 source: content/F3-set-theory/06-cardinals/07-crd-beth.md
 source_hash: "f16dc0db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -17,7 +17,7 @@ $\alpha$ ordinali üzerinde özyinelemeyle şunları tanımlayalım:
 2. $\beth_{\alpha + 1} = 2^{\beth_\alpha}$;
 3. $\lambda$ bir limit ordinal ise $\beth_\lambda = \sup \{\beth_\alpha : \alpha < \lambda\}$.
 
-$\beth_\alpha$ kardinaline, indeksi $\alpha$ olan **bet sayısı** (beth number) denir.
+$\beth_\alpha$ kardinaline, indisi $\alpha$ olan **bet sayısı** (beth number) denir.
 :::
 
 ::: lean def:crd-beth
@@ -60,7 +60,7 @@ olur (@prop:crd-power-laws ve @thm:crd-hessenberg gereğince).
 ::: lean prop:crd-continuous-functions
 :::
 
-Demek ki $C(\mathbb{R})$ kümesi $\beth_1$ basamağında, $\mathbb{R}^{\mathbb{R}}$ kümesi $\beth_2$ basamağında yer alır. $\mathbb{R}$'den $\mathbb{R}$'ye fonksiyonların çoğu, büyüklük anlamında, sürekli değildir: sürekli olanlar, daha küçük olan $\mathfrak{c} < 2^{\mathfrak{c}}$ kardinalinin bir kümesini oluşturur.
+Demek ki $C(\mathbb{R})$ kümesi $\beth_1$ basamağında, $\mathbb{R}^{\mathbb{R}}$ kümesi $\beth_2$ basamağında yer alır. $\mathbb{R}$'den $\mathbb{R}$'ye fonksiyonların çoğu, büyüklük anlamında, sürekli değildir: sürekli olanlar, kardinali daha küçük olan ($\mathfrak{c} < 2^{\mathfrak{c}}$) bir küme oluşturur.
 
 ::: example ex:crd-open-sets ($\mathbb{R}$'nin açık kümeleri)
 $\mathbb{R}$'nin her $U$ açık kümesi, uçları rasyonel olan ve $U$ içinde kalan $(p, q)$ açık aralıklarının birleşimidir. Dolayısıyla $U$, $\{(p, q) \in \mathbb{Q}^2 : (p, q) \subseteq U\}$ kümesiyle belirlenir. Bu, açık kümelerden büyüklüğü $2^{\aleph_0} = \mathfrak{c}$ olan $\mathcal{P}(\mathbb{Q}^2)$ kümesine bir birebir fonksiyon verir. $x \in \mathbb{R}$ için $(x, \infty)$ açık kümelerinin hepsi birbirinden farklıdır, bu yüzden tam olarak $\mathfrak{c}$ tane açık küme vardır. Bunların tümleyenleri, $\mathfrak{c}$ tane kapalı küme olduğunu gösterir.

@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:zfc-infinity-replacement
 1. $S(S(S(\emptyset))) = \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}$. Üç elemanı vardır.
 2. Hayır. $\{\emptyset\}$ kümesini içerir ama kümenin kendisi olan $S(\{\emptyset\}) = \{\emptyset, \{\emptyset\}\}$ kümesini içermez.
-3. $F[\{\emptyset, \{\emptyset\}\}] = \{\{\emptyset\}, \{\{\emptyset\}\}\}$. Çiftleme $\{\emptyset\}$ ve $\{\{\emptyset\}\}$ kümelerini verir, yeniden çiftleme görüntüyü verir. Burada değiştirmeye gerek yoktur, çünkü sıralayabildiğiniz sonlu bir kümenin görüntüsü çiftleme ve birleşimden gelir.
+3. $F[\{\emptyset, \{\emptyset\}\}] = \{\{\emptyset\}, \{\{\emptyset\}\}\}$. Çiftleme $\{\emptyset\}$ ve $\{\{\emptyset\}\}$ kümelerini verir, yeniden çiftleme görüntüyü verir. Burada değiştirmeye gerek yoktur, çünkü listeleyebildiğiniz sonlu bir kümenin görüntüsü çiftleme ve birleşimden gelir.
 :::
 
 ::: answer chk:zfc-foundation-choice
@@ -98,7 +98,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:zfc-pairing-replacement
-1. $\emptyset$ kümesinin tek alt kümesi $\emptyset$'dir. $\{\emptyset\}$ kümesinin alt kümeleri $\emptyset$ ve $\{\emptyset\}$'dir. Genişleme aksiyomu, sıralanan kümelerin tam olarak bu elemanlara sahip olduğunu gösterir.
+1. $\emptyset$ kümesinin tek alt kümesi $\emptyset$'dir. $\{\emptyset\}$ kümesinin alt kümeleri $\emptyset$ ve $\{\emptyset\}$'dir. Genişleme aksiyomu, listelenen kümelerin tam olarak bu elemanlara sahip olduğunu gösterir.
 2. $\psi(x, y) = (y = a)$ olsun. $\{\emptyset\}$ üzerinde tek bir $a$ değeri alır, dolayısıyla görüntü $\{a\}$ bir kümedir.
 3. Görüntü $\{a\}$'dır: $\{\emptyset, \{\emptyset\}\}$ kümesinin iki elemanı da $a$'ya gider.
 4. İspat, başlamak için bir kümeye ihtiyaç duyar. Herhangi bir $A$ kümesinden ayırma $\emptyset = \{x \in A : x \ne x\}$ kümesini verir ve sonsuzluk aksiyomu böyle bir $A$ kümesi verir.

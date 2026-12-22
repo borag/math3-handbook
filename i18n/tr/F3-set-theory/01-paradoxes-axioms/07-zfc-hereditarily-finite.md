@@ -44,10 +44,10 @@ Madde 2 gereğince, kalıtsal sonlu bir kümenin her elemanı kalıtsal sonludur
 
 Her $n$ doğal sayısının tek bir ikilik açılımı vardır: $n = \sum_{i \in B(n)} 2^i$. Burada $B(n)$, $n$'nin 1 olan bitlerinin konumlarından oluşan sonlu kümedir. Örneğin $11 = 2^0 + 2^1 + 2^3$ olduğundan $B(11) = \{0, 1, 3\}$. Her $i \in B(n)$ için $i < 2^i \le n$ olduğundan $B(n)$'nin her elemanı $n$'den küçüktür. Bu yüzden $d(n)$ kümelerini güçlü özyinelemeyle tanımlayabiliriz:
 $$ d(n) = \{d(i) : i \in B(n)\} . $$
-O zaman $B(0)$ boş olduğundan $d(0) = \emptyset$ ve $d(1) = \{d(0)\} = \{\emptyset\}$ olur. Sonra $d(2) = \{d(1)\} = \{\{\emptyset\}\}$, $d(3) = \{d(0), d(1)\} = \{\emptyset, \{\emptyset\}\}$ ve $d(11) = \{d(0), d(1), d(3)\} = \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}$ olur. @fig:zfc-hf-trees içindeki resim, $d(0)$ ile $d(15)$ arasındaki kümeleri ağaç olarak çizer.
+O zaman $B(0)$ boş olduğundan $d(0) = \emptyset$ ve $d(1) = \{d(0)\} = \{\emptyset\}$ olur. Sonra $d(2) = \{d(1)\} = \{\{\emptyset\}\}$, $d(3) = \{d(0), d(1)\} = \{\emptyset, \{\emptyset\}\}$ ve $d(11) = \{d(0), d(1), d(3)\} = \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}$ olur. @fig:zfc-hf-trees içindeki resim, $d(0)$'dan $d(15)$'e kadar olan kümeleri ağaç olarak çizer.
 
 ::: figure fig:zfc-hf-trees {fig=f3-zfc-hf-trees width=0.95}
-$d(0)$ ile $d(15)$ arasındaki kümeler ağaç olarak. Bir düğümün çocukları onun elemanlarıdır ve çocuğu olmayan düğüm $\emptyset$'dir. Her ağacın altında kodu $n$, onluk ve ikilik olarak yazılıdır. $n$'nin 1 olan bitleri çocukları belirler: $n$'nin ağacı, ancak ve ancak $n$'nin $i$. biti 1 ise $i$'nin ağacını çocuk olarak taşır.
+$d(0)$'dan $d(15)$'e kadar olan kümeler ağaç olarak. Bir düğümün çocukları onun elemanlarıdır ve çocuğu olmayan düğüm $\emptyset$'dir. Her ağacın altında kodu $n$, onluk ve ikilik olarak yazılıdır. $n$'nin 1 olan bitleri çocukları belirler: $n$'nin ağacı, ancak ve ancak $n$'nin $i$. biti 1 ise $i$'nin ağacını çocuk olarak taşır.
 :::
 
 ::: theorem thm:zfc-ackermann (Ackermann kodlaması)
@@ -59,7 +59,7 @@ eşitliğini sağlar. Kalıtsal sonlu $x$ ve $y$ için, $y \in x$ ancak ve ancak
 ::: proof
 *$d$ birebirdir.* $k$ üzerinde güçlü tümevarımla gösteririz: $\max(m, n) = k$ ve $d(m) = d(n)$ ise $m = n$. $i \in B(m)$ olsun. O zaman $d(i) \in d(m) = d(n)$, dolayısıyla bir $j \in B(n)$ için $d(i) = d(j)$. $i$ ve $j$ ikisi de $k$'den küçüktür, bu yüzden tümevarım hipotezinden $i = j$. Demek ki $B(m) \subseteq B(n)$. Aynı biçimde $B(n) \subseteq B(m)$. Böylece $m$ ve $n$'nin ikilik açılımı aynıdır ve $m = n$.
 
-*$d$'nin görüntüsü.* $k$ üzerinde tümevarımla $H_k = \{d(i) : i < t(k)\}$ olduğunu gösteririz. $k = 0$ için iki taraf da boştur. İddianın $k$ için doğru olduğunu varsayın. $n < t(k + 1) = 2^{t(k)}$ olsun. O zaman $B(n) \subseteq \{0, \dots, t(k) - 1\}$, dolayısıyla hipotezden $d(n) \subseteq H_k$ ve $d(n) \in H_{k+1}$. Tersine $x \in H_{k+1}$ olsun, yani $x \subseteq H_k$. Her $y \in x$ için bir $i_y < t(k)$ ile $y = d(i_y)$ vardır ve $d$ bir fonksiyon olduğundan farklı $y$'ler için $i_y$ sayıları farklıdır. $n = \sum_{y \in x} 2^{i_y}$ olsun. O zaman $n < 2^{t(k)}$, $B(n) = \{i_y : y \in x\}$ ve $d(n) = x$.
+*$d$'nin görüntüsü.* $k$ üzerinde tümevarımla $H_k = \{d(i) : i < t(k)\}$ olduğunu gösteririz. $k = 0$ için iki taraf da boştur. İddianın $k$ için doğru olduğunu varsayın. $n < t(k + 1) = 2^{t(k)}$ olsun. O zaman $B(n) \subseteq \{0, \dots, t(k) - 1\}$, dolayısıyla hipotezden $d(n) \subseteq H_k$ ve $d(n) \in H_{k+1}$. Tersine $x \in H_{k+1}$ olsun, yani $x \subseteq H_k$. Her $y \in x$ için $y = d(i_y)$ olan bir $i_y < t(k)$ vardır ve $d$ bir fonksiyon olduğundan farklı $y$'ler için $i_y$ sayıları farklıdır. $n = \sum_{y \in x} 2^{i_y}$ olsun. O zaman $n < 2^{t(k)}$, $B(n) = \{i_y : y \in x\}$ ve $d(n) = x$.
 
 Böylece $t(k) \to \infty$ olduğundan $d$, $\mathbb{N}$'yi $\mathrm{HF}$'nin üzerine gönderir ve $d$ birebir örtendir. Tersi $c$ olsun. $x = d(n)$ için $B(n)$ kümesi $\{c(y) : y \in x\}$'tir. Bu, $c(x)$ formülünü ve elemanlık kuralını verir. $y \in x$ ise $c(y) < 2^{c(y)} \le c(x)$.
 :::
@@ -138,7 +138,7 @@ Testler, $2^{12}$'den küçük bütün $x$ kodları için $\lvert \mathcal{P}(x)
 
 ## Sonsuzluk dışındaki bütün aksiyomların modeli
 
-Bir formül, her $\forall x$ ve $\exists x$ niceleyicisi yalnızca kalıtsal sonlu kümeler üzerinde dolaştığında doğruysa $\mathrm{HF}$ içinde *sağlanır* deriz. Bu, F2'deki birinci mertebe mantık anlamında $(\mathrm{HF}, \in)$ yapısındaki doğrulukla aynıdır.
+Bir formül, her $\forall x$ ve $\exists x$ niceleyicisi yalnızca kalıtsal sonlu kümeler üzerinde dolaştığında doğruysa $\mathrm{HF}$ içinde *sağlanır* deriz. Bu, F2'deki birinci mertebeden mantık anlamında $(\mathrm{HF}, \in)$ yapısındaki doğrulukla aynıdır.
 
 ::: theorem thm:zfc-hf-model (Kalıtsal sonlu kümeler bir model olarak)
 Sonsuzluk dışındaki her ZFC aksiyomu $\mathrm{HF}$ içinde sağlanır. Sonsuzluk aksiyomunun değillemesi $\mathrm{HF}$ içinde sağlanır.

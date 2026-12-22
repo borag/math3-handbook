@@ -14,7 +14,7 @@ Azriel Lévy 1960'ta, güçlü sonsuzluk aksiyom şemaları üzerine yazdığı 
 
 ## Buradan nereye
 
-Aşamalar, ZFC'nin modellerinden ZFC'nin içinde söz etmeyi mümkün kılar. F9, ZFC'nin yeni modellerini zorlama ile kurar ve Kısım 10.5'teki $V_\kappa$ aşamaları gibi küme olan modellerden başlar. Erişilemez kardinaller, güçlü sonsuzluk aksiyomlarından bir ölçek oluşturan büyük kardinallerin ilkidir. Bölüm 9'daki ölçülebilir kardinaller onların çok üstündedir. Yansıma ilkesi, bu aksiyomların çoğunun temelidir. Lean'de evrenler, Kısım 10.7 ve Bölüm 11'in gösterdiği gibi, erişilemez kardinallerin rolünü oynar.
+Aşamalar, ZFC'nin modellerinden ZFC'nin içinde söz etmeyi mümkün kılar. F9, ZFC'nin yeni modellerini zorlama ile kurar ve Kısım 10.5'teki $V_\kappa$ aşamaları gibi küme olan modellerden başlar. Erişilemez kardinaller, güçlü sonsuzluk aksiyomlarından bir ölçek oluşturan büyük kardinallerin ilkidir. Bölüm 9'daki ölçülebilir kardinaller onların çok üstündedir. Yansıma ilkesi, bu aksiyomların birçoğunun temelidir. Lean'de evrenler, Kısım 10.7 ve Bölüm 11'in gösterdiği gibi, erişilemez kardinallerin rolünü oynar.
 
 ## Başka kitaplar
 

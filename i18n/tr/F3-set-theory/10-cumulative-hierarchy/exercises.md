@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:cum-list-stages {level=1}
-$V_2$ ve $V_3$ kümelerinin elemanlarını sıralayın ve her birinin Ackermann kodunu yazın. $V_3$ kümesinin elemanlarını ağaç olarak çizin.
+$V_2$ ve $V_3$ kümelerinin elemanlarını listeleyin ve her birinin Ackermann kodunu yazın. $V_3$ kümesinin elemanlarını ağaç olarak çizin.
 :::
 
 ::: exercise exr:cum-small-ranks {level=1}
@@ -45,7 +45,7 @@ $n \le 5$ için $|V_n|$ değerini hesaplamak üzere @alg:cum-stage algoritmasın
 :::
 
 ::: exercise exr:cum-compute-rank {level=2 compute=true}
-$0$ ile $20$ arasındaki kodlara sahip kümelerin ve $1000$, $65535$ ile $2^{40}$ kodlarının ranklarını hesaplamak için @alg:cum-rank algoritmasını kullanın. Hangi $c$ kodları için $\operatorname{rank}(c)$ değeri $c$'nin bit uzunluğuna eşittir?
+$0$'dan $20$'ye kadar olan kodlara sahip kümelerin ve $1000$, $65535$ ile $2^{40}$ kodlarının ranklarını hesaplamak için @alg:cum-rank algoritmasını kullanın. Hangi $c$ kodları için $\operatorname{rank}(c)$ değeri $c$'nin bit uzunluğuna eşittir?
 :::
 
 ::: exercise exr:cum-compute-closure {level=2 compute=true}

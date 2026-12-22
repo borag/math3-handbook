@@ -16,7 +16,7 @@ Kümeler üzerine ilk yazanlar olan Cantor ve Frege, kümeleri özelliklerin kap
 
 Kural doğaldır ve F1'deki kümelerin çoğu ondan gelir. $\{x \in \mathbb{R} : x^2 < 2\}$ kümesi “$x$ bir gerçek sayıdır ve $x^2 < 2$” özelliğinden gelir. Boş küme “$x \ne x$” özelliğinden gelir. Kural doğru olsaydı, bütün küme teorisi için tek bir araç sağlardı.
 
-Kural doğru değildir. Haziran 1902'de Bertrand Russell, Gottlob Frege'ye kuralın bir çelişkiye yol açtığını yazdı. Frege de aritmetik üzerine çalışmasının temelinin yıkıldığını yanıtladı [@vanheijenoort1967]. F1 bu çelişkiyi @thm:russell olarak ispatlamıştı. Burada onu, bu bölümün kullandığı biçimde yeniden ispatlıyoruz.
+Kural doğru değildir. Haziran 1902'de Bertrand Russell, Gottlob Frege'ye kuralın bir çelişkiye yol açtığını yazdı. Frege de aritmetik üzerine çalışmasının temelinin yıkıldığı yanıtını verdi [@vanheijenoort1967]. F1 bu çelişkiyi @thm:russell olarak ispatlamıştı. Burada onu, bu bölümün kullandığı biçimde yeniden ispatlıyoruz.
 
 ## Russell paradoksu
 
@@ -32,14 +32,14 @@ $R$, $x \notin x$ koşulunu sağlayan bütün $x$ kümelerinin topluluğu olsun.
 Her durum diğerine götürür, yani $R \in R$ ancak ve ancak $R \notin R$ ise. Bu bir çelişkidir. Demek ki kavrama kuralı yanlıştır: “$x \notin x$” özelliği hiçbir küme tanımlamaz. Bu argümana **Russell paradoksu** (Russell's paradox) denir.
 
 ::: figure fig:zfc-russell {fig=f3-zfc-russell width=0.85}
-Russell paradoksunun iki durumu. Solda: $R$, $R$ topluluğunun içindeyse $x \notin x$ testini geçemez, dolayısıyla dışarıda olmalıdır. Sağda: $R$ dışarıdaysa testi geçer, dolayısıyla içeride olmalıdır. Oklar dönüp durur ve iki durum da kararlı değildir.
+Russell paradoksunun iki durumu. Solda: $R$, $R$ topluluğunun içindeyse $x \notin x$ testini geçemez, dolayısıyla dışarıda olmalıdır. Sağda: $R$ dışarıdaysa testi geçer, dolayısıyla içeride olmalıdır. Oklar dönüp durur ve iki durumun hiçbiri kararlı değildir.
 :::
 
 İspat, kümeler hakkında hiçbir olgu kullanmaz. Yalnızca bir $\in$ bağıntısının mantığını kullanır. Bir $r$ için şu özelliğin sağlandığını varsayın: her $x$ için, $x \in r$ ancak ve ancak $x \notin x$ ise. $x = r$ alın: o zaman $r \in r$ ancak ve ancak $r \notin r$ olur, bu da yanlıştır. Demek ki hiçbir $r$ bu özelliğe sahip değildir. Aynı argüman, tam olarak kendini tıraş etmeyen kişileri tıraş eden bir berber olmadığını da gösterir. Argümanın bu biçimini @thm:zfc-no-universal-set ispatında kullanacağız ve Kısım 1.8 onu Lean'de yazar.
 
 ## Cantor paradoksu
 
-Cantor teoremi ikinci bir paradoks verir. @thm:cantor-power-set gereğince hiçbir $A$ kümesinden kendi $\mathcal{P}(A)$ kuvvet kümesi üzerine bir örten fonksiyon yoktur. Kavrama kuralının, bütün kümelerin $U = \{x : x = x\}$ kümesini verdiğini varsayın. $U$'nun her alt kümesi bir kümedir, dolayısıyla $U$'nun bir elemanıdır ve $\mathcal{P}(U) \subseteq U$ olur. O zaman, $x \subseteq U$ ise $x$'i $x$'e, değilse $\emptyset$'e gönderen dönüşüm $U$'dan $\mathcal{P}(U)$ üzerine bir örten fonksiyondur. Bu, Cantor teoremiyle çelişir. Cantor bu türden bir paradoksu, van Heijenoort'un kaynak kitabında çevirisi bulunan 1899 tarihli bir mektupta Dedekind'e anlattı [@vanheijenoort1967]. Her küme $U$'nun bir alt kümesi olduğundan dönüşüm her $x$'i $x$'e gönderir. Cantor teoreminin ispatı bu durumda köşegen kümesini, yani $\{x \in U : x \notin x\}$ kümesini kurar. Bu da Russell'ın $R$ kümesidir. Yani iki paradoks tek bir argümandır.
+Cantor teoremi ikinci bir paradoks verir. @thm:cantor-power-set gereğince hiçbir $A$ kümesinden kendi $\mathcal{P}(A)$ kuvvet kümesi üzerine bir örten fonksiyon yoktur. Kavrama kuralının, bütün kümelerin $U = \{x : x = x\}$ kümesini verdiğini varsayın. $U$'nun her alt kümesi bir kümedir, dolayısıyla $U$'nun bir elemanıdır ve $\mathcal{P}(U) \subseteq U$ olur. O zaman, $x \subseteq U$ ise $x$'i $x$'e, değilse $\emptyset$'ye gönderen dönüşüm $U$'dan $\mathcal{P}(U)$ üzerine bir örten fonksiyondur. Bu, Cantor teoremiyle çelişir. Cantor bu türden bir paradoksu, van Heijenoort'un kaynak kitabında çevirisi bulunan 1899 tarihli bir mektupta Dedekind'e anlattı [@vanheijenoort1967]. Her küme $U$'nun bir alt kümesi olduğundan dönüşüm her $x$'i $x$'e gönderir. Cantor teoreminin ispatı bu durumda köşegen kümesini, yani $\{x \in U : x \notin x\}$ kümesini kurar. Bu da Russell'ın $R$ kümesidir. Yani iki paradoks tek bir argümandır.
 
 ## Burali-Forti paradoksu
 

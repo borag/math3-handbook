@@ -31,4 +31,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 1'i bilmeniz gerekir, özellikle Kısım 1.3 ile 1.6 arasındaki aksiyomları. F1'den sıralı ikilileri ve çarpımları (@def:sets-ordered-pair, @def:cartesian-product), fonksiyonları ve bağıntıları (F1, Bölüm 5 ve 6) ve tümevarımı (F1, Bölüm 7) bilmeniz gerekir. Ayrıca F1, Bölüm 11'deki Peano sistemlerini ve özyineleme teoremini (@def:peano-system, @thm:recursion-theorem) bilmeniz gerekir. Kısım 2.8, Kısım 1.8'deki Lean'i kullanır.
+Bölüm 1'i bilmeniz gerekir, özellikle Kısım 1.3-1.6'daki aksiyomları. F1'den sıralı ikilileri ve çarpımları (@def:sets-ordered-pair, @def:cartesian-product), fonksiyonları ve bağıntıları (F1, Bölüm 5 ve 6) ve tümevarımı (F1, Bölüm 7) bilmeniz gerekir. Ayrıca F1, Bölüm 11'deki Peano sistemlerini ve özyineleme teoremini (@def:peano-system, @thm:recursion-theorem) bilmeniz gerekir. Kısım 2.8, Kısım 1.8'deki Lean'i kullanır.

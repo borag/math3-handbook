@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Ailelerin toplamları ve çarpımları
 
-$(\kappa_i)_{i \in I}$, Bölüm 2'deki gibi bir $I$ kümesiyle indekslenmiş bir kardinal ailesi olsun.
+$(\kappa_i)_{i \in I}$, Bölüm 2'deki gibi bir $I$ kümesiyle indislenmiş bir kardinal ailesi olsun.
 
 ::: definition def:crd-family-sum (Bir ailenin toplamı ve çarpımı)
 Bir $(\kappa_i)_{i \in I}$ kardinal ailesinin toplamı ve çarpımı şunlardır:

@@ -232,5 +232,5 @@ def CH : Prop := (2 : Cardinal.{0}) ^ ℵ₀ = ℵ_ 1
 example : CH ↔ (2 : Cardinal.{0}) ^ ℵ₀ = ℵ_ 1 := Iff.rfl
 ```
 
-Han ve van Doorn, Lean içinde birinci mertebe mantığın formüllerini ve ZFC teorisini bu tür formüllerin bir kümesi olarak tanımlar. Süreklilik hipotezi, o dilin bir formülüdür. Teoremleri, ne onun ne de değillemesinin ZFC'den bir biçimsel ispatı olduğunu söyler ve bunu Lean içinde zorlamayla kurulan Boole değerli modellerle gösterirler. Buradaki `CH` önermesi o dilin bir formülü değildir: `Cardinal.{0}` tipi hakkında bir Lean önermesidir. Yani onların teoremi biçimsel ZFC teorisinde ispatlanabilirlik hakkındadır ve tek başına `CH` önermesini Lean'de karara bağlamaz.
+Han ve van Doorn, Lean içinde birinci mertebeden mantığın formüllerini ve ZFC teorisini bu tür formüllerin bir kümesi olarak tanımlar. Süreklilik hipotezi, o dilin bir formülüdür. Teoremleri, ne onun ne de değillemesinin ZFC'den bir biçimsel ispatı olduğunu söyler ve bunu Lean içinde zorlamayla kurulan Boole değerli modellerle gösterirler. Buradaki `CH` önermesi o dilin bir formülü değildir: `Cardinal.{0}` tipi hakkında bir Lean önermesidir. Yani onların teoremi biçimsel ZFC teorisinde ispatlanabilirlik hakkındadır ve tek başına `CH` önermesini Lean'de karara bağlamaz.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 2'deki özyineleme teoremi, bir başlangıç değerinden ve bir sonraki değer için bir kuraldan yola çıkarak $\omega$ üzerinde bir fonksiyon tanımlar. Ordinaller üzerinde daha fazlasını istiyoruz: $\alpha$ noktasındaki değer, $\alpha$'dan küçük bütün değerlere bağlı olabilir. Değerler keyfî kümeler de olabilir, bu yüzden fonksiyon bir sınıftır. Önce bunu kesin hâle getiriyoruz.
+Bölüm 2'deki özyineleme teoremi, bir başlangıç değerinden ve bir sonraki değer için bir kuraldan yola çıkarak $\omega$ üzerinde bir fonksiyon tanımlar. Ordinaller üzerinde daha fazlasını istiyoruz: $\alpha$ noktasındaki değer, $\alpha$'nın altındaki bütün noktalardaki değerlere bağlı olabilir. Değerler keyfî kümeler de olabilir, bu yüzden fonksiyon bir sınıftır. Önce bunu kesin hâle getiriyoruz.
 
 ## Sınıf fonksiyonları
 
@@ -17,7 +17,7 @@ Bir *sınıf fonksiyonu* $F$, belki parametreler içeren bir $\psi(x, y)$ formü
 ::: lean def:tfr-class-function
 :::
 
-Bölüm 1, sınıf fonksiyonlarını değiştirme aksiyomunda kullandı (@def:zfc-replacement): $F$'nin tanım kümesindeki bir $A$ kümesi için $F[A] = \{F(x) : x \in A\}$ görüntüsü bir kümedir. Aynı aksiyom, $F \restriction A = \{(x, F(x)) : x \in A\}$ kısıtlamasını da verir. Bu bir kümedir ve @def:zrel-function anlamında bir fonksiyondur. Bütün kümeler üzerinde $x \mapsto \{x\}$ gibi bir sınıf fonksiyonu bir küme değildir, çünkü tanım kümesi bir küme değildir.
+Bölüm 1, sınıf fonksiyonlarını değiştirme aksiyomunda kullandı (@def:zfc-replacement): $F$'nin tanım kümesinin kapsadığı bir $A$ kümesi için $F[A] = \{F(x) : x \in A\}$ görüntüsü bir kümedir. Aynı aksiyom, $F \restriction A = \{(x, F(x)) : x \in A\}$ kısıtlamasını da verir. Bu bir kümedir ve @def:zrel-function anlamında bir fonksiyondur. Bütün kümeler üzerinde $x \mapsto \{x\}$ gibi bir sınıf fonksiyonu bir küme değildir, çünkü tanım kümesi bir küme değildir.
 
 Ordinaller üzerinde bir $F$ sınıf fonksiyonu ve bir $\alpha$ ordinali için $F \restriction \alpha$ kümesi, $F$'nin $\alpha$'nın altındaki değerlerini listeleyen fonksiyondur. Özyineleme teoremi, $F(\alpha)$'yı bu listeye uygulanan bir kural olarak verebileceğimizi söyler.
 

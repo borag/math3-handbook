@@ -89,5 +89,5 @@ ZFC, matematiğin olağan temelidir. Bu cildin geri kalanı sayı sistemlerini, 
 ::: check chk:zfc-foundation-choice
 1. $\{\emptyset, \{\emptyset\}, \{\{\emptyset\}\}, \{\emptyset, \{\emptyset\}\}\}$ kümesinin bütün $\in$-minimal elemanlarını bulun.
 2. Temel aksiyomu altında $\{a, \{a\}\}$ neden hiçbir zaman $a$'ya eşit olmaz?
-3. Boş olmayan bütün $\omega$ alt kümelerinin kümesi için, seçim aksiyomunu kullanmayan bir seçim fonksiyonu verin.
+3. $\omega$'nın boş olmayan bütün alt kümelerinin kümesi için, seçim aksiyomunu kullanmayan bir seçim fonksiyonu verin.
 :::

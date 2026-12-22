@@ -61,7 +61,7 @@ burada $2 + 2 = 4$ eşitliği @ex:zrel-two-plus-two örneğinden gelir.
 ## Alıştırmalar
 
 ::: solution exr:zrel-pairs-small
-1. $(0, 0) = \{\{0\}\} = \{1\}$, bir elemanı vardır. $(0, 1) = \{\{0\}, \{0, 1\}\} = \{1, 2\}$, iki elemanı vardır. $(1, 0) = \{\{1\}, \{1, 0\}\} = \{\{1\}, 2\}$, iki elemanı vardır.
+1. $(0, 0) = \{\{0\}\} = \{1\}$, tek bir elemanı vardır. $(0, 1) = \{\{0\}, \{0, 1\}\} = \{1, 2\}$, iki elemanı vardır. $(1, 0) = \{\{1\}, \{1, 0\}\} = \{\{1\}, 2\}$, iki elemanı vardır.
 2. $(1, 2) = \{\{1\}, \{1, 2\}\}$ ve $(2, 1) = \{\{2\}, \{1, 2\}\}$. Her birinin iki elemanı vardır.
 3. $\{0\} = 1$ olduğundan $(\{0\}, 0)$ ikilisi $(1, 0) = \{\{1\}, 2\}$ olur.
 :::
@@ -92,7 +92,7 @@ $R$, $A$ kümesinden $A$ kümesine bir fonksiyondur, çünkü $0$, $1$, $2$ elem
 1. $a = b$ ise $p = \{\{a\}\}$ ve $\bigcap p = \{a\}$ olur. $a \ne b$ ise $\bigcap p = \{a\} \cap \{a, b\} = \{a\}$ olur.
 2. $\bigcup p = \{a\} \cup \{a, b\} = \{a, b\}$. Bu küme ancak ve ancak $a = b$ ise tek elemanlıdır. İki elemanı varsa $\bigcup p \setminus \bigcap p = \{a, b\} \setminus \{a\} = \{b\}$ olur.
 
-Şimdi $p = (a, b) = (c, d)$ olsun. Madde 1 gereğince $\{a\} = \bigcap p = \{c\}$, yani $a = c$ olur. $\bigcup p$ kümesinin bir elemanı varsa madde 2 gereğince $b = a$ ve $d = c$ olur, yani $b = d$ olur. İki elemanı varsa $b$ ve $d$ ikisi de $\bigcup p \setminus \bigcap p$ kümesinin elemanıdır, yani $b = d$ olur.
+Şimdi $p = (a, b) = (c, d)$ olsun. Madde 1 gereğince $\{a\} = \bigcap p = \{c\}$, yani $a = c$ olur. $\bigcup p$ kümesinin tek bir elemanı varsa madde 2 gereğince $b = a$ ve $d = c$ olur, yani $b = d$ olur. İki elemanı varsa $b$ ve $d$ ikisi de $\bigcup p \setminus \bigcap p$ kümesinin tek elemanıdır, yani $b = d$ olur.
 :::
 
 ::: solution exr:zrel-other-pair
@@ -152,7 +152,7 @@ $m \subsetneq n$ olsun. Sıralama tam olduğundan $m < n$, $m = n$ ya da $n < m$
 :::
 
 ::: solution exr:zrel-kuratowski-order
-1. Hiçbir üye $x$'i hem içerip hem içermiyor olamaz, yani $x < x$ yanlıştır. Farklı $x$ ve $y$ elemanları (b) ile karşılaştırılabilir. Geçişkenlik için $x < y$ olsun, bunu $y \in Y$ ve $x \notin Y$ olan bir $Y$ elemanı sağlasın; $y < z$ olsun, bunu da $z \in Z$ ve $y \notin Z$ olan bir $Z$ elemanı sağlasın. (a) gereğince $Y \subseteq Z$ ya da $Z \subseteq Y$ olur. Birinci durum imkânsızdır, çünkü $y \in Y \setminus Z$. Yani $Z \subseteq Y$ olur. O zaman $x \notin Z$ ve $z \in Z$ olur, yani $x < z$ olur.
+1. $\mathcal{M}$'nin hiçbir elemanı $x$'i hem içerip hem içermiyor olamaz, yani $x < x$ yanlıştır. Farklı $x$ ve $y$ elemanları (b) ile karşılaştırılabilir. Geçişkenlik için $x < y$ olsun, bunu $y \in Y$ ve $x \notin Y$ olan bir $Y$ elemanı sağlasın; $y < z$ olsun, bunu da $z \in Z$ ve $y \notin Z$ olan bir $Z$ elemanı sağlasın. (a) gereğince $Y \subseteq Z$ ya da $Z \subseteq Y$ olur. Birinci durum imkânsızdır, çünkü $y \in Y \setminus Z$. Yani $Z \subseteq Y$ olur. O zaman $x \notin Z$ ve $z \in Z$ olur, yani $x < z$ olur.
 2. $F_x = \{y \in M : x \le y\}$ olsun. $x \le x'$ ise $F_{x'} \subseteq F_x$ olur, yani herhangi iki son dilim karşılaştırılabilirdir, bu da (a)'dır. $x < y$ ise $F_y$, $y$'yi içerir ve $x$'i içermez, bu da (b)'yi verir ve yeni sıralamada $x < y$ olduğunu gösterir. Tersine, $F_z$, $y$'yi içersin ve $x$'i içermesin. O zaman $z \le y$ olur ve $z \le x$ yanlıştır, sıralama tam olduğundan $x < z$ olur. Yani $x < z \le y$ olur.
 3. $\{\{a, b\}, \{a\}\} = \{\{a\}, \{a, b\}\} = (a, b)$. $a < b$ iken başlangıç dilimleri $\{y : y \le a\} = \{a\}$ ve $\{y : y \le b\} = \{a, b\}$ olur.
 :::

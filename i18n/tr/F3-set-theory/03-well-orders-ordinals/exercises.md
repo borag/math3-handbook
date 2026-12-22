@@ -84,7 +84,7 @@ Bu alıştırma, ordinaller üzerinden @thm:wo-comparison için ikinci bir ispat
 :::
 
 ::: exercise exr:wo-embed-in-q {level=3}
-Bir doğrusal sıralamada iki eleman arasında üçüncü bir eleman varsa sıralamaya *yoğun*, en küçük ve en büyük elemanı yoksa sıralamanın *uç noktası yok* denir. $A$ ve $B$, uç noktası olmayan sayılabilir yoğun doğrusal sıralamalar olsun. $A \cong B$ olduğunu ispatlayın. $A$'yı $a_0, a_1, \dots$ ve $B$'yi $b_0, b_1, \dots$ olarak listeleyin ve @thm:wo-countable-in-q ispatındaki gibi adım adım bir izomorfizma kurun. Çift adımlarda henüz eşleşmemiş ilk $a_i$'ye $B$'de bir eş verin. Tek adımlarda henüz eşleşmemiş ilk $b_j$'ye $A$'da bir eş verin. $\mathbb{Q} \cong \mathbb{Q} \cap (0, 1)$ olduğu sonucuna varın.
+Bir doğrusal sıralamada iki eleman arasında üçüncü bir eleman varsa sıralamaya *yoğun*, en küçük ve en büyük elemanı yoksa sıralamanın *uç noktası yok* denir. $A$ ve $B$, uç noktası olmayan sayılabilir yoğun doğrusal sıralamalar olsun. $A \cong B$ olduğunu ispatlayın. $A$'yı $a_0, a_1, \dots$ ve $B$'yi $b_0, b_1, \dots$ olarak listeleyin ve @thm:wo-countable-in-q ispatındaki gibi adım adım bir izomorfizma kurun. Çift numaralı adımlarda henüz eşleşmemiş ilk $a_i$'ye $B$'de bir eş verin. Tek numaralı adımlarda henüz eşleşmemiş ilk $b_j$'ye $A$'da bir eş verin. $\mathbb{Q} \cong \mathbb{Q} \cap (0, 1)$ olduğu sonucuna varın.
 :::
 
 ::: exercise exr:wo-bounded {level=3}

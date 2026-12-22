@@ -18,7 +18,7 @@ $|K_i| = \kappa_i$ ve $|L_i| = \lambda_i$ olan $K_i$ ve $L_i$ kümelerini alın.
 
 Önce, örten olan hiçbir $F : S \to P$ fonksiyonu yoktur. $F : S \to P$ bir fonksiyon olsun. Her $i$ için $D_i = \{F(i, k)(i) : k \in K_i\} \subseteq L_i$ kümesi $K_i$'nin bir görüntüsüdür. Dolayısıyla $|D_i| \le \kappa_i < \lambda_i$ olur ve $L_i \setminus D_i$ boş değildir. Seçimle, her $i$ için $d(i) \in L_i \setminus D_i$ seçin. O zaman $d \in P$ olur. Her $(i, k) \in S$ için $d(i) \ne F(i, k)(i)$ olduğundan $d \ne F(i, k)$ olur. Demek ki $d$, $F$'nin görüntü kümesinde değildir.
 
-İkinci olarak, $g : P \to S$ bir birebir fonksiyon olsun. Her $L_i$ boş olmadığından, seçimle $P$ boş değildir. O zaman $g$'nin bir sol tersi vardır (@def:left-inverse): $S$'den $P$'ye örten bir fonksiyon. İspatın birinci kısmı gereğince bu yanlıştır. Yani $|P| \le |S|$ yanlıştır. Seçimle, herhangi iki kardinal karşılaştırılabilir (@thm:cho-equivalence), dolayısıyla $|S| < |P|$ olur.
+İkinci olarak, $g : P \to S$ bir birebir fonksiyon olsun. Her $L_i$ boş olmadığından, seçimle $P$ boş değildir. O zaman $g$'nin bir sol tersi vardır (@def:left-inverse): $S$'den $P$'ye örten bir fonksiyon. İspatın birinci adımı gereğince bu yanlıştır. Yani $|P| \le |S|$ yanlıştır. Seçimle, herhangi iki kardinal karşılaştırılabilir (@thm:cho-equivalence), dolayısıyla $|S| < |P|$ olur.
 :::
 
 ::: lean thm:cof-konig
@@ -50,9 +50,9 @@ Bu ispat seçimi kullanır, F1'deki Cantor ispatı ise kullanmaz (@cor:card-powe
 Doğal sayılardan oluşan sonlu bir aile için König teoreminin ispatı bir hesaptır. Seçime gerek yoktur, çünkü her $L_i$ en küçük elemanı olan bir sayı kümesidir.
 
 ::: algorithm alg:cof-konig-finite (Sonlu bir ailenin köşegen noktası)
-Girdi: $i < n$ için $\kappa_i < \lambda_i$ doğal sayıları ve toplamdan çarpıma bir $F$ dönüşümü: $j < \kappa_i$ için $F(i, j)$, $k$ numaralı bileşeni $\lambda_k$'nın altında olan bir demettir. Çıktı: çarpımın, $F$'nin görüntü kümesi dışında kalan bir $d$ demeti.
+Girdi: $i < n$ için $\kappa_i < \lambda_i$ doğal sayıları ve toplamdan çarpıma bir $F$ dönüşümü: $j < \kappa_i$ için $F(i, j)$, $k$ numaralı bileşeni $\lambda_k$'nin altında olan bir demettir. Çıktı: çarpımın, $F$'nin görüntü kümesi dışında kalan bir $d$ demeti.
 
-Her $i < n$ için $j < \kappa_i$ olmak üzere $F(i, j)(i)$ değerlerini işaretleyin ve $d(i)$'yi, $\lambda_i$'nın altında olup işaretlenmemiş en küçük değer yapın.
+Her $i < n$ için $j < \kappa_i$ olmak üzere $F(i, j)(i)$ değerlerini işaretleyin ve $d(i)$'yi, $\lambda_i$'nin altında olup işaretlenmemiş en küçük değer yapın.
 :::
 
 En çok $\kappa_i$ değer işaretlenir, bu yüzden $d(i) \le \kappa_i < \lambda_i$ olur.

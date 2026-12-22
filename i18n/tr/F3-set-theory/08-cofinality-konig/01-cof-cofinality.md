@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\alpha$ ordinalinin bazı alt kümeleri $\alpha$'nın tepesine kadar uzanır, bazıları ise onun altında kalır. $\alpha$'nın kofinalitesi, tepeye ulaşan bir alt kümenin en küçük sıra tipidir.
+$\alpha$ ordinalinin bazı alt kümeleri $\alpha$'nın tepesine kadar uzanır, bazıları ise onun altında kalır. $\alpha$'nın kofinalitesi, tepeye ulaşan alt kümelerin sıra tiplerinin en küçüğüdür.
 
 ::: definition def:cof-cofinal (Kofinal alt küme)
 $\alpha$ bir ordinal olsun. Her $\beta < \alpha$ için $\beta \le \gamma$ olacak şekilde bir $\gamma \in X$ varsa, $X \subseteq \alpha$ alt kümesine $\alpha$'nın **kofinal alt küme**si (cofinal subset) denir. Değerlerini $\alpha$'da alan bir fonksiyonun görüntü kümesi $\alpha$'nın kofinal alt kümesi ise, fonksiyon $\alpha$'da kofinaldir.
@@ -18,7 +18,7 @@ $\alpha$ bir ordinal olsun. Her $\beta < \alpha$ için $\beta \le \gamma$ olacak
 Yani $\alpha$'nın hiçbir elemanı $X$'in tamamının üstünde değilse $X$, $\alpha$'da kofinaldir. Boş küme $0$'da kofinaldir. $\alpha = \beta + 1$ ise $\alpha$'nın bir alt kümesi ancak ve ancak $\beta$'yı içeriyorsa kofinaldir. $\alpha$ bir limit ise $X$ alt kümesi ancak ve ancak $\sup X = \alpha$ ise kofinaldir.
 
 ::: definition def:cof-cofinality (Kofinalite)
-Bir $\alpha$ ordinalinin **kofinalite**si (cofinality), $\operatorname{cf} \alpha$ ile yazılır ve $\alpha$'nın kofinal bir alt kümesinin en küçük sıra tipidir.
+Bir $\alpha$ ordinalinin **kofinalite**si (cofinality), $\operatorname{cf} \alpha$ ile yazılır ve $\alpha$'nın kofinal alt kümelerinin sıra tiplerinin en küçüğüdür.
 :::
 
 ::: lean def:cof-cofinality

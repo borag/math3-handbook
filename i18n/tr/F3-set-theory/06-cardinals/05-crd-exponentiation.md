@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\lambda$ elemanlı bir kümeden $\kappa$ elemanlı bir kümeye giden bir fonksiyon, her biri $\kappa$ değer arasından olmak üzere $\lambda$ seçim yapar. Sonlu kümeler için bu tür $\kappa^\lambda$ fonksiyon vardır. Bu kısım, iki kardinalin kuvvetini bu biçimde tanımlar, yasalarını ispatlar ve $\mathbb{R}$'nin büyüklüğünü hesaplar.
+$\lambda$ elemanlı bir kümeden $\kappa$ elemanlı bir kümeye giden bir fonksiyon, her biri $\kappa$ değer arasından olmak üzere $\lambda$ seçim yapar. Sonlu kümeler için bu tür $\kappa^\lambda$ fonksiyon vardır. Bu kısım, herhangi iki kardinalin kuvvetini bu biçimde tanımlar, yasalarını ispatlar ve $\mathbb{R}$'nin büyüklüğünü hesaplar.
 
 ## Tanım
 

@@ -124,7 +124,7 @@ $f$ azalmayan bir fonksiyon olsun. Her $x$ noktasında bir $f(x^-)$ sol limiti v
 :::
 
 ::: solution exr:crd-aleph-omega-power
-$\omega$'dan $\omega_\omega$'ya giden fonksiyonların $\xi < \omega_\omega$ için $g_\xi$ olduğunu varsayalım. Her $n$ için $\{g_\xi(n) : \xi < \omega_n\}$ kümesinin en çok $\aleph_n$ elemanı vardır ve bu sayı $\aleph_\omega$'dan küçüktür. Bu yüzden küme $\omega_\omega$'nın tamamı değildir ve $h(n)$ değerini, kümenin dışındaki $\omega_\omega$'nın en küçük elemanı olarak alırız. Her $\xi < \omega_\omega$ bir $\omega_n$'in altındadır ve o zaman $h(n) \ne g_\xi(n)$, dolayısıyla $h \ne g_\xi$. Böylece $h$ listede yoktur, bu da yanlıştır. Demek ki $\aleph_\omega^{\aleph_0} \ne \aleph_\omega$. $\aleph_\omega \le \aleph_\omega^{\aleph_0}$ olduğundan kuvvet daha büyüktür. Bölüm 8 bu ispatı König teoremine dönüştürür.
+$\omega$'dan $\omega_\omega$'ya giden fonksiyonların $\xi < \omega_\omega$ için $g_\xi$ olduğunu varsayalım. Her $n$ için $\{g_\xi(n) : \xi < \omega_n\}$ kümesinin en çok $\aleph_n$ elemanı vardır ve bu sayı $\aleph_\omega$'dan küçüktür. Bu yüzden küme $\omega_\omega$'nın tamamı değildir ve $h(n)$ değerini, $\omega_\omega$'nın bu kümenin dışındaki en küçük elemanı olarak alırız. Her $\xi < \omega_\omega$ bir $\omega_n$'in altındadır ve o zaman $h(n) \ne g_\xi(n)$, dolayısıyla $h \ne g_\xi$. Böylece $h$ listede yoktur, bu da yanlıştır. Demek ki $\aleph_\omega^{\aleph_0} \ne \aleph_\omega$. $\aleph_\omega \le \aleph_\omega^{\aleph_0}$ olduğundan kuvvet daha büyüktür. Bölüm 8 bu ispatı König teoremine dönüştürür.
 :::
 
 ::: solution exr:crd-aleph-fixed-point

@@ -52,7 +52,7 @@ Her bölümün aynı parçaları vardır.
 
 ## Nasıl okunur
 
-İspatlar bu kitabın asıl içeriğidir. Çoğu sonlu ötesi tümevarımla yapılan ispatlardır ve çoğu bir nesneyi aşama aşama, her ordinal için bir aşamayla kurar. Her ispatı elinizde kalemle okuyun. Bir ispatı okumadan önce, birkaç dakika fikri kendiniz bulmaya çalışın. Okuduktan sonra kitabı kapatın ve ispatı kendi sözlerinizle yeniden yazın.
+İspatlar bu kitabın asıl içeriğidir. Birçoğu sonlu ötesi tümevarımla yapılan ispatlardır ve birçoğu bir nesneyi aşama aşama, her ordinal için bir aşamayla kurar. Her ispatı elinizde kalemle okuyun. Bir ispatı okumadan önce, birkaç dakika fikri kendiniz bulmaya çalışın. Okuduktan sonra kitabı kapatın ve ispatı kendi sözlerinizle yeniden yazın.
 
 Her tanımı küçük durumlarla deneyin. $0 = \emptyset$, $1 = \{0\}$, $2 = \{0, 1\}$ sonlu kümeleri ve ilk sonsuz ordinaller $\omega$, $\omega + 1$, $\omega \cdot 2$ ve $\omega^2$ kitabın fikirlerinin çoğunu gösterir. Onları ağaç ya da nokta sıraları olarak çizin ve her yeni teoremi ispatını okumadan önce bunlar üzerinde kontrol edin. Kitabın Go programları daha büyük durumları kontrol eder.
 
@@ -68,14 +68,14 @@ $\operatorname{cf} \alpha$, $\alpha$'nın kofinalitesidir. Alefler $\aleph_\alph
 
 ## Dört kesim
 
-Kesim I, yani Bölüm 1 ve 2, aksiyomları verir. Naif küme teorisinin paradokslarından başlar ve ZFC aksiyomlarını, her birinin yaptığı kümelerle birlikte birer birer söyler. Sonra sıralı ikilileri, fonksiyonları ve doğal sayıları küme olarak kurar. Kesim II, yani Bölüm 3 ile 5 arası, ordinalleri inceler: iyi sıralamaları ve sıra tiplerini, sonlu ötesi tümevarımı ve özyinelemeyi, ayrıca Cantor normal biçimi ve Goodstein teoremiyle birlikte ordinal aritmetiğini. Kesim III, yani Bölüm 6 ile 8 arası, kardinalleri inceler: alefleri, $\kappa \cdot \kappa = \kappa$ eşitliğini, seçim aksiyomunu ve denk biçimlerini, kofinaliteyi ve König teoremini. Kesim IV, yani Bölüm 9 ile 11 arası, kardinallerin ötesine geçer. Filtreleri, kapalı sınırsız kümeleri ve durağan kümeleri, sonra bir kümenin rankıyla birlikte kümülatif hiyerarşiyi ve yansıma ilkesini, en sonunda da Lean ve Mathlib'in kümelerini inceler.
+Kesim I, yani Bölüm 1 ve 2, aksiyomları verir. Naif küme teorisinin paradokslarından başlar ve ZFC aksiyomlarını, her birinin yaptığı kümelerle birlikte birer birer söyler. Sonra sıralı ikilileri, fonksiyonları ve doğal sayıları küme olarak kurar. Kesim II, yani Bölüm 3-5, ordinalleri inceler: iyi sıralamaları ve sıra tiplerini, sonlu ötesi tümevarımı ve özyinelemeyi, ayrıca Cantor normal biçimi ve Goodstein teoremiyle birlikte ordinal aritmetiğini. Kesim III, yani Bölüm 6-8, kardinalleri inceler: alefleri, $\kappa \cdot \kappa = \kappa$ eşitliğini, seçim aksiyomunu ve denk biçimlerini, kofinaliteyi ve König teoremini. Kesim IV, yani Bölüm 9-11, kardinallerin ötesine geçer. Filtreleri, kapalı sınırsız kümeleri ve durağan kümeleri, sonra bir kümenin rankıyla birlikte kümülatif hiyerarşiyi ve yansıma ilkesini, en sonunda da Lean ve Mathlib'in kümelerini inceler.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
-- Bir dönemlik çekirdek yol: Bölüm 1 ile 3 arası, Kısım 4.1 ile 4.4 arası ve 5.1 ile 5.5 arası, Bölüm 6 ve 7 ve Kısım 8.1 ile 8.4 arası.
-- Dönüm noktasına, yani $\kappa \cdot \kappa = \kappa$ eşitliğine ve König teoremine giden yol. Kısım 1.1 ile 1.6 arası ve 2.4 ile 2.6 arası ve Bölüm 3. Sonra Kısım 4.1 ile 4.4 arası, 6.1 ile 6.4 arası, 7.1 ile 7.4 arası ve 8.1 ile 8.4 arası.
-- Seçim aksiyomu ve Zorn lemmasıyla analiz ve cebir yolu. Kısım 1.6, Kısım 3.1 ile 3.4 arası ve 4.1 ile 4.3 arası, Bölüm 7 ve Kısım 9.1 ile 9.3 arası.
-- F9 Zorlama'ya giden yol: Bölüm 1 ile 4 arası, Kısım 6.1 ile 6.4 arası, Bölüm 8, Kısım 9.4 ile 9.6 arası ve Bölüm 10.
+- Bir dönemlik çekirdek yol: Bölüm 1-3, Kısım 4.1-4.4 ve 5.1-5.5, Bölüm 6 ve 7 ve Kısım 8.1-8.4.
+- Dönüm noktasına, yani $\kappa \cdot \kappa = \kappa$ eşitliğine ve König teoremine giden yol. Kısım 1.1-1.6 ve 2.4-2.6 ve Bölüm 3. Sonra Kısım 4.1-4.4, 6.1-6.4, 7.1-7.4 ve 8.1-8.4.
+- Seçim aksiyomu ve Zorn lemmasıyla analiz ve cebir yolu. Kısım 1.6, Kısım 3.1-3.4 ve 4.1-4.3, Bölüm 7 ve Kısım 9.1-9.3.
+- F9 Zorlama'ya giden yol: Bölüm 1-4, Kısım 6.1-6.4, Bölüm 8, Kısım 9.4-9.6 ve Bölüm 10.
 - Lean yolu: F1, Bölüm 12'den sonra Kısım 1.8, 2.8, 3.8, 5.8, 6.8, 7.7 ve 8.7 ve Bölüm 11.

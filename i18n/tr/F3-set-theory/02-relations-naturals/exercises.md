@@ -36,7 +36,7 @@ $A = \{0, 1, 2\}$ ve $R = \{(0, 1), (1, 2), (2, 2)\}$ olsun. $\operatorname{dom}
 @thm:zrel-pair için koordinatlarla ikinci bir ispat verin. $p = (a, b)$ ikilisi için şu olguları gösterin.
 
 1. $\bigcap p = \{a\}$, yani $a$, $\bigcap p$ kümesinin tek elemanıdır.
-2. $\bigcup p$ kümesinin bir elemanı varsa $b = a$ olur. $\bigcup p$ kümesinin iki elemanı varsa $b$, $\bigcup p$ kümesinin $\bigcap p$ içinde olmayan elemanıdır.
+2. $\bigcup p$ kümesinin tek bir elemanı varsa $b = a$ olur. $\bigcup p$ kümesinin iki elemanı varsa $b$, $\bigcup p$ kümesinin $\bigcap p$ içinde olmayan elemanıdır.
 
 Sonra $(a, b) = (c, d)$ olduğunda madde 1 ve 2'nin neden $a = c$ ve $b = d$ verdiğini açıklayın.
 :::
@@ -64,7 +64,7 @@ Bu alıştırmada temel aksiyomunu kullanmayın. Her $n \in \omega$ için $n \no
 ::: exercise exr:zrel-codes {level=2 compute=true}
 @sec:zfc-hereditarily-finite içindeki Ackermann kodlarını ve @alg:zrel-nat ile @alg:zrel-pair algoritmalarını kullanın.
 
-1. $0$ ile $4$ arasındaki doğal sayıların kodlarını ve $5$'in kodundaki ondalık basamak sayısını hesaplayın.
+1. $0$'dan $4$'e kadar olan doğal sayıların kodlarını ve $5$'in kodundaki ondalık basamak sayısını hesaplayın.
 2. $(0, 0)$, $(0, 1)$, $(1, 0)$, $(1, 1)$ ve $(0, 2)$ ikililerinin kodlarını hesaplayın.
 3. $(2, 3)$ ikilisinin kodunun $2^8 + 2^{2056}$ olduğunu gösterin ve ondalık basamak sayısını bulun.
 :::
@@ -92,7 +92,7 @@ Doğal sayıların sonlu dizisi, bir $n \in \omega$ için $f \colon n \to \omega
 
 1. $\omega^{<\omega}$ sınıfının, $\mathcal{P}(\omega \times \omega)$ kümesinden ayırma ile elde edilen bir küme olduğunu gösterin.
 2. $\omega^n$ kümelerinden yola çıkarak değiştirme ve birleşimle ikinci bir ispat verin.
-3. $f \subseteq 2 \times 2$ olan sonlu dizileri ikili kümeleri olarak yazın. Kaç tane vardır?
+3. $f \subseteq 2 \times 2$ olan sonlu dizileri ikililerin kümeleri olarak yazın. Kaç tane vardır?
 :::
 
 ::: exercise exr:zrel-kuratowski-order {level=4 source=kuratowski1921}

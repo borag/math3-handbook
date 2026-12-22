@@ -29,7 +29,7 @@ $\kappa$ sonsuz bir kardinal olsun. $|X| < \operatorname{cf} \kappa$ olan her $X
 :::
 
 ::: proof
-$X$ kofinal olsaydı, sıra tipi en az $\operatorname{cf} \kappa$ olurdu. $\operatorname{cf} \kappa$ bir kardinal olduğu için (@prop:cof-cof-cof) bu durumda $|X| \ge \operatorname{cf} \kappa$ olurdu. Demek ki $X$ kofinal değildir ve bir $\beta < \kappa$ için her $\gamma \in X$ olmak üzere $\gamma < \beta$ olur.
+$X$ kofinal olsaydı, sıra tipi en az $\operatorname{cf} \kappa$ olurdu. $\operatorname{cf} \kappa$ bir kardinal olduğu için (@prop:cof-cof-cof) bu durumda $|X| \ge \operatorname{cf} \kappa$ olurdu. Demek ki $X$ kofinal değildir ve her $\gamma \in X$ için $\gamma < \beta$ olan bir $\beta < \kappa$ vardır.
 :::
 
 ::: lean lem:cof-bounded
@@ -57,7 +57,7 @@ Her limit $\alpha$ ordinali için $\operatorname{cf} \aleph_\alpha = \operatorna
 ::: proof
 Bir limit $\alpha$ için başlangıç ordinali $\omega_\alpha$, $\xi < \alpha$ olan $\omega_\xi$ ordinallerinin supremumudur. $X$, $\alpha$ içinde tipi $\operatorname{cf} \alpha$ olan kofinal bir alt küme olsun. $\xi \mapsto \omega_\xi$ dönüşümü kesin artandır, bu yüzden $\{\omega_\xi : \xi \in X\}$ aynı tiptedir ve $\omega_\alpha$ içinde kofinaldir. Demek ki $\operatorname{cf} \omega_\alpha \le \operatorname{cf} \alpha$.
 
-Karşıtı için $Y$, $\omega_\alpha$ içinde tipi $\operatorname{cf} \omega_\alpha$ olan kofinal bir alt küme olsun. $y \in Y$ için $h(y)$, $y < \omega_\xi$ olan en küçük $\xi$ olsun; bu $\xi$, $\alpha$'nın altındadır. $\xi < \alpha$ alalım. Bir $y \in Y$ için $y \ge \omega_\xi$ olur ve bu durumda $h(y) > \xi$ olur. Demek ki $h$, $\alpha$ içinde kofinaldir ve @lem:cof-any-map sonucu $\operatorname{cf} \alpha \le \operatorname{cf} \omega_\alpha$ verir.
+Öbür eşitsizlik için $Y$, $\omega_\alpha$ içinde tipi $\operatorname{cf} \omega_\alpha$ olan kofinal bir alt küme olsun. $y \in Y$ için $h(y)$, $y < \omega_\xi$ olan en küçük $\xi$ olsun; bu $\xi$, $\alpha$'nın altındadır. $\xi < \alpha$ alalım. Bir $y \in Y$ için $y \ge \omega_\xi$ olur ve bu durumda $h(y) > \xi$ olur. Demek ki $h$, $\alpha$ içinde kofinaldir ve @lem:cof-any-map sonucu $\operatorname{cf} \alpha \le \operatorname{cf} \omega_\alpha$ verir.
 :::
 
 ::: lean prop:cof-aleph-omega

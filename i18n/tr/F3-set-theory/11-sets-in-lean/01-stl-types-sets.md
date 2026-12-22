@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-ZFC'de her şey bir kümedir ve her iki $x$ ve $y$ kümesi bir $x \in y$ önermesi verir. Lean başka türlü çalışır. Her terimin bir tipi vardır ve bir terim hakkındaki önerme, o terimin tipine uymalıdır. `3 : ℕ` doğal sayısı ile `π : ℝ` gerçek sayısı farklı tiplerin terimleridir ve `3 ∈ π` hiçbir şekilde bir önerme değildir. Yani bir tip, ZFC'deki bir küme değildir. Günlük matematikte “doğal sayı” ya da “gerçek sayı” ne ise, tip de ona, yani bir nesne türüne daha yakındır.
+ZFC'de her şey bir kümedir ve herhangi iki $x$ ve $y$ kümesi bir $x \in y$ önermesi verir. Lean başka türlü çalışır. Her terimin tek bir tipi vardır ve bir terim hakkındaki önerme, o terimin tipine uymalıdır. `3 : ℕ` doğal sayısı ile `π : ℝ` gerçek sayısı farklı tiplerin terimleridir ve `3 ∈ π` hiçbir şekilde bir önerme değildir. Yani bir tip, ZFC'deki bir küme değildir. Günlük matematikte “doğal sayı” ya da “gerçek sayı” ne ise, tip de ona, yani bir nesne türüne daha yakındır.
 
 ## Yüklem olarak kümeler
 
@@ -54,7 +54,7 @@ example : A ∩ (B ∪ C) = A ∩ B ∪ A ∩ C := Set.inter_union_distrib_left 
 
 İlk örnek, `Set α` için genişleme aksiyomudur (@def:zfc-extensionality). Lean'de bu bir teoremdir, yani `Set.ext`'tir ve Lean'in iki aksiyomundan çıkar: değerleri eşit olan fonksiyonlar eşittir ve denk önermeler eşittir. `𝒫 B` kuvvet kümesinin tipi `Set (Set α)`'dır. Son örnek bir dağılma özelliğidir ve Mathlib onu bütün tipler için bir kez ispatlar.
 
-## Tipli aidiyet
+## Tipli elemanlık
 
 ```lean
 example : evens ∈ ({evens, Set.univ} : Set (Set ℕ)) := Or.inl rfl

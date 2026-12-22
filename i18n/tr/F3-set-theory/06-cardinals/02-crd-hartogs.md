@@ -24,13 +24,13 @@ Her $A$ kümesi için, $A$ içine birebir gönderilemeyen bir ordinal vardır. H
 :::
 
 ::: proof
-$W$, $B \subseteq A$ ve $R \subseteq B \times B$, $B$ üzerinde bir iyi sıralama olacak biçimdeki $(B, R)$ ikililerinin kümesi olsun. $W$ bir kümedir: $\mathcal{P}(A) \times \mathcal{P}(A \times A)$ kümesinden ayırma ile elde edilir. $W$ içindeki her ikilinin, @thm:wo-ordinal-type gereğince, bir sıra tipi vardır ve değiştirme aksiyomu şu kümeyi verir:
+$B \subseteq A$ ve $R \subseteq B \times B$ olmak üzere, $R$'nin $B$ üzerinde bir iyi sıralama olduğu $(B, R)$ ikililerinin kümesi $W$ olsun. $W$ bir kümedir: $\mathcal{P}(A) \times \mathcal{P}(A \times A)$ kümesinden ayırma ile elde edilir. $W$ içindeki her ikilinin, @thm:wo-ordinal-type gereğince, bir sıra tipi vardır ve değiştirme aksiyomu şu kümeyi verir:
 
 $$
 H = \{\operatorname{type}(B, R) : (B, R) \in W\}.
 $$
 
-Bir $\alpha$ ordinali, ancak ve ancak $A$ içine birebir gönderilebiliyorsa $H$ içindedir. $f \colon \alpha \to A$ birebir ise, $B = f[\alpha]$ görüntüsü, sıralaması $f$ ile taşınmış olarak, tipi $\alpha$ olan iyi sıralı bir alt kümedir. Tersine, $\alpha$, $(B, R)$ ikilisinin tipi ise, $\alpha$ üzerinden $B$ üzerine giden izomorfizma, $A$ içine bir birebir fonksiyondur.
+Bir $\alpha$ ordinali, ancak ve ancak $A$ içine birebir gönderilebiliyorsa $H$ içindedir. $f \colon \alpha \to A$ birebir ise, $B = f[\alpha]$ görüntüsü, sıralaması $f$ ile taşınmış olarak, tipi $\alpha$ olan iyi sıralı bir alt kümedir. Tersine, $\alpha$, $(B, R)$ ikilisinin tipi ise, $\alpha$'dan $B$ üzerine giden izomorfizma, $A$ içine bir birebir fonksiyondur.
 
 $H$ ordinallerden oluşan bir kümedir ve aşağı doğru kapalıdır: $\beta < \alpha$ ise ve $\alpha$, $A$ içine birebir gönderilebiliyorsa, $\beta \subseteq \alpha$ da gönderilebilir. Demek ki $H$ ordinallerden oluşan geçişken bir kümedir, yani bir ordinaldir (@def:wo-ordinal). Hiçbir ordinal kendisinin elemanı değildir, bu yüzden $H \notin H$ ve $H$, $A$ içine birebir gönderilemez. $H$'nin altındaki her ordinal $H$ içindedir ve $A$ içine birebir gönderilebilir. Böylece $H$, $A$ içine birebir gönderilemeyen en küçük ordinaldir ve $H = h(A)$ olur.
 
@@ -46,7 +46,7 @@ Bir $\beta < h(A)$ ordinalinin $h(A)$ ile eşgüçlü olduğunu varsayalım. O z
 Bir $A$ kümesinin Hartogs sayısı. $A$'nın iyi sıralı her $W$ alt kümesinin bir sıra tipi vardır ve bu sıra tipleri ordinallerin bir başlangıç dilimini oluşturur. Hartogs sayısı $h(A)$, hepsinin ardındaki en küçük ordinaldir, bu yüzden $A$ içine birebir gönderilemez.
 :::
 
-$A$ bir iyi sıralamaya sahipse $|A| < h(A)$ olur ve ikisinin arasında kesin olarak yer alan bir kardinal yoktur. $|A| < \kappa$ ise, @prop:crd-compare gereğince $\kappa$, $A$ içine birebir gönderilemez, dolayısıyla $h(A) \le \kappa$ olur. Böylece $h(\kappa)$, $\kappa$'dan büyük en küçük kardinaldir. $\kappa^+ = h(\kappa)$ yazarız ve buna $\kappa$'nın *ardıl kardinali* deriz.
+$A$ bir iyi sıralamaya sahipse $|A| < h(A)$ olur ve ikisinin arasında, ikisinden de farklı bir kardinal yoktur. $|A| < \kappa$ ise, @prop:crd-compare gereğince $\kappa$, $A$ içine birebir gönderilemez, dolayısıyla $h(A) \le \kappa$ olur. Böylece $h(\kappa)$, $\kappa$'dan büyük en küçük kardinaldir. $\kappa^+ = h(\kappa)$ yazarız ve buna $\kappa$'nın *ardıl kardinali* deriz.
 
 ## Alefler
 
@@ -59,7 +59,7 @@ $\alpha$ ordinali üzerinde özyineleme ile şunları tanımlayalım:
 2. $\omega_{\alpha + 1} = \omega_\alpha^+ = h(\omega_\alpha)$;
 3. $\lambda$ bir limit ordinal ise $\omega_\lambda = \sup \{\omega_\alpha : \alpha < \lambda\}$.
 
-$\omega_\alpha$ kardinali $\aleph_\alpha$ olarak da yazılır ve indeksi $\alpha$ olan **alef**tir (aleph).
+$\omega_\alpha$ kardinali $\aleph_\alpha$ olarak da yazılır ve indisi $\alpha$ olan **alef**tir (aleph).
 :::
 
 ::: lean def:crd-aleph
@@ -82,7 +82,7 @@ Ordinaller bir doğru üzerinde; $\omega$, $\omega_1$ ve $\omega_2$ başlangıç
 
 2. Dönüşüm madde 1 gereğince kesin artandır ve tanımın 3. durumu gereğince süreklidir. Bu, @def:tfr-normal tanımıdır.
 
-3. $\kappa$ bir sonsuz kardinal olsun. Ordinaller üzerinde kesin artan bir fonksiyon, tümevarımla, $\alpha \le \omega_\alpha$ sağlar, dolayısıyla $\kappa \le \omega_\kappa$ olur. $\alpha$, $\kappa \le \omega_\alpha$ olan en küçük ordinal olsun. $\alpha = 0$ ise $\kappa = \omega$ olur. $\alpha = \gamma + 1$ ise $\omega_\gamma < \kappa$ olur. Böylece @prop:crd-compare gereğince $\kappa$, $\omega_\gamma$ içine birebir gönderilemez ve $h(\omega_\gamma) \le \kappa$ olur. Dolayısıyla $\kappa = \omega_\alpha$ olur. $\alpha$ bir limit ise her $\gamma < \alpha$ için $\omega_\gamma < \kappa$ olur, bu yüzden $\omega_\alpha \le \kappa$ ve yine $\kappa = \omega_\alpha$ olur. İndeks, madde 1 gereğince tektir.
+3. $\kappa$ bir sonsuz kardinal olsun. Ordinaller üzerinde kesin artan bir fonksiyon, tümevarımla, $\alpha \le \omega_\alpha$ sağlar, dolayısıyla $\kappa \le \omega_\kappa$ olur. $\alpha$, $\kappa \le \omega_\alpha$ olan en küçük ordinal olsun. $\alpha = 0$ ise $\kappa = \omega$ olur. $\alpha = \gamma + 1$ ise $\omega_\gamma < \kappa$ olur. Böylece @prop:crd-compare gereğince $\kappa$, $\omega_\gamma$ içine birebir gönderilemez ve $h(\omega_\gamma) \le \kappa$ olur. Dolayısıyla $\kappa = \omega_\alpha$ olur. $\alpha$ bir limit ise her $\gamma < \alpha$ için $\omega_\gamma < \kappa$ olur, bu yüzden $\omega_\alpha \le \kappa$ ve yine $\kappa = \omega_\alpha$ olur. İndis, madde 1 gereğince tektir.
 :::
 
 ::: lean prop:crd-alephs

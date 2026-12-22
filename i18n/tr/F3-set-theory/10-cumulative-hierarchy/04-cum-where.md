@@ -12,7 +12,7 @@ Her kümenin bir rankı vardır. Bu yüzden küme olarak kodlanan her matematik 
 
 *Doğal sayılar.* @prop:cum-rank-properties önermesinin madde 4'ü gereğince her $n \in \omega$ elemanının rankı $n$'dir. Bu yüzden $V_\omega$ her doğal sayıyı içerir ve $\omega \subseteq V_\omega$ olur. $\omega$ kümesinin rankı $\omega$'dır ve $\omega \in V_{\omega + 1}$'dir.
 
-*Tam sayılar.* Kısım 2.7'de $\mathbb{Z}$, $\omega \times \omega$ kümesinin bir bölümü olarak kurulmuştu. Doğal sayılardan oluşan bir ikilinin rankı sonludur. Bir tam sayı, $m - n$ farkı sabit olan $(m, n)$ ikililerinin bir sınıfıdır. Bu, sonlu rankı sınırsız olan ikililerden oluşan sonsuz bir kümedir. Bu yüzden her tam sayının rankı $\omega$'dır ve $\mathbb{Z}$'nin rankı $\omega + 1$'dir.
+*Tam sayılar.* Kısım 2.7'de $\mathbb{Z}$, $\omega \times \omega$ kümesinin bir bölümü olarak kurulmuştu. Doğal sayılardan oluşan bir ikilinin rankı sonludur. Bir tam sayı, $m - n$ farkı sabit olan $(m, n)$ ikililerinin bir sınıfıdır. Bu, her birinin rankı sonlu olan, ama rankları üstten sınırlı olmayan ikililerden oluşan sonsuz bir kümedir. Bu yüzden her tam sayının rankı $\omega$'dır ve $\mathbb{Z}$'nin rankı $\omega + 1$'dir.
 
 *Rasyonel ve gerçek sayılar.* Tam sayılardan oluşan bir ikilinin rankı $\omega + 2$'dir. Bu ikililerin bir sınıfı olan rasyonel sayının rankı $\omega + 3$'tür ve $\mathbb{Q}$'nun rankı $\omega + 4$'tür. Gerçek sayı bir kesimdir, yani rasyonel sayılardan oluşan bir kümedir. Bu yüzden rankı $\omega + 4$'tür ve $\mathbb{R}$'nin rankı $\omega + 5$'tir. O zaman $\mathbb{R} \in V_{\omega + 6}$ olur ve $\mathcal{P}(\mathbb{R})$ kümesinin rankı $\omega + 6$'dır. $\mathbb{R}$'den $\mathbb{R}$'ye bir fonksiyon, gerçek sayı ikililerinden oluşan bir kümedir. Bu yüzden rankı $\omega + 7$'dir.
 
@@ -36,7 +36,7 @@ Ayırma: $x \in V_\lambda$ ve $y \subseteq x$ ise $\operatorname{rank}(y) \le \o
 Değiştirme için $\lambda = \omega + \omega$ alalım. @prop:cum-rank-properties önermesinin madde 4'ü gereğince her $\omega + n$ ordinali $V_{\omega + \omega}$ içindedir. $n \mapsto \omega + n$ dönüşümü, niceleyicileri $V_{\omega + \omega}$ üzerinde dolaşan bir formülle tanımlanır. Görüntü kümesi $\{\omega + n : n \in \omega\}$'dir. Bu kümenin rankı $\omega + \omega$'dır, bu yüzden $V_{\omega + \omega}$ içinde değildir.
 :::
 
-ZFC'de değiştirme, $\{\omega + n : n \in \omega\}$ kümesinin bir küme olduğunu ve dolayısıyla $\omega + \omega$'nın var olduğunu ispatlar. Zermelo'nun aksiyomları bunu ispatlamaz. Değiştirme olmadan von Neumann ordinali $\omega + \omega$ yoktur ve dolayısıyla $V_{\omega + \omega}$ aşaması da yoktur.
+ZFC'de değiştirme, $\{\omega + n : n \in \omega\}$ topluluğunun bir küme olduğunu ve dolayısıyla $\omega + \omega$'nın var olduğunu ispatlar. Zermelo'nun aksiyomları bunu ispatlamaz. Değiştirme olmadan von Neumann ordinali $\omega + \omega$ yoktur ve dolayısıyla $V_{\omega + \omega}$ aşaması da yoktur.
 
 ::: check chk:cum-where
 1. $(\omega, 3)$ ikilisinin rankı nedir?

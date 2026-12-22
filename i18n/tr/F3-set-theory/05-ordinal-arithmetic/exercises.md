@@ -125,7 +125,7 @@ $\alpha > 0$ ve $\alpha' > 0$ ordinallerinin baş üsleri $\beta_1$ ve $\beta'_1
 :::
 
 ::: exercise exr:oar-cantor-paper {level=4 source=cantor1897}
-Cantor'un *Beiträge* eserinin [@cantor1897] ikinci kısmının 14. ile 20. paragraflarını, Almanca olarak ya da Jourdain'in İngilizce çevirisinden okuyun. Cantor iki sıra tipinin toplamını ve çarpımını nasıl tanımlıyor ve çarpanı hangi tarafa koyuyor? 19. paragraftaki normal biçimini @thm:oar-cantor-normal-form teoremiyle, 20. paragraftaki epsilon sayılarını @def:oar-epsilon-number tanımıyla karşılaştırın. Onun teorisi hangi sayıları kapsıyor, bizimki hangilerini?
+Cantor'un *Beiträge* eserinin [@cantor1897] ikinci kısmının 14-20 numaralı paragraflarını, Almanca olarak ya da Jourdain'in İngilizce çevirisinden okuyun. Cantor iki sıra tipinin toplamını ve çarpımını nasıl tanımlıyor ve çarpanı hangi tarafa koyuyor? 19. paragraftaki normal biçimini @thm:oar-cantor-normal-form teoremiyle, 20. paragraftaki epsilon sayılarını @def:oar-epsilon-number tanımıyla karşılaştırın. Onun teorisi hangi sayıları kapsıyor, bizimki hangilerini?
 :::
 
 ::: exercise exr:oar-goodstein-paper {level=4 source=goodstein1944}

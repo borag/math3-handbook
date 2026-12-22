@@ -37,7 +37,7 @@ Rank böyle bir özyinelemedir. @prop:cum-rank-properties önermesinin madde 3'�
 $$
 \operatorname{TC}(x) = x \cup \bigcup \{\operatorname{TC}(y) : y \in x\} .
 $$ {#eq:cum-tc-recursion}
-İki taraf da $x$'i içeren geçişken kümelerdir ve her biri, $x$'i içeren her geçişken kümenin içindedir. Bu yüzden eşittirler. Kısım 10.2 içindeki testler, @eq:cum-tc-recursion eşitliğini $16384$'ün altındaki kodlar üzerinde kontrol eder. @thm:tfr-mostowski içindeki Mostowski çöküşü, yani $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$, iyi temelli bir $R$ bağıntısı üzerinde aynı türden bir özyinelemedir.
+İki taraf da $x$'i kapsayan geçişken kümelerdir ve her biri, $x$'i kapsayan her geçişken kümenin alt kümesidir. Bu yüzden eşittirler. Kısım 10.2 içindeki testler, @eq:cum-tc-recursion eşitliğini $16384$'ün altındaki kodlar üzerinde kontrol eder. @thm:tfr-mostowski içindeki Mostowski çöküşü, yani $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$, iyi temelli bir $R$ bağıntısı üzerinde aynı türden bir özyinelemedir.
 
 ::: check chk:cum-epsilon-induction
 1. $\varphi(x)$, $x$'in bir $V_\alpha$ aşamasında olduğunu söylesin. $\varphi$'nin, temel aksiyomunu kullanmadan @thm:cum-epsilon-induction hipotezini sağladığını gösterin. Adım hangi aksiyomu kullanıyor?

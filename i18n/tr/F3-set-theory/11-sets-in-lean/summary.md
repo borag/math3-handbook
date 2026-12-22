@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Lean kümeler üzerine değil, tipler üzerine kurulmuştur. Bir tip, bir tür nesnedir; `Set α` ise `α` üzerindeki yüklemlerin tipidir. Kümeler üzerindeki işlemler, önermeler üzerindeki işlemlerdir.
+- Lean kümeler üzerine değil, tipler üzerine kurulmuştur. Bir tip, bir nesne türüdür; `Set α` ise `α` üzerindeki yüklemlerin tipidir. Kümeler üzerindeki işlemler, önermeler üzerindeki işlemlerdir.
 - Her tip bir `Type u` evreninde yaşar ve `Type u : Type (u + 1)` olur (@def:stl-universe-level). Evrenler, ZFC'deki öz sınıfların işlevini görür.
 - `Cardinal.{u}`, `Type u` tipinin denklik ile bölümüdür (@prop:stl-cardinal-quotient). `Ordinal.{u}` ise iyi sıralamaların izomorfizma ile bölümüdür (@prop:stl-ordinal-quotient). İkisi de `Type (u + 1)` içinde yaşar.
 - Burali-Forti paradoksu `not_small_ordinal` olur: `Ordinal.{u}`, `Type u` içindeki hiçbir tipe denk değildir (@prop:stl-not-small).

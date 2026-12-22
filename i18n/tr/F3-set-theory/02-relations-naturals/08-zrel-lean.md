@@ -50,7 +50,7 @@ example (B : ZFSet) : (∅ : ZFSet) ∈ ZFSet.funs ∅ B := by
 
 `ZFSet.funs A B` kümesi $B^A$ kümesidir. İlk liste, elemanlarının, her `z ∈ A` için $(z, w) \in f$ koşulunu sağlayan tek bir `w` bulunan $A \times B$ alt kümeleri `f` olduğunu söyler. Bu, tanım kümesi ve değer kümesi adlandırılmış hâliyle @def:zrel-function içindeki tanımdır. Özellik `ZFSet.IsFunc A B f` ifadesidir. İkinci satır, @prop:zrel-functions-set ispatındaki gibi, `ZFSet.funs A B` kümesinin bu özellikle ayırma yoluyla $\mathcal{P}(A \times B)$ kümesinden ayrıldığını gösterir.
 
-Üçüncü liste, @ex:zrel-small-exponents içindeki madde 2'dir: boş küme, $\emptyset$ kümesinden $B$ kümesine bir fonksiyondur. İspat kısa bir taktik ispatıdır. `rw` taktiği elemanlığı `IsFunc` özelliğiyle değiştirir, `constructor` ise onu iki parçaya ayırır. Her parça, $\emptyset$ kümesinin `z` elemanları hakkında bir önermedir ve `ZFSet.notMem_empty z` bu elemanların bulunmadığını söyler.
+Üçüncü liste, @ex:zrel-small-exponents içindeki madde 2'dir: boş küme, $\emptyset$ kümesinden $B$ kümesine bir fonksiyondur. İspat kısa bir taktik ispatıdır. `rw` taktiği elemanlık ifadesinin yerine `IsFunc` özelliğini koyar, `constructor` ise onu iki parçaya ayırır. Her parça, $\emptyset$ kümesinin `z` elemanları hakkında bir önermedir ve `ZFSet.notMem_empty z` bu elemanların bulunmadığını söyler.
 
 ## Doğal sayılar
 

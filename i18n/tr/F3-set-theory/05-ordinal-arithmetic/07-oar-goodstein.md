@@ -104,7 +104,7 @@ Testler, 3'ün dizisinin $3, 3, 3, 2, 1, 0$ olduğunu, 4'ün dizisinin $4, 26, 4
 
 ## Peano aritmetiğinin ispatlayamadığı şey
 
-Goodstein teoreminin ifadesi yalnızca doğal sayılarla ilgilidir: her $n$ için $g_k = 0$ olan bir $k$ vardır. Kirby ve Paris 1982'de bu ifadenin, doğal sayıların tümevarımlı birinci mertebe teorisi olan Peano aritmetiğinde ispatlanamayacağını ispatladı [@kirby1982]. Bu sonucu yalnızca belirtiyoruz, ispatlamıyoruz; F2 birinci mertebe teorileri ve modellerini ele alır. Bu yüzden teoremin her ispatı, $\mathbb{N}$ üzerindeki tümevarımın ötesinde bir şey kullanmak zorundadır. Yukarıdaki ispat, $\varepsilon_0$'dan küçük ordinallerin iyi sıralamasını kullanır.
+Goodstein teoreminin ifadesi yalnızca doğal sayılarla ilgilidir: her $n$ için $g_k = 0$ olan bir $k$ vardır. Kirby ve Paris 1982'de bu ifadenin, doğal sayıların tümevarımlı birinci mertebeden teorisi olan Peano aritmetiğinde ispatlanamayacağını ispatladı [@kirby1982]. Bu sonucu yalnızca belirtiyoruz, ispatlamıyoruz; F2 birinci mertebeden teorileri ve modellerini ele alır. Bu yüzden teoremin her ispatı, $\mathbb{N}$ üzerindeki tümevarımın ötesinde bir şey kullanmak zorundadır. Yukarıdaki ispat, $\varepsilon_0$'dan küçük ordinallerin iyi sıralamasını kullanır.
 
 ::: check chk:oar-goodstein
 1. $100$ sayısını kalıtsal $3$ tabanlı yazımla yazın ve $o_3(100)$ ile $B_3(100)$ değerlerini verin.

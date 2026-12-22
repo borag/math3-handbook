@@ -42,7 +42,7 @@ Tekliği genişleme aksiyomu verir.
 
 ::: example ex:zrel-small-exponents (Küçük fonksiyon kümeleri)
 1. $A = B = \{0, 1\}$ olsun. $A$'dan $B$'ye dört fonksiyon vardır: $\{(0, 0), (1, 0)\}$, $\{(0, 0), (1, 1)\}$, $\{(0, 1), (1, 0)\}$ ve $\{(0, 1), (1, 1)\}$. Yani $B^A$'nın $2^2 = 4$ elemanı vardır.
-2. Her $B$ için boş küme, $\emptyset$'ten $B$'ye bir fonksiyondur: bir sıralı ikililer kümesidir, tanım kümesi $\emptyset$'tir ve elemanları olmadığı için elemanlarına konan koşul sağlanır. Tek fonksiyon odur, bu yüzden $B^{\emptyset} = \{\emptyset\}$.
+2. Her $B$ için boş küme, $\emptyset$'den $B$'ye bir fonksiyondur: bir sıralı ikililer kümesidir, tanım kümesi $\emptyset$'dir ve elemanları olmadığı için elemanlarına konan koşul sağlanır. Tek fonksiyon odur, bu yüzden $B^{\emptyset} = \{\emptyset\}$.
 3. $A \ne \emptyset$ için $A$'dan $\emptyset$'ye fonksiyon yoktur, çünkü $A$'nın bir elemanının değeri yoktur. Yani $\emptyset^A = \emptyset$.
 :::
 
@@ -56,17 +56,17 @@ ve bu, birleşim aksiyomu gereğince bir kümedir. Çarpımı, her $A_i$'den bir
 $$ \prod_{i \in I} A_i = \{f \in (\textstyle\bigcup_{i \in I} A_i)^I : f(i) \in A_i \text{ şu değerlerin her biri için: } i \in I\} . $$
 Bu, @prop:zrel-functions-set ve ayırma aksiyomu gereğince bir kümedir. $I = \{0, 1\}$ için çarpım, $f(0) \in A_0$ ve $f(1) \in A_1$ olan $f$ fonksiyonlarının kümesidir ve $f \mapsto (f(0), f(1))$ dönüşümü $A_0 \times A_1$ üzerine birebir örten bir fonksiyondur. Yani iki çarpım bu birebir örten fonksiyon aracılığıyla örtüşür. Bir $(a_0, a_1, \dots)$ dizisi, tanım kümesi $\omega$ olan bir fonksiyondur. Uzunluğu $n$ olan bir liste ise tanım kümesi $n = \{0, \dots, n - 1\}$ olan bir fonksiyondur.
 
-Boş olmayan kümelerin çarpımı boş değil midir? Sonlu sayıda küme için evet: her kümeden birer birer bir eleman seçin, aksiyomlar fonksiyonu verir. Sonsuz bir aile için çarpımın bir elemanı, her $A_i$'den hiçbir kural olmadan bir eleman seçen bir fonksiyondur ve ZF böyle bir fonksiyonun var olduğunu her zaman ispatlayamaz. Seçim aksiyomu (@def:zfc-choice) var olduğunu söyler.
+Boş olmayan kümelerin çarpımı da boş olmayan bir küme midir? Sonlu sayıda küme için evet: her kümeden birer birer bir eleman seçin, aksiyomlar fonksiyonu verir. Sonsuz bir aile için çarpımın bir elemanı, her $A_i$'den hiçbir kural olmadan bir eleman seçen bir fonksiyondur ve ZF böyle bir fonksiyonun var olduğunu her zaman ispatlayamaz. Seçim aksiyomu (@def:zfc-choice) var olduğunu söyler.
 
 Seçimle cevap evettir. $\mathcal{F} = \{A_i : i \in I\}$, boş olmayan kümelerden oluşan bir küme olsun. Seçim aksiyomu, tanım kümesi $\mathcal{F}$ olan ve her $X \in \mathcal{F}$ için $c(X) \in X$ olan bir $c$ fonksiyonu verir. O zaman
 $$ f = \{(i, y) \in I \times \textstyle\bigcup_{i \in I} A_i : y = c(A_i)\} $$
 kümesi, $f(i) = c(A_i) \in A_i$ olan bir fonksiyondur, dolayısıyla $f$ çarpımın bir elemanıdır.
 
-Bölüm 7 karşıtını ispatlar: boş olmayan kümelerin her çarpımı boş değilse seçim aksiyomu geçerlidir. Yani “boş olmayan kümelerin her çarpımı boş değildir” önermesi, seçim aksiyomunun bir başka biçimidir.
+Bölüm 7 karşıtını ispatlar: boş olmayan kümelerin hiçbir çarpımı boş değilse seçim aksiyomu geçerlidir. Yani “boş olmayan kümelerin hiçbir çarpımı boş değildir” önermesi, seçim aksiyomunun bir başka biçimidir.
 
 ## Formüllerle verilen fonksiyonlar
 
-Uygulamada bir fonksiyon çoğunlukla bir formülle verilir: $f(x)$, $\psi(x, y)$ koşulunu sağlayan tek $y$'dir. Bütün değerleri içeren bir $B$ kümesi biliyorsak ayırma aksiyomu $f = \{(x, y) \in A \times B : \psi(x, y)\}$ kümesini verir. Böyle bir $B$ bilmiyorsak değiştirme aksiyomu (@def:zfc-replacement) değerlerin kümesini verir ve sonra aynı adım işler. Kısım 2.5'teki ve Bölüm 4'teki özyinelemelerin, değerleri önceden verilmiş tek bir kümede yer almadığında değiştirme aksiyomuna ihtiyaç duyması bu yüzdendir.
+Uygulamada bir fonksiyon çoğunlukla bir formülle verilir: $f(x)$, $\psi(x, y)$ koşulunu sağlayan tek $y$'dir. Bütün değerleri içeren bir $B$ kümesi biliyorsak ayırma aksiyomu $f = \{(x, y) \in A \times B : \psi(x, y)\}$ kümesini verir. Böyle bir $B$ bilmiyorsak değiştirme aksiyomu (@def:zfc-replacement) değerlerin kümesini verir ve sonra aynı adım işler. Kısım 2.5'teki ve Bölüm 4'teki özyinelemelerin, değerleri önceden verilmiş bir kümede yer almadığında değiştirme aksiyomuna ihtiyaç duyması bu yüzdendir.
 
 ::: check chk:zrel-functions
 1. $\{(0, 1), (1, 1), (0, 0)\}$ bir fonksiyon mudur? $\{(0, 1), (1, 1)\}$ bir fonksiyon mudur?

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri yoklar. 15 soru içerir. Soruları kalemle ve bilgisayar kullanmadan çözün. Çoğu kişi için yaklaşık 40 dakika yeter. Cevaplar kitabın sonunda, @sec:f3-answers içinde yer alır ve her cevap, becerinin öğretildiği F1 kısmını belirtir. Sorularda F1 gösterimi kullanılır: $A$'dan $B$'ye birebir bir fonksiyon olduğunda $A \preceq B$, birebir örten bir fonksiyon olduğunda $A \approx B$ yazılır.
 
-12 ya da daha fazla soruyu doğru yaparsanız Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o beceriyi gerektiren bölümüne gelmeden önce cevabın belirttiği kısmı okuyun. 1 ile 6 arasındaki sorulara Bölüm 1'den itibaren ihtiyaç vardır. 7 ile 9 arasındaki sorulara ve 14. soruya Bölüm 2 ile 5 arası için, 10 ile 13 arasındaki sorulara Bölüm 6 ile 8 arası için ihtiyaç vardır. 15. soruya yalnızca bölümlerin sonundaki Lean kısımları için ihtiyaç vardır.
+12 ya da daha fazla soruyu doğru yaparsanız Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o beceriyi gerektiren bölümüne gelmeden önce cevabın belirttiği kısmı okuyun. 1-6 numaralı sorulara Bölüm 1'den itibaren ihtiyaç vardır. 7-9 ve 14 numaralı sorulara Bölüm 2-5 için, 10-13 numaralı sorulara Bölüm 6-8 için ihtiyaç vardır. 15. soruya yalnızca bölümlerin sonundaki Lean kısımları için ihtiyaç vardır.
 
 ## Kümeler
 
@@ -17,7 +17,7 @@ Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri yoklar. 1
 
 ## Fonksiyonlar
 
-3. $f, g \colon \mathbb{N} \to \mathbb{N}$ olsun; $f(n) = 2n$, çift $n$ için $g(n) = n/2$ ve tek $n$ için $g(n) = (n - 1)/2$ olsun. $f$ ve $g$ fonksiyonlarından hangileri birebirdir, hangileri örtendir? $g \circ f$ ve $f \circ g$ fonksiyonlarını bulun. Sonra iki birebir fonksiyonun bileşkesinin birebir olduğunu ispatlayın.
+3. $f, g \colon \mathbb{N} \to \mathbb{N}$ olsun; $f(n) = 2n$, $n$ çift sayı ise $g(n) = n/2$, $n$ tek sayı ise $g(n) = (n - 1)/2$ olsun. $f$ ve $g$ fonksiyonlarından hangileri birebirdir, hangileri örtendir? $g \circ f$ ve $f \circ g$ fonksiyonlarını bulun. Sonra iki birebir fonksiyonun bileşkesinin birebir olduğunu ispatlayın.
 4. $f \colon \mathbb{Z} \to \mathbb{N}$ olsun ve $f(n) = |n|$ olsun. $f$ için iki farklı sağ ters bulun. $f$'nin neden sol tersi yoktur? F1, sonsuz kümeler arasındaki her örten fonksiyon için bir sağ ters veren bir aksiyomu adlandırır. Bu aksiyom hangisidir?
 
 ## Bağıntılar

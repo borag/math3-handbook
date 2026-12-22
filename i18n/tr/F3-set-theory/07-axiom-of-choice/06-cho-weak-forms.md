@@ -37,7 +37,7 @@ $\mathsf{CC}$'yi varsayın. $(A_n)_{n \in \omega}$ sayılabilir kümeler olsun. 
 :::
 
 ::: proof
-Boş kümeleri atabiliriz. Her $n$ için, $\omega$'dan $A_n$ üzerine örten fonksiyonların $E_n$ kümesi boş değildir, çünkü $A_n$ sayılabilirdir ve boş değildir. $\mathsf{CC}$ gereğince bir seçim fonksiyonu vardır ve bu fonksiyon her $n$ için bir $f_n \in E_n$ örten fonksiyonu verir. $(n, k) \mapsto f_n(k)$ dönüşümü, $\omega \times \omega$'dan birleşim üzerine bir örten fonksiyondur. Cantor çiftlemesinin tersiyle (@alg:crd-cantor-pairing) bileşkesi alınırsa, $\omega$'dan birleşim üzerine bir $s$ örten fonksiyonu elde edilir. O zaman $x \mapsto \min s^{-1}[\{x\}]$, başka hiçbir seçim gerekmeden birleşimden $\omega$'ya birebir bir fonksiyondur.
+Boş kümeleri atabiliriz. Her $n$ için, $\omega$'dan $A_n$ üzerine örten fonksiyonların $E_n$ kümesi boş değildir, çünkü $A_n$ sayılabilirdir ve boş değildir. $\mathsf{CC}$ gereğince bir seçim fonksiyonu vardır ve bu fonksiyon her $n$ için bir $f_n \in E_n$ örten fonksiyonu verir. $(n, k) \mapsto f_n(k)$ dönüşümü, $\omega \times \omega$'dan birleşim üzerine bir örten fonksiyondur. Cantor'un eşleme fonksiyonunun tersiyle (@alg:crd-cantor-pairing) bileşkesi alınırsa, $\omega$'dan birleşim üzerine bir $s$ örten fonksiyonu elde edilir. O zaman $x \mapsto \min s^{-1}[\{x\}]$, başka hiçbir seçim gerekmeden birleşimden $\omega$'ya birebir bir fonksiyondur.
 :::
 
 ::: lean prop:cho-countable-union
@@ -46,7 +46,7 @@ Boş kümeleri atabiliriz. Her $n$ için, $\omega$'dan $A_n$ üzerine örten fon
 @fig:cho-countable-union ispatın ızgarasını gösteriyor. Sayılabilir çoklukta $f_n$ numaralandırması, sayılabilir çoklukta seçimdir. Onlar olmadan ZF bu ispatı yapamaz: Bölüm 6, ZF tutarlıysa ZF'nin bu önermeyi ispatlamadığını belirtmişti [@jech2003].
 
 ::: figure fig:cho-countable-union {fig=f3-cho-countable-union width=0.6}
-@prop:cho-countable-union önermesinin ispatı. $n$. satır, sayılabilir seçimin seçtiği $f_n$ numaralandırmasıyla $A_n$ kümesini sıralar. Yol, birleşimi Cantor çiftlemesinin sırasıyla köşegen köşegen sıralar.
+@prop:cho-countable-union önermesinin ispatı. $n$. satır, sayılabilir seçimin seçtiği $f_n$ numaralandırmasıyla $A_n$ kümesini sıralar. Yol, birleşimi Cantor'un eşleme fonksiyonunun sırasıyla köşegen köşegen sıralar.
 :::
 
 ## Azalan diziler

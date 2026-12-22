@@ -10,7 +10,7 @@ F1'de tümevarım, $\mathbb{N}$ hakkında bir aksiyom olarak alındı. ZF'de ise
 
 ## Tümevarım
 
-::: theorem thm:zrel-omega-induction (omega üzerinde tümevarım)
+::: theorem thm:zrel-omega-induction (Omega üzerinde tümevarım)
 $A \subseteq \omega$ olsun. $0 \in A$ ise ve her $n \in A$ için $S(n) \in A$ ise $A = \omega$ olur.
 :::
 
@@ -29,7 +29,7 @@ $A$, $n = 0$ olan ya da bir $m \in \omega$ için $n = S(m)$ olan $n \in \omega$ 
 
 ## Bir Peano sistemi
 
-::: theorem thm:zrel-omega-peano (omega bir Peano sistemidir)
+::: theorem thm:zrel-omega-peano (Omega bir Peano sistemidir)
 $s = \{(n, S(n)) : n \in \omega\}$ olsun. O zaman $s$, $\omega$'dan $\omega$'ya bir fonksiyondur ve $(\omega, 0, s)$ bir Peano sistemidir.
 :::
 

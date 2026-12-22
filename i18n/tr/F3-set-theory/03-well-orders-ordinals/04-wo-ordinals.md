@@ -36,7 +36,7 @@ Bu, von Neumann'ın tanımıdır ve sonraki kitaplardaki biçimiyle verilmiştir
 @fig:wo-von-neumann bunların ilkini, $\in$ bağıntısını yaylarla göstererek çizer.
 
 ::: figure fig:wo-von-neumann {fig=f3-wo-von-neumann width=0.95}
-$0$ ile $4$ arasındaki ordinaller ve $\omega$. Bir noktadan solundaki bir noktaya giden yay “elemanıdır” demektir. Her ordinal, kendinden önceki bütün ordinallere bağlanır ve başka hiçbir şeye bağlanmaz: o, kendinden küçük ordinallerin kümesidir.
+$0$'dan $4$'e kadar olan ordinaller ve $\omega$. Bir noktadan solundaki bir noktaya giden yay “elemanıdır” demektir. Her ordinal, kendinden önceki bütün ordinallere bağlanır ve başka hiçbir şeye bağlanmaz: o, kendinden küçük ordinallerin kümesidir.
 :::
 
 Tanımda “$\alpha$'nın $x \in x$ olan bir $x$ elemanı yoktur” diyen bir koşul yoktur. Buna gerek de yoktur. $\alpha$ üzerindeki $\in$ bağıntısı kesin bir sıralamadır, dolayısıyla $\alpha$ üzerinde yansımasızdır: hiçbir $x \in \alpha$ için $x \in x$ değildir. Ayrıca $\alpha \notin \alpha$, çünkü $\alpha \in \alpha$ olsaydı $\alpha$, $\alpha$'nın $x \in x$ olan bir $x$ elemanı olurdu. Böylece tanım, temel aksiyomunun bu kısmını kendiliğinden verir.

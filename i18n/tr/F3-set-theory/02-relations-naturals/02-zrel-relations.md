@@ -32,7 +32,7 @@ $$ A \times B = \{z \in \mathcal{P}(\mathcal{P}(A \cup B)) : \exists a \in A \; 
 İspat beş aksiyom kullanır: $A \cup B$ için çiftleme ve birleşim, iki kez kuvvet kümesi, bir kez ayırma ve teklik için genişleme. @fig:zrel-product-inside içindeki resim küçük bir durum için büyüklükleri gösterir. $\mathcal{P}(\mathcal{P}(A \cup B))$ kümesi büyüktür ve çarpım onun küçük bir parçasıdır.
 
 ::: figure fig:zrel-product-inside {fig=f3-zrel-product-inside width=0.95}
-$A = \{a, b\}$ ve $B = \{c\}$ için bir çift kuvvet kümesinin içindeki çarpım. Solda: $A \cup B = \{a, b, c\}$ kümesinin sekiz alt kümesi. Vurgu renginde olan dördü ikililerde geçer. Sağda: $\mathcal{P}(\mathcal{P}(A \cup B))$ kümesinin $2^8 = 256$ elemanı vardır. Ayırma, $(a, c)$ ve $(b, c)$ ikilisi olan iki elemanı tutar. $\{\{a\}\}$ gibi kümeleri atar. Bu küme $(a, a)$ ikilisidir ama $a \notin B$.
+$A = \{a, b\}$ ve $B = \{c\}$ için, iki kez alınan kuvvet kümesinin içindeki çarpım. Solda: $A \cup B = \{a, b, c\}$ kümesinin sekiz alt kümesi. Vurgulu olan dördü ikililerde geçer. Sağda: $\mathcal{P}(\mathcal{P}(A \cup B))$ kümesinin $2^8 = 256$ elemanı vardır. Ayırma, $(a, c)$ ve $(b, c)$ ikilisi olan iki elemanı tutar. $\{\{a\}\}$ gibi kümeleri atar. Bu küme $(a, a)$ ikilisidir ama $a \notin B$.
 :::
 
 ::: example ex:zrel-product-small (Küçük bir çarpım)

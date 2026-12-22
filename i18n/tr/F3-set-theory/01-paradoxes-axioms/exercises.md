@@ -54,14 +54,14 @@ Bu alıştırma, @prop:zfc-replacement-separation ispatını inceler.
 
 1. $A = \{\emptyset, \{\emptyset\}, \{\{\emptyset\}\}\}$ ve $\varphi(x) = (x \ne \emptyset)$ olsun. Bir $a$ seçin, ispattaki $\psi(x, y)$ formülünü yazın ve her $x \in A$ için $F(x)$ değerini ve $F[A]$ görüntüsünü hesaplayın.
 2. İspat, $\varphi$ formülünü sağlayan bir $a$ değeri seçer. Neden her $\varphi$ formülü için $\emptyset$ gibi aynı sabit kümeyi kullanamaz?
-3. Aynı yöntemle, ayırma yerine değiştirmeyi kullanarak, $A \setminus B \ne \emptyset$ olduğunda $A \setminus B$ kümesinin bir küme olduğunu gösterin.
+3. Aynı yöntemle, ayırma yerine değiştirmeyi kullanarak, $A \setminus B \ne \emptyset$ olduğunda $A \setminus B$ sınıfının bir küme olduğunu gösterin.
 :::
 
 ::: exercise exr:zfc-pairing-replacement {level=2}
 Bu alıştırma, @prop:zfc-pairing-from-replacement ispatını izler.
 
 1. Genişleme aksiyomunu kullanarak $\mathcal{P}(\emptyset) = \{\emptyset\}$ ve $\mathcal{P}(\{\emptyset\}) = \{\emptyset, \{\emptyset\}\}$ olduğunu gösterin.
-2. Çiftleme aksiyomunu kullanmadan, $\{\emptyset\}$ üzerinde değiştirmeyi kullanarak her $a$ kümesi için $\{a\}$ kümesinin bir küme olduğunu gösterin.
+2. Çiftleme aksiyomunu kullanmadan, $\{\emptyset\}$ üzerinde değiştirmeyi kullanarak her $a$ kümesi için $\{a\}$ sınıfının bir küme olduğunu gösterin.
 3. Önermenin ispatında $a = b$ olduğunda görüntü nedir?
 4. Bu ispatta $\emptyset$ kümesinin varlığını hangi aksiyom verir? Aynı işi görecek ikinci bir aksiyom söyleyebilir misiniz?
 :::
@@ -91,7 +91,7 @@ $x \in \mathrm{HF}$ kümesinin kodu $n = c(x)$ olsun. $m$'nin 1 olan her biti $n
 :::
 
 ::: exercise exr:zfc-rank-codes {level=2 compute=true}
-@thm:zfc-ackermann gereğince $H_5$'in elemanlarının kodları $0$ ile $65\,535$ arasındaki sayılardır. Bölüm 10 bunların rankı en çok 4 olan kümeler olduğunu gösterir. Bir $x$ kümesinin her elemanı $x$ kümesinin alt kümesiyse $x$ kümesine *geçişken* denir.
+@thm:zfc-ackermann gereğince $H_5$'in elemanlarının kodları $0$'dan $65\,535$'e kadar olan sayılardır. Bölüm 10 bunların rankı en çok 4 olan kümeler olduğunu gösterir. Bir $x$ kümesinin her elemanı $x$ kümesinin alt kümesiyse $x$ kümesine *geçişken* denir.
 
 1. Şunu gösterin: $d(n)$ ancak ve ancak, $n$'nin 1 olan her $i$ biti için $i$'nin 1 olan her biti $n$'nin de 1 olan bir biti ise geçişkendir.
 2. `examples/F3/hfset` paketiyle ya da kendi programınızla, geçişken kümelerin 64'ten küçük kodlarını listeleyin.
@@ -115,7 +115,7 @@ $s_0 = \emptyset$ ve $s_{n+1} = S(s_n) = s_n \cup \{s_n\}$ olsun. Temel aksiyomu
 :::
 
 ::: exercise exr:zfc-hf-finite {level=3}
-Bir $x = y_0 \ni y_1 \ni \dots \ni y_k = y$ sonlu zinciri üzerindeki her $y$ kümesi sonluysa $x$ kümesine *ikinci anlamda kalıtsal sonlu* deyin. Bölüm 2'deki bir olguyu kullanabilirsiniz: böyle zincirler üzerindeki kümeler bir $T(x)$ kümesi oluşturur ve $T(x)$, elemanlarının her elemanını içerir.
+$x = y_0 \ni y_1 \ni \dots \ni y_k = y$ biçimindeki bütün sonlu zincirler üzerindeki her $y$ kümesi sonluysa $x$ kümesine *ikinci anlamda kalıtsal sonlu* deyin. Bölüm 2'deki bir olguyu kullanabilirsiniz: böyle zincirler üzerindeki kümeler bir $T(x)$ kümesi oluşturur ve $T(x)$, elemanlarının her elemanını içerir.
 
 1. Her $x \in \mathrm{HF}$ kümesinin ikinci anlamda kalıtsal sonlu olduğunu gösterin.
 2. Karşıtını ispatlamak için $\{y \in T(x) : y \notin \mathrm{HF}\}$ kümesine temel aksiyomunu uygulayın.

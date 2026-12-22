@@ -23,7 +23,7 @@ example : ¬ Small.{0} Ordinal.{0} := not_small_ordinal
 example : Cardinal.IsInaccessible Cardinal.univ.{0, 1} := Cardinal.IsInaccessible.univ
 ```
 
-Üçüncü örnek, `ZFSet` içindeki her kümeden, ZFC'de olduğu gibi, elemanlarının sınıfı olan bir sınıf yapar. Son örnek, `Cardinal.{1}` içinde görülen `Cardinal.{0}` kardinaline bakar. Mathlib bu kardinalin, @def:cum-inaccessible anlamında, erişilemez olduğunu ispatlar. Kısım 10.5 gereğince ZFC, tutarlıysa, erişilemez bir kardinalin var olduğunu ispatlamaz. Yani Mathlib ile Lean, ZFC'nin ispatlamadığı bir önermeyi kardinaller hakkında ispatlar. İki sistemi burada daha fazla karşılaştırmayız, çünkü bu, Lean'in mantığının dikkatli bir incelemesini gerektirir ve bu kitabın bunun için bir kaynağı yoktur.
+Üçüncü örnek, `ZFSet` içindeki her kümeden, ZFC'de olduğu gibi, elemanlarının sınıfı olan bir sınıf yapar. Son örnek, `Cardinal.{0}` tipinin `Cardinal.{1}` içinde görülen kardinaline bakar. Mathlib bu kardinalin, @def:cum-inaccessible anlamında, erişilemez olduğunu ispatlar. Kısım 10.5 gereğince ZFC, tutarlıysa, erişilemez bir kardinalin var olduğunu ispatlamaz. Yani Mathlib ile Lean, kardinaller hakkında, ZFC'nin ispatlamadığı bir önermeyi ispatlar. İki sistemi burada daha fazla karşılaştırmayız, çünkü bu, Lean'in mantığının dikkatli bir incelemesini gerektirir ve bu kitabın bunun için bir kaynağı yoktur.
 
 ## Tiplerin gizledikleri ve gösterdikleri
 
@@ -31,7 +31,7 @@ Tipler ZFC'nin bazı sorularını gizler. ZFC'de $3 \in 4$ doğrudur ve $3 \in \
 
 Tipler ayrıca ZFC'nin örtük bıraktığı bazı yapıları da gösterir. Lean'in her nesnesi kendi tipini taşır, bu yüzden bir fonksiyon, bir küme ve bir sayı hiçbir zaman birbirine karışmaz. Bir tipin kardinali, bütün tipler için aynı anda, bir bölümle tanımlanır. Bölüm 6'da ise her küme için bir başlangıç ordinali seçmek amacıyla seçim aksiyomuna ihtiyaç duyulmuştu. Bir önerme gerçekten ZFC kümelerine ihtiyaç duyduğunda, Bölüm 1, 2 ve 10'daki gibi, Kısım 11.5'teki `ZFSet` modeli hazırdır.
 
-İki temel, bu cildin matematiği konusunda anlaşır. Lean kısımlarının ifade ettiği, iyi sıralamaların karşılaştırılmasından König teoremine kadar 3 ile 9 arasındaki bölümlerin her teoremi, Mathlib'de bu bölümdeki biçimiyle geçerlidir.
+İki temel, bu cildin matematiği konusunda anlaşır. Lean kısımlarının ifade ettiği, iyi sıralamaların karşılaştırılmasından König teoremine kadar Bölüm 3'ten Bölüm 9'a kadar olan bölümlerin her teoremi, Mathlib'de bu bölümdeki biçimiyle geçerlidir.
 
 ::: check chk:stl-comparison
 1. `Type 0` içindeki bütün ordinallerin öz sınıfının rolünü Lean'in hangi nesnesi oynar?

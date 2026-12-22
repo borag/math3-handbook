@@ -57,7 +57,7 @@ $t(0) = 0$ ve $t(n + 1) = 2^{t(n)}$ olsun. O zaman her $n \in \omega$ için $|V_
 :::
 
 ::: proof
-$m$ elemanlı bir kümenin $2^m$ alt kümesi vardır, bu yüzden $|V_{n+1}| = 2^{|V_n|}$ ve tümevarımla $|V_n| = t(n)$ olur. Kodlar için de tümevarım kullanın. $V_{n+1}$ elemanları $V_n$ alt kümeleridir. Kodları, $c < t(n)$ olan farklı $2^c$ kuvvetlerinin toplamlarıdır. Bunlar $2^{t(n)} = t(n + 1)$ altındaki sayılardır. $V_\omega$ aşaması sonlu kümelerin sayılabilir bir birleşimidir ve Ackermann kodları elemanlarını $0, 1, 2, \dots$ kodlu kümeler olarak sıralar. Böylece $V_\omega$ sayılabilirdir ve ispat seçim kullanmaz. Sonra $|V_{\omega + 1}| = 2^{\aleph_0} = \beth_1$ olur ve son iddia, @def:crd-beth ile $\alpha$ üzerinde tümevarımdan çıkar. Ayrıntıları @exr:cum-v-omega-countable ister.
+$m$ elemanlı bir kümenin $2^m$ alt kümesi vardır, bu yüzden $|V_{n+1}| = 2^{|V_n|}$ ve tümevarımla $|V_n| = t(n)$ olur. Kodlar için de tümevarım kullanın. $V_{n+1}$ elemanları $V_n$ alt kümeleridir. Kodları, $c < t(n)$ olan farklı $2^c$ kuvvetlerinin toplamlarıdır. Bunlar $2^{t(n)} = t(n + 1)$ altındaki sayılardır. $V_\omega$ aşaması sonlu kümelerin sayılabilir bir birleşimidir ve Ackermann kodları elemanlarını $0, 1, 2, \dots$ kodlu kümeler olarak listeler. Böylece $V_\omega$ sayılabilirdir ve ispat seçim kullanmaz. Sonra $|V_{\omega + 1}| = 2^{\aleph_0} = \beth_1$ olur ve son iddia, @def:crd-beth ile $\alpha$ üzerinde tümevarımdan çıkar. Ayrıntıları @exr:cum-v-omega-countable ister.
 :::
 
 ::: lean prop:cum-stage-sizes
@@ -66,7 +66,7 @@ $m$ elemanlı bir kümenin $2^m$ alt kümesi vardır, bu yüzden $|V_{n+1}| = 2^
 Büyüklükler, $2$'nin kuvvetlerinden oluşan bir kule gibi büyür. @fig:cum-stage-sizes onları, kulenin bir doğruya dönüştüğü bir ölçekte çizer. $V_6$ aşamasının $2^{65536}$ elemanı vardır. Bu, 19729 ondalık basamaklı bir sayıdır.
 
 ::: figure fig:cum-stage-sizes {fig=f3-cum-stage-sizes width=0.7}
-$2 \le n \le 5$ için $|V_n|$ büyüklükleri, $\log_2 \log_2 |V_n|$ olarak çizilmiştir. $0, 1, 2, 4$ değerleri her adımda ikiye katlanır, bu yüzden bu ölçekte $2, 4, 16, 65536$ kulesi her adımda $2$ kat büyür.
+$2 \le n \le 5$ için $|V_n|$ büyüklükleri, $\log_2 \log_2 |V_n|$ olarak çizilmiştir. $0, 1, 2, 4$ değerleri her adımda ikiye katlanır, bu yüzden bu ölçekte $2, 4, 16, 65536$ kulesi her adımda $2$ katına çıkar.
 :::
 
 @prop:cum-stage-sizes ispatı aynı zamanda bir algoritmadır. $V_{n+1}$ elemanlarının kodlarını $V_n$ kodlarından listeler: $V_n$'nin her alt kümesi bir kod verir.

@@ -51,7 +51,7 @@ Ardıl bu özelliği korur. $x$ geçişkense ve $z \in y \in S(x)$ ise $y \in x$
 
 ## Doğal sayılar kümesi
 
-$0, 1, 2, \dots$ doğal sayıları, $\emptyset$'den $S$ ile ulaştığımız kümelerdir. Onları tek bir kümede toplamak için Kısım 1.5'teki tümevarımsal kümeleri (@def:zfc-inductive) kullanırız: $\emptyset$'i içeren ve $S$ altında kapalı olan kümeler. Sonsuzluk aksiyomu böyle bir kümenin var olduğunu söyler. Tümevarımsal bir küme bütün doğal sayıları içerir ve başka kümeleri de içerebilir. Doğal sayılar, her tümevarımsal kümede bulunan kümelerdir.
+$0, 1, 2, \dots$ doğal sayıları, $\emptyset$'den $S$ ile ulaştığımız kümelerdir. Onları tek bir kümede toplamak için Kısım 1.5'teki tümevarımsal kümeleri (@def:zfc-inductive) kullanırız: $\emptyset$'yi içeren ve $S$ altında kapalı olan kümeler. Sonsuzluk aksiyomu böyle bir kümenin var olduğunu söyler. Tümevarımsal bir küme bütün doğal sayıları içerir ve başka kümeleri de içerebilir. Doğal sayılar, her tümevarımsal kümede bulunan kümelerdir.
 
 ::: definition def:zrel-omega (Omega kümesi)
 $\omega$ kümesi, bütün tümevarımsal kümelerin kesişimidir:
@@ -106,7 +106,7 @@ for i := 0; i < n; i++ {
 return c
 ```
 
-Testler, $n \le 4$ için $n + 1$'in kodunun $c(n) + 2^{c(n)}$ olduğunu ve $n$'nin elemanlarının $0, \dots, n - 1$ olarak çözüldüğünü kontrol eder. Ayrıca $0$'dan $3$'e kadar olan kodların `Transitive` testini geçtiğini, $\{\{\emptyset\}\}$ kümesinin 2 kodunun ise bu testte başarısız olduğunu kontrol eder.
+Testler, $n \le 4$ için $n + 1$'in kodunun $c(n) + 2^{c(n)}$ olduğunu ve $n$'nin elemanlarının $0, \dots, n - 1$ olarak çözüldüğünü kontrol eder. Ayrıca $0$'dan $3$'e kadar olan sayıların kodlarının `Transitive` testini geçtiğini, $\{\{\emptyset\}\}$ kümesinin 2 kodunun ise bu testte başarısız olduğunu kontrol eder.
 
 ::: check chk:zrel-von-neumann
 1. $3$'ü yalnızca küme parantezleri ve $\emptyset$ ile yazın ve üç elemanı olduğunu kontrol edin.

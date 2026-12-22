@@ -10,7 +10,7 @@ Mathlib'de, elemanları ZFC kümeleri gibi davranan bir `ZFSet` tipi vardır. Bu
 
 ## ZFSet tipi
 
-Lean'de her nesnenin bir tipi vardır ve `Set α` anlamındaki bir küme, tek bir `α` tipinin nesnelerinden oluşan bir kümedir. Böyle bir küme kendini içeremez, çünkü elemanları ile küme farklı tiplerdedir. Bu, Kısım 1.1'deki Russell'ın çıkış yoludur. Zermelo'nun kümelerini incelemek için Mathlib, nesneleri aynı tipteki nesnelerin kümeleri olan ve aralarında `x ∈ y` elemanlık bağıntısı bulunan tek bir `ZFSet` tipi kurar. Bölüm 11, `ZFSet` tipinin ağaçlardan nasıl kurulduğunu gösterir. Burada yalnızca aksiyomlarını kullanırız. Mathlib bu aksiyomları teorem olarak ispatlar.
+Lean'de her nesnenin bir tipi vardır ve `Set α` anlamındaki bir küme, tek bir `α` tipinin nesnelerinden oluşan bir kümedir. Böyle bir küme kendini içeremez, çünkü elemanları ile küme farklı tiplerdedir. Bu, Russell'ın Kısım 1.1'deki çıkış yoludur. Zermelo'nun kümelerini incelemek için Mathlib, nesneleri aynı tipteki nesnelerin kümeleri olan ve aralarında `x ∈ y` elemanlık bağıntısı bulunan tek bir `ZFSet` tipi kurar. Bölüm 11, `ZFSet` tipinin ağaçlardan nasıl kurulduğunu gösterir. Burada yalnızca aksiyomlarını kullanırız. Mathlib bu aksiyomları teorem olarak ispatlar.
 
 ```lean
 example (x y : ZFSet) (h : ∀ z : ZFSet, z ∈ x ↔ z ∈ y) : x = y :=
@@ -38,7 +38,7 @@ example (A y : ZFSet) (p : ZFSet → Prop) : y ∈ ZFSet.sep p A ↔ y ∈ A ∧
   ZFSet.mem_sep
 ```
 
-Her satır, “$y$, ancak ve ancak bir koşul sağlanıyorsa yeni kümededir” biçimindedir. Bu, Kısım 1.3 ve 1.4'teki bir aksiyomun güçlü biçimidir. `{a, b}` ikilisinin elemanları `a` ve `b`'dir. Metinde $\bigcup A$ diye yazılan `A.sUnion` birleşiminin elemanları, `A`'nın elemanlarının elemanlarıdır. `A.powerset` kuvvet kümesinin elemanları `A`'nın alt kümeleridir. `ZFSet.sep p A` kümesi $\{y \in A : p(y)\}$ kümesidir. Burada `p`, Kısım 1.2'deki bir formül değil, `ZFSet → Prop` tipinde, kümelerin herhangi bir özelliğidir. Lean özellikler üzerinde niceleme yapabilir, bu yüzden tek bir `ZFSet.mem_sep` teoremi, ayırma şemasının tamamının yerini tutar.
+Her satır, “$y$, ancak ve ancak bir koşul sağlanıyorsa yeni kümededir” biçimindedir. Bu, Kısım 1.3 ve 1.4'teki bir aksiyomun güçlü biçimidir. `{a, b}` ikilisinin elemanları `a` ve `b`'dir. Metinde $\bigcup A$ diye yazılan `A.sUnion` birleşiminin elemanları, `A`'nın elemanlarının elemanlarıdır. `A.powerset` kuvvet kümesinin elemanları `A`'nın alt kümeleridir. `ZFSet.sep p A` kümesi $\{y \in A : p(y)\}$ kümesidir. Burada `p`, yalnızca Kısım 1.2'deki bir formül değil, kümelerin `ZFSet → Prop` tipindeki herhangi bir özelliği olabilir. Lean özellikler üzerinde niceleme yapabilir, bu yüzden tek bir `ZFSet.mem_sep` teoremi, ayırma şemasının tamamının yerini tutar.
 
 Değiştirme de aynı biçimdedir. Kümelerden kümelere giden bir `f` fonksiyonu için `ZFSet.image f A`, $f[A]$ kümesidir. `ZFSet.mem_image` teoremi, `y ∈ ZFSet.image f A` ifadesinin, ancak ve ancak bir `z ∈ A` için `f z = y` ise doğru olduğunu söyler. Mathlib, `f` fonksiyonunun, `ZFSet.Definable₁ f` tip sınıfı örneği anlamında tanımlanabilir olmasını ister. Bu kitaptaki fonksiyonlar için Lean bu örneği kendisi bulur, örneğin `ZFSet.image (fun x => ({x} : ZFSet)) A` ifadesinde olduğu gibi.
 

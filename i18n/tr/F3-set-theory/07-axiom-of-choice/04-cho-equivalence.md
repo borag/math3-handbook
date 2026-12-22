@@ -26,7 +26,7 @@ ZF üzerinde şu önermeler denktir.
 
 1. Seçim aksiyomu.
 2. İyi sıralama teoremi: her kümenin bir iyi sıralaması vardır.
-3. Zorn lemması: her zincirin bir üst sınırı olan her kısmi sıralı kümenin bir maksimal elemanı vardır.
+3. Zorn lemması: her zincirinin bir üst sınırı olan her kısmi sıralı kümenin bir maksimal elemanı vardır.
 4. Karşılaştırılabilirlik: herhangi iki $A$ ve $B$ kümesi için $A$'dan $B$'ye ya da $B$'den $A$'ya birebir bir fonksiyon vardır.
 :::
 
@@ -47,14 +47,14 @@ Böylece 1, 2 ve 4 denktir ve 3, 1'e denktir. Bu, @fig:cho-opening içindeki bü
 ::: lean thm:cho-equivalence
 :::
 
-3'ten 1'in çıkması ispatında “bir $x \in X$ seçin” adımı tek bir kümeden tek bir seçimdir ve hiçbir aksiyom gerektirmez (Kısım 7.1). Zorn lemması, sonsuz sayıda seçimi bir seferde yapar.
+3'ten 1'in çıktığının ispatında “bir $x \in X$ seçin” adımı tek bir kümeden tek bir seçimdir ve hiçbir aksiyom gerektirmez (Kısım 7.1). Zorn lemması, sonsuz sayıda seçimi bir seferde yapar.
 
 ::: pitfall
-Denklik ZF üzerinde geçerlidir, daha zayıf bir teoride geçerli değildir. Yukarıdaki ispatların her biri değiştirme ya da kuvvet kümesini kullanır. 1'den 2'nin çıkması ispatı, sıra tiplerini toplamak için değiştirmeyi kullanan Hartogs teoremini kullanır. Yani teorem şunu söyler: ZF'nin öbür aksiyomları varken dört önermenin her biri ötekileri gerektirir.
+Denklik ZF üzerinde geçerlidir, daha zayıf bir teoride geçerli değildir. Yukarıdaki ispatların her biri değiştirme ya da kuvvet kümesini kullanır. 1'den 2'nin çıktığının ispatı, sıra tiplerini toplamak için değiştirmeyi kullanan Hartogs teoremini kullanır. Yani teorem şunu söyler: ZF'nin öbür aksiyomları varken dört önermenin her biri ötekileri gerektirir.
 :::
 
 ::: check chk:cho-equivalence
-1. 3'ten 1'in çıkması ispatında, kısmi seçim fonksiyonlarından oluşan bir zincirin birleşimi neden bir fonksiyondur?
+1. 3'ten 1'in çıktığının ispatında, kısmi seçim fonksiyonlarından oluşan bir zincirin birleşimi neden bir fonksiyondur?
 2. Bölüm 6'daki @prop:crd-compare ispatı, herhangi iki kümenin büyüklüklerini karşılaştırmak için @thm:cho-equivalence içindeki hangi önermeye ihtiyaç duyar?
 3. İyi sıralama teoremini varsayın. $\mathbb{R}$'nin boş olmayan alt kümeleri için bir seçim fonksiyonunu, $\mathbb{R}$'nin bir iyi sıralaması cinsinden verin.
 :::

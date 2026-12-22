@@ -49,7 +49,7 @@ Aşağıdan eşleştirilmiş iki iyi sıralama. $A$ sıralaması iki noktası fa
 
 ## İyi sıralamalar üzerinde bir ön sıralama
 
-$A$, $B$ ile ya da bir başlangıç dilimi $B_b$ ile izomorfsa $A \preceq B$ yazın. Karşılaştırma teoremi, iki iyi sıralama için $A \preceq B$ ya da $B \preceq A$ olduğunu söyler. Ayrıca $A \preceq B$ ve $B \preceq A$ birlikte $A \cong B$ verir: yoksa üç durumdan ikisi aynı anda geçerli olurdu. Demek ki iyi sıralamalar, izomorfizma farkıyla, bir doğrusal sıralama oluşturur. Sonraki kısımlar bu sıralamanın sınıflarını kümeler, yani ordinaller yapar.
+$A$, $B$ ile ya da bir başlangıç dilimi $B_b$ ile izomorfsa $A \preceq B$ yazın. Karşılaştırma teoremi, herhangi iki iyi sıralama için $A \preceq B$ ya da $B \preceq A$ olduğunu söyler. Ayrıca $A \preceq B$ ve $B \preceq A$ birlikte $A \cong B$ verir: yoksa üç durumdan ikisi aynı anda geçerli olurdu. Demek ki iyi sıralamalar, izomorfizma farkıyla, bir doğrusal sıralama oluşturur. Sonraki kısımlar bu sıralamanın sınıflarını kümeler, yani ordinaller yapar.
 
 ::: pitfall
 $\preceq$ sıralaması bir başlangıç dilimi üzerine izomorfizma ister, herhangi bir alt küme üzerine değil. $\mathbb{N}$ sıralaması, $\{0, 1\} \times \mathbb{N}$ kümesinin bir başlangıç dilimi olan $\{0\} \times \mathbb{N}$ alt kümesiyle izomorftur. Bir başlangıç dilimi olmayan $\{1\} \times \mathbb{N}$ alt kümesiyle de izomorftur. İyi sıralamalar için iki kavram sonunda uyuşur: $A$, $B$'nin herhangi bir alt kümesiyle izomorfsa $A \preceq B$ olur (@exr:wo-order-preserving-type).

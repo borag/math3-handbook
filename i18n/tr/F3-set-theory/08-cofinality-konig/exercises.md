@@ -80,7 +80,7 @@ $\operatorname{cf} 2^{\aleph_\omega} > \aleph_\omega$ olduğunu ispatlayın. $2^
 :::
 
 ::: exercise exr:cof-hausdorff-paper {level=4 source=hausdorff1908}
-Hausdorff yalnızca ordinallerin değil, doğrusal sıralamaların da kofinalitesini inceledi. Bir $L$ doğrusal sıralaması için $\operatorname{cf} L$, $L$ içindeki iyi sıralı bir kofinal alt kümenin en küçük sıra tipi olsun.
+Hausdorff yalnızca ordinallerin değil, doğrusal sıralamaların da kofinalitesini inceledi. Bir $L$ doğrusal sıralaması için $\operatorname{cf} L$, $L$'nin iyi sıralı kofinal alt kümelerinin sıra tiplerinin en küçüğü olsun.
 
 1. Seçim aksiyomunu kullanarak her doğrusal sıralamanın iyi sıralı bir kofinal alt kümesi olduğunu ispatlayın.
 2. $\operatorname{cf} L$ değerinin $0$, $1$ ya da düzenli bir kardinal olduğunu ispatlayın.

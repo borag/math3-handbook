@@ -19,7 +19,7 @@ Bir $A$ kümesi üzerindeki bir $R$ bağıntısı için, $A$'nın boş olmayan h
 ::: lean def:tfr-well-founded
 :::
 
-Bir iyi sıralama iyi temellidir, çünkü en küçük eleman minimaldir. Ama iyi temelli bir bağıntının bir sıralama olması gerekmez. Geçişken olması da, her iki noktanın karşılaştırılabilir olması da gerekmez.
+Bir iyi sıralama iyi temellidir, çünkü en küçük eleman minimaldir. Ama iyi temelli bir bağıntının bir sıralama olması gerekmez. Geçişken olması da, herhangi iki noktanın karşılaştırılabilir olması da gerekmez.
 
 ::: example ex:tfr-wf-examples (İyi temelli ya da değil)
 1. $\omega$ üzerindeki $<$ bağıntısı iyi temellidir, her iyi sıralama da öyledir.
@@ -42,11 +42,11 @@ $R$, bir $A$ kümesi üzerinde iyi temelli bir bağıntı olsun ve $X \subseteq 
 
 İspat, @thm:tfr-induction içindeki madde 1'in ispatıdır; yalnızca en küçük elemanın yerine bir minimal eleman gelir. Bunu @exr:tfr-wf-induction-proof alıştırmasında siz yazacaksınız. Her iyi sıralama iyi temelli bir bağıntıdır ve bir iyi sıralama için $\operatorname{pred}_<(a) = W_a$ olur, bu yüzden önerme @thm:tfr-induction içindeki madde 1'i kapsar.
 
-## Üyelik iyi temellidir
+## Elemanlık iyi temellidir
 
 Temel aksiyomu (@def:zfc-foundation), boş olmayan her $x$ kümesinin, $y \cap x = \emptyset$ olan bir $y$ elemanı olduğunu söyler. Böyle bir $y$, $x$'in $\in$-minimal elemanıdır. Demek ki temel aksiyomu, $\in$ bağıntısının her küme üzerinde iyi temelli olduğunu söyler. Aksiyom kümelerden söz eder. Sonraki önerme aynısını sınıflar için verir.
 
-::: proposition prop:tfr-epsilon-well-founded (Üyelik iyi temellidir)
+::: proposition prop:tfr-epsilon-well-founded (Elemanlık iyi temellidir)
 1. Her $A$ kümesi için, $A$ üzerindeki $\in$ bağıntısı iyi temellidir.
 2. Boş olmayan her $C$ sınıfının bir $\in$-minimal elemanı vardır: $m \cap C = \emptyset$ olan bir $m \in C$.
 :::
@@ -105,7 +105,7 @@ visit = func(x int) error {
 }
 ```
 
-Testler, devri olmayan 300 rastgele bağıntı üzerinde, rankları bütün zincirleri deneyerek bulunan en uzun zincirlerle karşılaştırır. Ayrıca ilmeği ya da döngüsü olan bağıntılarda programın hata bildirdiğini kontrol ederler.
+Testler, döngüsü olmayan 300 rastgele bağıntı üzerinde, rankları bütün zincirleri deneyerek bulunan en uzun zincirlerle karşılaştırır. Ayrıca ilmeği ya da döngüsü olan bağıntılarda programın hata bildirdiğini kontrol ederler.
 
 ::: check chk:tfr-well-founded
 1. $\omega$ üzerinde $y \mathrel{R} x \iff y = x + 1$ bağıntısı iyi temelli midir? Peki $y \mathrel{R} x \iff x = y + 1$ bağıntısı?

@@ -18,7 +18,7 @@ Büyük kümelerden oluşan bir aileye filtre denir. İlk üç kısım keyfî bi
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir küme ailesinin filtre, ideal ya da ultrafiltre olup olmadığına karar vermek ve sonlu bir küme üzerindeki filtreleri @alg:club-filters ve @alg:club-ultrafilters ile sıralamak;
+- bir küme ailesinin filtre, ideal ya da ultrafiltre olup olmadığına karar vermek ve sonlu bir küme üzerindeki filtreleri @alg:club-filters ve @alg:club-ultrafilters ile listelemek;
 - sonlu bir küme üzerindeki her ultrafiltrenin esas olduğunu ve her filtrenin bir ultrafiltreye genişletilebileceğini ispatlamak;
 - sınırlı bir dizinin limitini bir ultrafiltre boyunca almak ve esas olmayan bir ultrafiltreyle ikililer için Ramsey teoremini ispatlamak;
 - düzenli ve sayılamaz bir $\kappa$ içinde $\kappa$'dan az sayıdaki club'ın kesişiminin bir club olduğunu ve $\kappa$ tane club'ın köşegen kesişiminin bir club olduğunu ispatlamak;

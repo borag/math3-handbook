@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:cum-stages
-1. $\{\{\emptyset\}\}$ kümesinin kodu $2^1 = 2$'dir, bu yüzden $\{\{\{\emptyset\}\}\}$ kümesinin kodu $2^2 = 4$'tür. $V_3$'ün elemanlarının kodları $0$ ile $3$ arasındadır, bu yüzden bu küme $V_3$'te değildir. Kodları $0$ ile $15$ arasında olan $V_4$'tedir.
+1. $\{\{\emptyset\}\}$ kümesinin kodu $2^1 = 2$'dir, bu yüzden $\{\{\{\emptyset\}\}\}$ kümesinin kodu $2^2 = 4$'tür. $V_3$'ün elemanlarının kodları $0$'dan $3$'e kadardır, bu yüzden bu küme $V_3$'te değildir. Kodları $0$'dan $15$'e kadar olan $V_4$'tedir.
 2. Kodları $2$ ve $3$ olan $\{\{\emptyset\}\}$ ve $\{\emptyset, \{\emptyset\}\}$ kümeleri.
 3. $V_\omega$'nın her elemanı bir $V_n$'dedir ve $V_n$'nin elemanları sonlu kümelerdir. $V_\omega$ kümesi sonsuzdur. Ayrıca hiçbir küme kendisinin elemanı değildir.
 :::
@@ -54,7 +54,7 @@ $V_2 = \{\emptyset, \{\emptyset\}\}$ ve kodları $0$ ile $1$'dir. $V_3 = \{\empt
 :::
 
 ::: solution exr:cum-v4-size
-$|V_4| = 2^4 = 16$. Rankı tam olarak $3$ olan elemanlar, $V_4$'te olup $V_3$'te olmayanlardır, yani bunlardan $16 - 4 = 12$ tane vardır. $V_5$'in iki elemanlı bir elemanı, $V_4$'ün iki ayrık elemanından oluşan bir ikilidir, yani bunlardan $\binom{16}{2} = 120$ tane vardır.
+$|V_4| = 2^4 = 16$. Rankı tam olarak $3$ olan elemanlar, $V_4$'te olup $V_3$'te olmayanlardır, yani bunlardan $16 - 4 = 12$ tane vardır. $V_5$'in iki elemanlı bir elemanı, $V_4$'ün iki farklı elemanından oluşan bir ikilidir, yani bunlardan $\binom{16}{2} = 120$ tane vardır.
 :::
 
 ::: solution exr:cum-stage-transitive
@@ -70,7 +70,7 @@ $x$ geçişken olsun ve $z \in y \in \mathcal{P}(x)$ olsun. O zaman $y \subseteq
 :::
 
 ::: solution exr:cum-v-omega-countable
-@thm:zfc-ackermann içindeki Ackermann kodlaması $V_\omega$'dan $\omega$'nın üzerine birebir örten bir fonksiyondur, bu yüzden $V_\omega$ sayılabilirdir ve ispat bu fonksiyonu seçim kullanmadan tanımlar. İkinci iddia için $\alpha$ üzerinde tümevarım kullanın. $\alpha = 0$ için $|V_\omega| = \aleph_0 = \beth_0$. Bir ardıl için $|V_{\omega + \alpha + 1}| = 2^{|V_{\omega + \alpha}|} = 2^{\beth_\alpha} = \beth_{\alpha + 1}$. Bir limit $\lambda$ için $V_{\omega + \lambda}$, $\alpha < \lambda$ olan $V_{\omega + \alpha}$ kümelerinin birleşimidir. Büyüklüğü her $\beth_\alpha$'dan en az, @thm:crd-union-bound gereğince $|\lambda| \cdot \sup_{\alpha < \lambda} \beth_\alpha = \beth_\lambda$'dan en çoktur. Birleşim sınırı, birleşimin her kümesi için birebir örten bir fonksiyon seçmek amacıyla seçim ister; iyi sıralı olmayan kümeler için kardinallerin kullanılması da seçim ister.
+@thm:zfc-ackermann içindeki Ackermann kodlaması $V_\omega$'dan $\omega$'nın üzerine birebir örten bir fonksiyondur, bu yüzden $V_\omega$ sayılabilirdir ve ispat bu fonksiyonu seçim kullanmadan tanımlar. İkinci iddia için $\alpha$ üzerinde tümevarım kullanın. $\alpha = 0$ için $|V_\omega| = \aleph_0 = \beth_0$. Bir ardıl için $|V_{\omega + \alpha + 1}| = 2^{|V_{\omega + \alpha}|} = 2^{\beth_\alpha} = \beth_{\alpha + 1}$. Bir limit $\lambda$ için $V_{\omega + \lambda}$, $\alpha < \lambda$ olan $V_{\omega + \alpha}$ kümelerinin birleşimidir. Büyüklüğü her $\beth_\alpha$'ya eşit ya da ondan büyüktür ve @thm:crd-union-bound gereğince en çok $|\lambda| \cdot \sup_{\alpha < \lambda} \beth_\alpha = \beth_\lambda$'dır. Birleşim sınırı, birleşimin her kümesi için birebir örten bir fonksiyon seçmek amacıyla seçim ister; iyi sıralı olmayan kümeler için kardinallerin kullanılması da seçim ister.
 :::
 
 ::: solution exr:cum-compute-sizes
@@ -78,7 +78,7 @@ Program $|V_n| = 0, 1, 2, 4, 16, 65536$ verir. $V_5$'te $0, 1, 2, 3, 4$ ranklar�
 :::
 
 ::: solution exr:cum-compute-rank
-$0$ ile $20$ arasındaki kodların rankları $0, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4$'tür. $1000$ ve $65535$ kodlarının rankı $4$'tür ve $2^{40}$ kodunun rankı $5$'tir, çünkü $40$'ın elemanları $3$ ve $5$'tir ve bunların rankları $2$ ve $3$'tür. Rank, bit uzunluğuna tam olarak $0$ ile $7$ arasındaki kodlar için eşittir. $8$'den itibaren rank, $t(r)$ ile $t(r + 1) - 1$ arasındaki kodlar için $r$'dir ve bu, bit uzunluğundan çok daha yavaş büyür.
+$0$'dan $20$'ye kadar olan kodların rankları $0, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4$'tür. $1000$ ve $65535$ kodlarının rankı $4$'tür ve $2^{40}$ kodunun rankı $5$'tir, çünkü $40$'ın elemanları $3$ ve $5$'tir ve bunların rankları $2$ ve $3$'tür. Rank, bit uzunluğuna tam olarak $0$'dan $7$'ye kadar olan kodlar için eşittir. $8$'den itibaren rank, $t(r)$'den $t(r + 1) - 1$'e kadar olan kodlar için $r$'dir ve bu, bit uzunluğundan çok daha yavaş büyür.
 :::
 
 ::: solution exr:cum-compute-closure
@@ -103,7 +103,7 @@ $\exists y\, \psi(x, y)$ olan her $x$ için $f(x)$, $V_\gamma$ içinde bir tanı
 :::
 
 ::: solution exr:cum-zermelo-paper
-Zermelo'nun sınır sayıları, aksiyomlarının modellerinin yükseklikleridir; burada değiştirme aksiyom şeması yalnızca tanımlanabilir alt sınıflar için değil, modelin bütün alt sınıfları için okunur. Ur-elemanlar olmadığında böyle bir model bir $V_\kappa$ aşamasıdır. ZFC'de bir $\kappa$ kardinali, ancak ve ancak $V_\kappa$ bu ikinci mertebe anlamında ZFC'nin bir modeliyse erişilemezdir; bu Zermelo'nun kategorik olma teoremidir. @thm:cum-inaccessible-model, birinci mertebe aksiyomlar için $\kappa$'dan modele giden yöndür. Ur-elemanlar yalnızca en alt aşamayı değiştirir: bir $U$ ur-eleman kümesi üzerindeki hiyerarşi $\emptyset$ yerine $U$ ile başlar.
+Zermelo'nun sınır sayıları, aksiyomlarının modellerinin yükseklikleridir; burada değiştirme aksiyom şeması yalnızca tanımlanabilir alt sınıflar için değil, modelin bütün alt sınıfları için okunur. Ur-elemanlar olmadığında böyle bir model bir $V_\kappa$ aşamasıdır. ZFC'de bir $\kappa$ kardinali, ancak ve ancak $V_\kappa$ bu ikinci mertebe anlamında ZFC'nin bir modeliyse erişilemezdir; bu Zermelo'nun kategorik olma teoremidir. @thm:cum-inaccessible-model, birinci mertebeden aksiyomlar için $\kappa$'dan modele giden yöndür. Ur-elemanlar yalnızca en alt aşamayı değiştirir: bir $U$ ur-eleman kümesi üzerindeki hiyerarşi $\emptyset$ yerine $U$ ile başlar.
 :::
 
 ::: solution exr:cum-levy-paper

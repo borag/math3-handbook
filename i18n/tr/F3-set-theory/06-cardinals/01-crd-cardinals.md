@@ -29,7 +29,7 @@ Hiçbir $\alpha < \kappa$ ordinali $\kappa$ ile eşgüçlü değilse $\kappa$ or
 ::: lean def:crd-initial-ordinal
 :::
 
-Her $n$ doğal sayısı bir başlangıç ordinalidir, çünkü F1'deki güvercin yuvası ilkesine göre sonlu bir küme, kendi öz alt kümesiyle eşgüçlü değildir. $\omega$ ordinali bir başlangıç ordinalidir, çünkü her $n < \omega$ sonludur ve $\omega$ sonlu değildir. $\omega + 1$ ordinali, yukarıdaki birebir örten fonksiyon nedeniyle başlangıç ordinali değildir.
+Her $n$ doğal sayısı bir başlangıç ordinalidir, çünkü F1'deki güvercin yuvası ilkesine göre sonlu bir küme, hiçbir öz alt kümesiyle eşgüçlü değildir. $\omega$ ordinali bir başlangıç ordinalidir, çünkü her $n < \omega$ sonludur ve $\omega$ sonlu değildir. $\omega + 1$ ordinali, yukarıdaki birebir örten fonksiyon nedeniyle başlangıç ordinali değildir.
 
 ::: proposition prop:crd-initial-limit (Sonsuz başlangıç ordinalleri limittir)
 Her sonsuz başlangıç ordinali bir limit ordinaldir.
@@ -75,7 +75,7 @@ $A$ ve $B$ iyi sıralaması olan kümeler olsun.
 
 1. Ancak ve ancak $A$ ile $B$ eşgüçlüyse $|A| = |B|$ olur.
 2. Ancak ve ancak $A \preceq B$ ise $|A| \le |B|$ olur.
-3. Böyle iki küme için $A \preceq B$ ya da $B \preceq A$ olur.
+3. Böyle herhangi iki küme için $A \preceq B$ ya da $B \preceq A$ olur.
 :::
 
 ::: proof
@@ -83,13 +83,13 @@ $A$ ve $B$ iyi sıralaması olan kümeler olsun.
 
 2. $|A| \le |B|$ ise $|A| \subseteq |B|$ olur ve $A \approx |A| \subseteq |B| \approx B$ bağıntısı $A$'dan $B$'ye birebir bir fonksiyon verir. $A \preceq B$ olsun ve $|B| < |A|$ olduğunu varsayalım. O zaman $|B| \subseteq |A|$, yani $|B| \preceq |A|$ olur. Ayrıca $A \preceq B$ olduğundan $|A| \preceq |B|$ olur. @thm:schroeder-bernstein gereğince $|A|$, kendinden küçük $|B|$ ordinaliyle eşgüçlüdür ve başlangıç ordinali değildir. Bu yanlıştır, dolayısıyla $|A| \le |B|$ olur.
 
-3. @thm:wo-comparison gereğince her iki ordinal karşılaştırılabilir, yani $|A| \le |B|$ ya da $|B| \le |A|$ olur. İspatı madde 2 tamamlar.
+3. @thm:wo-comparison gereğince herhangi iki ordinal karşılaştırılabilir, yani $|A| \le |B|$ ya da $|B| \le |A|$ olur. İspatı madde 2 tamamlar.
 :::
 
 ::: lean prop:crd-compare
 :::
 
-Madde 3 iyi sıralamalara ihtiyaç duyar. İyi sıralamalar olmadan, her iki kümenin karşılaştırılabilmesi seçim aksiyomuna denktir. Hartogs bunu 1915'te, sonraki kısmın teoremiyle ispatladı. F1 bunu @rem:card-axiom-of-choice notunda belirtmişti.
+Madde 3 iyi sıralamalara ihtiyaç duyar. İyi sıralamalar olmadan, herhangi iki kümenin karşılaştırılabilmesi seçim aksiyomuna denktir. Hartogs bunu 1915'te, sonraki kısmın teoremiyle ispatladı. F1 bunu @rem:card-axiom-of-choice notunda belirtmişti.
 
 ::: pitfall
 $\omega + 1$ ordinali ile $|\omega + 1|$ kardinali farklı kümelerdir. $\omega + 1$ ordinali $\omega \cup \{\omega\}$ kümesidir, $|\omega + 1| = \omega = \aleph_0$ ise başka bir kümedir. Bir ordinal ancak başlangıç ordinali olduğunda bir kardinaldir ve sonsuz ordinallerin çoğu başlangıç ordinali değildir.

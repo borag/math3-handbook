@@ -14,7 +14,7 @@ $m \in \omega$ seçin. Özyineleme teoremi, $X = \omega$, $a = m$ ve $g = s$ ile
 $$ m + 0 = m, \qquad m + S(n) = S(m + n) . $$
 Teoremin $a = 0$ ve $g(x) = x + m$ ile ikinci kez kullanımı, şu özelliği sağlayan $n \mapsto m \cdot n$ fonksiyonunu verir:
 $$ m \cdot 0 = 0, \qquad m \cdot S(n) = m \cdot n + m . $$
-Teoremi her $m$ için bir kez kullanmak, her $m$ için bir fonksiyon verir. Toplamayı $\omega \times \omega \to \omega$ biçiminde tek bir fonksiyon olarak elde etmek için bu fonksiyonları bir araya toplarız. $\{((m, n), m + n) : m, n \in \omega\}$ kümesi, “$m$ için değeri $n$'de $k$ olan bir yaklaşım vardır” formülüyle, ayırma ile $(\omega \times \omega) \times \omega$ kümesinden ayrılır.
+Teoremi her $m$ için bir kez kullanmak, her $m$ için bir fonksiyon verir. Toplamayı $\omega \times \omega \to \omega$ biçiminde tek bir fonksiyon olarak elde etmek için bu fonksiyonları bir araya toplarız. $\{((m, n), m + n) : m, n \in \omega\}$ kümesi, “$m$ için, $n$'deki değeri $k$ olan bir yaklaşım vardır” formülüyle, ayırma ile $(\omega \times \omega) \times \omega$ kümesinden ayrılır.
 
 ::: example ex:zrel-two-plus-two (Küme olarak 2 + 2 = 4)
 $1 = S(0)$ ve $2 = S(1)$ olduğundan:
@@ -56,7 +56,7 @@ Madde 2'nin karşıtı da geçerlidir: doğal sayılar için $m \subsetneq n$ is
 
 F1, doğal sayıların boş olmayan her kümesinin bir en küçük elemanı olduğunu ispatladı (@thm:well-ordering). $\omega$ için temel aksiyomu kısa bir ispat verir.
 
-::: proposition prop:zrel-omega-well-ordered (omega elemanlıkla iyi sıralıdır)
+::: proposition prop:zrel-omega-well-ordered (Omega elemanlık bağıntısıyla iyi sıralıdır)
 $\omega$ kümesinin boş olmayan her $X$ alt kümesinin bir en küçük elemanı vardır: her $k \in X$ için $m \le k$ olan bir $m \in X$.
 :::
 

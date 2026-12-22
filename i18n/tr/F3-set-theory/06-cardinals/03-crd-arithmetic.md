@@ -36,7 +36,7 @@ $\kappa$ ve $\lambda$ kardinalleri için çarpım $\kappa \cdot \lambda = |\kapp
 ::: lean def:crd-product
 :::
 
-Her iki kümenin de seçim aksiyomu kullanılmadan iyi sıralaması vardır. $(\kappa \times \{0\}) \cup (\lambda \times \{1\})$ kümesi, $\kappa$'nın kopyasını başa koyan, Bölüm 5'teki sıralı toplamdır. $\kappa \times \lambda$ çarpımı ise @prop:wo-lex-product ile verilen sözlük sıralamasına sahiptir. Böylece iki kardinal vardır. Bu iyi sıralamaların sıra tipleri, ordinal olarak, Bölüm 5'teki $\kappa + \lambda$ ve $\lambda \cdot \kappa$'dır ve kardinaller bu ordinallerin büyüklükleridir.
+Her iki kümenin de seçim aksiyomu kullanılmadan iyi sıralaması vardır. $(\kappa \times \{0\}) \cup (\lambda \times \{1\})$ kümesi, $\kappa$'nın kopyasını başa koyan, Bölüm 5'teki sıralı toplamdır. $\kappa \times \lambda$ çarpımı ise @prop:wo-lex-product ile verilen sözlük sıralamasına sahiptir. Böylece bu iki kardinal tanımlıdır. Bu iyi sıralamaların sıra tipleri, ordinal olarak, Bölüm 5'teki $\kappa + \lambda$ ve $\lambda \cdot \kappa$'dır ve kardinaller bu ordinallerin büyüklükleridir.
 
 ::: pitfall
 Bu bölümde kardinaller arasındaki $+$ ve $\cdot$, @def:crd-sum ve @def:crd-product işlemleridir. $\kappa^\lambda$ ise @def:crd-power kuvvetidir. Bölüm 5'teki ordinal işlemler aynı kümeler üzerinde farklı sonuçlar verir. Ordinal olarak $\omega + 1 \ne 1 + \omega$ iken, kardinal olarak $\aleph_0 + 1 = 1 + \aleph_0 = \aleph_0$ olur. Bir formülde ordinal işlemler varsa metin bunu söyler.

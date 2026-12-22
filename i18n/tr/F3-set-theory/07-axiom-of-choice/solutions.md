@@ -72,7 +72,7 @@ Madde 3, madde 2'yi gerektirir. $A = \{(i, a) : i \in I, a \in A_i\}$ olsun ve $
 
 ::: solution exr:cho-independent-graph
 1. $P$, bağımsız kümelerin kümesi olsun ve kapsama ile sıralansın. $\emptyset$ onun içindedir. $C$ boş olmayan bir zincir olsun ve $U = \bigcup C$ alın. $U$'nun iki köşesi $C$'nin $X$ ve $Y$ elemanlarında yer alır ve bunlardan biri ötekini içerir. Böylece ikisi de aynı bir bağımsız kümede yer alır ve komşu değildirler. Dolayısıyla $U \in P$, $C$'nin bir üst sınırıdır. Zorn lemması bir maksimal eleman verir.
-2. Hiçbir iki çift sayı komşu değildir. Her tek $n$, çift $n - 1$ ile komşudur, bu yüzden hiçbir tek sayı eklenemez. $\{1, 4, 6, 8, 10, \dots\}$ kümesi bağımsızdır ve maksimaldir: $0$ ve $2$, $1$ ile komşudur, $3$ ve $5$, $4$ ile komşudur ve $n \ge 7$ olan her tek $n$, $n - 1$ ile komşudur.
+2. Hiçbir iki çift sayı komşu değildir. Tek sayı olan her $n$, çift sayı olan $n - 1$ ile komşudur, bu yüzden tek sayıların hiçbiri eklenemez. $\{1, 4, 6, 8, 10, \dots\}$ kümesi bağımsızdır ve maksimaldir: $0$ ve $2$, $1$ ile komşudur, $3$ ve $5$, $4$ ile komşudur ve $n \ge 7$ olan her $n$ tek sayısı, $n - 1$ ile komşudur.
 :::
 
 ::: solution exr:cho-finite-extension

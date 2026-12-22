@@ -41,7 +41,7 @@ $F$, düzenli kardinallerden kardinallere giden ve bir formülle verilen bir fon
 $\kappa = \aleph_0$ için Easton teoremi, $2^{\aleph_0}$'ın kofinalitesi sayılamaz olan herhangi bir kardinal olabileceğini söyler. Yani $\aleph_1$, $\aleph_2$, $\aleph_{\omega + 1}$ ya da $\aleph_{\omega_1}$ olabilir, ama $\aleph_\omega$ olamaz. @fig:cof-continuum-options içindeki resim ZFC'nin izin verdiği alefleri, @fig:cof-easton içindeki resim ise Easton'ın koşullarını sağlayan bir fonksiyonu gösteriyor.
 
 ::: figure fig:cof-continuum-options {fig=f3-cof-continuum-options width=0.9}
-ZFC'nin $2^{\aleph_0}$ için izin verdiği değerler. $\aleph_\omega$ ve $\aleph_{\omega \cdot 2}$ gibi kofinalitesi $\omega$ olan alefler @cor:cof-cof-power gereğince elenir. $\aleph_1$'den başlayan diğer her alef, ZFC'nin bir modelinde $2^{\aleph_0}$'ın değeridir.
+ZFC'nin $2^{\aleph_0}$ için izin verdiği değerler. $\aleph_\omega$ ve $\aleph_{\omega \cdot 2}$ gibi kofinalitesi $\omega$ olan alefler @cor:cof-cof-power gereğince elenir ve üzerleri çizilidir. $\aleph_1$'den itibaren diğer her alef, ZFC'nin bir modelinde $2^{\aleph_0}$'ın değeridir.
 :::
 
 ::: figure fig:cof-easton {fig=f3-cof-easton width=0.55}

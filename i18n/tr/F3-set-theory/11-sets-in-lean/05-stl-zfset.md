@@ -54,7 +54,7 @@ example : ZFSet.mk (PSet.mk Bool (fun _ => ∅)) = ZFSet.mk (PSet.mk Unit (fun _
 ## Aksiyomlar teorem olarak
 
 ::: theorem thm:stl-zfset-axioms (ZFSet, ZFC'nin bir modelidir)
-Ön kümelerin verdiği üyelikle birlikte `ZFSet.{u}` tipi, ZFC'nin her aksiyomunu sağlar (@def:zfc-zfc). Mathlib her aksiyomu `ZFSet` hakkında bir teorem olarak ispatlar.
+Ön kümelerin verdiği elemanlık bağıntısıyla birlikte `ZFSet.{u}` tipi, ZFC'nin her aksiyomunu sağlar (@def:zfc-zfc). Mathlib her aksiyomu `ZFSet` hakkında bir teorem olarak ispatlar.
 :::
 
 ::: proof
@@ -97,7 +97,7 @@ example (o : Ordinal) : o.toZFSet.IsOrdinal := ZFSet.isOrdinal_toZFSet o
 example (a b : Ordinal) : a.toZFSet ∈ b.toZFSet ↔ a < b := Ordinal.toZFSet_mem_toZFSet_iff
 ```
 
-ZFC'nin bir sınıfı, bir formülle verilen kümeler topluluğudur (@def:zfc-class). Mathlib hepsini alır: `ZFClass`, `Set ZFSet`'tir. Bir `A` sınıfı, `B` içinde olan bir kümenin elemanlarından oluşan sınıf olduğunda bir sınıfın elemanıdır ve bu `A ᶜ∈ B` ile yazılır. İkinci örnek, bütün kümelerin sınıfının kendisinin elemanı olmadığını söyler. `Ordinal.toZFSet` dönüşümü, Kısım 11.3'teki her ordinali `ZFSet` içindeki von Neumann kümesine gönderir. Son iki örnek, sonucun Bölüm 3 anlamında bir ordinal olduğunu ve ordinallerin sıralamasını elemanlık bağıntısına çevirdiğini söyler. Böylece ordinalin iki tanımı uyuşur.
+ZFC'nin bir sınıfı, bir formülle verilen kümeler topluluğudur (@def:zfc-class). Mathlib hepsini alır: `ZFClass`, `Set ZFSet`'tir. Bir `A` sınıfı, `B` içinde olan bir kümenin elemanlarından oluşan sınıf olduğunda `B` sınıfının elemanıdır ve bu `A ᶜ∈ B` ile yazılır. İkinci örnek, bütün kümelerin sınıfının kendisinin elemanı olmadığını söyler. `Ordinal.toZFSet` dönüşümü, Kısım 11.3'teki her ordinali `ZFSet` içindeki von Neumann kümesine gönderir. Son iki örnek, sonucun Bölüm 3 anlamında bir ordinal olduğunu ve ordinallerin sıralamasını elemanlık bağıntısına çevirdiğini söyler. Böylece ordinalin iki tanımı uyuşur.
 
 ::: check chk:stl-zfset
 1. `ZFSet` olarak $\{\emptyset, \{\emptyset\}\}$ kümesini veren iki ön kümeyi ağaç olarak çizin.

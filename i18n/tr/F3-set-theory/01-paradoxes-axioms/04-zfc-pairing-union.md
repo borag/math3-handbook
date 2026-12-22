@@ -46,7 +46,7 @@ Ağaç olarak çizilmiş kümeler: bir düğümün çocukları onun elemanlarıd
 $A = \{\{1, 2\}, \{2, 3\}, \{4\}\}$ olsun. O zaman $\bigcup A = \{1, 2, 3, 4\}$ olur. $B = \{\emptyset, \{\emptyset\}\}$ olsun. Elemanları, hiç elemanı olmayan $\emptyset$ ve tek elemanı $\emptyset$ olan $\{\emptyset\}$'dir. Yani $\bigcup B = \{\emptyset\}$ olur. Ayrıca $\bigcup \emptyset = \emptyset$ olur ve her $a$ kümesi için $\bigcup \{a\} = a$ olur.
 :::
 
-Çiftleme ve birleşimle, sıralayabildiğimiz her sonlu kümeyi elde ederiz. $\{a, b, c\}$ kümesi $\{a, b\} \cup \{c\}$ kümesidir ve $\{a_1, \dots, a_n\}$ kümesi $\{a_1, \dots, a_{n-1}\} \cup \{a_n\}$ kümesidir. Bu, üst dilde bir özyinelemedir: yazdığınız her liste için aksiyomlar kümeyi verir. Bölüm 2 doğal sayıları küme yapar ve o zaman “her $n$ için” ifadesi teorinin içinde bir önermeye dönüşür.
+Çiftleme ve birleşimle, listeleyebildiğimiz her sonlu kümeyi elde ederiz. $\{a, b, c\}$ kümesi $\{a, b\} \cup \{c\}$ kümesidir ve $\{a_1, \dots, a_n\}$ kümesi $\{a_1, \dots, a_{n-1}\} \cup \{a_n\}$ kümesidir. Bu, üst dilde bir özyinelemedir: yazdığınız her liste için aksiyomlar kümeyi verir. Bölüm 2 doğal sayıları küme yapar ve o zaman “her $n$ için” ifadesi teorinin içinde bir önermeye dönüşür.
 
 ## Kuvvet kümesi
 
@@ -66,7 +66,7 @@ $$ \mathcal{P}(\{\emptyset, \{\emptyset\}\}) = \{\emptyset, \{\emptyset\}, \{\{\
 $A$'dan $\mathcal{P}(A)$'ya her adım, $n$ elemanlı bir kümeyi $2^n$ elemanlı bir kümeye götürür. Bu yüzden büyüklükler $0, 1, 2, 4, 16, 65\,536$ diye gider. Kısım 1.7 bu kümeleri bir programla sayar.
 :::
 
-Kuvvet kümesi aksiyomu göründüğü kadar masum değildir. $A$'nın bütün alt kümelerinin bir küme oluşturduğunu söyler ama hangi alt kümelerin olduğunu söylemez. Sonlu bir $A$ için onları sıralayabiliriz. Kısım 1.5'teki doğal sayılar kümesi $A = \omega$ için, $\omega$'nın alt kümeleri tanımlayabildiğimiz bütün kümeleri ve tanımlayamadığımız birçok kümeyi içerir. Bölüm 8'deki süreklilik hipotezi gibi $\mathcal{P}(\omega)$ hakkındaki sorular aksiyomlarla karara bağlanmaz.
+Kuvvet kümesi aksiyomu göründüğü kadar masum değildir. $A$'nın bütün alt kümelerinin bir küme oluşturduğunu söyler ama hangi alt kümelerin olduğunu söylemez. Sonlu bir $A$ için onları listeleyebiliriz. Kısım 1.5'teki doğal sayılar kümesi $A = \omega$ için, $\omega$'nın alt kümeleri tanımlayabildiğimiz bütün kümeleri ve tanımlayamadığımız birçok kümeyi içerir. Bölüm 8'deki süreklilik hipotezi gibi $\mathcal{P}(\omega)$ hakkındaki sorular aksiyomlarla karara bağlanmaz.
 
 ## Çarpımlar bu aksiyomları ister
 

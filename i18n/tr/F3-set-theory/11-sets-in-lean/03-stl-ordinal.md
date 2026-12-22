@@ -1,5 +1,5 @@
 ---
-title: Sıralı kümelerin bölümü olarak ordinaller
+title: İyi sıralamaların bölümü olarak ordinaller
 source: content/F3-set-theory/11-sets-in-lean/03-stl-ordinal.md
 source_hash: "ceaa9ffd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -17,7 +17,7 @@ Bir `α` tipi üzerindeki iyi sıralama, `IsWellOrder α r` örneğine sahip bir
 :::
 
 ::: proof
-İyi sıralamaların izomorfizması, tiplerin denkliklerinde olduğu gibi yansıyan, simetrik ve geçişkendir. Mathlib, `Ordinal.{u}` tipini bu bağıntıya göre bölüm olarak, `type r` değerini de `r` sınıfı olarak tanımlar. İki sınıf ancak ve ancak iyi sıralamaları izomorfsa eşittir. Bölüm, `Type u` içindeki bütün tiplerden kurulur, bu yüzden `Type (u + 1)` içinde yer alır.
+İyi sıralamaların izomorfizması, tiplerin denkliklerinde olduğu gibi yansıyan, simetrik ve geçişkendir. Mathlib, `Ordinal.{u}` tipini bu bağıntıya göre bölüm olarak, `type r` değerini de `r` sıralamasının sınıfı olarak tanımlar. İki sınıf ancak ve ancak iyi sıralamaları izomorfsa eşittir. Bölüm, `Type u` içindeki bütün tiplerden kurulur, bu yüzden `Type (u + 1)` içinde yer alır.
 :::
 
 ::: lean prop:stl-ordinal-quotient

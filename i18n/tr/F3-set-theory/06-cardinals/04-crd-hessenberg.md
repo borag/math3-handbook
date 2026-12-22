@@ -93,10 +93,10 @@ Sıra tipinin $\omega_\alpha$ olması, $\omega_\alpha \times \omega_\alpha$ küm
 ::: lean thm:crd-hessenberg
 :::
 
-@fig:crd-canonical-square içindeki resim ispatın adımını gösterir. $\omega_\alpha$ yerindeki ikilinin $\aleph_\alpha$ öncülü olurdu ama bunlar çok küçük bir kareye sığar.
+@fig:crd-canonical-square içindeki resim ispatın adımını gösterir. $\omega_\alpha$ yerindeki ikilinin $\aleph_\alpha$ öncülü olurdu ama bunların hepsi, onları alamayacak kadar küçük bir karenin içinde kalır.
 
 ::: figure fig:crd-canonical-square {fig=f3-crd-canonical-square width=0.45}
-$\omega_\alpha \times \omega_\alpha$ kanonik sıralamasında bir ikilinin öncülleri. $\max(\beta, \gamma) = \delta$ olduğunda $(\beta, \gamma)$ ikilisinden önceki her ikili, taralı $(\delta + 1) \times (\delta + 1)$ karesinin içindedir.
+$\omega_\alpha \times \omega_\alpha$ kanonik sıralamasında bir ikilinin öncülleri. $\max(\beta, \gamma) = \delta$ olduğunda $(\beta, \gamma)$ ikilisinden önceki her ikili, gölgeli $(\delta + 1) \times (\delta + 1)$ karesinin içindedir.
 :::
 
 Teorem, biri sonsuz olan herhangi iki kardinalin toplamını ve çarpımını belirler.

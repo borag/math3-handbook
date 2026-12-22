@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:oar-cantor-normal-form
-1. $\omega \cdot 2 + 3 + \omega = \omega \cdot 2 + \omega = \omega \cdot 3$. Ayrıca $(\omega^2 + 1) \cdot \omega = \omega^{2 + 1} = \omega^3$; bunu @lem:oar-normal-arith içindeki madde 3nden ya da doğrudan $\sup_n (\omega^2 \cdot n + 1)$ olarak görebilirsiniz.
+1. $\omega \cdot 2 + 3 + \omega = \omega \cdot 2 + \omega = \omega \cdot 3$. Ayrıca $(\omega^2 + 1) \cdot \omega = \omega^{2 + 1} = \omega^3$; bunu @lem:oar-normal-arith içindeki madde 3'ten ya da doğrudan $\sup_n (\omega^2 \cdot n + 1)$ olarak görebilirsiniz.
 2. $100 = 81 + 18 + 1 = 3^4 + 3^2 \cdot 2 + 1$.
 3. $\omega^\omega = (2^\omega)^\omega = 2^{\omega \cdot \omega} = 2^{\omega^2}$, katsayısı $1$ olan tek terim.
 :::
@@ -96,13 +96,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:oar-omega-plus-one-squared
-1. Soldan dağılma özelliğine ve @lem:oar-normal-arith içindeki madde 3 gereğince $(\omega + 1)^2 = (\omega + 1) \cdot \omega + (\omega + 1) = \omega^2 + \omega + 1$. Bu, $\omega^2 + \omega \cdot 2 + 1$ ordinalinden küçüktür: ikinci terimler $\omega < \omega \cdot 2$.
+1. Soldan dağılma özelliği ve @lem:oar-normal-arith içindeki madde 3 gereğince $(\omega + 1)^2 = (\omega + 1) \cdot \omega + (\omega + 1) = \omega^2 + \omega + 1$. Bu, $\omega^2 + \omega \cdot 2 + 1$ ordinalinden küçüktür: ikinci terimler $\omega < \omega \cdot 2$.
 2. Aynı biçimde $(\omega + 1)^{n + 1} = (\omega + 1)^n \cdot \omega + (\omega + 1)^n = \omega^{n + 1} + (\omega + 1)^n$, dolayısıyla tümevarımla $(\omega + 1)^n = \omega^n + \omega^{n - 1} + \dots + \omega + 1$. @lem:oar-normal-bound gereğince $\omega^n \le (\omega + 1)^n < \omega^{n + 1}$. $\omega$ bir limit ordinal olduğundan $(\omega + 1)^\omega = \sup_n (\omega + 1)^n$ ve bu, $\sup_n \omega^n = \omega^\omega$ ile $\sup_n \omega^{n + 1} = \omega^\omega$ arasında kalır.
 3. $(\omega + 1)^{\omega + 1} = (\omega + 1)^\omega \cdot (\omega + 1) = \omega^\omega \cdot \omega + \omega^\omega = \omega^{\omega + 1} + \omega^\omega$.
 :::
 
 ::: solution exr:oar-absorption
-1. $\omega^\gamma \le \beta$ olduğundan @thm:oar-division içindeki madde 1 $\beta = \omega^\gamma + \delta$ verir. O zaman birleşme özelliğine ve @lem:oar-absorb gereğince $\alpha + \beta = (\alpha + \omega^\gamma) + \delta = \omega^\gamma + \delta = \beta$.
+1. $\omega^\gamma \le \beta$ olduğundan @thm:oar-division içindeki madde 1 $\beta = \omega^\gamma + \delta$ verir. O zaman birleşme özelliği ve @lem:oar-absorb gereğince $\alpha + \beta = (\alpha + \omega^\gamma) + \delta = \omega^\gamma + \delta = \beta$.
 2. $\alpha \cdot \omega \le \beta$ olsun ve $\beta = \alpha \cdot \omega + \delta$ yazalım. O zaman $\alpha + \alpha \cdot \omega = \alpha \cdot (1 + \omega) = \alpha \cdot \omega$, dolayısıyla $\alpha + \beta = \beta$. Tersine, $\alpha + \beta = \beta$ olsun. O zaman tümevarımla her $n$ için $\alpha \cdot n + \beta = \beta$: $\alpha \cdot (n + 1) + \beta = \alpha \cdot n + (\alpha + \beta) = \alpha \cdot n + \beta$. Dolayısıyla @prop:oar-add-laws içindeki madde 6 gereğince $\alpha \cdot n \le \beta$ ve $\alpha \cdot \omega = \sup_n \alpha \cdot n \le \beta$.
 :::
 
@@ -138,9 +138,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:oar-weak-goodstein
-1. $b = k + 2$ olsun. $b$ yerine $b + 1$ yazmak basamakları değiştirmez, dolayısıyla ordinal $\sigma = \sum_i \omega^{e_i} \cdot d_i$ olarak kalır. $1$ çıkarmak son terimi $(b + 1)^{e} \cdot d$ değiştirir. $e = 0$ ise $d$ basamağı bir azalır, ordinal de öyle. $e > 0$ ise terim $(b + 1)^e \cdot (d - 1) + b \cdot (b + 1)^{e - 1} + \dots + b \cdot (b + 1) + b$ olur ve ordinali $\omega^e \cdot (d - 1) + \omega^{e - 1} \cdot b + \dots + b < \omega^e \cdot d$ olur. Her iki durumda da ordinal düşer ve hepsi $\omega^\omega$'nın altındadır. Azalan bir ordinal dizisi sonludur, dolayısıyla bir $h_k$ değeri $0$ olur.
+1. $b = k + 2$ olsun. $b$ yerine $b + 1$ yazmak basamakları değiştirmez, dolayısıyla ordinal $\sigma = \sum_i \omega^{e_i} \cdot d_i$ olarak kalır. $1$ çıkarmak, son terim olan $(b + 1)^{e} \cdot d$ terimini değiştirir. $e = 0$ ise $d$ basamağı bir azalır, ordinal de öyle. $e > 0$ ise terim $(b + 1)^e \cdot (d - 1) + b \cdot (b + 1)^{e - 1} + \dots + b \cdot (b + 1) + b$ olur ve ordinali $\omega^e \cdot (d - 1) + \omega^{e - 1} \cdot b + \dots + b < \omega^e \cdot d$ olur. Her iki durumda da ordinal düşer ve hepsi $\omega^\omega$'nın altındadır. Azalan bir ordinal dizisi sonludur, dolayısıyla bir $h_k$ değeri $0$ olur.
 2. Dizi $4, 8, 9, 10, 11, 11, 11, 11, 11, 11, 11, 10, 9, \dots, 1, 0$'dır. Ordinalleri $\omega^2$, $\omega \cdot 2 + 2$, $\omega \cdot 2 + 1$, $\omega \cdot 2$, sonra $\omega + 5$'ten başlayıp $11$ tabanındaki $h_9 = 11$ teriminde $\omega$'ya inen ordinaller, ardından $11, 10, \dots, 0$'dır. Böylece $h_{21} = 0$.
-3. Zayıf dizide $e_i$ üsleri hiç değişmez, dolayısıyla ordinallerin üsleri doğal sayıdır ve ordinaller $\omega^\omega$'nın altındadır. Kalıtsal dizide üsler de artırılır ve sırayla ordinal olurlar. Her yükseklikte kuleler ortaya çıkar, örneğin $2^{2^{\cdot^{\cdot^{2}}}}$ sayısının $e_n$ ordinali gibi, dolayısıyla $\varepsilon_0$'ın tamamına ihtiyaç vardır.
+3. Zayıf dizide $e_i$ üsleri hiç değişmez, dolayısıyla ordinallerin üsleri doğal sayıdır ve ordinaller $\omega^\omega$'nın altındadır. Kalıtsal dizide üsler de artırılır ve onlar da ordinal olur. Her yükseklikte kuleler ortaya çıkar, örneğin $2^{2^{\cdot^{\cdot^{2}}}}$ sayısının $e_n$ ordinali gibi, dolayısıyla $\varepsilon_0$'ın tamamına ihtiyaç vardır.
 :::
 
 ::: solution exr:oar-epsilon-countable
@@ -161,7 +161,7 @@ Bir özet. Cantor, ordinal sayıların toplamını ve çarpımını, iyi sıral�
 :::
 
 ::: solution exr:oar-goodstein-paper
-Rathjen'in anlatımına [@rathjen2015] dayanan bir özet. Kısıtlı ordinal teoremi, $\varepsilon_0$'ın altındaki kesin azalan her ordinal dizisinin sonlu olduğunu söyler. Goodstein bunun, doğal sayılar hakkında bir önermeye denk olduğunu ispatladı [@goodstein1944]: kalıtsal gösterimde taban değiştirerek ve çıkararak kurulan dizilerin $0$'a ulaştığı. @def:oar-goodstein tanımındaki diziler bu türdendir. @thm:oar-goodstein teoreminin ispatı ordinallerden sayılara giden yöndür: $0$'a ulaşmayan bir dizi, $\varepsilon_0$'ın altında sonsuz bir azalan dizi verirdi. Gentzen, Peano aritmetiğinin tutarlılığını $\varepsilon_0$'a kadar sonlu ötesi tümevarımla ispatlamıştı [@gentzen1936], bu yüzden bu tümevarımın yalnızca sayılardan söz eden bir biçimi ilgi çekiciydi. Goodstein makalesine ilk başta Gentzen'in teoremine atıfla ad vermişti.
+Rathjen'in anlatımına [@rathjen2015] dayanan bir özet. Kısıtlı ordinal teoremi, $\varepsilon_0$'ın altındaki kesin azalan her ordinal dizisinin sonlu olduğunu söyler. Goodstein bunun, doğal sayılar hakkında bir önermeye denk olduğunu ispatladı [@goodstein1944]: kalıtsal yazımda taban değiştirerek ve çıkararak kurulan dizilerin $0$'a ulaştığı. @def:oar-goodstein tanımındaki diziler bu türdendir. @thm:oar-goodstein teoreminin ispatı ordinallerden sayılara giden yöndür: $0$'a ulaşmayan bir dizi, $\varepsilon_0$'ın altında sonsuz bir azalan dizi verirdi. Gentzen, Peano aritmetiğinin tutarlılığını $\varepsilon_0$'a kadar sonlu ötesi tümevarımla ispatlamıştı [@gentzen1936], bu yüzden bu tümevarımın yalnızca sayılardan söz eden bir biçimi ilgi çekiciydi. Goodstein makalesine ilk başta Gentzen'in teoremine atıfla ad vermişti.
 :::
 
 ::: solution exr:oar-kirby-paris

@@ -22,7 +22,7 @@ theorem cof_aleph_omega : (ℵ_ ω).ord.cof = ℵ₀ := by
   rw [ord_aleph, cof_omega isSuccLimit_omega0, cof_omega0]
 ```
 
-Mathlib'de `Ordinal.cof α` bir ordinal değil, bir kardinaldir: `α` içindeki bir kofinal alt kümenin en küçük büyüklüğüdür. Bu, @prop:cof-cof-cof gereğince @def:cof-cofinality ile aynı şeydir. Dört örnek, $0$'ın, bir ardılın ve $\omega$'nın kofinalitesini ve $\operatorname{cf} \alpha \le |\alpha|$ sınırını verir. Teoremde `ord_aleph`, `(ℵ_ ω).ord` ifadesini $\omega_\omega$ başlangıç ordinaline çevirir ve `cof_omega`, bir limit $\alpha$ için $\operatorname{cf} \omega_\alpha = \operatorname{cf} \alpha$ olduğunu söyler. Bu, @prop:cof-aleph-omega önermesidir.
+Mathlib'de `Ordinal.cof α` bir ordinal değil, bir kardinaldir: `α`'nın kofinal alt kümelerinin büyüklüklerinin en küçüğüdür. Bu, @prop:cof-cof-cof gereğince @def:cof-cofinality ile aynı şeydir. Dört örnek, $0$'ın, bir ardılın ve $\omega$'nın kofinalitesini ve $\operatorname{cf} \alpha \le |\alpha|$ sınırını verir. Teoremde `ord_aleph`, `(ℵ_ ω).ord` ifadesini $\omega_\omega$ başlangıç ordinaline çevirir ve `cof_omega`, bir limit $\alpha$ için $\operatorname{cf} \omega_\alpha = \operatorname{cf} \alpha$ olduğunu söyler. Bu, @prop:cof-aleph-omega önermesidir.
 
 ## Düzenli kardinaller
 

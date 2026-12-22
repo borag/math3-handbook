@@ -66,7 +66,7 @@ open Ordinal in
 example : Order.IsSuccLimit ω := isSuccLimit_omega0
 ```
 
-İlk satır, @ex:wo-order-types örneğindeki gibi, $\mathbb{N}$ tipinin $\omega$ olduğunu söyler. `typein r a` fonksiyonu, `a` elemanının altındaki dilimin sıra tipidir. Bu, @eq:wo-typein içindeki $\operatorname{type}(W_a)$ ordinalidir. İkinci örnek, onun bütün sıralamanın tipinin altında olduğunu söyler. Onun tersi `Ordinal.enum r` fonksiyonudur ve `type r` değerinin altındaki bir ordinali, o yerdeki `α` elemanına götürür.
+İlk satır, @ex:wo-order-types örneğindeki gibi, $\mathbb{N}$'nin sıra tipinin $\omega$ olduğunu söyler. `typein r a` fonksiyonu, `a` elemanının altındaki dilimin sıra tipidir. Bu, @eq:wo-typein içindeki $\operatorname{type}(W_a)$ ordinalidir. İkinci örnek, onun bütün sıralamanın tipinin altında olduğunu söyler. Onun tersi `Ordinal.enum r` fonksiyonudur ve `type r` değerinin altındaki bir ordinali, o yerdeki `α` elemanına götürür.
 
 Üçüncü örnek @prop:wo-three-kinds ile aynıdır. Bir ordinal ya `0`'dır, ya `Order.succ` ardıl fonksiyonunun görüntü kümesindedir, ya da bir limittir. Mathlib'in limit için kullandığı ad `Order.IsSuccLimit`'tir ve onu her sıralama için tanımlar: minimal olmayan ve hemen altında hiçbir eleman bulunmayan bir eleman. Dördüncü örnek, $\omega$ ordinalinin bir limit olduğunu söyler; bu, @ex:wo-limits örneğindeki madde 1'dir.
 

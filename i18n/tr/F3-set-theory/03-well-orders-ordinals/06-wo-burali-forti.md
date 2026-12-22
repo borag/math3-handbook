@@ -11,7 +11,7 @@ Her doğal sayının bir sonraki sayısı vardır. Her ordinalin de vardır, bu 
 ## Ardıllar
 
 ::: definition def:wo-successor (Ardıl ordinal)
-Bir $\alpha$ ordinalinin *ardılı* $\alpha + 1 = \alpha \cup \{\alpha\}$ kümesidir. Bir $\beta$ ordinali, bir $\alpha$ ordinali için $\beta = \alpha + 1$ ise bu ordinale **ardıl ordinal** (successor ordinal) denir.
+Bir $\alpha$ ordinalinin *ardılı* $\alpha + 1 = \alpha \cup \{\alpha\}$ kümesidir. Bir $\alpha$ ordinali için $\beta = \alpha + 1$ olan bir $\beta$ ordinaline **ardıl ordinal** (successor ordinal) denir.
 :::
 
 ::: lean def:wo-successor
@@ -59,7 +59,7 @@ Her $\alpha$ ordinali şunlardan tek biridir: $0$, bir ardıl ordinal, bir limit
 ::: example ex:wo-limits (Limit ordinaller)
 1. En küçük limit ordinal $\omega$'dır. Her doğal sayı $0$ ya da bir ardıldır ve $\omega$'nın en büyük elemanı yoktur. Sonsuzluk aksiyomunun gerekli olmasının nedeni budur: o olmadan hiçbir limit ordinalin var olması gerekmez.
 2. @ex:wo-order-types içindeki $\omega \cdot 2$ ordinali bir limittir ve $\omega$'dan sonraki ilk limittir. İkisinin arasında $\omega + 1, \omega + 2, \dots$ ardılları yer alır.
-3. $\omega^2$ ordinali bir limittir; altındaki $m \ge 1$ için $\omega \cdot m$ ordinalleri de öyledir. Bunlar @fig:wo-lex-plane içindeki $(m, 0)$ noktalarıdır.
+3. $\omega^2$ ordinali bir limittir; onun altındaki, $m \ge 1$ olan $\omega \cdot m$ ordinalleri de öyledir. Bunlar @fig:wo-lex-plane içindeki $(m, 0)$ noktalarıdır.
 :::
 
 @fig:wo-successor-limit içindeki resim üç türü çizer. Üç durum Bölüm 4'te geri gelir: ordinaller üzerinde bir tümevarım ya da özyineleme, $0$'ı, ardılları ve limitleri ayrı durumlar olarak ele alır. Bir $\lambda$ limitinde değer, $\lambda$'nın altındaki bütün değerlerden, çoğu zaman bir supremum olarak kurulur.

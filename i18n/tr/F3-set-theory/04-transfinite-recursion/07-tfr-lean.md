@@ -24,7 +24,7 @@ example : WellFounded (fun x y : ZFSet => x ∈ y) :=
   ZFSet.mem_wf
 ```
 
-İlk örnek, $X$ kümesi yerine bir `P` özelliği alınmış hâliyle @prop:tfr-well-founded-induction önermesidir. `h` hipotezi şunu söyler: `P` özelliği `x` elemanının her öncülü `y` için sağlanıyorsa `x` için de sağlanır. İkinci örnek, Mathlib'in ordinalleri için @thm:tfr-induction içindeki madde 2'dir. Ad, `Ordinal` üzerindeki `<` bağıntısının iyi temelli olduğunu söyler ve `WellFoundedLT.induction` bu bağıntı üzerinde tümevarımdır. Üçüncü örnek, @prop:tfr-epsilon-well-founded içindeki madde 1'dir: Mathlib'in ZFC modelindeki kümeler üzerinde üyelik iyi temellidir.
+İlk örnek, $X$ kümesi yerine bir `P` özelliği alınmış hâliyle @prop:tfr-well-founded-induction önermesidir. `h` hipotezi şunu söyler: `P` özelliği `x` elemanının her öncülü `y` için sağlanıyorsa `x` için de sağlanır. İkinci örnek, Mathlib'in ordinalleri için @thm:tfr-induction içindeki madde 2'dir. Ad, `Ordinal` üzerindeki `<` bağıntısının iyi temelli olduğunu söyler ve `WellFoundedLT.induction` bu bağıntı üzerinde tümevarımdır. Üçüncü örnek, @prop:tfr-epsilon-well-founded içindeki madde 1'dir: Mathlib'in ZFC modelindeki kümeler üzerinde elemanlık bağıntısı iyi temellidir.
 
 ## Özyineleme
 
@@ -85,7 +85,7 @@ example (f : Ordinal → Ordinal) (hf : Order.IsNormal f) (a : Ordinal) : a ≤ 
 
 ## Mostowski çöküşü yok
 
-Mathlib'de Mostowski çöküşü yoktur ve @thm:tfr-mostowski teoremi için bir liste vermiyoruz. Mathlib'de olan, @ex:tfr-collapse-well-order örneğindeki iyi sıralama durumudur: `Ordinal.type` bir iyi sıralamayı kendi ordinaline gönderir. `Ordinal.typein` bir noktayı, @sec:wo-lean kısmındaki gibi, altındaki dilimin ordinaline gönderir. Üyelik için `ZFSet.mem_wf` ve `WellFounded.fix` özyinelemesi, ispatın kullandığı bütün parçaları verir.
+Mathlib'de Mostowski çöküşü yoktur ve @thm:tfr-mostowski teoremi için bir liste vermiyoruz. Mathlib'de olan, @ex:tfr-collapse-well-order örneğindeki iyi sıralama durumudur: `Ordinal.type` bir iyi sıralamayı kendi ordinaline gönderir. `Ordinal.typein` bir noktayı, @sec:wo-lean kısmındaki gibi, altındaki dilimin ordinaline gönderir. Elemanlık bağıntısı için `ZFSet.mem_wf` ve `WellFounded.fix` özyinelemesi, ispatın kullandığı bütün parçaları verir.
 
 ::: check chk:tfr-lean
 1. `WellFounded.fix` listesinde `G`'nin ikinci argümanının tipi nedir ve bölümdeki hangi kümenin yerine geçer?

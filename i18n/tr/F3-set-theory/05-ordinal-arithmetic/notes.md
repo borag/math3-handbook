@@ -12,7 +12,7 @@ Georg Cantor, sonlu ötesi sayılarının toplamını ve çarpımını 1883'te, 
 
 Gerhard Gentzen 1936'da doğal sayıların aritmetiğinin tutarlı olduğunu ispatladı [@gentzen1936]. İspatı $\varepsilon_0$'a kadar sonlu ötesi tümevarımı kullanır. Bu, $\varepsilon_0$'dan küçük ordinallere mantıkta bir yer kazandırdı. Reuben Goodstein'ın 1944 tarihli makalesi Gentzen'in çalışmasından doğdu ve ilk başlığı “A note on Gentzen's theorem” idi [@rathjen2015]. Makalenin hakemi Paul Bernays'ti ve makale “On the restricted ordinal theorem” adıyla yayımlandı [@goodstein1944]. Kısıtlı ordinal teoremi, $\varepsilon_0$'dan küçük ordinallerin her kesin azalan dizisinin sonlu olduğunu söyler. Goodstein bunun doğal sayılar hakkında bir önermeye denk olduğunu ispatladı. Bu önerme bugün @thm:oar-goodstein olarak okunur.
 
-Laurie Kirby ve Jeff Paris 1982'de Peano aritmetiğinin Goodstein teoremini ispatlayamadığını gösterdi [@kirby1982]. İspatları aritmetiğin standart olmayan modellerini kullanır. Aynı makale, bu türden ikinci bir önerme olan hydra oyununu da ortaya koyar. Rathjen tarihçeyi ve daha yeni bir ispatı verir [@rathjen2015]. 4 ile başlayan dizide $0$'a eşit ilk terim, indeksi $3 \cdot 2^{402653211} - 3$ olan terimdir [@oeisa056193].
+Laurie Kirby ve Jeff Paris 1982'de Peano aritmetiğinin Goodstein teoremini ispatlayamadığını gösterdi [@kirby1982]. İspatları aritmetiğin standart olmayan modellerini kullanır. Aynı makale, bu türden ikinci bir önerme olan hidra oyununu da ortaya koyar. Rathjen tarihçeyi ve daha yeni bir ispatı verir [@rathjen2015]. 4 ile başlayan dizide $0$'a eşit ilk terim, indeksi $3 \cdot 2^{402653211} - 3$ olan terimdir [@oeisa056193].
 
 ## Buradan nereye
 

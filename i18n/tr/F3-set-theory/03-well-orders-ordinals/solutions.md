@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:wo-segments
 1. Dört tane vardır: $\varnothing$, $\{0\}$, $\{0, 1\}$ ve $\{0, 1, 2\}$. İlk üçü $W_0$, $W_1$ ve $W_2$'dir. Sonuncusu bütün sıralamadır ve öz değildir.
 2. Hayır. Bu dönüşüm $\mathbb{N}$'nin $\{1, 2, 3, \dots\}$ üzerine bir izomorfizmasıdır ve bu küme bir başlangıç dilimi değildir, çünkü $0$'ı dışarıda bırakır. Bu, önermeyle çelişmez: önermenin genel biçimi yalnızca bir $W_a$ dilimine giden dönüşümleri yasaklar.
-3. $\infty$'un altındaki dilim $\mathbb{N}$'dir. Bütün sıralamaya izomorf değildir, çünkü bütün sıralamanın bir en büyük elemanı vardır, $\mathbb{N}$'nin ise yoktur.
+3. $\infty$'nın altındaki dilim $\mathbb{N}$'dir. Bütün sıralamaya izomorf değildir, çünkü bütün sıralamanın bir en büyük elemanı vardır, $\mathbb{N}$'nin ise yoktur.
 :::
 
 ::: answer chk:wo-comparison
@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:wo-which-orders
 1. Evet, $\mathbb{N}$'nin bir alt kümesidir; tipi $\omega$'dır.
 2. Evet: $-1 < -\tfrac{1}{2} < -\tfrac{1}{3} < \dots$, $\omega$'nın bir kopyasıdır.
-3. Evet, tipi $\omega \cdot 2$'dir. Boş olmayan bir alt kümenin en küçük bir çift elemanı vardır; hiç çift elemanı yoksa en küçük bir tek elemanı vardır.
+3. Evet, tipi $\omega \cdot 2$'dir. Boş olmayan bir alt kümenin çift sayı olan bir elemanı varsa en küçük elemanı, çift sayı olan elemanlarının en küçüğüdür; çift sayı olan hiç elemanı yoksa tek sayı olan elemanlarının en küçüğüdür.
 4. Evet. Her ikilinin altında yalnızca sonlu sayıda ikili vardır, bu yüzden boş olmayan her alt kümenin bir en küçük elemanı vardır: bir eleman alın ve altındaki sonlu sayıdaki elemana bakın. Tipi $\omega$'dır.
 5. Evet. Bu, yeni bir biçimde listelenmiş $\mathbb{N}$'dir ve tipi $\omega$'dır: her elemandan önce sonlu sayıda eleman vardır.
 6. Hayır. $\{\mathrm{b}, \mathrm{ab}, \mathrm{aab}, \dots\}$ kümesinin en küçük elemanı yoktur, çünkü $\mathrm{a}^{k+1}\mathrm{b}$, $\mathrm{a}^k\mathrm{b}$'den önce gelir.
@@ -120,7 +120,7 @@ $S \subseteq L$ boş olmayan ve en küçük elemanı olmayan bir küme olsun. O 
 :::
 
 ::: solution exr:wo-embed-in-q
-$A$'nın ve $B$'nin sonlu alt kümeleri arasında, $f_0 = \varnothing$ olacak şekilde, $f_0 \subseteq f_1 \subseteq \dots$ sonlu artan birebir örten dönüşümler kurun. $2k + 1$. adımda $a$, $A$'nın listesindeki, $f_{2k}$'nin tanım kümesinde olmayan ilk eleman olsun. Tanım kümesinin $a$'nın altındaki elemanları $B$'nin sonlu bir $L$ alt kümesine, üstündekiler sonlu bir $U$ kümesine gider ve $L$, $U$'nun altındadır. $B$ yoğun olduğundan ve uç noktaları bulunmadığından $L$'nin üstünde ve $U$'nun altında bir $b \in B$ vardır; $B$'nin listesindeki bu özellikteki ilk $b$'yi alın ve $(a, b)$ ikilisini ekleyin. $2k + 2$. adım aynısını $B$'den $A$'ya yapar. $f_n$'lerin birleşimi artandır, tek adımlarla $A$'nın tamamında tanımlıdır ve çift adımlarla $B$ üzerine örtendir. $\mathbb{Q}$ ve $\mathbb{Q} \cap (0, 1)$ sıralamalarının ikisi de sayılabilirdir, yoğundur ve uç noktaları yoktur, bu yüzden izomorftur.
+$A$'nın ve $B$'nin sonlu alt kümeleri arasında, $f_0 = \varnothing$ olacak şekilde, $f_0 \subseteq f_1 \subseteq \dots$ sonlu artan birebir örten dönüşümler kurun. $2k + 1$. adımda $a$, $A$'nın listesindeki, $f_{2k}$'nin tanım kümesinde olmayan ilk eleman olsun. Tanım kümesinin $a$'nın altındaki elemanları $B$'nin sonlu bir $L$ alt kümesine, üstündekiler sonlu bir $U$ kümesine gider ve $L$, $U$'nun altındadır. $B$ yoğun olduğundan ve uç noktaları bulunmadığından $L$'nin üstünde ve $U$'nun altında bir $b \in B$ vardır; $B$'nin listesindeki bu özellikteki ilk $b$'yi alın ve $(a, b)$ ikilisini ekleyin. $2k + 2$. adım aynısını $B$'den $A$'ya yapar. $f_n$'lerin birleşimi artandır, tek numaralı adımlarla $A$'nın tamamında tanımlıdır ve çift numaralı adımlarla $B$ üzerine örtendir. $\mathbb{Q}$ ve $\mathbb{Q} \cap (0, 1)$ sıralamalarının ikisi de sayılabilirdir, yoğundur ve uç noktaları yoktur, bu yüzden izomorftur.
 :::
 
 ::: solution exr:wo-bounded

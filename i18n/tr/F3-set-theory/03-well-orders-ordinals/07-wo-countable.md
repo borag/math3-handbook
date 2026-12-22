@@ -45,7 +45,7 @@ Rasyonel sayılardan oluşan bir küme olarak $\omega^2$ ordinali. Küçültülm
 
 *$\omega^\omega$ ordinali.* Her $j$ için $I_j$ parçasının içine $Q_j$'nin küçültülmüş bir kopyasını koyun. Sonuçta önce $\omega^0 = 1$ kopyası, sonra $\omega^1$ kopyası, sonra $\omega^2$ kopyası ve böyle devam eden, art arda dizilmiş kopyalar vardır. Bunun tipine $\omega^\omega$ denir. Bu, Bölüm 5'in gösterdiği gibi, bütün $\omega^n$ ordinallerinin üstündeki en küçük ordinaldir.
 
-*$\varepsilon_0$ ordinali.* Bölüm 5, her $\alpha$ ordinali için $\omega^\alpha$ ordinalini tanımlar. Art arda dizilmiş $\omega$ tane $\omega^\alpha$ kopyasının tipi, yukarıdaki gibi, $\omega^{\alpha + 1}$'dir. Bir limit adımı ise, $\omega^\omega$ için olduğu gibi, blokları birbiri ardına dizer. Bu, $\omega^{\omega^\omega}$ ordinallerini, sonra $\omega^{\omega^{\omega^\omega}}$ ordinallerini verir ve böyle sürer. Hepsinin üstündeki en küçük ordinale $\varepsilon_0$ denir. Bölüm 5, onun $\omega^\varepsilon = \varepsilon$ olan en küçük $\varepsilon$ ordinali olduğunu ve sayılabilir olduğunu gösterir. Dolayısıyla @thm:wo-countable-in-q gereğince o da rasyonel sayılardan oluşan bir kümenin tipidir. Bu, Bölüm 5'teki Goodstein teoreminin arkasındaki ordinaldir.
+*$\varepsilon_0$ ordinali.* Bölüm 5, her $\alpha$ ordinali için $\omega^\alpha$ ordinalini tanımlar. Art arda dizilmiş $\omega$ tane $\omega^\alpha$ kopyasının tipi, yukarıdaki gibi, $\omega^{\alpha + 1}$'dir. Bir limit adımı ise, $\omega^\omega$ için olduğu gibi, blokları birbiri ardına dizer. Bu, $\omega^{\omega^\omega}$ ordinalini, sonra $\omega^{\omega^{\omega^\omega}}$ ordinalini verir ve böyle sürer. Hepsinin üstündeki en küçük ordinale $\varepsilon_0$ denir. Bölüm 5, onun $\omega^\varepsilon = \varepsilon$ olan en küçük $\varepsilon$ ordinali olduğunu ve sayılabilir olduğunu gösterir. Dolayısıyla @thm:wo-countable-in-q gereğince o da rasyonel sayılardan oluşan bir kümenin tipidir. Bu, Bölüm 5'teki Goodstein teoreminin arkasındaki ordinaldir.
 
 Bu kümelerin her biri basit bir kurala sahip rasyonel sayılar kümesidir ve her biri iyi sıralıdır. Sıra tipleri hızla büyür ama hepsi sayılabilirdir ve hepsi $[0, 1)$ aralığına sığar.
 
@@ -62,7 +62,7 @@ Bu akıl yürütme hiçbir seçim kullanmaz. Bölüm 6, onu $\mathbb{N}$ yerine 
 :::
 
 ::: check chk:wo-countable
-1. $3, 0, 1, 4, 2$ olarak sıralanmış $\mathbb{N}$ sıralaması için @thm:wo-countable-in-q ispatındaki ilk beş değeri $f(a_0), \dots, f(a_4)$ verin.
+1. elemanları $3, 0, 1, 4, 2$ olarak listelenen $\mathbb{N}$ sıralaması için @thm:wo-countable-in-q ispatındaki ilk beş değeri $f(a_0), \dots, f(a_4)$ verin.
 2. $\omega^2$ için olan kümede $(2, 1)$ noktasını hangi rasyonel sayı temsil eder?
 3. $\omega + 5$, $\omega_1$'in bir elemanı mıdır? $\omega_1$, $\omega_1 + 1$'in bir elemanı mıdır?
 :::

@@ -61,7 +61,7 @@ Bu kümeyi $\emptyset$ ile yazarız. İspat, sık görülen bir örüntüyü gö
 
 $A$ ve $B$ kümeleri için ayırma şunları verir:
 $$ A \cap B = \{x \in A : x \in B\}, \qquad A \setminus B = \{x \in A : x \notin B\} . $$
-İkisi de $A$'nın alt kümesidir. $A \cup B$ birleşimi bu biçimde değildir, çünkü elemanlarının verilen tek bir kümede bulunması gerekmez. Kısım 1.4 onu birleşim aksiyomundan elde eder.
+İkisi de $A$'nın alt kümesidir. $A \cup B$ birleşimi bu biçimde değildir, çünkü elemanlarının hepsi verilen aynı kümede bulunmak zorunda değildir. Kısım 1.4 onu birleşim aksiyomundan elde eder.
 
 Ayırma, boş olmayan bir kümeler kümesinin kesişimini de verir. $\mathcal{F}$ bir küme ve $\mathcal{F} \ne \emptyset$ ise kesişimi, $\mathcal{F}$'nin her elemanında bulunan kümelerin sınıfıdır.
 

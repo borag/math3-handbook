@@ -19,7 +19,7 @@ $\omega$ kümesinin alt kümelerinden oluşan aşağıdaki ailelerden hangileri 
 ::: exercise exr:club-three-point {level=1}
 $S = \{a, b, c\}$ olsun.
 
-1. $S$ üzerindeki ultrafiltreleri sıralayın. Her birinin kaç elemanı var ve hangileri $\{a, b\}$'yi içerir?
+1. $S$ üzerindeki ultrafiltreleri listeleyin. Her birinin kaç elemanı var ve hangileri $\{a, b\}$'yi içerir?
 2. $\{\{a, b\}, \{a, c\}, \{b, c\}, \{a, b, c\}\}$ ailesinin bir filtre olmadığını gösterin. @def:club-filter içindeki özelliklerden hangisi sağlanmaz?
 3. $S$ üzerinde $\{a, b\}$'yi içeren kaç filtre vardır?
 :::

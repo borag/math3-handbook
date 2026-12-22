@@ -53,7 +53,7 @@ Değiştirme. Bir formülle verilen $F$ sınıf fonksiyonu, soldaki $A$ kümesin
 :::
 
 ::: example ex:zfc-replacement-tower (Değiştirmeye ihtiyaç duyan bir küme)
-Her $n \in \omega$ için $F(0) = \omega$ ve $F(n + 1) = \mathcal{P}(F(n))$ olsun. Değiştirme aksiyomu gereğince $\{\omega, \mathcal{P}(\omega), \mathcal{P}(\mathcal{P}(\omega)), \dots\}$ görüntüsü bir kümedir ve onun birleşimi, her $\mathcal{P}^n(\omega)$'dan daha büyük bir kümedir. Değiştirmeyi kullanmak için “$y = F(n)$” diyen bir $\psi(n, y)$ formülüne ihtiyacımız var. Bölüm 2 bunu özyineleme teoremiyle yazar: tanım kümesi $S(n)$ olan, $f(0) = \omega$ olan, her $k < n$ için $f(k + 1) = \mathcal{P}(f(k))$ olan ve $f(n) = y$ olan bir $f$ fonksiyonu varsa $y = F(n)$ olur. Değiştirme olmadan Zermelo'nun aksiyomları bu kümenin var olduğunu ispatlamaz (@exr:zfc-fraenkel).
+$F(0) = \omega$ ve her $n \in \omega$ için $F(n + 1) = \mathcal{P}(F(n))$ olsun. Değiştirme aksiyomu gereğince $\{\omega, \mathcal{P}(\omega), \mathcal{P}(\mathcal{P}(\omega)), \dots\}$ görüntüsü bir kümedir ve onun birleşimi, her $\mathcal{P}^n(\omega)$'dan daha büyük bir kümedir. Değiştirmeyi kullanmak için “$y = F(n)$” diyen bir $\psi(n, y)$ formülüne ihtiyacımız var. Bölüm 2 bunu özyineleme teoremiyle yazar: tanım kümesi $S(n)$ olan, $f(0) = \omega$ olan, her $k < n$ için $f(k + 1) = \mathcal{P}(f(k))$ olan ve $f(n) = y$ olan bir $f$ fonksiyonu varsa $y = F(n)$ olur. Değiştirme olmadan Zermelo'nun aksiyomları bu kümenin var olduğunu ispatlamaz (@exr:zfc-fraenkel).
 :::
 
 Değiştirme, ZFC içindeki F harfinin temsil ettiği aksiyomdur. Ayrıca daha önceki iki aksiyomu da içerir.

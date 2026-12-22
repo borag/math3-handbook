@@ -22,9 +22,9 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\lvert A \rvert$ | A kümesinin kardinali, A ile eşgüçlü olan en küçük ordinal | @sec:crd-cardinals |
-| $\omega_\alpha$ | indeksi alfa olan başlangıç ordinali, ordinal olarak alfa'ncı sonsuz kardinal | @sec:crd-hartogs |
-| $\aleph_\alpha$ | alef alfa, indeksi alfa olan sonsuz kardinal | @sec:crd-hartogs |
+| $\omega_\alpha$ | indisi alfa olan başlangıç ordinali, ordinal olarak alfa'ncı sonsuz kardinal | @sec:crd-hartogs |
+| $\aleph_\alpha$ | alef alfa, indisi alfa olan sonsuz kardinal | @sec:crd-hartogs |
 | $h(A)$ | A'nın Hartogs sayısı, A içine birebir gönderilemeyen en küçük ordinal | @sec:crd-hartogs |
 | $\kappa^{+}$ | kappa'nın ardıl kardinali, kappa'dan büyük en küçük kardinal | @sec:crd-hartogs |
 | $\mathfrak{c}$ | süreklilik kardinali, 2'nin alef sıfır kuvveti | @sec:crd-exponentiation |
-| $\beth_\alpha$ | bet alfa, indeksi alfa olan bet sayısı | @sec:crd-beth |
+| $\beth_\alpha$ | bet alfa, indisi alfa olan bet sayısı | @sec:crd-beth |

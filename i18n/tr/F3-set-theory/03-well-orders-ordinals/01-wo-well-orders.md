@@ -38,7 +38,7 @@ Bir $S$ alt kümesinin en küçük elemanı, her $s \in S$ için $m \le s$ olan 
 4. $W = \{0, 1\} \times \mathbb{N}$ olsun ve $i < j$ olduğunda ya da $i = j$ ve $m < n$ olduğunda $(i, m) < (j, n)$ olsun. Bu, $\mathbb{N}$'nin biri ötekinden sonra gelen iki kopyasıdır. Boş olmayan bir $S$ alt kümesinin en küçük elemanı vardır: $S$ birinci kopyayla kesişiyorsa oradaki en küçük elemanı alın, kesişmiyorsa $S$'nin ikinci kopyadaki en küçük elemanını alın.
 :::
 
-Bir iyi sıralamayı soldan sağa giden bir nokta dizisi olarak çizeriz. $\mathbb{N}$'nin bir kopyası, $n$ noktası uzunluğu 1 olan bir aralığın $1 - 2^{-n}$ yerinde olacak şekilde çizilir. O zaman noktalar aralığın sağ ucuna doğru yığılır ve her noktanın bir sonraki noktası vardır. Bölüm girişindeki @fig:wo-opening dört iyi sıralamayı bu biçimde çizer. Bunlar sırasıyla $\mathbb{N}$, ardından bir noktası sonrasında olan $\mathbb{N}$, iki kopya $\mathbb{N}$ ve son olarak her doğal sayı için birer $\mathbb{N}$ kopyasının art arda dizilmesidir.
+Bir iyi sıralamayı soldan sağa giden bir nokta dizisi olarak çizeriz. $\mathbb{N}$'nin bir kopyası, $n$ noktası uzunluğu 1 olan bir aralığın $1 - 2^{-n}$ yerinde olacak şekilde çizilir. O zaman noktalar aralığın sağ ucuna doğru yığılır ve her noktanın bir sonraki noktası vardır. Bölüm girişindeki @fig:wo-opening dört iyi sıralamayı bu biçimde çizer. Bunlar sırasıyla $\mathbb{N}$, sonunda bir nokta daha olan $\mathbb{N}$, art arda iki $\mathbb{N}$ kopyası ve son olarak her doğal sayı için birer $\mathbb{N}$ kopyasının art arda dizilmesidir.
 
 ## İyi sıralama olmayan sıralamalar
 

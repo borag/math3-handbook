@@ -1,15 +1,15 @@
 ---
-title: Kardinaller ve çarpımların ile birleşimlerin kardinalitesi
+title: Kardinaller, çarpımların ve birleşimlerin kardinalitesi
 source: content/F3-set-theory/06-cardinals/index.md
 source_hash: "47d1a146"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğal sayı ikililerini kare kare sıralayın: önce $(0, 0)$, sonra en büyük girdisi $1$ olan üç ikili, sonra en büyük girdisi $2$ olan beş ikili ve böyle devam edin. Her ikiliye bir yer düşer ve her yere bir ikili düşer. Demek ki doğal sayı ikilileri, doğal sayılar kadar çoktur. @fig:crd-opening içindeki resim bu sıralamayı $5 \times 5$ karesi üzerinde gösterir. Aynı sıralama, herhangi bir sonsuz başlangıç ordinalinin ikilileri üzerinde, her sonsuz kardinal $\kappa$ için $\kappa \cdot \kappa = \kappa$ olduğunu ispatlar.
+Doğal sayı ikililerini kare kare sıralayın: önce $(0, 0)$, sonra en büyük bileşeni $1$ olan üç ikili, sonra en büyük bileşeni $2$ olan beş ikili ve böyle devam edin. Her ikiliye bir yer düşer ve her yere bir ikili düşer. Demek ki doğal sayı ikilileri, doğal sayılar kadar çoktur. @fig:crd-opening içindeki resim bu sıralamayı $5 \times 5$ karesi üzerinde gösterir. Aynı sıralama, herhangi bir sonsuz başlangıç ordinalinin ikilileri üzerinde, her sonsuz kardinal $\kappa$ için $\kappa \cdot \kappa = \kappa$ olduğunu ispatlar.
 
 ::: figure fig:crd-opening {fig=f3-crd-opening width=0.55}
-$5 \times 5$ üzerinde kanonik sıralama. Yol ikilileri sırayla birleştirir ve her ikili kendi yerini taşır. Yol her kareden çıkmadan önce sırayla $1 \times 1$ karesini, sonra $2 \times 2$ karesini, sonra $3 \times 3$ karesini doldurur ve böyle sürer. Bu yüzden $n \times n$ karesi $0$ ile $n^2 - 1$ arasındaki yerleri içerir.
+$5 \times 5$ üzerinde kanonik sıralama. Yol ikilileri sırayla birleştirir ve her ikili kendi yerini taşır. Yol her kareden çıkmadan önce sırayla $1 \times 1$ karesini, sonra $2 \times 2$ karesini, sonra $3 \times 3$ karesini doldurur ve böyle sürer. Bu yüzden $n \times n$ karesi $0$'dan $n^2 - 1$'e kadar olan yerleri içerir.
 :::
 
 F1 kümelerin büyüklüklerini karşılaştırdı ama büyüklüğün ne olduğunu söylemedi. Bu bölüm büyüklükleri birer küme yapar. Bir kümenin kardinali, o kümenin büyüklüğündeki en küçük ordinaldir ve kardinaller başlangıç ordinalleridir. Hartogs teoremi her küme için, seçim kullanmadan, onun içine birebir gönderilemeyecek kadar büyük bir ordinal verir. Bununla sonsuz kardinaller tek bir artan liste oluşturur: $\aleph_0 < \aleph_1 < \aleph_2 < \dots$ alefleri. Sonra bölüm kardinallerin toplamını, çarpımını ve kuvvetini tanımlar, sonsuz kardinallerin toplamlarının ve çarpımlarının maksimum olduğunu ispatlar ve analizdeki kümelerin büyüklüklerini hesaplar. Son kısım aynı olguları Lean'de ifade eder.

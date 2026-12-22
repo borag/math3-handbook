@@ -18,7 +18,7 @@ $$ {#eq:club-diagonal}
 ::: lean def:club-diagonal-intersection
 :::
 
-Bir $\xi$ noktası, indisi $\xi$'den küçük olan dizinin her kümesinde bulunuyorsa köşegen kesişimdedir. $\alpha \ge \xi$ için $X_\alpha$ içinde olması gerekmez. Kuyruklar için, her $\alpha < \xi$ olduğunda $\xi > \alpha$ olur, bu yüzden kuyrukların köşegen kesişimi $\kappa$'nın tamamıdır. @fig:club-diagonal tanımı bir tablo olarak gösteriyor.
+Bir $\xi$ noktası, dizinin, indisi $\xi$'den küçük olan her kümesinde bulunuyorsa köşegen kesişimdedir. $\alpha \ge \xi$ için $X_\alpha$ içinde olması gerekmez. Kuyruklar için, her $\alpha < \xi$ için $\xi > \alpha$ olur, bu yüzden kuyrukların köşegen kesişimi $\kappa$'nın tamamıdır. @fig:club-diagonal tanımı bir tablo olarak gösteriyor.
 
 ::: figure fig:club-diagonal {fig=f3-club-diagonal width=0.75}
 Her $X_\alpha$ kümesi için bir satırı ve her $\xi$ için bir sütunu olan bir tablo. Bir nokta, $\xi \in X_\alpha$ olduğunu gösterir. Yalnızca $\alpha < \xi$ köşegeninin üstündeki hücreler sayılır, bunlar gölgeli üçgendedir. Üçgendeki hücrelerinin her biri nokta taşıyan bir $\xi$ sütunu, renkli gösterilen köşegen kesişimdedir.
@@ -48,7 +48,7 @@ $\kappa$ içindeki her club $C$ için $S \cap C \ne \emptyset$ ise $S \subseteq 
 ::: lean def:club-stationary
 :::
 
-İki club bir club içinde kesiştiği için her club durağandır. Daha genel olarak, club filtresindeki her küme durağandır. Bir küme ancak ve ancak tümleyeni bir club içeriyorsa durağan değildir. Bu yüzden durağan olmayan kümeler, club filtresinin duali olan ideali, yani *durağan olmayan ideali* oluşturur. $S$ durağan ve $C$ bir club ise $S \cap C$ durağandır: her $D$ club'ı için $S \cap C \cap D = S \cap (C \cap D) \ne \emptyset$ olur. Durağan bir küme, $\kappa$'dan az sayıda $S_i$ kümesinin birleşimi ise bir $S_i$ durağandır. Değilse, her $i$ için $S_i$ ile ayrık bir $C_i$ club'ı alın. $\bigcap_i C_i$ club'ı $S$ ile ayrıktır, bu bir çelişkidir.
+İki club bir club içinde kesiştiği için her club durağandır. Daha genel olarak, club filtresindeki her küme durağandır. Bir küme ancak ve ancak tümleyeni bir club içeriyorsa durağan değildir. Bu yüzden durağan olmayan kümeler, club filtresinin duali olan ideali, yani *durağan olmayan ideali* oluşturur. $S$ durağan ve $C$ bir club ise $S \cap C$ durağandır: her $D$ club'ı için $S \cap C \cap D = S \cap (C \cap D) \ne \emptyset$ olur. Durağan bir küme, $\kappa$'dan az sayıda $S_i$ kümesinin birleşimi ise bir $S_i$ durağandır. Hiçbiri durağan değilse, her $i$ için $S_i$ ile ayrık bir $C_i$ club'ı alın. $\bigcap_i C_i$ club'ı $S$ ile ayrıktır, bu bir çelişkidir.
 
 Durağan bir küme club olmak zorunda değildir ve bir club içermek zorunda da değildir. $\omega_2$ üzerinde, kofinalitesi $\omega$ olan ordinaller bir örnek verir.
 

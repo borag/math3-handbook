@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ordinal kümesi üzerinde, her noktayı kendisinden küçük bir noktaya gönderen bir fonksiyon, noktaları aşağı doğru bastırır. Durağan bir küme üzerinde bu fonksiyon, noktaları birbirinden çok farklı değerlere bastıramaz. Bu, Fodor lemmasıdır ve durağan kümelerin önemli olmasının nedenidir.
+Bir ordinal kümesi üzerinde, her noktayı kendisinden küçük bir noktaya gönderen bir fonksiyon, noktaları aşağı doğru bastırır. Durağan bir küme üzerinde bu fonksiyon, noktaları çok sayıda farklı değere bastıramaz. Bu, Fodor lemmasıdır ve durağan kümelerin önemli olmasının nedenidir.
 
 ::: definition def:club-regressive (Regresif fonksiyon)
 $S \subseteq \kappa$ olsun. $\alpha > 0$ olan her $\alpha \in S$ için $f(\alpha) < \alpha$ ise $f : S \to \kappa$ fonksiyonuna **regresif** (regressive) denir.

@@ -24,7 +24,7 @@ $a$'ya ikilinin *birinci koordinatı*, $b$'ye *ikinci koordinatı* deriz.
 İkili, üç kez kullanılan çiftleme aksiyomu gereğince vardır: bir kez $\{a\} = \{a, a\}$ için, bir kez $\{a, b\}$ için, bir kez de bu ikisinin kümesi için. @fig:zrel-kuratowski içindeki resim ikiliyi bir ağaç olarak çizer. Birinci koordinat $a$ ikilinin her iki elemanında da bulunur. İkinci koordinat $b$ ise $b = a$ olmadıkça yalnızca bir elemanda bulunur.
 
 ::: figure fig:zrel-kuratowski {fig=f3-zrel-kuratowski width=0.85}
-$(a, b)$ ikilisi bir elemanlık ağacı olarak: bir düğümün çocukları onun elemanlarıdır. Solda: $a \ne b$ için ikilinin iki elemanı vardır, $\{a\}$ ve $\{a, b\}$, ve $a$ ikisinin de altındadır. Sağda: $a = b$ için iki eleman aynı $\{a\}$ kümesidir, bu yüzden $(a, a) = \{\{a\}\}$ kümesinin bir elemanı vardır.
+$(a, b)$ ikilisi bir elemanlık ağacı olarak: bir düğümün çocukları onun elemanlarıdır. Solda: $a \ne b$ için ikilinin iki elemanı vardır, $\{a\}$ ve $\{a, b\}$, ve $a$ ikisinin de altındadır. Sağda: $a = b$ için iki eleman aynı $\{a\}$ kümesidir, bu yüzden $(a, a) = \{\{a\}\}$ kümesinin tek bir elemanı vardır.
 :::
 
 ::: example ex:zrel-small-pairs (Küçük kümelerin ikilileri)
@@ -45,9 +45,9 @@ $$ (a, b) = (c, d) \quad \text{ancak ve ancak} \quad a = c \text{ ve } b = d . $
 ::: proof
 $a = c$ ve $b = d$ ise iki ikili aynı kümelerden kurulmuştur, bu yüzden eşittir. Karşıt yön için $(a, b) = (c, d)$ olsun. İki durum kullanırız.
 
-$a = b$ durumu. O zaman $(a, b) = \{\{a\}\}$ kümesinin bir elemanı vardır. Bu yüzden $(c, d)$ kümesinin de bir elemanı vardır ve $\{c\} = \{c, d\}$ olur, bu da $c = d$ verir. O zaman $\{\{a\}\} = \{\{c\}\}$ olur, yani $\{a\} = \{c\}$ ve $a = c$. Böylece $a = b = c = d$.
+$a = b$ durumu. O zaman $(a, b) = \{\{a\}\}$ kümesinin tek bir elemanı vardır. Bu yüzden $(c, d)$ kümesinin de tek bir elemanı vardır ve $\{c\} = \{c, d\}$ olur, bu da $c = d$ verir. O zaman $\{\{a\}\} = \{\{c\}\}$ olur, yani $\{a\} = \{c\}$ ve $a = c$. Böylece $a = b = c = d$.
 
-$a \ne b$ durumu. O zaman $(a, b)$ kümesinin iki elemanı vardır, bu yüzden $(c, d)$ kümesinin de iki elemanı vardır ve $c \ne d$. $(a, b)$ kümesinin $\{a\}$ elemanının bir elemanı vardır, bu yüzden $(c, d)$ içinde de tek elemanlı olan eleman olmalıdır, o da $\{c\}$'dir. Yani $\{a\} = \{c\}$ ve $a = c$. Öbür elemanlar da eşit olmalıdır: $\{a, b\} = \{c, d\} = \{a, d\}$. $b \ne a$ ve $b \in \{a, d\}$ olduğundan $b = d$ bulunur.
+$a \ne b$ durumu. O zaman $(a, b)$ kümesinin iki elemanı vardır, bu yüzden $(c, d)$ kümesinin de iki elemanı vardır ve $c \ne d$. $(a, b)$ kümesinin $\{a\}$ elemanının tek bir elemanı vardır, bu yüzden $(c, d)$ içinde de tek elemanlı olan eleman olmalıdır, o da $\{c\}$'dir. Yani $\{a\} = \{c\}$ ve $a = c$. Öbür elemanlar da eşit olmalıdır: $\{a, b\} = \{c, d\} = \{a, d\}$. $b \ne a$ ve $b \in \{a, d\}$ olduğundan $b = d$ bulunur.
 :::
 
 ::: lean thm:zrel-pair

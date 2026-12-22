@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - İyi sıralama, boş olmayan her alt kümesinin bir en küçük elemanı olan kesin bir doğrusal sıralamadır (@def:wo-well-order). Sonlu doğrusal sıralamalar, $\mathbb{N}$, ardından bir nokta eklenmiş $\mathbb{N}$ ve iyi sıralamaların sözlük sıralı çarpımları (@prop:wo-lex-product) iyi sıralamadır. $\mathbb{Z}$ ve $[0, 1]$ içindeki rasyonel sayılar iyi sıralama değildir (@ex:wo-not-well). Bir iyi sıralamada sonsuz azalan dizi yoktur (@prop:wo-basic-facts).
-- @alg:wo-check, her turda en küçük elemanları alarak sonlu bir bağıntının iyi sıralama olup olmadığına karar verir.
+- @alg:wo-check, her turda bir en küçük eleman alarak sonlu bir bağıntının iyi sıralama olup olmadığına karar verir.
 - Sıra izomorfizması, artan bir birebir örten fonksiyondur (@def:wo-isomorphism). Bir $W$ iyi sıralamasının öz başlangıç dilimi, bir noktanın altında kalan $W_a$ dilimidir (@def:wo-initial-segment, @prop:wo-segments-are-wa).
 - Bir iyi sıralamanın kendi içine giden artan bir dönüşümü için $f(x) \ge x$ olur (@lem:wo-increasing). Bu yüzden hiçbir iyi sıralama, kendi dilimlerinden birinin alt kümesine izomorf değildir (@prop:wo-no-segment-iso) ve iki iyi sıralama arasındaki izomorfizma tektir (@prop:wo-iso-unique).
 - İki iyi sıralamadan biri, ötekine ya da ötekinin bir dilimine izomorftur ve bu durumlardan yalnızca biri geçerlidir (@thm:wo-comparison). İspat, eşleştirmeyi $A_a \cong B_b$ olan $(a, b)$ ikililerinin kümesi olarak yazar. @alg:wo-compare bunu sonlu sıralamalar için yapar.

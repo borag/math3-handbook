@@ -44,7 +44,7 @@ Sonlu bir küme üzerindeki her kısmi sıralamanın bir doğrusal genişlemesi 
 ::: exercise exr:cho-count-extensions {level=2 compute=true}
 `examples/F3/zorn` paketini kullanın ya da elle sayın.
 
-1. $n$ noktası üzerinde hiçbir karşılaştırılabilir ikilisi olmayan sıralamanın doğrusal genişlemelerini $n = 1, \dots, 5$ için sayın. Formülü verin.
+1. $n$ nokta üzerinde hiçbir karşılaştırılabilir ikilisi olmayan sıralamanın doğrusal genişlemelerini $n = 1, \dots, 5$ için sayın. Formülü verin.
 2. $a \le c$ ve $b \le d$ ise $(a, b) \le (c, d)$ olarak tanımlanan sıralamayla $\{0, 1\} \times \{0, 1\}$ kümesinin doğrusal genişlemelerini sayın.
 3. $\{1, 2, 3\}$ kümesinin kapsamayla sıralanmış alt kümelerinin doğrusal genişlemelerini sayın.
 4. $12$'nin bölenlerinin doğrusal genişlemelerini sayın ve @fig:cho-szpilrajn ile karşılaştırın.

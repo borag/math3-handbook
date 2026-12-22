@@ -51,7 +51,7 @@ $R$, bir $A$ kümesi üzerinde bir bağıntı olsun.
 
 1. $R$ iyi temelli ise, her $n$ için $x_{n+1} \mathrel{R} x_n$ olacak biçimde $A$'da bir $(x_n)_{n \in \omega}$ dizisi olmadığını ispatlayın.
 2. $R$'nin iyi temelli olmadığını ve $X$'in $A$'nın minimal elemanı olmayan, boş olmayan bir alt kümesi olduğunu varsayın. Madde 1'deki gibi bir dizi kurun; $x_0$'ı ve sonra her $x_{n+1}$'i $x_n$'den seçin. Kurulumun hangi seçimleri yaptığını söyleyin. Bölüm 7, bunlara izin veren ilkeye bağımlı seçim aksiyomu adını verir.
-3. Sonlu bir $A$ kümesi için hiçbir seçim ilkesinin gerekmediğini gösterin: $R$ iyi temellidir ancak ve ancak döngüsü yoktur.
+3. Sonlu bir $A$ kümesi için hiçbir seçim ilkesinin gerekmediğini gösterin: $R$ ancak ve ancak döngüsü yoksa iyi temellidir.
 :::
 
 ::: exercise exr:tfr-iterates {level=2}
@@ -64,7 +64,7 @@ $f$ ve $g$ normal fonksiyonlar olsun.
 :::
 
 ::: exercise exr:tfr-hf-ranks {level=2}
-Her küme üzerinde üyelik bağıntısı iyi temellidir, bu yüzden geçişken sonlu bir $T$ kümesinin her elemanının $(T, \in)$ içinde bir rankı vardır.
+Her küme üzerinde elemanlık bağıntısı iyi temellidir, bu yüzden geçişken sonlu bir $T$ kümesinin her elemanının $(T, \in)$ içinde bir rankı vardır.
 
 1. $x$'in rankının, $x$'i içeren geçişken $T$ kümesine bağlı olmadığını gösterin.
 2. $\emptyset$, $\{\emptyset\}$, $\{\{\emptyset\}\}$, $\{\emptyset, \{\emptyset\}\}$ ve $\{\{\{\emptyset\}\}\}$ kümelerinin ranklarını hesaplayın.

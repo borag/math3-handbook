@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 10.5'teki argüman gereğince ZFC, tutarsız olmadıkça, bir $V_\alpha$ aşamasının ZFC'nin tamamının bir modeli olduğunu ispatlayamaz. Ama $V$ içinde doğru olan her tek önerme birçok aşamada doğrudur. Buna **yansıma ilkesi** (reflection principle) denir ve şimdi onu kesin hâle getiriyoruz.
+Kısım 10.5'teki argüman gereğince ZFC, tutarsız olmadıkça, bir $V_\alpha$ aşamasının ZFC'nin tamamının bir modeli olduğunu ispatlayamaz. Ama $V$ içinde doğru olan her bir önerme birçok aşamada doğrudur. Buna **yansıma ilkesi** (reflection principle) denir ve şimdi onu kesin hâle getiriyoruz.
 
 ::: definition def:cum-reflects (Bir sınıf bir formülü yansıtır)
 $M$ bir sınıf ve $\varphi(x_1, \dots, x_n)$ bir formül olsun. Her $a_1, \dots, a_n \in M$ için

@@ -90,7 +90,7 @@ $\omega_1 \cdot \omega$, tipi $\omega$ olan kofinal bir küme oluşturan $\omega
 ::: solution exr:cof-strong-limits
 1. $\aleph_0 < \aleph_1$ ve $2^{\aleph_0} \ge \aleph_1$.
 2. Kısım 8.6, $\beth_\omega$'nın bir güçlü limit olduğunu gösterir. $\beth_n$ sayıları $\beth_\omega$ içinde kofinaldir, bu yüzden $\operatorname{cf} \beth_\omega = \omega < \beth_\omega$.
-3. Her $\lambda < \aleph_\omega$, bir $\aleph_n$'den büyük değildir ve $2^{\aleph_n} = \aleph_{n + 1} < \aleph_\omega$.
+3. Her $\lambda < \aleph_\omega$ için $\lambda \le \aleph_n$ olan bir $n$ vardır ve $2^{\aleph_n} = \aleph_{n + 1} < \aleph_\omega$.
 :::
 
 ::: solution exr:cof-successor-countable

@@ -60,7 +60,7 @@ Burada $\omega + n$, $\omega$'dan sonraki $n$-inci ordinaldir ve $\omega + 0 = \
 $\omega + 1$, $\omega \cdot 2$ ve $\omega^2$ adları ordinallerin bir aritmetiğini akla getirir. Bölüm 5 bu aritmetiği herhangi iki ordinalin toplamı, çarpımı ve kuvvetiyle birlikte tanımlar ve yukarıdaki adlar orada doğru eşitlikler olur. Bu bölümde bunlar yalnızca @fig:wo-opening içindeki sıralamaların tipleri için birer addır.
 
 ::: pitfall
-Sıra tipi yalnızca kümeye değil, sıralamaya bağlıdır. Olağan sıralamasıyla $\mathbb{N}$ kümesinin tipi $\omega$'dır. 0'ı sona alan $1 < 2 < 3 < \dots < 0$ sıralamasıyla tipi $\omega + 1$'dir. Önce çift sayıları, sonra tek sayıları koyan sıralamayla tipi $\omega \cdot 2$'dir. Üç kümenin de eleman sayısı aynıdır.
+Sıra tipi yalnızca kümeye değil, sıralamaya da bağlıdır. Olağan sıralamasıyla $\mathbb{N}$ kümesinin tipi $\omega$'dır. 0'ı sona alan $1 < 2 < 3 < \dots < 0$ sıralamasıyla tipi $\omega + 1$'dir. Önce çift sayıları, sonra tek sayıları koyan sıralamayla tipi $\omega \cdot 2$'dir. Üç kümenin de eleman sayısı aynıdır.
 :::
 
 ## Yine karşılaştırma
