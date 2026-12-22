@@ -110,7 +110,7 @@ ve $x$ ile çarpmak istenen sonucu verir.
 1. İkisi uyuşur. Bütün $n \le 1000$ için `ByParts` büyük tam sayılarla yaklaşık $5 \cdot 10^5$ toplama, `Pentagonal` yaklaşık $3.5 \cdot 10^4$ toplama yapar. Çalışma süreleri bu sayıları izler.
 2. $p(405)$ işaretli 64 bitlik bir tam sayıya sığar ve $p(406) > 2^{63} - 1$ olur, bu yüzden $n = 406$.
 3. Kontrol başarılı olur: $p(4) = 5$, $p(9) = 30$, $p(14) = 135$ ve böyle $p(999)$'a kadar.
-4. @alg:partition-numbers algoritmasındaki, $m$ değeri $n$'den $k$'ye inerken $r_m = r_m + r_{m-k}$ yapan döngü $1 + x^k$ ile çarpar. 100'ün farklı parçalı 444793 bölüntüsü vardır.
+4. @alg:partition-numbers algoritmasındaki, $m$ değeri $n$'den $k$'ye inerken $r_m = r_m + r_{m-k}$ yapan döngü $1 + x^k$ ile çarpar. 100'ün parçaları birbirinden farklı olan 444793 bölüntüsü vardır.
 :::
 
 ::: solution exr:gf-catalan-lean

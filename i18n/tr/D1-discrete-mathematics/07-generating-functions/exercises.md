@@ -72,7 +72,7 @@ burada $m < 0$ için $p(m) = 0$'dır. @exr:gf-pentagonal alıştırması bu indi
 1. İki yolun aynı sonucu verdiğini kontrol edin ve çalışma sürelerini karşılaştırın.
 2. $p(n)$ değerinin işaretli 64 bitlik bir tam sayıya sığmadığı en küçük $n$ değerini bulun.
 3. Ramanujan, $p(5k + 4)$ sayısının 5'e bölündüğünü gözlemledi. Bunu $5k + 4 \le 1000$ için kontrol edin.
-4. 100'ün farklı parçalı bölüntülerinin sayısını @eq:gf-distinct-product çarpanlarıyla hesaplayın.
+4. 100'ün parçaları birbirinden farklı olan bölüntülerinin sayısını @eq:gf-distinct-product çarpanlarıyla hesaplayın.
 :::
 
 ::: exercise exr:gf-catalan-lean {level=2 lean=true}
@@ -146,7 +146,7 @@ Bu alıştırma, Euler'in beşgen sayı teoremini F. Franklin'in birebir eşleme
 $$ \prod_{k \ge 1} (1 - x^k) = 1 + \sum_{j \ge 1} (-1)^j \bigl( x^{j(3j-1)/2} + x^{j(3j+1)/2} \bigr) = 1 - x - x^2 + x^5 + x^7 - x^{12} - x^{15} + \dots . $$
 
 1. Soldaki $x^n$ katsayısının $q_e(n) - q_o(n)$ olduğunu gösterin; burada $q_e(n)$ ve $q_o(n)$, $n$'nin, parçaları birbirinden farklı olan ve parça sayısı sırasıyla çift ve tek olan bölüntülerini sayar.
-2. $\lambda$, farklı parçalı bir bölüntü olsun. $s$ onun en küçük parçası olsun ve $\sigma$, $\lambda_1, \dots, \lambda_r$ sayılarının $\lambda_1, \lambda_1 - 1, \dots, \lambda_1 - r + 1$ olduğu en büyük $r$ olsun. $s \le \sigma$ ise en küçük parçayı çıkarın ve en büyük $s$ parçanın her birine 1 ekleyin. $s > \sigma$ ise en büyük $\sigma$ parçanın her birinden 1 çıkarın ve yeni bir en küçük parça olarak $\sigma$ ekleyin. Bu dönüşümün, işlemediği bazı $\lambda$ bölüntüleri dışında, parça sayısını bir değiştirdiğini ve kendisinin tersi olduğunu gösterin.
+2. $\lambda$, parçaları birbirinden farklı olan bir bölüntü olsun. $s$ onun en küçük parçası olsun ve $\sigma$, $\lambda_1, \dots, \lambda_r$ sayılarının $\lambda_1, \lambda_1 - 1, \dots, \lambda_1 - r + 1$ olduğu en büyük $r$ olsun. $s \le \sigma$ ise en küçük parçayı çıkarın ve en büyük $s$ parçanın her birine 1 ekleyin. $s > \sigma$ ise en büyük $\sigma$ parçanın her birinden 1 çıkarın ve yeni bir en küçük parça olarak $\sigma$ ekleyin. Bu dönüşümün, işlemediği bazı $\lambda$ bölüntüleri dışında, parça sayısını bir değiştirdiğini ve kendisinin tersi olduğunu gösterin.
 3. Dönüşümün yalnızca $n = \frac{j(3j - 1)}{2}$ ya da $n = \frac{j(3j + 1)}{2}$ iken ve $j$ parçalı tek bir bölüntü için işlemediğini gösterin. Teoremi çıkarın.
 4. Teoremi @eq:gf-euler-product ile çarparak @exr:gf-partitions-compute içindeki beşgen indirgeme bağıntısını ispatlayın.
 :::

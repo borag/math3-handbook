@@ -40,11 +40,11 @@ $$ \sum_{n \ge 0} p(n) \, x^n = \prod_{k \ge 1} \frac{1}{1 - x^k} = \frac{1}{(1 
 
 Aynı yöntem, parçalar üzerinde başka koşullar bulunan bölüntüleri de sayar. Parçalar pozitif tam sayılardan oluşan bir $S$ kümesinde olmak zorundaysa, yalnızca $k \in S$ için $\frac{1}{1 - x^k}$ çarpanlarını tutun. Her parça en çok bir kez kullanılabiliyorsa, bir $k$ parçası $m_k = 0$ ya da $1$ kez kullanılır. O zaman $k$ için çarpan $1 + x^k$ olur ve
 $$ \sum_{n \ge 0} q(n) \, x^n = \prod_{k \ge 1} (1 + x^k) , $$ {#eq:gf-distinct-product}
-burada $q(n)$, $n$'nin farklı parçalı bölüntülerini sayar. $\prod_{k=1}^{K} (1 + x^k)$ içindeki $x^n$ katsayısı da yine $K \ge n$ olduğunda değişmez.
+burada $q(n)$, $n$'nin parçaları birbirinden farklı olan bölüntülerini sayar. $\prod_{k=1}^{K} (1 + x^k)$ içindeki $x^n$ katsayısı da yine $K \ge n$ olduğunda değişmez.
 
 ## Tek parçalar ve farklı parçalar
 
-6'nın tek parçalı bölüntüleri, yani bütün parçaları tek sayı olan bölüntüleri $5 + 1$, $3 + 3$, $3 + 1 + 1 + 1$ ve $1 + 1 + 1 + 1 + 1 + 1$'dir. 6'nın farklı parçalı bölüntüleri, yani parçaları birbirinden farklı olan bölüntüleri $6$, $5 + 1$, $4 + 2$ ve $3 + 2 + 1$'dir. Her türden dört bölüntü var ve bu bir rastlantı değildir.
+6'nın bütün parçaları tek sayı olan bölüntüleri $5 + 1$, $3 + 3$, $3 + 1 + 1 + 1$ ve $1 + 1 + 1 + 1 + 1 + 1$'dir. 6'nın parçaları birbirinden farklı olan bölüntüleri $6$, $5 + 1$, $4 + 2$ ve $3 + 2 + 1$'dir. Her türden dört bölüntü var ve bu bir rastlantı değildir.
 
 ::: theorem thm:odd-equals-distinct (Tek parçalar ve farklı parçalar)
 Her $n \ge 0$ için, $n$'nin bütün parçaları tek sayı olan bölüntülerinin sayısı, $n$'nin parçaları birbirinden farklı olan bölüntülerinin sayısına eşittir.
@@ -55,19 +55,19 @@ Her $k \ge 1$ için $1 + x^k = \frac{1 - x^{2k}}{1 - x^k}$ olur, çünkü $(1 + 
 $$ \prod_{k=1}^{K} (1 + x^k) = \frac{(1 - x^2)(1 - x^4) \cdots (1 - x^{2K})}{(1 - x)(1 - x^2) \cdots (1 - x^K)} . $$
 Paydadaki $j$ çift olan her $1 - x^{j}$ çarpanı, payın $1 - x^{j}$ çarpanıyla sadeleşir, çünkü $j \le K \le 2K$. Geriye kalan şudur:
 $$ \prod_{k=1}^{K} (1 + x^k) = \prod_{\substack{j \le K \\ j \text{ tek}}} \frac{1}{1 - x^j} \cdot \prod_{K < 2k \le 2K} (1 - x^{2k}) . $$
-Son çarpım, 1 ile derecesi $K$'den büyük terimlerin toplamıdır. $n \le K$ için iki yandaki $x^n$ katsayılarını karşılaştırın: $n$'nin parçaları en çok $K$ olan farklı parçalı bölüntüleri, $n$'nin parçaları en çok $K$ olan tek parçalı bölüntüleri kadardır. $n \le K$ olduğundan, parçalar üzerindeki $K$ sınırı bir koşul değildir ve teorem çıkar.
+Son çarpım, 1 ile derecesi $K$'den büyük terimlerin toplamıdır. $n \le K$ için iki yandaki $x^n$ katsayılarını karşılaştırın: $n$'nin, parçaları birbirinden farklı ve en çok $K$ olan bölüntülerinin sayısı, bütün parçaları tek sayı ve en çok $K$ olan bölüntülerinin sayısına eşittir. $n \le K$ olduğundan, parçalar üzerindeki $K$ sınırı bir koşul değildir ve teorem çıkar.
 :::
 
 İspat, serilerle yapılan bir hesaptır ve bir türün bölüntüsünü öbür türün bölüntüsüne nasıl çevireceğimiz konusunda hiçbir ipucu vermez. J. W. L. Glaisher 1883'te böyle bir birebir eşleme buldu [@glaisher1883]. Eşleme iki olguyu kullanır. Her pozitif tam sayı, $m$ tek ve $j \ge 0$ olmak üzere tek bir yolla $m \cdot 2^j$ olarak yazılır; ayrıca tek bir yolla farklı 2 kuvvetlerinin toplamı olarak yazılır, bu da onun ikili gösterimidir.
 
 ::: proof (Glaisher'in ispatı)
-$\lambda$, $n$'nin tek parçalı bir bölüntüsü olsun ve $m$ tek parçası $r_m$ kez geçsin. $r_m$'yi ikili olarak, farklı $2^{j}$ kuvvetlerinin toplamı biçiminde yazın. $r_m$ tane $m$ parçasını, $r_m$ içindeki her $2^j$ kuvveti için bir tane olmak üzere $m \cdot 2^{j}$ parçalarıyla değiştirin. Parçaların toplamı değişmez, çünkü $\sum_j m 2^j = m r_m$. Yeni parçalar farklıdır: bunlardan ikisi $m$ ve $m'$ tek olmak üzere $m 2^j$ ve $m' 2^{j'}$ biçimindedir ve eşitlerse $m = m'$ ve $j = j'$ olur. Tersine, $\mu$, $n$'nin farklı parçalı bir bölüntüsü olsun. Her parçayı $m$ tek olmak üzere $m 2^j$ biçiminde yazın ve onu $2^j$ tane $m$ parçasıyla değiştirin. Bu, tek parçalı bir bölüntü verir. Her tek $m$ için, $\mu$'nün $m 2^j$ parçalarının $j$ değerleri farklıdır, bu yüzden bunlar $r_m = \sum 2^j$ tane $m$ parçası verir ve $r_m$'nin ikili gösterimi aynı parçaları geri verir. Yani iki fonksiyon birbirini geri alır ve ikisi de birebir örtendir.
+$\lambda$, $n$'nin bütün parçaları tek sayı olan bir bölüntüsü olsun ve $m$ tek sayısı parça olarak $r_m$ kez geçsin. $r_m$'yi ikili olarak, farklı $2^{j}$ kuvvetlerinin toplamı biçiminde yazın. $r_m$ tane $m$ parçasını, $r_m$ içindeki her $2^j$ kuvveti için bir tane olmak üzere $m \cdot 2^{j}$ parçalarıyla değiştirin. Parçaların toplamı değişmez, çünkü $\sum_j m 2^j = m r_m$. Yeni parçalar farklıdır: bunlardan ikisi $m$ ve $m'$ tek olmak üzere $m 2^j$ ve $m' 2^{j'}$ biçimindedir ve eşitlerse $m = m'$ ve $j = j'$ olur. Tersine, $\mu$, $n$'nin parçaları birbirinden farklı olan bir bölüntüsü olsun. Her parçayı $m$ tek olmak üzere $m 2^j$ biçiminde yazın ve onu $2^j$ tane $m$ parçasıyla değiştirin. Bu, bütün parçaları tek sayı olan bir bölüntü verir. Her tek $m$ sayısı için, $\mu$'nün $m 2^j$ parçalarının $j$ değerleri farklıdır, bu yüzden bunlar $r_m = \sum 2^j$ tane $m$ parçası verir ve $r_m$'nin ikili gösterimi aynı parçaları geri verir. Yani iki fonksiyon birbirini geri alır ve ikisi de birebir örtendir.
 :::
 
 @fig:gf-glaisher içindeki resim, eşlemeyi 15'in $5 + 3 + 3 + 1 + 1 + 1 + 1$ bölüntüsü üzerinde gösterir. 5 parçası bir kez geçer ve olduğu gibi kalır. 3 parçası $2 = 2^1$ kez geçer ve $3 \cdot 2 = 6$ olur. 1 parçası $4 = 2^2$ kez geçer ve $1 \cdot 4 = 4$ olur. Görüntü $6 + 5 + 4$'tür.
 
 ::: figure fig:gf-glaisher {fig=d1-odd-distinct width=0.9}
-Glaisher'in eşlemesi, 15'in tek parçalı $5 + 3 + 3 + 1 + 1 + 1 + 1$ bölüntüsü üzerinde. Eşit parçalar, büyüklükleri sayılarındaki 2 kuvvetleri olan gruplar hâlinde birleştirilir: iki 3 parçası bir 6 parçası, dört 1 parçası bir 4 parçası yapar. Görüntü olan $6 + 5 + 4$ bölüntüsünün parçaları farklıdır.
+Glaisher'in eşlemesi, 15'in bütün parçaları tek sayı olan $5 + 3 + 3 + 1 + 1 + 1 + 1$ bölüntüsü üzerinde. Eşit parçalar, büyüklükleri sayılarındaki 2 kuvvetleri olan gruplar hâlinde birleştirilir: iki 3 parçası bir 6 parçası, dört 1 parçası bir 4 parçası yapar. Görüntü olan $6 + 5 + 4$ bölüntüsünün parçaları farklıdır.
 :::
 
 ## Bölüntü sayılarını hesaplamak
