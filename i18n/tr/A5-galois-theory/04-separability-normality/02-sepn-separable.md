@@ -74,15 +74,15 @@ Solda: $\mathbb{C}$ içinde $x^5 - 2$ polinomunun beş kökü; karakteristik 0'd
 
 Örnekteki $\beta$ elemanı $K$ üzerinde $p$. dereceden cebirseldir ve ayrılabilir değildir. Dolayısıyla $K(\beta)/K$, ayrılabilir olmayan, derecesi $p$ olan bir genişlemedir. @thm:sepn-char-zero gereğince bu, $\mathbb{Q}$ üzerinde olamaz.
 
-## Kareden arınmış çarpanlara ayırma
+## Karesiz çarpanlara ayırma
 
 Türevle alınan en büyük ortak bölen, katlı kökleri bulmaktan fazlasını yapar. Tekrarlandığında $f$'nin çarpanlarını katlılıklarına göre ayırır. $\mathbb{Q}$ üzerinde şunu yazın:
 $$ f = c\,a_1a_2^2a_3^3\cdots a_k^k , $$
-Burada $a_i$ polinomları monik, kökleri farklı ve birbirleriyle ortak kökü olmayan polinomlardır. Bu, $f$'nin kareden arınmış çarpanlara ayrılmasıdır. Her $a_i$, $f$'nin katlılığı $i$ olan indirgenemez çarpanlarının çarpımıdır, ama onu çarpanlara ayırmadan buluruz.
+Burada $a_i$ polinomları monik, kökleri farklı ve birbirleriyle ortak kökü olmayan polinomlardır. Bu, $f$'nin karesiz çarpanlara ayrılmasıdır. Her $a_i$, $f$'nin katlılığı $i$ olan indirgenemez çarpanlarının çarpımıdır, ama onu çarpanlara ayırmadan buluruz.
 
 @thm:sepn-multiple-root teoreminin 4. maddesi gereğince $g = \gcd(f, f') = a_2a_3^2\cdots a_k^{k-1}$ olur. Bu yüzden $b = f/g$ polinomunda $f$'nin her kökü bir kez bulunur. Yun algoritması sonra $a_1$, $a_2$, ... polinomlarını birer birer ayırır.
 
-::: algorithm alg:sepn-squarefree (Kareden arınmış çarpanlara ayırma)
+::: algorithm alg:sepn-squarefree (Karesiz çarpanlara ayırma)
 1. $g \gets \gcd(f, f')$, $b \gets f/g$, $c \gets f'/g$, $d \gets c - b'$
 2. $\deg b > 0$ olduğu sürece:
 3. | $a \gets \gcd(b, d)$ olsun ve $a$'yı listeye ekleyin

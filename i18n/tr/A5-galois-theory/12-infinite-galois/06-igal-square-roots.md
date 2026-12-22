@@ -10,12 +10,12 @@ Son örnek, kapalı alt grupların tüm alt gruplardan ne kadar farklı olabilec
 
 ## İşaretler grubu
 
-$p_1 = 2, p_2 = 3, p_3 = 5, \dots$ asallar olsun, $L_n = \mathbb{Q}(\sqrt{p_1}, \dots, \sqrt{p_n})$ ve $L = \bigcup_n L_n$ olsun. Her $L_n$, ayrılabilir $(x^2 - p_1)\cdots(x^2 - p_n)$ polinomunun parçalanma cismidir, bu yüzden $L/\mathbb{Q}$ bir Galois genişlemesidir. Kareden arınmış $d = p_{i_1}\cdots p_{i_r}$ için $\sqrt d = \sqrt{p_{i_1}}\cdots\sqrt{p_{i_r}}$ yazarız.
+$p_1 = 2, p_2 = 3, p_3 = 5, \dots$ asallar olsun, $L_n = \mathbb{Q}(\sqrt{p_1}, \dots, \sqrt{p_n})$ ve $L = \bigcup_n L_n$ olsun. Her $L_n$, ayrılabilir $(x^2 - p_1)\cdots(x^2 - p_n)$ polinomunun parçalanma cismidir, bu yüzden $L/\mathbb{Q}$ bir Galois genişlemesidir. Karesiz $d = p_{i_1}\cdots p_{i_r}$ için $\sqrt d = \sqrt{p_{i_1}}\cdots\sqrt{p_{i_r}}$ yazarız.
 
 ::: proposition prop:igal-square-roots (Asalların karekökleri)
 1. $[L_n : \mathbb{Q}] = 2^n$ ve $\operatorname{Gal}(L_n/\mathbb{Q}) \cong (\mathbb{Z}/2)^n$. Bir otomorfizma, $\sqrt{p_i} \mapsto \varepsilon_i\sqrt{p_i}$ olacak biçimde $\varepsilon_i = \pm 1$ işaretleriyle verilir ve her işaret seçimi gerçekleşir.
 2. $\operatorname{Gal}(L/\mathbb{Q})$, terim terim çarpılan tüm $\varepsilon = (\varepsilon_1, \varepsilon_2, \dots)$ işaret dizilerinin grubudur. Bu grup sayılamazdır.
-3. $L$ cisminin ikinci dereceden alt cisimleri, kareden arınmış $d > 1$ için $\mathbb{Q}(\sqrt d)$ cisimleridir ve bunlar sayılabilir çoklukta bulunur. $\mathbb{Q}(\sqrt d)$ cismi, $\chi_d(\varepsilon) = \prod_{p_i \mid d} \varepsilon_i$ olmak üzere $H_d = \{\varepsilon : \chi_d(\varepsilon) = 1\}$ alt grubunun sabit cismidir.
+3. $L$ cisminin ikinci dereceden alt cisimleri, karesiz $d > 1$ için $\mathbb{Q}(\sqrt d)$ cisimleridir ve bunlar sayılabilir çoklukta bulunur. $\mathbb{Q}(\sqrt d)$ cismi, $\chi_d(\varepsilon) = \prod_{p_i \mid d} \varepsilon_i$ olmak üzere $H_d = \{\varepsilon : \chi_d(\varepsilon) = 1\}$ alt grubunun sabit cismidir.
 :::
 
 ::: proof

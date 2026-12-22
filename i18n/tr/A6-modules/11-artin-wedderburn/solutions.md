@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:artw-commutative
 1. $\mathbb{Q}$ üzerinde $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ ifadesi $\mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(i)$ verir. $\mathbb{C}$ üzerinde dört doğrusal çarpana ayrılır, bu da $\mathbb{C}^4$ verir.
 2. $x^2 + 1$ polinomu $\mathbb{F}_3$ üzerinde indirgenemez polinomdur, çünkü $-1$ mod $3$ için bir kare değildir, bu yüzden halka $\mathbb{F}_9$ cismidir. $\mathbb{F}_2$ üzerinde $x^2 + 1 = (x + 1)^2$, bu yüzden $x + 1$ sıfırdan farklı bir nilpotent elemandır ve halka yarı basit değildir.
-3. Ancak ve ancak $n$ kareden arınmış ise. O zaman $\mathbb{Z}/n$, $\mathbb{F}_p$ cisimlerinin çarpımıdır. $p^2 \mid n$ ise $n/p$ sıfırdan farklı bir nilpotent elemandır.
+3. Ancak ve ancak $n$ karesiz ise. O zaman $\mathbb{Z}/n$, $\mathbb{F}_p$ cisimlerinin çarpımıdır. $p^2 \mid n$ ise $n/p$ sıfırdan farklı bir nilpotent elemandır.
 :::
 
 ## Alıştırmalar

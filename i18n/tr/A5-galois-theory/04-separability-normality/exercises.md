@@ -39,7 +39,7 @@ $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ genişlemesinin $\mathbb{C}$ içindeki norm
 :::
 
 ::: exercise exr:sepn-squarefree-compute {level=2 compute=true}
-$\mathbb{Q}$ üzerinde $x^6 - 3x^5 + 6x^3 - 3x^2 - 3x + 2$ polinomunun ve $\mathbb{F}_3$ üzerinde $x^9 + x^6 + 2x^3 + 2$ polinomunun kareden arınmış çarpanlara ayrılışlarını bulmak için `examples/A5/separable` paketinin `SquareFree` ve `SquareFreeFp` fonksiyonlarını kullanın. Her cevabı çarpıp açarak kontrol edin.
+$\mathbb{Q}$ üzerinde $x^6 - 3x^5 + 6x^3 - 3x^2 - 3x + 2$ polinomunun ve $\mathbb{F}_3$ üzerinde $x^9 + x^6 + 2x^3 + 2$ polinomunun karesiz çarpanlara ayrılışlarını bulmak için `examples/A5/separable` paketinin `SquareFree` ve `SquareFreeFp` fonksiyonlarını kullanın. Her cevabı çarpıp açarak kontrol edin.
 :::
 
 ::: exercise exr:sepn-lean-separable {level=2 lean=true}

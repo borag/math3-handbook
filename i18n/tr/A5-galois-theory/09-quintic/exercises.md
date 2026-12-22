@@ -38,7 +38,7 @@ $f = x^5 - x - 1$ olsun.
 
 1. $f$ polinomunun tek bir gerçek kökü olduğunu gösterin.
 2. @thm:quin-example için verilen ispatın $f$ için neden bir transpozisyon vermediğini açıklayın.
-3. 2 modülünde $f = (x^2 + x + 1)(x^3 + x^2 + 1)$ olduğunu kontrol edin. $f$, 2 modülünde kareden arınmış olduğu için Dedekind teoremi (@thm:cgal-dedekind) bu durumda grupta devir tipi $(2, 3)$ olan bir eleman verir. Bunu ve $f$ polinomunun indirgenemez olduğunu varsayarak $f$ polinomunun grubunun $S_5$ olduğunu gösterin.
+3. 2 modülünde $f = (x^2 + x + 1)(x^3 + x^2 + 1)$ olduğunu kontrol edin. $f$, 2 modülünde karesiz olduğu için Dedekind teoremi (@thm:cgal-dedekind) bu durumda grupta devir tipi $(2, 3)$ olan bir eleman verir. Bunu ve $f$ polinomunun indirgenemez olduğunu varsayarak $f$ polinomunun grubunun $S_5$ olduğunu gösterin.
 :::
 
 ::: exercise exr:quin-x5-2-two-roots {level=2}

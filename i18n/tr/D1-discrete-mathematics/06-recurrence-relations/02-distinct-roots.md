@@ -101,7 +101,7 @@ Kökler birim çember üzerindedir ve $\omega^3 = -1$, dolayısıyla $\omega^6 =
 Üç kuralın köklerini @fig:rec-roots içindeki resim gösterir. Fibonacci kuralının kökleri gerçek ve farklıdır; onları Kısım 5'te inceliyoruz. Ortadaki kuralın iki katlı bir kökü vardır ve @thm:distinct-roots-solution ona uygulanmaz. Bu durumu bir sonraki kısım ele alır.
 
 ::: figure fig:rec-roots {fig=d1-characteristic-roots width=0.9}
-Üç karakteristik polinomun kökleri, düzlemin noktaları olarak. Solda: Kısım 5'teki gibi, Fibonacci kuralı için $\phi$ ve $\psi$. Ortada: $x^2 - 4x + 4$ polinomunun halkayla çizilen iki katlı kökü 2. Sağda: @ex:rec-complex-roots örneğindeki kural için $x^2 - x + 1$ polinomunun birim çember üzerindeki $\omega$ ve $\bar\omega$ kökleri.
+Üç karakteristik polinomun kökleri, düzlemin noktaları olarak. Solda: Kısım 5'teki gibi, Fibonacci kuralı için $\phi$ ve $\psi$. Ortada: $x^2 - 4x + 4$ polinomunun halkayla çizilen çift katlı kökü 2. Sağda: @ex:rec-complex-roots örneğindeki kural için $x^2 - x + 1$ polinomunun birim çember üzerindeki $\omega$ ve $\bar\omega$ kökleri.
 :::
 
 ::: check chk:rec-distinct

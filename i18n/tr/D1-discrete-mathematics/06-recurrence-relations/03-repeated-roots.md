@@ -26,7 +26,7 @@ $$ a_n = q_1(n) r_1^n + q_2(n) r_2^n + \dots + q_s(n) r_s^n \qquad \text{şu de�
 
 Bütün kökler basitse her $q_j$ bir sabittir ve teoremden @thm:distinct-roots-solution elde edilir. $a_n = 4a_{n-1} - 4a_{n-2}$ kuralı için teorem, elle bulduğumuz $(b_1 + b_2 n) 2^n$ çözümlerini verir. $q_j$ polinomlarının, her başlangıç değeri için bir tane olmak üzere toplam $m_1 + \dots + m_s = k$ katsayısı vardır.
 
-::: example ex:rec-double-root (İki katlı kök)
+::: example ex:rec-double-root (Çift katlı kök)
 $a_0 = 2$ ve $a_1 = 3$ olmak üzere $a_n = 6a_{n-1} - 9a_{n-2}$ bağıntısını çözün. Karakteristik polinom $x^2 - 6x + 9 = (x - 3)^2$ olur. Böylece $a_n = (b_1 + b_2 n) 3^n$ olur ve başlangıç değerleri $b_1 = 2$ ile $3(b_1 + b_2) = 3$ verir, yani $b_2 = -1$ ve $a_n = (2 - n) 3^n$ olur. Kontrol: kural $a_2 = 18 - 18 = 0$ verir, formül de öyle.
 :::
 
@@ -37,7 +37,7 @@ $a_n = 3a_{n-1} - 3a_{n-2} + a_{n-3}$ kuralının karakteristik polinomu $x^3 - 
 Basit ve katlı köklü çözümleri @fig:rec-growth içindeki resim karşılaştırır. Bir $r > 1$ kökü üstel büyüme verir ve büyük olan kök kazanır. Katlı 1 kökü ise bir polinom verir; polinom, $r > 1$ olan her $r^n$ kuvvetinden daha yavaş büyür.
 
 ::: figure fig:rec-growth {fig=d1-recurrence-growth width=0.85}
-2'nin kuvvetleri ölçeğinde doğrusal indirgeme bağıntılarının dört çözümü: $2^n$ (kök 2), $F_{n+1}$ (kökler $\phi$ ve $\psi$), $(n + 1)^2$ (üç katlı kök 1) ve $n + 1$ (iki katlı kök 1). Bu ölçekte bir $r^n$ geometrik dizisi eğimi $\log_2 r$ olan bir doğrudur, bir polinom ise aşağı doğru bükülür.
+2'nin kuvvetleri ölçeğinde doğrusal indirgeme bağıntılarının dört çözümü: $2^n$ (kök 2), $F_{n+1}$ (kökler $\phi$ ve $\psi$), $(n + 1)^2$ (üç katlı kök 1) ve $n + 1$ (çift katlı kök 1). Bu ölçekte bir $r^n$ geometrik dizisi eğimi $\log_2 r$ olan bir doğrudur, bir polinom ise aşağı doğru bükülür.
 :::
 
 ## İspat

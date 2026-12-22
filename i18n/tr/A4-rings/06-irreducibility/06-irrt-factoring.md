@@ -15,15 +15,15 @@ $$ x^5 + x + 1 = (x^2 + x + 1)(x^3 + x^2 + 1) \quad \text{şu cisim üzerinde: }
 
 Maliyet $p^{n/2}$ gibi büyür. Bu, büyük $p$ ya da $n$ için çok yavaştır. @prop:irrt-frobenius-product sonucundan üç daha iyi adım çıkar.
 
-1. *Tekrarlanan çarpanlar.* @lem:irrt-squarefree gereğince $f$'nin bir kare çarpanı $\gcd(f, Df)$'yi böler. Yani $Df = 0$ olmadıkça, sabit olmayan bir $\gcd(f, Df)$, $f$'nin öz çarpanıdır. $Df = 0$ durumunda $f$ içinde yalnızca $x^{pk}$ kuvvetleri bulunur ve Frobenius dönüşümü sayesinde bir $h$ için $f = h^p$ olur. Her iki durumda da problem, kareden arınmış bir polinoma indirgenir.
-2. *Farklı dereceler.* Kareden arınmış bir $f$ için, $f$ ile $x^{p^d} - x$ polinomunun en büyük ortak böleni, $f$'nin derecesi $d$'yi bölen indirgenemez çarpanlarının çarpımıdır. $d = 1, 2, 3, \dots$ değerlerini sırayla alıp bulunan çarpanları bölerek çıkarmak, çarpanları dereceye göre ayırır. $x^{p^d}$ kuvveti, ardışık kare alma ile $f$ modülünde hesaplanır, bu yüzden katsayıları hiç büyümez.
+1. *Tekrarlanan çarpanlar.* @lem:irrt-squarefree gereğince $f$'nin bir kare çarpanı $\gcd(f, Df)$'yi böler. Yani $Df = 0$ olmadıkça, sabit olmayan bir $\gcd(f, Df)$, $f$'nin öz çarpanıdır. $Df = 0$ durumunda $f$ içinde yalnızca $x^{pk}$ kuvvetleri bulunur ve Frobenius dönüşümü sayesinde bir $h$ için $f = h^p$ olur. Her iki durumda da problem, karesiz bir polinoma indirgenir.
+2. *Farklı dereceler.* Karesiz bir $f$ için, $f$ ile $x^{p^d} - x$ polinomunun en büyük ortak böleni, $f$'nin derecesi $d$'yi bölen indirgenemez çarpanlarının çarpımıdır. $d = 1, 2, 3, \dots$ değerlerini sırayla alıp bulunan çarpanları bölerek çıkarmak, çarpanları dereceye göre ayırır. $x^{p^d}$ kuvveti, ardışık kare alma ile $f$ modülünde hesaplanır, bu yüzden katsayıları hiç büyümez.
 3. *Eşit dereceler.* Aynı dereceden birkaç indirgenemez çarpanın çarpımı bir adım daha ister, örneğin aşağıdaki Berlekamp yöntemi.
 
 İkinci adım, `fpoly` paketinin `IsIrreducible` fonksiyonunun kullandığı Ben-Or testini verir. $\mathbb{F}_p$ üzerinde $n$ dereceli bir $f$ polinomu, ancak ve ancak $d = 1, \dots, \lfloor n/2 \rfloor$ için $\gcd(f, x^{p^d} - x) = 1$ ise indirgenemezdir. Gerçekten de indirgenebilir bir $f$'nin, derecesi $d \leq n/2$ olan bir indirgenemez çarpanı vardır ve bu çarpan $x^{p^d} - x$ polinomunu böler. Tersine, $x^{p^d} - x$ polinomunun indirgenemez çarpanlarının derecesi en çok $d < n$ olur, bu yüzden $n$ dereceli indirgenemez bir $f$'yi bölmezler.
 
 ## Berlekamp yöntemi
 
-Berlekamp 1967'de, doğrusal cebirin kareden arınmış bir polinomu ayırabileceğini buldu [@berlekamp1967]. $f$, $n$ dereceli, monik ve kareden arınmış olsun ve $g_1, \dots, g_r$ olmak üzere $r$ indirgenemez çarpanı bulunsun. $A = \mathbb{F}_p[x]/(f)$ olsun. Bu, $1, x, \dots, x^{n-1}$ tabanına sahip, $\mathbb{F}_p$ üzerinde bir vektör uzayıdır. $A$'nın $\beta \mapsto \beta^p$ Frobenius dönüşümü toplamsaldır ve $\mathbb{F}_p$'nin elemanlarını sabit bırakır, bu yüzden bir doğrusal dönüşümdür; bu dönüşüme $Q$ diyelim. $B$, $Q - I$ dönüşümünün çekirdeği, yani $\beta^p = \beta$ olan $\beta$'ların kümesi olsun.
+Berlekamp 1967'de, doğrusal cebirin karesiz bir polinomu ayırabileceğini buldu [@berlekamp1967]. $f$, $n$ dereceli, monik ve karesiz olsun ve $g_1, \dots, g_r$ olmak üzere $r$ indirgenemez çarpanı bulunsun. $A = \mathbb{F}_p[x]/(f)$ olsun. Bu, $1, x, \dots, x^{n-1}$ tabanına sahip, $\mathbb{F}_p$ üzerinde bir vektör uzayıdır. $A$'nın $\beta \mapsto \beta^p$ Frobenius dönüşümü toplamsaldır ve $\mathbb{F}_p$'nin elemanlarını sabit bırakır, bu yüzden bir doğrusal dönüşümdür; bu dönüşüme $Q$ diyelim. $B$, $Q - I$ dönüşümünün çekirdeği, yani $\beta^p = \beta$ olan $\beta$'ların kümesi olsun.
 
 Bölüm 7'deki Çin kalan teoremi, $A$'nın $K_i = \mathbb{F}_p[x]/(g_i)$ cisimlerinin çarpımına izomorf olduğunu gösterir. Bir $K_i$ cisminde $\beta^p = \beta$ denkleminin çözümleri $x^p - x$ polinomunun kökleridir. Fermat'nın küçük teoremi gereğince bunlar $\mathbb{F}_p$'nin $p$ elemanıdır ve @thm:pring-roots gereğince başka çözüm yoktur. Böylece $B$, her $c_i$ değeri $\mathbb{F}_p$ içinde olan $(c_1, \dots, c_r)$ demetlerine karşılık gelir ve şu eşitlik çıkar:
 $$ \dim B = r , $$
@@ -64,8 +64,8 @@ $f = x^6 + x^5 - 3x^4 + x^3 + x^2 - 9x + 3 = (x^3 - 3x + 1)(x^3 + x^2 + 3)$ içi
 
 Sınırın içindeki bütün tam sayı polinomlarını taramak hâlâ çok yavaştır. 1969'da Zassenhaus, sistemlerin bugün kullandığı planı verdi [@zassenhaus1969]:
 
-1. $f$'yi ilkel ve kareden arınmış yapın;
-2. baş katsayıyı bölmeyen ve $\overline{f}$'yi kareden arınmış yapan bir $p$ asalı seçin ve $\overline{f}$'yi $\mathbb{F}_p$ üzerinde çarpanlarına ayırın;
+1. $f$'yi ilkel ve karesiz yapın;
+2. baş katsayıyı bölmeyen ve $\overline{f}$'yi karesiz yapan bir $p$ asalı seçin ve $\overline{f}$'yi $\mathbb{F}_p$ üzerinde çarpanlarına ayırın;
 3. $p$ modülündeki çarpanları, $p^k$ sayısı @prop:irrt-factor-bound sınırının iki katından büyük olacak şekilde $p^k$ modülündeki çarpanlara yükseltin; bu adım Hensel lemmasıdır ve Newton yönteminin bir biçimidir;
 4. yükseltilmiş çarpanların her kümesi için çarpanları çarpın, katsayıları $-p^k/2$ ile $p^k/2$ arasında olacak şekilde $p^k$ modülünde alın ve çarpımın $\mathbb{Z}$ üzerinde $f$'nin bir çarpanı olup olmadığını bölmeyle test edin.
 

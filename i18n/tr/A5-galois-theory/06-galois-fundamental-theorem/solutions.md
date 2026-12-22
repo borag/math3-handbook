@@ -90,7 +90,7 @@ $$ x^3 + x^2 - 2x - 1 . $$
 
 $G$'yi $\mathbb{F}_2^3$ vektör uzayı olarak yazın. İndeksi 2 olan bir alt grup, örten bir $G \to \mathbb{Z}/2$ homomorfizmasının çekirdeğidir ve bunlar $\mathbb{F}_2^3$ üzerindeki 7 sıfırdan farklı doğrusal formdur. Demek ki indeksi 2 olan 7 alt grup vardır ve $L$'nin 7 kuadratik alt cismi vardır. $d = 2, 3, 5, 6, 10, 15, 30$ için $\sqrt d$ sayıları $\sqrt 2$, $\sqrt 3$, $\sqrt 5$'in çarpımlarıdır, bu yüzden $L$ içindedir. Bu $d$ sayılarından hiçbir ikisinin oranı bir kare değildir, dolayısıyla yedi $\mathbb{Q}(\sqrt d)$ cismi birbirinden farklıdır ve kuadratik alt cisimlerin hepsi bunlardır.
 
-`TestExerciseThreeQuadratics` testi `Correspondence` fonksiyonuna $\pm\sqrt 2, \pm\sqrt 3, \pm\sqrt 5$ köklerini ve üç işaret değişimini verir. 16 alt grup bulur: mertebesi 1 olan 1, mertebesi 2 olan 7, mertebesi 4 olan 7 ve mertebesi 8 olan 1. Mertebesi 4 olan 7 alt grup için minimal polinomları $x^2 + bx + c$ olan üreteçler bulur. $b^2 - 4c$ sayılarının kareden arınmış kısımları tam olarak 2, 3, 5, 6, 10, 15 ve 30'dur.
+`TestExerciseThreeQuadratics` testi `Correspondence` fonksiyonuna $\pm\sqrt 2, \pm\sqrt 3, \pm\sqrt 5$ köklerini ve üç işaret değişimini verir. 16 alt grup bulur: mertebesi 1 olan 1, mertebesi 2 olan 7, mertebesi 4 olan 7 ve mertebesi 8 olan 1. Mertebesi 4 olan 7 alt grup için minimal polinomları $x^2 + bx + c$ olan üreteçler bulur. $b^2 - 4c$ sayılarının karesiz kısımları tam olarak 2, 3, 5, 6, 10, 15 ve 30'dur.
 :::
 
 ::: solution exr:ftgt-zeta8
