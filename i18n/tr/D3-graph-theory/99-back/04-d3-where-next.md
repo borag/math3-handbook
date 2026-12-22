@@ -30,4 +30,4 @@ Kőnig, Menger ve Tutte teoremleri, kılık değiştirmiş doğrusal programlama
 
 ## Daha sonra
 
-Bölüm 10 ve 11'deki spektral yöntemler D22 Spektral Çizge Teorisi ve Genişleticiler ile sürer. Çizgeler üzerindeki rastgele yürüyüşler P14 Karışma Süreleri'ne götürür. @sec:kur-heawood kısmındaki yüzeyler G5 Cebirsel Topoloji'nin konusudur.
+Bölüm 10 ve 11'deki spektral yöntemler D22 Spektral Çizge Teorisi ve Genişleticiler ile sürer. Çizgeler üzerindeki rastgele yürüyüşler P14 Karışma Zamanları'na götürür. @sec:kur-heawood kısmındaki yüzeyler G5 Cebirsel Topoloji'nin konusudur.
