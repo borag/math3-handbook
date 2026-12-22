@@ -18,7 +18,7 @@ Kovaryant türev ve paralel taşıma çok daha sonra geldi. Christoffel'in 1869 
 
 ## Buradan nereye
 
-Bölüm 9, jeodezik eğriliği kapalı bir eğri boyunca ve $K$'yi eğrinin içindeki bölge üzerinde integre eder. Ortaya çıkan yerel Gauss-Bonnet teoremi, paralel taşımanın bir vektörü döndürdüğü açıyı açıklar (@exr:geo-holonomy). Bölüm 10 teoremi global yapar ve Bölüm 12, Minding teoremini @thm:geo-jacobi-polar ile ispatlar. G8'de kovaryant türev, bir Riemann manifoldunun Levi-Civita koneksiyonu olur ve üstel dönüşüm, Gauss lemması ve Jacobi denklemi her boyutta geçerlidir. Orada Hopf-Rinow teoremi, tam manifoldlarda en kısa jeodezikleri verir. Enerjinin birinci varyasyonu, varyasyon hesabının başlangıcıdır ve bir yüzeyin jeodezikleri, serbest bir parçacığın o yüzeydeki yollarıdır.
+Bölüm 9, jeodezik eğriliği kapalı bir eğri boyunca ve $K$'yi eğrinin içindeki bölge üzerinde integre eder. Ortaya çıkan yerel Gauss-Bonnet teoremi, paralel taşımanın bir vektörü döndürdüğü açıyı açıklar (@exr:geo-holonomy). Bölüm 10 teoremi global yapar ve Bölüm 12, Minding teoremini @thm:geo-jacobi-polar ile ispatlar. G8'de kovaryant türev, bir Riemann manifoldunun Levi-Civita koneksiyonu olur ve üstel dönüşüm, Gauss lemması ve Jacobi denklemi her boyutta geçerlidir. Orada Hopf-Rinow teoremi, tam manifoldlarda en kısa jeodezikleri verir. Enerjinin birinci varyasyonu, varyasyonlar hesabının başlangıcıdır ve bir yüzeyin jeodezikleri, serbest bir parçacığın o yüzeydeki yollarıdır.
 
 ## Başka kitaplar
 

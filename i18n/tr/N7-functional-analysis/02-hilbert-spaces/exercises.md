@@ -98,7 +98,7 @@ $-u'' + u = 1$, $u(0) = u(1) = 0$ problemini $n = 2$ ile @alg:hilb-galerkin kull
 $0 < a < 1$ ve $L^2[0, 1]$ içinde $f = \mathbf{1}_{[0, a)}$ olsun.
 
 1. $P_{V_n}$, @prop:hilb-haar-complete önermesindeki gibi olmak üzere $\lVert f - P_{V_n} f \rVert^2 \le 2^{-n}/4$ olduğunu gösterin.
-2. $f$'nin sıfırdan farklı Haar katsayılarının sayısının ancak ve ancak $a$ bir $m/2^n$ ikili kesri ise sonlu olduğunu gösterin. $a = \frac13$ için $j$ düzeyindeki katsayıları bulun.
+2. $f$'nin sıfırdan farklı Haar katsayılarının sayısının ancak ve ancak $a$ bir $m/2^n$ dyadik sayısı ise sonlu olduğunu gösterin. $a = \frac13$ için $j$ düzeyindeki katsayıları bulun.
 :::
 
 ::: exercise exr:hilb-hilbert-forms {level=4 source=hilbert1906}

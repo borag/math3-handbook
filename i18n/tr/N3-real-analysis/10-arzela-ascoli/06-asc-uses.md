@@ -58,7 +58,7 @@ $L$ sınırı cevabı pek kısıtlamaz. Sonlu $\ell$ uzunluklu bir eğri, parame
 $K$, orijin merkezli $\tfrac12$ yarıçaplı açık daire çıkarılmış $[-1, 1]^2$ karesi olsun ve $p = (-1, -1)$, $q = (1, 1)$ olsun. $p$'den $q$'ya giden doğru parçası dairenin içinden geçer, bu yüzden $K$ içinde değildir. @thm:asc-shortest-curve gereğince uzunluğu en küçük olan bir eğri vardır. En kısa eğrinin önce çembere teğet bir doğru parçası boyunca, sonra çemberin bir yayı boyunca, sonra ikinci bir teğet doğru parçası boyunca gittiği gösterilebilir. Dairenin iki yanında birer tane olmak üzere böyle iki eğri vardır ve $(x, y) \mapsto (y, x)$ yansıması bunları birbirine dönüştürür. Yani uzunluğu en küçük olan eğri tek olmak zorunda değildir.
 :::
 
-İspat, en kısa eğrinin nasıl bulunacağını söylemez. Yalnızca minimize eden bir dizinin yakınsak bir alt dizisi olduğunu gösterir. Bu, varyasyon hesabının [doğrudan yöntem]{.idx}idir: kompaktlık Arzelà-Ascoli'den gelir, bir de minimize edilecek niceliğin alttan yarı sürekliliği gerekir.
+İspat, en kısa eğrinin nasıl bulunacağını söylemez. Yalnızca minimize eden bir dizinin yakınsak bir alt dizisi olduğunu gösterir. Bu, varyasyonlar hesabının [doğrudan yöntem]{.idx}idir: kompaktlık Arzelà-Ascoli'den gelir, bir de minimize edilecek niceliğin alttan yarı sürekliliği gerekir.
 
 ## Normal aileler
 

@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/N7-functional-analysis/99-back/02-n7-where-next.md
-source_hash: "2743e75d"
+source_hash: "2c49490d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Bu kitaptaki birçok ispat bir limitin var olduğunu söyler ve bir yakınsama h
 
 ## Bu kitabın yanında
 
-Kapanışın dışındaki üç kitap, Bağlantı kısımlarında bu kitapla buluşur. N4 Adi Diferansiyel Denklemler, Kısım 10.8'in spektral teoremin altına yerleştirdiği Sturm-Liouville problemlerini çözer. N5 Karmaşık Analiz, Kısım 8.7'deki Hardy uzayını ve Kısım 12.8'deki holomorf fonksiyonları verir. C4 Optimizasyon, Kısım 4.8'in bağlandığı dışbükey kümelerin ayrılmasını kullanır.
+Kapanışın dışındaki üç kitap, Bağlantı kısımlarında bu kitapla buluşur. N4 Adi Diferansiyel Denklemler, Kısım 10.8'in spektral teoremin altına yerleştirdiği Sturm-Liouville problemlerini çözer. N5 Karmaşık Analiz, Kısım 8.7'deki Hardy uzayını, Kısım 11.7'deki asal sayı teoremini ve Kısım 12.8'deki holomorf fonksiyonları verir. C4 Optimizasyon, Kısım 4.8'in bağlandığı dışbükey kümelerin ayrılmasını kullanır.
 
 ## Kitaplar
 

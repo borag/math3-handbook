@@ -48,7 +48,7 @@ Düzeyler sırayla, bir düzeyin içinde de konumlar sırayla gelir. @fig:bsp-fa
 Faber-Schauder sisteminin $0$, $1$ ve $2$ düzeylerindeki şapkaları: $[0, 1]$ üzerinde bir şapka, yarılar üzerinde iki şapka ve dörtte birlik aralıklar üzerinde dört şapka. Her şapkanın yüksekliği, aralığının orta noktasında $1$'dir.
 :::
 
-$f \in C[0, 1]$ fonksiyonunun katsayıları, onun $m/2^n$ ikili noktalarındaki değerlerinden gelir. $L_n f$, $m = 0, \dots, 2^n$ için $(m/2^n, f(m/2^n))$ noktalarından geçen kırık doğru, yani $f$'nin $n$ düzeyindeki interpolantı olsun. O zaman $L_0 f = f(0) + (f(1) - f(0)) x$ olur. $L_{j+1} f - L_j f$ farkı, $m/2^j$ noktalarında sıfır olan bir kırık doğrudur, dolayısıyla $j$ düzeyindeki şapkaların toplamıdır. Bir şapkanın orta noktasındaki değeri şu katsayıyı verir:
+$f \in C[0, 1]$ fonksiyonunun katsayıları, onun $m/2^n$ dyadik noktalarındaki değerlerinden gelir. $L_n f$, $m = 0, \dots, 2^n$ için $(m/2^n, f(m/2^n))$ noktalarından geçen kırık doğru, yani $f$'nin $n$ düzeyindeki interpolantı olsun. O zaman $L_0 f = f(0) + (f(1) - f(0)) x$ olur. $L_{j+1} f - L_j f$ farkı, $m/2^j$ noktalarında sıfır olan bir kırık doğrudur, dolayısıyla $j$ düzeyindeki şapkaların toplamıdır. Bir şapkanın orta noktasındaki değeri şu katsayıyı verir:
 $$ a_{j,k} = f\big((2k + 1) 2^{-j-1}\big) - \tfrac12 \big( f(k 2^{-j}) + f((k + 1) 2^{-j}) \big) , $$
 ve $L_n f = f(0) + (f(1) - f(0)) x + \sum_{j < n} \sum_k a_{j,k} h_{j,k}$ olur.
 
@@ -57,7 +57,7 @@ $f(x) = x^2$ ve $r - l = 2^{-j}$ olan $[l, r]$ üzerindeki bir şapka için kats
 :::
 
 ::: figure fig:bsp-interpolants {fig=n7-bsp-interpolants width=0.95}
-Solda: $f(x) = x^2$ ve ikili noktalarda $f$ ile çakışan $L_1 f$ ve $L_2 f$ kırık doğruları. Sağda: $n = 1, \dots, 4$ için $L_n f - f$ farkları. Her eğrinin kemer sayısı bir önceki satırdakinin iki katı, kemer yüksekliği ise dörtte biridir: $\frac1{16}$, $\frac1{64}$, $\frac1{256}$ ve $\frac1{1024}$.
+Solda: $f(x) = x^2$ ve dyadik noktalarda $f$ ile çakışan $L_1 f$ ve $L_2 f$ kırık doğruları. Sağda: $n = 1, \dots, 4$ için $L_n f - f$ farkları. Her eğrinin kemer sayısı bir önceki satırdakinin iki katı, kemer yüksekliği ise dörtte biridir: $\frac1{16}$, $\frac1{64}$, $\frac1{256}$ ve $\frac1{1024}$.
 :::
 
 ::: theorem thm:bsp-faber-schauder (Faber-Schauder tabanı)
@@ -65,7 +65,7 @@ Faber-Schauder sistemi $C[0, 1]$ uzayının bir Schauder tabanıdır. $f$'nin ka
 :::
 
 ::: proof
-1. $f$'nin serisinin, en az bir şapka içeren bir kısmi toplamı, bir $h_{n,k}$ şapkasından sonra durur. Bu toplam, $L_n f$ ile katsayılarıyla birlikte $h_{n,0}, \dots, h_{n,k}$ şapkalarının toplamıdır. Dolayısıyla $f$'nin, $[0, (k + 1) 2^{-n}]$ içindeki $m 2^{-n-1}$ ikili noktalarındaki ve $[0, 1]$'in geri kalanındaki $m 2^{-n}$ ikili noktalarındaki değerlerinden geçen kırık doğrudur. Komşu noktalar birbirinden en çok $2^{-n}$ uzaktadır.
+1. $f$'nin serisinin, en az bir şapka içeren bir kısmi toplamı, bir $h_{n,k}$ şapkasından sonra durur. Bu toplam, $L_n f$ ile katsayılarıyla birlikte $h_{n,0}, \dots, h_{n,k}$ şapkalarının toplamıdır. Dolayısıyla $f$'nin, $[0, (k + 1) 2^{-n}]$ içindeki $m 2^{-n-1}$ dyadik noktalarındaki ve $[0, 1]$'in geri kalanındaki $m 2^{-n}$ dyadik noktalarındaki değerlerinden geçen kırık doğrudur. Komşu noktalar birbirinden en çok $2^{-n}$ uzaktadır.
 2. $g$, düğümleri birbirinden en çok $\eta$ uzak olan ve $f$'nin noktalarından geçen bir kırık doğru olsun. Bir $[u, v]$ parçasında $g(x)$ değeri $f(u)$ ile $f(v)$ arasındadır, dolayısıyla $|g(x) - f(x)| \le \max(|f(u) - f(x)|, |f(v) - f(x)|)$ olur. Düzgün süreklilik gereğince bu, $x$'e göre düzgün olarak $\eta$ ile birlikte $0$'a yakınsar. 1. adımla birlikte kısmi toplamlar $C[0, 1]$ içinde $f$'ye yakınsar.
 3. Teklik için, sistemin sırasıyla yazılmış $b_0 + b_1 x + \sum b_{j,k} h_{j,k}$ serisi $0$'a düzgün yakınsasın. Bütün şapkalar $0$ ve $1$'de sıfırdır, dolayısıyla $b_0 = 0$ ve $b_0 + b_1 = 0$ olur. $h_{j,k}$'nin $t = (2k + 1) 2^{-j-1}$ orta noktasında sonraki her şapka sıfırdır. $k' > k$ için $h_{j,k'}$ şapkası $[k' 2^{-j}, (k' + 1) 2^{-j}]$ dışında $0$'dır ve bu aralık $t$'yi içermez. $j' > j$ düzeyindeki bir şapka $t$'de $0$'dır, çünkü $t$, $2^{-j'}$'nin bir katıdır. Böylece serinin $t$'deki değeri, $b_{j,k}$ ile önceki terimlerin toplamıdır. Sıra boyunca tümevarımla her katsayının $0$ olduğu çıkar. Bunu $f$'nin iki açılımının farkına uygulayın.
 :::
