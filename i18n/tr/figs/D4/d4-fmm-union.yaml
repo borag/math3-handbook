@@ -1,0 +1,4 @@
+# The labels of figs/D4/d4-fmm-union.py in Turkish.
+'(a)~$k = 2$: below 1 from $n = 21$': '(a)~$k = 2$: $n \ge 21$ için $< 1$'
+'(b)~$k = 3$: below 1 from $n = 91$': '(b)~$k = 3$: $n \ge 91$ için $< 1$'
+'(c)~$k = 4$: below 1 from $n = 311$': '(c)~$k = 4$: $n \ge 311$ için $< 1$'
