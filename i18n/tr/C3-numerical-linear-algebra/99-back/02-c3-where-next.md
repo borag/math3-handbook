@@ -22,7 +22,7 @@ Bir filtre, yapısı olan bir matristir: bir Toeplitz matrisi ya da hızlı Four
 
 ## C26 Rastgele Sayısal Doğrusal Cebir
 
-Bölüm 5, A2, Kısım 14.5'teki rastgele tekil değer ayrışımını ifade eder ve Bölüm 10, bir blok yöntemin kullandığı Krylov alt uzaylarını kurar. C26, büyük bir matrisin rastgele bir eskizinin neden ihtiyaç duyduğumuz bilgiyi koruduğunu ispatlar. Rastgele görüntü kümesi bulucu için Halko, Martinsson ve Tropp'un sınırını ispatlar, en küçük kareler problemlerini QR'den daha hızlı çözmek için alt uzay gömmelerini kullanır ve Laplasyen sistemleri için hızlı çözücüleri verir. Bir araştırma cildidir ve bu kitabın yanında P8 Yüksek Boyutlu Olasılık da gerekir.
+Bölüm 5, A2, Kısım 14.5'teki rastgele tekil değer ayrışımını ifade eder ve Bölüm 10, bir blok yöntemin kullandığı Krylov alt uzaylarını kurar. C26, büyük bir matrisin rastgele bir taslağının neden ihtiyaç duyduğumuz bilgiyi koruduğunu ispatlar. Rastgele görüntü kümesi bulucu için Halko, Martinsson ve Tropp'un sınırını ispatlar, en küçük kareler problemlerini QR'den daha hızlı çözmek için alt uzay gömmelerini kullanır ve Laplasyen sistemleri için hızlı çözücüleri verir. Bir araştırma cildidir ve bu kitabın yanında P8 Yüksek Boyutlu Olasılık da gerekir.
 
 ## Bu kitabın yanında
 
