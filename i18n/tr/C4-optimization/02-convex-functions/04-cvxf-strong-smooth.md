@@ -1,7 +1,7 @@
 ---
 title: Kuvvetli dışbükeylik ve L-pürüzsüzlük
 source: content/C4-optimization/02-convex-functions/04-cvxf-strong-smooth.md
-source_hash: "b4c4abd4"
+source_hash: "6ac24374"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ f(y) - f(x) - \langle \nabla f(x), y - x \rangle = \int_0^1 \langle \nabla f(
 Cauchy-Schwarz eşitsizliği ve Lipschitz koşulu gereğince integralin içindeki ifade en çok $L t \lVert y - x \rVert^2$'dir ve $\int_0^1 L t \, dt = \frac{L}{2}$'dir.
 :::
 
-Bu sonuca **iniş lemması** (descent lemma) denir ve dışbükeylik gerektirmez. @fig:cvxf-strong-smooth içindeki resim iki sınırı birlikte gösterir: $\mu$-kuvvetli dışbükey ve L-pürüzsüz bir fonksiyonun grafiği, her $x$ noktasında, ona $x$'te değen ve eğrilikleri $\mu$ ile $L$ olan iki parabolün arasında kalır.
+Bu sonuca **iniş lemması** (descent lemma) denir ve dışbükeylik gerektirmez. @fig:cvxf-strong-smooth içindeki resim iki sınırı birlikte gösterir. $\mu$-kuvvetli dışbükey ve L-pürüzsüz bir fonksiyonun grafiği, her $x$ noktasında, ona $x$'te değen ve eğrilikleri $\mu$ ile $L$ olan iki parabolün arasında kalır.
 
 ::: figure fig:cvxf-strong-smooth {fig=c4-cvxf-strong-smooth width=0.8}
 $f(x) = \log(1 + e^x) + \frac{1}{10} x^2$ fonksiyonu $\mu = 0.2$ ile kuvvetli dışbükey ve $L = 0.45$ ile L-pürüzsüzdür. $x = 1$ noktasında grafiği, @eq:cvxf-strong-lower içindeki alt parabol ile @eq:cvxf-descent içindeki üst parabol arasında kalır. İkisi de grafiğe $x = 1$'de değer ve ikisinin de ortak teğeti orada ince çizilen teğet doğrudur.

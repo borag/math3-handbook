@@ -1,12 +1,12 @@
 ---
 title: Örnekler ve başarısızlıklar
 source: content/P3-probability-theory/07-lindeberg-feller/04-lind-examples.md
-source_hash: "293e5131"
+source_hash: "8bdac54d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım @thm:lind-lindeberg-feller teoremini @sec:lind-arrays kısmındaki dizilere uygular. Bunlardan ikisi Lindeberg koşulunu sağlar. Diğer ikisinde koşul farklı biçimlerde bozulur ve toplamlarının limitleri başkadır.
+Bu kısım @thm:lind-lindeberg-feller teoremini @sec:lind-arrays kısmındaki dizilere uygular.
 
 ## Devirler, rekorlar ve ağırlıklı işaretler
 
@@ -56,7 +56,7 @@ $Y_k$, $+k$ ve $-k$ değerlerinin her birini $1/(2k^2)$ olasılıkla alsın, aks
 Hatta $S_n / \sqrt{n}$ hemen hemen kesin olarak $0$'a yakınsar. $\sum_k \mathbb{P}(Y_k \ne 0) = \sum_k 1/k^2 < \infty$ olduğundan, Borel ve Cantelli'nin birinci lemması (@thm:borel-cantelli-first) hemen hemen kesin olarak yalnızca sonlu sayıda $Y_k$ değişkeninin $0$ olmadığını söyler. Bu olayda büyük $n$ için $S_n$ sabittir ve $S_n / \sqrt{n} \to 0$ olur.
 :::
 
-$S_n$ değişkeninin varyansı $n$'dir, ama bu varyans olasılığı küçük olaylarda toplanmıştır. Burada $S_n$ için doğru ölçek $s_n$ değildir. Varyans sonsuz olduğunda hiçbir $s_n$ yoktur. @sec:lind-stable kısmı, Pareto değişkenlerinin toplamlarının o zaman $n^{1/\alpha}$ ölçeğine ihtiyaç duyduğunu ve limitlerinin normal değil, kararlı dağılımlar olduğunu gösterir.
+$S_n$ değişkeninin varyansı $n$'dir, ama bu varyans olasılığı küçük olaylarda toplanmıştır, bu yüzden burada doğru ölçek $s_n$ değildir. Varyans sonsuz olduğunda hiçbir $s_n$ yoktur ve @sec:lind-stable kısmı, Pareto değişkenlerinin toplamlarının $n^{1/\alpha}$ ölçeğine ihtiyaç duyduğunu ve normal dağılımlara değil, kararlı dağılımlara yakınsadığını gösterir.
 
 ::: check chk:lind-examples
 1. $a_k = 1/\sqrt{k}$ için $S_n / s_n \Rightarrow Z$ olup olmadığına karar verin.

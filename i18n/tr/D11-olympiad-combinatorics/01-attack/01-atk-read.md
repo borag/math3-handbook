@@ -1,7 +1,7 @@
 ---
 title: Problemi okuyun
 source: content/D11-olympiad-combinatorics/01-attack/01-atk-read.md
-source_hash: "f166777f"
+source_hash: "e850f3a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $P$ kişisi, kendisi ve eşi dışında herkesin elini sıkmıştır. $Q$, $P$'n
 $P$ ile $Q$'yu eve gönderin ve kalan $2n$ kişiye bakın. Bunların her biri $P$'nin elini sıkmıştır, çünkü yalnızca $Q$ sıkmamıştı ve hiçbiri $Q$'nun elini sıkmamıştır. Bu yüzden her sayı tam olarak 1 azalır. Kalanlardan Bay Smith dışındaki $2n - 1$ kişi daha önce $1, 2, \dots, 2n - 1$ demişti, şimdi $0, 1, \dots, 2n - 2$ derler ve bunlar farklıdır. Küçük partide $n - 1$ davetli çift vardır ve koşulları sağlar, bu yüzden tümevarım hipotezine göre Bayan Smith onda $n - 1$ el sıkmıştır. Tam partide bir tane daha sıkmıştır, $P$'nin elini. Yani $n$ el sıkmıştır.
 :::
 
-Bulmacanın partisi için $n = 4$ ve Bayan Smith 4 el sıkmıştır. Tahmin doğruydu ama nedenini yalnızca ispat söyler ve ispat daha fazlasını da söyler: tümevarım önce $8$ ile $0$ çiftini, sonra $7$ ile $1$'i, sonra $6$ ile $2$'yi, sonra $5$ ile $3$'ü eve gönderir. Ayrıca @fig:atk-handshake içindeki resmin gösterdiği gibi kimin kimin elini sıktığını da belirler.
+Bulmacanın partisi için $n = 4$ ve Bayan Smith 4 el sıkmıştır. Tahmin doğruydu ama nedenini yalnızca ispat söyler. İspat daha da fazlasını söyler: tümevarım önce $8$ ile $0$ çiftini, sonra $7$ ile $1$'i, sonra $6$ ile $2$'yi, sonra $5$ ile $3$'ü eve gönderir. Ayrıca @fig:atk-handshake içindeki resmin gösterdiği gibi kimin kimin elini sıktığını da belirler.
 
 ::: figure fig:atk-handshake {fig=d11-atk-handshake}
 Bulmacaya uyan tek parti. Her kişi, sıktığı el sayısıyla, Bay Smith ise S ile işaretlenmiştir. Eşler yan yana oturur ve kesik çizgiyle birleştirilir. Çiftler $8$ ile $0$, $7$ ile $1$, $6$ ile $2$, $5$ ile $3$ ve 4 ile işaretli Bayan Smith ile Bay Smith'tir. İki kişi ancak ve ancak eş değillerse ve sayılarının toplamı en az 9 ise el sıkışmıştır; burada S, 4 sayılır.

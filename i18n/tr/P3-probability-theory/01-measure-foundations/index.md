@@ -1,7 +1,7 @@
 ---
 title: Ölçü teorisi zemininde olasılık uzayları, rastgele değişkenler ve dağılımlar
 source: content/P3-probability-theory/01-measure-foundations/index.md
-source_hash: "9ec33967"
+source_hash: "218144ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,9 +12,7 @@ Hilesiz bir madenî parayı tekrar tekrar atın ve şunu sorun: ilk turanın çi
 “İlk tura çift sıradaki bir atışta gelir” olayı, hilesiz bir madenî paranın üç modelinde; tura için 1 yazılmıştır. (a) $\{0, 1\}^{\mathbb{N}}$ ağacında bu olay, $01$, $0001$, $000001$ ve benzerleriyle başlayan dalların kümesidir. (b) İkili basamaklar modelinde bu olay, $[\frac14, \frac12)$, $[\frac1{16}, \frac18)$ ve benzeri aralıkların birleşimidir ve toplam uzunluğu $\frac13$'tür. (c) Bir simülasyonda bu olay bir sıklıktır ve $\frac13$ civarında oturur.
 :::
 
-P1, olasılığı bir σ-cebir üzerine kurdu ve N6, ölçüyü ve integrali kurdu. Bu bölüm ikisini bir araya getirir ve cildin dilini belirler. Bir olasılık uzayı, kütlesi $1$ olan bir ölçü uzayıdır. Bir rastgele değişken ölçülebilir bir dönüşümdür ve dağılımı, olasılığın bu dönüşüm altındaki görüntüsüdür. Aynı dağılıma sahip iki model, değişkenle ilgili her soruya aynı cevabı verir. Bu yüzden cildin büyük bölümünde olasılık uzayı arka planda kalır, dağılımlar öne çıkar.
-
-Bölüm, P1'in ihtiyaç duymadığı dört araç ekler. Bir rastgele eleman değerlerini herhangi bir ölçülebilir uzayda alabilir: bir dizi, bir vektör ya da sürekli bir fonksiyon. Bir rastgele değişkenin σ-cebiri, değişkenin belirlediği olayları içerir ve Doob-Dynkin lemması, bu olayların belirlediği bir değişkenin birincisinin bir fonksiyonu olduğunu söyler. Doğrudaki her dağılım, kesikli bir dağılımın, yoğunluklu bir dağılımın ve Cantor dağılımı gibi tekil bir dağılımın karışımıdır. Son olarak, tek bir düzgün sayı, istediğimiz dağılımlara sahip bir bağımsız değişkenler dizisinin tamamını verir. Bir Go programı bu adımların her birini, sabit tohumlarla ve testlerin denetlediği sayılarla yapar.
+P1, olasılığı bir σ-cebir üzerine kurdu ve N6, ölçüyü ve integrali kurdu. Bu bölüm ikisini bir araya getirir ve cildin dilini belirler. Bir olasılık uzayı, kütlesi $1$ olan bir ölçü uzayıdır. Bir rastgele değişken ölçülebilir bir dönüşümdür ve dağılımı, olasılığın bu dönüşüm altındaki görüntüsüdür. Bölümdeki her yöntemin, sabit tohumlu ve sayıları testlerle denetlenen bir Go programı vardır.
 
 ## Hedefler
 

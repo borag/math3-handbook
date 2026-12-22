@@ -1,22 +1,22 @@
 ---
 title: Notlar
 source: content/P3-probability-theory/07-lindeberg-feller/notes.md
-source_hash: "6b5ba720"
+source_hash: "e74d88af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Aleksandr Lyapunov, 1901'de farklı dağılımlara sahip bağımsız terimler için merkezî limit teoremini, $2 + \delta$ mertebesindeki momentlere koyduğu koşul altında ispatladı [@lyapunov1901]. Jarl Waldemar Lindeberg, bugün onun adını taşıyan daha zayıf koşulu 1922'de buldu [@lindeberg1922]. İspatında karakteristik fonksiyonları kullanmadı: @thm:lind-replacement teoremindeki gibi terimleri birer birer normal terimlerle değiştirdi. William Feller 1936'da, her terim küçük olduğunda koşulun gerekli de olduğunu ispatladı [@feller1936]. Paul Lévy aynı sonucu yaklaşık aynı sıralarda buldu.
+Aleksandr Lyapunov, 1901'de farklı dağılımlara sahip bağımsız terimler için merkezî limit teoremini, $2 + \delta$ mertebesindeki momentlere koyduğu koşul altında ispatladı [@lyapunov1901]. Jarl Waldemar Lindeberg, bugün onun adını taşıyan daha zayıf koşulu 1922'de buldu [@lindeberg1922]. William Feller 1936'da, her terim küçük olduğunda koşulun gerekli de olduğunu ispatladı [@feller1936]. Paul Lévy aynı sonucu yaklaşık aynı sıralarda buldu.
 
-Karl Pearson, verilerin bir modele uyup uymadığını test etmek için ki-kare istatistiğini 1900'de tanıttı [@pearson1900]. @prop:lind-pearson ile verilen limit dağılımı, onun testinin nedeniydi. Andrew Berry 1941'de ve Carl-Gustav Esseen 1942'de, birbirinden bağımsız olarak, normal yaklaşımın hatası için sınırı ispatladı [@berry1941] [@esseen1942]. Sabit, Esseen'in $7.59$ değerinden Irina Shevtsova'nın $0.4748$ değerine kadar indi [@shevtsova2011].
+Karl Pearson, verilerin bir modele uyup uymadığını test etmek için ki-kare istatistiğini 1900'de tanıttı [@pearson1900]. @prop:lind-pearson ile verilen limit dağılımı, onun testinin nedeniydi. Andrew Berry 1941'de ve Carl-Gustav Esseen 1942'de, birbirinden bağımsız olarak, normal yaklaşımın hatası için sınırı ispatladı [@berry1941] [@esseen1942].
 
 Lévy, 1925 tarihli kitabında kararlı dağılımları inceledi [@levy1925]. Boris Gnedenko ile Andrey Kolmogorov, bağımsız değişkenlerin toplamlarının limitleri teorisini, çekim bölgeleri ve sonsuz bölünebilir dağılımlarla birlikte, 1949 tarihli bir kitapta topladı [@gnedenkokolmogorov1954]. John Chambers, Colin Mallows ve Bernhard Stuck, Go programının kararlı dağılımları simüle etmek için kullandığı yöntemi verdi [@chambersmallowsstuck1976].
 
 ## Buradan nereye
 
-Bölüm 8 aynı toplamlar hakkında farklı bir soru sorar. Merkezî limit teoremi $\sqrt{n}$ mertebesindeki sapmaları, Cramér teoremi ise $n$ mertebesindeki sapmaların üstel olarak küçük olasılıklarını anlatır. Martingal farkları gibi bağımlı terimler için merkezî limit teoremleri, @thm:lind-lindeberg-feller ispatının yapısını korur ve bağımsızlığı koşullu varyanslar üzerine bir koşulla değiştirir. Bölüm 13'teki Brown hareketi rastgele yürüyüşlerin limitidir ve artımları Gauss vektörleridir. P2'de @thm:lind-multivariate ve @prop:lind-pearson, büyük örneklem testlerinin temelidir.
+Bölüm 8 aynı toplamlar hakkında farklı bir soru sorar. Merkezî limit teoremi $\sqrt{n}$ mertebesindeki sapmaları, Cramér teoremi ise $n$ mertebesindeki sapmaların üstel olarak küçük olasılıklarını anlatır. Martingal farkları gibi bağımlı terimler için merkezî limit teoremleri, @thm:lind-lindeberg-feller ispatının yapısını korur ve bağımsızlığı koşullu varyanslar üzerine bir koşulla değiştirir. Bölüm 13'teki Brown hareketi rastgele yürüyüşlerin limitidir ve artımları Gauss vektörleridir.
 
 ## Başka kitaplar
 

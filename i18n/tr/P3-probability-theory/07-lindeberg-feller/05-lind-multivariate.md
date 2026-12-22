@@ -1,7 +1,7 @@
 ---
 title: R^d içinde Gauss vektörleri ve merkezî limit teoremi
 source: content/P3-probability-theory/07-lindeberg-feller/05-lind-multivariate.md
-source_hash: "4d68d143"
+source_hash: "f9069c40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ $$ \lvert PZ \rvert^2 = \sum_{i=1}^{k-1} \langle u_i, Z \rangle^2 \sim \chi^2(k 
 burada @def:cl-chi-squared tanımından sonra verilen olgu kullanıldı. @exr:lind-chi-squared aynı sonucu moment üreten fonksiyonlarla yeniden ispatlar.
 :::
 
-İspat, $k - 1$ değerinin nereden geldiğini gösterir. Sayımlar $\sum_i O_i = n$ eşitliğini sağlar, dolayısıyla $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$ olur ve $Y_n$, $k - 1$ boyutlu $q^\perp$ hiperdüzleminde bulunur. Limit dağılımın $\mathbb{R}^k$ üzerinde yoğunluğu yoktur; karakteristik fonksiyonlarla verilen tanımın doğru tanım olmasının nedeni de budur.
+İspat, $k - 1$ değerinin nereden geldiğini gösterir. Sayımlar $\sum_i O_i = n$ eşitliğini sağlar, dolayısıyla $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$ olur ve $Y_n$, $k - 1$ boyutlu $q^\perp$ hiperdüzleminde bulunur.
 
 ::: check chk:lind-multivariate
 1. $X \sim N(0, \Sigma)$ olsun ve $\Sigma$, @ex:lind-correlated-pair örneğindeki matris olsun. $X_1 - X_2$'nin dağılımını bulun ve $X_1$ ile $X_2 - cX_1$ bağımsız olacak biçimde bir $c$ sayısı bulun.

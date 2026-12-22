@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D11-olympiad-combinatorics/01-attack/solutions.md
-source_hash: "ed82bd0e"
+source_hash: "23cdc088"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,8 +71,8 @@ Bayan Smith $n = 3$ el sıkmıştır. Uyan bir parti: çiftler $6$ ile $0$, $5$ 
 :::
 
 ::: solution exr:atk-balance-orders
-1. @lem:atk-heaviest ile yerleştirme, ancak ve ancak her adımda terazideki en ağır ağırlık solda olduğunda geçerlidir. Bir rekor, konulduğu anda terazideki en ağır ağırlıktır, bu yüzden sola gitmelidir. Rekor olmayan bir ağırlık, solda olan daha ağır bir ağırlıktan sonra gelir ve onu hangi kefeye koyarsanız koyun en ağır ağırlık değişmez, bu yüzden her iki kefeye de gidebilir. Diğer $n - r$ ağırlığın seçimleri serbesttir, bu da $2^{n - r}$ yerleştirme verir.
-2. $1, 2, 4$ ağırlıklarının sıralamaları ve rekorları: $1, 2, 4$ (üçü de, 1 yerleştirme); $1, 4, 2$ (1 ve 4, 2 yerleştirme); $2, 1, 4$ (2 ve 4, 2); $2, 4, 1$ (2 ve 4, 2); $4, 1, 2$ (yalnızca 4, 4); $4, 2, 1$ (yalnızca 4, 4). Toplam $1 + 2 + 2 + 2 + 4 + 4 = 15$.
+1. @lem:atk-heaviest ile yerleştirme, ancak ve ancak her adımda terazideki en ağır ağırlık solda olduğunda geçerlidir. Bir rekor, konulduğu anda terazideki en ağır ağırlıktır, bu yüzden sola gitmelidir. Rekor olmayan bir ağırlık, solda olan daha ağır bir ağırlıktan sonra gelir ve onu hangi kefeye koyarsanız koyun en ağır ağırlık değişmez. Bu yüzden her iki kefeye de gidebilir. Diğer $n - r$ ağırlığın seçimleri serbesttir, bu da $2^{n - r}$ yerleştirme verir.
+2. $1, 2, 4$ sıralamasının rekorları 1, 2 ve 4'tür ve 1 yerleştirmesi vardır. $1, 4, 2$ (rekorlar 1 ve 4), $2, 1, 4$ ve $2, 4, 1$ (rekorlar 2 ve 4) sıralamalarının her birinin 2 yerleştirmesi, $4, 1, 2$ ve $4, 2, 1$ (rekor yalnızca 4) sıralamalarının her birinin 4 yerleştirmesi vardır. Toplam $1 + 2 + 2 + 2 + 4 + 4 = 15$.
 :::
 
 ::: solution exr:atk-consecutive-square
@@ -142,8 +142,8 @@ $n(n + 1)/2$ toplamı 3'e bölünmelidir ve her küme en az $n$ içermelidir. Ku
 :::
 
 ::: solution exr:atk-balance-superincreasing
-1. @lem:atk-heaviest ispatı yalnızca her ağırlığın daha hafif olanların hepsinin toplamından ağır olmasını kullandı, bu yüzden bu ağırlıklar için de geçerlidir: bir yerleştirme, ancak ve ancak terazideki en ağır ağırlık her zaman solda olduğunda geçerlidir. Şimdi @prop:atk-balance ispatını 1 ağırlığının yerine $w_1$ ile tekrarlayın. $w_2, \dots, w_n$ ağırlıkları yine koşulu sağlar, bu yüzden $n$ üzerinden tümevarımla (bütün bu listeler için aynı anda) $1 \cdot 3 \cdots (2n - 3)$ yolla yerleştirilebilirler. $w_1$ ağırlığı ilk olarak sola, ya da diğer $n - 1$ adımdan herhangi birinden sonra her iki kefeye de eklenebilir, bu da $2n - 1$ yol verir ve onu silmek ters işlemdir. Yani sayı $1 \cdot 3 \cdots (2n - 1)$'dir.
-2. 17 yerleştirme vardır. 3 ilk konulursa sola gider ve sağ kefe hiçbir zaman $1 + 2 = 3$'ten çoksını taşımaz, bu yüzden diğer iki ağırlık her iki sırayla, her iki kefeye de gidebilir: 8 yerleştirme. 2 ilk ise sola gider. O zaman “1 sola, 3 sola”, “1 sola, 3 sağa” (3'e karşı 3), “1 sağa, 3 sola”, “3 sola, 1 sola” ve “3 sola, 1 sağa” geçerlidir, ama “1 sağa, 3 sağa” ve “3 sağa” geçerli değildir: 5 yerleştirme. 1 ilk ise sola gider. O zaman “2 sola, 3 sola”, “2 sola, 3 sağa”, “3 sola, 2 sola” ve “3 sola, 2 sağa” geçerlidir: 4 yerleştirme. Toplam $8 + 5 + 4 = 17$'dir, 15 değil. “1 sola, 2 sola, 3 sağa” yerleştirmesi en ağır ağırlık sağda olduğu hâlde geçerlidir, bu yüzden @lem:atk-heaviest bu ağırlıklar için bozulur.
+1. @lem:atk-heaviest ispatı yalnızca her ağırlığın daha hafif olanların hepsinin toplamından ağır olmasını kullandı. Bu yüzden lemma bu ağırlıklar için de geçerlidir: bir yerleştirme, ancak ve ancak terazideki en ağır ağırlık her zaman solda olduğunda geçerlidir. Şimdi @prop:atk-balance ispatını 1 ağırlığının yerine $w_1$ ile tekrarlayın. $w_2, \dots, w_n$ ağırlıkları yine koşulu sağlar, bu yüzden $n$ üzerinden tümevarımla (bütün bu listeler için aynı anda) $1 \cdot 3 \cdots (2n - 3)$ yolla yerleştirilebilirler. $w_1$ ağırlığı ilk olarak sola, ya da diğer $n - 1$ adımdan herhangi birinden sonra her iki kefeye de eklenebilir, bu da $2n - 1$ yol verir ve onu silmek ters işlemdir. Yani sayı $1 \cdot 3 \cdots (2n - 1)$'dir.
+2. 17 yerleştirme vardır. 3 ilk konulursa sola gider ve sağ kefe hiçbir zaman $1 + 2 = 3$'ten çoğunu taşımaz, bu yüzden diğer iki ağırlık her iki sırayla, her iki kefeye de gidebilir: 8 yerleştirme. 2 ilk ise sola gider. O zaman “1 sola, 3 sola”, “1 sola, 3 sağa” (3'e karşı 3), “1 sağa, 3 sola”, “3 sola, 1 sola” ve “3 sola, 1 sağa” geçerlidir: 5 yerleştirme. Ama “1 sağa, 3 sağa” geçerli değildir, “3 sağa” ile başlayan hiçbir yerleştirme de geçerli değildir. 1 ilk ise sola gider. O zaman “2 sola, 3 sola”, “2 sola, 3 sağa”, “3 sola, 2 sola” ve “3 sola, 2 sağa” geçerlidir: 4 yerleştirme. Toplam $8 + 5 + 4 = 17$'dir, 15 değil. “1 sola, 2 sola, 3 sağa” yerleştirmesi en ağır ağırlık sağda olduğu hâlde geçerlidir, bu yüzden @lem:atk-heaviest bu ağırlıklar için bozulur.
 :::
 
 ::: hint exr:atk-balance-superincreasing
@@ -151,7 +151,7 @@ Birinci madde için, @lem:atk-heaviest ve @prop:atk-balance ispatlarının 2'nin
 :::
 
 ::: solution exr:atk-circle-multiplicity
-1. Kirişleri tek tek çizin. Bir kiriş çizildiğinde, daha önce çizilen kirişlerle kesiştiği noktalar onu parçalara böler ve @lem:atk-chords ispatındaki gibi her parça bir bölgeyi ikiye böler, çünkü bölgeler dışbükeydir. Yeni kiriş eskilerle $t$ farklı noktada kesişirse $t + 1$ parçası vardır ve $t + 1$ bölge ekler. Yani bölge sayısı $1 + \sum (t + 1) = 1 + m + \sum t$ olur; burada toplam kirişler üzerinden alınır. Şimdi $\sum t$'yi noktalar üzerinden sayın: $k_P$ kirişin üzerinde bulunan bir $P$ noktası, bu kirişlerin her biri için bir kez sayılır, ama üzerinden ilk çizilen kiriş hariç, yani $k_P - 1$ kez. Dolayısıyla $\sum t = \sum_P (k_P - 1)$. Hiçbir noktada üç kiriş kesişmediğinde her $k_P = 2$ olur ve formül @lem:atk-chords olur.
+1. Kirişleri tek tek çizin. Bir kiriş çizildiğinde, daha önce çizilen kirişlerle kesiştiği noktalar onu parçalara böler. @lem:atk-chords ispatındaki gibi, her parça bir bölgeyi ikiye böler, çünkü bölgeler dışbükeydir. Yeni kiriş eskilerle $t$ farklı noktada kesişirse $t + 1$ parçası vardır ve $t + 1$ bölge ekler. Yani bölge sayısı $1 + \sum (t + 1) = 1 + m + \sum t$ olur; burada toplam kirişler üzerinden alınır. Şimdi $\sum t$'yi noktalar üzerinden sayın: $k_P$ kirişin üzerinde bulunan bir $P$ noktası, bu kirişlerin her biri için bir kez sayılır, ama üzerinden ilk çizilen kiriş hariç, yani $k_P - 1$ kez. Dolayısıyla $\sum t = \sum_P (k_P - 1)$. Hiçbir noktada üç kiriş kesişmediğinde her $k_P = 2$ olur ve formül @lem:atk-chords olur.
 2. Düzgün altıgenin $m = 15$ kirişi vardır. Üç uzun köşegen merkezde kesişir, yani orada $k_P = 3$. Kesişen diğer her kiriş çifti kendi noktasında kesişir: kiriş çiftlerinin $\binom{6}{4} = 15$ kesişiminden üçü merkezdedir ve diğer 12'si 12 farklı noktadadır. Yani $\sum_P (k_P - 1) = 2 + 12 = 14$ ve $1 + 15 + 14 = 30$ bölge vardır.
 :::
 

@@ -1,12 +1,12 @@
 ---
 title: Bir madenî paranın üç modeli
 source: content/P3-probability-theory/01-measure-foundations/01-pspace-three-models.md
-source_hash: "8690fe21"
+source_hash: "281eac9c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hilesiz bir madenî para tekrar tekrar atılıyor. P1 bu tür dizileri sık kullandı ama ilk $n$ atışla çalıştı, yani $2^n$ sonuçlu sonlu bir uzayla. Bazı sorular bütün atışları aynı anda ister. “Hiç tura gelir mi?” ve “Turaların sıklığı $\frac12$'ye yakınsar mı?” bunlardan ikisidir. Bu tür sorular için bütün diziyi taşıyan bir olasılık uzayı gerekir. Bu kısım üç tane kurar ve üçünün uyuştuğunu gösterir.
+Hilesiz bir madenî para tekrar tekrar atılıyor. P1 ilk $n$ atışla çalıştı, yani $2^n$ sonuçlu sonlu bir uzayla. “Hiç tura gelir mi?” ve “Turaların sıklığı $\frac12$'ye yakınsar mı?” gibi sorular için bütün diziyi taşıyan bir olasılık uzayı gerekir. Bu kısım üç tane kurar ve üçünün uyuştuğunu gösterir.
 
 ## Çarpım modeli
 
@@ -24,7 +24,7 @@ Her uzunluktaki silindir kümeleri, boş kümeyle birlikte bir π-sistemi oluşt
 
 ## İkili basamaklar modeli
 
-$\Omega_B = [0, 1)$ kümesini Borel kümeleri ve Lebesgue ölçüsü $\lambda$ ile birlikte alın; bu, P1, @thm:uniform-interval-exists içindeki düzgün olasılıktır. Her $x \in [0, 1)$ sayısının $x = \sum_{n \ge 1} d_n(x) 2^{-n}$ biçiminde bir ikili açılımı vardır; $d_n(x) \in \{0, 1\}$ basamakları $d_n(x) = \lfloor 2^n x \rfloor - 2 \lfloor 2^{n-1} x \rfloor$ ile verilir. Bu formül, sonu hep birlerden oluşmayan açılımı seçer; yani 2 tabanında $\frac12 = 0.1000\ldots$ olur, $0.0111\ldots$ olmaz. $n$-inci atış, $d_n$ basamağıdır.
+$\Omega_B = [0, 1)$ kümesini Borel kümeleri ve Lebesgue ölçüsü $\lambda$ ile birlikte alın; bu, P1, @thm:uniform-interval-exists içindeki düzgün olasılıktır. Her $x \in [0, 1)$ sayısının $x = \sum_{n \ge 1} d_n(x) 2^{-n}$ biçiminde bir ikili açılımı vardır; $d_n(x) \in \{0, 1\}$ basamakları $d_n(x) = \lfloor 2^n x \rfloor - 2 \lfloor 2^{n-1} x \rfloor$ ile verilir. Bu formül, sonu hep birlerden oluşmayan açılımı seçer. $n$-inci atış, $d_n$ basamağıdır.
 
 İlk $n$ basamağın $a_1, \ldots, a_n$ olması olayı bir aralıktır:
 $$ \{ x : d_1(x) = a_1, \ldots, d_n(x) = a_n \} = \big[ k 2^{-n}, (k + 1) 2^{-n} \big), \qquad k = \sum_{i=1}^n a_i 2^{n-i} . $$ {#eq:pspace-dyadic}
@@ -32,7 +32,7 @@ Uzunluğu $2^{-n}$'dir; @eq:pspace-fair koşulunun istediği değer budur. Bu, N
 
 ## Programın modeli
 
-Üçüncü model bir programdır. Go'nun `PCG` üreteci sabit bir tohumla 64 bitlik sözcüklerden oluşan bir akış verir ve her bit bir atıştır. `examples/P3/laws` paketinin fonksiyonları `Toss(rng, n)` ile $n$ atış çeker. Bu model bir olasılık uzayı değildir; çünkü program, tohumdan bitlere giden deterministik bir dönüşümdür. Yine de yararlıdır, çünkü sıklıkları öbür iki modelin olasılıkları gibi davranır; P1, Bölüm 13'teki testler bu tür üreteçler için bunu göstermişti. Ayrıca program her zaman dizinin yalnızca sonlu bir başlangıç parçasını verir.
+Üçüncü model bir programdır. Go'nun `PCG` üreteci sabit bir tohumla 64 bitlik sözcüklerden oluşan bir akış verir ve her bit bir atıştır. `examples/P3/laws` paketinin fonksiyonları `Toss(rng, n)` ile $n$ atış çeker. Bu model bir olasılık uzayı değildir; çünkü program, tohumdan bitlere giden deterministik bir dönüşümdür. Yine de yararlıdır, çünkü sıklıkları öbür iki modelin olasılıkları gibi davranır; P1, Bölüm 13'teki testler bunu göstermişti.
 
 ## Üç modelde tek soru
 
@@ -44,7 +44,7 @@ $$ \mathbb{P}_A(E) = \sum_{j \ge 1} 2^{-2j} = \frac{1/4}{1 - 1/4} = \frac13 . $$
 Paketin `TestThreeModels` testi, $1$ tohumuyla $64$ atışlık $n = 100\,000$ dizi çalıştırır. İlk tura bunların $0.33109$ oranında çift sırada geldi; beklenen $\frac13 = 0.33333$'tür. @fig:pspace-cylinders içindeki küme bunların $0.25128$ oranında ortaya çıktı; beklenen $0.25$'tir. $\frac13$ civarındaki bir sıklığın standart hatası $\sqrt{(1/3)(2/3)/n} = 0.0015$'tir ve ölçülen sıklık $\frac13$'ten $1.5$ standart hata uzaktadır.
 :::
 
-@ex:pspace-first-head-even içindeki uyuşma bir rastlantı değildir. Bir $x$ noktasını basamak dizisine gönderin: $D(x) = (d_1(x), d_2(x), \ldots)$. Çarpım modelinin $\xi_n$ atışı, $D(x)$ noktasında alındığında $d_n(x)$ basamağıdır. Sonraki sonuç, $D$'nin düzgün olasılığı çarpım olasılığına taşıdığını söyler.
+@ex:pspace-first-head-even içindeki uyuşma bir rastlantı değildir. Bir $x$ noktasını basamak dizisine gönderin: $D(x) = (d_1(x), d_2(x), \ldots)$. Çarpım modelinin $\xi_n$ atışı, $D(x)$ noktasında alındığında $d_n(x)$ basamağıdır.
 
 ::: proposition prop:pspace-three-models (Basamaklar düzgün dağılımı çarpım dağılımına taşır)
 $D \colon [0, 1) \to \{0, 1\}^{\mathbb{N}}$ dönüşümü, Borel kümelerinden $\mathcal{F}_A$'ya ölçülebilirdir. $A \in \mathcal{F}_A$ için $\mathbb{P}_A(A) = \lambda(D^{-1}(A))$ formülü, $\mathcal{F}_A$ üzerinde @eq:pspace-fair koşulunu sağlayan bir olasılık tanımlar ve bu olasılık tektir.
@@ -54,15 +54,15 @@ $D \colon [0, 1) \to \{0, 1\}^{\mathbb{N}}$ dönüşümü, Borel kümelerinden $
 @eq:pspace-dyadic ile $D^{-1}(C(a_1, \ldots, a_n))$ bir aralıktır, yani bir Borel kümesidir. Silindirler $\mathcal{F}_A$'yı ürettiği için $D$, @prop:pspace-measurable-generator ile ölçülebilirdir. $A \mapsto \lambda(D^{-1}(A))$ küme fonksiyonu bir olasılıktır: ters görüntüler tümleyenleri ve ayrık birleşimleri korur ve $\lambda$ sayılabilir toplamsaldır. $n$ uzunluğundaki bir silindirde, @eq:pspace-dyadic aralığının $2^{-n}$ uzunluğunu verir; bu, @eq:pspace-fair koşuludur. Teklik @thm:pspace-law-unique ile gelir, çünkü silindirler ve $\emptyset$, $\mathcal{F}_A$'yı üreten bir π-sistemi oluşturur.
 :::
 
-Demek ki çarpım modeli vardır ve ikili basamaklar modeli, $D$ dönüşümü üzerinden görülen çarpım modelidir. @sec:pspace-laws içindeki dille, basamak dizisi $\{0, 1\}^{\mathbb{N}}$ içinde bir rastgele elemandır ve dağılımı $\mathbb{P}_A$'dır. Atışlarla ilgili her soru bu dağılımla ilgili bir sorudur ve iki model ona aynı cevabı verir.
+Demek ki çarpım modeli vardır ve ikili basamaklar modeli, $D$ dönüşümü üzerinden görülen çarpım modelidir. @sec:pspace-laws içindeki dille, basamak dizisi $\{0, 1\}^{\mathbb{N}}$ içinde bir rastgele elemandır ve dağılımı $\mathbb{P}_A$'dır.
 
 ## Bütün dizinin olayları
 
 Sonlu bir başlangıç parçası, “ilk atış tura ve üçüncü atış yazı” gibi olayları belirler. İlgi çeken birçok olayı hiçbir başlangıç parçası belirlemez. $S_n = \xi_1 + \cdots + \xi_n$, ilk $n$ atıştaki tura sayısı olsun. Turaların sıklığının $\frac12$'ye yakınsaması olayı şudur:
 $$ \Big\{ \frac{S_n}{n} \to \frac12 \Big\} = \bigcap_{k \ge 1} \bigcup_{N \ge 1} \bigcap_{n \ge N} \Big\{ \Big| \frac{S_n}{n} - \frac12 \Big| < \frac1k \Big\} . $$ {#eq:pspace-frequency-event}
-İçten okuyun: her $k$ için, bir $N$'den itibaren sıklık $\frac12$'ye $\frac1k$ kadar yakın kalır. Her $\{ |S_n/n - \frac12| < \frac1k \}$ kümesi ilk $n$ atışa bağlıdır, yani silindirlerin sonlu bir birleşimidir. Sayılabilir birleşimler ve kesişimler bizi $\mathcal{F}_A$ içinde tutar. Böylece olay $\mathcal{F}_A$ içindedir ve bir olasılığı vardır. Borel 1909'da bu olasılığın $1$ olduğunu gösterdi [@borel1909] ve P1, Kısım 10.4 bunu dördüncü bir momentle ispatladı. İkili basamaklar modelinde olay, $1$ basamağının sıklığı $\frac12$ olan $x$'lerin kümesidir.
+İçten okuyun: her $k$ için, bir $N$'den itibaren sıklık $\frac12$'ye $\frac1k$ kadar yakın kalır. Her $\{ |S_n/n - \frac12| < \frac1k \}$ kümesi ilk $n$ atışa bağlıdır, yani silindirlerin sonlu bir birleşimidir. Sayılabilir birleşimler ve kesişimler bizi $\mathcal{F}_A$ içinde tutar. Böylece olay $\mathcal{F}_A$ içindedir ve bir olasılığı vardır. Borel 1909'da bu olasılığın $1$ olduğunu gösterdi [@borel1909] ve P1, Kısım 10.4 bunu dördüncü bir momentle ispatladı.
 
-Program bu olayı belirleyemez. İstediğimiz uzunlukta bir başlangıç parçası verir ve bu parçadaki sıklık, limit hakkında kesin bir şey söylemez. Olayı kesin kılan, öbür iki modeldir. Program da teoremlerin ne söylediğini, @fig:pspace-opening içindeki (c) resminde olduğu gibi gösterir. Cildin iş bölümü budur: teoremler bir olasılık uzayında yaşar, programlar onları başlangıç parçaları üzerinde dener.
+Program bu olayı belirleyemez, çünkü herhangi bir uzunluktaki başlangıç parçasında görülen sıklık, limit hakkında kesin bir şey söylemez. Program yalnızca teoremlerin ne söylediğini, @fig:pspace-opening içindeki (c) resminde olduğu gibi gösterir. Cildin iş bölümü budur: teoremler bir olasılık uzayında yaşar, programlar onları başlangıç parçaları üzerinde dener.
 
 ::: pitfall pit:pspace-two-expansions (Bir sayının iki açılımı)
 $\frac12$ gibi bir dyadik rasyonel sayının iki ikili açılımı vardır: $0.1000\ldots$ ve $0.0111\ldots$. $D$ dönüşümü birincisini kullanır, bu yüzden tümü birlerle biten diziler $D$'nin değeri değildir. Bunun zararı yoktur. Böyle diziler sayılabilir sayıdadır; her biri, olasılıkları $2^{-n} \to 0$ olan azalan bir silindir dizisinin kesişimidir, bu yüzden hepsinin kümesinin $\mathbb{P}_A$ olasılığı $0$'dır. Açılım seçimini unutmak ise $d_n$'yi iyi tanımlı olmayan bir fonksiyon yapar.

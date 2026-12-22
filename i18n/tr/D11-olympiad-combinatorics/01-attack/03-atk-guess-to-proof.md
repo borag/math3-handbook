@@ -1,7 +1,7 @@
 ---
 title: Tahminden ispata
 source: content/D11-olympiad-combinatorics/01-attack/03-atk-guess-to-proof.md
-source_hash: "62c07d7f"
+source_hash: "fc98a006"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ $2^k$ teraziye konan en ağır ağırlık olsun. Teraziye konan diğer ağırlı
 
 Demek ki problemin kuralı şudur: her anda, şimdiye kadar yerleştirilen en ağır ağırlık soldadır.
 
-**Hangi ağırlık eklenmeli?** En ağır ağırlık kötü bir seçimdir: bir kez konunca sürecin geri kalanında teraziye konan en ağır ağırlık olur, bu yüzden ondan sonra gelen her ağırlık için kuralı değiştirir. En hafif ağırlık olan 1 ise tam tersidir. İlk yerleştirildiği durum dışında teraziye konan en ağır ağırlık olmaz, bu yüzden diğer ağırlıklar için hiçbir şeyi değiştirmez. Eklenecek ağırlık budur.
+**Hangi ağırlık eklenmeli?** En ağır ağırlık kötü bir seçimdir. Bir kez konunca sürecin geri kalanında teraziye konan en ağır ağırlık olur, bu yüzden ondan sonra gelen her ağırlık için kuralı değiştirir. En hafif ağırlık olan 1 ise tam tersidir. İlk yerleştirildiği durum dışında teraziye konan en ağır ağırlık olmaz, bu yüzden diğer ağırlıklar için hiçbir şeyi değiştirmez. Eklenecek ağırlık budur.
 
 ::: proposition prop:atk-balance (Terazi problemi)
 $1, 2, 4, \dots, 2^{n-1}$ ağırlıklarını yerleştirme yollarının sayısı şudur:
@@ -115,7 +115,7 @@ $$ f(n) = 1 \cdot 3 \cdot 5 \cdots (2n - 1) . $$
 ::: proof
 Önce iki problemi karşılaştırırız. $2, 4, \dots, 2^{n-1}$ ağırlıklarını yerleştirmek, $1, 2, \dots, 2^{n-2}$ ağırlıklarını yerleştirmekle aynıdır: her ağırlığı yarıya indirin, karşılaştırmalar değişmez. Bu yüzden $n - 1$ daha ağır ağırlığı yerleştirmenin $f(n - 1)$ yolu vardır.
 
-$n$ ağırlığın geçerli bir yerleştirmesini alın ve 1 ağırlığını yerleştiren adımı silin. Geriye $2, 4, \dots, 2^{n-1}$ ağırlıklarının bir yerleştirmesi kalır ve bu geçerlidir: her anda, 1 ağırlığı dışında teraziye konan en ağır ağırlık öncekiyle aynıdır ve @lem:atk-heaviest gereğince o sol kefedeydi. (1 ağırlığının teraziye konan tek ağırlık olduğu anda, kısalan yerleştirmede terazide hiçbir şey yoktur ve kontrol edilecek bir şey yoktur.)
+$n$ ağırlığın geçerli bir yerleştirmesini alın ve 1 ağırlığını yerleştiren adımı silin. Geriye $2, 4, \dots, 2^{n-1}$ ağırlıklarının bir yerleştirmesi kalır. Bu yerleştirme geçerlidir: her anda, 1 ağırlığı dışında teraziye konan en ağır ağırlık öncekiyle aynıdır ve @lem:atk-heaviest gereğince o sol kefedeydi. (1 ağırlığının teraziye konan tek ağırlık olduğu anda, kısalan yerleştirmede terazide hiçbir şey yoktur ve kontrol edilecek bir şey yoktur.)
 
 Tersine, $n - 1$ daha ağır ağırlığın geçerli bir yerleştirmesini alın. Adımları $n - 1$ yerleştirmenin bir listesidir ve 1 ağırlığını $n$ konuma ekleyebiliriz: ilk adımdan önce, iki adımın arasına ya da son adımdan sonra. İlk sıraya eklersek teraziye konan en ağır ağırlık olur, bu yüzden @lem:atk-heaviest gereğince sola gitmelidir: 1 yol. Diğer $n - 1$ konumdan birine eklersek terazide zaten daha ağır bir ağırlık vardır. O zaman en ağır ağırlık, 1 ağırlığı olmadığındaki ile aynıdır ve 1 ağırlığı iki kefeden birine de gidebilir: 2 yol. Diğer adımlar geçerli kalır, çünkü daha ağır bir ağırlık konduktan sonra 1 ağırlığı hiçbir zaman en ağır ağırlık değildir.
 

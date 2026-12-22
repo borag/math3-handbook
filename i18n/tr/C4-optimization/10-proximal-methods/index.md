@@ -1,7 +1,7 @@
 ---
 title: Proksimal yöntemler
 source: content/C4-optimization/10-proximal-methods/index.md
-source_hash: "a0a7ba2f"
+source_hash: "25b84db9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,4 +33,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 1'i bilmeniz gerekir: kapalı dışbükey bir kümeye izdüşüm (@thm:cvxs-projection) ve izdüşümün genişlemeyen olması (@prop:cvxs-nonexpansive). Bölüm 2'yi bilmeniz gerekir: gösterge fonksiyonu (@def:cvxf-indicator), L-pürüzsüz ve kuvvetli dışbükey fonksiyonlar (@def:cvxf-l-smooth, @def:cvxf-strongly-convex) ve iniş lemması (@thm:cvxf-descent-lemma), alt gradyanlar (@def:cvxf-subgradient) ve kuralları (@prop:cvxf-subdifferential-rules), ve eşlenik (@def:cvxf-conjugate). Bölüm 6'yı bilmeniz gerekir: izdüşümlü gradyan yöntemi (@def:gdes-projected-gradient) ve hızı (@thm:gdes-projected-rate). Bölüm 7'yi bilmeniz gerekir: Nesterov yöntemi (@def:nest-accelerated) ve enerjisi (@prop:nest-lyapunov). Bölüm 9, @sec:prox-admm kısmının kullandığı genişletilmiş Lagrange fonksiyonunu ve çarpanlar yöntemini verir; o kısım gerekenleri yeniden hatırlatır. A1'den [[cholesky-factorization|Cholesky ayrışımını]] bilmeniz gerekir.
+Bölüm 1'i bilmeniz gerekir: kapalı dışbükey bir kümeye izdüşüm (@thm:cvxs-projection) ve izdüşümün genişlemeyen olması (@prop:cvxs-nonexpansive). Bölüm 2'yi bilmeniz gerekir: gösterge fonksiyonu (@def:cvxf-indicator), L-pürüzsüz ve kuvvetli dışbükey fonksiyonlar (@def:cvxf-l-smooth, @def:cvxf-strongly-convex) ve iniş lemması (@thm:cvxf-descent-lemma), alt gradyanlar (@def:cvxf-subgradient) ve kuralları (@prop:cvxf-subdifferential-rules), ve eşlenik (@def:cvxf-conjugate). Bölüm 4'ü bilmeniz gerekir: lassonun duali (@eq:ldual-lasso-dual) ve Fenchel dualitesi (@thm:ldual-fenchel). Bölüm 6'yı bilmeniz gerekir: izdüşümlü gradyan yöntemi (@def:gdes-projected-gradient) ve hızı (@thm:gdes-projected-rate). Bölüm 7'yi bilmeniz gerekir: Nesterov yöntemi (@def:nest-accelerated) ve enerjisi (@prop:nest-lyapunov). Bölüm 9, @sec:prox-admm kısmının kullandığı genişletilmiş Lagrange fonksiyonunu ve çarpanlar yöntemini verir; o kısım gerekenleri yeniden hatırlatır. A1'den [[cholesky-factorization|Cholesky ayrışımını]] bilmeniz gerekir.

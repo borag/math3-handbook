@@ -1,12 +1,12 @@
 ---
 title: Açgözlü seçimler
 source: content/D11-olympiad-combinatorics/11-construction-proofs/03-cons-greedy.md
-source_hash: "3eca1b39"
+source_hash: "e409bc0c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açgözlü bir yapı her adımda en iyi seçimi yapar ve asla geri dönmez. Hızlıdır ve anlatması kolaydır. Asıl iş ispattadır. Açgözlü kuralın hiçbir zaman tıkanmadığını ve sonucunun yeterince iyi olduğunu göstermeliyiz. Bazen kural başarısız olur ve küçük bir örnek bunun nerede olduğunu gösterir.
+Açgözlü bir yapı her adımda en iyi seçimi yapar ve asla geri dönmez. Asıl iş ispattadır. Açgözlü kuralın hiçbir zaman tıkanmadığını ve sonucunun yeterince iyi olduğunu göstermeliyiz. Bazen kural başarısız olur ve küçük bir örnek bunun nerede olduğunu gösterir.
 
 ## Mısır kesirleri
 
@@ -52,7 +52,7 @@ $$
 \frac{5}{121} = \frac{1}{25} + \frac{1}{757} + \frac{1}{763309} + \frac{1}{873960180913} + \frac{1}{1527612795642093418846225},
 $$
 
-oysa $5/121 = 1/33 + 1/121 + 1/363$ üç terim ve küçük paydalar kullanır. Açgözlü yöntem bir açılımın var olduğunu ispatlar. En iyisini bulmaz.
+oysa $5/121 = 1/33 + 1/121 + 1/363$ üç terim ve küçük paydalar kullanır.
 
 examples/D11/debruijn içindeki program yöntemi her büyüklükteki kesin kesirlerle çalıştırır. Kalan r, en sade biçimde bir a/b kesridir ve $\lceil b/a \rceil$, $\lfloor (b + a - 1)/a \rfloor$ olarak hesaplanır.
 
@@ -65,8 +65,6 @@ for r.Sign() > 0 {
     r.Sub(r, new(big.Rat).SetFrac(big.NewInt(1), n))
 }
 ```
-
-Testler programı paydası 60'a kadar olan her kesirde çalıştırır. Her seferinde paydalar artar, toplam doğrudur ve en çok $p$ terim vardır.
 
 ## Açgözlü yöntem başarısız olduğunda
 

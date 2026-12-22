@@ -1,7 +1,7 @@
 ---
 title: Farklı dağılımlara sahip terimlerin toplamları
 source: content/P3-probability-theory/07-lindeberg-feller/01-lind-arrays.md
-source_hash: "b5f1f6f5"
+source_hash: "b313ec58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \frac{x (x + 1) \cdots (x + n - 1)}{n!} = \prod_{k=1}^{n} \frac{x + k - 1}{k}
 $1 - 1/k + x/k$ çarpanı, $I_k$'nin üreten fonksiyonudur. @thm:pgf-sum-independent gereğince çarpım, $I_1 + \cdots + I_n$'nin üreten fonksiyonudur. $\{0, \ldots, n\}$ üzerinde aynı üreten polinoma sahip iki dağılım aynı kütlelere sahiptir, yani dağılımlar eşittir. Bağımsız terimlerin toplamında beklenen değerler ve varyanslar toplanır.
 :::
 
-İspat hangi devrin hangisi olduğu hakkında bir şey söylemez, ama doğrudan bir resim de vardır. Permütasyonu, devirlerini her seferinde bir eleman yazarak kurun. $k$. adımda, mevcut devri $1/(n - k + 1)$ olasılıkla kapatın. @ex:clt-records örneğindeki rekor sayısı aynı dağılıma sahiptir, çünkü $k$. konum, diğerlerinden bağımsız olarak $1/k$ olasılıkla bir rekordur. Go programı, baştaki $20\,000$ karıştırmadaki rekorları da sayar ve bunların ortalaması $7.5049$'dur; bu değer $H_{1000} = 7.4855$'e yakındır.
+@ex:clt-records örneğindeki rekor sayısı $K_n$ ile aynı dağılıma sahiptir, çünkü $k$. konum, diğerlerinden bağımsız olarak $1/k$ olasılıkla bir rekordur. Go programı, baştaki $20\,000$ karıştırmadaki rekorları da sayar ve bunların ortalaması $7.5049$'dur; bu değer $H_{1000} = 7.4855$'e yakındır.
 
 Tablo, @alg:lind-cycles ile hesaplanan dağılımdan kesin ortalamayı ve standart sapmayı verir.
 
@@ -34,7 +34,7 @@ Tablo, @alg:lind-cycles ile hesaplanan dağılımdan kesin ortalamayı ve standa
 | $H_n$ | $2.9290$ | $5.1874$ | $7.4855$ | $9.7876$ |
 | $s_n$ | $1.1744$ | $1.8848$ | $2.4169$ | $2.8536$ |
 
-İkisi sırasıyla $\log n$ ve $\sqrt{\log n}$ gibi büyür, çünkü $H_n = \log n + 0.5772 + O(1/n)$ ve $\sum 1/k^2 \to \pi^2/6$. Varyans, her biri en çok $\frac14$ olan $n$ terimin toplamıdır ve sınırsız büyür. Bu, normal bir limiti mümkün kılar, ama büyüme yavaştır.
+İkisi sırasıyla $\log n$ ve $\sqrt{\log n}$ gibi büyür, çünkü $H_n = \log n + 0.5772 + O(1/n)$ ve $\sum 1/k^2 \to \pi^2/6$. Varyans sınırsız büyür ve bu, normal bir limiti mümkün kılar, ama büyüme yavaştır.
 
 ::: algorithm alg:lind-cycles (Gösterge değişkenlerinin toplamının kesin dağılımı)
 Girdi: $n$. Boş toplamın dağılımı $p = (1)$ ile başlayın. $k = 1, \ldots, n$ için, en üst indeksten aşağıya doğru, $p_j$ yerine $(1 - q) p_j + q p_{j-1}$ yazın; burada $q = 1/k$. $I_1 + \cdots + I_n$ dağılımı olan $p_0, \ldots, p_n$ değerlerini döndürün.
@@ -53,7 +53,7 @@ return p
 ```
 :::
 
-Döngü $O(n^2)$ işlem alır. Aynı dosyadaki `CycleCount` fonksiyonu bir karıştırmayı simüle eder: her devri izler, elemanlarını görülmüş diye işaretler ve devirleri sayar.
+Döngü $O(n^2)$ işlem alır.
 
 ## Üçgensel diziler
 

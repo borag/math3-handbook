@@ -1,12 +1,12 @@
 ---
 title: Bir sınır ve bir örnek
 source: content/D11-olympiad-combinatorics/11-construction-proofs/01-cons-bound-and-example.md
-source_hash: "8ce9a866"
+source_hash: "1d3b0208"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Belirli bir özelliğe sahip en büyük sayıyı soran bir problemin iki yarısı vardır. Cevabın $N$ olduğunu varsayalım. Sınır, hiçbir nesnenin $N$'den çok olamayacağını gösterir. Örnek, tam olarak $N$ tane olan bir nesnedir. Biri olmadan öbürü yetmez. Örneği olmayan bir sınır fazla cömert olabilir, sınırı olmayan bir örnek ise fazla küçük olabilir. İki yarı çoğu zaman farklı fikirler kullanır ve bir deneme ikisinden birinde başarısız olabilir.
+Belirli bir özelliğe sahip en büyük sayıyı soran bir problemin iki yarısı vardır. Cevabın $N$ olduğunu varsayalım. Sınır, hiçbir nesnenin $N$'den çok olamayacağını gösterir. Örnek, tam olarak $N$ tane olan bir nesnedir. Örneği olmayan bir sınır fazla cömert olabilir, sınırı olmayan bir örnek ise fazla küçük olabilir.
 
 ## Satranç tahtasında şahlar
 
@@ -52,7 +52,7 @@ Bu listede komşular $m$ ya da $m - 1$ kadar fark eder. İlk sütun en çok $m -
 Şimdi $n < m^2$ olsun. $m^2$ için kurulan tahtanın sol üst $n \times n$ köşesini, kaleleriyle birlikte alın. Köşenin bazı satırları ve bazı sütunları kalesini kaybeder. Köşedeki kalelerin sayısı, $n$ eksi boş satır sayısına eşittir ve $n$ eksi boş sütun sayısına da eşittir. Yani köşede boş satır sayısı boş sütun sayısına eşittir. Bunları ikişer ikişer eşleyin ve her ikilinin kesiştiği kareye yeni bir kale koyun. Sonuç, $n$ kalelik barışçıl bir yerleşimdir. Bu yerleşimin her $m \times m$ karesi büyük tahtanın da bir $m \times m$ karesidir ve büyük tahtanın, koruduğumuz bir kalesini içerir. Burada $m \le n$ gerekir. Bu doğrudur, çünkü $m - 1 = k \ge 1$ ve $n > (m - 1)^2 \ge m - 1$.
 :::
 
-@fig:cons-opening sağ tarafta $m = 3$ için örneği gösteriyor. Kaleler üçer sütunluk adımlarla yükselir ve üçer satırlık her grup, üçer sütunluk her bloğa rastlar. Sınır bize neyi hedefleyeceğimizi söyledi: sınırdaki $k$ bloğun hepsi hiçbir zaman boş olmamalıdır, bu yüzden ardışık herhangi $m$ satırın kaleleri dağınık durmalıdır.
+@fig:cons-opening sağ tarafta $m = 3$ için örneği gösteriyor. Kaleler üçer sütunluk adımlarla yükselir ve üçer satırlık her grup, üçer sütunluk her bloğa rastlar.
 
 $n = m^2$ durumu, bir örneğin nasıl bulunacağını da gösterir. Sınırın ispatı ardışık $k$ satırı ve $k$ sütunluk blokları kullandı. Sınırın kesin olduğu bir örnekte, ardışık $m$ satırın her kümesi, ardışık $m$ sütunluk her bloğa rastlamalıdır. Satırlar ve sütunlar aynı rolü oynar, bu da $i$ ile $j$'nin yer değiştirmesini akla getirir.
 

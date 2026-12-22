@@ -1,7 +1,7 @@
 ---
 title: Lindeberg-Feller teoremi
 source: content/P3-probability-theory/07-lindeberg-feller/03-lind-theorem.md
-source_hash: "55af79eb"
+source_hash: "725949a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ \frac{t^2}{2} - o(1) \le \frac{t^2}{2} \big(1 - L_n(\varepsilon)\big) + \frac
 Bu her $t$ için geçerlidir, dolayısıyla $L_n(\varepsilon) \to 0$ olur.
 :::
 
-Teoremin 2. maddesi Feller koşuluna ihtiyaç duyar. Bu koşul olmadan büyük bir terimin kendisi tam olarak normal olabilir. O zaman toplam, Lindeberg koşuluyla hiçbir ilgisi olmayan bir nedenle normaldir. @sec:lind-examples kısmında böyle bir dizi verilmiştir. 1. maddenin ispatı yalnızca @eq:lind-sum-bound sınırını ve çarpımları kullanır. $\delta = 1$ için Lyapunov koşuluyla aynı adımlar, $t^2 m_n \le 4$ olduğunda $\lvert \varphi_{S_n}(t) - e^{-t^2/2} \rvert \le (\lvert t \rvert^3/6) \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 + t^4 m_n / 8$ açık sınırını verir. Bu koşul, her $1 - t^2 \sigma_{n,k}^2/2$ çarpanının mutlak değerini en çok $1$ yapar.
+Teoremin 2. maddesi Feller koşuluna ihtiyaç duyar. Bu koşul olmadan büyük bir terimin kendisi tam olarak normal olabilir. O zaman toplam, Lindeberg koşuluyla hiçbir ilgisi olmayan bir nedenle normaldir. @sec:lind-examples kısmında böyle bir dizi verilmiştir.
 
 ## Lindeberg'in değiştirme ispatı
 
@@ -86,8 +86,6 @@ $u \le 0$ için $g(u) = 1$, $u \ge 1$ için $g(u) = 0$ ve $0 \le u \le 1$ için 
 $$ \mathbb{P}(S_n \le x) \le \mathbb{E} f(S_n) \le \Phi(x + \delta) + \frac{\lVert g''' \rVert}{\delta^3} \Big( \frac{\varepsilon}{6} + 0.27 \sqrt{m_n} \Big) + \frac{\lVert g'' \rVert}{\delta^2} L_n(\varepsilon) . $$
 Burada @prop:lind-lyapunov-implies gereğince $m_n \to 0$ ve $L_n(\varepsilon) \to 0$ olur. $\varepsilon$ keyfî olduğundan $\limsup_n \mathbb{P}(S_n \le x) \le \Phi(x + \delta)$ olur. $y \mapsto g((y - x + \delta)/\delta)$ fonksiyonu $\mathbf{1}\{y \le x - \delta\}$ ile $\mathbf{1}\{y \le x\}$ arasındadır ve aynı adımlar $\liminf_n \mathbb{P}(S_n \le x) \ge \Phi(x - \delta)$ sonucunu verir. $\delta \to 0$ alın ve @prop:wconv-cdf önermesini kullanın.
 :::
-
-Değiştirme ispatının ikinci bir kullanımı daha vardır. Üç sınırlı türevi olan her $f$ için $\mathbb{E} f(S)$ değerini doğrudan sınırlar. Küçük değişikliklerle, yalnızca toplamları için değil, birçok bağımsız değişkenin pürüzsüz fonksiyonları için de işler.
 
 ::: check chk:lind-theorem
 1. @thm:lind-lindeberg-feller ispatının 1. maddesinde Lindeberg koşulu nerede, Feller koşulu nerede kullanılır?

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C4-optimization/01-convex-sets/exercises.md
-source_hash: "ff460527"
+source_hash: "98e1aad4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $P$, $[0, 1]^3$ küpünün $x + y + z \le 2$ eşitsizliğiyle kesilmiş hâli ol
 
 1. $P$'nin köşelerini listelemek için `examples/C4/convex` paketindeki `Vertices` fonksiyonunu kullanın ve her köşede aktif olan kısıtları yazdırın.
 2. Bir köşe veren satır üçlülerini sayın: satırlar doğrusal bağımsızdır ve çözüm olurludur. Bu sayı neden köşe sayısından büyüktür?
-3. Listeyi örtüyle karşılaştırın: 7 eşitsizliğin her biri için aktif olduğu köşeleri sayın ve her birinin, aynı doğru üzerinde olmayan en az 3 köşesi bulunan bir yüz olduğunu kontrol edin. Bu sayımlardan ayrıt sayısı $E$'yi hesaplayın ve Euler formülünü ($V - E + F = 2$) kontrol edin.
+3. Listeyi örtüyle karşılaştırın. 7 eşitsizliğin her biri için aktif olduğu köşeleri sayın ve her birinin, aynı doğru üzerinde olmayan en az 3 köşesi bulunan bir yüz olduğunu kontrol edin. Bu sayımlardan ayrıt sayısı $E$'yi hesaplayın ve Euler formülünü ($V - E + F = 2$) kontrol edin.
 :::
 
 ::: exercise exr:cvxs-farkas-compute {level=2 compute=true}

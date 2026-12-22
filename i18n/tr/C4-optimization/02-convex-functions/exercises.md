@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/C4-optimization/02-convex-functions/exercises.md
-source_hash: "110fc922"
+source_hash: "7c7b8911"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $C$ boş olmayan kapalı bir dışbükey küme ve $x \in C$ olsun.
 :::
 
 ::: exercise exr:cvxf-quasiconvex-line {level=2}
-$f \colon \mathbb{R} \to \mathbb{R}$ sürekli olsun. $f$ fonksiyonunun ancak ve ancak şu üç durumdan biri geçerliyse yarı dışbükey olduğunu gösterin: $f$ artmayandır, $f$ azalmayandır ya da $f$ fonksiyonunun $(-\infty, c]$ üzerinde artmayan ve $[c, \infty)$ üzerinde azalmayan olduğu bir $c$ noktası vardır.
+$f \colon \mathbb{R} \to \mathbb{R}$ sürekli olsun. $f$ fonksiyonunun ancak ve ancak $f$ artmayansa, $f$ azalmayansa ya da $f$ fonksiyonunun $(-\infty, c]$ üzerinde artmayan ve $[c, \infty)$ üzerinde azalmayan olduğu bir $c$ noktası varsa yarı dışbükey olduğunu gösterin.
 :::
 
 ::: exercise exr:cvxf-monotone-convex {level=2}
@@ -79,7 +79,7 @@ theorem convexOn_sq_add_norm :
 :::
 
 ::: exercise exr:cvxf-continuity-proof {level=3}
-@thm:cvxf-continuity teoremini, ondan sonra verilen üç adımda ispatlayın. Adım 1'de $\delta$ sayısını, $x \pm \delta e_i$ köşeleri $\operatorname{dom} f$ kümesinin içinde kalacak şekilde seçin. Bu köşelere sahip, $B(x, \delta / \sqrt{n})$ yuvarını içeren çapraz politopu ve onun her noktasının köşelerinin bir dışbükey bileşimi olduğunu kullanın. Adım 3'te, $y \ne z$ olan $y, z \in B(x, r)$ için $w = z + r (z - y) / \lVert z - y \rVert$ alın ve $z$ noktasını $y$ ile $w$ noktalarının bir dışbükey bileşimi olarak yazın.
+@thm:cvxf-continuity teoremini, ondan sonra verilen üç adımda ispatlayın. Adım 1'de $\delta$ sayısını, $x \pm \delta e_i$ köşeleri $\operatorname{dom} f$ kümesinin içinde kalacak şekilde seçin. Sonra bu köşelere sahip, $B(x, \delta / \sqrt{n})$ yuvarını içeren çapraz politopu ve onun her noktasının köşelerinin bir dışbükey bileşimi olduğunu kullanın. Adım 3'te, $y \ne z$ olan $y, z \in B(x, r)$ için $w = z + r (z - y) / \lVert z - y \rVert$ alın ve $z$ noktasını $y$ ile $w$ noktalarının bir dışbükey bileşimi olarak yazın.
 :::
 
 ::: exercise exr:cvxf-cocoercive-proof {level=3}

@@ -1,12 +1,12 @@
 ---
 title: Limitler ve beklenen değerler
 source: content/P3-probability-theory/02-expectation-integral/03-pexp-limits.md
-source_hash: "bb590b04"
+source_hash: "cc2ef68c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılış örneğinde $X_n$ hemen hemen kesin olarak $0$'a yakınsıyordu ve her $n$ için $\mathbb{E}[X_n] = 1$ idi. Çok sayıda yolla yapılan bir simülasyon bu iki olguyu aynı anda gösterir. Üçüncü bir olguyu da gösterir: ortalamalar yakınsar, ama limitin ortalaması olan $0$'a değil, $1$'e yakınsar. Limitte kütle kaybolur, ama kütle kazanılmaz.
+Açılış örneğinde $X_n$ hemen hemen kesin olarak $0$'a yakınsıyordu ve her $n$ için $\mathbb{E}[X_n] = 1$ idi. Çok sayıda yolla yapılan bir simülasyon bu iki olguyu ve bir üçüncüsünü gösterir: ortalamalar yakınsar, ama limitin ortalaması olan $0$'a değil, $1$'e yakınsar. Limitte kütle kaybolur, ama kütle kazanılmaz.
 
 ::: example ex:pexp-spike-paths (Birçok yol üzerindeki sivri uçlar)
 Tohum $20$ ile $U$'nun $20\,000$ değerini çekin ve her yol üzerinde $X_n = n \, \mathbf{1}\{U < 1/n\}$ sivri ucuna bakın. Tablo; $X_n > \frac12$ olan yolların oranını, $X_n$'nin örneklem ortalamasını ve $n$ ile $4n$ arasındaki her $k$ için $X_k = 0$ olan yolların oranını verir.
@@ -22,15 +22,15 @@ Tohum $20$ ile $U$'nun $20\,000$ değerini çekin ve her yol üzerinde $X_n = n 
 
 ## Üç yakınsaklık teoremi
 
-N6, bir limitle bir integralin yerini değiştiren üç teoremi ispatlar. Bir olasılık uzayında bunlar şöyle okunur. $X_1, X_2, \ldots$ ve $X$ rastgele değişkenler olsun.
+N6, bir limitle bir integralin yerini değiştiren üç teoremi ispatlar. $X_1, X_2, \ldots$ ve $X$ rastgele değişkenleri için bunlar şöyle okunur.
 
 - Monoton yakınsaklık (@thm:mct-monotone). $0 \le X_1 \le X_2 \le \cdots$ ise ve $X_n$ hemen hemen kesin olarak $X$'e yakınsıyorsa, $[0, \infty]$ içinde $\mathbb{E}[X_n] \to \mathbb{E}[X]$ olur.
 - Fatou lemması (@thm:mct-fatou). $X_n \ge 0$ ise $\mathbb{E}[\liminf_n X_n] \le \liminf_n \mathbb{E}[X_n]$ olur.
 - Baskın yakınsaklık (@thm:mct-dominated). $X_n$ hemen hemen kesin olarak $X$'e yakınsıyorsa ve her $n$ için $|X_n| \le Y$ ile $\mathbb{E}[Y] < \infty$ ise $\mathbb{E}|X_n - X| \to 0$ olur, dolayısıyla $\mathbb{E}[X_n] \to \mathbb{E}[X]$ olur.
 
-Fatou lemması, @ex:pexp-spike-paths örneğindeki üçüncü olguyu açıklar. $X_n \ge 0$ için ve $X_n$ hemen hemen kesin olarak $X$'e yakınsıyorsa, limitin ortalaması ortalamaların alt limitinden büyük olamaz. Kütle limitte kaçabilir, ama ortaya çıkamaz. Sivri uçlar için sonlu ortalamalı bir baskın $Y$ yoktur: en küçük aday $\sup_n X_n$'dir, bu da yaklaşık $1/U$'dur ve $\mathbb{E}[1/U] = \infty$'dur.
+Fatou lemması, @ex:pexp-spike-paths örneğindeki üçüncü olguyu açıklar: kütle limitte kaçabilir, ama ortaya çıkamaz. Sivri uçlar için sonlu ortalamalı bir baskın $Y$ yoktur: en küçük aday $\sup_n X_n$'dir, bu da yaklaşık $1/U$'dur ve $\mathbb{E}[1/U] = \infty$'dur.
 
-Monoton yakınsaklık, negatif olmayan terimlerden oluşan bir serinin beklenen değerini verir: $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). Bununla P1'deki Wald özdeşliğinin (@thm:wald-identity) güçlü bir biçimini ispatlayabiliriz. Yeni biçim $N$'nin hiçbir momentini istemez. Terimlerin de $N$'den bağımsız olması gerekmez, yalnızca kullanılıp kullanılmadıklarını belirleyen olaydan bağımsız olmaları yeter.
+Monoton yakınsaklık, negatif olmayan terimlerden oluşan bir serinin beklenen değerini verir: $\mathbb{E}\big[\sum_n X_n\big] = \sum_n \mathbb{E}[X_n]$ (N6, @prop:mct-series). Bununla P1'deki Wald özdeşliğinin (@thm:wald-identity) güçlü bir biçimini ispatlarız. Bu biçim $N$'nin hiçbir momentini istemez. Terimlerin $N$'den bağımsız olması gerekmez, yalnızca kullanılıp kullanılmadıklarını belirleyen olaydan bağımsız olmaları yeter.
 
 ::: proposition prop:pexp-random-sum (Negatif olmayan terimler için Wald özdeşliği)
 $X_1, X_2, \ldots \ge 0$, ortak bir $\mu \in [0, \infty]$ ortalamasına sahip rastgele değişkenler olsun. $N$ de $\{0, 1, 2, \ldots\}$ içinde değer alan bir rastgele değişken olsun. Her $i \ge 1$ için $X_i$'nin $\{N \ge i\}$ olayından bağımsız olduğunu varsayın. O zaman şu eşitlik geçerlidir:
@@ -44,11 +44,11 @@ $$ \mathbb{E}\Big[\sum_{i=1}^N X_i\Big] = \sum_{i \ge 1} \mathbb{E}\big[X_i \mat
 Burada son adım, tam sayı değerli bir değişken için kuyruk formülüdür (@prop:tail-formula).
 :::
 
-Koşul, P1'deki gibi $N$ bütün diziden bağımsız olduğunda geçerlidir. $X_i$'ler bağımsız olduğunda ve $X_i$ terimini kullanmak anlamına gelen $N \ge i$ kararı yalnızca $X_1, \ldots, X_{i-1}$'e bağlı olduğunda da geçerlidir. O zaman $N$ bir durma zamanıdır; bu, Bölüm 10'un konusudur. Ortalaması $3$ olan Poisson $N$ ve ortalaması $1$ olan üstel $X_i$ için, tohum $6$ ile yapılan $200\,000$ çalıştırma rastgele toplamın ortalamasını $2.9996$ verir. Kesin değer $3$'tür.
+Koşul, P1'deki gibi $N$ bütün diziden bağımsız olduğunda geçerlidir. $X_i$'ler bağımsız olduğunda ve $X_i$ terimini kullanmak anlamına gelen $N \ge i$ kararı yalnızca $X_1, \ldots, X_{i-1}$'e bağlı olduğunda da geçerlidir. O zaman $N$ bir durma zamanıdır (Bölüm 10). Ortalaması $3$ olan Poisson $N$ ve ortalaması $1$ olan üstel $X_i$ için, tohum $6$ ile yapılan $200\,000$ çalıştırma rastgele toplamın ortalamasını $2.9996$ verir. Kesin değer $3$'tür.
 
 ## Ne kadar kütle kaçar
 
-Sivri uçlar limitte bütün ortalamalarını kaybeder. Sıradaki önerme kaybı her dizi için ölçer. $X_n$'yi bir $K$ düzeyinde, baskın yakınsaklığın denetlediği sınırlı bir parçaya ve $K$'nin üstündeki parçaya ayırır.
+Sivri uçlar limitte bütün ortalamalarını kaybeder. Sıradaki önerme kaybı her dizi için ölçer.
 
 ::: proposition prop:pexp-escape (Kaçan kütle)
 $X_n \ge 0$ olsun ve $X_n$ hemen hemen kesin olarak $X$'e yakınsasın; ayrıca $\mathbb{E}[X] < \infty$ olsun. O zaman $[0, \infty]$ içinde şu eşitlik geçerlidir:

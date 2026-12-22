@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/P3-probability-theory/13-brownian-motion/notes.md
-source_hash: "6e36c3b9"
+source_hash: "d0fe3a37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Louis Bachelier, 1900'de Paris borsasındaki fiyatları adil oyunların bir limi
 
 ## Buradan nereye
 
-P4, Brown hareketini genel olarak inşa eder. Güçlü Markov özelliğini, hareketin kendisi için yansıma ilkesini, Blumenthal yasasını ve Donsker teoremini ispatlar. Lévy süreçlerini ve difüzyonları inceler. Stokastik analiz, Itô integralini @thm:brown-quadratic-variation üzerine kurar. P7, Kolmogorov-Smirnov testi için Brown köprüsünü kullanır. P8, Gauss süreçlerinin supremumlarını inceler. N16 ise Wiener ölçüsü üzerindeki kaydırmayı inceler.
+P4, Brown hareketini genel olarak inşa eder. Güçlü Markov özelliğini, hareketin kendisi için yansıma ilkesini, Blumenthal yasasını ve Donsker teoremini ispatlar. Lévy süreçlerine ilk bir bakış atar. P6, Itô integralini @thm:brown-quadratic-variation üzerine kurar ve difüzyonları inceler. P7, Kolmogorov-Smirnov testi için Brown köprüsünü kullanır. P8, Gauss süreçlerinin supremumlarını inceler. N16 ise Wiener ölçüsü üzerindeki kaydırmayı inceler.
 
 ## Başka kitaplar
 

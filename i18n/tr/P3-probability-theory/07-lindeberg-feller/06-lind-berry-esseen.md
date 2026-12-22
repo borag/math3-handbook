@@ -1,7 +1,7 @@
 ---
 title: Berry-Esseen teoremi
 source: content/P3-probability-theory/07-lindeberg-feller/06-lind-berry-esseen.md
-source_hash: "6ad18c86"
+source_hash: "bf4b070c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,8 +61,6 @@ $$ \eta_T \ge \Delta_T(x_1) \ge \Big( \frac{\eta}{2} - \varepsilon \Big)(1 - q) 
 $1 - \cos Ty \le 2$ olduğundan $q \le 2 \int_h^\infty \frac{2}{\pi T y^2} \, dy = \frac{4}{\pi T h}$ ve $\frac{3\eta}{2} q \le \frac{6 \eta}{\pi T h} = \frac{12 m}{\pi T}$. $\varepsilon \to 0$ alalım: $\eta \le 2 \eta_T + 24m/(\pi T)$. Bunun yerine $\Delta(x_0) \le -\eta + \varepsilon$ ise, $s \le 0$, $x_1 = x_0 - h$ ve işaretler ters çevrilerek aynı adımlar aynı sınırı verir.
 :::
 
-$24m/(\pi T)$ terimi düzleştirmenin bedelidir. Büyük bir $T$ onu küçültür, ama o zaman integral doğrunun daha büyük bir kısmını kaplar ve orada $\varphi$ ile $\gamma$ daha çok farklılaşabilir. Teoremin ispatı $T$'yi $\sqrt{n}$ mertebesinde seçer.
-
 ## Teorem
 
 ::: theorem thm:lind-berry-esseen (Berry-Esseen teoremi)
@@ -86,7 +84,7 @@ $$ \frac{1}{\pi} \int_{-T}^{T} \frac{\lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \
 $\rho \ge 1$ ve $n \ge 10$ olduğundan $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. Üç sabit $0.3761$, $0.2013$ ve $2.2858$'dir ve toplamları $2.8632 < 3$'tür.
 :::
 
-$3$ sabiti en iyisi değildir. İspat her adımda kayıp verir: düzleştirme çekirdeği en iyisi değildir, $\lvert \varphi \rvert$ üzerindeki sınır kabadır ve hata terimleri toplanır. Esseen'in ilk ispatı $7.59$ verdi [@esseen1942]. Çok daha fazla emekle Shevtsova sabiti $0.4748$'e indirdi [@shevtsova2011] ve P1 onun sonucunu aktarır. Bütün dağılımlar için $0.4097$'nin altında hiçbir sabit geçerli değildir. Örnekte $d_n \sigma^3 \sqrt{n}/\rho$ oranı $p = 0.1$ için $0.31$ civarında, hilesiz madenî para için $0.40$ civarında kalır.
+$3$ sabiti en iyisi değildir. Esseen'in ilk ispatı $7.59$ verdi [@esseen1942]. Çok daha fazla emekle Shevtsova sabiti $0.4748$'e indirdi [@shevtsova2011] ve P1 onun sonucunu aktarır. Bütün dağılımlar için $0.4097$'nin altında hiçbir sabit geçerli değildir.
 
 Aynı yöntem, dağılımları farklı bağımsız terimler için de işler. O zaman $\rho/(\sigma^3 \sqrt{n})$ yerine, @def:lind-lyapunov tanımındaki Lyapunov oranı $\rho_n = \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ ($\delta = 1$ ile) gelir. Feller bu biçimde $6 \rho_n$ sınırını ispatlar [@feller1971]. @ex:lind-cycles-clt örneğindeki devirler için $d_n/\rho_n$ oranı, $n = 10, 10^2, \ldots, 10^5$ için $0.3254$, $0.3007$, $0.2873$, $0.2773$ ve $0.2756$'dır. Yani devir sayısına normal yaklaşımın hatası yaklaşık $0.28 \rho_n$'dir ve $n = 10^5$ için $\rho_n$ değeri $0.29$'dur. @fig:lind-opening içindeki resim ikisini de gösterir.
 

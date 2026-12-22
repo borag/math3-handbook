@@ -1,12 +1,12 @@
 ---
 title: Özet
 source: content/P3-probability-theory/03-independence-zero-one/summary.md
-source_hash: "cf11b15c"
+source_hash: "d28bb1e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- $\mathcal{F}_i$ σ-cebirleri, sonlu sayıda tanesinden birer olay alındığında çarpım kuralı geçerliyse bağımsızdır (@def:indep-sigma-algebras). Rastgele değişkenler, σ-cebirleri bağımsız olduğunda bağımsızdır. İki zarda $\sigma(X)$ ve $\sigma(Y)$, çarpım kuralının $4096$ testinin hepsinden geçer.
+- $\mathcal{F}_i$ σ-cebirleri, sonlu sayıda tanesinden birer olay alındığında çarpım kuralı geçerliyse bağımsızdır (@def:indep-sigma-algebras). Rastgele değişkenler, σ-cebirleri bağımsız olduğunda bağımsızdır.
 - Çarpım kuralını, σ-cebirleri üreten π-sistemlerinde kontrol etmek yeter (@thm:indep-pi-system). Bağımsız σ-cebirlerin ayrık grupları bağımsız σ-cebirler üretir (@thm:indep-grouping), bu yüzden bağımsız bir dizinin ayrık bloklarının fonksiyonları bağımsızdır.
 - Bağımsız değişkenlerin ortak dağılımı, dağılımlarının çarpımıdır (@prop:indep-product-law) ve bir çarpımın beklenen değeri, beklenen değerlerin çarpımıdır (@prop:indep-mean-product). Verilen dağılımlara sahip bağımsız diziler vardır ve Kolmogorov genişleme teoremi, sonlu parçalarının tutarlı dağılımlarından bir dizi kurar.
 - İkişerli bağımsızlık, bağımsızlıktan daha zayıftır. $k$ adil bitten, mod $2$ toplamlar $2^k - 1$ ikişerli bağımsız adil bit verir (@prop:indep-xor). İkişerli bağımsız değişkenlerin varyansları toplanır (@prop:indep-variance-pairwise), bu yüzden Chebyshev eşitsizliği ve zayıf yasa hâlâ geçerlidir. Bu bitler daha az rastgele bit ister ve bu, algoritmaları rastgelelikten arındırır.

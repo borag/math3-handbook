@@ -1,7 +1,7 @@
 ---
 title: Dışbükey fonksiyonlar
 source: content/C4-optimization/02-convex-functions/index.md
-source_hash: "8be4632f"
+source_hash: "9d083706"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,4 +33,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-N1'den, bir değişkenli [[convex-function|dışbükey fonksiyonlar]] ile Jensen eşitsizliğini bilmeniz gerekir (@def:convex-function, @prop:jensen-finite). N2'den [[gradient|gradyan]] ile [[hessian-matrix|Hesse matrisi]] (@def:gradient, @def:hessian), ortalama değer eşitsizliği (@thm:mean-value-inequality), Fermat kuralı (@thm:fermat-rn), testleri ve minimumlarıyla birlikte çok değişkenli [[convex-function-rn|dışbükey fonksiyonlar]] (@def:convex-function-rn, @prop:ext-convex-tangent, @prop:ext-convex-hessian, @thm:convex-critical-global) ve koersif fonksiyonların minimumlarının varlığı (@prop:ext-coercive-min) gerekir. N3'ten [[lipschitz-map|Lipschitz dönüşümleri]] (@def:mcont-lipschitz) gerekir. A1'den [[positive-semidefinite|pozitif yarı tanımlı]] matrisler (@def:positive-semidefinite), Rayleigh bölümü (@thm:rayleigh), tekil değer ayrışımı (@thm:svd) ve [[condition-number|koşul sayısı]] (@def:condition-number) gerekir. A2'den Courant-Fischer teoremi (@thm:man-courant-fischer) gerekir. Bölüm 1'den dışbükey bileşimler ve çokyüzlüler (@lem:cvxs-combinations, @prop:cvxs-intersection-halfspaces), izdüşüm, ayıran hiperdüzlemler ve destek hiperdüzlemleri (@thm:cvxs-projection, @eq:cvxs-obtuse, @thm:cvxs-separation, @thm:cvxs-supporting) gerekir.
+N1'den, bir değişkenli [[convex-function|dışbükey fonksiyonlar]] ile Jensen eşitsizliğini bilmeniz gerekir (@def:convex-function, @prop:jensen-finite). N2'den [[gradient|gradyan]] ile [[hessian-matrix|Hesse matrisi]] (@def:gradient, @def:hessian), ortalama değer eşitsizliği (@thm:mean-value-inequality) ve Fermat kuralı (@thm:fermat-rn) gerekir. Ayrıca testleri ve minimumlarıyla birlikte çok değişkenli [[convex-function-rn|dışbükey fonksiyonlar]] (@def:convex-function-rn, @prop:ext-convex-tangent, @prop:ext-convex-hessian, @thm:convex-critical-global) ve koersif fonksiyonların minimumlarının varlığı (@prop:ext-coercive-min) gerekir. N3'ten [[lipschitz-map|Lipschitz dönüşümleri]] (@def:mcont-lipschitz) gerekir. A1'den [[positive-semidefinite|pozitif yarı tanımlı]] matrisler (@def:positive-semidefinite), Rayleigh bölümü (@thm:rayleigh), tekil değer ayrışımı (@thm:svd) ve [[condition-number|koşul sayısı]] (@def:condition-number) gerekir. A2'den Courant-Fischer teoremi (@thm:man-courant-fischer) gerekir. Bölüm 1'den dışbükey bileşimler ve çokyüzlüler (@lem:cvxs-combinations, @prop:cvxs-intersection-halfspaces), izdüşüm, ayıran hiperdüzlemler ve destek hiperdüzlemleri (@thm:cvxs-projection, @eq:cvxs-obtuse, @thm:cvxs-separation, @thm:cvxs-supporting) gerekir.

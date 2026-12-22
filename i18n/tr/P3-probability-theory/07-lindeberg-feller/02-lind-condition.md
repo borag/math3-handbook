@@ -1,7 +1,7 @@
 ---
 title: Lindeberg koşulu
 source: content/P3-probability-theory/07-lindeberg-feller/02-lind-condition.md
-source_hash: "b2961197"
+source_hash: "24d9dab3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ $$ L_n(\varepsilon) = \frac{n}{nv} \mathbb{E}\big[ (Y_1 - \mu)^2 \, \mathbf{1}\{
 4. $c_n \le \varepsilon$ olunca $L_n(\varepsilon)$'un her terimi $0$ olur.
 :::
 
-Önermenin 4. maddesi, $c_n = 1/s_n$ alınarak devirleri ve rekorları kapsar. 2. madde ağır dizide koşulun neden bozulduğunu gösterir: en büyük varyansı $\frac34$'tür. Seyrek değerler Feller koşulunu sağlar, çünkü her pay $1/n$'dir; yine de Lindeberg koşulunu sağlamaz. $\delta = 1$ ile Lyapunov koşulu en çok kullanılandır: $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$ olmasını ister ve aynı toplam @sec:lind-berry-esseen kısmındaki Berry-Esseen sınırında görünür.
+Önermenin 4. maddesi, $c_n = 1/s_n$ alınarak devirleri ve rekorları kapsar. 2. madde ağır dizide koşulun neden bozulduğunu gösterir: en büyük varyansı $\frac34$'tür. $\delta = 1$ ile Lyapunov koşulu en çok kullanılandır: $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$ olmasını ister ve aynı toplam @sec:lind-berry-esseen kısmındaki Berry-Esseen sınırında görünür.
 
 ::: example ex:lind-lyapunov-signs (Ağırlıklı işaretler için Lyapunov koşulu)
 $a_k = k$ olan işaretler için $\mathbb{E}\lvert X_{n,k} \rvert^3 = k^3 / s_n^3$'tür. $\sum_{k \le n} k^3 = n^2 (n + 1)^2 / 4$ ve $s_n^2 \ge n^3/3$ ile

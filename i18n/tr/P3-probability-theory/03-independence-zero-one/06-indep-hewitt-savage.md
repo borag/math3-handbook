@@ -1,12 +1,12 @@
 ---
 title: Değiştirilebilir olaylar ve Hewitt-Savage yasası
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
-source_hash: "5dd10c25"
+source_hash: "b8ec23dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kolmogorov'un yasası, bir dizinin ilk terimlerini görmeyen olayları kapsar. Bazı olaylar her terimi görür ve yine de olasılıkları $0$ ya da $1$ olur. $S_n = X_1 + \cdots + X_n$ rastgele yürüyüşü bunun başlıca örneğidir: yürüyüşün sonsuz kez $0$'a dönüp dönmediği her adıma bağlıdır, ama ilk adımların sırasına bağlı değildir.
+Kuyruk olayı olmayan bazı olayların da olasılığı $0$ ya da $1$'dir. $S_n = X_1 + \cdots + X_n$ rastgele yürüyüşünün sonsuz kez $0$'a dönüp dönmediği her adıma bağlıdır, ama ilk adımların sırasına bağlı değildir.
 
 ::: example ex:indep-walk-returns (Bir rastgele yürüyüşün dönüşleri)
 Adımlar $X_n$ bağımsız olsun ve olasılığı $p$ ile $+1$, olasılığı $1 - p$ ile $-1$ olsun. Program her biri $10^4$ adımlı $10000$ yürüyüş çalıştırır. Her yürüyüşün bir zamanda $0$'a dönüp dönmediğini ve $1000$ numaralı adımda ya da sonrasında bir zamanda dönüp dönmediğini kaydeder.
@@ -68,11 +68,9 @@ Değiştirilebilir σ-cebir daha büyüktür. Kuyruk olayı olmayan değiştiril
 2. $\{\limsup_n S_n > 0\}$ ve $\limsup_n S_n$ değişkeni;
 3. $[-1, 1]$ gibi sınırlı bir Borel kümesi $C$ için $\{S_n \in C \text{ olacak biçimde sonsuz çoklukta } n\}$.
 
-Her durumda, ilk $k$ yerin bir permütasyonu $n \ge k$ için $S_n$'yi değiştirmez.
-
 ## Hewitt-Savage 0-1 yasası
 
-İspat, değiştirilebilir bir olayı ilk $n$ adımın bir olayıyla yaklaşık olarak ifade eder. Sonraki lemma, $\sigma(X_1, X_2, \ldots)$ içindeki her olayın böyle yaklaşımlarının olduğunu söyler.
+İspat, değiştirilebilir bir olayı ilk $n$ adımın bir olayıyla yaklaşık olarak ifade eder.
 
 ::: lemma lem:indep-approximation (Sonlu bir parçayla yaklaşım)
 $\mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots$ σ-cebirler olsun ve $A \in \sigma\big(\bigcup_n \mathcal{F}_n\big)$ olsun. Her $\varepsilon > 0$ için $\mathbb{P}(A \mathbin{\triangle} A_n) < \varepsilon$ olacak biçimde $n$ ve $A_n \in \mathcal{F}_n$ vardır.

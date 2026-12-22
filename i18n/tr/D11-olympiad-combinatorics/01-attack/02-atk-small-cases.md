@@ -1,7 +1,7 @@
 ---
 title: Küçük durumlar ve tablolar
 source: content/D11-olympiad-combinatorics/01-attack/02-atk-small-cases.md
-source_hash: "a4622d68"
+source_hash: "0ff1bf18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bir problemde $n$ parametresi varsa, yapılacak en ucuz şey problemi $n = 1, 2,
 ## Josephus çemberi
 
 ::: example ex:atk-josephus (Josephus çemberi)
-$1, 2, \dots, n$ diye numaralanmış insanlar bu sırayla bir çember oluşturur. Çemberde dolaşırken 1. kişiyi atlarız, 2. kişiyi çıkarırız, 3. kişiyi atlarız, 4. kişiyi çıkarırız ve böyle sürer: ayakta kalanlardan her ikinci kişi ayrılır ve sayış çemberde, geriye bir kişi kalana kadar devam eder. Kalan kişinin numarasına, yani hayatta kalana $J(n)$ deyin. $J(n)$'yi bulun.
+$1, 2, \dots, n$ diye numaralanmış insanlar bu sırayla bir çember oluşturur. Çemberde dolaşırken 1. kişiyi atlarız, 2. kişiyi çıkarırız, 3. kişiyi atlarız, 4. kişiyi çıkarırız ve böyle sürer. Ayakta kalanlardan her ikinci kişi ayrılır ve sayış çemberde, geriye bir kişi kalana kadar devam eder. Kalan kişinin numarasına, yani hayatta kalana $J(n)$ deyin. $J(n)$'yi bulun.
 :::
 
 Problemin arkasındaki hikâye, birinci yüzyılda yaşamış tarihçi Flavius Josephus'a uzanır. Notlar bunu anlatır. Önce problemi okuyun. Verilen: $n$ kişi ve sabit bir kural. İstenen: her $n$ için bir sayı. Yani cevap, $J(n)$'yi $n$'den oyunu oynamaktan daha hızlı hesaplayan bir formül ya da kuraldır.

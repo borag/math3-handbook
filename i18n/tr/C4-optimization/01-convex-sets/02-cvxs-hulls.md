@@ -1,7 +1,7 @@
 ---
 title: Dışbükey örtüler ve Carathéodory teoremi
 source: content/C4-optimization/01-convex-sets/02-cvxs-hulls.md
-source_hash: "217811db"
+source_hash: "a095acec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Düzlemde, hepsi aynı doğru üzerinde olmayan sonlu sayıda noktanın örtüs�
 Düzlemde on iki nokta ve dışbükey örtüleri: köşeleri $(-1, 2)$, $(0, 0)$, $(3, \frac12)$, $(4, 2)$, $(3, 4)$ ve $(1, \frac72)$ olan bir altıgen. Örtünün $p = (2, 2)$ noktası, noktalardan üçünün $\frac14 (0, 0) + \frac{5}{12} (4, 2) + \frac13 (1, \frac72)$ dışbükey bileşimidir; @thm:cvxs-caratheodory düzlemde bunu vaat eder.
 :::
 
-A. Andrew'un yöntemi, düzlemdeki $m$ noktanın örtüsünü $O(m \log m)$ işlemde bulur [@andrew1979]. Noktaları koordinatlarına göre sıralar, sonra üzerlerinden iki kez geçer: sınırın alt kısmı için soldan sağa, üst kısmı için geri dönerek. Her adımda sola dönen bir nokta zinciri tutar. `convex` paketinin `Hull2D` fonksiyonu bunu çalıştırır ve `TestHull2D` testi onu yedi nokta üzerinde denetler. Bu noktalardan biri örtünün içinde, biri bir kenar üzerindedir.
+A. Andrew'un yöntemi, düzlemdeki $m$ noktanın örtüsünü $O(m \log m)$ işlemde bulur [@andrew1979]. Noktaları koordinatlarına göre sıralar, sonra üzerlerinden iki kez geçer: sınırın alt kısmı için soldan sağa, üst kısmı için geri dönerek. Her geçişte, her adımda sola dönen bir nokta zinciri tutar. `convex` paketinin `Hull2D` fonksiyonu bunu çalıştırır ve `TestHull2D` testi onu yedi nokta üzerinde denetler. Bu noktalardan biri örtünün içinde, biri bir kenar üzerindedir.
 
 ## Carathéodory teoremi
 

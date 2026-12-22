@@ -1,12 +1,12 @@
 ---
 title: Kullanım alanları
 source: content/P3-probability-theory/03-independence-zero-one/07-indep-uses.md
-source_hash: "b5da1291"
+source_hash: "26392fe3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir 0-1 yasası, “olasılık nedir?” biçimindeki soruyu “$0$ mı, $1$ mi?” sorusuna çevirir. O zaman kaba bir sınır ya da bir yöne işaret eden bir simülasyon cevabı belirleyebilir. Bu kısım üç kullanım gösterir: rastgele bir seri, perkolasyon ve normal sayılar.
+Bu kısım 0-1 yasalarının üç kullanımını gösterir: rastgele bir seri, perkolasyon ve normal sayılar.
 
 ## Rastgele bir seri
 
@@ -23,11 +23,11 @@ $\varepsilon_1, \varepsilon_2, \ldots$ bağımsız adil işaretler olsun, yani h
 $a = 1$ için her kısmi toplam dizisi, her tohumda farklı bir değerde oturuyor gibi görünür. $a = \frac12$ için kısmi toplamlar yaklaşık $1$ ya da daha fazla oynamaya devam eder.
 :::
 
-$\{\sum_n \varepsilon_n / n^a \text{ yakınsar}\}$ olayı işaretlerin bir kuyruk olayıdır, bu yüzden olasılığı @thm:indep-kolmogorov-01 gereğince $0$ ya da $1$'dir. Tablo, $a = 1$ için $1$'i, $a = \frac12$ için $0$'ı düşündürür. Bölüm 4 bunu ispatlar: ortalanmış bağımsız terimler için $\sum_n \operatorname{Var}(X_n) < \infty$ ise seri hemen hemen kesin yakınsar. Dolayısıyla $\sum_n \varepsilon_n / n^a$ serisi $a > \frac12$ için hemen hemen kesin yakınsar. $a \le \frac12$ için Bölüm 4'teki üç seri teoremi gereğince hemen hemen kesin ıraksar. Toplam bir kuyruk değişkeni değildir ve tablo onun örnekleme bağlı olduğunu gösterir. Dağılımı Bölüm 4'ün konusudur.
+$\{\sum_n \varepsilon_n / n^a \text{ yakınsar}\}$ olayı işaretlerin bir kuyruk olayıdır, bu yüzden olasılığı @thm:indep-kolmogorov-01 gereğince $0$ ya da $1$'dir. Tablo, $a = 1$ için $1$'i, $a = \frac12$ için $0$'ı düşündürür. Bölüm 4 bunu ispatlar: ortalanmış bağımsız terimler için $\sum_n \operatorname{Var}(X_n) < \infty$ ise seri hemen hemen kesin yakınsar. Dolayısıyla $\sum_n \varepsilon_n / n^a$ serisi $a > \frac12$ için hemen hemen kesin yakınsar. $a \le \frac12$ için Bölüm 4'teki üç seri teoremi gereğince hemen hemen kesin ıraksar. Toplamın dağılımı Bölüm 4'ün konusudur.
 
 ## Perkolasyon
 
-$\mathbb{Z}^2$ kare kafesi üzerindeki ayrıt perkolasyonunda, komşu iki nokta arasındaki her ayrıt $p$ olasılıkla açık, aksi hâlde kapalıdır ve bu durumlar bağımsızdır. Açık bir küme, açık ayrıtlarla birbirine bağlı noktalar kümesidir. Broadbent ve Hammersley modeli 1957'de bir akışkanın gözenekli bir malzemeden geçişi için ortaya attı [@broadbent1957].
+$\mathbb{Z}^2$ kare kafesi üzerindeki ayrıt perkolasyonunda, komşu iki nokta arasındaki her ayrıt $p$ olasılıkla açık, aksi hâlde kapalıdır ve bu durumlar bağımsızdır. Açık bir küme, açık ayrıtlarla birbirine bağlı noktalar kümesidir.
 
 ::: example ex:indep-percolation (Bir kutuyu geçmek)
 Program, $L \times L$ noktalık bir ızgaranın her ayrıtını $p$ olasılıkla açar ve açık bir yolun sol kenarı sağ kenara bağlayıp bağlamadığını sorar. Noktalar üzerinde bir ayrık küme yapısı (birleştir-bul) kullanır. Tohum $8$ ve her $(p, L)$ ikilisi için $400$ örnekle şu geçiş oranlarını bulur:
@@ -77,7 +77,7 @@ Sonsuz bir kümenin olasılığı $p$'nin azalmayan bir fonksiyonudur, bu yüzde
 
 $U$, $[0, 1)$ üzerinde düzgün olsun ve ikili basamakları $D_1, D_2, \ldots$ olsun. Bunlar @prop:pspace-three-models gereğince bağımsız adil bitlerdir. $U$ sayısına, her $k$ için $k$ basamaklı her blok $U$'nun basamaklarında $2^{-k}$ sıklığıyla göründüğünde $2$ tabanında normal denir. $U$'nun $2$ tabanında normal olması olayı basamakların bir kuyruk olayıdır. Sonlu sayıda basamağı değiştirmek her blok sayısını sınırlı bir miktarda değiştirir ve bu sıklıkları değiştirmez. Dolayısıyla normallik olasılığı $0$ ya da $1$'dir.
 
-0-1 yasası hangisi olduğunu belirlemez. Güçlü yasa belirler: Borel 1909'da hemen hemen her sayının normal olduğunu gösterdi [@borel1909]. Argüman P1'deki @cor:lln-frequency sonucunda ve @exr:lln-borel-normal alıştırmasındadır. Yani olasılık $1$'dir, yine de $\sqrt 2$ ya da $\pi$ sayısının $2$ tabanında normal olup olmadığını kimse bilmiyor. 0-1 yasası hemen hemen her dizi hakkında konuşur, verilmiş tek bir sayı hakkında bir şey söylemez.
+0-1 yasası hangisi olduğunu belirlemez. Güçlü yasa belirler: Borel 1909'da hemen hemen her sayının normal olduğunu gösterdi [@borel1909]. Argüman P1'deki @cor:lln-frequency sonucunda ve @exr:lln-borel-normal alıştırmasındadır. Yani olasılık $1$'dir, yine de $\sqrt 2$ ya da $\pi$ sayısının $2$ tabanında normal olup olmadığını kimse bilmiyor.
 
 ::: check chk:indep-uses
 1. $\{\sum_n \varepsilon_n / n \le 1\}$ olayı işaretlerin bir kuyruk olayı mıdır? Olasılığı neden kesin olarak $0$ ile $1$ arasındadır?

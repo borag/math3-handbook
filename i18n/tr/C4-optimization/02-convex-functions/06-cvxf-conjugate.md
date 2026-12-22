@@ -1,7 +1,7 @@
 ---
 title: Dışbükey eşlenik
 source: content/C4-optimization/02-convex-functions/06-cvxf-conjugate.md
-source_hash: "608e213a"
+source_hash: "edb9299f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Eşitlik, her $z$ için $\langle y, x \rangle - f(x) \ge \langle y, z \rangle - 
 
 ## Çift eşlenik
 
-$f^*$'ın eşleniği, *çift eşlenik* $f^{**}$'dır. @eq:cvxf-fenchel-young gereğince her $y$ için $\langle x, y \rangle - f^*(y) \le f(x)$ olur, dolayısıyla $f^{**} \le f$ olur. $f$'nin altında kalan bir afin fonksiyon varsa, $f^{**}$ bu tür bütün fonksiyonların supremumudur. @fig:cvxf-conjugate (b) içindeki çift kuyu için bu, dışbükey zarftır, yani $f$'nin altında kalan en büyük dışbükey fonksiyondur: $[-1, 1]$ üzerinde kuyu $0$'ın üstündedir ve $0$ yatay doğrusu orada en iyi afin alt sınırdır. Epigrafı kapalı bir küme olan fonksiyona *kapalı* denir. Fenchel-Moreau teoremi, $f^{**} = f$ için gerekenin tam da dışbükeylik ve kapalılık olduğunu söyler.
+$f^*$'ın eşleniği, *çift eşlenik* $f^{**}$'dır. @eq:cvxf-fenchel-young gereğince her $y$ için $\langle x, y \rangle - f^*(y) \le f(x)$ olur, dolayısıyla $f^{**} \le f$ olur. $f$'nin altında kalan bir afin fonksiyon varsa, $f^{**}$ bu tür bütün fonksiyonların supremumudur. @fig:cvxf-conjugate (b) içindeki çift kuyu için bu, dışbükey zarftır, yani $f$'nin altında kalan en büyük dışbükey fonksiyondur. $[-1, 1]$ üzerinde kuyu $0$'ın üstündedir ve $0$ yatay doğrusu orada en iyi afin alt sınırdır. Epigrafı kapalı bir küme olan fonksiyona *kapalı* denir. Fenchel-Moreau teoremi, $f^{**} = f$ için gerekenin tam da dışbükeylik ve kapalılık olduğunu söyler.
 
 ::: theorem thm:cvxf-biconjugate (Fenchel-Moreau)
 $f$ has, dışbükey ve kapalı olsun. O zaman $f^{**} = f$ olur.
@@ -66,7 +66,7 @@ $f^*$'ın has olduğunu kullandık. $f$ has olduğu için $f^* > -\infty$'dur. $
 
 @prop:cvxf-fenchel-young-equality ve teorem gereğince, $f$ has, dışbükey ve kapalı ise şu denklik geçerlidir:
 $$ y \in \partial f(x) \iff x \in \partial f^*(y) . $$ {#eq:cvxf-inverse-subgradient}
-$f^*$'ın alt diferansiyeli, $f$'ninkinin tersidir. $A$ pozitif tanımlı olmak üzere $f = \frac12 x^{\mathsf T} A x$ için $\nabla f(x) = Ax$ ve $\nabla f^*(y) = A^{-1} y$ olur. Bu takas, @sec:cvxf-strong-smooth kısmındaki iki sabitin de yerini değiştirir: kapalı, has ve dışbükey bir $f$, ancak ve ancak $f^*$ türevlenebilir ve $\frac{1}{\mu}$-düzgün ise $\mu$-kuvvetli dışbükeydir (yani $f - \frac{\mu}{2} \lVert x \rVert^2$ dışbükeydir) [@rockafellar1998, Önerme 12.60]. Bölüm 4, kuvvetli dışbükey bir problemin dualini pürüzsüz yapmak için bu takası kullanır.
+$f^*$'ın alt diferansiyeli, $f$'ninkinin tersidir. $A$ pozitif tanımlı olmak üzere $f = \frac12 x^{\mathsf T} A x$ için $\nabla f(x) = Ax$ ve $\nabla f^*(y) = A^{-1} y$ olur. Bu takas, @sec:cvxf-strong-smooth kısmındaki iki sabitin de yerini değiştirir. Kapalı, has ve dışbükey bir $f$, ancak ve ancak $f^*$ türevlenebilir ve $\frac{1}{\mu}$-pürüzsüz ise $\mu$-kuvvetli dışbükeydir (yani $f - \frac{\mu}{2} \lVert x \rVert^2$ dışbükeydir) [@rockafellar1998, Önerme 12.60]. Bölüm 4, kuvvetli dışbükey bir problemin dualini pürüzsüz yapmak için bu takası kullanır.
 
 ## Ayrık Legendre dönüşümü
 

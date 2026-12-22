@@ -1,7 +1,7 @@
 ---
 title: Bir rastgele değişkenin σ-cebiri
 source: content/P3-probability-theory/01-measure-foundations/04-pspace-generated.md
-source_hash: "aec7b331"
+source_hash: "0aba00fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Böyle artan bir σ-cebir dizisi bir filtrasyondur ve Bölüm 10'un konusudur. B
 
 ## Doob-Dynkin lemması
 
-@ex:pspace-dice-partition örneğinde $Y$ değişkeni $X$'in her hücresinde sabittir, dolayısıyla $X$'in bir fonksiyonudur. Sıradaki sonuç bunun genel olarak geçerli olduğunu söyler: $\sigma(X)$'in karar verdiği gerçek bir değişken, $X$'in ölçülebilir bir fonksiyonudur. Buna **Doob-Dynkin lemması** (Doob-Dynkin lemma) denir. @fig:pspace-doob-dynkin içindeki resim fikri gösterir.
+@ex:pspace-dice-partition örneğinde $Y$ değişkeni $X$'in her hücresinde sabittir, dolayısıyla $X$'in bir fonksiyonudur. **Doob-Dynkin lemması** (Doob-Dynkin lemma) bunun genel olarak geçerli olduğunu söyler. @fig:pspace-doob-dynkin içindeki resim fikri gösterir.
 
 ::: figure fig:pspace-doob-dynkin {fig=p3-pspace-doob-dynkin width=0.9}
 $\sigma(X)$-ölçülebilir bir $Y$ değişkeni $X$'in her hücresinde sabittir, bu yüzden $X$'in değerleri üzerinden yazılabilir: $Y = g(X)$. Burada $X$, @fig:pspace-partition içindeki üç değeri alır ve $g(-1) = g(1) = 1$, $g(0) = 0$ ile $Y = |X|$ elde edilir.
@@ -62,9 +62,7 @@ Karşıtı için $Y$'nin $\sigma(X)$-ölçülebilir olduğunu varsayalım. N6'da
 *Limitler.* Genel durumda $h_n(y) = \max(-n, \min(n, 2^{-n} \lfloor 2^n y \rfloor))$ olsun. Her $h_n$ sonlu sayıda değer alan bir Borel fonksiyonudur ve her gerçek $y$ için $h_n(y) \to y$ olur. $Y_n = h_n(Y)$ değişkeni basit ve $\sigma(X)$-ölçülebilirdir, bu yüzden ikinci adım gereğince ölçülebilir bir $g_n$ ile $Y_n = g_n(X)$ olur. $L$, $g_n(e)$ dizisinin $\mathbb{R}$ içinde yakınsadığı $e \in E$ elemanlarının kümesi olsun. @ex:pspace-limits örneğindeki argümanla $L \in \mathcal{E}$ olur. $L$ üzerinde $g = \lim_n g_n$ ve $L$ dışında $g = 0$ alalım. O zaman $g$ ölçülebilirdir. Her $\omega$ için $g_n(X(\omega)) = Y_n(\omega)$ dizisi $Y(\omega)$'ya yakınsar, dolayısıyla $X(\omega) \in L$ ve $g(X(\omega)) = Y(\omega)$ olur.
 :::
 
-İspat olasılık $\mathbb{P}$'yi hiç kullanmadı ve $\mathbb{R}^n$ değerli bir $Y$ için de aynısı koordinat koordinat geçerlidir (@exr:pspace-doob-dynkin-vector). $g$ fonksiyonu tek değildir. $X$'in görüntü kümesi dışındaki değerleri serbesttir ve önemli değildir. Mathlib lemmayı standart Borel uzayındaki değerler için `Measurable.exists_eq_measurable_comp` olarak ifade eder ve @exr:pspace-lean alıştırmasında bu ifade Lean'de kontrol edilir.
-
-Lemma, koşullamanın iki bakış açısını birbirine bağlar. P1, Bölüm 8, kesikli bir $X$ için $\mathbb{E}[Y \mid X]$'i $X$'in bir $g(X)$ fonksiyonu olarak tanımladı. Bölüm 9, bir $\mathcal{G}$ σ-cebiri için $\mathbb{E}[Y \mid \mathcal{G}]$'yi $\mathcal{G}$-ölçülebilir bir değişken olarak tanımlar. $\mathcal{G} = \sigma(X)$ alındığında lemma, ikisinin aynı türden nesne olduğunu söyler: $\sigma(X)$-ölçülebilir bir değişken, $X$'in bir fonksiyonudur.
+İspat olasılık $\mathbb{P}$'yi hiç kullanmadı ve $\mathbb{R}^n$ değerli bir $Y$ için de aynısı koordinat koordinat geçerlidir (@exr:pspace-doob-dynkin-vector). $g$ fonksiyonu tek değildir, çünkü $X$'in görüntü kümesi dışındaki değerleri serbesttir. @exr:pspace-lean alıştırmasında lemma Lean'de kontrol edilir.
 
 ::: example ex:pspace-sum-max (Bir ikilinin karar verdiği şeyler)
 $X_1$ ve $X_2$ iki zarda gelen sayılar, $S = X_1 + X_2$ ve $M = \max(X_1, X_2)$ olsun. $M$, $S$'nin bir fonksiyonu mudur? Hayır: $S = 7$ hem $(1, 6)$ için, $M = 6$ ile, hem de $(3, 4)$ için, $M = 4$ ile geçerlidir. Yani $M$, $\sigma(S)$-ölçülebilir değildir ve lemma gereğince $M = g(S)$ olacak bir $g$ yoktur. $(X_1, X_2)$ ikilisi, sıra dikkate alınmazsa, $(S, M)$'nin bir fonksiyonu mudur? Evet: küçük sayı $S - M$'dir. Yani $\sigma(S, M) = \sigma(\min(X_1, X_2), \max(X_1, X_2))$. Bu σ-cebirin $21$ hücresi vardır; bunlar sırasız sayı ikilileridir. $36$ hücreli $\sigma(X_1, X_2)$'den küçüktür.

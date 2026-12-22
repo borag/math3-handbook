@@ -1,7 +1,7 @@
 ---
 title: Ortak bölenler
 source: content/S10-integers-and-rational-numbers/08-gcd-lcm/01-common-divisors.md
-source_hash: "4e1e2560"
+source_hash: "c32504e6"
 translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---

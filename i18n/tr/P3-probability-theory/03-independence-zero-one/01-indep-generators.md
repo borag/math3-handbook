@@ -1,7 +1,7 @@
 ---
 title: Üreteçler üzerinde bağımsızlık testi
 source: content/P3-probability-theory/03-independence-zero-one/01-indep-generators.md
-source_hash: "bd04e5a1"
+source_hash: "52fa6f0c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Rastgele değişkenler için bu, P1'deki @def:independent-random-variables tanı
 
 ## Bir π-sistemi yeterlidir
 
-@ex:indep-two-dice örneğindeki dikdörtgenler bir π-sistemi oluşturur: ikisinin kesişimi yine bunlardan biridir. Bölüm 1, bir olasılığın, σ-cebiri üreten bir π-sistemi üzerindeki değerleriyle belirlendiğini gösterdi (@thm:pspace-law-unique). Aynı argüman, N6'daki π-λ teoremiyle (@thm:salg-pi-lambda) birlikte, bağımsızlığın bir π-sistemi üzerinde belirlendiğini ispatlar.
+@ex:indep-two-dice örneğindeki dikdörtgenler bir π-sistemi oluşturur. Bölüm 1, bir olasılığın, σ-cebiri üreten bir π-sistemi üzerindeki değerleriyle belirlendiğini gösterdi (@thm:pspace-law-unique). Aynı argüman, N6'daki π-λ teoremiyle (@thm:salg-pi-lambda) birlikte, bağımsızlığın bir π-sistemi üzerinde belirlendiğini ispatlar.
 
 ::: theorem thm:indep-pi-system (Bağımsızlık π-sistemleri üzerinde kontrol edilir)
 $(\mathcal{P}_i)_{i \in I}$, her biri bir π-sistemi olan olay sınıfları olsun. $\mathcal{P}_i$ sınıfları bağımsızsa $\sigma(\mathcal{P}_i)$ σ-cebirleri de bağımsızdır.
@@ -82,7 +82,7 @@ Demek ki $\mathcal{D}$ bir Dynkin sistemi, yani λ-sistemidir (@def:salg-dynkin)
 Böylece $\sigma(\mathcal{P}_{j_0})$ ve $j \ne j_0$ için $\mathcal{P}_j$ sınıfları bağımsızdır. Her sınıf hâlâ bir π-sistemidir, bu yüzden aynı adım $J$'nin bir sonraki indeksine uygulanır. $|J|$ adım sonra her $\mathcal{P}_j$, $\sigma(\mathcal{P}_j)$ ile değiştirilmiş olur.
 :::
 
-Varsayım yalnızca $J$ ailesinin tamamı için değil, her sonlu alt aile için gereklidir. İspatın Adım 1'inde daha küçük aile $\Omega \in \mathcal{D}$ sonucunu verir. $\Omega$ her $\mathcal{P}_i$ içinde yer alıyorsa, dikdörtgenlerde olduğu gibi, tüm aile için koşul daha küçük ailelerin koşullarını içerir.
+Varsayım her sonlu alt aile için gereklidir, çünkü ispatın Adım 1'i daha küçük aileyi kullanır. $\Omega$ her $\mathcal{P}_i$ içinde yer alıyorsa, dikdörtgenlerde olduğu gibi, tüm aile için koşul daha küçük ailelerin koşullarını içerir.
 
 $\{X \le x\}$, $x \in \mathbb{R}$ olayları, $\sigma(X)$'i üreten bir π-sistemi oluşturur. Böylece teorem, P1'deki dağılım fonksiyonları cinsinden bağımsızlık ölçütünü verir (@exr:indep-joint-cdf): $X_1, \ldots, X_n$ gerçek rastgele değişkenleri, ancak ve ancak şu eşitlik sağlanıyorsa bağımsızdır:
 $$ \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n) = \prod_{k=1}^{n} \mathbb{P}(X_k \le x_k) \quad \text{şu değerlerin hepsi için: } x_1, \ldots, x_n \in \mathbb{R} . $$
@@ -90,7 +90,7 @@ Bölüm 1'deki madenî para atışları için $\{X_1 = b_1, \ldots, X_n = b_n\}$
 
 ## Bağımsız bir ailenin blokları
 
-Bağımsız bir dizi, P1'deki maymun örneğinde olduğu gibi bloklara bölünebilir (@ex:cp-monkey). Her blok bir σ-cebir verir. Sonraki teorem bu σ-cebirlerin yine bağımsız olduğunu söyler. Bu bölümdeki hemen her ispatta kullanılır.
+Bağımsız bir dizi, P1'deki maymun örneğinde olduğu gibi bloklara bölünebilir (@ex:cp-monkey). Her blok bir σ-cebir verir.
 
 @fig:indep-grouping içindeki resim, on iki değişken için böyle blokları gösterir.
 

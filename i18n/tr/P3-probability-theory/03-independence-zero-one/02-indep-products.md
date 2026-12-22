@@ -1,12 +1,12 @@
 ---
 title: Çarpım ölçüleri ve varlık
 source: content/P3-probability-theory/03-independence-zero-one/02-indep-products.md
-source_hash: "95ef1299"
+source_hash: "c18ac772"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bağımsızlık, ortak dağılımın bir özelliğidir. İki rastgele değişken için bu özellik, ortak dağılımın iki dağılımın çarpımı olduğunu söyler. Ölçülerin çarpımları da N6, Bölüm 7'nin konusudur. Bu kısım iki dili birleştirir ve hangi bağımsız ailelerin var olduğunu sorar.
+Bağımsızlık, ortak dağılımın dağılımların çarpımı olduğunu söyler. Ölçülerin çarpımları da N6, Bölüm 7'nin konusudur. Bu kısım iki dili birleştirir ve hangi bağımsız ailelerin var olduğunu sorar.
 
 ::: example ex:indep-diagonal (Bir çarpım dağılımı ve bir köşegen dağılımı)
 $X$ ve $Y$ bağımsız olsun ve $(0, 1)$ üzerinde düzgün olsun. $(X, Y)$ ikilisi birim kare üzerinde düzgündür: dağılımı her $(a, b] \times (c, d]$ dikdörtgenine, alanı olan $(b - a)(d - c)$ olasılığını verir. Böylece $\mathbb{P}(X + Y \le 1) = \frac12$ olur, bu bir üçgenin alanıdır ve
@@ -28,7 +28,7 @@ $$ \mu_{(X, Y)}(B \times C) = \mathbb{P}(X \in B, Y \in C), \qquad (\mu_X \otime
 İki dağılım eşitse bu iki sayı bütün $B$ ve $C$ için eşittir ve bu, $\sigma(X)$ ile $\sigma(Y)$'nin bağımsızlığıdır. Tersine, $X$ ve $Y$ bağımsızsa iki olasılık dikdörtgenler üzerinde aynıdır. Dikdörtgenler $\mathcal{E} \otimes \mathcal{G}$'yi üreten bir π-sistemi oluşturur, bu yüzden iki olasılık @thm:pspace-law-unique gereğince $\mathcal{E} \otimes \mathcal{G}$ üzerinde aynıdır. $n$ çarpan için ispat aynıdır, yalnızca $B_1 \times \cdots \times B_n$ kutuları kullanılır.
 :::
 
-Önerme, bağımsız bir ikiliyle ilgili her soruyu bir çarpım ölçüsüyle ilgili soruya çevirir. Sonra N6'nın Tonelli ve Fubini teoremleri (@thm:fub-tonelli, @thm:fub-fubini) beklenen değerleri ardışık integraller olarak hesaplar. P1, sonraki sonucu kesikli değişkenlerle yaklaşıklık yaparak ispatlamıştı (@thm:expectation-product-independent). İşte ikinci bir ispat; çarpım dağılımından ve Fubini teoreminden gelir.
+Bu önermeyle N6'nın Tonelli ve Fubini teoremleri (@thm:fub-tonelli, @thm:fub-fubini) bağımsız değişkenlerin beklenen değerlerini ardışık integraller olarak hesaplar. P1, sonraki sonucu kesikli değişkenlerle yaklaşıklık yaparak ispatlamıştı (@thm:expectation-product-independent). İşte ikinci bir ispat; çarpım dağılımından ve Fubini teoreminden gelir.
 
 ::: proposition prop:indep-mean-product (Bir çarpımın beklenen değeri)
 $X$ ve $Y$ bağımsız gerçek rastgele değişkenler olsun.
@@ -48,7 +48,7 @@ Madde 1 için integrand, çarpım dağılımının desteği üzerinde negatif de
 
 ## Bağımsız diziler vardır
 
-Güçlü yasa, 0-1 yasaları ve sonraki bölümün rastgele serileri, dağılımları verilmiş bağımsız rastgele değişkenlerden oluşan bir $X_1, X_2, \ldots$ dizisinden yola çıkar. Böyle bir dizi vardır. Bölüm 1 onu $[0, 1)$ üzerinde Lebesgue ölçüsüyle kurdu (@prop:pspace-quantile-sample önermesinin madde 2'si). Bu kurulum, tek bir düzgün sayının ikili basamaklarını sonsuz sayıda oyuncuya dağıtır ve her oyuncu kendi basamaklarını kantil dönüşümüyle bir değişkene çevirir.
+Güçlü yasa, 0-1 yasaları ve sonraki bölümün rastgele serileri, dağılımları verilmiş bağımsız rastgele değişkenlerden oluşan bir $X_1, X_2, \ldots$ dizisinden yola çıkar. Böyle bir dizi vardır. Bölüm 1 onu $[0, 1)$ üzerinde Lebesgue ölçüsüyle kurdu (@prop:pspace-quantile-sample önermesinin madde 2'si).
 
 N6 ikinci bir kurulum verir: olasılıkların sonsuz çarpımı (@prop:fub-independent-sequences). $\mathbb{R}$ üzerindeki $\mu_1, \mu_2, \ldots$ dağılımları için, çarpım σ-cebiriyle donatılmış $\mathbb{R}^{\mathbb{N}}$ üzerinde tek bir $\bigotimes_n \mu_n$ olasılığı vardır. Bu olasılık altında $x \mapsto x_n$ koordinatları bağımsızdır ve $x_n$'nin dağılımı $\mu_n$'dir. Bu olasılık her $B_1 \times \cdots \times B_n \times \mathbb{R} \times \mathbb{R} \times \cdots$ kutusuna $\mu_1(B_1) \cdots \mu_n(B_n)$ olasılığını verir. @thm:pspace-law-unique gereğince bu dağılımlara sahip her bağımsız dizinin dağılımı $\bigotimes_n \mu_n$'dir. Böylece iki kurulum aynı dağılımı verir.
 
@@ -60,7 +60,7 @@ $$ \nu_{n+1}(B \times \mathbb{R}) = \nu_n(B) . $$
 O zaman, çarpım σ-cebiriyle donatılmış $\mathbb{R}^{\mathbb{N}}$ üzerinde, her $n$ ve her Borel kümesi $B \subseteq \mathbb{R}^n$ için $\nu(B \times \mathbb{R} \times \mathbb{R} \times \cdots) = \nu_n(B)$ olacak şekilde tek bir $\nu$ olasılığı vardır.
 :::
 
-Teoremi burada ispatlamıyoruz. Teklik, $B \times \mathbb{R} \times \cdots$ silindirleri bir π-sistemi oluşturduğu için @thm:pspace-law-unique teoreminden çıkar. Varlık zor kısımdır: $\nu$ silindirler üzerinde teoremin formülüyle tanımlanır ve Carathéodory'nin genişleme teoremi (N6, Bölüm 3) silindirler üzerinde sayılabilir toplamsallığı ister. Bunun ispatı, $\mathbb{R}^n$ üzerindeki bir Borel olasılığının kompakt kümelerle içten düzenli olduğunu kullanır. P4, Bölüm 1 teoremi Polonya uzayları üzerindeki dağılımlar için ve $\mathbb{N}$'den başka indeks kümeleri için ispatlar. Çarpım dağılımları için, yani $\nu_n = \mu_1 \otimes \cdots \otimes \mu_n$ için, teorem N6'nın sonsuz çarpımını verir.
+Teoremi burada ispatlamıyoruz. Teklik, $B \times \mathbb{R} \times \cdots$ silindirleri bir π-sistemi oluşturduğu için @thm:pspace-law-unique teoreminden çıkar. Varlık zor kısımdır: $\nu$ silindirler üzerinde teoremin formülüyle tanımlanır ve Carathéodory'nin genişleme teoremi (N6, Bölüm 3) silindirler üzerinde sayılabilir toplamsallığı ister. Bunun ispatı, $\mathbb{R}^n$ üzerindeki bir Borel olasılığının kompakt kümelerle içten düzenli olduğunu kullanır. P4, Bölüm 1 teoremi Polonya uzayları üzerindeki dağılımlar için ve $\mathbb{N}$'den başka indeks kümeleri için ispatlar.
 
 ::: example ex:indep-markov-consistent (Bir rastgele yürüyüşün dağılımları tutarlıdır)
 $\nu_n$, adımları $\pm 1$ olan ve her biri $\frac12$ olasılıklı basit bir rastgele yürüyüş için $(S_1, \ldots, S_n)$'nin dağılımı olsun: $\nu_n$, $s_0 = 0$'dan başlayan ve adımları $\pm 1$ olan her $(s_1, \ldots, s_n)$ yoluna $2^{-n}$ olasılığını verir. Tutarlılık sağlanır: uzunluğu $n$ olan bir yolun uzunluğu $n + 1$ olan tam olarak iki genişlemesi vardır ve her birinin olasılığı $2^{-n-1}$'dir. Burada genişleme teoremine gerek yoktur, çünkü $S_n = X_1 + \cdots + X_n$ ve adımlar bağımsızdır. Bir Markov zincirinde $\nu_n$ dağılımları geçiş olasılıklarının bir çarpımıyla verilir ve tutarlılık, matrisin her satırının toplamının $1$ olması olgusudur. Bölüm 12 bunu kullanır.

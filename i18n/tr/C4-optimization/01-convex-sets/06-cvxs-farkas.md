@@ -1,7 +1,7 @@
 ---
 title: Farkas lemması ve alternatif teoremleri
 source: content/C4-optimization/01-convex-sets/06-cvxs-farkas.md
-source_hash: "ef675c78"
+source_hash: "8e19a44c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Konisi birinci bölge olan $a_1 = (1, 0)$, $a_2 = (1, 1)$ ve $a_3 = (0, 1)$ süt
 
 İspat, sertifikayı $b$'yi sütunların konisine izdüşürerek bulur. İzdüşüm, $x \ge 0$ koşullu bir en küçük kareler problemidir:
 $$ \text{minimize edin: } \lVert Ax - b \rVert \quad \text{kısıtlar: } x \ge 0 . $$ {#eq:cvxs-nnls}
-@lem:cvxs-cone-projection gereğince, $w \ge 0$ için $z = Aw$ alınırsa, bir $x \ge 0$ noktası ancak ve ancak $r = b - Ax$ artığı $A^{\mathsf T} r \le 0$ ve $x^{\mathsf T} A^{\mathsf T} r = 0$ koşullarını sağlıyorsa @eq:cvxs-nnls problemini çözer. Son toplamın her $x_j (A^{\mathsf T} r)_j$ terimi $\le 0$'dır, bu yüzden her biri 0'dır: $x_j > 0$ olan bir sütun için $(A^{\mathsf T} r)_j = 0$ olur. C. Lawson ve R. Hanson'ın yöntemi, kullanımdaki sütunların bir $P$ kümesini tutar. $\lVert Ax - b \rVert$'nin en hızlı azaldığı yön olan, $(A^{\mathsf T} r)_j > 0$ değeri en büyük $j$ sütununu ekler [@lawson1974], $P$'deki sütunlar üzerinde bir en küçük kareler problemi çözer ve bir ağırlık negatif olacaksa $x \ge 0$ sınırına geri adım atar.
+@lem:cvxs-cone-projection gereğince, $w \ge 0$ için $z = Aw$ alınırsa, bir $x \ge 0$ noktası ancak ve ancak $r = b - Ax$ artığı $A^{\mathsf T} r \le 0$ ve $x^{\mathsf T} A^{\mathsf T} r = 0$ koşullarını sağlıyorsa @eq:cvxs-nnls problemini çözer. Son toplamın her $x_j (A^{\mathsf T} r)_j$ terimi $\le 0$'dır, bu yüzden her biri 0'dır: $x_j > 0$ olan bir sütun için $(A^{\mathsf T} r)_j = 0$ olur. C. Lawson ve R. Hanson'ın yöntemi, kullanımdaki sütunların bir $P$ kümesini tutar. $\lVert Ax - b \rVert$'nin en hızlı azaldığı yön olan, $(A^{\mathsf T} r)_j > 0$ değeri en büyük $j$ sütununu ekler [@lawson1974]. Sonra $P$'deki sütunlar üzerinde bir en küçük kareler problemi çözer ve bir ağırlık negatif olacaksa $x \ge 0$ sınırına geri adım atar.
 
 ::: algorithm alg:cvxs-nnls-cone (Sonlu üreteçli bir koniye negatif olmayan en küçük karelerle izdüşüm)
 1. $x \leftarrow 0$, $P \leftarrow \emptyset$
@@ -89,7 +89,7 @@ $A$, $m \times n$ boyutlu bir matris olsun. Aşağıdaki iki sistemden tek birin
 Birinci sistem ancak ve ancak $Ax \le -\mathbf{1}$ sistemi çözülebilirse çözülebilir. $b = -\mathbf{1}$ ile @cor:cvxs-farkas-inequalities gereğince bu son sistem ancak ve ancak $A^{\mathsf T} y = 0$ ve $-\mathbf{1}^{\mathsf T} y < 0$ koşullarını sağlayan bir $y \ge 0$ varsa çözülemez. $y \ge 0$ için son koşul $y \ne 0$ demektir.
 :::
 
-P. Gordan bunu 1873'te, Farkas'tan önce ispatladı [@gordan1873]. Bölüm 3'te bu teorem Fritz John koşulunu verir: eşitsizlik kısıtlı bir yerel minimumda, amaç fonksiyonunun ve aktif kısıtların gradyanlarının, ağırlıklarının hepsi birden 0 olmayan, negatif olmayan bir bileşimi sıfırdır. T. Motzkin kesin ve zayıf eşitsizlikleri aynı türden tek bir teoremde birleştirdi [@motzkin1936].
+P. Gordan bunu 1873'te, Farkas'tan önce ispatladı [@gordan1873]. Bölüm 3'te bu teorem Fritz John koşulunu verir. Eşitsizlik kısıtlı bir yerel minimumda, amaç fonksiyonunun ve aktif kısıtların gradyanlarının, ağırlıklarının hepsi birden 0 olmayan, negatif olmayan bir bileşimi sıfırdır. T. Motzkin kesin ve zayıf eşitsizlikleri aynı türden tek bir teoremde birleştirdi [@motzkin1936].
 
 ::: check chk:cvxs-farkas
 1. $x_1 + 2x_2 = -1$, $x \ge 0$ sisteminin çözümü olmadığını gösterin ve bir $y$ sertifikası verin.

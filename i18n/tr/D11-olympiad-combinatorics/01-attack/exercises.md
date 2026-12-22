@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D11-olympiad-combinatorics/01-attack/exercises.md
-source_hash: "9230211a"
+source_hash: "551a3b24"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -126,5 +126,5 @@ $n \ge 1$ için $f(1) = \alpha$, $f(2n) = 2f(n) + \beta$ ve $f(2n + 1) = 2f(n) +
 - Pólya'nın dört aşaması @fig:atk-polya-loop içinde bir döngü olarak çizilmiştir. Matematikte ya da başka bir yerde sizi bir saatten çok uğraştıran son problemi düşünün ve bir arkadaşınızla döngüde nerede döndüğünüzü, hangi aşamayı atladığınızı konuşun.
 - $R(n)$ tablosu pek çok kişiyi yanılttı, $J(n)$ tablosu yanıltmadı. Herhangi bir ispattan önce bir örüntüye ötekinden daha çok güvenmenizi neyin sağlayabileceğini tartışın: eleman sayısı, örüntünün arkasındaki bir gerekçe ya da yeni bir elemanda yapılan bir deneme.
 - Kısım 6, bir jürinin yalnızca sayfayı okuduğunu söyler. Yazılı bir çözümü bir arkadaşınızla değiş tokuş edin, birbirinizin çözümünü bir jüri gibi okuyun ve gerekçesi olmayan her adımı işaretleyin.
-- El sıkışma bulmacasını onu görmemiş birine öğretin. Önce on dakika denemesine izin verin, sonra onu yalnızca sorularla, Kısım 1'deki sırayla cevaba götürün: verilen nedir, cevap hangi biçimi alır ve uç cevaplar bize ne söyler.
+- El sıkışma bulmacasını onu görmemiş birine öğretin. Önce on dakika denemesine izin verin. Sonra onu yalnızca sorularla, Kısım 1'deki sırayla cevaba götürün: verilen nedir, cevap hangi biçimi alır ve uç cevaplar bize ne söyler.
 - Küçük bir proje: bir çember üzerinde $n$ rastgele nokta çizen, bölgeleri `examples/D11/smallcases` içindeki `CircleRegions` ile sayan ve sayıyı $1 + \binom{n}{2} + \binom{n}{4}$ ile karşılaştıran bir program yazın. Sonra noktaları düzgün bir $n$-genin köşelerine koyun ve $n = 6$ ile $12$ arasında kaç bölgenin kaybolduğunu gösteren bir tablo yapın.

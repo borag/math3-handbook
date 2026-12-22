@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/P3-probability-theory/03-independence-zero-one/notes.md
-source_hash: "6db75bb6"
+source_hash: "ef96e7fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,11 +16,11 @@ Birkaç rastgele bitten elde edilen ikişerli bağımsız bitler, 1980'lerde bil
 
 ## Buradan nereye
 
-Bölüm 4, güçlü büyük sayılar yasasını genel hâliyle ve @ex:indep-sign-series örneğindeki rastgele serinin yakınsaklığına karar veren Kolmogorov üç seri teoremini ispatlar. Bu serilerin olayları kuyruk olaylarıdır. Bu bölüm olasılığın $0$ ya da $1$ olduğunu söyler, Bölüm 4 ise hangisi olduğunu söyler. Bölüm 9 koşullu beklenen değeri tanımlar ve 0-1 yasaları Bölüm 11'de martingaller üzerine teoremler olarak geri döner. Lévy'nin 0-1 yasası $\mathbb{P}(A \mid X_1, \ldots, X_n) \to \mathbf{1}_A$ olduğunu söyler ve Kolmogorov yasasının ikinci bir ispatını verir. Güçlü yasanın geriye doğru martingallerle ispatı, limitin bir sabit olduğunu göstermek için Hewitt-Savage yasasını kullanır. Bölüm 13, Brown hareketi için bir 0-1 yasası olan, yolun başlangıcına ilişkin Blumenthal 0-1 yasasını belirtir. P4, Kolmogorov'un genişleme teoremini ispatlar.
+Bölüm 4, güçlü büyük sayılar yasasını genel hâliyle ve @ex:indep-sign-series örneğindeki rastgele serinin yakınsaklığına karar veren Kolmogorov üç seri teoremini ispatlar. Bölüm 9 koşullu beklenen değeri tanımlar ve 0-1 yasaları Bölüm 11'de martingaller üzerine teoremler olarak geri döner. Lévy'nin 0-1 yasası $\mathbb{P}(A \mid X_1, \ldots, X_n) \to \mathbf{1}_A$ olduğunu söyler ve Kolmogorov yasasının ikinci bir ispatını verir. Güçlü yasanın geriye doğru martingallerle ispatı, limitin bir sabit olduğunu göstermek için Hewitt-Savage yasasını kullanır. Bölüm 13, Brown hareketi için bir 0-1 yasası olan, yolun başlangıcına ilişkin Blumenthal 0-1 yasasını belirtir. P4, Kolmogorov'un genişleme teoremini ispatlar.
 
 ## Başka kitaplar
 
-Rick Durrett (2019), bağımsızlığı, Borel ve Cantelli lemmalarını ve her iki 0-1 yasasını ikinci ve dördüncü bölümlerinde ele alır [@durrett2019, Kısım 2.1, 2.3, 2.5 ve 4.1]. En uzun tura serisi onun örneklerinden biridir. David Williams (1991), π-sistemi lemmasını, bağımsızlığı ve Kolmogorov yasasını kısa ve açık biçimde anlatır [@williams1991, Bölüm 4]. Patrick Billingsley (1995), birim aralık üzerinde bağımsız değişkenlerin sonsuz dizilerini kurar ve her iki lemmayı ve 0-1 yasasını seriler üzerine pek çok örnekle ispatlar [@billingsley1995, Kısım 4 ve 5].
+Rick Durrett (2019), bağımsızlığı, Borel ve Cantelli lemmalarını ve her iki 0-1 yasasını ikinci ve dördüncü bölümlerinde ele alır [@durrett2019, Kısım 2.1, 2.3, 2.5 ve 4.1]. David Williams (1991), π-sistemi lemmasını, bağımsızlığı ve Kolmogorov yasasını kısa ve açık biçimde anlatır [@williams1991, Bölüm 4]. Patrick Billingsley (1995), birim aralık üzerinde bağımsız değişkenlerin sonsuz dizilerini kurar ve her iki lemmayı ve 0-1 yasasını seriler üzerine pek çok örnekle ispatlar [@billingsley1995, Kısım 4 ve 5].
 
 ## Lean
 

@@ -1,12 +1,12 @@
 ---
 title: Vitali teoremi ve Scheffé lemması
 source: content/P3-probability-theory/02-expectation-integral/05-pexp-vitali.md
-source_hash: "85001ddf"
+source_hash: "bf6402dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzgün integrallenebilirlik, olasılıkta yakınsamayı ortalamaların yakınsamasına çeviren kesin koşuldur. Teoremden önce, ortalamada uzaklığı kesin olarak hesaplayabildiğimiz bir durum veriyoruz.
+Düzgün integrallenebilirlik, olasılıkta yakınsamayı ortalamaların yakınsamasına çeviren kesin koşuldur.
 
 ::: example ex:pexp-coin-mean (Turaların oranı ortalamada)
 $\bar X_n$, hilesiz bir madenî paranın $n$ atışındaki turaların oranı olsun. P1'deki zayıf yasa, olasılıkta $\bar X_n \to \frac12$ olduğunu söyler. Değişkenler $1$ ile sınırlıdır, bu yüzden aile düzgün integrallenebilirdir. Ortalamada uzaklık $\mathbb{E}|\bar X_n - \frac12|$, binom dağılımı üzerinden toplanınca şu değerleri verir:
@@ -43,10 +43,10 @@ $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_
 Olasılıkta $X_n \to X$ olduğundan, yeterince büyük her $n$ için $\mathbb{P}(A_n) < \delta$ olur ve sağ taraf $3\varepsilon$'dan küçük kalır. Son olarak $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$ olur.
 :::
 
-Vitali teoremi, @prop:pexp-bounded-lp-ui önermesinin madde 2'si sayesinde baskın yakınsaklık teoremini içerir ve ayrıca yalnızca olasılıkta yakınsamayı ister. Sivri uçlar için $X_n \to 0$ hemen hemen kesin olarak olur, ama $\mathbb{E}|X_n - 0| = 1$ değeri $0$'a yakınsamaz. Teorem, ailenin düzgün integrallenebilir olamayacağını söyler. Bunu @ex:pexp-ui-three-families örneğinde görmüştük. Daha küçük sivri uçlar için $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$ olur, teoremin öngördüğü gibi.
+Vitali teoremi, @prop:pexp-bounded-lp-ui önermesinin madde 2'si sayesinde baskın yakınsaklık teoremini içerir ve yalnızca olasılıkta yakınsamayı ister. Sivri uçlar için $X_n \to 0$ hemen hemen kesin olarak olur ve $\mathbb{E}|X_n - 0| = 1$'dir. Bu yüzden, @ex:pexp-ui-three-families örneğinin gösterdiği gibi, aile düzgün integrallenebilir değildir. Daha küçük sivri uçlar için $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$ olur, teoremin öngördüğü gibi.
 
 ::: pitfall pit:pexp-vitali-means (Yakınsayan ortalamalar düzgün integrallenebilirlik vermez)
-$\mathbb{E}[X_n] \to \mathbb{E}[X]$ ortalama yakınsaması, madde 2'deki önermeden daha zayıftır. $X_n = n \, \mathbf{1}\{U < 1/n\} - n \, \mathbf{1}\{U > 1 - 1/n\}$ olsun. O zaman her $n$ için $\mathbb{E}[X_n] = 0$ olur ve hemen hemen kesin olarak $X_n \to 0$ olur, ama $\mathbb{E}|X_n| = 2$ olur. Ters işaretli iki sivri uç ortalamada birbirini götürür. Negatif olmayan değişkenlerde bu götürme olamaz ve aşağıdaki Scheffé lemması bunu kesinleştirir.
+$\mathbb{E}[X_n] \to \mathbb{E}[X]$ ortalama yakınsaması, madde 2'deki önermeden daha zayıftır. $X_n = n \, \mathbf{1}\{U < 1/n\} - n \, \mathbf{1}\{U > 1 - 1/n\}$ olsun. O zaman her $n$ için $\mathbb{E}[X_n] = 0$ olur ve hemen hemen kesin olarak $X_n \to 0$ olur, ama $\mathbb{E}|X_n| = 2$ olur: ters işaretli iki sivri uç ortalamada birbirini götürür. Negatif olmayan değişkenlerde, aşağıdaki Scheffé lemması gereğince, bu olamaz.
 :::
 
 ## Scheffé lemması
@@ -65,7 +65,7 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 2. İlk iddia, $(S, \mu)$ ölçü uzayında madde 1'dir ve $\int f_n \, d\mu = \int f \, d\mu = 1$ olur. İspat $\mu(S) = 1$ koşulunu kullanmadı, yalnızca $f$'nin integrallenebilir olmasını kullandı. Bir $A$ olayı için $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$ olur. Bu değer en büyük $A = \{f_n > f\}$ için olur ve o zaman $\int (f_n - f)^+ \, d\mu$ değerine eşittir. $\int (f_n - f) \, d\mu = 0$ olduğundan pozitif ve negatif kısımların integralleri eşittir ve her biri $\frac12 \int |f_n - f| \, d\mu$ olur. Aynı sınır $P(A) - P_n(A)$ için de geçerlidir.
 :::
 
-@eq:pexp-total-variation eşitliğinin sol tarafı, P1, Bölüm 12'deki gibi, $P_n$ ile $P$ arasındaki [[total-variation-distance|toplam varyasyon uzaklığıdır]]. Her olayın olasılığını aynı anda kontrol eder, bu yüzden P1'deki dağılımda yakınsaklıktan çok daha güçlüdür. Merkezî limit teoreminin verebildiği tek yakınsama olan bu daha zayıf yakınsamayı Bölüm 5 inceler.
+@eq:pexp-total-variation eşitliğinin sol tarafı, P1, Bölüm 12'deki gibi, $P_n$ ile $P$ arasındaki [[total-variation-distance|toplam varyasyon uzaklığıdır]]. Her olayın olasılığını aynı anda kontrol eder, bu yüzden dağılımda yakınsamadan çok daha güçlüdür. Merkezî limit teoremi ise yalnızca dağılımda yakınsamayı verir.
 
 ::: example ex:pexp-scheffe-normal (İki normal dağılım)
 Ortalaması $\frac1n$ ve varyansı $1$ olan normal dağılımın yoğunluğu her noktada standart normal yoğunluğa yakınsar. $\int |f_n - f| \, dx$ uzaklığı $2\big(2\Phi(\frac{1}{2n}) - 1\big)$ değerine eşittir. Burada $\Phi$, standart normal dağılım fonksiyonudur. Program bunu bu formülden ve $[-12, 12]$ üzerinde $200\,000$ hücreli orta nokta kuralıyla hesaplar. İkisi $10^{-6}$ hassasiyetle uyuşur.

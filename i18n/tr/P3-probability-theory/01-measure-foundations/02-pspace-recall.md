@@ -1,7 +1,7 @@
 ---
 title: Olasılık uzaylarına bir bakış
 source: content/P3-probability-theory/01-measure-foundations/02-pspace-recall.md
-source_hash: "d4e47fe3"
+source_hash: "4dc964ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ $$ \mathbb{P}(\{1, 2\}) = \mathbb{Q}(\{1, 2\}) = \tfrac12 , \qquad \mathbb{P}(\{
 iken $\mathbb{P}(\{1\}) = \frac14$ ve $\mathbb{Q}(\{1\}) = \frac12$'dir. İki olasılık, σ-cebiri üreten bir ailede aynıdır ve yine de farklıdır.
 :::
 
-$\{ \{1, 2\}, \{1, 3\} \}$ ailesi kesişim altında kapalı değildir ve yanlış giden şey budur. Yarı doğrular kesişim altında kapalıdır, çünkü $(-\infty, x] \cap (-\infty, y] = (-\infty, \min(x, y)]$. Bu kısım, N6'nın bu gözlemi bir ispata çeviren olgularını hatırlatır. Önce olasılık uzayının kendisini, sıfır olasılıklı olaylarıyla birlikte hatırlatır.
+$\{ \{1, 2\}, \{1, 3\} \}$ ailesi kesişim altında kapalı değildir ve yanlış giden şey budur. Yarı doğrular kesişim altında kapalıdır, çünkü $(-\infty, x] \cap (-\infty, y] = (-\infty, \min(x, y)]$. Bu kısım, N6'nın bu gözlemi bir ispata çeviren olgularını hatırlatır.
 
 ## Olasılık uzayları ve sıfır olasılıklı olaylar
 
-Bir $(\Omega, \mathcal{F}, \mathbb{P})$ olasılık uzayı; bir $\Omega$ kümesinden, $\Omega$'nın alt kümelerinden oluşan bir $\mathcal{F}$ [[sigma-algebra|σ-cebirinden]] ve $\mathbb{P}(\Omega) = 1$ koşulunu sağlayan, sayılabilir toplamsal bir $\mathbb{P} \colon \mathcal{F} \to [0, 1]$ fonksiyonundan oluşur (P1, @def:probability-space). N6'nın diliyle bu, toplam kütlesi $1$ olan bir ölçü uzayıdır. N6'nın ölçü uzayları üzerindeki bütün sonuçları ona uygulanır ve cilt bu sonuçları adlarıyla kullanır.
+Bir $(\Omega, \mathcal{F}, \mathbb{P})$ olasılık uzayı; bir $\Omega$ kümesinden, $\Omega$'nın alt kümelerinden oluşan bir $\mathcal{F}$ [[sigma-algebra|σ-cebirinden]] ve $\mathbb{P}(\Omega) = 1$ koşulunu sağlayan, sayılabilir toplamsal bir $\mathbb{P} \colon \mathcal{F} \to [0, 1]$ fonksiyonundan oluşur (P1, @def:probability-space). N6'nın diliyle bu, toplam kütlesi $1$ olan bir ölçü uzayıdır.
 
 $\mathbb{P}(N) = 0$ olan bir $N$ olayına *sıfır olasılıklı olay* denir. Sonuçların bir özelliğinin sağlanmadığı sonuçların kümesi bir sıfır olasılıklı olayın içinde kalıyorsa, bu özellik *hemen hemen kesin olarak* sağlanır; kısaca h.h.k. yazılır. Bu, N6'daki ve Lebesgue ölçüsü için N3'teki ([[almost-everywhere]]) “hemen hemen her yerde” kavramının olasılık diliyle söylenişidir. @ex:pspace-first-head-even örneğinde hemen hemen kesin olarak bir tura gelir: turasız tek sonuç hep sıfırlardan oluşan dizidir ve bu bir sıfır olasılıklı olaydır.
 
@@ -42,13 +42,13 @@ $M \subseteq N$ ve $M' \subseteq N'$ olmak üzere $A \cup M = A' \cup M'$ ise $A
 $\bar{\mathbb{P}}$-sıfır bir $A \cup M$ kümesi için $\mathbb{P}(A) = 0$'dır, bu yüzden küme sıfır olasılıklı $A \cup N$ olayının içinde kalır ve alt kümeleri $\mathcal{N}$ içindedir. $\mathbb{P}$'nin her $\mathbb{Q}$ genişlemesi için $\mathbb{P}(A) \le \mathbb{Q}(A \cup M) \le \mathbb{P}(A \cup N) = \mathbb{P}(A)$ olur. Bu, madde 3'ü ispatlar.
 :::
 
-$[0, 1]$ aralığının Borel kümelerinin $\lambda$ altındaki tamlaması, Lebesgue ölçülebilir kümelerin σ-cebiridir. Bu σ-cebir çok daha büyüktür. [[cantor-set]] $K$ kümesinin ölçüsü $0$'dır ve $[0, 1]$ kadar noktası vardır, dolayısıyla $2^{\mathfrak{c}}$ alt kümesi vardır ve hepsi Lebesgue ölçülebilirdir. Borel kümelerinin sayısı yalnızca $\mathfrak{c}$'dir, bu yüzden $K$'nin alt kümelerinin çoğu Borel değildir. Cildin büyük bölümü tam olabilen ya da olmayabilen bir uzayda çalışır. Bir olay ile tamlamadaki karşılığı bir sıfır kümeyle farklı olduğundan sonuçlar değişmez. Bölüm 13 bir kez tam bir uzaya ihtiyaç duyar ve bunu orada belirtir.
+$[0, 1]$ aralığının Borel kümelerinin $\lambda$ altındaki tamlaması, Lebesgue ölçülebilir kümelerin σ-cebiridir. Cildin büyük bölümü tam olabilen ya da olmayabilen bir uzayda çalışır. Bir olay ile tamlamadaki karşılığı bir sıfır kümeyle farklı olduğundan sonuçlar değişmez. Bölüm 13 bir kez tam bir uzaya ihtiyaç duyar ve bunu orada belirtir.
 
 ## π-λ teoremi
 
 $\Omega$'nın alt kümelerinden oluşan bir $\mathcal{P}$ ailesi, sonlu kesişimler altında kapalıysa ona *π-sistemi* denir. Bir $\mathcal{L}$ ailesi $\Omega$'yı içeriyorsa, $A \subseteq B$ olan iki kümesini içerdiğinde $B \setminus A$'yı da içeriyorsa ve kümelerinden oluşan her artan dizinin birleşimini içeriyorsa ona *λ-sistemi* ya da Dynkin sistemi denir. Bu iki sözcük N6, Kısım 2.5'teki sözcüklerdir ve N6'nın π-λ teoremi (@thm:salg-pi-lambda) onları birleştirir: bir λ-sistemi bir $\mathcal{P}$ π-sistemini içeriyorsa, $\mathcal{P}$'nin ürettiği $\sigma(\mathcal{P})$ σ-cebirini de içerir.
 
-İki olasılık hemen bir λ-sistemi verir: üzerinde aynı değeri aldıkları olaylar. $B \setminus A$ ve artan birleşimler için kurallar, $\mathbb{P}(B \setminus A) = \mathbb{P}(B) - \mathbb{P}(A)$ kuralı ve olasılığın sürekliliğidir (P1, @thm:continuity-of-probability). Sonraki teoremin bütün ispatı budur. Bu teorem, N6, @thm:salg-uniqueness teoreminin cildin kullandığı biçimidir.
+Sonraki teorem, N6, @thm:salg-uniqueness teoreminin cildin kullandığı biçimidir.
 
 ::: theorem thm:pspace-law-unique (Bir olasılık bir π-sistemi üzerinde belirlenir)
 $\mu$ ve $\nu$, $(E, \mathcal{E})$ ölçülebilir uzayı üzerinde olasılıklar olsun ve $\mathcal{P}$, $\sigma(\mathcal{P}) = \mathcal{E}$ olan bir π-sistemi olsun. Her $A \in \mathcal{P}$ için $\mu(A) = \nu(A)$ ise $\mathcal{E}$ üzerinde $\mu = \nu$ olur. Özel olarak:
@@ -64,7 +64,7 @@ $\mathcal{L} = \{ A \in \mathcal{E} : \mu(A) = \nu(A) \}$ olsun. $\mathcal{L}$, 
 Madde 1 için, $(-\infty, x]$ yarı doğruları ve $\emptyset$ bir π-sistemi oluşturur. Bunlar $\mathbb{R}$'nin Borel kümelerini üretir: $(a, b] = (-\infty, b] \setminus (-\infty, a]$ elde edilir, $(a, b)$ açık aralığı $(a, b - \frac1k]$ kümelerinin birleşimidir ve her açık küme, uçları rasyonel olan açık aralıkların sayılabilir birleşimidir. Madde 2, $(-\infty, x_1] \times \cdots \times (-\infty, x_n]$ kümeleriyle aynıdır; bu kümeler her koordinatta daha küçük $x_i$ alınarak kesişim altında kapalıdır. Madde 3 için, @eq:pspace-cylinder içindeki silindirler ve $\emptyset$ bir π-sistemi oluşturur, çünkü iki silindir ayrıktır ya da biri ötekinin içindedir, ve tanım gereği çarpım σ-cebirini üretirler.
 :::
 
-İspat ölçülerin kütlesinin $1$ olduğunu kullanmaz, yalnızca ölçülerin sonlu olduğunu ve $E$ üzerinde aynı değeri aldığını kullanır. @exr:pspace-intervals, $(a, b]$ aralıklarıyla yazılan biçimi ister. Teorem, bir olasılığın çoğu zaman yalnızca küçük bir küme ailesi üzerinde verilmesinin nedenidir. Dağılım fonksiyonu, ortak dağılım fonksiyonu ve silindirlerin olasılıkları bu tür ailelerdir.
+İspat ölçülerin kütlesinin $1$ olduğunu kullanmaz, yalnızca ölçülerin sonlu olduğunu ve $E$ üzerinde aynı değeri aldığını kullanır. @exr:pspace-intervals, $(a, b]$ aralıklarıyla yazılan biçimi ister.
 
 ::: example ex:pspace-law-from-halflines (Yarı doğrularından bir dağılım)
 $U$, $(0, 1)$ üzerinde düzgün olsun ve $X = -\ln U$ olsun. O zaman $x \ge 0$ için $\mathbb{P}(X \le x) = \mathbb{P}(U \ge e^{-x}) = 1 - e^{-x}$, $x < 0$ için $0$ olur. Bu, hızı $1$ olan üstel dağılımın dağılım fonksiyonudur. @thm:pspace-law-unique gereğince $X$'in dağılımı yalnızca yarı doğrular üzerinde değil, her Borel kümesi üzerinde üstel dağılımdır. Örneğin $\mathbb{P}(X \in \mathbb{Q}) = 0$'dır ve Cantor kümesi $K$ için $\mathbb{P}(X \in K) = \int_K e^{-x} \, dx$ olur, bu da $0$'dır. Bu kümelerin hiçbiri yarı doğru ya da sonlu sayıda aralığın birleşimi değildir ve teorem yine de olasılıklarını verir.

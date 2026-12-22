@@ -1,20 +1,20 @@
 ---
 title: Notlar
 source: content/P3-probability-theory/02-expectation-integral/notes.md
-source_hash: "5106a090"
+source_hash: "88da9e6c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Henri Lebesgue integralini 1902 tarihli tezinde ve 1904 tarihli derslerinde kurdu [@lebesgue1904] ve sınırlı diziler için baskın yakınsaklık teoremini ispatladı. Beppo Levi 1906'da negatif olmayan fonksiyonlardan oluşan bir serinin integralinin, integrallerin serisi olduğunu ispatladı [@levi1906]. Bu, monoton yakınsaklık teoremidir. Pierre Fatou lemmasını 1906'da, Taylor serileri üzerine yazdığı tezde ekledi. Giuseppe Vitali 1907'de, integrallerin limitinin limitin integrali olması için gereken düzgün mutlak süreklilik koşulunu buldu. Charles de la Vallée Poussin bu koşula, $G$ fonksiyonlu biçimini 1915 tarihli uzun makalesinde verdi [@vallee1915].
+Henri Lebesgue integralini 1902 tarihli tezinde ve 1904 tarihli derslerinde kurdu [@lebesgue1904] ve sınırlı diziler için baskın yakınsaklık teoremini ispatladı. Beppo Levi 1906'da monoton yakınsaklık teoremini negatif olmayan fonksiyonlardan oluşan seriler için ispatladı [@levi1906] ve Pierre Fatou lemmasını aynı yıl ekledi. Giuseppe Vitali 1907'de, integrallerin limitinin limitin integrali olması için gereken düzgün mutlak süreklilik koşulunu buldu. Charles de la Vallée Poussin bu koşula, $G$ fonksiyonlu biçimini 1915'te verdi [@vallee1915].
 
-Aleksandr Lyapunov, @prop:pexp-lyapunov içindeki momentler arası eşitsizliği 1901'de, merkezî limit teoremini $2$'den yüksek mertebeli momentlerle ispatlarken bir adım olarak ispatladı [@lyapunov1901]. Kolmogorov 1933'te beklenen değeri, olasılığa göre alınan Lebesgue integrali olarak tanımladı [@kolmogorov1933]. O tarihten sonra ölçü teorisinin yakınsaklık teoremleri olasılığın teoremleri oldu. Yakınsaklık türlerinin diyagramı 1950'lerin kitaplarında standart hâle gelmişti. Henry Scheffé lemmasını 1947'de, istatistiğin dağılımları için yayımladı [@scheffe1947]. Bir yoğunlukla olasılık değişimi, 1913 ve 1930 tarihli Radon-Nikodym teoreminin olasılık dilindeki biçimidir. Üstel eğme, Esscher'in 1932'de sigortacılık üzerine çalışmasına ve Cramér'in 1938 tarihli büyük sapmalar çalışmasına dayanır.
+Aleksandr Lyapunov, @prop:pexp-lyapunov içindeki eşitsizliği 1901'de, merkezî limit teoremine giden bir adım olarak ispatladı [@lyapunov1901]. Kolmogorov 1933'te beklenen değeri, olasılığa göre alınan Lebesgue integrali olarak tanımladı [@kolmogorov1933]. O tarihten sonra ölçü teorisinin yakınsaklık teoremleri olasılığın teoremleri oldu. Henry Scheffé lemmasını 1947'de yayımladı [@scheffe1947]. Bir yoğunlukla olasılık değişimi, 1913 ve 1930 tarihli Radon-Nikodym teoremidir. Üstel eğme, Esscher'in 1932 ve Cramér'in 1938 tarihli çalışmalarına dayanır.
 
 ## Buradan nereye
 
-Bölüm 3, bağımsız değişkenlerin çarpımının ortalamasının ortalamaların çarpımı olduğunu ispatlamak için çarpım uzaylarında değişken değiştirme formülünü kullanır. Bölüm 4, sonlu ortalamayla güçlü yasayı ispatlar. @exr:pexp-ui-sums alıştırmasındaki örneklem ortalamalarının düzgün integrallenebilirliği de onu $L^1$'de yakınsamaya çevirir. Bölüm 5, diyagramın en zayıf türü olan dağılımda yakınsamayı inceler. Bölüm 7, karelere ilişkin bir düzgün integrallenebilirlik koşulu olan Lindeberg koşuluyla merkezî limit teoremini ispatlar. Bölüm 8, Cramér teoremini ispatlamak için üstel eğmeyi kullanır. Bölüm 9, koşullu beklenen değeri Radon-Nikodym teoremiyle tanımlar. Bölüm 10 ve 11 ise bir martingalin ne zaman $L^1$ içinde yakınsadığına ve isteğe bağlı durdurmanın ortalamayı ne zaman koruduğuna karar vermek için düzgün integrallenebilirliği kullanır.
+Bölüm 3, bağımsız değişkenlerin çarpımının ortalamasının ortalamaların çarpımı olduğunu ispatlamak için çarpım uzaylarında değişken değiştirme formülünü kullanır. Bölüm 4, sonlu ortalamayla güçlü yasayı ispatlar. @exr:pexp-ui-sums alıştırmasındaki örneklem ortalamalarının düzgün integrallenebilirliği de onu $L^1$'de yakınsamaya çevirir. Bölüm 5, dağılımda yakınsamayı inceler. Bölüm 7, karelere ilişkin bir düzgün integrallenebilirlik koşulu olan Lindeberg koşuluyla merkezî limit teoremini ispatlar. Bölüm 8, Cramér teoremini ispatlamak için üstel eğmeyi kullanır. Bölüm 9, koşullu beklenen değeri Radon-Nikodym teoremiyle tanımlar. Bölüm 10 ve 11 ise bir martingalin ne zaman $L^1$ içinde yakınsadığına ve isteğe bağlı durdurmanın ortalamayı ne zaman koruduğuna karar vermek için düzgün integrallenebilirliği kullanır.
 
 ## Başka kitaplar
 

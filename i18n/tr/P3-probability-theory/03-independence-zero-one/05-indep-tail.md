@@ -1,7 +1,7 @@
 ---
 title: Kuyruk olayları ve Kolmogorov 0-1 yasası
 source: content/P3-probability-theory/03-independence-zero-one/05-indep-tail.md
-source_hash: "86af4752"
+source_hash: "1881e9c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $\mathcal{T}$'nin bir olayına **kuyruk olayı** (tail event) denir. $\mathcal{T
 
 ## Kolmogorov 0-1 yasası
 
-Sıradaki teorem **Kolmogorov 0-1 yasası**dır (Kolmogorov's 0-1 law). Bu yasa, yukarıdaki seri olaylarının ve bağımsız değişkenlerin bütün kuyruk olaylarının kesin ya da imkânsız olduğunu söyler.
+Sıradaki teorem **Kolmogorov 0-1 yasası**dır (Kolmogorov's 0-1 law).
 
 ::: theorem thm:indep-kolmogorov-01 (Kolmogorov 0-1 yasası)
 $X_1, X_2, \ldots$ bağımsız rastgele elemanlar olsun. O zaman her kuyruk olayı $A$ için $\mathbb{P}(A) = 0$ ya da $\mathbb{P}(A) = 1$ olur. Aynısı, bağımsız $\mathcal{F}_1, \mathcal{F}_2, \ldots$ σ-cebirlerinin kuyruk σ-cebiri için de geçerlidir.
@@ -57,8 +57,6 @@ Plan, $\mathcal{T}$'nin kendisinden bağımsız olduğunu göstermektir. O zaman
 $\mathcal{F}_k$ σ-cebirleri için aynı ispat, $\mathcal{G}_n$ yerine $\sigma(\mathcal{F}_1 \cup \cdots \cup \mathcal{F}_n)$ alınarak işler.
 :::
 
-Böylece karşılıklı bağımsız olaylar için Borel ve Cantelli'nin ikinci lemması, hesap gerektirmeyen daha zayıf bir biçime sahip olur: $\mathbb{P}(\limsup A_n)$ sayısı $0$ ya da $1$'dir. 0-1 yasası hangisi olduğunu söylemez. Bu, lemmaların, güçlü yasanın ya da bir sonraki bölümün işidir.
-
 ::: proposition prop:indep-tail-constant (Kuyruk değişkenleri sabittir)
 $Y$, bağımsız bir dizinin değerleri $[-\infty, \infty]$ içinde olan bir kuyruk değişkeni olsun. O zaman hemen hemen kesin olarak $Y = c$ olacak şekilde bir $c \in [-\infty, \infty]$ sabiti vardır.
 :::
@@ -67,14 +65,14 @@ $Y$, bağımsız bir dizinin değerleri $[-\infty, \infty]$ içinde olan bir kuy
 Her $y \in \mathbb{R}$ için $\{Y \le y\}$ olayı bir kuyruk olayıdır, bu yüzden $F(y) = \mathbb{P}(Y \le y)$ sayısı $0$ ya da $1$'dir. $F$ fonksiyonu azalmayandır. $c = \inf\{y \in \mathbb{R} : F(y) = 1\}$ alın, $\inf \varnothing = \infty$ olsun. $c$ sonluysa $y < c$ için $F(y) = 0$ ve $y > c$ için $F(y) = 1$ olur. Böylece her $k$ için $\mathbb{P}(Y \le c - 1/k) = 0$ ve $\mathbb{P}(Y \le c + 1/k) = 1$ olur ve süreklilikle $\mathbb{P}(Y < c) = 0$ ve $\mathbb{P}(Y \le c) = 1$ bulunur. Yani hemen hemen kesin olarak $Y = c$. $c = \infty$ ise her $k$ için $\mathbb{P}(Y \le k) = 0$ olur ve hemen hemen kesin olarak $Y = \infty$ olur. $c = -\infty$ ise her $k$ için $\mathbb{P}(Y \le -k) = 1$ olur ve hemen hemen kesin olarak $Y = -\infty$ olur.
 :::
 
-Bağımsız bir dizi için $\limsup_n X_n$ ve $\limsup_n \frac1n (X_1 + \cdots + X_n)$ sabittir. Bunların her biri $\pm \infty$ olabilir. @prop:indep-longest-run önermesindeki en uzun seri, limitin var olduğu yerde $\lim_n L_n / \log_2 n$ kuyruk değişkenini verir ve önerme yalnızca bunun bir sabit olduğunu söyler. Lemmalar bu sabitin $1$ olduğunu söyler.
+Bağımsız bir dizi için $\limsup_n X_n$ ve $\limsup_n \frac1n (X_1 + \cdots + X_n)$ sabittir; bu sabitler $\pm \infty$ olabilir. @prop:indep-longest-run önermesindeki $\lim_n L_n / \log_2 n$ kuyruk değişkeni için, limitin var olduğu yerde, @prop:indep-tail-constant yalnızca bunun bir sabit olduğunu söyler. Lemmalar ise bu sabitin $1$ olduğunu söyler.
 
 ## Rastgele bir kuvvet serisinin yarıçapı
 
 Bir $\sum_n a_n z^n$ kuvvet serisinin yakınsaklık yarıçapı, Cauchy ve Hadamard formülü gereğince $R = 1 / \limsup_n |a_n|^{1/n}$'dir ([[radius-of-convergence|yakınsaklık yarıçapı]]). Rastgele $X_n$ katsayıları için yarıçap, yukarıdaki listenin madde 1'indeki gibi dizinin bir kuyruk değişkenidir. Bu yüzden $X_n$ bağımsızsa bütün örnekler aynı yarıçapı verir. Bir simülasyon ve bir hesap hangisi olduğunu gösterir.
 
 ::: example ex:indep-radius (Normal katsayılar)
-$X_1, X_2, \ldots$ bağımsız standart normal değişkenler olsun. Program yarıçapı, terimlerin son yarısının en büyüğü olan $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$ ile kestirir. $N = 10^4$ ve $101$ ile $120$ arasındaki yirmi tohum için kestirimler $0.9997$ ile $0.9998$ arasındadır. Resim, yirmi örnek için $R_N$ değerini $\log_{10} N$'ye karşı gösterir.
+$X_1, X_2, \ldots$ bağımsız standart normal değişkenler olsun. Program yarıçapı, terimlerin son yarısının en büyüğü olan $R_N = 1 / \max_{N/2 < j \le N} |X_j|^{1/j}$ ile kestirir. $N = 10^4$ ve $101$ ile $120$ arasındaki yirmi tohum için kestirimler $0.9997$ ile $0.9998$ arasındadır.
 :::
 
 ```go file=examples/P3/zeroone/zeroone.go region=radius

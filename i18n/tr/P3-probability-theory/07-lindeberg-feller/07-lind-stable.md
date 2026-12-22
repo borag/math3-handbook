@@ -1,12 +1,12 @@
 ---
 title: Sonsuz varyans ve kararlı dağılımlar
 source: content/P3-probability-theory/07-lindeberg-feller/07-lind-stable.md
-source_hash: "b8a8c555"
+source_hash: "080156d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadarki bütün teoremler sonlu varyans ister. Bu kısımda varyans olmadığında ne olduğunu gösteriyoruz. Toplamlar bir ölçek değişikliğinden sonra yine dağılımda yakınsar, ama ölçek $\sqrt{n}$ yerine $n^{1/\alpha}$ olur ve limitler yeni dağılımlardır.
+Şimdiye kadarki bütün teoremler sonlu varyans ister. Bu koşul olmadan da toplamlar bir ölçek değişikliğinden sonra dağılımda yakınsar, ama ölçek $\sqrt{n}$ yerine $n^{1/\alpha}$ olur ve limitler yeni dağılımlardır.
 
 ## Pareto değişkenlerinin toplamları
 
@@ -48,7 +48,7 @@ Düzeltme $n^{1 - 2/\alpha}$ gibi azalır; bu, $\alpha = 1.5$ için $n^{-1/3}$, 
 $\mu$, $\mathbb{R}$ üzerinde bir nokta kütlesi olmayan bir dağılım olsun. $\mu$ dağılımlı bağımsız $X, X_1, X_2, \ldots$ için ve her $n \ge 1$ için, $X_1 + \cdots + X_n$ toplamının $a_n X + b_n$ ile aynı dağılıma sahip olmasını sağlayan $a_n > 0$ ve $b_n \in \mathbb{R}$ varsa $\mu$'ye **kararlı dağılım** (stable law) denir.
 :::
 
-Normal dağılımlar $a_n = \sqrt{n}$ ile kararlıdır. Karakteristik fonksiyonu $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, olan dağılım $a_n = n^{1/\alpha}$ ve $b_n = 0$ ile kararlıdır, çünkü $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$ olur. Buna $\alpha$ indeksli simetrik kararlı dağılım denir. $\alpha = 2$ için bu bir normal dağılımdır, $\alpha = 1$ için bir Cauchy dağılımıdır (@prop:chf-table). Her kararlı dağılım için bir $\alpha \in (0, 2]$ ile $a_n = n^{1/\alpha}$ olduğu gösterilebilir [@feller1971]. @fig:lind-stable içindeki resim, @prop:chf-density önermesiyle hesapladığımız yoğunlukları gösteriyor. Bütün kararlı dağılımlar arasında yalnızca üçünün yoğunluğu temel fonksiyonlarla kapalı biçimdedir: normal dağılım, Cauchy dağılımı ve $\alpha = 1/2$ için tek taraflı Lévy dağılımı.
+Normal dağılımlar $a_n = \sqrt{n}$ ile kararlıdır. Karakteristik fonksiyonu $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, olan dağılım $a_n = n^{1/\alpha}$ ve $b_n = 0$ ile kararlıdır, çünkü $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$ olur. Buna $\alpha$ indeksli simetrik kararlı dağılım denir. $\alpha = 2$ için bu bir normal dağılımdır, $\alpha = 1$ için bir Cauchy dağılımıdır (@prop:chf-table). Her kararlı dağılım için bir $\alpha \in (0, 2]$ ile $a_n = n^{1/\alpha}$ olduğu gösterilebilir [@feller1971]. @fig:lind-stable içindeki resim, @prop:chf-density önermesiyle hesapladığımız yoğunlukları gösteriyor.
 
 ::: figure fig:lind-stable {fig=p3-lind-stable width=1.0 panels=2}
 Karakteristik fonksiyonu $e^{-\lvert t \rvert^\alpha}$ olan simetrik kararlı dağılımlar. (a) $\alpha = 0.5$, $1$, $1.5$ ve $2$ için yoğunluklar; @prop:chf-density önermesindeki ters çevirme formülüyle hesaplanmıştır. Daha küçük $\alpha$ daha yüksek bir tepe ve daha ağır kuyruklar verir. (b) $\alpha = 1$ ve $1.5$ için $\log_{10} x$ karşısında $\log_{10} \mathbb{P}(X > x)$ kuyruğu, eğimi $-\alpha$ olan doğrularla (kesikli). Normal kuyruk panelin dışına düşer.
@@ -62,7 +62,7 @@ $X$'in karakteristik fonksiyonu $c > 0$ ve $0 < \alpha < 2$ için $e^{-c \lvert 
 $\mathbb{E} X^2 < \infty$ ise simetri gereğince $\mathbb{E} X = 0$ olur ve @cor:chf-second-order, $t \to 0$ iken $(1 - \varphi(t))/t^2 \to \mathbb{E} X^2 / 2 < \infty$ verir. Ama küçük $t$ için $1 - e^{-c \lvert t \rvert^\alpha} \ge c \lvert t \rvert^\alpha / 2$ ve $\lvert t \rvert^{\alpha - 2} \to \infty$ olur. $\mathbb{E} \lvert X \rvert < \infty$ ise, $\lvert e^{iu} - 1 \rvert \le \lvert u \rvert$ olduğundan $\lvert 1 - \varphi(t) \rvert \le \lvert t \rvert \, \mathbb{E} \lvert X \rvert$ olur. $\alpha < 1$ için bu, aynı alt sınırla çelişir, çünkü $\lvert t \rvert^{\alpha - 1} \to \infty$.
 :::
 
-Daha kesin olarak, (b) panelindeki gibi $\mathbb{P}(X > x)$ kuyruğu $x^{-\alpha}$ gibi azalır ve bu yüzden ancak ve ancak $p < \alpha$ ise $\mathbb{E} \lvert X \rvert^p < \infty$ olur. $\alpha = 1$ olan Cauchy dağılımı için de $\mathbb{E} \lvert X \rvert = \infty$ olur. Yani $\alpha < 2$ olan bir kararlı dağılım merkezî limit teoreminin limiti olamaz.
+Daha kesin olarak, (b) panelindeki gibi $\mathbb{P}(X > x)$ kuyruğu $x^{-\alpha}$ gibi azalır ve bu yüzden ancak ve ancak $p < \alpha$ ise $\mathbb{E} \lvert X \rvert^p < \infty$ olur.
 
 ## Tek taraflı bir Pareto dağılımı
 
@@ -89,7 +89,7 @@ Bağımsız ve $\mu$ dağılımlı $X_1, X_2, \ldots$ için $(X_1 + \cdots + X_n
 
 Her $n$ için $\mu$, aynı dağılıma sahip $n$ bağımsız değişkenin toplamının dağılımıysa $\mu$'ye **sonsuz bölünebilir dağılım** (infinitely divisible law) denir. Normal dağılımlar, Poisson dağılımları ve kararlı dağılımlar sonsuz bölünebilirdir: örneğin $e^{\lambda(e^{it} - 1)} = (e^{(\lambda/n)(e^{it} - 1)})^n$. $[-1, 1]$ üzerindeki düzgün dağılım sonsuz bölünebilir değildir, çünkü $\sin t / t$ karakteristik fonksiyonunun sıfırları vardır, oysa sonsuz bölünebilir bir dağılımın karakteristik fonksiyonu hiç sıfır almaz. Sonsuz bölünebilir dağılımlar $X_{n,1} + \cdots + X_{n,k_n} - b_n$ satır toplamlarının limitleridir ve bu tür her limit sonsuz bölünebilirdir. Burada her satırın terimleri bağımsızdır ve olasılıkta düzgün biçimde küçüktür, $b_n$ ise sabitlerdir. Terimlerin merkezlenmesi gerekmez ve varyanslarının toplamı $1$ olmak zorunda değildir. P1'deki, $\lambda/n$ parametreli $n$ Bernoulli değişkeninin toplamı için Poisson limiti bir örnektir. Lévy ve Khinchin hepsini betimlemiştir [@gnedenkokolmogorov1954]: karakteristik fonksiyon, aşağıdaki $\psi$ ile $e^{\psi(t)}$ biçimindedir:
 $$ \psi(t) = i b t - \frac{\sigma^2 t^2}{2} + \int_{\mathbb{R} \setminus \{0\}} \big( e^{itx} - 1 - itx \mathbf{1}\{\lvert x \rvert \le 1\} \big) \, \nu(dx) , $$ {#eq:lind-levy-khinchin}
-burada $b \in \mathbb{R}$, $\sigma^2 \ge 0$ ve $\nu$, $\int \min(1, x^2) \, \nu(dx) < \infty$ koşulunu sağlayan bir ölçüdür. Normal kısım $\sigma^2$'dir, $\nu$ ise sıçramaları betimler. $\alpha < 2$ indeksli simetrik kararlı dağılım için, @eq:lind-pareto-chf eşitliğinin de ima ettiği gibi, $\sigma^2 = 0$ ve $\nu(dx) = c \lvert x \rvert^{-\alpha - 1} dx$ olur. Bölüm 12'de artımları Poisson dağılımlı olan Poisson süreciyle karşılaşacağız ve P4 cildi, artımları sonsuz bölünebilir olan süreçleri ele alır.
+burada $b \in \mathbb{R}$, $\sigma^2 \ge 0$ ve $\nu$, $\int \min(1, x^2) \, \nu(dx) < \infty$ koşulunu sağlayan bir ölçüdür. Normal kısım $\sigma^2$'dir, $\nu$ ise sıçramaları betimler. $\alpha < 2$ indeksli simetrik kararlı dağılım için, @eq:lind-pareto-chf eşitliğinin de ima ettiği gibi, $\sigma^2 = 0$ ve $\nu(dx) = c \lvert x \rvert^{-\alpha - 1} dx$ olur.
 
 ::: check chk:lind-stable
 1. @ex:lind-symmetric-pareto örneğinde $\alpha = 1$ için $S_n / n$ değişkeninin limit dağılımı nedir? $S_n / n$ hemen hemen kesin yakınsar mı?

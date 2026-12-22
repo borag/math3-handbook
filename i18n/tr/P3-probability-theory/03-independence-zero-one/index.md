@@ -1,7 +1,7 @@
 ---
 title: Bağımsızlık, çarpım ölçüleri ve Kolmogorov 0-1 yasası
 source: content/P3-probability-theory/03-independence-zero-one/index.md
-source_hash: "08492aaa"
+source_hash: "0781aecb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Demek ki $L_n / \log_2 n$ oranı her dizi için $1$'e yakınsıyor gibi görün�
 
 Bu türden birçok olayın olasılığı basit bir nedenle $0$ ya da $1$'dir. İlk birkaç atış değişince bu olaylar değişmez. Kolmogorov 0-1 yasası, bağımsız bir dizinin böyle bir kuyruk olayının olasılığının $0$ ya da $1$ olduğunu söyler. Hewitt-Savage yasası, bağımsız ve aynı dağılımlı bir dizinin sonlu sayıda teriminin yerleri değiştirilince değişmeyen olaylar için aynısını söyler. “Rastgele yürüyüş $0$'ı sonsuz kez ziyaret eder” bunun bir örneğidir. Bu yasalar iki değerden hangisinin doğru olduğunu söylemez, ama soruyu bir evet ya da hayır sorusuna indirger. Sonra bir sınır, bir lemma ya da bir simülasyon çoğu zaman karar verir.
 
-Bölüm bu sonuçların altındaki araçları da kurar. Bağımsızlık, N6'daki π-λ teoremiyle bir π-sistemi üzerinde kontrol edilir. Bağımsız bir ailenin ayrık blokları bağımsızdır. Bağımsız değişkenlerin ortak dağılımı bir çarpım ölçüsüdür, bu yüzden Fubini teoremi $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ eşitliğini verir. İkişerli bağımsızlık karşılıklı bağımsızlıktan zayıftır ve varyanslar ile rastgelelikten arındırılmış algoritmalar için yeterlidir. Bir Go paketi her örneği sabit tohumlarla hesaplar. Şekil programları Python'un üretecini kullanır, bu yüzden dizileri Go örneklerindeki dizilerden farklıdır.
+Bir Go paketi her örneği sabit tohumlarla hesaplar. Şekil programları Python'un üretecini kullanır, bu yüzden dizileri Go örneklerindeki dizilerden farklıdır.
 
 ## Hedefler
 

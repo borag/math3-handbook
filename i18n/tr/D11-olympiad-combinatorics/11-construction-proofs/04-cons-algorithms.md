@@ -1,12 +1,12 @@
 ---
 title: Varlığı ispatlayan algoritmalar
 source: content/D11-olympiad-combinatorics/11-construction-proofs/04-cons-algorithms.md
-source_hash: "da55077e"
+source_hash: "1e3d6337"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir nesnenin var olduğunu göstermek için, onu kuran bir yöntem tarif edebilir ve yöntemin işe yaradığını ispatlayabiliriz. İspat, her algoritmanın iki parçasını taşır. Her adıma izin verilmiş olmalıdır ve yöntem istediğimiz nesnede bitmelidir. Büyük sayılar bir engel değildir: yöntemin yalnızca var olması gerekir, onu kimsenin çalıştırması gerekmez.
+Bir nesnenin var olduğunu göstermek için, onu kuran bir yöntem tarif edebilir ve yöntemin işe yaradığını ispatlayabiliriz. İspat, her algoritmanın iki parçasını taşır. Her adıma izin verilmiş olmalıdır ve yöntem istediğimiz nesnede bitmelidir.
 
 ## Madenî paralı altı kutu
 
@@ -62,7 +62,7 @@ $$
 2010 çift olduğundan ve üs en az 2 olduğundan $A$ sayısı 4'e bölünür. $B_4$ üzerinde tür 2 bir hamle, $B_4$ kutusundan bir madenî para çıkarır ve boş olan $B_5$ ile $B_6$ kutularını değiştirir. $(0, 0, 0, A/4, 0, 0)$ durumuna ulaşmak için böyle $P_{16} - A/4$ hamle kullanın. Sonra $B_4$ üzerinde $A/4$ tane tür 1 hamle $(0, 0, 0, 0, A/2, 0)$ verir ve $B_5$ üzerinde $A/2$ tane tür 1 hamle $(0, 0, 0, 0, 0, A)$ verir.
 :::
 
-İspat, iki parçalı bir algoritmadır. Lemmalar ihtiyacımızdan fazla madenî para üretir ve son parça bunu tam sayıya indirir. İlk kutunun madenî paraları, bir döngünün sayacı gibi, lemmadaki turları yürütür. @exr:cons-boxes-finite ile her hamle dizisinin durması gerektiği görülür. Bu yüzden büyük sayılar, sonsuza kadar çalışan bir süreçten değil, hamlelerin sırasından gelir.
+İlk kutunun madenî paraları, bir döngünün sayacı gibi, lemmadaki turları yürütür. @exr:cons-boxes-finite ile her hamle dizisinin durması gerektiği görülür. Bu yüzden büyük sayılar, sonsuza kadar çalışan bir süreçten değil, hamlelerin sırasından gelir.
 
 ## Sihirbazın kartları
 
@@ -97,8 +97,6 @@ Durum 1: bir $n, n + 1$ değişiminin üçüncü kutusunda, $2 \le z \le 99$ ola
 
 Durum 2: her değişim için üçüncü kutuda 2'den 99'a kadar hiçbir kart yoktur. 2'den 99'a kadar iki kartın farklı kutularda olduğunu varsayalım. O zaman $2 \le t < t + 1 \le 99$ olan bir $t, t + 1$ değişimi vardır, diyelim $X$'ten $Y$'ye, ve üçüncü kutu $Z$, $\{1, 100\}$ kümesinin bir alt kümesidir. 1 kartı $Z$ kutusundaysa 1 ve 2 kartları bir değişim oluşturur ve onun üçüncü kutusunda $t$ ya da $t + 1$ vardır, yani 2 ile 99 arasında bir kart. 100 kartı $Z$ kutusundaysa 99 ve 100 kartları aynı sorunla bir değişim oluşturur. İkisi de Durum 2 ile çelişir. Bu yüzden 2'den 99'a kadar kartlar tek bir kutudadır. Öteki iki kutu boş değildir ve yalnızca 1 ile 100 kartlarını kullanır, yani biri 1'i, öbürü 100'ü tutar. Bu, ikinci ailenin altı yerleştirmesinden biridir.
 :::
-
-Resmi çizen betik, 1'den $n$'ye kadar kartların iyi yerleştirmelerini hepsini deneyerek de sayar ve 4'ten 10'a kadar her $n$ için 12 bulur. $n = 3$ için iki aile çakışır ve 6 yerleştirme vardır.
 
 ::: check chk:cons-algorithms
 1. Yalnızca tür 1 hamlelerle $B_6$ kutusu neden hiçbir zaman 63'ten çok madenî para tutamaz?

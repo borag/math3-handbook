@@ -1,7 +1,7 @@
 ---
 title: Doğru üzerinde dağılımlar
 source: content/P3-probability-theory/01-measure-foundations/05-pspace-line.md
-source_hash: "4fda5f90"
+source_hash: "b55d7a30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Değerlerin yaklaşık $\%30$'u tam olarak $1$'dir. Başka hiçbir değer iki ke
 
 ## Dağılım fonksiyonları
 
-P1, $F(x) = \mathbb{P}(X \le x)$ dağılım fonksiyonunun bir rastgele değişkenin dağılımını belirlediğini gösterdi (P1, @thm:cdf-determines-distribution) ve @thm:pspace-law-unique bunun nedenini π-λ teoremiyle verdi. N6 bunun tersini verir ve bu, fonksiyonlardan dağılım kurmamızı sağlar.
+$F(x) = \mathbb{P}(X \le x)$ dağılım fonksiyonu bir rastgele değişkenin dağılımını belirler (P1, @thm:cdf-determines-distribution ve @thm:pspace-law-unique). N6 bunun tersini verir ve bu, fonksiyonlardan dağılım kurmamızı sağlar.
 
 Hatırlayalım (N6, @thm:omeas-stieltjes). $F \colon \mathbb{R} \to [0, 1]$ azalmayan ve sağdan sürekli olsun; $x \to -\infty$ için $F(x) \to 0$ ve $x \to \infty$ için $F(x) \to 1$ olsun. O zaman $\mathbb{R}$'nin Borel kümeleri üzerinde, her $x$ için $\mu((-\infty, x]) = F(x)$ olacak şekilde tek bir $\mu$ olasılığı vardır.
 
@@ -155,7 +155,7 @@ $$ \nu(B') = \int_{B'} h \, d\nu + \int_{B'} h \, d\gamma = \int_{B'} h \, d\nu 
 Böylece $\int_{B'} (1 - h) \, d\nu = 0$ olur. $B'$ üzerinde $1 - h > 0$ olduğundan $\nu(B') = 0$ çıkar. Demek ki $\mu_{ac}$ mutlak süreklidir ve $\mu = \mu_d + \mu_{ac} + \mu_{sc}$.
 :::
 
-$\nu$'ye $\gamma$ ekleme fikri, von Neumann'ın Radon-Nikodym teoremi ispatından gelir. İki ölçü hakkındaki bir soruyu tek bir Radon-Nikodym türevine çevirir. Aynı ispat, $\gamma$ olarak $\mathbb{R}^n$'nin standart normal dağılımı alınarak $\mathbb{R}^n$ üzerindeki dağılımlar için de çalışır.
+Aynı ispat, $\gamma$ olarak $\mathbb{R}^n$'nin standart normal dağılımı alınarak $\mathbb{R}^n$ üzerindeki dağılımlar için de çalışır.
 
 ::: example ex:pspace-mixed-parts (Karışık dağılımın parçaları)
 Karışık dağılım için $\mu_d$, $1$ noktasındaki $0.3$ kütledir. $\mu_{ac}$ parçasının $[0, 2]$ üzerinde yoğunluğu $0.2$'dir. $\mu_{sc}$ parçası, $[2, 3]$ aralığına taşınmış Cantor dağılımının $0.3$ katıdır ve sıfır ölçülü $2 + K$ kümesi üzerinde yaşar. Parçaları $F$'den okuyabilirsiniz. $F(1) - F(1-) = 0.5 - 0.2 = 0.3$ sıçraması atomdur. $(0, 2)$ üzerindeki $0.2$ eğimi yoğunluktur. $F(3) - F(2) = 0.3$ artışı $F$'nin eğimi olmayan $2 + K$ üzerinde gerçekleşir.

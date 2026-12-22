@@ -1,14 +1,14 @@
 ---
 title: Ne değişir, ne değişmez
 source: content/P3-probability-theory/01-measure-foundations/07-pspace-plan.md
-source_hash: "0ebddb68"
+source_hash: "bd375355"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $X_1, X_2, \ldots$ bağımsız olsun ve her birinin yoğunluğu $[1, \infty)$ üzerinde $2 x^{-3}$ olsun. O zaman $\mathbb{E}[X_1] = \int_1^\infty 2 x^{-2} \, dx = 2$ olur, ama $\mathbb{E}[X_1^2] = \int_1^\infty 2 x^{-1} \, dx = \infty$ olur. Ardışık ortalamalar $(X_1 + \cdots + X_n)/n$, $2$'ye yakınsar mı? P1'deki güçlü yasa (@thm:strong-law-fourth-moment) sonlu bir dördüncü moment ister, P1'deki zayıf yasa ise sonlu bir varyans ister. Bu yüzden her $X_k$'nin ortalaması sonlu olduğu hâlde P1 bir cevap vermez. Bölüm 4, cevabın evet olduğunu, olasılık $1$ ile ispatlar. İspatı bu bölümün araçlarını gerektirir: tek bir olasılık uzayında bağımsız değişkenlerden oluşan sonsuz bir dizi ve bütün dizinin belirlediği olaylar.
 
-Cildin düzeni budur. P1, birçok limit teoremini ek koşullar altında ispatladı, örneğin sonlu bir dördüncü moment ya da bir moment üreten fonksiyon varsayarak. Ya da bu teoremleri ispatsız verip ispatlarını sonraya bıraktı. P3 ek koşulları kaldırır ve eksik ispatları verir. P1'deki hesaplar aynı kalır. Bir ortalama bir toplam ya da bir integraldir, bağımsız değişkenlerin toplamının varyansı varyansların toplamıdır ve bir dağılım, dağılım fonksiyonuyla belirlenir. Değişen, bunların altındaki zemindir. Olaylar bir σ-cebirin kümeleridir, beklenen değerler N6'daki integrallerdir ve rastgele değişkenlerin limitleri de rastgele değişkenlerdir.
+Cildin düzeni budur. P1, birçok limit teoremini ek koşullar altında ispatladı, örneğin sonlu bir dördüncü moment ya da bir moment üreten fonksiyon varsayarak. Ya da bu teoremleri ispatsız verip ispatlarını sonraya bıraktı. P3 ek koşulları kaldırır ve eksik ispatları verir. P1'deki hesaplar aynı kalır. Değişen, bunların altındaki zemindir: olaylar bir σ-cebirin kümeleridir, beklenen değerler N6'daki integrallerdir ve rastgele değişkenlerin limitleri de rastgele değişkenlerdir.
 
 ## Yol
 
@@ -31,8 +31,6 @@ Cildin yolu. Her satır, P1'deki bir önermeyi, özel bir durumda ya da ispatsı
 | Wald özdeşliği (@thm:wald-identity) | toplananlardan bağımsız bir sayaç $N$ | Bölüm 10 ve 11: isteğe bağlı durdurma, martingal yakınsaklığı |
 | Zincirlerin yakınsaması (@thm:markov-convergence) | kesikli zaman | Bölüm 12: çekirdekler, Poisson süreci, sürekli zamanlı zincirler |
 | Brown hareketinin simülasyonu (P1, Bölüm 13) | küçük adımlı rastgele yürüyüşler | Bölüm 13: Lévy kuruluşu ve ilk özellikler |
-
-Bölüm 1 ile 4 zemini kurar ve güçlü yasayı ispatlar. Bölüm 5 ile 8 dağılımdaki limitleri inceler: zayıf yakınsaklık, karakteristik fonksiyonlar, merkezî limit teoremi ve büyük sapmalar. Bölüm 9 ile 11 koşullamayı ve martingalleri inceler. Bölüm 12 ve 13, sürekli zamanlı süreçlere ilk bir bakış atar.
 
 ## Bu bölümün kazandırdıkları
 

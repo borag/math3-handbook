@@ -1,12 +1,12 @@
 ---
 title: Düzgün integrallenebilirlik
 source: content/P3-probability-theory/02-expectation-integral/04-pexp-ui.md
-source_hash: "48228f7d"
+source_hash: "8e0ecb07"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Son kısım, bir $K$ düzeyinin üstündeki kütleyi ölçtü. Tek bir integrallenebilir değişken için bu kütle, $K$ büyüdükçe $0$'a yakınsar. Bir aile için ise bu kütlenin bütün üyelerde aynı hızla $0$'a yakınsamasını isteriz. Bir simülasyon kuyruk ortalamalarını hesaplar ve üç olası sonucu gösterir.
+Son kısım, bir $K$ düzeyinin üstündeki kütleyi ölçtü. Tek bir integrallenebilir değişken için bu kütle, $K$ büyüdükçe $0$'a yakınsar. Bir aile için ise bu kütlenin bütün üyelerde aynı hızla $0$'a yakınsamasını isteriz.
 
 ::: example ex:pexp-ui-three-families (Üç ailenin kuyruk ortalamaları)
 $n \ge 1$ ile indekslenen üç aile alın: $n \, \mathbf{1}\{U < 1/n\}$ sivri uçları, $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ daha küçük sivri uçları ve $x \ge 1$ için $\mathbb{P}(X_n > x) = x^{-a}$ olan, $a = 1 + 1/n$ ile verilen Pareto değişkenleri. $n = 1, 2, 4, \ldots, 1024$ için program $10$, $11$ ve $12$ tohumlarıyla $X_n$'nin $200\,000$ değerini çeker ve $n$ üzerinden en büyük kuyruk ortalamasını $\mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$ alır. Kesin değerler parantez içindedir.
@@ -51,10 +51,8 @@ for _, x := range xs {
 return s / float64(len(xs))
 ```
 
-Paket, bütün düzeyleri sıralanmış mutlak değerler üzerinde tek geçişte, en büyük değerlerin toplamlarıyla hesaplar. Bu, algoritmayla aynı sayıları verir.
-
 ::: pitfall pit:pexp-ui-simulation (Bir simülasyon ağır bir kuyruğu göremez)
-$n = 1024$ olan Pareto değişkeninin ortalaması $1025$'tir, ama bu ortalamanın yarısı $2^{1024}$'ün, yani yaklaşık $10^{308}$'in üstündeki değerlerden gelir ve bu değerlerin olasılığı $2^{-1025}$'tir. Pratik büyüklükteki hiçbir örneklem böyle bir değer içermez, bu yüzden örneklem ortalaması gereğinden çok küçüktür. Ampirik kuyruk ortalaması, teorinin zaten akla yatkın kıldığı bir aile için iyi bir testtir ve bir ispat değildir. Düzgün integrallenebilirlik sonucu, aşağıdaki önermelerde olduğu gibi bir sınırdan gelir.
+$n = 1024$ olan Pareto değişkeninin ortalaması $1025$'tir, ama bu ortalamanın yarısı $2^{1024}$'ün, yani yaklaşık $10^{308}$'in üstündeki değerlerden gelir ve bu değerlerin olasılığı $2^{-1025}$'tir. Pratik büyüklükteki hiçbir örneklem böyle bir değer içermez, bu yüzden örneklem ortalaması gereğinden çok küçüktür. Ampirik kuyruk ortalaması bir testtir, bir ispat değildir: düzgün integrallenebilirlik sonucu, aşağıdaki önermelerde olduğu gibi bir sınırdan gelir.
 :::
 
 ## İki denk biçim
@@ -80,8 +78,6 @@ Madde 2 olmadan madde 1 yetmez: sivri uçlarda her $n$ için $\mathbb{E}|X_n| = 
 
 ## Yeter koşullar
 
-Üç basit koşul düzgün integrallenebilirlik verir. İlk ikisi, daha küçük sivri uçların testi neden geçtiğini, sivri uçların neden geçemediğini açıklar.
-
 ::: proposition prop:pexp-bounded-lp-ui (Düzgün integrallenebilirlik için yeter koşullar)
 1. İntegrallenebilir rastgele değişkenlerden oluşan sonlu bir aile düzgün integrallenebilirdir.
 2. Her $i$ için $|X_i| \le Y$ ve $\mathbb{E}[Y] < \infty$ ise $(X_i)$ düzgün integrallenebilirdir.
@@ -97,7 +93,7 @@ Daha küçük sivri uçlarda $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$ olur, bu 
 
 ## de la Vallée Poussin ölçütü
 
-Madde 3, $|x|^p$ yerine $|x|$'ten daha hızlı büyüyen bir fonksiyon koyar. Böyle her fonksiyon işe yarar ve düzgün integrallenebilir bir aile için böyle bir fonksiyon her zaman vardır. Bu, **de la Vallée Poussin ölçütü**dür (de la Vallée Poussin criterion).
+Madde 3, $|x|^p$ yerine $|x|$'ten daha hızlı büyüyen bir fonksiyon koyar. Böyle her fonksiyon işe yarar ve düzgün integrallenebilir bir ailenin her zaman böyle bir fonksiyonu vardır. Bu, **de la Vallée Poussin ölçütü**dür (de la Vallée Poussin criterion).
 
 ::: theorem thm:pexp-vallee-poussin (de la Vallée Poussin ölçütü)
 Bir $(X_i)_{i \in I}$ ailesi, ancak ve ancak $x \to \infty$ iken $G(x)/x \to \infty$ olan ve şu koşulu sağlayan bir $G : [0, \infty) \to [0, \infty)$ fonksiyonu varsa düzgün integrallenebilirdir:
@@ -116,8 +112,6 @@ $M$ keyfî olduğundan kuyruk ortalamaları düzgün olarak $0$'a yakınsar.
 ::: figure fig:pexp-vallee-poussin {fig=p3-pexp-vallee-poussin width=1.0 panels=2}
 de la Vallée Poussin ölçütü. (a) $y = x$ doğrusunun üstünde, $G(x)/x \to \infty$ olan iki test fonksiyonu: $G(x) = x \log(1 + x)$ ve $G(x) = x^2$. (b) $n$'ye karşı $\mathbb{E}[G(X_n)]$ ortalamaları: $G(x) = x \log(1 + x)$ ile $n \, \mathbf{1}\{U < 1/n\}$ sivri uçları için büyüyen $\log(1 + n)$ ve $G(x) = x^2$ ile $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ daha küçük sivri uçları için $1$.
 :::
-
-Ölçüt, düzgün integrallenebilirliğin ortalama üzerindeki bir sınırdan biraz fazla, daha yüksek bir moment üzerindeki bir sınırdan biraz az olduğunu gösterir. $\sup_n \mathbb{E}[|X_n| \log(1 + |X_n|)] < \infty$ olan bir aile düzgün integrallenebilirdir ve yine de her $p > 1$ için $\sup_n \mathbb{E}|X_n|^p = \infty$ olabilir.
 
 ::: check chk:pexp-ui
 1. $n \ge 2$ için $X_n = \log(n) \, \mathbf{1}\{U < 1/n\}$ ailesi düzgün integrallenebilir mi? Hangi önermeyi kullanırsınız?

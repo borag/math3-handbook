@@ -1,16 +1,17 @@
 ---
 title: Sınır ve örnek buluştuğunda
 source: content/D11-olympiad-combinatorics/11-construction-proofs/05-cons-sharp.md
-source_hash: "af2d675b"
+source_hash: "b6826e50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-En büyük ya da en küçük değeri soran problemlerin çoğu @sec:cons-bound-and-example içindeki biçimdedir: hiçbir nesnenin belli bir değerden daha iyisini yapamayacağını söyleyen bir argüman ve bu değere ulaşan bir örnek. Bu kısımdaki problemlerde iki yarı da zordur ve örnek, hangi argümanı aramamız gerektiğini söyler. Yapı, boşluğun nerede sıfır olduğunu gösterir ve sınırın ispatı bu yerlerde kesin olmalıdır.
+En büyük ya da en küçük değeri soran problemlerin çoğu @sec:cons-bound-and-example içindeki biçimdedir. Bu kısımdaki problemlerde iki yarı da zordur ve örnek, hangi argümanı aramamız gerektiğini söyler. Yapı, boşluğun nerede sıfır olduğunu gösterir ve sınırın ispatı bu yerlerde kesin olmalıdır.
 
 ## Ninja yolları
 
 ::: proposition prop:cons-japanese (IMO 2023, Problem 5)
+<!-- mhb:allow W003 the problem statement is quoted from the IMO -->
 $n$ pozitif bir tam sayı olsun. Bir Japon üçgeni, eşkenar üçgen biçiminde dizilmiş $1 + 2 + \dots + n$ daireden oluşur. Her $i = 1, 2, \dots, n$ için $i$. satırda tam olarak $i$ daire vardır ve bunlardan tam olarak biri kırmızıya boyanmıştır. Bir Japon üçgenindeki ninja yolu, üst satırdan başlayıp bir daireden hemen altındaki iki daireden birine tekrar tekrar geçerek alt satırda biten $n$ daireden oluşan bir dizidir.
 
 $n$ cinsinden, her Japon üçgeninde en az $k$ kırmızı daire içeren bir ninja yolunun bulunduğu en büyük $k$ değerini bulun.
@@ -70,7 +71,7 @@ $r + 1 < 2^c$ ise $n + 1 = 2^c + (r + 1)$ olur ve bu, $n + 1$ için iddiadır. $
 Yukarıdaki adım her $n$ için $M_n \ge c + 1$ olduğunu da gösterdi. Son satırdaki en büyük sayı, bir ninja yolundaki en çok kırmızı daire sayısıdır. Yani bir yolda en az $\lfloor \log_2 n \rfloor + 1$ kırmızı daire vardır.
 :::
 
-Örnek ve sınır hiç boşluk kalmadan birbirine oturur. Örnek için kısa bir hesap, 40'a kadar her $n$ için eşitlikle $S_n = c n + 2r + 1$ verir. Yani ispattaki her eşitsizlik, örnek için bir eşitliktir. @exr:cons-japanese-four içindeki $n = 4$ durumu, iki yarının da küçük bir testidir.
+Örnek için kısa bir hesap, 40'a kadar her $n$ için eşitlikle $S_n = c n + 2r + 1$ verir. Yani ispattaki her eşitsizlik, örnek için bir eşitliktir. @exr:cons-japanese-four içindeki $n = 4$ durumu, iki yarının da küçük bir testidir.
 
 ## $\sqrt{5}$ uzaklığındaki taşlar
 
@@ -105,7 +106,7 @@ Her döngüde ardışık yerler, bir de sonuncu ile ilk yer $\sqrt{5}$ uzaklığ
 Bunun her zaman mümkün olduğunu ve her döngüde en çok bir kırmızı taş bulunduğunu gösterelim. Ben yalnızca önceki sıradaki kırmızı taşın döngüsüne taş koyar. Yani kırmızı taşı olmayan bir döngü boştur. Amy bir döngüde ilk kırmızı taşı koyduğunda karşı yer boştur ve Ben orayı alır. Ondan sonra döngüde kalan iki yer kırmızı taşa $\sqrt{5}$ uzaklıktadır, bu yüzden Amy onları hiçbir zaman kullanamaz. Yani Amy 100 döngünün her birine en çok bir taş koyar.
 :::
 
-İspatın iki yarısı aynı sayıya farklı yollardan ulaşır. Amy tahtanın yarısını kullanır, Ben ise her kırmızı taşın dört yere mal olmasını sağlar. @exr:cons-stones-small içinde aynı iki strateji daha küçük bir tahtada işler.
+Amy tahtanın yarısını kullanır, Ben ise her kırmızı taşın dört yere mal olmasını sağlar. @exr:cons-stones-small içinde aynı iki strateji daha küçük bir tahtada işler.
 
 ::: check chk:cons-sharp
 1. $n = 12$ için @prop:cons-japanese örneğinde 12. satırın kırmızı dairesi nerededir?

@@ -1,12 +1,12 @@
 ---
 title: Rastgele değişkenler üretmek
 source: content/P3-probability-theory/01-measure-foundations/06-pspace-quantile.md
-source_hash: "9de82554"
+source_hash: "7822190b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir dağılımı simülasyonla üreten program, düzgün sayıları o dağılımın değerlerine çeviren bir tarife ihtiyaç duyar. P1 böyle bir tarif verdi: kantil dönüşümü. Bu kısım tarifi bir tabloda, bir formülde ve Kısım 1.5'teki karışık dağılımda çalıştırır. Sonra tek bir düzgün sayının bağımsız bir dizinin tamamını üretmeye yettiğini gösterir.
+P1, düzgün sayıları kantil dönüşümüyle verilen bir dağılımın değerlerine çevirdi. Bu kısım bu dönüşümü bir tabloda, bir formülde ve Kısım 1.5'teki karışık dağılımda çalıştırır. Sonra tek bir düzgün sayıdan bağımsız bir dizinin tamamını üretir.
 
 ::: example ex:pspace-heads-table (Üç atışta tura sayısı, bir tablodan)
 Üç atışta tura sayısı $0, 1, 2, 3$ değerlerini $1/8, 3/8, 3/8, 1/8$ olasılıklarıyla alır. Birikimli toplamlar $1/8, 1/2, 7/8, 1$'dir. Bir değer çekmek için $(0, 1)$ aralığında düzgün bir $u$ alın ve birikimli toplamı $u$'ya ulaşan ilk değeri çıktı olarak verin. Böylece $u = 0.3$ için $1$, $u = 0.9$ için $3$ çıkar. $n = 100\,000$ çekim ve tohum $2$ ile örneklemin ortalaması $1.4947$ (kesin $1.5$), varyansı $0.7506$ (kesin $0.75$) ve en az $2$ olan değerlerin oranı $0.4968$ (kesin $0.5$) bulunur.
@@ -27,7 +27,7 @@ Kısım 1.5'teki karışık dağılımın kantil dönüşümü. (a) Dört $u$ d�
 2. $\mu_1, \mu_2, \ldots$, $\mathbb{R}$ üzerinde dağılımlar olsun. Borel kümeleri ve Lebesgue ölçüsüyle donatılmış $[0, 1)$ uzayında, her $n$ için $X_n$ değişkeninin dağılımı $\mu_n$ olacak biçimde bağımsız $X_1, X_2, \ldots$ rastgele değişkenleri vardır.
 :::
 
-Madde 1, P1, @thm:quantile-transform ile aynıdır ve N6 bunu @prop:omeas-quantile olarak yeniden ispatlar. İspatı tek satırdır. $F^{-1}$ fonksiyonu azalmayandır, bu yüzden Borel ölçülebilirdir. Değiştirme kuralına göre $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$ olur. Madde 2 yeni bir fikir ister ve onu algoritmadan sonra ispatlıyoruz.
+Madde 1, P1, @thm:quantile-transform ile aynıdır ve N6 bunu @prop:omeas-quantile olarak yeniden ispatlar. $F^{-1}$ fonksiyonu azalmayandır, bu yüzden Borel ölçülebilirdir. Değiştirme kuralına göre $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$ olur. Madde 2 yeni bir fikir ister ve onu algoritmadan sonra ispatlıyoruz.
 
 ::: algorithm alg:pspace-quantile (Bir dağılımdan kantil dönüşümüyle örnek çekin)
 1. $(0, 1)$ aralığında düzgün bir $u$ çekin. Üreteç $u = 0$ verirse yeniden çekin.
@@ -103,7 +103,7 @@ $n$ ve $\ell$ sabit olsun. $[0, 1)$ içinde uzunluğu $2^{-\ell}$ olan $I_1, \ld
 Şimdi $F_n$, $\mu_n$ dağılımının dağılım fonksiyonu olsun ve $X_n = F_n^{-1}(U_n)$ koyun. Madde 1 gereğince $X_n$ değişkeninin dağılımı $\mu_n$'dir. $X_n$ değişkenleri bağımsız $U_n$ değişkenlerinin fonksiyonlarıdır ve her biri yalnızca bir $U_n$'ye bağlıdır, bu yüzden bağımsızdırlar (P1, @prop:jd-functions-independent).
 :::
 
-Böylece Lebesgue ölçüsüyle donatılmış $[0, 1)$ uzayı, Bölüm 13'e kadar ihtiyaç duyacağımız bağımsız dağılımların her dizisini taşır. Bölüm 13'te Brown hareketi kontinuum kadar çok değişken ister. Bir program aynı işi rastgele bitlerden oluşan bir akışla yapar. Her iki durumda da uzay bir araçtır ve teoremler dağılımlar hakkındadır.
+Böylece Lebesgue ölçüsüyle donatılmış $[0, 1)$ uzayı, Bölüm 13'e kadar ihtiyaç duyacağımız bağımsız dağılımların her dizisini taşır. Bölüm 13'te Brown hareketi kontinuum kadar çok değişken ister.
 
 ::: pitfall pit:pspace-split-precision (Bir kayan noktalı sayının yalnızca sonlu sayıda basamağı vardır)
 Bir üreteç, $53$ rastgele ikili basamağı olan bir kayan noktalı sayı verir. $m$ oyuncu arasında bölüşülünce her biri $\lfloor 53/m \rfloor$ ya da $\lceil 53/m \rceil$ basamak alır, bu yüzden değerleri yaklaşık $2^{-53/m}$'nin katlarıdır. $m = 2$ için bu $2^{-26} \approx 1.5 \times 10^{-8}$'dir ve sorun olmaz. $m = 20$ için on üç oyuncu $3$ basamak, yedi oyuncu $2$ basamak alır, bu yüzden “düzgün” değişkenler yalnızca sekiz ya da dört değer alır. Çok sayıda bağımsız değişkene ihtiyaç duyan bir program her biri için yeni bir sayı çeker. @eq:pspace-deal ile verilen dağıtım bir ispattır, bir bilgisayar yöntemi değildir.

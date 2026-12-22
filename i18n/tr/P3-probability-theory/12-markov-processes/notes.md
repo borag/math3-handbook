@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/P3-probability-theory/12-markov-processes/notes.md
-source_hash: "36476308"
+source_hash: "43d8196b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Andrei Markov, büyük sayılar yasasının bağımsızlığa ihtiyaç duymadı�
 
 ## Buradan nereye
 
-Bölüm 13, sürekli yollara sahip sürekli zamanlı bir Markov süreci olan Brown hareketini kurar ve onun güçlü Markov özelliğini ispatlar. P4, sonsuz kümeler üzerinde sürekli zamanlı zincirleri, patlamayı, yenileme süreçlerini, kuyruk ağlarını ve difüzyonları inceler. N16, durağan bir zincirin zaman ortalamalarını veren ergodik teoremi ispatlar.
+Bölüm 13, sürekli yollara sahip sürekli zamanlı bir Markov süreci olan Brown hareketini kurar ve onun sabit zamanlardaki Markov özelliğini ispatlar. P4 onun güçlü Markov özelliğini ispatlar. P4 ayrıca sonsuz kümeler üzerinde sürekli zamanlı zincirleri, patlamayı, yenileme süreçlerini ve kuyruk ağlarını, P6 ise difüzyonları inceler. N16, durağan bir zincirin zaman ortalamalarını veren ergodik teoremi ispatlar.
 
 ## Başka kitaplar
 

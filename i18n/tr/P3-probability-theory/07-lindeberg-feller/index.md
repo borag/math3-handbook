@@ -1,7 +1,7 @@
 ---
 title: Lindeberg-Feller teoremi ve akrabaları
 source: content/P3-probability-theory/07-lindeberg-feller/index.md
-source_hash: "ae0f3e92"
+source_hash: "71f8fbec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,7 @@ $n$ elemanlı düzgün rastgele bir permütasyonun devir sayısı $K_n$. (a) $K_
 
 Bölüm 6'daki merkezî limit teoremi, terimlerin aynı dağılıma sahip olmasını ister. Bu bölüm o koşulu kaldırır. Lindeberg koşulu, hiçbir terimin tek başına varyansın sabit bir payını taşımadığını söyler ve bu koşul altında standartlaştırılmış toplam normal dağılıma yakındır. Feller, her terim küçükken koşulun aynı zamanda gerekli olduğunu ispatladı. İki ispat veriyoruz: biri karakteristik fonksiyonlarla, diğeri Lindeberg'in kendi ispatı; bu ispat terimleri birer birer normal terimlerle değiştirir.
 
-Sonra üç yöne gidiyoruz. Gauss vektörleri ve $\mathbb{R}^d$ içindeki merkezî limit teoremi, P1'in ispatsız verdiği Pearson ki-kare istatistiğinin dağılımını verir. Berry-Esseen teoremi, normal yaklaşımın hatasını $3\rho/(\sigma^3 \sqrt{n})$ ile sınırlar ve bunu bir düzleştirme eşitsizliğiyle ispatlıyoruz. Son olarak, varyans sonsuz olduğunda Pareto değişkenlerinin toplamları $n^{1/\alpha}$ ölçeğini ister ve kararlı dağılımlara yakınsar.
-
-Go örnekleri, bağımsız gösterge değişkenlerinin toplamlarının kesin dağılımlarını, kesikli dağılımlardan oluşan üçgensel diziler için Lindeberg toplamlarını ve kafes dağılımları ile normal dağılım arasındaki kesin uzaklıkları hesaplar. Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu verirler. Şekil programları numpy üretecini kullanır, bu yüzden örnekleri Go örneklerinden farklıdır.
+Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu verir. Şekil programları numpy üretecini kullanır, bu yüzden örnekleri Go örneklerinden farklıdır.
 
 ## Hedefler
 

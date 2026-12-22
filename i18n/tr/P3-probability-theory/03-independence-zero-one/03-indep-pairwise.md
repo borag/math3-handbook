@@ -1,7 +1,7 @@
 ---
 title: İkişerli bağımsızlık karşılıklı bağımsızlık değildir
 source: content/P3-probability-theory/03-independence-zero-one/03-indep-pairwise.md
-source_hash: "075d4f9f"
+source_hash: "5345c536"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ return bits.OnesCount(s&x) & 1 // the parity of the bits of x in S
 
 ## Varyanslar yine toplanır
 
-İkişerli bağımsızlık, üç ya da daha fazla olayın çarpımında karşılıklı bağımsızlığın yerini tutamaz. Her seferinde iki değişken için yeterlidir ve bir toplamın varyansı yalnızca ikililere ihtiyaç duyar.
+Bir toplamın varyansı, değişkenlerin yalnızca ikililerine ihtiyaç duyar.
 
 ::: proposition prop:indep-variance-pairwise (İkişerli bağımsızlıkta varyanslar toplanır)
 $X_1, \ldots, X_n$ sonlu varyanslı ve ikişerli bağımsız olsun. O zaman

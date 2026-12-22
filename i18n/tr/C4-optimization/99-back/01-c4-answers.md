@@ -1,7 +1,7 @@
 ---
 title: Testin cevapları
 source: content/C4-optimization/99-back/01-c4-answers.md
-source_hash: "830735c6"
+source_hash: "e89ecb5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ Bunlar, kitabın başındaki @sec:c4-are-you-ready için cevaplardır. Her cevab
 7. $\nabla f(x, y) = (x, 10y)$ olduğundan $\nabla f(u) - \nabla f(v) = D(u - v)$ olur. Burada $D$, köşegen elemanları $1$ ve $10$ olan köşegen matristir. $w = (w_1, w_2)$ için $\lVert Dw \rVert^2 = w_1^2 + 100 w_2^2 \le 100 \lVert w \rVert^2$ olur ve bu sınırı verir. $u = (0, 1)$ ve $v = (0, 0)$ için iki taraf da $10$'a eşittir, bu yüzden daha küçük hiçbir sabit bu eşitsizliği sağlamaz. (N2, Kısım 1.4; N3, Kısım 5.5.)
 8. $A^{\mathsf{T}} A$ matrisinin satırları $(25, 20)$ ve $(20, 25)$'tir, özdeğerleri $45$ ve $5$'tir. Norm, en büyük özdeğerin kareköküdür: $\lVert A \rVert = \sqrt{45} = 3\sqrt{5} \approx 6.708$. (N2, Kısım 1.4; A1, Kısım 13.4; A2, Kısım 13.1.)
 9. $g'(x) = 1/2 - 1/x^2$ olur ve bu değer $[1, 2]$ üzerinde $-1/2$ ile $1/4$ arasındadır. Ortalama değer teoremi gereğince $\lvert g(x) - g(y) \rvert \le \tfrac12 \lvert x - y \rvert$ olur. $g$, $[1, \sqrt{2}]$ üzerinde azalır ve $[\sqrt{2}, 2]$ üzerinde artar. Bu yüzden $[1, 2]$ üzerindeki değerleri $g(\sqrt{2}) = \sqrt{2}$ ile $g(1) = g(2) = 3/2$ arasındadır ve $[1, 2]$ içinde kalır. Sabit nokta $x/2 + 1/x = x$ denklemini çözer, yani $x^2 = 2$ ve $x^* = \sqrt{2}$'dir. Her adım ona olan uzaklığı en az yarıya indirir, bu yüzden $\lvert x_k - \sqrt{2} \rvert \le 2^{-k} (\sqrt{2} - 1)$ olur. Yineleme, $x^2 = 2$ için Newton yöntemidir ve sınırdan çok daha hızlıdır: $x_1 = 1.5$, $x_2 \approx 1.41667$ ve $x_3 \approx 1.414216$. (N3, Kısım 5.5 ve 8.1.)
-10. İz $7$, determinant $6$'dır, bu yüzden özdeğerler $6$ ve $1$'dir. Birim özvektörler, işaret farkıyla, $6$ için $(2, 1)/\sqrt{5}$ ve $1$ için $(1, -2)/\sqrt{5}$'tir. Birim çember üzerinde $x^{\mathsf{T}} A x$, en büyük değeri $6$'yı $\pm (2, 1)/\sqrt{5}$ noktalarında, en küçük değeri $1$'i $\pm (1, -2)/\sqrt{5}$ noktalarında alır. (A1, Kısım 12.2, 12.3 ve 12.6.)
+10. İz $7$, determinant $6$'dır, bu yüzden özdeğerler $6$ ve $1$'dir. Birim özvektörler, işaret farkıyla, $6$ için $(2, 1)/\sqrt{5}$ ve $1$ için $(1, -2)/\sqrt{5}$'tir. Birim çember üzerinde $x^{\mathsf{T}} A x$, en büyük değeri $6$'yı $\pm (2, 1)/\sqrt{5}$ noktalarında, en küçük değeri $1$'i $\pm (1, -2)/\sqrt{5}$ noktalarında alır. (A1, Kısım 12.2, 12.3 ve 12.6; A2, Kısım 13.5.)
 11. Özdeğerler, özvektörü $(1, 1)$ olan $2 + t$ ve özvektörü $(1, -1)$ olan $2 - t$'dir. Matris, ikisi de pozitif olduğunda, yani $\lvert t \rvert < 2$ olduğunda pozitif tanımlıdır. $\lvert t \rvert \le 2$ olduğunda pozitif yarı tanımlıdır. (A1, Kısım 12.4; A2, Kısım 9.6.)
 12. $T^*(\varphi)(x) = 2(x_1 + x_2) - (x_2 - x_3) = 2x_1 + x_2 + x_3$. $T$'nin matrisinin satırları $(1, 1, 0)$ ve $(0, 1, -1)$'dir. $T^*$'nin dual tabanlardaki matrisi onun devriğidir ve satırları $(1, 0)$, $(1, 1)$ ve $(0, -1)$'dir. Bu matris, $\varphi$'nin koordinatları $(2, -1)$'i $(2, 1, 1)$'e gönderir. (A2, Kısım 3.2 ve 3.5.)
-13. Birinci denklemi ikinciden çıkarın: $x_2 + 2x_3 = 0$. Böylece $x_2 = -2x_3$ ve $x_1 = x_3$ olur. Sıfır uzayı, $(1, -2, 1)$ ile gerilen doğrudur. İki satır bağımsızdır, bu yüzden rank $2$'dir ve görüntü kümesi $\mathbb{R}^2$'nin tamamıdır. Rank artı sıfırlık $2 + 1 = 3$ eder, bu da sütun sayısıdır. (A1, Kısım 4.5 ve 6.3.)
+13. Birinci denklemi ikinciden çıkarın: $x_2 + 2x_3 = 0$. Böylece $x_2 = -2x_3$ ve $x_1 = x_3$ olur. Sıfır uzayı, $(1, -2, 1)$ ile gerilen doğrudur. İki satır bağımsızdır, bu yüzden rank $2$'dir ve görüntü kümesi $\mathbb{R}^2$'nin tamamıdır. Rank artı sıfırlık $2 + 1 = 3$ eder, bu da sütun sayısıdır. (A1, Kısım 4.5 ve 6.3; A2, Kısım 2.3.)
 14. İzdüşüm $(a^{\mathsf{T}} b / a^{\mathsf{T}} a)\, a = (5/5)(1, 2) = (1, 2)$'dir. $b - (1, 2) = (2, -1)$ artığı $a$'ya ortogonaldir ve uzaklık, bu artığın uzunluğu olan $\sqrt{5}$'tir. (A1, Kısım 10.4; N2, Kısım 1.5.)
 15. İkinci denklemi birinciden çıkarın: $x = 1$ ve sonra $y = 2$ bulunur. Bu, kitabın başındaki problemin en ucuz diyetidir: ilk iki gereksinimin tam olarak karşılandığı köşedir. (A1, Kısım 2.2.)

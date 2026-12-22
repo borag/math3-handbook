@@ -1,7 +1,7 @@
 ---
 title: Tümevarımsal yapılar
 source: content/D11-olympiad-combinatorics/11-construction-proofs/02-cons-induction.md
-source_hash: "7a58f6ee"
+source_hash: "0235446f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ for i := 0; i < d; i++ {
 }
 ```
 
-Kodun kısa bir formülü vardır ve @exr:cons-gray-formula bunu ispatlar. $t$'nin ikili yazılışını ve aynı yazılışın bir yer kaydırılmış hâlini alın ve bunları bit bit birleştirin: iki eşit bit 0, iki farklı bit 1 verir. Sonuç, $G_d$'de 0'dan sayarak $t$ sırasındaki kelimedir. Bell Telephone Laboratories'ten F. Gray bu kod için 1947'de darbe kodlu haberleşme amacıyla patent başvurusu yaptı ve patenti 1953'te aldı. Fikir daha eskidir.
+Kodun kısa bir formülü vardır ve @exr:cons-gray-formula bunu ispatlar. $t$'nin ikili yazılışını ve aynı yazılışın bir yer kaydırılmış hâlini alın ve bunları bit bit birleştirin: iki eşit bit 0, iki farklı bit 1 verir. Sonuç, $G_d$'de 0'dan sayarak $t$ sırasındaki kelimedir.
 
 ## Çemberdeki kelimeler
 
@@ -55,7 +55,7 @@ Kodun kısa bir formülü vardır ve @exr:cons-gray-formula bunu ispatlar. $t$'n
 $k \ge 1$ olsun. $k$ mertebeden bir de Bruijn dizisi, $i = 1, \dots, 2^k$ için $b_i b_{i+1} \dots b_{i+k-1}$ biçimindeki $2^k$ kelimenin hepsi farklı olacak biçimde seçilmiş $b_1, b_2, \dots, b_{2^k}$ bit dizisidir. İndisler $2^k$ modülünde alınır, yani dizi bir çember çevresinde okunur.
 :::
 
-Bitleri tek tek denemek yavaştır ve erken yapılan bir seçim sonu tıkayabilir. Yöntem, soruyu çizgeler hakkında bir soruya çevirmektir. Çizgede $k$ uzunluğundaki her kelime için bir ok vardır ve bir Euler devresi her oku bir kez kullanır.
+Bitleri tek tek denemek yavaştır ve erken yapılan bir seçim sonu tıkayabilir. Çizgede $k$ uzunluğundaki her kelime için bir ok vardır ve bir Euler devresi her oku bir kez kullanır.
 
 Okları olan çizgelere ihtiyacımız var. Yönlü çoklu çizge köşelerden ve oklardan oluşur. Her ok bir köşeden bir köşeye gider, bu köşe aynı köşe de olabilir ve iki ok aynı köşe çiftini bağlayabilir. Bir köşenin çıkış derecesi ondan çıkan okların sayısı, giriş derecesi ona giren okların sayısıdır. Bir ilmek her birine bir ekler. Euler devresi, okları yönlerinde izleyen ve her oku tam olarak bir kez kullanan kapalı bir yürüyüştür. Yönleri unuttuğumuzda çoklu çizge bağlantılıysa ona bağlantılı diyoruz.
 
@@ -69,7 +69,7 @@ Yönlü bir çoklu çizge bağlantılı olsun ve en az bir oku bulunsun. Her kö
 $C$'nin oklarını kaldırın. $C$ her köşede girdiği kadar çıkan ok kullandı, bu yüzden giriş derecesi hâlâ çıkış derecesine eşittir. Oku olan her bileşenin tümevarımla bir Euler devresi vardır ve bu devre, @thm:euler-trail ispatındaki gibi $C$ ile bir köşeyi paylaşır. Bu devrelerin her birini $C$'nin içine, ortak bir köşede yerleştirin.
 :::
 
-Şimdi kelimeler için çizge. $k \ge 2$ için de Bruijn çizgesi $D_k$'nin köşeleri, $k - 1$ uzunluğundaki $2^{k-1}$ kelimedir. $k$ uzunluğundaki her $x = x_1 x_2 \dots x_k$ kelimesi, $x_1 \dots x_{k-1}$ köşesinden $x_2 \dots x_k$ köşesine giden bir oktur. Sözle: bir ok, köşenin ilk bitini atar ve sona bir bit ekler. @fig:cons-de-bruijn içindeki sol taraf $D_3$'ü gösteriyor.
+Şimdi kelimeler için çizge. $k \ge 2$ için de Bruijn çizgesi $D_k$'nin köşeleri, $k - 1$ uzunluğundaki $2^{k-1}$ kelimedir. $k$ uzunluğundaki her $x = x_1 x_2 \dots x_k$ kelimesi, $x_1 \dots x_{k-1}$ köşesinden $x_2 \dots x_k$ köşesine giden bir oktur. @fig:cons-de-bruijn içindeki sol taraf $D_3$'ü gösteriyor.
 
 ::: figure fig:cons-de-bruijn {fig=d11-cons-de-bruijn}
 Solda: $D_3$ de Bruijn çizgesi. Köşeleri 2 bitlik dört kelimedir ve 3 bitlik her kelime, ilk iki bitinden son iki bitine giden bir oktur. Her köşeden iki ok çıkar ve her köşeye iki ok girer. Sağda: $00010111$ çemberi. Sekiz yerden başlayıp saat yönünde okunan 3 bitlik kelimeler dışarıya yazılmıştır ve bunlar 3 bitlik sekiz kelimedir.
@@ -121,7 +121,7 @@ for len(stack) > 0 {
 }
 ```
 
-Çıktı D1'deki gibi tersten çıkar ve program onu ters çevirir. $k = 3$ için $01011100$ döndürür. @fig:cons-de-bruijn içindeki çember $00010111$ diye okunur ve bu, başka bir başlangıç yerinden aynı çemberdir. Testler, 16'ya kadar her $k$ için $2^k$ pencerenin hepsinin farklı olduğunu kontrol eder.
+Çıktı D1'deki gibi tersten çıkar ve program onu ters çevirir. $k = 3$ için $01011100$ döndürür. @fig:cons-de-bruijn içindeki çember $00010111$ diye okunur ve bu, başka bir başlangıç yerinden aynı çemberdir.
 
 $D_k$ çizgesinin birçok Euler devresi vardır, dolayısıyla birçok de Bruijn dizisi vardır. $k = 3$ için $000$ ile başlayan iki dizi vardır: $00010111$ ve $00011101$. N. G. de Bruijn bunları 1946'da saydı [@debruijn1946] ve @exr:cons-de-bruijn-count onun sayısını ister.
 

@@ -1,12 +1,12 @@
 ---
 title: Yakınsama türleri
 source: content/P3-probability-theory/02-expectation-integral/06-pexp-modes.md
-source_hash: "29c01619"
+source_hash: "4a7487b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-P1, üç yakınsama türünü karşılaştırdı: [[almost-sure-convergence]], [[convergence-in-probability]] ve [[convergence-in-distribution]]. İntegralle birlikte dördüncü bir türü, ortalamada yakınsamayı ekliyoruz ve diyagramı tamamlayabiliriz. Dört dizinin bir simülasyonu her türü ve her türün bozulduğu durumları gösterir.
+P1, üç yakınsama türünü karşılaştırdı: [[almost-sure-convergence]], [[convergence-in-probability]] ve [[convergence-in-distribution]]. İntegralle birlikte dördüncü bir türü, ortalamada yakınsamayı ekliyoruz ve diyagramı tamamlayabiliriz.
 
 ::: example ex:pexp-four-sequences (Çok sayıda yol üzerinde dört dizi)
 Program, dört dizinin her biri için $20\,000$ yol simüle eder. Tohumlar $20$ ile $23$ arasındadır:
@@ -42,7 +42,7 @@ $p = 1$ için buna **ortalamada yakınsama** (convergence in mean), $p = 2$ içi
 
 N6'nın diliyle bu, olasılık uzayının $L^p$ uzayının normunda yakınsamadır. Bir olasılık uzayında türler sıralıdır: Lyapunov eşitsizliğine (@prop:pexp-lyapunov) göre, $L^p$ içinde yakınsama her $q < p$ için $L^q$ içinde yakınsamayı verir.
 
-Dört tür tek bir diyagramda buluşur. @fig:pexp-modes içindeki resim bu diyagramı, her geri dönüş yolunun koşuluyla ve bu koşulun gerekli olduğunu gösteren karşı örnekle birlikte gösterir.
+@fig:pexp-modes içindeki resim dört türü tek bir diyagramda, her geri dönüş yolunun koşuluyla ve bu koşulun gerekli olduğunu gösteren bir karşı örnekle birlikte gösterir.
 
 ::: figure fig:pexp-modes {fig=p3-pexp-modes width=1.0}
 Yakınsama türleri. Düz bir ok, @thm:pexp-modes teoreminin bir gerektirmesidir. Okun notu, okun ne zaman tersine çevrilebileceğini söyler ve ters okun genel olarak geçersiz olduğunu gösteren, @ex:pexp-four-sequences örneğindeki diziyi belirtir. Hemen hemen kesin yakınsama ile $L^p$ içinde yakınsama arasındaki kesikli oklar her iki yönde de geçersizdir.
@@ -74,13 +74,13 @@ $$ \mathbb{P}(|X_n - c| > \varepsilon) \le F_n(c - \varepsilon) + 1 - F_n(c + \v
 Karşı örnekler: sivri uçlarda $\mathbb{E}|X_n| = 1$ olur ve bunlar hemen hemen kesin olarak $0$'a yakınsar. Daktilo için $\mathbb{E}|X_n|^p = 2^{-k} \to 0$ olur. Her nokta, $2^k \le n < 2^{k + 1}$ bloklarının her birinde bir kez vurulur, bu yüzden hiçbir $\omega$ için $X_n(\omega)$ yakınsamaz. Ters çevirme dizisinde $|X_n - X| = 1$ olur ve $X_n$ değişkeninin dağılımı $X$ ile aynıdır.
 :::
 
-@fig:pexp-typewriter içindeki resim daktiloyu, örnek uzayın $n$'ye karşı bir resmi olarak gösterir. Kesikli çizgi bir $\omega$ örnek noktasıdır ve her blokta bir çubukla kesişir.
+@fig:pexp-typewriter içindeki resim daktiloyu, örnek uzayın $n$'ye karşı bir resmi olarak gösterir.
 
 ::: figure fig:pexp-typewriter {fig=p3-pexp-typewriter width=1.0}
 $n = 1, \ldots, 63$ için daktilo dizisi. Sütun $n$, $X_n = 1$ olan $\omega$ aralığıdır ve $2^k \le n < 2^{k + 1}$ için uzunluğu $2^{-k}$'dir. Aralıklar her blokta $[0, 1)$ aralığını bir kez tarar. $\omega = 0.3$ noktası (kesikli) altı bloğun her birinde bir kez, noktalarda vurulur. Bu yüzden sonsuz çok $n$ için $X_n(0.3) = 1$ olur.
 :::
 
-@ex:pexp-four-sequences örneğindeki simülasyon aşağıdaki algoritmayı izler. Yalnızca her $X_n$'nin dağılımını değil, bütün yolları gerektirir, çünkü hemen hemen kesin yakınsama yolların bir özelliğidir.
+@ex:pexp-four-sequences örneğindeki simülasyon aşağıdaki algoritmayı izler. Bu algoritma bütün yolları gerektirir, çünkü hemen hemen kesin yakınsama yolların bir özelliğidir.
 
 ::: algorithm alg:pexp-modes (Yakınsama türlerini simüle edin)
 Girdi: bir $n \mapsto X_n(\omega)$ yolunu ve limiti $X(\omega)$'yı çekmenin bir yolu, bir $n$ indeksi, $m$ yol sayısı ve bir $\varepsilon$ toleransı.
@@ -121,7 +121,7 @@ bu, teleskopik bir çarpımdır; değeri $n = 16$ için $0.2344$, $n = 256$ içi
 
 ## Alt diziler
 
-Olasılıkta yakınsama hemen hemen kesin yakınsamayı vermez, ama bir alt dizi boyunca verir. İspat, alt diziyi Borel ve Cantelli'nin birinci lemması uygulanacak kadar hızlı seçer (N6, @prop:mct-borel-cantelli). N6 aynı sonucu ölçüde yakınsaklık için ispatlar (@prop:lsp-riesz-subsequence).
+Olasılıkta yakınsama hemen hemen kesin yakınsamayı vermez, ama bir alt dizi boyunca verir. İspat, alt diziyi Borel ve Cantelli'nin birinci lemması uygulanacak kadar hızlı seçer (N6, @prop:mct-borel-cantelli).
 
 ::: proposition prop:pexp-subsequence (Bir alt dizi hemen hemen kesin yakınsar)
 1. $X_n$ olasılıkta $X$'e yakınsıyorsa, $X_{n_k}$ hemen hemen kesin olarak $X$'e yakınsayacak şekilde $n_1 < n_2 < \cdots$ indeksleri vardır.
@@ -136,7 +136,7 @@ Olasılıkta yakınsama hemen hemen kesin yakınsamayı vermez, ama bir alt dizi
 
 Daktilo için $n_k = 2^k$ alt dizisi $[0, 2^{-k})$ aralıklarını verir ve $2^{-k} \le \omega$ olur olmaz $X_{2^k}(\omega) = 0$ olur. Yani her $\omega > 0$ için $X_{2^k} \to 0$.
 
-Madde 2, bir metrik uzaydaki her yakınsamanın sahip olduğu bir özelliktir: her alt dizinin $x$'e yakınsayan bir alt dizisi daha varsa dizi $x$'e yakınsar. Gerçekten de olasılıkta yakınsama bir uzaklıktan gelir.
+Olasılıkta yakınsama bir uzaklıktan gelir.
 
 ::: proposition prop:pexp-metric-probability (Olasılıkta yakınsama için bir uzaklık)
 $X$ ve $Y$ rastgele değişkenleri için $d(X, Y) = \mathbb{E}\big[\min(|X - Y|, 1)\big]$ koyun. Hemen hemen kesin eşit olan değişkenleri özdeş sayarsak $d$, rastgele değişkenler üzerinde bir uzaklıktır ve $X_n$, ancak ve ancak $d(X_n, X) \to 0$ ise olasılıkta $X$'e yakınsar.
@@ -151,7 +151,7 @@ Soldaki eşitsizlik $\min(|X - Y|, 1)$ için Markov eşitsizliğidir. Sağdaki e
 Hemen hemen kesin yakınsama için böyle bir uzaklık yoktur. Bir metrik uzayda, her alt dizinin aynı limitli bir alt dizisi daha varsa dizi yakınsar. Bu yüzden @prop:pexp-subsequence önermesinin madde 2'si gereğince, böyle bir uzaklık daktiloyu hemen hemen kesin olarak $0$'a yakınsatırdı. Ayrıntılar için @exr:pexp-metric-probability alıştırmasına bakın.
 
 ::: pitfall pit:pexp-flip (Dağılımda yakınsama değerlerle ilgili değildir)
-$X_n = 1 - X$ ters çevirme dizisinin dağılımı her $n$ için $X$ ile aynıdır, bu yüzden dağılımda $X$'e yakınsar. Aynı zamanda $1 - X$'e ve herhangi bir uzaydaki her diğer hilesiz madenî paraya da yakınsar. Dağılımdaki limit bir dağılımdır, bir rastgele değişken değildir. Yalnızca @thm:pexp-modes teoreminin madde 6'sı geri döner, o da yalnızca bir sabite.
+$X_n = 1 - X$ ters çevirme dizisinin dağılımı her $n$ için $X$'in dağılımıdır, bu yüzden dağılımda $X$'e, $1 - X$'e ve herhangi bir uzaydaki her diğer hilesiz madenî paraya yakınsar. Dağılımdaki limit bir dağılımdır, bir rastgele değişken değildir. Yalnızca @thm:pexp-modes teoreminin madde 6'sı geri döner, o da yalnızca bir sabite.
 :::
 
 ::: check chk:pexp-modes

@@ -1,7 +1,7 @@
 ---
 title: Kolaylaştırmak için genelleştirin
 source: content/D11-olympiad-combinatorics/01-attack/05-atk-generalize.md
-source_hash: "7030dcbf"
+source_hash: "3e6ea9e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Bir güçlendirme fazla ileri gidebilir. $s(n) \le 2 - \frac{2}{n}$ sınırı da
 Açılıştaki resmin çemberine dönüyoruz. Yalnızca bir çember üzerindeki noktalara bakarsak $n$ nokta için bölgeleri saymak zordur. Bu yüzden daha genel bir soru soruyoruz: kirişler, nerede olurlarsa olsunlar, kaç bölge oluşturur? Burada kiriş, iki ucu çemberin üzerinde olan bir doğru parçasıdır. Daire içindeki hiçbir noktanın üç kirişin üzerinde birden bulunmadığı herhangi bir sonlu kiriş kümesi alın. Yanıt yalnızca iki sayıya bağlı çıkıyor: kaç kiriş olduğu ve kaç kez kesiştikleri.
 
 ::: lemma lem:atk-chords (Kirişlerden oluşan bölgeler)
-Bir çemberin $m$ kirişini, dairenin içindeki hiçbir nokta kirişlerden üçünün ya da daha fazlasının üzerinde olmayacak biçimde çizin ve $c$, dairenin içinde iki kirişin kesiştiği noktaların sayısı olsun. O zaman kirişler daireyi tam olarak $1 + m + c$ bölgeye ayırır.
+Bir çemberin $m$ kirişini, dairenin içindeki hiçbir nokta kirişlerden üçünün ya da daha fazlasının üzerinde olmayacak biçimde çizin. $c$, dairenin içinde iki kirişin kesiştiği noktaların sayısı olsun. O zaman kirişler daireyi tam olarak $1 + m + c$ bölgeye ayırır.
 :::
 
 Kuralı küçük durumlarda kontrol edin: bir kiriş $1 + 1 + 0 = 2$ bölge verir, kesişen iki kiriş $1 + 2 + 1 = 4$ bölge verir ve kesişmeyen iki kiriş $1 + 2 + 0 = 3$ bölge verir. Kural her türlü kirişe izin verdiği için onu her seferinde bir kiriş ekleyerek ispatlayabiliriz. $n$ noktalık özel durumda böyle bir adım yoktur.
@@ -59,7 +59,7 @@ Kuralı küçük durumlarda kontrol edin: bir kiriş $1 + 1 + 0 = 2$ bölge veri
 ::: proof
 Önce bölgeleri tarif edelim. Bir kirişin doğrusu daireyle yalnızca kirişin kendisinde kesişir, çünkü kirişin uçları çemberin üzerindedir. Böylece kiriş, dairenin kalanını doğrusunun iki açık tarafına ayırır. Hiçbir kirişin üzerinde olmayan bir daire noktası, her kiriş için doğrusunun bir tarafındadır. Böyle iki nokta, ancak ve ancak her kirişin aynı tarafında bulunuyorlarsa aynı bölgededir. Her doğrunun aynı tarafındalarsa aralarındaki doğru parçası hiçbir kirişi kesmez. Bir doğrunun farklı taraflarındalarsa, aralarındaki daire içindeki her yol o kirişi keser. Dolayısıyla her bölge, açık dairenin bütün doğruların belirli taraflarında kalan kısmıdır ve bir dairenin yarı düzlemlerle kesişimi olarak dışbükey bir kümedir.
 
-Şimdi kirişleri tek tek çizelim. İlk kirişten önce tek bölge vardır: daire. Bazı kirişler çizilmiş olsun ve yeni kiriş bunlardan $j$ tanesini dairenin içinde kessin. $j$ kesişim noktası birbirinden farklıdır, çünkü hiçbir nokta üç kirişin üzerinde değildir, bu yüzden yeni kirişi $j + 1$ parçaya ayırırlar. Her parça eski kirişlerden hiçbirini kesmez, bu yüzden bir eski bölgenin içindedir ve o bölgeyi bir yanından öbür yanına geçer. Bölge dışbükey olduğundan yeni kirişin doğrusu onu iki dışbükey parçaya ayırır. İki parça aynı bölgede olamaz: bölge dışbükey olduğundan yeni kirişin iki parça arasındaki kısmını da içerirdi, ama o kısım bir kesişim noktası içerir ve bu nokta eski bir kirişin üzerindedir. Böylece yeni kiriş tam olarak $j + 1$ eski bölgeyi ikiye böler ve $j + 1$ bölge ekler. @fig:atk-chord-add, $j = 3$ olan bir adımı gösteriyor.
+Şimdi kirişleri tek tek çizelim. İlk kirişten önce tek bölge vardır: daire. Bazı kirişler çizilmiş olsun ve yeni kiriş bunlardan $j$ tanesini dairenin içinde kessin. $j$ kesişim noktası birbirinden farklıdır, çünkü hiçbir nokta üç kirişin üzerinde değildir, bu yüzden yeni kirişi $j + 1$ parçaya ayırırlar. Her parça eski kirişlerden hiçbirini kesmez, bu yüzden bir eski bölgenin içindedir ve o bölgeyi bir yanından öbür yanına geçer. Bölge dışbükey olduğundan yeni kirişin doğrusu onu iki dışbükey parçaya ayırır. İki parça aynı bölgede olamaz. Bölge dışbükey olduğundan yeni kirişin iki parça arasındaki kısmını da içerirdi, ama o kısım bir kesişim noktası içerir ve bu nokta eski bir kirişin üzerindedir. Böylece yeni kiriş tam olarak $j + 1$ eski bölgeyi ikiye böler ve $j + 1$ bölge ekler. @fig:atk-chord-add, $j = 3$ olan bir adımı gösteriyor.
 
 Her kesişim noktası tam olarak iki kirişin üzerindedir, bu yüzden bir kez, iki kirişinden sonra çizileni eklerken sayılır. Kirişler üzerinden toplarsak sonda bölge sayısı şudur:
 $$ 1 + \sum_{\text{kirişler}} (j + 1) = 1 + m + c . $$
