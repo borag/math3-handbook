@@ -1,0 +1,8 @@
+# The labels of figs/T2/t2-cyfd-proof.py in Turkish.
+'$\text{signs, common factors, choice of } x \text{ and } y$': '$\text{işaretler, ortak çarpanlar, } x \text{ ve } y \text{ seçimi}$'
+'$\text{factorization in } \mathbb{Z}[\zeta]$': '$\mathbb{Z}[\zeta]\text{''da çarpanlara ayırma}$'
+'$\text{coprime factors, unique factorization of ideals}$': '$\text{aralarında asal çarpanlar, ideallerde tek türlü çarpanlama}$'
+'$p \text{ is regular}$': '$p \text{ düzenlidir}$'
+'$\text{Kummer''s lemma on units}$': '$\text{birimler üzerine Kummer lemması}$'
+'$p \mid x \text{ or } p \mid y \text{ or } x \equiv y$': '$p \mid x \text{ ya da } p \mid y \text{ ya da } x \equiv y$'
+'$\text{integral basis of } p - 1 \text{ powers of } \zeta$': '$\zeta\text{''nın } p - 1 \text{ kuvvetinden tam taban}$'

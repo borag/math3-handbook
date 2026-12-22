@@ -1,0 +1,5 @@
+# The labels of figs/T2/t2-padl-tree.py in Turkish.
+'radius $1$': 'yarıçap $1$'
+'radius $\frac13$': 'yarıçap $\frac13$'
+'radius $\frac19$': 'yarıçap $\frac19$'
+'classes mod $9$': 'mod $9$ sınıfları'
