@@ -1,0 +1,5 @@
+# The labels of figs/A8/a8-msk-real-complex.py in Turkish.
+'real plane: no invariant line': 'gerçek düzlem: değişmez doğru yok'
+'$\omega \text{ on } (1, -i)$': '$(1, -i) \text{ üzerinde } \omega$'
+'$\omega^2 \text{ on } (1, i)$': '$(1, i) \text{ üzerinde } \omega^2$'
+'$\text{eigenvalues in } \mathbb{C}$': '$\mathbb{C} \text{ içinde özdeğerler}$'

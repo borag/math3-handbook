@@ -1,0 +1,9 @@
+# The labels of figs/A8/a8-fsi-types.py in Turkish.
+'real': 'gerçek'
+'$\psi \text{ of } D_4$': '$D_4\text{''ün } \psi\text{''si}$'
+'complex': 'karmaşık'
+'no invariant form': 'değişmez form yok'
+'$\chi_1 \text{ of } C_3$': '$C_3\text{''ün } \chi_1\text{''i}$'
+'quaternionic': 'kuaterniyonik'
+'an action of $\mathbb{H}$': '$\mathbb{H}$''nin bir etkisi'
+'$\psi \text{ of } Q_8$': '$Q_8\text{''in } \psi\text{''si}$'

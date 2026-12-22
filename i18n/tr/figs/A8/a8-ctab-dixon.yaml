@@ -1,0 +1,4 @@
+# The labels of figs/A8/a8-ctab-dixon.py in Turkish.
+'eigenvalue': 'özdeğer'
+'eigenvector $w$': '$w$ özvektörü'
+'row $\chi = \chi(1)\,w_k/|C_k|$': 'satır $\chi = \chi(1)\,w_k/|C_k|$'
