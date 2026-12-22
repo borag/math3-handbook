@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her tam sayı her tam sayıyı bölmez, bu yüzden her zaman bölemeyiz. Ama kalanlı bölme her zaman yapılabilir. 5'in katlarını sayı doğrusu üzerinde işaretleyin: $\dots, -10, -5, 0, 5, 10, 15, 20, 25, \dots$. Bu katlar doğruyu 5 uzunluğunda parçalara böler. Her $a$ tam sayısı bu parçalardan birinin içindedir: $5q$ katına 0, 1, 2, 3 ya da 4 olan bir $r$ adımı eklenmiş hâlidir. $a = 23$ için parça 20'de başlar ve $23 = 4 \cdot 5 + 3$ olur. $a = -7$ için parça $-10$'da başlar ve $-7 = (-2) \cdot 5 + 3$ olur. Bölümün başında, @fig:division-line içindeki resim ikisini de gösteriyor.
+Bir tam sayı bir başkasını bölmek zorunda değildir, bu yüzden her zaman bölemeyiz. Ama kalanlı bölme her zaman yapılabilir. 5'in katlarını sayı doğrusu üzerinde işaretleyin: $\dots, -10, -5, 0, 5, 10, 15, 20, 25, \dots$. Bu katlar doğruyu 5 uzunluğunda parçalara böler. Her $a$ tam sayısı bu parçalardan birinin içindedir: $5q$ katına 0, 1, 2, 3 ya da 4 olan bir $r$ adımı eklenmiş hâlidir. $a = 23$ için parça 20'de başlar ve $23 = 4 \cdot 5 + 3$ olur. $a = -7$ için parça $-10$'da başlar ve $-7 = (-2) \cdot 5 + 3$ olur. Bölümün başında, @fig:division-line içindeki resim ikisini de gösteriyor.
 
 ## Teorem
 
@@ -20,7 +20,7 @@ $$ a = qb + r \quad \text{ve} \quad 0 \leq r < b . $$
 
 $a$'nın $b$'ye bölünmesinde $q$ tam sayısına **bölüm** (quotient), $r$ tam sayısına **kalan** (remainder) denir. $a$'nın $b$'ye bölümünden kalanı $a \bmod b$ diye yazarız. Yani $23 \bmod 5 = 3$, $-7 \bmod 5 = 3$ ve $20 \bmod 5 = 0$ olur. “Algoritma” adı bir gelenektir: teorem $q$ ve $r$'nin var olduğunu söyler, ispat ise onları nasıl bulacağımızı gösterir.
 
-Teoremin iki kısmı vardır, varlık ve teklik, ispatın da iki kısmı vardır. Varlık için resmi kullanırız: $r$, $a$'dan $b$'nin en yakın alt katına olan uzaklıktır, yani negatif olmayan $a - qb$ sayılarının en küçüğüdür. İyi sıralama ilkesi böyle bir en küçük sayının var olduğunu söyler.
+Teoremin iki parçası vardır, varlık ve teklik, ispatın da iki parçası vardır. Varlık için resmi kullanırız: $r$, $a$'dan $b$'nin en yakın alt katına olan uzaklıktır, yani negatif olmayan $a - qb$ sayılarının en küçüğüdür. İyi sıralama ilkesi böyle bir en küçük sayının var olduğunu söyler.
 
 ::: proof
 Varlık. $S$ kümesi şu olsun:
@@ -30,11 +30,11 @@ bu, doğal sayılardan oluşan bir kümedir. Boş değildir: $q = -\lvert a \rve
 Teklik. $0 \leq r < b$ ve $0 \leq r' < b$ olmak üzere $a = qb + r = q'b + r'$ olsun. O zaman $(q - q') b = r' - r$ olur. Sağ taraf $-b$ ile $b$ arasındadır ve ikisinden de farklıdır, yani $\lvert q - q' \rvert b < b$ ve $\lvert q - q' \rvert < 1$ olur. Mutlak değeri 1'den küçük olan tek tam sayı 0'dır. Demek ki $q = q'$ ve sonra $r = a - qb = r'$ olur.
 :::
 
-İki kısım da önemlidir. Varlık, her tam sayının bir kalanı olduğunu söyler. Teklik, kalanın iyi tanımlı olduğunu söyler: $a$'yı $b$'ye doğru bölen iki kişi aynı $q$ ve $r$ değerlerini bulur. $0 \leq r < b$ koşulu olmasaydı teklik bozulurdu: $23 = 4 \cdot 5 + 3 = 3 \cdot 5 + 8 = 5 \cdot 5 + (-2)$.
+İki parça da önemlidir. Varlık, her tam sayının bir kalanı olduğunu söyler. Teklik, kalanın iyi tanımlı olduğunu söyler: $a$'yı $b$'ye doğru bölen iki kişi aynı $q$ ve $r$ değerlerini bulur. $0 \leq r < b$ koşulu olmasaydı teklik bozulurdu: $23 = 4 \cdot 5 + 3 = 3 \cdot 5 + 8 = 5 \cdot 5 + (-2)$.
 
 ::: example ex:div-quotients (Bazı bölmeler)
 1. $a = 47$, $b = 6$: $47 = 7 \cdot 6 + 5$, yani $q = 7$ ve $r = 5$.
-2. $a = -47$, $b = 6$: $-47$'den büyük olmayan 6'nın katları $-48, -54, \dots$ sayılarıdır ve bunların en büyüğü $-48 = (-8) \cdot 6$'dır. Yani $-47 = (-8) \cdot 6 + 1$, $q = -8$ ve $r = 1$.
+2. $a = -47$, $b = 6$: 6'nın $-47$'den büyük olmayan katları $-48, -54, \dots$ sayılarıdır ve bunların en büyüğü $-48 = (-8) \cdot 6$'dır. Yani $-47 = (-8) \cdot 6 + 1$, $q = -8$ ve $r = 1$.
 3. $a = 6$, $b = 47$: $6 = 0 \cdot 47 + 6$. $0 \leq a < b$ olduğunda bölüm 0, kalan $a$'dır.
 4. $a = 0$: her $b > 0$ için $0 = 0 \cdot b + 0$.
 :::
@@ -91,6 +91,6 @@ Negatif bir sayının kalanı için farklı diller ve hesap makineleri farklı c
 
 ::: check chk:div-division
 1. $a = 100$, $b = 7$ için ve $a = -100$, $b = 7$ için $q$ ve $r$ değerlerini bulun.
-2. İspatın varlık kısmında $a$ negatif olduğunda $S$ kümesi neden boş değildir? Bunu $a = -7$ ve $b = 5$ için kontrol edin.
+2. İspatın varlık parçasında $a$ negatif olduğunda $S$ kümesi neden boş değildir? Bunu $a = -7$ ve $b = 5$ için kontrol edin.
 3. Ardışık iki tam sayının çarpımının 2'ye bölümünden kalanın 0 olduğunu, $n \bmod 2$ üzerinden durumlara ayırarak ispatlayın.
 :::

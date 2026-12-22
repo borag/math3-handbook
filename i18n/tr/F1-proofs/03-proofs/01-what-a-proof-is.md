@@ -54,7 +54,7 @@ Teoremlerin çoğu “$P$ ise $Q$” biçimindedir ve önünde sıklıkla “her
 “$P$ ise $Q$” önermesinin ispatının dört biçimi. (a) Doğrudan: $P$'den başlayın ve $Q$'ya varın. (b) Karşıt ters: $\neg Q$'dan başlayın ve $\neg P$'ye varın. (c) Çelişki: $P$ ve $\neg Q$'dan birlikte başlayın ve yanlış bir önermeye varın. (d) Durumlar: $P$'yi durumlara ayırın ve her durumda $Q$'ya varın.
 :::
 
-“Her” içeren bir önermenin ispatı, @sec:for-all-there-exists kısmındaki gibi, keyfî bir nesneyle başlar. “$n$ bir tam sayı olsun” demek şu anlama gelir: $n$ belirli bir tam sayıdır ve ispat onun hakkında, tam sayı olması dışında hiçbir şey kullanmaz. Böylece ispat her tam sayı için aynı biçimde işler. “Vardır” içeren bir önermenin ispatı bir tanık verir ve onu kontrol eder.
+“Her” içeren bir önermenin ispatı, @sec:for-all-there-exists kısmındaki gibi, keyfî bir nesneyle başlar. “$n$ bir tam sayı olsun” demek şu anlama gelir: $n$ bir tam sayıyı gösterir ve ispat onun hakkında, tam sayı olması dışında hiçbir şey kullanmaz. Böylece ispat her tam sayı için aynı biçimde işler. “Vardır” içeren bir önermenin ispatı bir tanık verir ve onu kontrol eder.
 
 ::: pitfall pit:pf-examples-not-proof (Örnekler ispat değildir)
 Örneklerin kontrolü, sonsuz sayıda nesne hakkındaki bir önermeyi ispatlamaz. Size bir tahmin verebilir ve önermenin neden geçerli olabileceğini gösterebilir. Ama ispat keyfî bir nesneyi ele almalıdır. Bir milyar kontrol bile sonsuz sayıda durumu kontrolsüz bırakır.

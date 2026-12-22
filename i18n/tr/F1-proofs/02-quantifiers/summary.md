@@ -13,7 +13,7 @@ reviewed_by: ""
 - Yer değiştirme kuralı: $\neg \forall x \, P(x)$ önermesi $\exists x \, \neg P(x)$ demektir, $\neg \exists x \, P(x)$ önermesi de $\forall x \, \neg P(x)$ demektir (@prop:negate-forall, @prop:negate-exists). Bir niceleyicinin koşulu olduğu gibi kalır.
 - İç içe niceleyicilerde bir $\forall$ ile bir $\exists$'in sırası önemlidir. $\exists y \, \forall x \, P(x, y)$ önermesi $\forall x \, \exists y \, P(x, y)$ önermesini gerektirir, karşıtı ise geçerli değildir (@prop:exists-forall-implies-forall-exists).
 - İç içe bir önerme bir oyundur: Şüpheci $\forall$ yerinde, İspatçı $\exists$ yerinde seçim yapar ve İspatçı'nın kazanan bir kuralı varsa önerme doğrudur. Limitin tanımı üç hamleli böyle bir oyundur.
-- $\exists! \, x \, P(x)$, $P$ özelliğine tek bir nesnenin sahip olduğunu söyler (@def:unique-existence). İspatı iki kısımdan oluşur: varlık ve teklik.
+- $\exists! \, x \, P(x)$, $P$ özelliğine tek bir nesnenin sahip olduğunu söyler (@def:unique-existence). İspatı iki parçadan oluşur: varlık ve teklik.
 - Lean'de `∀` ispatı bir fonksiyondur, `∃` ispatı bir tanık ile bir ispattan oluşan bir ikilidir ve `push Not` yer değiştirme kuralını uygular.
 
 ## Semboller

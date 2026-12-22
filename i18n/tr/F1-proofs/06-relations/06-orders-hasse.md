@@ -23,7 +23,7 @@ Kısmi sıralama için çoğu zaman $a \preceq b$ yazarız ve bunu “$a$, $b$'n
 1. $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$ ya da $\mathbb{R}$ üzerindeki $\leq$ bağıntısı.
 2. Bir $X$ kümesinin kuvvet kümesi $\mathcal{P}(X)$ üzerindeki $\subseteq$ kapsaması.
 3. Pozitif tam sayılar üzerinde bölünebilme (@ex:rel-divides-order örneğine bakın).
-4. Kelimeler üzerindeki sözlük sıralaması: “art” kelimesi “arts” kelimesinden, o da “bat” kelimesinden önce gelir. İki farklı kelime, ilk farklı oldukları harfte karşılaştırılır ve bir kelime, kendisiyle başlayan her daha uzun kelimeden önce gelir.
+4. Kelimeler üzerindeki sözlük sıralaması: “art” kelimesi “arts” kelimesinden, o da “bat” kelimesinden önce gelir. İki farklı kelime, ilk farklı oldukları harfte karşılaştırılır ve bir kelime, kendisiyle başlayan daha uzun her kelimeden önce gelir.
 5. Bir soy ağacındaki kişiler kümesinde “$a = b$ ya da $a$, $b$'nin atasıdır”.
 :::
 

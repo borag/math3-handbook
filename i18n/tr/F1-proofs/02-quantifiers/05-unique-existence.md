@@ -49,7 +49,7 @@ $\exists! \, x \in \mathbb{R}, \; x^2 = 4$ önermesi yanlıştır, çünkü 2 ve
 
 ## “Tek bir” değil
 
-$\exists! \, x \, P(x)$ önermesinin değillemesi, ikinci biçimden ve bu bölümün kurallarından çıkar. Değilleme şunu söyler: $P(x)$ olacak şekilde hiçbir $x$ yoktur veya $P(b)$ ve $P(c)$ olacak şekilde $b \ne c$ olan iki farklı nesne vardır. Bunlar @fig:quant-unique-point içindeki resmin (a) ve (c) parçalarıdır. Bir denklemin tek bir çözümü olmadığını göstermek için ya hiç çözümü olmadığını gösterirsiniz ya da iki çözüm bulursunuz.
+$\exists! \, x \, P(x)$ önermesinin değillemesi, ikinci biçimden ve bu bölümün kurallarından çıkar. Değilleme şunu söyler: $P(x)$ olacak şekilde hiçbir $x$ yoktur veya $P(b)$ ve $P(c)$ olacak şekilde $b \ne c$ olan iki farklı nesne vardır. Bunlar @fig:quant-unique-point içindeki resmin (a) ve (c) parçalarıdır. Bir denklemin çözüm sayısının tam olarak bir olmadığını göstermek için ya hiç çözümü olmadığını gösterirsiniz ya da iki çözüm bulursunuz.
 
 Varlık olmadan teklik de sık görülen bir önermedir. “$P(x)$ olacak şekilde en çok bir $x$ vardır” önermesi, ikinci biçimin birinci parçası olmadan yalnızca ikinci parçasıdır: $\forall b \, \forall c, \; P(b) \wedge P(c) \Rightarrow b = c$. Doğruluk kümesi (a) parçasındaki gibi boşsa bu önerme doğrudur.
 

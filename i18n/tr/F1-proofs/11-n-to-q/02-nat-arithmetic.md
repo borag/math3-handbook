@@ -17,7 +17,7 @@ $$ 3 + 2 = s(3 + 1) = s(s(3 + 0)) = s(s(3)) = s(4) = 5 . $$
 @fig:addition-recursion, toplamlar tablosunun bu yolla, sütun sütun doldurulmuş hâlini gösteriyor.
 
 ::: figure fig:addition-recursion {fig=f1-addition-recursion width=0.55}
-$m, n$ için 0'dan 4'e kadar $m + n$ toplamları. Gölgeli sütun $m + 0 = m$ kuralıdır. Her ok, $m + s(n) = s(m + n)$ kuralının bir kez kullanılmasıdır: sonraki hücre, ondan önceki hücrenin ardılıdır. Renkli hücreler $3 + 2$ hesabıdır.
+0'dan 4'e kadar olan $m, n$ için $m + n$ toplamları. Boyalı sütun $m + 0 = m$ kuralıdır. Her ok, $m + s(n) = s(m + n)$ kuralının bir kez kullanılmasıdır: sonraki hücre, ondan önceki hücrenin ardılıdır. Renkli hücreler $3 + 2$ hesabıdır.
 :::
 
 $n = 0$ için ikinci kural $m + 1 = m + s(0) = s(m + 0) = s(m)$ verir. Yani $m$'nin ardılı, Bölüm 7'deki gibi $m + 1$'dir. @eq:nq-add kuralları, adım sağda olacak biçimde $m + 0$ ve $m + s(n)$ hakkında konuşur. Sıradaki lemma sıfırı ve adımı sola taşır.

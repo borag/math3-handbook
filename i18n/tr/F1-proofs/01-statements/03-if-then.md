@@ -50,7 +50,7 @@ Dördüncü örnek, $p \Rightarrow q$ önermesinin $p$'nin $q$'ya yol açtığı
 Bir resim, dört tabloyu hatırlamaya yardım eder. Olabilecek bütün durumları, örneğin bir yılın bütün günlerini, bir dikdörtgenin noktaları olarak düşünün. $p$ önermesi bazı günlerde doğrudur, bu günler dikdörtgenin bir $P$ bölgesidir. $q$ ise bir $Q$ bölgesinin günlerinde doğrudur. O zaman $p$ ve $q$ ile kurulan her formül bir bölgede doğrudur, buna doğruluk kümesi denir ve @fig:stmt-venn-connectives bunları boyalı gösterir. Değilleme $P$'nin dışında doğrudur. Tümel evetleme $P$ ile $Q$'nun çakıştığı yerde, tikel evetleme ise ikisinden en az birinin noktayı kapladığı yerde doğrudur. $p \Rightarrow q$ yalnızca $P$'nin $Q$ dışında kalan kısmında, yani yağmurlu ve şemsiyesiz günlerde yanlıştır; bu yüzden başka her yerde doğrudur.
 
 ::: figure fig:stmt-venn-connectives {fig=f1-venn-connectives width=1}
-Dört formülün doğruluk kümeleri. Her panelde dikdörtgen bütün durumları, soldaki $P$ dairesi $p$'nin doğru olduğu durumları, sağdaki $Q$ dairesi ise $q$'nun doğru olduğu durumları içerir. Boyalı bölge formülün doğru olduğu yerdir. (d) $p \Rightarrow q$ koşullu önermesi yalnızca $P$'nin $Q$ dışında kalan kısmında yanlıştır.
+Dört formülün doğruluk kümeleri. Her panelde dikdörtgen bütün durumları, soldaki $P$ diski $p$'nin doğru olduğu durumları, sağdaki $Q$ diski ise $q$'nun doğru olduğu durumları içerir. Boyalı bölge formülün doğru olduğu yerdir. (d) $p \Rightarrow q$ koşullu önermesi yalnızca $P$'nin $Q$ dışında kalan kısmında yanlıştır.
 :::
 
 $p \Rightarrow q$ resmi onu görmenin ikinci bir yolunu verir: koşullu önerme bütün durumlarda ancak ve ancak $P$, $Q$'nun içinde kalıyorsa doğrudur. Bölüm 4 bu resmi kümeler diline çevirir.
@@ -70,7 +70,7 @@ Matematik $p \Rightarrow q$ önermesini birçok biçimde söyler. Aşağıdaki a
 
 ## Karşıt ve iki yönlü koşullu önerme
 
-$p \Rightarrow q$ önermesinin iki parçasını yer değiştirirseniz $q \Rightarrow p$ elde edersiniz, buna $p \Rightarrow q$ önermesinin **karşıt**ı (converse) denir. Bir koşullu önermenin ve karşıtının doğruluk değerleri farklı olabilir. Bir $n$ tam sayısı için “$n$, 4'e bölünüyorsa $n$ çifttir” koşullu önermesi her $n$ için doğrudur. Karşıtı olan “$n$ çiftse $n$, 4'e bölünür” önermesi $n = 6$ için yanlıştır. Bir koşullu önerme ve karşıtı birlikte doğru olduğunda, onları bir bağlaç daha ile birleştiririz.
+$p \Rightarrow q$ önermesinin iki parçasının yerini değiştirirseniz $q \Rightarrow p$ elde edersiniz, buna $p \Rightarrow q$ önermesinin **karşıt**ı (converse) denir. Bir koşullu önermenin ve karşıtının doğruluk değerleri farklı olabilir. Bir $n$ tam sayısı için “$n$, 4'e bölünüyorsa $n$ çifttir” koşullu önermesi her $n$ için doğrudur. Karşıtı olan “$n$ çiftse $n$, 4'e bölünür” önermesi $n = 6$ için yanlıştır. Bir koşullu önerme ve karşıtı birlikte doğru olduğunda, onları bir bağlaç daha ile birleştiririz.
 
 ::: definition def:stmt-biconditional (İki yönlü koşullu önerme)
 $p$ ve $q$ birer önerme olsun. “$p$ ancak ve ancak $q$” diye okunan $p \Leftrightarrow q$ **iki yönlü koşullu önerme** (biconditional), $p$ ile $q$'nun doğruluk değerleri aynı olduğunda doğru, farklı olduğunda yanlış olan önermedir.

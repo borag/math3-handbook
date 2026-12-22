@@ -54,7 +54,7 @@ $f \colon A \to B$ olsun ve $S$ ile $S'$, $A$'nın alt kümeleri olsun.
 
 1. $f(S \cup S') = f(S) \cup f(S')$ olduğunu ispatlayın.
 2. $f(S \cap S') \subseteq f(S) \cap f(S')$ olduğunu ispatlayın.
-3. $A$'nın bütün $S$ ve $S'$ alt kümeleri için $f(S \cap S') = f(S) \cap f(S')$ eşitliğinin ancak ve ancak $f$ birebir ise sağlandığını ispatlayın.
+3. $f$'nin ancak ve ancak şu koşul sağlanıyorsa birebir olduğunu ispatlayın: $A$'nın bütün $S$ ve $S'$ alt kümeleri için $f(S \cap S') = f(S) \cap f(S')$.
 :::
 
 ::: exercise exr:fun-preimage-operations {level=2}
@@ -74,8 +74,8 @@ $A = \mathbb{R} \setminus \{1\}$ ve $f \colon A \to A$, $f(x) = \tfrac{x + 1}{x 
 ::: exercise exr:fun-image-preimage-equal {level=2}
 $f \colon A \to B$ olsun.
 
-1. Her $T \subseteq B$ için $f(f^{-1}(T)) = T$ eşitliğinin ancak ve ancak $f$ örten ise sağlandığını ispatlayın.
-2. Her $S \subseteq A$ için $f^{-1}(f(S)) = S$ eşitliğinin ancak ve ancak $f$ birebir ise sağlandığını ispatlayın.
+1. $f$'nin ancak ve ancak şu koşul sağlanıyorsa örten olduğunu ispatlayın: her $T \subseteq B$ için $f(f^{-1}(T)) = T$.
+2. $f$'nin ancak ve ancak şu koşul sağlanıyorsa birebir olduğunu ispatlayın: her $S \subseteq A$ için $f^{-1}(f(S)) = S$.
 :::
 
 ::: exercise exr:fun-lean-surjective-comp {level=2 lean=true}
@@ -139,7 +139,7 @@ example {α β : Type} (f : α → β) (g : β → α)
 :::
 
 ::: exercise exr:fun-imo-1987 {level=4 source=djukic2006}
-Her $n \in \mathbb{N}$ için $f(f(n)) = n + 1987$ olacak şekilde bir $f \colon \mathbb{N} \to \mathbb{N}$ fonksiyonunun bulunmadığını ispatlayın. Bu, 1987 Uluslararası Matematik Olimpiyatı'nın 4. sorusuydu [@djukic2006].
+Şu koşulu sağlayan bir $f \colon \mathbb{N} \to \mathbb{N}$ fonksiyonunun bulunmadığını ispatlayın: her $n \in \mathbb{N}$ için $f(f(n)) = n + 1987$. Bu, 1987 Uluslararası Matematik Olimpiyatı'nın 4. sorusuydu [@djukic2006].
 
 1. Her $n$ için $f(n + 1987) = f(n) + 1987$ olduğunu ispatlayın. ($f(f(f(n)))$ ifadesini iki yolla hesaplayın.)
 2. $f(n)$'nin 1987'ye bölümünden kalanın yalnızca $n$'nin kalanına bağlı olduğu sonucunu çıkarın. Böylece $f$, $\{0, 1, \dots, 1986\}$ kümesinden kendisine bir $r$ fonksiyonu verir.

@@ -63,7 +63,7 @@ example (P : ℕ → Prop) : (¬ ∀ n, P n) ↔ ∃ n, ¬ P n := not_forall
 example (P : ℕ → Prop) : (¬ ∃ n, P n) ↔ ∀ n, ¬ P n := not_exists
 ```
 
-Daha uzun önermeler için Mathlib'in `push Not` adlı bir taktiği vardır. Bu taktik, her niceleyicide yer değiştirme kuralını uygulayarak her `¬` işaretini gidebildiği kadar içeri iter. Mathlib'in eski sürümleri bu taktiğe `push_neg` der. Taktik, hedefi, yani ispatlanması kalan önermeyi değiştiren bir komuttur. `by` sözcüğü bir taktik listesi başlatır. İşte her doğal sayının 5'ten küçük olmadığının ispatı:
+Daha uzun önermeler için Mathlib'in `push Not` adlı bir taktiği vardır. Bu taktik, her niceleyicide yer değiştirme kuralını uygulayarak her `¬` işaretini gidebildiği kadar içeri iter. Mathlib'in eski sürümleri bu taktiğe `push_neg` der. Taktik, hedefi, yani ispatlanması kalan önermeyi değiştiren bir komuttur. `by` sözcüğü bir taktik listesi başlatır. İşte “her doğal sayı 5'ten küçüktür” önermesinin yanlış olduğunun ispatı:
 
 ```lean
 example : ¬ ∀ n : ℕ, n < 5 := by

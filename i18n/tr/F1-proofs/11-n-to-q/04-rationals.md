@@ -20,10 +20,10 @@ Böylece $d(af - be) = 0$ olur. $d \neq 0$ olduğundan @prop:nq-int-rules önerm
 
 Bu ispat $d \neq 0$ koşuluna ihtiyaç duyar ve “0'a bölmeyin” kuralının nedeni budur. $(0, 0)$ ikilisine izin verseydik, her ikiliyle ilişkili olurdu, çünkü $0 \cdot d = 0 \cdot c$. O zaman geçişkenlik bütün ikilileri tek bir sınıfa koyardı ve bütün kesirler eşit olurdu.
 
-@fig:rational-lines sınıfların bir resmini verir. $(a, b)$ ikilisini $(b, a)$ koordinatlı nokta olarak çizin. İki ikili, ancak ve ancak noktaları orijinden geçen aynı doğru üzerindeyse denktir, çünkü $ad = bc$ eşitliği $a/b$ ve $c/d$ eğimlerinin aynı olduğunu söyler. Yani bir rasyonel sayı, orijinden ve bir örgü noktasından geçen, düşey olmayan bir doğrudur. Sınıf, orijin hariç, doğru üzerindeki örgü noktalarının kümesidir.
+@fig:rational-lines sınıfların bir resmini verir. $(a, b)$ ikilisini $(b, a)$ koordinatlı nokta olarak çizin. İki ikili, ancak ve ancak noktaları orijinden geçen aynı doğru üzerindeyse denktir, çünkü $ad = bc$ eşitliği $a/b$ ve $c/d$ eğimlerinin aynı olduğunu söyler. Yani bir rasyonel sayı, orijinden ve bir kafes noktasından geçen, düşey olmayan bir doğrudur. Sınıf, orijin hariç, doğru üzerindeki kafes noktalarının kümesidir.
 
 ::: figure fig:rational-lines {fig=f1-rational-lines width=0.55}
-$b \neq 0$ olan $(a, b)$ ikilileri, $(b, a)$ noktaları olarak çizilmiş. Her sınıf, orijinden geçen bir doğru üzerindeki örgü noktalarının kümesidir. Renkli $(2, 1)$, $(4, 2)$, $(-2, -1)$ ve $(-4, -2)$ noktaları $\frac12$ sınıfıdır. Kesik çizgili doğrular $1$ ve $-\frac23$ sınıflarıdır.
+$b \neq 0$ olan $(a, b)$ ikilileri, $(b, a)$ noktaları olarak çizilmiş. Her sınıf, orijinden geçen bir doğru üzerindeki kafes noktalarının kümesidir. Renkli $(2, 1)$, $(4, 2)$, $(-2, -1)$ ve $(-4, -2)$ noktaları $\frac12$ sınıfıdır. Kesik çizgili doğrular $1$ ve $-\frac23$ sınıflarıdır.
 :::
 
 ## Cisim işlemleri
@@ -108,7 +108,7 @@ $0 \leq p < q$ olan $p, q$ tam sayıları olsun. $\frac{p}{q}$ kesrinin uzun bö
 :::
 
 ::: proof
-Bölmenin $r_0 = p, r_1, r_2, \dots$ kalanları, $q$ elemanlı bir küme olan $\{0, 1, \dots, q - 1\}$ içinde yer alır. Güvercin yuvası ilkesi (@cor:card-pigeonhole) gereğince $q + 1$ tane $r_0, \dots, r_q$ kalanından ikisi eşittir, diyelim $i < j \leq q$ için $r_i = r_j$. Her kalan, kendinden sonraki bütün basamakları ve kalanları belirler, bu yüzden $i$. basamaktan itibaren basamaklar, $i$ ile $j - 1$ arasındaki basamakların oluşturduğu blokla tekrar eder. Bir kalan 0 ise sonraki bütün basamaklar 0'dır ve açılım durur. Hiçbir kalan 0 değilse kalanlar $\{1, \dots, q - 1\}$ içinde yer alır ve $q - 1$ yuvayla aynı akıl yürütme en çok $q - 1$ basamaklık bir blok verir.
+Bölmenin $r_0 = p, r_1, r_2, \dots$ kalanları, $q$ elemanlı bir küme olan $\{0, 1, \dots, q - 1\}$ içinde yer alır. Güvercin yuvası ilkesi (@cor:card-pigeonhole) gereğince $q + 1$ tane $r_0, \dots, r_q$ kalanından ikisi eşittir, diyelim $i < j \leq q$ için $r_i = r_j$. Her kalan, kendinden sonraki bütün basamakları ve kalanları belirler, bu yüzden $i$. basamaktan itibaren basamaklar, $i$. basamaktan $j - 1$. basamağa kadar olan basamakların oluşturduğu blokla tekrar eder. Bir kalan 0 ise sonraki bütün basamaklar 0'dır ve açılım durur. Hiçbir kalan 0 değilse kalanlar $\{1, \dots, q - 1\}$ içinde yer alır ve $q - 1$ yuvayla aynı akıl yürütme en çok $q - 1$ basamaklık bir blok verir.
 :::
 
 Karşıtı da doğrudur: tekrar eden bir ondalık gösterim bir kesrin açılımıdır. Örneğin $x = 0.\overline{27}$ ise $100x - x = 27$ olur, yani $x = \frac{27}{99} = \frac{3}{11}$. @exr:nq-decimals-rational genel durumun ispatını ister. Sonsuz bir ondalık gösterimin bir sayı olarak ne anlama geldiği limitlerle ilgili bir sorudur ve N1 bunu yanıtlar. Burada açılımı, uzun bölmenin yazdığı basamaklar listesi olarak ele alıyoruz.

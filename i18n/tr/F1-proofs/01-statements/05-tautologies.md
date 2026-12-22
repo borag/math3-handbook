@@ -19,7 +19,7 @@ Son sütun karşıt durumu gösterir: $p \wedge \neg p$, yani “yağmur yağıy
 Doğruluk tablosunun her satırında doğru olan formüle **totoloji** (tautology), doğruluk tablosunun her satırında yanlış olan formüle **çelişki** (contradiction) denir.
 :::
 
-Demek ki $p \vee \neg p$ bir totoloji, $p \wedge \neg p$ ise bir çelişkidir. Çoğu formül ikisinden de değildir: $p \Rightarrow q$ üç satırda doğru, bir satırda yanlıştır. Bir formül, ancak ve ancak değillemesi bir çelişkiyse totolojidir, çünkü $\neg$ son sütundaki her D'yi Y yapar.
+Demek ki $p \vee \neg p$ bir totoloji, $p \wedge \neg p$ ise bir çelişkidir. Çoğu formül ne totoloji ne çelişkidir: $p \Rightarrow q$ üç satırda doğru, bir satırda yanlıştır. Bir formül, ancak ve ancak değillemesi bir çelişkiyse totolojidir, çünkü $\neg$ son sütundaki her D'yi Y yapar.
 
 Totolojiler ve denklikler aynı fikrin iki yüzüdür. $\Leftrightarrow$ tanımına göre, $A \Leftrightarrow B$ formülü bir satırda ancak ve ancak $A$ ile $B$ o satırda aynı değeri alıyorsa doğrudur. Bu yüzden $A \equiv B$ olması, ancak ve ancak $A \Leftrightarrow B$ formülünün totoloji olmasıdır. @sec:not-and-or kısmındaki Go programı bir denkliği bu yolla test eder.
 
@@ -52,7 +52,7 @@ Bir çıkarımı test etmek için bütün öncüller ve sonuç için sütunları
 | Y | D | D | Y | D |
 | Y | Y | D | Y | Y |
 
-İki öncül yalnızca ilk satırda doğrudur ve orada sonuç doğrudur. Demek ki çıkarım geçerlidir.
+İki öncül birden yalnızca ilk satırda doğrudur ve orada sonuç doğrudur. Demek ki çıkarım geçerlidir.
 
 ::: proposition prop:stmt-argument-forms (Üç geçerli biçim)
 $p$, $q$ ve $r$ önermeler olsun. Aşağıdaki üç çıkarım biçimi geçerlidir.
@@ -64,7 +64,7 @@ $p$, $q$ ve $r$ önermeler olsun. Aşağıdaki üç çıkarım biçimi geçerlid
 
 ::: proof
 1. Yukarıdaki tablo bunu ispatlar.
-2. $\neg q$ öncülü yalnızca $q$'nun Y olduğu satırlarda, yani yukarıdaki tablonun ikinci ve dördüncü satırında doğrudur. İkinci satırda $p \Rightarrow q$ yanlıştır. Böylece iki öncül yalnızca dördüncü satırda doğrudur ve orada $p$ Y, sonuç $\neg p$ ise doğrudur.
+2. $\neg q$ öncülü yalnızca $q$'nun Y olduğu satırlarda, yani yukarıdaki tablonun ikinci ve dördüncü satırında doğrudur. İkinci satırda $p \Rightarrow q$ yanlıştır. Böylece iki öncül birden yalnızca dördüncü satırda doğrudur ve orada $p$ Y, sonuç $\neg p$ ise doğrudur.
 3. Bir satırın $p \Rightarrow r$ sonucunu yanlış yaptığını varsayalım. O zaman o satırda $p$ D ve $r$ Y'dir. O satırda $q$ D ise $q \Rightarrow r$ öncülü Y olur. $q$ Y ise $p \Rightarrow q$ öncülü Y olur. Dolayısıyla hiçbir satır iki öncülü doğru, sonucu yanlış yapmaz ve çıkarım geçerlidir.
 :::
 

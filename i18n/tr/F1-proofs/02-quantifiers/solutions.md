@@ -112,13 +112,13 @@ reviewed_by: ""
 1. $\forall x, \; x > 0 \Rightarrow x^2 > x$. Yanlış, karşı örnek $x = 1$: $1 > 0$ ama $1^2 = 1$ sayısı 1'den büyük değildir.
 2. $\exists x, \; x < 0 \wedge x^2 = 4$. Doğru, tanık $x = -2$.
 3. $x = 0$ alın. $0 > 100$ hipotezi yanlıştır, bu yüzden koşullu önerme doğrudur ve 0 bir tanıktır. Önerme, “$x^2 < 0$ olan bir $x > 100$ vardır” için yanlış bağlacı kullanır. Doğrusu $\exists x, \; x > 100 \wedge x^2 < 0$ olurdu ve bu yanlıştır.
-4. $x = 0$ için $x > 0$ kısmı yanlıştır, bu yüzden “ve” yanlıştır ve 0 bir karşı örnektir. Önerme, her tam sayının pozitif olduğunu söyler. Amaçlanan önerme $\forall x, \; x > 0 \Rightarrow x^2 > 0$'dır ve bu doğrudur.
+4. $x = 0$ için $x > 0$ parçası yanlıştır, bu yüzden “ve” yanlıştır ve 0 bir karşı örnektir. Önerme, her tam sayının pozitif olduğunu söyler. Amaçlanan önerme $\forall x, \; x > 0 \Rightarrow x^2 > 0$'dır ve bu doğrudur.
 :::
 
 ::: solution exr:quant-finite-domain
-1. $\bigl(P(1,1) \vee P(1,2) \vee P(1,3)\bigr) \wedge \bigl(P(2,1) \vee P(2,2) \vee P(2,3)\bigr) \wedge \bigl(P(3,1) \vee P(3,2) \vee P(3,3)\bigr)$. Üçüncü kısım yanlıştır, çünkü tanım kümesinde 3'ten büyük bir $y$ yoktur. Bu yüzden önerme yanlıştır.
-2. $\bigl(P(1,1) \wedge P(2,1) \wedge P(3,1)\bigr) \vee \bigl(P(1,2) \wedge P(2,2) \wedge P(3,2)\bigr) \vee \bigl(P(1,3) \wedge P(2,3) \wedge P(3,3)\bigr)$. Her kısımda yanlış bir önerme vardır: $P(1,1)$, $P(2,2)$ ve $P(3,3)$. Bu yüzden önerme yanlıştır.
-3. “$x \le y$” için iki önerme de doğrudur. Soru 2'de son kısım doğrudur, çünkü $1 \le 3$, $2 \le 3$ ve $3 \le 3$. O zaman @prop:exists-forall-implies-forall-exists gereğince soru 1'deki önerme de doğrudur ve burada $y = 3$ her $x$ için işe yarar.
+1. $\bigl(P(1,1) \vee P(1,2) \vee P(1,3)\bigr) \wedge \bigl(P(2,1) \vee P(2,2) \vee P(2,3)\bigr) \wedge \bigl(P(3,1) \vee P(3,2) \vee P(3,3)\bigr)$. Üçüncü parça yanlıştır, çünkü tanım kümesinde 3'ten büyük bir $y$ yoktur. Bu yüzden önerme yanlıştır.
+2. $\bigl(P(1,1) \wedge P(2,1) \wedge P(3,1)\bigr) \vee \bigl(P(1,2) \wedge P(2,2) \wedge P(3,2)\bigr) \vee \bigl(P(1,3) \wedge P(2,3) \wedge P(3,3)\bigr)$. Her parçada yanlış bir önerme vardır: $P(1,1)$, $P(2,2)$ ve $P(3,3)$. Bu yüzden önerme yanlıştır.
+3. “$x \le y$” için iki önerme de doğrudur. Soru 2'de son parça doğrudur, çünkü $1 \le 3$, $2 \le 3$ ve $3 \le 3$. O zaman @prop:exists-forall-implies-forall-exists gereğince soru 1'deki önerme de doğrudur ve burada $y = 3$ her $x$ için işe yarar.
 :::
 
 ::: solution exr:quant-unique-proofs

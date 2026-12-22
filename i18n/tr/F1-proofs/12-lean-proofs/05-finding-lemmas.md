@@ -78,7 +78,7 @@ example (a b : ℕ) (h : a ∣ b) (hb : 0 < b) : a ≤ b := by exact Nat.le_of_d
 example (x y : ℝ) : |x + y| ≤ |x| + |y| := by exact abs_add_le x y
 ```
 
-Önerilen satırı `exact?` yerine kopyalayın. Arama Mathlib'in tamamını okur, bu yüzden bir dakika veya daha uzun sürebilir, yavaş bir bilgisayarda çok daha uzun sürer. Adı bildiğinizde adla yazılan `exact` anında çalışır. Bir lemmayı ancak hedef tam olarak o lemmanın sonucunun bir örneği olduğunda bulur. Başarısız olursa hedefi değiştirin: daha genel bir önerme ispatlayın veya hedefi `constructor` veya `have` ile parçalara ayırın.
+Önerilen satırı `exact?` yerine kopyalayın. Arama Mathlib'in tamamını okur, bu yüzden bir dakika veya daha uzun sürebilir, yavaş bir bilgisayarda çok daha uzun sürer. Adı bildiğinizde adla yazılan `exact` anında çalışır. `exact?` bir lemmayı ancak hedef tam olarak o lemmanın sonucunun bir örneği olduğunda bulur. Başarısız olursa hedefi değiştirin: daha genel bir önerme ispatlayın veya hedefi `constructor` veya `have` ile parçalara ayırın.
 
 `apply?` taktiği, sonucu hedefle eşleşen lemmaları arar ve her birinin geride bıraktığı hedeflerle birlikte listeler. Hiçbir lemma hedefi bir anda kapatmadığında onu kullanın.
 

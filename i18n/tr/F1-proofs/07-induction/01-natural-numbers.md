@@ -8,7 +8,7 @@ reviewed_by: ""
 
 İlk birkaç tek sayıyı toplayın ve toplamlara bakın:
 $$ 1 = 1, \quad 1 + 3 = 4, \quad 1 + 3 + 5 = 9, \quad 1 + 3 + 5 + 7 = 16, \quad 1 + 3 + 5 + 7 + 9 = 25 . $$
-Toplamlar $1, 4, 9, 16, 25$ karelerdir. İlk $n$ tek sayının toplamı her $n$ için $n^2$ gibi görünüyor. Beş durum bunu ispatlamaz, bin durum da ispatlamaz. Örüntüler bozulabilir. $n = 0, 1, 2, \dots$ için $n^2 + n + 41$ sayıları $41, 43, 47, 53, 61, 71, \dots$ olur ve $n = 39$'a kadar her biri asaldır. Ama $n = 40$ için değer $1600 + 40 + 41 = 1681 = 41^2$'dir ve bu asal değildir. @ex:pf-euler-fails bunu göstermişti. Bu kısım, doğal sayıların ne olduğunu belirledikten sonra, bütün doğal sayıları aynı anda kapsayan bir yöntem verir.
+Toplamlar $1, 4, 9, 16, 25$ kareleridir. İlk $n$ tek sayının toplamı her $n$ için $n^2$ gibi görünüyor. Beş durum bunu ispatlamaz, bin durum da ispatlamaz. Örüntüler bozulabilir. $n = 0, 1, 2, \dots$ için $n^2 + n + 41$ sayıları $41, 43, 47, 53, 61, 71, \dots$ olur ve $n = 39$'a kadar her biri asaldır. Ama $n = 40$ için değer $1600 + 40 + 41 = 1681 = 41^2$'dir ve bu asal değildir. @ex:pf-euler-fails bunu göstermişti. Bu kısım, doğal sayıların ne olduğunu belirledikten sonra, bütün doğal sayıları aynı anda kapsayan bir yöntem verir.
 
 ## Doğal sayılar
 
@@ -80,7 +80,7 @@ Her $n \geq 3$ için $2^n > 2n$ olduğunu ispatlayalım. Başlangıç adımı: $
 :::
 
 ::: pitfall pit:ind-no-base-case
-Başlangıç adımı olmayan bir tümevarım adımı hiçbir şey ispatlamaz. $P(n)$, $n = n + 1$ gibi yanlış bir önerme olsun. Tümevarım adımı işler: $k = k + 1$ ise iki tarafa 1 eklemek $k + 1 = k + 2$ verir ve bu $P(k + 1)$'dir. Ama $P(0)$, $0 = 1$ der ve bu yanlıştır, dolayısıyla hiçbir domino devrilmez. Başlangıç adımını her seferinde kontrol edin, onu gerektirmeyecek kadar kolay görünse bile.
+Başlangıç adımı olmayan bir tümevarım adımı hiçbir şey ispatlamaz. $P(n)$, yanlış olan $n = n + 1$ önermesi olsun. Tümevarım adımı işler: $k = k + 1$ ise iki tarafa 1 eklemek $k + 1 = k + 2$ verir ve bu $P(k + 1)$'dir. Ama $P(0)$, $0 = 1$ der ve bu yanlıştır, dolayısıyla hiçbir domino devrilmez. Başlangıç adımını her seferinde kontrol edin, onu gerektirmeyecek kadar kolay görünse bile.
 :::
 
 ::: check chk:ind-principle

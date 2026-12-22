@@ -43,7 +43,7 @@ Bu, **aritmetiğin temel teoremi**dir (fundamental theorem of arithmetic). Böl�
 $12 = 2^2 \cdot 3$ sayısının bölenleri 1, 2, 3, 4, 6 ve 12'dir. Her birini 12'nin asal sayılarıyla yazın: $1 = 2^0 3^0$, $2 = 2^1 3^0$, $4 = 2^2 3^0$, $3 = 2^0 3^1$, $6 = 2^1 3^1$ ve $12 = 2^2 3^1$. 2'nin üssü 0, 1, 2 değerlerini, 3'ün üssü 0, 1 değerlerini alır. Yani $3 \cdot 2 = 6$ bölen vardır.
 :::
 
-::: proposition prop:pc-divisors (Çarpanlara ayırmadan bölenler)
+::: proposition prop:pc-divisors (Çarpanlara ayrılıştan bölenleri bulmak)
 $n = p_1^{a_1} \cdots p_r^{a_r}$ olsun. Bir $d$ pozitif tam sayısı ancak ve ancak her $i$ için $0 \leq b_i \leq a_i$ olmak üzere $d = p_1^{b_1} \cdots p_r^{b_r}$ ise $n$'yi böler.
 :::
 

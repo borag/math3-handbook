@@ -84,7 +84,7 @@ $n$ üzerinde tümevarımla. $n = 0$ için iki taraf da 1'dir.
 
 Formülün $n$ için doğru olduğunu varsayalım. Onu $a + b$ ile çarpın:
 $$ (a + b)^{n+1} = \sum_{k=0}^{n} \binom{n}{k} a^{k+1} b^{n-k} + \sum_{k=0}^{n} \binom{n}{k} a^k b^{n+1-k} . $$
-Birinci toplamda $j = k + 1$ yazın; toplam $\sum_{j=1}^{n+1} \binom{n}{j-1} a^j b^{n+1-j}$ olur. İkinci toplamda $k$ yerine $j$ yazın; toplam $\sum_{j=0}^{n} \binom{n}{j} a^j b^{n+1-j}$ olur. Şimdi aynı $a^j b^{n+1-j}$ kuvvetini taşıyan terimleri toplayın.
+Birinci toplamda $j = k + 1$ yazın; toplam $\sum_{j=1}^{n+1} \binom{n}{j-1} a^j b^{n+1-j}$ olur. İkinci toplamda $k$ yerine $j$ yazın; toplam $\sum_{j=0}^{n} \binom{n}{j} a^j b^{n+1-j}$ olur. Şimdi aynı $a^j b^{n+1-j}$ kuvvetini taşıyan terimleri bir araya getirin.
 
 - $j = 0$ için yalnızca ikinci toplamın bir terimi vardır: $\binom{n}{0} b^{n+1} = \binom{n+1}{0} b^{n+1}$.
 - $j = n + 1$ için yalnızca birinci toplamın bir terimi vardır: @lem:ind-choose-edge gereğince $\binom{n}{n} a^{n+1} = \binom{n+1}{n+1} a^{n+1}$.

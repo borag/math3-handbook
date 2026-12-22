@@ -37,14 +37,14 @@ Her cümleyi simgelerle yazın. Her harfin tanım kümesinin ne olduğunu söyle
 3. Hiçbir doğal sayı negatif değildir.
 4. Her pozitif gerçek sayının bir karekökü vardır.
 5. En küçük bir doğal sayı vardır.
-6. Asal sayıların hepsi tek değildir.
+6. Her asal sayının tek olduğu doğru değildir.
 :::
 
 ::: exercise exr:quant-negate-words {level=1}
 Her cümlenin değillemesini yazın. Değillemeyi sade sözcüklerle, “değil” en içe girecek şekilde yazın.
 
 1. Odadaki her öğrencinin bir telefonu var.
-2. Bazı trenler saat 7'den önce kalkar.
+2. Saat 7'den önce kalkan bir tren var.
 3. Her $n$ tam sayısı için $n^2 \ge n$.
 4. $x^2 = -1$ olan bir $x$ gerçek sayısı var.
 5. 2'den büyük her çift sayı iki asalın toplamıdır.
@@ -167,7 +167,7 @@ $\mathbb{R}$'den $\mathbb{R}$'ye bir $f$ fonksiyonu, $\exists M \in \mathbb{R}, 
 ::: exercise exr:quant-unique-numbers {level=3}
 Gerçek sayılar hakkındaki tek türlü varlık önermelerinin her birini ispatlayın.
 
-1. Her $x$ gerçek sayısı için $e \cdot x = x$ olan tek bir $e$ gerçek sayısı vardır.
+1. Öyle tek bir $e$ gerçek sayısı vardır ki her $x$ gerçek sayısı için $e \cdot x = x$ olur.
 2. Her $a$ gerçek sayısı için $a + b = 0$ olan tek bir $b$ gerçek sayısı vardır.
 3. Her $a \ne 0$ ve her $b$ ile $c$ için $ax + b = c$ olan tek bir $x$ gerçek sayısı vardır.
 4. Madde 2'nin önermesini simgelerle yazın. $\forall a$ ile $\exists! \, b$ yer değiştirdiğinde önerme hâlâ doğru mudur?
@@ -179,7 +179,7 @@ Bir formülün bütün niceleyicileri başta duruyorsa, örneğin $\forall x \, 
 1. $\forall x \, P(x) \wedge S$ ile $\forall x \, (P(x) \wedge S)$ önermelerinin aynı doğruluk değerine sahip olduğunu ve aynısının $\exists$ ile ve $\vee$ ile de geçerli olduğunu ispatlayın.
 2. $(\forall x \, P(x)) \Rightarrow S$ ile $\exists x \, (P(x) \Rightarrow S)$ önermelerinin aynı doğruluk değerine sahip olduğunu ispatlayın. $D$'nin boş olmamasına nerede ihtiyaç duyarsınız?
 3. $\forall x \, P(x) \Rightarrow \exists y \, Q(y)$ önermesinin bir prenex biçimini bulun.
-4. Yüklemlerden $\neg$, $\wedge$, $\vee$, $\Rightarrow$ ve niceleyicilerle kurulan her formülün prenex biçimde denk bir formülü olduğunu açıklayın.
+4. Yüklemlerden $\neg$, $\wedge$, $\vee$, $\Rightarrow$ ve niceleyicilerle kurulan her formülün prenex biçimde denk bir formülünün neden bulunduğunu açıklayın.
 
 Prenex biçim, matematiksel mantıkta standart bir adımdır [@enderton2001, Bölüm 2].
 :::

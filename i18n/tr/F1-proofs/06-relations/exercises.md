@@ -14,7 +14,7 @@ Her bağıntı için yansıyan, simetrik, ters simetrik ve geçişken olup olmad
 3. $\mathbb{R}$ üzerinde: $x \mathrel{R} y$ ancak ve ancak $xy \geq 0$ ise.
 4. $\mathbb{Z}$ üzerinde: $a \mathrel{R} b$ ancak ve ancak $a - b$, 5'in katı ise.
 5. $\{1, 2, 3, 4\}$ üzerinde: $R = \{(1, 1), (2, 2), (3, 3), (4, 4), (1, 3), (3, 4), (1, 4)\}$.
-6. Her biri tek bir sokakta oturan bir kasabadaki insanların kümesi üzerinde: $p \mathrel{R} q$ ancak ve ancak $p$ ile $q$ aynı sokakta oturuyorsa.
+6. Bir kasabada yaşayan ve her biri tek bir sokakta oturan insanların kümesi üzerinde: $p \mathrel{R} q$ ancak ve ancak $p$ ile $q$ aynı sokakta oturuyorsa.
 :::
 
 ::: exercise exr:rel-tables-graphs {level=1}
@@ -128,7 +128,7 @@ $F = \mathbb{Z} \times (\mathbb{Z} \setminus \{0\})$ olsun; bu, $b \neq 0$ olan 
 @def:int-pair tanımındaki $\sim$ bağıntısını kullanın.
 
 1. $[(a, b)] \cdot [(c, d)] = [(e, f)]$ kuralının $(a - b)(c - d)$ ile örtüşmesini sağlayan $(e, f)$ ikilisini bulun; $e$ ve $f$ yalnızca toplama ve çarpma ile $a, b, c, d$'den oluşturulsun.
-2. Bu kuralın iyi tanımlı olduğunu ispatlayın. (İkililerden birini her seferinde değiştirin.)
+2. Bu kuralın iyi tanımlı olduğunu ispatlayın. (Her seferinde yalnızca bir ikiliyi değiştirin.)
 3. $[(0, 1)] \cdot [(0, 1)] = [(1, 0)]$ olduğunu, yani $(-1) \cdot (-1) = 1$ olduğunu ispatlayın.
 :::
 

@@ -159,6 +159,6 @@ Eksik satır `exact hab.trans hbc` satırıdır. Burada `hab : a % 3 = b % 3` ve
 
 ::: hint exr:rel-szpilrajn
 1. Sıralama ters çevrilince @exr:rel-maximal-finite alıştırması gereğince boş olmayan her sonlu kümenin bir minimal elemanı vardır, bu yüzden $a_1, \dots, a_n$ listesi vardır. $i > j$ iken $a_i \preceq a_j$ ise $a_i$, $A \setminus \{a_1, \dots, a_{j - 1}\}$ içindedir ve $a_i \prec a_j$ olur, yani $a_j$ orada minimal değildi. Demek ki $a_i \preceq a_j$ olması $i \leq j$ olmasını gerektirir.
-2. Her sıralama 1 ile başlar ve 12 ile biter. Arada 2, 4 ve 6'dan önce gelir; 3, 6'dan önce gelir. Beş sıralama vardır: $2, 3, 4, 6$; $2, 3, 6, 4$; $2, 4, 3, 6$; $3, 2, 4, 6$; $3, 2, 6, 4$.
+2. Her sıralama 1 ile başlar ve 12 ile biter. Arada 2 sayısı 4'ten ve 6'dan önce, 3 sayısı ise 6'dan önce gelir. Beş sıralama vardır: $2, 3, 4, 6$; $2, 3, 6, 4$; $2, 4, 3, 6$; $3, 2, 4, 6$; $3, 2, 6, 4$.
 3. $S \neq T$ ve $(S \setminus T) \cup (T \setminus S)$ kümesinin en büyük elemanı $T$ içinde ise $S$, $T$'den önce gelsin. Bu, $\sum_{i \in S} 2^i$ ve $\sum_{i \in T} 2^i$ ikili sayılarını karşılaştırır. $S \subsetneq T$ ise farkın bütün elemanları $T$ içindedir. Szpilrajn teoreminin tamamı, Zorn lemması biçiminde seçim aksiyomunu gerektirir.
 :::

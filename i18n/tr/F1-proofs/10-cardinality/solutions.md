@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:card-unions
 1. $\pi(3, 2) = T(5) + 2 = 17$ numaralı oda.
 2. $c(a_1, a_2, a_3) = 2^{a_1 + 1} 3^{a_2 + 1} 5^{a_3 + 1}$, yani $a_1 + 1 = 2$, $a_2 + 1 = 4$ ve $a_3 + 1 = 1$. Liste $(1, 3, 0)$'dır.
-3. Bu küme $\mathbb{Q} \times \mathbb{Q}$'dür, yani iki sayılabilir kümenin çarpımıdır (@prop:card-product-countable).
+3. Bu küme $\mathbb{Q} \times \mathbb{Q}$'dur, yani iki sayılabilir kümenin çarpımıdır (@prop:card-product-countable).
 :::
 
 ::: answer chk:card-diagonal
@@ -189,8 +189,8 @@ Satırlar `diagonal` ispatındakilerdir; yalnızca `ℕ` yerine `α` yazılmış
 :::
 
 ::: hint exr:card-divisor-pigeonhole
-1. Tek kısım $m$, $n$ elemanlı $\{1, 3, 5, \dots, 2n - 1\}$ kümesindedir.
-2. Seçilen iki sayının tek kısmı aynıdır: $k < l$ olmak üzere $2^k m$ ve $2^l m$. Birincisi ikinciyi böler.
+1. Tek sayı olan $m$ çarpanı, $n$ elemanlı $\{1, 3, 5, \dots, 2n - 1\}$ kümesindedir.
+2. Seçilen iki sayının tek sayı olan çarpanı aynıdır: $k < l$ olmak üzere $2^k m$ ve $2^l m$. Birincisi ikinciyi böler.
 3. $\{n + 1, n + 2, \dots, 2n\}$. Bunlardan ikisinin oranı 1'den büyük, 2'den küçüktür.
 4. $n$ tane $\{1, 2\}, \{3, 4\}, \dots, \{2n - 1, 2n\}$ çiftini yuva olarak kullanın. Ardışık iki sayının 1'den büyük ortak böleni yoktur.
 :::
@@ -208,7 +208,7 @@ Satırlar `diagonal` ispatındakilerdir; yalnızca `ℕ` yerine `α` yazılmış
 
 ::: hint exr:card-plane-line
 1. $x \mapsto (x, \frac12)$.
-2. $g(x, y) = g(x', y')$ ise tek yerlerdeki ve çift yerlerdeki basamakları karşılaştırın. $g(x, y)$'nin ondalık gösterimi yalnızca 9'larla bitmez, bu yüzden sayının bu özellikteki tek ondalık gösterimidir.
+2. $g(x, y) = g(x', y')$ ise tek yerlerdeki ve çift yerlerdeki basamakları karşılaştırın. $g(x, y)$'nin ondalık gösterimi bir yerden sonra hep 9 ile sürmez, bu yüzden sayının bu özellikteki tek ondalık gösterimidir.
 3. $0.1919\dots = g(x, y)$ ise $y$'nin bütün basamakları 9'dur.
 4. @thm:schroeder-bernstein teoremini 1. ve 2. maddelerle kullanın. O zaman @exr:card-equinumerous-power alıştırmasının 2. maddesindeki gibi $\mathbb{R} \times \mathbb{R} \approx (0, 1) \times (0, 1)$.
 :::

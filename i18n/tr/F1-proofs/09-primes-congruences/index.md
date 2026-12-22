@@ -12,7 +12,7 @@ reviewed_by: ""
 1'den 100'e kadar olan sayılarda Eratosthenes kalburu. 25 asal sayı renklidir. 4'ten başlayarak diğer her sayının üzerinde, en küçük asal çarpanını gösteren bir çizgi vardır. 2 için yükselen bir çizgi, 3 için alçalan bir çizgi, 5 için yatay bir çizgi ve 7 için dik bir çizgi vardır. $11 \cdot 11 = 121$ olduğu için 100'e kadar hiçbir sayı daha büyük bir çarpana ihtiyaç duymaz.
 :::
 
-Asal sayılar çarpmanın atomlarıdır. 2'den başlayarak her doğal sayı asal sayıların bir çarpımıdır ve bu yalnızca tek bir biçimde olur. Bu bölüm, Bölüm 8'in araçlarından yola çıkarak bu olguyu, yani aritmetiğin temel teoremini ispatlar. Sonra kalanlarla yapılan aritmetiğe geçer. Bir saatte, saat 7'den 9 saat sonra saat 4 olur. Bu türden aritmetiğin Fermat'ya ve Euler'e uzanan kendi kuralları vardır. Bölüm, bu kurallara dayanan ve her gün internette iletileri koruyan bir gizli yazı yöntemi olan RSA ile sona erer.
+Asal sayılar çarpmanın atomlarıdır. 2'den başlayarak her doğal sayı asal sayıların bir çarpımıdır ve bu yalnızca tek bir biçimde olur. Bu bölüm, Bölüm 8'in araçlarından yola çıkarak bu olguyu, yani aritmetiğin temel teoremini ispatlar. Sonra kalanlarla yapılan aritmetiğe geçer. Bir saatte, saat 7'den 9 saat sonra saat 4 olur. Bu türden aritmetiğin Fermat'ya ve Euler'e uzanan kendi kuralları vardır. Bölüm, bu kurallara dayanan ve her gün internette mesajları koruyan bir gizli yazı yöntemi olan RSA ile sona erer.
 
 ## Hedefler
 

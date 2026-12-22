@@ -130,7 +130,7 @@ $p$, “hava soğuk” ve $q$, “yağmur yağıyor” olsun.
 
 1. “Hava soğuk ama yağmur yağmıyor”, $p \wedge \neg q$ olur.
 2. “Hava ne soğuk ne de yağmurlu”, $\neg p \wedge \neg q$ olur.
-3. “Hava hem soğuk hem yağmurlu değil”, $\neg(p \wedge q)$ olur.
+3. “Hava aynı anda hem soğuk hem yağmurlu değil”, $\neg(p \wedge q)$ olur.
 4. “Hava soğuk ya da yağmurlu, ama ikisi birden değil”, @ex:stmt-xor-table içindeki formüldür.
 
 İkinci ve üçüncü cümle birbirinden farklıdır. Soğuk ve kuru bir günde üçüncüsü doğru, ikincisi yanlıştır.

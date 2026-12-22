@@ -30,10 +30,10 @@ Demek ki ispat keyfî bir $n$ ile başlamalı ve $n$'ye bağlı, iki özelliği 
 
 Plan, ispatın biçimidir: Bölüm 3'ün hangi yöntemini kullandığı ve hangi nesnenin veya fikrin işi yaptığı. Birçok ispat planı ilk sözcüklerinde duyurur. “$n \in \mathbb{N}$ olsun” ifadesi, tüm $n$ için bir önermenin doğrudan ispatını duyurur. “$p \leq n$ olduğunu varsayalım” ifadesi, daha büyük ispatın içinde $p > n$ iddiasının çelişkiyle ispatını duyurur. Fikir, $m = n! + 1$ sayısıdır: 2'den $n$'ye kadar hiçbir sayı onu bölmeyecek biçimde seçilmiştir.
 
-Planı, @fig:proof-outline içindeki gibi bir hedefler ağacı olarak çizmek yardımcı olur. Kök, önermedir. İspatın her adımı bir hedefi daha küçük hedeflerle değiştirir, ta ki her yaprak bildiğiniz bir olgu olana kadar. Ağaç, ispatın hangi kısmının hangi iddiayı ispatladığını ve ispatın daha önceki hangi olguları kullandığını gösterir.
+Planı, @fig:proof-outline içindeki gibi bir hedefler ağacı olarak çizmek yardımcı olur. Kök, önermedir. İspatın her adımı bir hedefi daha küçük hedeflerle değiştirir, ta ki her yaprak bildiğiniz bir olgu olana kadar. Ağaç, ispatın hangi parçasının hangi iddiayı ispatladığını ve ispatın daha önceki hangi olguları kullandığını gösterir.
 
 ::: figure fig:proof-outline {fig=f1-proof-outline width=1.0}
-@ex:lp-euclid ispatının bir hedefler ağacı olarak gösterimi. Kök, önermedir. Her ok ispatın bir adımıdır ve iki ok, adımı yapan ispat sözcüklerini taşır. Gölgeli yapraklar, ispatın kullandığı olgulardır ve çarpı işaretli kutu çelişkidir.
+@ex:lp-euclid ispatının bir hedefler ağacı olarak gösterimi. Kök, önermedir. Her ok ispatın bir adımıdır ve iki ok, adımı yapan ispat sözcüklerini taşır. Boyalı yapraklar, ispatın kullandığı olgulardır ve çarpı işaretli kutu çelişkidir.
 :::
 
 ## Adım 3: her adımı kontrol edin

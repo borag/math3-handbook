@@ -9,7 +9,7 @@ reviewed_by: ""
 Saat 10'da bir arkadaşınız sizi 4 saat sonra arayacağını söylüyor. Aramanın saat 14'te değil, saat 2'de geleceğini biliyorsunuz. Bir saat 14 ile 2'yi aynı saat sayar, 26 ile $-10$'u da. @fig:clock-mod-12 içindeki resim, tam sayıları bir saatin kadranı çevresine sarar. Aynı yere düşen bütün sayılar bir “saat” oluşturur.
 
 ::: figure fig:clock-mod-12 {fig=f1-clock-mod-12 width=0.4}
-0'dan 11'e kadar saatleri olan bir saatin çevresine sarılmış tam sayılar. 2, 14, 26 ve $-10$ sayıları aynı yere düşer, çünkü aralarındaki fark 12'nin katlarıdır.
+0'dan 11'e kadar saatleri olan bir saatin çevresine sarılmış tam sayılar. 2, 14, 26 ve $-10$ sayıları aynı yere düşer, çünkü aralarındaki farklar 12'nin katlarıdır.
 :::
 
 Saat iki tam sayıyı karşılaştırır ve evet ya da hayır cevabı verir: aynı yere düşüyorlar mı? Böyle bir karşılaştırma bir bağıntıdır. Bağıntılar matematiğin her yerindedir: “$a < b$”, “$a$, $b$'yi böler”, “$S$ kümesi $T$ kümesinin bir alt kümesidir”, “iki üçgen benzerdir”. Bu bölümde bir bağıntı, Bölüm 5'te bir fonksiyonun bir ikililer kümesi olması gibi, bir ikililer kümesidir. İki tür bağıntıyı ayrıntılı inceliyoruz. Bir denklik bağıntısı, saatteki 14 ile 2 gibi, iki nesnenin ne zaman “amacımız için aynı” olduğunu söyler. Bir kümeyi sınıflara ayırır ve bu sınıflar yeni bir kümenin elemanları olur. Bir sıralama bağıntısı, sayılar için $\leq$ ya da kümeler için $\subseteq$ gibi, bir nesnenin ne zaman bir başkasından “önce” geldiğini söyler. Bu bağıntı üst sınırlara ve en küçük üst sınırlara götürür. Analiz cildi gerçek sayıları betimlemek için bunları kullanır.

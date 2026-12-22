@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - en çok dört harfli bir formülün doğruluk tablosunu yazmak;
 - Türkçe cümleleri formüllere, formülleri cümlelere çevirmek ve “ancak ... ise”, “olmadıkça” ve “gerekli” ifadelerini doğru okumak;
 - iki formülün mantıksal olarak denk olduğunu doğruluk tablosuyla ve yasalar zinciriyle ispatlamak;
-- bir koşullu önermenin değilini, karşıtını ve karşıt tersini kurmak ve hangilerinin ona denk olduğunu söylemek;
+- bir koşullu önermenin değillemesini, karşıtını ve karşıt tersini kurmak ve hangilerinin ona denk olduğunu söylemek;
 - bir çıkarımın geçerli olup olmadığına karar vermek ve modus ponens ile modus tollens biçimlerini adlandırmak;
 - `theorem name : statement := proof` biçimindeki bir Lean satırını okumak.
 

@@ -80,7 +80,7 @@ Kitaptaki ispat ileriye doğru ilerledi: $g(f(a)) = g(f(b))$ eşitliğinden $f(a
 
 Bir `S : Set α` kümesi için Mathlib görüntüyü `f '' S` diye, `T : Set β` kümesinin ters görüntüsünü `f ⁻¹' T` diye yazar. Tırnak işaretleri bu simgeleri, bir fonksiyonun bir elemana uygulanması olan `f x` ifadesinden ayırır. “$a \in f^{-1}(T)$ ifadesi $f(a) \in T$ demektir” kuralı tanım gereği geçerlidir ve Mathlib ona `Set.mem_preimage` der.
 
-Sol ters, `∀ x, g (f x) = x` diyen `Function.LeftInverse g f` önermesidir. @prop:left-inverse-injective önermesinin ilk kısmı `Function.LeftInverse.injective` lemmasıdır. @thm:bijective-iff-inverse teoremi `Function.bijective_iff_has_inverse` sonucudur. Mathlib, @sec:inverse-functions kısmındaki gibi, birebir bir fonksiyonun bir sol tersini de kurar. Bu yapı `Function.invFun`'dır ve elemanları seçmek için seçim aksiyomunu kullanır.
+Sol ters, `∀ x, g (f x) = x` diyen `Function.LeftInverse g f` önermesidir. @prop:left-inverse-injective önermesinin ilk maddesi `Function.LeftInverse.injective` lemmasıdır. @thm:bijective-iff-inverse teoremi `Function.bijective_iff_has_inverse` sonucudur. Mathlib, @sec:inverse-functions kısmındaki gibi, birebir bir fonksiyonun bir sol tersini de kurar. Bu yapı `Function.invFun`'dır ve elemanları seçmek için seçim aksiyomunu kullanır.
 
 ::: check chk:fun-lean
 1. `fun n : ℕ => n + 1` fonksiyonunun tipi nedir? `#eval (fun n : ℕ => n + 1) 4` ne yazdırır?

@@ -142,6 +142,6 @@ Russell'in 1902 tarihli Frege'ye mektubu [@vanheijenoort1967, s. 124-125], Frege
 
 - Bir arkadaşınızla $\{1, 2\} = \{2, 1\}$ olduğu hâlde $(1, 2) \neq (2, 1)$ olmasının nedenini konuşun. Günlük hayattan, sıranın önemli olduğu üç şey ve önemli olmadığı üç şey bulun.
 - Bir arkadaşınıza $\in$ ile $\subseteq$ arasındaki farkı, kutular içinde kutularla açıklayın. Sonra ona $\varnothing \in \varnothing$ ve $\varnothing \subseteq \varnothing$ olup olmadığını sorun.
-- Üç daireli bir Venn şemasının neden üç kümeyle ilgili bir yasayı ispatladığını ve dört dairenin neden dört küme için yetmediğini konuşun. On altı bölgenin hepsini içeren dört küme çizmeyi deneyin.
+- Üç diskli bir Venn şemasının neden üç kümeyle ilgili bir yasayı ispatladığını ve dört diskin neden dört küme için yetmediğini konuşun. On altı bölgenin hepsini içeren dört küme çizmeyi deneyin.
 - $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ eşitliğinin iki kapsamayla ispatını birine öğretin. Her adımda hangi mantık yasasını ya da hangi tanımı kullandığını söylemesini isteyin.
 - Küçük proje: bir kütüphanenin ya da bir dükkânın kullandığı küme ailelerini arayın, örneğin her raftaki kitapları ya da her listedeki ürünleri. Bunların bazı birleşimlerini ve kesişimlerini yazın ve ayrık olan iki tanesini bulun.

@@ -32,7 +32,7 @@ $$ (ac + bd, ad + bc) \sim (a'c' + b'd', a'd' + b'c') . $$
 ::: proof
 Her seferinde bir ikiliyi değiştiririz. Önce $(a, b) \sim (a', b')$ olsun, yani $a + b' = a' + b$. Bu sayıya $t$ diyelim. Şunu göstermeliyiz:
 $$ (ac + bd) + (a'd + b'c) = (ad + bc) + (a'c + b'd) . $$
-$c$ içeren terimleri ve $d$ içeren terimleri toplayın. Sol taraf $(a + b')c + (a' + b)d = tc + td$ olur. Sağ taraf $(a + b')d + (a' + b)c = td + tc$ olur. Demek ki iki taraf eşittir. @eq:nq-int-mul formülü iki ikiliyi yer değiştirdiğimizde değişmez, çünkü $\mathbb{N}$ içinde çarpma değişmelidir. Bu yüzden aynı gerekçe ikinci ikiliyi değiştirir. İki değişikliği art arda yapmak, geçişkenlik ile iddiayı verir.
+$c$ içeren terimleri ve $d$ içeren terimleri bir araya getirin. Sol taraf $(a + b')c + (a' + b)d = tc + td$ olur. Sağ taraf $(a + b')d + (a' + b)c = td + tc$ olur. Demek ki iki taraf eşittir. @eq:nq-int-mul formülü iki ikilinin yerini değiştirdiğimizde değişmez, çünkü $\mathbb{N}$ içinde çarpma değişmelidir. Bu yüzden aynı gerekçe ikinci ikilinin değiştirilmesi için de geçerlidir. İki değişikliği art arda yapmak, geçişkenlik ile iddiayı verir.
 :::
 
 ::: lean prop:nq-int-mul

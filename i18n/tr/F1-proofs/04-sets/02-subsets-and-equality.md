@@ -19,7 +19,7 @@ $$ \mathbb{N} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R} , $
 ve her kapsama öz kapsamadır: $-2 \in \mathbb{Z}$ ama $-2 \notin \mathbb{N}$, ve böyle devam eder. @fig:subset-chain içindeki resim zinciri çizer.
 
 ::: figure fig:subset-chain {fig=f1-subset-chain width=0.8}
-$\mathbb{N} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R}$ sayı kümeleri. Her sayı, onu içeren dört kümenin en küçüğünde yer alır. Yani $-2$ bir tam sayıdır ama doğal sayı değildir, $\tfrac12$ rasyoneldir ama tam sayı değildir. $\sqrt{2}$ ve $\pi$ sayıları gerçektir ama rasyonel değildir.
+$\mathbb{N} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R}$ sayı kümeleri. Her sayı, dört kümeden onu içerenlerin en küçüğünde yer alır. Yani $-2$ bir tam sayıdır ama doğal sayı değildir, $\tfrac12$ rasyoneldir ama tam sayı değildir. $\sqrt{2}$ ve $\pi$ sayıları gerçektir ama rasyonel değildir.
 :::
 
 ## Bir kapsama nasıl ispatlanır

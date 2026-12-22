@@ -76,14 +76,14 @@ $$ b' \sqrt{2} = a\sqrt{2} - b\sqrt{2} = \frac{a^2}{b} - a = 2b - a , $$
 çünkü $a^2 = 2b^2$. $a < 2b$ olduğu için $2b - a$ pozitif bir tam sayıdır. Yani $b' \in D$ ve $b' < b$ olur. Bu, $b$'nin $D$'nin en küçük elemanı olarak seçilmesiyle çelişir. Demek ki $\sqrt{2}$ rasyonel değildir.
 :::
 
-Bölüm 3'teki @thm:no-rational-square-two teoreminin ispatında çift ve tek sayılar kullanılmıştı. Orada ayrıca, sadeleştirme durana kadar 2'ye sadeleştirerek $\sqrt{2} = p/q$ ve $p$ ile $q$'nun ikisi birden çift olmayacak biçimde yazılmıştı; sadeleştirmenin durmasının nedeni iyi sıralama ilkesidir. Buradaki ispat, $\sqrt{2}$ için bir kesir alır ve paydası daha küçük bir kesir elde eder; iyi sıralama ilkesi bunun sonsuza kadar sürmesini engeller. @exr:ind-sqrt-three aynı fikri $\sqrt{3}$ için kullanır.
+Bölüm 3'teki @thm:no-rational-square-two teoreminin ispatında çift ve tek sayılar kullanılmıştı. Orada ayrıca, sadeleştirme durana kadar 2 ile sadeleştirerek $\sqrt{2} = p/q$ ve $p$ ile $q$'nun ikisi birden çift olmayacak biçimde yazılmıştı; sadeleştirmenin durmasının nedeni iyi sıralama ilkesidir. Buradaki ispat, $\sqrt{2}$ için bir kesir alır ve paydası daha küçük bir kesir elde eder; iyi sıralama ilkesi bunun sonsuza kadar sürmesini engeller. @exr:ind-sqrt-three aynı fikri $\sqrt{3}$ için kullanır.
 
 ::: example ex:ind-prime-divisor (Bir asal bölen)
 Her $n \geq 2$ sayısının bir asal böleni olduğunu ispatlıyoruz. Olmadığını varsayalım ve $n$ en küçük karşı örnek olsun. O zaman $n$ asal değildir, çünkü bir asal kendini böler. Yani $2 \leq a < n$ olmak üzere $n = ab$ olur. $a < n$ olduğu için $a$ bir karşı örnek değildir, dolayısıyla $a$'nın bir asal böleni $p$ vardır. O zaman $p$, $a$'yı böler ve $a$, $n$'yi böler, yani $p$, $n$'yi böler. Bu, $n$'nin seçimiyle çelişir.
 :::
 
 ::: pitfall pit:ind-not-well-ordered
-İyi sıralama ilkesi $\mathbb{N}$ hakkında ve $\{n \in \mathbb{Z} : n \geq -5\}$ gibi alttan sınırlı tam sayı kümeleri hakkında bir olgudur. $\mathbb{Z}$ için ve pozitif rasyonel ya da gerçek sayılar için yanlıştır. Bu kümeler üzerinde kurulan bir en küçük karşı örnek akıl yürütmesi hiçbir şey ispatlamaz, çünkü en küçük karşı örnek var olmayabilir. “$n$ en küçük karşı örnek olsun” yazmadan önce, karşı örneklerin boş olmayan bir doğal sayı kümesi ya da sabit bir sınırın üstündeki tam sayılardan oluşan bir küme oluşturduğunu kontrol edin.
+İyi sıralama ilkesi $\mathbb{N}$ hakkında ve $\{n \in \mathbb{Z} : n \geq -5\}$ gibi alttan sınırlı tam sayı kümeleri hakkında bir olgudur. $\mathbb{Z}$ için ve pozitif rasyonel ya da gerçek sayılar için yanlıştır. Bu kümeler üzerinde kurulan bir en küçük karşı örnek akıl yürütmesi hiçbir şey ispatlamaz, çünkü en küçük karşı örnek var olmayabilir. “$n$ en küçük karşı örnek olsun” yazmadan önce, karşı örneklerin boş olmayan bir küme oluşturduğunu ve bu kümenin doğal sayılardan ya da sabit bir sınırın üstündeki tam sayılardan oluştuğunu kontrol edin.
 :::
 
 ::: check chk:ind-well-ordering

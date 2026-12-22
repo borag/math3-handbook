@@ -117,7 +117,7 @@ theorem div_alg (a b : ℤ) (hb : 0 < b) :
 
 ::: solution exr:div-steps-compute
 1. En büyük bölme sayısı $a = 2, 3, 5, 8, 13, 21, 34, 55, 89$ değerlerinde birer artar ve @fig:gcd-steps-cost içindeki resimde olduğu gibi $a \leq 100$ için 9'a ulaşır.
-2. $N = 100$ için yaklaşık 3.5, $N = 1000$ için 5.4 ve $N = 10000$ için 7.3. Ortalama her 10 katında yaklaşık 1.9 artar, yani bir sabit çarpı $\log N$ gibi büyür.
+2. $N = 100$ için yaklaşık 3.5, $N = 1000$ için 5.4 ve $N = 10000$ için 7.3. Ortalama, $N$ her 10 katına çıktığında yaklaşık 1.9 artar, yani bir sabit çarpı $\log N$ gibi büyür.
 3. İyi bir $b$, $a / \varphi$ değerinin yakınındadır; burada $\varphi = (1 + \sqrt{5})/2$. Çünkü o zaman bölümler birçok tur boyunca 1 olur. $b = 618033988749894848$ civarındaki bir arama, 67 bölmeyle $b = 618033988749894611$ değerini bulur. @prop:div-euclid-halving önermesi bölme sayısını yaklaşık $2 \log_2 10^{18} \approx 120$ ile, Lamé teoremi (@exr:div-lame) ise $5 \cdot 18 = 90$ ile sınırlar. İkisi de $10^{18}$'in altında olan $(F_{87}, F_{86})$ Fibonacci ikilisi 85 bölme ister.
 :::
 

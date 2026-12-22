@@ -50,7 +50,7 @@ $$ A^{c} = U \setminus A = \{x \in U \mid x \notin A\} . $$
 ::: lean def:complement
 :::
 
-Venn şeması $U$'yu bir dikdörtgen, kümeleri de onun içindeki daireler olarak çizer. Resimdeki bir nokta olası bir elemanı, boyalı bir bölge de oluşturduğumuz kümeyi gösterir. @fig:venn-two içindeki resim dört işlemi gösterir.
+Venn şeması $U$'yu bir dikdörtgen, kümeleri de onun içindeki diskler olarak çizer. Resimdeki bir nokta olası bir elemanı, boyalı bir bölge de oluşturduğumuz kümeyi gösterir. @fig:venn-two içindeki resim dört işlemi gösterir.
 
 ::: figure fig:venn-two {fig=f1-venn-two width=1.0}
 $U$ evrensel kümesi içinde iki $A$ ve $B$ kümesi üzerindeki işlemler. (a) Birleşim. (b) Kesişim. (c) $A \setminus B$ farkı: $A$'nın $B$ dışında kalan kısmı. (d) $A$'nın tümleyeni: $U$'nun $A$ dışında kalan kısmı.
@@ -60,7 +60,7 @@ Tümleyen, evrensel kümeye bağlıdır. $U = \mathbb{Z}$ ile $\mathbb{N}$'nin t
 
 ## Üç küme
 
-$A$, $B$ ve $C$ gibi üç kümede, $U$'nun her elemanı için sekiz olası durum vardır: $A$'da olmak ya da olmamak, $B$'de olmak ya da olmamak, $C$'de olmak ya da olmamak ve $2 \cdot 2 \cdot 2 = 8$. Üç daireli bir Venn şeması, @fig:venn-three içindeki resimde görüldüğü gibi, $U$'yu her durum için bir tane olmak üzere sekiz bölgeye ayırır. $A$, $B$ ve $C$'den işlemlerle kurduğumuz her küme, sekiz bölgenin bazılarının birleşimidir.
+$A$, $B$ ve $C$ gibi üç kümede, $U$'nun her elemanı için sekiz olası durum vardır: $A$'da olmak ya da olmamak, $B$'de olmak ya da olmamak, $C$'de olmak ya da olmamak ve $2 \cdot 2 \cdot 2 = 8$. Üç diskli bir Venn şeması, @fig:venn-three içindeki resimde görüldüğü gibi, $U$'yu her durum için bir tane olmak üzere sekiz bölgeye ayırır. $A$, $B$ ve $C$'den işlemlerle kurduğumuz her küme, sekiz bölgenin bazılarının birleşimidir.
 
 ::: figure fig:venn-three {fig=f1-venn-three width=0.5}
 Bir $U$ evrensel kümesindeki üç küme onu sekiz bölgeye ayırır: 1, 2, 3 tek bir kümede, 4, 5, 6 yalnızca iki kümede, 7 üç kümede de (boyalı) ve 8 hiçbirinde değildir.

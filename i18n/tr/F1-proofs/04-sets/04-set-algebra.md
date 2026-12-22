@@ -43,7 +43,7 @@ $$ x \in A \cup (B \cap C) \iff P \lor (Q \land R) \iff (P \lor Q) \land (P \lor
 burada $P$, $Q$ ve $R$ sırasıyla $x \in A$, $x \in B$ ve $x \in C$ önermeleridir. Ortadaki adım, Bölüm 1'deki “veya”nın “ve” üzerine dağılma yasasıdır.
 :::
 
-Bir Venn şeması bir yasayı tahmin etmenize ve kontrol etmenize yardım eder. @fig:venn-three içindeki resimde $B \cup C$, 2 ile 7 arasındaki bölgelerin kümesidir, bu yüzden $A \cap (B \cup C)$ 4, 5 ve 7. bölgelerden oluşur. Sağ tarafta $A \cap B$ 4 ve 7. bölgelerden, $A \cap C$ 5 ve 7. bölgelerden oluşur, dolayısıyla birleşimleri 4, 5 ve 7. bölgelerden oluşur. İki taraf uyuşur. Bu kontrol aslında bir ispattır, çünkü sekiz bölge, üyeliğin sekiz örüntüsünün hepsini kapsar. Dört ya da daha fazla küme için daireler bütün örüntüleri gösteremez ve o zaman yukarıdaki ispatın mantığı bir resimden daha güvenlidir.
+Bir Venn şeması bir yasayı tahmin etmenize ve kontrol etmenize yardım eder. @fig:venn-three içindeki resimde $B \cup C$, 2 ile 7 arasındaki bölgelerin kümesidir, bu yüzden $A \cap (B \cup C)$ 4, 5 ve 7. bölgelerden oluşur. Sağ tarafta $A \cap B$ 4 ve 7. bölgelerden, $A \cap C$ 5 ve 7. bölgelerden oluşur, dolayısıyla birleşimleri 4, 5 ve 7. bölgelerden oluşur. İki taraf uyuşur. Bu kontrol aslında bir ispattır, çünkü sekiz bölge, üyeliğin sekiz örüntüsünün hepsini kapsar. Dört ya da daha fazla küme için diskler bütün örüntüleri gösteremez ve o zaman yukarıdaki ispatın mantığı bir resimden daha güvenlidir.
 
 ## De Morgan yasaları
 

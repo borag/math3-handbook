@@ -25,7 +25,7 @@ Başlangıcı `zero`, adımı `succ` olan `MyNat` tipi bir Peano sistemidir (@de
 
 ## Özyinelemeyle tanımlar
 
-Özyineleme teoremi (@thm:recursion-theorem) de Lean'e yerleşiktir. `MyNat` üzerinde bir fonksiyon, `zero` için bir satırla ve `n` noktasındaki değeri kullanan `succ n` için bir satırla tanımlanabilir. İşte @eq:nq-add içindeki iki kuralla toplama:
+Özyineleme teoremi (@thm:recursion-theorem) de Lean'e yerleşiktir. `MyNat` üzerinde bir fonksiyon, `zero` için bir satırla ve `succ n` için, `n` noktasındaki değeri kullanan bir satırla tanımlanabilir. İşte @eq:nq-add içindeki iki kuralla toplama:
 
 ```lean
 namespace MyNat
@@ -104,7 +104,7 @@ Mathlib `ℚ` kümesini bir bölüm kümesi olarak kurmaz. Onun yerine @prop:nq-
 example : (2 : ℚ) / 4 = 1 / 2 := by norm_num
 ```
 
-`norm_num` taktiği sayı terimleriyle hesap yapar ve denklemi ispatlar. Mathlib gerçek sayıları ise gerçekten bir bölüm olarak kurar: gerçek sayı, @sec:reals-preview içindeki gibi, rasyonel sayıların Cauchy dizilerinin bir sınıfıdır.
+`norm_num` taktiği sayı terimleriyle hesap yapar ve denklemi ispatlar. Mathlib gerçek sayıları ise gerçekten bir bölüm kümesi olarak kurar: gerçek sayı, @sec:reals-preview içindeki gibi, rasyonel sayıların Cauchy dizilerinin bir sınıfıdır.
 
 ## Lean'de boşluk
 

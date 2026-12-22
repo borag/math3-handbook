@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lp-words
-“$m$ ve $n$ tek tam sayılar olsun. O zaman $k$ ve $l$ tam sayıları için $m = 2k + 1$ ve $n = 2l + 1$ olur. Demek ki $m + n = 2k + 2l + 2 = 2(k + l + 1)$. $k + l + 1$ bir tam sayı olduğundan $m + n$ çifttir.” İkinci hata, iki sayı için de $k$ harfini kullanmaktır; bu, iddiayı yalnızca $m = n$ iken ispatlar (@pit:pf-same-letter).
+“$m$ ve $n$ tek tam sayılar olsun. O zaman bazı $k$ ve $l$ tam sayıları için $m = 2k + 1$ ve $n = 2l + 1$ olur. Demek ki $m + n = 2k + 2l + 2 = 2(k + l + 1)$. $k + l + 1$ bir tam sayı olduğundan $m + n$ çifttir.” İkinci hata, iki sayı için de $k$ harfini kullanmaktır; bu, iddiayı yalnızca $m = n$ iken ispatlar (@pit:pf-same-letter).
 :::
 
 ::: solution exr:lp-lean-odd-square
@@ -232,7 +232,7 @@ theorem primes_infinite' : {p : ℕ | p.Prime}.Infinite := by
 :::
 
 ::: hint exr:lp-my-prime
-`Nat.prime_def`, `p.Prime` ifadesinin `2 ≤ p ∧ ∀ m, m ∣ p → m = 1 ∨ m = p` olduğunu söyler. Bu yüzden `rw [Nat.prime_def]` hedefi `MyPrime'` tanımına çevirir ve `rfl` onu kapatır. İkinci kısım için `MyPrime 0`, $d = 2$ noktasında başarısız olur:
+`Nat.prime_def`, `p.Prime` ifadesinin `2 ≤ p ∧ ∀ m, m ∣ p → m = 1 ∨ m = p` olduğunu söyler. Bu yüzden `rw [Nat.prime_def]` hedefi `MyPrime'` tanımına çevirir ve `rfl` onu kapatır. Alıştırmanın ikinci yarısı için `MyPrime 0`, $d = 2$ noktasında başarısız olur:
 
 ```lean
 theorem myPrime_iff (p : ℕ) (hp : p ≠ 1) : MyPrime p ↔ MyPrime' p := by

@@ -124,7 +124,7 @@ theorem euclidGcd_eq_gcd (a b : ℕ) : euclidGcd a b = Nat.gcd a b := by
   sorry
 ```
 
-Teoremi, tanımı izleyen `induction a, b using euclidGcd.induct` tümevarımıyla ispatlayın. İkinci durumda, @lem:gcd-step lemmasının Mathlib'deki biçimi olan `Nat.gcd_rec` ile `Nat.gcd_comm` kullanın. `decreasing_by` satırı @thm:euclid-algorithm teoreminin hangi kısmını ispatlar?
+Teoremi, tanımı izleyen `induction a, b using euclidGcd.induct` tümevarımıyla ispatlayın. İkinci durumda, @lem:gcd-step lemmasının Mathlib'deki biçimi olan `Nat.gcd_rec` ile `Nat.gcd_comm` kullanın. `decreasing_by` satırı @thm:euclid-algorithm teoreminin hangi parçasını ispatlar?
 :::
 
 ::: exercise exr:div-frobenius {level=4 source=ramirezalfonsin2005}

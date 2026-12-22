@@ -53,7 +53,7 @@ Demek ki $p^2$ çifttir. @prop:square-even-iff gereğince $p$ çifttir, bir $k$ 
 
 Yunanlıların resimli bir ispatı vardı. $a$ ve $c$ pozitif tam sayılar olmak üzere $\sqrt2 = \frac{c}{a}$ olduğunu varsayın. O zaman dik kenarları $a$, hipotenüsü $c$ olan, ikisi de tam sayı olan ikizkenar bir dik üçgen vardır. Bu tür bütün üçgenler arasından, dik kenarı $a$ en küçük olanı alın.
 
-Şimdi üçgeni @fig:pf-descent içindeki gibi katlayın. Hipotenüs üzerinde $BD = a$ olan $D$ noktasını işaretleyin ve $D$'den hipotenüse dik olan doğruyu çizin. Bu doğru, dik kenarları $c - a$ ve hipotenüsü $2a - c$ olan daha küçük bir $ADE$ ikizkenar dik üçgenini keser.
+Şimdi üçgeni @fig:pf-descent içindeki gibi katlayın. Hipotenüs üzerinde $BD = a$ olan $D$ noktasını işaretleyin ve $D$'den hipotenüse dik olan doğruyu çizin. Bu doğru, dik kenarları $c - a$ ve hipotenüsü $2a - c$ olan daha küçük bir $ADE$ ikizkenar dik üçgenini kesip ayırır.
 
 ::: figure fig:pf-descent {fig=f1-sqrt2-descent width=0.6}
 İniş. Büyük üçgenin kenarları $a$ ve $c$ tam sayılarıysa, boyalı üçgenin kenarları $c - a$ ve $2a - c$ tam sayılarıdır ve o daha küçüktür. Bu sonsuza kadar sürüp gidemez.

@@ -44,7 +44,7 @@ reviewed_by: ""
 
 ::: answer chk:pc-crt
 1. $\equiv 2 \pmod{5}$ olan sayılar 2, 7, 12, 17 ve böyle devam eder. $\equiv 1 \pmod{4}$ olan ilk sayı 17'dir. Bu yüzden $x \equiv 17 \pmod{20}$.
-2. 2, 3, 4 ve 6 modülündeki koşullar $x \equiv 1 \pmod{12}$ koşulundan çıkar, bu yüzden sistem $x \equiv 1 \pmod{60}$ ve $x \equiv 0 \pmod{7}$ olur. $61, 121, 181, 241, 301$ sayılarını deneyin: 7'nin ilk katı $301 = 43 \cdot 7$'dir.
+2. 2, 3, 4 ve 6 modülündeki koşullar $x \equiv 1 \pmod{12}$ koşulundan çıkar, bu yüzden sistem $x \equiv 1 \pmod{60}$ ve $x \equiv 0 \pmod{7}$ olur. $61, 121, 181, 241, 301$ sayılarını deneyin: bunlardan 7'nin katı olan ilk sayı $301 = 43 \cdot 7$'dir.
 3. 1'den 100'e kadar olan sayılardan 50'si çifttir, 20'si 5'in katıdır ve 10'u her ikisidir. Bu yüzden $50 + 20 - 10 = 60$ sayı 100 ile ortak çarpan paylaşır ve $100 - 60 = 40$ sayı 100 ile aralarında asaldır.
 :::
 
@@ -87,7 +87,7 @@ $13^2 = 169 > 150$ olduğundan 150'ye kadar olan bir bileşik sayının en çok 
 
 ::: solution exr:pc-4k3
 1. $(4a + 1)(4b + 1) = 4(4ab + a + b) + 1$. Tümevarımla bu, istenen sayıda çarpana genişler.
-2. $p_1, \dots, p_r$, $4k + 3$ biçimindeki asallar olsun ve $N = 4 p_1 \cdots p_r - 1$ olsun. O zaman $N \equiv 3 \pmod{4}$ ve $N$ tektir, bu yüzden $N$'nin her asal çarpanı $4k + 1$ veya $4k + 3$ biçimindedir. 1. maddeye göre hepsi $4k + 1$ biçiminde olamaz. Demek ki $q \equiv 3 \pmod{4}$ olan bir $q$ asalı $N$'yi böler. $q = p_i$ ise $q$, $4 p_1 \cdots p_r - N = 1$ sayısını böler ve bu olanaksızdır. Bu yüzden $q$, $4k + 3$ biçiminde yeni bir asaldır. Yalnızca 3'ten oluşan listeyle başlayın.
+2. $p_1, \dots, p_r$, $4k + 3$ biçiminde asallar olsun ve $N = 4 p_1 \cdots p_r - 1$ olsun. O zaman $N \equiv 3 \pmod{4}$ ve $N$ tektir, bu yüzden $N$'nin her asal çarpanı $4k + 1$ veya $4k + 3$ biçimindedir. 1. maddeye göre hepsi $4k + 1$ biçiminde olamaz. Demek ki $q \equiv 3 \pmod{4}$ olan bir $q$ asalı $N$'yi böler. $q = p_i$ ise $q$, $4 p_1 \cdots p_r - N = 1$ sayısını böler ve bu olanaksızdır. Bu yüzden $q$, $4k + 3$ biçiminde yeni bir asaldır. Yalnızca 3'ten oluşan listeyle başlayın.
 3. $4k + 1$ biçimindeki bir sayının $4k + 1$ biçiminde bir asal çarpanı olmak zorunda değildir: örneğin $21 = 3 \cdot 7$. Bu yüzden bu yöntem o biçimde yeni bir asal bulamaz.
 :::
 
@@ -117,13 +117,13 @@ Sözle: $p$, $n! + 1$ sayısının en küçük asal çarpanı olsun. $n! + 1 \ne
 ::: solution exr:pc-rsa-compute
 1. $n = 11\,413$, $\varphi(n) = 100 \cdot 112 = 11\,200$ ve $3 \cdot 7467 = 22\,401 = 2 \cdot 11\,200 + 1$ olduğundan $d = 7467$.
 2. Bütün $m < 11\,413$ üzerindeki döngü hiçbir başarısızlık bulmaz, tıpkı @prop:pc-rsa-correct sonucunun vaat ettiği gibi.
-3. Böyle 9 ileti vardır: 0, 1, 1920, 4746, 4747, 6666, 6667, 9493 ve 11 412. Her zaman $0^e = 0$ ve $1^e = 1$. $e$ tek olduğundan $(n - 1)^e \equiv (-1)^e = -1 \equiv n - 1$.
-4. $\gcd(5, 11\,200) = 5$, bu yüzden 5'in 11 200 modülünde tersi yoktur ve `NewKey` bir hata döndürür. $e = 5$ ile şifreleme ayrıca farklı iletileri aynı $c$ değerine gönderir, bu yüzden hiçbir $d$ onu geri alamaz.
+3. Böyle 9 mesaj vardır: 0, 1, 1920, 4746, 4747, 6666, 6667, 9493 ve 11 412. Her zaman $0^e = 0$ ve $1^e = 1$. $e$ tek olduğundan $(n - 1)^e \equiv (-1)^e = -1 \equiv n - 1$.
+4. $\gcd(5, 11\,200) = 5$, bu yüzden 5'in 11 200 modülünde tersi yoktur ve `NewKey` bir hata döndürür. $e = 5$ ile şifreleme ayrıca farklı mesajları aynı $c$ değerine gönderir, bu yüzden hiçbir $d$ onu geri alamaz.
 :::
 
 ::: solution exr:pc-sqrt-irrational
 1. $\sqrt{p} = a/b$ ise $a^2 = p b^2$. $a^2$ içinde $p$'nin üssü çifttir, $p b^2$ içinde ise tektir. Bu, @thm:fundamental-theorem-arithmetic sonucuyla çelişir.
-2. $n$ tam kare değilse bir $p$ asalının $n$ içinde tek üssü vardır. $a^2 = n b^2$ eşitliğinde $p$'nin üssü solda çift, sağda tektir.
+2. $n$ tam kare değilse $n$ içindeki üssü tek sayı olan bir $p$ asalı vardır. $a^2 = n b^2$ eşitliğinde $p$'nin üssü solda çift, sağda tektir.
 3. $a^3 = 2 b^3$ eşitliğinde 2'nin üssü solda 3'ün bir katıdır, sağda ise 3'ün bir katından 1 fazladır.
 :::
 

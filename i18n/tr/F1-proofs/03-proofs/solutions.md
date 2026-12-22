@@ -63,7 +63,7 @@ reviewed_by: ""
 ::: solution exr:pf-odd-square
 $n = 2k + 1$ olsun. O zaman $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$ olur ve bu tektir.
 
-İkinci kısım için $n^2 + 3n = n(n + 3)$. $n = 2k + 1$ ile $n + 3 = 2(k + 2)$ bulunur, bu yüzden $n(n + 3) = 2(2k + 1)(k + 2)$ çifttir.
+İkinci parça için $n^2 + 3n = n(n + 3)$. $n = 2k + 1$ ile $n + 3 = 2(k + 2)$ bulunur, bu yüzden $n(n + 3) = 2(2k + 1)(k + 2)$ çifttir.
 :::
 
 ::: solution exr:sum-of-two-evens

@@ -13,7 +13,7 @@ Bir öğretmen, bir proje için sınıftaki öğrencileri gruplara ayırıyor. H
 ::: definition def:partition (Bölüntü)
 $A$'nın alt kümelerinden (bölüntünün bloklarından) oluşan ve şu koşulları sağlayan bir $\mathcal{P}$ kümesine $A$ kümesinin bir **bölüntü**sü (partition) denir:
 
-1. her blok boş değildir;
+1. hiçbir blok boş değildir;
 2. farklı iki blok ayrıktır: $S, T \in \mathcal{P}$ ve $S \neq T$ ise $S \cap T = \varnothing$;
 3. blokların birleşimi $A$'dır: her $a \in A$ bir bloğun içindedir.
 :::
@@ -30,7 +30,7 @@ Başka bölüntü olmadığını görmek için en büyük bloğun büyüklüğü
 Çift ve tek tam sayılar, $\mathbb{Z}$'nin iki bloklu bir bölüntüsünü oluşturur. $\{0\}$, $\{1, -1\}$, $\{2, -2\}$, $\{3, -3\}$ ve benzeri kümeler, $\mathbb{Z}$'nin sonsuz sayıda bloklu bir bölüntüsünü oluşturur.
 :::
 
-## Denklik bağıntıları bölüntü verir, tersi de doğrudur
+## Denklik bağıntıları bölüntü verir, bölüntüler de denklik bağıntısı
 
 ::: theorem thm:equivalence-partition (Denklik bağıntıları ve bölüntüler)
 $A$ bir küme olsun.
@@ -45,7 +45,7 @@ $A$ bir küme olsun.
 
 2. $a$ ve $b$ aynı blokta olduğunda $a \approx b$ yazalım. Yansıyan: $a$ bir bloktadır ve kendisiyle aynı bloktadır. Simetrik: “aynı blok” koşulu $a$ ile $b$'nin sırasına bağlı değildir. Geçişken: $a, b$ bir $S$ bloğunda, $b, c$ de bir $T$ bloğunda olsun. O zaman $b \in S \cap T$ olur, koşul 2 gereğince $S = T$ olur ve $a, c$ aynı $S$ bloğunda bulunur.
 
-Sınıflar için $a \in A$ alalım ve $S$, $a$'nın bloğu olsun. O zaman $x \approx a$, $x$'in $a$'nın bloğunda bulunması, yani $x \in S$ demektir. Dolayısıyla $a$'nın sınıfı $S$'dir. Her blok boş değildir, bu yüzden her blok bir $a$ içerir ve o $a$'nın sınıfıdır.
+Sınıflar için $a \in A$ alalım ve $S$, $a$'nın bloğu olsun. O zaman $x \approx a$, $x$'in $a$'nın bloğunda bulunması, yani $x \in S$ demektir. Dolayısıyla $a$'nın sınıfı $S$'dir. Hiçbir blok boş değildir, bu yüzden her blok bir $a$ içerir ve o $a$'nın sınıfıdır.
 
 3. $\sim$ ile başlayalım. Sınıflara ayırma bölüntüsünde $a$ ve $b$ ancak ve ancak $[a] = [b]$ ise, yani @prop:class-equal-or-disjoint gereğince ancak ve ancak $a \sim b$ ise aynı bloktadır. Bu yüzden madde 2'deki bağıntı yine $\sim$'dir. $\mathcal{P}$ ile başlayalım. Madde 2 gereğince “aynı blok” bağıntısının sınıfları $\mathcal{P}$'nin bloklarıdır, yani yeniden $\mathcal{P}$'yi buluruz.
 :::

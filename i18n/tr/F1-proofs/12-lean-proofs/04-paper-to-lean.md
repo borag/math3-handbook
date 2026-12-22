@@ -37,7 +37,7 @@ Aşağıdaki tablodaki her taktik, kâğıt üzerindeki bir ispatın bir adımı
 | `rcases h with ...` | “$k$ öyle olsun ki ...”, “İlk durumda ...” | bir hipotezdeki $\exists$, $\wedge$ veya $\vee$ ifadesini parçalar |
 | `use a` | “$a$'yı alalım.” | hedefteki bir $\exists$ için tanığı verir |
 | `constructor` | “İki parçayı da ispatlarız.” | hedefteki bir $\wedge$ veya $\Leftrightarrow$ ifadesini ayırır |
-| `left`, `right` | “Veya”nın birinci (ikinci) parçasını ispatlarız.” | hedefteki bir $\vee$ ifadesinin bir yanını seçer |
+| `left`, `right` | “‘Veya’nın birinci (ikinci) parçasını ispatlarız.” | hedefteki bir $\vee$ ifadesinin bir yanını seçer |
 | `omega` | “Aritmetikle.” | $\mathbb{N}$ ve $\mathbb{Z}$ üzerindeki doğrusal denklemleri ve eşitsizlikleri ispatlar |
 | `decide` | “Bütün durumları kontrol ederek.” | sonlu sayıda durumu olan bir önermenin doğruluğunu hesaplar |
 
@@ -56,7 +56,7 @@ Aşağıdaki her örnek kâğıt üzerindeki bir ispattan başlar ve aynı adım
 ::: example ex:lp-set-distributive (Kümeler)
 *İddia.* $A \cap (B \cup C) \subseteq (A \cap B) \cup (A \cap C)$.
 
-*İspat.* $x \in A \cap (B \cup C)$ olsun. O zaman $x \in A$ ve $x \in B$ veya $x \in C$ olur. $x \in B$ ise $x \in A \cap B$ olur. $x \in C$ ise $x \in A \cap C$ olur. Her iki durumda da $x$ birleşimdedir.
+*İspat.* $x \in A \cap (B \cup C)$ olsun. O zaman $x \in A$ olur, ayrıca $x \in B$ veya $x \in C$ olur. $x \in B$ ise $x \in A \cap B$ olur. $x \in C$ ise $x \in A \cap C$ olur. Her iki durumda da $x$ birleşimdedir.
 
 ```lean
 example {α : Type} (A B C : Set α) :
@@ -69,7 +69,7 @@ example {α : Type} (A B C : Set α) :
     exact ⟨hA, hC⟩
 ```
 
-İlk satır “$x \in A \cap (B \cup C)$ olsun” demektir. `⟨hA, hB | hC⟩` örüntüsü “ve”yi, sonra “veya”yı tek adımda parçalar. Bu yüzden ikinci satır “O zaman $x \in A$ ve $x \in B$ veya $x \in C$” demektir. İki nokta, iki durumdur. Her durumda `left` veya `right` birleşimin yanını seçer, `exact` de kesişimin iki olgusunu verir.
+İlk satır “$x \in A \cap (B \cup C)$ olsun” demektir. `⟨hA, hB | hC⟩` örüntüsü “ve”yi, sonra “veya”yı tek adımda parçalar. Bu yüzden ikinci satır “O zaman $x \in A$ olur, ayrıca $x \in B$ veya $x \in C$ olur” demektir. İki nokta, iki durumdur. Her durumda `left` veya `right` birleşimin yanını seçer, `exact` de kesişimin iki olgusunu verir.
 :::
 
 ::: example ex:lp-dvd-trans (Bölünebilirlik)
@@ -90,7 +90,7 @@ Lean'de `a ∣ b`, `b = a * k` olacak şekilde bir `k` olduğu anlamına gelir. 
 :::
 
 ::: example ex:lp-two-pow (Tümevarım)
-*İddia.* Her doğal sayı $n$ için $n + 1 \leq 2^n$ olur.
+*İddia.* Her $n$ doğal sayısı için $n + 1 \leq 2^n$ olur.
 
 *İspat.* $n$ üzerinden tümevarımla. $n = 0$ için: $1 \leq 1$. Adım: $k + 1 \leq 2^k$ olduğunu varsayalım. O zaman $2^{k+1} = 2^k \cdot 2 \geq 2(k + 1) \geq k + 2$ olur.
 
@@ -103,7 +103,7 @@ theorem two_pow_ge (n : ℕ) : n + 1 ≤ 2 ^ n := by
     omega
 ```
 
-`pow_succ` yeniden yazması $2^{k+1}$'i $2^k \cdot 2$ yapar. Sonra `omega` adımın geri kalanını yapar. $2^k$'yı bilinmeyen bir $t$ sayısı gibi ele alır ve $k + 1 \leq t$ eşitsizliğinden $k + 2 \leq t \cdot 2$ eşitsizliğini ispatlar. Kâğıt üzerindeki ispat da aynı olguyu kullanır.
+`pow_succ` yeniden yazması $2^{k+1}$'i $2^k \cdot 2$ yapar. Sonra `omega` adımın geri kalanını yapar. $2^k$'yi bilinmeyen bir $t$ sayısı gibi ele alır ve $k + 1 \leq t$ eşitsizliğinden $k + 2 \leq t \cdot 2$ eşitsizliğini ispatlar. Kâğıt üzerindeki ispat da aynı olguyu kullanır.
 :::
 
 ::: example ex:lp-decide (Sonlu kontroller)

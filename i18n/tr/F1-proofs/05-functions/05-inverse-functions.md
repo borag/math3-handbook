@@ -84,7 +84,7 @@ $f \colon A \to B$ olsun.
 2. $h$ bir sağ ters olsun ve $b \in B$ alın. O zaman $a = h(b)$ için $f(a) = f(h(b)) = b$ olur.
 :::
 
-Bunlar, @thm:bijective-iff-inverse ispatının ilk kısmının iki yarısıdır. Karşıtları da geçerlidir, ama bir koşulla ve yeni bir fikirle. @fig:left-right-inverse içindeki resim ikisini de gösteriyor.
+Bunlar, @thm:bijective-iff-inverse ispatının ilk parçasının iki yarısıdır. Karşıtları da geçerlidir, ama bir koşulla ve yeni bir fikirle. @fig:left-right-inverse içindeki resim ikisini de gösteriyor.
 
 ::: figure fig:left-right-inverse {fig=f1-left-right-inverse width=0.95}
 (a) Birebir bir $f$ (siyah) ve bir sol ters $g$ (renkli). $g$ fonksiyonu $f(1) = a$ elemanını 1'e, $f(2) = b$ elemanını 2'ye geri gönderir ve $f$'nin değeri olmayan $c$ elemanını 1'e gönderir. (b) Örten bir $f$ (siyah) ve bir sağ ters $h$ (renkli). $B$'nin her elemanı için $h$, $f$'nin ona gönderdiği elemanlardan birini seçer: $h(b) = 3$, ama $h(b) = 2$ de işe yarardı.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki iki otelin her biri dolu olsun ve ikisi de kış için kapansın. Tek bir otel, ikisinin de bütün misafirlerini alabilir mi? Evet: birinci otelin misafirlerini çift numaralı odalara, ikincinin misafirlerini tek numaralı odalara yerleştirin. Peki her doğal sayı için bir tane olmak üzere sonsuz sayıda dolu otel olsaydı? Bu kısım cevabın yine evet olduğunu ve ispatın seçim aksiyomunun küçük bir parçasına ihtiyaç duyduğunu gösterir.
+Açılıştaki gibi iki otelin her biri dolu olsun ve ikisi de kış için kapansın. Tek bir otel, ikisinin de bütün misafirlerini alabilir mi? Evet: birinci otelin misafirlerini çift numaralı odalara, ikincinin misafirlerini tek numaralı odalara yerleştirin. Peki her doğal sayı için bir tane olmak üzere sonsuz sayıda dolu otel olsaydı? Bu kısım cevabın yine evet olduğunu ve ispatın seçim aksiyomunun küçük bir parçasına ihtiyaç duyduğunu gösterir.
 
 ## Çarpımlar ve sonlu birleşimler
 
@@ -65,7 +65,7 @@ sayısına, boş listeyi de $c() = 1$ sayısına gönderin. İki listenin aynı 
 
 Örneğin $c(2, 0, 1) = 2^3 \cdot 3^1 \cdot 5^2 = 600$ olur ve $90 = 2 \cdot 3^2 \cdot 5$ sayısı $c(0, 1, 0)$ değeridir. $10 = 2 \cdot 5$ sayısını 3 bölmediği için bu sayı $c$ fonksiyonunun bir değeri değildir ve buna izin vardır: $c$ birebirdir, örten değildir. Üsler $a_i$ değil $a_i + 1$ alınır, çünkü böylece sıfır olan bir bileşen de asalını çarpanlara ayrılışta bırakır ve $(1)$ ile $(1, 0)$ listeleri farklı sayılar, yani $4$ ve $12$ alır.
 
-Önermenin birçok sonucu vardır. Her sonlu metin, harflerden oluşan sonlu bir listedir ve herhangi bir sonlu alfabenin harfleri numaralandırılabilir. Demek ki herhangi bir sonlu alfabede yazılmış bütün sonlu metinlerin kümesi sayılabilirdir. Buna, herhangi birinin şimdiye dek yazabileceği bütün kitaplar, bütün ispatlar ve bütün bilgisayar programları dâhildir.
+Önermenin birçok sonucu vardır. Her sonlu metin, harflerden oluşan sonlu bir listedir ve herhangi bir sonlu alfabenin harfleri numaralandırılabilir. Demek ki herhangi bir sonlu alfabede yazılmış bütün sonlu metinlerin kümesi sayılabilirdir. Buna, herhangi birinin herhangi bir zamanda yazabileceği bütün kitaplar, bütün ispatlar ve bütün bilgisayar programları dâhildir.
 
 ::: example ex:card-polynomials (Tam sayı katsayılı polinomlar)
 Katsayıları tam sayı olan $c_0 + c_1 x + \dots + c_k x^k$ polinomu, katsayılarının $(c_0, \dots, c_k)$ listesiyle verilir. @ex:card-integers içindeki $z \colon \mathbb{N} \to \mathbb{Z}$ birebir örten fonksiyonuyla bu listeler doğal sayı listelerine karşılık gelir. Demek ki tam sayı katsayılı polinomların $\mathbb{Z}[x]$ kümesi sayılabilirdir. @exr:card-algebraic-countable, bu polinomların kökü olan sayıların sayılabilir bir küme oluşturduğunu göstermek için bunu kullanır.

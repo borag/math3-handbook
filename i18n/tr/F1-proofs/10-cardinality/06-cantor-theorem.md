@@ -43,7 +43,7 @@ Eşgüçlü kümelerin büyüklüğü aynıdır. Bir kümenin en çok öteki kad
 Birebir bir $A \to B$ fonksiyonu varsa $A \preceq B$ yazarız ve $A$ kümesinin en çok $B$ kümesi kadar büyük olduğunu söyleriz. $A \preceq B$ ve $A \not\approx B$ ise $A \prec B$ yazarız ve $A$'nın $B$'den daha küçük olduğunu söyleriz.
 :::
 
-$\preceq$ bağıntısı birim fonksiyon sayesinde yansıyandır, @prop:comp-injective sayesinde de geçişkendir. $A \subseteq B$ ise $a \mapsto a$ içerme dönüşümü sayesinde $A \preceq B$ olur. $A \approx B$ ise $A \preceq B$ olur. Bir $A$ kümesi, @prop:countable-iff-injection gereğince, ancak ve ancak $A \preceq \mathbb{N}$ ise sayılabilirdir. Sonlu kümelerde $A \preceq B$, @cor:card-pigeonhole gereğince $\lvert A \rvert \leq \lvert B \rvert$ demektir.
+$\preceq$ bağıntısı birim fonksiyon sayesinde yansıyandır, @prop:comp-injective sayesinde de geçişkendir. $A \subseteq B$ ise $a \mapsto a$ içerme fonksiyonu sayesinde $A \preceq B$ olur. $A \approx B$ ise $A \preceq B$ olur. Bir $A$ kümesi, @prop:countable-iff-injection gereğince, ancak ve ancak $A \preceq \mathbb{N}$ ise sayılabilirdir. Sonlu kümelerde $A \preceq B$, @cor:card-pigeonhole gereğince $\lvert A \rvert \leq \lvert B \rvert$ demektir.
 
 ::: corollary cor:card-power-larger (Her küme kuvvet kümesinden daha küçüktür)
 Her $A$ kümesi için $A \prec \mathcal{P}(A)$.

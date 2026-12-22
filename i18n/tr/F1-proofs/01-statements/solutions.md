@@ -112,7 +112,7 @@ Madde 2 ve 3 aynı şeyi söyler: bunlar bir koşullu önerme ve onun karşıt t
 
 ::: solution exr:stmt-laws-proof
 1. $p \vee (p \wedge q)$ tablosu D, D, Y, Y'dir, yani $p$ sütunuyla aynıdır. Zincir için, her satırda $q \vee \neg q$ D'dir, bu yüzden $p \wedge (q \vee \neg q)$ her satırda $p$'nin değerini alır ve $p \equiv p \wedge (q \vee \neg q)$ olur. Sonra
-$$ \begin{aligned} p \vee (p \wedge q) &\equiv (p \wedge (q \vee \neg q)) \vee (p \wedge q) \\ &\equiv ((p \wedge q) \vee (p \wedge \neg q)) \vee (p \wedge q) && \text{birinci dağılma yasası} \\ &\equiv (p \wedge q) \vee (p \wedge \neg q) && \text{değişme, birleşme, tek kuvvetlilik kuralları} \\ &\equiv p \wedge (q \vee \neg q) \equiv p && \text{birinci dağılma yasası.} \end{aligned} $$
+$$ \begin{aligned} p \vee (p \wedge q) &\equiv (p \wedge (q \vee \neg q)) \vee (p \wedge q) \\ &\equiv ((p \wedge q) \vee (p \wedge \neg q)) \vee (p \wedge q) && \text{birinci dağılma yasası} \\ &\equiv (p \wedge q) \vee (p \wedge \neg q) && \text{değişme, birleşme, tek kuvvet yasaları} \\ &\equiv p \wedge (q \vee \neg q) \equiv p && \text{birinci dağılma yasası.} \end{aligned} $$
 2. İki tarafın tablosu da D, D, D, Y'dir. @ex:stmt-negate-implication ve ikinci dağılma yasasına göre $\neg(p \Rightarrow q) \vee q \equiv (p \wedge \neg q) \vee q \equiv (p \vee q) \wedge (\neg q \vee q)$. Madde 1'deki gibi $\neg q \vee q$ her satırda D'dir, bu yüzden bu ifade $p \vee q$'ya denktir.
 3. İki taraf da yalnızca D D Y, D Y Y ve Y D Y satırlarında yanlıştır; bu satırlarda $r$ yanlış, $p$ veya $q$ doğrudur. Zincir: $(p \Rightarrow r) \wedge (q \Rightarrow r) \equiv (\neg p \vee r) \wedge (\neg q \vee r) \equiv (\neg p \wedge \neg q) \vee r \equiv \neg(p \vee q) \vee r \equiv (p \vee q) \Rightarrow r$; sırasıyla @prop:implication-as-or, değişme yasasıyla ikinci dağılma yasası, De Morgan yasası ve yine @prop:implication-as-or ile.
 4. İki taraf da yalnızca D D ve Y Y satırlarında doğrudur. Zincir: $\neg p \Leftrightarrow \neg q \equiv (\neg p \Rightarrow \neg q) \wedge (\neg q \Rightarrow \neg p) \equiv (q \Rightarrow p) \wedge (p \Rightarrow q) \equiv p \Leftrightarrow q$; sırasıyla @prop:stmt-iff-two-implications, iki kez @prop:contrapositive ve değişme yasası ile.
@@ -120,7 +120,7 @@ $$ \begin{aligned} p \vee (p \wedge q) &\equiv (p \wedge (q \vee \neg q)) \vee (
 
 ::: solution exr:stmt-second-distributive
 1. D D D'den Y Y Y'ye satırlarında $q \wedge r$ sütunu D, Y, Y, Y, D, Y, Y, Y'dir. Böylece $p \vee (q \wedge r)$ D, D, D, D, D, Y, Y, Y olur. $p \vee q$ ve $p \vee r$ sütunları D, D, D, D, D, D, Y, Y ve D, D, D, D, D, Y, D, Y'dir; tümel evetlemeleri D, D, D, D, D, Y, Y, Y'dir. İki sütun aynıdır.
-2. De Morgan yasalarına göre $\neg(p \vee (q \wedge r)) \equiv \neg p \wedge (\neg q \vee \neg r)$ ve $\neg((p \vee q) \wedge (p \vee r)) \equiv (\neg p \wedge \neg q) \vee (\neg p \wedge \neg r)$. Bu ikisi, $p$, $q$, $r$ yerine $\neg p$, $\neg q$, $\neg r$ konarak birinci dağılma yasasıyla denktir. Değillemeleri her satırda aynı olan iki formül her satırda aynıdır, bu yüzden ikinci kural geçerlidir.
+2. De Morgan yasalarına göre $\neg(p \vee (q \wedge r)) \equiv \neg p \wedge (\neg q \vee \neg r)$ ve $\neg((p \vee q) \wedge (p \vee r)) \equiv (\neg p \wedge \neg q) \vee (\neg p \wedge \neg r)$. Bu ikisi, $p$, $q$, $r$ yerine $\neg p$, $\neg q$, $\neg r$ konarak birinci dağılma yasasıyla denktir. Değillemeleri her satırda aynı olan iki formül her satırda aynıdır, bu yüzden ikinci yasa geçerlidir.
 3. $a = b = c = 1$ için: $a + bc = 2$ ve $(a + b)(a + c) = 4$. Genel olarak $(a + b)(a + c) = a^2 + ab + ac + bc$, bu yüzden eşitlik ancak ve ancak $a^2 + ab + ac = a$, yani $a(a + b + c - 1) = 0$ ise geçerlidir: $a = 0$ veya $a + b + c = 1$ olduğunda.
 :::
 
@@ -164,7 +164,7 @@ $$ \begin{aligned} p \vee (p \wedge q) &\equiv (p \wedge (q \vee \neg q)) \vee (
 :::
 
 ::: solution exr:stmt-go-laws
-1. `Equivalent("~(p & q)", "~p | ~q")` gibi her çağrı `true` döndürür. Paket testleri @prop:stmt-laws içindeki kurallar için aynısını yapar.
+1. `Equivalent("~(p & q)", "~p | ~q")` gibi her çağrı `true` döndürür. Paket testleri @prop:stmt-laws içindeki yasalar için aynısını yapar.
 2. Dokuz çiftin üzerinden geçen bir döngü iki dizgiyi kurar, örneğin `"p -> (q | r)"` ve `"(p -> q) | r"`, ve `Equivalent`'ı çağırır. Üç çift geçer: birleşme yasaları olan $(\wedge, \wedge)$ ve $(\vee, \vee)$ ile $(\Rightarrow, \vee)$. Sonuncusu geçerlidir, çünkü $p \Rightarrow (q \vee r) \equiv \neg p \vee (q \vee r) \equiv (\neg p \vee q) \vee r \equiv (p \Rightarrow q) \vee r$.
 :::
 
@@ -182,7 +182,7 @@ Birinci satırda `h.1`, `h` çiftinin ilk parçasıdır, yani `p` ispatıdır. �
 :::
 
 ::: hint exr:stmt-dnf
-Tabloda D içeren her satır için, o satırda D olan harflerin ve Y olan harflerin değillemelerinin “ve”sini kurun. Bu terim yalnızca o satırda doğrudur. Bu terimlerin “veya”sı verilen tabloya sahiptir. Hiç D içermeyen bir tablo için $p \wedge \neg p$ kullanın. Madde 2 için $(p \wedge q) \vee (p \wedge r) \vee (q \wedge r)$ formülü, yöntemin verdiğinden daha kısadır.
+Tabloda D içeren her satır için, o satırda D olan harfleri ve Y olan harflerin değillemelerini “ve” ile bağlayın. Bu terim yalnızca o satırda doğrudur. Bu terimlerin “veya”sı verilen tabloya sahiptir. Hiç D içermeyen bir tablo için $p \wedge \neg p$ kullanın. Madde 2 için $(p \wedge q) \vee (p \wedge r) \vee (q \wedge r)$ formülü, yöntemin verdiğinden daha kısadır.
 :::
 
 ::: hint exr:stmt-complete-sets

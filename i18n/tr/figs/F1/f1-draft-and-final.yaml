@@ -2,7 +2,7 @@
 'want: $z \in C$ is hit': 'istenen: $z \in C$ bir değer'
 '$g$ onto': '$g$ örten'
 '$f$ onto': '$f$ örten'
-'plug in': 'yerine koy'
+'plug in': 'yerine koyun'
 '$g(f(x)) = z$, done': '$g(f(x)) = z$, bitti'
 '(a)~draft': '(a)~taslak'
 'Let $z \in C$.': '$z \in C$ olsun.'

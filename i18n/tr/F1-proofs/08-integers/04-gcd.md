@@ -71,10 +71,10 @@ Algoritma durur. $b_0 = b$ olsun ve $b_k$, $k$ turdan sonra ikilinin ikinci say�
 
 Cevap doğrudur. $(a_k, b_k)$, $k$ turdan sonraki ikili olsun ve $(a_0, b_0) = (a, b)$ olsun. Değişmez $\gcd(a_k, b_k) = \gcd(a, b)$'dir. Bu, $k = 0$ için geçerlidir. $k$. turdan sonra geçerliyse ve $b_k \neq 0$ ise, $q$ bölümü için $a_k = q b_k + b_{k+1}$ olur, dolayısıyla @lem:gcd-step gereğince
 $$ \gcd(a_{k+1}, b_{k+1}) = \gcd(b_k, b_{k+1}) = \gcd(a_k, b_k) = \gcd(a, b) . $$
-Tümevarımla değişmez her turdan sonra geçerlidir. Döngü $m$. turdan sonra durduğunda $b_m = 0$ olur ve algoritma $a_m = \gcd(a_m, 0) = \gcd(a, b)$ değerini verir. ($a_m = 0$ ise $a = b = 0$ olur ve cevap $0 = \gcd(0, 0)$'dır.)
+Tümevarımla, değişmez her turdan sonra geçerlidir. Döngü $m$. turdan sonra durduğunda $b_m = 0$ olur ve algoritma $a_m = \gcd(a_m, 0) = \gcd(a, b)$ değerini verir. ($a_m = 0$ ise $a = b = 0$ olur ve cevap $0 = \gcd(0, 0)$'dır.)
 :::
 
-Algoritmanın bir resmi vardır. $a \geq b$ olmak üzere $a$ çarpı $b$ boyutlu bir dikdörtgenin uzun kenarı boyunca kenarı $b$ olan $q$ kare yer alır ve $b$ çarpı $r$ boyutlu bir şerit artar. Kesmeyi şeritle yineleyin. Son karenin kenarı, @fig:euclid-rectangle içindeki gibi, en büyük ortak bölendir: o kare, kendinden önceki her kareyi kaplar, dolayısıyla bütün dikdörtgeni kaplar ve daha büyük hiçbir kare kaplamaz.
+Algoritmanın bir resmi vardır. $a \geq b$ olmak üzere $a$ çarpı $b$ boyutlu bir dikdörtgenin uzun kenarı boyunca kenarı $b$ olan $q$ kare yer alır ve $b$ çarpı $r$ boyutlu bir şerit artar. Kesmeyi şeritle yineleyin. Son karenin kenarı, @fig:euclid-rectangle içindeki gibi, en büyük ortak bölendir: kendinden önceki her kare, dolayısıyla bütün dikdörtgen bu kareyle döşenebilir ve daha büyük hiçbir kareyle döşenemez.
 
 ::: figure fig:euclid-rectangle {fig=f1-euclid-rectangle width=0.95}
 Kesmeler olarak Öklid algoritması. (a) 30 çarpı 12'lik bir dikdörtgen kenarı 12 olan iki kare içerir ve artan 12 çarpı 6'lık şerit kenarı 6 olan iki kare içerir, yani $\gcd(30, 12) = 6$. (b) 21 çarpı 13 için karelerin kenarları 13, 8, 5, 3, 2, 1 ve 1'dir, yani $\gcd(21, 13) = 1$. En koyu karelerin kenarı en büyük ortak bölendir.
@@ -92,7 +92,7 @@ return a, steps
 
 ## Ne kadar hızlıdır?
 
-Her bölme ikinci sayıyı küçültür, bu yüzden @thm:euclid-algorithm teoremi en çok $b$ bölme verir. Bu sınır kötüdür: 50 basamaklı sayılar için $10^{49}$ bölmeye izin verir ve bu, hiçbir bilgisayarın yapamayacağı kadar çoktur. Gerçek durum çok daha iyidir, çünkü sayılar hızla küçülür.
+Her bölme ikinci sayıyı küçültür, bu yüzden @thm:euclid-algorithm teoremi en çok $b$ bölme yapıldığını söyler. Bu sınır kötüdür: 50 basamaklı sayılar için $10^{49}$ bölmeye izin verir ve bu, hiçbir bilgisayarın yapamayacağı kadar çoktur. Gerçek durum çok daha iyidir, çünkü sayılar hızla küçülür.
 
 ::: proposition prop:div-euclid-halving (İki adım sayıyı yarıya indirir)
 $a \geq b \geq 1$ olsun. O zaman $a \bmod b < a / 2$. Dolayısıyla @alg:euclid algoritmasında ikilinin birinci sayısı iki tur sonra şimdikinin yarısından küçük olur.

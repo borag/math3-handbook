@@ -79,5 +79,5 @@ $\mathbb{R}$ üzerindeki $F(x) = \sqrt{x^2 + 1}$ fonksiyonu bir bileşkedir. $f(
 ::: check chk:fun-composition
 1. @fig:composition-chain içindeki fonksiyonlar için $(g \circ f)(2)$ ve $(g \circ f)(3)$ değerlerini bulun. $A$'da, $g \circ f$'nin $y$'ye gönderdiği bir eleman var mı?
 2. $\mathbb{R}$ üzerinde $f(x) = x + 3$ ve $g(x) = 2x$ olsun. $g \circ f$, $f \circ g$ ve $f \circ f$ fonksiyonlarını bulun.
-3. $\mathbb{R}$'den $\mathbb{R}$'ye, ikisi de birim fonksiyon olmayan ve $g \circ f = f \circ g$ koşulunu sağlayan $f$ ve $g$ fonksiyonlarını bulun.
+3. $\mathbb{R}$'den $\mathbb{R}$'ye, hiçbiri birim fonksiyon olmayan ve $g \circ f = f \circ g$ koşulunu sağlayan $f$ ve $g$ fonksiyonlarını bulun.
 :::

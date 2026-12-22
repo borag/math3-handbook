@@ -37,7 +37,7 @@ Her özelliğin yönlü çizgede bir resmi vardır ve @fig:relation-properties i
 - Geçişken: iki ok $a \to b \to c$ yolunu oluşturduğunda $a \to c$ kestirmesi de vardır.
 
 ::: figure fig:relation-properties {fig=f1-relation-properties width=0.95}
-$\{1, 2, 3\}$ üzerinde, her özelliğe sahip birer bağıntı. (a) Her noktada bir ilmek. (b) Her okun bir geri oku var. (c) Hiçbir iki noktanın iki yönde oku yok ve ilmeğe izin var. (d) $1 \to 2 \to 3$ yolunun $1 \to 3$ kestirmesi var.
+$\{1, 2, 3\}$ üzerinde dört bağıntı, her özellik için bir tane. (a) Her noktada bir ilmek. (b) Her okun bir geri oku var. (c) Hiçbir iki noktanın iki yönde oku yok ve ilmeğe izin var. (d) $1 \to 2 \to 3$ yolunun $1 \to 3$ kestirmesi var.
 :::
 
 ## Örnekler

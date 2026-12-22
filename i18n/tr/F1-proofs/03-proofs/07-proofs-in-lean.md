@@ -13,7 +13,7 @@ Bu kısım, bölümdeki bazı ispatları Lean ile yazar. Listeleri yavaş yavaş
 Bir ispatın her noktasında Lean iki şey gösterir: elinizdeki nesnelerin ve hipotezlerin listesi olan bağlamı ve hâlâ ispatlamanız gereken şey olan hedefi. Hedef `⊢` işaretinden sonra gelir. @fig:pf-lean-goal içindeki resim bunları iki çift tam sayının toplamı için gösterir.
 
 ::: figure fig:pf-lean-goal {fig=f1-lean-goal-view width=0.9}
-Lean'de bağlam ve hedef. (a) `intro` sonrası: iki tam sayı, iki hipotez ve `Even (m + n)` hedefi. (b) İki hipotez üzerinde `rcases` sonrası: $r$ ve $s$ tam sayıları ve $m$ ile $n$'nin yerine yazıldığı hedef.
+Lean'de bağlam ve hedef. (a) `intro` sonrası: iki tam sayı, iki hipotez ve `Even (m + n)` hedefi. (b) İki hipotez üzerinde `rcases` sonrası: $r$ ve $s$ tam sayıları ve $m$ ile $n$'nin yerine karşılıklarının yazıldığı hedef.
 :::
 
 Lean için matematik kütüphanesi olan Mathlib'de `Even` ve `Odd` sözcükleri vardır. `Even n` ifadesini “$n = r + r$ olacak şekilde bir $r$ vardır” diye yazar; bu, $n = 2r$'nin başka bir biçimidir. `Odd n` ifadesini ise @def:odd gibi “$n = 2k + 1$ olacak şekilde bir $k$ vardır” diye yazar.

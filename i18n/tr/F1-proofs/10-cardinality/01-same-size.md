@@ -55,7 +55,7 @@ Aynı biçimde $1 + \lvert h(s) \rvert = \frac{1}{1 - \lvert s \rvert}$ olduğun
 @fig:interval-to-line, $(-1, 1)$ aralığından $\mathbb{R}$'nin üzerine giden farklı bir birebir örten fonksiyonun resmini veriyor. Aralığı yarım çember biçiminde bükün ve çemberin merkezinden doğrunun üzerine izdüşürün. Aralığın uçlarına yakın noktalar doğru boyunca çok uzağa gider.
 
 ::: figure fig:interval-to-line {fig=f1-interval-to-line width=0.8}
-İzdüşümle $(-1, 1)$ aralığından $\mathbb{R}$'nin üzerine giden birebir örten bir fonksiyon. Aralığın $s$ noktası, merkezi $C = (0, 1)$ ve yarıçapı 1 olan alt yarım çemberin $P$ noktasına düşer. $C$'den $P$'ye geçen ışın doğruyu $s / \sqrt{1 - s^2}$ noktasında keser. Doğrunun her noktasına tam bir kez ulaşılır.
+İzdüşümle $(-1, 1)$ aralığından $\mathbb{R}$'nin üzerine giden birebir örten bir fonksiyon. Aralığın $s$ noktası, merkezi $C = (0, 1)$ ve yarıçapı 1 olan alt yarım çemberin $P$ noktasına düşer. $C$'den çıkıp $P$'den geçen ışın doğruyu $s / \sqrt{1 - s^2}$ noktasında keser. Doğrunun her noktasına tam bir kez ulaşılır.
 :::
 
 ## Aynı büyüklük bir denklik bağıntısıdır

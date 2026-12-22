@@ -42,7 +42,7 @@ Bu bölümde önermelerin bütünüyle çalışırız ve içlerine bakmayız. Ce
 “Bu cümle yanlıştır” cümlesi bir önerme olamaz. Doğru olsaydı söylediği geçerli olurdu, yani yanlış olurdu. Yanlış olsaydı söylediği geçersiz olurdu, yani doğru olurdu. Doğruluk değeri için yapılan her seçim diğerine götürür. Bu, yalancı paradoksudur. Matematik, bir önermenin kendi doğruluğu hakkında konuşmasına hiç izin vermeyerek bundan kaçınır.
 :::
 
-Kesin anlamlar önemlidir. “1 bir asal sayıdır” yanlış bir önermedir, çünkü asal sayı, yalnızca 1 ve kendisi pozitif bölenleri olan, 1'den büyük bir tam sayıdır ve 1, 1'den büyük değildir. Asal sayı için başka bir tanımı olan bir okuyucu cümleye başka bir doğruluk değeri verirdi. Bu yüzden her ispat, yazarın ve okuyucunun paylaştığı tanımlardan başlar ve Bölüm 3 oradan başlar.
+Kesin anlamlar önemlidir. “1 bir asal sayıdır” yanlış bir önermedir, çünkü asal sayı, pozitif bölenleri yalnızca 1 ve kendisi olan, 1'den büyük bir tam sayıdır ve 1, 1'den büyük değildir. Asal sayı için başka bir tanımı olan bir okuyucu cümleye başka bir doğruluk değeri verirdi. Bu yüzden her ispat, yazarın ve okuyucunun paylaştığı tanımlardan başlar ve Bölüm 3 oradan başlar.
 
 ::: pitfall pit:stmt-unknown-is-not-open
 Goldbach sanısı gibi, doğruluk değerini kimsenin bilmediği bir önerme açık cümle değildir. İçinde bir değer bekleyen bir harf yoktur. Bugün doğru ya da yanlıştır ve bir ispat ya da bir karşı örnek bize hangisi olduğunu söyler. $x + 1 = 3$ gibi bir açık cümlenin ise $x$ bir değer alana kadar hiçbir doğruluk değeri yoktur.

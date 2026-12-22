@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir gün hakkındaki iki cümleyi karşılaştırın: “Hava hem soğuk hem yağmurlu değil” ve “Hava soğuk değil veya yağmurlu değil”. $p$ “hava soğuk”, $q$ “yağmur yağıyor” olsun. Bu cümleler $\neg(p \wedge q)$ ve $\neg p \vee \neg q$ olur. İşte doğruluk tabloları yan yana:
+Bir gün hakkındaki iki cümleyi karşılaştırın: “Hava aynı anda hem soğuk hem yağmurlu değil” ve “Hava soğuk değil veya yağmurlu değil”. $p$ “hava soğuk”, $q$ “yağmur yağıyor” olsun. Bu cümleler $\neg(p \wedge q)$ ve $\neg p \vee \neg q$ olur. İşte doğruluk tabloları yan yana:
 
 | $p$ | $q$ | $p \wedge q$ | $\neg(p \wedge q)$ | $\neg p$ | $\neg q$ | $\neg p \vee \neg q$ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Dördüncü ve son sütun her satırda aynıdır.
 ::: lean prop:de-morgan-logic
 :::
 
-Sözle: bir “ve”nin değilini almak için iki parçanın da değilini alın ve “ve”yi “veya”ya çevirin. Bir “veya”nın değilini almak için iki parçanın da değilini alın ve “veya”yı “ve”ye çevirin. “$x \ge 1$ ve $x \le 2$” önermesinin değili “$x < 1$ veya $x > 2$”dir. “Sayı çifttir veya asaldır” önermesinin değili “sayı tek ve asal değildir”dir.
+Sözle: bir “ve”nin değillemesini almak için iki parçanın da değillemesini alın ve “ve”yi “veya”ya çevirin. Bir “veya”nın değillemesini almak için iki parçanın da değillemesini alın ve “veya”yı “ve”ye çevirin. “$x \ge 1$ ve $x \le 2$” önermesinin değillemesi “$x < 1$ veya $x > 2$”dir. “Sayı çifttir veya asaldır” önermesinin değillemesi “sayı tektir ve asal değildir”dir.
 
 ## Mantığın yasaları
 
@@ -111,14 +111,14 @@ $p$ ve $q$ önerme olsun. O zaman $p \Rightarrow q \equiv \neg p \vee q$.
 Üçüncü ve son sütun her satırda aynıdır.
 :::
 
-Bu önerme, @sec:if-then kısmındaki sözün iddia ettiğini söyler: “Yağmur yağmıyor veya şemsiyemi alıyorum”. Bundan ve yasalardan bir koşullu önermenin değilini elde ederiz. Adımları bir zincir olarak yazarız ve her adımın gerekçesini sağa koyarız. İlk adımda @prop:implication-as-or önermesi kullanılır.
+Bu önerme, @sec:if-then kısmındaki sözün iddia ettiğini söyler: “Yağmur yağmıyor veya şemsiyemi alıyorum”. Bundan ve yasalardan bir koşullu önermenin değillemesini elde ederiz. Adımları bir zincir olarak yazarız ve her adımın gerekçesini sağa koyarız. İlk adımda @prop:implication-as-or önermesi kullanılır.
 
-::: example ex:stmt-negate-implication (Bir koşullu önermenin değili)
+::: example ex:stmt-negate-implication (Bir koşullu önermenin değillemesi)
 $$ \begin{aligned} \neg(p \Rightarrow q) &\equiv \neg(\neg p \vee q) && \text{koşullu önermenin “veya” biçimi} \\ &\equiv \neg\neg p \wedge \neg q && \text{De Morgan yasası} \\ &\equiv p \wedge \neg q && \text{çift değilleme.} \end{aligned} $$
-Yani “yağmur yağarsa şemsiyemi alırım” önermesinin değili “yağmur yağıyor ve şemsiyemi almıyorum”dur. Bu, @fig:stmt-promise-cases içindeki, sözü bozan tek durumdur. Bir koşullu önermenin değili bir koşullu önerme değildir.
+Yani “yağmur yağarsa şemsiyemi alırım” önermesinin değillemesi “yağmur yağıyor ve şemsiyemi almıyorum”dur. Bu, @fig:stmt-promise-cases içindeki, sözü bozan tek durumdur. Bir koşullu önermenin değillemesi bir koşullu önerme değildir.
 :::
 
-Şimdi $p \Rightarrow q$ önermesinin iki parçasının yerini değiştirin ve ikisinin de değilini alın. Elde edilen $\neg q \Rightarrow \neg p$ önermesine $p \Rightarrow q$ koşullu önermesinin **karşıt ters**i (contrapositive) denir. “Yağmur yağarsa şemsiyemi alırım” önermesinin karşıt tersi “şemsiyemi almazsam yağmur yağmıyordur” önermesidir. Aynı şeyi başka sözlerle söyler: şemsiye evde kaldıysa yağmur yağmıyordu, çünkü şemsiyesiz yağmur olamaz.
+Şimdi $p \Rightarrow q$ önermesinin iki parçasının yerini değiştirin ve ikisinin de değillemesini alın. Elde edilen $\neg q \Rightarrow \neg p$ önermesine $p \Rightarrow q$ koşullu önermesinin **karşıt ters**i (contrapositive) denir. “Yağmur yağarsa şemsiyemi alırım” önermesinin karşıt tersi “şemsiyemi almazsam yağmur yağmıyordur” önermesidir. Aynı şeyi başka sözlerle söyler: şemsiye evde kaldıysa yağmur yağmıyordu, çünkü şemsiyesiz yağmur olamaz.
 
 ::: proposition prop:contrapositive (Bir koşullu önerme ve karşıt tersi)
 $p$ ve $q$ önerme olsun. O zaman $p \Rightarrow q \equiv \neg q \Rightarrow \neg p$.
@@ -158,11 +158,11 @@ $p \Rightarrow q$ koşullu önermesinin üç akrabası vardır: karşıtı $q \R
 :::
 
 ::: pitfall pit:stmt-negate-and-carelessly
-“$p$ ve $q$” önermesinin değili “$p$ değil ve $q$ değil” değildir. “Sayı çift ve 10'dan büyüktür” önermesinin değili “sayı tektir veya en çok 10'dur”. 4 sayısı ilk önermeyi yanlış yapar ama tek değildir.
+“$p$ ve $q$” önermesinin değillemesi “$p$ değil ve $q$ değil” değildir. “Sayı çift ve 10'dan büyüktür” önermesinin değillemesi “sayı tektir veya en çok 10'dur”. 4 sayısı ilk önermeyi yanlış yapar ama tek değildir.
 :::
 
 ::: check chk:stmt-equivalence
-1. $x$ ve $y$ gerçek sayıları için “$x > 0$ ve $y > 0$” önermesinin değilini “değil” sözcüğünü kullanmadan yazın.
+1. $x$ ve $y$ gerçek sayıları için “$x > 0$ ve $y > 0$” önermesinin değillemesini “değil” sözcüğünü kullanmadan yazın.
 2. “Bir doğal sayı 5 ile bitiyorsa 5'e bölünür” önermesinin karşıt tersini ve karşıtını yazın. İkisinden hangisi doğrudur?
 3. $\neg(p \vee \neg q) \equiv \neg p \wedge q$ olduğunu bir yasalar zinciriyle ispatlayın.
 4. $p \Rightarrow q$, $\neg p \Rightarrow \neg q$ ile denk midir? Karar veren bir doğruluk tablosu satırı verin.

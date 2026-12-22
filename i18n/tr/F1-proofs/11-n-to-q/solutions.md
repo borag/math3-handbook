@@ -63,11 +63,11 @@ reviewed_by: ""
 ::: solution exr:nq-compute-recursion
 1. $2 + 3 = s(2 + 2) = s(s(2 + 1)) = s(s(s(2 + 0))) = s(s(s(2))) = s(s(3)) = s(4) = 5$. Ayrıca $3 \cdot 2 = 3 \cdot 1 + 3 = (3 \cdot 0 + 3) + 3 = (0 + 3) + 3 = 3 + 3$ ve $3 + 3 = s(s(s(3))) = 6$ aynı biçimde bulunur.
 2. $f(0) = 3$, $f(1) = 9$, $f(2) = 81$, $f(3) = 6561$. Genel olarak $f(n) = 3^{2^n}$: bu $n = 0$ için doğrudur ve $f(n + 1) = \left(3^{2^n}\right)^2 = 3^{2^{n + 1}}$.
-3. Değerler dönüşümlü olarak $0, 1, 0, 1, \dots$ olur. $k$ üzerinde tümevarımla $f(2k) = 0$ ve $f(2k + 1) = 1$. Yani ancak ve ancak $n$ tek sayıysa $f(n) = 1$ olur.
+3. Değerler dönüşümlü olarak $0, 1, 0, 1, \dots$ olur. $k$ üzerinden tümevarımla $f(2k) = 0$ ve $f(2k + 1) = 1$. Yani ancak ve ancak $n$ tek sayıysa $f(n) = 1$ olur.
 :::
 
 ::: solution exr:nq-add-assoc
-$k$ ve $m$'yi sabitleyin ve $n$ üzerinde tümevarım kullanın. $n = 0$ için: $(k + m) + 0 = k + m = k + (m + 0)$. $(k + m) + j = k + (m + j)$ olduğunu varsayalım. O zaman
+$k$ ve $m$'yi sabitleyin ve $n$ üzerinden tümevarım kullanın. $n = 0$ için: $(k + m) + 0 = k + m = k + (m + 0)$. $(k + m) + j = k + (m + j)$ olduğunu varsayalım. O zaman
 $$ (k + m) + s(j) = s((k + m) + j) = s(k + (m + j)) = k + s(m + j) = k + (m + s(j)) , $$
 olur; bunlar sırasıyla @eq:nq-add, tümevarım hipotezi ve iki kez @eq:nq-add kullanılarak elde edilir. $n + 1 = s(n)$ kuralı, @sec:nat-arithmetic içindeki gibi @eq:nq-add eşitliğinin $n = 0$ durumudur. Ayrıca @lem:nq-add-left gereğince $1 + n = s(0) + n = s(0 + n) = s(n)$.
 :::
@@ -97,13 +97,13 @@ theorem add_assoc' (a b c : MyNat) : add (add a b) c = add a (add b c) := by
 :::
 
 ::: solution exr:nq-mul-comm
-Birinci madde. Önce tümevarımla $0 \cdot n = 0$: $0 \cdot 0 = 0$ ve $0 \cdot s(k) = 0 \cdot k + 0 = 0 + 0 = 0$. Sonra $n$ üzerinde tümevarımla $s(m) \cdot n = mn + n$. $n = 0$ için iki taraf da 0'dır. $s(m) \cdot k = mk + k$ olduğunu varsayalım. O zaman
+Birinci madde. Önce tümevarımla $0 \cdot n = 0$: $0 \cdot 0 = 0$ ve $0 \cdot s(k) = 0 \cdot k + 0 = 0 + 0 = 0$. Sonra $n$ üzerinden tümevarımla $s(m) \cdot n = mn + n$. $n = 0$ için iki taraf da 0'dır. $s(m) \cdot k = mk + k$ olduğunu varsayalım. O zaman
 $$ s(m) \cdot s(k) = s(m) \cdot k + s(m) = (mk + k) + s(m) = s(mk + k + m) , $$
 ve $m \cdot s(k) + s(k) = (mk + m) + s(k) = s(mk + m + k)$. Toplama değişmeli ve birleşmeli olduğu için ikisi eşittir. Son olarak $1 \cdot n = s(0) \cdot n = 0 \cdot n + n = n$.
 
-Üçüncü madde. $n$ üzerinde tümevarım. $n = 0$ için: 1. madde gereğince $m \cdot 0 = 0 = 0 \cdot m$. $mk = km$ olduğunu varsayalım. O zaman 1. madde gereğince $m \cdot s(k) = mk + m = km + m = s(k) \cdot m$.
+Üçüncü madde. $n$ üzerinden tümevarım. $n = 0$ için: 1. madde gereğince $m \cdot 0 = 0 = 0 \cdot m$. $mk = km$ olduğunu varsayalım. O zaman 1. madde gereğince $m \cdot s(k) = mk + m = km + m = s(k) \cdot m$.
 
-Dördüncü madde. $n$ üzerinde tümevarım. $n = 0$ için iki taraf da 0'dır. $(km)j = k(mj)$ olduğunu varsayalım. O zaman 2. madde gereğince $(km) \cdot s(j) = (km)j + km = k(mj) + km = k(mj + m) = k(m \cdot s(j))$.
+Dördüncü madde. $n$ üzerinden tümevarım. $n = 0$ için iki taraf da 0'dır. $(km)j = k(mj)$ olduğunu varsayalım. O zaman 2. madde gereğince $(km) \cdot s(j) = (km)j + km = k(mj) + km = k(mj + m) = k(m \cdot s(j))$.
 :::
 
 ::: solution exr:nq-int-order
@@ -192,8 +192,8 @@ Adımda `h`, `succ (add m j) = succ (add n j)` der ve `MyNat.succ.inj` `succ`'ı
 
 ::: hint exr:nq-peano-unique
 1. Teoremi $X = P'$, $a = z'$ ve $g = s'$ ile kullanın.
-2. Birebir: $n$ üzerinde tümevarımla, her $m$ için $\varphi(m) = \varphi(n)$ eşitliğinin $m = n$ verdiğini ispatlayın. $m$ için @lem:nq-zero-or-successor lemmasını ve ikinci sistemin 1. ve 2. aksiyomlarını kullanın. Örten: $\varphi$'nin görüntüsü $z'$'yü içerir ve $s'$ altında kapalıdır.
-3. $n$ üzerinde tümevarım: $\varphi(m + s(n)) = s'(\varphi(m + n)) = s'(\varphi(m) + \varphi(n)) = \varphi(m) + s'(\varphi(n)) = \varphi(m) + \varphi(s(n))$. Çarpımlar için ispat, toplamlar kullanılarak aynı biçimde yürür.
+2. Birebir: $n$ üzerinden tümevarımla, her $m$ için $\varphi(m) = \varphi(n)$ eşitliğinin $m = n$ verdiğini ispatlayın. $m$ için @lem:nq-zero-or-successor lemmasını ve ikinci sistemin 1. ve 2. aksiyomlarını kullanın. Örten: $\varphi$'nin görüntüsü $z'$'yü içerir ve $s'$ altında kapalıdır.
+3. $n$ üzerinden tümevarım: $\varphi(m + s(n)) = s'(\varphi(m + n)) = s'(\varphi(m) + \varphi(n)) = \varphi(m) + s'(\varphi(n)) = \varphi(m) + \varphi(s(n))$. Çarpımlar için ispat, toplamlar kullanılarak aynı biçimde yürür.
 :::
 
 ::: hint exr:nq-ordered-field-contains-q

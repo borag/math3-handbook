@@ -96,7 +96,7 @@ Teklik. $n = (d_k \dots d_0)_b$ herhangi bir gösterim olsun. Teoremin üstünde
 Bir sonuç, basamak sayısının hesabıdır. $n$ sayısı $b$ tabanında ancak ve ancak $b^k \leq n < b^{k+1}$ ise $k + 1$ basamaklıdır. $k + 1$ basamaklı en büyük sayı, geometrik toplama göre (@prop:finite-geometric-sum) $(b - 1)(b^k + \dots + b + 1) = b^{k+1} - 1$ ve en küçüğü $(10 \dots 0)_b = b^k$ olur. Demek ki 30 ondalık basamaklı bir sayı yaklaşık $30 / \log_{10} 2 \approx 100$ ikili basamağa sahiptir. $k$ basamaklı sayılar üzerinde Öklid algoritması, @prop:div-euclid-halving gereğince en çok yaklaşık $2 \log_2 10 \cdot k < 7k$ bölme yapar: maliyeti sayıların büyüklüğüyle değil, basamak sayısıyla artar.
 
 ::: example ex:div-parity-last-digit (Bölünebilirliği basamaklardan okumak)
-10 tabanında $n = 10 m + d_0$ olur; burada $m$, son basamağı atılmış sayıdır. $2 \mid 10$ ve $5 \mid 10$ olduğundan, @prop:divides-rules (madde 3) gereğince $n$ sayısı ancak ve ancak $d_0$ 2'ye bölünüyorsa 2'ye bölünür. Aynısı 5 ve 10 için de geçerlidir. 2 tabanında son basamak $n \bmod 2$'dir, bu yüzden $n$ ancak ve ancak son biti 0 ise çifttir. Bölüm 9, 3, 9 ve 11 için bölünebilme testlerini denkliklerle bulur.
+10 tabanında $n = 10 m + d_0$ olur; burada $m$, son basamağı atılmış sayıdır. $2 \mid 10$ ve $5 \mid 10$ olduğundan, @prop:divides-rules (madde 3) gereğince $n$ sayısı ancak ve ancak $d_0$ 2'ye bölünüyorsa 2'ye bölünür. Aynısı 5 ve 10 için de geçerlidir. 2 tabanında son basamak $n \bmod 2$'dir, bu yüzden $n$ ancak ve ancak son biti 0 ise çifttir. 3, 9 ve 11 için bölünebilme testlerini Bölüm 9 denkliklerle bulur.
 :::
 
 ::: pitfall pit:div-digit-order

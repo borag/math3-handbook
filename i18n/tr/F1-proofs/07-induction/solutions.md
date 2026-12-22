@@ -131,7 +131,7 @@ Adımda `ring`, `k * (k + 1) + (2 * k + 2) = (k + 1) * (k + 1 + 1)` hedefini kap
 
 ::: solution exr:ind-fib-calls-compute
 1. Sayılar $1, 1, 3, 5, 9, 15, 25, \dots$ şeklindedir ve $n = 30$ için sayı 2 692 537'dir, bu da $2F_{31} - 1$ eder. `examples/F1/recursion/recursion_test.go` test dosyası bunu $n \leq 30$ için kontrol eder.
-2. `FibRec(n)` fonksiyonunun süresi, çağrı sayısı olan $2F_{n+1} - 1$ ile yaklaşık orantılıdır. Bu yüzden $n$'nin her adımında yaklaşık 1.6 kat, her 5 adımında yaklaşık 11 kat artar. `FibIter(35)` 35 toplama alır, ölçülemeyecek kadar hızlıdır.
+2. `FibRec(n)` fonksiyonunun süresi, çağrı sayısı olan $2F_{n+1} - 1$ ile yaklaşık orantılıdır. Bu yüzden $n$'nin her adımında yaklaşık 1.6 katına, her 5 adımında yaklaşık 11 katına çıkar. `FibIter(35)` 35 toplama yapar, ölçülemeyecek kadar hızlıdır.
 3. Bir çözüm: $n = 0$ için hiçbir şey yapmayan, aksi hâlde `move(n-1, from, via, to)` çağıran, $n$ numaralı diskin hamlesini yazdıran ve `move(n-1, via, to, from)` çağıran bir `move(n, from, to, via)` fonksiyonu. Hamle sayısı $m_n$, $m_0 = 0$ ve $m_{n+1} = 2m_n + 1$ bağıntısını sağlar, bu yüzden @sec:recursive-definitions kısmının başındaki gibi $m_n = 2^n - 1$ olur.
 :::
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölüm iki sonsuz büyüklük buldu: $\mathbb{N}$'nin büyüklüğü ile $\mathbb{R}$ ve $\mathcal{P}(\mathbb{N})$'nin daha büyük olan büyüklüğü. Cantor teoremi, bunların üstünde giderek daha büyük büyüklükler verir. Bu bölümde iki soru açık kalıyor. İkisinin arasında bir büyüklük var mı? Ve herhangi iki küme hiç karşılaştırılabilir mi? İki soru da bu cildin dışına, küme teorisinin aksiyomlarına çıkar. Bu kısım soruları ortaya koyar ve bilinenleri anlatır. İspatlar, küme teorisi cildi olan F3'e aittir.
+Bu bölüm iki sonsuz büyüklük buldu: $\mathbb{N}$'nin büyüklüğü ile $\mathbb{R}$ ve $\mathcal{P}(\mathbb{N})$'nin daha büyük olan büyüklüğü. Cantor teoremi, bunların üstünde giderek daha büyük büyüklükler verir. Bu bölümde iki soru açık kalıyor. İkisinin arasında bir büyüklük var mı? Ve herhangi iki küme her zaman karşılaştırılabilir mi? İki soru da bu cildin dışına, küme teorisinin aksiyomlarına çıkar. Bu kısım soruları ortaya koyar ve bilinenleri anlatır. İspatlar, küme teorisi cildi olan F3'e aittir.
 
 ## Kardinal sayılar
 
@@ -31,7 +31,7 @@ Ernst Zermelo seçim aksiyomunu 1904'te ortaya koydu ve onu, her kümenin iyi s�
 Bugün matematik seçim aksiyomunu rahatça kullanır. Bu kitap da, Lean'in Mathlib'i de öyle yapar. Lean ona `Classical.choice` adını verir. Cantor teoremi ve Schröder-Bernstein teoremi gibi bazı sonuçlar seçime ihtiyaç duymaz. Bir ispatın, kural vermeden sonsuz sayıda seçim yaptığını fark etmek iyi bir alışkanlıktır. Aksiyomun garip sonuçları da vardır. Örneğin bir topu beş parçaya bölmenize, parçaları dönmeler ve taşımalarla yeniden birleştirip ilk topla aynı büyüklükte iki top elde etmenize izin verir. Bu, Banach-Tarski paradoksudur ve parçalar hacmi olmayan kümelerdir. F3, seçim aksiyomunun iyi sıralama teoremiyle ve Zorn lemmasıyla denkliğini ispatlar.
 
 ::: pitfall pit:card-ch-open
-Süreklilik hipotezi, akıllıca bir ispat bekleyen, olağan anlamda açık bir problem değildir. Olağan aksiyomların onu ne ispatlayabildiği ne de çürütebildiği bilinir. Bu aksiyomlardan yapıldığı öne sürülen bir ispatta hata vardır.
+Süreklilik hipotezi, akıllıca bir ispat bekleyen, olağan anlamda açık bir problem değildir. Olağan aksiyomların onu ispatlayamadığı da çürütemediği de bilinmektedir. Bu aksiyomlardan yapıldığı öne sürülen bir ispatta hata vardır.
 :::
 
 ::: check chk:card-ch

@@ -76,7 +76,7 @@ Bu, N1'in eksiksiz olarak vereceği “$a_n$, 0'a yakınsar” tanımıdır. Oyu
 Şüpheci $\varepsilon = \tfrac{1}{100}$ seçsin. İspatçı $N = 101$ seçer. Her $n \ge 101$ için $\tfrac1n \le \tfrac{1}{101} < \tfrac{1}{100}$ elde ederiz, bu yüzden İspatçı kazanır. Keyfî bir $\varepsilon > 0$ için İspatçı, $N > \tfrac1\varepsilon$ olan bir $N$ doğal sayısı seçer. O zaman her $n \ge N$ için $n > \tfrac1\varepsilon$ olur, dolayısıyla $\tfrac1n < \varepsilon$ olur. İspatçı'nın her oyuna karşı kazanan bir kuralı vardır, bu yüzden önerme doğrudur.
 :::
 
-Oyunda $N$ indisi $\varepsilon$'a bağlıdır: daha küçük bir hata daha geç bir indis ister. @fig:quant-limit-preview içindeki resim, 0 çevresindeki $\varepsilon$ genişliğindeki bandı ve bütün noktaların bantta kaldığı $N$ indisini gösterir.
+Oyunda $N$ indisi $\varepsilon$'a bağlıdır: daha küçük bir hata daha geç bir indis ister. @fig:quant-limit-preview içindeki resim, 0 çevresindeki $\varepsilon$ genişliğindeki bandı ve kendisinden itibaren bütün noktaların bantta kaldığı $N$ indisini gösterir.
 
 ::: figure fig:quant-limit-preview {fig=f1-limit-preview width=0.9}
 $n = 1, 2, \dots, 20$ için nokta olarak $a_n = 1/n$ sayıları. Boyalı bant, 0'a $\varepsilon = 0.15$'ten yakın sayıları içerir. $N = 7$ indisinden itibaren her nokta bandın içinde kalır. Daha küçük bir $\varepsilon$ daha büyük bir $N$ ister.

@@ -53,7 +53,7 @@ Bir cümlede birden fazla harf olabilir. “$x < y$” cümlesi, hem $x$'e hem $
 
 Yalnızca bir harfe değer verdiğinizde diğer harfin bir yüklemini elde edersiniz. $x = 2$ için “$x < y$” cümlesinden $y$ harfinin “$2 < y$” yüklemini elde edersiniz. Bunun $\mathbb{N}$ üzerindeki doğruluk kümesi $3, 4, 5, \dots$ sayılarıdır. Bu adım, @sec:nested-quantifiers kısmındaki iç içe niceleyicilerin kaynağıdır.
 
-Yüklemler bağlaçlarla birleşir. $P(x)$ ve $Q(x)$, $D$ üzerinde yüklemlerse, $P(x) \wedge Q(x)$, $P(x) \vee Q(x)$, $\neg P(x)$ ve $P(x) \Rightarrow Q(x)$ de $D$ üzerinde yüklemdir. $P(x) \wedge Q(x)$ yükleminin doğruluk kümesi, iki doğruluk kümesinde birden bulunan nesnelerden oluşur. $\neg P(x)$ yükleminin doğruluk kümesi, $D$'nin $P$'nin doğruluk kümesinde olmayan nesnelerinden oluşur. Bunlar @fig:stmt-venn-connectives içindeki resimlerdir; yalnızca şimdi daireler $P$ ve $Q$'nun doğruluk kümeleridir.
+Yüklemler bağlaçlarla birleşir. $P(x)$ ve $Q(x)$, $D$ üzerinde yüklemlerse, $P(x) \wedge Q(x)$, $P(x) \vee Q(x)$, $\neg P(x)$ ve $P(x) \Rightarrow Q(x)$ de $D$ üzerinde yüklemdir. $P(x) \wedge Q(x)$ yükleminin doğruluk kümesi, iki doğruluk kümesinde birden bulunan nesnelerden oluşur. $\neg P(x)$ yükleminin doğruluk kümesi, $D$'nin $P$'nin doğruluk kümesinde olmayan nesnelerinden oluşur. Bunlar @fig:stmt-venn-connectives içindeki resimlerdir; yalnızca şimdi diskler $P$ ve $Q$'nun doğruluk kümeleridir.
 
 ::: check chk:quant-predicates
 1. $P(x)$, “$x^2 < 10$” olsun. Doğruluk kümesini $\mathbb{N}$ üzerinde ve $\mathbb{Z}$ üzerinde verin.

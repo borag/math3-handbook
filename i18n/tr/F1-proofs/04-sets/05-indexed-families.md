@@ -14,12 +14,12 @@ $$ \bigcup_{i \in I} A_i = \{x \mid x \in A_i \text{, en az bir } i \in I\}, \qq
 Kesişim için $I$'nın boş olmamasını isteriz.
 :::
 
-Bir ailenin birleşimi, Bölüm 2'deki “vardır” niceleyicisine, kesişimi ise “her” niceleyicisine karşılık gelir. $I = \{1, 2\}$ olduğunda ailenin birleşimi $A_1 \cup A_2$, kesişimi $A_1 \cap A_2$ olur. Demek ki tanım, @sec:set-operations kısmındaki işlemleri genişletir. $I = \{1, 2, 3, \dots\}$ olduğunda $\bigcup_{n=1}^{\infty} A_n$ ve $\bigcap_{n=1}^{\infty} A_n$ yazarız. Üstteki $\infty$ işareti yalnızca indisin bütün pozitif tam sayıları dolaştığını söyler.
+Bir ailenin birleşimi, Bölüm 2'deki “vardır” niceleyicisine, kesişimi ise “her” niceleyicisine karşılık gelir. $I = \{1, 2\}$ olduğunda ailenin birleşimi $A_1 \cup A_2$, kesişimi $A_1 \cap A_2$ olur. Demek ki tanım, @sec:set-operations kısmındaki işlemleri genişletir. $I = \{1, 2, 3, \dots\}$ olduğunda $\bigcup_{n=1}^{\infty} A_n$ ve $\bigcap_{n=1}^{\infty} A_n$ da yazarız. Üstteki $\infty$ işareti yalnızca indisin bütün pozitif tam sayıları dolaştığını söyler.
 
 Kesişim için neden $I \neq \varnothing$ gerekir? $I$ boşsa “her $i \in I$ için $x \in A_i$” önermesi her $x$ nesnesi için boş yere doğrudur. O zaman kesişim her nesneyi içerirdi ve @sec:russell-paradox böyle bir topluluğun küme olmadığını gösterir.
 
 ::: example ex:sets-finite-family (Üç kümelik bir aile)
-$A_1 = \{1, 2\}$, $A_2 = \{2, 3, 4\}$ ve $A_3 = \{3, 4, 5, 6\}$ olsun; bu, $I = \{1, 2, 3\}$ olan bir ailedir. Birleşim $\{1, 2, 3, 4, 5, 6\}$ kümesidir. Kesişim boştur: hiçbir sayı üç kümenin hepsinde yoktur. Yine de ailenin ardışık her iki kümesi kesişir: $A_1 \cap A_2 = \{2\}$ ve $A_2 \cap A_3 = \{3, 4\}$. Bir elemanın kesişimde olması için her sınavı geçmesi gerekir.
+$A_1 = \{1, 2\}$, $A_2 = \{2, 3, 4\}$ ve $A_3 = \{3, 4, 5, 6\}$ olsun; bu, $I = \{1, 2, 3\}$ olan bir ailedir. Birleşim $\{1, 2, 3, 4, 5, 6\}$ kümesidir. Kesişim boştur: hiçbir sayı üç kümenin hepsinde yoktur. Yine de ailenin ardışık herhangi iki kümesi kesişir: $A_1 \cap A_2 = \{2\}$ ve $A_2 \cap A_3 = \{3, 4\}$. Bir elemanın kesişimde olması için her sınavı geçmesi gerekir.
 :::
 
 ## Aralık aileleri

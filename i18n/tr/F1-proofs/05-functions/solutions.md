@@ -83,7 +83,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fun-count-maps
-1. $aaa$, $aab$, $aba$, $abb$, $baa$, $bab$, $bba$ ve $bbb$ listelerinin sekizi, @prop:fun-count-functions önermesinin öngördüğü gibi: $2^3 = 8$.
+1. $aaa$, $aab$, $aba$, $abb$, $baa$, $bab$, $bba$ ve $bbb$ olmak üzere sekiz liste, @prop:fun-count-functions önermesinin öngördüğü gibi: $2^3 = 8$.
 2. $aaa$ ve $bbb$ dışındakilerin hepsi, yani altısı örtendir. Hiçbiri birebir değildir, çünkü üç eleman, iki elemanlı bir kümede üç farklı değer alamaz.
 3. $3^2 = 9$ fonksiyon vardır ve bunların $3 \cdot 2 = 6$ tanesi birebirdir.
 4. $4 \cdot 3 \cdot 2 \cdot 1 = 24$. Dört elemanlı bir kümenin kendisine her birebir fonksiyonu birebir örtendir.

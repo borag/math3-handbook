@@ -111,7 +111,7 @@ $\gcd(a, b) = 1$ ise $a$ ve $b$ tam sayılarına **aralarında asal** (coprime, 
 Yani 15 ve 28 aralarında asaldır, 12 ve 18 değildir. Ardışık iki tam sayı aralarında asaldır (@ex:div-consecutive), ardışık Fibonacci sayıları da öyledir (@exr:div-fibonacci-coprime). @thm:bezout ve @prop:div-linear-solvable gereğince $a$ ile $b$, ancak ve ancak $ax + by = 1$ denkleminin bir tam sayı çözümü varsa aralarında asaldır. @fig:visible-points içindeki resim bunu gösterir: koordinatları pozitif tam sayı olan bir $(x, y)$ noktası için, ancak ve ancak orijinden o noktaya giden doğru parçası üzerinde başka hiçbir tam sayı noktası yoksa $\gcd(x, y) = 1$ olur.
 
 ::: figure fig:visible-points {fig=f1-visible-points width=0.5}
-$1 \leq x, y \leq 12$ olan $(x, y)$ tam sayı noktaları. Dolu noktalar için $\gcd(x, y) = 1$, içi boş olanlar için değildir. $(6, 4)$ noktasından geçen ışın önce $(3, 2)$ noktasından geçer. Orijinden bakıldığında $(3, 2)$, $(6, 4)$, $(9, 6)$ ve $(12, 8)$ noktalarını gizler.
+$1 \leq x, y \leq 12$ olan $(x, y)$ tam sayı noktaları. Dolu noktalar için $\gcd(x, y) = 1$, içi boş olanlar için değildir. $(6, 4)$ noktasından geçen ışın önce $(3, 2)$ noktasından geçer. Orijinden bakıldığında $(3, 2)$ noktası $(6, 4)$, $(9, 6)$ ve $(12, 8)$ noktalarını gizler.
 :::
 
 Sıradaki lemma, aralarında asal sayıların başlıca kullanımıdır. Bölüm 9'un asal çarpanlara ayırmanın tekliği için ihtiyaç duyduğu araçtır.
@@ -161,7 +161,7 @@ $a$ ve $b$ pozitif tam sayıları için $\gcd(a, b) \cdot \operatorname{lcm}(a, 
 ::: proof
 $d = \gcd(a, b)$ olsun ve $a = da'$, $b = db'$ yazın. $d = ax + by$ eşitliğinden $d = d(a'x + b'y)$ bulunur, yani $a'x + b'y = 1$ ve $a'$ ile $b'$ aralarında asaldır. $L = da'b'$ olsun. O zaman $L = ab' = a'b$, $a$ ile $b$'nin bir ortak katıdır.
 
-$m$ bir pozitif ortak kat olsun, $m = ak = da'k$. $b = db'$, $m = da'k$'yı böldüğünden $d$'yi sadeleştirince $b' \mid a'k$ bulunur. $\gcd(b', a') = 1$ olduğundan @lem:div-coprime-divides gereğince $b' \mid k$ olur; $t \geq 1$ olmak üzere $k = b't$ yazalım. O zaman $m = da'b't = Lt \geq L$. Demek ki $L$ en küçük pozitif ortak kattır: $L = \operatorname{lcm}(a, b)$. Son olarak $d \cdot L = da' \cdot db' = ab$.
+$m$ bir pozitif ortak kat olsun, $m = ak = da'k$. $b = db'$, $m = da'k$'yi böldüğünden $d$'yi sadeleştirince $b' \mid a'k$ bulunur. $\gcd(b', a') = 1$ olduğundan @lem:div-coprime-divides gereğince $b' \mid k$ olur; $t \geq 1$ olmak üzere $k = b't$ yazalım. O zaman $m = da'b't = Lt \geq L$. Demek ki $L$ en küçük pozitif ortak kattır: $L = \operatorname{lcm}(a, b)$. Son olarak $d \cdot L = da' \cdot db' = ab$.
 :::
 
 $a = 252$ ve $b = 198$ için bu, $\operatorname{lcm}(252, 198) = 252 \cdot 198 / 18 = 14 \cdot 198 = 2772$ verir. Bir en küçük ortak katı hesaplamak için en büyük ortak böleni Öklid algoritmasıyla hesaplayın ve bölün. Bunun için katlardan oluşan bir listeye gerek yoktur.

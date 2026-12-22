@@ -15,7 +15,7 @@ $$ R = \{x \mid x \notin x\} . $$
 $R$, $R$'nin elemanı mıdır? $R \in R$ ise $R$, $R$'nin elemanlarının özelliğine sahiptir, yani $R \notin R$. $R \notin R$ ise $R$ bu özelliğe sahiptir, yani $R \in R$. İki cevap da kendi değillemesine götürür.
 
 ::: theorem thm:russell (Russell paradoksu)
-Her $x$ kümesi için “$x \in R$ ancak ve ancak $x \notin x$” koşulunu sağlayan bir $R$ kümesi yoktur.
+Şu koşulu sağlayan bir $R$ kümesi yoktur: her $x$ kümesi için $x \in R$ ancak ve ancak $x \notin x$.
 :::
 
 ::: proof
@@ -37,7 +37,7 @@ Aynı mantığa sahip bir hikâye var. Bir köyde tek bir berber var ve berber, 
 Bir üyelik tablosu: $s_i$ satırı ile $s_j$ sütunundaki eleman, $s_i \in s_j$ ise 1'dir. Köşegen (işaretli) hangi kümelerin kendi elemanı olduğunu kaydeder. $R$ sütunu, 0 ile 1'in değiştirildiği köşegendir, bu yüzden $s_j$ satırında her $s_j$ sütunundan farklıdır.
 :::
 
-Aynı köşegen fikri Bölüm 10'da yeniden karşımıza çıkar. Orada Cantor teoremi, bir $A$ kümesinden $\mathcal{P}(A)$ üzerine hiçbir fonksiyonun olmadığını gösterir ve ispat bir köşegeni aynı biçimde çevirir.
+Aynı köşegen fikri Bölüm 10'da yeniden karşımıza çıkar. Orada Cantor teoremi, bir $A$ kümesinden $\mathcal{P}(A)$ kümesine örten hiçbir fonksiyonun olmadığını gösterir ve ispat bir köşegeni aynı biçimde çevirir.
 
 ## Matematik paradoksu nasıl önler
 

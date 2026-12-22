@@ -114,7 +114,7 @@ $p$ bir asal sayı olsun. $p \mid a_1 a_2 \cdots a_k$ ise bir $i$ için $p \mid 
 :::
 
 ::: proof
-$k$ üzerinden tümevarımla. $k = 1$ için ispatlanacak bir şey yoktur. $k \geq 1$ olsun ve $p \mid (a_1 \cdots a_k) a_{k+1}$ olduğunu varsayalım. @thm:euclid-lemma gereğince $p \mid a_1 \cdots a_k$ veya $p \mid a_{k+1}$ olur. İlk durumda tümevarım hipotezi, $p \mid a_i$ olan bir $i \leq k$ verir. Sonucun ikinci kısmı için $q_i$ asal olmak üzere $p \mid q_i$ ve $p \geq 2$ olduğundan $p = q_i$ olur.
+$k$ üzerinden tümevarımla. $k = 1$ için ispatlanacak bir şey yoktur. $k \geq 1$ olsun ve $p \mid (a_1 \cdots a_k) a_{k+1}$ olduğunu varsayalım. @thm:euclid-lemma gereğince $p \mid a_1 \cdots a_k$ veya $p \mid a_{k+1}$ olur. İlk durumda tümevarım hipotezi, $p \mid a_i$ olan bir $i \leq k$ verir. Sonucun ikinci parçası için $q_i$ asal olmak üzere $p \mid q_i$ ve $p \geq 2$ olduğundan $p = q_i$ olur.
 :::
 
 ::: pitfall pit:pc-one-not-prime

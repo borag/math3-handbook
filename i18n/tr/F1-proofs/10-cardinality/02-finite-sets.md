@@ -128,7 +128,7 @@ Güvercin yuvası ilkesi, bir yuvanın iki güvercin aldığını söyler. Hangi
 :::
 
 ::: pitfall pit:card-finite-counting
-“Elemanları tek tek sayın” bir kümenin sonlu olduğunun ispatı değildir, çünkü sayma durmalıdır. Bir küme, bir $\{1, \dots, n\}$ kümesiyle birebir örten bir fonksiyon varsa sonludur. Örneğin asal sayılar kümesinin ilk milyon elemanını sayabilirsiniz, ama @thm:infinitely-many-primes gereğince böyle bir fonksiyon yoktur.
+“Elemanları tek tek sayın” bir kümenin sonlu olduğunun ispatı değildir, çünkü sayma durmalıdır. Bir küme, bir $\{1, \dots, n\}$ kümesiyle arasında birebir örten bir fonksiyon varsa sonludur. Örneğin asal sayılar kümesinin ilk milyon elemanını sayabilirsiniz, ama @thm:infinitely-many-primes gereğince böyle bir fonksiyon yoktur.
 :::
 
 ::: check chk:card-finite

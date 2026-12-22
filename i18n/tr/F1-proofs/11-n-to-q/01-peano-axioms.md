@@ -23,7 +23,7 @@ $z$'ye sistemin başlangıcı, $s$'ye ardıl fonksiyonu denir. 3. özellik tüme
 0 başlangıcı ve $n \mapsto n + 1$ fonksiyonuyla $\mathbb{N}$ kümesi bir Peano sistemidir: üç özellik, @def:natural-numbers içindeki 3., 2. ve 4. özelliklerdir. Başka adlı başka kümeler de Peano sistemidir. 0 başlangıçlı ve $n \mapsto n + 2$ adımlı çift sayılar $\{0, 2, 4, \dots\}$ bir sistem oluşturur. 1 başlangıçlı ve $n \mapsto n + 1$ adımlı $\{1, 2, 3, \dots\}$ sayıları da öyledir. Her durumda resim, @fig:peano-chain içindeki (a) satırının zinciridir: ilk bir nokta, sonraki noktaya giden bir ok ve sonsuza dek böyle devam eden noktalar.
 
 ::: figure fig:peano-chain {fig=f1-peano-chain width=1.0}
-Bir Peano sistemi ve her biri bir aksiyomu bozan üç sistem. (a) $0 \to 1 \to 2 \to \cdots$ zinciri. (b) Adım 3'ü 1'e geri gönderir, bu yüzden $s$ birebir değildir. (c) Adım 2'yi 0'a geri gönderir, bu yüzden başlangıç bir ardıldır. (d) İlk zincirin yanında yarılardan oluşan ikinci bir zincir durur. 0'dan başlayan hiçbir adım zinciri ona ulaşmaz, bu yüzden tümevarım aksiyomu bozulur.
+Bir Peano sistemi ve her biri bir aksiyomu bozan üç sistem. (a) $0 \to 1 \to 2 \to \cdots$ zinciri. (b) Adım 3'ü 1'e geri gönderir, bu yüzden $s$ birebir değildir. (c) Adım 2'yi 0'a geri gönderir, bu yüzden başlangıç bir ardıldır. (d) İlk zincirin yanında yarımlardan oluşan ikinci bir zincir durur. 0'dan başlayan hiçbir adım zinciri ona ulaşmaz, bu yüzden tümevarım aksiyomu bozulur.
 :::
 
 Üç aksiyomun her biri gereklidir. @fig:peano-chain içindeki (b), (c) ve (d) satırlarının her biri bir aksiyomu bozar ve diğer ikisini korur.
@@ -31,7 +31,7 @@ Bir Peano sistemi ve her biri bir aksiyomu bozan üç sistem. (a) $0 \to 1 \to 2
 ::: example ex:nq-not-peano (Peano sistemi olmayan üç sistem)
 1. $P = \{0, 1, 2, 3\}$ olsun, $z = 0$ ve $s(0) = 1$, $s(1) = 2$, $s(2) = 3$, $s(3) = 1$ olsun. Başlangıç 0, $s$'nin bir değeri değildir. Tümevarım aksiyomu geçerlidir: 0'ı içeren ve $s$ altında kapalı olan bir küme 1, 2 ve 3'ü de içerir. Ama $s(0) = s(3)$ olduğu için $s$ birebir değildir.
 2. $P = \{0, 1, 2\}$ olsun, $z = 0$ ve $s(0) = 1$, $s(1) = 2$, $s(2) = 0$ olsun. Burada $s$ birebir örtendir ve tümevarım aksiyomu geçerlidir, ama $0 = s(2)$'dir.
-3. $T$, @sec:natural-numbers içindeki küme olsun: $0, 1, 2, \dots$ sayıları ve $\frac12, \frac32, \frac52, \dots$ yarıları, $z = 0$ ve $s(x) = x + 1$ ile. O zaman $s$ birebirdir ve 0, $s$'nin bir değeri değildir. $\mathbb{N} \subseteq T$ kümesi 0'ı içerir ve $s$ altında kapalıdır, ama $\mathbb{N} \neq T$ olduğu için tümevarım aksiyomu bozulur.
+3. $T$, @sec:natural-numbers içindeki küme olsun: $0, 1, 2, \dots$ sayıları ve $\frac12, \frac32, \frac52, \dots$ yarımları, $z = 0$ ve $s(x) = x + 1$ ile. O zaman $s$ birebirdir ve 0, $s$'nin bir değeri değildir. $\mathbb{N} \subseteq T$ kümesi 0'ı içerir ve $s$ altında kapalıdır, ama $\mathbb{N} \neq T$ olduğu için tümevarım aksiyomu bozulur.
 :::
 
 Bir Peano sistemi var mıdır? Bunu üç aksiyomdan ispatlayamayız, çünkü aksiyomlar bir sistemi tarif eder, onu kurmaz. Bu kitapta Bölüm 7'deki doğal sayıları verilmiş kabul ederiz, yani bir Peano sistemi vardır. Küme teorisi, sonsuzluk aksiyomundan bir sistem kurar: başlangıç boş kümedir ve adım $s(n) = n \cup \{n\}$'dir. Bölümün notları bunu daha ayrıntılı anlatır.
@@ -85,7 +85,7 @@ $f'$ ikinci bir çözüm ise $f'(0) = f(0)$ olur ve $f'(k) = f(k)$ eşitliği $f
 Şimdilik her zamanki sayıları kullanarak $X = \mathbb{N}$, $a = 1$ ve $g(x) = 2x$ alın. Özyineleme teoremi, $f(0) = 1$ ve $f(s(n)) = 2 f(n)$ koşullarını sağlayan tek bir $f$ fonksiyonu verir. Değerleri $1, 2, 4, 8, \dots$ olur, yani $f(n) = 2^n$. Sonraki kısım toplamayı aynı yolla, $X = \mathbb{N}$ ve $g = s$ ile tanımlar ve bundan sonra aritmetik aksiyomlardan gelir.
 :::
 
-Teorem, “sonraki değer, son değerden” biçimindeki kuralları kapsar. Bazı özyinelemeler, $(n + 1)! = (n + 1) \cdot n!$ gibi, $n$ yerini de kullanır. Bazıları ise Fibonacci sayılarında olduğu gibi iki önceki değeri kullanır. Bunlar teoremden, daha büyük bir $X$ kümesiyle çıkar: faktöriyel için $X = \mathbb{N} \times \mathbb{N}$ alın ve $(n, n!)$ ikililerini birlikte hesaplayın. @exr:nq-recursion-parameter ayrıntıları ister. Böylece Bölüm 7'deki her özyinelemeli tanım tek bir dizi tanımlar.
+Teorem, “sonraki değer, son değerden” biçimindeki kuralları kapsar. Bazı özyinelemeler, $(n + 1)! = (n + 1) \cdot n!$ gibi, $n$ konumunu da kullanır. Bazıları ise Fibonacci sayılarında olduğu gibi iki önceki değeri kullanır. Bunlar teoremden, daha büyük bir $X$ kümesiyle çıkar: faktöriyel için $X = \mathbb{N} \times \mathbb{N}$ alın ve $(n, n!)$ ikililerini birlikte hesaplayın. @exr:nq-recursion-parameter ayrıntıları ister. Böylece Bölüm 7'deki her özyinelemeli tanım tek bir dizi tanımlar.
 
 ::: check chk:nq-peano
 1. 1 başlangıçlı ve $n \mapsto n + 1$ adımlı $\mathbb{N}$ bir Peano sistemi midir? Değilse hangi aksiyomlar bozulur?

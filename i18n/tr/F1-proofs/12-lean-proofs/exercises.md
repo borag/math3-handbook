@@ -81,7 +81,7 @@ example (a b c : ℤ) (h : a ∣ b) : a ∣ b * c := by
 :::
 
 ::: exercise exr:lp-lean-decide-omega {level=2 lean=true}
-Her önerme için `decide`, `omega` veya hiçbirinin onu ispatlayıp ispatlamadığına karar verin, sonra cevabınızı Lean'de test edin.
+Her önermeyi `decide` taktiğinin mi, `omega` taktiğinin mi ispatladığına, yoksa ikisinin de mi ispatlamadığına karar verin, sonra cevabınızı Lean'de test edin.
 
 1. `∀ n < 10, n ^ 2 % 3 ≠ 2`
 2. `∀ n : ℕ, n % 6 = 5 → n % 3 = 2`

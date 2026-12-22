@@ -114,7 +114,7 @@ $h \colon A \to B$ birebir örten bir fonksiyon olsun.
 ::: exercise exr:card-irrationals-uncountable {level=2}
 1. İrrasyonel sayıların $\mathbb{R} \setminus \mathbb{Q}$ kümesinin sayılamaz olduğunu ispatlayın. (Sayılabilir olsaydı, @prop:card-union-two $\mathbb{R}$ için ne derdi?)
 2. $a < b$ olmak üzere her $(a, b)$ aralığının sayılamaz çoklukta irrasyonel sayı içerdiğini ispatlayın.
-3. Bir gerçek sayı, sıfırdan farklı bir tam sayı katsayılı polinomun kökü ise cebirseldir, değilse aşkındır. @exr:card-algebraic-countable sonucunu kabul edin. Aşkın sayıların var olduğunu ispatlayın.
+3. Bir gerçek sayı, tam sayı katsayılı ve sıfırdan farklı bir polinomun kökü ise cebirseldir, değilse aşkındır. @exr:card-algebraic-countable sonucunu kabul edin. Aşkın sayıların var olduğunu ispatlayın.
 :::
 
 ::: exercise exr:card-no-universal-set {level=2}
@@ -188,7 +188,7 @@ Mathlib'de `Odd n`, `∃ k, n = 2 * k + 1` demektir. `(oddEquiv 4).1` ve `oddEqu
 :::
 
 ::: exercise exr:card-algebraic-countable {level=4 source=cantor1874}
-Bir gerçek sayı, sıfırdan farklı bir tam sayı katsayılı polinomun kökü ise cebirseldir. 1874'te Cantor cebirsel sayıların sayılabilir bir küme oluşturduğunu ispatladı ve böylece aşkın sayıların var olduğuna dair yeni bir ispat buldu [@cantor1874].
+Bir gerçek sayı, tam sayı katsayılı ve sıfırdan farklı bir polinomun kökü ise cebirseldir. 1874'te Cantor cebirsel sayıların sayılabilir bir küme oluşturduğunu ispatladı ve böylece aşkın sayıların var olduğuna dair yeni bir ispat buldu [@cantor1874].
 
 1. $k \geq 1$ dereceli bir polinomun en çok $k$ gerçek kökü olduğunu ispatlayın. (Çarpan teoremini kullanın: $p(r) = 0$ ise $k - 1$ dereceli bir $q$ polinomu için $p(x) = (x - r) q(x)$ olur.)
 2. Cebirsel sayılar kümesinin sayılabilir olduğunu ispatlamak için @ex:card-polynomials ve @prop:card-countable-union sonuçlarını kullanın.
@@ -200,7 +200,7 @@ Bir gerçek sayı, sıfırdan farklı bir tam sayı katsayılı polinomun kökü
 1877'de Cantor bir karenin, bir kenarından daha fazla noktası olmadığını buldu ve Dedekind'e “Görüyorum ama inanmıyorum” diye yazdı. İspatı 1878'de yayımladı [@cantor1878]. $Q = (0, 1) \times (0, 1)$ olsun.
 
 1. $(0, 1)$'den $Q$'ya birebir bir fonksiyon verin.
-2. Her $x \in (0, 1)$ sayısını, yalnızca 9'larla bitmeyen bir $0.x_1 x_2 x_3 \dots$ ondalık gösterimiyle yazın. $g(x, y) = 0.x_1 y_1 x_2 y_2 x_3 y_3 \dots$ olsun; burada $x$ ve $y$'nin basamakları dönüşümlü gelir. $g$'nin $Q$'dan $(0, 1)$'e birebir bir fonksiyon olduğunu ispatlayın.
+2. Her $x \in (0, 1)$ sayısını, bir yerden sonra hep 9 ile sürmeyen bir $0.x_1 x_2 x_3 \dots$ ondalık gösterimiyle yazın. $g(x, y) = 0.x_1 y_1 x_2 y_2 x_3 y_3 \dots$ olsun; burada $x$ ve $y$'nin basamakları dönüşümlü gelir. $g$'nin $Q$'dan $(0, 1)$'e birebir bir fonksiyon olduğunu ispatlayın.
 3. $g$'nin örten olmadığını ispatlayın. ($0.191919\dots$ sayısına bakın.)
 4. $Q \approx (0, 1)$ ve sonra $\mathbb{R} \times \mathbb{R} \approx \mathbb{R}$ sonucuna varın.
 :::
@@ -208,6 +208,6 @@ Bir gerçek sayı, sıfırdan farklı bir tam sayı katsayılı polinomun kökü
 ## Konuşalım
 
 - Hilbert'in oteli doludur ve yine de yeni bir misafiri kabul eder. Sonlu kümelerin hangi özelliğinin burada geçerli olmadığını bir arkadaşınıza açıklayın ve @sec:finite-sets içinde sonlu kümelerin farklı davrandığı yeri bulun.
-- Galileo 1638'de kare sayıların bütün sayılarla eşlenebildiğini gördü ve “az”, “eşit” ve “çok” sözcüklerinin sonsuz kümelere uygulanmadığı sonucuna vardı. Cantor sözcükleri korudu ve onlara yeni bir anlam verdi. Kimin haklı olduğunu bir arkadaşınızla tartışın ve “aynı büyüklükte” için iyi bir tanımın ne yapması gerektiğini konuşun.
+- Galileo 1638'de kare sayıların bütün sayılarla eşlenebildiğini gördü ve “daha az”, “eşit” ve “daha çok” sözcüklerinin sonsuz kümelere uygulanmadığı sonucuna vardı. Cantor sözcükleri korudu ve onlara yeni bir anlam verdi. Kimin haklı olduğunu bir arkadaşınızla tartışın ve “aynı büyüklükte” için iyi bir tanımın ne yapması gerektiğini konuşun.
 - Gerçek sayıların çoğunun sonlu bir tanımı yoktur (@sec:diagonal-argument). Böyle sayılar $\sqrt 2$ veya $\pi$ ile aynı anlamda var mıdır? Bir ispatta “var olmak”ın ne demek olduğunu konuşun.
 - Süreklilik hipotezi olağan aksiyomlardan ne ispatlanabilir ne de çürütülebilir. Doğru mudur, yanlış mıdır, yoksa soru boş mudur? Her görüş için argüman toplayın.

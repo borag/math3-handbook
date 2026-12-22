@@ -57,7 +57,7 @@ $S \mapsto \chi_S$ fonksiyonu, $\mathcal{P}(\mathbb{N})$'den $\{0, 1\}^{\mathbb{
 Ters fonksiyon, bir $x$ dizisini $\{n \in \mathbb{N} \mid x_n = 1\}$ kümesine gönderir. $\chi_S$'nin 1'lerinin yerlerinin kümesi $S$'dir ve $\{n \mid x_n = 1\}$ kümesinin göstergesi $x$'tir. Yani iki fonksiyon birbirinin tersidir ve $\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}}$ olur. $\mathcal{P}(\mathbb{N})$ sayılabilir olsaydı $\{0, 1\}^{\mathbb{N}}$ de sayılabilir olurdu. Bu, @thm:cantor-diagonal ile çelişir.
 :::
 
-Kümeler diliyle köşegen yöntemi şöyle okunur: $\mathbb{N}$'nin alt kümelerinden oluşan bir $S_0, S_1, S_2, \dots$ listesi için $D = \{k \in \mathbb{N} \mid k \notin S_k\}$ kümesi, her $S_k$'dan $k$ elemanında farklıdır. Sonraki kısım bu biçimi $\mathbb{N}$ yerine herhangi bir küme için kullanır.
+Kümeler diliyle köşegen yöntemi şöyle okunur: $\mathbb{N}$'nin alt kümelerinden oluşan bir $S_0, S_1, S_2, \dots$ listesi için $D = \{k \in \mathbb{N} \mid k \notin S_k\}$ kümesi, her $S_k$'den $k$ elemanında farklıdır. Sonraki kısım bu biçimi $\mathbb{N}$ yerine herhangi bir küme için kullanır.
 
 ## Gerçek sayılar
 

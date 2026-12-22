@@ -42,7 +42,7 @@ Yer değiştirme kuralı. $\neg$ işareti sağa doğru, her seferinde bir nicele
 Bir değilleme, ancak onu okuyabildiğinizde işe yarar. “Değil”i gidebildiği kadar içeri itin, sonra sonucu sade sözcüklerle söyleyin.
 
 ::: example ex:quant-negate-words (Sayılar hakkındaki önermelerin değillemeleri)
-1. “Her asal sayı tektir.” Simgelerle: $\forall n, \; n \text{ asal} \Rightarrow n \text{ tek}$. Değilleme $\exists n, \; \neg(n \text{ asal} \Rightarrow n \text{ tek})$ olur. @ex:stmt-negate-implication örneğine göre bir koşullu önermenin değillemesi “hipotez ve hükmün değillemesi”dir. Yani değilleme $\exists n, \; n \text{ asal} \wedge n \text{ çift}$ olur: “bazı asal sayılar çifttir”. Bu değilleme doğrudur ve 2 onun tanığıdır. Dolayısıyla ilk önerme yanlıştır.
+1. “Her asal sayı tektir.” Simgelerle: $\forall n, \; n \text{ asal} \Rightarrow n \text{ tek}$. Değilleme $\exists n, \; \neg(n \text{ asal} \Rightarrow n \text{ tek})$ olur. @ex:stmt-negate-implication örneğine göre bir koşullu önermenin değillemesi “hipotez doğru, ama hüküm yanlış” önermesidir. Yani değilleme $\exists n, \; n \text{ asal} \wedge n \text{ çift}$ olur: “en az bir asal sayı çifttir”. Bu değilleme doğrudur ve 2 onun tanığıdır. Dolayısıyla ilk önerme yanlıştır.
 2. “En büyük bir doğal sayı vardır.” Simgelerle: $\exists m \in \mathbb{N}, \; \forall n \in \mathbb{N}, \; n \le m$. Değilleme $\forall m \in \mathbb{N}, \; \exists n \in \mathbb{N}, \; n > m$ olur: “her doğal sayı için ondan büyük bir doğal sayı vardır”. Değilleme doğrudur: her $m$ için $m + 1$ sayısı daha büyüktür.
 3. “$x > 0$ olan her gerçek sayının $\mathbb{Q}$ içinde bir karekökü vardır.” Değilleme şudur: “$\mathbb{Q}$ içinde karekökü olmayan, $x > 0$ olan bir gerçek sayı vardır”. Bölüm 3, $x = 2$ sayısının böyle bir sayı olduğunu ispatlar.
 :::
@@ -58,7 +58,7 @@ $\forall x > 0, \; P(x)$ gibi bir koşul olduğunda, yer değiştirme kuralı ni
 :::
 
 ::: pitfall pit:quant-not-all (Hepsi değil, hiçbiri demek değildir)
-“Cevapların hepsi doğru değil”, “cevapların hepsi doğru” önermesinin değillemesidir. En az bir cevabın yanlış olduğu anlamına gelir. Cevapların hepsinin yanlış olduğu anlamına gelmez. Günlük dil bunu bulandırır: “her parlayan altın değildir” sözü “parlayanların hiçbiri altın değildir” demek değildir, “parlayanların hepsi altın değildir” demektir. Matematikte “değil”i ait olduğu yere, niceleyicinin önüne ya da arkasına yazın.
+“Cevapların hepsi doğru değil”, “cevapların hepsi doğru” önermesinin değillemesidir. En az bir cevabın yanlış olduğu anlamına gelir. Cevapların hepsinin yanlış olduğu anlamına gelmez. Günlük dil bunu bulandırır: “her parlayan altın değildir” sözü “parlayanların hiçbiri altın değildir” demek değildir, “parlayanların en az biri altın değildir” demektir. Matematikte “değil”i ait olduğu yere, niceleyicinin önüne ya da arkasına yazın.
 :::
 
 ::: check chk:quant-negation

@@ -49,7 +49,7 @@ theorem two_mul_sumTo (n : ℕ) : 2 * sumTo n = n * (n + 1) := by
 
 `induction n` taktiği, hedefe @thm:induction teoremini uygular. İki hedef bırakır, `ℕ` tanımının her satırı için bir tane.
 
-- `zero` hedefi başlangıç adımıdır: `2 * sumTo 0 = 0 * (0 + 1)`. İki taraf da 0 olarak hesaplanır ve `rfl` (“yansıma”nın kısaltması) iki tarafı hesaplayarak eşit olduklarını kontrol eder.
+- `zero` hedefi başlangıç adımıdır: `2 * sumTo 0 = 0 * (0 + 1)`. İki taraf da 0 olarak hesaplanır ve `rfl` (yansıma anlamına gelen İngilizce “reflexivity” sözcüğünün kısaltması) iki tarafı hesaplayarak eşit olduklarını kontrol eder.
 - `succ k ih` hedefi tümevarım adımıdır. Lean ona bir `k` sayısı ve `ih : 2 * sumTo k = k * (k + 1)` tümevarım hipotezini verir. Hedef `2 * sumTo (k + 1) = (k + 1) * (k + 1 + 1)` olur.
 
 `succ` sözcüğünden sonraki `k` ve `ih` adları bizim seçimimizdir. @sec:induction-proofs kısmındaki şablonda “$k \in \mathbb{N}$ olsun ve $P(k)$'yi varsayalım.” sözünün yerini tutarlar.
@@ -86,9 +86,9 @@ theorem odd_sum (n : ℕ) :
     ring
 ```
 
-Burada toplam $1 + 3 + \dots + (2n - 1)$ biçiminde $n$ terimlidir, bu yüzden ifade bir kaydırma gerektirmez. Tümevarım adımında iki yeniden yazımdan sonra hedef $k^2 + (2k + 1) = (k + 1)^2$ olur ve `ring` onu ispatlar.
+Burada toplam $1 + 3 + \dots + (2n - 1)$ biçiminde $n$ terimlidir, bu yüzden ifadede indisi bir kaydırmak gerekmez. Tümevarım adımında iki yeniden yazımdan sonra hedef $k^2 + (2k + 1) = (k + 1)^2$ olur ve `ring` onu ispatlar.
 
-Mathlib, bu bölümün sonuçlarının çoğunu kendi adlarıyla içerir. Gauss toplamı, $(\sum_{i < n} i) \cdot 2 = n(n - 1)$ biçiminde `Finset.sum_range_id_mul_two` adını taşır. Geometrik toplam @prop:finite-geometric-sum, `geom_sum_eq` adını taşır. Binom teoremi `add_pow` adını taşır. Faktöriyel, Fibonacci sayıları ve binom katsayıları için adlar sırasıyla `Nat.factorial`, `Nat.fib` ve `Nat.choose`'tur. Mathlib `Nat.choose` fonksiyonunu, @def:binomial-coefficient gibi, Pascal kuralıyla tanımlar ve Pascal kuralı `Nat.choose_succ_succ` lemmasıdır. @cor:ind-start-at-m sonucundaki gibi bir $m$ başlangıcından tümevarım `Nat.le_induction`, güçlü tümevarım ise `Nat.strong_induction_on` adını taşır. Bir doğal sayının sahip olduğu bir özellik için @thm:well-ordering teoremindeki en küçük eleman `Nat.find` fonksiyonudur.
+Mathlib, bu bölümün sonuçlarından birçoğunu kendi adlarıyla içerir. Gauss toplamı, $(\sum_{i < n} i) \cdot 2 = n(n - 1)$ biçiminde `Finset.sum_range_id_mul_two` adını taşır. Geometrik toplam @prop:finite-geometric-sum, `geom_sum_eq` adını taşır. Binom teoremi `add_pow` adını taşır. Faktöriyel, Fibonacci sayıları ve binom katsayıları için adlar sırasıyla `Nat.factorial`, `Nat.fib` ve `Nat.choose`'tur. Mathlib `Nat.choose` fonksiyonunu, @def:binomial-coefficient gibi, Pascal kuralıyla tanımlar ve Pascal kuralı `Nat.choose_succ_succ` lemmasıdır. @cor:ind-start-at-m sonucundaki gibi bir $m$ başlangıcından tümevarım `Nat.le_induction`, güçlü tümevarım ise `Nat.strong_induction_on` adını taşır. En az bir doğal sayının sahip olduğu bir özellik için @thm:well-ordering teoremindeki en küçük eleman `Nat.find` fonksiyonudur.
 
 ::: check chk:ind-lean
 1. `induction n` taktiği, `P n` ifadesi için hangi iki hedefi bırakır?

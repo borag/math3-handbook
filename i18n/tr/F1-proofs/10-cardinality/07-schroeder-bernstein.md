@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$[0, 1]$ aralığı $(0, 1)$ aralığına eşgüçlü müdür? Kapalı aralığın iki noktası fazladır ve birebir örten bir fonksiyon bulmak kolay değildir (@exr:card-closed-open-interval bunu ister). Ama iki yönde birebir fonksiyonlar bulmak kolaydır: $(0, 1) \to [0, 1]$ içerme fonksiyonu ve $[0, 1]$ aralığından $[\frac14, \frac34] \subseteq (0, 1)$ aralığına giden $x \mapsto \frac{x}{2} + \frac14$ fonksiyonu. Sonlu kümelerde iki yönde birebir fonksiyon olması, eleman sayılarının eşit olması demektir. Bu kısmın teoremi, aynısının bütün kümeler için geçerli olduğunu söyler.
+$[0, 1]$ aralığı $(0, 1)$ aralığıyla eşgüçlü müdür? Kapalı aralığın iki noktası fazladır ve birebir örten bir fonksiyon bulmak kolay değildir (@exr:card-closed-open-interval bunu ister). Ama iki yönde birebir fonksiyonlar bulmak kolaydır: $(0, 1) \to [0, 1]$ içerme fonksiyonu ve $[0, 1]$ aralığından $[\frac14, \frac34] \subseteq (0, 1)$ aralığına giden $x \mapsto \frac{x}{2} + \frac14$ fonksiyonu. Sonlu kümelerde iki yönde birebir fonksiyon olması, eleman sayılarının eşit olması demektir. Bu kısmın teoremi, aynısının bütün kümeler için geçerli olduğunu söyler.
 
 ## Teorem
 
@@ -36,7 +36,7 @@ Birebir. $x, y \in A$ ve $h(x) = h(y)$ olsun. $x, y \in C$ ise $f(x) = f(y)$ olu
 ::: example ex:card-sb-shift (Bir kaydırma için ispat)
 $A = B = \mathbb{N}$ ve $f(n) = g(n) = n + 1$ olsun. İkisi de birebirdir ve teorem bir birebir örten fonksiyon verir, oysa birim fonksiyon zaten böyledir. İspat başka bir tane kurar. Burada $g(B) = \{1, 2, 3, \dots\}$ olduğundan $C_0 = \{0\}$ olur. Sonra $C_1 = g(f(\{0\})) = \{2\}$, $C_2 = \{4\}$ ve $C_n = \{2n\}$ olur. Yani $C$, çift sayıların kümesidir. $h$ fonksiyonu çift sayılarda $f$, tek sayılarda $g^{-1}$ gibidir:
 $$ h(x) = \begin{cases} x + 1 & \text{eğer } x \text{ çiftse}, \\ x - 1 & \text{eğer } x \text{ tekse}. \end{cases} $$
-Bu fonksiyon 0 ile 1'i, 2 ile 3'ü, 4 ile 5'i ve böyle devam ederek yer değiştirir. @fig:schroeder-bernstein-chains iki birebir fonksiyonu ve $h$ fonksiyonunu çiziyor.
+Bu fonksiyon 0 ile 1'in, 2 ile 3'ün, 4 ile 5'in yerini değiştirir ve böyle devam eder. @fig:schroeder-bernstein-chains iki birebir fonksiyonu ve $h$ fonksiyonunu çiziyor.
 :::
 
 ::: figure fig:schroeder-bernstein-chains {fig=f1-schroeder-bernstein-chains width=1.0}
@@ -48,7 +48,7 @@ $\mathbb{N}$ üzerinde $f(n) = g(n) = n + 1$ için ispat. (a) $f$'nin okları $A
 Teorem sayesinde iki kümenin aynı büyüklükte olduğunu ispatlamak için iki birebir fonksiyon yeter ve birebir fonksiyon bulmak çoğu zaman birebir örten fonksiyon bulmaktan kolaydır.
 
 ::: example ex:card-closed-open (Kapalı ve açık aralıklar)
-Girişteki iki birebir fonksiyon, $(0, 1) \to [0, 1]$ ve $[0, 1] \to (0, 1)$, @thm:schroeder-bernstein ile $[0, 1] \approx (0, 1)$ verir. @ex:card-interval-line ile $[0, 1] \approx \mathbb{R}$ olur. Aynı biçimde, birden çok noktası olan her aralık $\mathbb{R}$'ye eşgüçlüdür.
+Girişteki iki birebir fonksiyon, $(0, 1) \to [0, 1]$ ve $[0, 1] \to (0, 1)$, @thm:schroeder-bernstein ile $[0, 1] \approx (0, 1)$ verir. @ex:card-interval-line ile $[0, 1] \approx \mathbb{R}$ olur. Aynı biçimde, birden çok noktası olan her aralık $\mathbb{R}$ ile eşgüçlüdür.
 :::
 
 ::: example ex:card-reals-power-set (Doğru ve doğal sayıların alt kümeleri)

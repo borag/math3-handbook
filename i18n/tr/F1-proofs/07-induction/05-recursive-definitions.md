@@ -161,7 +161,7 @@ return a
 Döngü $n$ toplama yapar. 64 bitlik sözcüklerle $F_n$'yi $F_{93} = 12\,200\,160\,415\,121\,876\,738$'e kadar hesaplar; $F_{94}$ sığmaz.
 
 ::: pitfall pit:ind-bad-recursion
-Bir kural, yalnızca her değeri önceki değerlerden veriyorsa ve yeterli başlangıç değeri varsa özyinelemeyle bir dizi tanımlar. Tek başlangıç değeri $a_0 = 0$ olan $a_{k+2} = a_{k+1} + a_k$ kuralı bir diziyi belirlemez: sıfır dizisi de, $(F_n)$ de, $(2F_n)$ de kurala uyar. $a_n = a_{2n} - n$ kuralı $a_n$ değerini sonraki bir değerden verir. $a_2 = a_1 + 1$ ve $a_4 = a_2 + 2$ der ama hiçbir şey $a_1$, $a_3$ ya da $a_5$ değerini belirlemez, bu yüzden pek çok dizi kurala uyar. Özyinelemeli bir tanımı kullanmadan önce onu, her değer öncekilerden gelecek biçimde yazın ve kuralın gerektirdiği başlangıç değerlerini sayın.
+Bir kural, ancak her değeri önceki değerlerden veriyorsa ve yeterli başlangıç değeri varsa özyinelemeyle bir dizi tanımlar. Tek başlangıç değeri $a_0 = 0$ olan $a_{k+2} = a_{k+1} + a_k$ kuralı bir diziyi belirlemez: sıfır dizisi de, $(F_n)$ de, $(2F_n)$ de kurala uyar. $a_n = a_{2n} - n$ kuralı $a_n$ değerini sonraki bir değerden verir. $a_2 = a_1 + 1$ ve $a_4 = a_2 + 2$ der ama hiçbir şey $a_1$, $a_3$ ya da $a_5$ değerini belirlemez, bu yüzden pek çok dizi kurala uyar. Özyinelemeli bir tanımı kullanmadan önce onu, her değer öncekilerden gelecek biçimde yazın ve kuralın gerektirdiği başlangıç değerlerini sayın.
 :::
 
 ::: check chk:ind-recursion

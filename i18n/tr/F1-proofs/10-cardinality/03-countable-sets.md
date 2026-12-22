@@ -142,7 +142,7 @@ $P = \{1, 2, 3, \dots\}$ olsun. $q(a, b) = a / b$ ile verilen $q \colon \mathbb{
 
 İspat her rasyonel sayıyı birçok kez listeler, çünkü $\frac12 = \frac24 = \frac36$ ve tekrarları @prop:countable-iff-injection kaldırır. @fig:rationals-grid aynı işi pozitif rasyonel sayılar için elle yapar. $a/b$ kesrini $a$ sütununa ve $b$ satırına yazar, köşegenler boyunca yürür ve en sade biçimde olmayan her kesri atlar. Liste şöyle başlar:
 $$ 1, \ \tfrac12, \ 2, \ 3, \ \tfrac13, \ \tfrac14, \ \tfrac23, \ \tfrac32, \ 4, \ 5, \ \tfrac15, \ \dots $$
-$r_1, r_2, r_3, \dots$ bu liste ise $0, r_1, -r_1, r_2, -r_2, \dots$ listesi $\mathbb{Q}$'nin tamamını, her sayıyı bir kez olmak üzere listeler.
+$r_1, r_2, r_3, \dots$ bu liste ise $0, r_1, -r_1, r_2, -r_2, \dots$ listesi $\mathbb{Q}$'nun tamamını, her sayıyı bir kez olmak üzere listeler.
 
 ::: figure fig:rationals-grid {fig=f1-rationals-grid width=0.62}
 Üstte $a$, yanda $b$ olacak biçimde pozitif $a/b$ kesirleri. Yol $a + b = 2, 3, 4, \dots$ köşegenleri boyunca yürür ve en sade biçimdeki her kesri alır. $\frac22$ ve $\frac42$ gibi gri kesirler daha önceki kesirlerin tekrarlarıdır ve yol onları atlar.
