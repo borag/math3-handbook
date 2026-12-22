@@ -33,7 +33,7 @@ Geriye kalan terimler, bütün devirleri çift uzunlukta olan permütasyonlardan
 $M$ bir mükemmel eşleme olsun ve $\sigma_M$, $M$'nin her ayrıtının iki ucunun yerini değiştirsin. Bu permütasyonun uzunluğu 2 olan $n/2$ devri vardır, dolayısıyla $\operatorname{sgn}\sigma_M = (-1)^{n/2}$ ve terimi $(-1)^{n/2}\prod_{e \in M}(-x_e^2) = \prod_{e \in M} x_e^2$ olur. Yalnızca çift uzunlukta devirleri olan başka bir permütasyon bu tek terimliyi veriyorsa her değişkeni ikinci kuvvetten içerir. Uzunluğu en az 4 olan bir devir, birbirinden farklı ayrıtları birer kez kullanır. Bu yüzden permütasyonun yalnızca $M$'nin ayrıtları üzerinde uzunluğu 2 olan devirleri vardır. O, $\sigma_M$'dir ve katsayı 1'dir.
 :::
 
-@fig:gmx-tutte-matrix teoremi $K_4$ için gösteriyor. Orada $\det T$, bir polinomun karesidir. Bu, çift boyutlu her çarpık simetrik matris için geçerlidir: bu polinom Pfaffian'dır ve A2 onu alterne formlarla ele alır.
+@fig:gmx-tutte-matrix teoremi $K_4$ için gösteriyor. Orada $\det T$, bir polinomun karesidir. Bu, mertebesi çift sayı olan her çarpık simetrik matris için geçerlidir: bu polinom Pfaffian'dır ve A2 onu alterne formlarla ele alır.
 
 ::: figure fig:gmx-tutte-matrix {fig=d3-gmx-tutte-matrix width=0.85}
 Solda: $K_4$'ün Tutte matrisi. Sağda: $K_4$'ün üç mükemmel eşlemesi. Determinant $(x_{12}x_{34} - x_{13}x_{24} + x_{14}x_{23})^2$'dir ve her eşleme, parantez içindeki polinomun bir terimini verir.

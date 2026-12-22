@@ -47,7 +47,7 @@ $M$, elemanları pozitif olan $3 \times 3$ bir matris olsun. $\Delta = \{ x \in 
 ::: example ex:fgrp-vector-field (Dışarıyı gösteren bir vektör alanı)
 $v \colon D^2 \to \mathbb{R}^2$, her $x \in S^1$ için $x \cdot v(x) > 0$ olan bir dönüşüm olsun; yani $v$ sınırda dışarıyı göstersin. O zaman bir $x \in D^2$ için $v(x) = 0$ olur. Öyle olmadığını varsayın. O zaman $u = v / |v|$, $D^2$'yi $S^1$'e gönderir. Bu yüzden $S^1$'e kısıtlaması $D^2$'ye genişler ve @prop:htpy-nullhomotopic-extends gereğince sıfıra homotoptur. $x \in S^1$ ve $t \in I$ için $x \cdot ((1 - t) x + t u(x)) = (1 - t) + t \, x \cdot u(x) > 0$ olur, dolayısıyla $(1 - t) x + t u(x) \ne 0$ olur. Böylece
 $$ H(x, t) = \frac{(1 - t) x + t u(x)}{|(1 - t) x + t u(x)|} $$
-$S^1$ üzerinde birim dönüşümden $u$'ya bir homotopidir. Demek ki $S^1$'in birim dönüşümü sıfıra homotoptur, oysa @thm:fgrp-circle bunu dışlar. $v$ içeriyi gösterdiğinde de, $-v$'ye uygulanarak, aynısı geçerlidir. Bölüm 8, kürelerin dönüşümlerinin derecesiyle, çift boyutlu bir küre üzerinde sıfırdan farklı teğet vektörlerden oluşan bir alan olmadığını ispatlar.
+$S^1$ üzerinde birim dönüşümden $u$'ya bir homotopidir. Demek ki $S^1$'in birim dönüşümü sıfıra homotoptur, oysa @thm:fgrp-circle bunu dışlar. $v$ içeriyi gösterdiğinde de, $-v$'ye uygulanarak, aynısı geçerlidir. Bölüm 8, kürelerin dönüşümlerinin derecesiyle, boyutu çift sayı olan bir küre üzerinde sıfırdan farklı teğet vektörlerden oluşan bir alan olmadığını ispatlar.
 :::
 
 ## Cebirin temel teoremi

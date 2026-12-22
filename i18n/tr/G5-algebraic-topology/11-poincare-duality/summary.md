@@ -24,4 +24,4 @@ reviewed_by: ""
 | $\varinjlim$ | değişmeli grupların bir yönlendirilmiş sisteminin direkt limiti | @sec:pdual-duality |
 | $H^k_c(M; R)$ | bir M manifoldunun kompakt destekli kohomolojisi H^k_c(M; R) | @sec:pdual-duality |
 | $D_M$ | yönlendirilmiş bir M manifoldunun H^k_c(M; R)'den H_(n-k)(M; R)'ye Poincaré dualite dönüşümü | @sec:pdual-duality |
-| $Q_M$ | çift boyutlu, kapalı ve yönlendirilmiş bir M manifoldunun kesişim formu | @sec:pdual-consequences |
+| $Q_M$ | boyutu çift sayı olan, kapalı ve yönlendirilmiş bir M manifoldunun kesişim formu | @sec:pdual-consequences |

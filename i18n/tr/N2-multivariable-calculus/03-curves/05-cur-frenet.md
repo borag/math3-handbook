@@ -49,9 +49,9 @@ Bunlar aranan üç katsayıdır.
 ::: lean thm:frenet-equations
 :::
 
-Matris biçiminde bu denklemler, çatının ters simetrik bir matrisle döndüğünü söyler:
+Matris biçiminde bu denklemler, çatının çarpık simetrik bir matrisle döndüğünü söyler:
 $$ \frac{d}{ds} \begin{pmatrix} \mathbf{T} \\ \mathbf{N} \\ \mathbf{B} \end{pmatrix} = \begin{pmatrix} 0 & \kappa & 0 \\ -\kappa & 0 & \tau \\ 0 & -\tau & 0 \end{pmatrix} \begin{pmatrix} \mathbf{T} \\ \mathbf{N} \\ \mathbf{B} \end{pmatrix} . $$
-Çatı ortonormal kaldığı için matris ters simetriktir. Eğrilik, $\mathbf{T}$'nin $\mathbf{N}$'ye doğru dönme hızıdır. Burulma ise $\mathbf{N}$'nin $\mathbf{B}$'ye doğru dönme hızıdır; bu, teğet çevresinde bir dönmedir.
+Çatı ortonormal kaldığı için matris çarpık simetriktir. Eğrilik, $\mathbf{T}$'nin $\mathbf{N}$'ye doğru dönme hızıdır. Burulma ise $\mathbf{N}$'nin $\mathbf{B}$'ye doğru dönme hızıdır; bu, teğet çevresinde bir dönmedir.
 
 ::: example ex:cur-helix-frenet (Bir helisin Frenet çatısı)
 @ex:cur-arc-length-examples örneğindeki, yay uzunluğuyla parametrize edilmiş helisi alalım: $r > 0$ ve $w = \sqrt{r^2 + c^2}$ olmak üzere $\boldsymbol{\beta}(s) = (r\cos(s/w), \, r\sin(s/w), \, cs/w)$. $\theta = s/w$ yazalım. O zaman şunlar elde edilir:

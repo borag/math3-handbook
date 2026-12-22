@@ -54,7 +54,7 @@ $h = 1.2$, $0.6$ ve $0$ için $u = (1.4, 0, 0)$, $v = (0.4, 1.3, 0)$ ve $w = (0.
 :::
 
 ::: pitfall pit:wedge-antisymmetric (Karakteristik 2'de işaret değişimi alterne dönüşüm vermez)
-Madde 1'deki özelliği taşıyan $k$-doğrusal bir dönüşüme ters simetrik denir. $F$ içinde $1 + 1 \ne 0$ ise böyle bir dönüşüm alternedir, çünkü $f(v, v) = -f(v, v)$ eşitliği $2 f(v, v) = 0$ verir. $\mathbb{F}_2$ üzerinde $f(x, y) = x_1 y_1$ formu $-1 = 1$ olduğu için ters simetriktir, ama $f(e_1, e_1) = 1$ olur. @def:wedge-alternating bu yüzden işaret değişimini değil, eşit argümanlarda sıfır olmayı ister.
+Madde 1'deki özelliği taşıyan $k$-doğrusal bir dönüşüme çarpık simetrik denir. $F$ içinde $1 + 1 \ne 0$ ise böyle bir dönüşüm alternedir, çünkü $f(v, v) = -f(v, v)$ eşitliği $2 f(v, v) = 0$ verir. $\mathbb{F}_2$ üzerinde $f(x, y) = x_1 y_1$ formu $-1 = 1$ olduğu için çarpık simetriktir, ama $f(e_1, e_1) = 1$ olur. @def:wedge-alternating bu yüzden işaret değişimini değil, eşit argümanlarda sıfır olmayı ister.
 :::
 
 ## Alterne form olarak determinant

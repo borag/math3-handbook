@@ -51,7 +51,7 @@ $M$, kompakt olmayan bağlantılı bir $n$-manifold olsun. Her $R$ halkası içi
 :::
 
 ::: exercise exr:pdual-pairing-compute {level=2 compute=true}
-`examples/G5/duality` içindeki `DualComplex`, `FundamentalClass` ve `Pairing` fonksiyonlarını $7$ köşeli simit için ve ondan `ConnectedSum` ile kurulan, cinsi $2$ ve $3$ olan yüzeyler için kullanın. Her biri için dual kompleksin hücre sayılarını ve $H^1$ üzerindeki eşleşmenin matrisini determinantıyla birlikte yazdırın. Her matrisin, determinantı $\pm 1$ olan ters simetrik bir matris olduğunu ve $\mathbb{R}P^2$'nin $2$ modülündeki matrisinin $(1)$ olduğunu kontrol edin. İkinci toplamdan önce köşeleri, cinsi $2$ olan yüzeyin yine $\{ 0, 1, 3 \}$ üçgeni olacak biçimde yeniden numaralayın.
+`examples/G5/duality` içindeki `DualComplex`, `FundamentalClass` ve `Pairing` fonksiyonlarını $7$ köşeli simit için ve ondan `ConnectedSum` ile kurulan, cinsi $2$ ve $3$ olan yüzeyler için kullanın. Her biri için dual kompleksin hücre sayılarını ve $H^1$ üzerindeki eşleşmenin matrisini determinantıyla birlikte yazdırın. Her matrisin, determinantı $\pm 1$ olan çarpık simetrik bir matris olduğunu ve $\mathbb{R}P^2$'nin $2$ modülündeki matrisinin $(1)$ olduğunu kontrol edin. İkinci toplamdan önce köşeleri, cinsi $2$ olan yüzeyin yine $\{ 0, 1, 3 \}$ üçgeni olacak biçimde yeniden numaralayın.
 :::
 
 ::: exercise exr:pdual-top-homology-proof {level=3}

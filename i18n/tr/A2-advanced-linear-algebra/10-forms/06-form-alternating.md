@@ -43,7 +43,7 @@ $$ v' = v - B(v, f_1)e_1 + B(v, e_1)f_1 $$ {#eq:form-symplectic-step}
 vektörü $W$'dedir. Gerçekten de çarpık simetriklikten dolayı $B(e_1, v') = B(e_1, v) + B(v, e_1) = 0$ ve $B(f_1, v') = B(f_1, v) + B(v, f_1) = 0$ olur. Böylece $V = \operatorname{span}(e_1, f_1) + W$ olur. $B(e_1, ae_1 + bf_1) = b$ ve $B(f_1, ae_1 + bf_1) = -a$ olduğundan toplam direkttir. Tümevarımla, $B$'nin $W$'ye kısıtlaması için $W$'nin bir simplektik tabanı vardır; $e_1$ ve $f_1$ eklenince $V$ için bir simplektik taban elde edilir. Rank, sıfır satır ve sütunlu $J_m$ matrisinin rankıdır, yani $2m$'dir. Aynı ranktaki iki form uygun tabanlarda bu matrise sahiptir, dolayısıyla matrisleri kongrüenttir.
 :::
 
-Yani alterne bir formun tek bir değişmezi vardır: rankı. Cismin bir rolü yoktur. Özellikle dejenere olmayan alterne bir form yalnızca çift boyutlu bir uzayda vardır. $1 + 1 \neq 0$ olan bir cisim üzerinde bu, matrisler hakkında kısa bir sonuç verir: mertebesi tek sayı olan çarpık simetrik bir matris tekildir (@exr:form-odd-skew).
+Yani alterne bir formun tek bir değişmezi vardır: rankı. Cismin bir rolü yoktur. Özellikle dejenere olmayan alterne bir form yalnızca boyutu çift sayı olan bir uzayda vardır. $1 + 1 \neq 0$ olan bir cisim üzerinde bu, matrisler hakkında kısa bir sonuç verir: mertebesi tek sayı olan çarpık simetrik bir matris tekildir (@exr:form-odd-skew).
 
 İspat yine bir algoritmadır. Her adım, kalan vektörler arasında $B(u, w) \neq 0$ olan bir çift bulur ve diğer vektörleri @eq:form-symplectic-step ile $W$'ye taşır.
 

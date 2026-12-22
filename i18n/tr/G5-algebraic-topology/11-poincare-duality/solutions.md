@@ -106,7 +106,7 @@ Dualite gereğince $H^k_c(S^1 \times \mathbb{R}) \cong H_{2-k}(S^1)$'dir ve bu, 
 :::
 
 ::: solution exr:pdual-pairing-compute
-`examples/G5/duality` programı dual hücreleri simit için $14, 21, 7$, cinsi $2$ olan yüzey için $26, 39, 11$ ve cinsi $3$ olan yüzey için $38, 57, 15$ olarak, yani üçgenlerin, ayrıtların ve köşelerin sayıları olarak verir. Eşleşme matrislerinin boyutları $2$, $4$ ve $6$'dır, bu matrisler ters simetriktir ve determinantları $1$'dir. Simit için matris $\left( \begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix} \right)$'dır. $\mathbb{R}P^2$ için tam sayı katsayılı eşleşme başarısız olur, çünkü üçgenler yönlendirilemez, $2$ modülündeki eşleşme ise $(1)$'dir. `TestDualTorus`, `TestDualGenusTwoAndRP2` ve `TestPairing` testleri bu değerleri kontrol eder.
+`examples/G5/duality` programı dual hücreleri simit için $14, 21, 7$, cinsi $2$ olan yüzey için $26, 39, 11$ ve cinsi $3$ olan yüzey için $38, 57, 15$ olarak, yani üçgenlerin, ayrıtların ve köşelerin sayıları olarak verir. Eşleşme matrislerinin boyutları $2$, $4$ ve $6$'dır, bu matrisler çarpık simetriktir ve determinantları $1$'dir. Simit için matris $\left( \begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix} \right)$'dır. $\mathbb{R}P^2$ için tam sayı katsayılı eşleşme başarısız olur, çünkü üçgenler yönlendirilemez, $2$ modülündeki eşleşme ise $(1)$'dir. `TestDualTorus`, `TestDualGenusTwoAndRP2` ve `TestPairing` testleri bu değerleri kontrol eder.
 :::
 
 ::: solution exr:pdual-top-homology-proof

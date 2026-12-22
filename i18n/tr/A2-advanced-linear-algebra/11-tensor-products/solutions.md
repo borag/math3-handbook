@@ -131,7 +131,7 @@ $R \otimes R'$ matrisinin blokları $r_{ij} R'$'dir; bu bloklar blok köşegenin
 ::: solution exr:tp-sym-alt
 1. $\sigma^2$ birim dönüşüm olduğundan $\sigma(t + \sigma t) = t + \sigma t$ ve $\sigma(t - \sigma t) = -(t - \sigma t)$'dir. Bu yüzden $t = \frac12(t + \sigma t) + \frac12(t - \sigma t)$, $\mathrm{Sym}$'in bir elemanı ile $\mathrm{Alt}$'ın bir elemanının toplamıdır. $t$ ikisinde de bulunuyorsa $t = \sigma t = -t$'dir, yani $2t = 0$ ve $t = 0$'dır. İki küme de, $\sigma - \mathrm{id}$ ve $\sigma + \mathrm{id}$ dönüşümlerinin çekirdekleri olarak alt uzaylardır.
 2. $t = \sum t_{ij}\, e_i \otimes e_j$ için $\sigma t = \sum t_{ij}\, e_j \otimes e_i$'dir, bu yüzden ancak ve ancak her $i, j$ için $t_{ij} = t_{ji}$ ise $\sigma t = t$ olur. Böyle bir $t$, $\sum_{i < j} t_{ij}(e_i \otimes e_j + e_j \otimes e_i) + \sum_i \frac{t_{ii}}{2}(2\, e_i \otimes e_i)$ biçimindedir ve sayılan tensörler ayrık taban tensörü kümeleri kullandığı için bağımsızdır. Yani $\dim \mathrm{Sym} = n(n+1)/2$'dir. Aynı biçimde $\sigma t = -t$, $t_{ij} = -t_{ji}$ demektir, bu yüzden $t_{ii} = 0$ ve $t = \sum_{i < j} t_{ij}(e_i \otimes e_j - e_j \otimes e_i)$'dir ve $\dim \mathrm{Alt} = n(n-1)/2$'dir. Toplam, 1. maddenin gerektirdiği gibi $n^2$'dir.
-3. Simetrik matrisler ve ters simetrik matrisler ($C^{\mathsf T} = -C$).
+3. Simetrik matrisler ve çarpık simetrik matrisler ($C^{\mathsf T} = -C$).
 4. $\mathbb{F}_2$ üzerinde $-1 = 1$'dir, bu yüzden $\sigma(e_1 \otimes e_1) = e_1 \otimes e_1 = -e_1 \otimes e_1$'dir. 1. maddenin ispatı 2'ye böler ve $\mathbb{F}_2$ üzerinde bu mümkün değildir.
 :::
 

@@ -51,7 +51,7 @@ $X$ uzayının kendisinin büzülebilir olması gerekmez: $C S^1$ büzülebilird
 $X \times [-1, 1]$ uzayında $X \times \{ 1 \}$ bir noktaya, $X \times \{ -1 \}$ başka bir noktaya çökertilerek elde edilen $S X$ uzayına $X$'in süspansiyonu denir; bu, **uzayın süspansiyonu** (suspension of a space) kavramıdır. Bu, $X$ üzerindeki iki koninin alt yüzleri boyunca yapıştırılmasıdır (@fig:htpy-cone-suspension).
 
 ::: proposition prop:htpy-suspension-sphere (Kürelerin süspansiyonları)
-$n \ge 0$ için $S(S^n)$ süspansiyonu $S^{n+1}$'e homeomorfiktir.
+$n \ge 0$ için $S(S^n)$ süspansiyonu $S^{n+1}$'e homeomorftur.
 :::
 
 ::: proof
