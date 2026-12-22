@@ -10,10 +10,10 @@ Yaklaşık iki bin yıl önce, Çince bir problem kitabı olan *Matematik Sanat�
 
 $$ \begin{aligned} 3x + 2y + z &= 39 \\ 2x + 3y + z &= 34 \\ x + 2y + 3z &= 26 \end{aligned} $$
 
-Tahminle burada pek ilerlenmez; cevap doğal sayılardan oluşmaz. Bu bölüm, üç denklem için de üç bin denklem için de aynı biçimde çalışan yöntemi verir. Ayrıca yöntemin ne bulduğunu gösteren iki resim sunar. @fig:systems-opening, bölüm boyunca kullandığımız bir sistem için her iki resmi de çiziyor. Solda her denklem uzayda bir düzlemdir ve çözüm, üç düzlemin üzerinde olduğu tek noktadır. Sağda sistemin sütunları oklardır ve çözüm, sağ tarafa ulaşmak için her oktan kaç tane toplanacağını söyler.
+Tahminle burada pek ilerlenmez; cevap doğal sayılardan oluşmaz. Bu bölüm, üç denklem için de üç bin denklem için de aynı biçimde çalışan yöntemi verir. Ayrıca yöntemin ne bulduğunu gösteren iki resim sunar. @fig:systems-opening, bölüm boyunca kullandığımız bir sistem için her iki resmi de çiziyor. Solda her denklem uzayda bir düzlemdir ve çözüm, üç düzlemin de üzerinde bulunan tek noktadır. Sağda sistemin sütunları oklardır ve çözüm, sağ tarafa ulaşmak için her oktan kaç tane toplanacağını söyler.
 
 ::: figure fig:systems-opening {fig=a1-systems-opening width=1.0}
-$x + y + z = 6$, $2x + y - z = 1$, $x - y + 2z = 5$ sisteminin iki resmi. (a) Her denklem bir düzlemdir; üç düzlem tek bir $(1, 2, 3)$ noktasında kesişir ve her iki düzlem bu noktadan geçen gri bir doğruda kesişir. (b) Aynı $1, 2, 3$ sayıları sütunların ağırlıklarıdır: $\mathbf{a}_1 + 2\mathbf{a}_2 + 3\mathbf{a}_3$ sağ taraf $\mathbf{b}$'de biter.
+$x + y + z = 6$, $2x + y - z = 1$, $x - y + 2z = 5$ sisteminin iki resmi. (a) Her denklem bir düzlemdir; üç düzlem tek bir $(1, 2, 3)$ noktasında kesişir ve düzlemlerin herhangi ikisi bu noktadan geçen gri bir doğruda kesişir. (b) Aynı $1, 2, 3$ sayıları sütunların ağırlıklarıdır: $\mathbf{a}_1 + 2\mathbf{a}_2 + 3\mathbf{a}_3$ sağ taraf $\mathbf{b}$'de biter.
 :::
 
 Yöntem yok etmedir. Bunu izleyen her bölümde kullanacaksınız: vektörlerin bağımsız olup olmadığına karar vermek, bir matrisin tersini almak, özvektörleri bulmak, veriye bir doğru uydurmak için. Bu yüzden onu yavaş yavaş ele alıyor, doğru olduğunu ispatlıyor ve maliyetini sayıyoruz.

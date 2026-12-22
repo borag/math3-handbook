@@ -46,7 +46,7 @@ $(1, 0, 0)$, $(0, 1, 0)$ ve $(1, 1, 1)$ noktalarından geçen düzlemin normal d
 :::
 
 ::: exercise exr:span-a-plane {level=2}
-$h$ hangi sayı olduğunda $(1, 2, 0)$, $(0, 1, 1)$ ve $(2, h, 1)$ vektörleri orijinden geçen tek bir düzlemde bulunur? Bu $h$ için $(2, h, 1)$ vektörünü diğer iki vektörün doğrusal bileşimi olarak yazın.
+$h$ hangi sayı olduğunda $(1, 2, 0)$, $(0, 1, 1)$ ve $(2, h, 1)$ vektörleri orijinden geçen aynı düzlemde bulunur? Bu $h$ için $(2, h, 1)$ vektörünü diğer iki vektörün doğrusal bileşimi olarak yazın.
 :::
 
 ::: exercise exr:point-line-distance {level=2}
@@ -72,7 +72,7 @@ $\mathbf{u}$ ve $\mathbf{v}$ bir paralelkenarın kenarları olsun, yani köşege
 :::
 
 ::: exercise exr:lagrange-cs {level=3}
-@prop:cross-orthogonal içindeki 2. kısım olan Lagrange özdeşliğini kullanarak, $\mathbb{R}^3$ içindeki vektörler için @thm:cauchy-schwarz teoreminin eşitlik durumuyla birlikte ikinci bir ispatını verin.
+@prop:cross-orthogonal içindeki 2. madde olan Lagrange özdeşliğini kullanarak, $\mathbb{R}^3$ içindeki vektörler için @thm:cauchy-schwarz teoreminin eşitlik durumuyla birlikte ikinci bir ispatını verin.
 :::
 
 ::: exercise exr:double-cross {level=3}
@@ -80,7 +80,7 @@ $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbb{R}^3$ içinde vektörler olsu
 
 1. $\mathbf{u} \times (\mathbf{v} \times \mathbf{w}) = (\mathbf{u} \cdot \mathbf{w})\mathbf{v} - (\mathbf{u} \cdot \mathbf{v})\mathbf{w}$ olduğunu ispatlayın.
 2. Buradan $\mathbf{u} \times (\mathbf{v} \times \mathbf{w}) + \mathbf{v} \times (\mathbf{w} \times \mathbf{u}) + \mathbf{w} \times (\mathbf{u} \times \mathbf{v}) = \mathbf{0}$ olduğunu çıkarın.
-3. 1\. kısmı kullanarak @sec:cross-product kısmındaki birleşmeli olmama örneğini açıklayın.
+3. 1\. maddeyi kullanarak @sec:cross-product kısmındaki birleşmeli olmama örneğini açıklayın.
 :::
 
 ::: exercise exr:cube-diagonals {level=4 source=hefferon2020}

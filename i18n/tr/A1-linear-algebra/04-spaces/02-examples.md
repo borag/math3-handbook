@@ -10,7 +10,7 @@ Bir vektör uzayı için bir küme, bir toplama, bir skaler çarpma, bir sıfır
 
 ## Listeler ve tablolar
 
-$\mathbb{R}^n$ uzayı, @prop:vector-arithmetic gereği ilk örnektir. $m \times n$ matrislerin $\mathbb{R}^{m \times n}$ kümesi ikinci örnektir. Aynı boyutlu matrisler eleman eleman toplanır ve bir sayı her elemanı çarpar (@sec:matrices-as-maps). Sıfır, sıfır matristir ve $A = [a_{ij}]$ matrisinin negatifi $-A = [-a_{ij}]$ matrisidir. Sekiz kuralın her biri, $mn$ yerin her birinde gerçek sayıların bir kuralıdır. Aslında $m \times n$ bir matris, bir dikdörtgen içinde yazılmış $mn$ sayılık bir listedir ve işlemler şekle bakmaz. Bir vektör uzayı olarak $\mathbb{R}^{2 \times 3}$, elemanları iki satıra yerleştirilmiş $\mathbb{R}^6$'dır.
+$\mathbb{R}^n$ uzayı, @prop:vector-arithmetic gereğince ilk örnektir. $m \times n$ matrislerin $\mathbb{R}^{m \times n}$ kümesi ikinci örnektir. Aynı boyutlu matrisler eleman eleman toplanır ve bir sayı her elemanı çarpar (@sec:matrices-as-maps). Sıfır, sıfır matristir ve $A = [a_{ij}]$ matrisinin negatifi $-A = [-a_{ij}]$ matrisidir. Sekiz kuralın her biri, $mn$ yerin her birinde gerçek sayıların bir kuralıdır. Aslında $m \times n$ bir matris, bir dikdörtgen içinde yazılmış $mn$ sayılık bir listedir ve işlemler şekle bakmaz. Bir vektör uzayı olarak $\mathbb{R}^{2 \times 3}$, elemanları iki satıra yerleştirilmiş $\mathbb{R}^6$'dır.
 
 Matris çarpımının burada bir rolü yoktur. Bir vektör uzayında iki vektörün çarpımı yoktur ve matrisleri vektör olarak ele aldığımızda yalnızca toplamlarını ve katlarını kullanırız.
 
@@ -56,7 +56,7 @@ Benzer biçimde $\mathbb{R}^{m \times n}$, $1 \le i \le m$ ve $1 \le j \le n$ ol
 
 ## Diziler
 
-Gerçek sayıların $(a_0, a_1, a_2, \dots)$ dizisi, $\{0, 1, 2, \dots\}$ kümesi üzerinde bir fonksiyondur: $k$'yi $a_k$'ye gönderir. @prop:function-space gereği diziler bir vektör uzayı oluşturur. Diziler terim terim toplanır ve bir sayı her terimi çarpar, @fig:spaces-opening içindeki üçüncü panelde olduğu gibi. Bir dizi, sonsuz sayıda elemanı olan bir vektördür.
+Gerçek sayıların $(a_0, a_1, a_2, \dots)$ dizisi, $\{0, 1, 2, \dots\}$ kümesi üzerinde bir fonksiyondur: $k$'yi $a_k$'ye gönderir. @prop:function-space gereğince diziler bir vektör uzayı oluşturur. Diziler terim terim toplanır ve bir sayı her terimi çarpar, @fig:spaces-opening içindeki üçüncü panelde olduğu gibi. Bir dizi, sonsuz sayıda elemanı olan bir vektördür.
 
 ::: example ex:fibonacci-sum (Fibonacci kuralına uyan diziler)
 $(0, 1, 1, 2, 3, 5, 8, 13, \dots)$ Fibonacci dizisi ve $(2, 1, 3, 4, 7, 11, 18, 29, \dots)$ Lucas dizisi, her ikisi de şu kurala uyar:

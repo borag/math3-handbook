@@ -17,7 +17,7 @@ $T \colon \mathbb{R}^n \to \mathbb{R}^m$ doğrusal olsun ve $A$, sütunları $T\
 :::
 
 ::: proof
-Her $\mathbf{x}$ vektörü $x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n$ biçimindedir, bu yüzden @eq:linear-combination-map ile $T\mathbf{x} = x_1\,T\mathbf{e}_1 + \dots + x_n\,T\mathbf{e}_n$ olur. Bu, $A$'nın sütunlarının $x_j$ ağırlıklarıyla bir doğrusal bileşimidir ve $A\mathbf{x}$'e eşittir. Her $\mathbf{x}$ için ayrıca $T\mathbf{x} = B\mathbf{x}$ ise $B$'nin $j$. sütunu $B\mathbf{e}_j = T\mathbf{e}_j$ olur, bu da $A$'nın $j$. sütunudur. Demek ki $B = A$.
+Her $\mathbf{x}$ vektörü $x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n$ biçimindedir, bu yüzden @eq:linear-combination-map gereğince $T\mathbf{x} = x_1\,T\mathbf{e}_1 + \dots + x_n\,T\mathbf{e}_n$ olur. Bu, $A$'nın sütunlarının $x_j$ ağırlıklarıyla bir doğrusal bileşimidir ve $A\mathbf{x}$'e eşittir. Her $\mathbf{x}$ için ayrıca $T\mathbf{x} = B\mathbf{x}$ ise $B$'nin $j$. sütunu $B\mathbf{e}_j = T\mathbf{e}_j$ olur, bu da $A$'nın $j$. sütunudur. Demek ki $B = A$.
 :::
 
 $A$'ya $T$'nin [standart matris]{.idx}i diyoruz. Sütunları, @fig:matrix-columns içinde görüldüğü gibi, standart taban vektörlerinin görüntüleridir. Onu bulmak için $T$'yi $\mathbf{e}_1, \dots, \mathbf{e}_n$ vektörlerine uygulayın ve sonuçları sütun olarak yazın.
@@ -49,7 +49,7 @@ $$ [T\mathbf{v}]_{\mathcal{C}} = [T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\ma
 :::
 
 ::: proof
-$[\mathbf{v}]_{\mathcal{B}} = (c_1, \dots, c_n)$ olsun, yani $\mathbf{v} = \sum c_j\mathbf{v}_j$. @eq:linear-combination-map ile $T\mathbf{v} = \sum c_j\,T\mathbf{v}_j$ olur. Koordinatlar toplamlara ve katlara uyar (@prop:coordinates-linear), bu yüzden $[T\mathbf{v}]_{\mathcal{C}} = \sum c_j\,[T\mathbf{v}_j]_{\mathcal{C}}$ olur. Bu, $[T]_{\mathcal{C}\mathcal{B}}$ sütunlarının $c_j$ ağırlıklarıyla bir doğrusal bileşimidir ve $[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\mathcal{B}}$'ye eşittir.
+$[\mathbf{v}]_{\mathcal{B}} = (c_1, \dots, c_n)$ olsun, yani $\mathbf{v} = \sum c_j\mathbf{v}_j$. @eq:linear-combination-map gereğince $T\mathbf{v} = \sum c_j\,T\mathbf{v}_j$ olur. Koordinatlar toplamlara ve katlara uyar (@prop:coordinates-linear), bu yüzden $[T\mathbf{v}]_{\mathcal{C}} = \sum c_j\,[T\mathbf{v}_j]_{\mathcal{C}}$ olur. Bu, $[T]_{\mathcal{C}\mathcal{B}}$ sütunlarının $c_j$ ağırlıklarıyla bir doğrusal bileşimidir ve $[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\mathcal{B}}$'ye eşittir.
 :::
 
 $T$'yi uygulamak için artık koordinatları alabilir, matrisle çarpabilir ve sonucu $\mathcal{C}$ tabanında okuyabiliriz. Matris bütün dönüşümü $mn$ sayıda saklar.
@@ -76,7 +76,7 @@ $$ [S \circ T]_{\mathcal{D}\mathcal{B}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\ma
 :::
 
 ::: proof
-Sol tarafın $j$. sütunu $[S(T\mathbf{v}_j)]_{\mathcal{D}}$'dir. Önce $S$ için, sonra $T$ için @eq:matrix-coordinates ile bu, $[S]_{\mathcal{D}\mathcal{C}}\,[T\mathbf{v}_j]_{\mathcal{C}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}_j]_{\mathcal{B}}$ olur. $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$ olduğundan bu, sağdaki çarpımın $j$. sütunudur.
+Sol tarafın $j$. sütunu $[S(T\mathbf{v}_j)]_{\mathcal{D}}$'dir. Önce $S$ için, sonra $T$ için @eq:matrix-coordinates gereğince bu, $[S]_{\mathcal{D}\mathcal{C}}\,[T\mathbf{v}_j]_{\mathcal{C}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}_j]_{\mathcal{B}}$ olur. $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$ olduğundan bu, sağdaki çarpımın $j$. sütunudur.
 :::
 
 İç tabanlar eşleşir: $\mathcal{C}$, $T$'nin değer kümesindeki tabanı ve $S$'nin tanım kümesindeki tabanıdır. @eq:composition-matrix içinde iki $\mathcal{C}$ harfi ortada buluşur. Tıpkı $m \times n$ ile $n \times p$ çarpımında iç boyutların $n$ olarak buluşması gibi.
@@ -84,12 +84,12 @@ Sol tarafın $j$. sütunu $[S(T\mathbf{v}_j)]_{\mathcal{D}}$'dir. Önce $S$ içi
 ::: example ex:derivative-integral (Türev ve integral)
 $J \colon \mathcal{P}_2 \to \mathcal{P}_3$ ve $D \colon \mathcal{P}_3 \to \mathcal{P}_2$ dönüşümlerini tek terimli tabanlarda alın. $J1 = x$, $Jx = x^2/2$ ve $Jx^2 = x^3/3$ olduğundan
 $$ [J] = \begin{bmatrix} 0 & 0 & 0 \\ 1 & 0 & 0 \\ 0 & \tfrac12 & 0 \\ 0 & 0 & \tfrac13 \end{bmatrix}, \qquad [D] = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 0 & 0 & 2 & 0 \\ 0 & 0 & 0 & 3 \end{bmatrix} . $$
-$[D][J]$ çarpımı $3 \times 3$ birim matristir, yani $\mathcal{P}_2$ üzerinde $DJ = I$ olur. $[J][D]$ çarpımı köşegeni $0, 1, 1, 1$ olan $4 \times 4$ matristir, bu yüzden $JD$ birim değildir: $p$'yi $p - p(0)$'a gönderir. İki matris birbirinin tek yanlı tersidir. @thm:one-sided-inverse buna yalnızca kare olmayan matrisler için izin verir.
+$[D][J]$ çarpımı $3 \times 3$ birim matristir, yani $\mathcal{P}_2$ üzerinde $DJ = I$ olur. $[J][D]$ çarpımı köşegeni $0, 1, 1, 1$ olan $4 \times 4$ matristir, bu yüzden $JD$ birim dönüşüm değildir: $p$'yi $p - p(0)$'a gönderir. İki matris birbirinin tek yanlı tersidir. @thm:one-sided-inverse buna yalnızca kare olmayan matrisler için izin verir.
 :::
 
 ## Matrisi hesaplamak
 
-$\mathbb{R}^n$'den $\mathbb{R}^m$'ye başka tabanlarla verilen dönüşümler için koordinatlar bir doğrusal denklem sisteminden gelir. $\mathcal{C}$ tabanını $m \times m$ boyutlu bir $C$ matrisinin sütunları olarak yazın. @eq:coordinates-inverse ile $\mathbf{y} = [T\mathbf{v}_j]_{\mathcal{C}}$ koordinat vektörü $C\mathbf{y} = T\mathbf{v}_j$ denklemini çözer. Bütün $n$ sistemin aynı $C$ matrisi vardır, bu yüzden tek bir yok etme hepsini birlikte çözer.
+$\mathbb{R}^n$'den $\mathbb{R}^m$'ye başka tabanlarla verilen dönüşümler için koordinatlar bir doğrusal denklem sisteminden gelir. $\mathcal{C}$ tabanını $m \times m$ boyutlu bir $C$ matrisinin sütunları olarak yazın. @eq:coordinates-inverse gereğince $\mathbf{y} = [T\mathbf{v}_j]_{\mathcal{C}}$ koordinat vektörü $C\mathbf{y} = T\mathbf{v}_j$ denklemini çözer. Bütün $n$ sistemin aynı $C$ matrisi vardır, bu yüzden tek bir yok etme hepsini birlikte çözer.
 
 ::: algorithm alg:matrix-of-map (Doğrusal dönüşümün matrisi)
 1. $\mathcal{B}$ tabanının $T\mathbf{v}_1, \dots, T\mathbf{v}_n$ görüntülerini hesaplayın

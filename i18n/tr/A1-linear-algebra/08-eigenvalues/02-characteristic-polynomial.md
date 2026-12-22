@@ -18,7 +18,7 @@ $$ p_A(\lambda) = \det(\lambda I - A) . $$ {#eq:eig-charpoly}
 $p_A(\lambda) = 0$ denklemine $A$ matrisinin [karakteristik denklem]{.idx}i denir.
 :::
 
-Birçok kitap bunun yerine $\det(A - \lambda I)$ kullanır. İkisi $(-1)^n$ çarpanı kadar farklıdır, çünkü $A - \lambda I = -(\lambda I - A)$ ve $n \times n$ bir $M$ matrisi için $\det(-M) = (-1)^n \det M$ olur. Dolayısıyla kökleri aynıdır. Biz $\det(\lambda I - A)$ ifadesini kullanırız, çünkü bir sonraki önermenin gösterdiği gibi ilk katsayısı 1'dir ve Lean ile Mathlib de bunu kullanır.
+Birçok kitap bunun yerine $\det(A - \lambda I)$ kullanır. İkisi arasındaki tek fark $(-1)^n$ çarpanıdır, çünkü $A - \lambda I = -(\lambda I - A)$ ve $n \times n$ bir $M$ matrisi için $\det(-M) = (-1)^n \det M$ olur. Dolayısıyla kökleri aynıdır. Biz $\det(\lambda I - A)$ ifadesini kullanırız, çünkü bir sonraki önermenin gösterdiği gibi ilk katsayısı 1'dir ve Lean ile Mathlib de bunu kullanır.
 
 ::: theorem thm:eigenvalue-root (Özdeğerler köklerdir)
 $A$, $n \times n$ bir matris ve $\lambda$ bir sayı olsun. O zaman $\lambda$, ancak ve ancak $p_A(\lambda) = 0$ ise $A$ matrisinin bir özdeğeridir.
@@ -51,9 +51,9 @@ Bu ispat biraz emek ister. İlk okumada $n = 2$ ve $n = 3$ durumlarını elle ko
 
 $\lambda I - A$ matrisinin $j$. sütunu $\lambda\mathbf{e}_j - \mathbf{a}_j$ olur. Burada $\mathbf{a}_j$, $A$ matrisinin $j$. sütunudur. Determinant, Bölüm 7'nin kurallarına ve @prop:det-transpose önermesine göre her sütunda doğrusaldır. $n$ sütunun her birini iki parçaya ayırın. Bu, $\det(\lambda I - A)$ ifadesini $2^n$ determinantın toplamı olarak yazar. Her toplam terimi, $\lambda\mathbf{e}_j$ parçasını aldığımız sütunların bir $S$ kümesine karşılık gelir:
 $$ \det(\lambda I - A) = \sum_{S} \lambda^{|S|} \det M_S , $$
-burada $M_S$ matrisinin $j$ elemanı $S$ içindeyse $j$. sütunu $\mathbf{e}_j$, $S$ içinde değilse $-\mathbf{a}_j$ olur. $\det M_S$ değerini, $j$ elemanı $S$ içinde olan bir $\mathbf{e}_j$ sütunu boyunca kofaktörlerle açın (@prop:cofactor-expansion). Bu sütunun sıfırdan farklı tek elemanı vardır: $j$. satırdaki 1, işareti de $(-1)^{j+j} = 1$. Yani $\det M_S$, $M_S$ matrisinden $j$. satır ve $j$. sütun atılarak elde edilen matrisin determinantıdır. Daha küçük matriste, $S$ içindeki $i$ ile numaralanan diğer $\mathbf{e}_i$ sütunlarının 1'i hâlâ köşegendedir. $S$ kümesinin her elemanı için bunu yineleyin. Geriye kalan, yalnızca $S$ içinde olmayan indislerin $T$ kümesindeki satırları ve sütunları olan $-A$ matrisidir. Dolayısıyla $\det M_S = \det(-A_T) = (-1)^{|T|} \det A_T$ olur. $T$ boş olduğunda $S$ bütün $n$ sütunu içerir, $M_S = I$ ve $\det M_S = 1$ olur. Terimleri $k = |T|$ değerine göre gruplayın; böylece $|S| = n - k$ olur:
+burada $M_S$ matrisinin $j$. sütunu, $j$ indisi $S$ içindeyse $\mathbf{e}_j$, $S$ içinde değilse $-\mathbf{a}_j$ olur. $\det M_S$ değerini, $j$ elemanı $S$ içinde olan bir $\mathbf{e}_j$ sütunu boyunca kofaktörlerle açın (@prop:cofactor-expansion). Bu sütunun sıfırdan farklı tek elemanı vardır: $j$. satırdaki 1, işareti de $(-1)^{j+j} = 1$. Yani $\det M_S$, $M_S$ matrisinden $j$. satır ve $j$. sütun atılarak elde edilen matrisin determinantıdır. Daha küçük matriste, $S$ içindeki $i$ ile numaralanan diğer $\mathbf{e}_i$ sütunlarının 1'i hâlâ köşegendedir. $S$ kümesinin her elemanı için bunu yineleyin. Geriye kalan, yalnızca $S$ içinde olmayan indislerin $T$ kümesindeki satırları ve sütunları olan $-A$ matrisidir. Dolayısıyla $\det M_S = \det(-A_T) = (-1)^{|T|} \det A_T$ olur. $T$ boş olduğunda $S$ bütün $n$ sütunu içerir, $M_S = I$ ve $\det M_S = 1$ olur. Terimleri $k = |T|$ değerine göre gruplayın; böylece $|S| = n - k$ olur:
 $$ \det(\lambda I - A) = \sum_{k=0}^{n} (-1)^k \Big( \sum_{|T| = k} \det A_T \Big) \lambda^{n-k} , $$
-ki bu formüldür. $k = 1$ için 1 boyutlu esas minörler köşegen elemanlarıdır ve toplamları $\operatorname{tr} A$ olur. $k = n$ için tek küme $T = \{1, \dots, n\}$ kümesidir ve $\det A_T = \det A$ olur.
+elde edilir. Bu, istenen formüldür. $k = 1$ için 1 boyutlu esas minörler köşegen elemanlarıdır ve toplamları $\operatorname{tr} A$ olur. $k = n$ için tek küme $T = \{1, \dots, n\}$ kümesidir ve $\det A_T = \det A$ olur.
 :::
 
 $n$. dereceden bir polinomun en çok $n$ kökü vardır. @thm:eigenvalue-root ile bu, ilk sayımı verir.
@@ -120,7 +120,7 @@ $t^2 - 4d$ ifadesinin işareti $2 \times 2$ matrisleri üç türe ayırır. $t^2
 
 ## Aynı polinoma sahip matrisler
 
-Bölüm 6, tersinir bir $P$ için $A$ ve $P^{-1}AP$ matrislerine [[similar-matrices|benzer]] (@def:similar) der ve bunların, bir doğrusal dönüşümün iki tabandaki matrisleri olduğunu gösterir. O hâlde aynı özdeğerlere sahip olmaları gerekir, çünkü özvektör, tabanın değil dönüşümün bir özelliğidir. Karakteristik polinom bunu doğrular ve @prop:similar-trace önermesini genişletir.
+Bölüm 6, tersinir bir $P$ için $A$ ve $P^{-1}AP$ matrislerine [[similar-matrices|benzer]] (@def:similar) der ve bunların, aynı doğrusal dönüşümün iki tabandaki matrisleri olduğunu gösterir. O hâlde aynı özdeğerlere sahip olmaları gerekir, çünkü özvektör, tabanın değil dönüşümün bir özelliğidir. Karakteristik polinom bunu doğrular ve @prop:similar-trace önermesini genişletir.
 
 ::: proposition prop:similar-charpoly ($A$ ve $P^{-1}AP$ için tek polinom)
 $A$, $n \times n$ bir matris ve $P$, $n \times n$ tersinir bir matris olsun. O zaman $P^{-1}AP$ ve $A$ aynı karakteristik polinoma sahiptir. Dolayısıyla aynı özdeğerlere, aynı ize ve aynı determinanta sahiptirler.

@@ -56,7 +56,7 @@ $$ \mathbf{x}(t) = c_1e^{\lambda_1 t}\mathbf{v}_1 + c_2e^{\lambda_2 t}\mathbf{v}
 :::
 
 ::: proof
-@prop:dyn-eigen-solution ve doğrusallık gereği @eq:dyn-solution bir çözümdür ve $t = 0$ için $\sum c_i\mathbf{v}_i = \mathbf{x}_0$ olur. Tekliği göstermek için $P = [\mathbf{v}_1 \cdots \mathbf{v}_n]$ ve $D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$ alalım, böylece $A = PDP^{-1}$ olur. $\mathbf{x}$ herhangi bir çözüm olsun ve $\mathbf{y} = P^{-1}\mathbf{x}$ koyalım. O zaman $\mathbf{y}' = P^{-1}\mathbf{x}' = P^{-1}PDP^{-1}\mathbf{x} = D\mathbf{y}$. Bu sistem her $i$ için ayrı ayrı $y_i' = \lambda_iy_i$ der ve $\mathbf{y}(0) = P^{-1}\mathbf{x}_0 = (c_1, \dots, c_n)$ olduğundan $y_i(0) = c_i$'dir. @prop:dyn-scalar gereği $y_i(t) = c_ie^{\lambda_i t}$. Böylece $\mathbf{x} = P\mathbf{y}$, @eq:dyn-solution eşitliğidir.
+@prop:dyn-eigen-solution ve doğrusallık gereğince @eq:dyn-solution bir çözümdür ve $t = 0$ için $\sum c_i\mathbf{v}_i = \mathbf{x}_0$ olur. Tekliği göstermek için $P = [\mathbf{v}_1 \cdots \mathbf{v}_n]$ ve $D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$ alalım, böylece $A = PDP^{-1}$ olur. $\mathbf{x}$ herhangi bir çözüm olsun ve $\mathbf{y} = P^{-1}\mathbf{x}$ koyalım. O zaman $\mathbf{y}' = P^{-1}\mathbf{x}' = P^{-1}PDP^{-1}\mathbf{x} = D\mathbf{y}$. Bu sistem her $i$ için ayrı ayrı $y_i' = \lambda_iy_i$ der ve $\mathbf{y}(0) = P^{-1}\mathbf{x}_0 = (c_1, \dots, c_n)$ olduğundan $y_i(0) = c_i$'dir. @prop:dyn-scalar gereğince $y_i(t) = c_ie^{\lambda_i t}$. Böylece $\mathbf{x} = P\mathbf{y}$, @eq:dyn-solution eşitliğidir.
 :::
 
 $\mathbf{y} = P^{-1}\mathbf{x}$ değişken değişikliği, @sec:diagonalization kısmındaki fikrin bir kez daha uygulanmasıdır: özvektör tabanında sistem, her koordinat için bir tane olmak üzere $n$ ayrı denkleme ayrılır. @eq:dyn-solution ile @eq:eig-recurrence eşitliğini karşılaştırın: bir adımın $\lambda^k$ kuvvetleri, bir akışın $e^{\lambda t}$ üstellerine dönüşür.
@@ -71,11 +71,11 @@ Kontrol edin: $x_1' = (3e^{3t} - e^{-t})/2$ ve $x_1 + x_2 = (3e^{3t} - e^{-t})/2
 
 ## Karmaşık özdeğerler
 
-Karmaşık özdeğerli gerçek bir matrisin gerçek özvektörü yoktur ve @eq:dyn-solution karmaşık sayılar kullanırdı. $2 \times 2$ bir matris için gerçek sayılarda kalabiliriz. @prop:eig-real-form gereği, $a \pm bi$, $b \ne 0$ özdeğerlerine sahip gerçek bir $2 \times 2$ matris $A = PCP^{-1}$ biçimindedir, burada
+Karmaşık özdeğerli gerçek bir matrisin gerçek özvektörü yoktur ve @eq:dyn-solution karmaşık sayılar kullanırdı. $2 \times 2$ bir matris için gerçek sayılarda kalabiliriz. @prop:eig-real-form gereğince, $a \pm bi$, $b \ne 0$ özdeğerlerine sahip gerçek bir $2 \times 2$ matris $A = PCP^{-1}$ biçimindedir, burada
 $$ C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix} . $$
 Daha önceki gibi $\mathbf{y} = P^{-1}\mathbf{x}$ koyarsak $\mathbf{y}' = C\mathbf{y}$ olur.
 
-::: proposition prop:dyn-rotation (Dönme ve ölçekleme sistemi)
+::: proposition prop:dyn-rotation (Dönme-ölçekleme sistemi)
 $C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ olsun. Şu fonksiyon
 $$ \mathbf{y}(t) = e^{at}\begin{bmatrix} \cos bt & -\sin bt \\ \sin bt & \cos bt \end{bmatrix}\mathbf{y}_0 $$
 $\mathbf{y}' = C\mathbf{y}$ denklemini ve $\mathbf{y}(0) = \mathbf{y}_0$ koşulunu sağlar.
@@ -103,7 +103,7 @@ Dört tür faz portresi; özdoğrular vurgu renginde. (a) Bir eyer, özdeğerler
 Bir portreyi elle çizmek için özdeğerleri iz ve determinanttan bulun. Gerçek özdeğerlerde özdoğruları çizin; pozitif özdeğer için okları dışarı, negatif özdeğer için içeri doğru yerleştirin. Sonra düzlemi, uzakta daha hızlı özdoğruyu, $\mathbf{0}$'a yakın yerde daha yavaş olanı izleyen eğrilerle doldurun. Karmaşık özdeğerlerde dönüşün yönünü tek bir oktan bulun: $\mathbf{x} = (1, 0)$ noktasında hız vektörü $A$'nın ilk sütunudur. @fig:phase-gallery içindeki spiral için bu $(-1, 1)$'dir ve yukarı doğru bakar; yani dönüş saat yönünün tersinedir.
 
 ::: example ex:dyn-not-linear (Doğrusal olmayan bir sistem)
-$x' = x^2$ denklemi doğrusal değildir: bir çözümün iki katı çözüm değildir. $x(0) = 1$ başlangıcından gelen çözümü $x(t) = 1/(1 - t)$'dir ve $t = 1$ anında sonsuz olur. Doğrusal bir sistemin hiçbir çözümü bunu yapmaz: @eq:dyn-solution gereği her çözüm bütün $t$ değerleri için tanımlıdır. Sabit bir $\mathbf{b} \ne \mathbf{0}$ ile $\mathbf{x}' = A\mathbf{x} + \mathbf{b}$ sistemi de doğrusal değildir, ama $A$ tersinir ise $A\mathbf{x}^* = -\mathbf{b}$ olmak üzere $\mathbf{x} - \mathbf{x}^*$ cinsinden doğrusal olur.
+$x' = x^2$ denklemi doğrusal değildir: bir çözümün iki katı çözüm değildir. $x(0) = 1$ başlangıcından gelen çözümü $x(t) = 1/(1 - t)$'dir ve $t = 1$ anında sonsuz olur. Doğrusal bir sistemin hiçbir çözümü bunu yapmaz: @eq:dyn-solution gereğince her çözüm bütün $t$ değerleri için tanımlıdır. Sabit bir $\mathbf{b} \ne \mathbf{0}$ ile $\mathbf{x}' = A\mathbf{x} + \mathbf{b}$ sistemi de doğrusal değildir, ama $A$ tersinir ise $A\mathbf{x}^* = -\mathbf{b}$ olmak üzere $\mathbf{x} - \mathbf{x}^*$ cinsinden doğrusal olur.
 :::
 
 ::: pitfall pit:dyn-signs (Büyüklük değil, işaret)

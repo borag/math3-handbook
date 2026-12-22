@@ -14,7 +14,7 @@ $$ c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = \mathbf{0} \quad\text{yalnızca �
 Aksi hâlde vektörler doğrusal bağımlıdır: en az bir $c_i \neq 0$ ağırlığı olan bir bileşim $\mathbf{0}$ verir.
 :::
 
-Bütün ağırlıkları 0 olan bileşim her zaman $\mathbf{0}$ verir ve ona aşikâr bileşim deriz. Yani vektörler, $\mathbf{0}$ veren tek bileşim aşikâr bileşim olduğunda bağımsızdır. Bazı $c_i \neq 0$ için $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = \mathbf{0}$ bağıntısı, vektörler arasında bir bağımlılıktır. $k = 0$ olan boş liste bağımsızdır. Tek bir $\mathbf{v}$ vektörü ancak ve ancak $\mathbf{v} \neq \mathbf{0}$ olduğunda bağımsızdır, çünkü $c \neq 0$ ile $c\mathbf{v} = \mathbf{0}$ eşitliği $\mathbf{v} = \mathbf{0}$ verir (@prop:scalar-rules). İçinde $\mathbf{0}$ bulunan ya da bir vektörü iki kez içeren liste bağımlıdır: $1 \cdot \mathbf{0} = \mathbf{0}$ ve $1\mathbf{v} - 1\mathbf{v} = \mathbf{0}$.
+Bütün ağırlıkları 0 olan bileşim her zaman $\mathbf{0}$ verir ve ona aşikâr bileşim deriz. Yani vektörler, $\mathbf{0}$ veren tek bileşim aşikâr bileşim olduğunda bağımsızdır. En az bir $c_i \neq 0$ olmak üzere $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = \mathbf{0}$ bağıntısı, vektörler arasında bir bağımlılıktır. $k = 0$ olan boş liste bağımsızdır. Tek bir $\mathbf{v}$ vektörü ancak ve ancak $\mathbf{v} \neq \mathbf{0}$ olduğunda bağımsızdır, çünkü $c \neq 0$ ile $c\mathbf{v} = \mathbf{0}$ eşitliği $\mathbf{v} = \mathbf{0}$ verir (@prop:scalar-rules). İçinde $\mathbf{0}$ bulunan ya da bir vektörü iki kez içeren liste bağımlıdır: $1 \cdot \mathbf{0} = \mathbf{0}$ ve $1\mathbf{v} - 1\mathbf{v} = \mathbf{0}$.
 
 ::: proposition prop:independence-criterion (Bağımsızlık ve öteki vektörler)
 $\mathbf{v}_1, \dots, \mathbf{v}_k$ vektörleri ancak ve ancak bunlardan biri ötekilerin bir doğrusal bileşimi olduğunda doğrusal bağımlıdır.
@@ -51,7 +51,7 @@ $m \times k$ boyutlu bir $A$ matrisinin sütunları ancak ve ancak $N(A) = \{\ma
 :::
 
 ::: proof
-İlk kısım, önermeden önceki gözlemdir. @thm:rank-nullity gereğince $A\mathbf{c} = \mathbf{0}$ denkleminin $k - \operatorname{rank} A$ tane temel çözümü vardır ve her çözüm bunların bir bileşimidir. Demek ki $N(A) = \{\mathbf{0}\}$ olması ancak ve ancak hiç temel çözüm olmamasıyla, yani $\operatorname{rank} A = k$ olmasıyla mümkündür.
+İlk iddia, önermeden önceki gözlemdir. @thm:rank-nullity gereğince $A\mathbf{c} = \mathbf{0}$ denkleminin $k - \operatorname{rank} A$ tane temel çözümü vardır ve her çözüm bunların bir bileşimidir. Demek ki $N(A) = \{\mathbf{0}\}$ olması ancak ve ancak hiç temel çözüm olmamasıyla, yani $\operatorname{rank} A = k$ olmasıyla mümkündür.
 :::
 
 Hemen iki sonuç çıkar. $\mathbb{R}^m$ içindeki $m$'den fazla vektör her zaman bağımlıdır, çünkü o zaman $A$'nın satırlardan fazla sütunu vardır ve @cor:more-unknowns sıfırdan farklı bir çözüm verir. Ayrıca $\mathbb{R}^n$ içindeki $n$ vektör, @thm:invertible-elementary gereğince, ancak ve ancak kare $A$ matrisi tersinir olduğunda bağımsızdır.
@@ -70,7 +70,7 @@ Test, @sec:span kısmında germeler için yaptığımız gibi katsayıları kar�
 :::
 
 ::: pitfall pit:pairwise
-Üç vektör, hiçbir ikisi paralel olmasa da bağımlı olabilir. $(1, 0)$, $(0, 1)$ ve $(1, 1)$ vektörleri üç farklı yönü gösterir ve $(1, 0) + (0, 1) - (1, 1) = \mathbf{0}$ olur. Bağımsızlık, ikililerin değil, listenin bütününün özelliğidir.
+Üç vektör, aralarında paralel iki vektör bulunmasa da bağımlı olabilir. $(1, 0)$, $(0, 1)$ ve $(1, 1)$ vektörleri üç farklı yönü gösterir ve $(1, 0) + (0, 1) - (1, 1) = \mathbf{0}$ olur. Bağımsızlık, ikililerin değil, listenin bütününün özelliğidir.
 :::
 
 Bu kitabın Lean kütüphanesi, `v 0, ..., v (n-1)` listesi için bağımsızlığı metindeki gibi, `∑ i, c i • v i` bileşimiyle tanımlar ve bunun Mathlib'in `LinearIndependent` tanımı olduğunu ispatlar. @prop:independence-criterion, @prop:add-vector ve @prop:independence-test önermelerini ispatlar; sonuncusunu “$A$'nın sütunları ancak ve ancak $A\mathbf{x} = \mathbf{0}$ eşitliği $\mathbf{x} = \mathbf{0}$ olmasını zorunlu kıldığında bağımsızdır” biçiminde ispatlar.

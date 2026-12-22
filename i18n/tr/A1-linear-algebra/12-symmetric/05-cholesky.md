@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@thm:positive-definite-tests ispatında, $D$ köşegeninde pozitif pivotlar bulunan $A = LDL^{\mathsf T}$ ayrışımını bulmuştuk. $D$'yi iki karekökün çarpımı olarak yazın, $D = \sqrt D\sqrt D$, ve birini her tarafa verin: $A = (L\sqrt D)(L\sqrt D)^{\mathsf T}$. $L\sqrt D$ matrisi alt üçgendir ve köşegeni pivotların karekökünü taşır.
+@thm:positive-definite-tests ispatında, $D$ köşegeninde pozitif pivotlar bulunan $A = LDL^{\mathsf T}$ ayrışımını bulmuştuk. $D$'yi iki karekökün çarpımı olarak yazın, $D = \sqrt D\sqrt D$, ve birini her tarafa verin: $A = (L\sqrt D)(L\sqrt D)^{\mathsf T}$. $L\sqrt D$ matrisi alt üçgendir ve köşegeninde pivotların karekökleri bulunur.
 
 ::: definition def:cholesky-factorization (Cholesky ayrışımı)
 Bir kare $A$ matrisinin **Cholesky ayrışımı** (Cholesky factorization), $L$'nin köşegeni pozitif elemanlardan oluşan bir alt üçgen matris olduğu $A = LL^{\mathsf T}$ ayrışımıdır.
@@ -17,7 +17,7 @@ Gerçek simetrik bir matrisin ancak ve ancak pozitif tanımlıysa bir Cholesky a
 :::
 
 ::: proof
-$L$'nin köşegeni pozitif olmak üzere $A = LL^{\mathsf T}$ ise $L$ tersinirdir. Bu yüzden devriği $R = L^{\mathsf T}$ matrisinin sütunları bağımsızdır ve @thm:positive-definite-tests teoreminin 3. testine göre $A = R^{\mathsf T}R$ pozitif tanımlıdır. Tersine, pozitif tanımlı bir $A$ için @eq:ldlt uyarınca pozitif pivotlu $A = LDL^{\mathsf T}$ vardır ve $L\sqrt D$ bir Cholesky çarpanıdır.
+$L$'nin köşegeni pozitif olmak üzere $A = LL^{\mathsf T}$ ise $L$ tersinirdir. Bu yüzden devriği $R = L^{\mathsf T}$ matrisinin sütunları bağımsızdır ve @thm:positive-definite-tests teoreminin 3. testine göre $A = R^{\mathsf T}R$ pozitif tanımlıdır. Tersine, pozitif tanımlı bir $A$ için @eq:ldlt gereğince pozitif pivotlu $A = LDL^{\mathsf T}$ vardır ve $L\sqrt D$ bir Cholesky çarpanıdır.
 
 Teklik için, köşegenleri pozitif iki alt üçgen çarpanla $LL^{\mathsf T} = MM^{\mathsf T}$ olsun. O zaman $M^{-1}L = M^{\mathsf T}(L^{\mathsf T})^{-1}$ olur. Sol taraf alt üçgen, sağ taraf üst üçgendir. Bu yüzden ikisi de aynı $E$ köşegen matrisine eşittir ve $L = ME$ olur. O zaman $MM^{\mathsf T} = LL^{\mathsf T} = ME^2M^{\mathsf T}$ olduğundan $E^2 = I$ bulunur. $E$'nin köşegen elemanları $l_{kk}/m_{kk} > 0$ olduğundan $E = I$ ve $L = M$ olur.
 :::

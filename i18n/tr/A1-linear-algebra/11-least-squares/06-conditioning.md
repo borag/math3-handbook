@@ -20,7 +20,7 @@ $$ \frac{\lVert \delta\hat{\mathbf{x}} \rVert}{\lVert \hat{\mathbf{x}} \rVert} \
 :::
 
 ::: proof
-@thm:least-squares-unique uyarınca çözüm, $\mathbf{b}$'nin doğrusal bir fonksiyonu olan $(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$'dir. Bu yüzden $\delta\hat{\mathbf{x}}$, $\delta\mathbf{b}$ için en küçük kareler çözümüdür ve $A\,\delta\hat{\mathbf{x}}$, $\delta\mathbf{b}$'nin $C(A)$ üzerindeki izdüşümüdür. Bir izdüşüm vektörden uzun değildir, çünkü $\lVert \delta\mathbf{b} \rVert^2$, izdüşümün ve ona ortogonal kalanın uzunluklarının karelerinin toplamıdır. Böylece
+@thm:least-squares-unique gereğince çözüm, $\mathbf{b}$'nin doğrusal bir fonksiyonu olan $(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$'dir. Bu yüzden $\delta\hat{\mathbf{x}}$, $\delta\mathbf{b}$ için en küçük kareler çözümüdür ve $A\,\delta\hat{\mathbf{x}}$, $\delta\mathbf{b}$'nin $C(A)$ üzerindeki izdüşümüdür. Bir izdüşüm vektörden uzun değildir, çünkü $\lVert \delta\mathbf{b} \rVert^2$, izdüşümün ve ona ortogonal kalanın uzunluklarının karelerinin toplamıdır. Böylece
 $$ \sigma_{\min}\lVert \delta\hat{\mathbf{x}} \rVert \le \lVert A\,\delta\hat{\mathbf{x}} \rVert \le \lVert \delta\mathbf{b} \rVert, \qquad \lVert \mathbf{p} \rVert = \lVert A\hat{\mathbf{x}} \rVert \le \sigma_{\max}\lVert \hat{\mathbf{x}} \rVert . $$
 İkinci eşitsizlik $\hat{\mathbf{x}} \neq \mathbf{0}$ olduğunu gösterir. Birincisini $\sigma_{\min}$'e, ikincisini $\sigma_{\max}$'a bölün ve sonuçları birbirine bölün.
 :::
@@ -34,16 +34,16 @@ $A$'daki hatalar da önemlidir. $A$'nın değişimi için sınırda bir $\kappa(
 
 ## Normal denklemler neden basamak kaybeder
 
-Bir bilgisayar yaklaşık 16 ondalık basamakla çalışır. Householder QR gibi iyi bir yöntem, verileri sizinkinden yalnızca son basamaklarda farklı olan bir problemin kesin çözümünü hesaplar [@higham2002, Bölüm 20]. @eq:lsq-sensitivity uyarınca verilerdeki yaklaşık $10^{-16}$ bağıl değişim, artık küçükken çözümü $\kappa(A) \cdot 10^{-16}$ kadar oynatabilir. Yani QR yaklaşık $\log_{10}\kappa(A)$ basamak kaybeder.
+Bir bilgisayar yaklaşık 16 ondalık basamakla çalışır. Householder QR gibi iyi bir yöntem, verileri sizinkinden yalnızca son basamaklarda farklı olan bir problemin kesin çözümünü hesaplar [@higham2002, Bölüm 20]. @eq:lsq-sensitivity gereğince verilerdeki yaklaşık $10^{-16}$ bağıl değişim, artık küçükken çözümü $\kappa(A) \cdot 10^{-16}$ kadar oynatabilir. Yani QR yaklaşık $\log_{10}\kappa(A)$ basamak kaybeder.
 
-Normal denklemler, matrisi $A^{\mathsf T}A$ olan bir sistemi çözer ve bu matrisi oluşturup çözerken oluşan yuvarlama hatası, $A^{\mathsf T}A$'da bir değişim gibi etki eder. Bu matrisin koşul sayısı karedir:
+Normal denklemler, matrisi $A^{\mathsf T}A$ olan bir sistemi çözer ve bu matrisi oluşturup çözerken oluşan yuvarlama hatası, $A^{\mathsf T}A$'da bir değişim gibi etki eder. Bu matrisin koşul sayısı, $A$'nın koşul sayısının karesidir:
 $$ \kappa(A^{\mathsf T}A) = \kappa(A)^2 . $$
 Bölüm 13 bunu tekil değer ayrışımıyla ispatlar. Böylece normal denklemler yaklaşık $2\log_{10}\kappa(A)$ basamak kaybeder, yani QR'nin iki katı.
 
 ::: example ex:lsq-condition-lauchli (Läuchli matrisi)
 Sütunları $(1, \varepsilon, 0)$ ve $(1, 0, \varepsilon)$ olan @sec:least-squares-qr kısmındaki $A$ matrisi için
 $$ \lVert A\mathbf{x} \rVert^2 = (x_1 + x_2)^2 + \varepsilon^2(x_1^2 + x_2^2) . $$
-Bir birim vektör $\mathbf{x}$ için birinci terim, $(x_1 + x_2)^2 \le 2(x_1^2 + x_2^2)$ olduğundan, $\mathbf{x} = (1, -1)/\sqrt2$ noktasındaki $0$ değerinden $\mathbf{x} = (1, 1)/\sqrt2$ noktasındaki $2$ değerine kadar değişir. Böylece $\sigma_{\min} = \varepsilon$, $\sigma_{\max} = \sqrt{2 + \varepsilon^2}$ ve $\kappa(A) \approx 1.4/\varepsilon$ olur. Bu değer $\varepsilon = 10^{-8}$ için $1.4 \cdot 10^8$'dir. $A^{\mathsf T}A$ matrisi $(1, 1)$'i $(2 + \varepsilon^2)(1, 1)$'e ve $(1, -1)$'i $\varepsilon^2(1, -1)$'e götürür. Yani bu ortogonal yönleri $2 + \varepsilon^2$ ve $\varepsilon^2$ kadar uzatır. Koşul sayısı yaklaşık $2/\varepsilon^2 = 2 \cdot 10^{16}$'dır. Bu, 16 basamağın tutabileceği $10^{16}$'dan fazladır ve hesaplanan $A^{\mathsf T}A$'nın tekil çıkmasının nedeni budur.
+Bir birim vektör $\mathbf{x}$ için birinci terim, $(x_1 + x_2)^2 \le 2(x_1^2 + x_2^2)$ olduğundan, $\mathbf{x} = (1, -1)/\sqrt2$ noktasındaki $0$ değerinden $\mathbf{x} = (1, 1)/\sqrt2$ noktasındaki $2$ değerine kadar değişir. Böylece $\sigma_{\min} = \varepsilon$, $\sigma_{\max} = \sqrt{2 + \varepsilon^2}$ ve $\kappa(A) \approx 1.4/\varepsilon$ olur. Bu değer $\varepsilon = 10^{-8}$ için $1.4 \cdot 10^8$'dir. $A^{\mathsf T}A$ matrisi $(1, 1)$'i $(2 + \varepsilon^2)(1, 1)$'e ve $(1, -1)$'i $\varepsilon^2(1, -1)$'e götürür. Yani bu ortogonal yönleri $2 + \varepsilon^2$ ve $\varepsilon^2$ çarpanlarıyla uzatır. Koşul sayısı yaklaşık $2/\varepsilon^2 = 2 \cdot 10^{16}$'dır. Bu, 16 basamağın tutabileceği $10^{16}$'dan fazladır ve hesaplanan $A^{\mathsf T}A$'nın tekil çıkmasının nedeni budur.
 :::
 
 @fig:normal-vs-qr kuralı iş başında gösterir. Resimde kesin verilerle $[0, 1]$ aralığındaki 21 noktaya 1 ile 13 arasındaki derecelerden polinomlar uydurulmuştur, böylece artık 0'dır. Derece büyüdükçe $1, t, \dots, t^d$ sütunları doğrusal bağımlı olmaya yaklaşır ve $\kappa(A)$ yaklaşık 4'ten yaklaşık $10^{10}$'a büyür. QR'nin hatası $\kappa(A) \cdot 10^{-16}$ gibi büyür ve $10^{-7}$'nin altında kalır. Normal denklemlerin hatası logaritmik ölçekte yaklaşık iki kat hızlı büyür ve $\kappa(A) = 10^9$ civarında hesaplanan çözümde doğru tek bir basamak kalmaz.
@@ -57,7 +57,7 @@ Küçük bir artık, $\hat{\mathbf{x}}$'in doğru olduğu anlamına gelmez. $\ka
 :::
 
 ::: pitfall pit:lsq-units
-Koşul sayısı birimlere bağlıdır. $A$'nın bir sütunu kilometre, bir başkası milimetre cinsinden uzunluklar içeriyorsa $\kappa(A)$ yalnızca ölçekler yüzünden büyük olabilir. Her sütunu kendi uzunluğuna bölmek $\hat{\mathbf{x}}$'i yalnızca aynı çarpanlar kadar değiştirir ve çoğu zaman $\kappa(A)$'yı çok küçültür.
+Koşul sayısı birimlere bağlıdır. $A$'nın bir sütunu kilometre, bir başkası milimetre cinsinden uzunluklar içeriyorsa $\kappa(A)$ yalnızca ölçekler yüzünden büyük olabilir. Her sütunu kendi uzunluğuna bölmek $\hat{\mathbf{x}}$'i yalnızca aynı çarpanlarla ölçekler ve çoğu zaman $\kappa(A)$'yı çok küçültür.
 :::
 
 ::: check chk:conditioning

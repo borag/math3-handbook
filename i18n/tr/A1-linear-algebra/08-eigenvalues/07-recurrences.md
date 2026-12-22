@@ -44,7 +44,7 @@ $k = 10$ için: $\varphi^{10} \approx 122.992$ ve $\psi^{10} \approx 0.008$, dol
 
 @eq:eig-binet formülü [Binet formülü]{.idx}dür. Bütün $F_k$ sayıları tam sayıdır ama formül onları $\sqrt{5}$ ile yazar. $|\psi| < 1$ olduğundan, her $k \ge 0$ için $\psi^k/\sqrt{5}$ terimi büyüklükçe $1/2$'den küçüktür. Bu yüzden $F_k$, $\varphi^k/\sqrt{5}$'e en yakın tam sayıdır.
 
-Formül büyümeyi de açıklar. $\varphi$ özdeğeri $|\psi|$'den büyüktür, bu yüzden $\varphi^k$ içeren terim ağır basar. $\mathbf{u}_k$ vektörleri $\mathbf{v}_1 = (\varphi, 1)$ boyunca geçen doğruya doğru döner ve $k \to \infty$ iken
+Formül büyümeyi de açıklar. $\varphi$ özdeğeri $|\psi|$'den büyüktür, bu yüzden $\varphi^k$ içeren terim ağır basar. $\mathbf{u}_k$ vektörleri $\mathbf{v}_1 = (\varphi, 1)$ vektöründen geçen doğruya doğru döner ve $k \to \infty$ iken
 $$ \frac{F_{k+1}}{F_k} = \frac{\varphi^{k+1} - \psi^{k+1}}{\varphi^k - \psi^k} \longrightarrow \varphi $$
 olur. $\psi$ negatif olduğundan oran dönüşümlü olarak $\varphi$'nin üstünde ve altında kalır. @fig:fibonacci-growth iki olguyu da gösteriyor.
 
@@ -77,7 +77,7 @@ Kuralla kontrol edin: $a_4 = a_3 + 2a_2 = 3 + 2 = 5$ ve formül $(16 - 1)/3 = 5$
 :::
 
 ::: example ex:eig-repeated-root (Bir karşı örnek)
-$a_{k+2} = 4a_{k+1} - 4a_k$ bağıntısında $\lambda^2 - 4\lambda + 4 = (\lambda - 2)^2$ olur ve 2 katlı köktür. Eşlik matrisi $\begin{bmatrix} 4 & -4 \\ 1 & 0 \end{bmatrix}$ köşegenleştirilebilir değildir: $A - 2I = \begin{bmatrix} 2 & -4 \\ 1 & -2 \end{bmatrix}$ matrisinin rankı 1'dir. Sonuç uygulanamaz ve $c_1 2^k + c_2 2^k$ biçimi fazla dardır, çünkü hem $a_0 = 0$ hem $a_1 = 1$ değerini veremez. Bu başlangıçla çözümün $a_k = k\,2^{k-1}$ olduğunu kontrol edebilirsiniz. Genel olarak çift katlı bir $r$ kökü, @exr:eig-double-root alıştırmasının gösterdiği gibi $(c_1 + c_2 k)r^k$ çözümlerini verir.
+$a_{k+2} = 4a_{k+1} - 4a_k$ bağıntısında $\lambda^2 - 4\lambda + 4 = (\lambda - 2)^2$ olur ve katlı kök 2'dir. Eşlik matrisi $\begin{bmatrix} 4 & -4 \\ 1 & 0 \end{bmatrix}$ köşegenleştirilebilir değildir: $A - 2I = \begin{bmatrix} 2 & -4 \\ 1 & -2 \end{bmatrix}$ matrisinin rankı 1'dir. Sonuç uygulanamaz ve $c_1 2^k + c_2 2^k$ biçimi fazla dardır, çünkü hem $a_0 = 0$ hem $a_1 = 1$ değerini veremez. Bu başlangıçla çözümün $a_k = k\,2^{k-1}$ olduğunu kontrol edebilirsiniz. Genel olarak çift katlı bir $r$ kökü, @exr:eig-double-root alıştırmasının gösterdiği gibi $(c_1 + c_2 k)r^k$ çözümlerini verir.
 :::
 
 ::: pitfall pit:eig-recurrence-index

@@ -38,7 +38,7 @@ Her matris için $N(A)$'yı geren temel çözümleri ve $C(A)$ için bir denklem
 
 ::: exercise exr:f2-arithmetic {level=1}
 1. $\mathbb{F}_2^4$ içinde $(1, 0, 1, 1) + (1, 1, 0, 1)$ toplamını hesaplayın ve $\operatorname{span}((1, 1, 0, 0), (0, 1, 1, 0))$ kümesinin dört vektörünü sıralayın.
-2. 3'e bölümdeki kalanlar olan $\mathbb{F}_3 = \{0, 1, 2\}$ için toplama ve çarpma tablolarını yazın. Sıfırdan farklı her elemanın tersini bulun ve $\mathbb{F}_3$'ün bir cisim olduğu sonucuna varın.
+2. 3'e bölümden kalanlar olan $\mathbb{F}_3 = \{0, 1, 2\}$ için toplama ve çarpma tablolarını yazın. Sıfırdan farklı her elemanın tersini bulun ve $\mathbb{F}_3$'ün bir cisim olduğu sonucuna varın.
 3. $\mathbb{F}_3^2$ kaç vektör içerir? Orijinden geçen kaç doğrusu vardır?
 :::
 
@@ -62,7 +62,7 @@ $W$, her $k \ge 0$ için $a_{k+2} = a_{k+1} + 2a_k$ olan $(a_0, a_1, a_2, \dots)
 
 1. $W$'nin dizilerin uzayının bir alt uzayı olduğunu gösterin.
 2. $(1, r, r^2, r^3, \dots)$ dizisinin $W$ içinde olduğu $r$ sayılarını bulun.
-3. $W$'nin $a_0 = 0$, $a_1 = 3$ olan dizisini 2. kısımdaki dizilerin bir bileşimi olarak yazın. Sonra $a_k$ için bir formül verin.
+3. $W$'nin $a_0 = 0$, $a_1 = 3$ olan dizisini 2. maddedeki dizilerin bir bileşimi olarak yazın. Sonra $a_k$ için bir formül verin.
 :::
 
 ::: exercise exr:matrix-subspaces {level=2}

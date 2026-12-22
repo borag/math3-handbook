@@ -27,14 +27,14 @@ $W$, bir $V$ iç çarpım uzayının alt uzayı olsun.
 
 ::: proof
 1. Her $\mathbf{w}$ için $\langle \mathbf{0}, \mathbf{w} \rangle = 0$ olduğundan $\mathbf{0} \in W^{\perp}$. $\mathbf{u}$ ve $\mathbf{v}$, $W^{\perp}$ içinde ve $c$ bir sayı ise $W$'nin her $\mathbf{w}$ vektörü için $\langle \mathbf{u} + c\mathbf{v}, \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{w} \rangle + c\langle \mathbf{v}, \mathbf{w} \rangle = 0$. $\mathbf{v}$ hem $W$ içinde hem $W^{\perp}$ içindeyse kendisine ortogonaldir, yani $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ ve pozitiflikten $\mathbf{v} = \mathbf{0}$.
-2. $\mathbf{v}$ her $\mathbf{w}_i$'ye ortogonal ve $\mathbf{w} = c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ ise $\langle \mathbf{v}, \mathbf{w} \rangle = c_1\langle \mathbf{v}, \mathbf{w}_1 \rangle + \dots + c_k\langle \mathbf{v}, \mathbf{w}_k \rangle = 0$. Karşıt yön doğrudur, çünkü her $\mathbf{w}_i$ vektörü $W$ içindedir.
-3. $W$'nin her vektörüne ortogonal olan bir vektör, daha küçük olan $U$ kümesinin her vektörüne de ortogonaldir. Her vektör $\mathbf{0}$'a ortogonaldir. $V^{\perp}$ içindeki bir vektör hem $V$ içinde hem $V^{\perp}$ içindedir, bu yüzden 1. kısımdan $\mathbf{0}$'dır.
+2. $\mathbf{v}$ her $\mathbf{w}_i$'ye ortogonal ve $\mathbf{w} = c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ ise $\langle \mathbf{v}, \mathbf{w} \rangle = c_1\langle \mathbf{v}, \mathbf{w}_1 \rangle + \dots + c_k\langle \mathbf{v}, \mathbf{w}_k \rangle = 0$. Tersi de doğrudur, çünkü her $\mathbf{w}_i$ vektörü $W$ içindedir.
+3. $W$'nin her vektörüne ortogonal olan bir vektör, daha küçük olan $U$ kümesinin her vektörüne de ortogonaldir. Her vektör $\mathbf{0}$'a ortogonaldir. $V^{\perp}$ içindeki bir vektör hem $V$ içinde hem $V^{\perp}$ içindedir, bu yüzden 1. maddeden $\mathbf{0}$'dır.
 :::
 
-2\. kısım, $W^{\perp}$ hesabını sonlu bir denklem listesine çevirir: $W$'nin sonsuz sayıdaki vektörünün hepsine karşı değil, bir germe listesiyle denersiniz.
+2\. madde, $W^{\perp}$ hesabını sonlu bir denklem listesine çevirir: $W$'nin sonsuz sayıdaki vektörünün hepsine karşı değil, geren bir listeyle denersiniz.
 
 ::: example ex:orth-complements (Tümleyenler)
-1. $\mathbb{R}^3$ içinde $L$, $\mathbf{n} = (1, 2, 2)$ vektöründen geçen doğru olsun. O zaman 2. kısımdan $L^{\perp}$, $x + 2y + 2z = 0$ düzlemidir. @fig:complement-line-plane ikiliyi gösteriyor.
+1. $\mathbb{R}^3$ içinde $L$, $\mathbf{n} = (1, 2, 2)$ vektöründen geçen doğru olsun. O zaman 2. maddeden $L^{\perp}$, $x + 2y + 2z = 0$ düzlemidir. @fig:complement-line-plane ikiliyi gösteriyor.
 2. $\mathbb{R}^2$ içinde $x$ ekseninin tümleyeni $y$ eksenidir.
 3. $V$, derecesi en çok 1 olan polinomlar olsun ve $\langle p, q \rangle = \int_0^1 p q \, dx$ olsun. $W$ de sabitler olsun. $a + bx$ polinomu ancak ve ancak $\langle a + bx, 1 \rangle = a + b/2 = 0$ olduğunda $W^{\perp}$ içindedir. Böylece $W^{\perp}$, $x - \tfrac12$ ile gerilen doğrudur. Bu, @fig:function-angle içindeki (b) resminin fonksiyonudur.
 :::
@@ -45,7 +45,7 @@ $\mathbf{n} = (1, 2, 2)$ vektöründen geçen $L$ doğrusu ve tümleyeni $L^{\pe
 
 ## Dört alt uzay, yeniden
 
-$A\mathbf{x} = \mathbf{0}$ olduğunda $\mathbf{x}$ vektörü [[null-space|sıfır uzayı]] $N(A)$ içindedir. Satır satır bakarsak bu, $\mathbf{x}$'in $A$'nın her satırına ortogonal olduğunu söyler. Satırlar [[row-space|satır uzayını]] $C(A^{\mathsf T})$ gerer, bu yüzden @prop:orth-complement-subspace önermesinin 2. kısmı aşağıdaki ifadenin ilk yarısını verir.
+$A\mathbf{x} = \mathbf{0}$ olduğunda $\mathbf{x}$ vektörü [[null-space|sıfır uzayı]] $N(A)$ içindedir. Satır satır bakarsak bu, $\mathbf{x}$'in $A$'nın her satırına ortogonal olduğunu söyler. Satırlar [[row-space|satır uzayını]] $C(A^{\mathsf T})$ gerer, bu yüzden @prop:orth-complement-subspace önermesinin 2. maddesi aşağıdaki ifadenin ilk yarısını verir.
 
 ::: proposition prop:fundamental-orthogonality (Dört alt uzayın ortogonalliği)
 Her $m \times n$ matrisi $A$ için
@@ -53,10 +53,10 @@ $$ N(A) = C(A^{\mathsf T})^{\perp} \quad\text{uzay: } \mathbb{R}^n, \qquad N(A^{
 :::
 
 ::: proof
-$A\mathbf{x}$ vektörünün $i$. elemanı, $A$'nın $i$. satırı ile $\mathbf{x}$'in standart iç çarpımıdır. Yani $A\mathbf{x} = \mathbf{0}$ eşitliği ancak ve ancak $\mathbf{x}$ her satıra ortogonal olduğunda sağlanır. @prop:orth-complement-subspace önermesinin 2. kısmına göre bu da ancak ve ancak $\mathbf{x}$ vektörü $C(A^{\mathsf T})^{\perp}$ içinde olduğunda doğrudur. Aynısını $A$ yerine $A^{\mathsf T}$ için uygulayın: $A^{\mathsf T}$'nin satırları $A$'nın sütunlarıdır, dolayısıyla $N(A^{\mathsf T}) = C(A)^{\perp}$.
+$A\mathbf{x}$ vektörünün $i$. elemanı, $A$'nın $i$. satırı ile $\mathbf{x}$'in standart iç çarpımıdır. Yani $A\mathbf{x} = \mathbf{0}$ eşitliği ancak ve ancak $\mathbf{x}$ her satıra ortogonal olduğunda sağlanır. @prop:orth-complement-subspace önermesinin 2. maddesine göre bu da ancak ve ancak $\mathbf{x}$ vektörü $C(A^{\mathsf T})^{\perp}$ içinde olduğunda doğrudur. Aynısını $A$ yerine $A^{\mathsf T}$ için uygulayın: $A^{\mathsf T}$'nin satırları $A$'nın sütunlarıdır, dolayısıyla $N(A^{\mathsf T}) = C(A)^{\perp}$.
 :::
 
-@fig:row-null-orthogonal ilk yarıyı $2 \times 3$ bir matris için gösteriyor. İkinci yarı, [[left-null-space|sol sıfır uzayı]] adının nedenidir: $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ olan bir $\mathbf{y}$ vektörü her sütuna ortogonaldir. Resimdeki matris için $\operatorname{rank} A = 2$ olduğundan @eq:dim-column-null ile $\dim N(A) = 3 - 2 = 1$ ve $1 + 2 = 3$. Bu sayım bir rastlantı değildir.
+@fig:row-null-orthogonal ilk yarıyı $2 \times 3$ bir matris için gösteriyor. İkinci yarı, [[left-null-space|sol sıfır uzayı]] adının nedenidir: $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ olan bir $\mathbf{y}$ vektörü her sütuna ortogonaldir. Resimdeki matris için $\operatorname{rank} A = 2$ olduğundan @eq:dim-column-null gereğince $\dim N(A) = 3 - 2 = 1$ ve $1 + 2 = 3$. Bu sayım bir rastlantı değildir.
 
 ::: figure fig:row-null-orthogonal {fig=a1-row-null-orthogonal width=0.6}
 Satırları $(1, 0, -1)$ ve $(1, 1, 1)$ olan $A$ için satır uzayı $C(A^{\mathsf T})$, $\mathbb{R}^3$ içinde bir düzlemdir ve sıfır uzayı $N(A)$, $(1, -2, 1)$ vektöründen geçen doğrudur. Doğru, düzleme dik açıyla durur.
@@ -70,11 +70,11 @@ $$ \mathbb{R}^n = W \oplus W^{\perp}, \qquad \dim W + \dim W^{\perp} = n, \qquad
 :::
 
 ::: proof
-$k = \dim W$ olsun ve $\mathbf{w}_1, \dots, \mathbf{w}_k$, $W$'nin bir tabanı olsun. $k = 0$ ise $W^{\perp} = \mathbb{R}^n$ olur ve üç iddia da doğrudur. $A$, satırları $\mathbf{w}_1^{\mathsf T}, \dots, \mathbf{w}_k^{\mathsf T}$ olan $k \times n$ matrisi olsun. O zaman $C(A^{\mathsf T}) = W$ ve @prop:fundamental-orthogonality ile $W^{\perp} = N(A)$. Satırlar bağımsızdır, dolayısıyla @thm:row-rank-column-rank ile $\operatorname{rank} A = \dim C(A^{\mathsf T}) = k$. @eq:dim-column-null ile
+$k = \dim W$ olsun ve $\mathbf{w}_1, \dots, \mathbf{w}_k$, $W$'nin bir tabanı olsun. $k = 0$ ise $W^{\perp} = \mathbb{R}^n$ olur ve üç iddia da doğrudur. $A$, satırları $\mathbf{w}_1^{\mathsf T}, \dots, \mathbf{w}_k^{\mathsf T}$ olan $k \times n$ matrisi olsun. O zaman $C(A^{\mathsf T}) = W$ ve @prop:fundamental-orthogonality gereğince $W^{\perp} = N(A)$. Satırlar bağımsızdır, dolayısıyla @thm:row-rank-column-rank gereğince $\operatorname{rank} A = \dim C(A^{\mathsf T}) = k$. @eq:dim-column-null gereğince
 $$ \dim W^{\perp} = \dim N(A) = n - \operatorname{rank} A = n - k . $$
-$W \cap W^{\perp} = \{\mathbf{0}\}$ olduğundan @thm:direct-sum-criterion ile $W + W^{\perp}$ toplamı direkttir. @thm:dimension-of-sum ile $\dim(W + W^{\perp}) = \dim W + \dim W^{\perp} - \dim(W \cap W^{\perp}) = k + (n - k) - 0 = n$ ve @prop:subspace-dimension ile $W + W^{\perp} = \mathbb{R}^n$.
+$W \cap W^{\perp} = \{\mathbf{0}\}$ olduğundan @thm:direct-sum-criterion gereğince $W + W^{\perp}$ toplamı direkttir. @thm:dimension-of-sum gereğince $\dim(W + W^{\perp}) = \dim W + \dim W^{\perp} - \dim(W \cap W^{\perp}) = k + (n - k) - 0 = n$ ve @prop:subspace-dimension gereğince $W + W^{\perp} = \mathbb{R}^n$.
 
-Son iddia için, $W$'nin her $\mathbf{w}$ vektörü $W^{\perp}$'nin her vektörüne ortogonaldir, yani $W \subseteq (W^{\perp})^{\perp}$. İkinci iddiayı $W^{\perp}$'ye uygularsak $\dim (W^{\perp})^{\perp} = n - (n - k) = k = \dim W$ bulunur. $(W^{\perp})^{\perp}$ içinde aynı boyutlu bir alt uzay, @prop:subspace-dimension ile onun tamamıdır.
+Son iddia için, $W$'nin her $\mathbf{w}$ vektörü $W^{\perp}$'nin her vektörüne ortogonaldir, yani $W \subseteq (W^{\perp})^{\perp}$. İkinci iddiayı $W^{\perp}$'ye uygularsak $\dim (W^{\perp})^{\perp} = n - (n - k) = k = \dim W$ bulunur. $(W^{\perp})^{\perp}$ içinde aynı boyutlu bir alt uzay, @prop:subspace-dimension gereğince onun tamamıdır.
 :::
 
 ::: lean thm:complement
@@ -85,7 +85,7 @@ Son iddia için, $W$'nin her $\mathbf{w}$ vektörü $W^{\perp}$'nin her vektör�
 $W = C(A^{\mathsf T})$ alınırsa teorem, $N(A)$ ile $C(A^{\mathsf T})$'nin $\mathbb{R}^n$'yi ayırdığını ve satır uzayının sıfır uzayının tümleyeni olduğunu söyler: $C(A^{\mathsf T}) = N(A)^{\perp}$. $\mathbb{R}^n$ içindeki her $\mathbf{x}$ vektörü, satır uzayında olan $\mathbf{x}_r$ ile sıfır uzayında olan $\mathbf{x}_n$ için $\mathbf{x}_r + \mathbf{x}_n$ biçimindedir ve $A\mathbf{x} = A\mathbf{x}_r$. Aynı biçimde $\mathbb{R}^m = C(A) \oplus N(A^{\mathsf T})$. Bu, Bölüm 5'in vaadidir ve @fig:four-subspaces resminde artık dik açılar vardır.
 
 ::: example ex:orth-complement-r4 ($\mathbb{R}^4$ içinde bir tümleyen)
-$W$, $\mathbb{R}^4$ içinde $\mathbf{w}_1 = (1, 1, 0, 0)$ ve $\mathbf{w}_2 = (0, 1, 1, 1)$ vektörlerinin germesi olsun. $W^{\perp}$ için bir taban bulun.
+$W$, $\mathbb{R}^4$ içinde $\mathbf{w}_1 = (1, 1, 0, 0)$ ve $\mathbf{w}_2 = (0, 1, 1, 1)$ vektörlerinin gerdiği alt uzay olsun. $W^{\perp}$ için bir taban bulun.
 
 $\mathbf{x}$ vektörü, $x_1 + x_2 = 0$ ve $x_2 + x_3 + x_4 = 0$ olduğunda $W^{\perp}$ içindedir. Bu, satırları $\mathbf{w}_1$ ve $\mathbf{w}_2$ olan $A\mathbf{x} = \mathbf{0}$ sistemidir. Matris zaten basamak biçimindedir. Pivotlar 1. ve 2. sütundadır, serbest değişkenler $x_3$ ve $x_4$'tür. Temel çözümler
 $$ \mathbf{s}_1 = (1, -1, 1, 0) \quad (x_3 = 1, x_4 = 0), \qquad \mathbf{s}_2 = (1, -1, 0, 1) \quad (x_3 = 0, x_4 = 1) . $$

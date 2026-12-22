@@ -20,16 +20,16 @@ Matrisin 1. sütunu şehir halkının nereye gittiğini söyler: $\%90$'ı kalı
 
 $1, \dots, n$ diye numaralanmış $n$ durum düşünün: yerler, hava durumları, web sayfaları. $p_{ij}$ elemanı, tek adımda $j$ durumundan $i$ durumuna geçme olasılığıdır. **Markov zinciri** (Markov chain), şu koşulu sağlayan $\mathbf{x}_0, \mathbf{x}_1, \mathbf{x}_2, \dots$ olasılık vektörleri dizisidir:
 $$ \mathbf{x}_{k+1} = P\mathbf{x}_k , \qquad \text{dolayısıyla} \qquad \mathbf{x}_k = P^k\mathbf{x}_0 . $$ {#eq:mk-chain}
-$\mathbf{x}_k$ vektörünün $i$ elemanı, sürecin $k$ adım sonra $i$ durumunda olma olasılığıdır. Büyük bir nüfusun her üyesi $P$ olasılıklarıyla kendi başına hareket ediyorsa, bu eleman aynı zamanda nüfusun $i$ durumundaki payıdır.
+$\mathbf{x}_k$ vektörünün $i$. elemanı, sürecin $k$ adım sonra $i$ durumunda olma olasılığıdır. Büyük bir nüfusun her üyesi $P$ olasılıklarıyla kendi başına hareket ediyorsa, bu eleman aynı zamanda nüfusun $i$ durumundaki payıdır.
 
-$\mathbf{1} = (1, 1, \dots, 1)$ olsun. $\mathbf{x}$ vektörünün elemanlarının toplamı $\mathbf{1} \cdot \mathbf{x}$ değeridir ve $P$ matrisinin sütunlarının toplamı ancak ve ancak $\mathbf{1}^{\mathsf T}P = \mathbf{1}^{\mathsf T}$ ise 1 olur. Olasılık üzerine yazılmış birçok kitap devriği kullanır: $i$ durumundan geçişlerin olasılıklarını $i$ satırına yazar ve satır vektörlerini sağdan çarpar. İki biçim de aynı zincirleri tanımlar. Bu kitap sütunları kullanır, çünkü bu ciltteki her matris gibi $P$ de soldan etki eder.
+$\mathbf{1} = (1, 1, \dots, 1)$ olsun. $\mathbf{x}$ vektörünün elemanlarının toplamı $\mathbf{1} \cdot \mathbf{x}$ değeridir ve $P$ matrisinin her sütununun toplamı ancak ve ancak $\mathbf{1}^{\mathsf T}P = \mathbf{1}^{\mathsf T}$ ise 1 olur. Olasılık üzerine yazılmış birçok kitap devriği kullanır: $i$ durumundan geçişlerin olasılıklarını $i$. satıra yazar ve satır vektörlerini sağdan çarpar. İki biçim de aynı zincirleri tanımlar. Bu kitap sütunları kullanır, böylece bu ciltteki her matris gibi $P$ de soldan etki eder.
 
 ::: proposition prop:mk-probability (Bir zincir olasılık vektörü olarak kalır)
 $P$ bir stokastik matris ve $\mathbf{x}$ bir olasılık vektörü ise $P\mathbf{x}$ de bir olasılık vektörüdür. İki stokastik matrisin çarpımı stokastiktir, dolayısıyla her $P^k$ kuvveti stokastiktir.
 :::
 
 ::: proof
-$P\mathbf{x}$ vektörünün elemanları, en az 0 olan sayıların çarpımlarının toplamlarıdır, dolayısıyla en az 0'dır. Toplamları $\mathbf{1}^{\mathsf T}P\mathbf{x} = \mathbf{1}^{\mathsf T}\mathbf{x} = 1$ olur. $P$ ve $Q$ iki stokastik matris ise $PQ$ matrisinin her sütunu, $P$ ile $Q$'nun bir sütununun çarpımıdır ve ilk kısma göre bir olasılık vektörüdür. $k$ üzerinden tümevarım, $P^k$ için iddiayı verir.
+$P\mathbf{x}$ vektörünün elemanları, en az 0 olan sayıların çarpımlarının toplamlarıdır, dolayısıyla en az 0'dır. Toplamları $\mathbf{1}^{\mathsf T}P\mathbf{x} = \mathbf{1}^{\mathsf T}\mathbf{x} = 1$ olur. $P$ ve $Q$ iki stokastik matris ise $PQ$ matrisinin her sütunu, $P$ ile $Q$'nun bir sütununun çarpımıdır ve ilk iddiaya göre bir olasılık vektörüdür. $k$ üzerinden tümevarım, $P^k$ için iddiayı verir.
 :::
 
 ::: lean prop:mk-probability
@@ -50,14 +50,14 @@ $P$, $n \times n$ boyutlu bir stokastik matris olsun. O zaman 1, $P$'nin bir öz
 :::
 
 ::: proof
-$P - I$ matrisinin satırlarının toplamı sıfır satırdır, çünkü $\mathbf{1}^{\mathsf T}(P - I) = \mathbf{1}^{\mathsf T} - \mathbf{1}^{\mathsf T}$. Böylece $P - I$ matrisinin satırları bağımlıdır, $P - I$ tekildir ve @thm:eigenvalue-root gereği 1 bir özdeğerdir.
+$P - I$ matrisinin satırlarının toplamı sıfır satırdır, çünkü $\mathbf{1}^{\mathsf T}(P - I) = \mathbf{1}^{\mathsf T} - \mathbf{1}^{\mathsf T}$. Böylece $P - I$ matrisinin satırları bağımlıdır, $P - I$ tekildir ve @thm:eigenvalue-root gereğince 1 bir özdeğerdir.
 
 $P\mathbf{v} = \lambda\mathbf{v}$ ve $\mathbf{v} \ne \mathbf{0}$ olsun; $\lambda$ gerçek değilse elemanlar karmaşıktır. Her $i$ için karmaşık sayılarda üçgen eşitsizliği şunu verir:
 $$ |\lambda|\,|v_i| = \Bigl| \sum_j p_{ij}v_j \Bigr| \le \sum_j p_{ij}|v_j| . $$
-Bu eşitsizlikleri $i$ üzerinden toplayın. $\sum_i p_{ij}$ sütun toplamları 1'dir, dolayısıyla sağ taraf $\sum_j |v_j|$ olarak toplanır ve $|\lambda| \sum_i |v_i| \le \sum_j |v_j|$ olur. $\sum_j |v_j|$ toplamı pozitiftir, dolayısıyla $|\lambda| \le 1$.
+Bu eşitsizlikleri $i$ üzerinden toplayın. $\sum_i p_{ij}$ sütun toplamları 1'dir, dolayısıyla sağ tarafların toplamı $\sum_j |v_j|$ olur ve $|\lambda| \sum_i |v_i| \le \sum_j |v_j|$ olur. $\sum_j |v_j|$ toplamı pozitiftir, dolayısıyla $|\lambda| \le 1$.
 :::
 
-İlk kısmın ispatı, 1 özdeğerini özvektörünü bulmadan bulur. $P^{\mathsf T}$ matrisinin özvektörü kolaydır: $P^{\mathsf T}\mathbf{1} = \mathbf{1}$. İlginç olan, $P$'nin kendi özvektörüdür.
+İlk iddianın ispatı, 1 özdeğerini özvektörünü bulmadan bulur. $P^{\mathsf T}$ matrisinin özvektörü kolaydır: $P^{\mathsf T}\mathbf{1} = \mathbf{1}$. İlginç olan, $P$'nin kendi özvektörüdür.
 
 ::: definition def:steady-state (Durağan durum)
 Bir $P$ stokastik matrisinin **durağan durum**u (steady state), $P\mathbf{q} = \mathbf{q}$ olan bir $\mathbf{q}$ olasılık vektörüdür.
@@ -103,7 +103,7 @@ $P$, tüm elemanları pozitif olan bir stokastik matris olsun. O zaman:
 3. her $\mathbf{x}$ olasılık vektörü için $P^k\mathbf{x}$ vektörleri $k \to \infty$ iken $\mathbf{q}$'ya yakınsar.
 :::
 
-Oskar Perron, elemanları pozitif her matris için daha güçlü bir teorem ispatladı [@perron1907]. Teoremi burada ifade eder ve kullanırız, A2 cildi onu negatif olmayan matrisler bölümünde ispatlar. Teorem düzenli bir zincir için de geçerlidir: onu elemanları pozitif olan $P^m$ matrisine uygulayın. 3. kısmı, köşegenleştirilebilir bir $P$ için 2. kısımdan @ex:mk-city içindeki gibi ispatlayabiliriz. Bir özvektör tabanında $\mathbf{x} = c_1\mathbf{q} + c_2\mathbf{v}_2 + \dots + c_n\mathbf{v}_n$ yazın. O zaman
+Oskar Perron, elemanları pozitif her matris için daha güçlü bir teorem ispatladı [@perron1907]. Teoremi burada ifade eder ve kullanırız, A2 cildi onu negatif olmayan matrisler bölümünde ispatlar. Teorem düzenli bir zincir için de geçerlidir: onu elemanları pozitif olan $P^m$ matrisine uygulayın. 3. maddeyi, köşegenleştirilebilir bir $P$ için 2. maddeden @ex:mk-city içindeki gibi ispatlayabiliriz. Bir özvektör tabanında $\mathbf{x} = c_1\mathbf{q} + c_2\mathbf{v}_2 + \dots + c_n\mathbf{v}_n$ yazın. O zaman
 $$ P^k\mathbf{x} = c_1\mathbf{q} + c_2\lambda_2^k\mathbf{v}_2 + \dots + c_n\lambda_n^k\mathbf{v}_n , $$ {#eq:mk-expansion}
 olur ve $|\lambda_i| < 1$ olduğundan $i \ge 2$ için her $\lambda_i^k \to 0$ olur. $c_1\mathbf{q}$ limiti bir olasılık vektörüdür, çünkü her $P^k\mathbf{x}$ bir olasılık vektörüdür, dolayısıyla $c_1 = 1$. @eq:mk-expansion daha fazlasını gösterir: hata $|\lambda_2|^k$ gibi küçülür; burada $\lambda_2$, büyüklükçe ikinci en büyük özdeğerdir.
 
@@ -134,7 +134,7 @@ for k := 1; k <= max; k++ {
 return x, max
 ```
 
-Düzenli bir zincirde @eq:mk-expansion, hatanın her adımda yaklaşık $|\lambda_2|$ kadar küçüldüğünü gösterir. Yöntem yaklaşık $\log \varepsilon / \log |\lambda_2|$ adım ister. Hava zinciri için $\varepsilon = 10^{-10}$ ve $|\lambda_2| = 0.4$ ile bu 26 adımdır. Her adım $P$ ile bir çarpıma mal olur ve seyrek bir $P$ için bu ucuzdur.
+Düzenli bir zincirde @eq:mk-expansion, hatanın her adımda yaklaşık $|\lambda_2|$ katına indiğini gösterir. Yöntem yaklaşık $\log \varepsilon / \log |\lambda_2|$ adım ister. Hava zinciri için $\varepsilon = 10^{-10}$ ve $|\lambda_2| = 0.4$ ile bu 26 adımdır. Her adım $P$ ile bir çarpıma mal olur ve seyrek bir $P$ için bu ucuzdur.
 
 ::: pitfall pit:mk-rows (Satırlar mı sütunlar mı)
 Bu kitapta $P$'nin sütunlarının toplamı 1'dir ve $P$ sütun vektörlerine etki eder. Bir tablo her durumdan çıkan geçişlerin olasılıklarını satırlarında veriyorsa, bu kısmın formüllerini kullanmadan önce tablonun devriğini alın. $\begin{bmatrix} 0.5 & 0.5 \\ 0.5 & 0.5 \end{bmatrix}$ gibi hem satırlarının hem sütunlarının toplamı 1 olan bir matris farkı gizler.
@@ -146,6 +146,6 @@ Bir program 1 özdeğeri için uzunluğu 1 olan ya da işareti negatif bir özve
 
 ::: check chk:mk-chains
 1. $\begin{bmatrix} 0.5 & 0.4 \\ 0.5 & 0.4 \end{bmatrix}$ matrisi stokastik mi? $\begin{bmatrix} 0.6 & 0.3 \\ 0.4 & 0.7 \end{bmatrix}$ matrisi stokastik mi? Stokastik olanın durağan durumunu bulun.
-2. Stokastik bir $3 \times 3$ matrisin özdeğerleri 1, 0.5 ve $-0.9$'dur. Zincir durağan durumuna $10^{-6}$ kadar yaklaşmak için yaklaşık kaç adım ister?
+2. Stokastik bir $3 \times 3$ matrisin özdeğerleri 1, 0.5 ve $-0.9$'dur. Zincirin durağan durumuna uzaklığının $10^{-6}$'ya inmesi için yaklaşık kaç adım gerekir?
 3. Bir stokastik matris neden 2 özdeğerine sahip olamaz?
 :::

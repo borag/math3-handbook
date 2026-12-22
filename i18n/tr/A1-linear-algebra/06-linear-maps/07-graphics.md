@@ -14,7 +14,7 @@ reviewed_by: ""
 $\mathbb{R}^n$ içindeki $\mathbf{x} = (x_1, \dots, x_n)$ noktasının **homojen koordinatlar**ı (homogeneous coordinates) $n + 1$ sayıdan oluşan $(x_1, \dots, x_n, 1)$ dizisidir. Daha genel olarak, $\mathbb{R}^{n+1}$ içindeki ve $w \neq 0$ olan her $(y_1, \dots, y_n, w)$ vektörü, $\mathbb{R}^n$ içindeki $(y_1/w, \dots, y_n/w)$ noktasını verir.
 :::
 
-Demek ki bir noktanın birçok homojen koordinatı vardır: $(1, 2, 1)$, $(2, 4, 2)$ ve $(-3, -6, -3)$ düzlemdeki $(1, 2)$ noktasını verir. Noktayı bulmak için son elemana böleriz. Aşağıdaki perspektif izdüşümü bu serbestliği kullanır. Düzlemde fazladan elemanı üçüncü koordinat olarak, uzayda dördüncü koordinat $w$ olarak yazarız.
+Demek ki bir noktanın birçok homojen koordinatı vardır: $(1, 2, 1)$, $(2, 4, 2)$ ve $(-3, -6, -3)$'ün üçü de düzlemdeki $(1, 2)$ noktasını verir. Noktayı bulmak için son elemana böleriz. Aşağıdaki perspektif izdüşümü bu serbestliği kullanır. Düzlemde fazladan elemanı üçüncü koordinat olarak, uzayda dördüncü koordinat $w$ olarak yazarız.
 
 Düzlemin $(a, b)$ kadar ötelenmesi artık bir matris çarpımı olur:
 $$ \begin{bmatrix} 1 & 0 & a \\ 0 & 1 & b \\ 0 & 0 & 1 \end{bmatrix}\begin{bmatrix} x \\ y \\ 1 \end{bmatrix} = \begin{bmatrix} x + a \\ y + b \\ 1 \end{bmatrix} . $$
@@ -54,7 +54,7 @@ Kontrol olarak $M(2, 1, 1) = (2, 1, 1)$: merkez yerinden oynamaz.
 
 ## Bir görüntü işleyicinin hattı
 
-Uzayda matrisler $4 \times 4$'tür. Bir sahneyi çizen programın parçası olan görüntü işleyici, @fig:graphics-pipeline içinde gösterildiği gibi her nesneyi üç adımdan geçirir. [Model matrisi]{.idx} nesneyi bir ölçekleme, bir dönme ve bir öteleme ile dünyaya yerleştirir. [Görünüm matrisi]{.idx} dünyayı, kamera orijinde olacak ve negatif $z$ ekseni boyunca bakacak şekilde taşır. [İzdüşüm matrisi]{.idx} görünümü ekrana yansıtır.
+Uzayda matrisler $4 \times 4$'tür. Bir sahneyi çizen programın parçası olan görüntü işleyici, @fig:graphics-pipeline içinde gösterildiği gibi her nesneyi üç adımdan geçirir. [Model matrisi]{.idx} nesneyi bir ölçekleme, bir dönme ve bir öteleme ile dünyaya yerleştirir. [Görünüm matrisi]{.idx} dünyayı, kamera orijinde olacak ve negatif $z$ ekseni boyunca bakacak şekilde taşır. [İzdüşüm matrisi]{.idx} görünümü ekrana gönderir.
 
 ::: figure fig:graphics-pipeline {fig=a1-graphics-pipeline width=0.95}
 Bir görüntü işleyicinin adımları. (a) Kendi model koordinatlarında bir küp, bir köşesi orijinde. (b) Model matrisi onu dünyaya yerleştirir ve görünüm koordinatlarının orijinde bir nokta olarak çizilen kamera ona bakar; köşelerden kameraya ışınlar gider. (c) İzdüşüm küpü ekrana çizer ve uzak yüz yakın yüzden küçük görünür.
@@ -66,7 +66,7 @@ Bir sahnenin, köşe denen milyonlarca noktası olabilir. @prop:affine-matrix ve
 
 Gözü orijine koyun, negatif $z$ ekseni boyunca baksın ve ekranı gözün $d$ kadar önünde, $z = -d$ düzlemine koyun. Gözden $z < 0$ olan bir $(x, y, z)$ noktasına giden ışın ekranı şu noktada keser:
 $$ \left( \frac{d\,x}{-z},\ \frac{d\,y}{-z} \right) , $$ {#eq:perspective}
-benzer üçgenlerle: nokta $-z$ derinliğinde, ekran $d$ derinliğinde olduğundan bütün uzaklıklar $d/(-z)$ kadar küçülür. @fig:perspective bunu yandan gösteriyor. Dönüşüm $z$'ye böler, bu yüzden doğrusal da değildir, afin de değildir: uzak bir nesne küçük görünür. Ama homojen koordinatlarda bölme bedavadır. Şu matris
+Bu, benzer üçgenlerden çıkar: nokta $-z$ derinliğinde, ekran $d$ derinliğinde olduğundan bütün uzaklıklar $d/(-z)$ katına iner. @fig:perspective bunu yandan gösteriyor. Dönüşüm $z$'ye böler, bu yüzden doğrusal da değildir, afin de değildir: uzak bir nesne küçük görünür. Ama homojen koordinatlarda bölme bedavadır. Şu matris
 $$ P = \begin{bmatrix} d & 0 & 0 & 0 \\ 0 & d & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & -1 & 0 \end{bmatrix} $$
 $(x, y, z, 1)$'i $(d\,x,\ d\,y,\ 1,\ -z)$'ye gönderir. Bu vektörde $w = -z$'dir ve $w$'ye bölmek $\bigl(d\,x/(-z),\ d\,y/(-z),\ 1/(-z)\bigr)$ noktasını verir. İlk iki elemanı @eq:perspective ifadesidir. Üçüncü eleman $1/(-z)$ göze yakın noktalar için daha büyüktür, bu yüzden görüntü işleyici hangi yüzeyin hangisini gizlediğine karar vermek için onu kullanabilir.
 
@@ -182,7 +182,7 @@ func Project(p Vec4) (x, y float64, ok bool) {
 Gerçek görüntü işleyiciler iki sayı daha içeren bir izdüşüm matrisi kullanır: çizdikleri en yakın ve en uzak derinlik. Derinliği sabit bir aralığa ölçeklerler. Biçimi buradaki $P$ ile aynıdır: son satır $-z$'yi $w$'ye kopyalar. Dosyanın testleri yukarıdaki örneği, kaçış noktasını ve adımların sırasını kontrol eder.
 
 ::: pitfall pit:transform-order
-Çarpanların sırası önemlidir. Orijin etrafında dönüp sonra ötelemek, önce ötelemekle sonra dönmekle aynı değildir: ikincisi nesneyi orijin çevresinde bir çember üzerinde dolaştırır. Çarpımı ilk adım sağda olacak şekilde yazın ya da adımları kendi sıralarında alan `Compose` gibi bir fonksiyon kullanın.
+Çarpanların sırası önemlidir. Orijin etrafında döndürüp sonra ötelemek, önce öteleyip sonra döndürmekle aynı değildir: ikincisi nesneyi orijin çevresinde bir çember üzerinde dolaştırır. Çarpımı ilk adım sağda olacak şekilde yazın ya da adımları kendi sıralarında alan `Compose` gibi bir fonksiyon kullanın.
 :::
 
 ::: pitfall pit:w-zero

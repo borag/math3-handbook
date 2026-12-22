@@ -12,7 +12,7 @@ $(3, 4)$ okunun uzunluğu nedir? Bu ok, dik kenarları 3 ve 4 olan bir dik üçg
 $\mathbf{a} = (1, 2, 2)$ oku, ayrıtları 1, 2 ve 2 olan bir kutunun köşegenidir. Pisagor teoremini iki kez kullanmak uzunluğunu 3 olarak verir.
 :::
 
-Her durumda uzunluğun karesi, elemanların karelerinin toplamıdır. Bu toplam, bu kısmın konusu olan iki vektörün çarpımının $\mathbf{u} = \mathbf{v}$ durumudur.
+Her durumda uzunluğun karesi, elemanların karelerinin toplamıdır. Bu toplam, iki vektörün, bu kısmın konusu olan çarpımının $\mathbf{u} = \mathbf{v}$ durumudur.
 
 ::: definition def:dot-product (İç çarpım)
 $\mathbf{u} = (u_1, \dots, u_n)$ ve $\mathbf{v} = (v_1, \dots, v_n)$, $\mathbb{R}^n$ içinde vektörler olsun. Bunların **iç çarpım**ı (dot product) şu sayıdır:
@@ -26,11 +26,11 @@ $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbb{R}^n$ içinde vektörler ve $
 
 1. $\mathbf{u} \cdot \mathbf{v} = \mathbf{v} \cdot \mathbf{u}$;
 2. $(\mathbf{u} + \mathbf{v}) \cdot \mathbf{w} = \mathbf{u} \cdot \mathbf{w} + \mathbf{v} \cdot \mathbf{w}$ ve $(c\mathbf{u}) \cdot \mathbf{v} = c(\mathbf{u} \cdot \mathbf{v})$;
-3. $\mathbf{v} \cdot \mathbf{v} \geq 0$ olur ve $\mathbf{v} \cdot \mathbf{v} = 0$ ancak ve ancak $\mathbf{v} = \mathbf{0}$ ise.
+3. $\mathbf{v} \cdot \mathbf{v} \geq 0$ olur ve ancak ve ancak $\mathbf{v} = \mathbf{0}$ ise $\mathbf{v} \cdot \mathbf{v} = 0$ olur.
 :::
 
 ::: proof
-1\. kural, her $i$ için $u_i v_i = v_i u_i$ olduğu için doğrudur. 2. kural için $(\mathbf{u} + \mathbf{v}) \cdot \mathbf{w} = \sum_i (u_i + v_i) w_i = \sum_i u_i w_i + \sum_i v_i w_i$ ve $(c\mathbf{u}) \cdot \mathbf{v} = \sum_i c u_i v_i = c \sum_i u_i v_i$ olur. 3. kural için $\mathbf{v} \cdot \mathbf{v} = v_1^2 + \dots + v_n^2$ bir kareler toplamıdır, bu yüzden en az 0'dır. Hepsi en az 0 olan sayıların toplamı ancak her biri 0 olduğunda 0 olur ve $v_i^2 = 0$ ancak $v_i = 0$ olduğunda doğrudur. Böylece $\mathbf{v} \cdot \mathbf{v} = 0$ ancak ve ancak $\mathbf{v}$ vektörünün her elemanı 0 ise.
+1\. kural, her $i$ için $u_i v_i = v_i u_i$ olduğu için doğrudur. 2. kural için $(\mathbf{u} + \mathbf{v}) \cdot \mathbf{w} = \sum_i (u_i + v_i) w_i = \sum_i u_i w_i + \sum_i v_i w_i$ ve $(c\mathbf{u}) \cdot \mathbf{v} = \sum_i c u_i v_i = c \sum_i u_i v_i$ olur. 3. kural için $\mathbf{v} \cdot \mathbf{v} = v_1^2 + \dots + v_n^2$ bir kareler toplamıdır, bu yüzden en az 0'dır. Hepsi en az 0 olan sayıların toplamı ancak her biri 0 olduğunda 0 olur ve $v_i^2 = 0$ ancak $v_i = 0$ olduğunda doğrudur. Böylece ancak ve ancak $\mathbf{v}$ vektörünün her elemanı 0 ise $\mathbf{v} \cdot \mathbf{v} = 0$ olur.
 :::
 
 1\. ve 2. kurallara göre iç çarpım, iki yerinin her birinde doğrusaldır. Özellikle, her $\mathbf{u}$ ve $\mathbf{v}$ vektörü için
@@ -46,11 +46,11 @@ $\mathbb{R}^n$ içindeki bir $\mathbf{v}$ vektörünün **uzunluk**u (length), $
 $\mathbf{v} \cdot \mathbf{v} \geq 0$ olduğu için karekök vardır. $\mathbb{R}^2$ ve $\mathbb{R}^3$ içinde uzunluk, bu kısmın başındaki hesaba göre okun uzunluğudur. $\mathbb{R}^n$ içinde ölçülecek bir ok yoktur ve sözcüğün anlamını tanım verir.
 
 ::: proposition prop:length-rules (Uzunluğun kuralları)
-$\mathbf{v}$, $\mathbb{R}^n$ içinde bir vektör ve $c$ bir gerçek sayı olsun. O zaman $\lVert c\mathbf{v} \rVert = |c| \, \lVert \mathbf{v} \rVert$ olur ve $\lVert \mathbf{v} \rVert = 0$ ancak ve ancak $\mathbf{v} = \mathbf{0}$ ise.
+$\mathbf{v}$, $\mathbb{R}^n$ içinde bir vektör ve $c$ bir gerçek sayı olsun. O zaman $\lVert c\mathbf{v} \rVert = |c| \, \lVert \mathbf{v} \rVert$ olur ve ancak ve ancak $\mathbf{v} = \mathbf{0}$ ise $\lVert \mathbf{v} \rVert = 0$ olur.
 :::
 
 ::: proof
-@prop:dot-product-rules uyarınca $(c\mathbf{v}) \cdot (c\mathbf{v}) = c^2 (\mathbf{v} \cdot \mathbf{v})$ olur. Karekök alın: $\sqrt{c^2} = |c|$ olduğu için $\lVert c\mathbf{v} \rVert = |c| \, \lVert \mathbf{v} \rVert$ bulunur. İkinci iddia, @prop:dot-product-rules içindeki 3. kuraldır, çünkü $\sqrt{x} = 0$ ancak ve ancak $x = 0$ ise.
+@prop:dot-product-rules gereğince $(c\mathbf{v}) \cdot (c\mathbf{v}) = c^2 (\mathbf{v} \cdot \mathbf{v})$ olur. Karekök alın: $\sqrt{c^2} = |c|$ olduğu için $\lVert c\mathbf{v} \rVert = |c| \, \lVert \mathbf{v} \rVert$ bulunur. İkinci iddia, @prop:dot-product-rules içindeki 3. kuraldır, çünkü ancak ve ancak $x = 0$ ise $\sqrt{x} = 0$ olur.
 :::
 
 $\mathbf{v} \neq \mathbf{0}$ ise, $c = 1 / \lVert \mathbf{v} \rVert$ ile birinci kurala göre $\mathbf{v} / \lVert \mathbf{v} \rVert$, $\mathbf{v}$ yönünde bir birim vektördür. $\mathbf{v} = (3, 4)$ için bu vektör $(\tfrac35, \tfrac45)$ olur. @sec:linear-combinations kısmındaki standart birim vektörler $\mathbf{e}_i$ birim vektörlerdir.
@@ -68,10 +68,10 @@ $\mathbf{u}$ ve $\mathbf{v}$, $\mathbb{R}^n$ içinde ortogonal vektörler olsun.
 :::
 
 ::: proof
-@eq:expand-square uyarınca $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2$ olur ve ortadaki terim 0'dır.
+@eq:expand-square gereğince $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2$ olur ve ortadaki terim 0'dır.
 :::
 
-Sıfır vektörü her vektöre ortogonaldır. $(2, 1)$ ve $(-1, 2)$ vektörleri ortogonaldır, çünkü $-2 + 2 = 0$. $(1, 1, 0)$ ve $(1, -1, 5)$ vektörleri de öyledir.
+Sıfır vektörü her vektöre ortogonaldir. $(2, 1)$ ve $(-1, 2)$ vektörleri ortogonaldir, çünkü $-2 + 2 = 0$. $(1, 1, 0)$ ve $(1, -1, 5)$ vektörleri de öyledir.
 
 Şimdi ortogonal olmayan iki vektör alın: @fig:dot-shadow içindeki gibi $\mathbf{u} = (4, 2)$ ve $\mathbf{v} = (1, 3)$. $\mathbf{u}$ vektörünün doğrusu üzerine tam yukarıdan bir ışık tutun. $\mathbf{v}$ vektörünün gölgesi, bu doğru üzerinde bir $\mathbf{p} = t\mathbf{u}$ vektörüdür ve ışığın kestiği $\mathbf{v} - \mathbf{p}$ parçası $\mathbf{u}$ vektörüne ortogonal olmalıdır. Bu koşul $t$ değerini belirler:
 $$ \mathbf{u} \cdot (\mathbf{v} - t\mathbf{u}) = 0 \quad\Longleftrightarrow\quad t = \frac{\mathbf{u} \cdot \mathbf{v}}{\mathbf{u} \cdot \mathbf{u}} . $$
@@ -98,7 +98,7 @@ $\mathbf{u} = \mathbf{0}$ ise iki taraf da 0'dır ve $\mathbf{u} = 0\mathbf{v}$,
 $$ \lVert \mathbf{v} \rVert^2 = \lVert \mathbf{p} \rVert^2 + \lVert \mathbf{r} \rVert^2 \geq \lVert \mathbf{p} \rVert^2 = t^2 \lVert \mathbf{u} \rVert^2 = \frac{(\mathbf{u} \cdot \mathbf{v})^2}{\lVert \mathbf{u} \rVert^2} . $$
 bulunur. $\lVert \mathbf{u} \rVert^2$ ile çarpın ve karekök alın: $|\mathbf{u} \cdot \mathbf{v}| \leq \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ elde edilir.
 
-Eşitlik ancak ve ancak $\lVert \mathbf{r} \rVert = 0$ olduğunda, yani $\mathbf{v} = t\mathbf{u}$ olduğunda geçerlidir. Demek ki eşitlik varsa $\mathbf{v}$, $\mathbf{u}$ vektörünün bir katıdır. Tersine, vektörlerden biri ötekinin katı olsun. $\mathbf{v} = c\mathbf{u}$ ise @prop:length-rules uyarınca $|\mathbf{u} \cdot \mathbf{v}| = |c| \, \lVert \mathbf{u} \rVert^2 = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ olur. $\mathbf{u} \neq \mathbf{0}$ iken $\mathbf{u} = c\mathbf{v}$ ise $c \neq 0$ ve $\mathbf{v} = c^{-1}\mathbf{u}$ olur; bu da önceki durumdur.
+Eşitlik ancak ve ancak $\lVert \mathbf{r} \rVert = 0$ olduğunda, yani $\mathbf{v} = t\mathbf{u}$ olduğunda geçerlidir. Demek ki eşitlik varsa $\mathbf{v}$, $\mathbf{u}$ vektörünün bir katıdır. Tersine, vektörlerden biri ötekinin katı olsun. $\mathbf{v} = c\mathbf{u}$ ise @prop:length-rules gereğince $|\mathbf{u} \cdot \mathbf{v}| = |c| \, \lVert \mathbf{u} \rVert^2 = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ olur. $\mathbf{u} \neq \mathbf{0}$ iken $\mathbf{u} = c\mathbf{v}$ ise $c \neq 0$ ve $\mathbf{v} = c^{-1}\mathbf{u}$ olur; bu da önceki durumdur.
 :::
 
 @fig:cauchy-schwarz ispatın iki durumunu da gösteriyor. $\mathbf{v}$ vektörü $\mathbf{u}$ doğrusunun dışındaysa kesilen $\mathbf{r}$ parçası sıfır değildir ve gölge $\mathbf{v}$ vektöründen kısadır. $\mathbf{v}$ doğrunun üzerindeyse gölge $\mathbf{v}$ vektörünün kendisidir.
@@ -107,7 +107,7 @@ Eşitlik ancak ve ancak $\lVert \mathbf{r} \rVert = 0$ olduğunda, yani $\mathbf
 $\mathbf{u} = (3, 1)$ için Cauchy-Schwarz eşitsizliğinin iki durumu. (a)'da $\mathbf{v}$, $\mathbf{u}$ doğrusunun dışındadır ve $\mathbf{p}$ izdüşümü (renkli parça) $\mathbf{v}$ vektöründen kısadır: eşitsizlik kesindir. (b)'de $\mathbf{v}$, $\mathbf{u}$ doğrusunun üzerindedir, bu yüzden $\mathbf{p} = \mathbf{v}$ olur ve eşitlik geçerlidir.
 :::
 
-Lean bu teoremi math3-lean kütüphanesinde denetler ve aşağıdaki kutu denetlediği önermeyi gösterir. Bu, cildin ilk böyle kutusudur. “Lean nasıl okunur” eki kutunun nasıl okunacağını anlatır; metnin geri kalanından bir şey kaybetmeden her kutuyu atlayabilirsiniz.
+Lean bu teoremi math3-lean kütüphanesinde kontrol eder ve aşağıdaki kutu kontrol ettiği önermeyi gösterir. Bu, ciltteki bu tür ilk kutudur. “Lean nasıl okunur” eki kutunun nasıl okunacağını anlatır; metnin geri kalanından bir şey kaybetmeden her kutuyu atlayabilirsiniz.
 
 ::: lean thm:cauchy-schwarz
 :::
@@ -147,7 +147,7 @@ $\mathbf{u}$ ve $\mathbf{v}$, $\mathbb{R}^n$ içinde vektörler olsun. O zaman $
 :::
 
 ::: proof
-@eq:expand-square ve @thm:cauchy-schwarz uyarınca
+@eq:expand-square ve @thm:cauchy-schwarz gereğince
 $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2 \leq \lVert \mathbf{u} \rVert^2 + 2 \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2 = \left( \lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert \right)^2 . $$
 olur. $\lVert \mathbf{u} + \mathbf{v} \rVert$ ve $\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert$ sayılarının ikisi de en az 0'dır, bu yüzden karekök alıp eşitsizliği koruyabiliriz.
 :::
@@ -180,5 +180,5 @@ Açı formülü, iki vektörün de $\mathbf{0}$'dan farklı olmasını ister. S�
 1. $(1, -2, 2) \cdot (3, 0, 4)$ değerini ve iki vektörün uzunluklarını hesaplayın.
 2. $(1, -2, 2)$ yönündeki birim vektörü bulun.
 3. $(1, 0)$ ve $(-1, 1)$ arasındaki açıyı bulun.
-4. Hangi $h$ değerleri için $(h, 2)$ ve $(3, -6)$ ortogonaldır?
+4. Hangi $h$ değerleri için $(h, 2)$ ve $(3, -6)$ ortogonaldir?
 :::

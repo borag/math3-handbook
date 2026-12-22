@@ -45,7 +45,7 @@ Bunlar çift sayıda 1 içeren kelimelerdir. $x_1x_2$ iki bitini göndermek içi
 
 Richard Hamming, $\mathbb{F}_2^7$ içinde daha fazlasını yapan bir alt uzay buldu: tek bir hatanın yerini bulur, böylece alıcı onu düzeltebilir [@hamming1950]. $\mathbb{F}_2$ üzerinde, $j$. sütunu, $j$ sayısının ikilik tabanda en düşük basamak üstte olacak biçimde yazılışı olan $3 \times 7$ boyutlu matrisi alın:
 $$ H = \begin{bmatrix} 1 & 0 & 1 & 0 & 1 & 0 & 1 \\ 0 & 1 & 1 & 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 1 & 1 & 1 & 1 \end{bmatrix}. $$ {#eq:hamming-matrix}
-Örneğin 5. sütun $(1, 0, 1)$'dir, çünkü $5 = 1 + 0 \cdot 2 + 1 \cdot 4$. Yedi sütun, $\mathbb{F}_2^3$ içindeki sıfırdan farklı yedi vektörün her biridir ve her biri bir kez geçer. Hamming kodu, $N(H)$ sıfır uzayıdır ve @thm:null-space-subspace gereği $\mathbb{F}_2^7$ içinde bir alt uzaydır. Vektörleri kod kelimeleridir.
+Örneğin 5. sütun $(1, 0, 1)$'dir, çünkü $5 = 1 + 0 \cdot 2 + 1 \cdot 4$. Yedi sütun, $\mathbb{F}_2^3$ içindeki sıfırdan farklı yedi vektörün her biridir ve her biri bir kez geçer. Hamming kodu, $N(H)$ sıfır uzayıdır ve @thm:null-space-subspace gereğince $\mathbb{F}_2^7$ içinde bir alt uzaydır. Vektörleri kod kelimeleridir.
 
 $H$'nin 1, 2 ve 4. sütunları birim matrisin sütunlarıdır, bu yüzden $H$, sütunlarının sırası farkıyla, zaten indirgenmiş basamak biçimindedir. Pivot değişkenler $x_1$, $x_2$, $x_4$'tür ve serbest değişkenler $x_3$, $x_5$, $x_6$, $x_7$'dir. $H\mathbf{x} = \mathbf{0}$ denkleminin 1. satırı $x_1 + x_3 + x_5 + x_7 = 0$ olarak okunur, yani $x_1 = x_3 + x_5 + x_7$, çünkü $\mathbb{F}_2$ içinde eksi artıdır. Serbest değişkenler $2^4 = 16$ değerden herhangi birini alabilir, bu yüzden kodun 16 kod kelimesi vardır ve 4 veri bitinin her listesi bunlardan tek birinin serbest yerlerini doldurur.
 
@@ -90,13 +90,13 @@ for i := 0; i < 7; i++ {
 return s
 ```
 
-Kod kelimelerinin bir biçimi vardır. $0000000$ ve $1111111$ dışında, üç tane 1 içeren yedi ve dört tane 1 içeren yedi kod kelimesi vardır. $a$, $b$, $c$ yerlerinde 1'leri olan bir kelime, $H$'nin $a$, $b$, $c$ sütunları toplandığında $\mathbf{0}$ veriyorsa bir kod kelimesidir. Bu, $a$ ve $b$'nin ikilik basamakları elde olmadan toplandığında $c$ vermesiyle olur. @fig:hamming-cube bu yedi üçlüyü, yedi noktalı bir şeklin, Fano düzleminin, yedi doğrusu olarak çizer. Yedi noktanın her ikisi, doğrulardan tek birinin üzerindedir. Dolayısıyla her iki yer, üç tane 1 içeren kod kelimelerinden tek birinde birlikte 1'dir.
+Kod kelimelerinin bir biçimi vardır. $0000000$ ve $1111111$ dışında, üç tane 1 içeren yedi ve dört tane 1 içeren yedi kod kelimesi vardır. $a$, $b$, $c$ yerlerinde 1'leri olan bir kelime, $H$'nin $a$, $b$, $c$ sütunları toplandığında $\mathbf{0}$ veriyorsa bir kod kelimesidir. Bu, $a$ ve $b$'nin ikilik basamakları elde olmadan toplandığında $c$ vermesiyle olur. @fig:hamming-cube bu yedi üçlüyü, yedi noktalı bir şeklin, Fano düzleminin, yedi doğrusu olarak çizer. Yedi noktadan herhangi ikisi, doğrulardan tam olarak birinin üzerinde birlikte bulunur. Dolayısıyla herhangi iki yer, üç tane 1 içeren kod kelimelerinden tam olarak birinde birlikte 1'dir.
 
 ::: figure fig:hamming-cube {fig=a1-hamming-cube width=0.5}
-Üç tane 1 içeren Hamming kodunun yedi kod kelimesi. Noktalar 1 ile 7 arasındaki yerlerdir ve çember dahil her doğru bir kod kelimesinin üç yerini tutar. Renkli kenar, 1, 2 ve 3. yerlerde 1'leri olan $1110000$ kod kelimesidir.
+Hamming kodunun üç tane 1 içeren yedi kod kelimesi. Noktalar 1 ile 7 arasındaki yerlerdir ve çember dahil her doğru bir kod kelimesinin üç yerini tutar. Renkli kenar, 1, 2 ve 3. yerlerde 1'leri olan $1110000$ kod kelimesidir.
 :::
 
-İki farklı kod kelimesi en az üç yerde birbirinden ayrılır (@exr:hamming-distance). Bir hata, bir kod kelimesini ondan bir yerde, diğer her kod kelimesinden en az iki yerde ayrılan bir kelimeye taşır. Dolayısıyla en yakın kod kelimesi doğru olandır ve sendrom onu bulur. İki hata kod için fazladır: o zaman sendrom, sıfır olmayan iki farklı sütunun toplamıdır ve 6. adım üçüncü bir biti değiştirir.
+İki farklı kod kelimesi en az üç yerde birbirinden ayrılır (@exr:hamming-distance). Bir hata, bir kod kelimesini ondan bir yerde, diğer her kod kelimesinden en az iki yerde ayrılan bir kelimeye taşır. Dolayısıyla en yakın kod kelimesi doğru olandır ve sendrom onu bulur. İki hata kod için fazladır: o zaman sendrom iki farklı sütunun toplamıdır, bu toplam sıfır değildir ve 6. adım üçüncü bir biti değiştirir.
 
 Bu kitabın Lean kütüphanesi cisim kurallarını bir tanım olarak yazar ve her Mathlib `Field` yapısının bunlara uyduğunu ispatlar. $\mathbb{F}_2$'yi `ZMod 2` olarak yazar, $H$'yi sütun numaralarının ikilik basamaklarıyla tanımlar ve @alg:hamming arkasındaki olguları ispatlar. Kod bir alt uzaydır. $j$. yerde hatası olan bir kod kelimesinin sendromu $j$. sütundur. Yedi sütun farklıdır ve sıfırdan farklıdır. Lean son iki olguyu bütün durumları hesaplayarak kontrol eder.
 

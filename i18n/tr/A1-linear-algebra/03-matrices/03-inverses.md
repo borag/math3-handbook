@@ -51,7 +51,7 @@ $A$ ve $B$, $AB = I$ olan $n \times n$ matrisler olsun. O zaman $BA = I$ olur, y
 :::
 
 ::: proof
-Önce, $B\mathbf{x} = \mathbf{0}$ sisteminin tek çözümü $\mathbf{x} = \mathbf{0}$'dır, çünkü $B\mathbf{x} = \mathbf{0}$ eşitliğinden $\mathbf{x} = I\mathbf{x} = AB\mathbf{x} = \mathbf{0}$ çıkar. Yani $B\mathbf{x} = \mathbf{0}$ homojen sisteminin serbest değişkeni yoktur ve $B$'nin $n$ sütununun her birinde bir pivot vardır. @def:reduced-echelon-form gereği $n$ pivotu olan bir kare matrisin indirgenmiş basamak biçimi $I$'dır. Yani her $\mathbf{b}$ için $B\mathbf{x} = \mathbf{b}$ sistemi $I\mathbf{x} = \mathbf{c}$ sistemine indirgenir ve @cor:consistency gereği bir çözümü vardır. $\mathbf{c}_j$, $B\mathbf{x} = \mathbf{e}_j$ sisteminin bir çözümü olsun ve $C$, sütunları $\mathbf{c}_1, \dots, \mathbf{c}_n$ olan matris olsun. O zaman $BC = I$ olur. Şimdi
+Önce, $B\mathbf{x} = \mathbf{0}$ sisteminin tek çözümü $\mathbf{x} = \mathbf{0}$'dır, çünkü $B\mathbf{x} = \mathbf{0}$ eşitliğinden $\mathbf{x} = I\mathbf{x} = AB\mathbf{x} = \mathbf{0}$ çıkar. Yani $B\mathbf{x} = \mathbf{0}$ homojen sisteminin serbest değişkeni yoktur ve $B$'nin $n$ sütununun her birinde bir pivot vardır. @def:reduced-echelon-form gereğince $n$ pivotu olan bir kare matrisin indirgenmiş basamak biçimi $I$'dır. Yani her $\mathbf{b}$ için $B\mathbf{x} = \mathbf{b}$ sistemi $I\mathbf{x} = \mathbf{c}$ sistemine indirgenir ve @cor:consistency gereğince bir çözümü vardır. $\mathbf{c}_j$, $B\mathbf{x} = \mathbf{e}_j$ sisteminin bir çözümü olsun ve $C$, sütunları $\mathbf{c}_1, \dots, \mathbf{c}_n$ olan matris olsun. O zaman $BC = I$ olur. Şimdi
 $$ A = AI = A(BC) = (AB)C = IC = C , $$
 dolayısıyla $BA = BC = I$.
 :::
@@ -65,7 +65,7 @@ $$ (AB)^{-1} = B^{-1} A^{-1} . $$
 :::
 
 ::: proof
-@prop:product-rules gereği $(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = AIA^{-1} = AA^{-1} = I$. @thm:one-sided-inverse gereği bu tek çarpım yeterlidir.
+@prop:product-rules gereğince $(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = AIA^{-1} = AA^{-1} = I$. @thm:one-sided-inverse gereğince bu tek çarpım yeterlidir.
 :::
 
 Çorap ve ayakkabıda olduğu gibi sıra tersine döner: önce çorapları, sonra ayakkabıları giyersiniz, çıkarırken ise önce ayakkabıları çıkarırsınız. Önce $B$ sonra $A$ uygulamasını geri almak için önce $A$'yı, sonra $B$'yi geri alın.

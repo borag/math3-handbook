@@ -55,7 +55,7 @@ Simetrik matrisler birçok kaynaktan gelir. Şehirler arasındaki uzaklıkların
 
 ## A devrik A matrisi
 
-Her $m \times n$ boyutlu $A$ matrisi için $n \times n$ boyutlu $A^{\mathsf T}A$ matrisi simetriktir, çünkü @prop:transpose-product uyarınca $(A^{\mathsf T}A)^{\mathsf T} = A^{\mathsf T}(A^{\mathsf T})^{\mathsf T} = A^{\mathsf T}A$ olur. Bu matrisin $(i, j)$ elemanı $\mathbf{a}_i \cdot \mathbf{a}_j$ değeridir, yani $A$ matrisinin $i$. ve $j$. sütunlarının iç çarpımıdır. Köşegeninde $\|\mathbf{a}_i\|^2$ uzunluk kareleri bulunur. @eq:transpose-dot gereği
+Her $m \times n$ boyutlu $A$ matrisi için $n \times n$ boyutlu $A^{\mathsf T}A$ matrisi simetriktir, çünkü @prop:transpose-product gereğince $(A^{\mathsf T}A)^{\mathsf T} = A^{\mathsf T}(A^{\mathsf T})^{\mathsf T} = A^{\mathsf T}A$ olur. Bu matrisin $(i, j)$ elemanı $\mathbf{a}_i \cdot \mathbf{a}_j$ değeridir, yani $A$ matrisinin $i$. ve $j$. sütunlarının iç çarpımıdır. Köşegeninde $\|\mathbf{a}_i\|^2$ uzunluk kareleri bulunur. @eq:transpose-dot gereğince
 $$ \mathbf{x} \cdot (A^{\mathsf T}A\mathbf{x}) = (A\mathbf{x}) \cdot (A\mathbf{x}) = \|A\mathbf{x}\|^2 \ge 0 . $$
 Bu sayı yalnızca $A\mathbf{x} = \mathbf{0}$ olduğunda sıfırdır. Bu yüzden $A^{\mathsf T}A$ ve $A$ matrislerinin homojen sistemlerinin çözümleri aynıdır: $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ ise $\|A\mathbf{x}\|^2 = 0$ olur, dolayısıyla $A\mathbf{x} = \mathbf{0}$ olur.
 

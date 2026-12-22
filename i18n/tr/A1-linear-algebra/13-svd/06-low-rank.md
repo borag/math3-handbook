@@ -19,7 +19,7 @@ $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \sigma_{k+1} \qquad\text{ve}\
 Önce iki eşitliğe bakalım. $A - A_k = \sigma_{k+1}\mathbf{u}_{k+1}\mathbf{v}_{k+1}^{\mathsf T} + \dots + \sigma_r\mathbf{u}_r\mathbf{v}_r^{\mathsf T}$ farkı, $\sigma_{k+1}, \dots, \sigma_r$ tekil değerleriyle kendisi de bir indirgenmiş tekil değer ayrışımı biçimindedir. Bu yüzden @thm:norm-sigma her iki normu da verir. Asıl iş iki eşitsizliktedir.
 
 ::: proof
-*Spektral norm.* $B$'nin rankı en çok $k$ olsun. @thm:rank-nullity uyarınca $B$'nin sıfır uzayının boyutu en az $n - k$'dir. $\mathbf{v}_1, \dots, \mathbf{v}_{k+1}$ vektörlerinin gerdiği $S$ uzayının boyutu $k + 1$'dir. İki boyutun toplamı $n$'den büyüktür, bu yüzden $N(B)$ ile $S$'nin ortak bir birim $\mathbf{x}$ vektörü vardır. $c_1^2 + \dots + c_{k+1}^2 = 1$ olmak üzere $\mathbf{x} = c_1\mathbf{v}_1 + \dots + c_{k+1}\mathbf{v}_{k+1}$ yazalım. O zaman $B\mathbf{x} = \mathbf{0}$ olur ve $\sigma_i c_i \mathbf{u}_i$ vektörleri ortogonaldir, dolayısıyla
+*Spektral norm.* $B$'nin rankı en çok $k$ olsun. @thm:rank-nullity gereğince $B$'nin sıfır uzayının boyutu en az $n - k$'dir. $\mathbf{v}_1, \dots, \mathbf{v}_{k+1}$ vektörlerinin gerdiği $S$ uzayının boyutu $k + 1$'dir. İki boyutun toplamı $n$'den büyüktür, bu yüzden $N(B)$ ile $S$'nin ortak bir birim $\mathbf{x}$ vektörü vardır. $c_1^2 + \dots + c_{k+1}^2 = 1$ olmak üzere $\mathbf{x} = c_1\mathbf{v}_1 + \dots + c_{k+1}\mathbf{v}_{k+1}$ yazalım. O zaman $B\mathbf{x} = \mathbf{0}$ olur ve $\sigma_i c_i \mathbf{u}_i$ vektörleri ortogonaldir, dolayısıyla
 $$ \lVert (A - B)\mathbf{x} \rVert^2 = \lVert A\mathbf{x} \rVert^2 = \sigma_1^2c_1^2 + \dots + \sigma_{k+1}^2c_{k+1}^2 \ge \sigma_{k+1}^2(c_1^2 + \dots + c_{k+1}^2) = \sigma_{k+1}^2 . $$
 Böylece $\lVert A - B \rVert \ge \sigma_{k+1}$ bulunur. $i > r$ için $\sigma_i = 0$ alırsak bu gerekçe her $k$ için geçerlidir.
 
@@ -39,7 +39,7 @@ $X_{i-1}$ ve $Y_{j-1}$, $X$ ve $Y$'nin tekil değer ayrışımlarının sırası
 $$ \sigma_{i+j-1}(X + Y) \le \lVert (X + Y) - (X_{i-1} + Y_{j-1}) \rVert \le \lVert X - X_{i-1} \rVert + \lVert Y - Y_{j-1} \rVert = \sigma_i(X) + \sigma_j(Y) . $$
 :::
 
-Sürekli kullandığımız örnek ve $k = 1$ için hata matrisi, @sec:reading-the-svd kısmındaki ikinci parça olan $\begin{bmatrix} 1.5 & -1.5 \\ -0.5 & 0.5 \end{bmatrix}$ matrisidir. Rankı birdir, bu yüzden iki normu da $\sigma_2 = \sqrt5$ olur. Rankı bir olan hiçbir matris, iki normda da $A$'ya $\sqrt5$'ten daha yakın değildir.
+Sürekli kullandığımız örnek ve $k = 1$ için hata matrisi, @sec:reading-the-svd kısmındaki ikinci parça olan $\begin{bmatrix} 1.5 & -1.5 \\ -0.5 & 0.5 \end{bmatrix}$ matrisidir. Rankı birdir, bu yüzden iki normu da $\sigma_2 = \sqrt5$ olur. Rankı bir olan hiçbir matris, iki normun hiçbirinde $A$'ya $\sqrt5$'ten daha yakın değildir.
 
 $\sigma_{k+1}/\sigma_1$ ve $\lVert A - A_k \rVert_F/\lVert A \rVert_F$ bağıl hataları, yaklaşımın $A$'nın ne kadarını kaçırdığını gösterir. @fig:eckart-young-error içindeki resim bunları sonraki kısımdaki $128 \times 128$ boyutlu resim için çiziyor. Hata önce hızlı, sonra yavaş düşer. İki eğri de resmin rankı olan $k = 66$'da sıfıra ulaşır.
 

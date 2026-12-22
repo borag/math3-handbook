@@ -26,4 +26,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Düzlemde koordinatların okul cebirini, Pisagor teoremini, bir üçgen için kosinüs teoremini ve iki bilinmeyenli iki [[linear-equation>|birinci dereceden denklemin]] çözümünü bilmeniz gerekir. İspatlar üzerine eşlik eden ciltten bu bölüm, $\{\, x \mid \dots \,\}$ gibi [[set>|kümelerin]] dilini kullanır ve $n$ elemanlı bir vektör, bir kez $\{1, \dots, n\}$ üzerinde bir [[function>]] olarak okunur.
+Düzlemde koordinatlarla yapılan okul cebirini, Pisagor teoremini, bir üçgen için kosinüs teoremini ve iki bilinmeyenli iki [[linear-equation>|birinci dereceden denklemin]] çözümünü bilmeniz gerekir. Bu bölüm, bu cilde eşlik eden ispat cildinden [[set>|kümelerin]] dilini, örneğin $\{\, x \mid \dots \,\}$ yazımını kullanır; ayrıca $n$ elemanlı bir vektör bir kez $\{1, \dots, n\}$ üzerinde bir [[function>]] olarak okunur.

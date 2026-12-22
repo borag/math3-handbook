@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:axioms
 1. $y = 2x$ doğrusu kapalıdır: $(a, 2a) + (b, 2b) = (a + b, 2(a + b))$ ve $c(a, 2a) = (ca, 2(ca))$. $y = 2x + 1$ doğrusu kapalı değildir: $(0, 1) + (0, 1) = (0, 2)$ doğrunun dışındadır, $0(0, 1) = (0, 0)$ da öyle.
-2. Kural 1 ve 4'e göre $(-\mathbf{v}) + \mathbf{v} = \mathbf{v} + (-\mathbf{v}) = \mathbf{0}$. Yani $\mathbf{v}$, $-\mathbf{v}$ ile toplanınca $\mathbf{0}$ verir. @prop:zero-unique önermesinin 2. kısmını $-\mathbf{v}$ vektörüne uygularsak $\mathbf{v} = -(-\mathbf{v})$ bulunur.
+2. Kural 1 ve 4'e göre $(-\mathbf{v}) + \mathbf{v} = \mathbf{v} + (-\mathbf{v}) = \mathbf{0}$. Yani $\mathbf{v}$, $-\mathbf{v}$ ile toplanınca $\mathbf{0}$ verir. @prop:zero-unique önermesinin 2. maddesini $-\mathbf{v}$ vektörüne uygularsak $\mathbf{v} = -(-\mathbf{v})$ bulunur.
 3. Kural 1, 2, 5, 6 ve 7 geçerlidir. Her $(x, y) \oplus \mathbf{z}$ toplamının ikinci elemanı 0'dır, bu yüzden $y \neq 0$ iken sıfır vektörü yoktur: kural 3 ve 4 sağlanmaz. Kural 8 de sağlanmaz: $(1 + 1)(0, 1) = (0, 2)$ iken $1(0, 1) \oplus 1(0, 1) = (0, 0)$.
 :::
 
@@ -67,7 +67,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:axioms-check
-1. Toplama, sıfır ve negatifler $\mathbb{R}^2$'ninkilerdir, bu yüzden kural 1 ile 4 geçerlidir; $1 \ge 0$ olduğundan kural 5 de geçerlidir. Kural 7 geçerlidir: $c < 0$ iken iki taraf da $\mathbf{0}$'dır. Kural 6 sağlanmaz: $((-1)(-1)) \odot \mathbf{v} = \mathbf{v}$ ama $(-1) \odot ((-1) \odot \mathbf{v}) = \mathbf{0}$. Kural 8 sağlanmaz: $(1 + (-1)) \odot \mathbf{v} = \mathbf{0}$ ama $1 \odot \mathbf{v} + (-1) \odot \mathbf{v} = \mathbf{v}$.
+1. Toplama, sıfır ve negatifler $\mathbb{R}^2$'ninkilerdir, bu yüzden kural 1-4 geçerlidir; $1 \ge 0$ olduğundan kural 5 de geçerlidir. Kural 7 geçerlidir: $c < 0$ iken iki taraf da $\mathbf{0}$'dır. Kural 6 sağlanmaz: $((-1)(-1)) \odot \mathbf{v} = \mathbf{v}$ ama $(-1) \odot ((-1) \odot \mathbf{v}) = \mathbf{0}$. Kural 8 sağlanmaz: $(1 + (-1)) \odot \mathbf{v} = \mathbf{0}$ ama $1 \odot \mathbf{v} + (-1) \odot \mathbf{v} = \mathbf{v}$.
 2. $x \oplus 1 = x$ olduğundan sıfır vektörü 1'dir ve $x \oplus (1/x) = 1$ olduğundan $x$'in negatifi $1/x$'tir. Pozitif sayıların $xy$ toplamı ve $x^c$ kuvveti pozitiftir. Sekiz kural $xy = yx$, $(xy)z = x(yz)$, $x \cdot 1 = x$, $x \cdot (1/x) = 1$, $x^1 = x$, $x^{cd} = (x^d)^c$, $(xy)^c = x^cy^c$ ve $x^{c+d} = x^cx^d$ kurallarıdır. Hepsi geçerlidir, bu yüzden $V$ bir vektör uzayıdır.
 3. $x \oplus (-1) = x$ olduğundan sıfır vektörü $-1$'dir ve $x$'in negatifi $-x - 2$'dir. $\varphi(x) = x + 1$ olsun. O zaman $\varphi(x \oplus y) = \varphi(x) + \varphi(y)$ ve $\varphi(c \odot x) = c\varphi(x)$, yani yeni işlemler 1 kaydırıldıktan sonra olağan işlemlerdir. Her kural gerçek sayılardaki aynı kuraldan çıkar; örneğin $(c + d) \odot x = (c + d)x + c + d - 1 = (c \odot x) \oplus (d \odot x)$. Yani bir vektör uzayıdır.
 :::
@@ -81,7 +81,7 @@ reviewed_by: ""
 ::: solution exr:f2-arithmetic
 1. $(1, 0, 1, 1) + (1, 1, 0, 1) = (0, 1, 1, 0)$. Germe $\{0000, 1100, 0110, 1010\}$ kümesidir.
 2. Toplama: $0 + a = a$, $1 + 1 = 2$, $1 + 2 = 0$, $2 + 2 = 1$. Çarpma: $0a = 0$, $1a = a$, $2 \cdot 2 = 1$. Tersler $1^{-1} = 1$ ve $2^{-1} = 2$'dir. Diğer kurallar geçerlidir, çünkü tam sayılarda geçerlidirler ve bir toplamın ya da çarpımın kalanı, $\mathbb{F}_2$'de olduğu gibi, yalnızca kalanlara bağlıdır.
-3. $3^2 = 9$ vektör. Orijinden geçen her doğru, sıfırdan farklı iki vektör içeren $\{\mathbf{0}, \mathbf{v}, 2\mathbf{v}\}$ kümesidir ve 8 sıfırdan farklı vektör $8/2 = 4$ doğruya ayrılır.
+3. $3^2 = 9$ vektör. Orijinden geçen her doğru, sıfırdan farklı iki vektör içeren $\{\mathbf{0}, \mathbf{v}, 2\mathbf{v}\}$ kümesidir ve sıfırdan farklı 8 vektör $8/2 = 4$ doğruya ayrılır.
 :::
 
 ::: solution exr:sum-intersection-small
@@ -117,7 +117,7 @@ $E_{ij}$, $(i, j)$ yerinde 1 ve başka her yerde 0 olan matris olsun.
 2. Alt uzay değildir: sıfır fonksiyonu koşulu sağlamaz.
 3. Alt uzaydır: koşul doğrusaldır ve sıfır fonksiyonu ona uyar.
 4. Alt uzay değildir: 1 sabiti kümededir ama $-1$ katı kümede değildir.
-5. Alt uzaydır: toplam yalnızca $f$ ya da $g$'nin sıfırdan farklı olduğu noktalarda sıfırdan farklıdır ve bunlar sonludur.
+5. Alt uzaydır: toplam yalnızca $f$ ya da $g$'nin sıfırdan farklı olduğu noktalarda sıfırdan farklıdır ve bunlar sonlu sayıdadır.
 6. Alt uzay değildir: 1 sabiti kümededir ama $2$ katı kümede değildir.
 :::
 
@@ -129,31 +129,31 @@ $E_{ij}$, $(i, j)$ yerinde 1 ve başka her yerde 0 olan matris olsun.
 
 ::: solution exr:negatives-from-axioms
 1. $c\mathbf{v} = \mathbf{0}$ ve $c \neq 0$ olsun. O zaman kural 5 ve 6 ile @prop:scalar-rules önermesine göre $\mathbf{v} = 1\mathbf{v} = (c^{-1}c)\mathbf{v} = c^{-1}(c\mathbf{v}) = c^{-1}\mathbf{0} = \mathbf{0}$.
-2. Kural 8 ve @prop:scalar-rules önermesine göre $c\mathbf{v} + (-c)\mathbf{v} = (c + (-c))\mathbf{v} = 0\mathbf{v} = \mathbf{0}$, bu yüzden @prop:zero-unique önermesinin 2. kısmına göre $(-c)\mathbf{v} = -(c\mathbf{v})$. Kural 7 ve 4'e göre $c\mathbf{v} + c(-\mathbf{v}) = c(\mathbf{v} + (-\mathbf{v})) = c\mathbf{0} = \mathbf{0}$, bu yüzden $c(-\mathbf{v}) = -(c\mathbf{v})$ de geçerlidir.
+2. Kural 8 ve @prop:scalar-rules önermesine göre $c\mathbf{v} + (-c)\mathbf{v} = (c + (-c))\mathbf{v} = 0\mathbf{v} = \mathbf{0}$, bu yüzden @prop:zero-unique önermesinin 2. maddesine göre $(-c)\mathbf{v} = -(c\mathbf{v})$. Kural 7 ve 4'e göre $c\mathbf{v} + c(-\mathbf{v}) = c(\mathbf{v} + (-\mathbf{v})) = c\mathbf{0} = \mathbf{0}$, bu yüzden $c(-\mathbf{v}) = -(c\mathbf{v})$ de geçerlidir.
 3. İki tarafın sağına $-\mathbf{w}$ ekleyin. Kural 2, 4 ve 3'e göre sol taraf $\mathbf{u} + (\mathbf{w} + (-\mathbf{w})) = \mathbf{u} + \mathbf{0} = \mathbf{u}$ olur ve sağ taraf $\mathbf{v}$ olur.
-4. $c\mathbf{v} = d\mathbf{v}$ eşitliğinin iki tarafına $-(d\mathbf{v}) = (-d)\mathbf{v}$ ekleyin: kural 8'e göre $(c - d)\mathbf{v} = \mathbf{0}$. $\mathbf{v} \neq \mathbf{0}$ olduğundan 1. kısım $c - d = 0$ verir.
+4. $c\mathbf{v} = d\mathbf{v}$ eşitliğinin iki tarafına $-(d\mathbf{v}) = (-d)\mathbf{v}$ ekleyin: kural 8'e göre $(c - d)\mathbf{v} = \mathbf{0}$. $\mathbf{v} \neq \mathbf{0}$ olduğundan 1. madde $c - d = 0$ verir.
 :::
 
 ::: hint exr:union-of-two
-1\. kısım için iki alt uzaydan hiçbirinin ötekini içermediğini varsayın ve $U$'da olup $W$'de olmayan bir $\mathbf{u}$, $W$'de olup $U$'da olmayan bir $\mathbf{w}$ alın. $\mathbf{u} + \mathbf{w}$ nerede olabilir? $U$'da olsaydı, $\mathbf{w} = (\mathbf{u} + \mathbf{w}) - \mathbf{u}$ de $U$'da olurdu. 2. kısım için $V$'nin kendisi bir alt uzaydır, bu yüzden 1. kısım uygulanır. 3. kısım için @prop:sum-intersection önermesini kullanın. Lean kütüphanesi 1. ve 2. kısmı `Math3.A1.union_isSubspace_iff` ve `Math3.A1.union_ne_univ` olarak ispatlar.
+1\. madde için iki alt uzaydan hiçbirinin ötekini içermediğini varsayın ve $U$'da olup $W$'de olmayan bir $\mathbf{u}$, $W$'de olup $U$'da olmayan bir $\mathbf{w}$ alın. $\mathbf{u} + \mathbf{w}$ nerede olabilir? $U$'da olsaydı, $\mathbf{w} = (\mathbf{u} + \mathbf{w}) - \mathbf{u}$ de $U$'da olurdu. 2. madde için $V$'nin kendisi bir alt uzaydır, bu yüzden 1. madde uygulanır. 3. madde için @prop:sum-intersection önermesini kullanın. Lean kütüphanesi 1. ve 2. maddeyi `Math3.A1.union_isSubspace_iff` ve `Math3.A1.union_ne_univ` olarak ispatlar.
 :::
 
 ::: hint exr:hamming-distance
-1\. kısım için $\mathbf{u} + \mathbf{v}$'nin bir yeri ancak ve ancak iki kelime orada farklıysa 1'dir. 2. kısım için ağırlığı 1 olan bir $\mathbf{e}_j$ kelimesinde $H\mathbf{e}_j$, $j$. sütuna eşittir ve bu sıfır değildir; ağırlığı 2 olan bir $\mathbf{e}_i + \mathbf{e}_j$ kelimesi iki farklı sütunun toplamını verir. 3. kısım için iki kod kelimesinin toplamı bir kod kelimesidir, çünkü kod bir alt uzaydır. 0, 3, 4 ve 7 ağırlıklı kod kelimelerinin sayıları sırasıyla 1, 7, 7 ve 1'dir.
+1\. madde için $\mathbf{u} + \mathbf{v}$'nin bir yeri ancak ve ancak iki kelime orada farklıysa 1'dir. 2. madde için ağırlığı 1 olan bir $\mathbf{e}_j$ kelimesinde $H\mathbf{e}_j$, $j$. sütuna eşittir ve bu sıfır değildir; ağırlığı 2 olan bir $\mathbf{e}_i + \mathbf{e}_j$ kelimesi iki farklı sütunun toplamını verir. 3. madde için iki kod kelimesinin toplamı bir kod kelimesidir, çünkü kod bir alt uzaydır. 0, 3, 4 ve 7 ağırlıklı kod kelimelerinin sayıları sırasıyla 1, 7, 7 ve 1'dir.
 :::
 
 ::: hint exr:same-null-space
-1\. kısım için $EA\mathbf{x} = \mathbf{0}$ eşitliğini $E^{-1}$ ile çarpın ve Bölüm 3'ten, elemanter matrislerin bir $E$ çarpımı için $\operatorname{rref}(A) = EA$ olduğunu hatırlayın. 2. kısım için $AB\mathbf{x} = A(B\mathbf{x})$. 3. kısım için 2. kısmı $(AB)B^{-1}$ çarpımına uygulayın ve $A = I$ ile $B = 0$'ı deneyin. 4. kısım için $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ eşitliği $\lVert A\mathbf{x} \rVert^2 = 0$ verir.
+1\. madde için $EA\mathbf{x} = \mathbf{0}$ eşitliğini $E^{-1}$ ile çarpın ve Bölüm 3'ten, elemanter matrislerin bir $E$ çarpımı için $\operatorname{rref}(A) = EA$ olduğunu hatırlayın. 2. madde için $AB\mathbf{x} = A(B\mathbf{x})$. 3. madde için 2. maddeyi $(AB)B^{-1}$ çarpımına uygulayın ve $A = I$ ile $B = 0$'ı deneyin. 4. madde için $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ eşitliği $\lVert A\mathbf{x} \rVert^2 = 0$ verir.
 :::
 
 ::: hint exr:subspaces-of-plane
-1\. kısım için @thm:subspace-test teoreminin 3. koşulunu kullanın. 2. kısım için sütunları $\mathbf{v}$ ve $\mathbf{w}$ olan matris tersinirdir, bu yüzden her $\mathbf{b}$, $\mathbf{v}$ ve $\mathbf{w}$'nin bir bileşimidir ve bu bileşim $S$'dedir.
+1\. madde için @thm:subspace-test teoreminin 3. koşulunu kullanın. 2. madde için sütunları $\mathbf{v}$ ve $\mathbf{w}$ olan matris tersinirdir, bu yüzden her $\mathbf{b}$, $\mathbf{v}$ ve $\mathbf{w}$'nin bir bileşimidir ve bu bileşim $S$'dedir.
 :::
 
 ::: hint exr:finite-union
-$k$ üzerinde tümevarım kullanın. $k + 1$ tane $\mathbf{w} + t\mathbf{u}$ vektöründen ikisi, örneğin $\mathbf{w} + t\mathbf{u}$ ve $\mathbf{w} + t'\mathbf{u}$, aynı $U_i$'de yer alırsa farkları $(t - t')\mathbf{u}$ da orada yer alır, bu yüzden $\mathbf{u}$ vektörü $U_i$ içindedir ve sonra $\mathbf{w}$ da $U_i$ içindedir. $i = 1$ için ilk olgu sağlanmaz, $i \ge 2$ için ikincisi sağlanmaz. İspat $k + 1$ farklı skaler ister ve $\mathbb{F}_2$'de yalnızca iki tane vardır. $F^2$'de orijinden geçen her doğru sıfırdan farklı $q^2 - 1$ vektörün $q - 1$ tanesini içerir ve sıfırdan farklı her vektör bir doğru üzerindedir.
+$k$ üzerinde tümevarım kullanın. $k + 1$ tane $\mathbf{w} + t\mathbf{u}$ vektöründen ikisi, örneğin $\mathbf{w} + t\mathbf{u}$ ve $\mathbf{w} + t'\mathbf{u}$, aynı $U_i$'de yer alırsa farkları $(t - t')\mathbf{u}$ da orada yer alır, bu yüzden $\mathbf{u}$ vektörü $U_i$ içindedir ve sonra $\mathbf{w}$ da $U_i$ içindedir. $i = 1$ için ilk olgu sağlanmaz, $i \ge 2$ için ikincisi sağlanmaz. İspat $k + 1$ farklı skaler ister ve $\mathbb{F}_2$'de yalnızca iki tane vardır. $F^2$'de orijinden geçen her doğru sıfırdan farklı $q^2 - 1$ vektörün $q - 1$ tanesini içerir ve sıfırdan farklı her vektör tek bir doğru üzerindedir.
 :::
 
 ::: hint exr:fibonacci-space
-2\. kısım için sayılar $r^2 = r + 1$ denkleminin kökleri olan $\varphi$ ve $\psi$'dir ve ağırlıklar $F_0 = 0$ ve $F_1 = 1$'den gelir. 3. kısım için bir `float64` yaklaşık 16 anlamlı basamak tutar. Hesaplanan $\varphi^k / \sqrt5$ değerinin bağıl hatası $10^{-16}$ civarında kalır, bu yüzden mutlak hatası $F_k$ ile birlikte büyür ve $F_k$ yaklaşık 15 basamaklı olduğunda $\tfrac12$'yi aşar. Olağan kütüphane kuvvetiyle yuvarlanmış formül ilk kez $k = 71$'de yanılır: orada $F_{71} = 308061521170129$ ve formül bir fazlasını verir. 4. kısım için $\lvert \psi \rvert < 1$, bu yüzden $\psi^k$, 0'a yaklaşır.
+2\. madde için sayılar $r^2 = r + 1$ denkleminin kökleri olan $\varphi$ ve $\psi$'dir ve ağırlıklar $F_0 = 0$ ve $F_1 = 1$'den gelir. 3. madde için bir `float64` yaklaşık 16 anlamlı basamak tutar. Hesaplanan $\varphi^k / \sqrt5$ değerinin bağıl hatası $10^{-16}$ civarında kalır, bu yüzden mutlak hatası $F_k$ ile birlikte büyür ve $F_k$ yaklaşık 15 basamaklı olduğunda $\tfrac12$'yi aşar. Olağan kütüphane kuvvetiyle yuvarlanmış formül ilk kez $k = 71$'de yanılır: orada $F_{71} = 308061521170129$ ve formül bir fazlasını verir. 4. madde için $\lvert \psi \rvert < 1$, bu yüzden $\psi^k$, 0'a yaklaşır.
 :::

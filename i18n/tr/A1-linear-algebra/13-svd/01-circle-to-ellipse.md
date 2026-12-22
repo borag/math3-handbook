@@ -14,7 +14,7 @@ $A = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$ matrisini $\mathbf{x} = (\cos
 
 Bu yönleri resim olmadan bulmak için uzunluğun karesini alın. @eq:transpose-dot ile verilen $(A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A^{\mathsf T}\mathbf{y})$ kuralına göre
 $$ \lVert A\mathbf{x} \rVert^2 = (A\mathbf{x}) \cdot (A\mathbf{x}) = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} . $$ {#eq:svd-length-squared}
-Uzunluğun karesi, $A^{\mathsf T}A$ matrisinin kuadratik formudur. Bu matris simetriktir, çünkü $(A^{\mathsf T}A)^{\mathsf T} = A^{\mathsf T}A$. Ayrıca pozitif yarı tanımlıdır, çünkü kuadratik formu bir uzunluğun karesidir. Bu yüzden Bölüm 12 geçerlidir. Birim vektörlerde kuadratik form Rayleigh bölümüdür ve @thm:rayleigh uyarınca en büyük değeri $A^{\mathsf T}A$ matrisinin en büyük özdeğeridir; bu değere bir özvektörde ulaşılır.
+Uzunluğun karesi, $A^{\mathsf T}A$ matrisinin kuadratik formudur. Bu matris simetriktir, çünkü $(A^{\mathsf T}A)^{\mathsf T} = A^{\mathsf T}A$. Ayrıca pozitif yarı tanımlıdır, çünkü kuadratik formu bir uzunluğun karesidir. Bu yüzden Bölüm 12 geçerlidir. Birim vektörlerde kuadratik form Rayleigh bölümüdür ve @thm:rayleigh gereğince en büyük değeri $A^{\mathsf T}A$ matrisinin en büyük özdeğeridir; bu değere bir özvektörde ulaşılır.
 
 Bizim matrisimiz için
 $$ A^{\mathsf T}A = \begin{bmatrix} 3 & 4 \\ 0 & 5 \end{bmatrix}\begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix} = \begin{bmatrix} 25 & 20 \\ 20 & 25 \end{bmatrix} , $$
@@ -26,7 +26,7 @@ $$ \sigma_i = \sqrt{\lambda_i} , \qquad i = 1, \dots, p , $$
 Bunlar $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_p \ge 0$ sırasıyla dizilir.
 :::
 
-Özdeğerler spektral teorem ve @exr:sym-ata uyarınca gerçek ve en az 0'dır, bu yüzden karekökler vardır. $n > m$ ise $n$ mertebeli $A^{\mathsf T}A$ matrisinin rankı en çok $m$'dir, dolayısıyla son $n - m$ özdeğeri 0'dır ve tanım bunları dışarıda bırakır. @exr:svd-transpose alıştırması, $A$ ile $A^{\mathsf T}$ matrislerinin tekil değerlerinin aynı olduğunu gösterir.
+Özdeğerler spektral teorem ve @exr:sym-ata gereğince gerçek ve en az 0'dır, bu yüzden karekökler vardır. $n > m$ ise $n$ mertebeli $A^{\mathsf T}A$ matrisinin rankı en çok $m$'dir, dolayısıyla son $n - m$ özdeğeri 0'dır ve tanım bunları dışarıda bırakır. @exr:svd-transpose alıştırması, $A$ ile $A^{\mathsf T}$ matrislerinin tekil değerlerinin aynı olduğunu gösterir.
 
 ::: example ex:svd-first-values
 Köşegen bir matrisin tekil değerleri, köşegen elemanlarının büyüklükleridir. $D = \begin{bmatrix} 2 & 0 \\ 0 & -3 \end{bmatrix}$ ise $D^{\mathsf T}D = \operatorname{diag}(4, 9)$ olur, dolayısıyla $\sigma_1 = 3$ ve $\sigma_2 = 2$'dir. $-3$'ün işareti karede kaybolur ve sıralama 3'ü öne alır.
@@ -36,7 +36,7 @@ $3 \times 1$ matris olarak görülen $\mathbf{a} = (1, 2, 2)$ sütunu için $\ma
 
 ## Çemberin görüntüsü
 
-Örnekte $A\mathbf{v}_1 = (3, 9)/\sqrt2$ ve $A\mathbf{v}_2 = (-3, 1)/\sqrt2$ görüntüleri diktir, çünkü $-9 + 9 = 0$. Bu bir rastlantı değildir. @eq:transpose-dot uyarınca, $A^{\mathsf T}A$ matrisinin herhangi iki özvektörü $\mathbf{v}_i$, $\mathbf{v}_j$ için
+Örnekte $A\mathbf{v}_1 = (3, 9)/\sqrt2$ ve $A\mathbf{v}_2 = (-3, 1)/\sqrt2$ görüntüleri diktir, çünkü $-9 + 9 = 0$. Bu bir rastlantı değildir. @eq:transpose-dot gereğince, $A^{\mathsf T}A$ matrisinin herhangi iki özvektörü $\mathbf{v}_i$, $\mathbf{v}_j$ için
 $$ (A\mathbf{v}_i) \cdot (A\mathbf{v}_j) = \mathbf{v}_i^{\mathsf T}A^{\mathsf T}A\mathbf{v}_j = \lambda_j\,\mathbf{v}_i \cdot \mathbf{v}_j . $$ {#eq:svd-images-orthogonal}
 Ortonormal özvektörlerde sağ taraf $i \neq j$ iken $0$, $i = j$ iken $\lambda_i = \sigma_i^2$'dir. Demek ki $A\mathbf{v}_i$ görüntüleri birbirine diktir ve uzunlukları $\sigma_i$'dir. $\sigma_i > 0$ iken bir $\mathbf{u}_i$ birim vektörüyle $A\mathbf{v}_i = \sigma_i\mathbf{u}_i$ yazarız. Örnekte $\mathbf{u}_1 = (1, 3)/\sqrt{10}$ ve $\mathbf{u}_2 = (-3, 1)/\sqrt{10}$'dur.
 
@@ -47,9 +47,9 @@ elipsoididir; burada $z_1, \dots, z_n$, $\mathbf{u}_1, \dots, \mathbf{u}_n$ taba
 :::
 
 ::: proof
-@thm:spectral-real (spektral teorem) uyarınca simetrik $A^{\mathsf T}A$ matrisinin, özdeğerleri $\sigma_1^2 \ge \dots \ge \sigma_n^2$ olan $\mathbf{v}_1, \dots, \mathbf{v}_n$ ortonormal özvektör tabanı vardır. Bir $\sigma_i$ sıfır olsaydı @eq:svd-images-orthogonal uyarınca $\lVert A\mathbf{v}_i \rVert = 0$ olurdu ve $A$ tersinir olmazdı. Demek ki her $\sigma_i > 0$'dır ve $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$, @eq:svd-images-orthogonal uyarınca $n$ tane ortonormal vektördür, yani $\mathbb{R}^n$ için bir tabandır.
+@thm:spectral-real (spektral teorem) gereğince simetrik $A^{\mathsf T}A$ matrisinin, özdeğerleri $\sigma_1^2 \ge \dots \ge \sigma_n^2$ olan $\mathbf{v}_1, \dots, \mathbf{v}_n$ ortonormal özvektör tabanı vardır. Bir $\sigma_i$ sıfır olsaydı @eq:svd-images-orthogonal gereğince $\lVert A\mathbf{v}_i \rVert = 0$ olurdu ve $A$ tersinir olmazdı. Demek ki her $\sigma_i > 0$'dır ve $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$, @eq:svd-images-orthogonal gereğince $n$ tane ortonormal vektördür, yani $\mathbb{R}^n$ için bir tabandır.
 
-@prop:orth-parseval uyarınca bir birim vektör, $y_1^2 + \dots + y_n^2 = 1$ olmak üzere $\mathbf{x} = y_1\mathbf{v}_1 + \dots + y_n\mathbf{v}_n$ biçimindedir. Görüntüsü
+@prop:orth-parseval gereğince bir birim vektör, $y_1^2 + \dots + y_n^2 = 1$ olmak üzere $\mathbf{x} = y_1\mathbf{v}_1 + \dots + y_n\mathbf{v}_n$ biçimindedir. Görüntüsü
 $$ A\mathbf{x} = y_1\sigma_1\mathbf{u}_1 + \dots + y_n\sigma_n\mathbf{u}_n , $$
 olur ve $\mathbf{u}_i$ tabanındaki koordinatları $z_i = \sigma_iy_i$'dir. O zaman $\sum z_i^2/\sigma_i^2 = \sum y_i^2 = 1$ olur. Tersine, elipsoit üzerinde koordinatları $z_i$ olan bir nokta, $y_i = z_i/\sigma_i$ olan birim vektörün görüntüsüdür.
 :::

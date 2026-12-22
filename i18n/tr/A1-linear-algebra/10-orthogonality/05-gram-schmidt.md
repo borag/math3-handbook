@@ -50,7 +50,7 @@ $$ \operatorname{span}(\mathbf{q}_1, \dots, \mathbf{q}_j) = \operatorname{span}(
 ::: proof
 $j$ üzerinden tümevarım kullanırız. $\mathbf{q}_1, \dots, \mathbf{q}_{j-1}$ vektörlerinin ortonormal olduğunu ve gerdikleri $S$ uzayının $\operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_{j-1})$ olduğunu varsayalım. $j = 1$ için liste boştur ve $S = \{\mathbf{0}\}$ olur.
 
-$\mathbf{v}_j$ vektörü $\mathbf{0}$ değildir. Aksi hâlde $\mathbf{a}_j = \sum_{i<j} r_{ij}\mathbf{q}_i$ vektörü $S = \operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_{j-1})$ içinde yer alır ve @prop:independence-criterion uyarınca $\mathbf{a}$ vektörleri bağımlı olur. Demek ki $r_{jj} = \lVert \mathbf{v}_j \rVert > 0$ ve $\mathbf{q}_j$ bir birim vektördür.
+$\mathbf{v}_j$ vektörü $\mathbf{0}$ değildir. Aksi hâlde $\mathbf{a}_j = \sum_{i<j} r_{ij}\mathbf{q}_i$ vektörü $S = \operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_{j-1})$ içinde yer alır ve @prop:independence-criterion gereğince $\mathbf{a}$ vektörleri bağımlı olur. Demek ki $r_{jj} = \lVert \mathbf{v}_j \rVert > 0$ ve $\mathbf{q}_j$ bir birim vektördür.
 
 $k < j$ için, toplamda yalnızca $i = k$ terimi kaldığından,
 $$ \langle \mathbf{v}_j, \mathbf{q}_k \rangle = \langle \mathbf{a}_j, \mathbf{q}_k \rangle - \sum_{i<j} \langle \mathbf{a}_j, \mathbf{q}_i \rangle \langle \mathbf{q}_i, \mathbf{q}_k \rangle = \langle \mathbf{a}_j, \mathbf{q}_k \rangle - \langle \mathbf{a}_j, \mathbf{q}_k \rangle = 0 . $$
@@ -62,14 +62,14 @@ Gerilen uzaylar için: $\mathbf{q}_j = (\mathbf{a}_j - \sum_{i<j} r_{ij}\mathbf{
 ::: lean thm:gram-schmidt
 :::
 
-İspat, teoremin ifadesinden fazlasını gösterir: yöntem bağımlılığı da yakalayabilir. Girdi vektörleri bağımlıysa bir $\mathbf{v}_j$ vektörü $\mathbf{0}$ olur ve böyle ilk $j$, kendisinden öncekilerin gerdiği uzayda yer alan ilk $\mathbf{a}_j$ vektörüdür.
+İspat, teoremin ifadesinden fazlasını gösterir: yöntem bağımlılığı da saptayabilir. Girdi vektörleri bağımlıysa bir $\mathbf{v}_j$ vektörü $\mathbf{0}$ olur ve böyle ilk $j$, kendisinden öncekilerin gerdiği uzayda yer alan ilk $\mathbf{a}_j$ vektörüdür.
 
 ::: corollary cor:orth-basis-exists (Ortonormal tabanlar vardır)
-Sonlu boyutlu her $V$ iç çarpım uzayının bir ortonormal tabanı vardır. $V$'nin her ortonormal listesi, $V$'nin bir ortonormal tabanına genişletilebilir.
+Sonlu boyutlu her $V$ iç çarpım uzayının bir ortonormal tabanı vardır. $V$'nin her ortonormal listesi, $V$'nin bir ortonormal tabanına tamamlanabilir.
 :::
 
 ::: proof
-Yöntemi $V$'nin bir tabanına uygulayın. @thm:gram-schmidt uyarınca sonuç, aynı $V$ uzayını geren bir ortonormal listedir, yani bir ortonormal tabandır. İkinci iddia için $\mathbf{q}_1, \dots, \mathbf{q}_k$ ortonormal olsun. @thm:orthogonal-independent uyarınca liste bağımsızdır ve @thm:basis-exists uyarınca $V$'nin $\mathbf{q}_1, \dots, \mathbf{q}_k, \mathbf{a}_{k+1}, \dots, \mathbf{a}_n$ tabanına genişletilebilir. Yöntemi uygulayın. $j \le k$ için $\mathbf{q}_j$ vektörü kendisinden öncekilere ortogonaldir, bu yüzden $\mathbf{v}_j = \mathbf{q}_j$ olur ve yöntem onu korur. Sonuç, $\mathbf{q}_1, \dots, \mathbf{q}_k$ ile başlayan bir ortonormal tabandır.
+Yöntemi $V$'nin bir tabanına uygulayın. @thm:gram-schmidt gereğince sonuç, aynı $V$ uzayını geren bir ortonormal listedir, yani bir ortonormal tabandır. İkinci iddia için $\mathbf{q}_1, \dots, \mathbf{q}_k$ ortonormal olsun. @thm:orthogonal-independent gereğince liste bağımsızdır ve @thm:basis-exists gereğince $V$'nin $\mathbf{q}_1, \dots, \mathbf{q}_k, \mathbf{a}_{k+1}, \dots, \mathbf{a}_n$ tabanına tamamlanabilir. Yöntemi uygulayın. $j \le k$ için $\mathbf{q}_j$ vektörü kendisinden öncekilere ortogonaldir, bu yüzden $\mathbf{v}_j = \mathbf{q}_j$ olur ve yöntem onu korur. Sonuç, $\mathbf{q}_1, \dots, \mathbf{q}_k$ ile başlayan bir ortonormal tabandır.
 :::
 
 Şimdi @thm:complement, $\mathbb{R}^n$'den sonlu boyutlu her iç çarpım uzayına genişler.
@@ -80,7 +80,7 @@ $$ V = W \oplus W^{\perp}, \qquad \dim W + \dim W^{\perp} = \dim V, \qquad (W^{\
 :::
 
 ::: proof
-@prop:subspace-dimension uyarınca $W$ sonlu boyutludur ve $V$'nin iç çarpımı $W$ üzerinde de bir iç çarpımdır. @cor:orth-basis-exists uyarınca $W$'nin bir ortonormal tabanı vardır ve @prop:orth-projection-formula her $\mathbf{b}$ için $\mathbf{p}$ izdüşümünü verir. O zaman $\mathbf{b} = \mathbf{p} + (\mathbf{b} - \mathbf{p})$ olur; burada $\mathbf{p}$, $W$ içinde ve $\mathbf{b} - \mathbf{p}$, $W^{\perp}$ içindedir, dolayısıyla $W + W^{\perp} = V$ olur. $W \cap W^{\perp} = \{\mathbf{0}\}$ olduğundan toplam, @thm:direct-sum-criterion uyarınca direkt toplamdır ve @thm:dimension-of-sum, $\dim W + \dim W^{\perp} = \dim V$ eşitliğini verir. Son iddia, @thm:complement ispatındaki gibi ikinci iddiadan çıkar.
+@prop:subspace-dimension gereğince $W$ sonlu boyutludur ve $V$'nin iç çarpımı $W$ üzerinde de bir iç çarpımdır. @cor:orth-basis-exists gereğince $W$'nin bir ortonormal tabanı vardır ve @prop:orth-projection-formula her $\mathbf{b}$ için $\mathbf{p}$ izdüşümünü verir. O zaman $\mathbf{b} = \mathbf{p} + (\mathbf{b} - \mathbf{p})$ olur; burada $\mathbf{p}$, $W$ içinde ve $\mathbf{b} - \mathbf{p}$, $W^{\perp}$ içindedir, dolayısıyla $W + W^{\perp} = V$ olur. $W \cap W^{\perp} = \{\mathbf{0}\}$ olduğundan toplam, @thm:direct-sum-criterion gereğince direkt toplamdır ve @thm:dimension-of-sum, $\dim W + \dim W^{\perp} = \dim V$ eşitliğini verir. Son iddia, @thm:complement ispatındaki gibi ikinci iddiadan çıkar.
 :::
 
 ## $A = QR$ ayrışımı
@@ -94,7 +94,7 @@ $m \times n$ boyutlu bir $A$ matrisinin **QR ayrışımı** (QR factorization), 
 :::
 
 ::: figure fig:qr-columns {fig=a1-qr-columns width=0.8}
-$5 \times 3$ boyutlu bir matris için $A = QR$ içindeki şekiller. $A$'nın 2. sütunu $r_{12}\mathbf{q}_1 + r_{22}\mathbf{q}_2$ olur: $R$'nin köşegen altındaki elemanları 0 olduğundan yalnızca $Q$'nun ilk iki sütununu kullanır.
+$5 \times 3$ boyutlu bir matris için $A = QR$ çarpımındaki matrislerin biçimleri. $A$'nın 2. sütunu $r_{12}\mathbf{q}_1 + r_{22}\mathbf{q}_2$ olur: $R$'nin köşegen altındaki elemanları 0 olduğundan yalnızca $Q$'nun ilk iki sütununu kullanır.
 :::
 
 ::: theorem thm:qr (QR ayrışımı)
@@ -116,7 +116,7 @@ $$ \begin{bmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 1 \end{bmatrix} = \begin{bm
 2\. sütunu kontrol edin: $\tfrac{1}{\sqrt2}\mathbf{q}_1 + \sqrt{\tfrac32}\,\mathbf{q}_2 = (\tfrac12, \tfrac12, 0) + (\tfrac12, -\tfrac12, 1) = (1, 0, 1)$. $Q^{\mathsf T}Q = I$ olduğundan, $Q$'yu bildikten sonra $R$'yi $R = Q^{\mathsf T}A$ olarak da bulabilirsiniz.
 :::
 
-Bu ayrışım, $C(A)$ üzerine izdüşümü, ters gerektirmeyen bir biçimde verir. @eq:orth-gs-span uyarınca $Q$'nun sütunları $C(A)$'yı gerer, bu yüzden izdüşüm matrisi $QQ^{\mathsf T}$ olur. @eq:orth-normal-equations normal denklemleri de $R^{\mathsf T}Q^{\mathsf T}QR\hat{\mathbf{x}} = R^{\mathsf T}Q^{\mathsf T}\mathbf{b}$ olur, yani $R\hat{\mathbf{x}} = Q^{\mathsf T}\mathbf{b}$. Bu, geriye doğru yerine koymanın çözdüğü üçgen bir sistemdir. Bölüm 11 bunu kullanır.
+Bu ayrışım, $C(A)$ üzerine izdüşümü, ters gerektirmeyen bir biçimde verir. @eq:orth-gs-span gereğince $Q$'nun sütunları $C(A)$'yı gerer, bu yüzden izdüşüm matrisi $QQ^{\mathsf T}$ olur. @eq:orth-normal-equations normal denklemleri de $R^{\mathsf T}Q^{\mathsf T}QR\hat{\mathbf{x}} = R^{\mathsf T}Q^{\mathsf T}\mathbf{b}$ olur, yani $R\hat{\mathbf{x}} = Q^{\mathsf T}\mathbf{b}$. Bu, geriye doğru yerine koymanın çözdüğü üçgen bir sistemdir. Bölüm 11 bunu kullanır.
 
 ## Go ile Gram-Schmidt
 
@@ -143,7 +143,7 @@ for j := 0; j < n; j++ {
 }
 ```
 
-Aynı sayıları hesaplamanın ikinci bir yolu var. 5. adımda $\mathbf{q}_i$ ile $\mathbf{a}_j$'nin değil, $\mathbf{v}_j$ vektörünün o andaki hâlinin iç çarpımını alın. O anda $\mathbf{v}_j = \mathbf{a}_j - \sum_{l<i} r_{lj}\mathbf{q}_l$ olur ve $l < i$ olan her $\mathbf{q}_l$ vektörü $\mathbf{q}_i$'ye ortogonaldir, bu yüzden $\langle \mathbf{v}_j, \mathbf{q}_i \rangle = \langle \mathbf{a}_j, \mathbf{q}_i \rangle$ olur. Tam aritmetikte iki sürüm aynı $Q$ ve $R$'yi verir. İkincisi [değiştirilmiş Gram-Schmidt]{.idx} yöntemidir ve `Modified` fonksiyonu yalnızca iç döngüyü değiştirir:
+Aynı sayıları hesaplamanın ikinci bir yolu var. 5. adımda $\mathbf{q}_i$ ile $\mathbf{a}_j$'nin değil, $\mathbf{v}_j$ vektörünün o andaki hâlinin iç çarpımını alın. O anda $\mathbf{v}_j = \mathbf{a}_j - \sum_{l<i} r_{lj}\mathbf{q}_l$ olur ve $l < i$ olan her $\mathbf{q}_l$ vektörü $\mathbf{q}_i$'ye ortogonaldir, bu yüzden $\langle \mathbf{v}_j, \mathbf{q}_i \rangle = \langle \mathbf{a}_j, \mathbf{q}_i \rangle$ olur. Kesin aritmetikte iki sürüm aynı $Q$ ve $R$'yi verir. İkincisi [değiştirilmiş Gram-Schmidt]{.idx} yöntemidir ve `Modified` fonksiyonu yalnızca iç döngüyü değiştirir:
 
 ```go file=examples/A1/qr/gramschmidt.go region=modified
 r[i][j] = Dot(qi, v) // v, not a_j: the part along q_1, ..., q_{i-1} is gone

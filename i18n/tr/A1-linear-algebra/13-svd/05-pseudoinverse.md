@@ -25,7 +25,7 @@ $\mathbb{R}^m$ içindeki her $\mathbf{b}$ için $\mathbf{x}^{+} = A^{+}\mathbf{b
 ::: proof
 $\mathbf{y} = V^{\mathsf T}\mathbf{x}$ ve $\mathbf{c} = U^{\mathsf T}\mathbf{b}$ alalım. Ortogonal matrisler uzunlukları korur, bu yüzden
 $$ \lVert A\mathbf{x} - \mathbf{b} \rVert^2 = \lVert U^{\mathsf T}(U\Sigma V^{\mathsf T}\mathbf{x} - \mathbf{b}) \rVert^2 = \lVert \Sigma\mathbf{y} - \mathbf{c} \rVert^2 = \sum_{i=1}^{r} (\sigma_iy_i - c_i)^2 + \sum_{i=r+1}^{m} c_i^2 . $$
-Son toplam $\mathbf{y}$'ye bağlı değildir. İlk toplam, ancak ve ancak $i \le r$ için $y_i = c_i/\sigma_i$ olduğunda sıfırdır ve $y_{r+1}, \dots, y_n$ serbesttir. Dolayısıyla minimum yapan vektörler, bu $y_1, \dots, y_r$ değerleriyle ve diğer elemanları keyfî olan $\mathbf{x} = V\mathbf{y}$ vektörleridir. $\lVert \mathbf{x} \rVert = \lVert \mathbf{y} \rVert$ olduğundan en kısa vektörde $y_{r+1} = \dots = y_n = 0$ olur. Bu vektör $\mathbf{x} = \sum_{i \le r} (c_i/\sigma_i)\mathbf{v}_i = \sum_{i \le r} \mathbf{v}_i(\mathbf{u}_i^{\mathsf T}\mathbf{b})/\sigma_i = A^{+}\mathbf{b}$ vektörüdür. Minimum yapan vektörler arasında $\mathbf{v}_1, \dots, \mathbf{v}_r$ vektörlerinin gerdiği uzayda bulunan tek vektör budur; bu uzay, @thm:svd-rank uyarınca satır uzayıdır.
+Son toplam $\mathbf{y}$'ye bağlı değildir. İlk toplam, ancak ve ancak $i \le r$ için $y_i = c_i/\sigma_i$ olduğunda sıfırdır ve $y_{r+1}, \dots, y_n$ serbesttir. Dolayısıyla minimum yapan vektörler, bu $y_1, \dots, y_r$ değerleriyle ve diğer elemanları keyfî olan $\mathbf{x} = V\mathbf{y}$ vektörleridir. $\lVert \mathbf{x} \rVert = \lVert \mathbf{y} \rVert$ olduğundan en kısa vektörde $y_{r+1} = \dots = y_n = 0$ olur. Bu vektör $\mathbf{x} = \sum_{i \le r} (c_i/\sigma_i)\mathbf{v}_i = \sum_{i \le r} \mathbf{v}_i(\mathbf{u}_i^{\mathsf T}\mathbf{b})/\sigma_i = A^{+}\mathbf{b}$ vektörüdür. Minimum yapan vektörler arasında $\mathbf{v}_1, \dots, \mathbf{v}_r$ vektörlerinin gerdiği uzayda bulunan tek vektör budur; bu uzay, @thm:svd-rank gereğince satır uzayıdır.
 :::
 
 ::: lean thm:pseudoinverse
@@ -49,7 +49,7 @@ $$ B^{+} = \frac{1}{\sqrt3}\,\frac{1}{\sqrt2}\begin{bmatrix} 1 \\ 1 \end{bmatrix
 Kontrol edin: $B$'nin sütunları doğrusal bağımsız olduğundan $B^{+}B$, 2. mertebeden birim matristir.
 :::
 
-İki özel durum, sözde tersi önceki bölümlerle bağlar. $A$ kare ve tersinir ise $r = m = n$, $\Sigma^{+} = \Sigma^{-1}$ ve $A^{+} = A^{-1}$ olur. $A$'nın sütunları doğrusal bağımsız ise $A^{\mathsf T}A$, @prop:orth-gram-invertible gereği tersinirdir ve
+İki özel durum, sözde tersi önceki bölümlerle bağlar. $A$ kare ve tersinir ise $r = m = n$, $\Sigma^{+} = \Sigma^{-1}$ ve $A^{+} = A^{-1}$ olur. $A$'nın sütunları doğrusal bağımsız ise $A^{\mathsf T}A$, @prop:orth-gram-invertible gereğince tersinirdir ve
 $$ A^{+} = (A^{\mathsf T}A)^{-1}A^{\mathsf T} , $$ {#eq:pinv-full-column-rank}
 olur, çünkü $(A^{\mathsf T}A)^{-1}A^{\mathsf T} = V(\Sigma^{\mathsf T}\Sigma)^{-1}V^{\mathsf T}V\Sigma^{\mathsf T}U^{\mathsf T} = V(\Sigma^{\mathsf T}\Sigma)^{-1}\Sigma^{\mathsf T}U^{\mathsf T}$ ve $(\Sigma^{\mathsf T}\Sigma)^{-1}\Sigma^{\mathsf T} = \Sigma^{+}$ eşitlikleri geçerlidir. Bu, @eq:orth-normal-equations normal denklemlerinin matrisidir. Sütunlar doğrusal bağımlı olduğunda normal denklemlerin birçok çözümü vardır ve sözde ters, @ex:lsq-normal-dependent içindeki gibi en kısa olanı seçer.
 
@@ -78,7 +78,7 @@ for k, s := range sigma {
 return x
 ```
 
-Tolerans önemlidir. Kayan noktalı hesapta $\begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix}$ gibi rankı 1 olan bir matriste $\sigma_2$, 0 yerine $10^{-16}$ çıkabilir ve $1/\sigma_2 = 10^{16}$ sonucu bozardı. Sözde ters, $A$'nın sürekli bir fonksiyonu değildir: $\operatorname{diag}(1, \varepsilon)$ matrislerinin sözde tersleri $\operatorname{diag}(1, 1/\varepsilon)$ matrisleridir ve bunlar $\varepsilon \to 0$ iken $\operatorname{diag}(1, 0)^{+} = \operatorname{diag}(1, 0)$ matrisine yaklaşmaz. $10^{-12}$ gibi bir tolerans bir seçim yapar: bunun altındaki tekil değerler gürültü sayılır. Paketin testleri sonucu kontrol etmek için bir sonraki açıklamadaki dört koşulu kullanır.
+Tolerans önemlidir. Kayan noktalı hesapta $\begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix}$ gibi rankı 1 olan bir matriste $\sigma_2$, 0 yerine $10^{-16}$ çıkabilir ve $1/\sigma_2 = 10^{16}$ sonucu bozardı. Sözde ters, $A$'nın sürekli bir fonksiyonu değildir: $\operatorname{diag}(1, \varepsilon)$ matrislerinin sözde tersleri $\operatorname{diag}(1, 1/\varepsilon)$ matrisleridir ve bunlar $\varepsilon \to 0$ iken $\operatorname{diag}(1, 0)^{+} = \operatorname{diag}(1, 0)$ matrisine yaklaşmaz. $10^{-12}$ gibi bir tolerans bir seçim yapar: bunun altındaki tekil değerler gürültü sayılır. Paketin testleri sonucu kontrol etmek için bir sonraki nottaki dört koşulu kullanır.
 
 ::: remark rem:penrose
 Penrose 1955'te, $X = A^{+}$ matrisinin

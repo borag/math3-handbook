@@ -48,7 +48,7 @@ $$ P^{-1}A\mathbf{v}_j = P^{-1}(\lambda\mathbf{v}_j) = \lambda P^{-1}\mathbf{v}_
 $$ M = \begin{bmatrix} \lambda I_g & X \\ 0 & Y \end{bmatrix} $$
 Burada $X$ bir $g \times (n - g)$ bloğu, $Y$ ise bir kare bloktur. $tI - M$'nin ilk sütunu $(t - \lambda)\mathbf{e}_1$'dir. $\det(tI - M)$'yi bu sütun boyunca @prop:cofactor-expansion ile açın. Bu, $(t - \lambda)$ ile 1. satır ve 1. sütun atılmış matrisin determinantının çarpımını verir. Bu matris aynı biçimdedir, yalnızca $g$ yerine $g - 1$ vardır. $g$ adım sonra
 $$ \det(tI - M) = (t - \lambda)^g \det(tI - Y) . $$
-(Bu, @exr:block-triangular içindeki blok üçgen matrisler kuralıdır.) @prop:similar-charpoly gereği $p_A(t) = p_M(t) = (t - \lambda)^g \det(tI - Y)$. Böylece $(t - \lambda)^g$, $p_A$'yı böler ve cebirsel katlılık en az $g$'dir.
+(Bu, @exr:block-triangular içindeki blok üçgen matrisler kuralıdır.) @prop:similar-charpoly gereğince $p_A(t) = p_M(t) = (t - \lambda)^g \det(tI - Y)$. Böylece $(t - \lambda)^g$, $p_A$'yı böler ve cebirsel katlılık en az $g$'dir.
 :::
 
 ::: lean thm:multiplicity-bound
@@ -56,16 +56,16 @@ $$ \det(tI - M) = (t - \lambda)^g \det(tI - Y) . $$
 
 ## Köşegenleştirmeye dönüş
 
-$p_A$ gerçek doğrusal çarpanların çarpımı olduğunda cebirsel katlılıklar $n$ derecesine toplanır. O zaman bu sınır, köşegenleştirme için özdeğer özdeğer uygulanan bir test verir.
+$p_A$ gerçek doğrusal çarpanların çarpımı olduğunda cebirsel katlılıkların toplamı $n$ derecesidir. O zaman bu sınır, köşegenleştirme için özdeğer özdeğer uygulanan bir test verir.
 
 ::: corollary cor:eig-diagonalizable-multiplicities (Köşegenleştirilebilir olmak eksik olmamak demektir)
-$A$, karakteristik polinomu gerçek doğrusal çarpanların çarpımı olan bir $n \times n$ matris olsun: $p_A(t) = (t - \lambda_1)^{m_1} \cdots (t - \lambda_k)^{m_k}$, burada $\lambda_i$ farklıdır. O zaman $A$ ancak ve ancak her $i$ için $\dim E_{\lambda_i} = m_i$ ise köşegenleştirilebilirdir.
+$A$, karakteristik polinomu gerçek doğrusal çarpanların çarpımı olan bir $n \times n$ matris olsun: $p_A(t) = (t - \lambda_1)^{m_1} \cdots (t - \lambda_k)^{m_k}$, burada $\lambda_i$ sayıları birbirinden farklıdır. O zaman $A$ ancak ve ancak her $i$ için $\dim E_{\lambda_i} = m_i$ ise köşegenleştirilebilirdir.
 :::
 
 ::: proof
-Dereceler $m_1 + \dots + m_k = n$ verir. @thm:multiplicity-bound gereği her $i$ için $\dim E_{\lambda_i} \le m_i$, yani
+Dereceler $m_1 + \dots + m_k = n$ verir. @thm:multiplicity-bound gereğince her $i$ için $\dim E_{\lambda_i} \le m_i$, yani
 $$ \sum_i \dim E_{\lambda_i} \le \sum_i m_i = n , $$
-ve eşitlik ancak ve ancak her $\dim E_{\lambda_i} = m_i$ ise sağlanır. @thm:diagonalizable-criterion gereği eşitlik, $A$'nın köşegenleştirilebilir olması için gereken koşuldur.
+ve eşitlik ancak ve ancak her $\dim E_{\lambda_i} = m_i$ ise sağlanır. @thm:diagonalizable-criterion gereğince eşitlik, $A$'nın köşegenleştirilebilir olması için gerek ve yeter koşuldur.
 :::
 
 Köşegenleştirilemeyen bir matrise [kusurlu]{.idx} (defective) denir. Sonuca göre, gerçek özdeğerli kusurlu bir matrisin, özuzayı çok küçük kalan tekrarlı bir özdeğeri vardır. Cebirsel katlılığı 1 olan bir özdeğer hiçbir zaman sorun çıkarmaz, çünkü o zaman $1 \le \dim E_\lambda \le 1$ olur.
@@ -73,7 +73,7 @@ Köşegenleştirilemeyen bir matrise [kusurlu]{.idx} (defective) denir. Sonuca g
 ::: example ex:eig-family (Bir matris ailesi)
 $a$ bir sayı olmak üzere $J_a = \begin{bmatrix} 2 & a \\ 0 & 2 \end{bmatrix}$ olsun. Her $a$ için $p_{J_a}(t) = (t - 2)^2$. $a = 0$ ise $J_0 = 2I$ köşegendir. $a \neq 0$ ise $J_a - 2I = \begin{bmatrix} 0 & a \\ 0 & 0 \end{bmatrix}$ matrisinin rankı 1'dir, geometrik katlılık 1'dir ve $J_a$ kusurludur. Yani bütün gerçek sayılar içinde yalnızca bir $a$ değeri köşegenleştirilebilir bir matris verir.
 
-Şimdi köşeyi değiştirelim: $K_\varepsilon = \begin{bmatrix} 2 & 1 \\ 0 & 2 + \varepsilon \end{bmatrix}$. $\varepsilon \neq 0$ için 2 ve $2 + \varepsilon$ özdeğerleri farklıdır, bu yüzden $K_\varepsilon$, @cor:distinct-eigenvalues gereği köşegenleştirilebilirdir ve özvektörleri $(1, 0)$ ile $(1, \varepsilon)$'dur. $\varepsilon \to 0$ iken ikinci özvektör birincisine dönüşür ve özvektörlerin tabanı tek bir doğru üzerine çöker.
+Şimdi köşeyi değiştirelim: $K_\varepsilon = \begin{bmatrix} 2 & 1 \\ 0 & 2 + \varepsilon \end{bmatrix}$. $\varepsilon \neq 0$ için 2 ve $2 + \varepsilon$ özdeğerleri farklıdır, bu yüzden $K_\varepsilon$, @cor:distinct-eigenvalues gereğince köşegenleştirilebilirdir ve özvektörleri $(1, 0)$ ile $(1, \varepsilon)$'dur. $\varepsilon \to 0$ iken ikinci özvektör birincisine dönüşür ve özvektörlerin tabanı tek bir doğru üzerine çöker.
 :::
 
 ::: remark rem:eig-jordan (Köşegen biçimin yerini ne alır)
@@ -81,7 +81,7 @@ Kusurlu bir matris köşegen yapılamaz ama neredeyse köşegen yapılabilir. Ka
 :::
 
 ::: pitfall pit:eig-repeated-not-defective
-Tekrarlı bir özdeğer, bir matrisi kusurlu yapmaz. $B$ matrisinin tekrarlı özdeğeri 1'dir ve köşegenleştirilebilirdir. Bilmek için $\operatorname{rank}(A - \lambda I)$ değerini hesaplamanız gerekir.
+Tekrarlı bir özdeğer, bir matrisi kusurlu yapmaz. $B$ matrisinin 1 özdeğeri tekrarlıdır ama matris köşegenleştirilebilirdir. Bilmek için $\operatorname{rank}(A - \lambda I)$ değerini hesaplamanız gerekir.
 :::
 
 ::: pitfall pit:eig-count-roots

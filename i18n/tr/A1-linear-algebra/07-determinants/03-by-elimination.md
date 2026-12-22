@@ -20,20 +20,20 @@ $A$ üst üçgen olsun. Önce hiçbir köşegen elemanın 0 olmadığını varsa
 
 Böylece $\det \begin{bmatrix} 2 & 7 & -1 \\ 0 & 3 & 5 \\ 0 & 0 & 4 \end{bmatrix} = 2 \cdot 3 \cdot 4 = 24$ olur ve köşegenin üstündeki elemanların hiçbir rolü yoktur. Özellikle bir köşegen matrisin determinantı köşegeninin çarpımıdır ve Bölüm 3'ün elemanter matrisleri için şunlar geçerlidir:
 $$ \det P_{ij} = -1, \qquad \det D_i(c) = c, \qquad \det E_{ij}(c) = 1 . $$ {#eq:det-elementary}
-Birincisi, @prop:axiom-consequences önermesinin 2. kısmının $I$'ya uygulanmasıdır. Diğer ikisi üçgendir.
+Birincisi, @prop:axiom-consequences önermesinin 2. maddesinin $I$'ya uygulanmasıdır. Diğer ikisi üçgendir.
 
 ## Pivotların çarpımı
 
-Yok etme, satır değiş tokuşlarıyla ve satırların katlarını ekleyerek bir kare matrisi üst üçgen bir $U$ matrisine götürür. Her değiş tokuş işareti değiştirir, eklemeler hiçbir şeyi değiştirmez. Yani $A$'nın determinantı, $U$'nun determinantının işaretli hâlidir.
+Yok etme, satırların yerlerini değiştirerek ve satırların katlarını ekleyerek bir kare matrisi üst üçgen bir $U$ matrisine götürür. Her satır yer değiştirmesi işareti değiştirir, eklemeler hiçbir şeyi değiştirmez. Yani $A$'nın determinantı, $U$'nun determinantının işaretli hâlidir.
 
 ::: theorem thm:det-elimination (Yok etmeyle determinant)
-Satır işlemleri $n \times n$ boyutlu $A$ matrisini üst üçgen bir $U$ matrisine götürsün. İşlemler $s$ satır değiş tokuşu yapsın ve satırları sıfırdan farklı $c_1, \dots, c_k$ sayılarıyla çarpsın, diğer işlemler satırların katlarını eklesin. O zaman
+Satır işlemleri $n \times n$ boyutlu $A$ matrisini üst üçgen bir $U$ matrisine götürsün. İşlemler $s$ satır yer değiştirmesi yapsın ve satırları sıfırdan farklı $c_1, \dots, c_k$ sayılarıyla çarpsın, diğer işlemler satırların katlarını eklesin. O zaman
 $$ \det A = \frac{(-1)^s}{c_1 c_2 \cdots c_k}\, u_{11} u_{22} \cdots u_{nn} . $$
-Özellikle yok etme yalnızca değiş tokuş ve ekleme kullanıyorsa $\det A$, $U$'nun köşegen elemanlarının çarpımının $(-1)^s$ katıdır.
+Özellikle yok etme yalnızca yer değiştirme ve ekleme kullanıyorsa $\det A$, $U$'nun köşegen elemanlarının çarpımının $(-1)^s$ katıdır.
 :::
 
 ::: proof
-@prop:axiom-consequences ve 1. kural gereğince her değiş tokuş determinantı $-1$ ile, her $R_i \to c_jR_i$ işlemi $c_j$ ile, her ekleme ise 1 ile çarpar. Yani $\det U = (-1)^s c_1 \cdots c_k \det A$ olur. $(-1)^s c_1 \cdots c_k \neq 0$ ile bölün ve $\det U$ için @prop:triangular-det önermesini kullanın.
+@prop:axiom-consequences ve 1. kural gereğince her yer değiştirme determinantı $-1$ ile, her $R_i \to c_jR_i$ işlemi $c_j$ ile, her ekleme ise 1 ile çarpar. Yani $\det U = (-1)^s c_1 \cdots c_k \det A$ olur. $(-1)^s c_1 \cdots c_k \neq 0$ ile bölün ve $\det U$ için @prop:triangular-det önermesini kullanın.
 :::
 
 ::: lean thm:det-elimination
@@ -47,10 +47,10 @@ $$ \det A = 2 \cdot (-8) \cdot 1 = -16 . $$
 :::
 
 ::: example ex:det-exchange (Değiş tokuşlu yok etme)
-$A = \begin{bmatrix} 0 & 2 & 1 \\ 1 & 1 & 1 \\ 2 & 0 & 3 \end{bmatrix}$ olsun. $(1, 1)$ elemanı 0'dır, bu yüzden 1. ve 2. satırları değiştirin. Sonra $R_3 \to R_3 - 2R_1$ adımı $(0, -2, 1)$ verir ve $R_3 \to R_3 + R_2$ adımı $(0, 0, 2)$ verir. Köşegen $1, 2, 2$'dir ve bir değiş tokuş $-1$ işaretini verir: $\det A = -4$.
+$A = \begin{bmatrix} 0 & 2 & 1 \\ 1 & 1 & 1 \\ 2 & 0 & 3 \end{bmatrix}$ olsun. $(1, 1)$ elemanı 0'dır, bu yüzden 1. ve 2. satırların yerini değiştirin. Sonra $R_3 \to R_3 - 2R_1$ adımı $(0, -2, 1)$ verir ve $R_3 \to R_3 + R_2$ adımı $(0, 0, 2)$ verir. Köşegen $1, 2, 2$'dir ve bir yer değiştirme $-1$ işaretini verir: $\det A = -4$.
 :::
 
-@sec:lu kısmındaki ikinci fark matrisi $K_n$'nin pivotları $2, \tfrac32, \tfrac43, \dots, \tfrac{n+1}{n}$'dir ve değiş tokuş gerektirmez. Çarpım teleskopik olarak sadeleşir:
+@sec:lu kısmındaki ikinci fark matrisi $K_n$'nin pivotları $2, \tfrac32, \tfrac43, \dots, \tfrac{n+1}{n}$'dir ve yok etme yer değiştirme gerektirmez. Çarpım teleskopik olarak sadeleşir:
 $$ \det K_n = \frac{2}{1} \cdot \frac{3}{2} \cdot \frac{4}{3} \cdots \frac{n+1}{n} = n + 1 . $$ {#eq:det-second-difference}
 Bu, Bölüm 3'ün @exr:second-difference-lu alıştırmasında bulunan sayıdır.
 
@@ -106,18 +106,18 @@ for k := 0; k < n; k++ {
 return d
 ```
 
-İş, sağ taraf olmadan @prop:elimination-count önermesindeki ileri yok etmedir: yaklaşık $\tfrac23 n^3$ işlem. $n = 1000$ için bu, $10^9$'dan az işlemdir ve bir dizüstü bilgisayarda saniyenin küçük bir kesridir. Büyük matrislerin determinantlarını hesaplayan her program bunu bu yolla yapar ya da önceden hesapladığı bir $LU$ ayrışımından yapar. $PA = LU$ ise $\det A$, $\det P = \pm 1$ ile $U$'nun köşegeninin çarpımının çarpımıdır.
+İş, sağ taraf olmadan @prop:elimination-count önermesindeki ileri yok etmedir: yaklaşık $\tfrac23 n^3$ işlem. $n = 1000$ için bu, $10^9$'dan az işlemdir ve bir dizüstü bilgisayarda saniyenin küçük bir kesridir. Büyük matrislerin determinantlarını hesaplayan her program bunu bu yolla yapar ya da önceden hesapladığı bir $LU$ ayrışımından yapar. $PA = LU$ ise $\det A$, $U$'nun köşegen elemanlarının çarpımının $\det P = \pm 1$ katıdır.
 
 ::: pitfall pit:scaled-rows
 Yok etme sırasında pivotu 1 yapmak için bir satırı pivotuna bölerseniz determinantı bir sayıyla çarpmış olursunuz. Çarpanı @thm:det-elimination teoremindeki gibi tutun ya da satırları hiç ölçeklemeyin.
 :::
 
 ::: pitfall pit:small-det
-Küçük bir determinant, bir matrisin tekil bir matrise yakın olduğu anlamına gelmez. Boyutu 100 olan $0.1\, I$ matrisinin $\det = 10^{-100}$'dür ama bu, $I$'nın zararsız bir katıdır ve tersi $10\, I$'dır. Bir determinant, matrisin ölçeğiyle değişir; @pit:det-scalar bunu gösterir. Bölüm 13, tekil bir matrise yakınlığı koşul sayısıyla ölçer.
+Küçük bir determinant, bir matrisin tekil bir matrise yakın olduğu anlamına gelmez. Boyutu 100 olan $0.1\, I$ matrisi için $\det = 10^{-100}$'dür ama bu, $I$'nın zararsız bir katıdır ve tersi $10\, I$'dır. Bir determinant, matrisin ölçeğiyle değişir; @pit:det-scalar bunu gösterir. Bölüm 13, tekil bir matrise yakınlığı koşul sayısıyla ölçer.
 :::
 
 ::: check chk:det-elimination
 1. $\det \begin{bmatrix} 1 & 2 & 3 \\ 2 & 5 & 7 \\ 1 & 4 & 9 \end{bmatrix}$ değerini yok etmeyle hesaplayın.
-2. $A$ üzerindeki yok etme iki satır değiş tokuşu gerektirir ve $3$, $-1$, $2$ pivotlarını verir. $\det A$ değerini bulun.
+2. $A$ üzerindeki yok etme iki satır yer değiştirmesi gerektirir ve $3$, $-1$, $2$ pivotlarını verir. $\det A$ değerini bulun.
 3. Köşegeninde bir sıfır bulunan üst üçgen bir matrisin determinantı neden 0'a eşittir?
 :::

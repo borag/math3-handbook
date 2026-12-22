@@ -1,5 +1,5 @@
 ---
-title: Ispatları Lean ile okumak ve yazmak
+title: İspatları Lean ile okumak ve yazmak
 source: content/F1-proofs/12-lean-proofs/index.md
 source_hash: "a4629988"
 translator: agent:tr-claude-sonnet-5-5-2026-12

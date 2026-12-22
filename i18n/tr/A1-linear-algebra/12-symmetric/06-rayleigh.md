@@ -24,7 +24,7 @@ En büyük değer $\lambda_1$, $\mathbf{x} = \mathbf{q}_1$ için, en küçük de
 ::: proof
 $\mathbf{y} = Q^{\mathsf T}\mathbf{x}$ alalım. @cor:principal-axes sonucundan $\mathbf{x}^{\mathsf T}A\mathbf{x} = \sum_k \lambda_ky_k^2$ olur. $Q$ uzunlukları koruduğu için $\mathbf{x}^{\mathsf T}\mathbf{x} = \mathbf{y}^{\mathsf T}\mathbf{y} = \sum_k y_k^2$ olur. Böylece
 $$ R(\mathbf{x}) = \frac{\lambda_1y_1^2 + \dots + \lambda_ny_n^2}{y_1^2 + \dots + y_n^2} , $$
-bu da özdeğerlerin ağırlıklı ortalamasıdır. Ağırlıklar $y_k^2 \ge 0$ değerleridir ve hepsi 0 değildir. Bir ortalama, ortalaması alınan sayıların en küçüğü ile en büyüğü arasındadır. $\mathbf{x} = \mathbf{q}_1$ için $\mathbf{y}$ vektörü $\mathbf{e}_1$ olur ve $R = \lambda_1$ çıkar. $\mathbf{q}_n$ için $R = \lambda_n$ çıkar.
+bu da özdeğerlerin ağırlıklı ortalamasıdır. Ağırlıklar $y_k^2 \ge 0$ değerleridir ve en az biri 0'dan farklıdır. Bir ortalama, ortalaması alınan sayıların en küçüğü ile en büyüğü arasındadır. $\mathbf{x} = \mathbf{q}_1$ için $\mathbf{y}$ vektörü $\mathbf{e}_1$ olur ve $R = \lambda_1$ çıkar. $\mathbf{q}_n$ için $R = \lambda_n$ çıkar.
 :::
 
 ::: lean thm:rayleigh
@@ -50,7 +50,7 @@ ve yöntem $A$ yerine $J^{\mathsf T}AJ$ matrisini alır; bu matris aynı özdeğ
 $$ t^2 + 2\tau t - 1 = 0 , \qquad t = \frac{\operatorname{sign}\tau}{|\tau| + \sqrt{\tau^2 + 1}} , $$ {#eq:jacobi-angle}
 yani $t$, büyüklüğü daha küçük olan köktür; bu kök dönmenin açısını en çok $45^\circ$ tutar. Sonra $c = 1/\sqrt{t^2 + 1}$ ve $s = tc$ olur.
 
-$\operatorname{off}(A)$, köşegen dışındaki elemanların karelerinin toplamının karekökü olsun. Bir dönme yalnızca $p$ ve $q$ numaralı satır ve sütunları değiştirir. $\begin{bmatrix} a_{pp} & a_{pq} \\ a_{pq} & a_{qq} \end{bmatrix}$ biçimindeki $2 \times 2$ köşe, aynı özdeğerlerle köşegen olur. Bu yüzden @eq:sym-sum-squares gereği köşegeninin kareler toplamı $2a_{pq}^2$ artar. Özdeğerleri değişmediği için bütün matris de kareler toplamını korur; bu da @eq:sym-sum-squares sonucudur. Böylece her dönme $\operatorname{off}(A)^2$ değerini tam olarak $2a_{pq}^2$ kadar düşürür. Sonraki dönmeler bazı sıfırları yeniden sıfırdan farklı yapar, ama $\operatorname{off}(A)$ her adımda azalır ve 0'a yaklaşır. Köşegen özdeğerlere yaklaşır, dönmelerin çarpımı da özvektörlerin $Q$ matrisine yaklaşır.
+$\operatorname{off}(A)$, köşegen dışındaki elemanların karelerinin toplamının karekökü olsun. Bir dönme yalnızca $p$ ve $q$ numaralı satır ve sütunları değiştirir. $\begin{bmatrix} a_{pp} & a_{pq} \\ a_{pq} & a_{qq} \end{bmatrix}$ biçimindeki $2 \times 2$ köşe, aynı özdeğerlerle köşegen olur. Bu yüzden @eq:sym-sum-squares gereğince köşegeninin kareler toplamı $2a_{pq}^2$ artar. Özdeğerleri değişmediği için bütün matris de kareler toplamını korur; bu da @eq:sym-sum-squares sonucudur. Böylece her dönme $\operatorname{off}(A)^2$ değerini tam olarak $2a_{pq}^2$ kadar düşürür. Sonraki dönmeler bazı sıfırları yeniden sıfırdan farklı yapar, ama $\operatorname{off}(A)$ her adımda azalır ve 0'a yaklaşır. Köşegen özdeğerlere yaklaşır, dönmelerin çarpımı da özvektörlerin $Q$ matrisine yaklaşır.
 
 ::: algorithm alg:jacobi-eigen (Döngüsel Jacobi yöntemi)
 1. $V = I$ olsun
@@ -126,7 +126,7 @@ return vals, v, sweeps
 Mertebesi 10 (kesikli) ve 50 (sürekli) olan rastgele simetrik matrisler için döngüsel Jacobi yönteminin her taramasından sonra $\operatorname{off}(A)/\operatorname{off}(A_0)$ değerinin $\log_{10}$'u. Son noktadan sonra hesaplanan değer tam olarak 0'dır ve noktalı oklarla gösterilmiştir: köşegen dışında kalan elemanlar yuvarlamada kaybolur.
 :::
 
-Bir taramada yaklaşık $n^2/2$ dönme vardır ve maliyeti yaklaşık $6n^3$ çarpmadır. Bir matris için 6 ile 10 arasında tarama gerekir. Büyük matrisler için yazılan programlar daha hızlı bir yöntem kullanır: önce $A$'yı ortogonal adımlarla üç köşegenli bir matrise indirger, sonra bu matris üzerinde QR algoritmasını çalıştırır [@trefethenbau1997, Ders 26 ile 29 arası]. Jacobi yöntemi kullanılmaya devam eder, çünkü programlaması kısadır ve paralel çalışmaya uygundur: ayrık koordinat çiftlerindeki dönmeler aynı anda çalışabilir.
+Bir taramada yaklaşık $n^2/2$ dönme vardır ve maliyeti yaklaşık $6n^3$ çarpmadır. Bir matris için 6 ile 10 arasında tarama gerekir. Büyük matrisler için yazılan programlar daha hızlı bir yöntem kullanır: önce $A$'yı ortogonal adımlarla üç köşegenli bir matrise indirger, sonra bu matris üzerinde QR algoritmasını çalıştırır [@trefethenbau1997, Ders 26-29]. Jacobi yöntemi kullanılmaya devam eder, çünkü programlaması kısadır ve paralel çalışmaya uygundur: ayrık koordinat çiftlerindeki dönmeler aynı anda çalışabilir.
 
 ::: check chk:sym-rayleigh
 1. $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ için $R(\mathbf{x})$ değerini $\mathbf{x} = (1, 0)$, $(1, 1)$ ve $(1, -1)$ noktalarında hesaplayın. Hangi değerler özdeğerdir?

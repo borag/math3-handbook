@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1'de $\mathbb{R}^n$ içindeki vektörleri topladık, sayılarla çarptık ve bu iki işlem için sekiz kural ispatladık (@prop:vector-arithmetic). Sonraki her ispat, $\mathbb{R}^n$ içindeki toplamlar ve katlar hakkında bu kuralları kullandı ve sayı listeleri hakkında başka hiçbir şey kullanmadı. Bu yüzden ispatlar, toplayabildiğimiz ve sayılarla çarpabildiğimiz her tür nesne için işe yarar, yeter ki sekiz kural geçerli olsun. Bu kısım kuralları bir tanıma dönüştürür.
+Bölüm 1'de $\mathbb{R}^n$ içindeki vektörleri topladık, sayılarla çarptık ve bu iki işlem için sekiz kural ispatladık (@prop:vector-arithmetic). $\mathbb{R}^n$ içindeki toplamlar ve katlar hakkındaki sonraki her ispat bu kuralları kullandı ve sayı listeleri hakkında başka hiçbir şey kullanmadı. Bu yüzden ispatlar, toplayabildiğimiz ve sayılarla çarpabildiğimiz her tür nesne için işe yarar, yeter ki sekiz kural geçerli olsun. Bu kısım kuralları bir tanıma dönüştürür.
 
 ::: definition def:vector-space (Vektör uzayı)
 **Vektör uzayı** (vector space), iki işlemi ve iki seçimi olan bir $V$ kümesidir:
@@ -36,7 +36,7 @@ Tanımın ilk iki satırı iki koşulu daha gizler. $V$ içindeki iki vektörün
 
 ::: example ex:not-spaces (Vektör uzayı olmayan üç küme)
 1. $\mathbb{R}^3$ içindeki $z = 1$ düzlemi. $(0, 0, 1) + (0, 0, 1) = (0, 0, 2)$ toplamı düzlemde değildir, bu yüzden düzlem toplama altında kapalı değildir.
-2. $\mathbb{R}^2$ içindeki, elemanları tam sayı olan vektörler. Bunlardan ikisinin toplamının elemanları tam sayıdır ama $\tfrac12 (1, 0)$ değildir. Küme skaler çarpma altında kapalı değildir.
+2. $\mathbb{R}^2$ içindeki, elemanları tam sayı olan vektörler. Bunlardan ikisinin toplamının elemanları tam sayıdır ama $\tfrac12 (1, 0)$ vektörününkiler değildir. Küme skaler çarpma altında kapalı değildir.
 3. Olağan toplama ve yeni bir $c \odot (x, y) = (cx, 0)$ çarpmasıyla $\mathbb{R}^2$ kümesi. İki işlem de $\mathbb{R}^2$ içinde kalır ve 1 ile 4 arasındaki ve 6 ile 8 arasındaki kuralların geçerli olduğunu kontrol edebilirsiniz. 5. kural bozulur: $1 \odot (1, 1) = (1, 0)$ ve bu $(1, 1)$ değildir.
 :::
 
@@ -54,13 +54,13 @@ $V$ bir vektör uzayı olsun.
 :::
 
 ::: proof
-1\. kısım için $\mathbf{z}$ üzerindeki koşulda $\mathbf{v} = \mathbf{0}$ alın: bu $\mathbf{0} + \mathbf{z} = \mathbf{0}$ verir. O zaman
+1\. madde için $\mathbf{z}$ üzerindeki koşulda $\mathbf{v} = \mathbf{0}$ alın: bu $\mathbf{0} + \mathbf{z} = \mathbf{0}$ verir. O zaman
 $$ \mathbf{z} \overset{3}{=} \mathbf{z} + \mathbf{0} \overset{1}{=} \mathbf{0} + \mathbf{z} = \mathbf{0} , $$
-burada her işaretin üstündeki sayı, kullandığımız kuraldır. 2. kısım için,
+burada her işaretin üstündeki sayı, kullandığımız kuraldır. 2. madde için,
 $$ \mathbf{w} \overset{3}{=} \mathbf{w} + \mathbf{0} \overset{4}{=} \mathbf{w} + (\mathbf{v} + (-\mathbf{v})) \overset{2}{=} (\mathbf{w} + \mathbf{v}) + (-\mathbf{v}) \overset{1}{=} (\mathbf{v} + \mathbf{w}) + (-\mathbf{v}) = \mathbf{0} + (-\mathbf{v}) \overset{1}{=} -\mathbf{v} + \mathbf{0} \overset{3}{=} -\mathbf{v} . $$
 :::
 
-Demek ki sıfır vektörünü ve negatifleri toplama belirler. Bir vektör uzayının iki sıfırı olamaz ve bir vektörün iki negatifi olamaz. 2. kısım negatifi tanımanın bir yolunu verir: $\mathbf{v}$ ile toplandığında $\mathbf{0}$ veren her vektör $-\mathbf{v}$'dir. $\mathbf{u} + (-\mathbf{v})$ yerine $\mathbf{u} - \mathbf{v}$ yazarız.
+Demek ki sıfır vektörünü ve negatifleri toplama belirler. Bir vektör uzayının iki sıfırı olamaz ve bir vektörün iki negatifi olamaz. 2. madde negatifi tanımanın bir yolunu verir: $\mathbf{v}$ ile toplandığında $\mathbf{0}$ veren her vektör $-\mathbf{v}$'dir. $\mathbf{u} + (-\mathbf{v})$ yerine $\mathbf{u} - \mathbf{v}$ yazarız.
 
 Skalerler için bir olgu daha işe yarar. Bir $\mathbf{u}$ vektörü için $\mathbf{u} + \mathbf{u} = \mathbf{u}$ ise $\mathbf{u} = \mathbf{0}$ olur. Gerçekten, iki tarafın sağına $-\mathbf{u}$ ekleyin ve 2, 4 ve 3. kuralları kullanın:
 $$ \mathbf{u} \overset{3}{=} \mathbf{u} + \mathbf{0} \overset{4}{=} \mathbf{u} + (\mathbf{u} + (-\mathbf{u})) \overset{2}{=} (\mathbf{u} + \mathbf{u}) + (-\mathbf{u}) = \mathbf{u} + (-\mathbf{u}) \overset{4}{=} \mathbf{0} . $$ {#eq:self-sum}
@@ -73,7 +73,7 @@ $$ 0\mathbf{v} = \mathbf{0}, \qquad c\mathbf{0} = \mathbf{0}, \qquad (-1)\mathbf
 ::: proof
 8\. kurala göre $0\mathbf{v} = (0 + 0)\mathbf{v} = 0\mathbf{v} + 0\mathbf{v}$, bu yüzden @eq:self-sum ile $0\mathbf{v} = \mathbf{0}$ olur. 3 ve 7. kurallara göre $c\mathbf{0} = c(\mathbf{0} + \mathbf{0}) = c\mathbf{0} + c\mathbf{0}$, bu yüzden yine @eq:self-sum ile $c\mathbf{0} = \mathbf{0}$ olur. Son olarak,
 $$ \mathbf{v} + (-1)\mathbf{v} \overset{5}{=} 1\mathbf{v} + (-1)\mathbf{v} \overset{8}{=} (1 + (-1))\mathbf{v} = 0\mathbf{v} = \mathbf{0} , $$
-bu yüzden @prop:zero-unique önermesinin 2. kısmıyla $(-1)\mathbf{v} = -\mathbf{v}$ olur.
+bu yüzden @prop:zero-unique önermesinin 2. maddesiyle $(-1)\mathbf{v} = -\mathbf{v}$ olur.
 :::
 
 $(-1)\mathbf{v} = -\mathbf{v}$ ispatı, 5. kuralın ilk kez kullanıldığı yerdir. 5. kuralın bozulduğu @ex:not-spaces içindeki üçüncü kümede $(-1) \odot (1, 1) = (-1, 0)$ olur ve bu, negatif olan $(-1, -1)$ değildir.
@@ -93,6 +93,6 @@ Derecesi tam olarak 2 olan polinomlar, olağan işlemlerle bir vektör uzayı ol
 
 ::: check chk:axioms
 1. $\mathbb{R}^2$ içindeki $y = 2x$ doğrusu toplama ve skaler çarpma altında kapalı mıdır? $y = 2x + 1$ doğrusu kapalı mıdır?
-2. Sekiz kuraldan $-(-\mathbf{v}) = \mathbf{v}$ olduğunu ispatlayın. @prop:zero-unique önermesinin hangi kısmını kullanıyorsunuz?
+2. Sekiz kuraldan $-(-\mathbf{v}) = \mathbf{v}$ olduğunu ispatlayın. @prop:zero-unique önermesinin hangi maddesini kullanıyorsunuz?
 3. $\mathbb{R}^2$ içinde olağan skaler çarpmayı koruyun ve yeni bir toplama tanımlayın: $(x, y) \oplus (x', y') = (x + x', 0)$. Sekiz kuraldan hangileri bozulur?
 :::

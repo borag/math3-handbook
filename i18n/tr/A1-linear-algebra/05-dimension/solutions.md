@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:dimension-of-sum
 1. Toplamın boyutu 3 ile 5 arasındadır, bu yüzden $\dim (U \cap W) = 6 - \dim (U + W)$ değeri 1, 2 ya da 3'tür.
-2. Hayır: @eq:intersection-bound uyarınca kesişimin boyutu en az $4 + 4 - 6 = 2$'dir.
+2. Hayır: @eq:intersection-bound gereğince kesişimin boyutu en az $4 + 4 - 6 = 2$'dir.
 3. Hayır: toplamın boyutu $2 + 3 - 0 = 5$ olurdu, bu da $\dim \mathbb{R}^4$'ten büyüktür.
 :::
 
@@ -67,17 +67,17 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dimension-count
-1. Yanlış: @thm:exchange uyarınca $\mathbb{R}^3$'ün 3'ten fazla vektörü bağımlıdır.
+1. Yanlış: @thm:exchange gereğince $\mathbb{R}^3$'ün 3'ten fazla vektörü bağımlıdır.
 2. Yanlış: $\mathbb{R}^4$'ü geren bir listede en az 4 vektör bulunur.
-3. Doğru, @cor:n-vectors-basis içindeki 2. kısım gereği.
-4. Doğru, @prop:subspace-dimension gereği.
+3. Doğru, @cor:n-vectors-basis sonucunun 2. maddesi gereğince.
+4. Doğru, @prop:subspace-dimension gereğince.
 5. Yanlış: $(1, 0)$ ve $(2, 0)$ sıfırdan farklı ve bağımlıdır.
 :::
 
 ::: solution exr:coordinates-r2
 1. $(1, 0)$ için $(\tfrac12, \tfrac12)$, $(0, 1)$ için $(\tfrac12, -\tfrac12)$ ve $(5, 1)$ için $(3, 2)$.
 2. $(1, 0)$ için $(\tfrac23, -\tfrac13)$, $(0, 1)$ için $(-\tfrac13, \tfrac23)$ ve $(5, 1)$ için $(3, -1)$.
-3. $\mathbf{x} = 3(2, 1) - (1, 2) = (5, 1)$; bu, 2. kısımla uyuşur.
+3. $\mathbf{x} = 3(2, 1) - (1, 2) = (5, 1)$; bu, 2. maddeyle uyuşur.
 :::
 
 ::: solution exr:four-small
@@ -134,11 +134,11 @@ $U$, $W$, $X$, $\mathbb{R}^2$'de $\mathbf{0}$'dan geçen üç farklı doğru ols
 :::
 
 ::: hint exr:dimension-of-sum-proof
-İkinci kısım için: $[\,A \ B\,](\mathbf{x}, \mathbf{z}) = \mathbf{0}$ eşitliği $A\mathbf{x} = -B\mathbf{z}$ der; bu, hem $U$'nun hem $W$'nin bir vektörüdür. Sıfır uzayının iki vektörü aynı $A\mathbf{x}$ değerini veriyorsa farklarının $A\mathbf{x} = \mathbf{0}$ özelliği vardır. $A$'nın sütunları bağımsız olduğu için $\mathbf{x} = \mathbf{0}$ olur, sonra $B\mathbf{z} = \mathbf{0}$ eşitliği $\mathbf{z} = \mathbf{0}$ verir. Üçüncü kısımda @prop:coordinates-linear önermesini aynı biçimde kullanın. Lean kütüphanesi teoremi Mathlib'in `Submodule.finrank_sup_add_finrank_inf_eq` sonucundan ispatlar.
+2\. madde için: $[\,A \ B\,](\mathbf{x}, \mathbf{z}) = \mathbf{0}$ eşitliği $A\mathbf{x} = -B\mathbf{z}$ der; bu, hem $U$'nun hem $W$'nin bir vektörüdür. Sıfır uzayının iki vektörü aynı $A\mathbf{x}$ değerini veriyorsa farkları için $A\mathbf{x} = \mathbf{0}$ olur. $A$'nın sütunları bağımsız olduğu için $\mathbf{x} = \mathbf{0}$ olur, sonra $B\mathbf{z} = \mathbf{0}$ eşitliği $\mathbf{z} = \mathbf{0}$ verir. 3. maddede @prop:coordinates-linear önermesini aynı biçimde kullanın. Lean kütüphanesi teoremi Mathlib'in `Submodule.finrank_sup_add_finrank_inf_eq` sonucundan ispatlar.
 :::
 
 ::: hint exr:rank-of-sum
-$(A + B)\mathbf{x} = A\mathbf{x} + B\mathbf{x}$. Sonra @prop:subspace-dimension ve @thm:dimension-of-sum teoremini kullanın: $\dim (C(A) + C(B)) \le \dim C(A) + \dim C(B)$. 3. kısım için $A = E_{11}$, $B = E_{22}$ ve $B = -A$ durumlarını deneyin.
+$(A + B)\mathbf{x} = A\mathbf{x} + B\mathbf{x}$. Sonra @prop:subspace-dimension ve @thm:dimension-of-sum teoremini kullanın: $\dim (C(A) + C(B)) \le \dim C(A) + \dim C(B)$. 3. madde için $A = E_{11}$, $B = E_{22}$ ve $B = -A$ durumlarını deneyin.
 :::
 
 ::: hint exr:sines-independent
@@ -146,7 +146,7 @@ $j, k \ge 1$ doğal sayıları için $\int_0^{\pi} \sin jx \sin kx \, dx$ integr
 :::
 
 ::: hint exr:hyperplanes
-Birinci kısım için sıfırdan farklı bir satırın rankı 1'dir. Karşıt için hiperdüzlemin bir tabanını $(n - 1) \times n$ boyutlu bir matrisin satırları yapın ve sıfır uzayından sıfırdan farklı bir $\mathbf{a}$ alın. İkinci kısım için @eq:intersection-bound ve tümevarımı kullanın: bir $X$ alt uzayı bir hiperdüzlemle en az $\dim X - 1$ boyutunda kesişir.
+1\. madde için sıfırdan farklı bir satırın rankı 1'dir. Tersi için hiperdüzlemin bir tabanını $(n - 1) \times n$ boyutlu bir matrisin satırları yapın ve sıfır uzayından sıfırdan farklı bir $\mathbf{a}$ alın. 2. madde için @eq:intersection-bound ve tümevarımı kullanın: bir $X$ alt uzayı bir hiperdüzlemle en az $\dim X - 1$ boyutunda kesişir.
 :::
 
 ::: hint exr:oddtown
@@ -154,5 +154,5 @@ $\mathbb{F}_2$ üzerinde $\mathbf{v}_i \cdot \mathbf{v}_i$, $i$. kulübün büy�
 :::
 
 ::: hint exr:equal-sum-squares
-Koşullar, 10 bilinmeyenli ve rankı 7 olan 8 denklemdir, bu yüzden $\dim \mathcal{M} = 3$'tür. Bir taban: bütün elemanları 1 olan matris, $\begin{bmatrix} 1 & -1 & 0 \\ -1 & 0 & 1 \\ 0 & 1 & -1 \end{bmatrix}$ ve $\begin{bmatrix} 0 & 1 & -1 \\ -1 & 0 & 1 \\ 1 & -1 & 0 \end{bmatrix}$. 4. kısım için orta satırı, orta sütunu ve iki köşegeni toplayın. Satır ve sütun toplamları eşit olan kareler, boyutu 5 olan bir uzay oluşturur.
+Koşullar, 10 bilinmeyenli ve rankı 7 olan 8 denklemdir, bu yüzden $\dim \mathcal{M} = 3$'tür. Bir taban: bütün elemanları 1 olan matris, $\begin{bmatrix} 1 & -1 & 0 \\ -1 & 0 & 1 \\ 0 & 1 & -1 \end{bmatrix}$ ve $\begin{bmatrix} 0 & 1 & -1 \\ -1 & 0 & 1 \\ 1 & -1 & 0 \end{bmatrix}$. 4. madde için orta satırı, orta sütunu ve iki köşegeni toplayın. Satır ve sütun toplamları eşit olan kareler, boyutu 5 olan bir uzay oluşturur.
 :::

@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:det-elimination
 1. $R_2 \to R_2 - 2R_1$ ve $R_3 \to R_3 - R_1$ işlemleri $(0, 1, 1)$ ve $(0, 2, 6)$ verir. $R_3 \to R_3 - 2R_2$ işlemi $(0, 0, 4)$ verir. Determinant $1 \cdot 1 \cdot 4 = 4$'tür.
 2. $(-1)^2 \cdot 3 \cdot (-1) \cdot 2 = -6$.
-3. @prop:triangular-det uyarınca determinant köşegen elemanlarının çarpımıdır ve çarpanlardan biri 0'dır. Resimde, satırlar üzerine kurulan paralelyüz yassıdır.
+3. @prop:triangular-det gereğince determinant köşegen elemanlarının çarpımıdır ve çarpanlardan biri 0'dır. Resimde, satırlar üzerine kurulan paralelyüz yassıdır.
 :::
 
 ::: answer chk:permutations
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:volume-scaling
 1. Alan $|-3| \cdot 2 = 6$'dır. İşaret negatiftir, bu yüzden $A$ yönelimi tersine çevirir.
-2. Elips, birim dairenin $\begin{bmatrix} 2 & 0 \\ 0 & 3 \end{bmatrix}$ altındaki görüntüsüdür, bu yüzden alanı $6\pi$'dir.
+2. Elips, birim diskin $\begin{bmatrix} 2 & 0 \\ 0 & 3 \end{bmatrix}$ altındaki görüntüsüdür, bu yüzden alanı $6\pi$'dir.
 3. Bu satırlara sahip matris $P_{23}$'tür ve determinantı $-1$'dir. Liste sağ elli değildir.
 :::
 
@@ -68,14 +68,14 @@ Birinci ve üçüncü matris tersinirdir. Üçüncü matris düzlemi $t$ açıs�
 :::
 
 ::: solution exr:det-three-by-three
-@eq:det-three uyarınca $\det A = 1 + 0 + 0 - 8 - 6 - 0 = -13$. Yok etme ile, $R_2 \to R_2 - 3R_1$ işlemi $(0, -5, 4)$ verir ve $R_3 \to R_3 + \tfrac25 R_2$ işlemi $(0, 0, \tfrac{13}{5})$ verir. Pivotların çarpımı $1 \cdot (-5) \cdot \tfrac{13}{5} = -13$'tür.
+@eq:det-three gereğince $\det A = 1 + 0 + 0 - 8 - 6 - 0 = -13$. Yok etme ile, $R_2 \to R_2 - 3R_1$ işlemi $(0, -5, 4)$ verir ve $R_3 \to R_3 + \tfrac25 R_2$ işlemi $(0, 0, \tfrac{13}{5})$ verir. Pivotların çarpımı $1 \cdot (-5) \cdot \tfrac{13}{5} = -13$'tür.
 
-@eq:det-three uyarınca $\det B = 6 + 0 + 1 - 4 - 0 - 3 = 0$. Yok etme ile, $R_2 \to R_2 - \tfrac12 R_1$ ve $R_3 \to R_3 - \tfrac12 R_1$ işlemleri $(0, 3, \tfrac32)$ ve $(0, 1, \tfrac12)$ verir. $R_3 \to R_3 - \tfrac13 R_2$ işlemi sıfır bir satır verir. Adımları geriye doğru izlersek $\mathbf{r}_3 - \tfrac12\mathbf{r}_1 - \tfrac13(\mathbf{r}_2 - \tfrac12\mathbf{r}_1) = \mathbf{0}$ olur, yani $\mathbf{r}_1 + \mathbf{r}_2 - 3\mathbf{r}_3 = \mathbf{0}$. Kontrol: $(2 + 1 - 3, 0 + 3 - 3, 1 + 2 - 3) = (0, 0, 0)$.
+@eq:det-three gereğince $\det B = 6 + 0 + 1 - 4 - 0 - 3 = 0$. Yok etme ile, $R_2 \to R_2 - \tfrac12 R_1$ ve $R_3 \to R_3 - \tfrac12 R_1$ işlemleri $(0, 3, \tfrac32)$ ve $(0, 1, \tfrac12)$ verir. $R_3 \to R_3 - \tfrac13 R_2$ işlemi sıfır bir satır verir. Adımları geriye doğru izlersek $\mathbf{r}_3 - \tfrac12\mathbf{r}_1 - \tfrac13(\mathbf{r}_2 - \tfrac12\mathbf{r}_1) = \mathbf{0}$ olur, yani $\mathbf{r}_1 + \mathbf{r}_2 - 3\mathbf{r}_3 = \mathbf{0}$. Kontrol: $(2 + 1 - 3, 0 + 3 - 3, 1 + 2 - 3) = (0, 0, 0)$.
 :::
 
 ::: solution exr:triangle-area
 1. $\tfrac12 |4 \cdot 3 - 1 \cdot 1| = \tfrac{11}{2}$.
-2. $(1, 2)$ noktasından çıkan kenarlar $(2, 3)$ ve $(4, 6)$'dır ve $2 \cdot 6 - 3 \cdot 4 = 0$. Alan 0'dır: üç nokta tek bir doğru üzerindedir.
+2. $(1, 2)$ noktasından çıkan kenarlar $(2, 3)$ ve $(4, 6)$'dır ve $2 \cdot 6 - 3 \cdot 4 = 0$. Alan 0'dır: üç nokta aynı doğru üzerindedir.
 3. $(1, 0, 0)$, $(0, 2, 0)$, $(1, 1, 3)$ üzerine kurulan paralelyüzün hacmi 6'dır (@chk:volume) ve dörtyüzlünün hacmi bunun altıda biridir: hacim 1.
 :::
 
@@ -88,7 +88,7 @@ Birinci ve üçüncü matris tersinirdir. Üçüncü matris düzlemi $t$ açıs�
 
 ::: solution exr:det-from-pivots
 1. 2, 3 ve 4. satırlardan 1. satırı, sonra 3 ve 4. satırlardan 2. satırı, sonra 4. satırdan 3. satırı çıkarın. Sonuç, pivotları $1, 1, 1, 1$ olan bir üst üçgen matristir ve hiç yer değiştirme olmamıştır. Determinant 1'dir.
-2. 1\. ve 2. satırları yer değiştirin. Sonra $R_3 \to R_3 - 2R_1$ işlemi $(0, -1, -1)$ verir ve $R_3 \to R_3 + R_2$ işlemi $(0, 0, 1)$ verir. Pivotlar bir yer değiştirmeyle $3, 1, 1$'dir, bu yüzden determinant $-3$'tür.
+2. 1\. ve 2. satırların yerini değiştirin. Sonra $R_3 \to R_3 - 2R_1$ işlemi $(0, -1, -1)$ verir ve $R_3 \to R_3 + R_2$ işlemi $(0, 0, 1)$ verir. Pivotlar bir yer değiştirmeyle $3, 1, 1$'dir, bu yüzden determinant $-3$'tür.
 :::
 
 ::: solution exr:singular-parameter
@@ -96,7 +96,7 @@ Birinci ve üçüncü matris tersinirdir. Üçüncü matris düzlemi $t$ açıs�
 :::
 
 ::: solution exr:block-triangular
-$\begin{bmatrix} I & 0 \\ 0 & D \end{bmatrix} \begin{bmatrix} A & B \\ 0 & I \end{bmatrix}$ çarpımı, @prop:block-product uyarınca $\begin{bmatrix} A & B \\ 0 & D \end{bmatrix}$ olur. $D$'nin satırlarının bir fonksiyonu olarak $\begin{bmatrix} I & 0 \\ 0 & D \end{bmatrix}$ matrisinin determinantı, $q$ boyutu için üç kuralı sağlar. $D$'nin her satırında doğrusaldır, $D$'nin iki eşit satırı büyük matriste iki eşit satır verir ve $D = I$ için sonuç $I$ olur. @thm:det-unique uyarınca bu determinant $\det D$'dir. $\begin{bmatrix} A & B \\ 0 & I \end{bmatrix}$ matrisinde, $B$'yi sıfırlamak için ilk $p$ satırdan son $q$ satırın katlarını çıkarın. Bu, determinantı değiştirmez ve $\begin{bmatrix} A & 0 \\ 0 & I \end{bmatrix}$ matrisini bırakır. Bu matrisin determinantı, $A$'nın satırlarıyla aynı argümanla $\det A$'dır. Çarpım kuralı $\det D \det A$ verir.
+$\begin{bmatrix} I & 0 \\ 0 & D \end{bmatrix} \begin{bmatrix} A & B \\ 0 & I \end{bmatrix}$ çarpımı, @prop:block-product gereğince $\begin{bmatrix} A & B \\ 0 & D \end{bmatrix}$ olur. $D$'nin satırlarının bir fonksiyonu olarak $\begin{bmatrix} I & 0 \\ 0 & D \end{bmatrix}$ matrisinin determinantı, $q$ boyutu için üç kuralı sağlar. $D$'nin her satırında doğrusaldır, $D$'nin iki eşit satırı büyük matriste iki eşit satır verir ve $D = I$ için sonuç $I$ olur. @thm:det-unique gereğince bu determinant $\det D$'dir. $\begin{bmatrix} A & B \\ 0 & I \end{bmatrix}$ matrisinde, $B$'yi sıfırlamak için ilk $p$ satırdan son $q$ satırın katlarını çıkarın. Bu, determinantı değiştirmez ve $\begin{bmatrix} A & 0 \\ 0 & I \end{bmatrix}$ matrisini bırakır. Bu matrisin determinantı, $A$'nın satırlarıyla aynı argümanla $\det A$'dır. Çarpım kuralı $\det D \det A$ verir.
 :::
 
 ::: solution exr:tridiagonal
@@ -116,7 +116,7 @@ $cA$ matrisinin satırları $c\mathbf{r}_1, \dots, c\mathbf{r}_n$'dir. 1. kural,
 
 ::: solution exr:inverse-adjugate
 1. $\det A = 2 \cdot 3 - 1 \cdot 2 = 4$ ve $\operatorname{adj} A = \begin{bmatrix} 3 & -2 & 1 \\ -2 & 4 & -2 \\ 1 & -2 & 3 \end{bmatrix}$, bu yüzden $A^{-1} = \tfrac14 \operatorname{adj} A$. $A$'nın 1. satırı ile üç sütunun çarpımı $\tfrac14(6 - 2) = 1$, $\tfrac14(-4 + 4) = 0$ ve $\tfrac14(2 - 2) = 0$ verir. Öbür satırlar da aynı biçimde kontrol edilir.
-2. @prop:adjugate ve çarpım kuralı uyarınca $\det A \det(\operatorname{adj} A) = \det((\det A) I) = (\det A)^n$ olur. $\det A \neq 0$ ile bölün.
+2. @prop:adjugate ve çarpım kuralı gereğince $\det A \det(\operatorname{adj} A) = \det((\det A) I) = (\det A)^n$ olur. $\det A \neq 0$ ile bölün.
 :::
 
 ::: solution exr:sign-of-permutation
@@ -136,17 +136,17 @@ $\det A = \det A^{\mathsf T} = \det(-A) = (-1)^n \det A$ eşitliğini kullanın.
 ::: hint exr:det-not-linear
 1. $(a_{11} + b_{11})(a_{22} + b_{22}) - (a_{12} + b_{12})(a_{21} + b_{21})$ ifadesini açın.
 2. $\begin{bmatrix} 1 & 0 \\ 0 & 0 \end{bmatrix}$ ve $\begin{bmatrix} 0 & 0 \\ 0 & 1 \end{bmatrix}$ matrislerini deneyin.
-3. Böyle bir kural, 2. kısımdaki iki matrisiniz için $\det(A + B) = \det A + \det B$ verirdi.
+3. Böyle bir kural, 2. maddedeki iki matrisiniz için $\det(A + B) = \det A + \det B$ verirdi.
 :::
 
 ::: hint exr:integer-inverse
-$\det A = \pm 1$ ise @eq:inverse-adjugate eşitliğini kullanın: kofaktörler tam sayı matrislerinin determinantlarıdır, bu yüzden @eq:det-formula uyarınca tam sayıdırlar. $A^{-1}$'in elemanları tam sayı ise $\det A$ ve $\det A^{-1}$ çarpımı 1 olan tam sayılardır.
+$\det A = \pm 1$ ise @eq:inverse-adjugate eşitliğini kullanın: kofaktörler tam sayı matrislerinin determinantlarıdır, bu yüzden @eq:det-formula gereğince tam sayıdırlar. $A^{-1}$'in elemanları tam sayı ise $\det A$ ve $\det A^{-1}$ çarpımı 1 olan tam sayılardır.
 :::
 
 ::: hint exr:dodgson-condensation
 1. İlk adım $\begin{bmatrix} -3 & -3 \\ -3 & 2 \end{bmatrix}$ verir. İkinci adım $(-6 - 9)/5 = -3$ verir. Burada 5, $A$'nın orta elemanıdır.
-2. Elemanlar tam sayı olduğunda her bölme tamdır, bu yüzden tam sayı aritmetiği tam sonucu verir. Yuvarlamadan sonra yok etme ile karşılaştırın.
-3. Orta elemanı 0 olan $\begin{bmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{bmatrix}$ matrisini deneyin ve son iki satırını yer değiştirin; yer değiştirme sonucun işaretini değiştirir.
+2. Elemanlar tam sayı olduğunda her bölme kalansızdır, bu yüzden tam sayı aritmetiği tam sonucu verir. Yuvarlamadan sonra yok etme ile karşılaştırın.
+3. Orta elemanı 0 olan $\begin{bmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{bmatrix}$ matrisini deneyin ve son iki satırının yerini değiştirin; yer değiştirme sonucun işaretini değiştirir.
 :::
 
 ::: hint exr:lindstrom-gessel-viennot

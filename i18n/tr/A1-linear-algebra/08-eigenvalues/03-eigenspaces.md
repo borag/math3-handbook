@@ -20,7 +20,7 @@ $$ E_\lambda(A) = N(A - \lambda I) = \{ \mathbf{v} \in \mathbb{R}^n : A\mathbf{v
 Bu, $\lambda$ için özvektörlerin ve $\mathbf{0}$'ın kümesidir. Matris belli olduğunda $E_\lambda$ yazarız.
 :::
 
-$E_\lambda$ bir sıfır uzayı olduğu için $\mathbb{R}^n$'nin bir alt uzayıdır ve Bölüm 5'in yöntemleri bir taban bulur. $A - \lambda I$ matrisini indirgenmiş basamak biçimine getirin ve her serbest değişken için bir temel çözüm okuyun. Boyutu serbest değişkenlerin sayısıdır ve @thm:rank-nullity gereği bu sayı $n - \operatorname{rank}(A - \lambda I)$ olur. $\lambda$ bir özdeğer olduğu için boyut en az 1'dir.
+$E_\lambda$ bir sıfır uzayı olduğu için $\mathbb{R}^n$'nin bir alt uzayıdır ve Bölüm 5'in yöntemleri bir taban bulur. $A - \lambda I$ matrisini indirgenmiş basamak biçimine getirin ve her serbest değişken için bir temel çözüm okuyun. Boyutu serbest değişkenlerin sayısıdır ve @thm:rank-nullity gereğince bu sayı $n - \operatorname{rank}(A - \lambda I)$ olur. $\lambda$ bir özdeğer olduğu için boyut en az 1'dir.
 
 ::: example ex:eig-eigenspaces-b ($B$ matrisinin özuzayları)
 Yukarıdaki $B$ matrisi için @prop:eig-charpoly-coefficients şunu verir: $\operatorname{tr} B = 6$, 2 boyutlu esas minörler $3, 3, 3$ olup toplamları 9'dur ve $\det B = 4$'tür. Böylece $p_B(\lambda) = \lambda^3 - 6\lambda^2 + 9\lambda - 4 = (\lambda - 1)^2(\lambda - 4)$ olur ve özdeğerler 1 ile 4'tür.
@@ -61,7 +61,7 @@ $k \ge 2$ olsun ve önerme $k - 1$ özvektör için geçerli olsun. Şunu varsay
 $$ c_1\mathbf{v}_1 + c_2\mathbf{v}_2 + \dots + c_k\mathbf{v}_k = \mathbf{0} . $$ {#eq:eig-indep-1}
 $A$ ile çarpın. $A\mathbf{v}_i = \lambda_i\mathbf{v}_i$ olduğu için
 $$ c_1\lambda_1\mathbf{v}_1 + c_2\lambda_2\mathbf{v}_2 + \dots + c_k\lambda_k\mathbf{v}_k = \mathbf{0} . $$
-Bundan, @eq:eig-indep-1 denkleminin $\lambda_k$ katını çıkarın. Son terim sadeleşir:
+Bundan, @eq:eig-indep-1 denkleminin $\lambda_k$ katını çıkarın. Son terim yok olur:
 $$ c_1(\lambda_1 - \lambda_k)\mathbf{v}_1 + \dots + c_{k-1}(\lambda_{k-1} - \lambda_k)\mathbf{v}_{k-1} = \mathbf{0} . $$
 Tümevarım hipotezine göre $\mathbf{v}_1, \dots, \mathbf{v}_{k-1}$ bağımsızdır, bu yüzden her $c_i(\lambda_i - \lambda_k)$ katsayısı 0'dır. Özdeğerler farklı olduğu için $\lambda_i - \lambda_k \neq 0$ ve $i < k$ için $c_i = 0$ olur. O zaman @eq:eig-indep-1 denklemi $c_k\mathbf{v}_k = \mathbf{0}$ olur ve $\mathbf{v}_k \neq \mathbf{0}$ olduğu için $c_k = 0$ çıkar. Bütün katsayılar 0'dır.
 :::
@@ -95,7 +95,7 @@ Küçük bir $A$ matrisinin bütün özdeğerlerini ve özuzaylarını bulmak i�
 4. Her tabandan bir vektörü kontrol edin: $A\mathbf{v}$, $\lambda\mathbf{v}$'ye eşit olmalıdır.
 
 ::: example ex:eig-method (Yöntem, $3 \times 3$ bir matriste)
-$C = \begin{bmatrix} 3 & 0 & 0 \\ 1 & 2 & 0 \\ 0 & 0 & 2 \end{bmatrix}$ olsun. Matris alt üçgendir, bu yüzden @prop:eig-triangular gereği özdeğerler 3, 2 ve 2'dir ve $p_C(\lambda) = (\lambda - 3)(\lambda - 2)^2$ olur.
+$C = \begin{bmatrix} 3 & 0 & 0 \\ 1 & 2 & 0 \\ 0 & 0 & 2 \end{bmatrix}$ olsun. Matris alt üçgendir, bu yüzden @prop:eig-triangular gereğince özdeğerler 3, 2 ve 2'dir ve $p_C(\lambda) = (\lambda - 3)(\lambda - 2)^2$ olur.
 
 $\lambda = 3$ için: $C - 3I = \begin{bmatrix} 0 & 0 & 0 \\ 1 & -1 & 0 \\ 0 & 0 & -1 \end{bmatrix}$. Satırlar $x = y$ ve $z = 0$ verir, bu yüzden $E_3$, $(1, 1, 0)$ noktasından geçen doğrudur. Kontrol: $C(1, 1, 0) = (3, 3, 0)$.
 
@@ -109,7 +109,7 @@ $E_\lambda$'nın tabanı tek değildir. $B$'nin $E_1$ özuzayı için $(1, -1, 0
 :::
 
 ::: pitfall pit:eig-wrong-root
-$A - \lambda I$ matrisi $I$'ya indirgeniyorsa $\lambda$ bir özdeğer değildir ve $E_\lambda$ “sıfır uzayı” da değildir. $p_A$ polinomunda ya da köklerinde bir hesap hatası vardır. 1. adıma dönün.
+$A - \lambda I$ matrisi $I$'ya indirgeniyorsa $\lambda$ bir özdeğer değildir ve $E_\lambda$ “yalnızca $\mathbf{0}$'dan oluşan uzay” da değildir. $p_A$ polinomunda ya da köklerinde bir hesap hatası vardır. 1. adıma dönün.
 :::
 
 ::: check chk:eig-eigenspaces

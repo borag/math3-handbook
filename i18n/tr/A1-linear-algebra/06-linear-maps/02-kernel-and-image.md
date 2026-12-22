@@ -25,13 +25,13 @@ $T \colon V \to W$ doğrusal olsun. O zaman $\ker T$, $V$'nin bir alt uzayıdır
 :::
 
 ::: proof
-@thm:subspace-test teoremini kullanırız. @prop:linear-map-rules uyarınca $T\mathbf{0} = \mathbf{0}$ olduğundan $\mathbf{0}$ iki kümenin de içindedir. $T\mathbf{u} = \mathbf{0}$ ve $T\mathbf{v} = \mathbf{0}$ ise $T(\mathbf{u} + \mathbf{v}) = \mathbf{0} + \mathbf{0} = \mathbf{0}$ ve $T(c\mathbf{u}) = c\mathbf{0} = \mathbf{0}$ olur. Yani çekirdek toplama ve skaler kat almaya göre kapalıdır. Görüntü için $T\mathbf{u}$ ile $T\mathbf{v}$'nin toplamı $T(\mathbf{u} + \mathbf{v})$'dir ve $c\,T\mathbf{u} = T(c\mathbf{u})$ olur. Yani değerlerin toplamları ve skaler katları da değerdir.
+@thm:subspace-test teoremini kullanırız. @prop:linear-map-rules gereğince $T\mathbf{0} = \mathbf{0}$ olduğundan $\mathbf{0}$ iki kümenin de içindedir. $T\mathbf{u} = \mathbf{0}$ ve $T\mathbf{v} = \mathbf{0}$ ise $T(\mathbf{u} + \mathbf{v}) = \mathbf{0} + \mathbf{0} = \mathbf{0}$ ve $T(c\mathbf{u}) = c\mathbf{0} = \mathbf{0}$ olur. Yani çekirdek toplama ve skaler kat almaya göre kapalıdır. Görüntü için $T\mathbf{u}$ ile $T\mathbf{v}$'nin toplamı $T(\mathbf{u} + \mathbf{v})$'dir ve $c\,T\mathbf{u} = T(c\mathbf{u})$ olur. Yani değerlerin toplamları ve skaler katları da değerdir.
 :::
 
 @fig:kernel-image, $\mathbb{R}^3$'ten kendisine giden bir dönüşüm için iki alt uzayı gösteriyor. Dönüşüm uzayı bir düzleme yassılaştırır ve bir doğru boyunca bütün vektörler orijine gider.
 
 ::: figure fig:kernel-image {fig=a1-kernel-image width=0.95}
-$A = \begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \\ 1 & 1 & 2 \end{bmatrix}$ dönüşümünün çekirdeği ve görüntüsü. (a) Tanım kümesinde çekirdek, $(1, 1, -1)$ noktasından geçen doğrudur; $A$ bu doğrunun her noktasını $\mathbf{0}$'a gönderir. (b) Değer kümesinde görüntü, $z = x + y$ düzlemidir. Bu düzlemi $A\mathbf{e}_1$, $A\mathbf{e}_2$, $A\mathbf{e}_3$ görüntüleri, yani $A$'nın sütunları gerer.
+$A = \begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \\ 1 & 1 & 2 \end{bmatrix}$ matrisinin dönüşümünün çekirdeği ve görüntüsü. (a) Tanım kümesinde çekirdek, $(1, 1, -1)$ noktasından geçen doğrudur; $A$ bu doğrunun her noktasını $\mathbf{0}$'a gönderir. (b) Değer kümesinde görüntü, $z = x + y$ düzlemidir. Bu düzlemi $A\mathbf{e}_1$, $A\mathbf{e}_2$, $A\mathbf{e}_3$ görüntüleri, yani $A$'nın sütunları gerer.
 :::
 
 ::: example ex:kernel-image (Çekirdekler ve görüntüler)
@@ -74,7 +74,7 @@ $w = -2, -1, \dots, 3$ için $T(x, y) = x + 2y = w$ denkleminin çözüm kümele
 :::
 
 ::: example ex:differential-equation (Bir diferansiyel denklem)
-$\mathcal{P}_3$ içinde $p' = 3x^2 + 1$ olan bütün $p$ polinomlarını bulun. Bir çözüm $p_0 = x^3 + x$ polinomudur. $D$'nin çekirdeği sabitlerin kümesidir, bu yüzden @prop:fibers uyarınca çözümler, herhangi bir $c$ sayısı için $x^3 + x + c$ polinomlarıdır. Bu, analizdeki integral sabitidir. Burada türevin çekirdeği olarak karşımıza çıkar.
+$\mathcal{P}_3$ içinde $p' = 3x^2 + 1$ olan bütün $p$ polinomlarını bulun. Bir çözüm $p_0 = x^3 + x$ polinomudur. $D$'nin çekirdeği sabitlerin kümesidir, bu yüzden @prop:fibers gereğince çözümler, herhangi bir $c$ sayısı için $x^3 + x + c$ polinomlarıdır. Bu, analizdeki integral sabitidir. Burada türevin çekirdeği olarak karşımıza çıkar.
 :::
 
 Aynı resim, analizin ve fiziğin doğrusal diferansiyel denklemleri için de geçerlidir. Böyle bir denklemin bütün çözümleri, bir çözümle homojen denklemin çözümlerinin toplamıdır, çünkü sol taraf fonksiyonlar üzerinde bir doğrusal dönüşümdür.

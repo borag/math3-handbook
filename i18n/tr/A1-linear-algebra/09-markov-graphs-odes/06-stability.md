@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Aşağı sarkan bir sarkaç küçük bir itişten sonra geri döner. Ucunun üzerinde dengelenmiş bir kurşun kalem ise devrilir. İkisi de başlangıçta durgundur ve fark, ancak bir şey onları ittiğinde ortaya çıkar. Bir durgunluk durumunun yakınında birçok sistem $\mathbf{x}' = A\mathbf{x}$ denklemini izler. Burada $\mathbf{x}$, durgunluk noktasından olan küçük uzaklıktır. Her böyle uzaklık sönüp gidiyorsa durgunluk güvenlidir. Bu kısım, $A$'nın özdeğerlerinin bunu belirlediğini ve yinelemeler için aynı sorunun benzer bir cevabı olduğunu gösterir.
+Aşağı sarkan bir sarkaç küçük bir itişten sonra geri döner. Ucunun üzerinde dengelenmiş bir kurşun kalem ise devrilir. İkisi de başlangıçta durgundur ve fark, ancak bir şey onları ittiğinde ortaya çıkar. Bir durgunluk durumunun yakınında birçok sistem $\mathbf{x}' = A\mathbf{x}$ denklemini izler. Burada $\mathbf{x}$, durgunluk noktasından olan küçük uzaklıktır. Böyle her uzaklık sönüp gidiyorsa durgunluk güvenlidir. Bu kısım, $A$'nın özdeğerlerinin bunu belirlediğini ve yinelemeler için aynı sorunun benzer bir cevabı olduğunu gösterir.
 
 ## Kararlı sistemler
 
@@ -57,11 +57,11 @@ Sürtünmeli bir yay üzerindeki bir kütle, $k > 0$ ve $c \ge 0$ olmak üzere $
 
 ## Yinelemeler
 
-Bir yineleme için $\operatorname{Re}\lambda = 0$ doğrusunun yerini $|\lambda| = 1$ çemberi alır. Bir Markov zinciri, 1 özdeğerine sahip olduğu için @def:stable anlamında hiçbir zaman kararlı değildir ve gerçekten de durumları $\mathbf{0}$'a değil $\mathbf{q}$'ya yaklaşır. Ama $\mathbf{e}_k = \mathbf{x}_k - \mathbf{q}$ hatası $\mathbf{e}_{k+1} = P\mathbf{e}_k$ koşulunu sağlar ve eleman toplamı 0'dır. Böyle vektörlerin alt uzayında, düzenli bir zincirin özdeğerleri @thm:perron-positive gereği $|\lambda| < 1$ sağlar ve hataların yinelemesi kararlıdır.
+Bir yineleme için $\operatorname{Re}\lambda = 0$ doğrusunun yerini $|\lambda| = 1$ çemberi alır. Bir Markov zinciri, 1 özdeğerine sahip olduğu için @def:stable anlamında hiçbir zaman kararlı değildir ve gerçekten de durumları $\mathbf{0}$'a değil $\mathbf{q}$'ya yaklaşır. Ama $\mathbf{e}_k = \mathbf{x}_k - \mathbf{q}$ hatası $\mathbf{e}_{k+1} = P\mathbf{e}_k$ koşulunu sağlar ve eleman toplamı 0'dır. Böyle vektörlerin alt uzayında, düzenli bir zincirin özdeğerleri @thm:perron-positive gereğince $|\lambda| < 1$ sağlar ve hataların yinelemesi kararlıdır.
 
 $\mathbf{x}' = A\mathbf{x}$ sistemini çözen bir bilgisayar onu bir yinelemeyle değiştirir. En basit yöntem olan [Euler yöntemi]{.idx}, küçük bir $h$ zaman adımı alır ve o süre boyunca $A\mathbf{x}$ okunu izler:
 $$ \mathbf{x}_{k+1} = \mathbf{x}_k + hA\mathbf{x}_k = (I + hA)\mathbf{x}_k . $$
-$I + hA$ matrisi, $e^{hA}$ serisinin ilk iki teriminden oluşur ve @sec:matrix-exponential gereği $e^{hA}$ tam adımı verir. Özdeğerleri $1 + h\lambda_i$ olduğundan, @prop:stability gereği yöntem ancak ve ancak her $|1 + h\lambda_i| < 1$ ise kararlıdır. Sistemin kendisi kararlı olduğu hâlde bu başarısız olabilir ve değilken sağlanabilir. Bir program iki yinelemeyi karşılaştırır.
+$I + hA$ matrisi, $e^{hA}$ serisinin ilk iki teriminden oluşur ve @sec:matrix-exponential gereğince $e^{hA}$ kesin adımı verir. Özdeğerleri $1 + h\lambda_i$ olduğundan, @prop:stability gereğince yöntem ancak ve ancak her $|1 + h\lambda_i| < 1$ ise kararlıdır. Sistemin kendisi kararlıyken bu koşul bozulabilir, kararlı değilken de sağlanabilir. Bir program iki yinelemeyi karşılaştırır.
 
 ::: algorithm alg:phase-portrait (Euler adımları ve kesin çözüm)
 1. $\mathbf{x}_0$ noktasından başlayıp $k = 0, \dots, n - 1$ için $\mathbf{x}_{k+1} = \mathbf{x}_k + hA\mathbf{x}_k$ Euler adımlarını hesaplayın
@@ -98,7 +98,7 @@ $J = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ için çözümler çemberler
 :::
 
 ::: figure fig:euler-vs-exact {fig=a1-euler-vs-exact width=0.6}
-$\mathbf{x}' = J\mathbf{x}$ için $(1, 0)$ noktasından başlayan Euler yöntemi: $h = 0.25$ adımları (noktalar, 25 adım) ve $h = 0.1$ adımları (iç spiral, 63 adım). Karşılaştırma, birim çember üzerindeki $e^{khJ}\mathbf{x}_0$ kesin örnekleriyledir (vurgu renginde). Tam adımlar çember üzerinde kalır, Euler adımları ondan ayrılır.
+$\mathbf{x}' = J\mathbf{x}$ için $(1, 0)$ noktasından başlayan Euler yöntemi: $h = 0.25$ adımları (noktalar, 25 adım) ve $h = 0.1$ adımları (iç spiral, 63 adım). Karşılaştırma, birim çember üzerindeki $e^{khJ}\mathbf{x}_0$ kesin örnekleriyledir (vurgu renginde). Kesin adımlar çember üzerinde kalır, Euler adımları ondan ayrılır.
 :::
 
 Kararlı bir sistem için tehlike, büyük bir adımdır. $x' = -10x$ için Euler adımı $1 - 10h$ ile çarpar ve yineleme yalnızca $h < 0.2$ için kararlıdır. $h = 0.3$ adımı $-2$ çarpanını verir ve her gerçek çözüm sönmesine rağmen sayılar işaret değiştiren sıçramalarla patlar. Özdeğerlerinin büyüklükleri çok farklı olan bir sistem, yani bir [katı sistem]{.idx}, Euler yöntemine çok küçük bir $h$ dayatır ve sayısal analiz onun için başka yöntemler kullanır.

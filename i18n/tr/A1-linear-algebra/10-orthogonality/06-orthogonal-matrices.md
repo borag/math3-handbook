@@ -14,7 +14,7 @@ Bir kâğıdı masanın üzerinde döndürün ya da ters çevirin. Her nokta, di
 $Q^{\mathsf T}Q = I$ olan $n \times n$ boyutlu bir kare $Q$ matrisine **ortogonal matris** (orthogonal matrix) denir.
 :::
 
-@eq:orth-qtq uyarınca bu koşul, $Q$ matrisinin sütunlarının ortonormal olduğunu söyler. Dolayısıyla sütunlar $\mathbb{R}^n$ için bir ortonormal taban oluşturur. Ad “ortogonal” olsa da sütunlar daha fazlasıdır: ortonormaldir. Ad eskidir ve biz onu koruruz.
+@eq:orth-qtq gereğince bu koşul, $Q$ matrisinin sütunlarının ortonormal olduğunu söyler. Dolayısıyla sütunlar $\mathbb{R}^n$ için bir ortonormal taban oluşturur. Ad “ortogonal” olsa da sütunlar daha fazlasıdır: ortonormaldir. Ad eskidir ve biz onu koruruz.
 
 ::: example ex:orth-matrices (Ortogonal matrisler)
 1. $\theta$ açısıyla dönme, $\begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}$. Sütunları birim vektördür ve standart iç çarpımları $-\cos\theta\sin\theta + \sin\theta\cos\theta = 0$ olur.
@@ -36,11 +36,11 @@ $n \times n$ boyutlu bir kare $Q$ matrisi için şunlar denktir:
 :::
 
 ::: proof
-1 ve 2. maddeler @thm:one-sided-inverse ile denktir: kare matrislerde $Q^{\mathsf T}Q = I$ olması $Q^{\mathsf T}$'yi $Q$'nun tersi yapar, o zaman $QQ^{\mathsf T} = I$ de olur. Karşıtı da $Q$ yerine $Q^{\mathsf T}$ konarak aynı biçimde gösterilir.
+1 ve 2. maddeler @thm:one-sided-inverse gereğince denktir: kare matrislerde $Q^{\mathsf T}Q = I$ olması $Q^{\mathsf T}$'yi $Q$'nun tersi yapar, o zaman $QQ^{\mathsf T} = I$ de olur. Tersi de $Q$ yerine $Q^{\mathsf T}$ konarak aynı biçimde gösterilir.
 
-1\. madde, @eq:transpose-dot ile 4. maddeyi verir: $(Q\mathbf{x}) \cdot (Q\mathbf{y}) = \mathbf{x}^{\mathsf T}Q^{\mathsf T}Q\mathbf{y} = \mathbf{x}^{\mathsf T}\mathbf{y}$. $\mathbf{y} = \mathbf{x}$ alınırsa 4. madde 3. maddeyi verir.
+1\. madde, @eq:transpose-dot gereğince 4. maddeyi verir: $(Q\mathbf{x}) \cdot (Q\mathbf{y}) = \mathbf{x}^{\mathsf T}Q^{\mathsf T}Q\mathbf{y} = \mathbf{x}^{\mathsf T}\mathbf{y}$. $\mathbf{y} = \mathbf{x}$ alınırsa 4. madde 3. maddeyi verir.
 
-3\. madde, [polarizasyon]{.idx} denen bir hileyle 4. maddeyi verir. @prop:orth-pythagoras uyarınca $\mathbf{x} \cdot \mathbf{y} = \tfrac12(\lVert \mathbf{x} + \mathbf{y} \rVert^2 - \lVert \mathbf{x} \rVert^2 - \lVert \mathbf{y} \rVert^2)$ olur, yani uzunluklar bilindiğinde standart iç çarpım da bilinir. 3. madde ve $Q\mathbf{x} + Q\mathbf{y} = Q(\mathbf{x} + \mathbf{y})$ ile,
+3\. madde, [polarizasyon]{.idx} denen bir hileyle 4. maddeyi verir. @prop:orth-pythagoras gereğince $\mathbf{x} \cdot \mathbf{y} = \tfrac12(\lVert \mathbf{x} + \mathbf{y} \rVert^2 - \lVert \mathbf{x} \rVert^2 - \lVert \mathbf{y} \rVert^2)$ olur, yani uzunluklar bilindiğinde standart iç çarpım da bilinir. 3. madde ve $Q\mathbf{x} + Q\mathbf{y} = Q(\mathbf{x} + \mathbf{y})$ ile,
 $$ (Q\mathbf{x}) \cdot (Q\mathbf{y}) = \tfrac12\left(\lVert Q(\mathbf{x} + \mathbf{y}) \rVert^2 - \lVert Q\mathbf{x} \rVert^2 - \lVert Q\mathbf{y} \rVert^2\right) = \tfrac12\left(\lVert \mathbf{x} + \mathbf{y} \rVert^2 - \lVert \mathbf{x} \rVert^2 - \lVert \mathbf{y} \rVert^2\right) = \mathbf{x} \cdot \mathbf{y} . $$
 4\. madde 1. maddeyi verir: $Q^{\mathsf T}Q$ matrisinin $(i, j)$ elemanı $(Q\mathbf{e}_i) \cdot (Q\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j$'dir ve bu, $i = j$ için 1, aksi hâlde 0'dır.
 :::
@@ -52,13 +52,13 @@ $Q$, $Q_1$ ve $Q_2$, $n \times n$ boyutlu ortogonal matrisler olsun. O zaman $Q_
 :::
 
 ::: proof
-@prop:transpose-product ile $(Q_1Q_2)^{\mathsf T}(Q_1Q_2) = Q_2^{\mathsf T}Q_1^{\mathsf T}Q_1Q_2 = Q_2^{\mathsf T}Q_2 = I$. Ters için, @prop:orthogonal-matrix içindeki 2. madde ile $(Q^{\mathsf T})^{\mathsf T}Q^{\mathsf T} = QQ^{\mathsf T} = I$. Determinant için @thm:det-product ve @prop:det-transpose şunu verir: $1 = \det I = \det(Q^{\mathsf T}Q) = \det Q^{\mathsf T} \det Q = (\det Q)^2$.
+@prop:transpose-product gereğince $(Q_1Q_2)^{\mathsf T}(Q_1Q_2) = Q_2^{\mathsf T}Q_1^{\mathsf T}Q_1Q_2 = Q_2^{\mathsf T}Q_2 = I$. Ters için, @prop:orthogonal-matrix içindeki 2. madde gereğince $(Q^{\mathsf T})^{\mathsf T}Q^{\mathsf T} = QQ^{\mathsf T} = I$. Determinant için @thm:det-product ve @prop:det-transpose şunu verir: $1 = \det I = \det(Q^{\mathsf T}Q) = \det Q^{\mathsf T} \det Q = (\det Q)^2$.
 :::
 
 ::: lean prop:orth-matrix-group
 :::
 
-Bölüm 7 $|\det A|$ değerini, $A$ matrisinin hacimleri ölçeklediği çarpan olarak okumuştu. Ortogonal bir matris uzunlukları ve açıları korur, bu yüzden birim küpü birim küp olarak bırakır ve çarpan 1'dir. İşaret, $Q$ matrisinin yönelimi koruyup korumadığını ($\det Q = 1$) ya da ters çevirip çevirmediğini ($\det Q = -1$) söyler.
+Bölüm 7 $|\det A|$ değerini, $A$ matrisinin hacimleri ölçeklediği çarpan olarak okumuştu. Ortogonal bir matris uzunlukları ve açıları korur, bu yüzden birim küpü birim küp olarak bırakır ve çarpan 1'dir. İşaret, $Q$ matrisinin yönelimi koruduğunu mu ($\det Q = 1$) yoksa ters çevirdiğini mi ($\det Q = -1$) söyler.
 
 ## Düzlem
 
@@ -71,13 +71,13 @@ matrislerinden biridir. Birincisi $\theta$ kadar dönmedir. İkincisi, orijinden
 :::
 
 ::: proof
-İlk sütun bir birim vektördür, dolayısıyla bir $\theta$ için $(\cos\theta, \sin\theta)$'dır. İkinci sütun ona ortogonal bir birim vektördür. $(\cos\theta, \sin\theta)$ vektörüne ortogonal vektörler @thm:complement uyarınca, $(-\sin\theta, \cos\theta)$ içinden geçen bir doğru oluşturur ve bu doğru üzerindeki iki birim vektör $\pm(-\sin\theta, \cos\theta)$'dır. Bunlar iki matrisi verir. Determinantlar $\cos^2\theta + \sin^2\theta = 1$ ve $-\cos^2\theta - \sin^2\theta = -1$'dir.
+İlk sütun bir birim vektördür, dolayısıyla bir $\theta$ için $(\cos\theta, \sin\theta)$'dır. İkinci sütun ona ortogonal bir birim vektördür. $(\cos\theta, \sin\theta)$ vektörüne ortogonal vektörler @thm:complement gereğince, $(-\sin\theta, \cos\theta)$ içinden geçen bir doğru oluşturur ve bu doğru üzerindeki iki birim vektör $\pm(-\sin\theta, \cos\theta)$'dır. Bunlar iki matrisi verir. Determinantlar $\cos^2\theta + \sin^2\theta = 1$ ve $-\cos^2\theta - \sin^2\theta = -1$'dir.
 
 İkinci matris $F$ için $\mathbf{u} = (\cos\frac\theta2, \sin\frac\theta2)$ ve $\mathbf{u}' = (-\sin\frac\theta2, \cos\frac\theta2)$ olsun. $\theta - \frac\theta2$ için kosinüs ve sinüs formülleri $F\mathbf{u} = \mathbf{u}$ ve $F\mathbf{u}' = -\mathbf{u}'$ sonucunu verir. Yani $F$, $\mathbf{u}$ doğrusunu korur ve ona ortogonal doğruyu ters çevirir. Bu, $\mathbf{u}$ doğrusuna göre yansımadır.
 :::
 
 ::: figure fig:orthogonal-maps {fig=a1-orthogonal-maps width=0.95}
-Boyutu 2 olan ortogonal matrislerin iki çeşidi. (a) $60^\circ$ kadar dönmenin determinantı 1'dir ve döndürülen bayrak aynı yöne bakar. (b) @prop:orth-two-by-two içinde $\theta = 60^\circ$ iken, $30^\circ$'deki kesikli doğruya göre yansımanın determinantı $-1$'dir ve bayrak ters yöne bakar.
+Boyutu 2 olan ortogonal matrislerin iki çeşidi. (a) $60^\circ$ kadar dönmenin determinantı 1'dir ve döndürülen bayrağın yönelimi aynı kalır. (b) @prop:orth-two-by-two içinde $\theta = 60^\circ$ iken, $30^\circ$'deki kesikli doğruya göre yansımanın determinantı $-1$'dir ve bayrağın yönelimi tersine döner.
 :::
 
 $\mathbb{R}^3$ içinde determinantı 1 olan ortogonal bir matris, bir eksen etrafında dönmedir. Eksen, $Q\mathbf{v} = \mathbf{v}$ olan vektörlerden oluşan bir doğrudur. Bölüm 8'in dilinde bunlar 1 özdeğerine ait özvektörlerdir. Boyutu $n$ olan her ortogonal matris en çok $n$ yansımanın çarpımıdır. @exr:orth-cartan-dieudonne bunu bir sonraki kısmın yansımalarıyla ispatlamanızı ister.
@@ -85,11 +85,11 @@ $\mathbb{R}^3$ içinde determinantı 1 olan ortogonal bir matris, bir eksen etra
 ::: example ex:orth-symmetric-reflection (Simetrik bir ortogonal matris)
 $Q = \tfrac13\begin{bmatrix} 1 & 2 & 2 \\ 2 & 1 & -2 \\ 2 & -2 & 1 \end{bmatrix}$ olsun. Bu, @ex:orth-matrices içindeki matristir. Simetriktir, bu yüzden $Q^{\mathsf T}Q = Q^2 = I$ olur: iki kez uygulamak birim matrisi verir, tıpkı bir yansımada olduğu gibi. Gerçekten, $\mathbf{u} = (1, -1, -1)/\sqrt3$ ile,
 $$ \mathbf{u}\mathbf{u}^{\mathsf T} = \frac13\begin{bmatrix} 1 & -1 & -1 \\ -1 & 1 & 1 \\ -1 & 1 & 1 \end{bmatrix}, \qquad I - 2\mathbf{u}\mathbf{u}^{\mathsf T} = \frac13\begin{bmatrix} 1 & 2 & 2 \\ 2 & 1 & -2 \\ 2 & -2 & 1 \end{bmatrix} = Q . $$
-$\mathbf{u}\mathbf{u}^{\mathsf T}$ matrisi, @eq:orth-line-matrix uyarınca $\mathbf{u}$ doğrusu üzerine izdüşümdür. Yani $Q\mathbf{x} = \mathbf{x} - 2(\mathbf{u} \cdot \mathbf{x})\mathbf{u}$, $\mathbf{x}$ vektörünün $\mathbf{u}$ boyunca olan kısmının iki katını çıkarır: bu, $\mathbf{u}^{\perp}$ düzlemine, yani $x - y - z = 0$ düzlemine göre yansımadır. $\mathbf{x} = (1, 1, 1)$ için $Q\mathbf{x} = \tfrac13(5, 1, 1)$ olur. Uzunluğu kontrol edin: $\lVert \mathbf{x} \rVert^2 = 3$ ve $\lVert Q\mathbf{x} \rVert^2 = (25 + 1 + 1)/9 = 3$. Determinantı kontrol edin: ilk satır boyunca kofaktörlerle $27\det Q = 1(1 - 4) - 2(2 + 4) + 2(-4 - 2) = -27$, yani $\det Q = -1$ olur, her yansımada olduğu gibi.
+$\mathbf{u}\mathbf{u}^{\mathsf T}$ matrisi, @eq:orth-line-matrix gereğince $\mathbf{u}$ doğrusu üzerine izdüşümdür. Yani $Q\mathbf{x} = \mathbf{x} - 2(\mathbf{u} \cdot \mathbf{x})\mathbf{u}$, $\mathbf{x}$ vektörünün $\mathbf{u}$ boyunca olan parçasının iki katını çıkarır: bu, $\mathbf{u}^{\perp}$ düzlemine, yani $x - y - z = 0$ düzlemine göre yansımadır. $\mathbf{x} = (1, 1, 1)$ için $Q\mathbf{x} = \tfrac13(5, 1, 1)$ olur. Uzunluğu kontrol edin: $\lVert \mathbf{x} \rVert^2 = 3$ ve $\lVert Q\mathbf{x} \rVert^2 = (25 + 1 + 1)/9 = 3$. Determinantı kontrol edin: ilk satır boyunca kofaktörlerle $27\det Q = 1(1 - 4) - 2(2 + 4) + 2(-4 - 2) = -27$, yani $\det Q = -1$ olur, her yansımada olduğu gibi.
 :::
 
 ::: pitfall pit:orth-columns-orthonormal
-“Ortogonal sütunlar” yetmez. $\begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$ matrisinin sütunları ortogonaldir ama $Q^{\mathsf T}Q = 2I$ olur; matris alanı iki katına çıkarır ve uzunlukları $\sqrt2$ ile ölçekler. Önce her sütunu kendi uzunluğuna bölün.
+“Ortogonal sütunlar” yetmez. $\begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$ matrisinin sütunları ortogonaldir ama $Q^{\mathsf T}Q = 2I$ olur; matris alanı iki katına çıkarır ve uzunlukları $\sqrt2$ katına çıkarır. Önce her sütunu kendi uzunluğuna bölün.
 :::
 
 ::: pitfall pit:orth-det-not-enough

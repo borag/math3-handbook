@@ -38,9 +38,9 @@ $A$, gerçek simetrik bir $n \times n$ matrisi olsun.
 ::: proof
 1. $\lambda$ bir kök olsun ve $\mathbf{x} \neq \mathbf{0}$, $A\mathbf{x} = \lambda\mathbf{x}$ eşitliğini sağlayan karmaşık bir vektör olsun. Her elemanın eşleniğini alın. $A$ gerçek olduğu için $A\bar{\mathbf{x}} = \bar\lambda\bar{\mathbf{x}}$ olur. Şimdi $\bar{\mathbf{x}}^{\mathsf T}A\mathbf{x}$ sayısını iki yolla hesaplayın. Birincisi, $\bar{\mathbf{x}}^{\mathsf T}(A\mathbf{x}) = \lambda\, \bar{\mathbf{x}}^{\mathsf T}\mathbf{x}$. İkincisi, $A^{\mathsf T} = A$ ile,
 $$ \bar{\mathbf{x}}^{\mathsf T}A\mathbf{x} = (A^{\mathsf T}\bar{\mathbf{x}})^{\mathsf T}\mathbf{x} = (A\bar{\mathbf{x}})^{\mathsf T}\mathbf{x} = \bar\lambda\, \bar{\mathbf{x}}^{\mathsf T}\mathbf{x} . $$
-Böylece $(\lambda - \bar\lambda)\, \bar{\mathbf{x}}^{\mathsf T}\mathbf{x} = 0$ olur. @eq:sym-complex-length uyarınca ikinci çarpan pozitiftir, bu yüzden $\bar\lambda = \lambda$ ve $\lambda$ gerçektir. O zaman $A - \lambda I$ tekil olan gerçek bir matristir. Gerçek sayılarla yok etme, bu matrisin sıfır uzayında gerçek bir $\mathbf{x} \neq \mathbf{0}$ vektörü bulur ve bu vektör gerçek bir özvektördür.
+Böylece $(\lambda - \bar\lambda)\, \bar{\mathbf{x}}^{\mathsf T}\mathbf{x} = 0$ olur. @eq:sym-complex-length gereğince ikinci çarpan pozitiftir, bu yüzden $\bar\lambda = \lambda$ ve $\lambda$ gerçektir. O zaman $A - \lambda I$ tekil olan gerçek bir matristir. Gerçek sayılarla yok etme, bu matrisin sıfır uzayında gerçek bir $\mathbf{x} \neq \mathbf{0}$ vektörü bulur ve bu vektör gerçek bir özvektördür.
 
-2. @eq:transpose-dot ve $A^{\mathsf T} = A$ ile,
+2. @eq:transpose-dot ve $A^{\mathsf T} = A$ gereğince,
 $$ \lambda\, (\mathbf{x} \cdot \mathbf{y}) = (A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A^{\mathsf T}\mathbf{y}) = \mathbf{x} \cdot (A\mathbf{y}) = \mu\, (\mathbf{x} \cdot \mathbf{y}) . $$
 Böylece $(\lambda - \mu)(\mathbf{x} \cdot \mathbf{y}) = 0$ olur ve $\lambda \neq \mu$ olduğundan $\mathbf{x} \cdot \mathbf{y} = 0$ çıkar.
 :::
@@ -48,10 +48,10 @@ Böylece $(\lambda - \mu)(\mathbf{x} \cdot \mathbf{y}) = 0$ olur ve $\lambda \ne
 ::: lean thm:symmetric-real-eigenvalues
 :::
 
-2\. kısmın ispatı yalnızca $(A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A\mathbf{y})$ kuralını kullandı. Sözle: simetrik bir matris, bir iç çarpımın bir yanından öbür yanına geçebilir. Bu bölümdeki her şeyin nedeni bu tek kuraldır.
+2\. maddenin ispatı yalnızca $(A\mathbf{x}) \cdot \mathbf{y} = \mathbf{x} \cdot (A\mathbf{y})$ kuralını kullandı. Sözle: simetrik bir matris, bir iç çarpımın bir yanından öbür yanına geçebilir. Bu bölümdeki her şeyin nedeni bu tek kuraldır.
 
 ::: example ex:sym-three-eigen (3 çarpı 3 simetrik bir matrisin özdeğerleri)
-$A = \begin{bmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{bmatrix}$ olsun. Her satırın toplamı 4'tür, bu yüzden $A(1, 1, 1) = 4(1, 1, 1)$ olur ve 4 bir özdeğerdir. $A - I$ matrisinin bütün elemanları 1'dir, dolayısıyla rankı 1'dir ve sıfır uzayı $x_1 + x_2 + x_3 = 0$ düzlemidir. Yani 1 bir özdeğerdir ve bu düzlemin sıfırdan farklı her vektörü onun özvektörüdür. Karakteristik polinom $(4 - \lambda)(1 - \lambda)^2$'dir ve 1. kısmın söylediği gibi kökleri gerçektir. Düzlemin her vektörü, 2. kısmın söylediği gibi $(1, 1, 1)$'e ortogonaldir.
+$A = \begin{bmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{bmatrix}$ olsun. Her satırın toplamı 4'tür, bu yüzden $A(1, 1, 1) = 4(1, 1, 1)$ olur ve 4 bir özdeğerdir. $A - I$ matrisinin bütün elemanları 1'dir, dolayısıyla rankı 1'dir ve sıfır uzayı $x_1 + x_2 + x_3 = 0$ düzlemidir. Yani 1 bir özdeğerdir ve bu düzlemin sıfırdan farklı her vektörü onun özvektörüdür. Karakteristik polinom $(4 - \lambda)(1 - \lambda)^2$'dir ve 1. maddenin söylediği gibi kökleri gerçektir. Düzlemin her vektörü, 2. maddenin söylediği gibi $(1, 1, 1)$'e ortogonaldir.
 :::
 
 Bu örnekteki 1 özdeğeri tekrar ediyor ve teorem, aynı özdeğere ait iki özvektör hakkında bir şey söylemiyor. $(1, -1, 0)$ ve $(1, 0, -1)$ vektörlerinin ikisi de düzlemdedir ve iç çarpımları 1'dir, yani ortogonal değildirler. Sonraki kısım, her zaman ortogonal olanları seçebileceğimizi gösteriyor.

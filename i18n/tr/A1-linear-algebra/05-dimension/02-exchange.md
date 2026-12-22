@@ -15,9 +15,9 @@ $\mathbf{u}_1, \dots, \mathbf{u}_m$ vektörleri doğrusal bağımsız olsun ve $
 ::: proof
 Her $\mathbf{u}_j$, $\mathbf{w}_i$ vektörlerinin bir bileşimidir. Şöyle yazın:
 $$ \mathbf{u}_j = a_{1j}\mathbf{w}_1 + a_{2j}\mathbf{w}_2 + \dots + a_{nj}\mathbf{w}_n \qquad (j = 1, \dots, m), $$
-ve $A$, elemanları $a_{ij}$ olan $n \times m$ matrisi olsun. $m > n$ olduğunu varsayalım. O zaman $A$'nın satırlarından fazla sütunu vardır ve @cor:more-unknowns gereği $\mathbb{R}^m$ içinde $A\mathbf{c} = \mathbf{0}$ olan sıfırdan farklı bir $\mathbf{c}$ vardır. Bu $\mathbf{c}$ için
+ve $A$, elemanları $a_{ij}$ olan $n \times m$ matrisi olsun. $m > n$ olduğunu varsayalım. O zaman $A$'nın satırlarından fazla sütunu vardır ve @cor:more-unknowns gereğince $\mathbb{R}^m$ içinde $A\mathbf{c} = \mathbf{0}$ olan sıfırdan farklı bir $\mathbf{c}$ vardır. Bu $\mathbf{c}$ için
 $$ c_1\mathbf{u}_1 + \dots + c_m\mathbf{u}_m = \sum_{j=1}^{m} c_j \sum_{i=1}^{n} a_{ij}\mathbf{w}_i = \sum_{i=1}^{n} \Bigl( \sum_{j=1}^{m} a_{ij}c_j \Bigr) \mathbf{w}_i = \sum_{i=1}^{n} (A\mathbf{c})_i \, \mathbf{w}_i = \mathbf{0} . $$
-Bu, $\mathbf{u}_j$ vektörleri arasında, $c_j$ ağırlıklarının hepsi 0 olmayan bir bağımlılıktır. Bu, onların doğrusal bağımsızlığıyla çelişir, bu yüzden $m \le n$.
+Bu, $\mathbf{u}_j$ vektörleri arasında, $c_j$ ağırlıklarının en az biri 0'dan farklı olan bir bağımlılıktır. Bu, onların doğrusal bağımsızlığıyla çelişir, bu yüzden $m \le n$.
 :::
 
 İspat, $\mathbf{w}_i$ vektörlerinin doğrusal bağımsız olmasını istemez ve uzayın $\mathbb{R}^n$ olmasını da istemez. Soruyu, her $\mathbf{w}_i$ için bir tane olmak üzere $n$ denklemli ve her $\mathbf{u}_j$ için bir tane olmak üzere $m$ bilinmeyenli bir homojen sisteme çevirir. $\mathbf{w}_i$ vektörleri doğrusal bağımlı olduğunda $A$ matrisi tek olmayabilir, ama $A$ için yapılan her seçim işe yarar.
@@ -34,13 +34,13 @@ Lemma adını, Ernst Steinitz'in 1913'te yayımladığı daha eski bir ispattan 
 
 $\mathbf{w}_1, \dots, \mathbf{w}_n$ vektörleri bir $W$ uzayını gersin ve $\mathbf{u} = b_1\mathbf{w}_1 + \dots + b_n\mathbf{w}_n$ için $b_k \neq 0$ olsun. $\mathbf{w}_k$ yerine $\mathbf{u}$ koyun. Yeni liste yine $W$'yi gerer, çünkü
 $$ \mathbf{w}_k = \frac{1}{b_k}\Bigl( \mathbf{u} - \sum_{i \neq k} b_i\mathbf{w}_i \Bigr) $$
-vektörü yeni listenin germesi içindedir ve bu yüzden @eq:span-extra gereği germe değişmez. @fig:exchange-step, $\mathbb{R}^3$ içinde bir adımı çiziyor.
+vektörü yeni listenin germesi içindedir ve bu yüzden @eq:span-extra gereğince germe değişmez. @fig:exchange-step, $\mathbb{R}^3$ içinde bir adımı çiziyor.
 
 ::: figure fig:exchange-step {fig=a1-exchange-step width=0.9}
 Bir değişim adımı. (a) $\mathbf{w}_1$ ve $\mathbf{w}_2$ vektörleri bir $W$ düzlemini gerer ve $\mathbf{u} = \mathbf{w}_1 + \mathbf{w}_2$ bu düzlemde yer alır. (b) $\mathbf{w}_1$'in ağırlığı 0 değildir, bu yüzden $\mathbf{u}$, $\mathbf{w}_1$'in yerini alır ve $\mathbf{u}$, $\mathbf{w}_2$ aynı düzlemi gerer.
 :::
 
-Şimdi $W$ içinde doğrusal bağımsız $\mathbf{u}_1, \dots, \mathbf{u}_m$ vektörlerini alın. $\mathbf{u}_1$'i $\mathbf{w}_i$ vektörlerinin bir bileşimi olarak yazın. $\mathbf{u}_1 \neq \mathbf{0}$ olduğu için ağırlıkların hepsi 0 değildir, bu yüzden bir $\mathbf{w}_i$ çıkabilir ve $\mathbf{u}_1$ girer. $j$ adımdan sonra liste, $\mathbf{u}_1, \dots, \mathbf{u}_j$ ile $\mathbf{w}_i$ vektörlerinden $n - j$ tanesidir ve $W$'yi gerer. $\mathbf{u}_{j+1}$'i bu listenin bir bileşimi olarak yazın. Kalan $\mathbf{w}_i$ vektörlerindeki ağırlıkların hepsi 0 olsaydı, $\mathbf{u}_{j+1}$ vektörü $\mathbf{u}_1, \dots, \mathbf{u}_j$ vektörlerinin bir bileşimi olurdu ve @prop:independence-criterion buna izin vermez. Yani ağırlığı sıfırdan farklı bir $\mathbf{w}_i$ kalmıştır ve o, $\mathbf{u}_{j+1}$ için yer açar. Her adım için çıkacak bir $\mathbf{w}_i$ gerekir, bu yüzden adımlar $\mathbf{w}_i$ sayısını aşamaz ve $m \le n$ olur.
+Şimdi $W$ içinde doğrusal bağımsız $\mathbf{u}_1, \dots, \mathbf{u}_m$ vektörlerini alın. $\mathbf{u}_1$'i $\mathbf{w}_i$ vektörlerinin bir bileşimi olarak yazın. $\mathbf{u}_1 \neq \mathbf{0}$ olduğu için ağırlıkların en az biri 0'dan farklıdır, bu yüzden bir $\mathbf{w}_i$ çıkabilir ve $\mathbf{u}_1$ girer. $j$ adımdan sonra liste, $\mathbf{u}_1, \dots, \mathbf{u}_j$ ile $\mathbf{w}_i$ vektörlerinden $n - j$ tanesidir ve $W$'yi gerer. $\mathbf{u}_{j+1}$'i bu listenin bir bileşimi olarak yazın. Kalan $\mathbf{w}_i$ vektörlerindeki ağırlıkların hepsi 0 olsaydı, $\mathbf{u}_{j+1}$ vektörü $\mathbf{u}_1, \dots, \mathbf{u}_j$ vektörlerinin bir bileşimi olurdu ve @prop:independence-criterion buna izin vermez. Yani ağırlığı sıfırdan farklı bir $\mathbf{w}_i$ kalmıştır ve o, $\mathbf{u}_{j+1}$ için yer açar. Her adım için çıkacak bir $\mathbf{w}_i$ gerekir, bu yüzden adımlar $\mathbf{w}_i$ sayısını aşamaz ve $m \le n$ olur.
 
 Steinitz'in ispatı sayımdan fazlasını verir: son adımdan sonra $\mathbf{u}_j$ vektörleri ile $\mathbf{w}_i$ vektörlerinden $n - m$ tanesi birlikte $W$'yi gerer. @sec:bases bir listeyi tabana tamamlamak için lemmanın bu biçimini kullanır. İlk ispat daha kısadır, çünkü @cor:more-unknowns işi Bölüm 2'de yapmıştır.
 

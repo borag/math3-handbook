@@ -39,7 +39,7 @@ $1 \Rightarrow 2$. Gerçek bir birim $\mathbf{q}$ vektörü için $A\mathbf{q} =
 
 $2 \Rightarrow 3$. $A = Q\Lambda Q^{\mathsf T}$ olsun ve $\sqrt\Lambda$, elemanları $\sqrt{\lambda_k}$ olan köşegen matris olsun. $\lambda_k > 0$ olduğu için bu karekökler vardır. $R = \sqrt\Lambda\, Q^{\mathsf T}$ alın. O zaman $R^{\mathsf T}R = Q\sqrt\Lambda\sqrt\Lambda Q^{\mathsf T} = A$. $R$ matrisi iki tersinir matrisin çarpımıdır, bu yüzden sütunları bağımsızdır.
 
-$3 \Rightarrow 1$. @eq:transpose-dot ile $\mathbf{x}^{\mathsf T}R^{\mathsf T}R\mathbf{x} = (R\mathbf{x}) \cdot (R\mathbf{x}) = \|R\mathbf{x}\|^2$. $\mathbf{x} \neq \mathbf{0}$ için $R\mathbf{x}$ vektörü, $R$'nin bağımsız sütunlarının katsayılarının hepsi sıfır olmayan bir doğrusal bileşimidir. Bu yüzden $R\mathbf{x} \neq \mathbf{0}$ ve $\|R\mathbf{x}\|^2 > 0$.
+$3 \Rightarrow 1$. @eq:transpose-dot gereğince $\mathbf{x}^{\mathsf T}R^{\mathsf T}R\mathbf{x} = (R\mathbf{x}) \cdot (R\mathbf{x}) = \|R\mathbf{x}\|^2$. $\mathbf{x} \neq \mathbf{0}$ için $R\mathbf{x}$ vektörü, $R$'nin bağımsız sütunlarının, katsayılarının en az biri sıfırdan farklı olan bir doğrusal bileşimidir. Bu yüzden $R\mathbf{x} \neq \mathbf{0}$ ve $\|R\mathbf{x}\|^2 > 0$.
 
 $1 \Rightarrow 4$. $\mathbf{z} \in \mathbb{R}^k$ sıfırdan farklı olsun ve $\mathbf{x} \in \mathbb{R}^n$, $\mathbf{z}$ ile onu izleyen $n - k$ sıfırdan oluşsun. O zaman $\mathbf{z}^{\mathsf T}A_k\mathbf{z} = \mathbf{x}^{\mathsf T}A\mathbf{x} > 0$. Demek ki $A_k$ matrisi 1. testi, dolayısıyla 2. testi sağlar: özdeğerleri pozitiftir. Kendi spektral ayrışımı $A_k = Q\Lambda Q^{\mathsf T}$ ile çarpım kuralı $\det A_k = \det\Lambda$ verir. Bu, $A_k$'nin özdeğerlerinin çarpımıdır ve pozitiftir.
 
@@ -64,12 +64,12 @@ $\mathbf{x} \neq \mathbf{0}$ için $L^{\mathsf T}\mathbf{x}$ vektörü sıfır d
 2. Özdeğerler: $2 - \sqrt2$, $2$ ve $2 + \sqrt2$; özvektörleri $(1, \sqrt2, 1)$, $(1, 0, -1)$ ve $(1, -\sqrt2, 1)$.
 3. Çarpanlar: 1. testteki kareler toplamı, satırları $(1, 0, 0)$, $(-1, 1, 0)$, $(0, -1, 1)$ ve $(0, 0, -1)$ olan $4 \times 3$ fark matrisi $R$ için $\|R\mathbf{x}\|^2$'dir. Sütunları bağımsızdır ve $R^{\mathsf T}R = K$.
 4. Minörler: $\det K_1 = 2$, $\det K_2 = 3$, $\det K_3 = 4$.
-5. Pivotlar: $2$, $\tfrac32$, $\tfrac43$; bunlar @eq:pivot-minors içindeki $\tfrac21$, $\tfrac32$, $\tfrac43$ bölümleridir.
+5. Pivotlar: $2$, $\tfrac32$, $\tfrac43$; bunlar @eq:pivot-minors içindeki $\tfrac21$, $\tfrac32$, $\tfrac43$ oranlarıdır.
 :::
 
 Hangi testi kullanmalısınız? $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ biçimindeki bir $2 \times 2$ matris için en hızlısı minörlerdir: $a > 0$ ve $ac - b^2 > 0$. Büyük bir matris için, @sec:cholesky kısmındaki Cholesky ayrışımı biçiminde 5. test, programların kullandığı yöntemdir ve maliyeti yaklaşık $n^3/3$ çarpmadır. 3. test ispatlar içindir: @ex:gram içindeki $A^{\mathsf T}A$ matrisi gibi $R^{\mathsf T}R$ biçimindeki bir matris pozitif yarı tanımlıdır ve $R$'nin sütunları bağımsızsa pozitif tanımlıdır (@exr:sym-ata). 1. test tanımın kendisidir ve pozitif tanımlı matrislerin toplamının pozitif tanımlı olduğunu göstermek için yararlıdır (@exr:sym-sum-pd).
 
-Yarı tanımlı bir matris için 1, 2 ve 3. testler, aynı ispatlarla “$> 0$” yerine “$\ge 0$” ile ve 3. testte herhangi bir $R$ ile geçerlidir. 4. test aynen geçmez: $\begin{bmatrix} 0 & 0 \\ 0 & -1 \end{bmatrix}$ matrisinin öncü minörleri 0 ve 0'dır, enerjisi $-y^2$ ise negatiftir. Doğru testi @exr:sym-sylvester-semidefinite verir.
+Yarı tanımlı bir matris için 1, 2 ve 3. testler, aynı ispatlarla “$> 0$” yerine “$\ge 0$” ile ve 3. testte herhangi bir $R$ ile geçerlidir. 4. test yarı tanımlı matrislere taşınmaz: $\begin{bmatrix} 0 & 0 \\ 0 & -1 \end{bmatrix}$ matrisinin öncü minörleri 0 ve 0'dır, enerjisi $-y^2$ ise negatiftir. Doğru testi @exr:sym-sylvester-semidefinite verir.
 
 ::: pitfall pit:sym-minors-negative
 Negatif tanımlı bir matrisin öncü minörlerinin hepsi negatif değildir. İşaretleri dönüşümlü olur: $\det A_k$ ifadesi $(-1)^k$ işaretini taşır, çünkü pozitif tanımlı $B = -A$ için $\det(-B_k) = (-1)^k\det B_k$. Örneğin 2 boyutlu $-I$ matrisinin minörleri $-1$ ve $1$'dir.

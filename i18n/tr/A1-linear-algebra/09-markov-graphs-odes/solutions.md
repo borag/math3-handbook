@@ -9,9 +9,9 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:mk-chains
-1. İlk matris stokastik değildir: ikinci sütunu $0.8$'e toplanır. İkincisi stokastiktir. Durağan durumu, $q_1 + q_2 = 1$ ile birlikte $-0.4q_1 + 0.3q_2 = 0$ denklemini sağlar, yani $\mathbf{q} = (3/7, 4/7)$.
-2. @eq:mk-expansion ile hata $0.9^k$ gibi azalır. $0.9^k \le 10^{-6}$ koşulundan $k \ge \ln 10^{-6}/\ln 0.9 \approx 131$ bulunur, yani yaklaşık 131 adım gerekir. Başlangıca göre bu sayı biraz az ya da çok olabilir.
-3. @thm:stochastic-eigenvalue ile her özdeğer için $|\lambda| \le 1$ olur.
+1. İlk matris stokastik değildir: ikinci sütununun toplamı $0.8$'dir. İkincisi stokastiktir. Durağan durumu, $q_1 + q_2 = 1$ ile birlikte $-0.4q_1 + 0.3q_2 = 0$ denklemini sağlar, yani $\mathbf{q} = (3/7, 4/7)$.
+2. @eq:mk-expansion gereğince hata $0.9^k$ gibi azalır. $0.9^k \le 10^{-6}$ koşulundan $k \ge \ln 10^{-6}/\ln 0.9 \approx 131$ bulunur, yani yaklaşık 131 adım gerekir. Başlangıca göre bu sayı biraz az ya da çok olabilir.
+3. @thm:stochastic-eigenvalue gereğince her özdeğer için $|\lambda| \le 1$ olur.
 :::
 
 ::: answer chk:mk-pagerank
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:lap-laplacian
 1. $L = \begin{bmatrix} 1 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 1 \end{bmatrix}$. $(1, 1, 1)$, $(1, 0, -1)$ ve $(1, -2, 1)$ vektörleri sırasıyla 0, 1 ve 3 için özvektördür. Yani özdeğerler 0, 1 ve 3'tür.
-2. Sıfırlık $10 - 7 = 3$ olduğundan, @thm:laplacian-components ile çizgenin 3 bileşeni vardır.
+2. Sıfırlık $10 - 7 = 3$ olduğundan, @thm:laplacian-components gereğince çizgenin 3 bileşeni vardır.
 3. $\ell_{ii}$ köşegen elemanı $i$ köşesinin derecesidir. Her ayrıt, iki ucunun derecesine 1 ekler. Bu yüzden derecelerin toplamı ayrıt sayısının iki katıdır.
 :::
 
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:dyn-exp
 1. $e^{tA} = \begin{bmatrix} e^{2t} & 0 \\ 0 & e^{-3t} \end{bmatrix}$. İkinci matris için $A^2 = 0$ olduğundan $e^{tA} = I + tA = \begin{bmatrix} 1 & 0 \\ t & 1 \end{bmatrix}$ olur.
 2. Sıfır matris için serinin yalnızca ilk terimi kalır, yani $e^0 = I$. $(tI)^k = t^kI$ olduğundan seri $e^{tI} = e^tI$ verir.
-3. @thm:exp-diagonal ile $e^{tA} = Se^{tD}S^{-1}$ olur, dolayısıyla $\det e^{tA} = \det e^{tD} = e^{t\lambda_1} \cdots e^{t\lambda_n} = e^{t(\lambda_1 + \dots + \lambda_n)} = e^{t\operatorname{tr} A}$.
+3. @thm:exp-diagonal gereğince $e^{tA} = Se^{tD}S^{-1}$ olur, dolayısıyla $\det e^{tA} = \det e^{tD} = e^{t\lambda_1} \cdots e^{t\lambda_n} = e^{t(\lambda_1 + \dots + \lambda_n)} = e^{t\operatorname{tr} A}$.
 :::
 
 ::: answer chk:dyn-stability
@@ -70,16 +70,16 @@ $B$'nin 1. sütununun kendisiyle iç çarpımı 3, 2. sütunla iç çarpımı $-
 :::
 
 ::: solution exr:dyn-exp-compute
-1. @ex:dyn-exp-examples ile $\begin{bmatrix} e^{2t} & 0 \\ 0 & e^{-t} \end{bmatrix}$.
+1. @ex:dyn-exp-examples gereğince $\begin{bmatrix} e^{2t} & 0 \\ 0 & e^{-t} \end{bmatrix}$.
 2. Matrisin karesi 0'dır, bu yüzden $e^{tA} = I + tA = \begin{bmatrix} 1 & 2t \\ 0 & 1 \end{bmatrix}$.
 3. Matris $3J$'dir, bu yüzden $e^{tA} = e^{(3t)J} = \begin{bmatrix} \cos 3t & -\sin 3t \\ \sin 3t & \cos 3t \end{bmatrix}$ olur, yani $3t$ açısıyla dönme.
-4. Matris, $N = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ ile $3I + N$'dir. Bu yüzden @ex:dyn-exp-examples ile $e^{tA} = e^{3t}\begin{bmatrix} 1 & t \\ 0 & 1 \end{bmatrix}$ olur.
+4. Matris, $N = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ ile $3I + N$'dir. Bu yüzden @ex:dyn-exp-examples gereğince $e^{tA} = e^{3t}\begin{bmatrix} 1 & t \\ 0 & 1 \end{bmatrix}$ olur.
 :::
 
 ::: solution exr:mk-population
-$P$'nin $j$ sütunu, $j$ şirketinin müşterilerinin nereye gittiğini listeler:
+$P$'nin $j$. sütunu, $j$ şirketinin müşterilerinin nereye gittiğini listeler:
 $$ P = \begin{bmatrix} 0.8 & 0.1 & 0.1 \\ 0.1 & 0.8 & 0.4 \\ 0.1 & 0.1 & 0.5 \end{bmatrix} . $$
-$(P - I)\mathbf{q} = \mathbf{0}$ denkleminin ilk iki satırı $-0.2q_1 + 0.1q_2 + 0.1q_3 = 0$ ve $0.1q_1 - 0.2q_2 + 0.4q_3 = 0$ olur. İlki $q_2 + q_3 = 2q_1$ verir. $q_2 = 2q_1 - q_3$ değerini ikinciye koyun: $-3q_1 + 6q_3 = 0$, yani $q_3 = q_1/2$ ve $q_2 = 3q_1/2$. Toplam 1 olacak şekilde $\mathbf{q} = (\tfrac13, \tfrac12, \tfrac16)$ bulunur. $P$'nin bütün elemanları pozitiftir, bu yüzden @thm:perron-positive ile bugünkü paylar ne olursa olsun paylar $\mathbf{q}$'ya yaklaşır. Öbür özdeğerler $0.7$ ve $0.4$'tür, bu yüzden hata her yıl yaklaşık $\%30$ küçülür.
+$(P - I)\mathbf{q} = \mathbf{0}$ denkleminin ilk iki satırı $-0.2q_1 + 0.1q_2 + 0.1q_3 = 0$ ve $0.1q_1 - 0.2q_2 + 0.4q_3 = 0$ olur. İlki $q_2 + q_3 = 2q_1$ verir. $q_2 = 2q_1 - q_3$ değerini ikinciye koyun: $-3q_1 + 6q_3 = 0$, yani $q_3 = q_1/2$ ve $q_2 = 3q_1/2$. Toplam 1 olacak şekilde $\mathbf{q} = (\tfrac13, \tfrac12, \tfrac16)$ bulunur. $P$'nin bütün elemanları pozitiftir, bu yüzden @thm:perron-positive gereğince bugünkü paylar ne olursa olsun paylar $\mathbf{q}$'ya yaklaşır. Öbür özdeğerler $0.7$ ve $0.4$'tür, bu yüzden hata her yıl yaklaşık $\%30$ küçülür.
 :::
 
 ::: solution exr:lap-path-cycle
@@ -113,9 +113,9 @@ $\mathbf{x} = (y, y')$ ile denklem, $A = \begin{bmatrix} 0 & 1 \\ 2 & 1 \end{bma
 :::
 
 ::: solution exr:mk-stochastic-proof
-$P^{\mathsf T}\mathbf{1}$'in $j$ elemanı, $P$'nin $j$ sütununun toplamıdır ve bu 1'dir. Şimdi $\mathbf{w} \ne \mathbf{0}$ için $P^{\mathsf T}\mathbf{w} = \lambda\mathbf{w}$ olsun ve $|w_i|$ en büyük olacak şekilde $i$'yi seçin, yani $|w_i| > 0$. $i$ elemanı $\lambda w_i = \sum_j p_{ji}w_j$ olur. Buradan şu çıkar:
+$P^{\mathsf T}\mathbf{1}$'in $j$. elemanı, $P$'nin $j$. sütununun toplamıdır ve bu 1'dir. Şimdi $\mathbf{w} \ne \mathbf{0}$ için $P^{\mathsf T}\mathbf{w} = \lambda\mathbf{w}$ olsun ve $|w_i|$ en büyük olacak şekilde $i$'yi seçin, yani $|w_i| > 0$. $i$. eleman $\lambda w_i = \sum_j p_{ji}w_j$ olur. Buradan şu çıkar:
 $$ |\lambda|\,|w_i| \le \sum_j p_{ji}|w_j| \le |w_i|\sum_j p_{ji} = |w_i| , $$
-çünkü $p_{ji}$ elemanları en az 0'dır ve $P$'nin $i$ sütunu 1'e toplanır. $|w_i|$'ye bölünce $|\lambda| \le 1$ bulunur. Bu akıl yürütme, $|\cdot|$ karmaşık sayının büyüklüğü olmak üzere, karmaşık $\lambda$ ve $\mathbf{w}$ için de geçerlidir. Son olarak $\det(P^{\mathsf T} - \lambda I) = \det((P - \lambda I)^{\mathsf T}) = \det(P - \lambda I)$ olduğundan $P$ ve $P^{\mathsf T}$ aynı karakteristik polinoma ve aynı özdeğerlere sahiptir.
+çünkü $p_{ji}$ elemanları en az 0'dır ve $P$'nin $i$. sütununun toplamı 1'dir. $|w_i|$'ye bölünce $|\lambda| \le 1$ bulunur. Bu akıl yürütme, $|\cdot|$ karmaşık sayının büyüklüğü olmak üzere, karmaşık $\lambda$ ve $\mathbf{w}$ için de geçerlidir. Son olarak $\det(P^{\mathsf T} - \lambda I) = \det((P - \lambda I)^{\mathsf T}) = \det(P - \lambda I)$ olduğundan $P$ ve $P^{\mathsf T}$ aynı karakteristik polinoma ve aynı özdeğerlere sahiptir.
 :::
 
 ::: solution exr:lap-cycle-fourier
@@ -126,26 +126,26 @@ $$ |\lambda|\,|w_i| \le \sum_j p_{ji}|w_j| \le |w_i|\sum_j p_{ji} = |w_i| , $$
 
 ::: solution exr:dyn-exp-sum
 1. $A^2 = B^2 = 0$, bu yüzden $e^A = I + A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ ve $e^B = I + B = \begin{bmatrix} 1 & 0 \\ 1 & 1 \end{bmatrix}$ olur. Çarpımları $e^Ae^B = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$'dir.
-2. $A + B = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ iki elemanı yer değiştirir, bu yüzden $(A + B)^2 = I$ olur. Seride çift kuvvetler $I(1 + \tfrac1{2!} + \tfrac1{4!} + \dots) = (\cosh 1)I$, tek kuvvetler $(\sinh 1)(A + B)$ verir. Böylece $e^{A+B} = \begin{bmatrix} \cosh 1 & \sinh 1 \\ \sinh 1 & \cosh 1 \end{bmatrix} \approx \begin{bmatrix} 1.543 & 1.175 \\ 1.175 & 1.543 \end{bmatrix}$ olur.
-3. $(1, 1)$ elemanları $2$ ve $1.543$'tür, bu yüzden $e^{A+B} \ne e^Ae^B$. Şimdi $AB = BA$ olsun. O zaman $B$, $A$'nın her kuvvetiyle, $e^{tA}$ serisinin her kısmi toplamıyla ve dolayısıyla $e^{tA}$ ile değişir. $X(t) = e^{tA}e^{tB}$ olsun. Çarpım kuralı ve @thm:linear-ode ile
+2. $A + B = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ iki elemanın yerini değiştirir, bu yüzden $(A + B)^2 = I$ olur. Seride çift kuvvetler $I(1 + \tfrac1{2!} + \tfrac1{4!} + \dots) = (\cosh 1)I$, tek kuvvetler $(\sinh 1)(A + B)$ verir. Böylece $e^{A+B} = \begin{bmatrix} \cosh 1 & \sinh 1 \\ \sinh 1 & \cosh 1 \end{bmatrix} \approx \begin{bmatrix} 1.543 & 1.175 \\ 1.175 & 1.543 \end{bmatrix}$ olur.
+3. $(1, 1)$ elemanları $2$ ve $1.543$'tür, bu yüzden $e^{A+B} \ne e^Ae^B$. Şimdi $AB = BA$ olsun. O zaman $B$, $A$'nın her kuvvetiyle, $e^{tA}$ serisinin her kısmi toplamıyla ve dolayısıyla $e^{tA}$ ile değişmelidir. $X(t) = e^{tA}e^{tB}$ olsun. Çarpım kuralı ve @thm:linear-ode gereğince
 $$ X'(t) = Ae^{tA}e^{tB} + e^{tA}Be^{tB} = (A + B)X(t), $$
-ve $X(0) = I$ olur. Yani $X$'in $j$ sütunu, $\mathbf{x}(0) = \mathbf{e}_j$ ile $\mathbf{x}' = (A + B)\mathbf{x}$ problemini çözer. $e^{t(A+B)}$'nin $j$ sütunu da aynı problemi çözer ve @thm:linear-ode içindeki teklik ile ikisi eşittir.
+ve $X(0) = I$ olur. Yani $X$'in $j$. sütunu, $\mathbf{x}(0) = \mathbf{e}_j$ ile $\mathbf{x}' = (A + B)\mathbf{x}$ problemini çözer. $e^{t(A+B)}$'nin $j$. sütunu da aynı problemi çözer ve @thm:linear-ode içindeki teklik gereğince ikisi eşittir.
 :::
 
 ::: solution exr:mk-mixing
 1. Program, şehir zinciri için 62 adımda, hava zinciri için 27 adımda durur.
-2. Şehir zinciri için $\mathbf{x}_k - \mathbf{x}_{k+1} = 0.7^k(I - P)(\mathbf{x}_0 - \mathbf{q})$ olur ve büyüklüğü $0.2 \cdot 0.7^k$'dir. Döngü, $0.2 \cdot 0.7^k \le 10^{-10}$ olduğunda $k + 1$ adımında durur, yani $k \ge 60.04$ ve 62 döndürür. Hava zinciri için büyüklük $0.4^k$'dir ve $k \ge 25.1$ olur, bu yüzden 27 döndürür. $|\lambda_2|$ ne kadar küçükse zincir o kadar hızlıdır.
+2. Şehir zinciri için $\mathbf{x}_k - \mathbf{x}_{k+1} = 0.7^k(I - P)(\mathbf{x}_0 - \mathbf{q})$ olur ve büyüklüğü $0.2 \cdot 0.7^k$'dir. Döngü, $0.2 \cdot 0.7^k \le 10^{-10}$ olduğunda $k + 1$. adımda durur, yani $k \ge 60.04$ ve 62 döndürür. Hava zinciri için büyüklük $0.4^k$'dir ve $k \ge 25.1$ olur, bu yüzden 27 döndürür. $|\lambda_2|$ ne kadar küçükse zincir o kadar hızlıdır.
 3. Burada $P^2 = \begin{bmatrix} 0.75 & 0.5 \\ 0.25 & 0.5 \end{bmatrix}$ pozitif elemanlara sahiptir, bu yüzden zincir düzenlidir. Özdeğerler 1 ve $-0.5$'tir. Farkların büyüklüğü $0.5^k$'dir, bu yüzden sayı 35 olur. $\lambda_2$ negatif olduğundan durumlar $\mathbf{q} = (\tfrac23, \tfrac13)$'ün bir yanından öbür yanına sıçrar.
 :::
 
 ::: hint exr:lap-matrix-tree
-1. Üçgenin 3 kapsayan ağacı vardır ve $\det\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix} = 3$'tür. 4 döngüsünün 4 kapsayan ağacı vardır, dışarıda bıraktığınız her ayrıt için bir tane, ve indirgenmiş Laplace matrisinin determinantı 4'tür. Köşegenli karenin 8 kapsayan ağacı vardır: 3 ayrıtlı 10 kümeden yalnızca iki üçgen başarısız olur.
-2. $S$'nin $n - 1$ ayrıtı bir kapsayan ağaç oluşturmuyorsa, $i$ köşesini içermeyen bir bileşen kalır. Bu bileşenin köşeleri için $B_S$'nin sütunları $\mathbf{0}$'a toplanır. Bir ağaç oluşturuyorlarsa, $v \ne i$ olan bir yaprağın sütununda tek bir $\pm 1$ elemanı vardır. Açılımı bu eleman boyunca yapın ve yaprağı çıkarın.
+1. Üçgenin 3 kapsayan ağacı vardır ve $\det\begin{bmatrix} 2 & -1 \\ -1 & 2 \end{bmatrix} = 3$'tür. 4 köşeli döngünün 4 kapsayan ağacı vardır, dışarıda bıraktığınız her ayrıt için bir tane, ve indirgenmiş Laplace matrisinin determinantı 4'tür. Köşegenli karenin 8 kapsayan ağacı vardır: 3 ayrıtlı 10 kümeden yalnızca iki üçgen başarısız olur.
+2. $S$'nin $n - 1$ ayrıtı bir kapsayan ağaç oluşturmuyorsa, $i$ köşesini içermeyen bir bileşen kalır. Bu bileşenin köşeleri için $B_S$'nin sütunlarının toplamı $\mathbf{0}$'dır. Bir ağaç oluşturuyorlarsa, $v \ne i$ olan bir yaprağın sütununda tek bir $\pm 1$ elemanı vardır. Açılımı bu eleman boyunca yapın ve yaprağı çıkarın.
 3. Tam çizge için $L_0 = nI - J$ matrisi $n - 1$ boyutludur ve $n$ ($n - 2$ kez) ile 1 (bir kez) özdeğerlerine sahiptir.
 :::
 
 ::: hint exr:mk-random-surfer
 1. `math/rand/v2` gibi bir rastgele sayı üreteci kullanın. Payların hatası, $N$ adım için $1/\sqrt{N}$ gibi azalır, bu yüzden $10^6$ adım yaklaşık üç doğru basamak verir. Bu, kuvvet yönteminden çok daha azdır.
 2. $\alpha = 0.99$ ile gezgin, bir sıçramadan önce 5 ile 8 arasındaki sayfa grubunda uzun süre kalır. Kısa bir koşunun ziyaretleri nereden başladığına bağlıdır ve çok daha fazla adıma ihtiyacınız olur.
-3. $i$ sayfasına yapılan ziyaretleri sayın ve adım sayısına bölün. $N$ adım sonra beklenen pay, $\mathbf{x}_0, G\mathbf{x}_0, \dots, G^{N-1}\mathbf{x}_0$ vektörlerinin $i$ elemanının ortalamasıdır ve bu durumlar $\mathbf{r}$'ye yaklaşır. Tek bir uzun yürüyüşün payının da $r_i$'ye yaklaşması, Markov zincirleri için büyük sayılar yasasıdır ve olasılık teorisinin bir sonucudur.
+3. $i$ sayfasına yapılan ziyaretleri sayın ve adım sayısına bölün. $N$ adım sonra beklenen pay, $\mathbf{x}_0, G\mathbf{x}_0, \dots, G^{N-1}\mathbf{x}_0$ vektörlerinin $i$. elemanlarının ortalamasıdır ve bu durumlar $\mathbf{r}$'ye yaklaşır. Tek bir uzun yürüyüşün payının da $r_i$'ye yaklaşması, Markov zincirleri için büyük sayılar yasasıdır ve olasılık teorisinin bir sonucudur.
 :::

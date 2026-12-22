@@ -27,7 +27,7 @@ $A$ bir çizgenin komşuluk matrisi olsun ve $k \ge 1$ olsun. $A^k$'nin $(i, j)$
 :::
 
 ::: proof
-$k$ üzerinden tümevarımla. $k = 1$ için, $i$'den $j$'ye uzunluğu 1 olan bir yürüyüş tek bir ayrıttır. $a_{ij} = 1$ ise böyle bir yürüyüş vardır, $a_{ij} = 0$ ise yoktur. Önermenin $k$ için doğru olduğunu varsayalım. $i$'den $j$'ye uzunluğu $k + 1$ olan bir yürüyüş, $i$'den bir $l$ köşesine uzunluğu $k$ olan bir yürüyüşten ve onu izleyen, $l$'den $j$'ye bir ayrıttan oluşur. Sabit bir son durak $l$ için bu yürüyüşlerin sayısı $(A^k)_{il} \cdot a_{lj}$'dir: $l$, $j$ ile birleşiyorsa $l$'ye giden yürüyüşlerin sayısı, birleşmiyorsa 0. Farklı $l$ değerleriyle elde edilen yürüyüşler farklıdır, bu yüzden toplam
+$k$ üzerinden tümevarımla. $k = 1$ için, $i$'den $j$'ye uzunluğu 1 olan bir yürüyüş tek bir ayrıttır. $a_{ij} = 1$ ise böyle tek bir yürüyüş vardır, $a_{ij} = 0$ ise hiç yoktur. Önermenin $k$ için doğru olduğunu varsayalım. $i$'den $j$'ye uzunluğu $k + 1$ olan bir yürüyüş, $i$'den bir $l$ köşesine uzunluğu $k$ olan bir yürüyüşten ve onu izleyen, $l$'den $j$'ye bir ayrıttan oluşur. Sabit bir son durak $l$ için bu yürüyüşlerin sayısı $(A^k)_{il} \cdot a_{lj}$'dir: $l$, $j$ ile birleşiyorsa $l$'ye giden yürüyüşlerin sayısı, birleşmiyorsa 0. Farklı $l$ değerleriyle elde edilen yürüyüşler farklıdır, bu yüzden toplam
 $$ \sum_{l=1}^{n} (A^k)_{il}\, a_{lj} = (A^k A)_{ij} = (A^{k+1})_{ij} , $$
 olur; son eşitlik @eq:product-entry formülünden gelir.
 :::

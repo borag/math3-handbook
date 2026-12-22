@@ -16,7 +16,7 @@ $m \times n$ boyutlu bir $A$ matrisinin **satır uzayı** (row space), satırlar
 $m \times n$ boyutlu bir $A$ matrisinin **sol sıfır uzayı** (left null space), devriğin $N(A^{\mathsf T})$ sıfır uzayıdır ve $\mathbb{R}^m$ içindeki bir alt uzaydır. $A^{\mathsf T}\mathbf{y} = \mathbf{0}$ koşulunu, yani $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ koşulunu sağlayan $\mathbf{y}$ vektörlerini içerir.
 :::
 
-“Sol” adı ikinci biçimden gelir: $\mathbf{y}^{\mathsf T}$, $A$ ile soldan çarpılır. $\mathbf{y}^{\mathsf T}A$ elemanları, $\mathbf{a}_j$ sütunları için $\mathbf{y} \cdot \mathbf{a}_j$ değerleridir. Bu yüzden $\mathbf{y}$, ancak ve ancak $A$'nın her sütununa ortogonal olduğunda $N(A^{\mathsf T})$ içindedir. Ayrıca $\mathbf{y}^{\mathsf T}A$, $A$'nın satırlarının $y_1, \dots, y_m$ ağırlıklarıyla bileşimidir. Yani sol sıfır uzayındaki sıfırdan farklı bir $\mathbf{y}$, $A$'nın satırları arasındaki bir bağımlılıktır.
+“Sol” adı ikinci biçimden gelir: $\mathbf{y}^{\mathsf T}$, $A$'yı soldan çarpar. $\mathbf{y}^{\mathsf T}A$ elemanları, $\mathbf{a}_j$ sütunları için $\mathbf{y} \cdot \mathbf{a}_j$ değerleridir. Bu yüzden $\mathbf{y}$, ancak ve ancak $A$'nın her sütununa ortogonal olduğunda $N(A^{\mathsf T})$ içindedir. Ayrıca $\mathbf{y}^{\mathsf T}A$, $A$'nın satırlarının $y_1, \dots, y_m$ ağırlıklarıyla bileşimidir. Yani sol sıfır uzayındaki sıfırdan farklı bir $\mathbf{y}$, $A$'nın satırları arasındaki bir bağımlılıktır.
 
 ## İndirgenmiş biçimden tabanlar
 
@@ -33,7 +33,7 @@ $$ \dim C(A^{\mathsf T}) = \dim C(A) = \operatorname{rank} A . $$
 $R$'nin sıfırdan farklı satırları satır uzayının bir tabanıdır ve her pivot için bir tane olmak üzere $r$ tanedir. $A$'nın pivot sütunları sütun uzayının bir tabanıdır ve onlar da $r$ tanedir. Bu yüzden iki boyut da $r = \operatorname{rank} A$ olur.
 :::
 
-Teorem, $\operatorname{rank} A^{\mathsf T} = \operatorname{rank} A$ olduğunu söyler, çünkü $A^{\mathsf T}$'nin rankı, sütun uzayı $C(A^{\mathsf T})$'nin boyutudur. Bu, rankın pivot sayısı olarak tanımından görünmez. Rankı 3 olan $3 \times 5$ boyutlu bir matrisin uzunluğu 5 olan 3 bağımsız satırı vardır ve teorem, 5 sütunundan, yani $\mathbb{R}^3$'ün 5 vektöründen, bazı 3 tanesinin de bağımsız olduğunu söyler.
+Teorem, $\operatorname{rank} A^{\mathsf T} = \operatorname{rank} A$ olduğunu söyler, çünkü $A^{\mathsf T}$'nin rankı, sütun uzayı $C(A^{\mathsf T})$'nin boyutudur. Bu, rankın pivot sayısı olarak tanımından görünmez. Rankı 3 olan $3 \times 5$ boyutlu bir matrisin uzunluğu 5 olan 3 bağımsız satırı vardır ve teorem, 5 sütunu, yani $\mathbb{R}^3$'ün 5 vektörü arasında bağımsız olan 3 tanesinin de bulunduğunu söyler.
 
 Satır işlemlerini kaydedersek sol sıfır uzayı aynı yok etmeden çıkar. $[\,A \mid I\,]$ blok matrisini $[\,R \mid E\,]$ biçimine indirgeyin. Satır işlemleri $I$ üzerinde $A$ üzerindeki gibi etki eder, bu yüzden @prop:row-operation-product gereğince $E$ onların elemanter matrislerinin çarpımıdır ve $EA = R$ olur. $R$'nin son $m - r$ satırı sıfırdır, bu yüzden $E$'nin son $m - r$ satırı $\mathbf{y}^{\mathsf T}$, $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ koşulunu sağlar. $E$ tersinir olduğu için bu satırlar bağımsızdır. @eq:dim-column-null denklemini, teorem gereğince rankı $r$ olan $n \times m$ boyutlu $A^{\mathsf T}$ matrisine uygulayın:
 $$ \dim N(A^{\mathsf T}) = m - r . $$
@@ -116,7 +116,7 @@ for i := rk; i < m; i++ {
 return s
 ```
 
-$[\,A \mid I\,]$ indirgemesi ilk $n$ sütunun ötesinde de sürer, bu yüzden $E$ bloğundaki elemanları de temizleyebilir. Bu ek satır işlemleri bütün satırlara etki eder, bu yüzden $EA = R$ eşitliğini korurlar ve sol blok @thm:rref-unique gereğince hâlâ $\operatorname{rref}(A)$'dır. Paketin testi @ex:four-subspaces matrisini çalıştırır. Dört boyutu, satır uzayı ile sıfır uzayının tabanlarını ve sol sıfır uzayı için $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ koşulunu kontrol eder.
+$[\,A \mid I\,]$ indirgemesi ilk $n$ sütunun ötesinde de sürer, bu yüzden $E$ bloğundaki elemanları de temizleyebilir. Bu ek satır işlemleri satırlara bütün hâlinde etki eder, bu yüzden $EA = R$ eşitliğini korurlar ve sol blok @thm:rref-unique gereğince hâlâ $\operatorname{rref}(A)$'dır. Paketin testi @ex:four-subspaces matrisini çalıştırır. Dört boyutu, satır uzayı ile sıfır uzayının tabanlarını ve sol sıfır uzayı için $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$ koşulunu kontrol eder.
 
 Bu kitabın Lean kütüphanesi satır uzayını satırların gerdiği uzay, sol sıfır uzayını da $N(A^{\mathsf T})$ olarak tanımlar. @thm:row-rank-column-rank teoremini Mathlib'in `Matrix.rank_transpose` teoremiyle ispatlar ve tablodaki $r$, $n - r$, $r$, $m - r$ boyutlarını tek bir önermede ispatlar.
 

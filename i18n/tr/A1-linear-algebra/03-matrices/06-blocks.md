@@ -22,7 +22,7 @@ $$ \begin{bmatrix} A_{11} & A_{12} \\ A_{21} & A_{22} \end{bmatrix} \begin{bmatr
 :::
 
 ::: proof
-$AB$'nin $(i, j)$ elemanını alın; $i$. satır $I$ grubunda, $j$. sütun $J$ grubunda olsun. @eq:product-entry uyarınca bu eleman $\sum_k a_{ik}b_{kj}$'dir. $k$ üzerindeki toplamı, $A$'nın sütunlarının $K$ gruplarına göre ayırın. Bir $K$ grubunun payı, $A_{IK}$'nın sütunları üzerindeki toplamdır. Bu da $A_{IK}B_{KJ}$'nin $(i, j)$ yerindeki elemanıdır. $K$ üzerinden toplamak, $\sum_K A_{IK}B_{KJ}$'nin elemanını verir.
+$AB$'nin $(i, j)$ elemanını alın; $i$. satır $I$ grubunda, $j$. sütun $J$ grubunda olsun. @eq:product-entry gereğince bu eleman $\sum_k a_{ik}b_{kj}$'dir. $k$ üzerindeki toplamı, $A$'nın sütunlarının $K$ gruplarına göre ayırın. Bir $K$ grubunun payı, $A_{IK}$'nın sütunları üzerindeki toplamdır. Bu da $A_{IK}B_{KJ}$'nin $(i, j)$ yerindeki elemanıdır. $K$ üzerinden toplamak, $\sum_K A_{IK}B_{KJ}$'nin elemanını verir.
 :::
 
 ::: lean prop:block-product
@@ -45,7 +45,7 @@ $$ \begin{bmatrix} A & B \\ 0 & D \end{bmatrix}^{-1} = \begin{bmatrix} A^{-1} & 
 olur. Bunu @exr:block-triangular-inverse alıştırmasında @prop:block-product ile kontrol edersiniz. $B = 0$ olan bir blok köşegen matriste ters, blokları $A^{-1}$ ve $D^{-1}$ olan blok köşegen bir matristir.
 
 ::: example ex:block-inverse (Blok üçgen bir matrisin tersi)
-$M = \begin{bmatrix} I & B \\ 0 & I \end{bmatrix}$ olsun. Burada birim bloklar $k$ boyutlu, $B$ herhangi bir $k \times k$ bloktur. @eq:block-triangular-inverse uyarınca $M^{-1} = \begin{bmatrix} I & -B \\ 0 & I \end{bmatrix}$ olur. Bu, @eq:elementary-inverses içindeki $E_{12}(c)^{-1} = E_{12}(-c)$ eşitliğinin blok biçimidir.
+$M = \begin{bmatrix} I & B \\ 0 & I \end{bmatrix}$ olsun. Burada birim bloklar $k$ boyutlu, $B$ herhangi bir $k \times k$ bloktur. @eq:block-triangular-inverse gereğince $M^{-1} = \begin{bmatrix} I & -B \\ 0 & I \end{bmatrix}$ olur. Bu, @eq:elementary-inverses içindeki $E_{12}(c)^{-1} = E_{12}(-c)$ eşitliğinin blok biçimidir.
 :::
 
 ## Bloklar ve hız

@@ -75,8 +75,8 @@ $n \times n$ bir $A$ matrisi için $\det(cA) = c^n \det A$ olduğunu üç kurald
 
 ::: exercise exr:sign-of-permutation {level=2}
 1. $3, 1, 4, 2$ ve $2, 3, 4, 5, 1$ permütasyonlarının işaretlerini bulun.
-2. $n, n - 1, \dots, 2, 1$ permütasyonunun inversiyonlarını sayın. Hangi $n$ için çifttir?
-3. $P_\sigma$, satırları $\mathbf{e}_{\sigma(1)}^{\mathsf T}, \dots, \mathbf{e}_{\sigma(n)}^{\mathsf T}$ olan permütasyon matrisi olsun. $\det P_\sigma = \operatorname{sgn} \sigma$ olduğunu açıklayın. $P_\sigma P_\tau = P_\rho$ olduğunu, burada $\rho(i) = \tau(\sigma(i))$ olduğunu gösterin ve $\operatorname{sgn} \rho = \operatorname{sgn} \sigma \operatorname{sgn} \tau$ sonucunu çıkarın.
+2. $n, n - 1, \dots, 2, 1$ permütasyonunun inversiyonlarını sayın. Bu sayı hangi $n$ için çifttir?
+3. $P_\sigma$, satırları $\mathbf{e}_{\sigma(1)}^{\mathsf T}, \dots, \mathbf{e}_{\sigma(n)}^{\mathsf T}$ olan permütasyon matrisi olsun. $\det P_\sigma = \operatorname{sgn} \sigma$ olmasının nedenini açıklayın. $P_\sigma P_\tau = P_\rho$ olduğunu, burada $\rho(i) = \tau(\sigma(i))$ olduğunu gösterin ve $\operatorname{sgn} \rho = \operatorname{sgn} \sigma \operatorname{sgn} \tau$ sonucunu çıkarın.
 :::
 
 ::: exercise exr:vandermonde {level=3 lean=true}
@@ -86,7 +86,7 @@ $n$ tane farklı $x_i$ sayısı ve herhangi $y_i$ değerleri için, her $i$ içi
 :::
 
 ::: exercise exr:skew-symmetric-odd {level=3 lean=true}
-Gerçek bir kare matris, $A^{\mathsf T} = -A$ ise çarpık simetriktir. Tek boyutlu çarpık simetrik bir matrisin $\det A = 0$ olduğunu ispatlayın. Bunun 2 boyutu için geçerli olmadığını bir örnekle gösterin.
+Gerçek bir kare matris, $A^{\mathsf T} = -A$ ise çarpık simetriktir. Boyutu tek sayı olan çarpık simetrik bir matrisin $\det A = 0$ olduğunu ispatlayın. Bunun 2 boyutu için geçerli olmadığını bir örnekle gösterin.
 :::
 
 ::: exercise exr:det-not-linear {level=3}
@@ -115,7 +115,7 @@ Bir kafes yolu, tam sayı koordinatlı bir noktadan başka birine $(1, 0)$ ve $(
 
 1. $Q - P = (a, b)$ ve $a, b \ge 0$ iken $e(P, Q) = \binom{a + b}{a}$ olduğunu gösterin.
 2. $P_1 = (0, 1)$, $P_2 = (1, 0)$, $Q_1 = (2, 3)$ ve $Q_2 = (3, 2)$ olsun. $\det \begin{bmatrix} e(P_1, Q_1) & e(P_1, Q_2) \\ e(P_2, Q_1) & e(P_2, Q_2) \end{bmatrix}$ değerini hesaplayın.
-3. Bu determinantın, biri $P_1$'den $Q_1$'e, biri $P_2$'den $Q_2$'ye giden ve hiç ortak noktası olmayan yol çiftlerini saydığını ispatlayın. İki yolun ilk ortak noktasından sonraki kısımlarını değiştirin. Bu, $P_1$'den $Q_1$'e ve $P_2$'den $Q_2$'ye giden ve kesişen çiftleri, $P_1$'den $Q_2$'ye ve $P_2$'den $Q_1$'e giden bütün çiftlerle eşler.
+3. Bu determinantın, biri $P_1$'den $Q_1$'e, biri $P_2$'den $Q_2$'ye giden ve hiç ortak noktası olmayan yol çiftlerini saydığını ispatlayın. İki yolun ilk ortak noktasından sonraki parçalarının yerini değiştirin. Bu, $P_1$'den $Q_1$'e ve $P_2$'den $Q_2$'ye giden ve kesişen çiftleri, $P_1$'den $Q_2$'ye ve $P_2$'den $Q_1$'e giden bütün çiftlerle eşler.
 
 Aynı sonuç, noktaların konumları üzerine bir koşulla, $n$ başlangıç ve $n$ bitiş noktası için $n \times n$ bir determinantla da geçerlidir. Lindström bunu 1973'te buldu [@lindstrom1973] ve Gessel ile Viennot yol ailelerini saymak için kullandı.
 :::

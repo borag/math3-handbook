@@ -53,18 +53,18 @@ $\mathbf{u}$ ve $\mathbf{v}$, $\mathbf{0}$'dan farklıysa ve $\theta$ aralarınd
 :::
 
 ::: proof
-1\. kısım için açın:
+1\. madde için açın:
 $$ (\mathbf{u} \times \mathbf{v}) \cdot \mathbf{u} = (u_2 v_3 - u_3 v_2) u_1 + (u_3 v_1 - u_1 v_3) u_2 + (u_1 v_2 - u_2 v_1) u_3 . $$
 Altı çarpım ikişer ikişer birbirini götürür: $u_1 u_2 v_3$ ile $-u_1 u_2 v_3$ gibi. $\mathbf{v}$ ile çarpım aynı sayımla ya da @prop:cross-rules içindeki 1. kuralla 0'dır, çünkü $(\mathbf{u} \times \mathbf{v}) \cdot \mathbf{v} = -(\mathbf{v} \times \mathbf{u}) \cdot \mathbf{v}$.
 
-2\. kısım için sol taraf, üç $i < j$ yer çiftinin $(u_i v_j - u_j v_i)^2$ karelerinin toplamıdır. Sağ tarafta çarpımları açın:
+2\. madde için sol taraf, üç $i < j$ yer çiftinin $(u_i v_j - u_j v_i)^2$ karelerinin toplamıdır. Sağ tarafta çarpımları açın:
 $$ \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 - (\mathbf{u} \cdot \mathbf{v})^2 = \sum_{i, j} u_i^2 v_j^2 - \sum_{i, j} u_i v_i u_j v_j . $$
 $i = j$ olan terimler birbirini götürür. Her $i < j$ çifti $u_i^2 v_j^2 + u_j^2 v_i^2 - 2 u_i v_i u_j v_j = (u_i v_j - u_j v_i)^2$ terimini korur, böylece iki taraf eşit olur.
 
-Alan için @def:angle, $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$ eşitliğini verir ve 2. kısım $\lVert \mathbf{u} \times \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 (1 - \cos^2\theta) = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 \sin^2\theta$ olur. $0 \leq \theta \leq \pi$ olduğundan $\sin\theta \geq 0$'dır ve karekök alabiliriz. Paralelkenarın tabanı $\lVert \mathbf{u} \rVert$, yüksekliği $\lVert \mathbf{v} \rVert \sin\theta$ olduğundan bu değer alanıdır.
+Alan için @def:angle, $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$ eşitliğini verir ve 2. madde $\lVert \mathbf{u} \times \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 (1 - \cos^2\theta) = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 \sin^2\theta$ olur. $0 \leq \theta \leq \pi$ olduğundan $\sin\theta \geq 0$'dır ve karekök alabiliriz. Paralelkenarın tabanı $\lVert \mathbf{u} \rVert$, yüksekliği $\lVert \mathbf{v} \rVert \sin\theta$ olduğundan bu değer alanıdır.
 :::
 
-2\. kısım [Lagrange özdeşliği]{.idx}dir. @thm:cauchy-schwarz ile birlikte bu özdeşlik, $(1, 2, 3)$ ve $(2, 4, 6)$ örneğindeki gibi, $\mathbf{u} \times \mathbf{v} = \mathbf{0}$ olmasının ancak ve ancak vektörlerden biri ötekinin katı olduğunda gerçekleştiğini gösterir.
+2\. madde [Lagrange özdeşliği]{.idx}dir. @thm:cauchy-schwarz ile birlikte bu özdeşlik, $(1, 2, 3)$ ve $(2, 4, 6)$ örneğindeki gibi, $\mathbf{u} \times \mathbf{v} = \mathbf{0}$ olmasının ancak ve ancak vektörlerden biri ötekinin katı olduğunda gerçekleştiğini gösterir.
 
 ::: lean prop:cross-orthogonal
 :::
@@ -77,7 +77,7 @@ Sağ elinizin parmaklarını $\mathbf{u}$ boyunca uzatın ve $\mathbf{v}$ yönü
 
 ## Karma çarpım
 
-$\mathbb{R}^3$ içindeki $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ üç vektörü, yüzleri paralelkenar olan bir kutunun ayrıtlarıdır. $\mathbf{u}$ ve $\mathbf{v}$ üzerine kurulan paralelkenarı taban olarak alın. Alanı $\lVert \mathbf{u} \times \mathbf{v} \rVert$'dir ve kutunun yüksekliği, $\mathbf{w}$'nin $\mathbf{u} \times \mathbf{v}$ normali üzerindeki gölgesinin uzunluğudur. @sec:dot-length-angle uyarınca bu gölgenin uzunluğu $|\mathbf{w} \cdot (\mathbf{u} \times \mathbf{v})| / \lVert \mathbf{u} \times \mathbf{v} \rVert$'dir. Böylece hacim, yani taban çarpı yükseklik, $|\mathbf{w} \cdot (\mathbf{u} \times \mathbf{v})|$ sayısıdır.
+$\mathbb{R}^3$ içindeki $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ üç vektörü, yüzleri paralelkenar olan bir kutunun ayrıtlarıdır. $\mathbf{u}$ ve $\mathbf{v}$ üzerine kurulan paralelkenarı taban olarak alın. Alanı $\lVert \mathbf{u} \times \mathbf{v} \rVert$'dir ve kutunun yüksekliği, $\mathbf{w}$'nin $\mathbf{u} \times \mathbf{v}$ normali üzerindeki gölgesinin uzunluğudur. @sec:dot-length-angle gereğince bu gölgenin uzunluğu $|\mathbf{w} \cdot (\mathbf{u} \times \mathbf{v})| / \lVert \mathbf{u} \times \mathbf{v} \rVert$'dir. Böylece hacim, yani taban çarpı yükseklik, $|\mathbf{w} \cdot (\mathbf{u} \times \mathbf{v})|$ sayısıdır.
 
 ::: proposition prop:triple-product (Karma çarpım)
 $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbb{R}^3$ içinde vektörler olsun. O zaman
@@ -101,7 +101,7 @@ $\mathbf{u} = (2, 0, 0)$, $\mathbf{v} = (1, 3, 0)$ ve $\mathbf{w} = (1, 1, 2)$ a
 $\mathbf{u} = (2, 0, 0)$, $\mathbf{v} = (1, 3, 0)$ ve $\mathbf{w} = (1, 1, 2)$ üzerine kurulan kutu. Renkli tabanın alanı 6'dır ve kesikli doğru parçası, $\mathbf{w}$'nin tabandan yüksekliği olan 2'dir. $6 \cdot 2 = 12$ hacmi, $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w})$ karma çarpımıdır. Noktalı ayrıtlar kutunun arkasında gizlidir.
 :::
 
-Karma çarpım ancak ve ancak kutu yassı olduğunda, yani üç vektör orijinden geçen tek bir düzlemde durduğunda 0'dır. Bu, @sec:linear-combinations kısmındaki soru için bir test verir: $\mathbb{R}^3$ içindeki üç vektörün karma çarpımı 0 değilse, bu vektörler bütün $\mathbb{R}^3$'ü gerer. $\mathbf{w}_1 = (1, 0, 1)$, $\mathbf{w}_2 = (0, 1, 1)$ ve $\mathbf{w}_3 = (1, 1, 2)$ için karma çarpım $1 \cdot (2 - 1) + 0 + 1 \cdot (0 - 1) = 0$ olur ve @ex:three-vectors bunların yalnızca bir düzlemi gerdiğini bulmuştu. Bölüm 7 bu testi herhangi bir sayıda vektör için ispatlar.
+Karma çarpım ancak ve ancak kutu yassı olduğunda, yani üç vektör orijinden geçen aynı düzlemde durduğunda 0'dır. Bu, @sec:linear-combinations kısmındaki soru için bir test verir: $\mathbb{R}^3$ içindeki üç vektörün karma çarpımı 0 değilse, bu vektörler bütün $\mathbb{R}^3$'ü gerer. $\mathbf{w}_1 = (1, 0, 1)$, $\mathbf{w}_2 = (0, 1, 1)$ ve $\mathbf{w}_3 = (1, 1, 2)$ için karma çarpım $1 \cdot (2 - 1) + 0 + 1 \cdot (0 - 1) = 0$ olur ve @ex:three-vectors bunların yalnızca bir düzlemi gerdiğini bulmuştu. Bölüm 7 bu testi herhangi bir sayıda vektör için ispatlar.
 
 ::: pitfall
 Vektörel çarpım birleşmeli değildir. $(\mathbf{e}_1 \times \mathbf{e}_1) \times \mathbf{e}_2 = \mathbf{0} \times \mathbf{e}_2 = \mathbf{0}$ ama $\mathbf{e}_1 \times (\mathbf{e}_1 \times \mathbf{e}_2) = \mathbf{e}_1 \times \mathbf{e}_3 = -\mathbf{e}_2$ olur. Parantezleri her zaman yazın.
@@ -114,5 +114,5 @@ Sıra önemlidir: $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v}
 ::: check chk:cross-product
 1. $(1, 0, 0) \times (0, 0, 1)$ vektörünü hesaplayın ve sağ el kuralıyla kontrol edin.
 2. Köşeleri $(0, 0, 0)$, $(1, 2, 0)$ ve $(3, 1, 0)$ olan üçgenin alanını bulun.
-3. $(1, 1, 0)$, $(0, 1, 1)$ ve $(1, 0, -1)$ vektörleri orijinden geçen tek bir düzlemde durur mu?
+3. $(1, 1, 0)$, $(0, 1, 1)$ ve $(1, 0, -1)$ vektörleri orijinden geçen aynı düzlemde durur mu?
 :::

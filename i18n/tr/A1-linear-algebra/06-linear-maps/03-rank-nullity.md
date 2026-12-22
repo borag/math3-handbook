@@ -16,7 +16,7 @@ $T \colon V \to W$ doğrusal olsun ve $\operatorname{im} T$ sonlu boyutlu olsun.
 $T \colon V \to W$ doğrusal olsun ve $\ker T$ sonlu boyutlu olsun. $T$ dönüşümünün **sıfırlık** (nullity) değeri, çekirdeğinin boyutudur: $\dim \ker T$.
 :::
 
-Bir $A$ matrisinin dönüşümü için görüntü sütun uzayıdır ve boyutu @alg:pivot-columns-basis uyarınca pivot sayısına eşittir. Yani dönüşümün rankı, @def:rank içindeki matrisin rankıdır ve $\operatorname{rank} A$ gösterimi iki anlamda da aynı şeyi ifade eder. Çekirdek sıfır uzayıdır ve Bölüm 2'deki @thm:rank-nullity uyarınca boyutu, temel çözümlerin sayısı olan $n - r$ sayısıdır.
+Bir $A$ matrisinin dönüşümü için görüntü sütun uzayıdır ve boyutu @alg:pivot-columns-basis gereğince pivot sayısına eşittir. Yani dönüşümün rankı, matrisin @def:rank ile tanımlanan rankıdır ve $\operatorname{rank} A$ gösterimi iki anlamda da aynı şeyi ifade eder. Çekirdek sıfır uzayıdır ve Bölüm 2'deki @thm:rank-nullity gereğince boyutu, temel çözümlerin sayısı olan $n - r$ sayısıdır.
 
 ## Teorem
 
@@ -28,9 +28,9 @@ $$ \dim V = \dim \ker T + \dim \operatorname{im} T . $$ {#eq:rank-nullity-maps}
 :::
 
 ::: proof
-Çekirdek $V$ uzayının bir alt uzayıdır, dolayısıyla @prop:subspace-dimension uyarınca $q = \dim \ker T$ olmak üzere $\mathbf{k}_1, \dots, \mathbf{k}_q$ tabanına sahiptir. @thm:basis-exists uyarınca bu bağımsız listeyi $V$ uzayının $\mathbf{k}_1, \dots, \mathbf{k}_q, \mathbf{v}_1, \dots, \mathbf{v}_r$ tabanına genişletebiliriz, yani $\dim V = q + r$. $T\mathbf{v}_1, \dots, T\mathbf{v}_r$ listesinin $\operatorname{im} T$ için bir taban olduğunu göstereceğiz. O zaman $\dim \operatorname{im} T = r$ olur ve teorem çıkar.
+Çekirdek $V$ uzayının bir alt uzayıdır, dolayısıyla @prop:subspace-dimension gereğince $q = \dim \ker T$ olmak üzere $\mathbf{k}_1, \dots, \mathbf{k}_q$ tabanına sahiptir. @thm:basis-exists gereğince bu bağımsız listeyi $V$ uzayının $\mathbf{k}_1, \dots, \mathbf{k}_q, \mathbf{v}_1, \dots, \mathbf{v}_r$ tabanına tamamlayabiliriz, yani $\dim V = q + r$. $T\mathbf{v}_1, \dots, T\mathbf{v}_r$ listesinin $\operatorname{im} T$ için bir taban olduğunu göstereceğiz. O zaman $\dim \operatorname{im} T = r$ olur ve teorem çıkar.
 
-Bu vektörler görüntüyü gerer. $V$ içindeki her $\mathbf{v}$, $\sum a_i\mathbf{k}_i + \sum b_j\mathbf{v}_j$ biçimindedir. Bu yüzden @eq:linear-combination-map uyarınca $T\mathbf{v} = \sum a_i\,T\mathbf{k}_i + \sum b_j\,T\mathbf{v}_j = \sum b_j\,T\mathbf{v}_j$ olur, çünkü $T\mathbf{k}_i = \mathbf{0}$.
+Bu vektörler görüntüyü gerer. $V$ içindeki her $\mathbf{v}$, $\sum a_i\mathbf{k}_i + \sum b_j\mathbf{v}_j$ biçimindedir. Bu yüzden @eq:linear-combination-map gereğince $T\mathbf{v} = \sum a_i\,T\mathbf{k}_i + \sum b_j\,T\mathbf{v}_j = \sum b_j\,T\mathbf{v}_j$ olur, çünkü $T\mathbf{k}_i = \mathbf{0}$.
 
 Bu vektörler bağımsızdır. $\sum b_j\,T\mathbf{v}_j = \mathbf{0}$ olsun. O zaman $T(\sum b_j\mathbf{v}_j) = \mathbf{0}$ olur, yani $\sum b_j\mathbf{v}_j$ çekirdekte yer alır ve bir $\sum a_i\mathbf{k}_i$ bileşimidir. Bu, $\sum a_i\mathbf{k}_i - \sum b_j\mathbf{v}_j = \mathbf{0}$ verir. $\mathbf{k}_i$ ve $\mathbf{v}_j$ listesi bir tabandır, dolayısıyla bütün $a_i$ ve bütün $b_j$ sıfırdır.
 :::
@@ -60,7 +60,7 @@ $V$ ve $W$ sonlu boyutlu olsun ve $T \colon V \to W$ doğrusal olsun. $T$ birebi
 :::
 
 ::: proof
-$T$ birebir ise çekirdek @prop:kernel-injective uyarınca $\{\mathbf{0}\}$'dır, dolayısıyla @prop:subspace-dimension uyarınca $\dim V = \dim \operatorname{im} T \le \dim W$ olur. $T$ örten ise görüntü $W$'dir, dolayısıyla $\dim V = \dim \ker T + \dim W \ge \dim W$ olur.
+$T$ birebir ise çekirdek @prop:kernel-injective gereğince $\{\mathbf{0}\}$'dır, dolayısıyla @prop:subspace-dimension gereğince $\dim V = \dim \operatorname{im} T \le \dim W$ olur. $T$ örten ise görüntü $W$'dir, dolayısıyla $\dim V = \dim \ker T + \dim W \ge \dim W$ olur.
 :::
 
 Yani bir doğrusal dönüşüm $\mathbb{R}^3$ uzayını kayıpsız biçimde $\mathbb{R}^2$ içine gönderemez ve $\mathbb{R}^2$ uzayından $\mathbb{R}^3$ uzayını dolduramaz. Matrisler için ilk ifade Bölüm 2'deki @cor:more-unknowns sonucudur: $n > m$ olan $m \times n$ bir matrisin çekirdeği $\{\mathbf{0}\}$'dan farklıdır, bu yüzden $A\mathbf{x} = \mathbf{0}$ denkleminin $\mathbf{0}$'dan farklı bir çözümü vardır. İkinci ifade, bilinmeyenlerden daha çok denklemi olan bir $A\mathbf{x} = \mathbf{b}$ sisteminin bazı $\mathbf{b}$ değerleri için çözümünün olmadığını söyler.
@@ -72,13 +72,13 @@ $V$ ve $W$ aynı sonlu $n$ boyutuna sahip olsun ve $T \colon V \to W$ doğrusal 
 :::
 
 ::: proof
-@prop:kernel-injective uyarınca $T$ ancak ve ancak $\dim \ker T = 0$ ise birebirdir. @eq:rank-nullity-maps uyarınca bu ancak ve ancak $\dim \operatorname{im} T = n$ ise gerçekleşir. $W$ uzayının $n = \dim W$ boyutlu bir alt uzayı, @prop:subspace-dimension uyarınca $W$'nin tamamıdır. Dolayısıyla bu ancak ve ancak $T$ örten ise gerçekleşir.
+@prop:kernel-injective gereğince $T$ ancak ve ancak $\dim \ker T = 0$ ise birebirdir. @eq:rank-nullity-maps gereğince bu ancak ve ancak $\dim \operatorname{im} T = n$ ise gerçekleşir. $W$ uzayının $n = \dim W$ boyutlu bir alt uzayı, @prop:subspace-dimension gereğince $W$'nin tamamıdır. Dolayısıyla bu ancak ve ancak $T$ örten ise gerçekleşir.
 :::
 
 Bir kare matris için bu şunu söyler: $A\mathbf{x} = \mathbf{b}$ denkleminin her $\mathbf{b}$ için bir çözümü, ancak ve ancak $A\mathbf{x} = \mathbf{0}$ denkleminin tek çözümü $\mathbf{0}$ ise vardır. Bütün sağ taraflar için varlık ile teklik aynı özelliktir. @thm:invertible-matrix bunu tersinirliğin öbür biçimleriyle bir araya getirir.
 
 ::: example ex:interpolation-map (İnterpolasyon)
-$a_0, a_1, \dots, a_n$, birbirinden farklı $n + 1$ sayı olsun ve $E \colon \mathcal{P}_n \to \mathbb{R}^{n+1}$, $p$ polinomunu $(p(a_0), \dots, p(a_n))$ değerlerine göndersin. Her değer bir değerlendirmedir, bu yüzden $E$ doğrusaldır. $Ep = \mathbf{0}$ ise $p$ polinomunun $n + 1$ kökü vardır ve derecesi en fazla $n$ olan bir polinomun $n$'den fazla kökü varsa bu polinom sıfır polinomudur. Yani $E$ birebirdir. İki uzayın da boyutu $n + 1$'dir, dolayısıyla @cor:injective-iff-surjective uyarınca $E$ aynı zamanda örtendir. Böylece her $b_0, \dots, b_n$ değeri için, her $i$ için $p(a_i) = b_i$ olan, derecesi en fazla $n$ olan tek bir polinom vardır.
+$a_0, a_1, \dots, a_n$, birbirinden farklı $n + 1$ sayı olsun ve $E \colon \mathcal{P}_n \to \mathbb{R}^{n+1}$, $p$ polinomunu $(p(a_0), \dots, p(a_n))$ değerlerine göndersin. Her değer bir değerlendirmedir, bu yüzden $E$ doğrusaldır. $Ep = \mathbf{0}$ ise $p$ polinomunun $n + 1$ kökü vardır ve derecesi en fazla $n$ olan bir polinomun $n$'den fazla kökü varsa bu polinom sıfır polinomudur. Yani $E$ birebirdir. İki uzayın da boyutu $n + 1$'dir, dolayısıyla @cor:injective-iff-surjective gereğince $E$ aynı zamanda örtendir. Böylece her $b_0, \dots, b_n$ değeri için, her $i$ için $p(a_i) = b_i$ olan, derecesi en fazla $n$ olan tek bir polinom vardır.
 :::
 
 Polinomu kurmadık. İspatı kolay olan teklik, varlığı bedavaya verdi. Bu örüntü sık görülür: sonlu boyutlu bir uzay üzerindeki bir operatör için, $T\mathbf{v} = \mathbf{0}$ eşitliğinin $\mathbf{v} = \mathbf{0}$ olmasını gerektirdiğinin ispatı, her $T\mathbf{v} = \mathbf{w}$ denkleminin bir çözümü olduğunu gösterir.

@@ -55,7 +55,7 @@ Tekil bir kare matris için $\kappa(A) = \infty$ alırız.
 @eq:condition-bound sınırı, $\mathbf{b}$ içindeki bir bağıl hatanın çözümde en fazla $\kappa(A)$ katına çıkabileceğini söyler. Sınır keskindir: $\mathbf{b}$ vektörü $\mathbf{u}_1$ yönünde ve $\delta\mathbf{b}$ vektörü $\mathbf{u}_n$ yönünde olduğunda eşitlik gerçekleşir. O zaman $\mathbf{x}$ uzun eksen $\mathbf{v}_1$ yönünde, $\delta\mathbf{x}$ ise $A$'nın en çok küçülttüğü kısa eksen $\mathbf{v}_n$ yönündedir. @fig:condition-ellipse içindeki resim iki durumu gösteriyor: çemberin görüntüsü yuvarlak olan bir matris ve görüntüsü uzun ve ince olan bir matris.
 
 ::: figure fig:condition-ellipse {fig=a1-condition-ellipse width=0.85}
-Birim çember ve iki matris altındaki görüntüsü. Solda: $\kappa = 3$, elips dolgundur ve $\mathbf{b}$'nin küçük bir hareketi $\mathbf{x}$'i benzer bir miktarda oynatır. Sağda: $\kappa = 40$, elips incedir ve $\mathbf{b}$'nin elipsi enine kesen küçük bir hareketi, $\mathbf{x}$ ve $\mathbf{b}$'nin büyüklüklerine göre kırk kat daha büyük bir $\mathbf{x}$ hareketinden gelir.
+Birim çember ve iki matris altındaki görüntüsü. Solda: $\kappa = 3$, elips dolgundur ve $\mathbf{b}$'nin küçük bir hareketi $\mathbf{x}$'i benzer bir miktarda oynatır. Sağda: $\kappa = 40$, elips incedir ve $\mathbf{b}$'nin elipsi enine kesen küçük bir hareketi, $\mathbf{x}$ ve $\mathbf{b}$'nin büyüklüklerine göre kırk katı büyüklükte bir $\mathbf{x}$ hareketinden gelir.
 :::
 
 Her zaman $\kappa(A) \ge 1$ olur. 1 değeri, çember görüntüsü yine bir çember olan ortogonal matrislerin katlarına aittir. Bölüm 7'deki $0.1\,I$ matrisi için 100 boyutunda $\det = 10^{-100}$ olur, ama tekil değerlerinin hepsi $0.1$'dir ve $\kappa = 1$'dir: birim matris kadar iyidir. $A$ bir sayıyla çarpıldığında koşul sayısı değişmez, çünkü $\sigma_1$ ve $\sigma_n$ aynı çarpanla değişir. Determinant ise değişir. Bu yüzden determinant, bir matrisin tekile yakınlığı için kötü bir ölçüdür.
@@ -69,7 +69,7 @@ Bölüm 2'deki, elemanları $1/(i + j - 1)$ olan $H_n$ Hilbert matrislerinin ko�
 |---|---|---|---|---|
 | $\kappa(H_n)$ | $5.2 \times 10^2$ | $4.8 \times 10^5$ | $1.5 \times 10^{10}$ | $1.6 \times 10^{13}$ |
 
-Bir `float64` yaklaşık 16 ondalık basamak saklar ve $H_n$ ile $\mathbf{b}$'nin elemanları saklanırken yuvarlanır. @eq:condition-bound gereğince on altıncı basamaktaki bir hata $\kappa$ kadar büyüyebilir. Bu yüzden yaklaşık $16 - \log_{10}\kappa$ doğru basamak bekleyebiliriz. $n = 10$ için bu yaklaşık 3 basamaktır ve @fig:hilbert-digits içindeki resim de bunu göstermişti. Pratik kural şudur: yaklaşık $\log_{10}\kappa(A)$ basamak kaybedersiniz.
+Bir `float64` yaklaşık 16 ondalık basamak saklar ve $H_n$ ile $\mathbf{b}$'nin elemanları saklanırken yuvarlanır. @eq:condition-bound gereğince on altıncı basamaktaki bir hata $\kappa$ katına çıkabilir. Bu yüzden yaklaşık $16 - \log_{10}\kappa$ doğru basamak bekleyebiliriz. $n = 10$ için bu yaklaşık 3 basamaktır ve @fig:hilbert-digits içindeki resim de bunu göstermişti. Pratik kural şudur: yaklaşık $\log_{10}\kappa(A)$ basamak kaybedersiniz.
 :::
 
 En küçük kareler yönteminin normal denklemleri $A^{\mathsf T}A$ ile çözülür. Bu matrisin tekil değerleri $\sigma_i^2$'dir, dolayısıyla $\kappa(A^{\mathsf T}A) = \kappa(A)^2$ olur (@sec:conditioning kısmı bunu deneyle bulmuştu) ve kaybedilen basamak sayısı iki katına çıkar. İyi programların en küçük kareler problemlerini neden Bölüm 10'daki QR ayrışımıyla ya da SVD ile çözdüğünün ve @sec:decomposition kısmındaki yöntemin neden $A^{\mathsf T}A$ matrisini hiç kurmadığının sayılarla gerekçesi budur.

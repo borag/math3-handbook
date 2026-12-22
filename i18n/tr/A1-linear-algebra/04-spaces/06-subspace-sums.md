@@ -40,7 +40,7 @@ Kesişimler denklemlerden gelir. $U$ ve $W$ homojen doğrusal denklemlerle veril
 ::: example ex:two-planes (İki düzlem bir doğruda kesişir)
 $\mathbb{R}^3$ içinde $U$, $x + y + z = 0$ düzlemi ve $W$, $x - y = 0$ düzlemi olsun. Bir vektör iki denklemi de sağlıyorsa $U \cap W$ içindedir. İkinci denklem $y = x$ verir, sonra birinci denklem $z = -2x$ verir. Yani
 $$ U \cap W = \{\, (x, x, -2x) : x \in \mathbb{R} \,\} = \operatorname{span}((1, 1, -2)) , $$
-bu da @fig:intersection-planes içindeki doğrudur. $U + W$ toplamı $\mathbb{R}^3$'ün tamamıdır. $U$'nun $(1, -1, 0)$ vektörü $W$ içinde değildir. Bu yüzden $U + W$, $W$ düzleminden daha büyük bir alt uzaydır. @rem:subspaces-of-r3 gereği böyle tek alt uzay $\mathbb{R}^3$'tür.
+bu da @fig:intersection-planes içindeki doğrudur. $U + W$ toplamı $\mathbb{R}^3$'ün tamamıdır. $U$'nun $(1, -1, 0)$ vektörü $W$ içinde değildir. Bu yüzden $U + W$, $W$ düzleminden daha büyük bir alt uzaydır. @rem:subspaces-of-r3 gereğince böyle tek alt uzay $\mathbb{R}^3$'tür.
 :::
 
 ::: figure fig:intersection-planes {fig=a1-intersection-planes width=0.7}
@@ -60,7 +60,7 @@ $U$ ve $W$, bir $V$ vektör uzayının alt uzayları olsun. $U + W$ içindeki he
 Aşağıdaki teorem, her ayrışmanın tekliğini tek bir alt uzay üzerinde bir teste çevirir.
 
 ::: theorem thm:direct-sum-criterion (Direkt toplam ölçütü)
-$U$ ve $W$, bir $V$ vektör uzayının alt uzayları olsun. $U + W$ toplamı ancak ve ancak $U \cap W = \{\mathbf{0}\}$ ise direkttir. Dolayısıyla $V = U \oplus W$ olur ancak ve ancak $U \cap W = \{\mathbf{0}\}$ ve $U + W = V$ ise.
+$U$ ve $W$, bir $V$ vektör uzayının alt uzayları olsun. $U + W$ toplamı ancak ve ancak $U \cap W = \{\mathbf{0}\}$ ise direkttir. Dolayısıyla ancak ve ancak $U \cap W = \{\mathbf{0}\}$ ve $U + W = V$ ise $V = U \oplus W$ olur.
 :::
 
 ::: proof
@@ -74,7 +74,7 @@ Sol taraf $U$ içinde, sağ taraf $W$ içindedir. Bu yüzden ikisi de $U \cap W$
 ::: example ex:direct-sums (Direkt toplamlar)
 1. $\mathbb{R}^2$ içinde orijinden geçen iki farklı doğru. $U = \operatorname{span}((1, 0))$ ve $W = \operatorname{span}((1, 1))$ için, ikisinde de bulunan bir $t(1, 0) = s(1, 1)$ vektöründe ikinci elemandan $s = 0$, sonra $t = 0$ bulunur. Yani $U \cap W = \{\mathbf{0}\}$ olur. Her $(x, y)$ vektörü $(x - y)(1, 0) + y(1, 1)$ biçimindedir. Bu yüzden $U + W = \mathbb{R}^2$ ve $\mathbb{R}^2 = U \oplus W$ olur.
 2. $\mathbb{R}^3$ içinde $xy$-düzlemi ve $z$-ekseni: $(x, y, z) = (x, y, 0) + (0, 0, z)$ olur ve ikisinde de yalnızca $\mathbf{0}$ bulunur. Yani $\mathbb{R}^3$, bir düzlemin ve bir doğrunun direkt toplamıdır.
-3. Simetrik ve çarpık simetrik matrisler. @exr:symmetric-split gereği her kare matris $A = \tfrac12(A + A^{\mathsf T}) + \tfrac12(A - A^{\mathsf T})$ biçimindedir: bir simetrik matris ile bir çarpık simetrik matrisin toplamı. İkisi de olan bir matris için $A = A^{\mathsf T} = -A$ olur, yani $A = 0$ olur. Dolayısıyla $\mathbb{R}^{n \times n}$, simetrik ve çarpık simetrik matrislerin direkt toplamıdır.
+3. Simetrik ve çarpık simetrik matrisler. @exr:symmetric-split gereğince her kare matris $A = \tfrac12(A + A^{\mathsf T}) + \tfrac12(A - A^{\mathsf T})$ biçimindedir: bir simetrik matris ile bir çarpık simetrik matrisin toplamı. İkisi de olan bir matris için $A = A^{\mathsf T} = -A$ olur, yani $A = 0$ olur. Dolayısıyla $\mathbb{R}^{n \times n}$, simetrik ve çarpık simetrik matrislerin direkt toplamıdır.
 4. Çift ve tek fonksiyonlar. $\mathcal{F}(\mathbb{R})$ içindeki bir $f$ fonksiyonu, her $x$ için $f(-x) = f(x)$ ise çift, $f(-x) = -f(x)$ ise tektir. Her iki tür de alt uzay oluşturur ve
 $$ f(x) = \frac{f(x) + f(-x)}{2} + \frac{f(x) - f(-x)}{2} $$
 ifadesi $f$'yi bir çift kısma ve bir tek kısma ayırır. Hem çift hem tek olan bir fonksiyon için $f(x) = f(-x) = -f(x)$ olur, yani fonksiyon 0'dır. Böylece $\mathcal{F}(\mathbb{R})$, çift ve tek fonksiyonların direkt toplamıdır. $f(x) = e^x$ için iki parça $\tfrac12(e^x + e^{-x})$ ve $\tfrac12(e^x - e^{-x})$ olur.
@@ -83,7 +83,7 @@ ifadesi $f$'yi bir çift kısma ve bir tek kısma ayırır. Hem çift hem tek ol
 3\. ve 4. örneklerin örüntüsü aynıdır. İki kez uygulandığında başlangıca dönen bir işlem, burada devrik alma ve $x \mapsto -x$ değişimi, uzayı koruduğu vektörlere ve işaretini değiştirdiği vektörlere ayırır. @exr:even-odd bu örüntüyü daha ileri götürür.
 
 ::: pitfall pit:three-lines
-Üç ya da daha fazla alt uzay için, her ikisinin yalnızca $\mathbf{0}$'da kesişmesi yetmez. $\mathbb{R}^2$ içinde $(1, 0)$, $(0, 1)$ ve $(1, 1)$ vektörlerinden geçen doğruların ikişer ikişer kesişimi yalnızca $\mathbf{0}$'dır. Yine de
+Üç ya da daha fazla alt uzay için, herhangi ikisinin yalnızca $\mathbf{0}$'da kesişmesi yetmez. $\mathbb{R}^2$ içinde $(1, 0)$, $(0, 1)$ ve $(1, 1)$ vektörlerinden geçen doğruların ikişer ikişer kesişimi yalnızca $\mathbf{0}$'dır. Yine de
 $$ (1, 0) + (0, 1) + (-1, -1) = \mathbf{0} = \mathbf{0} + \mathbf{0} + \mathbf{0} $$
 eşitliği, $\mathbf{0}$'ı üç doğrudan alınan vektörlerin toplamı olarak iki yolla yazar. Çok sayıda alt uzay için doğru koşul, Bölüm 5'teki doğrusal bağımsızlığı kullanır.
 :::

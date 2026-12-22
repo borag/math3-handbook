@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ matrisine ve onun $\mathbf{v}_1 = (1, 1)$ ile $\mathbf{v}_2 = (1, -2)$ özvektörlerine dönün. Bir $\mathbf{x}$ vektörünü bu tabanda yazın: $\mathbf{x} = c_1\mathbf{v}_1 + c_2\mathbf{v}_2$. O zaman $A\mathbf{x} = 5c_1\mathbf{v}_1 + 2c_2\mathbf{v}_2$ olur. $(c_1, c_2)$ koordinatlarında matris yalnızca birinci koordinatı 5 ile, ikinci koordinatı 2 ile çarpar. Bu, $\begin{bmatrix} 5 & 0 \\ 0 & 2 \end{bmatrix}$ köşegen matrisinin etkisidir. @fig:eigenbasis-grid, bu koordinatların ağını $A$'dan önce ve sonra çiziyor.
+$A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ matrisine ve onun $\mathbf{v}_1 = (1, 1)$ ile $\mathbf{v}_2 = (1, -2)$ özvektörlerine dönün. Bir $\mathbf{x}$ vektörünü bu tabanda yazın: $\mathbf{x} = c_1\mathbf{v}_1 + c_2\mathbf{v}_2$. O zaman $A\mathbf{x} = 5c_1\mathbf{v}_1 + 2c_2\mathbf{v}_2$ olur. $(c_1, c_2)$ koordinatlarında matris yalnızca birinci koordinatı 5 ile, ikinci koordinatı 2 ile çarpar. Bu, $\begin{bmatrix} 5 & 0 \\ 0 & 2 \end{bmatrix}$ köşegen matrisinin etkisidir. @fig:eigenbasis-grid, bu koordinatların ızgarasını $A$'dan önce ve sonra çiziyor.
 
 ::: figure fig:eigenbasis-grid {fig=a1-eigenbasis-grid}
-(a) $A$'nın özvektör koordinatlarının ağı; $\mathbf{v}_1 = (1, 1)$ ve $\mathbf{v}_2 = (1, -2)$ üzerine kurulmuştur ve yarı boyutta çizilmiştir. (b) Ağın $A$ altındaki görüntüsü. Her hücre $\mathbf{v}_1$ boyunca 5 kat, $\mathbf{v}_2$ boyunca 2 kat uzar ve ağın çizgileri yönlerini korur. Bu koordinatlarda $A$ bir köşegen matris gibi etki eder.
+(a) $A$'nın özvektör koordinatlarının ızgarası; $\mathbf{v}_1 = (1, 1)$ ve $\mathbf{v}_2 = (1, -2)$ üzerine kurulmuştur ve yarı boyutta çizilmiştir. (b) Izgaranın $A$ altındaki görüntüsü. Her hücre $\mathbf{v}_1$ boyunca 5 katına, $\mathbf{v}_2$ boyunca 2 katına uzar ve ızgaranın çizgileri yönlerini korur. Bu koordinatlarda $A$ bir köşegen matris gibi etki eder.
 :::
 
 ## Ayrışım
@@ -36,13 +36,13 @@ Bunlar sağlandığında $A = PDP^{-1}$ olur. Burada $P$'nin sütunları özvekt
 :::
 
 ::: proof
-(1'den 2 çıkar.) $A = PDP^{-1}$ olsun; $P$'nin sütunları $\mathbf{p}_1, \dots, \mathbf{p}_n$, $D$'nin köşegen elemanları $d_1, \dots, d_n$ olsun. O zaman $AP = PD$. $AP$'nin $j$. sütunu $A\mathbf{p}_j$, $PD$'nin $j$. sütunu $d_j\mathbf{p}_j$'dir. Yani $A\mathbf{p}_j = d_j\mathbf{p}_j$. $P$ tersinir olduğundan sütunları bağımsızdır ve @thm:invertible-elementary gereği sıfırdan farklıdır. Böylece her $\mathbf{p}_j$, $d_j$ için bir özvektördür ve $n$ sütun $\mathbb{R}^n$'nin bir tabanını oluşturur.
+(1'den 2 çıkar.) $A = PDP^{-1}$ olsun; $P$'nin sütunları $\mathbf{p}_1, \dots, \mathbf{p}_n$, $D$'nin köşegen elemanları $d_1, \dots, d_n$ olsun. O zaman $AP = PD$. $AP$'nin $j$. sütunu $A\mathbf{p}_j$, $PD$'nin $j$. sütunu $d_j\mathbf{p}_j$'dir. Yani $A\mathbf{p}_j = d_j\mathbf{p}_j$. $P$ tersinir olduğundan sütunları bağımsızdır ve @thm:invertible-elementary gereğince sıfırdan farklıdır. Böylece her $\mathbf{p}_j$, $d_j$ için bir özvektördür ve $n$ sütun $\mathbb{R}^n$'nin bir tabanını oluşturur.
 
 (2'den 1 çıkar.) $\mathbf{p}_1, \dots, \mathbf{p}_n$, $A\mathbf{p}_j = d_j\mathbf{p}_j$ olan özvektörlerden oluşan bir taban olsun. $P$'nin sütunları bunlar, $D$'nin köşegeni $d_1, \dots, d_n$ olsun. Aynı sütun hesabı $AP = PD$ verir. $P$'nin sütunları bağımsızdır, bu yüzden $P$ tersinirdir ve $A = PDP^{-1}$ olur.
 
-(2'den 3 çıkar.) Taban vektörlerini özdeğerlerine, $\lambda_1, \dots, \lambda_k$'ye göre gruplayın. $\lambda_i$ için olan $m_i$ vektör $E_{\lambda_i}$ içinde bağımsız vektörlerdir, dolayısıyla $m_i \le \dim E_{\lambda_i}$. O zaman $n = m_1 + \dots + m_k \le \sum \dim E_{\lambda_i}$ olur ve @prop:eig-union-independent gereği $\sum \dim E_{\lambda_i} \le n$ olur. Yani toplam $n$'dir.
+(2'den 3 çıkar.) Taban vektörlerini özdeğerlerine, $\lambda_1, \dots, \lambda_k$'ye göre gruplayın. $\lambda_i$ için olan $m_i$ vektör $E_{\lambda_i}$ içinde bağımsız vektörlerdir, dolayısıyla $m_i \le \dim E_{\lambda_i}$. O zaman $n = m_1 + \dots + m_k \le \sum \dim E_{\lambda_i}$ olur ve @prop:eig-union-independent gereğince $\sum \dim E_{\lambda_i} \le n$ olur. Yani toplam $n$'dir.
 
-(3'ten 2 çıkar.) Bütün özuzayların tabanlarını birleştirin. @prop:eig-union-independent gereği liste bağımsızdır ve $n$ vektörü vardır. Dolayısıyla özvektörlerden oluşan, $\mathbb{R}^n$'nin bir tabanıdır.
+(3'ten 2 çıkar.) Bütün özuzayların tabanlarını birleştirin. @prop:eig-union-independent gereğince liste bağımsızdır ve $n$ vektörü vardır. Dolayısıyla özvektörlerden oluşan, $\mathbb{R}^n$'nin bir tabanıdır.
 :::
 
 ::: lean thm:diagonalizable-criterion
@@ -55,13 +55,13 @@ $n$ tane farklı gerçek özdeğeri olan $n \times n$ boyutlu bir matris köşeg
 :::
 
 ::: proof
-$n$ özdeğerin her biri için bir özvektör seçin. @thm:eigenvectors-independent gereği bunlar $\mathbb{R}^n$ içinde $n$ bağımsız vektördür, yani bir taban oluştururlar. @thm:diagonalizable-criterion teoremini uygulayın.
+$n$ özdeğerin her biri için bir özvektör seçin. @thm:eigenvectors-independent gereğince bunlar $\mathbb{R}^n$ içinde $n$ bağımsız vektördür, yani bir taban oluştururlar. @thm:diagonalizable-criterion teoremini uygulayın.
 :::
 
-Bunun karşıtı yanlıştır. $I$ birim matrisinin yalnızca 1 özdeğeri vardır ve zaten köşegendir. @ex:eig-eigenspaces-b içindeki $B$ matrisinin 1 özdeğeri katlıdır ve özuzaylarının boyutları 2 ile 1'dir, toplam 3 eder. Yani $B$ köşegenleştirilebilirdir; $P$, $(-1, 1, 0)$, $(-1, 0, 1)$, $(1, 1, 1)$ vektörlerinden kurulur ve $D = \operatorname{diag}(1, 1, 4)$ olur.
+Bunun tersi yanlıştır. $I$ birim matrisinin yalnızca 1 özdeğeri vardır ve zaten köşegendir. @ex:eig-eigenspaces-b içindeki $B$ matrisinin 1 özdeğeri katlıdır ve özuzaylarının boyutları 2 ile 1'dir, toplam 3 eder. Yani $B$ köşegenleştirilebilirdir; $P$, $(-1, 1, 0)$, $(-1, 0, 1)$, $(1, 1, 1)$ vektörlerinden kurulur ve $D = \operatorname{diag}(1, 1, 4)$ olur.
 
 ::: example ex:eig-not-diagonalizable (Bir karşı örnek)
-$S = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ kayması köşegenleştirilebilir değildir. @ex:eig-eigenspaces-shear gereği tek özuzayı $x$ eksenidir, boyutu 1'dir ve $1 < 2$. $Q = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ dönmesi de gerçek matrislerle köşegenleştirilebilir değildir, çünkü hiç gerçek özvektörü yoktur. @sec:complex-eigenvalues, karmaşık sayılara izin verildiğinde $Q$'nun köşegenleştirilebilir olduğunu ama $S$'nin olmadığını gösterir.
+$S = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ kayması köşegenleştirilebilir değildir. @ex:eig-eigenspaces-shear gereğince tek özuzayı $x$ eksenidir, boyutu 1'dir ve $1 < 2$. $Q = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ dönmesi de gerçek matrislerle köşegenleştirilebilir değildir, çünkü hiç gerçek özvektörü yoktur. @sec:complex-eigenvalues, karmaşık sayılara izin verildiğinde $Q$'nun köşegenleştirilebilir olduğunu ama $S$'nin olmadığını gösterir.
 :::
 
 ## Kuvvetler
@@ -74,10 +74,10 @@ $k = 1$ için bu, olması gerektiği gibi $\frac{1}{3}\begin{bmatrix} 12 & 3 \\ 
 
 Formül, büyük $k$ için $A^k\mathbf{x}$'in biçimini de gösterir. $\mathbf{x} = c_1\mathbf{v}_1 + c_2\mathbf{v}_2$ yazın. O zaman
 $$ A^k\mathbf{x} = c_1 5^k\mathbf{v}_1 + c_2 2^k\mathbf{v}_2 = 5^k\Big(c_1\mathbf{v}_1 + c_2 (2/5)^k\mathbf{v}_2\Big) . $$
-$(2/5)^k \to 0$ olduğundan, $c_1 \neq 0$ iken $A^k\mathbf{x}$'in yönü $\mathbf{v}_1$'in yönüne yaklaşır. En büyük büyüklükteki özdeğer kazanır. @fig:diagonal-powers bunu, noktalar sayfada kalsın diye, özdeğerleri $5/4$ ve $1/2$ olan $A/4$ matrisi için gösteriyor.
+$(2/5)^k \to 0$ olduğundan, $c_1 \neq 0$ iken $A^k\mathbf{x}$'in yönü $\mathbf{v}_1$'in yönüne yaklaşır. Büyüklüğü en fazla olan özdeğer kazanır. @fig:diagonal-powers bunu, noktalar sayfada kalsın diye, özdeğerleri $5/4$ ve $1/2$ olan $A/4$ matrisi için gösteriyor.
 
 ::: figure fig:diagonal-powers {fig=a1-diagonal-powers width=0.85}
-$\mathbf{x}_0 = (0, 1.5) = 0.5\,\mathbf{v}_1 - 0.5\,\mathbf{v}_2$ ve $k = 0, \dots, 8$ için $\mathbf{x}_k = (A/4)^k\mathbf{x}_0$ noktaları. (a) Olağan koordinatlarda yol, $\mathbf{v}_1$'in özdoğrusuna doğru bükülür. (b) $(c_1, c_2)$ özvektör koordinatlarında birinci koordinat her adımda $5/4$ kat büyür, ikinci koordinat $1/2$ kat küçülür ve hiçbir karışma olmaz.
+$\mathbf{x}_0 = (0, 1.5) = 0.5\,\mathbf{v}_1 - 0.5\,\mathbf{v}_2$ ve $k = 0, \dots, 8$ için $\mathbf{x}_k = (A/4)^k\mathbf{x}_0$ noktaları. (a) Olağan koordinatlarda yol, $\mathbf{v}_1$'in özdoğrusuna doğru bükülür. (b) $(c_1, c_2)$ özvektör koordinatlarında birinci koordinat her adımda $5/4$ katına çıkar, ikinci koordinat $1/2$ katına iner ve hiçbir karışma olmaz.
 :::
 
 ::: example ex:eig-diagonalize-three ($3 \times 3$ boyutlu bir matrisi köşegenleştirmek)

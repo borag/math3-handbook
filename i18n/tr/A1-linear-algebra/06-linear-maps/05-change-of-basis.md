@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir dönüşümün birçok matrisi vardır: her taban seçimi için bir tane. Bazıları ötekilerden çok daha sadedir. $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ dönüşümü, standart tabanın iki koordinatını karıştırır. $(1, 1)$, $(1, -1)$ tabanında ise her taban vektörünü yalnızca uzatır ve matrisi köşegendir. @fig:two-bases-one-map bunu gösteriyor. Bu kısım, taban değiştiğinde matrisin nasıl değiştiğini bulur. Bölüm 8 de matrisi en sade yapan tabanı arar.
 
 ::: figure fig:two-bases-one-map {fig=a1-two-bases-one-map width=0.95}
-İki tabanda tek bir dönüşüm. (a) Standart tabanda $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ birim kareyi eğik bir paralelkenara gönderir. (b) $\mathbf{v}_1 = (1, 1)$, $\mathbf{v}_2 = (1, -1)$ tabanında aynı dönüşüm $\mathbf{v}_1$'i 3 kat uzatır ve $\mathbf{v}_2$'yi korur. Böylece $\mathbf{v}_1$, $\mathbf{v}_2$ üzerindeki paralelkenar, $3\mathbf{v}_1$, $\mathbf{v}_2$ üzerindeki paralelkenara gider. Bu tabandaki matrisi $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$'dir.
+İki tabanda aynı dönüşüm. (a) Standart tabanda $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ birim kareyi eğik bir paralelkenara gönderir. (b) $\mathbf{v}_1 = (1, 1)$, $\mathbf{v}_2 = (1, -1)$ tabanında aynı dönüşüm $\mathbf{v}_1$'i 3 kat uzatır ve $\mathbf{v}_2$'yi korur. Böylece $\mathbf{v}_1$, $\mathbf{v}_2$ üzerindeki paralelkenar, $3\mathbf{v}_1$, $\mathbf{v}_2$ üzerindeki paralelkenara gider. Bu tabandaki matrisi $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$'dir.
 :::
 
 ## Taban değiştirme matrisi
@@ -20,7 +20,7 @@ $\mathcal{B} = (\mathbf{v}_1, \dots, \mathbf{v}_n)$ ve $\mathcal{B}' = (\mathbf{
 $\mathcal{B}$'den $\mathcal{B}'$'ye **taban değiştirme matrisi** (change of basis matrix), $j$. sütunu $[\mathbf{v}'_j]_{\mathcal{B}}$ olan $n \times n$ boyutlu $P$ matrisidir. Bu sütun, yeni taban vektörü $\mathbf{v}'_j$'nin eski tabandaki koordinatlarıdır.
 :::
 
-$P$'nin sütunları yeni tabanı eski tabanda tarif eder. @def:matrix-of-map ile karşılaştırınca $P$, tanım kümesinde $\mathcal{B}'$, değer kümesinde $\mathcal{B}$ alınan birim dönüşümün $I \colon V \to V$ matrisidir: $P = [I]_{\mathcal{B}\mathcal{B}'}$. Bu bakış, özelliklerini hemen verir.
+$P$'nin sütunları yeni tabanı eski tabanda tarif eder. @def:matrix-of-map ile karşılaştırınca $P$, tanım kümesinde $\mathcal{B}'$, değer kümesinde $\mathcal{B}$ alınan $I \colon V \to V$ birim dönüşümünün matrisidir: $P = [I]_{\mathcal{B}\mathcal{B}'}$. Bu bakış, özelliklerini hemen verir.
 
 ::: proposition prop:change-of-coordinates (Koordinat değişimi)
 $P$, $\mathcal{B}$'den $\mathcal{B}'$'ye taban değiştirme matrisi olsun. $V$'deki her $\mathbf{v}$ için
@@ -29,7 +29,7 @@ $P$ matrisi tersinirdir ve $P^{-1}$, $\mathcal{B}'$'den $\mathcal{B}$'ye taban d
 :::
 
 ::: proof
-Birim dönüşüm için @eq:matrix-coordinates, $[\mathbf{v}]_{\mathcal{B}} = [I]_{\mathcal{B}\mathcal{B}'}[\mathbf{v}]_{\mathcal{B}'}$ verir. Bu, @eq:change-of-coordinates eşitliğidir. $Q = [I]_{\mathcal{B}'\mathcal{B}}$ geri dönen taban değiştirme matrisi olsun. @thm:composition-matrix ile $PQ = [I \circ I]_{\mathcal{B}\mathcal{B}} = [I]_{\mathcal{B}}$ olur. Bunun $j$. sütunu $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$'dir, yani $PQ$ birim matristir. @thm:one-sided-inverse ile $P$ tersinirdir ve $P^{-1} = Q$'dur.
+Birim dönüşüm için @eq:matrix-coordinates, $[\mathbf{v}]_{\mathcal{B}} = [I]_{\mathcal{B}\mathcal{B}'}[\mathbf{v}]_{\mathcal{B}'}$ verir. Bu, @eq:change-of-coordinates eşitliğidir. $Q = [I]_{\mathcal{B}'\mathcal{B}}$ geri dönen taban değiştirme matrisi olsun. @thm:composition-matrix gereğince $PQ = [I \circ I]_{\mathcal{B}\mathcal{B}} = [I]_{\mathcal{B}}$ olur. Bunun $j$. sütunu $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$'dir, yani $PQ$ birim matristir. @thm:one-sided-inverse gereğince $P$ tersinirdir ve $P^{-1} = Q$'dur.
 :::
 
 Formülün yönü kolayca yanlış anlaşılır. $P$ matrisi, eski tabanda yazılmış yeni vektörlerden kurulur ve yeni koordinatları eski koordinatlara çevirir. Eski koordinatlardan yenilere geçmek için $P^{-1}$ gerekir.
@@ -46,7 +46,7 @@ $$ [T]_{\mathcal{B}'} = P^{-1}\,[T]_{\mathcal{B}}\,P . $$ {#eq:change-of-basis}
 :::
 
 ::: proof
-$T = I \circ T \circ I$ yazın ve yol boyunca $\mathcal{B}'$, $\mathcal{B}$, $\mathcal{B}$, $\mathcal{B}'$ tabanlarını alın. @thm:composition-matrix ile şunu elde ederiz:
+$T = I \circ T \circ I$ yazın ve yol boyunca $\mathcal{B}'$, $\mathcal{B}$, $\mathcal{B}$, $\mathcal{B}'$ tabanlarını alın. @thm:composition-matrix gereğince şunu elde ederiz:
 $$ [T]_{\mathcal{B}'\mathcal{B}'} = [I]_{\mathcal{B}'\mathcal{B}}\,[T]_{\mathcal{B}\mathcal{B}}\,[I]_{\mathcal{B}\mathcal{B}'} = P^{-1}\,[T]_{\mathcal{B}}\,P , $$
 çünkü @prop:change-of-coordinates ile $[I]_{\mathcal{B}\mathcal{B}'} = P$ ve $[I]_{\mathcal{B}'\mathcal{B}} = P^{-1}$'dir.
 :::
@@ -81,7 +81,7 @@ Bir operatörün farklı tabanlardaki matrisleri @eq:change-of-basis ile birbiri
 $B = P^{-1}AP$ olacak biçimde tersinir bir $n \times n$ boyutlu $P$ matrisi varsa, $n \times n$ boyutlu $A$ ve $B$ matrisleri **benzer**dir (similar).
 :::
 
-Demek ki bir operatörün iki tabandaki matrisleri benzerdir. Karşıtı da doğrudur: $B = P^{-1}AP$ ise @thm:invertible-matrix ile $P$'nin sütunları $\mathbb{R}^n$'nin bir $\mathcal{B}'$ tabanıdır ve $B$, $A$'nın dönüşümünün bu tabandaki matrisidir. Benzer matrisler, farklı tabanlardan görülen aynı operatörün matrisleridir.
+Demek ki bir operatörün iki tabandaki matrisleri benzerdir. Tersi de doğrudur: $B = P^{-1}AP$ ise @thm:invertible-matrix gereğince $P$'nin sütunları $\mathbb{R}^n$'nin bir $\mathcal{B}'$ tabanıdır ve $B$, $A$'nın dönüşümünün bu tabandaki matrisidir. Benzer matrisler, aynı operatörün farklı tabanlardan görülen matrisleridir.
 
 ::: proposition prop:similar-equivalence (Benzerlik bir denklik bağıntısıdır)
 Her kare matris kendisine benzerdir. $A$, $B$'ye benzerse $B$ de $A$'ya benzerdir. $A$, $B$'ye ve $B$, $C$'ye benzerse $A$, $C$'ye benzerdir.
@@ -98,13 +98,13 @@ Benzer matrislerin izleri de rankları da aynıdır.
 :::
 
 ::: proof
-$B = P^{-1}AP$ olsun. Bölüm 3'teki @exr:trace-ab ile kare matrisler $X$ ve $Y$ için $\operatorname{tr}(XY) = \operatorname{tr}(YX)$'tir. $X = P^{-1}A$ ve $Y = P$ ile bu, $\operatorname{tr} B = \operatorname{tr}(PP^{-1}A) = \operatorname{tr} A$ verir. Rank için, $P$'nin dönüşümü örtendir. Bu yüzden $AP\mathbf{x}$ vektörleri bütün $A\mathbf{y}$ vektörleridir ve $\operatorname{im}(AP) = \operatorname{im} A$ olur. $P^{-1}$'in dönüşümü birebirdir. $\operatorname{im} A$ alt uzayına kısıtlandığında çekirdeği $\{\mathbf{0}\}$'dır. Bu yüzden @thm:rank-nullity-maps ile onun görüntüsü $\operatorname{im} B$, $\operatorname{im} A$ ile aynı boyuta sahiptir.
+$B = P^{-1}AP$ olsun. Bölüm 3'teki @exr:trace-ab gereğince kare matrisler $X$ ve $Y$ için $\operatorname{tr}(XY) = \operatorname{tr}(YX)$'tir. $X = P^{-1}A$ ve $Y = P$ ile bu, $\operatorname{tr} B = \operatorname{tr}(PP^{-1}A) = \operatorname{tr} A$ verir. Rank için, $P$'nin dönüşümü örtendir. Bu yüzden $AP\mathbf{x}$ vektörleri bütün $A\mathbf{y}$ vektörleridir ve $\operatorname{im}(AP) = \operatorname{im} A$ olur. $P^{-1}$'in dönüşümü birebirdir. $\operatorname{im} A$ alt uzayına kısıtlandığında çekirdeği $\{\mathbf{0}\}$'dır. Bu yüzden @thm:rank-nullity-maps gereğince onun görüntüsü $\operatorname{im} B$, $\operatorname{im} A$ ile aynı boyuta sahiptir.
 :::
 
 Böylece sonlu boyutlu bir uzaydaki bir operatörün izi iyi tanımlıdır: matrisinin herhangi bir tabandaki izini alın. Aynısı rank için de geçerlidir. Rank her durumda $\dim \operatorname{im} T$'dir.
 
 ::: pitfall pit:similar-invariants
-İz ve rankın eşit olması iki matrisi benzer yapmaz. $I$ birim matrisi ile $N = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ matrisinin ikisinin de izi 2, rankı 2'dir. Ama $I$'ya benzeyen tek matris $P^{-1}IP = I$'nın kendisidir ve $N \neq I$'dır. Yani $N$, $I$'ya benzer değildir.
+İz ve rankın eşit olması iki matrisi benzer yapmaz. $I$ birim matrisi ile $N = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ matrisinin ikisinin de izi 2, rankı 2'dir. Ama $I$'ya benzer olan tek matris $P^{-1}IP = I$'nın kendisidir ve $N \neq I$'dır. Yani $N$, $I$'ya benzer değildir.
 :::
 
 ::: pitfall pit:direction-of-p

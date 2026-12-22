@@ -17,7 +17,7 @@ $\sigma$ permütasyonunun bir [inversiyon]{.idx}u, $\sigma(i) > \sigma(j)$ olan 
 ::: definition def:permutation-sign (Permütasyonun işareti)
 $N(\sigma)$, $\sigma$ permütasyonunun inversiyon sayısı olsun. $\sigma$ permütasyonunun **işaret**i (sign) şudur:
 $$ \operatorname{sgn} \sigma = (-1)^{N(\sigma)} . $$
-İşareti $1$ ise permütasyon [çift]{.idx}, $-1$ ise [tek]{.idx} denir.
+İşareti $1$ ise permütasyona [çift]{.idx}, $-1$ ise [tek]{.idx} denir.
 :::
 
 Birim permütasyonun hiç inversiyonu yoktur ve çifttir. Permütasyonu, üst satırdaki $1, \dots, n$ sayılarından alt satırdaki $\sigma(1), \dots, \sigma(n)$ yerlerine giden $n$ ip olarak çizin. İki ip, ancak ve ancak çiftleri bir inversiyon olduğunda kesişir. Böylece işaret, kesişme sayısının çift mi tek mi olduğunu söyler. @fig:permutation-sign bunu $n = 3$ için gösteriyor.
@@ -49,9 +49,9 @@ burada toplam $\{1, \dots, n\}$ kümesinin $n!$ tane $\sigma$ permütasyonu üze
 ::: proof
 Önce $D$ herhangi bir determinant fonksiyonu olsun. $A$'nın $i$. satırı $a_{i1}\mathbf{e}_1 + \dots + a_{in}\mathbf{e}_n$ ifadesidir. $D(A)$'yı, 1. kural ile her satırda, bir seferde bir satır olacak biçimde açın. Her terim her $i$. satırda bir $f(i)$ sütunu seçer:
 $$ D(A) = \sum_{f} a_{1f(1)} \cdots a_{nf(n)}\, D(\mathbf{e}_{f(1)}, \dots, \mathbf{e}_{f(n)}) , $$
-burada $f$, sütun numaralarının bütün $n^n$ listesi üzerinden geçer. $f$'nin iki elemanı eşitse matrisin iki satırı eşittir ve değeri 2. kural gereği 0'dır. Yalnızca $\sigma$ permütasyonları kalır. Satırları $\mathbf{e}_{\sigma(1)}, \dots, \mathbf{e}_{\sigma(n)}$ olan matris, $\sigma$ listesini sıralayan satır yer değiştirmeleriyle $I$ olur. Her yer değiştirme $D$'nin işaretini değiştirir (@prop:axiom-consequences) ve @lem:sign-exchange gereği yer değiştirme sayısı ancak ve ancak $\sigma$ çiftse çifttir. Böylece $D(\mathbf{e}_{\sigma(1)}, \dots, \mathbf{e}_{\sigma(n)}) = \operatorname{sgn} \sigma \cdot D(I) = \operatorname{sgn} \sigma$ olur. Bu, $D$ için @eq:det-formula formülünü verir ve en çok bir determinant fonksiyonu olduğunu bir kez daha ispatlar.
+burada $f$, sütun numaralarının bütün $n^n$ listesi üzerinden geçer. $f$'nin iki elemanı eşitse matrisin iki satırı eşittir ve değeri 2. kural gereğince 0'dır. Yalnızca $\sigma$ permütasyonları kalır. Satırları $\mathbf{e}_{\sigma(1)}, \dots, \mathbf{e}_{\sigma(n)}$ olan matris, $\sigma$ listesini sıralayan satır yer değiştirmeleriyle $I$ olur. Her yer değiştirme $D$'nin işaretini değiştirir (@prop:axiom-consequences) ve @lem:sign-exchange gereğince yer değiştirme sayısı ancak ve ancak $\sigma$ çiftse çifttir. Böylece $D(\mathbf{e}_{\sigma(1)}, \dots, \mathbf{e}_{\sigma(n)}) = \operatorname{sgn} \sigma \cdot D(I) = \operatorname{sgn} \sigma$ olur. Bu, $D$ için @eq:det-formula formülünü verir ve en çok bir determinant fonksiyonu olduğunu bir kez daha ispatlar.
 
-Şimdi @eq:det-formula formülünün sağ tarafı için üç kuralı kontrol ederiz. 1. kural: her terimde $i$. satırdan tek bir çarpan vardır, bu yüzden her terim ve toplam $i$. satırda doğrusaldır. 3. kural: $A = I$ için bir terim ancak her $i$ için $\sigma(i) = i$ ise sıfırdan farklıdır ve birim permütasyon $1$ verir. 2. kural: $A$'nın $i$. ve $k$. satırları eşit olsun, $i \neq k$. Her $\sigma$ permütasyonunu, $\sigma(i)$ ile $\sigma(k)$ yer değiştirmiş $\sigma'$ permütasyonuyla eşleyin. @lem:sign-exchange gereği $\operatorname{sgn} \sigma' = -\operatorname{sgn} \sigma$. İki çarpım eşittir, çünkü $i$. ve $k$. satırlar aynı olduğunda $a_{i\sigma(k)} a_{k\sigma(i)} = a_{k\sigma(k)} a_{i\sigma(i)}$ olur. Böylece terimler ikişer ikişer birbirini götürür ve toplam 0'dır.
+Şimdi @eq:det-formula formülünün sağ tarafı için üç kuralı kontrol ederiz. 1. kural: her terimde $i$. satırdan tek bir çarpan vardır, bu yüzden her terim ve toplam $i$. satırda doğrusaldır. 3. kural: $A = I$ için bir terim ancak her $i$ için $\sigma(i) = i$ ise sıfırdan farklıdır ve birim permütasyon $1$ verir. 2. kural: $A$'nın $i$. ve $k$. satırları eşit olsun, $i \neq k$. Her $\sigma$ permütasyonunu, $\sigma(i)$ ile $\sigma(k)$ yer değiştirmiş $\sigma'$ permütasyonuyla eşleyin. @lem:sign-exchange gereğince $\operatorname{sgn} \sigma' = -\operatorname{sgn} \sigma$. İki çarpım eşittir, çünkü $i$. ve $k$. satırlar aynı olduğunda $a_{i\sigma(k)} a_{k\sigma(i)} = a_{k\sigma(k)} a_{i\sigma(i)}$ olur. Böylece terimler ikişer ikişer birbirini götürür ve toplam 0'dır.
 :::
 
 ::: lean thm:det-formula
@@ -61,7 +61,7 @@ Kitaplar @eq:det-formula formülüne [Leibniz formülü]{.idx} der ve notlar onu
 $$ \det A = a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} - a_{13}a_{22}a_{31} . $$ {#eq:det-three}
 Artı işaretli üç terim $1,2,3$, $2,3,1$ ve $3,1,2$ permütasyonlarına, eksi işaretli üç terim $1,3,2$, $2,1,3$ ve $3,2,1$ permütasyonlarına aittir. $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ satırlarıyla bu, @prop:triple-product içindeki altı terimli formüldür. Böylece
 $$ \det \begin{bmatrix} \mathbf{u} \\ \mathbf{v} \\ \mathbf{w} \end{bmatrix} = \mathbf{u} \cdot (\mathbf{v} \times \mathbf{w}) , $$ {#eq:det-triple}
-olur, Bölüm 1'in duyurduğu gibi.
+elde edilir. Bölüm 1 bunu duyurmuştu.
 
 $n = 4$ için 24 terim, $n = 10$ için $3\,628\,800$ terim vardır. Formül ispatlar içindir, hesaplama için değil.
 

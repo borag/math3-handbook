@@ -15,7 +15,7 @@ $\mathbf{u} = (3, 1)$ ve $\mathbf{v} = (1, 2)$ için alan $|3 \cdot 2 - 1 \cdot 
 $ad - bc$ sayısı alandan fazlasını taşır. İşareti, iki kenarın sırasını söyler. $\mathbf{u}$'yu $\mathbf{v}$'ye doğru $180^\circ$'den küçük açıyla döndürün. Dönüş, $\mathbf{e}_1$'den $\mathbf{e}_2$'ye olduğu gibi saat yönünün tersine ise $ad - bc > 0$ olur. Dönüş saat yönünde ise $ad - bc < 0$ olur. $\mathbf{u}$ ile $\mathbf{v}$'nin yerini değiştirirseniz sayının işareti değişir: $cb - da = -(ad - bc)$. @fig:signed-area, bir paralelkenarı iki sırasıyla gösteriyor.
 
 ::: figure fig:signed-area {fig=a1-signed-area width=0.85}
-İki işaretli tek bir paralelkenar. (a) $\mathbf{u} = (3, 1)$'den $\mathbf{v} = (1, 2)$'ye dönüş saat yönünün tersinedir ve işaretli alan $3 \cdot 2 - 1 \cdot 1 = 5$'tir. (b) $\mathbf{v}$'den $\mathbf{u}$'ya dönüş saat yönündedir ve işaretli alan $1 \cdot 1 - 2 \cdot 3 = -5$'tir.
+Aynı paralelkenarın iki işareti. (a) $\mathbf{u} = (3, 1)$'den $\mathbf{v} = (1, 2)$'ye dönüş saat yönünün tersinedir ve işaretli alan $3 \cdot 2 - 1 \cdot 1 = 5$'tir. (b) $\mathbf{v}$'den $\mathbf{u}$'ya dönüş saat yönündedir ve işaretli alan $1 \cdot 1 - 2 \cdot 3 = -5$'tir.
 :::
 
 İşaret neden dönüşü izler? İki vektörü de aynı açıyla öyle döndürün ki $\mathbf{u}$ pozitif $x$ ekseni boyunca uzansın. Dönüş $ad - bc$ sayısını değiştirmez. Mutlak değeri alandır ve bir dönme alanı korur. Vektörler dönerken sayı sürekli hareket eder, bu yüzden $5$'ten $-5$'e 0'dan geçmeden sıçrayamaz. 0 ise yalnızca yassı bir paralelkenar için olur. Dönüşten sonra $a > 0$ olmak üzere $\mathbf{u} = (a, 0)$ olur ve $ad - bc = ad$ olur. Bu sayı ancak ve ancak $d > 0$ ise, yani $\mathbf{v}$ eksenin üstünde kalıyorsa pozitiftir. O durumda $\mathbf{u}$'dan $\mathbf{v}$'ye dönüş saat yönünün tersinedir. @sec:volume-scaling bu savın her boyut için kesin biçimini verir.
@@ -37,7 +37,7 @@ $\mathbf{v}_i$ vektörleri, onun orijindeki [ayrıt]{.idx}larıdır.
 
 $n = 2$ için paralelyüz, iki vektör üzerindeki paralelkenardır. $n = 1$ için 0'dan $v_1$'e giden doğru parçasıdır. $\mathbf{e}_1, \dots, \mathbf{e}_n$ için paralelyüz, bütün koordinatları 0 ile 1 arasında olan noktaların kümesi olan [birim küp]{.idx}tür. Vektörlerden biri diğerlerinin bir bileşimiyse paralelyüz yassıdır: daha küçük bir uzayda durur, tıpkı iki ayrıtı paralel olan bir paralelkenarın bir doğru üzerinde durması gibi.
 
-$\mathbb{R}^3$ içinde hacmi Bölüm 1 buldu. $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w})$ [[triple-product|karma çarpımı]], işaret farkıyla $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ üzerindeki paralelyüzün hacmidir ve @prop:triple-product bunu koordinatların altı çarpımının toplamı olarak verir. @fig:parallelepiped bir örnek gösteriyor. İşaret yine bir sıradır: $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$, $\mathbf{e}_1$, $\mathbf{e}_2$, $\mathbf{e}_3$ gibi, sağ el kuralının sırasıyla uzanıyorsa pozitiftir.
+$\mathbb{R}^3$ içinde hacmi Bölüm 1 buldu. $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w})$ [[triple-product|karma çarpımı]], işaret farkıyla $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ üzerindeki paralelyüzün hacmidir ve @prop:triple-product bunu koordinatların altı çarpımının toplamı olarak verir. @fig:parallelepiped bir örnek gösteriyor. İşaret yine bir sıradır: $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ vektörleri $\mathbf{e}_1$, $\mathbf{e}_2$, $\mathbf{e}_3$ gibi, sağ el kuralının sırasıyla uzanıyorsa pozitiftir.
 
 ::: figure fig:parallelepiped {fig=a1-parallelepiped width=0.5}
 $\mathbf{u} = (2, 0, 0)$, $\mathbf{v} = (1, 2, 0)$ ve $\mathbf{w} = (0.5, 0.5, 1.5)$ üzerindeki paralelyüz. $\mathbf{u}$ ve $\mathbf{v}$ üzerindeki tabanın alanı 4'tür, $\mathbf{w}$'nin tabandan yüksekliği 1.5'tir ve hacim $4 \cdot 1.5 = 6$'dır. Bu, $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w})$ karma çarpımıdır.
@@ -53,14 +53,14 @@ Her $n$ için $\mathbb{R}^n$ içindeki $n$ vektöre bir işaretli hacim vermek i
 
 Birincisi, birim karenin alanı 1'dir: $D(\mathbf{e}_1, \mathbf{e}_2) = 1$.
 
-İkincisi, bir kenarı bir $t$ sayısı kadar uzatırsak alan $t$ ile çarpılır: $D(t\mathbf{u}, \mathbf{v}) = t\, D(\mathbf{u}, \mathbf{v})$. $t > 0$ için taban $t$ kadar büyür ve yükseklik aynı kalır. $t < 0$ için kenar ayrıca ters döner ve işaret değişir. Aynısı ikinci kenar için de geçerlidir.
+İkincisi, bir kenarı bir $t$ sayısının katına uzatırsak alan $t$ ile çarpılır: $D(t\mathbf{u}, \mathbf{v}) = t\, D(\mathbf{u}, \mathbf{v})$. $t > 0$ için taban $t$ katına çıkar ve yükseklik aynı kalır. $t < 0$ için kenar ayrıca ters döner ve işaret değişir. Aynısı ikinci kenar için de geçerlidir.
 
 Üçüncüsü, iki kenar eşitse paralelkenar yassıdır: $D(\mathbf{u}, \mathbf{u}) = 0$.
 
 Dördüncü bir özellik bunlardan ve sonraki kısmın bir kuralından çıkar ama onu doğrudan da görebilirsiniz. Bir kenara, öbür kenarın bir katını ekleyin. Paralelkenar biçimini değiştirir ama alanını değiştirmez: $D(\mathbf{u}, \mathbf{v} + t\mathbf{u}) = D(\mathbf{u}, \mathbf{v})$. Yeni paralelkenarın tabanı yine $\mathbf{u}$'dur ve $\mathbf{v} + t\mathbf{u}$'nun ucu, $\mathbf{v}$'nin ucundan geçen ve $\mathbf{u}$'ya paralel olan doğru üzerinde durur, bu yüzden yükseklik de aynıdır. @fig:shear-preserves-area bu [kayma]{.idx}yı gösteriyor. Koordinatlarla, $a(d + tb) - b(c + ta) = ad - bc$.
 
 ::: figure fig:shear-preserves-area {fig=a1-shear-preserves-area width=0.6}
-Kayma alanı korur. $\mathbf{u}$, $\mathbf{v}$ üzerindeki ve $\mathbf{u}$, $\mathbf{v} + t\mathbf{u}$ üzerindeki paralelkenarların tabanı aynı $\mathbf{u}$'dur ve yükseklikleri aynı 2'dir, çünkü $\mathbf{v}$ ile $\mathbf{v} + t\mathbf{u}$'nun uçları $\mathbf{u}$'ya paralel tek bir doğru üzerinde durur. İkisinin de alanı 6'dır.
+Kayma alanı korur. $\mathbf{u}$, $\mathbf{v}$ üzerindeki ve $\mathbf{u}$, $\mathbf{v} + t\mathbf{u}$ üzerindeki paralelkenarların tabanı aynı $\mathbf{u}$'dur ve yükseklikleri aynı 2'dir, çünkü $\mathbf{v}$ ile $\mathbf{v} + t\mathbf{u}$'nun uçları $\mathbf{u}$'ya paralel aynı doğru üzerinde durur. İkisinin de alanı 6'dır.
 :::
 
 Bir satıra başka bir satırın katını eklemek, yok etmenin ana adımıdır. Demek ki işaretli alan, yok etmenin değiştirmediği bir sayıdır ve determinantın yok etmeyle hesaplanabilmesinin nedeni budur (@sec:by-elimination). Sonraki kısımda kenarları bir matrisin satırları olarak yazıp bu özellikleri, her boyutta determinantın tanımı olarak alacağız.
@@ -75,6 +75,6 @@ Determinant, üçgenin değil paralelkenarın alanını verir. İki kenarı $\ma
 
 ::: check chk:volume
 1. $(2, 5)$ ve $(1, 3)$ üzerindeki paralelkenarın işaretli alanını, sonra $(1, 3)$ ve $(2, 5)$ üzerindeki paralelkenarın işaretli alanını bulun.
-2. Düzlemdeki her $\mathbf{u}$ için $D(\mathbf{u}, 3\mathbf{u}) = 0$ olduğunu gösterin ve paralelkenarı anlatın.
+2. Düzlemdeki her $\mathbf{u}$ için $D(\mathbf{u}, 3\mathbf{u}) = 0$ olduğunu gösterin ve paralelkenarı betimleyin.
 3. $(1, 0, 0)$, $(0, 2, 0)$ ve $(1, 1, 3)$ üzerindeki paralelyüzün hacmini bulun.
 :::

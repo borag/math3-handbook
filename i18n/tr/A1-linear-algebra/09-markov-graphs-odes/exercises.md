@@ -59,7 +59,7 @@ Her matris için $e^{tA}$'yı hesaplayın.
 :::
 
 ::: exercise exr:mk-pagerank-three {level=2}
-Bir ağda üç sayfa var. 1. sayfa 2. sayfaya, 2. sayfa 1. ve 3. sayfalara, 3. sayfa 1. sayfaya bağlantı veriyor.
+Bir webde üç sayfa var. 1. sayfa 2. sayfaya, 2. sayfa 1. ve 3. sayfalara, 3. sayfa 1. sayfaya bağlantı veriyor.
 
 1. $M$ bağlantı matrisini yazın ve durağan durumunu bulun.
 2. $\alpha = \tfrac12$ sönümleme çarpanı için PageRank, $\mathbf{r} = \alpha M\mathbf{r} + \frac{1 - \alpha}{3}\mathbf{1}$ denklemini sağlar. Bu sistemi kesin olarak çözün.
@@ -79,7 +79,7 @@ $\mathbf{x}' = A\mathbf{x}$ sisteminde $A = \begin{bmatrix} -1 & 0 \\ 0 & -100 \
 :::
 
 ::: exercise exr:mk-stochastic-proof {level=3 lean=true}
-@thm:stochastic-eigenvalue için devrik üzerinden ikinci bir ispat verin. $P^{\mathsf T}\mathbf{1} = \mathbf{1}$ olduğunu gösterin. Sonra $\mathbf{w} \ne \mathbf{0}$ için $P^{\mathsf T}\mathbf{w} = \lambda\mathbf{w}$ olsun, $|w_i|$ en büyük olacak şekilde $i$ seçin ve $i$ elemanının iki yanının büyüklüklerini karşılaştırın. $P$ ve $P^{\mathsf T}$ neden aynı özdeğerlere sahiptir?
+@thm:stochastic-eigenvalue için devrik üzerinden ikinci bir ispat verin. $P^{\mathsf T}\mathbf{1} = \mathbf{1}$ olduğunu gösterin. Sonra $\mathbf{w} \ne \mathbf{0}$ için $P^{\mathsf T}\mathbf{w} = \lambda\mathbf{w}$ olsun, $|w_i|$ en büyük olacak şekilde $i$ seçin ve eşitliğin iki tarafının $i$. elemanlarının büyüklüklerini karşılaştırın. $P$ ve $P^{\mathsf T}$ neden aynı özdeğerlere sahiptir?
 :::
 
 ::: exercise exr:lap-cycle-fourier {level=3}
@@ -117,7 +117,7 @@ Bağlantılı bir çizgede bir [kapsayan ağaç]{.idx}, $n$ köşenin hepsini ba
 :::
 
 ::: exercise exr:mk-random-surfer {level=4 source=brin1998 compute=true}
-@sec:pagerank kısmındaki rastgele gezgini @fig:pagerank-web içindeki ağda simüle edin. Her adımda $\alpha = 0.85$ olasılıkla bulunduğu sayfanın rastgele bir bağlantısını izleyin, aksi hâlde rastgele bir sayfaya atlayın.
+@sec:pagerank kısmındaki rastgele gezgini @fig:pagerank-web içindeki webde simüle edin. Her adımda $\alpha = 0.85$ olasılıkla bulunduğu sayfanın rastgele bir bağlantısını izleyin, aksi hâlde rastgele bir sayfaya atlayın.
 
 1. $10^6$ adımda her sayfaya yapılan ziyaretleri sayın ve payları @alg:pagerank ile hesaplanan PageRank ile karşılaştırın. Hata adım sayısına nasıl bağlıdır?
 2. $\alpha = 0.99$ ile tekrarlayın ve gördüğünüzü @fig:pagerank-convergence ile açıklayın.

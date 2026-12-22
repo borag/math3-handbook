@@ -21,7 +21,7 @@ $V$ ortogonal olduğu için $AV = U\Sigma$ eşitliği her $i$ için $A\mathbf{v}
 
 $A\mathbf{v}_1, \dots, A\mathbf{v}_n$ vektörleri $C(A)$ uzayını gerer. Bu vektörler $\sigma_1\mathbf{u}_1, \dots, \sigma_r\mathbf{u}_r$ ve sıfırlardır. Yani $\mathbf{u}_1, \dots, \mathbf{u}_r$ vektörleri $C(A)$ uzayını gerer ve ortonormal oldukları için doğrusal bağımsızdır. Bu, 3. maddeyi ve $r = \operatorname{rank} A$ eşitliğini ispatlar. Aynı gerekçe $A^{\mathsf T}$ ile uygulanırsa 1. madde ispatlanır.
 
-$\mathbf{v}_{r+1}, \dots, \mathbf{v}_n$ vektörleri $N(A)$ içindedir ve ortonormaldir, bu yüzden doğrusal bağımsızdır. Sayıları $n - r$'dir ve bu, @thm:rank-nullity uyarınca $\dim N(A)$'ya eşittir. Dolayısıyla bunlar $N(A)$'nın bir tabanıdır, yani 2. madde doğrudur. 4. madde, sıfır uzayının boyutu $m - r$ olan $A^{\mathsf T}$ için 2. maddedir.
+$\mathbf{v}_{r+1}, \dots, \mathbf{v}_n$ vektörleri $N(A)$ içindedir ve ortonormaldir, bu yüzden doğrusal bağımsızdır. Sayıları $n - r$'dir ve bu, @thm:rank-nullity gereğince $\dim N(A)$'ya eşittir. Dolayısıyla bunlar $N(A)$'nın bir tabanıdır, yani 2. madde doğrudur. 4. madde, sıfır uzayının boyutu $m - r$ olan $A^{\mathsf T}$ için 2. maddedir.
 :::
 
 ::: lean thm:svd-rank

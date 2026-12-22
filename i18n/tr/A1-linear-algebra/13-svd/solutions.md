@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:svd-picture
 1. $10 \cdot 257 = 2570$ sayı, $128^2 = 16384$'ün yaklaşık $\%15.7$'si.
 2. Resim tamamen siyah değilse rank 1'dir. O zaman $A_1 = A$ olur ve hata 0'dır.
-3. Bütün elemanlar pozitif ve birbirine yakın büyüklüktedir, bu yüzden $A$, bütün elemanları ortalama gri değere eşit olan rankı bir matrise yakındır. $\mathbf{x} = \mathbf{y} = (1, \dots, 1)/\sqrt{128}$ için $\sigma_1 \ge \mathbf{y}^{\mathsf T}A\mathbf{x}$ olur ve bu, ortalamanın 128 katıdır. $\lVert A \rVert_F$ ise elemanların karesel ortalamasının 128 katıdır. Elemanlar az değiştiğinde ikisi birbirine yakındır.
+3. Bütün elemanlar pozitif ve birbirine yakın büyüklüktedir, bu yüzden $A$, rankı bir olan ve bütün elemanları ortalama gri değere eşit olan matrise yakındır. $\mathbf{x} = \mathbf{y} = (1, \dots, 1)/\sqrt{128}$ için $\sigma_1 \ge \mathbf{y}^{\mathsf T}A\mathbf{x}$ olur ve bu, ortalamanın 128 katıdır. $\lVert A \rVert_F$ ise elemanların karesel ortalamasının 128 katıdır. Elemanlar az değiştiğinde ikisi birbirine yakındır.
 :::
 
 ## Alıştırmalar
@@ -72,7 +72,7 @@ $$ A = \begin{bmatrix} -1 & 0 \\ 0 & 1 \end{bmatrix}\begin{bmatrix} 2 & 0 \\ 0 &
 :::
 
 ::: solution exr:svd-read
-1. Rank 2'dir. @thm:svd-rank uyarınca $\mathbf{v}_1, \mathbf{v}_2$ satır uzayının, $\mathbf{v}_3$ sıfır uzayının, $\mathbf{u}_1, \mathbf{u}_2$ sütun uzayının ve $\mathbf{u}_3, \mathbf{u}_4$ sol sıfır uzayının tabanıdır.
+1. Rank 2'dir. @thm:svd-rank gereğince $\mathbf{v}_1, \mathbf{v}_2$ satır uzayının, $\mathbf{v}_3$ sıfır uzayının, $\mathbf{u}_1, \mathbf{u}_2$ sütun uzayının ve $\mathbf{u}_3, \mathbf{u}_4$ sol sıfır uzayının tabanıdır.
 2. $\lVert A \rVert = 6$ ve $\lVert A \rVert_F = \sqrt{36 + 4} = 2\sqrt{10}$.
 3. $A\mathbf{x} = \mathbf{0}$ tam olarak $\mathbf{x} = c\,\mathbf{v}_3$ için sağlanır. $A\mathbf{v}_1 = 6\mathbf{u}_1$ olduğundan $A\mathbf{x} = \mathbf{u}_1$ denkleminin çözümleri $\mathbf{x} = \mathbf{v}_1/6 + c\,\mathbf{v}_3$'tür. $\mathbf{u}_3$ vektörü sütun uzayına ortogonaldir ve sıfır değildir, bu yüzden $A\mathbf{x} = \mathbf{u}_3$ denkleminin çözümü yoktur.
 :::
@@ -80,7 +80,7 @@ $$ A = \begin{bmatrix} -1 & 0 \\ 0 & 1 \end{bmatrix}\begin{bmatrix} 2 & 0 \\ 0 &
 ::: solution exr:svd-norm-condition
 1. $A^{\mathsf T}A = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}$ matrisinin karakteristik polinomu $\lambda^2 - 3\lambda + 1$, özdeğerleri $(3 \pm \sqrt5)/2$'dir. $\varphi^2 = (6 + 2\sqrt5)/4 = (3 + \sqrt5)/2$ ve $\varphi^{-2} = (3 - \sqrt5)/2$ olduğundan tekil değerler $\varphi \approx 1.618$ ve $1/\varphi \approx 0.618$'dir.
 2. $\lVert A \rVert = \varphi$, $\kappa(A) = \varphi^2 \approx 2.618$ ve $\lVert A \rVert_F = \sqrt{1 + 1 + 1} = \sqrt3$. Kontrol: $\varphi^2 + \varphi^{-2} = 3$.
-3. Bir özdeğer, $A$'nın yalnızca özvektörleri üzerindeki etkisini söyler. Kayma, $\mathbf{e}_1$ doğrusunu korur, bu yüzden özdeğer 1'dir. Ama $\mathbf{v}_1$ gibi başka yönleri $\varphi$ kata kadar uzatır. Tekil değerlerin çarpımı, özdeğerlerde olduğu gibi $\det A = 1$'dir.
+3. Bir özdeğer, $A$'nın yalnızca özvektörleri üzerindeki etkisini söyler. Kayma, $\mathbf{e}_1$ doğrusunu korur, bu yüzden özdeğer 1'dir. Ama $\mathbf{v}_1$ gibi başka yönleri uzatır; en büyük uzatma çarpanı $\varphi$'dir. Tekil değerlerin çarpımı, özdeğerlerde olduğu gibi $\det A = 1$'dir.
 :::
 
 ::: solution exr:svd-pinv-small
@@ -98,7 +98,7 @@ $$ A = \begin{bmatrix} -1 & 0 \\ 0 & 1 \end{bmatrix}\begin{bmatrix} 2 & 0 \\ 0 &
 
 ::: solution exr:svd-orthogonal
 1. $Q^{\mathsf T}Q = I$ matrisinin bütün özdeğerleri 1'dir, bu yüzden bütün tekil değerler 1'dir. Bir tekil değer ayrışımı $Q = Q\,I\,I^{\mathsf T}$'dir.
-2. Bütün tekil değerler 1 ise $\Sigma = I$ ve $A = UV^{\mathsf T}$ ortogonal matrislerin çarpımıdır. @prop:orth-matrix-group uyarınca bu çarpım ortogonaldir.
+2. Bütün tekil değerler 1 ise $\Sigma = I$ ve $A = UV^{\mathsf T}$ ortogonal matrislerin çarpımıdır. @prop:orth-matrix-group gereğince bu çarpım ortogonaldir.
 3. $(cQ)^{\mathsf T}(cQ) = c^2I$, bu yüzden bütün tekil değerler $|c|$'dir.
 :::
 
@@ -116,8 +116,8 @@ $\mathbf{u}_3$ sütunu sol sıfır uzayını gerer. Kontrol: $A^{\mathsf T}\math
 
 ::: solution exr:svd-condition-sensitivity
 1. Çözümler $(1, 1)$ ve $(0, 2)$'dir. Sağ taraf $0.001$ kadar değişti; bağıl değişim $0.001/\lVert (2, 2.001) \rVert \approx 3.5 \times 10^{-4}$. Çözüm $\lVert (-1, 1) \rVert = \sqrt2$ kadar değişti; bağıl değişim $\sqrt2/\sqrt2 = 1$. Oran yaklaşık 2800'dür.
-2. $\sigma_1 \approx 2.0005$ ve $\sigma_2 \approx 4.999 \times 10^{-4}$, bu yüzden $\kappa(A) \approx 4002$. Gözlenen 2800 çarpanı sınırdan en fazla $\sqrt2$ kat farklıdır: $\mathbf{b}$ neredeyse $\mathbf{u}_1 \approx (1, 1)/\sqrt2$ boyunca uzanır ve $\delta\mathbf{b} = (0, 0.001)$, $\mathbf{u}_2 \approx (1, -1)/\sqrt2$ ile $45°$ açı yapar.
-3. Birim çemberin görüntüsü $(1, 1)$ boyunca uzanan, yarı genişliği $5 \times 10^{-4}$ olan ince bir elipstir. $\mathbf{b}$'nin elipsi enine kesen küçük bir hareketi, $\mathbf{x}$'in $\mathbf{v}_2$ boyunca yaklaşık 2000 kat daha büyük bir hareketini gerektirir.
+2. $\sigma_1 \approx 2.0005$ ve $\sigma_2 \approx 4.999 \times 10^{-4}$, bu yüzden $\kappa(A) \approx 4002$. Sınır, gözlenen 2800 çarpanının yaklaşık $\sqrt2$ katıdır: $\mathbf{b}$ neredeyse $\mathbf{u}_1 \approx (1, 1)/\sqrt2$ boyunca uzanır ve $\delta\mathbf{b} = (0, 0.001)$, $\mathbf{u}_2 \approx (1, -1)/\sqrt2$ ile $45°$ açı yapar.
+3. Birim çemberin görüntüsü $(1, 1)$ boyunca uzanan, yarı genişliği $5 \times 10^{-4}$ olan ince bir elipstir. $\mathbf{b}$'nin elipsi enine kesen küçük bir hareketi, $\mathbf{x}$'in $\mathbf{v}_2$ boyunca yaklaşık 2000 katı büyüklükte bir hareketini gerektirir.
 :::
 
 ::: solution exr:svd-jacobi-step
@@ -130,11 +130,11 @@ Sütunlar $\mathbf{w}_1 = (3, 4)$ ve $\mathbf{w}_2 = (0, 5)$'tir, bu yüzden $\a
 :::
 
 ::: solution exr:svd-transpose
-$A = U\Sigma V^{\mathsf T}$ eşitliğinden $A^{\mathsf T} = V\Sigma^{\mathsf T}U^{\mathsf T}$ elde ederiz. Burada $V$ ve $U$ ortogonaldir ve $\Sigma^{\mathsf T}$, köşegeninde aynı pozitif $\sigma_1, \dots, \sigma_r$ sayıları olan $n \times m$ boyutlu bir matristir. Bu, $A^{\mathsf T}$'nin bir tekil değer ayrışımıdır: $V$'nin sütunları sol, $U$'nun sütunları sağ tekil vektörlerdir. O zaman @thm:norm-sigma uyarınca $\lVert A^{\mathsf T} \rVert = \sigma_1 = \lVert A \rVert$. Kare ve tersinir $A$ için $n$ tekil değerin hepsi aynıdır, bu yüzden $\kappa(A^{\mathsf T}) = \sigma_1/\sigma_n = \kappa(A)$.
+$A = U\Sigma V^{\mathsf T}$ eşitliğinden $A^{\mathsf T} = V\Sigma^{\mathsf T}U^{\mathsf T}$ elde ederiz. Burada $V$ ve $U$ ortogonaldir ve $\Sigma^{\mathsf T}$, köşegeninde aynı pozitif $\sigma_1, \dots, \sigma_r$ sayıları olan $n \times m$ boyutlu bir matristir. Bu, $A^{\mathsf T}$'nin bir tekil değer ayrışımıdır: $V$'nin sütunları sol, $U$'nun sütunları sağ tekil vektörlerdir. O zaman @thm:norm-sigma gereğince $\lVert A^{\mathsf T} \rVert = \sigma_1 = \lVert A \rVert$. Kare ve tersinir $A$ için iki matrisin $n$ tekil değeri aynıdır, bu yüzden $\kappa(A^{\mathsf T}) = \sigma_1/\sigma_n = \kappa(A)$.
 :::
 
 ::: solution exr:svd-norm-sigma
-$\lVert A \rVert_F^2 = \operatorname{tr}(A^{\mathsf T}A)$ ve @thm:trace-det-eigenvalues uyarınca iz, $A^{\mathsf T}A$ matrisinin özdeğerlerinin toplamıdır. Bunlar $\sigma_1^2, \dots, \sigma_p^2$ ve sıfırlardır. Başka bir yol: ortogonal $Q$ için $\lVert QB \rVert_F = \lVert B \rVert_F$, çünkü $Q$, $B$'nin her sütununun uzunluğunu korur. Devrik alınca aynısı $BR$ için de geçerlidir. Böylece $\lVert A \rVert_F = \lVert U\Sigma V^{\mathsf T} \rVert_F = \lVert \Sigma \rVert_F$ ve bu, $\sqrt{\sigma_1^2 + \dots + \sigma_p^2}$'dir.
+$\lVert A \rVert_F^2 = \operatorname{tr}(A^{\mathsf T}A)$ ve @thm:trace-det-eigenvalues gereğince iz, $A^{\mathsf T}A$ matrisinin özdeğerlerinin toplamıdır. Bunlar $\sigma_1^2, \dots, \sigma_p^2$ ve sıfırlardır. Başka bir yol: ortogonal $Q$ için $\lVert QB \rVert_F = \lVert B \rVert_F$, çünkü $Q$, $B$'nin her sütununun uzunluğunu korur. Devrik alınca aynısı $BR$ için de geçerlidir. Böylece $\lVert A \rVert_F = \lVert U\Sigma V^{\mathsf T} \rVert_F = \lVert \Sigma \rVert_F$ ve bu, $\sqrt{\sigma_1^2 + \dots + \sigma_p^2}$'dir.
 :::
 
 ::: solution exr:svd-polar
@@ -142,7 +142,7 @@ $\lVert A \rVert_F^2 = \operatorname{tr}(A^{\mathsf T}A)$ ve @thm:trace-det-eige
 2. @ex:svd-square içindeki $V = \frac{1}{\sqrt2}\begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$ ve $U = \frac{1}{\sqrt{10}}\begin{bmatrix} 1 & -3 \\ 3 & 1 \end{bmatrix}$ ile,
 $$ S = 3\sqrt5\,\mathbf{v}_1\mathbf{v}_1^{\mathsf T} + \sqrt5\,\mathbf{v}_2\mathbf{v}_2^{\mathsf T} = \sqrt5\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix} , \qquad Q = UV^{\mathsf T} = \frac{1}{\sqrt5}\begin{bmatrix} 2 & -1 \\ 1 & 2 \end{bmatrix} . $$
 Kontrol: $QS = \begin{bmatrix} 2 & -1 \\ 1 & 2 \end{bmatrix}\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix} = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$. $Q$, tanjantı $\tfrac12$ olan açıyla dönmedir.
-3. $S^2 = V\Sigma^2V^{\mathsf T} = V\Sigma^{\mathsf T}U^{\mathsf T}U\Sigma V^{\mathsf T} = A^{\mathsf T}A$. $A = QS$ ise ($Q$ ortogonal, $S$ pozitif yarı tanımlı) $A^{\mathsf T}A = SQ^{\mathsf T}QS = S^2$, bu yüzden $S$, $A^{\mathsf T}A$ matrisinin pozitif yarı tanımlı kareköküdür ve bu karekök @exr:sym-square-root uyarınca tektir. $A$ tersinir olduğunda $S$ de tersinirdir ve $Q = AS^{-1}$ de tektir.
+3. $S^2 = V\Sigma^2V^{\mathsf T} = V\Sigma^{\mathsf T}U^{\mathsf T}U\Sigma V^{\mathsf T} = A^{\mathsf T}A$. $A = QS$ ise ($Q$ ortogonal, $S$ pozitif yarı tanımlı) $A^{\mathsf T}A = SQ^{\mathsf T}QS = S^2$, bu yüzden $S$, $A^{\mathsf T}A$ matrisinin pozitif yarı tanımlı kareköküdür ve bu karekök @exr:sym-square-root gereğince tektir. $A$ tersinir olduğunda $S$ de tersinirdir ve $Q = AS^{-1}$ de tektir.
 :::
 
 ::: solution exr:svd-penrose
@@ -155,21 +155,21 @@ Böylece $X = Y$.
 :::
 
 ::: solution exr:svd-eigen-bound
-1. Gerçek bir birim vektör $\mathbf{x}$ için $A\mathbf{x} = \lambda\mathbf{x}$ olsun. O zaman $\lambda^2 = \lVert A\mathbf{x} \rVert^2 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x}$ olur ve bu değer @thm:rayleigh uyarınca $A^{\mathsf T}A$ matrisinin en küçük ve en büyük özdeğeri arasındadır, yani $\sigma_n^2$ ile $\sigma_1^2$ arasındadır.
-2. @thm:trace-det-eigenvalues uyarınca $\det A$ özdeğerlerin çarpımıdır; @eq:svd-det uyarınca da $|\det A| = \sigma_1\cdots\sigma_n$.
+1. Gerçek bir birim vektör $\mathbf{x}$ için $A\mathbf{x} = \lambda\mathbf{x}$ olsun. O zaman $\lambda^2 = \lVert A\mathbf{x} \rVert^2 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x}$ olur ve bu değer @thm:rayleigh gereğince $A^{\mathsf T}A$ matrisinin en küçük ve en büyük özdeğeri arasındadır, yani $\sigma_n^2$ ile $\sigma_1^2$ arasındadır.
+2. @thm:trace-det-eigenvalues gereğince $\det A$ özdeğerlerin çarpımıdır; @eq:svd-det gereğince da $|\det A| = \sigma_1\cdots\sigma_n$.
 3. İki özdeğer de 1'dir, oysa $\sigma_1 \approx 10.099$ ve $\sigma_2 \approx 0.099$'dur; çarpımları 1'dir. Kuvvetler $A^k = \begin{bmatrix} 1 & 10k \\ 0 & 1 \end{bmatrix}$'dir, bu yüzden $\lVert A^k \rVert$, $10k$ gibi büyür ve bu, $\sigma_1^k$ sınırından çok daha yavaştır. Büyük $k$ için $A^k$'nin büyümesini özdeğerler belirler. Tek adımdaki en büyük uzatmayı ise tekil değerler belirler.
 :::
 
 ::: solution exr:svd-randomized
 1. Test, $q = 0, 1, 2$ için en kötü bağıl hataları $1.2 \times 10^{-1}$, $2.2 \times 10^{-2}$ ve $3.6 \times 10^{-3}$ olarak yazdırır.
-2. $(AA^{\mathsf T})^qA = U\Sigma^{2q+1}V^{\mathsf T}$ ve tekil değerleri $\sigma_i^{2q+1}$, tekil vektörleri aynıdır. $Y$ örneği, $\sigma_i^{2q+1}\mathbf{u}_i$ vektörlerinin rastgele bir doğrusal bileşimidir. $i > k + p$ için $\mathbf{u}_i$ boyunca olan kısımlar $(\sigma_i/\sigma_k)^{2q+1}$ çarpanı kadar küçülür, bu yüzden $Y$, $\mathbf{u}_1, \dots, \mathbf{u}_k$ vektörlerinin gerdiği uzaya daha yakın olur. Resmin tekil değerleri $\sigma_{20}$'den sonra yavaş düşer, bu yüzden $\sigma_{31}/\sigma_{20}$ oranı küçük değildir ve kuvvetler işe yarar.
+2. $(AA^{\mathsf T})^qA = U\Sigma^{2q+1}V^{\mathsf T}$ ve tekil değerleri $\sigma_i^{2q+1}$, tekil vektörleri aynıdır. $Y$ örneği, $\sigma_i^{2q+1}\mathbf{u}_i$ vektörlerinin rastgele bir doğrusal bileşimidir. $i > k + p$ için $\mathbf{u}_i$ boyunca olan kısımlar $(\sigma_i/\sigma_k)^{2q+1}$ çarpanıyla küçülür, bu yüzden $Y$, $\mathbf{u}_1, \dots, \mathbf{u}_k$ vektörlerinin gerdiği uzaya daha yakın olur. Resmin tekil değerleri $\sigma_{20}$'den sonra yavaş düşer, bu yüzden $\sigma_{31}/\sigma_{20}$ oranı küçük değildir ve kuvvetler işe yarar.
 3. $l = k + p$ ile $A\Omega$ ve $Q^{\mathsf T}A$ çarpımlarının her biri $mnl$ işlem tutar, her kuvvet adımı $2mnl$, ortonormalleştirmelerin her biri yaklaşık $2ml^2$ tutar. $l \times n$ matrisin tekil değer ayrışımı küçük $l$ için ucuzdur. $m = n = 128$, $l = 30$ ve $q = 2$ için bu yaklaşık $3 \times 10^6$ çarpmadır. @alg:svd-jacobi algoritmasının bir taraması, her biri yaklaşık $7m + 4n$ çarpma tutan $n(n - 1)/2$ dönmedir; bu yaklaşık $10^7$ eder ve resim 13 tarama ister.
 :::
 
 ::: solution exr:svd-interlacing
 $B^{\mathsf T}B$ matrisi, $A^{\mathsf T}A$ matrisinin son satırı ve sütunu silinmiş hâlidir. $A^{\mathsf T}A$ ve $B^{\mathsf T}B$ matrislerinin özdeğerlerine $\lambda_k$ ve $\mu_k$ deyin ve $\mathbb{R}^{n-1}$ uzayını, son elemanı 0 olan vektörlerden oluşan $\mathbb{R}^n$ içindeki $H$ alt uzayıyla özdeşleştirin. $H$ içindeki $\mathbf{x}$ için iki Rayleigh bölümü aynıdır, çünkü $B\mathbf{x}' = A\mathbf{x}$.
 
-@exr:sym-courant-fischer uyarınca $\mu_k$, $H$ içindeki $k$ boyutlu $W$ alt uzayları üzerinden, bölümün $W$ üzerindeki minimumunun maksimumudur. Bu $W$ alt uzayları, $\mathbb{R}^n$ içindeki $k$ boyutlu alt uzaylar arasındadır, bu yüzden $\mu_k \le \lambda_k$. Sonra $V$, $\mathbb{R}^n$ içinde $k + 1$ boyutlu herhangi bir alt uzay olsun. O zaman $V \cap H$ en az $k$ boyutludur, bu yüzden $k$ boyutlu bir $W$ alt uzayı içerir. Bölümün $V$ üzerindeki minimumu, $W$ üzerindeki minimumundan büyük olamaz ve bu da en fazla $\mu_k$'dir. $V$ üzerinden maksimum alınca $\lambda_{k+1} \le \mu_k$ bulunur. Karekök sıralamayı korur, bu yüzden $\sigma_k(A) \ge \sigma_k(B) \ge \sigma_{k+1}(A)$.
+@exr:sym-courant-fischer gereğince $\mu_k$, $H$ içindeki $k$ boyutlu $W$ alt uzayları üzerinden, Rayleigh bölümünün $W$ üzerindeki minimumunun maksimumudur. Bu $W$ alt uzayları, $\mathbb{R}^n$ içindeki $k$ boyutlu alt uzaylar arasındadır, bu yüzden $\mu_k \le \lambda_k$. Sonra $V$, $\mathbb{R}^n$ içinde $k + 1$ boyutlu herhangi bir alt uzay olsun. O zaman $V \cap H$ en az $k$ boyutludur, bu yüzden $k$ boyutlu bir $W$ alt uzayı içerir. Rayleigh bölümünün $V$ üzerindeki minimumu, $W$ üzerindeki minimumundan büyük olamaz ve bu da en fazla $\mu_k$'dir. $V$ üzerinden maksimum alınca $\lambda_{k+1} \le \mu_k$ bulunur. Karekök sıralamayı korur, bu yüzden $\sigma_k(A) \ge \sigma_k(B) \ge \sigma_{k+1}(A)$.
 
 Örnekte $\sigma(A) = \sqrt7, 1, 1$ ve $\sigma(B) = \sqrt5, 1$ ve $\sqrt7 \ge \sqrt5 \ge 1 \ge 1 \ge 1$.
 :::

@@ -62,7 +62,7 @@ $A$'nın sütunları $(1, 2, 2)$ ve $(3, 0, 3)$ olsun ve $\mathbf{b} = (1, 1, 1)
 Bir nicelik $y = C e^{kt}$ gibi büyüyor. Veriler $(0, 2)$, $(1, 3)$ ve $(2, 7)$.
 
 1. Logaritma alarak $\ln y = \ln C + k\,t$ doğrusal modelini elde edin ve onu bir regresyon doğrusuyla uydurun. $C$ ve $k$ değerlerini üç anlamlı basamakla verin.
-2. 1\. kısmın uydurması $y$'nin değil, $\ln y$'nin hatalarını küçültür. Bu uydurmanın $y$'nin küçük değerlerine, $y$'nin kendisini uydurmanın vereceğinden neden daha fazla ağırlık verdiğini açıklayın.
+2. 1\. maddenin uydurması $y$'nin değil, $\ln y$'nin hatalarını küçültür. Bu uydurmanın $y$'nin küçük değerlerine, $y$'nin kendisini uydurmanın vereceğinden neden daha fazla ağırlık verdiğini açıklayın.
 :::
 
 ::: exercise exr:lsq-fourier-small {level=2}
@@ -125,7 +125,7 @@ $\hat{\mathbf{x}}$, $A\mathbf{x} = \mathbf{b}$ denkleminin bir en küçük karel
 $t_i = 0, 1, \dots, 9$ noktalarını ve $y_i = 1 + 2t_i$ değerlerini alın, her $y_i$'ye küçük bir hata ekleyin. Sonra $y_9$'a $20$ ekleyin; bu, bir hatalı okumadır.
 
 1. Regresyon doğrusunu hatalı okumayla ve hatalı okuma olmadan uydurun ve doğrunun ne kadar kaydığına bakın.
-2. $\sum |r_i|$ toplamını en küçük yapan en küçük mutlak sapmalar yöntemiyle bir doğru uydurun. En iyi doğrulardan birinin veri noktalarından ikisinden geçtiği gerçeğini kullanın: bütün ikilileri deneyin. 1. kısımla karşılaştırın.
+2. $\sum |r_i|$ toplamını en küçük yapan en küçük mutlak sapmalar yöntemiyle bir doğru uydurun. En iyi doğrulardan birinin veri noktalarından ikisinden geçtiği gerçeğini kullanın: bütün ikilileri deneyin. 1. maddeyle karşılaştırın.
 3. Farkı @ex:lsq-other-measures ile açıklayın: bir nokta her uydurmayı ne kadar kaydırabilir? [@huber1981] buna aykırı değerlere duyarlılık der ve ikisinin arasında kalan kestirimler kurar.
 :::
 

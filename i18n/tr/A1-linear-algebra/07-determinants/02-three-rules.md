@@ -21,7 +21,7 @@ $n \times n$ matrisler için bir determinant fonksiyonu, her $n \times n$ boyutl
 2. $A$'nın iki satırı eşitse $D(A) = 0$ olur;
 3. $D(I) = 1$.
 
-@thm:det-unique uyarınca her $n$ için tek bir determinant fonksiyonu vardır. Bu fonksiyonun $A$'daki değerine $A$'nın **determinant**ı denir ve $\det A$ ya da $|A|$ diye yazılır.
+@thm:det-unique gereğince her $n$ için tek bir determinant fonksiyonu vardır. Bu fonksiyonun $A$'daki değerine $A$'nın **determinant**ı denir ve $\det A$ ya da $|A|$ diye yazılır.
 :::
 
 Çubuklu gösterimde satırlar iki dikey çizgi arasına yazılır: $\begin{vmatrix} a & b \\ c & d \end{vmatrix} = \det \begin{bmatrix} a & b \\ c & d \end{bmatrix}$. $n = 1$ için tek determinant fonksiyonu $D([a]) = a$'dır, çünkü 1. ve 3. kurallara göre $D([a]) = a\,D([1]) = a$ olur.
@@ -54,7 +54,7 @@ $$ 0 = D(\mathbf{r}_i + \mathbf{r}_j, \mathbf{r}_i + \mathbf{r}_j) = D(\mathbf{r
 İlk ve son terim 2. kurala göre 0'dır. Böylece $D(\mathbf{r}_j, \mathbf{r}_i) = -D(\mathbf{r}_i, \mathbf{r}_j)$ olur.
 :::
 
-Bölüm 2'deki üçüncü satır işlemi, yani $c \neq 0$ için $R_i \to cR_i$, $D$'yi $c$ ile çarpar. Bu, 1. kuraldır. Böylece her satır işlemi $D$'nin değerini, $D$'ye bağlı olmayan bir sayıyla çarpar: $-1$ ile, $c$ ile ya da $1$ ile. 3. kısım, @fig:shear-preserves-area içindeki kaymanın şimdi her boyuttaki hâlidir.
+Bölüm 2'deki üçüncü satır işlemi, yani $c \neq 0$ için $R_i \to cR_i$, $D$'yi $c$ ile çarpar. Bu, 1. kuraldır. Böylece her satır işlemi $D$'nin değerini, $D$'ye bağlı olmayan bir sayıyla çarpar: $-1$ ile, $c$ ile ya da $1$ ile. 3. madde, @fig:shear-preserves-area içindeki kaymanın şimdi her boyuttaki hâlidir.
 
 ## Tek bir determinant
 
@@ -63,7 +63,7 @@ Her $n \ge 1$ için $n \times n$ matrisler üzerinde tek bir determinant fonksiy
 :::
 
 ::: proof
-Önce en çok bir tane vardır. $D$ ve $D'$ iki determinant fonksiyonu, $A$ da bir $n \times n$ matris olsun. Gauss-Jordan indirgemesi (@alg:gauss-jordan), $A$'yı satır işlemleriyle indirgenmiş basamak biçimi olan $R$'ye götürür. @prop:axiom-consequences ve 1. kurala göre her işlem $D$ ve $D'$ fonksiyonlarını aynı sıfırdan farklı sayıyla çarpar. Bu yüzden tek bir $m \neq 0$ sayısı için $D(R) = m\,D(A)$ ve $D'(R) = m\,D'(A)$ olur. $R = I$ ise 3. kurala göre $D(R) = D'(R) = 1$ olur. $R \neq I$ ise $R$'nin pivot sayısı $n$'den azdır, bu yüzden son satırı sıfırdır ve @prop:axiom-consequences içindeki 1. kısma göre $D(R) = D'(R) = 0$ olur. Her iki durumda da $D(R) = D'(R)$ olur ve böylece $D(A) = D'(A)$ bulunur.
+Önce en çok bir tane vardır. $D$ ve $D'$ iki determinant fonksiyonu, $A$ da bir $n \times n$ matris olsun. Gauss-Jordan indirgemesi (@alg:gauss-jordan), $A$'yı satır işlemleriyle indirgenmiş basamak biçimi olan $R$'ye götürür. @prop:axiom-consequences ve 1. kurala göre her işlem $D$ ve $D'$ fonksiyonlarını aynı sıfırdan farklı sayıyla çarpar. Bu yüzden aynı $m \neq 0$ sayısı için $D(R) = m\,D(A)$ ve $D'(R) = m\,D'(A)$ olur. $R = I$ ise 3. kurala göre $D(R) = D'(R) = 1$ olur. $R \neq I$ ise $R$'nin pivot sayısı $n$'den azdır, bu yüzden son satırı sıfırdır ve @prop:axiom-consequences içindeki 1. maddeye göre $D(R) = D'(R) = 0$ olur. Her iki durumda da $D(R) = D'(R)$ olur ve böylece $D(A) = D'(A)$ bulunur.
 
 İkinci olarak, bir tane vardır. @sec:permutations kısmındaki @thm:det-formula bir fonksiyon yazar ve üç kuralı onun için kontrol eder.
 :::
@@ -74,7 +74,7 @@ Her $n \ge 1$ için $n \times n$ matrisler üzerinde tek bir determinant fonksiy
 Teklik ispatı aynı zamanda bir yöntemdir. $\det A$ değerini, $A$'yı indirgeyen satır işlemlerinden hesaplar ve @sec:by-elimination bunu hızlı hâle getirir. Varlık daha çok çaba ister, çünkü yöntem, $A$'nın iki farklı indirgemesinin aynı sayıyı verdiğini göstermez. Hiçbir seçime bağlı olmayan bir formül bunu çözer.
 
 ::: remark rem:exchange-rule (2. kuralın başka bir biçimi)
-Pek çok kitap, 2. kural yerine @prop:axiom-consequences içindeki 2. kısmı kural olarak alır: iki satırın yer değiştirmesi işareti değiştirir. Gerçek ve karmaşık sayılar için bu iki biçim aynı şeyi söyler. $A$'nın iki satırı eşitse, bu satırların yer değiştirmesi $A$'yı olduğu gibi bırakır ve $D(A)$'nın işaretini değiştirir. Böylece $D(A) = -D(A)$ ve $D(A) = 0$ olur. Son adım 2'ye böler. @sec:general-solution kısmındaki, $1 + 1 = 0$ olan ve iki elemanı 0 ile 1 olan cisimde yer değiştirme biçimi eşit satırlar hakkında hiçbir şey söylemez ve doğru olan 2. kuraldır. @exr:lights-out bu cisimde hesap yapar.
+Pek çok kitap, 2. kural yerine @prop:axiom-consequences içindeki 2. maddeyi kural olarak alır: iki satırın yer değiştirmesi işareti değiştirir. Gerçek ve karmaşık sayılar için bu iki biçim aynı şeyi söyler. $A$'nın iki satırı eşitse, bu satırların yer değiştirmesi $A$'yı olduğu gibi bırakır ve $D(A)$'nın işaretini değiştirir. Böylece $D(A) = -D(A)$ ve $D(A) = 0$ olur. Son adım 2'ye böler. @sec:general-solution kısmındaki, $1 + 1 = 0$ olan ve iki elemanı 0 ile 1 olan cisimde yer değiştirme biçimi eşit satırlar hakkında hiçbir şey söylemez ve doğru olan 2. kuraldır. @exr:lights-out bu cisimde hesap yapar.
 :::
 
 ::: pitfall pit:det-sum

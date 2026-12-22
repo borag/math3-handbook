@@ -17,7 +17,7 @@ $k = 0$ olan boş listenin germesi $\{\mathbf{0}\}$ kümesidir.
 Boş liste için bu kabul, geri kalanla uyumludur: hiç terimi olmayan bir toplam $\mathbf{0}$ olur. $\operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k) = S$ ise vektörlerin $S$'yi gerdiğini ya da $S$'nin onlar tarafından gerildiğini söyleriz.
 
 ::: theorem thm:span-smallest (Germe en küçük alt uzaydır)
-$\mathbf{w}_1, \dots, \mathbf{w}_k$, bir $V$ vektör uzayının vektörleri olsun. O zaman $\operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k)$, her $\mathbf{w}_i$ vektörünü içeren, $V$'nin bir alt uzayıdır. Her $\mathbf{w}_i$ vektörünü içeren $V$'nin her alt uzayı, germenin tamamını içerir.
+$\mathbf{w}_1, \dots, \mathbf{w}_k$, bir $V$ vektör uzayının vektörleri olsun. O zaman $\operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k)$, her $\mathbf{w}_i$ vektörünü içeren, $V$'nin bir alt uzayıdır. $V$'nin, her $\mathbf{w}_i$ vektörünü içeren her alt uzayı germenin tamamını içerir.
 :::
 
 ::: proof
@@ -36,7 +36,7 @@ Sağdaki germe soldaki germenin içinde kalır, çünkü $\mathbf{w}$ vektörün
 $\mathbb{R}^3$ içinde $\mathbf{v}_1$ ve $\mathbf{v}_2$ vektörlerinin germesi, ikisini de içeren ve orijinden geçen düzlemdir. $\mathbf{w} = \mathbf{v}_1 + \mathbf{v}_2$ toplamı bu düzlemin içindedir, bu yüzden $\mathbf{w}$ vektörünü listeye eklemek germeyi büyütmez.
 :::
 
-Bölüm 5, bir listeden fazla vektörleri sistemli bir biçimde çıkarır ve bunu yapabilmesinin nedeni @eq:span-extra eşitliğidir.
+Bölüm 5, bir listedeki fazla vektörleri sistemli bir biçimde çıkarır ve bunu yapabilmesinin nedeni @eq:span-extra eşitliğidir.
 
 ## Polinomların germesi
 

@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:pca-covariance
 1. $X_c^{\mathsf T}X_c = \begin{bmatrix} 8 & 10 \\ 10 & 14 \end{bmatrix}$, dolayısıyla $S = \begin{bmatrix} 4 & 5 \\ 5 & 7 \end{bmatrix}$. Korelasyon $5/(2\sqrt7) \approx 0.945$'tir.
-2. Hayır. @thm:covariance-psd gereği $N \ge d + 1 = 4$ olmalıdır.
+2. Hayır. @thm:covariance-psd gereğince $N \ge d + 1 = 4$ olmalıdır.
 3. Korelasyon $-1$ ile $1$ arasındadır, bu yüzden $|s_{12}| \le s_1s_2 = 2 \cdot 3 = 6$. Kovaryans $-6$ ile $6$ arasındadır ve iki uç da bir doğru üzerindeki noktalar için gerçekleşir.
 :::
 
@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:pca-centring
 1. $\mathbf{m} = (5, 13)$ ve $X_c$ matrisinin satırları $(-3, -3)$, $(-1, 1)$, $(1, -1)$, $(3, 3)$'tür. İki sütunun toplamı da 0'dır.
-2. Merkezleme matrisinin köşegeninde $\frac34$, diğer yerlerde $-\frac14$ vardır. $X$ ile çarpımın 1. satırı $\frac34(2, 10) - \frac14(4 + 6 + 8, 14 + 12 + 16) = (1.5 - 4.5, 7.5 - 10.5) = (-3, -3)$'tür, diğer satırlar da aynı biçimde bulunur. $X_c$'ye uygulandığında sütun ortalamalarını alır ve bunlar 0'dır, bu yüzden hiçbir şeyi değiştirmez.
+2. Merkezleme matrisinin köşegeninde $\frac34$, diğer yerlerde $-\frac14$ vardır. $X$ ile çarpımın 1. satırı $\frac34(2, 10) - \frac14(4 + 6 + 8, 14 + 12 + 16) = (1.5 - 4.5, 7.5 - 10.5) = (-3, -3)$'tür, diğer satırlar da aynı biçimde bulunur. $X_c$'ye uygulandığında sütun ortalamalarını çıkarır ve bunlar 0'dır, bu yüzden hiçbir şeyi değiştirmez.
 3. $X_c$ matrisinin iki sütununun da uzunluğunun karesi 20'dir, bu yüzden iki varyans da $20/3$'tür. Kovaryans $(9 - 1 - 1 + 9)/3 = 16/3$'tür ve $S = \frac13\begin{bmatrix} 20 & 16 \\ 16 & 20 \end{bmatrix}$.
 :::
 
@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: solution exr:pca-correlation
 1. $r_{12} = 4/\sqrt{5 \cdot 5} = 0.8$, bu yüzden matris $\begin{bmatrix} 1 & 0.8 \\ 0.8 & 1 \end{bmatrix}$'dir.
 2. Birinci küme için merkezlenmiş sütunlar $(-1, 0, 1)$ ve $(-2, 0, 2)$'dir ve $r = 4/\sqrt{2 \cdot 8} = 1$. İkincisi için $(-1, 0, 1)$ ve $(1, 0, -1)$'dir ve $r = -1$. İki küme de bir doğru üzerindedir.
-3. $s_{12}$ kovaryansı ve $s_1$ standart sapması 10 kat büyür ve çarpanlar $s_{12}/(s_1s_2)$ içinde sadeleşir.
+3. $s_{12}$ kovaryansı ve $s_1$ standart sapması 10 katına çıkar ve çarpanlar $s_{12}/(s_1s_2)$ içinde sadeleşir.
 :::
 
 ::: solution exr:pca-units
@@ -91,7 +91,7 @@ reviewed_by: ""
 ::: solution exr:pca-standardized
 1. $r = 6/(10 \cdot 1) = 0.6$ ve standartlaştırılmış verinin kovaryans matrisi $\begin{bmatrix} 1 & 0.6 \\ 0.6 & 1 \end{bmatrix}$'dir.
 2. Ham veri: özdeğerler $(101 \pm \sqrt{9945})/2$, yaklaşık $100.36$ ve $0.64$'tür. Birinci doğrultu yaklaşık $(0.998, 0.060)$'tır, neredeyse yalnızca birinci özelliktir ve payı $\%99.4$'tür. Standartlaştırılmış veri: özdeğerler $1.6$ ve $0.4$'tür, birinci doğrultu $(1, 1)/\sqrt2$'dir ve payı $\%80$'dir.
-3. Bir kütle ile bir uzunluk için birimler karşılaştırılamaz ve ham sonuç yalnızca gramların küçük birimler olduğunu söyler. Standartlaştırılmış sonucu bildirin. Santimetre cinsinden iki uzunluk için ham sonuç anlamlıdır: birinci özellik 10 kat daha fazla değişir ve PCA da bunu söyler.
+3. Bir kütle ile bir uzunluk için birimler karşılaştırılamaz ve ham sonuç yalnızca gramların küçük birimler olduğunu söyler. Standartlaştırılmış sonucu bildirin. Santimetre cinsinden iki uzunluk için ham sonuç anlamlıdır: birinci özelliğin standart sapması ikincininkinin 10 katıdır ve PCA da bunu söyler.
 :::
 
 ::: solution exr:pca-scores-svd
@@ -106,7 +106,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pca-best-line-small
-1. $\mathbf{m} = (1.5, 1.5)$ ve $X_c$ matrisinin satırları $(-1.5, -1.5)$, $(-0.5, 0.5)$, $(0.5, -0.5)$, $(1.5, 1.5)$'tir. Böylece $X_c^{\mathsf T}X_c = \begin{bmatrix} 5 & 4 \\ 4 & 5 \end{bmatrix}$, özdeğerleri 9 ve 1, $\mathbf{w}_1 = (1, 1)/\sqrt2$'dir. Varyanslar 3 ve $\frac13$'tür. En iyi doğru $y = x$'tir ve @eq:pca-best-sum gereği uzaklıkların kareleri toplamı $(N - 1)\lambda_2 = 3 \cdot \frac13 = 1$'dir.
+1. $\mathbf{m} = (1.5, 1.5)$ ve $X_c$ matrisinin satırları $(-1.5, -1.5)$, $(-0.5, 0.5)$, $(0.5, -0.5)$, $(1.5, 1.5)$'tir. Böylece $X_c^{\mathsf T}X_c = \begin{bmatrix} 5 & 4 \\ 4 & 5 \end{bmatrix}$, özdeğerleri 9 ve 1, $\mathbf{w}_1 = (1, 1)/\sqrt2$'dir. Varyanslar 3 ve $\frac13$'tür. En iyi doğru $y = x$'tir ve @eq:pca-best-sum gereğince uzaklıkların kareleri toplamı $(N - 1)\lambda_2 = 3 \cdot \frac13 = 1$'dir.
 2. Eğim $4/5 = 0.8$'dir, bu yüzden regresyon doğrusu $y = 1.5 + 0.8(x - 1.5) = 0.3 + 0.8x$'tir. Farklar $-0.3$, $0.9$, $-0.9$, $0.3$'tür ve kareleri toplamı $1.8$'dir.
 3. $y = x$ doğrusuna dikey farklar $0, 1, -1, 0$'dır ve kareleri toplamı 2'dir, yani 1.8'den büyüktür. Regresyon doğrusuna dik uzaklıkların kareleri toplamı $1.8/1.64 \approx 1.10$'dur, yani 1'den büyüktür.
 :::
@@ -148,22 +148,22 @@ reviewed_by: ""
 
 ::: solution exr:pca-history
 1. Elipsoit, @sec:covariance kısmındaki $\mathbf{x}^{\mathsf T}S^{-1}\mathbf{x} = 1$ kovaryans elipsoididir ya da onun bir katıdır ve merkezi ortalamadır. Eksenleri $\mathbf{w}_1$, $\mathbf{w}_2$, $\mathbf{w}_3$ boyuncadır. @thm:best-subspace ile $k = 2$ için, ortalamadan geçen en iyi düzlemi $\mathbf{w}_1$ ve $\mathbf{w}_2$ gerer, bu yüzden düzlem en kısa eksen olan $\mathbf{w}_3$'e diktir.
-2. @eq:pca-distance gereği, bir $\mathbf{w}$ birim vektörü için $\mathbf{w}$ doğrusuna uzaklıkların kareleri toplamı $\lVert X_c \rVert_F^2 - \lVert X_c\mathbf{w} \rVert^2$'dir. İlk terim $\mathbf{w}$'ye bağlı değildir, bu yüzden en küçük uzaklık toplamı ve en büyük varyans $\lVert X_c\mathbf{w} \rVert^2/(N - 1)$ aynı $\mathbf{w}$ için gerçekleşir.
+2. @eq:pca-distance gereğince, bir $\mathbf{w}$ birim vektörü için $\mathbf{w}$ doğrusuna uzaklıkların kareleri toplamı $\lVert X_c \rVert_F^2 - \lVert X_c\mathbf{w} \rVert^2$'dir. İlk terim $\mathbf{w}$'ye bağlı değildir, bu yüzden en küçük uzaklık toplamı ve en büyük varyans $\lVert X_c\mathbf{w} \rVert^2/(N - 1)$ aynı $\mathbf{w}$ için gerçekleşir.
 3. Korelasyonlar, standartlaştırılmış verinin kovaryanslarıdır. Özelliklerin birimleri ya da varyansları farklı büyüklüklerdeyse iki cevap birbirinden ayrılır, ham ve standartlaştırılmış iris sonuçlarının gösterdiği gibi.
 :::
 
 ## İpuçları
 
 ::: hint exr:pca-covariance-psd
-3\. kısım için, $\mathbf{w}^{\mathsf T}S\mathbf{w} = 0$ olması $X_c\mathbf{w} = \mathbf{0}$ sonucunu verir ve $X_c\mathbf{w}$ vektörünün elemanları $\mathbf{w} \cdot (\mathbf{x}_i - \mathbf{m})$ sayılarıdır.
+3\. madde için, $\mathbf{w}^{\mathsf T}S\mathbf{w} = 0$ olması $X_c\mathbf{w} = \mathbf{0}$ sonucunu verir ve $X_c\mathbf{w}$ vektörünün elemanları $\mathbf{w} \cdot (\mathbf{x}_i - \mathbf{m})$ sayılarıdır.
 :::
 
 ::: hint exr:pca-trace
-2\. kısım için önce merkezleyin: yeni satırların ortalaması $Q^{\mathsf T}\mathbf{m}$'dir. Sonra $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ eşitliğini kullanın.
+2\. madde için önce merkezleyin: yeni satırların ortalaması $Q^{\mathsf T}\mathbf{m}$'dir. Sonra $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ eşitliğini kullanın.
 :::
 
 ::: hint exr:pca-regression-slopes
-$S(1, \mu) = \lambda(1, \mu)$ özvektör denklemini iki denklem olarak yazın ve $\lambda$'yı yok edin. 2. kısım için ikinci dereceden ifadeyi $b/a$ ve $c/b$ noktalarında hesaplayın.
+$S(1, \mu) = \lambda(1, \mu)$ özvektör denklemini iki denklem olarak yazın ve $\lambda$'yı yok edin. 2. madde için ikinci dereceden ifadeyi $b/a$ ve $c/b$ noktalarında hesaplayın.
 :::
 
 ::: hint exr:pca-uncorrelated

@@ -12,7 +12,7 @@ Demek ki $(1, -i)$, karmaşık sayı ikililerinin $\mathbb{C}^2$ uzayında $Q$'n
 
 ## Karmaşık vektörler ve matrisler
 
-Bölüm 2 ile 7 arasındaki yöntemler, elemanlar üzerinde yalnızca aritmetiğin dört işlemini kullanır. Bu yöntemler gerçek sayıların yerine karmaşık sayılarla da çalışır. $\mathbb{C}^n$ uzayı, $n$ karmaşık sayıdan oluşan listelerin kümesidir ve karmaşık [[scalar-multiple|skaler kat]]lar içerir. Karmaşık bir matris bu vektörleri öncekiyle aynı kuralla çarpar. Yok etme, rank, sıfır uzayları, tersler ve determinantlar aynı biçimde çalışır, bunlarla ilgili teoremler de öyle. Bölüm 4'ün diliyle, $\mathbb{C}$ bir [[field|cisim]]dir ve önceki bölümlerin doğrusal cebiri her cisim üzerinde geçerlidir.
+Bölüm 2-7 içindeki yöntemler, elemanlar üzerinde yalnızca aritmetiğin dört işlemini kullanır. Bu yöntemler gerçek sayıların yerine karmaşık sayılarla da çalışır. $\mathbb{C}^n$ uzayı, $n$ karmaşık sayıdan oluşan listelerin kümesidir ve karmaşık [[scalar-multiple|skaler kat]]lar içerir. Karmaşık bir matris bu vektörleri öncekiyle aynı kuralla çarpar. Yok etme, rank, sıfır uzayları, tersler ve determinantlar aynı biçimde çalışır, bunlarla ilgili teoremler de öyle. Bölüm 4'ün diliyle, $\mathbb{C}$ bir [[field|cisim]]dir ve önceki bölümlerin doğrusal cebiri her cisim üzerinde geçerlidir.
 
 Bu yüzden @def:eigenvector ve @def:eigenvalue, karmaşık bir $n \times n$ matrisi $A$ için anlamlıdır: özvektörler $\mathbb{C}^n$ içinde, özdeğerler $\mathbb{C}$ içindedir. @thm:eigenvalue-root aynı ispatla geçerlidir. Gerçek bir matris, elemanları gerçek olan bir karmaşık matristir. Karmaşık özdeğerleri $p_A$'nın bütün karmaşık kökleridir ve bunların arasındaki gerçek olanlar önceki kısımlardaki özdeğerlerdir.
 
@@ -74,7 +74,7 @@ $A = \begin{bmatrix} 3 & -2 \\ 4 & -1 \end{bmatrix}$ olsun. İzi 2, determinant�
 $$ A - \lambda I = \begin{bmatrix} 2 + 2i & -2 \\ 4 & -2 + 2i \end{bmatrix} . $$
 İlk satır $(2 + 2i)v_1 = 2v_2$ verir, yani $\mathbf{v} = (1, 1 + i)$. İkinci satır da uyar: $4 + (-2 + 2i)(1 + i) = 4 - 4 = 0$. Böylece $\mathbf{x} = (1, 1)$ ve $\mathbf{y} = (0, 1)$ olur ve $a = 1$, $b = 2$ ile
 $$ \begin{bmatrix} 3 & -2 \\ 4 & -1 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 1 & 1 \end{bmatrix} \begin{bmatrix} 1 & -2 \\ 2 & 1 \end{bmatrix} \begin{bmatrix} 1 & 0 \\ -1 & 1 \end{bmatrix} . $$
-$AP = PC$ eşitliğini kontrol edin: iki taraf da $\begin{bmatrix} 1 & -2 \\ 3 & -1 \end{bmatrix}$'dir. $\mathbf{x}, \mathbf{y}$ tabanında $A$ matrisi $\theta = \arctan 2 \approx 63.4^\circ$ kadar çevirir ve $r = |1 + 2i| = \sqrt{5}$ kadar uzatır. Olağan tabanda bu dönmenin çemberleri elipslere dönüşür ve $A^k\mathbf{x}_0$ noktaları bir spiral boyunca hareket eder. @fig:rotation-scaling, $0.42A$ matrisini kullanıyor; burada $r = 0.42\sqrt{5} \approx 0.94 < 1$ olduğundan spiral içe doğru sarılır.
+$AP = PC$ eşitliğini kontrol edin: iki taraf da $\begin{bmatrix} 1 & -2 \\ 3 & -1 \end{bmatrix}$'dir. $\mathbf{x}, \mathbf{y}$ tabanında $A$ matrisi $\theta = \arctan 2 \approx 63.4^\circ$ kadar çevirir ve $r = |1 + 2i| = \sqrt{5}$ çarpanıyla uzatır. Olağan tabanda bu dönmenin çemberleri elipslere dönüşür ve $A^k\mathbf{x}_0$ noktaları bir spiral boyunca hareket eder. @fig:rotation-scaling, $0.42A$ matrisini kullanıyor; burada $r = 0.42\sqrt{5} \approx 0.94 < 1$ olduğundan spiral içe doğru sarılır.
 :::
 
 ::: figure fig:rotation-scaling {fig=a1-rotation-scaling}

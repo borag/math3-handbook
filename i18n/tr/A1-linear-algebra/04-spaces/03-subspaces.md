@@ -23,7 +23,7 @@ $V$ bir vektör uzayı olsun. $V$'nin bir $S$ alt kümesi ancak ve ancak şu ü�
 :::
 
 ::: proof
-Önce $S$'nin bir alt uzay olduğunu varsayalım. $S$ bu işlemlerle bir vektör uzayı olduğundan $V$'nin işlemleri $S$'nin vektörlerini vermelidir, dolayısıyla 2. ve 3. koşullar sağlanır. 1. koşul için $\mathbf{z}$, $S$ vektör uzayının sıfırı olsun. $S$ içindeki 3. kural $\mathbf{z} + \mathbf{z} = \mathbf{z}$ verir. Bu, $V$ içinde bir denklemdir, bu yüzden @eq:self-sum uyarınca $\mathbf{z} = \mathbf{0}$ olur. Demek ki $\mathbf{0}$, $S$ içindedir.
+Önce $S$'nin bir alt uzay olduğunu varsayalım. $S$ bu işlemlerle bir vektör uzayı olduğundan $V$'nin işlemleri $S$'nin vektörlerini vermelidir, dolayısıyla 2. ve 3. koşullar sağlanır. 1. koşul için $\mathbf{z}$, $S$ vektör uzayının sıfırı olsun. $S$ içindeki 3. kural $\mathbf{z} + \mathbf{z} = \mathbf{z}$ verir. Bu, $V$ içinde bir denklemdir, bu yüzden @eq:self-sum gereğince $\mathbf{z} = \mathbf{0}$ olur. Demek ki $\mathbf{0}$, $S$ içindedir.
 
 Şimdi üç koşulun sağlandığını varsayalım. 2. ve 3. koşullar uyarınca, $V$'nin işlemlerini $S$'nin vektörlerine uyguladığımızda $S$'nin vektörlerini elde ederiz. $\mathbf{0}$ sıfırı, 1. koşul uyarınca $S$ içindedir. $S$ içindeki bir $\mathbf{v}$ için $-\mathbf{v} = (-1)\mathbf{v}$ negatifi (@prop:scalar-rules), 3. koşul uyarınca $S$ içindedir. Sekiz kural $V$'nin bütün vektörleri için geçerlidir, bu yüzden $S$'nin vektörleri için de geçerlidir. Demek ki $S$, $V$'nin işlemleriyle bir vektör uzayıdır.
 :::
@@ -41,7 +41,7 @@ $V$ bir vektör uzayı olsun. $V$'nin bir $S$ alt kümesi ancak ve ancak şu ü�
 4. Simetrik $n \times n$ matrisler $\mathbb{R}^{n \times n}$'nin bir alt uzayını oluşturur. Sıfır matrisi simetriktir ve $A^{\mathsf T} = A$ ile $B^{\mathsf T} = B$ ise $(A + B)^{\mathsf T} = A^{\mathsf T} + B^{\mathsf T} = A + B$ ve $(cA)^{\mathsf T} = cA^{\mathsf T} = cA$ olur.
 5. Her $\mathcal{P}_n$, $\mathcal{P}$'nin bir alt uzayıdır ve $\mathcal{P}$, değerlerle yapılan işlemlerle $\mathcal{F}(\mathbb{R})$'nin bir alt uzayıdır.
 6. $\mathcal{P}_2$ içinde $p(1) = 0$ olan $p$ polinomları bir alt uzay oluşturur. Sıfır polinomunun 1'deki değeri 0'dır ve $p(1) = q(1) = 0$ ise $(p + q)(1) = 0 + 0 = 0$ ve $(cp)(1) = c \cdot 0 = 0$ olur.
-7. Fibonacci kuralına @eq:fibonacci-rule uyan diziler, @ex:fibonacci-sum uyarınca diziler uzayının bir alt uzayını oluşturur.
+7. Fibonacci kuralına @eq:fibonacci-rule uyan diziler, @ex:fibonacci-sum gereğince diziler uzayının bir alt uzayını oluşturur.
 :::
 
 6\. örnekte $p(1) = 0$ koşulu katsayılarda doğrusal bir denklemdir: $a_0 + a_1 + a_2 = 0$. 4. örnekte $A^{\mathsf T} = A$ koşulu, $a_{ij} - a_{ji} = 0$ biçimindeki doğrusal denklemlerin bir listesidir. Fibonacci kuralı, her $k$ için bir tane olmak üzere $a_{k+2} - a_{k+1} - a_k = 0$ doğrusal denklemlerinin bir listesidir. Bütün bu durumlarda alt uzay, homojen doğrusal denklemlerin çözüm kümesidir ve @prop:homogeneous-closed ispatı bunun için de geçerlidir. Bir denklemin sağ tarafı 0 değilse, küme 1. koşulu sağlamaz. $p(1) = 1$ olan polinomlar bir alt uzay oluşturmaz, çünkü sıfır polinomunda $p(1) = 0$'dır.

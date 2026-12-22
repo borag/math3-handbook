@@ -67,8 +67,8 @@ Bir $N$ kare matrisi, bir $k \ge 1$ için $N^k = 0$ ise nilpotenttir.
 $P$, $P^2 = P$ olan bir $n \times n$ matris olsun.
 
 1. Her $\mathbf{x}$ vektörünün $P\mathbf{x}$ ile $\mathbf{x} - P\mathbf{x}$ vektörlerinin toplamı olduğunu, $P\mathbf{x}$ sıfır değilse $E_1$ içinde olduğunu ve $\mathbf{x} - P\mathbf{x}$ sıfır değilse $E_0$ içinde olduğunu ispatlayın.
-2. $P$'nin köşegenleştirilebilir olduğunu ve $\operatorname{tr} P = \operatorname{rank} P$ olduğunu sonuçlandırın.
-3. 2\. kısmı, @ex:eig-gallery içindeki $\frac{1}{5}\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix}$ izdüşümü için kontrol edin.
+2. $P$'nin köşegenleştirilebilir olduğunu ve $\operatorname{tr} P = \operatorname{rank} P$ olduğu sonucunu çıkarın.
+3. 2\. maddeyi, @ex:eig-gallery içindeki $\frac{1}{5}\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix}$ izdüşümü için kontrol edin.
 :::
 
 ::: exercise exr:eig-double-root {level=2}
@@ -96,7 +96,7 @@ $A$ ve $B$, $AB = BA$ olan $n \times n$ matrisler olsun ve $A$'nın $n$ farklı 
 
 1. $B$'nin $A$'nın her özuzayını kendi içine gönderdiğini ispatlayın.
 2. $A$'nın her özvektörünün $B$'nin de özvektörü olduğunu ispatlayın.
-3. Tek bir $P$ matrisinin hem $A$'yı hem $B$'yi köşegenleştirdiğini sonuçlandırın.
+3. Aynı $P$ matrisinin hem $A$'yı hem $B$'yi köşegenleştirdiği sonucunu çıkarın.
 :::
 
 ::: exercise exr:eig-shifted-power {level=3 compute=true}
@@ -109,15 +109,15 @@ $G = \begin{bmatrix} 0.95 & 0.05 \\ 0.05 & 0.95 \end{bmatrix}$ olsun; özdeğerl
 
 ::: exercise exr:eig-cayley-hamilton {level=3 lean=true}
 1. Her $2 \times 2$ matrisin $A^2 - (\operatorname{tr} A)A + (\det A)I = 0$ eşitliğini sağladığını ispatlayın.
-2. 1\. kısmı kullanarak $\det A \neq 0$ iken $A^{-1}$ matrisini $A$ ve $I$ matrislerinin bir bileşimi olarak yazın ve $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için kontrol edin.
+2. 1\. maddeyi kullanarak $\det A \neq 0$ iken $A^{-1}$ matrisini $A$ ve $I$ matrislerinin bir bileşimi olarak yazın ve $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için kontrol edin.
 3. $A$, köşegenleştirilebilir bir $n \times n$ matris olsun. @exr:eig-polynomial içindeki gösterimle $p_A(A) = 0$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:eig-gershgorin {level=4 source=gershgorin1931}
-1931'de Semyon Gershgorin, bir matrisin özdeğerlerinin içinde bulunması gereken bir bölge verdi. $n \times n$ bir $A$ matrisi için $R_i = \sum_{j \neq i} |a_{ij}|$, $i$. satırın köşegen dışındaki elemanlarının mutlak değerlerinin toplamı olsun. $D_i$, $\mathbb{C}$ içinde merkezi $a_{ii}$ ve yarıçapı $R_i$ olan daire olsun.
+1931'de Semyon Gershgorin, bir matrisin özdeğerlerinin içinde bulunması gereken bir bölge verdi. $n \times n$ bir $A$ matrisi için $R_i = \sum_{j \neq i} |a_{ij}|$, $i$. satırın köşegen dışındaki elemanlarının mutlak değerlerinin toplamı olsun. $D_i$, $\mathbb{C}$ içinde merkezi $a_{ii}$ ve yarıçapı $R_i$ olan disk olsun.
 
-1. $\mathbf{v} \neq \mathbf{0}$ için $A\mathbf{v} = \lambda\mathbf{v}$ olsun ve $v_i$, $\mathbf{v}$'nin mutlak değeri en büyük olan elemanı olsun. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğinin $i$. satırını kullanarak $|\lambda - a_{ii}| \le R_i$ olduğunu ispatlayın. Böylece her özdeğer $D_1, \dots, D_n$ dairelerinden birinin içindedir.
-2. $\begin{bmatrix} 10 & 1 & 0 \\ 1 & 5 & 1 \\ 0 & 1 & 1 \end{bmatrix}$ matrisi için daireleri çizin. Özdeğerler hakkında ne söylüyorlar? Kuvvet yöntemi ve ters yineleme ile yapılan bir hesapla karşılaştırın.
+1. $\mathbf{v} \neq \mathbf{0}$ için $A\mathbf{v} = \lambda\mathbf{v}$ olsun ve $v_i$, $\mathbf{v}$'nin mutlak değeri en büyük olan elemanı olsun. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğinin $i$. satırını kullanarak $|\lambda - a_{ii}| \le R_i$ olduğunu ispatlayın. Böylece her özdeğer $D_1, \dots, D_n$ disklerinden birinin içindedir.
+2. $\begin{bmatrix} 10 & 1 & 0 \\ 1 & 5 & 1 \\ 0 & 1 & 1 \end{bmatrix}$ matrisi için diskleri çizin. Özdeğerler hakkında ne söylüyorlar? Kuvvet yöntemi ve ters yineleme ile yapılan bir hesapla karşılaştırın.
 3. Her $i$ için $|a_{ii}| > R_i$ ise matris kesin olarak köşegen baskın (strictly diagonally dominant) bir matristir. Böyle bir matrisin tersinir olduğunu ispatlayın.
 :::
 
@@ -126,7 +126,7 @@ $A$, $m \times n$ bir matris ve $B$, $n \times m$ bir matris olsun; $m \le n$ ol
 
 1. Blok matrislerin şu özdeşliğini kontrol edin:
 $$ \begin{bmatrix} AB & 0 \\ B & 0 \end{bmatrix}\begin{bmatrix} I_m & A \\ 0 & I_n \end{bmatrix} = \begin{bmatrix} I_m & A \\ 0 & I_n \end{bmatrix}\begin{bmatrix} 0 & 0 \\ B & BA \end{bmatrix} . $$
-2. @prop:similar-charpoly ve @exr:block-triangular ile $p_{BA}(t) = t^{n-m}\,p_{AB}(t)$ olduğunu sonuçlandırın. Böylece $AB$ ve $BA$ matrislerinin sıfırdan farklı özdeğerleri aynıdır ve cebirsel katlılıkları da aynıdır.
+2. @prop:similar-charpoly ve @exr:block-triangular ile $p_{BA}(t) = t^{n-m}\,p_{AB}(t)$ olduğu sonucunu çıkarın. Böylece $AB$ ve $BA$ matrislerinin sıfırdan farklı özdeğerleri aynıdır ve cebirsel katlılıkları da aynıdır.
 3. $\mathbf{u}$ ve $\mathbf{w}$, $\mathbb{R}^n$ içinde vektörler olsun. $n \times n$ boyutundaki $\mathbf{u}\mathbf{w}^{\mathsf T}$ matrisinin özdeğerlerini bulun ve $\det(I + \mathbf{u}\mathbf{w}^{\mathsf T}) = 1 + \mathbf{w} \cdot \mathbf{u}$ olduğunu ispatlayın.
 
 Bu özdeşlik [@hornjohnson2013, Kısım 1.3] içinde yer alır ve orada çarpımların özdeğerleri için kullanılır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gram-Schmidt, $Q$'yu $A$'nın sütunlarından sütun sütun kurar ve $R$ bir yan ürün olarak çıkar. $A = QR$ ayrışımına giden ikinci bir yol vardır ve bu yol tersten ilerler. $A$'yı soldan ortogonal matrislerle çarparız. Bu matrisler, yok etme yönteminin satır işlemleriyle yaptığı gibi, köşegenin altındaki elemanları her seferinde bir sütun olacak biçimde sıfırlayacak şekilde seçilir. Sonuç üçgendir ve bu $R$'dir. Her çarpan bir aynadaki yansımadır. Bu yansımalar, $A$'nın sütunları doğrusal bağımlıya ne kadar yakın olursa olsun, sütunları makinenin son basamağına kadar ortonormal olan bir $Q$ verir.
+Gram-Schmidt, $Q$'yu $A$'nın sütunlarından sütun sütun kurar ve $R$ bir yan ürün olarak çıkar. $A = QR$ ayrışımına giden ikinci bir yol vardır ve bu yol tersten ilerler. $A$'yı soldan ortogonal matrislerle çarparız. Bu matrisler, yok etme yönteminin satır işlemleriyle yaptığı gibi, köşegenin altındaki elemanları sütun sütun sıfırlayacak biçimde seçilir. Sonuç üçgendir ve bu $R$'dir. Her çarpan bir aynadaki yansımadır. Bu yansımalar, $A$'nın sütunları doğrusal bağımlıya ne kadar yakın olursa olsun, sütunları makinenin son basamağına kadar ortonormal olan bir $Q$ verir.
 
 ## Yansımalar
 
@@ -15,7 +15,7 @@ $\mathbf{v}$, $\mathbb{R}^m$ içinde sıfırdan farklı bir vektör olsun. Norma
 $$ H = I - \frac{2\,\mathbf{v}\mathbf{v}^{\mathsf T}}{\mathbf{v}^{\mathsf T}\mathbf{v}} . $$ {#eq:orth-householder}
 :::
 
-$\mathbf{v}\mathbf{v}^{\mathsf T}/\mathbf{v}^{\mathsf T}\mathbf{v}$ matrisi, @eq:orth-line-matrix uyarınca $\mathbf{v}$ doğrusu üzerine izdüşümdür. Demek ki $H\mathbf{x}$, $\mathbf{x}$ eksi onun $\mathbf{v}$ boyunca olan parçasının iki katıdır: $\mathbf{v}^{\perp}$ düzlemindeki parça yerinde kalır, $\mathbf{v}$ boyunca olan parça ters döner. Bu, $\mathbf{v}^{\perp}$ aynasına göre yansımadır. @ex:orth-symmetric-reflection bunu $\mathbb{R}^3$ içinde bir $\mathbf{v}$ için bulmuştu. Yalnızca $\mathbf{v}$'nin yönü önemlidir: her $c \neq 0$ için $c\mathbf{v}$ aynı $H$'yi verir.
+$\mathbf{v}\mathbf{v}^{\mathsf T}/\mathbf{v}^{\mathsf T}\mathbf{v}$ matrisi, @eq:orth-line-matrix gereğince $\mathbf{v}$ doğrusu üzerine izdüşümdür. Demek ki $H\mathbf{x}$, $\mathbf{x}$ eksi onun $\mathbf{v}$ boyunca olan parçasının iki katıdır: $\mathbf{v}^{\perp}$ düzlemindeki parça yerinde kalır, $\mathbf{v}$ boyunca olan parça ters döner. Bu, $\mathbf{v}^{\perp}$ aynasına göre yansımadır. @ex:orth-symmetric-reflection bunu $\mathbb{R}^3$ içinde bir $\mathbf{v}$ için bulmuştu. Yalnızca $\mathbf{v}$'nin yönü önemlidir: her $c \neq 0$ için $c\mathbf{v}$ aynı $H$'yi verir.
 
 ::: proposition prop:orth-householder (Bir yansımanın özellikleri)
 $H$, normali $\mathbf{v}$ olan Householder yansıması olsun. O zaman $H^{\mathsf T} = H$, $H^{\mathsf T}H = H^2 = I$, $H\mathbf{v} = -\mathbf{v}$ olur ve $\mathbf{v}$'ye ortogonal her $\mathbf{w}$ için $H\mathbf{w} = \mathbf{w}$ olur. Özellikle $H$ ortogonaldir.
@@ -54,7 +54,7 @@ $$ H = I - \frac{2}{80}\begin{bmatrix} 64 & 32 \\ 32 & 16 \end{bmatrix} = \begin
 $\mathbf{x} = (3, 4)$ vektörünü birinci eksene gönderen iki yansıma. (a) $\mathbf{v} = (-2, 4)$ vektörüne ortogonal ayna, $\mathbf{x}$'i $(5, 0)$'a gönderir. (b) $\mathbf{v} = (8, 4)$ vektörüne ortogonal ayna, $\mathbf{x}$'i $(-5, 0)$'a gönderir. Yarıçapı 5 olan yay, uzunluğun aynı kaldığını gösterir.
 :::
 
-Tam aritmetikte iki seçim de eşit derecede iyidir. Kayan noktalı aritmetikte biri çok daha iyidir. $\mathbf{v} = \mathbf{x} - \alpha\mathbf{e}_1$ vektörünün ilk elemanı $x_1 - \alpha$'dır. $\alpha$, $x_1$ ile aynı işaretliyse ve $\mathbf{x}$ neredeyse $\mathbf{e}_1$ boyunca uzanıyorsa, $x_1$ ile $\alpha$ neredeyse eşittir ve farkları sadeleşme yüzünden basamaklarının çoğunu kaybeder. $\alpha$, $x_1$'in tersi işaretliyse fark aynı işaretli iki sayıyı toplar ve hiçbir şey kaybolmaz. Bu yüzden $\alpha = -\operatorname{sign}(x_1)\lVert \mathbf{x} \rVert$ alırız. Go dilindeki `Reflector` fonksiyonu bu seçimi yapar.
+Kesin aritmetikte iki seçim de eşit derecede iyidir. Kayan noktalı aritmetikte biri çok daha iyidir. $\mathbf{v} = \mathbf{x} - \alpha\mathbf{e}_1$ vektörünün ilk elemanı $x_1 - \alpha$'dır. $\alpha$, $x_1$ ile aynı işaretliyse ve $\mathbf{x}$ neredeyse $\mathbf{e}_1$ boyunca uzanıyorsa, $x_1$ ile $\alpha$ neredeyse eşittir ve farkları sadeleşme yüzünden basamaklarının çoğunu kaybeder. $\alpha$, $x_1$'in tersi işaretliyse fark aynı işaretli iki sayıyı toplar ve hiçbir şey kaybolmaz. Bu yüzden $\alpha = -\operatorname{sign}(x_1)\lVert \mathbf{x} \rVert$ alırız. Go dilindeki `Reflector` fonksiyonu bu seçimi yapar.
 
 ```go file=examples/A1/qr/householder.go region=reflector
 alpha = Norm(x)
@@ -76,7 +76,7 @@ $\mathbf{x} = (1, 10^{-9})$ alın ve onu $+\lVert \mathbf{x} \rVert\mathbf{e}_1$
 
 $A$, $m \ge n$ olmak üzere $m \times n$ boyutlu olsun. İlk yansıma $H_1$, $A$'nın ilk sütununu $\alpha_1\mathbf{e}_1$'e gönderir; böylece $H_1A$'nın ilk elemanının altında sıfırlar bulunur. İkinci yansıma yalnızca $2, \dots, m$ elemanlarına etki eder: normalinin 1. yerinde 0 vardır, bu yüzden 1. satırı korur ve 1. sütunun sıfırlarını korur. 2. sütunu köşegenin altında sıfırlar. $n$ adımdan sonra ($m = n$ ise $n - 1$ adımdan sonra) $R = H_n \cdots H_2H_1A$ matrisi üst üçgendir. Her $H_k$ ortogonaldir ve kendi tersine eşittir, bu yüzden
 $$ A = H_1H_2 \cdots H_n R = QR, \qquad Q = H_1H_2 \cdots H_n . $$ {#eq:orth-householder-qr}
-Burada $Q$, @prop:orth-matrix-group uyarınca ortogonal bir $m \times m$ matristir ve $R$, köşegenin altında sıfırlar olan bir $m \times n$ matristir. $Q$'nun ilk $n$ sütunu ve $R$'nin ilk $n$ satırı, @def:qr-factorization içindeki gibi bir ayrışım verir.
+Burada $Q$, @prop:orth-matrix-group gereğince ortogonal bir $m \times m$ matristir ve $R$, köşegenin altında sıfırlar olan bir $m \times n$ matristir. $Q$'nun ilk $n$ sütunu ve $R$'nin ilk $n$ satırı, @def:qr-factorization içindeki gibi bir ayrışım verir.
 
 ::: algorithm alg:householder-qr (Householder QR)
 1. $R \leftarrow A$, $Q \leftarrow I_m$
@@ -121,14 +121,14 @@ for k := 0; k < n && k < m-1; k++ {
 ::: example ex:orth-householder-qr (Bir $2 \times 2$ matrisin Householder QR ayrışımı)
 $A = \begin{bmatrix} 3 & 1 \\ 4 & 3 \end{bmatrix}$ olsun. 1. sütun $(3, 4)$'tür, bu yüzden $\alpha = -5$ ve $\mathbf{v} = (8, 4)$ olur; $H_1$, @ex:orth-reflect-34 içindeki ikinci matristir. O zaman $H_1(3, 4) = (-5, 0)$ ve $H_1(1, 3) = (-0.6 - 2.4, -0.8 + 1.8) = (-3, 1)$ bulunur:
 $$ R = H_1A = \begin{bmatrix} -5 & -3 \\ 0 & 1 \end{bmatrix}, \qquad Q = H_1 = \begin{bmatrix} -0.6 & -0.8 \\ -0.8 & 0.6 \end{bmatrix} . $$
-`Householder` testinin denetlediği sayılar bunlardır. $R$'nin köşegeninde $-5 < 0$ elemanı vardır. $R$'nin 1. satırının ve $Q$'nun 1. sütununun işaretini değiştirin. Bu çarpımı korur, çünkü $D = \operatorname{diag}(-1, 1)$ için $D^2 = I$ ekler. Sonuç $R = \begin{bmatrix} 5 & 3 \\ 0 & 1 \end{bmatrix}$ ve $Q = \begin{bmatrix} 0.6 & -0.8 \\ 0.8 & 0.6 \end{bmatrix}$ olur. @thm:qr uyarınca bu, Gram-Schmidt'in verdiği sonuç olmalıdır ve öyledir: $\mathbf{q}_1 = (3, 4)/5$, $r_{12} = (1, 3) \cdot \mathbf{q}_1 = 3$, $\mathbf{v}_2 = (1, 3) - 3\mathbf{q}_1 = (-0.8, 0.6)$, $r_{22} = 1$.
+`Householder` testinin kontrol ettiği sayılar bunlardır. $R$'nin köşegeninde $-5 < 0$ elemanı vardır. $R$'nin 1. satırının ve $Q$'nun 1. sütununun işaretini değiştirin. Bu çarpımı korur, çünkü $D = \operatorname{diag}(-1, 1)$ için $D^2 = I$ ekler. Sonuç $R = \begin{bmatrix} 5 & 3 \\ 0 & 1 \end{bmatrix}$ ve $Q = \begin{bmatrix} 0.6 & -0.8 \\ 0.8 & 0.6 \end{bmatrix}$ olur. @thm:qr gereğince bu, Gram-Schmidt'in verdiği sonuç olmalıdır ve öyledir: $\mathbf{q}_1 = (3, 4)/5$, $r_{12} = (1, 3) \cdot \mathbf{q}_1 = 3$, $\mathbf{v}_2 = (1, 3) - 3\mathbf{q}_1 = (-0.8, 0.6)$, $r_{22} = 1$.
 :::
 
 ## Maliyet ve doğruluk
 
-$k$. aşamadaki 5. adım, her eleman için yaklaşık 4 işlemle $m - k + 1$ satırlık ve $n - k + 1$ sütunluk bir blok üzerinde çalışır. $k$ üzerinden toplam, $R$ için yaklaşık $2mn^2 - \tfrac23 n^3$ işlemdir; kare matris için $\tfrac43 n^3$ eder [@trefethenbau1997, Ders 10]. Gram-Schmidt yaklaşık $2mn^2$ işlem harcar. Yani kare matris için Householder daha ucuzdur, uzun bir matris için ikisinin maliyeti yaklaşık aynıdır. 6. adım fazladan iştir ve yalnızca $Q^{\mathsf T}\mathbf{b}$'ye ihtiyaç duyan programlar onu atlar: $\mathbf{v}$ vektörlerini saklarlar ve yansımaları $\mathbf{b}$'ye tek tek uygularlar.
+$k$. aşamadaki 5. adım, her eleman için yaklaşık 4 işlemle $m - k + 1$ satırlık ve $n - k + 1$ sütunluk bir blok üzerinde çalışır. $k$ üzerinden toplam, $R$ için yaklaşık $2mn^2 - \tfrac23 n^3$ işlemdir; kare matris için $\tfrac43 n^3$ eder [@trefethenbau1997, Ders 10]. Gram-Schmidt yaklaşık $2mn^2$ işlem harcar. Yani kare matris için Householder daha ucuzdur, satır sayısı sütun sayısından çok büyük olan bir matris için ikisinin maliyeti yaklaşık aynıdır. 6. adım fazladan iştir ve yalnızca $Q^{\mathsf T}\mathbf{b}$'ye ihtiyaç duyan programlar onu atlar: $\mathbf{v}$ vektörlerini saklarlar ve yansımaları $\mathbf{b}$'ye tek tek uygularlar.
 
-Doğruluktaki fark büyüktür. @fig:loss-of-orthogonality, sütunları doğrusal bağımlıya yakın olan @sec:cost kısmındaki Hilbert matrisleri üzerinde bunu ölçüyor. Her yöntem için $\lVert Q^{\mathsf T}Q - I \rVert$ hesaplanır; bu, elemanların karelerinin toplamının kareköküdür ve sütunlar tam ortonormalse 0'dır. Go testi `TestLossOfOrthogonality` aynısını 10. mertebe için yapar ve klasik Gram-Schmidt için yaklaşık $3.5$, değiştirilmiş Gram-Schmidt için $2.6 \cdot 10^{-4}$, Householder için $2.5 \cdot 10^{-15}$ bulur.
+Doğruluktaki fark büyüktür. @fig:loss-of-orthogonality, @sec:cost kısmındaki, sütunları doğrusal bağımlıya yakın olan Hilbert matrisleri üzerinde bunu ölçüyor. Her yöntem için $\lVert Q^{\mathsf T}Q - I \rVert$ hesaplanır; bu, elemanların karelerinin toplamının kareköküdür ve sütunlar tam ortonormalse 0'dır. Go testi `TestLossOfOrthogonality` aynısını 10. mertebe için yapar ve klasik Gram-Schmidt için yaklaşık $3.5$, değiştirilmiş Gram-Schmidt için $2.6 \cdot 10^{-4}$, Householder için $2.5 \cdot 10^{-15}$ bulur.
 
 ::: figure fig:loss-of-orthogonality {fig=a1-loss-of-orthogonality width=0.75}
 $n$. mertebeden Hilbert matrisi için hesaplanan $Q$'nun $\lVert Q^{\mathsf T}Q - I \rVert$ ortogonallik kaybı, 10'un kuvvetleri ölçeğinde. Klasik Gram-Schmidt $n = 7$ olduğunda bütün ortogonalliği kaybeder, değiştirilmiş Gram-Schmidt birkaç basamağı korur, Householder ise her $n$ için hepsini korur.
@@ -143,7 +143,7 @@ $H$'yi hiçbir zaman $m \times m$ boyutlu bir matris olarak oluşturmayın. $H\m
 :::
 
 ::: check chk:householder
-1. $(0, 1)$'i $(1, 0)$'a gönderen Householder yansımasını bulun ve aynasını tanımlayın.
+1. $(0, 1)$'i $(1, 0)$'a gönderen Householder yansımasını bulun ve aynasını betimleyin.
 2. $\mathbf{x} = (-3, 4)$ için `Reflector` hangi $\mathbf{v}$'yi döndürür ve yansıma $\mathbf{x}$'i nereye gönderir?
 3. QR sürecinin ikinci yansıması, birincinin 1. sütunda oluşturduğu sıfırları neden korur?
 :::

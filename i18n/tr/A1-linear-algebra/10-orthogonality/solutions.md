@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:orthonormal-bases
-1. Her vektörün uzunluğu $\sqrt{1 + 4 + 4}/3 = 1$'dir ve standart iç çarpımlar $(2 + 2 - 4)/9$, $(2 - 4 + 2)/9$ ve $(4 - 2 - 2)/9$'dur, hepsi 0. @thm:orthogonal-independent gereği $\mathbb{R}^3$ içindeki üç ortonormal vektör bir taban oluşturur. $(3, 0, 3)$ vektörünün koordinatları $(3 + 0 + 6)/3 = 3$, $(6 + 0 - 6)/3 = 0$ ve $(6 + 0 + 3)/3 = 3$'tür.
+1. Her vektörün uzunluğu $\sqrt{1 + 4 + 4}/3 = 1$'dir ve standart iç çarpımlar $(2 + 2 - 4)/9$, $(2 - 4 + 2)/9$ ve $(4 - 2 - 2)/9$'dur, hepsi 0. @thm:orthogonal-independent gereğince $\mathbb{R}^3$ içindeki üç ortonormal vektör bir taban oluşturur. $(3, 0, 3)$ vektörünün koordinatları $(3 + 0 + 6)/3 = 3$, $(6 + 0 - 6)/3 = 0$ ve $(6 + 0 + 3)/3 = 3$'tür.
 2. $(a, b) = (\tfrac45, -\tfrac35)$ ya da $(a, b) = (-\tfrac45, \tfrac35)$.
 3. $\lVert Q\mathbf{x} \rVert^2 = \mathbf{x}^{\mathsf T}Q^{\mathsf T}Q\mathbf{x} = \lVert \mathbf{x} \rVert^2$, bu yüzden $\lVert Q\mathbf{x} \rVert = 5$.
 :::
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:complements
 1. $W^{\perp}$, $(1, 0, 1)$ ve $(0, 1, 1)$ vektörlerine ortogonal olan vektörlerin doğrusudur, yani $x + z = 0$ ve $y + z = 0$ denklemlerinin çözümleridir. Bu, $(1, 1, -1)$ noktasından geçen doğrudur.
 2. $C(A^{\mathsf T})^{\perp} = N(A)$ uzayının boyutu $5 - 2 = 3$, $C(A)^{\perp} = N(A^{\mathsf T})$ uzayının boyutu $3 - 2 = 1$'dir.
-3. Hayır. @thm:complement gereği $\mathbb{R}^3$ içindeki bir doğrunun tümleyeni bir düzlemdir. $(1, 1, 1)$ vektörü, $(1, -1, 0)$ noktasından geçen doğrunun tümleyeninde yer alır, ama $(0, 0, 1)$ vektörü de orada yer alır ve bu vektör $(1, 1, 1)$ noktasından geçen doğru üzerinde değildir.
+3. Hayır. @thm:complement gereğince $\mathbb{R}^3$ içindeki bir doğrunun tümleyeni bir düzlemdir. $(1, 1, 1)$ vektörü, $(1, -1, 0)$ noktasından geçen doğrunun tümleyeninde yer alır, ama $(0, 0, 1)$ vektörü de orada yer alır ve bu vektör $(1, 1, 1)$ noktasından geçen doğru üzerinde değildir.
 :::
 
 ::: answer chk:projections
@@ -39,13 +39,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:orthogonal-matrices
-1. İlk satır, $(\tfrac35, \tfrac45)$ vektörüne ortogonal bir birim vektör olmalıdır, bu yüzden $(a, b) = (\tfrac45, -\tfrac35)$ ya da $(-\tfrac45, \tfrac35)$. O zaman satırlar ortonormaldir, yani $QQ^{\mathsf T} = I$ ve @prop:orthogonal-matrix gereği $Q$ ortogonaldir.
+1. İlk satır, $(\tfrac35, \tfrac45)$ vektörüne ortogonal bir birim vektör olmalıdır, bu yüzden $(a, b) = (\tfrac45, -\tfrac35)$ ya da $(-\tfrac45, \tfrac35)$. O zaman satırlar ortonormaldir, yani $QQ^{\mathsf T} = I$ ve @prop:orthogonal-matrix gereğince $Q$ ortogonaldir.
 2. Üçü de $\det Q$'ya eşittir ve bu değer $1$ ya da $-1$'dir: $\det Q^{\mathsf T} = \det Q$, $\det Q^{-1} = 1/\det Q = \det Q$ ve $\det Q^3 = (\det Q)^3 = \det Q$.
 3. $\lVert \mathbf{x} \rVert = \lVert Q\mathbf{x} \rVert = \sqrt{9 + 16 + 144} = 13$.
 :::
 
 ::: answer chk:householder
-1. @prop:orth-householder-target gereği $\mathbf{v} = (0, 1) - (1, 0) = (-1, 1)$ ve $H = I - \begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$. Ayna, $y = x$ doğrusudur.
+1. @prop:orth-householder-target gereğince $\mathbf{v} = (0, 1) - (1, 0) = (-1, 1)$ ve $H = I - \begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$. Ayna, $y = x$ doğrusudur.
 2. $x_1 = -3 < 0$ olduğundan $\alpha = 5$ ve $\mathbf{v} = (-3 - 5, 4) = (-8, 4)$. Yansıma $\mathbf{x}$ vektörünü $(5, 0)$ vektörüne götürür.
 3. İkinci yansımanın normalinde 1. yerde 0 vardır. Bu yüzden $H_2$ 1. satırı korur ve her sütunda yalnızca $2, \dots, m$ elemanlarını doğrusal bir dönüşümle değiştirir. 1. sütunda bu elemanlar 0'dır ve doğrusal bir dönüşüm $\mathbf{0}$ vektörünü $\mathbf{0}$ vektörüne götürür.
 :::
@@ -66,7 +66,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:orth-check-orthonormal
-1. Her vektörün dört elemanı $\pm\tfrac12$'dir, bu yüzden uzunluğu $\sqrt{4/4} = 1$'dir. İki farklı vektör tam iki yerde aynı işaretli, iki yerde farklı işaretlidir; bu yüzden standart iç çarpımları $\tfrac14(1 + 1 - 1 - 1) = 0$'dır. @thm:orthogonal-independent gereği $\mathbb{R}^4$ içindeki dört ortonormal vektör bir taban oluşturur.
+1. Her vektörün dört elemanı $\pm\tfrac12$'dir, bu yüzden uzunluğu $\sqrt{4/4} = 1$'dir. İki farklı vektör tam iki yerde aynı işaretli, iki yerde farklı işaretlidir; bu yüzden standart iç çarpımları $\tfrac14(1 + 1 - 1 - 1) = 0$'dır. @thm:orthogonal-independent gereğince $\mathbb{R}^4$ içindeki dört ortonormal vektör bir taban oluşturur.
 2. $\mathbf{v} \cdot \mathbf{q}_1 = \tfrac{10}{2} = 5$, $\mathbf{v} \cdot \mathbf{q}_2 = \tfrac{1 + 2 - 3 - 4}{2} = -2$, $\mathbf{v} \cdot \mathbf{q}_3 = \tfrac{1 - 2 + 3 - 4}{2} = -1$ ve $\mathbf{v} \cdot \mathbf{q}_4 = \tfrac{1 - 2 - 3 + 4}{2} = 0$. Böylece $\mathbf{v} = 5\mathbf{q}_1 - 2\mathbf{q}_2 - \mathbf{q}_3$ ve $25 + 4 + 1 + 0 = 30 = 1 + 4 + 9 + 16$.
 :::
 
@@ -83,7 +83,7 @@ $$ \begin{bmatrix} 1 & 1 \\ 1 & 2 \\ 1 & 3 \\ 1 & 4 \end{bmatrix} = \begin{bmatr
 ::: solution exr:orth-complement-compute
 1. $x + 2y + 3z = 0$ denkleminin çözümleri; taban $(-2, 1, 0)$, $(-3, 0, 1)$.
 2. $x_1 + x_3 = 0$ ve $x_2 + x_4 = 0$ denklemlerinin çözümleri; taban $(-1, 0, 1, 0)$, $(0, -1, 0, 1)$.
-3. Düzlem $\{(1, 1, 1)\}^{\perp}$'dir, doğrusu $(1, 1, 1)$ noktasından geçen $L$'dir ve $W = L^{\perp}$. @thm:complement gereği $W^{\perp} = (L^{\perp})^{\perp} = L$; taban $(1, 1, 1)$.
+3. Düzlem $\{(1, 1, 1)\}^{\perp}$'dir, doğrusu $(1, 1, 1)$ noktasından geçen $L$'dir ve $W = L^{\perp}$. @thm:complement gereğince $W^{\perp} = (L^{\perp})^{\perp} = L$; taban $(1, 1, 1)$.
 :::
 
 ::: solution exr:orth-projection-matrix
@@ -91,7 +91,7 @@ $$ \begin{bmatrix} 1 & 1 \\ 1 & 2 \\ 1 & 3 \\ 1 & 4 \end{bmatrix} = \begin{bmatr
 $$ P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T} = \frac13\begin{bmatrix} 2 & 1 & 1 \\ 1 & 2 & -1 \\ 1 & -1 & 2 \end{bmatrix} . $$
 Bu matris simetriktir ve doğrudan çarpım $P^2 = \tfrac19\begin{bmatrix} 6 & 3 & 3 \\ 3 & 6 & -3 \\ 3 & -3 & 6 \end{bmatrix} = P$ verir.
 2. $\mathbf{n} = (1, -1, -1)$ her iki sütuna da ortogonaldir. Sonra $I - P = \tfrac13\begin{bmatrix} 1 & -1 & -1 \\ -1 & 1 & 1 \\ -1 & 1 & 1 \end{bmatrix} = \mathbf{n}\mathbf{n}^{\mathsf T}/3$.
-3. $P\mathbf{b}$ vektörü $C(P)$ içindedir. $C(P)$ içindeki her $P\mathbf{y}$ vektörü için $(\mathbf{b} - P\mathbf{b}) \cdot P\mathbf{y} = (P^{\mathsf T}(\mathbf{b} - P\mathbf{b})) \cdot \mathbf{y} = (P\mathbf{b} - P^2\mathbf{b}) \cdot \mathbf{y} = 0$ olur, @eq:transpose-dot gereği. Böylece $P\mathbf{b}$, $\mathbf{b}$ vektörünün $C(P)$ üzerindeki ortogonal izdüşümüdür.
+3. $P\mathbf{b}$ vektörü $C(P)$ içindedir. $C(P)$ içindeki her $P\mathbf{y}$ vektörü için $(\mathbf{b} - P\mathbf{b}) \cdot P\mathbf{y} = (P^{\mathsf T}(\mathbf{b} - P\mathbf{b})) \cdot \mathbf{y} = (P\mathbf{b} - P^2\mathbf{b}) \cdot \mathbf{y} = 0$ olur, @eq:transpose-dot gereğince. Böylece $P\mathbf{b}$, $\mathbf{b}$ vektörünün $C(P)$ üzerindeki ortogonal izdüşümüdür.
 :::
 
 ::: solution exr:orth-qr-small
@@ -105,8 +105,8 @@ $R_2 \to R_2 - 2R_1$ satır işlemi $(1, 2, 0)$ ve $(0, 0, 1)$ satırlarını ve
 :::
 
 ::: solution exr:orth-parallelogram
-1. @prop:orth-pythagoras gereği $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2$ ve $\mathbf{v}$ yerine $-\mathbf{v}$ alınırsa $\lVert \mathbf{u} - \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 - 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2$. İkisini toplayın. Kenarları $\mathbf{u}$ ve $\mathbf{v}$ olan bir paralelkenarda iki köşegenin karelerinin toplamı, dört kenarın karelerinin toplamına eşittir.
-2. $\mathbf{u} = (1, 0)$ ve $\mathbf{v} = (0, 1)$ için $\lVert \mathbf{u} + \mathbf{v} \rVert_{\max} = \lVert \mathbf{u} - \mathbf{v} \rVert_{\max} = 1$, bu yüzden yasanın sol tarafı 2'dir, sağ tarafı ise $2 + 2 = 4$'tür. Yasa her iç çarpım için geçerli olduğundan, bu uzunlukları veren bir iç çarpım yoktur.
+1. @prop:orth-pythagoras gereğince $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2$ ve $\mathbf{v}$ yerine $-\mathbf{v}$ alınırsa $\lVert \mathbf{u} - \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 - 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2$. İkisini toplayın. Kenarları $\mathbf{u}$ ve $\mathbf{v}$ olan bir paralelkenarda iki köşegenin karelerinin toplamı, dört kenarın karelerinin toplamına eşittir.
+2. $\mathbf{u} = (1, 0)$ ve $\mathbf{v} = (0, 1)$ için $\lVert \mathbf{u} + \mathbf{v} \rVert_{\max} = \lVert \mathbf{u} - \mathbf{v} \rVert_{\max} = 1$, bu yüzden özdeşliğin sol tarafı 2'dir, sağ tarafı ise $2 + 2 = 4$'tür. Özdeşlik her iç çarpım için geçerli olduğundan, bu uzunlukları veren bir iç çarpım yoktur.
 :::
 
 ::: solution exr:orth-reflector-three
@@ -134,11 +134,11 @@ Normal denklemler $\langle 1, 1 \rangle a + \langle x, 1 \rangle b = \langle x^2
 ::: hint exr:orth-legendre
 1. $\langle x^k, x^l \rangle = \int_{-1}^1 x^{k+l} \, dx$ değeri $k + l$ çift olduğunda $2/(k + l + 1)$, tek olduğunda 0'dır. $x^3$ için yalnızca $x$ üzerindeki izdüşümüne ihtiyacınız vardır: $\langle x^3, x \rangle / \langle x, x \rangle = \tfrac{2/5}{2/3} = \tfrac35$.
 2. $P_0 = 1$, $P_1 = x$, $P_2 = \tfrac12(3x^2 - 1)$, $P_3 = \tfrac12(5x^3 - 3x)$.
-3. Tek bir kuvvet ile çift bir kuvvetin çarpımı tek bir fonksiyondur.
+3. Üssü tek olan bir kuvvet ile üssü çift olan bir kuvvetin çarpımı, tek fonksiyon olur.
 :::
 
 ::: hint exr:orth-reorthogonalize
-İkinci geçiş, yuvarlama hatasının ilk geçişte geri koyduğu $\mathbf{q}_1, \dots, \mathbf{q}_{j-1}$ yönündeki kısmı kaldırır. Çift duyarlıkta iki geçişle kayıp dört mertebe için de $10^{-15}$ civarında kalır, bir geçişli klasik yöntem ise 8. mertebeden itibaren yaklaşık 1'e ulaşır. İkinci geçiş iki kat fazla işlem maliyeti getirir.
+İkinci geçiş, yuvarlama hatasının ilk geçişte geri koyduğu $\mathbf{q}_1, \dots, \mathbf{q}_{j-1}$ yönündeki parçayı kaldırır. Çift duyarlıkta iki geçişle kayıp dört mertebe için de $10^{-15}$ civarında kalır, bir geçişli klasik yöntem ise 8. mertebeden itibaren yaklaşık 1'e ulaşır. İkinci geçiş işlem sayısını iki katına çıkarır.
 :::
 
 ::: hint exr:orth-householder-count
@@ -148,5 +148,5 @@ Normal denklemler $\langle 1, 1 \rangle a + \langle x, 1 \rangle b = \langle x^2
 :::
 
 ::: hint exr:orth-cartan-dieudonne
-$n$ üzerinde tümevarım kullanın. $n = 1$ için $Q = \pm 1$ ve $-1$ bir yansımadır. $n > 1$ için, $Q\mathbf{e}_1 \neq \mathbf{e}_1$ ise $H$, @prop:orth-householder-target içindeki ve $Q\mathbf{e}_1$ vektörünü $\mathbf{e}_1$ vektörüne götüren yansıma olsun; değilse $H = I$ olsun. O zaman $HQ$ ortogonaldir ve $\mathbf{e}_1$ vektörünü sabit tutar, bu yüzden $\mathbf{e}_1^{\perp}$ uzayını kendisine götürür ve $HQ = \begin{bmatrix} 1 & 0 \\ 0 & Q' \end{bmatrix}$ olur; burada $Q'$ boyutu $n - 1$ olan ortogonal bir matristir. Normali $\mathbf{v}'$ olan $\mathbb{R}^{n-1}$ yansıması, normali $(0, \mathbf{v}')$ olan $\mathbb{R}^n$ yansımasının bloğudur. Determinant için, @prop:orth-householder ve $\mathbf{v}$ ile $\mathbf{v}^{\perp}$ tabanı gereği her yansımanın $\det H = -1$ değeri vardır.
+$n$ üzerinde tümevarım kullanın. $n = 1$ için $Q = \pm 1$ ve $-1$ bir yansımadır. $n > 1$ için, $Q\mathbf{e}_1 \neq \mathbf{e}_1$ ise $H$, @prop:orth-householder-target içindeki ve $Q\mathbf{e}_1$ vektörünü $\mathbf{e}_1$ vektörüne götüren yansıma olsun; değilse $H = I$ olsun. O zaman $HQ$ ortogonaldir ve $\mathbf{e}_1$ vektörünü sabit tutar, bu yüzden $\mathbf{e}_1^{\perp}$ uzayını kendisine götürür ve $HQ = \begin{bmatrix} 1 & 0 \\ 0 & Q' \end{bmatrix}$ olur; burada $Q'$ boyutu $n - 1$ olan ortogonal bir matristir. Normali $\mathbf{v}'$ olan $\mathbb{R}^{n-1}$ yansıması, normali $(0, \mathbf{v}')$ olan $\mathbb{R}^n$ yansımasının bloğudur. Determinant için, @prop:orth-householder ve $\mathbf{v}$ ile $\mathbf{v}^{\perp}$ tabanı gereğince her yansıma için $\det H = -1$'dir.
 :::

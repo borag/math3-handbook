@@ -86,7 +86,7 @@ Sayılar için $e^{a+b} = e^ae^b$ olur. Matrisler için bu, $AB = BA$ iken geçe
 Küçük bir $tA$ için serinin birkaç terimi $e^{tA}$ değerini tam duyarlıkla verir. Büyük bir $tA$ için terimler önce büyür, sonra birbirini götürür. $-20$ sayısı için $\sum (-20)^k/k!$ serisinin en büyük terimi yaklaşık $4 \cdot 10^7$'dir, oysa $e^{-20} \approx 2 \cdot 10^{-9}$. En büyük terime göre $10^{-16}$'lık bir yuvarlama hatası bile cevaptan büyüktür. [Ölçekleme ve kare alma]{.idx} yöntemi, $e^{tA} = (e^{tA/2^s})^{2^s}$ kuralıyla büyük terimlerden kaçınır [@molervanloan2003].
 
 ::: algorithm alg:expm (Ölçekleme ve kare alma)
-1. $B = tA/2^s$ matrisinin $\max_i \sum_j |b_{ij}| \le \tfrac12$ normunu sağlayan en küçük $s \ge 0$ sayısını seçin
+1. $B = tA/2^s$ matrisinin normu için $\max_i \sum_j |b_{ij}| \le \tfrac12$ olacak biçimde en küçük $s \ge 0$ sayısını seçin
 2. $E \gets I + B + B^2/2! + \dots + B^{12}/12!$
 3. $s$ kez tekrarlayın: $E \gets E^2$
 4. $E$ matrisini döndürün

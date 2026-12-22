@@ -14,7 +14,7 @@ Bir yaya ağırlık astığınızda yay uzar. 0, 1, 2 ve 3 birim ağırlık ası
 $(t_1, y_1), \dots, (t_m, y_m)$ düzlemin noktaları olsun ve hepsinin $t_i$ değeri aynı olmasın. Noktaların **regresyon doğrusu** (regression line), $(\hat c, \hat d)$ çifti $i = 1, \dots, m$ için $c + d\,t_i = y_i$ sisteminin en küçük kareler çözümü olan $y = \hat c + \hat d\,t$ doğrusudur.
 :::
 
-Sistemin matrisinin sütunları $\mathbf{1} = (1, \dots, 1)$ ve $\mathbf{t} = (t_1, \dots, t_m)$ vektörleridir. $t_i$'lerin hepsi eşit olmadığı için bu sütunlar bağımsızdır, bu yüzden @thm:least-squares-unique gereği regresyon doğrusu tektir. Eğimi ve kesim noktası $\bar t = (t_1 + \dots + t_m)/m$ ve $\bar y = (y_1 + \dots + y_m)/m$ ortalamaları cinsinden kısa bir formülle verilir.
+Sistemin matrisinin sütunları $\mathbf{1} = (1, \dots, 1)$ ve $\mathbf{t} = (t_1, \dots, t_m)$ vektörleridir. $t_i$'lerin hepsi eşit olmadığı için bu sütunlar bağımsızdır, bu yüzden @thm:least-squares-unique gereğince regresyon doğrusu tektir. Eğimi ve kesim noktası $\bar t = (t_1 + \dots + t_m)/m$ ve $\bar y = (y_1 + \dots + y_m)/m$ ortalamaları cinsinden kısa bir formülle verilir.
 
 ::: proposition prop:regression-line (Regresyon doğrusunun formülleri)
 $(t_1, y_1), \dots, (t_m, y_m)$ noktalarının regresyon doğrusu $(\bar t, \bar y)$ ortalama noktasından geçer. Eğimi ve kesim noktası şunlardır:
@@ -48,7 +48,7 @@ Artıkların üzerindeki kareler. Solda: regresyon doğrusu, toplam alan $0.70$.
 :::
 
 ::: example ex:lsq-regression-nonexample (Üst üste duran noktalar)
-Bütün $t_i$ eşitse, örneğin $t_i = 2$ ise, $\mathbf{1}$ ve $\mathbf{t} = 2\cdot\mathbf{1}$ sütunları bağımlıdır. $(2, \bar y)$ noktasından geçen her doğru bir en küçük kareler uydurmasıdır, çünkü $t = 2$ için değeri $\bar y$'dir ve @ex:lsq-mean gereği ortalama en iyi tek değerdir. Bu yüzden tek bir regresyon doğrusu yoktur. Veri, eğim hakkında hiçbir bilgi içermez.
+Bütün $t_i$ eşitse, örneğin $t_i = 2$ ise, $\mathbf{1}$ ve $\mathbf{t} = 2\cdot\mathbf{1}$ sütunları bağımlıdır. $(2, \bar y)$ noktasından geçen her doğru bir en küçük kareler uydurmasıdır, çünkü $t = 2$ için değeri $\bar y$'dir ve @ex:lsq-mean gereğince ortalama en iyi tek değerdir. Bu yüzden tek bir regresyon doğrusu yoktur. Veri, eğim hakkında hiçbir bilgi içermez.
 :::
 
 ## Polinomlar
@@ -90,7 +90,7 @@ return QR(a, y)
 $d$ dereceli polinomlar $d + 1$ dereceli polinomların arasında olduğu için daha yüksek bir derece veriye her zaman en az aynı kadar iyi uyar. $m$ nokta ve $m - 1$ dereceyle kare Vandermonde matrisi tersinirdir ve polinom bütün noktalardan geçer, artığı $\mathbf{0}$ olur. @fig:polyfit-degrees bunun her zaman istenen şey olmadığını gösterir.
 
 ::: figure fig:polyfit-degrees {fig=a1-polyfit-degrees width=1}
-$[0, 1]$ üzerinde $\sin 2\pi t$ fonksiyonunun gürültülü on örneği, 1, 3 ve 9 dereceli polinomlarla uydurulmuş. Artıkların karelerinin toplamları $2.48$, $0.18$ ve $0$'dır. 9 dereceli polinom her noktadan geçer ama noktalar arasında eğriden çok uzaklaşır.
+$[0, 1]$ üzerinde $\sin 2\pi t$ fonksiyonunun gürültülü on örneğine uydurulan 1, 3 ve 9 dereceli polinomlar. Artıkların karelerinin toplamları $2.48$, $0.18$ ve $0$'dır. 9 dereceli polinom her noktadan geçer ama noktalar arasında eğriden çok uzaklaşır.
 :::
 
 ::: pitfall pit:lsq-overfitting
@@ -113,7 +113,7 @@ Birinci normal denklemden ikincisini çıkarın: $8a - 8b = 0$ olur, yani $a = b
 $(\pm 1, 0)$, $(0, \pm 1)$ ve $(1, 1)$ noktalarının en küçük kareler çemberi; merkezi $(\tfrac19, \tfrac19)$, yarıçapı $\sqrt{92}/9 \approx 1.066$. Kesikli eğri, ilk dört noktadan geçen birim çemberdir.
 :::
 
-Bu uydurma, $x_i^2 + y_i^2 - 2a x_i - 2b y_i - c$ hatalarını küçültür. Bu hataların her biri $d_i^2 - \rho^2$'dir, burada $d_i$ noktanın merkeze uzaklığıdır. Bu, noktanın çembere uzaklığı olan $|d_i - \rho|$ değildir ve iki uydurma birbirinden biraz farklıdır. Gerçek uzaklıkları küçültmek, doğrusal olmayan denklemlere götürür. Doğrusal uydurma iyi bir ilk cevaptır ve bir bilgisayar onu iyileştirebilir.
+Bu uydurma, $x_i^2 + y_i^2 - 2a x_i - 2b y_i - c$ hatalarını küçültür. Bu hataların her biri $d_i^2 - \rho^2$'dir, burada $d_i$ noktanın merkeze uzaklığıdır. Bu, noktanın çembere uzaklığı olan $|d_i - \rho|$ değildir ve iki uydurma birbirinden biraz farklıdır. Gerçek uzaklıkları en küçük yapmak, doğrusal olmayan denklemlere götürür. Doğrusal uydurma iyi bir ilk cevaptır ve bir bilgisayar onu iyileştirebilir.
 
 Aynı fikir bir yörünge de bulur. Bir gezegen bir elips üzerinde hareket eder ve bir elips, orijinden geçmediğinde
 $$ a\,x^2 + b\,xy + c\,y^2 + d\,x + e\,y = 1 $$

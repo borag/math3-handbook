@@ -19,7 +19,7 @@ $X_c$, $N \times d$ boyutlu bir veri matrisinin merkezlenmiş verisi olsun. Teki
 ::: proof
 $U^{\mathsf T}U = I$ olduğundan
 $$ S = \frac{1}{N - 1}W\Sigma^{\mathsf T}U^{\mathsf T}U\Sigma W^{\mathsf T} = W\Bigl(\frac{1}{N - 1}\Sigma^{\mathsf T}\Sigma\Bigr)W^{\mathsf T} . $$
-Parantez içindeki matris köşegendir ve köşegen elemanları $\sigma_k^2/(N - 1)$ azalan sıradadır. $W$ ise ortogonaldir. Bu yüzden bu, $S$'nin bir spektral ayrışımıdır ve 1. ile 2. kısımlar buradan çıkar. 3. kısım için $X_cW = U\Sigma W^{\mathsf T}W = U\Sigma$ olur ve $U\Sigma$'nın $k$. sütunu $\sigma_k\mathbf{u}_k$'dir.
+Parantez içindeki matris köşegendir ve köşegen elemanları $\sigma_k^2/(N - 1)$ azalan sıradadır. $W$ ise ortogonaldir. Bu yüzden bu, $S$'nin bir spektral ayrışımıdır ve 1. ile 2. maddeler buradan çıkar. 3. madde için $X_cW = U\Sigma W^{\mathsf T}W = U\Sigma$ olur ve $U\Sigma$'nın $k$. sütunu $\sigma_k\mathbf{u}_k$'dir.
 :::
 
 ::: lean thm:pca-svd

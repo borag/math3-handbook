@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:homogeneous
 1. $x_1 = x_2 - 2x_3 + x_4$ ve $x_2$, $x_3$, $x_4$ serbesttir: $\mathbf{s}_2 = (1, 1, 0, 0)$, $\mathbf{s}_3 = (-2, 0, 1, 0)$, $\mathbf{s}_4 = (1, 0, 0, 1)$.
-2. Evet, @cor:more-unknowns gereği: 3 bilinmeyen ve 2 denklem var. İndirgenmiş biçim $\left[\begin{smallmatrix} 1 & 0 & -1 \\ 0 & 1 & 2 \end{smallmatrix}\right]$ ve temel çözüm $(1, -2, 1)$'dir.
+2. Evet, @cor:more-unknowns gereğince: 3 bilinmeyen ve 2 denklem var. İndirgenmiş biçim $\left[\begin{smallmatrix} 1 & 0 & -1 \\ 0 & 1 & 2 \end{smallmatrix}\right]$ ve temel çözüm $(1, -2, 1)$'dir.
 3. $A(\mathbf{x} + \mathbf{y}) = \mathbf{0} + \mathbf{b} = \mathbf{b}$, bu yüzden $A\mathbf{x} = \mathbf{b}$ denklemini sağlar.
 4. $R_2 \to R_2 - kR_1$ işlemi $(4 - k^2)y = 0$ verir. Sıfırdan farklı bir çözüm ancak ve ancak $k^2 = 4$ ise vardır, yani $k = 2$ ya da $k = -2$.
 :::
@@ -108,7 +108,7 @@ $a \ne 1$ ise yeni ikinci satırı $a - 1$'e, üçüncüyü $1 - a$'ya bölün: 
 ::: solution exr:interpolation
 (a) Koşullar $a + b + c = 2$, $a + 2b + 4c = 3$, $a + 3b + 9c = 6$'dır. $R_2 \to R_2 - R_1$ işlemi $(0, 1, 3 \mid 1)$ verir, $R_3 \to R_3 - R_1$ işlemi $(0, 2, 8 \mid 4)$ verir ve $R_3 \to R_3 - 2R_2$ işlemi $(0, 0, 2 \mid 2)$ verir. Böylece $c = 1$, $b = 1 - 3c = -2$, $a = 2 - b - c = 3$ ve parabol $y = 3 - 2x + x^2$'dir.
 
-(b) Homojen sistemin bir $(a, b, c)$ çözümü, $p(x) = a + bx + cx^2$ polinomunu birbirinden farklı üç $x_1$, $x_2$, $x_3$ sayısında sıfır yapar. $c \ne 0$ ise $p$ ikinci derecedendir ve en çok iki sıfırı vardır. $c = 0$ ve $b \ne 0$ ise $p$'nin bir sıfırı vardır. $b = c = 0$ ise $p = a$ ve $a = 0$ olur. Yani $c = 0$, sonra $b = 0$, sonra $a = 0$: yalnızca aşikâr çözüm vardır. @thm:rank-nullity gereği sistemin $3 \times 3$ matrisinin serbest değişkeni yoktur, bu yüzden rankı 3'tür. @sec:homogeneous kısmının sonuna göre sistemin her sağ taraf için, yani üç yüksekliğin her seçimi için, tek bir çözümü vardır.
+(b) Homojen sistemin bir $(a, b, c)$ çözümü, $p(x) = a + bx + cx^2$ polinomunu birbirinden farklı üç $x_1$, $x_2$, $x_3$ sayısında sıfır yapar. $c \ne 0$ ise $p$ ikinci derecedendir ve en çok iki sıfırı vardır. $c = 0$ ve $b \ne 0$ ise $p$'nin bir sıfırı vardır. $b = c = 0$ ise $p = a$ ve $a = 0$ olur. Yani $c = 0$, sonra $b = 0$, sonra $a = 0$: yalnızca aşikâr çözüm vardır. @thm:rank-nullity gereğince sistemin $3 \times 3$ matrisinin serbest değişkeni yoktur, bu yüzden rankı 3'tür. @sec:homogeneous kısmının sonuna göre sistemin her sağ taraf için, yani üç yüksekliğin her seçimi için, tek bir çözümü vardır.
 
 (c) Go paketinin testi bu sistemi içerir ve indirgenmiş biçimi son sütunda $(3, -2, 1)$ ile kontrol eder.
 :::
@@ -138,7 +138,7 @@ Pivot sütunları, 1, 2, 3 sütunlarından en çok ikisinden oluşan bir kümedi
 :::
 
 ::: hint exr:one-for-all
-@thm:solution-structure gereği, $\mathbf{b}$ için tek bir çözüm olması $A\mathbf{x} = \mathbf{0}$ denkleminin yalnızca $\mathbf{0}$ çözümünün olması demektir. Rankı bulmak için @thm:rank-nullity, sonra $\mathbf{c}$ için @cor:consistency kullanın. $3 \times 2$ boyutlu bir matris için $\mathbf{b} = \mathbf{0}$ ve son satırı sıfır olan bir matris deneyin.
+@thm:solution-structure gereğince, $\mathbf{b}$ için tek bir çözüm olması $A\mathbf{x} = \mathbf{0}$ denkleminin yalnızca $\mathbf{0}$ çözümünün olması demektir. Rankı bulmak için @thm:rank-nullity, sonra $\mathbf{c}$ için @cor:consistency kullanın. $3 \times 2$ boyutlu bir matris için $\mathbf{b} = \mathbf{0}$ ve son satırı sıfır olan bir matris deneyin.
 :::
 
 ::: hint exr:lights-out

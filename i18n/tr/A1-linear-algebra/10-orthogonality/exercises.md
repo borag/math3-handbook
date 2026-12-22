@@ -45,7 +45,7 @@ $\langle f, g \rangle = \int_0^1 f g \, dx$ iç çarpımını kullanın.
 $W^{\perp}$ için bir taban bulun.
 
 1. $W$, $\mathbb{R}^3$ içinde $(1, 2, 3)$ vektöründen geçen doğrudur.
-2. $W$, $\mathbb{R}^4$ içinde $(1, 0, 1, 0)$ ve $(0, 1, 0, 1)$ vektörlerinin germesidir.
+2. $W$, $\mathbb{R}^4$ içinde $(1, 0, 1, 0)$ ve $(0, 1, 0, 1)$ vektörlerinin gerdiği alt uzaydır.
 3. $W$, $\mathbb{R}^3$ içinde $x + y + z = 0$ düzlemidir.
 :::
 
@@ -66,7 +66,7 @@ $A = \begin{bmatrix} 1 & 2 & 0 \\ 2 & 4 & 1 \end{bmatrix}$ olsun. $A$'nın dört
 :::
 
 ::: exercise exr:orth-parallelogram {level=2}
-1. Her iç çarpım uzayında $\lVert \mathbf{u} + \mathbf{v} \rVert^2 + \lVert \mathbf{u} - \mathbf{v} \rVert^2 = 2\lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{v} \rVert^2$ paralelkenar özdeşliğini ispatlayın. Bu kural bir paralelkenarın köşegenleri hakkında ne söylüyor?
+1. Her iç çarpım uzayında $\lVert \mathbf{u} + \mathbf{v} \rVert^2 + \lVert \mathbf{u} - \mathbf{v} \rVert^2 = 2\lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{v} \rVert^2$ paralelkenar özdeşliğini ispatlayın. Bu özdeşlik bir paralelkenarın köşegenleri hakkında ne söylüyor?
 2. $\mathbb{R}^2$ üzerinde $\lVert \mathbf{x} \rVert_{\max} = \max(|x_1|, |x_2|)$ olsun. Her $\mathbf{x}$ için $\langle \mathbf{x}, \mathbf{x} \rangle = \lVert \mathbf{x} \rVert_{\max}^2$ koşulunu sağlayan hiçbir iç çarpımın olmadığını gösterin.
 :::
 
@@ -83,16 +83,16 @@ $\langle f, g \rangle = \int_0^1 f g \, dx$ iç çarpımını kullanın. $1, x$ 
 :::
 
 ::: exercise exr:orth-complement-proof {level=3 lean=true}
-$W$, boyutu $k$ olan, $n$ boyutlu bir iç çarpım uzayı $V$'nin bir alt uzayı olsun.
+$W$, sonlu boyutlu bir $V$ iç çarpım uzayının bir alt uzayı olsun; boyutları sırasıyla $k$ ve $n$ olsun.
 
-1. $\mathbf{q}_1, \dots, \mathbf{q}_k$, $W$ için bir ortonormal taban olsun ve @cor:orth-basis-exists ile $V$ için bir $\mathbf{q}_1, \dots, \mathbf{q}_n$ ortonormal tabanına genişletilsin. $W^{\perp} = \operatorname{span}(\mathbf{q}_{k+1}, \dots, \mathbf{q}_n)$ olduğunu ispatlayın. Buradan, $\mathbb{R}^n$ yerine $V$ için @thm:complement teoreminin üç iddiasını çıkarın.
+1. $\mathbf{q}_1, \dots, \mathbf{q}_k$, $W$ için bir ortonormal taban olsun ve @cor:orth-basis-exists gereğince $V$ için bir $\mathbf{q}_1, \dots, \mathbf{q}_n$ ortonormal tabanına tamamlansın. $W^{\perp} = \operatorname{span}(\mathbf{q}_{k+1}, \dots, \mathbf{q}_n)$ olduğunu ispatlayın. Buradan, $\mathbb{R}^n$ yerine $V$ için @thm:complement teoreminin üç iddiasını çıkarın.
 2. $U$ ikinci bir alt uzay olsun. $(U + W)^{\perp} = U^{\perp} \cap W^{\perp}$ ve $(U \cap W)^{\perp} = U^{\perp} + W^{\perp}$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:orth-group {level=3 lean=true}
 1. İki ortogonal $n \times n$ matrisin çarpımının ortogonal olduğunu ve her ortogonal $Q$ için $\det Q = \pm 1$ olduğunu yeniden ispatlayın.
 2. Üst üçgen olan bir ortogonal matrisin köşegen olduğunu ve her köşegen elemanının $1$ ya da $-1$ olduğunu ispatlayın.
-3. 2\. kısmı kullanarak, kare bir $A$ için @thm:qr içindeki tekliğin ikinci bir ispatını verin: $Q_1R_1 = Q_2R_2$ eşitliğinden yola çıkarak $Q_2^{\mathsf T}Q_1 = R_2R_1^{-1}$ ifadesine bakın.
+3. 2\. maddeyi kullanarak, kare bir $A$ için @thm:qr içindeki tekliğin ikinci bir ispatını verin: $Q_1R_1 = Q_2R_2$ eşitliğinden yola çıkarak $Q_2^{\mathsf T}Q_1 = R_2R_1^{-1}$ ifadesine bakın.
 :::
 
 ::: exercise exr:orth-legendre {level=3}
@@ -100,7 +100,7 @@ Derecesi en çok 3 olan polinomlar üzerinde $\langle p, q \rangle = \int_{-1}^{
 
 1. Gram-Schmidt yöntemini $1, x, x^2, x^3$ polinomlarına uygulayın, ama uzunluğu 1 yapan ölçeklemeyi atlayın. $1$, $x$, $x^2 - \tfrac13$ ve $x^3 - \tfrac35 x$ polinomlarını elde ettiğinizi gösterin.
 2. Her polinomu, $x = 1$ noktasındaki değeri 1 olacak biçimde ölçekleyin. Bunlar $P_0, \dots, P_3$ Legendre polinomları olur.
-3. Bu iç çarpım için $x$'in her tek kuvvetinin her çift kuvvetine neden ortogonal olduğunu ve bunun 1. kısımdaki işi nasıl yarıya indirdiğini açıklayın.
+3. Bu iç çarpım için $x$'in her tek kuvvetinin her çift kuvvetine neden ortogonal olduğunu ve bunun 1. maddedeki işi nasıl yarıya indirdiğini açıklayın.
 :::
 
 ::: exercise exr:orth-reorthogonalize {level=3 compute=true}
@@ -108,7 +108,7 @@ Klasik Gram-Schmidt yöntemini ikinci bir geçişle çalıştıran bir fonksiyon
 :::
 
 ::: exercise exr:orth-householder-count {level=4 compute=true source=householder1958}
-1. $m \times n$ bir matris için @alg:householder-qr algoritmasının 3. ile 5. adımlarındaki çarpma ve toplamaları sayın ve toplamın yaklaşık $2mn^2 - \tfrac23 n^3$ olduğunu gösterin.
+1. $m \times n$ bir matris için @alg:householder-qr algoritmasının 3. adımdan 5. adıma kadar olan adımlarındaki çarpma ve toplamaları sayın ve toplamın yaklaşık $2mn^2 - \tfrac23 n^3$ olduğunu gösterin.
 2. @alg:gram-schmidt algoritmasının işlemlerini aynı biçimde sayın ve karşılaştırın.
 3. Go dilindeki `Householder` ve `Modified` fonksiyonlarına bir sayaç ekleyin, bunları birkaç boyut için $m = 2n$ ve $m = n$ olan rastgele matrislerde çalıştırın ve sayımları kendi formüllerinizle karşılaştırın. Householder'ın makalesi yöntemini yok etme ile aynı biçimde karşılaştırır.
 :::
@@ -122,4 +122,4 @@ Her ortogonal $n \times n$ matrisi $Q$'nun en çok $n$ Householder yansımasın�
 - Bir düzlemin, düzlemin üstündeki bir noktaya en yakın noktasının neden dikmenin ayağı olduğunu bir arkadaşınıza açıklayın. Düzlem olarak bir kâğıt, hata olarak bir kalem kullanın ve Pisagor bağıntısından yararlanın.
 - İki fonksiyonun ortogonal olmasının ne anlama geldiğini bir arkadaşınızla tartışın. $[0, 1]$ aralığında $1$ ve $x - \tfrac12$ fonksiyonlarını çizin ve alanların nerede birbirini götürdüğünü gösterin, sonra $[-\pi, \pi]$ aralığında $\sin x$ ve $\cos x$ fonksiyonlarını deneyin.
 - $A = QR$ ayrışımını kesin olarak hesaplayabilen bir bilgisayarın Gram-Schmidt yöntemini mi yansımaları mı kullandığına neden aldırmayacağını, gerçek bir bilgisayarın ise neden aldırdığını açıklayın.
-- Küçük proje: yazdığınız bir matrisin sütunlarına Gram-Schmidt yöntemini uygulayan ve $Q$, $R$ ile $\lVert Q^{\mathsf T}Q - I \rVert$ değerlerini yazdıran bir program yazın. Bunu @sec:cost kısmındaki Hilbert matrisleri ve rastgele elemanlı bir matris üzerinde deneyin ve farkı başkalarına gösterin.
+- Küçük proje: girdiğiniz bir matrisin sütunlarına Gram-Schmidt yöntemini uygulayan ve $Q$, $R$ ile $\lVert Q^{\mathsf T}Q - I \rVert$ değerlerini yazdıran bir program yazın. Bunu @sec:cost kısmındaki Hilbert matrisleri ve rastgele elemanlı bir matris üzerinde deneyin ve farkı başkalarına gösterin.

@@ -71,7 +71,7 @@ $A = \begin{bmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{bmatrix}$ matrisinin, $U$'su 3
 ::: exercise exr:svd-ellipse {level=2}
 $A$, tersinir bir $2 \times 2$ matris olsun.
 
-1. $\mathbf{y} = A\mathbf{x}$ için $\lVert \mathbf{x} \rVert = 1$ olmasının, ancak ve ancak $\mathbf{y}^{\mathsf T}(AA^{\mathsf T})^{-1}\mathbf{y} = 1$ olmasına denk olduğunu gösterin.
+1. $\mathbf{y} = A\mathbf{x}$ için $\lVert \mathbf{x} \rVert = 1$ olmasının, $\mathbf{y}^{\mathsf T}(AA^{\mathsf T})^{-1}\mathbf{y} = 1$ olmasına denk olduğunu gösterin.
 2. Bu denklemi $A = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$ için yazın ve $\sigma_1\mathbf{u}_1$'in bu denklemi sağladığını kontrol edin.
 3. @cor:principal-axes sonucunu kullanarak elipsin yarı eksenlerini denklemden okuyun. @prop:ellipse ile karşılaştırın.
 :::
@@ -110,7 +110,7 @@ $A$ ile $A^{\mathsf T}$ matrislerinin pozitif tekil değerlerinin aynı olduğun
 :::
 
 ::: exercise exr:svd-penrose {level=3}
-$X = A^{+}$ matrisinin @rem:penrose açıklamasındaki dört denklemi sağladığını kontrol edin. Sonra bu dört özelliği olan $X$ matrisinin tek olduğunu gösterin: $X$ ve $Y$ matrislerinin ikisi de bu özellikleri taşıyorsa $X = XAX = \dots = Y$ olduğunu gösterin.
+$X = A^{+}$ matrisinin @rem:penrose notundaki dört denklemi sağladığını kontrol edin. Sonra bu dört özelliği olan $X$ matrisinin tek olduğunu gösterin: $X$ ve $Y$ matrislerinin ikisi de bu özellikleri taşıyorsa $X = XAX = \dots = Y$ olduğunu gösterin.
 :::
 
 ::: exercise exr:svd-eigen-bound {level=3}
@@ -137,7 +137,7 @@ Bunu $A = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 1 \end{
 
 ## Konuşalım
 
-- @fig:svd-opening içindeki üç adımı, seçtiğiniz bir matris için bir çizimle bir arkadaşınıza açıklayın. Sonra arkadaşınızın bir matris seçmesine izin verin ve üç adımdan hangisinin en çok değişiklik yaptığını tahmin edin.
+- @fig:svd-opening içindeki üç adımı, seçtiğiniz bir matris için bir çizimle bir arkadaşınıza açıklayın. Sonra arkadaşınız bir matris seçsin ve üç adımdan hangisinin en çok değişiklik yaptığını tahmin etsin.
 - Bir matrisin tekil değerlerinin neden çoğu zaman özdeğerlerinden daha yararlı olduğunu tartışın. İkisinin birbirinden çok uzak olduğu bir matris ve ikisinin çakıştığı bir matris sınıfı bulun.
 - Rankı 128 olan bir resim rank 20'de tutulduğunda nelerin kaybolduğunu bir arkadaşınızla konuşun. Bir resmin hangi kısımları düşük rankta korunur, hangileri korunmaz? Kötü sıkışan bir resim tasarlamayı deneyin.
 - Küçük bir proje: PGM biçimindeki gri bir resmi okuyan, $k$ tekil değeri tutan ve sonucu yazan bir Go programı yazın. Bunu PGM'ye çevrilmiş bir fotoğraf üzerinde deneyin ve hataları @fig:eckart-young-error içindeki resimle karşılaştırın.

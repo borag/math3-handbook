@@ -23,9 +23,9 @@ $\sigma_i$ sayıları $A$'nın pozitif tekil değerleridir, $V$'nin $\mathbf{v}_
 :::
 
 ::: proof
-$n$ mertebeli $A^{\mathsf T}A$ matrisi simetriktir. @thm:spectral-real uyarınca bu matrisin özvektörlerinden oluşan bir $\mathbf{v}_1, \dots, \mathbf{v}_n$ ortonormal tabanı vardır ve bunları özdeğerler azalacak biçimde sıralarız: $\lambda_1 \ge \dots \ge \lambda_n$. @eq:svd-length-squared uyarınca her $\lambda_i = \lVert A\mathbf{v}_i \rVert^2 \ge 0$ olur. $s$, pozitif özdeğerlerin sayısı olsun ve $i \le s$ için $\sigma_i = \sqrt{\lambda_i}$ ve $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ alalım. @eq:svd-images-orthogonal uyarınca $\mathbf{u}_1, \dots, \mathbf{u}_s$ vektörleri ortonormaldir ve $i > s$ için $A\mathbf{v}_i = \mathbf{0}$ olur.
+$n$ mertebeli $A^{\mathsf T}A$ matrisi simetriktir. @thm:spectral-real gereğince bu matrisin özvektörlerinden oluşan bir $\mathbf{v}_1, \dots, \mathbf{v}_n$ ortonormal tabanı vardır ve bunları özdeğerler azalacak biçimde sıralarız: $\lambda_1 \ge \dots \ge \lambda_n$. @eq:svd-length-squared gereğince her $\lambda_i = \lVert A\mathbf{v}_i \rVert^2 \ge 0$ olur. $s$, pozitif özdeğerlerin sayısı olsun ve $i \le s$ için $\sigma_i = \sqrt{\lambda_i}$ ve $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ alalım. @eq:svd-images-orthogonal gereğince $\mathbf{u}_1, \dots, \mathbf{u}_s$ vektörleri ortonormaldir ve $i > s$ için $A\mathbf{v}_i = \mathbf{0}$ olur.
 
-@cor:orth-basis-exists uyarınca $\mathbf{u}_1, \dots, \mathbf{u}_s$ listesi, $\mathbb{R}^m$ uzayının bir $\mathbf{u}_1, \dots, \mathbf{u}_m$ ortonormal tabanına genişletilebilir. $U$ ve $V$ sütunları bu tabanlar olan matrisler olsun. O zaman $AV$ matrisinin sütunları $\sigma_1\mathbf{u}_1, \dots, \sigma_s\mathbf{u}_s, \mathbf{0}, \dots, \mathbf{0}$ olur ve $U\Sigma$ matrisinin sütunları da sütun sütun aynıdır. Yani $AV = U\Sigma$ ve $VV^{\mathsf T} = I$ olduğundan $A = U\Sigma V^{\mathsf T}$ olur.
+@cor:orth-basis-exists gereğince $\mathbf{u}_1, \dots, \mathbf{u}_s$ listesi, $\mathbb{R}^m$ uzayının bir $\mathbf{u}_1, \dots, \mathbf{u}_m$ ortonormal tabanına tamamlanabilir. $U$ ve $V$ sütunları bu tabanlar olan matrisler olsun. O zaman $AV$ matrisinin sütunları $\sigma_1\mathbf{u}_1, \dots, \sigma_s\mathbf{u}_s, \mathbf{0}, \dots, \mathbf{0}$ olur ve $U\Sigma$ matrisinin sütunları da sütun sütun aynıdır. Yani $AV = U\Sigma$ ve $VV^{\mathsf T} = I$ olduğundan $A = U\Sigma V^{\mathsf T}$ olur.
 
 $s = r$ olduğunu göstermek kaldı. $\mathbf{v}_i$ vektörleri $\mathbb{R}^n$ uzayının bir tabanı olduğundan $A\mathbf{v}_1, \dots, A\mathbf{v}_n$ vektörleri $C(A)$ sütun uzayını gerer. Bunlardan $\sigma_1\mathbf{u}_1, \dots, \sigma_s\mathbf{u}_s$ doğrusal bağımsızdır, geri kalanlar sıfırdır. Yani $s = \dim C(A) = r$ olur. Son olarak $A^{\mathsf T}\mathbf{u}_i = A^{\mathsf T}A\mathbf{v}_i/\sigma_i = \sigma_i\mathbf{v}_i$ olduğundan $\mathbf{u}_i$ ve $\mathbf{v}_i$ tekil vektörlerdir.
 :::
@@ -65,7 +65,7 @@ $U$ matrisini $AA^{\mathsf T}$ matrisinin özvektörlerinden, $V$ matrisini $A^{
 
 ## Ayrışımı hesaplamak
 
-İspat bir yöntem önerir: $A^{\mathsf T}A$ matrisini kurun, özdeğerlerini ve özvektörlerini bulun, karekök alın. Tam aritmetikte bu doğrudur. Kayan noktalı aritmetikte ise küçük tekil değerlerin bütün basamaklarını kaybedebilir. Nedeni, $A^{\mathsf T}A$ matrisini kurmanın tekil değerlerin karesini almasıdır. $10^{-9}$ tekil değeri $10^{-18}$ özdeğerine dönüşür ve bu, 1'e eklendiğinde kaybolur, çünkü bir `float64` yaklaşık 16 basamak tutar.
+İspat bir yöntem önerir: $A^{\mathsf T}A$ matrisini kurun, özdeğerlerini ve özvektörlerini bulun, karekök alın. Kesin aritmetikte bu doğrudur. Kayan noktalı aritmetikte ise küçük tekil değerlerin bütün basamaklarını kaybedebilir. Nedeni, $A^{\mathsf T}A$ matrisini kurmanın tekil değerlerin karesini almasıdır. $10^{-9}$ tekil değeri $10^{-18}$ özdeğerine dönüşür ve bu, 1'e eklendiğinde kaybolur, çünkü bir `float64` yaklaşık 16 basamak tutar.
 
 ::: example ex:svd-lauchli
 Läuchli matrisinin,
@@ -87,11 +87,11 @@ Aynı dönme, birim matrisle başlayan $V$'nin $p$ ve $q$ sütunlarına da etki 
 3. | her $p < q$ çifti için
 4. | | $\mathbf{w}_p$ ve $\mathbf{w}_q$ ortogonal değilse $c$, $s$ değerlerini @eq:svd-jacobi-angle ile bulun
 5. | | $W$'nin ve $V$'nin $p$, $q$ sütunlarına dönmeyi uygulayın
-6. $\sigma_j > 0$ için $\sigma_j = \lVert \mathbf{w}_j \rVert$ ve $\mathbf{u}_j = \mathbf{w}_j/\sigma_j$ olsun
+6. $\sigma_j = \lVert \mathbf{w}_j \rVert$ ve $\sigma_j > 0$ için $\mathbf{u}_j = \mathbf{w}_j/\sigma_j$ olsun
 7. $\sigma_j$ değerlerini $U$ ve $V$ sütunlarıyla birlikte azalan sıraya dizin
 :::
 
-Go kodunda dönme üç iç çarpımı hesaplar ve iki sütunu döndürür. $|\gamma| \le \text{tol}\sqrt{\alpha\beta}$ ise ya da $\gamma$ bütün matrisin yuvarlama hataları düzeyindeyse çift ortogonal sayılır: yuvarlamaya kadar zaten sıfır olan sütunlar için daha fazla işe gerek yoktur.
+Go kodunda dönme üç iç çarpımı hesaplar ve iki sütunu döndürür. $|\gamma| \le \text{tol}\sqrt{\alpha\beta}$ ise ya da $\gamma$ bütün matrisin yuvarlama hataları düzeyindeyse çift ortogonal sayılır: yuvarlama hataları dışında zaten sıfır olan sütunlar için daha fazla işe gerek yoktur.
 
 ```go file=examples/A1/svd/svd.go region=rotate
 alpha, beta, gamma := 0.0, 0.0, 0.0 // the entries pp, qq, pq of U^T U
@@ -121,7 +121,7 @@ for i := range v {
 return true
 ```
 
-`SVD` fonksiyonu, en az sütun sayısı kadar satırı olan bir matris üzerinde çalışır. Geniş bir matris için $A^{\mathsf T} = V\Sigma^{\mathsf T}U^{\mathsf T}$ ayrışımını hesaplar ve $U$ ile $V$'nin rollerini değiştirir. Bütün bir tarama hiç dönme yapmayana kadar taramaları sürdürür, sonra tekil değerleri sütunların uzunlukları olarak okur.
+`SVD` fonksiyonu, en az sütun sayısı kadar satırı olan bir matris üzerinde çalışır. Geniş bir matris için $A^{\mathsf T} = V\Sigma^{\mathsf T}U^{\mathsf T}$ ayrışımını hesaplar ve $U$ ile $V$'nin rollerinin yerini değiştirir. Bütün bir tarama hiç dönme yapmayana kadar taramaları sürdürür, sonra tekil değerleri sütunların uzunlukları olarak okur.
 
 ```go file=examples/A1/svd/svd.go region=sweep
 m, n := len(a), len(a[0])

@@ -25,7 +25,7 @@ Bölüm 2'deki [[matrix-vector-product|matris-vektör çarpımı]], ağırlıkla
 
 $$ A\mathbf{x} = x_1 \mathbf{a}_1 + x_2 \mathbf{a}_2 + \dots + x_n \mathbf{a}_n . $$
 
-Yani $m \times n$ matris $A$, $\mathbb{R}^n$ içindeki her $\mathbf{x}$ vektörünü $\mathbb{R}^m$ içindeki bir $A\mathbf{x}$ vektörüne götürür. $\mathbf{x} \mapsto A\mathbf{x}$ dönüşümüne [matrisin dönüşümü]{.idx} deriz ve $A$'nın $\mathbb{R}^n$ üzerine etki ettiğini söyleriz. $j$. yerinde 1 olan standart birim vektörü, $\mathbf{x} = \mathbf{e}_j$ vektörünü alın. $\mathbf{a}_j$'nin ağırlığı dışında bütün ağırlıklar 0'dır, dolayısıyla
+Yani $m \times n$ matris $A$, $\mathbb{R}^n$ içindeki her $\mathbf{x}$ vektörünü $\mathbb{R}^m$ içindeki bir $A\mathbf{x}$ vektörüne götürür. $\mathbf{x} \mapsto A\mathbf{x}$ dönüşümüne [matrisin dönüşümü]{.idx} deriz ve $A$'nın $\mathbb{R}^n$ üzerinde etki ettiğini söyleriz. $j$. yerinde 1 olan standart birim vektörü, $\mathbf{x} = \mathbf{e}_j$ vektörünü alın. $\mathbf{a}_j$'nin ağırlığı dışında bütün ağırlıklar 0'dır, dolayısıyla
 
 $$ A\mathbf{e}_j = \mathbf{a}_j . $$ {#eq:columns-images}
 
@@ -41,15 +41,15 @@ $$ A\mathbf{x} = 1 \begin{bmatrix} 3 \\ 1 \end{bmatrix} + 2 \begin{bmatrix} 1 \\
 $\mathbf{x}$ vektörü, $\mathbf{e}_1$ boyunca bir adım ve $\mathbf{e}_2$ boyunca iki adımdır. Görüntüsü, @fig:columns-image içindeki gibi, $\mathbf{a}_1$ boyunca bir adım ve $\mathbf{a}_2$ boyunca iki adımdır. Dönüşüm ağırlıkları korur, okları değiştirir.
 :::
 
-Matrisin dönüşümü toplamları ve katları korur: @prop:mulvec-linear gereği $A(\mathbf{x} + \mathbf{y}) = A\mathbf{x} + A\mathbf{y}$ ve $A(c\mathbf{x}) = cA\mathbf{x}$. Bunun @fig:matrices-opening içinde görebileceğiniz üç sonucu vardır. Orijin yerinde kalır, çünkü $A\mathbf{0} = \mathbf{0}$. Bir $\mathbf{p} + t\mathbf{d}$ doğrusu, $A\mathbf{p} + tA\mathbf{d}$ noktalarının kümesine gider. Bu küme bir doğrudur, $A\mathbf{d} = \mathbf{0}$ ise tek bir noktadır. Bir doğru üzerinde eşit aralıklı duran noktalar, örneğin $\mathbf{p}$, $\mathbf{p} + \mathbf{d}$, $\mathbf{p} + 2\mathbf{d}$, eşit aralıklı kalır. Böylece kare bir ızgara paralelkenarlardan oluşan bir ızgaraya gider ya da çöker.
+Matrisin dönüşümü toplamları ve katları korur: @prop:mulvec-linear gereğince $A(\mathbf{x} + \mathbf{y}) = A\mathbf{x} + A\mathbf{y}$ ve $A(c\mathbf{x}) = cA\mathbf{x}$. Bunun @fig:matrices-opening içinde görebileceğiniz üç sonucu vardır. Orijin yerinde kalır, çünkü $A\mathbf{0} = \mathbf{0}$. Bir $\mathbf{p} + t\mathbf{d}$ doğrusu, $A\mathbf{p} + tA\mathbf{d}$ noktalarının kümesine gider. Bu küme bir doğrudur, $A\mathbf{d} = \mathbf{0}$ ise tek bir noktadır. Bir doğru üzerinde eşit aralıklı duran noktalar, örneğin $\mathbf{p}$, $\mathbf{p} + \mathbf{d}$, $\mathbf{p} + 2\mathbf{d}$, eşit aralıklı kalır. Böylece kare bir ızgara paralelkenarlardan oluşan bir ızgaraya gider ya da çöker.
 
 ## Düzlemin dönüşümlerinden bir galeri
 
-Aşağıdaki listedeki düzlemin her dönüşümü toplamları ve katları korur. @eq:columns-images gereği matrisinin ilk sütunu $\mathbf{e}_1$'in görüntüsü, ikinci sütunu $\mathbf{e}_2$'nin görüntüsüdür. @fig:map-gallery her dönüşümün bir ev üzerindeki etkisini gösteriyor.
+Düzlemin aşağıdaki listede yer alan her dönüşümü toplamları ve katları korur. @eq:columns-images gereğince matrisinin ilk sütunu $\mathbf{e}_1$'in görüntüsü, ikinci sütunu $\mathbf{e}_2$'nin görüntüsüdür. @fig:map-gallery her dönüşümün bir ev üzerindeki etkisini gösteriyor.
 
 1. $\theta$ açısıyla [dönme]{.idx}, $\mathbf{e}_1$'i $(\cos\theta, \sin\theta)$'ya, $\mathbf{e}_2$'yi $(-\sin\theta, \cos\theta)$'ya çevirir.
 2. $y = x$ doğrusuna göre [yansıma]{.idx}, $\mathbf{e}_1$ ile $\mathbf{e}_2$'yi birbiriyle değiştirir.
-3. [Kayma]{.idx}, $\mathbf{e}_1$'i korur ve $\mathbf{e}_2$'yi $(1, 1)$'e götürür. Noktalar sağa kayar ve kayma miktarı yüksekliklerle orantılıdır.
+3. [Kayma]{.idx}, $\mathbf{e}_1$'i korur ve $\mathbf{e}_2$'yi $(1, 1)$'e götürür. Noktalar sağa kayar ve kayma miktarı yükseklikleriyle orantılıdır.
 4. $x$ ekseni boyunca 2 katına uzatma, $\mathbf{e}_1$'i iki katına çıkarır ve $\mathbf{e}_2$'yi korur.
 5. $x$ eksenine [izdüşüm]{.idx}, $\mathbf{e}_1$'i korur ve $\mathbf{e}_2$'yi $\mathbf{0}$'a gönderir.
 

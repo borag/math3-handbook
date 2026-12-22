@@ -30,20 +30,20 @@ Gezgin her adımda $\alpha$ olasılığıyla rastgele bir bağlantıyı izler, $
 $$ G = \alpha M + \frac{1 - \alpha}{n} J , $$ {#eq:mk-google}
 burada $J = \mathbf{1}\mathbf{1}^{\mathsf T}$, 1'lerden oluşan $n \times n$ matristir. $\alpha$ sayısı [sönümleme çarpanı]{.idx}dır. Webin **PageRank**'i $G$'nin durağan durumudur.
 
-$G$'nin her sütunu, bir olasılık vektörünün $\alpha$ katı ile $\mathbf{1}/n$ olasılık vektörünün $(1 - \alpha)$ katının toplamıdır. Bu yüzden $G$ stokastiktir ve $G$'nin her elemanı en az $(1 - \alpha)/n > 0$ değerindedir. @thm:perron-positive gereği $G$'nin tek bir durağan durumu $\mathbf{r}$ vardır, elemanlarının hepsi pozitiftir ve $G$'nin zinciri her başlangıçtan $\mathbf{r}$'ye yakınsar. Sönümleme üç kusuru birden giderir. Hızı da denetler.
+$G$'nin her sütunu, bir olasılık vektörünün $\alpha$ katı ile $\mathbf{1}/n$ olasılık vektörünün $(1 - \alpha)$ katının toplamıdır. Bu yüzden $G$ stokastiktir ve $G$'nin her elemanı en az $(1 - \alpha)/n > 0$ değerindedir. @thm:perron-positive gereğince $G$'nin tek bir durağan durumu $\mathbf{r}$ vardır, elemanlarının hepsi pozitiftir ve $G$'nin zinciri her başlangıçtan $\mathbf{r}$'ye yakınsar. Sönümleme üç kusuru birden giderir. Hızı da denetler.
 
 ::: proposition prop:mk-pagerank-rate ($G$'nin ikinci özdeğeri)
 $M$ bir stokastik matris olsun, $0 \le \alpha < 1$ olsun ve $G$ @eq:mk-google ile verilsin. $G$'nin $1$'den farklı her $\lambda$ özdeğeri için $|\lambda| \le \alpha$ olur.
 :::
 
 ::: proof
-$\mathbf{v} \ne \mathbf{0}$ ve $\lambda \ne 1$ için $G\mathbf{v} = \lambda\mathbf{v}$ olsun. $\mathbf{1}^{\mathsf T}G = \mathbf{1}^{\mathsf T}$ olduğundan $\lambda\,\mathbf{1}^{\mathsf T}\mathbf{v} = \mathbf{1}^{\mathsf T}G\mathbf{v} = \mathbf{1}^{\mathsf T}\mathbf{v}$ elde ederiz ve böylece $\mathbf{1}^{\mathsf T}\mathbf{v} = 0$ olur. O zaman $J\mathbf{v} = \mathbf{1}(\mathbf{1}^{\mathsf T}\mathbf{v}) = \mathbf{0}$ ve $\lambda\mathbf{v} = G\mathbf{v} = \alpha M\mathbf{v}$ olur. $\lambda = 0$ ise ispatlanacak bir şey yoktur. Değilse $\alpha \ne 0$ olur ve $\mathbf{v}$, $M$'nin $\lambda/\alpha$ özdeğerine ait bir özvektörüdür. @thm:stochastic-eigenvalue gereği $|\lambda/\alpha| \le 1$ olur.
+$\mathbf{v} \ne \mathbf{0}$ ve $\lambda \ne 1$ için $G\mathbf{v} = \lambda\mathbf{v}$ olsun. $\mathbf{1}^{\mathsf T}G = \mathbf{1}^{\mathsf T}$ olduğundan $\lambda\,\mathbf{1}^{\mathsf T}\mathbf{v} = \mathbf{1}^{\mathsf T}G\mathbf{v} = \mathbf{1}^{\mathsf T}\mathbf{v}$ elde ederiz ve böylece $\mathbf{1}^{\mathsf T}\mathbf{v} = 0$ olur. O zaman $J\mathbf{v} = \mathbf{1}(\mathbf{1}^{\mathsf T}\mathbf{v}) = \mathbf{0}$ ve $\lambda\mathbf{v} = G\mathbf{v} = \alpha M\mathbf{v}$ olur. $\lambda = 0$ ise ispatlanacak bir şey yoktur. Değilse $\alpha \ne 0$ olur ve $\mathbf{v}$, $M$'nin $\lambda/\alpha$ özdeğerine ait bir özvektörüdür. @thm:stochastic-eigenvalue gereğince $|\lambda/\alpha| \le 1$ olur.
 :::
 
 ::: lean prop:mk-pagerank-rate
 :::
 
-@eq:mk-expansion gereği $G$ üzerinde kuvvet yöntemi, web ne olursa olsun, her adımda hatayı en az $\alpha$ çarpanı kadar azaltır. $\alpha = 0.85$ ile elli adım hatayı $0.85^{50} \approx 3 \cdot 10^{-4}$ kat, 142 adım ise $10^{-10}$ kat azaltır. Bu, sekiz sayfalık bir web için de milyarlarca sayfalık bir web için de geçerlidir.
+@eq:mk-expansion gereğince $G$ üzerinde kuvvet yöntemi, web ne olursa olsun, her adımda hatayı en çok $\alpha$ katına indirir. $\alpha = 0.85$ ile elli adım hatayı $0.85^{50} \approx 3 \cdot 10^{-4}$ katına, 142 adım ise $10^{-10}$ katına indirir. Bu, sekiz sayfalık bir web için de milyarlarca sayfalık bir web için de geçerlidir.
 
 ::: example ex:mk-four-damped (Sönümlemeli dört sayfa)
 @ex:mk-four-pages içindeki web ve $\alpha = 0.85$ için $G$'nin her elemanı $0.85\,m_{ij} + 0.0375$ olur. $\mathbf{1}/4$ vektöründen başlayan kuvvet yöntemi şunu verir:
@@ -93,7 +93,7 @@ return Iterate(g, x, tol, max) // the entries stay positive and add up to 1
 @fig:pagerank-web sekiz sayfalık bir webi ve sıralarını gösteriyor. @fig:pagerank-convergence yöntemin hızını üç sönümleme çarpanı için ölçüyor. Bu web için $G$'nin ikinci özdeğerinin büyüklüğü tam olarak $\alpha$'dır, çünkü 5 ile 8 arasındaki sayfalar yalnızca kendi aralarında bağlantı verir ve aralarındaki gezgin 5. sayfa ile diğerleri arasında gidip gelir. Böylece @prop:mk-pagerank-rate içindeki sınır keskindir.
 
 ::: figure fig:pagerank-web {fig=a1-pagerank-web width=0.75}
-Sekiz sayfalık bir web. Her ok bir bağlantıdır ve her dairenin alanı, $\alpha = 0.85$ için sayfasının PageRank'iyle orantılıdır. 5 ile 8 arasındaki sayfalar yalnızca kendi aralarında bağlantı verir. 5. sayfa 4, 6, 7 ve 8. sayfaların bağlantılarını toplar ve 0.31 ile en büyük sıraya sahiptir.
+Sekiz sayfalık bir web. Her ok bir bağlantıdır ve her diskin alanı, $\alpha = 0.85$ için sayfasının PageRank'iyle orantılıdır. 5 ile 8 arasındaki sayfalar yalnızca kendi aralarında bağlantı verir. 5. sayfa 4, 6, 7 ve 8. sayfaların bağlantılarını toplar ve 0.31 ile en büyük sıraya sahiptir.
 :::
 
 ::: figure fig:pagerank-convergence {fig=a1-pagerank-convergence width=0.7}

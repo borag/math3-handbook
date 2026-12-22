@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir tekne $\mathbf{p} = (1, 3)$ noktasından başlar ve her saatte $\mathbf{d} = (2, -1)$ kadar ilerler. $t$ saat sonra $\mathbf{p} + t\mathbf{d} = (1 + 2t, 3 - t)$ noktasındadır. $t$ negatif olunca teknenin başlangıçtan önce nerede olduğunu görürüz. @fig:line-parametric, $t = -1, 0, 1, 2, 3$ için yerleri işaretliyor. Hepsi tek bir doğru üzerindedir.
+Bir tekne $\mathbf{p} = (1, 3)$ noktasından başlar ve her saatte $\mathbf{d} = (2, -1)$ kadar ilerler. $t$ saat sonra $\mathbf{p} + t\mathbf{d} = (1 + 2t, 3 - t)$ noktasındadır. $t$ negatif olunca teknenin başlangıçtan önce nerede olduğunu görürüz. @fig:line-parametric, $t = -1, 0, 1, 2, 3$ için yerleri işaretliyor. Hepsi aynı doğru üzerindedir.
 
 ::: figure fig:line-parametric {fig=a1-line-parametric width=0.7}
 $\mathbf{p} = (1, 3)$ noktasından geçen ve $\mathbf{d} = (2, -1)$ yönündeki doğru. Noktalar, $t = -1, 0, 1, 2, 3$ için $\mathbf{p} + t\mathbf{d}$ noktalarıdır. Aynı doğru, $x + 2y = 7$ denkleminin çözüm kümesidir.
@@ -24,7 +24,7 @@ Tekne doğrusunun okul biçimi tek bir denklemdir. $(x, y) = (1 + 2t, 3 - t)$ no
 
 ## Bir düzlemin normal denklemi
 
-Uzayda bu türden bir denklem bir düzlem verir. Bir masa tablasını ve üzerinde dik duran bir kalemi düşünün. Masa tablasında yatan her ok kaleme ortogonaldir. Bu yüzden bir $\mathbf{x}$ noktası, $\mathbf{p}$ noktasından geçen düzlemin üzerindedir ancak ve ancak $\mathbf{n} \cdot (\mathbf{x} - \mathbf{p}) = 0$ ise. Burada $\mathbf{n}$ kalemin yönüdür. Bu, $c = \mathbf{n} \cdot \mathbf{p}$ sayısıyla $\mathbf{n} \cdot \mathbf{x} = c$ denklemidir.
+Uzayda bu türden bir denklem bir düzlem verir. Bir masa tablasını ve üzerinde dik duran bir kalemi düşünün. Masa tablasında yatan her ok kaleme ortogonaldir. Bu yüzden bir $\mathbf{x}$ noktası, ancak ve ancak $\mathbf{n} \cdot (\mathbf{x} - \mathbf{p}) = 0$ ise $\mathbf{p}$ noktasından geçen düzlemin üzerindedir. Burada $\mathbf{n}$ kalemin yönüdür. Bu, $c = \mathbf{n} \cdot \mathbf{p}$ sayısıyla $\mathbf{n} \cdot \mathbf{x} = c$ denklemidir.
 
 ::: definition def:plane (Düzlem)
 $\mathbf{n}$, $\mathbb{R}^3$ içinde $\mathbf{n} \neq \mathbf{0}$ olan bir vektör ve $c$ bir gerçek sayı olsun. $\mathbf{n} \cdot \mathbf{x} = c$ denklemiyle verilen **düzlem** (plane), şu kümedir:
@@ -60,9 +60,9 @@ $$ \lVert \mathbf{q} - \mathbf{x} \rVert \geq \lVert \mathbf{q} - \mathbf{f} \rV
 :::
 
 ::: proof
-$s = (\mathbf{n} \cdot \mathbf{q} - c) / \lVert \mathbf{n} \rVert^2$ olsun, böylece $\mathbf{f} = \mathbf{q} - s\mathbf{n}$ olur. O zaman $\mathbf{n} \cdot \mathbf{f} = \mathbf{n} \cdot \mathbf{q} - s\, \mathbf{n} \cdot \mathbf{n} = \mathbf{n} \cdot \mathbf{q} - (\mathbf{n} \cdot \mathbf{q} - c) = c$ olur, yani $\mathbf{f}$, $H$ içindedir. $\mathbf{x}$, $H$ içinde olsun. O zaman $\mathbf{n} \cdot (\mathbf{f} - \mathbf{x}) = c - c = 0$ olur, dolayısıyla $\mathbf{q} - \mathbf{f} = s\mathbf{n}$, $\mathbf{f} - \mathbf{x}$ vektörüne ortogonaldir. @prop:pythagoras gereği
+$s = (\mathbf{n} \cdot \mathbf{q} - c) / \lVert \mathbf{n} \rVert^2$ olsun, böylece $\mathbf{f} = \mathbf{q} - s\mathbf{n}$ olur. O zaman $\mathbf{n} \cdot \mathbf{f} = \mathbf{n} \cdot \mathbf{q} - s\, \mathbf{n} \cdot \mathbf{n} = \mathbf{n} \cdot \mathbf{q} - (\mathbf{n} \cdot \mathbf{q} - c) = c$ olur, yani $\mathbf{f}$, $H$ içindedir. $\mathbf{x}$, $H$ içinde olsun. O zaman $\mathbf{n} \cdot (\mathbf{f} - \mathbf{x}) = c - c = 0$ olur, dolayısıyla $\mathbf{q} - \mathbf{f} = s\mathbf{n}$, $\mathbf{f} - \mathbf{x}$ vektörüne ortogonaldir. @prop:pythagoras gereğince
 $$ \lVert \mathbf{q} - \mathbf{x} \rVert^2 = \lVert \mathbf{q} - \mathbf{f} \rVert^2 + \lVert \mathbf{f} - \mathbf{x} \rVert^2 \geq \lVert \mathbf{q} - \mathbf{f} \rVert^2 . $$
-Son olarak @prop:length-rules gereği $\lVert \mathbf{q} - \mathbf{f} \rVert = |s| \, \lVert \mathbf{n} \rVert = |\mathbf{n} \cdot \mathbf{q} - c| / \lVert \mathbf{n} \rVert$ olur.
+Son olarak @prop:length-rules gereğince $\lVert \mathbf{q} - \mathbf{f} \rVert = |s| \, \lVert \mathbf{n} \rVert = |\mathbf{n} \cdot \mathbf{q} - c| / \lVert \mathbf{n} \rVert$ olur.
 :::
 
 $|\mathbf{n} \cdot \mathbf{q} - c| / \lVert \mathbf{n} \rVert$ sayısı, [noktanın düzleme uzaklığı]{.idx}dır ve $\mathbf{f}$ [dikme ayağı]{.idx}dır. İspat, $\mathbf{f}$'nin tek en yakın nokta olduğunu gösterir: eşitsizlik ancak $\mathbf{f} - \mathbf{x} = \mathbf{0}$ iken eşitliğe dönüşür.

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemin bir dönüşümünü yapın, sonra bir başkasını yapın. Sonuç yine toplamları ve katları koruyan bir dönüşümdür, bu yüzden @rem:every-linear-map uyarınca bir matrisi vardır. Bu kısım o matrisi bulur. Ona iki matrisin çarpımı diyoruz ve çarpımın bütün kuralı bu tek fikirden çıkar.
+Düzlemin bir dönüşümünü yapın, sonra bir başkasını yapın. Sonuç yine toplamları ve katları koruyan bir dönüşümdür, bu yüzden @rem:every-linear-map gereğince bir matrisi vardır. Bu kısım o matrisi bulur. Ona iki matrisin çarpımı diyoruz ve çarpımın bütün kuralı bu tek fikirden çıkar.
 
 ## Bileşke olarak çarpım
 
-$B$ bir $n \times p$ matrisi, $A$ bir $m \times n$ matrisi olsun. $B$'nin dönüşümü $\mathbb{R}^p$'yi $\mathbb{R}^n$'ye, $A$'nın dönüşümü $\mathbb{R}^n$'yi $\mathbb{R}^m$'ye götürür. Böylece önce $B$'yi, sonra $A$'yı uygulayabiliriz: $\mathbf{x} \mapsto A(B\mathbf{x})$. @eq:columns-images uyarınca bu dönüşümün matrisinin $j$. sütunu $\mathbf{e}_j$'nin görüntüsüdür, bu da $A(B\mathbf{e}_j) = A\mathbf{b}_j$ olur.
+$B$ bir $n \times p$ matrisi, $A$ bir $m \times n$ matrisi olsun. $B$'nin dönüşümü $\mathbb{R}^p$'yi $\mathbb{R}^n$'ye, $A$'nın dönüşümü $\mathbb{R}^n$'yi $\mathbb{R}^m$'ye götürür. Böylece önce $B$'yi, sonra $A$'yı uygulayabiliriz: $\mathbf{x} \mapsto A(B\mathbf{x})$. @eq:columns-images gereğince bu dönüşümün matrisinin $j$. sütunu $\mathbf{e}_j$'nin görüntüsüdür, bu da $A(B\mathbf{e}_j) = A\mathbf{b}_j$ olur.
 
 ::: definition def:matrix-product (Matris çarpımı)
 $A$ bir $m \times n$ matrisi, $B$ sütunları $\mathbf{b}_1, \dots, \mathbf{b}_p$ olan bir $n \times p$ matrisi olsun. $AB$ **matris çarpımı** (matrix product), sütunları $A\mathbf{b}_1, \dots, A\mathbf{b}_p$ olan $m \times p$ matrisidir:
@@ -25,7 +25,7 @@ Yani $AB$'nin dönüşümü, önce $B$'nin sonra $A$'nın dönüşümüdür.
 :::
 
 ::: proof
-$\mathbf{x} = x_1\mathbf{e}_1 + \dots + x_p\mathbf{e}_p$ yazın. O zaman $B\mathbf{x} = x_1\mathbf{b}_1 + \dots + x_p\mathbf{b}_p$ olur. @prop:mulvec-linear uyarınca $A$'nın dönüşümü toplamları ve katları korur, bu yüzden
+$\mathbf{x} = x_1\mathbf{e}_1 + \dots + x_p\mathbf{e}_p$ yazın. O zaman $B\mathbf{x} = x_1\mathbf{b}_1 + \dots + x_p\mathbf{b}_p$ olur. @prop:mulvec-linear gereğince $A$'nın dönüşümü toplamları ve katları korur, bu yüzden
 $$ A(B\mathbf{x}) = x_1 A\mathbf{b}_1 + \dots + x_p A\mathbf{b}_p . $$
 Sağ taraf, $AB$'nin sütunlarının $x_1, \dots, x_p$ ağırlıklarıyla doğrusal bileşimidir, yani $(AB)\mathbf{x}$'tir.
 :::

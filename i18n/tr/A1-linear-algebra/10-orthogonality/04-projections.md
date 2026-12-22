@@ -10,7 +10,7 @@ Bir tarlada $\mathbf{b}$ noktasında durun ve orijinden geçen düz bir yolun si
 
 ## Bir doğru üzerine izdüşüm
 
-Doğru, sıfırdan farklı bir $\mathbf{a}$ vektörü tarafından gerilsin. $\mathbf{p}$ noktası bir $\hat{t}\mathbf{a}$ katıdır ve $\mathbf{e} = \mathbf{b} - \hat{t}\mathbf{a}$ hatası $\mathbf{a}$'ya ortogonal olmalıdır:
+Doğru, sıfırdan farklı bir $\mathbf{a}$ vektörü tarafından gerilsin. $\mathbf{p}$ noktası $\mathbf{a}$'nın bir $\hat{t}\mathbf{a}$ katıdır ve $\mathbf{e} = \mathbf{b} - \hat{t}\mathbf{a}$ hatası $\mathbf{a}$'ya ortogonal olmalıdır:
 $$ \langle \mathbf{b} - \hat{t}\mathbf{a}, \mathbf{a} \rangle = 0, \qquad \hat{t} = \frac{\langle \mathbf{b}, \mathbf{a} \rangle}{\langle \mathbf{a}, \mathbf{a} \rangle}, \qquad \mathbf{p} = \frac{\langle \mathbf{b}, \mathbf{a} \rangle}{\langle \mathbf{a}, \mathbf{a} \rangle}\mathbf{a} . $$ {#eq:orth-project-line}
 Bu, @sec:dot-length-angle kısmındaki izdüşümdür ve $\hat t$ sayısı, @thm:orth-cauchy-schwarz teoreminin ispatında görünen sayıdır. Standart iç çarpımlı $\mathbb{R}^m$ içinde $\mathbf{p} = \mathbf{a}(\mathbf{a}^{\mathsf T}\mathbf{b}) / (\mathbf{a}^{\mathsf T}\mathbf{a}) = P\mathbf{b}$ olur; burada matris şudur:
 $$ P = \frac{\mathbf{a}\mathbf{a}^{\mathsf T}}{\mathbf{a}^{\mathsf T}\mathbf{a}} . $$ {#eq:orth-line-matrix}
@@ -31,7 +31,7 @@ $\mathbf{b} = (1, 3)$ vektörünün $\mathbf{a} = (2, 1)$ içinden geçen doğru
 $W$, bir iç çarpım uzayı $V$'nin bir alt uzayı olsun ve $\mathbf{b}$, $V$ içinde olsun. $\mathbf{p}$ vektörü $W$ içinde ve $\mathbf{b} - \mathbf{p}$ vektörü $W^{\perp}$ içinde ise $\mathbf{p}$ vektörüne $\mathbf{b}$'nin $W$ üzerine **ortogonal izdüşüm**ü (orthogonal projection) denir.
 :::
 
-Böyle bir $\mathbf{p}$ en çok bir tanedir. $\mathbf{p}$ ve $\mathbf{p}'$ ikisi de uygunsa $\mathbf{p} - \mathbf{p}' = (\mathbf{b} - \mathbf{p}') - (\mathbf{b} - \mathbf{p})$ vektörü hem $W$ içinde hem $W^{\perp}$ içindedir, dolayısıyla @prop:orth-complement-subspace gereği $\mathbf{0}$'dır. $W$'nin bir ortonormal tabanı varsa izdüşüm vardır ve bir formül onu verir.
+Böyle bir $\mathbf{p}$ en çok bir tanedir. $\mathbf{p}$ ve $\mathbf{p}'$ ikisi de uygunsa $\mathbf{p} - \mathbf{p}' = (\mathbf{b} - \mathbf{p}') - (\mathbf{b} - \mathbf{p})$ vektörü hem $W$ içinde hem $W^{\perp}$ içindedir, dolayısıyla @prop:orth-complement-subspace gereğince $\mathbf{0}$'dır. $W$'nin bir ortonormal tabanı varsa izdüşüm vardır ve bir formül onu verir.
 
 ::: proposition prop:orth-projection-formula (Ortonormal tabanla izdüşüm)
 $\mathbf{q}_1, \dots, \mathbf{q}_k$, $V$'nin bir $W$ alt uzayının ortonormal tabanı olsun. $V$ içindeki her $\mathbf{b}$ için, $\mathbf{b}$'nin $W$ üzerine ortogonal izdüşümü şudur:
@@ -41,10 +41,10 @@ $$ \mathbf{p} = \langle \mathbf{b}, \mathbf{q}_1 \rangle \mathbf{q}_1 + \dots + 
 ::: proof
 $\mathbf{p}$ vektörü $\mathbf{q}_i$'lerin bir bileşimidir, bu yüzden $W$ içindedir. Her $j$ için
 $$ \langle \mathbf{b} - \mathbf{p}, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \sum_{i=1}^{k} \langle \mathbf{b}, \mathbf{q}_i \rangle \langle \mathbf{q}_i, \mathbf{q}_j \rangle = \langle \mathbf{b}, \mathbf{q}_j \rangle - \langle \mathbf{b}, \mathbf{q}_j \rangle = 0 , $$
-çünkü yalnızca $i = j$ terimi kalır. Yani $\mathbf{b} - \mathbf{p}$ her $\mathbf{q}_j$'ye ortogonaldir ve @prop:orth-complement-subspace önermesinin 2. kısmı gereği $W^{\perp}$ içindedir.
+çünkü yalnızca $i = j$ terimi kalır. Yani $\mathbf{b} - \mathbf{p}$ her $\mathbf{q}_j$'ye ortogonaldir ve @prop:orth-complement-subspace önermesinin 2. maddesi gereğince $W^{\perp}$ içindedir.
 :::
 
-@eq:orth-projection içindeki her terim, $\mathbf{b}$'nin tek bir $\mathbf{q}_i$ doğrusu üzerine izdüşümüdür. Ortonormal bir tabanda, doğrular üzerindeki izdüşümlerin toplamı alt uzay üzerindeki izdüşümü verir. $\mathbf{b}$, $W$ içindeyse $\mathbf{p} = \mathbf{b}$ olur ve @eq:orth-projection yine @eq:orth-coordinates olur. @sec:gram-schmidt, her sonlu boyutlu alt uzayın bir ortonormal tabanı olduğunu gösterir, dolayısıyla izdüşüm orada her zaman vardır.
+@eq:orth-projection içindeki her terim, $\mathbf{b}$'nin bir $\mathbf{q}_i$ doğrusu üzerine izdüşümüdür. Ortonormal bir tabanda, doğrular üzerindeki izdüşümlerin toplamı alt uzay üzerindeki izdüşümü verir. $\mathbf{b}$, $W$ içindeyse $\mathbf{p} = \mathbf{b}$ olur ve @eq:orth-projection yine @eq:orth-coordinates olur. @sec:gram-schmidt, her sonlu boyutlu alt uzayın bir ortonormal tabanı olduğunu gösterir, dolayısıyla izdüşüm orada her zaman vardır.
 
 ## Normal denklemler
 
@@ -60,7 +60,7 @@ $$ \mathbf{p} = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b} . $$ {#eq:orth-pro
 ::: proof
 $A\mathbf{x} = \mathbf{0}$ ise $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ olur. Tersine, $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ ise
 $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T}(A\mathbf{x}) = \lVert A\mathbf{x} \rVert^2 , $$
-yani $A\mathbf{x} = \mathbf{0}$ olur. $A$'nın sütunları bağımsızsa @prop:independence-test gereği $N(A) = \{\mathbf{0}\}$ olur, dolayısıyla kare matris $A^{\mathsf T}A$'nın yalnızca sıfır çözümü vardır ve tersinirdir. O zaman $\hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$, @eq:orth-normal-equations denklemini çözer ve $A\hat{\mathbf{x}}$ vektörü $C(A)$ içindedir, $\mathbf{b} - A\hat{\mathbf{x}}$ ise $C(A)^{\perp}$ içindedir.
+yani $A\mathbf{x} = \mathbf{0}$ olur. $A$'nın sütunları bağımsızsa @prop:independence-test gereğince $N(A) = \{\mathbf{0}\}$ olur, dolayısıyla kare matris $A^{\mathsf T}A$'nın yalnızca sıfır çözümü vardır ve tersinirdir. O zaman $\hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}$, @eq:orth-normal-equations denklemini çözer ve $A\hat{\mathbf{x}}$ vektörü $C(A)$ içindedir, $\mathbf{b} - A\hat{\mathbf{x}}$ ise $C(A)^{\perp}$ içindedir.
 :::
 
 $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ matrisi, $C(A)$ üzerine **izdüşüm matrisi**dir (projection matrix). Tek bir $\mathbf{a}$ sütunu için bu @eq:orth-line-matrix olur. $A = Q$'nun sütunları ortonormalse $Q^{\mathsf T}Q = I$ olur ve formül $P = QQ^{\mathsf T}$ biçimine gelir. Bu, @eq:orth-projection eşitliğinin matris biçimidir: $QQ^{\mathsf T}\mathbf{b} = \sum \mathbf{q}_i(\mathbf{q}_i^{\mathsf T}\mathbf{b})$.
@@ -70,7 +70,7 @@ $P$, $\mathbb{R}^m$ içindeki bir $W = C(A)$ alt uzayı üzerine izdüşüm matr
 :::
 
 ::: proof
-Simetrik olan $G = A^{\mathsf T}A$ ile, $P^2 = AG^{-1}(A^{\mathsf T}A)G^{-1}A^{\mathsf T} = AG^{-1}A^{\mathsf T} = P$ olur. @prop:transpose-product gereği $P^{\mathsf T} = (A^{\mathsf T})^{\mathsf T}(G^{-1})^{\mathsf T}A^{\mathsf T} = AG^{-1}A^{\mathsf T}$ olur, çünkü simetrik bir matrisin tersi simetriktir. Son iddialar için, $(I - P)\mathbf{b} = \mathbf{b} - P\mathbf{b}$ vektörü $W^{\perp}$ içindedir ve $\mathbf{b} - (I - P)\mathbf{b} = P\mathbf{b}$ vektörü $W \subseteq (W^{\perp})^{\perp}$ içindedir. Yani $(I - P)\mathbf{b}$, $\mathbf{b}$'nin $W^{\perp}$ üzerine izdüşümüdür.
+Simetrik olan $G = A^{\mathsf T}A$ ile, $P^2 = AG^{-1}(A^{\mathsf T}A)G^{-1}A^{\mathsf T} = AG^{-1}A^{\mathsf T} = P$ olur. @prop:transpose-product gereğince $P^{\mathsf T} = (A^{\mathsf T})^{\mathsf T}(G^{-1})^{\mathsf T}A^{\mathsf T} = AG^{-1}A^{\mathsf T}$ olur, çünkü simetrik bir matrisin tersi simetriktir. Son iddialar için, $(I - P)\mathbf{b} = \mathbf{b} - P\mathbf{b}$ vektörü $W^{\perp}$ içindedir ve $\mathbf{b} - (I - P)\mathbf{b} = P\mathbf{b}$ vektörü $W \subseteq (W^{\perp})^{\perp}$ içindedir. Yani $(I - P)\mathbf{b}$, $\mathbf{b}$'nin $W^{\perp}$ üzerine izdüşümüdür.
 :::
 
 $P^2 = P$, ikinci bir izdüşümün hiçbir şeyi değiştirmediğini söyler, çünkü $P\mathbf{b}$ zaten $W$ içindedir.
@@ -97,14 +97,14 @@ Yani $W$ içindeki her $\mathbf{w} \neq \mathbf{p}$ için $\lVert \mathbf{b} - \
 @fig:best-approximation ispatın dik üçgenini gösteriyor.
 
 ::: proof
-$\mathbf{b} - \mathbf{w} = (\mathbf{b} - \mathbf{p}) + (\mathbf{p} - \mathbf{w})$ yazın. İlk kısım $W^{\perp}$ içindedir, ikinci kısım ise $W$ içindedir, çünkü $\mathbf{p}$ ve $\mathbf{w}$ oradadır. Yani iki kısım ortogonaldir ve @prop:orth-pythagoras denklemi verir. $\mathbf{w} \neq \mathbf{p}$ ise son terim pozitiftir.
+$\mathbf{b} - \mathbf{w} = (\mathbf{b} - \mathbf{p}) + (\mathbf{p} - \mathbf{w})$ yazın. İlk parça $W^{\perp}$ içindedir, ikinci parça ise $W$ içindedir, çünkü $\mathbf{p}$ ve $\mathbf{w}$ oradadır. Yani iki parça ortogonaldir ve @prop:orth-pythagoras denklemi verir. $\mathbf{w} \neq \mathbf{p}$ ise son terim pozitiftir.
 :::
 
 ::: figure fig:best-approximation {fig=a1-best-approximation width=0.6}
 $W$'nin $\mathbf{p}$'den farklı her $\mathbf{w}$ noktası, $\mathbf{b}$'ye $\mathbf{p}$'den daha uzaktır. $\mathbf{b}$, $\mathbf{p}$ ve $\mathbf{w}$ noktaları, dik açısı $\mathbf{p}$'de olan bir dik üçgen oluşturur ve $\lVert \mathbf{b} - \mathbf{w} \rVert$ onun uzun kenarıdır.
 :::
 
-Teorem her iç çarpım uzayında geçerlidir, bu yüzden en yakın fonksiyonu da bulur. $[0, 1]$ üzerindeki sürekli fonksiyonlar uzayında, $f(x) = x$ fonksiyonuna en yakın sabit, sabitler üzerine izdüşümdür: 1 sabitinin uzunluğu 1'dir, bu yüzden $\mathbf{p} = \langle x, 1 \rangle \cdot 1 = \tfrac12$ olur. Hiçbir sabit, $x$ ile arasında $\tfrac12$'den daha küçük bir ortalama kare farkı vermez. Bölüm 11 fonksiyonları polinomların ve trigonometrik toplamların uzayları üzerine izdüşürür.
+Teorem her iç çarpım uzayında geçerlidir, bu yüzden en yakın fonksiyonu da bulur. $[0, 1]$ üzerindeki sürekli fonksiyonlar uzayında, $f(x) = x$ fonksiyonuna en yakın sabit, sabitler üzerine izdüşümdür: 1 sabitinin uzunluğu 1'dir, bu yüzden $\mathbf{p} = \langle x, 1 \rangle \cdot 1 = \tfrac12$ olur. Hiçbir sabitin $x$ ile arasındaki ortalama kare farkı, $\tfrac12$ sabitininkinden daha küçük değildir. Bölüm 11 fonksiyonları polinomların ve trigonometrik toplamların uzayları üzerine izdüşürür.
 
 ## Bir izdüşümü hesaplamak
 
@@ -131,10 +131,10 @@ for i := range q[0] {
 return p, nil
 ```
 
-@eq:orth-normal-equations normal denklemlerini yok etme ile de çözebilirsiniz. Küçük, tam bir örnek için bu en hızlı yoldur. Kayan noktada, $A$'nın sütunları bağımlıya yakın olduğunda doğruluk kaybeder ve bunun nedenini @sec:householder ile Bölüm 11 açıklar.
+@eq:orth-normal-equations normal denklemlerini yok etme ile de çözebilirsiniz. Küçük ve kesin hesaplı bir örnek için bu en hızlı yoldur. Kayan noktada, $A$'nın sütunları bağımlıya yakın olduğunda doğruluk kaybeder ve bunun nedenini @sec:householder ile Bölüm 11 açıklar.
 
 ::: pitfall pit:orth-sum-needs-orthogonal
-Doğrular üzerindeki izdüşümlerin toplamı, alt uzay üzerindeki izdüşümü yalnızca ortogonal bir tabanda verir. @ex:orth-project-plane içindeki düzlem için, $\mathbf{b} = (2, 2, 3)$ vektörünün $\mathbf{a}_1$ ve $\mathbf{a}_2$ doğruları üzerindeki izdüşümleri $2\mathbf{a}_1 = (2, 2, 0)$ ve $\tfrac52\mathbf{a}_2 = (0, \tfrac52, \tfrac52)$'dir. Toplamları $(2, \tfrac92, \tfrac52)$, $(1, 3, 2)$ değildir. $\mathbf{a}_1$ ve $\mathbf{a}_2$ vektörleri ortogonal değildir, çünkü $\mathbf{a}_1 \cdot \mathbf{a}_2 = 1$.
+Doğrular üzerindeki izdüşümlerin toplamı, alt uzay üzerindeki izdüşümü yalnızca ortogonal bir tabanda verir. @ex:orth-project-plane içindeki düzlem için, $\mathbf{b} = (2, 2, 3)$ vektörünün $\mathbf{a}_1$ ve $\mathbf{a}_2$ doğruları üzerindeki izdüşümleri $2\mathbf{a}_1 = (2, 2, 0)$ ve $\tfrac52\mathbf{a}_2 = (0, \tfrac52, \tfrac52)$'dir. Toplamları olan $(2, \tfrac92, \tfrac52)$ vektörü $(1, 3, 2)$'ye eşit değildir. $\mathbf{a}_1$ ve $\mathbf{a}_2$ vektörleri ortogonal değildir, çünkü $\mathbf{a}_1 \cdot \mathbf{a}_2 = 1$.
 :::
 
 ::: pitfall pit:orth-projection-not-invertible

@@ -106,7 +106,7 @@ $T \colon V \to W$ ve $S \colon W \to U$ doğrusal olsun ve $V$ sonlu boyutlu ol
 
 1. $\operatorname{rank}(ST) \le \operatorname{rank} S$ ve $\operatorname{rank}(ST) \le \operatorname{rank} T$ olduğunu ispatlayın.
 2. Buradan matrisler için $\operatorname{rank}(AB) \le \min(\operatorname{rank} A, \operatorname{rank} B)$ sonucunu çıkarın.
-3. $AB = 0$ olan, rankı 1 olan $2 \times 2$ matrisler $A$ ve $B$ bulun.
+3. Rankları 1 olan ve $AB = 0$ koşulunu sağlayan $2 \times 2$ boyutlu $A$ ve $B$ matrislerini bulun.
 :::
 
 ::: exercise exr:st-and-ts {level=3 lean=true}
@@ -123,14 +123,14 @@ $V$ ve $W$'nin sırasıyla $n$ vektörlü $\mathcal{B}$ ve $m$ vektörlü $\math
 
 1. $T \mapsto [T]_{\mathcal{C}\mathcal{B}}$ dönüşümünün $\mathcal{L}(V, W)$ uzayından $\mathbb{R}^{m \times n}$ uzayına bir izomorfizma olduğunu gösterin.
 2. Buradan $\dim \mathcal{L}(V, W) = mn$ sonucunu çıkarın.
-3. Bir elemanı 1, diğer bütün elemanları 0 olan matrislere karşılık gelen doğrusal dönüşümleri tanımlayın.
+3. Bir elemanı 1, diğer bütün elemanları 0 olan matrislere karşılık gelen doğrusal dönüşümleri betimleyin.
 :::
 
 ::: exercise exr:rank-normal-form {level=3}
 $T \colon V \to W$, rankı $r$ olan doğrusal bir dönüşüm olsun ve $\dim V = n$, $\dim W = m$ olsun.
 
-1. $V$'nin $\mathcal{B}$ ve $W$'nin $\mathcal{C}$ öyle tabanlarını bulun ki $[T]_{\mathcal{C}\mathcal{B}}$ matrisinin $(1, 1), \dots, (r, r)$ yerlerindeki elemanları $1$, diğer bütün elemanları $0$ olsun. @thm:rank-nullity-maps teoreminin ispatını kullanın.
-2. Buradan, $m \times n$ boyutlu iki $A$ ve $B$ matrisinin rankının aynı olmasının, ancak ve ancak tersinir $P$ ve $Q$ matrisleri için $B = Q^{-1}AP$ olmasına denk olduğunu çıkarın.
+1. $V$'nin bir $\mathcal{B}$ ve $W$'nin bir $\mathcal{C}$ tabanını öyle bulun ki $[T]_{\mathcal{C}\mathcal{B}}$ matrisinin $(1, 1), \dots, (r, r)$ yerlerindeki elemanları $1$, diğer bütün elemanları $0$ olsun. @thm:rank-nullity-maps teoreminin ispatını kullanın.
+2. Buradan, $m \times n$ boyutlu iki $A$ ve $B$ matrisinin rankının aynı olmasının, tersinir $P$ ve $Q$ matrisleri için $B = Q^{-1}AP$ olmasına denk olduğunu çıkarın.
 :::
 
 ::: exercise exr:hermite-interpolation {level=3}

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir sensör, periyodik bir sinyali her periyotta 32 kez kaydediyor. Sinyali birkaç dalga ile, yani bir sabit ve bazı $\cos jt$ ile $\sin jt$ terimleriyle tarif etmek istiyorsunuz ve 32 okumaya en yakın tarifi arıyorsunuz. Bu, $2n + 1$ bilinmeyen katsayılı bir en küçük kareler problemidir. Matrisinin özel bir özelliği vardır: sütunları ortogonaldir, bu yüzden normal denklemler köşegendir ve her katsayı tek bir iç çarpımdır.
+Bir sensör, periyodik bir sinyali her periyotta 32 kez kaydediyor. Sinyali birkaç dalga ile, yani bir sabit ve bazı $\cos jt$ ile $\sin jt$ terimleriyle betimlemek istiyorsunuz ve 32 okumaya en yakın betimlemeyi arıyorsunuz. Bu, $2n + 1$ bilinmeyen katsayılı bir en küçük kareler problemidir. Matrisinin özel bir özelliği vardır: sütunları ortogonaldir, bu yüzden normal denklemler köşegendir ve her katsayı tek bir iç çarpımdır.
 
 ## Vektör olarak örnekler
 
@@ -14,7 +14,7 @@ $N \ge 3$ bir doğal sayı alın ve bir periyot $[0, 2\pi)$ içinde $k = 0, 1, \
 $$ \mathbf{f} = (f(t_0), f(t_1), \dots, f(t_{N-1})) \quad\text{uzay: } \mathbb{R}^N . $$
 $\cos jt$ ve $\sin jt$ fonksiyonlarının örnek vektörlerine $\mathbf{c}_j$ ve $\mathbf{s}_j$ deyin. O zaman $\mathbf{c}_0 = \mathbf{1}$, birlerden oluşan vektördür. Bir trigonometrik polinom
 $$ p(t) = A_0 + \sum_{j=1}^{n} (A_j \cos jt + B_j \sin jt) $$
-için örnek vektörü $A_0\mathbf{c}_0 + \sum_j (A_j\mathbf{c}_j + B_j\mathbf{s}_j)$ olur. Yani en küçük kareler anlamında en iyi $p$, $\mathbf{f}$'nin $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \dots, \mathbf{c}_n, \mathbf{s}_n$ vektörlerinin germesi üzerindeki izdüşümüyle verilir. Bölüm 10'da $1, \cos x, \sin x, \dots$ fonksiyonları, bir integralle verilen iç çarpıma göre ortogonaldi (@ex:orth-orthonormal-lists). Örnekleri de $\mathbb{R}^N$'nin standart iç çarpımına göre ortogonaldir.
+için örnek vektörü $A_0\mathbf{c}_0 + \sum_j (A_j\mathbf{c}_j + B_j\mathbf{s}_j)$ olur. Yani en küçük kareler anlamında en iyi $p$, $\mathbf{f}$'nin $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \dots, \mathbf{c}_n, \mathbf{s}_n$ vektörlerinin gerdiği alt uzay üzerindeki izdüşümüyle verilir. Bölüm 10'da $1, \cos x, \sin x, \dots$ fonksiyonları, bir integralle verilen iç çarpıma göre ortogonaldi (@ex:orth-orthonormal-lists). Örnekleri de $\mathbb{R}^N$'nin standart iç çarpımına göre ortogonaldir.
 
 İspat, bir çember üzerinde eşit aralıklı noktalarla ilgili tek bir olguya dayanır.
 
@@ -37,7 +37,7 @@ $$ \mathbf{c}_0 \cdot \mathbf{c}_0 = N, \qquad \mathbf{c}_j \cdot \mathbf{c}_j =
 ::: proof
 Trigonometrinin çarpım formülleri şunu verir:
 $$ \begin{aligned} \mathbf{c}_j \cdot \mathbf{c}_l &= \tfrac12 \sum_k \bigl(\cos((j - l)t_k) + \cos((j + l)t_k)\bigr), \\ \mathbf{s}_j \cdot \mathbf{s}_l &= \tfrac12 \sum_k \bigl(\cos((j - l)t_k) - \cos((j + l)t_k)\bigr), \\ \mathbf{s}_j \cdot \mathbf{c}_l &= \tfrac12 \sum_k \bigl(\sin((j + l)t_k) + \sin((j - l)t_k)\bigr). \end{aligned} $$
-$j$ ve $l$, $N/2$'nin altında olduğundan $j + l$ ve $j - l$ sayıları $-N$'den büyük ve $N$'den küçüktür. @lem:lsq-sum-zero ve ondan sonraki açıklama gereği her sinüs toplamı 0'dır, bu yüzden $\mathbf{s}_j \cdot \mathbf{c}_l = 0$. Her kosinüs toplamı, $t_k$'nin önündeki çarpan 0 olmadıkça 0'dır. Bu çarpan 0 olduğunda toplam $N$'dir. $j \neq l$ için $j - l$ de $j + l$ de 0 değildir, bu yüzden $\mathbf{c}_j \cdot \mathbf{c}_l = \mathbf{s}_j \cdot \mathbf{s}_l = 0$. $j = l \ge 1$ için yalnızca $j - l$ sıfırdır ve bu $N/2$ verir. $j = l = 0$ için ikisi de sıfırdır ve $\mathbf{c}_0 \cdot \mathbf{c}_0 = N$ olur.
+$j$ ve $l$, $N/2$'nin altında olduğundan $j + l$ ve $j - l$ sayıları $-N$'den büyük ve $N$'den küçüktür. @lem:lsq-sum-zero ve ondan sonraki açıklama gereğince her sinüs toplamı 0'dır, bu yüzden $\mathbf{s}_j \cdot \mathbf{c}_l = 0$. Her kosinüs toplamı, $t_k$'nin önündeki çarpan 0 olmadıkça 0'dır. Bu çarpan 0 olduğunda toplam $N$'dir. $j \neq l$ için $j - l$ de $j + l$ de 0 değildir, bu yüzden $\mathbf{c}_j \cdot \mathbf{c}_l = \mathbf{s}_j \cdot \mathbf{s}_l = 0$. $j = l \ge 1$ için yalnızca $j - l$ sıfırdır ve bu $N/2$ verir. $j = l = 0$ için ikisi de sıfırdır ve $\mathbf{c}_0 \cdot \mathbf{c}_0 = N$ olur.
 :::
 
 ## Fourier katsayıları
@@ -57,7 +57,7 @@ $$ \lVert \mathbf{f} \rVert^2 - N a_0^2 - \frac{N}{2}\sum_{j=1}^{n} (a_j^2 + b_j
 :::
 
 ::: proof
-$p$'nin örnek vektörü, $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \dots, \mathbf{c}_n, \mathbf{s}_n$ olan $2n + 1$ vektörün germesi olan $W$ içinde dolaşır. @prop:discrete-fourier gereği bu vektörler ortogonaldir ve sıfırdan farklıdır. @prop:orth-projection-formula bu vektörlerin uzunluklarına bölünmüş hâline uygulanırsa, $\mathbf{f}$'nin $W$ üzerindeki izdüşümü $\frac{\mathbf{f} \cdot \mathbf{v}}{\mathbf{v} \cdot \mathbf{v}}\,\mathbf{v}$ terimlerinin toplamıdır ve bu katsayılar $a_0$, $a_j$ ve $b_j$'dir. @thm:best-approximation gereği $\mathbf{p}$ izdüşümü, $W$'nin en yakın noktasıdır. $\mathbf{f} - \mathbf{p}$, $\mathbf{p}$'ye ortogonal olduğundan $\lVert \mathbf{f} - \mathbf{p} \rVert^2 = \lVert \mathbf{f} \rVert^2 - \lVert \mathbf{p} \rVert^2$ olur. $\lVert \mathbf{p} \rVert^2$ ise ortogonal terimlerin uzunluklarının karelerinin toplamıdır: $N a_0^2 + \frac{N}{2}\sum (a_j^2 + b_j^2)$.
+$p$'nin örnek vektörü, $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \dots, \mathbf{c}_n, \mathbf{s}_n$ olan $2n + 1$ vektörün gerdiği $W$ alt uzayında dolaşır. @prop:discrete-fourier gereğince bu vektörler ortogonaldir ve sıfırdan farklıdır. @prop:orth-projection-formula bu vektörlerin uzunluklarına bölünmüş hâline uygulanırsa, $\mathbf{f}$'nin $W$ üzerindeki izdüşümü $\frac{\mathbf{f} \cdot \mathbf{v}}{\mathbf{v} \cdot \mathbf{v}}\,\mathbf{v}$ terimlerinin toplamıdır ve bu katsayılar $a_0$, $a_j$ ve $b_j$'dir. @thm:best-approximation gereğince $\mathbf{p}$ izdüşümü, $W$'nin en yakın noktasıdır. $\mathbf{f} - \mathbf{p}$, $\mathbf{p}$'ye ortogonal olduğundan $\lVert \mathbf{f} - \mathbf{p} \rVert^2 = \lVert \mathbf{f} \rVert^2 - \lVert \mathbf{p} \rVert^2$ olur. $\lVert \mathbf{p} \rVert^2$ ise ortogonal terimlerin uzunluklarının karelerinin toplamıdır: $N a_0^2 + \frac{N}{2}\sum (a_j^2 + b_j^2)$.
 :::
 
 ::: lean thm:lsq-best-trigonometric
@@ -68,7 +68,7 @@ En küçük kareler matrisinin sütunları ortogonaldir, bu yüzden $A^{\mathsf 
 ::: example ex:lsq-square-wave (Bir kare dalga)
 $f$, $(0, \pi)$ üzerinde $1$, $(\pi, 2\pi)$ üzerinde $-1$, $0$ ve $\pi$ noktalarında $0$ değerini alan kare dalga olsun ve $N = 32$ alın. İki örnek 0 olduğundan $\lVert \mathbf{f} \rVert^2 = 30$ olur. Fonksiyon tektir, $f(-t) = -f(t)$, ve örnekler öyle eşleşir ki her $a_j$ sıfırdır. Fonksiyon ayrıca $f(t + \pi) = -f(t)$ koşulunu sağlar. Bu, çift $j$ için her $b_j$'yi sıfır yapar. Diğerleri şunlardır:
 $$ b_1 = 1.269, \qquad b_3 = 0.412, \qquad b_5 = 0.234, \qquad b_7 = 0.152 . $$
-@thm:lsq-best-trigonometric gereği, $\sin t$'ye kadar, $\sin 3t$'ye kadar ve $\sin 7t$'ye kadar olan terimlerle hata karelerinin toplamları $30 - 16 b_1^2 = 4.23$, sonra $1.51$, sonra $0.27$ olur. @fig:fourier-square-wave üç trigonometrik polinomu çizer.
+@thm:lsq-best-trigonometric gereğince, $\sin t$'ye kadar, $\sin 3t$'ye kadar ve $\sin 7t$'ye kadar olan terimlerle hata karelerinin toplamları $30 - 16 b_1^2 = 4.23$, sonra $1.51$, sonra $0.27$ olur. @fig:fourier-square-wave üç trigonometrik polinomu çizer.
 :::
 
 ::: figure fig:fourier-square-wave {fig=a1-fourier-square-wave width=1}

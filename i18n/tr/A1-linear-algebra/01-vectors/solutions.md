@@ -95,13 +95,13 @@ $(0, 1, 1) \times (2, h, 1) = (1 - h, 2, -2)$ ve karma çarpım $(1, 2, 0) \cdot
 :::
 
 ::: solution exr:point-line-distance
-En yakın nokta, @sec:dot-length-angle kısmındaki gibi, $\mathbf{q} = (4, 1)$ vektörünün $\mathbf{d} = (1, 2)$ üzerindeki gölgesidir: $t = (\mathbf{q} \cdot \mathbf{d}) / (\mathbf{d} \cdot \mathbf{d}) = 6 / 5$, bu yüzden nokta $(\tfrac65, \tfrac{12}{5})$'tir. $\mathbf{q} - t\mathbf{d} = (\tfrac{14}{5}, -\tfrac75)$ farkı $\mathbf{d}$'ye ortogonaldir ve uzunluğu $\tfrac75 \sqrt{4 + 1} = 7 / \sqrt5$'tir. Uzaklık budur. Doğrunun başka herhangi bir $s\mathbf{d}$ noktası, @prop:point-plane-distance ispatındaki gibi @prop:pythagoras gereği daha uzaktır.
+En yakın nokta, @sec:dot-length-angle kısmındaki gibi, $\mathbf{q} = (4, 1)$ vektörünün $\mathbf{d} = (1, 2)$ üzerindeki gölgesidir: $t = (\mathbf{q} \cdot \mathbf{d}) / (\mathbf{d} \cdot \mathbf{d}) = 6 / 5$, bu yüzden nokta $(\tfrac65, \tfrac{12}{5})$'tir. $\mathbf{q} - t\mathbf{d} = (\tfrac{14}{5}, -\tfrac75)$ farkı $\mathbf{d}$'ye ortogonaldir ve uzunluğu $\tfrac75 \sqrt{4 + 1} = 7 / \sqrt5$'tir. Uzaklık budur. Doğrunun başka herhangi bir $s\mathbf{d}$ noktası, @prop:point-plane-distance ispatındaki gibi @prop:pythagoras gereğince daha uzaktır.
 :::
 
 ::: solution exr:triangle-equality-case
-@eq:expand-square gereği $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2$ ve $(\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert)^2 = \lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2$. İki uzunluk da $\geq 0$'dır, bu yüzden ancak ve ancak kareleri eşit olduğunda, yani $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ olduğunda eşittirler.
+@eq:expand-square gereğince $\lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2$ ve $(\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert)^2 = \lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2$. İki uzunluk da $\geq 0$'dır, bu yüzden ancak ve ancak kareleri eşit olduğunda, yani $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ olduğunda eşittirler.
 
-$c \geq 0$ için $\mathbf{v} = c\mathbf{u}$ olsun. O zaman @prop:length-rules gereği $\mathbf{u} \cdot \mathbf{v} = c\lVert \mathbf{u} \rVert^2$ ve $\lVert \mathbf{v} \rVert = c\lVert \mathbf{u} \rVert$, bu yüzden iki taraf aynıdır. $\mathbf{u} = c\mathbf{v}$ durumu, adlar değiştirilerek aynı biçimde görülür.
+$c \geq 0$ için $\mathbf{v} = c\mathbf{u}$ olsun. O zaman @prop:length-rules gereğince $\mathbf{u} \cdot \mathbf{v} = c\lVert \mathbf{u} \rVert^2$ ve $\lVert \mathbf{v} \rVert = c\lVert \mathbf{u} \rVert$, bu yüzden iki taraf aynıdır. $\mathbf{u} = c\mathbf{v}$ durumu, adlar değiştirilerek aynı biçimde görülür.
 
 Tersine, $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ olsun. $\mathbf{u} = \mathbf{0}$ ise $\mathbf{u} = 0\mathbf{v}$. $\mathbf{u} \neq \mathbf{0}$ olsun. @thm:cauchy-schwarz içinde eşitlik sağlanır, bu yüzden vektörlerden biri ötekinin katıdır ve $\mathbf{u} \neq \mathbf{0}$ olduğundan $\mathbf{v} = t\mathbf{u}$ yazabiliriz. O zaman $t\lVert \mathbf{u} \rVert^2 = \mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert = |t| \, \lVert \mathbf{u} \rVert^2$, bu yüzden $t = |t| \geq 0$.
 
@@ -109,7 +109,7 @@ Denetleyen kişi iki yönü, $\mathbf{u} = \mathbf{0}$ durumunu ve karelerin eş
 :::
 
 ::: solution exr:rhombus-diagonals
-@prop:dot-product-rules gereği $(\mathbf{u} + \mathbf{v}) \cdot (\mathbf{u} - \mathbf{v}) = \mathbf{u} \cdot \mathbf{u} - \mathbf{u} \cdot \mathbf{v} + \mathbf{v} \cdot \mathbf{u} - \mathbf{v} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert^2 - \lVert \mathbf{v} \rVert^2$. Yani köşegenler ancak ve ancak $\lVert \mathbf{u} \rVert^2 = \lVert \mathbf{v} \rVert^2$ olduğunda ortogonaldir. Uzunluklar $\geq 0$'dır, bu yüzden bu, ancak ve ancak $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ olduğunda geçerlidir.
+@prop:dot-product-rules gereğince $(\mathbf{u} + \mathbf{v}) \cdot (\mathbf{u} - \mathbf{v}) = \mathbf{u} \cdot \mathbf{u} - \mathbf{u} \cdot \mathbf{v} + \mathbf{v} \cdot \mathbf{u} - \mathbf{v} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert^2 - \lVert \mathbf{v} \rVert^2$. Yani köşegenler ancak ve ancak $\lVert \mathbf{u} \rVert^2 = \lVert \mathbf{v} \rVert^2$ olduğunda ortogonaldir. Uzunluklar $\geq 0$'dır, bu yüzden bu, ancak ve ancak $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ olduğunda geçerlidir.
 :::
 
 ::: hint exr:cs-discriminant
@@ -128,7 +128,7 @@ Lagrange özdeşliği $\lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 - (
 
 ::: hint exr:double-cross
 1. İki tarafın 1. elemanını karşılaştırın. Solda bu eleman $u_2 (v_1 w_2 - v_2 w_1) - u_3 (v_3 w_1 - v_1 w_3)$'tür. Sağ tarafı görmek için $u_1 v_1 w_1$ ekleyip çıkarın. 2. ve 3. elemanlar aynı biçimde ya da yerlerin döngüsel olarak yeniden adlandırılmasıyla gelir.
-2. Üç terimin her birini 1. kısım ile yazın. Altı terim ikişer ikişer sadeleşir.
+2. Üç terimin her birini 1. madde ile yazın. Altı terim ikişer ikişer sadeleşir.
 3. $\mathbf{e}_1 \times (\mathbf{e}_1 \times \mathbf{e}_2) = (\mathbf{e}_1 \cdot \mathbf{e}_2)\mathbf{e}_1 - (\mathbf{e}_1 \cdot \mathbf{e}_1)\mathbf{e}_2 = -\mathbf{e}_2$.
 :::
 

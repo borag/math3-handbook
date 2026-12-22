@@ -18,7 +18,7 @@ $$ A^{\mathsf T}A\,\hat{\mathbf{x}} = A^{\mathsf T}\mathbf{b} . $$ {#eq:lsq-norm
 :::
 
 ::: proof
-@prop:lsq-projection gereği $\hat{\mathbf{x}}$ ancak ve ancak $A\hat{\mathbf{x}}$, $\mathbf{b}$'nin $C(A)$ üzerindeki $\mathbf{p}$ ortogonal izdüşümü ise bir en küçük kareler çözümüdür. $A\hat{\mathbf{x}}$ vektörü her zaman $C(A)$ içindedir. Bu yüzden @def:orthogonal-projection ve izdüşümün tekliği gereği $A\hat{\mathbf{x}} = \mathbf{p}$ eşitliği ancak ve ancak $\mathbf{b} - A\hat{\mathbf{x}}$ vektörü $C(A)^{\perp}$ içinde olduğunda sağlanır. Yukarıdaki açıklama gereği bu, ancak ve ancak $A^{\mathsf T}(\mathbf{b} - A\hat{\mathbf{x}}) = \mathbf{0}$ ise doğrudur ve bu eşitlik @eq:lsq-normal-equations denklemidir.
+@prop:lsq-projection gereğince $\hat{\mathbf{x}}$ ancak ve ancak $A\hat{\mathbf{x}}$, $\mathbf{b}$'nin $C(A)$ üzerindeki $\mathbf{p}$ ortogonal izdüşümü ise bir en küçük kareler çözümüdür. $A\hat{\mathbf{x}}$ vektörü her zaman $C(A)$ içindedir. Bu yüzden @def:orthogonal-projection ve izdüşümün tekliği gereğince $A\hat{\mathbf{x}} = \mathbf{p}$ eşitliği ancak ve ancak $\mathbf{b} - A\hat{\mathbf{x}}$ vektörü $C(A)^{\perp}$ içinde olduğunda sağlanır. Yukarıdaki açıklama gereğince bu, ancak ve ancak $A^{\mathsf T}(\mathbf{b} - A\hat{\mathbf{x}}) = \mathbf{0}$ ise doğrudur ve bu eşitlik @eq:lsq-normal-equations denklemidir.
 :::
 
 ::: lean thm:normal-equations
@@ -55,7 +55,7 @@ $A$ bir $m \times n$ matris olsun. O zaman $N(A^{\mathsf T}A) = N(A)$ ve $\opera
 ::: proof
 $A\mathbf{x} = \mathbf{0}$ ise $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ olur. $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ ise
 $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T}(A\mathbf{x}) = \lVert A\mathbf{x} \rVert^2 , $$
-dolayısıyla $A\mathbf{x} = \mathbf{0}$ olur. Böylece @prop:orth-gram-invertible içindeki gibi $N(A^{\mathsf T}A) = N(A)$ bulunur. İki matrisin de $n$ sütunu vardır, bu yüzden @thm:rank-nullity gereği rankları, $n$ eksi aynı sıfırlıktır. $A^{\mathsf T}A$ kare matrisi ancak ve ancak sıfır uzayı $\{\mathbf{0}\}$ ise, yani $N(A) = \{\mathbf{0}\}$ ise tersinirdir. @prop:independence-test gereği bu, $A$'nın sütunlarının bağımsız olduğunu söyler.
+dolayısıyla $A\mathbf{x} = \mathbf{0}$ olur. Böylece @prop:orth-gram-invertible içindeki gibi $N(A^{\mathsf T}A) = N(A)$ bulunur. İki matrisin de $n$ sütunu vardır, bu yüzden @thm:rank-nullity gereğince rankları, $n$ eksi aynı sıfırlıktır. $A^{\mathsf T}A$ kare matrisi ancak ve ancak sıfır uzayı $\{\mathbf{0}\}$ ise, yani $N(A) = \{\mathbf{0}\}$ ise tersinirdir. @prop:independence-test gereğince bu, $A$'nın sütunlarının bağımsız olduğunu söyler.
 :::
 
 ::: theorem thm:least-squares-unique (En küçük kareler çözümlerinin kümesi)
@@ -64,7 +64,7 @@ $$ \hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}, \qquad A\hat
 :::
 
 ::: proof
-@prop:lsq-projection gereği bir en küçük kareler çözümü vardır ve @thm:normal-equations gereği bu çözüm normal denklemleri sağlar. Şimdi $\hat{\mathbf{x}}$ bir çözüm olsun. Bir $\mathbf{x}$ vektörü ancak ve ancak $A^{\mathsf T}A(\mathbf{x} - \hat{\mathbf{x}}) = \mathbf{0}$ ise, yani @thm:ata-invertible gereği $\mathbf{x} - \hat{\mathbf{x}}$ vektörü $N(A^{\mathsf T}A) = N(A)$ içinde ise bir başka çözümdür. Sütunlar bağımsızsa $N(A) = \{\mathbf{0}\}$ olur ve $A^{\mathsf T}A$ tersinirdir, bu da formülü verir. Son eşitlik @eq:orth-projection-matrix denklemidir.
+@prop:lsq-projection gereğince bir en küçük kareler çözümü vardır ve @thm:normal-equations gereğince bu çözüm normal denklemleri sağlar. Şimdi $\hat{\mathbf{x}}$ bir çözüm olsun. Bir $\mathbf{x}$ vektörü ancak ve ancak $A^{\mathsf T}A(\mathbf{x} - \hat{\mathbf{x}}) = \mathbf{0}$ ise, yani @thm:ata-invertible gereğince $\mathbf{x} - \hat{\mathbf{x}}$ vektörü $N(A^{\mathsf T}A) = N(A)$ içinde ise bir başka çözümdür. Sütunlar bağımsızsa $N(A) = \{\mathbf{0}\}$ olur ve $A^{\mathsf T}A$ tersinirdir, bu da formülü verir. Son eşitlik @eq:orth-projection-matrix denklemidir.
 :::
 
 $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ matrisi, @prop:orth-projection-matrix içindeki izdüşüm matrisidir. Teorem, en küçük kareler uydurmasının verdiği $A\hat{\mathbf{x}}$ vektörünün $P\mathbf{b}$ olduğunu ve artığın $(I - P)\mathbf{b}$ olduğunu söyler.
@@ -76,7 +76,7 @@ ve çözümleri her $s$ için $(2, 0) + s(-1, 1)$'dir. Teoremin söylediği gibi
 :::
 
 ::: example ex:lsq-through-origin (Orijinden geçen bir doğru)
-$(t_1, y_1), \dots, (t_m, y_m)$ noktalarına, $t_i$'lerin hepsi $0$ olmamak üzere, $y = d\,t$ doğrusunu uydurun. Burada $A$, tek sütun olan $\mathbf{t} = (t_1, \dots, t_m)$ vektörüdür ve normal denklem $1 \times 1$ boyutundaki $(\mathbf{t} \cdot \mathbf{t})\,d = \mathbf{t} \cdot \mathbf{y}$ sistemidir. Böylece şu bulunur:
+$(t_1, y_1), \dots, (t_m, y_m)$ noktalarına, $t_i$'lerin en az biri $0$'dan farklı olmak üzere, $y = d\,t$ doğrusunu uydurun. Burada $A$, tek sütun olan $\mathbf{t} = (t_1, \dots, t_m)$ vektörüdür ve normal denklem $1 \times 1$ boyutundaki $(\mathbf{t} \cdot \mathbf{t})\,d = \mathbf{t} \cdot \mathbf{y}$ sistemidir. Böylece şu bulunur:
 $$ \hat d = \frac{\mathbf{t} \cdot \mathbf{y}}{\mathbf{t} \cdot \mathbf{t}} = \frac{t_1 y_1 + \dots + t_m y_m}{t_1^2 + \dots + t_m^2} , $$
 yani $\mathbf{y}$'nin $\mathbf{t}$'den geçen doğru üzerindeki izdüşümünün katsayısı. @eq:lsq-four-points içindeki dört nokta için $\hat d = 18/14 = 9/7$ bulunur.
 :::
@@ -94,7 +94,7 @@ $A$, sütunları bağımsız $\mathbf{a}_1, \dots, \mathbf{a}_n$ vektörleri ola
 ::: proof
 @thm:qr içindeki gibi $A = QR$ yazın. $Q$'nun sütunları ortonormaldir, bu yüzden $Q^{\mathsf T}Q = I$ olur ve şu eşitlik çıkar:
 $$ A^{\mathsf T}A = R^{\mathsf T}Q^{\mathsf T}QR = R^{\mathsf T}R . $$
-@thm:det-product ve @prop:det-transpose gereği $\det(A^{\mathsf T}A) = (\det R)^2$'dir. $R$ üst üçgen bir matristir, bu yüzden $\det R = r_{11} \cdots r_{nn} > 0$ olur. $m = n$ iken $\det(A^{\mathsf T}A) = \det(A^{\mathsf T})\det A = (\det A)^2$'dir.
+@thm:det-product ve @prop:det-transpose gereğince $\det(A^{\mathsf T}A) = (\det R)^2$'dir. $R$ üst üçgen bir matristir, bu yüzden $\det R = r_{11} \cdots r_{nn} > 0$ olur. $m = n$ iken $\det(A^{\mathsf T}A) = \det(A^{\mathsf T})\det A = (\det A)^2$'dir.
 :::
 
 İki vektör için determinant $\lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 - (\mathbf{a}_1 \cdot \mathbf{a}_2)^2 = \lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 \sin^2\theta$'dır; bu, $\lVert \mathbf{a}_1 \rVert$ tabanı ile $\lVert \mathbf{a}_2 \rVert \sin\theta$ yüksekliğinin çarpımının karesidir.

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:sym-real
 1. Karakteristik polinom $(1 - \lambda)^2 - 9$ olup kökleri 4 ve $-2$'dir. Özvektörler 4 için $(1, 1)$, $-2$ için $(1, -1)$'dir ve $(1, 1) \cdot (1, -1) = 0$.
 2. $\bar{\mathbf{x}}^{\mathsf T}\mathbf{x} = |1 + i|^2 + |2i|^2 = 2 + 4 = 6$.
-3. Özdeğerler farklıdır, bu yüzden özvektörler @thm:symmetric-real-eigenvalues teoreminin 2. kısmına göre ortogonaldir: $2 + 2a - 2 = 0$, yani $a = 0$.
+3. Özdeğerler farklıdır, bu yüzden özvektörler @thm:symmetric-real-eigenvalues teoreminin 2. maddesine göre ortogonaldir: $2 + 2a - 2 = 0$, yani $a = 0$.
 :::
 
 ::: answer chk:sym-spectral
@@ -65,7 +65,7 @@ $$ A = 2 \cdot \tfrac12\begin{bmatrix} 1 & 0 & 1 \\ 0 & 0 & 0 \\ 1 & 0 & 1 \end{
 
 ::: solution exr:sym-real-condition
 1. Karakteristik polinom $(1 - \lambda)^2 - ab$'dir ve kökleri $1 \pm \sqrt{ab}$'dir. Bunlar ancak ve ancak $ab \ge 0$ ise gerçektir.
-2. Ancak ve ancak $a = b$ ise. $ab > 0$ ise özvektörler $(a, \sqrt{ab})$ ve $(a, -\sqrt{ab})$'dir. İç çarpımları $a^2 - ab = a(a - b)$'dir ve bu yalnızca $a = b$ için 0'dır. $a = b = 0$ ise $A = I$'dır ve ortogonal her vektör çifti işe yarar. $a$ ile $b$'den biri 0, diğeri değilse 1 çift katlı bir özdeğerdir ve $A - I$'nın rankı 1'dir. Bu yüzden yalnızca bir özvektör doğrusu vardır. $ab < 0$ ise gerçek özvektör yoktur.
+2. Ancak ve ancak $a = b$ ise. $ab > 0$ ise özvektörler $(a, \sqrt{ab})$ ve $(a, -\sqrt{ab})$'dir. İç çarpımları $a^2 - ab = a(a - b)$'dir ve bu yalnızca $a = b$ için 0'dır. $a = b = 0$ ise $A = I$'dır ve ortogonal her vektör çifti işe yarar. $a$ ile $b$'den biri 0, diğeri değilse 1 iki katlı bir özdeğerdir ve $A - I$'nın rankı 1'dir. Bu yüzden yalnızca bir özvektör doğrusu vardır. $ab < 0$ ise gerçek özvektör yoktur.
 :::
 
 ::: solution exr:sym-five-tests
@@ -94,7 +94,7 @@ $$ A = \frac65\begin{bmatrix} 4 & 2 \\ 2 & 1 \end{bmatrix} + \frac15\begin{bmatr
 
 ::: solution exr:sym-skew
 1. $\mathbf{x}^{\mathsf T}A\mathbf{x}$ sayısı kendi devriğine eşittir: $\mathbf{x}^{\mathsf T}A^{\mathsf T}\mathbf{x} = -\mathbf{x}^{\mathsf T}A\mathbf{x}$. Bu yüzden sayı 0'dır.
-2. $A\mathbf{x} = \lambda\mathbf{x}$ olsun, $\mathbf{x} \neq \mathbf{0}$ karmaşık olsun ve $z = \bar{\mathbf{x}}^{\mathsf T}A\mathbf{x} = \lambda\,\bar{\mathbf{x}}^{\mathsf T}\mathbf{x}$ olsun. $A$ gerçek olduğundan $\bar z = \mathbf{x}^{\mathsf T}A\bar{\mathbf{x}}$'dir ve bu sayı kendi devriğine, $\bar{\mathbf{x}}^{\mathsf T}A^{\mathsf T}\mathbf{x} = -z$'ye eşittir. Böylece $z$'nin gerçek kısmı 0'dır. @eq:sym-complex-length uyarınca $\bar{\mathbf{x}}^{\mathsf T}\mathbf{x}$ gerçek ve pozitiftir. Bu yüzden $\lambda = z/\bar{\mathbf{x}}^{\mathsf T}\mathbf{x}$ değerinin de gerçek kısmı 0'dır.
+2. $A\mathbf{x} = \lambda\mathbf{x}$ olsun, $\mathbf{x} \neq \mathbf{0}$ karmaşık olsun ve $z = \bar{\mathbf{x}}^{\mathsf T}A\mathbf{x} = \lambda\,\bar{\mathbf{x}}^{\mathsf T}\mathbf{x}$ olsun. $A$ gerçek olduğundan $\bar z = \mathbf{x}^{\mathsf T}A\bar{\mathbf{x}}$'dir ve bu sayı kendi devriğine, $\bar{\mathbf{x}}^{\mathsf T}A^{\mathsf T}\mathbf{x} = -z$'ye eşittir. Böylece $z$'nin gerçek kısmı 0'dır. @eq:sym-complex-length gereğince $\bar{\mathbf{x}}^{\mathsf T}\mathbf{x}$ gerçek ve pozitiftir. Bu yüzden $\lambda = z/\bar{\mathbf{x}}^{\mathsf T}\mathbf{x}$ değerinin de gerçek kısmı 0'dır.
 3. Karakteristik polinom $\lambda^2 + 1$'dir ve kökleri $i$ ve $-i$'dir.
 :::
 
@@ -115,7 +115,7 @@ $(1, -1, 1)$ noktasında: $K\mathbf{x} = (3, -4, 3)$, yani $R = 10/3 \approx 3.3
 :::
 
 ::: solution exr:sym-cholesky-tridiagonal
-1. @eq:pivot-minors uyarınca pivotlar $d_k = \det K_k / \det K_{k-1} = (k + 1)/k$'dir, yani $l_{kk} = \sqrt{d_k} = \sqrt{(k + 1)/k}$. Sütunlar üzerinden tümevarımla, $L$'nin $k + 1$. satırında $k$. sütundan önce sıfırlar vardır: $j < k$ için $a_{k+1,j}$ elemanları 0'dır ve @alg:cholesky algoritmasının 5. adımındaki toplamların terimleri sıfırdır. Bu yüzden $l_{k+1,k} = a_{k+1,k}/l_{kk} = -\sqrt{k/(k + 1)}$ ve köşegenin altındaki diğer bütün elemanlar 0'dır.
+1. @eq:pivot-minors gereğince pivotlar $d_k = \det K_k / \det K_{k-1} = (k + 1)/k$'dir, yani $l_{kk} = \sqrt{d_k} = \sqrt{(k + 1)/k}$. Sütunlar üzerinden tümevarımla, $L$'nin $k + 1$. satırında $k$. sütundan önce sıfırlar vardır: $j < k$ için $a_{k+1,j}$ elemanları 0'dır ve @alg:cholesky algoritmasının 5. adımındaki toplamların terimleri sıfırdır. Bu yüzden $l_{k+1,k} = a_{k+1,k}/l_{kk} = -\sqrt{k/(k + 1)}$ ve köşegenin altındaki diğer bütün elemanlar 0'dır.
 2. Test $K_{100}$'ü kurar ve $L$'nin her elemanını formülle karşılaştırır.
 
 ```go file=examples/A1/chol/chol_test.go region=k100
@@ -155,14 +155,14 @@ Programın 0'dan sayılan $i$. satırı için metinde $k = i + 1$'dir ve köşeg
 ::: solution exr:sym-ata
 1. $\mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x}) \cdot (A\mathbf{x}) = |A\mathbf{x}|^2 \ge 0$ ve $A^{\mathsf T}A$ simetriktir.
 2. $|A\mathbf{x}|^2$ enerjisi ancak ve ancak $A\mathbf{x} = \mathbf{0}$ ise 0'dır. Bu yüzden enerji ancak ve ancak $A$'nın sıfır uzayı $\{\mathbf{0}\}$ ise, yani $A$'nın sütunları bağımsızsa her $\mathbf{x} \neq \mathbf{0}$ için pozitiftir.
-3. 2\. kısım $A$ yerine $A^{\mathsf T}$ ile uygulanırsa, $AA^{\mathsf T}$ ancak ve ancak $A$'nın satırları bağımsızsa pozitif tanımlıdır. İkisi birden yalnızca rank aynı anda $n$ ve $m$ iken pozitif tanımlıdır, yani yalnızca $m = n$ iken.
+3. 2\. madde $A$ yerine $A^{\mathsf T}$ ile uygulanırsa, $AA^{\mathsf T}$ ancak ve ancak $A$'nın satırları bağımsızsa pozitif tanımlıdır. İkisi birden yalnızca rank aynı anda $n$ ve $m$ iken pozitif tanımlıdır, yani yalnızca $m = n$ iken.
 :::
 
 ::: solution exr:sym-sum-pd
 1. $\mathbf{x} \neq \mathbf{0}$ için $\mathbf{x}^{\mathsf T}(A + B)\mathbf{x} = \mathbf{x}^{\mathsf T}A\mathbf{x} + \mathbf{x}^{\mathsf T}B\mathbf{x} > 0$.
 2. $A^{-1}$ simetriktir. $A = Q\Lambda Q^{\mathsf T}$ ise $A^{-1} = Q\Lambda^{-1}Q^{\mathsf T}$ olur ve pozitif özdeğerleri $1/\lambda_k$'dir.
 3. $C^{\mathsf T}AC$ simetriktir ve $\mathbf{x}^{\mathsf T}C^{\mathsf T}AC\mathbf{x} = (C\mathbf{x})^{\mathsf T}A(C\mathbf{x})$'tir. Bu, $C\mathbf{x} \neq \mathbf{0}$ olduğunda pozitiftir. Bu yüzden ifade ancak ve ancak $C$'nin sütunları bağımsızsa her $\mathbf{x} \neq \mathbf{0}$ için pozitiftir.
-4. Hayır: $AB = \begin{bmatrix} 2 & 1 \\ 4 & 4 \end{bmatrix}$ simetrik değildir, bu yüzden pozitif tanımlı değildir. Yine de özdeğerleri $3 \pm \sqrt5$ pozitiftir. Bu her zaman olur: @exr:sym-square-root alıştırmasındaki $S^2 = A$ olan pozitif tanımlı $S$ matrisini alın. O zaman $S^{-1}(AB)S = SBS$'dir ve bu, 3. kısım gereği pozitif tanımlıdır. Bu yüzden $AB$, $SBS$'nin pozitif özdeğerlerine sahiptir.
+4. Hayır: $AB = \begin{bmatrix} 2 & 1 \\ 4 & 4 \end{bmatrix}$ simetrik değildir, bu yüzden pozitif tanımlı değildir. Yine de özdeğerleri $3 \pm \sqrt5$ pozitiftir. Bu her zaman olur: @exr:sym-square-root alıştırmasındaki $S^2 = A$ olan pozitif tanımlı $S$ matrisini alın. O zaman $S^{-1}(AB)S = SBS$'dir ve bu, 3. madde gereğince pozitif tanımlıdır. Bu yüzden $AB$, $SBS$'nin pozitif özdeğerlerine sahiptir.
 :::
 
 ::: solution exr:sym-square-root
@@ -176,7 +176,7 @@ $V$'nin boyutu $k$ olsun ve $W$, $\mathbf{q}_k, \dots, \mathbf{q}_n$ vektörleri
 $$ R(\mathbf{x}) = \frac{\lambda_kc_k^2 + \dots + \lambda_nc_n^2}{c_k^2 + \dots + c_n^2} \le \lambda_k . $$
 Böylece $R$'nin $V$ üzerindeki minimumu en çok $\lambda_k$'dir. $V$, $\mathbf{q}_1, \dots, \mathbf{q}_k$ vektörlerinin gerdiği uzay ise aynı hesap $V$ üzerinde $R(\mathbf{x}) \ge \lambda_k$ verir ve eşitlik $\mathbf{q}_k$'de sağlanır. Bu yüzden bütün $V$ alt uzayları üzerindeki maksimum $\lambda_k$'dir.
 
-Pertürbasyon için $\rho$, $E$'nin en büyük $|\lambda|$ değeri olsun. @thm:rayleigh uyarınca $|\mathbf{x}^{\mathsf T}E\mathbf{x}| \le \rho\,\mathbf{x}^{\mathsf T}\mathbf{x}$'tir. Bu yüzden $A + E$'nin Rayleigh bölümü her $\mathbf{x}$ için $A$'nınkinin $\rho$ fazlasından büyük değildir. $V$ üzerinde minimumu, sonra $V$ üzerinde maksimumu alın: $\lambda_k(A + E) \le \lambda_k(A) + \rho$. $A = (A + E) + (-E)$ yazılarak aynı akıl yürütme $\lambda_k(A) \le \lambda_k(A + E) + \rho$ verir.
+Pertürbasyon için $\rho$, $E$'nin en büyük $|\lambda|$ değeri olsun. @thm:rayleigh gereğince $|\mathbf{x}^{\mathsf T}E\mathbf{x}| \le \rho\,\mathbf{x}^{\mathsf T}\mathbf{x}$'tir. Bu yüzden $A + E$'nin Rayleigh bölümü her $\mathbf{x}$ için $A$'nınkinin $\rho$ fazlasından büyük değildir. $V$ üzerinde minimumu, sonra $V$ üzerinde maksimumu alın: $\lambda_k(A + E) \le \lambda_k(A) + \rho$. $A = (A + E) + (-E)$ yazılarak aynı akıl yürütme $\lambda_k(A) \le \lambda_k(A + E) + \rho$ verir.
 :::
 
 ::: solution exr:sym-sylvester-semidefinite
@@ -194,7 +194,7 @@ $A$'nın elemanlarına bakın: $(i, j)$ elemanı $i$ ile $j$'den küçük olanı
 :::
 
 ::: hint exr:sym-skew
-$z = \bar{\mathbf{x}}^{\mathsf T}A\mathbf{x}$ sayısını, @thm:symmetric-real-eigenvalues teoreminin 1. kısmının ispatındaki gibi eşleniğiyle karşılaştırın.
+$z = \bar{\mathbf{x}}^{\mathsf T}A\mathbf{x}$ sayısını, @thm:symmetric-real-eigenvalues teoreminin 1. maddesinin ispatındaki gibi eşleniğiyle karşılaştırın.
 :::
 
 ::: hint exr:sym-jacobi-rotation
@@ -202,15 +202,15 @@ Yalnızca 1. ve 2. satır ve sütunlar değişir. $AJ$'nin 3. sütunu $A$'nın 3
 :::
 
 ::: hint exr:sym-cholesky-tridiagonal
-1\. kısım için, $L$'nin $j$. sütununun yalnızca $j$ ve $j + 1$. satırlarda sıfırdan farklı elemanları olduğunu $j$ üzerinden tümevarımla gösterin. 2. kısım için, pakette karşılaştırma için hazır bir `near` yardımcısı vardır.
+1\. madde için, $L$'nin $j$. sütununun yalnızca $j$ ve $j + 1$. satırlarda sıfırdan farklı elemanları olduğunu $j$ üzerinden tümevarımla gösterin. 2. madde için, pakette karşılaştırma için hazır bir `near` yardımcısı vardır.
 :::
 
 ::: hint exr:sym-ata
-$A^{\mathsf T}A$'nın $\mathbf{x}$'teki enerjisi, tek bir vektörün uzunluğunun karesidir.
+$A^{\mathsf T}A$'nın $\mathbf{x}$'teki enerjisi, bir vektörün uzunluğunun karesidir.
 :::
 
 ::: hint exr:sym-sum-pd
-4\. kısım için çarpımı hesaplayın ve devriğine bakın.
+4\. madde için çarpımı hesaplayın ve devriğine bakın.
 :::
 
 ::: hint exr:sym-square-root
@@ -222,5 +222,5 @@ $\mathbb{R}^n$ içinde boyutu $k$ olan bir alt uzay ile boyutu $n - k + 1$ olan 
 :::
 
 ::: hint exr:sym-sylvester-semidefinite
-1\. kısım için, bir esas alt matris, sütunları bazı $\mathbf{e}_i$ vektörleri olan bir $P$ matrisi için $P^{\mathsf T}AP$'dir. 3. kısım için, $A$'nın $\lambda < 0$ olan bir özdeğeri, $\det(tI + A)$ ifadesini pozitif bir $t$'de sıfır yapar.
+1\. madde için, bir esas alt matris, sütunları bazı $\mathbf{e}_i$ vektörleri olan bir $P$ matrisi için $P^{\mathsf T}AP$'dir. 3. madde için, $A$'nın $\lambda < 0$ olan bir özdeğeri, $\det(tI + A)$ ifadesini pozitif bir $t$'de sıfır yapar.
 :::

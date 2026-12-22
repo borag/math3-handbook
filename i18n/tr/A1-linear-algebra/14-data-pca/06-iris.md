@@ -50,7 +50,7 @@ w3 = (-0.582  0.598  0.076  0.546)  variance 0.0782  share  1.7%
 w4 = ( 0.315 -0.320 -0.480  0.754)  variance 0.0238  share  0.5%
 ```
 
-Varyansların toplamı $4.573$'tür; bu, @eq:pca-iris-covariance içindeki $S$ matrisinin izidir. İlk doğrultu toplam varyansın $\%92.5$'ini, ilk ikisi $\%97.8$'ini açıklar. Belirli bir düzey kuralına göre $\%90$ için bir doğrultu, $\%95$ için iki doğrultu yeter. @fig:scree-plot içindeki resmin sol paneli payları çizer. Böyle bir çizime [yamaç grafiği]{.idx} denir. İngilizce adı “scree plot”tur; “scree”, bir uçurumun eteğindeki gevşek taşlardır: ilk pay uçurum, ondan sonraki küçük paylar taşlardır.
+Varyansların toplamı $4.573$'tür; bu, @eq:pca-iris-covariance içindeki $S$ matrisinin izidir. İlk doğrultu toplam varyansın $\%92.5$'ini, ilk ikisi $\%97.8$'ini açıklar. Belirli bir düzey kuralına göre $\%90$ için bir doğrultu, $\%95$ için iki doğrultu yeter. @fig:scree-plot içindeki resmin sol paneli payları çizer. Böyle bir çizime [yamaç birikinti grafiği]{.idx} denir. İngilizce adı “scree plot”tur; “scree”, bir uçurumun eteğindeki gevşek taşlardır: ilk pay uçurum, ondan sonraki küçük paylar taşlardır.
 
 ::: figure fig:scree-plot {fig=a1-scree-plot width=0.95}
 İris verisinin dört temel doğrultusunun toplam varyanstaki payları çubuklarla, birikimli toplam ise bir çizgiyle gösterilmiştir. (a) cm cinsinden ham veri: $\%92.5$, $\%5.3$, $\%1.7$, $\%0.5$. (b) Standartlaştırılmış veri: $\%73.0$, $\%22.9$, $\%3.7$, $\%0.5$.
@@ -62,7 +62,7 @@ Varyansların toplamı $4.573$'tür; bu, @eq:pca-iris-covariance içindeki $S$ m
 150 çiçek, ilk iki temel doğrultunun düzleminde: ilk skor yatay, ikinci skor dikey. Şekiller türleri gösterir: *setosa* (dolu daireler), *versicolor* (boş daireler) ve *virginica* (çarpılar). PCA türleri kullanmadı; ilk skor tek başına *setosa*'yı ayırır.
 :::
 
-PCA türleri hiç görmedi ama grafik onları kısmen ayırır. *Setosa*'nın ilk skorları $-3.22$ ile $-2.20$ arasındadır, öbür iki türünkiler $-0.91$'in üstündedir. *Versicolor*'un ilk skorları $-0.91$ ile $1.56$ arasında, *virginica*'nınkiler $0.52$ ile $3.80$ arasındadır. Bu yüzden bu iki tür örtüşür. PCA en büyük varyans doğrultularını bulur ve bunlar grupları en iyi ayıran doğrultular olmak zorunda değildir. Fisher aynı makalede tür etiketlerini kullandı ve iki türü en iyi ayıran dört özelliğin bileşimini, yani birinci doğrusal ayırıcıyı buldu.
+PCA türleri hiç görmedi ama grafik onları kısmen ayırır. *Setosa*'nın ilk skorları $-3.22$ ile $-2.20$ arasındadır, öbür iki türünkiler $-0.91$'in üstündedir. *Versicolor*'un ilk skorları $-0.91$ ile $1.56$ arasında, *virginica*'nınkiler $0.52$ ile $3.80$ arasındadır. Bu yüzden bu iki tür örtüşür. PCA en büyük varyans doğrultularını bulur ve bunlar grupları en iyi ayıran doğrultular olmak zorunda değildir. Fisher aynı makalede tür etiketlerini kullandı ve dört özelliğin iki türü en iyi ayıran bileşimini, yani birinci doğrusal ayırıcıyı buldu.
 
 ## Ölçek
 

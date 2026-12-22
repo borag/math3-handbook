@@ -10,7 +10,7 @@ reviewed_by: ""
 - Düzlemin dönmeleri, yansımaları, kaymaları, uzatmaları ve izdüşümleri birer matristir. Her biri ızgara doğrularını doğru, paralel ve eşit aralıklı tutar.
 - $AB$ çarpımı, “önce $B$, sonra $A$” dönüşümünün matrisidir (@thm:product-composition). Sütunları $A\mathbf{b}_j$'dir ve elemanlarla, satırlarla ya da sütunlar çarpı satırlar toplamı olarak da hesaplanabilir. Genel olarak $AB \neq BA$.
 - Bir kare $A$ matrisi, bir $B$ matrisi için $AB = BA = I$ olduğunda tersinirdir. Kare matrislerde iki denklemden biri yeter (@thm:one-sided-inverse). Bir çarpımın tersi $(AB)^{-1} = B^{-1}A^{-1}$ olup sıra tersine döner.
-- Her satır işlemi, soldan bir elemanter matrisle çarpmadır. Bir kare matris, ancak ve ancak elemanter matrislerin çarpımı ise tersinirdir. Bu da ancak ve ancak indirgenmiş basamak biçiminin $I$ olmasına denktir. $[\,A \;\, I\,]$ üzerinde Gauss-Jordan yöntemi tersi bulur.
+- Her satır işlemi, soldan bir elemanter matrisle çarpmadır. Bir kare matris, ancak ve ancak elemanter matrislerin çarpımı ise tersinirdir. Bu da indirgenmiş basamak biçiminin $I$ olmasına denktir. $[\,A \;\, I\,]$ üzerinde Gauss-Jordan yöntemi tersi bulur.
 - Devrik, satırları sütunlara çevirir ve $(AB)^{\mathsf T} = B^{\mathsf T}A^{\mathsf T}$. $A^{\mathsf T}A$ matrisi her $A$ için simetriktir.
 - Kesimler uyuşuyorsa matrisler bloklara bölünebilir ve blok blok çarpılabilir. Karolu çarpımlar bilgisayarın belleğini iyi kullanır.
 - Yok etme bir satır değişimi gerektirmiyorsa $A = LU$ olur. Çarpanlar $L$'de, yok etmenin sonucu $U$'dadır. Satır değişimleri varsa $PA = LU$ olur. Tek bir ayrışım birçok sistemi çözer; her sistem için iki üçgen sistem çözülür.

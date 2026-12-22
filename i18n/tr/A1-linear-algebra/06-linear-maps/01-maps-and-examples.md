@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir $A$ matrisi her $\mathbf{x}$ vektörünü $A\mathbf{x}$ vektörüne dönüştürür ve @prop:mulvec-linear gereğince toplamları ve katları korur. @rem:every-linear-map içinde bunun karşıtını gördük: toplamları ve katları koruyan, $\mathbb{R}^n$'den $\mathbb{R}^m$'ye giden her dönüşüm bir matristen gelir. Bölüm 4, polinomlar, matrisler ve fonksiyonlar gibi çok daha fazla vektör uzayı getirdi. Bu uzaylar arasında toplamları ve katları koruyan dönüşümler bu bölümün konusudur.
+Bir $A$ matrisi her $\mathbf{x}$ vektörünü $A\mathbf{x}$ vektörüne dönüştürür ve @prop:mulvec-linear gereğince toplamları ve katları korur. @rem:every-linear-map içinde bunun tersini gördük: toplamları ve katları koruyan, $\mathbb{R}^n$'den $\mathbb{R}^m$'ye giden her dönüşüm bir matristen gelir. Bölüm 4, polinomlar, matrisler ve fonksiyonlar gibi çok daha fazla vektör uzayı getirdi. Bu uzaylar arasında toplamları ve katları koruyan dönüşümler bu bölümün konusudur.
 
 ::: definition def:linear-map (Doğrusal dönüşüm)
 $V$ ve $W$ vektör uzayları olsun. $V$'den $W$'ye bir $T$ dönüşümü, $V$'nin bütün $\mathbf{u}$, $\mathbf{v}$ vektörleri ve her $c$ sayısı için
@@ -24,7 +24,7 @@ $$ T(c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n) = c_1\,T\mathbf{v}_1 + \dots + c
 :::
 
 ::: proof
-@prop:scalar-rules gereğince $V$ içinde $\mathbf{0} = 0\mathbf{0}$ olur, dolayısıyla $T\mathbf{0} = T(0\mathbf{0}) = 0\,T\mathbf{0} = \mathbf{0}$ elde edilir. Burada $W$ içinde yine @prop:scalar-rules kullanılır. Aynı biçimde $-\mathbf{v} = (-1)\mathbf{v}$ olduğundan $T(-\mathbf{v}) = (-1)T\mathbf{v} = -T\mathbf{v}$ olur. @eq:linear-combination-map için $n$ üzerinden tümevarım kullanırız. $n = 1$ için bu, doğrusallığın ikinci kuralıdır. $n > 1$ için birinci kural son terimi ayırır: $T(\sum_{i<n} c_i\mathbf{v}_i + c_n\mathbf{v}_n) = T(\sum_{i<n} c_i\mathbf{v}_i) + T(c_n\mathbf{v}_n)$. Tümevarım birinci kısmı $\sum_{i<n} c_i\,T\mathbf{v}_i$ biçimine, ikinci kural da ikinci kısmı $c_n\,T\mathbf{v}_n$ biçimine getirir.
+@prop:scalar-rules gereğince $V$ içinde $\mathbf{0} = 0\mathbf{0}$ olur, dolayısıyla $T\mathbf{0} = T(0\mathbf{0}) = 0\,T\mathbf{0} = \mathbf{0}$ elde edilir. Burada $W$ içinde yine @prop:scalar-rules kullanılır. Aynı biçimde $-\mathbf{v} = (-1)\mathbf{v}$ olduğundan $T(-\mathbf{v}) = (-1)T\mathbf{v} = -T\mathbf{v}$ olur. @eq:linear-combination-map için $n$ üzerinden tümevarım kullanırız. $n = 1$ için bu, doğrusallığın ikinci kuralıdır. $n > 1$ için birinci kural son terimi ayırır: $T(\sum_{i<n} c_i\mathbf{v}_i + c_n\mathbf{v}_n) = T(\sum_{i<n} c_i\mathbf{v}_i) + T(c_n\mathbf{v}_n)$. Tümevarım birinci parçayı $\sum_{i<n} c_i\,T\mathbf{v}_i$ biçimine, ikinci kural da ikinci parçayı $c_n\,T\mathbf{v}_n$ biçimine getirir.
 :::
 
 Demek ki bir doğrusal dönüşüm her doğrusal bileşimi, görüntülerin aynı bileşimine gönderir. Bölümün tamamının kullandığı özellik budur. $T\mathbf{0} = \mathbf{0}$ testi, bir dönüşümün doğrusal olmadığını görmenin de hızlı bir yoludur.

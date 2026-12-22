@@ -49,12 +49,12 @@ $$ \langle f, g \rangle = \int_0^1 x \, dx = \tfrac12, \qquad \lVert f \rVert^2 
 @fig:function-angle içindeki (a) resmi $\tfrac12$ alanını gösterir. $x$ yerine $g(x) = x - \tfrac12$ alınırsa, (b) resminin gösterdiği gibi eksenin üstündeki alan altındaki alanı götürür ve $\langle 1, x - \tfrac12 \rangle = \tfrac12 - \tfrac12 = 0$ olur. İki fonksiyon ortogonaldir.
 
 ::: figure fig:function-angle {fig=a1-function-angle width=0.95}
-$[0, 1]$ üzerinde iki fonksiyonun iç çarpımı, çarpımlarının altındaki işaretli alandır. (a) $f = 1$ ve $g = x$ için çarpım $x$'tir ve taralı alan $\tfrac12$'dir. (b) $f = 1$ ve $g = x - \tfrac12$ için eksenin altındaki gri alan, üstündeki taralı alanı götürür. Böylece iç çarpım 0 olur ve fonksiyonlar ortogonaldir.
+$[0, 1]$ üzerinde iki fonksiyonun iç çarpımı, çarpımlarının altındaki işaretli alandır. (a) $f = 1$ ve $g = x$ için çarpım $x$'tir ve boyalı alan $\tfrac12$'dir. (b) $f = 1$ ve $g = x - \tfrac12$ için eksenin altındaki gri alan, üstündeki boyalı alanı götürür. Böylece iç çarpım 0 olur ve fonksiyonlar ortogonaldir.
 :::
 
 ::: example ex:orth-not-inner (İç çarpım olmayan çarpımlar)
-1. $\mathbb{R}^2$ üzerinde $\langle \mathbf{u}, \mathbf{v} \rangle = u_1 v_1 - u_2 v_2$ 3. kuralı bozar, çünkü $\langle \mathbf{e}_2, \mathbf{e}_2 \rangle = -1$.
-2. $\mathbb{R}^2$ üzerinde $\langle \mathbf{u}, \mathbf{v} \rangle = u_1 v_1$ de 3. kuralı bozar, çünkü $\mathbf{e}_2 \neq \mathbf{0}$ iken $\langle \mathbf{e}_2, \mathbf{e}_2 \rangle = 0$.
+1. $\mathbb{R}^2$ üzerinde $\langle \mathbf{u}, \mathbf{v} \rangle = u_1 v_1 - u_2 v_2$ ifadesi 3. kuralı bozar, çünkü $\langle \mathbf{e}_2, \mathbf{e}_2 \rangle = -1$.
+2. $\mathbb{R}^2$ üzerinde $\langle \mathbf{u}, \mathbf{v} \rangle = u_1 v_1$ ifadesi de 3. kuralı bozar, çünkü $\mathbf{e}_2 \neq \mathbf{0}$ iken $\langle \mathbf{e}_2, \mathbf{e}_2 \rangle = 0$.
 3. Derecesi en çok 1 olan polinomlar üzerinde $\langle p, q \rangle = p(0) q(0)$ için $\langle x, x \rangle = 0$ olur, yani aynı biçimde 3. kuralı bozar. Bu çarpım polinomları yalnızca tek bir noktada ölçer ve $x$ orada 0'dır.
 :::
 
@@ -77,17 +77,17 @@ $\mathbf{u}$ ve $\mathbf{v}$ bir iç çarpım uzayının vektörleri olsun. O za
 :::
 
 ::: proof
-$\mathbf{u} = \mathbf{0}$ ise iki taraf da 0'dır ve $\mathbf{u} = 0\mathbf{v}$. $\mathbf{u} \neq \mathbf{0}$ olsun ve $t = \langle \mathbf{v}, \mathbf{u} \rangle / \langle \mathbf{u}, \mathbf{u} \rangle$ ile $\mathbf{r} = \mathbf{v} - t\mathbf{u}$ alalım. O zaman $\langle \mathbf{r}, \mathbf{u} \rangle = \langle \mathbf{v}, \mathbf{u} \rangle - t \langle \mathbf{u}, \mathbf{u} \rangle = 0$, yani $t\mathbf{u}$ ile $\mathbf{r}$ ortogonaldir. @prop:orth-pythagoras gereği,
+$\mathbf{u} = \mathbf{0}$ ise iki taraf da 0'dır ve $\mathbf{u} = 0\mathbf{v}$. $\mathbf{u} \neq \mathbf{0}$ olsun ve $t = \langle \mathbf{v}, \mathbf{u} \rangle / \langle \mathbf{u}, \mathbf{u} \rangle$ ile $\mathbf{r} = \mathbf{v} - t\mathbf{u}$ alalım. O zaman $\langle \mathbf{r}, \mathbf{u} \rangle = \langle \mathbf{v}, \mathbf{u} \rangle - t \langle \mathbf{u}, \mathbf{u} \rangle = 0$, yani $t\mathbf{u}$ ile $\mathbf{r}$ ortogonaldir. @prop:orth-pythagoras gereğince,
 $$ \lVert \mathbf{v} \rVert^2 = t^2 \lVert \mathbf{u} \rVert^2 + \lVert \mathbf{r} \rVert^2 \ge t^2 \lVert \mathbf{u} \rVert^2 = \frac{\langle \mathbf{u}, \mathbf{v} \rangle^2}{\lVert \mathbf{u} \rVert^2} . $$
 $\lVert \mathbf{u} \rVert^2$ ile çarpın ve karekök alın. Eşitlik ancak ve ancak $\mathbf{r} = \mathbf{0}$, yani $\mathbf{v} = t\mathbf{u}$ ise sağlanır. Tersine, $\mathbf{v} = c\mathbf{u}$ ise iki taraf da $|c| \, \lVert \mathbf{u} \rVert^2$ olur. $\mathbf{u} \neq \mathbf{0}$ iken $\mathbf{u} = c\mathbf{v}$ ise $c \neq 0$ ve $\mathbf{v} = c^{-1}\mathbf{u}$ olur.
 
-Üçgen eşitsizliği için @prop:orth-pythagoras ve birinci kısım $\lVert \mathbf{u} + \mathbf{v} \rVert^2 \le \lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2 = (\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert)^2$ verir.
+Üçgen eşitsizliği için @prop:orth-pythagoras ve birinci iddia $\lVert \mathbf{u} + \mathbf{v} \rVert^2 \le \lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2 = (\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert)^2$ verir.
 :::
 
 ::: lean thm:orth-cauchy-schwarz
 :::
 
-Böylece sıfırdan farklı $\mathbf{u}$ ve $\mathbf{v}$ için $\langle \mathbf{u}, \mathbf{v} \rangle / (\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert)$ bölümü $-1$ ile $1$ arasındadır ve @def:angle içindeki gibi $[0, \pi]$ aralığındaki tek bir $\theta$ [[angle|açısının]] kosinüsüdür. $[0, 1]$ üzerinde $f = 1$ ve $g = x$ için,
+Böylece sıfırdan farklı $\mathbf{u}$ ve $\mathbf{v}$ için $\langle \mathbf{u}, \mathbf{v} \rangle / (\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert)$ oranı $-1$ ile $1$ arasındadır ve @def:angle içindeki gibi $[0, \pi]$ aralığındaki tek bir $\theta$ [[angle|açısının]] kosinüsüdür. $[0, 1]$ üzerinde $f = 1$ ve $g = x$ için,
 $$ \cos \theta = \frac{1/2}{1 \cdot (1/\sqrt3)} = \frac{\sqrt3}{2}, \qquad \theta = 30^\circ . $$
 İki fonksiyon arasındaki açının kendine ait bir resmi yoktur ama düzlemdeki açıların bütün yasalarına uyar, çünkü herhangi iki vektör en çok 2 boyutlu bir uzayı gerer.
 

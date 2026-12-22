@@ -23,7 +23,7 @@ $$ A^{-1} = \frac{1}{\det A} \operatorname{adj} A . $$ {#eq:inverse-adjugate}
 :::
 
 ::: proof
-$A \operatorname{adj} A$ çarpımının $(i, k)$ elemanı $a_{i1}C_{k1} + a_{i2}C_{k2} + \dots + a_{in}C_{kn}$'dir. $k = i$ için bu, @prop:cofactor-expansion uyarınca $\det A$'nın $i$. satıra göre açılımıdır. $k \neq i$ için $A'$, $A$ matrisinin $k$. satırı yerine $i$. satırın yazılmasıyla elde edilen matris olsun. $C_{k1}, \dots, C_{kn}$ kofaktörleri $k$. satırı kullanmaz, bu yüzden $A$ ve $A'$ için aynıdır ve toplam, $\det A'$'nın $k$. satıra göre açılımıdır. Ama $A'$ matrisinin iki satırı eşittir, dolayısıyla toplam 0'dır. Bu, $A \operatorname{adj} A = (\det A) I$ eşitliğini ispatlar. Aynı argüman sütunlar ve @eq:cofactor-column için uygulanırsa $(\operatorname{adj} A) A = (\det A) I$ elde edilir. $\det A \neq 0$ ise $\det A$'ya bölün.
+$A \operatorname{adj} A$ çarpımının $(i, k)$ elemanı $a_{i1}C_{k1} + a_{i2}C_{k2} + \dots + a_{in}C_{kn}$'dir. $k = i$ için bu, @prop:cofactor-expansion gereğince $\det A$'nın $i$. satıra göre açılımıdır. $k \neq i$ için $A'$, $A$ matrisinin $k$. satırı yerine $i$. satırın yazılmasıyla elde edilen matris olsun. $C_{k1}, \dots, C_{kn}$ kofaktörleri $k$. satırı kullanmaz, bu yüzden $A$ ve $A'$ için aynıdır ve toplam, $\det A'$'nın $k$. satıra göre açılımıdır. Ama $A'$ matrisinin iki satırı eşittir, dolayısıyla toplam 0'dır. Bu, $A \operatorname{adj} A = (\det A) I$ eşitliğini ispatlar. Aynı argüman sütunlar ve @eq:cofactor-column için uygulanırsa $(\operatorname{adj} A) A = (\det A) I$ elde edilir. $\det A \neq 0$ ise $\det A$'ya bölün.
 :::
 
 İspat, yolda yararlı bir olguyu da gösterir: $A$'nın bir satırı ile başka bir satırın kofaktörlerinin çarpımı 0 verir. Buna [yabancı kofaktörlerle açılım]{.idx} denir.
@@ -47,7 +47,7 @@ burada $B_i$, $A$ matrisinin $i$. sütunu yerine $\mathbf{b}$ yazılmış hâlid
 :::
 
 ::: proof
-@thm:det-invertible uyarınca $A$ tersinirdir, bu yüzden tek çözüm $\mathbf{x} = A^{-1}\mathbf{b} = \frac{1}{\det A} (\operatorname{adj} A) \mathbf{b}$'dir. $(\operatorname{adj} A)\mathbf{b}$ vektörünün $i$. elemanı $C_{1i}b_1 + C_{2i}b_2 + \dots + C_{ni}b_n$'dir. Bu, $\det B_i$'nin $i$. sütununa göre açılımıdır. Gerçekten de $B_i$ matrisinin o sütununda $b_1, \dots, b_n$ elemanları vardır ve diğer sütunlarda $A$ ile aynıdır, bu yüzden $i$. sütun boyunca kofaktörleri $A$'nın kofaktörleridir.
+@thm:det-invertible gereğince $A$ tersinirdir, bu yüzden tek çözüm $\mathbf{x} = A^{-1}\mathbf{b} = \frac{1}{\det A} (\operatorname{adj} A) \mathbf{b}$'dir. $(\operatorname{adj} A)\mathbf{b}$ vektörünün $i$. elemanı $C_{1i}b_1 + C_{2i}b_2 + \dots + C_{ni}b_n$'dir. Bu, $\det B_i$'nin $i$. sütununa göre açılımıdır. Gerçekten de $B_i$ matrisinin o sütununda $b_1, \dots, b_n$ elemanları vardır ve diğer sütunlarda $A$ ile aynıdır, bu yüzden $i$. sütun boyunca kofaktörleri $A$'nın kofaktörleridir.
 :::
 
 ::: lean cor:cramer
@@ -59,7 +59,7 @@ $$ x = \begin{vmatrix} 3 & 1 \\ 7 & 3 \end{vmatrix} = 2, \qquad y = \begin{vmatr
 Kontrol edin: $2 \cdot 2 - 1 = 3$ ve $5 \cdot 2 - 3 = 7$.
 :::
 
-Cramer kuralı, çözümün verilere nasıl bağlı olduğunu gösterir: her $x_i$, payı ve paydası $A$ ile $\mathbf{b}$'nin elemanlarının polinomları olan bir kesirdir. Bütün elemanlar tam sayıysa ve $\det A = \pm 1$ ise çözümün elemanları tam sayıdır ve @eq:inverse-adjugate uyarınca $A^{-1}$'in elemanları da tam sayıdır.
+Cramer kuralı, çözümün verilere nasıl bağlı olduğunu gösterir: her $x_i$, payı ve paydası $A$ ile $\mathbf{b}$'nin elemanlarının polinomları olan bir kesirdir. Bütün elemanlar tam sayıysa ve $\det A = \pm 1$ ise çözümün elemanları tam sayıdır ve @eq:inverse-adjugate gereğince $A^{-1}$'in elemanları da tam sayıdır.
 
 ## Programlar neden kullanmaz
 
@@ -90,7 +90,7 @@ for i := 0; i < n; i++ {
 return x, nil
 ```
 
-@fig:cramer-cost, rastgele matrisler üzerinde üç yöntemin sürelerini gösteriyor. Kofaktör açılımı $n = 11$ için 20 saniye ister ve $n = 15$ için yaklaşık bir hafta isterdi. Yok etme ile Cramer kuralı, yok etmeden $n$'nin bir kuvveti daha hızlı büyür ve $n = 256$ için yaklaşık 260 kat daha yavaştır. Kurala karşı ikinci bir neden daha vardır. Yuvarlama hatalarıyla birlikte, kuralın hesapladığı çözüm, kısmi pivotlamalı yok etmenin çözümünden çok daha büyük bir $A\mathbf{x} - \mathbf{b}$ artığı bırakabilir, bu daha $n = 2$ için bile olur [@higham2002, Bölüm 1].
+@fig:cramer-cost, rastgele matrisler üzerinde üç yöntemin sürelerini gösteriyor. Kofaktör açılımı $n = 11$ için 20 saniye ister ve $n = 15$ için yaklaşık bir hafta isterdi. Yok etme ile Cramer kuralı, yok etmeye göre $n$'nin bir kuvveti kadar daha hızlı büyür ve $n = 256$ için yaklaşık 260 kat daha yavaştır. Kurala karşı ikinci bir neden daha vardır. Yuvarlama hatalarıyla birlikte, kuralın hesapladığı çözüm, kısmi pivotlamalı yok etmenin çözümünden çok daha büyük bir $A\mathbf{x} - \mathbf{b}$ artığı bırakabilir, bu daha $n = 2$ için bile olur [@higham2002, Bölüm 1].
 
 ::: figure fig:cramer-cost {fig=a1-cramer-cost width=0.9}
 Rastgele $n \times n$ bir matris için $A\mathbf{x} = \mathbf{b}$ sisteminin çözüm süresi; Go ile, tek çekirdekte, logaritmik ölçeklerle. Kofaktör açılımı yalnızca $\det A$'yı hesaplar, $n!$ gibi büyür ve $n = 11$ için 20 saniye ister. Determinantları yok etmeyle hesaplayan Cramer kuralı $n^4$ gibi, geriye doğru yerine koymalı yok etme ise $n^3$ gibi büyür; kesikli doğruların eğimleri bunlardır.

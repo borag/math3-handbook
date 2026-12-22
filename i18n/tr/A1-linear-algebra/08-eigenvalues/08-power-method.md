@@ -14,7 +14,7 @@ Elemanların oranı $0.5$, $0.78$, $0.91$, $0.96$ olur ve $(1, 1)$ özvektörün
 
 ## Yöntem
 
-$A^k\mathbf{x}_0$ vektörünün elemanları $5^k$ gibi büyür ve büyük $k$ için bilgisayarın sayı sınırlarını aşar. Yalnızca yön önemlidir, bu yüzden her adımda bir sayıya böleriz. Basit bir seçim, büyüklüğü en fazla olan elemandır. Özdeğeri okumak için özvektörlerde tam sonuç veren bir bölüm kullanırız.
+$A^k\mathbf{x}_0$ vektörünün elemanları $5^k$ gibi büyür ve büyük $k$ için bilgisayarın sayı sınırlarını aşar. Yalnızca yön önemlidir, bu yüzden her adımda bir sayıya böleriz. Basit bir seçim, büyüklüğü en fazla olan elemandır. Özdeğeri okumak için özvektörlerde tam sonuç veren bir oran kullanırız.
 
 ::: definition def:eig-rayleigh (Rayleigh bölümü)
 $n \times n$ bir $A$ matrisinin sıfırdan farklı bir $\mathbf{x}$ vektöründeki [Rayleigh bölümü]{.idx} şudur:
@@ -22,7 +22,7 @@ $$ R(\mathbf{x}) = \frac{\mathbf{x} \cdot A\mathbf{x}}{\mathbf{x} \cdot \mathbf{
 $A\mathbf{x} = \lambda\mathbf{x}$ ise $R(\mathbf{x}) = \lambda(\mathbf{x} \cdot \mathbf{x})/(\mathbf{x} \cdot \mathbf{x}) = \lambda$ olur. Ayrıca $c \neq 0$ olan her sayı için $R(c\mathbf{x}) = R(\mathbf{x})$ olur.
 :::
 
-Bölüm 12, $R$ bölümünü simetrik matrisler için inceler (@def:rayleigh-quotient). Orada bölümün daha fazla yapısı vardır.
+Bölüm 12, bu $R$ oranını simetrik matrisler için inceler (@def:rayleigh-quotient). Orada bu oranın daha fazla yapısı vardır.
 
 ::: algorithm alg:power-method (Kuvvet yöntemi)
 1. bir $\mathbf{x}_0 \neq \mathbf{0}$ başlangıcı seçin
@@ -59,7 +59,7 @@ $1 - (\text{ikinci eleman})$ hatası $0.5, 0.222, 0.093, 0.038, 0.015, 0.006$ ol
 :::
 
 ::: figure fig:power-method {fig=a1-power-method width=0.7}
-$A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için $\mathbf{x}_0 = (1, 0)$ başlangıcından kuvvet yönteminin ilk yinelemeleri, birim vektörler olarak çizilmiştir. Yinelemeler 5 özdeğerinin özdoğrusuna (vurgu renginde) doğru döner ve ona olan açı her adımda yaklaşık $2/5$ oranında küçülür. 2 özdeğerinin özdoğrusu kesik çizgiyle gösterilmiştir.
+$A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ için $\mathbf{x}_0 = (1, 0)$ başlangıcından kuvvet yönteminin ilk yinelemeleri, birim vektörler olarak çizilmiştir. Yinelemeler 5 özdeğerinin özdoğrusuna (vurgu renginde) doğru döner ve ona olan açı her adımda yaklaşık $2/5$ katına iner. 2 özdeğerinin özdoğrusu kesik çizgiyle gösterilmiştir.
 :::
 
 ## Neden işler
@@ -79,7 +79,7 @@ Bu, $\mathbf{e}_k$ son toplama eşit olacak biçimde @eq:eig-power-error ifadesi
 $$ \|\mathbf{e}_k\| \le \sum_{i \ge 2} \Big|\frac{c_i}{c_1}\Big|\,\Big|\frac{\lambda_i}{\lambda_1}\Big|^k\|\mathbf{v}_i\| \le K\Big|\frac{\lambda_2}{\lambda_1}\Big|^k . $$
 $|\lambda_2/\lambda_1| < 1$ olduğundan sınır 0'a gider, dolayısıyla $\mathbf{e}_k \to \mathbf{0}$ olur.
 
-Bölüm için: $R$, argümanı sıfırdan farklı bir sayıyla çarpıldığında değişmez, bu yüzden $R(A^k\mathbf{x}_0) = R(\mathbf{v}_1 + \mathbf{e}_k)$ olur. $R(\mathbf{v}_1 + \mathbf{e}_k)$ ifadesinin payı ve paydası, $\mathbf{v}_1 + \mathbf{e}_k$ elemanlarının çarpımlarının toplamlarıdır, bu yüzden $\mathbf{v}_1 \cdot A\mathbf{v}_1$ ve $\mathbf{v}_1 \cdot \mathbf{v}_1 \neq 0$ değerlerine yaklaşırlar. Bölümleri $R(\mathbf{v}_1) = \lambda_1$ değerine yaklaşır.
+Oran için: $R$, argümanı sıfırdan farklı bir sayıyla çarpıldığında değişmez, bu yüzden $R(A^k\mathbf{x}_0) = R(\mathbf{v}_1 + \mathbf{e}_k)$ olur. $R(\mathbf{v}_1 + \mathbf{e}_k)$ ifadesinin payı ve paydası, $\mathbf{v}_1 + \mathbf{e}_k$ elemanlarının çarpımlarının toplamlarıdır, bu yüzden $\mathbf{v}_1 \cdot A\mathbf{v}_1$ ve $\mathbf{v}_1 \cdot \mathbf{v}_1 \neq 0$ değerlerine yaklaşırlar. Oranları $R(\mathbf{v}_1) = \lambda_1$ değerine yaklaşır.
 :::
 
 ::: lean prop:power-method
@@ -148,7 +148,7 @@ $c_1 = 0$ ise tam yinelemeler hiçbir zaman $\mathbf{v}_1$'e ulaşmaz. $A$ ve $\
 :::
 
 ::: pitfall pit:eig-power-stop
-“Tahminler değişmeyi bırakıyor” ifadesi, tahminlerin doğru olduğunun ispatı değildir. $|\lambda_2/\lambda_1|$ değeri 1'e yakınsa, tahminler $\lambda_1$'e yaklaşmadan çok önce yavaş değişir. Sonucu $\|A\mathbf{x} - R(\mathbf{x})\mathbf{x}\|$ değerini hesaplayarak kontrol edin. Bu değer tam bir özdeğer-özvektör çifti için 0'dır.
+“Tahminler değişmeyi bırakıyor” ifadesi, tahminlerin doğru olduğunun ispatı değildir. $|\lambda_2/\lambda_1|$ değeri 1'e yakınsa, tahminler $\lambda_1$'e yaklaşmadan çok önce yavaş değişir. Sonucu $\|A\mathbf{x} - R(\mathbf{x})\mathbf{x}\|$ değerini hesaplayarak kontrol edin. Bu değer tam bir özçift için 0'dır.
 :::
 
 ::: check chk:eig-power

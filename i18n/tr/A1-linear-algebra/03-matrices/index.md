@@ -28,4 +28,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 1'deki [[vector|vektörleri]] ve [[linear-combination|doğrusal bileşimleri]]; Bölüm 2'deki [[matrix-vector-product|matris-vektör çarpımını]], [[row-operation|satır işlemlerini]] ve [[reduced-echelon-form|indirgenmiş basamak biçimini]] bilmeniz gerekir. İspatlar üzerine eşlik eden ciltten bu bölüm [[function>|fonksiyonları]], bunların bileşkesini ve terslerini, ayrıca tümevarımla ispatları kullanır.
+Bölüm 1'deki [[vector|vektörleri]] ve [[linear-combination|doğrusal bileşimleri]]; Bölüm 2'deki [[matrix-vector-product|matris-vektör çarpımını]], [[row-operation|satır işlemlerini]] ve [[reduced-echelon-form|indirgenmiş basamak biçimini]] bilmeniz gerekir. Bu bölüm, bu cilde eşlik eden ispat cildinden [[function>|fonksiyonları]], bunların bileşkesini ve terslerini, ayrıca tümevarımla ispatları kullanır.

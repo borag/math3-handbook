@@ -107,7 +107,7 @@ Program 13 tarama yapar ve rankı 66 olarak bulur: resimde gökyüzünde ve çiz
 | 20 | 0.0129 | 0.0421 | 5140 | $\%31.4$ |
 | 50 | 0.0034 | 0.0069 | 12850 | $\%78.4$ |
 
-@fig:compression-ranks içindeki resim, yaklaşımları gösteriyor. $k = 1$ için yalnızca satırların ve sütunların parlaklık örüntüsü kalır, bu, tek bir $\mathbf{u}_1\mathbf{v}_1^{\mathsf T}$ çarpımından oluşan bir toplamdır. $k = 5$ için ev ve güneş görünür; kenarları boyunca hata çizgileri vardır. $k = 20$ için resim aslına yakındır. Geriye kalan hata güneşin ve ağacın yuvarlak kenarlarında durur, çünkü birkaç satır ve sütun bunları iyi anlatamaz. Çizimden önce tüm elemanlar, @pit:low-rank-entries uyarınca 0 ile 255 aralığına kırpılır.
+@fig:compression-ranks içindeki resim, yaklaşımları gösteriyor. $k = 1$ için yalnızca satırların ve sütunların parlaklık örüntüsü kalır; bu, tek bir $\mathbf{u}_1\mathbf{v}_1^{\mathsf T}$ çarpımından oluşan bir toplamdır. $k = 5$ için ev ve güneş görünür; kenarları boyunca hata çizgileri vardır. $k = 20$ için resim aslına yakındır. Geriye kalan hata güneşin ve ağacın yuvarlak kenarlarında durur, çünkü birkaç satır ve sütun bunları iyi anlatamaz. Çizimden önce tüm elemanlar, @pit:low-rank-entries gereğince 0 ile 255 aralığına kırpılır.
 
 ::: figure fig:compression-ranks {fig=a1-compression-ranks width=1.0}
 Deneme resmi (solda) ve rankı $k = 1, 5, 20, 50$ olan en iyi $A_k$ yaklaşımları. Bağıl spektral hatalar $0.163$, $0.053$, $0.013$ ve $0.003$'tür. Rankı 20 olan bir resim 16384 sayı yerine 5140 sayı saklar.

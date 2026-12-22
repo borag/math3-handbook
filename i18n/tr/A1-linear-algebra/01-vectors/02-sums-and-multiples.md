@@ -32,7 +32,7 @@ $\mathbb{R}^3$ içinde, $(1, 0, 2) + 3(0, 1, -1) = (1, 3, -1)$.
 @fig:scalar-multiples bir vektörün katlarını gösteriyor. Pozitif katlar aynı yöne bakar, negatif katlar ters yöne bakar ve $0\mathbf{v} = \mathbf{0}$'dır. Katlar birlikte, orijinden geçen ve $\mathbf{v}$ yönündeki doğruyu doldurur.
 
 ::: figure fig:scalar-multiples {fig=a1-scalar-multiples width=0.75}
-$\mathbf{v} = (2, 1)$ vektörünün $c = -2, -1, 0, \tfrac12, 1, 2, \tfrac52$ için $c\mathbf{v}$ katları. Her uç, orijinden geçen tek bir doğru üzerindedir. Negatif bir $c$ oku ters yöne çevirir.
+$\mathbf{v} = (2, 1)$ vektörünün $c = -2, -1, 0, \tfrac12, 1, 2, \tfrac52$ için $c\mathbf{v}$ katları. Bütün uçlar orijinden geçen aynı doğru üzerindedir. Negatif bir $c$ oku ters yöne çevirir.
 :::
 
 $(1, 2)$ ile $(1, 2, 3)$'ü toplayamazsınız: tanım, eleman sayısı aynı olan iki vektör ister ve $(1, 2)$'nin 3 ile toplanacak üçüncü bir elemanı yoktur.
@@ -63,7 +63,7 @@ Lean sekiz kuralı, “ve” için $\land$ işaretiyle bağlanmış tek bir öne
 ::: lean prop:vector-arithmetic
 :::
 
-1\. kural, @fig:vector-sum-parallelogram içindeki paralelkenardır: çevresindeki iki yol aynı noktada biter. 7. kural, bir paralelkenarı $c$ kadar uzatırsanız köşegeninin de $c$ kadar uzadığını söyler.
+1\. kural, @fig:vector-sum-parallelogram içindeki paralelkenardır: çevresindeki iki yol aynı noktada biter. 7. kural, bir paralelkenarı $c$ katına uzatırsanız köşegeninin de $c$ katına uzadığını söyler.
 
 ::: pitfall
 Burada iki vektörün çarpımı için bir kural yoktur. $(u_1 v_1, \dots, u_n v_n)$ sütunu vardır ama oklar için bir anlamı yoktur ve bu bölümde kullanılmaz. Vektörlerin önemli olan çarpımı @sec:dot-length-angle kısmındaki iç çarpımdır ve değeri bir vektör değil, bir sayıdır.

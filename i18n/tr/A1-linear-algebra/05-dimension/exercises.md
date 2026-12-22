@@ -20,7 +20,7 @@ Her alt uzayın bir tabanını ve boyutunu bulun.
 
 1. $\mathbb{R}^3$ içinde $x - y + 2z = 0$ düzlemi.
 2. $\mathbb{R}^4$ içinde $x_1 + x_2 = 0$ ve $x_3 - x_4 = 0$ koşullarını sağlayan vektörler.
-3. $\mathcal{P}_3$ içinde $p(1) = 0$ koşulunu sağlayan polinomlar $p$.
+3. $\mathcal{P}_3$ içinde $p(1) = 0$ koşulunu sağlayan $p$ polinomları.
 4. $\mathbb{R}^3$ içinde $(1, 2, 1)$, $(2, 4, 2)$, $(1, 0, 1)$ ve $(0, 2, 0)$ vektörlerinin germesi.
 :::
 
@@ -100,11 +100,11 @@ $\mathcal{F}(\mathbb{R})$ içinde hangi listeler bağımsızdır?
 :::
 
 ::: exercise exr:dimension-of-sum-proof {level=3 lean=true}
-@thm:dimension-of-sum için $\mathbb{R}^m$ içindeki alt uzaylar üzerinde ikinci bir ispat verin. $m \times p$ boyutlu $A$ matrisinin sütunları $U$'nun bir tabanı, $m \times q$ boyutlu $B$ matrisinin sütunları $W$'nin bir tabanı olsun.
+@thm:dimension-of-sum teoreminin, $\mathbb{R}^m$ içindeki alt uzaylar için ikinci bir ispatını verin. $m \times p$ boyutlu $A$ matrisinin sütunları $U$'nun bir tabanı, $m \times q$ boyutlu $B$ matrisinin sütunları $W$'nin bir tabanı olsun.
 
 1. $U + W = C([\,A \ B\,])$ olduğunu gösterin.
 2. $(\mathbf{x}, \mathbf{z}) \mapsto A\mathbf{x}$ dönüşümünün $N([\,A \ B\,])$ kümesini $U \cap W$ üzerine gönderdiğini ve sıfır uzayının farklı vektörlerinin farklı vektörlere gittiğini gösterin.
-3. $N([\,A \ B\,])$ tabanının $U \cap W$ tabanına gittiğini gösterin ve ispatı @eq:dim-column-null ile bitirin.
+3. $N([\,A \ B\,])$'nin bir tabanının $U \cap W$'nin bir tabanına gittiğini gösterin ve ispatı @eq:dim-column-null ile bitirin.
 :::
 
 ::: exercise exr:rank-of-sum {level=3 lean=true}
@@ -124,17 +124,17 @@ $\mathbb{R}^n$'nin bir hiperdüzlemi, boyutu $n - 1$ olan bir alt uzaydır.
 
 1. Sıfırdan farklı bir $1 \times n$ matrisin sıfır uzayının bir hiperdüzlem olduğunu ve her hiperdüzlemin bu biçimde olduğunu gösterin.
 2. $\mathbb{R}^n$'nin $k$ hiperdüzleminin, boyutu en az $n - k$ olan bir alt uzayda kesiştiğini ispatlayın.
-3. İkinci kısımdan @cor:more-unknowns sonucunu yeniden çıkarın.
+3. 2\. maddeden @cor:more-unknowns sonucunu yeniden çıkarın.
 :::
 
 ::: exercise exr:oddtown {level=4 lean=true source=babai1992}
-Bir kasabada $n$ kişi var ve bu kişiler $m$ kulüp kuruyor. Kasabanın kurallarına göre her kulübün üye sayısı tek, farklı her iki kulübün ortak üye sayısı çifttir. $m \le n$ olduğunu ispatlayın. $\mathbb{F}_2^n$ içinde, kulüp $i$'nin her üyesinin yerinde 1 bulunan $\mathbf{v}_i$ vektörünü kullanın ve $\mathbf{v}_1, \dots, \mathbf{v}_m$ vektörlerinin $\mathbb{F}_2$ üzerinde bağımsız olduğunu gösterin. Sonra her $n$ için $n$ kulüplü bir kasaba bulun ve sınırın çift büyüklükteki kulüpler için geçerli olmadığını gösterin.
+Bir kasabada $n$ kişi var ve bu kişiler $m$ kulüp kuruyor. Kasabanın kurallarına göre her kulübün üye sayısı tek, farklı herhangi iki kulübün ortak üye sayısı çifttir. $m \le n$ olduğunu ispatlayın. $\mathbb{F}_2^n$ içinde, kulüp $i$'nin her üyesinin yerinde 1 bulunan $\mathbf{v}_i$ vektörünü kullanın ve $\mathbf{v}_1, \dots, \mathbf{v}_m$ vektörlerinin $\mathbb{F}_2$ üzerinde bağımsız olduğunu gösterin. Sonra her $n$ için $n$ kulüplü bir kasaba bulun ve sınırın çift büyüklükteki kulüpler için geçerli olmadığını gösterin.
 
 Babai ve Frankl bunu doğrusal cebir yönteminin ilk örneği olarak verir [@babai1992, Bölüm 1].
 :::
 
 ::: exercise exr:equal-sum-squares {level=4 compute=true source=hefferon2020}
-Üç satırının, üç sütununun ve iki köşegeninin toplamı aynı olan $3 \times 3$ matrise eşit toplamlı kare, bu ortak toplama da ortak toplam deyin. Elemanlar herhangi gerçek sayılar olabilir. Eski bilmeceler bu tür karelerin $1, 2, \dots, 9$ elemanlarıyla kurulmasını ister.
+Üç satırının, üç sütununun ve iki köşegeninin toplamlarının hepsi aynı olan $3 \times 3$ matrise eşit toplamlı kare, bu ortak toplama da ortak toplam deyin. Elemanlar herhangi gerçek sayılar olabilir. Eski bilmeceler bu tür karelerin $1, 2, \dots, 9$ elemanlarıyla kurulmasını ister.
 
 1. Eşit toplamlı karelerin $\mathbb{R}^{3 \times 3}$ içinde bir $\mathcal{M}$ alt uzayı oluşturduğunu gösterin.
 2. Koşulları 9 eleman ve ortak toplam cinsinden bir homojen sistem olarak yazın ve `RREF` Go fonksiyonunu kullanan bir programla $\dim \mathcal{M}$ değerini bulun.
@@ -149,6 +149,6 @@ Hefferon bu kareleri kitabındaki bir konuda ele alır [@hefferon2020].
 
 - Bir arkadaşınızla, doğrusal bağımsızlık tanımının neden “hiçbir vektör ötekilerin doğrusal bileşimi değildir” biçimini değil de bütün vektörleri aynı anda kullanan biçimi seçtiğini konuşun. Hangi biçimi yok etme ile kontrol etmek daha kolaydır?
 - $\mathbb{R}^3$ içinde orijinden geçen bir düzlemin neden birçok tabanı olduğunu ama boyutunun her zaman 2 olduğunu bir arkadaşınıza açıklayın. Aynı düzlemin iki tabanını çizin.
-- Bir vektörün koordinatlarının tabanın sırasına bağlı olduğunu, boyutun ise tabana hiç bağlı olmadığını konuşun.
+- Bir vektörün koordinatlarının neden tabanın sırasına bağlı olduğunu, boyutun ise neden tabana hiç bağlı olmadığını konuşun.
 - @fig:row-column-rank içindeki $\begin{bmatrix} 1 & 2 \\ 3 & 6 \end{bmatrix}$ matrisiyle birine dört alt uzayı öğretin. Dört doğruyu bulmasını ve dik açıları kontrol etmesini sağlayın.
 - Küçük bir proje: bir rengin üç ana rengin tabanında koordinatlar olarak nasıl saklandığını ve bir ekran farklı bir renk tabanı kullandığında neyin değiştiğini araştırın.

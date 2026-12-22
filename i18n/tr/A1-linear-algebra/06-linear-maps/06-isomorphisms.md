@@ -12,7 +12,7 @@ $3 - x + 2x^2$ polinomu ile $(3, -1, 2)$ vektörü farklı nesnelerdir. Ama $\ma
 Bir **izomorfizma** (isomorphism), birebir ve örten olan bir $T \colon V \to W$ doğrusal dönüşümüdür. $V$ ile $W$ vektör uzaylarını $V$'den $W$'ye bir izomorfizma varsa izomorf diye adlandırırız ve bu durumda $V \cong W$ yazarız.
 :::
 
-Bir izomorfizma, $V$'nin her vektörünü $W$'nin tek bir vektörüyle eşler ve toplamlara ve skaler katlara saygı gösterir. Böylece iki uzay aynı yapıya sahiptir: $V$ içindeki toplamlar ve skaler katlar hakkındaki her önerme, eşlenen vektörlerle $W$ içinde doğru bir önermeye dönüşür. Sözcük, Yunancada “eşit biçim” anlamına gelen sözcükten gelir.
+Bir izomorfizma, $V$'nin her vektörünü $W$'nin tek bir vektörüyle eşler ve toplamlara ve skaler katlara uyar. Böylece iki uzay aynı yapıya sahiptir: $V$ içindeki toplamlar ve skaler katlar hakkındaki her önerme, eşlenen vektörlerle $W$ içinde doğru bir önermeye dönüşür. Sözcük, Yunancada “eşit biçim” anlamına gelen sözcükten gelir.
 
 Birebir örten bir dönüşümün, onu geri alan bir ters dönüşümü vardır: $T^{-1} \colon W \to V$, öyle ki $T^{-1}(T\mathbf{v}) = \mathbf{v}$ ve $T(T^{-1}\mathbf{w}) = \mathbf{w}$. Bir izomorfizmada ters dönüşüm de doğrusaldır, yani eşleşme iki yönlüdür.
 
@@ -25,13 +25,13 @@ $\mathbf{w}_1$, $\mathbf{w}_2$, $W$ içinde olsun ve $\mathbf{v}_i = T^{-1}\math
 :::
 
 ::: example ex:isomorphisms (İzomorfizmalar)
-1. $\mathcal{B}$, $V$ için $n$ vektörlü bir taban olsun. $V$'den $\mathbb{R}^n$'ye giden $\mathbf{v} \mapsto [\mathbf{v}]_{\mathcal{B}}$ koordinat dönüşümü, @prop:coordinates-linear gereği doğrusal ve birebir örtendir, dolayısıyla bir izomorfizmadır. Tersi, $(c_1, \dots, c_n)$'yi $c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n$'ye gönderir.
+1. $\mathcal{B}$, $V$ için $n$ vektörlü bir taban olsun. $V$'den $\mathbb{R}^n$'ye giden $\mathbf{v} \mapsto [\mathbf{v}]_{\mathcal{B}}$ koordinat dönüşümü, @prop:coordinates-linear gereğince doğrusal ve birebir örtendir, dolayısıyla bir izomorfizmadır. Tersi, $(c_1, \dots, c_n)$'yi $c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n$'ye gönderir.
 2. $a_0 + a_1x + \dots + a_nx^n \mapsto (a_0, a_1, \dots, a_n)$ katsayı dönüşümü $\mathcal{P}_n \cong \mathbb{R}^{n+1}$ olduğunu gösterir. Bir matrisin elemanlarını satır satır arka arkaya yazmak $\mathbb{R}^{m \times n} \cong \mathbb{R}^{mn}$ olduğunu gösterir.
 3. $\mathbb{R}^3$ içindeki $x + y + z = 0$ düzlemi $\mathbb{R}^2$ ile izomorftur: $(s, t) \mapsto (s, t, -s - t)$ dönüşümü doğrusaldır, birebirdir ve düzlemin her noktasına ulaşır.
 4. Tersinir her $n \times n$ matrisi $A$, $\mathbb{R}^n$'den kendisine bir izomorfizma verir ve bunun ters dönüşümü $A^{-1}$'in dönüşümüdür.
 :::
 
-Bir izomorfizma, toplamların ve skaler katların ifade edebildiği her şeyi korur. Bağımsız bir listeyi bağımsız bir listeye, germe yapan bir listeyi germe yapan bir listeye, bir tabanı bir tabana gönderir. Her alt uzayı aynı boyutlu bir alt uzaya gönderir. İspatlar @exr:isomorphism-basis içinde isteniyor. Koordinat dönüşümünün, $V$ hakkındaki soruları cevapları değiştirmeden $\mathbb{R}^n$ hakkındaki sorulara çevirmesinin nedeni budur.
+Bir izomorfizma, toplamların ve skaler katların ifade edebildiği her şeyi korur. Bağımsız bir listeyi bağımsız bir listeye, geren bir listeyi geren bir listeye, bir tabanı bir tabana gönderir. Her alt uzayı aynı boyutlu bir alt uzaya gönderir. İspatlar @exr:isomorphism-basis içinde isteniyor. Koordinat dönüşümünün, $V$ hakkındaki soruları cevapları değiştirmeden $\mathbb{R}^n$ hakkındaki sorulara çevirmesinin nedeni budur.
 
 ## Boyuta göre sınıflandırma
 
@@ -42,7 +42,7 @@ Sonlu boyutlu iki vektör uzayı $V$ ve $W$, ancak ve ancak $\dim V = \dim W$ is
 :::
 
 ::: proof
-$T \colon V \to W$ bir izomorfizma olsun. Çekirdeği $\{\mathbf{0}\}$, görüntüsü $W$'dir, bu yüzden @eq:rank-nullity-maps eşitliği $\dim V = 0 + \dim W$ verir. Tersine, $\dim V = \dim W = n$ olsun; $V$'nin tabanı $\mathbf{v}_1, \dots, \mathbf{v}_n$ ve $W$'nin tabanı $\mathbf{w}_1, \dots, \mathbf{w}_n$ olsun. @prop:map-from-basis gereği $T\mathbf{v}_i = \mathbf{w}_i$ olan bir $T$ doğrusal dönüşümü vardır. Görüntüsü, bütün $\mathbf{w}_i$'leri içeren bir alt uzaydır, yani $W$'dir. Demek ki $T$ örtendir ve @cor:injective-iff-surjective gereği birebirdir de.
+$T \colon V \to W$ bir izomorfizma olsun. Çekirdeği $\{\mathbf{0}\}$, görüntüsü $W$'dir, bu yüzden @eq:rank-nullity-maps eşitliği $\dim V = 0 + \dim W$ verir. Tersine, $\dim V = \dim W = n$ olsun; $V$'nin tabanı $\mathbf{v}_1, \dots, \mathbf{v}_n$ ve $W$'nin tabanı $\mathbf{w}_1, \dots, \mathbf{w}_n$ olsun. @prop:map-from-basis gereğince $T\mathbf{v}_i = \mathbf{w}_i$ olan bir $T$ doğrusal dönüşümü vardır. Görüntüsü, bütün $\mathbf{w}_i$'leri içeren bir alt uzaydır, yani $W$'dir. Demek ki $T$ örtendir ve @cor:injective-iff-surjective gereğince birebirdir de.
 :::
 
 Böylece izomorfizma farkıyla, her $n$ sonlu boyutu için tek bir gerçek vektör uzayı vardır ve $\mathbb{R}^n$ bunun bir modelidir. $\mathcal{P}_5$, $\mathbb{R}^{2 \times 3}$ ve $\mathbb{R}^6$ uzayları tek bir uzayın üç yüzüdür. Bölüm 2 ve 3'teki matris hesaplarının bütün sonlu boyutlu uzaylara uygulanmasının nedeni budur.
@@ -57,11 +57,11 @@ Böylece izomorfizma farkıyla, her $n$ sonlu boyutu için tek bir gerçek vekt�
 Birebir örten bir dönüşüm, yalnızca doğrusalsa izomorfizmadır. $\mathbb{R}$'den kendisine giden $x \mapsto x^3$ dönüşümü birebir örtendir ama doğrusal değildir, bu yüzden izomorfizma değildir. Bu kısmın teoremleri onun hakkında bir şey söylemez.
 :::
 
-Sonlu boyut yoksa bir uzay, kendisinin öz bir alt uzayına izomorf olabilir. Bütün dizilerin uzayındaki sağa kaydırma $R$ birebirdir, bu yüzden o uzaydan kendi görüntüsüne, yani 0 ile başlayan dizilere bir izomorfizmadır. @prop:subspace-dimension gereği hiçbir sonlu boyutlu uzay bu özelliğe sahip değildir.
+Sonlu boyut yoksa bir uzay, kendisinin öz bir alt uzayına izomorf olabilir. Bütün dizilerin uzayındaki sağa kaydırma $R$ birebirdir, bu yüzden o uzaydan kendi görüntüsüne, yani 0 ile başlayan dizilere bir izomorfizmadır. @prop:subspace-dimension gereğince hiçbir sonlu boyutlu uzay bu özelliğe sahip değildir.
 
 ## Tersinir matris teoremi
 
-$n \times n$ boyutlu bir $A$ matrisi, $\mathbb{R}^n$ üzerinde bir operatör verir. Bu operatör ancak ve ancak dönüşümün tersi varsa bir izomorfizmadır; ters dönüşüm de @prop:inverse-linear gereği doğrusaldır ve @thm:matrix-of-map gereği bir matrisi vardır. Yani $A$, ancak ve ancak dönüşümü bir izomorfizma ise tersinirdir. Bu bölümün ve Bölüm 5'in sonuçları bu özelliğin daha birçok biçimini verir. Hepsini, Bölüm 3'teki @thm:invertible-elementary teoremini genişleten tek bir teoremde topluyoruz.
+$n \times n$ boyutlu bir $A$ matrisi, $\mathbb{R}^n$ üzerinde bir operatör verir. Bu operatör ancak ve ancak dönüşümün tersi varsa bir izomorfizmadır; ters dönüşüm de @prop:inverse-linear gereğince doğrusaldır ve @thm:matrix-of-map gereğince bir matrisi vardır. Yani $A$, ancak ve ancak dönüşümü bir izomorfizma ise tersinirdir. Bu bölümün ve Bölüm 5'in sonuçları bu özelliğin daha birçok biçimini verir. Hepsini, Bölüm 3'teki @thm:invertible-elementary teoremini genişleten tek bir teoremde topluyoruz.
 
 ::: theorem thm:invertible-matrix (Tersinir matris teoremi)
 $n \times n$ boyutlu bir $A$ matrisi için şu önermeler denktir:
@@ -76,13 +76,13 @@ $n \times n$ boyutlu bir $A$ matrisi için şu önermeler denktir:
 :::
 
 ::: proof
-1, 2, 6 ve 7. önermeler @thm:invertible-elementary gereği denktir. 2. önerme, sütunların $\mathbf{0}$ veren tek $x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n$ doğrusal bileşiminin bütün $x_j = 0$ olan bileşim olduğunu söyler; bu da 3. önermedir. 2. önerme ayrıca $A$'nın dönüşümünün çekirdeğinin $\{\mathbf{0}\}$ olduğunu, yani birebir olduğunu söyler. 4. önerme, sütun uzayının $\mathbb{R}^n$ olduğunu, yani dönüşümün örten olduğunu söyler. @cor:injective-iff-surjective gereği bu ikisi denktir. Son olarak rank, sütun uzayının boyutudur ve @prop:subspace-dimension gereği $\mathbb{R}^n$'nin bir alt uzayı ancak ve ancak $\mathbb{R}^n$ ise $n$ boyutludur. Böylece 4 ve 5. önermeler denktir.
+1, 2, 6 ve 7. önermeler @thm:invertible-elementary gereğince denktir. 2. önerme, sütunların $\mathbf{0}$ veren tek $x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n$ doğrusal bileşiminin bütün $x_j = 0$ olan bileşim olduğunu söyler; bu da 3. önermedir. 2. önerme ayrıca $A$'nın dönüşümünün çekirdeğinin $\{\mathbf{0}\}$ olduğunu, yani birebir olduğunu söyler. 4. önerme, sütun uzayının $\mathbb{R}^n$ olduğunu, yani dönüşümün örten olduğunu söyler. @cor:injective-iff-surjective gereğince bu ikisi denktir. Son olarak rank, sütun uzayının boyutudur ve @prop:subspace-dimension gereğince $\mathbb{R}^n$'nin bir alt uzayı ancak ve ancak $\mathbb{R}^n$ ise $n$ boyutludur. Böylece 4 ve 5. önermeler denktir.
 :::
 
 Bir matrisin tersinir olduğunu göstermek için yedi önermeden herhangi birini kontrol etmek yeter; o zaman ötekilerin hepsi de geçerlidir. Liste sonraki bölümlerde büyür. Bölüm 7 $\det A \neq 0$ önermesini, Bölüm 8 ise 0'ın $A$'nın bir özdeğeri olmadığı önermesini ekler. $A$'nın satırları da listeye katılabilir, çünkü $A$ ancak ve ancak $A^{\mathsf T}$ tersinir ise tersinirdir: $A$'nın satırları bağımsızdır ve $\mathbb{R}^n$'yi gerer.
 
 ::: example ex:invertible-matrix (Teoremi kullanmak)
-$(1, 2, 3)$, $(0, 1, 4)$ ve $(5, 6, 0)$ sütunları, ancak ve ancak bağımsızlarsa $\mathbb{R}^3$'ü gerer. Bu sütunlardan oluşan matris üzerinde yok etme üç pivot verir, yani rank 3'tür ve @thm:invertible-matrix gereği sütunlar $\mathbb{R}^3$'ün bir tabanıdır. $\mathbb{R}^3$'ü gerdiklerini ayrıca göstermemize gerek kalmadı.
+$(1, 2, 3)$, $(0, 1, 4)$ ve $(5, 6, 0)$ sütunları, ancak ve ancak bağımsızlarsa $\mathbb{R}^3$'ü gerer. Bu sütunlardan oluşan matris üzerinde yok etme üç pivot verir, yani rank 3'tür ve @thm:invertible-matrix gereğince sütunlar $\mathbb{R}^3$'ün bir tabanıdır. $\mathbb{R}^3$'ü gerdiklerini ayrıca göstermemize gerek kalmadı.
 :::
 
 Bu kitabın Lean kütüphanesinde tersinir matris teoremi, Mathlib'in `TFAE` biçimindeki tek bir önermesidir: hepsi birbirine denk yedi önermenin listesi. İspatı, kütüphanenin Bölüm 3'ten zaten ispatladığı dört önermeyi ve Mathlib'in bir matrisin rankı ile sütunları hakkındaki sonuçlarını kullanır.

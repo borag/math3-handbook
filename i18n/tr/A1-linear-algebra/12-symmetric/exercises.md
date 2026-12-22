@@ -18,7 +18,7 @@ $A = \begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 0 & 1 \end{bmatrix}$ matrisin
 :::
 
 ::: exercise exr:sym-classify-forms {level=1}
-Her kuadratik formun pozitif tanımlı, pozitif yarı tanımlı, negatif tanımlı ya da belirsiz olduğuna karar verin.
+Her kuadratik formun pozitif tanımlı mı, pozitif yarı tanımlı mı, negatif tanımlı mı yoksa belirsiz mi olduğuna karar verin.
 
 1. $2x^2 + 2xy + y^2$
 2. $x^2 - 6xy + y^2$
@@ -63,7 +63,7 @@ $A$ gerçek bir çarpık simetrik matris olsun, yani $A^{\mathsf T} = -A$.
 
 1. Her gerçek $\mathbf{x}$ vektörü için $\mathbf{x}^{\mathsf T}A\mathbf{x} = 0$ olduğunu gösterin.
 2. @thm:symmetric-real-eigenvalues teoreminin ispatını uyarlayarak $A$ matrisinin her özdeğerinin, $b$ gerçek olmak üzere $bi$ biçiminde olduğunu gösterin.
-3. 2\. kısmı $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ matrisi üzerinde kontrol edin.
+3. 2\. maddeyi $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ matrisi üzerinde kontrol edin.
 :::
 
 ::: exercise exr:sym-rayleigh-bounds {level=2}
@@ -71,7 +71,7 @@ $K$, @ex:sym-second-difference örneğindeki matris olsun. Rayleigh bölümünü
 :::
 
 ::: exercise exr:sym-hessian {level=2}
-$f$ fonksiyonunun birinci türevleri orijinde sıfırsa, orijin yakınında $f(\mathbf{x}) \approx f(\mathbf{0}) + \tfrac12 \mathbf{x}^{\mathsf T}H\mathbf{x}$ olur. Burada $H$, orijindeki ikinci türevlerin simetrik matrisidir. Aşağıdaki her fonksiyonun birinci türevleri $(0, 0)$ noktasında sıfırdır. $H$ matrisini kullanarak $(0, 0)$ noktasının yerel minimum, yerel maksimum ya da eyer noktası olduğuna karar verin.
+$f$ fonksiyonunun birinci türevleri orijinde sıfırsa, orijin yakınında $f(\mathbf{x}) \approx f(\mathbf{0}) + \tfrac12 \mathbf{x}^{\mathsf T}H\mathbf{x}$ olur. Burada $H$, orijindeki ikinci türevlerin simetrik matrisidir. Aşağıdaki her fonksiyonun birinci türevleri $(0, 0)$ noktasında sıfırdır. $H$ matrisini kullanarak $(0, 0)$ noktasının yerel minimum mu, yerel maksimum mu yoksa eyer noktası mı olduğuna karar verin.
 
 1. $f(x, y) = x^2 + 3xy + y^2$
 2. $g(x, y) = x^2 + xy + y^2 + x^4$
@@ -125,12 +125,12 @@ $A$ matrisinin bir [esas minör]{.idx}ü, satırları ve sütunları $i_1 < \dot
 
 1. Pozitif yarı tanımlı bir matrisin bütün esas minörlerinin en az 0 olduğunu gösterin.
 2. Pozitif yarı tanımlı olmayan ama bütün öncü esas minörleri en az 0 olan simetrik bir $3 \times 3$ matris bulun.
-3. 1\. kısmın karşıtını ispatlayın. $\det(tI + A) = t^n + E_1t^{n-1} + \dots + E_n$ eşitliğini kullanın. Burada $E_k$, $k$ boyutlu esas minörlerin toplamıdır.
+3. 1\. maddenin tersini ispatlayın. $\det(tI + A) = t^n + E_1t^{n-1} + \dots + E_n$ eşitliğini kullanın. Burada $E_k$, $k$ boyutlu esas minörlerin toplamıdır.
 :::
 
 ## Konuşalım
 
-- Simetrik bir matrisin neden bir iç çarpımın bir yanından öbür yanına geçebildiğini ve bu tek kuralın @thm:symmetric-real-eigenvalues teoreminin iki kısmını nasıl verdiğini bir arkadaşınıza açıklayın. Sonra simetrik olmayan ama yine de ortogonal özvektörleri olan bir matris bulmaya çalışın.
+- Simetrik bir matrisin neden bir iç çarpımın bir yanından öbür yanına geçebildiğini ve bu tek kuralın @thm:symmetric-real-eigenvalues teoreminin iki maddesini nasıl verdiğini bir arkadaşınıza açıklayın. Sonra simetrik olmayan ama yine de ortogonal özvektörleri olan bir matris bulmaya çalışın.
 - Bir arkadaşınızla, @fig:conic-classification içindeki birkaç $(a, c)$ noktası için $ax^2 + 2xy + cy^2 = 1$ eğrilerini çizin. Biriniz noktayı seçsin, öbürünüz hesaplamadan önce eğriyi tahmin etsin.
 - @thm:positive-definite-tests teoremindeki beş testten hangisini $2 \times 2$ bir matris için, elle $10 \times 10$ bir matris için ve bilgisayarda 1000 mertebeli bir matris için kullanacağınızı tartışın.
 - Küçük bir proje: Go dilindeki `Cholesky` fonksiyonunun ve Bölüm 3'teki yok etme yönteminin süresini, 200, 400 ve 800 mertebeli aynı pozitif tanımlı matrisler üzerinde ölçün. Sürelerin oranını işlem sayılarının oranıyla karşılaştırın.

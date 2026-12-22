@@ -83,7 +83,7 @@ Bir $A$ matrisi, $\mathbf{x}$, $\mathbf{y}$ vektörleri ve bir $c$ sayısı içi
 :::
 
 ::: proof
-$A$'nın sütunları $\mathbf{a}_1, \dots, \mathbf{a}_n$ olsun. @eq:matrix-vector gereği $A(\mathbf{x} + \mathbf{y}) = (x_1 + y_1)\mathbf{a}_1 + \dots + (x_n + y_n)\mathbf{a}_n$ olur. Her terimi açın ve $x$'li terimlerle $y$'li terimleri toplayın. Sonuç $(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) + (y_1\mathbf{a}_1 + \dots + y_n\mathbf{a}_n) = A\mathbf{x} + A\mathbf{y}$ olur. Aynı biçimde $A(c\mathbf{x}) = (cx_1)\mathbf{a}_1 + \dots + (cx_n)\mathbf{a}_n = c(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) = c(A\mathbf{x})$ bulunur. İki adım da yalnızca Bölüm 1'deki vektör toplamı ve katları kurallarını kullanır.
+$A$'nın sütunları $\mathbf{a}_1, \dots, \mathbf{a}_n$ olsun. @eq:matrix-vector gereğince $A(\mathbf{x} + \mathbf{y}) = (x_1 + y_1)\mathbf{a}_1 + \dots + (x_n + y_n)\mathbf{a}_n$ olur. Her terimi açın ve $x$'li terimlerle $y$'li terimleri toplayın. Sonuç $(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) + (y_1\mathbf{a}_1 + \dots + y_n\mathbf{a}_n) = A\mathbf{x} + A\mathbf{y}$ olur. Aynı biçimde $A(c\mathbf{x}) = (cx_1)\mathbf{a}_1 + \dots + (cx_n)\mathbf{a}_n = c(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) = c(A\mathbf{x})$ bulunur. İki adım da yalnızca Bölüm 1'deki vektör toplamı ve katları kurallarını kullanır.
 :::
 
 Lean bu iki kuralı, “ve” için $\land$ işaretiyle birleştirilmiş tek bir önerme olarak ifade eder:

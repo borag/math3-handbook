@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Geren bir liste uzayın her vektörüne ulaşır. Doğrusal bağımsız bir listede artık vektör yoktur. İki özelliği de taşıyan liste bir tabandır ve tüm uzayı anlatan en küçük listedir.
+Geren bir liste uzayın her vektörüne ulaşır. Doğrusal bağımsız bir listede fazladan vektör yoktur. İki özelliği de taşıyan liste bir tabandır ve tüm uzayı anlatan en küçük listedir.
 
 ::: definition def:basis (Taban)
 Bir $V$ vektör uzayının **taban**ı (basis), $V$'nin vektörlerinden oluşan, doğrusal bağımsız olan ve $V$'yi geren bir $\mathbf{v}_1, \dots, \mathbf{v}_n$ listesidir.
@@ -21,7 +21,7 @@ $\mathbb{R}^n$'nin **standart taban**ı (standard basis), $\mathbf{e}_1, \dots, 
 $\mathbf{e}_i$ vektörleri $I_n$ birim matrisinin sütunlarıdır. $x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n$ bileşimi $(x_1, \dots, x_n)$ vektörüdür. Bu yüzden bileşim yalnızca bütün $x_i$ sayıları 0 olduğunda $\mathbf{0}$ olur ve $\mathbb{R}^n$'nin her vektörü böyle bir bileşimdir. Demek ki liste bir tabandır. Aynısı her $\mathbb{F}$ cismi üzerinde $\mathbb{F}^n$ için de geçerlidir.
 
 ::: example ex:bases (Bölüm 4'ün uzaylarının tabanları)
-1. $1, x, \dots, x^n$ tek terimlileri $\mathcal{P}_n$'nin tabanıdır. $\mathcal{P}_n$'nin tanımı gereği onu gerer ve @ex:independent-polynomials bunların bağımsız olduğunu gösterir.
+1. $1, x, \dots, x^n$ tek terimlileri $\mathcal{P}_n$'nin tabanıdır. $\mathcal{P}_n$'nin tanımı gereğince onu gerer ve @ex:independent-polynomials bunların bağımsız olduğunu gösterir.
 2. $(i, j)$ yerinde 1, öbür yerlerde 0 olan $mn$ tane $E_{ij}$ matrisi $\mathbb{R}^{m \times n}$'nin tabanıdır. $\sum c_{ij}E_{ij}$ bileşimi, elemanları $c_{ij}$ olan matristir.
 3. $\mathbb{R}^3$ içindeki $x + y + z = 0$ düzlemi, $\begin{bmatrix} 1 & 1 & 1 \end{bmatrix}$ matrisinin sıfır uzayıdır. Temel çözümleri $(-1, 1, 0)$ ve $(-1, 0, 1)$ düzlemin tabanıdır.
 4. Tersinir bir matrisin $(1, 2)$ ve $(3, 4)$ sütunları $\mathbb{R}^2$'nin tabanıdır. $(1, 0)$ ve $(1, 1)$ de öyledir. Bir uzayın birçok tabanı vardır.
@@ -41,7 +41,7 @@ Liste bir taban olsun. Liste $V$'yi gerdiği için her $\mathbf{x}$ bir bileşim
 
 ## Sonlu tabanlı uzaylar
 
-Her vektör uzayının sonlu ve geren bir listesi yoktur. Bütün polinomların $\mathcal{P}$ uzayının böyle bir listesi yoktur: @ex:exchange-uses içindeki üçüncü kısım, hiçbir $n$ polinomun $\mathcal{P}$'yi germediğini gösterdi. Sonlu ve geren bir listesi olan uzayların bir adı vardır.
+Sonlu ve geren bir listesi bulunmayan vektör uzayları da vardır. Bütün polinomların $\mathcal{P}$ uzayının böyle bir listesi yoktur: @ex:exchange-uses örneğinin 3. maddesi, hiçbir $n$ polinomun $\mathcal{P}$'yi germediğini gösterdi. Sonlu ve geren bir listesi olan uzayların bir adı vardır.
 
 ::: definition def:finite-dimensional (Sonlu boyutlu uzay)
 Sonlu bir vektör listesi $V$'yi geriyorsa $V$ vektör uzayına **sonlu boyutlu** (finite-dimensional) denir. Aksi hâlde $V$ sonsuz boyutludur.
@@ -57,12 +57,12 @@ $V$ sonlu boyutlu bir vektör uzayı olsun.
 :::
 
 ::: proof
-Birinci kısım için $\mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gersin. Listeyi sırayla gezin. $\mathbf{w}_j$ kendinden önce tutulan vektörlerin germesinde değilse tutun, içindeyse atın. Her adımda tutulan vektörler @prop:add-vector gereği bağımsızdır. Atılan vektör tutulan vektörlerin bir bileşimidir, bu yüzden @eq:span-extra gereği tutulan vektörler, şimdiye kadar görülen bütün vektörlerle aynı uzayı gerer. Sonunda tutulan vektörler bağımsızdır ve $V$'yi gerer.
+1\. madde için $\mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gersin. Listeyi sırayla gezin. $\mathbf{w}_j$ kendinden önce tutulan vektörlerin germesinde değilse tutun, içindeyse atın. Her adımda tutulan vektörler @prop:add-vector gereğince bağımsızdır. Atılan vektör tutulan vektörlerin bir bileşimidir, bu yüzden @eq:span-extra gereğince tutulan vektörler, şimdiye kadar görülen bütün vektörlerle aynı uzayı gerer. Sonunda tutulan vektörler bağımsızdır ve $V$'yi gerer.
 
-İkinci kısım için $\mathbf{u}_1, \dots, \mathbf{u}_m$ bağımsız olsun ve $\mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gersin. $\mathbf{u}_1, \dots, \mathbf{u}_m, \mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gerer. Buna birinci kısmın yöntemini uygulayın. @prop:independence-criterion gereği hiçbir $\mathbf{u}_j$, $\mathbf{u}_1, \dots, \mathbf{u}_{j-1}$ vektörlerinin germesinde değildir, bu yüzden bütün $\mathbf{u}_j$ vektörleri tutulur. Sonuç, $\mathbf{u}_1, \dots, \mathbf{u}_m$ ile başlayan bir tabandır.
+2\. madde için $\mathbf{u}_1, \dots, \mathbf{u}_m$ bağımsız olsun ve $\mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gersin. $\mathbf{u}_1, \dots, \mathbf{u}_m, \mathbf{w}_1, \dots, \mathbf{w}_n$ listesi $V$'yi gerer. Buna 1. maddenin yöntemini uygulayın. @prop:independence-criterion gereğince hiçbir $\mathbf{u}_j$, $\mathbf{u}_1, \dots, \mathbf{u}_{j-1}$ vektörlerinin germesinde değildir, bu yüzden bütün $\mathbf{u}_j$ vektörleri tutulur. Sonuç, $\mathbf{u}_1, \dots, \mathbf{u}_m$ ile başlayan bir tabandır.
 :::
 
-Değişim lemması bağımsız listeleri sınırlar: $n$ vektör $V$'yi gerdiğinde $V$'deki her bağımsız listenin en çok $n$ vektörü vardır. Buradan, sonlu boyutlu bir uzayın her alt uzayının sonlu boyutlu olduğu çıkar. Bunu görmek için $W$ alt uzayındaki bağımsız bir listeye, germesinin dışında $W$'nin bir vektörü kaldıkça böyle bir vektör ekleyin. @prop:add-vector gereği liste bağımsız kalır ve değişim lemması gereği bu süreç en çok $n$ adımdan sonra, $W$'yi geren bir listeyle durur.
+Değişim lemması bağımsız listeleri sınırlar: $n$ vektör $V$'yi gerdiğinde $V$'deki her bağımsız listenin en çok $n$ vektörü vardır. Buradan, sonlu boyutlu bir uzayın her alt uzayının sonlu boyutlu olduğu çıkar. Bunu görmek için $W$ alt uzayındaki bağımsız bir listeye, germesinin dışında $W$'nin bir vektörü kaldıkça böyle bir vektör ekleyin. @prop:add-vector gereğince liste bağımsız kalır ve değişim lemması gereğince bu süreç en çok $n$ adımdan sonra, $W$'yi geren bir listeyle durur.
 
 ## Yok etme ile tabanlar
 
@@ -74,7 +74,7 @@ $\mathbb{R}^m$ içinde @thm:basis-exists teoreminin ispatı bir hesaba dönüş�
 3. $A$'nın $j_1, \dots, j_r$ sütunlarını döndürün
 :::
 
-Algoritma $A$'nın sütunlarını döndürür, $R$'nin değil. Satır işlemleri sütun uzayını değiştirir ama @thm:row-operations-preserve gereği sıfır uzayını değiştirmez. $N(A) = N(R)$ içindeki bir $\mathbf{c}$ vektörü, aynı ağırlıklarla hem $A$'nın hem $R$'nin sütunları arasındaki bir bağımlılıktır. Yani $A$'nın sütunları arasındaki bağımlılıklar, $R$'nin sütunları arasındaki bağımlılıklarla aynıdır. $R$'de pivot sütunlar birbirinden farklı standart vektörlerdir, bu yüzden bağımsızdır ve öbür her sütun, solundaki pivot sütunların bir bileşimidir. Aynısı $A$'nın sütunları için de geçerlidir, bu yüzden $A$'nın pivot sütunları $C(A)$'nın tabanıdır. Bu, ispatın birinci kısmındaki yöntemdir ve bütün adımlar tek bir yok etme ile yapılmıştır.
+Algoritma $A$'nın sütunlarını döndürür, $R$'nin değil. Satır işlemleri sütun uzayını değiştirir ama @thm:row-operations-preserve gereğince sıfır uzayını değiştirmez. $N(A) = N(R)$ içindeki bir $\mathbf{c}$ vektörü, aynı ağırlıklarla hem $A$'nın hem $R$'nin sütunları arasındaki bir bağımlılıktır. Yani $A$'nın sütunları arasındaki bağımlılıklar, $R$'nin sütunları arasındaki bağımlılıklarla aynıdır. $R$'de pivot sütunlar birbirinden farklı standart vektörlerdir, bu yüzden bağımsızdır ve öbür her sütun, solundaki pivot sütunların bir bileşimidir. Aynısı $A$'nın sütunları için de geçerlidir, bu yüzden $A$'nın pivot sütunları $C(A)$'nın tabanıdır. Bu, ispatın 1. maddesindeki yöntemdir ve bütün adımlar tek bir yok etme ile yapılmıştır.
 
 @ex:four-columns-independence içindeki matris için pivot sütunlar 1 ve 3'tür. Böylece $(1, 2, 1)$ ve $(0, 1, 2)$, sütun uzayının, yani $\mathbb{R}^3$ içindeki bir düzlemin tabanıdır. Go fonksiyonu `PivotColumns`, pivotları bulmak için @sec:row-reduction kısmındaki `RREF` fonksiyonunu kullanır, sonra $A$'nın bu sütunlarını kopyalar.
 
@@ -91,11 +91,11 @@ for k, j := range pivots {
 return pivots, basis
 ```
 
-Teoremin ikinci kısmı da aynı biçimde bir hesaba dönüşür. Bağımsız vektörleri öne, standart tabanı onların arkasına koyun ve pivot sütunları tutun.
+Teoremin 2. maddesi de aynı biçimde bir hesaba dönüşür. Bağımsız vektörleri öne, standart tabanı onların arkasına koyun ve pivot sütunları tutun.
 
 ::: algorithm alg:extend-basis (Bir tabana tamamlama)
 1. $A$, sütunları $\mathbf{u}_1, \dots, \mathbf{u}_k, \mathbf{e}_1, \dots, \mathbf{e}_m$ olan $m \times (k + m)$ matrisi olsun
-2. @alg:pivot-columns-basis ile bulunan $A$'nın pivot sütunlarını döndürün
+2. $A$'nın, @alg:pivot-columns-basis ile bulunan pivot sütunlarını döndürün
 :::
 
 $\mathbf{e}_i$ vektörleri $\mathbb{R}^m$'yi gerdiği için $A$'nın sütunları da $\mathbb{R}^m$'yi gerer, bu yüzden pivot sütunlar $\mathbb{R}^m$'nin tabanıdır. $\mathbf{u}_j$ vektörleri bağımsızdır, bu yüzden hiçbiri solundaki sütunların bir bileşimi değildir ve her biri bir pivot sütundur.

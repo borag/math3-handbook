@@ -67,7 +67,7 @@ Bir $A$ kare matrisinin ancak ve ancak $A$ tersinir değilse 0 özdeğeri vardı
 :::
 
 ::: proof
-0 sayısı ancak ve ancak $A\mathbf{v} = 0\mathbf{v} = \mathbf{0}$ denkleminin $\mathbf{v} \neq \mathbf{0}$ olan bir çözümü varsa bir özdeğerdir. @thm:invertible-elementary uyarınca bu, ancak ve ancak $A$ tersinir değilse olur.
+0 sayısı ancak ve ancak $A\mathbf{v} = 0\mathbf{v} = \mathbf{0}$ denkleminin $\mathbf{v} \neq \mathbf{0}$ olan bir çözümü varsa bir özdeğerdir. @thm:invertible-elementary gereğince bu, ancak ve ancak $A$ tersinir değilse olur.
 :::
 
 Böylece “0, $A$'nın bir özdeğeri değildir” önermesi, $A$'nın tersinir olduğunu söyleyen önermeler listesine katılır.
@@ -85,13 +85,13 @@ Yani $\mathbf{v}$, $A^k$, $A + cI$ ve $A^{-1}$ matrislerinin sırasıyla $\lambd
 ::: proof
 1. $k$ üzerinden tümevarımla. $k = 1$ durumu hipotezdir. $A^k\mathbf{v} = \lambda^k\mathbf{v}$ ise $A^{k+1}\mathbf{v} = A(\lambda^k\mathbf{v}) = \lambda^k A\mathbf{v} = \lambda^{k+1}\mathbf{v}$ olur.
 2. $(A + cI)\mathbf{v} = A\mathbf{v} + c\mathbf{v} = (\lambda + c)\mathbf{v}$.
-3. @prop:eig-zero-singular uyarınca $\lambda \neq 0$ olur. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğini soldan $A^{-1}$ ile çarparsak $\mathbf{v} = \lambda A^{-1}\mathbf{v}$ elde ederiz ve $\lambda$'ya böleriz.
+3. @prop:eig-zero-singular gereğince $\lambda \neq 0$ olur. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğini soldan $A^{-1}$ ile çarparsak $\mathbf{v} = \lambda A^{-1}\mathbf{v}$ elde ederiz ve $\lambda$'ya böleriz.
 :::
 
 ::: lean prop:eig-powers
 :::
 
-1\. kısım, özvektörlerin tek bir adımı yineleyen süreçler için neden önemli olduğunun nedenidir. Bir özvektör üzerinde, $A$'nın yüz adımı $\lambda^{100}$ sayısıyla tek bir çarpmadır.
+1\. madde, özvektörlerin aynı adımı yineleyen süreçler için önemli olmasının nedenidir. Bir özvektör üzerinde, $A$'nın yüz adımı $\lambda^{100}$ sayısıyla tek bir çarpmadır.
 
 ::: remark rem:eig-other-spaces (Doğrusal dönüşümlerin özvektörleri)
 Tanım, herhangi bir vektör uzayının $T \colon V \to V$ doğrusal dönüşümü için de anlamlıdır: $T(\mathbf{v}) = \lambda\mathbf{v}$ eşitliğini sağlayan bir $\mathbf{v} \neq \mathbf{0}$ vektörü, $T$'nin bir özvektörüdür. Türevleri biliyorsanız, $V$'yi $\mathbb{R}$ üzerinde her mertebeden türevi olan fonksiyonların uzayı ve $T(f) = f'$ alın. $f(t) = e^{ct}$ fonksiyonu için $f' = cf$ olur, yani türevin $c$ özdeğerine karşılık gelen bir özvektörüdür. Bölüm 9, diferansiyel denklemlerin çözümlerini bu olgudan kurar.

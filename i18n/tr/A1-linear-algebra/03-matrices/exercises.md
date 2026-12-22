@@ -15,7 +15,7 @@ $A = \begin{bmatrix} 1 & 2 \\ 0 & -1 \end{bmatrix}$, $B = \begin{bmatrix} 3 & 1 
 :::
 
 ::: exercise exr:inverses-small {level=1}
-Her matrisin tersini bulun ya da tersi olmadığını gösterin. Bulduğunuz her ters için bir çarpımla kontrol edin.
+Her matrisin tersini bulun ya da tersi olmadığını gösterin. Bulduğunuz her tersi bir çarpımla kontrol edin.
 
 1. $\begin{bmatrix} 3 & 1 \\ 5 & 2 \end{bmatrix}$
 2. $\begin{bmatrix} 2 & 4 \\ 1 & 2 \end{bmatrix}$
@@ -51,7 +51,7 @@ Düzlemin her dönüşümünün matrisini, $\mathbf{e}_1$ ve $\mathbf{e}_2$ vekt
 2. $45^\circ$ dönme.
 3. Her noktayı doğrunun en yakın noktasına gönderen, $y = x$ doğrusu üzerine izdüşüm.
 4. $y = x$ doğrusuna göre yansıma, ardından $90^\circ$ dönme. Matrisi bir çarpım olarak hesaplayın ve bunun hangi dönüşüm olduğunu söyleyin.
-5. $P$, 3. kısımdaki matris olsun. $P^2 = P$ olduğunu gösterin ve bunu bir resimle açıklayın.
+5. $P$, 3. maddedeki matris olsun. $P^2 = P$ olduğunu gösterin ve bunu bir resimle açıklayın.
 :::
 
 ::: exercise exr:commuting {level=2}
@@ -122,7 +122,7 @@ $K_n$, @sec:lu kısmındaki, köşegeninde 2 ve yanında $-1$ bulunan $n \times 
 1. İki alt üçgen $n \times n$ matrisin çarpımının alt üçgen olduğunu ve iki birim alt üçgen matrisin çarpımının birim alt üçgen olduğunu gösterin.
 2. Birim alt üçgen bir matrisin tersinir olduğunu ve tersinin birim alt üçgen olduğunu gösterin.
 3. Aynı olguları köşegen elemanları sıfırdan farklı üst üçgen matrisler için gösterin.
-4. Hem birim alt üçgen hem üst üçgen olan matrisin $I$ olduğunu gösterin. 1 ile 3 arasındaki kısımlarla birlikte bu, @thm:lu içindeki teklik ispatını tamamlar.
+4. Hem birim alt üçgen hem üst üçgen olan matrisin $I$ olduğunu gösterin. 1 ile 3 arasındaki maddelerle birlikte bu, @thm:lu içindeki teklik ispatını tamamlar.
 :::
 
 ::: exercise exr:trace-ab {level=3}
@@ -141,7 +141,7 @@ olsun.
 1. $AB = \begin{bmatrix} M_1 + M_4 - M_5 + M_7 & M_3 + M_5 \\ M_2 + M_4 & M_1 - M_2 + M_3 + M_6 \end{bmatrix}$ olduğunu gösterin. İspatın hiçbir yerde $xy = yx$ eşitliğini kullanmadığını kontrol edin. Bu yüzden elemanlar aynı boyutta kare bloklar olduğunda da formüller geçerlidir.
 2. $n = 2^k$ için formülleri $n/2$ boyutlu bloklara, sonra her blok çarpımının içinde yeniden uygulayın. O zaman iki $n \times n$ matrisin çarpımının $7^k = n^{\log_2 7}$ sayı çarpması gerektirdiğini gösterin. Burada $\log_2 7 \approx 2.807$'dir.
 3. Her adım ayrıca 18 blok toplaması yapar. Toplam işlem sayısının en çok $n^{\log_2 7}$ ile bir sabitin çarpımı kadar olduğunu gösterin.
-4. Büyük bloklar için formülleri, $s$ boyutunun altında ise @alg:matrix-product algoritmasını kullanan bir program yazın. Bilgisayarınızda en iyi $s$ değerini ve programın @alg:matrix-product algoritmasından daha hızlı olduğu $n$ değerini deneyle bulun. Rastgele elemanlar için sade çarpıma göre en büyük hatayı da ölçün.
+4. Büyük bloklar için formülleri, $s$ boyutunun altında ise @alg:matrix-product algoritmasını kullanan bir program yazın. Bilgisayarınızda en iyi $s$ değerini ve programın @alg:matrix-product algoritmasından daha hızlı olmaya başladığı $n$ değerini deneyle bulun. Rastgele elemanlar için sade çarpıma göre en büyük hatayı da ölçün.
 :::
 
 ::: exercise exr:band-lu-count {level=4 source=golubvanloan2013}

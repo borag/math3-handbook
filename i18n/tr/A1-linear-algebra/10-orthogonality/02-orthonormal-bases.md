@@ -39,7 +39,7 @@ Sıfırdan farklı vektörlerin bir ortogonal kümesi $\mathbf{u}_1, \dots, \mat
 ::: proof
 $c_1\mathbf{u}_1 + \dots + c_k\mathbf{u}_k = \mathbf{0}$ olsun. İki yanın $\mathbf{u}_j$ ile iç çarpımını alın. Doğrusallıktan,
 $$ c_1 \langle \mathbf{u}_1, \mathbf{u}_j \rangle + \dots + c_k \langle \mathbf{u}_k, \mathbf{u}_j \rangle = \langle \mathbf{0}, \mathbf{u}_j \rangle = 0 . $$
-$i \neq j$ olan her terim 0'dır, bu yüzden $c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle = 0$. $\mathbf{u}_j \neq \mathbf{0}$ olduğundan pozitiflik $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$ verir, dolayısıyla $c_j = 0$. Bu her $j$ için geçerlidir. Son kısım @cor:n-vectors-basis sonucundan çıkar: boyutu $n$ olan bir uzayda $n$ bağımsız vektör bir taban oluşturur.
+$i \neq j$ olan her terim 0'dır, bu yüzden $c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle = 0$. $\mathbf{u}_j \neq \mathbf{0}$ olduğundan pozitiflik $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$ verir, dolayısıyla $c_j = 0$. Bu her $j$ için geçerlidir. Son iddia @cor:n-vectors-basis sonucundan çıkar: boyutu $n$ olan bir uzayda $n$ bağımsız vektör bir taban oluşturur.
 :::
 
 Teorem size örneğin $1, \cos x, \sin x, \dots, \cos nx, \sin nx$ fonksiyonlarının bağımsız olduğunu söyler. Bunu grafiklerine bakarak görmek kolay değildir.
@@ -75,7 +75,7 @@ $$ \langle \mathbf{v}, \mathbf{w} \rangle = a_1 b_1 + \dots + a_n b_n \quad\text
 :::
 
 ::: proof
-Her yuvada doğrusallıkla açın: $\langle \mathbf{v}, \mathbf{w} \rangle = \sum_i \sum_j a_i b_j \langle \mathbf{q}_i, \mathbf{q}_j \rangle$. @eq:orth-orthonormal gereği yalnızca $i = j$ olan terimler kalır ve her biri $a_i b_i$ olur. İkinci formül için $\mathbf{w} = \mathbf{v}$ alın.
+Her yuvada doğrusallıkla açın: $\langle \mathbf{v}, \mathbf{w} \rangle = \sum_i \sum_j a_i b_j \langle \mathbf{q}_i, \mathbf{q}_j \rangle$. @eq:orth-orthonormal gereğince yalnızca $i = j$ olan terimler kalır ve her biri $a_i b_i$ olur. İkinci formül için $\mathbf{w} = \mathbf{v}$ alın.
 :::
 
 ::: lean prop:orth-parseval
@@ -92,7 +92,7 @@ Bu, @eq:orth-orthonormal bağıntısının bütün ikililer için aynı anda yaz
 ::: example ex:orth-coordinates-matrix (Tek bir matris çarpımıyla koordinatlar)
 $Q$ matrisinin sütunları $(1, 1, 1)/\sqrt3$, $(1, -1, 0)/\sqrt2$ ve $(1, 1, -2)/\sqrt6$ olsun ve $\mathbf{v} = (1, 2, 3)$ alınsın. O zaman
 $$ Q^{\mathsf T}\mathbf{v} = \left( \frac{6}{\sqrt3}, \frac{-1}{\sqrt2}, \frac{-3}{\sqrt6} \right) = \left( 2\sqrt3, -\frac{\sqrt2}{2}, -\frac{\sqrt6}{2} \right) . $$
-Bunlar ortonormal tabandaki koordinatlardır. Baştaki $2, -\tfrac12, -\tfrac12$ sayılarından $\sqrt3$, $\sqrt2$, $\sqrt6$ çarpanlarıyla ayrılırlar. Bunlar, ölçeklemeden önceki vektörlerin uzunluklarıdır. Karelerinin toplamı $12 + \tfrac12 + \tfrac32 = 14 = \lVert \mathbf{v} \rVert^2$ olur, tıpkı @prop:orth-parseval önermesinin söylediği gibi.
+Bunlar ortonormal tabandaki koordinatlardır. Baştaki $2, -\tfrac12, -\tfrac12$ sayılarından $\sqrt3$, $\sqrt2$, $\sqrt6$ çarpanlarıyla ayrılırlar. Bunlar, ölçeklemeden önceki vektörlerin uzunluklarıdır. Koordinatların karelerinin toplamı $12 + \tfrac12 + \tfrac32 = 14 = \lVert \mathbf{v} \rVert^2$ olur, tıpkı @prop:orth-parseval önermesinin söylediği gibi.
 :::
 
 ::: pitfall pit:orth-formula-needs-orthogonal

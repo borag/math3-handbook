@@ -58,7 +58,7 @@ $\mathbf{p}$, $\mathbf{b}$'nin $C(A)$ üzerindeki ortogonal izdüşümü olsun. 
 :::
 
 ::: proof
-Sütun uzayı $\mathbb{R}^m$'nin sonlu boyutlu bir alt uzayıdır, dolayısıyla @cor:orth-basis-exists gereği bir ortonormal tabanı vardır ve @prop:orth-projection-formula gereği $\mathbf{p}$ izdüşümü vardır. $\mathbf{p}$, $C(A)$ içinde olduğundan $A\hat{\mathbf{x}} = \mathbf{p}$ olan bir $\hat{\mathbf{x}}$ vardır. @thm:best-approximation gereği, $C(A)$ içinde $\mathbf{p}$'den farklı her $\mathbf{w}$ için $\lVert \mathbf{b} - \mathbf{w} \rVert > \lVert \mathbf{b} - \mathbf{p} \rVert$ olur. $\mathbf{w} = A\mathbf{x}$ alınca bu eşitsizlik iki şey söyler. $A\hat{\mathbf{x}} = \mathbf{p}$ ise $\hat{\mathbf{x}}$ bir en küçük kareler çözümüdür. $A\hat{\mathbf{x}} \neq \mathbf{p}$ ise $\hat{\mathbf{x}}$'in artığı, $A\mathbf{x} = \mathbf{p}$ olan bir $\mathbf{x}$ vektörünün artığından uzundur, bu yüzden $\hat{\mathbf{x}}$ bir en küçük kareler çözümü değildir. $\mathbf{b} - \mathbf{p}$ artığı, @def:orthogonal-projection gereği $C(A)^{\perp}$ içindedir.
+Sütun uzayı $\mathbb{R}^m$'nin sonlu boyutlu bir alt uzayıdır, dolayısıyla @cor:orth-basis-exists gereğince bir ortonormal tabanı vardır ve @prop:orth-projection-formula gereğince $\mathbf{p}$ izdüşümü vardır. $\mathbf{p}$, $C(A)$ içinde olduğundan $A\hat{\mathbf{x}} = \mathbf{p}$ olan bir $\hat{\mathbf{x}}$ vardır. @thm:best-approximation gereğince, $C(A)$ içinde $\mathbf{p}$'den farklı her $\mathbf{w}$ için $\lVert \mathbf{b} - \mathbf{w} \rVert > \lVert \mathbf{b} - \mathbf{p} \rVert$ olur. $\mathbf{w} = A\mathbf{x}$ alınca bu eşitsizlik iki şey söyler. $A\hat{\mathbf{x}} = \mathbf{p}$ ise $\hat{\mathbf{x}}$ bir en küçük kareler çözümüdür. $A\hat{\mathbf{x}} \neq \mathbf{p}$ ise $\hat{\mathbf{x}}$'in artığı, $A\mathbf{x} = \mathbf{p}$ olan bir $\mathbf{x}$ vektörünün artığından uzundur, bu yüzden $\hat{\mathbf{x}}$ bir en küçük kareler çözümü değildir. $\mathbf{b} - \mathbf{p}$ artığı, @def:orthogonal-projection gereğince $C(A)^{\perp}$ içindedir.
 :::
 
 ::: lean prop:lsq-projection
@@ -79,7 +79,7 @@ Bir denklemi bir sayıyla çarpmak, çözümü olan bir sistemin çözümlerini 
 :::
 
 ::: pitfall pit:lsq-vertical
-$y = c + dt$ doğrusu için $r_i = y_i - (c + dt_i)$ hataları, noktalardan doğruya olan uzaklıklar değil, noktalarla doğru arasındaki dikey farklardır. $t$'yi $y$'nin fonksiyonu olarak uydurmak yatay farkları kullanır ve bütün noktalar tek bir doğru üzerinde olmadıkça başka bir doğru verir.
+$y = c + dt$ doğrusu için $r_i = y_i - (c + dt_i)$ hataları, noktalardan doğruya olan uzaklıklar değil, noktalarla doğru arasındaki dikey farklardır. $t$'yi $y$'nin fonksiyonu olarak uydurmak yatay farkları kullanır ve bütün noktalar aynı doğru üzerinde olmadıkça başka bir doğru verir.
 :::
 
 ::: check chk:inconsistent-systems

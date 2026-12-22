@@ -126,7 +126,7 @@ Açılım $\lVert \mathbf{r} - A\mathbf{y} \rVert^2 = \lVert \mathbf{r} \rVert^2
 ::: hint exr:lsq-ata-proof
 1. @thm:ata-invertible ispatına bakın: $A^{\mathsf T}A\mathbf{x} = \mathbf{0}$ eşitliği $\lVert A\mathbf{x} \rVert^2 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = 0$ verir.
 2. İki matrisin de $n$ sütunu vardır.
-3. $A^{\mathsf T}A\mathbf{x} = A^{\mathsf T}(A\mathbf{x})$ olduğu için $C(A^{\mathsf T}A) \subseteq C(A^{\mathsf T})$'dır. İkisinin de boyutu, 2. kısım ve $\operatorname{rank} A^{\mathsf T} = \operatorname{rank} A$ gereğince $\operatorname{rank} A$'dır.
+3. $A^{\mathsf T}A\mathbf{x} = A^{\mathsf T}(A\mathbf{x})$ olduğu için $C(A^{\mathsf T}A) \subseteq C(A^{\mathsf T})$'dır. İkisinin de boyutu, 2. madde ve $\operatorname{rank} A^{\mathsf T} = \operatorname{rank} A$ gereğince $\operatorname{rank} A$'dır.
 :::
 
 ::: hint exr:lsq-mean-minimizes

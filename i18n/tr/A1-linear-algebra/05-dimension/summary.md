@@ -14,7 +14,7 @@ reviewed_by: ""
 - $A$ matrisinin pivot sütunları $C(A)$ için bir tabandır ve temel çözümler $N(A)$ için bir tabandır. Yani $\dim C(A) = \operatorname{rank} A$ ve $\dim N(A) = n - \operatorname{rank} A$ olur.
 - Koordinat vektörü $[\mathbf{x}]_{\mathcal{B}}$, $\mathbf{x}$ vektörünün $\mathcal{B}$ tabanındaki ağırlıklarını sıralar. Koordinatlar toplamlara ve katlara uyar, bu yüzden $n$ boyutlu bir uzay $\mathbb{F}^n$ gibi davranır. $\mathbb{R}^n$ içinde $[\mathbf{x}]_{\mathcal{B}} = B^{-1}\mathbf{x}$ olur.
 - Rankı $r$ olan $m \times n$ bir matrisin dört temel alt uzayı vardır. Satır uzayı $C(A^{\mathsf T})$ ve sıfır uzayı $N(A)$, $\mathbb{R}^n$ içinde bulunur ve boyutları $r$ ile $n - r$'dir. Sütun uzayı $C(A)$ ve sol sıfır uzayı $N(A^{\mathsf T})$, $\mathbb{R}^m$ içinde bulunur ve boyutları $r$ ile $m - r$'dir. $[\,A \mid I\,]$ matrisinin tek bir indirgemesi her birinin tabanını verir. Satır rankı sütun rankına eşittir (@thm:row-rank-column-rank).
-- $U$ ve $W$ alt uzayları için $\dim (U + W) + \dim (U \cap W) = \dim U + \dim W$ olur (@thm:dimension-of-sum). Bu yüzden $\mathbb{R}^3$ içinde $\mathbf{0}$ noktasından geçen iki düzlem her zaman en az bir doğru boyunca kesişir.
+- $U$ ve $W$ alt uzayları için $\dim (U + W) + \dim (U \cap W) = \dim U + \dim W$ olur (@thm:dimension-of-sum). Bu yüzden $\mathbb{R}^3$ içinde $\mathbf{0}$ noktasından geçen iki düzlem her zaman en azından bir doğru boyunca kesişir.
 
 ## Semboller
 

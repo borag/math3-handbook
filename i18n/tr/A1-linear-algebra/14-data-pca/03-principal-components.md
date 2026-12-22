@@ -8,14 +8,14 @@ reviewed_by: ""
 
 Bir özellik, $\mathbb{R}^d$ içinde bir doğrultudur, yani birim matrisin bir sütunudur. Her $\mathbf{w}$ birim vektörü, eski özelliklerin bir bileşimi olan yeni bir özellik verir: $i$. örnek $(\mathbf{x}_i - \mathbf{m}) \cdot \mathbf{w}$ sayısını alır. Bu sayı, merkezlenmiş noktanın $\mathbf{w}$ doğrusu üzerindeki izdüşümünün işaretli uzunluğudur. İris verisinde $\mathbf{w} = (0, 0, 1, 1)/\sqrt2$, taç yaprak uzunluğunu ve taç yaprak genişliğini tek bir sayıda, bir tür taç yaprak büyüklüğünde birleştirir.
 
-$N$ yeni sayı, $X_c\mathbf{w}$ vektörünü oluşturur. Elemanlarının toplamı 0'dır, çünkü $\mathbf{1}^{\mathsf T}X_c\mathbf{w} = 0$. Bu yüzden ortalamaları 0'dır ve @eq:pca-variance gereği varyansları şudur:
+$N$ yeni sayı, $X_c\mathbf{w}$ vektörünü oluşturur. Elemanlarının toplamı 0'dır, çünkü $\mathbf{1}^{\mathsf T}X_c\mathbf{w} = 0$. Bu yüzden ortalamaları 0'dır ve @eq:pca-variance gereğince varyansları şudur:
 $$ \frac{\lVert X_c\mathbf{w} \rVert^2}{N - 1} = \mathbf{w}^{\mathsf T}S\mathbf{w} . $$ {#eq:pca-variance-direction}
 Bu, @thm:covariance-psd ispatındaki sayıdır. $S$'nin kuadratik formu, verinin her doğrultu boyunca varyansını verir. Beş nokta için ve $\mathbf{w} = (\cos\theta, \sin\theta)$ alınırsa,
 $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = 5\cos^2\theta + 8\cos\theta\sin\theta + 5\sin^2\theta = 5 + 4\sin 2\theta . $$
 En büyük değeri olan 9'a $\theta = 45°$ iken, en küçük değeri olan 1'e $\theta = 135°$ iken ulaşır. @fig:variance-direction bunu çizer.
 
 ::: figure fig:variance-direction {fig=a1-variance-direction width=0.85}
-(a) Merkezlenmiş beş nokta ve her $\mathbf{w} = (\cos\theta, \sin\theta)$ doğrultusu için, $\pm\mathbf{w}$ yönlerinde orijinden $\mathbf{w}^{\mathsf T}S\mathbf{w}/3$ uzaklıkta bir nokta. Eğri yer fıstığı biçimindedir. En uzağa varyansın 9 olduğu $(1, 1)$ boyunca, en az varyansın 1 olduğu $(-1, 1)$ boyunca uzanır. (b) $5 + 4\sin 2\theta$ varyansı, $\theta$'ya göre, $0°$ ile $180°$ arasında.
+(a) Merkezlenmiş beş nokta ve her $\mathbf{w} = (\cos\theta, \sin\theta)$ doğrultusu için, $\pm\mathbf{w}$ yönlerinde orijinden $\mathbf{w}^{\mathsf T}S\mathbf{w}/3$ uzaklıkta bir nokta. Eğri yer fıstığı biçimindedir. Orijinden en çok $(1, 1)$ doğrultusunda uzaklaşır; orada varyans 9'dur. En az $(-1, 1)$ doğrultusunda uzaklaşır; orada varyans 1'dir. (b) $5 + 4\sin 2\theta$ varyansı, $\theta$'ya göre, $0°$ ile $180°$ arasında.
 :::
 
 En büyük varyanslı doğrultu, noktaların en çok birbirinden ayrıldığı doğrultudur. Onu bulmak için birim vektörler üzerinde $\mathbf{w}^{\mathsf T}S\mathbf{w}$ ifadesini maksimize edin. Bu, Bölüm 12'deki Rayleigh problemidir ve @thm:rayleigh onu çözer: maksimum, $S$'nin en büyük özdeğeridir ve bir özvektörde elde edilir. Diğer özvektörler aynı problemi yan koşullarla çözer.
@@ -28,11 +28,11 @@ $S$, bir veri matrisinin kovaryans matrisi olsun; özdeğerleri $\lambda_1 \ge \
 :::
 
 ::: proof
-İlk cümle @eq:pca-variance-direction ile aynıdır. @thm:covariance-psd ve spektral teorem gereği özdeğerler gerçektir ve en az 0'dır; ayrıca $W = [\mathbf{w}_1 \cdots \mathbf{w}_d]$ ortogonal matrisi ile $S = W\Lambda W^{\mathsf T}$ olur. $\mathbf{y} = W^{\mathsf T}\mathbf{w}$ alalım; yani $y_j = \mathbf{w}_j \cdot \mathbf{w}$. @cor:principal-axes gereği,
+İlk cümle @eq:pca-variance-direction ile aynıdır. @thm:covariance-psd ve spektral teorem gereğince özdeğerler gerçektir ve en az 0'dır; ayrıca $W = [\mathbf{w}_1 \cdots \mathbf{w}_d]$ ortogonal matrisi ile $S = W\Lambda W^{\mathsf T}$ olur. $\mathbf{y} = W^{\mathsf T}\mathbf{w}$ alalım; yani $y_j = \mathbf{w}_j \cdot \mathbf{w}$. @cor:principal-axes gereğince,
 $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \lambda_1y_1^2 + \dots + \lambda_dy_d^2 , $$
 ve $W^{\mathsf T}$ uzunlukları koruduğu için $y_1^2 + \dots + y_d^2 = \lVert \mathbf{w} \rVert^2 = 1$ olur. $\mathbf{w}$, $\mathbf{w}_1, \dots, \mathbf{w}_{k-1}$ vektörlerine dik ise $y_1 = \dots = y_{k-1} = 0$ olur ve
 $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \lambda_ky_k^2 + \dots + \lambda_dy_d^2 \le \lambda_k(y_k^2 + \dots + y_d^2) = \lambda_k . $$
-$\mathbf{w} = \mathbf{w}_k$ iken $\mathbf{y}$ vektörü $\mathbf{e}_k$'dir ve değer $\lambda_k$'dir. $k = 1$ için yan koşul yoktur ve bu, 1. kısımdır.
+$\mathbf{w} = \mathbf{w}_k$ iken $\mathbf{y}$ vektörü $\mathbf{e}_k$'dir ve değer $\lambda_k$'dir. $k = 1$ için yan koşul yoktur ve bu, 1. maddedir.
 :::
 
 ::: lean thm:pca-variance
@@ -42,7 +42,7 @@ $\mathbf{w} = \mathbf{w}_k$ iken $\mathbf{y}$ vektörü $\mathbf{e}_k$'dir ve de
 $S$, bir veri matrisinin kovaryans matrisi olsun; özdeğerleri $\lambda_1 \ge \dots \ge \lambda_d$ ve ortonormal özvektörleri $\mathbf{w}_1, \dots, \mathbf{w}_d$ olsun. $\mathbf{w}_k$ vektörü verinin $k$. **temel doğrultu**sudur (principal direction) ve $\lambda_k$ bu doğrultu boyunca varyanstır.
 :::
 
-Birçok kitap $\mathbf{w}_k$ vektörüne $k$. temel bileşen der. Bazıları bu adı bir sonraki tanımdaki yeni özniteliğe verir; bu nedenle biz bu addan kaçınırız. Özdeğerler farklı olduğunda her $\mathbf{w}_k$, işareti farkıyla tektir. İki özdeğer eşit olduğunda, özuzaylarının herhangi bir ortonormal tabanı işe yarar ve doğrultular tek değildir.
+Birçok kitap $\mathbf{w}_k$ vektörüne $k$. temel bileşen der. Bazıları bu adı bir sonraki tanımdaki yeni özelliğe verir; bu nedenle biz bu addan kaçınırız. Özdeğerler farklı olduğunda her $\mathbf{w}_k$, işareti farkıyla tektir. İki özdeğer eşit olduğunda, özuzaylarının herhangi bir ortonormal tabanı işe yarar ve doğrultular tek değildir.
 
 ::: definition def:principal-score (Skorlar)
 $\mathbf{w}_1, \dots, \mathbf{w}_d$, ortalaması $\mathbf{m}$ olan bir $X$ veri matrisinin temel doğrultuları olsun. $i$. örneğin $k$. doğrultudaki **skor**u (score) $z_{ik} = (\mathbf{x}_i - \mathbf{m}) \cdot \mathbf{w}_k$ sayısıdır. $k$. doğrultudaki skorların vektörü $\mathbf{z}_k = X_c\mathbf{w}_k$, bütün skorların matrisi ise $Z = X_cW$ olur.

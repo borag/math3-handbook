@@ -1,0 +1,27 @@
+---
+title: Testin cevapları
+source: content/A1-linear-algebra/99-back/01-a1-answers.md
+source_hash: "c1544e2c"
+translator: agent:tr-claude-opus-5-6-2026-12
+reviewed_by: ""
+---
+
+## Hazır mısınız?
+
+Bunlar, kitabın başındaki @sec:a1-are-you-ready kısmının cevaplarıdır. Her cevabın ardından parantez içinde, o beceriyi öğreten kısım belirtilir. Bir soruyu yanlış yaptıysanız o kısmı okuyun, sonra soruyu yeniden çözün.
+
+1. İkinci denklem $x = 1 + y$ verir. Bunu birincide yerine koyun: $2 + 2y + 3y = 7$, dolayısıyla $y = 1$ ve $x = 2$. İkinci sistemde birinci denklemin iki katı $2x + 4y = 6$ olur ve bu $5$'e eşit olamaz, dolayısıyla çözüm yoktur. İki doğru paraleldir. $5$ yerine $6$ yazıldığında ikinci denklem birincinin iki katıdır, bu yüzden iki denklem aynı doğruyu anlatır ve bu doğru üzerindeki her $(3 - 2t, t)$ noktası bir çözümdür. Bölüm 2, herhangi büyüklükte bir sistem için yalnızca bu üç durumun olduğunu gösterir. (S14, Kısım 6.3, 8.1 ve 8.3.)
+2. $3\mathbf{u} - 2\mathbf{v} = (6, 3) - (2, 6) = (4, -3)$ ve uzunluğu $\sqrt{16 + 9} = 5$'tir. $a(2, 1) + b(1, 3) = (8, 9)$ denklemi, $2a + b = 8$, $a + 3b = 9$ sistemidir ve çözümü $a = 3$, $b = 2$'dir. Kısım 1.3 bu sorudan başlar. (S23, Kısım 1.4, 2.1 ve 2.3.)
+3. Standart iç çarpım $1 \cdot 3 + 2 \cdot 1 = 5$, uzunluklar $\sqrt5$ ve $\sqrt{10}$'dur. Demek ki $\cos\theta = 5/\sqrt{50} = 1/\sqrt2$ ve açı $45°$'dir. (S23, Kısım 3.3.)
+4. İzdüşüm $\dfrac{(4, 2) \cdot (1, 1)}{(1, 1) \cdot (1, 1)}\,(1, 1) = \tfrac62 (1, 1) = (3, 3)$ olur. $(4, 2) - (3, 3) = (1, -1)$ farkı $(1, 1)$'e diktir ve uzaklık bu farkın uzunluğu olan $\sqrt2$'dir. Bölüm 10 ve 11, düzlemlere ve herhangi boyuttaki alt uzaylara aynı yolla izdüşüm alır. (S23, Kısım 3.4 ve 4.4.)
+5. Doğrunun bir yönü $(4, 1) - (1, 2) = (3, -1)$'dir, dolayısıyla bir vektör denklemi $(x, y) = (1, 2) + t(3, -1)$ olur. $(1, 3)$ vektörü $(3, -1)$'e diktir, dolayısıyla bir normal vektördür. Doğru $x + 3y = c$'dir ve $(1, 2)$ noktası $c = 7$ verir. $(4, 1)$ noktası da bunu doğrular: $4 + 3 = 7$. (S23, Kısım 4.1 ve 4.2.)
+6. $\frac{x}{2} + \frac{y}{3} + \frac{z}{6} = 1$ düzlemi üç noktadan geçer. $6$ ile çarpın: $3x + 2y + z = 6$. Bir normal vektör $(3, 2, 1)$'dir. $(1, 1, 1)$ noktası $3 + 2 + 1 = 6$ verir, dolayısıyla düzlemin üzerindedir. (S23, Kısım 5.4.)
+7. Kosinüs teoremi gereğince $c^2 = 3^2 + 5^2 - 2 \cdot 3 \cdot 5 \cos 60° = 34 - 15 = 19$, dolayısıyla $c = \sqrt{19} \approx 4.36$. Kısım 1.4, iki vektör arasındaki açıyı bulmak için bu teoremi kullanır. (S19, Kısım 2.1 ve 4.3.)
+8. $\theta$ açısı kadar bir dönme $(x, y)$ noktasını $(x\cos\theta - y\sin\theta,\ x\sin\theta + y\cos\theta)$ noktasına gönderir. $\cos 60° = \tfrac12$ ve $\sin 60° = \tfrac{\sqrt3}{2}$ olduğundan $(2, 0)$ noktası $(1, \sqrt3)$ noktasına, $(0, 2)$ noktası da $(-\sqrt3, 1)$ noktasına gider. Bölüm 3 bu dönmeyi bir matris olarak yazar. (S23, Kısım 8.4; S19, Kısım 2.2 ve 5.2.)
+9. $36$'ya bölün: $\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1$. Yarı eksenlerin uzunlukları $x$ ekseni boyunca $3$, $y$ ekseni boyunca $2$'dir ve elips eksenleri $(\pm 3, 0)$ ve $(0, \pm 2)$ noktalarında keser. Bölüm 12, $5x^2 + 4xy + 2y^2 = 6$ gibi eğik bir elipsin eksenlerini bulur; Bölüm 13 ise bir matrisin birim çemberden yaptığı elipsten başlar. (S24, Kısım 4.2.)
+10. $\lambda^2 - 7\lambda + 10 = (\lambda - 2)(\lambda - 5)$, dolayısıyla kökler $2$ ve $5$, toplamları $7$, çarpımları $10$'dur. İkinci denklem için kök formülü $\lambda = \dfrac{2 \pm \sqrt{4 - 20}}{2} = 1 \pm 2i$ verir; toplamları $2$, çarpımları $1 + 4 = 5$'tir. Birinci denklem, Bölüm 8'in başındaki matrisin karakteristik denklemidir ve kökleri o matrisin özdeğerleridir. (S15, Kısım 8.1 ve 8.2; S23, Kısım 6.5 ve 11.4.)
+11. $(2 + i)(3 - i) = 6 - 2i + 3i - i^2 = 7 + i$. $\lvert 3 + 4i \rvert = \sqrt{9 + 16} = 5$. $(1 + i)^2 = 2i$, dolayısıyla $(1 + i)^8 = (2i)^4 = 16$. Kutupsal biçimde $1 + i$'nin modülü $\sqrt2$, açısı $45°$'dir, dolayısıyla $(1 + i)^8$'in modülü $16$, açısı $360°$'dir. (S23, Kısım 6.3, 7.2 ve 9.1.)
+12. $1 - 6 + 11 - 6 = 0$, dolayısıyla $\lambda = 1$ bir köktür ve çarpan teoremi gereğince $\lambda - 1$ bir çarpandır. Bölme $\lambda^3 - 6\lambda^2 + 11\lambda - 6 = (\lambda - 1)(\lambda^2 - 5\lambda + 6) = (\lambda - 1)(\lambda - 2)(\lambda - 3)$ verir. Öteki kökler $2$ ve $3$'tür. (S17, Kısım 8.2 ve 9.1.)
+13. $f(g(x)) = 2x^2 + 1$ ve $g(f(x)) = (2x + 1)^2 = 4x^2 + 4x + 1$, dolayısıyla sıra önemlidir. $f$'nin tersini bulmak için $y = 2x + 1$ denklemini $x$ için çözün: $f^{-1}(y) = (y - 1)/2$. $g$ fonksiyonu birebir değildir, çünkü $g(-1) = g(1) = 1$'dir; bu yüzden hiçbir fonksiyon onu geri alamaz. Bölüm 3 matrisler için aynı olgularla karşılaşır: $AB$ çarpımı “önce $B$, sonra $A$” demektir ve sıraya bağlıdır. (S17, Kısım 5.1, 5.2, 6.1 ve 6.2.)
+14. Toplam $40$'tır, dolayısıyla ortalama $\bar{x} = 40/8 = 5$'tir. Ortalamadan sapmalar $-3, -1, -1, -1, 0, 0, 2, 4$'tür ve karelerinin toplamı $32$'dir. Varyans $32/8 = 4$, standart sapma $2$'dir. Ortalama $\bar{x} = \frac1n \sum_{i=1}^{n} x_i$ olarak yazılır. Örneklem standart sapması $\sqrt{32/7} \approx 2.14$'tür. Bölüm 14 de aynı şekilde $N - 1$'e böler. (S22, Kısım 3.2 ve 3.5; S20, Kısım 6.1.)
+15. $n = 1$ için iki taraf da $1$'dir. Formülün bir $n \ge 1$ için doğru olduğunu varsayın. O zaman $1 + 3 + \dots + (2n - 1) + (2n + 1) = n^2 + 2n + 1 = (n + 1)^2$ olur ve bu, $n + 1$ için formüldür. Tümevarımla formül her $n \ge 1$ için doğrudur. (S20, Kısım 8.2 ve 8.3.)

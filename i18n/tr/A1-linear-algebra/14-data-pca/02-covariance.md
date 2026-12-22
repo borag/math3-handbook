@@ -8,7 +8,7 @@ reviewed_by: ""
 
 @eq:pca-variance ile verilen varyans tek bir özelliği anlatır. İki özellik birlikte de değişebilir: iris verisinde, @fig:pca-opening içinde görüldüğü gibi, uzun taç yaprağı olan bir çiçeğin çanak yaprağı da uzun olma eğilimindedir. $j$ ve $k$ özelliklerinin [kovaryans]{.idx}ı bunu ölçer. Kovaryans şudur:
 $$ s_{jk} = \frac{1}{N - 1}\sum_{i=1}^{N} (x_{ij} - m_j)(x_{ik} - m_k) , $$ {#eq:pca-covariance-entry}
-yani $X_c$'nin $j$. ve $k$. sütunlarının iç çarpımı bölü $N - 1$. Toplamdaki bir terim, örnek iki ortalamaya göre de aynı tarafta yer aldığında pozitif, zıt taraflarında yer aldığında negatiftir. Bu yüzden iki özellik birlikte büyük olma eğiliminde olduğunda $s_{jk} > 0$, biri büyükken öbürü küçük olma eğiliminde olduğunda $s_{jk} < 0$ olur. $j = k$ için kovaryans, $s_j^2$ varyansıdır.
+yani $X_c$'nin $j$. ve $k$. sütunlarının iç çarpımı bölü $N - 1$. Toplamdaki bir terim, örnek iki ortalamaya göre de aynı tarafta yer aldığında pozitif, zıt taraflarda yer aldığında negatiftir. Bu yüzden iki özellik birlikte büyük olma eğiliminde olduğunda $s_{jk} > 0$, biri büyükken öbürü küçük olma eğiliminde olduğunda $s_{jk} < 0$ olur. $j = k$ için kovaryans, $s_j^2$ varyansıdır.
 
 $X_c$ matrisinin sütunlarının bütün iç çarpımları, tek bir matris çarpımının, yani $X_c^{\mathsf T}X_c$ çarpımının elemanlarıdır.
 
@@ -66,7 +66,7 @@ $N \times d$ boyutlu bir veri matrisinin örneklem kovaryans matrisi $S$ simetri
 ::: proof
 $\mathbb{R}^d$ içindeki her $\mathbf{w}$ için
 $$ \mathbf{w}^{\mathsf T}S\mathbf{w} = \frac{1}{N - 1}(X_c\mathbf{w})^{\mathsf T}(X_c\mathbf{w}) = \frac{\lVert X_c\mathbf{w} \rVert^2}{N - 1} \ge 0 . $$
-Demek ki $S$ pozitif yarı tanımlıdır. Bu değer ancak ve ancak $X_c\mathbf{w} = \mathbf{0}$ olduğunda 0'dır. Bu yüzden bütün $\mathbf{w} \ne \mathbf{0}$ için $\mathbf{w}^{\mathsf T}S\mathbf{w} > 0$ olur ancak ve ancak $X_c$'nin sıfır uzayı $\{\mathbf{0}\}$ ise, yani ancak ve ancak $X_c$'nin sütunları bağımsız ise. Sütunlar, $\mathbb{R}^N$'de toplamı 0 olan vektörlerin alt uzayında yer alır ve bu alt uzayın boyutu $N - 1$'dir. Bu yüzden $d$ bağımsız sütun için $d \le N - 1$ gerekir.
+Demek ki $S$ pozitif yarı tanımlıdır. Bu değer ancak ve ancak $X_c\mathbf{w} = \mathbf{0}$ olduğunda 0'dır. Bu yüzden ancak ve ancak $X_c$'nin sıfır uzayı $\{\mathbf{0}\}$ ise, yani ancak ve ancak $X_c$'nin sütunları bağımsız ise bütün $\mathbf{w} \ne \mathbf{0}$ için $\mathbf{w}^{\mathsf T}S\mathbf{w} > 0$ olur. Sütunlar, $\mathbb{R}^N$'de toplamı 0 olan vektörlerin alt uzayında yer alır ve bu alt uzayın boyutu $N - 1$'dir. Bu yüzden $d$ bağımsız sütun için $d \le N - 1$ gerekir.
 :::
 
 ::: lean thm:covariance-psd
@@ -85,7 +85,7 @@ $$ \operatorname{tr} S = s_1^2 + \dots + s_d^2 = \frac{1}{N - 1}\sum_{i,j} (x_{i
 Bu, noktaların ortalamaya uzaklıklarının karelerinin ortalamasıdır; yalnızca $N$ yerine $N - 1$ kullanılır. Beş nokta için $\operatorname{tr} S = 10$, iris verisi için $\operatorname{tr} S = 4.573$ olur.
 
 ::: pitfall pit:pca-n-or-n-minus-one
-Programlar çarpan konusunda aynı fikirde değildir. `numpy.cov` fonksiyonu varsayılan olarak $N - 1$'e böler, ama `numpy.var` $N$'ye böler ve makine öğrenmesi üzerine birçok kitap kovaryans matrisi için $N$ kullanır. PCA'nın doğrultuları değişmez. Varyanslar $N/(N - 1)$ çarpanı kadar değişir ve bu küçük $N$ için önemlidir. İki programdan gelen sayıları karşılaştırmadan önce çarpanı kontrol edin.
+Programlar çarpan konusunda aynı fikirde değildir. `numpy.cov` fonksiyonu varsayılan olarak $N - 1$'e böler, ama `numpy.var` $N$'ye böler ve makine öğrenmesi üzerine birçok kitap kovaryans matrisi için $N$ kullanır. PCA'nın doğrultuları değişmez. Varyanslar $N/(N - 1)$ çarpanıyla değişir ve bu küçük $N$ için önemlidir. İki programdan gelen sayıları karşılaştırmadan önce çarpanı kontrol edin.
 :::
 
 ::: check chk:pca-covariance
