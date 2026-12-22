@@ -1,7 +1,7 @@
 ---
 title: Sürekli bağımlılık
 source: content/N4-ordinary-differential-equations/04-dependence/02-dep-continuous.md
-source_hash: "5aefd911"
+source_hash: "cab49140"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ N3, bir başlangıç değer probleminin çözümünün, başlangıç değeri ve 
 
 ## İki denklem ve iki başlangıç
 
-$U \subseteq \mathbb{R} \times \mathbb{R}^n$ açık olsun ve $\mathbf{f}$ ile $\mathbf{g}$, $U$ üzerinde sürekli olsun. $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ denkleminin bir çözümünü $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$ denkleminin bir çözümüyle karşılaştırırız. İkinci denklem, birincideki bir hatanın modelidir: üç basamağa kadar bilinen bir doğa sabiti ya da modelin dışarıda bıraktığı bir terim. Bir sayısal yöntem de biraz farklı bir denklemi çözer, @sec:dep-one-step bunu gösterir.
+$U \subseteq \mathbb{R} \times \mathbb{R}^n$ açık olsun ve $\mathbf{f}$ ile $\mathbf{g}$, $U$ üzerinde sürekli olsun. $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ denkleminin bir çözümünü $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$ denkleminin bir çözümüyle karşılaştırırız. İkinci denklem, birincideki bir hatanın modelidir. Örneğin bir sayısal yöntem biraz farklı bir denklemi çözer, @sec:dep-one-step bunu gösterir.
 
 ::: theorem thm:dep-continuous (Verilere sürekli bağımlılık)
 $J$, $t_0 \in J$ olan bir aralık olsun ve $\mathbf{x}, \mathbf{y} \colon J \to \mathbb{R}^n$ fonksiyonları $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ ve $\mathbf{y}' = \mathbf{g}(t, \mathbf{y})$ denklemlerini çözsün. $D \subseteq U$, $\mathbf{x}$ ve $\mathbf{y}$'nin grafiklerini içersin ve $L > 0$ ile $\varepsilon \ge 0$ sayıları bütün $(t, \mathbf{u}), (t, \mathbf{v}) \in D$ için şu eşitsizlikleri sağlasın:
@@ -36,7 +36,7 @@ $t < t_0$ için zamanı ters çevirin. $\tilde{\mathbf{x}}(s) = \mathbf{x}(-s)$ 
 $$ \lVert \mathbf{x}(t) - \mathbf{y}(t) \rVert \le \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert \, e^{L|t - t_0|} . $$ {#eq:dep-two-starts}
 $\mathbf{x}(t_0) = \mathbf{y}(t_0)$ olduğunda yalnızca ikinci terim kalır: alandaki $\varepsilon$ hatası, çözümde en çok $\varepsilon (e^{L|t - t_0|} - 1)/L$ hata verir. Küçük $L|t - t_0|$ için bu yaklaşık $\varepsilon |t - t_0|$ olur, yani sabit bir kaymanın hatasıdır. N3'teki sınır $\big( \lVert \mathbf{x}(t_0) - \mathbf{y}(t_0) \rVert + \varepsilon (t - t_0) \big) e^{L(t - t_0)}$ idi. $e^{Lx} - 1 = \int_0^x L e^{Ls} \, ds \le L x e^{Lx}$ olduğundan @eq:dep-continuous sınırı hiçbir zaman daha büyük değildir.
 
-$L$ sabitinin yalnızca iki çözümün içinde dolaştığı $D$ kümesi üzerinde geçerli olması yeter ve $D$'nin dışbükey olması gerekmez. Daha küçük bir küme daha küçük bir $L$ ve daha iyi bir sınır verir. Ama teorem iki çözümün grafiklerini önceden ister ve çoğu zaman yalnızca birini biliriz. Sonraki başlıktaki lemma bu boşluğu kapatır.
+$L$ sabitinin yalnızca iki çözümün içinde dolaştığı $D$ kümesi üzerinde geçerli olması yeter ve $D$'nin dışbükey olması gerekmez. Ama teorem iki çözümün grafiklerini önceden ister ve çoğu zaman yalnızca birini biliriz. Sonraki başlıktaki lemma bu boşluğu kapatır.
 
 @fig:dep-tube içindeki resim, teoremin $y' = \sin y + \cos t$ denklemi için $L = 1$ ile nasıl işlediğini gösterir. Beş çözüm uzunluğu $0.2$ olan bir aralıkta başlar ve @eq:dep-two-starts onları ortadaki çözümün çevresinde, genişliği $0.2 e^t$ gibi büyüyen bir tüpte tutar. Gerçek yayılma önce biraz büyür, sonra küçülür. Sınır yalnızca en büyük hızla büyümeye izin verir.
 
@@ -88,7 +88,7 @@ Süreklilik zamanın her kompakt aralığında geçerlidir ama sabitler aralığ
 
 ## Parametreler
 
-Pek çok denklem yalnızca kabaca bilinen sayılar içerir: bir büyüme hızı, bir kütle, bir sürtünme katsayısı. $P \subseteq \mathbb{R}^m$ açık olsun ve şu sistemi ele alalım:
+$P \subseteq \mathbb{R}^m$ açık olsun ve şu sistemi ele alalım:
 $$ \mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \boldsymbol{\mu}) , \qquad \mathbf{x}(t_0) = \boldsymbol{\xi} , $$ {#eq:dep-parameter-system}
 Burada $\mathbf{f}$, açık bir $V \subseteq \mathbb{R} \times \mathbb{R}^n \times P$ kümesi üzerinde süreklidir ve $(\mathbf{x}, \boldsymbol{\mu})$'ye göre yerel Lipschitz'tir. $\mathbf{x}(t; \boldsymbol{\xi}, \boldsymbol{\mu})$ maksimal çözüm olsun. Hüner, parametreyi değişmeyen bir ek bilinmeyen saymaktır.
 
@@ -102,7 +102,7 @@ $$ \mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \mathbf{m}) , \qquad \mathbf{m}' = \m
 Bu sistemin sağ tarafı süreklidir ve $(\mathbf{x}, \mathbf{m})$'ye göre yerel Lipschitz'tir. $(\boldsymbol{\eta}, \boldsymbol{\nu})$ başlangıç değerli çözümü $(\mathbf{x}(t; \boldsymbol{\eta}, \boldsymbol{\nu}), \boldsymbol{\nu})$'dir, çünkü $\mathbf{m}$, $\boldsymbol{\nu}$'ye eşit kalır. $\mathbb{R}^{n + m}$ üzerinde $\lVert \mathbf{x} \rVert + \lVert \mathbf{m} \rVert$ normunu kullanın ve @lem:dep-near lemmasını bu sisteme uygulayın. Lemma, $[t_0, t_1]$ üzerinde varlığı ve $\lVert \mathbf{x}(t; \boldsymbol{\eta}, \boldsymbol{\nu}) - \mathbf{x}(t; \boldsymbol{\xi}, \boldsymbol{\mu}) \rVert \le \big( \lVert \boldsymbol{\eta} - \boldsymbol{\xi} \rVert + \lVert \boldsymbol{\nu} - \boldsymbol{\mu} \rVert \big) e^{L(t_1 - t_0)}$ sınırını verir.
 :::
 
-Aynı hüner zamanı sağ taraftan kaldırır. $(\tau, \mathbf{x})$ bilinmeyeni için $\tau' = 1$, $\mathbf{x}' = \mathbf{f}(\tau, \mathbf{x})$ otonom sisteminin $(t_0, \boldsymbol{\xi})$ başlangıcı için çözümü $(t_0 + t, \mathbf{x}(t_0 + t))$ olur. Bu sistemin akışı bütün başlangıç zamanları için çözümleri bir arada içerir. Bu sistemin akışının sürekli olması için alanın $(\tau, \mathbf{x})$'e göre yerel Lipschitz olması gerekir, bu da $\mathbf{f}$, $C^1$ sınıfından olduğunda sağlanır. O zaman @prop:dep-flow-continuous, çözümün $(t, t_0, \boldsymbol{\xi})$'ye birlikte sürekli bağlı olduğunu söyler. Hünerin bedeli bir boyut fazladır, kazancı ise otonom sistemler hakkındaki her teoremin bütün sistemlere uygulanmasıdır.
+Aynı hüner zamanı sağ taraftan kaldırır. $(\tau, \mathbf{x})$ bilinmeyeni için $\tau' = 1$, $\mathbf{x}' = \mathbf{f}(\tau, \mathbf{x})$ otonom sisteminin $(t_0, \boldsymbol{\xi})$ başlangıcı için çözümü $(t_0 + t, \mathbf{x}(t_0 + t))$ olur. Bu sistemin akışı bütün başlangıç zamanları için çözümleri bir arada içerir. Bu sistemin akışının sürekli olması için alanın $(\tau, \mathbf{x})$'e göre yerel Lipschitz olması gerekir, bu da $\mathbf{f}$, $C^1$ sınıfından olduğunda sağlanır. O zaman @prop:dep-flow-continuous, çözümün $(t, t_0, \boldsymbol{\xi})$'ye birlikte sürekli bağlı olduğunu söyler.
 
 ::: example ex:dep-parameter-growth (Bir büyüme hızı)
 $x' = \mu x$, $x(0) = \xi$ için çözüm $x(t; \xi, \mu) = \xi e^{\mu t}$'dir. Önermenin dediği gibi $(t, \xi, \mu)$ değişkenlerine göre süreklidir. $\xi = 1$ iken $\mu = 1$ değerindeki $0.01$'lik bir hata, $x(t)$'yi yaklaşık $0.01\, t e^t$ kadar değiştirir: $t = 1$'de yaklaşık $0.03$, $t = 5$'te yaklaşık $7.4$ kadar. Uzun bir aralıkta bir parametredeki küçük hata çözümde büyük hata verir ve $e^t$'nin önündeki $t$ çarpanı, @sec:dep-differentiable kısmındaki seküler terimlerin ilk işaretidir.

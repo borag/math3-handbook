@@ -1,7 +1,7 @@
 ---
 title: Pozitiflik ve maksimum ilkesi
 source: content/N4-ordinary-differential-equations/07-boundary-value/04-bvp-maximum.md
-source_hash: "8c489975"
+source_hash: "619c5ef9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ w'' + p w' = (y'' + p y') + \varepsilon (z'' + p z') > 0 , $$
 Öte yandan orada $w'' + p w' = w''(t_1) \le 0$'dır. Bu çelişki, her $d$ için $y(d) = M$ olduğunu gösterir.
 :::
 
-Bu teoreme **güçlü maksimum ilkesi** (strong maximum principle) denir. Bir küçüklük koşulu gerektirmez: $p$ herhangi bir sürekli fonksiyon olabilir. Teorem $-y$'ye uygulanırsa, $y'' + p y' \le 0$ eşitsizliğini sağlayan bir çözümün, sabit değilse, iç minimumu olmadığını söyler. Bir $q y$ terimi, $q \le 0$ olmak koşuluyla eklenebilir. $q \le 0$ için $y'' + p y' + q y \ge 0$ olsun ve $y$ bir iç noktada pozitif bir en büyük değer alsın. Bu noktanın çevresinde $y > 0$ olan aralıkta $y'' + p y' \ge -q y \ge 0$ olur. Teorem $y$'yi orada, sonra da bütün $[a, b]$ üzerinde sabit yapar. $q > 0$ için önerme bozulur: $y = \sin t$, $[0, \pi]$ üzerinde $y'' + y = 0$ denklemini çözer ve maksimumu olan $1$'i $\frac{\pi}{2}$'de alır (@exr:bvp-maximum-q).
+Bu teoreme **güçlü maksimum ilkesi** (strong maximum principle) denir. Teorem $-y$'ye uygulanırsa, $y'' + p y' \le 0$ eşitsizliğini sağlayan bir çözümün, sabit değilse, iç minimumu olmadığını söyler. Teorem, $q > 0$ olan bir $q y$ terimi eklenince geçerli kalmaz: $y = \sin t$, $[0, \pi]$ üzerinde $y'' + y = 0$ denklemini çözer ve maksimumu olan $1$'i $\frac{\pi}{2}$'de alır (@exr:bvp-maximum-q).
 
 ## Green fonksiyonunun işareti
 
@@ -48,7 +48,7 @@ Madde 1 için $e = v - w$ olsun. O zaman $-e'' + q e \le 0$ olur ve $a$ ile $b$ 
 $y$ homojen problemi çözüyorsa, Madde 1, $(v, w) = (y, 0)$ ve $(v, w) = (0, y)$ için $y = 0$ verir. Bu yüzden @thm:bvp-alternative tek bir çözüm verir ve @thm:bvp-green Green fonksiyonunu verir. $g \ge 0$ ise Madde 1, $(v, w) = (0, y)$ için $y \ge 0$ verir; bu Madde 3'tür. Karenin bir noktasında $G(t_0, s_0) < 0$ olduğunu varsayın. O zaman süreklilikten, $s_0$ çevresindeki bir $J$ aralığında $s$ için $G(t_0, s) < 0$ olur. $g \ge 0$, $J$ içindeki daha küçük bir aralıkta pozitif ve $J$ dışında $0$ olan sürekli bir fonksiyon olsun. O zaman $y(t_0) = \int_J G(t_0, s) g(s) \, ds < 0$ olur ve bu Madde 3 ile çelişir. Demek ki $G \ge 0$'dır.
 :::
 
-$-v'' + q v \le g$ olan ve iki uçta $v \le 0$ olan bir $v$ fonksiyonu alt çözümdür. $-w'' + q w \ge g$ olan ve uçlarda $w \ge 0$ olan bir $w$ fonksiyonu üst çözümdür. Önermenin 1. maddesi, $y$ çözümü için $v \le y \le w$ verir. Hiçbir şey çözmeden $y$ için sınırlar elde edilir.
+$-v'' + q v \le g$ olan ve iki uçta $v \le 0$ olan bir $v$ fonksiyonu alt çözümdür. $-w'' + q w \ge g$ olan ve uçlarda $w \ge 0$ olan bir $w$ fonksiyonu üst çözümdür. Önermenin 1. maddesi, $y$ çözümü için $v \le y \le w$ verir.
 
 ::: example ex:bvp-sub-super (Çubuk için sınırlar)
 $[0, 1]$ üzerinde $u(0) = u(1) = 0$ olan $-u'' = 1$ için $v = 0.09 \sin \pi t$ fonksiyonunda $-v'' = 0.09 \pi^2 \sin \pi t \le 0.89 < 1$ olur ve uçlarda $v = 0$'dır. Yani $v$ bir alt çözümdür. $w = 0.6 \big( t (1 - t) + 0.1 \big)$ fonksiyonunda $-w'' = 1.2 \ge 1$ olur ve uçlarda $w = 0.06 \ge 0$'dır. Yani $w$ bir üst çözümdür. Dolayısıyla şu eşitsizlik geçerlidir:

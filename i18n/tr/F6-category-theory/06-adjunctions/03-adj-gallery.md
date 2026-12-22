@@ -1,7 +1,7 @@
 ---
 title: Eşleniklik galerisi
 source: content/F6-category-theory/06-adjunctions/03-adj-gallery.md
-source_hash: "2ec5845a"
+source_hash: "4f6cede3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ $\mathsf{Set}$'te iki değişkenli bir fonksiyon, değerleri fonksiyon olan tek 
 $Z$ noktasındaki kobirim, $1_{Z^Y}$'nin devriği olan $\mathrm{ev} \colon Z^Y \times Y \to Z$, $(g, y) \mapsto g(y)$ değerlendirme fonksiyonudur. $X$ noktasındaki birim $X \to (X \times Y)^Y$, $x \mapsto (y \mapsto (x, y))$ fonksiyonudur. @eq:adj-transpose gereğince her $f \colon X \times Y \to Z$ fonksiyonu $\mathrm{ev} \circ (\hat f \times 1_Y)$ biçimindedir; @fig:adj-exponential içindeki resim bunu üç küçük küme için gösterir. Önerme, sonlu kümeler için $|Z|^{|X| |Y|} = (|Z|^{|Y|})^{|X|}$ sayımını verir.
 
 ::: figure fig:adj-exponential {fig=f6-adj-exponential width=0.85}
-Sonlu kümeler üzerinde bir $X \times Y \to Z$ fonksiyonu ve onun curry biçimi. Solda: bir $f \colon X \times Y \to Z$ fonksiyonu $\mathrm{ev} \circ (\hat f \times 1_Y)$ biçiminde çarpanlara ayrılır; burada $\mathrm{ev} \colon Z^Y \times Y \to Z$ değer hesaplar, $\hat f \colon X \to Z^Y$ de curry biçimidir. $\hat f \times 1_Y$ oku kesikli çizilmiştir. Sağda: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ ve $Z = \{0, 1\}$; $x + y$ tek olduğunda $f(x, y) = 1$ olur. Izgara $f$'nin değerlerini gösterir ($1$ için dolu bir nokta) ve her sütun $\hat f(x) \colon Y \to Z$ fonksiyonudur. Program, curry'lemenin $2^6 = 64$ tane $X \times Y \to Z$ fonksiyonundan $(2^2)^3 = 64$ tane $X \to Z^Y$ fonksiyonuna birebir örten bir fonksiyon olduğunu, her $f$ için $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ olduğunu ve $X$'te doğallığı kontrol eder: $u \colon X' \to X$ için $f \circ (u \times 1_Y)$ fonksiyonunun curry biçimi $\hat f \circ u$'dur.
+Sonlu kümeler üzerinde bir $X \times Y \to Z$ fonksiyonu ve onun curry biçimi. Solda: bir $f \colon X \times Y \to Z$ fonksiyonu $\mathrm{ev} \circ (\hat f \times 1_Y)$ biçiminde çarpanlara ayrılır; burada $\mathrm{ev} \colon Z^Y \times Y \to Z$ değer hesaplar, $\hat f \colon X \to Z^Y$ de curry biçimidir. $\hat f \times 1_Y$ oku kesikli çizilmiştir. Sağda: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ ve $Z = \{0, 1\}$; $x + y$ tek olduğunda $f(x, y) = 1$ olur. Izgara $f$'nin değerlerini gösterir ($1$ için dolu bir nokta) ve her sütun $\hat f(x) \colon Y \to Z$ fonksiyonudur. Program, curry'lemenin $2^6 = 64$ tane $X \times Y \to Z$ fonksiyonundan $(2^2)^3 = 64$ tane $X \to Z^Y$ fonksiyonuna birebir örten bir fonksiyon olduğunu ve her $f$ için $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ olduğunu kontrol eder. $X$'te doğallığı da kontrol eder: $u \colon X' \to X$ için $f \circ (u \times 1_Y)$ fonksiyonunun curry biçimi $\hat f \circ u$'dur.
 :::
 
 @prop:adj-exponential önermesinin 2. maddesi, G1'deki üstel yasanın eşleniklik diliyle ifadesidir. $\mathbb{Q}$ gibi bazı $Y$ uzayları için $- \times Y$ funktörünün $\mathsf{Top}$ üzerinde sağ eşleniği yoktur. $\mathbb{Q}$ ile çarpım bazı bölüm dönüşümlerini korumaz ve @sec:adj-preserves kısmı bir sol eşleniğin bölüm uzayları gibi kolimitleri koruduğunu gösterir.

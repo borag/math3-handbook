@@ -1,7 +1,7 @@
 ---
 title: Yamuk kuralı ve Simpson kuralı
 source: content/N1-calculus/13-numerical/05-num-quadrature.md
-source_hash: "51339a05"
+source_hash: "1c9c65fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ ve $\ln 2 = 0.69315$. İkisi de fazla büyüktür ve @fig:num-trapezoid bunun ne
 ::: figure fig:num-trapezoid {fig=n1-trapezoid width=0.9}
 $\int_1^2 dx/x$ için yamuk kuralı. (a) $T_2 = 17/24$. (b) $T_4 = 1171/1680$. Kirişler dışbükey grafiğin üstünde kalır, bu yüzden iki toplam da $\ln 2$'den büyüktür. (c) @lem:num-trapezoid-panel içindeki $w(t) = (t - c)(t - d)/2$ ağırlığı, tek bir $[c, d]$ diliminde: uçlarda 0'dır, aralarında negatiftir.
 :::
+
+**Orta nokta kuralı** (midpoint rule), $f$'nin her dilimin iki ucundaki değerleri yerine orta noktasındaki değerini kullanır:
+$$ M_n(f) = h \sum_{k=1}^n f\bigl(a + (k - \tfrac12) h\bigr) , $$
+ve @exr:num-midpoint alıştırması, dışbükey bir $f$ için bu değerin integralin altında, $T_n$'nin ise üstünde kaldığını gösterir.
 
 Bir dilimin hatası için kesin bir formül vardır.
 

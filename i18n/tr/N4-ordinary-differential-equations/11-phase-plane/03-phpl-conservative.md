@@ -1,7 +1,7 @@
 ---
 title: Korunumlu sistemler
 source: content/N4-ordinary-differential-equations/11-phase-plane/03-phpl-conservative.md
-source_hash: "c6a68495"
+source_hash: "b5797218"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $I$ üzerindeki her sürekli $F$ kuvvetinin bir potansiyeli vardır: $V(x) = -\i
 ::: lean thm:phpl-energy
 :::
 
-$V''(c) > 0$ olan bir $c$ noktasında doğrusal sistem bir merkezdir ve doğrusal tür hiçbir şeye karar vermez (@sec:phpl-portraits kısmındaki tarifin 2. adımı). Enerji karar verir. $E = e$ düzey kümesi, $V(x) \le e$ olan $x$ değerleri için $y = \pm\sqrt{2(e - V(x))}$ noktalarının kümesidir. Toplam enerjisi $e$ olan ve $V$'nin grafiği üzerinde yuvarlanan bir bilye düşünün. Bilye $V(x) \le e$ olan yerde hareket eder ve $V(x) = e$ olan yerde geri döner. İki dönüş noktası arasındaki bir kuyudaysa sonsuza kadar ileri geri yuvarlanır.
+$V''(c) > 0$ olan bir $c$ noktasında doğrusal sistem bir merkezdir ve doğrusal tür hiçbir şeye karar vermez (@sec:phpl-portraits kısmındaki tarifin 2. adımı). Enerji karar verir. $E = e$ düzey kümesi, $V(x) \le e$ olan $x$ değerleri için $y = \pm\sqrt{2(e - V(x))}$ noktalarının kümesidir. Toplam enerjisi $e$ olan ve $V$'nin grafiği üzerinde yuvarlanan bir bilye düşünün. Bilye $V(x) \le e$ olan yerde hareket eder ve $V(x) = e$ olan yerde geri döner.
 
 ::: proposition prop:phpl-period (Bir kuyudaki hareket)
 $a < b$, $I$ içinde $V(a) = V(b) = e$ olan noktalar olsun. $a < x < b$ için $V(x) < e$ ve $V'(a) < 0 < V'(b)$ olsun. O zaman
@@ -87,7 +87,7 @@ Eyerin $E = 0$ düzeyi eksenle $3x^2 - 4x - 12$ polinomunun $-1.4415$ ve $2.7749
 (a) $V(x) = \frac14 x^4 - \frac13 x^3 - x^2$ potansiyeli ve aşağıdaki yörüngelerin enerji düzeyleri. (b) $x'' = -V'(x)$ portresi: $(-1, 0)$ ve $(2, 0)$ merkezlerinin (noktalar) etrafındaki ve her ikisinin etrafındaki $E = \frac12 y^2 + V(x)$ düzey eğrileri. $E = 0$ sekiz şekli (vurgu renginde) $(0, 0)$ eyerini kendisine bağlar ve eksenle $-1.4415$ ve $2.7749$ noktalarında kesişir.
 :::
 
-Bir ayırıcı eğrinin yakınında periyot sınırsız büyür. Eyere yakın yerde $V(x) \approx -x^2$ olur ve @eq:phpl-period integralinin $x = 0$ yakınındaki kısmı $\int dx / \sqrt{2(e + x^2)}$ gibi davranır. Bu integral $e \to 0$ iken $\log(1/|e|)$ gibi büyür. Yörünge eyerin yakınında giderek daha fazla zaman geçirir.
+Bir ayırıcı eğrinin yakınında periyot sınırsız büyür. Eyere yakın yerde $V(x) \approx -x^2$ olur ve @eq:phpl-period integralinin $x = 0$ yakınındaki kısmı $\int dx / \sqrt{2(e + x^2)}$ gibi davranır. Bu integral $e \to 0$ iken $\log(1/|e|)$ gibi büyür.
 
 ::: check chk:phpl-conservative
 1. $x'' = -x + x^3$ için potansiyeli, denge noktalarını ve türlerini bulun.

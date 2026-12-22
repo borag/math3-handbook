@@ -1,12 +1,12 @@
 ---
 title: Gauss integrali
 source: content/N1-calculus/12-techniques/06-tech-gaussian.md
-source_hash: "5a4a44b4"
+source_hash: "e9274da9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y = e^{-x^2}$ çan eğrisi, olasılığın normal dağılımının biçimidir. Bu eğrinin ters türevlerinin formülü yoktur, bunu @sec:tech-table söylemişti. Yine de altındaki bütün alanın kapalı bir biçimi vardır: $\sqrt \pi$. @fig:tech-gaussian bu alanı gösterir. Olağan ispat integralin karesini alır ve düzlemde kutupsal koordinatlara geçer. Bunun için iki değişkenli integraller gerekir. Biz tek değişkenli bir ispat veririz. Bu ispat, bir $t$ parametresine bağlı bir integral kullanır ve onun $t$'ye göre türevini alır.
+$y = e^{-x^2}$ çan eğrisinin bir formülle verilen ters türevi yoktur, bunu @sec:tech-table söylemişti. Yine de altındaki bütün alanın kapalı bir biçimi vardır: $\sqrt \pi$. @fig:tech-gaussian bu alanı gösterir. Bir integralin bir $t$ parametresine göre türevini alarak tek değişkenli bir ispat veririz.
 
 ::: figure fig:tech-gaussian {fig=n1-gaussian width=0.9}
 $[-3, 3]$ üzerinde $y = e^{-x^2}$ çan eğrisi ve altındaki boyalı bölge. Bütün alan $\sqrt \pi \approx 1.77245$'tir. $[-3, 3]$ üzerindeki kısım yaklaşık $1.77241$'dir, yani $\pm 3$'ün ötesindeki iki kuyruk $10^{-4}$'ten az ekler. Kesikli $e^{-x}$ eğrisi $x \ge 1$ için çan eğrisinin üstünde kalır ve sağ kuyruğu sınırlar.
@@ -16,7 +16,7 @@ $[-3, 3]$ üzerinde $y = e^{-x^2}$ çan eğrisi ve altındaki boyalı bölge. B�
 
 ## İntegral işareti altında türev alma
 
-$h(t, x)$ iki gerçek değişkenli bir fonksiyon olsun. Sabit bir $x$ için, $t \mapsto h(t, x)$ fonksiyonunun birinci ve ikinci türevini $\dot h(t, x)$ ve $\ddot h(t, x)$ ile gösterelim. Aşağıdaki lemma, $\int_a^b h(t, x) \, dx$ ifadesinin $t$'ye göre türevini integralin içinde almamızı sağlar. $\ddot h$ üzerindeki varsayımı güçlüdür ama uygulamamızda kolayca kontrol edilir.
+$h(t, x)$ iki gerçek değişkenli bir fonksiyon olsun. Sabit bir $x$ için, $t \mapsto h(t, x)$ fonksiyonunun birinci ve ikinci türevini $\dot h(t, x)$ ve $\ddot h(t, x)$ ile gösterelim.
 
 ::: lemma lem:tech-differentiate-under (İntegral işareti altında türev alma)
 $J$ açık bir aralık olsun ve $h : J \times [a, b] \to \mathbb{R}$ olsun. Şunları varsayalım:
@@ -63,7 +63,7 @@ burada $\arctan 1 = \pi/4$ eşitliği Bölüm 16'dan gelir.
 Şimdi $t \to \infty$ alalım. $e^{-t^2 (1 + x^2)} \le e^{-t^2}$ olduğundan $0 \le H(t) \le e^{-t^2} \cdot \frac\pi4$ olur ve bu ifade 0'a yakınsar. Yani $G(t) \to \frac\pi4$. $t > 0$ için $\int_0^t e^{-x^2} \, dx$ integrali pozitiftir ve $\sqrt{G(t)}$'ye eşittir. Karekökün sürekliliği gereğince bu ifade $\frac{\sqrt \pi}{2}$'ye yakınsar. Böylece $\int_0^\infty e^{-x^2} \, dx = \frac{\sqrt \pi}{2}$ olur. Simetri gereğince $(-\infty, 0]$ üzerindeki integral de aynı değerdedir ve toplam $\sqrt \pi$'dir.
 :::
 
-İspatın püf noktası $H$ fonksiyonudur. $t = 0$ için bilinen bir integraldir, $t \to \infty$ iken sıfıra gider. Arada $G + H$ toplamı değişmez. Çok değişkenli analiz cildi, $\big( \int e^{-x^2} \, dx \big)^2$ ifadesinin bütün düzlem üzerinde $e^{-(x^2 + y^2)}$ integraline dönüştüğü kutupsal koordinatlı ispatı verir.
+Çok değişkenli analiz cildi, $\big( \int e^{-x^2} \, dx \big)^2$ ifadesinin bütün düzlem üzerinde $e^{-(x^2 + y^2)}$ integraline dönüştüğü kutupsal koordinatlı olağan ispatı verir.
 
 ::: example ex:tech-normal-density (Normal yoğunluk)
 Standart normal dağılımın yoğunluğu $\varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2}$'dir. $b > 0$ için $x = \sqrt 2 \, u$ değişken değiştirmesi (@cor:ftc-linear-substitution) $\int_0^b e^{-x^2/2} \, dx = \sqrt 2 \int_0^{b/\sqrt 2} e^{-u^2} \, du$ verir. $b \to \infty$ iken bu ifade $\sqrt 2 \cdot \frac{\sqrt \pi}{2}$'ye yakınsar. Böylece $\int_{-\infty}^{\infty} e^{-x^2/2} \, dx = \sqrt{2\pi}$ ve $\int_{-\infty}^{\infty} \varphi = 1$ olur. Toplam olasılık 1'dir, olması gerektiği gibi. Olasılık cildi bunun üzerine kurulur.

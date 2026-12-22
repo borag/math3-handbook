@@ -1,7 +1,7 @@
 ---
 title: "Seri çözümleri, düzgün tekil noktalar ve Bessel denklemi"
 source: content/N4-ordinary-differential-equations/06-series-solutions/index.md
-source_hash: "a6fde0de"
+source_hash: "93cc3437"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir davula ve bir tele vurun. Aynı perdede bile farklı ses verirler. Telin üs
 Dairesel bir davulun üç modu, yukarıdan görünüşle: en düşük mod $J_0(j_{0,1} r)$ (solda), $J_1(j_{1,1} r) \cos\theta$ modu (ortada) ve $J_0(j_{0,2} r)$ modu (sağda), birim daire üzerinde. İki renk tonu, zarın bir anda durgun konumunun üstünde ve altında olduğu yerleri gösterir. Çizgiler, zarın durgun kaldığı düğüm çizgileridir. Sağdaki modun iç düğüm çemberinin yarıçapı $j_{0,1}/j_{0,2} = 0.4357$'dir.
 :::
 
-Bu bölümde ikinci mertebeden doğrusal denklemleri kuvvet serileriyle çözeceksiniz. Bir adi noktada katsayılar analitiktir ve çözümler, katsayıları bir indirgeme bağıntısından çıkan kuvvet serileridir. Majorantlarla yapılan bir ispat, serilerin katsayı serileri kadar uzağa yakınsadığını gösterir. Legendre, Hermite ve Airy denklemleri bu türdendir. İlk ikisinin, bir parametrenin özel değerleri için polinom çözümleri vardır. Bu çözümlerin ortogonalliğini Bölüm 8 genel bir teorinin içine yerleştirir.
+Bu bölümde ikinci mertebeden doğrusal denklemleri kuvvet serileriyle çözeceksiniz. Bir adi noktada katsayılar analitiktir ve çözümler, katsayıları bir indirgeme bağıntısından çıkan kuvvet serileridir. Legendre, Hermite ve Airy denklemleri bu türdendir. İlk ikisinin, bir parametrenin özel değerleri için polinom çözümleri vardır.
 
 Bir düzgün tekil nokta civarında denklem bir Euler-Cauchy denklemine yakındır. Çözümler, bir $t^r$ kuvvetiyle bir serinin çarpımıdır. Burada $r$, indis denkleminin bir köküdür. Bu, Frobenius yöntemidir. İki kök bir tam sayı kadar farklı olduğunda ikinci çözüm bir logaritma gerektirebilir. Ana örnek Bessel denklemidir: $J_\nu$ çözümleri yöntemden gama fonksiyonuyla çıkar, tam sayı mertebe için ikinci çözümler $Y_n$ ise bir logaritma içerir. Son kısım, Sturm karşılaştırma teoremiyle $J_\nu$'nün sıfırlarını sayar, büyük $x$ için $J_\nu$'nün büyüklüğünü verir ve davulun seslerini bulur.
 

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal sistemler ve Lyapunov denklemi
 source: content/N4-ordinary-differential-equations/10-lyapunov/04-lyap-linear.md
-source_hash: "6b30fab0"
+source_hash: "c049ae7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Gerçek $\mathbf{a}$, $\mathbf{b}$ için $\mathbf{v} = \mathbf{a} + i\mathbf{b}$
 
 ## Yine doğrusallaştırma
 
-Çekici denge noktalarına ilişkin Bölüm 9 teoremi, $D\mathbf{f}(\mathbf{p})$'nin her özdeğerinin gerçek kısmı negatifse $\mathbf{p}$'nin asimptotik kararlı olduğunu söyler. Lyapunov denklemi, açık bir Lyapunov fonksiyonuyla ikinci bir ispat verir. [[operator-norm|operatör normunu]] $\lVert P \rVert$ ile gösteriyoruz.
+Lyapunov denklemi, Bölüm 9'un çekici denge noktalarına ilişkin teoreminin, açık bir Lyapunov fonksiyonuyla ikinci bir ispatını verir. [[operator-norm|operatör normunu]] $\lVert P \rVert$ ile gösteriyoruz.
 
 ::: corollary cor:lyap-linearization (Doğrusallaştırmadan kuadratik bir Lyapunov fonksiyonu)
 $\mathbf{f}$, $W \subseteq \mathbb{R}^n$ açık kümesinde $C^1$ sınıfından olsun, $\mathbf{p} \in W$ bir denge noktası olsun ve $A = D\mathbf{f}(\mathbf{p})$'nin her özdeğerinin gerçek kısmı negatif olsun. $P$, $A^{\mathsf T} P + PA = -I$ denklemini sağlasın. O zaman $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$, $\mathbf{p}$ etrafındaki bir $B_\rho$ yuvarı üzerinde $\mathbf{f}$ için kesin bir Lyapunov fonksiyonudur ve $\mathbf{p}$ asimptotik kararlıdır.
@@ -124,7 +124,7 @@ for i := 0; i < n; i++ {
 }
 ```
 
-Testler `Solve` fonksiyonunu @ex:lyap-equation-2x2 örneğiyle ve @ex:lyap-pendulum-quadratic örneğindeki sarkaçla karşılaştırır. Ayrıca $\begin{pmatrix} -1 & 2 & 0 \\ 0 & -1 & 2 \\ 0 & 0 & -1 \end{pmatrix}$ matrisini kullanırlar. Burada çözüm $P = \begin{pmatrix} \frac12 & \frac12 & \frac12 \\ \frac12 & \frac32 & 2 \\ \frac12 & 2 & \frac92 \end{pmatrix}$ olur ve kalan hata $10^{-12}$'nin altındadır. $\operatorname{diag}(2, -1)$ eyeri için $P$'nin pozitif tanımlı olmadığını, özdeğerleri $\pm i$ olan merkez için ise yöntemin tekil bir sistem bildirdiğini kontrol ederler. Yöntem $n^6$ mertebesinde işlem gerektirir, bu küçük $n$ için yeterlidir. Büyük $n$ için, önce $A$'yı üçgen biçime getiren $n^3$ mertebesinde yöntemler vardır.
+Testler `Solve` fonksiyonunu @ex:lyap-equation-2x2 örneğiyle ve @ex:lyap-pendulum-quadratic örneğindeki sarkaçla karşılaştırır. Ayrıca $\begin{pmatrix} -1 & 2 & 0 \\ 0 & -1 & 2 \\ 0 & 0 & -1 \end{pmatrix}$ matrisini kullanırlar. Burada çözüm $P = \begin{pmatrix} \frac12 & \frac12 & \frac12 \\ \frac12 & \frac32 & 2 \\ \frac12 & 2 & \frac92 \end{pmatrix}$ olur ve kalan hata $10^{-12}$'nin altındadır. $\operatorname{diag}(2, -1)$ eyeri için $P$'nin pozitif tanımlı olmadığını, özdeğerleri $\pm i$ olan merkez için ise yöntemin tekil bir sistem bildirdiğini kontrol ederler.
 
 ::: check chk:lyap-linear
 1. $A = \operatorname{diag}(-1, -3)$ için $A^{\mathsf T} P + PA = -I$ denklemini çözün.

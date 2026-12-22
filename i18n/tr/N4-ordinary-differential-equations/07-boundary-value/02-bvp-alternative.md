@@ -1,12 +1,12 @@
 ---
 title: Alternatif
 source: content/N4-ordinary-differential-equations/07-boundary-value/02-bvp-alternative.md
-source_hash: "0846fd7a"
+source_hash: "c811f4ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Önceki kısım, doğrusal bir sınır değer problemini $2 \times 2$ boyutlu bir doğrusal denklem sistemine indirgedi. Kare bir doğrusal denklem sisteminin homojen sistemi yalnızca sıfır çözümüne sahipse, sistemin her sağ taraf için tek bir çözümü vardır. Aksi hâlde bazı sağ taraflar için çözüm yoktur, diğerleri için sonsuz sayıda çözüm vardır. Bu kısım bu önermeyi sınır değer problemine aktarır.
+Önceki kısım, doğrusal bir sınır değer problemini $2 \times 2$ boyutlu bir doğrusal denklem sistemine indirgedi. Kare bir doğrusal denklem sisteminin homojen sistemi yalnızca sıfır çözümüne sahipse, sistemin her sağ taraf için tek bir çözümü vardır. Bu kısım bu önermeyi sınır değer problemine aktarır.
 
 ## Teorem
 
@@ -34,9 +34,9 @@ Homojen problemin $z \ne 0$ olan bir çözümü varsa, $\det M = 0$ olur ve $M$'
 ::: lean thm:bvp-alternative
 :::
 
-Bu iki duruma **sınır değer problemleri için Fredholm alternatifi** (Fredholm alternative for boundary value problems) denir. Ad integral denklemlerden gelir. Fredholm, N3, Bölüm 10'daki gibi bir $K$ integral operatörüyle verilen $f - \lambda K f = g$ denklemi için aynı önermeyi ispatlamıştı. Sonraki kısım, birinci durumdaki bir sınır değer probleminin böyle bir integral denklemine denk olduğunu gösterir.
+Bu iki duruma **sınır değer problemleri için Fredholm alternatifi** (Fredholm alternative for boundary value problems) denir. Fredholm aynı önermeyi, N3, Bölüm 10'daki gibi, $f - \lambda K f = g$ integral denklemleri için ispatlamıştı.
 
-Teorem, varlık sorusunu homojen problem hakkında bir soruya indirger. $b = \pi$ için @ex:bvp-three-cases örneğinde homojen problemin $\sin t$ çözümü vardır. Bu, oradaki ikinci ve üçüncü durumları açıklar. Homojen çözümler uzayının büyüklüğü koşullara bağlıdır.
+Homojen çözümler uzayının büyüklüğü koşullara bağlıdır.
 
 ::: proposition prop:bvp-kernel-dimension (Ayrık koşullar boyutu en çok bir olan bir çekirdek verir)
 Koşullar ayrık ise, homojen problemin çözümleri boyutu $0$ ya da $1$ olan bir vektör uzayı oluşturur.
@@ -78,7 +78,7 @@ $g = \cos t$ için $\int_0^\pi \cos t \sin t \, dt$ integrali $0$'dır, bu yüzd
 $g = 1$ için $\int_0^\pi \sin t \, dt = 2$ integrali $0$ değildir, bu yüzden çözüm yoktur. Denklemin $y(0) = 0$ koşulunu sağlayan çözümleri $1 - \cos t + c \sin t$'dir ve hepsi $y(\pi) = 2$ değerinde biter.
 :::
 
-@fig:bvp-alternative içindeki resim iki durumu gösteriyor. Sabit kuvvet teli her noktada bir yana iter ve $\pi$ noktasındaki uç koşulu sağlanamaz. Bölüm 2'nin diliyle, $\cos t$ kuvveti telin doğal frekansına sahiptir; bu, @prop:lsys-resonance önermesindeki rezonansta olduğu gibidir. Ama $[0, \pi]$ üzerinde bu kuvvet $\sin t$'ye ortogonaldir ve $\frac{t}{2} \sin t$ içindeki büyüyen $t$ çarpanı uçlarda görünmez.
+@fig:bvp-alternative içindeki resim iki durumu gösteriyor. Bölüm 2'nin diliyle, $\cos t$ kuvveti telin doğal frekansına sahiptir; bu, @prop:lsys-resonance önermesindeki rezonansta olduğu gibidir. Ama $[0, \pi]$ üzerinde bu kuvvet $\sin t$'ye ortogonaldir ve $\frac{t}{2} \sin t$ içindeki büyüyen $t$ çarpanı uçlarda görünmez.
 
 ::: figure fig:bvp-alternative {fig=n4-bvp-alternative width=1.0}
 $[0, \pi]$ üzerinde $y(0) = y(\pi) = 0$ ile $y'' + y = g$ problemi. (a) $g = \cos t$ için sonsuz sayıda çözüm vardır: $\frac{t}{2} \sin t + c \sin t$; birkaç $c$ için çizilmiştir. (b) $g = 1$ için denklemin $y(0) = 0$ koşulunu sağlayan her çözümü $1 - \cos t + c \sin t$'dir ve hepsi $y(\pi) = 2$ değerinde biter, bu yüzden hiçbir çözüm içi boş $(\pi, 0)$ noktasına ulaşmaz.

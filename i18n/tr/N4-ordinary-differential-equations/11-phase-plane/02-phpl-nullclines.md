@@ -1,7 +1,7 @@
 ---
 title: Sıfır eğimli eğriler ve bölgeler
 source: content/N4-ordinary-differential-equations/11-phase-plane/02-phpl-nullclines.md
-source_hash: "7aebbf5c"
+source_hash: "a4cda439"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Denge noktaları ve türleri, portreyi birkaç noktanın yakınında anlatır. S
 ::: lean def:phpl-nullcline
 :::
 
-Denge noktaları, iki sıfır eğimli eğrinin kesiştiği noktalardır. $x'$ değerinin sıfır eğimli eğrisi üzerinde $(0, g)$ alanı düşeydir, $y'$ değerinin sıfır eğimli eğrisi üzerinde ise yataydır. Bölüm 1 aynı fikri tek bir denklem için kullanmıştı: orada eğimi $0$ olan izoklin, çözümlerin yatay olduğu eğridir.
+Denge noktaları, iki sıfır eğimli eğrinin kesiştiği noktalardır. $x'$ değerinin sıfır eğimli eğrisi üzerinde $(0, g)$ alanı düşeydir, $y'$ değerinin sıfır eğimli eğrisi üzerinde ise yataydır.
 
 $U$, $W$ kümesinin iki sıfır eğimli eğriden hiçbirinin üzerinde olmayan noktalarının kümesi olsun. $U$ açıktır ve $U$'nun her bağlantılı bileşeni $R$ üzerinde $f$ ve $g$ fonksiyonlarının sıfırı yoktur. $R$ içindeki yollar boyunca ara değer teoremine göre bunların her biri $R$ üzerinde tek bir işareti korur. Yani $R$ içinde alan tek bir açık kadrana doğru bakar: $f > 0$ ve $g > 0$ olan yerde sağ üste, $f < 0$ ve $g > 0$ olan yerde sol üste, vb. $R$ içindeki her yörünge boyunca iki koordinat da monotondur.
 
@@ -49,7 +49,7 @@ Alt bölgedeki bir yörünge sağ üste doğru hareket eder. $L$ bölgesine ya d
 Rekabet eden türler için @eq:phpl-competition sisteminde $x'$ değerinin $x + 2y = 3$ sıfır eğimli eğrisi (kesikli) ve $y'$ değerinin $x + y = 2$ sıfır eğimli eğrisi (noktalı), dört bölgenin her birinde alanın yönünü gösteren oklarla. Gri yörüngeler $(3, 0)$ ve $(0, 2)$ düğümlerine gider. $(1, 1)$ eyerine giren ayırıcı eğriler (vurgu renginde) kadranı aralarında böler.
 :::
 
-Bu çözümlemede denge noktaları ve işaretlerin dışında hiçbir sayı kullanılmadı. Yörüngelerin ne kadar hızlı hareket ettiğini ya da ayırıcı eğrinin tam olarak nerede durduğunu söylemez. Ayırıcı eğriyi bir program bulur, @pit:phpl-grid-misses içindeki gibi.
+İşaretler yörüngelerin ne kadar hızlı hareket ettiğini ya da ayırıcı eğrinin tam olarak nerede durduğunu söylemez. Ayırıcı eğriyi bir program bulur, @pit:phpl-grid-misses içindeki gibi.
 
 ::: check chk:phpl-nullclines
 1. $x' = y - x^2$, $y' = x - 2$ için sıfır eğimli eğrileri ve kesişim noktasını bulun.

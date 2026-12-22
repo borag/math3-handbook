@@ -1,12 +1,12 @@
 ---
 title: Bessel fonksiyonlarının sıfırları ve büyüklüğü
 source: content/N4-ordinary-differential-equations/06-series-solutions/07-frob-bessel-zeros.md
-source_hash: "a636ad01"
+source_hash: "4256b3ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$J_\nu$ fonksiyonunun pozitif sıfırları, bir davulun seslerini ve bir borudaki dalgaların modlarını belirler. Bu kısım, bu sıfırların sonsuz tane olduğunu, komşu mertebelerin sıfırlarının sırayla geldiğini ve sıfırların birbirinden ne kadar uzak olduğunu gösterir. Ayrıca $J_\nu$ fonksiyonunun büyük $x$ için biçimini verir ve bunu davul için kullanır.
+$J_\nu$ fonksiyonunun pozitif sıfırları, bir davulun seslerini belirler. Bu kısım, bu sıfırların sonsuz tane olduğunu, komşu mertebelerin sıfırlarının sırayla geldiğini ve sıfırların birbirinden ne kadar uzak olduğunu gösterir. Ayrıca $J_\nu$ fonksiyonunun büyük $x$ için biçimini verir.
 
 ## Sonsuz tane sıfır
 
@@ -16,7 +16,7 @@ $\sqrt{x}$ çarpanının sıfırı yoktur, bu yüzden $u$ ile $J_\nu$ aynı pozi
 
 > $u'' + Q_1 u = 0$ ve $v'' + Q_2 v = 0$ denklemleri bir aralıkta verilsin; $Q_1$ ile $Q_2$ sürekli ve $Q_2 \ge Q_1$ olsun ve $u$, $a < b$ noktalarında sıfırı olan, $0$ olmayan bir çözüm olsun. O zaman her $v$ çözümünün $[a, b]$ içinde bir sıfırı vardır.
 
-Demek ki daha büyük bir katsayı daha çok salınım demektir. @eq:frob-bessel-normal için $0 < \kappa < 1$ olsun ve $X$'i, $x \ge X$ için $1 + (\frac14 - \nu^2)/x^2 \ge \kappa^2$ olacak kadar büyük seçin. $\sin(\kappa(x - a))$ fonksiyonu $v'' + \kappa^2 v = 0$ denklemini çözer ve $a$ ile $a + \pi/\kappa$ sıfırlarına sahiptir. Her $a \ge X$ için $Q_1 = \kappa^2$ ile karşılaştırma teoremi, $u$'nun $[a, a + \pi/\kappa]$ içinde bir sıfırını verir. Dolayısıyla $J_\nu$ fonksiyonunun sonsuz tane pozitif sıfırı vardır: $j_{\nu,1} < j_{\nu,2} < \cdots$. Büyük $k$ için bunlar arasındaki uzaklık, her $\kappa < 1$ için en çok $\pi/\kappa$'dır.
+@eq:frob-bessel-normal için $0 < \kappa < 1$ olsun ve $X$'i, $x \ge X$ için $1 + (\frac14 - \nu^2)/x^2 \ge \kappa^2$ olacak kadar büyük seçin. $\sin(\kappa(x - a))$ fonksiyonu $v'' + \kappa^2 v = 0$ denklemini çözer ve $a$ ile $a + \pi/\kappa$ sıfırlarına sahiptir. Her $a \ge X$ için $Q_1 = \kappa^2$ ile karşılaştırma teoremi, $u$'nun $[a, a + \pi/\kappa]$ içinde bir sıfırını verir. Dolayısıyla $J_\nu$ fonksiyonunun sonsuz tane pozitif sıfırı vardır: $j_{\nu,1} < j_{\nu,2} < \cdots$. Büyük $k$ için bunlar arasındaki uzaklık, her $\kappa < 1$ için en çok $\pi/\kappa$'dır.
 
 Karşılaştırmayı öbür yönde yapmak bir alt sınır verir. $\nu > \frac12$ ise @eq:frob-bessel-normal denkleminin katsayısı $1$'den küçüktür ve $u$'nun iki sıfırı arasında, her $a$ için $\sin(x - a)$ fonksiyonunun bir sıfırı vardır. Yani $J_\nu$ fonksiyonunun ardışık sıfırları birbirinden en az $\pi$ uzaktadır. $0 \le \nu < \frac12$ ise rolleri değiştirilmiş aynı akıl yürütme, bunların birbirinden en çok $\pi$ uzakta olduğunu gösterir. $\nu = \frac12$ için uzaklık, @prop:frob-bessel-half gereğince tam olarak $\pi$'dir. Her durumda uzaklık $\pi$'ye yakınsar.
 
@@ -26,7 +26,7 @@ Karşılaştırmayı öbür yönde yapmak bir alt sınır verir. $\nu > \frac12$
 $\nu \ge 0$ için $J_\nu$ fonksiyonunun ardışık iki pozitif sıfırı arasında $J_{\nu + 1}$ fonksiyonunun tek bir sıfırı vardır. @eq:frob-bessel-derivative gereğince $(x^{-\nu} J_\nu)' = -x^{-\nu} J_{\nu+1}$ olur. $a < b$, $J_\nu$ fonksiyonunun ardışık sıfırları ise bunlar $x^{-\nu} J_\nu$ fonksiyonunun da sıfırlarıdır. Rolle teoremi gereğince türevinin $(a, b)$ içinde bir sıfırı vardır ve bu, $J_{\nu + 1}$ fonksiyonunun bir sıfırıdır. Aynı şekilde $(x^{\nu+1} J_{\nu+1})' = x^{\nu+1} J_\nu$ eşitliği, $J_{\nu + 1}$ fonksiyonunun iki sıfırı arasında $J_\nu$ fonksiyonunun bir sıfırını verir. $J_{\nu+1}$ fonksiyonunun $(a, b)$ içinde iki sıfırı olsaydı, bunların arasında $J_\nu$ fonksiyonunun bir sıfırı olurdu, ama böyle bir sıfır yoktur. Son olarak $J_{\nu+1}$ fonksiyonunun $(0, j_{\nu,1})$ içinde sıfırı yoktur: böyle bir $c$ sıfırı, $x^{\nu+1} J_{\nu+1}$ fonksiyonuna $[0, c]$ üzerinde uygulanan Rolle teoremiyle, $J_\nu$ fonksiyonunun $(0, c)$ içinde bir sıfırını verirdi.
 :::
 
-İlk sıfırlar, @alg:frob-bessel içindeki `BesselJ` fonksiyonuyla ikiye bölme yöntemi kullanılarak hesaplanmıştır ve tabloda verilmiştir. Örneğin ispatladığı gibi, her sütunun sayıları bir sonraki sütununkilerle sırayla gelir.
+İlk sıfırlar, @alg:frob-bessel içindeki `BesselJ` fonksiyonuyla ikiye bölme yöntemi kullanılarak hesaplanmıştır ve tabloda verilmiştir.
 
 | $k$ | $j_{0,k}$ | $j_{1,k}$ | $j_{2,k}$ | $j_{3,k}$ |
 |---|---|---|---|---|
@@ -37,9 +37,9 @@ $\nu \ge 0$ için $J_\nu$ fonksiyonunun ardışık iki pozitif sıfırı arasın
 
 ## Büyük $x$ için büyüklük
 
-Karşılaştırma teoremi sıfırların aralığını verir ama konumlarını vermez. Konum için büyük $x$'te $J_\nu$ fonksiyonunun fazı gerekir. Bu faz, $J_\nu$ için bir integral formülünden ve N23'teki yöntemlerden gelir. Sonucu olduğu gibi yazıyoruz [@olver2026, 10.17.3]: $x \to \infty$ iken
+Sıfırların konumu için büyük $x$'te $J_\nu$ fonksiyonunun fazı gerekir. Bu faz, $J_\nu$ için bir integral formülünden ve N23'teki yöntemlerden gelir. Sonucu olduğu gibi yazıyoruz [@olver2026, 10.17.3]: $x \to \infty$ iken
 $$ J_\nu(x) = \sqrt{\frac{2}{\pi x}} \Big( \cos\Big( x - \frac{\nu\pi}{2} - \frac{\pi}{4} \Big) + O\Big( \frac1x \Big) \Big) , $$ {#eq:frob-bessel-asymptotic}
-ve $Y_\nu$ aynı biçime sahiptir, yalnız $\cos$ yerine $\sin$ gelir. $\nu = \frac12$ için bu eşitlik, @prop:frob-bessel-half gereğince kesindir. $\sqrt{2/(\pi x)}$ genliği, @eq:frob-bessel-normal denkleminin öngördüğü genliktir: $u = \sqrt{x} J_\nu$, sabit genlikli olarak $u'' + u = 0$ denkleminin bir çözümüne yakındır. @fig:frob-bessel-asymptotic, $J_0$ fonksiyonunu bu biçimle karşılaştırır.
+ve $Y_\nu$ aynı biçime sahiptir, yalnız $\cos$ yerine $\sin$ gelir. $\nu = \frac12$ için bu eşitlik, @prop:frob-bessel-half gereğince kesindir. @fig:frob-bessel-asymptotic, $J_0$ fonksiyonunu bu biçimle karşılaştırır.
 
 ::: figure fig:frob-bessel-asymptotic {fig=n4-frob-bessel-asymptotic width=1.0}
 Solda: $0 < x \le 12$ için $J_0$ (sürekli çizgi) ve $\sqrt{2/(\pi x)} \cos(x - \pi/4)$ (kesikli çizgi). İki eğri yalnızca $x < 3$ için gözle görülür biçimde ayrılır. Sağda: $3 \le x \le 30$ için ikisinin farkı. Fark $x \ge 10$ için en çok $0.0025$, $x \ge 25$ için en çok $0.0007$'dir ve $x^{-3/2}$ gibi azalır. Bu, @eq:frob-bessel-asymptotic içindeki $O(1/x)$ teriminin $\sqrt{2/(\pi x)}$ ile çarpımının büyüklüğüdür.
@@ -57,7 +57,7 @@ kutupsal koordinatlarda Laplace operatörüdür ve $r = a$ için $w = 0$ olur. T
 $$ R'' + \frac{1}{r} R' + \Big( \frac{\omega^2}{c^2} - \frac{n^2}{r^2} \Big) R = 0 . $$
 $x = \omega r / c$ ile bu, $n$ mertebeli Bessel denklemidir. Çözümün merkezde sınırlı olması gerekir, bu da $Y_n$ fonksiyonunu dışarıda bırakır. Bu yüzden bir çarpan farkıyla $R(r) = J_n(\omega r/c)$ olur. Kenar koşulu $J_n(\omega a/c) = 0$ yalnızca şu frekanslara izin verir:
 $$ \omega_{n,k} = \frac{c}{a} \, j_{n,k} , \qquad n \ge 0 , \quad k \ge 1 . $$
-Bir telde frekanslar, en düşük frekansın $1, 2, 3, \dots$ katıdır ve sesin belirli bir perdesi vardır. Davulda ise en düşük frekansın $j_{n,k}/j_{0,1}$ katıdır, yani $1$, $1.593$, $2.136$, $2.295$, $2.653$, $2.917$ ve böyle devam eder. Bunlar tam sayı değildir. Bir davulun sesinin bir telden farklı olmasının nedeni budur. Zarın durgun kaldığı düğüm çizgileri, $l < k$ olmak üzere $r = a \, j_{n,l}/j_{n,k}$ çemberleri ve $\cos(n\theta) = 0$ olan $2n$ ışındır. @fig:frob-opening modlardan üçünü gösteriyor.
+Bir telde frekanslar, en düşük frekansın $1, 2, 3, \dots$ katıdır ve sesin belirli bir perdesi vardır. Davulda ise en düşük frekansın $j_{n,k}/j_{0,1}$ katıdır, yani $1$, $1.593$, $2.136$, $2.295$, $2.653$, $2.917$ ve böyle devam eder. Bunlar tam sayı değildir. Zarın durgun kaldığı düğüm çizgileri, $l < k$ olmak üzere $r = a \, j_{n,l}/j_{n,k}$ çemberleri ve $\cos(n\theta) = 0$ olan $2n$ ışındır. @fig:frob-opening modlardan üçünü gösteriyor.
 
 ::: check chk:frob-bessel-zeros
 1. $J_1$ fonksiyonunun ardışık sıfırlarının birbirinden en az $\pi$ uzak olduğunu gösterin ve bunu tabloda kontrol edin.

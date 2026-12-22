@@ -1,12 +1,12 @@
 ---
 title: Hermite ve Airy denklemleri
 source: content/N4-ordinary-differential-equations/06-series-solutions/03-frob-hermite-airy.md
-source_hash: "f6ce2396"
+source_hash: "7b97dfd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Polinom katsayılı iki denklem daha, bir seri çözümün yapabileceği iki şeyi gösterir. Hermite denkleminde seri, Legendre denkleminde olduğu gibi, bir parametrenin özel değerleri için sonlanır. Airy denkleminde seri hiçbir zaman sonlanmaz ve çözümler $t = 0$ noktasında karakter değiştirir.
+Polinom katsayılı iki denklem daha, bir seri çözümün yapabileceği iki şeyi gösterir. Hermite denkleminde seri, bir parametrenin özel değerleri için sonlanır. Airy denkleminde seri hiçbir zaman sonlanmaz ve çözümler $t = 0$ noktasında karakter değiştirir.
 
 ## Hermite denklemi
 
@@ -30,7 +30,7 @@ Diğer $\mu$ değerleri için iki seri de sonlanmaz. O zaman @eq:frob-hermite-re
 
 ## Airy denklemi
 
-Çözümleri bir noktanın bir yanında salınan, öbür yanında büyüyen ya da sönümlenen en basit denklem, **Airy denklemi** (Airy's equation) olarak bilinen $y'' = t y$ denklemidir. Işığı bir kostiğin yakınında, örneğin bir gökkuşağının parlak kenarının yakınında tanımlar ve $Q$'nun basit bir sıfırı yakınında her $y'' = Q(t) y$ denklemi için modeldir. Kısım 1, iki serisini bulmuştu: @eq:frob-airy-series, $y_1(0) = 1$, $y_1'(0) = 0$ olan $y_1$ ve $y_2(0) = 0$, $y_2'(0) = 1$ olan $y_2$.
+Çözümleri bir noktanın bir yanında salınan, öbür yanında büyüyen ya da sönümlenen en basit denklem, **Airy denklemi** (Airy's equation) olarak bilinen $y'' = t y$ denklemidir. Bu denklem, $Q$'nun basit bir sıfırı yakınında her $y'' = Q(t) y$ denklemi için modeldir. Kısım 1, bu denklemin iki serisi olan $y_1$ ve $y_2$'yi @eq:frob-airy-series içinde bulmuştu.
 
 Uygulamada kullanılan çözümler başka birleşimlerdir. Şunları alın:
 $$ c_1 = \frac{3^{-2/3}}{\Gamma(\frac23)} = 0.355028\ldots , \qquad c_2 = \frac{3^{-1/3}}{\Gamma(\frac13)} = 0.258819\ldots , $$
@@ -38,13 +38,13 @@ burada $\Gamma$, N1'deki [[gamma-function|gama fonksiyonudur]]. Airy fonksiyonla
 $$ \mathrm{Ai} = c_1 y_1 - c_2 y_2 , \qquad \mathrm{Bi} = \sqrt{3} \, ( c_1 y_1 + c_2 y_2 ) . $$ {#eq:frob-ai-bi}
 Wronskiyenleri, $\Gamma(\frac13) \Gamma(\frac23) = 2\pi/\sqrt{3}$ yansıma formülü gereğince $W(\mathrm{Ai}, \mathrm{Bi}) = 2\sqrt{3} \, c_1 c_2 = 1/\pi$'dir. Çarpanlar, $+\infty$ yanındaki davranışa göre seçilmiştir: $\mathrm{Ai}$, orada bir çarpan farkıyla sönümlenen çözümdür. $\mathrm{Bi}$ ise $t < 0$ yanında $\mathrm{Ai}$ ile aynı büyüklükte olan büyüyen bir çözümdür.
 
-İki rejim denklemden okunabilir. $t > 0$ için katsayı pozitiftir ve bir çözüm pozitif olduğu yerde dışbükeydir. Bir $t_0 > 0$ noktasında pozitif ve artan olan bir çözüm öyle kalır ve büyür. $t < 0$ için denklem $y'' + |t| y = 0$ olur. Bu, frekansı $\sqrt{|t|}$ olup sola doğru artan bir osilatördür. Sıfırlar birbirine yaklaşır ve genlik azalır.
+İki rejim denklemden okunabilir. $t > 0$ için pozitif bir çözüm dışbükeydir, bu yüzden bir $t_0 > 0$ noktasında pozitif ve artan olan bir çözüm öyle kalır ve büyür. $t < 0$ için denklem $y'' + |t| y = 0$ olur. Bu, frekansı $\sqrt{|t|}$ olup sola doğru artan bir osilatördür. Bu yüzden sıfırlar birbirine yaklaşır ve genlik azalır.
 
 Kesin biçimler, N23'ün geliştirdiği asimptotik açılımlar teorisinden gelir. $\zeta = \frac23 t^{3/2}$ olmak üzere, $t \to +\infty$ için şu bağıntılar geçerlidir:
 $$ \mathrm{Ai}(t) \sim \frac{e^{-\zeta}}{2 \sqrt{\pi} \, t^{1/4}} , \qquad \mathrm{Bi}(t) \sim \frac{e^{\zeta}}{\sqrt{\pi} \, t^{1/4}} , $$ {#eq:frob-airy-plus}
 ve
 $$ \mathrm{Ai}(-t) \sim \frac{\cos(\zeta - \frac{\pi}{4})}{\sqrt{\pi} \, t^{1/4}} , \qquad \mathrm{Bi}(-t) \sim -\frac{\sin(\zeta - \frac{\pi}{4})}{\sqrt{\pi} \, t^{1/4}} , $$ {#eq:frob-airy-minus}
-burada $f \sim g$, $f/g \to 1$ demektir; salınan fonksiyonlar için ise farkın $t^{-1/4}$ ile karşılaştırıldığında küçük olduğu anlamına gelir [@olver2026, 9.7]. $\zeta$ üssü $\int_0^t \sqrt{s} \, ds$ integralidir: $y'' = t y$ denklemi her noktanın yakınında $\sqrt{t_0}$ hızıyla $y'' = t_0 y$ gibi davranır ve hızlar yol boyunca toplanır. @fig:frob-airy fonksiyonları bu biçimlerle karşılaştırıyor.
+burada $f \sim g$, $f/g \to 1$ demektir; salınan fonksiyonlar için ise farkın $t^{-1/4}$ ile karşılaştırıldığında küçük olduğu anlamına gelir [@olver2026, 9.7]. @fig:frob-airy fonksiyonları bu biçimlerle karşılaştırıyor.
 
 ::: figure fig:frob-airy {fig=n4-frob-airy width=0.9}
 $-12 \le t \le 2.5$ için $\mathrm{Ai}$ (sürekli çizgi) ve $\mathrm{Bi}$ (kesikli çizgi). $t < 0$ için @eq:frob-airy-minus içindeki $\pm 1/(\sqrt{\pi} \, |t|^{1/4})$ zarfı da ince çizgiyle gösterilmiştir. İki fonksiyon da zarfın içinde salınır ve sırayla ona değer. $t > 0$ için noktalı eğriler @eq:frob-airy-plus biçimleridir. Bu biçimlerin fonksiyonlara oranı $t$ büyüdükçe 1'e yakınsar. $t = 2.5$ noktasında biçimler fonksiyonlara $\%4$ yakınlıktadır.

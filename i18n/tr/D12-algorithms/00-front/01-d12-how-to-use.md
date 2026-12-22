@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/D12-algorithms/00-front/01-d12-how-to-use.md
-source_hash: "13ea2985"
+source_hash: "72d07fac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 Kitap, P1 Olasılık'ı ve dolayısıyla D1 Ayrık Matematik'i, N1 Analiz'i ve F1 İspatlar'ı bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kullandığı algoritmaların ardındaki ispatları isteyen programcılar için de yazılmıştır. D14 Hesaplama Karmaşıklığı, D15 Rastgele Algoritmalar ve C7 Kombinatoryal Optimizasyon bu kitaptan başlar.
 
-P1'e ve onun yoluyla D1, N1 ve F1'e ihtiyacınız var. Bu kitap onların bazı bölümlerini en çok kullanır. D1'den, asimptotikler ve algoritmalar üzerine Bölüm 16'yı, çizgeler, ağaçlar ve eşlemeler üzerine Bölüm 9 ile 12 arasını, ayrık olasılık üzerine Bölüm 15'i kullanır. P1'den, beklenen değer ve geometrik dağılım üzerine Bölüm 4 ve 5'i kullanır. N1'den toplamları ve integralleri, F1'den Bölüm 7'deki tümevarımla ispatları kullanır. Okuldan, Bölüm 3 için karmaşık düzlemdeki birim kökleri (S23, Bölüm 10) bilmeniz gerekir. Birçok okur D3 Çizge Teorisi'ni, F2 Mantık'ı ve A1 Doğrusal Cebir'i de okumuştur. Bu kitap onlara ihtiyaç duymaz ama onlarla nerede buluştuğunu söyler. Önce @sec:d12-are-you-ready içindeki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten kısmı gösterir, bu yüzden yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
+P1'e ve onun yoluyla D1, N1 ve F1'e ihtiyacınız var. Bu kitap onların bazı bölümlerini en çok kullanır. D1'den, asimptotikler ve algoritmalar üzerine Bölüm 16'yı, çizgeler, ağaçlar, eşlemeler ve boyamalar üzerine Bölüm 9 ile 13 arasını, ayrık olasılık üzerine Bölüm 15'i kullanır. P1'den, beklenen değer ve geometrik dağılım üzerine Bölüm 4 ve 5'i kullanır. N1'den toplamları ve integralleri, F1'den Bölüm 7'deki tümevarımla ispatları kullanır. Okuldan, Bölüm 3 için karmaşık düzlemdeki birim kökleri (S23, Bölüm 10) bilmeniz gerekir. Birçok okur D3 Çizge Teorisi'ni, F2 Mantık'ı ve A1 Doğrusal Cebir'i de okumuştur. Bu kitap onlara ihtiyaç duymaz ama onlarla nerede buluştuğunu söyler. Önce @sec:d12-are-you-ready içindeki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten kısmı gösterir, bu yüzden yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 

@@ -1,12 +1,12 @@
 ---
 title: Trigonometrik integraller ve değişken değiştirmeler
 source: content/N1-calculus/12-techniques/03-tech-trigonometric.md
-source_hash: "70a1a2a1"
+source_hash: "db29a039"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım boyunca Bölüm 16'daki sinüsü, kosinüsü ve $\pi$ sayısını kullanırız. Oradan dört bilgiye ihtiyacımız var: $\sin' = \cos$ ve $\cos' = -\sin$ (@thm:sin-cos-derivatives), $\sin^2 x + \cos^2 x = 1$ (@prop:sin-sq-add-cos-sq), toplam formülleri @eq:elem-addition ve $\sin 0 = 0$, $\sin(\pi/2) = 1$, $\cos(\pi/2) = 0$, $\sin \pi = 0$, $\cos \pi = -1$ değerleri (@prop:elem-periodic).
+Bölüm 16'dan, sinüs, kosinüs ve $\pi$ hakkında dört bilgiye ihtiyacımız var: $\sin' = \cos$ ve $\cos' = -\sin$ (@thm:sin-cos-derivatives), $\sin^2 x + \cos^2 x = 1$ (@prop:sin-sq-add-cos-sq), toplam formülleri @eq:elem-addition ve $\sin 0 = 0$, $\sin(\pi/2) = 1$, $\cos(\pi/2) = 0$, $\sin \pi = 0$, $\cos \pi = -1$ değerleri (@prop:elem-periodic).
 
 ## Sinüs ve kosinüsün kuvvetleri
 
@@ -22,11 +22,11 @@ Bu formüller çift kuvveti düşürür. Tek kuvvette ise değişken değiştirm
 
 $\sin(mx) \cos(nx)$, $\sin(mx) \sin(nx)$ ve $\cos(mx) \cos(nx)$ çarpımları toplam formülleriyle toplamlara dönüşür. Örneğin $2 \sin(mx) \sin(nx) = \cos((m - n)x) - \cos((m + n)x)$ olur. $m, n \ge 1$ tam sayıları için bu şunu verir:
 $$ \int_0^{2\pi} \sin(mx) \sin(nx) \, dx = \begin{cases} 0 & m \ne n , \\ \pi & m = n , \end{cases} $$ {#eq:tech-orthogonality}
-çünkü $k \ne 0$ olan her tam sayı için $\int_0^{2\pi} \cos(kx) \, dx = \big[ \sin(kx)/k \big]_0^{2\pi} = 0$ olur. Bu bilgi, sonraki bir cildin inceleyeceği Fourier serilerinin başlangıcıdır.
+çünkü $k \ne 0$ olan her tam sayı için $\int_0^{2\pi} \cos(kx) \, dx = \big[ \sin(kx)/k \big]_0^{2\pi} = 0$ olur.
 
 ## İki kez kısmi integrasyon
 
-Bölüm 11, $e^x \sin x$ integralini vaat etmişti. $f = \sin$ ve $g' = \exp$ ile kısmi integrasyon, kosinüslü bir integral verir. İkinci bir kısmi integrasyon, başladığımız integrali geri getirir ve onu çözeriz.
+Bölüm 11, $e^x \sin x$ integralini vaat etmişti. İki kısmi integrasyon, başladığımız integrali geri getirir ve onu çözeriz.
 
 ::: example ex:tech-exp-sine (Üstel fonksiyon çarpı sinüsün integrali)
 $I = \int_0^\pi e^x \sin x \, dx$ ve $J = \int_0^\pi e^x \cos x \, dx$ olsun. $g = \exp$ alarak (@thm:exp-derivative) @thm:integration-by-parts ile şunu elde ederiz:
@@ -38,7 +38,7 @@ Aynı adımlar $[0, x]$ üzerinde uygulanırsa $\frac12 e^x (\sin x - \cos x)$ t
 
 ## x = sin θ değişken değiştirmesi
 
-Yarıçapı 1 olan bir dairenin alanı $\pi$'dir. İntegral diliyle bunun dörtte birinin alanı $\int_0^1 \sqrt{1 - x^2} \, dx$ olur ve bunun $\pi/4$ olması gerekir. İntegrandın tablodaki hiçbir ters türevi yoktur. $x = \sin \theta$ değişken değiştirmesi karekökü ortadan kaldırır, çünkü $1 - \sin^2 \theta = \cos^2 \theta$ olur. @fig:tech-trig-substitution bunun arkasındaki üçgeni gösterir.
+Yarıçapı 1 olan dairenin dörtte birinin alanı $\int_0^1 \sqrt{1 - x^2} \, dx$ olur ve bunun $\pi/4$ olması gerekir. İntegrandın tablodaki hiçbir ters türevi yoktur. $x = \sin \theta$ değişken değiştirmesi karekökü ortadan kaldırır, çünkü $1 - \sin^2 \theta = \cos^2 \theta$ olur. @fig:tech-trig-substitution bunun arkasındaki üçgeni gösterir.
 
 ::: figure fig:tech-trig-substitution {fig=n1-trig-substitution width=1}
 (a) Birim çember üzerindeki $(\cos \theta, \sin \theta)$ noktası, $\theta = 0.7$ için. Hipotenüsü 1 olan dik üçgende $\theta$'nın karşısındaki kenar $x = \sin \theta \approx 0.644$, öbür kenar $\sqrt{1 - x^2} = \cos \theta \approx 0.765$ olur. (b) Dörtte bir daire, $[0, 1]$ üzerinde $\sqrt{1 - x^2}$ eğrisinin altındaki bölge olarak. Alanı $\int_0^1 \sqrt{1 - x^2} \, dx = \pi/4 \approx 0.785$ olur.

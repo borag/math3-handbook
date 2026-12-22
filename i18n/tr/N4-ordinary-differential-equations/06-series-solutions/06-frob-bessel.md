@@ -1,14 +1,14 @@
 ---
 title: Bessel denklemi
 source: content/N4-ordinary-differential-equations/06-series-solutions/06-frob-bessel.md
-source_hash: "cf28f775"
+source_hash: "3dea63bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $\nu \ge 0$ bir sabit olmak üzere şu denkleme $\nu$ mertebesinden **Bessel denklemi** (Bessel's equation) denir:
 $$ x^2 y'' + x y' + (x^2 - \nu^2) \, y = 0 , \qquad x > 0 , $$ {#eq:frob-bessel}
-Bu denklemde değişken için $x$ yazmak olağandır. Laplace operatörü kutupsal ya da silindirik koordinatlarda değişkenlerine ayrıldığında ortaya çıkar: @sec:frob-bessel-zeros kısmındaki titreşen davul, bir silindirdeki ısı ve bir borudaki dalgalar için. $\mathbb{R}$ içindeki tek tekil noktası $0$'dır. @ex:frob-singular-kinds gereğince bu nokta düzgün bir tekil noktadır, indis polinomu $F(r) = r^2 - \nu^2$ ve üsleri $\pm \nu$'dür.
+Bu denklemde değişken için $x$ yazmak olağandır. Laplace operatörü kutupsal ya da silindirik koordinatlarda değişkenlerine ayrıldığında ortaya çıkar, örneğin @sec:frob-bessel-zeros kısmındaki titreşen davul için. $\mathbb{R}$ içindeki tek tekil noktası $0$'dır. @ex:frob-singular-kinds gereğince bu nokta düzgün bir tekil noktadır, indis polinomu $F(r) = r^2 - \nu^2$ ve üsleri $\pm \nu$'dür.
 
 ## Birinci tür Bessel fonksiyonları
 
@@ -45,7 +45,7 @@ Sınırlı bir fonksiyon ile sınırsız bir fonksiyon birbirinin katı olamaz, 
 $$ J_{-n}(x) = \sum_{l \ge 0} \frac{(-1)^{n + l}}{(n + l)! \, l!} \Big( \frac{x}{2} \Big)^{2l + n} = (-1)^n J_n(x) . $$
 :::
 
-Üsleri $\pm\nu$ bir tam sayı kadar farklı olan, yani $\nu = \frac12, \frac32, \dots$ olan tam sayı olmayan $\nu$ için teorem, logaritmasız iki bağımsız çözüm verir. Bu, @prop:frob-log-case önermesindeki $c = 0$ durumudur: tek indisli katsayılar sıfırdır ve tek olan $k = 2\nu$ adımında iki tarafta da $0$ vardır. Tam sayı $\nu = n$ için teorem yalnızca bir çözüm verir ve ikincisi için bir logaritma gerekir.
+Üsleri $\pm\nu$ bir tam sayı kadar farklı olan, yani $\nu = \frac12, \frac32, \dots$ olan tam sayı olmayan $\nu$ için teorem, logaritmasız iki bağımsız çözüm verir. Bu, @prop:frob-log-case önermesindeki $c = 0$ durumudur: tek indisli katsayılar sıfırdır ve tek olan $k = 2\nu$ adımında iki tarafta da $0$ vardır.
 
 $\nu = \frac12$ durumu basittir. @exr:lvar-normal-form, $x^{-1/2} \sin x$ ve $x^{-1/2} \cos x$ çözümlerini bulmuştu ve seri çarpanları verir.
 
@@ -64,8 +64,6 @@ $m$ üzerinden toplam $\sqrt{2/(\pi x)} \sin x$'tir.
 
 ## İndirgeme bağıntıları
 
-Komşu mertebelerin Bessel fonksiyonları türevlerle birbirine bağlanır.
-
 ::: proposition prop:frob-bessel-recurrence (Bessel fonksiyonlarının indirgeme bağıntıları)
 Gerçek $\nu$ ve $x > 0$ için
 $$ \big( x^\nu J_\nu(x) \big)' = x^\nu J_{\nu - 1}(x) , \qquad \big( x^{-\nu} J_\nu(x) \big)' = -x^{-\nu} J_{\nu + 1}(x) . $$ {#eq:frob-bessel-derivative}
@@ -82,15 +80,13 @@ $$ \frac{(-1)^m \, x^{2m - 1}}{2^{2m + \nu - 1} (m - 1)! \, \Gamma(m + \nu + 1)}
 bu da $-x^{-\nu} J_{\nu + 1}$ ifadesinin $m - 1$. terimidir. @eq:frob-bessel-derivative içindeki türevleri açınca $J_\nu' + \frac{\nu}{x} J_\nu = J_{\nu - 1}$ ve $J_\nu' - \frac{\nu}{x} J_\nu = -J_{\nu + 1}$ bulunur. Bu iki denklemin toplamı ve farkı @eq:frob-bessel-three-term eşitlikleridir. $\nu = 0$ için ikincisi $J_0' = -J_1$ verir.
 :::
 
-@eq:frob-bessel-three-term içindeki birinci bağıntı, $J_{n+1}$'i $J_n$ ve $J_{n-1}$'den hesaplar. @prop:frob-bessel-half ile birlikte bütün $J_{n + 1/2}$ fonksiyonlarını $\sin$, $\cos$ ve $x$'in kuvvetleri cinsinden verir. @fig:frob-bessel-j, $J_0$, $J_1$ ve $J_2$'yi çiziyor. Sönümlü dalgalar gibi salınırlar ve $J_0$ ile $J_1$'in sıfırları sırayla gelir.
+@eq:frob-bessel-three-term içindeki birinci bağıntı, $J_{n+1}$'i $J_n$ ve $J_{n-1}$'den hesaplar. @prop:frob-bessel-half ile birlikte bütün $J_{n + 1/2}$ fonksiyonlarını $\sin$, $\cos$ ve $x$'in kuvvetleri cinsinden verir. @fig:frob-bessel-j, $J_0$, $J_1$ ve $J_2$'yi çiziyor.
 
 ::: figure fig:frob-bessel-j {fig=n4-frob-bessel-j width=0.9}
 $0 \le x \le 20$ için $J_0$ (sürekli çizgi), $J_1$ (kesikli çizgi) ve $J_2$ (noktalı çizgi) Bessel fonksiyonları. $J_0(0) = 1$ iken $n \ge 1$ için $J_n$, $(x/2)^n / n!$ gibi başlar. Genlikler $x^{-1/2}$ gibi azalır ve ardışık sıfırlar arasındaki uzaklık $\pi$'ye yakınsar.
 :::
 
 ## Üreteç fonksiyon
-
-Tam sayı mertebeli $J_n$ fonksiyonları, iki değişkenli tek bir fonksiyonun katsayılarıdır.
 
 ::: example ex:frob-generating (Üreteç fonksiyon)
 $x > 0$ ve $z \ne 0$ için
@@ -100,8 +96,6 @@ $$ \sum_{m \ge 0} \frac{(-1)^m}{m! \, (n + m)!} \Big( \frac{x}{2} \Big)^{n + 2m}
 $n < 0$ için $z$ yerine $-1/z$ yazmak sol tarafı değiştirmez, bu yüzden $z^{n}$ katsayısı $(-1)^n J_{-n} = J_n$ olur. $z = 1$ için sol taraf $1$'dir. Tek $n$ için $J_{-n} = -J_n$ olduğundan tek terimler ikişer ikişer sadeleşir ve
 $$ 1 = J_0(x) + 2 J_2(x) + 2 J_4(x) + 2 J_6(x) + \cdots . $$ {#eq:frob-bessel-sum}
 :::
-
-[@watson1922, Kısım 2.1], @eq:frob-generating eşitliğini $J_n$'nin tanımı olarak alır ve seriyi ve denklemi ondan türetir.
 
 ## $J_n$'nin hesaplanması
 

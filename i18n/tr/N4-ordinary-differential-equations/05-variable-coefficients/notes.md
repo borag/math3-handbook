@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/notes.md
-source_hash: "c97296fa"
+source_hash: "850e5b32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

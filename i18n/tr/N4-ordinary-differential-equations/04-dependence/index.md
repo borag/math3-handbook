@@ -1,7 +1,7 @@
 ---
 title: "Başlangıç verilerine bağımlılık ve Grönwall eşitsizliği"
 source: content/N4-ordinary-differential-equations/04-dependence/index.md
-source_hash: "4009eb30"
+source_hash: "dbcf6b24"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Lorenz denklemlerinin @eq:dep-lorenz, birbirinden $10^{-8}$ uzaktaki iki başlan
 :::
 
 Bu bölümün teoremleri, resmin bir çelişki olmadığını söyler. Zamanın her sınırlı aralığında çözüm başlangıç değerine sürekli olarak bağlıdır; sağ taraf pürüzsüzse pürüzsüz olarak da bağlıdır. Araç, N1'in teklik için kullandığı Grönwall eşitsizliğidir. Bu eşitsizlik küçük bir farkın ne kadar hızlı büyüyebileceğini bir $e^{L t}$ çarpanıyla sınırlar; farkın uzun süre küçük kaldığını söylemez.
-
-Bölüm sürekli bağımlılığı ispatlar, bir çözümün başlangıç değerine göre türevini doğrusal bir sistemden, yani varyasyonel denklemden bulur ve pürüzsüz bir alanın akışının pürüzsüz olduğunu ispatlar. Liouville formülü bu türevin determinantını, dolayısıyla akış altında hacmin değişimini verir. Aynı tahminler bir sayısal yöntemin hatasını sınırlar ve adımlarını kendisi seçen bir çözücüye götürür. Son kısım Lorenz denklemlerine ve uzun bir hesaplamanın verebileceklerine döner.
 
 ## Hedefler
 

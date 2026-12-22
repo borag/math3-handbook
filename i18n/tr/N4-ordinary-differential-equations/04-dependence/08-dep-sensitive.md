@@ -1,12 +1,12 @@
 ---
 title: Hassas bağımlılık
 source: content/N4-ordinary-differential-equations/04-dependence/08-dep-sensitive.md
-source_hash: "94d2a221"
+source_hash: "d48d64b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümün teoremleri, zamanın her sınırlı aralığında geçerlidir. Başlangıç noktasındaki küçük bir değişiklik, verilen bir $T$ anına kadar çözümde küçük bir değişiklik verir. Küçük adımlı bir yöntem, $T$ anına kadar küçük bir hata yapar. İki sınır da $e^{LT}$ çarpanını içerir. Bu kısım, bu çarpanın gerçek olduğu bir denkleme bakar: çözümler üstel bir hızla birbirinden ayrılır, ama yine de sınırlı bir kümede kalır. Bölümün açılış resmi bu denklemin iki çözümünü göstermişti.
+Bu bölümün teoremleri verilen bir $T$ anına kadar geçerlidir ve sınırları $e^{LT}$ çarpanını içerir. Bu kısım, bu çarpanın gerçek olduğu bir denkleme bakar: çözümler üstel bir hızla birbirinden ayrılır, ama yine de sınırlı bir kümede kalır. Bölümün açılış resmi bu denklemin iki çözümünü göstermişti.
 
 ## Lorenz denklemleri
 
@@ -43,7 +43,7 @@ $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ koşulunu sağlayan $E
 Lorenz denklemlerinin $0 \le t \le 40$ için, çekicinin yakınındaki bir başlangıçtan çıkan ve $(x, z)$ düzleminde çizilen bir çözümü. Noktalar, çözümün sırayla çevresinde döndüğü, $z = 27$ olan $C_\pm$ denge noktalarını gösterir. Orijin üçüncü denge noktasıdır.
 :::
 
-Önerme, her çözümün $\{V \le M\}$ bölgesine girdiğini ve sınırlı kaldığını söyler. Hacim kaybıyla birlikte bu, çözümlerin hacmi $0$ olan sınırlı bir kümeye yığıldığı anlamına gelir. Bu kümeye Lorenz çekicisi denir ve resim onun bir kısmını gösterir. Biçimi N10 cildinin konusudur.
+Hacim kaybıyla birlikte önerme, çözümlerin hacmi $0$ olan sınırlı bir kümeye yığıldığı anlamına gelir. Bu kümeye Lorenz çekicisi denir ve resim onun bir kısmını gösterir. Biçimi N10 cildinin konusudur.
 
 ## İki başlangıç noktası
 

@@ -1,12 +1,12 @@
 ---
 title: Türevlenebilir bağımlılık
 source: content/N4-ordinary-differential-equations/04-dependence/04-dep-differentiable.md
-source_hash: "785a41b0"
+source_hash: "7ee231a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Önceki kısım, çözümün başlangıç değerine göre türevi için, türevin var olduğu varsayımı altında bir aday buldu. Bu kısım, $D_{\mathbf{x}} \mathbf{f}$ sürekli olduğunda türevin var olduğunu ispatlar. İspat, @lem:dep-near yönteminin ikinci kez kullanılmasıdır: iki çözümü karşılaştırırız, ama bu kez doğrusal yaklaşımla, ve kalanı Grönwall eşitsizliğiyle sınırlarız.
+Bu kısım, önceki kısımda bulunan türevin, $D_{\mathbf{x}} \mathbf{f}$ sürekli olduğunda var olduğunu ispatlar. İspat, @lem:dep-near yönteminin ikinci kez kullanılmasıdır: iki çözümü karşılaştırırız, ama bu kez doğrusal yaklaşımla, ve kalanı Grönwall eşitsizliğiyle sınırlarız.
 
 ## Teorem
 
@@ -73,7 +73,7 @@ $$ Z' = D_{\mathbf{x}} \mathbf{f}\big(t, \mathbf{x}(t), \boldsymbol{\mu}\big) Z 
 $\mathbf{x}' = \mathbf{f}(t, \mathbf{x}, \mathbf{m})$, $\mathbf{m}' = \mathbf{0}$ sisteminin sağ tarafı $(\mathbf{x}, \mathbf{m})$'ye göre $C^1$ sınıfındadır ve Jacobi matrisi $\begin{bmatrix} A(t) & B(t) \\ 0 & 0 \end{bmatrix}$'dir. Burada $A = D_{\mathbf{x}} \mathbf{f}$ ve $B = D_{\boldsymbol{\mu}} \mathbf{f}$ çözüm boyunca alınır. @thm:dep-differentiable gereğince çözümü, $(\boldsymbol{\xi}, \boldsymbol{\mu})$ başlangıç değerine göre $C^1$ sınıfındadır. $\mathbf{m}$'nin başlangıç değerine göre türev, varyasyonel denklemin çözümünün sağ blok sütunu $\begin{bmatrix} Z \\ W \end{bmatrix}$'dir ve başlangıç değeri $\begin{bmatrix} 0 \\ I \end{bmatrix}$'dir. Varyasyonel denklem $W' = 0$ verir, yani $W = I$ olur, sonra $Z' = AZ + B$ bulunur.
 :::
 
-@eq:dep-parameter-variational denklemi, kaynak terimli varyasyonel denklemdir. Çözümü, sabit durumda Bölüm 2'deki, genel durumda Bölüm 5'teki sabitlerin değişimi ile, kaynağın çözüm boyunca alınan ve doğrusal akışla ileri taşınan bir integralidir.
+@eq:dep-parameter-variational denklemi, kaynak terimli varyasyonel denklemdir.
 
 ::: example ex:dep-secular (Yanlış bir frekans)
 $x(0) = 1$, $x'(0) = 0$ olan $x'' = -\omega^2 x$ osilatörünün çözümü $x(t; \omega) = \cos \omega t$'dir. $\omega$'ya göre türevi şudur:

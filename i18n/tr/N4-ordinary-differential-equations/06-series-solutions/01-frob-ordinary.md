@@ -1,12 +1,12 @@
 ---
 title: Kuvvet serisi çözümleri
 source: content/N4-ordinary-differential-equations/06-series-solutions/01-frob-ordinary.md
-source_hash: "0fda378c"
+source_hash: "61ebe7cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 5, sürekli katsayılı bir doğrusal denklemin bütün aralıkta çözümlerinin bulunduğunu ispatladı, ama bu çözümler için bir formül vermedi. Katsayılar kuvvet serisi olduğunda çözümler de kuvvet serisidir ve katsayıları bir indirgeme bağıntısından çıkar. Bu kısım indirgeme bağıntısını bulur ve serinin, katsayıların serileri kadar uzağa yakınsadığını ispatlar.
+Bölüm 5, sürekli katsayılı bir doğrusal denklemin bütün aralıkta çözümlerinin bulunduğunu ispatladı, ama bu çözümler için bir formül vermedi. Katsayılar kuvvet serisi olduğunda çözümler de kuvvet serisidir ve katsayıları bir indirgeme bağıntısından çıkar.
 
 ## İndirgeme bağıntısı
 
@@ -79,7 +79,7 @@ for k := 0; k+2 < n; k++ {
 }
 ```
 
-Airy denklemi için $p = 0$ ve $q = -t$ olur. $60$ katsayı ve @ex:foe-airy örneğindeki $\mathrm{Ai}$ başlangıç değerleriyle paketin testleri $\mathrm{Ai}(1) = 0.135292416312881$ ve $\mathrm{Ai}(-2) = 0.227407428201686$ değerlerini bulur ve bütün basamaklar doğrudur. Her $t$ için yakınsayan bir seri, daha büyük $|t|$ için yine de daha çok terim ister. @fig:frob-partial-sums, kısmi toplamları Runge-Kutta yönteminden gelen çözümle karşılaştırıyor.
+Airy denklemi için $p = 0$ ve $q = -t$ olur. $60$ katsayı ve @ex:foe-airy örneğindeki $\mathrm{Ai}$ başlangıç değerleriyle paketin testleri $\mathrm{Ai}(1) = 0.135292416312881$ ve $\mathrm{Ai}(-2) = 0.227407428201686$ değerlerini bulur ve bütün basamaklar doğrudur. @fig:frob-partial-sums, kısmi toplamları Runge-Kutta yönteminden gelen çözümle karşılaştırıyor.
 
 ::: figure fig:frob-partial-sums {fig=n4-frob-partial-sums width=0.9}
 $-8 \le t \le 3$ için, $\mathrm{Ai}$ serisinin $6$, $12$ ve $24$ dereceye kadar kısmi toplamları (ince, noktalı ve kesikli çizgi), Runge-Kutta yönteminden gelen $\mathrm{Ai}$ ile (sürekli çizgi) karşılaştırılıyor. Her kısmi toplam $0$ yakınında $\mathrm{Ai}$'ye yakındır ve dereceyle büyüyen bir uzaklıkta ondan ayrılır. $6$, $12$ ve $24$ dereceli kısmi toplamlar, sırasıyla yaklaşık $t = -1.7$, $-2.8$ ve $-4.5$ noktalarına kadar $\mathrm{Ai}$'ye $0.02$ içinde kalır.

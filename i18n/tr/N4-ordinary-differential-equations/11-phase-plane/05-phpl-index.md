@@ -1,18 +1,18 @@
 ---
 title: Kapalı bir eğrinin indisi
 source: content/N4-ordinary-differential-equations/11-phase-plane/05-phpl-index.md
-source_hash: "5febabd7"
+source_hash: "b6a84434"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kapalı bir eğrinin çevresinde bir kez yürüyün ve alanın okunu izleyin. Başlangıca döndüğünüzde ok daha önceki yönü gösterir, yani tam sayıda tam dönüş yapmıştır. Poincaré bu sayıya eğrinin indisi dedi. Eğri, bir denge noktasından geçmediği sürece hareket ederken bu sayı değişmez. Bu yüzden indis, bir eğrinin içindeki denge noktalarını sezer ve @sec:phpl-equilibrium-index, kapalı bir yörüngenin içindeki denge noktalarını sezdiğini gösterir.
+Kapalı bir eğrinin çevresinde bir kez yürüyün ve alanın okunu izleyin. Başlangıca döndüğünüzde ok daha önceki yönü gösterir, yani tam sayıda tam dönüş yapmıştır. Bu sayı eğrinin indisidir. Eğri, bir denge noktasından geçmediği sürece hareket ederken bu sayı değişmez. Bu yüzden indis, bir eğrinin içindeki denge noktalarını sezer ve @sec:phpl-equilibrium-index, kapalı bir yörüngenin içindeki denge noktalarını sezdiğini gösterir.
 
 Bu kısımda ve sonraki kısımda, işe yaradığında $\mathbb{R}^2$ ile $\mathbb{C}$ özdeşleştirilir ve birim çember için $S^1$ yazılır. Kapalı eğri, $\gamma(0) = \gamma(1)$ olan sürekli bir $\gamma \colon [0, 1] \to \mathbb{R}^2$ dönüşümüdür.
 
 ## Sürekli bir açı
 
-$S^1$ üzerindeki bir noktanın açısı yalnızca $2\pi$'nin katları farkıyla belirlidir. Bir yol boyunca bu seçim sürekli yapılabilir ve o zaman başlangıç değeri seçildikten sonra tektir. Parçalı pürüzsüz eğriler için N2'deki @thm:winding-integer ispatı bu açıyı açı alanının eğrisel integrali olarak kurar. Biz bunu sürekli eğriler için istiyoruz ve ispat daha kısadır.
+$S^1$ üzerindeki bir noktanın açısı yalnızca $2\pi$'nin katları farkıyla belirlidir. Parçalı pürüzsüz eğriler için N2'deki @thm:winding-integer ispatı sürekli bir açıyı açı alanının eğrisel integrali olarak kurar. Biz bunu sürekli eğriler için istiyoruz ve ispat daha kısadır.
 
 ::: lemma lem:phpl-lift (Sürekli bir açı)
 $u \colon [0, 1] \to S^1$ sürekli olsun ve $\theta_0$, $u(0) = (\cos\theta_0, \sin\theta_0)$ olan bir sayı olsun. Her $s$ için $u(s) = (\cos\theta(s), \sin\theta(s))$ ve $\theta(0) = \theta_0$ olan tek bir sürekli $\theta \colon [0, 1] \to \mathbb{R}$ vardır.
@@ -44,7 +44,7 @@ Son biçimde $df$ ve $dg$, $f$ ve $g$'nin $W$ üzerindeki diferansiyelleridir ve
 
 ## Değişmezlik
 
-$\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ içinde, orijine uzaklıklarına kıyasla birbirine yakın kalan iki kapalı eğri aynı sayıda dolanır. Bir ağacın çevresinde tasmalı köpeğiyle yürüyen birini düşünün: tasma, kişinin ağaca uzaklığından kısaysa köpek ağacın çevresinde kişi kadar döner.
+Bir ağacın çevresinde tasmalı köpeğiyle yürüyen birini düşünün: tasma, kişinin ağaca uzaklığından kısaysa köpek ağacın çevresinde kişi kadar döner.
 
 ::: lemma lem:phpl-dog (Tasmalı köpek)
 $\alpha$ ve $\beta$, $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ içinde kapalı eğriler olsun ve her $s$ için $\lVert \beta(s) - \alpha(s) \rVert < \lVert \alpha(s) \rVert$ olsun. O zaman $\alpha$ ve $\beta$'nın $\mathbf{0}$ etrafındaki dolanım sayısı aynıdır.

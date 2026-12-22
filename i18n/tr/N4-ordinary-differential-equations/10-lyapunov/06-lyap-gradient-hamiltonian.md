@@ -1,12 +1,12 @@
 ---
 title: Gradyan ve Hamilton sistemleri
 source: content/N4-ordinary-differential-equations/10-lyapunov/06-lyap-gradient-hamiltonian.md
-source_hash: "43ae6cab"
+source_hash: "c57f2bbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çoğu sistem için bir Lyapunov fonksiyonu bulmak zordur. İki geniş sistem sınıfı ise yanında bir Lyapunov fonksiyonuyla gelir. Gradyan sisteminde alan, bir $V$ fonksiyonunun eğimi boyunca aşağı doğru işaret eder, bu yüzden $V$ her çözüm boyunca azalır. Hamilton sisteminde alan, bir $H$ fonksiyonunun düzey kümeleri boyunca ilerler, bu yüzden $H$ sabit kalır. Sarkaç ikinci sınıfa aittir ve sürtünme onu birinci sınıfa doğru iter.
+İki geniş sistem sınıfı, yanında bir Lyapunov fonksiyonuyla gelir. Gradyan sisteminde alan, bir $V$ fonksiyonunun eğimi boyunca aşağı doğru işaret eder, bu yüzden $V$ her çözüm boyunca azalır. Hamilton sisteminde alan, bir $H$ fonksiyonunun düzey kümeleri boyunca ilerler, bu yüzden $H$ sabit kalır. Sarkaç ikinci sınıfa aittir ve sürtünme onu birinci sınıfa doğru iter.
 
 ## Gradyan sistemleri
 
@@ -58,7 +58,7 @@ $V = x_1^4 - 2 x_1^2 + x_2^2$ fonksiyonunun gradyan sistemi. $V$'nin düzey eğr
 
 ## Hamilton sistemleri
 
-$n = 2m$ olsun ve $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ yazın, burada $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. Mekanikte $\mathbf{u}$ konumları, $\mathbf{v}$ momentumları tutar. $0$ ve $I$ blokları $m \times m$ boyutlu olmak üzere şu matris olsun:
+$n = 2m$ olsun ve $\mathbf{x} = (\mathbf{u}, \mathbf{v})$ yazın, burada $\mathbf{u}, \mathbf{v} \in \mathbb{R}^m$. $0$ ve $I$ blokları $m \times m$ boyutlu olmak üzere şu matris olsun:
 $$ J = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix} , $$
 O zaman $J^{\mathsf T} = -J$ olur.
 
@@ -104,8 +104,6 @@ $\mathbf{0}$ noktasında doğrusallaştırma $x_1' = x_2$, $x_2' = x_1$ olur ve 
 ::: figure fig:lyap-hamiltonian {fig=n4-lyap-hamiltonian width=1.0}
 $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$ fonksiyonunun Hamilton sistemi. Yörüngeler, iki kuyunun içinde $H = -0.2$ ve $-0.1$, her ikisini çevreleyen $H = 0.15$ ve $0.6$ düzey eğrileridir. Saat yönünde ilerlerler. $H = 0$ sekizi (vurgu renginde), $\mathbf{0}$ noktasındaki eyerden ve $t \to \infty$ ile $t \to -\infty$ iken ona yakınsayan iki yörüngeden oluşur.
 :::
-
-Sürtünme, bir Hamilton sistemini $H$'nin azaldığı bir sisteme dönüştürür. @ex:lyap-damped-pendulum içindeki sönümlü sarkaç için $\dot H = -b x_2^2$ olur ve kararlı denge noktası asimptotik kararlı hâle gelir.
 
 ::: pitfall pit:lyap-euler-energy (Sayısal bir yöntem kararlılığı değiştirebilir)
 Bir Hamilton sisteminin hesaplanmış yörüngesi $H$'yi sabit tutmak zorunda değildir. $x_1' = x_2$, $x_2' = -x_1$ için $h$ adımlı Euler yönteminin bir adımı $(x_1, x_2)$ noktasını $(x_1 + h x_2, x_2 - h x_1)$ noktasına götürür. Kısa bir hesap $(x_1 + h x_2)^2 + (x_2 - h x_1)^2 = (1 + h^2)(x_1^2 + x_2^2)$ verir. Böylece hesaplanan noktalar dışa doğru spiral çizer ve kararlı merkez kararsız görünür. Klasik Runge-Kutta yöntemi (@alg:foe-rk4) $H$'yi çok daha az değiştirir ama onu da tam olarak korumaz. Hesaplanmış bir yörüngenin resmine güvenmeden önce yörünge boyunca $H$'nin değerini kontrol edin.

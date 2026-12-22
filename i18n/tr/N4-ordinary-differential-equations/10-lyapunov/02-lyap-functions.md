@@ -1,14 +1,14 @@
 ---
 title: Lyapunov fonksiyonları
 source: content/N4-ordinary-differential-equations/10-lyapunov/02-lyap-functions.md
-source_hash: "b3dd0dfc"
+source_hash: "a505e456"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @eq:exu-pendulum sarkacının, yani $x_1' = x_2$, $x_2' = -\sin x_1$ sisteminin, temel fonksiyonlarla yazılan bir çözümü yoktur. Yine de en alçak konumunun kararlı olduğunu görebiliriz. $E(\mathbf{x}) = \frac12 x_2^2 + 1 - \cos x_1$ enerjisi her çözüm boyunca sabittir, çünkü şu eşitlik geçerlidir:
 $$ \frac{d}{dt} E(\mathbf{x}(t)) = x_2 x_2' + \sin x_1 \, x_1' = -x_2 \sin x_1 + x_2 \sin x_1 = 0 . $$
-Orijinin yakınında $E$, $\mathbf{0}$ dışında pozitiftir ve küçük düzey eğrileri $\mathbf{0}$ çevresinde kapalı eğrilerdir. Küçük bir düzey eğrisinden başlayan çözüm o eğri üzerinde kalır, dolayısıyla $\mathbf{0}$ yakınında kalır. Lyapunov'un fikri bu akıl yürütmeyi korumak ve fiziği bırakmaktır. Denge noktasında kesin bir minimumu olan ve çözümler boyunca artmayan her fonksiyon aynı işi görür ve çözümler için bir formüle ihtiyacımız olmaz.
+Orijinin yakınında $E$, $\mathbf{0}$ dışında pozitiftir ve küçük düzey eğrileri $\mathbf{0}$ çevresinde kapalı eğrilerdir. Küçük bir düzey eğrisinden başlayan çözüm o eğri üzerinde kalır, dolayısıyla $\mathbf{0}$ yakınında kalır. Lyapunov'un fikri bu akıl yürütmeyi korumak ve fiziği bırakmaktır. Denge noktasında kesin bir minimumu olan ve çözümler boyunca artmayan her fonksiyon aynı işi görür.
 
 ## Çözümler boyunca türev
 
@@ -26,7 +26,7 @@ $$ \dot V = 2 a x_1 (-x_1 - 2 x_1 x_2) + 2 b x_2 (-x_2 + x_1^2) = -2 a x_1^2 - 2
 Üçüncü dereceden terim her iki işareti de alabilir, bu yüzden onu yok etmek için $b = 2a$ seçeriz. $a = 1$ ile $V = x_1^2 + 2 x_2^2$ ve $\dot V = -2 x_1^2 - 4 x_2^2 = -2V$ elde ederiz. @eq:lyap-chain denklemine göre her çözüm boyunca $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ olur.
 :::
 
-@fig:lyap-level-sets, $\dot V < 0$ koşulunun bir resimde ne anlama geldiğini gösteriyor. $V$'nin düzey eğrileri elipslerdir ve her elips üzerinde alan içeri doğru bakar. Böylece bir çözüm her elipsi dıştan içe doğru bir kez geçer ve bir daha geri dönmez.
+@fig:lyap-level-sets içinde $V$'nin düzey eğrileri elipslerdir ve her elips üzerinde alan içeri doğru bakar. Böylece bir çözüm her elipsi dıştan içe doğru bir kez geçer ve bir daha geri dönmez.
 
 ::: figure fig:lyap-level-sets {fig=n4-lyap-level-sets width=1.0}
 @eq:lyap-level-system sistemi ve $\dot V = -2V$ olan $V = x_1^2 + 2 x_2^2$. Solda: $V = 0.5$, $1$, $2$ ve $3$ elipsleri ve her birinin on iki noktasında alanın yönü. Her ok elipsin içine bakar. Sağda: $V = 3.5$ elipsinin sekiz noktasından başlayan yörüngeler daha küçük elipsleri içeri doğru geçer.
@@ -44,7 +44,7 @@ $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin bir denge noktas
 ::: lean def:lyap-function
 :::
 
-Birinci koşul, $V$'nin $\mathbf{p}$'de $0$ değeriyle kesin bir minimumu olduğunu söyler. $\mathbf{p}$'de kesin minimumu olan bir fonksiyondan $\mathbf{p}$'deki değerini çıkardığımızda böyle bir $V$ elde ederiz ve $\dot V$ değişmez. $U$ kümesi küçük olabilir: yalnızca $\mathbf{p}$ yakınındaki davranış önemlidir.
+Birinci koşul, $V$'nin $\mathbf{p}$'de $0$ değeriyle kesin bir minimumu olduğunu söyler. $\mathbf{p}$'de kesin minimumu olan bir fonksiyondan $\mathbf{p}$'deki değerini çıkardığımızda böyle bir $V$ elde ederiz ve $\dot V$ değişmez.
 
 ::: theorem thm:lyap-stability (Lyapunov kararlılık teoremi)
 $\mathbf{f}$, $W \subseteq \mathbb{R}^n$ açık kümesinde $C^1$ sınıfından olsun ve $\mathbf{p} \in W$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin bir denge noktası olsun. $\mathbf{f}$'nin $\mathbf{p}$ noktasında bir Lyapunov fonksiyonu varsa $\mathbf{p}$ kararlı bir denge noktasıdır.
@@ -59,8 +59,6 @@ $\boldsymbol{\xi} \in B_\delta$ olsun ve $\mathbf{x}(t) = \varphi_t(\boldsymbol{
 
 Demek ki çözüm $t \ge 0$ için $\overline{B}_\varepsilon \subseteq W$ kompakt kümesinde kalır. $[0, T] \times \overline{B}_\varepsilon$ kompakt kümelerine uygulanan @thm:exu-blowup gereğince çözüm tüm $t \ge 0$ için vardır. İddiayla birlikte bu, @eq:lyap-stable ifadesidir.
 :::
-
-İspat $\delta$'yı yalnızca $V$'den bulur. Böylece bir Lyapunov fonksiyonu açık sınırlar verir: $V < m$ olan yerden başlayan bir çözüm $B_\varepsilon$ içinde kalır.
 
 ## Örnekler
 
@@ -77,8 +75,6 @@ $x_1' = x_2$, $x_2' = -x_1 - x_2^3$ sistemini alın. $\mathbf{0}$'daki doğrusal
 $$ \dot V = 2 x_1 x_2 + 2 x_2 (-x_1 - x_2^3) = -2 x_2^4 \le 0 . $$
 Yani $V$, $U = \mathbb{R}^2$ üzerinde bir Lyapunov fonksiyonudur ve $\mathbf{0}$ kararlıdır. Üçüncü dereceden terim zayıf bir sürtünme gibi davranır. $x_1$ ekseni üzerinde $\dot V = 0$ olduğundan bu, çözümlerin $\mathbf{0}$'a yakınsadığını henüz göstermez. Yakınsarlar: bunu @exr:lyap-cubic-friction gösterir.
 :::
-
-Mekanik bir sistemde ilk aday enerjidir. Başka sistemlerde ikinci aday, @ex:lyap-find-quadratic örneğindeki gibi katsayıları bilinmeyen bir kuadratik formdur. Kısım 10.4, doğrusallaştırmasının tüm özdeğerleri sol yarı düzlemde olan bir denge noktasının yakınında kuadratik formun her zaman işe yaradığını gösterir. Bunun ötesinde genel bir yöntem yoktur ve bir Lyapunov fonksiyonu bulmak çoğu kez bir ispatın zor kısmıdır.
 
 ::: pitfall pit:lyap-not-definite (Pozitif olmayan bir fonksiyon)
 $\dot V \le 0$ koşulu tek başına hiçbir şeyi ispatlamaz. $x_1' = -x_1$, $x_2' = x_2$ eyeri için $V = x_1^2$ fonksiyonu için $\dot V = -2 x_1^2 \le 0$ olur, ama orijin kararsızdır. Fonksiyon 1. koşulu sağlamaz, çünkü her $x_2$ için $V(0, x_2) = 0$'dır. @def:lyap-function tanımının her iki koşulunu da, yalnızca eksenler üzerinde değil, $\mathbf{p}$'nin bütün bir komşuluğunda kontrol edin.

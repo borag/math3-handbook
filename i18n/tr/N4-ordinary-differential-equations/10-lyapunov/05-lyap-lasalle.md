@@ -1,12 +1,12 @@
 ---
 title: LaSalle değişmezlik ilkesi
 source: content/N4-ordinary-differential-equations/10-lyapunov/05-lyap-lasalle.md
-source_hash: "07563e40"
+source_hash: "1ebb5e06"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sönümlü sarkaç $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$ için enerji $\dot E = -b x_2^2$ koşulunu sağlar ve bu ifade bütün $x_1$ ekseni üzerinde sıfır olur. Bu yüzden $E$ kesin bir Lyapunov fonksiyonu değildir ve @thm:lyap-asymptotic uygulanamaz. @fig:lyap-opening yine de ne olduğunu gösteriyor: enerji, çözüm $x_1$ eksenini kestiği anlarda düz basamaklarla azalır. Bir çözüm eksen üzerinde kalamaz, çünkü alan, denge noktaları dışında ekseni keser. Böylece enerji düşmeye devam eder ve çözüm $\mathbf{0}$'a yakınsar. LaSalle değişmezlik ilkesi bu düşünceyi bir teoreme çevirir: bir çözüm, $\dot V = 0$ kümesinin içinde tam bir yörüngenin kalabildiği kısmına yakınsar.
+Sönümlü sarkaç $x_1' = x_2$, $x_2' = -\sin x_1 - b x_2$ için enerji $\dot E = -b x_2^2$ koşulunu sağlar ve bu ifade bütün $x_1$ ekseni üzerinde sıfır olur. Bu yüzden @thm:lyap-asymptotic uygulanamaz. @fig:lyap-opening içinde enerji yine de azalır ve çözüm $x_1$ eksenini kestiğinde düz basamaklar oluşur. Bir çözüm eksen üzerinde kalamaz, çünkü alan, denge noktaları dışında ekseni keser. Böylece enerji düşmeye devam eder ve çözüm $\mathbf{0}$'a yakınsar. LaSalle değişmezlik ilkesi bu düşünceyi bir teoreme çevirir: bir çözüm, $\dot V = 0$ kümesinin içinde tam bir yörüngenin kalabildiği kısmına yakınsar.
 
 ## Bir çözümün limit noktaları
 

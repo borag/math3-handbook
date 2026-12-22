@@ -1,12 +1,12 @@
 ---
 title: Kararsızlık ve Lyapunov fonksiyonu arayışı
 source: content/N4-ordinary-differential-equations/10-lyapunov/07-lyap-instability.md
-source_hash: "9e76f750"
+source_hash: "9d75b87b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir Lyapunov fonksiyonu kararlılığı ispatlar. Kararsızlığı ispatlamak için, $\mathbf{p}$ yakınındaki çözümler boyunca artan bir fonksiyona ihtiyacımız vardır. Bu artış, çözümlerin $\mathbf{p}$'ye istediğimiz kadar yakın noktalardan girebildiği bir bölgede olmalıdır. Chetaev teoremi bunu tam olarak ifade eder. Kısmın sonunda, bu bölümdeki yöntemlerin çekim havzasında verdiği bölgeleri doğrudan bir hesapla karşılaştırır.
+Kararsızlığı ispatlamak için, $\mathbf{p}$ yakınındaki çözümler boyunca artan bir fonksiyona ihtiyacımız vardır. Bu artış, çözümlerin $\mathbf{p}$'ye istediğimiz kadar yakın noktalardan girebildiği bir bölgede olmalıdır. Chetaev teoremi bunu tam olarak ifade eder. Kısmın sonunda, bu bölümdeki yöntemlerin çekim havzasında verdiği bölgeleri doğrudan bir hesapla karşılaştırırız.
 
 ## Chetaev teoremi
 

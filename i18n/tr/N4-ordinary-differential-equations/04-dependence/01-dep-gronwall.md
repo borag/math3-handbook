@@ -1,7 +1,7 @@
 ---
 title: Grönwall eşitsizliği
 source: content/N4-ordinary-differential-equations/04-dependence/01-dep-gronwall.md
-source_hash: "1a549222"
+source_hash: "157e4ba2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -9,8 +9,6 @@ reviewed_by: ""
 N1, $u(t) \le C + L \int_{a}^t u$ koşulunu sağlayan sürekli bir $u \ge 0$ fonksiyonunun en çok $C e^{L(t - a)}$ olduğunu ispatladı (@thm:gronwall). $C$ sabiti ve $L$ sabiti bu bölüm için fazla katıdır. Bozulmuş denklemlerin iki çözümünün farkı, $t$ ile büyüyen fazladan bir terim içeren bir eşitsizliği sağlar. Bir çözümün türevi ise çözüm boyunca değişen bir katsayı içeren bir eşitsizliği sağlar. Bu kısım genel biçimi ispatlar.
 
 ## İntegral biçimi
-
-Varsayım, $u$ fonksiyonunun verilen bir fonksiyon ile $u$'nun kendisinin bir integralinin toplamıyla sınırlı olduğunu söyler. Sonuç, $u$'yu sağ taraftan kaldırır.
 
 ::: theorem thm:dep-gronwall (Grönwall eşitsizliği)
 $u$, $\alpha$ ve $\beta$ fonksiyonları $[a, b]$ üzerinde sürekli olsun, $\beta \ge 0$ olsun ve şu eşitsizlik sağlansın:
@@ -59,8 +57,6 @@ $$ w(t) \le C + \frac{\varepsilon}{L} + L \int_a^t u(s) \, ds + \varepsilon (t -
 
 ::: lean cor:dep-gronwall-affine
 :::
-
-Küçük bir $L$ için @eq:dep-gronwall-affine sınırı, $L = 0$ olduğunda varsayımın verdiği $C + \varepsilon (t - a)$ sınırına yakındır. Gerçekten de $L \to 0$ iken $(e^{Lx} - 1)/L \to x$ olur.
 
 ## Diferansiyel biçim
 

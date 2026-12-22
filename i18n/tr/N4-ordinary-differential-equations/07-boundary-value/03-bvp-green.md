@@ -1,7 +1,7 @@
 ---
 title: "Green fonksiyonu"
 source: content/N4-ordinary-differential-equations/07-boundary-value/03-bvp-green.md
-source_hash: "1519b0ad"
+source_hash: "93ffde31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,9 +45,9 @@ $Lu = Lv = 0$ olduğundan bu, $Ly = A \, Lv + B \, Lu + g = g$ verir. $t = a$ i�
 Sabit bir $s$ için $t \mapsto G(t, s)$ fonksiyonu $[a, s]$ üzerinde $u$'nun, $[s, b]$ üzerinde $v$'nin bir katıdır. Bu, denklemi ve koşulları verir. Türevin $t = s$ noktasındaki sıçraması $\frac{u(s) v'(s) - u'(s) v(s)}{W(s)} = 1$ olur.
 :::
 
-@eq:lvar-green formülündeki sabitlerin değişimi çekirdeği $s > t$ için sıfırdır: $t$ anındaki bir başlangıç değer probleminin çözümü yalnızca $t$'den önceki kuvvete bağlıdır. Bir sınır değer probleminin Green fonksiyonu ise köşegenin hiçbir yanında sıfır değildir. Çubuğun herhangi bir noktasındaki bir kaynak, her noktadaki sıcaklığı değiştirir.
+@eq:lvar-green formülündeki sabitlerin değişimi çekirdeği $s > t$ için sıfırdır: $t$ anındaki bir başlangıç değer probleminin çözümü yalnızca $t$'den önceki kuvvete bağlıdır. Bir sınır değer probleminin Green fonksiyonu ise köşegenin hiçbir yanında sıfır değildir.
 
-Teoremin son cümlesi fiziksel bir yorum verir. $g$, $s$ civarında yoğunlaşmışsa ve $\int g = 1$ ise $y$, $G(\cdot, s)$'ye yakındır. Demek ki $G(\cdot, s)$, $s$ noktasındaki birim kaynağa verilen tepkidir: $s$'nin iki yanında homojen denklemin bir çözümüdür ve eğimi $s$ noktasında $1$ kadar sıçrar. Bu, 1828'de Green'in bir iletkenin yakınındaki birim yükün elektrik potansiyeli için ortaya attığı düşünceydi [@green1828].
+Teoremin son cümlesi fiziksel bir yorum verir. $g$, $s$ civarında yoğunlaşmışsa ve $\int g = 1$ ise $y$, $G(\cdot, s)$'ye yakındır. Demek ki $G(\cdot, s)$, $s$ noktasındaki birim kaynağa verilen tepkidir.
 
 ## Tel ve çubuk
 
@@ -61,7 +61,7 @@ $$ \int_0^1 G_0(t, s) \, ds = (1 - t) \int_0^t s \, ds + t \int_t^1 (1 - s) \, d
 Bu, @ex:bvp-rod örneğindeki sıcaklıktır. $[a, b]$ aralığında $-y''$ için Green fonksiyonu, $t \le s$ için $G_0(t, s) = \frac{(t - a)(b - s)}{b - a}$, $s \le t$ için $\frac{(s - a)(b - t)}{b - a}$'dır ve $\int_a^b G_0(t, s) \, ds = \frac12 (t - a)(b - t)$ olur.
 :::
 
-@fig:bvp-green içindeki resim üç çadırı, @fig:bvp-green-3d içindeki resim ise $G_0$'ı bütün kare üzerinde düzey eğrileriyle gösterir. Çubukta $G_0(t, s)$, $s$ noktasından bir birim ısı girdiğinde $t$ noktasındaki sıcaklıktır. Birim gerilim altındaki bir telde ise, $s$ noktasındaki birim noktasal yük altında telin biçimidir. Köşe bununla açıklanır.
+@fig:bvp-green içindeki resim üç çadırı, @fig:bvp-green-3d içindeki resim ise $G_0$'ı bütün kare üzerinde düzey eğrileriyle gösterir. Birim gerilim altındaki bir telde $G_0(\cdot, s)$, $s$ noktasındaki birim noktasal yük altında telin biçimidir. Köşe bununla açıklanır.
 
 ::: figure fig:bvp-green {fig=n4-bvp-green width=1.0}
 $[0, 1]$ üzerinde $y(0) = y(1) = 0$ koşullarıyla $-y''$ için $G_0(t, s)$ Green fonksiyonu, $s = 0.2$, $0.5$ ve $0.8$ için $t$'nin fonksiyonu olarak. Her grafik, köşesi $t = s$ noktasında olan bir çadırdır. Orada yüksekliği $s(1 - s)$'dir ve eğimi $1$ kadar düşer.
@@ -96,7 +96,7 @@ Burada $W(s) P(s) = C$ olur.
 ::: lean prop:bvp-green-symmetric
 :::
 
-$g \mapsto y$ dönüşümü, çekirdeği sürekli olan $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ integral operatörüdür. @thm:asc-integral-operator gereğince $C[a, b]$ üzerinde bir kompakt operatördür ve önermeye göre simetriktir: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. Böylece $Ly = g$ sınır değer problemi $y = \mathcal{G} g$ ile denktir. $Ly + \lambda y = g$ problemi de @def:cmap-integral-equation tanımındaki türden bir [[integral-equation|integral denklemi]] olan $y + \lambda \mathcal{G} y = \mathcal{G} g$ olur. Bölüm 8, özdeğer teorisini bu operatör üzerine kurar.
+$g \mapsto y$ dönüşümü, çekirdeği sürekli olan $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ integral operatörüdür. @thm:asc-integral-operator gereğince $C[a, b]$ üzerinde bir kompakt operatördür ve önermeye göre simetriktir: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. $L y + \lambda y = g$ problemi, @def:cmap-integral-equation tanımındaki türden bir [[integral-equation|integral denklemi]] olan $y + \lambda \mathcal{G} y = \mathcal{G} g$ olur.
 
 ::: check chk:bvp-green
 1. @eq:bvp-green-tent kullanarak $[0, 1]$ üzerinde $y(0) = y(1) = 0$ koşullarıyla $-y'' = t$ denklemini çözün ve $y(\frac12)$ değerini bulun.

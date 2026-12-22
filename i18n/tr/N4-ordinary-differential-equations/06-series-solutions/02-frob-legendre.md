@@ -1,14 +1,14 @@
 ---
 title: Legendre denklemi
 source: content/N4-ordinary-differential-equations/06-series-solutions/02-frob-legendre.md
-source_hash: "71b89bda"
+source_hash: "282cc133"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $\lambda$ gerçek bir parametre olmak üzere şu denkleme **Legendre denklemi** (Legendre's equation) denir:
 $$ (1 - t^2) y'' - 2t y' + \lambda y = 0 $$ {#eq:frob-legendre}
-Bu denklem, küresel koordinatlardaki Laplace denkleminden gelir. Orada $t = \cos \theta$, eksenle yapılan açının kosinüsüdür ve N9 denklemi orada türetir. $\pm 1$ noktaları tekildir, kürenin kutuplarıdır. $0$ noktası ise @def:frob-ordinary-point tanımındaki anlamda bir adi noktadır ve bu kısım denklemi orada bir seriyle çözer.
+Bu denklem, küresel koordinatlardaki Laplace denkleminden gelir. Orada $t = \cos \theta$, eksenle yapılan açının kosinüsüdür ve N9 denklemi orada türetir. Bu kısım denklemi, adi nokta olan $0$ noktasında (@def:frob-ordinary-point) bir seriyle çözer.
 
 ## İndirgeme bağıntısı
 
@@ -26,7 +26,7 @@ $$ y(t) = t + \frac{t^3}{3} + \frac{t^5}{5} + \cdots = \frac12 \ln \frac{1 + t}{
 Bu ikinci çözüm, $(-1, 1)$ aralığının iki ucunda da sonsuza ıraksar. Bu çözüm $Q_0$'dır ve @ex:lvar-legendre-q örneğindeki $Q_1$ fonksiyonunun eşlikçisidir.
 :::
 
-Örnek genel kuralı gösterir. Seri sonlanmazsa katsayıları büyük $k$ için bir sabit çarpı $1/k$ gibi davranır ve çözümün $1$ ya da $-1$ noktasında logaritmik bir tekilliği olur. Bunu burada ispatlamıyoruz. Uygulamalarda $t = \cos \theta$ bütün $[-1, 1]$ aralığını dolaşır ve orada yalnızca polinom çözümler sınırlı kalır. Bölüm 8 bu konuya bir özdeğer problemi olarak döner: $\lambda = n(n + 1)$ değerleri özdeğerlerdir.
+Genel olarak, seri sonlanmazsa katsayıları büyük $k$ için bir sabit çarpı $1/k$ gibi davranır ve çözümün $1$ ya da $-1$ noktasında logaritmik bir tekilliği olur. Bunu burada ispatlamıyoruz. Uygulamalarda $t = \cos \theta$ bütün $[-1, 1]$ aralığını dolaşır ve orada yalnızca polinom çözümler sınırlı kalır. Bölüm 8 bu konuya bir özdeğer problemi olarak döner: $\lambda = n(n + 1)$ değerleri özdeğerlerdir.
 
 ## Legendre polinomları
 
@@ -43,7 +43,7 @@ $n = 0, 1, 2, \dots$ için @eq:frob-legendre denkleminin $\lambda = n(n + 1)$ ve
 
 İlk altısı şunlardır:
 $$ \begin{aligned} P_0 &= 1 , & P_1 &= t , & P_2 &= \tfrac12 (3t^2 - 1) , \\ P_3 &= \tfrac12 (5t^3 - 3t) , & P_4 &= \tfrac18 (35 t^4 - 30 t^2 + 3) , & P_5 &= \tfrac18 (63 t^5 - 70 t^3 + 15 t) . \end{aligned} $$
-$P_n$'nin çiftliği $n$'ninkiyle aynıdır ve derecesi $n$'dir. @fig:frob-legendre bunları çiziyor. Her $P_n$'nin $(-1, 1)$ içinde $n$ sıfırı vardır ve orada $|P_n| \le 1$ olur.
+$P_n$'nin çiftliği $n$'ninkiyle aynıdır ve derecesi $n$'dir, $[-1, 1]$ üzerinde de $|P_n| \le 1$ olur. @fig:frob-legendre bunları çiziyor.
 
 ::: figure fig:frob-legendre {fig=n4-frob-legendre width=0.9}
 $[-1, 1]$ üzerinde $P_0$'dan $P_5$'e kadar Legendre polinomları. Hepsinin $t = 1$'de değeri $1$, $t = -1$'de değeri $(-1)^n$'dir. $P_n$'nin $(-1, 1)$ içinde $n$ basit sıfırı vardır ve $P_n$ ile $P_{n+1}$'in sıfırları sırayla gelir.
@@ -70,8 +70,6 @@ Fonksiyonun testi yukarıdaki $P_5$'i ve $P_4(0) = \frac38$ değerini kontrol ed
 
 ## Rodrigues formülü
 
-$P_n$ için bir türev olarak kapalı bir biçim vardır.
-
 ::: proposition prop:frob-rodrigues (Rodrigues formülü)
 $n \ge 0$ için
 $$ P_n(t) = \frac{1}{2^n \, n!} \, \frac{d^n}{dt^n} (t^2 - 1)^n . $$ {#eq:frob-rodrigues}
@@ -89,7 +87,6 @@ $v = u^{(n)}$ için bu, $(t^2 - 1) v'' + 2t v' - n(n + 1) v = 0$ olur ve bu, $\l
 
 $(1 - t^2) y'' - 2t y'$ terimi $\big( (1 - t^2) y' \big)'$ türevidir, bu yüzden Legendre denklemi şöyle yazılabilir:
 $$ \big( (1 - t^2) P_n' \big)' + n(n + 1) P_n = 0 . $$ {#eq:frob-legendre-selfadjoint}
-Bu biçim, farklı $P_n$'ler arasında bir integral bağıntısı verir.
 
 ::: theorem thm:frob-legendre-orthogonal (Legendre polinomlarının ortogonalliği)
 $m \ne n$ için
@@ -107,7 +104,7 @@ Sol taraf, çarpım kuralına göre $(1 - t^2)(P_n' P_m - P_m' P_n)$ ifadesinin 
 
 Rodrigues formülü ve kısmi integrasyonla normlar bulunur:
 $$ \int_{-1}^{1} P_n(t)^2 \, dt = \frac{2}{2n + 1} , $$ {#eq:frob-legendre-norm}
-bunu @exr:frob-legendre-norm alıştırmasında göreceksiniz. A2'nin diliyle $P_n$'ler, $\langle f, g \rangle = \int_{-1}^1 f g \, dt$ iç çarpımı için polinomların ortogonal bir tabanıdır. $P_n$'nin derecesi $n$ olduğundan ve daha düşük dereceli bütün polinomlara ortogonal olduğundan, $P_n$'ler sabit çarpanlar farkıyla $1, t, t^2, \dots$ dizisinden Gram-Schmidt yöntemiyle elde edilir. $N$ dereceli bir $f$ polinomu, $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$ olmak üzere $\sum_{n \le N} c_n P_n$ biçimindedir.
+bunu @exr:frob-legendre-norm alıştırmasında göreceksiniz. A2'nin diliyle $P_n$'ler, $\langle f, g \rangle = \int_{-1}^1 f g \, dt$ iç çarpımı için polinomların ortogonal bir tabanıdır. $N$ dereceli bir $f$ polinomu, $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$ olmak üzere $\sum_{n \le N} c_n P_n$ biçimindedir.
 
 ::: check chk:frob-legendre
 1. @eq:frob-legendre-recurrence bağıntısını kullanarak $a_1 = 1$ değerinden $P_3$'ü bulun ve normalleştirin.

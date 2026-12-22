@@ -1,12 +1,12 @@
 ---
 title: Avcılar ve av hayvanları
 source: content/N4-ordinary-differential-equations/11-phase-plane/04-phpl-lotka-volterra.md
-source_hash: "50eb4f27"
+source_hash: "8301e841"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1920'li yıllarda Lotka ve Volterra, farklı nedenlerle, bir av ile bir avcının aynı modelini yazdılar. Lotka kimya alanından geliyordu ve periyodik davranış gösteren tepkimeler arıyordu. Volterra'dan ise biyolog D'Ancona, avlanmanın azaldığı Birinci Dünya Savaşı yıllarında Adriyatik'teki balık avında avcıların oranının neden arttığını açıklamasını istedi. Modelin bir ilk integrali vardır, bu yüzden @sec:phpl-conservative kısmındaki yöntemler uygulanır ve @sec:phpl-nullclines kısmındaki sıfır eğimli eğriler hareketin yönünü gösterir.
+1920'li yıllarda Lotka ve Volterra bir av ile bir avcının aynı modelini yazdılar. Volterra'dan biyolog D'Ancona, avlanmanın azaldığı Birinci Dünya Savaşı yıllarında Adriyatik'teki balık avında avcıların oranının neden arttığını açıklamasını istedi. Modelin bir ilk integrali vardır, bu yüzden @sec:phpl-conservative kısmındaki yöntemler uygulanır ve @sec:phpl-nullclines kısmındaki sıfır eğimli eğriler hareketin yönünü gösterir.
 
 ::: definition def:phpl-lotka-volterra (Lotka-Volterra sistemi)
 $a, b, c, d > 0$ olsun. $x, y \ge 0$ kapalı kadranı üzerinde tanımlı şu sisteme **Lotka-Volterra sistemi** (Lotka-Volterra system) denir:
@@ -32,7 +32,7 @@ $$ \frac1T \int_0^T x(t) \, dt = \frac{c}{d} , \qquad \frac1T \int_0^T y(t) \, d
 ::: proof
 $(0, \infty)$ üzerinde $\varphi(x) = dx - c \log x$ fonksiyonunun $\varphi''(x) = c/x^2 > 0$ türevi vardır, minimumunu $x = c/d$ noktasında alır ve $x \to 0$ ile $x \to \infty$ için sonsuza ıraksar. Aynısı, minimumunu $a/b$ noktasında alan $\psi(y) = by - a \log y$ için de geçerlidir. Yani $H = \varphi + \psi$ minimumu $h_0$'ı $\mathbf{p}$ noktasında alır ve her $h$ için $K_h = \{ H \le h \}$ kümesi $Q$ içinde kompakt bir alt kümedir.
 
-$\mathbf{x}$, $Q$ içindeki $\mathbf{q} \ne \mathbf{p}$ noktasından geçen bir çözüm olsun ve $h = H(\mathbf{q}) > h_0$ olsun. Çözüm, $K_h$ içinde kalan $H = h$ düzey kümesinde kalır, bu yüzden @thm:exu-blowup gereğince her zaman için vardır. $x = c/d$ ve $y = a/b$ sıfır eğimli eğrileri $Q$ bölgesini dört açık bölgeye ayırır. $a - by$ ve $dx - c$ çarpanlarının işaretleri, alanın $R_1 = \{ x > c/d , \, y < a/b \}$ içinde yukarı ve sağa, $R_2 = \{ x > c/d , \, y > a/b \}$ içinde yukarı ve sola, $R_3 = \{ x < c/d , \, y > a/b \}$ içinde aşağı ve sola, $R_4 = \{ x < c/d , \, y < a/b \}$ içinde aşağı ve sağa baktığını gösterir. Yani hareket $\mathbf{p}$ etrafında saat yönünün tersinedir. Çözüm sonraki bütün zamanlar için tek bir bölgede kalamaz. Kalsaydı @prop:phpl-monotone onu $K_h$ içindeki bir denge noktasına yakınsatırdı ve tek denge noktası, $H = h_0 \ne h$ olan $\mathbf{p}$ noktasıdır. $R_1$ içindeyken iki koordinat da artar, bu yüzden $R_1$'den ancak $\{ y = a/b , \, x > c/d \}$ yarı doğrusunu geçerek $R_2$'ye çıkabilir. Aynı biçimde $R_2$'den $R_3$'e, $R_3$'ten $R_4$'e ve $R_4$'ten tekrar $R_1$'e geçer. Her yarı doğruyu da keser, çünkü orada bir koordinatın türevi sıfır değildir.
+$\mathbf{x}$, $Q$ içindeki $\mathbf{q} \ne \mathbf{p}$ noktasından geçen bir çözüm olsun ve $h = H(\mathbf{q}) > h_0$ olsun. Çözüm, $K_h$ içinde kalan $H = h$ düzey kümesinde kalır, bu yüzden @thm:exu-blowup gereğince her zaman için vardır. $x = c/d$ ve $y = a/b$ sıfır eğimli eğrileri $Q$ bölgesini dört açık bölgeye ayırır. $a - by$ ve $dx - c$ çarpanlarının işaretleri, alanın $R_1 = \{ x > c/d , \, y < a/b \}$ içinde yukarı ve sağa, $R_2 = \{ x > c/d , \, y > a/b \}$ içinde yukarı ve sola baktığını gösterir. Alan, $R_3 = \{ x < c/d , \, y > a/b \}$ içinde aşağı ve sola, $R_4 = \{ x < c/d , \, y < a/b \}$ içinde aşağı ve sağa bakar. Yani hareket $\mathbf{p}$ etrafında saat yönünün tersinedir. Çözüm sonraki bütün zamanlar için tek bir bölgede kalamaz. Kalsaydı @prop:phpl-monotone onu $K_h$ içindeki bir denge noktasına yakınsatırdı ve tek denge noktası, $H = h_0 \ne h$ olan $\mathbf{p}$ noktasıdır. $R_1$ içindeyken iki koordinat da artar, bu yüzden $R_1$'den ancak $\{ y = a/b , \, x > c/d \}$ yarı doğrusunu geçerek $R_2$'ye çıkabilir. Aynı biçimde $R_2$'den $R_3$'e, $R_3$'ten $R_4$'e ve $R_4$'ten tekrar $R_1$'e geçer. Her yarı doğruyu da keser, çünkü orada bir koordinatın türevi sıfır değildir.
 
 Dolayısıyla çözüm, $\{ y = a/b , \, x > c/d \}$ yarı doğrusundan ayrıldıktan sonra ona geri döner. Bu yarı doğru üzerinde $H(x, a/b) = \varphi(x) + \psi(a/b)$ olur ve $\varphi$, $x > c/d$ için kesin artandır, bu yüzden $h$ düzeyi yarı doğruyu tek noktada keser. Böylece çözüm aynı noktaya döner ve @exr:exu-periodic gereğince periyodiktir. Her bölgede düzey kümesi, bir yarı doğrudan diğerine giden tek bir yaydır, çünkü orada $y$ bu yay boyunca $x$'in monoton bir fonksiyonudur ve çözüm yayın tamamı boyunca ilerler. Yani yörünge, düzey eğrisinin tamamıdır.
 
@@ -41,8 +41,6 @@ Ortalamalar için birinci denklemi $x$'e bölün: $(\log x)' = a - b y$. Bir per
 
 ::: lean thm:phpl-lotka-volterra
 :::
-
-Ortalamalar yörüngeye bağlı değildir. Büyük bir çevrim ile küçük bir çevrimin ortalama nüfusları aynıdır ve bunlar denge noktasının koordinatlarıdır.
 
 ::: example ex:phpl-lv-numbers (Hesaplanmış bir çevrim)
 $x' = x(2 - y)$, $y' = y(x - 1)$ sistemini alın. Burada $a = 2$ ve $b = c = d = 1$ olur ve $\mathbf{p} = (1, 2)$'dir. $\mathbf{p}$ noktasındaki Jacobi matrisi $\begin{pmatrix} 0 & -1 \\ 2 & 0 \end{pmatrix}$ matrisidir ve özdeğerleri $\pm i\sqrt2$'dir, bu yüzden küçük çevrimlerin periyotları $2\pi/\sqrt2 = 4.4429$'a yakındır. $x_0 = 1.1$, $1.5$, $2$, $3$ ve $4$ için $(x_0, 2)$ noktalarından geçen yörüngelerin periyotları $4.4455$, $4.4955$, $4.6149$, $4.9560$ ve $5.3754$'tür: büyük çevrimler daha uzun sürer. $(2, 2)$ noktasından geçen yörünge en üstte $y = 3.321$'e, en altta $y = 1.087$'ye ulaşır ve $x$, $0.406$'ya düşer. Bir periyot boyunca $x$ ve $y$'nin sayısal ortalamaları $1$ ve $2$ ile beş basamağa kadar uyuşur. @fig:phpl-lotka-volterra faz portresini, @fig:phpl-populations ise nüfusları zamana karşı gösterir.
@@ -60,10 +58,10 @@ $x(0) = y(0) = 2$ olan çözüm için av $x(t)$ (vurgu renginde) ve avcılar $y(
 
 Volterra, D'Ancona'nın sorusunu yanıtlamak için ortalamaları kullandı. Avlanmanın iki türü de aynı $\varepsilon$ hızıyla azalttığını varsayın ve $0 < \varepsilon < a$ olsun. Sistem şu biçimi alır:
 $$ x' = x (a - \varepsilon - b y) , \qquad y' = y (-c - \varepsilon + d x) , $$
-Bu sistem yine @eq:phpl-lotka-volterra biçimindedir. @thm:phpl-lotka-volterra gereğince ortalamalar artık av için $(c + \varepsilon)/d$, avcılar için $(a - \varepsilon)/b$'dir. Ölçülü avlanma ortalama av nüfusunu artırır ve ortalama avcı nüfusunu azaltır. Daha az avlanma ters etki yapar ve D'Ancona'nın savaş yıllarının av miktarlarında gördüğü budur. Volterra buna ortalamaların bozulması yasası adını verdi. Aynı akıl yürütme, bir zararlıyı ve onun doğal düşmanını öldüren bir böcek ilacı için de geçerlidir: ilaç ortalama zararlı sayısını artırabilir.
+Bu sistem yine @eq:phpl-lotka-volterra biçimindedir. @thm:phpl-lotka-volterra gereğince ortalamalar artık av için $(c + \varepsilon)/d$, avcılar için $(a - \varepsilon)/b$'dir. Ölçülü avlanma ortalama av nüfusunu artırır ve ortalama avcı nüfusunu azaltır. Daha az avlanma ters etki yapar ve D'Ancona'nın savaş yıllarının av miktarlarında gördüğü budur.
 
 ::: pitfall pit:phpl-lv-fragile (Çevrimler kırılgandır)
-@thm:phpl-lotka-volterra içindeki kapalı yörüngeler tam $H$ ilk integralinden gelir ve modeldeki küçük bir değişiklik hepsini yok edebilir. Av kendi içinde de rekabet ediyorsa, küçük bir $e > 0$ ile $x' = x(a - ex - by)$ örneğinde olduğu gibi, hiç kapalı yörünge kalmaz ve çözümler spiral çizerek bir denge noktasına yakınsar (@sec:phpl-dulac bunu gösterir). Yani model nüfusların neden salındığını açıklar ama başlangıç değerleriyle belirlenen genlikli çevrim ailesi, doğanın bir gerçeği sayılmamalıdır.
+@thm:phpl-lotka-volterra içindeki kapalı yörüngeler tam $H$ ilk integralinden gelir ve modeldeki küçük bir değişiklik hepsini yok edebilir. Av kendi içinde de rekabet ediyorsa, küçük bir $e > 0$ ile $x' = x(a - ex - by)$ örneğinde olduğu gibi, hiç kapalı yörünge kalmaz ve çözümler spiral çizerek bir denge noktasına yakınsar (@sec:phpl-dulac bunu gösterir). Yani model nüfusların neden salındığını açıklar ama çevrim ailesi doğanın bir gerçeği sayılmamalıdır.
 :::
 
 ::: check chk:phpl-lotka-volterra

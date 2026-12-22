@@ -1,12 +1,12 @@
 ---
 title: Has olmayan integraller
 source: content/N1-calculus/12-techniques/04-tech-improper.md
-source_hash: "0befd6ad"
+source_hash: "191eeca2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 10'daki Riemann integrali, kapalı ve sınırlı bir aralıkta sınırlı bir fonksiyon ister. İki doğal soru bu koşulların ikisini de bozar. $1/x^2$ fonksiyonunun grafiği altında, 1'den sonsuza kadar kalan alan nedir? $1/\sqrt x$ fonksiyonunun grafiği altında 0'dan 1'e kadar kalan alan nedir? Fonksiyon burada sınırsızdır. İki durumda da integralin var olduğu daha küçük bir aralık üzerinde integral alırız ve aralığı büyütürüz.
+Bölüm 10'daki Riemann integrali, kapalı ve sınırlı bir aralıkta sınırlı bir fonksiyon ister. $1/x^2$ fonksiyonunun grafiği altında 1'den sonsuza kadar kalan alan için ya da sınırsız $1/\sqrt x$ fonksiyonunun grafiği altında 0'dan 1'e kadar kalan alan için, integralin var olduğu daha küçük bir aralık üzerinde integral alırız ve aralığı büyütürüz.
 
 ## İki tür has olmayan integral
 
@@ -31,7 +31,7 @@ limit $\mathbb{R}$ içinde varsa.
 $\int_{-\infty}^b f$ integrali ve $[a, b)$ üzerinde tanımlı bir fonksiyon için $\int_a^b f$ integrali de aynı biçimde tanımlanır; sırasıyla $a \to -\infty$ ve $c \to b^-$ alınır.
 :::
 
-Limitler, @def:limit-at-infinity ve @def:one-sided-limit içindeki gibi, $b$ ve $c$ değişkenlerinin fonksiyonlarının limitleridir. $f$, Bölüm 10 anlamında $[a, b]$ üzerinde integrallenebilirse, @eq:tech-improper-singular Riemann integraliyle aynı sayıyı verir. Gerçekten de $\lvert f \rvert$ için bir $B$ sınırı alınırsa $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ olur. Bu yüzden $\int_a^b f$ gösteriminde bir çelişki yoktur.
+Limitler, @def:limit-at-infinity ve @def:one-sided-limit içindeki gibi, $b$ ve $c$ değişkenlerinin fonksiyonlarının limitleridir. $f$, Bölüm 10 anlamında $[a, b]$ üzerinde integrallenebilirse, @eq:tech-improper-singular Riemann integraliyle aynı sayıyı verir. Gerçekten de $\lvert f \rvert$ için bir $B$ sınırı alınırsa $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ olur.
 
 ::: definition def:improper-converges (Has olmayan integralin yakınsaklığı)
 Has olmayan bir integral, @def:improper-integral içindeki limit $\mathbb{R}$ içinde varsa *yakınsar*, yoksa *ıraksar*. $\lvert f \rvert$ fonksiyonunun integrali yakınsıyorsa, $f$ fonksiyonunun integrali *mutlak olarak* yakınsar. $f$'nin integrali bir $(a, b)$ aralığının iki ucunda da has olmayan bir integralse ($a$ değeri $-\infty$, $b$ değeri $\infty$ olabilir), bir $m \in (a, b)$ noktası seçin. O zaman $\int_a^m f$ ve $\int_m^b f$ ikisi de yakınsıyorsa $\int_a^b f$ yakınsar ve değeri bunların toplamıdır.
@@ -59,7 +59,7 @@ $\int_{-\infty}^{\infty} f$ için iki uç birbirinden ayrı olarak sonsuza gider
 
 ## Karşılaştırma
 
-Has olmayan integrallerin çoğunun kapalı formda bir ters türevi yoktur. O zaman yakınsaklığa, bilinen bir integralle karşılaştırarak karar veririz. Negatif olmayan bir fonksiyon için yakınsaklık yalnızca bir sınıra bağlıdır, tıpkı terimleri negatif olmayan seriler gibi (@prop:ser-nonneg-bounded).
+Has olmayan integrallerin çoğunun kapalı formda bir ters türevi yoktur. O zaman yakınsaklığa, bilinen bir integralle karşılaştırarak karar veririz.
 
 ::: proposition prop:improper-comparison (Has olmayan integraller için karşılaştırma testi)
 $f$ ve $g$, $[a, \infty)$ üzerinde tanımlı ve her $b > a$ için $[a, b]$ üzerinde integrallenebilir fonksiyonlar olsun ve her $x \ge a$ için $0 \le f(x) \le g(x)$ olsun.

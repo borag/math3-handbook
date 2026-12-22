@@ -1,7 +1,7 @@
 ---
 title: Tek adımlı bir yöntemin hatası
 source: content/N4-ordinary-differential-equations/04-dependence/06-dep-one-step.md
-source_hash: "35d26605"
+source_hash: "ec82854f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,8 +86,6 @@ Gerçekten de $k$'den $k + 1$'e geçiş bu sınırı $1 + a$ ile çarpar ve $b$ 
 ::: lean prop:dep-discrete-gronwall
 :::
 
-Sınır, @eq:dep-gronwall-affine ile aynı biçimdedir; yalnızca $L(t - a)$ yerine $ka$ vardır. Sürekli sürüm, ayrık sürümden bir limitle çıkar ve ayrık sürüm yöntemler için kullanılan araçtır.
-
 ## Global hata
 
 ::: theorem thm:dep-global-error (Tek adımlı bir yöntemin global hatası)
@@ -104,7 +102,7 @@ Böylece $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$ olur. @prop:dep-discrete-g
 ::: lean thm:dep-global-error
 :::
 
-Başlangıç kesin olduğunda, $p$ mertebeden bir yöntemin sabit bir aralıkta global hatası en çok bir sabit çarpı $h^p$ kadardır. Adımı yarıya indirmek hatayı yaklaşık $2^p$ kat azaltır. Sabit, @thm:dep-continuous içindeki gibi $e^{\Lambda (T - t_0)}$ çarpanını içerir ve uzun bir aralıkta çok büyük olabilir. Teorem, hatayı küçük yapan adım hakkında bir şey söylemez. Adım küçüldüğünde hatanın nasıl azaldığını söyler.
+Başlangıç kesin olduğunda, $p$ mertebeden bir yöntemin sabit bir aralıkta global hatası en çok bir sabit çarpı $h^p$ kadardır. Adımı yarıya indirmek hatayı yaklaşık $2^p$ kat azaltır. Sabit, @thm:dep-continuous içindeki gibi $e^{\Lambda (T - t_0)}$ çarpanını içerir ve uzun bir aralıkta çok büyük olabilir.
 
 Global Lipschitz koşulu çoğu denklem için fazla güçlüdür, ama @lem:dep-near ispatı bunu ortadan kaldırır. $\mathbf{x}$'in grafiğinin etrafında $r$ yarıçaplı kompakt bir tüp ve onun üzerinde $\boldsymbol{\Phi}$ için bir $\Lambda$ sabiti alın. $\mathbf{y}_k$ noktaları tüpte kaldığı sürece ispat @eq:dep-global-error eşitsizliğini verir. Küçük $h$ için bu sınır $r$'den küçüktür, bu yüzden tümevarımla bütün noktalar tüpte kalır.
 
@@ -150,7 +148,7 @@ $[0, 2]$ üzerinde $(x, v)(0) = (1, 0)$ ile $x' = v$, $v' = -x$ yayı için prog
 | 40 | 1.041 | 2.013 | 4.013 | 5.025 |
 | 80 | 1.021 | 2.007 | 4.007 | 5.019 |
 
-$n$ büyüdükçe ölçülen mertebeler $1$, $2$, $4$ ve $5$'e yaklaşır. Küçük $n$ için hatanın büyüklüğü $h^{p+1}$ olan sonraki terimi hâlâ etkilidir. Bir tam sayı civarına oturmayan ölçülmüş bir mertebe, programda bir hatanın ya da yeterince pürüzsüz olmayan bir alanın işaretidir.
+$n$ büyüdükçe ölçülen mertebeler $1$, $2$, $4$ ve $5$'e yaklaşır. Küçük $n$ için hatanın büyüklüğü $h^{p+1}$ olan sonraki terimi hâlâ etkilidir.
 
 @fig:dep-order içindeki resim, Bölüm 1'in üç yöntemini maliyetlerine göre karşılaştırır. Bir yöntemin işi, $\mathbf{f}$ hesaplarının sayısıdır: Euler yönteminde adım başına bir, Heun yönteminde iki, Runge-Kutta yönteminde dört. Logaritmik ölçeklerde hatanın işe göre grafiği eğimi $-p$ olan bir doğrudur. $[0, 10]$ üzerindeki sarkaç için $1600$ hesaplı Runge-Kutta yöntemi, $6400$ hesaplı Euler yönteminden $10^5$'ten fazla bir çarpanla daha doğrudur. Yüksek mertebeli bir yöntem adım başına daha pahalıdır ama çözüm pürüzsüz olduğu sürece verilen bir doğruluk için daha ucuzdur.
 

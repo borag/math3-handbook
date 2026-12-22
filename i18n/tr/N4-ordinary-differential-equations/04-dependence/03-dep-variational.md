@@ -1,7 +1,7 @@
 ---
 title: Varyasyonel denklem
 source: content/N4-ordinary-differential-equations/04-dependence/03-dep-variational.md
-source_hash: "0e85f1fd"
+source_hash: "42ca3ee2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $D_{\mathbf{x}} \mathbf{f}$ ve $\mathbf{x}$ sürekli olduğu için $A(t)$ matris
 
 $\mathbf{v}' = A(t) \mathbf{v}$ sistemi, denklemin çözüm boyunca doğrusal kısmıdır. $\mathbf{y} = \mathbf{x} + \mathbf{v}$ ikinci bir çözümse şu eşitlik sağlanır:
 $$ \mathbf{v}' = \mathbf{f}(t, \mathbf{x} + \mathbf{v}) - \mathbf{f}(t, \mathbf{x}) = A(t) \mathbf{v} + \mathbf{r}(t) , $$
-burada $\mathbf{r}$, türevin tanımı gereğince $\mathbf{v}$'ye kıyasla küçüktür. $\mathbf{r}$'yi atınca varyasyonel denklem elde edilir. Bu ad, bir eğrinin küçük bir değişimine varyasyon denen varyasyonlar hesabından gelir.
+burada $\mathbf{r}$, türevin tanımı gereğince $\mathbf{v}$'ye kıyasla küçüktür. $\mathbf{r}$'yi atınca varyasyonel denklem elde edilir.
 
 Otonom bir sistemin $\mathbf{f}(\mathbf{x}^*) = \mathbf{0}$ koşulunu sağlayan bir denge noktasında çözüm sabittir ve $A = D\mathbf{f}(\mathbf{x}^*)$ de sabittir. O zaman varyasyonel denklem, Bölüm 2'deki $X' = AX$ doğrusal sistemidir ve çözümü $X(t) = e^{(t - t_0) A}$'dır. Bölüm 9, $\mathbf{x}^*$ yakınındaki çözümleri bu doğrusal sistemin çözümleriyle karşılaştırır. Hareket eden bir çözüm boyunca $A(t)$, $t$'ye bağlıdır ve genel olarak daha fazlasını söylemek için Bölüm 5'teki teoriye ihtiyacımız vardır. Aşağıdaki örneklerde denklemi çözebiliriz.
 

@@ -1,12 +1,12 @@
 ---
 title: Asimptotik kararlılık ve çekim havzaları
 source: content/N4-ordinary-differential-equations/10-lyapunov/03-lyap-asymptotic.md
-source_hash: "6e8837f1"
+source_hash: "7b6e112c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@ex:lyap-find-quadratic içinde $V = x_1^2 + 2 x_2^2$ fonksiyonu $\dot V = -2V$ eşitliğini sağlar. Bu yüzden $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ ifadesi $0$'a yakınsar. $V \ge \lVert \mathbf{x} \rVert^2$ olduğundan her çözüm $\mathbf{0}$'a yakınsar. Burada $\dot V$ denge noktası dışındaki her noktada negatiftir ve çözümleri geri getiren de budur. Bu kısım, negatif bir $\dot V$'nin asimptotik kararlılık verdiğini ispatlar ve çekilen noktalardan oluşan bir bölge bulmak için $V$'nin düzey kümelerini kullanır.
+@ex:lyap-find-quadratic içinde $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ ifadesi $0$'a yakınsar ve $V \ge \lVert \mathbf{x} \rVert^2$ olduğundan her çözüm $\mathbf{0}$'a yakınsar. Çözümleri geri getiren, $\dot V = -2V$'nin denge noktası dışındaki her noktada negatif olmasıdır. Bu kısım, negatif bir $\dot V$'nin asimptotik kararlılık verdiğini ispatlar ve çekilen noktalardan oluşan bir bölge bulmak için $V$'nin düzey kümelerini kullanır.
 
 ## Kesin Lyapunov fonksiyonları
 
@@ -31,12 +31,12 @@ Adım 2: $\mathbf{x}(t) \to \mathbf{p}$. Öyle olmadığını varsayın. O zaman
 ::: example ex:lyap-cubic-pair (Doğrusallaştırma bir dönmedir)
 $x_1' = -x_2 - x_1^3$, $x_2' = x_1 - x_2^3$ sistemini alın. $\mathbf{0}$ noktasındaki doğrusallaştırma, $x_1' = -x_2$, $x_2' = x_1$ dönmesidir ve bir merkezdir. $V = x_1^2 + x_2^2$ ile şu eşitlik bulunur:
 $$ \dot V = 2 x_1 (-x_2 - x_1^3) + 2 x_2 (x_1 - x_2^3) = -2 (x_1^4 + x_2^4) , $$
-ve bu ifade $\mathbf{0}$ dışında negatiftir. Demek ki $V$, $\mathbb{R}^2$ üzerinde bir kesin Lyapunov fonksiyonudur ve $\mathbf{0}$ asimptotik kararlıdır. Azalma yavaştır: $x_1^4 + x_2^4 \ge \frac12 V^2$ eşitsizliğinden $\dot V \le -V^2$ çıkar, dolayısıyla $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$ olur. $x_1^4 + x_2^4 \le V^2$ eşitsizliğinden $\dot V \ge -2V^2$ ve aynı türden bir alt sınır elde ederiz. Yani $V$, üstel değil, $1/t$ gibi azalır. Kısım 10.7, $+x_1^3$ ve $+x_2^3$ işaretlerinin orijini kararsız yaptığını gösterir (@ex:lyap-cubic-unstable). Doğrusal kısım iki sistemde de aynıdır ve kararı kübik terimler verir.
+ve bu ifade $\mathbf{0}$ dışında negatiftir. Demek ki $V$, $\mathbb{R}^2$ üzerinde bir kesin Lyapunov fonksiyonudur ve $\mathbf{0}$ asimptotik kararlıdır. Azalma yavaştır: $x_1^4 + x_2^4 \ge \frac12 V^2$ eşitsizliğinden $\dot V \le -V^2$ çıkar, dolayısıyla $V(\mathbf{x}(t)) \le V(\boldsymbol{\xi}) / (1 + V(\boldsymbol{\xi}) t)$ olur. $x_1^4 + x_2^4 \le V^2$ eşitsizliğinden $\dot V \ge -2V^2$ ve aynı türden bir alt sınır elde ederiz. Yani $V$, üstel değil, $1/t$ gibi azalır. Kısım 10.7, $+x_1^3$ ve $+x_2^3$ işaretlerinin orijini kararsız yaptığını gösterir (@ex:lyap-cubic-unstable).
 :::
 
 ## Çekim havzası
 
-Asimptotik kararlı bir denge noktası, bir yuvarın noktalarını çeker. Onun çektiği bütün noktaların kümesi, uygulamalarda ilgi duyulan nesnedir.
+Asimptotik kararlı bir denge noktasının çektiği bütün noktaların kümesi, uygulamalarda ilgi duyulan nesnedir.
 
 ::: definition def:lyap-basin (Çekim havzası)
 $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin asimptotik kararlı bir denge noktası olsun. $\mathbf{p}$ noktasının **çekim havzası** (basin of attraction), çözümü $\varphi_t(\boldsymbol{\xi})$ her $t \ge 0$ için var olan ve $t \to \infty$ iken $\mathbf{p}$'ye yakınsayan $\boldsymbol{\xi} \in W$ noktalarının $\mathcal{A}(\mathbf{p})$ kümesidir.
@@ -59,7 +59,7 @@ $\boldsymbol{\xi} \in \Omega_c$ ve $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$
 Şimdi $\Omega_c$ içinde $\mathbf{p}$ hariç $\dot V < 0$ olsun. $U' = \{ \mathbf{x} \in U : V(\mathbf{x}) < c \}$ kümesi açıktır ve $\mathbf{p}$ noktasını içerir, $V$'nin $U'$ üzerindeki kısıtlaması da bir kesin Lyapunov fonksiyonudur. Böylece @thm:lyap-asymptotic gereğince $\mathbf{p}$ asimptotik kararlıdır. $\boldsymbol{\xi} \in \Omega_c$ için @thm:lyap-asymptotic ispatının iki adımı, $\overline{B}_\varepsilon$ yerine $\Omega_c$ alınarak yürür, çünkü çözüm kompakt $\Omega_c$ kümesi içinde kalır. Adım 1'de $K$ kümesi artık $\Omega_c$ eksi $B_\rho$ olur; bu küme kompakttır ve $\mathbf{p}$ noktasını içermez. Dolayısıyla $\mathbf{x}(t) \to \mathbf{p}$ olur.
 :::
 
-İspat, $\Omega_c$ kümesinin kompaktlığını iki kez kullanır: çözümlerin her $t \ge 0$ için var olması için ve $\dot V$'nin $K$ üzerindeki maksimumu için. $\mathbb{R}^2$ üzerinde $V = x_1^2 / (1 + x_1^2) + x_2^2$ için $c \ge 1$ olduğunda $V \le c$ kümesi sınırsızdır ve önerme o durumda bir şey söylemez.
+İspat, $\Omega_c$ kümesinin kompaktlığını kullanır. $\mathbb{R}^2$ üzerinde $V = x_1^2 / (1 + x_1^2) + x_2^2$ için $c \ge 1$ olduğunda $V \le c$ kümesi sınırsızdır ve önerme o durumda bir şey söylemez.
 
 ::: example ex:lyap-basin (Sınırı bilinen bir havza)
 Şu sistemi alın:
@@ -69,7 +69,7 @@ $V = x_1^2 + x_2^2$ ile $\dot V = -2 x_1^2 + 2 x_1^3 x_2 - 2 x_2^2$ bulunur. Kut
 Burada havza tam olarak bilinir. İkinci denklem $x_2 = \xi_2 e^{-t}$ verir. $\xi_1 = 0$ ise her $t$ için $x_1 = 0$ olur. $\xi_1 \ne 0$ ise $u = 1/x_1$, $u' = u - \xi_2 e^{-t}$ doğrusal denklemini çözer ve çözüm $u(t) = C e^t + \frac12 \xi_2 e^{-t}$ olur; burada $C = 1/\xi_1 - \frac12 \xi_2$ olur. $1 - \frac12 \xi_1 \xi_2 > 0$ ise $u$'nun $t \ge 0$ için sıfırı yoktur ve $|u| \to \infty$ olur, yani $x_1 \to 0$ olur. $1 - \frac12 \xi_1 \xi_2 \le 0$ ise $x_1$ değeri $0$'a yakınsamaz ve $\xi_1 \xi_2 = 2$ olmadıkça sonlu zamanda patlar (@exr:lyap-basin-exact). Böylece $\mathcal{A}(\mathbf{0}) = \{ x_1 x_2 < 2 \}$ olur ve havzanın sınırı, iki yörüngeden oluşan $x_1 x_2 = 2$ hiperbolüdür.
 :::
 
-@fig:lyap-basin, dairenin havzanın küçük bir parçası olduğunu gösterir. Bir Lyapunov fonksiyonu kesinlikle çekilen bir bölge verir ve bu bölge çoğu zaman havzadan çok daha küçüktür. Başka bir $V$ başka bir bölge verir ve bu tür bölgelerin birleşimi yine havzanın içindedir.
+@fig:lyap-basin, dairenin havzanın küçük bir parçası olduğunu gösterir. Başka bir $V$, kesinlikle çekilen başka bir bölge verir ve bu tür bölgelerin birleşimi yine havzanın içindedir.
 
 ::: figure fig:lyap-basin {fig=n4-lyap-basin width=0.8}
 @eq:lyap-basin-system için orijinin $x_1 x_2 < 2$ havzası (gölgeli); sınırı, yörünge olan $x_1 x_2 = 2$ hiperbolünün iki kolu çizer. $V < c^*$ dairesi (vurgu renginde), @prop:lyap-sublevel ile elde edilen tahmindir; $\dot V$, kenarındaki işaretli iki noktada sıfır olur. Havzanın içinden başlayan yörüngeler $\mathbf{0}$'a yakınsar, dışından başlayanlar resmin dışına çıkar.
@@ -77,7 +77,7 @@ Burada havza tam olarak bilinir. İkinci denklem $x_2 = \xi_2 e^{-t}$ verir. $\x
 
 ## Bir programla havzalar
 
-Havza bilinmediğinde bir program onu tahmin edebilir. Bir nokta ızgarası alırız, her noktadan başlayarak çözeriz ve çözümleri $\mathbf{p}$ noktasına yaklaşan noktaları işaretleriz.
+Havza bilinmediğinde bir program onu tahmin edebilir.
 
 ::: algorithm alg:lyap-basin (Havzanın ızgarayla tahmini)
 1. girdi: $\mathbf{f}$ alanı, $\mathbf{p}$ denge noktası, bir dikdörtgen içindeki nokta ızgarası, bir son zaman $T$, bir adım $h$ ve iki yarıçap $r < R$

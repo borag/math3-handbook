@@ -1,12 +1,12 @@
 ---
 title: Kararlı ve kararsız denge noktaları
 source: content/N4-ordinary-differential-equations/10-lyapunov/01-lyap-stability.md
-source_hash: "4b6ec4df"
+source_hash: "a8f39905"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Denge noktası, yerinden kımıldamayan bir çözümdür. Bu bölümün sorusu, ona yakın başlayan çözümlere ne olduğudur. Bölüm 1 bu soruyu tek denklem için faz doğrusu üzerinde $f$'nin işaretiyle cevapladı (@thm:foe-phase-line). Bölüm 2 ise doğrusal sistemler için özdeğerlerle cevapladı. Bu kısım, genel bir sistem için tanımları verir ve iki doğal özelliğin, yani yakında kalmanın ve geri dönmenin, birbirinden farklı olduğunu örneklerle gösterir. Bu bölümde $\mathbf{f}$, açık bir $W \subseteq \mathbb{R}^n$ kümesi üzerinde $C^1$ sınıfındandır ve $\mathbf{p} \in W$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin (@eq:exu-autonomous) bir denge noktasıdır, yani $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Akış için $\varphi_t$ (@def:exu-flow), Öklid normu için $\lVert \cdot \rVert$ ve $\mathbf{p}$ etrafındaki açık yuvar için $B_r = \{ \mathbf{x} : \lVert \mathbf{x} - \mathbf{p} \rVert < r \}$ yazarız.
+Denge noktası, yerinden kımıldamayan bir çözümdür. Bu bölümün sorusu, ona yakın başlayan çözümlere ne olduğudur. Bu kısım, genel bir sistem için tanımları verir ve iki doğal özelliğin, yani yakında kalmanın ve geri dönmenin, birbirinden farklı olduğunu örneklerle gösterir. Bu bölümde $\mathbf{f}$, açık bir $W \subseteq \mathbb{R}^n$ kümesi üzerinde $C^1$ sınıfındandır ve $\mathbf{p} \in W$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin (@eq:exu-autonomous) bir denge noktasıdır, yani $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Akış için $\varphi_t$ (@def:exu-flow), Öklid normu için $\lVert \cdot \rVert$ ve $\mathbf{p}$ etrafındaki açık yuvar için $B_r = \{ \mathbf{x} : \lVert \mathbf{x} - \mathbf{p} \rVert < r \}$ yazarız.
 
 ## Tanımlar
 
@@ -19,7 +19,7 @@ Kararlı olmayan bir denge noktasına **kararsız denge noktası** (unstable equ
 ::: lean def:lyap-stable
 :::
 
-Bazı kitaplar “Lyapunov anlamında kararlı” der. Tanım, küçük olsun büyük olsun her $\varepsilon$ için bir $\delta$ ister. Tanımı küçük $\varepsilon$ değerleri için kontrol etmek yeter, çünkü $\varepsilon$ için çalışan bir $\delta$ daha büyük her $\varepsilon$ için de çalışır. Kararsız olmak, bunun değillemesidir: öyle bir $\varepsilon > 0$ vardır ki her $B_\delta$ yuvarı, çözümü bir $t \ge 0$ anında $B_\varepsilon$ dışına çıkan ya da var olmayı bırakan bir nokta içerir. Diğer bütün çözümler yakında kalsa bile, dışarı çıkan tek bir çözüm yeter.
+Bazı kitaplar “Lyapunov anlamında kararlı” der. Tanımı küçük $\varepsilon$ değerleri için kontrol etmek yeter, çünkü $\varepsilon$ için çalışan bir $\delta$ daha büyük her $\varepsilon$ için de çalışır. Kararsız olmak, bunun değillemesidir: öyle bir $\varepsilon > 0$ vardır ki her $B_\delta$ yuvarı, çözümü bir $t \ge 0$ anında $B_\varepsilon$ dışına çıkan ya da var olmayı bırakan bir nokta içerir. Diğer bütün çözümler yakında kalsa bile, dışarı çıkan tek bir çözüm yeter.
 
 ::: definition def:lyap-asymptotic (Asimptotik kararlı denge noktası)
 $\mathbf{p}$ kararlıysa ve her $\boldsymbol{\xi} \in B_\eta$ için $t \to \infty$ iken $\varphi_t(\boldsymbol{\xi})$, $\mathbf{p}$ noktasına yakınsayacak biçimde bir $\eta > 0$ varsa, $\mathbf{p}$ noktasına **asimptotik kararlı denge noktası** (asymptotically stable equilibrium) denir.
@@ -62,7 +62,7 @@ Her çözüm $\mathbf{p}$'ye yakınsar. Yarıçap $r' = r(1 - r)$ denklemini sa�
 Ama $\mathbf{p}$ kararlı değildir. $\varepsilon = 1$ ve herhangi bir $\delta > 0$ alın ve $r = 1$ üzerinde, küçük bir $\theta(0) \in (0, \delta)$ açısıyla başlayın. Çözüm birim çember üzerinde kalır ve açısı $\theta(0)$'dan $2\pi$'ye artar. Bu yolda $\pi$ açısından, yani $\mathbf{p}$'ye uzaklığı $2$ olan $(-1, 0)$ noktasından geçer.
 :::
 
-@fig:lyap-definitions içindeki (c) paneli bu akışı gösteriyor. Asimptotik kararlılık tanımında iki koşul da gereklidir. Vinograd, bütün düzlemde, tek denge noktası orijin olan aynı türden bir örnek vermiştir. Bu tür örnekler uygulamalarda nadirdir, ama asimptotik kararlılığın ispatının kararlılığı da ispatlaması gerektiğini gösterir.
+@fig:lyap-definitions içindeki (c) paneli bu akışı gösteriyor. Vinograd, bütün düzlemde, tek denge noktası orijin olan aynı türden bir örnek vermiştir. Bu tür örnekler, asimptotik kararlılığın ispatının kararlılığı da ispatlaması gerektiğini gösterir.
 
 ::: check chk:lyap-stability
 1. $0$, $x' = 0$ denkleminin kararlı bir denge noktası mıdır? Asimptotik kararlı mıdır?

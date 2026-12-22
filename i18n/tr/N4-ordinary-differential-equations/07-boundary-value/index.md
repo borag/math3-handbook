@@ -1,20 +1,20 @@
 ---
 title: "Sınır değer problemleri ve Green fonksiyonları"
 source: content/N4-ordinary-differential-equations/07-boundary-value/index.md
-source_hash: "459ac196"
+source_hash: "c2bb2da6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir top sabit bir noktadan ateş eder ve verilen bir uzaklıktaki hedefi vurmalıdır. Topçu mermisinin nereden başladığını bilir ama açıyı bilmez. Açıyı deneyerek bulur: ateş eder, merminin nereye düştüğüne bakar ve düzeltir. @fig:bvp-opening içindeki resim aynı işi bir diferansiyel denklem için yapıyor. Her eğri aynı noktadan farklı bir eğimle başlar ve eğimlerden ikisi hedef noktayı vurur. Problem, çözümün bir noktadaki değerini ve eğimini değil, iki noktadaki değerini belirler ve iki çözümü vardır.
+Mermisinin nereden başladığını bilen ama açıyı bilmeyen bir topçu, hedefi vuran açıyı deneyerek bulur: ateş eder, merminin nereye düştüğüne bakar ve düzeltir. @fig:bvp-opening içindeki resim aynı işi bir diferansiyel denklem için yapıyor. Her eğri aynı noktadan farklı bir eğimle başlar ve eğimlerden ikisi hedef noktayı vurur. Problem, çözümün iki noktadaki değerini belirler ve iki çözümü vardır.
 
 ::: figure fig:bvp-opening {fig=n4-bvp-opening width=1.0}
 $[0, 1]$ üzerinde $y(0) = 4$ ve $y(1) = 1$ ile $y'' = \frac32 y^2$ için atış. Her gri eğri, $y(0) = 4$ ve $y'(0) = m$ eğimli başlangıç değer probleminin çözümüdür. $m = -44$, $-40$ ve $-4$ eğimleri hedefin üstünde biter, $-30$, $-20$ ve $-12$ eğimleri hedefin altında biter. $m = -8$ eğimi $4/(1 + t)^2$ çözümünü (sürekli çizgi), $m = -35.86$ eğimi ise hedefe yükselmeden önce $-10.69$ değerine düşen ikinci bir çözümü (kesikli çizgi) verir.
 :::
 
-Bu bölüm, bir $[a, b]$ aralığının her ucunda bir koşul bulunan ikinci mertebeden denklemleri ele alır. Böyle problemler durağan durumlardan gelir: bir çubuktaki sıcaklık, yüklü bir telin ya da kablonun biçimi, titreşen bir telin modları. Bir başlangıç değer problemi için Bölüm 3 küçük bir aralıkta bir çözüm verdi, Bölüm 5 ise doğrusal denklemler için bütün aralıkta bir çözüm verdi. İki uçlu bir problem için bu önermelerin hiçbiri geçerli değildir: hiç çözüm olmayabilir, bir çözüm olabilir ya da çok sayıda çözüm olabilir ve cevap aralığın uzunluğuna bağlıdır.
+Bu bölüm, bir $[a, b]$ aralığının her ucunda bir koşul bulunan ikinci mertebeden denklemleri ele alır. Böyle problemler durağan durumlardan gelir: bir çubuktaki sıcaklık, yüklü bir telin ya da kablonun biçimi, titreşen bir telin modları. Bir başlangıç değer probleminden farklı olarak, böyle bir problemin hiç çözümü olmayabilir, bir çözümü olabilir ya da çok sayıda çözümü olabilir ve cevap aralığın uzunluğuna bağlıdır.
 
-Doğrusal denklemler için cevap bir alternatiftir: homojen problemin yalnızca sıfır çözümü varsa, problemin her veri için tek bir çözümü vardır. O zaman çözüm, sağ tarafın bir çekirdekle integralidir. Bu çekirdek, Green fonksiyonudur ve sistemin bir noktadaki birim kaynağa tepkisidir. Bir maksimum ilkesi bu çekirdeğin işaretini ve çözümler için sınırları verir. Homojen problemin sıfırdan farklı çözümlerinin bulunduğu parametre değerleri özdeğerlerdir ve onların $\sin n\pi t$ özfonksiyonları Fourier serilerine götürür. Doğrusal olmayan denklemlerde Green fonksiyonu problemi bir sabit nokta problemine dönüştürür ve bu problemin kısa aralıklarda bir çözümü vardır. Bölümü iki sayısal yöntem kapatır: @fig:bvp-opening içindeki resimdeki gibi atış yöntemi ve üç köşegenli bir doğrusal sistem veren sonlu farklar.
+Doğrusal denklemlerde, homojen problemin yalnızca sıfır çözümü varsa problemin her veri için tek bir çözümü vardır. O zaman çözüm, bir çekirdekle, yani Green fonksiyonuyla alınan bir integraldir. Bir maksimum ilkesi bu çekirdeğin işaretini verir, özdeğer problemi ise Fourier serilerine götürür. Doğrusal olmayan denklemlerde Green fonksiyonu bir sabit nokta problemi verir. Bölümü atış yöntemi ve sonlu farklar kapatır.
 
 ## Hedefler
 

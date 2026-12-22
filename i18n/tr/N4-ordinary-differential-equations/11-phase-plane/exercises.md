@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/11-phase-plane/exercises.md
-source_hash: "a960abd5"
+source_hash: "4202ad2a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Seçtiğiniz bir düzlemsel sistemin portresini, sıfır eğimli eğrileri ve ay
 :::
 
 ::: exercise exr:phpl-lean {level=2 lean=true}
-Sarkacın $H(x, y) = \frac12 y^2 - \cos x$ enerjisinin, $x' = y$, $y' = -\sin x$ sisteminin her çözümü boyunca $0$ türevine sahip olduğunu Lean'de `HasDerivAt` ve `ring` ile ispatlayın ve bunun $\mathbb{R}$ üzerinde tanımlı her çözüm boyunca sabit olduğunu çıkarın.
+Sarkacın $H(x, y) = \frac12 y^2 - \cos x$ enerjisinin, $x' = y$, $y' = -\sin x$ sisteminin her çözümü boyunca $0$ türevine sahip olduğunu Lean'de `HasDerivAt` ve `ring` ile ispatlayın. Bunun $\mathbb{R}$ üzerinde tanımlı her çözüm boyunca sabit olduğunu çıkarın.
 :::
 
 ::: lean exr:phpl-lean
@@ -137,7 +137,7 @@ Bu alıştırma @lem:phpl-hopf lemmasını Hopf yöntemiyle [@hopf1935] ispatlar
 $$ F(s, t) = \frac{\gamma(t) - \gamma(s)}{\lVert \gamma(t) - \gamma(s) \rVert} \ \text{şu değerler için:} \ s < t , \ (s, t) \ne (0, 1) , \qquad F(s, s) = \frac{\gamma'(s)}{\lVert \gamma'(s) \rVert} , \qquad F(0, 1) = -\frac{\gamma'(0)}{\lVert \gamma'(0) \rVert} . $$
 
 1. $F \colon T \to S^1$ fonksiyonunun sürekli olduğunu gösterin.
-2. $\gamma'$ eğrisinin dolanım sayısının, $F$'nin sürekli bir açısının $(0, 0)$ noktasından $(1, 1)$ noktasına köşegen boyunca değişiminin $2\pi$'ye bölümü olduğunu ve bunun $(0, 0)$'dan $(0, 1)$'e ve $(0, 1)$'den $(1, 1)$'e giden iki kenar boyunca değişimle eşit olduğunu gösterin.
+2. $\gamma'$ eğrisinin dolanım sayısının, $F$'nin sürekli bir açısının $(0, 0)$ noktasından $(1, 1)$ noktasına köşegen boyunca değişiminin $2\pi$'ye bölümü olduğunu gösterin. Bunun $(0, 0)$'dan $(0, 1)$'e ve $(0, 1)$'den $(1, 1)$'e giden iki kenar boyunca değişimle eşit olduğunu gösterin.
 3. İlk kenarda $F$'nin kapalı üst yarı düzlemde kalıp $(1, 0)$ noktasından $(-1, 0)$ noktasına gittiğini, ikinci kenarda ise kapalı alt yarı düzlemde $(-1, 0)$ noktasından $(1, 0)$ noktasına gittiğini gösterin. Dolanım sayısının $1$ olduğu sonucuna varın.
 4. Saat yönündeki durum nasıl çıkar?
 :::

@@ -1,12 +1,12 @@
 ---
 title: Gama fonksiyonu, Wallis çarpımı ve Stirling formülü
 source: content/N1-calculus/12-techniques/07-tech-gamma-stirling.md
-source_hash: "73785c31"
+source_hash: "4f9a224e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$n! = 1 \cdot 2 \cdots n$ faktöriyeli tam sayılar için tanımlıdır. $(\tfrac12)!$ için doğal bir değer var mıdır? Euler buna has olmayan bir integralle cevap verdi. Aynı fikirler çevresi, $\pi$ için ve $n!$ için iki klasik formül verir.
+$n! = 1 \cdot 2 \cdots n$ faktöriyeli tam sayılar için tanımlıdır. $(\tfrac12)!$ için doğal bir değer var mıdır? Euler buna has olmayan bir integralle cevap verdi.
 
 ## Gama fonksiyonu
 
@@ -22,7 +22,7 @@ $\Gamma(1) = 1$ ve her $n \ge 1$ tam sayısı için $\Gamma(n + 1) = n \, \Gamma
 :::
 
 ::: proof
-@ex:tech-exponential-tail gereğince $\Gamma(1) = \int_0^\infty e^{-t} \, dt = 1$. $n \ge 1$ olsun. $n \ge 1$ için $t^n e^{-t}$ integrandı $[0, \infty)$ üzerinde süreklidir, bu yüzden integral yalnızca $\infty$ ucunda has olmayan bir integraldir. $[0, b]$ üzerinde $f(t) = t^n$ ve $g(t) = -e^{-t}$ alarak kısmi integrasyon uygulayın:
+@ex:tech-exponential-tail gereğince $\Gamma(1) = \int_0^\infty e^{-t} \, dt = 1$. $n \ge 1$ olsun. $t^n e^{-t}$ integrandı $[0, \infty)$ üzerinde süreklidir, bu yüzden integral yalnızca $\infty$ ucunda has olmayan bir integraldir. $[0, b]$ üzerinde $f(t) = t^n$ ve $g(t) = -e^{-t}$ alarak kısmi integrasyon uygulayın:
 $$ \int_0^b t^n e^{-t} \, dt = \big[ -t^n e^{-t} \big]_0^b + n \int_0^b t^{n-1} e^{-t} \, dt = -b^n e^{-b} + n \int_0^b t^{n-1} e^{-t} \, dt . $$
 $b \to \infty$ iken @prop:exp-dominates-polynomials gereğince $b^n e^{-b} \to 0$ olur ve integraller $\Gamma(n + 1)$ ile $\Gamma(n)$'e yakınsar. $n = 1$ için son integral $\int_0^b e^{-t} \, dt$ olur ve limit yine $\Gamma(1)$'dir. Böylece $\Gamma(n + 1) = n \, \Gamma(n)$ olur ve $\Gamma(1) = 1 = 0!$ değerinden tümevarım $\Gamma(n + 1) = n!$ verir.
 :::
@@ -95,7 +95,7 @@ Dolayısıyla $C^2/2 = \pi$ ve $C = \sqrt{2\pi}$. Son olarak $\frac{n!}{\sqrt{2\
 $n = 1, \dots, 20$ için $n! / \big( \sqrt{2\pi n} \, (n/e)^n \big)$ oranı (noktalar). Oran $e/\sqrt{2\pi} \approx 1.0844$ değerinden başlar ve azalarak 1'e yakınsar. Kesikli eğri, @exr:tech-stirling-bounds alıştırmasındaki $e^{1/(12n)}$ üst sınırıdır. $n = 10$ için oran yaklaşık $1.00837$'dir, yani formül $\%1$'den az yanılır.
 :::
 
-Formülün hatası mutlak değil, göreli bir hatadır. $n = 10$ için $10! = 3\,628\,800$ ve $\sqrt{20\pi} (10/e)^{10} \approx 3\,598\,696$ olur. Fark yaklaşık 30 000'dir ama $10!$'in $\%1$'inden azdır. Göreli hata $\frac{1}{12n}$'e yakındır ve @exr:tech-stirling-bounds alıştırması $e^{1/(12n)}$ sınırını ispatlar. Stirling formülü, binom katsayılarının ve olasılıkların büyüklüğüne ilişkin soruları cevaplar. Örneğin $\binom{2n}{n} \approx \frac{4^n}{\sqrt{\pi n}}$ (@exr:tech-central-binomial), dolayısıyla hilesiz bir madenî paranın $2n$ atışında tam $n$ tura gelme olasılığı yaklaşık $1/\sqrt{\pi n}$'dir.
+Formülün hatası mutlak değil, göreli bir hatadır. $n = 10$ için $10! = 3\,628\,800$ ve $\sqrt{20\pi} (10/e)^{10} \approx 3\,598\,696$ olur. Fark yaklaşık 30 000'dir ama $10!$'in $\%1$'inden azdır. Göreli hata $\frac{1}{12n}$'e yakındır ve @exr:tech-stirling-bounds alıştırması $e^{1/(12n)}$ sınırını ispatlar. Stirling formülüne göre $\binom{2n}{n} \approx \frac{4^n}{\sqrt{\pi n}}$ olur (@exr:tech-central-binomial), dolayısıyla hilesiz bir madenî paranın $2n$ atışında tam $n$ tura gelme olasılığı yaklaşık $1/\sqrt{\pi n}$'dir.
 
 ::: check chk:tech-gamma-stirling
 1. $\Gamma(4)$ değerini ve $\int_0^\infty t^3 e^{-2t} \, dt$ integralini hesaplayın.

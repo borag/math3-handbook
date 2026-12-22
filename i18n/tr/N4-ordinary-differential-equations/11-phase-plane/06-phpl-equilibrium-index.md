@@ -1,12 +1,12 @@
 ---
 title: Bir denge noktasının indisi
 source: content/N4-ordinary-differential-equations/11-phase-plane/06-phpl-equilibrium-index.md
-source_hash: "a99f58b7"
+source_hash: "56bfc8da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yalıtılmış bir denge noktasının etrafındaki küçük bir çemberin, yarıçapa bağlı olmayan bir indisi vardır. Bu sayı denge noktasına aittir. Doğrusal türdeki denge noktaları için bu sayı $+1$ ya da $-1$'dir ve büyük bir eğrinin indisi, içindeki denge noktalarının indislerinin toplamıdır. Kapalı bir yörüngenin indisinin $1$ olması ile birlikte bu, kapalı yörüngeleri dışlayan bir test verir.
+Yalıtılmış bir denge noktasının etrafındaki küçük bir çemberin, yarıçapa bağlı olmayan bir indisi vardır. Doğrusal türdeki denge noktaları için bu indis $+1$ ya da $-1$'dir ve büyük bir eğrinin indisi, içindeki denge noktalarının indislerinin toplamıdır. Kapalı bir yörüngenin indisinin $1$ olması ile birlikte bu, kapalı yörüngeleri dışlayan bir test verir.
 
 ::: definition def:phpl-index-equilibrium (Bir denge noktasının indisi)
 $\mathbf{p}$, $\mathbf{f}$ için bir denge noktası olsun. $r_0 > 0$ öyle olsun ki $\mathbf{p}$ merkezli, yarıçapı $r_0$ olan kapalı daire $W$ içinde kalsın ve başka bir denge noktası içermesin. $\mathbf{p}$ **denge noktasının indisi** (index of an equilibrium) $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$ ile tanımlanır. Burada $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ ve $0 < r \le r_0$'dır.
@@ -52,8 +52,6 @@ $$ \oint_\gamma \omega - \sum_{j=1}^k \oint_{\partial D_j} \omega = \iint_D 0 \,
 Burada bütün eğriler saat yönünün tersine dolanılır. $2\pi$'ye bölün ve @eq:phpl-index-integral denklemini kullanın.
 :::
 
-Sonuç, yalnızca Green teoremi yüzünden $\mathbf{f}$'nin $C^2$ sınıfından olmasını ister. Sonuç, yalıtılmış sıfırları olan sürekli alanlar için de geçerlidir; ispatı yalnızca @thm:phpl-index-homotopy teoremini kullanır ama elimizdekinden daha fazla düzlem topolojisi gerektirir.
-
 ::: example ex:phpl-index-sum (Bir çemberin içinde üç denge noktası)
 Sönümlü Duffing sistemi @eq:phpl-duffing, indisi $-1$ olan $(0, 0)$ eyerine ve indisi $+1$ olan $(\pm 1, 0)$ odaklarına sahiptir. @thm:phpl-index-sum teoremine göre, orijin merkezli yarıçapı $2$ olan çemberin indisi $1 + 1 - 1 = 1$'dir ve `Index` fonksiyonu $256$ nokta ile bunun için $1$ döndürür. Öte yandan büyük $(x, y)$ için $\mathbf{f}$, $(y, -x^3)$ gibi davranır ve büyük bir çember üzerinde bu alan bir kez döner; bu da sonuçla uyumludur. @fig:phpl-index-sum alanı büyük çember üzerinde ve üç küçük çember üzerinde gösteriyor.
 :::
@@ -64,7 +62,7 @@ Sönümlü Duffing sisteminin @eq:phpl-duffing alanı, yarıçapı $2$ olan çem
 
 ## Kapalı yörüngeler
 
-Kapalı bir yörünge boyunca alan, bir çözümün hız vektörüdür; bu yüzden yörüngeye teğettir. İndisi, basit kapalı bir eğrinin teğetinin dönme sayısıdır. Hopf 1935'te bu sayının her zaman $\pm 1$ olduğunu ispatladı.
+Kapalı bir yörünge boyunca alan, bir çözümün hız vektörüdür; bu yüzden yörüngeye teğettir. İndisi, basit kapalı bir eğrinin teğetinin dönme sayısıdır.
 
 ::: lemma lem:phpl-hopf (Dönen teğet)
 $\gamma \colon [0, 1] \to \mathbb{R}^2$, $C^1$ sınıfından basit bir kapalı eğri olsun; $\gamma'(s) \ne \mathbf{0}$ ve $\gamma'(0) = \gamma'(1)$ olsun. O zaman $\gamma'$ eğrisinin $\mathbf{0}$ etrafındaki dolanım sayısı, $\gamma$ saat yönünün tersine dolanılıyorsa $+1$, saat yönünde dolanılıyorsa $-1$'dir.
@@ -82,7 +80,7 @@ $\mathbf{x}$, $\Gamma$ üzerinde en küçük periyodu $T$ olan bir çözüm olsu
 $\mathbf{f}$ $C^2$ sınıfından olsun. $\Gamma$'nın içinde denge noktası olmasaydı, $k = 0$ ile @thm:phpl-index-sum teoremi $I_{\mathbf{f}}(\Gamma) = 0$ verirdi. Son iddia @thm:phpl-index-sum teoremidir.
 :::
 
-Demek ki kapalı bir yörünge, içiyle birlikte, denge noktası olmayan bir bölgede bulunamaz ve tek bir eyerden başka bir şeyi çevreleyemez. Halkanın deliği bir denge noktası içerdiği sürece, denge noktası olmayan bir halkada yine de bulunabilir. İki örnek bunun nasıl kullanıldığını gösteriyor.
+Demek ki kapalı bir yörünge, içiyle birlikte, denge noktası olmayan bir bölgede bulunamaz ve tek bir eyerden başka bir şeyi çevreleyemez. Halkanın deliği bir denge noktası içerdiği sürece, denge noktası olmayan bir halkada yine de bulunabilir.
 
 ::: example ex:phpl-lv-index (Çevrimler birlikte var olma noktasını çevreler)
 @thm:phpl-lotka-volterra teoreminde çevrimler $\mathbf{p} = (c/d, a/b)$ noktasını çevreler. $\mathbf{p}$ noktasındaki Jacobi matrisi $\begin{pmatrix} 0 & -bc/d \\ ad/b & 0 \end{pmatrix}$'dir; determinantı $ac > 0$ olduğundan $I_{\mathbf{f}}(\mathbf{p}) = 1$ olur. Bu, @thm:phpl-orbit-encloses ile uyumludur.

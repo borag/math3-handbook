@@ -1,12 +1,12 @@
 ---
 title: "y'' + λy = 0 özdeğer problemi"
 source: content/N4-ordinary-differential-equations/07-boundary-value/05-bvp-eigen.md
-source_hash: "8e529323"
+source_hash: "1febcbfb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Uçları sabit, uzunluğu $L$ olan bir tel modlarla titreşir: modların her biri, biçimini koruyan ve zamanla yalnızca büyüklüğü değişen bir $y(t)$ şeklidir. Her mod, $y(0) = y(L) = 0$ koşuluyla $y'' + \lambda y = 0$ denklemini çözer. Burada $\lambda$ frekansa bağlıdır. Sıfırdan farklı böyle bir çözüm yalnızca özel $\lambda$ değerleri için vardır. Bu kısım onları üç tür koşul için bulur.
+Uçları sabit, uzunluğu $L$ olan bir tel modlarla titreşir: modların her biri, biçimini koruyan ve zamanla yalnızca büyüklüğü değişen bir $y(t)$ şeklidir. Her mod, $y(0) = y(L) = 0$ koşuluyla $y'' + \lambda y = 0$ denklemini çözer. Burada $\lambda$ frekansa bağlıdır. Sıfırdan farklı böyle bir çözüm yalnızca özel $\lambda$ değerleri için vardır.
 
 ## Özdeğerler ve özfonksiyonlar
 
@@ -19,7 +19,7 @@ Böyle bir $\lambda$ problemin bir özdeğeridir, böyle bir $y$ ise $\lambda$ i
 ::: lean def:bvp-eigenvalue
 :::
 
-$L y = y''$ ile problem $-y'' = \lambda y$ olur. Koşulları sağlayan fonksiyonlar üzerinde $y \mapsto -y''$ operatörü bir matrisin rolünü oynar ve tanım, A1'deki [[eigenvalue|özdeğer]] tanımıdır; yalnızca vektörlerin yerine fonksiyonlar vardır. @thm:bvp-alternative gereğince $\lambda$, ancak ve ancak bu koşullarla $L y + \lambda y = g$ problemi ikinci durumdaysa bir özdeğerdir. Yani özdeğerler, sınır değer probleminin çözümlerinin tek olmadığı $\lambda$ değerleridir.
+$L y = y''$ ile problem $-y'' = \lambda y$ olur. Koşulları sağlayan fonksiyonlar üzerinde $y \mapsto -y''$ operatörü bir matrisin rolünü oynar ve tanım, A1'deki [[eigenvalue|özdeğer]] tanımıdır; yalnızca vektörlerin yerine fonksiyonlar vardır. @thm:bvp-alternative gereğince $\lambda$, ancak ve ancak bu koşullarla $L y + \lambda y = g$ problemi ikinci durumdaysa bir özdeğerdir.
 
 ::: proposition prop:bvp-dirichlet-eigen ($-y'' = \lambda y$ için özdeğerler)
 $[0, L]$ üzerinde $-y'' = \lambda y$ denkleminin gerçek özdeğerleri ve özfonksiyonları şunlardır.
@@ -44,7 +44,7 @@ Bu sistemin determinantı $(\cos \mu L - 1)^2 + \sin^2 \mu L = 2 - 2 \cos \mu L$
 ::: lean prop:bvp-dirichlet-eigen
 :::
 
-$y$ yerine karmaşık eşleniği $\bar y$ ile aynı kısmi integral, başka karmaşık özdeğer olmadığını gösterir. Dirichlet probleminde $\sin \frac{n\pi t}{L}$ özfonksiyonunun aralığın içinde tam olarak $n - 1$ sıfırı vardır. @fig:bvp-eigenfunctions içindeki resim bunu $L = 1$ için gösterir. Bölüm 8 bu sayımı, genel denklemler için Sturm yöntemleriyle ispatlar. Tel için $\lambda_n = (n\pi / L)^2$ değerleri, en düşük frekansın $n$ katı frekansları verir: bir telin üst sesleri, Bölüm 6'daki davulunkilerin aksine, temel sesin tam katlarıdır.
+$y$ yerine karmaşık eşleniği $\bar y$ ile aynı kısmi integral, başka karmaşık özdeğer olmadığını gösterir. Dirichlet probleminde $\sin \frac{n\pi t}{L}$ özfonksiyonunun aralığın içinde tam olarak $n - 1$ sıfırı vardır. @fig:bvp-eigenfunctions içindeki resim bunu $L = 1$ için gösterir.
 
 ::: figure fig:bvp-eigenfunctions {fig=n4-bvp-eigenfunctions width=1.0}
 $y(0) = y(1) = 0$ ile $[0, 1]$ üzerinde $-y'' = \lambda y$ denkleminin $\sin n\pi t$ özfonksiyonları: $n = 1$ (sürekli çizgi), $2$ (kesikli çizgi), $3$ (noktalı çizgi) ve $4$ (noktalı-kesikli çizgi). Özdeğerler $\pi^2$, $4\pi^2$, $9\pi^2$ ve $16\pi^2$'dir. $n$-inci fonksiyonun aralığın içinde $n - 1$ sıfırı vardır.
@@ -76,7 +76,7 @@ Serinin başka bir fonksiyona değil de $f$'ye yakınsaması bir tamlık önerme
 
 Özfonksiyonlar sınır değer problemlerini çözer. $g = \sum_n g_n \sin n\pi t$ ise $y(0) = y(1) = 0$ ile $-y'' = g$ problemi $y = \sum_n \frac{g_n}{n^2 \pi^2} \sin n\pi t$ çözümüne sahiptir, çünkü $-y''$ işlemi $n$-inci terimi $n^2 \pi^2$ ile çarpar. @sec:bvp-green kısmındaki dille, çekirdeği @eq:bvp-green-tent olan $\mathcal{G}$ operatörü şunu sağlar:
 $$ \int_0^1 G_0(t, s) \sin (n\pi s) \, ds = \frac{1}{n^2 \pi^2} \sin n\pi t . $$ {#eq:bvp-green-eigen}
-Yani $\sin n\pi t$, kompakt simetrik $\mathcal{G}$ operatörünün $1 / \lambda_n$ özdeğerine ait bir özfonksiyonudur. $\lambda_n$ özdeğerleri sonsuza ıraksar; $\mathcal{G}$'nin $1/\lambda_n$ özdeğerleri ise, kompakt bir operatörünkilerin yapması gerektiği gibi, $0$'a yakınsar. Bölüm 8 özdeğerlerin varlığını ve özfonksiyonların tamlığını bu operatörden türetir.
+Yani $\sin n\pi t$, kompakt simetrik $\mathcal{G}$ operatörünün $1 / \lambda_n$ özdeğerine ait bir özfonksiyonudur ve bu özdeğerler, kompakt bir operatörünkilerin yapması gerektiği gibi, $0$'a yakınsar.
 
 ::: check chk:bvp-eigen
 1. $y(0) = y(2) = 0$ ile $[0, 2]$ üzerinde $-y'' = \lambda y$ denkleminin özdeğerlerini ve özfonksiyonlarını bulun.

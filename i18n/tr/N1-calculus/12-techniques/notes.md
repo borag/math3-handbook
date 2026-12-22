@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N1-calculus/12-techniques/notes.md
-source_hash: "0bb9dc26"
+source_hash: "4aa6ff1f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Gottfried Wilhelm Leibniz ve Johann Bernoulli, 1702 ve 1703 yıllarında rasyone
 
 John Wallis çarpımını 1656'da *Arithmetica Infinitorum* adlı eserinde buldu [@wallis1656]. Tam sayı $n$ değerleri için $(1 - x^2)^n$ eğrisinin altındaki alanları biliyordu. Bunlar bizim $W_{2n+1}$ sayılarımızdır. Dörtte bir dairenin alanını, yani $n = \frac12$ durumunu istiyordu. Değeri, bilinen durumlar arasında ara değer bularak tahmin etti ve bizim anladığımız anlamda bir ispat vermedi. Onun çarpımı, yalnızca rasyonel sayılarla çalışan, $\pi$ için bulunmuş ilk sonsuz çarpımdır.
 
-Leonhard Euler, 1734'te yazdığı bir makalede $H_n - \ln n$ ifadesinin bir sabite yöneldiğini gösterdi ve bu sabiti beş ondalık basamağa kadar hesapladı [@euler1740]. Daha sonra bir toplamı bir integralle karşılaştırma yöntemini, bu tür birçok sabiti hesaplamak için kullandı. $\gamma$ sayısının rasyonel olup olmadığı hâlâ bilinmiyor. [@havil2003], $\gamma$ sayısının hikâyesini anlatır. Colin Maclaurin integral testini 1742 tarihli *Treatise of Fluxions* adlı eserinde ifade etti ve Augustin-Louis Cauchy ona @thm:integral-test içindeki biçimi verdi.
+Leonhard Euler, 1734'te yazdığı bir makalede $H_n - \ln n$ ifadesinin bir sabite yöneldiğini gösterdi ve bu sabiti beş ondalık basamağa kadar hesapladı [@euler1740]. [@havil2003], $\gamma$ sayısının hikâyesini anlatır. Colin Maclaurin integral testini 1742 tarihli *Treatise of Fluxions* adlı eserinde ifade etti ve Augustin-Louis Cauchy ona @thm:integral-test içindeki biçimi verdi.
 
 Euler gama fonksiyonunu Christian Goldbach'a yazdığı 1729 ve 1730 tarihli iki mektupta buldu. Önce onu bir sonsuz çarpım olarak, sonra @eq:tech-gamma eşitliğindekine yakın bir integral olarak yazdı [@davis1959]. Adrien-Marie Legendre ona 19. yüzyılın başlarında adını ve $\Gamma$ harfini verdi.
 
@@ -20,7 +20,7 @@ Abraham de Moivre, binom katsayılarını şans soruları için inceledi. 1730 d
 
 ## Buradan nereye
 
-Bölüm 13, $\int_0^1 e^{-x^2} \, dx$ gibi kapalı biçimde ters türevi olmayan integralleri sayısal kurallarla ve hata sınırlarıyla hesaplar. @thm:stirling ispatındaki yamuklar orada yamuk kuralı olarak geri döner. Bölüm 14, integral işareti altında türev almayı daha genel aileler için düzgün yakınsaklıkla ispatlar. Bölüm 15, $H_n$ ve $\ln n!$ için asimptotik serileri üreten Taylor serilerini verir ve Euler-Maclaurin formülü @thm:integral-test sonucunu bir açılıma dönüştürerek inceltir. Karmaşık analiz cildi, $\int_0^\infty \frac{\sin x}{x} \, dx = \frac\pi2$ gibi integralleri rezidülerle hesaplar ve $\Gamma$ fonksiyonunu karmaşık değişkenli bir fonksiyon olarak inceler. Olasılık cildi, normal dağılım için @thm:gaussian-integral sonucunu, binom dağılımının merkezî limit teoremi için de Stirling formülünü kullanır. Ölçü ve integrasyon cildi, has olmayan integrallerin çoğunu Lebesgue integralleriyle değiştirir ve bu bölümün limitlerini genel bir teoremin bir durumu hâline getirir.
+Bölüm 13, $\int_0^1 e^{-x^2} \, dx$ gibi kapalı biçimde ters türevi olmayan integralleri sayısal kurallarla ve hata sınırlarıyla hesaplar. Bölüm 14, integral işareti altında türev almayı daha genel aileler için düzgün yakınsaklıkla ispatlar. Bölüm 15, $H_n$ ve $\ln n!$ için asimptotik serileri üreten Taylor serilerini verir ve Euler-Maclaurin formülü @thm:integral-test sonucunu bir açılıma dönüştürerek inceltir. Karmaşık analiz cildi, $\int_0^\infty \frac{\sin x}{x} \, dx = \frac\pi2$ gibi integralleri rezidülerle hesaplar ve $\Gamma$ fonksiyonunu karmaşık değişkenli bir fonksiyon olarak inceler. Olasılık cildi, normal dağılım için @thm:gaussian-integral sonucunu, binom dağılımının merkezî limit teoremi için de Stirling formülünü kullanır. Ölçü ve integrasyon cildi, has olmayan integrallerin çoğunu Lebesgue integralleriyle değiştirir.
 
 ## Başka kitaplar
 

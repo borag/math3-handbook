@@ -1,12 +1,12 @@
 ---
 title: İntegral testi ve harmonik toplamlar
 source: content/N1-calculus/12-techniques/05-tech-integral-test.md
-source_hash: "27bbc2ae"
+source_hash: "c07f79d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir $\sum f(k)$ serisi ile bir $\int f$ integrali, bir fonksiyonun değerlerini toplamanın iki yoludur. Bölüm 4, harmonik seriyi $1/x$ eğrisinin altındaki alanla karşılaştırmıştı (@fig:ser-harmonic-integral). Azalan bir fonksiyon için bu karşılaştırma genel olarak işe yarar. @fig:tech-integral-test fikri gösterir: genişliği 1 olan dikdörtgenler grafiğin üstünde ve altında durur.
+Bölüm 4, harmonik seriyi $1/x$ eğrisinin altındaki alanla karşılaştırmıştı (@fig:ser-harmonic-integral). Azalan bir fonksiyon için bu karşılaştırma genel olarak işe yarar. @fig:tech-integral-test fikri gösterir: genişliği 1 olan dikdörtgenler grafiğin üstünde ve altında durur.
 
 ::: figure fig:tech-integral-test {fig=n1-integral-test width=1}
 $[1, 7]$ üzerinde azalan $f(x) = 1/x^{1.5}$ fonksiyonu. (a) $[k, k + 1]$ üzerinde yükseklikleri $f(1), \dots, f(6)$ olan dikdörtgenler grafiğin üstündedir, bu yüzden $\int_1^7 f \le f(1) + \dots + f(6)$. (b) $[k - 1, k]$ üzerinde yükseklikleri $f(2), \dots, f(7)$ olan dikdörtgenler grafiğin altındadır, bu yüzden $f(2) + \dots + f(7) \le \int_1^7 f$.
@@ -35,7 +35,7 @@ Alttan sınırlı azalan bir dizi yakınsar (@thm:monotone-convergence) ve limit
 ::: lean thm:integral-test
 :::
 
-Teorem, her $m$ tam sayısı için $[m, \infty)$ üzerindeki $f$ ve $\sum_{k \ge m} f(k)$ serisi için aynı ispatla geçerlidir. Bölüm 4'teki $p$-serilerini gerçek üslere genişletir.
+Teorem, her $m$ tam sayısı için $[m, \infty)$ üzerindeki $f$ ve $\sum_{k \ge m} f(k)$ serisi için aynı ispatla geçerlidir.
 
 ::: example ex:tech-p-series-real (Kuvvetlerin ve logaritmaların serileri)
 1. $p > 0$ gerçek sayısı için $x^{-p}$ fonksiyonu $[1, \infty)$ üzerinde azalır. @ex:tech-power-integrals ve teorem gereğince $\sum_{k=1}^\infty k^{-p}$ ancak ve ancak $p > 1$ ise yakınsar. $p \le 0$ için terimler 0'a yakınsamaz. Bu, her gerçek $p$ için @prop:p-series sonucudur.
@@ -47,7 +47,7 @@ Eşitsizlikler yakınsak bir serinin kuyruğunu da sınırlar. $\int_1^\infty f$
 $$ \int_{n+1}^\infty f \le \sum_{k=n+1}^\infty f(k) \le \int_n^\infty f . $$ {#eq:tech-tail-bounds}
 $f(x) = 1/x^2$ için bu, $n$ terimden sonraki kuyruğun $\frac{1}{n + 1}$ ile $\frac1n$ arasında olduğunu söyler. $n = 10$ için $\sum_{k=1}^{10} 1/k^2 \approx 1.54977$ kısmi toplamı şunu verir:
 $$ 1.64067 < \sum_{k=1}^\infty \frac{1}{k^2} < 1.64977 . $$
-Toplam, Euler'in 1730'larda bulduğu ve sonraki bir cildin ispatladığı gibi $\pi^2/6 \approx 1.64493$ değeridir. Kısmi toplam tek başına ilk ondalıkta yanlıştır, integral ise onu iki ondalığa kadar düzeltir.
+Toplam, Euler'in 1730'larda bulduğu ve sonraki bir cildin ispatladığı gibi $\pi^2/6 \approx 1.64493$ değeridir.
 
 ## Harmonik toplamlar ve Euler sabiti
 
@@ -80,7 +80,7 @@ return h - math.Log(float64(n))
 | 1000 | 0.5777155816 | $4.999 \times 10^{-4}$ | 0.49992 |
 | 10000 | 0.5772656641 | $5.000 \times 10^{-5}$ | 0.49999 |
 
-Son sütun $\tfrac12$'ye yakınsar, bu yüzden $\varepsilon_n \approx \frac{1}{2n}$ olur. @exr:tech-euler-constant alıştırması $\frac{1}{2n} - \frac{1}{8n^2} \le \varepsilon_n \le \frac{1}{2n}$ eşitsizliğini dışbükeylikle ispatlar. Bu tahmin, doğrudan toplamın cevaplayamadığı soruları cevaplar. Örneğin $H_n \ge 10$ için $\ln n + \gamma \approx 10$ gerekir, yani $n \approx e^{10 - \gamma} \approx 12\,367$ olur. Program, 12 367'nin bu koşulu sağlayan en küçük $n$ olduğunu doğrular. $H_n \ge 100$ için yaklaşık $e^{99.42} \approx 1.5 \times 10^{43}$ terim gerekir ve hiçbir bilgisayar bunları toplayamaz.
+Son sütun $\tfrac12$'ye yakınsar, bu yüzden $\varepsilon_n \approx \frac{1}{2n}$ olur. @exr:tech-euler-constant alıştırması $\frac{1}{2n} - \frac{1}{8n^2} \le \varepsilon_n \le \frac{1}{2n}$ eşitsizliğini dışbükeylikle ispatlar. Örneğin $H_n \ge 10$ için $\ln n + \gamma \approx 10$ gerekir, yani $n \approx e^{10 - \gamma} \approx 12\,367$ olur. Program, 12 367'nin bu koşulu sağlayan en küçük $n$ olduğunu doğrular. $H_n \ge 100$ için yaklaşık $e^{99.42} \approx 1.5 \times 10^{43}$ terim gerekir ve hiçbir bilgisayar bunları toplayamaz.
 
 ::: check chk:tech-integral-test
 1. $\sum_{k=1}^\infty \frac{k}{k^2 + 1}$ serisinin yakınsayıp yakınsamadığına karar vermek için @thm:integral-test teoremini kullanın.

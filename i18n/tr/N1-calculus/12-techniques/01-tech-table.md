@@ -1,12 +1,12 @@
 ---
 title: Ters türevlerin bir tablosu
 source: content/N1-calculus/12-techniques/01-tech-table.md
-source_hash: "26679a89"
+source_hash: "108fe38e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Temel teoremin ikinci biçimine (@thm:ftc-second) göre, $f$ fonksiyonu $[a, b]$ üzerinde integrallenebilir ve $G$, $[a, b]$ aralığını içeren bir aralıkta $f$ fonksiyonunun bir ters türeviyse $\int_a^b f = [G]_a^b$ olur. Bu yüzden ters türevlerin bir tablosu, integrallerin bir tablosudur. Okulda böyle bir tablo, öğrenilecek kuralların bir listesidir. Burada her satır bir türev hakkında bir iddiadır ve biz onu ispatlarız. Tablo, Bölüm 16'daki fonksiyonları kullanır: üstel fonksiyon $e^x = \exp x$ (@def:exp), doğal logaritma $\ln$ (@def:log), sinüs ve kosinüs (@def:sin, @def:cos), tanjant ve arktanjant (@def:tan, @def:arctan).
+Temel teoremin ikinci biçimine (@thm:ftc-second) göre, $f$ fonksiyonu $[a, b]$ üzerinde integrallenebilir ve $G$, $[a, b]$ aralığını içeren bir aralıkta $f$ fonksiyonunun bir ters türeviyse $\int_a^b f = [G]_a^b$ olur. Bu yüzden ters türevlerin bir tablosu, integrallerin bir tablosudur. Burada her satır bir türev hakkında bir iddiadır ve biz onu ispatlarız. Tablo, Bölüm 16'daki fonksiyonları kullanır: üstel fonksiyon $e^x = \exp x$ (@def:exp), doğal logaritma $\ln$ (@def:log), sinüs ve kosinüs (@def:sin, @def:cos), tanjant ve arktanjant (@def:tan, @def:arctan).
 
 | $f(x)$ | bir ters türev $G(x)$ | aralık | gerekçe |
 | --- | --- | --- | --- |
@@ -42,8 +42,7 @@ Zincir kuralı her satırı bir satır ailesine çevirir.
 3. $g$ bir aralıkta türevlenebilirse ve $r \ne -1$ ise, $g^{r+1}/(r + 1)$ fonksiyonu $g^r g'$ fonksiyonunun bir ters türevidir; $r$ tam sayı değilse $g > 0$ olmalıdır.
 
 Üçüncü kural, tersten okunan değişken değiştirmedir (@thm:substitution); diğer ikisi de öyledir. Kısmi integrasyon (@thm:integration-by-parts) bir satır daha verir: $\ln x = 1 \cdot \ln x$ için $g' = 1$ alın. O zaman şunu elde ederiz:
-$$ \int_1^x \ln t \, dt = \big[ t \ln t \big]_1^x - \int_1^x t \cdot \frac1t \, dt = x \ln x - x + 1 , $$
-ve tablonun son satırını bilmiyorsanız onu bu yolla bulursunuz.
+$$ \int_1^x \ln t \, dt = \big[ t \ln t \big]_1^x - \int_1^x t \cdot \frac1t \, dt = x \ln x - x + 1 . $$
 
 ::: example ex:tech-table (Tablodan integraller)
 1. $a = 2$ ile kural 1'e göre $\int_0^1 e^{2x} \, dx = \big[ \tfrac12 e^{2x} \big]_0^1 = \tfrac12 (e^2 - 1) \approx 3.1945$.
@@ -59,7 +58,7 @@ ve tablonun son satırını bilmiyorsanız onu bu yolla bulursunuz.
 
 ## Ters türevi için formül olmayan fonksiyonlar
 
-Her sürekli fonksiyonun bir ters türevi vardır: kendi integral fonksiyonu (@cor:ftc-antiderivative-exists). Ama bu ters türev, tablodaki fonksiyonlarla kurulmuş bir formül olmak zorunda değildir. Joseph Liouville 1830'larda $e^{-x^2}$, $\sin x / x$ ve $1/\ln x$ fonksiyonlarının, rasyonel fonksiyonlardan, $\exp$, $\ln$ ve trigonometrik fonksiyonlardan ve bunların terslerinden toplam, çarpım, oran ve bileşkeyle kurulan bir ters türevi olmadığını ispatladı. Bunu ispatlamayacağız. Bu sonuç, bu bölümün yöntemlerinin bir sınırı olduğunu gösterir. Böyle fonksiyonların bazı integrallerini başka yollarla hesaplarız; @sec:tech-gaussian kısmında $e^{-x^2}$ fonksiyonunun bütün doğru üzerindeki integrali böyle hesaplanır. Bölüm 13 diğerlerini sayısal olarak hesaplar.
+Her sürekli fonksiyonun bir ters türevi vardır: kendi integral fonksiyonu (@cor:ftc-antiderivative-exists). Ama bu ters türev, tablodaki fonksiyonlarla kurulmuş bir formül olmak zorunda değildir. Joseph Liouville 1830'larda $e^{-x^2}$, $\sin x / x$ ve $1/\ln x$ fonksiyonlarının, rasyonel fonksiyonlardan, $\exp$, $\ln$ ve trigonometrik fonksiyonlardan ve bunların terslerinden toplam, çarpım, oran ve bileşkeyle kurulan bir ters türevi olmadığını ispatladı. Bunu ispatlamayacağız. Böyle fonksiyonların bazı integrallerini başka yollarla hesaplarız; @sec:tech-gaussian kısmında $e^{-x^2}$ fonksiyonunun bütün doğru üzerindeki integrali böyle hesaplanır. Bölüm 13 diğerlerini sayısal olarak hesaplar.
 
 ::: check chk:tech-table
 1. $\int_0^1 \frac{dx}{2x + 1}$ ve $\int_0^{\pi/2} \cos(2x) \, dx$ integrallerini hesaplayın.

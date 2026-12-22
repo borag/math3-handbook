@@ -1,7 +1,7 @@
 ---
 title: Galois bağlantıları
 source: content/F6-category-theory/06-adjunctions/06-adj-galois.md
-source_hash: "80ca9f5e"
+source_hash: "5114a6cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bir Galois bağlantısı, $P$'nin ve $Q$'nun kategorileri arasında bir $f \dash
 2. *Görüntüler.* Kümeler arasındaki bir $f \colon X \to Y$ fonksiyonu için, @sec:adj-gallery kısmında olduğu gibi $f_\ast \dashv f^\ast \dashv \forall_f$ olur.
 3. *Kapanış.* $X$ bir topolojik uzay olsun, $\mathcal{F}$ onun kapalı kümelerinin kısmi sıralı kümesi, $j \colon \mathcal{F} \to \mathcal{P}(X)$ de içerme fonksiyonu olsun. Bir $A$ alt kümesi ve bir $C$ kapalı kümesi için $\overline{A} \subseteq C$ ancak ve ancak $A \subseteq C$ ise doğrudur, çünkü $\overline{A}$, $A$'yı içeren en küçük kapalı kümedir. Böylece kapanış, $j$'nin sol eşleniğidir.
 
-İki klasik bağlantı sıralamayı ters çevirir. $k$ bir cisim olsun. $k[x_1, \dots, x_n]$ içindeki bir $S$ polinom kümesi için $V(S) \subseteq k^n$ bu polinomların ortak sıfırlarının kümesi olsun. Bir $A \subseteq k^n$ kümesi için de $I(A)$, $A$ üzerinde sıfır olan polinomların kümesi olsun. O zaman $A \subseteq V(S)$ ancak ve ancak $S \subseteq I(A)$ ise doğrudur. İki koşul da $S$'nin her polinomunun $A$'nın her noktasında sıfır olduğunu söyler. Aynı şekilde, bir $L/K$ cisim genişlemesi için, bir $E$ ara cismi, $L$'nin $K$ üzerindeki otomorfizmalarından oluşan bir $H$ grubunun sabit cisminin içinde ancak ve ancak $H$'nin her elemanı $E$'yi sabit bırakıyorsa yer alır. Bu, A5'in incelediği Galois teorisinin bağlantısıdır ve kavrama adını vermiştir.
+İki klasik bağlantı sıralamayı ters çevirir. $k$ bir cisim olsun. $k[x_1, \dots, x_n]$ içindeki bir $S$ polinom kümesi için $V(S) \subseteq k^n$ bu polinomların ortak sıfırlarının kümesi olsun. Bir $A \subseteq k^n$ kümesi için de $I(A)$, $A$ üzerinde sıfır olan polinomların kümesi olsun. O zaman $A \subseteq V(S)$ ancak ve ancak $S \subseteq I(A)$ ise doğrudur. İki koşul da $S$'nin her polinomunun $A$'nın her noktasında sıfır olduğunu söyler. Aynı şekilde, $L/K$ bir cisim genişlemesi, $E$ bir ara cisim ve $H$, $L$'nin $K$ üzerindeki otomorfizmalarından oluşan bir grup olsun. O zaman $E$, ancak ve ancak $H$'nin her elemanı $E$'yi sabit bırakıyorsa $H$'nin sabit cisminin içindedir. Bu, A5'in incelediği Galois teorisinin bağlantısıdır ve kavrama adını vermiştir.
 
 ## Kapalı elemanlar
 

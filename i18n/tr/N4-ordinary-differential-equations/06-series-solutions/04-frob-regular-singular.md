@@ -1,7 +1,7 @@
 ---
 title: Düzgün tekil noktalar
 source: content/N4-ordinary-differential-equations/06-series-solutions/04-frob-regular-singular.md
-source_hash: "a1b25497"
+source_hash: "92c46e8d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir tekil noktada çözümlerin analitik olması gerekmez. @prop:lvar-euler-cauc
 
 @eq:frob-second-order denklemini $t^2$ ile çarpın. $t p(t)$ ve $t^2 q(t)$, $0$ noktasında analitikse denklemi şöyle yazabiliriz:
 $$ t^2 y'' + t \, \tilde p(t) \, y' + \tilde q(t) \, y = 0 , \qquad \tilde p(t) = \sum_m \tilde p_m t^m , \quad \tilde q(t) = \sum_m \tilde q_m t^m , $$ {#eq:frob-regular-form}
-Burada $\tilde p = t p$ ve $\tilde q = t^2 q$ analitiktir. Sabit $\tilde p$ ve $\tilde q$ için bu, Euler-Cauchy denklemidir. Genel durumda ise bir Euler-Cauchy denklemine, $0$ yakınında $t$ çarpanı kadar daha küçük olan terimlerin eklenmesiyle elde edilen denklemdir.
+Burada $\tilde p = t p$ ve $\tilde q = t^2 q$ analitiktir. Sabit $\tilde p$ ve $\tilde q$ için bu, Euler-Cauchy denklemidir. Genel durumda ise öbür terimler $0$ yakınında $t$ çarpanı kadar daha küçüktür.
 
 ::: definition def:frob-regular-singular (Düzgün ve düzgün olmayan tekil noktalar)
 $y'' + p(t) y' + q(t) y = 0$ denkleminin bir $t_0$ tekil noktasında $(t - t_0) p(t)$ ve $(t - t_0)^2 q(t)$ fonksiyonları analitikse, $t_0$ noktasına bir **düzgün tekil nokta** (regular singular point) denir. Düzgün olmayan bir tekil noktaya **düzgün olmayan tekil nokta** (irregular singular point) denir.
@@ -30,7 +30,7 @@ $$ t^2 y'' + t \, p(t) \, y' + q(t) \, y = 0 . $$ {#eq:frob-regular}
 3. $t^2 y'' + (3t - 1) y' + y = 0$ denkleminde $t p(t) = (3t - 1)/t$ olur ve bu, $0$ noktasında analitik değildir. $0$ noktası düzgün olmayan bir tekil noktadır.
 :::
 
-Düzgün olmayan bir tekil noktada bir seri tamamen işe yaramayabilir. Üçüncü denklem için $y = \sum_k a_k t^k$ deneyin. $t^k$ katsayısı $k(k - 1) a_k + 3k a_k - (k + 1) a_{k+1} + a_k$ olur, dolayısıyla $(k + 1) a_{k+1} = (k + 1)^2 a_k$ ve $a_k = k! \, a_0$ bulunur. $\sum_k k! \, t^k$ serisi denklemi terim terim sağlar, ama yalnızca $t = 0$ noktasında yakınsar. Bu tür ıraksak seriler yine de tekil nokta yakınındaki çözümler hakkında bilgi taşır ve N23 onları asimptotik açılımlar olarak ele alır.
+Düzgün olmayan bir tekil noktada bir seri tamamen işe yaramayabilir. Üçüncü denklem için $y = \sum_k a_k t^k$ deneyin. $t^k$ katsayısı $k(k - 1) a_k + 3k a_k - (k + 1) a_{k+1} + a_k$ olur, dolayısıyla $(k + 1) a_{k+1} = (k + 1)^2 a_k$ ve $a_k = k! \, a_0$ bulunur. $\sum_k k! \, t^k$ serisi denklemi terim terim sağlar, ama yalnızca $t = 0$ noktasında yakınsar.
 
 ## İndis denklemi
 
@@ -49,7 +49,7 @@ $p_0 = p(0)$ ve $q_0 = q(0)$ olmak üzere $F(r) = r(r - 1) + p_0 r + q_0 = 0$ ik
 ::: lean def:frob-indicial
 :::
 
-@eq:frob-regular denkleminin indis denklemi, katsayıları $0$ noktasındaki değerlerinde dondurulmuş $t^2 y'' + p_0 t y' + q_0 y = 0$ Euler-Cauchy denkleminin @eq:lvar-indicial denklemidir. Dolayısıyla üsler, @eq:frob-regular denkleminin $0$ yakınında benzediği Euler-Cauchy denkleminin kuvvetlerini verir. Köklerin toplamı $1 - p_0$, çarpımı $q_0$'dır.
+@eq:frob-regular denkleminin indis denklemi, katsayıları $0$ noktasındaki değerlerinde dondurulmuş $t^2 y'' + p_0 t y' + q_0 y = 0$ Euler-Cauchy denkleminin @eq:lvar-indicial denklemidir. Köklerin toplamı $1 - p_0$, çarpımı $q_0$'dır.
 
 Bir $r$ kökü için @eq:frob-frobenius-recurrence bağıntısı, $F(r + k) \ne 0$ olduğu sürece $a_k$ değerini $a_0, \dots, a_{k-1}$ değerlerinden belirler. Bir $k \ge 1$ için $r + k$ öbür kök olursa, yani iki kök pozitif bir tam sayı kadar farklıysa bağıntı bozulur. Bu, $r_1$ ve $r_2$ kökleri için üç duruma götürür; kökler gerçekse $r_1 \ge r_2$ alınır:
 

@@ -1,7 +1,7 @@
 ---
 title: Kısmi kesirler
 source: content/N1-calculus/12-techniques/02-tech-partial-fractions.md
-source_hash: "acf9359f"
+source_hash: "f87a3ba4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$ rasyonel fonksiyonu (koyu) ve iki basit p
 
 $f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$ fonksiyonunu ayırmak için şu eşitliği sağlayan $A$ ve $B$ sayılarını ararız:
 $$ \frac{3x + 1}{(x - 1)(x + 2)} = \frac{A}{x - 1} + \frac{B}{x + 2} \quad\text{şu değerler için: } x \ne 1, -2 . $$
-$(x - 1)(x + 2)$ ile çarparız ve $x \ne 1, -2$ için $3x + 1 = A(x + 2) + B(x - 1)$ elde ederiz. İki taraf da polinomdur, bu yüzden her $x$ için eşittirler. Çünkü sonsuz sayıda noktada eşit olan iki polinom birbirine eşittir. $x = 1$ için $4 = 3A$, $x = -2$ için $-5 = -3B$ bulunur. Yani $A = \tfrac43$ ve $B = \tfrac53$ olur. Bu hilenin bir adı vardır, kapatma kuralı: $A$, $(x - 1)$ çarpanı kapatılan $f$'nin 1'deki değeridir. Şimdi tablo, örneğin, şunu verir:
+$(x - 1)(x + 2)$ ile çarparız ve $x \ne 1, -2$ için $3x + 1 = A(x + 2) + B(x - 1)$ elde ederiz. Sonsuz sayıda noktada eşit olan iki polinom birbirine eşittir, bu yüzden bu eşitlik her $x$ için geçerlidir. $x = 1$ için $4 = 3A$, $x = -2$ için $-5 = -3B$ bulunur. Yani $A = \tfrac43$ ve $B = \tfrac53$ olur. Bu hilenin bir adı vardır, kapatma kuralı: $A$, $(x - 1)$ çarpanı kapatılan $f$'nin 1'deki değeridir. Şimdi tablo, örneğin, şunu verir:
 $$ \int_2^4 \frac{3x + 1}{(x - 1)(x + 2)} \, dx = \Big[ \tfrac43 \ln(x - 1) + \tfrac53 \ln(x + 2) \Big]_2^4 = \tfrac43 \ln 3 + \tfrac53 \ln \tfrac32 \approx 2.1406 . $$
 
 ## Teorem
@@ -33,8 +33,6 @@ $$ \frac{P(x)}{Q(x)} = \sum_{i=1}^{r} \sum_{k=1}^{m_i} \frac{A_{ik}}{(x - a_i)^k
 ::: lean thm:partial-fractions
 :::
 
-İspat, her adımda bir basit parçayı ayırır. Her adım kapatma kuralıdır.
-
 ::: proof
 $Q$'nun derecesi üzerinden tümevarım kullanırız. $\deg Q = 0$ ise $Q = 1$ ve $P = 0$ olur, boş toplam işe yarar. $\deg Q \ge 1$ olsun ve iddianın daha küçük dereceli bütün paydalar için doğru olduğunu varsayalım.
 
@@ -47,15 +45,15 @@ $$ \frac{P}{Q} = \frac{B x + C}{S^n} + \frac{P_1}{S^{n-1} R} , $$
 ve $\deg P_1 < \deg Q - 2$ olur; bu, $S^{n-1} R$'nin derecesidir. Tümevarım varsayımı ispatı bitirir.
 :::
 
-$A_{ik}$, $B_{jk}$ ve $C_{jk}$ sayıları tektir, ama buna ihtiyacımız yok. Uygulamada onları kapatma kuralıyla, katsayıları karşılaştırarak ya da $x$ yerine değerler koyarak bulursunuz. $\deg P \ge \deg Q$ ise önce bölün: $\deg P_0 < \deg Q$ olacak şekilde $P = Q U + P_0$ yazılır, böylece $P/Q = U + P_0/Q$ olur ve $U$ polinomunun kuvvet kuralıyla bir ters türevi vardır. Teorem, $Q$'nun gerçek doğrusal ve indirgenemez ikinci dereceden çarpanların çarpımı olduğunu varsayar. Her gerçek katsayılı polinomun böyle bir çarpanlara ayrılışı vardır. Bu, sabit olmayan her polinomun bir karmaşık kökü olduğunu söyleyen cebirin temel teoreminden gelir. Karmaşık analiz cildi bunu ispatlar.
+$A_{ik}$, $B_{jk}$ ve $C_{jk}$ sayıları tektir. Uygulamada onları kapatma kuralıyla, katsayıları karşılaştırarak ya da $x$ yerine değerler koyarak bulursunuz. $\deg P \ge \deg Q$ ise önce bölün: $\deg P_0 < \deg Q$ olacak şekilde $P = Q U + P_0$ yazılır, böylece $P/Q = U + P_0/Q$ olur ve $U$ polinomunun kuvvet kuralıyla bir ters türevi vardır. Teorem, $Q$'nun gerçek doğrusal ve indirgenemez ikinci dereceden çarpanların çarpımı olduğunu varsayar. Her gerçek katsayılı polinomun böyle bir çarpanlara ayrılışı vardır. Bu, sabit olmayan her polinomun bir karmaşık kökü olduğunu söyleyen cebirin temel teoreminden gelir. Karmaşık analiz cildi bunu ispatlar.
 
 ## Basit parçaların integrali
 
 İki tür basit parça vardır. Birinci tür için tablo, $a$ içermeyen her aralıkta şunu verir:
 $$ \int \frac{dx}{x - a} = \ln \lvert x - a \rvert , \qquad \int \frac{dx}{(x - a)^k} = -\frac{1}{(k - 1)(x - a)^{k-1}} \quad (k \ge 2) . $$
-Burada sınırsız yazılan $\int f$, okuldaki gibi $f$'nin bir ters türevi demektir. İkinci tür için $S = x^2 + px + q = (x + p/2)^2 + d^2$ yazın ve payı $Bx + C = \tfrac B2 (2x + p) + (C - \tfrac{Bp}{2})$ diye ayırın. $S' = 2x + p$ olduğundan ilk parça $\tfrac B2 S'/S^k$ olur ve @sec:tech-table içindeki 2. ve 3. kurallar onun integralini verir: $k = 1$ için $\tfrac B2 \ln S$, $k \ge 2$ için $\tfrac B2 S^{1-k}/(1 - k)$ bulunur. İkinci parça için $u = (x + p/2)/d$ değişken değiştirmesi şunu verir:
+Burada sınırsız yazılan $\int f$, $f$'nin bir ters türevi demektir. İkinci tür için $S = x^2 + px + q = (x + p/2)^2 + d^2$ yazın ve payı $Bx + C = \tfrac B2 (2x + p) + (C - \tfrac{Bp}{2})$ diye ayırın. $S' = 2x + p$ olduğundan ilk parça $\tfrac B2 S'/S^k$ olur ve @sec:tech-table içindeki 2. ve 3. kurallar onun integralini verir: $k = 1$ için $\tfrac B2 \ln S$, $k \ge 2$ için $\tfrac B2 S^{1-k}/(1 - k)$ bulunur. İkinci parça için $u = (x + p/2)/d$ değişken değiştirmesi şunu verir:
 $$ \int \frac{dx}{S^k} = \frac{1}{d^{2k-1}} \int \frac{du}{(1 + u^2)^k} . $$
-$k = 1$ için bu $\frac1d \arctan \frac{x + p/2}{d}$ olur. $k \ge 2$ için kısmi integrasyon $k$'yi bir azaltır (@exr:tech-quadratic-recursion). Sonuç bir ada değer.
+$k = 1$ için bu $\frac1d \arctan \frac{x + p/2}{d}$ olur. $k \ge 2$ için kısmi integrasyon $k$'yi bir azaltır (@exr:tech-quadratic-recursion).
 
 ::: corollary cor:tech-rational-antiderivative (Rasyonel fonksiyonların ters türevleri)
 $P/Q$ bir rasyonel fonksiyon olsun ve $Q$, @thm:partial-fractions içindeki gibi olsun. $Q$'nun sıfırını içermeyen her aralıkta, $P/Q$'nun bir ters türevi vardır; bu ters türev bir rasyonel fonksiyonun, $\ln \lvert x - a \rvert$ ve $\ln(x^2 + px + q)$ ifadelerinin katlarının ve doğrusal fonksiyonların $\arctan$ altındaki görüntülerinin katlarının toplamıdır.

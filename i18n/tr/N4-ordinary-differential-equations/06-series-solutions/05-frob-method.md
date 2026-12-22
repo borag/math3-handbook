@@ -1,16 +1,16 @@
 ---
 title: Frobenius yöntemi
 source: content/N4-ordinary-differential-equations/06-series-solutions/05-frob-method.md
-source_hash: "6f0580eb"
+source_hash: "cf35a00f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Önceki kısımda üsler ve katsayılar için indirgeme bağıntısı bulundu. Bu kısımda serilerin yakınsadığını, yani çözüm verdiğini ispatlayacağız. Ayrıca indirgeme bağıntısının bozulduğu durumlarda ikinci çözümün biçimini bulacağız.
+Bu kısımda serilerin yakınsadığını, yani çözüm verdiğini ispatlayacağız. Ayrıca indirgeme bağıntısının bozulduğu durumlarda ikinci çözümün biçimini bulacağız.
 
 ## Yakınsaklık
 
-@eq:frob-ansatz biçiminde olan, katsayıları @eq:frob-frobenius-recurrence bağıntısından gelen ve $r$ üssü indis denkleminin bir kökü olan çözüme **Frobenius serisi** (Frobenius series) denir. Bu tür çözümlerin hesaplanmasına Frobenius yöntemi denir. $t > 0$ için $t^r$ çarpanı $e^{r \ln t}$ olur, bu yüzden çözümler tekil noktanın sağında tanımlıdır. Solda aynı yöntem $t^r$ yerine $|t|^r$ ile işler, çünkü $s = -t$ dönüşümü @eq:frob-regular denklemini aynı biçimde bir denkleme çevirir.
+@eq:frob-ansatz biçiminde olan, katsayıları @eq:frob-frobenius-recurrence bağıntısından gelen ve $r$ üssü indis denkleminin bir kökü olan çözüme **Frobenius serisi** (Frobenius series) denir. Bu tür çözümlerin hesaplanmasına Frobenius yöntemi denir. Çözümler tekil noktanın sağında tanımlıdır. Solda aynı yöntem $t^r$ yerine $|t|^r$ ile işler, çünkü $s = -t$ dönüşümü @eq:frob-regular denklemini aynı biçimde bir denkleme çevirir.
 
 ::: theorem thm:frob-frobenius (Frobenius teoremi)
 $0$, @eq:frob-regular denkleminin bir düzgün tekil noktası olsun ve $p$ ile $q$ serileri $|t| < R$ için yakınsasın. $r_1 \ge r_2$, indis denkleminin gerçek kökleri olsun.
@@ -33,7 +33,7 @@ ve $t^k$ katsayılarını karşılaştırmak, Taylor katsayılarının aynı $c_
 Yakınsaklık yarıçapının içinde @eq:frob-frobenius-recurrence bağıntısına götüren hesap geçerlidir: $t^r h(t)$ terim terim türetilebilir ve $p$ ile $q$ ile olan çarpımlar Cauchy çarpımlarıdır. Bu yüzden $t^2 y'' + t p y' + q y$ ifadesinde her $t^{r+k}$ kuvvetinin katsayısı @eq:frob-frobenius-recurrence bağıntısının sol tarafıdır ve bu $0$'dır. İkinci durumda $y_1 / y_2 = t^{d} h_1(t) / h_2(t)$ olur ve burada $h_1(0) = h_2(0) = 1$'dir. $0$ yakınında bu oran $d > 0$ olmak üzere $t^d$ gibi davranır, yani sabit değildir ve iki çözüm doğrusal bağımsızdır.
 :::
 
-Yakınsaklık, $p$ ile $q$'nun yakınsadığı bütün dairede geçerlidir. Özellikle $p$ ve $q$ polinomsa Frobenius serileri her $t$ için yakınsar. $\alpha \pm i \beta$ karmaşık kökleri için aynı ispat karmaşık katsayılarla geçerlidir ve $t^{\alpha + i\beta} h(t)$ fonksiyonunun gerçek ve sanal kısımları bir temel sistem oluşturur.
+$p$ ve $q$ polinomsa Frobenius serileri her $t$ için yakınsar. $\alpha \pm i \beta$ karmaşık kökleri için aynı ispat karmaşık katsayılarla geçerlidir ve $t^{\alpha + i\beta} h(t)$ fonksiyonunun gerçek ve sanal kısımları bir temel sistem oluşturur.
 
 ## Logaritmik durum
 

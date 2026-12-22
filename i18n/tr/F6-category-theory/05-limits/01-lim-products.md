@@ -1,7 +1,7 @@
 ---
 title: Çarpımlar ve koçarpımlar
 source: content/F6-category-theory/05-limits/01-lim-products.md
-source_hash: "26551895"
+source_hash: "2d4a9b40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Koçarpımlar düal kavramdır ve bir kategoriden ötekine daha çok farklılık
 5. *Kısmi sıralı kümeler.* Çarpımlara düal olarak, bir kısmi sıralı kümede $x$ ve $y$'nin bir koçarpımı, $x \vee y$ [[least-upper-bound|en küçük üst sınırı]]dır. $12$'nin bölenlerinde bu, en küçük ortak kattır.
 :::
 
-$\mathsf{Grp}$'de çarpım ve koçarpım birbirinden çok uzaktır. $\mathbb{Z} \times \mathbb{Z}$ grubu değişmelidir. $\mathbb{Z} \ast \mathbb{Z}$ grubu, $a$ ve $b$ üreteçleri üzerindeki serbest gruptur. Nedeni şudur: $\mathbb{Z} \ast \mathbb{Z}$ ile $a$, $b$ üzerindeki serbest grup aynı özelliğe sahiptir, ikisinden $K$'ya giden bir homomorfizma $K$'nın bir eleman çiftidir ve @thm:yon-unique teoremi onları izomorf yapar. Bu yüzden $\mathbb{Z} \ast \mathbb{Z}$'de $ab \ne ba$. $\mathbb{Z}/2 \ast \mathbb{Z}/2$ grubu, iki çarpanı da sonlu olduğu hâlde sonsuzdur. $\mathbb{Z}$ üzerinde $s(x) = -x$ ve $t(x) = 1 - x$ etki etsin. İkisinin de mertebesi $2$'dir, dolayısıyla her biri $\mathbb{Z}/2$'den $\mathbb{Z}$'nin birebir örten fonksiyonları grubuna bir homomorfizma verir ve $[s, t]$, $\mathbb{Z}/2 \ast \mathbb{Z}/2$'den o gruba bir homomorfizmadır. İki üretecin çarpımının görüntüsü $s \circ t \colon x \mapsto x - 1$'dir ve mertebesi sonsuzdur. Demek ki iki üretecin çarpımının mertebesi $\mathbb{Z}/2 \ast \mathbb{Z}/2$'de de sonsuzdur.
+$\mathsf{Grp}$'de çarpım ve koçarpım birbirinden çok uzaktır. $\mathbb{Z} \times \mathbb{Z}$ grubu değişmelidir. $\mathbb{Z} \ast \mathbb{Z}$ grubu, $a$ ve $b$ üreteçleri üzerindeki serbest gruptur. Nedeni şudur: $\mathbb{Z} \ast \mathbb{Z}$'den $K$'ya giden bir homomorfizma $K$'nın bir eleman çiftidir, $a$ ve $b$ üzerindeki serbest gruptan $K$'ya giden bir homomorfizma da öyledir. O zaman @thm:yon-unique iki grubu izomorf yapar. Bu yüzden $\mathbb{Z} \ast \mathbb{Z}$'de $ab \ne ba$. $\mathbb{Z}/2 \ast \mathbb{Z}/2$ grubu, iki çarpanı da sonlu olduğu hâlde sonsuzdur. $\mathbb{Z}$ üzerinde $s(x) = -x$ ve $t(x) = 1 - x$ etki etsin. İkisinin de mertebesi $2$'dir, dolayısıyla her biri $\mathbb{Z}/2$'den $\mathbb{Z}$'nin birebir örten fonksiyonları grubuna bir homomorfizma verir ve $[s, t]$, $\mathbb{Z}/2 \ast \mathbb{Z}/2$'den o gruba bir homomorfizmadır. İki üretecin çarpımının görüntüsü $s \circ t \colon x \mapsto x - 1$'dir ve mertebesi sonsuzdur. Demek ki iki üretecin çarpımının mertebesi $\mathbb{Z}/2 \ast \mathbb{Z}/2$'de de sonsuzdur.
 
 ## Bir nesne, iki rol
 

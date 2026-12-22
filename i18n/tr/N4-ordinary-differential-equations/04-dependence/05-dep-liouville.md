@@ -1,12 +1,12 @@
 ---
 title: Liouville formülü
 source: content/N4-ordinary-differential-equations/04-dependence/05-dep-liouville.md
-source_hash: "e4d2e14c"
+source_hash: "a2e78ea6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir akışın $D\varphi_t(\boldsymbol{\xi})$ türevi bir matristir ve determinantı, zaman-$t$ dönüşümünün $\boldsymbol{\xi}$ yakınında hacimleri nasıl değiştirdiğini söyler. Bu sayıyı bulmak için matrisin tamamına ihtiyacımız yoktur. Determinant birinci mertebeden bir doğrusal denklemi sağlar ve katsayı, alanın diverjansıdır. @ex:dep-variational-pendulum içindeki sarkaçta $\det X(1.5) = 1$ idi ve bu kısmın formülü bunu açıklar.
+Bir akışın $D\varphi_t(\boldsymbol{\xi})$ türevi bir matristir ve determinantı, zaman-$t$ dönüşümünün $\boldsymbol{\xi}$ yakınında hacimleri nasıl değiştirdiğini söyler. Bu determinant birinci mertebeden bir doğrusal denklemi sağlar ve katsayı, alanın diverjansıdır. @ex:dep-variational-pendulum içindeki sarkaçta $\det X(1.5) = 1$ idi ve bu kısmın formülü bunu açıklar.
 
 ## Bir doğrusal sistemin çözümünün determinantı
 
@@ -27,7 +27,6 @@ $\det X(t)$'yi çıkarın, $h$'ye bölün ve $h \to 0$ alın. Bu, birinci formü
 
 Özel olarak $\det X(t)$ ya hiçbir zaman $0$ değildir ya da her zaman $0$'dır. Bir anda tersinir olan bir çözüm matrisi her anda tersinirdir. Sabit bir $A$ matrisi ve $X(t) = e^{tA}$ için lemma şunu verir:
 $$ \det e^{tA} = e^{t \operatorname{tr} A} . $$ {#eq:dep-det-exp}
-Köşegen bir matris için bu, $e^{a_1 t} \cdots e^{a_n t} = e^{(a_1 + \dots + a_n)t}$ kuralıdır. Genel bir matris için ise $e^{tA}$ matrisinin özdeğerlerinin çarpımının, $A$'nın özdeğerlerinin toplamının $t$ katının üsteli olduğunu söyler. Bu, Bölüm 2'deki Jordan biçiminden de çıkar.
 
 ## Bir akış için formül
 
@@ -46,7 +45,7 @@ $$ \det D\varphi_t(\boldsymbol{\xi}) = \exp \int_0^t \operatorname{div} \mathbf{
 
 @eq:dep-liouville ve @eq:dep-det ifadelerine **Liouville formülü** (Liouville's formula) deriz. Zamana bağlı bir $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ sistemi için aynı ispat $\det D_{\boldsymbol{\xi}} \mathbf{x}(t; \boldsymbol{\xi}) = \exp \int_{t_0}^t \operatorname{div}_{\mathbf{x}} \mathbf{f}(s, \mathbf{x}(s; \boldsymbol{\xi})) \, ds$ sonucunu verir. Diverjans, $\mathbf{x}$ değişkenine göre alınır.
 
-@eq:dep-liouville ifadesinin sağ tarafı pozitiftir. Yani her zaman-$t$ dönüşümünün türevinin determinantı pozitiftir: bir akış uzayı ters çevirmez. Bu, $\varphi_t$ dönüşümünün $\varphi_0$ özdeşliğine, $0 \le s \le t$ için $\varphi_s$ dönüşümleriyle bağlanmış olması ile uyumludur. Bu dönüşümler boyunca determinant $0$'dan geçemez.
+@eq:dep-liouville ifadesinin sağ tarafı pozitiftir. Yani her zaman-$t$ dönüşümünün türevinin determinantı pozitiftir: bir akış uzayı ters çevirmez.
 
 ## Hacim
 
@@ -80,7 +79,7 @@ Sürtünme ikinci özelliği ortadan kaldırır. $x' = v$, $v' = -\sin x - cv$ s
 $(0, 1.5)$ merkezli $0.4$ yarıçaplı bir daire ve onun $1.5$, $3$ ve $4.5$ zamanlarında akış altındaki görüntüleri. Gri eğriler $H = \tfrac12 v^2 - \cos x$ düzey eğrileridir. Sürtünmesiz sarkaçta görüntüler gerilir ve her birinin alanı, dairenin alanı olan $0.503$'tür. $c = 0.4$ sürtünmeli sarkaçta alanlar $0.276$, $0.151$ ve $0.083$'tür, yani $0.503 e^{-0.4t}$.
 :::
 
-Hacmi koruyan bir akışın, çevresindeki bir yuvarın bütün noktalarını çeken bir denge noktası olamaz. Çünkü o zaman bir yuvar daha küçük hacimli daha küçük bir yuvarın içine taşınırdı. Diverjansı negatif olan bir akış, her sınırlı bölgenin hacmini $t \to \infty$ iken $0$'a götürür. @sec:dep-sensitive kısmındaki Lorenz denklemlerinin diverjansı $-41/3$'tür, yine de çözümleri bir araya gelmez: bir bölge bazı yönlerde incelirken başka bir yönde gerilir.
+Hacmi koruyan bir akışın, çevresindeki bir yuvarın bütün noktalarını çeken bir denge noktası olamaz. Çünkü o zaman bir yuvar daha küçük hacimli daha küçük bir yuvarın içine taşınırdı.
 
 ::: example ex:dep-liouville-linear (Düzlemde bir doğrusal sistem)
 $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$ olmak üzere $\mathbf{x}' = A\mathbf{x}$ için diverjans $a + d = \operatorname{tr} A$'dır. $x' = x$, $y' = -y$ gibi bir eyer alanı korur. $\operatorname{tr} A < 0$ olan bir odak ise alanları $e^{t \operatorname{tr} A}$ ile küçültür.

@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N6-measure/00-front/01-n6-how-to-use.md
-source_hash: "5769d406"
+source_hash: "3ba07e35"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Her bölümün parçaları aynıdır.
 2. Hedefler: bölümden sonra yapabilecekleriniz.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Her kısım, sonlu bir küme, bir aralık ya da bir basamak fonksiyonu gibi küçük bir durum üzerinde bir resimle ya da çözülmüş bir örnekle açılır. Sonra tanımları, tam ispatlarıyla teoremleri ve başka örnekleri verir. Yarım sayfadan uzun bir ispat, birkaç numaralı adımdan oluşan planıyla başlar. Kitabın ispatsız verdiği bir teorem bunu söyler ve bir kaynak gösterir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
-5. Algoritmalar. Her bölüm, Go dilinde programlarıyla algoritmalar verir. Örnekler: sonlu bir kümenin alt kümelerinden oluşan bir ailenin ürettiği σ-cebir, dyadik kareler arasında sıkıştırılmış bir düzlem kümesinin alanı, bir dizinin maksimal fonksiyonu ve kendine benzer bir kümenin boyutu. Programlar kitabın kaynağındaki `examples/N6` klasöründedir; yanlarında sayılarını kesin değerlerle karşılaştıran testler vardır. Kitaptaki resimlerin çoğu böyle bir programın çıktısından çizilmiştir.
+5. Algoritmalar. Her bölüm, Go dilinde programlarıyla algoritmalar verir. Örnekler: sonlu bir kümenin alt kümelerinden oluşan bir ailenin ürettiği σ-cebir ve dyadik kareler arasında sıkıştırılmış bir düzlem kümesinin alanı. Başka örnekler: bir dizinin maksimal fonksiyonu ve kendine benzer bir kümenin boyutu. Programlar kitabın kaynağındaki `examples/N6` klasöründedir; yanlarında sayılarını kesin değerlerle karşılaştıran testler vardır. Kitaptaki resimlerin çoğu böyle bir programın çıktısından çizilmiştir.
 6. “Lean'de” adlı kutular. Kitaptaki bazı teoremler, bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean'de de ispatlanmıştır. Lean'in kütüphanesi ölçü teorisinin büyük bir kısmını içerir, bu yüzden bu kutular çoktur. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu hâliyle ifadesini verir. Bu kutuları atlayabilirsiniz. Onları nasıl okuyacağınızı F1, Bölüm 12 öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
@@ -67,7 +67,7 @@ Bir ölçü uzayı $(X, \mathcal{A}, \mu)$ ile gösterilir: bir $X$ kümesi, $X$
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ile 3, ölçüleri kurar. Bölüm 1, Riemann integralinin nerede bozulduğunu ve neden hiçbir uzunluğun doğrunun bütün alt kümelerine uymadığını gösterir: Vitali kümesi. Bölüm 2 σ-cebirleri, ölçüleri ve iki ölçünün eşit olduğunu ispatlayan π-λ teoremini kurar. Bölüm 3, Lebesgue ölçüsünü aralıklarla örtülerden ve Carathéodory testinden kurar; artan fonksiyonların ölçülerini de aynı yolla kurar. Kesim II, Bölüm 4 ile 6, integrali kurar: ölçülebilir fonksiyonlar, herhangi bir ölçüye göre Lebesgue integrali ve Beppo Levi'nin, Fatou'nun ve Lebesgue'in limit teoremleri. Kesim III, Bölüm 7 ile 9, ölçülerden yeni nesneler yapmanın üç yolunu verir: ölçülerin çarpımları ile Fubini ve Tonelli teoremleri, $L^p$ uzayları ve bir ölçünün başka bir ölçüye göre türevi. Kesim IV, Bölüm 10 ve 11, $\mathbb{R}^n$ içindeki ölçüyü inceler. Bölüm 10 kitabın dönüm noktası olan Lebesgue türev teoremini, Bölüm 11 ise her integrallenebilir fonksiyon için değişken değiştirme formülünü ispatlar. Kesim V, Bölüm 12 ve 13, ölçüleri başka uzaylara taşır: yerel kompakt bir uzay üzerinde doğrusal fonksiyonellerden kurulan Radon ölçüleri ve metrik bir uzay üzerinde her boyuttaki kümeleri ölçen Hausdorff ölçüsü.
+Kesim I, Bölüm 1 ile 3, ölçüleri kurar. Bölüm 1, Riemann integralinin nerede bozulduğunu ve neden hiçbir uzunluğun doğrunun bütün alt kümelerine uymadığını gösterir: Vitali kümesi. Bölüm 2 σ-cebirleri, ölçüleri ve iki ölçünün eşit olduğunu ispatlayan π-λ teoremini kurar. Bölüm 3, Lebesgue ölçüsünü aralıklarla örtülerden ve Carathéodory testinden kurar; artan fonksiyonların ölçülerini de aynı yolla kurar. Kesim II, Bölüm 4 ile 6, integrali kurar: ölçülebilir fonksiyonlar, herhangi bir ölçüye göre Lebesgue integrali ve Beppo Levi'nin, Fatou'nun ve Lebesgue'in limit teoremleri. Kesim III, Bölüm 7 ile 9, ölçülerden yeni nesneler yapmanın üç yolunu verir. Bunlar ölçülerin çarpımları ile Fubini ve Tonelli teoremleri, $L^p$ uzayları ve bir ölçünün başka bir ölçüye göre türevidir. Kesim IV, Bölüm 10 ve 11, $\mathbb{R}^n$ içindeki ölçüyü inceler. Bölüm 10 kitabın dönüm noktası olan Lebesgue türev teoremini, Bölüm 11 ise her integrallenebilir fonksiyon için değişken değiştirme formülünü ispatlar. Kesim V, Bölüm 12 ve 13, ölçüleri başka uzaylara taşır: yerel kompakt bir uzay üzerinde doğrusal fonksiyonellerden kurulan Radon ölçüleri ve metrik bir uzay üzerinde her boyuttaki kümeleri ölçen Hausdorff ölçüsü.
 
 ## Okuma yolları
 

@@ -1,18 +1,18 @@
 ---
 title: "Faz düzlemi"
 source: content/N4-ordinary-differential-equations/11-phase-plane/index.md
-source_hash: "99253e6e"
+source_hash: "26b9c182"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sürtünmesiz bir sarkaç $x'' = -\sin x$ denklemine uyar ve temel fonksiyonlarla yazılmış hiçbir formül onun çözümlerini vermez. Yine de @fig:phpl-opening bütün çözümleri aynı anda gösteriyor. Her eğri, $x$ açısı ile $y = x'$ hızının düzlemindeki bir yörüngedir. Kapalı eğriler ileri geri salınımlardır, üstteki ve alttaki dalgalı eğriler tepeden aşan dönmelerdir. $(\pm\pi, 0)$ noktalarındaki eyerlerden geçen vurgu renkli eğriler ise iki hareket türünü birbirinden ayırır. Bu bölüm, $x' = f(x, y)$, $y' = g(x, y)$ sistemi için böyle bir resmi denklemlerden nasıl çizeceğinizi ve resmin gösterdiğini nasıl ispatlayacağınızı öğretir.
+Sürtünmesiz bir sarkaç $x'' = -\sin x$ denklemine uyar ve temel fonksiyonlarla yazılmış hiçbir formül onun çözümlerini vermez. Yine de @fig:phpl-opening bütün çözümleri aynı anda gösteriyor. Her eğri, $x$ açısı ile $y = x'$ hızının düzlemindeki bir yörüngedir. Kapalı eğriler salınımlardır, dalgalı eğriler tepeden aşan dönmelerdir. $(\pm\pi, 0)$ noktalarındaki eyerlerden geçen vurgu renkli eğriler ise iki hareket türünü birbirinden ayırır. Bu bölüm, $x' = f(x, y)$, $y' = g(x, y)$ sistemi için böyle bir resmi denklemlerden nasıl çizeceğinizi ve resmin gösterdiğini nasıl ispatlayacağınızı öğretir.
 
 ::: figure fig:phpl-opening {fig=n4-phpl-opening width=1.0}
 $[-3\pi, 3\pi] \times [-3, 3]$ üzerinde $x' = y$, $y' = -\sin x$ sarkacının yörüngeleri. Kapalı yörüngeler $(2k\pi, 0)$ denge konumlarını (noktalar) çevreler. Ayırıcı eğriler (vurgu renginde), $\tfrac12 y^2 - \cos x = 1$ düzeyinde $((2k + 1)\pi, 0)$ eyerlerini (içi boş daireler) birleştirir. Bunların dışında sarkaç tepeden aşar: eksenin üstünde sağa, altında sola doğru.
 :::
 
-Bölüm 2 doğrusal sistemlerin portrelerini çizdi, Bölüm 3 ise yörüngelerin kesişmediğini ispatladı. Bölüm 9 ve 10, her seferinde bir denge noktasını, doğrusallaştırma ve Lyapunov fonksiyonlarıyla inceler. Burada ise bütün düzleme bakıyoruz. Sıfır eğimli eğriler düzlemi, alanın sabit bir kadrana baktığı bölgelere ayırır. Bir potansiyel kuyusundaki parçacık için ve Lotka ile Volterra'nın avcıları ve avları için, bir ilk integral yörüngelerin kapalı eğriler olduğunu gösterir ve bir integral onların periyotlarını verir. Bir eğrinin indisi, alanın eğri boyunca kaç kez döndüğünü sayar. Bu, deformasyonla değişmeyen bir tam sayıdır ve yerel bilgilerden global sonuçlar çıkarmayı sağlar: her periyodik yörünge, indisleri toplamı $1$ olan denge noktalarını çevreler. Son olarak Bendixson ve Dulac ölçütü, Green teoremiyle periyodik yörüngeleri dışlar. Bölüm 12 ise periyodik yörünge bulan Poincaré-Bendixson teoremini ispatlar.
+Bölüm 2 doğrusal sistemlerin portrelerini çizdi, Bölüm 9 ve 10 ise her seferinde bir denge noktasını inceler. Burada ise bütün düzleme bakıyoruz. Sıfır eğimli eğriler düzlemi, alanın sabit bir kadrana baktığı bölgelere ayırır. Bir potansiyel kuyusundaki parçacık için ve Lotka ile Volterra'nın avcıları ve avları için, bir ilk integral yörüngelerin kapalı eğriler olduğunu gösterir. Bir eğrinin indisi, alanın eğri boyunca kaç kez döndüğünü sayar. İndis deformasyonla değişmez ve yerel bilgilerden global sonuçlar çıkarmayı sağlar: her periyodik yörünge, indisleri toplamı $1$ olan denge noktalarını çevreler. Son olarak Bendixson ve Dulac ölçütü, Green teoremiyle periyodik yörüngeleri dışlar. Bölüm 12 ise periyodik yörünge bulan Poincaré-Bendixson teoremini ispatlar.
 
 ## Hedefler
 

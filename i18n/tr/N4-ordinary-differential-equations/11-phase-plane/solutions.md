@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N4-ordinary-differential-equations/11-phase-plane/solutions.md
-source_hash: "d005d407"
+source_hash: "13ef0219"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ $a \to 0$ iken $e \to 0$ olur ve $x(\varphi) \to 0$ düzgün yakınsar, dolayıs
 ::: solution exr:phpl-index-higher
 1. Birim çember üzerinde $\bar z^2 = e^{-2 i \varphi}$ olur ve açısı $-2\varphi$, $-4\pi$ kadar değişir. İndis $-2$'dir.
 2. $z^n = e^{i n \varphi}$ için indis $n$, $\bar z^n$ için indis $-n$'dir. Dolayısıyla her tam sayı bir denge noktasının indisidir.
-3. $\mathbf{f}(\cos\varphi, \sin\varphi) = (\cos^2\varphi, -\sin\varphi)$ vektörünün ilk bileşeni $\ge 0$'dır ve yalnızca $\varphi = \pm\frac{\pi}{2}$ için $(0, \mp 1)$ olur. Dolayısıyla açısı $[-\frac{\pi}{2}, \frac{\pi}{2}]$ içinde kalır ve değişimi $0$'dır. İndis $0$'dır. $\mathbf{0}$ yakınında alan, $y$ ekseninin dışında her yerde sağa ve $x$ eksenine doğru bakar: solda yörüngeler bir düğümdeki gibi gelir, sağda bir eyerdeki gibi uzaklaşır, bu bir eyer-düğümdür.
+3. $\mathbf{f}(\cos\varphi, \sin\varphi) = (\cos^2\varphi, -\sin\varphi)$ vektörünün ilk bileşeni $\ge 0$'dır ve yalnızca $\varphi = \pm\frac{\pi}{2}$ için $(0, \mp 1)$ olur. Dolayısıyla açısı $[-\frac{\pi}{2}, \frac{\pi}{2}]$ içinde kalır ve değişimi $0$'dır. İndis $0$'dır. $\mathbf{0}$ yakınında alan, $y$ ekseninin dışında her yerde sağa ve $x$ eksenine doğru bakar. Solda yörüngeler bir düğümdeki gibi gelir, sağda bir eyerdeki gibi uzaklaşır: nokta bir eyer-düğümdür.
 4. $n \ge 2$ için ve madde 3'te $\det D\mathbf{f}(\mathbf{0}) = 0$ olduğundan @prop:phpl-index-types uygulanmaz. $n = 1$ için determinantlar $1$ ve $-1$'dir ve indisler bununla uyuşur.
 :::
 
@@ -187,7 +187,7 @@ Bir yörünge boyunca $dx = f \, dt$ ve $dy = g \, dt$ olduğundan $f \, dy - g 
 :::
 
 ::: solution exr:phpl-lotka-paper
-1. Lotka'nın konağı av $x$ rolünü, asalağı avcı $y$ rolünü oynar. $a$ sabiti konakların asalaksız artış hızı, $c$ asalakların konaksız azalış hızı, $b$ asalakların konakları yok etme hızı, $d$ konakların asalakları besleme hızıdır.
+1. Lotka'nın konağı av $x$ rolünü, asalağı avcı $y$ rolünü oynar. $a$ sabiti konakların asalaksız artış hızı, $c$ asalakların konaksız azalış hızıdır. $b$ sabiti asalakların konakları yok etme hızı, $d$ konakların asalakları besleme hızıdır.
 2. Değişkenlerin ayrılması $\frac{a - b y}{y} \, dy = \frac{-c + d x}{x} \, dx$ verir. İntegral almak $a \log y - b y = -c \log x + d x + \text{sabit}$ verir, bu da $H(x, y) = \text{sabit}$'tir.
 3. $x = c/d + u$ ve $y = a/b + v$ ile doğrusal denklemler $u' = -\frac{b c}{d} v$ ve $v' = \frac{a d}{b} u$ olur. Dolayısıyla $u'' = -a c \, u$ ve periyot $2\pi / \sqrt{a c}$'dir.
 4. @ex:phpl-lv-numbers için $a c = 2$ ve $2\pi/\sqrt2 = 4.4429$'dur. $4.4455$ ile $5.3754$ arasındaki periyotlar çevrimin büyüklüğüyle artar, dolayısıyla küçük salınımların periyodu yalnızca küçük çevrimler için limittir.

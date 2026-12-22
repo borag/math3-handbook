@@ -1,18 +1,18 @@
 ---
 title: Sayısal yöntemler
 source: content/N4-ordinary-differential-equations/07-boundary-value/07-bvp-numerics.md
-source_hash: "101a50af"
+source_hash: "b4d52222"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sınır değer problemlerinin çok azının çözümü kapalı biçimdedir. Bu kısım iki sayısal yöntem verir. Birincisi problemi başlangıç değer problemlerine ve tek değişkenli bir fonksiyonun köküne indirger. İkincisi türevleri farklarla değiştirir ve tek bir doğrusal denklem sistemi çözer.
+Sınır değer problemlerinin çok azının çözümü kapalı biçimdedir. Atış yöntemi problemi başlangıç değer problemlerine ve tek değişkenli bir fonksiyonun köküne indirger. Sonlu farklar yöntemi türevleri farklarla değiştirir ve tek bir doğrusal denklem sistemi çözer.
 
 ## Atış
 
 $[a, b]$ üzerinde $y'' = f(t, y, y')$ olsun ve $y(a) = \alpha$, $y(b) = \beta$ olsun. Bir $m$ sayısı için $y(t; m)$, $y(a) = \alpha$ ve $y'(a) = m$ ile başlangıç değer problemini çözsün ve şu fonksiyon tanımlansın:
 $$ F(m) = y(b; m) - \beta . $$ {#eq:bvp-miss}
-Sınır değer probleminin çözümleri, $F(m) = 0$ olan $y(\cdot\,; m)$ fonksiyonlarıdır. $F$'yi başlangıç değer problemleri için bir çözücüyle hesaplayan ve köklerini, [[bisection-method|ikiye bölme yöntemi]] ya da kiriş yöntemi gibi tek değişkenli denklemler için bir yöntemle bulan yönteme **atış yöntemi** (shooting method) denir. @fig:bvp-opening içindeki resim, $y'' = \frac32 y^2$ için $y(\cdot\,; m)$ eğrilerini gösterir. $F(m)$ ıskalamaları, eğrilerin $t = 1$ noktasındaki yüksekliklerinden hedef olan $1$'i çıkararak bulunur.
+Sınır değer probleminin çözümleri, $F(m) = 0$ olan $y(\cdot\,; m)$ fonksiyonlarıdır. $F$'yi başlangıç değer problemleri için bir çözücüyle hesaplayan ve köklerini, [[bisection-method|ikiye bölme yöntemi]] ya da kiriş yöntemi gibi tek değişkenli denklemler için bir yöntemle bulan yönteme **atış yöntemi** (shooting method) denir.
 
 ::: proposition prop:bvp-shooting (Eğimin fonksiyonu olarak ıskalama)
 $f$, $C^1$ sınıfından olsun ve $y(\cdot\,; m)$, açık bir $I$ aralığındaki $m$ eğimleri için $[a, b]$ üzerinde var olsun.
@@ -128,13 +128,13 @@ $$ (A Y)_i = h^2 \big( -y''(t_i) + q_i Y_i \big) - \frac{h^4}{12} y''''(\xi_i) =
 Bundan @eq:bvp-scheme sistemi çıkarılınca $e_0 = e_n = 0$ ile $|(A e)_i| \le \frac{h^4 M_4}{12}$ elde edilir. $W_i = \frac{h^2 M_4}{24} (t_i - a)(b - t_i)$ olsun. Merkezî fark, $2$. dereceye kadar polinomlar için kesindir, dolayısıyla $-W_{i-1} + 2 W_i - W_{i+1} = -h^2 \cdot \frac{h^2 M_4}{24} \cdot (-2) = \frac{h^4 M_4}{12}$ olur ve $h^2 q_i W_i \ge 0$ ile $(A W)_i \ge \frac{h^4 M_4}{12}$ buluruz. Böylece iki uçta sıfır değerleriyle $A(e - W) \le 0$ ve $A(-e - W) \le 0$ olur. Kesikli maksimum ilkesi $\pm e_i \le W_i$ verir. $(t - a)(b - t) \le \frac14 (b - a)^2$ olduğundan bu, @eq:bvp-fd-error eşitsizliğidir.
 :::
 
-Bu sınır, @eq:bvp-max-bound eşitsizliğinin kesikli bir biçimidir ve $g$ yerine fark bölümünün hatası bulunur. @fig:bvp-fd-error içindeki resim bunu $[0, 1]$ üzerinde $-y'' + (1 + t) y = g$ ile sınar. Burada $g$, $y = \sin \pi t + t$ olacak biçimde seçilmiştir ve $M_4 = \pi^4$ olur. $h = \frac14, \frac18, \frac1{16}, \frac1{32}$ için hatalar $4.57 \cdot 10^{-2}$, $1.12 \cdot 10^{-2}$, $2.79 \cdot 10^{-3}$ ve $6.98 \cdot 10^{-4}$'tür. $h$ her yarıya indiğinde hata yaklaşık $4$'e bölünür ve her hata $\frac{h^2 \pi^4}{96}$ sınırının altındadır. Paketin Go testleri bu oranı ve sınırı kontrol eder.
+Bu sınır, @eq:bvp-max-bound eşitsizliğinin kesikli bir biçimidir ve $g$ yerine fark bölümünün hatası bulunur. @fig:bvp-fd-error içindeki resim bunu $[0, 1]$ üzerinde $-y'' + (1 + t) y = g$ ile sınar. Burada $g$, $y = \sin \pi t + t$ olacak biçimde seçilmiştir ve $M_4 = \pi^4$ olur. $h = \frac14, \frac18, \frac1{16}, \frac1{32}$ için hatalar $4.57 \cdot 10^{-2}$, $1.12 \cdot 10^{-2}$, $2.79 \cdot 10^{-3}$ ve $6.98 \cdot 10^{-4}$'tür. $h$ her yarıya indiğinde hata yaklaşık $4$'e bölünür ve her hata $\frac{h^2 \pi^4}{96}$ sınırının altındadır.
 
 ::: figure fig:bvp-fd-error {fig=n4-bvp-fd-error width=1.0}
 $[0, 1]$ üzerinde $-y'' + (1 + t) y = g$ için, tam çözümü $y = \sin \pi t + t$ iken sonlu farklar yönteminin en büyük hatası; $h = 2^{-2}, \dots, 2^{-10}$ için, logaritmik ölçeklerde (noktalar). Kesikli çizgi, @thm:bvp-finite-difference teoremindeki $\frac{h^2 \pi^4}{96}$ sınırıdır. İkisinin de eğimi $2$'dir.
 :::
 
-Doğrusal olmayan problemler doğrusal olmayan sistemlere götürür. @eq:bvp-bratu Bratu problemi için şema $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$'dır ve bu sistem için [[newton-method|Newton yöntemi]] her adımda bir üç köşegenli sistem çözer. Paketin `Bratu` fonksiyonu bunu yapar. $\lambda = 1$ ve $400$ adımla, $y = 0$ başlangıcı $u(\frac12) \approx 0.1405$ olan alt çözüme, $4 \sin \pi t$ başlangıcı ise $u(\frac12) \approx 4.09$ olan üst çözüme götürür. Bu, @sec:bvp-nonlinear kısmındaki tabloda da görülür.
+@eq:bvp-bratu Bratu problemi için şema $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$'dır ve bu sistem için [[newton-method|Newton yöntemi]] her adımda bir üç köşegenli sistem çözer. $\lambda = 1$ ve $400$ adımla paketin `Bratu` fonksiyonu, @sec:bvp-nonlinear kısmındaki tabloda olduğu gibi, $y = 0$ başlangıcından alt çözümü, $4 \sin \pi t$ başlangıcından ise üst çözümü bulur.
 
 ::: check chk:bvp-numerics
 1. $y(0) = 0$, $y(1) = 1$ ile $[0, 1]$ üzerinde doğrusal $y'' = y$ problemi için atış: $F(m)$'yi ve $m_0 = 0$, $m_1 = 1$'den ilk kiriş adımının verdiği eğimi bulun.

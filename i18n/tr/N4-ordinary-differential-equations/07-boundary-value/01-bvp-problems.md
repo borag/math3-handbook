@@ -1,18 +1,18 @@
 ---
 title: İki noktalı problemler
 source: content/N4-ordinary-differential-equations/07-boundary-value/01-bvp-problems.md
-source_hash: "4a645e10"
+source_hash: "d80e3a07"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir başlangıç değer problemi, bir çözümün değerini ve eğimini tek bir noktada belirler. Fizikten gelen birçok problem ise bunun yerine iki noktanın her birinde bir koşul verir. Bu kısım tanımları ve üç örneği verir ve cevapların başlangıç değer problemlerindekilerden farklı olduğunu gösterir.
+Bir başlangıç değer problemi, bir çözümün değerini ve eğimini tek bir noktada belirler. Fizikten gelen birçok problem ise bunun yerine iki noktanın her birinde bir koşul verir.
 
 ## Bir çubuktaki durağan sıcaklık
 
 İnce bir çubuk $[0, 1]$ boyunca uzanıyor. Yan yüzleri yalıtılmış, iki ucu $0$ sıcaklığında tutuluyor ve bir kaynak birim uzunluk başına $f(t)$ hızıyla ısı ekliyor. Uzun bir süre sonra $u(t)$ sıcaklığı artık değişmez. O zaman kısa bir $[t, t + \Delta t]$ parçasından uçları yoluyla dışarı akan ısı, kaynağın o parçaya eklediği ısıya eşittir. Fourier yasasına göre, iletkenliğin $1$ olduğu birimlerde ısı akışı $-u'$ olur ve denge $-u'(t + \Delta t) + u'(t) = \int_t^{t + \Delta t} f$ biçimindedir. $\Delta t$'ye bölüp $\Delta t \to 0$ yapınca şu bulunur:
 $$ -u'' = f \quad \text{aralık: } [0, 1] , \qquad u(0) = 0 , \qquad u(1) = 0 . $$ {#eq:bvp-rod}
-Denklem ikinci mertebedendir ve her uçta bir koşul vardır. Hiçbir koşul $u'(0)$'ı belirlemez: uçtaki eğim cevabın bir parçasıdır, çünkü çubuğun orada kaybettiği ısıyı verir.
+Hiçbir koşul $u'(0)$'ı belirlemez: uçtaki eğim cevabın bir parçasıdır, çünkü çubuğun orada kaybettiği ısıyı verir.
 
 ::: example ex:bvp-rod (İki ısı kaynağı)
 $f = 1$ için iki kez integral almak $u = -\frac12 t^2 + c_1 t + c_2$ verir. Koşullar $c_2 = 0$ ve $c_1 = \frac12$ verir, yani $u = \frac12 t (1 - t)$ olur ve en büyük değer ortada $\frac18$'dir.
@@ -22,7 +22,7 @@ $$ u(t) = \frac{t}{2} \quad \text{aralık: } \big[ 0, \tfrac13 \big] , \qquad u(
 ayrıca $u(1 - t) = u(t)$ olur. En büyük değer $u(\frac12) = \frac14 - \frac{1}{24} = \frac{5}{24}$'tür. Burada $f$'nin iki sıçraması vardır ve $u''$ de aynı sıçramalara sahiptir, $u$ ile $u'$ ise süreklidir.
 :::
 
-@fig:bvp-rod içindeki resim iki kaynağı ve iki sıcaklığı gösteriyor. Aynı ısı daha küçük bir bölgede olunca ortada daha yüksek bir sıcaklık verir: $\frac{3}{24}$ yerine $\frac{5}{24}$. Uçlara yakın yerlerde iki sıcaklığın eğimi de aynı $\frac12$'dir, çünkü her uçtan aynı $\frac12$ ısısı çıkar.
+@fig:bvp-rod içindeki resim iki kaynağı ve iki sıcaklığı gösteriyor. Uçlara yakın yerlerde iki sıcaklığın eğimi de aynı $\frac12$'dir, çünkü her uçtan aynı $\frac12$ ısısı çıkar.
 
 ::: figure fig:bvp-rod {fig=n4-bvp-rod width=1.0}
 İki ucu $0$ olan bir çubuktaki durağan sıcaklık. (a) Toplam ısısı aynı $1$ olan iki ısı kaynağı: $f = 1$ (sürekli çizgi) ve orta üçte birlik parçada $f = 3$ (kesikli çizgi). (b) En büyük değeri $\frac18$ olan $u = \frac12 t(1 - t)$ sıcaklığı (sürekli çizgi) ve en büyük değeri $\frac{5}{24}$ olan, @ex:bvp-rod örneğindeki parçalı ikinci dereceden fonksiyon (kesikli çizgi).
@@ -48,9 +48,9 @@ biçimindeyse ($(\alpha_0, \alpha_1) \ne (0, 0)$ ve $(\beta_0, \beta_1) \ne (0, 
 ::: lean def:bvp-separated
 :::
 
-İki katsayısı da sıfırdan farklı olan diğer ayrık koşullara çoğunlukla Robin koşulları denir. Çubukta $h > 0$ olmak üzere $u'(1) + h u(1) = 0$ koşulu, ucun havaya sıcaklığıyla orantılı bir hızla ısı verdiğini söyler. $y(a) = y(b)$ ve $y'(a) = y'(b)$ periyodik koşulları ayrık değildir, çünkü her biri iki ucu da içerir. Bunlar, $a$ ile $b$'nin aynı nokta olduğu bir halkayı betimler.
+İki katsayısı da sıfırdan farklı olan diğer ayrık koşullara çoğunlukla Robin koşulları denir. $y(a) = y(b)$ ve $y'(a) = y'(b)$ periyodik koşulları ayrık değildir, çünkü her biri iki ucu da içerir. Bunlar, $a$ ile $b$'nin aynı nokta olduğu bir halkayı betimler.
 
-Çubuk en basit durumdur. Mekanikten gelen iki problem daha aynı biçimdedir. Uzunluğu boyunca yüklenen bir kiriş, $E I \, y'''' = w(t)$ olacak biçimde bir $y$ eğrisine bükülür. Burada $w$ yük, $E I$ ise sertliktir. Bu denklem dördüncü mertebedendir ve her uçta iki koşul ister: duvara yatay olarak gömülü bir kirişte orada $y = y' = 0$ olur, bir mesnet üzerinde duran kirişte ise $y = y'' = 0$ olur. İki direk arasında asılı duran bir kablonun biçimi $y'' = k \sqrt{1 + y'^2}$ koşulunu sağlayan $y$'dir; burada $k$, birim uzunluğun ağırlığının yatay gerilime oranıdır. İki direğin yükseklikleri iki koşuldur. Bu denklem doğrusal değildir ve @exr:bvp-cable, bir zincir eğrisi olan $y = \frac1k \cosh\big( k(t - t_0) \big) + c$ fonksiyonunun onu çözdüğünü gösterir.
+İki direk arasında asılı duran bir kablonun biçimi $y'' = k \sqrt{1 + y'^2}$ koşulunu sağlayan $y$'dir; burada $k$, birim uzunluğun ağırlığının yatay gerilime oranıdır. İki direğin yükseklikleri iki koşuldur. Bu denklem doğrusal değildir ve @exr:bvp-cable, bir zincir eğrisi olan $y = \frac1k \cosh\big( k(t - t_0) \big) + c$ fonksiyonunun onu çözdüğünü gösterir.
 
 ## Tek çözüm, çözümsüzlük ya da çok sayıda çözüm
 
@@ -64,9 +64,9 @@ $[0, b]$ üzerinde $y'' + y = 0$ denklemi $y(0) = 0$ ve $y(b) = \beta$ ile veril
 3. $b = \pi$ ve $\beta = 0$ ise her $c_2$ işe yarar ve $c_2 \sin t$ biçiminde sonsuz sayıda çözüm vardır.
 :::
 
-Üç durumda da denklem aynıdır ve katsayıları pürüzsüzdür. Değişen şey aralık ve verilerdir. $b = \pi$ için, $\beta = 0$ olan homojen problemin sıfırdan farklı $\sin t$ çözümü vardır ve işleri bozan da budur. Bir sonraki kısım, doğrusal bir problemin ancak bu yolla bozulabileceğini ispatlar.
+$b = \pi$ için, $\beta = 0$ olan homojen problemin sıfırdan farklı $\sin t$ çözümü vardır ve işleri bozan da budur. Bir sonraki kısım, doğrusal bir problemin ancak bu yolla bozulabileceğini ispatlar.
 
-Örnekteki yöntem her doğrusal problem için işe yarar. $y_1$, $y_2$, $L y = 0$ denkleminin bir temel sistemi ve $y_p$, $L y = g$ denkleminin bir çözümü olsun. $L y = g$ denkleminin her çözümü $y = y_p + c_1 y_1 + c_2 y_2$ biçimindedir ve iki koşul, $c_1$ ile $c_2$ için iki doğrusal denklemdir. Yani doğrusal bir sınır değer problemi, kılık değiştirmiş bir $2 \times 2$ doğrusal sistemdir ve çözümleri bu sistemin çözümleridir.
+Örnekteki yöntem her doğrusal problem için işe yarar. $y_1$, $y_2$, $L y = 0$ denkleminin bir temel sistemi ve $y_p$, $L y = g$ denkleminin bir çözümü olsun. $L y = g$ denkleminin her çözümü $y = y_p + c_1 y_1 + c_2 y_2$ biçimindedir ve iki koşul, $c_1$ ile $c_2$ için iki doğrusal denklemdir. Yani doğrusal bir sınır değer problemi, kılık değiştirmiş bir $2 \times 2$ doğrusal sistemdir.
 
 ::: check chk:bvp-problems
 1. $[0, 1]$ üzerinde $y'' = 0$ denklemini $y(0) = 1$ ve $y'(1) = 2$ ile çözün.
