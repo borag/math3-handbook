@@ -1,0 +1,25 @@
+---
+title: "Notlar"
+source: content/G5-algebraic-topology/02-fundamental-group/notes.md
+source_hash: "a0e65966"
+translator: agent:tr-claude-opus-5-6-2026-12
+reviewed_by: ""
+---
+
+## Tarihçe
+
+Poincaré temel grubu 1895 tarihli *Analysis situs*'un 12. kısmında tanımladı [@poincare1895]. Bu gruba, $\log z$ ve $\sqrt{z}$ gibi, nokta kapalı bir kontur boyunca dolandığında değerleri değişen çok değerli fonksiyonlardan ulaştı; @exr:fgrp-poincare onun düşüncesini izler. Grubu, Betti sayılarının aynı olduğu yerde manifoldları birbirinden ayırmak için kullandı. 1904 tarihli beşinci ekinde [@poincare1904], homolojisi kürenin homolojisi olan ama temel grubu aşikâr olmayan 3 boyutlu bir manifold kurdu. Sonra, temel grubu aşikâr olan 3 boyutlu kapalı bir manifoldun küre olmak zorunda olup olmadığını sordu. Bu soru Poincaré sanısıdır.
+
+Brouwer'in manifoldların dönüşümleri üzerine 1911 tarihli makalesi [@brouwer1911], aynı boyutlu manifoldlar arasındaki bir dönüşümün derecesini tanımladı ve bunun homotopi altında değişmediğini ispatladı. Bununla her boyuttaki yuvar için sabit nokta teoremini ispatladı; @thm:fgrp-brouwer 2 boyutlu durumdur. Borsuk 1933'te, tek olan bir $S^n \to \mathbb{R}^n$ dönüşümünün bir sıfırı olduğunu ve @exr:fgrp-borsuk-antipodes alıştırmasındaki kapalı örtüler teoremini ispatladı [@borsuk1933]. O makalede sorunun sahibi olarak Ulam'ı anar, bu yüzden @thm:fgrp-borsuk-ulam-two iki adı da taşır. Hurewicz bütün boyutlardaki homotopi gruplarını 1935'te tanımladı [@hurewicz1935]; temel grup bunların ilkidir. Massey'nin kitabı [@massey1991], yüzeyleri, temel grubu ve örtü uzaylarını homolojiden önce ele alan bir ilk derstir; bu, bu cildin sırasıdır.
+
+## Buradan nereye
+
+Bölüm 3, daha basit uzaylardan yapıştırılan uzayların temel gruplarını Seifert-van Kampen teoremiyle hesaplar. Sekiz şeklinin $a$ ve $b$ ilmeklerinin değişmeli olmadığını gösterir ve çizgelerin, yüzeylerin ve yonca düğümünün tümleyeninin gruplarını hesaplar. Bölüm 4, @sec:fgrp-circle kısmındaki çemberin üzerindeki doğruyu örtü uzayları teorisine dönüştürür ve $n \ge 2$ için $\pi_1(\mathbb{R}P^n) \cong \mathbb{Z}/2$ olduğunu ispatlar. Bölüm 7, @sec:fgrp-applications kısmının teoremlerini bütün boyutlarda, $\pi_1$ yerine homolojiyle ispatlar.
+
+Bu bölüm, önceki ciltlerin ispatsız verdiği iddiaları karara bağlar. G1, Bölüm 7, $S^1$'in $D^2$'nin bir retraktı olmadığını; G1, Bölüm 4 ve N3, Bölüm 6 ise $\mathbb{R}^2$'nin $\mathbb{R}^3$'e homeomorf olmadığını belirtir (@cor:fgrp-no-retraction, @cor:fgrp-plane-not-space). G1, Bölüm 4 ve N3, Bölüm 6, bu bölümün başladığı yolları ve yol bağlantılı uzayları verir; N3, Bölüm 4 ise @prop:fgrp-homotopy-lifting ispatının kullandığı Lebesgue sayısını verir. G1, Bölüm 12'de @prop:fsp-homotopy-paths bir homotopiyi, dönüşümlerin bir uzayında bir yol olarak okur; dolayısıyla ilmeklerin bir yol homotopisi, ilmekler uzayında bir yoldur. N2, Bölüm 12, bir eğrinin dolanım sayısını bir eğrisel integralle tanımlar ve Kısım 2.7 bunun derece olduğunu gösterir.
+
+Mathlib'de [@mathlib2026] uçları sabit yolların homotopisi `Path.Homotopy` ile, yol homotop yollar `Path.Homotopic` ile yazılır (@def:fgrp-path-homotopy). Temel grup `FundamentalGroup`, temel grupoit `FundamentalGroupoid` ile yazılır (@def:fgrp-fundamental-group). @thm:fgrp-basepoint içindeki taban noktası değişimi `FundamentalGroup.fundamentalGroupMulEquivOfPath` ile yazılır. İndüklenmiş homomorfizma `FundamentalGroup.map` ile yazılır (@def:fgrp-induced). @thm:fgrp-homotopy-invariance teoreminin iki maddesi, temel grupoit için ifade edilmiş olan `FundamentalGroupoidFunctor.homotopicMapsNatIso` ve `FundamentalGroupoidFunctor.equivOfHomotopyEquiv`'dir. @prop:fgrp-product ise `FundamentalGroupoidFunctor.prodIso`'dur. Basit bağlantılı uzay `SimplyConnectedSpace` ile yazılır ve `simply_connected_iff_loops_nullhomotopic`, @def:fgrp-simply-connected tanımının ilmeklerle verilen biçimidir. Çember `AddCircle p`, yani $p$ modülünde doğrudur. Bir ilmeğin derecesi `AddCircle.windingNumber` ile yazılır (@def:fgrp-loop-degree) ve @thm:fgrp-circle, @exr:fgrp-lean-circle alıştırmasının kullandığı `AddCircle.windingNumberIso`'dur. @thm:fgrp-brouwer, @thm:fgrp-borsuk-ulam-two ve @prop:fgrp-sphere ifadelerini Mathlib'de bulamadık; bunlar yenidir.
+
+## Başka kitaplar
+
+Hatcher [@hatcher2002, Kısım 1.1], Kısım 2.2 ile 2.6 arasının çoğunu, $\pi_1(S^1) \cong \mathbb{Z}$ için aynı yükseltme ispatıyla ve $S^2$ için Borsuk-Ulam teoremiyle birlikte ele alır. Munkres [@munkres2000, Bölüm 9] aynı konuyu, cebirin temel teoremi ve küre üzerindeki teoremlerle birlikte daha ayrıntılı verir. Massey [@massey1991, Bölüm 2] temel grubu tanımlar ve $\pi_1(S^1)$'i hesaplar; onun 5. bölümü örtü uzaylarını genel olarak ele alır. Fulton [@fulton1995] ters yönde gider. N2'nin yaptığı gibi, düzlemdeki eğrisel integraller ve dolanım sayılarıyla başlar. Dolanım sayılarıyla cebirin temel teoremini, sabit nokta teoremini ve antipodal noktalar teoremini ispatlar. Örtü uzayları ve temel grup ancak daha sonraki bir kısımda gelir. Kısım 2.7 bu iki sıra arasındaki köprüdür.

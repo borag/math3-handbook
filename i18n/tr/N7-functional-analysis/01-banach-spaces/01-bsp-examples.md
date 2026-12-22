@@ -69,7 +69,7 @@ Testler $\lVert (3, 4) \rVert_1 = 7$ ve $\lVert (3, 4) \rVert_2 = 5$ değerlerin
 
 ## Dört operatör ve plan
 
-Kitap boyunca dört operatör sürekli kullanılır: Volterra operatörü $V$, sağ kaydırma $S$, çarpma operatörü $M$ ve telin operatörü $K$. Bunlar, bu kısmın iki uzayı olan $L^2[0, 1]$ ve $\ell^2$ üzerinde etki eder. Bölüm 3 bunların normlarını hesaplar.
+Kitap boyunca dört operatör sürekli kullanılır: Volterra operatörü $V$, sağa kaydırma $S$, çarpma operatörü $M$ ve telin operatörü $K$. Bunlar, bu kısmın iki uzayı olan $L^2[0, 1]$ ve $\ell^2$ üzerinde etki eder. Bölüm 3 bunların normlarını hesaplar.
 
 Bölümün planı şöyledir. @sec:bsp-complete kısmı, yukarıdaki uzayların tam olduğunu ispatlar. @sec:bsp-finite-dim kısmı, sonlu boyutun ne sağladığını hatırlatır. @sec:bsp-quotient kısmı bölüm uzaylarını ve tümleyenleri kurar. @sec:bsp-convexity kısmı birim yuvarın biçimini inceler. @sec:bsp-bases kısmı tabanları inceler. @sec:bsp-isomorphism kısmı uzayları izomorfizmalarla karşılaştırır.
 

@@ -52,7 +52,7 @@ $V$ bir iç çarpım uzayı ve $W$ sonlu boyutlu bir alt uzay olsun. O zaman her
 :::
 
 ::: proof
-$w_1$ ve $w_2$ en iyi yaklaşımlar olsun ve $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$ olsun. $u = f - w_1$ ve $v = f - w_2$ için paralelkenar kuralı şunu verir:
+$w_1$ ve $w_2$ en iyi yaklaşımlar olsun ve $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$ olsun. $u = f - w_1$ ve $v = f - w_2$ için paralelkenar yasası şunu verir:
 $$ \Bigl\lVert f - \frac{w_1 + w_2}{2} \Bigr\rVert^2 = \frac{2 \lVert u \rVert^2 + 2 \lVert v \rVert^2 - \lVert u - v \rVert^2}{4} = d^2 - \frac{\lVert w_1 - w_2 \rVert^2}{4} . $$
 $(w_1 + w_2)/2 \in W$ olduğundan sol taraf en az $d^2$'dir, dolayısıyla $w_1 = w_2$ olur. Gram-Schmidt ile $W$'nin ortonormal bir tabanı vardır, bu yüzden izdüşüm vardır ve @thm:best-approximation gereğince $f$'ye $W$'nin her başka noktasından daha yakındır.
 :::

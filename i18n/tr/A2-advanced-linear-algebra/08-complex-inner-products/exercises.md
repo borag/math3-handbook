@@ -66,8 +66,8 @@ Her vektörün 4. mertebeden ayrık Fourier dönüşümünü bulun ve her cevab�
 :::
 
 ::: exercise exr:cip-parallelogram {level=2}
-1. Karmaşık bir iç çarpım uzayında $\lVert u + v \rVert^2 + \lVert u - v \rVert^2 = 2\lVert u \rVert^2 + 2\lVert v \rVert^2$ paralelkenar kuralını ispatlayın.
-2. $\mathbb{C}^2$ üzerinde $\lVert z \rVert_\infty = \max(|z_1|, |z_2|)$ tanımlayın. $u = (1, 0)$ ve $v = (0, 1)$ için paralelkenar kuralının sağlanmadığını gösterin. Uzunluğu $\lVert \cdot \rVert_\infty$ olan hiçbir Hermitsel iç çarpım bulunmadığını açıklayın.
+1. Karmaşık bir iç çarpım uzayında $\lVert u + v \rVert^2 + \lVert u - v \rVert^2 = 2\lVert u \rVert^2 + 2\lVert v \rVert^2$ paralelkenar yasasını ispatlayın.
+2. $\mathbb{C}^2$ üzerinde $\lVert z \rVert_\infty = \max(|z_1|, |z_2|)$ tanımlayın. $u = (1, 0)$ ve $v = (0, 1)$ için paralelkenar yasasının sağlanmadığını gösterin. Uzunluğu $\lVert \cdot \rVert_\infty$ olan hiçbir Hermitsel iç çarpım bulunmadığını açıklayın.
 :::
 
 ::: exercise exr:cip-polarization-real {level=3 lean=true}

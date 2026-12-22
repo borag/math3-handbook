@@ -126,7 +126,7 @@ Bir $V \to \mathbb{R}$ sınırlı doğrusal dönüşümüne sınırlı doğrusal
 :::
 
 ::: exercise exr:nsp-parallelogram {level=4 source=jordanvonneumann1935}
-Bir norm, $x \ne 0$ için $\langle x, x \rangle > 0$ olan simetrik bir çift doğrusal form $\langle \cdot, \cdot \rangle$ ile $\lVert x \rVert^2 = \langle x, x \rangle$ sağlanıyorsa bir iç çarpımdan gelir. Jordan ve von Neumann 1935'te bunun ancak ve ancak norm şu paralelkenar kuralını sağlıyorsa geçerli olduğunu ispatladı:
+Bir norm, $x \ne 0$ için $\langle x, x \rangle > 0$ olan simetrik bir çift doğrusal form $\langle \cdot, \cdot \rangle$ ile $\lVert x \rVert^2 = \langle x, x \rangle$ sağlanıyorsa bir iç çarpımdan gelir. Jordan ve von Neumann 1935'te bunun ancak ve ancak norm şu paralelkenar yasasını sağlıyorsa geçerli olduğunu ispatladı:
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 . $$
 
 1. Bir iç çarpımdan gelen bir normun bu kuralı sağladığını gösterin.

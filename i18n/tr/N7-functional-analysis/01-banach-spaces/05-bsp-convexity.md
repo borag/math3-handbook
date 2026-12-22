@@ -30,14 +30,14 @@ Her uzayda, $\lVert \frac12 (x + y) \rVert = 1$ olan $x \ne y$ birim vektörleri
 :::
 
 ::: example ex:bsp-l2-uniformly-convex (Hilbert uzayları)
-$L^2(\mu)$ normu, $\lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2$ paralelkenar kuralını sağlar. $\lVert x \rVert, \lVert y \rVert \le 1$ ve $\lVert x - y \rVert \ge \varepsilon$ için bu kural şunu verir:
+$L^2(\mu)$ normu, $\lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2$ paralelkenar yasasını sağlar. $\lVert x \rVert, \lVert y \rVert \le 1$ ve $\lVert x - y \rVert \ge \varepsilon$ için bu yasa şunu verir:
 $$ \Big\lVert \frac{x + y}{2} \Big\rVert^2 \le 1 - \frac{\varepsilon^2}{4} , \qquad \delta = 1 - \sqrt{1 - \varepsilon^2/4} . $$
 Demek ki $L^2(\mu)$ ve onunla birlikte $\ell^2$ düzgün dışbükeydir. Aynısı iç çarpımlı her uzayda geçerlidir (Bölüm 2).
 :::
 
 ## Clarkson eşitsizlikleri
 
-$p \ne 2$ için paralelkenar kuralı bozulur ama Clarkson onun yerini tutan eşitsizlikler bulmuştur.
+$p \ne 2$ için paralelkenar yasası bozulur ama Clarkson onun yerini tutan eşitsizlikler bulmuştur.
 
 ::: proposition prop:bsp-clarkson (Clarkson)
 $1 < p < \infty$ ve her $\mu$ ölçüsü için $L^p(\mu)$ uzayı düzgün dışbükeydir. Özel olarak $\ell^p$ düzgün dışbükeydir.

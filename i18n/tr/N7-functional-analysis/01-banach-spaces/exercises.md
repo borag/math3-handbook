@@ -19,7 +19,7 @@ $f(x) = x (1 - x)$ fonksiyonunun $0$ ve $1$ düzeylerindeki Faber-Schauder katsa
 :::
 
 ::: exercise exr:bsp-quotient-axis {level=1}
-Maks normlu düzlemde $M$ birinci eksen olsun. $(1, 2)$ noktasının sınıfının bölüm normunu bulun. Aynısını $\lVert \cdot \rVert_1$ normu ile yapın.
+Maksimum normlu düzlemde $M$ birinci eksen olsun. $(1, 2)$ noktasının sınıfının bölüm normunu bulun. Aynısını $\lVert \cdot \rVert_1$ normu ile yapın.
 :::
 
 ::: exercise exr:bsp-l1-dense-l2 {level=2}

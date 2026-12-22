@@ -6,8 +6,8 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bir bölüm uzayı üzerindeki homotopiler, ilk uzay üzerinde yapıştırmaya saygı gösteren homotopilerden gelir (@cor:htpy-quotient-homotopy).
-- Homotopi, bileşkeye saygı gösteren bir denklik bağıntısıdır (@thm:htpy-equivalence-relation, @prop:htpy-composition) ve $S^n$'den çıkan bir dönüşüm, ancak ve ancak $D^{n+1}$'e genişletilebiliyorsa sıfıra homotoptur (@prop:htpy-nullhomotopic-extends).
+- Bir bölüm uzayı üzerindeki homotopiler, ilk uzay üzerinde yapıştırmaya uyan homotopilerden gelir (@cor:htpy-quotient-homotopy).
+- Homotopi, bileşkeyle uyumlu bir denklik bağıntısıdır (@thm:htpy-equivalence-relation, @prop:htpy-composition) ve $S^n$'den çıkan bir dönüşüm, ancak ve ancak $D^{n+1}$'e genişletilebiliyorsa sıfıra homotoptur (@prop:htpy-nullhomotopic-extends).
 - $\mathbb{R}^n \setminus \{ 0 \} \simeq S^{n-1}$ olur, Möbius şeridi $\simeq S^1$ olur ve büyük harfler üç homotopi tipine ayrılır (@prop:htpy-punctured-space, @ex:htpy-mobius, @ex:htpy-letters).
 - Bir deformasyon retraksiyonu bir homotopi denkliği verir (@lem:htpy-deformation-equivalence). Delinmiş simit ve Klein şişesi $\simeq S^1 \vee S^1$ olur ve tarak uzayı sabit noktanın önemli olduğunu gösterir (@ex:htpy-punctured-torus, @prop:htpy-comb-no-retraction).
 - Her dönüşüm, dönüşüm silindiri aracılığıyla bir homotopi denkliği ile ardından gelen bir içerme dönüşümünün bileşkesidir (@thm:htpy-mapping-cylinder). Koniler büzülebilirdir ve $S(S^n) \cong S^{n+1}$ olur (@prop:htpy-cone-contractible, @prop:htpy-suspension-sphere).

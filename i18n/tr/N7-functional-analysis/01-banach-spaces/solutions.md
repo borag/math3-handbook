@@ -65,7 +65,7 @@ $f(0) = 0$ ve $f(1) - f(0) = 0$. $0$ düzeyinde $a_{0,0} = f(\frac12) = \frac14$
 :::
 
 ::: solution exr:bsp-quotient-axis
-Maks normuyla $\inf_t \max(|1 - t|, 2) = 2$ olur ve her $t \in [-1, 3]$ için elde edilir. $\lVert \cdot \rVert_1$ ile $\inf_t (|1 - t| + 2) = 2$ olur ve yalnızca $t = 1$ için elde edilir. İki durumda da $\lVert [x] \rVert = |x_2|$ ve $[x] \mapsto x_2$, $\mathbb{R}^2 / M$ uzayından $\mathbb{R}$ üzerine bir izometrik izomorfizmadır.
+Maksimum normuyla $\inf_t \max(|1 - t|, 2) = 2$ olur ve her $t \in [-1, 3]$ için elde edilir. $\lVert \cdot \rVert_1$ ile $\inf_t (|1 - t| + 2) = 2$ olur ve yalnızca $t = 1$ için elde edilir. İki durumda da $\lVert [x] \rVert = |x_2|$ ve $[x] \mapsto x_2$, $\mathbb{R}^2 / M$ uzayından $\mathbb{R}$ üzerine bir izometrik izomorfizmadır.
 :::
 
 ::: solution exr:bsp-l1-dense-l2

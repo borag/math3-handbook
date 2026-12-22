@@ -27,10 +27,10 @@ $p_0 \in M$ olsun. @thm:sie-slice-chart gereğince, $\mathbb{R}^n$ içinde $p_0$
 
 Aynı tanım bir manifoldun içinde de işe yarar. $S \subseteq M \subseteq \mathbb{R}^n$ gömülü altmanifoldlar ise, $S$'nin $M$ içindeki $p$ noktasındaki normal uzayı $T_pM \cap (T_pS)^\perp$ olur. Aynı ispat, $M$'nin dilim haritalarıyla, bunun $TM|_S$'nin bir altdemeti olduğunu gösterir. Sıradaki örnek, aşikâr olmayan bir normal demettir.
 
-::: example ex:vbd-mobius-core (Bir Möbius şeridinin çekirdek çemberi)
+::: example ex:vbd-mobius-core (Bir Möbius şeridinin orta çemberi)
 $M$, $\mathbb{R}^3$ içinde
 $$ \mathbf{x}(t, s) = \big( (2 + s\cos\tfrac{t}{2}) \cos t, \ (2 + s\cos\tfrac{t}{2}) \sin t, \ s\sin\tfrac{t}{2} \big) , \qquad \lvert s \rvert < 1 , $$ {#eq:vbd-mobius-surface}
-ile verilen Möbius yüzeyi olsun ve $C = \{ \mathbf{x}(t, 0) \}$ onun yarıçapı $2$ olan çekirdek çemberi olsun. $C$ boyunca
+ile verilen Möbius yüzeyi olsun ve $C = \{ \mathbf{x}(t, 0) \}$ onun yarıçapı $2$ olan orta çemberi olsun. $C$ boyunca
 $$ \mathbf{x}_t(t, 0) = (-2\sin t, \, 2\cos t, \, 0) , \qquad \mathbf{n}(t) = \mathbf{x}_s(t, 0) = \big( \cos\tfrac{t}{2}\cos t, \, \cos\tfrac{t}{2}\sin t, \, \sin\tfrac{t}{2} \big) $$
 vektörleri ortogonaldir ve $T_pM$'yi gerer. Yani $\mathbf{n}(t)$, $C$'nin $M$ içindeki normal doğrusunu gerer. $t$ bir kez dolanırken $\mathbf{n}(t)$ yarım tur döner: $\mathbf{n}(t + 2\pi) = -\mathbf{n}(t)$. @ex:vbd-mobius-band içindeki Möbius demeti $E_1$'den gelen $[t, v] \mapsto (\mathbf{x}(t, 0), v\,\mathbf{n}(t))$ dönüşümü iyi tanımlıdır, çünkü $[t + 2\pi, -v]$, $-v\,\mathbf{n}(t + 2\pi) = v\,\mathbf{n}(t)$ noktasına gider. Dönüşüm pürüzsüzdür, çünkü @eq:vbd-mobius-chart haritasında $(t, v) \mapsto (\mathbf{x}(t, 0), v\,\mathbf{n}(t))$ biçiminde yazılır. Her lifte doğrusal ve birebir örtendir, bu yüzden @lem:vbd-fibrewise-iso gereğince $C$'nin $M$ içindeki normal demeti $E_1$'e izomorftur ve aşikâr değildir.
 :::
@@ -38,7 +38,7 @@ vektörleri ortogonaldir ve $T_pM$'yi gerer. Yani $\mathbf{n}(t)$, $C$'nin $M$ i
 @fig:vbd-normal iki durumu gösteriyor: $\mathbb{R}^3$ içindeki düğümlü bir eğri boyunca normal düzlemleri ve Möbius yüzeyinin çekirdeği boyunca normal doğruları.
 
 ::: figure fig:vbd-normal {fig=g4-vbd-normal width=1.0}
-(a) $\mathbb{R}^3$ içinde bir yonca düğümü, on altı noktada bir normal çatı ve çevresindeki yarıçapı $0.3$ olan tüp. Çatı bir tur sonra kendine döner. (b) @eq:vbd-mobius-surface Möbius yüzeyinin çekirdek çemberi ve @ex:vbd-mobius-core içindeki $\mathbf{n}(t)$ normal vektörü. Bir tur sonra $\mathbf{n}$, $-\mathbf{n}$ olarak geri gelir.
+(a) $\mathbb{R}^3$ içinde bir yonca düğümü, on altı noktada bir normal çatı ve çevresindeki yarıçapı $0.3$ olan tüp. Çatı bir tur sonra kendine döner. (b) @eq:vbd-mobius-surface Möbius yüzeyinin orta çemberi ve @ex:vbd-mobius-core içindeki $\mathbf{n}(t)$ normal vektörü. Bir tur sonra $\mathbf{n}$, $-\mathbf{n}$ olarak geri gelir.
 :::
 
 ## Tüp komşuluk teoremi
@@ -71,7 +71,7 @@ Böylece $E$, $NM_\varepsilon$'un $U_\varepsilon$ üzerine birebir örten bir ye
 
 ## Kapalı bir eğrinin tüpü
 
-$C \subseteq \mathbb{R}^3$ kapalı bir eğri, yani bir $S^1 \to \mathbb{R}^3$ gömmesinin görüntüsü olsun. Normal demetinin rankı $2$'dir ve aşikârdır: @exr:vbd-tube-curve, $NC$'nin global bir $V, Z$ çatısını kurar. Çatı ortonormal olduğunda, bir $NC \cong C \times \mathbb{R}^2$ aşikârlaştırması $NC_\varepsilon$'u $C \times \{ \text{yarıçapı } \varepsilon \text{ olan daire} \}$ kümesine gönderir. Dolayısıyla @thm:vbd-tubular gereğince, her düğüm için $U_\varepsilon$ tüpü, @fig:vbd-normal içindeki gibi $S^1 \times D^2$'ye, yani dolu bir simide difeomorftur. Möbius yüzeyinde ise durum farklıdır. Yüzey içinde çekirdek çemberinin çevresindeki ince bir şerit $\{ \lvert s \rvert < \varepsilon \}$ kümesidir. Bu, $E_1$ demeti için $(NC)_\varepsilon$'un bir kopyasıdır ve bir dairesel halka değil, bir Möbius şeridi olur.
+$C \subseteq \mathbb{R}^3$ kapalı bir eğri, yani bir $S^1 \to \mathbb{R}^3$ gömmesinin görüntüsü olsun. Normal demetinin rankı $2$'dir ve aşikârdır: @exr:vbd-tube-curve, $NC$'nin global bir $V, Z$ çatısını kurar. Çatı ortonormal olduğunda, bir $NC \cong C \times \mathbb{R}^2$ aşikârlaştırması $NC_\varepsilon$'u $C \times \{ \text{yarıçapı } \varepsilon \text{ olan daire} \}$ kümesine gönderir. Dolayısıyla @thm:vbd-tubular gereğince, her düğüm için $U_\varepsilon$ tüpü, @fig:vbd-normal içindeki gibi $S^1 \times D^2$'ye, yani dolu bir simide difeomorftur. Möbius yüzeyinde ise durum farklıdır. Yüzey içinde orta çemberinin çevresindeki ince bir şerit $\{ \lvert s \rvert < \varepsilon \}$ kümesidir. Bu, $E_1$ demeti için $(NC)_\varepsilon$'un bir kopyasıdır ve bir dairesel halka değil, bir Möbius şeridi olur.
 
 ::: check chk:vbd-normal
 1. $\mathbb{R}^3$ içindeki bir eğrinin ve $\mathbb{R}^4$ içindeki bir yüzeyin normal demetinin rankı kaçtır?

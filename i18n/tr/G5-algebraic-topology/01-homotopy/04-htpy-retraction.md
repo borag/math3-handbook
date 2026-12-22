@@ -43,7 +43,7 @@ $H_1$, $X$'i $A$'ya gönderir ve $A$'nın her noktasını sabit tutar. Bu yüzde
 ::: example ex:htpy-punctured-torus (Bir noktası çıkarılmış simit ve Klein şişesi)
 $a b a^{-1} b^{-1}$ kelimesiyle $Q = [-1, 1]^2$ karesini alın ve simitte $0$ merkezinden gelen $p$ noktasını çıkarın. $\| x \| = \max(|x_1|, |x_2|)$ olsun; böylece $Q$'nun sınırı $\| x \| = 1$ kümesidir. Şu homotopi
 $$ J(x, t) = (1 - t) x + t \frac{x}{\| x \|} $$
-$Q \setminus \{ 0 \}$'ın her noktasını ışını boyunca dışarı, sınıra iter ve her sınır noktasını her $t$ için sabit tutar (@fig:htpy-punctured-torus). Kelime yalnızca sınır noktalarını yapıştırır, bu yüzden $J$ yapıştırmaya saygı gösterir.
+$Q \setminus \{ 0 \}$'ın her noktasını ışını boyunca dışarı, sınıra iter ve her sınır noktasını her $t$ için sabit tutar (@fig:htpy-punctured-torus). Kelime yalnızca sınır noktalarını yapıştırır, bu yüzden $J$ yapıştırmaya uyar.
 
 @cor:htpy-quotient-homotopy sonucunu uygulamak için $T^2 \setminus \{ p \}$ üzerine bir bölüm dönüşümü gerekir. $q \colon Q \to T^2$ bölüm dönüşümü olsun. $U = Q \setminus \{ 0 \} = q^{-1}(T^2 \setminus \{ p \})$ kümesi $Q$'da açıktır ve $q^{-1}(y)$ kümelerinin bir birleşimidir. Bu yüzden $q$'nun $U$'ya kısıtlaması $q(U)$ üzerine bir bölüm dönüşümüdür: $V \subseteq q(U)$ ise ve $q^{-1}(V)$, $U$'da açıksa, $q^{-1}(V)$ $Q$'da açıktır, dolayısıyla $V$ açıktır. Böylece $J$, $T^2 \setminus \{ p \}$'ın $\partial Q$ sınırının görüntüsü üzerine bir deformasyon retraksiyonunu verir.
 

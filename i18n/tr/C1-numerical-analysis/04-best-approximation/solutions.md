@@ -92,7 +92,7 @@ $p \ne q$ ikisi de $d > 0$ uzaklığında en iyi olsun ve tanımı $(f - p)/d$ i
 
 ::: solution exr:bap-strict-convex
 1. $d = 0$ ise $f \in W$ olur ve $f$ kendisinin tek en iyi yaklaşımıdır. Aksi hâlde $u = (f - p)/d$ ve $v = (f - q)/d$ birim normludur ve $u \ne v$'dir. O zaman $\lVert f - \frac{1}{2}(p + q) \rVert = d \lVert \frac{1}{2}(u + v) \rVert < d$ olur ve $\frac{1}{2}(p + q) \in W$ elemanı en iyi yaklaşımdan daha yakındır. Bu imkânsızdır.
-2. Paralelkenar kuralıyla, normu $1$ olan $u \ne v$ için $\lVert \frac{1}{2}(u + v) \rVert_2^2 = 1 - \lVert \frac{1}{2}(u - v) \rVert_2^2 < 1$ olur.
+2. Paralelkenar yasasıyla, normu $1$ olan $u \ne v$ için $\lVert \frac{1}{2}(u + v) \rVert_2^2 = 1 - \lVert \frac{1}{2}(u - v) \rVert_2^2 < 1$ olur.
 3. $\lVert 1 \rVert_\infty = \lVert x \rVert_\infty = 1$ ve $\frac{1}{2}(1 + x)$ da $x = 1$ noktasında $1$ değerine ulaşır.
 :::
 

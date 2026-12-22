@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Homotopi, $X$'ten $Y$'ye giden dönüşümleri sınıflara ayırır. Bu kısımda sınıfların iyi tanımlı olduğunu, bileşkenin sınıflara saygı gösterdiğini ve dışbükey bir kümeye giden dönüşümlerin tek bir sınıfı olduğunu göstereceğiz.
+Homotopi, $X$'ten $Y$'ye giden dönüşümleri sınıflara ayırır. Bu kısımda sınıfların iyi tanımlı olduğunu, bileşkenin sınıflara uyduğunu ve dışbükey bir kümeye giden dönüşümlerin tek bir sınıfı olduğunu göstereceğiz.
 
 ## Bir denklik bağıntısı
 
@@ -22,7 +22,7 @@ $X \times [0, \tfrac12]$ ve $X \times [\tfrac12, 1]$ kümeleri kapalıdır ve $X
 
 İspat, önce $F$'nin filmini, sonra $G$'nin filmini iki kat hızla oynatır. G1'deki $C(X, Y)$ içinde yollarla yapılan ispatın tersine, $X$ üzerinde hiçbir koşul gerektirmez.
 
-::: proposition prop:htpy-composition (Bileşke homotopiye saygı gösterir)
+::: proposition prop:htpy-composition (Bileşke homotopiyle uyumludur)
 $f_0 \simeq f_1 \colon X \to Y$ ve $g_0 \simeq g_1 \colon Y \to Z$ olsun. O zaman $g_0 f_0 \simeq g_1 f_1$ olur.
 :::
 

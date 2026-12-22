@@ -20,13 +20,13 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 - dizilerin, fonksiyonların ve operatörlerin normlarını hesaplamak ve bir normlu uzayın tam, ayrılabilir, kesin dışbükey ya da düzgün dışbükey olup olmadığına karar vermek;
 - bir Hilbert uzayının kapalı bir alt uzayında en yakın noktayı bulmak, bir fonksiyonu ortonormal tabanda açmak ve zayıf bir sınır değer problemini Lax-Milgram teoremiyle çözmek;
-- $c_0$, $\ell^p$, $L^p$ ve $C(K)$ uzaylarının dualini belirlemek ve $\ell^1$, $L^1$ ile $C[0, 1]$ uzaylarının yansımalı olmadığını göstermek;
+- $c_0$, $\ell^p$, $L^p$ ve $C(K)$ uzaylarının dualini belirlemek ve $\ell^1$, $L^1$ ile $C[0, 1]$ uzaylarının refleksif olmadığını göstermek;
 - bir fonksiyoneli Hahn-Banach teoremiyle genişletmek, dışbükey kümeleri kapalı bir hiperdüzlemle ayırmak ve bir Banach limiti kurmak;
 - düzgün sınırlılık ilkesini, açık dönüşüm teoremini ve kapalı grafik teoremini kullanmak ve her birinin tamlıkla ilgili hangi varsayıma ihtiyaç duyduğunu söylemek;
 - zayıf ve zayıf-yıldız yakınsaklıkla çalışmak, Banach-Alaoglu teoremini Tychonoff teoreminden ispatlamak ve bir birim yuvarın uç noktalarını bulmak;
 - bir operatörün eşleniğini ve spektrumunu hesaplamak, spektrumu nokta, sürekli ve artık kısımlarına ayırmak ve spektral yarıçapı Gelfand formülüyle hesaplamak;
 - $K$ kompakt olmak üzere $I - K$ için Fredholm alternatifini ispatlamak, bir kompakt operatörün spektrumunu betimlemek ve bir Fredholm operatörünün indeksini hesaplamak;
-- kompakt öz-eşlenik operatörler için spektral teoremi, min-maks ilkesini ve Mercer teoremini ispatlamak ve bunlarla $1/n^2$ ile $1/n^4$ terimlerinin toplamlarını bulmak;
+- kompakt öz-eşlenik operatörler için spektral teoremi, min-max ilkesini ve Mercer teoremini ispatlamak ve bunlarla $1/n^2$ ile $1/n^4$ terimlerinin toplamlarını bulmak;
 - $\ell^1(\mathbb{Z})$ için Gelfand dönüşümünü hesaplamak ve Wiener lemmasını ispatlamak;
 - bir dağılımın türevini almak, düzlemde Laplace operatörünün esas çözümünü hesaplamak ve test fonksiyonları uzayının yakınsamasını veren hiçbir normun neden olmadığını söylemek.
 
@@ -82,7 +82,7 @@ $\sigma(T)$, bir $T$ operatörünün spektrumudur ve $r(T)$ onun spektral yarı�
 
 ## Dört kesim
 
-Bölüm 1 ile 3'ten oluşan Kesim I, uzayları ve operatörleri verir. Bölüm 1, $\ell^p$, $c_0$, $C[0, 1]$ ve $L^p$ Banach uzaylarını bölüm uzaylarıyla, tabanlarla ve birim yuvarın biçimiyle birlikte kurar. Bölüm 2 Hilbert uzaylarını işler: ortogonal izdüşüm, Riesz-Fréchet teoremi, ortonormal tabanlar ve Lax-Milgram teoremi. Bölüm 3'te dört operatörle, operatör normuyla, Neumann serisiyle ve dual uzaylarla tanışırsınız. Bölüm 4 ile 7'den oluşan Kesim II büyük teoremleri ve dualiteyi içerir. Bunlar ayırmayla birlikte Hahn-Banach teoremi ile düzgün sınırlılık, açık dönüşüm ve kapalı grafik teoremleridir. Sonra yansımalılıkla birlikte $L^p$ uzaylarının dualleri, Banach-Alaoglu ve Krein-Milman teoremleriyle birlikte zayıf ve zayıf-yıldız topolojiler gelir. Bölüm 8 ile 10'dan oluşan Kesim III, operatörleri ve spektrumlarını işler: eşlenikler ve spektrum, kompakt operatörler ve Fredholm alternatifi, kompakt öz-eşlenik operatörler için spektral teorem. Bölüm 11 ve 12'den oluşan Kesim IV, bir Banach uzayı üzerindeki operatörlerin ötesine iki yoldan gider. Bölüm 11 Banach cebirlerini, Gelfand dönüşümünü ve C*-cebirlerini inceler. Bölüm 12, normlu uzayları bırakıp test fonksiyonları ve dağılımlarla birlikte yerel dışbükey uzaylara geçer.
+Bölüm 1 ile 3'ten oluşan Kesim I, uzayları ve operatörleri verir. Bölüm 1, $\ell^p$, $c_0$, $C[0, 1]$ ve $L^p$ Banach uzaylarını bölüm uzaylarıyla, tabanlarla ve birim yuvarın biçimiyle birlikte kurar. Bölüm 2 Hilbert uzaylarını işler: ortogonal izdüşüm, Riesz-Fréchet teoremi, ortonormal tabanlar ve Lax-Milgram teoremi. Bölüm 3'te dört operatörle, operatör normuyla, Neumann serisiyle ve dual uzaylarla tanışırsınız. Bölüm 4 ile 7'den oluşan Kesim II büyük teoremleri ve dualiteyi içerir. Bunlar ayırmayla birlikte Hahn-Banach teoremi ile düzgün sınırlılık, açık dönüşüm ve kapalı grafik teoremleridir. Sonra refleksiflikle birlikte $L^p$ uzaylarının dualleri, Banach-Alaoglu ve Krein-Milman teoremleriyle birlikte zayıf ve zayıf-yıldız topolojiler gelir. Bölüm 8 ile 10'dan oluşan Kesim III, operatörleri ve spektrumlarını işler: eşlenikler ve spektrum, kompakt operatörler ve Fredholm alternatifi, kompakt öz-eşlenik operatörler için spektral teorem. Bölüm 11 ve 12'den oluşan Kesim IV, bir Banach uzayı üzerindeki operatörlerin ötesine iki yoldan gider. Bölüm 11 Banach cebirlerini, Gelfand dönüşümünü ve C*-cebirlerini inceler. Bölüm 12, normlu uzayları bırakıp test fonksiyonları ve dağılımlarla birlikte yerel dışbükey uzaylara geçer.
 
 ## Okuma yolları
 

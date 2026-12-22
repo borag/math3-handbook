@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık fonksiyonların ve operatörlerin normlarını hesaplayabilir, bir normlu uzayın tam mı yoksa yansımalı mı olduğuna karar verebilirsiniz. Hahn-Banach teoremini, düzgün sınırlılık ilkesini ve açık dönüşüm teoremini kullanabilir, zayıf ve zayıf-yıldız topolojilerini bilirsiniz. Bir operatörün spektrumunu hesaplayabilir, Fredholm alternatifini ve kompakt öz-eşlenik operatörler için spektral teoremi ispatlayabilirsiniz. Gelfand dönüşümüyle birlikte Banach cebirleriyle ve dağılımlarla tanıştınız. Bu beceriler birkaç yol açar.
+Artık fonksiyonların ve operatörlerin normlarını hesaplayabilir, bir normlu uzayın tam mı yoksa refleksif mi olduğuna karar verebilirsiniz. Hahn-Banach teoremini, düzgün sınırlılık ilkesini ve açık dönüşüm teoremini kullanabilir, zayıf ve zayıf-yıldız topolojilerini bilirsiniz. Bir operatörün spektrumunu hesaplayabilir, Fredholm alternatifini ve kompakt öz-eşlenik operatörler için spektral teoremi ispatlayabilirsiniz. Gelfand dönüşümüyle birlikte Banach cebirleriyle ve dağılımlarla tanıştınız. Bu beceriler birkaç yol açar.
 
 ## N8 Fourier Analizi
 
@@ -14,7 +14,7 @@ Bölüm 2 bir fonksiyonu ortonormal tabanda açtı, Bölüm 12 ise dağılımlar
 
 ## N12 Spektral Teori
 
-Bölüm 10 kompakt öz-eşlenik operatörler için spektral teoremi ispatladı. Fiziğin operatörlerinin çoğu kompakt değildir ve $L^2(\mathbb{R})$ üzerindeki $-d^2/dx^2$ gibi birçoğu sınırlı bile değildir. N12 önce sınırlı, sonra sınırsız öz-eşlenik operatörler için spektral teoremi, üniter gruplar üzerindeki Stone teoremiyle birlikte ispatlar. Kısım 10.3'teki min-maks ilkesini ve Kısım 10.7'deki Weyl yasasını genişletir. N8'den başlar.
+Bölüm 10 kompakt öz-eşlenik operatörler için spektral teoremi ispatladı. Fiziğin operatörlerinin çoğu kompakt değildir ve $L^2(\mathbb{R})$ üzerindeki $-d^2/dx^2$ gibi birçoğu sınırlı bile değildir. N12 önce sınırlı, sonra sınırsız öz-eşlenik operatörler için spektral teoremi, üniter gruplar üzerindeki Stone teoremiyle birlikte ispatlar. Kısım 10.3'teki min-max ilkesini ve Kısım 10.7'deki Weyl yasasını genişletir. N8'den başlar.
 
 ## N9 Kısmi Diferansiyel Denklemler ve N11 Eliptik Denklemler
 

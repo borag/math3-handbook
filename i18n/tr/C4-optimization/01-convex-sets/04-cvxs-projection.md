@@ -19,7 +19,7 @@ $$ \langle y - x , z - x \rangle \le 0 \qquad \text{şu noktaların her biri iç
 ::: proof
 Varlık. $z_0 \in C$ seçin ve $R = \lVert y - z_0 \rVert$ alın. $C_R = C \cap \{ z : \lVert y - z \rVert \le R \}$ kümesi kapalı ve sınırlıdır, bu yüzden @thm:heine-borel gereğince kompakttır ve $z_0$'ı içerir. $z \mapsto \lVert y - z \rVert$ sürekli fonksiyonu, @thm:extreme-value-rn gereğince $C_R$ üzerinde bir $x$ noktasında en küçük değerini alır. $C$ içinde $C_R$'nin dışında kalan noktalar $R \ge \lVert y - x \rVert$ değerinden daha uzaktadır, dolayısıyla $x$, bütün $C$ içinde en yakın noktadır.
 
-Teklik. $x_1, x_2 \in C$ noktalarının ikisi de en küçük uzaklık olan $d$ değerine sahip olsun. Orta noktaları $m$, $C$ içindedir. $\lVert a + b \rVert^2 + \lVert a - b \rVert^2 = 2 \lVert a \rVert^2 + 2 \lVert b \rVert^2$ paralelkenar kuralını $a = y - x_1$ ve $b = y - x_2$ için uygularsak şunu buluruz:
+Teklik. $x_1, x_2 \in C$ noktalarının ikisi de en küçük uzaklık olan $d$ değerine sahip olsun. Orta noktaları $m$, $C$ içindedir. $\lVert a + b \rVert^2 + \lVert a - b \rVert^2 = 2 \lVert a \rVert^2 + 2 \lVert b \rVert^2$ paralelkenar yasasını $a = y - x_1$ ve $b = y - x_2$ için uygularsak şunu buluruz:
 $$ \lVert y - m \rVert^2 = \tfrac12 \lVert y - x_1 \rVert^2 + \tfrac12 \lVert y - x_2 \rVert^2 - \tfrac14 \lVert x_1 - x_2 \rVert^2 = d^2 - \tfrac14 \lVert x_1 - x_2 \rVert^2 . $$
 $\lVert y - m \rVert \ge d$ olduğu için bu eşitlik $x_1 = x_2$ olmasını gerektirir.
 
@@ -29,7 +29,7 @@ $\lVert y - x \rVert^2$ terimini çıkarın, $2t$'ye bölün ve $t \to 0$ alın:
 $$ \lVert y - z \rVert^2 = \lVert y - x \rVert^2 - 2 \langle y - x, z - x \rangle + \lVert z - x \rVert^2 \ge \lVert y - x \rVert^2 . $$
 :::
 
-N6, Bölüm 8'deki $L^2$ gibi, iç çarpımlı bir [[complete-metric-space|tam]] uzayda kapalı ve sınırlı kümelerin kompakt olması gerekmez. Orada en yakın nokta, minimize eden bir dizinin limitidir. Paralelkenar kuralı bu dizinin bir Cauchy dizisi olduğunu gösterir.
+N6, Bölüm 8'deki $L^2$ gibi, iç çarpımlı bir [[complete-metric-space|tam]] uzayda kapalı ve sınırlı kümelerin kompakt olması gerekmez. Orada en yakın nokta, minimize eden bir dizinin limitidir. Paralelkenar yasası bu dizinin bir Cauchy dizisi olduğunu gösterir.
 
 ::: definition def:cvxs-projection (Kapalı bir dışbükey kümeye izdüşüm)
 $C \subseteq \mathbb{R}^n$ boş olmayan, kapalı ve dışbükey bir küme olsun. $y$ noktasını $C$ içindeki en yakın noktasına gönderen $P_C \colon \mathbb{R}^n \to C$ dönüşümüne, burada $C$'ye olmak üzere, **dışbükey kümeye izdüşüm** (projection onto a convex set) denir. Buna metrik izdüşüm de denir.

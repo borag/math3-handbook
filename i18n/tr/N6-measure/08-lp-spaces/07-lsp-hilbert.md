@@ -16,7 +16,7 @@ Bu, $L^2(\mu)$ üzerinde bir iç çarpımdır (@def:inner-product): simetriktir 
 
 $\lVert x - y \rVert = \langle x - y, x - y \rangle^{1/2}$ uzaklığına göre tam olan bir iç çarpım uzayına (@def:inner-product-space) **Hilbert uzayı** (Hilbert space) denir. @thm:lsp-riesz-fischer gereğince $L^2(\mu)$ bir Hilbert uzayıdır. $\mathbb{N}$ üzerindeki sayma ölçüsünden gelen $\ell^2$ de, standart iç çarpımla $\mathbb{R}^n$ de öyledir.
 
-$\langle x \pm y, x \pm y \rangle$ ifadesini açmak paralelkenar kuralını verir:
+$\langle x \pm y, x \pm y \rangle$ ifadesini açmak paralelkenar yasasını verir:
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 . $$ {#eq:lsp-parallelogram}
 $p \ne 2$ için, sonlu pozitif ölçülü iki ayrık küme bulunur bulunmaz $\lVert \cdot \rVert_p$ normu bu kuralı sağlamaz. $L^1(\mathbb{R})$ içinde $f = \mathbf{1}_{[0, 1]}$ ve $g = \mathbf{1}_{[1, 2]}$ için sol taraf $2^2 + 2^2 = 8$, sağ taraf $2 + 2 = 4$ olur. Yani $L^1$ normu hiçbir iç çarpımdan gelmez.
 

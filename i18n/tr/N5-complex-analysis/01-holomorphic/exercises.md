@@ -35,7 +35,7 @@ Her fonksiyonu $u + iv$ olarak yazın, Cauchy-Riemann denklemlerini kontrol edin
 :::
 
 ::: exercise exr:hol-parallelogram {level=2}
-1. $|z + w|^2 + |z - w|^2 = 2|z|^2 + 2|w|^2$ paralelkenar kuralını ispatlayın ve adının nedenini açıklayın.
+1. $|z + w|^2 + |z - w|^2 = 2|z|^2 + 2|w|^2$ paralelkenar yasasını ispatlayın ve adının nedenini açıklayın.
 2. $z, w \neq 0$ için $|z + w| = |z| + |w|$ eşitliğinin ancak ve ancak bir gerçek $t > 0$ için $w = tz$ olduğunda sağlandığını ispatlayın.
 3. $|z| < 1$ ve $|w| < 1$ olsun. $|1 - \bar w z|^2 - |z - w|^2 = (1 - |z|^2)(1 - |w|^2)$ olduğunu gösterin ve $\left| \dfrac{z - w}{1 - \bar w z} \right| < 1$ sonucunu çıkarın.
 :::
@@ -73,7 +73,7 @@ Mathlib'de bir $z$ karmaşık sayısının @def:hol-modulus tanımındaki modül
 
 1. `‖z * w‖ = ‖z‖ * ‖w‖` ve `‖z + w‖ ≤ ‖z‖ + ‖w‖`;
 2. @eq:hol-z-zbar olan `z * conj z = ((‖z‖ ^ 2 : ℝ) : ℂ)`;
-3. @exr:hol-parallelogram alıştırmasındaki paralelkenar kuralı.
+3. @exr:hol-parallelogram alıştırmasındaki paralelkenar yasası.
 
 Mathlib lemmalarını `exact?` ile ya da belgelerde bulun.
 :::

@@ -109,7 +109,7 @@ $\sigma_i > 0$ için $\varphi_i' = d\varphi_i / d\lambda = -2 \lambda \sigma_i^{
 :::
 
 ::: solution exr:svdc-demmel-kahan
-Min-maks karakterizasyonu gereğince $\sigma_i(X Y) \le \lVert X \rVert_2 \sigma_i(Y)$ ve $\sigma_i(Y X) \le \lVert X \rVert_2 \sigma_i(Y)$ olur; bu, ilk iddiayı verir. $d_k$'yi $\alpha$ ile ölçeklemek için $D_1$ matrisinin $k, \dots, n$ satırlarına $\alpha$, $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $1/\alpha$ koyun, başka yerlere bir koyun. $f_k$'yi ölçeklemek için $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $\alpha$, $D_1$ matrisinin $k + 1, \dots, n$ satırlarına $1/\alpha$ koyun. Her ölçekleme her $\sigma_i$'yi iki yönde de en çok $\max(\lvert \alpha \rvert, 1/\lvert \alpha \rvert)$ çarpanı kadar kaydırır. $2n - 1$ ölçeklemeyi sırayla uygulayın ve çarpanları çarpın.
+Min-max karakterizasyonu gereğince $\sigma_i(X Y) \le \lVert X \rVert_2 \sigma_i(Y)$ ve $\sigma_i(Y X) \le \lVert X \rVert_2 \sigma_i(Y)$ olur; bu, ilk iddiayı verir. $d_k$'yi $\alpha$ ile ölçeklemek için $D_1$ matrisinin $k, \dots, n$ satırlarına $\alpha$, $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $1/\alpha$ koyun, başka yerlere bir koyun. $f_k$'yi ölçeklemek için $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $\alpha$, $D_1$ matrisinin $k + 1, \dots, n$ satırlarına $1/\alpha$ koyun. Her ölçekleme her $\sigma_i$'yi iki yönde de en çok $\max(\lvert \alpha \rvert, 1/\lvert \alpha \rvert)$ çarpanı kadar kaydırır. $2n - 1$ ölçeklemeyi sırayla uygulayın ve çarpanları çarpın.
 :::
 
 ::: solution exr:svdc-history

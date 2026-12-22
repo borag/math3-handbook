@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - CG, $\mathcal{K}_k(A, b)$ içinden enerji normunda $\lVert x \rVert_A$ hatası en küçük olan vektörü seçer. Bu, $J_k$ için $L D L^{\mathsf T}$ ayrışımı kullanan Lanczos yöntemidir ve doğrultuları eşleniktir (@thm:cgm-lanczos-cg, @prop:cgm-conjugate-directions).
 - Hata, @eq:cgm-weighted içindeki ağırlıklı normda en iyi $p_k \in \mathcal{P}_k^0$ ile $p_k(A) e_0$ biçimindedir. Bu yüzden özdeğerler üzerindeki problem hatayı sınırlar (@eq:cgm-minmax).
-- $[a, b]$ aralığında kaydırılmış Chebyshev polinomu, min-maks problemini $1/T_k(\gamma) = 2/(\sigma^{k} + \sigma^{-k})$ değeriyle çözer (@thm:cgm-chebyshev-minmax, @prop:cgm-cosh-form). Bu, $2\sigma^{k}$ sınırını ve yaklaşık $\tfrac12 \sqrt{\kappa} \ln(2/\varepsilon)$ adımı verir (@cor:cgm-kappa-bound, @prop:cgm-steps).
+- $[a, b]$ aralığında kaydırılmış Chebyshev polinomu, min-max problemini $1/T_k(\gamma) = 2/(\sigma^{k} + \sigma^{-k})$ değeriyle çözer (@thm:cgm-chebyshev-minmax, @prop:cgm-cosh-form). Bu, $2\sigma^{k}$ sınırını ve yaklaşık $\tfrac12 \sqrt{\kappa} \ln(2/\varepsilon)$ adımı verir (@cor:cgm-kappa-bound, @prop:cgm-steps).
 - Büyük bir aykırı özdeğer bir adıma mal olur, küçük bir aykırı özdeğer ise birkaç adım daha ister (@thm:cgm-outlier). Kümeler ve uç özdeğerlere yakınsayan Ritz değerleri, CG'yi sınırdan daha hızlı yapar (@prop:cgm-cluster).
 - Kayan noktalı aritmetikte Lanczos vektörleri ortogonalliklerini kaybeder ve CG daha çok adım atar. CG, özdeğerleri $A$'nınkilere yakın olan daha büyük bir matris üzerinde kesin CG gibi davranır (@thm:cgm-greenbaum).
 - $d$ adım daha için $\alpha_j \lVert r_j \rVert^{2}$ toplamı, hatanın enerji normunu aşağıdan kestirir (@thm:cgm-error-estimate). Artık tek başına $\sqrt{\kappa}$ kadar yanıltabilir (@eq:cgm-stop).

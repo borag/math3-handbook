@@ -12,7 +12,7 @@ reviewed_by: ""
 Karmaşık bir $6 \times 6$ matrisin Gershgorin diskleri. $D_i$ diskinin merkezi $a_{ii}$'dir ve yarıçapı, $i$. satırın öbür elemanlarının büyüklüklerinin toplamıdır. Altı özdeğer (noktalar) disklerin birleşiminde yer alır. Birleşim dört parçadan oluşur ve bu parçalar 2, 2, 1 ve 1 özdeğer içerir; parçanın her diski için bir özdeğer.
 :::
 
-Araçlar normlardır. Matrislerin bir normu bir matrisin uzatmasını ölçer; spektral yarıçap, yani bir özdeğerin en büyük büyüklüğü, ise büyük $k$ için $A^k$ kuvvetlerini denetler. Bunlarla bir doğrusal denklem sisteminin hatasını koşul sayısıyla sınırlarız, özdeğerlerin yerini disklerle belirleriz ve Hermitsel matrislerin özdeğerlerini min-maks ilkesiyle karşılaştırırız. Son iki kısım, A1'in Markov zincirleri için ispatsız kullandığı, negatif olmayan matrisler üzerine Perron ve Frobenius teoremini ispatlar ve bir zincirin durağan durumuna yaklaşma hızını bulur.
+Araçlar normlardır. Matrislerin bir normu bir matrisin uzatmasını ölçer; spektral yarıçap, yani bir özdeğerin en büyük büyüklüğü, ise büyük $k$ için $A^k$ kuvvetlerini denetler. Bunlarla bir doğrusal denklem sisteminin hatasını koşul sayısıyla sınırlarız, özdeğerlerin yerini disklerle belirleriz ve Hermitsel matrislerin özdeğerlerini min-max ilkesiyle karşılaştırırız. Son iki kısım, A1'in Markov zincirleri için ispatsız kullandığı, negatif olmayan matrisler üzerine Perron ve Frobenius teoremini ispatlar ve bir zincirin durağan durumuna yaklaşma hızını bulur.
 
 ## Hedefler
 
@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $\rho(A)$ değerine bakarak $A^k \to 0$ olup olmadığına karar vermek ve $I - A$ matrisinin tersini bir seriyle bulmak;
 - $Ax = b$ sisteminin hesaplanmış bir çözümünün hatasını koşul sayısı ve artık ile sınırlamak;
 - özdeğerlerin yerini Gershgorin diskleriyle belirlemek ve bir pertürbasyon altında ne kadar kaydıklarını sınırlamak;
-- Hermitsel matrislerin özdeğerlerini karşılaştırmak için min-maks ilkesini kullanmak;
+- Hermitsel matrislerin özdeğerlerini karşılaştırmak için min-max ilkesini kullanmak;
 - indirgenemez, negatif olmayan bir matrisin Perron kökünü ve Perron vektörünü, ayrıca bir Markov zincirinin yakınsama hızını bulmak.
 
 ## Ön koşullar

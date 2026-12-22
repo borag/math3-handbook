@@ -17,7 +17,7 @@ Bir metrik uzayın sayılabilir yoğun bir alt kümesi varsa bu uzay [[separable
 N3'te $\ell^\infty$ uzayının ayrılabilir olmadığı ispatlandı (@thm:mtop-linf-not-separable). Sıfır ve birlerden oluşan iki farklı dizi birbirinden $1$ uzaklıktadır ve bu tür diziler sayılamaz çoklukta vardır. @fig:bsp-nonseparable içindeki resim bunlardan sekizini ilk üç terimleriyle gösteriyor.
 
 ::: figure fig:bsp-nonseparable {fig=n7-bsp-nonseparable width=0.45}
-Sekiz köşesi olan $[0, 1]^3$ küpü. Köşeler $0$ ya da $1$ olan üç basamakla etiketlenmiştir. Bir köşe, sıfır ve birlerden oluşan bir dizinin ilk üç terimini verir. Maks normunda herhangi iki köşe arasındaki uzaklık $1$'dir. Bu hem bir ayrıt boyunca hem de $000$'dan $111$'e giden kesikli köşegen boyunca doğrudur.
+Sekiz köşesi olan $[0, 1]^3$ küpü. Köşeler $0$ ya da $1$ olan üç basamakla etiketlenmiştir. Bir köşe, sıfır ve birlerden oluşan bir dizinin ilk üç terimini verir. Maksimum normunda herhangi iki köşe arasındaki uzaklık $1$'dir. Bu hem bir ayrıt boyunca hem de $000$'dan $111$'e giden kesikli köşegen boyunca doğrudur.
 :::
 
 ::: proposition prop:bsp-ellinfty-nonseparable (Ayrılabilir olmayan iki uzay)

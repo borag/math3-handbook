@@ -9,7 +9,7 @@ reviewed_by: ""
 $\lVert (a, b) \rVert_\infty = \max(|a|, |b|)$ normuyla verilen düzlemde $M$, $(1, 1)$ noktasından geçen doğru olsun. $\mathbb{R}^2 / M$ [[quotient-space|bölüm uzayı]] içindeki sınıflar, $M$'ye paralel $a - b = c$ doğrularıdır. Böyle bir doğrunun uzunluğu nedir? Doğal bir cevap, doğrunun $M$'ye uzaklığıdır. $(a, b)$ noktasından $(t, t)$ noktasına uzaklık $\max(|a - t|, |b - t|)$'dir ve bu uzaklık en küçük değerini $t = (a + b)/2$ için alır, değeri $|a - b|/2$ olur. Böylece $a - b = c$ doğrusunun uzunluğu $|c|/2$ olur. @fig:bsp-quotient içindeki resim bu doğruları gösteriyor. $(2, 0)$ noktasının sınıfı $a - b = 2$ doğrusudur ve uzunluğu $1$'dir. Bu doğrunun $0$'a en yakın noktası, yani normu en küçük olan noktası, $(2, 0) - (1, 1) = (1, -1)$'dir ve bu nokta birim yuvarın bir köşesidir.
 
 ::: figure fig:bsp-quotient {fig=n7-bsp-quotient width=0.5}
-$(1, 1)$ noktasından geçen $M$ doğrusu ve maks normunun birim karesi. $c = \pm 1, \pm 2$ için $a - b = c$ doğruları $\mathbb{R}^2/M$ uzayının sınıflarıdır ve bölüm normları olan $\frac12$ ve $1$ ile işaretlenmiştir. $(2, 0)$ noktasının sınıfı birim kareye $(1, -1)$ köşesinde değer, bu yüzden normu $1$'dir.
+$(1, 1)$ noktasından geçen $M$ doğrusu ve maksimum normunun birim karesi. $c = \pm 1, \pm 2$ için $a - b = c$ doğruları $\mathbb{R}^2/M$ uzayının sınıflarıdır ve bölüm normları olan $\frac12$ ve $1$ ile işaretlenmiştir. $(2, 0)$ noktasının sınıfı birim kareye $(1, -1)$ köşesinde değer, bu yüzden normu $1$'dir.
 :::
 
 ## Bölüm normu
