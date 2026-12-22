@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:amz-accounting
 1. Bir ekleme $n$'ye 1 ekler, bu yüzden $2n - c$ 2 artar ve değişmez için 2 kredi daha gerekir. Başka bir deyişle, son büyütmeden bu yana yapılan $c/2$ ekleme, eski öğeler de dâhil, $c$ öğenin tamamının kopyalanması için ödeme yapmalıdır.
-2. Yığıtları alttan üste doğru yazın. Kuyruğa ekleme işlemlerinden sonra $\mathit{In} = 1, 2, 3$ olur, maliyet 3'tür. İlk çıkarma üçünü de taşır, böylece $\mathit{Out} = 3, 2, 1$ olur ve 1'i çıkarır, maliyet 7'dir. İkinci çıkarma 2'yi çıkarır, maliyet 1'dir. Sonra $\mathit{In} = 4, 5$ olur, maliyet 2'dir. Sonraki çıkarma 3'ü çıkarır, maliyet 1'dir. Bir sonraki 4 ve 5'i taşır ve 4'ü çıkarır, maliyet 5'tir. Sonuncusu 5'i çıkarır, maliyet 1'dir. Toplam 20'dir ve bu $3e + d = 15 + 5$ eder.
+2. Yığıtları alttan üste doğru yazın. Kuyruğa ekleme işlemlerinden sonra $\mathit{In} = 1, 2, 3$ olur, maliyet 3'tür. İlk çıkarma üçünü de taşır, böylece $\mathit{Out} = 3, 2, 1$ olur ve 1'i çeker, maliyet 7'dir. İkinci çıkarma 2'yi çeker, maliyet 1'dir. Sonra $\mathit{In} = 4, 5$ olur, maliyet 2'dir. Sonraki çıkarma 3'ü çeker, maliyet 1'dir. Bir sonraki 4 ve 5'i taşır ve 4'ü çeker, maliyet 5'tir. Sonuncusu 5'i çeker, maliyet 1'dir. Toplam 20'dir ve bu $3e + d = 15 + 5$ eder.
 3. $\mathit{In}$ içindeki daha yeni öğeler, $\mathit{Out}$ içindeki daha eski öğelerin üstüne düşer. Örneğin 1 ve 2'yi kuyruğa ekleyin, 1'i döndüren bir çıkarma yapın ve 3'ü ekleyin. Sonraki çıkarma 3'ü 2'nin üstüne taşır ve 2 yerine 3'ü döndürür.
 :::
 
@@ -70,12 +70,12 @@ reviewed_by: ""
 :::
 
 ::: solution exr:amz-two-counters
-Döngü $0 \le i \le j$ koşulunu korur, bu yüzden $V \geq j - i \geq 0$ olur ve $j(j+3)$ çift olduğu için $V$ değerleri $\mathbb{N}$ içindedir. $i < j$ olan bir geçiş $i$'ye 1 ekler ve $V$'yi 1 azaltır. $i = j$ olan bir geçiş $V$'yi $j(j+3)/2 - j = j(j+1)/2$ değerinden $(j-1)(j+2)/2 = j(j+1)/2 - 1$ değerine getirir. Böylece $V$ her geçişte tam 1 azalır ve döngü $V = 0$ iken durur. Döngü $n(n+3)/2$ geçiş yapar.
+Döngü $0 \le i \le j$ koşulunu korur, bu yüzden $V \geq j - i \geq 0$ olur ve $j(j+3)$ çift sayı olduğu için $V$ değerleri $\mathbb{N}$ içindedir. $i < j$ olan bir geçiş $i$'ye 1 ekler ve $V$'yi 1 azaltır. $i = j$ olan bir geçiş $V$'yi $j(j+3)/2 - j = j(j+1)/2$ değerinden $(j-1)(j+2)/2 = j(j+1)/2 - 1$ değerine getirir. Böylece $V$ her geçişte tam 1 azalır ve döngü $V = 0$ iken durur. Döngü $n(n+3)/2$ geçiş yapar.
 :::
 
 ::: solution exr:amz-counter-reset
 1. Art arda bir artırma ve bir Sıfırla işlemi yapın. Her çift $1 + k$ maliyetlidir, bu yüzden $m$ işlem yaklaşık $m(k+1)/2$ maliyetli olur.
-2. $0, \dots, t$ bitlerini çeviren bir artırma $h$'yi $\max(h, t + 1)$ yapar. $h$'den sonraki bitler 0 olduğu için $t \le h$ olur ve $h$ en çok 1 artar. Artırma $t + 1$ maliyetlidir, birlerin sayısını $1 - t$ kadar, $h$'yi en çok 1 kadar değiştirir, bu yüzden amortize maliyeti en çok 3'tür. Sıfırla işlemi $1 + h$ maliyetlidir ve $\Phi$'yi $(\text{birler}) + h$ değerinden 0'a düşürür, bu yüzden amortize maliyeti en çok 1'dir. Şimdi $\Phi \geq 0$ ve $\Phi(D_0) = 0$ olduğu için @thm:amz-potential-method $3m$ sınırını verir.
+2. $0, \dots, t$ bitlerini çeviren bir artırma $h$'yi $\max(h, t + 1)$ yapar. $h$ numaralı bitten itibaren bütün bitler 0 olduğu için $t \le h$ olur ve $h$ en çok 1 artar. Artırma $t + 1$ maliyetlidir, birlerin sayısını $1 - t$ kadar, $h$'yi en çok 1 kadar değiştirir, bu yüzden amortize maliyeti en çok 3'tür. Sıfırla işlemi $1 + h$ maliyetlidir ve $\Phi$'yi $(\text{birler}) + h$ değerinden 0'a düşürür, bu yüzden amortize maliyeti en çok 1'dir. Şimdi $\Phi \geq 0$ ve $\Phi(D_0) = 0$ olduğu için @thm:amz-potential-method $3m$ sınırını verir.
 :::
 
 ::: solution exr:amz-growth-three-halves
@@ -94,7 +94,7 @@ $\ln x$ fonksiyonu artandır ve ters türevi $x \ln x - x$'tir, bu yüzden $\int
 ::: solution exr:amz-hiring-changes
 1. Değişimler ilkinden sonraki rekorlardır, bu yüzden beklenen sayıları @thm:amz-records gereğince $H_n - 1$'dir.
 2. Tek bir işe alım, ancak ve ancak en iyi aday ilk gelirse olur ve olasılığı $1/n$'dir. $n$ işe alım yalnızca en kötüden en iyiye doğru sıralamada olur ve olasılığı $1/n!$'dir.
-3. Adayları sıralarına göre yazın, 3 en iyisi olsun. 1 2 3 sıralamasında 3 işe alım vardır. 1 3 2, 2 1 3 ve 2 3 1 sıralamalarında 2, 3 1 2 ve 3 2 1 sıralamalarında 1 işe alım vardır. Ortalama $(3 + 6 + 2)/6 = 11/6 = H_3$'tür.
+3. Adayları başarı sıralarıyla yazın, 3 en iyisi olsun. 1 2 3 sıralamasında 3 işe alım vardır. 1 3 2, 2 1 3 ve 2 3 1 sıralamalarında 2, 3 1 2 ve 3 2 1 sıralamalarında 1 işe alım vardır. Ortalama $(3 + 6 + 2)/6 = 11/6 = H_3$'tür.
 :::
 
 ::: solution exr:amz-shrink-potential
@@ -122,13 +122,13 @@ Bir $\pi$ permütasyonu verilsin. Her devri en büyük elemanı başta olacak ş
 :::
 
 ::: solution exr:amz-splay-path
-1. $\hat{c}_i$ yükleri ve hiç negatif olmayan krediler verilsin. $\Phi_i$, $i$ işlemden sonra depolanan kredi sayısı olsun. Bu durumda $\Phi_0 = 0$, $\Phi_i \geq 0$ ve $\hat{c}_i = c_i + \Phi_i - \Phi_{i-1}$ olur. Bu $\Phi_i$ yalnızca duruma değil geçmişe de bağlı olabilir, ama @thm:amz-potential-method teleskopik ispatı yalnızca $\Phi_i$ sayılarını kullanır. Tersine, bir potansiyel verilsin, $\hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1})$ yükünü uygulayın ve $\Phi(D_i)$ krediyi ortak bir depoda tutun. Depo hiç negatif olmaz. Böylece iki görünüm aynı sınırları ispatlar.
-2. Bir döndürme sayıyı bir yer yukarı taşır, bu yüzden bir arama, sayının derinliği kadar döndürme maliyetlidir. İlk arama 1'i $n - 1$ derinliğinden yukarı taşır. Bundan sonra 1 köktür ve sağ çocuğu, her biri sol çocuğuyla birlikte $n, n-1, \dots, 2$ yoludur. Tümevarımla, $k \geq 2$ araması öncesinde kök $k - 1$'dir, sol yol $k - 2, \dots, 1$'dir ve sağ çocuk $n$'dir, yani sol yolun tepesi $n, n-1, \dots, k$'dir. $k$ sayısının derinliği $n - k + 1$'dir. Onu yolda yukarı taşımak, onu o alt ağacın kökü yapar, sağ yolu $n, \dots, k + 1$ olur ve bir döndürme daha onu $k - 1$'in üstüne çıkarır. Böylece iddia $k + 1$ için geçerlidir. Toplam $(n - 1) + \sum_{k=2}^{n} (n - k + 1) = (n - 1) + n(n - 1)/2 = (n - 1)(n + 2)/2$ döndürmedir. $n$ aramasından sonra kök $n$'dir ve sol yolu $n - 1, \dots, 1$'dir, yani başlangıçtaki ağaç elde edilir.
+1. $\hat{c}_i$ yükleri ve hiç negatif olmayan krediler verilsin. $\Phi_i$, $i$ işlemden sonra depolanan kredi sayısı olsun. Bu durumda $\Phi_0 = 0$, $\Phi_i \geq 0$ ve $\hat{c}_i = c_i + \Phi_i - \Phi_{i-1}$ olur. Bu $\Phi_i$ yalnızca duruma değil geçmişe de bağlı olabilir, ama @thm:amz-potential-method teoreminin teleskopik ispatı yalnızca $\Phi_i$ sayılarını kullanır. Tersine, bir potansiyel verilsin, $\hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1})$ yükünü uygulayın ve $\Phi(D_i)$ krediyi ortak bir depoda tutun. Depo hiç negatif olmaz. Böylece iki görünüm aynı sınırları ispatlar.
+2. Bir döndürme sayıyı bir yer yukarı taşır, bu yüzden bir arama, sayının derinliği kadar döndürme maliyetlidir. İlk arama 1'i $n - 1$ derinliğinden yukarı taşır. Bundan sonra 1 köktür ve sağ çocuğu, her biri sol çocuğuyla birlikte $n, n-1, \dots, 2$ yoludur. Tümevarımla, $k \geq 2$ araması öncesinde kök $k - 1$'dir, sol yolu $k - 2, \dots, 1$'dir ve sağ çocuğu $n$'dir; $n$ de $n, n-1, \dots, k$ sol yolunun tepesidir. $k$ sayısının derinliği $n - k + 1$'dir. Onu yolda yukarı taşımak, onu o alt ağacın kökü yapar, sağ yolu $n, \dots, k + 1$ olur ve bir döndürme daha onu $k - 1$'in üstüne çıkarır. Böylece iddia $k + 1$ için geçerlidir. Toplam $(n - 1) + \sum_{k=2}^{n} (n - k + 1) = (n - 1) + n(n - 1)/2 = (n - 1)(n + 2)/2$ döndürmedir. $n$ aramasından sonra kök $n$'dir ve sol yolu $n - 1, \dots, 1$'dir, yani başlangıçtaki ağaç elde edilir.
 3. Turu yineleyin. $n$ aramalık her tur $(n-1)(n+2)/2$ döndürme maliyetlidir, yani arama başına yaklaşık $n/2$. Bu yüzden $m$ arama $\Theta(mn)$ maliyetlidir ve $O(\log n)$ amortize maliyeti yoktur.
 :::
 
 ::: solution exr:amz-knuth-omega
-1. Çift $n$ için $f(n) = n^2 \geq n$ olur, bu yüzden sonsuz çoklukta $n$ için $f(n) \geq n$ ve Hardy ile Littlewood anlamında $f(n) = \Omega(n)$ olur. Tek $n$ için $f(n) = 1$ olur ve $1 \geq Cn$ her $C > 0$ için ve her tek $n > 1/C$ için bozulur. Bu yüzden $f$, Knuth anlamında $\Omega(n)$ değildir. $O(n)$ de değildir, çünkü $n^2 \le Cn$ her çift $n > C$ için bozulur.
+1. Çift $n$ için $f(n) = n^2 \geq n$ olur, bu yüzden sonsuz çoklukta $n$ için $f(n) \geq n$ ve Hardy ile Littlewood anlamında $f(n) = \Omega(n)$ olur. $n$ tek sayıysa $f(n) = 1$ olur ve $1 \geq Cn$ her $C > 0$ için ve her tek $n > 1/C$ için bozulur. Bu yüzden $f$, Knuth anlamında $\Omega(n)$ değildir. $O(n)$ de değildir, çünkü $n^2 \le Cn$ her çift $n > C$ için bozulur.
 2. $f(n) = o(g(n))$, her $C > 0$ için büyük tüm $n$ değerlerinde $f(n) < C g(n)$ olması demektir. Değillemesi, bir $C > 0$ için sonsuz çoklukta $n$ değerinde $f(n) \geq C g(n)$ olmasıdır. Bu, Hardy ve Littlewood'un $\Omega$ tanımıdır.
 3. Hardy ve Littlewood anlamında $T(n) \geq C n \log n$ yalnızca sonsuz çoklukta $n$ için, örneğin yalnızca 2'nin kuvvetleri için geçerli olabilir ve sınır diğer büyüklükler hakkında hiçbir şey söylemez. Knuth anlamında her $n \geq n_0$ için geçerlidir. Her büyük girdi büyüklüğü için alt sınır veren yalnızca bu anlamdır ve $O$'nun üst sınırlarıyla eşleşen de budur.
 :::

@@ -18,7 +18,7 @@ Girdi: ayrık küme ormanının bir $x$ elemanı.
 5. $r$ değerini döndürün
 :::
 
-Satır 1 ve 2 köke tırmanır. Satır 3 ve 4 yolu ikinci kez tırmanır ve her ebeveyni kök yapar. @fig:dsu-compression içindeki resim, beş düğümlü bir yol üzerindeki etkiyi gösterir. Bulma işlemi Go dilinde şöyledir:
+Satır 1 ve 2 köke tırmanır. Satır 3 ve 4 yolu ikinci kez tırmanır ve yoldaki her düğümün ebeveynini kök olarak değiştirir. @fig:dsu-compression içindeki resim, beş düğümlü bir yol üzerindeki etkiyi gösterir. Bulma işlemi Go dilinde şöyledir:
 
 ```go file=examples/D12/unionfind/forest.go region=find
 root := x
@@ -56,10 +56,10 @@ Böylece $17 \le x \le 65\,536$ için $\log^{*} x = 4$, $65\,536 < x \le 2^{6553
 
 ## Rank blokları
 
-Hopcroft ve Ullman rankları bloklara böler. $r \geq 1$ için $r$ rankı $B(r) = \log^{*} r$ bloğundadır ve 0 rankı 0 bloğundadır. Yani 0 bloğu $\{0, 1\}$ kümesidir ve $j \geq 1$ için $j$ bloğu $t(j - 1) + 1$ ile $t(j)$ arasındaki aralıktır. @fig:dsu-rank-blocks ilk beş bloğu gösterir.
+Hopcroft ve Ullman rankları bloklara böler. $r \geq 1$ için $r$ rankı $B(r) = \log^{*} r$ bloğundadır ve 0 rankı 0 bloğundadır. Yani 0 bloğu $\{0, 1\}$ kümesidir ve $j \geq 1$ için $j$ bloğu $t(j - 1) + 1$'den $t(j)$'ye kadar olan aralıktır. @fig:dsu-rank-blocks ilk beş bloğu gösterir.
 
 ::: figure fig:dsu-rank-blocks {fig=d12-dsu-rank-blocks width=0.9}
-0 ile 65 536 arasındaki ranklar, $\log^{*}$ bloklarına bölünmüş olarak. $j \geq 1$ bloğu $t(j - 1) + 1$ ile $t(j)$ arasında uzanır ve 2 ile 4 arasındaki blokların genişlikleri rankın $\log_2 \log_2$ değerini izler. Her bloğun altında, @lem:dsu-rank-count ile elde edilen düğümlerine ait $n/t(j)$ sınırı ve her düğüme yapılan yüklemelere ait $t(j)$ sınırı vardır.
+0'dan 65 536'ya kadar olan ranklar, $\log^{*}$ bloklarına bölünmüş olarak. $j \geq 1$ bloğu $t(j - 1) + 1$'den $t(j)$'ye kadar uzanır ve 2, 3 ve 4 numaralı blokların genişlikleri rankın $\log_2 \log_2$ değerini izler. Her bloğun altında, @lem:dsu-rank-count ile elde edilen düğümlerine ait $n/t(j)$ sınırı ve her düğüme yapılan yüklemelere ait $t(j)$ sınırı vardır.
 :::
 
 @prop:dsu-rank-properties gereğince her rank en çok $\log_2 n$ olur. $n \geq 2$ için en büyük blok en çok $\log^{*}(\log_2 n) = \log^{*} n - 1$ olur, yani ranklar en çok $\log^{*} n$ blok kullanır. $j \ge 1$ bloğu, @lem:dsu-rank-count gereğince az sayıda düğüm içerir:

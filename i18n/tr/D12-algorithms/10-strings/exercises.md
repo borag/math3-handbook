@@ -81,5 +81,5 @@ Karp ve Rabin [@karp1987] tabanı sabitler ve asalı rastgele seçer. Yanlış e
 :::
 
 ::: exercise exr:str-doubling-compute {level=2 compute=true}
-$\{a, b, c, d\}$ üzerinde $10^6$ harflik rastgele bir metnin sonek dizisini üç yolla kurun: `SuffixArray` ile, sonekler üzerinde `sort.Slice` ile ve Go standart kütüphanesindeki `suffixarray.New` ile. Üç yöntemin süresini ölçün ve katlama turlarını sayın. Aynı işlemi $a^{10^6}$ metniyle tekrarlayın ve değişikliği açıklayın.
+$\{a, b, c, d\}$ üzerinde $10^6$ harflik rastgele bir metnin sonek dizisini üç yolla kurun: `SuffixArray` ile, sonekler üzerinde `sort.Slice` ile ve Go standart kütüphanesindeki `suffixarray.New` ile. Üç yöntemin süresini ölçün ve ikiye katlama turlarını sayın. Aynı işlemi $a^{10^6}$ metniyle tekrarlayın ve değişikliği açıklayın.
 :::

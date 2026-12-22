@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:dac-akra-bazzi
 1. $4 \cdot 2^{-p} = 1$ için $p = 2$ bulunur. $2 \cdot 2^{-p} = 1$ için $p = 1$ bulunur.
-2. Evet: $bx \le u \le x$ ve büyük $x$ için $u^2 \log u$ değeri $b^2 x^2 \cdot \frac12 \log x$ ile $x^2 \log x$ arasında kalır. Hayır: $\log = \ln$ alındığında $g(x/2)/g(x) = e^{-2 \ln 2 \ln x + (\ln 2)^2}$ değeri 0'a yaklaşır.
+2. Evet: $bx \le u \le x$ ve büyük $x$ için $u^2 \log u$ değeri $b^2 x^2 \cdot \frac12 \log x$ ile $x^2 \log x$ arasında kalır. Hayır: $\log = \ln$ alındığında $g(x/2)/g(x) = e^{-2 \ln 2 \ln x + (\ln 2)^2}$ değeri 0'a yakınsar.
 3. İkisi de değil: $\frac12 + \frac13 + \frac16 = 1$ olduğu için $p = 1$ ve $T(x) = \Theta(x \log x)$ olur.
 :::
 
@@ -95,7 +95,7 @@ $c \ne p$ için $J_i(x) = \int_{b_i x}^x u^{c-p-1} \, du = x^{c-p} (1 - b_i^{c-p
 :::
 
 ::: solution exr:dac-seven-points
-1. $\delta^*$, 4. satırdan sonra $\delta$'nın değeri olsun. $s_j$, $s_i$'den yedi sıradan daha sonra geliyorsa @prop:dac-strip gereğince $y(s_j) \ge y(s_i) + \delta^*$ olur. Bu yüzden $|s_i - s_j| \ge \delta^*$ olur ve bu çift $\delta$'yı $\delta^*$'nin altına indiremez. O zaman @thm:dac-closest-pair ispatı sorunsuz işler.
+1. $\delta^*$, 4. satırdan sonra $\delta$'nın değeri olsun. $s_j$, $s_i$'den yediden çok sıra sonra geliyorsa @prop:dac-strip gereğince $y(s_j) \ge y(s_i) + \delta^*$ olur. Bu yüzden $|s_i - s_j| \ge \delta^*$ olur ve bu çift $\delta$'yı $\delta^*$'nin altına indiremez. O zaman @thm:dac-closest-pair ispatı sorunsuz işler.
 2. Bütün noktaların $x = x_m$ olduğu durumda değere göre bölme hepsini tek parçaya koyar ve çağrı hiç bitmez. Konuma göre bölme ise her zaman $\lfloor n/2 \rfloor$ ve $\lceil n/2 \rceil$ büyüklüğünde parçalar verir. İspat yalnızca $P_L$ içinde $x \le x_m$ ve $P_R$ içinde $x \ge x_m$ olmasını ister ve bu, konuma göre bölme için geçerlidir.
 :::
 
@@ -105,16 +105,16 @@ $c = c_0 + c_1 t + \dots + c_4 t^4$ olsun ve çarpımlar $P_0 = c(0)$, $P_1 = c(
 
 ::: solution exr:dac-padding
 1. $N$, $N \ge 2n - 1$ olan en küçük 2 kuvvetidir, bu yüzden $N/2 < 2n - 1$ ve $N < 4n$ olur. Üç dönüşüm $O(N \log N) = O(n \log n)$ işlem tutar.
-2. $A(x) = A_0(x^3) + x A_1(x^3) + x^2 A_2(x^3)$ olur. Burada $A_r$, indeksi 3 modülünde $r$ olan katsayılara sahip polinomdur. Şimdi $\omega^3$ ilkel bir $(n/3)$. dereceden birim köktür ve $y_k = A_0(\omega^{3k}) + \omega^k A_1(\omega^{3k}) + \omega^{2k} A_2(\omega^{3k})$ olur. Üç değer $k$ içinde $n/3$ periyoduyla yinelenir, bu yüzden $n/3$ uzunluğunda üç dönüşümden gelirler. Böylece $T(n) = 3T(n/3) + O(n) = O(n \log n)$ olur.
+2. $A(x) = A_0(x^3) + x A_1(x^3) + x^2 A_2(x^3)$ olur. Burada $A_r$, indisi 3 modülünde $r$ olan katsayılara sahip polinomdur. Şimdi $\omega^3$ ilkel bir $(n/3)$. dereceden birim köktür ve $y_k = A_0(\omega^{3k}) + \omega^k A_1(\omega^{3k}) + \omega^{2k} A_2(\omega^{3k})$ olur. Üç değer $k$'ye göre $n/3$ periyoduyla yinelenir, bu yüzden $n/3$ uzunluğunda üç dönüşümden gelirler. Böylece $T(n) = 3T(n/3) + O(n) = O(n \log n)$ olur.
 3. $N$. dereceden birim köklerdeki $A(e^{2\pi i k/N})$ değerleri. Bunlar $n$. dereceden birim köklerdeki değerler değildir.
 :::
 
 ::: solution exr:dac-real-transform
-$a_j$ gerçek ve $\overline{\omega} = \omega^{-1}$ olduğu için $y_{n-k} = \sum_j a_j \omega^{-jk} = \overline{\sum_j a_j \omega^{jk}} = \overline{y_k}$ olur. $A_k$ ve $B_k$, $a$ ile $b$'nin dönüşümleri olsun, yani $Y_k = A_k + i B_k$. O zaman, $n - k$ indeksi $n$ modülünde alınarak, $\overline{Y_{n-k}} = \overline{A_{n-k}} - i \overline{B_{n-k}} = A_k - i B_k$ olur. Böylece $A_k = (Y_k + \overline{Y_{n-k}})/2$ ve $B_k = (Y_k - \overline{Y_{n-k}})/(2i)$ elde edilir.
+$a_j$ gerçek ve $\overline{\omega} = \omega^{-1}$ olduğu için $y_{n-k} = \sum_j a_j \omega^{-jk} = \overline{\sum_j a_j \omega^{jk}} = \overline{y_k}$ olur. $A_k$ ve $B_k$, $a$ ile $b$'nin dönüşümleri olsun, yani $Y_k = A_k + i B_k$. O zaman, $n - k$ indisi $n$ modülünde alınarak, $\overline{Y_{n-k}} = \overline{A_{n-k}} - i \overline{B_{n-k}} = A_k - i B_k$ olur. Böylece $A_k = (Y_k + \overline{Y_{n-k}})/2$ ve $B_k = (Y_k - \overline{Y_{n-k}})/(2i)$ elde edilir.
 :::
 
 ::: solution exr:dac-akra-sum
-$j \ge 1$ tam sayısı ve $j \le u \le j + 1$ için, $b = \frac12$ ile polinom büyüme koşulu büyük $j$ için $g(u) = \Theta(g(j))$ verir ve $u^{-p-1} = \Theta(j^{-p-1})$ olur. Böylece $\int_j^{j+1} g(u) u^{-p-1} \, du = \Theta(g(j) j^{-p-1})$ olur. $j$ üzerinden toplayın: toplam ile integral, ilk terimlerden bir sabit kadar, son terimlerden $O(g(x) x^{-p-1})$ kadar farklıdır. İkisi de $O(1 + \int_{x/2}^x g(u) u^{-p-1} \, du)$ olur, bu yüzden iki biçim aynı mertebededir. $T(x) = T(x/2) + T(x/3) + x^2$ için $\varphi(0) = 2$ ve $\varphi(1) = \frac56$ olur, bu yüzden $0 < p < 1$ ve $p \approx 0.788$ bulunur. $\int_1^x u^{1-p} \, du$ ve $\sum_{u < x} u^{1-p}$ ifadelerinin ikisi de $\Theta(x^{2-p})$ olur, bu yüzden $T(x) = \Theta(x^2)$ elde edilir.
+$j \ge 1$ tam sayısı ve $j \le u \le j + 1$ için, $b = \frac12$ ile polinom büyüme koşulu büyük $j$ için $g(u) = \Theta(g(j))$ verir ve $u^{-p-1} = \Theta(j^{-p-1})$ olur. Böylece $\int_j^{j+1} g(u) u^{-p-1} \, du = \Theta(g(j) j^{-p-1})$ olur. $j$ üzerinden toplayın: toplam ile integral, ilk terimlerden gelen bir sabit ve son terimlerden gelen $O(g(x) x^{-p-1})$ kadar farklıdır. İkisi de $O(1 + \int_{x/2}^x g(u) u^{-p-1} \, du)$ olur, bu yüzden iki biçim aynı mertebededir. $T(x) = T(x/2) + T(x/3) + x^2$ için $\varphi(0) = 2$ ve $\varphi(1) = \frac56$ olur, bu yüzden $0 < p < 1$ ve $p \approx 0.788$ bulunur. $\int_1^x u^{1-p} \, du$ ve $\sum_{u < x} u^{1-p}$ ifadelerinin ikisi de $\Theta(x^{2-p})$ olur, bu yüzden $T(x) = \Theta(x^2)$ elde edilir.
 :::
 
 ::: solution exr:dac-gauss-split
@@ -122,7 +122,7 @@ $\omega^n = 1$ ile $\omega^{jk} = \omega^{j_1 k_2} \omega_1^{j_1 k_1} \omega_2^{
 $$
 y_{k_2 + r_2 k_1} = \sum_{j_1 < r_1} \omega_1^{j_1 k_1} \Bigl( \omega^{j_1 k_2} \sum_{j_2 < r_2} a_{j_1 + r_1 j_2} \omega_2^{j_2 k_2} \Bigr) .
 $$
-İç toplamlar $r_2$ uzunluğunda $r_1$ dönüşümdür, $\omega^{j_1 k_2}$ çarpanları $n$ çarpımdır ve dış toplamlar $r_1$ uzunluğunda $r_2$ dönüşümdür. Tanımlara göre bu $r_1 r_2^2 + n + r_2 r_1^2 = n(r_1 + r_2 + 1)$ çarpma eder. $n = 12 = 3 \cdot 4$ için bu 96'dır, doğrudan hesapta ise 144'tür.
+İç toplamlar $r_2$ uzunluğunda $r_1$ tane dönüşümdür, $\omega^{j_1 k_2}$ çarpanları $n$ çarpımdır ve dış toplamlar $r_1$ uzunluğunda $r_2$ tane dönüşümdür. Tanımlara göre bu $r_1 r_2^2 + n + r_2 r_1^2 = n(r_1 + r_2 + 1)$ çarpma eder. $n = 12 = 3 \cdot 4$ için bu 96'dır, doğrudan hesapta ise 144'tür.
 :::
 
 ::: solution exr:dac-binary-carry
@@ -130,5 +130,5 @@ $(x_0 + x_1)(y_0 + y_1) = \alpha\beta 2^{2h} + (\alpha v + \beta u) 2^h + uv$ ol
 :::
 
 ::: solution exr:dac-crossover
-Paylaşılan bir sunucunun tek çekirdeğinde, $s = 32$ ile okul yöntemi 128 basamakta, Karatsuba yöntemi ise 256 basamaktan itibaren kazandı. $n = 256$'da yaklaşık 76 mikrosaniyeye karşı yaklaşık 110, $n = 4096$'da 12-14 milisaniyeye karşı 24-26 sürdü. $s = 1$ ile Karatsuba yöntemi $n = 4096$'da hâlâ yaklaşık 4 kat daha yavaştı. Oran $n = 512$'de yaklaşık 7'den $n = 4096$'da 3.8'e düştü, bu yüzden bu eğilime göre $s = 1$ ancak yaklaşık $10^5$ basamaktan sonra kazanırdı. Her çağrı dilimler ayırır ve toplamalar yapar. $s = 1$ ile $3^k$ çağrının çoğu bir ya da iki basamak üzerinde çalışır ve bu yükün maliyeti tek bir çarpımdan çok daha fazladır. Sayılar makineden makineye değişir.
+Paylaşılan bir sunucunun tek çekirdeğinde, $s = 32$ ile okul yöntemi 128 basamakta, Karatsuba yöntemi ise 256 basamaktan itibaren kazandı. $n = 256$'da Karatsuba yöntemi yaklaşık 76, okul yöntemi yaklaşık 110 mikrosaniye sürdü; $n = 4096$'da bu süreler 12-14 ve 24-26 milisaniyeydi. $s = 1$ ile Karatsuba yöntemi $n = 4096$'da hâlâ okul yönteminin yaklaşık 4 katı süre alıyordu. Oran $n = 512$'de yaklaşık 7'den $n = 4096$'da 3.8'e düştü, bu yüzden bu eğilime göre $s = 1$ ancak yaklaşık $10^5$ basamaktan sonra kazanırdı. Her çağrı dilimler için bellek ayırır ve toplamalar yapar. $s = 1$ ile $3^k$ çağrının çoğu bir ya da iki basamak üzerinde çalışır ve bu yükün maliyeti tek bir çarpımdan çok daha fazladır. Sayılar makineden makineye değişir.
 :::

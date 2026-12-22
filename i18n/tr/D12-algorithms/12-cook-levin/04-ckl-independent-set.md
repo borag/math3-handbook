@@ -17,12 +17,12 @@ reviewed_by: ""
 $\varphi$, $C_1, \dots, C_m$ tümcelerinden oluşan bir 3-SAT formülü olsun. $G_\varphi$ çizgesinin her tümcenin her literali için bir köşesi vardır, yani $3m$ köşesi vardır. İki tür ayrıtı vardır:
 
 1. her tümcenin üç köşesi bir üçgen oluşturur;
-2. iki köşe, literalleri farklı tümcelerde ve ters olduğunda, yani $x_i$ ve $\neg x_i$ olduğunda birleştirilir.
+2. iki köşe, literalleri farklı tümcelerde ve zıt olduğunda, yani $x_i$ ve $\neg x_i$ olduğunda birleştirilir.
 
 İndirgeme $\varphi$'yi $(G_\varphi, m)$ ikilisine götürür. @fig:ckl-independent-set içindeki resim, çalışılan örneğin (@ex:ckl-running) çizgesini gösterir.
 
 ::: figure fig:ckl-independent-set {fig=d12-ckl-independent-set width=0.85}
-Çalışılan örneğin $G_\varphi$ çizgesi. Her tümce bir üçgendir ve ters literaller birleştirilmiştir. $C_1$ içindeki $x_1$, $C_2$ içindeki $x_2$ ve $C_3$ içindeki $\neg x_3$ olmak üzere üç dolu köşe bir bağımsız küme oluşturur ve bunlar $x_1 = x_2 = 1$, $x_3 = 0$ atamasından gelir.
+Çalışılan örneğin $G_\varphi$ çizgesi. Her tümce bir üçgendir ve zıt literaller birleştirilmiştir. $C_1$ içindeki $x_1$, $C_2$ içindeki $x_2$ ve $C_3$ içindeki $\neg x_3$ olmak üzere üç dolu köşe bir bağımsız küme oluşturur ve bunlar $x_1 = x_2 = 1$, $x_3 = 0$ atamasından gelir.
 :::
 
 ::: proposition prop:ckl-independent-set (Bağımsız küme NP-tamdır)
@@ -30,9 +30,9 @@ $\varphi$ ancak ve ancak $G_\varphi$'nin $m$ köşeli bir [[independent-set|bağ
 :::
 
 ::: proof
-Bir atama $\varphi$'yi sağlasın. Her tümcede, atamanın doğru yaptığı bir literal seçin ve $I$, seçilen $m$ köşenin kümesi olsun. Bunlardan herhangi ikisi farklı üçgenlerdedir. İkisi de doğru olduğu için ters değillerdir. Yani $I$ bağımsızdır.
+Bir atama $\varphi$'yi sağlasın. Her tümcede, atamanın doğru yaptığı bir literal seçin ve $I$, seçilen $m$ köşenin kümesi olsun. Bunlardan herhangi ikisi farklı üçgenlerdedir. İkisi de doğru olduğu için zıt değillerdir. Yani $I$ bağımsızdır.
 
-Tersine, $I$, $m$ köşeli bir bağımsız küme olsun. Bir üçgen $I$'nın en çok bir köşesini içerir, bu yüzden her üçgen tek bir köşe içerir. $I$'nın literalleri ters bir çift içermez. Bu yüzden $I$'nın her literalini doğru yapan atama iyi tanımlıdır. Öbür değişkenlere herhangi bir değer verin. Bu atama her tümcenin bir literalini doğru yapar, dolayısıyla $\varphi$'yi sağlar. Çizgenin $3m$ köşesi ve $O(m^2)$ ayrıtı vardır ve polinom zamanda kurulur. INDEPENDENT-SET, Bölüm 11'e göre NP içindedir, bu yüzden @thm:npc-complete-in-p gereğince NP-tamdır.
+Tersine, $I$, $m$ köşeli bir bağımsız küme olsun. Bir üçgen $I$'nın en çok bir köşesini içerir, bu yüzden her üçgen tek bir köşe içerir. $I$'nın literalleri zıt bir çift içermez. Bu yüzden $I$'nın her literalini doğru yapan atama iyi tanımlıdır. Öbür değişkenlere herhangi bir değer verin. Bu atama her tümcenin bir literalini doğru yapar, dolayısıyla $\varphi$'yi sağlar. Çizgenin $3m$ köşesi ve $O(m^2)$ ayrıtı vardır ve polinom zamanda kurulur. INDEPENDENT-SET, Bölüm 11'e göre NP içindedir, bu yüzden @thm:npc-complete-in-p gereğince NP-tamdır.
 :::
 
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-independent-set
@@ -54,7 +54,7 @@ for u := range 3 * m {
 return g, m
 ```
 
-Düzenek iki işi aynı anda görür. Üçgen her tümceden bir köşeye izin verir, ters literaller arasındaki ayrıtlar ise seçimlerin uyuşmasını zorlar. Bu kuruluş R. M. Karp'ın 1972 tarihli makalesinden gelir [@karp1972]. Orada sağlanabilirlik, bu çizgenin tümleyeniyle CLIQUE'e indirgenir.
+Düzenek iki işi aynı anda görür. Üçgen her tümceden bir köşeye izin verir, zıt literaller arasındaki ayrıtlar ise seçimlerin uyuşmasını zorlar. Bu kuruluş R. M. Karp'ın 1972 tarihli makalesinden gelir [@karp1972]. Orada sağlanabilirlik, bu çizgenin tümleyeniyle CLIQUE'e indirgenir.
 
 ::: corollary cor:ckl-clique-cover (Klik ve köşe örtüsü)
 CLIQUE ve VERTEX-COVER NP-tamdır.

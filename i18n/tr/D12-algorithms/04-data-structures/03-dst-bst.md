@@ -43,10 +43,10 @@ Girdi: bir ikili arama ağacı ve bir $k$ anahtarı.
 6. $\quad$ $y$'yi sağ alt ağacıyla değiştirin ve $y$'nin anahtarını ve değerini $x$'e kopyalayın
 :::
 
-Sıra 6. satırdan sonra korunur. $y$'nin anahtarı, $x$'in sağ alt ağacındaki en küçük anahtardır. Bu yüzden sol alt ağaçtaki her anahtardan büyüktür ve sağ alt ağaçtaki öteki her anahtardan küçüktür. @fig:dst-bst-delete, 6. satırı yüksekliği 4 olan bir ağaçta gösteriyor. Go yöntemi `Delete`, geçerli düğümü tutan bağlantıya bir $p$ işaretçisi tutar. Böylece 2. satır tek bir `*p = x.right` atamasıdır.
+Sıra 6. satırdan sonra korunur. $y$'nin anahtarı, $x$'in sağ alt ağacındaki en küçük anahtardır. Bu yüzden sol alt ağaçtaki her anahtardan büyüktür ve sağ alt ağaçtaki öteki her anahtardan küçüktür. @fig:dst-bst-delete, 6. satırı yüksekliği 4 olan bir ağaçta gösteriyor. Go yöntemi `Delete`, geçerli düğümü tutan bağlantıyı gösteren bir $p$ işaretçisi tutar. Böylece 2. satır tek bir `*p = x.right` atamasıdır.
 
 ::: figure fig:dst-bst-delete {fig=d12-dst-bst-delete width=1.0}
-İki çocuğu olan kökteki 50 anahtarının silinmesi. Ardılı 60, sağ alt ağacın en soldaki düğümüdür. 60 anahtarı köke taşınır ve kökü 65 olan 60'ın sağ alt ağacı, 70'in sol çocuğu olarak 60'ın yerini alır. Yükseklik 4'ten 3'e düşer.
+İki çocuğu olan kökteki 50 anahtarının silinmesi. Ardılı 60, sağ alt ağacın en soldaki düğümüdür. 60 anahtarı köke taşınır ve 60'ın, kökü 65 olan sağ alt ağacı, 70'in sol çocuğu olarak 60'ın yerini alır. Yükseklik 4'ten 3'e düşer.
 :::
 
 ```go file=examples/D12/dict/bst.go region=bst-delete
@@ -93,7 +93,7 @@ $1, \dots, n$ anahtarları rastgele bir sırayla eklensin. Düğümlerin derinli
 :::
 
 ::: proof
-$i \ne j$ olan iki anahtar seçin. $\min(i, j)$ ile $\max(i, j)$ arasındaki bütün anahtarlar, bunlardan ilki eklenene kadar kökten aynı yolu izler, çünkü bu yoldaki her düğüm bu aralığın dışında bir anahtar taşır. $\ell$, aralıkta eklenen ilk anahtar olsun. $\ell = j$ ise sonradan yapılan $i$ araması $j$'den geçer, dolayısıyla $j$, $i$'nin atasıdır. $\ell$, $i$ ile $j$ arasında kesin olarak yer alıyorsa iki anahtar $\ell$'nin farklı yanlarına gider ve hiçbiri ötekinin atası değildir. $\ell = i$ ise $j$, $i$'nin atası değildir. Yani $j$, ancak ve ancak aralıktaki $|i - j| + 1$ anahtar arasında ilk sırada ise $i$'nin atasıdır ve bunun olasılığı $1/(|i - j| + 1)$'dir.
+$i \ne j$ olan iki anahtar seçin. $\min(i, j)$'den $\max(i, j)$'ye kadar olan bütün anahtarlar, bunlardan ilki eklenene kadar kökten aynı yolu izler, çünkü bu yoldaki her düğüm bu aralığın dışında bir anahtar taşır. $\ell$, aralıkta eklenen ilk anahtar olsun. $\ell = j$ ise sonradan yapılan $i$ araması $j$'den geçer, dolayısıyla $j$, $i$'nin atasıdır. $\ell$, $i$ ile $j$ arasında kesin olarak yer alıyorsa iki anahtar $\ell$'nin farklı yanlarına gider ve hiçbiri ötekinin atası değildir. $\ell = i$ ise $j$, $i$'nin atası değildir. Yani $j$, ancak ve ancak aralıktaki $|i - j| + 1$ anahtar arasında ilk sırada ise $i$'nin atasıdır ve bunun olasılığı $1/(|i - j| + 1)$'dir.
 
 $i$'nin derinliği öz atalarının sayısıdır. Bu yüzden beklenen değerin doğrusallığı (@thm:linearity-expectation-finite) gereğince derinlikler toplamının beklenen değeri
 $$

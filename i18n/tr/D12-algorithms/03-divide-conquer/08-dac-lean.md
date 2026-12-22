@@ -12,7 +12,7 @@ Bu kısım bölümü F4'e bağlar ve kitabın geri kalanı ona bağlı değildir
 
 ## Akra-Bazzi teoremi
 
-`AkraBazziRecurrence T g a b r` yapısı, doğal sayılar üzerindeki bir `T` fonksiyonu için @def:dac-akra-bazzi-recurrence içindeki varsayımları tutar. Parçalar sonlu bir `α` tipiyle indekslenir, çağrı büyüklükleri `r i n` ile gösterilir ve `h_rec` alanı, büyük `n` için `T n = (∑ i, a i * T (r i n)) + g n` indirgeme bağıntısıdır. `dist_r_b` alanı, `r i n - b i * n` değerinin `n / (log n) ^ 2` değerinden daha yavaş büyüdüğünü söyler. Bu, taban ve tavan fonksiyonlarına izin verir.
+`AkraBazziRecurrence T g a b r` yapısı, doğal sayılar üzerindeki bir `T` fonksiyonu için @def:dac-akra-bazzi-recurrence içindeki varsayımları tutar. Parçalar sonlu bir `α` tipiyle indislenir, çağrı büyüklükleri `r i n` ile gösterilir ve `h_rec` alanı, büyük `n` için `T n = (∑ i, a i * T (r i n)) + g n` indirgeme bağıntısıdır. `dist_r_b` alanı, `r i n - b i * n` değerinin `n / (log n) ^ 2` değerinden daha yavaş büyüdüğünü söyler. Bu, taban ve tavan fonksiyonlarına izin verir.
 
 ```lean
 open Asymptotics Filter in

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lean'de problemler ve doğrulayıcılar {#sec:npc-lean-link link=F4}
 
-Bu kısım bölümü F4'e bağlar ve kitabın geri kalanı ona bağlı değildir. İkili dizgiler üzerindeki bir karar problemi, Boole değerlerinin listeleri üzerinde bir yüklemdir. Listeleme `Problem` tanımını bu biçimde verir ve örnek olarak @ex:npc-palindromes içindeki palindromları gösterir. Bir `DecidablePred` örneği, `decide` komutunun cevabı hesaplamasını sağlar, böylece Lean onu değerlendirebilir.
+Bu kısım bölümü F4'e bağlar ve kitabın geri kalanı ona bağlı değildir. İkili dizgiler üzerindeki bir karar problemi, Boole değerlerinin listeleri üzerinde bir yüklemdir. Aşağıdaki liste `Problem` tanımını bu biçimde verir ve örnek olarak @ex:npc-palindromes içindeki palindromları gösterir. Bir `DecidablePred` örneği, `decide` komutunun cevabı hesaplamasını sağlar, böylece Lean onu değerlendirebilir.
 
 ```lean
 def Problem := List Bool → Prop
@@ -26,7 +26,7 @@ instance : DecidablePred Palindrome := fun w => inferInstanceAs (Decidable (w = 
 
 İkinci değerlendirme $0, \dots, 15$ sayılarını ikili düzende yazar ve aralarındaki palindromları sayar: 0, 1, 11, 101, 111, 1001 ve 1111.
 
-Sonraki listeleme, `SimpleGraph.fromRel` ile beş köşeli bir çizge kurar. Bu fonksiyon bir bağıntıyı simetrik yapar ve ilmekleri kaldırır. İki köşenin toplamı tek olduğunda köşeler komşudur, ayrıca 0 ile 2 de komşudur. `verifyClique` fonksiyonu bu çizge için @alg:npc-verify-clique algoritmasıdır: uzunluğu, elemanların birbirinden farklı olduğunu ve bütün çiftlerin komşu olduğunu test eder.
+Sonraki liste, `SimpleGraph.fromRel` ile beş köşeli bir çizge kurar. Bu fonksiyon bir bağıntıyı simetrik yapar ve ilmekleri kaldırır. İki köşenin toplamı tek sayı olduğunda köşeler komşudur, ayrıca 0 ile 2 de komşudur. `verifyClique` fonksiyonu bu çizge için @alg:npc-verify-clique algoritmasıdır: uzunluğu, elemanların birbirinden farklı olduğunu ve bütün çiftlerin komşu olduğunu test eder.
 
 ```lean
 def G : SimpleGraph (Fin 5) :=
@@ -60,7 +60,7 @@ example : ¬ ∃ s : Finset (Fin 5), G.IsNClique 4 s := by decide
 
 ## Mathlib'de polinom zaman ve indirgemeler
 
-Mathlib'de Turing makineleri birkaç biçimde bulunur. `Turing.TM0.Machine`, @def:npc-turing-machine tanımına yakın, tek şeritli bir makinedir. `Turing.TM2ComputableInPolyTime` ise birkaç yığını olan bir makinenin, kodlanmış girdinin uzunluğu üzerinde polinom bir sınır içinde bir fonksiyonu hesapladığını söyler. Bir tipin sonlu bir alfabe üzerindeki dizgilerle kodlanması `Computability.Encoding` ile yapılır, eski adı `Computability.FinEncoding`'dir. P ve NP sınıfları ile polinom zamanlı indirgemeler henüz Mathlib'de yoktur. Listeleme, @def:npc-reduction içindeki indirgemeleri `TM2ComputableInPolyTime` üzerine kurar ve her problemin kendisine indirgendiğini ispatlar.
+Mathlib'de Turing makineleri birkaç biçimde bulunur. `Turing.TM0.Machine`, @def:npc-turing-machine tanımına yakın, tek şeritli bir makinedir. `Turing.TM2ComputableInPolyTime` ise birkaç yığını olan bir makinenin, kodlanmış girdinin uzunluğuna göre polinom bir sınır içinde bir fonksiyonu hesapladığını söyler. Bir tipin sonlu bir alfabe üzerindeki dizgilerle kodlanması `Computability.Encoding` ile yapılır, eski adı `Computability.FinEncoding`'dir. P ve NP sınıfları ile polinom zamanlı indirgemeler henüz Mathlib'de yoktur. Aşağıdaki liste, @def:npc-reduction içindeki indirgemeleri `TM2ComputableInPolyTime` üzerine kurar ve her problemin kendisine indirgendiğini ispatlar.
 
 ```lean
 def PolyReducible (A B : Problem) : Prop :=

@@ -22,7 +22,7 @@ Girdi: $[s_1, f_1), \dots, [s_n, f_n)$ aralıkları.
 5. $A$'yı döndürün
 :::
 
-Sıralama $O(n \log n)$ adım, döngü $O(n)$ adım sürer. $A$ içindeki her aralık, kendinden öncekinin bitişinde ya da sonrasında başlar, bu yüzden $A$ ikişer ikişer uyumludur. Go dilindeki `Schedule` fonksiyonu döngüyü, sıralı düzendeki indeksler üzerinde çalıştırır.
+Sıralama $O(n \log n)$ adım, döngü $O(n)$ adım sürer. $A$ içindeki her aralık, kendinden öncekinin bitişinde ya da sonrasında başlar, bu yüzden $A$ ikişer ikişer uyumludur. Go dilindeki `Schedule` fonksiyonu döngüyü, sıralı düzendeki indisler üzerinde çalıştırır.
 
 ```go file=examples/D12/greedy/intervals.go region=schedule
 var chosen []int
@@ -44,7 +44,7 @@ $a = [0, 2)$, $b = [1, 3)$, $c = [2, 5)$, $d = [3, 6)$, $e = [5, 8)$, $f = [6, 9
 :::
 
 ::: theorem thm:grd-interval-scheduling (En erken bitiş zamanı optimaldir)
-$A = \{i_1, \dots, i_k\}$, @alg:grd-interval-scheduling algoritmasının çıktısı olsun ve $f_{i_1} \le \dots \le f_{i_k}$ olsun. $O = \{j_1, \dots, j_m\}$ de ikişer ikişer uyumlu aralıklardan oluşan herhangi bir küme olsun ve $f_{j_1} \le \dots \le f_{j_m}$ olsun. O zaman $r = 1, \dots, \min(k, m)$ için $f_{i_r} \le f_{j_r}$ ve $m \le k$ olur. Yani $A$, uyumlu kümelerin en büyüğüdür.
+$A = \{i_1, \dots, i_k\}$, @alg:grd-interval-scheduling algoritmasının çıktısı olsun ve $f_{i_1} \le \dots \le f_{i_k}$ olsun. $O = \{j_1, \dots, j_m\}$ de ikişer ikişer uyumlu aralıklardan oluşan herhangi bir küme olsun ve $f_{j_1} \le \dots \le f_{j_m}$ olsun. O zaman $r = 1, \dots, \min(k, m)$ için $f_{i_r} \le f_{j_r}$ ve $m \le k$ olur. Yani $A$, en büyük uyumlu kümelerden biridir.
 :::
 
 ::: proof

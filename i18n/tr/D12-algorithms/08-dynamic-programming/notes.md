@@ -14,7 +14,7 @@ V. I. Levenshtein, 1965'te simgelerin eklenmesi, silinmesi ve ters çevrilmesind
 
 ## Buradan nereye
 
-Bölüm 9 en büyük akışları bulur. Orada artırıcı yollar bir tablodan değil, bir aramadan gelir. Bölüm 10 dizgi eşleme yapar ve oradaki otomatlar, @sec:dyp-sequences içindeki gibi önekler üzerinde tanımlı tablolardır. Bölüm 12, alt küme toplamı, sırt çantası problemi ve gezgin satıcı problemi için NP-tamlığı ya da NP-zorluğu ispatlar. Bu yüzden bu bölümdeki sözde polinom ve üstel tablolar beklenen biçimdedir. C6 en kısa yolları daha derinlemesine ele alır. D15 Rastgele Algoritmalar, C7 Kombinatoryal Optimizasyon ve D25 ise sırt çantası probleminin ve gezgin satıcı probleminin yaklaşık çözümlerini ele alır. N3, düzenleme uzaklığını bir metriğin örneği olarak inceler.
+Bölüm 9 en büyük akışları bulur. Orada artırıcı yollar bir tablodan değil, bir aramadan gelir. Bölüm 10 dizgi eşleme yapar ve oradaki otomatlar, @sec:dyp-sequences içindeki gibi önekler üzerinde tanımlı tablolardır. Bölüm 12, alt küme toplamı, sırt çantası problemi ve gezgin satıcı problemi için NP-tamlığı ya da NP-zorluğu ispatlar. Bu yüzden bu bölümdeki sözde polinom ve üstel tablolar beklenen biçimdedir. Bölüm 6 en kısa yolları daha derinlemesine ele alır. D15 Rastgele Algoritmalar, C7 Kombinatoryal Optimizasyon ve D25 ise sırt çantası probleminin ve gezgin satıcı probleminin yaklaşık çözümlerini ele alır. N3, düzenleme uzaklığını bir metriğin örneği olarak inceler.
 
 ## Başka kitaplar
 

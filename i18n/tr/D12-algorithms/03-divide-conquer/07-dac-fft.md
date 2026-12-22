@@ -23,7 +23,7 @@ Burada $A(x) = \sum_j a_j x^j$. Buna $a$'nın ayrık Fourier dönüşümü de de
 Horner algoritmasıyla dönüşüm $\Theta(n^2)$ işlem alır. Birim kökler, sonraki lemma sayesinde her düzeyde @sec:dac-point-value içindeki bölmeyi yapmamıza izin verir. @fig:dac-roots-of-unity bunu $n = 8$ için gösteriyor.
 
 ::: lemma lem:dac-halving (Yarılama lemması)
-$n$ çift ve $\omega$ ilkel bir $n$. dereceden birim kök olsun. O zaman $\omega^{n/2} = -1$ olur ve $\omega^2$ ilkel bir $(n/2)$. dereceden birim köktür. Yani $n$ tane $\omega^k$ kuvvetinin kareleri, $\omega^2$'nin $n/2$ kuvvetidir ve $\omega^k$ ile $\omega^{k + n/2} = -\omega^k$ aynı kareye sahiptir.
+$n$ çift sayı ve $\omega$ ilkel bir $n$. dereceden birim kök olsun. O zaman $\omega^{n/2} = -1$ olur ve $\omega^2$ ilkel bir $(n/2)$. dereceden birim köktür. Yani $n$ tane $\omega^k$ kuvvetinin kareleri, $\omega^2$'nin $n/2$ tane kuvvetidir ve $\omega^k$ ile $\omega^{k + n/2} = -\omega^k$ aynı kareye sahiptir.
 :::
 
 ::: proof
@@ -86,7 +86,7 @@ Doğruluk, yukarıdaki iki formülden $k$ üzerinde tümevarımla çıkar. Yarı
 
 ## Özyinelemesiz
 
-Özyineleme ağacının yaprakları girdileri yeni bir sırayla tutar. $n = 8$ için ilk bölme $a_0, a_2, a_4, a_6$'yı sola koyar, ikinci bölme $a_0, a_4$'ü $a_2, a_6$'dan önce koyar. Yapraklar $a_0, a_4, a_2, a_6, a_1, a_5, a_3, a_7$ sırasını tutar. $a_j$ girdisi, 3 ikili basamağı $j$'nin basamaklarının ters sırası olan yere gider: $a_1 = a_{001}$, $100 = 4$ yerine gider. Bir program diziyi bu bit-ters sıraya permüte edebilir, sonra $2, 4, \dots, n$ uzunluklu blokları yaprakların yukarısına doğru yerinde birleştirebilir. 6. satırdaki iki girdi üzerinde yapılan adıma kelebek denir. Adını @fig:dac-butterfly içindeki çiziminin biçiminden alır. Go paketindeki `FFTIter` fonksiyonu bunu yapar ve aşağıdaki @alg:dac-ntt aynı döngülere sahiptir.
+Özyineleme ağacının yaprakları girdileri yeni bir sırayla tutar. $n = 8$ için ilk bölme $a_0, a_2, a_4, a_6$'yı sola koyar, ikinci bölme $a_0, a_4$'ü $a_2, a_6$'dan önce koyar. Yapraklar $a_0, a_4, a_2, a_6, a_1, a_5, a_3, a_7$ sırasını tutar. $a_j$ girdisi, 3 ikili basamağı $j$'nin basamaklarının ters sırası olan yere gider: $a_1 = a_{001}$, $100 = 4$ numaralı yere gider. Bir program diziyi bu bit-ters sıraya permüte edebilir, sonra $2, 4, \dots, n$ uzunluklu blokları yapraklardan yukarıya doğru yerinde birleştirebilir. 6. satırın iki girdi üzerinde yaptığı adıma kelebek denir. Adını @fig:dac-butterfly içindeki çiziminin biçiminden alır. Go paketindeki `FFTIter` fonksiyonu bunu yapar ve aşağıdaki @alg:dac-ntt aynı döngülere sahiptir.
 
 ::: figure fig:dac-butterfly {fig=d12-dac-butterfly width=0.95}
 $n = 8$ için FFT'nin kelebek ağı. Girdiler bit-ters sırayla girer ve üç aşama 2, 4 ve 8 uzunluklu blokları birleştirir. Her kelebek alt girdisini, üzerinde yazılı olan $\omega_m = e^{2\pi i/m}$'nin $\omega_m^k$ kuvvetiyle çarpar ve toplamı ile farkı çıktı olarak verir. $y_0, \dots, y_7$ çıktıları doğal sırayla çıkar.
@@ -120,11 +120,11 @@ $A$ ve $B$, derecesi $n$'den küçük polinomlar olsun ve $N$, $N \ge 2n - 1$ ko
 $\hat a$ vektörü $A(\omega^k)$ değerlerini, $\hat b$ vektörü $B(\omega^k)$ değerlerini ve çarpımları $0 \le k < N$ için $C(\omega^k)$ değerlerini tutar. $C$'nin derecesi en çok $2n - 2 < N$ olduğundan bu değerler, $N$ uzunluğuna tamamlanmış $C$ katsayılarının dönüşümüdür. @prop:dac-inverse-transform katsayıları geri verir. Üç dönüşüm $O(N \log N)$ işlem, çarpımlar $N$ işlem alır ve $N < 4n$.
 :::
 
-Go paketindeki `PolyMulFFT` fonksiyonu, `FFTIter` ile teoremi izler. Her biri $10^6$ girdili iki vektör, evrişim formülüyle yaklaşık $10^{12}$ çarpım ister. $N = 2^{21}$ ile üç dönüşüm yaklaşık $2 \cdot 10^8$ işlem ister.
+Go paketindeki `PolyMulFFT` fonksiyonu, `FFTIter` ile teoremi izler. Her biri $10^6$ elemanlı iki vektör, evrişim formülüyle yaklaşık $10^{12}$ çarpım ister. $N = 2^{21}$ ile üç dönüşüm yaklaşık $2 \cdot 10^8$ işlem ister.
 
 ## Bir asal modülünde kesin çarpımlar
 
-`cmplx.Rect` değerlerinde ve çarpımlarda yuvarlama hataları vardır. Go paketinin testi, tanımla yapılan dönüşüme karşı, $n \le 1024$ için $10^{-9}$'dan küçük hatalar bulur. Tam sayıların çarpımı için kesin katsayılar gerekir, bu yüzden yuvarlama $\frac12$'nin altında kalmalıdır ve bu uzun girdilerde başarısız olur. Çare, bir $P$ asalı modülünde, yani F1'deki ([[congruence|denklik]]) $P$ modülündeki tam sayılarda hesap yapmaktır.
+`cmplx.Rect` değerlerinde ve çarpımlarda yuvarlama hataları vardır. Go paketinin testi, tanımla yapılan dönüşümle karşılaştırarak, $n \le 1024$ için $10^{-9}$'dan küçük hatalar bulur. Tam sayıların çarpımı için kesin katsayılar gerekir, bu yüzden yuvarlama hatası $\frac12$'nin altında kalmalıdır ve bu, uzun girdilerde sağlanmaz. Çare, bir $P$ asalı modülünde, yani F1'deki $P$ modülündeki tam sayılarda ([[congruence|denklikler]]) hesap yapmaktır.
 
 Yukarıdaki ispatlar $\omega$ hakkında yalnızca üç olguyu kullanır: $\omega^n = 1$, $\omega^{n/2} = -1$ ve $\omega^j \ne 1$ için $\sum_k \omega^{jk} = 0$. $P = 998\,244\,353 = 119 \cdot 2^{23} + 1$ olsun. Bu bir asaldır ve $\sqrt{P}$'ye kadar bütün sayılara bölme ile doğrulanır. Tersinir elemanlar grubunun mertebesi $P - 1 = 2^{23} \cdot 7 \cdot 17$'dir. Bir hesap, $q = 2, 7, 17$ için $3^{(P-1)/q} \not\equiv 1 \pmod P$ olduğunu gösterir. Yani 3'ün $P$ modülündeki mertebesi $P - 1$'dir ve sayı teorisinin diliyle 3, $P$ modülünde bir ilkel köktür. $r \le 23$ olan her $m = 2^r$ kuvveti için $\omega_m = 3^{(P-1)/m} \bmod P$ sayısının mertebesi tam $m$ olur. Bir asal modülünde $z^2 \equiv 1$ eşitliği $z \equiv \pm 1$ verir, bu yüzden $\omega_m^{m/2} \equiv -1$ olur. $\omega^j \ne 1$ ise $(\omega^j - 1) \sum_k \omega^{jk} = \omega^{jn} - 1 \equiv 0$ olur ve $\omega^j - 1$'in bir [[modular-inverse|modüler tersi]] vardır, bu yüzden toplam 0'dır. $n$'ye bölme, Fermat'nın küçük teoremi (@thm:fermat-little) gereğince $n^{P-2}$ ile çarpmadır.
 
@@ -139,7 +139,7 @@ Yukarıdaki ispatlar $\omega$ hakkında yalnızca üç olguyu kullanır: $\omega
 8. | | | $a_{b+k} = (u + t) \bmod P$ ve $a_{b+k+m/2} = (u - t) \bmod P$ olsun
 :::
 
-Ters dönüşüm için program 4. satırda $w^{-1} \equiv w^{P-2}$ kullanır, sonra her girdiyi $n^{P-2}$ ile çarpar:
+Ters dönüşüm için program 4. satırda $w^{-1} \equiv w^{P-2}$ kullanır, sonra her elemanı $n^{P-2}$ ile çarpar:
 
 ```go file=examples/D12/divide/fft.go region=ntt
 func NTT(a []uint64, invert bool) {
@@ -168,7 +168,7 @@ func NTT(a []uint64, invert bool) {
 }
 ```
 
-`MulNTT` fonksiyonu $n$ ondalık basamaklı iki tam sayıyı çarpar. Çarpımın her katsayısı en çok $81n$'dir ve bu, $n < 1.2 \cdot 10^7$ için $P$'den küçüktür. Böylece $P$ modülündeki katsayılar gerçek katsayılardır ve bir elde geçişi basamakları verir. $N$ uzunluğu $2^{23}$'ü bölmelidir, bu yüzden bu yöntem yaklaşık 4 milyon basamağa kadar olan sayılarda, kelimeler üzerinde $O(n \log n)$ işlemle çalışır. Paketin testi `MulNTT` fonksiyonunu `math/big` ile karşılaştırır.
+`MulNTT` fonksiyonu $n$ ondalık basamaklı iki tam sayıyı çarpar. Çarpımın her katsayısı en çok $81n$'dir ve bu, $n < 1.2 \cdot 10^7$ için $P$'den küçüktür. Böylece $P$ modülündeki katsayılar doğru katsayılardır ve bir elde geçişi basamakları verir. $N$ uzunluğu $2^{23}$'ü bölmelidir, bu yüzden bu yöntem yaklaşık 4 milyon basamağa kadar olan sayılarda, kelimeler üzerinde $O(n \log n)$ işlemle çalışır. Paketin testi `MulNTT` fonksiyonunu `math/big` ile karşılaştırır.
 
 ::: check chk:dac-fft
 1. $(1, 2, 3, 4)$ vektörünün dönüşümünü $\omega = i$ ile hesaplayın.

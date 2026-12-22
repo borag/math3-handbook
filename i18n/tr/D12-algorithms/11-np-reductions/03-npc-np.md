@@ -11,7 +11,7 @@ reviewed_by: ""
 CLIQUE için polinom zamanlı bir algoritma bilinmiyor. Ama biri $G$ çizgesinin $k$ köşeli bir kliği olduğunu iddia eder ve köşeleri söylerse, bu iddiayı kontrol etmek kolaydır: $k$ farklı köşe olduğunu ve her köşe çiftinin bir ayrıtla birleştiğini test edin. Köşelerin listesi, evet cevabının bir sertifikasıdır. Kontrol hızlıdır ve sertifika kısadır.
 
 ::: definition def:npc-verifier (Doğrulayıcı)
-İki girdili bir $V$ algoritması ile bir $p$ polinomu şu koşulu sağlıyorsa, bu ikiliye bir $L$ karar problemi için bir **doğrulayıcı** (verifier) denir: $V$, $|x|$'te polinom zamanda çalışır ve her $x$ için
+İki girdili bir $V$ algoritması ile bir $p$ polinomu şu koşulu sağlıyorsa, bu ikiliye bir $L$ karar problemi için bir **doğrulayıcı** (verifier) denir: $V$, $|x|$'e göre polinom zamanda çalışır ve her $x$ için
 $$
 x \in L \iff \text{şu koşulu sağlayan bir } y \in \{0, 1\}^* \text{ vardır: } |y| \le p(|x|) \text{ ve } V(x, y) = 1 .
 $$
@@ -89,10 +89,10 @@ for i, v := range c {
 return true
 ```
 
-SUBSET-SUM için sertifika, $S$ indeks kümesidir. Doğrulayıcı $i \in S$ için $a_i$'leri toplar ve toplamı $t$ ile karşılaştırır. Toplamın biti, en büyük $a_i$'ninkinden en çok $\log_2 n$ fazladır, bu yüzden toplamalar girdinin büyüklüğünde polinom zaman alır.
+SUBSET-SUM için sertifika, $S$ indis kümesidir. Doğrulayıcı $i \in S$ için $a_i$'leri toplar ve toplamı $t$ ile karşılaştırır. Toplamın bit sayısı, en büyük $a_i$'ninkinden en çok $\log_2 n$ fazladır, bu yüzden toplamalar girdinin büyüklüğüne göre polinom zaman alır.
 
 ::: algorithm alg:npc-verify-subset-sum (Bir alt küme toplamını doğrulamak)
-Girdi: $a_1, \dots, a_n$ sayıları, bir $t$ hedefi ve bir $c$ indeks listesi.
+Girdi: $a_1, \dots, a_n$ sayıları, bir $t$ hedefi ve bir $c$ indis listesi.
 
 1. $\sigma = 0$ olsun; $c$'deki her $i$ için:
 2. $\quad$ eğer $i$, $\{1, \dots, n\}$ içinde değilse ya da $c$'de daha önce geçtiyse: 0 döndürün
@@ -115,7 +115,7 @@ return sum == t
 
 Dördüncü problem COMPOSITE'tir: ikili düzende yazılmış, $x \ge 4$ olan bileşik sayıların kümesi. Sertifika, $1 < d < x$ olan bir $d$ bölenidir. Doğrulayıcı $x$'i $d$'ye böler ve kalanın 0 olduğunu test eder. $N$ bitlik sayıların uzun bölmesi $O(N^2)$ bit işlemi alır, bu yüzden COMPOSITE, NP içindedir. Tümleyeni olan asal sayıların da kısa sertifikaları vardır ama bunları bulmak daha zordur. Bölümün sonundaki Bağlantı kısmı onları verir.
 
-`np_test.go` içindeki testler, her doğrulayıcının doğru bir sertifikayı kabul ettiğini ve değiştirilmiş sertifikaları reddettiğini kontrol eder: tekrarlanan bir köşe, eksik bir ayrıt, iki kez kullanılan bir indeks. CLIQUE için, rastgele çizgelerde doğrulayıcıyı doğrudan bir testle karşılaştırırlar.
+`np_test.go` içindeki testler, her doğrulayıcının doğru bir sertifikayı kabul ettiğini ve değiştirilmiş sertifikaları reddettiğini kontrol eder: tekrarlanan bir köşe, eksik bir ayrıt, iki kez kullanılan bir indis. CLIQUE için, rastgele çizgelerde doğrulayıcıyı doğrudan bir testle karşılaştırırlar.
 
 ## P, NP ve EXP
 
@@ -137,7 +137,7 @@ $\mathrm{NP} \subseteq \mathrm{EXP}$.
 $V$ ve $p$, $L$ için bir doğrulayıcı olsun ve $V$, $n$ uzunluğundaki $x$ girdilerinde en çok $q(n)$ adım alsın. $x$ girdisinde, uzunluğu en çok $p(n)$ olan her $y$ dizgisi için $V(x, y)$'yi çalıştırın ve bir çalışma 1 döndürürse kabul edin. @def:npc-verifier gereğince bu, $L$'ye karar verir. $2^{p(n) + 1} - 1$ tane $y$ dizgisi vardır ve her çalışma $q(n)$ adım artı $y$'yi yazma süresi alır. Toplam $O(2^{p(n) + 1} (q(n) + p(n)))$'dir ve bu uygun bir $k$ için $O(2^{n^k})$'dir.
 :::
 
-NP içindeki çoğu problem için bilinen en iyi algoritma, üstel ifadenin tabanındaki iyileştirmeler farkıyla, bütün sertifikaların taranmasıdır. Bir örnek, $(n - 1)!$ tura karşı @thm:dyp-held-karp içindeki $O(2^n n^2)$ adımlık tablodur. $\mathrm{P} = \mathrm{NP}$ olup olmadığı açıktır. Çoğu araştırmacı $\mathrm{P} \ne \mathrm{NP}$ olduğuna, yani bir sertifikayı bulmanın onu kontrol etmekten çok daha zor olabileceğine inanır [@fortnow2009].
+NP içindeki çoğu problem için bilinen en iyi algoritma, üstel ifadenin tabanındaki iyileştirmeler farkıyla, bütün sertifikaların taranmasıdır. Bir örnek, $(n - 1)!$ tura karşı @thm:dyp-held-karp içindeki $O(2^n n^2)$ adımlık tablodur. $\mathrm{P} = \mathrm{NP}$ olup olmadığı açık bir sorudur. Çoğu araştırmacı $\mathrm{P} \ne \mathrm{NP}$ olduğuna, yani bir sertifikayı bulmanın onu kontrol etmekten çok daha zor olabileceğine inanır [@fortnow2009].
 
 ::: check chk:npc-np
 1. @fig:npc-verifier içindeki çizgenin bir Hamilton döngüsü olduğuna dair bir sertifika verin.

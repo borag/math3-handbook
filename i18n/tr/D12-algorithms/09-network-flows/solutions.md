@@ -28,14 +28,14 @@ reviewed_by: ""
 
 ::: answer chk:flw-mfmc
 1. İkinci koşuldan dolayı $N_f$ içinde $s$'den $t$'ye giden bir yol yoktur, bu yüzden arama $t$ köşesine ulaşmaz.
-2. @thm:flw-integrality gereğince bir en büyük akış tam değerlidir, bu yüzden en büyük değer bir tam sayıdır. Bütün en büyük akışların değeri budur.
+2. @thm:flw-integrality gereğince tam değerli bir en büyük akış vardır, bu yüzden en büyük değer bir tam sayıdır. Bütün en büyük akışların değeri budur.
 3. $\{s\}$ ve $\{s, a, b\}$ kesimleri, ikisinin de kapasitesi 3'tür. $\{s, a\}$ ve $\{s, b\}$ kesimlerinin kapasitesi 4'tür.
 :::
 
 ::: answer chk:flw-edmonds-karp
 1. Arama $a$ ve $b$ için 1, $c$ ve $d$ için 2, $e$ ve $f$ için 3, $t$ için 4 uzaklığını verir. Yani ilk yol 4 yaydan oluşur. 4 yaylı yollar $s, a, c, e, t$ ile $s, a, d, f, t$ ve $s, b, d, f, t$ yollarıdır.
 2. Bir evre vardır ve $s, a, b, t$ için düzeyler $0, 1, 1, 2$'dir. $ab$ yayı düzeyi 1 olan iki köşeyi birleştirir, bu yüzden düzey çizgesinde değildir. Evre $s, a, t$ boyunca $C = 5$ ve $s, b, t$ boyunca 5 gönderir: iki yol.
-3. Böyle bir çalışmanın başında uzaklıklar $d$ olsun, $d(t) = k$ olsun ve $A$, başlangıçta $d(v) = d(u) + 1$ olan artık yayların $(u, v)$ kümesi olsun. Çalışma sırasında her artık yay ya başlangıçtaki bir yaydır ve $d(v) \le d(u) + 1$ sağlar, ya da daha önceki bir yolda bulunan $A$ yayının tersidir ve $d(v) = d(u) - 1$ sağlar. $k$ yaylı bir $s$-$t$ yolu her yayda $d$ değerini 1 artırır, bu yüzden bütün yayları $A$ içindedir. Her artırma $A$'dan bir yayı doldurur. Bu yay çalışma boyunca geri gelmez, çünkü bunun için tersinden geçen bir yol gerekir. Dolayısıyla çalışmada en çok $|A| \le 2m$ artırma vardır.
+3. Böyle bir çalışmanın başında uzaklıklar $d$ olsun, $d(t) = k$ olsun ve $A$, başlangıçta $d(v) = d(u) + 1$ olan artık $(u, v)$ yaylarının kümesi olsun. Çalışma sırasında her artık yay ya başlangıçtaki bir yaydır ve $d(v) \le d(u) + 1$ sağlar, ya da daha önceki bir yolda bulunan, $A$'ya ait bir yayın tersidir ve $d(v) = d(u) - 1$ sağlar. $k$ yaylı bir $s$-$t$ yolu her yayda $d$ değerini 1 artırır, bu yüzden bütün yayları $A$ içindedir. Her artırma $A$'dan bir yayı doldurur. Bu yay çalışma boyunca geri gelmez, çünkü bunun için tersinden geçen bir yol gerekir. Dolayısıyla çalışmada en çok $|A| \le 2m$ artırma vardır.
 :::
 
 ::: answer chk:flw-matching
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:flw-check-flow
-İlk fonksiyon, değeri $5 + 8 = 13$ olan bir akıştır. Her değer kapasitesini aşmaz ve $a, b, c, d, e, f$ köşelerinin giren akışları $7, 8, 7, 9, 7, 7$ olup çıkan akışlarına eşittir. İkinci fonksiyon kapasitelere uyar. Korunum, giren akışı 7 ve çıkan akışı $4 + 2 = 6$ olan $a$ köşesinde ve giren akışı 7 ve çıkan akışı $1 + 7 = 8$ olan $b$ köşesinde bozulur. $d$ köşesinde geçerlidir: $2 + 7 = 3 + 6$.
+İlk fonksiyon, değeri $5 + 8 = 13$ olan bir akıştır. Hiçbir değer kapasitesini aşmaz ve $a, b, c, d, e, f$ köşelerinin giren akışları $7, 8, 7, 9, 7, 7$ olup çıkan akışlarına eşittir. İkinci fonksiyon kapasitelere uyar. Korunum, giren akışı 7 ve çıkan akışı $4 + 2 = 6$ olan $a$ köşesinde ve giren akışı 7 ve çıkan akışı $1 + 7 = 8$ olan $b$ köşesinde bozulur. $d$ köşesinde geçerlidir: $2 + 7 = 3 + 6$.
 :::
 
 ::: solution exr:flw-cut-capacities
@@ -82,7 +82,7 @@ Yollar sırasıyla şunlardır: $\delta = 4$ ile $s, a, c, e, t$, sonra $\delta 
 ::: solution exr:flw-vertex-capacities
 Her $v \ne s, t$ köşesini iki köşe $v^-$ ve $v^+$ ile, kapasitesi $c(v)$ olan $(v^-, v^+)$ yayıyla değiştirin. Bir $(u, v)$ yayı $(u^+, v^-)$ olur, $s^+ = s$ ve $t^- = t$ alınır. $v$ üzerinden geçen bütün akış yeni yayın içinden geçer, bu yüzden akışlar ancak ve ancak yeni ağda akış iseler köşe kapasitelerine uyar.
 
-Menger teoremi için her köşeye 1, her yaya $n$ kapasitesi verin. İç köşe paylaşmayan yollar, her biri bir birim olacak biçimde bir akış verir. Tam değerli bir akış, @thm:flw-menger-arcs ispatındaki gibi yollara ayrılır ve bu yollar iç köşe paylaşmaz, çünkü her $(v^-, v^+)$ yayı en çok 1 taşır. Bir en küçük kesimin kapasitesi en çok $n - 2$'dir, çünkü bütün $(v^-, v^+)$ yaylarından oluşan kesimin kapasitesi budur, bu yüzden kapasitesi $n$ olan hiçbir yayı içermez. İleri yayları $(v^-, v^+)$ biçimindeki yaylardır ve bu $v$ köşelerinden biri her yolun üzerindedir. $(s, t)$ yayı olmadığı için bu işler. Bütün yollarla kesişen her köşe kümesi, ayrık yolların her biriyle farklı bir köşede kesişir ve bu da öbür eşitsizliği verir.
+Menger teoremi için her köşeye 1, her yaya $n$ kapasitesi verin. İç köşe paylaşmayan yollar, her biri bir birim olacak biçimde bir akış verir. Tam değerli bir akış, @thm:flw-menger-arcs ispatındaki gibi yollara ayrılır ve bu yollar iç köşe paylaşmaz, çünkü her $(v^-, v^+)$ yayı en çok 1 taşır. Bir en küçük kesimin kapasitesi en çok $n - 2$'dir, çünkü bütün $(v^-, v^+)$ yaylarından oluşan kesimin kapasitesi budur, bu yüzden kapasitesi $n$ olan hiçbir yayı içermez. İleri yayları $(v^-, v^+)$ biçimindeki yaylardır ve her yol bu $v$ köşelerinden en az birinden geçer. $(s, t)$ yayı olmadığı için bu işler. Bütün yollarla kesişen her köşe kümesi, ayrık yolların her biriyle farklı bir köşede kesişir ve bu da öbür eşitsizliği verir.
 :::
 
 ::: solution exr:flw-multi-source
@@ -96,7 +96,7 @@ Her adım bir akış bırakır ve en az bir yayı daha 0 yapar. Yani en çok $m$
 :::
 
 ::: solution exr:flw-konig-matrix
-Satırları bir tarafa, sütunları öbür tarafa koyun ve her 1 için bir ayrıt çizin. Hiçbir ikisi aynı hatta olmayan birlerden oluşan bir küme bir eşlemedir ve bütün birleri örten bir hat kümesi bir köşe örtüsüdür. Yani @prop:flw-konig iddiayı verir. Matris için, 2. ve 4. satırların tek 1'i 1. sütundadır, bu yüzden en çok 3 bağımsız bir vardır. (1, 2), (2, 1), (3, 3) konumlarındaki birler bağımsızdır ve 1. satır, 3. satır ve 1. sütun bütün birleri örter. İki sayı da 3'tür.
+Satırları bir tarafa, sütunları öbür tarafa koyun ve her 1 için bir ayrıt çizin. Hiçbir ikisi aynı hatta olmayan birlerden oluşan bir küme bir eşlemedir ve bütün birleri örten bir hat kümesi bir köşe örtüsüdür. Yani @prop:flw-konig iddiayı verir. Matris için, 2. ve 4. satırların tek 1'i 1. sütundadır, bu yüzden en çok 3 tane bağımsız 1 vardır. (1, 2), (2, 1), (3, 3) konumlarındaki birler bağımsızdır ve 1. satır, 3. satır ve 1. sütun bütün birleri örter. İki sayı da 3'tür.
 :::
 
 ::: solution exr:flw-distances-to-t
@@ -110,13 +110,13 @@ $D$'nin bir en küçük kesimi $(S, T)$ için ileri yaylar, $S$ ile $T$ arasınd
 :::
 
 ::: solution exr:flw-lower-bounds
-$f = \ell + g$ yazın. $\ell \le f \le c$ koşulu $0 \le g \le c - \ell$ olur. Talep koşulu $g(V, v) - g(v, V) = d(v) - \bigl( \ell(V, v) - \ell(v, V) \bigr) = d'(v)$ olur. Yani $f$ ancak ve ancak $c - \ell$ kapasiteli ve $d'$ talepli bir $g$ dolaşımı varsa vardır ve buna @prop:flw-circulation karar verir. Alt sınırlı $s$-$t$ akışı için, alt sınırı 0 ve kapasitesi bütün kapasitelerin toplamından büyük olan $(t, s)$ yayını ekleyin ve bütün talepleri 0 yapın. Yeni çizgenin bir dolaşımı, eski çizgenin değeri $f(t, s)$ olan bir $s$-$t$ akışıdır ve tersi de doğrudur.
+$f = \ell + g$ yazın. $\ell \le f \le c$ koşulu $0 \le g \le c - \ell$ olur. Talep koşulu $g(V, v) - g(v, V) = d(v) - \bigl( \ell(V, v) - \ell(v, V) \bigr) = d'(v)$ olur. Yani $f$ ancak ve ancak $c - \ell$ kapasiteli ve $d'$ talepli bir $g$ dolaşımı varsa vardır ve buna @prop:flw-circulation karar verir. Alt sınırlı $s$-$t$ akışı için, alt sınırı 0 ve kapasitesi bütün kapasitelerin toplamından büyük olan $(t, s)$ yayını ekleyin ve bütün talepleri 0 yapın. Yeni çizgenin bir dolaşımı, eski çizgenin değeri $f(t, s)$ olan bir $s$-$t$ akışıdır ve karşıtı da doğrudur.
 :::
 
 ::: solution exr:flw-elimination
 $G^*$, $k$ dışındaki takımlar arasında kalan maç sayısı olsun. $\{i, j\}$ ikili köşesi $S$ içindeyse $i, j \in S$ olur, yoksa kapasitesi $\infty$ olan bir yay kesimden geçer. Yani $S$ içindeki ikililer $R$ içindeki ikililerdir. $R$ içindeki bütün ikilileri $S$ içine koymak kapasiteyi artırmaz, bu yüzden bunu varsayabiliriz. O zaman şu olur:
 $$c(S, T) = G^* - g(R) + \sum_{i \in R} (W - w_i),$$
-burada $g(R)$, $R$ içinde kalan maç sayısıdır. $c(S, T) < G^*$ ise $\sum_{i \in R} w_i + g(R) > |R| W$ olur. Bu maçlar galibiyetlerini $R$ takımlarına verir, yani sonunda $R$ takımlarının toplam galibiyeti $|R| W$'den çokdır ve $R$'nin bir takımının galibiyeti $W$'den çokdır.
+burada $g(R)$, $R$ içinde kalan maç sayısıdır. $c(S, T) < G^*$ ise $\sum_{i \in R} w_i + g(R) > |R| W$ olur. Bu maçlar galibiyetlerini $R$ takımlarına verir, yani sonunda $R$ takımlarının toplam galibiyeti $|R| W$'den çoktur ve $R$'nin bir takımının galibiyeti $W$'den çoktur.
 
 Örnekte $W = 15 + 3 = 18$ olur ve hiçbir takımın şimdi 18'den çok galibiyeti yoktur. $R = \{A, B, C\}$ kümesinin $18 + 17 + 17 = 52$ galibiyeti ve takımları arasında kalan 4 maçı vardır. $56 > 3 \cdot 18$ olduğundan $D$ takımı elenmiştir. Ağda $t$'ye giden yayların kapasiteleri $0, 1, 1$'dir, bu yüzden 4 maçın en çok 2'si yerleştirilebilir.
 :::
@@ -136,7 +136,7 @@ $F$, içermeye göre minimal olan ve $G - F$ içinde $s$'den $t$'ye yol bırakma
 ::: solution exr:flw-edmonds-karp-paper
 Her kesim için, @lem:flw-cut-flow gereğince $c_f(S, T) = c(S, T) - f(S, T) + f(T, S) = c(S, T) - |f| \ge |f^*| - |f|$ olur. $\delta^*$, bir artırıcı yolun en büyük artık kapasitesi olsun. $N_f$ içinde $c_f > \delta^*$ olan yaylar $s$'den $t$'ye bir yol içermez. $S$, $s$'nin bu yaylar boyunca ulaştığı küme olsun. O zaman $S$'den $T$'ye giden, $N_f$ ağının her yayı için $c_f \le \delta^*$ olur ve bunların sayısı en çok $2m$'dir. Yani $|f^*| - |f| \le c_f(S, T) \le 2m \delta^*$.
 
-Her artırma $|f^*| - |f|$ farkını en az $1 - 1/(2m)$ çarpanı kadar küçültür, yani fark en çok eski farkın $1 - 1/(2m)$ katı olur. $k$ artırmadan sonra fark en çok $|f^*| e^{-k/(2m)}$ olur ve bu $k > 2m \ln |f^*|$ için 1'in altındadır. Fark bir tam sayı olduğundan o zaman 0'dır. Bu, $O(m \log |f^*|)$ artırma verir. En büyük artık kapasiteli bir yolu bulmak için, en kısa uzunluk yerine en iyi darboğazı tutan bir Dijkstra algoritması varyantı kullanın. $\Delta$ üzerinde ikili arama yapıp $c_f \ge \Delta$ olan yaylar boyunca arama yapmak da işe yarar.
+Her artırma $|f^*| - |f|$ farkını küçültür: yeni fark en çok eski farkın $1 - 1/(2m)$ katıdır. $k$ artırmadan sonra fark en çok $|f^*| e^{-k/(2m)}$ olur ve bu $k > 2m \ln |f^*|$ için 1'in altındadır. Fark bir tam sayı olduğundan o zaman 0'dır. Bu, $O(m \log |f^*|)$ artırma verir. En büyük artık kapasiteli bir yolu bulmak için, en kısa uzunluk yerine en iyi darboğazı tutan bir Dijkstra algoritması varyantı kullanın. $\Delta$ üzerinde ikili arama yapıp $c_f \ge \Delta$ olan yaylar boyunca arama yapmak da işe yarar.
 :::
 
 ::: solution exr:flw-history

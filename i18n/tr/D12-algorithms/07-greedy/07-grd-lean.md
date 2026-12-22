@@ -64,7 +64,7 @@ Değiştirme aksiyomunun ispatı, @sec:grd-matroids kısmındaki argümandır. $
 
 ## Ormanlar ve açgözlü bir çizelge
 
-Mathlib'de bir `SimpleGraph` için ağaçlar ve döngüsüz çizgeler vardır, ama bu yazıldığı sırada çizgesel matroid yoktur. Aşağıdaki ilk örnek, D1'deki bir ağacın ayrıt sayısıdır. `schedule` fonksiyonu @alg:grd-interval-scheduling algoritmasıdır. Aralıkları `List.mergeSort` ile bitiş zamanına göre sıralar ve bir katlama, son bitişte ya da sonra başlayan her aralığı tutar.
+Mathlib'de bir `SimpleGraph` için ağaçlar ve döngüsüz çizgeler vardır, ama bu yazıldığı sırada çizgesel matroid yoktur. Aşağıdaki ilk örnek, bir ağacın ayrıt sayısını veren D1 sonucudur. `schedule` fonksiyonu @alg:grd-interval-scheduling algoritmasıdır. Aralıkları `List.mergeSort` ile bitiş zamanına göre sıralar ve bir katlama, son bitişte ya da sonra başlayan her aralığı tutar.
 
 ```lean
 example {V : Type*} [Fintype V] (G : SimpleGraph V) [Fintype G.edgeSet] (h : G.IsTree) :

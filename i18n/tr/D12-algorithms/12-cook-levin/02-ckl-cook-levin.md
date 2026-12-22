@@ -35,7 +35,7 @@ $i + 1$. satırın $j$. hücresi için **pencere** (window), $i$. satırın içe
 :::
 
 ::: lemma lem:ckl-windows (Pencereler sonraki satırı belirler)
-$i$. satır, kafası $h \le T - 1$ hücresinde olan bir $M$ konfigürasyonu olsun. $T + 1$ simgeli bir satır, $i$. satırın ardıl konfigürasyonudur ancak ve ancak $i$. satırla birlikte bütün pencereleri yasaldır.
+$i$. satır, kafası $h \le T - 1$ hücresinde olan bir $M$ konfigürasyonu olsun. $T + 1$ simgeli bir satır, ancak ve ancak $i$. satırla birlikte bütün pencereleri yasalsa $i$. satırın ardıl konfigürasyonudur.
 :::
 
 ::: proof
@@ -64,11 +64,11 @@ CNF-SAT, @prop:ckl-sat-in-np gereğince NP içindedir. $A \in \mathrm{NP}$ olsun
 3. Hareketler. Her $i < T$, her $j$ hücresi ve en çok bir kafa içeren her $a, b, c$ üçlüsü için $(\neg z_{i,j-1,a} \vee \neg z_{i,j,b} \vee \neg z_{i,j+1,c} \vee z_{i+1,j,\nu(a,b,c)})$ tümcesi; eksik hücrelerin literalleri çıkarılır. Bu tümce, $i + 1$. satırın $j$. hücresindeki pencerenin yasal olduğunu söyler.
 4. Kabul. $\bigvee_{j,a} z_{T,j,(q_{\mathrm{acc}},a)}$ tümcesi.
 
-$S$ alfabesi $V$ tarafından sabitlenir, bu yüzden $\varphi_x$'in $O(T^2)$ değişkeni ve $O(T^2)$ tümcesi vardır; tümcelerin her birinde $O(1)$ literal bulunur, 1. ve 4. gruplarda ise $O(T)$ literal bulunur. $i$, $j$ ve simgeler üzerindeki döngüler onu $n$'de polinom zamanda yazar.
+$S$ alfabesi $V$ tarafından sabitlenir, bu yüzden $\varphi_x$'in $O(T^2)$ değişkeni ve $O(T^2)$ tümcesi vardır; tümcelerin her birinde $O(1)$ literal bulunur, 1. ve 4. gruplarda ise $O(T)$ literal bulunur. $i$, $j$ ve simgeler üzerindeki döngüler onu $n$'ye göre polinom zamanda yazar.
 
 $V$'nin, $|y| \le p(n)$ olan bir $y$ için $x\#y$'yi kabul ettiğini varsayın. Her değişkene, $V$'nin $x\#y$ üzerindeki $T$ adımlık tablosundaki değerini verin. 1. ve 2. gruplar bu tablo için sağlanır. 3. grup @lem:ckl-windows gereğince sağlanır, çünkü kafa $i$. satırda $\le i$ olan bir hücrede kalır. 4. grup sağlanır, çünkü $V$, $q(n) \le T$ adım içinde kabul eder. Demek ki $\varphi_x$ sağlanabilirdir.
 
-Tersine, bir atama $\varphi_x$'i sağlasın. 1. gruba göre her hücre bir simgeyle dolar. 2. gruba göre 0. satır, $x\#y$ üzerindeki başlangıç konfigürasyonudur; burada $y$, serbest hücrelerin ilk boşluğundan önceki bit dizgisidir. 3. grup ve @lem:ckl-windows gereğince, $i$ üzerinden tümevarımla, $i = 1, \dots, T$ için $i$. satır $V$'nin $i$ adım sonraki konfigürasyonudur. 4. gruba göre $V$, $x\#y$'yi kabul etmiştir, yani $x \in A$. Dolayısıyla $x \in A$ ancak ve ancak $\varphi_x$ sağlanabilirdir ve $A \le_p$ CNF-SAT olur.
+Tersine, bir atama $\varphi_x$'i sağlasın. 1. gruba göre her hücre bir simgeyle dolar. 2. gruba göre 0. satır, $x\#y$ üzerindeki başlangıç konfigürasyonudur; burada $y$, serbest hücrelerin ilk boşluğundan önceki bit dizgisidir. 3. grup ve @lem:ckl-windows gereğince, $i$ üzerinden tümevarımla, $i = 1, \dots, T$ için $i$. satır $V$'nin $i$ adım sonraki konfigürasyonudur. 4. gruba göre $V$, $x\#y$'yi kabul etmiştir, yani $x \in A$. Dolayısıyla ancak ve ancak $\varphi_x$ sağlanabilirse $x \in A$ olur ve $A \le_p$ CNF-SAT elde edilir.
 :::
 
 Bu sonuca **Cook-Levin teoremi** (Cook-Levin theorem) denir. İspatı, $A$ hakkında doğrulayıcısından başka hiçbir şey kullanmaz. Teoremin gücü buradan gelir: NP tanımını tek bir somut probleme dönüştürür. Sertifika, 0. satırın serbest hücreleri olarak görünür. Formül “bu hücreleri doldurmanın bir yolu kabule götürür” der ve sağlayan bir atama onları doldurur.

@@ -19,7 +19,7 @@ $\{00, 01, 100, 101, 110\}$ kodunun Kraft toplamını hesaplayın. Bu kod bir ö
 :::
 
 ::: exercise exr:grd-earliest-start {level=2}
-“Önce başlayan aralığı seçin ve yineleyin” kuralının, @alg:grd-interval-scheduling algoritmasından daha az aralık kabul ettiği üç aralık verin. Bu kural 2'den büyük bir çarpanla daha kötü olabilir mi?
+“İlk başlayan aralığı seçin ve yineleyin” kuralının, @alg:grd-interval-scheduling algoritmasından daha az aralık kabul ettiği üç aralık verin. Bu kural 2'den büyük bir çarpanla daha kötü olabilir mi?
 :::
 
 ::: exercise exr:grd-shortest {level=2}
@@ -41,7 +41,7 @@ Ters silme algoritması ayrıtları en ağırdan başlayarak alır ve kalan çiz
 :::
 
 ::: exercise exr:grd-ternary-huffman {level=3}
-Üçlü bir kod $0, 1, 2$ basamaklarını kullanır. Sıklığı 0 olan harfler eklenerek $n$ tek yapıldıktan sonra, optimal bir üçlü önek kodunun her iç düğümün üç çocuğu olduğu dolu bir ağaca sahip olduğunu gösterin. @alg:grd-huffman algoritmasını her seferinde üç ağacı birleştirecek biçimde genişletin ve @thm:grd-huffman teoreminin izinden giderek onun optimal olduğunu ispatlayın. $n = 4$ için fazladan harf olmadan ne bozulur?
+Üçlü bir kod $0, 1, 2$ basamaklarını kullanır. Sıklığı 0 olan harfler eklenerek $n$ tek sayı yapıldıktan sonra, optimal bir üçlü önek kodunun her iç düğümün üç çocuğu olduğu dolu bir ağaca sahip olduğunu gösterin. @alg:grd-huffman algoritmasını her seferinde üç ağacı birleştirecek biçimde genişletin ve @thm:grd-huffman teoreminin izinden giderek onun optimal olduğunu ispatlayın. $n = 4$ için fazladan harf olmadan ne bozulur?
 :::
 
 ::: exercise exr:grd-any-weights {level=3}
@@ -58,7 +58,7 @@ $1, \dots, n$ birim işlerinin her biri 1 zaman alır. $j$ işinin son teslim za
 :::
 
 ::: exercise exr:grd-boruvka-tight {level=3}
-$n = 2^k$ için, @alg:grd-boruvka algoritmasının tam $k$ evreye ihtiyaç duyduğu, ağırlıkları farklı bir çizge verin. Sonra düzlemsel bir çizgede bir evrenin ardından paralel ayrıtların birleştirilmesiyle $O(n)$ ayrıtın korunabileceğini ve böylece algoritmanın tamamının düzlemsel çizgelerde $O(n)$ adım aldığını gösterin.
+$n = 2^k$ için, @alg:grd-boruvka algoritmasının tam olarak $k$ evreye ihtiyaç duyduğu, ağırlıkları farklı bir çizge verin. Sonra düzlemsel bir çizgede bir evrenin ardından paralel ayrıtların birleştirilmesiyle $O(n)$ ayrıtın korunabileceğini ve böylece algoritmanın tamamının düzlemsel çizgelerde $O(n)$ adım aldığını gösterin.
 :::
 
 ::: exercise exr:grd-huffman-paper {level=4 source=huffman1952}
@@ -74,11 +74,11 @@ Rado [@rado1957], ağırlığa göre azalan sırayla seçmenin, onun bağımsız
 :::
 
 ::: exercise exr:grd-gale-paper {level=4 source=gale1968}
-Gale [@gale1968], bir matroidin açgözlü tabanının güçlü bir anlamda optimal olduğunu gösterir. Bu tabanın $r$'inci en iyi elemanı, herhangi bir bağımsız kümenin $r$'inci en iyi elemanı kadar iyidir. Bunu @thm:grd-rado-edmonds ispatının ilk yarısıyla karşılaştırın. Bunu, elemanların sırasını koruyan her ağırlık için açgözlü tabanın optimal olduğunu göstermek için kullanın.
+Gale [@gale1968], bir matroidin açgözlü tabanının güçlü bir anlamda optimal olduğunu gösterir. Bu tabanın $r$'inci en iyi elemanı, en az herhangi bir bağımsız kümenin $r$'inci en iyi elemanı kadar iyidir. Bunu @thm:grd-rado-edmonds ispatının ilk yarısıyla karşılaştırın. Bunu, elemanların sırasını koruyan her ağırlık için açgözlü tabanın optimal olduğunu göstermek için kullanın.
 :::
 
 ::: exercise exr:grd-mst-history {level=4 source=graham1985}
-Graham ve Hell [@graham1985], en küçük kapsayan ağacın izini Borůvka [@boruvka1926] ve Jarník'e kadar sürer. Onların anlatımını okuyun. Borůvka'nın yöntemini @alg:grd-boruvka algoritmasının gösterimiyle yazın ve makalelerindeki $O(m \log \log n)$ adımda çalışan algoritmaları sıralayın.
+Graham ve Hell [@graham1985], en küçük kapsayan ağacın izini Borůvka [@boruvka1926] ve Jarník'e kadar sürer. Onların anlatımını okuyun. Borůvka'nın yöntemini @alg:grd-boruvka algoritmasının gösterimiyle yazın ve makalelerindeki $O(m \log \log n)$ adımda çalışan algoritmaları listeleyin.
 :::
 
 ::: exercise exr:grd-english-compute {level=2 compute=true}

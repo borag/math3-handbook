@@ -36,7 +36,7 @@ Bir ekleme, 3. kuralı koruyan kırmızı bir düğüm ekler. Ebeveyni kırmız�
 
 ## 2-3-4 ağaçları olarak kırmızı-siyah ağaçlar
 
-1\. ve 2. kurallara göre kırmızı bir düğümün ebeveyni siyahtır. Her kırmızı düğümü siyah ebeveyninde birleştirin. Her siyah düğüm ve onun sıfır, bir ya da iki kırmızı çocuğu, 1, 2 ya da 3 anahtarlı ve 2, 3 ya da 4 çocuklu tek bir düğüm olur. 3. kurala göre kökten çıkan her yol aynı sayıda siyah düğüme uğradığı için bütün nil yaprakları aynı $\mathrm{bh}(\text{kök})$ derinliğindedir. Bu türden bir arama ağacına [2-3-4 ağacı]{.idx} denir. @fig:dst-red-black örneğin 2-3-4 ağacını gösteriyor. Bu bakış açısında kırmızı-siyah kurallar yalnızca 2-3-4 ağacının bütün yapraklarının aynı derinlikte olduğunu söyler. Eklemedeki bir yeniden renklendirme adımı, 4 anahtarlı bir düğümün bölünmesine karşılık gelir.
+1\. ve 2. kurallara göre kırmızı bir düğümün ebeveyni siyahtır. Her kırmızı düğümü siyah ebeveyniyle birleştirin. Her siyah düğüm ve onun sıfır, bir ya da iki kırmızı çocuğu, 1, 2 ya da 3 anahtarlı ve 2, 3 ya da 4 çocuklu tek bir düğüm olur. 3. kurala göre kökten çıkan her yol aynı sayıda siyah düğüme uğradığı için bütün nil yaprakları aynı $\mathrm{bh}(\text{kök})$ derinliğindedir. Bu türden bir arama ağacına [2-3-4 ağacı]{.idx} denir. @fig:dst-red-black örneğin 2-3-4 ağacını gösteriyor. Bu bakış açısında kırmızı-siyah kurallar yalnızca şunu söyler: 2-3-4 ağacının bütün yaprakları aynı derinliktedir. Eklemedeki bir yeniden renklendirme adımı, 4 anahtarlı bir düğümün bölünmesine karşılık gelir.
 
 ::: figure fig:dst-red-black {fig=d12-dst-red-black width=0.95}
 Solda bir kırmızı-siyah ağaç. Siyah düğümler koyu, kırmızı düğümler açık renklidir ve nil yaprakları çizilmemiştir. Sağda onun kodladığı 2-3-4 ağacı: her siyah düğüm kırmızı çocuklarıyla birleştirilmiştir. Kök 10 ve 20'yi tutar, üç yaprak ise 3 ve 6'yı, 13 ve 16'yı, 24, 27 ve 30'u tutar.
@@ -46,7 +46,7 @@ Solda bir kırmızı-siyah ağaç. Siyah düğümler koyu, kırmızı düğümle
 
 Diskteki veriler birkaç bin baytlık bloklar hâlinde okunur ve bir bloğun okunması işlemcinin birçok adımı kadar maliyetlidir. Bu yüzden diskteki bir arama ağacının az düzeyi olmalı ve her düğüm bir bloğu doldurmalıdır. Bayer ve McCreight bu amaçla 2-3-4 ağacını genelleştirdi [@bayer1972]. En küçük derece denen bir $t \ge 2$ sayısı seçin. Şu koşulları sağlayan arama ağacına **B-ağacı** (B-tree) denir:
 
-- her düğüm artan sırada $t - 1$ ile $2t - 1$ arasında anahtar tutar, kök ise 1 ile $2t - 1$ arasında anahtar tutar;
+- her düğüm artan sırada en az $t - 1$, en çok $2t - 1$ anahtar tutar, kök ise en az 1, en çok $2t - 1$ anahtar tutar;
 - $j$ anahtarlı bir iç düğümün $j + 1$ çocuğu vardır ve $i$. çocuğun anahtarları, düğümün $(i-1)$. ve $i$. anahtarı arasında yer alır;
 - bütün yapraklar aynı derinliktedir.
 

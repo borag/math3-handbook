@@ -31,7 +31,7 @@ $M$ bir eşleme olsun. Her $uw \in M$ ayrıtı için $s, u, w, t$ yolu boyunca b
 
 Tersine, $f$ tam değerli bir akış olsun, yani her yay 0 ya da 1 taşısın. $u \in U$ köşesi $(s, u)$ yayından en çok 1 alır, bu yüzden 1'i en çok bir $(u, w)$ yayından gönderir. Aynı biçimde $w \in W$ köşesi $(w, t)$ yayından en çok 1 gönderir, bu yüzden 1'i en çok bir $(u, w)$ yayından alır. Böylece $f(u, w) = 1$ olan $uw$ ayrıtları köşe paylaşmaz ve bir $M$ eşlemesi oluşturur. $S = \{s\} \cup U$ olan kesime @lem:flw-cut-flow içindeki eşitliği uygulayın. $T$'den $S$'ye giden yay yoktur ve $S$'den $T$'ye giden yaylar $(u, w)$ yaylarıdır. Dolayısıyla $|f| = f(S, T) = |M|$.
 
-@thm:flw-integrality gereğince bir en büyük akış tam değerlidir ve yöntem böyle bir akış bulur. Bu akışın eşlemesinin büyüklüğü bir en büyük akışın değerine eşittir ve ispatın ilk kısmından dolayı hiçbir eşleme bundan büyük değildir. Değer en çok $|U| \le n$ olduğu için en çok $n$ artırma yapılır ve her biri $O(n + m)$ adımdır.
+@thm:flw-integrality gereğince tam değerli bir en büyük akış vardır ve yöntem böyle bir akış bulur. Bu akışın eşlemesinin büyüklüğü bir en büyük akışın değerine eşittir ve ispatın ilk kısmından dolayı hiçbir eşleme bundan büyük değildir. Değer en çok $|U| \le n$ olduğu için en çok $n$ artırma yapılır ve her biri $O(n + m)$ adımdır.
 :::
 
 ::: algorithm alg:flw-bipartite-matching (Bir akışla iki parçalı eşleme)
@@ -42,7 +42,7 @@ Girdi: parçaları $U$ ve $W$ olan iki parçalı bir $G$ çizgesi.
 3. $f(u, w) = 1$ olan $uw$ ayrıtlarını döndürün
 :::
 
-Go dilindeki `BipartiteMatching` fonksiyonu sol köşeleri $0, \dots, n_l - 1$, sağ köşeleri $n_l, \dots, n_l + n_r - 1$, sonra $s$ ve $t$ olarak numaralandırır. Her ayrıtın yayının indeksini saklar ve sonunda yay üzerindeki akışı okur.
+Go dilindeki `BipartiteMatching` fonksiyonu sol köşeleri $0, \dots, n_l - 1$, sağ köşeleri $n_l, \dots, n_l + n_r - 1$, sonra $s$ ve $t$ olarak numaralandırır. Her ayrıtın yayının indisini saklar ve sonunda yay üzerindeki akışı okur.
 
 ```go file=examples/D12/flow/matching.go region=bipartite-matching
 s, t := nl+nr, nl+nr+1

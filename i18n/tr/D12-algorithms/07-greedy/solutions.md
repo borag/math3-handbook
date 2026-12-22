@@ -75,7 +75,7 @@ Sınır için $O$ optimal bir küme olsun. $O$'nun her aralığı ya seçilir ya
 :::
 
 ::: solution exr:grd-coins-us
-$a$ tutarını en az madenî parayla ödeyen bir yol alın. Bu yolda en çok dört tane 1'lik vardır, çünkü beş tane bir 5'lik yapabilir. En çok bir tane 5'lik vardır, çünkü iki tane bir 10'luk yapabilir. En çok iki tane 10'luk vardır, çünkü üç tane $25 + 5$ yapabilir; iki 10'luk ile bir 5'lik de bir 25'lik yapabilir. Yani 25'liklerden başka madenî paraların toplamı en çok $20 + 4 = 24$ ya da $10 + 5 + 4 = 19$'dur ve 25'ten azdır. Böylece 25'lik sayısı, açgözlü yöntemdeki gibi $\lfloor a / 25 \rfloor$'dir. Kalan $r < 25$ için aynı argüman $\lfloor r / 10 \rfloor$ tane 10'luk verir, çünkü 5'liklerle 1'liklerin toplamı en çok 9'dur. Sonra 5'likler ve 1'likler açgözlü yöntemdeki gibidir. Yani açgözlü yöntem optimal yolu verir.
+$a$ tutarını en az madenî parayla ödeyen bir yol alın. Bu yolda en çok dört tane 1'lik vardır, çünkü beş tane bir 5'lik yapabilir. En çok bir tane 5'lik vardır, çünkü iki tane bir 10'luk yapabilir. En çok iki tane 10'luk vardır, çünkü üç tane $25 + 5$ yapabilir; iki 10'luk ile bir 5'lik de birlikte bulunmaz, çünkü bunlar bir 25'lik yapabilir. Yani 25'liklerden başka madenî paraların toplamı en çok $20 + 4 = 24$ ya da $10 + 5 + 4 = 19$'dur ve 25'ten azdır. Böylece 25'lik sayısı, açgözlü yöntemdeki gibi $\lfloor a / 25 \rfloor$'dir. Kalan $r < 25$ için aynı argüman $\lfloor r / 10 \rfloor$ tane 10'luk verir, çünkü 5'liklerle 1'liklerin toplamı en çok 9'dur. Sonra 5'likler ve 1'likler açgözlü yöntemdeki gibidir. Yani açgözlü yöntem optimal yolu verir.
 :::
 
 ::: solution exr:grd-reverse-delete
@@ -83,7 +83,7 @@ $T$ en küçük kapsayan ağaç olsun. Kalan çizgenin her zaman $T$'yi içerdi�
 :::
 
 ::: solution exr:grd-ternary-huffman
-$k$ iç düğümü olan dolu bir üçlü ağacın $2k + 1$ yaprağı, yani tek sayıda yaprağı vardır. Optimal bir ağaç, en büyük derinlikteki eksik yapraklar dışında dolu yapılabilir; bu yaprakları sıklığı 0 olan harflerle doldururuz. $n$ çiftse böyle bir harf ekleyin. O zaman en küçük sıklığa sahip üç harf, @lem:grd-siblings içindeki yer değiştirmelerle, bir optimal ağaçta en büyük derinlikte kardeştir. Algoritma her seferinde üç ağacı birleştirir. @thm:grd-huffman içindeki tümevarım $\mathrm{cost}(T) = \mathrm{cost}(T') + f_x + f_y + f_z$ ile yürür. Ek harf olmadan $1, 1, 1, 1$ sıklıkları için önce üç harfi birleştirmek $2, 2, 2, 1$ uzunluklarını ve 7 maliyetini verir. Sıklığı 0 olan bir harfle ilk birleştirme onu iki harfle birleştirir ve maliyet $1 + 1 + 2 + 2 = 6$ olur.
+$k$ iç düğümü olan dolu bir üçlü ağacın $2k + 1$ yaprağı, yani tek sayıda yaprağı vardır. Optimal bir ağaç, en büyük derinlikteki eksik yapraklar dışında dolu yapılabilir; bu yaprakları sıklığı 0 olan harflerle doldururuz. $n$ çift sayıysa böyle bir harf ekleyin. O zaman en küçük sıklığa sahip üç harf, @lem:grd-siblings içindeki yer değiştirmelerle, bir optimal ağaçta en büyük derinlikte kardeştir. Algoritma her seferinde üç ağacı birleştirir. @thm:grd-huffman içindeki tümevarım $\mathrm{cost}(T) = \mathrm{cost}(T') + f_x + f_y + f_z$ ile yürür. Ek harf olmadan $1, 1, 1, 1$ sıklıkları için önce üç harfi birleştirmek $2, 2, 2, 1$ uzunluklarını ve 7 maliyetini verir. Sıklığı 0 olan bir harfle ilk birleştirme onu iki harfle birleştirir ve maliyet $1 + 1 + 2 + 2 = 6$ olur.
 :::
 
 ::: solution exr:grd-any-weights
@@ -106,13 +106,13 @@ Toplam ceza, $\sum_j w_j$ eksi zamanında biten işler kümesinin ağırlığıd
 :::
 
 ::: solution exr:grd-boruvka-tight
-$1, 2, \dots, n$ yolunu alın ve $\{j, j + 1\}$ ayrıtına $n \nu(j) + j$ ağırlığını verin; burada $\nu(j)$, $j$ içindeki 2'nin üssüdür. $j$ tek ise $j$ köşesinin, $\nu(j) = 0$ olan, $j + 1$'e giden ayrıtı ve $\nu(j - 1) \ge 1$ olan, $j - 1$'e giden ayrıtı vardır; bu yüzden $j + 1$'e giden ayrıtı seçer. Çift bir $j$ köşesi de aynı biçimde $j - 1$'e giden ayrıtı seçer. Yani birinci evre tam olarak $\{2i - 1, 2i\}$ çiftlerini birleştirir. Daraltılmış yol, $\nu(j) \ge 1$ için ağırlıklarla aynı biçimdedir ve tümevarımla her evre bileşen sayısını yarıya indirir. Yani tam $k$ evre olur.
+$1, 2, \dots, n$ yolunu alın ve $\{j, j + 1\}$ ayrıtına $n \nu(j) + j$ ağırlığını verin; burada $\nu(j)$, $j$ içindeki 2'nin üssüdür. $j$ tek sayıysa $j$ köşesinin, $\nu(j) = 0$ olan, $j + 1$'e giden ayrıtı ve $\nu(j - 1) \ge 1$ olan, $j - 1$'e giden ayrıtı vardır; bu yüzden $j + 1$'e giden ayrıtı seçer. Çift bir $j$ köşesi de aynı biçimde $j - 1$'e giden ayrıtı seçer. Yani birinci evre tam olarak $\{2i - 1, 2i\}$ çiftlerini birleştirir. Daraltılmış yol, $\nu(j) \ge 1$ için ağırlıklarla aynı biçimdedir ve tümevarımla her evre bileşen sayısını yarıya indirir. Yani tam olarak $k$ evre olur.
 
 Bir evreden sonra her bileşeni bir köşeye daraltın, ilmekleri atın ve paralel ayrıtlardan en hafifini tutun. Ayrıtları uçlarına göre taban sıralamasıyla sıralamak bunu $O(n + m)$ adımda yapar. Daraltılmış çizge düzlemsel ve basittir, bu yüzden $n' \ge 3$ köşe için en çok $3n' - 6$ ayrıtı vardır. O zaman $p$'inci evre $O(n / 2^{p-1})$ adım sürer ve bütün evreler üzerindeki toplam $O(n)$'dir.
 :::
 
 ::: solution exr:grd-huffman-paper
-Huffman, optimal bir kodun sağlaması gereken koşulları sıralar. Daha olası bir ileti hiçbir zaman daha uzun bir kod kelimesi almaz. En az olası iki ileti, aynı ve en büyük uzunlukta kod kelimelerine sahiptir. En büyük uzunlukta iki kod kelimesi yalnızca son basamakta farklıdır; bu, @lem:grd-siblings lemmasıdır. En büyük uzunluktan bir kısa her basamak dizisi bir kod kelimesi olarak ya da bir kod kelimesinin öneki olarak kullanılır; bu, ağacın dolu olduğunu söyler. Sonra en az olası iki iletiyi tek bir iletide birleştirir ve işlemi yineler; bu @thm:grd-huffman içindeki tümevarımdır.
+Huffman, optimal bir kodun sağlaması gereken koşulları sıralar. Daha olası bir ileti hiçbir zaman daha uzun bir kod kelimesi almaz. En az olası iki ileti, aynı ve en büyük uzunlukta kod kelimelerine sahiptir. En büyük uzunluktaki kod kelimelerinden ikisi yalnızca son basamakta farklıdır; bu, @lem:grd-siblings lemmasıdır. En büyük uzunluktan bir kısa her basamak dizisi bir kod kelimesi olarak ya da bir kod kelimesinin öneki olarak kullanılır; bu, ağacın dolu olduğunu söyler. Sonra en az olası iki iletiyi tek bir iletide birleştirir ve işlemi yineler; bu @thm:grd-huffman içindeki tümevarımdır.
 
 $D$ basamak için ilk birleştirme $n_0$ iletiyi birleştirir; burada $2 \le n_0 \le D$ ve $(N - n_0)/(D - 1)$ bir tam sayıdır. Sonraki birleştirmelerin her biri $D$ iletiyi birleştirir. $D = 3$ ve $N = 4$ için $n_0 = 2$ çıkar. Bu, @exr:grd-ternary-huffman alıştırmasındaki sıklığı 0 olan ek harfle uyuşur; o harf ilk birleştirmede iki gerçek harfle birleşir.
 :::

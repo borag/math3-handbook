@@ -25,7 +25,7 @@ Böylece @alg:dyp-knapsack, en iyi değer $K(n, W)$'yi ve en iyi bir kümeyi $O(
 :::
 
 ::: proof
-Eşya yoksa yalnızca boş küme kalır ve değeri 0'dır. $i \ge 1$ olsun ve $S$, $w$ kapasitesi için $1, \dots, i$ arasındaki en iyi bir küme olsun. $i \notin S$ ise $S$, $w$ kapasitesi için $1, \dots, i - 1$ arasındaki bir kümedir, bu yüzden değeri en çok $K(i-1, w)$ olur. $i \in S$ ise $w_i \le w$ olur ve $S \setminus \{i\}$, ağırlığı en çok $w - w_i$ olan ve $1, \dots, i - 1$ arasındaki bir kümedir. Bu yüzden $S$'nin değeri en çok $v_i + K(i - 1, w - w_i)$ olur. Tersine, $(i - 1, w)$ için en iyi bir küme $(i, w)$ için de uygundur. $w_i \le w$ ise $(i - 1, w - w_i)$ için en iyi bir küme ile $i$ öğesi birlikte yine uygundur. Dolayısıyla $K(i, w)$, izin verilen terimlerin maksimumudur. Tabloda $(n + 1)(W + 1)$ eleman vardır ve her biri bir üstteki satırın iki elemanından $O(1)$ adımda bulunur.
+Öğe yoksa yalnızca boş küme kalır ve değeri 0'dır. $i \ge 1$ olsun ve $S$, $w$ kapasitesi için $1, \dots, i$ arasındaki en iyi bir küme olsun. $i \notin S$ ise $S$, $w$ kapasitesi için $1, \dots, i - 1$ arasındaki bir kümedir, bu yüzden değeri en çok $K(i-1, w)$ olur. $i \in S$ ise $w_i \le w$ olur ve $S \setminus \{i\}$, ağırlığı en çok $w - w_i$ olan ve $1, \dots, i - 1$ arasındaki bir kümedir. Bu yüzden $S$'nin değeri en çok $v_i + K(i - 1, w - w_i)$ olur. Tersine, $(i - 1, w)$ için en iyi bir küme $(i, w)$ için de uygundur. $w_i \le w$ ise $(i - 1, w - w_i)$ için en iyi bir küme ile $i$ öğesi birlikte yine uygundur. Dolayısıyla $K(i, w)$, izin verilen terimlerin maksimumudur. Tabloda $(n + 1)(W + 1)$ eleman vardır ve her biri bir üstteki satırın iki elemanından $O(1)$ adımda bulunur.
 :::
 
 ::: algorithm alg:dyp-knapsack (0-1 sırt çantası)
@@ -83,10 +83,10 @@ $3, 5, 7$ için 15'e kadar olan toplamlar $0, 3, 5, 7, 8, 10, 12, 15$ olur. Bu y
 $O(nW)$ sınırı bir polinom gibi görünür ama girdinin büyüklüğüne göre bir polinom değildir. $W$ kapasitesi yaklaşık $\log_2 W$ bitle yazılır. Bu yüzden ağırlıkları $W$'nin altında olan $n$ öğeli bir örneğin uzunluğu yaklaşık $n \log_2 W$ bittir ve $W$ bu uzunluğa göre üstel olabilir. 50 öğe ve 60 bitlik ağırlıklarla girdi birkaç bin bittir, ama tabloda yaklaşık $50 \cdot 2^{60}$ eleman vardır.
 
 ::: definition def:dyp-pseudo-polynomial (Sözde polinom zaman)
-Bir algoritmanın girdisi tam sayılar içersin ve $U$ bu tam sayıların mutlak değerce en büyüğü olsun. Algoritmanın adım sayısı en çok $U$ ve girdi uzunluğunun bir polinomu kadarsa algoritmanın **sözde polinom zaman**da (pseudo-polynomial time) çalıştığı söylenir.
+Bir algoritmanın girdisi tam sayılar içersin ve $U$ bu tam sayıların mutlak değerlerinin en büyüğü olsun. Algoritmanın adım sayısı, $U$ ile girdi uzunluğunun bir polinomunu aşmıyorsa algoritmanın **sözde polinom zaman**da (pseudo-polynomial time) çalıştığı söylenir.
 :::
 
-Sırt çantası tablosu ve alt küme toplamı tablosu sözde polinom zamanda çalışır. Sayılar küçük olduğunda, örneğin $W \le n^2$ olduğunda ya da sayılar birli sistemde yazıldığında polinom zamanda çalışırlar. Bölüm 12, alt küme toplamının NP-tam olduğunu ispatlar. Bu yüzden girdinin ikili uzunluğuna göre polinom olan bir alt küme toplamı algoritması, NP'deki her problem için bir algoritma verirdi. Tablo bununla çelişmez, çünkü süresi $t$ değeriyle büyür, bit sayısıyla değil (@exr:dyp-subset-sum-pseudo).
+Sırt çantası tablosu ve alt küme toplamı tablosu sözde polinom zamanda çalışır. Sayılar küçük olduğunda, örneğin $W \le n^2$ olduğunda ya da sayılar birli düzende yazıldığında polinom zamanda çalışırlar. Bölüm 12, alt küme toplamının NP-tam olduğunu ispatlar. Bu yüzden girdinin ikili uzunluğuna göre polinom olan bir alt küme toplamı algoritması, NP'deki her problem için polinom zamanlı bir algoritma verirdi. Tablo bununla çelişmez, çünkü süresi $t$ değeriyle büyür, bit sayısıyla değil (@exr:dyp-subset-sum-pseudo).
 
 ::: check chk:dyp-knapsack
 1. $(2, 3)$, $(3, 4)$, $(4, 5)$ öğeleri ve 5 kapasitesi için $K(i, w)$ tablosunu doldurun.

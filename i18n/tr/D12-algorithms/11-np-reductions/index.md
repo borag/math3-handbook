@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Saniyede $10^9$ adım yapan bir bilgisayar, $n^3$ adımlık bir algoritmayı $n = 60$ büyüklüğünde bir girdi üzerinde bir milisaniyenin çok küçük bir kesrinde çalıştırır. $2^n$ adımlık bir algoritma aynı girdi için 36 yıldan fazla süre ister. $n!$ adımlık bir algoritma ise $n = 19$ iken bir yılı çoktan aşar. @fig:npc-opening üç eğriyi gösteriyor. Bölüm 8'deki gezgin satıcı problemi tablosu yaklaşık $2^n n^2$ adım alır ve bu problem için polinom zamanda çalışan bir algoritma bilinmiyor. Aynı durum bir çizgenin en büyük kliki için ve alt küme toplamı için de geçerlidir. Bu bölüm, bu problemlerin neden zor sayıldığını ve “zor” sözünün ne anlama geldiğini açıklar.
+Saniyede $10^9$ adım yapan bir bilgisayar, $n^3$ adımlık bir algoritmayı $n = 60$ büyüklüğünde bir girdi üzerinde bir milisaniyeden kısa sürede çalıştırır. $2^n$ adımlık bir algoritma aynı girdi için 36 yıldan fazla süre ister. $n!$ adımlık bir algoritma ise daha $n = 19$ iken bir yılı aşar. @fig:npc-opening üç eğriyi gösteriyor. Bölüm 8'deki gezgin satıcı problemi tablosu yaklaşık $2^n n^2$ adım alır ve bu problem için polinom zamanda çalışan bir algoritma bilinmiyor. Aynı durum bir çizgenin en büyük kliki için ve alt küme toplamı için de geçerlidir. Bu bölüm, bu problemlerin neden zor sayıldığını ve “zor” sözünün ne anlama geldiğini açıklar.
 
 ::: figure fig:npc-opening {fig=d12-npc-opening width=0.85}
 Saniyede $10^9$ adımda $n^3$, $2^n$ ve $n!$ adımın saniye cinsinden süresi, logaritmik eksende. Noktalı çizgiler bir saniyeyi ve bir yılı gösterir. Üçüncü dereceden eğri $n \le 60$ için bir milisaniyenin altında kalır.
@@ -32,4 +32,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-D1'den [[clique|klikler]] ve [[independent-set|bağımsız kümeler]] (@def:col-clique-independent), bir çizgenin [[complement-graph|tümleyeni]] (@def:complement-graph), [[vertex-cover|köşe örtüleri]] (@def:vertex-cover) ve [[hamiltonian-cycle|Hamilton döngüleri]] (@def:hamiltonian-cycle) gerekir. Bu ciltten kelime RAM (@def:amz-word-ram), alt küme toplamı için sözde polinom tablo (@def:dyp-pseudo-polynomial) ve polinom zamana örnek olarak Bölüm 6 ile 9 arasındaki algoritmalar gerekir.
+D1'den [[clique|klikler]] ve [[independent-set|bağımsız kümeler]] (@def:col-clique-independent), bir çizgenin [[complement-graph|tümleyeni]] (@def:complement-graph), [[vertex-cover|köşe örtüleri]] (@def:vertex-cover) ve [[hamiltonian-cycle|Hamilton döngüleri]] (@def:hamiltonian-cycle) gerekir. Bu ciltten kelime RAM (@def:amz-word-ram), alt küme toplamı için sözde polinom tablo (@def:dyp-pseudo-polynomial) ve polinom zamana örnek olarak Bölüm 6-9'daki algoritmalar gerekir.

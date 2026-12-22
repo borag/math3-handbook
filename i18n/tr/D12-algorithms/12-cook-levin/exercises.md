@@ -27,7 +27,7 @@ $D$, 3-COLOURING problemine karar veren bir yöntem olsun. Bir çizgenin üç re
 :::
 
 ::: exercise exr:ckl-bin-packing {level=2}
-PARTITION'ın SUBSET-SUM'a indirgendiğini gösterin. BIN-PACKING problemi, $s_1, \dots, s_k$ boyutlu $k$ nesnenin, her biri $C$ kapasiteli $b$ kutuya sığıp sığmadığını sorar. Bu problemin NP-tam olduğunu gösterin.
+PARTITION'ın SUBSET-SUM'a indirgendiğini gösterin. BIN-PACKING problemi, $s_1, \dots, s_k$ boyutlu $k$ öğenin, her biri $C$ kapasiteli $b$ kutuya sığıp sığmadığını sorar. Bu problemin NP-tam olduğunu gösterin.
 :::
 
 ::: exercise exr:ckl-ham-path {level=2}
@@ -47,7 +47,7 @@ SET-COVER problemi, sonlu bir $U$ kümesi, $U$'nun $S_1, \dots, S_r$ alt kümele
 :::
 
 ::: exercise exr:ckl-planar {level=3}
-Bir geçiş düzeneği, dış yüzünde $N$, $E$, $S$, $W$ dört köşesi bu sırayla çizilmiş düzlemsel bir $H$ çizgesidir. $H$'nin üç renkle yapılan her boyaması $N$ ile $S$'ye aynı rengi, $E$ ile $W$'ye de aynı rengi verir. Dört köşe için bu biçimdeki her renk seçimi, $H$'nin bir boyamasına genişler. Böyle bir düzenek vardır [@garey1976]. Bunu kullanarak 3-COLOURING probleminin düzlemsel çizgeler için de NP-tam kaldığını gösterin.
+Bir kesişme düzeneği, dış yüzünde $N$, $E$, $S$, $W$ dört köşesi bu sırayla çizilmiş düzlemsel bir $H$ çizgesidir. $H$'nin üç renkle yapılan her boyaması $N$ ile $S$'ye aynı rengi, $E$ ile $W$'ye de aynı rengi verir. Dört köşe için bu biçimdeki her renk seçimi, $H$'nin bir boyamasına genişler. Böyle bir düzenek vardır [@garey1976]. Bunu kullanarak 3-COLOURING probleminin düzlemsel çizgeler için de NP-tam kaldığını gösterin.
 :::
 
 ::: exercise exr:ckl-four-occurrences {level=3}
@@ -55,7 +55,7 @@ Her değişkenin en çok dört tümcede geçtiği formüller için 3-SAT'ın NP-
 :::
 
 ::: exercise exr:ckl-integer-programs {level=3}
-0-1 INTEGER-PROGRAMMING problemi, bir tam sayı matrisi $A$ ve bir tam sayı vektörü $b$ için, elemanları $\{0, 1\}$ içinde olan bir $x$ vektörünün $Ax \ge b$ koşulunu sağlayıp sağlamadığını sorar. Bu problemin NP-tam olduğunu gösterin.
+0-1 INTEGER-PROGRAMMING problemi, bir tam sayı matrisi $A$ ve bir tam sayı vektörü $b$ için, elemanları $\{0, 1\}$ içinde olan ve $Ax \ge b$ koşulunu sağlayan bir $x$ vektörü olup olmadığını sorar. Bu problemin NP-tam olduğunu gösterin.
 :::
 
 ::: exercise exr:ckl-cook-paper {level=4 source=cook1971}

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:srt-lower-bound içindeki alt sınırlar, anahtarlar hakkında yalnızca karşılaştırmalarla bilgi edinen yöntemler için geçerlidir. Birçok anahtar küçük tam sayıdır: yaşlar, notlar ya da daha uzun bir anahtarın basamakları gibi. O zaman bir algoritma bir anahtarı bir dizide indeks olarak kullanabilir ve böyle bir adımın iki değil $k$ sonucu olabilir. Bu kısım tam sayıları bu yolla doğrusal zamanda sıralar ve rastgele gerçek sayıları doğrusal beklenen zamanda sıralar.
+@sec:srt-lower-bound içindeki alt sınırlar, anahtarlar hakkında yalnızca karşılaştırmalarla bilgi edinen yöntemler için geçerlidir. Birçok anahtar küçük tam sayıdır: yaşlar, notlar ya da daha uzun bir anahtarın basamakları gibi. O zaman bir algoritma bir anahtarı bir dizide indis olarak kullanabilir ve böyle bir adımın iki değil $k$ sonucu olabilir. Bu kısım tam sayıları bu yolla doğrusal zamanda sıralar ve rastgele gerçek sayıları doğrusal beklenen zamanda sıralar.
 
 ## Sayarak sıralama
 
@@ -142,7 +142,7 @@ Anahtarları kovalara koymak ve kovaları birleştirmek gibi diğer adımlar $O(
 $n_i$'nin ortalaması 1'dir ve $n_i^2$'nin ortalaması 2'den küçüktür. Yani birkaç kova birkaç anahtar tutsa da kovalar ortalama olarak küçüktür. Go testleri, $n = 100$ için $\mathbb{E}[n_0^2]$ değerini 2000 çalıştırma üzerinden kontrol eder.
 
 ::: pitfall pit:srt-bucket-uniform (Kova sıralaması dağılmış anahtarlar ister)
-@prop:srt-bucket-expected rastgele girdiler üzerinden bir ortalamadır ve onların düzgün dağılımını kullanır. $n$ anahtarın hepsi $[0, 1/n)$ içine düşerse hepsi 0 kovasına girer ve eklemeli sıralama $n(n-1)/2$ karşılaştırmaya kadar yapar. Kova sıralaması, kovaların izleyebileceği, dağılımı bilinen anahtarlar için iyi çalışır. Bir rakibin seçtiği anahtarlar için çalışmaz.
+@prop:srt-bucket-expected rastgele girdiler üzerinden bir ortalamadır ve onların düzgün dağılımını kullanır. $n$ anahtarın hepsi $[0, 1/n)$ içine düşerse hepsi 0 kovasına girer ve eklemeli sıralama $n(n-1)/2$'ye varan sayıda karşılaştırma yapar. Kova sıralaması, kovaların izleyebileceği, dağılımı bilinen anahtarlar için iyi çalışır. Bir rakibin seçtiği anahtarlar için çalışmaz.
 :::
 
 ::: check chk:srt-linear

@@ -72,7 +72,7 @@ Son hamle bir ya da iki basamaktır, bu yüzden yolların sayısı $s_n$, $s_1 =
 :::
 
 ::: solution exr:dyp-palindrome
-$P(i, j)$, $x_i \cdots x_j$ için yanıt olsun. O zaman $P(i, i) = 1$, $P(i, i - 1) = 0$ ve $x_i = x_j$ ise $P(i, j) = P(i + 1, j - 1) + 2$, değilse $\max(P(i + 1, j), P(i, j - 1))$ olur. İspat, @thm:dyp-lcs teoreminin ispatıyla aynıdır. $O(n^2)$ aralık vardır. “character” için yanıt 5'tir ve “carac” ile elde edilir. $x$'in palindromik bir alt dizisi aynı zamanda $x^R$'nin de alt dizisidir, bu yüzden yanıt en çok $\operatorname{lcs}(x, x^R)$'dir. Tersine, $L$ uzunluğundaki ortak bir $z$, $x$'te $i_1 < \dots < i_L$ konumlarında ve $x^R$ içinde okunduğunda $x$'in $j_1 > \dots > j_L$ konumlarında olsun. $k$, $i_k \le j_k$ olan son indeks olsun, yoksa 0. O zaman $i_1, \dots, i_k, j_k, \dots, j_1$ konumlarındaki $z_1 \cdots z_k z_k \cdots z_1$, $2k$ uzunluğunda, $i_k = j_k$ ise $2k - 1$ uzunluğunda bir palindromdur. Ayrıca $j_L, \dots, j_{k+1}, i_{k+1}, \dots, i_L$ konumlarındaki $z_L \cdots z_{k+1} z_{k+1} \cdots z_L$, $2(L - k)$ uzunluğunda bir palindromdur. İkisinden birinin uzunluğu en az $L$'dir.
+$P(i, j)$, $x_i \cdots x_j$ için yanıt olsun. O zaman $P(i, i) = 1$, $P(i, i - 1) = 0$ ve $x_i = x_j$ ise $P(i, j) = P(i + 1, j - 1) + 2$, değilse $\max(P(i + 1, j), P(i, j - 1))$ olur. İspat, @thm:dyp-lcs teoreminin ispatıyla aynıdır. $O(n^2)$ aralık vardır. “character” için yanıt 5'tir ve “carac” ile elde edilir. $x$'in palindromik bir alt dizisi aynı zamanda $x^R$'nin de alt dizisidir, bu yüzden yanıt en çok $\operatorname{lcs}(x, x^R)$'dir. Tersine, $L$ uzunluğundaki ortak bir $z$, $x$'te $i_1 < \dots < i_L$ konumlarında ve $x^R$ içinde okunduğunda $x$'in $j_1 > \dots > j_L$ konumlarında olsun. $k$, $i_k \le j_k$ olan son indis olsun, yoksa 0. O zaman $i_1, \dots, i_k, j_k, \dots, j_1$ konumlarındaki $z_1 \cdots z_k z_k \cdots z_1$, $2k$ uzunluğunda, $i_k = j_k$ ise $2k - 1$ uzunluğunda bir palindromdur. Ayrıca $j_L, \dots, j_{k+1}, i_{k+1}, \dots, i_L$ konumlarındaki $z_L \cdots z_{k+1} z_{k+1} \cdots z_L$, $2(L - k)$ uzunluğunda bir palindromdur. İkisinden birinin uzunluğu en az $L$'dir.
 :::
 
 ::: solution exr:dyp-coin-change
@@ -87,7 +87,7 @@ $N(0) = 0$ ve $N(W) = 1 + \min\{N(W - c_i) : c_i \le W\}$, çünkü son madenî 
 :::
 
 ::: solution exr:dyp-longest-path
-$a$'dan $b$'ye en uzun basit yol $a, d, c, b$'dir ve $a$'dan $d$'ye en uzun yol $a, b, c, d$'dir. İlk yolun $a, d$ parçası, $a$'dan $d$'ye en uzun yol değildir. $d$'den $b$'ye en uzun yol $d, c, b$ ya da $d, a, b$'dir. Her biri $a, b, c, d$ ile $d$ dışında bir köşe paylaşır, bu yüzden birleşip basit bir yol oluşturmazlar. Demek ki iki uca göre indekslenen bir tablo elemanlarını birleştiremez: en iyi parça, kendi dışında kullanılan köşelere bağlıdır.
+$a$'dan $b$'ye en uzun basit yol $a, d, c, b$'dir ve $a$'dan $d$'ye en uzun yol $a, b, c, d$'dir. İlk yolun $a, d$ parçası, $a$'dan $d$'ye en uzun yol değildir. $d$'den $b$'ye en uzun yol $d, c, b$ ya da $d, a, b$'dir. Her biri $a, b, c, d$ ile $d$ dışında bir köşe paylaşır, bu yüzden birleşip basit bir yol oluşturmazlar. Demek ki iki uca göre indislenen bir tablo elemanlarını birleştiremez: en iyi parça, kendi dışında kullanılan köşelere bağlıdır.
 :::
 
 ::: solution exr:dyp-bst-weights
@@ -95,13 +95,13 @@ Kökü $r$ olan bir ağaçta sol alt ağaç $i, \dots, r - 1$ anahtarlarını ve
 :::
 
 ::: solution exr:dyp-hirschberg
-1. Ortak bir $z$ alt dizisini, $x_{\le h}$'den gelen terimlerden sonra bölün ve bu terimlerin sonuncusunun $y$ içindeki konumuna $j$ deyin. O zaman $|z| \le c^{+}(j) + c^{-}(j)$. Tersine, iki yarı için iki ortak alt dizi, $x$ ve $y$ için tek bir ortak alt dizide birleşir.
+1. Ortak bir $z$ alt dizisini, $x_{\le h}$'den gelen terimlerden sonra bölün ve bu terimlerin sonuncusunun $y$ içindeki konumuna $j$ deyin. O zaman $|z| \le c^{+}(j) + c^{-}(j)$. Tersine, iki yarı için iki ortak alt dizi, birleşerek $x$ ve $y$ için bir ortak alt dizi verir.
 2. $c^{+}$ satırı, $x_{\le h}$ ve $y$ için tablonun son satırıdır ve iki satırla hesaplanır. $c^{-}$ satırı, iki kelimenin tersten okunması için aynıdır.
 3. Yarıların büyüklükleri $h \times j$ ve $(m - h) \times (n - j)$'dir. Özyinelemenin her düzeyinde bunların çarpımları toplamı en çok $mn/2$, sonra $mn/4$ ve böyle devam eder. Bu yüzden toplam en çok $2 c\, mn$'dir. Bellek, iki satır artı $O(\log m)$ derinliğindeki yığıt ve çıktıdır.
 :::
 
 ::: solution exr:dyp-lis-fast
-$a_j$, $T[k]$ içine girdiğinde, $T[k - 1]$ içindeki terimin indeksini saklayın, $k = 1$ ise hiçbir şey saklamayın. Bu terim $a_j$'den öncedir ve ondan küçüktür, bu yüzden saklanan indeksler her terimden geriye doğru artan bir alt dizi oluşturur. @prop:dyp-lis-patience gereğince $a_j$'nin işaret ettiği terim $k - 1$ uzunluğunda bir alt dizinin sonudur, bu yüzden $T[L]$'den başlayan zincirin uzunluğu tümevarımla $L$'dir. Her adım ikili aramaya $O(1)$ iş ekler.
+$a_j$, $T[k]$ içine girdiğinde, $T[k - 1]$ içindeki terimin indisini saklayın, $k = 1$ ise hiçbir şey saklamayın. Bu terim $a_j$'den öncedir ve ondan küçüktür, bu yüzden saklanan indisler her terimden geriye doğru artan bir alt dizi oluşturur. @prop:dyp-lis-patience gereğince $a_j$'nin işaret ettiği terim $k - 1$ uzunluğunda bir alt dizinin sonudur, bu yüzden $T[L]$'den başlayan zincirin uzunluğu tümevarımla $L$'dir. Her adım ikili aramaya $O(1)$ iş ekler.
 :::
 
 ::: solution exr:dyp-tsp-table
@@ -112,14 +112,14 @@ $a_j$, $T[k]$ içine girdiğinde, $T[k - 1]$ içindeki terimin indeksini saklay�
 :::
 
 ::: solution exr:dyp-subset-sum-pseudo
-1. $n$ öğenin her biri $t + 1$ eleman üzerinde bir kez çalışır.
+1. $n$ öğenin her biri için $t + 1$ eleman bir kez taranır.
 2. Sayıların her biri en çok $n$ bit uzunluğundadır, bu yüzden girdi $O(n^2)$ bittir, ama $t + 1 = 2^n$.
-3. Bütün sayılar en çok $n^3$ ise $t$ değeri $n \cdot n^3$ noktasında kesilebilir ve tablo $O(n^5)$ adım sürer. Birli sistemde girdinin uzunluğu en az $t$'dir, bu yüzden $O(nt)$ uzunluğun bir polinomudur.
+3. Bütün sayılar en çok $n^3$ ise $t$ değeri $n \cdot n^3$ noktasında kesilebilir ve tablo $O(n^5)$ adım sürer. Birli düzende girdinin uzunluğu en az $t$'dir, bu yüzden $O(nt)$ uzunluğun bir polinomudur.
 4. P sınıfında zaman, girdinin bit sayısının bir polinomu olmalıdır ve $t$ bu sayıya göre üstel olabilir.
 :::
 
 ::: solution exr:dyp-bellman-paper
-Sırt çantasının durumu, kalan $w$ kapasitesi ve karar verilecek $i$ öğe sayısıdır. Karar, $i$ öğesini almak ya da almamaktır. Fonksiyonel denklem $f_i(w) = \max\bigl(f_{i-1}(w), v_i + f_{i-1}(w - w_i)\bigr)$'dir; yani kararların üzerinden, kararın ödülü artı yeni durumdan elde edilen en iyi değerin maksimumu alınır. Bu, $f_i(w) = K(i, w)$ alındığında @thm:dyp-knapsack teoremidir.
+Sırt çantasının durumu, kalan $w$ kapasitesi ve haklarında henüz karar verilmemiş öğelerin $i$ sayısıdır. Karar, $i$ öğesini almak ya da almamaktır. Fonksiyonel denklem $f_i(w) = \max\bigl(f_{i-1}(w), v_i + f_{i-1}(w - w_i)\bigr)$'dir; yani kararların üzerinden, kararın ödülü artı yeni durumdan elde edilen en iyi değerin maksimumu alınır. Bu, $f_i(w) = K(i, w)$ alındığında @thm:dyp-knapsack teoremidir.
 :::
 
 ::: solution exr:dyp-wagner-paper
@@ -131,7 +131,7 @@ Bir harf çifti için $s(a, b)$ puanı ve bir boşluk için $g$ cezasıyla en iy
 :::
 
 ::: solution exr:dyp-held-karp-paper
-İki makale de durumu bir şehir kümesi ve yolun bittiği şehirle indeksler ve ikisi de @thm:dyp-held-karp teoremindeki indirgeme bağıntısını yazar. Held ve Karp bunu diğer sıralama problemleri arasına yerleştirir. Alıştırmanın asıl amacı, $(n - 1) 2^{n-2}$ durumlu ve $O(2^n n^2)$ adımlı iş sayımlarını ve gösterimi karşılaştırmaktır.
+İki makale de durumu bir şehir kümesi ve yolun bittiği şehirle indisler ve ikisi de @thm:dyp-held-karp teoremindeki indirgeme bağıntısını yazar. Held ve Karp bunu diğer sıralama problemleri arasına yerleştirir. Alıştırmanın asıl amacı, $(n - 1) 2^{n-2}$ durumlu ve $O(2^n n^2)$ adımlı iş sayımlarını ve gösterimi karşılaştırmaktır.
 :::
 
 ::: solution exr:dyp-knuth-paper

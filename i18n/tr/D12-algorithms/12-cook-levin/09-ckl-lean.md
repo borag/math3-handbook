@@ -84,7 +84,7 @@ def c5Coloring : C5.Coloring (Fin 3) :=
 theorem C5_three : C5.Colorable 3 := ⟨c5Coloring⟩
 ```
 
-Üç renkli bir boyama, `Colorable.mono` ile dört renkli bir boyama da olur. İki renkli bir boyama yoktur, çünkü döngü tek uzunluktadır. İspat, bir `C` boyaması alır, beş ayrıt için beş `C.valid` olgusunu toplar ve `Fin 2` içinde beş değer seçmenin $2^5$ yolunun hepsini `decide`'ın denemesine bırakır.
+Üç renkli bir boyama, `Colorable.mono` ile dört renkli bir boyama da olur. İki renkli bir boyama yoktur, çünkü döngünün uzunluğu tek sayıdır. İspat, bir `C` boyaması alır, beş ayrıt için beş `C.valid` olgusunu toplar ve `Fin 2` içinde beş değer seçmenin $2^5$ yolunun hepsini `decide`'ın denemesine bırakır.
 
 ```lean
 example : C5.Colorable 4 := C5_three.mono (by norm_num)

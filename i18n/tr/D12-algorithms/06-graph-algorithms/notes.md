@@ -12,7 +12,7 @@ E. F. Moore 1959'da bir labirenti genişlik öncelikli aramayla taradı [@moore1
 
 ## Buradan nereye
 
-C8, Bellman-Ford ve Floyd-Warshall algoritmalarını dinamik programlar olarak okur ve döngüsüz bir çizgedeki yollar bunun ilk örneğidir. C9, yönlü çizgelerde genişlik öncelikli aramayla artık ağlardaki artırıcı yolları bulur. C11, bir çizgenin bütün köşelerinden geçen bir yolu olup olmadığını sorar. En uzun yollar bu soruya götürür. C12, 3-SAT'ın NP-tam olduğunu gösterir. 2-SAT için ise bu bölümdeki doğrusal algoritma vardır. D3, yönlü çizgeleri, turnuvaları ve sıralarını derinlemesine ele alır.
+Bölüm 8, Bellman-Ford ve Floyd-Warshall algoritmalarını dinamik programlar olarak okur ve döngüsüz bir çizgedeki yollar bunun ilk örneğidir. Bölüm 9, yönlü çizgelerde genişlik öncelikli aramayla artık ağlardaki artırıcı yolları bulur. Bölüm 11, bir çizgenin bütün köşelerinden geçen bir yolu olup olmadığını sorar. En uzun yollar bu soruya götürür. Bölüm 12, 3-SAT'ın NP-tam olduğunu gösterir. 2-SAT için ise bu bölümdeki doğrusal algoritma vardır. D3, yönlü çizgeleri, turnuvaları ve sıralarını derinlemesine ele alır.
 
 ## Başka kitaplar
 

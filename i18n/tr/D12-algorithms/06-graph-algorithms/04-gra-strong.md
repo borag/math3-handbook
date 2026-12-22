@@ -77,10 +77,10 @@ $G$ ve $G^R$ çizgelerinin güçlü bileşenleri aynıdır, çünkü bir yürüy
 $G$'nin $C_i$'den $C_j$'ye giden ve $i \ne j$ olan bir yayı için @prop:gra-component-graph, $f(C_i) > f(C_j)$ verir, dolayısıyla $i < j$ olur. İki arama da $G^R$'nin kurulması da $O(n + m)$ adım sürer.
 :::
 
-Süregelen örneğinde ilk arama, azalan bitiş zamanlarının $g, h, a, b, d, e, f, c$ sırasını verir. $G^R$ içinde $g$'den başlayan arama $\{g, h\}$'yi, $a$'dan başlayan sonraki arama $\{a, b, c\}$'yi, $d$'den başlayan son arama $\{d, e, f\}$'yi bulur. @fig:gra-strong-components bileşenleri ve bileşen çizgesini gösteriyor.
+Süregelen örnekte ilk arama, azalan bitiş zamanlarının $g, h, a, b, d, e, f, c$ sırasını verir. $G^R$ içinde $g$'den başlayan arama $\{g, h\}$'yi, $a$'dan başlayan sonraki arama $\{a, b, c\}$'yi, $d$'den başlayan son arama $\{d, e, f\}$'yi bulur. @fig:gra-strong-components bileşenleri ve bileşen çizgesini gösteriyor.
 
 ::: figure fig:gra-strong-components {fig=d12-gra-strong-components width=0.9}
-Solda: üç güçlü bileşeni gölgeli olan süregelen örneği. Bileşenler, Kosaraju-Sharir algoritmasının bulduğu sırayla 0, 1, 2 diye numaralanmıştır. Sağda: $\{g, h\} \to \{d, e, f\}$ ve $\{a, b, c\} \to \{d, e, f\}$ yaylarına sahip bileşen çizgesi. Çizge döngüsüzdür ve yayları daha büyük numaralara gider.
+Solda: üç güçlü bileşeni gölgeli olan süregelen örnek. Bileşenler, Kosaraju-Sharir algoritmasının bulduğu sırayla 0, 1, 2 diye numaralanmıştır. Sağda: $\{g, h\} \to \{d, e, f\}$ ve $\{a, b, c\} \to \{d, e, f\}$ yaylarına sahip bileşen çizgesi. Çizge döngüsüzdür ve yayları daha büyük numaralara gider.
 :::
 
 ## Tarjan algoritması
@@ -98,7 +98,7 @@ Girdi: çıkış komşu listeleriyle verilmiş yönlü bir çizge.
 6. $\quad$ $\mathrm{low}(u) = \mathrm{index}(u)$ ise: yığıttan $u$'ya kadar olan köşeleri çıkarın; bu köşeler yeni bir bileşen oluşturur
 :::
 
-Algoritma bir değişmeze dayanır. $\mathrm{visit}(u)$ bittiğinde, hâlâ yığıtta olan ve $u$'nun alt ağacının ağaç yaylarıyla ve ardından başka bir yayla ulaştığı köşeleri düşünün. O zaman $\mathrm{low}(u)$, böyle bir köşenin en küçük numarasıdır; $\mathrm{index}(u)$ bundan küçükse $\mathrm{low}(u) = \mathrm{index}(u)$ olur. Buradan, ancak ve ancak $u$ kendi bileşeninin kökü ise $\mathrm{low}(u) = \mathrm{index}(u)$ olduğu ve o zaman yığıtta $u$'nun üstündeki köşelerin onun bileşenini oluşturduğu çıkar. İspatı @exr:gra-tarjan-correct alıştırması istiyor. Algoritma $O(n + m)$ adım sürer. Bir bileşeni, ancak ulaştığı bütün bileşenleri bulduktan sonra bulur, bu yüzden bileşenleri bir topolojik sıranın tersi yönünde numaralar. Süregelen örneğinde önce $\{d, e, f\}$'yi, sonra $\{a, b, c\}$'yi, sonra $\{g, h\}$'yi bulur. Go paketinin testi rastgele çizgeler üzerinde `Kosaraju` ile `TarjanSCC`'nin aynı sınıfları verdiğini ve bunların karşılıklı ulaşılabilirlik sınıfları olduğunu kontrol eder.
+Algoritma bir değişmeze dayanır. $\mathrm{visit}(u)$ bittiğinde, hâlâ yığıtta olan ve $u$'nun alt ağacının ağaç yaylarıyla ve ardından başka bir yayla ulaştığı köşeleri düşünün. O zaman $\mathrm{low}(u)$, böyle bir köşenin en küçük numarasıdır; $\mathrm{index}(u)$ bundan küçükse $\mathrm{low}(u) = \mathrm{index}(u)$ olur. Buradan, ancak ve ancak $u$ kendi bileşeninin kökü ise $\mathrm{low}(u) = \mathrm{index}(u)$ olduğu ve o zaman yığıtta $u$'nun üstündeki köşelerin onun bileşenini oluşturduğu çıkar. İspatı @exr:gra-tarjan-correct alıştırması istiyor. Algoritma $O(n + m)$ adım sürer. Bir bileşeni, ancak ulaştığı bütün bileşenleri bulduktan sonra bulur, bu yüzden bileşenleri bir topolojik sıranın tersi yönünde numaralar. Süregelen örnekte önce $\{d, e, f\}$'yi, sonra $\{a, b, c\}$'yi, sonra $\{g, h\}$'yi bulur. Go paketinin testi rastgele çizgeler üzerinde `Kosaraju` ile `TarjanSCC`'nin aynı sınıfları verdiğini ve bunların karşılıklı ulaşılabilirlik sınıfları olduğunu kontrol eder.
 
 ## Her tümcede iki literal
 

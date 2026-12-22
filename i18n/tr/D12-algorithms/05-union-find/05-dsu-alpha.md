@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kısım R. E. Tarjan'ın 1975 tarihli teoremini ispatlar: ranka göre birleştirme ve yol sıkıştırma ile $m$ işlemin maliyeti $O(m \, \alpha(n))$'dir [@tarjan1975]. İspat, Bölüm 1'deki potansiyel yöntemini (@def:amz-potential, @thm:amz-potential-method) [@cormen2022, Kısım 19.4] içindeki biçimiyle izler. Her düğüme, ebeveyninin rankının kendi rankının ne kadar üzerinde olduğunu Ackermann fonksiyonunun ölçeğinde ölçen bir potansiyel verir.
 
-Analiz her birleşimi iki bulma işlemine ve bir bağlama işlemine ayırır. Bağlama, bir kökü öbür kökün çocuğu yapan adımdır. O zaman işlemler MakeSet, Find ve Link olur. MakeSet işlemlerinin sayısı $n$ önceden belirlidir, bu yüzden $\alpha(n)$ bütün dizi boyunca sabittir. $\alpha(n)$ yerine $\alpha$ yazın ve $x$'in ebeveyninin rankını $\mathrm{rank}(p(x))$ ile gösterin.
+Analiz her birleştirmeyi iki bulma işlemine ve bir bağlama işlemine ayırır. Bağlama, bir kökü öbür kökün çocuğu yapan adımdır. O zaman işlemler MakeSet, Find ve Link olur. MakeSet işlemlerinin sayısı $n$ önceden belirlidir, bu yüzden $\alpha(n)$ bütün dizi boyunca sabittir. $\alpha(n)$ yerine $\alpha$ yazın ve $x$'in ebeveyninin rankını $\mathrm{rank}(p(x))$ ile gösterin.
 
 ## Düzey ve yineleme
 
@@ -63,14 +63,14 @@ Ranklar yol boyunca artar, bu yüzden yalnızca $x_0$'ın rankı 0 olabilir. İs
 $$ \mathrm{rank}(p(y)) \geq A_k(\mathrm{rank}(y)) \geq A_k(\mathrm{rank}(p(x))) \geq A_k(A_k^{(i)}(\mathrm{rank}(x))) = A_k^{(i+1)}(\mathrm{rank}(x)) . $$
 Bulmadan sonra $x$'in ebeveyni köktür ve rankı en az $\mathrm{rank}(p(y))$'dir. Bu yüzden ya $\mathrm{iter}(x)$ değeri $k$ düzeyinde $i$'nin ötesine çıkar ya da $\mathrm{level}(x)$ artar. @lem:dsu-potential-drop gereğince $\phi(x)$ en az 1 düşer.
 
-Böylece $s > \alpha + 2$ olduğunda $\Phi$ en az $s - (\alpha + 2)$ düşer, aksi halde büyümez. Bir bulmanın amortize maliyeti en çok $s - (s - \alpha - 2) = \alpha + 2$'dir.
+Böylece $s > \alpha + 2$ olduğunda $\Phi$ en az $s - (\alpha + 2)$ düşer, aksi hâlde büyümez. Bir bulmanın amortize maliyeti en çok $s - (s - \alpha - 2) = \alpha + 2$'dir.
 
 ::: theorem thm:dsu-alpha (Tarjan)
 Ranka göre birleştirme ve yol sıkıştırma kullanın ve $n$ tane MakeSet işlemi içeren $m$ tane MakeSet, Find ve Union işlemi yapın. Her MakeSet ve her bağlama için 1, her bulma için yoldaki düğüm sayısını sayın. O zaman işlemlerin maliyeti en çok $(3\alpha(n) + 5) \, m$'dir, dolayısıyla $O(m \, \alpha(n))$ adım sürerler.
 :::
 
 ::: proof
-Bir birleşim iki bulma ve en çok bir bağlamadır, bu yüzden amortize maliyeti en çok $2(\alpha + 2) + \alpha + 1 = 3\alpha + 5$'tir. Bir bulmanın maliyeti en çok $\alpha + 2$, bir MakeSet'in maliyeti 1'dir. @thm:amz-potential-method gereğince toplam gerçek maliyet en çok amortize maliyetlerin toplamıdır, yani en çok $(3\alpha + 5) \, m$'dir.
+Bir birleştirme iki bulma ve en çok bir bağlamadır, bu yüzden amortize maliyeti en çok $2(\alpha + 2) + \alpha + 1 = 3\alpha + 5$'tir. Bir bulmanın maliyeti en çok $\alpha + 2$, bir MakeSet'in maliyeti 1'dir. @thm:amz-potential-method gereğince toplam gerçek maliyet en çok amortize maliyetlerin toplamıdır, yani en çok $(3\alpha + 5) \, m$'dir.
 :::
 
 examples/D12/unionfind içindeki `TestPotentialProof` testi, $n = 300$ ve $n = 2500$ olan rastgele dizilerde her işlemden sonra her düğüm için $\phi$ değerini hesaplar. $\Phi \geq 0$ olduğunu, her bulmanın amortize maliyetinin en çok $\alpha + 2$ olduğunu ve her bağlamanın $\Phi$ değerini en çok $\alpha$ artırdığını kontrol eder.

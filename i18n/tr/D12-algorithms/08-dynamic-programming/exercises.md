@@ -42,7 +42,7 @@ $c_1, \dots, c_k$ değerli madenî paralar için, her biri istenen sayıda olmak
 :::
 
 ::: exercise exr:dyp-longest-path {level=2}
-$a, b, c, d$ dört köşeli döngü çizgesinde, $a$'dan $b$'ye ve $a$'dan $d$'ye birer en uzun basit yol bulun. En uzun basit bir yolun bir parçasının en uzun basit yol olmak zorunda olmadığını ve iki en uzun basit yolun birleşip basit bir yol oluşturmak zorunda olmadığını gösterin. Bu, @prop:dyp-optimality içindeki gibi uç köşelerle indekslenen bir tablo için ne anlama gelir?
+$a, b, c, d$ dört köşeli döngü çizgesinde, $a$'dan $b$'ye ve $a$'dan $d$'ye birer en uzun basit yol bulun. En uzun basit bir yolun bir parçasının en uzun basit yol olmak zorunda olmadığını ve iki en uzun basit yolun birleşip basit bir yol oluşturmak zorunda olmadığını gösterin. Bu, @prop:dyp-optimality içindeki gibi uç köşelerle indislenen bir tablo için ne anlama gelir?
 :::
 
 ::: exercise exr:dyp-bst-weights {level=3}
@@ -57,7 +57,7 @@ $m \ge 2$ ve $h = \lfloor m/2 \rfloor$ olsun. $c^{+}(j) = \operatorname{lcs}(x_{
 :::
 
 ::: exercise exr:dyp-lis-fast {level=3}
-@alg:dyp-lis algoritmasını, yalnızca uzunluğu değil, bir en uzun artan alt diziyi de verecek biçimde genişletin. Her $a_j$ için, $a_j$ değeri $T[k]$ içine girdiği anda $T[k - 1]$ elemanının indeksini saklayın. Sürenin $O(n \log n)$ kaldığını ve $T[L]$'den başlayarak bu indeksleri geriye izlemenin $L$ uzunluğunda artan bir alt dizi verdiğini gösterin.
+@alg:dyp-lis algoritmasını, yalnızca uzunluğu değil, bir en uzun artan alt diziyi de verecek biçimde genişletin. Her $a_j$ için, $a_j$ değeri $T[k]$ içine girdiği anda $T[k - 1]$ elemanının indisini saklayın. Sürenin $O(n \log n)$ kaldığını ve $T[L]$'den başlayarak bu indisleri geriye izlemenin $L$ uzunluğunda artan bir alt dizi verdiğini gösterin.
 :::
 
 ::: exercise exr:dyp-tsp-table {level=3}
@@ -70,12 +70,12 @@ $m \ge 2$ ve $h = \lfloor m/2 \rfloor$ olsun. $c^{+}(j) = \operatorname{lcs}(x_{
 ::: exercise exr:dyp-subset-sum-pseudo {level=3}
 1. Alt küme toplamı tablosunun $O(nt)$ adım aldığını gösterin.
 2. $i = 1, \dots, n$ için $a_i = 2^{i-1}$ sayıları ve $t = 2^n - 1$ hedefi için girdinin $O(n^2)$ bit olduğunu, tablonun ise $n 2^n$ elemanı olduğunu gösterin.
-3. Bütün sayılar en çok $n^3$ ise ve sayılar birli sistemde yazılıyorsa alt küme toplamının polinom zamanda çözülebileceğini gösterin.
+3. Alt küme toplamının, bütün sayılar en çok $n^3$ ise polinom zamanda çözülebileceğini, sayılar birli düzende yazılıyorsa da polinom zamanda çözülebileceğini gösterin.
 4. Tablonun neden alt küme toplamının P içinde olduğunu göstermediğini açıklayın.
 :::
 
 ::: exercise exr:dyp-bellman-paper {level=4 source=bellman1954}
-Bellman'ın derlemesi [@bellman1954], her biri bir sistemin durumunu değiştiren bir karar dizisinin verildiği süreçleri ele alır. Böyle bir süreç için onun çıkardığı bir fonksiyonel denklemi bulun ve durumunu ile kararını adlandırın. Sonra @thm:dyp-knapsack teoremini, kalan kapasiteyi durum alarak aynı biçimde yazın.
+Bellman'ın derlemesi [@bellman1954], her biri bir sistemin durumunu değiştiren bir dizi kararın alındığı süreçleri ele alır. Böyle bir süreç için onun çıkardığı bir fonksiyonel denklemi bulun ve durumunu ile kararını adlandırın. Sonra @thm:dyp-knapsack teoremini, kalan kapasiteyi durum alarak aynı biçimde yazın.
 :::
 
 ::: exercise exr:dyp-wagner-paper {level=4 source=wagner1974}

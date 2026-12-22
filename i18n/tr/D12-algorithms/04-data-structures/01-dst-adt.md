@@ -11,11 +11,11 @@ Bir isim kümesini tutan program, bir ismi aramalı, bir isim eklemeli ve bir is
 ## Arayüzler ve maliyetleri
 
 ::: definition def:dst-dictionary (Soyut veri tipi ve sözlük)
-Bir durum kümesi ile bir işlem listesinin oluşturduğu bütüne **soyut veri tipi** (abstract data type) denir. Her işlem, bir yöntemle değil, sonucu ve durum üzerindeki etkisiyle verilir. Bir **sözlük** (dictionary) için durumlar, bir anahtar ile bir değerden oluşan $(k, v)$ ikililerinin sonlu $S$ kümeleridir ve her anahtar için en çok bir ikili vardır. İşlemleri şunlardır:
+Bir durum kümesi ile bir işlem listesinin oluşturduğu bütüne **soyut veri tipi** (abstract data type) denir. Her işlem, bir yöntemle değil, sonucu ve durum üzerindeki etkisiyle verilir. Bir **sözlük** (dictionary) için durumlar, bir anahtar ile bir değerden oluşan $(k, v)$ çiftlerinin sonlu $S$ kümeleridir ve her anahtar için en çok bir çift vardır. İşlemleri şunlardır:
 
-- Search($k$): $(k, v) \in S$ ise $v$ değerini döndürün, $S$ içinde $k$ anahtarlı bir ikili yoksa “yok” döndürün;
-- Insert($k, v$): $k$ anahtarlı ikili varsa onu kaldırın ve $(k, v)$ ikilisini $S$ kümesine ekleyin;
-- Delete($k$): $k$ anahtarlı ikili varsa onu kaldırın.
+- Search($k$): $(k, v) \in S$ ise $v$ değerini döndürün, $S$ içinde $k$ anahtarlı bir çift yoksa “yok” döndürün;
+- Insert($k, v$): $k$ anahtarlı çift varsa onu kaldırın ve $(k, v)$ çiftini $S$ kümesine ekleyin;
+- Delete($k$): $k$ anahtarlı çift varsa onu kaldırın.
 
 Anahtarlar tam sıralı bir kümeden geliyorsa, sıralı bir sözlükte Min, Max, Successor($k$) ve Predecessor($k$) işlemleri de bulunur.
 :::
@@ -35,11 +35,11 @@ Sonlu bir öğe kümesi saklayan ve her $v$ öğesinin tam sıralı bir kümeden
 Birleştirilebilir bir öncelik kuyruğunda Union($Q_1, Q_2$) işlemi de bulunur. Bu işlem, iki kuyruğun öğelerini içeren tek bir kuyruk döndürür.
 :::
 
-DecreaseKey, öğenin anahtarını değil, $v$ öğesinin kendisini adlandırır. Bu yüzden yapı, her öğe için tuttuğu bir işaretçi ya da indeks aracılığıyla $v$ öğesini anahtarla arama yapmadan bulabilmelidir. Bir sözlük de en küçük anahtarı bulabilir, ama bir öncelik kuyruğu bir sözlükten daha azına ihtiyaç duyar ve daha hızlı olabilir.
+DecreaseKey, öğenin anahtarını değil, $v$ öğesinin kendisini adlandırır. Bu yüzden yapı, her öğe için tuttuğu bir işaretçi ya da indis aracılığıyla $v$ öğesini anahtarla arama yapmadan bulabilmelidir. Bir sözlük de en küçük anahtarı bulabilir, ama bir öncelik kuyruğu bir sözlükten daha azına ihtiyaç duyar ve daha hızlı olabilir.
 
 ## Maliyet tablosu
 
-Aşağıdaki tablo, bu bölümün yapıları için her işlemin en kötü durum maliyetini verir. Sıralı dizi ikili aramayla arar ve yığın, Bölüm 2'deki ikili yığındır. Özet tablosunun maliyetleri, özet fonksiyonunun rastgele seçimi üzerinden beklenen maliyetlerdir. Tablo ikiye katlanarak büyüdüğü için Insert maliyetleri de amortize maliyetlerdir.
+Aşağıdaki tablo, bu bölümün yapıları için her işlemin en kötü durum maliyetini verir. Sıralı dizi ikili aramayla arar ve yığın, Bölüm 2'deki ikili yığındır. Özet tablosunun maliyetleri, özet fonksiyonunun rastgele seçimi üzerinden beklenen maliyetlerdir. Tablo ikiye katlanarak büyüdüğü için Insert maliyetleri ayrıca amortizedir.
 
 | Yapı | Search | Insert | Delete | Min | Kısım |
 | --- | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Aşağıdaki tablo, bu bölümün yapıları için her işlemin en kötü durum 
 Hiçbir yapı her sütunda en iyisi değildir. Özet tablosu en hızlı sözlüktür, ama bir sıra tutmaz, bu yüzden Min ve Successor $O(n)$ adıma mal olur. Dengeli bir ağaç, sıralı sözlüğün bütün işlemlerini $O(\log n)$ adımda verir. Bir yığın en küçüğü tek adımda bulur ve DecreaseKey işlemini $O(\log n)$ adımda yapar, ama arama yapamaz. Hangi yapının seçileceğini programın kullandığı işlemler belirler.
 
 ::: pitfall pit:dst-change-key (Saklanan bir anahtar değişmemelidir)
-Bu bölümdeki her yapı bir ikiliyi anahtarına göre yerleştirir: arama ağacı anahtarların sırasına göre, özet tablosu özet değerine göre. Bir program saklanan bir ikilinin anahtarını yerinde değiştirirse, ikili artık yanlış yerdedir. Yeni anahtar için yapılan arama başarısız olur, eski anahtar için yapılan arama da başarısız olur. Bir anahtarı değiştirmek için ikiliyi silin ve yeni anahtarla yeniden ekleyin. Öncelik kuyruğu farklıdır: DecreaseKey ayrı bir işlemdir ve öğeyi yerinden oynatır.
+Bu bölümdeki her yapı bir çifti anahtarına göre yerleştirir: arama ağacı anahtarların sırasına göre, özet tablosu özet değerine göre. Bir program saklanan bir çiftin anahtarını yerinde değiştirirse, çift artık yanlış yerdedir. Yeni anahtar için yapılan arama başarısız olur, eski anahtar için yapılan arama da başarısız olur. Bir anahtarı değiştirmek için çifti silin ve yeni anahtarla yeniden ekleyin. Öncelik kuyruğu farklıdır: DecreaseKey ayrı bir işlemdir ve öğeyi yerinden oynatır.
 :::
 
 ::: check chk:dst-adt

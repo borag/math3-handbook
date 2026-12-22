@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir program, bir sayı listesini bir bellek bloğunda tutar. Blok dolduğunda ve yeni bir sayı geldiğinde program iki kat büyük bir blok ister ve bütün sayıları bu bloğa kopyalar. @fig:amz-opening, böyle bir listeye yapılan 64 eklemenin maliyetini gösteriyor. Eklemelerin çoğu bir adım tutar, ama 2, 3, 5, 9, 17 ve 33. eklemeler bütün listeyi kopyalar ve bunların sonuncusu 33 adım tutar. Buna rağmen ilk $i$ eklemenin ortalama maliyeti hiçbir zaman 3'e ulaşmaz.
+Bir program, bir sayı listesini bir bellek bloğunda tutar. Blok dolduğunda ve yeni bir sayı geldiğinde program iki katı büyüklükte bir blok ister ve bütün sayıları bu bloğa kopyalar. @fig:amz-opening, böyle bir listeye yapılan 64 eklemenin maliyetini gösteriyor. Eklemelerin çoğu bir adım tutar, ama 2, 3, 5, 9, 17 ve 33. eklemeler bütün listeyi kopyalar ve bunların sonuncusu 33 adım tutar. Buna rağmen ilk $i$ eklemenin ortalama maliyeti hiçbir zaman 3'e ulaşmaz.
 
 ::: figure fig:amz-opening {fig=d12-amz-opening width=0.95}
 Bloğu dolduğunda iki katına çıkaran bir diziye yapılan 64 eklemenin her birinin maliyeti (üstte) ve ilk $i$ eklemenin ortalama maliyeti (altta). Bloğu dolu bulan bir ekleme bütün öğeleri kopyalar. Ortalama, 3'teki kesikli çizginin altında kalır.

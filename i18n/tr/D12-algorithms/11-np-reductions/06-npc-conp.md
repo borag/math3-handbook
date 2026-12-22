@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## coNP sınıfı
 
-Bir sertifika, evet cevabını ispatlar. CLIQUE için bir hayır cevabının, yani “$G$ çizgesinde $k$ köşeli bir klik yoktur” cevabının, açık bir kısa ispatı yoktur. Her biri eksik bir ayrıt içeren, $k$ köşeli bütün kümelerin bir listesi çok uzundur. Hayır cevapları kendi başına bir sınıf oluşturur. Bir $L$ problemi için $\overline L = \{0, 1\}^* \setminus L$ onun tümleyeni olsun.
+Bir sertifika, evet cevabını ispatlar. CLIQUE için bir hayır cevabının, yani “$G$ çizgesinde $k$ köşeli bir klik yoktur” cevabının, bariz bir kısa ispatı yoktur. $k$ köşeli bütün kümelerin, her biri için eksik olan bir ayrıtı da gösteren listesi çok uzundur. Hayır cevapları kendi başına bir sınıf oluşturur. Bir $L$ problemi için $\overline L = \{0, 1\}^* \setminus L$ onun tümleyeni olsun.
 
 ::: definition def:npc-class-conp (coNP sınıfı)
 $\overline L \in \mathrm{NP}$ olacak biçimdeki $L$ karar problemlerinin kümesine **coNP sınıfı** (class coNP) denir.
@@ -35,7 +35,7 @@ $\mathrm{P} = \mathrm{NP}$ olup olmadığı sorusuna **P-NP problemi** (P versus
 Üç sonuç, nelerin mümkün olduğunu sınırlar.
 
 - R. E. Ladner 1975'te şunu ispatladı: $\mathrm{P} \ne \mathrm{NP}$ ise NP içinde ne P'de ne de NP-tam olan problemler vardır [@ladner1975]. Yani $\mathrm{P} \ne \mathrm{NP}$ olması NP'yi iki parçaya bölmezdi.
-- T. Baker, J. Gill ve R. Solovay 1975'te, $\mathrm{P}^A = \mathrm{NP}^A$ ve $\mathrm{P}^B \ne \mathrm{NP}^B$ olacak biçimde $A$ ve $B$ kâhinlerinin var olduğunu ispatladı [@baker1975]. Burada $A$ kâhinli bir makine, bir dizginin $A$ içinde olup olmadığını tek adımda sorabilir. Her kâhinli makineler için geçerli olan bir ispat bu soruyu çözemez. Bu bölümdeki ispatların çoğu, örneğin benzetimler ve bütün sertifikalar üzerinden arama, her kâhinle geçerlidir.
+- T. Baker, J. Gill ve R. Solovay 1975'te, $\mathrm{P}^A = \mathrm{NP}^A$ ve $\mathrm{P}^B \ne \mathrm{NP}^B$ olacak biçimde $A$ ve $B$ kâhinlerinin var olduğunu ispatladı [@baker1975]. Burada $A$ kâhinli bir makine, bir dizginin $A$ içinde olup olmadığını tek adımda sorabilir. Kâhin ne olursa olsun kâhinli makineler için geçerli olan bir ispat bu soruyu çözemez. Bu bölümdeki ispatların çoğu, örneğin benzetimler ve bütün sertifikalar üzerinden arama, her kâhinle geçerlidir.
 - M. Agrawal, N. Kayal ve N. Saxena 2004'te asal sayıların P içinde olduğunu ispatladı [@agrawal2004]. Asal sayıların 1975'ten beri $\mathrm{NP} \cap \mathrm{coNP}$ içinde olduğu biliniyordu ve P içinde olduklarının ispatı yaklaşık 30 yıl daha aldı.
 
 Üçüncü sonuç, $\mathrm{NP} \cap \mathrm{coNP}$ içindeki bir problemin P içinde çıkabileceğini gösterir. İlki, $\mathrm{P} \ne \mathrm{NP}$ ise bazı problemlerin P ile NP-tam problemler arasında, ikisine de ait olmadan yer aldığını gösterir. Hangi doğal problemlerin orada yer aldığı bilinmez.

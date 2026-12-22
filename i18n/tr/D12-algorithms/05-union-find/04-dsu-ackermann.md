@@ -35,7 +35,7 @@ Her $k \geq 0$ ve $j \geq 0$ için:
 Özellik 4 için şuna bakın: $A_3(1) = A_2(A_2(1)) = A_2(7) = 2^8 \cdot 8 - 1 = 2047$ olur. Sonra $A_4(1) = A_3(A_3(1)) = A_3(2047)$ olur. Özellik 2 gereğince bu sayı en az $A_2(2047) = 2^{2048} \cdot 2048 - 1 > 2^{2048}$ kadardır.
 :::
 
-$A_4(1)$ için verilen sınır zayıftır. $A_3(2047)$, $A_2$'yi 2047'ye tam 2048 kez uygular ve her uygulama kabaca 2'yi o sayının kuvvetine yükseltir. Yani $A_4(1)$, yaklaşık 2048 tane ikiden oluşan bir kuledir. @fig:dsu-ackermann içindeki resim değerleri, bir kulenin yüksekliğini sayan yinelenen logaritma ölçeğinde ölçer. $A_0$, $A_1$ ve $A_2$ değerleri altta kalır. $A_3(j)$, $j$'nin her adımında yaklaşık bir adım yükselir ve $A_4(1)$ resmin çok üstündedir.
+$A_4(1)$ için verilen sınır zayıftır. $A_3(2047)$, $A_2$'yi 2047'ye tam 2048 kez uygular ve her uygulama kabaca 2'nin o sayıncı kuvvetini alır. Yani $A_4(1)$, yaklaşık 2048 tane ikiden oluşan bir kuledir. @fig:dsu-ackermann içindeki resim değerleri, bir kulenin yüksekliğini sayan yinelenen logaritma ölçeğinde ölçer. $A_0$, $A_1$ ve $A_2$ değerleri tabana yakın kalır. $A_3(j)$, $j$'nin her adımında yaklaşık bir adım yükselir ve $A_4(1)$ resmin çok üstündedir.
 
 ::: figure fig:dsu-ackermann {fig=d12-dsu-ackermann width=0.9}
 $k \le 3$ ve $j \le 6$ için $A_k(j)$ değerleri, $\log^{*}$ fonksiyonunun pürüzsüz bir biçimi ölçeğinde. Bu biçim, $0 < x \le 1$ için $x - 1$, $x > 1$ için ise $\log_2 x$ noktasındaki değerinin 1 fazlasıdır. Bu yüzden $t(j)$ kulesinde değeri $j$ olur. Ok, bu ölçekte 2052 civarındaki $A_4(1)$ değerini gösterir.

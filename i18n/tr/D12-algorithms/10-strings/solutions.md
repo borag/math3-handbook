@@ -129,7 +129,7 @@ Sonek dizisinin $i < j$ elemanlarındaki böyle bir çifti alın. $i$ ile $j$ ar
 :::
 
 ::: solution exr:str-kmp-paper
-Yalın önek fonksiyonuyla tek bir harf $m - 1$ bağa yol açabilir; $p = a^{m-1} b$ örüntüsünde bir c harfinde olduğu gibi. Makale fonksiyonu inceltir: $p_k = p_q$ olduğunda $k$'ye giden bağı atlar, çünkü bu karşılaştırma yine başarısız olmak zorundadır. Bu değişiklikle tek bir harfteki bağ sayısı $m$'de logaritmik olur. En kötü duruma Fibonacci kelimeleri ulaşır. Doğrudan bir sayım, $m = F_k$ harfli $f_k$ üzerinde tek bir harfin $k - 3$ bağa yol açabildiğini gösterir; bu, $\varphi = (1 + \sqrt 5)/2$ ile yaklaşık $\log_\varphi m$'dir. Toplam, @thm:str-kmp içindeki gibi hâlâ en çok $2n$'dir. İnceltme toplamı değil, tek bir harfteki gecikmeyi sınırlar.
+Yalın önek fonksiyonuyla tek bir harf $m - 1$ bağa yol açabilir; $p = a^{m-1} b$ örüntüsünde bir c harfinde olduğu gibi. Makale fonksiyonu inceltir: $p_k = p_q$ olduğunda $k$'ye giden bağı atlar, çünkü bu karşılaştırma yine başarısız olmak zorundadır. Bu değişiklikle tek bir harfteki bağ sayısı $m$'ye göre logaritmik olur. En kötü duruma Fibonacci kelimeleri ulaşır. Doğrudan bir sayım, $m = F_k$ harfli $f_k$ üzerinde tek bir harfin $k - 3$ bağa yol açabildiğini gösterir; bu, $\varphi = (1 + \sqrt 5)/2$ ile yaklaşık $\log_\varphi m$'dir. Toplam, @thm:str-kmp içindeki gibi hâlâ en çok $2n$'dir. İnceltme toplamı değil, tek bir harfteki gecikmeyi sınırlar.
 :::
 
 ::: solution exr:str-fine-wilf-paper
@@ -143,7 +143,7 @@ $L$ ve $R$, $p$'nin aralığın sol ve sağ ucundaki soneklerle ortak öneklerin
 :::
 
 ::: solution exr:str-kasai-paper
-En az iki kez geçen $\ell$ uzunluğunda bir faktör, komşular arasındaki her lcp değerinin en az $\ell$ olduğu, en az iki ardışık sonekten oluşan maksimal bir bloğun ortak önekidir. Yani $\ell$ için sayı, $\mathrm{lcp}[i] \ge \ell$ olan ardışık $i \ge 1$ indekslerinden oluşan maksimal koşuların sayısıdır. Bir koşu ancak ve ancak $\mathrm{lcp}[i - 1] < \ell \le \mathrm{lcp}[i]$ ise $i$'de başlar. Böylece her $i \ge 1$, $\ell = \mathrm{lcp}[i - 1] + 1, \dots, \mathrm{lcp}[i]$ sayılarına 1 ekler. Bir fark dizisi bu aralıkları $O(n)$ adımda toplar. Makalede koşular sonek ağacının iç düğümleridir ve bir yığıt onları yapraklardan yukarı doğru dolaşır.
+En az iki kez geçen $\ell$ uzunluğunda bir faktör, komşular arasındaki her lcp değerinin en az $\ell$ olduğu, en az iki ardışık sonekten oluşan maksimal bir bloğun ortak önekidir. Yani $\ell$ için sayı, $\mathrm{lcp}[i] \ge \ell$ olan ardışık $i \ge 1$ indislerinden oluşan maksimal koşuların sayısıdır. Bir koşu ancak ve ancak $\mathrm{lcp}[i - 1] < \ell \le \mathrm{lcp}[i]$ ise $i$'de başlar. Böylece her $i \ge 1$, $\ell = \mathrm{lcp}[i - 1] + 1, \dots, \mathrm{lcp}[i]$ sayılarına 1 ekler. Bir fark dizisi bu aralıkları $O(n)$ adımda toplar. Makalede koşular sonek ağacının iç düğümleridir ve bir yığıt onları yapraklardan yukarı doğru dolaşır.
 :::
 
 ::: solution exr:str-karp-rabin-paper

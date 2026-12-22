@@ -47,7 +47,7 @@ Bir makine, uzunluğu $n$ olan girdilerde en çok $p(n)$ hücreye uğruyorsa pol
 :::
 
 ::: exercise exr:npc-p-np-conp {level=3}
-$\mathrm{P} = \mathrm{NP}$ ise $\mathrm{NP} = \mathrm{coNP}$ olduğunu gösterin. Ayrıca bir NP-tam problem coNP içindeyse $\mathrm{NP} = \mathrm{coNP}$ olduğunu gösterin.
+$\mathrm{P} = \mathrm{NP}$ ise $\mathrm{NP} = \mathrm{coNP}$ olduğunu gösterin. Ayrıca en az bir NP-tam problem coNP içindeyse $\mathrm{NP} = \mathrm{coNP}$ olduğunu gösterin.
 :::
 
 ::: exercise exr:npc-halting {level=3}
@@ -67,7 +67,7 @@ Ladner [@ladner1975], $\mathrm{P} \ne \mathrm{NP}$ olduğunda NP içinde olup ne
 :::
 
 ::: exercise exr:npc-fortnow-paper {level=4 source=fortnow2009}
-Fortnow [@fortnow2009], $\mathrm{P} = \mathrm{NP}$ olan bir dünyayı ve $\mathrm{P} \ne \mathrm{NP}$ olduğunu ispatlamak için karşılaşılan engelleriyle birlikte birkaç yaklaşımı anlatır. O dünyaya ilişkin anlatımını özetleyin, yaklaşımları ve her birinin neden başarılı olamadığını sıralayın. Bunlardan hangileri @sec:npc-conp içindeki Baker, Gill ve Solovay engeliyle karşılaşır?
+Fortnow [@fortnow2009], $\mathrm{P} = \mathrm{NP}$ olan bir dünyayı ve $\mathrm{P} \ne \mathrm{NP}$ olduğunu ispatlamaya yönelik birkaç yaklaşımı, karşılaştıkları engellerle birlikte anlatır. O dünyaya ilişkin anlatımını özetleyin, yaklaşımları ve her birinin neden başarılı olamadığını sıralayın. Bunlardan hangileri @sec:npc-conp içindeki Baker, Gill ve Solovay engeliyle karşılaşır?
 :::
 
 ::: exercise exr:npc-adder-compute {level=2 compute=true}

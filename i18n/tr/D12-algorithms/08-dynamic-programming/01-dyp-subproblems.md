@@ -70,13 +70,13 @@ Bu bölümün çoğu problemi en iyi bir çözüm ister: değeri en büyük bir 
 
 Aşağıdaki her kısım aynı planı izler.
 
-1. Alt problemleri tanımlayın, genellikle bir önek uzunluğu ya da bir indeks aralığı gibi birkaç tam sayıyla.
+1. Alt problemleri tanımlayın, genellikle bir önek uzunluğu ya da bir indis aralığı gibi birkaç tam sayıyla.
 2. İndirgeme bağıntısını yazın ve onu optimal alt yapıyla ve bir çözümün bir parçasını değiştirerek ispatlayın.
 3. Tabloyu, her elemanın yalnızca önceki elemanları kullandığı bir sırayla doldurun.
 4. Yalnızca değeri değil, bir çözümü de bulmak için tabloda geriye doğru yürüyün.
 5. Maliyeti @prop:dyp-memo-cost ile sınırlayın.
 
-@sec:dyp-shortest-paths optimal alt yapıya optimallik ilkesi adıyla geri döner. Ayrıca bu özelliğin sağlanmadığı, dolayısıyla bu biçimde bir özyinelemenin bulunmadığı bir problem de verir.
+@sec:dyp-shortest-paths optimal alt yapıya optimallik ilkesi adıyla geri döner. Ayrıca bu özelliğin sağlanmadığı, dolayısıyla bu biçimde bir indirgeme bağıntısının bulunmadığı bir problem de verir.
 
 ::: check chk:dyp-subproblems
 1. `FibNaive` $n = 10$ için kaç çağrı yapar ve `FibTable` kaç toplama yapar?

@@ -46,7 +46,7 @@ Kelime RAM'in tam sayıları en çok $w$ bit uzunluğundadır. $m$ bitlik bir ta
 
 ## Sözde kod
 
-Bu kitabın algoritmaları D1'in biçiminde, numaralı satırlarla yazılır. “$x = y$ yapın” metni $x$ değişkenine $y$ değerini verir ve bir döngünün tekrarladığı satırlar girintilidir. Sözde kodda diziler 1'den indekslenir, yani $a[1..n]$ dizisinin öğeleri $a[1], \dots, a[n]$ olur. Go programları, Go'nun yaptığı gibi, onları 0'dan indeksler. Sözde kodun her satırı, başka bir algoritmayı çağırmıyorsa ya da bir aralık üzerinde döngü yapmıyorsa, $O(1)$ adım tutar. Bölümün her Go programında adımlarını sayan bir `Steps` alanı ya da sonucu vardır; böylece testler sayılan maliyeti ispatlanan sınırla karşılaştırabilir.
+Bu kitabın algoritmaları D1'in biçiminde, numaralı satırlarla yazılır. “$x = y$ yapın” metni $x$ değişkenine $y$ değerini verir ve bir döngünün tekrarladığı satırlar girintilidir. Sözde kodda diziler 1'den indislenir, yani $a[1..n]$ dizisinin öğeleri $a[1], \dots, a[n]$ olur. Go programları, Go'nun yaptığı gibi, onları 0'dan indisler. Sözde kodun her satırı, başka bir algoritmayı çağırmıyorsa ya da bir aralık üzerinde döngü yapmıyorsa, $O(1)$ adım tutar. Bölümün her Go programında adımlarını sayan bir `Steps` alanı ya da sonucu vardır; böylece testler sayılan maliyeti ispatlanan sınırla karşılaştırabilir.
 
 ::: check chk:amz-ram
 1. İlk paragraftaki toplamda her okumadan önce bir adım daha $a[i]$ adresini hesaplar ve iki adım başlangıçta $s$ ile $i$ değerlerini ayarlar. Toplamın maliyeti kaç adımdır?

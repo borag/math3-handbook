@@ -83,7 +83,7 @@ Bir ligde her maç, iki takımdan birine bir galibiyet verir. $i$ takımının �
 - böyle her maçın galibi için, kapasitesi $\infty$ olan $(\{i, j\}, i)$ ve $(\{i, j\}, j)$;
 - kapasitesi $W - w_i$, yani $i$ takımının daha ekleyebileceği galibiyet sayısı olan $(i, t)$.
 
-$s$'deki bütün yayları dolduran tam değerli bir akış, kalan her maça bir galip atar ve her $i$ takımını en çok $W$ galibiyette tutar. Tersine, maçların böyle sonuçları böyle bir akış verir. Bu yüzden $k$ takımı ancak ve ancak en büyük akışın değeri $\sum_{\{i, j\}} g_{ij}$ ise ligi birinci ya da birincilikle berabere bitirebilir. B. L. Schwartz bu yöntemi 1966'da verdi [@schwartz1966]. Bir en küçük kesim, bir takımın neden elendiğini de açıklar. Kesimin $S$ tarafı, kendi aralarındaki maçlar onlara ortalamada $W$'den çok galibiyet veren bir $R$ takım kümesini gösterir (@exr:flw-elimination).
+$s$'deki bütün yayları dolduran tam değerli bir akış, kalan her maça bir galip atar ve her $i$ takımını en çok $W$ galibiyette tutar. Tersine, maçların böyle sonuçları böyle bir akış verir. Bu yüzden $k$ takımı ancak ve ancak en büyük akışın değeri $\sum_{\{i, j\}} g_{ij}$ ise ligi birinci sırada ya da birinciliği paylaşarak bitirebilir. B. L. Schwartz bu yöntemi 1966'da verdi [@schwartz1966]. Bir en küçük kesim, bir takımın neden elendiğini de açıklar. Kesimin $S$ tarafı, kendi aralarındaki maçlar onlara ortalamada $W$'den çok galibiyet veren bir $R$ takım kümesini gösterir (@exr:flw-elimination).
 
 ::: check chk:flw-applications
 1. Yönlü bir çizgenin yayları $sa$, $sb$, $ab$, $at$, $bt$'dir. $s$'den $t$'ye giden yay ayrık yolların en büyük sayısını ve bütün yolları kesen, aynı büyüklükte bir yay kümesini bulun.

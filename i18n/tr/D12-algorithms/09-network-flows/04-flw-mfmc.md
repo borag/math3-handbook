@@ -16,7 +16,7 @@ Kapasiteler hangi gerçek sayılar olursa olsun bir en büyük akış vardır. A
 Bir $N$ ağındaki bir $f$ akışı için şu üç koşul denktir.
 
 1. $f$ bir en büyük akıştır.
-2. Artık $N_f$ ağında $s$'den $t$'ye giden bir yol yoktur.
+2. $N_f$ artık ağında $s$'den $t$'ye giden bir yol yoktur.
 3. $|f| = c(S, T)$ olan bir $(S, T)$ kesimi vardır.
 
 Özellikle, bir akışın en büyük değeri bir kesimin en küçük kapasitesine eşittir.

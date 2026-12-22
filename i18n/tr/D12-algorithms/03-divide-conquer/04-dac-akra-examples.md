@@ -9,7 +9,7 @@ reviewed_by: ""
 @thm:dac-akra-bazzi teoremini kullanmak için $p$ üssünü bulun, integrali hesaplayın ve $x^p$ ile çarpın. Üs çoğu zaman $p = 1$ gibi bir tahminle bulunur ve $\varphi(p) - 1$ ifadesinin işareti, gerçek $p$ değerinin tahminin hangi yanında olduğunu söyler. $g(x) = x^c$ için integral üç duruma ayrılır ve bunlar ana teoremin üç durumudur.
 
 ::: example ex:dac-median-recurrence
-Ortancaların ortancası: $T(x) = T(x/5) + T(7x/10) + x$. $p = 1$ için $\varphi(1) = \frac15 + \frac{7}{10} = \frac{9}{10} < 1$ olur ve $\varphi$ azalandır, bu yüzden $p < 1$. Sayısal bir çözüm $p \approx 0.840$ verir. Sonra
+Ortancaların ortancası: $T(x) = T(x/5) + T(7x/10) + x$. $p = 1$ için $\varphi(1) = \frac15 + \frac{7}{10} = \frac{9}{10} < 1$ olur ve $\varphi$ azalandır, bu yüzden $p < 1$. Sayısal bir çözüm $p \approx 0.840$ verir. O zaman
 $$
 \int_1^x \frac{u}{u^{p+1}} \, du = \int_1^x u^{-p} \, du = \frac{x^{1-p} - 1}{1 - p} ,
 $$

@@ -27,7 +27,7 @@ example (l : List ℕ) : l.mergeSort.SortedLE :=
   List.sortedLE_mergeSort
 ```
 
-`List.perm_insertionSort`, `List.pairwise_insertionSort`, `List.mergeSort_perm` ve `List.sortedLE_mergeSort` adları kütüphane teoremleridir. Bunlar, D1'deki @prop:asy-insertion-correct ve @thm:merge-sort-correct sonuçlarını doğal sayı listeleri için ispatlar. `List.mergeSort` fonksiyonu sıralamayı bir Boole fonksiyonu olarak alır ve varsayılan olarak `≤` kullanır. `List.pair_sublist_mergeSort` kütüphane teoremi, fonksiyonun kararlı olduğunu söyler: girdide `a`, `b`'den önce geliyorsa ve `a ≤ b` ise, sonuçta da `a`, `b`'den önce gelir.
+`List.perm_insertionSort`, `List.pairwise_insertionSort`, `List.mergeSort_perm` ve `List.sortedLE_mergeSort` adları kütüphane teoremleridir. Bunlar, D1'deki @prop:asy-insertion-correct ve @thm:merge-sort-correct sonuçlarını doğal sayı listeleri için ispatlar. `List.mergeSort` fonksiyonu sıralama bağıntısını bir Boole fonksiyonu olarak alır ve varsayılan olarak `≤` kullanır. `List.pair_sublist_mergeSort` kütüphane teoremi, fonksiyonun kararlı olduğunu söyler: girdide `a`, `b`'den önce geliyorsa ve `a ≤ b` ise, sonuçta da `a`, `b`'den önce gelir.
 
 ## İnversiyonlar
 

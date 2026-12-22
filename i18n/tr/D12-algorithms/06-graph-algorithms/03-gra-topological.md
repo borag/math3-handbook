@@ -84,7 +84,7 @@ Kuyruğun yerine bir yığıt ya da bir yığın kullanılabilir. Her seçim bir
 
 ## Döngüsüz çizgelerde yollar
 
-Yollarla ilgili birçok soru döngüsüz bir çizgede kolaydır, çünkü bir topolojik sıra, bir programın her köşeyi bütün giriş komşularından sonra işlemesini sağlar. Bu bir dinamik programdır ve C8 yöntemi genel olarak geliştirir.
+Yollarla ilgili birçok soru döngüsüz bir çizgede kolaydır, çünkü bir topolojik sıra, bir programın her köşeyi bütün giriş komşularından sonra işlemesini sağlar. Bu bir dinamik programdır ve Bölüm 8 bu yöntemi genel olarak geliştirir.
 
 ::: algorithm alg:gra-dag-paths (Döngüsüz bir çizgede s'den başlayan yollar)
 Girdi: $w(u, v)$ ağırlıklı döngüsüz bir çizge, bir topolojik sıra ve bir $s$ köşesi.

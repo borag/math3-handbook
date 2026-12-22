@@ -63,7 +63,7 @@ c.bits[i] = true // the lowest zero becomes a one
 
 Paketin testi, her $n \le 10^5$ için kesin $2n - s(n)$ sayısını kontrol eder.
 
-## Çoklu çıkarma (multipop) işlemli bir yığıt
+## Çoklu çekme (multipop) işlemli bir yığıt
 
 Bir yığıtın itme (push) ve çekme (pop) işlemleri vardır; üçüncü bir işlem olan multipop($k$) ise $\min(k, \text{büyüklük})$ öğe çeker. İtme ve çekme 1 tutar, multipop($k$) ise çektiği öğe sayısı kadar tutar. $m - 1$ itmeden sonra tek bir multipop $m - 1$ tutabilir, bu yüzden tek bir işlem için sınır yaklaşık $m$'dir.
 
@@ -73,7 +73,7 @@ Boş bir yığıtla başlayın ve herhangi $m$ işlem yapın. Her öğe, itildik
 
 ## Dinamik dizi
 
-Öğelerini sabit bir $c$ büyüklüğündeki bir bellek bloğunda tutan ve blok dolduğunda büyüyen yapıya **dinamik dizi** (dynamic array) denir; $c$ sayısı dizinin kapasitesidir. Dolu bir bloğa yapılan ekleme, iki kat büyüklükte yeni bir blok ister ve $n$ öğeyi ona kopyalar. Silme, son öğeyi alır ve dörtte birinden az dolu olan bir blok yarıya indirilir. Yazılan ya da kopyalanan her öğe için bir adım sayarız, yeni blok istemek için ise hiçbir şey saymayız. Bu istek, kelime RAM üzerinde $O(1)$ adım tutar ve bir yazma ile birlikte gelir, bu yüzden sayımı en çok sabit bir çarpanla değiştirir.
+Öğelerini sabit bir $c$ büyüklüğündeki bir bellek bloğunda tutan ve blok dolduğunda büyüyen yapıya **dinamik dizi** (dynamic array) denir; $c$ sayısı dizinin kapasitesidir. Dolu bir bloğa yapılan ekleme, iki katı büyüklükte yeni bir blok ister ve $n$ öğeyi ona kopyalar. Silme, son öğeyi alır ve dörtte birinden az dolu olan bir blok yarıya indirilir. Yazılan ya da kopyalanan her öğe için bir adım sayarız, yeni blok istemek için ise hiçbir şey saymayız. Bu istek, kelime RAM üzerinde $O(1)$ adım tutar ve bir yazma ile birlikte gelir, bu yüzden sayımı en çok sabit bir çarpanla değiştirir.
 
 ::: algorithm alg:amz-dynamic-array (Dinamik dizi)
 Girdi: $A[1], \dots, A[n]$ öğelerini tutan bir $A[1..c]$ bloğu; başlangıçta $c = n = 0$.

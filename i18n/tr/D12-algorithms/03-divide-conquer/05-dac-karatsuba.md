@@ -66,7 +66,7 @@ $s = 1$ iken @alg:dac-karatsuba, $n = 2^k$ için tam $3^k = n^{\log_2 3}$ basama
 Algoritma, ortadaki terim özdeşliğinden $n$ üzerinde güçlü tümevarımla doğrudur. $n = 2^k$ için basamak çarpımı sayısına $K(n)$ deyin. O zaman $K(1) = 1$ ve $K(2^k) = 3K(2^{k-1})$ olur, bu yüzden $K(2^k) = 3^k$ ve $3^k = 2^{k \log_2 3} = n^{\log_2 3}$ bulunur. Her $n$ için adımlar $T(n) = T(\lfloor n/2 \rfloor) + 2T(\lceil n/2 \rceil) + \Theta(n)$ bağıntısını sağlar, çünkü toplamalar, çıkarmalar ve kaydırmalar $\Theta(n)$ adım alır. Bu, tavanlı bir Akra-Bazzi indirgeme bağıntısıdır ve $\sum_i a_i b_i^p = 3 \cdot 2^{-p}$ olur. Böylece $p = \log_2 3$ bulunur ve @thm:dac-akra-bazzi teoremindeki integral, @ex:dac-master-case içindeki gibi sınırlıdır.
 :::
 
-@fig:dac-karatsuba iki sayımı karşılaştırıyor. $n = 1024$ için okul yöntemi 1 048 576 basamak çarpımı, Karatsuba yöntemi 59 049 basamak çarpımı yapar; bu yaklaşık 18 kat az demektir. Her çağrı toplamalar da yapar ve bunlar gerçek maliyeti çarpım sayısından büyük kılar. $s = 32$ ile Go paketinde yöntem, $10^4$ tabanında yaklaşık 256 basamaktan sonra okul yöntemini geçer.
+@fig:dac-karatsuba iki sayımı karşılaştırıyor. $n = 1024$ için okul yöntemi 1 048 576 basamak çarpımı, Karatsuba yöntemi 59 049 basamak çarpımı yapar; bu, yaklaşık 18'de biridir. Her çağrı toplamalar da yapar ve bunlar gerçek maliyeti çarpım sayısından büyük kılar. $s = 32$ ile Go paketinde yöntem, $10^4$ tabanında yaklaşık 256 basamaktan sonra okul yöntemini geçer.
 
 ::: figure fig:dac-karatsuba {fig=d12-dac-karatsuba width=0.7}
 Okul yönteminin basamak çarpımları $n^2$ ve Karatsuba yönteminin basamak çarpımları, $n = 2^k$ için $3^k$; logaritmik ölçeklerle. Doğruların eğimleri 2 ve $\log_2 3 \approx 1.585$'tir ve $n = 1024$ için aralarındaki oran yaklaşık 18'dir.
@@ -74,7 +74,7 @@ Okul yönteminin basamak çarpımları $n^2$ ve Karatsuba yönteminin basamak ç
 
 ## Üç çarpımın ötesi
 
-A. L. Toom 1963'te her sayıyı üç parçaya böldü [@knuth1997, Kısım 4.3.3]. Parçalar, çarpımı 4. dereceden olan iki 2. dereceden polinomun katsayılarıdır. @sec:dac-point-value kısmının gösterdiği gibi çarpımın beş değeri onu belirler ve her değer, $n/3$ büyüklüğündeki sayıların bir çarpımıdır. Böylece $T(n) = 5T(n/3) + O(n)$ olur ve $\log_3 5 \approx 1.465$ ile $T(n) = \Theta(n^{\log_3 5})$ bulunur. $k$ parça ile $2k - 1$ çarpım, $\log_k(2k - 1)$ üssünü verir. Bu üs $k$ büyüdükçe 1'e yaklaşır ama toplamaların maliyeti $k$ ile artar.
+A. L. Toom 1963'te her sayıyı üç parçaya böldü [@knuth1997, Kısım 4.3.3]. Parçalar, çarpımı 4. dereceden olan iki 2. dereceden polinomun katsayılarıdır. @sec:dac-point-value kısmının gösterdiği gibi çarpımın beş değeri onu belirler ve her değer, $n/3$ büyüklüğündeki sayıların bir çarpımıdır. Böylece $T(n) = 5T(n/3) + O(n)$ olur ve $\log_3 5 \approx 1.465$ ile $T(n) = \Theta(n^{\log_3 5})$ bulunur. $k$ parça ile $2k - 1$ çarpım, $\log_k(2k - 1)$ üssünü verir. Bu üs $k$ büyüdükçe 1'e yakınsar ama toplamaların maliyeti $k$ ile artar.
 
 A. Schönhage ve V. Strassen 1971'de $O(n \log n \log \log n)$ bit işlemiyle çarptı [@schonhage1971]. Yöntemleri, @sec:dac-fft kısmındaki hızlı Fourier dönüşümünü kullanır. D. Harvey ve J. van der Hoeven 2021'de $O(n \log n)$ bit işlemine ulaştı [@harvey2021]. @fig:dac-multiplication-history üsleri yıllara göre gösteriyor.
 

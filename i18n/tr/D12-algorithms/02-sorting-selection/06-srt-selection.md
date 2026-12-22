@@ -175,7 +175,7 @@ Dokuz beşli grupta kırk beş anahtar. Her sütun sıralı bir gruptur ve sütu
 :::
 
 ::: proof
-Yöntem doğrudur, çünkü rankı en çok $\ell$ olan anahtarlar $x$'ten küçüktür, rankı $\ell + 1$ ile $\ell + e$ arasında olanlar $x$'e eşittir, diğerleri $x$'ten büyüktür.
+Yöntem doğrudur, çünkü rankı en çok $\ell$ olan anahtarlar $x$'ten küçüktür, rankı $\ell + 1$'den $\ell + e$'ye kadar olanlar $x$'e eşittir, diğerleri $x$'ten büyüktür.
 
 $m = \lceil n/5 \rceil$ olsun. Ortancalardan en az $\lceil m/2 \rceil$ tanesi en çok $x$'tir. $x$'in grubunu ve kısa ise son grubu dışarıda bırakın. Ortancası en çok $x$ olan her diğer grubun, en çok $x$ olan üç anahtarı vardır: ortanca ve altındaki iki anahtar. Yani en az $3(\lceil m/2 \rceil - 2) \ge 3n/10 - 6$ anahtar en çok $x$'tir ve $g \le 7n/10 + 6$. Aynı biçimde $\ell \le 7n/10 + 6$.
 

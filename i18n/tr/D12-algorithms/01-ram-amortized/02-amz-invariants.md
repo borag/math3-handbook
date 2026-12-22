@@ -26,7 +26,7 @@ Geçiş sayısı üzerinden tümevarımla, değişmez her geçişten sonra doğr
 Algoritmanın değişkenlerinin, değerleri $\mathbb{N}$ içinde olan ve döngüden her geçişin değerini küçülttüğü bir $V$ fonksiyonuna döngünün bir **döngü varyantı** (loop variant) denir.
 :::
 
-$V$'nin ilk geçişten önceki değeri $V_0$ ise, $k$ geçişten sonra değeri en çok $V_0 - k$ olur. $V \geq 0$ olduğundan döngü en çok $V_0$ geçiş yapar. Bir doğal sayı sonsuza kadar azalamaz ve bütün argüman budur. Bir varyant çoğu zaman maliyet için de bir sınır verir. $V$ her geçişte en az yarıya düşerse, döngü $V \geq 1$ iken en çok $\lfloor \log_2 V_0 \rfloor + 1$ geçiş yapar.
+$V$'nin ilk geçişten önceki değeri $V_0$ ise, $k$ geçişten sonra değeri en çok $V_0 - k$ olur. $V \geq 0$ olduğundan döngü en çok $V_0$ geçiş yapar. Bir doğal sayı sonsuza kadar azalamaz ve bütün argüman budur. Bir varyant çoğu zaman maliyet için de bir sınır verir. $V$'nin değeri her geçişte yarısına ya da daha azına inerse, döngü $V \geq 1$ iken en çok $\lfloor \log_2 V_0 \rfloor + 1$ geçiş yapar.
 
 Öklid algoritması (@alg:euclid), $b \neq 0$ iken $(a, b)$ ikilisini $(b, a \bmod b)$ ile değiştirir. Değişmezi, $(a_0, b_0)$ girdisi için $\gcd(a, b) = \gcd(a_0, b_0)$ eşitliğidir ve F1 bunu @thm:euclid-algorithm ile ispatlamıştı. Varyantı $b$'dir.
 
@@ -40,7 +40,7 @@ Bir geçiş $b$'yi $a \bmod b$ ile değiştirir ve $b \geq 1$ iken $a \bmod b < 
 
 $(89, 55)$ için döngü 9 geçiş yapar ve sınır $2 \cdot 5 + 2 = 12$'dir. @sec:amz-lean bu geçişleri Lean ile sayar.
 
-İkili arama (@alg:binary-search) için değişmez şudur: “$x$ listedeyse, $a_{\mathit{lo}}, \dots, a_{\mathit{hi}-1}$ arasındadır”. Varyantı, geriye kalan aralığın uzunluğu olan $\mathit{hi} - \mathit{lo}$'dur. Her geçiş ya bir sonuç döndürür ya da bu uzunluğu en çok yarısına indirir ve @prop:asy-binary-search bunu $\lfloor \log_2 n \rfloor + 1$ sınırına çevirmişti.
+İkili arama (@alg:binary-search) için değişmez şudur: “$x$ listedeyse, $a_{\mathit{lo}}, \dots, a_{\mathit{hi}-1}$ arasındadır”. Varyantı, geriye kalan aralığın uzunluğu olan $\mathit{hi} - \mathit{lo}$'dur. Her geçiş ya bir sonuç döndürür ya da bu uzunluğu yarısına ya da daha azına indirir ve @prop:asy-binary-search bunu $\lfloor \log_2 n \rfloor + 1$ sınırına çevirmişti.
 
 ::: pitfall pit:amz-no-progress (İlerleme yapmayan bir geçiş)
 İkili aramayı, $\mathit{lo}$ değerini $\mathit{mid} + 1$ yerine $\mathit{mid}$ yapacak biçimde değiştirin. Değişmez yine korunur, ama $\mathit{hi} - \mathit{lo}$ artık bir varyant değildir. $\mathit{lo} = 0$, $\mathit{hi} = 1$ ve $a_0 < x$ için $\mathit{mid} = 0$ bulunur ve döngü sonsuza kadar yeniden $\mathit{lo} = 0$ atar. Döngünün her dalının varyantı küçülttüğünü, en küçük değerlerde de kontrol edin.
@@ -61,7 +61,7 @@ Girdi: kırmızı, beyaz ve mavi renklerinden oluşan bir $a[1..n]$ dizisi.
 :::
 
 ::: figure fig:amz-dutch-flag {fig=d12-amz-dutch-flag width=0.9}
-R B W W R B W R B W R W sırasında, 12 geçişin 5'inden sonra @alg:amz-dutch-flag algoritmasının değişmezi. $\mathit{lo}$'dan önceki hücreler kırmızı, $\mathit{lo}$ ile $\mathit{mid} - 1$ arasındaki hücreler beyaz, $\mathit{mid}$ ile $\mathit{hi}$ arasındaki hücreler bilinmiyor (gri) ve $\mathit{hi}$'dan sonraki hücreler mavidir.
+R B W W R B W R B W R W sırasında, 12 geçişin 5'inden sonra @alg:amz-dutch-flag algoritmasının değişmezi. $\mathit{lo}$'dan önceki hücreler kırmızı, $\mathit{lo}$'dan $\mathit{mid} - 1$'e kadar olan hücreler beyaz, $\mathit{mid}$'den $\mathit{hi}$'ya kadar olan hücreler bilinmiyor (gri) ve $\mathit{hi}$'dan sonraki hücreler mavidir.
 :::
 
 ::: example ex:amz-flag (Bayrak algoritması doğrudur)

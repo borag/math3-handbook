@@ -56,7 +56,7 @@ Aralıklar $1: [1, 12]$, $3: [2, 9]$, $2: [3, 8]$, $6: [4, 7]$, $5: [5, 6]$ ve $
 :::
 
 ::: solution exr:gra-topo-hand
-$a$'dan başlayan arama $g, e, c, a$ sırasıyla biter, $b$'den başlayan arama ise $f, d, b$ sırasıyla biter. Bitiş zamanlarının azalan sırası $b, d, f, a, c, e, g$'dir. @alg:gra-kahn, $a, b$ kuyruğuyla başlar ve $a, b, c, d, e, f, g$ çıktısını verir.
+$a$'dan başlayan arama $g, e, c, a$ köşelerini, $b$'den başlayan arama ise $f, d, b$ köşelerini bu sırayla bitirir. Bitiş zamanlarının azalan sırası $b, d, f, a, c, e, g$'dir. @alg:gra-kahn, $a, b$ kuyruğuyla başlar ve $a, b, c, d, e, f, g$ çıktısını verir.
 :::
 
 ::: solution exr:gra-bellman-ford-hand
@@ -70,7 +70,7 @@ Geçiş 1, $D(a) = 4$, $D(b) = 2$, $D(c) = 6$ verir, sonra $b$ üzerinden $D(a) 
 :::
 
 ::: solution exr:gra-acyclic-induction
-$G$ döngüsüz olsun. Herhangi bir köşeden başlayın ve yayları izleyin. Hiçbir köşe kuyu değilse yürüyüş hiç durmaz, bu yüzden bir köşe tekrar eder. Bir köşenin iki ziyareti arasındaki kapalı yürüyüş bir döngü içerir, bu yanlıştır. Yani $G$'nin bir $t$ kuyusu vardır. $G - t$ çizgesi döngüsüzdür, bu yüzden $n$ üzerinden tümevarımla bir topolojik sırası vardır. $t$'yi sona koyun. O zaman $t$'ye giren her yay ileri gider ve $t$'den hiçbir yay çıkmaz.
+$G$ döngüsüz olsun. Herhangi bir köşeden başlayın ve yayları izleyin. Hiçbir köşe kuyu değilse yürüyüş hiç durmaz, bu yüzden bir köşe tekrar eder. Bu köşenin iki ziyareti arasındaki kapalı yürüyüş bir döngü içerir, bu yanlıştır. Yani $G$'nin bir $t$ kuyusu vardır. $G - t$ çizgesi döngüsüzdür, bu yüzden $n$ üzerinden tümevarımla bir topolojik sırası vardır. $t$'yi sona koyun. O zaman $t$'ye giren her yay ileri gider ve $t$'den hiçbir yay çıkmaz.
 
 Tersine, bir topolojik sırada her yay daha sonraki bir yere gider. Bir döngü boyunca yerler baştan sona artardı, bu imkânsızdır.
 :::
@@ -98,7 +98,7 @@ Her görev için bir köşe, bir başlangıç $s$ ve bir bitiş $t$ alın. Ağı
 :::
 
 ::: solution exr:gra-shortest-cycle
-$v$'den geçen bir döngü, $v$'den bir $u$'ya giden bir yolun ardından gelen bir $(u, v)$ yayıdır. $v$'den Dijkstra algoritmasını çalıştırın ve $v$'ye giren yaylar üzerinden en küçük $\delta(v, u) + w(u, v)$ değerini alın. Bu $O((n + m) \log n)$ adım sürer. Çizgenin en kısa döngüsü için bunu her $v$ için $O(n (n + m) \log n)$ adımda yapın. Bütün ağırlıklar 1 olduğunda Dijkstra algoritmasının yerine genişlik öncelikli arama gelir ve sınır $O(n (n + m))$ olur.
+$v$'den geçen bir döngü, $v$'den bir $u$'ya giden bir yol ile onu izleyen bir $(u, v)$ yayından oluşur. $v$'den Dijkstra algoritmasını çalıştırın ve $v$'ye giren yaylar üzerinden en küçük $\delta(v, u) + w(u, v)$ değerini alın. Bu $O((n + m) \log n)$ adım sürer. Çizgenin en kısa döngüsü için bunu her $v$ için $O(n (n + m) \log n)$ adımda yapın. Bütün ağırlıklar 1 olduğunda Dijkstra algoritmasının yerine genişlik öncelikli arama gelir ve sınır $O(n (n + m))$ olur.
 :::
 
 ::: solution exr:gra-white-path
@@ -124,7 +124,7 @@ $\mathrm{visit}(r)$ bittiğinde, yığıtta $r$'nin üstündeki köşeler $r$'de
 
 ::: solution exr:gra-two-sat
 1. $(a \lor b)$ tümcesi $(\lnot a, b)$ ve $(\lnot b, a)$ yaylarını verir. Yani çizgede her $(x, y)$ yayıyla birlikte $(\lnot y, \lnot x)$ yayı da vardır. $a$'dan $b$'ye giden bir yolu ters çevirin ve her literali değilleyin: bu, $\lnot b$'den $\lnot a$'ya giden bir yoldur.
-2. Bir çözümde $(\lnot a, b)$ yayı doğru bir literalden doğru bir literale gider, bu yüzden doğru bir literalin ulaştığı her literal doğrudur. $x_i$ ve $\lnot x_i$ birbirine ulaşırsa, ikisinden doğru olan diğerini doğru yapar, bu imkânsızdır.
+2. Bir çözümde her $(\lnot a, b)$ yayı doğru bir literalden doğru bir literale gider, bu yüzden doğru bir literalin ulaştığı her literal doğrudur. $x_i$ ve $\lnot x_i$ birbirine ulaşırsa, ikisinden doğru olan diğerini doğru yapar, bu imkânsızdır.
 3. Bileşenlerin $c$ numaraları topolojik sırada olsun, yani her $(x, y)$ yayı için $c(x) \le c(y)$. Bir $a$ literali, $c(a) > c(\lnot a)$ olduğunda doğrudur ve bu her değişkeni belirler, çünkü $x_i$ ve $\lnot x_i$ farklı bileşenlerdedir. $(a \lor b)$ tümcesi yanlış olsun, yani $c(a) < c(\lnot a)$ ve $c(b) < c(\lnot b)$. $(\lnot a, b)$ ve $(\lnot b, a)$ yayları $c(\lnot a) \le c(b)$ ve $c(\lnot b) \le c(a)$ verir. Yani $c(a) < c(\lnot a) \le c(b) < c(\lnot b) \le c(a)$ olur, bu yanlıştır.
 :::
 

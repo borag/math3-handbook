@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, kitabın D1 Ayrık Matematik, P1 Olasılık, N1 Analiz, F1 İspatlar ve okul matematiğinden kullandığı becerileri denetler. 15 soru içerir. Soruları kalemle ve bilgisayarsız çözün. Çoğu kişi için yaklaşık 40 dakika yeterlidir. Cevaplar kitabın sonunda, @sec:d12-answers kısmındadır ve her cevap, becerinin öğretildiği kısmı belirtir.
 
-12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabında belirtilen kısmı okuyun. 1 ile 4 arasındaki sorular ve 6. soru Bölüm 1'den itibaren gereklidir. 5. soru Bölüm 2 için, 7 ile 9 arasındaki sorular Bölüm 4, 6 ve 9 için, 10. soru Bölüm 5 ve 7 için, 11. soru Bölüm 9 için gereklidir. 12 ile 14 arasındaki sorular Bölüm 1, 2, 4 ve 10 için, 15. soru Bölüm 3 için gereklidir.
+12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabında belirtilen kısmı okuyun. 1'den 4'e kadar olan sorular ve 6. soru Bölüm 1'den itibaren gereklidir. 5. soru Bölüm 2 için, 7'den 9'a kadar olan sorular Bölüm 4, 6 ve 9 için, 10. soru Bölüm 5 ve 7 için, 11. soru Bölüm 9 için gereklidir. 12'den 14'e kadar olan sorular Bölüm 1, 2, 4 ve 10 için, 15. soru Bölüm 3 için gereklidir.
 
 ## Büyüme ve maliyet
 
@@ -32,7 +32,7 @@ $G$ çizgesinin köşeleri $a, b, c, d, e, f$ ve ayrıtları $ab$, $ac$, $bd$, $
 ## Olasılık ve toplamlar
 
 12. $1, 2, \dots, n$ sayılarının bir permütasyonu düzgün rastgele seçiliyor. Gösterge değişkenlerini kullanarak ve beklenen değerin doğrusallığından yararlanarak, $\pi(i) = i$ olan $i$ konumlarının beklenen sayısını ve $\pi(i) > \pi(i + 1)$ olan $i < n$ konumlarının beklenen sayısını bulun.
-13. Adil bir zar altı gelene kadar atılıyor. $k$'den fazla atışın gerekmesi olasılığı kaçtır? Beklenen atış sayısı kaçtır?
+13. Hilesiz bir zar altı gelene kadar atılıyor. $k$'den fazla atışın gerekmesi olasılığı kaçtır? Beklenen atış sayısı kaçtır?
 14. $H_n = 1 + 1/2 + \dots + 1/n$ olsun. Toplamı bir integralle karşılaştırarak $\ln(n + 1) \le H_n \le 1 + \ln n$ olduğunu ispatlayın. İki sınırı $n = 4$ için kontrol edin.
 
 ## Karmaşık sayılar

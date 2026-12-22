@@ -23,7 +23,7 @@ Bir arama ağacının her düğümü ebeveynine bir bağ tutsun. Successor($x$) 
 :::
 
 ::: exercise exr:dst-catalan {level=2}
-$1, \dots, n$ anahtarları üzerindeki ikili arama ağaçlarının, $n$ düğümlü ikili ağaçlarla birebir karşılık geldiğini gösterin. @prop:tree-binary-count sonucundan bunların sayısının $C_n = \frac{1}{n+1}\binom{2n}{n}$ olduğunu çıkarın. $n = 3$ için beş ağacı sıralayın ve her birini veren ekleme sıralarının sayısını bulun.
+$1, \dots, n$ anahtarları üzerindeki ikili arama ağaçlarının, $n$ düğümlü ikili ağaçlarla birebir karşılık geldiğini gösterin. @prop:tree-binary-count sonucundan bunların sayısının $C_n = \frac{1}{n+1}\binom{2n}{n}$ olduğunu çıkarın. $n = 3$ için beş ağacı listeleyin ve her birini veren ekleme sıralarının sayısını bulun.
 :::
 
 ::: exercise exr:dst-d-ary {level=2}
@@ -39,7 +39,7 @@ $1, 2, \dots, 7$ sayılarını bu sırayla boş bir AVL ağacı içine @alg:dst-
 :::
 
 ::: exercise exr:dst-empty-slots {level=2}
-$n$ anahtarı $m$ gözlü bir tabloya ekleyin. Her anahtar, bağımsız olarak, düzgün rastgele bir göze gitsin. Boş göz sayısının beklenen değerinin $m(1 - 1/m)^n$ olduğunu gösterin. Bu değer $m e^{-\alpha}$ değerine yakındır. Yalnızca bir anahtar içeren gözlerin beklenen sayısını bulun. @fig:dst-chaining içinde bu sonuç kaç boş göz öngörüyor?
+$n$ anahtarı $m$ gözlü bir tabloya ekleyin. Her anahtar, bağımsız olarak, düzgün rastgele bir göze gitsin. Boş göz sayısının beklenen değerinin $m(1 - 1/m)^n$ olduğunu gösterin. Bu değer $m e^{-\alpha}$ değerine yakındır. Tam olarak bir anahtar içeren gözlerin beklenen sayısını bulun. @fig:dst-chaining içinde bu sonuç kaç boş göz öngörüyor?
 :::
 
 ::: exercise exr:dst-avl-height {level=3}
@@ -87,7 +87,7 @@ Bayer ve McCreight [@bayer1972], disklerdeki dizinler için B-ağaçlarını inc
 :::
 
 ::: exercise exr:dst-splay {level=4 source=sleator1985}
-Bir [splay ağacı]{.idx} [@sleator1985] bulduğu her düğümü ikili döndürmelerle köke taşır. $s(x)$, $x$'in alt ağacındaki düğüm sayısı olsun, $r(x) = \log_2 s(x)$ alın ve @def:amz-potential içindeki $\Phi = \sum_x r(x)$ potansiyelini kullanın.
+Bir [splay ağacı]{.idx} [@sleator1985] bulduğu her düğümü çiftler hâlinde yapılan döndürmelerle köke taşır. $s(x)$, $x$'in alt ağacındaki düğüm sayısı olsun, $r(x) = \log_2 s(x)$ alın ve @def:amz-potential içindeki $\Phi = \sum_x r(x)$ potansiyelini kullanın.
 
 1. Bir splay adımının üç durumunu okuyun: zig, zig-zig ve zig-zag. Ebeveyni $y$, büyük ebeveyni $z$ olan $x$ düğümündeki zig-zig adımının amortize maliyetinin en çok $3(r'(x) - r(x))$ olduğunu gösterin. Burada $r'$, adımdan sonraki ranktır. ($\log_2 a + \log_2 b \le 2 \log_2(a + b) - 2$ eşitsizliğini kullanın.)
 2. $x$ üzerindeki bir splay işleminin amortize maliyetinin en çok $3(r(\text{kök}) - r(x)) + 1 = O(\log n)$ olduğunu çıkarın.
@@ -95,5 +95,5 @@ Bir [splay ağacı]{.idx} [@sleator1985] bulduğu her düğümü ikili döndürm
 :::
 
 ::: exercise exr:dst-random-depth-compute {level=2 compute=true}
-$n = 10, 10^2, \dots, 10^5$ için $1, \dots, n$ sayılarının rastgele permütasyonlarını düz bir arama ağacına ekleyin ve düğümlerin ortalama derinliğini, çok sayıda permütasyon üzerinden ortalama alarak hesaplayın. Sonucu @prop:dst-random-bst-depth içindeki $2(1 + 1/n)H_n - 4$ ile ve $2 \ln n$ ile karşılaştırın. $H_n = \ln n + \gamma + o(1)$ olduğuna göre, $2 \ln n$ ile farkın $2\gamma - 4$ değerine yöneldiğini gösterin.
+$n = 10, 10^2, \dots, 10^5$ için $1, \dots, n$ sayılarının rastgele permütasyonlarını düz bir arama ağacına ekleyin ve düğümlerin ortalama derinliğini, çok sayıda permütasyon üzerinden ortalama alarak hesaplayın. Sonucu @prop:dst-random-bst-depth içindeki $2(1 + 1/n)H_n - 4$ ile ve $2 \ln n$ ile karşılaştırın. $H_n = \ln n + \gamma + o(1)$ olduğuna göre, $2 \ln n$ ile farkın $2\gamma - 4$ değerine yakınsadığını gösterin.
 :::

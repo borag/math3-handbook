@@ -22,7 +22,7 @@ Konfigürasyon; durumdan, şeridin içeriğinden ve kafanın yerinden oluşur. H
 $$
 t_M(n) = \max \{ \text{şu makinenin süresi: } M \text{, şu girdide: } x : |x| = n \} .
 $$
-Go dilindeki `Run` fonksiyonu adımları yürütür. $\delta$'yı bir harita olarak saklar ve haritada karşılığı olmayan bir $(q, a)$ ikilisi makineyi $q_{\mathrm{rej}}$ durumuna gönderir.
+Go dilindeki `Run` fonksiyonu adımları yürütür. $\delta$'yı bir sözlük (map) olarak saklar ve sözlükte karşılığı olmayan bir $(q, a)$ ikilisi makineyi $q_{\mathrm{rej}}$ durumuna gönderir.
 
 ::: algorithm alg:npc-turing-run (Bir Turing makinesini çalıştırmak)
 Girdi: bir $M$ makinesi, bir $x$ dizgisi ve bir $T$ sınırı.
@@ -79,11 +79,11 @@ Kelime RAM de polinom bir kayıpla benzetilir. Taslak şöyledir: birkaç şerit
 Bir sabit $k$ için $t_M(n) = O(n^k)$ ise makine **polinom zaman**da (polynomial time) çalışır. Bir Turing makinesinin polinom zamanda karar verdiği karar problemlerinin kümesine **P sınıfı** (class P) denir.
 :::
 
-Yukarıdaki benzetimlere göre P, birden çok şeritli makineler için ve $O(\log n)$ bitlik kelimeli kelime RAM için aynı kalır. @prop:npc-encodings gereğince P, polinom ilişkili kodlamalar arasındaki seçime bağlı değildir. A. Cobham 1965'te polinom zamanda hesaplanabilen fonksiyonların uygulanabilir olanlar sayılmasını önerdi ve bu sınıfın modele bağlı olmadığını savundu [@cobham1965]. Aynı yıl J. Edmonds, süresi girdinin büyüklüğünde bir polinomla sınırlı olan bir algoritmaya iyi dedi ve genel çizgelerde eşlemeler için bu türden bir algoritma verdi [@edmonds1965]. Cobham ve Edmonds'ın tezi, uygulamada çözülebilen problemleri P ile özdeşleştirir.
+Yukarıdaki benzetimlere göre P, birden çok şeritli makineler için ve $O(\log n)$ bitlik kelimeli kelime RAM için aynı kalır. @prop:npc-encodings gereğince P, polinom ilişkili kodlamalar arasındaki seçime bağlı değildir. A. Cobham 1965'te polinom zamanda hesaplanabilen fonksiyonların uygulanabilir olanlar sayılmasını önerdi ve bu sınıfın modele bağlı olmadığını savundu [@cobham1965]. Aynı yıl J. Edmonds, süresi girdinin büyüklüğünün bir polinomuyla sınırlı olan bir algoritmaya iyi dedi ve genel çizgelerde eşlemeler için bu türden bir algoritma verdi [@edmonds1965]. Cobham ve Edmonds'ın tezi, uygulamada çözülebilen problemleri P ile özdeşleştirir.
 
 Bu tez bir teorem değil, kaba bir kuraldır. $n^{100}$ adımlık bir algoritma P içindedir ve işe yaramaz. $1.0001^n$ adımlık bir algoritma üsteldir ve $2 \le n \le 10^5$ için $n^5$ adımlık bir algoritmadan daha hızlıdır. Yine de kural, model ve kodlama değişse de yerinden oynamayan bir çizgi çizer.
 
-Bu cildin birçok problemi, karar biçimleriyle P içindedir. Ağırlığı en çok $w$ olan bir en kısa yolun var olup olmadığı, $O(nm)$ adım alan @alg:gra-bellman-ford algoritmasıyla anlaşılır. Değeri en az $v$ olan bir akışın var olup olmadığı @thm:flw-edmonds-karp gereğince $O(nm^2)$ adımda anlaşılır. Uzunluğu en az $\ell$ olan bir ortak alt dizinin var olup olmadığı @alg:dyp-lcs algoritmasıyla $O(|x| |y|)$ adımda anlaşılır. Girdideki sayılar ikili düzende yazılır ve her işlem kelime RAM'in bir adımıdır, bu yüzden bu sınırlar büyüklükte polinomdur. @thm:dyp-knapsack içindeki sırt çantası tablosu ise, @sec:npc-problems kısmında açıklandığı gibi, polinom değildir.
+Bu cildin birçok problemi, karar biçimleriyle P içindedir. Ağırlığı en çok $w$ olan bir en kısa yolun var olup olmadığı, $O(nm)$ adım alan @alg:gra-bellman-ford algoritmasıyla anlaşılır. Değeri en az $v$ olan bir akışın var olup olmadığı @thm:flw-edmonds-karp gereğince $O(nm^2)$ adımda anlaşılır. Uzunluğu en az $\ell$ olan bir ortak alt dizinin var olup olmadığı @alg:dyp-lcs algoritmasıyla $O(|x| |y|)$ adımda anlaşılır. Girdideki sayılar ikili düzende yazılır ve her işlem kelime RAM'in bir adımıdır, bu yüzden bu sınırlar girdinin büyüklüğüne göre polinomdur. @thm:dyp-knapsack içindeki sırt çantası tablosu ise, @sec:npc-problems kısmında açıklandığı gibi, polinom değildir.
 
 ::: check chk:npc-turing
 1. Palindrom makinesini 010 ve 0110 üzerinde çalıştırın ve adımları sayın.

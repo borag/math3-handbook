@@ -58,10 +58,10 @@ type Network struct {
 }
 ```
 
-`AddArc(u, v, c)` yöntemi yayı $2k$ numarasıyla, ters yayı $2k + 1$ numarasıyla ekler. Böylece $i$ numaralı yayın eşi, son biti tersine çevrilmiş indeks olan $i \oplus 1$'dir. `push(i, d)` yöntemi $i$ numaralı yayın akışına $d$ ekler ve eşinin akışından $d$ çıkarır. `Value(s)` yöntemi, $s$'den çıkan ve $s$'ye giren yaylardan $|f|$ değerini döndürür.
+`AddArc(u, v, c)` yöntemi yayı $2k$ numarasıyla, ters yayı $2k + 1$ numarasıyla ekler. Böylece $i$ numaralı yayın eşi, son biti tersine çevrilmiş indis olan $i \oplus 1$'dir. `push(i, d)` yöntemi $i$ numaralı yayın akışına $d$ ekler ve eşinin akışından $d$ çıkarır. `Value(s)` yöntemi, $s$'den çıkan ve $s$'ye giren yaylardan $|f|$ değerini döndürür.
 
 ::: check chk:flw-networks
 1. @fig:flw-opening içinde $c$, $e$ ve $f$ köşelerinde korunumu kontrol edin.
 2. $sa$ üzerindeki akışı 5 yapın, gerisini bırakın. @def:flw-flow içindeki hangi koşul, nerede bozulur?
-3. Bir ağın $n$ köşesi var ve farklı her sıralı köşe ikilisi arasında bir yay var. $m$ kaçtır?
+3. Bir ağın $n$ köşesi var ve birbirinden farklı iki köşenin her sıralı ikilisi için bir yay var. $m$ kaçtır?
 :::

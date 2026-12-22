@@ -42,17 +42,17 @@ $$
 Özet fonksiyonunu evrensel bir aileden rastgele çekmeye **evrensel özetleme** (universal hashing) denir.
 :::
 
-$h(x)$ gözler üzerinde düzgünse ve farklı anahtarlar için bağımsızsa çakışma olasılığı tam $1/m$'dir. Bu varsayıma [basit düzgün özetleme]{.idx} denir. Bu bir özet fonksiyonları modelidir, bir yöntem değildir: $U$'nun tamamı için bağımsız rastgele değerlerden oluşan bir tablo çok büyük olurdu. Evrensel bir aile, $h$'nin küçük bir tanımıyla çakışmalar için aynı sınırı verir.
+$h(x)$ gözler üzerinde düzgün dağılıyorsa ve farklı anahtarlar için bağımsızsa çakışma olasılığı tam $1/m$'dir. Bu varsayıma [basit düzgün özetleme]{.idx} denir. Bu bir özet fonksiyonları modelidir, bir yöntem değildir: $U$'nun tamamı için bağımsız rastgele değerlerden oluşan bir tablo çok büyük olurdu. Evrensel bir aile, $h$'nin küçük bir tanımıyla çakışmalar için aynı sınırı verir.
 
 ::: theorem thm:dst-chaining (Zincirlemede beklenen maliyet)
 Zincirlemeli bir tablo $m$ gözde $n$ anahtar tutsun, $\alpha = n/m$ olsun ve $h$ evrensel bir aileden rastgele çekilsin. Tabloda olmayan bir $k$ anahtarı için $T[h(k)]$ zincirinin beklenen uzunluğu en çok $\alpha$'dır. Tabloda olan bir $k$ anahtarı için $k$'nin zinciri beklenen değerde en çok $1 + \alpha$ anahtar tutar. Böylece @alg:dst-chain-table algoritmasının her işlemi, her anahtar kümesi için beklenen değerde $O(1 + \alpha)$ adıma mal olur.
 :::
 
 ::: proof
-$k_1, \dots, k_n$ tablodaki anahtarlar olsun ve $I_j$, $h(k_j) = h(k)$ olayının [[indicator-variable|göstergesi]] olsun. $k$ tabloda değilse her $j$ için $k_j \ne k$ olur, bu yüzden $\mathbb{E}[I_j] \le 1/m$'dir. Zincirin uzunluğu $\sum_j I_j$'dir ve beklenen değerin doğrusallığı gereğince ortalaması en çok $n/m = \alpha$'dır. $k = k_i$ ise $I_i = 1$ olur ve diğer $n - 1$ terimin ortalaması en çok $1/m$'dir, bu yüzden ortalama en çok $1 + (n - 1)/m < 1 + \alpha$'dır. Her işlem $h(k)$'yi hesaplar ve bir zinciri tarar.
+$k_1, \dots, k_n$ tablodaki anahtarlar olsun ve $I_j$, $h(k_j) = h(k)$ olayının [[indicator-variable|göstergesi]] olsun. $k$ tabloda değilse her $j$ için $k_j \ne k$ olur, bu yüzden $\mathbb{E}[I_j] \le 1/m$'dir. Zincirin uzunluğu $\sum_j I_j$'dir ve beklenen değerin doğrusallığı gereğince ortalaması en çok $n/m = \alpha$'dır. $k = k_i$ ise $I_i = 1$ olur ve diğer $n - 1$ terimin her birinin ortalaması en çok $1/m$'dir, bu yüzden ortalama en çok $1 + (n - 1)/m < 1 + \alpha$'dır. Her işlem $h(k)$'yi hesaplar ve bir zinciri tarar.
 :::
 
-Beklenen değer $h$'nin seçimi üzerinden alınır ve anahtarlar $h$ çekilmeden önce sabittir. Hiçbir girdi kötü değildir ama her tablo şanssız olabilir. Basit düzgün özetleme altında @thm:dst-chaining teoreminin sınırları aynı ispatla geçerlidir. Carter ve Wegman [@carter1979] aşağıdaki aileyi verdi.
+Beklenen değer $h$'nin seçimi üzerinden alınır ve anahtarlar $h$ çekilmeden önce sabitlenir. Hiçbir girdi kötü değildir ama her tablo şanssız olabilir. Basit düzgün özetleme altında @thm:dst-chaining teoreminin sınırları aynı ispatla geçerlidir. Carter ve Wegman [@carter1979] aşağıdaki aileyi verdi.
 
 ::: theorem thm:dst-universal (Evrensel bir aile)
 $p$ bir asal sayı, $U = \{0, \dots, p - 1\}$ ve $2 \le m < p$ olsun. $a \in \{1, \dots, p - 1\}$ ve $b \in \{0, \dots, p - 1\}$ için
@@ -63,7 +63,7 @@ olsun. $p(p - 1)$ tane $h_{a,b}$ fonksiyonundan oluşan aile evrenseldir.
 :::
 
 ::: proof
-$U$ içinde $x \ne y$ seçin ve $r = (ax + b) \bmod p$ ile $s = (ay + b) \bmod p$ olsun. O zaman $r - s \equiv a(x - y) \pmod p$ olur ve $p$ ne $a$'yı ne de $x - y$'yi böler. $p$ asal olduğundan çarpımlarını da bölmez, bu yüzden $r \ne s$'dir. $(a, b) \mapsto (r, s)$ dönüşümü, $p(p - 1)$ tane $(a, b)$ çiftinden $r \ne s$ olan $p(p - 1)$ tane $(r, s)$ çiftine bir birebir eşlemedir. Tersi $a = (r - s)(x - y)^{-1} \bmod p$ ve $b = (r - ax) \bmod p$'dir ve bu, $x - y$'nin $p$ asalı modülündeki tersini kullanır. Bu yüzden rastgele $(a, b)$ için $(r, s)$ çifti, $r \ne s$ olan çiftler üzerinde düzgündür.
+$U$ içinde $x \ne y$ seçin ve $r = (ax + b) \bmod p$ ile $s = (ay + b) \bmod p$ olsun. O zaman $r - s \equiv a(x - y) \pmod p$ olur ve $p$ ne $a$'yı ne de $x - y$'yi böler. $p$ asal olduğundan çarpımlarını da bölmez, bu yüzden $r \ne s$'dir. $(a, b) \mapsto (r, s)$ dönüşümü, $p(p - 1)$ tane $(a, b)$ çiftinden $r \ne s$ olan $p(p - 1)$ tane $(r, s)$ çiftine bir birebir eşlemedir. Tersi $a = (r - s)(x - y)^{-1} \bmod p$ ve $b = (r - ax) \bmod p$'dir ve bu, $x - y$'nin $p$ asalı modülündeki tersini kullanır. Bu yüzden rastgele $(a, b)$ için $(r, s)$ çifti, $r \ne s$ olan çiftler üzerinde düzgün dağılır.
 
 Anahtarlar ancak ve ancak $r \equiv s \pmod m$ ise çakışır. Sabit bir $r$ için $\{0, \dots, p - 1\}$ içinde $s \equiv r \pmod m$ olan $s \ne r$ değerlerinin sayısı en çok $\lceil p/m \rceil - 1 \le (p + m - 1)/m - 1 = (p - 1)/m$'dir. Her $r$ ile $p - 1$ tane $s$ değeri gelir ve hepsi eşit olasılıklıdır, bu yüzden çakışma olasılığı en çok $((p - 1)/m)/(p - 1) = 1/m$'dir.
 :::

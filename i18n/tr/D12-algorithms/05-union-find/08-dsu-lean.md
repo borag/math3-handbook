@@ -12,7 +12,7 @@ Bu kısım bölümü F4'e bağlar ve kitabın geri kalanı ona dayanmaz. Batteri
 
 ## Batteries yapısı
 
-`Batteries.UnionFind`, her biri bir ebeveyn ve bir rank taşıyan düğümlerden oluşan bir dizi tutar. Yapı ayrıca iki ispat tutar: her ebeveyn dizinin bir indeksidir ve her rank, ebeveynin rankından küçüktür. İkinci ispat, @prop:dsu-rank-properties önermesinin 1. özelliğidir. İşlemlerin tipleri şunlardır:
+`Batteries.UnionFind`, her biri bir ebeveyn ve bir rank taşıyan düğümlerden oluşan bir dizi tutar. Yapı ayrıca iki ispat tutar: her ebeveyn dizinin bir indisidir ve her rank, ebeveynin rankından küçüktür. İkinci ispat, @prop:dsu-rank-properties önermesinin 1. özelliğidir. İşlemlerin tipleri şunlardır:
 
 ```lean
 UnionFind.union : (self : UnionFind) → Fin self.size → Fin self.size → UnionFind
@@ -20,7 +20,7 @@ UnionFind.find : (self : UnionFind) → Fin self.size → (s : UnionFind) × { _
 UnionFind.Equiv : UnionFind → ℕ → ℕ → Prop
 ```
 
-`Fin self.size` tipindeki argümanlar, aralıkta olduklarının ispatını taşıyan indekslerdir. Bir bulma işlemi yeni bir yapıyı, yani eski yapının yol sıkıştırmadan sonraki hâlini, kökle birlikte döndürür. Lean'de burada değiştirilebilir durum yoktur, bu yüzden her işlem değişmiş yapıyı döndürür. `Equiv u a b` bağıntısı, `a` ile `b`'nin aynı köke sahip olduğunu söyler. Bu, sınıfları kümeler olan denklik bağıntısıdır.
+`Fin self.size` tipindeki argümanlar, aralıkta olduklarının ispatını taşıyan indislerdir. Bir bulma işlemi yeni bir yapıyı, yani eski yapının yol sıkıştırmadan sonraki hâlini, kökle birlikte döndürür. Lean'de burada değiştirilebilir durum yoktur, bu yüzden her işlem değişmiş yapıyı döndürür. `Equiv u a b` bağıntısı, `a` ile `b`'nin aynı köke sahip olduğunu söyler. Bu, sınıfları kümeler olan denklik bağıntısıdır.
 
 ```lean
 open Batteries

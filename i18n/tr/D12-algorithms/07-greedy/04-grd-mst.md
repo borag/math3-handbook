@@ -28,7 +28,7 @@ $G$'nin ayrıtlarının ağırlıkları ikişer ikişer farklıysa, $G$'nin tek 
 $T$ ve $T'$ iki farklı en küçük kapsayan ağaç olsun ve $e$, birinde bulunup ikisinde birden bulunmayan en hafif ayrıt olsun. Diyelim ki $e \in T \setminus T'$. O zaman $T' + e$, $e$'den geçen bir $C$ döngüsü içerir. $C$ döngüsü $T$'nin içinde değildir, bu yüzden $e' \notin T$ olan bir $e'$ ayrıtı vardır ve $e' \in T' \setminus T$'dir. $e$'nin seçimi ve ağırlıkların farklı olması nedeniyle $w(e') > w(e)$ olur. Böylece $T' + e - e'$, $T'$'den daha hafif bir kapsayan ağaçtır ve bu bir çelişkidir.
 :::
 
-Eşit ağırlıklar, problemi değiştirmeden farklı yapılabilir: iki ayrıtı ağırlığa göre, ağırlıklar eşitse indekse göre karşılaştırın. Bu sıraya göre en küçük olan bir ağaç, ağırlıklara göre de en küçüktür. Go dilindeki `lighter` fonksiyonu bunu yapar.
+Eşit ağırlıklar, problemi değiştirmeden farklı yapılabilir: iki ayrıtı ağırlığa göre, ağırlıklar eşitse indise göre karşılaştırın. Bu sıraya göre en küçük olan bir ağaç, ağırlıklara göre de en küçüktür. Go dilindeki `lighter` fonksiyonu bunu yapar.
 
 ## Borůvka algoritması
 
@@ -79,7 +79,7 @@ for {
 ```
 
 ::: theorem thm:grd-boruvka (Borůvka algoritması)
-Ağırlıkları farklı bağlantılı bir çizge için @alg:grd-boruvka algoritması en küçük kapsayan ağacı döndürür. Her evre bileşen sayısını en az yarıya indirir, bu yüzden en çok $\lfloor \log_2 n \rfloor$ evre vardır ve algoritma $O(m \log n)$ adımda çalışır.
+Ağırlıkları farklı bağlantılı bir çizge için @alg:grd-boruvka algoritması en küçük kapsayan ağacı döndürür. Her evre bileşen sayısını yarısına ya da daha azına indirir, bu yüzden en çok $\lfloor \log_2 n \rfloor$ evre vardır ve algoritma $O(m \log n)$ adımda çalışır.
 :::
 
 ::: proof

@@ -29,7 +29,7 @@ Girdi: gözleri boş, dolu ya da silinmiş olan bir $T[0..m-1]$ tablosu ve bir $
 5. Delete($k$): $k$'yi arayın; bulunursa gözünü silinmiş olarak işaretleyin
 :::
 
-Go türü `ProbeTable`, dolu ya da silinmiş, kullanılan gözleri sayar. Bir ekleme gözlerin yarısından fazlasını kullanılmış yapacaksa, yeni bir özet fonksiyonuyla ve işaretsiz, en az $4(n + 1)$ gözlü yeni bir tablo kurar. @thm:amz-dynamic-array içindeki ikiye katlama argümanı burada yine geçerlidir, bu yüzden yeniden kurmalar ekleme başına $O(1)$ amortize adıma mal olur.
+Go'daki `ProbeTable` tipi, dolu ya da silinmiş, kullanılan gözleri sayar. Bir ekleme gözlerin yarısından fazlasını kullanılmış yapacaksa, yeni bir özet fonksiyonuyla ve işaretsiz, en az $4(n + 1)$ gözlü yeni bir tablo kurar. @thm:amz-dynamic-array içindeki ikiye katlama argümanı burada yine geçerlidir, bu yüzden yeniden kurmalar ekleme başına $O(1)$ amortize adıma mal olur.
 
 ```go file=examples/D12/dict/probe.go region=linear-probing
 // find returns the slot of k, or -1 and the first slot on the probe
@@ -97,14 +97,14 @@ Düzgün özetleme altında, $m$ gözlü bir tablo $n$ anahtar tutsun, $\alpha =
 :::
 
 ::: proof
-$X$ yoklama sayısı olsun. Arama, ancak ve ancak ilk $i - 1$ yoklamasının hepsi dolu gözlere çarparsa $i$. yoklamayı yapar. İlk yoklama $m$ göz üzerinde düzgündür ve $n/m$ olasılıkla dolu bir göze çarpar. Bu olduğunda ikinci yoklama, diğer $m - 1$ göz üzerinde düzgündür ve bunların $n - 1$ tanesi doludur, ve böyle devam eder. Yani
+$X$ yoklama sayısı olsun. Arama, ancak ve ancak ilk $i - 1$ yoklamasının hepsi dolu gözlere çarparsa $i$. yoklamayı yapar. İlk yoklama $m$ göz üzerinde düzgün dağılır ve $n/m$ olasılıkla dolu bir göze çarpar. Bu olduğunda ikinci yoklama, diğer $m - 1$ göz üzerinde düzgün dağılır ve bunların $n - 1$ tanesi doludur, ve böyle devam eder. Yani
 $$
 \Pr[X \ge i] = \frac{n}{m} \cdot \frac{n-1}{m-1} \cdots \frac{n-i+2}{m-i+2} \le \alpha^{i-1} ,
 $$
 çünkü $0 \le j < n$ için $(n - j)/(m - j) \le n/m$. O zaman $\mathbb{E}[X] = \sum_{i \ge 1} \Pr[X \ge i] \le \sum_{i \ge 1} \alpha^{i-1} = 1/(1 - \alpha)$. Yeni bir anahtarın eklenmesi, başarısız bir aramanın yoklamalarını yapar.
 :::
 
-$\alpha = \frac12$ için sınır 2 yoklamadır, $\alpha = 0.9$ için 10'dur. Tabloda bulunan bir anahtarın araması, daha düşük bir doluluk düzeyinde yapılmış olan ekleme yoklamalarını yineler. Knuth, bunun beklenen değerde yaklaşık $\frac1\alpha \ln \frac{1}{1 - \alpha}$ yoklama yaptığını gösterir [@knuth1998, Kısım 6.4]. Doğrusal yoklama kümeler oluşturur: bir anahtar dolu gözlerden oluşan bir diziye ya da ondan sonraki göze özetlendiğinde dizi bir uzar ve daha uzun diziler daha çok anahtar yakalar. Knuth'un analizi, başarısız bir arama için yaklaşık $\frac12 (1 + 1/(1 - \alpha)^2)$, başarılı bir arama için $\frac12 (1 + 1/(1 - \alpha))$ yoklama verir [@knuth1998, Kısım 6.4]. @fig:dst-probes üç yöntemi karşılaştırır. Doğrusal yoklama, doluluk yarıya ya da daha azına eşit olduğunda hâlâ yaygındır, çünkü yoklamaları bellekte yan yana duran gözleri okur ve bu okumalar hızlıdır.
+$\alpha = \frac12$ için sınır 2 yoklamadır, $\alpha = 0.9$ için 10'dur. Tabloda bulunan bir anahtarın araması, daha düşük bir doluluk düzeyinde yapılmış olan ekleme yoklamalarını yineler. Knuth, bunun beklenen değerde yaklaşık $\frac1\alpha \ln \frac{1}{1 - \alpha}$ yoklama yaptığını gösterir [@knuth1998, Kısım 6.4]. Doğrusal yoklama kümeler oluşturur: bir anahtar dolu gözlerden oluşan bir diziye ya da ondan sonraki göze özetlendiğinde dizi bir göz uzar ve daha uzun diziler daha çok anahtar yakalar. Knuth'un analizi, başarısız bir arama için yaklaşık $\frac12 (1 + 1/(1 - \alpha)^2)$, başarılı bir arama için $\frac12 (1 + 1/(1 - \alpha))$ yoklama verir [@knuth1998, Kısım 6.4]. @fig:dst-probes üç yöntemi karşılaştırır. Doğrusal yoklama, doluluk yarı ya da daha az olduğunda hâlâ yaygındır, çünkü yoklamaları bellekte yan yana duran gözleri okur ve bu okumalar hızlıdır.
 
 ::: figure fig:dst-probes {fig=d12-dst-probes width=0.85}
 Başarısız bir aramanın beklenen yoklama sayısı, doluluk oranı $\alpha$'ya karşı. Kesikli çizgi $1 + \alpha$ zincirlemedir ve gözü ile zincirindeki anahtarları sayar. İnce eğri $1/(1 - \alpha)$ düzgün özetlemedir, kalın eğri $\frac12 (1 + 1/(1 - \alpha)^2)$ doğrusal yoklamadır. Noktalar, rastgele özet değerleriyle 4093 gözlü bir tabloda doğrusal yoklama ve çift özetleme için yapılan simülasyonlardır.
@@ -113,7 +113,7 @@ Başarısız bir aramanın beklenen yoklama sayısı, doluluk oranı $\alpha$'ya
 @thm:dst-open-addressing düzgün özetlemeyi varsayar ve bu, evrensel bir aileden daha güçlü bir varsayımdır. Go tablosu @thm:dst-universal içindeki aileyi kullanır ve testi yoklama sayısını değil, işlemlerin bir Go haritasına göre doğru olduğunu kontrol eder.
 
 ::: pitfall pit:dst-markers (İşaretler tabloyu doldurur)
-Silinmiş gözler boş değildir. Birçok ekleme ve silmeden sonra bir tabloda az anahtar ama hiç boş göz olmayabilir. O zaman her başarısız arama $m$ gözün hepsini dener. Yoklamalar için önemli olan yük, $n/m$ değil, dolu ya da silinmiş, kullanılan gözlerin oranıdır. İşaretli bir tablo bunları saymalı ve işaretler birikince `ProbeTable`'ın yaptığı gibi kendini yeniden kurmalıdır.
+Silinmiş gözler boş değildir. Birçok ekleme ve silmeden sonra bir tabloda az anahtar ama hiç boş göz olmayabilir. O zaman her başarısız arama $m$ gözün hepsini yoklar. Yoklamalar için önemli olan yük, $n/m$ değil, dolu ya da silinmiş, kullanılan gözlerin oranıdır. İşaretli bir tablo bunları saymalı ve işaretler birikince `ProbeTable`'ın yaptığı gibi kendini yeniden kurmalıdır.
 :::
 
 ::: check chk:dst-open-addressing

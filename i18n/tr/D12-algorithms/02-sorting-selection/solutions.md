@@ -11,12 +11,12 @@ reviewed_by: ""
 ::: answer chk:srt-problem
 1. 8 inversiyon vardır: $(3, 1)$ iki kez, $(3, 2)$, $(4, 1)$, $(4, 2)$, $(5, 2)$, $(9, 2)$ ve $(9, 6)$. İki tane 1 anahtarı inversiyon oluşturmaz, çünkü eşittirler.
 2. Kararlı bir sıralama $(1, b), (1, d), (2, a), (2, c)$ sonucunu verir. Kararlı olmayan bir sıralama $(1, d)$'yi $(1, b)$'den önce ya da $(2, c)$'yi $(2, a)$'dan önce de koyabilir, bu yüzden $1, 1, 2, 2$ anahtarlı dört sıranın hepsi mümkündür.
-3. Tam $\binom{n}{2} = n(n-1)/2$. Her konum çifti, iki diziden yalnızca birinde yanlış sıradadır.
+3. Tam $\binom{n}{2} = n(n-1)/2$. Her konum çifti, iki diziden tam olarak birinde yanlış sıradadır.
 :::
 
 ::: answer chk:srt-heapsort
-1. Evet. Ebeveynler 0 ile 3 arasındaki konumlardır ve $9 \ge 7, 8$, $7 \ge 3, 7$, $8 \ge 8, 1$ ve $3 \ge 2$ sağlanır. Eşit anahtarlar kuralı bozmaz.
-2. 2\. konumdaki aşağı kaydırma 4 ile 8'i değiştirir ve 1 karşılaştırma yapar. 1. konumdaki aşağı kaydırma 2 karşılaştırma yapar ve değiştirme yapmaz. Kökteki aşağı kaydırma 2'yi önce 9 ile, sonra 7 ile değiştirir ve 4 karşılaştırma yapar. Yığın 7 karşılaştırmadan sonra $9, 7, 8, 2, 5, 4$ olur.
+1. Evet. Ebeveynler 0'dan 3'e kadar olan konumlardır ve $9 \ge 7, 8$, $7 \ge 3, 7$, $8 \ge 8, 1$ ve $3 \ge 2$ sağlanır. Eşit anahtarlar kuralı bozmaz.
+2. 2\. konumdaki aşağı kaydırma 4 ile 8'in yerini değiştirir ve 1 karşılaştırma yapar. 1. konumdaki aşağı kaydırma 2 karşılaştırma yapar ve yer değiştirme yapmaz. Kökteki aşağı kaydırma 2'nin yerini önce 9 ile, sonra 7 ile değiştirir ve 4 karşılaştırma yapar. Yığın 7 karşılaştırmadan sonra $9, 7, 8, 2, 5, 4$ olur.
 3. Yalnızca bir yaprakta, yani $i \ge \lfloor n/2 \rfloor$ olan bir konumda. Çocuğu olan bir anahtar, o çocuktan büyüktür.
 :::
 
@@ -59,7 +59,7 @@ Kurma $25, 14, 21, 7, 9, 18, 3, 6, 2$ verir ve 14 karşılaştırma yapar. Çık
 :::
 
 ::: solution exr:srt-stability
-Eklemeli sıralama kararlıdır, çünkü bir kaydı yalnızca daha büyük anahtarların önüne kaydırır. Birleştirmeli sıralama, eşitlikte sol listenin kaydını alırsa kararlıdır. Sayarak sıralama @sec:srt-linear gereğince kararlıdır. Yığın sıralaması kararlı değildir: $1_a, 1_b$ üzerinde yığın aynı kalır ve ilk değiştirme $1_b, 1_a$ verir. Son anahtarı pivot alan hızlı sıralama kararlı değildir: $2_a, 2_b, 1$ üzerinde $1, 2_b, 2_a$ döndürür.
+Eklemeli sıralama kararlıdır, çünkü bir kaydı yalnızca daha büyük anahtarların önüne kaydırır. Birleştirmeli sıralama, eşitlikte sol listenin kaydını alırsa kararlıdır. Sayarak sıralama @sec:srt-linear gereğince kararlıdır. Yığın sıralaması kararlı değildir: $1_a, 1_b$ üzerinde yığın aynı kalır ve ilk yer değiştirme $1_b, 1_a$ verir. Son anahtarı pivot alan hızlı sıralama kararlı değildir: $2_a, 2_b, 1$ üzerinde $1, 2_b, 2_a$ döndürür.
 :::
 
 ::: solution exr:srt-inversions-repeated
@@ -93,7 +93,7 @@ $C(1) = 0$ ile toplama $\frac{C(n)}{n+1} = 4(H_{n+1} - \frac32) - 2(H_n - 1) = 2
 :::
 
 ::: solution exr:srt-randomized-lower
-$\rho$ rastgele bitlerini sabitleyin. O zaman yöntem bir $T_\rho$ karar ağacıdır ve @thm:srt-average-lower-bound gereğince düzgün rastgele bir girdi üzerindeki ortalaması en az $\log_2 n!$'tir. $\rho$ üzerinden de ortalama alın ve iki ortalamanın sırasını değiştirin. Girdiler üzerinden beklenen maliyetin ortalaması en az $\log_2 n!$'tir, bu yüzden bazı girdilerin beklenen maliyeti en az $\log_2 n!$'tir.
+$\rho$ rastgele bitlerini sabitleyin. O zaman yöntem bir $T_\rho$ karar ağacıdır ve @thm:srt-average-lower-bound gereğince düzgün rastgele bir girdi üzerindeki ortalaması en az $\log_2 n!$'tir. $\rho$ üzerinden de ortalama alın ve iki ortalamanın sırasını değiştirin. Girdiler üzerinden beklenen maliyetin ortalaması en az $\log_2 n!$'tir, bu yüzden en az bir girdinin beklenen maliyeti en az $\log_2 n!$'tir.
 :::
 
 ::: solution exr:srt-merge-unequal
@@ -109,11 +109,11 @@ $$
 :::
 
 ::: solution exr:srt-k-way-merge
-Her listenin ilk anahtarını, listesinin indeksiyle birlikte bir yığına koyun. En küçüğü çıkarın, yazın ve kendi listesinin sonraki anahtarını ekleyin. Her anahtar bir kez eklenir ve bir kez çıkarılır, her biri $O(\log k)$ maliyetle, yani toplam $O(n \log k)$ olur. $k$ parçalı birleştirmeli sıralamanın $O(n \log k)$ maliyetli $\lceil \log_k n \rceil$ düzeyi vardır, yani $O(n \log k \cdot \log n / \log k) = O(n \log n)$.
+Her listenin ilk anahtarını, listesinin indisiyle birlikte bir yığına koyun. En küçüğü çıkarın, yazın ve kendi listesinin sonraki anahtarını ekleyin. Her anahtar bir kez eklenir ve bir kez çıkarılır, her biri $O(\log k)$ maliyetle, yani toplam $O(n \log k)$ olur. $k$ parçalı birleştirmeli sıralamanın $O(n \log k)$ maliyetli $\lceil \log_k n \rceil$ düzeyi vardır, yani $O(n \log k \cdot \log n / \log k) = O(n \log n)$.
 :::
 
 ::: solution exr:srt-find
-Pivot $r$ olsun. Bir $i$ indeksi $r$'den küçük anahtarların önünden sağa, bir $j$ indeksi $r$'den büyük anahtarların önünden sola ilerler. Sonra iki anahtar değiştirilir. Değişmez şudur: $i > j$ olana kadar $i$'nin solundaki anahtarlar en çok $r$, $j$'nin sağındaki anahtarlar en az $r$'dir. Dış döngü, aranan konumun geçerli aralıkta olduğu değişmezini korur. Pivot rastgele seçilirse @thm:srt-randomized-select ispatı geçerlidir, yani ortalama $O(n)$'dir. İki indeksli bölüntüleme @alg:srt-partition algoritmasından daha az değiştirme yapar ve ikisi de geçiş başına yaklaşık $n$ karşılaştırma yapar.
+Pivot $r$ olsun. Bir $i$ indisi $r$'den küçük anahtarların önünden sağa, bir $j$ indisi $r$'den büyük anahtarların önünden sola ilerler. Sonra iki anahtarın yeri değiştirilir. Değişmez şudur: $i > j$ olana kadar $i$'nin solundaki anahtarlar en çok $r$, $j$'nin sağındaki anahtarlar en az $r$'dir. Dış döngü, aranan konumun geçerli aralıkta olduğu değişmezini korur. Pivot rastgele seçilirse @thm:srt-randomized-select ispatı geçerlidir, yani ortalama $O(n)$'dir. İki indisli bölüntüleme @alg:srt-partition algoritmasından daha az yer değiştirme yapar ve ikisi de geçiş başına yaklaşık $n$ karşılaştırma yapar.
 :::
 
 ::: solution exr:srt-group-size

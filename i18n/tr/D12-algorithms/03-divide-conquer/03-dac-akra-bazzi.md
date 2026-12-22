@@ -22,7 +22,7 @@ $$
 $x_0 \ge 1/b_i$ koşulu, $x > x_0$ için $b_i x \ge 1$ olmasını sağlar. Böylece indirgeme bağıntısı, $T$'nin yalnızca $[1, \infty)$ üzerindeki değerlerini kullanır. $g$ fonksiyonu çok hızlı değişmemelidir. Bunun anlamı şudur.
 
 ::: definition def:dac-polynomial-growth (Polinom büyüme)
-$[1, \infty)$ aralığından $[0, \infty)$ aralığına giden bir $g$ fonksiyonu, $0 < b < 1$ olan her $b$ için $c_1, c_2 > 0$ ve $x_1 \ge 1/b$ sabitleri varsa $g$ polinom büyümeye sahiptir:
+$[1, \infty)$ aralığından $[0, \infty)$ aralığına giden bir $g$ fonksiyonu, $0 < b < 1$ olan her $b$ için şu koşulu sağlayan $c_1, c_2 > 0$ ve $x_1 \ge 1/b$ sabitleri varsa polinom büyümeye sahiptir:
 $$
 c_1 g(x) \le g(u) \le c_2 g(x) \qquad \text{eğer } x \ge x_1 \text{ ve } bx \le u \le x .
 $$
@@ -47,7 +47,7 @@ T(x) = \Theta\Bigl( x^p \Bigl( 1 + \int_1^x \frac{g(u)}{u^{p+1}} \, du \Bigr) \B
 $$
 :::
 
-Bu önermeye **Akra-Bazzi teoremi** (Akra-Bazzi theorem) denir [@akra1998]. Buradaki polinom büyümeli biçim, [@cormen2022, Kısım 4.7] içindeki biçimdir.
+Bu ifadeye **Akra-Bazzi teoremi** (Akra-Bazzi theorem) denir [@akra1998]. Buradaki polinom büyümeli biçim, [@cormen2022, Kısım 4.7] içindeki biçimdir.
 
 ::: proof
 $I(x) = \int_1^x g(u) u^{-p-1} \, du$ ve $F(x) = x^p (1 + I(x))$ yazın. İlk adım, $F$'nin indirgeme bağıntısındaki kusurunu sınırlar. $x > x_0$ olsun. O zaman $b_i x \ge 1$ ve $I(b_i x) = I(x) - J_i(x)$ olur. Burada $J_i(x) = \int_{b_i x}^x g(u) u^{-p-1} \, du$. $\sum_i a_i b_i^p = 1$ olduğundan

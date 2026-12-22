@@ -49,11 +49,11 @@ $C(n)$, $n$ farklı anahtar üzerinde rastgele hızlı sıralamanın ortalama ka
 :::
 
 ::: exercise exr:srt-randomized-lower {level=3}
-Rastgele bir karşılaştırmalı sıralama, karşılaştırmalarını seçmek için rastgele bitler kullanır. $n$ farklı anahtarlı bazı girdiler için beklenen karşılaştırma sayısının en az $\log_2 n!$ olduğunu gösterin. (Rastgele bitleri sabitleyin ve @thm:srt-average-lower-bound teoremini kullanın.)
+Rastgele bir karşılaştırmalı sıralama, karşılaştırmalarını seçmek için rastgele bitler kullanır. $n$ farklı anahtarlı en az bir girdi için beklenen karşılaştırma sayısının en az $\log_2 n!$ olduğunu gösterin. (Rastgele bitleri sabitleyin ve @thm:srt-average-lower-bound teoremini kullanın.)
 :::
 
 ::: exercise exr:srt-merge-unequal {level=3}
-Uzunlukları $m$ ve $n$ olan sıralı listeleri birleştiren her karşılaştırma yönteminin en kötü durumda en az $\lceil \log_2 \binom{m+n}{m} \rceil$ karşılaştırma yaptığını gösterin. İkili aramanın $m = 1$ için bu sınırı sağladığını gösterin. Sınırı $m = n$ için @prop:srt-merge-lower-bound ile karşılaştırın.
+Uzunlukları $m$ ve $n$ olan sıralı listeleri birleştiren her karşılaştırma yönteminin en kötü durumda en az $\lceil \log_2 \binom{m+n}{m} \rceil$ karşılaştırma yaptığını gösterin. İkili aramanın $m = 1$ için bu sınıra ulaştığını gösterin. Sınırı $m = n$ için @prop:srt-merge-lower-bound ile karşılaştırın.
 :::
 
 ::: exercise exr:srt-quickselect-4n {level=3}
@@ -65,7 +65,7 @@ Toplam $n$ anahtarlı $k$ sıralı listeyi, $k$ anahtarlı bir yığınla $O(n \
 :::
 
 ::: exercise exr:srt-find {level=4 source=hoare1961}
-Hoare'ın 65 numaralı Find algoritması [@hoare1961], birbirine doğru ilerleyen iki indeksle bölüntüleme yapar ve yalnızca aranan rankı içeren parçayı tutar. Algoritmayı Go ile yazın, döngülerinin değişmezlerini belirtin ve karşılaştırma sayısını rastgele girdilerde @alg:srt-randomized-select ile karşılaştırın.
+Hoare'ın 65 numaralı Find algoritması [@hoare1961], birbirine doğru ilerleyen iki indisle bölüntüleme yapar ve yalnızca aranan rankı içeren parçayı tutar. Algoritmayı Go ile yazın, döngülerinin değişmezlerini belirtin ve karşılaştırma sayısını rastgele girdilerde @alg:srt-randomized-select ile karşılaştırın.
 :::
 
 ::: exercise exr:srt-group-size {level=4 source=blum1973}

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## İstekler üzerindeki değerler
 
-Bölüm 7, en erken bitiş zamanına göre ayrık aralıkların en büyük kümesini seçti (@alg:grd-interval-scheduling). Şimdi her $j$ isteğinin, ödediği kira gibi bir $v_j > 0$ değeri var ve salon en büyük toplam değeri istiyor. Girdi, değerleri $v_j$ olan $n$ yarı açık $[s_j, f_j)$ aralığıdır. Amaç, ikişer ikişer ayrık olan ve değerlerinin toplamı en büyük olan bir aralık kümesi bulmaktır.
+Bölüm 7, en erken bitiş zamanına göre ayrık aralıklardan oluşan en büyük bir kümeyi seçti (@alg:grd-interval-scheduling). Şimdi her $j$ isteğinin, ödediği kira gibi bir $v_j > 0$ değeri var ve salon en büyük toplam değeri istiyor. Girdi, değerleri $v_j$ olan $n$ yarı açık $[s_j, f_j)$ aralığıdır. Amaç, ikişer ikişer ayrık olan ve değerlerinin toplamı en büyük olan bir aralık kümesi bulmaktır.
 
 Çalıştığı bilinen bir açgözlü kural yok. @fig:dyp-weighted-intervals sekiz isteği gösteriyor. En erken bitiş zamanı kuralı 1, 4 ve 6 numaralı istekleri alır, değer $7 + 6 + 3 = 16$ olur. En büyük değer önce kuralı 2'yi, sonra 8'i alır ve yine 16 bulur. En iyi küme $\{1, 4, 8\}$ olup değeri 20'dir. Başta iyi görünen bir seçim, yüksek değerli sonraki bir isteği engelleyebilir. Kararı yalnızca iki durumun karşılaştırılması verir.
 
@@ -49,7 +49,7 @@ Girdi: $v_j > 0$ değerli $[s_j, f_j)$ istekleri.
 
 Sıralama ve $n$ ikili arama $O(n \log n)$ adım alır. Tablo ve geri yürüyüş $O(n)$ adım alır, çünkü her eleman daha önceki iki elemanı kullanır. @fig:dyp-weighted-intervals içinde tablo $7, 9, 9, 13, 13, 16, 18, 20$'dir. Geri yürüyüş $j = 8$ ile başlar: $v_8 + M[4] = 7 + 13 = 20 \ge 18$, yani 8 numaralı istek kümededir ve $j = p(8) = 4$ olur. Sonra $6 + M[1] = 13 \ge 9$, yani 4 kümededir ve $j = 1$ olur. Son olarak $7 + 0 \ge 0$ olduğundan 1 de kümeye girer. Küme $\{1, 4, 8\}$'dir.
 
-Go dilindeki `WeightedIntervals` fonksiyonu, indeksleri bitiş zamanına göre sıralar ve $p(j)$'yi `sort.Search` ile bulur. Aşağıdaki kod tabloyu ve geri yürüyüşü gösterir.
+Go dilindeki `WeightedIntervals` fonksiyonu, indisleri bitiş zamanına göre sıralar ve $p(j)$'yi `sort.Search` ile bulur. Aşağıdaki kod tabloyu ve geri yürüyüşü gösterir.
 
 ```go file=examples/D12/dynprog/intervals.go region=weighted-intervals
 opt := make([]int, n+1) // opt[j] is the best value of the first j jobs
@@ -71,7 +71,7 @@ Geri yürüyüş, @prop:dyp-weighted-intervals önermesinin ispatı sayesinde do
 
 ## Parçalı en küçük kareler
 
-Aynı alt problemler bir uydurma problemini de çözer. $x_1 < \dots < x_n$ olan $(x_1, y_1), \dots, (x_n, y_n)$ noktalarına, doğru parçalarından oluşan bir eğri uydurulacaktır. Her parça, ardışık noktalardan oluşan bir diziye en küçük kareler yöntemiyle uydurulur ve maliyete $c > 0$ cezasını ekler. $e(i, j)$, $i, \dots, j$ noktalarından geçen tek bir doğrunun en küçük kare hatası olsun. İlk $j$ noktanın en iyi maliyeti şu bağıntıyı sağlar:
+Aynı alt problemler bir uydurma problemini de çözer. $x_1 < \dots < x_n$ olan $(x_1, y_1), \dots, (x_n, y_n)$ noktalarına, doğru parçalarından oluşan bir eğri uydurulacaktır. Her parça, ardışık noktalardan oluşan bir diziye en küçük kareler yöntemiyle uydurulur ve maliyete $c > 0$ cezasını ekler. $e(i, j)$, $i, \dots, j$ noktalarına uydurulan tek bir doğrunun en küçük kareler hatası olsun. İlk $j$ noktanın en iyi maliyeti şu bağıntıyı sağlar:
 $$
 \mathrm{OPT}(j) = \min_{1 \le i \le j} \bigl(e(i, j) + c + \mathrm{OPT}(i - 1)\bigr), \qquad \mathrm{OPT}(0) = 0,
 $$

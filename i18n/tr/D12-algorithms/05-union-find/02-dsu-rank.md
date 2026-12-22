@@ -82,7 +82,7 @@ $F$ ormanını, aynı işlemlerin yol sıkıştırma olmadan kurduğu $F'$ orman
 
 $F'$ içinde bir düğüm alt ağacını yalnızca kök olduğu sürece değiştirir ve alt ağaç yalnızca büyür. Bir $x$ düğümü $r$ rankını aldığında, özellik 3 gereğince en az $2^r$ düğümlü bir köktür. Bu yüzden sonraki her anda $x$'in $F'$ içindeki alt ağacında en az $2^r$ düğüm vardır.
 
-Bir anda rankı $r$ olan iki farklı $x$ ve $y$ düğümü alın. $F'$ içinde hiçbiri ötekinin atası değildir, çünkü ranklar her yol boyunca kesin artar. Bu yüzden $F'$ içindeki alt ağaçları ayrıktır. Toplam $n$ düğüm vardır, bu yüzden en az $2^r$ düğümlü en çok $n / 2^r$ alt ağaç ayrık olabilir.
+Belirli bir anda rankı $r$ olan iki farklı $x$ ve $y$ düğümü alın. $F'$ içinde hiçbiri ötekinin atası değildir, çünkü ranklar her yol boyunca kesin artar. Bu yüzden $F'$ içindeki alt ağaçları ayrıktır. Toplam $n$ düğüm vardır, bu yüzden en az $2^r$ düğümlü en çok $n / 2^r$ alt ağaç ayrık olabilir.
 :::
 
 ::: check chk:dsu-rank

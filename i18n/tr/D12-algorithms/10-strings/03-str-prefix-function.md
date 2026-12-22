@@ -27,7 +27,7 @@ Boş olmayan bir $w$ kelimesi için $\beta(w)$, onun en uzun kenarlığı olsun.
 :::
 
 ::: proof
-Zincirdeki her kelime, kendinden öncekinin kenarlığıdır ve bu bağıntı geçişkendir: önekin öneki bir önektir, sonekin soneki bir sonektir. Böylece zincirdeki her kelime $w$'nin bir kenarlığıdır. Şimdi tersini gösterelim: $u$, $w$'nin bir kenarlığı olsun. $u$'nun zincirde olduğunu $|w|$ üzerinden tümevarımla gösteririz. $u = \beta(w)$ ise bu doğrudur. Değilse $|u| < |\beta(w)|$ olur ve yukarıdaki gözleme göre $u$, $\beta(w)$'nin bir kenarlığıdır. $\beta(w)$'nin zinciri, $w$'nin zincirinin ilk terimi çıkarılmış hâlidir. Tümevarımla $u$ bu zincirdedir.
+Zincirdeki her kelime, kendinden öncekinin kenarlığıdır ve bu bağıntı geçişkendir: önekin öneki bir önektir, sonekin soneki bir sonektir. Böylece zincirdeki her kelime $w$'nin bir kenarlığıdır. Tersine, $u$, $w$'nin bir kenarlığı olsun. $u$'nun zincirde olduğunu $|w|$ üzerinden tümevarımla gösteririz. $u = \beta(w)$ ise bu doğrudur. Değilse $|u| < |\beta(w)|$ olur ve yukarıdaki gözleme göre $u$, $\beta(w)$'nin bir kenarlığıdır. $\beta(w)$'nin zinciri, $w$'nin zincirinin ilk terimi çıkarılmış hâlidir. Tümevarımla $u$ bu zincirdedir.
 :::
 
 ## Önek fonksiyonu

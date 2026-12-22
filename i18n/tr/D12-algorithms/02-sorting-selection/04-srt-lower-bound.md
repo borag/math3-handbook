@@ -12,7 +12,7 @@ Birleştirmeli sıralama ve yığın sıralaması en kötü durumda $O(n \log n)
 
 $n$ farklı anahtar üzerinde bir karşılaştırmalı sıralama çalıştırın. İlk karşılaştırmayı algoritma belirler, sonraki her karşılaştırma o ana kadarki cevaplara bağlıdır. Yani algoritma bir [[decision-tree|karar ağacı]] (@def:asy-decision-tree) olur: her iç düğüm “$a_i \le a_j$ mi?” diye sorar, her yaprak çıktının sırasını verir. Bir girdideki karşılaştırma sayısı, girdinin ulaştığı yaprağın derinliğidir.
 
-Anahtarların iki farklı sırası farklı yapraklara ulaşır. Gerçekten de aynı yaprağa ulaşan iki girdide algoritma aynı hamleleri yapar, bu yüzden onları aynı biçimde yeniden düzenler ve aynı yeniden düzenleme iki farklı sırayı sıralayamaz. Bu yüzden ağacın girdilerin ulaştığı en az $n!$ yaprağı vardır. Yüksekliği $h$ olan bir ikili ağacın en çok $2^h$ yaprağı olur ve bu, @thm:comparison-lower-bound sonucunu verir: bazı girdiler en az $\lceil \log_2 n! \rceil$ karşılaştırma ister. @prop:amz-log-factorial sonucuna göre $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$ olur, burada $\log_2 e \approx 1.443$.
+Anahtarların iki farklı sırası farklı yapraklara ulaşır. Gerçekten de aynı yaprağa ulaşan iki girdide algoritma aynı hamleleri yapar, bu yüzden onları aynı biçimde yeniden düzenler ve aynı yeniden düzenleme iki farklı sırayı sıralayamaz. Bu yüzden ağacın girdilerin ulaştığı en az $n!$ yaprağı vardır. Yüksekliği $h$ olan bir ikili ağacın en çok $2^h$ yaprağı olur ve bu, @thm:comparison-lower-bound sonucunu verir: en az bir girdi en az $\lceil \log_2 n! \rceil$ karşılaştırma ister. @prop:amz-log-factorial sonucuna göre $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$ olur, burada $\log_2 e \approx 1.443$.
 
 ## Ortalama durum
 
@@ -53,7 +53,7 @@ Her yeni anahtarın yerini ikili aramayla bulan (@alg:binary-search) ikili eklem
 Her biri $n$ anahtarlı iki sıralı listeyi birleştirmek, sıralamaktan kolaydır. D1'in birleştirmesi (@lem:asy-merge) en çok $2n - 1$ karşılaştırma yapar, çünkü her karşılaştırma bir anahtar çıkarır ve son anahtar için karşılaştırma gerekmez. Sayma argümanı burada daha zayıf bir alt sınır verir. Çıktıyı, birinci listenin çıktıda aldığı konumların kümesi belirler, yani $\binom{2n}{n}$ olası çıktı vardır. $\binom{2n}{n} \le 4^n$ olduğundan karar ağacının yalnızca $\log_2 \binom{2n}{n} \le 2n$ yüksekliğe ihtiyacı vardır. $\log_2 \binom{2n}{n}$ sınırı $2n - O(\log n)$ olup $2n - 1$'den biraz azdır. Bir rakip argümanı bu aralığı kapatır. Algoritma sorularını sorar, rakip de girdiyi önceden belirlemeden bu soruları en kötü girdinin yanıtlayacağı gibi yanıtlar.
 
 ::: proposition prop:srt-merge-lower-bound (Birleştirme 2n − 1 karşılaştırma ister)
-Farklı anahtarlardan oluşan $a_1 < \dots < a_n$ ve $b_1 < \dots < b_n$ sıralı listelerini birleştiren her karşılaştırmalı yöntem, bazı girdilerde en az $2n - 1$ karşılaştırma yapar.
+Farklı anahtarlardan oluşan $a_1 < \dots < a_n$ ve $b_1 < \dots < b_n$ sıralı listelerini birleştiren her karşılaştırmalı yöntem, en az bir girdide en az $2n - 1$ karşılaştırma yapar.
 :::
 
 ::: proof
@@ -61,7 +61,7 @@ Rakip her soruyu, birleştirilmiş sırası şu olan girdideki gibi yanıtlar:
 $$
 a_1 < b_1 < a_2 < b_2 < \dots < a_n < b_n .
 $$
-Yöntemin bu sıradaki $2n - 1$ komşu çiftin her birini sormak zorunda olduğunu gösteririz: $1 \le k \le n$ için $(a_k, b_k)$ ve $1 \le k < n$ için $(b_k, a_{k+1})$. Yöntemin bir $u, v$ komşu çiftini hiç karşılaştırmadığını varsayın. Biri birinci listede, öbürü ikinci listededir. $u$ ile $v$'nin değerlerini değiştirin. Aralarında başka anahtar olmadığından iki liste de sıralı kalır. $u$ ya da $v$'nin üçüncü bir $w$ anahtarıyla her karşılaştırması öncekiyle aynı cevabı verir, çünkü $w$ ikisinden de küçüktür ya da ikisinden de büyüktür. Yani yöntem yeni girdide aynı soruları sorar, aynı cevapları alır ve aynı çıktıyı verir. Ama iki girdinin doğru çıktıları $u$ ile $v$'nin sırasında farklıdır. Bu yüzden yöntem bu girdilerden birinde yanlıştır. Dolayısıyla $2n - 1$ çiftin hepsini karşılaştırır.
+Yöntemin bu sıradaki $2n - 1$ komşu çiftin her birini sormak zorunda olduğunu gösteririz: $1 \le k \le n$ için $(a_k, b_k)$ ve $1 \le k < n$ için $(b_k, a_{k+1})$. Yöntemin bir $u, v$ komşu çiftini hiç karşılaştırmadığını varsayın. Biri birinci listede, öbürü ikinci listededir. $u$ ile $v$'nin değerlerini birbiriyle değiştirin. Aralarında başka anahtar olmadığından iki liste de sıralı kalır. $u$ ya da $v$'nin üçüncü bir $w$ anahtarıyla her karşılaştırması öncekiyle aynı cevabı verir, çünkü $w$ ikisinden de küçüktür ya da ikisinden de büyüktür. Yani yöntem yeni girdide aynı soruları sorar, aynı cevapları alır ve aynı çıktıyı verir. Ama iki girdinin doğru çıktıları $u$ ile $v$'nin sırasında farklıdır. Bu yüzden yöntem bu girdilerden birinde yanlıştır. Dolayısıyla $2n - 1$ çiftin hepsini karşılaştırır.
 :::
 
 Yani D1'in birleştirmesi eşit uzunluktaki listeler için optimaldir. Bir anahtar ile $n$ anahtar gibi eşit olmayan uzunluktaki listeler için, $\lceil \log_2 (n + 1) \rceil$ karşılaştırmalı ikili arama, birleştirmeden çok daha iyidir. $m$ ve $n$ anahtarlı listeler için en iyi yöntemler bu iki durumun arasındadır [@knuth1998, Kısım 5.3.2].

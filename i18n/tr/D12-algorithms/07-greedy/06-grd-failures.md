@@ -8,13 +8,13 @@ reviewed_by: ""
 
 ## Madenî paralarla para üstü
 
-Bir kasiyer bir tutarı olabildiğince az madenî parayla öder. Açgözlü kural, sığan en büyük madenî parayı tekrar tekrar alır. $1, 5, 10, 25$ madenî paralarıyla kural her tutar için optimaldir (@exr:grd-coins-us). $1, 3, 4$ madenî paralarıyla optimal değildir. 6 tutarı için $4 + 1 + 1$ öder, yani üç madenî para kullanır, oysa $3 + 3$ iki madenî para kullanır. @fig:grd-coins içindeki resim, 1 ile 30 arasındaki tutarlar için açgözlü sayıyı en küçük sayıyla karşılaştırır. Açgözlü kural $6, 10, 14, 18, 22, 26, 30$ olan yedi tutarda bir madenî para kaybeder.
+Bir kasiyer bir tutarı olabildiğince az madenî parayla öder. Açgözlü kural, sığan en büyük madenî parayı tekrar tekrar alır. $1, 5, 10, 25$ madenî paralarıyla kural her tutar için optimaldir (@exr:grd-coins-us). $1, 3, 4$ madenî paralarıyla optimal değildir. 6 tutarı için $4 + 1 + 1$ öder, yani üç madenî para kullanır, oysa $3 + 3$ iki madenî para kullanır. @fig:grd-coins içindeki resim, 1'den 30'a kadar olan tutarlar için açgözlü sayıyı en küçük sayıyla karşılaştırır. Açgözlü kural $6, 10, 14, 18, 22, 26, 30$ olan yedi tutarda bir madenî para kaybeder.
 
 ::: figure fig:grd-coins {fig=d12-grd-coins width=0.95}
-$1, 3, 4$ madenî paralarıyla 1 ile 30 arasındaki tutarlar için madenî para sayısı: açgözlü kural (daireler) ve en küçük sayı (noktalar). İkisi $6, 10, 14, \dots, 30$ olan yedi tutarda farklıdır. Orada açgözlü kural bir madenî para fazla kullanır.
+$1, 3, 4$ madenî paralarıyla 1'den 30'a kadar olan tutarlar için madenî para sayısı: açgözlü kural (daireler) ve en küçük sayı (noktalar). İkisi $6, 10, 14, \dots, 30$ olan yedi tutarda farklıdır. Orada açgözlü kural bir madenî para fazla kullanır.
 :::
 
-Açgözlü kuralın ilk adımı güvenli değildir. 6 için, ödemenin hiçbir optimal yolu 4 madenî parasını kullanmaz. Go dilindeki `FewestCoins` fonksiyonu her tutar için en küçük sayıyı, daha küçük tutarların en küçük sayılarından bulur. Bu, Bölüm 8'in konusu olan dinamik programlamadır.
+Açgözlü kuralın ilk adımı güvenli değildir. 6 için, ödemenin hiçbir optimal yolu 4'lük madenî parayı kullanmaz. Go dilindeki `FewestCoins` fonksiyonu her tutar için en küçük sayıyı, daha küçük tutarların en küçük sayılarından bulur. Bu, Bölüm 8'in konusu olan dinamik programlamadır.
 
 ## Sırt çantaları
 
@@ -36,7 +36,7 @@ Kesirli problemde güvenli bir açgözlü adım vardır, çünkü bir eşyanın 
 
 ## Küme örtüsü
 
-$S_1, \dots, S_m$ kümelerinden oluşan bir aile, $n$ elemanlı bir $U$ kümesini örter. Küme örtüsü probleminde birleşimi $U$ olan, ailenin en az sayıda kümesi aranır. Açgözlü kural, henüz örtülmemiş en çok elemanı örten kümeyi seçer ve $U$'nun tamamı örtülene kadar bunu tekrarlar. Optimal olmak zorunda değildir. $U = \{1, \dots, 6\}$ ve $A = \{1, 2, 3\}$, $B = \{4, 5, 6\}$, $C = \{1, 2, 4, 5\}$ kümeleri için açgözlü kural önce $C$'yi seçer, sonra $A$ ve $B$'ye de ihtiyaç duyar, yani toplam üç küme kullanır. $A$ ve $B$ kümeleri tek başına $U$'yu örter.
+$S_1, \dots, S_m$ kümelerinden oluşan bir aile, $n$ elemanlı bir $U$ kümesini örter. Küme örtüsü probleminde birleşimi $U$ olan, ailenin en az sayıda kümesi aranır. Açgözlü kural, henüz örtülmemiş en çok elemanı örten kümeyi seçer ve $U$'nun tamamı örtülene kadar bunu tekrarlar. Optimal olmak zorunda değildir. $U = \{1, \dots, 6\}$ ve $A = \{1, 2, 3\}$, $B = \{4, 5, 6\}$, $C = \{1, 2, 4, 5\}$ kümeleri için açgözlü kural önce $C$'yi seçer, sonra $A$ ve $B$'ye de ihtiyaç duyar, yani toplam üç küme kullanır. Oysa yalnızca $A$ ve $B$ kümeleri birlikte $U$'yu örter.
 
 Ama açgözlü kural optimalden hiçbir zaman çok uzak değildir. Optimal bir örtünün $k$ kümesi varsa, açgözlü örtünün en çok $H_n k$ kümesi vardır. Burada $H_n = 1 + \frac12 + \dots + \frac1n \le 1 + \ln n$'dir (@prop:harmonic-log). Sınır, kümelere ağırlık verildiğinde de geçerlidir [@chvatal1979]. Küme örtüsü NP-zordur ve Bölüm 11 nedenini gösterir. P = NP olmadıkça, polinom zamanda çalışan hiçbir algoritma $\ln n$'den çok daha iyi bir oranı garanti edemez. C7 Kombinatoryal Optimizasyon ve D25, bu yaklaşımı ve diğerlerini ele alır.
 

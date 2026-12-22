@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir kesim, köşeleri kaynağı içeren bir tarafa ve kuyuyu içeren bir tarafa ayırır. $t$'ye ulaşan bütün mallar birinci taraftan ikinci tarafa geçer. Bu yüzden iki taraf arasında geçen yaylar akışı sınırlar.
+Bir kesim, köşeleri kaynağı içeren bir tarafa ve kuyuyu içeren bir tarafa ayırır. $t$'ye ulaşan bütün mallar birinci taraftan ikinci tarafa geçer. Bu yüzden bu geçişi yapan yaylar akışı sınırlar.
 
 ::: definition def:flw-cut (Kesim ve kapasitesi)
 $s \in S$ ve $t \in T$ olacak şekilde $V$'nin bir $(S, T)$ bölüntüsüne $N$'nin bir **s-t kesimi** (s-t cut) denir. Kesimin kapasitesi şudur:
@@ -47,7 +47,7 @@ $|f| = c(S, T)$ ise her $f'$ akışı için $|f'| \le c(S, T) = |f|$ olur ve her
 
 Önerme bir dualite biçimidir. Her akış, en büyük değer için bir alt sınır verir ve her kesim bir üst sınır verir. @fig:flw-opening içinde iki sınır 13'te buluşur. Bu yüzden gölgelenmiş kesim akışın bir en büyük akış olduğunu ispatlar, akış da kesimin bir en küçük kesim olduğunu ispatlar. $ac$, $dc$ ve $df$ yayları doludur ve gölgelenmiş tarafa hiçbir yay girmez.
 
-Bir akış ve bir kesim her zaman buluşur mu ve onları nasıl buluruz? Sonraki iki kısım iki soruyu da yanıtlar. Go paketinin testleri, en çok 10 köşeli ağların $2^{n-2}$ kesiminin hepsini arar.
+Bir akış ve bir kesim her zaman buluşur mu ve onları nasıl buluruz? Sonraki iki kısım iki soruyu da yanıtlar. Go paketinin testleri, en çok 10 köşeli ağların $2^{n-2}$ kesiminin hepsini tarar.
 
 ::: check chk:flw-cuts
 1. @fig:flw-opening içinde $S = \{s\}$, $S = \{s, a, b\}$ ve $S = V \setminus \{t\}$ olan kesimlerin kapasitesini hesaplayın.

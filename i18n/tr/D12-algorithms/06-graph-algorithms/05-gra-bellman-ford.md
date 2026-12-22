@@ -34,7 +34,7 @@ Yukarıdaki kestirimlerle başlayın ve yayları herhangi bir sırayla gevşetin
 :::
 
 ::: proof
-İlk iddia için gevşetme sayısı üzerinden tümevarım kullanın. Başlangıçta $D(s) = 0$, uzunluğu 0 olan yürüyüşün ağırlığıdır. Bir gevşetme $D(v) = D(u) + w(u, v)$ yapar; bu, $u$'ya giden bir yürüyüşün ağırlığına $(u, v)$ yayının eklenmesidir. Bir kestirim yalnızca azalır ve $\delta(s, v)$'nin altına hiç inmez, bu yüzden $\delta(s, v)$'ye ulaştığında orada kalır.
+İlk iddia için gevşetme sayısı üzerinden tümevarım kullanın. Başlangıçta $D(s) = 0$, uzunluğu 0 olan yürüyüşün ağırlığıdır. Bir gevşetme $D(v) = D(u) + w(u, v)$ yapar; bu, $u$'ya giden bir yürüyüşün ardından $(u, v)$ yayının geldiği yürüyüşün ağırlığıdır. Bir kestirim yalnızca azalır ve $\delta(s, v)$'nin altına hiç inmez, bu yüzden $\delta(s, v)$'ye ulaştığında orada kalır.
 
 İkinci iddia için hiçbir negatif döngüye ulaşılamaz, bu yüzden $\delta(s, s) = 0 = D(s)$ olur ve $D(s)$ 0 olarak kalır. $(v_{i-1}, v_i)$ gevşetildikten sonra $D(v_i) \le D(v_{i-1}) + w(v_{i-1}, v_i)$ olur. $i$ üzerinden tümevarımla, o anda $D(v_{i-1}) = \delta(s, v_{i-1})$ olur ve yolun $v_i$'ye kadar olan parçası bir en kısa yoldur. Böylece $D(v_i) \le \delta(s, v_i)$ olur, ilk iddia eşitliği verir ve eşitlik sonra da korunur.
 :::

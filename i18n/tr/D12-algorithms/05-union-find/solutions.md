@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:dsu-hand
-İlk dört birleştirme, kökleri 1, 3, 5 ve 7 olan ve rankı 1 olan dört ağaç verir. $\mathrm{Union}(2, 4)$, 3'ü 1'in altına asar ve 1'in rankı 2 olur. $\mathrm{Union}(6, 8)$, 7'yi 5'in altına asar ve 5'in rankı 2 olur. $\mathrm{Union}(4, 8)$ önce 4'ün kökünü bulur, bu da $p(4) = 1$'i sıkıştırır, sonra 8'in kökünü bulur, bu da $p(8) = 5$'i sıkıştırır. Sonra 5, 1'in altına gider ve 1'in rankı 3 olur. Ormanda rankı 3 olan 1 kökü ve onun rankları 0, 1, 0 ve 2 olan 2, 3, 4 ve 5 çocukları vardır. 5 düğümünün çocukları, rankları 0, 1 ve 0 olan 6, 7 ve 8'dir. $\mathrm{Find}(6)$, $6, 5, 1$ yolunu tırmanır ve 6'yı 1'in çocuğu yapar.
+İlk dört birleştirme, kökleri 1, 3, 5 ve 7 olan ve rankı 1 olan dört ağaç verir. $\mathrm{Union}(2, 4)$, 3'ü 1'in altına asar ve 1'in rankı 2 olur. $\mathrm{Union}(6, 8)$, 7'yi 5'in altına asar ve 5'in rankı 2 olur. $\mathrm{Union}(4, 8)$ önce 4'ün kökünü bulur, bu da sıkıştırmayla $p(4) = 1$ yapar, sonra 8'in kökünü bulur, bu da sıkıştırmayla $p(8) = 5$ yapar. Sonra 5, 1'in altına gider ve 1'in rankı 3 olur. Ormanda rankı 3 olan 1 kökü ve onun rankları 0, 1, 0 ve 2 olan 2, 3, 4 ve 5 çocukları vardır. 5 düğümünün çocukları, rankları 0, 1 ve 0 olan 6, 7 ve 8'dir. $\mathrm{Find}(6)$, $6, 5, 1$ yolunu tırmanır ve 6'yı 1'in çocuğu yapar.
 :::
 
 ::: solution exr:dsu-log-star-values
@@ -66,7 +66,7 @@ Rankı 3 olan bir kök, rankı 2 olan iki kökün bağlanmasından gelir, bu yü
 
 ::: solution exr:dsu-union-by-size
 1. $\{1, 2\}$, $\{3, 4\}$ kümelerini ve sonra bu iki çifti birleştirin, bu 4 düğümlü, rankı 2 olan bir kök verir. 5'i 6, 7, 8 ve 9'un her biriyle birleştirin, bu 5 düğümlü, rankı 1 olan bir kök verir. İki kümenin birleştirilmesi, ranka göre birleştirmede rankı 2 olan kökü, büyüklüğe göre birleştirmede 5 düğümlü kümenin kökünü korur.
-2. $F'$ ormanında bir düğüm, sıkıştırma olmadan alt ağacını yalnızca kök olduğu sürece değiştirir, bu yüzden $x$ kök değilken $h(x)$ sabit kalır. Sıkıştırmalı bir bulma işlemi $x$'i $F'$ içinde bir atanın çocuğu yapar ve yükseklikler $F'$ yolları boyunca kesin olarak artar, yani $h(x) < h(p(x))$ olur ve $h(p(x))$ hiç azalmaz. $x$ kök olmaktan çıktığında, $F'$ içindeki alt ağacı büyüklüğe göre birleştirmeyle kurulmuş, yüksekliği $h(x)$ olan bir ağaçtır, bu yüzden @prop:tree-union-size gereğince en az $2^{h(x)}$ düğümü vardır. Yükseklikleri eşit iki düğüm $F'$ içinde birbirinin atası değildir, bu yüzden alt ağaçları ayrıktır ve yüksekliği $r$ olan en çok $n/2^r$ düğüm vardır. @thm:dsu-log-star ispatı yalnızca bu olguları kullanır, bu yüzden rank yerine $h$ ile de geçerlidir.
+2. Sıkıştırmasız $F'$ ormanında bir düğüm alt ağacını yalnızca kök olduğu sürece değiştirir, bu yüzden $x$ kök değilken $h(x)$ sabit kalır. Sıkıştırmalı bir bulma işlemi $x$'i, onun $F'$ içindeki bir atasının çocuğu yapar ve yükseklikler $F'$ yolları boyunca kesin olarak artar, yani $h(x) < h(p(x))$ olur ve $h(p(x))$ hiç azalmaz. $x$ kök olmaktan çıktığında, $F'$ içindeki alt ağacı büyüklüğe göre birleştirmeyle kurulmuş, yüksekliği $h(x)$ olan bir ağaçtır, bu yüzden @prop:tree-union-size gereğince en az $2^{h(x)}$ düğümü vardır. Yükseklikleri eşit iki düğüm $F'$ içinde birbirinin atası değildir, bu yüzden alt ağaçları ayrıktır ve yüksekliği $r$ olan en çok $n/2^r$ düğüm vardır. @thm:dsu-log-star ispatı yalnızca bu olguları kullanır, bu yüzden rank yerine $h$ ile de geçerlidir.
 :::
 
 ::: solution exr:dsu-log-path
@@ -84,13 +84,13 @@ Elemanları $0, \dots, n - 1$ diye numaralandırın. $j = 0, 1, \dots, k - 1$ tu
 :::
 
 ::: solution exr:dsu-rank-count-proof
-$x$ rankı $r$ aldığında, rankı $r$ olan bir köktür, bu yüzden @prop:dsu-rank-properties gereğince kümesinin en az $2^r$ düğümü vardır. $x \neq y$ ikisinin de rankı $r$ olsun ve $x$ bunu önce almış olsun. $z$'nin hem $T_x$ içinde hem de $T_y$ içinde olduğunu varsayın. Kümeler yalnızca birleştirmelerle büyür, bu yüzden $y$ rankı $r$ aldığında $y$'nin kümesi $x$'in kümesinin tamamını, özellikle $x$'i içerir. O zaman $x$, $y$'nin ağacında kökünden başka bir düğümdür, bu yüzden özellik 1 gereğince $\mathrm{rank}(x) < \mathrm{rank}(y) = r$ olur. Ama ranklar hiç azalmaz, yani $\mathrm{rank}(x) \geq r$. Bu bir çelişkidir. Demek ki $T_x$ kümeleri ayrıktır ve bunlardan en çok $n/2^r$ tane vardır.
+$x$, $r$ rankını aldığında, rankı $r$ olan bir köktür, bu yüzden @prop:dsu-rank-properties gereğince kümesinin en az $2^r$ düğümü vardır. $x \neq y$ ikisinin de rankı $r$ olsun ve $x$ bunu önce almış olsun. $z$'nin hem $T_x$ içinde hem de $T_y$ içinde olduğunu varsayın. Kümeler yalnızca birleştirmelerle büyür, bu yüzden $y$, $r$ rankını aldığında $y$'nin kümesi $x$'in kümesinin tamamını, özellikle $x$'i içerir. O zaman $x$, $y$'nin ağacında kökünden başka bir düğümdür, bu yüzden özellik 1 gereğince $\mathrm{rank}(x) < \mathrm{rank}(y) = r$ olur. Ama ranklar hiç azalmaz, yani $\mathrm{rank}(x) \geq r$. Bu bir çelişkidir. Demek ki $T_x$ kümeleri ayrıktır ve bunlardan en çok $n/2^r$ tane vardır.
 :::
 
 ::: solution exr:dsu-compression-only
-1. Bir bulma yolu boyunca her hafif adım büyüklüğü en az iki katına çıkarır ve boyutlar 1 ile $n$ arasındadır. Bu yüzden en çok $\log_2 n$ hafif adım vardır.
-2. Bağlamalar bir kökü bir kökün altına asar ve sıkıştırma düğümleri yolun köküne doğru aşağı taşır. Bu yüzden kök olmayan bir $y$ düğümü hiç yeni torun kazanmaz. $y$ kök olmamak üzere $x$'ten $y$'ye giden ağır bir adımda, sıkıştırma $x$'i ve alt ağacını köke doğru taşır. Böylece $y$, $\mathrm{size}(y)/2$'den çok düğüm kaybeder ve boyutu en az yarıya iner.
-3. Her bulma işlemine kökünü, kökün çocuğunu ve hafif adımlarını yükleyin, bu en çok $\log_2 n + 2$ düğümdür. Yolun diğer her $x$ düğümünü ebeveyni $y$'ye yükleyin. Böyle her yükleme $\mathrm{size}(y)$'yi en az yarıya indirir ve bu büyüklük en çok $n$'den başlar, bu yüzden $y$ en çok $\log_2 n$ yükleme alır. $n \le m$ ile toplam en çok $2m(\log_2 n + 2) + n \log_2 n = O(m \log n)$'dir.
+1. Bir bulma yolu boyunca her hafif adım büyüklüğü en az iki katına çıkarır ve büyüklükler 1 ile $n$ arasındadır. Bu yüzden en çok $\log_2 n$ hafif adım vardır.
+2. Bağlamalar bir kökü bir kökün altına asar ve sıkıştırma düğümleri yolun kökünün altına taşır. Bu yüzden kök olmayan bir $y$ düğümü altına hiç yeni düğüm almaz. $y$ kök olmamak üzere $x$'ten $y$'ye giden ağır bir adımda, sıkıştırma $x$'i ve alt ağacını kökün altına taşır. Böylece $y$, $\mathrm{size}(y)/2$'den çok düğüm kaybeder ve büyüklüğü yarısına ya da daha azına iner.
+3. Her bulma işlemine kökünü, kökün çocuğunu ve hafif adımlarını yükleyin, bu en çok $\log_2 n + 2$ düğümdür. Yolun diğer her $x$ düğümünü ebeveyni $y$'ye yükleyin. Böyle her yükleme $\mathrm{size}(y)$'yi yarısına ya da daha azına indirir ve bu büyüklük en çok $n$'den başlar, bu yüzden $y$ en çok $\log_2 n$ yükleme alır. $n \le m$ ile toplam en çok $2m(\log_2 n + 2) + n \log_2 n = O(m \log n)$'dir.
 :::
 
 ::: solution exr:dsu-halving-log-star
@@ -98,7 +98,7 @@ Yol yarılama, $x$'in ebeveynini büyükebeveynine, yani ebeveynin bir atasına 
 :::
 
 ::: solution exr:dsu-lca-distance
-$d(u)$, kökten $u$'ya giden yolun uzunluğu olsun. Ziyaret, $u$'nun her $v$ çocuğu için, Visit($v$)'den önce $d(v) = d(u) + w(uv)$ hesaplar. $u$ ile $v$ arasındaki uzaklık, en küçük ortak ata $w$ için $d(u) + d(v) - 2 d(w)$'dir, çünkü $u$'dan $v$'ye giden yol $w$'ya kadar çıkar ve yeniden iner. Bu yüzden @alg:dsu-offline-lca algoritmasının satır 8'i $d(u) + d(v) - 2 d(\mathrm{anc}(\mathrm{Find}(v)))$ cevabını verir ve bu @thm:dsu-lca gereğince doğrudur. Ziyaret ormanın dışında $O(n + q)$ tutar ve orman $O((n + q) \, \alpha(n))$ tutar. Her düğümde çift listesini her çiftin indeksiyle birlikte saklayın ve $i$ indeksli çiftin cevabını $i$ yuvasına yazın. $\{u, u\}$ çifti $u$'da iki kez listelenir ve ikisinde de $u$ bitmiştir, bu yüzden yuva aynı değeri iki kez alır. $u \neq v$ olan bir $\{u, v\}$ çifti değerini ikinci düğümünün ziyaretinin sonunda alır, birincisinde almaz, çünkü orada öbür düğüm bitmemiştir. Listede iki kez bulunan bir çiftin iki indeksi ve iki yuvası vardır.
+$d(u)$, kökten $u$'ya giden yolun uzunluğu olsun. Ziyaret, $u$'nun her $v$ çocuğu için, Visit($v$)'den önce $d(v) = d(u) + w(uv)$ hesaplar. $u$ ile $v$ arasındaki uzaklık, en küçük ortak ata $w$ için $d(u) + d(v) - 2 d(w)$'dir, çünkü $u$'dan $v$'ye giden yol $w$'ya kadar çıkar ve yeniden iner. Bu yüzden @alg:dsu-offline-lca algoritmasının satır 8'i $d(u) + d(v) - 2 d(\mathrm{anc}(\mathrm{Find}(v)))$ cevabını verir ve bu @thm:dsu-lca gereğince doğrudur. Ziyaret ormanın dışında $O(n + q)$ tutar ve orman $O((n + q) \, \alpha(n))$ tutar. Her düğümde çift listesini her çiftin indisiyle birlikte saklayın ve $i$ indisli çiftin cevabını $i$ yuvasına yazın. $\{u, u\}$ çifti $u$'da iki kez listelenir ve ikisinde de $u$ bitmiştir, bu yüzden yuva aynı değeri iki kez alır. $u \neq v$ olan bir $\{u, v\}$ çifti değerini ikinci düğümünün ziyaretinin sonunda alır, birincisinde almaz, çünkü orada öbür düğüm bitmemiştir. Listede iki kez bulunan bir çiftin iki indisi ve iki yuvası vardır.
 :::
 
 ::: solution exr:dsu-tarjan-ackermann
@@ -135,5 +135,5 @@ Her $L$ için 1000 denemelik bir çalıştırma şu değerleri verdi:
 | 64 | 0.5923 | 0.0211 |
 | 128 | 0.5930 | 0.0138 |
 
-Ortalamalar $p_c \approx 0.5927$ değerinin yaklaşık 0.005 yakınındadır. 1000 denemenin ortalamasının standart hatası, sapmanın $\sqrt{1000} \approx 31.6$'ya bölünmesidir, bu yüzden $L \geq 32$ için farklar iki standart hata içindedir. $L$ iki katına çıkınca sapma yaklaşık 0.6 çarpanıyla düşer, bu yüzden daha büyük bir ızgara daha keskin bir eşik verir.
+Ortalamalar $p_c \approx 0.5927$ değerinin yaklaşık 0.005 yakınındadır. 1000 denemenin ortalamasının standart hatası, sapmanın $\sqrt{1000} \approx 31.6$'ya bölünmesidir, bu yüzden $L \geq 32$ için farklar iki standart hata içindedir. $L$ iki katına çıkınca sapma yaklaşık 0.6 katına iner, bu yüzden daha büyük bir ızgara daha keskin bir eşik verir.
 :::

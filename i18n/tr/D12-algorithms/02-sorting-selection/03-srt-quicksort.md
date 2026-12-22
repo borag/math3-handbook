@@ -26,13 +26,13 @@ $$
 :::
 
 ::: proof
-Algoritma diziyi yalnızca yer değiştirmelerle değiştirir, bu yüzden diziyi permüte eder. 3. satır her $j$ için bir kez çalışır, yani $hi - lo$ karşılaştırma vardır. $j$ ile yapılan geçişin başındaki değişmez şudur: $a_{lo}, \dots, a_i$ anahtarları $x$'ten büyük değildir, $a_{i+1}, \dots, a_{j-1}$ anahtarları $x$'ten büyüktür ve $a_{hi} = x$'tir. Bu, iki aralığın da boş olduğu başlangıçta geçerlidir. $a_j > x$ ise ikinci aralık $a_j$ kadar büyür. $a_j \le x$ ise 4. satır $a_j$'yi, ikinci aralığın ilk anahtarı olan $a_{i+1}$ ile değiştirir; bu aralık boşsa $a_j$ kendisiyle yer değiştirir. Böylece birinci aralık $x$'ten büyük olmayan bir anahtar kadar büyür ve ikinci aralık bir yer sağa kayar. Sonunda $j = hi$ olur ve 5. satır $x$'i iki aralığın arasına koyar. $i + 1$ konumundaki büyük anahtar, varsa, sona taşınır.
+Algoritma diziyi yalnızca yer değiştirmelerle değiştirir, bu yüzden diziyi permüte eder. 3. satır her $j$ için bir kez çalışır, yani $hi - lo$ karşılaştırma vardır. $j$ ile yapılan geçişin başındaki değişmez şudur: $a_{lo}, \dots, a_i$ anahtarları $x$'ten büyük değildir, $a_{i+1}, \dots, a_{j-1}$ anahtarları $x$'ten büyüktür ve $a_{hi} = x$'tir. Bu, iki aralığın da boş olduğu başlangıçta geçerlidir. $a_j > x$ ise ikinci aralık $a_j$ eklenerek büyür. $a_j \le x$ ise 4. satır $a_j$'nin yerini, ikinci aralığın ilk anahtarı olan $a_{i+1}$ ile değiştirir; bu aralık boşsa $a_j$ kendisiyle yer değiştirir. Böylece birinci aralık, $x$'ten büyük olmayan bir anahtar eklenerek büyür ve ikinci aralık bir yer sağa kayar. Sonunda $j = hi$ olur ve 5. satır $x$'i iki aralığın arasına koyar. $i + 1$ konumundaki büyük anahtar, varsa, sona taşınır.
 :::
 
 @fig:srt-partition bir çalışma sırasındaki dört bölgeyi gösteriyor. $a_j, \dots, a_{hi-1}$ anahtarlarına henüz bakılmamıştır.
 
 ::: figure fig:srt-partition {fig=d12-srt-partition width=0.75}
-$3, 9, 6, 1, 8, 2, 7, 5$ dizisinin $x = 5$ etrafında bölüntülenmesi. Üstte, $j = 5$ geçişinden önceki dizi: $i$'ye kadar olan anahtarlar $x$'ten büyük değildir, $i + 1$ ile $j - 1$ arasındaki anahtarlar daha büyüktür, geri kalanı bilinmiyor. Altta sonuç: pivot kendi son yeri olan $q = 3$ konumundadır.
+$3, 9, 6, 1, 8, 2, 7, 5$ dizisinin $x = 5$ etrafında bölüntülenmesi. Üstte, $j = 5$ geçişinden önceki dizi: $i$'ye kadar olan anahtarlar $x$'ten büyük değildir, $i + 1$'den $j - 1$'e kadar olan anahtarlar daha büyüktür, geri kalanı bilinmiyor. Altta sonuç: pivot kendi son yeri olan $q = 3$ konumundadır.
 :::
 
 ```go file=examples/D12/sorting/sorting.go region=partition

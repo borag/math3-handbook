@@ -47,7 +47,7 @@ $a_k > a_{k+1}$ olan iki komşu $a_k$ ve $a_{k+1}$'in yer değiştirmesi tek bir
 
 ::: proof
 1. Yukarıda gösterildiği gibi, komşuların her yer değiştirmesi inversiyon sayısını tam 1 değiştirir, artırır ya da azaltır. Çıktının inversiyonu yoktur, bu yüzden en az $\operatorname{inv}(a)$ yer değiştirme gerekir. Eklemeli sıralamayla ilgili ifade @prop:asy-insertion-cost önermesidir.
-2. $i < j$ için $X_{ij}$, $a_i > a_j$ olayının gösterge değişkeni (@def:indicator-variable) olsun. O zaman $\operatorname{inv}(a) = \sum_{i < j} X_{ij}$ olur. $i$ ve $j$ konumlarındaki anahtarları değiştirin. Bu, permütasyonlar üzerinde bir birebir eşlemedir ve $a_i > a_j$ olanları $a_i < a_j$ olanlara götürür. Böylece $\mathbb{P}(a_i > a_j) = \frac12$ ve $\mathbb{E}[X_{ij}] = \frac12$ olur. Beklenen değerin doğrusallığına (@thm:linearity-expectation-finite) göre,
+2. $i < j$ için $X_{ij}$, $a_i > a_j$ olayının gösterge değişkeni (@def:indicator-variable) olsun. O zaman $\operatorname{inv}(a) = \sum_{i < j} X_{ij}$ olur. $i$ ve $j$ konumlarındaki anahtarların yerini değiştirin. Bu, permütasyonlar üzerinde bir birebir eşlemedir ve $a_i > a_j$ olanları $a_i < a_j$ olanlara götürür. Böylece $\mathbb{P}(a_i > a_j) = \frac12$ ve $\mathbb{E}[X_{ij}] = \frac12$ olur. Beklenen değerin doğrusallığına (@thm:linearity-expectation-finite) göre,
 $$
 \mathbb{E}[\operatorname{inv}(a)] = \sum_{i < j} \mathbb{E}[X_{ij}] = \binom{n}{2} \cdot \frac12 = \frac{n(n-1)}{4} .
 $$
@@ -64,5 +64,5 @@ Eklemeli sıralama, $\operatorname{inv}(a)$ küçük olduğunda hızlıdır. Yal
 ::: check chk:srt-problem
 1. $3, 1, 4, 1, 5, 9, 2, 6$ dizisinin inversiyonlarını sayın.
 2. $(2, a), (1, b), (2, c), (1, d)$ kayıtlarını sayılarına göre kararlı bir sıralamayla sıralayın. Kararlı olmayan bir sıralama için hangi çıktılar doğrudur?
-3. $\{1, \dots, n\}$ kümesinin bir permütasyonunun ve tersinin toplam kaç inversiyonu vardır?
+3. $\{1, \dots, n\}$ kümesinin bir permütasyonunun ve onun tersten yazılışının toplam kaç inversiyonu vardır?
 :::

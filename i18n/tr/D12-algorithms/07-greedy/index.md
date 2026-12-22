@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir konferans salonuna bir gün için on iki istek gelir. Her istek bir zaman aralığıdır ve çakışan iki istek salonu birlikte kullanamaz. @fig:grd-opening içindeki resim on iki aralığı gösterir. Salon olabildiğince çok istek kabul etmek için hangi istekleri kabul etmelidir? Basit bir kural işe yarar: önce biten isteği kabul edin, onunla çakışan istekleri çıkarın ve bunu yineleyin. Kural $2, 4, 6, 8, 10, 12$ numaralı altı aralığı kabul eder. $2^{12}$ alt kümenin hepsini tarayan bir arama, aralıklardan hiçbir yedisinin ikişer ikişer ayrık olmadığını ve altı aralıktan oluşan tek kümenin bu olduğunu doğrular.
+Bir konferans salonuna bir gün için on iki istek gelir. Her istek bir zaman aralığıdır ve çakışan iki istek salonu birlikte kullanamaz. @fig:grd-opening içindeki resim on iki aralığı gösterir. Salon olabildiğince çok istek kabul etmek için hangi istekleri kabul etmelidir? Basit bir kural işe yarar: ilk biten isteği kabul edin, onunla çakışan istekleri çıkarın ve bunu yineleyin. Kural $2, 4, 6, 8, 10, 12$ numaralı altı aralığı kabul eder. $2^{12}$ alt kümenin hepsini tarayan bir arama, aralıklardan hiçbir yedisinin ikişer ikişer ayrık olmadığını ve altı aralıktan oluşan tek kümenin bu olduğunu doğrular.
 
 ::: figure fig:grd-opening {fig=d12-grd-opening width=0.95}
-Bir konferans salonu için zaman aralıkları olarak on iki istek. “Önce biten isteği kabul edin ve yineleyin” kuralı, vurgu renginde gösterilen altı aralığı kabul eder. Aralıklardan hiçbir yedisi ikişer ikişer ayrık değildir.
+Bir konferans salonu için zaman aralıkları olarak on iki istek. “İlk biten isteği kabul edin ve yineleyin” kuralı, vurgu renginde gösterilen altı aralığı kabul eder. Aralıklardan hiçbir yedisi ikişer ikişer ayrık değildir.
 :::
 
 Bu türden bir kural açgözlüdür. Her seferinde bir seçim yapar, o anda en iyi görünen seçimi, ve hiçbir seçimi geri almaz. Açgözlü kurallar hızlı ve kısadır, ama bunların çoğu, problemlerin çoğunda yanlıştır. Asıl iş ispattadır. Bu bölüm, bir açgözlü kuralın optimal olduğunu ispatlamak için iki yol verir. Birincisinde açgözlü çözüm, adım adım, diğer her çözümün önünde kalır. İkincisinde bir değiştirme argümanı, optimal bir çözümü her seferinde küçük bir takasla, onu kötüleştirmeden açgözlü çözüme dönüştürür.

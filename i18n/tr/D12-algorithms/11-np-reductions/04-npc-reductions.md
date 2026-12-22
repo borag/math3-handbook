@@ -21,7 +21,7 @@ Böyle bir fonksiyon varsa $A \le_p B$ yazılır.
 @fig:npc-reduction tanımı çizer. $f$'nin bir indirgeme olduğunu ispatlamak için üç şey gösterilmelidir: $f$ polinom zaman alır, evet örneği evet örneğine gider ve hayır örneği hayır örneğine gider. Sonuncusu çoğu zaman karşıt tersi biçiminde gösterilir: $f(x) \in B$ ise $x \in A$ olur. İndirgemenin $x \in A$ olup olmadığını bilmesi gerekmez. İndirgeme yalnızca $f(x)$'i kurar.
 
 ::: figure fig:npc-reduction {fig=d12-npc-reduction width=0.85}
-$A$'dan $B$'ye bir $f$ indirgemesi. $A$'nın her evet örneğini $B$'nin bir evet örneğine (gölgeli) ve her hayır örneğini bir hayır örneğine gönderir. Birebir ya da örten olması gerekmez.
+$A$'dan $B$'ye bir $f$ indirgemesi. $A$'nın her evet örneğini $B$'nin bir evet örneğine (gölgeli) ve her hayır örneğini bir hayır örneğine gönderir. Birebir ya da örten olmayabilir.
 :::
 
 $A \le_p B$, $A$'nın bir polinom farkıyla $B$'den daha zor olmadığını söyler. Aşağıdaki iki kural bunu kesinleştirir.
@@ -31,7 +31,7 @@ $A \le_p B$ ve $B \le_p C$ ise $A \le_p C$ olur.
 :::
 
 ::: proof
-$f$ ve $g$ indirgemeler olsun. Uzunluğu $n$ olan girdilerde en çok $p(n)$ ve $q(n)$ adımda hesaplansınlar. Burada $p$ ve $q$ negatif olmayan katsayılı polinomlardır. Bir makine her adımda en çok bir simge yazar, bu yüzden $|f(x)| \le |x| + p(|x|)$ olur. $g(f(x))$'i, önce birinci makineyi sonra ikinci makineyi çalıştırarak hesaplayın. Bu en çok $p(n) + q(n + p(n))$ adım alır ve bu, $n = |x|$'te bir polinomdur. Ayrıca $x \in A \iff f(x) \in B \iff g(f(x)) \in C$ olur.
+$f$ ve $g$ indirgemeler olsun. Uzunluğu $n$ olan girdilerde en çok $p(n)$ ve $q(n)$ adımda hesaplansınlar. Burada $p$ ve $q$ negatif olmayan katsayılı polinomlardır. Bir makine her adımda en çok bir simge yazar, bu yüzden $|f(x)| \le |x| + p(|x|)$ olur. $g(f(x))$'i, önce birinci makineyi sonra ikinci makineyi çalıştırarak hesaplayın. Bu en çok $p(n) + q(n + p(n))$ adım alır ve bu, $n = |x|$'e göre bir polinomdur. Ayrıca $x \in A \iff f(x) \in B \iff g(f(x)) \in C$ olur.
 :::
 
 ::: proposition prop:npc-p-closed (P ve NP indirgemeler altında kapalıdır)
@@ -73,7 +73,7 @@ $G$'nin bir $S$ köşe kümesi, ancak ve ancak $V \setminus S$ bir köşe örtü
 :::
 
 ::: proof
-$S$, ancak ve ancak hiçbir ayrıtın iki ucu da $S$'de değilse, yani her ayrıtın bir ucu $V \setminus S$'de ise bağımsızdır. Böylece $G$'nin $k$ köşeli bir bağımsız kümesi, ancak ve ancak $n - k$ köşeli bir köşe örtüsü varsa vardır. Daha az köşeli bir örtü, köşe eklenerek büyütülebilir, bu yüzden “en çok $n - k$” aynı cevabı verir. Dönüşüm $n - k$'yi hesaplar ve $G$'yi kopyalar.
+$S$, ancak ve ancak hiçbir ayrıtın iki ucu da $S$'de değilse, yani her ayrıtın en az bir ucu $V \setminus S$'de ise bağımsızdır. Böylece $G$'nin $k$ köşeli bir bağımsız kümesi, ancak ve ancak $n - k$ köşeli bir köşe örtüsü varsa vardır. Daha az köşeli bir örtü, köşe eklenerek büyütülebilir, bu yüzden “en çok $n - k$” aynı cevabı verir. Dönüşüm $n - k$'yi hesaplar ve $G$'yi kopyalar.
 :::
 
 Testler her iki önermeyi de, bütün alt kümeler üzerinde bir arama ile, en çok 6 köşeli bütün çizgelerde kontrol eder.

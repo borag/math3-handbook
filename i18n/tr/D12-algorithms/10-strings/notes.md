@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-D. E. Knuth, J. H. Morris ve V. R. Pratt, @sec:str-kmp kısmındaki doğrusal eşleyiciyi 1977'de birlikte yayımladı [@knuthmorrispratt1977]. Morris bu eşleyiciyi bir metin düzenleyicisi yazarken bulmuştu. Knuth ve Pratt ise onu otomatlarla ilgili bir sonuçtan bağımsız olarak buldu. N. J. Fine ve H. S. Wilf, iki periyoda ilişkin teoremlerini 1965'te diziler ve gerçek değişkenli fonksiyonlar için ispatladı [@fine1965]. P. Weiner, sonek ağacını 1973'te doğrusal zamanda kurdu [@weiner1973]. K. S. Booth, bir kelimenin en küçük dönmesini 1980'de önek fonksiyonuyla buldu [@booth1980].
+D. E. Knuth, J. H. Morris ve V. R. Pratt, @sec:str-kmp kısmındaki doğrusal eşleyiciyi 1977'de birlikte yayımladı [@knuthmorrispratt1977]. Morris bu eşleyiciyi bir metin düzenleyicisi yazarken bulmuştu. Knuth ve Pratt ise onu bağımsız olarak, otomatlarla ilgili bir sonuçtan yola çıkarak buldu. N. J. Fine ve H. S. Wilf, iki periyoda ilişkin teoremlerini 1965'te diziler ve gerçek değişkenli fonksiyonlar için ispatladı [@fine1965]. P. Weiner, sonek ağacını 1973'te doğrusal zamanda kurdu [@weiner1973]. K. S. Booth, bir kelimenin en küçük dönmesini 1980'de önek fonksiyonuyla buldu [@booth1980].
 
 R. M. Karp ve M. O. Rabin, parmak izi yöntemini 1987'de yayımladı [@karp1987]. Onlar asalı rastgele seçer; @sec:str-rabin-karp kısmında ise taban rastgele seçilir. U. Manber ve G. Myers, sonek dizisini sonek ağacından daha az bellek kullanan bir dizin olarak tanıttı [@manber1993]. T. Kasai ve arkadaşları, lcp dizisini 2001'de doğrusal zamanda hesapladı [@kasai2001]. J. Kärkkäinen, P. Sanders ve S. Burkhardt, soneklerin üçte ikisi üzerinde özyineleme yaparak sonek dizisini doğrusal zamanda kurdu [@karkkainen2006].
 

@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:dst-avl
 1. Her düğümde iki alt ağacın yükseklikleri en çok 1 farklıdır. Ama 9, 8'in sol çocuğudur ve 8'den büyüktür. Bu yüzden ağaç bir arama ağacı değildir, dolayısıyla AVL ağacı da değildir.
 2. $N(6) = F_9 - 1 = 33$.
-3. 1 eklendikten sonra 3 düğümünün sol alt ağacının yüksekliği 1, sağ alt ağacı boştur. Sol çocuğu 2 solda daha yüksektir. Bu yüzden 3'te yapılan bir sağ döndürme, çocukları 1 ve 3 olan 2 kökünü verir.
+3. 1 eklendikten sonra 3 düğümünün sol alt ağacının yüksekliği 1, sağ alt ağacı boştur. Sol çocuğu 2 solda daha yüksektir. Bu yüzden 3'te yapılan bir sağa döndürme, çocukları 1 ve 3 olan 2 kökünü verir.
 :::
 
 ::: answer chk:dst-red-black
@@ -57,7 +57,7 @@ Ağacın kökü 41'dir ve çocukları 20 ile 65'tir. 20'nin çocukları 11 ve 29
 :::
 
 ::: solution exr:dst-rotations
-Ağaç, her anahtarı bir öncekinin sağ çocuğu olan, yüksekliği 4 olan $1, 2, 3, 4, 5$ yoludur. 1'de yapılan bir sol döndürme, çocukları 1 ve yüksekliği 3 olan $3, 4, 5$ yolu olan 2 kökünü verir. 3'te yapılan bir sol döndürme, çocukları 1 ve $4(3, 5)$ olan, yüksekliği 2 olan 2 kökünü verir. $y$'de yapılan bir döndürme, $A$'nın düğümlerini bir düzey yükseltir, $C$'nin düğümlerini bir düzey alçaltır ve diğer bütün derinlikleri değiştirmez. Bu yüzden en büyük derinlik en çok 1 düşer ve iki döndürme gerekir.
+Ağaç, her anahtarı bir öncekinin sağ çocuğu olan, yüksekliği 4 olan $1, 2, 3, 4, 5$ yoludur. 1'de yapılan bir sola döndürme, kökü 2, kökün çocukları 1 ile $3, 4, 5$ yolu olan ve yüksekliği 3 olan bir ağaç verir. 3'te yapılan bir sola döndürme, kökü 2, kökün çocukları 1 ile $4(3, 5)$ olan ve yüksekliği 2 olan bir ağaç verir. $y$'de yapılan bir döndürme, $A$'nın düğümlerini bir düzey yükseltir, $C$'nin düğümlerini bir düzey alçaltır ve diğer bütün derinlikleri değiştirmez. Bu yüzden en büyük derinlik en çok 1 düşer ve iki döndürme gerekir.
 :::
 
 ::: solution exr:dst-hash-hand
@@ -69,7 +69,7 @@ $x$'in sağ çocuğu varsa, sağ alt ağacın en soldaki düğümünü döndür�
 :::
 
 ::: solution exr:dst-catalan
-Bir arama ağacından anahtarları çıkarırsanız bir ikili ağaç elde edersiniz. Tersine, $n$ düğümlü bir ikili ağaca ortadan sıralı dolaşımla $1, \dots, n$ anahtarlarını verirsiniz ve @prop:dst-inorder gereğince onu arama ağacı yapmanın tek yolu budur. Böylece iki kümenin eleman sayısı aynıdır: $C_n$. $n = 3$ için $C_3 = 5$ ağaç vardır. Kökü 2 olan ağaç $2, 1, 3$ ve $2, 3, 1$ sıralarından gelir. Dört yolun her biri bir sıradan gelir: $1, 2, 3$, sonra $1, 3, 2$, sonra $3, 1, 2$ ve $3, 2, 1$. Altı sıranın hepsi hesaba katılmıştır.
+Bir arama ağacından anahtarları çıkarırsanız bir ikili ağaç elde edersiniz. Tersine, $n$ düğümlü bir ikili ağaca sıralı gezinti sırasıyla $1, \dots, n$ anahtarlarını verirsiniz ve @prop:dst-inorder gereğince onu arama ağacı yapmanın tek yolu budur. Böylece iki kümenin eleman sayısı aynıdır: $C_n$. $n = 3$ için $C_3 = 5$ ağaç vardır. Kökü 2 olan ağaç $2, 1, 3$ ve $2, 3, 1$ sıralarından gelir. Dört yolun her biri bir sıradan gelir: $1, 2, 3$, sonra $1, 3, 2$, sonra $3, 1, 2$ ve $3, 2, 1$. Altı sıranın hepsi hesaba katılmıştır.
 :::
 
 ::: solution exr:dst-d-ary
@@ -79,11 +79,11 @@ Bir arama ağacından anahtarları çıkarırsanız bir ikili ağaç elde edersi
 :::
 
 ::: solution exr:dst-avl-sorted
-1, 2, 3 anahtarları, kökü 2 olan, 1'de bir sol döndürme verir. 5 anahtarı 3 düğümünü 2 birim sağa yatırır ve 3'te yapılan bir sol döndürme $2(1, 4(3, 5))$ verir. 6 anahtarı kökü 2 birim sağa yatırır ve 2'de yapılan bir sol döndürme $4(2(1, 3), 5(-, 6))$ verir. 7 anahtarı 5'te bir sol döndürme verir. Sonuç, yüksekliği 2 olan mükemmel $4(2(1, 3), 6(5, 7))$ ağacıdır ve 4 tek döndürmeden sonra elde edilir.
+1, 2, 3 anahtarları, 1'de, kökü 2 yapan bir sola döndürme verir. 5 anahtarı 3 düğümünü 2 birim sağa yatırır ve 3'te yapılan bir sola döndürme $2(1, 4(3, 5))$ verir. 6 anahtarı kökü 2 birim sağa yatırır ve 2'de yapılan bir sola döndürme $4(2(1, 3), 5(-, 6))$ verir. 7 anahtarı 5'te bir sola döndürme verir. Sonuç, yüksekliği 2 olan mükemmel $4(2(1, 3), 6(5, 7))$ ağacıdır ve 4 tek döndürmeden sonra elde edilir.
 :::
 
 ::: solution exr:dst-empty-slots
-Belirli bir göz $(1 - 1/m)^n$ olasılığıyla boş kalır, çünkü her anahtar onu $1 - 1/m$ olasılığıyla ıskalar. Doğrusallıkla boş göz sayısının ortalaması $m(1 - 1/m)^n$'dir ve $(1 - 1/m)^n \approx e^{-n/m} = e^{-\alpha}$. Belirli bir gözün tam bir anahtar alma olasılığı $n \cdot \frac1m (1 - \frac1m)^{n-1}$'dir. Bu yüzden böyle gözlerin sayısının ortalaması $n(1 - 1/m)^{n-1} \approx n e^{-\alpha}$'dır. $m = 8$ ve $n = 10$ için $8 \cdot (7/8)^{10} \approx 2.1$ boş göz beklenir. @fig:dst-chaining içindeki tabloda bir tane vardır.
+Belirli bir göz $(1 - 1/m)^n$ olasılığıyla boş kalır, çünkü her anahtar onu $1 - 1/m$ olasılığıyla ıskalar. Doğrusallıkla boş göz sayısının ortalaması $m(1 - 1/m)^n$'dir ve $(1 - 1/m)^n \approx e^{-n/m} = e^{-\alpha}$. Belirli bir gözün tam olarak bir anahtar alma olasılığı $n \cdot \frac1m (1 - \frac1m)^{n-1}$'dir. Bu yüzden böyle gözlerin sayısının ortalaması $n(1 - 1/m)^{n-1} \approx n e^{-\alpha}$'dır. $m = 8$ ve $n = 10$ için $8 \cdot (7/8)^{10} \approx 2.1$ boş göz beklenir. @fig:dst-chaining içindeki tabloda bir tane vardır.
 :::
 
 ::: solution exr:dst-avl-height
@@ -95,11 +95,11 @@ Bir nil yaprak $x$ için $\mathrm{bh}(x) = 0$ ve $0 = 2^0 - 1$ iç düğüm vard
 :::
 
 ::: solution exr:dst-ax-mod-p
-$p = 5$, $m = 3$, $x = 1$ ve $y = 4$ alın. $a = 1$ için değerler $1 \bmod 3 = 1$ ve $4 \bmod 3 = 1$'dir. $a = 4$ için $4 \bmod 3 = 1$ ve $16 \bmod 5 = 1$ olur. $a = 2$ ve $a = 3$ için farklıdırlar. Yani olasılık $2/4 = 1/2 > 1/3$'tür. Genel olarak $r = ax \bmod p$, $s = ay \bmod p$ ve $d = a(x - y) \bmod p$ olsun. $a$, $1, \dots, p - 1$ boyunca giderken $d$ de öyle gider. Şimdi $r - s$, $d$ ya da $d - p$'dir, bu yüzden bir çakışma için $d \equiv 0$ ya da $d \equiv p \pmod m$ olmalıdır. Bunların her biri en çok $(p - 1)/m$ tane $d$ değeri için geçerlidir, bu yüzden olasılık en çok $2/m$'dir.
+$p = 5$, $m = 3$, $x = 1$ ve $y = 4$ alın. $a = 1$ için değerler $1 \bmod 3 = 1$ ve $4 \bmod 3 = 1$'dir. $a = 4$ için $4 \bmod 3 = 1$ ve $16 \bmod 5 = 1$ olur. $a = 2$ ve $a = 3$ için farklıdırlar. Yani olasılık $2/4 = 1/2 > 1/3$'tür. Genel olarak $r = ax \bmod p$, $s = ay \bmod p$ ve $d = a(x - y) \bmod p$ olsun. $a$, $1, \dots, p - 1$ değerlerini alırken $d$ de aynı değerleri alır. Şimdi $r - s$, $d$ ya da $d - p$'dir, bu yüzden bir çakışma için $d \equiv 0$ ya da $d \equiv p \pmod m$ olmalıdır. Bunların her biri en çok $(p - 1)/m$ tane $d$ değeri için geçerlidir, bu yüzden olasılık en çok $2/m$'dir.
 :::
 
 ::: solution exr:dst-longest-chain
-Bir göz en az $k$ anahtar alırsa, bu ancak anahtarlardan bazı $k$ tanesinin hepsi oraya düşerse olur. Olasılık en çok $\binom nk n^{-k} \le 1/k!$'dir. Birleşim sınırıyla, bir gözün $k$ anahtar alma olasılığı en çok $n/k!$'dir. $k! \ge n^2$ olan en küçük $k$'yı seçin. $\ln k! \ge k \ln(k/e)$ olduğundan bu $k$, $O(\log n / \log \log n)$'dir. O zaman en uzun zincir en az $1 - 1/n$ olasılıkla $k$'dan küçüktür. Hiçbir zaman $n$'yi aşmaz, bu yüzden ortalaması en çok $k + n \cdot (1/n) = k + 1$'dir.
+Bir göz en az $k$ anahtar alırsa, bu ancak anahtarlardan bazı $k$ tanesinin hepsi oraya düşerse olur. Olasılık en çok $\binom nk n^{-k} \le 1/k!$'dir. Birleşim sınırıyla, gözlerden en az birinin $k$ anahtar alma olasılığı en çok $n/k!$'dir. $k! \ge n^2$ olan en küçük $k$'yı seçin. $\ln k! \ge k \ln(k/e)$ olduğundan bu $k$, $O(\log n / \log \log n)$'dir. O zaman en uzun zincir en az $1 - 1/n$ olasılıkla $k$'dan küçüktür. Hiçbir zaman $n$'yi aşmaz, bu yüzden ortalaması en çok $k + n \cdot (1/n) = k + 1$'dir.
 :::
 
 ::: solution exr:dst-treap
@@ -113,7 +113,7 @@ Makale ekler ve sonra dengesi bozulan en alçak düğümü, @alg:dst-avl-insert 
 :::
 
 ::: solution exr:dst-carter-wegman
-1. İki elemanlı cisim üzerinde $z = x - y \ne 0$ olsun ve $z_j = 1$ olsun. O zaman $Mz = 0$, $M$'nin $j$. sütununun, $z$'nin 1 olan bitlerindeki diğer sütunların toplamı olduğunu söyler. Diğer sütunların her seçimi için, $j$ sütununun $2^\ell$ değerinden tam biri bunu sağlar. Yani olasılık $2^{-\ell} = 1/m$'dir.
+1. İki elemanlı cisim üzerinde $z = x - y \ne 0$ olsun ve $z_j = 1$ olsun. O zaman $Mz = 0$, $M$'nin $j$. sütununun, $z$'nin 1 olan bitlerindeki diğer sütunların toplamı olduğunu söyler. Diğer sütunların her seçimi için, $j$ sütununun $2^\ell$ değerinden tam olarak biri bunu sağlar. Yani olasılık $2^{-\ell} = 1/m$'dir.
 2. $Mx$, $x_j = 1$ olan $M_j$ sütunlarının toplamıdır ve iki elemanlı cisim üzerindeki bir toplam, dışlayan veya işlemidir. Maliyet, $\ell$ bitlik kelimeler üzerinde en çok $b$ dışlayan veya işlemidir. Çarpma ve asal modülünde indirgeme yoktur.
 3. Onların sınırı, fonksiyon çekilmeden önce sabitlenmiş her işlem dizisi için geçerlidir, @thm:dst-chaining içindeki gibi.
 :::
@@ -127,7 +127,7 @@ Makale ekler ve sonra dengesi bozulan en alçak düğümü, @alg:dst-avl-insert 
 ::: solution exr:dst-splay
 1. Bir zig-zig adımı 2 döndürme yapar ve yalnızca $x$, $y$ ve $z$'nin rankları değişir, $r'(x) = r(z)$. Bu yüzden amortize maliyet, $r'(y) \le r'(x)$ ve $r(y) \ge r(x)$ olduğundan $2 + r'(y) + r'(z) - r(x) - r(y) \le 2 + r'(x) + r'(z) - 2r(x)$'tir. $x$'in eski alt ağacı ve $z$'nin yeni alt ağacı, $x$'in yeni alt ağacının ayrık parçalarıdır. Bu yüzden $s(x) + s'(z) \le s'(x)$ ve ipucu $r(x) + r'(z) \le 2r'(x) - 2$ verir. Bununla maliyet en çok $3(r'(x) - r(x))$ olur.
 2. Zig-zag adımının sınırı aynıdır ve son tek döndürmenin maliyeti en çok $1 + 3(r'(x) - r(x))$'tir. Toplam, $3(r(\text{kök}) - r(x)) + 1 \le 3 \log_2 n + 1$ olarak sadeleşir.
-3. @exr:amz-splay-path içinde kökten tek döndürmeler, $n$ arama için $(n - 1)(n + 2)/2$ döndürmeye mal olur, bu yüzden amortize maliyetleri $\Theta(n)$'dir. Aynı yolun bir splay işlemi, üzerindeki düğümlerin derinliklerini yaklaşık yarıya indirir.
+3. @exr:amz-splay-path içinde köke kadar yapılan tek döndürmeler, $n$ arama için $(n - 1)(n + 2)/2$ döndürmeye mal olur, bu yüzden amortize maliyetleri $\Theta(n)$'dir. Aynı yolun bir splay işlemi, üzerindeki düğümlerin derinliklerini yaklaşık yarıya indirir.
 :::
 
 ::: solution exr:dst-random-depth-compute

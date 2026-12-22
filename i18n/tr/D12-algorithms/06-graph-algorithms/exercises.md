@@ -29,7 +29,7 @@ Derinlik öncelikli arama kullanmadan, yönlü bir çizgenin ancak ve ancak bir 
 :::
 
 ::: exercise exr:gra-one-source {level=2}
-Yönlü bir çizgede ancak ve ancak bileşen çizgesinin (@prop:gra-component-graph) tek bir kaynağı varsa bir köşenin bütün köşelere ulaştığını gösterin. Bu durumda bir derinlik öncelikli aramada bitiş zamanı en büyük olan köşenin böyle bir köşe olduğunu gösterin ve $O(n + m)$ adımda çalışan bir test verin.
+Yönlü bir çizgede ancak ve ancak bileşen çizgesinin (@prop:gra-component-graph) tek bir kaynağı varsa bütün köşelere ulaşan bir köşe bulunduğunu gösterin. Bu durumda bir derinlik öncelikli aramada bitiş zamanı en büyük olan köşenin böyle bir köşe olduğunu gösterin ve $O(n + m)$ adımda çalışan bir test verin.
 :::
 
 ::: exercise exr:gra-fw-negative {level=2}
@@ -88,7 +88,7 @@ Floyd'un yordamı [@floyd1962] birkaç satırdan oluşur ve Warshall'ın teoremi
 :::
 
 ::: exercise exr:gra-aspvall-paper {level=4 source=aspvall1979}
-Aspvall, Plass ve Tarjan [@aspvall1979] 2-sağlanabilirliği doğrusal zamanda karar verir. $(x_1 \lor x_2) \land (\lnot x_1 \lor x_3) \land (\lnot x_2 \lor \lnot x_3) \land (x_1 \lor \lnot x_3)$ formülünü onların yöntemiyle çözün. Sonra niceleyicili formülleri nasıl ele aldıklarını okuyun.
+Aspvall, Plass ve Tarjan [@aspvall1979] 2-sağlanabilirliğe doğrusal sürede karar verir. $(x_1 \lor x_2) \land (\lnot x_1 \lor x_3) \land (\lnot x_2 \lor \lnot x_3) \land (x_1 \lor \lnot x_3)$ formülünü onların yöntemiyle çözün. Sonra niceleyicili formülleri nasıl ele aldıklarını okuyun.
 :::
 
 ::: exercise exr:gra-giant-compute {level=2 compute=true}

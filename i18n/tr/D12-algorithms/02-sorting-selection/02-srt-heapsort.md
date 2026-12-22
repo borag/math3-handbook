@@ -13,7 +13,7 @@ Seçmeli sıralama en büyük anahtarı bulur, onu sona koyar ve aynı işlemi k
 Her düğümün en çok iki çocuğu olan bir [[rooted-tree|köklü ağacın]] konumlarını, kökte 0 olacak şekilde, düzey düzey ve soldan sağa numaralayın. Son düzey dışında düzeylerin hepsi doluysa ve son düzey soldan doldurulmuşsa, $i$ konumunun çocukları $2i + 1$ ve $2i + 2$ konumlarıdır. Böylece $a_0, \dots, a_{n-1}$ dizisi böyle bir ağaçtır: $i \ge 1$ konumunun ebeveyni $\lfloor (i - 1)/2 \rfloor$ konumudur ve $i$'nin ancak ve ancak $2i + 1 < n$ ise bir çocuğu vardır.
 
 ::: definition def:srt-heap (İkili yığın)
-Yukarıdaki ağaç olarak görülen ve her anahtarın çocuklarının anahtarlarından en az o kadar büyük olduğu bir $a_0, \dots, a_{n-1}$ anahtar dizisine **ikili yığın** (binary heap) denir:
+Yukarıdaki ağaç olarak görülen ve her anahtarın en az çocuklarının anahtarları kadar büyük olduğu bir $a_0, \dots, a_{n-1}$ anahtar dizisine **ikili yığın** (binary heap) denir:
 $$
 a_{\lfloor (i-1)/2 \rfloor} \ge a_i \quad \text{şu değerler için: } 1 \le i < n .
 $$
@@ -23,14 +23,14 @@ Bir [düğümün yüksekliği]{.idx}, ondan aşağıya bir yaprağa giden en uzu
 Bu bir en büyük yığındır. En küçük yığında sıra tersidir ve aşağıdaki her şey sıra tersine çevrilerek onun için de geçerlidir. @fig:srt-heap on anahtarlı bir yığını hem ağaç hem dizi olarak gösteriyor. Kökten aşağıya giden her yol boyunca anahtarlar azalır ya da eşit kalır, bu yüzden $a_0$ kökü en büyük anahtarı tutar. Bunun dışında sıra gevşektir: 90, 2. konumdadır, 85, 6. konumdadır, 80 ise 1. konumdadır.
 
 ::: figure fig:srt-heap {fig=d12-srt-heap width=0.8}
-On anahtarlı bir ikili yığın. Ağaçta her anahtar çocuklarından en az o kadar büyüktür ve bir düğümün altındaki küçük sayı onun aşağıdaki dizideki indeksidir. İndeksi 1 olan düğümün, yani 80 anahtarının çocukları $2 \cdot 1 + 1 = 3$ ve $2 \cdot 1 + 2 = 4$ konumlarındadır: 40 ve 75 anahtarları.
+On anahtarlı bir ikili yığın. Ağaçta her anahtar en az çocukları kadar büyüktür ve bir düğümün altındaki küçük sayı onun aşağıdaki dizideki indisidir. İndisi 1 olan düğümün, yani 80 anahtarının çocukları $2 \cdot 1 + 1 = 3$ ve $2 \cdot 1 + 2 = 4$ konumlarındadır: 40 ve 75 anahtarları.
 :::
 
 $i$'nin sol çocuğu $2i + 1 = 2(i + 1) - 1$ konumudur ve tümevarımla $i$'nin $h$ düzey aşağısındaki en soldaki torunu $2^h(i + 1) - 1$ konumudur. Ağacın son düzeyi soldan doldurulduğu için $i$'nin $h$ düzey aşağıda ancak ve ancak $2^h(i + 1) \le n$ ise bir torunu vardır. Böylece $i$ düğümünün yüksekliği, $2^h(i + 1) \le n$ koşulunu sağlayan en büyük $h$'dir ve yığının yüksekliği $\lfloor \log_2 n \rfloor$'dir.
 
 ## Aşağı kaydırma
 
-$i$ düğümünün altındaki iki alt ağacın yığın olduğunu ama $a_i$ anahtarının fazla küçük olabileceğini varsayın. Aşağı kaydırma bunu onarır: $a_i$ anahtarını, çocuklarından en az o kadar büyük oluncaya ya da bir yaprağa varıncaya kadar daha büyük çocuğuyla değiştirir.
+$i$ düğümünün altındaki iki alt ağacın yığın olduğunu ama $a_i$ anahtarının fazla küçük olabileceğini varsayın. Aşağı kaydırma bunu onarır: $a_i$ anahtarının yerini, anahtar en az çocukları kadar büyük oluncaya ya da bir yaprağa varıncaya kadar, çocuklarından büyük olanla değiştirir.
 
 ::: algorithm alg:srt-sift-down (Aşağı kaydırma)
 1. $m \le n$ yığın büyüklüğü ve çocukları $a_0, \dots, a_{m-1}$ içinde yığınların kökü olan bir $i < m$ konumu verilsin
@@ -42,9 +42,9 @@ $i$ düğümünün altındaki iki alt ağacın yığın olduğunu ama $a_i$ anah
 7. | $a_i$ ile $a_b$ anahtarlarının yerini değiştirin ve $i = b$ olsun
 :::
 
-Çağrının başladığı konuma $i_0$ deyin. [[loop-invariant|Döngü değişmezi]] iki parçalıdır. $i_0$'ın alt ağacında, o anki $i$ dışındaki her düğüm çocuklarından en az o kadar büyüktür. $i \ne i_0$ ise $i$'nin ebeveyni $p$, $i$'nin çocuklarından en az o kadar büyüktür. Başlangıçta birinci parça geçerlidir, çünkü çocukların alt ağaçları yığındır ve ikinci parça boştur.
+Çağrının başladığı konuma $i_0$ deyin. [[loop-invariant|Döngü değişmezi]] iki parçalıdır. $i_0$'ın alt ağacında, o anki $i$ dışındaki her düğüm en az çocukları kadar büyüktür. $i \ne i_0$ ise $i$'nin ebeveyni $p$, en az $i$'nin çocukları kadar büyüktür. Başlangıçta birinci parça geçerlidir, çünkü çocukların alt ağaçları yığındır ve ikinci parça boştur.
 
-7\. satırın $a_i$ anahtarını daha büyük çocuk $a_b$ ile değiştirdiğini varsayın. $i$ konumundaki yeni anahtar eski $a_b$'dir. Bu anahtar eski $a_i$'den büyüktür ve öbür çocuktan en az o kadar büyüktür, bu yüzden $i$ artık düzenlidir. Ebeveyni $p$ de hâlâ düzenlidir, çünkü ikinci parçaya göre $a_p$, eski $a_b$'den en az o kadar büyüktür. Eski $a_i$ anahtarı fazla küçük olabileceği $b$ konumuna gider. Ama yeni ebeveyni $i$, eski $a_b$ anahtarını tutar ve $b$'nin alt ağacı yığın olduğu için bu anahtar $b$'nin çocuklarından en az o kadar büyüktür. Böylece yeni $i$ olarak $b$ ile iki parça yeniden geçerli olur. Döngü 6. satırda durduğunda $a_i$, çocuklarından en az o kadar büyüktür ve $i_0$'ın alt ağacı bir yığındır. Her geçiş $i$'yi bir düzey aşağı taşır, bu yüzden döngü durur ve her düzeyde en çok 2 karşılaştırma yapar. Yüksekliği $h$ olan bir düğümdeki çağrı en çok $2h$ karşılaştırma yapar.
+7\. satırın $a_i$ anahtarının yerini daha büyük çocuk $a_b$ ile değiştirdiğini varsayın. $i$ konumundaki yeni anahtar eski $a_b$'dir. Bu anahtar eski $a_i$'den büyüktür ve en az öbür çocuk kadar büyüktür, bu yüzden $i$ artık düzenlidir. Ebeveyni $p$ de hâlâ düzenlidir, çünkü ikinci parçaya göre $a_p$ en az eski $a_b$ kadar büyüktür. Eski $a_i$ anahtarı fazla küçük olabileceği $b$ konumuna gider. Ama yeni ebeveyni $i$, eski $a_b$ anahtarını tutar ve $b$'nin alt ağacı yığın olduğu için bu anahtar en az $b$'nin çocukları kadar büyüktür. Böylece yeni $i$ olarak $b$ ile iki parça yeniden geçerli olur. Döngü 6. satırda durduğunda $a_i$ en az çocukları kadar büyüktür ve $i_0$'ın alt ağacı bir yığındır. Her geçiş $i$'yi bir düzey aşağı taşır, bu yüzden döngü durur ve her düzeyde en çok 2 karşılaştırma yapar. Yüksekliği $h$ olan bir düğümdeki çağrı en çok $2h$ karşılaştırma yapar.
 
 `examples/D12/sorting` içindeki `SiftDown` adlı Go fonksiyonu algoritmayı izler ve karşılaştırma sayısını döndürür:
 
@@ -98,7 +98,7 @@ $n = 20$ düğümlü bir yığın; her düğüm yüksekliğiyle işaretlenmişti
 
 ## Yığın sıralaması
 
-Dizi bir yığın olunca en büyük anahtar $a_0$'dır. Onu son anahtar $a_{n-1}$ ile değiştirin; bu, sıralı çıktıdaki yeridir. $a_0, \dots, a_{n-2}$ dizisi artık kök dışında bir yığındır ve bir aşağı kaydırma onu onarır.
+Dizi bir yığın olunca en büyük anahtar $a_0$'dır. Onun yerini son anahtar $a_{n-1}$ ile değiştirin; bu son konum, onun sıralı çıktıdaki yeridir. $a_0, \dots, a_{n-2}$ dizisi artık kök dışında bir yığındır ve bir aşağı kaydırma onu onarır.
 
 ::: algorithm alg:srt-heapsort (Yığın sıralaması)
 1. $i = \lfloor n/2 \rfloor - 1$ değerinden 0'a kadar inerek her $i$ için $n$ büyüklüğündeki yığında $i$ konumunu aşağı kaydırın
@@ -138,7 +138,7 @@ Yığın sıralaması $n$ anahtarı yerinde, en çok $2(n - 1)(\lfloor \log_2 n 
 1\. satır en çok $2(n - 1)$ karşılaştırma yapar. 4. satırın $n - 1$ çağrısının her biri, $m < n$ anahtarlı bir yığının kökünden başlar. Bu yığının yüksekliği $\lfloor \log_2 m \rfloor \le \lfloor \log_2 n \rfloor$'dir, bu yüzden her çağrı en çok $2 \lfloor \log_2 n \rfloor$ karşılaştırma yapar. Toplam en çok $2(n - 1) + 2(n - 1)\lfloor \log_2 n \rfloor$'dir. Yöntem diziyi ve sabit sayıda ek kelime kullanır, bu yüzden yerindedir.
 :::
 
-@fig:srt-opening içinde yığın sıralaması $n = 2000$ için yaklaşık $1.7 \, n \log_2 n$ karşılaştırma yapar; bu, $2 n \log_2 n$ sınırına yakındır. Kökten yapılan bir aşağı kaydırma genellikle en alta kadar iner, çünkü 3. satırın dizinin sonundan yukarı getirdiği anahtar küçüktür. Yığın sıralaması kararlı değildir. $1, 1'$ sırasındaki iki eşit anahtar $1$ ve $1'$ bir yığın oluşturur ve 3. satır bunları değiştirir, bu yüzden çıktı $1', 1$ olur.
+@fig:srt-opening içinde yığın sıralaması $n = 2000$ için yaklaşık $1.7 \, n \log_2 n$ karşılaştırma yapar; bu, $2 n \log_2 n$ sınırına yakındır. Kökten yapılan bir aşağı kaydırma genellikle en alta kadar iner, çünkü 3. satırın dizinin sonundan yukarı getirdiği anahtar küçüktür. Yığın sıralaması kararlı değildir. $1, 1'$ sırasındaki iki eşit anahtar $1$ ve $1'$ bir yığın oluşturur ve 3. satır bunların yerini değiştirir, bu yüzden çıktı $1', 1$ olur.
 
 Bu yöntemin **yığın sıralaması** (heapsort) adı da ikili yığın adı da Williams'tan [@williams1964] gelir; Williams yığını ikinci bir amaç için de kullandı. Yığın iki işlemi $O(\log n)$ adımda destekler. Bir anahtar eklemek için onu sona ekleyin ve ebeveyninden büyük olduğu sürece yukarı taşıyın. En büyük anahtarı çıkarmak için 3. ve 4. satırları kullanın. Bu işlemleri olan bir yapıya [öncelik kuyruğu]{.idx} denir. Bölüm 4, yığını bir anahtarı küçülten bir işlemle genişletir; Dijkstra algoritması bu işleme ihtiyaç duyar.
 

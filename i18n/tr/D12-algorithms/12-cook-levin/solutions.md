@@ -63,7 +63,7 @@ Tümceler $x_1 \to x_3$, $x_2 \to x_3$ ve $x_1$ ile $x_2$'nin ikisinin birden do
 :::
 
 ::: solution exr:ckl-graph-hand
-Çizgenin 9 köşesi ve 15 ayrıtı vardır: 9'u üçgenlerde, 6'sı zıt literaller arasında. Bir bağımsız küme, $C_1$'deki $x_1$, $C_2$'deki $\neg x_2$ ve $C_3$'teki $x_1$'dir. Bu, $x_1 = 1$ ve $x_2 = 0$ verir, $x_3$ herhangi bir değer alabilir. $C_1$'deki $x_2$, $C_2$'deki $\neg x_2$ ve $C_3$'teki $x_1$ köşelerinin her üçgende bir köşesi vardır ama bağımsız değildir, çünkü ilk ikisi zıttır. Formülün beş sağlayan ataması vardır ve çizgenin üç köşeli on iki bağımsız kümesi vardır.
+Çizgenin 9 köşesi ve 15 ayrıtı vardır: 9'u üçgenlerde, 6'sı zıt literaller arasında. Bir bağımsız küme, $C_1$'deki $x_1$, $C_2$'deki $\neg x_2$ ve $C_3$'teki $x_1$'dir. Bu, $x_1 = 1$ ve $x_2 = 0$ verir, $x_3$ herhangi bir değer alabilir. $C_1$'deki $x_2$, $C_2$'deki $\neg x_2$ ve $C_3$'teki $x_1$ köşeleri her üçgenden birer tanedir ama bağımsız değildir, çünkü ilk ikisi zıttır. Formülün beş sağlayan ataması vardır ve çizgenin üç köşeli on iki bağımsız kümesi vardır.
 :::
 
 ::: solution exr:ckl-subset-sum-hand
@@ -81,11 +81,11 @@ $D(G)$ yanlışsa boyama yoktur. Değilse, komşu olmayan her $u, v$ köşe çif
 :::
 
 ::: solution exr:ckl-bin-packing
-PARTITION için $S$ sayıların toplamı olsun. $S$ tekse örneği SUBSET-SUM'ın sabit bir hayır örneğine eşleyin. Değilse aynı sayıları $S/2$ hedefiyle eşleyin: toplamı $S/2$ olan bir küme, bir bölüntünün bir tarafıdır. BIN-PACKING, her nesnenin kutusu sertifika olarak NP'dedir. Zorluk için, toplamı çift olan $S$'li bir PARTITION örneğini aynı boyutlara, $b = 2$ ve $C = S/2$'ye eşleyin. $S/2$ kapasiteli iki kutu, toplam boyutu $S$ olan nesneleri ancak ikisi de doluyken alır, bu yüzden bir yerleştirme bir bölüntüdür. Tek toplamlar sabit bir hayır örneğine gider.
+PARTITION için $S$ sayıların toplamı olsun. $S$ tek sayıysa örneği SUBSET-SUM'ın sabit bir hayır örneğine eşleyin. Değilse örneği aynı sayılara ve $S/2$ hedefine eşleyin: toplamı $S/2$ olan bir küme, bir parçalamanın bir tarafıdır. BIN-PACKING NP'dedir; sertifika, her öğenin hangi kutuda olduğudur. Zorluk için, toplamı çift bir $S$ sayısı olan bir PARTITION örneğini aynı boyutlara, $b = 2$ ve $C = S/2$'ye eşleyin. $S/2$ kapasiteli iki kutu, toplam boyutu $S$ olan öğeleri ancak ikisi de doluyken alır, bu yüzden bir yerleştirme bir parçalamadır. Tek sayı olan toplamlar sabit bir hayır örneğine gider.
 :::
 
 ::: solution exr:ckl-ham-path
-HAM-PATH, yol sertifika olarak NP'dedir. $G$'nin $n \ge 3$ köşesi olsun ve bir $v$ köşesi seçin. $G'$'yü $G$'den şöyle kurun: $v$ ile aynı komşulara sahip bir $v'$ köşesi, yalnızca $v$'ye bağlı bir $s$ köşesi ve yalnızca $v'$'ne bağlı bir $t$ köşesi ekleyin. $v, u_1, \dots, u_{n-1}, v$, $G$'nin bir Hamilton döngüsüyse $s, v, u_1, \dots, u_{n-1}, v', t$, $G'$'nün bir Hamilton yoludur, çünkü $u_{n-1}$, $v$'nin, dolayısıyla $v'$'nün komşusudur. Tersine, $s$ ve $t$'nin derecesi 1'dir, bu yüzden $G'$'nün bir Hamilton yolunun uçları bunlardır. Yol $s, v, u_1, \dots, u_{n-1}, v', t$ biçimindedir ve $u_1, \dots, u_{n-1}$, $G$'nin öbür köşeleridir. O zaman $u_{n-1}$, $v'$'nün, dolayısıyla $v$'nin komşusudur ve $v, u_1, \dots, u_{n-1}, v$, $G$'nin bir Hamilton döngüsüdür.
+HAM-PATH NP'dedir; sertifika yolun kendisidir. $G$'nin $n \ge 3$ köşesi olsun ve bir $v$ köşesi seçin. $G'$'yü $G$'den şöyle kurun: $v$ ile aynı komşulara sahip bir $v'$ köşesi, yalnızca $v$'ye bağlı bir $s$ köşesi ve yalnızca $v'$'ne bağlı bir $t$ köşesi ekleyin. $v, u_1, \dots, u_{n-1}, v$, $G$'nin bir Hamilton döngüsüyse $s, v, u_1, \dots, u_{n-1}, v', t$, $G'$'nün bir Hamilton yoludur, çünkü $u_{n-1}$, $v$'nin, dolayısıyla $v'$'nün komşusudur. Tersine, $s$ ve $t$'nin derecesi 1'dir, bu yüzden $G'$'nün bir Hamilton yolunun uçları bunlardır. Yol $s, v, u_1, \dots, u_{n-1}, v', t$ biçimindedir ve $u_1, \dots, u_{n-1}$, $G$'nin öbür köşeleridir. O zaman $u_{n-1}$, $v'$'nün, dolayısıyla $v$'nin komşusudur ve $v, u_1, \dots, u_{n-1}, v$, $G$'nin bir Hamilton döngüsüdür.
 :::
 
 ::: solution exr:ckl-start-clauses
@@ -99,13 +99,13 @@ $D = \mathrm{S}$ olan hareketler için kuralın 2. durumunu değiştirin: $D = \
 :::
 
 ::: solution exr:ckl-set-cover
-İki problem de NP'dedir, seçilen kümeler ya da köşeler sertifika olarak. Bir $G$ çizgesini ve $k$'yı SET-COVER'a şöyle eşleyin: $U$ ayrıtlar kümesi olsun, $G$'nin her $v$ köşesi için $v$'deki ayrıtlardan oluşan bir $S_v$ kümesi alın ve aynı $k$'yı kullanın. Bir $C$ köşe kümesi bütün ayrıtları ancak ve ancak $v \in C$ için $S_v$ kümelerinin birleşimi $U$ ise örter.
+İki problem de NP'dedir; sertifika, seçilen kümeler ya da köşelerdir. Bir $G$ çizgesini ve $k$'yı SET-COVER'a şöyle eşleyin: $U$ ayrıtlar kümesi olsun, $G$'nin her $v$ köşesi için $v$'deki ayrıtlardan oluşan bir $S_v$ kümesi alın ve aynı $k$'yı kullanın. Bir $C$ köşe kümesi bütün ayrıtları ancak ve ancak $v \in C$ için $S_v$ kümelerinin birleşimi $U$ ise örter.
 
 DOMINATING-SET için $G$'nin yalıtılmış köşelerini silin ve her $uv$ ayrıtı için $u$ ve $v$'ye bağlı yeni bir $w_{uv}$ köşesi ekleyin. Sonuca $G'$ deyin ve $k$'yı tutun. $G$'nin bir köşe örtüsü $C$, $G'$'yü domine eder: her eski köşe bir ayrıt üzerindedir, bu yüzden $C$ içindedir ya da $C$'de bir komşusu vardır ve her $w_{uv}$ için $u$ ya da $v$ $C$ içindedir. Tersine, $D$, $G'$'yü domine etsin. $D$ içindeki her $w_{uv}$'yi $u$ ile değiştirin. Yeni küme daha büyük değildir ve yine domine eder. O zaman her $w_{uv}$, kümede bulunan $u$ ya da $v$ tarafından domine edilir, bu yüzden küme $G$'nin en çok $k$ köşeli bir köşe örtüsüdür.
 :::
 
 ::: solution exr:ckl-planar
-Düzlemsel çizgelerin 3-COLOURING problemi NP'dedir. $G$'yi düzlemde, köşeleri genel konumda ve ayrıtları doğru parçası olarak çizin. O zaman iki ayrıt en çok bir noktada kesişir, üç ayrıt tek bir noktadan geçmez ve en çok $m^2$ kesişme vardır. Bir $uv$ ayrıtı alın ve $u$'dan başlayarak sırayla $1, \dots, r$ noktalarında başka ayrıtları kessin. $i$ noktasına düzeneğin bir $H_i$ kopyasını, $W$ ve $E$ $uv$ boyunca olacak şekilde koyun. $H_1$'in $W$'sini $u$ ile, $H_i$'nin $E$'sini $H_{i+1}$'in $W$'siyle özdeşleştirin ve $H_r$'nin $E$'sini $v$'ye bir ayrıtla bağlayın. Her düzenek iki ayrıt üzerindedir ve kesen ayrıt ondan $N$'den $S$'ye aynı biçimde geçer. Sonuç olan $G'$ düzlemseldir ve polinom büyüklüktedir.
+Düzlemsel çizgelerin 3-COLOURING problemi NP'dedir. $G$'yi düzlemde, köşeleri genel konumda ve ayrıtları doğru parçası olarak çizin. O zaman iki ayrıt en çok bir noktada kesişir, hiçbir noktadan üç ayrıt geçmez ve en çok $m^2$ kesişme vardır. Bir $uv$ ayrıtı alın ve $u$'dan başlayarak sırayla $1, \dots, r$ noktalarında başka ayrıtları kessin. $i$ noktasına düzeneğin bir $H_i$ kopyasını, $W$ ve $E$ $uv$ boyunca olacak şekilde koyun. $H_1$'in $W$'sini $u$ ile, $H_i$'nin $E$'sini $H_{i+1}$'in $W$'siyle özdeşleştirin ve $H_r$'nin $E$'sini $v$'ye bir ayrıtla bağlayın. Her düzenek iki ayrıt üzerindedir ve kesen ayrıt ondan $N$'den $S$'ye aynı biçimde geçer. Sonuç olan $G'$ düzlemseldir ve polinom büyüklüktedir.
 
 $G'$'nün bir boyamasında her düzeneğin $W$ ve $E$ köşeleri aynı renktedir. Bu yüzden $H_r$'nin $E$'si $u$'nun rengindedir ve son ayrıt $u$ ile $v$'ye farklı renkler verdirir. Dolayısıyla boyama $G$'nin bir boyamasına kısıtlanır. Tersine, $G$'nin bir $c$ boyaması, $uv$ ayrıtı üzerindeki $W$ ve $E$ köşelerine $c(u)$ rengini verir ve düzenek bu renkleri genişletir. $H_r$'nin $E$ köşesi $c(u) \ne c(v)$ rengindedir, bu yüzden son ayrıt uygundur.
 :::
@@ -121,7 +121,7 @@ Her $x_i$ 3 tümcede, her $f_i$ 4 tümcede, $p_i, q_i, r_i$ değişkenlerinin he
 :::
 
 ::: solution exr:ckl-integer-programs
-Problem NP'dedir, $x$ sertifika olarak. 3-SAT'ın $x_1, \dots, x_n$ değişkenli bir formülü için her tümceye bir satır yazın: pozitif literalleri üzerinden $x_i$'lerin ve negatif literalleri üzerinden $1 - x_i$'lerin toplamı en az 1 olmalıdır. Sabitleri sağa taşımak, elemanları $1$, $-1$ ve $0$ olan bir $A$ satırı ve 1 eksi negatif literal sayısına eşit bir $b$ elemanı verir. $\{0, 1\}^n$ içindeki bir vektör, ancak ve ancak atama tümcenin bir literalini doğru yapıyorsa satırı sağlar.
+Problem NP'dedir; sertifika $x$'tir. 3-SAT'ın $x_1, \dots, x_n$ değişkenli bir formülü için her tümceye bir satır yazın: pozitif literalleri üzerinden $x_i$'lerin ve negatif literalleri üzerinden $1 - x_i$'lerin toplamı en az 1 olmalıdır. Sabitleri sağa taşımak, elemanları $1$, $-1$ ve $0$ olan bir $A$ satırı ve 1 eksi negatif literal sayısına eşit bir $b$ elemanı verir. $\{0, 1\}^n$ içindeki bir vektör, ancak ve ancak atama tümcenin bir literalini doğru yapıyorsa satırı sağlar.
 :::
 
 ::: solution exr:ckl-cook-paper
@@ -133,7 +133,7 @@ CLIQUE için Karp, bir literal ve onu içeren bir tümceden oluşan her çift i�
 :::
 
 ::: solution exr:ckl-levin-paper
-Levin'in anlamında bir arama problemi, verilen bir $x$ için, uzunluğu $|x|$'in bir polinomuyla sınırlı ve polinom zamanda kontrol edilen bir $R(x, y)$ bağıntısını sağlayan bir $y$ ister. Bu türden her problem ona, örnekler için bir dönüşüm ve çözümleri geri götüren bir dönüşümle, ikisi de polinom zamanda olmak üzere indirgeniyorsa, arama problemi evrenseldir. Notu, aralarında sonlu bir kümenin verilen alt kümelerle örtülmesinin de bulunduğu birkaç problemin evrensel olduğunu söyler. Evrensel bir arama problemi NP-tam bir karar problemi verir: bir $y$ var mı? Arama için bir yöntem ona da karar verir. Öbür yön için @thm:npc-search-decision, CLIQUE için bir karar yönteminin $n + 1$ çağrıyla bir çözüm bulduğunu gösterir. Aynısı her NP-tam problem için geçerlidir, çünkü “bu bitlerle başlayan bir çözüm var mı?” soruları NP'dedir ve ona indirgenir. Levin ayrıca bu türden bir arama probleminin, bir çözümü kontrol etme zamanı dışında, bir sabit çarpan farkıyla optimal bir algoritması olduğunu gösterir. Bütün programları paralel çalıştırır ve çıktılarını kontrol eder.
+Levin'in anlamında bir arama problemi, verilen bir $x$ için, uzunluğu $|x|$'in bir polinomuyla sınırlı ve polinom zamanda kontrol edilen bir $R(x, y)$ bağıntısını sağlayan bir $y$ ister. Bu türden her problem ona, örnekler için bir dönüşüm ve çözümleri geri götüren bir dönüşümle, ikisi de polinom zamanda olmak üzere indirgeniyorsa, o arama problemi evrenseldir. Notu, aralarında sonlu bir kümenin verilen alt kümelerle örtülmesinin de bulunduğu birkaç problemin evrensel olduğunu söyler. Evrensel bir arama problemi NP-tam bir karar problemi verir: bir $y$ var mı? Arama için bir yöntem ona da karar verir. Öbür yön için @thm:npc-search-decision, CLIQUE için bir karar yönteminin $n + 1$ çağrıyla bir çözüm bulduğunu gösterir. Aynısı her NP-tam problem için geçerlidir, çünkü “bu bitlerle başlayan bir çözüm var mı?” soruları NP'dedir ve ona indirgenir. Levin ayrıca bu türden bir arama probleminin, bir çözümü kontrol etme zamanı dışında, bir sabit çarpan farkıyla optimal bir algoritması olduğunu gösterir. Bütün programları paralel çalıştırır ve çıktılarını kontrol eder.
 :::
 
 ::: solution exr:ckl-tovey-paper

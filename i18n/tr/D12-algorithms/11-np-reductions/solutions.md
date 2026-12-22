@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:npc-np
 1. 0, 1, 2, 3, 4, 5 sırası: 01, 12, 23, 34, 45 ve 50 ayrıtlarının hepsi çizgededir.
-2. İkişer ikişer komşu olmayan $k$ köşenin listesi. Bu liste $O(k \log n)$ bit uzunluğundadır. Doğrulayıcı, komşuluk testi tersine çevrilmiş @alg:npc-verify-clique algoritmasıdır.
+2. Hiçbir ikisi komşu olmayan $k$ köşenin listesi. Bu liste $O(k \log n)$ bit uzunluğundadır. Doğrulayıcı, komşuluk testi tersine çevrilmiş @alg:npc-verify-clique algoritmasıdır.
 3. $a_1, \dots, a_6 = 3, 34, 4, 12, 5, 2$ için $\{3, 5\}$ kümesi ($4 + 5 = 9$) ve $\{1, 3, 6\}$ kümesi ($3 + 4 + 2 = 9$).
 :::
 
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:npc-conp
-1. Bütün sayılar çifttir ve 5 tektir, bu yüzden hiçbir alt küme 5 toplamını vermez. Bu, hayır cevabını yalnızca bu örnek için ispatlar. Bir problem, her hayır örneğinin aynı doğrulayıcının kontrol ettiği bir sertifikası varsa coNP içindedir; sayıların tek ya da çift olması bunu sağlamaz.
+1. Bütün sayılar çifttir ve 5 tek sayıdır, bu yüzden hiçbir alt küme 5 toplamını vermez. Bu, hayır cevabını yalnızca bu örnek için ispatlar. Bir problem, her hayır örneğinin aynı doğrulayıcının kontrol ettiği bir sertifikası varsa coNP içindedir; sayıların tek ya da çift olması bunu sağlamaz.
 2. $L \in \mathrm{coNP}$ ise $\overline L \in \mathrm{NP}$ olur. CLIQUE NP-tam olduğundan $\overline L \le_p \text{CLIQUE}$ elde edilir. $\overline L \le_p \text{CLIQUE}$ ise @prop:npc-p-closed gereğince $\overline L \in \mathrm{NP}$ olur, yani $L \in \mathrm{coNP}$.
 3. CLIQUE'in tümleyeni olarak coNP içindedir. CLIQUE'in NP-tam olduğu bilindiğine göre, NP içinde olması yalnızca $\mathrm{NP} = \mathrm{coNP}$ ise, P içinde olması yalnızca $\mathrm{P} = \mathrm{NP}$ ise mümkündür. İkisi de bilinmiyor.
 :::
@@ -63,11 +63,11 @@ $N$ girdinin uzunluğu olsun. O zaman $n \le N$ ve $t \le N$ olur. Bölüm 8'dek
 :::
 
 ::: solution exr:npc-divisor-search
-Sertifika $d$ bölenidir. Doğrulayıcı $2 \le d \le y$ koşulunu kontrol eder ve $x$ sayısını $d$ sayısına böler. Bu, bit sayısında polinom zaman alır. Çarpanlara ayırma için $[2, x]$ aralığında ikili aramayla $(x, y) \in \text{DIVISOR}$ olan en küçük $y$ değerini $O(\log x)$ çağrıyla bulun. Bu $y$, $x$ sayısının 1'den büyük en küçük bölenidir, yani bir $p$ asalıdır. $p$ sayısını kaydedin, $x$ yerine $x / p$ yazın ve $x = 1$ olana kadar yineleyin. En çok $\log_2 x$ asal çarpan vardır, bu yüzden çağrı sayısı $O((\log x)^2)$ olur.
+Sertifika $d$ bölenidir. Doğrulayıcı $2 \le d \le y$ koşulunu kontrol eder ve $x$ sayısını $d$ sayısına böler. Bu, bit sayısına göre polinom zaman alır. Çarpanlara ayırma için $[2, x]$ aralığında ikili aramayla $(x, y) \in \text{DIVISOR}$ olan en küçük $y$ değerini $O(\log x)$ çağrıyla bulun. Bu $y$, $x$ sayısının 1'den büyük en küçük bölenidir, yani bir $p$ asalıdır. $p$ sayısını kaydedin, $x$ yerine $x / p$ yazın ve $x = 1$ olana kadar yineleyin. En çok $\log_2 x$ asal çarpan vardır, bu yüzden çağrı sayısı $O((\log x)^2)$ olur.
 :::
 
 ::: solution exr:npc-preorder
-Özdeşlik fonksiyonu polinom zamanda hesaplanır ve $x \in A \iff x \in A$ olur. İkinci kısım için $y_1 \in B$ ve $y_0 \notin B$ seçin. $x \in A$ ise $f(x) = y_1$, aksi hâlde $f(x) = y_0$ olsun. Bir makine $x \in A$ sorusunu polinom zamanda karar verir ve sonra sabit bir dizgi yazar, bu yüzden $f$ bir indirgemedir. $B = \emptyset$ ise $f(x) \in B$ hiçbir zaman olmaz, bu yüzden yalnızca $A = \emptyset$ kümesi $B$ kümesine indirgenir. Aynı biçimde $\{0, 1\}^*$ kümesine yalnızca $\{0, 1\}^*$ indirgenir.
+Özdeşlik fonksiyonu polinom zamanda hesaplanır ve $x \in A \iff x \in A$ olur. İkinci kısım için $y_1 \in B$ ve $y_0 \notin B$ seçin. $x \in A$ ise $f(x) = y_1$, aksi hâlde $f(x) = y_0$ olsun. Bir makine $x \in A$ sorusuna polinom zamanda karar verir ve sonra sabit bir dizgi yazar, bu yüzden $f$ bir indirgemedir. $B = \emptyset$ ise $f(x) \in B$ hiçbir zaman olmaz, bu yüzden yalnızca $A = \emptyset$ kümesi $B$ kümesine indirgenir. Aynı biçimde $\{0, 1\}^*$ kümesine yalnızca $\{0, 1\}^*$ indirgenir.
 :::
 
 ::: solution exr:npc-union-intersection
@@ -91,19 +91,19 @@ $\mathrm{P} = \mathrm{NP}$ olsun. $L \in \mathrm{NP}$ ise $L \in \mathrm{P}$ olu
 :::
 
 ::: solution exr:npc-halting
-$A \in \mathrm{NP}$ olsun, doğrulayıcısı $V$ ve sınırı $p$ olsun. $x$ için $M_x$, uzunluğu en çok $p(|x|)$ olan her $y$ dizgisini sırayla yazan, $V(x, y)$ işlemini çalıştıran ve sonuç 1 ise duran makine olsun. Hiçbir $y$ işe yaramazsa sonsuza kadar sağa giden bir duruma girer. $f(x) = (M_x, \varepsilon)$ olsun. $M_x$ makinesinin tablosu, $x$ dizgisi içine gömülmüş sabit bir tablodur, bu yüzden $f$ fonksiyonu $|x|$'te polinom zamanda hesaplanır. Şimdi $x \in A$, ancak ve ancak bir $y$ işe yarıyorsa doğrudur; bu da ancak ve ancak $M_x$ duruyorsa doğrudur. HALT problemi NP içinde değildir, çünkü hiç karar verilebilir değildir [@turing1937].
+$A \in \mathrm{NP}$ olsun, doğrulayıcısı $V$ ve sınırı $p$ olsun. $x$ için $M_x$, uzunluğu en çok $p(|x|)$ olan her $y$ dizgisini sırayla yazan, $V(x, y)$ işlemini çalıştıran ve sonuç 1 ise duran makine olsun. Hiçbir $y$ işe yaramazsa sonsuza kadar sağa giden bir duruma girer. $f(x) = (M_x, \varepsilon)$ olsun. $M_x$ makinesinin tablosu, $x$ dizgisi içine gömülmüş sabit bir tablodur, bu yüzden $f$ fonksiyonu $|x|$'e göre polinom zamanda hesaplanır. Şimdi $x \in A$, ancak ve ancak bir $y$ işe yarıyorsa doğrudur; bu da ancak ve ancak $M_x$ duruyorsa doğrudur. HALT problemi NP içinde değildir, çünkü karar verilebilir bile değildir [@turing1937].
 :::
 
 ::: solution exr:npc-edmonds-paper
-Edmonds, zorluğu yalnızca çizgenin büyüklüğüyle cebirsel olarak artan bir algoritmaya iyi algoritma der ve bunu, zorluğu üstel olarak artan bariz sonlu aramayla karşılaştırır. Sonra en büyük eşleme için iyi bir algoritma verir. “Cebirsel olarak”, bir polinomla sınırlı demektir, bu yüzden iyi algoritmalar bir problemi P içine yerleştirenlerdir. Tutte-Berge formülü, en büyük eşlemenin $\min_U \frac12 (n + |U| - o(G - U))$ ayrıtı olduğunu söyler. Burada $o(G - U)$, $G - U$ çizgesinin tek sayıda köşesi olan bileşenlerinin sayısıdır. $k$ için bir evet sertifikası $k$ ayrıtlı bir eşlemedir. Bir hayır sertifikası, $\frac12 (n + |U| - o(G - U)) < k$ olan bir $U$ kümesidir ve bileşenlerin taranmasıyla polinom zamanda kontrol edilir. Böylece problem $\mathrm{NP} \cap \mathrm{coNP}$ içindedir.
+Edmonds, zorluğu çizgenin büyüklüğüyle yalnızca cebirsel olarak artan bir algoritmaya iyi algoritma der ve bunu, zorluğu üstel olarak artan bariz sonlu aramayla karşılaştırır. Sonra en büyük eşleme için iyi bir algoritma verir. “Cebirsel olarak”, bir polinomla sınırlı demektir, bu yüzden iyi algoritmalar bir problemi P içine yerleştirenlerdir. Tutte-Berge formülü, en büyük eşlemenin $\min_U \frac12 (n + |U| - o(G - U))$ ayrıtı olduğunu söyler. Burada $o(G - U)$, $G - U$ çizgesinin tek sayıda köşesi olan bileşenlerinin sayısıdır. $k$ için bir evet sertifikası $k$ ayrıtlı bir eşlemedir. Bir hayır sertifikası, $\frac12 (n + |U| - o(G - U)) < k$ olan bir $U$ kümesidir ve bileşenlerin taranmasıyla polinom zamanda kontrol edilir. Böylece problem $\mathrm{NP} \cap \mathrm{coNP}$ içindedir.
 :::
 
 ::: solution exr:npc-hartmanis-paper
-Hartmanis ve Stearns, sonsuz bir bit dizisi basan çok şeritli bir makinenin adımlarını sayar. $n$. bit $T(n)$ adım içinde basılıyorsa dizi $S_T$ sınıfındadır. Hiyerarşi teoremleri kabaca şunu söyler: $U$ kendi sınırı içinde hesaplanabiliyorsa ve $T(n)^2 / U(n)$ ifadesinin alt limiti 0 ise $S_U$ sınıfı, $S_T$ içinde olmayan bir dizi içerir. İspat, $T$ sınırı içinde kalan bütün makineler üzerinde köşegenleştirme yapar. Aynı argüman karar problemleri için de işler. $T(n) = 2^n$ ve $U(n) = 2^{3n}$ alın. Büyük $n$ için P içindeki her probleme $2^n$ adımda karar verilir; $2^{3n}$ adımda karar verilen bazı problemlere ise $2^n$ adımda karar verilemez. Bu problem EXP içindedir ve P içinde değildir.
+Hartmanis ve Stearns, sonsuz bir bit dizisi basan çok şeritli bir makinenin adımlarını sayar. $n$. bit $T(n)$ adım içinde basılıyorsa dizi $S_T$ sınıfındadır. Hiyerarşi teoremleri kabaca şunu söyler: $U$ kendi sınırı içinde hesaplanabiliyorsa ve $T(n)^2 / U(n)$ ifadesinin alt limiti 0 ise $S_U$ sınıfı, $S_T$ içinde olmayan bir dizi içerir. İspat, $T$ sınırı içinde kalan bütün makineler üzerinde köşegenleştirme yapar. Aynı argüman karar problemleri için de işler. $T(n) = 2^n$ ve $U(n) = 2^{3n}$ alın. Büyük $n$ için P içindeki her probleme $2^n$ adımda karar verilir; $2^{3n}$ adımda karar verilen en az bir probleme ise $2^n$ adımda karar verilemez. Bu problem EXP içindedir ve P içinde değildir.
 :::
 
 ::: solution exr:npc-ladner-paper
-$B$ NP-tam olsun ve $\mathrm{P} \ne \mathrm{NP}$ olsun. Ladner kümesi $A = \{x \in B : f(|x|) \text{ çifttir}\}$ kümesidir. Burada $f$, bir makinenin $n$'de polinom zamanda hesapladığı, yavaş büyüyen bir fonksiyondur. $f(n) = 2i$ iken $A$ kümesi, $n$ uzunluklu girdilerde $B$ ile aynıdır. Evre, bir arama $i$. polinom zamanlı makinenin ve $A$ kümesinin farklı cevap verdiği bir girdi bulunca biter. Böyle bir girdi vardır, çünkü yoksa $A$ ve $B$ yalnızca sonlu sayıda girdide farklı olurdu ve $B$ kümesi P içinde olurdu. $f(n) = 2i + 1$ iken $A$ kümesi bu uzunluklarda boştur. Evre, $i$. indirgemenin bir girdide başarısız olduğu görülünce biter. Böyle bir girdi vardır. Yoksa evre hiç bitmez, $A$ kümesi daha büyük bütün uzunluklarda boştur ve bu yüzden P içindedir, indirgeme de $B$ kümesini P içine koyar. Her makine ve her indirgeme başarısız olur, bu yüzden $A \notin \mathrm{P}$ ve $A$ NP-tam değildir. $A$ kümesine üyelik, $B$ için bir sertifika ve polinom zamanda hesaplanan $f(|x|)$ değerini ister, yani $A \in \mathrm{NP}$.
+$B$ NP-tam olsun ve $\mathrm{P} \ne \mathrm{NP}$ olsun. Ladner kümesi $A = \{x \in B : f(|x|) \text{ çifttir}\}$ kümesidir. Burada $f$, bir makinenin $n$'ye göre polinom zamanda hesapladığı, yavaş büyüyen bir fonksiyondur. $f(n) = 2i$ iken $A$ kümesi, $n$ uzunluklu girdilerde $B$ ile aynıdır. Evre, bir arama $i$. polinom zamanlı makinenin ve $A$ kümesinin farklı cevap verdiği bir girdi bulunca biter. Böyle bir girdi vardır, çünkü yoksa $A$ ve $B$ yalnızca sonlu sayıda girdide farklı olurdu ve $B$ kümesi P içinde olurdu. $f(n) = 2i + 1$ iken $A$ kümesi bu uzunluklarda boştur. Evre, $i$. indirgemenin bir girdide başarısız olduğu görülünce biter. Böyle bir girdi vardır. Yoksa evre hiç bitmez, $A$ kümesi daha büyük bütün uzunluklarda boştur ve bu yüzden P içindedir, indirgeme de $B$ kümesini P içine koyar. Her makine ve her indirgeme başarısız olur, bu yüzden $A \notin \mathrm{P}$ ve $A$ NP-tam değildir. $A$ kümesine üyelik, $B$ için bir sertifika ve polinom zamanda hesaplanan $f(|x|)$ değerini ister, yani $A \in \mathrm{NP}$.
 :::
 
 ::: solution exr:npc-fortnow-paper

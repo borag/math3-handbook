@@ -40,7 +40,7 @@ Boş küme bir ormandır ve bir ormanın her alt kümesi bir ormandır. Değişt
 Ormanlar için değiştirme aksiyomu. (a) İki ayrıtlı, dolayısıyla dört ağaçlı bir $I$ ormanı. (b) Dört ayrıtlı bir $J$ ormanı. $04$ ayrıtı $I$ ile bir döngü kapatır ve kesik çizilmiştir. $12$, $34$ ve $45$ ayrıtları $I$'nın iki ağacını birleştirir. (c) $e = 12$ ayrıtı için $I + e$ ormanı.
 :::
 
-Her bağımsızlık sistemi bir matroid değildir. $a, b, c, d$ yolunda, ortak ucu olmayan ayrıt kümeleri olan eşlemeleri bağımsız küme olarak alın. $I = \{bc\}$ ve $J = \{ab, cd\}$ eşlemeleri için $|I| < |J|$ olur, ama ne $ab$ ne de $cd$ $I$'ya eklenebilir.
+Matroid olmayan bağımsızlık sistemleri de vardır. $a, b, c, d$ yolunda, ortak ucu olmayan ayrıt kümeleri olan eşlemeleri bağımsız küme olarak alın. $I = \{bc\}$ ve $J = \{ab, cd\}$ eşlemeleri için $|I| < |J|$ olur, ama ne $ab$ ne de $cd$ $I$'ya eklenebilir.
 
 ## Tabanlar ve rank
 
@@ -84,12 +84,12 @@ $(E, \mathcal{I})$ bir bağımsızlık sistemi olsun. @alg:grd-matroid-greedy al
 ::: proof
 $(E, \mathcal{I})$ bir matroid olsun ve $G = \{g_1, \dots, g_k\}$ çıktı olsun; elemanlar, algoritmanın onları eklediği sırayla numaralanmış olsun. $G$ kümesi bağımsızdır. Bir tabandır. $G \cup \{e\}$ bağımsız olsaydı, algoritmanın $e$ için test ettiği $A \cup \{e\}$ kümesi onun bir alt kümesi olurdu, dolayısıyla 2. özellik gereğince bağımsız olurdu ve $e$ eklenmiş olurdu. $B = \{b_1, \dots, b_k\}$, $w(b_1) \ge \dots \ge w(b_k)$ olan herhangi bir taban olsun. Her $r$ için $w(g_r) \ge w(b_r)$ olduğunu gösteririz; böylece açgözlü algoritma önde kalır.
 
-Öyle olmadığını varsayalım ve $r$, $w(g_r) < w(b_r)$ olan en küçük indeks olsun. Değiştirme aksiyomunu $I = \{g_1, \dots, g_{r-1}\}$ ve $J = \{b_1, \dots, b_r\}$ kümelerine uygulayın. Bu, $I \cup \{b_j\}$ bağımsız olacak biçimde bir $b_j \in J \setminus I$ elemanı verir ve $w(b_j) \ge w(b_r) > w(g_r)$ olur. Demek ki algoritma $b_j$'yi $g_r$'den önce test etti. O sırada $A$, $I$'nın bir alt kümesiydi, dolayısıyla $A \cup \{b_j\}$ bağımsızdı ve algoritma $b_j$'yi ekledi. O zaman $b_j$, $w(g_s) > w(g_r)$ olan bir $g_s$'dir; bu yüzden $s < r$ ve $b_j \in I$ olur. Bu bir çelişkidir. Demek ki her $B$ tabanı için $w(G) \ge w(B)$ olur. Her bağımsız küme bir tabanın içinde yer alır ve $w \ge 0$ olduğundan o taban en az onun kadar ağırdır. Böylece $G$ en büyük ağırlığa sahiptir.
+Öyle olmadığını varsayalım ve $r$, $w(g_r) < w(b_r)$ olan en küçük indis olsun. Değiştirme aksiyomunu $I = \{g_1, \dots, g_{r-1}\}$ ve $J = \{b_1, \dots, b_r\}$ kümelerine uygulayın. Bu, $I \cup \{b_j\}$ bağımsız olacak biçimde bir $b_j \in J \setminus I$ elemanı verir ve $w(b_j) \ge w(b_r) > w(g_r)$ olur. Demek ki algoritma $b_j$'yi $g_r$'den önce test etti. O sırada $A$, $I$'nın bir alt kümesiydi, dolayısıyla $A \cup \{b_j\}$ bağımsızdı ve algoritma $b_j$'yi ekledi. O zaman $b_j$, $w(g_s) > w(g_r)$ olan bir $g_s$'dir; bu yüzden $s < r$ ve $b_j \in I$ olur. Bu bir çelişkidir. Demek ki her $B$ tabanı için $w(G) \ge w(B)$ olur. Her bağımsız küme bir tabanın içinde yer alır ve $w \ge 0$ olduğundan o taban en az onun kadar ağırdır. Böylece $G$ en büyük ağırlığa sahiptir.
 
 Şimdi bağımsızlık sistemi değiştirme aksiyomunu sağlamasın. $|I| < |J|$ olan öyle $I$ ve $J$ bağımsız kümeleri vardır ki her $e \in J \setminus I$ için $I \cup \{e\}$ bağımlıdır. $k = |I|$ olsun. 2. özellik gereğince $J$'nin alt kümesi olan bir $\{e\}$ kümesi bağımsız olduğundan $k \ge 1$'dir. $I$ üzerinde $w(e) = k + 2$, $J \setminus I$ üzerinde $w(e) = k + 1$ ve başka her yerde $w(e) = 0$ olsun. Algoritma önce $I$'nın elemanlarını dener ve hepsini ekler. Sonra $J \setminus I$'nın elemanlarını dener ve hepsini reddeder. Çıktısının ağırlığı $k(k + 2) = k^2 + 2k$'dır. Oysa $J$'nin ağırlığı en az $(k + 1)^2 = k^2 + 2k + 1$'dir. Demek ki bu ağırlıklar için açgözlü algoritma optimal değildir.
 :::
 
-$a, b, c, d$ yolunun eşlemeleri için, $I = \{bc\}$, $J = \{ab, cd\}$ ve $k = 1$ ile yapılan ispat $w(bc) = 3$ ve $w(ab) = w(cd) = 2$ ağırlıklarını verir. Açgözlü algoritma yalnızca ağırlığı 3 olan $bc$'yi tutar, oysa $\{ab, cd\}$'nin ağırlığı 4'tür. En büyük ağırlıklı eşlemeler başka yöntemler ister ve C9 ile D13 bunlara değinir.
+$a, b, c, d$ yolunun eşlemeleri için, $I = \{bc\}$, $J = \{ab, cd\}$ ve $k = 1$ ile yapılan ispat $w(bc) = 3$ ve $w(ab) = w(cd) = 2$ ağırlıklarını verir. Açgözlü algoritma yalnızca ağırlığı 3 olan $bc$'yi tutar, oysa $\{ab, cd\}$'nin ağırlığı 4'tür. En büyük ağırlıklı eşlemeler başka yöntemler ister ve Bölüm 9 ile D13 bunlara değinir.
 
 ::: check chk:grd-matroids
 1. $E$'nin bütün alt kümelerinin ailesi bir matroid midir? Tabanları nelerdir?

@@ -19,7 +19,7 @@ Noktalar tekrar edebilir, o zaman $\delta = 0$ olur. Buradaki kelime RAM'de her 
 Bir çağrının $n$ noktası $x$'e göre sıralı olsun. İlk $m = \lfloor n/2 \rfloor$ noktayı sol yarı $P_L$'ye, diğerlerini sağ yarı $P_R$'ye koyun ve $x_m$, $P_R$'nin ilk noktasının $x$ değeri olsun. $P_L$'nin her noktasında $x \le x_m$, $P_R$'nin her noktasında $x \ge x_m$ olur. İki çağrı, $P_L$ içindeki en küçük uzaklık $\delta_L$'yi ve $P_R$ içindeki en küçük uzaklık $\delta_R$'yi verir. $\delta = \min(\delta_L, \delta_R)$ olsun. $\delta$'dan küçük uzaklıktaki bir çiftin her yarıda bir noktası olmalıdır. O zaman iki noktası da $|x - x_m| < \delta$ şeridinde yer alır, çünkü $x$ değerleri $\delta$'dan az farklıdır ve $x_m$'nin iki yanındadır. @fig:dac-closest-pair şeridi gösteriyor.
 
 ::: figure fig:dac-closest-pair {fig=d12-dac-closest-pair width=0.85}
-24 noktanın kesikli $x = x_m$ doğrusunda bölünmesi. Yarıların içindeki en küçük uzaklıklar $\delta_L$ ve $\delta_R$'dir. Genişliği $2\delta$ olan gölgeli şerit, daha yakın olabilecek bütün çiftleri içerir. Şeritteki bir $p$ noktasının üstünde, yüksekliği $\delta$ olan dikdörtgen kenarı $\delta/2$ olan sekiz kareye bölünür ve her kare en çok bir nokta içerir.
+24 noktanın kesikli $x = x_m$ doğrusunda bölünmesi. Yarıların içindeki en küçük uzaklıklar $\delta_L$ ve $\delta_R$'dir. Genişliği $2\delta$ olan gölgeli şerit, daha yakın olabilecek bütün çiftleri içerir. Şeritteki bir $p$ noktasının üstünde, yüksekliği $\delta$ olan dikdörtgen, kenarı $\delta/2$ olan sekiz kareye bölünür ve her kare en çok bir nokta içerir.
 :::
 
 En kötü durumda şerit bütün $n$ noktayı içerir, bu yüzden şeritteki bütün çiftleri denemek yine $\Theta(n^2)$ adım sürer. Sonraki önerme bu denemelerin çoğunu ortadan kaldırır.
@@ -35,7 +35,7 @@ Böyle bir $q$ noktası $[x_m - \delta, x_m + \delta] \times [y_p, y_p + \delta]
 ::: algorithm alg:dac-closest-pair (En yakın nokta çifti)
 1. $x$'e göre sıralı $n \ge 2$ nokta verilsin; algoritma $\delta$'yı döndürür ve noktaları $y$'ye göre sıralı bırakır
 2. $n \le 3$ ise bütün çiftleri deneyin, noktaları $y$'ye göre sıralayın ve en küçük uzaklığı döndürün
-3. $m = \lfloor n/2 \rfloor$ olsun ve $x_m$, $m + 1$. noktanın $x$ değeri olsun
+3. $m = \lfloor n/2 \rfloor$ olsun ve $x_m$, $m + 1$ numaralı noktanın $x$ değeri olsun
 4. $\delta = \min(\delta_L, \delta_R)$ olsun; çağrılar $1, \dots, m$ ve $m + 1, \dots, n$ noktaları üzerinde yapılır
 5. iki yarıyı, birleştirmeli sıralamadaki gibi, $y$'ye göre birleştirin
 6. $s_1, \dots, s_t$, $|x - x_m| < \delta$ olan noktalar olsun, $y$'ye göre sıralı

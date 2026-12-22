@@ -27,7 +27,7 @@ Uzunlukları $\ell_1, \dots, \ell_n$ olan bir önek kodu $\sum_i 2^{-\ell_i} \le
 :::
 
 ::: proof
-$\ell = \max_i \ell_i$ olsun. Uzunluğu $\ell_i$ olan bir kod kelimesi, uzunluğu $\ell$ olan tam $2^{\ell - \ell_i}$ kelimenin önekidir. Bir önek kodunda bu kelime kümeleri ayrıktır, çünkü iki kod kelimesini önek olarak taşıyan uzunluğu $\ell$ olan bir kelime, kısa olanı uzun olanın öneki yapardı. Böylece $\sum_i 2^{\ell - \ell_i} \le 2^\ell$ olur ve eşitsizlik çıkar.
+$\ell = \max_i \ell_i$ olsun. Uzunluğu $\ell_i$ olan bir kod kelimesi, uzunluğu $\ell$ olan tam olarak $2^{\ell - \ell_i}$ kelimenin önekidir. Bir önek kodunda bu kelime kümeleri ayrıktır, çünkü iki kod kelimesini önek olarak taşıyan uzunluğu $\ell$ olan bir kelime, kısa olanı uzun olanın öneki yapardı. Böylece $\sum_i 2^{\ell - \ell_i} \le 2^\ell$ olur ve eşitsizlik çıkar.
 
 Karşıtı için uzunlukları $\ell_1 \le \dots \le \ell_n$ olacak biçimde sıralayın ve $c_i = \sum_{k < i} 2^{-\ell_k}$ olsun. O zaman $c_i < 1$ olur ve $k < i$ için $\ell_k \le \ell_i$ olduğundan $c_i$, $2^{-\ell_i}$'nin bir katıdır. $i$ kod kelimesi, $c_i$'nin noktadan sonraki $\ell_i$ ikili basamağı olsun. Basamakları bu kelimeyle başlayan ikili kesirler $[c_i, c_i + 2^{-\ell_i})$ aralığını oluşturur. $c_{i+1} = c_i + 2^{-\ell_i}$ olduğundan bu aralıklar ayrıktır. $i$ kod kelimesi $j$ kod kelimesinin öneki olsaydı $c_j$, $i$'nin aralığında yer alırdı. Dolayısıyla kod bir önek kodudur.
 :::
@@ -77,7 +77,7 @@ $x$ ve $y$, sıklığı en düşük olan iki harf olsun. $x$ ve $y$'nin kod keli
 :::
 
 ::: proof
-Optimal bir $T$ ağacı alın. Yukarıda gösterdiğimiz gibi bu ağaç doludur. $a$, en büyük derinlikteki bir yaprak olsun. Ebeveyninin ikinci bir çocuğu $b$ vardır ve $b$ bir yapraktır, çünkü $b$'nin bir çocuğu $a$'dan daha derin olurdu. $a$ ve $b$ adlarını değiştirerek $y \ne a$ varsayabiliriz. $x$ ile $a$'nın yerlerini değiştirin. Maliyet $(f_a - f_x)(\ell_x - \ell_a)$ kadar değişir; burada $\ell$, $T$ içindeki derinliktir. $f_x$ en küçük olduğundan ilk çarpan en az 0'dır, $a$ en derin olduğundan ikinci çarpan en çok 0'dır. Yani maliyet artmaz. $y$ ile $b$'nin yerlerini aynı biçimde değiştirin. Yeni ağaç optimaldir ve $x$ ile $y$ en büyük derinlikte kardeştir.
+Optimal bir $T$ ağacı alın. Yukarıda gösterdiğimiz gibi bu ağaç doludur. $a$, en büyük derinlikteki bir yaprak olsun. Ebeveyninin ikinci bir çocuğu $b$ vardır ve $b$ bir yapraktır, çünkü $b$'nin bir çocuğu $a$'dan daha derin olurdu. Gerekirse $a$ ve $b$ adlarını birbiriyle değiştirerek $y \ne a$ varsayabiliriz. $x$ ile $a$'nın yerlerini değiştirin. Maliyet $(f_a - f_x)(\ell_x - \ell_a)$ kadar değişir; burada $\ell$, $T$ içindeki derinliktir. $f_x$ en küçük olduğundan ilk çarpan en az 0'dır, $a$ en derin olduğundan ikinci çarpan en çok 0'dır. Yani maliyet artmaz. $y$ ile $b$'nin yerlerini aynı biçimde değiştirin. Yeni ağaç optimaldir ve $x$ ile $y$ en büyük derinlikte kardeştir.
 :::
 
 ::: theorem thm:grd-huffman (Huffman kodları optimaldir)
@@ -92,7 +92,7 @@ $$\mathrm{cost}(H) = \mathrm{cost}(H') + f_x + f_y \le \mathrm{cost}(T') + f_x +
 ve $H$ optimaldir.
 :::
 
-Sıkıştırma ne kadar ileri gidebilir? $N = \sum_i f_i$ olmak üzere $p_i = f_i / N$ olsun ve $L = \sum_i p_i \ell_i$, bir kod kelimesinin ortalama uzunluğu olsun. Shannon entropisi $H = -\sum_i p_i \log_2 p_i$'dir. Her önek kodunda $L \ge H$ olur ve $\ell_i = \lceil -\log_2 p_i \rceil$ uzunlukları Kraft eşitsizliğini sağlar ve $L < H + 1$ verir. Bir Huffman kodu bundan en az o kadar iyidir, bu yüzden $H \le L < H + 1$ olur. Bu sınırları ispatsız veriyoruz [@shannon1948]. “abracadabra” için $H \approx 2.040$ ve $L = 23/11 \approx 2.091$ bittir (harf başına).
+Sıkıştırma ne kadar ileri gidebilir? $N = \sum_i f_i$ olmak üzere $p_i = f_i / N$ olsun ve $L = \sum_i p_i \ell_i$, bir kod kelimesinin ortalama uzunluğu olsun. Shannon entropisi $H = -\sum_i p_i \log_2 p_i$'dir. Her önek kodunda $L \ge H$ olur ve $\ell_i = \lceil -\log_2 p_i \rceil$ uzunlukları Kraft eşitsizliğini sağlar ve $L < H + 1$ verir. Bir Huffman kodu en az bu kod kadar iyidir, bu yüzden $H \le L < H + 1$ olur. Bu sınırları ispatsız veriyoruz [@shannon1948]. “abracadabra” için $H \approx 2.040$ ve $L = 23/11 \approx 2.091$ bittir (harf başına).
 
 ::: check chk:grd-huffman
 1. $\{0, 10, 110, 111\}$ bir önek kodu mudur? $\{0, 01, 11\}$ bir önek kodu mudur? Her birinin Kraft toplamını verin.

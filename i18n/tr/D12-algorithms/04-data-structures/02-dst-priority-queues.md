@@ -21,7 +21,7 @@ Girdi: yığındaki bir $v$ öğesi ve $k \le \kappa(v)$ olan bir $k$ anahtarı.
 4. $h_i = v$ ve $\mathrm{pos}(v) = i$ yapın
 :::
 
-Döngü, $v$'yi anahtarı daha büyük olan her ebeveynin üstüne çıkarır. $v$'yi her düzeyde yazmaz. Ebeveyni boş yere indirir ve $v$'yi sonunda bir kez yazar. Insert($v, k$), $v$'yi $\infty$ anahtarıyla $n$ yerine koyar ve DecreaseKey($v, k$) çağırır. ExtractMin, $h_{n-1}$'i köke taşır ve sırası ters çevrilmiş @alg:srt-sift-down içindeki aşağı itme işlemini çağırır. Bu işlem her değişimde $\mathrm{pos}$ dizisini günceller.
+Döngü, $v$'yi anahtarı daha büyük olan her ebeveynin üstüne çıkarır. $v$'yi her düzeyde yazmaz. Ebeveyni boş yere indirir ve $v$'yi sonunda bir kez yazar. Insert($v, k$), $v$'yi $\infty$ anahtarıyla $n$ yerine koyar ve DecreaseKey($v, k$) çağırır. ExtractMin, $h_{n-1}$'i köke taşır ve sırası ters çevrilmiş @alg:srt-sift-down içindeki aşağı itme işlemini çağırır. Bu işlem her yer değiştirmede $\mathrm{pos}$ dizisini günceller.
 
 ```go file=examples/D12/dict/heap.go region=decrease-key
 func (q *Heap) DecreaseKey(v, k int) {
@@ -66,14 +66,14 @@ Bir $d$ çocuklu yığın, her düğüme $d$ çocuk verir, yani $di + 1, \dots, 
 
 $n$ anahtarlı bir **binom yığını** (binomial heap), her $k$ için en çok bir $B_k$ olan binom ağaçlarının bir listesidir ve her düğümde bir anahtar vardır. Her ağaçta her anahtar çocuklarının anahtarlarından büyük değildir. $B_k$ ağacı ancak ve ancak $n$'nin $2^k$ ağırlıklı biti 1 ise bulunur. Böylece $n \ge 1$ anahtarlı bir binom yığınının en çok $\lfloor \log_2 n \rfloor + 1$ ağacı vardır ve en küçük anahtarı köklerinden biridir.
 
-$B_k$'nin yığın sıralı iki kopyası tek bir karşılaştırmayla bir $B_{k+1}$ olarak bağlanır: anahtarı büyük olan kök, öbür kökün en soldaki çocuğu olur. İki binom yığınının birleşimi, iki sayının 2 tabanında toplanması gibi $k = 0, 1, 2, \dots$ mertebelerinden geçer. $k$ mertebesinde sıfır ile üç arasında ağaç vardır: her yığından bir ağaç ve $k - 1$ mertebesinden gelen bir elde. İki ya da üç ağaç varsa, ikisi $k + 1$ mertebesi için bir elde olarak bağlanır ve varsa kalan ağaç $k$ mertebesinde kalır.
+$B_k$'nin yığın sıralı iki kopyası tek bir karşılaştırmayla bir $B_{k+1}$ olarak bağlanır: anahtarı büyük olan kök, öbür kökün en soldaki çocuğu olur. İki binom yığınının birleşimi, iki sayının 2 tabanında toplanması gibi $k = 0, 1, 2, \dots$ mertebelerinden geçer. $k$ mertebesinde sıfırdan üçe kadar ağaç vardır: her yığından bir ağaç ve $k - 1$ mertebesinden gelen bir elde. İki ya da üç ağaç varsa, ikisi $k + 1$ mertebesi için bir elde olarak bağlanır ve varsa kalan ağaç $k$ mertebesinde kalır.
 
 ::: proposition prop:dst-binomial-union (Binom yığınlarının birleşimi)
 $n_1$ ve $n_2$ anahtarlı iki binom yığınının birleşimi, $n_1 + n_2$ anahtarlı bir binom yığınını $O(\log(n_1 + n_2))$ adımda verir. Böylece bir binom yığını Insert, Min ve ExtractMin işlemlerini $O(\log n)$ adımda yapar.
 :::
 
 ::: proof
-Bir bağlama yığın sırasını korur, çünkü büyük kök küçük kökün altına gider ve $B_k$'nin iki kopyasından bir $B_{k+1}$ yapar. Sonunda her mertebeden en çok bir ağaç vardır ve düğüm sayıları $n_1 + n_2$ olarak toplanır. Her mertebe $O(1)$ adıma mal olur ve en büyük mertebe en çok $\log_2(n_1 + n_2)$'dir. Insert, tek anahtarlı bir yığınla birleşimdir. Min, en çok $\lfloor \log_2 n \rfloor + 1$ kökü tarar. ExtractMin, en küçük anahtarlı kökü $B_k$ ağacından çıkarır. Bu kökün çocukları, bir binom yığını oluşturan $B_{k-1}, \dots, B_0$ ağaçlarının kökleridir. Bunların yığının geri kalanıyla birleşimi $O(\log n)$ adıma mal olur.
+Bir bağlama, büyük kök küçük kökün altına gittiği için yığın sırasını korur ve $B_k$'nin iki kopyasından bir $B_{k+1}$ yapar. Sonunda her mertebeden en çok bir ağaç vardır ve düğüm sayıları $n_1 + n_2$ olarak toplanır. Her mertebe $O(1)$ adıma mal olur ve en büyük mertebe en çok $\log_2(n_1 + n_2)$'dir. Insert, tek anahtarlı bir yığınla birleşimdir. Min, en çok $\lfloor \log_2 n \rfloor + 1$ kökü tarar. ExtractMin, en küçük anahtarlı kökü $B_k$ ağacından çıkarır. Bu kökün çocukları, bir binom yığını oluşturan $B_{k-1}, \dots, B_0$ ağaçlarının kökleridir. Bunların yığının geri kalanıyla birleşimi $O(\log n)$ adıma mal olur.
 :::
 
 @fig:dst-binomial-heap bir birleşimi gösteriyor. $H_1$ yığınının $7$ anahtarı ve $B_2, B_1, B_0$ ağaçları vardır, $H_2$ yığınının ise $6$ anahtarı ve $B_2, B_1$ ağaçları vardır. 0 mertebesinde 41 ağacı kalır. 1 mertebesinde kökleri 28 ve 8 olan ağaçlar, kökü 8 olan bir $B_2$ olarak, yani bir elde olarak bağlanır. 2 mertebesinde üç ağaç vardır. Elde kalır ve kökleri 7 ve 3 olan ağaçlar, kökü 3 olan bir $B_3$ olarak bağlanır. Sonuçta $13 = 1101_2$ anahtar ve $B_3, B_2, B_0$ ağaçları vardır.

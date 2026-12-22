@@ -21,9 +21,9 @@ Bir dizgi kümesine dil de denir. Bu bölümün problemlerinin büyük harflerle
 - CLIQUE: $G$ çizgesinin $k$ köşeli bir kliği olacak biçimdeki $(G, k)$ ikilileri.
 - INDEPENDENT-SET: $G$ çizgesinin $k$ köşeli bir bağımsız kümesi olacak biçimdeki $(G, k)$ ikilileri.
 - HAM-CYCLE: Hamilton döngüsü olan çizgeler.
-- SUBSET-SUM: Bazı $S \subseteq \{1, \dots, n\}$ için $\sum_{i \in S} a_i = t$ olacak biçimdeki doğal sayı listeleri $(a_1, \dots, a_n, t)$.
+- SUBSET-SUM: En az bir $S \subseteq \{1, \dots, n\}$ için $\sum_{i \in S} a_i = t$ olacak biçimdeki doğal sayı listeleri $(a_1, \dots, a_n, t)$.
 
-Her problem, bir nesnenin var olup olmadığını sorar: bir klik, bir döngü, bir alt küme. Karar biçimi çok az şey kaybettirir. Bir eniyileme problemi, $G$'nin $k$ köşeli bir kliği olacak biçimdeki en büyük $k$ değerini ister. Karar problemi için bir algoritma buna, $k = n, n - 1, \dots$ için en çok $n$ soruyla ya da ikili aramayla yaklaşık $\log_2 n$ soruyla cevap verir. @sec:npc-complete kısmında kliğin kendisi de birkaç sorudan elde edilir.
+Her problem, bir nesnenin var olup olmadığını sorar: bir klik, bir döngü, bir alt küme. Karar biçimi çok az şey kaybettirir. Bir optimizasyon problemi, $G$'nin $k$ köşeli bir kliği olacak biçimdeki en büyük $k$ değerini ister. Karar problemi için bir algoritma buna, $k = n, n - 1, \dots$ için en çok $n$ soruyla ya da ikili aramayla yaklaşık $\log_2 n$ soruyla cevap verir. @sec:npc-complete kısmında kliğin kendisi de birkaç sorudan elde edilir.
 
 ## Kodlamalar
 
@@ -35,14 +35,14 @@ Birebir bir $e: I \to \{0, 1\}^*$ dönüşümüne, $I$ örnekler kümesinin bir 
 
 Köşeleri $0, \dots, n - 1$ olan bir çizgenin birkaç doğal kodlaması vardır. Komşuluk matrisi, satır satır yazılan $n^2$ bit verir. Bir ayrıt listesi önce $n$'yi yazar, sonra her ayrıtı ikili düzende bir sayı çifti olarak yazar; $m$ ayrıt için $O((m + 1) \log (n + 1))$ bit gerekir. Hiçbir örneğin kodu olmayan bir dizgiye de cevap verilmelidir. Anlaşmaya göre bu tür dizgiler hayır örnekleridir ve bir algoritma bunları biçim denetimiyle bulur.
 
-Bir sayının büyüklüğü daha önemlidir. $t \ge 1$ için $t$ sayısı ikili düzende $\lfloor \log_2 t \rfloor + 1$ bit, birli düzende ise $t$ simge tutar; birli düzendeki kod $1^t$ dizgisidir. Bölüm 8'de alt küme toplamı için tablo $O(nt)$ adım alır (@def:dyp-pseudo-polynomial). Birli düzendeki bir girdi için bu, büyüklükte polinomdur, çünkü büyüklük en az $n + t$'dir. İkili düzendeki bir girdi için büyüklük yaklaşık $n \log_2 t$'dir. O zaman $N$ büyüklüğündeki bir girdi için $t$, $2^{\sqrt N}$ olabilir ve tablo üstel zaman alır. Bir adım sayısı, girdinin kodlamasını belirtmelidir.
+Bir sayının büyüklüğü daha önemlidir. $t \ge 1$ için $t$ sayısı ikili düzende $\lfloor \log_2 t \rfloor + 1$ bit, birli düzende ise $t$ simge tutar; birli düzendeki kod $1^t$ dizgisidir. Bölüm 8'de alt küme toplamı için tablo $O(nt)$ adım alır (@def:dyp-pseudo-polynomial). Birli düzendeki bir girdi için bu, büyüklüğe göre polinomdur, çünkü büyüklük en az $n + t$'dir. İkili düzendeki bir girdi için büyüklük yaklaşık $n \log_2 t$'dir. O zaman $N$ büyüklüğündeki bir girdi için $t$, $2^{\sqrt N}$ olabilir ve tablo üstel zaman alır. Bir adım sayısı, girdinin kodlamasını belirtmelidir.
 
 ## Polinom ilişkili kodlamalar
 
 Her kod diğerine hızla dönüştürülebiliyorsa iki kodlama birbirinin yerine kullanılabilir.
 
 ::: definition def:npc-related (Polinom ilişkili kodlamalar)
-$I$'nın $e$ ve $e'$ kodlamaları, $e(i)$'den $e'(i)$'yi ve $e'(i)$'den $e(i)$'yi girdilerinin uzunluğunda polinom zamanda hesaplayan algoritmalar varsa polinom ilişkili kodlamalardır.
+$I$'nın $e$ ve $e'$ kodlamaları, $e(i)$'den $e'(i)$'yi ve $e'(i)$'den $e(i)$'yi girdilerinin uzunluğuna göre polinom zamanda hesaplayan algoritmalar varsa polinom ilişkili kodlamalardır.
 :::
 
 Komşuluk matrisi ile ayrıt listesi polinom ilişkilidir. Matristen, $n^2$ eleman üzerinde bir döngü listeyi yazar. Listeden, ayrıtlar üzerinde bir döngü matrisi $O(n^2 + m \log n)$ adımda doldurur. İkili ve birli düzenler polinom ilişkili değildir, çünkü $t$'nin birli kodunun uzunluğu $t$'dir ve bu, ikili kodun uzunluğuna göre üsteldir.
@@ -52,10 +52,10 @@ $e$ ve $e'$, $I$'nın polinom ilişkili kodlamaları olsun. Bir algoritma proble
 :::
 
 ::: proof
-$C$, $e(i)$'yi en çok $p(|e(i)|)$ adımda $e'(i)$'ye dönüştürsün. $A$ da probleme $e'$ altında en çok $q(|e'(i)|)$ adımda karar versin; $p$ ve $q$ katsayıları negatif olmayan polinomlardır. Önce $C$'yi, sonra çıktısı üzerinde $A$'yı çalıştırın ve $n = |e(i)|$ olsun. $C$'nin her adımı $O(\log n)$ bitlik en çok bir kelime yazar, bu yüzden çıktısı bir $r$ polinomu için en çok $r(n)$ bittir. Böylece süre en çok $p(n) + q(r(n))$'dir ve bu, $n$'de bir polinomdur. Cevap doğrudur, çünkü $A$, aynı örneğin kodu olan $e'(i)$ için cevap verir.
+$C$, $e(i)$'yi en çok $p(|e(i)|)$ adımda $e'(i)$'ye dönüştürsün. $A$ da probleme $e'$ altında en çok $q(|e'(i)|)$ adımda karar versin; $p$ ve $q$ katsayıları negatif olmayan polinomlardır. Önce $C$'yi, sonra çıktısı üzerinde $A$'yı çalıştırın ve $n = |e(i)|$ olsun. $C$'nin her adımı $O(\log n)$ bitlik en çok bir kelime yazar, bu yüzden çıktısı bir $r$ polinomu için en çok $r(n)$ bittir. Böylece süre en çok $p(n) + q(r(n))$'dir ve bu, $n$'ye göre bir polinomdur. Cevap doğrudur, çünkü $A$, aynı örneğin kodu olan $e'(i)$ için cevap verir.
 :::
 
-Demek ki polinom zamanlı algoritması olan problemlerin sınıfı, kodlamalar polinom ilişkili olduğu sürece kodlamaya bağlı değildir. Bu bölümün bütün kodlamaları, sayıları ikili düzende yazılmış bu türdendir. Bölümün geri kalanında bir $G$ çizgesinin kodu için $G$, bir ikilinin kodu için $(G, k)$ yazılır.
+Demek ki polinom zamanlı algoritması olan problemlerin sınıfı, kodlamalar polinom ilişkili olduğu sürece kodlamaya bağlı değildir. Bu bölümün bütün kodlamaları bu türdendir ve sayılar ikili düzende yazılır. Bölümün geri kalanında bir $G$ çizgesinin kodu için $G$, bir ikilinin kodu için $(G, k)$ yazılır.
 
 ::: check chk:npc-problems
 1. Köşeleri 0, 1, 2 ve ayrıtları 01 ile 12 olan yolun komşuluk matrisi kodunu yazın.

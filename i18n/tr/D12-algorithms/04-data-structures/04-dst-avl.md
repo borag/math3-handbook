@@ -13,15 +13,15 @@ $n$ düğümlü bir arama ağacının yüksekliği en az $\log_2(n + 1) - 1$'dir
 $y$, sol çocuğu $x$ olan bir arama ağacı düğümü olsun. $A$ ve $B$, $x$'in sol ve sağ alt ağacı, $C$ de $y$'nin sağ alt ağacı olsun. $y$ düğümünde yapılan sağa döndürme, $x$'i $y$'nin yerine koyar, $y$'yi $x$'in sağ çocuğu yapar ve $B$'yi $y$'nin sol alt ağacı yapar. $x$ düğümünde yapılan sola döndürme bunu geri alır. İkisinin her birine **ağaç döndürme** (tree rotation) denir. @fig:dst-rotation ikisini de gösteriyor.
 
 ::: figure fig:dst-rotation {fig=d12-dst-rotation width=0.85}
-$y$ düğümünde sağa döndürme ve onu geri alan, $x$ düğümünde sola döndürme. $A$, $B$ ve $C$ alt ağaçları blok olarak taşınır. Ortadan sıralı dizi her iki yanda da $A, x, B, y, C$'dir. Sağa döndürmede $A$'nın düğümleri bir düzey yukarı, $C$'nin düğümleri bir düzey aşağı iner.
+$y$ düğümünde sağa döndürme ve onu geri alan, $x$ düğümünde sola döndürme. $A$, $B$ ve $C$ alt ağaçları blok olarak taşınır. Sıralı gezinti dizisi her iki yanda da $A, x, B, y, C$'dir. Sağa döndürmede $A$'nın düğümleri bir düzey yukarı çıkar, $C$'nin düğümleri bir düzey aşağı iner.
 :::
 
 ::: proposition prop:dst-rotation (Döndürmeler sırayı korur)
-Bir döndürme üç bağlantıyı $O(1)$ adımda değiştirir. Ağacın ortadan sıralı dizisini korur. Bu yüzden bir ikili arama ağacında yapılan döndürme, aynı anahtarlara sahip bir ikili arama ağacı verir.
+Bir döndürme üç bağlantıyı $O(1)$ adımda değiştirir. Ağacın sıralı gezinti dizisini korur. Bu yüzden bir ikili arama ağacında yapılan döndürme, aynı anahtarlara sahip bir ikili arama ağacı verir.
 :::
 
 ::: proof
-Sağa döndürme, $y$'nin üst bağlantısını $x$'e, $x$'in sağ bağlantısını $y$'ye ve $y$'nin sol bağlantısını $B$'ye çevirir. Döndürmeden önce alt ağacın ortadan sıralı dizisi $A, x, B, y, C$'dir: $y$'nin sol alt ağacı $A, x, B$ dizisini verir. Döndürmeden sonra $x$, sol alt ağacı $A$'dan sonra ve dizisi $B, y, C$ olan sağ alt ağacından önce gelir. Yani dizi yine $A, x, B, y, C$'dir ve ağacın geri kalanı değişmez. Son iddia @prop:dst-inorder sonucundan çıkar.
+Sağa döndürme, $y$'nin üst bağlantısını $x$'e, $x$'in sağ bağlantısını $y$'ye ve $y$'nin sol bağlantısını $B$'ye çevirir. Döndürmeden önce alt ağacın sıralı gezinti dizisi $A, x, B, y, C$'dir: $y$'nin sol alt ağacı $A, x, B$ dizisini verir. Döndürmeden sonra $x$, sol alt ağacı $A$'dan sonra ve dizisi $B, y, C$ olan sağ alt ağacından önce gelir. Yani dizi yine $A, x, B, y, C$'dir ve ağacın geri kalanı değişmez. Son iddia @prop:dst-inorder önermesinden çıkar.
 :::
 
 ## Denge koşulu
@@ -37,7 +37,7 @@ $$
 Değerler $1, 2, 4, 7, 12, 20, 33, \dots$'tür ve @fig:dst-avl-fibonacci, $h \le 4$ için ağaçları gösteriyor.
 
 ::: figure fig:dst-avl-fibonacci {fig=d12-dst-avl-fibonacci width=1.0}
-Yükseklikleri 0 ile 4 arasında olan en küçük AVL ağaçları; düğüm sayıları $n = 1, 2, 4, 7, 12$. $h \ge 2$ için kökün solunda yüksekliği $h - 1$ olan ağaç, sağında yüksekliği $h - 2$ olan ağaç vardır. Her ağacın kökü gölgelidir. Büyüklükler $F_{h+3} - 1$'dir.
+Yükseklikleri 0'dan 4'e kadar olan en küçük AVL ağaçları; düğüm sayıları $n = 1, 2, 4, 7, 12$. $h \ge 2$ için kökün solunda yüksekliği $h - 1$ olan ağaç, sağında yüksekliği $h - 2$ olan ağaç vardır. Her ağacın kökü gölgelidir. Büyüklükler $F_{h+3} - 1$'dir.
 :::
 
 ::: theorem thm:dst-avl-height (AVL ağacının yüksekliği)
@@ -70,10 +70,10 @@ Girdi: her düğümde yüksekliği saklanan bir AVL ağacı ve bir $k$ anahtarı
 4. $\quad$ $x$'in sol alt ağacı 2 daha yüksekse, $\ell$, $x$'in sol çocuğu olsun:
 5. $\quad\quad$ $\ell$'nin sağ alt ağacı soldakinden daha yüksekse $\ell$ düğümünde sola döndürün
 6. $\quad\quad$ $x$ düğümünde sağa döndürün ve durun
-7. $\quad$ $x$'in sağ alt ağacı 2 daha yüksekse, 4 ile 6 arasındaki satırları sol ile sağı değiştirerek uygulayın
+7. $\quad$ $x$'in sağ alt ağacı 2 daha yüksekse, 4'ten 6'ya kadar olan satırları sol ile sağın yerini değiştirerek uygulayın
 :::
 
-$x$, 1. satırdan sonra dengesi bozulan en alttaki düğüm olsun ve yüksek alt ağaç solda olsun. Eklemeden önce sol alt ağacın yüksekliği $h + 1$, sağ alt ağaç $R$'nin yüksekliği $h$ idi. Şimdi sol çocuk $\ell$'nin yüksekliği $h + 2$'dir. $\ell$'nin bir alt ağacının yüksekliği $h + 1$, ötekinin yüksekliği $h$'dir, çünkü $\ell$ dengededir ve yüksekliği artmıştır. Yüksek olan $\ell$'nin sol alt ağacıysa, $x$ düğümündeki sağa döndürme $\ell$'yi en üste koyar. Sol alt ağacının yüksekliği $h + 1$'dir ve yeni sağ çocuğu $x$, yüksekliği $h$ olan iki alt ağaç taşır. Yüksek olan sağ alt ağaçsa ve kökü $g$ ise, iki döndürme $g$'yi en üste koyar. Çocukları $\ell$ ve $x$'in her biri, yükseklikleri $h$ ile $h$ ya da $h - 1$ olan iki alt ağaç alır. Her iki durumda da her düğüm dengededir ve alt ağacın yüksekliği, eklemeden önce olduğu gibi $h + 2$'dir. Bu yüzden onun üstündeki düğümler yüksekliklerini korur ve ekleme en çok bir tek ya da bir çift döndürme yapar.
+$x$, 1. satırdan sonra dengesi bozulan en alttaki düğüm olsun ve yüksek alt ağaç solda olsun. Eklemeden önce sol alt ağacın yüksekliği $h + 1$, sağ alt ağaç $R$'nin yüksekliği $h$ idi. Şimdi sol çocuk $\ell$'nin yüksekliği $h + 2$'dir. $\ell$'nin bir alt ağacının yüksekliği $h + 1$, ötekinin yüksekliği $h$'dir, çünkü $\ell$ dengededir ve yüksekliği artmıştır. Yüksek olan $\ell$'nin sol alt ağacıysa, $x$ düğümündeki sağa döndürme $\ell$'yi en üste koyar. Sol alt ağacının yüksekliği $h + 1$'dir ve yeni sağ çocuğu $x$, yüksekliği $h$ olan iki alt ağaç taşır. Yüksek olan sağ alt ağaçsa ve kökü $g$ ise, iki döndürme $g$'yi en üste koyar. Çocukları $\ell$ ve $x$'in her biri, yükseklikleri $h$ ile $h$ ya da $h - 1$ olan iki alt ağaç alır. Her iki durumda da her düğüm dengededir ve alt ağacın yüksekliği, eklemeden önce olduğu gibi $h + 2$'dir. Bu yüzden onun üstündeki düğümler yüksekliklerini korur ve ekleme en çok bir tek döndürme ya da bir çift döndürme yapar.
 
 ```go file=examples/D12/dict/avl.go region=avl-insert
 func (t *AVL) insert(x *avlNode, k int) *avlNode {

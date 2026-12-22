@@ -27,7 +27,7 @@ $\varphi$ ancak ve ancak yukarıdaki sayıların bazılarının toplamı $t$ ise
 ::: proof
 SUBSET-SUM, Bölüm 11'e göre NP içindedir. Bir atama $\varphi$'yi sağlasın. $x_i = 1$ ise $y_i$'yi, $x_i = 0$ ise $z_i$'yi seçin. O zaman her değişken basamağının toplamı 1 olur. $C_j$ basamağının toplamı, $C_j$ içindeki doğru literallerin sayısına eşittir ve bu sayı 1, 2 ya da 3'tür. 3'e ulaşmak için $C_j$'nin aylak sayılarından 2, 1 ya da 0 tanesini ekleyin.
 
-Tersine, bu sayılardan oluşan bir küme $t$'ye toplansın. Elde olmadığı için her basamağın toplamı $t$'nin verdiği toplamdır. $x_i$ basamağının toplamı 1'dir, bu yüzden küme $y_i$ ile $z_i$'den tek birini içerir ve bu bir atama tanımlar. $C_j$ basamağının toplamı 3'tür ve aylak sayılar bunun en çok 2'sini verir. Dolayısıyla seçilen $y_i$ ya da $z_i$ sayılarından en az birinin $C_j$ basamağında 1 vardır. Bu da atamanın $C_j$'nin bir literalini doğru yaptığı anlamına gelir.
+Tersine, bu sayılardan oluşan bir kümenin toplamı $t$ olsun. Elde olmadığı için her basamağın toplamı $t$'nin verdiği toplamdır. $x_i$ basamağının toplamı 1'dir, bu yüzden küme $y_i$ ile $z_i$'den tek birini içerir ve bu bir atama tanımlar. $C_j$ basamağının toplamı 3'tür ve aylak sayılar bunun en çok 2'sini verir. Dolayısıyla seçilen $y_i$ ya da $z_i$ sayılarından en az birinin $C_j$ basamağında 1 vardır. Bu da atamanın $C_j$'nin bir literalini doğru yaptığı anlamına gelir.
 
 Her biri $n + m$ basamaklı $2n + 2m$ sayı vardır. Bu yüzden örneğin $O((n + m)^2)$ basamağı vardır ve polinom zamanda yazılır.
 :::
@@ -63,7 +63,7 @@ for j := range m {
 return nums, target
 ```
 
-Testler indirgemeyi, bütün alt kümeler üzerinde bir arama ile kontrol eder. Hedefin büyüklüğüne dikkat edin: $n + m$ basamağı vardır, yani $t \ge 10^{n+m-1}$. Bu örneklerde Bölüm 8'deki tablo, $O(kt)$ adımla, üstel zaman alır. Bu yüzden @thm:ckl-subset-sum, [[pseudo-polynomial-time|sözde polinom]] algoritmayla (@def:dyp-pseudo-polynomial) çelişmez. Zorluk, çok basamaklı sayılar ister. Sayılar birli tabanda yazılırsa ya da $k$'nin bir polinomuyla sınırlıysa tablo polinom zamanda çalışır. @fig:ckl-pseudo-polynomial içindeki resim iki tür sınırı karşılaştırır.
+Testler indirgemeyi, bütün alt kümeler üzerinde bir arama ile kontrol eder. Hedefin büyüklüğüne dikkat edin: $n + m$ basamağı vardır, yani $t \ge 10^{n+m-1}$. Bu örneklerde Bölüm 8'deki tablo, $O(kt)$ adımla, üstel zaman alır. Bu yüzden @thm:ckl-subset-sum, [[pseudo-polynomial-time|sözde polinom]] algoritmayla (@def:dyp-pseudo-polynomial) çelişmez. Zorluk, çok basamaklı sayılar ister. Sayılar birli düzende yazılırsa ya da $k$'nin bir polinomuyla sınırlıysa tablo polinom zamanda çalışır. @fig:ckl-pseudo-polynomial içindeki resim iki tür sınırı karşılaştırır.
 
 ::: figure fig:ckl-pseudo-polynomial {fig=d12-ckl-pseudo-polynomial width=0.85}
 Her biri $b$ bitlik $n = 20$ sayı için alt küme toplamı tablosunun adımları ($n \cdot 2^b$), girdinin $n b$ büyüklüğü ve onun karesiyle birlikte, logaritmik ölçekte. $b$ yaklaşık $\log_2 n$ iken tablo hızlıdır, $b$ $n$ gibi büyüdüğünde yavaştır.
@@ -80,7 +80,7 @@ $a_1, \dots, a_k$ pozitif tam sayılarının toplamları eşit olan iki kümeye 
 :::
 
 ::: proof
-İkisi de NP içindedir. Sırt çantası için SUBSET-SUM'un $a_1, \dots, a_k$, $t$ örneğini, $w_i = v_i = a_i$ olan nesnelere, $W = t$ kapasitesine ve $V = t$ değerine eşleyin. Değeri en az $t$ olan uygun bir kümenin ağırlığı en çok $t$, değeri en az $t$'dir ve ağırlık değere eşit olduğundan toplamı $t$'dir.
+İkisi de NP içindedir. Sırt çantası için SUBSET-SUM'ın $a_1, \dots, a_k$, $t$ örneğini, $w_i = v_i = a_i$ olan öğelere, $W = t$ kapasitesine ve $V = t$ değerine eşleyin. Değeri en az $t$ olan uygun bir kümenin ağırlığı en çok $t$, değeri en az $t$'dir ve ağırlık değere eşit olduğundan toplamı $t$'dir.
 
 Parçalama için $S = a_1 + \dots + a_k$ olsun. $t > S$ ise cevap hayırdır, bu yüzden örneği sabit hayır örneği olan $1, 2$'ye eşleyin. Aksi hâlde $p = 2S - t$ ve $q = S + t$ sayılarını ekleyin. Yeni toplam $4S$'tir, bu yüzden bir parçalamanın her tarafının toplamı $2S$'tir. $p + q = 3S > 2S$ olduğundan $p$ ve $q$ sayıları farklı taraflardadır. $p$'nin bulunduğu tarafın toplamı, ancak ve ancak o taraftaki diğer sayıların toplamı $t$ ise $2S$ olur. Böylece yeni örneğin ancak ve ancak $a_i$'lerin bazılarının toplamı $t$ ise bir parçalaması vardır.
 :::

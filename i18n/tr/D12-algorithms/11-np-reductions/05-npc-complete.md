@@ -14,7 +14,7 @@ NP içindeki her problemin kendisine indirgendiği bir problem, en az onların h
 Her $A \in \mathrm{NP}$ için $A \le_p B$ ise $B$ karar problemine **NP-zor** (NP-hard) denir. $B$ NP-zor ise ve $B \in \mathrm{NP}$ ise $B$'ye **NP-tam** (NP-complete) denir.
 :::
 
-NP-zor bir problemin NP içinde olması gerekmez. Durma problemi, yani girdileriyle birlikte durdukları makinelerin kümesi, NP-zordur ve hiç karar verilebilir değildir (@exr:npc-halting). Bu terim, karar problemi olmayan problemler için de kullanılır: bir eniyileme probleminin çözümü, polinom zamanlı ek işle NP-zor bir karar problemine karar verebiliyorsa o problem NP-zordur. Bu anlamda Bölüm 8'deki gezgin satıcı problemi NP-zordur.
+NP-zor bir problem NP içinde olmayabilir. Durma problemi, yani makineler ile üzerinde durdukları girdilerden oluşan ikililerin kümesi, NP-zordur ve karar verilebilir bile değildir (@exr:npc-halting). Bu terim, karar problemi olmayan problemler için de kullanılır: bir optimizasyon probleminin çözümü, polinom zamanlı ek işle NP-zor bir karar problemine karar verdiriyorsa bu optimizasyon problemi NP-zordur. Bu anlamda Bölüm 8'deki gezgin satıcı problemi NP-zordur.
 
 ::: theorem thm:npc-complete-in-p (P içindeki bir NP-tam problem)
 $B$ NP-tam olsun.
@@ -48,7 +48,7 @@ Yön önemlidir. Bilinen $B$ problemi yeni $C$ problemine indirgenir, tersi değ
 
 ## Arama karar problemine indirgenir
 
-Bir karar problemi yalnızca bir klik olup olmadığını sorar. Evet ya da hayır diye cevap veren bir algoritma, birkaç soru daha sorarak klik de bulabilir.
+Bir karar problemi yalnızca bir klik olup olmadığını sorar. Evet ya da hayır diye cevap veren bir algoritma, birkaç soru daha sorarak kliği de bulabilir.
 
 ::: algorithm alg:npc-search-clique (Bir karar yöntemiyle klik bulmak)
 Girdi: köşeleri $1, \dots, n$ olan bir $G$ çizgesi, bir $k \ge 2$ sayısı ve $H$ çizgesinin $k$ köşeli bir klik içerip içermediğine karar veren bir $D(H, k)$ yöntemi.

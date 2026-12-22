@@ -14,7 +14,7 @@ abcabcab gibi bir kelime 3 adımla tekrarlanır. Her harf, üç yer ilerisindeki
 $w$, uzunluğu $n$ olan bir kelime olsun ve $p \ge 1$ olsun. $0 \le i < n - p$ koşulunu sağlayan her $i$ için $w_i = w_{i+p}$ ise $p$ sayısına $w$'nin bir **periyot** (period) değeri denir.
 :::
 
-$p \ge n$ olan her sayı bir periyottur, çünkü koşul bu durumda boştur. abcabcab kelimesinin periyotları 3, 6, 8 ve daha büyük her sayıdır. Bir periyodun uzunluğu bölmesi gerekmez: abcabcab, abc'nin bir kuvveti değildir. Periyotlar, öbür taraftan bakılan kenarlıklardır.
+$p \ge n$ olan her sayı bir periyottur, çünkü koşul bu durumda boştur. abcabcab kelimesinin periyotları 3, 6, 8 ve daha büyük her sayıdır. Bir periyot kelimenin uzunluğunu bölmeyebilir: abcabcab, abc'nin bir kuvveti değildir. Periyotlar, öbür taraftan bakılan kenarlıklardır.
 
 ::: proposition prop:str-period-border (Periyotlar ve kenarlıklar)
 $w$, uzunluğu $n$ olan bir kelime olsun ve $1 \le p \le n$ olsun. $p$ sayısı ancak ve ancak $w[p:]$ kelimesi $w$'nin bir kenarlığıysa, yani $w$'nin $n - p$ uzunluğunda bir kenarlığı varsa $w$'nin bir periyodudur. Buna göre $w$ kelimesinin $n$'ye kadar olan periyotları, $k \in \pi^*(n)$ için $n - k$ sayılarıdır. Burada $\pi$, $w$ kelimesinin önek fonksiyonudur. En küçük periyot $n - \pi(n)$'dir.
@@ -28,7 +28,7 @@ Go dilindeki `Periods` fonksiyonu $\pi(n), \pi(\pi(n)), \dots$ zinciri boyunca i
 
 ## İki periyot
 
-$w$ kelimesinin $p$ ve $q$ periyotları varsa, $\gcd(p, q)$ periyodu da var mıdır? Uzun kelimelerde vardır, kısa kelimelerde olmayabilir. Uzunluğu 6 olan abaaba kelimesinin 3 ve 5 periyotları vardır ama 1 periyodu yoktur. Sonraki teorem, böyle kelimelerin en uzununun 6 olduğunu gösterir.
+$w$ kelimesinin $p$ ve $q$ periyotları varsa, $\gcd(p, q)$ periyodu da var mıdır? Uzun kelimelerde vardır, kısa kelimelerde olmayabilir. Uzunluğu 6 olan abaaba kelimesinin 3 ve 5 periyotları vardır ama 1 periyodu yoktur. Sonraki teorem, böyle kelimelerin en büyük uzunluğunun 6 olduğunu gösterir.
 
 ::: theorem thm:str-fine-wilf (Fine ve Wilf)
 $w$, uzunluğu $n$ olan ve $p$ ile $q$ periyotları olan bir kelime olsun. $n \ge p + q - \gcd(p, q)$ ise $\gcd(p, q)$, $w$ kelimesinin bir periyodudur.

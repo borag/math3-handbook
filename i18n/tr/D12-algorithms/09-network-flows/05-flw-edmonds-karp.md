@@ -109,7 +109,7 @@ Her artırmanın bir kritik ikilisi vardır, bu yüzden en çok $2m \cdot n/2 = 
 
 ## Daha hızlı algoritmalar
 
-1970'te Y. Dinitz uzaklıkları daha iyi kullanmanın bir yolunu buldu [@dinitz2006]. Artık ağın $d$ uzaklıklarını sabitleyin ve $N_f$ içinden yalnızca $d(v) = d(u) + 1$ olan $(u, v)$ yaylarını tutun. Bu yaylar düzey çizgesini oluşturur. $N_f$ içinde $s$'den $t$'ye giden her en kısa yol düzey çizgesinin bir yoludur. Bir engelleyici akış, düzey çizgesinde $s$'den $t$'ye giden her yolun en az bir yayını dolduran bir akıştır.
+1970'te Y. Dinitz uzaklıkları daha iyi kullanmanın bir yolunu buldu [@dinitz2006]. Artık ağın $d$ uzaklıklarını sabitleyin ve $N_f$ içinden yalnızca $d(v) = d(u) + 1$ olan $(u, v)$ yaylarını tutun. Bu yaylar düzey çizgesini oluşturur. $N_f$ içinde $s$'den $t$'ye giden her en kısa yol düzey çizgesinin bir yoludur. Bir engelleyici akış, düzey çizgesi içinde kalan ve orada $s$'den $t$'ye giden her yolun en az bir yayını dolduran bir akıştır.
 
 ::: algorithm alg:flw-dinitz (Dinitz algoritması)
 Girdi: kaynağı $s$, kuyusu $t$ olan bir $N$ akış ağı.
@@ -143,10 +143,10 @@ return 0 // no path from u: later searches skip u
 
 Bir evrenin her yolu düzey çizgesinin bir yayını doldurur. Hiçbir yol bir düzeyden bir alttaki düzeye inen yayı kullanmadığı için böyle bir yay evre içinde geri gelmez. Bu yüzden bir evre en çok $2m$ yol bulur. Her yol $O(n)$ adım artı `next` işaretçilerini ilerleten adımlar kadar sürer ve bunlar evre başına toplam $O(m)$ eder. Böylece bir evre $O(nm)$ adım sürer. Bir evreden sonra $N_f$ içinde $s$'den $t$'ye giden her yol öncekinden uzundur, bu yüzden $d_f(t)$ büyür ve en çok $n - 1$ evre vardır (@exr:flw-dinitz-paper). Bu, toplamda $O(n^2 m)$ adım verir.
 
-Başka yöntemler yolları hiç kullanmaz. A. V. Goldberg ve R. E. Tarjan'ın it-yeniden etiketle yöntemi, bir köşenin gönderdiğinden çoksını alabildiği bir ön akış tutar [@goldberg1988]. Fazlalığı daha düşük etiketli köşelere doğru yaylar boyunca iter ve itemeyen bir köşenin etiketini yükseltir. En basit biçimi $O(n^2 m)$ adım sürer, iyi veri yapılarıyla $O(nm \log(n^2/m))$ olur. 2022'de L. Chen, R. Kyng, Y. P. Liu, R. Peng, M. Probst Gutenberg ve S. Sachdeva, polinom büyüklükteki tam sayı kapasiteler için $m^{1 + o(1)}$ zamanda çalışan bir algoritma buldu [@chen2022]. Sürekli optimizasyondan yöntemler kullanır ve en küçük maliyetli akışları da bulur.
+Başka yöntemler yolları hiç kullanmaz. A. V. Goldberg ve R. E. Tarjan'ın it-yeniden etiketle yöntemi, bir köşenin gönderdiğinden fazlasını alabildiği bir ön akış tutar [@goldberg1988]. Fazlalığı daha düşük etiketli köşelere doğru yaylar boyunca iter ve itemeyen bir köşenin etiketini yükseltir. En basit biçimi $O(n^2 m)$ adım sürer, iyi veri yapılarıyla $O(nm \log(n^2/m))$ olur. 2022'de L. Chen, R. Kyng, Y. P. Liu, R. Peng, M. Probst Gutenberg ve S. Sachdeva, polinom büyüklükteki tam sayı kapasiteler için $m^{1 + o(1)}$ zamanda çalışan bir algoritma buldu [@chen2022]. Sürekli optimizasyondan yöntemler kullanır ve en küçük maliyetli akışları da bulur.
 
 ::: check chk:flw-edmonds-karp
 1. @fig:flw-opening içinde sıfır akıştan başlayın. @alg:flw-edmonds-karp algoritmasının ilk yolunun kaç yayı vardır ve bu uzunlukta hangi yollar vardır?
 2. $C = 5$ için @fig:flw-slow içindeki ağda Dinitz algoritması kaç artırma yapar ve kaç evrede?
-3. @alg:flw-edmonds-karp algoritmasının art arda en çok $2m$ artırmasında $t$'nin uzaklığının aynı kaldığını gösterin.
+3. @alg:flw-edmonds-karp algoritmasında, $t$'nin uzaklığını aynı bırakan artırmalardan art arda en çok $2m$ tane olabileceğini gösterin.
 :::

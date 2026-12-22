@@ -19,7 +19,7 @@ $$
 A(x_0) = a_0 + x_0 \bigl( a_1 + x_0 ( a_2 + \dots + x_0 (a_{n-2} + x_0 a_{n-1}) \dots ) \bigr) .
 $$
 
-$x_0, \dots, x_{m-1}$ birbirinden farklı sayılar olsun. $(x_0, A(x_0)), \dots, (x_{m-1}, A(x_{m-1}))$ ikililerinin listesi, $A$'nın bir **nokta-değer gösterimi**dir (point-value representation). Aynı noktalardaki değerleriyle verilen iki polinom, nokta nokta toplanır ve çarpılır: $C(x_i) = A(x_i) B(x_i)$. Böylece çarpım yalnızca $m$ çarpma ister. $C$ çarpımının derecesi $2n - 2$'ye kadar çıkar. Bu yüzden $m \ge 2n - 1$ nokta gerekir ve $A$ ile $B$'nin hepsinde verilmiş olması gerekir.
+$x_0, \dots, x_{m-1}$ birbirinden farklı sayılar olsun. $(x_0, A(x_0)), \dots, (x_{m-1}, A(x_{m-1}))$ ikililerinin listesi, $A$'nın bir **nokta-değer gösterimi**dir (point-value representation). Aynı noktalardaki değerleriyle verilen iki polinom, nokta nokta toplanır ve çarpılır: $C(x_i) = A(x_i) B(x_i)$. Böylece çarpım yalnızca $m$ çarpma ister. $C$ çarpımının derecesi $2n - 2$'ye kadar çıkar. Bu yüzden $m \ge 2n - 1$ nokta gerekir ve $A$ ile $B$'nin bu noktaların hepsinde verilmiş olması gerekir.
 
 @fig:dac-point-value, derecesi 2 olan iki polinomu ve derecesi 4 olan çarpımlarını beş noktada gösterir.
 
@@ -29,7 +29,7 @@ $x_0, \dots, x_{m-1}$ birbirinden farklı sayılar olsun. $(x_0, A(x_0)), \dots,
 
 ## Bir polinomu değerleri belirler
 
-Değerlerle verilen biçim tam bir tanımdır. Bunu sonraki önerme gösterir. İspatı, katsayıları herhangi bir cisimde olan polinomlar için çalışır. Örneğin rasyonel, gerçek ya da karmaşık sayılar veya bir asal modülünde tam sayılar için.
+Değerlerle verilen biçim tam bir betimlemedir. Bunu sonraki önerme gösterir. İspatı, katsayıları herhangi bir cisimde olan polinomlar için çalışır. Örneğin rasyonel, gerçek ya da karmaşık sayılar veya bir asal modülünde tam sayılar için.
 
 ::: proposition prop:dac-interpolation (Interpolasyon)
 $x_0, \dots, x_{n-1}$ birbirinden farklı, $y_0, \dots, y_{n-1}$ ise herhangi sayılar olsun. Her $i$ için $A(x_i) = y_i$ olan, derecesi $n$'den küçük tek bir $A$ polinomu vardır.
@@ -43,7 +43,7 @@ $$
 en çok $n - 1$ dereceli bir polinomdur. $i$ için olan çarpım $x_i$'de 1, diğer her $x_j$ noktasında 0'dır. Bu yüzden $A(x_i) = y_i$ olur. Teklik: $A$ ve $A'$ ikisi de koşulu sağlıyorsa, $A - A'$ polinomunun derecesi $n$'den küçüktür ve $x_0, \dots, x_{n-1}$ olmak üzere $n$ kökü vardır. Derecesi $d$ olan sıfırdan farklı bir polinomun en çok $d$ kökü vardır, bu yüzden $A - A' = 0$ olur.
 :::
 
-Değerlerden katsayıları bulmaya interpolasyon yapmak denir. Böylece değerlerle çarpımın üç adımı vardır: $A$ ve $B$'yi $2n - 1$ noktada hesaplamak, değerleri çarpmak ve $C$'yi interpolasyonla bulmak. Ortadaki adım $O(n)$ işlem ister. Her noktada Horner algoritmasını ve Lagrange formülünü kullanırsak ilk ve son adım $\Theta(n^2)$ işlem ister. Bu, evrişim formülünden daha iyi değildir. Kazanç, hesaplamayı ve interpolasyonu hızlı yapan bir nokta seçiminden gelmelidir. $\pm x$ noktaları yardım eder: $A(x) = A_e(x^2) + x A_o(x^2)$ olur. Burada $A_e$ ve $A_o$, $A$'nın çift ve tek katsayılarından oluşan polinomlardır. Böylece $x$ ve $-x$ noktalarındaki değerler, $x^2$ noktasındaki $A_e$ ve $A_o$ işini paylaşır. Bu bölmeyi her düzeyde yinelemek için kareler de yine $\pm x^2$ çiftleri hâlinde gelmelidir. Birim kökler bu özelliğe sahiptir.
+Değerlerden katsayıları bulmaya interpolasyon yapmak denir. Böylece değerlerle çarpımın üç adımı vardır: $A$ ve $B$'yi $2n - 1$ noktada hesaplamak, değerleri çarpmak ve $C$'yi interpolasyonla bulmak. Ortadaki adım $O(n)$ işlem ister. Her noktada Horner algoritmasını ve Lagrange formülünü kullanırsak ilk ve son adım $\Theta(n^2)$ işlem ister. Bu, evrişim formülünden daha iyi değildir. Kazanç, hesaplamayı ve interpolasyonu hızlı yapan bir nokta seçiminden gelmelidir. $\pm x$ noktaları yardım eder: $A(x) = A_e(x^2) + x A_o(x^2)$ olur. Burada $A_e$ ve $A_o$, $A$'nın çift ve tek indisli katsayılarından oluşan polinomlardır. Böylece $x$ ve $-x$ noktalarındaki değerler, $x^2$ noktasındaki $A_e$ ve $A_o$ işini paylaşır. Bu bölmeyi her düzeyde yinelemek için kareler de yine $\pm x^2$ çiftleri hâlinde gelmelidir. Birim kökler bu özelliğe sahiptir.
 
 ::: check chk:dac-point-value
 1. $2 + 3x - x^2 + 4x^3$ polinomunun $x = 2$ noktasındaki değerini Horner algoritması ile hesaplayın ve işlemleri sayın.

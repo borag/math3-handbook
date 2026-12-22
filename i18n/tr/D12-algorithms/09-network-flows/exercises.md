@@ -72,11 +72,11 @@ Ford ve Fulkerson [@ford1956], bir akışı $s$'den $t$'ye giden yollar boyunca 
 :::
 
 ::: exercise exr:flw-elias-paper {level=4 source=elias1956}
-Elias, Feinstein ve Shannon [@elias1956], teoremi kesim için, çıkarıldığında kaynaktan kuyuya hiç yol bırakmayan bir yay kümesi olarak ifade eder. İçermeye göre minimal olan böyle her kümenin, bir $s$-$t$ kesimi $(S, T)$ için ileri yaylar kümesi olduğunu gösterin. Bütün kapasiteler pozitif olduğunda, onların en küçük değerinin @def:flw-cut içindeki en küçük değere eşit olduğu sonucunu çıkarın.
+Elias, Feinstein ve Shannon [@elias1956], teoremi, kesimi çıkarıldığında kaynaktan kuyuya hiç yol bırakmayan bir yay kümesi sayarak ifade eder. İçermeye göre minimal olan böyle her kümenin, bir $s$-$t$ kesimi $(S, T)$ için ileri yaylar kümesi olduğunu gösterin. Bütün kapasiteler pozitif olduğunda, onların en küçük değerinin @def:flw-cut içindeki en küçük değere eşit olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:flw-edmonds-karp-paper {level=4 source=edmonds1972}
-Edmonds ve Karp [@edmonds1972], artık kapasitesi en büyük olan bir yol boyunca artıran kuralı da inceler. Kapasiteler tam sayı ve en büyük değer $|f^*|$ iken, böyle bir yolun artık kapasitesinin en az $(|f^*| - |f|)/(2m)$ olduğunu gösterin. Bu kuralın $O(m \log |f^*|)$ artırma yaptığı sonucunu çıkarın ve böyle bir yolu bulmanın bir yolunu verin.
+Edmonds ve Karp [@edmonds1972], artık kapasitesi en büyük olan bir yol boyunca artıran kuralı da inceler. Kapasiteler tam sayı ve en büyük değer $|f^*|$ iken, böyle bir yolun artık kapasitesinin en az $(|f^*| - |f|)/(2m)$ olduğunu gösterin. Bu kuralın $O(m \log |f^*|)$ artırma yaptığı sonucunu çıkarın ve böyle bir yolu bulmak için bir yöntem verin.
 :::
 
 ::: exercise exr:flw-history {level=4 source=schrijver2002}

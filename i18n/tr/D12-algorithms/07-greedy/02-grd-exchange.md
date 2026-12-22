@@ -81,7 +81,7 @@ slices.SortStableFunc(order, func(a, b int) int { return jobs[a].D - jobs[b].D }
 EDF'nin optimal olduğunun ispatı yeni bir yöntem kullanır. Herhangi bir optimal çizelge alın. Onu adım adım açgözlü çizelgeye dönüştürün. Her adım iki işin yerini değiştirir ve hiçbir adım çizelgeyi kötüleştirmez. Sonunda açgözlü çizelge optimal olan kadar iyidir. Bu biçimdeki bir ispata **değiştirme argümanı** (exchange argument) denir.
 
 ::: theorem thm:grd-lateness (Önce en erken son teslim zamanı kuralı optimaldir)
-Bütün çizelgeler arasında en büyük gecikmesi en küçük olan çizelge, @alg:grd-edf algoritmasının çizelgesidir.
+Bütün çizelgeler arasında, @alg:grd-edf algoritmasının çizelgesinden daha küçük bir en büyük gecikmesi olan çizelge yoktur.
 :::
 
 ::: proof

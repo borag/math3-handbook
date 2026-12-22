@@ -22,11 +22,11 @@ Yol sıkıştırma olmadan ranka göre birleştirme, kökünün rankı 3 olan bi
 Büyüklüğe göre birleştirme, @alg:union-find içindeki gibi, küçük kümenin kökünü öbür kökün çocuğu yapar.
 
 1. Büyüklüğe göre birleştirmenin ve ranka göre birleştirmenin farklı kökler seçtiği bir birleştirme dizisi verin.
-2. Yol sıkıştırmalı büyüklüğe göre birleştirmede, $h(x)$ aynı bağlamaların sıkıştırma olmadan kurduğu ormanda $x$'in yüksekliği olsun. $h$'nin @prop:dsu-rank-properties önermesindeki özellik 1 ve 2'ye sahip olduğunu ve @lem:dsu-rank-count sonucunu sağladığını gösterin. @thm:dsu-log-star sonucunun büyüklüğe göre birleştirme için de geçerli olduğunu sonuçlandırın.
+2. Yol sıkıştırmalı büyüklüğe göre birleştirmede, $h(x)$ aynı bağlamaların sıkıştırma olmadan kurduğu ormanda $x$'in yüksekliği olsun. $h$'nin @prop:dsu-rank-properties önermesindeki özellik 1 ve 2'ye sahip olduğunu ve @lem:dsu-rank-count sonucunu sağladığını gösterin. @thm:dsu-log-star sonucunun büyüklüğe göre birleştirme için de geçerli olduğunu çıkarın.
 :::
 
 ::: exercise exr:dsu-log-path {level=2}
-$n = 2^k$ olsun. Yol sıkıştırma olmadan ranka göre yapılan $n - 1$ birleştirmeden sonra bir bulma işleminin $k + 1$ düğüm ziyaret ettiği bir dizi verin. Yol sıkıştırma olmadan $n - 1$ birleştirmenin ve $m$ bulma işleminin $\Theta(m \log n)$ adıma mal olabileceğini sonuçlandırın.
+$n = 2^k$ olsun. Yol sıkıştırma olmadan ranka göre yapılan $n - 1$ birleştirmeden sonra bir bulma işleminin $k + 1$ düğüm ziyaret ettiği bir dizi verin. Yol sıkıştırma olmadan $n - 1$ birleştirmenin ve $m$ bulma işleminin $\Theta(m \log n)$ adıma mal olabileceğini çıkarın.
 :::
 
 ::: exercise exr:dsu-a2-closed {level=2}
@@ -36,7 +36,7 @@ $n = 2^k$ olsun. Yol sıkıştırma olmadan ranka göre yapılan $n - 1$ birleş
 
 ::: exercise exr:dsu-alpha-small {level=2}
 1. $10^{80} < 2^{266}$ eşitsizliğinden yararlanarak, $10^{616}$ sınırını kullanmadan $n \le 10^{80}$ için $\alpha(n) \le 4$ olduğunu gösterin.
-2. $k \geq 2$ için $A_k(1) \geq t(k - 1)$ olduğunu gösterin ve $n \geq 2$ için $\alpha(n) \le \log^{*} n + 1$ olduğunu sonuçlandırın.
+2. $k \geq 2$ için $A_k(1) \geq t(k - 1)$ olduğunu gösterin ve $n \geq 2$ için $\alpha(n) \le \log^{*} n + 1$ olduğunu çıkarın.
 :::
 
 ::: exercise exr:dsu-rank-count-proof {level=3}
@@ -47,8 +47,8 @@ $n = 2^k$ olsun. Yol sıkıştırma olmadan ranka göre yapılan $n - 1$ birleş
 Yol sıkıştırmayı kullanın ve kökleri rank kullanmadan herhangi bir biçimde bağlayın. $\mathrm{size}(x)$, $x$'in alt ağacındaki düğüm sayısı olsun. Bir bulma yolunda $x$'ten ebeveyni $y$'ye atılan bir adıma, $\mathrm{size}(y) \geq 2 \, \mathrm{size}(x)$ ise hafif, değilse ağır adım deyin.
 
 1. Bir bulma yolunda en çok $\log_2 n$ hafif adım olduğunu gösterin.
-2. $y$ kök olmadığı sürece $\mathrm{size}(y)$ değerinin hiç büyümediğini ve $y$ kök değilken $x$'ten $y$'ye atılan bir ağır adımın $\mathrm{size}(y)$ değerini en az yarıya indirdiğini gösterin.
-3. $m$ işlemin $O(m \log n)$ adıma mal olduğunu sonuçlandırın.
+2. $y$ kök olmadığı sürece $\mathrm{size}(y)$ değerinin hiç büyümediğini ve $y$ kök değilken $x$'ten $y$'ye atılan bir ağır adımın $\mathrm{size}(y)$ değerini yarısına ya da daha azına indirdiğini gösterin.
+3. $m$ işlemin $O(m \log n)$ adıma mal olduğunu çıkarın.
 :::
 
 ::: exercise exr:dsu-halving-log-star {level=3}
@@ -84,7 +84,7 @@ Seidel ve Sharir rankları düşük ve yüksek olmak üzere iki parçaya ayırd�
 
 1. Her bulma işlemine kökünü, kökünün çocuğunu ve rankı $s$'den küçük olan son düğümünü yükleyin. Rankı $s$'den küçük olan her öbür düğümün toplamda en çok $s$ kez yüklendiğini gösterin.
 2. Rankı en az $s$ olan düğümlerin sayısının en çok $n / 2^{s-1}$ olduğunu ve her birinin en çok $R$ kez yüklendiğini gösterin.
-3. $m$ işlemin $O(m \log \log n)$ adıma mal olduğunu sonuçlandırın. Seidel ve Sharir böyle ayırmaları parçalara yeniden uygular ve böylece $O(m \, \alpha(n))$ sınırına ulaşır.
+3. $m$ işlemin $O(m \log \log n)$ adıma mal olduğunu çıkarın. Seidel ve Sharir böyle ayırmaları parçalara yeniden uygular ve böylece $O(m \, \alpha(n))$ sınırına ulaşır.
 :::
 
 ::: exercise exr:dsu-percolation-compute {level=2 compute=true}

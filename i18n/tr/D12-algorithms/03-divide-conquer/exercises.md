@@ -60,8 +60,8 @@ $n$ basamaklı iki sayıyı üç parçaya bölün: bunlar derecesi 2 olan $a(t)$
 :::
 
 ::: exercise exr:dac-padding {level=3}
-1. Derecesi $n$'den küçük iki polinomu çarpmak için @thm:dac-convolution teoremi 2'nin bir kuvvetine kadar sıfır ekler. $N < 4n$ olduğunu ve eklemenin maliyetinin en çok bir sabit çarpan olduğunu gösterin.
-2. $n = 3^k$ için katsayıları indekslerinin 3'e göre kalanına göre bölün ve dönüşümün, uzunluğu $n/3$ olan üç çağrıyla $O(n \log n)$ işlem aldığını gösterin.
+1. Derecesi $n$'den küçük iki polinomu çarpmak için @thm:dac-convolution teoremi 2'nin bir kuvvetine kadar sıfır ekler. $N < 4n$ olduğunu ve eklemenin maliyeti en çok sabit bir çarpanla büyüttüğünü gösterin.
+2. $n = 3^k$ için katsayıları indislerinin 3'e bölümünden kalana göre bölün ve dönüşümün, uzunluğu $n/3$ olan üç çağrıyla $O(n \log n)$ işlem aldığını gösterin.
 3. $a$ vektörünü $N$ uzunluğuna kadar sıfırlarla doldurmak, $n$ uzunluklu dönüşümü vermez. Hangi değerleri verir?
 :::
 
@@ -74,7 +74,7 @@ Akra ve Bazzi sınırlarını @thm:dac-akra-bazzi içindeki integralle ifade ett
 :::
 
 ::: exercise exr:dac-gauss-split {level=4 source=heideman1984}
-J. W. Cooley ve J. W. Tukey [@cooley1965], uzunluğu $n = r_1 r_2$ olan bir dönüşümü uzunlukları $r_1$ ve $r_2$ olan dönüşümlere böldü. M. T. Heideman, D. H. Johnson ve C. S. Burrus bu fikri Gauss'un yaklaşık 1805 tarihli bir notunda buldu [@heideman1984]. $0 \le j_1, k_1 < r_1$ ve $0 \le j_2, k_2 < r_2$ olmak üzere $j = j_1 + r_1 j_2$ ve $k = k_2 + r_2 k_1$ yazın. $y_k$ değerinin, uzunluğu $r_2$ olan $r_1$ dönüşümden, sonra $\omega$ kuvvetleriyle $n$ çarpımdan, sonra uzunluğu $r_1$ olan $r_2$ dönüşümden elde edildiğini gösterin. $n = 12$ için işlemleri küçük dönüşümlerin tanımlarıyla sayın ve $144$ ile karşılaştırın.
+J. W. Cooley ve J. W. Tukey [@cooley1965], uzunluğu $n = r_1 r_2$ olan bir dönüşümü uzunlukları $r_1$ ve $r_2$ olan dönüşümlere böldü. M. T. Heideman, D. H. Johnson ve C. S. Burrus bu fikri Gauss'un yaklaşık 1805 tarihli bir notunda buldu [@heideman1984]. $0 \le j_1, k_1 < r_1$ ve $0 \le j_2, k_2 < r_2$ olmak üzere $j = j_1 + r_1 j_2$ ve $k = k_2 + r_2 k_1$ yazın. $y_k$ değerinin, uzunluğu $r_2$ olan $r_1$ tane dönüşümden, sonra $\omega$ kuvvetleriyle $n$ çarpımdan, sonra uzunluğu $r_1$ olan $r_2$ tane dönüşümden elde edildiğini gösterin. $n = 12$ için işlemleri küçük dönüşümlerin tanımlarıyla sayın ve $144$ ile karşılaştırın.
 :::
 
 ::: exercise exr:dac-binary-carry {level=4 source=karatsuba1962}

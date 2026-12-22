@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-S. A. Cook 1971'de, polinom zamanda deterministik olmayan bir makinenin kabul ettiği her problemin, sağlanabilirliğin tümleyeni olan disjonktif normal biçimdeki totolojilere indirgendiğini ispatladı [@cook1971]. Ayrıca alt çizge probleminin de aynı derecede zor olduğunu ispatladı. L. A. Levin aynı teoremi arama problemleri için bağımsız olarak buldu ve bir kümenin örtüsü gibi birkaç evrensel problemi sıraladı [@levin1973]. R. M. Karp 1972'de, sağlanabilirlikten başlayan bir indirgeme ağacıyla 21 problemin NP-tam olduğunu gösterdi [@karp1972]. Ağacında klik, köşe örtüsü, kromatik sayı, Hamilton döngüsü, sırt çantası ve parçalama vardır.
+S. A. Cook 1971'de, deterministik olmayan bir makinenin polinom zamanda kabul ettiği her problemin, sağlanabilirliğin tümleyeni olan disjonktif normal biçimdeki totolojilere indirgendiğini ispatladı [@cook1971]. Ayrıca alt çizge probleminin de aynı derecede zor olduğunu ispatladı. L. A. Levin aynı teoremi arama problemleri için bağımsız olarak buldu ve bir kümenin örtüsü gibi birkaç evrensel problemi sıraladı [@levin1973]. R. M. Karp 1972'de, sağlanabilirlikten başlayan bir indirgeme ağacıyla 21 problemin NP-tam olduğunu gösterdi [@karp1972]. Ağacında klik, köşe örtüsü, kromatik sayı, Hamilton döngüsü, sırt çantası ve parçalama vardır.
 
 L. Stockmeyer 1973'te, üç rengin düzlemsel çizgeler için bile zor olduğunu ispatladı [@stockmeyer1973]. M. R. Garey, D. S. Johnson ve L. Stockmeyer 1976'da bu tür indirgemelerin birçoğunu sadeleştirdi [@garey1976]. Garey ve Johnson da 1979 tarihli kitaplarında bilinen NP-tam problemleri bir araya getirdi [@garey1979]. C. A. Tovey 1984'te her değişkenin kaç kez geçebileceğini sınırladı [@tovey1984]. B. Aspvall, M. F. Plass ve R. E. Tarjan 1979'da 2-SAT'ı doğrusal zamana indirdi [@aspvall1979].
 
@@ -16,7 +16,7 @@ Davis ve Putnam'ın yöntemi [@davis1960] ile Davis, Logemann ve Loveland'ın ge
 
 ## Buradan nereye
 
-D14 Hesaplama Karmaşıklığı; uzayı, polinom hiyerarşisini ve devreleri ele alır ve daha çok problemin kendi sınıfları için tam olduğunu ispatlar. F2 Mantık, önerme formüllerini ve DPLL'ye dayanan çözücüleri inceler. D15 Rastgele Algoritmalar, Schöning'in yürüyüşü gibi rastgele yürüyüşleri analiz eder. C7 Kombinatoryal Optimizasyon, NP-zor problemler için yaklaşım algoritmaları verir. D25 Olasılıksal Olarak Denetlenebilir İspatlar ise bunlardan bazılarının iyi yaklaşıklanamayacağını gösterir.
+D14 Hesaplama Karmaşıklığı; bellek alanını, polinom hiyerarşisini ve devreleri ele alır ve daha çok problemin kendi sınıfları için tam olduğunu ispatlar. F2 Mantık, önerme formüllerini ve DPLL'ye dayanan çözücüleri inceler. D15 Rastgele Algoritmalar, Schöning'in yürüyüşü gibi rastgele yürüyüşleri analiz eder. C7 Kombinatoryal Optimizasyon, NP-zor problemler için yaklaşım algoritmaları verir. D25 Olasılıksal Olarak Denetlenebilir İspatlar ise bunlardan bazılarının iyi yaklaşıklanamayacağını gösterir.
 
 ## Başka kitaplar
 

@@ -25,7 +25,7 @@ $D_\varphi$'nin bir $H$ Hamilton döngüsü $c_j$'ye $i$. satırın bir $a$ dü�
 :::
 
 ::: proof
-$H$'nin $c_j$'den başka bir düğüme çıktığını varsayalım. $b$'ye giren yaylar $a$'dan, $c_j$'den ve $b$'nin öbür yanındaki $d$ tamponundan gelir. $H$ içinde $a$'dan çıkan yay $c_j$'ye gider ve $c_j$'den çıkan yay $b$'ye gitmez. Yani $H$, $b$'ye $d$'den girer. $H$'nin ikiden çok düğümü olduğu için $d$'ye geri dönemez, bu yüzden $b$'den $a$'ya gider. Şimdi $e$, $a$'nın öbür yanındaki tampon olsun. Onun yalnızca iki komşusu vardır: $a$ ve bir başka satır düğümü olan $e'$. $a$'ya zaten $b$'den girilmiş ve $a$'dan $c_j$'ye çıkılmıştır. Bu yüzden $H$, $e$'ye $e'$'den girmeli ve $e'$'ye çıkmalıdır. Bütün düğümlerden geçen bir döngü bunu yapamaz.
+$H$'nin $c_j$'den, $b$ olmayan bir düğüme çıktığını varsayalım. $b$'ye giren yaylar $a$'dan, $c_j$'den ve $b$'nin öbür yanındaki $d$ tamponundan gelir. $H$ içinde $a$'dan çıkan yay $c_j$'ye gider ve $c_j$'den çıkan yay $b$'ye gitmez. Yani $H$, $b$'ye $d$'den girer. $H$'nin ikiden çok düğümü olduğu için $d$'ye geri dönemez, bu yüzden $b$'den $a$'ya gider. Şimdi $e$, $a$'nın öbür yanındaki tampon olsun. Onun yalnızca iki komşusu vardır: $a$ ve bir başka satır düğümü olan $e'$. $a$'ya zaten $b$'den girilmiş ve $a$'dan $c_j$'ye çıkılmıştır. Bu yüzden $H$, $e$'ye $e'$'den girmeli ve $e'$'ye çıkmalıdır. Bütün düğümlerden geçen bir döngü bunu yapamaz.
 :::
 
 ## İndirgeme
@@ -39,7 +39,7 @@ DIR-HAM-CYCLE, Bölüm 11'e göre NP içindedir. Çizgenin $n(3m + 3) + m + 2$ d
 
 Bir atama $\varphi$'yi sağlasın. $s$'den başlayın ve satırlardan sırayla, her birinden uçtan uca geçin: $x_i = 1$ ise soldan sağa, $x_i = 0$ ise sağdan sola. Sonra $t$'ye ve oradan $s$'ye gidin. Her $C_j$ tümcesi için doğru bir literal seçin. Bu literal $x_i$ ise $i$. satırdan sağa gidilir ve satır $3j - 1$ düğümünden $3j$ düğümüne geçer. Bu yayı $c_j$ üzerinden bir sapmayla değiştirin. Literal $\neg x_i$ ise $i$. satırdan sola gidilir ve satır $3j$ düğümünden $3j - 1$ düğümüne geçer. Sapma aynı yöndedir. Sonuç bir Hamilton döngüsüdür.
 
-Tersine, $H$ bir Hamilton döngüsü olsun. @lem:ckl-detour gereğince $c_j$ üzerinden geçen her sapma, ayrıldığı satıra geri döner. Her sapmayı, satırın iki ucu arasındaki yayla değiştirin. Sonuç olan $H'$, tümce düğümleri olmayan çizgenin bir Hamilton döngüsüdür. Bu çizgede bir satırın iç düğümlerinin yayları yalnızca satırdaki iki komşusuna gider. Bu yüzden $H'$ her satırdan tek parça hâlinde, bir uçtan öbür uca geçer. Bir satırdan çıkan yaylar o satırın uçlarından sonraki satırın uçlarına, $n$. satırdan ise $t$'ye gittiği için $H'$, $s$'den başlayarak $1, 2, \dots, n$ satırlarından sırayla geçer. $i$. satıra sağa doğru geçiliyorsa $x_i = 1$ olsun. $c_j$ düğümüne bir $i$ satırından sapmayla uğranır. Literali $x_i$ ise sapma $3j - 1$ düğümünden $3j$ düğümüne, satırın yönünde gider, yani $x_i = 1$ olur. Literali $\neg x_i$ ise $x_i = 0$ olur. Her iki durumda da $C_j$ sağlanır.
+Tersine, $H$ bir Hamilton döngüsü olsun. @lem:ckl-detour gereğince $c_j$ üzerinden geçen her sapma, ayrıldığı satıra geri döner. Her sapmayı, satırın bu sapmanın iki ucu arasındaki yayıyla değiştirin. Sonuç olan $H'$, tümce düğümleri olmayan çizgenin bir Hamilton döngüsüdür. Bu çizgede bir satırın iç düğümlerinin yayları yalnızca satırdaki iki komşusuna gider. Bu yüzden $H'$ her satırdan tek parça hâlinde, bir uçtan öbür uca geçer. Bir satırdan çıkan yaylar o satırın uçlarından sonraki satırın uçlarına, $n$. satırdan ise $t$'ye gittiği için $H'$, $s$'den başlayarak $1, 2, \dots, n$ satırlarından sırayla geçer. $i$. satırdan sağa doğru geçiliyorsa $x_i = 1$ olsun. $c_j$ düğümüne bir $i$ satırından sapmayla uğranır. Literali $x_i$ ise sapma $3j - 1$ düğümünden $3j$ düğümüne, satırın yönünde gider, yani $x_i = 1$ olur. Literali $\neg x_i$ ise $x_i = 0$ olur. Her iki durumda da $C_j$ sağlanır.
 :::
 
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-hamiltonian
@@ -91,7 +91,7 @@ $D$, en az iki düğümlü yönlü bir çizge olsun. Her $v$ düğümünü $v_{\
 :::
 
 ::: proof
-$D$'nin bir $v_1, \dots, v_k$ Hamilton döngüsü, her $v_i$'nin üç köşesinden sırayla geçen ve $(v_i)_{\mathrm{out}} (v_{i+1})_{\mathrm{in}}$ ayrıtlarını kullanan bir döngü verir. Tersine, $H$, $G$'nin bir Hamilton döngüsü olsun. Her $v_{\mathrm{mid}}$'in derecesi 2'dir, bu yüzden $H$, $v_{\mathrm{in}}, v_{\mathrm{mid}}, v_{\mathrm{out}}$ yolunu içerir. $H$'yi, böyle bir yoldan içten dışa geçtiği yönde izleyin. $v_{\mathrm{out}}$'tan sonra bir $w_{\mathrm{in}}$ köşesine giden bir ayrıt alır, çünkü $v_{\mathrm{out}}$'un öbür bütün komşuları $w_{\mathrm{in}}$ biçimindeki köşelerdir. Sonra $w_{\mathrm{mid}}$ ve $w_{\mathrm{out}}$ ile devam etmelidir. Böylece $H$ her yoldan içten dışa geçer ve yolların sırası, $D$'nin yayları boyunca bir Hamilton döngüsüdür. $G$'nin $3n$ köşesi vardır ve HAM-CYCLE NP içindedir.
+$D$'nin bir $v_1, \dots, v_k$ Hamilton döngüsü, her $v_i$'nin üç köşesinden sırayla geçen ve $(v_i)_{\mathrm{out}} (v_{i+1})_{\mathrm{in}}$ ayrıtlarını kullanan bir döngü verir. Tersine, $H$, $G$'nin bir Hamilton döngüsü olsun. Her $v_{\mathrm{mid}}$'in derecesi 2'dir, bu yüzden $H$, $v_{\mathrm{in}}, v_{\mathrm{mid}}, v_{\mathrm{out}}$ yolunu içerir. $H$'yi, böyle bir yolu $v_{\mathrm{in}}$'den $v_{\mathrm{out}}$'a doğru geçtiği yönde izleyin. $v_{\mathrm{out}}$'tan sonra bir $w_{\mathrm{in}}$ köşesine giden bir ayrıt alır, çünkü $v_{\mathrm{out}}$'un öbür bütün komşuları $w_{\mathrm{in}}$ biçimindeki köşelerdir. Sonra $w_{\mathrm{mid}}$ ve $w_{\mathrm{out}}$ ile devam etmelidir. Böylece $H$ her yolu in köşesinden out köşesine doğru geçer ve yolların sırası, $D$'nin yayları boyunca bir Hamilton döngüsüdür. $G$'nin $3n$ köşesi vardır ve HAM-CYCLE NP içindedir.
 :::
 
 ```go file=examples/D12/sat/reduce.go region=directed-to-undirected
@@ -118,7 +118,7 @@ return h
 Problem NP içindedir: tur sertifikadır. $n$ köşeli bir $G$ çizgesi verilsin. Uzaklık komşular arasında 1, diğer köşeler arasında 2 olsun ve $L = n$ alalım. Uzunluğu $n$ olan bir tur yalnızca $G$'nin ayrıtlarını kullanır, yani $G$'nin bir Hamilton döngüsüdür. Her Hamilton döngüsü de böyle bir turdur.
 :::
 
-Yani @thm:dyp-held-karp teoremindeki $O(2^n n^2)$ süresi bir rastlantı değildir. Gezgin satıcı problemi için polinom zamanlı bir yöntem, NP'deki her problem için de böyle bir yöntem verirdi. Hamilton yolu problemi HAM-PATH de NP-tamdır (@exr:ckl-ham-path) ve Bölüm 11 ile birlikte iki yol probleminin her birinin diğerine indirgendiği sonucu çıkar.
+Yani @thm:dyp-held-karp teoremindeki $O(2^n n^2)$ süresi bir rastlantı değildir. Gezgin satıcı problemi için polinom zamanlı bir yöntem, NP'deki her problem için de böyle bir yöntem verirdi. Hamilton yolu problemi HAM-PATH de NP-tamdır (@exr:ckl-ham-path) ve Bölüm 11 ile birlikte Hamilton yolu ve Hamilton döngüsü problemlerinin her birinin diğerine indirgendiği sonucu çıkar.
 
 ::: check chk:ckl-hamiltonian
 1. Çalışılan örnek (@ex:ckl-running) için $D_\varphi$'nin düğümlerini sayın.
