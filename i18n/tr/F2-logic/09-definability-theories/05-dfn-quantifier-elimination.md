@@ -36,8 +36,8 @@ $\mathrm{DLO}$ teorisinde niceleyici eleme vardır.
 ::: proof
 @lem:dfn-qe-one lemmasının hipotezini kontrol edelim. $\psi$, $y, x_1, \dots, x_n$ değişkenlerindeki literallerin bir tümel evetlemesi olsun. Doğrusal bir sıralamada $\neg (u < v)$ formülü $(v < u \vee u = v)$ formülüne, $\neg (u = v)$ formülü ise $(u < v \vee v < u)$ formülüne denktir. Bu değiştirmelerden ve dağılma özelliğinden sonra $\psi$, $u < v$ ve $u = v$ biçimindeki atomik formüllerin tümel evetlemelerinin bir tikel evetlemesidir. $\exists y$ yine $\vee$ üzerine dağılır, bu yüzden $\psi$'yi atomik formüllerin bir tümel evetlemesi alabiliriz. $y$ içermeyen bileşenler $\exists y$ niceleyicisinin kapsamının dışına alınabilir. Bu durumda:
 
-- $y < y$ bir çarpansa, $\exists y \, \psi$ formülü $\bot$ ile denktir. $y = y$ çarpanı atılabilir.
-- $y = x_i$ ya da $x_i = y$ bir çarpansa, $\exists y \, \psi$ formülü, niceleyicisi olmayan $\psi[x_i / y]$ formülüne denktir.
+- $y < y$ bir bileşense, $\exists y \, \psi$ formülü $\bot$ ile denktir. $y = y$ bileşeni atılabilir.
+- $y = x_i$ ya da $x_i = y$ bir bileşense, $\exists y \, \psi$ formülü, niceleyicisi olmayan $\psi[x_i / y]$ formülüne denktir.
 - Aksi hâlde $\psi$, iki $I, J$ indis kümesi için $\bigwedge_{i \in I} x_i < y \wedge \bigwedge_{j \in J} y < x_j$ biçimindedir.
 
 Son durumda $\exists y \, \psi$ formülünün $\mathrm{DLO}$ içinde $\bigwedge_{i \in I, \, j \in J} x_i < x_j$ formülüne denk olduğunu öne sürüyoruz. $I$ ya da $J$ boşsa bu formül $\neg \bot$ olur. $y$ varsa, $x_i < y < x_j$ ifadesi geçişkenlikle $x_i < x_j$ verir. Tersine, her $i \in I$ ve $j \in J$ için $x_i < x_j$ olsun. $I$ ve $J$ ikisi de boş değilse, $x_i$ ($i \in I$) değerlerinin en büyüğünü ve $x_j$ ($j \in J$) değerlerinin en küçüğünü alalım. O zaman $x_i < x_j$ olur ve yoğunluk, bunların arasında bir $y$ verir. $J$ boşsa, en büyük eleman olmadığı için en büyük $x_i$ değerinin üstünde bir $y$ vardır. $I$ boşsa, en küçük eleman olmadığı için en küçük $x_j$ değerinin altında bir $y$ vardır. İkisi de boşsa herhangi bir eleman işe yarar.
