@@ -1,7 +1,7 @@
 ---
 title: Kuadratik formlarla konikler ve kuadrikler
 source: content/G2-classical-geometry/06-conics-quadrics/index.md
-source_hash: "c00a4e60"
+source_hash: "cbf5a52c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir el fenerini bir duvara tutun. Işık bir koniyi doldurur ve duvar koniyi bir
 Dört düzlemle kesilen bir çift koni. (a) Eksene dik bir düzlem çember verir. (b) Eğik bir düzlem elips verir. (c) Koninin bir doğrusuna paralel bir düzlem parabol verir. (d) Dik eğimli bir düzlem koninin iki yarısını da keser ve hiperbolün iki kolunu verir.
 :::
 
-Yunanlılar bu eğrileri bir koninin kesitleri olarak inceledi. Koordinatlarda bunların her biri, $x$ ve $y$ cinsinden ikinci dereceden bir polinomun sıfır kümesidir. Böyle bir polinom $(x, y, 1)$ değişkenlerinde bir kuadratik formdur, bu yüzden simetrik bir $3 \times 3$ matrisi vardır. Bundan sonra işi A1 ve A2 ciltlerinin doğrusal cebiri yapar: spektral teorem eksenleri, imza ise türü bulur. Uzayda aynı yöntem on yedi kuadrik yüzey türü verir.
+Koordinatlarda bu eğrilerin her biri, $x$ ve $y$ cinsinden ikinci dereceden bir polinomun sıfır kümesidir. Böyle bir polinom $(x, y, 1)$ değişkenlerinde bir kuadratik formdur, bu yüzden simetrik bir $3 \times 3$ matrisi vardır. Bundan sonra işi A1 ve A2 ciltlerinin doğrusal cebiri yapar: spektral teorem eksenleri, imza ise türü bulur. Uzayda aynı yöntem on yedi kuadrik yüzey türü verir.
 
 ## Hedefler
 

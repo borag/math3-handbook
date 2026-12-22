@@ -1,7 +1,7 @@
 ---
 title: Baire kategori teoremi
 source: content/N3-real-analysis/09-baire/02-baire-theorem.md
-source_hash: "85b5af9e"
+source_hash: "b62f7fe9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $B_n$ kümeleri boş değildir, kapalıdır ve iç içedir; çapları en çok $2
 ::: lean thm:baire-category
 :::
 
-@fig:baire-nested-balls içindeki resim, kuruluşu düzlemde gösterir; burada her $U_n$ bir eğrinin tümleyenidir. Eğriler kapalıdır ve hiçbir daire içermez, bu yüzden tümleyenleri yoğun açık kümelerdir. Her yeni yuvar bir öncekinin içinde yer alır ve bir sonraki eğriyle kesişmez.
+@fig:baire-nested-balls içindeki resim, kuruluşu düzlemde gösterir; burada her $U_n$ bir eğrinin tümleyenidir. Eğriler kapalıdır ve hiçbir daire içermez, bu yüzden tümleyenleri yoğun açık kümelerdir.
 
 ::: figure fig:baire-nested-balls {fig=n3-baire-nested-balls width=0.8}
 @thm:baire-category ispatı düzlemde; $U_n$, $C_n$ eğrisinin tümleyenidir. (a) $B_1$ yuvarı $C_1$ eğrisiyle kesişmez, içindeki $B_2$ yuvarı da $C_2$ ile kesişmez. (b) (a)'daki kesikli kare, büyütülmüş: $B_3$, $B_2$ içindedir ve $C_3$ ile kesişmez; $B_4$, $B_3$ içindedir ve $C_4$ ile kesişmez. Her yarıçap bir öncekinin yarısından küçüktür, bu yüzden yuvarlar, eğrilerin hiçbirinin üzerinde olmayan tek bir noktaya doğru daralır.
@@ -55,7 +55,7 @@ $X$ boş olmayan tam bir metrik uzay olsun.
 ::: lean cor:baire-category
 :::
 
-Uygulamaların çoğunun kullandığı biçim 3. maddedir. Sayılabilir çoklukta kapalı kümeyle örtülen tam bir uzayda, bu kümelerden birinin içinde kalan bir yuvar vardır. Sonraki kısımlardaki uygulamalar $F_n$ kapalı kümelerini $n$ sayısını içeren bir sınırla seçer; sonra 3. madde, bu sınırın geçerli olduğu bir yuvar verir.
+Uygulamaların çoğunun kullandığı biçim 3. maddedir. Sonraki kısımlardaki uygulamalar $F_n$ kapalı kümelerini $n$ sayısını içeren bir sınırla seçer; sonra 3. madde, bu sınırın geçerli olduğu bir yuvar verir.
 
 ## Baire uzayları
 
@@ -76,11 +76,11 @@ Yani @thm:baire-category, her tam metrik uzayın bir Baire uzayı olduğunu söy
 3. $|x - y|$ uzaklığıyla $(0, 1)$ aralığı tam değildir. $h(t) = \tan(\pi t - \tfrac{\pi}{2})$ dönüşümü, $\mathbb{R}$ üzerine sürekli, tersi de sürekli olan birebir ve örten bir dönüşümdür. Her iki yönde de açık kümeleri açık kümelere, yoğun kümeleri yoğun kümelere götürür. Bu yüzden $\mathbb{R}$ bir Baire uzayı olduğundan $(0, 1)$ de bir Baire uzayıdır.
 :::
 
-3\. örnek, Baire özelliğinin açık kümelerin bir özelliği olduğunu, tamlığın ise metriğe bağlı olduğunu gösterir. [@kechris1995] kitabının Bölüm 1'inde ispatlanan bir Alexandroff teoremi, tam bir metrik uzayın her $G_\delta$ alt kümesi üzerinde, açık kümeleri aynı olan tam bir metrik bulunduğunu söyler. Yani böyle her küme bir Baire uzayıdır.
+3\. örnek, Baire özelliğinin açık kümelerin bir özelliği olduğunu, tamlığın ise metriğe bağlı olduğunu gösterir.
 
 ## Kategori ve büyüklük
 
-Baire'in dilinde, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimi birinci kategoridendir, böyle olmayan bir küme ise ikinci kategoridendir. Teorem, boş olmayan tam bir uzayın kendi içinde ikinci kategoriden olduğunu söyler; adı da buradan gelir. Birinci kategoriden bir küme küçük, rezidüel bir küme büyüktür; bu, saymayla ölçülen büyüklükten farklı bir anlamdır. Cantor kümesi sayılamazdır ve birinci kategoridendir. Bölüm 13 üçüncü bir anlam tanıtır: sıfır ölçülü kümeler. Bu iki anlam uyuşmaz; Oxtoby'nin kitabı bunları karşılaştırır [@oxtoby1980].
+Baire'in dilinde, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimi birinci kategoridendir, böyle olmayan bir küme ise ikinci kategoridendir. Teorem, boş olmayan tam bir uzayın kendi içinde ikinci kategoriden olduğunu söyler; adı da buradan gelir. Birinci kategoriden bir küme küçük, rezidüel bir küme büyüktür; bu, saymayla ölçülen büyüklükten farklı bir anlamdır. Bölüm 13 üçüncü bir anlam tanıtır: sıfır ölçülü kümeler. Bu iki anlam uyuşmaz; Oxtoby'nin kitabı bunları karşılaştırır [@oxtoby1980].
 
 ::: check chk:baire-theorem
 1. @thm:baire-category ispatında neden $B(c_n, r_n)$ açık yuvarları değil de $B_n$ kapalı yuvarları kullanılır?

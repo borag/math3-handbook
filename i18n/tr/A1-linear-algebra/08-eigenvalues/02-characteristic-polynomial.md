@@ -1,7 +1,7 @@
 ---
 title: Karakteristik polinom
 source: content/A1-linear-algebra/08-eigenvalues/02-characteristic-polynomial.md
-source_hash: "9b4076da"
+source_hash: "9047c896"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

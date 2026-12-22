@@ -1,12 +1,12 @@
 ---
 title: Hiçbir yerde yoğun olmayan ve birinci kategoriden kümeler
 source: content/N3-real-analysis/09-baire/01-baire-meagre.md
-source_hash: "843fa296"
+source_hash: "59d5c5e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir gerçek sayı kümesinin küçük olduğunu söylemenin birkaç yolu vardır. Sonlu bir küme küçüktür. Sayılabilir bir küme de N1 anlamında küçüktür, çünkü gerçek sayılar sayılamazdır (@thm:reals-uncountable). Bu bölüm üçüncü bir anlam kullanır ve bu anlam yalnızca açık kümelere bağlıdır. Bir küme her noktanın yakınında inceyse bu anlamda küçüktür: her yuvar, kümeyle kesişmeyen daha küçük bir yuvar içerir. Bu tür ince kümelerin sayılabilir bir birleşimi yine küçüktür ve bir sonraki kısımdaki Baire teoremi, böyle bir birleşimin tam bir uzayı dolduramayacağını söyler.
+Bir gerçek sayı kümesinin küçük olduğunu söylemenin birkaç yolu vardır. Sonlu bir küme küçüktür. Sayılabilir bir küme de N1 anlamında küçüktür, çünkü gerçek sayılar sayılamazdır (@thm:reals-uncountable). Bu bölüm üçüncü bir anlam kullanır ve bu anlam yalnızca açık kümelere bağlıdır. Bir küme her noktanın yakınında inceyse bu anlamda küçüktür: her yuvar, kümeyle kesişmeyen daha küçük bir yuvar içerir.
 
 ## Hiçbir yerde yoğun olmayan kümeler
 
@@ -57,7 +57,7 @@ Tümevarımla, hiçbir yerde yoğun olmayan kümelerin sonlu bir birleşimi de h
 
 ## Birinci kategoriden kümeler ve rezidüel kümeler
 
-Rasyonel sayılar noktaların sayılabilir bir birleşimidir ve her nokta $\mathbb{R}$ içinde hiçbir yerde yoğun olmayan bir kümedir. Baire, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimine birinci kategoriden küme dedi. İngilizcedeki modern ad (meagre) daha kısadır.
+Rasyonel sayılar noktaların sayılabilir bir birleşimidir ve her nokta $\mathbb{R}$ içinde hiçbir yerde yoğun olmayan bir kümedir.
 
 ::: definition def:baire-meagre (Birinci kategoriden küme)
 $X$ bir metrik uzay olsun. Bir $M \subseteq X$ kümesi, $X$'in hiçbir yerde yoğun olmayan $A_n$ kümelerinin sayılabilir bir $M = \bigcup_{n \ge 1} A_n$ birleşimi ise $M$'ye $X$'in bir **birinci kategoriden küme**si (meagre set) denir; $M$ için $X$ içinde **birinci kategoriden**dir de denir.
@@ -117,7 +117,7 @@ Bir $X$ metrik uzayının bir kümesi, $X$'in sayılabilir çoklukta kapalı kü
 ::: lean def:baire-f-sigma
 :::
 
-Harfler Hausdorff'tan gelir. $G$ harfi, açık bölge anlamına gelen Almanca Gebiet sözcüğünün, $\delta$ ise kesişim anlamına gelen Durchschnitt sözcüğünün baş harfidir. $F$ harfi, kapalı anlamına gelen Fransızca fermé sözcüğünün, $\sigma$ ise birleşim anlamına gelen Summe sözcüğünün baş harfidir. De Morgan kuralları gereğince bir küme ancak ve ancak tümleyeni $F_\sigma$ ise $G_\delta$ kümesidir.
+De Morgan kuralları gereğince bir küme ancak ve ancak tümleyeni $F_\sigma$ ise $G_\delta$ kümesidir.
 
 ::: example ex:baire-g-delta (G-delta ve F-sigma kümeleri)
 1. Her açık küme $G_\delta$ kümesidir ve her kapalı küme $F_\sigma$ kümesidir.

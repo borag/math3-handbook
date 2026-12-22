@@ -1,18 +1,18 @@
 ---
 title: Eş sürekli aileler
 source: content/N3-real-analysis/10-arzela-ascoli/01-asc-equicontinuous.md
-source_hash: "64a1f45a"
+source_hash: "ca491ad5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$C[0, 1]$ içindeki kapalı ve sınırlı bir küme kompakt olmak zorunda değildir (@cor:nsp-compact-ball). $x^n$ fonksiyonları neyin ters gittiğini gösterir. Hepsi kapalı birim yuvarın içindedir ve her noktada yakınsarlar: $[0, 1)$ üzerinde $0$'a, $1$ noktasında $1$'e. Bu limit sürekli değildir, bu yüzden hiçbir alt dizi düzgün yakınsamaz. @fig:asc-power-functions nedeni gösterir. $x = 1$ yakınında grafikler $n$ ile birlikte dikleşir ve sabit bir $\delta$ için sonraki fonksiyonlar $[1 - \delta, 1]$ şeridinde neredeyse $1$ kadar değişir.
+$C[0, 1]$ içindeki kapalı ve sınırlı bir küme kompakt olmak zorunda değildir (@cor:nsp-compact-ball). $x^n$ fonksiyonları neyin ters gittiğini gösterir. Hepsi kapalı birim yuvarın içindedir ve her noktada yakınsarlar: $[0, 1)$ üzerinde $0$'a, $1$ noktasında $1$'e. Bu limit sürekli değildir, bu yüzden hiçbir alt dizi düzgün yakınsamaz. @fig:asc-power-functions nedeni gösterir: $x = 1$ yakınında grafikler $n$ ile birlikte dikleşir.
 
 ::: figure fig:asc-power-functions {fig=n3-asc-power-functions width=0.55}
 $[0, 1]$ üzerinde $n = 2, 5, 12, 30$ ve $80$ için $x^n$ fonksiyonları. Hepsi $x = 1$ noktasında $1$ değerini alır. $\delta = 0.1$ olmak üzere taralı $[1 - \delta, 1]$ şeridinde sonraki fonksiyonlar neredeyse $0$'dan $1$'e yükselir. Daha küçük bir $\delta$ da daha büyük $n$ için aynı biçimde bozulur.
 :::
 
-Her $x^n$ fonksiyonu $1$ noktasında süreklidir, ama verilen bir $\varepsilon$ için gereken $\delta$, $n$ büyüdükçe küçülür. Bunu yasaklayan koşul, ailenin bütün fonksiyonlarına yeten ortak bir $\delta$ ister.
+$1$ noktasında, verilen bir $\varepsilon$ için gereken $\delta$, $n$ büyüdükçe küçülür. Bunu yasaklayan koşul, ailenin bütün fonksiyonlarına yeten ortak bir $\delta$ ister.
 
 ## Tanımlar
 
@@ -57,7 +57,7 @@ $c = 0, 1, 2$ için eğimleri en çok $1$ olan üç fonksiyon: $0.6 \sin(1.5 x +
 
 ## Lipschitz aileleri
 
-Örnekler eğimlere dayalı bir test akla getirir. Ortak bir Lipschitz sabiti olan bir dönüşüm ailesi düzgün eş süreklidir.
+Örnekler eğimlere dayalı bir test akla getirir.
 
 ::: proposition prop:asc-lipschitz-family (Ortak Lipschitz sabitli aileler)
 $L \ge 0$ olsun ve her $f \in \mathcal{F}$ dönüşümü, bütün $x, x' \in X$ için $d_Y(f(x), f(x')) \le L \, d_X(x, x')$ koşulunu sağlasın. O zaman $\mathcal{F}$ düzgün eş süreklidir. Özel olarak, bir aralık üzerinde tanımlı ve her $f$ için $|f'| \le L$ olan türevlenebilir fonksiyonlardan oluşan bir aile düzgün eş süreklidir.
@@ -70,7 +70,7 @@ $\varepsilon > 0$ ve $\delta = \varepsilon/(L + 1)$ olsun. $d_X(x, x') < \delta$
 ::: lean prop:asc-lipschitz-family
 :::
 
-Bu türden iki aile sık karşımıza çıkar. $\lVert g \rVert_\infty \le 1$ olan her $g \in C[a, b]$ için $F_g(x) = \int_a^x g$ fonksiyonu $|F_g(x) - F_g(x')| \le |x - x'|$ koşulunu sağlar. Yani $F_g$ fonksiyonlarının ailesi düzgün eş süreklidir. Ayrıca $|f| \le M$ iken $y' = f(t, y)$ denkleminin bir çözümünün eğimleri en çok $M$'dir, bu yüzden böyle bir denklemin çözümleri düzgün eş sürekli bir aile oluşturur. @sec:asc-peano bunu kullanır.
+$\lVert g \rVert_\infty \le 1$ olan her $g \in C[a, b]$ için $F_g(x) = \int_a^x g$ fonksiyonu $|F_g(x) - F_g(x')| \le |x - x'|$ koşulunu sağlar. Yani $F_g$ fonksiyonlarının ailesi düzgün eş süreklidir. Ayrıca $|f| \le M$ iken $y' = f(t, y)$ denkleminin bir çözümünün eğimleri en çok $M$'dir, bu yüzden böyle bir denklemin çözümleri düzgün eş sürekli bir aile oluşturur. @sec:asc-peano bunu kullanır.
 
 ## Kompakt uzaylar
 
@@ -88,8 +88,6 @@ $K$ uzayı dizisel kompakttır (@thm:cpt-sequential-equivalence), bu yüzden bir
 
 ::: lean thm:asc-uniform-equicontinuity
 :::
-
-$x^n$ ailesi, teoremin $K$'nin her noktasında, en zor olduğu noktalar da dâhil, eş süreklilik gerektirdiğini gösterir. $q < 1$ olmak üzere $[0, q]$ üzerinde bu fonksiyonlar eş süreklidir, dolayısıyla düzgün eş süreklidir.
 
 ::: check chk:asc-equicontinuous
 1. $\mathbb{R}$ üzerindeki bütün sabit fonksiyonların ailesi eş sürekli midir? Sınırlı mıdır?

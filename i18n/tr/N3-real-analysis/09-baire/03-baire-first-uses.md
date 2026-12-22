@@ -1,12 +1,12 @@
 ---
 title: İlk kullanımlar
 source: content/N3-real-analysis/09-baire/03-baire-first-uses.md
-source_hash: "523151e1"
+source_hash: "bbd7e496"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım Baire kategori teoreminden üç sonuç çıkarır. Yalıtılmış noktası olmayan tam bir uzay sayılamazdır. Rasyonel sayılar bir $G_\delta$ kümesi değildir. Ayrıca $\mathbb{R}$ üzerinde, her rasyonel noktada sürekli ve her irrasyonel noktada süreksiz olan hiçbir fonksiyon yoktur; oysa N1'deki Thomae fonksiyonu her irrasyonel noktada sürekli ve her rasyonel noktada süreksizdir.
+Bu kısım Baire kategori teoreminden üç sonuç çıkarır.
 
 ## Yalıtılmış noktası olmayan tam uzaylar
 
@@ -22,8 +22,6 @@ $X$'in sayılabilir olduğunu varsayalım: $X = \{ a_1, a_2, a_3, \dots \}$ olsu
 :::
 
 Bu, @sec:cmpl-nested kısmındaki akıl yürütmenin kategori diliyle söylenişidir. $X = \mathbb{R}$ alınırsa $\mathbb{R}$'nin sayılamaz olduğu yeniden ispatlanır. Cantor kümesi $\mathbb{R}$ içinde kapalıdır, bu yüzden tamdır, ve yalıtılmış noktası yoktur. $C$'nin her $x$ noktasının üçlü basamakları $0$ ve $2$'dir (@prop:cpt-cantor-digits) ve $n$'inci basamağı değiştirmek, $C$ içinde $x$'ten $2 \cdot 3^{-n}$ uzaklıkta bir nokta verir. Böylece önerme, $C$'nin sayılamaz olduğunu yeniden ispatlar.
-
-İspat daha fazlasını verir. Yalıtılmış noktası olmayan tam bir uzayda sayılabilir bir küme birinci kategoridendir, bu yüzden tümleyeni rezidüeldir ve özellikle yoğundur. Aynısı uzayın boş olmayan her açık kümesinde de geçerlidir.
 
 ## Rasyonel sayılar bir G-delta kümesi değildir
 
@@ -44,7 +42,7 @@ Aynı ispat, yalıtılmış noktası olmayan tam bir uzayın sayılabilir yoğun
 
 ## Süreklilik noktaları
 
-$f \colon X \to Y$, metrik uzaylar arasında bir dönüşüm olsun. $f$'nin sürekli olduğu noktaların kümesinin bir $G_\delta$ kümesi olduğunu göstereceğiz. Fikir, her noktada $f$'nin o noktanın yakınında ne kadar değiştiğini ölçmektir. Bölüm 13 bu niceliğe bir ad verir ve onu integraller için kullanır. Burada yalnızca bu niceliğin $1/n$'den küçük olduğu kümeler gerekir.
+$f \colon X \to Y$, metrik uzaylar arasında bir dönüşüm olsun. $f$'nin sürekli olduğu noktaların kümesinin bir $G_\delta$ kümesi olduğunu göstereceğiz. Fikir, her noktada $f$'nin o noktanın yakınında ne kadar değiştiğini ölçmektir. Burada yalnızca bu niceliğin $1/n$'den küçük olduğu kümeler gerekir.
 
 ::: theorem thm:baire-continuity-points (Süreklilik noktaları bir G-delta kümesi oluşturur)
 $f \colon X \to Y$, metrik uzaylar arasında bir dönüşüm olsun. $n \ge 1$ için $G_n$, şu koşulu sağlayan bir $r > 0$ sayısının bulunduğu $x \in X$ noktalarının kümesi olsun:
@@ -90,7 +88,7 @@ Böyle bir dönüşüm için süreklilik noktalarının kümesi $\mathbb{Q}$ olu
 ::: lean cor:baire-no-rational-continuity
 :::
 
-N1 bu soruyu @exr:cont-thomae-volterra alıştırmasında sordu. Vito Volterra soruyu 1881'de, Baire teoremi henüz yokken, farklı bir ispatla yanıtladı [@oconnor2013v]. Teorem daha fazlasını verir. $f \colon \mathbb{R} \to Y$ yoğun bir $D$ kümesinin her noktasında sürekliyse, süreklilik noktalarının $\bigcap_n G_n$ kümesi yoğun bir $G_\delta$ kümesidir, dolayısıyla rezidüeldir ve sayılamazdır (@exr:baire-dense-g-delta). Yoğun bir kümede sürekli olan bir fonksiyon, büyük bir kümede süreklidir.
+N1 bu soruyu @exr:cont-thomae-volterra alıştırmasında sordu. Vito Volterra soruyu 1881'de, Baire teoremi henüz yokken, farklı bir ispatla yanıtladı [@oconnor2013v]. Teorem daha fazlasını verir. $f \colon \mathbb{R} \to Y$ yoğun bir $D$ kümesinin her noktasında sürekliyse, süreklilik noktalarının $\bigcap_n G_n$ kümesi yoğun bir $G_\delta$ kümesidir, dolayısıyla rezidüeldir ve sayılamazdır (@exr:baire-dense-g-delta).
 
 ::: check chk:baire-first-uses
 1. $\{ 0 \} \cup \{ 1/n : n \ge 1 \}$ kümesi, $\mathbb{R}$'nin uzaklığıyla, yalıtılmış noktası olmayan tam bir uzay mıdır?

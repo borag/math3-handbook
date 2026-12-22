@@ -1,7 +1,7 @@
 ---
 title: Homojen uzaylar
 source: content/G2-classical-geometry/12-erlangen/03-erl-homogeneous.md
-source_hash: "73a31383"
+source_hash: "bd6cffe7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir Klein geometrisinde asıl nesne gruptur ve noktalar kümesi gruptan yeniden 
 $G$'nin geçişli bir etkisiyle donatılmış bir $X$ kümesine $G$'nin bir **homojen uzay**ı (homogeneous space) denir. $G$'nin bir $H$ alt grubu için grup, $H$'nin sol yan kümelerinin $G / H$ kümesi üzerinde $g \cdot (g' H) = (g g') H$ ile etki eder.
 :::
 
-Demek ki bir Klein geometrisi, şekillerine bir ad verilmiş bir homojen uzaydır. Sonraki teorem her homojen uzayın bir yan kümeler kümesi olduğunu söyler.
+Demek ki bir Klein geometrisi, şekillerine bir ad verilmiş bir homojen uzaydır.
 
 ::: theorem thm:erl-homogeneous (Homojen uzay bir yan kümeler kümesidir)
 $G$, $X$ üzerinde geçişli etki etsin, $x$, $X$ içinde olsun ve $H = G_x$ onun sabitleyeni olsun (@def:act-stabilizer).
@@ -28,7 +28,7 @@ $G$, $X$ üzerinde geçişli etki etsin, $x$, $X$ içinde olsun ve $H = G_x$ onu
 3. $g K$ yan kümesi $g \cdot K$'dir, bu yüzden $K$'nin yörüngesi $G / K$'nin tamamıdır. Ayrıca $g K = K$ ancak ve ancak $g$, $K$ içindeyse doğrudur.
 :::
 
-Madde 2 gereğince bütün noktaların sabitleyenleri eşleniktir, bu yüzden tek bir $H$ alt grubu hepsini betimler. Madde 3, her grup ve alt grup ikilisinin bir homojen uzay verdiğini söyler. Bu cildin üç metrik düzlemi için $o$ taban noktası olarak $\mathbb{R}^2$'nin orijinini, $S^2$ ve $\mathbf{H}^2$ için de $e_3 = (0, 0, 1)$ noktasını alırız.
+Madde 2 gereğince bütün noktaların sabitleyenleri eşleniktir, bu yüzden tek bir $H$ alt grubu hepsini betimler. Bu cildin üç metrik düzlemi için $o$ taban noktası olarak $\mathbb{R}^2$'nin orijinini, $S^2$ ve $\mathbf{H}^2$ için de $e_3 = (0, 0, 1)$ noktasını alırız.
 
 ::: example ex:erl-three-quotients (Bölüm kümeleri olarak üç düzlem)
 1. @prop:ipl-semidirect gereğince $\mathrm{E}(2)$ içinde $0$'ın sabitleyeni $\mathrm{O}(2)$'dir, bu yüzden $\mathrm{E}^2 = \mathrm{E}(2) / \mathrm{O}(2)$ olur.
@@ -36,7 +36,7 @@ Madde 2 gereğince bütün noktaların sabitleyenleri eşleniktir, bu yüzden te
 3. @lem:hyb-transitive gereğince, aynı $\operatorname{diag}(Q, 1)$ blok matrisleriyle $\mathbf{H}^2 = \mathrm{O}^+(2,1) / \mathrm{O}(2)$ olur.
 :::
 
-Üç sabitleyen de aynı $\mathrm{O}(2)$ grubudur ve taban noktasındaki yönler üzerinde aynı biçimde etki eder. Taban noktasının yakınındaki bir gözlemci, noktayı sabit tutan hareketlerle üç düzlemi birbirinden ayıramaz. Fark, noktayı yerinden oynatan hareketlerdedir: düzlemin ötelemeleri değişmelidir, ama kürenin iki eksen etrafındaki dönmeleri değişmeli değildir. @fig:erl-homogeneous içindeki resim sabitleyeni iş başında gösterir.
+Üç sabitleyen de aynı $\mathrm{O}(2)$ grubudur ve taban noktasındaki yönler üzerinde aynı biçimde etki eder. Fark, noktayı yerinden oynatan hareketlerdedir: düzlemin ötelemeleri değişmelidir, ama kürenin iki eksen etrafındaki dönmeleri değişmeli değildir. @fig:erl-homogeneous içindeki resim sabitleyeni iş başında gösterir.
 
 ::: figure fig:erl-homogeneous {fig=g2-erl-homogeneous width=1.0}
 $o$ taban noktasının $\mathrm{E}^2$ içinde, $S^2$ üzerinde ve $\mathbf{H}^2$ içinde (Klein modelinde çizilmiş) $\mathrm{O}(2)$ sabitleyeni. Bir $y$ noktasını $o$'ya $d(o, y) = 0.8$ uzaklıktaki noktaların çemberi boyunca hareket ettirir ve $o$'dan başka hiçbir noktayı sabit tutmaz.
@@ -44,7 +44,7 @@ $o$ taban noktasının $\mathrm{E}^2$ içinde, $S^2$ üzerinde ve $\mathbf{H}^2$
 
 ## İkililerin ve dört noktanın değişmezleri
 
-Bir metrik geometride uzaklık, ikililerin bir değişmezidir. Sonraki sonuç, iki noktanın birbiri hakkında bildiği her şeyin uzaklık olduğunu söyler. Projektif düzlemde ikililerin hiç değişmezi yoktur; ilk değişmez, bir doğru üzerindeki dört nokta için ortaya çıkar.
+Bir metrik geometride uzaklık, ikililerin bir değişmezidir.
 
 ::: proposition prop:erl-invariants-pairs (İkililerin ve dört noktanın değişmezleri)
 1. $\mathrm{E}^2$, $S^2$ ve $\mathbf{H}^2$ geometrilerinin her birinde, $(x, y)$ ve $(x', y')$ nokta ikilileri ancak ve ancak $d(x, y) = d(x', y')$ ise eştir.

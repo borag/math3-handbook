@@ -1,7 +1,7 @@
 ---
 title: Mathlib'in düzeni ve adlandırma kuralları
 source: content/F4-formal-mathematics/05-mathlib-layout/index.md
-source_hash: "932dc13c"
+source_hash: "b19ded02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bölüm 1 ile 4'teki ispatlar `Nat.succ_le_iff`, `mul_comm` ve `Finset.sum_range
 Bu kitabın sabitlemesindeki Mathlib'in üst klasörleri; alanlar dosya sayısıyla orantılıdır. Cebir ve kategori teorisi en büyükleridir. A1'in çoğunu barındıran doğrusal cebir klasörü renkli gösterilmiştir. `FieldTheory` ve ondan aşağıdakiler, yani en küçük 15 klasör, tek bir dikdörtgeni paylaşır. Uzun bir ad iki satıra bölünmüştür.
 :::
 
-Kısım 5.1 Mathlib'in ne olduğunu, ne kadar büyük olduğunu, nasıl geliştiğini ve bir değişikliğin ona nasıl girdiğini anlatır. Kısım 5.2 klasörleri gezer ve A1'in bölümlerinden içeriklerini barındıran klasörlere giden bir harita verir. Kısım 5.3 bir dosyanın içe aktarmalarını ve kütüphanenin içe aktarma çizgesini, her dosyanın derinliğini hesaplayan bir Go programıyla birlikte okur. Kısım 5.4 uzun adları kısaltan ad alanlarını ve nokta gösterimini açıklar. Kısım 5.5 adlandırma kurallarını, Kısım 5.6 ise kütüphaneyi tek biçimli tutan stil kurallarını verir.
+Kısım 5.1 Mathlib'in ne olduğunu ve bir değişikliğin ona nasıl girdiğini anlatır, Kısım 5.2 ise klasörlerini gezer. Kısım 5.3 içe aktarma çizgesini, her dosyanın derinliğini hesaplayan bir Go programıyla birlikte okur. Kısım 5.4 ad alanlarını ve nokta gösterimini, Kısım 5.5 adlandırma kurallarını, Kısım 5.6 ise stil kurallarını açıklar.
 
 ## Hedefler
 

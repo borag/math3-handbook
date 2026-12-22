@@ -1,12 +1,12 @@
 ---
 title: İntegral denklemleri
 source: content/N3-real-analysis/08-contractions/03-cmap-integral-equations.md
-source_hash: "65a2d353"
+source_hash: "0d774eed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir integral denkleminde bilinmeyen bir fonksiyondur ve integral işaretinin altında görünür. İki biçim standarttır. Birincisinde integral sabit bir aralık üzerinde alınır. İkincisinde integralin üst ucu değişkendir.
+Bir integral denkleminde bilinmeyen, integral işaretinin altında görünen bir fonksiyondur. İki standart biçimden birinde integral sabit bir aralık üzerinde alınır, ötekinde integralin üst ucu değişkendir.
 
 ::: definition def:cmap-integral-equation (İkinci tür integral denklemleri)
 $g \in C[a, b]$ ve $\lambda \in \mathbb{R}$ olsun. $k$, $[a, b]^2$ karesi üzerinde sürekli bir fonksiyon olsun. Bilinmeyen $f \in C[a, b]$ için Fredholm **integral denklemi** (integral equation) şudur:
@@ -16,7 +16,7 @@ $$ f(t) = g(t) + \lambda \int_a^t k(t, s) f(s) \, ds \qquad (a \le t \le b) . $$
 $k$ fonksiyonuna denklemin [çekirdek]{.idx}i denir.
 :::
 
-“İkinci tür” sözleri, bilinmeyenin integralin dışında da göründüğü anlamına gelir. $\int_a^b k(x, y) f(y) \, dy = g(x)$ gibi birinci tür bir denklemde bilinmeyen dışarıda görünmez ve bu denklemler çok daha kötü davranır.
+“İkinci tür” sözleri, bilinmeyenin integralin dışında da göründüğü anlamına gelir. $\int_a^b k(x, y) f(y) \, dy = g(x)$ gibi birinci tür denklemler çok daha kötü davranır.
 
 ## Küçük çekirdekli Fredholm denklemleri
 
@@ -24,7 +24,7 @@ $K$, $C[a, b]$ üzerinde $Kf(x) = \int_a^b k(x, y) f(y) \, dy$ ile verilen integ
 $$ \lVert K \rVert \le \max_{x} \int_a^b |k(x, y)| \, dy \le M (b - a) , \qquad M = \max |k| . $$
 @eq:cmap-fredholm denklemi $f - \lambda K f = g$ biçimindedir. Bu, $T = \lambda K$ alınan @eq:cmap-linear denklemidir. Bu yüzden @prop:cmap-neumann gereğince $|\lambda| \, \lVert K \rVert < 1$ olduğunda denklemin tek bir çözümü vardır ve çözüm şudur:
 $$ f = \sum_{n = 0}^\infty \lambda^n K^n g = g + \lambda K g + \lambda^2 K^2 g + \cdots . $$
-Her terim, $g$'nin yinelenmiş bir çekirdekle integralidir ve $f_{n+1} = g + \lambda K f_n$ yinelemeleri kısmi toplamları hesaplar.
+$f_{n+1} = g + \lambda K f_n$ yinelemeleri kısmi toplamları hesaplar.
 
 ::: example ex:cmap-fredholm (Rankı bir olan bir çekirdek)
 $[0, 1]^2$ üzerinde $k(x, y) = xy$ ve $g = 1$ alın. Denklem $f(x) = 1 + \lambda \int_0^1 x y f(y) \, dy$ olur. Burada $\lVert K \rVert = \tfrac12$ olduğundan büzülme ilkesi $|\lambda| < 2$ için bir çözüm verir. Denklem, $c = \int_0^1 y f(y) \, dy$ sayısı için $f(x) = 1 + \lambda c x$ olduğunu söyler. Bu biçimi $c$'nin tanımına koyun:
@@ -32,13 +32,13 @@ $$ c = \int_0^1 y (1 + \lambda c y) \, dy = \tfrac12 + \tfrac{\lambda c}{3} , \q
 Böylece $\lambda \ne 3$ olan her $\lambda$ için tek bir çözüm vardır: $f(x) = 1 + 3 \lambda x / \big( 2 (3 - \lambda) \big)$. Serinin terimleri $n \ge 1$ için $K^n 1 = x/(2 \cdot 3^{n-1})$ olur. Bu yüzden Neumann serisi $|\lambda| < 3$ için yakınsar. Bu aralık, büzülme ilkesinin $|\lambda| < 2$ aralığının ötesindedir.
 :::
 
-Örnek, yöntemin sınırlarını gösterir. $|\lambda| \, \lVert K \rVert < 1$ koşulu yeterlidir, gerekli değildir. $|\lambda| > 3$ için bir çözüm vardır ama seri ıraksar. Fredholm, ayrık bir küme dışındaki bütün $\lambda$ değerleri için çözümü başka yollarla buldu. N7 onun teorisini ele alır.
+Demek ki $|\lambda| \, \lVert K \rVert < 1$ koşulu yeterlidir, gerekli değildir. $|\lambda| > 3$ için bir çözüm vardır ama seri ıraksar. Fredholm, ayrık bir küme dışındaki bütün $\lambda$ değerleri için çözümü başka yollarla buldu. N7 onun teorisini ele alır.
 
 ## Volterra denklemleri
 
 Volterra denklemi için yöntem her $\lambda$ değerinde işe yarar. $V$, $k$ çekirdekli Volterra operatörü olsun:
 $$ Vf(t) = \int_a^t k(t, s) f(s) \, ds . $$
-$\lambda V$'nin normu büyük olabilir. Ama kuvvetleri küçüktür, çünkü $V$'nin her uygulanışı bir $t - a$ çarpanı ve bir kuvvetin integralinden gelen bir çarpan ekler.
+$\lambda V$'nin normu büyük olabilir. Ama kuvvetleri küçüktür.
 
 ::: theorem thm:cmap-volterra (Volterra denklemleri)
 $k$, $\Delta$ üçgeni üzerinde sürekli olsun ve $M = \max_\Delta |k|$ olsun. O zaman $V$, $C[a, b]$'nin sınırlı bir doğrusal dönüşümüdür ve

@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F4-formal-mathematics/11-math3-lean/notes.md
-source_hash: "c7d1662e"
+source_hash: "87a49e8c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir metinle Lean bildirimleri arasındaki bağlar math3-lean'den önce de vardı
 
 ## Buradan nereye
 
-Bir kütüphane alan serinin her cildi, Kısım 11.5'teki biçimde bağlanır. Bu yüzden @fig:m3l-coverage içindeki sayılar math3-lean'in her sürümüyle büyür. Bu cilt de kendi kütüphanesine kavuşacak. Mathlib'in kendisi her pull request'te aynı türden denetimleri çok daha büyük ölçekte çalıştırır [@mathlib2026].
+Bir kütüphane alan serinin her cildi, Kısım 11.5'teki biçimde bağlanır. Bu yüzden @fig:m3l-coverage içindeki sayılar math3-lean'in her sürümüyle büyür. Mathlib'in kendisi her pull request'te aynı türden denetimleri çok daha büyük ölçekte çalıştırır [@mathlib2026].
 
 ## Başka kitaplar
 

@@ -1,7 +1,7 @@
 ---
 title: Bir çembere göre evirtim
 source: content/G2-classical-geometry/11-disc-half-plane/01-pdh-inversion.md
-source_hash: "d80f5018"
+source_hash: "ded33b48"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Görüntü, $t > 0$ ve $t |z - a|^2 = r^2$ olmak üzere $a + t(z - a)$ noktasıd
 
 Birim çember için formül $\iota_{0,1}(z) = 1 / \overline{z}$ olur. $s(z) = a + rz$ dönüşümü bir benzerlik dönüşümüdür (@prop:ipl-complex-form) ve
 $$\iota_{a,r} = s \circ \iota_{0,1} \circ s^{-1},$$
-çünkü $w = (z - a)/r$ için $s(1 / \overline{w})$ ifadesi $a + r^2 / (\overline{z} - \overline{a})$'ya eşittir. Demek ki her evirtim, bir benzerlik dönüşümü aracılığıyla bakılan birim çembere göre evirtimdir.
+çünkü $w = (z - a)/r$ için $s(1 / \overline{w})$ ifadesi $a + r^2 / (\overline{z} - \overline{a})$'ya eşittir.
 
 ## Tek bir aile olarak çemberler ve doğrular
 

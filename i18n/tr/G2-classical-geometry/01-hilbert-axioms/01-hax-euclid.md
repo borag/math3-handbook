@@ -1,7 +1,7 @@
 ---
 title: Öklid'in postulatları
 source: content/G2-classical-geometry/01-hilbert-axioms/01-hax-euclid.md
-source_hash: "82d47f53"
+source_hash: "b48dbaae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

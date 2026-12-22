@@ -1,7 +1,7 @@
 ---
 title: "Uzaklıklar: örneklerden metrik uzaylara"
 source: content/N3-real-analysis/01-metric-spaces/index.md
-source_hash: "7db235b6"
+source_hash: "3f9b5475"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kare bloklardan oluşan bir şehirde bir teslimat robotu sokaklardan gider. Robo
 $(x, y)$ noktasının $(0, 0)$ noktasına uzaklığını ölçmenin üç yolu için, düzlemde orijine uzaklığı en çok 1 olan noktalar. Bu yollar $|x| + |y|$ toplamı (köşesi üstte duran kare, $d_1$), $\sqrt{x^2 + y^2}$ uzunluğu (daire, $d_2$) ve $\max(|x|, |y|)$ maksimumudur (kare, $d_\infty$). $q = (0.6, 0.6)$ noktası, ikinci ve üçüncü yolda orijine en çok 1 uzaklıktadır, birinci yolda değildir.
 :::
 
-Yani “hangi noktalar bu noktaya yakındır?” sorusunun tek bir cevabı yoktur. Cevap seçtiğimiz uzaklığa bağlıdır ve @fig:ms-opening düzlem için üç cevap gösterir. N1'de iki gerçek sayı arasındaki uzaklık $|x - y|$ idi ve limitin her tanımı onu kullanıyordu. Bu bölüm, düzlemin noktaları, bir kürenin noktaları, diziler, fonksiyonlar, kelimeler ve rasyonel sayılar arasındaki başka birçok uzaklığı bir araya getirir. Sonra hepsinin uyduğu üç kuralı ayıklar. Bu kurallara uyan bir fonksiyonla birlikte verilen bir küme bir metrik uzaydır ve cildin geri kalanı metrik uzaylarda analiz yapar.
+Yani “hangi noktalar bu noktaya yakındır?” sorusunun tek bir cevabı yoktur. Cevap seçtiğimiz uzaklığa bağlıdır ve @fig:ms-opening düzlem için üç cevap gösterir. Bu bölüm, düzlemin noktaları, bir kürenin noktaları, diziler, fonksiyonlar, kelimeler ve rasyonel sayılar arasındaki birçok uzaklığı bir araya getirir. Sonra hepsinin uyduğu üç kuralı ayıklar. Bu kurallara uyan bir fonksiyonla birlikte verilen bir küme bir metrik uzaydır ve cildin geri kalanı metrik uzaylarda analiz yapar.
 
 ## Hedefler
 

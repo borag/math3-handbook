@@ -1,7 +1,7 @@
 ---
 title: Konikler ikinci dereceden denklemler olarak
 source: content/G2-classical-geometry/06-conics-quadrics/02-cnq-matrices.md
-source_hash: "93d78a90"
+source_hash: "05daeeed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $x = M x' + t$, tersinir bir $M$ matrisiyle verilen bir afin dönüşüm olsun. 
 $$ \hat M = \begin{pmatrix} M & t \\ 0 & 1 \end{pmatrix} . $$
 Böylece $q(M x' + t) = \hat x'^{\mathsf T} (\hat M^{\mathsf T} \hat A \hat M) \hat x'$ olur. Yeni koordinatlarda koniğin matrisi şudur:
 $$ \hat A' = \hat M^{\mathsf T} \hat A \hat M , \qquad \text{ve ikinci dereceden kısım} \qquad A' = M^{\mathsf T} A M . $$ {#eq:cnq-change}
-Yeni matrisler eskilerine kongrüenttir (@def:form-congruent). Sylvester'in eylemsizlik yasasına (@thm:form-sylvester) göre $A'$ matrisinin imzası $A$ matrisinin imzasıdır ve $\hat A'$ matrisinin imzası $\hat A$ matrisinin imzasıdır. Determinantlar pozitif bir çarpanla değişir: $\det \hat A' = (\det M)^2 \det \hat A$ ve $\det A' = (\det M)^2 \det A$. $q$ yerine $\lambda q$ almak determinantları $\lambda^3$ ve $\lambda^2$ ile çarpar. $\lambda < 0$ ise bu, her imzanın iki sayısının yerini değiştirir.
+Yeni matrisler eskilerine kongrüenttir (@def:form-congruent). Sylvester'in eylemsizlik yasasına (@thm:form-sylvester) göre $A'$ matrisinin imzası $A$ matrisinin imzasıdır ve $\hat A'$ matrisinin imzası $\hat A$ matrisinin imzasıdır. Determinantlar pozitif bir çarpanla değişir: $\det \hat A' = (\det M)^2 \det \hat A$ ve $\det A' = (\det M)^2 \det A$.
 
 $x = x' + t$ ötelemesi doğrusal kısmı $A t + b$ yapar ve sabiti $q(t)$ yapar. $A$ tersinir ise $t = -A^{-1} b$ noktası doğrusal kısmı yok eder. Bu nokta koniğin merkezidir ve $q(t + x') = x'^{\mathsf T} A x' + q(t)$ olur. $\det A = 0$ ise merkez olmayabilir: $x_1^2 - x_2$ parabolünün merkezi yoktur.
 

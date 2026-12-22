@@ -1,7 +1,7 @@
 ---
 title: Geriye bakış
 source: content/N3-real-analysis/14-stone-weierstrass/08-sw-looking-back.md
-source_hash: "b78fcbb4"
+source_hash: "dc58041d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli), $C(K)$ uzayının hangi alt kü
 
 ## Kitabın kullandıkları
 
-Bu bölümün ispatları kitabın çoğunu kullandı. Kompaktlık, @thm:sw-lattice içindeki sonlu örtüleri ve bir en iyi yaklaşımın varlığını verdi. Tamlık ve Dini teoremi, $\sqrt t$ için yinelemenin limitini verdi. $C(K)$ uzayının ayrılabilirliği, @ex:mtop-separable-spaces içindeki $C[a, b]$ örneğini bütün kompakt metrik uzaylara genişletir. Bunların her biri, gerçek doğrunun değil, bir metrik uzayın özelliğidir.
+Bu bölümün ispatları kitabın çoğunu kullandı. Kompaktlık, @thm:sw-lattice içindeki sonlu örtüleri ve bir en iyi yaklaşımın varlığını verdi. Tamlık ve Dini teoremi, $\sqrt t$ için yinelemenin limitini verdi. Bunların her biri, gerçek doğrunun değil, bir metrik uzayın özelliğidir.
 
 ## Buradan nereye
 

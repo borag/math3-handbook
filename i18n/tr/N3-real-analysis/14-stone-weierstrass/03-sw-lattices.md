@@ -1,12 +1,12 @@
 ---
 title: Fonksiyon kafesleri
 source: content/N3-real-analysis/14-stone-weierstrass/03-sw-lattices.md
-source_hash: "7e4ec4ed"
+source_hash: "b9fe9fb9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir fonksiyon cebiri toplamlar ve çarpımlar altında kapalıdır. Kapanışının iki işlem altında daha kapalı olduğu ortaya çıkar: iki fonksiyonun maksimumu ve minimumu. Nedeni, $|t|$ fonksiyonunun polinomların düzgün limiti olmasıdır. N1 bu tür polinomları Weierstrass teoremini kullanmadan kurmuştu.
+Bir fonksiyon cebiri toplamlar ve çarpımlar altında kapalıdır. Kapanışı, iki fonksiyonun maksimumu ve minimumu altında da kapalıdır. Nedeni, $|t|$ fonksiyonunun polinomların düzgün limiti olmasıdır. N1 bu tür polinomları Weierstrass teoremini kullanmadan kurmuştu.
 
 ## Bir fonksiyonun mutlak değeri
 
@@ -35,7 +35,7 @@ Böylece $g_n$, $|f|$'ye düzgün yakınsar ve $|f| \in \overline A$ olur. $f = 
 ::: lean prop:sw-square-root
 :::
 
-İspat bir algoritma verir. $[0, 1]$ içindeki $t_i$ nokta ızgarasında yinelemeyi her noktada çalıştırır ve en büyük hatayı kaydederiz.
+İspat bir algoritma verir.
 
 ::: algorithm alg:sw-square-root (Karekök için yineleme)
 Girdi: adım sayısı $n$ ve $[0, 1]$ içindeki $t_1, \dots, t_m$ noktaları. Çıktı: $p_n(t_i)$ değerleri ve en büyük hata $\max_i \big(\sqrt{t_i} - p_n(t_i)\big)$.
@@ -102,8 +102,6 @@ Bu küme açıktır ve $x$ noktasını içerir. Bu kümelerden sonlu tanesi, $V_
 ::: figure fig:sw-proof-cover {fig=n3-sw-proof-cover width=0.85}
 @thm:sw-lattice ispatının birinci adımı, $K = [0, 1]$ üzerinde ve sabit bir $x$ noktası için. Her $h_{y_j}$ fonksiyonu $x$ ve $y_j$ noktalarında $f$ ile aynı değeri alır. Eksenin altındaki, çizgilerin renklerindeki çubuklar, $h_{y_j} > f - \varepsilon$ olan $U_{y_j}$ açık kümelerini gösterir. $f - \varepsilon$ ile $f + \varepsilon$ arasındaki bant gölgelidir. Üç küme $[0, 1]$ aralığını örter ve üç fonksiyonun maksimumu $f - \varepsilon$ üzerinde kalır.
 :::
-
-İspat kompaktlığı iki kez kullanır, sürekliliği ise yalnızca $U_y$ ve $V_x$ kümelerini açık yapmak için kullanır. Kullandığı tek başka bilgi, fonksiyonların tek tek noktalardaki değerleridir.
 
 ::: check chk:sw-lattices
 1. $p_3$ polinomunu ve $t = \frac14$ noktasındaki $\sqrt t - p_3(t)$ hatasını hesaplayın.

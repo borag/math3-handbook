@@ -1,7 +1,7 @@
 ---
 title: Klein'ın Erlangen programı ve üç yansıma teoremi
 source: content/G2-classical-geometry/12-erlangen/index.md
-source_hash: "13890a88"
+source_hash: "818e1692"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu cilt Öklid düzlemini (Bölüm 2), afin düzlemi (Bölüm 5), projektif düz
 Bir $T$ üçgeni ve üç grup altındaki görüntüleri. Solda: Öklid hareketleri uzunlukları ve açıları korur. Ortada: afin dönüşümler paralel doğruları ve kenarların orta noktalarını korur. Sağda: projektif dönüşümler doğruları korur ama bir orta nokta ortadan kayabilir.
 :::
 
-Felix Klein 1872'de bir geometriyi grubuyla tanımlamayı önerdi. Bir özellik, grup onu koruyorsa geometriktir ve iki geometri, grupları nasıl karşılaştırılıyorsa öyle karşılaştırılır. Bu bölüm fikri kesinleştirir ve üç biçimde kullanır. Birincisi, daha büyük bir grup için ispatlanan bir teorem daha küçük her grup için de geçerlidir ve bir ispat, başlamadan önce bir şekli basit bir konuma taşıyabilir. İkincisi, hiperbolik düzlem de eliptik düzlem de projektif düzlemde yaşar: her biri bir koniği koruyan projektif dönüşümlerin geometrisidir ve uzaklık bir çapraz orandan gelir. Üçüncüsü, üç yansıma teoreminin tek bir ispatı kürede, hiperbolik düzlemde ve afin harita aracılığıyla Öklid düzleminde işler. Bu ispat her boyutta Cartan-Dieudonné teoremine genişler.
+Felix Klein 1872'de bir geometriyi grubuyla tanımlamayı önerdi. Bir özellik, grup onu koruyorsa geometriktir ve iki geometri, grupları nasıl karşılaştırılıyorsa öyle karşılaştırılır. Bu bölüm fikri kesinleştirir ve üç biçimde kullanır. Birincisi, daha büyük bir grup için ispatlanan bir teorem daha küçük her grup için de geçerlidir ve bir ispat, başlamadan önce bir şekli basit bir konuma taşıyabilir. İkincisi, hiperbolik düzlem de eliptik düzlem de projektif düzlemde yaşar: her biri bir koniği koruyan projektif dönüşümlerin geometrisidir ve uzaklık bir çapraz orandan gelir. Üçüncüsü, üç yansıma teoreminin tek bir ispatı kürede, hiperbolik düzlemde ve afin harita aracılığıyla Öklid düzleminde işler.
 
 ## Hedefler
 

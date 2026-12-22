@@ -1,7 +1,7 @@
 ---
 title: Yuvarlar, sınırlı kümeler ve çap
 source: content/N3-real-analysis/01-metric-spaces/06-ms-balls.md
-source_hash: "b797ad10"
+source_hash: "d4816bfb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,8 +21,6 @@ $$ \overline{B}(x, r) = \{ y \in X : d(x, y) \le r \} . $$
 Her yuvar merkezi $x$'i içerir, çünkü $d(x, x) = 0 < r$. $\mathbb{R}$'de açık yuvar $B(x, r)$, $(x - r, x + r)$ aralığıdır ve kapalı yuvar $[x - r, x + r]$ aralığıdır. Düzlemde orijin merkezli 1 yarıçaplı yuvarlar, $d_1$, $d_2$ ve $d_\infty$ metriklerinin her biri için bir tane olmak üzere @fig:ms-opening içindeki üç kümedir. $X$'in bir $Y$ alt uzayında, $Y$'nin bir $y$ noktası merkezli yuvar, $X$'teki yuvarın $Y$'ye kısıtlanmış hâlidir: $B(y, r) \cap Y$. Örneğin $\mathbb{R}$'nin alt uzayı olarak $[0, 1]$'de, $0$ merkezli $\tfrac12$ yarıçaplı açık yuvar $[0, \tfrac12)$ olur.
 
 ## Yuvarlardan bir galeri
-
-Başka metriklerde yuvarlar dairelerden çok farklı şekiller alır ve bu şekiller bir metrik hakkında çok şey söyler.
 
 ::: example ex:ms-ball-gallery (Çeşitli metriklerde yuvarlar)
 1. Ayrık metrikte $r \le 1$ için $B(x, r) = \{x\}$ ve $r > 1$ için $B(x, r) = X$ olur. Kapalı yuvar $\overline{B}(x, 1)$ bütün $X$'tir, aynı yarıçaplı açık yuvar ise $\{x\}$'tir.
@@ -70,7 +68,7 @@ Boş olmayan bir küme, ancak ve ancak çapı sonluysa sınırlıdır. $A \subse
 
 ## Bir noktanın bir kümeye uzaklığı
 
-Bir kasabanın kıyıya uzaklığı ya da düzlemde bir noktanın bir doğruya uzaklığı, bir noktanın bir kümeye uzaklığıdır. Bu, noktadan kümenin noktalarına olan uzaklıkların en küçüğüdür, en küçüğü varsa.
+Bir noktanın bir kümeye uzaklığı, noktadan kümenin noktalarına olan uzaklıkların en küçüğüdür, en küçüğü varsa.
 
 ::: definition def:ms-distance-to-set (Bir noktanın bir kümeye uzaklığı)
 $A$, bir $X$ metrik uzayının boş olmayan bir kümesi ve $x \in X$ olsun. $x$ noktasından $A$ kümesine olan uzaklık şu sayıdır; bu sayıya **kümeye uzaklık** (distance to a set) denir:
@@ -105,7 +103,7 @@ Her $a \in A$ için üçgen eşitsizliği $d(x, A) \le d(x, a) \le d(x, y) + d(y
 ::: lean prop:ms-distance-to-set-lipschitz
 :::
 
-$A = \{z\}$ için bu, @prop:ms-reverse-triangle önermesidir. N1'in diliyle, $x \mapsto d(x, A)$ fonksiyonu 1 sabitli bir Lipschitz koşulunu sağlar. Bölüm 5 bu fonksiyonu, ayrık iki kapalı küme üzerinde verilen değerleri alan sürekli fonksiyonlar kurmak için kullanır.
+$A = \{z\}$ için bu, @prop:ms-reverse-triangle önermesidir. N1'in diliyle, $x \mapsto d(x, A)$ fonksiyonu 1 sabitli bir Lipschitz koşulunu sağlar.
 
 ::: check chk:ms-balls
 1. $|\arctan x - \arctan y|$ metriğiyle $\mathbb{R}$'nin $B(0, 1)$ açık yuvarını betimleyin.

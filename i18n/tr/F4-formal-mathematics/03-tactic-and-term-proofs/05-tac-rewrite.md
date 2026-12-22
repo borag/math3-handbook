@@ -1,12 +1,12 @@
 ---
 title: Eşitlik ve yeniden yazma
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/05-tac-rewrite.md
-source_hash: "8af8cef7"
+source_hash: "8fbfe00b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir hesabın adımlarının çoğu, bir terimi ona eşit olan başka bir terimle değiştirir. Lean'de bu adımlar yeniden yazmadır ve en çok kullandığınız taktik de `rw` taktiğidir. Bu kısım onu açar: eşitliğin Bölüm 2'deki tümevarımsal tiplerden biri olduğunu ve bir yeniden yazmanın onun eleme kuralının bir kullanımı olduğunu gösterir.
+Bir hesabın adımlarının çoğu, bir terimi ona eşit olan başka bir terimle değiştirir. Lean'de bu adımlar yeniden yazmadır ve `rw` taktiğiyle yapılır. Bu kısım onu açar: eşitliğin Bölüm 2'deki tümevarımsal tiplerden biri olduğunu ve bir yeniden yazmanın onun eleme kuralının bir kullanımı olduğunu gösterir.
 
 ## Eq tipi
 
@@ -152,7 +152,7 @@ example (a b : ℝ) (hab : 0 ≤ a) (h : a ≤ b) : a * a ≤ b * b :=
     _ ≤ b * b := mul_le_mul_of_nonneg_left h (hab.trans h)
 ```
 
-İlk adım `a ≤ b` eşitsizliğini sağdan `a ≥ 0` ile çarpar, ikinci adım soldan `b ≥ 0` ile çarpar. Burada `hab.trans h : 0 ≤ b` geçişkenlikten gelir. Bir `calc` bloğu bir terimdir, bu yüzden bu ispatta `by` yoktur. Kâğıt üzerindeki bir hesaba en yakın ispat biçimi budur.
+İlk adım `a ≤ b` eşitsizliğini sağdan `a ≥ 0` ile çarpar, ikinci adım soldan `b ≥ 0` ile çarpar. Burada `hab.trans h : 0 ≤ b` geçişkenlikten gelir. Bir `calc` bloğu bir terimdir, bu yüzden bu ispatta `by` yoktur.
 
 ::: check chk:tac-rewrite
 1. Hedef `f (a + a) = f (2 * a)` ve `h : a + a = 2 * a` olsun. `rw [h]` taktiğinin motifi nedir ve yeni hedef nedir?

@@ -1,7 +1,7 @@
 ---
 title: Stone-Weierstrass teoremi
 source: content/N3-real-analysis/14-stone-weierstrass/04-sw-theorem.md
-source_hash: "02435a31"
+source_hash: "d33a465f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $K$'nin en az iki noktası olsun ve $L = \overline A$ olsun. @prop:sw-closure-al
 ::: lean thm:sw-stone-weierstrass
 :::
 
-İspatın üç adımı vardır: $\sqrt t$ için yineleme, @lem:sw-two-points içindeki cebir ve @thm:sw-lattice içindeki kompaktlık akıl yürütmesi. İlk adım, Weierstrass teoremini değil, tek değişkenli belirli polinomları kullanır. Böylece bu teoremin üçüncü bir ispatını elde ederiz.
+İspat, $\sqrt t$ için yinelemeyi tek değişkenli belirli polinomlarla kullanır, Weierstrass teoremini kullanmaz. Böylece bu teoremin üçüncü bir ispatını elde ederiz.
 
 ::: example ex:sw-weierstrass-again (Yine polinomlar)
 $K = [a, b]$ üzerinde polinomlar, $1$ fonksiyonunu ve birebir $x$ fonksiyonunu içeren bir cebir oluşturur. @thm:sw-stone-weierstrass gereğince polinomlar $C[a, b]$ içinde yoğundur. $[0, 1]$ üzerinde çift polinomlar da yoğundur, çünkü $1$ fonksiyonunu ve birebir $x^2$ fonksiyonunu içerirler. Her $f \in C[0, 1]$, $x^2$ cinsinden polinomların düzgün limitidir.
@@ -31,7 +31,7 @@ $K = [a, b]$ üzerinde polinomlar, $1$ fonksiyonunu ve birebir $x$ fonksiyonunu 
 @ex:sw-algebras gereğince $K$ üzerindeki Lipschitz fonksiyonları bir cebir oluşturur. Bu cebir sabitleri içerir ve $x \ne y$ için $d(\cdot, x)$ fonksiyonu Lipschitz'tir ve $x$'i $y$'den ayırır. Böylece kompakt bir metrik uzayda her sürekli fonksiyon, Lipschitz fonksiyonlarının düzgün limitidir.
 :::
 
-Teoremin koşulları zayıflatılamaz. $A$, $x$ ve $y$ noktalarını ayırmıyorsa ya da $A$'nın bütün fonksiyonları $x$'te sıfırsa, @sec:sw-algebras kısmında görüldüğü gibi $A$ yoğun değildir. Bu durumlarda $A$'nın kapanışı yine de teoremle betimlenir; @exr:sw-vanishing-point alıştırması bunu bir noktada sıfır olan bir cebir için gösterir.
+Bir koşul sağlanmadığında da teorem $A$'nın kapanışını betimler; @exr:sw-vanishing-point alıştırması bunu bir noktada sıfır olan bir cebir için gösterir.
 
 ::: pitfall pit:sw-compact
 Teorem kompakt bir $K$ uzayı ister. $\mathbb{R}$ üzerinde polinomlar, $1$ ve $x$ fonksiyonlarını içeren bir cebir oluşturur ama bu polinomlar, sınırlı sürekli fonksiyonların $C_b(\mathbb{R})$ uzayında yoğun değildir. $\lVert \sin - p \rVert_\infty < 1$ koşulunu sağlayan bir $p$ polinomu $\mathbb{R}$ üzerinde sınırlı, dolayısıyla sabit olurdu; $p = c$ olsun. O zaman $x = \pi/2$ ve $x = -\pi/2$ noktalarında $|\sin x - c| < 1$ olur, yani $c > 0$ ve $c < 0$ çıkar.

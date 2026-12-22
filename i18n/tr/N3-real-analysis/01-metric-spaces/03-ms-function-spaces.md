@@ -1,12 +1,12 @@
 ---
 title: Dizilerin ve fonksiyonların uzayları
 source: content/N3-real-analysis/01-metric-spaces/03-ms-function-spaces.md
-source_hash: "a72b06f7"
+source_hash: "b619527b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{R}^n$ uzayının bir noktası, $n$ sayıdan oluşan bir listedir. Bir gerçek dizi $x = (x_1, x_2, x_3, \dots)$ hiç bitmeyen bir listedir. Bir aralık üzerindeki bir fonksiyon ise aralığın her noktası için bir bileşeni olan bir listedir. @sec:ms-distances içindeki üç uzaklığın, bu daha uzun listeler için benzerleri vardır: toplamların yerine seriler ya da integraller, maksimumların yerine supremumlar gelir. Tek yeni sorun, bir serinin ıraksayabilmesi ve bir supremumun sonsuz olabilmesidir. Bu yüzden aşağıdaki her uzay, yalnızca uzaklığın sonlu olduğu dizileri ya da fonksiyonları içerir.
+@sec:ms-distances içindeki üç uzaklığın, $x = (x_1, x_2, x_3, \dots)$ gerçek dizileri ve bir aralık üzerindeki fonksiyonlar için benzerleri vardır: toplamların yerine seriler ya da integraller, maksimumların yerine supremumlar gelir. Tek yeni sorun, bir serinin ıraksayabilmesi ve bir supremumun sonsuz olabilmesidir. Bu yüzden aşağıdaki her uzay, yalnızca uzaklığın sonlu olduğu dizileri ya da fonksiyonları içerir.
 
 ## Üç dizi uzayı
 
@@ -49,8 +49,6 @@ $$ \Big( \sum_{k=1}^n (x_k - z_k)^2 \Big)^{1/2} \le \Big( \sum_{k=1}^n (x_k - y_
 $n \to \infty$ olsun. Karekök sürekli olduğu için sol taraf $d_2(x, z)$ değerine yakınsar ve sağdaki sınır $n$'ye bağlı değildir. Böylece $d_2(x, z) \le d_2(x, y) + d_2(y, z)$ olur. Pozitiflik ve simetri formülden açıktır.
 :::
 
-İspatta, analizde sık görülen bir örüntü var. Sonlu toplamlar için bir eşitsizlik ispatlayın, sınırın terim sayısına bağlı olmadığına dikkat edin ve limite geçin. $\le$ biçimindeki eşitsizlikler limitte korunur, kesin eşitsizlikler korunmayabilir.
-
 ## Sınırlı fonksiyonlar ve düzgün uzaklık
 
 $X$ herhangi bir küme olsun ve $B(X)$, $f \colon X \to \mathbb{R}$ biçimindeki sınırlı fonksiyonların kümesi olsun. N1, sınırlı bir fonksiyonun $\lVert f \rVert_X = \sup_{x \in X} |f(x)|$ düzgün normunu tanımladı (@def:uniform-norm) ve onu düzgün yakınsaklığı ölçmek için kullandı. Burada diziler için olduğu gibi bu norm için $\lVert f \rVert_\infty$ yazıyoruz. İki sınırlı fonksiyon arasındaki düzgün uzaklık şudur:
@@ -69,9 +67,9 @@ Her $X$ kümesi için düzgün uzaklık $d_\infty$, $B(X)$ üzerinde bir metrikt
 İki sınırlı fonksiyonun farkı sınırlıdır, bu yüzden $d_\infty(f, g)$ sonlu bir sayıdır ve en az 0'dır. $d_\infty(f, g) = 0$ ise her $x$ için $|f(x) - g(x)| \le 0$ olur, dolayısıyla $f = g$ olur. $|f(x) - g(x)| = |g(x) - f(x)|$ olduğu için simetri sağlanır. Üçgen eşitsizliği için @prop:fs-norm-rules içindeki $\lVert u + v \rVert_\infty \le \lVert u \rVert_\infty + \lVert v \rVert_\infty$ kuralını, toplamı $f - h$ olan $u = f - g$ ve $v = g - h$ için uygulayın.
 :::
 
-$X = \{1, 2, 3, \dots\}$ için $X$ üzerindeki bir fonksiyon bir dizidir ve $B(X)$, $\ell^\infty$ olur. $X = \{1, \dots, n\}$ için $B(X)$, $d_\infty$ ile birlikte $\mathbb{R}^n$ olur. Yani $B(X)$, maksimum uzaklıklı önceki örnekleri içerir. Bu bölümdeki en büyük uzaydır ve @exr:ms-kuratowski, her metrik uzayın bu türden bir uzayın içinde yer aldığını gösterir.
+$X = \{1, 2, 3, \dots\}$ için $X$ üzerindeki bir fonksiyon bir dizidir ve $B(X)$, $\ell^\infty$ olur. $X = \{1, \dots, n\}$ için $B(X)$, $d_\infty$ ile birlikte $\mathbb{R}^n$ olur. Yani $B(X)$, maksimum uzaklıklı önceki örnekleri içerir.
 
-$B(X)$ dilinde, @prop:fs-uniform-norm gereğince, sınırlı $f_n$ fonksiyonlarından oluşan bir dizi $X$ üzerinde $f$ fonksiyonuna ancak ve ancak $d_\infty(f_n, f) \to 0$ ise düzgün yakınsar. Yani N1'in ayrı bir kavram olarak ele aldığı düzgün yakınsaklık, tek bir metrik uzaydaki noktalar dizisinin yakınsamasıdır. Bölüm 2 her metrik uzayda yakınsamayı tanımlar ve Bölüm 7 bu metrikle sürekli fonksiyonlar uzayını inceler.
+$B(X)$ dilinde, @prop:fs-uniform-norm gereğince, sınırlı $f_n$ fonksiyonlarından oluşan bir dizi $X$ üzerinde $f$ fonksiyonuna ancak ve ancak $d_\infty(f_n, f) \to 0$ ise düzgün yakınsar. Yani N1'in ayrı bir kavram olarak ele aldığı düzgün yakınsaklık, tek bir metrik uzaydaki noktalar dizisinin yakınsamasıdır.
 
 ## $L^1$ uzaklığı
 

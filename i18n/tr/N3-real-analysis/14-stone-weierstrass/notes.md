@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N3-real-analysis/14-stone-weierstrass/notes.md
-source_hash: "da4aa836"
+source_hash: "6e89d514"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Pafnuty Chebyshev, en iyi düzgün yaklaşımın incelenmesine 1854'te, buhar ma
 
 ## Buradan nereye
 
-N5 Karmaşık Analiz, Runge teoremini ispatlar: tümleyeni bağlantılı olan bir kompakt küme üzerinde, kümenin yakınında holomorf olan her fonksiyon, $z$ cinsinden polinomların düzgün limitidir. N7 Fonksiyonel Analiz, $C(K)$ uzayının dual uzayını ölçülerle betimler ve bunu de Branges tarzı yoğunluk ispatlarında kullanır. G1 Topoloji, Stone-Weierstrass teoremini kompakt Hausdorff uzayları üzerinde ispatlar. N8 Fourier Analizi, @cor:sw-trigonometric sonucunun yapıcı bir biçimi olan Fejér teoremini ispatlar. C1 Sayısal Analiz, interpolasyon için Chebyshev noktalarını, kayan noktalı aritmetikte fonksiyonlara yaklaşım için ise Chebyshev serisini ve Remez algoritmasını kullanır.
+N7 Fonksiyonel Analiz, $C(K)$ uzayının dual uzayını ölçülerle betimler ve bunu de Branges tarzı yoğunluk ispatlarında kullanır. C1 Sayısal Analiz, interpolasyon için Chebyshev noktalarını, kayan noktalı aritmetikte fonksiyonlara yaklaşım için ise Chebyshev serisini ve Remez algoritmasını kullanır.
 
 ## Başka kitaplar
 

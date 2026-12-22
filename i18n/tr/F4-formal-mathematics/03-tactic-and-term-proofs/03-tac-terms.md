@@ -1,18 +1,16 @@
 ---
 title: Terim kipi
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/03-tac-terms.md
-source_hash: "0c67f273"
+source_hash: "0b92b9c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir taktik ispatı bir terim kurar. Terimi siz de `by` kullanmadan kendiniz yazabilirsiniz. Önermesinin biçimini izleyen kısa bir ispatta terim çoğu zaman taktiklerden daha kısadır ve aynı şeyi söyler. Bu kısım, ispatlarda en çok kullandığınız terim biçimlerini verir.
+Bir taktik ispatı bir terim kurar. Terimi siz de `by` kullanmadan kendiniz yazabilirsiniz. Bu kısım, ispatlarda en çok kullandığınız terim biçimlerini verir.
 
 ::: definition def:tac-term-proof (Terim ispatı) {lean="none: a form of Lean source, not a declaration"}
 Bir $B$ önermesinin **terim ispatı** (term proof), `:=` işaretinden hemen sonra yazılan ve bir taktik listesiyle üretilmeyen, $B$ tipinde bir terimdir. Bunun içinde bir parça yine de `by tac` biçiminde bir taktikle verilebilir.
 :::
-
-İki biçim arasındaki çizgi keskin değildir. Bir terim ispatı bir parça için bir `by` bloğu içerebilir, bir taktik ispatı da `exact` sonrasında bir terim içerebilir. Sözcükler ispatın nereden başladığını söyler: bir terimle mi, yoksa `by` ile mi.
 
 ## Çiftler ve fonksiyonlar
 

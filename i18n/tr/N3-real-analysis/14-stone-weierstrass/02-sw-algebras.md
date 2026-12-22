@@ -1,12 +1,12 @@
 ---
 title: Fonksiyon cebirleri
 source: content/N3-real-analysis/14-stone-weierstrass/02-sw-algebras.md
-source_hash: "81169487"
+source_hash: "45e9f29b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bundan sonra $K$ kompakt bir metrik uzaydır ve $C(K)$, $K$ üzerindeki sürekli gerçek fonksiyonlardan oluşan ve maksimum normu $\lVert f \rVert_\infty$ ile donatılan Banach uzayıdır (@thm:nsp-ck-banach). $[a, b]$ üzerindeki polinomların üç özelliği vardır ve @sec:sw-theorem içindeki ispatlar bu özellikleri kullanır. Polinomların toplamları ve çarpımları polinomdur, sabit katları polinomdur ve $x$ polinomu farklı noktalarda farklı değerler alır. Marshall Stone, $K$ üzerindeki fonksiyonlardan oluşan ve bu özellikleri taşıyan hangi kümelerin $C(K)$ içinde yoğun olduğunu sordu.
+Bundan sonra $K$ kompakt bir metrik uzaydır ve $C(K)$, $K$ üzerindeki sürekli gerçek fonksiyonlardan oluşan ve maksimum normu $\lVert f \rVert_\infty$ ile donatılan Banach uzayıdır (@thm:nsp-ck-banach). $[a, b]$ üzerindeki polinomların toplamları, çarpımları ve sabit katları polinomdur ve $x$ polinomu farklı noktalarda farklı değerler alır. Marshall Stone, $K$ üzerindeki fonksiyonlardan oluşan ve bu özellikleri taşıyan hangi kümelerin $C(K)$ içinde yoğun olduğunu sordu.
 
 ## C(K)'nin alt cebirleri
 
@@ -60,8 +60,6 @@ Bir cebirin noktaları ayırıp ayırmadığı $K$'ye bağlıdır. @fig:sw-separ
 :::
 
 ## İki noktada iki değer
-
-İki koşul, her nokta çiftinde her değer çiftini verir.
 
 ::: lemma lem:sw-two-points (İki noktada interpolasyon)
 $A$, $C(K)$'nin noktaları ayıran ve hiçbir noktada sıfır olmayan bir alt cebiri olsun. $x_1 \ne x_2$, $K$'nin iki noktası ve $c_1, c_2 \in \mathbb{R}$ olsun. O zaman $f(x_1) = c_1$ ve $f(x_2) = c_2$ olan bir $f \in A$ vardır.

@@ -1,7 +1,7 @@
 ---
 title: Projektif düzlem
 source: content/G2-classical-geometry/08-projective-plane/index.md
-source_hash: "64e8eb5f"
+source_hash: "8384d265"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Kare karolardan oluşan bir zemini, bir sanatçının gördüğü biçimde çizi
 Kare karolardan oluşan bir zemin, perspektifle. Bakandan uzaklaşan kenarlar ufkun $V$ noktasında buluşur. Biri renkli çizilen karo köşegenleri $W$ noktasında buluşur. Zeminin hiçbir noktası ufuk üzerine çizilmez.
 :::
 
-Bu bölüm bu noktaları düzleme ekler. Sonuç, herhangi iki doğrunun tek bir noktada kesiştiği projektif düzlemdir. Onu iki yolla kuruyoruz. Birinci yol koordinatları kullanır: bir $F$ cismi için nokta, $F^3$ içinde orijinden geçen bir doğrudur. Bu durumda A1'deki vektörel çarpım, iki noktadan geçen doğruyu ve iki doğrunun ortak noktasını bulur. İkinci yol, Bölüm 1'de afin düzlem için yapıldığı gibi aksiyomları kullanır. Aksiyomların sonlu modelleri vardır. Bunların en küçüğü yedi noktalı Fano düzlemidir.
+Bu bölüm bu noktaları düzleme ekler. Sonuç, herhangi iki doğrunun tek bir noktada kesiştiği projektif düzlemdir. Onu iki yolla kuruyoruz. Birinci yol koordinatları kullanır: bir $F$ cismi için nokta, $F^3$ içinde orijinden geçen bir doğrudur. İkinci yol, Bölüm 1'de afin düzlem için yapıldığı gibi aksiyomları kullanır. Aksiyomların sonlu modelleri vardır. Bunların en küçüğü yedi noktalı Fano düzlemidir.
 
-Aksiyomlar noktalara ve doğrulara aynı biçimde davranır. Bu yüzden her teoremin, noktalarla doğruların rolleri değiştirilmiş bir dual teoremi vardır. Ardından nokta ve doğru konfigürasyonları hakkındaki iki teorem, Desargues ve Pappus teoremleri, cisimler üzerindeki düzlemleri öbür düzlemlerden ayırır. Pappus teoremi ancak ve ancak koordinatların çarpması değişmeli ise geçerlidir. Sonda gerçek projektif düzleme bir yüzey olarak bakıyoruz ve küçük bir düzlemin her konfigürasyonu üzerinde teoremleri bir programla kontrol ediyoruz.
+Aksiyomlar noktalara ve doğrulara aynı biçimde davranır. Bu yüzden her teoremin, noktalarla doğruların rolleri değiştirilmiş bir dual teoremi vardır. Ardından nokta ve doğru konfigürasyonları hakkındaki iki teorem, Desargues ve Pappus teoremleri, cisimler üzerindeki düzlemleri öbür düzlemlerden ayırır. Pappus teoremi ancak ve ancak koordinatların çarpması değişmeli ise geçerlidir.
 
 ## Hedefler
 

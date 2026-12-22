@@ -1,7 +1,7 @@
 ---
 title: En iyi yaklaşım
 source: content/N3-real-analysis/14-stone-weierstrass/07-sw-chebyshev.md
-source_hash: "1b792c0e"
+source_hash: "c8de9c2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ $n \ge 1$ olsun. Baş katsayısı $1$ olan her $p(x) = x^n + \dots$ polinomu iç
 $p = x^n - r$ yazın; burada $r \in P_{n-1}$. O zaman $\max |p| = \lVert x^n - r \rVert \ge E_{n-1}(x^n)$. $r_0 = x^n - 2^{1-n} T_n$ polinomu $P_{n-1}$ içindedir, çünkü baş terimler birbirini götürür. $x^n - r_0 = 2^{1-n} T_n$ hatası, $\cos(k\pi/n)$ biçimindeki $n + 1 = (n - 1) + 2$ noktada değişen işaretlerle $\pm 2^{1-n}$ değerlerini alır. @thm:sw-equioscillation gereğince $r_0$, $x^n$'ye $n - 1$ dereceli bir en iyi yaklaşımdır ve $E_{n-1}(x^n) = 2^{1-n}$ olur.
 :::
 
-Demek ki $2^{1-n} T_n$, $[-1, 1]$ üzerinde $0$'a en yakın kalan $n$. dereceden monik polinomdur. $x_0, \dots, x_n$ noktalarındaki polinom interpolasyonunun hata formülünde $(x - x_0) \cdots (x - x_n)$ çarpımı görünür. Bu çarpım $(n + 1)$. dereceden monik bir polinomdur ve normu, $x_i$ noktaları $T_{n+1}$'in sıfırları olduğunda en küçüktür. Bu nedenle bu noktalardaki interpolasyon, aşağıdaki tablonun gösterdiği gibi en iyi yaklaşıma yakındır.
+$x_0, \dots, x_n$ noktalarındaki polinom interpolasyonunun hata formülünde $(x - x_0) \cdots (x - x_n)$ çarpımı görünür. Bu çarpım $(n + 1)$. dereceden monik bir polinomdur ve normu, $x_i$ noktaları $T_{n+1}$'in sıfırları olduğunda en küçüktür. Bu nedenle bu noktalardaki interpolasyon, aşağıdaki tablonun gösterdiği gibi en iyi yaklaşıma yakındır.
 
 ## Remez algoritması
 
@@ -156,8 +156,6 @@ Burada 3. adımın üç turu yeter, çünkü başlangıç referansı son referan
 ::: figure fig:sw-remez-error {fig=n3-sw-remez-error width=0.85}
 $[-1, 1]$ üzerinde $e^x$'e $3$. dereceden en iyi yaklaşımın $e^x - p_3^*(x)$ hatası; burada $p_3^*(x) = 0.99458 + 0.99567x + 0.54297x^2 + 0.17953x^3$. $-1$, $-0.6822$, $0.0495$, $0.7317$ ve $1$ noktalarında, değişen işaretlerle $\pm 0.0055284$ değerlerini alır (kesikli çizgiler).
 :::
-
-Bu tabloda $T_{n+1}$'in sıfırlarındaki interpolantın hatası, en iyi yaklaşımın hatasının en çok $1.34$ katıdır ve interpolant yineleme gerektirmez. Uygulamada bu çoğu zaman yeterince iyidir.
 
 ::: check chk:sw-chebyshev
 1. $[-1, 2]$ üzerinde $x^2$'ye $0$. dereceden en iyi yaklaşımı ve eş salınım noktalarını bulun.

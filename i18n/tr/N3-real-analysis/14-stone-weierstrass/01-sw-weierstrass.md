@@ -1,12 +1,12 @@
 ---
 title: Weierstrass teoremi yeniden
 source: content/N3-real-analysis/14-stone-weierstrass/01-sw-weierstrass.md
-source_hash: "664f0a0e"
+source_hash: "c16668e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N1, $[a, b]$ üzerindeki her sürekli fonksiyonun polinomların bir düzgün limiti olduğunu ispatlamıştı (@thm:weierstrass-approximation). İspat, @def:bernstein-polynomial içindeki Bernstein polinomlarını kullanmıştı. Bu kısım o ispatın fikrini hatırlatır ve bir toplamın yerine bir integralin geçtiği ikinci bir ispat verir.
+N1, $[a, b]$ üzerindeki her sürekli fonksiyonun polinomların bir düzgün limiti olduğunu ispatlamıştı (@thm:weierstrass-approximation). İspat, @def:bernstein-polynomial içindeki Bernstein polinomlarını kullanmıştı. Bu kısım, bir toplamın yerine bir integralin geçtiği ikinci bir ispat verir.
 
 ## Bernstein ispatının fikri
 
@@ -58,8 +58,6 @@ Genel bir $g \in C[0, 1]$ için $f(x) = g(x) - g(0) - x\big(g(1) - g(0)\big)$ fo
 
 ::: lean thm:sw-weierstrass
 :::
-
-İspat çekirdek hakkında iki olguya ihtiyaç duyar: çekirdek bir polinomdur ve kütlesi $0$ çevresinde toplanır. Weierstrass 1885'te ısı denkleminin $e^{-t^2/s}$ çekirdeğini kullandı. Bu çekirdek bir polinom değildir; Weierstrass onu kuvvet serisinin bir parçasıyla değiştirdi.
 
 $f(x) = \frac12 - |x - \frac12|$ çadırı için $P_n$'nin en büyük hatası $x = \frac12$'de oluşur. Değerler $n = 8$, $32$, $128$ ve $512$ için $0.1839$, $0.0978$, $0.0496$ ve $0.0249$'dur. Derece dört katına çıkınca hata yarıya iner, N1'deki Bernstein polinomlarında olduğu gibi. Aynı $2n$ derecesindeki Bernstein polinomunun hatası yaklaşık yarı kadardır.
 

@@ -1,7 +1,7 @@
 ---
 title: Temel taktikler
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/02-tac-basic.md
-source_hash: "44e28b65"
+source_hash: "de907cca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -152,7 +152,7 @@ hx : 0 < x
 ⊢ False
 ```
 
-Sonra `h2 : x ≤ x / 2`, `h` önermesinden $\varepsilon = x/2$ için gelir ve `linarith`, $0 < x$ ile çelişkiyi bulur. `push Not` taktiğine Mathlib'in önceki sürümlerinde `push_neg` deniyordu. Bu kitabın sürümünde `push_neg` hâlâ çalışır, ama `push Not` isteyen bir uyarı verir.
+Sonra `h2 : x ≤ x / 2`, `h` önermesinden $\varepsilon = x/2$ için gelir ve `linarith`, $0 < x$ ile çelişkiyi bulur.
 
 `by_contra` taktiğinin terimi `Classical.byContradiction fun hx => ?m` terimidir; önermenin bir karar yöntemi varsa `Decidable.byContradiction` olur. Burada `ℝ` üzerindeki sıralamanın, klasik mantık sayesinde, bir karar yöntemi vardır. Bu ispatın geri kalanının terimi uzundur. `show_term` onun için 200 satır yazdırır; satırların neredeyse hepsi `linarith` ve `ring` taktiklerinin bulduğu adımlardır. Kısa bir taktik, uzun bir terimin yerini tutabilir.
 
@@ -233,7 +233,7 @@ Tablo, bu kısmın taktiklerini her birinin yazdığı terim parçasıyla listel
 | `specialize h a` | herhangi | `h` yerine `h a` |
 | `induction n` | `P n` | `Nat.rec` uygulaması |
 
-`rw` ve `calc` taktikleri Kısım 3.5'te, `simp`, `linarith` ve `omega` gibi arama yapan taktikler Bölüm 7'dedir. Terimleri kısa değildir, ama fikir aynıdır: bir taktik boşluklarla bir terim yazar ve boşluklar yeni hedeflerdir.
+`rw` ve `calc` taktikleri Kısım 3.5'te, `simp`, `linarith` ve `omega` gibi arama yapan taktikler Bölüm 7'dedir.
 
 ::: check chk:tac-basic
 1. `h : p → q → r` iken ve amaç `r` iken `apply h` sonrasında hangi hedefler kalır?

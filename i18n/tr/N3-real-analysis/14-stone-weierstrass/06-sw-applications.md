@@ -1,7 +1,7 @@
 ---
 title: Uygulamalar
 source: content/N3-real-analysis/14-stone-weierstrass/06-sw-applications.md
-source_hash: "b3460dc7"
+source_hash: "2bacf549"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Sınırlı dizilerin $\ell^\infty$ uzayı, $\mathbb{N}$ üzerindeki sınırlı s
 
 ## Momentler
 
-$k = 0, 1, 2, \dots$ için $\int_a^b g(x) x^k \, dx$ sayıları $g$'nin momentleridir. Bunlar bir sürekli fonksiyonu belirler.
+$k = 0, 1, 2, \dots$ için $\int_a^b g(x) x^k \, dx$ sayıları $g$'nin momentleridir.
 
 ::: proposition prop:sw-moments (Sürekli bir fonksiyon momentleriyle belirlenir)
 $g \in C[a, b]$ olsun ve her $k \ge 0$ için $\int_a^b g(x) x^k \, dx = 0$ olsun. O zaman $g = 0$ olur.
@@ -58,8 +58,6 @@ Böylece $\int_a^b g^2 = 0$ olur. Bir $x_0$ için $g(x_0) \ne 0$ ise sürekli $g
 $C[0, \infty]$, $[0, \infty)$ üzerinde sürekli olan ve $\infty$ noktasında sonlu bir $f(\infty)$ limiti bulunan $f$ fonksiyonlarının uzayı olsun; bu uzayın normu $\lVert f \rVert_\infty = \sup_{x \ge 0} |f(x)|$ olsun. $t = e^{-x}$ değişken değiştirmesi $[0, \infty)$ kümesini $(0, 1]$ üzerine gönderir. $f \in C[0, \infty]$ için $0 < t \le 1$ olmak üzere $g(t) = f(-\ln t)$ ve $g(0) = f(\infty)$ alın. O zaman $g \in C[0, 1]$ olur ve $\lVert g \rVert_\infty = \lVert f \rVert_\infty$ sağlanır. $t$ cinsinden polinomlar şu üstel toplamlara karşılık gelir:
 $$ \sum_{k=0}^{n} c_k e^{-kx} . $$
 Weierstrass teoremi $g$'ye uygulanırsa, her $f \in C[0, \infty]$, $[0, \infty)$ üzerinde üstel toplamların düzgün limitidir. @exr:sw-exponentials alıştırması bunu $\int_0^\infty f(x) e^{-sx} \, dx$ integralleri için kullanır.
-
-Bu uygulamaların her birinde iş, noktalarla ilgili iki koşulu kontrol etmekti. Teorem, yaklaşan fonksiyonlar için ne bir formül ne de bir yakınsama hızı verir. Bir sonraki kısım, verilen bir derece için en iyi yaklaşımı sorar.
 
 ::: check chk:sw-applications
 1. $\{ (x, y) : x^2 + y^2 \le 1 \}$ kümesinin kompakt olduğunu gösterin ve bu kümenin sürekli fonksiyonlar uzayında yoğun olan bir cebir söyleyin.

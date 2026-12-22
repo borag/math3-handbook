@@ -1,7 +1,7 @@
 ---
 title: Ad alanları ve nokta gösterimi
 source: content/F4-formal-mathematics/05-mathlib-layout/04-mlib-namespaces.md
-source_hash: "e25876b1"
+source_hash: "125f6eb8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Nat.succ_le_iff {m n : ℕ} : m.succ ≤ n ↔ m < n
 π : ℝ
 ```
 
-Mathlib'deki birçok dosyanın başlarında bir `open` komutu vardır. Örneğin rank-sıfırlık teoreminin dosyasında `open Cardinal Submodule Module Function` bulunur. Kendi dosyalarınızda az sayıda ad alanı açın. Açılan iki ad alanı aynı kısa adı taşıyabilir ve o zaman kısa ad belirsiz olur.
+Kendi dosyalarınızda az sayıda ad alanı açın. Açılan iki ad alanı aynı kısa adı taşıyabilir ve o zaman kısa ad belirsiz olur.
 
 ## `section` blokları ve değişkenler
 
@@ -141,7 +141,7 @@ LT.lt.trans h h' : a < c
 f.ker : Submodule ℝ V
 ```
 
-Lean `h.le` terimini ayrıntılandırılmış biçimiyle `LT.lt.le h` diye yazdırır, ama `f.ker` terimini yine noktalı yazdırır. Lean'in yazdırıcısı bazı terimlerde nokta gösterimini kullanır, bazılarında kullanmaz. İki biçim aynı anlama gelir. `rfl` ispatları gösterimin anlamı gereği geçerlidir: iki taraf aynı terimdir. Mathlib'de `LT.lt.le`, `le_of_lt` için bir takma addır ve `Mathlib/Order/Basic.lean` dosyasında şu satırla bildirilir:
+Lean `h.le` terimini ayrıntılandırılmış biçimiyle `LT.lt.le h` diye yazdırır, ama `f.ker` terimini yine noktalı yazdırır. `rfl` ispatları gösterimin anlamı gereği geçerlidir: iki taraf aynı terimdir. Mathlib'de `LT.lt.le`, `le_of_lt` için bir takma addır ve `Mathlib/Order/Basic.lean` dosyasında şu satırla bildirilir:
 
 ```text
 @[to_dual self] alias LT.lt.le := le_of_lt

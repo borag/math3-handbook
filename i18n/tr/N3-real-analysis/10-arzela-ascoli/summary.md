@@ -1,12 +1,12 @@
 ---
 title: Özet
 source: content/N3-real-analysis/10-arzela-ascoli/summary.md
-source_hash: "82f78e21"
+source_hash: "9e29721b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Verilen bir $\varepsilon$ için ailenin her fonksiyonuna ortak bir $\delta$ yetiyorsa, bir fonksiyon ailesi bir noktada eş süreklidir (@def:asc-equicontinuous-at, @def:asc-equicontinuous). Ortak bir $\delta$ bütün noktalara da yetiyorsa aile düzgün eş süreklidir (@def:asc-uniformly-equicontinuous). Ortak bir Lipschitz sabiti olan bir aile düzgün eş süreklidir (@prop:asc-lipschitz-family). Kompakt bir uzayda eş süreklilik düzgündür (@thm:asc-uniform-equicontinuity). $[0, 1]$ üzerindeki $x^n$ kuvvetleri, $1$ dışındaki her noktada eş süreklidir (@ex:asc-equicontinuous).
+- Verilen bir $\varepsilon$ için ailenin her fonksiyonuna ortak bir $\delta$ yetiyorsa, bir fonksiyon ailesi bir noktada eş süreklidir (@def:asc-equicontinuous-at, @def:asc-equicontinuous). Ortak bir $\delta$ bütün noktalara da yetiyorsa aile düzgün eş süreklidir (@def:asc-uniformly-equicontinuous). Ortak bir Lipschitz sabiti olan bir aile düzgün eş süreklidir (@prop:asc-lipschitz-family). Kompakt bir uzayda eş süreklilik düzgündür (@thm:asc-uniform-equicontinuity).
 - Noktasal sınırlı bir aile düzgün sınırlı olmak zorunda değildir (@def:asc-pointwise-bounded, @ex:asc-pointwise-not-uniform). Kompakt bir uzayda, her noktada sınırlı olan eş sürekli bir aile düzgün sınırlıdır (@prop:asc-uniform-bound). Noktasal limitler eş sürekliliği ve noktasal sınırları korur (@lem:asc-closure).
 - Bir küme, kapanışı kompakt ise göreli kompakttır (@def:asc-relatively-compact). Tam bir uzayda bu, tümüyle sınırlı olmak demektir (@prop:asc-relatively-compact). Köşegen yöntemi, sayılabilir bir küme üzerinde bir alt dizinin yakınsamasını sağlar (@prop:asc-diagonal) ve eş süreklilik, yakınsamayı yoğun bir kümeden düzgün yakınsamaya yayar (@lem:asc-dense-convergence).
 - Arzelà-Ascoli teoremi: $K$ kompakt bir metrik uzay ise $C(K)$ içindeki bir küme ancak ve ancak sınırlı ve eş sürekli ise göreli kompakttır, ancak ve ancak ayrıca kapalı da ise kompakttır (@thm:asc-arzela-ascoli). Ortak bir Lipschitz sabiti ve ortak bir sınırı olan fonksiyon kümeleri göreli kompakttır, $C[0, 1]$ içindeki birim yuvar ise değildir (@ex:asc-compact-sets).

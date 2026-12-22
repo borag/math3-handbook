@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A2-advanced-linear-algebra/11-tensor-products/solutions.md
-source_hash: "fe9dad9d"
+source_hash: "79df922f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

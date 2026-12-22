@@ -1,7 +1,7 @@
 ---
 title: Yinelenen fonksiyon sistemleri
 source: content/N3-real-analysis/08-contractions/06-cmap-fractals.md
-source_hash: "832e4973"
+source_hash: "daa00c58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ d_H(A, B) = \max \Big( \sup_{a \in A} d(a, B), \ \sup_{b \in B} d(b, A) \Big)
 ::: lean def:cmap-hausdorff-distance
 :::
 
-Yani $d_H(A, B) \le \varepsilon$ eşitsizliği ancak ve ancak $A \subseteq B_\varepsilon$ ve $B \subseteq A_\varepsilon$ ise geçerlidir. Her küme ötekine yakın durmalıdır, tek bir kapsama yetmez. @fig:cmap-hausdorff-distance içinde daire doğru parçasına yakındır, ama doğru parçasının bir ucu daireden uzaktır.
+Yani $d_H(A, B) \le \varepsilon$ eşitsizliği ancak ve ancak $A \subseteq B_\varepsilon$ ve $B \subseteq A_\varepsilon$ ise geçerlidir. Tek bir kapsama yetmez. @fig:cmap-hausdorff-distance içinde daire doğru parçasına yakındır, ama doğru parçasının bir ucu daireden uzaktır.
 
 ::: figure fig:cmap-hausdorff-distance {fig=n3-cmap-hausdorff-distance width=0.7}
 Birim daire $A$ ve $(-0.8, 0)$ noktasından $(2.8, 0)$ noktasına giden doğru parçası $B$, $\varepsilon = 1.1$ için $A_\varepsilon$ ve $B_\varepsilon$ komşulukları ile birlikte. $B_\varepsilon$ kümesi $A$'yı içerir, $A_\varepsilon$ ise $B$'nin sağ kısmını içermez, bu yüzden $d_H(A, B) > 1.1$ olur. Uzaklık $1.8$'dir: bu, $B$'nin sağ ucundan $A$'nın ona en yakın noktasına çizilen kesikli doğru parçasının uzunluğudur.
@@ -89,13 +89,13 @@ Dolayısıyla $H(F) = F$ olan tek bir boş olmayan kompakt $F$ kümesi vardır v
 @thm:cmap-hutchinson içindeki $F$ kümesine yinelenen fonksiyon sisteminin **çekici**si (attractor) denir.
 :::
 
-$\mathbb{R}$ üzerinde $x/3$ ve $x/3 + \tfrac23$ dönüşümlerinin çekicisi Cantor kümesidir (@exr:cmap-cantor-ifs). Bir üçgenin $v_1, v_2, v_3$ köşeleri için düzlemin $f_i(x) = \tfrac12 (x + v_i)$ biçimindeki üç dönüşümünün çekicisi Sierpiński üçgenidir. Teorem, yinelemeye boş olmayan herhangi bir kompakt kümeden başlamamıza izin verir. @fig:cmap-sierpinski, üçgenin içinde bile olmayan bir kareden başlıyor.
+$\mathbb{R}$ üzerinde $x/3$ ve $x/3 + \tfrac23$ dönüşümlerinin çekicisi Cantor kümesidir (@exr:cmap-cantor-ifs). Bir üçgenin $v_1, v_2, v_3$ köşeleri için düzlemin $f_i(x) = \tfrac12 (x + v_i)$ biçimindeki üç dönüşümünün çekicisi Sierpiński üçgenidir. @fig:cmap-sierpinski, yinelemeye üçgenin içinde bile olmayan bir kareden başlıyor.
 
 ::: figure fig:cmap-sierpinski {fig=n3-cmap-sierpinski width=1}
 Bir üçgenin $v_i$ köşeleri için $x \mapsto \tfrac12 (x + v_i)$ biçimindeki üç dönüşümle, $B$ karesinden başlayarak elde edilen $B$, $H(B)$, $H^2(B)$, $H^3(B)$ ve $H^5(B)$ kümeleri. Her adım, her kopyayı yarı büyüklükte üç kopyayla değiştirir. Başlangıç ne olursa olsun, kümeler Hausdorff uzaklığında Sierpiński üçgenine yakınsar.
 :::
 
-Düzlemin $x \mapsto Ax + b$ biçimindeki afin dönüşümleri birçok şekil verir. Böyle bir dönüşümün sabiti, Öklid normuna göre $A$ matrisinin $\lVert A \rVert$ normudur. Sabitleri $0.16$, $0.85$, $0.34$ ve $0.38$ olan dört afin dönüşüm, @fig:cmap-fern içindeki Barnsley eğrelti otunu verir [@barnsley1993]. En büyük dönüşüm, bütün eğrelti otunu en alttaki yaprak çifti çıkarılmış eğrelti otunun üzerine götürür. Büyüklüğü yaklaşık $0.35$ olan iki dönüşüm eğrelti otunu bu iki yaprağın üzerine götürür, sonuncusu ise onu sapın üzerine yassılaştırır.
+Düzlemin $x \mapsto Ax + b$ biçimindeki afin dönüşümleri birçok şekil verir. Böyle bir dönüşümün sabiti, Öklid normuna göre $A$ matrisinin $\lVert A \rVert$ normudur. Sabitleri $0.16$, $0.85$, $0.34$ ve $0.38$ olan dört afin dönüşüm, @fig:cmap-fern içindeki Barnsley eğrelti otunu verir [@barnsley1993].
 
 ::: figure fig:cmap-fern {fig=n3-cmap-fern width=0.45}
 Barnsley'nin dört afin dönüşümünün çekicisi. Her biri küçük bir kareyi işaretleyen $50\,000$ noktayla kaos oyunu kullanılarak çizilmiştir. Bütün eğrelti otu, her yaprak ve bir yaprağın her küçük yaprağı birbirinin kopyasıdır.
@@ -154,7 +154,7 @@ for j := 0; j < g.NY; j++ {
 
 $\delta$, bir pikselin köşegeninin yarısı olsun ve bir piksel kümesini merkezlerinin kümesiyle özdeşleştirelim. Adım 3, $H(S_n)$ kümesini hesaplar ve her noktayı en çok $\delta$ kadar kaydırır, bu yüzden $d_H(S_{n+1}, H(S_n)) \le \delta$ olur. Üçgen eşitsizliği ve @thm:cmap-hutchinson gereğince şu olur:
 $$ d_H(S_{n+1}, F) \le \delta + L \, d_H(S_n, F) , \qquad \text{yani} \qquad d_H(S_n, F) \le L^n d_H(S_0, F) + \frac{\delta}{1 - L} . $$
-Kümelerin yinelenmesi, her adımda $\delta$ hatayla hesaplanan bir büzülmedir ve hatalar en çok $\delta/(1 - L)$ kadar toplanır. Testler, $(0, 0)$, $(1, 0)$ ve $(0, 1)$ köşeli Sierpiński üçgenini $2^k \times 2^k$ piksellik bir ızgara üzerinde kullanır. Yinelemenin, $i$ ve $j$ sayılarının ikili yazılışında ortak $1$ basamağı bulunmayan $3^k$ adet $(i, j)$ pikselinde durduğunu kontrol ederler. $k = 8$ için yineleme $9$ adım sonra durur.
+Testler, $(0, 0)$, $(1, 0)$ ve $(0, 1)$ köşeli Sierpiński üçgenini $2^k \times 2^k$ piksellik bir ızgara üzerinde kullanır. Yinelemenin, $i$ ve $j$ sayılarının ikili yazılışında ortak $1$ basamağı bulunmayan $3^k$ adet $(i, j)$ pikselinde durduğunu kontrol ederler. $k = 8$ için yineleme $9$ adım sonra durur.
 
 ::: check chk:cmap-fractals
 1. $\mathbb{R}$ içinde $d_H(\{ 0 \}, [0, 1])$ ve $d_H([0, 1], [0, 2])$ değerlerini bulun.

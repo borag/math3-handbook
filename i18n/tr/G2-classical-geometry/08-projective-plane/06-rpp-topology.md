@@ -1,7 +1,7 @@
 ---
 title: Gerçek projektif düzlemin topolojisi
 source: content/G2-classical-geometry/08-projective-plane/06-rpp-topology.md
-source_hash: "7bb74722"
+source_hash: "e49abe60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,13 +38,13 @@ bu yolun bütün noktalarının son koordinatı $1$'dir. Kürede bu, açık üst
 
 ## Möbius şeridi
 
-Diskte $y = 0$ çapının çevresindeki $|y| \le \frac{1}{2}$ şeridini alın. Uçları sınır çemberinin iki yayıdır ve $(x, y) \mapsto (-x, -y)$ yapıştırması bir ucu diğerine yarım dönüşle taşır. Uçları yarım dönüşle yapıştırılmış bir şerit, bir Möbius şerididir. August Ferdinand Möbius, tek yüzlü bu yüzeyi 1865'te anlattı [@mobius1865].
+Diskte $y = 0$ çapının çevresindeki $|y| \le \frac{1}{2}$ şeridini alın. Uçları sınır çemberinin iki yayıdır ve $(x, y) \mapsto (-x, -y)$ yapıştırması bir ucu diğerine yarım dönüşle taşır. Uçları yarım dönüşle yapıştırılmış bir şerit, bir Möbius şerididir.
 
 Yani $\mathbb{RP}^2$'nin her doğrusunun, bir Möbius şeridi olan bir komşuluğu vardır. $y = 0$ doğrusu boyunca, $y > 0$ tarafını gösteren küçük bir okla bir kez yürüyün. Geri geldiğinizde ok $y < 0$ tarafını gösterir. Demek ki doğrunun yalnızca bir tarafı vardır ve bu, @prop:rpp-line-not-separating önermesini bir kez daha açıklar. Bir Möbius şeridi içeren yüzey yönlendirilebilir değildir, bu yüzden $\mathbb{RP}^2$ yönlendirilebilir değildir. Diskin geri kalanı $|y| \ge \frac{1}{2}$ olan iki kapaktır ve yapıştırma onları sınır yayları boyunca tek bir diskte birleştirir. Böylece $\mathbb{RP}^2$, sınır çemberleri boyunca yapıştırılmış bir Möbius şeridi ile bir disktir.
 
 ## Bir konik ve içi
 
-$x^2 + y^2 = z^2$ koniği, $z \ne 0$ haritasında birim çemberdir. $z = 0$ doğrusuyla kesişmez. İçi, yani $x^2 + y^2 < z^2$ olan noktalar, haritanın açık bir diskidir. Dışı, yani $x^2 + y^2 > z^2$ olan noktalar, $z = 0$ doğrusunun tamamını içerir ve bir Möbius şeridi olur. Yani bir konik $\mathbb{RP}^2$'yi ayırır, ama iki tarafının biçimi farklıdır. Bölüm 9, noktası olan bütün dejenere olmayan gerçek koniklerin $\mathbb{RP}^2$ içinde birbirine benzediğini gösterir, bu yüzden her birinin içi bir disk, dışı bir Möbius şeridi olur. Düzlemin hiperbolü ve parabolü, sonsuzdaki doğruyla kesişen bu tür koniklerdir.
+$x^2 + y^2 = z^2$ koniği, $z \ne 0$ haritasında birim çemberdir. $z = 0$ doğrusuyla kesişmez. İçi, yani $x^2 + y^2 < z^2$ olan noktalar, haritanın açık bir diskidir. Dışı, yani $x^2 + y^2 > z^2$ olan noktalar, $z = 0$ doğrusunun tamamını içerir ve bir Möbius şeridi olur. Yani bir konik $\mathbb{RP}^2$'yi ayırır, ama iki tarafının biçimi farklıdır. Bölüm 9, noktası olan bütün dejenere olmayan gerçek koniklerin $\mathbb{RP}^2$ içinde birbirine benzediğini gösterir, bu yüzden her birinin içi bir disk, dışı bir Möbius şeridi olur.
 
 ::: check chk:rpp-topology
 1. Disk modelinde $(\frac{3}{5}, \frac{4}{5})$ sınır noktası hangi noktaya yapıştırılmıştır?

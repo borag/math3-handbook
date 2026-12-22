@@ -1,7 +1,7 @@
 ---
 title: Doğrusal denklemler ve Neumann serisi
 source: content/N3-real-analysis/08-contractions/02-cmap-linear.md
-source_hash: "71996405"
+source_hash: "07ad2170"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Yakınsak bir serinin terimleri $0$'a yakınsar, bu yüzden $\lVert T^{n+1} \rVe
 
 $\sum_k T^k$ serisine $T$'nin **Neumann serisi** (Neumann series) denir. Bu seri, $t$ sayısının yerine bir operatör konmuş $1/(1 - t) = \sum t^k$ geometrik serisidir. Kısmi toplamları yukarıdaki yinelemelerdir, bu yüzden @prop:cmap-a-posteriori onlar için bir hata sınırı verir. $\sum \lVert T^k \rVert < \infty$ koşulu $\lVert T \rVert < 1$ koşulundan daha zayıftır. @sec:cmap-integral-equations bu koşulu, kuvvetleri hızla küçülen ama kendisi küçük olmayan operatörler için kullanır.
 
-Önerme ayrıca, tersinir bir operatöre yakın olan sınırlı bir operatörün tersinir olduğunu gösterir. Bu olgu Bölüm 11'de, ters fonksiyon teoreminin ispatında yeniden karşımıza çıkar.
+Bölüm 11, ters fonksiyon teoreminin ispatında bir sonraki sonucu kullanır.
 
 ::: corollary cor:cmap-invertible-open (Küçük değişiklikler tersi korur)
 $V$ bir Banach uzayı olsun ve $A \in L(V)$ sınırlı bir tersi olan bir operatör olsun. $B \in L(V)$ için $\lVert B - A \rVert < 1/\lVert A^{-1} \rVert$ ise $B$'nin de sınırlı bir tersi vardır.
@@ -66,7 +66,7 @@ $(0, 0)$ noktasından başlayan yinelemeler $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025
 $4x + y = 9$, $2x + 5y = 9$ sisteminin orijinden başlayan Jacobi yinelemeleri. İki doğru, iki denklemin çözüm kümeleridir ve $(2, 1)$ noktasında kesişir. Yinelemeler çözümün karşılıklı taraflarına sıçrar ve çözüme olan uzaklık her adımda en çok $\tfrac25$ çarpanıyla küçülür.
 :::
 
-Yinelemenin her adımı, $R$ ile bir vektörün bir çarpımını gerektirir. Her satırında az sayıda sıfırdan farklı eleman olan büyük bir sistem için bir adım ucuzdur, Gauss yok etmesinden çok daha ucuzdur. Gauss ve Seidel'in yöntemi, her yeni değeri bilinir bilinmez kullanır. O da kesin olarak köşegen baskın matrisler için yakınsar (@exr:cmap-jacobi-practice).
+Her satırında az sayıda sıfırdan farklı eleman olan büyük bir sistem için yinelemenin bir adımı Gauss yok etmesinden çok daha ucuzdur. Gauss ve Seidel'in yöntemi, her yeni değeri bilinir bilinmez kullanır. O da kesin olarak köşegen baskın matrisler için yakınsar (@exr:cmap-jacobi-practice).
 
 ::: check chk:cmap-linear
 1. Satırları $(0, a)$ ve $(0, 0)$ olan $T$ matrisinin Neumann serisini ve $I - T$'nin tersini bulun. Seri hangi $a$ değerleri için yakınsar?

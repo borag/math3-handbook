@@ -1,7 +1,7 @@
 ---
 title: Noktasal ve düzgün sınırlar
 source: content/N3-real-analysis/10-arzela-ascoli/02-asc-bounded.md
-source_hash: "ea00633e"
+source_hash: "07e353fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,17 +35,17 @@ $$ |f(x)| \le |f(x_i)| + |f(x) - f(x_i)| < \max(M_1, \dots, M_m) + 1 . $$
 ::: lean prop:asc-uniform-bound
 :::
 
-İspat, değerlerin bilindiği sonlu sayıda nokta kullanır ve eş süreklilik sınırı bu noktalardan $K$'nin tamamına taşır. @sec:asc-theorem kısmındaki Arzelà ve Ascoli teoremi, sınırlar yerine yakınsaklık için aynı fikri kullanır.
+Eş süreklilik, sınırı sonlu sayıda noktadan $K$'nin tamamına taşır ve @sec:asc-theorem aynı fikri yakınsaklık için kullanır.
 
 $K$ üzerindeki ve $\mathcal{F}$ üzerindeki iki varsayım da önemlidir. $[0, \infty)$ üzerindeki $f_n(x) = \min(x, n)$ fonksiyonlarının eğimleri en çok $1$'dir, bu yüzden düzgün eş sürekli bir aile oluştururlar. Her $x$ noktasında $x$ ile sınırlıdırlar. Ama $\sup_x f_n(x) = n$ olduğundan hepsini birden sınırlayan tek bir sayı yoktur. Burada $[0, \infty)$ uzayı kompakt değildir.
 
 ## Yine Osgood teoremi
 
-@prop:baire-osgood, tam bir uzay üzerinde her noktada sınırlı olan sürekli fonksiyonlardan oluşan herhangi bir aile için bir yuvar üzerinde bir sınır verdi. Bu sınır Baire kategori teoreminden geldi ve o yuvarın dışında hiçbir kontrol sağlamaz. @prop:asc-uniform-bound sınırı $K$'nin tamamında verir ve ispatı daha kısadır, ama eş süreklilik ister. İki sonuç farklı soruları yanıtlar. Baire teoremi her aile için işler. Eş süreklilik ise bir diferansiyel denklemin çözümleri gibi özel ailelerde bulunan güçlü bir varsayımdır.
+@prop:baire-osgood, tam bir uzay üzerinde her noktada sınırlı olan sürekli fonksiyonlardan oluşan herhangi bir aile için bir yuvar üzerinde bir sınır verdi. Bu sınır Baire kategori teoreminden geldi ve o yuvarın dışında hiçbir kontrol sağlamaz. @prop:asc-uniform-bound sınırı $K$'nin tamamında verir, ama eş süreklilik ister; bu, bir diferansiyel denklemin çözümleri gibi özel ailelerde bulunan güçlü bir varsayımdır.
 
 ## Eş sürekli ailelerin kapanışları
 
-Bir sonraki kısmın teoremi $C(K)$'nin kapalı kümelerinden söz eder. Eş sürekli bir ailenin fonksiyonlarının limiti aynı $\delta$'yı korur.
+Bir sonraki kısmın teoremi $C(K)$'nin kapalı kümelerinden söz eder.
 
 ::: lemma lem:asc-closure (Kapanış eş sürekliliği korur)
 $\mathcal{F}$, bir $X$ metrik uzayı üzerinde gerçek fonksiyonlardan oluşan bir aile olsun. $\overline{\mathcal{F}}$, $\mathcal{F}$ içindeki dizilerin noktasal limitleri olan $g \colon X \to \mathbb{R}$ fonksiyonlarının kümesi olsun. $\mathcal{F}$, $x_0$ noktasında eş sürekli ya da düzgün eş sürekli ise $\overline{\mathcal{F}}$ de öyledir ve her $\varepsilon$ için aynı $\delta$ kullanılır. $\mathcal{F}$ noktasal sınırlı ise $\overline{\mathcal{F}}$ de noktasal sınırlıdır. Özel olarak, eş sürekli ve noktasal sınırlı bir kümenin $C(K)$ içindeki kapanışı eş sürekli ve noktasal sınırlıdır.

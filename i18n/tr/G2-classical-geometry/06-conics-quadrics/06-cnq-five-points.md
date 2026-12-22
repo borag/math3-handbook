@@ -1,12 +1,12 @@
 ---
 title: Beş nokta
 source: content/G2-classical-geometry/06-conics-quadrics/06-cnq-five-points.md
-source_hash: "4e3d7961"
+source_hash: "2aac2ca4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki nokta bir doğruyu belirler. Bir koniği kaç nokta belirler? $q = a_{11} x^2 + 2 a_{12} xy + a_{22} y^2 + 2 b_1 x + 2 b_2 y + c$ koniğinin altı katsayısı vardır ve yalnızca oranları önemlidir. Koniğin geçmesi gereken her nokta, bu katsayılar için bir doğrusal denklem verir. O hâlde iki nokta bir doğruyu, üç nokta bir çemberi belirlediği gibi, beş noktanın bir koniği belirlemesini bekleriz. @fig:cnq-five-points içindeki resim beş noktayı ve onların koniğini gösterir. Bu kısım sayımın doğru olduğunu ispatlar ve ne zaman bozulduğunu söyler.
+İki nokta bir doğruyu belirler. Bir koniği kaç nokta belirler? $q = a_{11} x^2 + 2 a_{12} xy + a_{22} y^2 + 2 b_1 x + 2 b_2 y + c$ koniğinin altı katsayısı vardır ve yalnızca oranları önemlidir. Koniğin geçmesi gereken her nokta, bu katsayılar için bir doğrusal denklem verir. O hâlde beş noktanın bir koniği belirlemesini bekleriz. @fig:cnq-five-points içindeki resim beş noktayı ve onların koniğini gösterir.
 
 ## Teğet doğrular
 
@@ -28,7 +28,7 @@ $A P + b = 0$ ise $\hat A \hat P = 0$ olur, $P$'den geçen her doğru bir teğet
 Yönü $v$ olan doğru ancak ve ancak $v \cdot (A P + b) = 0$ ise teğet doğrudur. $A P + b \ne 0$ ise bu $v$ yönleri $0$'dan geçen bir doğru oluşturur ve teğet doğru $(A P + b) \cdot (x - P) = 0$ olur. Açalım: $(A P + b) \cdot x - P^{\mathsf T} A P - b \cdot P = (A P + b) \cdot x + b \cdot P + c - q(P)$. $q(P) = 0$ olduğundan bu, $\hat P^{\mathsf T} \hat A \hat x$ eder. $A P + b = 0$ ise $0 = q(P) = P^{\mathsf T} (A P + b) + b \cdot P + c = b \cdot P + c$ olur ve bu, $\hat A \hat P$ vektörünün son elemanıdır. Böylece $\hat A \hat P = 0$ ve $\det \hat A = 0$ olur.
 :::
 
-Demek ki $q$'nun $P$'deki gradyanının yarısı olan $A P + b$, teğet doğrunun bir normal vektörüdür. Dejenere olmayan bir koniğin her noktasının tek bir teğet doğrusu vardır. Birbirini kesen iki doğrunun kesişim noktası, ondan geçen her doğrunun teğet doğru olduğu bir noktadır ve böyle noktaları yalnızca dejenere koniklerde buluruz.
+Demek ki $q$'nun $P$'deki gradyanının yarısı olan $A P + b$, teğet doğrunun bir normal vektörüdür. Dejenere olmayan bir koniğin her noktasının tek bir teğet doğrusu vardır.
 
 $\hat X^{\mathsf T} \hat A \hat x = 0$ formülü her $X$ noktası için anlamlıdır. $X$ koniğin üzerinde değilse $X$'in [[pole-and-polar>|kutup doğrusunu]] verir. Kutup doğrularını Bölüm 9 inceler. $T$'deki teğet doğru $X$'ten geçiyorsa $\hat X^{\mathsf T} \hat A \hat T = \hat T^{\mathsf T} \hat A \hat X = 0$ olur, yani $T$, $X$'in kutup doğrusu üzerindedir. Örneğin $x^2 + y^2 - 1$ çemberine göre $(2, 0)$'ın kutup doğrusu $2x - 1 = 0$'dır ve $(2, 0)$'dan çizilen teğet doğrular çembere $(1/2, \pm \sqrt3/2)$ noktalarında değer.
 
@@ -64,7 +64,7 @@ Madde 2 için $q_1$ ve $q_2$, beş noktadan geçen ve birbirinin katı olmayan k
 Madde 3 için @sec:cnq-matrices kısmından hatırlayın: dejenere bir koniğin gerçek noktaları en çok iki doğru üzerindedir. Beş noktadan geçen konik dejenere olsaydı, noktalardan üçü bu doğrulardan biri üzerinde olurdu. Tersine, noktalardan üçü bir doğru üzerindeyse, onlardan geçen her konik @lem:cnq-line-in-conic gereğince bu doğruyu içerir.
 :::
 
-Madde 2'deki koşul gereklidir: $P_1, \dots, P_4$ bir $\ell$ doğrusu üzerindeyse, $P_5$'ten geçen bir $m$ doğrusu ile yazılan her $\ell m$ çarpımı, beş noktadan geçen bir koniktir. Koniği hesaplamak için beş denklemi çözün.
+Madde 2'deki koşul gereklidir: $P_1, \dots, P_4$ bir $\ell$ doğrusu üzerindeyse, $P_5$'ten geçen bir $m$ doğrusu ile yazılan her $\ell m$ çarpımı, beş noktadan geçen bir koniktir.
 
 ::: example ex:cnq-five-points (Beş noktadan geçen konik)
 $P_1 = (0, 0)$, $P_2 = (3, 1)$, $P_3 = (1, 3)$, $P_4 = (-1, 2)$, $P_5 = (2, -1)$ olsun ve $q = a x^2 + h xy + a' y^2 + d x + e y + c$ yazın. $P_1$ noktası $c = 0$ verir. $x$ ile $y$'yi değiştirmek $P_2$ ile $P_3$'ü ve $P_4$ ile $P_5$'i değiştirir, bu yüzden konik simetriktir ve $a' = a$, $e = d$ olur. Diğer noktalar şu denklemleri verir:

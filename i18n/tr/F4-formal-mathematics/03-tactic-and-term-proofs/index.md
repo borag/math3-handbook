@@ -1,7 +1,7 @@
 ---
 title: Taktik ispatları ve terim ispatları
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/index.md
-source_hash: "e5bec9e9"
+source_hash: "7385fd1b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bölüm 2, bir ispatın bir terim olduğunu gösterdi: bir önermenin ispatı, t
 
 Bölüm, taktik durumu ile, yani infoview'un gösterdiği hedeflerle başlar. Sonra temel taktikleri gözden geçirir ve her biri için kurduğu terimi verir. Kısım 3.3 ispatları doğrudan terim olarak yazar, Kısım 3.4 ise `show_term` ve `exact?` ile iki biçim arasında geçiş yapar. Eşitliğe ayrı bir kısım ayrılmıştır, çünkü `rw` en çok kullandığınız taktiktir ve kurduğu terim en az anlaşılır olanıdır. Kısım 3.6 uzun bir ispata okuyabileceğiniz bir yapı kazandırır. Son kısım, Lean bir ispatı kabul ettiğinde neye güvendiğini sorar: çekirdek, üç aksiyom ve başka hiçbir şey.
 
-Bölümü Lean açıkken izleyin. Her listede imleci her taktiğin sonuna koyun ve infoview'u metinle karşılaştırın. Metindeki hedefler, hedefleri iletilere yazdıran `trace_state` komutundan gelir. Infoview aynı metni gösterir.
+Bölümü Lean açıkken izleyin. Her listede imleci her taktiğin sonuna koyun ve infoview'u metinle karşılaştırın.
 
 ## Hedefler
 

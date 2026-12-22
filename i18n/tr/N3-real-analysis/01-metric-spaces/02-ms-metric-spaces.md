@@ -1,7 +1,7 @@
 ---
 title: Metrik uzaylar
 source: content/N3-real-analysis/01-metric-spaces/02-ms-metric-spaces.md
-source_hash: "7db93c1d"
+source_hash: "5d12ffbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bir **metrik uzay** (metric space), bir $X$ kümesi ile $X$ üzerindeki bir $d$ 
 
 Bir metriğe **uzaklık fonksiyonu** (distance function) da denir. Metrik bağlamdan anlaşıldığında $(X, d)$ metrik uzayı için $X$ yazarız. Bir küme birçok metrik taşıyabilir ve o zaman metriğin adını söylemeliyiz: $d_1$ ile düzlem ve $d_2$ ile düzlem, aynı küme üzerinde iki farklı metrik uzaydır.
 
-İlk örnekler @sec:ms-distances içindekilerdir. $d(x, y) = |x - y|$ ile $\mathbb{R}$ doğrusu bir metrik uzaydır ve $\mathbb{R}$'den metrik uzay olarak söz ettiğimizde bu metriği kastederiz. $d_1$, $d_2$ ya da $d_\infty$ ile $\mathbb{R}^n$ uzayı, @prop:ms-euclidean-triangle ve ondan önceki tartışma gereğince bir metrik uzaydır. Metrik belirtmeden $\mathbb{R}^n$'den metrik uzay olarak söz ettiğimizde $d_2$'yi kastederiz.
+$d(x, y) = |x - y|$ ile $\mathbb{R}$ doğrusu bir metrik uzaydır ve $\mathbb{R}$'den metrik uzay olarak söz ettiğimizde bu metriği kastederiz. $d_1$, $d_2$ ya da $d_\infty$ ile $\mathbb{R}^n$ uzayı, @prop:ms-euclidean-triangle ve ondan önceki tartışma gereğince bir metrik uzaydır. Metrik belirtmeden $\mathbb{R}^n$'den metrik uzay olarak söz ettiğimizde $d_2$'yi kastederiz.
 
 ::: example ex:ms-metric-from-injection (Birebir fonksiyondan elde edilen metrik)
 $f \colon X \to \mathbb{R}$, bir $X$ kümesi üzerinde birebir bir fonksiyon olsun (@def:injective) ve $d_f(x, y) = |f(x) - f(y)|$ olsun. Bu, $X$ üzerinde bir metriktir. Simetri ve üçgen eşitsizliği gerçek doğrudan gelir. Pozitiflik için birebirlik gerekir: $d_f(x, y) = 0$ demek $f(x) = f(y)$ demektir ve bu $x = y$ sonucunu zorunlu kılar.
@@ -39,11 +39,9 @@ Her küme üzerinde bütün yapıyı yok sayan bir metrik vardır.
 $X$ herhangi bir küme olsun ve $x = y$ için $d(x, y) = 0$, $x \ne y$ için $d(x, y) = 1$ olsun. Bu, $X$ üzerinde **ayrık metrik**tir (discrete metric). Pozitiflik ve simetri tanımdan gelir. Üçgen eşitsizliği için $x \ne z$ olsun; böylece sol taraftaki $d(x, z)$ 1'e eşittir. O zaman $y$, $x$'ten ya da $z$'den farklıdır, dolayısıyla sağ taraftaki terimlerden en az biri 1'dir.
 :::
 
-Ayrık metrik bir test olarak yararlıdır. Bütün metrik uzaylar hakkındaki bir önerme onun için de geçerli olmalıdır ve aceleyle yapılan bir tahminin ilk bozulduğu yer çoğu zaman burasıdır. Onda birbirinden farklı her iki nokta 1 uzaklıktadır, bu yüzden farklı noktalardan oluşan hiçbir dizi bir noktaya yaklaşamaz.
+Ayrık metrik, bütün metrik uzaylar hakkındaki önermeler için yararlı bir testtir. Onda birbirinden farklı her iki nokta 1 uzaklıktadır, bu yüzden farklı noktalardan oluşan hiçbir dizi bir noktaya yaklaşamaz.
 
 ## Alt uzaylar
-
-Bir metrik uzayın bir parçası, aynı uzaklıklarla kendi başına bir metrik uzaydır.
 
 ::: definition def:ms-subspace-metric (Alt uzay)
 $(X, d)$ bir metrik uzay ve $Y \subseteq X$ olsun. $d$'nin $Y \times Y$ üzerindeki kısıtlaması $Y$ üzerinde bir metriktir; bu metriğe **alt uzay metriği** (subspace metric) denir. Bu metrikle birlikte $Y$ kümesine $X$'in bir **metrik alt uzay**ı (metric subspace) ya da bir **alt uzay**ı denir.
@@ -56,7 +54,7 @@ $(X, d)$ bir metrik uzay ve $Y \subseteq X$ olsun. $d$'nin $Y \times Y$ üzerind
 
 ## Büyük çember uzaklığı
 
-Birim küre $S^2$, $\mathbb{R}^3$ içindeki $u_1^2 + u_2^2 + u_3^2 = 1$ koşulunu sağlayan $u = (u_1, u_2, u_3)$ noktalarının kümesidir. Dünya'nın yüzeyinde ilerleyen bir gemi ya da uçak, Dünya'nın içinden geçen kirişi kullanmaz. En kısa yolu bir büyük çember boyunca uzanır; bu, merkezden geçen bir düzlemin küreden kestiği çemberdir.
+Birim küre $S^2$, $\mathbb{R}^3$ içindeki $u_1^2 + u_2^2 + u_3^2 = 1$ koşulunu sağlayan $u = (u_1, u_2, u_3)$ noktalarının kümesidir. Dünya'nın yüzeyinde iki yer arasındaki en kısa yol bir büyük çember boyunca uzanır; bu, merkezden geçen bir düzlemin küreden kestiği çemberdir.
 
 $S^2$ içindeki $u$ ve $w$ için $u \cdot w = u_1 w_1 + u_2 w_2 + u_3 w_3$ yazalım. @lem:ms-cauchy-schwarz-sums gereğince $|u \cdot w| \le 1$ olduğundan şunu tanımlayabiliriz:
 $$ d(u, w) = \arccos (u \cdot w) \in [0, \pi] . $$ {#eq:ms-great-circle}
@@ -100,7 +98,7 @@ $$ |d(x, z) - d(y, z)| \le d(x, y) . $$
 ::: lean prop:ms-reverse-triangle
 :::
 
-Sözle: birbirine yakın iki nokta, üçüncü her noktaya neredeyse aynı uzaklıktadır. Bu, $x \mapsto d(x, z)$ fonksiyonunun sürekli olduğunun ilk işaretidir; @sec:ms-balls kısmında aynısı bir kümeye uzaklık için ispatlanır.
+Ters üçgen eşitsizliği, $x \mapsto d(x, z)$ fonksiyonunun sürekli olduğunun ilk işaretidir; @sec:ms-balls kısmında aynısı bir kümeye uzaklık için ispatlanır.
 
 ::: check chk:ms-metric-spaces
 1. $d(x, y) = (x - y)^2$ fonksiyonunun $\mathbb{R}$ üzerinde bir metrik olup olmadığına karar verin. Üçgen eşitsizliğini $x = 0$, $y = 1$ ve $z = 2$ ile deneyin.

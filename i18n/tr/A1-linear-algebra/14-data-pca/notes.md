@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/A1-linear-algebra/14-data-pca/notes.md
-source_hash: "40f06d75"
+source_hash: "e8c78876"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ PCA bilgisayarla birlikte yayıldı. 1970'lerden beri merkezlenmiş verinin kara
 
 PCA'nın istatistiği olasılık ve istatistik ciltlerine aittir. Orada veri, bir rastgele vektörden alınmış bir örneklemdir, $S$ onun kovaryans matrisini kestirir ve soru, hesaplanan doğrultuların gerçek doğrultulardan ne kadar uzak olduğuna dönüşür. @def:sample-covariance içindeki $1/(N - 1)$ çarpanının gerekçesi orada ortaya çıkar.
 
-Sayısal doğrusal cebir cildi, büyük veri matrislerinin SVD'sini ele alır. Golub ve Kahan'ın yöntemini, seyrek matrisler için yöntemleri ve yalnızca ilk $k$ doğrultuyu hesaplayan, Bölüm 13'teki rastgele yöntemleri verir. Makine öğrenmesinin birçok yöntemi PCA'dan başlar ya da onun bir parçasını değiştirir. Çekirdek PCA, örneklerin iç çarpımlarını başka bir fonksiyonla değiştirir ve böylece @fig:pca-fails içindeki eğri yapının bir kısmını bulur. Gürbüz PCA, aynı resimdeki aykırı değerlere karşı, veriyi düşük rankta bir matrise ve birkaç büyük hataya ayırır. Psikolojiden gelen bir akrabası olan faktör analizi, her özelliğe ayrı bir hata ekler.
+Sayısal doğrusal cebir cildi, büyük veri matrislerinin SVD'sini ele alır. Golub ve Kahan'ın yöntemini, seyrek matrisler için yöntemleri ve yalnızca ilk $k$ doğrultuyu hesaplayan, Bölüm 13'teki rastgele yöntemleri verir. Makine öğrenmesinin birçok yöntemi PCA'dan başlar ya da onun bir parçasını değiştirir. Çekirdek PCA, örneklerin iç çarpımlarını başka bir fonksiyonla değiştirir ve böylece @fig:pca-fails içindeki eğri yapının bir kısmını bulur. Temel bileşen takibi (principal component pursuit), aynı resimdeki aykırı değerlere karşı, veriyi düşük rankta bir matrise ve birkaç büyük hataya ayırır. Psikolojiden gelen bir akrabası olan faktör analizi, her özelliğe ayrı bir hata ekler.
 
 ## Başka kitaplar
 

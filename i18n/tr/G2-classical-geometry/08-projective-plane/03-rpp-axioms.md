@@ -1,7 +1,7 @@
 ---
 title: Aksiyomlar ve sonlu düzlemler
 source: content/G2-classical-geometry/08-projective-plane/03-rpp-axioms.md
-source_hash: "b5d16f69"
+source_hash: "13b6ec04"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Hangi sayılar projektif düzlemlerin mertebesidir? $\mathbf{P}^2(\mathbb{F}_q)$
 P2 için $\bar{\ell} \ne \bar{m}$ olsun. $\ell \parallel m$ ise yalnızca sınıflarında kesişirler. Değilse $A$'nın bir noktasında kesişirler ve sınıfları farklıdır. $\bar{\ell}$ doğrusu sonsuzdaki doğruyu yalnızca $\ell$'nin sınıfında keser. P3 için $X$, $Y$, $Z$, $A$'nın doğrusal olmayan üç noktası olsun. $Z$'den geçen $XY$'ye paralel doğru ile $Y$'den geçen $XZ$'ye paralel doğru bir $W$ noktasında kesişir, çünkü $XY$'ye ve $XZ$'ye paralel olan doğrular birbirine paralel olamaz. Kısa bir kontrol, $W$'nin $XY$, $XZ$, $YZ$ doğrularının hiçbirinin üzerinde olmadığını gösterir. $A$'nın mertebesi $n$ ise her doğrunun $n$ noktası vardır ve bir nokta daha kazanır, bu yüzden $\bar{A}$'nın mertebesi $n$'dir. Madde 2 @exr:rpp-affine-minus-line alıştırmasının konusudur.
 :::
 
-Demek ki bir cisim üzerindeki projektif düzlem, aynı cisim üzerindeki afin düzlemin genişletilmiş düzlemidir. Sonlu afin düzlemler ve sonlu projektif düzlemler çiftler hâlinde gelir: mertebesi $n$ olan bir projektif düzlem, ancak ve ancak mertebesi $n$ olan bir afin düzlem varsa vardır.
+Sonlu afin düzlemler ve sonlu projektif düzlemler çiftler hâlinde gelir: mertebesi $n$ olan bir projektif düzlem, ancak ve ancak mertebesi $n$ olan bir afin düzlem varsa vardır.
 
 ::: example ex:rpp-moulton-plane (Moulton düzlemi)
 Moulton düzleminin noktaları $\mathbb{R}^2$'nin noktalarıdır. Doğruları düşey doğrular ve eğimi $m \ge 0$ olan olağan doğrulardır. Eğimi negatif olan bir doğru, $x$ eksenini kestiği yerde kırılır: $m < 0$ ve her $a$ için, $y \ge 0$ iken $y = m(x - a)$, $y \le 0$ iken $y = (m/2)(x - a)$ koşullarını sağlayan noktaların kümesi bir doğrudur. Forest Ray Moulton 1902'de bunun bir afin düzlem olduğunu gösterdi [@moulton1902]. Genişletilmiş düzlemi bir projektif düzlemdir ve @thm:rpp-moulton onun hiçbir $F$ cismi için $\mathbf{P}^2(F)$ olmadığını gösterir.

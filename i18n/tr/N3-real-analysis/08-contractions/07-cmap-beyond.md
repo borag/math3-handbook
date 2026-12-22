@@ -1,12 +1,12 @@
 ---
 title: Büzülme olmadan sabit noktalar
 source: content/N3-real-analysis/08-contractions/07-cmap-beyond.md
-source_hash: "0e2ec81c"
+source_hash: "9a37d2d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Büzülme ilkesi, düzgün bir $L < 1$ çarpanı ister. @ex:cmap-no-fixed-point ise $d(f(x), f(y)) < d(x, y)$ gibi daha zayıf bir koşulun $\mathbb{R}$ üzerinde yetmediğini gösterdi. Kompakt bir uzayda bu koşul yeter. Kompaktlık, Bölüm 4 ve 5'te düzgün sınırların yerini aldığı gibi, düzgün çarpanın yerini alır.
+Büzülme ilkesi, düzgün bir $L < 1$ çarpanı ister. @ex:cmap-no-fixed-point ise $d(f(x), f(y)) < d(x, y)$ gibi daha zayıf bir koşulun $\mathbb{R}$ üzerinde yetmediğini gösterdi. Kompakt bir uzayda bu koşul yeter.
 
 ::: proposition prop:cmap-edelstein (Edelstein teoremi)
 $X$ boş olmayan kompakt bir metrik uzay olsun ve $f \colon X \to X$ şu koşulu sağlasın:
@@ -39,9 +39,7 @@ Aralık, $\mathbb{R}$'nin kapalı birim yuvarıdır. Brouwer aynı önermeyi her
 $\bar B$, $\mathbb{R}^n$'nin kapalı birim yuvarı olsun. Her sürekli $f \colon \bar B \to \bar B$ dönüşümünün bir sabit noktası vardır.
 :::
 
-$n \ge 2$ için ispat, bu cildin kurmadığı araçlar gerektirir. Topoloji cildi G1, $n = 2$ durumunu temel grupla, genel durumu homolojiyle ispatlar. Sonuç yuvarın topolojik bir özelliğidir (@def:mcont-topological-property), bu yüzden $\bar B$'ye homeomorf her küme için, örneğin kapalı bir kare ya da kapalı bir üçgen için de geçerlidir. Fonksiyonel analiz cildi N7 bunu Banach uzaylarının kompakt dışbükey kümelerine genişletir, buna Schauder teoremi denir. Sağ tarafları sürekli olup Lipschitz olmayan diferansiyel denklemler için de kullanır.
-
-Bu bölümün üç teoremi farklı soruları yanıtlar. Büzülme ilkesi, güçlü bir koşul altında tek bir sabit nokta, bir yöntem ve bir hata sınırı verir. Edelstein teoremi, daha zayıf bir koşul ve kompaktlık altında hata sınırı olmadan aynısını verir. Brouwer teoremi, en zayıf koşul altında yalnızca varlık verir ve ispatları genel olarak hızlı bir yöntem sunmaz.
+$n \ge 2$ için ispat, bu cildin kurmadığı araçlar gerektirir. Topoloji cildi G1, $n = 2$ durumunu temel grupla, genel durumu homolojiyle ispatlar. Sonuç yuvarın topolojik bir özelliğidir (@def:mcont-topological-property), bu yüzden $\bar B$'ye homeomorf her küme için, örneğin kapalı bir kare ya da kapalı bir üçgen için de geçerlidir. Fonksiyonel analiz cildi N7 bunu Banach uzaylarının kompakt dışbükey kümelerine genişletir, buna Schauder teoremi denir. Sağ tarafları sürekli olup Lipschitz olmayan diferansiyel denklemler için de kullanır. Brouwer teoremi yalnızca varlık verir ve ispatları genel olarak hızlı bir yöntem sunmaz.
 
 ::: check chk:cmap-beyond
 1. $f(x) = \sqrt{x^2 + 1}$ fonksiyonu $[0, 10]$ üzerinde @prop:cmap-edelstein koşulunu sağlar mı? Önerme neden uygulanmaz?

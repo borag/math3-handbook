@@ -1,7 +1,7 @@
 ---
 title: Sabitleme
 source: content/F4-formal-mathematics/11-math3-lean/04-m3l-pin.md
-source_hash: "8a68d471"
+source_hash: "2d09cc68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Eski adı kullanan bir ispat hâlâ derlenir, ama bir uyarı verir.
 warning: `Nat.infinite_setOf_prime` has been deprecated: Use `Nat.infinite_setOfPred_prime` instead
 ```
 
-Lean yeni adı içeren bir ipucu ekler. `--wfail` ile uyarı derlemeyi başarısız kılar, bu yüzden kullanımdan kaldırma, ad değişikliğinden sonraki ilk yükseltmede ortaya çıkar. Çözüm, yeni adı kullanmaktır.
+`--wfail` ile uyarı derlemeyi başarısız kılar, bu yüzden kullanımdan kaldırma, ad değişikliğinden sonraki ilk yükseltmede ortaya çıkar. Çözüm, yeni adı kullanmaktır.
 
 ```lean
 example : {p | Nat.Prime p}.Infinite :=
@@ -68,7 +68,7 @@ Mathlib'in stil kılavuzu, takma adın altı ay sonra silinmesine izin verir. Uy
 Mathlib sürümleri boyunca adı değişen bir lemma. Ad değişikliğinden önce eski ad lemmanın kendisidir. Sonrasında eski ad, kullanımdan kaldırılmış bir takma addır: ispat bir uyarıyla derlenir ve `--wfail` derlemeyi durdurur. Takma ad silindiğinde ispat başarısız olur. Turkuaz renkli çözüm, ad değişikliğinden sonraki her aşamada çalışır.
 :::
 
-Diğer bozulmalar daha nadirdir: `simp` gibi bir taktik değişmiş bir lemma kümesi kullanır, bir tip sınıfı örneği yer değiştirir ya da bir ispat yavaşlar. Etiketler hiçbir zaman değişmez. math3-lean'in adı değişen bir Lean bildirimi `book.json` içindeki `name` alanını değiştirir, metinde hiçbir şeyi değiştirmez.
+Diğer bozulmalar daha nadirdir: `simp` gibi bir taktik değişmiş bir lemma kümesi kullanır, bir tip sınıfı örneği yer değiştirir ya da bir ispat yavaşlar.
 
 ::: check chk:m3l-pin
 1. `elan`'a hangi Lean'in çalıştırılacağını hangi dosya söyler ve Mathlib'in commit'ini hangi dosya tutar?

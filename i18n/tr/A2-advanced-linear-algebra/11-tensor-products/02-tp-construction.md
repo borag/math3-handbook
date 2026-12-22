@@ -1,7 +1,7 @@
 ---
 title: Tensör çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/02-tp-construction.md
-source_hash: "7df6b2cc"
+source_hash: "81eea504"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

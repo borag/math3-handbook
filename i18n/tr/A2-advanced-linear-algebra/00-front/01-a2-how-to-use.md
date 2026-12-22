@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A2-advanced-linear-algebra/00-front/01-a2-how-to-use.md
-source_hash: "c3d25fd8"
+source_hash: "4f46c3d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 ## Bu kitap kimler için
 
-Kitap, A1 Doğrusal Cebir kitabını bitirmiş, üniversite birinci yılının ikinci yarısındaki öğrenciler içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı doğrusal cebiri isteyen yetişkinler için de yazılmıştır. Birinci yılın son kitabıdır. A6 Modüller, C1 Sayısal Analiz, N4 Adi Diferansiyel Denklemler ve N7 Fonksiyonel Analiz ondan başlar; A3 Gruplar ve A4 Halkalar da onu sürekli kullanır.
+Kitap, A1 Doğrusal Cebir kitabını bitirmiş, üniversite birinci yılının ikinci yarısındaki öğrenciler içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı doğrusal cebiri isteyen yetişkinler için de yazılmıştır. Birinci yılın son kitabıdır. A4 Halkalar, A6 Modüller, C1 Sayısal Analiz, N4 Adi Diferansiyel Denklemler ve N7 Fonksiyonel Analiz ondan başlar. @sec:a2-where-next, sonraki kitapların her birinin neyi kullandığını söyler.
 
 A1'in tamamı ve F1 İspatlar kitabının ispatları gerekir: tümevarım, kümeler ve fonksiyonlar, denklik bağıntıları ve sayılabilir kümeler. Bölüm 13 ayrıca N1 Analiz kitabındaki dizileri ve serileri kullanır. Önce @sec:a2-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten A1 ya da F1 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 

@@ -1,12 +1,12 @@
 ---
 title: Bir biçimden ötekine
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/04-tac-translate.md
-source_hash: "8e09ce08"
+source_hash: "30612211"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir taktik ispatı bir terim oluşturur ve Lean bu terimi size gösterebilir. Lean ayrıca kütüphanede bir hedefi kapatan bir terim arayabilir. Bu kısım iki aracı da kullanır: `show_term` taktikleri bir terime çevirir, `exact?` ise Mathlib içinde bir terim bulur.
+Bu kısım iki araç kullanır: `show_term` taktikleri bir terime çevirir, `exact?` ise Mathlib içinde bir hedefi kapatan bir terim arar.
 
 ## Bir taktik bloğunun terimi
 
@@ -32,7 +32,7 @@ Try this:
 
 İlk terim @fig:tac-opening ile gösterilen terimdir. İkinci satır, Kısım 3.6'daki `<;>` birleştiricisini kullanır: `constructor` taktiğinin oluşturduğu her hedefte `assumption` çalıştırır. `assumption` taktiğinin yaptığı arama terimde iz bırakmaz, terim `⟨hp, hq⟩` çiftidir. Editörde öneriye tıklarsanız `show_term` satırının yerine `exact ⟨hp, hq⟩` gelir.
 
-Demek ki bir taktik ispatının terimi, aramasından çok daha kısa, kaynağından ise çok daha uzun olabilir. `simp` ya da `linarith` gibi bir taktik arama yapar, sonra bulduğu adımları yazar ve terimi uzun olabilir. `rw` taktiğinin terimi `Eq.mpr` ve `congrArg` kullanır, bunları Kısım 3.5 açıklar. Bir taktiğin ne yaptığını öğrenmek için bu gibi terimleri okuyun ama onları dosyaya yapıştırmayın: taktik daha açık bir kaynaktır.
+Demek ki bir taktik ispatının terimi, aramasından çok daha kısa, kaynağından ise çok daha uzun olabilir. `rw` taktiğinin terimi `Eq.mpr` ve `congrArg` kullanır, bunları Kısım 3.5 açıklar. Bir taktiğin ne yaptığını öğrenmek için bu gibi terimleri okuyun ama onları dosyaya yapıştırmayın: taktik daha açık bir kaynaktır.
 
 ## Kütüphanede arama
 
@@ -62,7 +62,7 @@ Arama hiçbir şey bulamazsa `exact?` bir hata bildirir. Bu, olgunun Mathlib iç
 
 ## Bir taktik ispatının ortasında terim
 
-İki biçim her adımda karışır. `exact t` taktiği hedefi `t` terimiyle kapatır, `refine t` taktiği ise `?_` boşlukları olan bir terim kullanır ve her boşluk yeni bir hedef olur. `have h : A := t` taktiği bir olguyu terim ispatıyla ekler, `have h : A := by tac` taktiği ise taktik ispatıyla ekler. Yani terimler ile taktikler arasındaki seçim bütün bir ispat için bir kez değil, satır satır yapılır.
+İki biçim her adımda `exact`, `refine` ve `have` aracılığıyla karışır. Yani terimler ile taktikler arasındaki seçim bütün bir ispat için bir kez değil, satır satır yapılır.
 
 ```lean
 example (p q r : Prop) (hp : p) (hqr : q ∧ r) : (p ∧ q) ∧ r := by

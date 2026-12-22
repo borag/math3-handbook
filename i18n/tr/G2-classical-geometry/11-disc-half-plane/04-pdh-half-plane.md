@@ -1,12 +1,12 @@
 ---
 title: Yarı düzlem
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "322aa221"
+source_hash: "c0a3cb22"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir Möbius dönüşümü birim çemberi bir genelleştirilmiş çembere, diski de onun bir tarafına götürür. Görüntü çemberi bir doğruysa disk bir yarı düzleme gider ve hiperbolik düzlem ikinci bir resim kazanır. Bu resimde izometriler gerçek matrislerdir.
+Birim çemberi bir doğruya götüren bir Möbius dönüşümü, diski bir yarı düzleme götürür. Bu, hiperbolik düzlemin ikinci bir resmini verir. Bu resimde izometriler gerçek matrislerdir.
 
 ::: definition def:pdh-half-plane (Yarı düzlem modeli)
 $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ ve $\psi(z) = i (1 + z)/(1 - z)$ olsun. $\mathbb{D}$'nin $d(\psi z, \psi w) = d(z, w)$ uzaklığıyla donatılmış ve doğruları $\mathbb{D}$'nin doğrularının görüntüleri olan $\mathbb{U}$ kümesine **yarı düzlem modeli** (half-plane model) denir.
@@ -80,8 +80,6 @@ Birinci türden bir $T$ izometrisi $p$ ve $q$ noktalarını $0$ ve $\infty$ nokt
 $$(ia, ib; 0, \infty) = \frac{0 - ia}{0 - ib} = \frac{a}{b},$$
 ve $d(ia, ib) = |\ln(b/a)|$ olur.
 :::
-
-Bölüm 12, Klein modelinde aynı türden, $1/2$ çarpanlı bir formülü, bir koniğin kendi içine verdiği uzaklık olarak bulur.
 
 ::: check chk:pdh-half-plane
 1. $\mathbb{U}$ içinde $d(i, 1 + i)$ uzaklığını bulun.

@@ -1,7 +1,7 @@
 ---
 title: Desargues ve Pappus
 source: content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md
-source_hash: "ba31843d"
+source_hash: "7053ce4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$(a - c) - (a - b) = b - c,$$
 olduğundan üç vektör doğrusal bağımlıdır ve @thm:rpp-collinear-det gereğince $P$, $Q$, $R$ bir doğru üzerindedir.
 :::
 
-İspatta neredeyse hiç hesap yoktur, çünkü işi vektörlerin iyi seçilmesi görür. @fig:rpp-desargues, konfigürasyonun on noktasını ve on doğrusunu gösterir. On noktanın her biri doğrulardan üçünün üzerindedir ve her doğru noktalardan üçünü içerir.
+@fig:rpp-desargues, konfigürasyonun on noktasını ve on doğrusunu gösterir. On noktanın her biri doğrulardan üçünün üzerindedir ve her doğru noktalardan üçünü içerir.
 
 ::: figure fig:rpp-desargues {fig=g2-rpp-desargues width=0.6}
 Desargues teoremi. $ABC$ ve $A'B'C'$ üçgenleri $O$ noktasından perspektiftir. Karşılıklı kenar çiftleri $P$, $Q$ ve $R$ noktalarında kesişir ve bu noktalar renkli çizilen bir doğru üzerindedir.
@@ -92,7 +92,7 @@ ve $i$ ile $j$ yer değiştirilerek aynı hesapla $A_j B_i$ üzerindedir. İki d
 Pappus teoremi. $A_1$, $A_2$, $A_3$ noktaları bir doğru üzerinde, $B_1$, $B_2$, $B_3$ noktaları başka bir doğru üzerindedir. $A_i B_j$ ve $A_j B_i$ doğru parçaları birbirini üç noktada keser ve bu noktalar renkli çizilen bir doğru üzerindedir.
 :::
 
-Hesap, ayrı satırda gösterilen özdeşliğin ortasında $s_i t_j = t_j s_i$ eşitliğini kullandı. İskenderiyeli Pappus, teoremi yaklaşık $320$ yılında gerçek düzlem için ifade etti [@heath1921]. @thm:rpp-pappus teoremindeki önermeye başka düzlemlerde de **Pappus teoremi** (Pappus's theorem) deriz.
+Hesap, ayrı satırda gösterilen özdeşliğin ortasında $s_i t_j = t_j s_i$ eşitliğini kullandı. @thm:rpp-pappus teoremindeki önermeye başka düzlemlerde de **Pappus teoremi** (Pappus's theorem) deriz.
 
 ::: definition def:rpp-pappian (Pappus düzlemi)
 Bir projektif düzlemde @thm:rpp-pappus önermesi bütün $\ell \ne m$ doğruları ve bu tür bütün noktalar için geçerliyse düzleme Pappus düzlemi denir.
@@ -106,7 +106,7 @@ Gerhard Hessenberg bunu 1905'te yalnızca geliş ilişkileriyle ispatladı [@hes
 
 ## Değişmeli olmayan koordinatlar
 
-$\mathbf{P}^2(F)$ düzleminin kurulması bir cisimden daha azını ister. Bölme halkası, $1 \ne 0$ olan ve sıfır olmayan her elemanın tersi bulunan bir halkadır; çarpımın değişmeli olması gerekmez. William Rowan Hamilton 1844'te kuaterniyonları buldu [@hamilton1844]. Bunlar $a, b, c, d$ gerçek olmak üzere $a + bi + cj + dk$ ifadeleridir ve şu kurallarla çarpılır:
+$\mathbf{P}^2(F)$ düzleminin kurulması bir cisimden daha azını ister. Bölme halkası, $1 \ne 0$ olan ve sıfır olmayan her elemanın tersi bulunan bir halkadır; çarpımın değişmeli olması gerekmez. Kuaterniyonlar, $a, b, c, d$ gerçek olmak üzere $a + bi + cj + dk$ ifadeleridir ve şu kurallarla çarpılır:
 $$i^2 = j^2 = k^2 = -1, \quad ij = k = -ji, \quad jk = i = -kj, \quad ki = j = -ik.$$
 Bunlar, $ij \ne ji$ olan bir bölme halkası oluşturur.
 

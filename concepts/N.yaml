@@ -9916,7 +9916,7 @@
   forms:
     en: [Banach *-algebras]
     vi: [các đại số Banach có phép đối hợp]
-    tr: ["Banach *-cebirleri"]
+    tr: ["Banach *-cebirleri", "Banach \\*-cebiri"]
   home: N7/11-banach-algebras/05-gelf-c-star
   prerequisites: [banach-algebra, hilbert-adjoint]
 - id: c-star-algebra
@@ -9927,7 +9927,7 @@
   forms:
     en: [C*-algebras]
     vi: [các C*-đại số]
-    tr: ["C*-cebirleri"]
+    tr: ["C*-cebirleri", "C\\*-cebiri"]
   home: N7/11-banach-algebras/05-gelf-c-star
   prerequisites: [banach-star-algebra]
   mathlib: CStarRing

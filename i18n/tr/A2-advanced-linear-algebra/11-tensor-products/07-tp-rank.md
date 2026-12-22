@@ -1,7 +1,7 @@
 ---
 title: Tensör rankı ve hızlı matris çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "bf386a74"
+source_hash: "b6b80a7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

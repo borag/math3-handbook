@@ -1,12 +1,12 @@
 ---
 title: math3-lean'in düzeni
 source: content/F4-formal-mathematics/11-math3-lean/01-m3l-layout.md
-source_hash: "3b48befd"
+source_hash: "e826cb2a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-`tamnd/math3-lean` deposu, adı `Math3` olan tek bir Lake paketidir [@math3lean2026]. Bu bölüm, kitabın bu basımının sabitlediği commit'i kullanır: v0.2.8 etiketi, Lean ve Mathlib v4.36.0 ile. Bu commit'te paketin kitaba bağlı 1398 bildirimi vardır.
+`tamnd/math3-lean` deposu, adı `Math3` olan tek bir Lake paketidir [@math3lean2026]. Bu bölüm, kitabın bu basımının sabitlediği commit'i kullanır: v0.2.8 etiketi, Lean ve Mathlib v4.36.0 ile.
 
 ## Kütüphaneler
 
@@ -44,7 +44,7 @@ Düzen birkaç kuralı izler.
 - `Exercises` kütüphanesi kitabın alıştırmalarını Lean'de tutar, her biri `sorry` içeren bir taslakla. `Solutions` kütüphanesi bunların her biri için bir ispat tutar. Başka hiçbir kütüphane bu ikisini içe aktarmaz.
 - `Math3Test` kütüphanesi testleri tutar ve üç program (`bookexport`, `checkaxioms` ve `checkimports`) Kısım 11.3'teki denetimleri yapar.
 
-`autoImplicit = false` seçeneği, Lean'in dosyanın bildirmediği bir değişkeni reddetmesini sağlar. Bu kitabın Lean listeleri aynı seçenekle çalışır.
+`autoImplicit = false` seçeneği, Lean'in dosyanın bildirmediği bir değişkeni reddetmesini sağlar.
 
 ## Ciltlerin çizgesi
 
@@ -60,8 +60,6 @@ P1'in bir dosyası N1 ve D1 modüllerini, ayrıca N1 ve D1'in gerektirdiği F1 m
 ::: figure fig:m3l-libraries {fig=f4-m3l-libraries width=1.0}
 math3-lean'in sabitlenmiş commit'teki kütüphaneleri. Bir ok, bir ciltten `volumes.json` içinde gerektirdiği her cilde gider. Her cilt Core'u içe aktarır ve Core yalnızca Lean ve Mathlib'i içe aktarır. Exercises ciltleri içe aktarır ve Solutions Exercises'ı içe aktarır. Kesikli kutu bu cilttir: `volumes.json` içindeki girdisi F1 ve A1'i gerektirecek, ama sabitlenmiş commit'te henüz kütüphanesi yoktur.
 :::
-
-Bu cildin, F4'ün, sabitlenmiş commit'te kütüphanesi yoktur. Tanımları Lean'in kendisi hakkındadır ve bağlar yerine gerekçeler taşır (Kısım 11.5).
 
 ::: check chk:m3l-layout
 1. N1, Bölüm 3'teki bir teoremin Lean biçimini hangi dosyada ve hangi ad alanında beklersiniz?

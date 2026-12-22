@@ -1,7 +1,7 @@
 ---
 title: Doğrusal denklem sistemleri
 source: content/A1-linear-algebra/02-systems/index.md
-source_hash: "b18dbff6"
+source_hash: "ad8bf1da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

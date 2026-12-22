@@ -1,12 +1,12 @@
 ---
 title: İçe aktarmalar ve içe aktarma çizgesi
 source: content/F4-formal-mathematics/05-mathlib-layout/03-mlib-imports.md
-source_hash: "03c7c7c9"
+source_hash: "ec4453f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir Lean dosyası, bir bildirimi ancak o bildirimi bildiren dosya doğrudan ya da başka dosyalar yoluyla içe aktarılmışsa kullanabilir. Önceki bölümlerdeki `import Mathlib` satırı, kütüphanenin 8712 dosyasının her birini içe aktaran `Mathlib.lean` dosyasını içe aktarır. Bu kısımda tek bir dosyanın içe aktarmalarına, bütün dosyaların içe aktarmalarının oluşturduğu çizgeye ve bir içe aktarmanın neye mal olduğuna bakıyoruz.
+Bir Lean dosyası, bir bildirimi ancak o bildirimi bildiren dosya doğrudan ya da başka dosyalar yoluyla içe aktarılmışsa kullanabilir. Önceki bölümlerdeki `import Mathlib` satırı, kütüphanenin 8712 dosyasının her birini içe aktaran `Mathlib.lean` dosyasını içe aktarır.
 
 ## Bir dosyanın başlığı
 
@@ -64,7 +64,7 @@ Derinlik, bir derleme için önemlidir. Bir dosya ancak içe aktardığı bütü
 
 ## Çizgeyi saymak
 
-`examples/F4/mathlibstats` programı bir Mathlib kopyasını okur ve içe aktarma çizgesini hesaplar. Programın `Imports` fonksiyonu her dosyanın başlığını okur: yorumları ve `module`, `public` ile `meta` sözcüklerini atlar, içe aktarma olmayan ilk satırda durur. Sonra her dosya bir kez ziyaret edilir: derinliği, içe aktardığı dosyaların derinliklerinden hesaplanır, sonra saklanır. Henüz ziyaret edilirken yeniden karşılaşılan bir dosya bir döngü üzerindedir.
+`examples/F4/mathlibstats` programı bir Mathlib kopyasını okur ve içe aktarma çizgesini hesaplar. Programın `Imports` fonksiyonu her dosyanın başlığını okur: yorumları ve `module`, `public` ile `meta` sözcüklerini atlar, içe aktarma olmayan ilk satırda durur.
 
 ::: algorithm alg:mlib-count (İçe aktarma çizgesinde derinlikler)
 1. girdi: her biri kendi içe aktarmalarıyla birlikte, bir kütüphanenin dosyaları
@@ -129,13 +129,13 @@ mean depth 77.7, deepest Mathlib.NumberTheory.ModularForms.DimensionFormulas.Lev
 depth of Mathlib.LinearAlgebra.FiniteDimensional.Lemmas 85, files it needs 1394
 ```
 
-Bir dosya ortalama olarak kütüphaneden üçten az içe aktarma yapar ama zincirler uzundur. @fig:mlib-import-depth her derinlikte kaç dosya olduğunu gösteriyor. Derinlik 6'nın altında, çoğu linter olan 41 `Tactic`, `Lean` ve `Util` dosyası vardır. Derinlik 6'da, linter'ları içe aktaran `Mathlib.Init` bulunur ve böylece onun üstündeki her dosyada linter'lar bulunur. Yalnızca `Mathlib.Init`'i içe aktaran 193 dosya, bunların 109'u taktik, derinlik 7'deki sivri tepeyi oluşturur. Kütüphanenin yarısı derinlik 54 ile derinlik 98 arasındadır. En derin dosya, cebiri, analizi ve topolojiyi aynı anda kullanan modüler formlar hakkındadır.
+Bir dosya ortalama olarak kütüphaneden üçten az içe aktarma yapar ama zincirler uzundur. @fig:mlib-import-depth her derinlikte kaç dosya olduğunu gösteriyor. Derinlik 6'nın altında, çoğu linter olan 41 `Tactic`, `Lean` ve `Util` dosyası vardır. Derinlik 6'da, linter'ları içe aktaran `Mathlib.Init` bulunur ve böylece onun üstündeki her dosyada linter'lar bulunur. Yalnızca `Mathlib.Init`'i içe aktaran 193 dosya, bunların 109'u taktik, derinlik 7'deki sivri tepeyi oluşturur. Kütüphanenin yarısı derinlik 54 ile derinlik 98 arasındadır.
 
 ::: figure fig:mlib-import-depth {fig=f4-mlib-import-depth width=0.9}
 Sabitlemede, içe aktarma çizgesinin her derinliğindeki Mathlib dosyalarının sayısı. Kesikli çizgi, 77.7 olan ortalama derinliktir. Renkli çubuk, derinliği 85 olan rank-sıfırlık teoreminin dosyasını içerir. En derin dosyanın derinliği 178'dir.
 :::
 
-Rank-sıfırlık teoreminin dosyasının derinliği ortalamaya yakın olan 85'tir ve kendisi dahil 1394 dosyaya ihtiyaç duyar. @fig:mlib-imports-slice onun altındaki ilk iki düzeyi gösteriyor. Dört içe aktarma, bir halka üzerindeki modülün boyutundan sınırlı sayılar üzerinde durum ayırımı yapan bir taktiğe kadar on iki dosyaya daha götürür.
+@fig:mlib-imports-slice, rank-sıfırlık teoreminin dosyasının altındaki ilk iki düzeyi gösteriyor. Dört içe aktarma, bir halka üzerindeki modülün boyutundan sınırlı sayılar üzerinde durum ayırımı yapan bir taktiğe kadar on iki dosyaya daha götürür.
 
 ::: figure fig:mlib-imports-slice {fig=f4-mlib-imports-slice width=0.85}
 `FiniteDimensional.Lemmas` dosyası, onun dört içe aktarması ve bunların içe aktardığı on iki dosya. Adlardaki `Mathlib.LinearAlgebra.` öneki yazılmamıştır. Bu düzeylerin altında dosya, toplamda 1394 dosyaya ihtiyaç duyar.

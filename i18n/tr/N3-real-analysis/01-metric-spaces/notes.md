@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N3-real-analysis/01-metric-spaces/notes.md
-source_hash: "cd1c8d99"
+source_hash: "099415e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Soyut kümeler üzerindeki uzaklıklar, fonksiyonlar kalkülüsünden doğdu. Maurice Fréchet 1906 tarihli tezinde, noktaları fonksiyon ya da eğri olan kümeler için limit ve sürekliliği inceledi [@frechet1906]. Böyle bir kümede her iki nokta için bir $(x, y)$ sayısı verdi, buna écart dedi ve yalnızca @def:ms-metric-space içindeki üç kuralı istedi. Bu kümelere (E) sınıfları adını verdi ve doğru üzerindeki analizin büyük kısmının bunlarda da geçerli olduğunu ispatladı. Felix Hausdorff, 1914 tarihli kümeler teorisi kitabında bunlara metrik uzay adını verdi [@hausdorff1914]. Kitap, G1'in incelediği topolojik uzayları da tanımladı ve metrik uzayları standart bir nesne hâline getirdi.
 
-Kelimeler arasındaki uzaklıklar mühendislikten geldi. Richard Hamming, Bell Telephone Laboratories'te çalışıyordu. Orada röleli bilgisayarlar, kontrollerin yakaladığı her hatada duruyordu. 1950'de bir hatayı yalnızca saptamakla kalmayıp düzelten kodları yayımladı [@hamming1950]. Makale iki kelime arasındaki uzaklığı, kelimelerin farklı olduğu yerlerin sayısıyla ölçer, @prop:ms-code-corrects içindeki gibi üçgen eşitsizliğini kullanır ve @thm:ms-packing-bound içindeki gibi ayrık yuvarları sayar. Vladimir Levenshtein 1965'te bit silmelerini ve eklemelerini düzelten ikili kodları inceledi ve bu tür düzenlemelerin en az sayısını bir uzaklık olarak kullandı [@levenshtein1966]. @alg:ms-edit-distance içindeki tablo, 1970 dolaylarında konuşma ve protein çalışmalarında birkaç grup tarafından bulundu. Robert Wagner ve Michael Fischer bunu 1974'te dizgilerin düzenleme uzaklığı için ifade ettiler [@wagner1974].
+Kelimeler arasındaki uzaklıklar mühendislikten geldi. 1950'de Richard Hamming, Bell Telephone Laboratories'te, bir hatayı yalnızca saptamakla kalmayıp düzelten kodları yayımladı [@hamming1950]. Makale iki kelime arasındaki uzaklığı, kelimelerin farklı olduğu yerlerin sayısıyla ölçer, @prop:ms-code-corrects içindeki gibi üçgen eşitsizliğini kullanır ve @thm:ms-packing-bound içindeki gibi ayrık yuvarları sayar. Vladimir Levenshtein 1965'te bit silmelerini ve eklemelerini düzelten ikili kodları inceledi ve bu tür düzenlemelerin en az sayısını bir uzaklık olarak kullandı [@levenshtein1966]. @alg:ms-edit-distance içindeki tablo, 1970 dolaylarında konuşma ve protein çalışmalarında birkaç grup tarafından bulundu. Robert Wagner ve Michael Fischer bunu 1974'te dizgilerin düzenleme uzaklığı için ifade ettiler [@wagner1974].
 
 $p$-adik sayılar metrik uzaylardan önce geldi. Kurt Hensel 1897'de, bir rasyonel sayının bir $p$ asalının kuvvetleri cinsinden açılabileceğini yazdı. Bu, bir fonksiyonun bir noktanın yakınında kuvvet serisine açılmasına benzer [@hensel1897]. Bu bakışta @ex:ms-2-adic-series örneğindeki $1 + 2 + 4 + \cdots$ serisi yakınsar ve $p$-adik uzaklık iki açılımın birbirine ne kadar yakın olduğunu ölçer. Alexander Ostrowski 1916'da, olağan mutlak değerin ve $p$-adik mutlak değerlerin, bir kuvvet farkıyla, $\mathbb{Q}$ üzerindeki tek mutlak değerler olduğunu ispatladı [@ostrowski1916]; @exr:ms-ostrowski alıştırması onun ispatını izler. Kazimierz Kuratowski 1935'te, her metrik uzayın bir izometriyle sınırlı fonksiyonlar uzayının içine oturduğunu gösterdi [@kuratowski1935]. Bu, @exr:ms-kuratowski alıştırmasındaki sonuçtur.
 

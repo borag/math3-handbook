@@ -1,7 +1,7 @@
 ---
 title: Sürekli fonksiyonların noktasal limitleri
 source: content/N3-real-analysis/09-baire/05-baire-class-one.md
-source_hash: "863ebe97"
+source_hash: "6cc1abcf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,8 +26,6 @@ Baire, sürekli fonksiyonlara sıfırıncı sınıftan fonksiyonlar dedi. Sürek
 2. $F$, bir $X$ metrik uzayının kapalı bir kümesi olsun ve $f_n(x) = \max(0, 1 - n \, d(x, F))$ olsun. Her $f_n$ süreklidir ve değerleri $[0, 1]$ içindedir. $x \in F$ için $f_n(x) = 1$ olur. $x \notin F$ için $F$ kapalı olduğundan $d(x, F) > 0$ olur ve $n > 1/d(x, F)$ olduğu andan itibaren $f_n(x) = 0$ olur. Demek ki $\mathbf{1}_F$ gösterge fonksiyonu birinci Baire sınıfındandır. Bir örnek, @ex:baire-continuity-sets örneğindeki, Cantor kümesinin $\mathbf{1}_C$ fonksiyonudur.
 3. $f$, açık bir $I$ aralığında türevlenebilir olsun ve bir $\delta > 0$ için $d + \delta \in I$ olmak üzere $[c, d] \subseteq I$ olsun. $n > 1/\delta$ için $g_n(x) = n \big( f(x + \tfrac1n) - f(x) \big)$ fonksiyonları $[c, d]$ üzerinde süreklidir ve @def:derivative gereğince $g_n(x) \to f'(x)$ olur. Demek ki $f'$, $[c, d]$ üzerinde birinci Baire sınıfındandır.
 :::
-
-Bu tür limitler hakkındaki Baire teoreminin ispatı, $f_n$ fonksiyonlarının birbirine yakın kaldığı kapalı kümeleri kullanır.
 
 ::: theorem thm:baire-class-one (Sürekli fonksiyonların limitleri üzerine Baire teoremi)
 $X$ tam bir metrik uzay olsun ve $f \colon X \to \mathbb{R}$ birinci Baire sınıfından olsun. O zaman $f$'nin sürekli olduğu noktaların kümesi, $X$'in yoğun bir $G_\delta$ kümesidir. Özellikle rezidüeldir.
@@ -64,7 +62,7 @@ $f$, açık bir $I$ aralığında türevlenebilir olsun. O zaman $f'$, $I$'nın 
 2. Dirichlet fonksiyonu $\mathbf{1}_{\mathbb{Q}}$ hiçbir noktada sürekli değildir (@prop:cont-dirichlet). @thm:baire-class-one gereğince $\mathbb{R}$ üzerinde birinci Baire sınıfından değildir. Yani sürekli fonksiyonların noktasal limiti değildir ve @cor:baire-derivative gereğince $\mathbb{R}$ üzerindeki bir fonksiyonun türevi de değildir.
 :::
 
-Darboux teoremi türevlerin başka bir özelliğini verir: bir türev, aldığı iki değer arasındaki bütün değerleri alır (@prop:darboux). Dirichlet fonksiyonu bu testi de geçemez. Bu kısmın sonucu ise farklı türdendir. Türevin birçok noktada sıçramasına izin verir, ama yalnızca birinci kategoriden bir kümenin noktalarında.
+Darboux teoremi türevlerin başka bir özelliğini verir: bir türev, aldığı iki değer arasındaki bütün değerleri alır (@prop:darboux). Dirichlet fonksiyonu bu testi de geçemez. Bu kısmın sonucu ise türevin birçok noktada sıçramasına izin verir, ama yalnızca birinci kategoriden bir kümenin noktalarında.
 
 Dirichlet fonksiyonu, sürekli fonksiyonların limitlerinin bir limitidir. Her $x$ için şu geçerlidir:
 $$ \mathbf{1}_{\mathbb{Q}}(x) = \lim_{m \to \infty} \lim_{n \to \infty} \big( \cos(m! \, \pi x) \big)^{2n} . $$

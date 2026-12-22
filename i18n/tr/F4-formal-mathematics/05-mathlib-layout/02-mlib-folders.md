@@ -1,7 +1,7 @@
 ---
 title: Klasörler
 source: content/F4-formal-mathematics/05-mathlib-layout/02-mlib-folders.md
-source_hash: "4e09f538"
+source_hash: "af400ae4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Solda A1'in bölümleri var; her bölüm içeriğini tutan Mathlib klasörlerine
 
 ## Bir adın modülü
 
-Mathlib'in web üzerindeki belgelerinde her modül için bir sayfa vardır ve sayfadaki her bildirimin kaynağına bir bağlantı bulunur. Lean'de ortam, her bildirimin modülünü bilir. Bu fonksiyon onu sorar:
+Lean'de ortam, her bildirimin modülünü bilir. Bu fonksiyon onu sorar:
 
 ```lean
 open Lean in

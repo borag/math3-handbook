@@ -1,12 +1,12 @@
 ---
 title: Cayley-Klein geometrileri
 source: content/G2-classical-geometry/12-erlangen/04-erl-cayley-klein.md
-source_hash: "3eef31ae"
+source_hash: "c01518d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 10'da $\kappa(x) = (x_1 / x_3, x_2 / x_3)$ merkezî izdüşümü $\mathbf{H}^2$'yi açık birim diskin üzerine, doğrularını da kirişlerin üzerine götürmüştü (@sec:hyb-parallels). Şimdi bu resmi $\mathbb{RP}^2$ içinde okuyoruz. Disk bir koniğin içidir, hareketler projektif dönüşümlerdir ve uzaklık bir çapraz orandan elde edilir. Cayley bu uzaklığı 1859'da buldu [@cayley1859], Klein de 1871'de bunun hiperbolik düzlemi verdiğini gördü [@klein1871].
+Bölüm 10'da $\kappa(x) = (x_1 / x_3, x_2 / x_3)$ merkezî izdüşümü $\mathbf{H}^2$'yi açık birim diskin üzerine, doğrularını da kirişlerin üzerine götürmüştü (@sec:hyb-parallels). Şimdi bu resmi $\mathbb{RP}^2$ içinde okuyoruz; uzaklık bir çapraz orandan elde edilir. Cayley bu uzaklığı 1859'da buldu [@cayley1859], Klein de 1871'de bunun hiperbolik düzlemi verdiğini gördü [@klein1871].
 
 Bu kısım boyunca $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ Lorentz formu, $J = \operatorname{diag}(1, 1, -1)$ de onun matrisidir. @def:pmap-projective-conic tanımındaki $C = \{[x] : \langle x, x \rangle = 0\}$ koniği, $z \ne 0$ haritasının birim çemberidir. $z = 0$ doğrusu üzerinde hiçbir noktası yoktur, çünkü $x_3 = 0$ ve $x_1^2 + x_2^2 = 0$ ise $x = 0$ olur.
 
@@ -24,7 +24,7 @@ ayrıca $d_K(P, P) = 0$ alınır.
 
 $A$ ile $B$'yi değiştirmek çapraz oranı tersine çevirir (@thm:pmap-six-values); bu yalnızca logaritmanın işaretini değiştirir, bu yüzden $d_K$ uçların adlarına bağlı değildir. $A, P, Q, B$ doğru üzerinde bu sırayla, $a < p < q < b$ koordinatlarıyla yer alıyorsa, @lem:pmap-cross-ratio-coordinates gereğince
 $$(A, B; P, Q) = \frac{(p - a)(b - q)}{(b - p)(q - a)},$$
-olur ve bu $0$ ile $1$ arasında bir sayıdır. $Q$, $B$'ye doğru hareket ettikçe $b - q$ çarpanı $0$'a yakınsar ve uzaklık sınırsız büyür. Haritada diskin çapı $2$ olsa da $C$ çemberi sonsuz uzaktadır.
+olur ve bu $0$ ile $1$ arasında bir sayıdır. $Q$, $B$'ye doğru hareket ettikçe $b - q$ çarpanı $0$'a yakınsar ve uzaklık sınırsız büyür.
 
 ::: figure fig:erl-klein-model {fig=g2-erl-klein-model width=0.55}
 Klein modeli. $P = (-0.2, 0.1)$ ve $Q = (0.5, 0.3)$ noktalarından geçen kiriş, $C$ çemberi üzerindeki $A$ ve $B$ noktalarında biter. $(A, B; P, Q)$ çapraz oranı $0.196$'dır, dolayısıyla $d_K(P, Q) = \tfrac12 \left| \log 0.196 \right| = 0.815$ olur.
@@ -90,7 +90,7 @@ $$-\log (A, B; P, Q) = \log \frac{q - a}{p - a} + \log \frac{b - p}{b - q} = \lo
 Burada $A$ ve $B$ yarıçapı $R$ olan çemberin üzerinde olduğundan $p - a = |PA|$ ve $b - q = |QB|$, $R - c$ ile $R + c$ arasındadır. Böylece $R / (p - a) \to 1$ olur ve $s \to 0$ iken $\log(1 + s) / s \to 1$ olduğundan birinci terimin $R/2$ katı $\delta / 2$'ye yakınsar. İkinci terim için de aynısı geçerlidir ve toplam $\delta$'ya yakınsar.
 :::
 
-$u \mapsto u / R$ dönüşümü çapraz oranları korur, bu yüzden yarıçapı $R$ olan ve $d_R$ ile donatılmış disk, bütün uzaklıkları $R$ ile çarpılmış hiperbolik düzlemdir. @thm:pdh-area-defect gereğince $\mathbf{H}^2$'nin bir üçgeninin alanı onun eksikliğidir, dolayısıyla ölçeklenmiş düzlemde bir üçgenin açı toplamı $\pi - \text{area} / R^2$'dir. $R$ büyüdükçe eksiklikler $0$'a yakınsar ve sabit bir bölgenin geometrisi Öklid geometrisine yakınsar. Aynı biçimde yarıçapı $R$ olan küre de düzleme yakınsar. Böylece Klein'ın şemasında Öklid düzlemi eliptik ve hiperbolik düzlemin arasında, ikisinin de limiti olarak durur.
+$u \mapsto u / R$ dönüşümü çapraz oranları korur, bu yüzden yarıçapı $R$ olan ve $d_R$ ile donatılmış disk, bütün uzaklıkları $R$ ile çarpılmış hiperbolik düzlemdir. @thm:pdh-area-defect gereğince $\mathbf{H}^2$'nin bir üçgeninin alanı onun eksikliğidir, dolayısıyla ölçeklenmiş düzlemde bir üçgenin açı toplamı $\pi - \text{area} / R^2$'dir. $R$ büyüdükçe eksiklikler $0$'a yakınsar ve sabit bir bölgenin geometrisi Öklid geometrisine yakınsar. Aynı biçimde yarıçapı $R$ olan küre de düzleme yakınsar.
 
 ::: check chk:erl-cayley-klein
 1. Klein modelinde $d_K(0, (0.6, 0))$ değerini bulun.

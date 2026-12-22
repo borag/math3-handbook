@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarla konikler
 source: content/G2-classical-geometry/06-conics-quadrics/07-cnq-compute.md
-source_hash: "527dbe57"
+source_hash: "a5100dcc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ examples/G2/conic paketi, katsayıları kesir olan koniklerle Go'nun `math/big` 
 4. @thm:cnq-affine-classification içindeki tabloda bu imza çiftine karşılık gelen türü döndürün
 :::
 
-Paketin `Classify` fonksiyonu bu adımları yapar. Teoremdeki tabloyu imza çiftlerinden türlere bir eşleme olarak kullanır. Testler dokuz normal biçimi, aynı biçimlerin iki afin dönüşümle taşınmış hâllerini ve matrisinin köşegeninde yalnızca sıfırlar bulunan $xy - 1$ koniğini kontrol eder.
+Paketin `Classify` fonksiyonu bu adımları yapar. Teoremdeki tabloyu imza çiftlerinden türlere bir eşleme olarak kullanır.
 
 ## Beş noktadan geçen konik
 

@@ -1,12 +1,12 @@
 ---
 title: Uzayda kuadrikler
 source: content/G2-classical-geometry/06-conics-quadrics/05-cnq-quadrics.md
-source_hash: "11d14047"
+source_hash: "9b476b15"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$x^2/4 + z^2 = 1$ elipsini $z$ ekseni etrafında döndürün. Mercimeğe benzeyen kapalı bir yüzey elde edersiniz ve denklemi $(x^2 + y^2)/4 + z^2 = 1$ olur. $x^2 - z^2 = 1$ hiperbolünü aynı eksen etrafında döndürürseniz beli olan bir yüzey elde edersiniz: $x^2 + y^2 - z^2 = 1$. Her iki denklemin de üç değişkende derecesi $2$'dir. @sec:cnq-affine içindeki yöntem, bir değişken daha olan bütün bu denklemler için çalışır: matrisler $3 \times 3$ ve $4 \times 4$ boyutuna çıkar, türlerin listesi dokuzdan on yediye çıkar.
+$x^2/4 + z^2 = 1$ elipsini $z$ ekseni etrafında döndürün. Kapalı bir yüzey elde edersiniz: $(x^2 + y^2)/4 + z^2 = 1$. $x^2 - z^2 = 1$ hiperbolünü aynı eksen etrafında döndürürseniz beli olan bir yüzey elde edersiniz: $x^2 + y^2 - z^2 = 1$. Her iki denklemin de üç değişkende derecesi $2$'dir. @sec:cnq-affine içindeki yöntem, bir değişken daha olan bütün bu denklemler için çalışır: matrisler $3 \times 3$ ve $4 \times 4$ boyutuna çıkar, türlerin listesi dokuzdan on yediye çıkar.
 
 ::: definition def:cnq-quadric (Kuadrik)
 $x = (x_1, x_2, x_3)$ değişkenlerinde, sıfırdan farklı bir çarpan farkıyla alınan şu biçimdeki bir polinoma **kuadrik** (quadric) denir:
@@ -86,7 +86,7 @@ Gerçekten $w \cdot u_{\pm} = z |w|^2 / (1 + z^2) = z$ ve $|u_{\pm}|^2 = (z^2 + 
 Şimdi doğrular ailelerine geçelim. $R_\varphi$, $\mathbb{R}^2$'nin $\varphi$ kadar dönmesi olsun. Bel çemberinin $(\cos\varphi, \sin\varphi, 0)$ noktasından geçen ve yönü $(-\sin\varphi, \cos\varphi, 1)$ olan doğruya $L_\varphi$, yönü $(\sin\varphi, -\cos\varphi, 1)$ olan doğruya $M_\varphi$ diyelim. $L_\varphi$'nin $z$ yüksekliğindeki noktası $(R_\varphi(1, z), z)$, $M_\varphi$'nin $z$ yüksekliğindeki noktası $(R_\varphi(1, -z), z)$'dir. İkisi de yüzeyin içindedir, çünkü $|(1, \pm z)|^2 = 1 + z^2$. Yüzeyin bir $(w, z)$ noktası için $|w|^2 = 1 + z^2$ olduğundan, $(1, z)$ vektörünü $w$ vektörüne taşıyan tek bir $R_\varphi$ dönmesi vardır ve nokta tek bir $L_\varphi$ doğrusu üzerindedir. Böylece $L_\varphi$ doğruları bir doğrular ailesi oluşturur, aynı biçimde $M_\varphi$ doğruları da ikinci bir doğrular ailesi oluşturur. Hiçbir $L_\varphi$ doğrusu bir $M_\psi$ doğrusu değildir: ikisi de $z = 0$ düzlemini tek noktada keser, bu yüzden $\psi = \varphi$ olur ve yönleri farklıdır. Yüzeyin her noktasından tam iki doğru geçtiği için bunlar, yüzeyin $L_\varphi$ ve $M_\psi$ doğrularıdır.
 :::
 
-@fig:cnq-rulings içindeki resim iki doğrular ailesini de gösterir. Hiperboloidin aynı ailesinden iki doğru hiçbir zaman kesişmez. Farklı ailelerden iki doğru ise kesişir ya da paraleldir (@exr:cnq-ruling-meet). Bir soğutma kulesi ya da bir su kulesi tek kanatlı hiperboloit biçiminde olabilir. O zaman iskeleti düz çelik çubuklarla kurulabilir.
+@fig:cnq-rulings içindeki resim iki doğrular ailesini de gösterir. Hiperboloidin aynı ailesinden iki doğru hiçbir zaman kesişmez. Farklı ailelerden iki doğru ise kesişir ya da paraleldir (@exr:cnq-ruling-meet).
 
 ::: figure fig:cnq-rulings {fig=g2-cnq-rulings width=1.0}
 Kuadrikler üzerindeki doğrular. (a) $x^2 + y^2 - z^2 = 1$ hiperboloidinin her doğrular ailesinden, bel çemberinin eşit aralıklı noktalarından geçen on altı doğru. (b) $z = xy$ eyeri üzerindeki $x = \lambda$, $z = \lambda y$ ve $y = \mu$, $z = \mu x$ doğruları.

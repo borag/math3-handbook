@@ -1,7 +1,7 @@
 ---
 title: Perspektif çizim
 source: content/G2-classical-geometry/08-projective-plane/01-rpp-perspective.md
-source_hash: "6863db64"
+source_hash: "81daa2a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Kaçış noktalarını düzlemin kendisine ekleriz. @sec:hax-incidence kısmınd
 $A$ bir afin düzlem olsun. $A$'nın **sonsuzdaki nokta**sı (point at infinity), $A$'nın paralel doğrularından oluşan bir sınıftır. **Sonsuzdaki doğru** (line at infinity), sonsuzdaki bütün noktaların kümesidir. Genişletilmiş düzlem $\bar{A}$'nın noktaları, $A$'nın noktaları ve sonsuzdaki noktalardır. Doğruları ise sonsuzdaki doğru ve $A$'nın her $\ell$ doğrusu için, $\ell$ doğrusunun noktalarıyla $\ell$ doğrusunun sınıfının birleşiminden oluşan $\bar{\ell}$ kümesidir.
 :::
 
-Böylece $A$'nın her $\ell$ doğrusu yeni bir nokta, yani yönünü alır ve paralel doğrular aynı yeni noktayı alır. Önceden paralel olan $\bar{\ell}$ ve $\bar{m}$ doğruları artık sonsuzdaki ortak noktalarında kesişir. $A$'nın bir noktasında kesişen iki doğrunun yönleri farklıdır, bu yüzden yine tek bir noktada kesişirler. Her $\bar{\ell}$ doğrusu, sonsuzdaki doğruyu $\ell$ doğrusunun sınıfında keser. $\bar{A}$ içinde birbirinden farklı herhangi iki doğru tek bir noktada kesişir. Bunu @thm:rpp-affine-completion ile aksiyomlardan ispatlayacağız.
+Önceden paralel olan $\bar{\ell}$ ve $\bar{m}$ doğruları artık sonsuzdaki ortak noktalarında kesişir. $A$'nın bir noktasında kesişen iki doğru farklı sınıflardadır, bu yüzden yine tek bir noktada kesişirler. Her $\bar{\ell}$ doğrusu, sonsuzdaki doğruyu $\ell$ doğrusunun sınıfında keser. $\bar{A}$ içinde birbirinden farklı herhangi iki doğru tek bir noktada kesişir. Bunu @thm:rpp-affine-completion ile aksiyomlardan ispatlayacağız.
 
 ::: example ex:rpp-slope (Bir doğrunun sonsuzdaki noktası)
 $\mathbb{R}^2$ içinde bir paralel doğrular sınıfı, bir $m$ eğimiyle ya da düşey yönle belirlenir. $y = 2x + 1$ ve $y = 2x - 3$ doğruları, eğimi $2$ olan sonsuzdaki noktayı paylaşır. $\mathbb{R}^2$ düzleminin sonsuzdaki doğrusunun her $m$ gerçek sayısı için bir noktası ve düşey doğrular için bir noktası daha vardır.

@@ -1,7 +1,7 @@
 ---
 title: Tensör çarpımları
 source: content/A2-advanced-linear-algebra/11-tensor-products/index.md
-source_hash: "4828c683"
+source_hash: "f998dcf4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

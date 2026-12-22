@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G2-classical-geometry/12-erlangen/notes.md
-source_hash: "c1135c27"
+source_hash: "3139e021"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Arthur Cayley 1859'da kuantikler üzerine altıncı makalesinde, iki noktanın uzaklığını onların mutlak denen sabit bir konikle çapraz oranı aracılığıyla tanımladı [@cayley1859]. “Metrik geometri, betimsel geometrinin bir parçasıdır” diye yazdı ve eliptik ve Öklid metriklerini bu yolla elde etti. Felix Klein 1871'de, mutlak olarak gerçek bir konik alınınca Lobaçevski ve Bolyai geometrisinin elde edildiğini gördü ve böylece @def:erl-klein-model tanımındaki modeli kurdu [@klein1871].
 
-Klein 1872'de, o sırada 23 yaşındayken, Erlangen'deki fakülteye girişi için bir program yazdı [@klein1872]. Program dönemin geometrilerini gruplarına göre sınıflandırır. Bu gruplar arasında hareketlerin ve benzerliklerin esas grubu, afin ve projektif gruplar, evirtimlerin grubu ve Sophus Lie ile çalışmalarından gelen değme dönüşümleri grupları vardır. Mellen Haskell programı 1893'te İngilizceye çevirdi. Thomas Hawkins, programın ilk yirmi yılında az okunduğunu ve grupların geometride kullanılmasının Klein'a olduğu kadar Lie'ye ve Poincaré'ye de borçlu olduğunu gösterdi [@hawkins1984]. Programın geniş ünü 1890'larda, bir yeni baskı ve birkaç dile çevirilerle geldi.
+Klein 1872'de, o sırada 23 yaşındayken, Erlangen'deki fakülteye girişi için bir program yazdı [@klein1872]. Program dönemin geometrilerini gruplarına göre sınıflandırır. Bu gruplar arasında hareketlerin ve benzerliklerin esas grubu, afin ve projektif gruplar, evirtimlerin grubu ve Sophus Lie ile çalışmalarından gelen değme dönüşümleri grupları vardır. Mellen Haskell programı 1893'te İngilizceye çevirdi. Thomas Hawkins, programın ilk yirmi yılında az okunduğunu ve grupların geometride kullanılmasının Klein'a olduğu kadar Lie'ye ve Poincaré'ye de borçlu olduğunu gösterdi [@hawkins1984].
 
 Élie Cartan spinörler üzerine derslerinde her ortogonal dönüşümün yansımaların çarpımı olduğunu ispatladı [@cartan1938]. Jean Dieudonné karakteristiği $2$'den farklı her cisim üzerindeki formlar için $n$ sınırını ispatladı [@dieudonne1948]. Emil Artin, kitabının III. bölümünde karakteristiği $2$'den farklı her cisim için bir ispat verir [@artin1957]. William Thurston 1982'de üç boyutlu sekiz geometriyi listeledi ve bu liste Klein'ın programını topolojiye taşıdı [@thurston1982].
 

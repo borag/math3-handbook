@@ -1,12 +1,12 @@
 ---
 title: Denetimler
 source: content/F4-formal-mathematics/11-math3-lean/03-m3l-checks.md
-source_hash: "404cd8cd"
+source_hash: "b6fbc298"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bağ, bir addan daha fazlasını vaat eder. Okul ve lisans düzeylerinde, bağlanan bildirimin eksiksiz bir ispatı olmalıdır ve bu ispat yalnızca @def:tac-standard-axioms ile verilen üç standart aksiyomu kullanmalıdır. Bunu 1398 bildirimi okuyarak kimse denetleyemez. Denetimi programlar yapar, her değişiklikte.
+Bir bağ, bir addan daha fazlasını vaat eder. Okul ve lisans düzeylerinde, bağlanan bildirimin eksiksiz bir ispatı olmalıdır ve bu ispat yalnızca @def:tac-standard-axioms ile verilen üç standart aksiyomu kullanmalıdır. Bunu her değişiklikte programlar denetler.
 
 ## Aksiyomlar ve sorry
 
@@ -20,7 +20,7 @@ $d$, bir ana kütüphanenin ya da `Solutions` kütüphanesinin bir bildirimi ols
 `#print axioms` komutu Lean'in `collectAxioms` fonksiyonunu $d$ üzerinde çağırır ve sonucunu yazdırır. `checkaxioms` programı aynı fonksiyonu, $d$'yi ve $d$'nin kullandığı her şeyi içeren bir ortamda $d$ üzerinde çağırır, bu yüzden aynı listeyi elde eder. Sonra listede izin verilmeyen bir $a$ aksiyomu varsa $d$'yi reddeder. `Exercises` dışında $a$'ya ancak ve ancak üç standart aksiyomdan biriyse izin verilir. Böylece $d$ ancak ve ancak yazdırılan listede başka bir aksiyom varsa reddedilir.
 :::
 
-Önerme matematik hakkında değil, iki program hakkında bir olgudur, bu yüzden Lean biçimi yoktur. Test kütüphanesinde `sorry` içeren bir teorem ve fazladan bir aksiyom içeren bir teorem vardır. Program bunlar için şunları bildirir.
+Test kütüphanesinde `sorry` içeren bir teorem ve fazladan bir aksiyom içeren bir teorem vardır. Program bunlar için şunları bildirir.
 
 ```text
 Math3Test.double_ne_one (Math3Test) uses [Math3Test.fixtureAxiom]

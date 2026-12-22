@@ -1,7 +1,7 @@
 ---
 title: Düzgün sınırlılık
 source: content/N3-real-analysis/09-baire/06-baire-uniform-boundedness.md
-source_hash: "be4e74df"
+source_hash: "b99052c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Böylece $\lVert T_i u \rVert \le 2n/s$ olur ve $s \to r$ alınırsa $\lVert T_i
 ::: lean thm:baire-uniform-boundedness
 :::
 
-Banach ve Steinhaus 2. maddeye tekilliklerin yoğunlaşması ilkesi adını verdi [@banachsteinhaus1927]. Normlar sınırsızsa kötü noktalar seyrek değil, tipiktir.
+Banach ve Steinhaus 2. maddeye tekilliklerin yoğunlaşması ilkesi adını verdi [@banachsteinhaus1927].
 
 ::: corollary cor:baire-pointwise-limit (Sınırlı doğrusal dönüşümlerin noktasal limitleri)
 $V$ bir Banach uzayı, $W$ bir normlu uzay ve $T_k \colon V \to W$, her $x \in V$ için $T x = \lim_k T_k x$ limiti var olacak biçimde sınırlı doğrusal dönüşümler olsun. O zaman $T$ sınırlı bir doğrusal dönüşümdür ve $\lVert T \rVert \le \sup_k \lVert T_k \rVert < \infty$ olur.
@@ -95,7 +95,7 @@ $L_n$ sayıları Lebesgue sabitleridir. $\log n$ gibi büyürler, dolayısıyla 
 $f(-\pi) = f(\pi)$ olan ve Fourier serisinin $0$ noktasındaki kısmi toplamları sınırsız olan sürekli $f$ fonksiyonları, $V$ içinde rezidüel bir küme oluşturur. Özellikle, Fourier serisi $0$ noktasında ıraksayan sürekli bir fonksiyon vardır.
 :::
 
-İspat böyle bir fonksiyon için bir formül vermez ama bu fonksiyonların tipik olduğunu gösterir. Fourier analizi üzerine sonraki bir cilt, Fourier serilerinin ne zaman yakınsadığını inceler ve bu tür fonksiyonları elle kurar.
+İspat böyle bir fonksiyon için bir formül vermez ama bu fonksiyonların tipik olduğunu gösterir.
 
 ::: check chk:baire-uniform-boundedness
 1. $T_n \colon \mathbb{R} \to \mathbb{R}$, $T_n x = n x$ olsun. Aile her noktada sınırlı mıdır?

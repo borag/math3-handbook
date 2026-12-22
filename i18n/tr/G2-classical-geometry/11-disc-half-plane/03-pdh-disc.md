@@ -1,7 +1,7 @@
 ---
 title: Poincaré diski
 source: content/G2-classical-geometry/11-disc-half-plane/03-pdh-disc.md
-source_hash: "f1e9bee2"
+source_hash: "47164231"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$-\langle x, y \rangle = \frac{(1 + |z|^2)(1 + |w|^2) - 4 \operatorname{Re}(z \
 Payın $(1 - |z|^2)(1 - |w|^2)$ ile farkı $2|z|^2 + 2|w|^2 - 4 \operatorname{Re}(z \overline{w}) = 2 |z - w|^2$ olur.
 :::
 
-$\cosh d - 1 = 2 \sinh^2(d/2)$ olduğundan formül $\sinh(d/2) = |z - w| / \sqrt{(1 - |z|^2)(1 - |w|^2)}$ biçiminde de yazılır. $w = 0$ ve $z = r$ için bu, yine $d(0, r) = 2 \operatorname{artanh} r$ sonucunu verir.
+$\cosh d - 1 = 2 \sinh^2(d/2)$ olduğundan formül $\sinh(d/2) = |z - w| / \sqrt{(1 - |z|^2)(1 - |w|^2)}$ biçiminde de yazılır.
 
 $n$ birim uzay benzeri bir vektör olsun; böylece $L_n = \mathbf{H}^2 \cap n^{\perp}$ bir doğrudur (@prop:hyb-line-normal). $x = \sigma^{-1}(z)$ için şu eşitlik geçerlidir:
 $$(1 - |z|^2) \langle x, n \rangle = 2 n_1 \operatorname{Re} z + 2 n_2 \operatorname{Im} z - n_3 (1 + |z|^2).$$
@@ -65,7 +65,7 @@ $$1 - |\iota z|^2 = \frac{\rho^2 (1 - |z|^2)}{|z - a|^2}, \qquad |\iota z - \iot
 Böylece $f = \sigma^{-1} \iota \sigma$ bir hiperbolik izometridir ve @thm:hyb-isometries gereğince $\mathrm{O}^+(2,1)$ içinde bir $A$ matrisidir. $\iota$, $C_n$'nin her noktasını sabit tuttuğu için $f$ de $L_n$'nin her noktasını sabit tutar. $L_n$ doğrusu $n^{\perp}$ düzlemini gerer, bu yüzden $A$, $n^{\perp}$ düzleminin her noktasını sabit tutar ve $n$'yi $n^{\perp}$'ye dik bir birim vektöre, yani $n$ ya da $-n$'ye götürür. İlk durumda $A = I$ olur, ama $\iota$, $\mathbb{D}$ üzerinde özdeşlik dönüşümü değildir. Demek ki $A n = -n$ ve $A = r_n$ olur.
 :::
 
-Yani Poincaré diski, evirtimle çizilmiş hiperbolik düzlemdir. @thm:hyb-three-reflections gereğince $\mathbb{D}$'nin her izometrisi, birim çembere dik çemberlere göre en çok üç evirtimin çarpımıdır, bu yüzden bir Möbius ya da anti-Möbius dönüşümüdür (@thm:pdh-inversive-mobius). Bu dönüşümler Öklid açılarını korur ve @def:hyb-angle tanımındaki hiperbolik açıları da verir. $e_3$ noktasında yönü $u$ olan doğru parçası $\cosh t \, e_3 + \sinh t \, u$ olur ve $\sigma$ onu $\tanh(t/2) (u_1 + i u_2)$ yarıçapına götürür. Demek ki $0$ noktasında iki doğru parçası arasındaki hiperbolik açı, onların Öklid açısıdır. Bir izometri her noktayı $0$'a götürür (@lem:hyb-transitive) ve iki tür açıyı da korur, dolayısıyla $\mathbb{D}$'nin her noktasında hiperbolik açı Öklid açısına eşittir.
+@thm:hyb-three-reflections gereğince $\mathbb{D}$'nin her izometrisi, birim çembere dik çemberlere göre en çok üç evirtimin çarpımıdır, bu yüzden bir Möbius ya da anti-Möbius dönüşümüdür (@thm:pdh-inversive-mobius). Bu dönüşümler Öklid açılarını korur ve @def:hyb-angle tanımındaki hiperbolik açıları da verir. $e_3$ noktasında yönü $u$ olan doğru parçası $\cosh t \, e_3 + \sinh t \, u$ olur ve $\sigma$ onu $\tanh(t/2) (u_1 + i u_2)$ yarıçapına götürür. Demek ki $0$ noktasında iki doğru parçası arasındaki hiperbolik açı, onların Öklid açısıdır. Bir izometri her noktayı $0$'a götürür (@lem:hyb-transitive) ve iki tür açıyı da korur, dolayısıyla $\mathbb{D}$'nin her noktasında hiperbolik açı Öklid açısına eşittir.
 
 ::: theorem thm:pdh-disc-isometries (Diskin izometrileri)
 $\mathbb{D}$'nin izometrileri, $\theta$ gerçek ve $|a| < 1$ olmak üzere

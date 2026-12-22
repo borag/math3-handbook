@@ -1,12 +1,12 @@
 ---
 title: Baire kategori teoremi ve hiçbir yerde türevlenemeyen fonksiyonlar
 source: content/N3-real-analysis/09-baire/index.md
-source_hash: "aaa5c611"
+source_hash: "5a48f9a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1872'de Weierstrass, Berlin Akademisi'ne hiçbir noktada türevi olmayan sürekli bir fonksiyon gösterdi. @fig:baire-opening içindeki resim, onun fonksiyonunu en büyük değerinin yakınında üç pencerede gösterir. Her pencere bir öncekinin üçte biri kadar geniş ve yarısı kadar yüksektir. Üç resim birbirine benzer ve her birinde her ölçekte köşeler vardır. Bu tür fonksiyonlar o zamanlar tuhaf görünüyordu. Bu bölüm, onların kural olduğunu gösterir. $C[0, 1]$ tam uzayında, bir noktada türevi olan fonksiyonlar küçük bir küme oluşturur.
+1872'de Weierstrass, Berlin Akademisi'ne hiçbir noktada türevi olmayan sürekli bir fonksiyon gösterdi. @fig:baire-opening içindeki resim, onun fonksiyonunu en büyük değerinin yakınında üç pencerede gösterir. Her pencere bir öncekinin üçte biri kadar geniş ve yarısı kadar yüksektir. Bu tür fonksiyonlar o zamanlar tuhaf görünüyordu. Bu bölüm, onların kural olduğunu gösterir. $C[0, 1]$ tam uzayında, bir noktada türevi olan fonksiyonlar küçük bir küme oluşturur.
 
 ::: figure fig:baire-opening {fig=n3-baire-opening width=1}
 Weierstrass'ın $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ fonksiyonu, en büyük değeri $W(0) = 2$'nin yakınında. (a) $|x| \le \tfrac13$ penceresi. (b) (a)'daki kesikli kutu; onun üçte biri kadar geniş ve yarısı kadar yüksek. (c) (b)'deki kesikli kutu. $W(x) = \cos \pi x + \tfrac12 W(3x)$ olduğu için her pencere, bir öncekinin daha küçük bir kopyasını içerir ve grafiğin her ölçekte köşeleri vardır.

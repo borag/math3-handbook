@@ -1,12 +1,12 @@
 ---
 title: Taktik durumu
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/01-tac-state.md
-source_hash: "8895b1fc"
+source_hash: "6492552f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-`by` ile başlayan bir ispat taktik kipindedir ve `by` sonrasında bir taktik listesi gelir. İki taktik arasında Lean, ispatlanacak olanların kaydını tutar. Infoview bu kaydı gösterir ve bir taktik bu kayıt üzerinde işler. Bu kısım kaydın ne olduğunu ve bir taktik listesinin nasıl bir terime dönüştüğünü anlatır.
+`by` ile başlayan bir ispat taktik kipindedir ve `by` sonrasında bir taktik listesi gelir. İki taktik arasında Lean, ispatlanacak olanların kaydını tutar. Infoview bu kaydı gösterir ve bir taktik bu kayıt üzerinde işler.
 
 ## Hedefler ve hipotezler
 
@@ -78,7 +78,7 @@ Bir teoremin **ispat terimi** (proof term), Lean'in o teoremin ispatı olarak sa
 Bir $B$ önermesinin **taktik ispatı** (tactic proof), `by` sonrasındaki bir taktik listesidir. Lean onu tek hedefi $B$ olan durum üzerinde çalıştırır. Her taktik durumu değiştirir ve ispat teriminin bazı boşluklarını doldurur. Durumda hedef kalmadığında ispat tamamdır ve doldurulmuş terim ispat terimidir.
 :::
 
-Bir taktik ispatı bir programdır ve ispat terimi onun çıktısıdır. İspatı yazmak için terimi görmeniz gerekmez, tıpkı bir programı yazmak için makine kodunu görmeniz gerekmediği gibi. Ama terim oradadır ve bir ispat hakkındaki bazı sorular onun terimi hakkındaki sorulardır: ne kadar uzun olduğu, hangi lemmaları kullandığı, hangi aksiyomlara ihtiyaç duyduğu.
+Bir taktik ispatı bir programdır ve ispat terimi onun çıktısıdır. İspatı yazmak için terimi görmeniz gerekmez, ama bir ispat hakkındaki bazı sorular onun terimi hakkındaki sorulardır: ne kadar uzun olduğu, hangi lemmaları kullandığı, hangi aksiyomlara ihtiyaç duyduğu.
 
 ## Birden çok hedef ve odak noktası
 
@@ -101,7 +101,7 @@ hq : q
 ⊢ q
 ```
 
-Hata, kalan hedefleri adlarıyla birlikte sıralar. Odak noktasıyla, bir ispatın her parçası nerede bittiğini söyler. Bu, durumlara ayırdığımız kâğıt üzerindeki bir ispatta her durumun kendi sonucuyla bitmesi gibidir. Uzun ispatların düzenine Kısım 3.6 döner.
+Hata, kalan hedefleri adlarıyla birlikte sıralar. Odak noktasıyla, bir ispatın her parçası nerede bittiğini söyler. Uzun ispatların düzenine Kısım 3.6 döner.
 
 ::: check chk:tac-state
 1. `F4.and_intro'` ispatında `constructor` sonrasında hangi metadeğişkenler vardır ve tipleri nedir?

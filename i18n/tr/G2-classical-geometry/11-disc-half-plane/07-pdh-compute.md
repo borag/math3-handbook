@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarla resimler
 source: content/G2-classical-geometry/11-disc-half-plane/07-pdh-compute.md
-source_hash: "c3587d61"
+source_hash: "5ae69a35"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ func (g GCircle) Value(z complex128) float64 {
 }
 ```
 
-Value fonksiyonu sol taraftaki $A|z|^2 + \overline{B} z + B \overline{z} + C$ ifadesini verir; testler bir noktanın bir çember üzerinde olduğunu bununla test eder. Testler ayrıca her evirtimin bir involüsyon olduğunu ve kendi çemberine dik her çemberi sabit tuttuğunu test eder (@thm:pdh-orthogonal-fixed).
+Testler, bir noktanın bir çember üzerinde olduğunu Value ile test eder. Ayrıca her evirtimin bir involüsyon olduğunu ve kendi çemberine dik her çemberi sabit tuttuğunu test eder (@thm:pdh-orthogonal-fixed).
 
 ## İki noktadan geçen doğru
 
@@ -137,7 +137,7 @@ func seen(tiles []Tile, c complex128) bool {
 }
 ```
 
-$\{7, 3\}$ için program $0$'dan $5$'e kadar olan derinliklerde $1$, $8$, $29$, $85$, $232$ ve $617$ karo bulur. Katmanlarda $7$, $21$, $56$, $147$ ve $385$ karo vardır; bunlar $1$, $3$, $8$, $21$, $55$ Fibonacci sayılarının $7$ katıdır. Her katman bir öncekinin yaklaşık $2.6$ katıdır; bu, @prop:pdh-circumference önermesindeki üstel büyümenin karolarda görünmesidir. Test bu sayıları ve bütün karoların bütün kenarlarının aynı hiperbolik uzunlukta olduğunu test eder. Tekrar eden karo testi her yeni merkezi bütün karolarla karşılaştırır, bu yüzden maliyet karo sayısının karesi gibi artar; birkaç bin karo için bu yine de hızlıdır.
+$\{7, 3\}$ için program $0$'dan $5$'e kadar olan derinliklerde $1$, $8$, $29$, $85$, $232$ ve $617$ karo bulur. Katmanlarda $7$, $21$, $56$, $147$ ve $385$ karo vardır; bunlar $1$, $3$, $8$, $21$, $55$ Fibonacci sayılarının $7$ katıdır. Her katman bir öncekinin yaklaşık $2.6$ katıdır; bu, @prop:pdh-circumference önermesindeki üstel büyümenin karolarda görünmesidir. Test bu sayıları ve bütün karoların bütün kenarlarının aynı hiperbolik uzunlukta olduğunu test eder.
 
 Birim çembere yakın merkezler dikkat ister. $|z| = 1 - \varepsilon$ olan iki noktanın hiperbolik uzaklığını @prop:pdh-distance-disc önermesindeki formül $1 - |z|^2 \approx 2\varepsilon$ değerinden hesaplar ve $|z|^2$ içindeki $10^{-16}$'lık bir yuvarlama hatası orada $10^{-16}/\varepsilon$'luk bir bağıl hatadır. $5$ derinliğinde merkezlerin $\varepsilon$ değeri $10^{-3}$'ün üzerindedir, bu yüzden tekrar testi güvenlidir. Büyük derinlikli döşemeler için bir program, Bölüm 10'daki gibi karoları $\mathrm{O}^+(2,1)$ matrisleri olarak saklamalı ve yalnızca çizerken izdüşüm almalıdır.
 

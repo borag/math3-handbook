@@ -1,7 +1,7 @@
 ---
 title: Picard-Lindelöf teoremi
 source: content/N3-real-analysis/08-contractions/04-cmap-picard.md
-source_hash: "a9ec3eaf"
+source_hash: "4ab1244a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $[0, \tfrac32]$ üzerinde $y' = -2ty$, $y(0) = 1$ probleminin $\varphi_1, \dots,
 
 ## Yerel teorem
 
-Bütün $y \in \mathbb{R}^n$ için @eq:cmap-lipschitz Lipschitz koşulu güçlü bir taleptir. $f(t, y) = y^2$ fonksiyonu bunu sağlamaz ve $y' = y^2$, $y(0) = 1$ probleminin $1/(1 - t)$ çözümü $[0, 1]$ üzerinde yoktur. N1 doğru ifadeyi bulmuştu: başlangıç değerinin yakınındaki bir Lipschitz koşulu, kısa bir aralıkta bir çözüm verir. Ağırlıklı norm bunu birkaç satırda ispatlar.
+Bütün $y \in \mathbb{R}^n$ için @eq:cmap-lipschitz Lipschitz koşulu güçlü bir taleptir. $f(t, y) = y^2$ fonksiyonu bunu sağlamaz ve $y' = y^2$, $y(0) = 1$ probleminin $1/(1 - t)$ çözümü $[0, 1]$ üzerinde yoktur. N1 doğru ifadeyi bulmuştu: başlangıç değerinin yakınındaki bir Lipschitz koşulu, kısa bir aralıkta bir çözüm verir.
 
 ::: theorem thm:cmap-picard-local (Yerel varlık ve teklik)
 $\alpha, r > 0$ olsun, $B = \{ y \in \mathbb{R}^n : |y - y_0| \le r \}$ olsun ve $f \colon [a, a + \alpha] \times B \to \mathbb{R}^n$ sürekli olsun. Bir $M > 0$ sayısı için bu kümede $|f| \le M$ olsun ve $f$, $y, z \in B$ için @eq:cmap-lipschitz koşulunu sağlasın. $h = \min(\alpha, r/M)$ olsun. O zaman @eq:cmap-ivp problemi, $[a, a + h]$ üzerinde değerleri $B$ içinde olan tek bir $y$ çözümüne sahiptir.
@@ -78,11 +78,11 @@ $\alpha, r > 0$ olsun, $B = \{ y \in \mathbb{R}^n : |y - y_0| \le r \}$ olsun ve
 $F$, $[a, a + h] \to B$ sürekli dönüşümlerinin kümesi olsun. Kapalı $B$ kümesine giden dönüşümlerin düzgün limiti de değerlerini $B$'de alır, bu yüzden $F$, $C([a, a + h], \mathbb{R}^n)$ uzayının kapalı bir kümesidir. @thm:cmpl-closed-subspace gereğince tamdır, $\lVert \cdot \rVert_K$ için de. $y \in F$ için $|\Phi y(t) - y_0| \le M(t - a) \le Mh \le r$ olur, bu yüzden $\Phi$, $F$'yi $F$'ye gönderir. @thm:cmap-picard-lindelof ispatındaki $K = 2L$ ile yapılan tahmin, $\Phi$'nin $F$'nin bir büzülme dönüşümü olduğunu gösterir.
 :::
 
-$t \mapsto 2a - t$ değişken değiştirmesiyle teorem $[a - h, a]$ üzerinde de bir çözüm verir. $h \le r/M$ sınırı yinelemeleri $f$'nin tanımlı olduğu $B$ içinde tutar: hızı en çok $M$ olan bir dönüşüm $B$'den çıkmak için $r/M$ süreye ihtiyaç duyar. $y' = y^2$, $y(0) = 1$ için $\alpha = r = 1$ seçimi $M = 4$, $L = 4$ ve $h = \tfrac14$ verir.
+$t \mapsto 2a - t$ değişken değiştirmesiyle teorem $[a - h, a]$ üzerinde de bir çözüm verir. $y' = y^2$, $y(0) = 1$ için $\alpha = r = 1$ seçimi $M = 4$, $L = 4$ ve $h = \tfrac14$ verir.
 
 ## Bir ızgara üzerinde Picard yinelemesi
 
-Bir bilgisayar bir fonksiyonu saklayamaz ama değerlerini bir ızgara üzerinde saklayabilir ve N1'in yamuk kuralı bunların integralini alır (@thm:trapezoidal-error). Aşağıdaki algoritma Picard yinelemesini bir ızgara üzerinde çalıştırır. Ağırlıklı normda, @prop:cmap-a-posteriori içindeki sonsal sınırla durur.
+Bir bilgisayar bir fonksiyonu saklayamaz ama değerlerini bir ızgara üzerinde saklayabilir ve N1'in yamuk kuralı bunların integralini alır (@thm:trapezoidal-error). Aşağıdaki algoritma Picard yinelemesini bir ızgara üzerinde çalıştırır ve ağırlıklı normda, @prop:cmap-a-posteriori içindeki sonsal sınırla durur.
 
 ::: algorithm alg:cmap-picard (Izgara üzerinde Picard yinelemesi)
 1. girdi: $y$ değişkenine göre $L > 0$ Lipschitz sabitli bir $f$, bir $[a, b]$ aralığı, bir $y_0$ değeri, bir $m$ hücre sayısı ve bir $\tau$ toleransı
@@ -115,7 +115,7 @@ for i := 1; i <= m; i++ {
 y = z
 ```
 
-$[0, 1]$ üzerinde $y' = y$ için $m = 1000$ hücre ve $\tau = 10^{-10}$ ile program 13 adımda durur ve $1$'deki değeri $e$'den $2.3 \times 10^{-7}$ kadar farklıdır. $y_1' = y_2$, $y_2' = -y_1$ sistemi ve $y' = -2ty$ için testler sonucu kesin çözümlerle karşılaştırır.
+$[0, 1]$ üzerinde $y' = y$ için $m = 1000$ hücre ve $\tau = 10^{-10}$ ile program 13 adımda durur ve $1$'deki değeri $e$'den $2.3 \times 10^{-7}$ kadar farklıdır.
 
 ::: check chk:cmap-picard
 1. $[0, 2] \times \mathbb{R}$ üzerinde $f(t, y) = t \sin y + \cos t$ için $y$'de bir Lipschitz sabiti bulun. $y' = f(t, y)$, $y(0) = 0$ probleminin $[0, 2]$ üzerinde bir çözümü var mıdır?

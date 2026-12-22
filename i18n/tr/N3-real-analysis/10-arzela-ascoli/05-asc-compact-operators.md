@@ -1,12 +1,12 @@
 ---
 title: Kompakt operatörler
 source: content/N3-real-analysis/10-arzela-ascoli/05-asc-compact-operators.md
-source_hash: "d850e83a"
+source_hash: "debc1617"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:nsp-operators kısmındaki integral operatörü, $C[a, b]$ uzayının birim yuvarındaki her $f$ fonksiyonunu, ortak bir süreklilik modülü olan bir $Tf$ fonksiyonuna gönderir. Böylece görüntüler eş sürekli bir aile oluşturur ve Arzelà-Ascoli teoremi görüntüler kümesini göreli kompakt yapar. Bu kısım, böyle doğrusal dönüşümlere bir ad verir ve integral operatörlerinin bu özelliğe sahip olduğunu ispatlar.
+@sec:nsp-operators kısmındaki integral operatörü, $C[a, b]$ uzayının birim yuvarını sınırlı ve eş sürekli bir aileye gönderir. Bu aile, Arzelà-Ascoli teoremi gereğince göreli kompakttır. Bu kısım, böyle doğrusal dönüşümlere bir ad verir ve integral operatörlerinin bu özelliğe sahip olduğunu ispatlar.
 
 ::: definition def:asc-compact-operator (Kompakt operatör)
 $V$ ve $W$ normlu uzaylar olsun ve $B = \{ x \in V : \lVert x \rVert \le 1 \}$, $V$'nin kapalı birim yuvarı olsun. $T(B)$ kümesi $W$ içinde göreli kompakt ise $T \colon V \to W$ doğrusal dönüşümüne **kompakt operatör** (compact operator) denir.
@@ -38,7 +38,7 @@ $$ |Tf(x) - Tf(x')| \le \int_a^b |k(x, y) - k(x', y)| \, |f(y)| \, dy \le (b - a
 $\delta$ sayısı $f$'ye bağlı değildir, bu yüzden $T(B)$ düzgün eş süreklidir. @thm:asc-arzela-ascoli gereğince $T(B)$, $C[a, b]$ içinde göreli kompakttır.
 :::
 
-İspat yalnızca $|f| \le 1$ koşulunu ve $k(x, \cdot) f$ fonksiyonlarının integrallerini kullanır. Bu yüzden aynı ispat, N1 anlamında integrallenebilir olan sınırlı $f$ fonksiyonları için de işler. İspat, $T$'nin, $|f| \le 1$ olan sınırlı integrallenebilir fonksiyonları $C[a, b]$ içinde göreli kompakt bir kümeye gönderdiğini gösterir. Pürüzlü fonksiyonların görüntüleri pürüzsüzdür; @fig:asc-integral-operator bunu şu çekirdek için gösteriyor:
+İspat yalnızca $|f| \le 1$ koşulunu ve $k(x, \cdot) f$ fonksiyonlarının integrallerini kullanır. Bu yüzden ispat, $T$'nin, $|f| \le 1$ olan ve N1 anlamında integrallenebilen sınırlı fonksiyonları $C[a, b]$ içinde göreli kompakt bir kümeye gönderdiğini gösterir. Pürüzlü fonksiyonların görüntüleri pürüzsüzdür; @fig:asc-integral-operator bunu şu çekirdek için gösteriyor:
 $$ k(x, y) = \min(x, y) - xy \qquad (0 \le x, y \le 1) . $$
 Bu çekirdek için $u = Tf$ fonksiyonu, $u(0) = u(1) = 0$ koşuluyla $-u'' = f$ denklemini çözer. $s_n(y)$, $\sin(n \pi y)$'nin işareti olsun; bu, $n$ parçalı bir kare dalgadır. $s_n$ fonksiyonlarından herhangi ikisi bir noktada $2$ kadar farklıdır, bu yüzden $(s_n)$'nin hiçbir alt dizisi düzgün yakınsamaz. $T s_n$ görüntüleri pürüzsüzdür, maksimumları $1/(8n^2)$'dir ve $0$'a düzgün yakınsarlar.
 

@@ -1,7 +1,7 @@
 ---
 title: Skalerlerin genişletilmesi
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "e2caa024"
+source_hash: "22f760af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

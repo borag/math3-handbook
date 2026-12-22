@@ -1,12 +1,12 @@
 ---
 title: Öklid sınıflandırması
 source: content/G2-classical-geometry/06-conics-quadrics/03-cnq-euclidean.md
-source_hash: "aa13a1a8"
+source_hash: "7da0bc2b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A1 içindeki @ex:sym-ellipse örneğinde bir dönme, $5x^2 + 4xy + 2y^2 = 6$ denklemini $xy$ terimi olmayan bir elipse dönüştürür. Orada koniğin merkezi $0$ noktasındaydı. Şimdi doğrusal terimlere de izin veriyoruz, böylece konik düzlemin herhangi bir yerinde olabilir ve hiç merkezi olmayabilir. Düzlemin bir izometrisi, $R$ ortogonal bir matris olmak üzere $x \mapsto R x + t$ biçimindedir (@thm:ipl-affine). Bir koniğin matrisleri, $M = R$ alınarak @eq:cnq-change ile değişir.
+A1 içindeki @ex:sym-ellipse örneğinde bir dönme, $5x^2 + 4xy + 2y^2 = 6$ denklemini $xy$ terimi olmayan bir elipse dönüştürür. Orada koniğin merkezi $0$ noktasındaydı. Şimdi doğrusal terimlere de izin veriyoruz. Düzlemin bir izometrisi, $R$ ortogonal bir matris olmak üzere $x \mapsto R x + t$ biçimindedir (@thm:ipl-affine). Bir koniğin matrisleri, $M = R$ alınarak @eq:cnq-change ile değişir.
 
 ::: theorem thm:cnq-euclidean-normal-form (Öklid normal biçimi)
 Her $q$ koniği için, sıfırdan farklı bir çarpandan sonra $q$'yu aşağıdaki koniklerden birine taşıyan bir izometri vardır. Burada $a \ge b > 0$ ve $p > 0$'dır.

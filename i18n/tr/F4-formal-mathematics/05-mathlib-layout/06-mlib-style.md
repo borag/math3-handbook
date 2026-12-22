@@ -1,12 +1,12 @@
 ---
 title: Stil ve linter'lar
 source: content/F4-formal-mathematics/05-mathlib-layout/06-mlib-style.md
-source_hash: "cb679aa3"
+source_hash: "810f6b06"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yüzlerce kişinin yazdığı 2.4 milyon satırlık bir kütüphane, ancak tek bir stili varsa okunabilir kalır. Mathlib'in bir stil kılavuzu vardır ve kurallarının çoğu, her pull request üzerinde çalışan *linter* adlı programlarla denetlenir. Bazı linter'lar siz yazarken çalışır, bazıları ise `#lint` komutuyla istek üzerine çalışır. Bu kısım, Mathlib okurunun ilk karşılaştığı kuralları gösterir.
+Yüzlerce kişinin yazdığı 2.4 milyon satırlık bir kütüphane, ancak tek bir stili varsa okunabilir kalır. Mathlib'in bir stil kılavuzu vardır ve kurallarının çoğu, her pull request üzerinde çalışan *linter* adlı programlarla denetlenir. Bazı linter'lar siz yazarken çalışır, bazıları ise `#lint` komutuyla istek üzerine çalışır.
 
 ## Biçim kuralları
 
@@ -127,7 +127,7 @@ Tarih, eski adın ne zaman kaldırılabileceğini söyler. Mathlib'in yeni bir s
 
 Mathlib her olguyu bir kez, en genel biçimiyle, önermenin anlamlı olduğu en alttaki dosyada belirtir. `a < b → a ≤ b` olgusu, her ön sıralama için `le_of_lt` teoremidir ve `Order` klasöründedir. `ℕ` için bir, `ℤ` için bir, `ℝ` için bir teorem yoktur. `h : (2 : ℝ) < 3` olan bir kullanıcı `h.le` yazar ve Bölüm 4'teki tip sınıfı örnekleri `ℝ` için ön sıralamayı bulur. Bir olgunun iki kopyası, onlar üzerine kurulan teoremleri bölerdi ve her kullanıcı ikisini de bilmek zorunda kalırdı.
 
-Bir gözden geçiren, yeni bir teorem için şunu sorar: bu teorem kütüphanede zaten var mı, belki daha genel bir biçimde? Dosyası, ona ihtiyaç duyan bütün dosyalar için yeterince altta mı? Gerekenden fazlasını içe aktarıyor mu? Son soru, `assert_not_exists` komutunun (Kısım 5.3) nedenidir.
+Bir gözden geçiren, yeni bir teorem için şunu sorar: bu teorem kütüphanede zaten var mı, belki daha genel bir biçimde? Dosyası, ona ihtiyaç duyan bütün dosyalar için yeterince altta mı? Gerekenden fazlasını içe aktarıyor mu?
 
 ::: check chk:mlib-style
 1. `#lint` neden uyarı değil de hata bildirir?

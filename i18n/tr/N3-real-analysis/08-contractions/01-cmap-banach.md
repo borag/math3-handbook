@@ -1,7 +1,7 @@
 ---
 title: Büzülme dönüşümleri ve sabit nokta teoremi
 source: content/N3-real-analysis/08-contractions/01-cmap-banach.md
-source_hash: "9d51e966"
+source_hash: "df5fca65"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Böyle bir $L$ sayısına $f$'nin bir büzülme sabiti denir.
 ::: lean def:cmap-contraction
 :::
 
-Büzülme dönüşümü, sabiti $1$'den küçük olan bir Lipschitz dönüşümüdür (@def:mcont-lipschitz), bu yüzden süreklidir. @fig:cmap-shrinking-images içinde düzlemin bir büzülme dönüşümü bir daireyi daha küçük bir daireye, sonra yine daha küçüğüne götürür ve görüntüler tek bir noktada toplanır.
+Büzülme dönüşümü, sabiti $1$'den küçük olan bir Lipschitz dönüşümüdür (@def:mcont-lipschitz), bu yüzden süreklidir. @fig:cmap-shrinking-images içinde bir dairenin, düzlemin bir büzülme dönüşümü altındaki görüntüleri küçülür ve tek bir noktada toplanır.
 
 ::: figure fig:cmap-shrinking-images {fig=n3-cmap-shrinking-images width=0.55}
 Bir $D$ dairesi ve $f$ dönüşümü altındaki $f(D), \dots, f^5(D)$ görüntüleri. $f$, düzlemi orijin etrafında $40^\circ$ döndürür, $0.6$ çarpanıyla küçültür ve sonra $(1, 0.4)$ vektörüyle öteler. Yarıçaplar her adımda $0.6$ çarpanıyla küçülür ve daireler $f$'nin $p$ sabit noktasında toplanır.
@@ -58,7 +58,7 @@ olur ve yinelemeler $n \ge 1$ için $d(x_n, p) \le \dfrac{L}{1 - L} \, d(x_{n-1}
 ::: lean prop:cmap-a-posteriori
 :::
 
-@eq:cmap-distance-bound sınırı, yinelemeler üzerindeki sınırdan daha fazlasını söyler. $f$'nin yalnızca az hareket ettirdiği bir nokta sabit noktaya yakındır. Bu yüzden $d(x, f(x))$ değerinin büyüklüğü, kaynağı ne olursa olsun her yaklaşık çözümü test eder.
+@eq:cmap-distance-bound gereğince, $f$'nin yalnızca az hareket ettirdiği bir nokta sabit noktaya yakındır. Bu yüzden $d(x, f(x))$ değeri, kaynağı ne olursa olsun her yaklaşık çözümü test eder.
 
 ## Aralık durumu
 
@@ -86,7 +86,7 @@ $L < 1$ çarpanı bütün nokta çiftleri için aynı olmalıdır. $f$'nin her u
 $\mathbb{R}$ üzerinde $f(x) = \sqrt{x^2 + 1}$ olsun. Türevi $x/\sqrt{x^2 + 1}$'in büyüklüğü $1$'den küçüktür, bu yüzden ortalama değer teoremi $x \ne y$ için $|f(x) - f(y)| < |x - y|$ verir. Ama her $x$ için $f(x) > |x| \ge x$ olduğundan $f$'nin sabit noktası yoktur. $x$ ve $y$ sonsuza ıraksarken $|f(x) - f(y)|/|x - y|$ oranı $1$'e yakınsar, bu yüzden $L < 1$ olan hiçbir sabit işe yaramaz.
 :::
 
-@sec:cmap-beyond, kompakt bir uzayda $d(f(x), f(y)) < d(x, y)$ gibi daha zayıf bir koşulun yeterli olduğunu gösterir. Bölüm 6, $[0, 1]$'in kendi içine giden her sürekli dönüşümü için uzaklıklarla ilgili hiçbir koşul olmadan bir sabit nokta buldu (@ex:mcon-fixed-point). O ispat ne tekliği ne de noktayı bulma yöntemini verir. Büzülme ilkesi ikisini de verir, bir hata sınırını da.
+@sec:cmap-beyond, kompakt bir uzayda $d(f(x), f(y)) < d(x, y)$ gibi daha zayıf bir koşulun yeterli olduğunu gösterir.
 
 ::: check chk:cmap-banach
 1. $f(x) = x/2 + 1$, $\mathbb{R}$'nin bir büzülme dönüşümü müdür? Sabit noktasını ve $f^n(0)$ değerini bulun.

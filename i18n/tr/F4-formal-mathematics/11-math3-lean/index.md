@@ -1,7 +1,7 @@
 ---
 title: math3-lean nasıl kurulur, kitaba nasıl bağlanır ve nasıl denetlenir
 source: content/F4-formal-mathematics/11-math3-lean/index.md
-source_hash: "708a7b00"
+source_hash: "0a062d9a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,8 +11,6 @@ Bu serinin ciltleri tanımlarını ve teoremlerini Markdown ile yazar, bunları 
 ::: figure fig:m3l-opening {fig=f4-m3l-opening width=1.0}
 El kitabı ile math3-lean arasındaki üç bağ. Solda, A1 Doğrusal Cebir'in etiketleri, Markdown içinde göründükleri gibi. Sağda, aynı etiketleri taşıyan Lean bildirimleri. `bookexport` programı bağları `book.json` içinde toplar ve el kitabının `EDITION` dosyası, kitabın kullandığı math3-lean commit'ini sabitler. Bütün adlar bu commit'ten gelir.
 :::
-
-Kısım 11.1 kütüphanelerin düzenini gösterir. Kısım 11.2 bir bağı ve onu kuran `book` özniteliğini tanımlar. Kısım 11.3 her değişiklikte çalışan denetimleri verir. Kısım 11.4 araç zincirinin sabitlenmesini ve Mathlib'in yeni bir sürümünün neleri bozduğunu açıklar. Kısım 11.5 bir önermeyi ve bir alıştırmayı kitaptan Lean'e ve geri izler.
 
 ## Hedefler
 

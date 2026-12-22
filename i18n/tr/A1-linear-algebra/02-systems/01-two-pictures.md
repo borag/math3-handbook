@@ -1,7 +1,7 @@
 ---
 title: İki resim
 source: content/A1-linear-algebra/02-systems/01-two-pictures.md
-source_hash: "cbf939a0"
+source_hash: "e1f465f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

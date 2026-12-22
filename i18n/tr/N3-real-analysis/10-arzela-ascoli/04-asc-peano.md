@@ -1,12 +1,12 @@
 ---
 title: Peano varlık teoremi
 source: content/N3-real-analysis/10-arzela-ascoli/04-asc-peano.md
-source_hash: "690f194a"
+source_hash: "9e64d648"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Picard ve Lindelöf teoremi (@thm:cmap-picard-local), $f$ fonksiyonu $y$ değişkeninde bir Lipschitz koşulunu sağladığında $y' = f(t, y)$ denklemini çözer. Bu koşul olmasa da $f$ sürekli olduğunda bir çözüm vardır. Teklik bozulabilir, bu yüzden hiçbir büzülme dönüşümü çözümü bulamaz. İspat bunun yerine adımları gittikçe küçülen Euler çokgenlerini alır ve yakınsak bir alt dizi çıkarmak için Arzelà ve Ascoli teoremini kullanır.
+Picard ve Lindelöf teoremi (@thm:cmap-picard-local), $f$ fonksiyonu $y$ değişkeninde bir Lipschitz koşulunu sağladığında $y' = f(t, y)$ denklemini çözer. Bu koşul olmasa da $f$ sürekli olduğunda bir çözüm vardır. Teklik bozulabilir, bu yüzden hiçbir büzülme dönüşümü çözümü bulamaz.
 
 Tek bir gerçek denklemle çalışırız. $\alpha, r > 0$ olsun ve $f$ fonksiyonu şu dikdörtgen üzerinde sürekli olsun:
 $$ R = [a, a + \alpha] \times [y_0 - r, y_0 + r] . $$ {#eq:asc-rectangle}
@@ -29,7 +29,7 @@ $$ \varphi_m(t) = y_0 + \int_a^t g_m(s) \, ds \qquad (t \in J) . $$ {#eq:asc-eul
 $i$ üzerinden tümevarımla $|y_i - y_0| \le M(t_i - a)$ olduğunu gösteririz. Bu $i = 0$ için doğrudur. $i < m$ için doğruysa $|y_i - y_0| \le Mh \le r$ olur, yani $(t_i, y_i) \in R$ ve $|f(t_i, y_i)| \le M$ olur. O zaman @eq:asc-euler-step, $|y_{i+1} - y_0| \le M(t_i - a) + M\tau = M(t_{i+1} - a)$ verir. Böylece her doğru parçasının eğimi $f(t_i, y_i)$ olur ve mutlak değeri en çok $M$'dir. Bu, @eq:asc-euler-lipschitz eşitsizliğini ve $|\varphi_m(t) - y_0| \le M(t - a)$ sınırını verir. $g_m$ fonksiyonu, her doğru parçası üzerinde $\varphi_m$'nin eğimidir. Bu da @eq:asc-euler-integral eşitliğini verir.
 :::
 
-@fig:asc-euler-polygons, bir denklem için dört Euler çokgenini gösteriyor. Adım küçüldükçe çokgenler çözüme yaklaşır ve hepsinin eğimleri en çok $\tfrac54$'tür.
+@fig:asc-euler-polygons, bir denklem için dört Euler çokgenini gösteriyor.
 
 ::: figure fig:asc-euler-polygons {fig=n3-asc-euler-polygons width=0.62}
 $[0, 3]$ üzerinde $y' = t - y^2$, $y(0) = 1$ denkleminin $m = 2, 4, 8$ ve $16$ adımlı Euler çokgenleri ve siyah çizilmiş çözüm. Çokgenler $1.375$, $1.559$, $1.639$ ve $1.636$ değerlerinde biter, çözüm $1.633$ değerinde biter. Hepsinin eğimleri en çok $\tfrac54$'tür, bu yüzden eş sürekli bir aile oluştururlar.
@@ -53,7 +53,7 @@ $$ \varphi(t) = y_0 + \int_a^t f(s, \varphi(s)) \, ds \qquad (t \in J) . $$
 İntegrand süreklidir, dolayısıyla @lem:ode-integral-equation gereğince $\varphi$ problemi çözer.
 :::
 
-İspat, alt dizi için ne bir formül ne de bir hız verir. Çözüm tek olduğunda alt diziye gerek yoktur.
+Çözüm tek olduğunda alt diziye gerek yoktur.
 
 ::: corollary cor:asc-euler-convergence (Euler yöntemi yakınsar)
 @thm:asc-peano içindeki problemin $J$ üzerinde, değerleri $[y_0 - r, y_0 + r]$ içinde olan tek bir $y$ çözümü varsa, $\varphi_m$ dizisinin tamamı $J$ üzerinde $y$'ye düzgün yakınsar.
@@ -81,7 +81,7 @@ $y' = \sqrt{|y|}$, $y(0) = 0$ problemi. (a) $c_1 \in \{ 0, -1, -2 \}$ ve $c_2 \i
 
 ## Bir program
 
-İspat bir program önerir. Program adımı tekrar tekrar yarıya böler, @lem:asc-euler-polygons içindeki sınırları kontrol eder ve ardışık çokgenler arasındaki uzaklığı bildirir.
+İspat bir program önerir.
 
 ::: algorithm alg:asc-euler-polygon (Adımı yarıya bölünen Euler çokgenleri)
 1. girdi: $f$, $b - a \le r/M$ olan $[a, b]$ aralığı, $y_0$ değeri, $r$ ve $M$ sınırları, ilk adım sayısı $m_0$ ve düzey sayısı

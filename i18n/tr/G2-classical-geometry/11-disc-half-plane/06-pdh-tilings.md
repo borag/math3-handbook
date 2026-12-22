@@ -1,7 +1,7 @@
 ---
 title: Horosikller ve döşemeler
 source: content/G2-classical-geometry/11-disc-half-plane/06-pdh-tilings.md
-source_hash: "c51a0db7"
+source_hash: "3c5345d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $$0 = -\cos \frac{\pi}{p} \cos \theta + \sin \frac{\pi}{p} \sin \theta \cosh R,$
 dolayısıyla $\cot \theta = \tan(\pi/p) \cosh R = \cot(\pi/q)$ ve $\theta = \pi/q$ olur. Demek ki çokgenin açıları $2\pi/q$'dur. $0$ etrafında $2\pi/p$ kadar dönmeler ve kenarlarına göre yansımalar bir izometri grubu üretir. Poincaré'nin çokgen teoremi [@poincare1882; @ratcliffe2019], çokgenin bu grup altındaki görüntülerinin $\mathbb{D}$'yi kapladığını ve yalnızca kenarlarda ve köşelerde buluştuğunu gösterir. Bu teoremi burada ispatlamıyoruz. @fig:pdh-opening içindeki resim $\{7, 3\}$ durumunu gösterir.
 :::
 
-$\{7, 3\}$ için formül $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$ verir, yani $R \approx 0.621$ olur ve köşeler $|z| = \tanh(R/2) \approx 0.301$ çemberi üzerindedir. Her karonun alanı $5\pi - 14\pi/3 = \pi/3$'tür. Aynı açı sayımı kürede $1/p + 1/q > 1/2$ koşulunu ve beş Platon cismini verir; düzlemde $1/p + 1/q = 1/2$ koşulu $\{3, 6\}$, $\{4, 4\}$ ve $\{6, 3\}$ döşemelerini verir. Hiperbolik düzlemde ise sonsuz sayıda döşeme vardır: $1/p + 1/q < 1/2$ koşulunu sağlayan her çift için bir tane.
+$\{7, 3\}$ için formül $\cosh R = \cot(\pi/7) \cot(\pi/3) \approx 1.199$ verir, yani $R \approx 0.621$ olur ve köşeler $|z| = \tanh(R/2) \approx 0.301$ çemberi üzerindedir. Her karonun alanı $5\pi - 14\pi/3 = \pi/3$'tür. Düzlemde aynı açı sayımı $1/p + 1/q = 1/2$ koşulunu ve $\{3, 6\}$, $\{4, 4\}$ ve $\{6, 3\}$ biçimindeki üç döşemeyi verir.
 
 ## Modüler döşeme {#sec:pdh-complex link=N5}
 
@@ -82,7 +82,7 @@ $s_2 s_1(z) = z + 1$ ve $s_3 s_1(z) = -1/z$ çarpımlarının matrisleri tam say
 Açıları $\pi/2$, $\pi/3$ ve $0$ olan $\Delta$ üçgeni (vurgulu) ve onun kenarlara göre yansımalar altındaki görüntüleriyle $\mathbb{U}$'nun döşenmesi. Her karonun alanı $\pi/6$'dır.
 :::
 
-Karmaşık analiz, disk modeliyle başka bir yönden buluşur. $\mathbb{D}$'nin holomorf birebir örten dönüşümleri @thm:conf-disc-automorphisms teoremindeki dönüşümlerdir ve bunlar, @thm:pdh-disc-isometries teoremindeki izometrilerden yönü koruyanlardır. @def:conf-hyperbolic-distance tanımındaki uzaklık bizim uzaklığımızdır, çünkü $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$ olur. O zaman Schwarz-Pick lemması (@thm:conf-schwarz-pick), $\mathbb{D}$'yi kendi içine götüren holomorf bir dönüşümün hiperbolik uzaklığı artırmadığını söyler.
+$\mathbb{D}$'nin holomorf birebir örten dönüşümleri @thm:conf-disc-automorphisms teoremindeki dönüşümlerdir ve bunlar, @thm:pdh-disc-isometries teoremindeki izometrilerden yönü koruyanlardır. @def:conf-hyperbolic-distance tanımındaki uzaklık bizim uzaklığımızdır, çünkü $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$ olur. O zaman Schwarz-Pick lemması (@thm:conf-schwarz-pick), $\mathbb{D}$'yi kendi içine götüren holomorf bir dönüşümün hiperbolik uzaklığı artırmadığını söyler.
 
 ::: check chk:pdh-tilings
 1. $\mathbb{U}$ içinde merkezi $0$ olan ve $i$'den geçen horosikli bulun.

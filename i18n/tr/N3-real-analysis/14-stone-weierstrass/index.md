@@ -1,7 +1,7 @@
 ---
 title: Stone-Weierstrass teoremi
 source: content/N3-real-analysis/14-stone-weierstrass/index.md
-source_hash: "1e7c4023"
+source_hash: "03bf97c3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hangi sürekli fonksiyonlara polinomlarla yaklaşılabilir ve bu hangi uzaylarda
 $[-1, 1]$ üzerinde $|x|$ fonksiyonu (gri) ve $n = 1$, $2$ ve $3$ için $p_n(x^2)$ polinomları. Dereceleri $2$, $4$ ve $8$'dir. Burada $p_n$, $[0, 1]$ üzerinde $\sqrt t$'ye yaklaşan N1 polinomlarıdır. En büyük hatalar $0.5$, $0.2590$ ve $0.1761$'dir ve sırasıyla $x = \pm 1$, $x = \pm 0.539$ ve $x = \pm 0.376$ noktalarında oluşur.
 :::
 
-Marshall Stone 1937'de bu fikri, herhangi bir kompakt metrik uzay $K$ hakkında bir teoreme dönüştürdü. $K$ üzerindeki sürekli fonksiyonlardan oluşan, toplamlar, çarpımlar ve skaler katlar altında kapalı bir küme, noktaları ayırır ve hiçbir noktada sıfır olmazsa $C(K)$ içinde yoğundur. İspat, fonksiyonların maksimumlarını ve minimumlarını elde etmek için $|x|$'i, bunlardan sonlu tanesinin yetmesi için de kompaktlığı kullanır. Teorem, çok değişkenli polinomları, çember üzerindeki trigonometrik polinomları ve başka pek çok fonksiyon cebirini kapsar.
+Marshall Stone 1937'de bu fikri, herhangi bir kompakt metrik uzay $K$ hakkında bir teoreme dönüştürdü. $K$ üzerindeki sürekli fonksiyonlardan oluşan, toplamlar, çarpımlar ve skaler katlar altında kapalı bir küme, noktaları ayırır ve hiçbir noktada sıfır olmazsa $C(K)$ içinde yoğundur. İspat, fonksiyonların maksimumlarını ve minimumlarını elde etmek için $|x|$'i, bunlardan sonlu tanesinin yetmesi için de kompaktlığı kullanır.
 
 Bölümün son kısmı daha keskin bir soru sorar. Sabit bir $n$ derecesi için $f$'ye en yakın polinom hangisidir? Chebyshev 1854'te yanıtladı: en iyi polinomun hatası, en büyük mutlak değerini sırayla işaret değiştirerek $n + 2$ kez alır. Bu, Chebyshev polinomlarına ve en iyi yaklaşımı hesaplayan Remez değiş tokuş algoritmasına götürür. Bölüm, kitaba geriye dönük bir bakışla biter.
 

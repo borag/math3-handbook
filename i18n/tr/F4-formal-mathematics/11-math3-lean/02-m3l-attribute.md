@@ -1,12 +1,12 @@
 ---
 title: book özniteliği
 source: content/F4-formal-mathematics/11-math3-lean/02-m3l-attribute.md
-source_hash: "658cccff"
+source_hash: "f17b0e79"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kitaptaki bir önerme ile math3-lean içindeki bir bildirim tek bir dizgide buluşur: önermenin etiketinde. Bu kısım bunu kesin biçimde anlatır.
+Kitaptaki bir önerme ile math3-lean içindeki bir bildirim tek bir dizgide buluşur: önermenin etiketinde.
 
 ## Bağlar
 

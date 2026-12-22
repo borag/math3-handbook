@@ -1,12 +1,12 @@
 ---
 title: Yapılandırılmış ispatlar
 source: content/F4-formal-mathematics/03-tactic-and-term-proofs/06-tac-structure.md
-source_hash: "719ceeb7"
+source_hash: "260fa6fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-On satırlık bir ispat bir liste gibi okunabilir. Elli satırlık bir ispatın ise bir yapıya ihtiyacı vardır: okuyucu hangi olguların hangi sırayla ispatlandığını ve her durumun nerede bittiğini görebilmelidir. Lean'in bunun için araçları vardır ve bunlar kâğıt üzerindeki bir ispatın kullandığı araçların aynısıdır: adlandırılmış adımlar, hedefin indirgenmesi ve durumlar. Bu kısım bu araçları ve Mathlib'in izlediği yerleşim kurallarını gösteriyor.
+On satırlık bir ispat bir liste gibi okunabilir. Elli satırlık bir ispatın ise bir yapıya ihtiyacı vardır: okuyucu hangi olguların hangi sırayla ispatlandığını ve her durumun nerede bittiğini görebilmelidir. Lean'in bunun için araçları vardır ve bunlar kâğıt üzerindeki bir ispatın kullandığı araçların aynısıdır: adlandırılmış adımlar, hedefin indirgenmesi ve durumlar.
 
 ## Adlandırılmış adımlar: have ve suffices
 
@@ -123,8 +123,6 @@ Mathlib ispatlar için bir üslup izler ve kuralları uzun bir ispatı okumayı 
 - İspatın sonradan kullandığı her hipotez için bir ad; bu ad hipotezin göründüğü yerde verilir: `intro`, `obtain`, `case` ya da `have` içinde.
 - Okuyucunun bilmesi gereken her olgu için tipiyle bir `have`, hedefin indirgenmesi ispatın fikriyse `suffices`.
 - Bitmiş bir ispatta `show_term` ya da `exact?` bırakılmaz.
-
-Bu kurallara uyan bir ispat, uymayan bir ispattan birkaç satır daha uzundur. Ama her satır tek bir şey söyler ve infoview yalnızca bir adımı denetlemek için gerekir, ispatın ne yaptığını anlamak için değil.
 
 ::: check chk:tac-structure
 1. Yukarıdaki `suffices` ispatını, `suffices` yerine `have` kullanarak yeniden yazın.

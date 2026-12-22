@@ -1,7 +1,7 @@
 ---
 title: Evirtim grubu
 source: content/G2-classical-geometry/11-disc-half-plane/02-pdh-inversive-group.md
-source_hash: "8e45c58f"
+source_hash: "0fc83d38"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bütün genelleştirilmiş çemberlere göre evirtimlerin ürettiği, $\mathbb{C
 
 Düzlemin her izometrisi yansımaların çarpımı olduğundan (@thm:ipl-three-reflections), grup düzlemin her izometrisini içerir. Grup, $k > 0$ olmak üzere her $z \mapsto k z$ homotetisini de içerir, çünkü
 $$\iota_{0,\sqrt{k}}(\iota_{0,1}(z)) = \frac{k}{\overline{1 / \overline{z}}} = k z.$$
-Dolayısıyla grup bütün benzerlik dönüşümlerini ve benzerlik dönüşümü olmayan birçok dönüşümü içerir.
+Dolayısıyla grup bütün benzerlik dönüşümlerini içerir.
 
 ## İki evirtim
 
@@ -36,7 +36,7 @@ $$\frac{a z + b}{c z + d} = \frac{a}{c} - \frac{ad - bc}{c} \cdot \frac{1}{cz + 
 ve bu, önce bir benzerlik dönüşümü, sonra $w \mapsto 1/w$, sonra yine bir benzerlik dönüşümüdür. Bir anti-Möbius dönüşümü, $z \mapsto \overline{z}$ yansımasından sonra uygulanan bir Möbius dönüşümüdür. @thm:pdh-inversion-angles gereğince her evirtim yönü ters çevirir, bu yüzden çift sayıda evirtimin çarpımı yönü korur.
 :::
 
-Düzlemin izometrileri arasında yön koruyanlar ve yön değiştirenler olduğu gibi, evirtim grubunda da Möbius dönüşümlerinin alt grubunun iki yan kümesi vardır. Grubun her dönüşümü genelleştirilmiş çemberleri genelleştirilmiş çemberlere götürür (@thm:pdh-inversion-circles) ve açıları korur (@thm:pdh-inversion-angles).
+Grubun her dönüşümü genelleştirilmiş çemberleri genelleştirilmiş çemberlere götürür (@thm:pdh-inversion-circles) ve açıları korur (@thm:pdh-inversion-angles).
 
 ::: example ex:pdh-two-inversions (İki eş merkezli evirtim)
 Önce $|z| = 1$ çemberine, sonra $|z| = 2$ çemberine göre evirtim $z \mapsto 4 z$ verir. Önce $|z| = 1$ çemberine, sonra yansıması $z \mapsto 1 - \overline{z}$ olan $\operatorname{Re} z = 1/2$ doğrusuna göre evirtim $z \mapsto 1 - 1/z = (z - 1)/z$ verir. Bu dönüşümün matrisinin satırları $(1, -1)$ ve $(1, 0)$'dır ve izi $1$'dir. Küpü $-I$ olduğundan mertebesi $3$'tür ve $0$, $\infty$, $1$ noktalarını bir devir içinde permüte eder.

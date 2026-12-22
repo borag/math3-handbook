@@ -1,7 +1,7 @@
 ---
 title: Arzelà-Ascoli teoremi
 source: content/N3-real-analysis/10-arzela-ascoli/03-asc-theorem.md
-source_hash: "ec6035a9"
+source_hash: "ef40877b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $S_1 \supseteq S_2 \supseteq S_3 \supseteq \cdots$ olacak şekilde sonsuz indis 
 $n_k$, $S_k$ kümesinin $k$. elemanı olsun. $S_{k+1} \subseteq S_k$ olduğundan, $S_k$ kümesinin $k$. elemanı $S_{k+1}$ kümesinin $k$. elemanından büyük değildir ve bu eleman onun $(k+1)$. elemanından küçüktür. Yani $n_k < n_{k+1}$. $j$ sabit olsun. $k \ge j$ için $n_k \in S_k \subseteq S_j$ olur. Yani $(n_k)_{k \ge j}$, $S_j$ içinde artan bir dizidir ve $(f_{n_k}(d_j))_{k \ge j}$ yakınsak bir dizinin alt dizisidir. Yakınsar.
 :::
 
-@fig:asc-diagonal seçimi gösteriyor. $k$. satır $S_k$ kümesini sıralar, her satır üstündeki satırın bir parçasıdır ve alt dizi köşegen boyunca iner.
+@fig:asc-diagonal seçimi gösteriyor.
 
 ::: figure fig:asc-diagonal {fig=n3-asc-diagonal width=0.75}
 $S_k = \{ 2^k j - 1 : j \ge 1 \}$ kümeleriyle köşegen yöntemi. $k$. satır boyunca değerler $d_1, \dots, d_k$ noktalarında yakınsar. $k$. satırın daire içine alınmış $k$. elemanı, köşegen alt dizisinin $1, 7, 23, 63, 159, \dots$ indislerini verir. $k$. yerden itibaren bu indisler $k$. satırda yer alır, bu yüzden değerler her $d_k$ noktasında yakınsar.
@@ -64,7 +64,7 @@ $$ |f_n(x) - f_k(x)| \le |f_n(x) - f_n(d_i)| + |f_n(d_i) - f_k(d_i)| + |f_k(d_i)
 Yani $(f_n)$, $C(K)$ içinde bir Cauchy dizisidir. Bu uzay tamdır (@thm:nsp-ck-banach), bu yüzden dizi bu uzayda yakınsar.
 :::
 
-@fig:asc-grid-proof, @eq:asc-three-steps ile verilen üç adımı gösteriyor. İlk ve son adım eş süreklilik sayesinde küçüktür, ortadaki adım ise sonlu çoklukta $d_i$ noktasında küçüktür.
+@fig:asc-grid-proof, @eq:asc-three-steps ile verilen üç adımı gösteriyor.
 
 ::: figure fig:asc-grid-proof {fig=n3-asc-grid-proof width=0.65}
 @lem:asc-dense-convergence ispatı. $d_1, \dots, d_5$ noktaları çevresindeki $\delta$ yarıçaplı aralıklar, eksenin altındaki çubukların gösterdiği gibi $[0, 1]$ aralığını örter. $f_n$ ve $f_m$ fonksiyonları her $d_i$ noktasında birbirine yakındır. $d_5$ yakınındaki bir $x$ noktasında kesikli çizgiler $f_n(x)$ değerini $f_n(d_5)$ değerine, sonra $f_m(d_5)$ değerine, sonra $f_m(x)$ değerine bağlar. Her adım $\varepsilon/3$'ten kısadır.
@@ -97,7 +97,7 @@ Son iddia için, kompakt bir küme kapalı ve göreli kompakttır. 2. maddeyi sa
 ::: lean thm:asc-arzela-ascoli
 :::
 
-İspatın 1. maddeden 2. maddeye geçen kısmı, $C(K)$ içindeki göreli kompakt bir kümenin düzgün eş sürekli bile olduğunu gösterir. @prop:asc-uniform-bound sayesinde 2. ve 3. maddeler doğrudan da denktir. Teorem ve ispatı, $\mathbb{R}^m$ üzerindeki bir $|\cdot|$ normu için $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ normuyla $K \to \mathbb{R}^m$ dönüşümleri için de geçerlidir. Tek değişiklik, @prop:asc-diagonal ispatında @thm:bolzano-weierstrass yerine @prop:cpt-rm-sequential kullanılmasıdır.
+Teorem ve ispatı, $\mathbb{R}^m$ üzerindeki bir $|\cdot|$ normu için $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ normuyla $K \to \mathbb{R}^m$ dönüşümleri için de geçerlidir. Tek değişiklik, @prop:asc-diagonal ispatında @thm:bolzano-weierstrass yerine @prop:cpt-rm-sequential kullanılmasıdır.
 
 ::: example ex:asc-compact-sets (Fonksiyonların kompakt kümeleri)
 1. $L, R \ge 0$ olsun. $|f(a)| \le R$ olan ve bütün $x, x'$ için $|f(x) - f(x')| \le L|x - x'|$ koşulunu sağlayan $f \in C[a, b]$ fonksiyonlarının kümesi kompakttır. @prop:asc-lipschitz-family gereğince eş süreklidir ve $|f(x)| \le R + L(b - a)$ olduğundan sınırlıdır. Kapalıdır, çünkü düzgün limitler iki eşitsizliği de korur.
@@ -105,7 +105,7 @@ Son iddia için, kompakt bir küme kapalı ve göreli kompakttır. 2. maddeyi sa
 3. $C[0, 1]$ uzayının kapalı birim yuvarı kapalı ve sınırlıdır ama eş sürekli değildir, çünkü $x^n$ fonksiyonlarını içerir (@ex:asc-equicontinuous). Yani @cor:nsp-compact-ball sonucunun söylediği gibi kompakt değildir.
 :::
 
-Bölüm girişindeki @fig:asc-opening iki durumu da gösteriyor. $\sin(nx)$ fonksiyonlarının ortak bir $\delta$ değeri yoktur ve hiçbir alt dizi düzgün yakınsamaz. $\sin(x + n)$ fonksiyonlarının eğimleri en çok $1$'dir, bu yüzden teoremin söylediği gibi bir alt dizi yakınsar.
+@fig:asc-opening iki durumu da gösteriyor: $\sin(nx)$ fonksiyonlarının ortak bir $\delta$ değeri yoktur, $\sin(x + n)$ fonksiyonlarının ise eğimleri en çok $1$'dir, bu yüzden bir alt dizi yakınsar.
 
 ::: pitfall
 Teorem kompakt bir $K$ uzayı ister. $\mathbb{R}$ üzerinde $f$, $[0, 1]$ dışında sıfır olan, $f(\tfrac12) = 1$ olan ve eğimleri en çok $2$ olan sürekli bir fonksiyon olsun. Ötelemeleri $f_n(x) = f(x - 2n)$, @thm:nsp-ck-banach içindeki $C_b(\mathbb{R})$ uzayında sınırlı ve düzgün eş sürekli bir aile oluşturur. Ama $n \ne m$ için $\lVert f_n - f_m \rVert_\infty = 1$ olur, bu yüzden hiçbir alt dizi düzgün yakınsamaz. Tümsekler sonsuza kaçar ve onları hiçbir sonlu nokta kümesi kontrol edemez.

@@ -1,12 +1,12 @@
 ---
 title: Verilere bağımlılık
 source: content/N3-real-analysis/08-contractions/05-cmap-parameters.md
-source_hash: "671416f3"
+source_hash: "337b0057"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir denklemin verileri nadiren tam olarak bilinir. Ölçülmüş bir başlangıç değeri, yuvarlanmış bir katsayı ya da bir bilgisayar adımı denklemi biraz değiştirir. Yararlı bir varlık teoremi, bu durumda çözümün de yalnızca biraz değiştiğini söylemelidir. Bir büzülme dönüşümü için bu, sonsal sınırdan neredeyse bedavaya gelir.
+Bir denklemin verileri nadiren tam olarak bilinir. Bu yüzden yararlı bir varlık teoremi, verilerdeki küçük bir değişikliğin çözümü de yalnızca biraz değiştirdiğini söylemelidir. Bir büzülme dönüşümü için bu, sonsal sınırdan neredeyse bedavaya gelir.
 
 ::: proposition prop:cmap-parameter (Bir parametreye bağlı sabit noktalar)
 $X$ boş olmayan bir tam metrik uzay, $P$ bir metrik uzay ve $f \colon X \times P \to X$ olsun. $0 \le L < 1$ olsun ve şunları varsayalım:
@@ -26,7 +26,7 @@ $p(\mu)$ sabit noktası @thm:cmap-banach gereğince vardır. @eq:cmap-distance-b
 ::: lean prop:cmap-parameter
 :::
 
-Önerme, bütün parametreler için ortak bir $L$ sabiti gerektirir. Bu sabit olmazsa sabit nokta sıçrayabilir. $[0, 1]$ üzerinde $x \mapsto \mu x$ dönüşümünün sabit noktası, $0 \le \mu < 1$ için $0$'dır. $\mu = 1$ için ise her nokta sabittir.
+Bütün parametreler için ortak bir $L$ sabiti olmazsa sabit nokta sıçrayabilir. $[0, 1]$ üzerinde $x \mapsto \mu x$ dönüşümünün sabit noktası, $0 \le \mu < 1$ için $0$'dır. $\mu = 1$ için ise her nokta sabittir.
 
 ## Başlangıç değerleri ve sağ taraflar
 

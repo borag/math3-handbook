@@ -1,7 +1,7 @@
 ---
 title: Homojen koordinatlar
 source: content/G2-classical-geometry/08-projective-plane/02-rpp-homogeneous.md
-source_hash: "1a6817ba"
+source_hash: "1401dfc0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $z \ne 0$ olan $[x : y : z]$ noktalarının, $z = 1$ olan tek bir temsilcisi var
 $\mathbf{P}^2(F)$'nin $z \ne 0$ **afin harita**sı (affine chart), $(x, y) \mapsto [x : y : 1]$ ile verilen $F^2 \to \mathbf{P}^2(F)$ dönüşümüdür. Görüntüsü, $z = 0$ doğrusunun tümleyenidir; bu doğru haritanın sonsuzdaki doğrusudur. $x \ne 0$ ve $y \ne 0$ haritaları aynı biçimde tanımlanır.
 :::
 
-Harita, $F^2$'nin $ax + by + c = 0$ doğrusunu $[a : b : c]$ doğrusunun içine gönderir; bu doğrunun sonsuzdaki doğru üzerinde bir noktası daha vardır: $[b : -a : 0]$. $F^2$'nin paralel doğrularının $(a, b)$ çiftleri orantılıdır, bu yüzden bu noktayı paylaşırlar. Böylece $\mathbf{P}^2(F)$ düzlemi, $F^2$'nin @def:rpp-point-at-infinity tanımındaki genişletilmiş düzlemidir. Bir noktanın en az bir koordinatı sıfırdan farklı olduğundan üç harita $\mathbf{P}^2(F)$'yi örter. Her nokta, bir haritanın sonlu kısmında yer alır. Bu yüzden $\mathbf{P}^2(F)$'nin hiçbir noktası özel değildir.
+Harita, $F^2$'nin $ax + by + c = 0$ doğrusunu $[a : b : c]$ doğrusunun içine gönderir; bu doğrunun sonsuzdaki doğru üzerinde bir noktası daha vardır: $[b : -a : 0]$. $F^2$'nin paralel doğrularının $(a, b)$ çiftleri orantılıdır, bu yüzden bu noktayı paylaşırlar. Böylece $\mathbf{P}^2(F)$ düzlemi, $F^2$'nin @def:rpp-point-at-infinity tanımındaki genişletilmiş düzlemidir. Bir noktanın en az bir koordinatı sıfırdan farklı olduğundan üç harita $\mathbf{P}^2(F)$'yi örter, bu yüzden $\mathbf{P}^2(F)$'nin hiçbir noktası özel değildir.
 
 ::: example ex:rpp-chart-change (İki haritada bir konik)
 $z \ne 0$ haritasında $xy = 1$ hiperbolünün homojen denklemi $xy = z^2$'dir. Hiperbol $z = 0$ doğrusunu $xy = 0$ olan yerde, yani $[1 : 0 : 0]$ ve $[0 : 1 : 0]$ noktalarında keser. Bunlar, iki asimptotunun sonsuzdaki noktalarıdır. $x \ne 0$ haritasında, $x = 1$ alınınca aynı eğri $y = z^2$'dir; $(y, z) = (0, 0)$ noktasından geçen bir paraboldür.

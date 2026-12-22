@@ -1,7 +1,7 @@
 ---
 title: Uzunluk, alan ve çemberler
 source: content/G2-classical-geometry/11-disc-half-plane/05-pdh-metric.md
-source_hash: "565b27dd"
+source_hash: "95d7a5a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$L(\gamma) = \int_a^b \frac{\sqrt{x'^2 + y'^2}}{y} \, dt \ \ge\ \int_a^b \frac{
 İlk adımda eşitlik için $x' = 0$ gerekir, yani $\gamma$ sanal eksende kalır. İkinci adımda eşitlik için $y' \ge 0$ gerekir, yani $\gamma$ doğru parçası boyunca bir kez yukarı çıkar.
 :::
 
-Demek ki, kürede büyük çemberler gibi, hiperbolik düzlemin doğruları da onun jeodezikleridir ve @def:hyb-distance tanımındaki uzaklık en kısa eğrinin uzunluğudur.
+Demek ki, kürede büyük çemberler gibi, hiperbolik düzlemin doğruları da onun jeodezikleridir.
 
 ## Alan
 
@@ -55,7 +55,7 @@ $$\operatorname{area}(ABC) = (\pi - \alpha - (\beta + \delta)) - (\pi - (\pi - \
 $C$ ideal ise hemen ilk durumu kullanın. $A$ ideal, $B$ ve $C$ ideal değilse köşeleri yeniden adlandırın.
 :::
 
-İlk durumda $e^{i\beta}$ köşesindeki açı $\beta$'dır. $e^{i\beta}$ noktasına giden yarıçap çembere diktir, düşey kenar da gerçek eksene diktir. Dolayısıyla kenar ile çember arasındaki açı, yarıçap ile gerçek eksen arasındaki açıya eşittir. Teorem Bölüm 10'un sorusunu yanıtlar: bir küresel üçgenin fazlalığı onun alanı olduğu gibi (@thm:sph-girard), bir üçgenin eksikliği de onun alanıdır. İki durumda da bir üçgenin alanı sınırlıdır; burada $\pi$ ile.
+İlk durumda $e^{i\beta}$ köşesindeki açı $\beta$'dır. $e^{i\beta}$ noktasına giden yarıçap çembere diktir, düşey kenar da gerçek eksene diktir. Dolayısıyla kenar ile çember arasındaki açı, yarıçap ile gerçek eksen arasındaki açıya eşittir. Teorem Bölüm 10'un sorusunu yanıtlar: bir küresel üçgenin fazlalığı onun alanı olduğu gibi (@thm:sph-girard), bir üçgenin eksikliği de onun alanıdır.
 
 ## Çemberler
 
@@ -82,7 +82,7 @@ Merkezi $\mathbb{D}$ içinde $0$'a koyun ve $s = \tanh(r/2)$ olsun. $2 \tanh(r/2
 $$\int_0^{2\pi} \int_0^s \frac{4 t \, dt}{(1 - t^2)^2} \, d\theta = 4 \pi \left( \frac{1}{1 - s^2} - 1 \right) = \frac{4 \pi s^2}{1 - s^2} = 4 \pi \sinh^2 (r/2).$$
 :::
 
-Küçük $r$ için bu değerler, Öklid değerleri olan $2 \pi r$ ve $\pi r^2$'ye yakındır. Büyük $r$ için ikisi de $\pi e^r$ gibi büyür: bir hiperbolik diskin çevresi ve alanı üstel olarak büyür; kürede ise bunlar sınırlıdır, düzlemde de $r$ ve $r^2$ gibi büyür. @fig:pdh-opening içindeki resmin karolarının birim çemberin yakınındaki alanı bu kadar hızlı doldurmasının nedeni budur.
+Küçük $r$ için bu değerler, Öklid değerleri olan $2 \pi r$ ve $\pi r^2$'ye yakındır. Büyük $r$ için ikisi de $\pi e^r$ gibi büyür: bir hiperbolik diskin çevresi ve alanı üstel olarak büyür; kürede ise bunlar sınırlıdır, düzlemde de $r$ ve $r^2$ gibi büyür.
 
 ::: check chk:pdh-metric
 1. $\mathbb{U}$ içinde $i$ noktasından $1 + i$ noktasına giden yatay doğru parçasının hiperbolik uzunluğunu bulun ve $d(i, 1 + i)$ ile karşılaştırın.

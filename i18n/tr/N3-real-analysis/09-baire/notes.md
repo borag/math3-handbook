@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/N3-real-analysis/09-baire/notes.md
-source_hash: "6dc0536e"
+source_hash: "06293365"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Karl Weierstrass, hiçbir noktada türevi olmayan sürekli fonksiyonunu 18 Temmuz 1872'de Berlin Akademisi'ne sundu. Fonksiyonu kendisi yayımlamadı. Paul du Bois-Reymond fonksiyonu ve ispatı 1875'te, fonksiyonları küçük aralıklardaki davranışlarına göre sınıflandıran bir makalede yayımladı [@duboisreymond1875]. @prop:baire-weierstrass-function önermesinin ispatı, $b$ bir tek tam sayı olmak üzere $ab > 1 + \tfrac{3\pi}{2}$ koşuluyla Weierstrass'ın ispatıdır. Teiji Takagi, testere dişi dalgalarından oluşan daha basit örneği 1903'te iki sayfalık bir notta verdi [@takagi1903]. Pieter Allaart ve Kiko Kawamura bu fonksiyon üzerine sonraki çalışmaları derler [@allaart2012]. Godfrey Harold Hardy, fazladan koşulu 1916'da kaldırdı: $ab \ge 1$ olduğu her durumda $W$'nin sonlu türevi olmadığını ve $W$'nin @exr:baire-holder alıştırmasındaki sınırı sağladığını ispatladı [@hardy1916].
+Karl Weierstrass, hiçbir noktada türevi olmayan sürekli fonksiyonunu 18 Temmuz 1872'de Berlin Akademisi'ne sundu. Fonksiyonu kendisi yayımlamadı. Paul du Bois-Reymond fonksiyonu ve ispatı 1875'te yayımladı [@duboisreymond1875]. @prop:baire-weierstrass-function önermesinin ispatı, $b$ bir tek tam sayı olmak üzere $ab > 1 + \tfrac{3\pi}{2}$ koşuluyla Weierstrass'ın ispatıdır. Teiji Takagi, testere dişi dalgalarından oluşan daha basit örneği 1903'te iki sayfalık bir notta verdi [@takagi1903]. Pieter Allaart ve Kiko Kawamura bu fonksiyon üzerine sonraki çalışmaları derler [@allaart2012]. Godfrey Harold Hardy, fazladan koşulu 1916'da kaldırdı: $ab \ge 1$ olduğu her durumda $W$'nin sonlu türevi olmadığını ve $W$'nin @exr:baire-holder alıştırmasındaki sınırı sağladığını ispatladı [@hardy1916].
 
 Bölümün teoreminin iki kaynağı vardır. William Fogg Osgood, 1897'de bir aralığın her noktasında yakınsayan bir sürekli fonksiyonlar dizisinin bir alt aralıkta sınırlı olduğunu ispatladı. İspatında teoremin gerçek doğru için bir biçimini kullandı [@osgood1897]. René Baire, teoremi $\mathbb{R}^n$ için 1899 tarihli tezinde ispatladı. Birinci ve ikinci kategoriden kümelere adlarını verdi, sürekli fonksiyonların limitlerini inceledi, @thm:baire-class-one teoremini ve @exr:baire-class-one-closed alıştırmasının karşıtını ispatladı [@baire1899]. Vito Volterra, 1881'de Pisa'da öğrenciyken, doğru üzerinde her rasyonel noktada sürekli ve her irrasyonel noktada süreksiz bir fonksiyon olmadığını göstermişti (@cor:baire-no-rational-continuity) [@oconnor2013v].
 

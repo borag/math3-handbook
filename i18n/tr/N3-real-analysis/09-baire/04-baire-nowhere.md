@@ -1,7 +1,7 @@
 ---
 title: Hiçbir yerde türevlenemeyen fonksiyonlar
 source: content/N3-real-analysis/09-baire/04-baire-nowhere.md
-source_hash: "0a6c212c"
+source_hash: "5697de3b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ (-1)^{\alpha_m} \frac{W(y_m) - W(x)}{y_m - x} > c \, (ab)^m , \qquad (-1)^{\a
 $W$'nin $x$ noktasında sonlu bir $L$ türevi olsaydı, iki fark bölümü de $L$'ye yakınsardı ve farkları $0$'a yakınsardı. @eq:baire-weierstrass-quotients gereğince farklarının mutlak değeri $2c (ab)^m \to \infty$ değerinden büyüktür. Yani $W$'nin $x$ noktasında sonlu türevi yoktur.
 :::
 
-$a = \tfrac12$ için koşul $b \ge 13$ gerektirir. Hardy 1916'da, $0 < a < 1$, $b > 1$ ve $ab \ge 1$ olduğu her durumda $W$'nin hiçbir noktada sonlu türevi olmadığını ispatladı [@hardy1916]. Onun ispatı daha uzundur. Bölümün açılış resmindeki $\sum 2^{-k} \cos(3^k \pi x)$ fonksiyonunu da kapsar; bu fonksiyon için $ab = \tfrac32$'dir.
+$a = \tfrac12$ için koşul $b \ge 13$ gerektirir. Hardy 1916'da, $0 < a < 1$, $b > 1$ ve $ab \ge 1$ olduğu her durumda $W$'nin hiçbir noktada sonlu türevi olmadığını ispatladı [@hardy1916]. Teoremi, bölümün açılış resmindeki $\sum 2^{-k} \cos(3^k \pi x)$ fonksiyonunu da kapsar; bu fonksiyon için $ab = \tfrac32$'dir.
 
 ## Sürekli fonksiyonların çoğunun türevi yoktur
 
@@ -83,7 +83,7 @@ Her $E_n$ kapalıdır ve içi boştur, bu yüzden hiçbir yerde yoğun olmayan b
 @thm:baire-nowhere-differentiable ispatındaki adım; $p(t) = 0.2 + 1.2 t - t^2$ (kesikli), $\varepsilon = 0.2$ ve $m = 12$. $g = p + \varepsilon s(12 t)$ fonksiyonu, $p$'nin üstündeki $0.1$ yüksekliğindeki şeridin içinde kalır. Eğimleri, $\pm 2.4$ ile $p$'nin büyüklüğü en çok $1.2$ olan bir eğiminin toplamıdır, bu yüzden her parçanın eğiminin büyüklüğü en az $1.2$'dir.
 :::
 
-Teorem, hiçbir yerde türevlenemeyen fonksiyonların var olduğunu, bir formül vermeden ispatlar. Ayrıca her sürekli fonksiyonun böyle fonksiyonların düzgün limiti olduğunu söyler. Tipik bir sürekli fonksiyonun resmi bir polinomun grafiğine değil, $W$'nin grafiğine benzer.
+Teorem, hiçbir yerde türevlenemeyen fonksiyonların var olduğunu, bir formül vermeden ispatlar. Tipik bir sürekli fonksiyonun resmi bir polinomun grafiğine değil, $W$'nin grafiğine benzer.
 
 ## Bilgisayarla fark bölümleri
 

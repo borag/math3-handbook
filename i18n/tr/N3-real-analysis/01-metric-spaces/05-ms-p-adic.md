@@ -1,12 +1,12 @@
 ---
 title: p-adik uzaklık
 source: content/N3-real-analysis/01-metric-spaces/05-ms-p-adic.md
-source_hash: "525c8818"
+source_hash: "fee1da5f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğru üzerinde iki tam sayı, farkları küçük olduğunda yakındır. Sayı teorisinde sıkça başka bir kavram kullanılır: iki tam sayı, farkları sabit bir $p$ asalının yüksek bir kuvvetine bölündüğünde yakındır. 10 tabanında 1984 ve 3984 sayıları son üç basamağında aynıdır, çünkü $10^3$ farklarını böler. 10'un yerine bir asal alınınca bu fikir, rasyonel sayılar üzerinde daha önceki hiçbirine benzemeyen bir metrik verir.
+Doğru üzerinde iki tam sayı, farkları küçük olduğunda yakındır. Sayı teorisinde sıkça başka bir kavram kullanılır: iki tam sayı, farkları sabit bir $p$ asalının yüksek bir kuvvetine bölündüğünde yakındır. 10 tabanında 1984 ve 3984 sayıları son üç basamağında aynıdır, çünkü $10^3$ farklarını böler. 10'un yerine bir asal alınınca bu fikir, rasyonel sayılar üzerinde bir metrik verir.
 
 ## p-adik değerleme ve mutlak değer
 
@@ -75,9 +75,9 @@ Metriği bir ultrametrik olan metrik uzaya **ultrametrik uzay** (ultrametric spa
 
 İki negatif olmayan sayının maksimumu toplamlarından büyük olamayacağı için ultrametrik eşitsizlik üçgen eşitsizliğini gerektirir. $\mathbb{Q}$ üzerindeki $p$-adik uzaklık bir ultrametriktir, ayrık metrik de öyledir: $x \ne z$ ise $y$, $x$'ten ya da $z$'den farklıdır ve sağdaki maksimum 1 olur. $\mathbb{R}$ üzerindeki olağan uzaklık ultrametrik değildir, çünkü $d(0, 2) = 2 > \max(d(0, 1), d(1, 2)) = 1$.
 
-Ultrametrik bir uzayın geometrisi, düzleme alışmış göze tuhaf gelir. Bu uzayda her üçgen ikizkenardır ve eşit iki kenar üçüncüden kısa değildir. Gerçekten, $x$, $y$, $z$ üç nokta olsun ve $d(x, y) \ne d(y, z)$ olsun, diyelim $d(x, y) < d(y, z)$. Ultrametrik eşitsizlik $d(x, z) \le d(y, z)$ verir. Ayrıca $d(y, z) \le \max(d(y, x), d(x, z))$ verir ve maksimum, $d(y, z)$'den küçük olan $d(x, y)$ olamaz. Böylece $d(y, z) \le d(x, z)$ olur ve $d(x, z) = d(y, z)$ çıkar. Üç kenardan ikisi her zaman eşittir, üçüncüsü ise daha uzun değildir.
+Ultrametrik bir uzayda her üçgen ikizkenardır ve eşit iki kenar üçüncüden kısa değildir. Gerçekten, $x$, $y$, $z$ üç nokta olsun ve $d(x, y) \ne d(y, z)$ olsun, diyelim $d(x, y) < d(y, z)$. Ultrametrik eşitsizlik $d(x, z) \le d(y, z)$ verir. Ayrıca $d(y, z) \le \max(d(y, x), d(x, z))$ verir ve maksimum, $d(y, z)$'den küçük olan $d(x, y)$ olamaz. Böylece $d(y, z) \le d(x, z)$ olur ve $d(x, z) = d(y, z)$ çıkar. Üç kenardan ikisi her zaman eşittir, üçüncüsü ise daha uzun değildir.
 
-Ultrametrik bir uzayın yuvarları daha da tuhaftır. Bir metrik uzayın bir $a$ noktası ve $r > 0$ için, @sec:ms-balls kısmında $B(a, r) = \{x \in X : d(a, x) < r\}$ kümesine $a$ merkezli, $r$ yarıçaplı açık yuvar, $d(a, x) \le r$ koşulunu sağlayan noktaların $\overline{B}(a, r)$ kümesine de $a$ merkezli, $r$ yarıçaplı kapalı yuvar denir.
+Bir metrik uzayın bir $a$ noktası ve $r > 0$ için, @sec:ms-balls kısmında $B(a, r) = \{x \in X : d(a, x) < r\}$ kümesine $a$ merkezli, $r$ yarıçaplı açık yuvar, $d(a, x) \le r$ koşulunu sağlayan noktaların $\overline{B}(a, r)$ kümesine de $a$ merkezli, $r$ yarıçaplı kapalı yuvar denir.
 
 ::: theorem thm:ms-ultrametric-balls (Ultrametrik uzayda yuvarlar)
 $(X, d)$ ultrametrik bir uzay olsun.

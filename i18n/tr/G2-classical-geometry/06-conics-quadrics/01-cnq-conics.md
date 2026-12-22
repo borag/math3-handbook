@@ -1,7 +1,7 @@
 ---
 title: Düzlemde konikler
 source: content/G2-classical-geometry/06-conics-quadrics/01-cnq-conics.md
-source_hash: "d4ec84f1"
+source_hash: "19425047"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ odağı $F$, doğrultmanı $d$ ve dış merkezliği $e$ olan koniktir.
 @def:cnq-conic-focus ile verilen konik, $e < 1$ ise bir elips, $e = 1$ ise bir parabol, $e > 1$ ise bir hiperboldür. $e$ sayısı koniğin [[eccentricity|dış merkezliğidir]].
 :::
 
-@fig:cnq-focus-directrix içindeki resim, aynı odak ve doğrultmanla her türden bir konik gösterir. Dış merkezlik, eğrinin çemberden ne kadar uzak olduğunu ölçer: küçük bir $e$ neredeyse yuvarlak bir elips, büyük bir $e$ ise kolları neredeyse düz olan bir hiperbol verir.
+@fig:cnq-focus-directrix içindeki resim, aynı odak ve doğrultmanla her türden bir konik gösterir.
 
 ::: figure fig:cnq-focus-directrix {fig=g2-cnq-focus-directrix}
 Odağı $F$ ve doğrultmanı $d$ olan üç konik. (a) $e = 1/2$ olan elips. (b) $e = 1$ olan parabol. (c) $e = 2$ olan hiperbol, iki koluyla birlikte. İşaretli her $P$ noktasında $PF$ doğru parçasının uzunluğu, $P$'den $d$'ye olan doğru parçasının uzunluğunun $e$ katıdır.
@@ -105,7 +105,7 @@ olur. Şimdi standart koordinatlarda $g(X) = x^2/a^2 + y^2/b^2 - 1$ olsun. $g(X)
 Madde 2 için $\ell$, $FPD$ açısının açıortayı olsun. $|PF| = |PD|$ olduğundan $\ell$'ye göre yansıma $F$ ile $D$'yi yer değiştirir. $X \in \ell$ ve $X \ne P$ için $|XF| = |XD| > \operatorname{dist}(X, d)$ bulunur, çünkü $XD$, $d$'ye dik değildir. Böylece ikinci dereceden bir polinom olan $q(X) = |XF|^2 - \operatorname{dist}(X, d)^2$, $\ell$ üzerinde $P$ dışında pozitiftir.
 :::
 
-Yani eliptik bir aynanın bir odağından çıkan ışık ışını öbür odağa gider ve parabolik bir aynanın eksenine paralel ışınlar odakta buluşur. @fig:cnq-reflective içindeki resim ikisini de gösterir. Bir çanak antenin, bir parabolün ekseni etrafında dönmesiyle oluşan yüzey olan paraboloit biçiminde olmasının nedeni budur. Hiperbolün de bir yansıma özelliği vardır (@exr:cnq-hyperbola-reflect).
+Yani eliptik bir aynanın bir odağından çıkan ışık ışını öbür odağa gider ve parabolik bir aynanın eksenine paralel ışınlar odakta buluşur. @fig:cnq-reflective içindeki resim ikisini de gösterir. Hiperbolün de bir yansıma özelliği vardır (@exr:cnq-hyperbola-reflect).
 
 ::: figure fig:cnq-reflective {fig=g2-cnq-reflective}
 Yansıma özelliği. (a) Bir elipsin $P$ noktasında teğet, $PF_1$ ve $PF_2$ ile eşit açılar yapar. (b) Bir parabolün $P$ noktasında teğet, $PF$ ile ve eksene paralel olarak $P$'ye gelen ışınla eşit açılar yapar.

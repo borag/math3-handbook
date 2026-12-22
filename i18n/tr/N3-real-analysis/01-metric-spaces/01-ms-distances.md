@@ -1,7 +1,7 @@
 ---
 title: Doğru üzerinde ve düzlemde uzaklıklar
 source: content/N3-real-analysis/01-metric-spaces/01-ms-distances.md
-source_hash: "bcdf82c0"
+source_hash: "8b8e427b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bir dolambaç olarak $d(x, z) \le d(x, y) + d(y, z)$ üçgen eşitsizliği. (a) 
 
 ## Düzlemde üç uzaklık
 
-Düzlemin bir noktası, gerçek sayıların $x = (x_1, x_2)$ ikilisidir. Düzlemin $x$ ve $y$ noktaları arasındaki uzaklığı ölçmenin doğal birkaç yolu vardır. Her yol, koordinatların $|x_1 - y_1|$ ve $|x_2 - y_2|$ farklarını birleştirir.
+Düzlemin bir noktası, gerçek sayıların $x = (x_1, x_2)$ ikilisidir. Aşağıdaki uzaklıkların her biri, $x$ ve $y$ noktalarının koordinatlarının $|x_1 - y_1|$ ve $|x_2 - y_2|$ farklarını birleştirir.
 
 [Öklid uzaklığı]{.idx}, Pisagor teoremine göre $x$'ten $y$'ye giden doğru parçasının uzunluğudur:
 $$ d_2(x, y) = \sqrt{(x_1 - y_1)^2 + (x_2 - y_2)^2} . $$
@@ -84,7 +84,7 @@ Aynı formüller, her $n$ için $\mathbb{R}^n$ üzerinde $n$ koordinat üzerinde
 
 ## Üç kural
 
-Şimdiye kadarki bütün uzaklıklar aynı üç kurala uyar. N1'de limitlerin tek olduğunu ya da yakınsak bir dizinin sınırlı olduğunu gösteren ispatlara doğrunun ya da düzlemin başka hiçbir özelliği girmedi. Bu yüzden bir sonraki kısım, herhangi bir küme üzerinde bir uzaklığın tanımı olarak bu üç kuralı alır, sonra düzlemden çok uzak örnekler bulur.
+Şimdiye kadarki bütün uzaklıklar aynı üç kurala uyar. N1'de limitlerin tek olduğunu ya da yakınsak bir dizinin sınırlı olduğunu gösteren ispatlara doğrunun ya da düzlemin başka hiçbir özelliği girmedi. Bu yüzden bir sonraki kısım, herhangi bir küme üzerinde bir uzaklığın tanımı olarak bu üç kuralı alır.
 
 ::: check chk:ms-distances
 1. Düzlemin $(-1, 3)$ ve $(2, -1)$ noktaları için $d_1$, $d_2$ ve $d_\infty$ değerlerini hesaplayın.

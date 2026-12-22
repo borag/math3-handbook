@@ -1,7 +1,7 @@
 ---
 title: Düzlem geometrilerinin hiyerarşisi
 source: content/G2-classical-geometry/12-erlangen/02-erl-hierarchy.md
-source_hash: "45a8dc98"
+source_hash: "7eb6d1e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ olur, her içerme öz içermedir ve $\mathrm{AGL}_2(\mathbb{R})$, $z = 0$ doğru
 Bir izometri, oranı $1$ olan bir benzerliktir. @prop:ipl-similarity-form gereğince bir benzerlik, $A$ ortogonal olmak üzere $x \mapsto kAx + b$ biçimindedir, yani $M = kA$ ile afindir. @prop:pmap-affine-maps gereğince afin dönüşümler, $z = 0$ doğrusunu kendi üzerine götüren projektif dönüşümlerin ta kendileridir ve haritada $x \mapsto Mx + t$ olarak etki ederler. $x \mapsto 2x$ dönüşümü bir benzerliktir ama izometri değildir. $(x, y) \mapsto (x + y, y)$ kayması afindir, ama $(1, 0)$ ve $(0, 1)$ birim vektörlerini uzunlukları $1$ ve $\sqrt{2}$ olan vektörlere götürür, bu yüzden benzerlik değildir. $[x : y : z] \mapsto [z : y : x]$ projektif dönüşümü $z = 0$ doğrusunu $x = 0$ doğrusuna taşır, bu yüzden afin değildir. Son olarak, bir grubun her $g$ elemanı için $f(g \cdot F) = f(F)$ ise bu eşitlik her alt grubun her $g$ elemanı için de geçerlidir.
 :::
 
-@fig:erl-hierarchy içindeki resim zinciri çizer. Yukarı çıktıkça grup büyür ve değişmezlerin listesi kısalır. Bu yüzden daha büyük bir grubun araçlarıyla ispatlanan bir teorem daha küçük her grubun da teoremidir. Pascal teoremi gibi bir projektif geometri teoremi afin düzlemde ve Öklid düzleminde de geçerlidir. Bir Öklid geometrisi teoremi ise bir afin geometri teoremi olmak zorunda değildir: bir afin dönüşümün korumadığı bir özellikten, örneğin dik açıdan söz edebilir.
+@fig:erl-hierarchy içindeki resim zinciri çizer. Daha büyük bir grubun araçlarıyla ispatlanan bir teorem daha küçük her grubun da teoremidir. Pascal teoremi gibi bir projektif geometri teoremi afin düzlemde ve Öklid düzleminde de geçerlidir. Bir Öklid geometrisi teoremi ise bir afin geometri teoremi olmak zorunda değildir: bir afin dönüşümün korumadığı bir özellikten, örneğin dik açıdan söz edebilir.
 
 ::: figure fig:erl-hierarchy {fig=g2-erl-hierarchy width=0.9}
 @thm:erl-hierarchy teoremindeki düzlem gruplarının zinciri; altta en küçük, üstte en büyük grup ve her grubun üstündekine eklediği değişmezler. Her ok bir grup içermesidir.

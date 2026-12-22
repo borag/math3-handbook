@@ -1,12 +1,12 @@
 ---
 title: Mathlib nedir
 source: content/F4-formal-mathematics/05-mathlib-layout/01-mlib-what.md
-source_hash: "7c1ab8b2"
+source_hash: "372a5788"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kütüphanesi olmayan bir ispat asistanı ispatları denetleyebilir, ama her kullanıcı önce gerçek sayıları tanımlamak, aritmetiğin yasalarını ispatlamak ve doğrusal cebiri baştan kurmak zorunda kalır. Kütüphane bu işi bir kez, bütün kullanıcılar için yapar.
+Kütüphanesi olmayan bir ispat asistanı ispatları denetleyebilir, ama her kullanıcı önce gerçek sayıları tanımlamak ve doğrusal cebiri baştan kurmak zorunda kalır. Kütüphane bu işi bir kez, bütün kullanıcılar için yapar.
 
 **Mathlib**, Lean 4'ün matematik kütüphanesidir. GitHub üzerinde tek bir depodur, gönüllülerden oluşan bir topluluk tarafından yazılır ve gözden geçirilir. Tanımları, ispatlarıyla birlikte teoremleri ve taktikleri içerir. Bu kitabın math3-lean projesi Mathlib'in sabit bir sürümüne, yani sabitlemeye bağlıdır: `v4.36.0` etiketi, 2026-11-16 tarihli `fc4f59e5` commit'i. Bu bölümdeki her sayı sabitlemede sayılmıştır.
 
@@ -56,7 +56,7 @@ Tek kütüphanenin bir bedeli ve bir yararı vardır. Bedel: her değişiklik 87
 
 ## Bir değişiklik nasıl girer
 
-Mathlib'e yapılan bir değişiklik @fig:mlib-review içindeki yolu izler. Yazar bir dal üzerinde çalışır ve GitHub'da bir pull request açar. Sürekli entegrasyon (CI) programı, değişiklikle birlikte bütün kütüphaneyi derler, Kısım 5.6'daki linter'ları ve testleri çalıştırır. Gözden geçirenler yorum yapar, yazar da onlar kabul edene kadar dalı değiştirir. Sonra bir bakımcı değişikliği onaylar. 2025'te Mathlib'in her biri bazı alanlardan sorumlu yaklaşık 30 bakımcısı vardı. Bakımcı olmayan bir gözden geçiren, birinden bakmasını istemek için “maintainer merge” yazabilir [@baanen2025]. Son adım, değişikliği güncel master dalının üzerinde yeniden derleyen ve yalnızca derleme başarılı olursa birleştiren bors adlı bir bottur.
+Mathlib'e yapılan bir değişiklik @fig:mlib-review içindeki yolu izler. Yazar bir dal üzerinde çalışır ve GitHub'da bir pull request açar. Sürekli entegrasyon (CI) programı, değişiklikle birlikte bütün kütüphaneyi derler, Kısım 5.6'daki linter'ları ve testleri çalıştırır. Gözden geçirenler yorum yapar, yazar da onlar kabul edene kadar dalı değiştirir. Sonra bir bakımcı değişikliği onaylar. 2025'te Mathlib'in her biri bazı alanlardan sorumlu yaklaşık 30 bakımcısı vardı [@baanen2025]. Son adım, değişikliği güncel master dalının üzerinde yeniden derleyen ve yalnızca derleme başarılı olursa birleştiren bors adlı bir bottur.
 
 ::: figure fig:mlib-review {fig=f4-mlib-review width=1.0}
 Mathlib'e yapılan bir değişikliğin yolu. CI, pull request'in her sürümünde kütüphaneyi derler, linter'ları ve testleri çalıştırır. Değişiklik isteği, yazarı dala geri gönderir. Bakımcı onayladıktan sonra bors botu değişikliği master'ın üzerinde bir kez daha derler ve birleştirir.
@@ -66,7 +66,7 @@ Mathlib'e yapılan bir değişikliğin yolu. CI, pull request'in her sürümünd
 
 ## Sabitleme
 
-Mathlib her gün değişir ve bugün kullandığınız bir lemma gelecek ay yeni bir ad alabilir. Bu yüzden bir proje, math3-lean'in sabitlemesinde olduğu gibi tek bir sürümü sabitler ve yeni bir sürüme kendi seçtiği zamanda geçer. Bu kitaptaki kod listeleri sabitlemede derlenir. Sonraki bir sürümde çoğu yine derlenir, diğerleri değişikliği adıyla belirten bir iletiyle hata verir (Kısım 5.6).
+Mathlib her gün değişir. Bu yüzden bir proje, math3-lean'in sabitlemesinde olduğu gibi tek bir sürümü sabitler ve yeni bir sürüme kendi seçtiği zamanda geçer. Bu kitaptaki kod listeleri sabitlemede derlenir. Sonraki bir sürümde çoğu yine derlenir, diğerleri değişikliği adıyla belirten bir iletiyle hata verir (Kısım 5.6).
 
 ::: check chk:mlib-what
 1. Bu kısımdaki program, `isInternalDetail` değeri doğru olan adları neden atlıyor?

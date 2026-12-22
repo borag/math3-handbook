@@ -1,7 +1,7 @@
 ---
 title: Afin sınıflandırma
 source: content/G2-classical-geometry/06-conics-quadrics/04-cnq-affine.md
-source_hash: "e968497a"
+source_hash: "10229ed6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,8 +33,6 @@ Tablodaki her konik köşegendir ya da köşegene yakındır ve imzaları doğru
 :::
 
 Bir koniğin türü determinantlardan kolayca bulunur. $\det A > 0$ ise konik bir elips, bir sanal elips ya da bir noktadır. $\det A < 0$ ise bir hiperbol ya da birbirini kesen iki doğrudur. $\det A = 0$ ise bir parabol ya da üç tür paralel doğrudan biridir. Her durumda $\det \hat A = 0$ koşulu, @prop:cnq-degenerate-det içindeki gibi dejenere koniği seçer. Yalnızca elips ile sanal elipsi ayırt etmek için imza gerekir ve bunu $a_{11} \det \hat A$ ifadesinin işareti yapar: elips için negatiftir.
-
-$\mathbb{C}$ üzerinde daha az tür vardır. Sıfırdan farklı her karmaşık sayı bir karedir, bu yüzden simetrik bir karmaşık matris $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$ matrisine kongrüenttir ve yalnızca rankı önemlidir. Elips, sanal elips ve hiperbol tek bir tür olur, çünkü üçünde de $\operatorname{rank} A = 2$ ve $\operatorname{rank} \hat A = 3$ olur. Mümkün her rank çiftine bir tane olmak üzere beş karmaşık tür vardır.
 
 ## Elipsler bir çemberin görüntüleridir
 

@@ -1,7 +1,7 @@
 ---
 title: Uzaklıkları koruyan dönüşümler
 source: content/N3-real-analysis/01-metric-spaces/07-ms-isometries.md
-source_hash: "26c1a31f"
+source_hash: "c9a081f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $Y$ üzerine örten bir izometrik gömmeye **izometri** (isometry) denir. $X$'te
 
 Bir izometrik gömme birebirdir: $f(x) = f(x')$ ise $d_X(x, x') = 0$ olur, yani $x = x'$. Bu yüzden bir izometri birebir örtendir ve tersi $Y$'den $X$ üzerine bir izometridir. İki izometrik gömmenin bileşkesi bir izometrik gömmedir. Bir metrik uzayın yalnızca metrik cinsinden ifade edilen her özelliği, örneğin sınırlı olmak ya da bir kümenin çapı, iki izometrik uzay için aynıdır.
 
-Bir $f \colon X \to Y$ izometrik gömmesi, $X$'i $Y$'nin $f(X)$ alt uzayının izometrik bir kopyası yapar. Bu yüzden yeni görünen bir uzay çoğu zaman, izometri farkıyla, bilinen bir uzayın alt uzayıdır. @exr:ms-kuratowski gereğince her metrik uzay, sınırlı fonksiyonların $B(X)$ uzayının bir alt uzayına izometriktir.
+Bir $f \colon X \to Y$ izometrik gömmesi, $X$'i $Y$'nin $f(X)$ alt uzayının izometrik bir kopyası yapar. @exr:ms-kuratowski gereğince her metrik uzay, sınırlı fonksiyonların $B(X)$ uzayının bir alt uzayına izometriktir.
 
 ## Doğrunun izometrileri
 
@@ -71,7 +71,7 @@ Karşılaştırma, @eq:ms-plane-comparison içindeki gibi, $a, b \ge 0$ olan her
 ::: lean prop:ms-product-metric
 :::
 
-Üç metrikten herhangi biriyle çarpım, her sabit $y_0 \in Y$ için $x \mapsto (x, y_0)$ dönüşümlerini $X$'in $X \times Y$ içine izometrik gömmeleri yapar. $X = Y = \mathbb{R}$ için üç çarpım metriği, düzlemin $d_1$, $d_2$ ve $d_\infty$ metrikleridir. Bu yöntem aynı formüllerle, yani $\sum a_i$, $(\sum a_i^2)^{1/2}$ ve $\max a_i$ ile $n$ çarpana genişler ve karşılaştırma $d_\infty \le d_2 \le d_1 \le n\, d_\infty$ olur.
+Üç metrikten herhangi biriyle çarpım, her sabit $y_0 \in Y$ için $x \mapsto (x, y_0)$ dönüşümlerini $X$'in $X \times Y$ içine izometrik gömmeleri yapar. Bu yöntem aynı formüllerle, yani $\sum a_i$, $(\sum a_i^2)^{1/2}$ ve $\max a_i$ ile $n$ çarpana genişler ve karşılaştırma $d_\infty \le d_2 \le d_1 \le n\, d_\infty$ olur.
 
 ## Bir çarpan farkıyla aynı yuvarlara sahip metrikler
 

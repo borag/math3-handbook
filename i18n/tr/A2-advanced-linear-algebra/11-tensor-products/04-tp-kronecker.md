@@ -1,7 +1,7 @@
 ---
 title: Dönüşümlerin tensör çarpımı ve Kronecker çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/04-tp-kronecker.md
-source_hash: "c3aaa615"
+source_hash: "2242d49a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

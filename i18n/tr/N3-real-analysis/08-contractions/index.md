@@ -1,7 +1,7 @@
 ---
 title: Büzülme dönüşümü ilkesi ve kullanımları
 source: content/N3-real-analysis/08-contractions/index.md
-source_hash: "889e90a3"
+source_hash: "60a9647f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $x_0 = 0$ noktasından başlayan $x_{n+1} = \cos x_n$ yinelemeleri. Dikey bir ad
 
 N1 bu yöntemi kapalı bir aralıkta ispatladı. İspat yalnızca uzaklığı ve doğrunun tamlığını kullandı, bu yüzden her tam metrik uzayda işe yarar. Bu, Banach'ın büzülme dönüşümü ilkesidir. Bölüm onu hata için iki sınırla ispatlar, sonra önceki bölümlerin tam uzaylarında uygular.
 
-Operatörlerin bir Banach uzayında bu ilke, $T$ küçük olduğunda $I - T$ operatörünü tersine çeviren Neumann serisini verir. $\mathbb{R}^n$ içinde doğrusal denklem sistemleri için Jacobi yinelemesini verir. $C[a, b]$ içinde integral denklemlerini ve onlarla birlikte $y' = f(t, y)$, $y(a) = y_0$ başlangıç değer problemini çözer. Ağırlıklı bir norm, integral operatörünü bütün aralıkta bir büzülme yapar, bu yüzden $f$, $y$ değişkenine göre bir Lipschitz fonksiyonu olduğu her yerde çözüm vardır. Aynı sınırlar, çözümün veriye sürekli bağlı olduğunu gösterir.
+Operatörlerin bir Banach uzayında bu ilke, $T$ küçük olduğunda $I - T$ operatörünü tersine çeviren Neumann serisini, $\mathbb{R}^n$ içinde ise doğrusal denklem sistemleri için Jacobi yinelemesini verir. $C[a, b]$ içinde integral denklemlerini ve onlarla birlikte $y' = f(t, y)$, $y(a) = y_0$ başlangıç değer problemini çözer. Ağırlıklı bir norm, integral operatörünü bütün aralıkta bir büzülme yapar, bu yüzden $f$, $y$ değişkenine göre bir Lipschitz fonksiyonu olduğu her yerde çözüm vardır. Aynı sınırlar, çözümün veriye sürekli bağlı olduğunu gösterir.
 
 Son uygulama kümeler üzerinedir. Tam bir uzayın boş olmayan kompakt kümeleri, Hausdorff uzaklığıyla tam bir uzay oluşturur. Sonlu bir büzülme ailesi bu uzayda tek bir büzülme gibi etki eder ve sabit noktası Cantor kümesi, Sierpiński üçgeni ya da bir eğrelti otu gibi bir fraktaldır. Bölüm, büzülmeden değil, kompaktlıktan ve bağlantılılıktan gelen sabit noktalarla biter.
 

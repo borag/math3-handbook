@@ -1,12 +1,12 @@
 ---
 title: Adlandırma kuralları
 source: content/F4-formal-mathematics/05-mathlib-layout/05-mlib-naming.md
-source_hash: "94b3ca29"
+source_hash: "6077d163"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hiç kimse 270 000 teoremin adını öğrenemez. Ama Mathlib'de bir teoremin adı, önermesinden sabit kurallarla türetilir. Bu yüzden hiç görmediğiniz bir adı çoğu zaman tahmin edebilir, bir önermeyi de addan okuyabilirsiniz. Bu kurallar adlandırma kurallarıdır.
+Mathlib'de bir teoremin adı, önermesinden sabit kurallarla türetilir. Bu yüzden hiç görmediğiniz bir adı çoğu zaman tahmin edebilir, bir önermeyi de addan okuyabilirsiniz.
 
 ::: definition def:mlib-naming-convention (Adlandırma kuralı) {lean="none: a rule for writers and reviewers, not a declaration"}
 Mathlib'in **adlandırma kuralları** (naming conventions), bir bildirime türünden ve önermesinden bir ad veren kurallardır. Bir teoremin adı `snake_case` ile yazılır. Ad, sonucundaki sembollerin sözcüklerinden soldan sağa okunarak oluşur. Bunların ardından `_of_` ve hipotezlerinin sözcükleri gelir.
@@ -23,7 +23,7 @@ Bir adın yazım biçimi, bildirimin ne tür bir şey olduğunu söyler.
 
 ## Semboller sözcük olarak
 
-Bir teoremin adında, önermenin her sembolü bir sözcüğe dönüşür. Tablo sık kullanılanları veriyor.
+Tablo, sık kullanılan sembollerin sözcüklerini veriyor.
 
 | Sembol | Sözcük | Sembol | Sözcük | Sembol | Sözcük |
 | --- | --- | --- | --- | --- | --- |

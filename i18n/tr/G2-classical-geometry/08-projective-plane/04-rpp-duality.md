@@ -1,7 +1,7 @@
 ---
 title: Dualite
 source: content/G2-classical-geometry/08-projective-plane/04-rpp-duality.md
-source_hash: "24af82ca"
+source_hash: "a4f1421f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\Pi^*$ içinde P1 aksiyomu, $\Pi$'nin birbirinden farklı iki doğrusunun tek b
 Şimdi $S$, aksiyomlardan ispatlanmış bir önerme olsun. Onun ispatı her projektif düzlemde, özellikle $\Pi^*$ içinde geçerlidir. $\Pi$'nin sözcükleriyle $\Pi^*$ içinde okunduğunda, $\Pi^*$ için $S$ önermesi, $\Pi$ için dual önermedir.
 :::
 
-Buna **projektif dualite** (projective duality) denir. Bir teoremin ispatı, dual teoremini de hiçbir ek çaba olmadan ispatlar. Afin düzlemde böyle bir ilke yoktur, çünkü iki noktanın her zaman bir doğrusu vardır, ama iki doğrunun bir noktası olmak zorunda değildir.
+Buna **projektif dualite** (projective duality) denir. Bir teoremin ispatı, dual teoremini de hiçbir ek çaba olmadan ispatlar.
 
 ::: example ex:rpp-dual-statements (Dual önermeler)
 1. P3'ün duali şudur: hiçbir üçü bir noktadan geçmeyen dört doğru vardır.
@@ -33,7 +33,7 @@ Buna **projektif dualite** (projective duality) denir. Bir teoremin ispatı, dua
 
 ## $\mathbf{P}^2(F)$'nin duali
 
-Bir cisim üzerindeki düzlemde dual yine aynı düzlemdir. $[x : y : z]$ noktası, $ax + by + cz = 0$ ise $[a : b : c]$ doğrusu üzerinde yer alır. İki üçlünün rolleri değişince bu koşul değişmez. Bu yüzden $[a : b : c]$ noktasını $[a : b : c]$ doğrusuna, $[a : b : c]$ doğrusunu da $[a : b : c]$ noktasına gönderen dönüşüm, $\mathbf{P}^2(F)^*$'dan $\mathbf{P}^2(F)$'ye bir izomorfizmadır. Doğrusal cebir diliyle bir doğru, $F^3$'ün boyutu $2$ olan bir $W$ alt uzayıdır. Bu alt uzay, $F^3$'ün [[dual-space]]ındaki sıfırdan farklı bir elemanın çekirdeğidir ve bu eleman bir skaler farkıyla tektir. Böylece $\mathbf{P}^2(F)$'nin doğruları, dual uzayın projektif uzayının noktalarıdır. @thm:rpp-join-meet bu simetriyi zaten göstermişti: aynı vektörel çarpım hem birleştirme doğrularını hem kesişim noktalarını bulur.
+Bir cisim üzerindeki düzlemde dual yine aynı düzlemdir. $[x : y : z]$ noktası, $ax + by + cz = 0$ ise $[a : b : c]$ doğrusu üzerinde yer alır. İki üçlünün rolleri değişince bu koşul değişmez. Bu yüzden $[a : b : c]$ noktasını $[a : b : c]$ doğrusuna, $[a : b : c]$ doğrusunu da $[a : b : c]$ noktasına gönderen dönüşüm, $\mathbf{P}^2(F)^*$'dan $\mathbf{P}^2(F)$'ye bir izomorfizmadır. Doğrusal cebir diliyle bir doğru, $F^3$'ün boyutu $2$ olan bir $W$ alt uzayıdır. Bu alt uzay, $F^3$'ün [[dual-space]]ındaki sıfırdan farklı bir elemanın çekirdeğidir ve bu eleman bir skaler farkıyla tektir. Böylece $\mathbf{P}^2(F)$'nin doğruları, dual uzayın projektif uzayının noktalarıdır.
 
 Böylece $\mathbf{P}^2(F)$ içinde noktalar ve doğrular hakkındaki her doğru önermenin duali, önerme aksiyomlardan fazlasını kullansa bile doğrudur. @cor:rpp-dual-desargues ilk uygulamadır.
 
