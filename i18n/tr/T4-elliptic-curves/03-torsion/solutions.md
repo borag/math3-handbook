@@ -29,7 +29,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tors-mazur
-1. @thm:tors-mazur gereğince mertebesi 11 olan nokta yoktur. Tablodaki $\mathbb{Z}/12\mathbb{Z}$ satırının gösterdiği gibi mertebe 12 ortaya çıkar. 2. $c = 0$ için $2P = (b, bc) = (b, 0)$ ve @prop:tors-tate-normal-form gereğince $-2P = (b, 0)$. Yani $2P = -2P$ ve $4P = O$. 3. Teorem burulma noktalarının tam sayı koordinatlı olduğunu söyler, tersini söylemez. Burada $y^2 = 25$, $D = 7803$'ü bölmez, bu yüzden teorem $(2, 5)$ noktasının sonsuz mertebeli olduğunu gösterir.
+1. @thm:tors-mazur gereğince mertebesi 11 olan nokta yoktur. Tablodaki $\mathbb{Z}/12\mathbb{Z}$ satırının gösterdiği gibi mertebe 12 ortaya çıkar. 2. $c = 0$ için $2P = (b, bc) = (b, 0)$ ve @prop:tors-tate-normal-form gereğince $-2P = (b, 0)$. Yani $2P = -2P$ ve $4P = O$. 3. Teorem burulma noktalarının tam sayı koordinatlı olduğunu söyler, karşıtını söylemez. Burada $y^2 = 25$, $D = 7803$'ü bölmez, bu yüzden teorem $(2, 5)$ noktasının sonsuz mertebeli olduğunu gösterir.
 :::
 
 ## Alıştırmalar

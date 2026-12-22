@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Nagell-Lutz teoremi, burulma noktalarının tam sayı koordinatlı olduğunu söyler. Bunun tersi geçersizdir ve bu kısım, tersin sekiz kez bozulduğu bir eğriyle başlar. Sonra konuyu çerçeveleyen iki sonluluk teoremini ifade eder: tam sayı koordinatlı noktalar için Siegel teoremi ve burulma için Mazur teoremi.
+Nagell-Lutz teoremi, burulma noktalarının tam sayı koordinatlı olduğunu söyler. Bunun karşıtı geçersizdir ve bu kısım, tersin sekiz kez bozulduğu bir eğriyle başlar. Sonra konuyu çerçeveleyen iki sonluluk teoremini ifade eder: tam sayı koordinatlı noktalar için Siegel teoremi ve burulma için Mazur teoremi.
 
 ## Sonsuz mertebeli tam sayı koordinatlı noktalar
 

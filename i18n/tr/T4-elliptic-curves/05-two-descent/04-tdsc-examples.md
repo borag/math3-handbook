@@ -14,7 +14,7 @@ bunlar $(-n^2, -n)$, $(n, 2n^2)$ ve $(-n, -2n)$ ikililerinden kareler atılarak 
 
 Kenarları rasyonel $a$, $b$, $c$ ve alanı $n = ab/2$ olan bir dik üçgen, $E_n$ üzerinde
 $$ (x, y) = \left( \frac{c^2}{4}, \; \frac{c(a^2 - b^2)}{8} \right) $$
-noktasını verir. Gerçekten $x^2 - n^2 = (c^4 - 4a^2b^2)/16 = (a^2 - b^2)^2/16$ olur, dolayısıyla $x^3 - n^2x = y^2$ sağlanır. Burada $a \neq b$ olur, çünkü aksi hâlde $c = a\sqrt{2}$ irrasyonel olurdu. Bu yüzden $y \neq 0$ olur. 3, 4, 5 üçgeni, $E_6$ üzerinde $(25/4, -35/8)$ noktasını verir. Bu, girişteki $2P$ noktasıdır. Bölüm 11 tersini ispatlar: $y \neq 0$ olan bir nokta bir üçgen verir.
+noktasını verir. Gerçekten $x^2 - n^2 = (c^4 - 4a^2b^2)/16 = (a^2 - b^2)^2/16$ olur, dolayısıyla $x^3 - n^2x = y^2$ sağlanır. Burada $a \neq b$ olur, çünkü aksi hâlde $c = a\sqrt{2}$ irrasyonel olurdu. Bu yüzden $y \neq 0$ olur. 3, 4, 5 üçgeni, $E_6$ üzerinde $(25/4, -35/8)$ noktasını verir. Bu, girişteki $2P$ noktasıdır. Bölüm 11 karşıtını ispatlar: $y \neq 0$ olan bir nokta bir üçgen verir.
 
 Demek ki $E_n(\mathbb{Q})$ yalnızca $O$, $T_1$, $T_2$, $T_3$ olmak üzere dört noktadan oluşuyorsa $n$ kongrüent değildir. $n = 1, 2, 3$ için burulma daha büyük değildir. $p = 7$ ve $p = 11$ asalları $2n$'yi bölmez ve $\#\tilde{E}_n(\mathbb{F}_7) = 8$, $\#\tilde{E}_n(\mathbb{F}_{11}) = 12$ olur. @thm:tors-reduction-injective gereğince burulmanın mertebesi 4'ü böler.
 
