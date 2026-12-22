@@ -1,14 +1,14 @@
 ---
 title: En iyi kestirici
 source: content/P1-probability/08-conditional-expectation/05-ce-best-predictor.md
-source_hash: "0bc8bdae"
+source_hash: "be0f0bc7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir $Y$ sayısını görmeden önce tahmin etmelisiniz ve hatanızın karesi kadar ödersiniz. Başka hiçbir şey bilmiyorsanız en iyi tahmin $c = \mathbb{E}[Y]$ sabitidir: @exr:exp-best-constant alıştırmasında $\mathbb{E}[(Y - c)^2] = \operatorname{Var}(Y) + (\mathbb{E}[Y] - c)^2$ olduğunu görmüştük ve bu değer $c = \mathbb{E}[Y]$ noktasında en küçüktür. Şimdi önce $X$'i gördüğünüzü ve tahmininizi ona bağlayabileceğinizi varsayın. Bu durumda tahmininiz, seçtiğiniz bir $h$ fonksiyonu için $h(X)$ olur. Hangi fonksiyon ortalama maliyeti $\mathbb{E}[(Y - h(X))^2]$ en küçük yapar?
 
-Her $\{X = x\}$ grubunda problem, koşullu dağılım için bilinen eski problemdir: en iyi sabit, koşullu ortalama $g(x) = \mathbb{E}[Y \mid X = x]$ değeridir. Demek ki en iyi fonksiyon $g$, en iyi tahmin de $\mathbb{E}[Y \mid X]$ olmalıdır. Bu kısım bunu ispatlar, sonra aynı olguyu doğrusal cebirden bir resim olarak gösterir.
+Her $\{X = x\}$ grubunda problem, koşullu dağılım için bilinen eski problemdir: en iyi sabit, koşullu ortalama $g(x) = \mathbb{E}[Y \mid X = x]$ değeridir. Demek ki en iyi fonksiyon $g$, en iyi tahmin de $\mathbb{E}[Y \mid X]$ olmalıdır. Bu kısım bunu ispatlar ve bir izdüşüm olarak çizer.
 
 ## Teorem
 
@@ -28,8 +28,6 @@ $$ \mathbb{E}\big[(Y - g(X)) \, k(X)\big] = \sum_x k(x) \sum_y (y - g(x)) \, p_{
 
 ::: lean thm:best-predictor
 :::
-
-İspatın ortadaki terimi, $Y - \mathbb{E}[Y \mid X]$ hatasının, sonlu ikinci momente sahip $X$'in her fonksiyonuyla korelasyonsuz olduğunu söyler.
 
 ## İzdüşüm resmi
 
@@ -64,7 +62,7 @@ Regresyon fonksiyonu bir doğrudur ve koşullu varyans $x$'e bağlı değildir. 
 $\rho = 0.6$ olan iki değişkenli normal bir çiftin koşullu ortalamalar doğrusu. 800 nokta, koşullu ortalamaların $y = 0.6x$ doğrusu (renkli) ve $y = x$ köşegeni (kesikli). $x = 1.5$ noktasında $Y$'nin koşullu yoğunluğu yan çizilmiştir: ortalaması $0.9$ ve standart sapması $0.8$ olan normal dağılım.
 :::
 
-$\rho$ eğimi mutlak değerce 1'den küçüktür. Ortalamadan 2 standart sapma uzun olan bir babanın oğlu ortalama olarak yalnızca $2\rho$ standart sapma uzundur. Galton bunu 1886'da ebeveynlerin ve çocukların boylarında gördü ve ona ortalamaya doğru regresyon adını verdi [@galton1886]. Bunun biyolojide bir nedene ihtiyacı yoktur: $|\rho| < 1$ ve eşit yayılımlı her çift için, öbür yönde de geçerlidir. En uzun oğulların babaları, ortalama olarak onlardan daha kısadır.
+$\rho$ eğimi mutlak değerce 1'den küçüktür. Ortalamadan 2 standart sapma uzun olan bir babanın oğlu ortalama olarak yalnızca $2\rho$ standart sapma uzundur. Galton buna ortalamaya doğru regresyon adını verdi [@galton1886]. Bunun biyolojide bir nedene ihtiyacı yoktur: $|\rho| < 1$ ve eşit yayılımlı her çift için, öbür yönde de geçerlidir. En uzun oğulların babaları, ortalama olarak onlardan daha kısadır.
 
 ## Çözümlü bir örnek: gürültülü bir ölçüm
 

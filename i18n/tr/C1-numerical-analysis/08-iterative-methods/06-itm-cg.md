@@ -1,12 +1,12 @@
 ---
 title: Eşlenik gradyanlar
 source: content/C1-numerical-analysis/08-iterative-methods/06-itm-cg.md
-source_hash: "75ffbff5"
+source_hash: "33eff785"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:itm-zigzag içinde eşlenik gradyanlar elipslerin merkezine iki adımda ulaşır, en dik iniş ise zikzak çizer. $n$ boyutta, kesin aritmetikte en çok $n$ adım gerekir ve Hestenes ile Stiefel yöntemi 1952'de doğrudan bir yöntem olarak sundu [@hestenes1952]. Büyük seyrek sistemlerde önemli olan, hatanın çoğu zaman $n$. adımdan çok önce küçülmesidir.
+$n$ boyutta eşlenik gradyanlar kesin aritmetikte en çok $n$ adım gerektirir ve Hestenes ile Stiefel yöntemi 1952'de doğrudan bir yöntem olarak sundu [@hestenes1952]. Büyük seyrek sistemlerde önemli olan, hatanın çoğu zaman $n$. adımdan çok önce küçülmesidir.
 
 ## Yöntem
 
@@ -46,7 +46,7 @@ Eşitlik, yukarıdaki hata tanımıyla birlikte @thm:nla-cg-optimal teoremidir. 
 $$ \lVert p(A) e_0 \rVert_A^{2} = \sum_i \lambda_i c_i^{2} p(\lambda_i)^{2} \le \max_i p(\lambda_i)^{2} \sum_i \lambda_i c_i^{2} = \max_i p(\lambda_i)^{2} \, \lVert e_0 \rVert_A^{2} . $$
 :::
 
-Demek ki eşlenik gradyanlar, özdeğerler üzerinde küçük olan ve $p(0) = 1$ koşulunu sağlayan en iyi polinom kadar iyidir. Yöntem bu polinomu kendi başına bulur: özdeğerleri bilmesi gerekmez. İlk sonuç, sonlu bitiştir.
+Demek ki eşlenik gradyanlar, özdeğerler üzerinde küçük olan ve $p(0) = 1$ koşulunu sağlayan en iyi polinom kadar iyidir. İlk sonuç, sonlu bitiştir.
 
 ::: corollary cor:itm-cg-distinct (Az sayıda farklı özdeğer)
 $A$ yalnızca $d$ farklı özdeğere $\mu_1, \dots, \mu_d$ sahipse, eşlenik gradyanlar kesin aritmetikte $x_d = x^{*}$ verir.

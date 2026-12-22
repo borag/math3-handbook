@@ -1,12 +1,12 @@
 ---
 title: Eliptik integraller ve aritmetik-geometrik ortalama
 source: content/N5-complex-analysis/13-elliptic/06-ell-integrals.md
-source_hash: "3a1fccac"
+source_hash: "267b5279"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tarihsel olarak ters problem önce geldi. Eliptik integraller bir elipsin uzunluğunda ve bir sarkacın hareketinde ortaya çıktı, eliptik fonksiyonlar da onların tersleri olarak bulundu. Bu kısım, $\wp$ fonksiyonunun bir eliptik integrali nasıl tersine çevirdiğini ve Gauss'un aritmetik-geometrik ortalamasının periyotları nasıl hesapladığını gösterir.
+Bu kısım, $\wp$ fonksiyonunun bir eliptik integrali nasıl tersine çevirdiğini ve Gauss'un aritmetik-geometrik ortalamasının periyotları nasıl hesapladığını gösterir.
 
 ## Bir integrali tersine çevirmek
 
@@ -14,13 +14,16 @@ Tarihsel olarak ters problem önce geldi. Eliptik integraller bir elipsin uzunlu
 $R$ iki değişkenli bir rasyonel fonksiyon ve $p$, kökleri farklı olan, derecesi $3$ ya da $4$ olan bir polinom olmak üzere, $\int R(t, \sqrt{p(t)}) \, dt$ biçimindeki bir integrale **eliptik integral** (elliptic integral) denir.
 :::
 
+::: lean def:ell-elliptic-integral
+:::
+
 @eq:conf-k içindeki $K$ integrali, $p(t) = (1 - t^2)(1 - k^2 t^2)$ ile bir örnektir. $t = \sin \varphi$ ile şu biçime gelir:
 $$ K(k) = \int_0^{\pi/2} \frac{d\varphi}{\sqrt{1 - k^2 \sin^2 \varphi}} , \qquad E(k) = \int_0^{\pi/2} \sqrt{1 - k^2 \sin^2 \varphi} \, d\varphi , $$ {#eq:ell-legendre-k}
-bunlar Legendre'ın gösteriminde birinci ve ikinci türden tam integrallerdir. $a \ge b$ olmak üzere $x = a \sin \varphi$, $y = b \cos \varphi$ elipsinin dış merkezliği $e = \sqrt{1 - b^2/a^2}$ ise uzunluğu $4 \int_0^{\pi/2} \sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi} \, d\varphi = 4 a E(e)$ olur. Bu, ilk eliptik integraldi ve adını ona verdi.
+bunlar Legendre'ın gösteriminde birinci ve ikinci türden tam integrallerdir. $a \ge b$ olmak üzere $x = a \sin \varphi$, $y = b \cos \varphi$ elipsinin dış merkezliği $e = \sqrt{1 - b^2/a^2}$ ise uzunluğu $4 \int_0^{\pi/2} \sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi} \, d\varphi = 4 a E(e)$ olur.
 
 $\wp$ fonksiyonu, $p(t) = 4t^3 - g_2 t - g_3$ olan integrali tersine çevirir. $\omega_1 > 0$ ve $\omega_2 \in i \mathbb{R}$ olan dikdörtgen bir kafes alın. @fig:ell-wp-real içindeki resimde görüldüğü gibi, $\wp$ fonksiyonu $(0, \frac{\omega_1}{2}]$ üzerinde gerçektir ve $+\infty$'dan $e_1$'e düşer, dolayısıyla orada $\wp' < 0$ olur. @eq:ell-differential-equation gereğince bu aralıkta $\wp' = -\sqrt{4 \wp^3 - g_2 \wp - g_3}$ olur. $0 < z \le \frac{\omega_1}{2}$ için $t = \wp(s)$ yerine koyma şunu verir:
 $$ z = \int_{\wp(z)}^{\infty} \frac{dt}{\sqrt{4t^3 - g_2 t - g_3}} , \qquad \frac{\omega_1}{2} = \int_{e_1}^{\infty} \frac{dt}{\sqrt{4t^3 - g_2 t - g_3}} . $$ {#eq:ell-inversion}
-Yani $z \mapsto \wp(z)$ integralin ters fonksiyonudur ve yarım periyot bir tam eliptik integraldir. Abel ve Jacobi ters fonksiyonları bu yolla incelediler ve ters fonksiyonların integrallerden daha basit olduğunu gördüler [@abel1827b; @jacobi1829].
+Yani $z \mapsto \wp(z)$ integralin ters fonksiyonudur ve yarım periyot bir tam eliptik integraldir.
 
 ## Sarkaç
 
@@ -38,12 +41,13 @@ $\theta_0$ açısına kadar salınan bir sarkacın $T$ periyodunun, küçük sal
 
 ## Aritmetik-geometrik ortalama
 
-Gauss bu integralleri hesaplamak için hızlı bir yol buldu.
-
 ::: definition def:ell-agm (Aritmetik-geometrik ortalama)
 $a \ge b > 0$ için $a_0 = a$, $b_0 = b$ olsun ve diziler şöyle tanımlansın:
 $$ a_{n+1} = \frac{a_n + b_n}{2} , \qquad b_{n+1} = \sqrt{a_n b_n} . $$ {#eq:ell-agm}
 İki dizinin ortak limiti $M(a, b)$, $a$ ile $b$'nin **aritmetik-geometrik ortalama**sıdır (arithmetic-geometric mean).
+:::
+
+::: lean def:ell-agm
 :::
 
 Limit vardır. Aritmetik ve geometrik ortalama arasındaki eşitsizlik gereğince $b_n \le b_{n+1} \le a_{n+1} \le a_n$ olur. Yani $(a_n)$ azalır, $(b_n)$ artar ve ikisi de yakınsar. Ayrıca şu eşitsizlik geçerlidir:
@@ -73,7 +77,7 @@ Tümevarımla her $n$ için $J(a, b) = J(a_n, b_n)$ olur. $b_n \le a_n$ olduğun
 
 $a = 1$ ve $b = k' = \sqrt{1 - k^2}$ ile @eq:ell-agm-period içindeki birinci integral, @eq:ell-legendre-k içindeki $K(k)$ olur, çünkü $\cos^2 \varphi + k'^2 \sin^2 \varphi = 1 - k^2 \sin^2 \varphi$. Böylece şu eşitlik elde edilir:
 $$ K(k) = \frac{\pi}{2 M(1, \sqrt{1 - k^2})} . $$ {#eq:ell-k-agm}
-@alg:conf-schwarz-christoffel algoritması bu değeri bir kontrol olarak kullanır. @exr:conf-lemniscate içindeki lemniskat sabiti $\varpi$ için $\varpi = \sqrt2 \, K(\frac{1}{\sqrt 2}) = \pi / M(\sqrt 2, 1)$ olur. Gauss bu bağıntıyı 30 Mayıs 1799'da sayısal olarak buldu ve günlüğüne bunun analizde yeni bir alan açtığını yazdı [@cox1984].
+@alg:conf-schwarz-christoffel algoritması bu değeri bir kontrol olarak kullanır. @exr:conf-lemniscate içindeki lemniskat sabiti $\varpi$ için $\varpi = \sqrt2 \, K(\frac{1}{\sqrt 2}) = \pi / M(\sqrt 2, 1)$ olur.
 
 Teorem $\wp$ fonksiyonunun periyotlarını da verir. @eq:ell-inversion içinde $t = e_1 + s^2$ yerine koyun. @eq:ell-roots gereğince $4t^3 - g_2 t - g_3 = 4 s^2 (s^2 + e_1 - e_2)(s^2 + e_1 - e_3)$ olur ve böylece şu eşitlik elde edilir:
 $$ \frac{\omega_1}{2} = \int_0^\infty \frac{ds}{\sqrt{(s^2 + e_1 - e_2)(s^2 + e_1 - e_3)}} = \frac{\pi}{2 M(\sqrt{e_1 - e_3}, \sqrt{e_1 - e_2})} . $$ {#eq:ell-half-period}
@@ -90,7 +94,7 @@ Kare kafes için $e_2 = 0$ ve $e_3 = -e_1$ olur, dolayısıyla $\frac12 = \frac{
 4. iki toplamı ve iki sınırı döndürün
 :::
 
-Hata $n^{-2}$ mertebesindedir, yani her ek basamak on kat iş ister. Aşağıdaki program algoritmayı izler.
+Hata $n^{-2}$ mertebesindedir, yani her ek basamak on kat iş ister.
 
 ```go file=examples/N5/elliptic/elliptic.go region=wp
 // Wp returns the values of the Weierstrass function and of its derivative at

@@ -1,12 +1,12 @@
 ---
 title: Monte Carlo kestirimleri ve hataları
 source: content/P1-probability/13-simulation/06-sim-monte-carlo.md
-source_hash: "72c002db"
+source_hash: "6a1c785a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir simülasyon çoğunlukla bir sayıyla biter: bir ortalama, bir olasılık, bir integral. Bölüm 10 bu tür sayıları örneklem ortalamalarıyla kestirdi ve sınırlı değişkenler için Hoeffding eşitsizliğinden bir hata çubuğu verdi (@alg:monte-carlo). Bölüm 11 merkezî limit teoreminden daha keskin bir hata çubuğu verdi (@ex:clt-monte-carlo). Bu kısım ikisini bir Monte Carlo kestiriminin standart hatası olarak bir araya getirir, sonra aynı sayıda örnekle hatayı küçültmenin iki yolunu gösterir.
+Bir simülasyon çoğunlukla bir sayıyla biter: bir ortalama, bir olasılık, bir integral. Bölüm 10 bu tür sayıları örneklem ortalamalarıyla kestirdi ve sınırlı değişkenler için Hoeffding eşitsizliğinden bir hata çubuğu verdi (@alg:monte-carlo). Bölüm 11 merkezî limit teoreminden daha keskin bir hata çubuğu verdi (@ex:clt-monte-carlo).
 
 ## Kestirici ve hatası
 
@@ -16,7 +16,7 @@ $$ \hat\theta_n = \frac1n \sum_{k=1}^{n} h(X_k) . $$
 $s_n^2 = \frac{1}{n - 1} \sum_{k=1}^{n} \big( h(X_k) - \hat\theta_n \big)^2$ örneklem varyansıyla, $s_n / \sqrt n$ sayısı kestirimin [standart hatası]{.idx} olur.
 :::
 
-Kestirici birçok durumu kapsar. Bir $\mathbb{P}(X \in A)$ olasılığı, $h = \mathbf{1}_A$ fonksiyonunun ortalamasıdır. Bir $\int_0^1 h(u) \, du$ integrali, düzgün bir $U$ için $\mathbb{E}[h(U)]$ değeridir. Bir simülasyonun hesapladığı bir nicelik alın, örneğin bir saat sonraki kuyruk uzunluğu. Ortalaması $\mathbb{E}[h(U_1, U_2, \dots)]$ olur. Burada $h$, simülasyonu çektiği düzgün sayılar üzerinde çalıştırır.
+Kestirici birçok durumu kapsar. Bir $\mathbb{P}(X \in A)$ olasılığı, $h = \mathbf{1}_A$ fonksiyonunun ortalamasıdır. Bir $\int_0^1 h(u) \, du$ integrali, düzgün bir $U$ için $\mathbb{E}[h(U)]$ değeridir.
 
 ::: theorem thm:monte-carlo-error (Bir Monte Carlo kestiriminin hatası)
 $\hat\theta_n$, $\theta = \mathbb{E}[h(X)]$ için Monte Carlo kestiricisi olsun ve $\sigma^2 = \operatorname{Var}(h(X))$ olsun. O zaman:
@@ -31,13 +31,13 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 $Y_k = h(X_k)$ değişkenleri, $h(X)$'in dağılımına sahip bağımsız değişkenlerdir (@prop:jd-functions-independent); ortalamaları $\theta$, varyansları $\sigma^2$'dir. Madde 1, beklenen değerin doğrusallığından ve bağımsız değişkenler için @thm:variance-of-sum sonucundan gelir: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Madde 2, $Y_k$ için güçlü büyük sayılar yasasıdır (@thm:strong-law). Madde 3 için: standartlaştırılmış toplam $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$, @thm:clt gereğince dağılımda $\mathcal N(0, 1)$'e yakınsar. $\Phi$ sürekli olduğu için $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
 :::
 
-Uygulamada $\sigma$ bilinmez ve program onun yerine $s_n$ kullanır. O zaman $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ aralığının asimptotik düzeyi $0.95$ olur; @def:confidence-interval tanımı ve ardındaki not bunu söyler. Bir Monte Carlo kestiriminin hata çubuğu budur: kestirimi standart hatasıyla birlikte verin, okuyucu aralığı kendisi kurar.
+Uygulamada $\sigma$ bilinmez ve program onun yerine $s_n$ kullanır. O zaman $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ aralığının asimptotik düzeyi $0.95$ olur; @def:confidence-interval tanımı ve ardındaki not bunu söyler.
 
 Teoremden üç sonuç çıkar ve bunlar simülasyon uygulamasını belirler.
 
 - Hata $1/\sqrt n$ gibi azalır. Doğru bir basamak daha için 100 kat örnek gerekir.
 - Sabit, tek bir örneğin $\sigma$ standart sapmasıdır. Hatayı yarıya indirmek için dört kat örnek alabilir ya da aynı ortalamaya ve yarı standart sapmaya sahip bir değişken bulabilirsiniz.
-- Hız boyuta bağlı değildir. $d$ boyutta $n$ noktalı bir ızgara üzerindeki Riemann toplamının hatası, pürüzsüz bir fonksiyon için $n^{-1/d}$ mertebesindedir; Monte Carlo ise $n^{-1/2}$ hızını korur. 1 boyutta Monte Carlo yamuk kuralına yenilir. 10 boyutta kazanır.
+- Hız boyuta bağlı değildir. $d$ boyutta $n$ noktalı bir ızgara üzerindeki Riemann toplamının hatası, pürüzsüz bir fonksiyon için $n^{-1/d}$ mertebesindedir; Monte Carlo ise $n^{-1/2}$ hızını korur.
 
 `examples/P1/sampling` içindeki `MonteCarlo` ve `estimate` fonksiyonları kestirimi ve standart hatasını hesaplar.
 
@@ -61,7 +61,7 @@ Standart hata, $n = 100$ için bile $\sigma / \sqrt n$ değerini yakından izler
 
 Uzun bir çalıştırmadan önce kısa bir çalıştırma $\sigma$ için bir kestirim verir. $\%95$'lik bir aralığın yarı genişliği $\varepsilon$'a ulaşmak için $1.96 \, \sigma / \sqrt n = \varepsilon$ denklemini çözün:
 $$ n = \Big( \frac{1.96 \, \sigma}{\varepsilon} \Big)^2 . $$
-$p = 10^{-6}$ olasılığı için $\sigma \approx 10^{-3}$ olur ve $\%10$'luk bir göreli hata ($\varepsilon = 10^{-7}$) için $3.84 \cdot 10^8$ örnek gerekir. Bunların çoğu hiçbir şey göstermez. Nadir olaylar için aşağıdaki yöntemler ya da @exr:sim-importance alıştırmasındaki yöntem gerekir.
+$p = 10^{-6}$ olasılığı için $\sigma \approx 10^{-3}$ olur ve $\%10$'luk bir göreli hata ($\varepsilon = 10^{-7}$) için $3.84 \cdot 10^8$ örnek gerekir. Nadir olaylar için aşağıdaki yöntemler ya da @exr:sim-importance alıştırmasındaki yöntem gerekir.
 
 ## Antitetik değişkenler
 
@@ -85,7 +85,7 @@ Bir çift, $h$'nin iki hesabına mal olur. Adil karşılaştırma, varyansı $\f
 
 $h(u) = e^u$ için $h(U) h(1 - U) = e$ çarpımı bir sabittir. Dolayısıyla şu değerler bulunur:
 $$ \operatorname{Cov}\big(e^U, e^{1-U}\big) = e - (e - 1)^2 \approx -0.234211 , \qquad \rho \approx \frac{-0.234211}{0.242036} \approx -0.968 . $$
-Bir çiftin varyansı $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$ olur; iki bağımsız örnek için bu değer $0.121018$'dir, yani yaklaşık 31 kat fark vardır. $h$'nin $10^5$ hesabıyla paketin testi, antitetik çiftlerde standart hatayı $0.000279$, düz Monte Carlo'da $0.001557$ bulur; varyans oranı $31.1$'dir.
+Bir çiftin varyansı $\frac{0.242036}{2} \cdot 0.0323 \approx 0.00391$ olur; iki bağımsız örnek için bu değer $0.121018$'dir, yani yaklaşık 31 kat fark vardır.
 
 ## Kontrol değişkenleri
 
@@ -97,7 +97,7 @@ burada $h$ ve $c$, $h(X)$ ve $c(X)$ yerine yazılmıştır. $b$ cinsinden bu iki
 $$ b^* = \frac{\operatorname{Cov}(h, c)}{\operatorname{Var}(c)} , \qquad v(b^*) = \sigma^2 \big( 1 - \rho_{hc}^2 \big) , $$ {#eq:sim-control}
 burada $\rho_{hc}$, $h(X)$ ile $c(X)$'in korelasyonudur (@exr:sim-control-optimal). $h$ ile güçlü korelasyonlu bir kontrol değişkeni, hangi yönde olursa olsun, varyansın çoğunu giderir. Program $b^*$'ı bilmez ve onu örneklem kovaryansı ile örneklem varyansıyla kestirir. Paketin `Control` fonksiyonu böyle yapar.
 
-$h(u) = e^u$ için $c(u) = u$ alın; $\mu_c = \frac12$ ve $\operatorname{Var}(c) = \frac1{12}$ olur. O zaman $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, dolayısıyla $b^* \approx 1.690$ ve $\rho_{hc}^2 \approx 0.9837$ bulunur. Varyans $1 / (1 - 0.9837) \approx 61$ çarpanıyla düşer. Test, aynı $10^5$ örnekten kestirilen $b$ ile standart hatayı $0.000198$ ve oranı $61.7$ bulur.
+$h(u) = e^u$ için $c(u) = u$ alın; $\mu_c = \frac12$ ve $\operatorname{Var}(c) = \frac1{12}$ olur. O zaman $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, dolayısıyla $b^* \approx 1.690$ ve $\rho_{hc}^2 \approx 0.9837$ bulunur. Varyans $1 / (1 - 0.9837) \approx 61$ çarpanıyla düşer.
 
 ::: pitfall pit:sim-dependent-error (Bağımlı örneklerden standart hata)
 $s_n / \sqrt n$ standart hatası bağımsız örnekleri varsayar. Bir antitetik çiftin iki değeri bağımlıdır, bu yüzden program standart hatayı $n$ değerden değil, `Antithetic` fonksiyonunun yaptığı gibi $n/2$ çift ortalamasından hesaplamalıdır. Aynısı @sec:sim-metropolis kısmındaki bir Markov zincirinin durumları için de geçerlidir; orada hata $s_n / \sqrt n$ değerinin birçok katı olabilir.

@@ -1,12 +1,12 @@
 ---
 title: Weierstrass fonksiyonu
 source: content/N5-complex-analysis/13-elliptic/03-ell-weierstrass-p.md
-source_hash: "c288306e"
+source_hash: "9131248a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir eliptik fonksiyonun mertebesi en az $2$ olmalıdır. En basit seçim, her kafes noktasında esas kısmı $1/(z - \omega)^2$ olan ve rezidüsü bulunmayan çift katlı bir kutuptur. $\sum_\omega (z - \omega)^{-2}$ toplamı yakınsamaz, ama küçük bir düzeltme onu yakınsak yapar. Bu kısımda fonksiyonu kurarız, eliptik olduğunu ispatlarız ve Laurent serisini buluruz. Bu kısım boyunca $\Lambda$ bir kafestir, $h$ @eq:ell-height içindeki sayıdır ve $\sum'$, $\omega \in \Lambda \setminus \{ 0 \}$ üzerinden alınan bir toplamı gösterir.
+Bir eliptik fonksiyonun mertebesi en az $2$ olmalıdır. En basit seçim, her kafes noktasında esas kısmı $1/(z - \omega)^2$ olan ve rezidüsü bulunmayan çift katlı bir kutuptur. $\sum_\omega (z - \omega)^{-2}$ toplamı yakınsamaz, ama küçük bir düzeltme onu yakınsak yapar. Bu kısım boyunca $\Lambda$ bir kafestir, $h$ @eq:ell-height içindeki sayıdır ve $\sum'$, $\omega \in \Lambda \setminus \{ 0 \}$ üzerinden alınan bir toplamı gösterir.
 
 ## Kafes toplamları
 
@@ -19,7 +19,8 @@ $$ \sum_{\max(|m|, |n|) > N} |m \omega_1 + n \omega_2|^{-s} \le \frac{8}{(s - 2)
 Kafes noktalarını halkalara ayıralım: $k \ge 1$ için $k$ numaralı halka, $\max(|m|, |n|) = k$ olan $8k$ tane $m \omega_1 + n \omega_2$ noktasını içerir. $k$ numaralı halkada @lem:ell-lattice-bound gereğince $|\omega| \ge h k$ olur, ayrıca $|\omega| \le k (|\omega_1| + |\omega_2|) = C k$ olur. Böylece $k$ numaralı halka toplama $8k (C k)^{-s}$ ile $8k (h k)^{-s}$ arasında bir katkı yapar. $k^{1 - s}$ terimlerinin toplamı ancak ve ancak $s > 2$ ise yakınsar. Kuyruk için $\sum_{k > N} k^{1-s} \le \int_N^\infty x^{1 - s} \, dx = \frac{N^{2 - s}}{s - 2}$ olur ve bu @eq:ell-tail sonucunu verir.
 :::
 
-Demek ki $\sum' |\omega|^{-3}$ yakınsar, $\sum' |\omega|^{-2}$ ise bir diskin dışında kalan düzlem üzerindeki $\int \! \int (x^2 + y^2)^{-1} \, dx \, dy$ integrali gibi ıraksar.
+::: lean prop:ell-lattice-sum
+:::
 
 ## Tanım
 
@@ -27,6 +28,9 @@ Demek ki $\sum' |\omega|^{-3}$ yakınsar, $\sum' |\omega|^{-2}$ ise bir diskin d
 $\Lambda$ kafesinin **Weierstrass eliptik fonksiyonu** (Weierstrass ℘-function) şöyle tanımlanır:
 $$ \wp(z) = \frac{1}{z^2} + {\sum_{\omega \in \Lambda}}' \left( \frac{1}{(z - \omega)^2} - \frac{1}{\omega^2} \right) . $$ {#eq:ell-wp}
 Kafesin önemli olduğu yerde $\wp(z; \Lambda)$ yazarız.
+:::
+
+::: lean def:ell-wp
 :::
 
 Çıkarılan $1/\omega^2$ sabitleri terimleri küçültür. $|\omega| \ge 2|z|$ için şu eşitsizlik geçerlidir:
@@ -51,6 +55,9 @@ $\omega \mapsto \omega - \omega_1$ dönüşümü $\Lambda$ kümesinin birebir ö
 Sonra $\wp(z + \omega_1) - \wp(z)$ farkının türevi, bağlantılı olan $\mathbb{C} \setminus \Lambda$ kümesinde $0$'dır, dolayısıyla fark bir $c$ sabitidir. Kafes noktası olmayan $z = -\omega_1/2$ noktasında, $\wp$ çift olduğu için $c = \wp(\omega_1/2) - \wp(-\omega_1/2) = 0$ bulunur. Aynı akıl yürütme $\omega_2$ için de geçerlidir. Her temel paralelkenarda $\wp$ fonksiyonunun bir çift katlı kutbu, $\wp'$ fonksiyonunun bir üç katlı kutbu vardır, dolayısıyla mertebeleri $2$ ve $3$'tür.
 :::
 
+::: lean thm:ell-wp-elliptic
+:::
+
 @fig:ell-wp-real içindeki resim, $\mathbb{Z} + \mathbb{Z} i$ kare kafesi için $\wp$ fonksiyonunu iki yatay doğru üzerinde gösteriyor. Gerçek eksende $\wp$ gerçektir, çünkü kafes karmaşık eşlenik alma altında simetriktir ve bu yüzden $\wp(\bar z) = \overline{\wp(z)}$ olur. $\operatorname{Im} z = \frac12$ doğrusu üzerinde de gerçektir, çünkü periyodiklik gereğince $\overline{\wp(x + \frac{i}{2})} = \wp(x - \frac{i}{2}) = \wp(x + \frac{i}{2})$ olur.
 
 ::: figure fig:ell-wp-real {fig=n5-ell-wp-real width=1}
@@ -68,6 +75,9 @@ Tabanı $1$ ve $0.4 + 1.1i$ olan kafes için, $|s|, |t| \le \frac12$ koşuluyla 
 ::: definition def:ell-eisenstein (Eisenstein serisi)
 $k \ge 3$ tam sayısı için $\Lambda$ kafesinin $k$ ağırlıklı **Eisenstein serisi** (Eisenstein series) şöyle tanımlanır:
 $$ G_k(\Lambda) = {\sum_{\omega \in \Lambda}}' \frac{1}{\omega^k} . $$ {#eq:ell-eisenstein}
+:::
+
+::: lean def:ell-eisenstein
 :::
 
 Seri @prop:ell-lattice-sum gereğince mutlak yakınsaktır. Tek $k$ için $\omega$ ve $-\omega$ terimleri birbirini götürür, bu yüzden $G_k = 0$ olur. Ölçek değişimi seriyi bir kuvvetle çarpar: $c \ne 0$ için $G_k(c\Lambda) = c^{-k} G_k(\Lambda)$.

@@ -1,7 +1,7 @@
 ---
 title: Sınıflar ve periyotlar
 source: content/P1-probability/12-markov/03-markov-classes.md
-source_hash: "4bcee41d"
+source_hash: "dde980f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $1, 2, 3, 4, 5$ durumlarında zincir 1'den 2'ye ya da 3'e ikişer $\frac12$ olas
 @ex:markov-classes örneğindeki zincir. Kutular onun üç haberleşen sınıfıdır. Kapalı sınıflar $\{3, 4\}$ ve $\{5\}$ gölgelidir: zincir bunlardan birine girince orada kalır. $\{1, 2\}$ sınıfı kapalı değildir ve zincir ondan bir kez çıkınca geri dönmez.
 :::
 
-Sınıflar ve aralarındaki oklar, yönlü döngüsü olmayan yönlü bir çizge oluşturur. $C$ sınıfından $D$ sınıfına bir ok gitse ve $D$'den $C$'ye bir yürüyüş geri dönse, $C$ ve $D$ durumları haberleşirdi ve $C$ ile $D$ tek bir sınıf olurdu. Bu yüzden sonlu bir zincirin her zaman kapalı bir sınıfı vardır: bir sınıfta başlayın ve oklarla sınıflardan dışarı çıkın; hiçbir sınıf tekrarlanmaz, bu yüzden sonlu sayıda hamleden sonra yürüyüş dışarı oku olmayan bir sınıfta durur.
+Sınıflar ve aralarındaki oklar, yönlü döngüsü olmayan yönlü bir çizge oluşturur. $C$ sınıfından $D$ sınıfına bir ok gittiğini ve $D$'den $C$'ye bir yürüyüşün geri döndüğünü varsayalım. O zaman $C$ ve $D$ durumları haberleşirdi ve $C$ ile $D$ tek bir sınıf olurdu. Bu yüzden sonlu bir zincirin her zaman kapalı bir sınıfı vardır. Bir sınıfta başlayın ve oklarla sınıflardan dışarı çıkın; hiçbir sınıf tekrarlanmaz, bu yüzden sonlu sayıda hamleden sonra yürüyüş dışarı oku olmayan bir sınıfta durur.
 
 ## Bir durumun periyodu
 

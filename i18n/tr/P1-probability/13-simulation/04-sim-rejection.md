@@ -1,12 +1,12 @@
 ---
 title: Reddetme örneklemesi
 source: content/P1-probability/13-simulation/04-sim-rejection.md
-source_hash: "71a627b1"
+source_hash: "1e631e2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ters dönüşüm kantil fonksiyonunu gerektirir ve birçok dağılımın kullanışlı bir kantil fonksiyonu yoktur. $\operatorname{Beta}(2, 4)$ dağılımının yoğunluğu $20 x (1 - x)^3$ polinomudur, ama dağılım fonksiyonu 5. dereceden bir polinomdur ve tersi için bir formül yoktur. Reddetme örneklemesi yalnızca yoğunluğa ve onun üstünde duran daha basit bir dağılıma ihtiyaç duyar. Fikir eskidir: John von Neumann onu 1951'de, orta kare üretecini anlattığı makalede tanımladı [@vonneumann1951].
+Ters dönüşüm kantil fonksiyonunu gerektirir ve birçok dağılımın kullanışlı bir kantil fonksiyonu yoktur. $\operatorname{Beta}(2, 4)$ dağılımının yoğunluğu $20 x (1 - x)^3$ polinomudur, ama dağılım fonksiyonu 5. dereceden bir polinomdur ve tersi için bir formül yoktur. Reddetme örneklemesi yalnızca yoğunluğa ve onun üstünde duran daha basit bir dağılıma ihtiyaç duyar.
 
 ## Örnekleyici
 
@@ -18,7 +18,7 @@ $M g$ fonksiyonu zarftır. $f$ ve $g$'nin ikisinin de integrali 1 olduğu için 
 $f$, $g$ ve $M$, @eq:sim-envelope koşulunu sağlasın. $f$ için $g$ önerisiyle kurulan **reddetme örnekleyicisi** (rejection sampler) şu adımları yineler: $g$ yoğunluklu bir $Y$ ve $[0, 1]$ üzerinde düzgün bir $V$ çekin; $V$, $Y$'den ve önceki tüm çekimlerden bağımsızdır. $V M g(Y) \le f(Y)$ ise örnekleyici kabul eder ve $X = Y$ değerini verir. Değilse reddeder ve baştan başlar. Maliyeti $N$, ilk kabule kadar geçen tur sayısıdır.
 :::
 
-Yöntemin arkasındaki resim, bir grafiğin altındaki alandır. $(Y, V M g(Y))$ noktası $M g$ grafiğinin altında düzgündür: birinci koordinatı $g$ yoğunluklu, birinci koordinat verildiğinde yüksekliği $M g(Y)$ değerine kadar düzgündür. Test, $f$ grafiğinin altındaki noktaları tutar. Bu noktalar $f$ altında düzgündür ve $f$ grafiğinin altındaki düzgün bir noktanın birinci koordinatı $f$ yoğunluğuna sahiptir. @fig:rejection içindeki resim bu noktaları gösteriyor.
+$(Y, V M g(Y))$ noktası $M g$ grafiğinin altında düzgündür: birinci koordinatı $g$ yoğunluklu, birinci koordinat verildiğinde yüksekliği $M g(Y)$ değerine kadar düzgündür. Test, $f$ grafiğinin altındaki noktaları tutar. Bu noktalar $f$ altında düzgündür ve $f$ grafiğinin altındaki düzgün bir noktanın birinci koordinatı $f$ yoğunluğuna sahiptir. @fig:rejection içindeki resim bu noktaları gösteriyor.
 
 ::: figure fig:rejection {fig=p1-rejection width=1}
 $f(x) = 20 x (1 - x)^3$ olan $\operatorname{Beta}(2, 4)$ dağılımının, $[0, 1]$ üzerindeki düzgün $g = 1$ yoğunluğundan ve $f$'nin en büyük değeri olan $M = 2.109375$ ile reddetme örneklemesi. (a) 600 öneri $(Y, V M)$. $f$'nin altındaki 279 nokta kabul edilir (dolu), diğerleri reddedilir (boş). Beklenen kabul sayısı $600 / M \approx 284$'tür. (b) $10^4$ önerinin kabul edilen değerlerinin histogramı ve $f$.
@@ -46,8 +46,6 @@ $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} =
 $k \ge 1$ üzerinden toplayın: $\mathbb{P}(X \le x) = F(x)$. Bu, 2. maddedir. O zaman son eşitlik $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$ olur ve bu, $N$ ile $X$'in bağımsızlığıdır (@thm:jd-independence-criterion).
 :::
 
-Madde 3'ün bir kullanımı vardır. Bir reddetme örnekleyicisinin harcadığı süre, verdiği değer hakkında hiçbir şey söylemez, bu yüzden yavaş bir tur örneği yanlı yapmaz.
-
 ::: algorithm alg:rejection (Reddetme örneklemesi)
 Girdi: hedef yoğunluk $f$, örnekleyicisi olan bir öneri yoğunluğu $g$ ve $f \le M g$ olan $M$. Çıktı: $f$'den bir örnek ve tur sayısı.
 
@@ -68,11 +66,11 @@ $$ \frac{f(x)}{g(x)} = \sqrt{\frac2\pi} \, e^{x - x^2/2} = \sqrt{\frac2\pi} \, e
 Yani $M = \sqrt{2e/\pi} \approx 1.3155$. Test $V \le e^{-(Y - 1)^2/2}$'dir. Sonra her biri $\frac12$ olasılıklı rastgele bir işaret, $+$ ya da $-$, $|Z|$'yi $Z$ yapar. Kabul oranı $1/M \approx 0.760$'tır. Paketin testi $10^5$ örnekte $0.7590$ bulur ve örnekler @sec:sim-testing kısmındaki testi $\Phi$ karşısında geçer.
 :::
 
-Reddetme, $f$ yalnızca bir sabit farkıyla bilindiğinde de çalışır. Bilinmeyen bir $c > 0$ için $\tilde f = c f$ olsun ve $\tilde f \le \tilde M g$ olsun. $V \tilde M g(Y) \le \tilde f(Y)$ testi, @def:rejection-sampler tanımındaki testin $M = \tilde M / c$ ile yazılmış hâlidir, bu yüzden örnekleyici doğrudur. Yalnızca $\tilde M / c$ maliyeti bilinmez ve bir çalıştırma onu ölçer. Bayesçi istatistik bu tür yoğunluklarla sürekli karşılaşır: veri verildiğinde bir parametrenin yoğunluğu, bilinen bir fonksiyonun hesaplaması zor bir integrale bölünmüş hâlidir. @sec:sim-metropolis kısmında bu yoğunluklar Markov zincirleriyle ele alınıyor.
+Reddetme, $f$ yalnızca bir sabit farkıyla bilindiğinde de çalışır. Bilinmeyen bir $c > 0$ için $\tilde f = c f$ olsun ve $\tilde f \le \tilde M g$ olsun. $V \tilde M g(Y) \le \tilde f(Y)$ testi, @def:rejection-sampler tanımındaki testin $M = \tilde M / c$ ile yazılmış hâlidir, bu yüzden örnekleyici doğrudur. Yalnızca $\tilde M / c$ maliyeti bilinmez ve bir çalıştırma onu ölçer. @sec:sim-metropolis kısmında bu tür yoğunluklar Markov zincirleriyle ele alınıyor.
 
 ## Düzgün noktalar ve boyutun maliyeti
 
-Bir $B$ kutusunun içindeki $A$ bölgesinde düzgün bir nokta çekmek için, biri $A$ içine düşene kadar $B$ içinde düzgün noktalar çekin. Bu, $f$ ve $g$'nin $A$ ile $B$'nin düzgün yoğunlukları olduğu ve $M = \operatorname{vol}(B) / \operatorname{vol}(A)$ olduğu reddetmedir. $[-1, 1]^2$ karesi içindeki birim daire için kabul oranı $\frac{\pi}{4} \approx 0.785$'tir.
+Bir $B$ kutusunun içindeki $A$ bölgesinde düzgün bir nokta çekmek için, biri $A$ içine düşene kadar $B$ içinde düzgün noktalar çekin. Bu, $f$ ve $g$'nin $A$ ile $B$'nin düzgün yoğunlukları olduğu ve $M = \operatorname{vol}(B) / \operatorname{vol}(A)$ olduğu reddetmedir.
 
 Yüksek boyutta aynı fikir işe yaramaz. $[-1, 1]^{10}$ küpü içindeki birim top için kabul oranı yaklaşık $0.0025$'tir ve 20 boyutta yaklaşık $2.5 \cdot 10^{-8}$'dir, çünkü küpün hacminin çoğu köşelerindedir. @sec:sim-metropolis kısmındaki Metropolis algoritması olağan çıkış yoludur.
 

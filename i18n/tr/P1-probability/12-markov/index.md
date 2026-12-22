@@ -1,7 +1,7 @@
 ---
 title: Markov zincirleri
 source: content/P1-probability/12-markov/index.md
-source_hash: "cfeb1cf5"
+source_hash: "20f71d70"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,6 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 1'den olasılığın sürekliliğine ihtiyacınız var (@thm:continuity-of-probability). Bölüm 2'den koşullu olasılığa ve toplam olasılık kuralına ihtiyacınız var (@def:conditional-probability, @thm:total-probability). Bölüm 4'ten beklenen değere, onun doğrusallığına ve ortalama için kuyruk formülüne ihtiyacınız var (@def:expectation-general, @thm:linearity-expectation, @prop:tail-formula). Bölüm 5'ten geometrik ve binom dağılımlarına ihtiyacınız var (@def:geometric, @def:binomial). @sec:markov-ergodic kısmı, Bölüm 10'daki güçlü büyük sayılar yasasını kullanır (@thm:strong-law).
+Bölüm 1'den olasılığın sürekliliğine ihtiyacınız var (@thm:continuity-of-probability). Bölüm 2'den koşullu olasılığa ve toplam olasılık kuralına ihtiyacınız var (@def:conditional-probability, @thm:total-probability). Bölüm 3'ten kantil dönüşümüne ihtiyacınız var (@thm:quantile-transform). Bölüm 4'ten beklenen değere, onun doğrusallığına ve ortalama için kuyruk formülüne ihtiyacınız var (@def:expectation-general, @thm:linearity-expectation, @prop:tail-formula). Bölüm 5'ten geometrik ve binom dağılımlarına ihtiyacınız var (@def:geometric, @def:binomial). @sec:markov-ergodic kısmı, Bölüm 10'daki güçlü büyük sayılar yasasını kullanır (@thm:strong-law).
 
 D1'den yürüyüşlere ve bağlantılı çizgelere (@def:walk, @def:connected), derecelere ve el sıkışma lemmasına (@def:degree, @thm:handshake), iki parçalı çizgelere (@def:bipartite-graph) ve sabit katsayılı doğrusal indirgeme bağıntılarına (@def:linear-recurrence) ihtiyacınız var. F1'den denklik bağıntılarına (@def:equivalence-relation) ve Bézout teoremine (@thm:bezout) ihtiyacınız var. N1'den geometrik seriye (@prop:ser-geometric) ve Stirling formülüne (@thm:stirling) ihtiyacınız var. A1'deki matrisler bir bağlantı kısmında işe yarar, ama bölüm onlara ihtiyaç duymaz.

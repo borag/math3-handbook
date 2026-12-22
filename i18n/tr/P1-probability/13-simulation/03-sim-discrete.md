@@ -1,18 +1,18 @@
 ---
 title: Kesikli dağılımlar
 source: content/P1-probability/13-simulation/03-sim-discrete.md
-source_hash: "3e37efd6"
+source_hash: "c2379529"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$0, 1, \dots, n - 1$ gibi sonlu sayıda değer üzerindeki bir dağılım, $p(0), \dots, p(n - 1)$ olasılıklarının bir listesidir. Simülasyonlar bu tür dağılımlara sürekli ihtiyaç duyar: bir Markov zincirinin sonraki durumu, hileli bir zarın yüzü, bir metindeki sıklığına göre çekilen bir kelime. Bu kısım iki yöntem verir. Tablo yöntemi ters dönüşümdür ve maliyeti $n$ ile artar. Alastair Walker'ın takma ad yöntemi, kurulması biraz iş isteyen bir tablo gerektirir. Sonra her örnek, $n$ ne olursa olsun, sabit bir zamana mal olur.
+$0, 1, \dots, n - 1$ gibi sonlu sayıda değer üzerindeki bir dağılım, $p(0), \dots, p(n - 1)$ olasılıklarının bir listesidir. Tablo yöntemi ters dönüşümdür ve maliyeti $n$ ile artar. Alastair Walker'ın takma ad yöntemi, kurulması biraz iş isteyen bir tablo gerektirir. Sonra her örnek, $n$ ne olursa olsun, sabit bir zamana mal olur.
 
 ## Tablo yöntemi
 
-Dağılımın dağılım fonksiyonu $i$ noktasında $p(i)$ kadar sıçrar. $c(i) = p(0) + \dots + p(i)$ kümülatif toplamlar olsun; $c(n - 1) = 1$ olur. Değişme kuralına göre, $u$ noktasındaki kantil fonksiyonu $u \le c(i)$ olan ilk $i$'dir. Böylece kesikli bir dağılım için ters dönüşüm şöyle okunur: $U$ çekin ve $U < c(i)$ olan ilk $i$'yi döndürün. $i$ değeri, $c(i - 1) \le U < c(i)$ olduğunda çıkar. Bu aralığın uzunluğu $p(i)$'dir. @alg:markov-simulate algoritmasının 3. adımı, bir geçiş matrisinin tek bir satırı için bu yöntemdir.
+Dağılımın dağılım fonksiyonu $i$ noktasında $p(i)$ kadar sıçrar. $c(i) = p(0) + \dots + p(i)$ kümülatif toplamlar olsun; $c(n - 1) = 1$ olur. Değişme kuralına göre, $u$ noktasındaki kantil fonksiyonu $u \le c(i)$ olan ilk $i$'dir. Böylece kesikli bir dağılım için ters dönüşüm şöyle okunur: $U$ çekin ve $U < c(i)$ olan ilk $i$'yi döndürün. $i$ değeri, $c(i - 1) \le U < c(i)$ olduğunda çıkar. Bu aralığın uzunluğu $p(i)$'dir.
 
-Bir program $i$'yi iki yolla bulabilir. Doğrusal arama, $U < c(i)$ olana kadar $i = 0, 1, 2, \dots$ değerlerini tarar. $i$ değeri için $i + 1$ karşılaştırma gerekir, bu yüzden ortalama maliyeti $\mathbb{E}[X] + 1$ karşılaştırmadır. $c(0) \le c(1) \le \dots$ sıralı listesinde ikili arama, her örnek için yaklaşık $\log_2 n$ karşılaştırma ister. `examples/P1/sampling` içindeki `Table` tipi kümülatif toplamları tutar ve Go'nun `sort.Search` fonksiyonuyla ikili arama kullanır.
+Bir program $i$'yi iki yolla bulabilir. Doğrusal arama, $U < c(i)$ olana kadar $i = 0, 1, 2, \dots$ değerlerini tarar. $i$ değeri için $i + 1$ karşılaştırma gerekir, bu yüzden ortalama maliyeti $\mathbb{E}[X] + 1$ karşılaştırmadır. $c(0) \le c(1) \le \dots$ sıralı listesinde ikili arama, her örnek için yaklaşık $\log_2 n$ karşılaştırma ister. `examples/P1/sampling` içindeki `Table` tipi Go'nun `sort.Search` fonksiyonuyla ikili arama kullanır.
 
 ## Takma ad tablosu
 
@@ -42,8 +42,6 @@ Girdi: $\{0, \dots, n - 1\}$ üzerinde bir $p$ dağılımı. Çıktı: bir takma
 5. Small ya da Large içinde kalan her $i$ için $\mathrm{Prob}(i) = 1$ ve $\mathrm{Alias}(i) = i$ alın.
 6. Örnek çekmek için: $\{0, \dots, n - 1\}$ üzerinde düzgün bir $I$ ve $[0, 1)$ üzerinde düzgün bir $V$ çekin. $V < \mathrm{Prob}(I)$ ise $I$'yı, değilse $\mathrm{Alias}(I)$'yı döndürün.
 :::
-
-Kesin aritmetikte 2. adım, iki liste de boşken ya da yalnızca yüksekliği tam 1 olan değerler kalmışken durur. Kayan noktalı aritmetikte bir değer $0.9999999999999998$ gibi bir yükseklikle kalabilir ve 5. adım onun sütununu dolu yapar. Hata, yuvarlama hatası büyüklüğündedir.
 
 Örnekleyici bir `IntN` ve bir `Float64` çağrısı kullanır.
 

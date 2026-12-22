@@ -1,7 +1,7 @@
 ---
 title: Genel tanım
 source: content/P1-probability/08-conditional-expectation/06-ce-general.md
-source_hash: "e889cb8f"
+source_hash: "a8ab0630"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,11 +46,11 @@ Tekliğin bir bedeli vardır. Bir koşullu beklenen değer ancak olasılığı 0
 3. Girişteki gibi $W = \max(U, \frac12)$ ve $Y = U$ olsun. $w > \frac12$ için $g(w) = w$ ve $g(\frac12) = \frac14$ olan $g(W)$ değişkeni $\mathbb{E}[U \mid W]$'nin bir versiyonudur. $\{W > \frac12\}$ üzerinde $U = W$ olduğunu biliriz ve $\{W = \frac12\}$ üzerinde $U$, $(0, \frac12)$ üzerinde düzgündür ve ortalaması $\frac14$'tür. @exr:ce-general-check alıştırması 2. özelliği kontrol etmenizi ister.
 :::
 
-Tanım, koşullamanın ne demek olduğunu da açıklar. 2. özellik $X$'i yalnızca $\{X \in B\}$ olayları aracılığıyla kullanır. Bu olaylar bir σ-cebir oluşturur; bu, $X$'in verdiği bilginin σ-cebiri $\sigma(X)$'tir. Yani $\mathbb{E}[Y \mid X]$, $X$'in değerlerine değil, bilgisine bağlıdır: $X$ ve $2X + 1$ aynı olaylara karar verdiği için $\mathbb{E}[Y \mid X] = \mathbb{E}[Y \mid 2X + 1]$ olur. Genel olarak $\mathcal{F}$ içindeki bir σ-cebir $\mathcal{G}$'ye göre koşullanır: $\mathbb{E}[Y \mid \mathcal{G}]$, $\{Z \le z\}$ olayları $\mathcal{G}$ içinde olan ve her $G \in \mathcal{G}$ için $\mathbb{E}[Y \mathbf{1}_G] = \mathbb{E}[Z \mathbf{1}_G]$ sağlayan $Z$ değişkenidir. Joseph Doob, martingal teorisini 1953 tarihli kitabında bu biçim üzerine kurdu [@doob1953] ve P3 bunu ele alır. $\mathbb{E}[Y^2] < \infty$ için varlık, @rem:ce-link-a1 notunun önerdiği gibi, Kısım 5'teki izdüşümün sonsuz boyutlu bir uzaydaki hâlidir.
+Özellik 2, $X$'i yalnızca $\{X \in B\}$ olayları aracılığıyla kullanır. Bu olaylar bir σ-cebir oluşturur; bu, $X$'in verdiği bilginin σ-cebiri $\sigma(X)$'tir. Yani $\mathbb{E}[Y \mid X]$, $X$'in değerlerine değil, bilgisine bağlıdır: $X$ ve $2X + 1$ aynı olaylara karar verdiği için $\mathbb{E}[Y \mid X] = \mathbb{E}[Y \mid 2X + 1]$ olur. Genel olarak $\mathcal{F}$ içindeki bir σ-cebir $\mathcal{G}$'ye göre koşullanır: $\mathbb{E}[Y \mid \mathcal{G}]$, $\{Z \le z\}$ olayları $\mathcal{G}$ içinde olan ve her $G \in \mathcal{G}$ için $\mathbb{E}[Y \mathbf{1}_G] = \mathbb{E}[Z \mathbf{1}_G]$ sağlayan $Z$ değişkenidir. $\mathbb{E}[Y^2] < \infty$ için varlık, @rem:ce-link-a1 notunun önerdiği gibi, Kısım 5'teki izdüşümün sonsuz boyutlu bir uzaydaki hâlidir.
 
 ## Olasılığı 0 olan bir olaya göre koşullama
 
-Genel tanım hiçbir şeye bölmez ve $\mathbb{P}(X = x) = 0$ olan bir $x$ noktasındaki $g(x)$ değeri belirli değildir: herhangi bir versiyon onu orada değiştirebilir. Sonraki not bunun teknik bir ayrıntı olmadığını gösterir.
+Genel tanım hiçbir şeye bölmez ve herhangi bir versiyon, $\mathbb{P}(X = x) = 0$ olan bir $x$ noktasında $g(x)$'i değiştirebilir. Sonraki not bunun teknik bir ayrıntı olmadığını gösterir.
 
 ::: remark rem:ce-borel-kolmogorov (Borel ve Kolmogorov paradoksu)
 Dünya'nın yüzeyinde, yani bir kürede, düzgün olarak bir nokta seçin. Noktanın sabit bir büyük çember üzerinde olduğu bilindiğine göre, çember üzerindeki dağılımı nedir? Simetri düzgün olduğunu söyler. Émile Borel bu soruyu 1909'da tartıştı [@borel1909elements] ve Kolmogorov 1933'te paradoksu açıkladı [@kolmogorov1933, Bölüm V]: cevap, çemberin nasıl tanımlandığına bağlıdır.

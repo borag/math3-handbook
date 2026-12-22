@@ -1,7 +1,7 @@
 ---
 title: Durağan dağılıma yakınsama
 source: content/P1-probability/12-markov/07-markov-convergence.md
-source_hash: "79237c8f"
+source_hash: "edca9e4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $$ d_{TV}(\mu P^n, \pi) \le (1 - \varepsilon)^t \le \frac{1}{1 - \varepsilon} \b
 bu da $C = \frac{1}{1 - \varepsilon}$ ve $\alpha = (1 - \varepsilon)^{1/m}$ ile iddianın kendisidir. Lemmadaki $m$ ve $\varepsilon$ sabitleri çift zincirinin her başlangıcı için geçerlidir, bu yüzden $C$ ve $\alpha$, $\mu$'ya bağlı değildir. $\mu$, $i$ noktasındaki nokta kütlesi ise $|P^n(i, j) - \pi(j)| \le d_{TV}(\mu P^n, \pi) \to 0$ olur.
 :::
 
-İspat yakınsamadan fazlasını verir: herhangi iki başlangıç için $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur. @exr:markov-coupling-glue alıştırması, bu eşitsizliği bağlaşım eşitsizliğinden elde etmeye yarayan bağlaşımı kurar: $T$ zamanına kadar $Y$'yi, ondan sonra $X$'i izleyen bir zincir yine $\nu$'dan başlayan bir zincirdir ve $X_n$'den yalnızca $T > n$ olduğunda farklıdır.
+İspat yakınsamadan fazlasını verir: herhangi iki başlangıç için $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur. @exr:markov-coupling-glue alıştırması, bu eşitsizliği bağlaşım eşitsizliğinden elde etmeye yarayan bağlaşımı kurar. $T$ zamanına kadar $Y$'yi, ondan sonra $X$'i izleyen bir zincir yine $\nu$'dan başlayan bir zincirdir ve $X_n$'den yalnızca $T > n$ olduğunda farklıdır.
 
 Go paketinin `CouplingTime` fonksiyonu iki kopyayı buluşana kadar çalıştırır.
 

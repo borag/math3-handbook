@@ -1,12 +1,12 @@
 ---
 title: Eliptik eğriler ve toplama yasası
 source: content/N5-complex-analysis/13-elliptic/05-ell-curves.md
-source_hash: "35935eae"
+source_hash: "248eeaec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@eq:ell-differential-equation diferansiyel denklemi, $(\wp(z), \wp'(z))$ noktasının $y^2 = 4x^3 - g_2 x - g_3$ eğrisi üzerinde olduğunu söyler. Bu kısım, $z \mapsto (\wp(z), \wp'(z))$ dönüşümünün $\mathbb{C}/\Lambda$ torunu bu eğriyle özdeşleştirdiğini gösterir. Tor üzerindeki noktaların toplamı da doğrularla yapılan geometrik bir çizime dönüşür.
+@eq:ell-differential-equation diferansiyel denklemi, $(\wp(z), \wp'(z))$ noktasının $y^2 = 4x^3 - g_2 x - g_3$ eğrisi üzerinde olduğunu söyler. Bu kısım, $z \mapsto (\wp(z), \wp'(z))$ dönüşümünün $\mathbb{C}/\Lambda$ torunu bu eğriyle özdeşleştirdiğini gösterir.
 
 ## Bir kafesin eğrisi
 
@@ -14,6 +14,9 @@ reviewed_by: ""
 $g_2, g_3 \in \mathbb{C}$ ve $g_2^3 - 27 g_3^2 \ne 0$ olsun. Bu değişmezlere sahip **eliptik eğri** (elliptic curve) şu kümedir:
 $$ E = \{ (x, y) \in \mathbb{C}^2 : y^2 = 4x^3 - g_2 x - g_3 \} \cup \{ O \} , $$
 burada $O$ fazladan bir noktadır: *sonsuzdaki nokta*.
+:::
+
+::: lean def:ell-elliptic-curve
 :::
 
 $g_2$ ve $g_3$ üzerindeki koşul, $4x^3 - g_2 x - g_3$ üçüncü dereceden polinomunun üç farklı kökü olduğunu söyler. O zaman eğrinin tekil noktası yoktur: $y^2 - 4x^3 + g_2 x + g_3$ ifadesinin iki kısmi türevi $2y$ ve $-(12 x^2 - g_2)$'dir. Bu ikisi yalnızca polinomun katlı bir kökünde birlikte sıfır olur. @exr:ell-real-cubics alıştırması bu koşulun sağlanmadığı bir eğriyi inceliyor.
@@ -41,7 +44,7 @@ $\omega_1 > 0$ ve $\omega_2 \in i\mathbb{R}$ olan dikdörtgen bir kafes için @f
 
 ## Toplama teoremi
 
-$\mathbb{C}/\Lambda$ toru toplama altında bir gruptur. $\Phi$ dönüşümü bu toplamı eğriye taşır. Sonraki teorem, $\Phi(z + w)$ noktasının koordinatlarını $\Phi(z)$ ve $\Phi(w)$ noktalarının koordinatları cinsinden verir.
+$\Phi$ dönüşümü tor üzerindeki toplamayı eğriye taşır. Sonraki teorem, $\Phi(z + w)$ noktasının koordinatlarını $\Phi(z)$ ve $\Phi(w)$ noktalarının koordinatları cinsinden verir.
 
 ::: theorem thm:ell-addition (Toplama teoremi)
 $z, w, z + w \notin \Lambda$ ve $\wp(z) \ne \wp(w)$ olan $z, w \in \mathbb{C}$ için şu eşitlik geçerlidir:
@@ -78,7 +81,7 @@ Bazı durumlar dikkat ister. $P = Q$ ise doğru $P$ noktasındaki teğettir. $Q$
 $$ \Phi(z + w) = \Phi(z) + \Phi(w) . $$ {#eq:ell-group-law}
 Yani kiriş çizimi $E$'yi bir değişmeli grup yapar ve $\Phi$ bir grup izomorfizmasıdır. Birleşme özelliği, doğrudan cebirsel bir ispatın zor kısmıdır. Burada bu özellik, $\mathbb{C}$ içindeki birleşme özelliğinden gelir. @exr:ell-group-law alıştırması bir durum için cebirsel ispatı istiyor.
 
-Kiriş çiziminin formülleri yalnızca cisim işlemlerini kullanır. Bu yüzden bir $K$ cisminde $g_2$ ve $g_3$ için, koordinatları $K$ içinde olan $E$ noktaları bir alt grup oluşturur. $K = \mathbb{Q}$ için bu grup, sayı teorisinin büyük bir bölümünün konusudur. $y = 0$ olan noktalar $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$ olan üç noktadır ve grupta mertebeleri $2$'dir.
+Kiriş çiziminin formülleri yalnızca cisim işlemlerini kullanır. Bu yüzden bir $K$ cisminde $g_2$ ve $g_3$ için, koordinatları $K$ içinde olan $E$ noktaları bir alt grup oluşturur. $y = 0$ olan noktalar $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$ olan üç noktadır ve grupta mertebeleri $2$'dir.
 
 ::: check chk:ell-curves
 @fig:ell-addition içindeki $y^2 = 4x^3 - 4x + 4$ eğrisi üzerinde: (a) $g_2^3 - 27 g_3^2 \ne 0$ olduğunu kontrol edin; (b) $P = (0, 2)$ ve $Q = (1, 2)$ noktalarını toplamak için kiriş çizimini kullanın; (c) koordinatları gerçek olan ve $P + P = O$ sağlayan $P \ne O$ noktalarını bulun.

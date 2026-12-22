@@ -1,12 +1,12 @@
 ---
 title: Parçalanışlar ve yakınsama
 source: content/C1-numerical-analysis/08-iterative-methods/02-itm-splitting.md
-source_hash: "cb60436a"
+source_hash: "7829afaa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$Ax = b$ çözümü için bir tahminimiz $x$ olsun. Ayrıca $A$'ya yakın ama tersi kolay alınan bir $M$ matrisimiz olsun; örneğin $A$'nın köşegeni. $r = b - Ax$ artığı, tahminin sistemi çözmekten ne kadar uzak olduğunu ölçer. $e = x^{*} - x$ hatası $Ae = r$ sistemini çözer. Bu sistemi çözemeyiz, çünkü ilk sistem kadar zordur. Ama $M d = r$ sistemini çözebilir ve $x + d$'yi sonraki tahmin olarak alabiliriz. $M = A$ ise bu, cevabı tek adımda verir. $M$ yalnızca $A$'ya yakınsa işlemi tekrarlarız. Sonraki iki kısımdaki her yöntemin arkasındaki fikir budur.
+$Ax = b$ çözümü için bir tahminimiz $x$ olsun. Ayrıca $A$'ya yakın ama tersi kolay alınan bir $M$ matrisimiz olsun; örneğin $A$'nın köşegeni. $r = b - Ax$ artığı, tahminin sistemi çözmekten ne kadar uzak olduğunu ölçer. $e = x^{*} - x$ hatası $Ae = r$ sistemini çözer. Bunun yerine $M d = r$ sistemini çözer ve $x + d$'yi sonraki tahmin olarak alırız. $M = A$ ise bu, cevabı tek adımda verir. $M$ yalnızca $A$'ya yakınsa işlemi tekrarlarız.
 
 ## Parçalanışlar
 
@@ -49,7 +49,7 @@ $$ \rho(G) = \frac{\lambda_n - \lambda_1}{\lambda_n + \lambda_1} = \frac{\kappa 
 Yani $1 - \rho \approx 2/\kappa$ olur. $\kappa \approx 1712$ olan $m = 64$'lük model problem için on basamak yaklaşık $2.3 \cdot 10 \cdot 1712 / 2 \approx 20\,000$ adım ister.
 :::
 
-Örnek, bölümün ana temasını gösterir. Basit bir yineleme için $1 - \rho$ aralığı $1/\kappa$ mertebesindedir ve model problem için $\kappa \approx 0.4/h^{2}$'dir. $h$'yi yarıya indirmek bilinmeyen sayısını 4 ile, adım sayısını da 4 ile çarpar.
+Basit bir yineleme için $1 - \rho$ aralığı $1/\kappa$ mertebesindedir ve model problem için $\kappa \approx 0.4/h^{2}$'dir. $h$'yi yarıya indirmek bilinmeyen sayısını 4 ile, adım sayısını da 4 ile çarpar.
 
 ::: pitfall pit:itm-transient
 Spektral yarıçap yalnızca uzun vadeyi anlatır. $\rho(G) < 1$ olan bir matris, hata küçülmeden önce onu birçok adım boyunca büyütebilir. Şu matris için

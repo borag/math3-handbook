@@ -1,12 +1,12 @@
 ---
 title: Normal örnekler
 source: content/P1-probability/13-simulation/05-sim-normal.md
-source_hash: "1a32ef8a"
+source_hash: "ffb34118"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Normal dağılım, simülasyonda en çok kullanılan dağılımdır. Merkezî limit teoremi onu hata çubuklarına yerleştirir. Gürültü, fiyat ve ölçüm modelleri de onu doğrudan kullanır. Kantil fonksiyonunun bir formülü yoktur ve @sec:sim-rejection kısmında kabul oranı $\%76$ olan bir örnekleyici verildi. George Box ve Mervin Muller 1958'de, iki düzgün sayıdan iki normal sayı üreten ve hiç reddetme gerektirmeyen kesin bir yöntem buldu [@box1958]. Bölüm 7'de bu yöntemi kutupsal koordinatların bir sonucu olarak görmüştük (@ex:jd-polar-normal). Bu kısım yöntemi bir simülasyon teoremi olarak ifade eder, sinüs ve kosinüs gerektirmeyen bir sürümünü verir ve diğer normal dağılımları bunun üzerine kurar.
+Normal dağılımın kantil fonksiyonunun bir formülü yoktur. George Box ve Mervin Muller 1958'de, iki düzgün sayıdan iki normal sayı üreten ve hiç reddetme gerektirmeyen kesin bir yöntem buldu [@box1958].
 
 ## Box-Muller dönüşümü
 
@@ -16,7 +16,7 @@ $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta 
 O zaman $Z_1$ ve $Z_2$ bağımsızdır ve her biri standart normaldir.
 :::
 
-İspatı @exr:sim-box-muller-full alıştırmasına bırakıyoruz. Bu alıştırma, @ex:jd-polar-normal örneğindeki gibi, @thm:jd-change-of-variables teoremindeki değişken değiştirme formülüyle $(Z_1, Z_2)$ yoğunluğunu hesaplar.
+İspatı @exr:sim-box-muller-full alıştırmasına bırakıyoruz. Bu alıştırma, $(Z_1, Z_2)$ yoğunluğunu @ex:jd-polar-normal örneğindeki gibi hesaplar ve ispatı N2'ye dayanan @thm:jd-change-of-variables teoremini Bölüm 7'den alır. Bu teorem şunu söyler: $T$, düzlemin açık kümeleri arasında, $S$ tersi de pürüzsüz olan pürüzsüz bir birebir örten fonksiyonsa $T(X, Y)$'nin yoğunluğu $f(S(u, v)) \, |J_S(u, v)|$ olur. Burada $f$, $(X, Y)$'nin yoğunluğudur ve $J_S$, $S$'nin Jacobi determinantıdır.
 
 ::: algorithm alg:box-muller (Box-Muller dönüşümü)
 Girdi: bir düzgün sayı kaynağı. Çıktı: iki bağımsız standart normal örnek.
@@ -26,7 +26,7 @@ Girdi: bir düzgün sayı kaynağı. Çıktı: iki bağımsız standart normal �
 3. $R \cos\Theta$ ve $R \sin\Theta$ değerlerini döndürün.
 :::
 
-@fig:box-muller içindeki resim dönüşümün ne yaptığını gösteriyor. Birim karedeki $u_1 = c$ düşey doğrusu, yarıçapı $\sqrt{-2 \ln c}$ olan çembere gider. $u_2 = c$ yatay doğrusu ise $2\pi c$ açısındaki ışına gider. Küçük $u_1$ değerli noktalar, yani karenin sol kenarındaki ince şerit, uzağa gider. $u_1 < e^{-2} \approx 0.135$ şeridi, yarıçapı 2 olan çemberin dışına gider ve bu, $\mathbb{P}(Z_1^2 + Z_2^2 > 4) = e^{-2}$ olasılığıdır.
+@fig:box-muller içindeki resim dönüşümün ne yaptığını gösteriyor. $u_1 < e^{-2} \approx 0.135$ şeridi, yarıçapı 2 olan çemberin dışına gider ve bu, $\mathbb{P}(Z_1^2 + Z_2^2 > 4) = e^{-2}$ olasılığıdır.
 
 ::: figure fig:box-muller {fig=p1-box-muller width=1}
 Box-Muller dönüşümü. (a) Birim karede 1000 düzgün nokta; $u_1 = 0.05, 0.3, 0.8$ düşey doğruları ve $u_2 = 0.125, 0.375, 0.625, 0.875$ yatay doğruları ile. (b) Görüntüleri: bağımsız standart normal sayılardan oluşan 1000 ikili. Düşey doğrular yarıçapları $2.45$, $1.55$ ve $0.67$ olan çemberlere, yatay doğrular köşegenler boyunca uzanan ışınlara gider.
@@ -34,7 +34,7 @@ Box-Muller dönüşümü. (a) Birim karede 1000 düzgün nokta; $u_1 = 0.05, 0.3
 
 ## Kutupsal yöntem
 
-Sinüs ve kosinüs zaman harcar. George Marsaglia ve Thomas Bray, 1964'te bunlardan kaçınmanın bir yolunu buldu [@marsaglia1964]. Birim disk içindeki düzgün bir noktanın açısı düzgündür ve merkezden uzaklığının karesi de düzgündür. Bu yüzden nokta, kosinüsü, sinüsü ve yarıçap için düzgün bir sayıyı kendisi verir.
+Sinüs ve kosinüs zaman harcar. George Marsaglia ve Thomas Bray, 1964'te bunlardan kaçınmanın bir yolunu buldu [@marsaglia1964].
 
 ::: example ex:sim-polar-method (Çözümlü bir örnek: kutupsal yöntem)
 $S = V_1^2 + V_2^2$ için $0 < S < 1$ olana kadar, $(-1, 1)$ üzerinde bağımsız ve düzgün $V_1$ ve $V_2$ çekin. Bu, kareden diske doğru bir reddetmedir ve kabul oranı $\frac\pi4$'tür. Sonra $i = 1, 2$ için $Z_i = V_i \sqrt{-2 \ln S / S}$ değerini döndürün. Kabul edildiği verildiğinde $S$, $(0, 1)$ üzerinde düzgündür. $(V_1, V_2)$ noktasının açısı da düzgündür ve $S$'den bağımsızdır (@exr:sim-polar-method). Bu yüzden $V_1 / \sqrt S$ ve $V_2 / \sqrt S$, düzgün bir açının kosinüsü ve sinüsüdür. $\sqrt{-2 \ln S}$ ise $U_1 = S$ alındığında @thm:box-muller teoremindeki $R$'dir.

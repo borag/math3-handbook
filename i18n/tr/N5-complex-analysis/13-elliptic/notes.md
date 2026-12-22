@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N5-complex-analysis/13-elliptic/notes.md
-source_hash: "9b28b3a7"
+source_hash: "7655faa0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Eliptik integraller geometriden ve mekanikten doğdu. Bir elipsin uzunluğu, lem
 
 Niels Henrik Abel 1827'de integrali tersine çevirdi [@abel1827b]. İntegralin ters fonksiyonunu inceledi, onu karmaşık argümanlara genişletti ve iki bağımsız periyodu olduğunu buldu. Ayrıca @exr:ell-lemniscate alıştırmasındaki gibi, lemniskatı cetvel ve pergelle eşit yaylara böldü. Carl Gustav Jacob Jacobi, ters fonksiyonlar üzerine kendi teorisini 1829'da yayımladı [@jacobi1829]. Bu teoride fonksiyonların dönüşümleri ve teta serilerine açılımları vardır.
 
-Joseph Liouville 1847'de özel bir ders dizisi verdi. Bu derslerde çift periyotlu bir fonksiyon başlangıç noktasıydı. Kutupsuz böyle bir fonksiyonun sabit olduğunu ispatladı ve @sec:ell-liouville kısmındaki sonuçları bundan çıkardı. Carl Wilhelm Borchardt bu derslerin notlarını 1880'de yayımladı [@borchardt1880]. Sınırlı tam fonksiyonlar üzerine teorem bugün de Liouville'in adını taşır. Aynı 1847 yılında Gotthold Eisenstein, eliptik fonksiyonları bir kafes üzerindeki toplamlardan kurdu ve bugün onun adını taşıyan çift serileri inceledi [@eisenstein1847].
+Joseph Liouville 1847'de özel bir ders dizisi verdi. Bu derslerde çift periyotlu bir fonksiyon başlangıç noktasıydı. Kutupsuz böyle bir fonksiyonun sabit olduğunu ispatladı ve @sec:ell-liouville kısmındaki sonuçları bundan çıkardı. Carl Wilhelm Borchardt bu derslerin notlarını 1880'de yayımladı [@borchardt1880]. Aynı 1847 yılında Gotthold Eisenstein, eliptik fonksiyonları bir kafes üzerindeki toplamlardan kurdu ve bugün onun adını taşıyan çift serileri inceledi [@eisenstein1847].
 
 Karl Weierstrass, 1860'lı yıllardan başlayarak $\wp$ fonksiyonunu, diferansiyel denklemini ve $g_2$ ile $g_3$ değişmezlerini derslerinin temeli yaptı. Bunları kendisi yayımlamadı. Hermann Amandus Schwarz bu derslerin formüllerini bir araya getirdi [@schwarz1893]. Henry McKean ve Victor Moll'un kitabı, bütün konuyu karmaşık analiz yönünden ele alır: tordan modüler gruba ve lemniskata kadar [@mckeanmoll1997].
 

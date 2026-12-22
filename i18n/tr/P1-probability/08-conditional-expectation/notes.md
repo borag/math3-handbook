@@ -1,22 +1,22 @@
 ---
 title: Notlar
 source: content/P1-probability/08-conditional-expectation/notes.md
-source_hash: "49f75dea"
+source_hash: "d8f2f438"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Bir niceliğin, başka bir niceliğin her değeri için ortalaması verilerden doğdu. 1886'da Francis Galton, 928 yetişkin çocuğun boylarını anne babalarının boylarıyla karşılaştırdı [@galton1886]. Bulduğu etkiye sıradanlığa doğru regresyon dedi. $x \mapsto \mathbb{E}[Y \mid X = x]$ fonksiyonu için kullanılan regresyon sözcüğü onun makalesinden gelir.
+Bir niceliğin, başka bir niceliğin her değeri için ortalaması verilerden doğdu. 1886'da Francis Galton, 928 yetişkin çocuğun boylarını anne babalarının boylarıyla karşılaştırdı [@galton1886]. Bulduğu etkiye sıradanlığa doğru regresyon dedi.
 
-Olasılığı 0 olan bir olaya koşullamak uzun süre soruna yol açtı. Émile Borel, 1909 tarihli ders kitabında küre üzerindeki nokta konusunu tartıştı [@borel1909elements]. Andrey Kolmogorov, 1933'te @sec:ce-general kısmındaki genel tanımı Radon ve Nikodym teoremiyle birlikte verdi [@kolmogorov1933]. Küreyi, koşullu dağılımın yalnızca olaya değil, gözlediğimiz değişkene de ihtiyaç duyduğunu göstermek için kullandı. Joseph Doob, bir σ-cebire göre koşullu beklenen değeri 1953 tarihli stokastik süreçler kitabının ana aracı yaptı ve onunla martingal teorisini kurdu [@doob1953].
+Olasılığı 0 olan bir olaya koşullamak uzun süre soruna yol açtı. Émile Borel, 1909 tarihli ders kitabında küre üzerindeki nokta konusunu tartıştı [@borel1909elements]. Andrey Kolmogorov, 1933'te @sec:ce-general kısmındaki genel tanımı Radon ve Nikodym teoremiyle birlikte verdi [@kolmogorov1933]. Joseph Doob, bir σ-cebire göre koşullu beklenen değeri 1953 tarihli stokastik süreçler kitabının ana aracı yaptı ve onunla martingal teorisini kurdu [@doob1953].
 
 Abraham Wald, 1944'te rastgele bir anda duran bir toplam için @thm:wald-identity içindeki özdeşliği ispatladı [@wald1944]. Buna ardışık analiz için ihtiyaç duydu. Ardışık analizde bir test gözlemleri tek tek alır ve kanıt yeterince güçlü olunca durur.
 
 ## Buradan nereye
 
-Bölüm 9, terim sayısına koşullayarak rastgele bir toplamın üreten fonksiyonunu bulur. Bölüm 12, Markov zincirlerini kurar ve robot örneğindeki gibi birinci adım analizi onların ulaşma olasılıklarını ve ortalama ulaşma sürelerini verir. İstatistikte en iyi kestirici, en küçük kareler regresyonunu verir ve madenî para örneğindeki sonsal ortalama bir Bayes kestirimidir. N6 analiz dersi, @thm:conditional-expectation-exists teoremini Radon ve Nikodym teoremiyle ispatlar. P3, bir σ-cebire göre koşullu beklenen değeri, martingalleri ve isteğe bağlı durdurma teoremini inceler. Bu teorem @exr:ce-wald-proof alıştırmasını kapsar.
+Bölüm 9, terim sayısına koşullayarak rastgele bir toplamın üreten fonksiyonunu bulur. Bölüm 12, Markov zincirlerini kurar ve robot örneğindeki gibi birinci adım analizi onların ulaşma olasılıklarını ve ortalama ulaşma sürelerini verir. İstatistikte en iyi kestirici, en küçük kareler regresyonunu verir ve madenî para örneğindeki sonsal ortalama bir Bayes kestirimidir. P3, bir σ-cebire göre koşullu beklenen değeri, martingalleri ve isteğe bağlı durdurma teoremini inceler. Bu teorem @exr:ce-wald-proof alıştırmasını kapsar.
 
 ## Başka kitaplar
 

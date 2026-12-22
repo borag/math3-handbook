@@ -1,12 +1,12 @@
 ---
 title: Markov özelliği
 source: content/P1-probability/12-markov/01-markov-property.md
-source_hash: "a19e603a"
+source_hash: "88f7fdf9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümden önceki bölümler bağımsız değişkenlerin dizilerini inceledi. Birçok rastgele sistemin adımları bağımsız değildir. Yarınki hava bugünkü havaya bağlıdır, bir tahta oyununda bir sonraki kare şimdiki kareye bağlıdır ve web'de bir okurun açacağı bir sonraki sayfa önünde duran sayfaya bağlıdır. Her durumda geçmiş önemlidir, ama yalnızca şimdiki durum aracılığıyla. Bu kısım bu fikri kesinleştirir.
+Bu bölümden önceki bölümler bağımsız değişkenlerin dizilerini inceledi. Birçok rastgele sistemin adımları bağımsız değildir. Yarınki hava bugünkü havaya bağlıdır ve bir tahta oyununda bir sonraki kare şimdiki kareye bağlıdır. Web'de bir okurun açacağı bir sonraki sayfa önünde duran sayfaya bağlıdır. Her durumda geçmiş önemlidir, ama yalnızca şimdiki durum aracılığıyla. Bu kısım bu fikri kesinleştirir.
 
 $S$ sonlu ya da sayılabilir bir küme olsun, yani [durum uzayı]{.idx}. Elemanları durumlardır. Durumlar için $i, j, k$ yazarız. Değerleri $S$ içinde olan ve hepsi tek bir olasılık uzayında tanımlı bir rastgele değişken dizisi için $X_0, X_1, X_2, \dots$ yazarız. $n$'yi zaman, $X_n$'yi de $n$ anındaki durum olarak düşünürüz.
 
@@ -76,7 +76,7 @@ Aynı kurulum, her $(\mu, P)$ ikilisinin bir olasılık uzayı üzerinde bir Mar
 
 ## Bir zincirin çizgesi
 
-Bir geçiş matrisi ağırlıklı bir yönlü çizgedir. Her durum için bir nokta çizin, $P(i, j) > 0$ olan her ikili için $i$'den $j$'ye bir ok çizin ve oka $P(i, j)$ yazın. $i$'den $i$'ye giden ok bir ilmektir. Bu resim zincirin **geçiş çizgesi**dir (transition graph). Bir durumdan çıkan okların ağırlıkları toplamı 1'dir ve zincir, bir tahta oyunundaki pul gibi oklar boyunca hareket eder: her adımda, ağırlıklarla seçilen bir ok boyunca durumundan ayrılır.
+Bir geçiş matrisi ağırlıklı bir yönlü çizgedir. Her durum için bir nokta çizin, $P(i, j) > 0$ olan her ikili için $i$'den $j$'ye bir ok çizin ve oka $P(i, j)$ yazın. $i$'den $i$'ye giden ok bir ilmektir. Bu resim zincirin **geçiş çizgesi**dir (transition graph). Bir durumdan çıkan okların ağırlıkları toplamı 1'dir. Zincir, bir tahta oyunundaki pul gibi oklar boyunca hareket eder: her adımda, ağırlıklarla seçilen bir ok boyunca durumundan ayrılır.
 
 ::: example ex:markov-three (Üç durumlu bir zincir)
 $S = \{1, 2, 3\}$ üzerinde zincir 1'den kesinlikle 2'ye, 2'den 1'e ya da 3'e ikişer $\frac12$ olasılıkla, 3'ten ise her duruma $\frac13$ olasılıkla gitsin. @fig:markov-chain-diagram içindeki resim bu zincirin çizgesini gösteriyor. 0 olan girdilerin oku yoktur, bu yüzden çizgede 9 girdi için 6 ok vardır. 1'de başlayan $1, 2, 3, 3, 1$ yolunun olasılığı şudur:
@@ -93,7 +93,7 @@ Zincirin bir yolu, çizgenin okları boyunca bir [[walk|yürüyüş]]tür; bu, D
 ::: example ex:markov-weather (Hava zinciri)
 Bir kasabada üç tür gün vardır: güneşli, bulutlu ve yağmurlu. Basit bir model, yarınki havanın yalnızca bugünkü havaya bağlı olduğunu söyler. Olasılıklar satırlarda verilmiştir:
 $$ \begin{array}{c|ccc} & \text{güneşli} & \text{bulutlu} & \text{yağmurlu} \\ \hline \text{güneşli} & 0.7 & 0.2 & 0.1 \\ \text{bulutlu} & 0.3 & 0.4 & 0.3 \\ \text{yağmurlu} & 0.2 & 0.3 & 0.5 \end{array} $$
-Güneşli bir günü 0.7 olasılıkla güneşli bir gün izler, bu yüzden güneşli günler seriler hâlinde gelir. Güneşli günlerden oluşan bir serinin uzunluğu, $1 - 0.7 = 0.3$ parametreli ve ortalaması $\frac{1}{0.3} \approx 3.3$ gün olan bir geometrik dağılıma (@def:geometric) sahiptir, çünkü serinin her günü, geçmişten bağımsız olarak 0.3 olasılıkla seriyi bitirir. @fig:weather-chain içindeki resim çizgeyi ve zincirin @alg:markov-simulate ile çizilmiş 60 gününü gösteriyor.
+Güneşli bir günü 0.7 olasılıkla güneşli bir gün izler, bu yüzden güneşli günler seriler hâlinde gelir. Güneşli günlerden oluşan bir serinin her günü, geçmişten bağımsız olarak 0.3 olasılıkla seriyi bitirir. Bu yüzden serinin uzunluğu, $1 - 0.7 = 0.3$ parametreli ve ortalaması $\frac{1}{0.3} \approx 3.3$ gün olan bir geometrik dağılıma (@def:geometric) sahiptir. @fig:weather-chain içindeki resim çizgeyi ve zincirin @alg:markov-simulate ile çizilmiş 60 gününü gösteriyor.
 :::
 
 ## Sürekli geri gelen dört zincir

@@ -1,7 +1,7 @@
 ---
 title: İki değişkenli normal dağılım
 source: content/P1-probability/07-joint-distributions/07-jd-bivariate-normal.md
-source_hash: "b6a77628"
+source_hash: "2849785b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ f_\rho(x, y) = \frac{1}{2\pi\sqrt{1 - \rho^2}} \exp\Big( -\frac{x^2 - 2\rho x
 Daha genel olarak, $\mu_1, \mu_2 \in \mathbb{R}$ ve $\sigma_1, \sigma_2 > 0$ için $(\mu_1 + \sigma_1 X, \ \mu_2 + \sigma_2 Y)$ vektörü; ortalamaları $\mu_1, \mu_2$, standart sapmaları $\sigma_1, \sigma_2$ ve korelasyonu $\rho$ olan iki değişkenli normal dağılıma sahiptir.
 :::
 
-$\rho = 0$ için yoğunluk, $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$ standart normal yoğunluğuyla $\varphi(x) \varphi(y)$'dir: bu, @fig:jd-joint-density-surface içindeki ok atışıdır. Sonraki önerme “korelasyon” sözcüğünü haklı çıkarır.
+$\rho = 0$ için yoğunluk, $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$ standart normal yoğunluğuyla $\varphi(x) \varphi(y)$'dir: bu, @fig:jd-joint-density-surface içindeki ok atışıdır.
 
 ::: proposition prop:jd-bivariate-normal (İki değişkenli normal dağılımın özellikleri)
 $-1 < \rho < 1$ ve $s = \sqrt{1 - \rho^2}$ olsun.
@@ -42,7 +42,7 @@ Demek ki $f_\rho$, $(Z_1, Y')$ için bir ortak yoğunluktur ve özellikle madde 
 ::: lean prop:jd-bivariate-normal
 :::
 
-Madde 3, bir bilgisayarın iki değişkenli normal çiftleri nasıl ürettiğini gösterir: iki bağımsız normal sayı, sonra tek bir doğrusal adım. Madde 2'den ve kovaryans kurallarından, @def:bivariate-normal içindeki genel dağılımın marjinalleri $\mathcal{N}(\mu_1, \sigma_1^2)$ ve $\mathcal{N}(\mu_2, \sigma_2^2)$'dir ve korelasyonu $\rho$'dur.
+Madde 2'den ve kovaryans kurallarından, @def:bivariate-normal içindeki genel dağılımın marjinalleri $\mathcal{N}(\mu_1, \sigma_1^2)$ ve $\mathcal{N}(\mu_2, \sigma_2^2)$'dir ve korelasyonu $\rho$'dur.
 
 ## Korelasyonsuz, bağımsız demektir
 

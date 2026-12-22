@@ -1,7 +1,7 @@
 ---
 title: Eliptik fonksiyonlar
 source: content/N5-complex-analysis/13-elliptic/index.md
-source_hash: "049366ec"
+source_hash: "005a3dfd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\sin z$ ve $e^{z}$ fonksiyonları tek bir yön boyunca kendini yineler: $e^{z +
 Bir $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ kafesi, bir $P$ temel paralelkenarı (taralı) ve bu paralelkenarın kafes noktaları kadar ötelenmiş bazı kopyaları. Bir eliptik fonksiyon, $z$ noktasında ve her $z + \omega$, $\omega \in \Lambda$ noktasında aynı değeri alır.
 :::
 
-Bu fonksiyonlara eliptik denir, çünkü ilk olarak bir elipsin uzunluğunu veren integrallerin ters fonksiyonları olarak ortaya çıkmışlardır. Teori üç konuyu birleştirir: fonksiyonları veren karmaşık analiz, fonksiyonların sağladığı $y^2 = 4x^3 - g_2 x - g_3$ kübik denklemini veren cebir ve fonksiyonları sınıflandıran kafeslerin aritmetiği. Bir sarkacın salınımı, bir elipsin uzunluğu ve bir kübik eğri üzerindeki grup yasası tek bir fonksiyondan, Weierstrass $\wp$ fonksiyonundan çıkar.
+Bu fonksiyonlara eliptik denir, çünkü ilk olarak bir elipsin uzunluğunu veren integrallerin ters fonksiyonları olarak ortaya çıkmışlardır. Bir sarkacın salınımı, bir elipsin uzunluğu ve bir kübik eğri üzerindeki grup yasası tek bir fonksiyondan, Weierstrass $\wp$ fonksiyonundan çıkar.
 
 ## Hedefler
 

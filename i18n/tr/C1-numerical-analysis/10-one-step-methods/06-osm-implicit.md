@@ -1,7 +1,7 @@
 ---
 title: Kapalı tek adımlı yöntemler
 source: content/C1-numerical-analysis/10-one-step-methods/06-osm-implicit.md
-source_hash: "76861c14"
+source_hash: "b0b57836"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,8 +19,6 @@ $$ y_{n + 1} = y_n + \tfrac{1}{2} h \big( f(t_n, y_n) + f(t_{n + 1}, y_{n + 1}) 
 :::
 
 Kapalı Euler yöntemine geri Euler yöntemi de denir. Yamuk yöntemi, [[trapezoidal-rule|yamuk kuralını]] $\int_{t_n}^{t_{n + 1}} f(t, y(t)) \, dt$ integraline uygular. Heun yöntemi ise sağ taraftaki $y_{n + 1}$'in yerine bir Euler adımı koyan açık yöntemdir. İki yöntem de Runge-Kutta yöntemidir. Kapalı Euler yönteminde $s = 1$, $a_{11} = 1$, $b_1 = c_1 = 1$ olur. Yamuk yönteminde $c = (0, 1)$, $a_{21} = a_{22} = \frac{1}{2}$, $a_{11} = a_{12} = 0$ ve $b = (\frac{1}{2}, \frac{1}{2})$ olur.
-
-Önce denklemlerin çözümü olduğunu gösterelim.
 
 ::: proposition prop:osm-implicit-solvable (Kapalı denklemin bir çözümü vardır)
 $f$, $L$ sabitiyle @eq:osm-lipschitz Lipschitz koşulunu sağlasın, $\theta \in \{ \frac{1}{2}, 1 \}$ ve $g \in \mathbb{R}^{n}$ olsun. $\theta h L < 1$ ise
@@ -44,11 +42,11 @@ $$ y(t_{n + 1}) = y(t_n) + \tfrac{1}{2} h \big( f(t_n, y(t_n)) + f(t_{n + 1}, y(
 $w$ için yazılan denklemi bundan çıkaralım: $\tau_{n + 1} = \frac{1}{2} h \big( f(t_{n + 1}, y(t_{n + 1})) - f(t_{n + 1}, w) \big) + \delta$. Böylece $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h L \lvert \tau_{n + 1} \rvert + \lvert \delta \rvert$ olur. $\frac{1}{2} h L \le \frac{1}{4}$ ile $\lvert \tau_{n + 1} \rvert \le \frac{4}{3} \lvert \delta \rvert = O(h^{3})$ buluruz. Kapalı Euler yönteminde aynı akıl yürütme, hatası en çok $\frac{1}{2} h^{2} \max \lvert y'' \rvert$ olan sağ uç dikdörtgen kuralıyla yapılır ve $\lvert \tau_{n + 1} \rvert \le 2 \cdot \frac{1}{2} h^{2} \max \lvert y'' \rvert$ çıkar.
 :::
 
-Artım fonksiyonları da Lipschitz'tir: kapalı Euler yöntemi için $\Lambda = L / (1 - hL)$ olur (@exr:osm-implicit-newton). Bu yüzden @thm:osm-convergence uygulanabilir ve global hatalar $O(h)$ ile $O(h^{2})$ olur; bu mertebeler @fig:osm-order-check içindeki resimde ölçülmüştü. @sec:osm-long-time kısmında göreceğimiz gibi, osilatörde yamuk yöntemi enerjiyi tam olarak korur.
+Artım fonksiyonları da Lipschitz'tir: kapalı Euler yöntemi için $\Lambda = L / (1 - hL)$ olur (@exr:osm-implicit-newton). Bu yüzden @thm:osm-convergence uygulanabilir ve global hatalar $O(h)$ ile $O(h^{2})$ olur. @sec:osm-long-time kısmında göreceğimiz gibi, osilatörde yamuk yöntemi enerjiyi tam olarak korur.
 
 ## Sabit nokta yinelemesi mi, Newton yöntemi mi
 
-@prop:osm-implicit-solvable, denklemi sabit nokta yinelemesiyle çözmeyi akla getirir. Her yineleme $f$'nin bir kez değerlendirilmesini gerektirir ve hatayı $\theta h L$ çarpanıyla küçültür. Bu, $hL$ küçükken işe yarar. Ama o zaman bir açık yöntem de aynı işi görür ve kapalı yöntemin bir üstünlüğü kalmaz. Kapalı yöntemler $hL$ büyükken kazandırır, o zaman da sabit nokta yinelemesi ıraksar.
+@prop:osm-implicit-solvable, denklemi sabit nokta yinelemesiyle çözmeyi akla getirir. Her yineleme $f$'nin bir kez değerlendirilmesini gerektirir ve hatayı $\theta h L$ çarpanıyla küçültür. Bu, $hL$ küçükken işe yarar. Ama o zaman bir açık yöntem de aynı işi görür. Kapalı yöntemler $hL$ büyükken kazandırır, o zaman da sabit nokta yinelemesi ıraksar.
 
 [[newton-method-systems|Newton yöntemi]] (@def:nle-newton-system) $hL < 1$ koşulunu istemez. $G(z) = z - y_n - h \theta f(t_{n + 1}, z) - g$ için Jacobi matrisi $I - h \theta J$ olur. Burada $J = \partial f / \partial y$ ifadesi $(t_{n + 1}, z)$ noktasında alınır. Her yineleme şunu çözer:
 $$ (I - h \theta J) \, d = -G(z^{(k)}) , \qquad z^{(k + 1)} = z^{(k)} + d . $$ {#eq:osm-newton}
@@ -104,7 +102,7 @@ $$ y' = -50 \, (y - \cos t) , \qquad y(0) = 0 . $$ {#eq:osm-stiff-example}
 Çözümleri $\cos t$ eğrisine (gri) yaklaşan $y' = -50 (y - \cos t)$, $y(0) = 0$ denklemi. (a) $h = 0.03$ ile Euler yöntemi (vurgu rengi) salınır ve durulur. $h = 0.042$ ile Euler yöntemi (siyah) büyüyen bir genlikle salınır. (b) $h = 0.1$ ve $h = 0.3$ ile kapalı Euler yöntemi: ikisi de çözümü izler ve hata $h$ ile birlikte küçülür.
 :::
 
-Sabit nokta yinelemesi aynı problemde başarısız olur. $h = 0.1$ ile $hL = 5$ olur ve Go programının testleri, yinelemenin 30 adımda $10^{10}$'u aştığını bulur. $h = 0.01$ ile $hL = 0.5$ olur ve yineleme yakınsar, ama o zaman bu adımla açık Euler yöntemi de kararlıdır. $f$, $y$ cinsinden afin olduğundan Newton yöntemi @eq:osm-stiff-example denkleminin her adımını tek yinelemede çözer.
+Sabit nokta yinelemesi aynı problemde başarısız olur. $h = 0.1$ ile $hL = 5$ olur. $h = 0.01$ ile $hL = 0.5$ olur ve yineleme yakınsar, ama o zaman bu adımla açık Euler yöntemi de kararlıdır.
 
 Açık yöntemlerin kararlılığının doğruluktan çok daha küçük bir adım istediği böyle bir probleme katı problem denir. Büyük Lipschitz sabiti, çözümün hızlı değişmesinden değil, hızlı bir sönümden gelir. Bölüm 12 bunu kesinleştirir ve hangi yöntemlerin her adım uzunluğu için kararlı kaldığını gösterir.
 

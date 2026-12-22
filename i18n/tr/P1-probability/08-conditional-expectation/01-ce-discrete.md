@@ -1,7 +1,7 @@
 ---
 title: Kesikli bir değişkene göre koşullama
 source: content/P1-probability/08-conditional-expectation/01-ce-discrete.md
-source_hash: "9920125a"
+source_hash: "3d106fb9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Her terim, bir olasılığın pozitif bir sayıya bölümüdür, dolayısıyla n
 
 Aynı ispat daha fazlasını gösterir. @thm:conditional-is-probability gereğince $A \mapsto \mathbb{P}(A \mid X = x)$ bir olasılık ölçüsüdür ve $p_{Y \mid X}(\cdot \mid x)$, $Y$'nin bu ölçü altındaki olasılık kütle fonksiyonudur. Bu yüzden Bölüm 3 ve 4'ün her kuralı, $\mathbb{P}$ yerine $\mathbb{P}(\cdot \mid X = x)$ konarak koşullu dağılım için de geçerlidir.
 
-Tanım, sürekli kullandığımız üç formül verir. Bunlar, Bölüm 2'deki kuralların $\Omega$'nın $\{X = x\}$ olaylarına bölüntüsüne uygulanmış hâlidir. Birincisi, çarpma kuralı:
+Tanım üç formül verir. Bunlar, Bölüm 2'deki kuralların $\Omega$'nın $\{X = x\}$ olaylarına bölüntüsüne uygulanmış hâlidir. Birincisi, çarpma kuralı:
 $$ p_{X,Y}(x, y) = p_X(x) \, p_{Y \mid X}(y \mid x) . $$
 İkincisi, toplam olasılık kuralı (@thm:total-probability):
 $$ p_Y(y) = \sum_x p_{Y \mid X}(y \mid x) \, p_X(x) . $$
@@ -65,9 +65,9 @@ $$ \mathbb{E}[Y \mid X = x] = \sum_y y \, p_{Y \mid X}(y \mid x) . $$
 
 Bu, @def:expectation-discrete içindeki beklenen değerin $\mathbb{P}(\cdot \mid X = x)$ olasılığı için alınmış hâlidir. Dolayısıyla $Y$ bakımından doğrusaldır ve bilinçsiz istatistikçi kuralı geçerlidir: bu seri mutlak yakınsaksa $\mathbb{E}[h(Y) \mid X = x] = \sum_y h(y) \, p_{Y \mid X}(y \mid x)$ olur. $Y$'nin bir beklenen değeri varsa her $\mathbb{E}[Y \mid X = x]$ vardır, çünkü $|y| \, p_{Y \mid X}(y \mid x) \le |y| \, p_Y(y) / p_X(x)$.
 
-Önemli bakış değişikliği şudur. $p_X(x) > 0$ olan her $x$ değeri için bir sayı elde ederiz, yani sonuç $x$'in bir fonksiyonudur:
+$p_X(x) > 0$ olan her $x$ değeri için bir sayı elde ederiz, yani sonuç $x$'in bir fonksiyonudur:
 $$ g(x) = \mathbb{E}[Y \mid X = x] . $$
-İstatistikçiler $g$'ye, $Y$'nin $X$ üzerine [regresyon fonksiyonu]{.idx} derler. Adı, 1886'da oğulların ortalama boyunu babalarının boyuna karşı çizen Francis Galton'dan gelir [@galton1886]. Dört atışta $g(x) = x + 1$'dir: gördüğünüz turaları tutarsınız ve görmediğiniz iki atıştan bir tura daha beklersiniz. Öbür yöndeki fonksiyon $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$'dir ve $g$'nin tersi değildir. İki soru farklıdır; tıpkı Bölüm 2'de $\mathbb{P}(A \mid B)$ ile $\mathbb{P}(B \mid A)$'nın farklı olması gibi.
+İstatistikçiler $g$'ye, $Y$'nin $X$ üzerine [regresyon fonksiyonu]{.idx} derler. Adı, 1886'da oğulların ortalama boyunu babalarının boyuna karşı çizen Francis Galton'dan gelir [@galton1886]. Dört atışta $g(x) = x + 1$'dir: gördüğünüz turaları tutarsınız ve görmediğiniz iki atıştan bir tura daha beklersiniz. Öbür yöndeki fonksiyon $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$'dir ve $g$'nin tersi değildir.
 
 ::: example ex:ce-dice-max (Birinci zar verildiğinde iki zarın maksimumu)
 İki hilesiz zar atın; $X$ birinci zar, $M$ ikisinden büyük olan olsun. $X = x$ verildiğinde ikinci zar $\frac{x - 1}{6}$ olasılıkla $x$'ten küçüktür ve o zaman $M = x$ olur; $\frac16$ olasılıkla $x$'e eşittir; ve her biri $\frac16$ olasılıkla bir $y > x$ değeridir. Yani şu bulunur:
@@ -79,7 +79,7 @@ $x = 1$ için $\frac{42}{12} = 3.5$ çıkar ve olması gereken de budur: o zaman
 
 Birçok beklenen değeri, rastgele bir deneyin ilk adımına göre koşullayarak bulmak daha kolaydır. İlk tura gelene kadar hilesiz bir madenî para atın ve $T$ atış sayısı olsun. $X$ ilk atışın sonucu olsun. $X = \text{tura}$ verildiğinde $T = 1$ olur. $X = \text{yazı}$ verildiğinde, bir atış kaybedildikten sonra oyun yeniden başlar; bu yüzden $T$, $1 + T'$ dağılımına sahiptir, burada $T'$, $T$'nin yeni bir kopyasıdır. $m = \mathbb{E}[T]$ ile bu şunu verir:
 $$ \mathbb{E}[T \mid X = \text{tura}] = 1, \qquad \mathbb{E}[T \mid X = \text{yazı}] = 1 + m . $$
-Kısım 3, $\mathbb{E}[T]$'nin bu iki sayının, $\mathbb{P}(X = \text{tura}) = \mathbb{P}(X = \text{yazı}) = \frac12$ ağırlıklarıyla ortalaması olduğunu ispatlar. Böylece $m = \frac12 \cdot 1 + \frac12 (1 + m)$ ve $m = 2$ olur. Bunu Bölüm 4'ten biliyorduk. Yöntem seri gerektirmez ve serilerin zor olduğu yerlerde, örneğin @exr:ce-two-heads alıştırmasında, işe yarar. İçinde gizli bir koşul vardır: $m = 1 + \frac{m}{2}$ denklemi $m$'yi yalnızca $m < \infty$ olduğunda verir. Burada $T$'nin kuyruğu $\mathbb{P}(T > n) = 2^{-n}$'dir, dolayısıyla @prop:tail-formula gereğince $m$ sonludur.
+Kısım 3, $\mathbb{E}[T]$'nin bu iki sayının, $\mathbb{P}(X = \text{tura}) = \mathbb{P}(X = \text{yazı}) = \frac12$ ağırlıklarıyla ortalaması olduğunu ispatlar. Böylece $m = \frac12 \cdot 1 + \frac12 (1 + m)$ ve $m = 2$ olur. Yöntem seri gerektirmez ve serilerin zor olduğu yerlerde, örneğin @exr:ce-two-heads alıştırmasında, işe yarar. İçinde gizli bir koşul vardır: $m = 1 + \frac{m}{2}$ denklemi $m$'yi yalnızca $m < \infty$ olduğunda verir. Burada $T$'nin kuyruğu $\mathbb{P}(T > n) = 2^{-n}$'dir, dolayısıyla @prop:tail-formula gereğince $m$ sonludur.
 
 ::: pitfall pit:ce-row-not-column (Doğru kenar toplamına bölün)
 $X = x$ üzerine koşullamak için $x$ satırını satır toplamı $p_X(x)$'e bölün; $p_Y(y)$'ye ya da bütün tablonun toplamına değil. Hızlı bir kontrol: elde ettiğiniz sayıların satır boyunca toplamı 1 olmalıdır. Ayrıca $p_{Y \mid X}(y \mid x)$, her sabit $x$ için $y$'nin bir fonksiyonudur; sabit bir $y$ için $x$'in fonksiyonu olarak toplamının 1 olması için bir neden yoktur.

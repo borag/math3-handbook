@@ -1,14 +1,14 @@
 ---
 title: Koşullu beklenen değer bir rastgele değişken olarak
 source: content/P1-probability/08-conditional-expectation/03-ce-tower.md
-source_hash: "2461a8a1"
+source_hash: "b9101036"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki zara ve madenî paralara dönelim. $N = n$ verildiğinde tura sayısının ortalaması $g(n) = \frac{n}{2}$'dir. Zar atılmadan önce $n$'yi bilmeyiz, bu yüzden hangi grup ortalamasının geçerli olduğunu da bilmeyiz. Ama kuralı biliriz: zar ne gösterirse göstersin, grup ortalaması onun yarısıdır. $g(N) = \frac{N}{2}$ rastgele değişkeni, $\{N = n\}$ olayı üzerinde $\frac{n}{2}$ değerini alır.
+Açılıştaki zara ve madenî paralara dönelim. $N = n$ verildiğinde tura sayısının ortalaması $g(n) = \frac{n}{2}$'dir ve $g(N) = \frac{N}{2}$ rastgele değişkeni, $\{N = n\}$ olayı üzerinde $\frac{n}{2}$ değerini alır.
 
-Açılıştaki hesap $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot \frac16 = \mathbb{E}\big[\frac{N}{2}\big]$ idi. Demek ki $H$'nin ortalaması, $g(N)$ rastgele değişkeninin ortalamasına eşittir. Bu kısım $g(N)$'ye bir ad verir ve bu eşitliğin her zaman geçerli olduğunu ispatlar.
+Açılıştaki hesap $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot \frac16 = \mathbb{E}\big[\frac{N}{2}\big]$ idi. Bu kısım $g(N)$'ye bir ad verir ve bu eşitliğin her zaman geçerli olduğunu ispatlar.
 
 ## Tanım
 
@@ -17,7 +17,7 @@ $Y$'nin bir beklenen değeri olsun. $X$ kesikli olsun ya da $(X, Y)$'nin bir ort
 $$ \mathbb{E}[Y \mid X] = g(X) . $$
 :::
 
-Demek ki $\mathbb{E}[Y \mid X]$, $X$'in bir fonksiyonudur: $X$'in değerini bildiğinizde $\mathbb{E}[Y \mid X]$'in değerini de bilirsiniz. $g(x) = 0$ koyduğumuz noktalar önem taşımaz. Kesikli bir $X$ için bunlar $p_X(x) = 0$ olan değerlerdir ve $X$ bu değerleri hiçbir zaman almaz. Yoğunluk olduğunda bu noktalar, $X$'in olasılık 0 ile vurduğu bir küme oluşturur. Bunu @thm:tower-rule ispatında göstereceğiz. Her iki durumda da bütün örneklerimizde $g$ bir Borel fonksiyonudur, bu yüzden @prop:rv-function-of-rv gereğince $g(X)$ bir rastgele değişkendir.
+$g(x) = 0$ koyduğumuz noktalar önem taşımaz. Kesikli bir $X$ için bunlar $p_X(x) = 0$ olan değerlerdir ve $X$ bu değerleri hiçbir zaman almaz. Yoğunluk olduğunda bu noktalar, $X$'in olasılık 0 ile vurduğu bir küme oluşturur. Bunu @thm:tower-rule ispatında göstereceğiz. Her iki durumda da bütün örneklerimizde $g$ bir Borel fonksiyonudur, bu yüzden @prop:rv-function-of-rv gereğince $g(X)$ bir rastgele değişkendir.
 
 ::: example ex:ce-rv-examples (Rastgele değişken olarak koşullu beklenen değerler)
 1. Zar ve madenî paralar: $\mathbb{E}[H \mid N] = \frac{N}{2}$. $\frac12, 1, \dots, 3$ değerlerini alır ve her birinin olasılığı $\frac16$'dır.
@@ -55,7 +55,7 @@ $$ \mathbb{E}[h(X) g(X)] = \int h(x) \, f_X(x) \int y \, \frac{f_{X,Y}(x, y)}{f_
 
 Kesikli bir $X$ için yazılırsa kule kuralı, toplam beklenen değer kuralıdır:
 $$ \mathbb{E}[Y] = \sum_x \mathbb{E}[Y \mid X = x] \, \mathbb{P}(X = x) , $$
-Yoğunluk için ise $\mathbb{E}[Y] = \int \mathbb{E}[Y \mid X = x] \, f_X(x) \, dx$ olur. Bu, Bölüm 2'deki toplam olasılık kuralının ortalamalar için karşılığıdır: $Y = \mathbf{1}_A$ için $\mathbb{P}(A) = \sum_x \mathbb{P}(A \mid X = x) \, \mathbb{P}(X = x)$ der. @fig:ce-tower bunu zar ve madenî paralar için gösterir. Ad, iki beklenen değerin üst üste konmasından gelir: içteki, her grubun içinde $Y$ üzerinden ortalama alır, dıştaki ise sonuçların ortalamasını gruplar üzerinden alır.
+Yoğunluk için ise $\mathbb{E}[Y] = \int \mathbb{E}[Y \mid X = x] \, f_X(x) \, dx$ olur. Bu, Bölüm 2'deki toplam olasılık kuralının ortalamalar için karşılığıdır: $Y = \mathbf{1}_A$ için $\mathbb{P}(A) = \sum_x \mathbb{P}(A \mid X = x) \, \mathbb{P}(X = x)$ der. @fig:ce-tower bunu zar ve madenî paralar için gösterir.
 
 ## İki kural daha
 
@@ -66,8 +66,6 @@ $X$ ve $Y$, @thm:tower-rule içindeki gibi olsun ve $h(X)$'in bir rastgele deği
 ::: proof
 $X = x$ verildiğinde $h(X)$ çarpanı, $h(x)$ sabitidir. Kesikli durumda $\mathbb{E}[h(X) Y \mid X = x] = \sum_y h(x) \, y \, p_{Y \mid X}(y \mid x) = h(x) \, g(x)$ olur. Yoğunluklu durum, toplam yerine integralle aynıdır. $\mathbb{E}[h(X) \mid X]$ için $Y = 1$ değişkenini kullanın. Şimdi $x$ yerine $X$ koyun.
 :::
-
-Bu kural, $X$'in bir fonksiyonunun $\mathbb{E}[\,\cdot \mid X]$ içinde bir sabit gibi davrandığını söyler.
 
 ::: proposition prop:independent-conditioning (Bağımsız bir değişkene göre koşullama)
 $X$ ve $Y$ bağımsız olsun; $X$ kesikli olsun ya da $(X, Y)$'nin bir ortak yoğunluğu olsun ve $Y$'nin bir beklenen değeri olsun. O zaman $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$'dir, yani bir sabittir.

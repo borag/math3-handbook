@@ -1,12 +1,12 @@
 ---
 title: Hata kestirimi ve adım uzunluğu kontrolü
 source: content/C1-numerical-analysis/10-one-step-methods/05-osm-step-control.md
-source_hash: "90c7b8e4"
+source_hash: "3e19a932"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çözümün hızı değiştiğinde sabit bir adım kötü bir seçimdir. Bir gezegenin yakınındaki uydu hızlı hareket eder ve keskin döner, uzakta ise yavaş sürüklenir. Hızlı kısım için yeterince küçük olan bir adım, yavaş kısımda boşuna iş yapar. İyi bir program adımı ilerledikçe, her adımın hatası kullanıcının verdiği toleransa yakın olacak biçimde seçer. Bunun için yerel hatanın ucuza gelen bir kestirimine gerek vardır.
+Çözümün hızı değiştiğinde sabit bir adım kötü bir seçimdir. Hızlı kısım için yeterince küçük olan bir adım, yavaş kısımda boşuna iş yapar. İyi bir program adımı ilerledikçe, her adımın hatası kullanıcının verdiği toleransa yakın olacak biçimde seçer. Bunun için yerel hatanın ucuza gelen bir kestirimine gerek vardır.
 
 ## İki kestirim
 
@@ -70,15 +70,15 @@ h = hnew
 
 Kütlesi ihmal edilebilir bir uzay aracı, Dünya ile Ay'ın düzleminde hareket ediyor. İki cisimle birlikte dönen ve Dünya'nın $(-\mu, 0)$, Ay'ın $(\nu, 0)$ noktasında olduğu koordinatlarda ($\nu = 1 - \mu$) aracın konumu şu denklemleri sağlar:
 $$ \begin{aligned} y_1'' &= y_1 + 2 y_2' - \nu \frac{y_1 + \mu}{D_1} - \mu \frac{y_1 - \nu}{D_2} , & D_1 &= ((y_1 + \mu)^{2} + y_2^{2})^{3/2} , \\ y_2'' &= y_2 - 2 y_1' - \nu \frac{y_2}{D_1} - \mu \frac{y_2}{D_2} , & D_2 &= ((y_1 - \nu)^{2} + y_2^{2})^{3/2} , \end{aligned} $$ {#eq:osm-arenstorf}
-burada $\mu = 0.012277471$'dir. R. Arenstorf bu problemin periyodik yörüngelerini buldu. $y(0) = (0.994, 0)$ ve $y'(0) = (0, -2.00158510637908)$ ile yörünge $T = 17.0652165601580$ periyodundan sonra kapanır [@hairer1993, Kısım II.0]. Birinci mertebeden bir sistem olarak $\mathbb{R}^{4}$ içinde yaşar.
+burada $\mu = 0.012277471$'dir. R. Arenstorf bu problemin periyodik yörüngelerini buldu. $y(0) = (0.994, 0)$ ve $y'(0) = (0, -2.00158510637908)$ ile yörünge $T = 17.0652165601580$ periyodundan sonra kapanır [@hairer1993, Kısım II.0].
 
-@fig:osm-arenstorf içindeki resim, yörüngeyi ve Dormand-Prince çiftinin $\mathrm{tol} = 10^{-6}$ ile attığı adımları gösterir. Program 134 kabul edilen ve 40 reddedilen adım atar; toplamda $f$ 1045 kez değerlendirilir. Adımlar, aracın keskin döndüğü Ay'ın yakınında sıklaşır. 134 adımın 35'i Ay'a uzaklığı 0.1'den az olan noktalarda başlar, ama bu adımlar periyodun yalnızca $\%1.7$'sini kapsar.
+@fig:osm-arenstorf içindeki resim, yörüngeyi ve Dormand-Prince çiftinin $\mathrm{tol} = 10^{-6}$ ile attığı adımları gösterir. Program 134 kabul edilen ve 40 reddedilen adım atar; toplamda $f$ 1045 kez değerlendirilir. 134 adımın 35'i Ay'a uzaklığı 0.1'den az olan noktalarda başlar, ama bu adımlar periyodun yalnızca $\%1.7$'sini kapsar.
 
 ::: figure fig:osm-arenstorf {fig=c1-osm-arenstorf width=0.9}
 Bir periyot boyunca Arenstorf yörüngesi, Dünya (soldaki nokta) ve Ay (sağdaki nokta) ile birlikte dönen koordinatlarda. Eğri, Dormand-Prince çiftiyle $\mathrm{tol} = 10^{-12}$ için hesaplanmıştır. Noktalar, çiftin $\mathrm{tol} = 10^{-6}$ ile kabul ettiği 135 noktadır: Ay'ın yakınında sık, büyük halkalarda seyrek.
 :::
 
-@fig:osm-step-sizes içindeki resim, adım uzunluklarını $t$'ye karşı gösterir. $\mathrm{tol} = 10^{-6}$ ile adım, büyük halkalarda $0.09$ ile $0.3$ arasındadır ve Dünya'nın yakınından her geçişte düşer. Periyodun başında ve sonunda, Ay'ın yakınında yaklaşık $10^{-3}$'e iner. En büyük adım, en küçüğünün 200 katından fazladır. Reddedilmeler adımın hızla küçülmesi gereken yerlerde olur: düşüş noktalarında ve sonda Ay'ın yakınında. $\mathrm{tol} = 10^{-10}$ ile eğri aynı biçimdedir, yaklaşık 6 çarpanı kadar aşağı kaymıştır ve hiç reddedilme yoktur. 6 çarpanı, $\mathrm{err} \approx C h^{5}$ modelinin öngördüğü $10^{4/5} = 6.3$ değerine yakındır.
+@fig:osm-step-sizes içindeki resim, adım uzunluklarını $t$'ye karşı gösterir. $\mathrm{tol} = 10^{-6}$ ile adım, büyük halkalarda $0.09$ ile $0.3$ arasındadır ve Dünya'nın yakınından her geçişte düşer. Periyodun başında ve sonunda, Ay'ın yakınında yaklaşık $10^{-3}$'e iner. En büyük adım, en küçüğünün 200 katından fazladır. $\mathrm{tol} = 10^{-10}$ ile eğri aynı biçimdedir, yaklaşık 6 çarpanı kadar aşağı kaymıştır ve hiç reddedilme yoktur. 6 çarpanı, $\mathrm{err} \approx C h^{5}$ modelinin öngördüğü $10^{4/5} = 6.3$ değerine yakındır.
 
 ::: figure fig:osm-step-sizes {fig=c1-osm-step-sizes width=0.8}
 Dormand-Prince çiftinin Arenstorf yörüngesinde seçtiği adım uzunlukları, $t$'ye karşı, logaritmik ölçekte, $\mathrm{tol} = 10^{-6}$ (siyah) ve $\mathrm{tol} = 10^{-10}$ (vurgu rengi) ile. Boş noktalar ilk çalıştırmanın reddedilen adımlarını gösterir. Adımlar periyodun iki ucunda, Ay'ın yakınında küçüktür ve Dünya'nın yakınından geçişlerde düşer.

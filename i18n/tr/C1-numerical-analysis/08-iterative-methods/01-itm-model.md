@@ -1,7 +1,7 @@
 ---
 title: Model problem
 source: content/C1-numerical-analysis/08-iterative-methods/01-itm-model.md
-source_hash: "0702809a"
+source_hash: "88fc41e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,8 +60,6 @@ Karşı örnek: $\frac{1}{h^{2}} \operatorname{tridiag}(-1, 2, -1)$ matrisine ik
 
 ## Özdeğerler ve özvektörler
 
-Model problem, özdeğerlerini kapalı biçimde bildiğimiz az sayıdaki büyük matristen biridir.
-
 ::: proposition prop:itm-laplacian-eigen (Ayrık Laplasyenin özdeğerleri)
 $h = 1/(m + 1)$ olsun.
 
@@ -80,7 +78,7 @@ $j = 1$ için ilk terim $\sin 0 = 0$'dır ve $j = m$ için son terim $\sin((m + 
 3. İki matris de pozitif özdeğerli simetrik matrislerdir, yani pozitif tanımlıdır ve $\kappa_2$ en büyük özdeğerin en küçüğe oranıdır. $A_1$ için bu oran $\sin^{2}(m\pi h/2) / \sin^{2}(\pi h/2)$'dir. $m\pi h/2 = \pi/2 - \pi h/2$ olduğundan pay $\cos^{2}(\pi h/2)$ olur ve bölüm $\cot^{2}(\pi h/2)$'dir. $A_2$ için bölüm $2\lambda_m / 2\lambda_1$ olup aynı sayıdır. Son olarak küçük $x$ için $\cot x \approx 1/x$'tir.
 :::
 
-@fig:itm-eigenvectors, $m = 7$ için üç özvektörü gösterir. Küçük $k$ değerli düzgün vektörlerin özdeğerleri küçüktür. $k = m$ olan vektör her noktadan sonrakine işaret değiştirir ve en büyük özdeğere sahiptir. Bölüm 5'in diliyle özvektörler ayrık sinüs dalgalarıdır ve $k$ indisi bir frekanstır.
+@fig:itm-eigenvectors, $m = 7$ için üç özvektörü gösterir. Bölüm 5'in diliyle özvektörler ayrık sinüs dalgalarıdır ve $k$ indisi bir frekanstır.
 
 ::: figure fig:itm-eigenvectors {fig=c1-itm-eigenvectors width=0.95}
 $m = 7$, $h = 1/8$ için $A_1$'in $v_1$, $v_2$ ve $v_7$ özvektörleri: ızgara değerleri (vurgulu) $\sin(k\pi x)$ eğrileri üzerinde durur, içi boş noktalar 0 olan sınır değerleridir. Her panelin altında $\lambda_k h^{2} = 4 \sin^{2}(k\pi/16)$ yazılıdır. Düzgün vektörün özdeğeri en küçüktür, noktadan noktaya zikzak çizen vektörün özdeğeri en büyüktür.

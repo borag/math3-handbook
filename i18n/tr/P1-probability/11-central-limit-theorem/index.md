@@ -1,7 +1,7 @@
 ---
 title: Merkezî limit teoremi
 source: content/P1-probability/11-central-limit-theorem/index.md
-source_hash: "22b2191b"
+source_hash: "b8a787d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,4 +31,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 10'dan dağılımda yakınsamaya (@def:convergence-in-distribution), zayıf yasaya (@thm:weak-law) ve Monte Carlo integraline (@alg:monte-carlo) ihtiyacınız var. Bölüm 6'dan normal dağılıma ve onun $\Phi$ dağılım fonksiyonuna (@def:normal-law, @def:standard-normal-cdf) ihtiyacınız var. Bölüm 7'den rastgele değişkenlerin bağımsızlığına (@def:independent-random-variables) ve bağımsız değişkenlerin varyanslarının toplandığı kurala (@thm:variance-of-sum) ihtiyacınız var. Bölüm 9'dan moment üreten fonksiyona, onun 0'daki türevlerine ve toplamlar için kurala (@def:mgf, @thm:mgf-moments, @thm:mgf-sum-independent) ve normal dağılımın moment üreten fonksiyonuna (@prop:mgf-normal) ihtiyacınız var. Analiz dersinden Stirling formülüne (@thm:stirling), Taylor teoremine (@thm:taylor-peano) ve $(1 + \frac{x}{n})^n \to e^x$ limitine (@prop:elem-exp-limit) ihtiyacınız var.
+Bölüm 4'ten varyans formülüne ve Chebyshev ile Jensen eşitsizliklerine (@prop:variance-formula, @thm:chebyshev-inequality, @thm:jensen) ihtiyacınız var. Bölüm 5'ten binom, geometrik ve Poisson dağılımlarına ve Poisson limit teoremine (@def:binomial, @def:geometric, @def:poisson, @thm:poisson-limit) ihtiyacınız var. Bölüm 10'dan dağılımda yakınsamaya (@def:convergence-in-distribution), zayıf yasaya (@thm:weak-law) ve Monte Carlo integraline (@alg:monte-carlo) ihtiyacınız var. Bölüm 6'dan normal dağılıma ve onun $\Phi$ dağılım fonksiyonuna (@def:normal-law, @def:standard-normal-cdf) ihtiyacınız var. Bölüm 7'den rastgele değişkenlerin bağımsızlığına (@def:independent-random-variables) ve bağımsız değişkenlerin varyanslarının toplandığı kurala (@thm:variance-of-sum) ihtiyacınız var. Bölüm 9'dan moment üreten fonksiyona, onun 0'daki türevlerine ve toplamlar için kurala (@def:mgf, @thm:mgf-moments, @thm:mgf-sum-independent) ve normal dağılımın moment üreten fonksiyonuna (@prop:mgf-normal) ihtiyacınız var. Analiz dersinden Stirling formülüne (@thm:stirling), Taylor teoremine (@thm:taylor-peano) ve $(1 + \frac{x}{n})^n \to e^x$ limitine (@prop:elem-exp-limit) ihtiyacınız var.

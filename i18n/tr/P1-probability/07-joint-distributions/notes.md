@@ -1,22 +1,18 @@
 ---
 title: Notlar
 source: content/P1-probability/07-joint-distributions/notes.md
-source_hash: "7aed6d36"
+source_hash: "32c55aaa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Joseph Bertrand, kiriş problemini 1889'da olasılık üzerine yazdığı kitabın başına yakın bir yere koydu [@bertrand1889]. Ona göre üç cevap, “rastgele bir kiriş” ifadesinin, seçme yolu verilmedikçe hiçbir anlam taşımadığını gösteriyordu. Problem, sonsuz kümeler için “rastgele” sözüne karşı standart bir uyarı oldu. 1973'te Edwin Jaynes, bir çembere atılan çubuklar gibi fiziksel bir problemin, dönmeler, ölçek değişimleri ve küçük kaydırmalar altındaki değişmezliği sayesinde cevabı $\frac12$ olarak belirlediğini savundu [@jaynes1973].
+Joseph Bertrand, kiriş problemini 1889'da olasılık üzerine yazdığı kitabın başına yakın bir yere koydu [@bertrand1889]. Ona göre üç cevap, “rastgele bir kiriş” ifadesinin, seçme yolu verilmedikçe hiçbir anlam taşımadığını gösteriyordu. Problem, sonsuz kümeler için “rastgele” sözüne karşı standart bir uyarı oldu.
 
 Irénée-Jules Bienaymé 1853'te bağımsız hataların toplamının varyansının, varyansların toplamı olduğunu ispatladı [@bienayme1853]. Bunu, @ex:jd-sample-mean içindeki gibi, bir ortalamanın hatasını sınırlamak için kullandı.
 
-Francis Galton 1886'da ana babaların ve çocukların boylarını inceledi [@galton1886]. Ortak tabloda eliptik seviye eğrilerini ve çocukların ortalamaya doğru gerilemesini (regresyon) gördü.
-
 Augustin-Louis Cauchy eşitsizliğini toplamlar için 1821'de ispatladı. Hermann Amandus Schwarz da integraller için bir biçimini 1888'de ispatladı [@steele2004, Bölüm 1]. @thm:cauchy-schwarz-expectation teoreminin $t$ cinsinden ikinci dereceden bir polinomla yapılan ispatı Schwarz'ı izler.
-
-George Box ve Mervin Muller, normal rastgele sayılar için yöntemlerini 1958'de yayımladı [@boxmuller1958]. Bu yöntem, normal ikilinin kutupsal biçimini (@sec:jd-change-of-variables) bir algoritmaya dönüştürür.
 
 ## Buradan nereye
 

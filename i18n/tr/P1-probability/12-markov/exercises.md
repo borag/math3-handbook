@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/12-markov/exercises.md
-source_hash: "fe8a7393"
+source_hash: "bb77d9ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

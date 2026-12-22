@@ -1,7 +1,7 @@
 ---
 title: Üstel dağılım
 source: content/P1-probability/06-continuous-distributions/02-cl-exponential.md
-source_hash: "59906ba1"
+source_hash: "927c1743"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Tanım
 
 ::: definition def:exponential-law (Üstel dağılım)
-$\lambda > 0$ olsun. Bir $X$ rastgele değişkeninin yoğunluğu aşağıdaki fonksiyonsa $X$'in hızı $\lambda$ olan **üstel dağılım**ı (exponential distribution) vardır denir:
+$\lambda > 0$ olsun. Bir $X$ rastgele değişkeninin yoğunluğu aşağıdaki fonksiyonsa $X$'in **hız**ı $\lambda$ olan **üstel dağılım**ı (exponential distribution) vardır denir:
 $$ f(x) = \begin{cases} \lambda e^{-\lambda x} , & x \ge 0 , \\ 0 , & x < 0 . \end{cases} $$
 Bunu $X \sim \operatorname{Exp}(\lambda)$ diye yazarız.
 :::

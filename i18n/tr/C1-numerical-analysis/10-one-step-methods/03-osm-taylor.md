@@ -1,7 +1,7 @@
 ---
 title: Taylor yöntemleri
 source: content/C1-numerical-analysis/10-one-step-methods/03-osm-taylor.md
-source_hash: "2b75a1bb"
+source_hash: "af3d18a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,8 +20,6 @@ O zaman tümevarım ve zincir kuralıyla $y^{(k + 1)}(t) = f^{[k]}(t, y(t))$ olu
 $p$. mertebeden **Taylor yöntemi** (Taylor method), artım fonksiyonu ve adımı şöyle olan tek adımlı yöntemdir:
 $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qquad y_{n + 1} = y_n + h f(t_n, y_n) + \frac{h^{2}}{2} f^{[1]}(t_n, y_n) + \dots + \frac{h^{p}}{p!} f^{[p - 1]}(t_n, y_n) . $$ {#eq:osm-taylor}
 :::
-
-$p = 1$ için bu, Euler yöntemidir.
 
 ::: proposition prop:osm-taylor-order (Taylor yöntemlerinin mertebesi)
 $f$'nin $[t_0, T] \times \mathbb{R}^{n}$ üzerinde $p$'ye kadar (dâhil) bütün mertebelerden sürekli kısmi türevleri varsa $p$. mertebeden Taylor yönteminin mertebesi $p$'dir.
@@ -43,9 +41,9 @@ Skaler denklemde bile sonraki türev şimdiden uzundur:
 $$ f^{[2]} = f_{tt} + 2 f_{ty} f + f_{yy} f^{2} + f_y (f_t + f_y f) . $$
 Terim sayısı $k$ ile hızla artar ve bir sistemde her terim, $f$'nin Jacobi matrislerinden ve daha yüksek türev tensörlerinden oluşan bir vektördür. Bu yüzden yüksek mertebeli bir Taylor yöntemi programı bu türevler için kod gerektirir. Böyle bir program, yalnızca $f(t, y)$ değerini döndüren bir kara kutuyla çalışamaz; oysa çoğu programın sunduğu budur.
 
-Formüllerden kaçınmanın bir yolu vardır. [Otomatik türev alma]{.idx}, $y(t_n + s) = \sum_{k} a_k s^{k}$ Taylor katsayılarını toplamlar, çarpımlar ve standart fonksiyonlar için kurallar kullanarak doğrudan $f$'nin programından hesaplar [@griewank2008]. $y' = y^{2}$ için çarpım kuralı şunu verir:
+[Otomatik türev alma]{.idx}, $y(t_n + s) = \sum_{k} a_k s^{k}$ Taylor katsayılarını toplamlar, çarpımlar ve standart fonksiyonlar için kurallar kullanarak doğrudan $f$'nin programından hesaplar [@griewank2008]. $y' = y^{2}$ için çarpım kuralı şunu verir:
 $$ (k + 1) \, a_{k + 1} = \sum_{j = 0}^{k} a_j a_{k - j} , \qquad a_0 = y_n , $$
-böylece $p$. dereceye kadar katsayılar $O(p^{2})$ işlem tutar ve $f^{[k]}$ için hiçbir formül gerekmez. Bu yolla hesaplanan 20 ya da 30. mertebeden Taylor yöntemleri, yüksek doğruluğun gerektiği yerlerde kullanılır: örneğin gök mekaniğinde uzun yörüngeler için ve çözümler için sınırları ispatlayan aralık yöntemlerinde. Çoğu problemde ise sonraki kısımdaki Runge-Kutta yöntemleri yüksek mertebeye yalnızca $f$ değerleriyle ulaşır.
+böylece $p$. dereceye kadar katsayılar $O(p^{2})$ işlem tutar ve $f^{[k]}$ için hiçbir formül gerekmez. Bu yolla hesaplanan 20 ya da 30. mertebeden Taylor yöntemleri, yüksek doğruluğun gerektiği yerlerde kullanılır: örneğin gök mekaniğinde uzun yörüngeler için ve çözümler için sınırları ispatlayan aralık yöntemlerinde.
 
 ::: check chk:osm-taylor
 1. $y' = -y + t$ için 2. mertebeden Taylor yöntemini yazın.

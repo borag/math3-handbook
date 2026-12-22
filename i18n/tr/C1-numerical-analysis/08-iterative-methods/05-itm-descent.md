@@ -1,12 +1,12 @@
 ---
 title: Minimizasyon ve en dik iniş
 source: content/C1-numerical-analysis/08-iterative-methods/05-itm-descent.md
-source_hash: "ba676d93"
+source_hash: "35439f59"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eğri bir yüzey üzerindeki bir top aşağı yuvarlanır ve en alçak noktada durur. Simetrik pozitif tanımlı bir matris için, en alçak noktası $Ax = b$ sisteminin çözümü olan bir yüzey vardır. Sistemi yalnızca $A$ ile çarpımlar kullanarak aşağı yürüyerek çözebiliriz. Bu bakış eşlenik gradyan yöntemine götürür. Onun en basit biçimi en dik iniştir.
+Simetrik pozitif tanımlı bir matris için, en alçak noktası $Ax = b$ sisteminin çözümü olan bir yüzey vardır. Sistemi yalnızca $A$ ile çarpımlar kullanarak aşağı yürüyerek çözebiliriz. Bu bakış eşlenik gradyan yöntemine götürür. Onun en basit biçimi en dik iniştir.
 
 ## İkinci dereceden fonksiyon
 
@@ -90,8 +90,6 @@ Neden bu kadar yavaş? Kesin doğru araması yeni artığı eskisine ortogonal y
 ::: pitfall pit:itm-descent-residual
 En dik iniş her adımda $f$ değerini, dolayısıyla hatanın A-normunu küçültür. Artığı küçültmesi gerekmez. $A = \operatorname{diag}(1, 100)$ ve $e_0 = (1, 0.001)$ için ilk adım $\lVert e \rVert_A$ değerini 0.70 ile çarpar ama $\lVert r \rVert_2$ değerini yaklaşık 4.9 ile çarpar (@exr:itm-cg-monotone).
 :::
-
-Zikzakın çaresi daha iyi bir adım uzunluğu seçmek değil, daha iyi bir yön seçmektir. İlk adımdan sonra, sonraki yön önceki yönler boyunca elde edilen ilerlemeyi geri almamalıdır. Eşlenik doğrultular fikri budur.
 
 ::: check chk:itm-descent
 1. $A = \operatorname{diag}(2, 4)$ ve $b = (2, 4)$ için $f$, $x^{*}$ ve $f(x^{*})$ değerlerini bulun.

@@ -1,7 +1,7 @@
 ---
 title: Kalıcılık ve geçicilik
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "d9641487"
+source_hash: "37dedf46"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Boyut 2. Düzlemi $45°$ döndürelim: $(x, y)$ konumu için $u = x + y$ ve $v =
 $$ P^{2n}(0, 0) = a_n^2 \ge \frac{1}{4n} . $$
 Harmonik seri ıraksar, dolayısıyla 0 kalıcıdır.
 
-Boyut 3, bir taslak. $2n$ adımlık bir yürüyüş, birinci eksenin her yönünde $i$, ikinci eksenin her yönünde $j$ ve üçüncü eksenin her yönünde $k$ adım attığında 0'a döner; burada $i + j + k = n$ olur. Bu yürüyüşleri multinom katsayılarıyla sayalım:
+Boyut 3, bir taslak. $2n$ adımlık bir yürüyüş, birinci eksenin her yönünde $i$, ikinci eksenin her yönünde $j$ ve üçüncü eksenin her yönünde $k$ adım attığında 0'a döner. Burada $i + j + k = n$ olur. Bu yürüyüşleri multinom katsayılarıyla sayalım:
 $$ P^{2n}(0, 0) = \sum_{i + j + k = n} \frac{(2n)!}{(i! \, j! \, k!)^2} \, 6^{-2n} = a_n \sum_{i + j + k = n} \left( \frac{n!}{i! \, j! \, k!} 3^{-n} \right)^2 . $$
 $q_{ijk} = \frac{n!}{i! j! k!} 3^{-n}$ sayıları bir dağılımın olasılıklarıdır, yani $n$ topun 3 kutuya atılmasının sayımlarıdır; bu yüzden toplamları 1'dir. Dolayısıyla karelerinin toplamı en fazla en büyük değerleri olan $Q_n$'dir. Stirling formülüyle en büyük değer $i = j = k = \frac{n}{3}$ civarındadır ve bir $c$ sabiti için $Q_n \le \frac{c}{n}$ olur. Böylece $P^{2n}(0, 0) \le a_n \frac{c}{n} \le \frac{c}{n^{3/2}}$ olur ve seri @prop:p-series gereğince yakınsar. Yani 0 geçicidir.
 :::

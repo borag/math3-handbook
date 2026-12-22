@@ -1,7 +1,7 @@
 ---
 title: Koşullu yoğunluklar
 source: content/P1-probability/08-conditional-expectation/02-ce-densities.md
-source_hash: "77d9841b"
+source_hash: "59178c5a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Negatif olmayan bir sayının pozitif bir sayıya bölümü negatif değildir ve
 
 Kısım 1'in formülleri toplamların yerine integrallerle geçerlidir. Çarpma kuralı $f_{X,Y}(x, y) = f_X(x) \, f_{Y \mid X}(y \mid x)$'tir. Bunu $x$ üzerinden integre edin, yoğunluklar için toplam olasılık kuralını elde edersiniz:
 $$ f_Y(y) = \int_{-\infty}^{\infty} f_{Y \mid X}(y \mid x) \, f_X(x) \, dx , $$
-Bölerek de $f_Y(y) > 0$ için Bayes kuralını elde edersiniz: $f_{X \mid Y}(x \mid y) = f_{Y \mid X}(y \mid x) \, f_X(x) / f_Y(y)$. Bir kez daha, bir model çoğu zaman önce $f_X$ ve $f_{Y \mid X}$ verir ve çarpma kuralı ortak yoğunluğu kurar.
+Bölerek de $f_Y(y) > 0$ için Bayes kuralını elde edersiniz: $f_{X \mid Y}(x \mid y) = f_{Y \mid X}(y \mid x) \, f_X(x) / f_Y(y)$.
 
 ::: example ex:ce-density-examples (Koşullu yoğunluklar)
 1. İki otobüs: $x > 0$ için $f_X(x) = e^{-x}$ ve $y > x$ için $f_{Y \mid X}(y \mid x) = e^{-(y - x)}$. Öbür yönde, $y > 0$ için $f_Y(y) = \int_0^y e^{-y} \, dx = y e^{-y}$, bu yüzden $0 < x < y$ için $f_{X \mid Y}(x \mid y) = \frac{e^{-y}}{y e^{-y}} = \frac1y$. İkinci otobüsün $y$ anında geldiği bilindiğinde, birincisi $(0, y)$ aralığında düzgün dağılmış bir anda gelmiştir.
@@ -55,7 +55,7 @@ Bölerek de $f_Y(y) > 0$ için Bayes kuralını elde edersiniz: $f_{X \mid Y}(x 
 
 ## Karma ikililer ve Bayes kuralı
 
-Koşul olarak aldığımız değişken sürekli, öbürü kesikli olabilir. Aynı kurallar, bir tarafta toplam, öbür tarafta integral ile geçerlidir. İşte klasik bir durum. Bir madenî paranın tura gelme olasılığı $P$ bilinmiyor ve bilgisizliğimizi $(0, 1)$ üzerinde düzgün bir $P$ ile modelliyoruz. $P = p$ verildiğinde parayı $n$ kez atıyoruz ve tura sayısı $K$, $n$ denemeli ve $p$ olasılıklı binom dağılımına sahiptir. $n$ atışın hepsinin tura geldiğini varsayın. Toplam olasılık kuralıyla şu bulunur:
+Koşul olarak aldığımız değişken sürekli, öbürü kesikli olabilir. Aynı kurallar, bir tarafta toplam, öbür tarafta integral ile geçerlidir. Bir madenî paranın tura gelme olasılığı $P$ bilinmiyor ve bilgisizliğimizi $(0, 1)$ üzerinde düzgün bir $P$ ile modelliyoruz. $P = p$ verildiğinde parayı $n$ kez atıyoruz ve tura sayısı $K$, $n$ denemeli ve $p$ olasılıklı binom dağılımına sahiptir. $n$ atışın hepsinin tura geldiğini varsayın. Toplam olasılık kuralıyla şu bulunur:
 $$ \mathbb{P}(K = n) = \int_0^1 p^n \, dp = \frac{1}{n + 1} , $$
 Bayes kuralıyla $K = n$ verildiğinde $P$'nin koşullu yoğunluğu $(0, 1)$ üzerinde $p^n \cdot 1 / \frac{1}{n+1} = (n + 1) p^n$'dir. Sonraki atış şu koşullu olasılıkla turadır:
 $$ \int_0^1 p \, (n + 1) p^n \, dp = \frac{n + 1}{n + 2} . $$

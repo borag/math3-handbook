@@ -1,7 +1,7 @@
 ---
 title: Ulaşma olasılıkları ve birinci adım analizi
 source: content/P1-probability/12-markov/04-markov-hitting.md
-source_hash: "ecbf9cc3"
+source_hash: "2faafcbb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

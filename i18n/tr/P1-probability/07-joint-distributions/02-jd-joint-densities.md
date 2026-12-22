@@ -1,12 +1,12 @@
 ---
 title: Ortak kütle fonksiyonları, ortak yoğunluklar ve marjinaller
 source: content/P1-probability/07-joint-distributions/02-jd-joint-densities.md
-source_hash: "191be46c"
+source_hash: "2358e12b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Adil bir madenî parayı üç kez atın. $X$ ilk iki atıştaki tura sayısı, $Y$ de üç atıştaki toplam tura sayısı olsun. 8 dizinin her birinin olasılığı $\frac18$'dir. $(X, Y)$ ikilisi yalnızca altı değer alır ve her birinin olasılığını bir tabloda sıralayabiliriz. Tek bir değişken için olasılıkların listesi bir olasılık kütle fonksiyonudur. Bir ikili için bu liste, iki girişli bir tablodur.
+Adil bir madenî parayı üç kez atın. $X$ ilk iki atıştaki tura sayısı, $Y$ de üç atıştaki toplam tura sayısı olsun. 8 dizinin her birinin olasılığı $\frac18$'dir. $(X, Y)$ ikilisi yalnızca altı değer alır ve her birinin olasılığını bir tabloda sıralayabiliriz.
 
 ## Ortak olasılık kütle fonksiyonları
 
@@ -18,7 +18,7 @@ $$ p_{X,Y}(x, y) = \mathbb{P}(X = x, \ Y = y) , \qquad (x, y) \in \mathbb{R}^2 .
 İkili, ancak ve ancak $X$ ve $Y$ kesikli olduğunda kesiklidir: $X$ değerlerini $S_1$ kümesinden, $Y$ ise $S_2$ kümesinden alıyorsa $(X, Y)$ değerlerini sayılabilir $S_1 \times S_2$ kümesinden alır. Ortak pmf en az 0'dır, $S$'nin dışında 0'dır ve değerlerinin toplamı sayılabilir toplamsallık gereği 1'dir. Düzlemin bir $B$ kümesi için şu eşitlik geçerlidir:
 $$ \mathbb{P}\big((X, Y) \in B\big) = \sum_{(x, y) \in B \cap S} p_{X,Y}(x, y) . $$
 
-Para örneğinde üçüncü atış yazı olduğunda $X = Y$, tura olduğunda $Y = X + 1$ olur. Dolayısıyla $p_{X,Y}(x, x) = p_{X,Y}(x, x + 1) = \frac12 \, \mathbb{P}(X = x)$ ve bu değer $x = 0, 1, 2$ için $\frac18$, $\frac28$, $\frac18$'dir. @fig:jd-joint-pmf-table içindeki resim tabloyu gösteriyor. Kenarlara yazılan satır ve sütun toplamları, $X$ ve $Y$'nin olasılıklarıdır.
+Para örneğinde üçüncü atış yazı olduğunda $X = Y$, tura olduğunda $Y = X + 1$ olur. Dolayısıyla $p_{X,Y}(x, x) = p_{X,Y}(x, x + 1) = \frac12 \, \mathbb{P}(X = x)$ ve bu değer $x = 0, 1, 2$ için $\frac18$, $\frac28$, $\frac18$'dir. @fig:jd-joint-pmf-table içindeki resim tabloyu gösteriyor.
 
 ::: figure fig:jd-joint-pmf-table {fig=p1-joint-pmf-table width=0.8}
 Üç atıştan ilk ikisindeki tura sayısı $X$ ile üç atıştaki tura sayısı $Y$'nin ortak pmf'si, $\frac18$ birimiyle. Her satır $X$'in olasılığına (sağ kenar), her sütun $Y$'nin olasılığına (alt kenar) toplanır. Boş hücrelerin olasılığı 0'dır.
@@ -29,8 +29,6 @@ Para örneğinde üçüncü atış yazı olduğunda $X = Y$, tura olduğunda $Y 
 ::: definition def:marginal (Marjinal dağılım)
 $(X, Y)$ bir rastgele vektör olsun. $X$'in dağılımı ve $Y$'nin dağılımı, $(X, Y)$'nin **marjinal dağılım**larıdır (marginal distributions), kısaca marjinallerdir. Aynı biçimde $(X_1, \ldots, X_n)$'nin marjinalleri, $X_i$ koordinatlarının dağılımlarıdır.
 :::
-
-Ad, $X$ ve $Y$'nin dağılımlarının kenarlarda durduğu, resimdeki gibi tablolardan gelir.
 
 ::: proposition prop:jd-marginal-pmf (Marjinal pmf'ler)
 $(X, Y)$ kesikli olsun ve değerlerini $S_1 \times S_2$ kümesinden alsın. O zaman şu eşitlikler geçerlidir:
@@ -44,13 +42,13 @@ $\{X = x\}$ olayı, $y \in S_2$ için sayılabilir sonsuzlukta $\{X = x, Y = y\}
 ::: lean prop:jd-marginal-pmf
 :::
 
-Para örneğinde $p_X = (\frac14, \frac12, \frac14)$ ($\{0, 1, 2\}$ üzerinde) ve $p_Y = (\frac18, \frac38, \frac38, \frac18)$ ($\{0, 1, 2, 3\}$ üzerinde). Bunlar, olması gerektiği gibi, Bölüm 5'teki $\operatorname{Bin}(2, \frac12)$ ve $\operatorname{Bin}(3, \frac12)$ dağılımlarıdır.
+Para örneğinde $p_X = (\frac14, \frac12, \frac14)$ ($\{0, 1, 2\}$ üzerinde) ve $p_Y = (\frac18, \frac38, \frac38, \frac18)$ ($\{0, 1, 2, 3\}$ üzerinde). Bunlar, Bölüm 5'teki $\operatorname{Bin}(2, \frac12)$ ve $\operatorname{Bin}(3, \frac12)$ dağılımlarıdır.
 
 ## Ortak yoğunluklar
 
 @sec:jd-random-vectors kısmındaki ok gibi düzlemin bir bölgesindeki bir nokta için tablo işe yaramaz: her tek noktanın olasılığı 0'dır. Tek değişkende olduğu gibi bir yoğunluk kullanırız, bu kez iki değişkenli bir fonksiyon, ve olasılıkları grafiğinin altındaki hacimler olarak hesaplarız.
 
-N2'nin Bölüm 10'undaki çift katlı integrallere ihtiyacımız var. Düzlemdeki bir $f$ fonksiyonu, sonlu sayıda doğru ve sürekli fonksiyon grafikleri dışında sürekliyse parçalı süreklidir. Böyle bir $f \ge 0$ ve böyle eğrilerle sınırlanan bir $B$ bölgesi için $\iint_B f(x, y) \, dx \, dy$ çift katlı integrali, $B$ üzerinde $f$'nin grafiğinin altındaki hacimdir. Bu, sınırsız $B$ için de her iki sırada bir ardışık integraldir ve $\infty$ değerine izin verilir. Bunu yalnızca $f \ge 0$ için ya da mutlak yakınsayan integraller için kullanırız.
+Çift katlı integrallere ihtiyacımız var. Burada onların teorisini bilmeniz gerekmez. Yalnızca bir bölge üzerindeki integrali, art arda alınan iki tek katlı integral olarak hesaplamanız gerekir. İspatları N2'nin Bölüm 10'u verir. Düzlemdeki bir $f$ fonksiyonu, sonlu sayıda doğru ve sürekli fonksiyon grafikleri dışında sürekliyse parçalı süreklidir. Böyle bir $f \ge 0$ ve böyle eğrilerle sınırlanan bir $B$ bölgesi için $\iint_B f(x, y) \, dx \, dy$ çift katlı integrali, $B$ üzerinde $f$'nin grafiğinin altındaki hacimdir. Onu hesaplamak için $x$'i sabit tutup $y$ üzerinden integral alın, sonra sonucun $x$ üzerinden integralini alın. Öbür sıra da aynı değeri verir. Bu, sınırsız $B$ için de geçerlidir ve $\infty$ değerine izin verilir. Bunu yalnızca $f \ge 0$ için ya da mutlak yakınsayan integraller için kullanırız.
 
 ::: definition def:joint-density (Ortak yoğunluk)
 Bir $(X, Y)$ rastgele vektörünün **ortak yoğunluk**u (joint density), tüm $a < b$ ve $c < d$ için şu eşitliği sağlayan, parçalı sürekli bir $f : \mathbb{R}^2 \to [0, \infty)$ fonksiyonudur:
@@ -76,8 +74,6 @@ $\{X \le x\}$ olayı, $B = (-\infty, x] \times \mathbb{R}$ yarı düzlemi için 
 $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y) \, dy \Big) du = \int_{-\infty}^{x} f_X(u) \, du . $$
 Bu, yoğunluğun tanımıdır (@def:density). $Y$ için ispat, $x$ üzerindeki integral içte olacak şekilde aynıdır.
 :::
-
-Marjinal yoğunluk, her düşey doğru boyunca hacmi toplar.
 
 ::: example ex:jd-x-plus-y (Kare üzerinde bir yoğunluk)
 $(X, Y)$'nin ortak yoğunluğu, $[0, 1]^2$ birim karesi üzerinde $f(x, y) = x + y$, dışında 0 olsun. Toplam hacim $\int_0^1 \int_0^1 (x + y) \, dy \, dx = \int_0^1 (x + \frac12) \, dx = 1$ olduğundan $f$ bir yoğunluktur. İç integral marjinaldir: $[0, 1]$ üzerinde $f_X(x) = x + \frac12$ ve simetriden $f_Y(y) = y + \frac12$. $X + Y \le 1$ olasılığı, $x + y = 1$ doğrusunun altındaki üçgenin üzerindeki hacimdir:

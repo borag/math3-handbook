@@ -1,7 +1,7 @@
 ---
 title: Koşullu varyans formülü
 source: content/P1-probability/08-conditional-expectation/04-ce-variance.md
-source_hash: "c2e45a11"
+source_hash: "35cb9fce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ \operatorname{Var}(Y) = \mathbb{E}[v(X)] + \mathbb{E}[g(X)^2] - \mathbb{E}[g(
 ::: lean thm:total-variance
 :::
 
-İki terimin istatistikte adları vardır. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ grupların içindeki varyanstır, $\operatorname{Var}(\mathbb{E}[Y \mid X])$ ise gruplar arasındaki varyanstır. Varyans analizi yöntemi bu iki parçayı karşılaştırır.
+İki terimin istatistikte adları vardır. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ grupların içindeki varyanstır, $\operatorname{Var}(\mathbb{E}[Y \mid X])$ ise gruplar arasındaki varyanstır.
 
 İki terim de negatif değildir, bu yüzden teorem iki eşitsizlik verir. Birincisi, $\operatorname{Var}(\mathbb{E}[Y \mid X]) \le \operatorname{Var}(Y)$: koşullu ortalamalar $Y$'den daha az yayılır. Eşitlik, ancak ve ancak $\mathbb{E}[\operatorname{Var}(Y \mid X)] = 0$ olduğunda, yani $Y$ olasılık 1 ile $X$'in bir fonksiyonu olduğunda geçerlidir (@exr:ce-variance-zero). İkincisi, $\mathbb{E}[\operatorname{Var}(Y \mid X)] \le \operatorname{Var}(Y)$: ortalamada $X$'i bilmek $Y$'yi daha az belirsiz yapar.
 

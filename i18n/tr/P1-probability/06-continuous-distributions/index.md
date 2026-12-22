@@ -1,7 +1,7 @@
 ---
 title: Klasik sürekli dağılımlar
 source: content/P1-probability/06-continuous-distributions/index.md
-source_hash: "22c1cd2d"
+source_hash: "a2c76b44"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 1'den bir aralık üzerindeki düzgün olasılığı bilmeniz gerekir (@def:uniform-interval). Bölüm 3'ten yoğunlukları, dağılım fonksiyonlarını, monoton bir fonksiyonun yoğunluğunu ve kantil dönüşümünü bilmeniz gerekir (@def:density, @thm:cdf-properties, @thm:density-transform, @thm:quantile-transform). Bölüm 4'ten yoğunluğu olan bir değişkenin beklenen değerini, bilinçsiz istatistikçi kuralını, varyansı ve kuyruk formülünü bilmeniz gerekir (@def:expectation-density, @thm:lotus, @prop:variance-formula, @prop:tail-formula). Bölüm 5'ten geometrik dağılımı ve belleksizlik özelliğini bilmeniz gerekir (@def:geometric, @thm:geometric-memoryless, @prop:dl-slots-limit). Kalkülüs dersinden has olmayan integralleri, Gauss integralini (@thm:gaussian-integral), gama fonksiyonunu (@def:gamma-function) ve Simpson kuralını (@def:simpson-rule, @thm:simpson-error) bilmeniz gerekir.
+Bölüm 1'den bir aralık üzerindeki düzgün olasılığı bilmeniz gerekir (@def:uniform-interval). Bölüm 2'den bağımsız olayların tümleyenleriyle ilgili kuralı bilmeniz gerekir (@prop:cp-independent-complements). Bölüm 3'ten yoğunlukları, dağılım fonksiyonlarını, monoton bir fonksiyonun yoğunluğunu ve kantil dönüşümünü bilmeniz gerekir (@def:density, @thm:cdf-properties, @thm:density-transform, @thm:quantile-transform). Bölüm 4'ten yoğunluğu olan bir değişkenin beklenen değerini, bilinçsiz istatistikçi kuralını, varyansı ve kuyruk formülünü bilmeniz gerekir (@def:expectation-density, @thm:lotus, @prop:variance-formula, @prop:tail-formula). Bölüm 5'ten geometrik dağılımı ve belleksizlik özelliğini bilmeniz gerekir (@def:geometric, @thm:geometric-memoryless, @prop:dl-slots-limit). Kalkülüs dersinden has olmayan integralleri, Gauss integralini (@thm:gaussian-integral), gama fonksiyonunu (@def:gamma-function) ve Simpson kuralını (@def:simpson-rule, @thm:simpson-error) bilmeniz gerekir.

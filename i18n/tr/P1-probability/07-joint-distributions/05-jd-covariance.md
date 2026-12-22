@@ -1,7 +1,7 @@
 ---
 title: Kovaryans ve korelasyon
 source: content/P1-probability/07-joint-distributions/05-jd-covariance.md
-source_hash: "fe541b5f"
+source_hash: "4cc33c36"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Bir çarpımın beklenen değeri
 
-Bölüm 4, bağımsız değişkenler için $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ kuralını vaat etmişti. Şimdi bunu @thm:exp-general-agrees teoreminin 1. maddesiyle ispatlıyoruz.
+Bölüm 4, bağımsız değişkenler için $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ kuralını vaat etmişti.
 
 ::: theorem thm:expectation-product-independent (Bağımsız değişkenlerin çarpımının beklenen değeri)
 $X$ ve $Y$ bağımsız ve integrallenebilir olsun. O zaman $XY$ integrallenebilirdir ve şu eşitlik geçerlidir:
@@ -35,7 +35,7 @@ Adım 3: genel durum. Adım 2 gereğince $\mathbb{E}[|XY|] = \mathbb{E}[|X|] \, 
 
 ## Kovaryans
 
-$\mathbb{E}[XY] - \mathbb{E}[X] \, \mathbb{E}[Y]$ farkı, $X$ ve $Y$'nin bu kuraldan ne kadar uzak olduğunu ölçer. Bağımsız değişkenler için bu fark 0'dır.
+$\mathbb{E}[XY] - \mathbb{E}[X] \, \mathbb{E}[Y]$ farkı, $X$ ve $Y$'nin bu kuraldan ne kadar uzak olduğunu ölçer.
 
 ::: definition def:covariance (Kovaryans)
 $X$ ve $Y$'nin ikinci momentleri sonlu olsun: $\mathbb{E}[X^2] < \infty$ ve $\mathbb{E}[Y^2] < \infty$. $X$ ve $Y$'nin **kovaryans**ı (covariance) şudur:
@@ -75,8 +75,6 @@ $X_i$'ler ikişerli korelasyonsuzsa, özellikle bağımsızsa, $\operatorname{Va
 $$ \operatorname{Var}\Big( \sum_i X_i \Big) = \operatorname{Cov}\Big( \sum_i X_i, \sum_j X_j \Big) = \sum_{i} \sum_{j} \operatorname{Cov}(X_i, X_j) . $$
 $i = j$ olan terimler varyanslardır. $i \ne j$ olan terimler çiftler hâlinde gelir: $\operatorname{Cov}(X_i, X_j) = \operatorname{Cov}(X_j, X_i)$. Bağımsız değişkenler, @prop:jd-covariance-rules önermesinin 4. maddesi gereğince korelasyonsuzdur.
 :::
-
-İki değişken için: $\operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2 \operatorname{Cov}(X, Y)$. Bir toplamın varyansı, ortak dağılıma yalnızca kovaryans üzerinden bağlıdır.
 
 ::: example ex:jd-negative-binomial-variance (Negatif binom dağılımının varyansı)
 Başarı olasılığı $p$ olan bağımsız denemelerde $N_r$, $r$'inci başarının geldiği deneme olsun; yani $N_r \sim \operatorname{NegBin}(r, p)$. @ex:jd-geometric-gaps gereğince $N_r = G_1 + \cdots + G_r$ olur; burada $G_i \sim \operatorname{Geom}(p)$ bağımsızdır ve her birinin varyansı $(1 - p)/p^2$'dir (@prop:dl-geometric-mean-variance). @thm:variance-of-sum teoremi gereğince şu bulunur:
@@ -121,7 +119,7 @@ $X$ ve $Y$'nin ikinci momentleri sonlu ve varyansları pozitif olsun. O zaman $-
 @thm:cauchy-schwarz-expectation teoremini $X' = X - \mathbb{E}[X]$ ve $Y' = Y - \mathbb{E}[Y]$ değişkenlerine uygulayın. Bu, $\operatorname{Cov}(X, Y)^2 \le \operatorname{Var}(X) \operatorname{Var}(Y)$ verir, yani $\rho^2 \le 1$. $|\rho| = 1$ ise eşitlik vardır, dolayısıyla bir $t$ için olasılık 1 ile $Y' = t X'$ olur (burada teoremdeki $b \ne 0$'dır, çünkü $\operatorname{Var}(Y) > 0$). O zaman $Y = tX + (\mathbb{E}[Y] - t\,\mathbb{E}[X])$ olur ve $\operatorname{Cov}(X, Y) = t \operatorname{Var}(X)$, $t$'nin işaretini taşır. Tersine, $Y = aX + b$ ise $\operatorname{Cov}(X, Y) = a \operatorname{Var}(X)$ ve $\operatorname{Var}(Y) = a^2 \operatorname{Var}(X)$ olur, dolayısıyla $\rho = a / |a|$.
 :::
 
-Zar ve toplam için $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ ve $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery içindeki resim, birkaç korelasyon için nokta bulutlarını gösteriyor. Korelasyon, bulutun bir doğruya ne kadar yakın olduğunu ölçer. Doğrunun eğimini ölçmez.
+Zar ve toplam için $\operatorname{Var}(S) = 2 \cdot \frac{35}{12}$ ve $\rho(X, S) = \frac{35/12}{\sqrt{35/12 \cdot 35/6}} = \frac{1}{\sqrt2} \approx 0.71$. @fig:jd-correlation-gallery içindeki resim, birkaç korelasyon için nokta bulutlarını gösteriyor. Korelasyon, bulutun bir doğruya ne kadar yakın olduğunu ölçer, doğrunun eğimini ölçmez.
 
 ::: figure fig:jd-correlation-gallery {fig=p1-correlation-gallery width=1}
 $-0.9$, $-0.5$, $0$, $0.5$ ve $0.9$ korelasyonlu iki değişkenli normal dağılımlardan (@sec:jd-bivariate-normal) simüle edilmiş 200 çift. $|\rho|$ 1'e ne kadar yakınsa bulut bir doğruya o kadar yakındır. İşaret, doğrunun yönünü verir.

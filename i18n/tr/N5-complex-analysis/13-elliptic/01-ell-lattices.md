@@ -1,12 +1,12 @@
 ---
 title: Kafesler ve periyotlar
 source: content/N5-complex-analysis/13-elliptic/01-ell-lattices.md
-source_hash: "66c14edd"
+source_hash: "c5f85623"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{C}$ üzerinde bir $f$ fonksiyonunun her $z$ için $f(z + \omega) = f(z)$ oluyorsa $\omega$ periyoduna sahip olduğu söylenir. Üstel fonksiyonun periyodu $2\pi i$'dir ve bütün periyotları $2\pi i n$ katlarıdır. Bu kısım, periyotlar iki yönde uzandığında bir fonksiyonun sahip olabileceği periyot kümelerini ve böyle bir fonksiyonun üzerinde yaşadığı yüzeyi anlatır.
+$\mathbb{C}$ üzerinde bir $f$ fonksiyonunun her $z$ için $f(z + \omega) = f(z)$ oluyorsa $\omega$ periyoduna sahip olduğu söylenir. Üstel fonksiyonun periyodu $2\pi i$'dir ve bütün periyotları $2\pi i n$ katlarıdır.
 
 ## Kafesler
 
@@ -16,7 +16,10 @@ $$ \Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2 = \{ m \omega_1 + n \omeg
 $(\omega_1, \omega_2)$ ikilisi $\Lambda$'nın bir tabanıdır.
 :::
 
-Bir kafes, $\mathbb{C}$ toplamsal grubunun bir alt grubudur. $\omega_2 / \omega_1$ üzerindeki koşul, noktaları gerçek doğru üzerinde duran ve $0$'a istenildiği kadar yaklaşan $\mathbb{Z} + \mathbb{Z} \sqrt2$ gibi kümeleri dışarıda bırakır. Bir kafesin noktaları birbirinden uzak durur ve bir sonraki lemma bunu kesin hâle getirir. Şu gösterimleri kullanıyoruz:
+::: lean def:ell-lattice
+:::
+
+Bir kafes, $\mathbb{C}$ toplamsal grubunun bir alt grubudur. $\omega_2 / \omega_1$ üzerindeki koşul, noktaları gerçek doğru üzerinde duran ve $0$'a istenildiği kadar yaklaşan $\mathbb{Z} + \mathbb{Z} \sqrt2$ gibi kümeleri dışarıda bırakır. Şu gösterimleri kullanıyoruz:
 $$ A = |\operatorname{Im}(\bar\omega_1 \omega_2)| , \qquad h = \frac{A}{\max(|\omega_1|, |\omega_2|)} . $$ {#eq:ell-height}
 $A$ sayısı, kenarları $\omega_1$ ve $\omega_2$ olan paralelkenarın alanıdır ve bağımsızlık nedeniyle $A > 0$'dır.
 
@@ -40,6 +43,9 @@ Farklı tabanlar aynı kafesi gerebilir. $(\omega_1 + \omega_2, \omega_2)$ ikili
 $\Lambda$ bir kafes olsun. $\Lambda$ için bir **eliptik fonksiyon** (elliptic function), her $z \in \mathbb{C}$ ve her $\omega \in \Lambda$ için $f(z + \omega) = f(z)$ olan, $\mathbb{C}$ üzerinde bir meromorf $f$ fonksiyonudur.
 :::
 
+::: lean def:ell-elliptic-function
+:::
+
 Bir tabanın iki periyodu olan $\omega_1$ ve $\omega_2$'yi denetlemek yeterlidir, çünkü her kafes noktası bunların ve negatiflerinin bir toplamıdır. $\Lambda$ için eliptik fonksiyonların toplamları, çarpımları ve oranları, payda sıfır fonksiyonu olmadıkça $\Lambda$ için eliptiktir. Böylece $\Lambda$ için eliptik fonksiyonlar, sabitleri içeren bir cisim oluşturur. Eliptik bir fonksiyonun türevi eliptiktir: $f(z + \omega) = f(z)$ eşitliğinin türevini alın. Aynı anlamda [çift periyotlu fonksiyon]{.idx} adı da kullanılır.
 
 Ölçek değişikliği eliptik fonksiyonları bir kafesten ötekine taşır. $f$, $\Lambda$ için eliptikse ve $c \ne 0$ ise $g(z) = f(z / c)$, $c \Lambda$ kafesi için eliptiktir, çünkü $g(z + c \omega) = f(z/c + \omega) = g(z)$.
@@ -51,6 +57,9 @@ Bir tabanın iki periyodu olan $\omega_1$ ve $\omega_2$'yi denetlemek yeterlidir
 ::: definition def:ell-fundamental-parallelogram (Temel paralelkenar)
 $(\omega_1, \omega_2)$, $\Lambda$'nın bir tabanı ve $a \in \mathbb{C}$ olsun. köşesi $a$ olan **temel paralelkenar** (fundamental parallelogram) şudur:
 $$ P_a = \{ a + s \omega_1 + t \omega_2 : 0 \le s < 1 , \ 0 \le t < 1 \} . $$ {#eq:ell-parallelogram}
+:::
+
+::: lean def:ell-fundamental-parallelogram
 :::
 
 @fig:ell-opening içindeki resim, eğik tabanlı bir kafes için $P_0$'ı gösteriyor. $\omega_1$ ve $\omega_2$, $\mathbb{R}$ üzerinde $\mathbb{C}$ için bir taban oluşturduğundan düzlemin her $z$ noktası, gerçek $s, t$ ile $z = a + s \omega_1 + t \omega_2$ biçiminde yazılabilir. $m = \lfloor s \rfloor$ ve $n = \lfloor t \rfloor$ ile $z - m \omega_1 - n \omega_2$ noktası $P_a$ içinde kalır. Bu nokta, $P_a$'nın $z$'den bir kafes noktası kadar farklı olan tek noktasıdır, çünkü $P_a$'nın iki noktası, $|s|, |t| < 1$ olmak üzere $s \omega_1 + t \omega_2$ kadar farklıdır. Böylece $\omega \in \Lambda$ olmak üzere $P_a + \omega$ ötelenmiş kopyaları düzlemi çakışmadan örter.
@@ -65,13 +74,16 @@ $z, w \in \mathbb{C}$ noktaları, $z - w \in \Lambda$ ise $\Lambda$ modülüne g
 $\Lambda$ kafesinin **karmaşık tor**u (complex torus), $[z] = z + \Lambda$ denklik sınıflarının $\mathbb{C} / \Lambda$ kümesidir. Ona $d([z], [w]) = \min_{\omega \in \Lambda} |z - w - \omega|$ metriğini veririz.
 :::
 
+::: lean def:ell-torus
+:::
+
 @lem:ell-lattice-bound gereğince $z - w$'ye yalnızca sonlu sayıda $\omega$ yaklaştığından minimum vardır. Her sınıf $P_a$ ile tek bir noktada kesişir, bu yüzden tor, karşılıklı kenarları özdeşleştirilmiş kapalı $\bar P_a$ paralelkenarıdır. Alt kenar, $\omega_2$ ötelemesiyle üst kenara, sol kenar da $\omega_1$ ötelemesiyle sağ kenara yapıştırılır. @fig:ell-torus içindeki resim yapıştırmayı ve ortaya çıkan yüzeyi gösterir.
 
 ::: figure fig:ell-torus {fig=n5-ell-torus width=1}
 Solda: eşit oklu kenarları özdeşleştirilmiş bir temel paralelkenar. Sağda: yapıştırmanın verdiği yüzey. Alt kenar dış çember olur, sol kenar tüpün çevresindeki küçük bir çember olur ve dört köşe tek bir nokta olur.
 :::
 
-$z \mapsto [z]$ izdüşümü süreklidir ve kompakt $\bar P_a$ kümesini tor üzerine gönderir, bu yüzden tor kompakttır. $\Lambda$ için bir $f$ eliptik fonksiyonu, tor üzerinde $\mathbb{C} \cup \{ \infty \}$ değerli bir $[z] \mapsto f(z)$ fonksiyonu tanımlar. Her noktanın yakınında izdüşüm, küçük bir diskten tordaki bir komşuluğa birebir örten bir dönüşümdür. Bu disklerle tor bir Riemann yüzeyi olur ve $\Lambda$ için eliptik fonksiyonlar onun üzerindeki meromorf fonksiyonlardır. Bu dile ihtiyacımız yok. Sonucuna ihtiyacımız var: eliptik bir fonksiyon, kompakt bir küme üzerindeki fonksiyon gibi davranır.
+$z \mapsto [z]$ izdüşümü süreklidir ve kompakt $\bar P_a$ kümesini tor üzerine gönderir, bu yüzden tor kompakttır. $\Lambda$ için bir $f$ eliptik fonksiyonu, tor üzerinde $\mathbb{C} \cup \{ \infty \}$ değerli bir $[z] \mapsto f(z)$ fonksiyonu tanımlar. Her noktanın yakınında izdüşüm, küçük bir diskten tordaki bir komşuluğa birebir örten bir dönüşümdür. Bu disklerle tor bir Riemann yüzeyi olur ve $\Lambda$ için eliptik fonksiyonlar onun üzerindeki meromorf fonksiyonlardır.
 
 Torun aritmetiği $\mathbb{C}$'den gelir. $[z] + [w] = [z + w]$ toplamı, sınıflardan seçilen noktalara bağlı değildir, bu yüzden $\mathbb{C} / \Lambda$ bir değişmeli gruptur. @sec:ell-curves kısmında bu grup yasası bir kübik eğri üzerinde yeniden bulunuyor.
 

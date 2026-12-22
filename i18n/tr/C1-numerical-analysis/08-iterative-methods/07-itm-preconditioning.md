@@ -1,12 +1,12 @@
 ---
 title: Ön koşullandırma
 source: content/C1-numerical-analysis/08-iterative-methods/07-itm-preconditioning.md
-source_hash: "d5425298"
+source_hash: "89406bdc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eşlenik gradyan yöntemi yaklaşık $\sqrt{\kappa}$ adım ister ve model problemde $\kappa \approx 0.4/h^{2}$ olur. Problemi değiştiremeyiz ama sistemi değiştirebiliriz. $M \approx A$ ise ve $M^{-1}$ ucuza uygulanabiliyorsa, $M^{-1} A x = M^{-1} b$ sistemi aynı çözüme ve birim matrise yakın bir matrise sahiptir. $M = A$ seçimi tek adım ister, ama o adım $A$ ile yapılan bir çözümdür. $M = I$ seçimi ise hiçbir şeyi değiştirmez. İyi ön koşullandırıcılar ikisinin arasında yer alır ve büyük hesaplamalarda Krylov yönteminin seçiminden daha önemlidir.
+Eşlenik gradyan yöntemi yaklaşık $\sqrt{\kappa}$ adım ister ve model problemde $\kappa \approx 0.4/h^{2}$ olur. $M \approx A$ ise ve $M^{-1}$ ucuza uygulanabiliyorsa, $M^{-1} A x = M^{-1} b$ sistemi aynı çözüme ve birim matrise yakın bir matrise sahiptir. $M = A$ seçimi tek adım ister, ama o adım $A$ ile yapılan bir çözümdür. $M = I$ seçimi ise hiçbir şeyi değiştirmez. İyi ön koşullandırıcılar ikisinin arasında yer alır ve büyük hesaplamalarda Krylov yönteminin seçiminden daha önemlidir.
 
 ## Ön koşullandırılmış eşlenik gradyan yöntemi
 
@@ -74,7 +74,7 @@ Model problemde artığı $10^{8}$ kat azaltmak için gereken eşlenik gradyan a
 
 Bir IC(0) adımı $16n$'ye karşılık yaklaşık $26n$ flop tutar, bu yüzden iş kazancı $m = 128$ için yaklaşık $1.5$'tir. Daha iyi ön koşullandırıcılar daha çok dolgu tutar ya da modifiye eksik Cholesky yönteminde olduğu gibi köşegeni değiştirir. Bu, $\hat{\kappa}$ değerini $h^{-1}$ mertebesine indirir [@saad2003]. [Çok ızgaralı]{.idx} ön koşullandırıcılar onu $h$'den bağımsız kılar.
 
-@fig:itm-work bölümü bir araya getirir. Model problemde artığı $10^{8}$ kat azaltmak için gereken $W$ işini flop cinsinden, $n = m^{2}$'ye karşı gösterir. Jacobi, Gauss-Seidel ve bant Cholesky yöntemleri $n^{2}$ gibi büyür. En iyi SOR, eşlenik gradyan ve IC(0) yöntemleri $n^{3/2}$ gibi büyür. $n = 16\,384$ için hızlı yinelemeli yöntemler Cholesky'den yaklaşık dört kat ucuzdur ve aradaki fark $n$ ile büyür. Üç boyutta çok daha hızlı büyür.
+@fig:itm-work bölümü bir araya getirir. Model problemde artığı $10^{8}$ kat azaltmak için gereken $W$ işini flop cinsinden, $n = m^{2}$'ye karşı gösterir. Jacobi, Gauss-Seidel ve bant Cholesky yöntemleri $n^{2}$ gibi büyür. En iyi SOR, eşlenik gradyan ve IC(0) yöntemleri $n^{3/2}$ gibi büyür. $n = 16\,384$ için hızlı yinelemeli yöntemler Cholesky'den yaklaşık dört kat ucuzdur ve aradaki fark $n$ ile büyür.
 
 ::: figure fig:itm-work {fig=c1-itm-work width=0.85}
 Model problemin artığını $10^{8}$ kat azaltmak için gereken $W$ işi, flop cinsinden; $m = 16, 32, 64, 128$ için $n = m^{2}$'ye karşı, logaritmik ölçeklerde. SOR, eşlenik gradyan ve IC(0) adımları ölçülmüştür. Jacobi ve Gauss-Seidel adımları spektral yarıçaptan öngörülmüştür. Bir adım $6n$ (Jacobi, Gauss-Seidel), $8n$ (SOR), $16n$ (eşlenik gradyan) ya da $26n$ flop (IC(0)) tutar. Bant Cholesky yaklaşık $n m^{2} + 4nm$ flop tutar.

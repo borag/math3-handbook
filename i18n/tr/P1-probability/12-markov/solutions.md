@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/P1-probability/12-markov/solutions.md
-source_hash: "3608e16c"
+source_hash: "5993924a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ $Y_0 = a$ ve $Y_1 = a$ verilmişse zincir $X_0 = 1$ ve $X_1 = 2$ durumlarındayd
 ::: solution exr:markov-patterns
 1. Durum 0 (ilerleme yok) ya da 1 (son atış turaydı) olsun. 0'dan gelen bir tura 1'e götürür. 1'den gelen bir tura durumu 1'de tutar, bir yazı ise beklemeyi bitirir. Böylece $k_0 = 1 + \frac12 k_1 + \frac12 k_0$ ve $k_1 = 1 + \frac12 k_1$ olur. Sonra $k_1 = 2$ ve $k_0 = 2 + k_1 = 4$ bulunur.
 2. @chk:markov-hitting içindeki denklemler $k_0 = 2 + k_1$, $k_1 = \frac32 + \frac34 k_0$ verir, yani $k_0 = \frac72 + \frac34 k_0$ ve $k_0 = 14$ olur.
-3. Her örüntü, verilen bir atış çiftinde $\frac14$ olasılıkla görülür, bu yüzden uzun vadede her biri ortalama olarak 4 çiftte bir görülür. TT görülmeleri üst üste binebilir: TTT atışları bunlardan ikisini içerir. Yani TT öbekler hâlinde gelir ve öbekler arasındaki boşluklar ortalama olarak 4'ten uzundur. TY görülmeleri üst üste binemez. Zincirde, 1 durumunda TY'nin başarısızlığı bir turadır ve bu yürüyüşü 1'de tutar; TT'nin 1 durumundaki başarısızlığı ise bir yazıdır ve onu 0'a geri gönderir.
+3. Her örüntü, verilen bir atış çiftinde $\frac14$ olasılıkla görülür, bu yüzden uzun vadede her biri ortalama olarak 4 çiftte bir görülür. TT görülmeleri üst üste binebilir: TTT atışları bunlardan ikisini içerir. Yani TT öbekler hâlinde gelir ve öbekler arasındaki boşluklar ortalama olarak 4'ten uzundur. TY görülmeleri üst üste binemez. Zincirde, 1 durumunda TY'nin başarısızlığı bir turadır ve bu yürüyüşü 1'de tutar. TT'nin 1 durumundaki başarısızlığı ise bir yazıdır ve onu 0'a geri gönderir.
 :::
 
 ::: solution exr:markov-reflecting-walk

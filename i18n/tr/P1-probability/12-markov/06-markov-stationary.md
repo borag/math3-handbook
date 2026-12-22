@@ -1,7 +1,7 @@
 ---
 title: Durağan dağılımlar
 source: content/P1-probability/12-markov/06-markov-stationary.md
-source_hash: "82da6bd3"
+source_hash: "24333ab4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,10 +92,10 @@ Hava durumu zincirinde $\delta = 10^{-12}$ ile yöntem 35 adımdan sonra durur v
 
 ## Sonsuz durum uzayları
 
-Sonsuz bir $S$ kümesi üzerinde indirgenemez bir zincirin durağan dağılımı olmayabilir. $\mathbb{Z}$ üzerindeki basit rastgele yürüyüşün yoktur. Bu yürüyüş için @eq:markov-stationary denklemi $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$ olur, dolayısıyla $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: farklar sabittir ve $\pi(j) = a + bj$ olur. Bir dağılım her $j$ için negatif olmadığından $b = 0$ olur ve o zaman $\sum_j \pi(j)$ ya 0 ya da $\infty$'dur, hiçbir zaman 1 değildir. Genel cevap şudur: sayılabilir bir küme üzerindeki indirgenemez bir zincirin ancak ve ancak durumları pozitif kalıcı ise bir durağan dağılımı vardır; o zaman dağılım tektir ve @eq:markov-kac ile verilir [@norris1997]. $\mathbb{Z}$ üzerindeki yürüyüş sıfır kalıcıdır (@ex:markov-walk-null) ve durağan dağılımının olmaması bu yüzdendir.
+Sonsuz bir $S$ kümesi üzerinde indirgenemez bir zincirin durağan dağılımı olmayabilir. $\mathbb{Z}$ üzerindeki basit rastgele yürüyüşün yoktur. Bu yürüyüş için @eq:markov-stationary denklemi $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$ olur, dolayısıyla $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: farklar sabittir ve $\pi(j) = a + bj$ olur. Bir dağılım her $j$ için negatif olmadığından $b = 0$ olur ve o zaman $\sum_j \pi(j)$ ya 0 ya da $\infty$'dur, hiçbir zaman 1 değildir. Genel cevap şudur. Sayılabilir bir küme üzerindeki indirgenemez bir zincirin ancak ve ancak durumları pozitif kalıcı ise bir durağan dağılımı vardır; o zaman dağılım tektir ve @eq:markov-kac ile verilir [@norris1997]. $\mathbb{Z}$ üzerindeki yürüyüş sıfır kalıcıdır (@ex:markov-walk-null) ve durağan dağılımının olmaması bu yüzdendir.
 
 ::: pitfall pit:markov-stationary-not-limit
-Bir durağan dağılım bir limit olmak zorunda değildir. Ehrenfest zincirinin $M = 3$ için durağan dağılımı $\frac18(1, 3, 3, 1)$'dir, ama 0 durumundan başlayınca $X_n$'nin dağılımı yakınsamaz: çift anlarda zincir $\{0, 2\}$ içindedir, tek anlarda $\{1, 3\}$ içindedir. Ayrıca indirgenebilir bir zincirin birçok durağan dağılımı olabilir. @ex:markov-classes örneğindeki zincirde 5'teki nokta kütlesi durağandır, $\{3, 4\}$ üzerindeki düzgün dağılım da durağandır.
+Bir durağan dağılım bir limit olmak zorunda değildir. Ehrenfest zincirinin $M = 3$ için durağan dağılımı $\frac18(1, 3, 3, 1)$'dir. Ama 0 durumundan başlayınca $X_n$'nin dağılımı yakınsamaz: çift anlarda zincir $\{0, 2\}$ içindedir, tek anlarda $\{1, 3\}$ içindedir. Ayrıca indirgenebilir bir zincirin birçok durağan dağılımı olabilir. @ex:markov-classes örneğindeki zincirde 5'teki nokta kütlesi durağandır, $\{3, 4\}$ üzerindeki düzgün dağılım da durağandır.
 :::
 
 ::: check chk:markov-stationary

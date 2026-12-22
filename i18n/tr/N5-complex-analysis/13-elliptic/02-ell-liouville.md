@@ -1,12 +1,12 @@
 ---
 title: Liouville teoremleri
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "7359ce5f"
+source_hash: "2d3f1250"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Liouville, eliptik fonksiyonlarla ilgili ilk genel gerçekleri 1847'de buldu. Bunların hepsi önceki bölümlerdeki iki araçtan gelir: tam fonksiyonlar için Liouville teoremi ve temel paralelkenarın sınırı üzerinde rezidü teoremi. Bu kısım boyunca $\Lambda$, $(\omega_1, \omega_2)$ tabanlı bir kafestir ve $P_a$, @def:ell-fundamental-parallelogram içindeki temel paralelkenardır.
+Bu kısımdaki teoremlerin hepsi önceki bölümlerdeki iki araçtan gelir: tam fonksiyonlar için Liouville teoremi ve temel paralelkenarın sınırı üzerinde rezidü teoremi. Bu kısım boyunca $\Lambda$, $(\omega_1, \omega_2)$ tabanlı bir kafestir ve $P_a$, @def:ell-fundamental-parallelogram içindeki temel paralelkenardır.
 
 ## Kutup yoksa değişim yok
 
@@ -18,6 +18,9 @@ Kutbu olmayan bir eliptik fonksiyon sabittir.
 $f$, kutbu olmayan bir eliptik fonksiyon olsun. O zaman $f$ tam fonksiyondur ve özellikle kompakt $\bar P_0$ kümesi üzerinde süreklidir, dolayısıyla orada $|f| \le C$ olur. $f$'nin her değeri $P_0$ üzerinde de alınan bir değerdir, bu yüzden $\mathbb{C}$ üzerinde $|f| \le C$ olur. Liouville teoremi (@thm:cif-liouville) gereğince $f$ sabittir.
 :::
 
+::: lean thm:ell-liouville-constant
+:::
+
 ::: corollary cor:ell-same-poles (Eşit esas kısımlar)
 $\Lambda$ için iki eliptik fonksiyonun kutupları aynıysa ve bu kutuplardaki esas kısımları da aynıysa, bu fonksiyonlar bir sabitle farklıdır.
 :::
@@ -25,8 +28,6 @@ $\Lambda$ için iki eliptik fonksiyonun kutupları aynıysa ve bu kutuplardaki e
 ::: proof
 Farkları eliptiktir ve her kutupta esas kısımlar birbirini götürür, bu yüzden farkın yalnızca kaldırılabilir tekil noktaları vardır (@thm:laur-riemann-removable). @thm:ell-liouville-constant gereğince fark sabittir.
 :::
-
-Demek ki bir eliptik fonksiyon, toplamsal bir sabit farkıyla, kutupları ve bunların esas kısımlarıyla belirlenir. Sonraki teoremler hangi kutupların mümkün olduğunu söyler.
 
 ## Rezidüler toplamı sıfırdır
 
@@ -68,7 +69,7 @@ Basit bir kutbun rezidüsü $\ne 0$'dır (@prop:res-simple-pole), bu yüzden rez
 Bir $P_a$ temel paralelkenarı içindeki kutupların, her biri kendi mertebesiyle (@def:laur-order) sayılarak bulunan sayısına, $f$ için **eliptik fonksiyonun mertebesi** (order of an elliptic function) denir.
 :::
 
-Rezidüler için kullanılan akıl yürütme gereğince mertebe de $a$'ya bağlı değildir. Bir sabitin mertebesi $0$'dır ve @thm:ell-liouville-constant gereğince mertebesi $0$ olan tek eliptik fonksiyon türü sabitlerdir. @cor:ell-no-order-one gereğince mertebesi $1$ olan eliptik fonksiyon yoktur. Yani sabit olmayan bir eliptik fonksiyonun mertebesi en az $2$'dir. @sec:ell-weierstrass-p mertebesi $2$ olan bir fonksiyon kurar.
+Rezidüler için kullanılan akıl yürütme gereğince mertebe de $a$'ya bağlı değildir. Bir sabitin mertebesi $0$'dır ve @thm:ell-liouville-constant gereğince mertebesi $0$ olan tek eliptik fonksiyon türü sabitlerdir. @cor:ell-no-order-one gereğince mertebesi $1$ olan eliptik fonksiyon yoktur. Yani sabit olmayan bir eliptik fonksiyonun mertebesi en az $2$'dir.
 
 ::: theorem thm:ell-zeros-poles (Liouville'in üçüncü teoremi)
 $f$, mertebesi $n$ olan sabit olmayan bir eliptik fonksiyon olsun ve $c \in \mathbb{C}$ olsun. O zaman $f(z) = c$ denkleminin $P_a$ içinde, katlılıklarıyla sayılarak, tam $n$ çözümü vardır.
@@ -80,11 +81,7 @@ $$ \frac{1}{2\pi i} \int_{\partial P_a} \frac{g'(z)}{g(z)} \, dz = Z - N , $$
 burada $Z$, $P_a$ içindeki sıfırların ve $N = n$, kutupların katlılıklarıyla sayılmış sayısıdır. İntegral @lem:ell-opposite-sides gereğince $0$'dır, dolayısıyla $Z = n$ olur.
 :::
 
-Demek ki mertebesi $n$ olan bir eliptik fonksiyon, toru $\mathbb{C} \cup \{ \infty \}$ küresi üzerine gönderir ve her değeri tam $n$ kez alır. $c = \infty$ için bu, mertebenin tanımıdır.
-
 ## Abel bağıntısı
-
-Sıfırların ve kutupların konumları serbest değildir.
 
 ::: theorem thm:ell-abel (Abel bağıntısı)
 $f$, sabit olmayan bir eliptik fonksiyon olsun. $a_1, \dots, a_n$ onun $P_a$ içindeki sıfırları ve $b_1, \dots, b_n$ kutupları olsun; her biri katlılığı kadar sayılsın ve hiçbiri $\partial P_a$ üzerinde olmasın. O zaman şu bağıntı geçerlidir:
@@ -98,8 +95,6 @@ $z$ çarpanı periyodik değildir, bu yüzden kenarlar artık birbirini götürm
 $$ -\omega_2 \int_a^{a + \omega_1} \frac{f'(z)}{f(z)} \, dz . $$
 $a$'dan $a + \omega_1$'e giden doğru parçası boyunca $f'/f$ integrali, $f$'nin sürekli bir logaritmasının değişimidir. $f(a)$ ve $f(a + \omega_1)$ değerleri eşittir, bu yüzden değişim bir $k$ tam sayısı için $2\pi i k$'dır. Sol ve sağ kenar da aynı biçimde bir $l$ tam sayısı için $2\pi i l \, \omega_1$ verir. $2\pi i$'ye bölünce $\sum a_j - \sum b_j$ toplamı $l \omega_1 - k \omega_2 \in \Lambda$ olur.
 :::
-
-Karşıtı da doğrudur: $a_j$ ve $b_j$ noktaları @eq:ell-abel bağıntısını sağlıyorsa ve hiçbir $a_j$ bir $b_k$ ile denk değilse, sıfırları ve kutupları yalnızca bunlar olan bir eliptik fonksiyon vardır. İspat, her kafes noktasında basit bir sıfırı olan ve Bölüm 11'deki gibi kurulan tam fonksiyon olan Weierstrass $\sigma$-fonksiyonunu gerektirir; biz bunu vermiyoruz.
 
 ::: example ex:ell-order-two (Mertebe iki)
 $f$, $P_a$ içinde iki basit kutbu $b_1, b_2$ olan, mertebesi $2$ olan bir fonksiyon olsun. @thm:ell-residue-sum gereğince rezidüleri $r$ ve $-r$'dir. @thm:ell-zeros-poles gereğince her $c$ için $f = c$ denkleminin iki çözümü $z_1, z_2$ vardır ve @thm:ell-abel gereğince $z_1 + z_2 \equiv b_1 + b_2$ olur. Yani çözümler $z$ ve $b_1 + b_2 - z$ çiftleri hâlinde gelir ve her $z$ için $f(b_1 + b_2 - z) = f(z)$ olur.

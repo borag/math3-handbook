@@ -1,12 +1,12 @@
 ---
 title: Runge-Kutta yöntemleri
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "670b519f"
+source_hash: "dbd8be02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Heun yöntemi, her adımda $f$'nin iki değerini kullanarak ve $f$'nin türevlerine gerek duymadan 2. mertebeye ulaşır. Bu fikir genişletilebilir. Bir Runge-Kutta yöntemi $f$'yi adımın içindeki birkaç noktada, yani aşamalarda değerlendirir ve eğimleri öyle birleştirir ki adım, çözümün Taylor polinomuyla $h$'nin yüksek bir kuvvetine kadar uyuşur.
+Heun yöntemi, her adımda $f$'nin iki değerini kullanarak ve $f$'nin türevlerine gerek duymadan 2. mertebeye ulaşır. Bir Runge-Kutta yöntemi $f$'yi adımın içindeki birkaç noktada, yani aşamalarda değerlendirir ve eğimleri öyle birleştirir ki adım, çözümün Taylor polinomuyla $h$'nin yüksek bir kuvvetine kadar uyuşur.
 
 ## Aşamalar ve tablo
 
@@ -66,11 +66,9 @@ for i := 0; i < s; i++ {
 return z
 ```
 
-$f$, $L$ sabitiyle Lipschitz ise, açık bir yöntemin eğimleri $i$ üzerinden tümevarımla $y_n$'nin Lipschitz fonksiyonlarıdır. Dolayısıyla $\Phi = \sum_i b_i k_i$ artım fonksiyonu da Lipschitz'tir ve sabiti $h \to 0$ iken $L \sum_i \lvert b_i \rvert$'ye yakınsar; böylece @thm:osm-convergence uygulanabilir. O zaman önemli olan tek şey mertebedir.
+$f$, $L$ sabitiyle Lipschitz ise, açık bir yöntemin eğimleri $i$ üzerinden tümevarımla $y_n$'nin Lipschitz fonksiyonlarıdır. Dolayısıyla $\Phi = \sum_i b_i k_i$ artım fonksiyonu da Lipschitz'tir ve sabiti $h \to 0$ iken $L \sum_i \lvert b_i \rvert$'ye yakınsar; böylece @thm:osm-convergence uygulanabilir.
 
 ## Mertebe koşulları
-
-Bir Runge-Kutta yönteminin mertebesi katsayılarına, polinom denklemlerinden oluşan bir liste aracılığıyla bağlıdır.
 
 ::: theorem thm:osm-order-conditions (Mertebe koşulları)
 Açık bir Runge-Kutta yöntemi her $i$ için $c_i = \sum_j a_{ij}$ koşulunu sağlasın. Yöntemin, yeterince sürekli türevi olan bütün $f$ için mertebesi ancak ve ancak ilk bir, iki ya da dört satırdaki koşullar sağlanıyorsa sırasıyla en az 1, 2 ya da 3 olur:
@@ -116,9 +114,9 @@ Sekiz koşulun hepsi sağlanır, dolayısıyla @thm:osm-order-conditions gereği
 $s$ aşamalı açık bir Runge-Kutta yönteminin mertebesi en çok $s$'dir. $p \ge 5$ için $p$. mertebeden açık bir yöntem en az $p + 1$ aşama gerektirir [@butcher1964].
 :::
 
-İlk iddianın ispatı @exr:osm-stage-barrier alıştırmasındadır: $y' = y$ için adım, $y_n$'yi $h$'nin derecesi en çok $s$ olan bir polinomuyla çarpar. İkinci iddia daha zordur. 4. mertebeye kadar mertebe aşama sayısına eşit olabilir ve bu, RK4'ü kârlı bir seçim yapar. 5. mertebe 6 aşama, 7. ve 8. mertebeler ise sırasıyla 9 ve 11 aşama gerektirir [@butcher2016].
+İlk iddianın ispatı @exr:osm-stage-barrier alıştırmasındadır: $y' = y$ için adım, $y_n$'yi $h$'nin derecesi en çok $s$ olan bir polinomuyla çarpar. 4. mertebeye kadar mertebe aşama sayısına eşit olabilir ve bu, RK4'ü kârlı bir seçim yapar. 5. mertebe 6 aşama, 7. ve 8. mertebeler ise sırasıyla 9 ve 11 aşama gerektirir [@butcher2016].
 
-Bir programın mertebesini kontrol etmek için, belirli bir zamandaki $e(h)$ hatalarını $h, h/2, h/4, \dots$ adım dizisi için hesaplayın. $e(h) \approx C h^{p}$ ise $\log_2 (e(h) / e(h/2)) \approx p$ olur. @fig:osm-order-check içindeki resim bunu $y' = y \cos t$ üzerinde altı yöntem için yapar. Ölçülen mertebeler $1.00$, $1.00$, $2.00$, $2.00$, $2.96$ ve $4.00$'dır. `examples/C1/ode/` içindeki testler Go kodu için aynı kontrolü yapar.
+Bir programın mertebesini kontrol etmek için, belirli bir zamandaki $e(h)$ hatalarını $h, h/2, h/4, \dots$ adım dizisi için hesaplayın. $e(h) \approx C h^{p}$ ise $\log_2 (e(h) / e(h/2)) \approx p$ olur. @fig:osm-order-check içindeki resim bunu $y' = y \cos t$ üzerinde altı yöntem için yapar.
 
 ::: figure fig:osm-order-check {fig=c1-osm-order-check width=0.8}
 $y' = y \cos t$, $y(0) = 1$ için $t = 2$ anındaki hata, $n = 10, 20, \dots, 320$ adım sayısına karşı, logaritmik ölçeklerde. Yöntemler Euler yöntemi ve kapalı Euler yöntemi (1. mertebe), Heun yöntemi ve yamuk yöntemi (2. mertebe), 3. mertebeden Heun yöntemi ve klasik Runge-Kutta yöntemidir. Son iki adımdan ölçülen mertebeler $1.00$, $1.00$, $2.00$, $2.00$, $2.96$ ve $4.00$'dır.

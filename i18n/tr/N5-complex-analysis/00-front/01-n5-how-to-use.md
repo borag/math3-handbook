@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N5-complex-analysis/00-front/01-n5-how-to-use.md
-source_hash: "40a94a72"
+source_hash: "c4fa50ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,5 +70,5 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1 ile 6 çekirdektir ve her yol onlarl
 - Riemann dönüşüm teoremine: çekirdek, sonra Bölüm 7, 9 ve 10. Kısım 9.9 ayrıca Bölüm 8'i kullanır ve onu atlayabilirsiniz.
 - Fizik ve mühendislik için: çekirdek, sonra Bölüm 8 ve 9.
 - T3 Analitik Sayı Teorisi ve T4 Eliptik Eğriler'e: çekirdek, sonra Bölüm 11, 12 ve 13. Bölüm 12 ayrıca Kısım 8.6'yı, Bölüm 13 ise Kısım 9.1 ve 9.2'yi kullanır.
-- G6 Riemann Yüzeyleri'ne: çekirdek, sonra Bölüm 9 ile 13. Bölüm 12 ayrıca Kısım 8.6'yı kullanır.
+- G6 Riemann Yüzeyleri'ne: çekirdek, sonra Bölüm 7 ile 13.
 - Bir dönemlik ders: Bölüm 1 ile 7, 9 ve 10.

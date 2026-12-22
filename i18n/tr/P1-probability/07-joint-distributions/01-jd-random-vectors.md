@@ -1,12 +1,12 @@
 ---
 title: Rastgele vektörler ve ortak dağılım fonksiyonları
 source: content/P1-probability/07-joint-distributions/01-jd-random-vectors.md
-source_hash: "755a59d4"
+source_hash: "3ba67120"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ok tahtaya saplanır. $X$ okun merkezden ölçülen yatay koordinatı, $Y$ de dikey koordinatı olsun. “Ok, yarıçapı $r$ olan tam ortadaki daireye isabet ediyor mu?” sorusu $\{X^2 + Y^2 \le r^2\}$ olayıdır. Bunu cevaplamak için $X$'in dağılımı ve $Y$'nin dağılımı yetmez. $(X, Y)$ ikilisi için düzlemin her bölgesinin ne kadar olası olduğunu bilmemiz gerekir. Bu kısım ikiliyi tek bir nesne yapar ve ona tek bir dağılım verir.
+Bir ok tahtaya saplanır. $X$ okun merkezden ölçülen yatay koordinatı, $Y$ de dikey koordinatı olsun. “Ok, yarıçapı $r$ olan tam ortadaki daireye isabet ediyor mu?” sorusu $\{X^2 + Y^2 \le r^2\}$ olayıdır. Bunu cevaplamak için $X$'in dağılımı ve $Y$'nin dağılımı yetmez. $(X, Y)$ ikilisi için düzlemin her bölgesinin ne kadar olası olduğunu bilmemiz gerekir.
 
 ## Rastgele vektörler
 
@@ -15,8 +15,6 @@ $X_1, \ldots, X_n$, tek bir $(\Omega, \mathcal{F}, \mathbb{P})$ olasılık uzay�
 $$ \omega \mapsto \big(X_1(\omega), \ldots, X_n(\omega)\big) $$
 Onu $(X_1, \ldots, X_n)$ diye yazarız. $n = 2$ için $(X, Y)$ yazarız ve rastgele ikiliden söz ederiz.
 :::
-
-Başka örnekler, iki zarın üzerindeki sayılar ya da bir kişinin boyu ve kilosudur. Değişkenler tek bir olasılık uzayında yer almalıdır, böylece her $\omega$ sonucu $\mathbb{R}^n$'de bir nokta verir.
 
 Bir rastgele değişkenle ilgili olaylar, doğrunun Borel kümeleri $B$ için $\{X \in B\}$ kümeleridir. Bir ikili için düzlemin Borel kümelerine ihtiyacımız vardır. $(a, b] \times (c, d]$ dikdörtgenleri aralıkların işini görür: düzlemin Borel kümelerinin $\mathcal{B}(\mathbb{R}^2)$ σ-cebiri, bütün dikdörtgenleri içeren ve $\mathbb{R}^2$'nin alt kümelerinden oluşan en küçük σ-cebirdir. Düzlemin her açık kümesi, köşeleri rasyonel olan dikdörtgenlerin sayılabilir birleşimidir. Bu yüzden açık kümeler, kapalı kümeler, daireler, üçgenler ve yarı düzlemler Borel kümeleridir. Aynı kuruluş kutularla yapılırsa $\mathcal{B}(\mathbb{R}^n)$ elde edilir.
 
@@ -72,7 +70,7 @@ Madde 3 ile 5 arası. Monotonluk nedeniyle $x = -n$, $y = n$ ya da $h = k = 1/n$
 
 Madde 1, tek değişkenli duruma göre yenidir: her değişkende monotonluk yeterli değildir. $x + y \ge 0$ iken $F(x, y) = 1$, diğer durumlarda $F(x, y) = 0$ olsun. Bu $F$, her değişkende azalmayandır ve limitleri 0 ve 1'dir. Ama $(-1, 1] \times (-1, 1]$ karesi için madde 1 $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$ verirdi. Demek ki bu $F$ hiçbir rastgele vektörün ortak dağılım fonksiyonu değildir.
 
-Tek değişkende olduğu gibi, ortak dağılım fonksiyonu ortak dağılımı belirler. Dikdörtgenler kesişim altında kapalıdır ve $\mathcal{B}(\mathbb{R}^2)$'yi üretir, bu yüzden @thm:rv-uniqueness için kullandığımız ölçülerin tekliği burada da uygulanır. N6 bunu ispatlar.
+Tek değişkende olduğu gibi, ortak dağılım fonksiyonu ortak dağılımı belirler. Dikdörtgenler kesişim altında kapalıdır ve $\mathcal{B}(\mathbb{R}^2)$'yi üretir, bu yüzden @thm:rv-uniqueness için kullandığımız ölçülerin tekliği burada da uygulanır.
 
 ::: theorem thm:jd-joint-cdf-determines (Ortak dağılım fonksiyonu ortak dağılımı belirler)
 İki rastgele vektör $(X, Y)$ ve $(X', Y')$ aynı ortak dağılım fonksiyonuna sahipse, her Borel kümesi $B \subseteq \mathbb{R}^2$ için $\mathbb{P}((X, Y) \in B) = \mathbb{P}((X', Y') \in B)$ olur. (İspat N6'dadır.)

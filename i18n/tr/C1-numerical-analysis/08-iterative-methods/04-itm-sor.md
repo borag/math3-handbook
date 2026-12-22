@@ -1,12 +1,12 @@
 ---
 title: Ardışık aşırı gevşetme
 source: content/C1-numerical-analysis/08-iterative-methods/04-itm-sor.md
-source_hash: "97025c99"
+source_hash: "f547ae78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gauss-Seidel yöntemi her noktada $x_i$ değerini, $i$ numaralı denklemi sağlayan değere doğru taşır. Hata pürüzsüz olduğu için komşular da noktanın kendisi kadar yanlıştır ve bu hareket yetersiz kalır. Yöntem, aynı yönde atılan çok sayıda küçük adımla cevaba doğru sürünür. Çare, 1950 dolaylarında Frankel ve Young tarafından bulunmuştur [@frankel1950; @young1954]: Gauss-Seidel'in söylediğinden daha ileri gitmek.
+Gauss-Seidel yöntemi her noktada $x_i$ değerini, $i$ numaralı denklemi sağlayan değere doğru taşır. Hata pürüzsüz olduğu için komşular da noktanın kendisi kadar yanlıştır ve bu hareket yetersiz kalır. Çare, 1950 dolaylarında Frankel ve Young tarafından bulunmuştur [@frankel1950; @young1954]: Gauss-Seidel'in söylediğinden daha ileri gitmek.
 
 ## Yöntem
 
@@ -97,7 +97,7 @@ $$ t^{2} - \omega \mu t + (\omega - 1) = 0 . $$
 Diskriminantı $\omega^{2} \mu^{2} - 4(\omega - 1)$, $\omega_\mu = 2 / (1 + \sqrt{1 - \mu^{2}})$ noktasında sıfır olur. $\omega \ge \omega_\mu$ için iki kök karmaşık eşleniktir ve çarpımları $\omega - 1$ olur, dolayısıyla $\lvert \lambda \rvert = \lvert t \rvert^{2} = \omega - 1$ bulunur. $\omega < \omega_\mu$ için kökler gerçektir ve büyük olanı $t = \frac{1}{2} \bigl( \omega\mu + \sqrt{\omega^{2}\mu^{2} - 4(\omega - 1)} \bigr)$ olur. Bu kök $\mu$ ile birlikte artar, bu yüzden $\rho(G_\omega)$ değerini $\mu = \bar{\mu}$ verir ve $\omega_{\bar{\mu}}$, $\omega_\mu$ değerlerinin en büyüğüdür. $[\omega_{\bar{\mu}}, 2)$ aralığında her özdeğer için $\lvert \lambda \rvert \le \omega - 1$ olur ve $\mu = \bar{\mu}$ için eşitlik sağlanır, dolayısıyla $\rho(G_\omega) = \omega - 1$ orada artar. $(0, \omega_{\bar{\mu}})$ aralığında $t^{2}$ kökü $\omega$ büyüdükçe azalır; bu, bir kalkülüs alıştırmasıdır [@young1954, Bölüm 4]. Böylece en küçük değer $\omega_{\bar{\mu}}$ noktasındadır ve bu, $\sqrt{1 - \cos^{2} \pi h} = \sin \pi h$ ile @eq:itm-omega-opt sonucudur.
 :::
 
-Bağıntı, Jacobi özdeğerleri gerçek olan her tutarlı sıralı matris için geçerlidir ve Young bunu 1950 tarihli tezinde bu genellikte ispatlamıştır [@young1954]. @fig:itm-sor-omega, $h = 1/16$ için $\rho(G_\omega)$ değerini gösterir. Eğrinin $\omega_{\mathrm{opt}} \approx 1.67$ noktasında keskin bir köşesi vardır. Köşenin solunda eğri diktir, sağında ise $\omega - 1$ doğrusudur.
+Bağıntı, Jacobi özdeğerleri gerçek olan her tutarlı sıralı matris için geçerlidir ve Young bunu 1950 tarihli tezinde bu genellikte ispatlamıştır [@young1954]. @fig:itm-sor-omega, $h = 1/16$ için $\rho(G_\omega)$ değerini gösterir. Eğrinin $\omega_{\mathrm{opt}} \approx 1.67$ noktasında keskin bir köşesi vardır.
 
 ::: figure fig:itm-sor-omega {fig=c1-itm-sor-omega width=0.8}
 Model problem için $h = 1/16$ iken SOR'un spektral yarıçapının $\omega$ değerine göre grafiği. Eğri, @prop:itm-optimal-omega içindeki Young formülüdür. Noktalar, $m = 15$ için numpy ile hesaplanan $G_\omega$ matrisinin en büyük özdeğerleridir. $\omega = 1$ noktasında (Gauss-Seidel) yarıçap $\cos^{2}(\pi/16) \approx 0.96$'dır. $\omega_{\mathrm{opt}} \approx 1.67$ noktasında (kesikli çizgi) yaklaşık $0.67$'dir.
@@ -107,7 +107,7 @@ Eğri solda dik olduğu için $\omega$ değerini biraz küçük tahmin etmektens
 
 Küçük $h$ için $\sin \pi h \approx \pi h$ olur ve
 $$ \rho(G_{\omega_{\mathrm{opt}}}) \approx 1 - 2\pi h . $$
-$1 - \rho$ farkı SOR için $h$ mertebesinde, Gauss-Seidel için $h^{2}$ mertebesindedir. @fig:itm-spectral-radius üç farkı logaritmik ölçeklerde gösterir. SOR doğrusunun eğimi 1, diğer ikisinin eğimi 2'dir. $h = 1/1000$ için en iyi parametreli SOR'un bir adımı, yaklaşık $2/(\pi h) \approx 640$ Gauss-Seidel adımına denktir.
+$1 - \rho$ farkı SOR için $h$ mertebesinde, Gauss-Seidel için $h^{2}$ mertebesindedir. @fig:itm-spectral-radius üç farkı logaritmik ölçeklerde gösterir. $h = 1/1000$ için en iyi parametreli SOR'un bir adımı, yaklaşık $2/(\pi h) \approx 640$ Gauss-Seidel adımına denktir.
 
 ::: figure fig:itm-spectral-radius {fig=c1-itm-spectral-radius width=0.8}
 Jacobi ($1 - \cos \pi h$), Gauss-Seidel ($1 - \cos^{2} \pi h$) ve $\omega_{\mathrm{opt}}$ ile SOR ($1 - \rho \approx 2\pi h$) için $1 - \rho$ farkının $h$ değerine göre logaritmik ölçeklerde grafiği. Noktalar, $m = 3$, 7 ve 15 için hesaplanmış özdeğerlerdir. Eğimler 2, 2 ve 1'dir. Bu yüzden adım sayısı ilk iki yöntemde $h^{-2}$ gibi, SOR'da $h^{-1}$ gibi artar.

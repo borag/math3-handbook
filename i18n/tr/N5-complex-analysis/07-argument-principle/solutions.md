@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N5-complex-analysis/07-argument-principle/solutions.md
-source_hash: "f6dcbf65"
+source_hash: "5f8a7556"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:argp-stability
 1. Birincisi $(z + 1)^3$'tür, bütün sıfırları $-1$'dedir, yani kararlıdır. İkincisinde $a b = 2 < 3 = c$ olduğundan kararlı değildir. Sıfırları yaklaşık $-1.28$ ve $0.14 \pm 1.53 i$ noktalarıdır.
-2. $c = 0$ ise $0$ bir sıfırdır. $b = 0$ ve $c > 0$ ise $\pm i \sqrt c$ sıfırları eksen üzerindedir. Aksi hâlde $p(iy) = (c - y^2) + i b y$ sıfır olmaz. $b > 0$ ve $c > 0$ için eğri alt yarı düzlemde $-1$ yönünden gelir, negatif sanal ekseni, $c > 0$ noktasını ve pozitif sanal ekseni keser ve üst yarı düzlemde $-1$ yönüne döner. Argüman $2\pi$ artar, yani $L - R = 2$ ve $L = 2$. $b < 0$ için eğri ters yönde gider, değişim $-2\pi$ olur ve $R = 2$. $c < 0$ için eğri sol yarı düzlemde kalır, değişim $0$ olur ve $L = R = 1$.
+2. $c = 0$ ise $0$ bir sıfırdır. $b = 0$ ve $c > 0$ ise $\pm i \sqrt c$ sıfırları eksen üzerindedir. Aksi hâlde $p(iy) = (c - y^2) + i b y$ sıfır olmaz. $b > 0$ ve $c > 0$ için eğri alt yarı düzlemde $-1$ yönünden gelir, negatif sanal ekseni, $c > 0$ noktasını ve pozitif sanal ekseni keser. Sonra üst yarı düzlemde $-1$ yönüne döner. Argüman $2\pi$ artar, yani $L - R = 2$ ve $L = 2$. $b < 0$ için eğri ters yönde gider, değişim $-2\pi$ olur ve $R = 2$. $c < 0$ için eğri sol yarı düzlemde kalır, değişim $0$ olur ve $L = R = 1$.
 3. Üçüncü dereceden polinomlar için kurala göre ancak ve ancak $k > 0$ ve $2 \cdot 3 > k$ ise kararlıdır, yani $0 < k < 6$.
 :::
 

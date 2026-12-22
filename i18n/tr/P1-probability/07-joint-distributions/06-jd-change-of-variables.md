@@ -1,16 +1,16 @@
 ---
 title: İki değişkenli fonksiyonlar ve Bertrand paradoksu
 source: content/P1-probability/07-joint-distributions/06-jd-change-of-variables.md
-source_hash: "272063b9"
+source_hash: "419f9161"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ok $(X, Y)$ noktasına saplanıyor. Burada $X$ ve $Y$ bağımsız ve standart normaldir, tıpkı @fig:jd-joint-density-surface içindeki gibi. Ok merkezden ne kadar uzağa saplanır? $R = \sqrt{X^2 + Y^2}$ uzaklığı ve noktanın $\Theta$ açısı, $(X, Y)$ ikilisinin fonksiyonları olan iki yeni rastgele değişkendir. Bu kısımda bunların ortak dağılımını bulacağız. Tek değişken için @thm:density-transform, monoton bir $g$ için $g(X)$'in yoğunluğunu, $h$ tersinin $|h'|$ çarpanıyla verdi. Düzlemde bu çarpan bir determinanttır. Sonra Bertrand'ın kirişlerine döneceğiz.
+Bir ok $(X, Y)$ noktasına saplanıyor. Burada $X$ ve $Y$ bağımsız ve standart normaldir, tıpkı @fig:jd-joint-density-surface içindeki gibi. $R = \sqrt{X^2 + Y^2}$ uzaklığı ve noktanın $\Theta$ açısı, $(X, Y)$ ikilisinin fonksiyonları olan iki yeni rastgele değişkendir. Bu kısımda bunların ortak dağılımını bulacağız. Tek değişken için @thm:density-transform, monoton bir $g$ için $g(X)$'in yoğunluğunu, $h$ tersinin $|h'|$ çarpanıyla verdi. Düzlemde bu çarpan bir determinanttır. Sonra Bertrand'ın kirişlerine döneceğiz.
 
 ## Düzlemde değişken değiştirme {#sec:jd-plane-link link=N2}
 
-Bu kısım, N2'nin Bölüm 11'indeki çift katlı integrallerde değişken değiştirmeyi kullanır. Formülü yazarız, doğrusal dönüşümler ve kutupsal koordinatlar için gerekçelendiririz ve ispat için N2'ye başvururuz. P1'de bundan sonraki hiçbir şey bu kısma bağlı değildir.
+Bu kısım, N2'nin Bölüm 11'indeki çift katlı integrallerde değişken değiştirmeyi kullanır. P1'de bundan sonra bunu yalnızca @sec:sim-normal kısmındaki Box-Muller dönüşümü kullanır.
 
 $D$ ve $E$ düzlemin açık kümeleri olsun. $T : D \to E$, tersi $S : E \to D$ olan bir birebir örten dönüşüm olsun. $S(u, v) = (x(u, v), y(u, v))$ yazın ve $T$ ile $S$'nin sürekli kısmi türevleri olduğunu varsayın. $S$'nin Jacobi determinantı şudur:
 $$ J_S(u, v) = \frac{\partial x}{\partial u} \frac{\partial y}{\partial v} - \frac{\partial x}{\partial v} \frac{\partial y}{\partial u} . $$
@@ -60,7 +60,7 @@ Kutupsal biçimde iki bağımsız normal değişken. (a) Box ve Muller yöntemiy
 2. Bir yarıçap üzerinde uzaklık. Düzgün bir yön seçin ve bu yöndeki yarıçap üzerinde $[0, 1]$ üzerinde düzgün bir $d$ uzaklığı seçin. O noktada yarıçapa dik olan kirişi alın. O zaman $\mathbb{P}(d < \frac12) = \frac12$.
 3. Bir orta nokta. Daire içinde düzgün bir $M$ noktası seçin ve orta noktası $M$ olan kirişi alın. Kirişin merkeze uzaklığı $|M|$'dir ve $|M| < \frac12$, $M$'nin yarıçapı $\frac12$ olan dairenin içinde olması demektir. Olasılık alanların oranıdır: $\frac{\pi/4}{\pi} = \frac14$.
 
-Üç cevap da, üç farklı deney için doğrudur. `examples/P1/bertrand` paketi kirişleri üç yöntemle çizer. İkincisi şöyledir:
+`examples/P1/bertrand` paketi kirişleri üç yöntemle çizer. İkincisi şöyledir:
 
 ```go file=examples/P1/bertrand/bertrand.go region=radius
 d := r.Float64() // the distance of the chord from the centre

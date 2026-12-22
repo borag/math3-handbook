@@ -1,7 +1,7 @@
 ---
 title: Doğrusal sistemler için yinelemeli yöntemler
 source: content/C1-numerical-analysis/08-iterative-methods/index.md
-source_hash: "dab98095"
+source_hash: "1c5cf882"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $64 \times 64$ noktalı bir ızgaraya ısıtılmış bir plaka koyun ve her nokt
 $64 \times 64$ bilinmeyenli ve $f = 1$ olan model problemde dört yöntemin bağıl artığı $\lVert b - A x_k \rVert_2 / \lVert b \rVert_2$, $k$ adımına karşı çizilmiştir. Jacobi (gri) ve Gauss-Seidel (siyah, ince) yöntemleri 300 adımdan sonra neredeyse hiç ilerlememiştir. En iyi parametreli SOR düzenli olarak azalır. Eşlenik gradyanlar (vurgu rengi) önce 1'in biraz üzerine çıkar, sonra en hızlı biçimde azalır.
 :::
 
-Bölüm 7, $Ax = b$ sistemini yok etme ile çözdü. İki ve üç boyutlu diferansiyel denklemlerden gelen büyük seyrek matrislerde yok etme sıfırları doldurur ve ayrışım çarpanları belleğe sığmaz. Bir yinelemeli yöntem, $x$'e yakınsayan bir $x_0, x_1, \dots$ dizisi kurar ve artık küçüldüğünde durur. Klasik yöntemleri (Jacobi, Gauss-Seidel ve SOR) matrisin parçalanışları olarak inceleriz. Sonra simetrik pozitif tanımlı bir $A$ için $Ax = b$ sistemini bir minimizasyon problemi olarak ele alırız. Bu bizi eşlenik gradyanlara ve ön koşullandırmaya götürür.
+Bölüm 7, $Ax = b$ sistemini yok etme ile çözdü. İki ve üç boyutlu diferansiyel denklemlerden gelen büyük seyrek matrislerde yok etme sıfırları doldurur ve ayrışım çarpanları belleğe sığmaz. Bir yinelemeli yöntem, $x$'e yakınsayan bir $x_0, x_1, \dots$ dizisi kurar ve artık küçüldüğünde durur.
 
 Programlar `examples/C1/iterative/` içinde, şekil programları ise `figs/C1/` içindedir.
 

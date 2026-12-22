@@ -1,7 +1,7 @@
 ---
 title: Tek adımlı yöntemler
 source: content/C1-numerical-analysis/10-one-step-methods/02-osm-one-step.md
-source_hash: "334bb1fd"
+source_hash: "cbf49b7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,8 +29,6 @@ ys = append(ys, step(f, t, ys[k], h))
 return axpy(y, h, f(t, y)) // y_{n+1} = y_n + h f(t_n, y_n)
 ```
 
-Aynı kod $\mathbb{R}^{n}$ içindeki bir sistemi de çözer: $y$ bir dilimdir ve $f$ yeni bir dilim döndürür.
-
 ## Yerel ve global hata
 
 N1'de Euler yöntemi için gördüğümüz gibi, bir yöntemin hatası iki parçadan oluşur. Her adım yeni bir hata üretir, çünkü adım çözümü tam olarak izlemez. Her adım ayrıca önceki hataları ileri taşır, çünkü $y(t_n)$'den değil $y_n$'den başlar. Birinci parça, çözümün yöntemde yerine konmasıyla ölçülür.
@@ -41,7 +39,7 @@ $$ \tau_{n + 1} = y(t_{n + 1}) - y(t_n) - h \, \Phi(t_n, y(t_n); h) . $$ {#eq:os
 $n$. adımdaki **global hata** (global error) $e_n = y(t_n) - y_n$ olarak tanımlanır.
 :::
 
-Yani $\tau_{n + 1}$, çözüm üzerinden başlayan tek bir adımın hatasıdır. Bazı kitaplar onu $h$'ye böler, biz bölmeyiz. Euler yönteminde Taylor teoremi, @prop:euler-method-error ispatındaki gibi, skaler durumda $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ verir. Bir sistemde aynı sonuç her bileşen için, kendi $\xi$ noktasıyla geçerlidir. Bu yüzden maksimum normda $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ olur.
+Euler yönteminde Taylor teoremi, @prop:euler-method-error ispatındaki gibi, skaler durumda $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ verir. Bir sistemde aynı sonuç her bileşen için, kendi $\xi$ noktasıyla geçerlidir. Bu yüzden maksimum normda $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ olur.
 
 @fig:osm-local-global içindeki resim, $y' = y$ denkleminde $h = 0.25$ ile dört adım atan Euler yönteminde iki parçanın nasıl birleştiğini gösterir. Her $(t_n, y_n)$ noktasından denklemin bir çözümü geçer: $y_n e^{t - t_n}$. $y_n$'den atılan adım bu çözümü $y_n (e^{h} - 1 - h)$ yerel hatasıyla ıskalar. Yeni noktadan geçen çözüm bu sıçramayı $t = 1$'e taşır ve sıçrama yolda $e^{1 - t_{n + 1}}$ kadar büyür. Taşınan dört sıçrama $0.072$, $0.070$, $0.068$ ve $0.066$'dır ve toplamları $e - 1.25^{4} = 0.277$ global hatasıdır.
 
@@ -104,7 +102,7 @@ Sınır çoğu zaman gereğinden çok büyüktür. @fig:osm-gronwall içindeki r
 $y' = y \cos t$, $y(0) = 1$ için $h = 0.01$ ile Euler yöntemi. Gerçek hata $\lvert y(t_n) - y_n \rvert$ (vurgu rengi) ve @thm:osm-convergence teoreminin $(K h / 2L)(e^{L t_n} - 1)$ sınırı ($K = e$ ve $L = 1$ ile, siyah), logaritmik ölçekte. Hata $0.05$'in altında kalır, sınır ise $t = 10$ anında $300$'e ulaşır.
 :::
 
-Yine de teorem doğru araçtır. Yerel hatanın mertebesinin global hatanın mertebesini belirlediğini gösterir ve $f$ için özel bir özellik gerektirmez. $y' = -50 y$ gibi, çözümleri birbirine yaklaşan bir problemde $e^{L t}$ çarpanı gerçeği çok aşan bir üst kestirimdir; daha iyi sınırları Bölüm 12 verir.
+$y' = -50 y$ gibi, çözümleri birbirine yaklaşan bir problemde $e^{L t}$ çarpanı gerçeği çok aşan bir üst kestirimdir; daha iyi sınırları Bölüm 12 verir.
 
 ## Yuvarlama hataları
 

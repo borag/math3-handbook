@@ -1,24 +1,22 @@
 ---
 title: Markov zincirleri ve Metropolis algoritması
 source: content/P1-probability/13-simulation/07-sim-metropolis.md
-source_hash: "5e3fd108"
+source_hash: "a16ec707"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadarki örnekleyiciler bağımsız örnekler üretir. Pek çok dağılım için bu çok zordur. Örnekler arasında, bir gazdaki bin atomun konumlarının dağılımı ve veri verildiğinde bir modelin parametrelerinin dağılımı sayılabilir. Bunların her birinin, bir program tarafından bir sabit farkıyla hesaplanabilen bir yoğunluğu vardır. Uzayın boyutu yüksektir ve reddetme için iyi bir zarfı kimse bilmez. 1953'te Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller ve Edward Teller, ilk bilgisayarlardan birinde bu engeli aşmanın bir yolunu buldu [@metropolis1953]. Bağımsızlıktan vazgeçin. Durağan dağılımı hedef dağılım olan bir Markov zinciri kurun ve onu çalıştırın. Gerisini Bölüm 12'nin ergodik teoremi yapar.
+Şimdiye kadarki örnekleyiciler bağımsız örnekler üretir. Pek çok dağılım için bu çok zordur. Böyle bir dağılımın, bir program tarafından bir sabit farkıyla hesaplanabilen bir yoğunluğu vardır. Uzayın boyutu yüksektir ve reddetme için iyi bir zarfı kimse bilmez. 1953'te Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller ve Edward Teller, ilk bilgisayarlardan birinde bu engeli aşmanın bir yolunu buldu [@metropolis1953]. Bağımsızlıktan vazgeçin. Durağan dağılımı hedef dağılım olan bir Markov zinciri kurun ve onu çalıştırın. Gerisini Bölüm 12'nin ergodik teoremi yapar.
 
 ## Bir zinciri simüle etmek
 
-@alg:markov-simulate, verilen bir geçiş matrisine sahip bir Markov zincirini simüle eder: her adımda bir sonraki durumu, @sec:sim-discrete kısmındaki tablo yöntemiyle, şimdiki durumun satırından çeker. Durağan dağılımı $\pi$ olan, sonlu bir küme üzerinde indirgenemez bir zincir için ergodik teorem (@thm:markov-ergodic) her $f$ fonksiyonu için şunu söyler:
-$$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i} \pi(i) f(i) \quad \text{1 olasılıkla} . $$
-Yani zincirin yolu, $\pi$'den örneklerin bir kaynağıdır. Zincir aynı zamanda aperiyodik ise $X_n$'nin dağılımı $\pi$'ye yakınsar (@thm:markov-convergence) ve yolun geç bir durumu, $\pi$'den bir örneğe yakındır.
+@alg:markov-simulate, bir Markov zincirini @sec:sim-discrete kısmındaki tablo yöntemiyle simüle eder. Sonlu bir küme üzerinde indirgenemez bir zincir için yol boyunca alınan ortalamalar, $\pi$ durağan dağılımı altındaki ortalamalara yakınsar (@thm:markov-ergodic), bu yüzden yol, $\pi$'den örneklerin bir kaynağıdır.
 
-Soru, verilen bir durağan dağılıma sahip bir zincirin nasıl kurulacağıdır. Yanıtı ayrıntılı denge verir: her $i, j$ için $\pi(i) P(i, j) = \pi(j) P(j, i)$ olan bir $\pi$ dağılımı, $P$ için durağandır (@prop:detailed-balance-stationary).
+Ayrıntılı denge, verilen bir durağan dağılıma sahip bir zincir kurmanın bir yolunu verir: her $i, j$ için $\pi(i) P(i, j) = \pi(j) P(j, i)$ olan bir $\pi$ dağılımı, $P$ için durağandır (@prop:detailed-balance-stationary).
 
 ## Metropolis zinciri
 
-$S$ sonlu bir küme, $\pi$ da her $i$ için $\pi(i) > 0$ olan, $S$ üzerinde bir dağılım olsun. $Q$, $S$ üzerinde simetrik bir geçiş matrisi olsun: $Q(i, j) = Q(j, i)$. $Q$'ya öneri denir. Rastgele bir komşuya adım atmak gibi basit bir hareket biçimidir ve $\pi$ hakkında hiçbir şey bilmez.
+$S$ sonlu bir küme, $\pi$ da her $i$ için $\pi(i) > 0$ olan, $S$ üzerinde bir dağılım olsun. $Q$, $S$ üzerinde simetrik bir geçiş matrisi olsun: $Q(i, j) = Q(j, i)$. $Q$'ya öneri denir.
 
 ::: algorithm alg:metropolis (Metropolis algoritması)
 Girdi: bir sabit çarpan farkıyla bilinen, $S$ üzerinde bir $\pi$ dağılımı, simetrik bir $Q$ önerisi, bir $x_0$ başlangıcı ve $n$ adım sayısı. Çıktı: bir $x_0, x_1, \dots, x_n$ yolu.
@@ -30,7 +28,7 @@ Girdi: bir sabit çarpan farkıyla bilinen, $S$ üzerinde bir $\pi$ dağılımı
 5. $x_0, x_1, \dots, x_n$ yolunu döndürün.
 :::
 
-Adım 3, $\min\big(1, \pi(j) / \pi(i)\big)$ olasılığıyla kabul eder. Daha olası bir duruma doğru yapılan hareket her zaman kabul edilir. Aşağı doğru yapılan hareket, iki olasılığın oranıyla kabul edilir. Algoritma yalnızca $\pi$ değerlerinin oranlarını kullanır, bu yüzden $\pi$'nin sabit çarpanı sadeleşir. Yöntemi yararlı kılan özellik budur: çok büyük bir küme üzerindeki bir dağılımın sabiti, bütün küme üzerinden alınan bir toplamdır ve kimse onu hesaplayamaz.
+Adım 3, $\min\big(1, \pi(j) / \pi(i)\big)$ olasılığıyla kabul eder. Algoritma yalnızca $\pi$ değerlerinin oranlarını kullanır, bu yüzden $\pi$'nin sabit çarpanı sadeleşir.
 
 ::: theorem thm:metropolis-stationary (Metropolis zincirinin durağan dağılımı π'dir)
 @alg:metropolis algoritmasının yolu, geçiş matrisi şu olan bir Markov zinciridir:
@@ -52,7 +50,7 @@ Adım 3 $\min\big(1, \pi(j) Q(j, i) / (\pi(i) Q(i, j))\big)$ olasılığıyla ka
 
 ## Gerçek doğru üzerinde bir zincir
 
-Aynı algoritma, $\pi$ yerine bir $f$ yoğunluğuyla gerçek doğru üzerinde çalışır. $x$ durumundan $y = x + w (2V' - 1)$ önerin; bu, $[x - w, x + w]$ içinde düzgün bir noktadır. Bu öneri simetriktir: $x$ verildiğinde $y$'nin yoğunluğu $|y - x| \le w$ üzerinde $\frac1{2w}$'dir ve bu, $y$ verildiğinde $x$'in yoğunluğuyla aynıdır. $y$'yi $\min(1, f(y) / f(x))$ olasılığıyla kabul edin. @thm:metropolis-stationary teoreminin ispatını toplamlar yerine integrallerle yazmak, $f$'nin durağan olduğunu gösterir: $X_0$'ın yoğunluğu $f$ ise $X_1$'inki de $f$'dir. Bunu ispatsız kullanıyoruz.
+Aynı algoritma, $\pi$ yerine bir $f$ yoğunluğuyla gerçek doğru üzerinde çalışır. $x$ durumundan $y = x + w (2V' - 1)$ önerin; bu, $[x - w, x + w]$ içinde düzgün bir noktadır. Bu öneri simetriktir. $y$'yi $\min(1, f(y) / f(x))$ olasılığıyla kabul edin. @thm:metropolis-stationary teoreminin ispatını toplamlar yerine integrallerle yazmak, $f$'nin durağan olduğunu gösterir. Bunu ispatsız kullanıyoruz.
 
 ::: example ex:sim-two-humps (Çözümlü bir örnek: iki tümseği olan bir yoğunluk)
 $f(x) \propto e^{-(x - 2)^2/2} + e^{-(x + 2)^2/2}$ olsun; bu, $\mathcal N(-2, 1)$ ve $\mathcal N(2, 1)$ dağılımlarının eşit ağırlıklı karışımıdır. Ortalaması 0'dır ve $\mathbb{E}[X^2] = 1 + 4 = 5$'tir. Paketin testi, üç adım büyüklüğü $w$ için $x_0 = 0$'dan $2 \cdot 10^5$ adım çalıştırır ve ilk 1000 durumu atar.
@@ -74,11 +72,11 @@ $-2$ ve $2$'de iki tümseği olan yoğunluk için, $[x - w, x + w]$ üzerinde d�
 
 ## Bir zincir için hata çubukları
 
-Bir zincirin durumları bağımlıdır, bu yüzden @def:monte-carlo-estimator tanımındaki $s_n / \sqrt n$ standart hatası, onların ortalaması için yanlıştır. Bölüm 12 zincirler için bir merkezî limit teoremi verdi; bu teoremde varyans, bütün $s$ gecikmeleri için $f(X_t)$ ile $f(X_{t+s})$ arasındaki korelasyonları içerir. Yavaş ilerleyen bir zincirde bu korelasyonlar pozitif ve büyüktür, gerçek hata da $s_n / \sqrt n$'nin kat kat üstündedir.
+Bir zincirin durumları bağımlıdır, bu yüzden @def:monte-carlo-estimator tanımındaki $s_n / \sqrt n$ standart hatası, onların ortalaması için yanlıştır. Yavaş ilerleyen bir zincirde $f(X_t)$ ile $f(X_{t+s})$ arasındaki korelasyonlar pozitif ve büyüktür, gerçek hata da $s_n / \sqrt n$'nin kat kat üstündedir.
 
 Basit bir çare, grup ortalamaları yöntemidir. $n$ uzunluğundaki yolu, uzunlukları $n / b$ olan $b$ gruba bölün; örneğin $b = 20$. Gruplar, zincirin durumunu unutması için gereken süreden çok daha uzunsa, ortalamaları neredeyse bağımsızdır. O zaman $b$ grup ortalamasının standart hatası, yani bu ortalamaların örneklem standart sapmasının $\sqrt b$'ye bölümü, dürüst bir hata çubuğudur. Paketin `BatchMeans` fonksiyonu bunu hesaplar.
 
-@ex:sim-two-humps örneğindeki çalıştırmalar için, $s_n / \sqrt n$ ile bulunan saf standart hata her iki adım büyüklüğünde $0.0050$'dir. 20 grupla hata çubuğu $w = 2.5$ için $0.0250$, yani beş kat büyüktür; $w = 0.5$ için $0.0957$, yani on dokuz kat büyüktür. Böylece yavaş zincirin $0.145$ ortalaması, gerçek ortalama 0'a, kendi dürüst standart hatasının iki katından daha yakındır; saf hata çubuğu ise bunu açık bir başarısızlık sayardı. Yavaş zincirin grup ortalamaları iki tümsek arasında salınır ve hata çubuğu olması gerektiği gibi geniştir.
+@ex:sim-two-humps örneğindeki çalıştırmalar için, $s_n / \sqrt n$ ile bulunan saf standart hata her iki adım büyüklüğünde $0.0050$'dir. 20 grupla hata çubuğu $w = 2.5$ için $0.0250$, yani beş kat büyüktür; $w = 0.5$ için $0.0957$, yani on dokuz kat büyüktür. Böylece yavaş zincirin $0.145$ ortalaması, gerçek ortalama 0'a, kendi dürüst standart hatasının iki katından daha yakındır; saf hata çubuğu ise bunu açık bir başarısızlık sayardı.
 
 ::: pitfall pit:sim-mcmc-no-mixing (Karışmamış bir zincir)
 Bir zincir durulmuş gibi görünüp yine de yanlış olabilir. @ex:sim-two-humps örneğindeki tümsekleri $-4$ ve $4$'e taşıyın, $w = 0.5$ alın ve $x_0 = 4$'ten başlayın. Her biri $10^4$ adımlık 100 çalıştırmanın 88'i gerçek doğrunun sol yarısına hiç girmedi ve histogramları 4 civarında iyi bir normal dağılım gibi görünüyor. Böyle bir yolda diğer tümseği gösteren hiçbir şey yoktur. $w = 2.5$ ile 100 çalıştırmanın 99'u karşıya geçti. Farklı başlangıçlardan birkaç zincir çalıştırın, ortalamalarını karşılaştırın ve yüksek yoğunluklu bölgeler arasındaki boşlukları geçebilen öneriler seçin.

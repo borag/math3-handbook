@@ -1,12 +1,12 @@
 ---
 title: Bağımsız rastgele değişkenler
 source: content/P1-probability/07-joint-distributions/03-jd-independence.md
-source_hash: "27bb1f68"
+source_hash: "2956749d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kırmızı bir zarla mavi bir zar atın. Kırmızı zardaki sayı, mavi zardaki sayı hakkında hiçbir şey söylemez: 36 ikilinin her birinin olasılığı $\frac{1}{36} = \frac16 \cdot \frac16$'dır. Ortak olasılık kütle fonksiyonu tablosunda her hücre, kendi iki marjinalinin çarpımıdır. @sec:jd-joint-densities kısmındaki madenî paralarla karşılaştırın: orada $(0, 3)$ hücresi boştur ama iki marjinal de pozitiftir. İlk iki atıştaki tura sayısı, toplam hakkında bir şey söyler. Bu kısım “hiçbir şey söylemez” ifadesini bir tanıma dönüştürüyor.
+Kırmızı bir zarla mavi bir zar atın. Kırmızı zardaki sayı, mavi zardaki sayı hakkında hiçbir şey söylemez: 36 ikilinin her birinin olasılığı $\frac{1}{36} = \frac16 \cdot \frac16$'dır. Ortak olasılık kütle fonksiyonu tablosunda her hücre, kendi iki marjinalinin çarpımıdır. @sec:jd-joint-densities kısmındaki madenî paralarla karşılaştırın: orada $(0, 3)$ hücresi boştur ama iki marjinal de pozitiftir. İlk iki atıştaki tura sayısı, toplam hakkında bir şey söyler.
 
 ## Tanım
 
@@ -18,7 +18,7 @@ Sonsuz bir rastgele değişken ailesi, her sonlu alt ailesi bağımsızsa bağı
 
 Bir $I$ kümesinin dışındaki indisler için $B_i = \mathbb{R}$ alın: çarpım formülü o zaman indisleri $I$ içinde olan değişkenler için geçerli olur. Yani $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ olayları, Borel kümelerinin her seçimi için @def:mutually-independent anlamında karşılıklı bağımsızdır.
 
-Bölüm 3, yalnızca $B_i = (-\infty, x_i]$ yarı doğrularıyla, daha zayıf görünen bir koşul kullandı. Sonraki teorem bunun denk olduğunu gösteriyor. İspatın bir yarısı N6'daki bir teklik teoremine ihtiyaç duyar.
+Bölüm 3, yalnızca $B_i = (-\infty, x_i]$ yarı doğrularıyla, daha zayıf görünen bir koşul kullandı. Sonraki teorem bunun denk olduğunu gösteriyor.
 
 ::: theorem thm:jd-independence-criterion (Dağılım fonksiyonlarından bağımsızlık)
 $X_1, \ldots, X_n$ rastgele değişkenleri, ancak ve ancak ortak dağılım fonksiyonları marjinal dağılım fonksiyonlarının çarpımı olduğunda bağımsızdır:
@@ -37,8 +37,6 @@ Böylece $\mu_{X,Y}$ ortak dağılımı ile iki marjinalin çarpımı bütün di
 @ex:jd-min-max-cdf içindeki $U$ ve $V$ koordinatları bağımsız ve düzgündür, çünkü $F_{U,V}(s, t) = st$. Doğru üzerindeki herhangi dağılımlar için bu dağılımlara sahip bağımsız değişkenler vardır, hatta sonsuz bir dizi bile vardır: @thm:cp-coin-tossing fikri verir, N6 ispatı verir.
 
 ## Çarpanlara ayrılan olasılık kütle fonksiyonları ve yoğunluklar
-
-Kesikli değişkenler ve ortak yoğunluğu olan değişkenler için bağımsızlık, olasılık kütle fonksiyonunun ya da yoğunluğun bir özelliğidir. Bu, pratik testi verir.
 
 ::: theorem thm:independence-product-density (Bağımsızlık ve marjinallerin çarpımı)
 1. Kesikli $X$ ve $Y$ rastgele değişkenleri, ancak ve ancak her $x$ ve $y$ için $p_{X,Y}(x, y) = p_X(x) \, p_Y(y)$ olduğunda bağımsızdır.
@@ -69,8 +67,6 @@ Bu durumda @thm:jd-independence-criterion bağımsızlığı verir.
 :::
 
 ## Bağımsız değişkenlerin fonksiyonları
-
-$X$ ve $Y$ bağımsızsa $X^2$ ve $e^Y$ de bağımsızdır: $X^2$ hakkındaki bir olay, $X$ hakkında bir olaydır.
 
 ::: proposition prop:jd-functions-independent (Bağımsız değişkenlerin fonksiyonları)
 $X_1, \ldots, X_n$ bağımsız olsun ve $g_1, \ldots, g_n : \mathbb{R} \to \mathbb{R}$, $B$ Borel kümesi olduğunda her $g_i^{-1}(B)$ de Borel kümesi olacak biçimde fonksiyonlar olsun; sürekli ya da monoton $g_i$ için böyledir. O zaman $g_1(X_1), \ldots, g_n(X_n)$ bağımsızdır. Değişkenler kesikliyse ayrıca, $1 \le k < n$ için $(X_1, \ldots, X_k)$'nin herhangi bir fonksiyonu, $(X_{k+1}, \ldots, X_n)$'nin herhangi bir fonksiyonundan bağımsızdır.

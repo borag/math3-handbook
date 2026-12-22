@@ -1,14 +1,14 @@
 ---
 title: Jacobi ve Gauss-Seidel
 source: content/C1-numerical-analysis/08-iterative-methods/03-itm-jacobi-gs.md
-source_hash: "b49e7614"
+source_hash: "98d97f4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Model problemin bir denklemine, $(i, j)$ ızgara noktasında bakın:
 $$ 4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - u_{i, j + 1} = h^{2} f_{ij} . $$
-Dört komşuyu bilseydik, bu denklem $u_{ij}$'yi hemen verirdi. En basit yöntem, her denklemi kendi bilinmeyeni için çözer ve komşuların yerine o anki tahminleri koyar. İkinci yöntem, her yeni değeri bilinir bilinmez kullanır.
+En basit yöntem, her denklemi kendi bilinmeyeni için çözer ve komşuların yerine o anki tahminleri koyar. İkinci yöntem, her yeni değeri bilinir bilinmez kullanır.
 
 ## Jacobi yöntemi
 

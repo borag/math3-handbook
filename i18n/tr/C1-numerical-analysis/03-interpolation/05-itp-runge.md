@@ -1,7 +1,7 @@
 ---
 title: Runge olayı ve Chebyshev noktaları
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "da7bbe99"
+source_hash: "38077552"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

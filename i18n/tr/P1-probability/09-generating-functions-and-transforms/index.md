@@ -1,7 +1,7 @@
 ---
 title: Üreten fonksiyonlar ve dönüşümler
 source: content/P1-probability/09-generating-functions-and-transforms/index.md
-source_hash: "f3660972"
+source_hash: "e01668ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,4 +28,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 3 ve 4'ten olasılık kütle fonksiyonlarını, yoğunlukları, beklenen değeri, momentleri ve varyansı bilmeniz gerekir (@def:pmf, @def:density, @def:expectation-general, @def:moment, @prop:variance-formula). Bölüm 5'ten klasik kesikli dağılımları bilmeniz gerekir (@sec:dl-table). Bölüm 6'dan üstel, normal ve gama dağılımlarını, Bölüm 7'den bağımsız rastgele değişkenleri ve bir çarpımın beklenen değerini bilmeniz gerekir (@def:independent-random-variables, @thm:expectation-product-independent). Analiz dersinden kuvvet serilerini, yakınsaklık yarıçaplarını ve türevlerini (@def:power-series, @def:radius-of-convergence, @thm:power-series-differentiable), kuvvet serilerinin çarpımını (@prop:ps-product), ara değer teoremini (@thm:intermediate-value) ve ortalama değer teoremini (@thm:mean-value) bilmeniz gerekir.
+Bölüm 1'den olasılığın sürekliliğini bilmeniz gerekir (@thm:continuity-of-probability). Bölüm 3 ve 4'ten olasılık kütle fonksiyonlarını, yoğunlukları, beklenen değeri, momentleri ve varyansı bilmeniz gerekir (@def:pmf, @def:density, @def:expectation-general, @def:moment, @prop:variance-formula). Bölüm 5'ten klasik kesikli dağılımları bilmeniz gerekir (@sec:dl-table). Bölüm 6'dan üstel, normal ve gama dağılımlarını, Bölüm 7'den bağımsız rastgele değişkenleri ve bir çarpımın beklenen değerini bilmeniz gerekir (@def:independent-random-variables, @thm:expectation-product-independent). Bölüm 8'den Wald özdeşliğini bilmeniz gerekir (@thm:wald-identity). Analiz dersinden kuvvet serilerini, yakınsaklık yarıçaplarını ve türevlerini (@def:power-series, @def:radius-of-convergence, @thm:power-series-differentiable), kuvvet serilerinin çarpımını (@prop:ps-product), ara değer teoremini (@thm:intermediate-value) ve ortalama değer teoremini (@thm:mean-value) bilmeniz gerekir.

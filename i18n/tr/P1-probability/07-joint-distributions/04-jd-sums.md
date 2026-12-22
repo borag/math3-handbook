@@ -1,7 +1,7 @@
 ---
 title: Bağımsız değişkenlerin toplamları
 source: content/P1-probability/07-joint-distributions/04-jd-sums.md
-source_hash: "f9a64e3c"
+source_hash: "6a89f410"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\{X + Y = k\}$ olayı, $j \in \mathbb{Z}$ için $\{X = j, Y = k - j\}$ olaylar�
 
 ## Poisson değişkenlerinin toplamları
 
-Çağrılar, sayıları Poisson dağılımına uyan iki bağımsız kaynaktan geliyor ve ortalama olarak dakikada 2 ve 1 çağrı geliyor. Toplam çağrı sayısı, ortalaması 3 olan bir Poisson dağılımına uyar. Bölüm 5 bunu @exr:dl-poisson-sum olarak bıraktı, şimdi ispatlıyoruz.
+Bölüm 5 sonraki teoremi @exr:dl-poisson-sum olarak bıraktı, şimdi ispatlıyoruz.
 
 ::: theorem thm:jd-poisson-sum (Bağımsız Poisson değişkenlerinin toplamları)
 $X \sim \operatorname{Poisson}(\lambda)$ ve $Y \sim \operatorname{Poisson}(\mu)$ bağımsız olsun. O zaman $X + Y \sim \operatorname{Poisson}(\lambda + \mu)$ olur. Daha genel olarak, $X_1, \ldots, X_n$ bağımsızsa ve $X_i \sim \operatorname{Poisson}(\lambda_i)$ ise $X_1 + \cdots + X_n \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_n)$ olur.

@@ -1,12 +1,12 @@
 ---
 title: Diferansiyel denklem
 source: content/N5-complex-analysis/13-elliptic/04-ell-differential-equation.md
-source_hash: "0a17e88a"
+source_hash: "f44c7614"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\wp$ ve $\wp'$ fonksiyonları birbirinden bağımsız değildir. $\wp'$ fonksiyonunun karesi, $\wp$ cinsinden üçüncü dereceden bir polinomdur ve her eliptik fonksiyon bu ikisinin rasyonel bir ifadesidir. Bu kısım her iki olguyu da ispatlar. Bu olgular, eliptik fonksiyonların analizini üçüncü dereceden tek bir denklemin cebirine dönüştürür.
+$\wp$ ve $\wp'$ fonksiyonları birbirinden bağımsız değildir. $\wp'$ fonksiyonunun karesi, $\wp$ cinsinden üçüncü dereceden bir polinomdur ve her eliptik fonksiyon bu ikisinin rasyonel bir ifadesidir. Bu olgular, eliptik fonksiyonların analizini üçüncü dereceden tek bir denklemin cebirine dönüştürür.
 
 ## Denklem
 
@@ -25,6 +25,9 @@ $$ \wp'(z)^2 = 4 z^{-6} - 24 G_4 z^{-2} - 80 G_6 + O(z^2) , \qquad \wp(z)^3 = z^
 Böylece şu eşitlik elde edilir:
 $$ \wp'(z)^2 - 4 \wp(z)^3 = -60 G_4 z^{-2} - 140 G_6 + O(z^2) = -g_2 \wp(z) - g_3 + O(z^2) , $$
 çünkü $g_2 \wp(z) = 60 G_4 z^{-2} + O(z^2)$ olur. $F = \wp'^2 - 4\wp^3 + g_2 \wp + g_3$ fonksiyonu eliptiktir ve olası tek kutupları kafes noktalarıdır. $0$ noktasında $O(z^2)$ olduğundan tekil nokta kaldırılabilir ve $F(0) = 0$ olur. Periyodiklik nedeniyle aynısı her kafes noktasında geçerlidir. @thm:ell-liouville-constant gereğince $F$ sabittir ve sabit $F(0) = 0$'dır.
+:::
+
+::: lean thm:ell-differential-equation
 :::
 
 Aynı yöntem başka bağıntılar da verir. @eq:ell-differential-equation denkleminin türevini alın ve sıfır fonksiyonu olmayan $2\wp'$ ile bölün:
@@ -49,6 +52,9 @@ $\wp - e_1$ fonksiyonu $\frac{\omega_1}{2}$ noktasında sıfır olur ve türevi 
 @eq:ell-differential-equation gereğince her $e_j$, $4x^3 - g_2 x - g_3$ polinomunun bir köküdür, çünkü $\wp'$ yarım periyotlarda sıfırdır. Birbirinden farklı üç kökü $e_1, e_2, e_3$ olan ve baş katsayısı $4$ olan üçüncü dereceden bir polinom, @eq:ell-roots biçimindedir. $x^2$ katsayısı $0$'dır, yani $e_1 + e_2 + e_3 = 0$. Pozitif bir çarpan farkıyla, bu polinomun diskriminantı $\Delta$'dır ve kökler farklı olduğundan $0$ değildir.
 :::
 
+::: lean prop:ell-distinct-roots
+:::
+
 $\bar\Lambda = \Lambda$ olan bir kafes için, örneğin $\omega_1 > 0$ ve $\omega_2 \in i \mathbb{R}$ olmak üzere $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ dikdörtgen kafesi için, $g_2$ ve $g_3$ değişmezleri gerçektir. @fig:ell-wp-real içindeki resimde üç kök $e_1 > e_2 > e_3$ biçimindedir ve $e_1$, $\wp$ fonksiyonunun gerçek eksen üzerindeki en küçük değeridir.
 
 ## Her eliptik fonksiyon ℘'dan gelir
@@ -69,7 +75,7 @@ $f$ fonksiyonunun kafes noktası olmayan sıfırlarına ve kutuplarına bakın. 
 Böylece $f/g$ eliptiktir ve sıfırları ile kutupları yalnızca kafes noktaları olabilir. Sabit olmasaydı $0$ noktasında bir kutbu olurdu ve @thm:ell-zeros-poles gereğince temel paralelkenarda bir sıfırı da olurdu. Bu sıfırın da $0$ noktasında olması gerekirdi ki bu imkânsızdır. Yani $f/g$ bir $c$ sabitidir ve $f = c \, g$, $\wp$ fonksiyonunun rasyonel bir fonksiyonudur.
 :::
 
-İspat yapıcıdır. İhtiyaç duyduğu tek veri $f$ fonksiyonunun sıfırları ve kutuplarıdır. Örneğin $\wp(2z)$ çift ve eliptiktir, dolayısıyla $\wp(z)$ fonksiyonunun rasyonel bir fonksiyonudur; bu fonksiyon @exr:ell-duplication alıştırmasında bulunuyor. Tek $\wp'(z)^{-1}$ fonksiyonu $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$ değerine eşittir ve bu, $R_1 = 0$ olan @eq:ell-rational-in-wp biçimidir.
+İspat yapıcıdır: yalnızca $f$ fonksiyonunun sıfırlarına ve kutuplarına ihtiyaç duyar. Örneğin $\wp(2z)$ çift ve eliptiktir, dolayısıyla $\wp(z)$ fonksiyonunun rasyonel bir fonksiyonudur; bu fonksiyon @exr:ell-duplication alıştırmasında bulunuyor. Tek $\wp'(z)^{-1}$ fonksiyonu $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$ değerine eşittir ve bu, $R_1 = 0$ olan @eq:ell-rational-in-wp biçimidir.
 
 ::: check chk:ell-differential-equation
 $\mathbb{Z} + \mathbb{Z} i$ kare kafesi için $e_2 = 0$ ve $e_3 = -e_1$ bulmuştuk. (a) $g_2$ ve $g_3$ değerlerini $e_1$ cinsinden ifade edin. (b) @fig:ell-wp-real içindeki $e_1 \approx 6.8752$ ile $g_2$ değerini hesaplayın. (c) $\frac12$ yarım periyodunda $\wp''$ kaçtır?

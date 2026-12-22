@@ -1,12 +1,12 @@
 ---
 title: Ters dönüşüm
 source: content/P1-probability/13-simulation/02-sim-inverse.md
-source_hash: "d8296428"
+source_hash: "cb1bed54"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 3'teki kantil dönüşümü, tek bir düzgün sayıyı doğru üzerindeki herhangi bir dağılımın örneğine çevirir (@thm:quantile-transform). Bu, simülasyonun ilk ve en genel yöntemidir. Bu kısımda onu bir yöntem olarak veriyoruz, karşıtını ekliyoruz ve yöntemin nerede hızlı, nerede yavaş olduğunu gösteriyoruz.
+Bölüm 3'teki kantil dönüşümü, tek bir düzgün sayıyı doğru üzerindeki herhangi bir dağılımın örneğine çevirir (@thm:quantile-transform).
 
 ## Yöntem ve karşıtı
 
@@ -32,11 +32,11 @@ Girdi: bir dağılımın $F^{-1}$ kantil fonksiyonu. Çıktı: dağılımdan bir
 2. $F^{-1}(U)$ değerini döndürün.
 :::
 
-`examples/P1/sampling` içindeki Go fonksiyonu `Inverse` bu algoritmadır. Kantil fonksiyonunu bir argüman olarak alır.
+`examples/P1/sampling` içindeki Go fonksiyonu `Inverse` bu algoritmadır.
 
 Hız parametresi $\lambda$ olan üstel dağılım için $F^{-1}(u) = -\ln(1 - u)/\lambda$ olur. Paket bunu `-math.Log1p(-u) / lambda` ile hesaplar, çünkü `Log1p(t)`, küçük $t$ için $\ln(1 + t)$ değerini tam duyarlılıkla hesaplar.
 
-@fig:inverse-transform içindeki resim yöntemi gösteriyor. Dikey eksendeki düzgün sayılar $F$'nin grafiğine yatay gider, oradan yatay eksene iner. $F$'nin dik olduğu yerde $u$'nun birçok değeri birbirine yakın $x$ değerleri verir ve yoğunluk yüksektir. $F$'nin düz olduğu yerde değerler açılır.
+@fig:inverse-transform içindeki resim yöntemi gösteriyor. $F$'nin dik olduğu yerde $u$'nun birçok değeri birbirine yakın $x$ değerleri verir ve yoğunluk yüksektir. $F$'nin düz olduğu yerde değerler açılır.
 
 ::: figure fig:inverse-transform {fig=p1-inverse-transform width=1}
 $\operatorname{Exp}(1)$ için ters dönüşüm. (a) Sekiz düzgün $u$ sayısı $F(x) = 1 - e^{-x}$ grafiğine yatay gider ve $x = F^{-1}(u) = -\ln(1 - u)$ noktasına iner. $u$'daki eşit aralıklar, $F$'nin düz olduğu yerde $x$'te geniş aralıklar verir. (b) $-\ln(1 - U)$ biçimindeki $10^4$ örneğin histogramı ve $e^{-x}$ yoğunluğu.

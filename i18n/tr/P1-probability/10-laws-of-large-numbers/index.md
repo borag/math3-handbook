@@ -1,7 +1,7 @@
 ---
 title: Eşitsizlikler ve büyük sayılar yasaları
 source: content/P1-probability/10-laws-of-large-numbers/index.md
-source_hash: "b25f70ef"
+source_hash: "ee6a8dff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 4'ten beklenen değeri, varyansı ve Markov ile Chebyshev eşitsizliklerini (@thm:markov-inequality, @thm:chebyshev-inequality) bilmeniz gerekir. Bölüm 2'den bağımsızlığı ve Borel ve Cantelli'nin birinci lemmasını (@thm:borel-cantelli-first) bilmeniz gerekir. Bölüm 7'den bağımsız rastgele değişkenleri (@def:independent-random-variables) ve bağımsız değişkenlerin çarpımının ortalamasının ortalamaların çarpımı olduğunu, varyanslarının toplandığını (@thm:expectation-product-independent, @thm:variance-of-sum) bilmeniz gerekir. @sec:lln-exponential-bounds kısmı, Bölüm 9'daki moment üreten fonksiyonu (@def:mgf) kullanır. Analiz dersinden dizilerin limitlerini, Taylor teoremini (@thm:taylor-lagrange) ve düzgün sürekliliği (@def:uniformly-continuous) bilmeniz gerekir.
+Bölüm 1'den $\sigma$-cebirleri, olasılığın sürekliliğini ve birleşim sınırını (@def:sigma-algebra, @thm:continuity-of-probability, @thm:union-bound) bilmeniz gerekir. Bölüm 4'ten beklenen değeri, varyansı ve Markov ile Chebyshev eşitsizliklerini (@thm:markov-inequality, @thm:chebyshev-inequality) bilmeniz gerekir. Bölüm 2'den bağımsızlığı ve Borel ve Cantelli'nin birinci lemmasını (@thm:borel-cantelli-first) bilmeniz gerekir. Bölüm 7'den bağımsız rastgele değişkenleri (@def:independent-random-variables) ve bağımsız değişkenlerin çarpımının ortalamasının ortalamaların çarpımı olduğunu, varyanslarının toplandığını (@thm:expectation-product-independent, @thm:variance-of-sum) bilmeniz gerekir. Örnekler ve alıştırmalar Bölüm 5'teki binom ve Poisson dağılımlarını kullanır (@def:binomial, @def:poisson). @sec:lln-exponential-bounds kısmı, Bölüm 9'daki moment üreten fonksiyonu (@def:mgf) kullanır. Analiz dersinden dizilerin limitlerini, Taylor teoremini (@thm:taylor-lagrange) ve düzgün sürekliliği (@def:uniformly-continuous) bilmeniz gerekir.
