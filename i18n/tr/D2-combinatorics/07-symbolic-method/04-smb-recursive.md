@@ -31,7 +31,7 @@ $$ M(x) = \frac{1 - x - \sqrt{1 - 2x - 3x^2}}{2x^2} , \qquad M_n = \sum_{k \ge 0
 :::
 
 ::: proof
-Bir Motzkin yolu ya boştur, ya $H$ ile başlayıp bir Motzkin yoluyla devam eder, ya da $U$ ile başlar. Son durumda $D$, eksene ilk dönüşün adımı olsun. Yol $U P_1 D P_2$ biçimindedir. Burada $P_1$ aradaki parçanın bir birim yukarı kaldırılmış hâlidir, $P_2$ ise geri kalandır. İkisi de Motzkin yoludur ve $P_1$ ile $P_2$ için her seçim bir yol verir. Böylece, adımlar atom olmak üzere, şu eşitlik geçerlidir:
+Bir Motzkin yolu ya boştur, ya $H$ ile başlayıp bir Motzkin yoluyla devam eder, ya da $U$ ile başlar. Son durumda $D$, eksene ilk dönüşün adımı olsun. Yol $U P_1 D P_2$ biçimindedir. Burada aradaki parça, $P_1$'in bir birim yukarı kaldırılmış hâlidir; $P_2$ ise geri kalandır. İkisi de Motzkin yoludur ve $P_1$ ile $P_2$ için her seçim bir yol verir. Böylece, adımlar atom olmak üzere, şu eşitlik geçerlidir:
 $$ \mathcal{M} = \mathcal{E} + \mathcal{Z} \times \mathcal{M} + \mathcal{Z} \times \mathcal{M} \times \mathcal{Z} \times \mathcal{M} , $$
 ve $M = 1 + xM + x^2 M^2$ olur. $x^2 M^2 - (1 - x) M + 1 = 0$ denkleminin kuvvet serisi olan kökü, yukarıdaki argümana göre @eq:smb-motzkin içindeki köktür.
 
@@ -75,5 +75,5 @@ Madde 2'deki ağaçlar, $n + 1$ harfli bir kelimenin parantezlemeleridir. Burada
 ::: check chk:smb-recursive
 1. $M = 1 + xM + x^2 M^2$ eşitliğini kullanarak $M_0, \dots, M_4$ değerlerinden $M_5$ değerini hesaplayın.
 2. @eq:smb-motzkin içindeki toplamla $M_4 = 9$ olduğunu kontrol edin.
-3. Dört harfli $abcd$ kelimesinin 11 parantezlemesini sıralayın.
+3. Dört harfli $abcd$ kelimesinin 11 parantezlemesini listeleyin.
 :::

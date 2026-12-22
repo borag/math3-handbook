@@ -109,14 +109,14 @@ reviewed_by: ""
 
 ::: hint exr:acf-central-binomial
 1. $a(r) = 2nr/(1 + r)$ ve $b(r) = 2nr/(1 + r)^2$'dir.
-2. $\cos^{2n}(\theta/2) = e^{2n \log\cos(\theta/2)}$ olur ve $\log\cos(\theta/2) = -\theta^2/8 + O(\theta^4)$'tür. $\lvert\theta\rvert = n^{-2/5}$ noktasında bölün. İntegrandın tek kısmının integrali 0'dır.
+2. $\cos^{2n}(\theta/2) = e^{2n \log\cos(\theta/2)}$ olur ve $\log\cos(\theta/2) = -\theta^2/8 + O(\theta^4)$'tür. $\lvert\theta\rvert = n^{-2/5}$ noktasında bölün. İntegrandın tek fonksiyon olan kısmının integrali 0'dır.
 3. Eyer noktası $b = 2n/3$ ile $r = 1/2$'dir ve tahmin $\frac{27^n}{4^n}\sqrt{\frac{3}{4\pi n}}$'dir.
 :::
 
 ::: hint exr:acf-involutions
 1. $r = \bigl(\sqrt{1 + 4n} - 1\bigr)/2$.
 2. $r = \sqrt n - \tfrac12 + \varepsilon$ yazın ve $r + r^2/2 - n \log r$ ifadesini 0'a yakınsayan terimlere kadar açın. $\sqrt n$ mertebesindeki terimler $e^{\sqrt n}$ verir, sabitler $e^{-1/4}$ verir.
-3. Kapalı form $0.923$, $0.973$ ve $0.991$ verir; @eq:acf-saddle-estimate tahmini $1.014$, $1.0016$ ve $1.00017$ verir.
+3. Kapalı biçim $0.923$, $0.973$ ve $0.991$ verir; @eq:acf-saddle-estimate tahmini $1.014$, $1.0016$ ve $1.00017$ verir.
 :::
 
 ::: hint exr:acf-schroeder
@@ -134,7 +134,7 @@ reviewed_by: ""
 ::: hint exr:acf-distinct-parts
 1. $\log Q(e^{-t}) = \sum_{m \ge 1} \log(1 + e^{-mt})$ olur ve her terim $[m - 1, m]$ üzerindeki integralden büyük değildir. $u = xt$ değişken değiştirmesini yapın ve $\log(1 + e^{-u})$ ifadesini $e^{-u}$ kuvvetlerine açın.
 2. $\pi^2/(12t) + nt$ ifadesini en küçük yapın.
-3. Form yaklaşık $4.53 \cdot 10^5$ verir, bu yüzden oran yaklaşık $1.018$'dir.
+3. Asimptotik biçim yaklaşık $4.53 \cdot 10^5$ verir, bu yüzden oran yaklaşık $1.018$'dir.
 :::
 
 ::: hint exr:acf-flajolet-odlyzko

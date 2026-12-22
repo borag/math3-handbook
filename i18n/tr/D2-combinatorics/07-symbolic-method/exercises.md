@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:smb-words-compositions {level=1}
-1. Bütün parçaları en az 3 olan $n$ tam sayısının bileşimlerinin serisinin $(1 - x)/(1 - x - x^3)$ olduğunu gösterin ve bunları $n \le 10$ için sayın.
+1. $n$ tam sayısının, bütün parçaları en az 3 olan bileşimlerinin serisinin $(1 - x)/(1 - x - x^3)$ olduğunu gösterin ve bunları $n \le 10$ için sayın.
 2. 10'un tam 4 parçası olan kaç bileşimi vardır?
 3. $\{a, b, c\}$ üzerindeki, $a$ ile başlamayan kelimeleri yapılarla betimleyin ve serilerini bulun.
 :::
@@ -19,7 +19,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:smb-parts-one-two {level=1 lean=true}
-$a_{n,k}$, parçaları $\{1, 2\}$ kümesinden olan ve tam olarak $k$ parçası 2 olan $n$ tam sayısının bileşimlerinin sayısı olsun.
+$a_{n,k}$, $n$ tam sayısının, parçaları $\{1, 2\}$ kümesinden olan ve tam olarak $k$ parçası 2 olan bileşimlerinin sayısı olsun.
 
 1. $\sum_{n,k} a_{n,k} x^n u^k = 1/(1 - x - u x^2)$ olduğunu gösterin.
 2. $a_{n,k} = \binom{n-k}{k}$ olduğunu gösterin ve $F_{n+1} = \sum_{k} \binom{n-k}{k}$ sonucunu çıkarın.
@@ -78,7 +78,7 @@ Bir tam sayının devirli bileşimi, parçalarının dönmesi farkıyla belirlen
 :::
 
 ::: exercise exr:smb-parts-variance {level=3}
-1. @eq:smb-composition-bgf ve @thm:smb-mean-variance sonuçlarını kullanarak $n \ge 2$ olmak üzere rastgele bir bileşimin parça sayısının varyansının $(n - 1)/4$ olduğunu gösterin.
+1. @eq:smb-composition-bgf ve @thm:smb-mean-variance sonuçlarını kullanarak $n \ge 2$ sayısının rastgele bir bileşiminin parça sayısının varyansının $(n - 1)/4$ olduğunu gösterin.
 2. Ortalamayı ve varyansı seri kullanmadan, @fig:smb-compositions içindeki $n - 1$ boşlukla açıklayın.
 :::
 
@@ -99,7 +99,7 @@ Bir tam sayının devirli bileşimi, parçalarının dönmesi farkıyla belirlen
 :::
 
 ::: exercise exr:smb-cayley-trees {level=4 source=cayley1857}
-[@cayley1857] kaynağını okuyun. Cayley ağaçları dallarının, yani ayrıtlarının sayısına göre sayar. Onun çarpımını @thm:smb-rooted-trees içindeki gösterimle yazın, indeksteki kaymayı açıklayın ve değerlerini @sec:smb-trees kısmındaki değerlerle karşılaştırın.
+[@cayley1857] kaynağını okuyun. Cayley ağaçları dallarının, yani ayrıtlarının sayısına göre sayar. Onun çarpımını @thm:smb-rooted-trees içindeki gösterimle yazın, indisteki kaymayı açıklayın ve değerlerini @sec:smb-trees kısmındaki değerlerle karşılaştırın.
 :::
 
 ::: exercise exr:smb-otter {level=4 source=otter1948}

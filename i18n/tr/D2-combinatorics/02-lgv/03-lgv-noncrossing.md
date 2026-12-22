@@ -51,12 +51,12 @@ $$ m(A_1, B_1)\, m(A_2, B_2) - m(A_1, B_2)\, m(A_2, B_1) . $$
 Bu, $k = 2$ için @thm:lgv-noncrossing-count ile @lem:lgv-crossing birlikte alındığında elde edilir. Elle kontrol için kesişen çiftleri sayın. İlk kesişme noktasındaki kuyruk değişimi, kesişen $A_1 \to B_1$, $A_2 \to B_2$ çiftlerinden bütün $A_1 \to B_2$, $A_2 \to B_1$ çiftlerine bir eşlemedir, çünkü @lem:lgv-crossing gereğince ikinci türdeki çiftler her zaman kesişir. Böylece kesişen çiftlerin sayısı $m(A_1, B_2)\, m(A_2, B_1)$ olur ve geri kalanı formüldür.
 :::
 
-Pozitif sayılardan oluşan $c_0, c_1, \dots, c_n$ dizisi, $0 < k < n$ için $c_k^2 \ge c_{k-1} c_{k+1}$ ise dizi [log-içbükey]{.idx}dir. O zaman $c_k / c_{k-1}$ oranları azalır, yani dizi önce artar sonra azalır. Bu, D1'deki @prop:bin-unimodal önermesinin başka bir ispatını verir.
+Pozitif sayılardan oluşan $c_0, c_1, \dots, c_n$ dizisi, $0 < k < n$ için $c_k^2 \ge c_{k-1} c_{k+1}$ ise [log-içbükey]{.idx}dir. O zaman $c_k / c_{k-1}$ oranları azalır, yani dizi önce artar sonra azalır. Bu, D1'deki @prop:bin-unimodal önermesinin başka bir ispatını verir.
 
 ::: proposition prop:lgv-log-concave-binomial (Binom katsayılarının satırları log-içbükeydir)
 $n \ge 1$ ve $0 \le k \le n$ için
 $$ \binom{n}{k}^2 - \binom{n}{k-1} \binom{n}{k+1} $$
-ifadesi, biri $(0, 1)$'den $(k, n - k + 1)$'e, öteki $(1, 0)$'dan $(k + 1, n - k)$'ya giden ve kesişmeyen kafes yolu çiftlerinin sayısıdır. Özellikle pozitiftir.
+ifadesi, biri $(0, 1)$'den $(k, n - k + 1)$'e, öteki $(1, 0)$'dan $(k + 1, n - k)$'ye giden ve kesişmeyen kafes yolu çiftlerinin sayısıdır. Özellikle pozitiftir.
 :::
 
 ::: proof

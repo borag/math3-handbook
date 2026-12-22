@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: exercise exr:pol-necklaces-five {level=1 compute=true}
 1. 3 renkli, 5 boncuklu kolyeleri sayın.
 2. 2'si kırmızı, 2'si mavi, 1'i yeşil olan 5 boncuklu kolyeleri önce @thm:pol-polya teoremiyle, sonra doğrudan bir akıl yürütmeyle sayın.
-3. `examples/D2/polya` içindeki `Necklaces` ve `BruteNecklaces` programlarını $k = 3$ ve $n = 1, \dots, 7$ için çalıştırın ve sonuçları karşılaştırın.
+3. `examples/D2/polya` içindeki `Necklaces` ve `BruteNecklaces` fonksiyonlarını $k = 3$ ve $n = 1, \dots, 7$ için çalıştırın ve sonuçları karşılaştırın.
 :::
 
 ::: exercise exr:pol-bracelets-four {level=1}
@@ -39,7 +39,7 @@ $D_4$ grubu bir karenin 4 köşesi üzerinde etki ettiği gibi 4 kenarı üzerin
 
 1. 8 elemanın her birinin kenarlar üzerindeki devir tipini bulun.
 2. İki tür yansımanın rolleri değişmiş olsa da kenarlar üzerindeki devir indeksinin @eq:pol-square ile verilen polinom olduğunu gösterin.
-3. $D_4$'e göre kenarların $k$ renkle boyamalarının sayısının köşelerinkine eşit olduğunu çıkarın.
+3. Kenarların $k$ renkle, $D_4$ farkıyla boyamalarının sayısının köşelerinkine eşit olduğunu çıkarın.
 :::
 
 ::: exercise exr:pol-graphs-four {level=2}
@@ -56,8 +56,8 @@ $D_4$ grubu bir karenin 4 köşesi üzerinde etki ettiği gibi 4 kenarı üzerin
 :::
 
 ::: exercise exr:pol-graph-counts {level=2 compute=true}
-1. `examples/D2/polya` içindeki `GraphCount` programını $n \le 12$ için çalıştırın ve $g_n$ sayısının $2^{\binom{n}{2}}/n!$ sayısına oranını bulun.
-2. `BruteGraphs` programını $n = 5$ için çalıştırın ve ayrıt sayılarına göre sayımları `Pairs(5)` için `Inventory` ile karşılaştırın.
+1. `examples/D2/polya` içindeki `GraphCount` fonksiyonunu $n \le 12$ için çalıştırın ve $g_n$ sayısının $2^{\binom{n}{2}}/n!$ sayısına oranını bulun.
+2. `BruteGraphs` fonksiyonunu $n = 5$ için çalıştırın ve ayrıt sayılarına göre sayımları `Pairs(5)` için `Inventory` ile karşılaştırın.
 3. @sec:pol-graphs kısmındaki çarpım formülüyle $g_1, \dots, g_5$ değerlerinden $c_5 = 21$ sayısını bulun.
 :::
 
@@ -85,7 +85,7 @@ Bu alıştırma @thm:pol-polya teoremini ikinci bir yolla ispatlar. Toplamı $n 
 ::: exercise exr:pol-necklaces-ones {level=3}
 1. $n$ boncuklu, $j$ tanesi siyah olan ikili kolyelerin sayısının şu olduğunu gösterin:
 $$ \frac{1}{n} \sum_{d \mid \gcd(n, j)} \varphi(d) \binom{n/d}{j/d} . $$
-2. $n = 6$ ve $j = 3$ için sayıyı bulun ve kolyeleri sıralayın.
+2. $n = 6$ ve $j = 3$ için sayıyı bulun ve kolyeleri listeleyin.
 3. $\gcd(n, j) = 1$ için sayının $\frac{1}{n} \binom{n}{j}$ olduğunu gösterin ve bunu Burnside lemması olmadan açıklayın.
 4. $n = 2j + 1$ için madde 3'ü Bölüm 1'deki [[cycle-lemma|devir lemması]] ve Catalan sayılarıyla karşılaştırın.
 :::
@@ -111,8 +111,8 @@ J. H. Redfield, Pólya'dan on yıl önce, iki grup altındaki dağılım sınıf
 
 1. Bunun bir etki olduğunu ve $h \circ f = f \circ g$ koşulunu sağlayan $f$ eşlemelerinin yalnızca $g$ ile $h$'nin devir tipi aynı bir $m$ ise var olduğunu gösterin. Bu durumda bunlardan $z_m$ tane olduğunu gösterin.
 2. Redfield formülünü çıkarın: yörünge sayısı $\sum_m z_m \, c_m(G) \, c_m(H)$ olup burada $c_m(G)$, $Z(G)$ içindeki $p_1^{m_1} \cdots p_n^{m_n}$ teriminin katsayısıdır.
-3. Formülü $G = H = C_3$ için kontrol edin ve yörüngeleri sıralayın.
-4. $H = S_{a_1} \times \dots \times S_{a_k}$ grubu, büyüklükleri $a_i$ olan $k$ bloğun yerlerini permüte etsin. Formülün, $X$ kümesinin $i$ renginde $a_i$ noktası olan boyamalarını $G$'ye göre saydığını gösterin.
+3. Formülü $G = H = C_3$ için kontrol edin ve yörüngeleri listeleyin.
+4. $H = S_{a_1} \times \dots \times S_{a_k}$ grubu, büyüklükleri $a_i$ olan $k$ bloğun yerlerini permüte etsin. Formülün, $X$ kümesinin $i$ renginde $a_i$ noktası olan boyamalarını $G$ farkıyla saydığını gösterin.
 :::
 
 ::: exercise exr:pol-polya-trees {level=4 source=polya1937}
@@ -128,6 +128,6 @@ A. Cayley alkanları ağaçlarının merkezlerine göre saydı. Bir ağacın mer
 
 1. Bir ağacın merkezinin tek bir köşe ya da tek bir ayrıt olduğunu gösterin. (Bütün yaprakları kaldırın ve tümevarım kullanın.)
 2. Merkezi bir köşe olan ağaçların ve merkezi bir ayrıt olan ağaçların sayısını, yüksekliği sınırlı radikallerden nasıl sayacağınızı açıklayın.
-3. `examples/D2/polya` içindeki `Alkanes` programını $n \le 13$ için çalıştırın ve toplamları $n = 12$ ve $n = 13$ için 357 ve 799 olan Cayley tablosuyla karşılaştırın.
+3. `examples/D2/polya` içindeki `Alkanes` fonksiyonunu $n \le 13$ için çalıştırın ve toplamları $n = 12$ ve $n = 13$ için 357 ve 799 olan Cayley tablosuyla karşılaştırın.
 4. 4 karbon komşusu olan bir karbon atomu içeren $\mathrm{C}_8 \mathrm{H}_{18}$ izomerlerinin sayısını bulun.
 :::

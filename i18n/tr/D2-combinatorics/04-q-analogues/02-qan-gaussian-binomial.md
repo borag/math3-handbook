@@ -48,7 +48,7 @@ $$ [n]_q! = \Bigl( \sum_{u \in W(n, k)} q^{\operatorname{inv}(u)} \Bigr) \, [k]_
 Sıfır polinomu olmayan $[k]_q! \, [n - k]_q!$ çarpımına bölün.
 :::
 
-Teorem, @exr:pst-maj-q-binomial alıştırmasının ilk kısmını yanıtlar. İkinci kısım, majör indeksin $W(n, k)$ üzerinde aynı polinomu verdiğini söyler. Dolayısıyla Gauss binom katsayıları kelimeler üzerinde de Mahonian'dır.
+Teorem, @exr:pst-maj-q-binomial alıştırmasının 1. maddesini yanıtlar. 2. madde, majör indeksin $W(n, k)$ üzerinde aynı polinomu verdiğini söyler. Dolayısıyla Gauss binom katsayıları kelimeler üzerinde de Mahonian'dır.
 
 ::: proposition prop:qan-polynomial (Gauss binomları polinomdur)
 $0 \le k \le n$ için $\binom{n}{k}_q$, $q$ cinsinden derecesi $k (n - k)$ olan bir polinomdur. Katsayıları negatif olmayan tam sayılardır, sabit terimi ve baş katsayısı 1'dir ve $q^i$'nin katsayısı, $W(n, k)$ içinde $i$ inversiyonu olan kelimelerin sayısıdır.
@@ -139,6 +139,6 @@ $0 \le k \le n$ için $\binom{n}{k}_q$ polinomunun katsayıları tek tepeli bir 
 
 ::: check chk:qan-gaussian-binomial
 1. $\binom{5}{2}_q$ polinomunu @eq:qan-gaussian ve @eq:qan-pascal-2 eşitliklerinden hesaplayın.
-2. $W(5, 2)$ içinde 3 inversiyonu olan kelimeleri sıralayın.
+2. $W(5, 2)$ içinde 3 inversiyonu olan kelimeleri listeleyin.
 3. $1 \le k \le n - 1$ için $\binom{n}{k}_q$ içinde $q$'nun katsayısı kaçtır?
 :::

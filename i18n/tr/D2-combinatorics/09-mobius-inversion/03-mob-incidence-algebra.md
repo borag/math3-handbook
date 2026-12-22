@@ -43,7 +43,7 @@ Yerel sonlu bir kısmi sıralı kümede $s \le t$ olsun ve $k \ge 1$ olsun.
 :::
 
 ::: proof
-@eq:mob-convolution ve $k$ üzerinden tümevarımla, $f^k(s, t)$, $s$'den $t$'ye $k$ uzunluğundaki çoklu zincirler üzerinden $f(u_0, u_1) f(u_1, u_2) \cdots f(u_{k-1}, u_k)$ çarpımlarının toplamıdır. $f = \zeta$ için her terim 1'dir. $f = \zeta - \delta$ için, bütün adımlar kesin ise her terim 1, değilse 0'dır. $s \le u \le t$ biçimindeki 2 uzunluğundaki bir çoklu zincir, $u \in [s, t]$ seçimidir.
+@eq:mob-convolution ve $k$ üzerinden tümevarımla, $f^k(s, t)$, $s$'den $t$'ye $k$ uzunluğundaki çoklu zincirler üzerinden $f(u_0, u_1) f(u_1, u_2) \cdots f(u_{k-1}, u_k)$ çarpımlarının toplamıdır. $f = \zeta$ için her terim 1'dir. $f = \zeta - \delta$ için her terim, bütün adımları kesin ise 1, değilse 0'dır. $s \le u \le t$ biçimindeki 2 uzunluğundaki bir çoklu zincir, $u \in [s, t]$ seçimidir.
 :::
 
 ::: lean prop:mob-zeta-powers

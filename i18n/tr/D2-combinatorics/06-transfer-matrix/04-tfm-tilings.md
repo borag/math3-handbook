@@ -60,7 +60,7 @@ $$ T \bigl( (1 - x^2)^2 - 2x^2 \bigr) = 1 - x^2 , $$
 ve $(1 - x^2)^2 - 2x^2 = 1 - 4x^2 + x^4$ olur. İndirgeme bağıntısı, paydanın @thm:gf-rational teoremindeki gibi okunmasıyla elde edilir.
 :::
 
-Sekiz durumun tam matrisi $\det(I - xA) = (1 - 4x^2 + x^4)(1 - x^2)^2$ verir ve fazladan çarpan, öbekleri tek uzunlukta olan kelimelerde olduğu gibi sadeleşir. $y^2 - 4y + 1$ polinomunun kökleri $2 \pm \sqrt 3$'tür. Bu yüzden $t_{2k}$, $(2 + \sqrt 3)^k$ gibi büyür. Kesin formülü @exr:tfm-domino-three-formula alıştırmasında bulacaksınız.
+Sekiz durumun tam matrisi $\det(I - xA) = (1 - 4x^2 + x^4)(1 - x^2)^2$ verir ve fazladan çarpan, öbeklerinin uzunluğu tek sayı olan kelimelerde olduğu gibi sadeleşir. $y^2 - 4y + 1$ polinomunun kökleri $2 \pm \sqrt 3$'tür. Bu yüzden $t_{2k}$, $(2 + \sqrt 3)^k$ gibi büyür. Kesin formülü @exr:tfm-domino-three-formula alıştırmasında bulacaksınız.
 
 ## Herhangi bir yükseklikteki tahtalar
 

@@ -77,7 +77,7 @@ reviewed_by: ""
 
 ::: solution exr:lbl-no-fixed-maps
 1. Her $i$ için $f(i) \ne i$ olacak biçimde $n - 1$ seçim vardır, bu yüzden $(n - 1)^n$ tane vardır.
-2. Bir sabit nokta, ağaçların devirleri kümesinde uzunluğu 1 olan bir devirdir. Uzunluğu 1 olan devirler $\operatorname{CYC}_1(\mathcal{T})$ sınıfını oluşturur ve serisi $T$'dir. Böylece sabit noktası olmayan dönüşümler, öteki devirlerin $\operatorname{SET}$ sınıfını oluşturur ve serisi $\exp \bigl( \log \frac{1}{1 - T} - T \bigr) = \exp(-T)/(1 - T)$'dir.
+2. Bir sabit nokta, ağaçlardan oluşan devirlerin kümesinde uzunluğu 1 olan bir devirdir. Uzunluğu 1 olan devirler $\operatorname{CYC}_1(\mathcal{T})$ sınıfını oluşturur ve serisi $T$'dir. Böylece sabit noktası olmayan dönüşümler, öteki devirlerin $\operatorname{SET}$ sınıfını oluşturur ve serisi $\exp \bigl( \log \frac{1}{1 - T} - T \bigr) = \exp(-T)/(1 - T)$'dir.
 3. $T = x + x^2 + \frac32 x^3 + \dots$ ile $\exp(-T) = 1 - x - \frac12 x^2 - \frac23 x^3 + \dots$ ve $1/(1 - T) = 1 + x + 2x^2 + \frac92 x^3 + \dots$ elde ederiz. Çarpım $1 + 0 \cdot x + \frac12 x^2 + \frac43 x^3 + \dots$'tür ve $n = 1, 2, 3$ için $0, 1, 8$ verir.
 :::
 
@@ -133,5 +133,5 @@ Halkalara izin verilirse $[n]$ üzerinde $2^{\binom{n}{2} + n}$ çizge vardır. 
 :::
 
 ::: hint exr:lbl-joyal
-Bir tür, her sonlu $U$ kümesini bir sonlu $F[U]$ kümesine ve her $U \to V$ eşlemesini bir $F[U] \to F[V]$ eşlemesine, bileşkeye uyacak biçimde gönderir. Madde 3 için, fazladan nokta bir devri, kendinden sonra başlayan bir diziye keser.
+Bir tür, her sonlu $U$ kümesini bir sonlu $F[U]$ kümesine ve her $U \to V$ eşlemesini bir $F[U] \to F[V]$ eşlemesine, bileşkeye uyacak biçimde gönderir. Madde 3 için, fazladan nokta bir devri keser ve onu, kendisinden sonra başlayan bir diziye çevirir.
 :::

@@ -55,7 +55,7 @@ Aşağıdaki liste her yolu düzlem ağacı, ikili ağacı ve kesişmeyen bölü
 :::
 
 ::: solution exr:invol-binomial-squares
-$\binom{n}{k}^2 = \binom{n}{k}\binom{n}{n-k}$ olduğundan toplam, $[n]$ kümesinin, bir $k$ için $\lvert S \rvert = k$ ve $\lvert T \rvert = n - k$ sağlayan $(S, T)$ alt küme çiftlerinin $(-1)^{\lvert S \rvert}$ işaretiyle işaretli toplamıdır. $S \neq T$ ise $S$ ile $T$ kümelerinden yalnızca birinde bulunan en küçük eleman $i$ olsun ve onu öteki kümeye taşıyın. $\lvert S \rvert + \lvert T \rvert$ toplamı $n$ olarak kalır ve $\lvert S \rvert$ bir değişir, bu yüzden işaret tersine döner. Taşımadan sonra $i$ hâlâ iki kümeden yalnızca birindedir ve $i$'den küçük hiçbir şey değişmemiştir, bu yüzden sonraki adım $i$'yi geri taşır. Sabit noktalar $S = T$ olan çiftlerdir, yani $\lvert S \rvert = n/2$ olur. Tek $n$ için hiç sabit nokta yoktur; çift $n$ için her birinin işareti $(-1)^{n/2}$ olan $\binom{n}{n/2}$ sabit nokta vardır.
+$\binom{n}{k}^2 = \binom{n}{k}\binom{n}{n-k}$ olduğundan toplam, $[n]$ kümesinin, bir $k$ için $\lvert S \rvert = k$ ve $\lvert T \rvert = n - k$ sağlayan $(S, T)$ alt küme çiftlerinin $(-1)^{\lvert S \rvert}$ işaretiyle işaretli toplamıdır. $S \neq T$ ise $S$ ile $T$ kümelerinden yalnızca birinde bulunan en küçük eleman $i$ olsun ve onu öteki kümeye taşıyın. $\lvert S \rvert + \lvert T \rvert$ toplamı $n$ olarak kalır ve $\lvert S \rvert$ bir değişir, bu yüzden işaret tersine döner. Taşımadan sonra $i$ hâlâ iki kümeden yalnızca birindedir ve $i$'den küçük hiçbir şey değişmemiştir, bu yüzden sonraki adım $i$'yi geri taşır. Sabit noktalar $S = T$ olan çiftlerdir, yani $\lvert S \rvert = n/2$ olur. $n$ tek sayı ise hiç sabit nokta yoktur; $n$ çift sayı ise her birinin işareti $(-1)^{n/2}$ olan $\binom{n}{n/2}$ sabit nokta vardır.
 :::
 
 ::: solution exr:invol-ternary-sum
@@ -109,5 +109,5 @@ $n$ ayrıtlı bir düzlem ağacını ön sırayla (preorder) okuyun ve çocuk sa
 :::
 
 ::: hint exr:invol-cayley-hamilton
-Karakteristik polinomun katsayılarını, ilmekli tam yönlü bir çizgenin ayrık döngülerinden oluşan kümeler üzerinden, $A$'nın elemanlarıyla ağırlıklandırılmış işaretli toplamlar olarak açın. $A^k$'nın bir elemanı, uzunluğu $k$ olan yürüyüşler üzerinden bir toplamdır. O zaman $p_A(A)$ matrisinin $(i, j)$ elemanı, $i$'den $j$'ye bir yürüyüş ile bir döngü kümesinden oluşan ve toplam $n$ ayrıtı olan çiftlerin işaretli toplamı olur. Yürüyüşte tekrarlanan ya da bir döngüye değen ilk köşeyi bulun ve bir döngüyü yürüyüşten kümeye ya da kümeden yürüyüşe taşıyın.
+Karakteristik polinomun katsayılarını, ilmekli tam yönlü bir çizgenin ayrık döngülerinden oluşan kümeler üzerinden, $A$'nın elemanlarıyla ağırlıklandırılmış işaretli toplamlar olarak açın. $A^k$'nin bir elemanı, uzunluğu $k$ olan yürüyüşler üzerinden bir toplamdır. O zaman $p_A(A)$ matrisinin $(i, j)$ elemanı, $i$'den $j$'ye bir yürüyüş ile bir döngü kümesinden oluşan ve toplam $n$ ayrıtı olan çiftlerin işaretli toplamı olur. Yürüyüşte tekrarlanan ya da bir döngüye değen ilk köşeyi bulun ve bir döngüyü yürüyüşten kümeye ya da kümeden yürüyüşe taşıyın.
 :::

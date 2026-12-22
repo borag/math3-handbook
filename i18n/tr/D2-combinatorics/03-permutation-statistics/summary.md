@@ -14,8 +14,8 @@ reviewed_by: ""
 - $A(n, k)$ Euleryen sayısı, $k - 1$ inişi olan permütasyonları sayar. $A(n, k) = k \, A(n - 1, k) + (n - k + 1) \, A(n - 1, k - 1)$ bağıntısını sağlar ve satırlar simetriktir.
 - $x^n = \sum_k A(n, k) \binom{x + k - 1}{n}$ Worpitzky özdeşliği, $[n] \to [x]$ kelimelerini permütasyonlarına göre ayırır. Bu özdeşlik Euler'in serisini verir: $\sum_m m^n x^m = A_n(x)/(1 - x)^{n+1}$.
 - Temel eşleme, $w$'nin devirlerini standart biçimde yazar ve parantezleri siler. Devirleri rekorlara, eksiklikleri inişlere götürür, dolayısıyla $\operatorname{exc}$ istatistiğinin dağılımı da Euleryendir.
-- Bir permütasyonun hiçbir elemanı $p$ örüntüsünü oluşturmuyorsa permütasyon $p$'den kaçınır. Uzunluğu 3 olan her örüntüden $S_n$ içinde $C_n$ permütasyon kaçınır ve yığınla sıralanabilir permütasyonlar $231$'den kaçınanlardır.
-- Marcus-Tardos teoremi: her $p$ örüntüsü için $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ olacak biçimde bir $c_p$ sabiti vardır, oysa $n!$ böyle her kuvvetten daha hızlı büyür.
+- Bir permütasyonun elemanları arasında $p$ örüntüsünü oluşturanlar yoksa permütasyon $p$'den kaçınır. Uzunluğu 3 olan her örüntüden $S_n$ içinde $C_n$ permütasyon kaçınır ve yığınla sıralanabilir permütasyonlar $231$'den kaçınanlardır.
+- Marcus-Tardos teoremi: her $p$ örüntüsü için $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ eşitsizliğini bütün $n$ değerleri için birden sağlayan bir $c_p$ sabiti vardır, oysa $n!$ böyle her kuvvetten daha hızlı büyür.
 
 ## Semboller
 

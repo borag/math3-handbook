@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Katsayı bir integral olarak {#sec:acf-saddle-point-link link=N1}
 
-Bu kısım bölümü N1'deki integrallere ve [[power-series|kuvvet serilerine]] bağlar. @sec:acf-saddle-bound kısmındaki eyer noktası sınırı, gerçek değerden $n$'nin bir kuvveti gibi büyüyen bir çarpan kadar büyüktür. Eksik çarpanı bir integral bulur. $A(z) = \sum a_k z^k$ serisinin yakınsaklık yarıçapı $R > 0$ olsun ve $0 < r < R$ alın. $z = r e^{i\theta}$ çemberi üzerinde şu eşitlik geçerlidir:
+Bu kısım bölümü N1'deki integrallere ve [[power-series|kuvvet serilerine]] bağlar. @sec:acf-saddle-bound kısmındaki eyer noktası sınırı, gerçek değerin, $n$'nin bir kuvveti gibi büyüyen bir katıdır. Eksik çarpanı bir integral bulur. $A(z) = \sum a_k z^k$ serisinin yakınsaklık yarıçapı $R > 0$ olsun ve $0 < r < R$ alın. $z = r e^{i\theta}$ çemberi üzerinde şu eşitlik geçerlidir:
 $$ a_n = \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{A(r e^{i\theta})}{r^n e^{i n \theta}} \, d\theta . $$ {#eq:acf-cauchy}
 Bunu görmek için $A(r e^{i\theta}) = \sum_k a_k r^k e^{i k \theta}$ açılımını yazın. Seri $\theta$'ya göre düzgün yakınsar, çünkü terimleri $\lvert a_k \rvert r^k$ ile sınırlıdır ve $\sum \lvert a_k \rvert r^k$ yakınsaktır. Bu yüzden terim terim integral alınabilir. $e^{i(k - n)\theta}$ ifadesinin $[-\pi, \pi]$ üzerindeki integrali $k = n$ için $2\pi$, diğer durumlarda 0'dır. Geriye $a_n$ kalır. Karmaşık analizde @eq:acf-cauchy, katsayılar için Cauchy formülüdür: $A(z)/z^{n+1}$ ifadesinin çember boyunca integralinin $2\pi i$'ye bölünmüş hâli.
 
@@ -99,7 +99,7 @@ est = f.LogA(r) - float64(n)*s - 0.5*math.Log(2*math.Pi*f.Var(r))
 ```
 
 ::: check chk:acf-saddle-point-link
-1. $A(z) = e^{2z}$ için $r_n$ ve $b(r_n)$ değerlerini bulun ve @eq:acf-saddle-estimate tahmininin Stirling formülüne kadar $2^n/n!$ verdiğini kontrol edin.
+1. $A(z) = e^{2z}$ için $r_n$ ve $b(r_n)$ değerlerini bulun ve @eq:acf-saddle-estimate tahmininin, Stirling formülü kullanıldığında $2^n/n!$ verdiğini kontrol edin.
 2. $r_5 \approx 1.3267$ ile $B_5 = 52$ için eyer noktası tahminini bulun.
 3. @eq:acf-saddle-estimate neden $A(z) = 1/(1 - z)$ için geçersizdir? @thm:acf-saddle-point içindeki hangi koşul bozulur?
 :::

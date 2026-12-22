@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:pol-fixed-points
-1. $\rho^r$'nin uzunluğu $8/\gcd(r, 8)$ olan $\gcd(r, 8)$ devri vardır. Bu yüzden $\rho^0$ 256 kelimeyi, $\rho^4$ 16 kelimeyi, $\rho^2$ ve $\rho^6$ her biri 4 kelimeyi, $r$'si tek olan dört çevirme de her biri 2 kelimeyi sabitler.
+1. $\rho^r$'nin uzunluğu $8/\gcd(r, 8)$ olan $\gcd(r, 8)$ devri vardır. Bu yüzden $\rho^0$ 256 kelimeyi, $\rho^4$ 16 kelimeyi, $\rho^2$ ile $\rho^6$'nın her biri 4 kelimeyi, $r$'si tek sayı olan dört çevirmenin her biri de 2 kelimeyi sabitler.
 2. $(256 + 16 + 2 \cdot 4 + 4 \cdot 2)/8 = 288/8 = 36$. @eq:pol-necklaces da $(256 + 2^4 + 2 \cdot 2^2 + 4 \cdot 2)/8 = 36$ verir.
 3. Çift indisli $\rho^0, \rho^2, \rho^4, \rho^6$ çevirmeleri. Yörünge $\{01010101, 10101010\}$ kümesidir ve $2 \cdot 4 = 8$.
 :::
@@ -66,12 +66,12 @@ reviewed_by: ""
 
 ::: solution exr:pol-tetrahedron
 1. Bir yüzün yörüngesi 4 yüzden oluşur ve 3 dönme bir yüzü yerinde bırakır, bu yüzden 12 dönme vardır. Listede $1 + 8 + 3 = 12$ dönme vardır, yani liste tamdır.
-2. Köşelerde: $\frac{1}{12} (p_1^4 + 8 p_1 p_3 + 3 p_2^2)$. Ayrıtlarda: üçte bir dönme ayrıtları iki 3-devir hâlinde hareket ettirir; yarım dönme eksenindeki iki ayrıtı sabitler ve diğer dördünü çiftler hâlinde yer değiştirir. Böylece $\frac{1}{12} (p_1^6 + 8 p_3^2 + 3 p_1^2 p_2^2)$ bulunur.
+2. Köşelerde: $\frac{1}{12} (p_1^4 + 8 p_1 p_3 + 3 p_2^2)$. Ayrıtlarda: üçte bir dönme ayrıtları iki 3-devir hâlinde hareket ettirir; yarım dönme eksenindeki iki ayrıtı sabitler ve diğer dördünün yerlerini çiftler hâlinde değiştirir. Böylece $\frac{1}{12} (p_1^6 + 8 p_3^2 + 3 p_1^2 p_2^2)$ bulunur.
 3. Köşeler: $(16 + 32 + 12)/12 = 5$, envanter $b^4 + b^3 w + b^2 w^2 + b w^3 + w^4$. Ayrıtlar: $(64 + 32 + 48)/12 = 12$.
 :::
 
 ::: solution exr:pol-square-edges
-1. Birim eleman $p_1^4$, çeyrek dönmeler $p_4$ ve yarım dönme $p_2^2$ verir. Bir köşegene göre yansıma kenarları iki çift hâlinde yer değiştirir: $p_2^2$. İki karşılıklı kenarın orta noktalarından geçen doğruya göre yansıma bu iki kenarı sabitler ve diğer ikisini yer değiştirir: $p_1^2 p_2$.
+1. Birim eleman $p_1^4$, çeyrek dönmeler $p_4$ ve yarım dönme $p_2^2$ verir. Bir köşegene göre yansıma kenarların yerlerini iki çift hâlinde değiştirir: $p_2^2$. İki karşılıklı kenarın orta noktalarından geçen doğruya göre yansıma bu iki kenarı sabitler ve diğer ikisinin yerini değiştirir: $p_1^2 p_2$.
 2. Toplam $p_1^4 + 2 p_4 + 3 p_2^2 + 2 p_1^2 p_2$ olur ve 8'e bölünür. Köşelerde köşegen yansımaları $p_1^2 p_2$, diğerleri $p_2^2$ vermişti.
 3. İki sayım, $p_j = k$ yazıldığında aynı polinomdur.
 :::

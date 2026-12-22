@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-D1, bir ikili ağacı kökünden keserek Catalan sayılarının $C(x) = 1 + x C(x)^2$ denklemini buldu. Kesim, bir denklem olmadan önce bir resimdi: bir ikili ağaç ya boştur ya da bir kök ile bir çift ikili ağaçtan oluşur. Bu bölüm böyle resimleri bir yönteme çevirir. Nesneleri daha küçük nesnelerden kurmanın her yolu, örneğin bir seçim, bir çift, bir dizi ya da bir çoklu küme, üreteç fonksiyonlar üzerinde bir işleme dönüşür ve @fig:smb-opening içindeki resim bunları sıralar.
+D1, bir ikili ağacı kökünden keserek Catalan sayılarının $C(x) = 1 + x C(x)^2$ denklemini buldu. Kesim, bir denklem olmadan önce bir resimdi: bir ikili ağaç ya boştur ya da bir kök ile bir çift ikili ağaçtan oluşur. Bu bölüm böyle resimleri bir yönteme çevirir. Nesneleri daha küçük nesnelerden kurmanın her yolu, örneğin bir seçim, bir çift, bir dizi ya da bir çoklu küme, üreteç fonksiyonlar üzerinde bir işleme dönüşür ve @fig:smb-opening içindeki resim bunları listeler.
 
 ::: figure fig:smb-opening {fig=d2-smb-opening width=1.0}
 Sembolik yöntemin sözlüğü. Her satır bir yapıyı adlandırır, parçaları renkli kutularda olan küçük bir örnek çizer ve yapının dönüştüğü üreteç fonksiyon işlemini verir.

@@ -22,7 +22,7 @@ Bölüm 4'ün saydığı $\mathbb{F}_q^n$ alt uzayları, doğrusal kodlardır. @
 
 ## D3 Çizge Teorisi
 
-D3'ün önkoşulları bu kitapla aynıdır; onu sonra ya da aynı anda okuyabilirsiniz. Bölüm 10'u kapsayan ağaçları bir determinantla sayar ve bu, Cayley formülünün başka bir ispatını verir. @sec:tfm-tilings kısmındaki domino döşemeleri bir ızgaranın mükemmel eşlemeleridir. @sec:pol-graphs kısmındaki izomorfizma farkıyla çizgeler ise D3'ün incelediği nesnelerdir.
+D3'ün ön koşulları bu kitapla aynıdır; onu sonra ya da aynı anda okuyabilirsiniz. D3'ün 10. bölümü, kapsayan ağaçları bir determinantla sayar ve bu, Cayley formülünün başka bir ispatını verir. @sec:tfm-tilings kısmındaki domino döşemeleri bir ızgaranın mükemmel eşlemeleridir. @sec:pol-graphs kısmındaki izomorfizma farkıyla çizgeler ise D3'ün incelediği nesnelerdir.
 
 ## Analitik yol
 

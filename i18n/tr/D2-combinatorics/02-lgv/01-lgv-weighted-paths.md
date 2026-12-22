@@ -66,7 +66,7 @@ Kısım 2, yol matrisinin determinantının yol ailelerini saydığını göster
 1. girdi: elemanları tam sayı olan $n \times n$ bir $A = (a_{ij})$ matrisi
 2. $s \leftarrow 1$, $p \leftarrow 1$
 3. $k = 1, 2, \dots, n - 1$ için:
-4. | $a_{kk} = 0$ ise: $k$. satırı $a_{rk} \ne 0$ olan daha sonraki bir $r$ satırıyla değiştirin ve $s \leftarrow -s$ yapın; böyle bir satır yoksa 0 döndürün
+4. | $a_{kk} = 0$ ise: $k$. satır ile $a_{rk} \ne 0$ olan daha sonraki bir $r$ satırının yerini değiştirin ve $s \leftarrow -s$ yapın; böyle bir satır yoksa 0 döndürün
 5. | $i, j = k + 1, \dots, n$ için: $a_{ij} \leftarrow (a_{ij} a_{kk} - a_{ik} a_{kj}) / p$
 6. | $p \leftarrow a_{kk}$
 7. $s \, a_{nn}$ değerini döndürün

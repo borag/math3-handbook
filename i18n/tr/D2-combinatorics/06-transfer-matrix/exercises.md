@@ -48,7 +48,7 @@ Uzunluğu $n$ olan bir devirli kelime, $a_n$ harfinin de $a_1$ harfine komşu sa
 
 ::: exercise exr:tfm-short-patterns {level=2}
 1. 010 ve 011 için korelasyon polinomlarını bulun.
-2. Her birinden kaçınan ikili kelimelerin üreteç fonksiyonlarını ve ilk sekiz katsayılarını bulun.
+2. Bu iki örüntünün her biri için, ondan kaçınan ikili kelimelerin üreteç fonksiyonunu ve ilk sekiz katsayısını bulun.
 3. Uzunluğu $n$ olan ve 011'den kaçınan kelimelerin sayısının $F_{n+3} - 1$ olduğunu gösterin.
 :::
 
@@ -79,8 +79,8 @@ $$ t_{2k} = \frac{(3 + \sqrt 3)(2 + \sqrt 3)^k + (3 - \sqrt 3)(2 - \sqrt 3)^k}{6
 
 ::: exercise exr:tfm-waiting-bounds {level=3}
 1. @prop:tfm-waiting-time önermesindeki ortalama bekleme süresinin, uzunluğu $k$ olan bir ikili örüntü için $2^k$ ile $2^{k+1} - 2$ arasında olduğunu gösterin.
-2. Hangi örüntüler her bir sınıra ulaşır?
-3. Uzunluğu 3 olan sekiz örüntünün bekleme sürelerini sıralayın ve sınırlar arasındaki, ulaşılmayan çift sayıyı bulun.
+2. Bu iki sınırın her birine hangi örüntüler ulaşır?
+3. Uzunluğu 3 olan sekiz örüntünün bekleme sürelerini listeleyin ve sınırlar arasındaki, ulaşılmayan çift sayıyı bulun.
 :::
 
 ::: exercise exr:tfm-frobenius {level=3}

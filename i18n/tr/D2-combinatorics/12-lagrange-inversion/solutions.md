@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lgi-random-trees-link
-1. $S_n$, parametreleri $n$ ve $\frac12$ olan bir binom değişkeninin iki katıdır, bu yüzden $S_n = n - 1$ olması için $n = 2m + 1$ tek olmalıdır ve o zaman $\mathbb{P}(N = 2m + 1) = \frac{1}{2m + 1} \binom{2m + 1}{m} 2^{-2m-1} = C_m \, 2^{-2m-1}$. Her düğümün 0 ya da 2 çocuğu vardır, bu yüzden ayrıt sayısı çifttir ve düğüm sayısı tektir.
+1. $S_n$, parametreleri $n$ ve $\frac12$ olan bir binom değişkeninin iki katıdır, bu yüzden $S_n = n - 1$ olması için $n = 2m + 1$ tek sayı olmalıdır ve o zaman $\mathbb{P}(N = 2m + 1) = \frac{1}{2m + 1} \binom{2m + 1}{m} 2^{-2m-1} = C_m \, 2^{-2m-1}$. Her düğümün 0 ya da 2 çocuğu vardır, bu yüzden ayrıt sayısı çift, düğüm sayısı tek sayıdır.
 2. $\mathbb{P}(N = 3) = 3^2 e^{-3}/3! = 1.5 \, e^{-3} \approx 0.0747$ ve $3^{-3/2}/\sqrt{2\pi} \approx 0.0768$.
 3. $\mathbb{E}[N] = \sum_n \mathbb{E}[Z_n] = \sum_n \mu^n = 1/(1 - \mu)$, çünkü P1'e göre $\mathbb{E}[Z_n] = \mu^n$ olur. Aynı sonuç, $T(1) = 1$ olan $x = 1$ noktasında $T = x \, \phi(T)$ denkleminin türevini alarak da bulunur: $T'(1) = 1/(1 - \phi'(1))$.
 :::

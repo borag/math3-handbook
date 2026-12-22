@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yarı uzunluğu 4 olan 14 Dyck yolu vardır ve @fig:invol-opening içindeki resim bu yolları eksene ilk döndükleri yere göre ayırır. Dört sınıfta 5, 2, 2 ve 5 yol bulunur. D1'deki bir formül bu sayıları $C_k C_{3-k}$ olarak verir, ama bir dönüşüm bunları açıklar: ilk dönüşten önceki parçayı sonraki parçayla değiştirin. Bu bölüm dönüşümlerle yapılan ispatları ve bunların işaretli toplamlar için olan eşini anlatır. İşaret değiştiren bir involüsyon her pozitif terimi bir negatif terimle eşler, böylece yalnızca eşlenmemiş terimler kalır.
+Yarı uzunluğu 4 olan 14 Dyck yolu vardır ve @fig:invol-opening içindeki resim bu yolları eksene ilk döndükleri yere göre ayırır. Dört sınıfta 5, 2, 2 ve 5 yol bulunur. D1'deki bir formül bu sayıları $C_k C_{3-k}$ olarak verir, ama bir dönüşüm bunları açıklar: ilk dönüşten önceki parça ile sonraki parçanın yerini değiştirin. Bu bölüm dönüşümlerle yapılan ispatları ve bunların işaretli toplamlar için olan eşini anlatır. İşaret değiştiren bir involüsyon her pozitif terimi bir negatif terimle eşler, böylece yalnızca eşlenmemiş terimler kalır.
 
 ::: figure fig:invol-opening {fig=d2-invol-opening width=1.0}
 Yarı uzunluğu 4 olan 14 Dyck yolu, eksene ilk dönüşlerine göre (2, 4, 6 ya da 8 numaralı adımda) renklendirilmiştir. Büyük nokta bu dönüşü gösterir. Sınıflarda $5 = C_0C_3$, $2 = C_1C_2$, $2 = C_2C_1$ ve $5 = C_3C_0$ yol vardır.

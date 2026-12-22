@@ -64,16 +64,16 @@ $x^n$'nin katsayısı, $C_n$ için uygun boyamaların sayısını verir:
 $$ \operatorname{tr}(A^n) = (q - 1)^n + (-1)^n (q - 1) . $$ {#eq:tfm-cycle-colourings}
 $q = 3$ ve $n = 5$ için bu $32 - 2 = 30$ eder. Bir yol ile bir döngü bir ayrıtla farklıdır ve $(-1)^n (q - 1)$ terimi, kapatan ayrıt için yapılan düzeltmedir.
 
-## Tek uzunlukta öbekleri olan kelimeler
+## Öbeklerinin uzunluğu tek sayı olan kelimeler
 
-Bir kelimenin öbeği, eşit harflerden oluşan maksimal bir bloktur; örneğin 0001101 kelimesinin öbekleri 000, 11, 0 ve 1'dir. 0 ve 1 harflerinden oluşan, uzunluğu $n$ olan kaç kelimenin yalnızca tek uzunluklu öbekleri vardır? Burada son harf yeterli bir bellek değildir: 00'dan sonra bir 0 daha yazmanız gerekir. Bu yüzden durum, son harf ile son öbeğin uzunluğunun paritesinden oluşan çifttir. Bu, dört durum verir: $(0, \text{tek})$, $(0, \text{çift})$, $(1, \text{tek})$ ve $(1, \text{çift})$. $(0, \text{tek})$ durumundan bir 0 ile $(0, \text{çift})$ durumuna veya bir 1 ile $(1, \text{tek})$ durumuna gidebilirsiniz. $(0, \text{çift})$ durumundan ise yalnızca bir 0 ile $(0, \text{tek})$ durumuna gidebilirsiniz. 1'li durumlar da aynı biçimde davranır.
+Bir kelimenin öbeği, eşit harflerden oluşan maksimal bir bloktur; örneğin 0001101 kelimesinin öbekleri 000, 11, 0 ve 1'dir. 0 ve 1 harflerinden oluşan, uzunluğu $n$ olan kaç kelimenin bütün öbeklerinin uzunluğu tek sayıdır? Burada son harf yeterli bir bellek değildir: 00'dan sonra bir 0 daha yazmanız gerekir. Bu yüzden durum, son harf ile son öbeğin uzunluğunun paritesinden oluşan çifttir. Bu, dört durum verir: $(0, \text{tek})$, $(0, \text{çift})$, $(1, \text{tek})$ ve $(1, \text{çift})$. $(0, \text{tek})$ durumundan bir 0 ile $(0, \text{çift})$ durumuna veya bir 1 ile $(1, \text{tek})$ durumuna gidebilirsiniz. $(0, \text{çift})$ durumundan ise yalnızca bir 0 ile $(0, \text{tek})$ durumuna gidebilirsiniz. 1'li durumlar da aynı biçimde davranır.
 
-Bir kelime, son öbeğinin uzunluğu 1, yani tek olan bir durumda başlar ve son öbeği tek uzunlukta olan bir durumda bitmelidir. Durumlar yukarıdaki sırayla alınınca başlangıcı ve sonu işaretleyen vektörlerin ikisi de $\mathbf{u} = (1, 0, 1, 0)$ olur ve @alg:tfm-faddeev, $\det(I - xA) = 1 - 3x^2 + x^4$ verir. Üreteç fonksiyon şudur:
+Bir kelime, son öbeğinin uzunluğu 1, yani tek olan bir durumda başlar ve son öbeğinin uzunluğu tek sayı olan bir durumda bitmelidir. Durumlar yukarıdaki sırayla alınınca başlangıcı ve sonu işaretleyen vektörlerin ikisi de $\mathbf{u} = (1, 0, 1, 0)$ olur ve @alg:tfm-faddeev, $\det(I - xA) = 1 - 3x^2 + x^4$ verir. Üreteç fonksiyon şudur:
 $$ x \, \mathbf{u}^{\mathsf T} (I - xA)^{-1} \mathbf{u} = \frac{2x (1 + x - x^2)}{(1 - x - x^2)(1 + x - x^2)} = \frac{2x}{1 - x - x^2} , $$
-yani sayı $2 F_n$'dir. Determinantın sadeleşen bir çarpanı vardır. Bu sık görülür ve daha küçük bir durum çizgesi indirgenmiş biçimi doğrudan verirdi. Burada nedeni bir eşlemedir. Öbekleri tek uzunlukta olan bir kelime, ilk harfi ve öbeklerinin uzunluklarının listesi ile verilir. Bu liste, toplamı $n$ olan tek sayılardan oluşur. Bu tür listelerin sayısı $b_n$ olsun. Son terimi 1 olanlar $b_{n-1}$ tanedir. Son terimi en az 3 olanlar ise bu terimden 2 çıkarıldığında $n - 2$ için olan listelere dönüşür. Bu yüzden $b_1 = b_2 = 1$ ile $b_n = b_{n-1} + b_{n-2}$ olur ve $b_n = F_n$ bulunur.
+yani sayı $2 F_n$'dir. Determinantın sadeleşen bir çarpanı vardır. Bu sık görülür ve daha küçük bir durum çizgesi indirgenmiş biçimi doğrudan verirdi. Burada nedeni bir eşlemedir. Öbeklerinin uzunluğu tek sayı olan bir kelime, ilk harfi ve öbeklerinin uzunluklarının listesi ile verilir. Bu liste, toplamı $n$ olan tek sayılardan oluşur. Bu tür listelerin sayısı $b_n$ olsun. Son terimi 1 olanlar $b_{n-1}$ tanedir. Son terimi en az 3 olanlar ise bu terimden 2 çıkarıldığında $n - 2$ için olan listelere dönüşür. Bu yüzden $b_1 = b_2 = 1$ ile $b_n = b_{n-1} + b_{n-2}$ olur ve $b_n = F_n$ bulunur.
 
 ::: check chk:tfm-method
 1. 0, 1 ve 2 harflerinden oluşan ve yan yana hiçbir iki harfin eşit olmadığı kelimelerin transfer matrisini yazın ve uzunluğu 4 olanları sayın.
 2. $C_6$ döngüsünün 4 renkle kaç uygun boyaması vardır?
-3. Yalnızca tek uzunluklu öbekleri olan, uzunluğu 4 olan 6 kelimeyi listeleyin.
+3. Bütün öbeklerinin uzunluğu tek sayı olan, 4 harfli 6 kelimeyi listeleyin.
 :::

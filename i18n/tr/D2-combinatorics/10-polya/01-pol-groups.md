@@ -23,8 +23,8 @@ $g \in G$ ise $e = g g^{-1} \in G$ olur. Yani her permütasyon grubu birim perm�
 
 1. $\{0, 1, \dots, n - 1\}$ yerleri üzerindeki [devirli grup]{.idx} $C_n$, $0 \le r < n$ için $\rho^r : i \mapsto i + r \pmod{n}$ biçimindeki $n$ çevirmeyi içerir. $\rho^r \rho^s = \rho^{r+s}$ ve $(\rho^r)^{-1} = \rho^{n-r}$ olduğundan bu, mertebesi $n$ olan bir permütasyon grubudur.
 2. Aynı yerler üzerindeki [dihedral grup]{.idx} $D_n$, $n$ çevirmeyi ve $\tau_r : i \mapsto r - i \pmod{n}$ biçimindeki $n$ yansımayı içerir. Yerleri düzgün bir $n$-genin köşelerine koyun. O zaman çevirmeler bu çokgenin dönmeleri, $\tau_r$ dönüşümleri de ayna görüntüleridir. $\tau_r \tau_s = \rho^{r-s}$, $\tau_r \rho^s = \tau_{r-s}$ ve $\rho^s \tau_r = \tau_{r+s}$ olduğunu kontrol edebilirsiniz. Bu yüzden $D_n$, mertebesi $2n$ olan bir permütasyon grubudur.
-3. [Simetrik grup]{.idx} $S_n$, $[n]$'in bütün $n!$ permütasyonunu içerir.
-4. Bir küpün dönmeleri, küpün 6 yüzü, 8 köşesi ve 12 ayrıtı üzerinde bir permütasyon grubu oluşturur. Bu grubun mertebesini aşağıda buluruz.
+3. [Simetrik grup]{.idx} $S_n$, $[n]$'nin bütün $n!$ permütasyonunu içerir.
+4. Bir küpün dönmeleri, küpün 6 yüzü üzerinde, 8 köşesi üzerinde ve 12 ayrıtı üzerinde birer permütasyon grubu oluşturur. Bu grubun mertebesini aşağıda buluruz.
 
 ## Etkiler, yörüngeler ve sabitleyenler
 

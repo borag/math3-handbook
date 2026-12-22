@@ -46,7 +46,7 @@ $$ c(n) = [x^n] \frac{1}{(1 - x^{v_1}) (1 - x^{v_2}) \cdots (1 - x^{v_s})} . $$ 
 Her $1 - x^{v}$ çarpanının kökleri $\zeta^v = 1$ olan $\zeta$ sayılarıdır. Yani paydanın kökleri birim köklerdir ve @thm:tfm-quasipolynomial gereğince $N = \operatorname{lcm}(v_1, \dots, v_s)$ bir periyottur. 1 sayısı her çarpanın köküdür, bu yüzden katlılığı $s$'dir ve başka hiçbir kökün katlılığı bundan büyük değildir.
 
 ::: proposition prop:tfm-coin-problem (Madenî para problemi)
-$v_1, \dots, v_s$ değerli madenî paralarla $n$ tutarının ödenme yollarının sayısı olan $c(n)$, $n$ cinsinden periyodu $\operatorname{lcm}(v_1, \dots, v_s)$ ve derecesi en çok $s - 1$ olan bir yarı polinomudur. Değerlerin en büyük ortak böleni 1 ise
+$v_1, \dots, v_s$ değerli madenî paralarla $n$ tutarının ödenme yollarının sayısı olan $c(n)$, $n$ cinsinden periyodu $\operatorname{lcm}(v_1, \dots, v_s)$ ve derecesi en çok $s - 1$ olan bir yarı polinomdur. Değerlerin en büyük ortak böleni 1 ise
 $$ c(n) = \frac{n^{s-1}}{(s - 1)! \, v_1 v_2 \cdots v_s} + (\text{derecesi en çok şu olan bir yarı polinom: } s - 2) . $$ {#eq:tfm-coin-leading}
 :::
 
@@ -73,5 +73,5 @@ Bu, periyodu 6 ve derecesi 2 olan, baş terimi @eq:tfm-coin-leading içindeki $n
 ::: check chk:tfm-rational
 1. $n^2 (-1)^n$, $2^n$ ve $\lfloor n/3 \rfloor$ ifadelerinden hangileri yarı polinomdur? Yarı polinom olanların her biri için bir periyot verin.
 2. 12 tutarını 1, 2 ve 5 değerli madenî paralarla kaç yolla ödeyebilirsiniz? Sonucu $(12 + 4)^2/20$'ye en yakın tam sayıyla karşılaştırın.
-3. $p_3(9)$ değerini @eq:tfm-three-parts ile bulun ve bölüntüleri sıralayın.
+3. $p_3(9)$ değerini @eq:tfm-three-parts ile bulun ve bölüntüleri listeleyin.
 :::

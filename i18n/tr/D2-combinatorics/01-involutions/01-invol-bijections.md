@@ -38,7 +38,7 @@ Bu koşul her $a_m$ katsayısını sonlu yapar, dolayısıyla $A(x)$, D1'deki an
 
 1. $[n]$ kümesinin alt kümeleri, ağırlık $\lvert S \rvert$ olmak üzere. Üreteç fonksiyon, @eq:bin-expansion gereğince $(1 + x)^n$ olur.
 2. Bütün ikili ağaçlar, ağırlık düğüm sayısı olmak üzere. Üreteç fonksiyon, @prop:gf-catalan-equation içindeki $C(x)$ Catalan serisidir.
-3. Bütün [[integer-partition|tam sayı bölüntüleri]], ağırlık bölünen sayı olan $\lambda_1 + \lambda_2 + \dots$ olmak üzere. Üreteç fonksiyon, @sec:integer-partitions kısmında bulunduğu gibi $\prod_{k \ge 1} 1/(1 - x^k)$ olur.
+3. Bütün [[integer-partition|tam sayı bölüntüleri]], ağırlık bölüntüsü alınan sayı olan $\lambda_1 + \lambda_2 + \dots$ olmak üzere. Üreteç fonksiyon, @sec:integer-partitions kısmında bulunduğu gibi $\prod_{k \ge 1} 1/(1 - x^k)$ olur.
 
 Saymanın iki kuralı ağırlıklarla da geçerlidir. $A$ ve $B$ ayrık ağırlıklı kümelerse, $A \cup B$ üzerinde her ikisiyle uyuşan ağırlığın üreteç fonksiyonu $A(x) + B(x)$ olur. $A \times B$ çarpımında $w(a, b) = w(a) + w(b)$ ağırlığı $A(x)B(x)$ verir, çünkü $x^{w(a)}x^{w(b)} = x^{w(a, b)}$. D1, $C(x) = 1 + xC(x)^2$ eşitliğini bulurken iki kuralı da adlarını anmadan kullandı: bir ikili ağaç ya boştur ya da ağırlığı 1 olan bir kök ile bir ikili ağaç çiftinden oluşur.
 

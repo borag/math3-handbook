@@ -12,7 +12,7 @@ reviewed_by: ""
 $A_r = (r, -r)$ kaynaklarından $B_r = (r + 4, 3 - r)$ hedeflerine giden, kesişmeyen ve renkli çizilmiş üç kafes yolu. Böyle 4116 aile vardır; bu sayı $\bigl(\binom{7}{4 - i + j}\bigr)_{i,j=1}^{3}$ matrisinin determinantıdır.
 :::
 
-Bir matrisin determinantı, permütasyonlar üzerinden alınan işaretli bir toplamdır. Matrisin elemanları yolları sayıyorsa her terim, bir işaretle, yol ailelerini sayar. Bölüm 1'deki türden işaret değiştiren bir involüsyon, iki yolun kuyruklarını bir kesişme noktasında değiştirir ve iki yolun kesiştiği bütün aileleri birbirine götürür. Bu, Lindström, Gessel ve Viennot'nun lemmasıdır. Kaynaklar ve hedefler düzlemde doğru sırada durduğunda yalnızca birim permütasyon kalır ve determinant bir sayımdır. Uygulamalar şunlardır: bir kutudaki düzlem bölüntüleri için MacMahon formülü, Catalan sayılarının Hankel determinantları ve yarı standart tabloların sayımı.
+Bir matrisin determinantı, permütasyonlar üzerinden alınan işaretli bir toplamdır. Matrisin elemanları yolları sayıyorsa her terim, bir işaretle, yol ailelerini sayar. Bölüm 1'deki türden işaret değiştiren bir involüsyon, iki yolun kuyruklarının yerini bir kesişme noktasında değiştirir ve iki yolun kesiştiği bütün aileleri birbirine götürür. Bu, Lindström, Gessel ve Viennot'nun lemmasıdır. Kaynaklar ve hedefler düzlemde doğru sırada durduğunda yalnızca birim permütasyon kalır ve determinant bir sayımdır. Uygulamalar şunlardır: bir kutudaki düzlem bölüntüleri için MacMahon formülü, Catalan sayılarının Hankel determinantları ve yarı standart tabloların sayımı.
 
 ## Hedefler
 

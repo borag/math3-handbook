@@ -34,7 +34,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, D1 Ayrık Matematik ve A1 Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve bilgisayar biliminin ve cebirin kullandığı kombinatoriği isteyen yetişkinler için de yazılmıştır. D11 Olimpiyat Kombinatoriği kitabını bitirmiş olimpiyat öğrencileri, oradaki birçok hilenin arkasındaki teoriyi burada bulur.
 
-D1'in Bölüm 1 ile 8 arası ve Bölüm 11 gerekir. Bu bölümler sayma ilkelerini, binom katsayılarını ve kafes yollarını, içerme ve dışlamayı, indirgeme bağıntılarını ve üreteç fonksiyonları öğretir. Catalan sayılarını, tam sayı ve küme bölüntülerini, Stirling sayılarını ve Cayley formülüyle ağaçları da öğretir. A1'in Bölüm 3, 4, 7 ve 8'i gerekir: matrisler ve kuvvetleri, vektör uzayları, bir permütasyonun işaretiyle determinantlar ve özdeğerler. Tümevarımla ispat ve kümeler, fonksiyonlar ve bağıntılar için F1 İspatlar gerekir. Bu kitap bu konuları yeniden öğretmez. Her bölüm, kullandığı D1 ve A1 sonuçlarını kaynağıyla hatırlatan kısa bir paragrafla başlar ve sonra devam eder.
+D1'in Bölüm 1-8'i ve Bölüm 11'i gerekir. Bu bölümler sayma ilkelerini, binom katsayılarını ve kafes yollarını, içerme ve dışlamayı, indirgeme bağıntılarını ve üreteç fonksiyonları öğretir. Catalan sayılarını, tam sayı ve küme bölüntülerini, Stirling sayılarını ve Cayley formülüyle ağaçları da öğretir. A1'in Bölüm 3, 4, 7 ve 8'i gerekir: matrisler ve kuvvetleri, vektör uzayları, bir permütasyonun işaretiyle determinantlar ve özdeğerler. Tümevarımla ispat ve kümeler, fonksiyonlar ve bağıntılar için F1 İspatlar gerekir. Bu kitap bu konuları yeniden öğretmez. Her bölüm, kullandığı D1 ve A1 sonuçlarını kaynağıyla hatırlatan kısa bir paragrafla başlar ve sonra devam eder.
 
 Önce @sec:d2-are-you-ready kısmındaki testi çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten D1 ya da A1 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
@@ -52,7 +52,7 @@ Her bölümün kısımları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları araştırma makalelerinden ve klasik kitaplardan alınmıştır. Her alıştırmanın, kendi bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bazı kısımlar, “Bağlantı: N1” gibi başka bir kitabın işaretini taşır. Bu Bağlantı kısımları, N1 Analiz kitabındaki kalkülüsü ya da P1 Olasılık kitabındaki olasılığı kullanır; bu kitabın onlara ihtiyacı yoktur. Seriler karmaşık ya da gerçek bir değişkenin fonksiyonları olduğunda bir sonucun nereye vardığını gösterirler. Bölüm 11'de bunlardan üç tane vardır: yakınsaklık yarıçapı, eyer noktası ve tekillikler için. Bölüm 12'de rastgele ağaçlar üzerine bir tane vardır. Bir Bağlantı kısmını atlayabilirsiniz; işareti olmayan hiçbir kısım ona dayanmaz.
+Bazı kısımlar, “Bağlantı: N1” gibi başka bir kitabın işaretini taşır. Bu Bağlantı kısımları, N1 Analiz kitabındaki analizi ya da P1 Olasılık kitabındaki olasılığı kullanır; bu kitabın onlara ihtiyacı yoktur. Seriler karmaşık ya da gerçek bir değişkenin fonksiyonları olduğunda bir sonucun nereye vardığını gösterirler. Bölüm 11'de bunlardan üç tane vardır: yakınsaklık yarıçapı, eyer noktası ve tekillikler için. Bölüm 12'de rastgele ağaçlar üzerine bir tane vardır. Bir Bağlantı kısmını atlayabilirsiniz; işareti olmayan hiçbir kısım ona dayanmaz.
 
 Bu kitapta Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Bölüm 12 Lean okumayı öğretir.
 
@@ -72,15 +72,15 @@ Bir permütasyon, tek satır gösteriminde bir $w = w_1 w_2 \cdots w_n$ kelimesi
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ve 2, eşleme yöntemlerini verir: eşlemeler, işaret değiştiren involüsyonlar ve involüsyon ilkesi ve kesişmeyen yolların bir determinantla sayılması. Kesim II, Bölüm 3 ile 5 arası, permütasyonlar ve kelimeler üzerindeki istatistikleri, bunların q-analoglarını ve Euler'in, Jacobi'nin ve Rogers ile Ramanujan'ın bölüntü özdeşliklerini inceler. Kesim III, Bölüm 6 ile 8 arası, üreteç fonksiyonları bir yöntem olarak kullanır: rasyonel fonksiyonlar ve transfer matrisleri, sonra etiketsiz ve etiketli nesneler için sembolik yöntem. Kesim IV, Bölüm 9 ve 10, sıra ve simetriyi ekler: Möbius fonksiyonlarıyla kısmi sıralamalar ve Burnside lemması ile Pólya teoremiyle simetri farkıyla sayma. Kesim V, Bölüm 11 ve 12, katsayıları tahmin eder ve kuvvet serilerinin tersini alır; ağaçların sayılmasıyla biter.
+Kesim I, Bölüm 1 ve 2, eşleme yöntemlerini verir: eşlemeler, işaret değiştiren involüsyonlar ve involüsyon ilkesi ve kesişmeyen yolların bir determinantla sayılması. Kesim II, Bölüm 3-5, permütasyonlar ve kelimeler üzerindeki istatistikleri, bunların q-analoglarını ve Euler'in, Jacobi'nin ve Rogers ile Ramanujan'ın bölüntü özdeşliklerini inceler. Kesim III, Bölüm 6-8, üreteç fonksiyonları bir yöntem olarak kullanır: rasyonel fonksiyonlar ve transfer matrisleri, sonra etiketsiz ve etiketli nesneler için sembolik yöntem. Kesim IV, Bölüm 9 ve 10, sıra ve simetriyi ekler: Möbius fonksiyonlarıyla kısmi sıralamalar ve Burnside lemması ile Pólya teoremiyle simetri farkıyla sayma. Kesim V, Bölüm 11 ve 12, katsayıları tahmin eder ve kuvvet serilerinin tersini alır; ağaçların sayılmasıyla biter.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür. Kısım 10.6, Bölüm 10'un Kesim III'ü kullanan tek parçasıdır; bu yüzden Kesim III'ü içermeyen bir yol Kısım 10.5'te durur.
 
-- Bir dönemlik çekirdek yol: Bölüm 1, 3, 6, 7, 8 ve 12, ayrıca Kısım 4.1 ile 4.3 arası, 5.1 ile 5.3 arası ve 9.1 ile 9.4 arası.
+- Bir dönemlik çekirdek yol: Bölüm 1, 3, 6, 7, 8 ve 12, ayrıca Kısım 4.1-4.3, 5.1-5.3 ve 9.1-9.4.
 - Üreteç fonksiyon yolu: Bölüm 1, 6, 7, 8, 11 ve 12.
-- D6 Cebirsel Kombinatorik'e giden cebir yolu: Bölüm 1 ile 5 arası ve 9, ayrıca Kısım 10.1 ile 10.5 arası.
+- D6 Cebirsel Kombinatorik'e giden cebir yolu: Bölüm 1-5 ve 9, ayrıca Kısım 10.1-10.5.
 - Algoritmaların analizine giden bilgisayar bilimi yolu: Bölüm 1, 3, 6, 7, 8, 11 ve 12, Go programlarıyla birlikte.
-- D13 Kısmi Sıralı Kümeler, Kafesler ve Matroidler'e giden sıra yolu: Bölüm 1, Kısım 3.1 ve 3.2, Kısım 4.1 ile 4.4 arası, Bölüm 9 ve Kısım 10.1 ile 10.5 arası.
-- D11 Olimpiyat Kombinatoriği'nden sonra olimpiyat yolu: Bölüm 1, 3, 4 ve 5, ayrıca Kısım 10.1 ile 10.5 arası.
+- D13 Kısmi Sıralı Kümeler, Kafesler ve Matroidler'e giden sıra yolu: Bölüm 1, Kısım 3.1 ve 3.2, Kısım 4.1-4.4, Bölüm 9 ve Kısım 10.1-10.5.
+- D11 Olimpiyat Kombinatoriği'nden sonra olimpiyat yolu: Bölüm 1, 3, 4 ve 5, ayrıca Kısım 10.1-10.5.

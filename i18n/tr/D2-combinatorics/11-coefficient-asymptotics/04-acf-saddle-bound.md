@@ -72,7 +72,7 @@ $$ \log p(n) \le \log P(e^{-t}) + n t \le \frac{\pi^2}{6t} + n t . $$
 Sağ taraf $t = \pi / \sqrt{6n}$ değerinde en küçüktür. Orada iki terim de $\pi \sqrt{n/6}$'ye eşittir ve toplamları $2\pi\sqrt{n/6} = \pi \sqrt{2n/3}$ olur.
 :::
 
-İspat, $P(r)/r^n$ ifadesinin kesin eyer noktasını kullanmaz, daha basit olan $e^{\pi^2/(6t) + nt}$ sınırının eyer noktasını kullanır. $n = 100$ için sınır $e^{25.65} \approx 1.4 \cdot 10^{11}$ olur, oysa $p(100) = 190\,569\,292$'dir. Üs doğrudur: @sec:acf-partitions, $\log p(n) \sim \pi \sqrt{2n/3}$ olduğunu gösterir, yani sınır yalnızca her $e^{\varepsilon \sqrt n}$'den daha yavaş büyüyen bir çarpan kadar kaybeder.
+İspat, $P(r)/r^n$ ifadesinin kesin eyer noktasını kullanmaz, daha basit olan $e^{\pi^2/(6t) + nt}$ sınırının eyer noktasını kullanır. $n = 100$ için sınır $e^{25.65} \approx 1.4 \cdot 10^{11}$ olur, oysa $p(100) = 190\,569\,292$'dir. Üs doğrudur: @sec:acf-partitions, $\log p(n) \sim \pi \sqrt{2n/3}$ olduğunu gösterir, yani sınırın gerçek değere oranı, $\varepsilon > 0$ ne olursa olsun $e^{\varepsilon \sqrt n}$'den daha yavaş büyür.
 
 ::: check chk:acf-saddle-bound
 1. $(1 + x)^{2n}$ ifadesinde $x^n$ katsayısı için eyer noktası sınırını bulun ve $n = 5$ için $\binom{2n}{n}$ ile karşılaştırın.

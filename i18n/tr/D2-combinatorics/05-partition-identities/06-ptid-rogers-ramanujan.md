@@ -30,7 +30,7 @@ Her $n \ge 0$ için:
 $n = 9$ için birinci özdeşlikteki her türden beş bölüntü vardır ve @fig:ptid-rogers-ramanujan içinde çizilmiştir. Parçaları arasındaki fark en az 2 olanlar $9$, $8 + 1$, $7 + 2$, $6 + 3$ ve $5 + 3 + 1$'dir. Parçaları $\{1, 4, 6, 9\}$ kümesinden olanlar $9$, $6 + 1 + 1 + 1$, $4 + 4 + 1$, $4 + 1 + 1 + 1 + 1 + 1$ ve dokuz tane 1'dir. İki sırayı eşleştiren doğal bir dönüşüm yoktur.
 
 ::: figure fig:ptid-rogers-ramanujan {fig=d2-ptid-rogers-ramanujan width=0.95}
-Birinci Rogers-Ramanujan özdeşliğindeki 9'un bölüntüleri. Üst sıra: parçaları arasındaki fark en az 2 olan beş bölüntü. Alt sıra: 5 modülünde 1 ya da 4'e denk parçalardan oluşan beş bölüntü. Her sıra tek bir renkle boyanmıştır.
+9'un birinci Rogers-Ramanujan özdeşliğindeki bölüntüleri. Üst sıra: parçaları arasındaki fark en az 2 olan beş bölüntü. Alt sıra: 5 modülünde 1 ya da 4'e denk parçalardan oluşan beş bölüntü. Her sıra tek bir renkle boyanmıştır.
 :::
 
 @eq:ptid-rr-first özdeşliğinin sol tarafının üçüncü bir okuması vardır. $q^{k^2}/(q)_k$ terimi, Durfee karesinin kenarı $k$ olan ve altında hücre bulunmayan bölüntüleri de sayar, yani her biri en az $k$ olan tam $k$ parçalı bölüntüleri. Bu, iki bölgeden birinin atıldığı @eq:ptid-durfee Durfee özdeşliğidir.
@@ -91,7 +91,7 @@ for j := 1; j <= N; j++ {
 Testler fonksiyonu $N = 200$ ile $a$'nın her iki değeri için çalıştırır ve üç listenin uyuştuğunu kontrol eder. $n = 200$ için sayılar birinci özdeşlikte $36\,751\,595$, ikincide $22\,958\,885$'tir. Bu, @thm:ptid-rogers-ramanujan teoremini $n \le 200$ için kontrol eder ve bir ispattan çok uzaktır. Her ispatın geçmesi gereken bir testtir ve önermedeki bir baskı hatasını yakalardı.
 
 ::: check chk:ptid-rogers-ramanujan
-1. 10'un parçaları arasındaki fark en az 2 olan bölüntülerini ve 10'un 5 modülünde $\pm 1$'e denk parçalardan oluşan bölüntülerini sıralayın.
+1. 10'un parçaları arasındaki fark en az 2 olan bölüntülerini ve 10'un 5 modülünde $\pm 1$'e denk parçalardan oluşan bölüntülerini listeleyin.
 2. İkinci özdeşlik ve $n = 10$ için aynısını yapın.
 3. $\sum_k q^{k^2}/(q)_k$ serisinde $q^9$'un katsayısını terim terim bulun.
 :::

@@ -39,7 +39,7 @@ $g$, $X$ üzerinde $c(g)$ devri olan bir permütasyon olsun ve $K$, $k$ renkten 
 ::: lean lem:pol-fixed-colourings
 :::
 
-Böylece $X$'in $k$ renkle $G$'ye göre boyamalarının sayısı şudur:
+Böylece $X$'in $k$ renkle, $G$ farkıyla boyamalarının sayısı şudur:
 $$ \frac{1}{\lvert G \rvert} \sum_{g \in G} k^{c(g)} . $$ {#eq:pol-colour-count}
 Küp için, düşey eksen etrafında $90$ derecelik bir dönmenin devirleri $\{\text{üst}\}$, $\{\text{alt}\}$ ve 4 yan yüzdür, bu yüzden bu dönme iki renkli 64 boyamadan $2^3 = 8$ tanesini sabitler. @sec:pol-cycle-index kısmında 24 dönmenin hepsinin devirleri bulunur ve ortalama 10 çıkar.
 
@@ -84,7 +84,7 @@ $p$'nin bölenleri $1$ ve $p$'dir ve $\varphi(p) = p - 1$'dir. Böylece $p \, N_
 ::: lean cor:pol-fermat
 :::
 
-İspat aynı zamanda kolyeleri de sayar. $k$ sabit kelimenin her biri her çevirmeyle sabitlenir. Diğer her kelime için yörüngesinin büyüklüğü @thm:pol-orbit-stabilizer gereğince $p$'yi böler ve 1 değildir. Böylece diğer $k^p - k$ kelime $p$ büyüklüğünde yörüngelere ayrılır. [[fermat-little-theorem|Fermat'nın küçük teoreminin]] kolyelerle yapılan bu ispatı 1956'da S. W. Golomb tarafından yayımlandı.
+İspat aynı zamanda kolyeleri de sayar. Bütün harfleri aynı olan $k$ kelimeyi her çevirme sabit bırakır. Diğer her kelime için yörüngesinin büyüklüğü @thm:pol-orbit-stabilizer gereğince $p$'yi böler ve 1 değildir. Böylece diğer $k^p - k$ kelime $p$ büyüklüğünde yörüngelere ayrılır. [[fermat-little-theorem|Fermat'nın küçük teoreminin]] kolyelerle yapılan bu ispatı 1956'da S. W. Golomb tarafından yayımlandı.
 
 ## Bilezikler
 
@@ -111,7 +111,7 @@ $$ \frac{1}{2} N_k(n) + \begin{cases} \tfrac{1}{2} k^{(n+1)/2} & n \text{ tek} ,
 ::: proof
 $D_n$'nin $n$ çevirmesi, @thm:pol-necklaces ispatı gereğince @eq:pol-burnside toplamında $n N_k(n)$ sabit kelime verir. $\lvert D_n \rvert = 2n$'ye bölününce bu $N_k(n)/2$ olur.
 
-$\tau_r$ yansıması $i$'yi $r - i$'ye gönderir ve $\tau_r^2 = e$'dir. Böylece $\tau_r$'nin her devri 1 ya da 2 yer içerir ve $2i \equiv r \pmod{n}$ ise $i$ sabit bir yerdir. $n$ tek ise bu denkliğin bir çözümü vardır, bu yüzden $\tau_r$'nin $1 + (n - 1)/2 = (n + 1)/2$ devri olur. $n$ çift ise $r$ çiftken 2 çözümü vardır, $r$ tekken hiç çözümü yoktur. Böylece yansımaların $n/2$ tanesinin $2 + (n - 2)/2 = n/2 + 1$ devri, diğer $n/2$ tanesinin $n/2$ devri olur. @lem:pol-fixed-colourings lemmasını uygulayın ve $2n$'ye bölün.
+$\tau_r$ yansıması $i$'yi $r - i$'ye gönderir ve $\tau_r^2 = e$'dir. Böylece $\tau_r$'nin her devri 1 ya da 2 yer içerir ve $2i \equiv r \pmod{n}$ ise $i$ sabit bir yerdir. $n$ tek sayı ise bu denkliğin tek bir çözümü vardır, bu yüzden $\tau_r$'nin $1 + (n - 1)/2 = (n + 1)/2$ devri olur. $n$ çift ise $r$ çiftken 2 çözümü vardır, $r$ tekken hiç çözümü yoktur. Böylece yansımaların $n/2$ tanesinin $2 + (n - 2)/2 = n/2 + 1$ devri, diğer $n/2$ tanesinin $n/2$ devri olur. @lem:pol-fixed-colourings lemmasını uygulayın ve $2n$'ye bölün.
 :::
 
 $n = 6$ ve $k = 2$ için $7 + (8 + 16)/4 = 13$ bilezik vardır. 14 kolyeden biri eksilir: @fig:pol-bracelets içindeki çift. $n \le 5$ ve iki renk için her kolye kendi ayna görüntüsüdür ve bilezikler kolyelerle aynıdır.

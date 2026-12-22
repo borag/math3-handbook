@@ -102,7 +102,7 @@ G. N. Raney devir lemmasını ispatladı ve onu Lagrange formülünü ispatlamak
 :::
 
 ::: exercise exr:lgi-gessel {level=4 source=gessel2016}
-I. Gessel'in derleme makalesi, Lagrange ters çevirmesinin pek çok biçimini ve ispatını bir araya getirir. Çok değişkenli formülle ilgili kısmı okuyun. Bunu, düğümleri kırmızı ya da mavi olan düzlem ağaçlarını saymak için kullanın. Bu ağaçlarda kırmızı bir düğümün yalnızca mavi çocukları vardır, mavi bir düğümün çocukları ise iki renkten de olabilir.
+I. Gessel'in derleme makalesi, Lagrange ters çevirmesinin pek çok biçimini ve ispatını bir araya getirir. Çok değişkenli formülle ilgili kısmı okuyun. Bunu, düğümleri kırmızı ya da mavi olan düzlem ağaçlarını saymak için kullanın. Bu ağaçlarda kırmızı bir düğümün yalnızca mavi çocukları vardır, mavi bir düğümün çocukları ise iki renkten herhangi birinde olabilir.
 :::
 
 ::: exercise exr:lgi-lambert-branches {level=4 source=corless1996}

@@ -13,18 +13,18 @@ Katsayıların çoğu 0'dır, geri kalanları $\pm 1$'dir ve işaretler çiftler
 ## Beşgen sayılar
 
 ::: definition def:ptid-pentagonal-number (Beşgen sayı)
-$k \ge 1$ bir tam sayı olmak üzere, $k$ indeksli **beşgen sayı** (pentagonal number) $k(3k - 1)/2$ sayısıdır. Her $k$ tam sayısı için $k(3k - 1)/2$ sayıları genelleştirilmiş beşgen sayılardır.
+$k \ge 1$ bir tam sayı olmak üzere, $k$ indisli **beşgen sayı** (pentagonal number) $k(3k - 1)/2$ sayısıdır. Her $k$ tam sayısı için $k(3k - 1)/2$ sayıları genelleştirilmiş beşgen sayılardır.
 :::
 
 ::: lean def:ptid-pentagonal-number
 :::
 
-Beşgen sayılar $1, 5, 12, 22, 35, \dots$ sayılarıdır. @fig:ptid-pentagonal-numbers içindeki iç içe beşgenlerdeki noktaları sayarlar. $k$ indeksli beşgenin her kenarında $k$ nokta vardır ve kendinden önceki beşgene $3k - 2$ yeni nokta ekler, bu yüzden toplam $1 + 4 + 7 + \dots + (3k - 2) = k(3k - 1)/2$ olur. $j \ge 1$ için $k = -j$ alındığında formül $j(3j + 1)/2$ verir, bu yüzden genelleştirilmiş beşgen sayılar
+Beşgen sayılar $1, 5, 12, 22, 35, \dots$ sayılarıdır. @fig:ptid-pentagonal-numbers içindeki iç içe beşgenlerdeki noktaları sayarlar. $k$ indisli beşgenin her kenarında $k$ nokta vardır ve kendinden önceki beşgene $3k - 2$ yeni nokta ekler, bu yüzden toplam $1 + 4 + 7 + \dots + (3k - 2) = k(3k - 1)/2$ olur. $j \ge 1$ için $k = -j$ alındığında formül $j(3j + 1)/2$ verir, bu yüzden genelleştirilmiş beşgen sayılar
 $$ 0, 1, 2, 5, 7, 12, 15, 22, 26, 35, 40, \dots , $$
 sayılarıdır; bunlar $k = 0, 1, -1, 2, -2, 3, -3, \dots$ için alınan değerlerdir. Birbirinden farklı iki $k$ ve $j$ tam sayısı hiçbir zaman aynı değeri vermez: $k(3k - 1) = j(3j - 1)$ eşitliği $(k - j)(3k + 3j - 1) = 0$ demektir ve $3k + 3j - 1 \ne 0$'dır.
 
 ::: figure fig:ptid-pentagonal-numbers {fig=d2-ptid-pentagonal-numbers width=0.7}
-$1, 5, 12, 22$ beşgen sayıları, iç içe nokta beşgenleri olarak. Bütün beşgenler bir köşeyi ve bu köşedeki iki kenarı paylaşır. $k$ indeksli beşgenin her kenarında $k$ nokta vardır ve yeni noktaları renklidir. Katmanlar $1, 4, 7$ ve $10$ nokta ekler.
+$1, 5, 12, 22$ beşgen sayıları, iç içe nokta beşgenleri olarak. Bütün beşgenler bir köşeyi ve bu köşedeki iki kenarı paylaşır. $k$ indisli beşgenin her kenarında $k$ nokta vardır ve yeni noktaları renklidir. Katmanlar $1, 4, 7$ ve $10$ nokta ekler.
 :::
 
 ::: theorem thm:ptid-pentagonal (Euler'in beşgen sayı teoremi)
@@ -39,15 +39,15 @@ Bu, **beşgen sayı teoremi**dir (pentagonal number theorem). $(q; q)_\infty$ i�
 
 ## Çarpımın işaretli bir toplam olarak yazılması
 
-Çarpımı açın. $(1 - q)(1 - q^2) \cdots$ çarpımının bir terimi, sonlu sayıda çarpandan $-q^j$ alır, diğerlerinden 1 alır. Seçilen üsler farklı parçalı bir $\lambda$ bölüntüsü oluşturur ve terim $(-1)^{\ell(\lambda)} q^{|\lambda|}$ olur; burada $\ell(\lambda)$ parça sayısıdır. Böylece
-$$ (q; q)_\infty = \sum_{\lambda \text{ farklı parçalı}} (-1)^{\ell(\lambda)} q^{|\lambda|} . $$ {#eq:ptid-signed-distinct}
-$q^n$'nin katsayısı, $n$'nin farklı parçalı bölüntülerinden oluşan $D_n$ kümesi üzerinde, $(-1)^{\ell(\lambda)}$ işaretiyle alınan işaretli bir toplamdır. Bu, $n$'nin çift sayıda farklı parçalı bölüntülerinin sayısından tek sayıda farklı parçalı bölüntülerinin sayısının çıkarılmasıyla elde edilir. @thm:invol-signed-sum gereğince böyle bir toplamı bir işaret değiştiren involüsyonla (@def:invol-sign-reversing) hesaplayabiliriz: toplam, sabit noktaların işaretli sayısına eşittir.
+Çarpımı açın. $(1 - q)(1 - q^2) \cdots$ çarpımının bir terimi, sonlu sayıda çarpandan $-q^j$ alır, diğerlerinden 1 alır. Seçilen üsler, parçaları birbirinden farklı olan bir $\lambda$ bölüntüsü oluşturur ve terim $(-1)^{\ell(\lambda)} q^{|\lambda|}$ olur; burada $\ell(\lambda)$ parça sayısıdır. Böylece
+$$ (q; q)_\infty = \sum_{\lambda \text{ parçaları farklı}} (-1)^{\ell(\lambda)} q^{|\lambda|} . $$ {#eq:ptid-signed-distinct}
+$q^n$'nin katsayısı, $n$'nin parçaları birbirinden farklı olan bölüntülerinden oluşan $D_n$ kümesi üzerinde, $(-1)^{\ell(\lambda)}$ işaretiyle alınan işaretli bir toplamdır. Bu katsayı, $n$'nin parçaları birbirinden farklı ve parça sayısı çift olan bölüntülerinin sayısından, parçaları birbirinden farklı ve parça sayısı tek olan bölüntülerinin sayısının çıkarılmasıyla elde edilir. @thm:invol-signed-sum gereğince böyle bir toplamı bir işaret değiştiren involüsyonla (@def:invol-sign-reversing) hesaplayabiliriz: toplam, sabit noktaların işaretli sayısına eşittir.
 
 $n = 7$ için $D_7$ kümesinin beş elemanı vardır: $7$, $6 + 1$, $5 + 2$, $4 + 2 + 1$ ve $4 + 3$. İlk dördü, parça sayıları birbirinden bir farklı olan çiftler oluşturur. Sonuncusu $+1$ işaretiyle geride kalır ve gerçekten de $7$, $k = -2$ için genelleştirilmiş bir beşgen sayıdır. Franklin'in dönüşümü bu çiftleri her $n$ için oluşturur.
 
 ## Franklin involüsyonu
 
-$\lambda = (\lambda_1 > \lambda_2 > \dots > \lambda_r)$ farklı parçalı bir bölüntü ve $r \ge 1$ olsun. Tabanı, en küçük parça olan $s = \lambda_r$ sayısıdır; bu, Ferrers diyagramının en alt satırıdır. Eğimi ise üstten başlayan ardışık parçaların en uzun öbeğidir: $t$, $i \le t$ için $\lambda_i = \lambda_1 - i + 1$ olan en büyük sayıdır. Eğim, @fig:ptid-franklin içindeki gibi, ilk $t$ satırın son hücrelerinden geçen köşegen çizgidir. Bunlardan birini ötekinin yerine taşıyan $\varphi$ dönüşümüne **Franklin involüsyonu** (Franklin's involution) denir.
+$\lambda = (\lambda_1 > \lambda_2 > \dots > \lambda_r)$ parçaları birbirinden farklı olan bir bölüntü ve $r \ge 1$ olsun. Tabanı, en küçük parça olan $s = \lambda_r$ sayısıdır; bu, Ferrers diyagramının en alt satırıdır. Eğimi ise üstten başlayan ardışık parçaların en uzun öbeğidir: $t$, $i \le t$ için $\lambda_i = \lambda_1 - i + 1$ olan en büyük sayıdır. Eğim, @fig:ptid-franklin içindeki gibi, ilk $t$ satırın son hücrelerinden geçen köşegen çizgidir. Bunlardan birini ötekinin yerine taşıyan $\varphi$ dönüşümüne **Franklin involüsyonu** (Franklin's involution) denir.
 
 - A hamlesi, $s \le t$ olduğunda: tabanı çıkarın ve en büyük $s$ parçanın her birine bir hücre ekleyin.
 - B hamlesi, $s > t$ olduğunda: en büyük $t$ parçanın her birinin son hücresini çıkarın ve yeni bir en küçük parça olarak $t$ ekleyin.
@@ -109,12 +109,12 @@ default:
 }
 ```
 
-Testler `Franklin` fonksiyonunu, her $n \le 40$ için $n$'nin farklı parçalı her bölüntüsüne uygular. $\varphi(\varphi(\lambda)) = \lambda$ olduğunu, sabit noktalar dışında parça sayısının bir değiştiğini ve sabit noktaların önermedeki bölüntüler olduğunu kontrol ederler. Ayrıca işaretli toplamları çarpımın katsayılarıyla karşılaştırırlar.
+Testler `Franklin` fonksiyonunu, her $n \le 40$ için $n$'nin parçaları birbirinden farklı olan her bölüntüsüne uygular. $\varphi(\varphi(\lambda)) = \lambda$ olduğunu, sabit noktalar dışında parça sayısının bir değiştiğini ve sabit noktaların önermedeki bölüntüler olduğunu kontrol ederler. Ayrıca işaretli toplamları çarpımın katsayılarıyla karşılaştırırlar.
 
 Franklin involüsyonu, @thm:invol-signed-sum için bir modeldir. İşaretli çarpanlardan oluşan bir çarpım, bir küme üzerinde işaretli bir toplama dönüşür, bir involüsyon terimlerin çoğunu götürür ve az sayıdaki sabit nokta seyrek bir formül verir. Sonraki kısım bu formülü $p(n)$'yi hızlı hesaplamanın bir yoluna dönüştürür.
 
 ::: check chk:ptid-pentagonal
-1. 40'a kadar genelleştirilmiş beşgen sayıları, her birinin @eq:ptid-pentagonal içindeki işaretiyle birlikte sıralayın.
+1. 40'a kadar genelleştirilmiş beşgen sayıları, her birinin @eq:ptid-pentagonal içindeki işaretiyle birlikte listeleyin.
 2. $9 + 8 + 7 + 2$ bölüntüsüne $\varphi$ uygulayın, sonra sonuca yine $\varphi$ uygulayın.
 3. 22'nin hangi bölüntüsü $\varphi$ ile sabit kalır ve işareti nedir?
 :::

@@ -57,7 +57,7 @@ $$ \frac{(n - 2)!}{(d_1 - 1)! \, (d_2 - 1)! \cdots (d_n - 1)!} = \binom{n - 2}{d
 :::
 
 ::: proof
-$n$'yi kök yapın $k = d_n$ ve $i < n$ için $c_i = d_i - 1$ alın. Köklü ağaçta $i < n$ köşesinin $c_i$ çocuğu, $n$'nin $k$ çocuğu vardır. $n$'yi çıkarın. Geriye, $[n - 1]$ üzerinde $k$ ağaçlı ve her $i$'nin $c_i$ çocuğu olduğu köklü bir orman kalır. Tersine, böyle bir orman ve köklerine bağlanan yeni bir $n$ köşesi, $d_i$ derecelerine sahip bir ağaç verir. Yani bu ormanları sayarız.
+$n$'yi kök yapın, $k = d_n$ ve $i < n$ için $c_i = d_i - 1$ alın. Köklü ağaçta $i < n$ köşesinin $c_i$ çocuğu, $n$'nin $k$ çocuğu vardır. $n$'yi çıkarın. Geriye, $[n - 1]$ üzerinde $k$ ağaçlı ve her $i$'nin $c_i$ çocuğu olduğu köklü bir orman kalır. Tersine, böyle bir orman ve köklerine bağlanan yeni bir $n$ köşesi, $d_i$ derecelerine sahip bir ağaç verir. Yani bu ormanları sayarız.
 
 Her köşenin çocuklarına ve $k$ ağaca bir sıra verin. Her orman, düğümleri $1, \dots, n - 1$ etiketlerini taşıyan $k$ düzlem ağacından oluşan $k! \, c_1! \cdots c_{n-1}!$ diziyi verir. Böyle etiketli bir düzlem ormanı, etiketlerinin önsıradaki $\sigma$ listesiyle belirlenir, çünkü o zaman @prop:lgi-lukasiewicz gereğince $c_{\sigma_1} \cdots c_{\sigma_{n-1}}$ kelimesi biçimi verir. Bir $\sigma$ listesi, ancak ve ancak bu kelime bir orman kelimesi olduğunda bir ormanın önsırasıdır.
 

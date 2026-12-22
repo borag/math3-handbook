@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@eq:pol-colour-count gereğince, $G$'ye göre boyamaların sayısı yalnızca $G$'nin her elemanının devir sayısına bağlıdır. Bir sonraki kısımdaki Pólya teoremi biraz daha fazlasını ister: her uzunluktaki devirlerin sayısını. Bu kısım bu sayıları tek bir polinomda toplar ve bölümdeki gruplar için hesaplar.
+@eq:pol-colour-count gereğince, $G$ farkıyla boyamaların sayısı yalnızca $G$'nin her elemanının devir sayısına bağlıdır. Bir sonraki kısımdaki Pólya teoremi biraz daha fazlasını ister: her uzunluktaki devirlerin sayısını. Bu kısım bu sayıları tek bir polinomda toplar ve bölümdeki gruplar için hesaplar.
 
 ## Devir tipleri
 
@@ -20,11 +20,11 @@ $$ Z(G) = \frac{1}{\lvert G \rvert} \sum_{g \in G} p_1^{m_1(g)} p_2^{m_2(g)} \cd
 ::: lean def:pol-cycle-index
 :::
 
-Her eleman, $c(g)$ dereceli bir tek terim verir. $p_j$ değişkenine $j$ ağırlığı verilirse bu terimin ağırlığı $n$'dir. Birim permütasyon $p_1^n$ verir. Katsayılar pozitif rasyonel sayılardır ve toplamları 1'dir. Bütün $p_j = k$ alınırsa her tek terim $k^{c(g)}$ olur. Böylece @eq:pol-colour-count şunu söyler: $X$ kümesinin $k$ renkle $G$'ye göre boyamalarının sayısı, $Z(G)$'nin $p_1 = p_2 = \dots = k$ noktasındaki değeridir.
+Her eleman, $c(g)$ dereceli bir tek terim verir. $p_j$ değişkenine $j$ ağırlığı verilirse bu terimin ağırlığı $n$'dir. Birim permütasyon $p_1^n$ verir. Katsayılar pozitif rasyonel sayılardır ve toplamları 1'dir. Bütün $p_j = k$ alınırsa her tek terim $k^{c(g)}$ olur. Böylece @eq:pol-colour-count şunu söyler: $X$ kümesinin $k$ renkle, $G$ farkıyla boyamalarının sayısı, $Z(G)$'nin $p_1 = p_2 = \dots = k$ noktasındaki değeridir.
 
-$D_4$ altında bir karenin köşeleri için birim permütasyon $p_1^4$ verir. Bir ve üç yer çeviren çevirmeler 4-devirdir, iki yer çeviren çevirme ise iki 2-devirden oluşur. İki yansımanın ekseni karşılıklı köşelerden geçer. Bunlar iki köşeyi sabit tutar ve diğer ikisini yer değiştirir. Diğer iki yansımanın ekseni karşılıklı kenarların orta noktalarından geçer. Bunlar köşeleri iki çift hâlinde yer değiştirir. Böylece devir indeksi şudur:
+$D_4$ altında bir karenin köşeleri için birim permütasyon $p_1^4$ verir. Bir ve üç yer çeviren çevirmeler 4-devirdir, iki yer çeviren çevirme ise iki 2-devirden oluşur. İki yansımanın ekseni karşılıklı köşelerden geçer. Bunlar iki köşeyi sabit bırakır ve diğer ikisinin yerini değiştirir. Diğer iki yansımanın ekseni karşılıklı kenarların orta noktalarından geçer. Bunlar köşelerin yerlerini iki çift hâlinde değiştirir. Böylece devir indeksi şudur:
 $$ Z(D_4) = \tfrac{1}{8} \bigl( p_1^4 + 2 p_4 + 3 p_2^2 + 2 p_1^2 p_2 \bigr) , $$ {#eq:pol-square}
-ve köşelerin iki renkle $D_4$'e göre boyamalarının sayısı $(16 + 4 + 12 + 16)/8 = 6$'dır.
+ve köşelerin iki renkle, $D_4$ farkıyla boyamalarının sayısı $(16 + 4 + 12 + 16)/8 = 6$'dır.
 
 ## Devirli ve dihedral gruplar
 
@@ -33,7 +33,7 @@ $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 :::
 
 ::: proof
-@thm:pol-necklaces ispatı gereğince $\rho^r$ elemanının uzunluğu $n/\gcd(r, n)$ olan $\gcd(r, n)$ devri vardır ve $\varphi(d)$ tane çevirmenin $\gcd(r, n) = n/d$ değeri vardır.
+@thm:pol-necklaces ispatı gereğince $\rho^r$ elemanının uzunluğu $n/\gcd(r, n)$ olan $\gcd(r, n)$ devri vardır ve $\varphi(d)$ tane çevirme için $\gcd(r, n) = n/d$ olur.
 :::
 
 ::: proposition prop:pol-dihedral-cycle-index (Dihedral grup)
@@ -93,7 +93,7 @@ $$ \begin{aligned} Z_{\text{yüzler}} &= \tfrac{1}{24} \bigl( p_1^6 + 6 p_1^2 p_
 ::: proof
 Beş türü sırayla ele alın. Bir yüz ekseni etrafındaki çeyrek dönme, eksen üzerindeki iki yüzü sabit tutar ve dört yan yüzü bir 4-devir içinde taşır. Üst yüzün 4 köşesini bir 4-devir içinde, alt yüzün 4 köşesini başka bir 4-devir içinde taşır. Ayrıtları üç 4-devir içinde taşır: üstteki 4, alttaki 4 ve 4 düşey ayrıt. Bir yüz ekseni etrafındaki yarım dönme bu devirlerin karesini alır: her 4-devir iki 2-devir olur.
 
-Bir uzun köşegen etrafındaki üçte bir dönme, eksen üzerindeki iki köşeyi sabit tutar. Bu köşelerden birindeki üç yüz bir 3-devir oluşturur, diğerindeki üç yüz de öyle. Diğer 6 köşe iki 3-devir, 12 ayrıt dört 3-devir oluşturur. Bir ayrıt ekseni etrafındaki yarım dönme, eksen üzerindeki iki ayrıtı sabit tutar ve diğer 10 ayrıtı çiftler hâlinde yer değiştirir. Hiçbir yüzü ve hiçbir köşeyi kendisine taşımaz, bu yüzden yüzler üç 2-devir, köşeler dört 2-devir oluşturur.
+Bir uzun köşegen etrafındaki üçte bir dönme, eksen üzerindeki iki köşeyi sabit tutar. Bu köşelerden birindeki üç yüz bir 3-devir oluşturur, diğerindeki üç yüz de öyle. Diğer 6 köşe iki 3-devir, 12 ayrıt dört 3-devir oluşturur. Bir ayrıt ekseni etrafındaki yarım dönme, eksen üzerindeki iki ayrıtı sabit tutar ve diğer 10 ayrıtın yerlerini çiftler hâlinde değiştirir. Hiçbir yüzü ve hiçbir köşeyi kendisine taşımaz, bu yüzden yüzler üç 2-devir, köşeler dört 2-devir oluşturur.
 :::
 
 Bütün $p_j = 2$ alındığında üç devir indeksi, iki renkle yüzler için 10, köşeler için 23 ve ayrıtlar için 218 boyama verir. $p_j = 3$ için yüzlerin sayısı şudur:

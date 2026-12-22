@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:ptid-partitions-of-seven {level=1}
-1. 7'nin farklı parçalı bölüntülerini ve tek parçalı bölüntülerini listeleyin.
-2. Tek parçalı her bölüntüye Glaisher dönüşümü $G_2$'yi ve Sylvester dönüşümünü uygulayın. İki dönüşüm bunlardan herhangi birinde aynı sonucu veriyor mu?
+1. 7'nin parçaları birbirinden farklı olan bölüntülerini ve bütün parçaları tek sayı olan bölüntülerini listeleyin.
+2. Bütün parçaları tek sayı olan her bölüntüye Glaisher dönüşümü $G_2$'yi ve Sylvester dönüşümünü uygulayın. İki dönüşüm bunlardan herhangi birinde aynı sonucu veriyor mu?
 3. Sylvester dönüşümünün her görüntüsü için öbekleri sayın ve farklı parçaların sayısıyla karşılaştırın.
 :::
 
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: exercise exr:ptid-durfee-small {level=1}
 1. $5 + 5 + 2$, $4 + 4 + 4 + 4$, $7 + 1 + 1 + 1$ ve $3 + 3 + 2 + 1$ bölüntülerinin Durfee karelerini bulun.
-2. @thm:ptid-durfee ispatını kullanarak Durfee karesinin kenarı 2 olan 9'un bölüntülerini sayın.
+2. @thm:ptid-durfee ispatını kullanarak 9'un, Durfee karesinin kenarı 2 olan bölüntülerini sayın.
 :::
 
 ::: exercise exr:ptid-at-most-k {level=2 lean=true}
@@ -41,7 +41,7 @@ $p_{\le k}(n)$, $n$'nin en çok $k$ parçalı bölüntülerinin sayısı olsun.
 :::
 
 ::: exercise exr:ptid-franklin-twelve {level=2 compute=true}
-1. 12'nin farklı parçalı 15 bölüntüsünü listeleyin.
+1. 12'nin parçaları birbirinden farklı olan 15 bölüntüsünü listeleyin.
 2. Her birine Franklin involüsyonu $\varphi$'yi uygulayın ve onları eşleyin. Hangi bölüntü sabit kalır?
 3. Sonucu `examples/D2/partitions` içindeki `Franklin` ile ve @eq:ptid-pentagonal içindeki $q^{12}$ katsayısıyla kontrol edin.
 :::
@@ -55,13 +55,13 @@ $p_{\le k}(n)$, $n$'nin en çok $k$ parçalı bölüntülerinin sayısı olsun.
 ::: exercise exr:ptid-pentagonal-dots {level=2}
 1. $n$'nin ancak ve ancak $24n + 1$ sayısı 6 ile aralarında asal bir tam sayının karesi ise genelleştirilmiş beşgen sayı olduğunu ispatlayın.
 2. Madde 1'i kullanarak 70, 80 ve 100'ün genelleştirilmiş beşgen sayı olup olmadığına karar verin.
-3. @fig:ptid-pentagonal-numbers içindeki noktaları katman katman sayın ve indeksi $k$ olan beşgenin $3k - 2$ nokta eklediğini ispatlayın.
+3. @fig:ptid-pentagonal-numbers içindeki noktaları katman katman sayın ve indisi $k$ olan beşgenin $3k - 2$ nokta eklediğini ispatlayın.
 :::
 
 ::: exercise exr:ptid-franklin-full {level=3 lean=true}
-@prop:ptid-franklin-involution ispatını tamamlayın. $\lambda$ farklı parçalı bir bölüntü ve $s > t$ olsun ve $t = r$ ile $s = t + 1$ birlikte sağlanmasın. $\mu$, B hamlesinin sonucu olsun.
+@prop:ptid-franklin-involution ispatını tamamlayın. $\lambda$ parçaları birbirinden farklı olan bir bölüntü ve $s > t$ olsun ve $t = r$ ile $s = t + 1$ birlikte sağlanmasın. $\mu$, B hamlesinin sonucu olsun.
 
-1. $\mu$ bölüntüsünün parçalarının farklı olduğunu, tabanının $t$ olduğunu ve eğiminin en az $t$ olduğunu gösterin.
+1. $\mu$ bölüntüsünün parçalarının birbirinden farklı olduğunu, tabanının $t$ olduğunu ve eğiminin en az $t$ olduğunu gösterin.
 2. A hamlesinin $\mu$'ye uygulanabildiğini ve $\lambda$'yı geri verdiğini gösterin.
 3. $\varphi$'nin bir involüsyon olduğu sonucuna varın ve bundan @thm:ptid-pentagonal teoremini ispatlayın.
 :::
@@ -69,15 +69,15 @@ $p_{\le k}(n)$, $n$'nin en çok $k$ parçalı bölüntülerinin sayısı olsun.
 ::: exercise exr:ptid-gauss {level=3 lean=true}
 1. @cor:ptid-gauss-identities içindeki iki özdeşliği de @thm:ptid-triple-product teoreminden türetin ve ispatın her adımını kontrol edin.
 2. İlk özdeşliği bölüntüler üzerine bir önerme olarak okuyun: $(q; q)_\infty / (-q; q)_\infty$ içindeki $q^n$ katsayısı, bölüntü ikililerinin işaretli bir sayımıdır. İkilileri ve işaretleri tanımlayın.
-3. @eq:ptid-triple-product içinde $x = q$ koyun ve sonucun, $q$ yerine $q^2$ yazılmış @eq:ptid-gauss içindeki ikinci özdeşlik olduğunu gösterin.
+3. @eq:ptid-triple-product içinde $x = q$ koyun ve sonucun, @eq:ptid-gauss içindeki ikinci özdeşliğin $q$ yerine $q^2$ yazılmış hâli olduğunu gösterin.
 :::
 
 ::: exercise exr:ptid-sylvester-bijection {level=3}
-$d_1 > d_2 > \dots > d_r \ge 1$ farklı parçalı bir bölüntü olsun.
+$d_1 > d_2 > \dots > d_r \ge 1$ parçaları birbirinden farklı olan bir bölüntü olsun.
 
-1. @thm:odd-equals-distinct içindeki sayımı kullanmadan, $r$ üzerinden tümevarımla $S(\lambda) = d$ olan tek parçalı bir $\lambda$ bölüntüsü oluşturun. @thm:ptid-sylvester ispatındaki formülleri kullanın ve bunların azalan sırada tek parçalar verdiğini kontrol edin.
+1. @thm:odd-equals-distinct içindeki sayımı kullanmadan, $r$ üzerinden tümevarımla $S(\lambda) = d$ olan ve bütün parçaları tek sayı olan bir $\lambda$ bölüntüsü oluşturun. @thm:ptid-sylvester ispatındaki formülleri kullanın ve bunların azalan sırada, tek sayı olan parçalar verdiğini kontrol edin.
 2. Bundan @thm:odd-equals-distinct için ikinci bir ispat çıkarın.
-3. $S$ altındaki görüntüsü tek bir öbekten oluşan, tek parçalı bütün bölüntüleri bulun.
+3. $S$ altındaki görüntüsü tek bir öbekten oluşan ve bütün parçaları tek sayı olan bölüntülerin hepsini bulun.
 :::
 
 ::: exercise exr:ptid-self-conjugate {level=3}
@@ -116,7 +116,7 @@ Wright'ın makalesi @lem:ptid-wright eşlemesini bir sayfada verir [@wright1965]
 Sudler, bölüntüleri sayarak üçlü çarpım için iki ispat daha verdi [@sudler1966].
 
 1. $\prod_{n \ge 1} (1 + x q^{2n-1})(1 + x^{-1} q^{2n-1})$ çarpımını tek sayılardan oluşan $(A, B)$ küme ikilileri üzerinden bir toplam olarak açın ve her ikilinin ağırlığını bulun.
-2. @eq:ptid-triple-product özdeşliğini doğrudan ispatlayın. $|A| - |B| = k$ olan ikililerden, $\Sigma A + \Sigma B = |\mu| + k^2$ olacak biçimde çift parçalı $\mu$ bölüntülerine bir eşleme bulun.
+2. @eq:ptid-triple-product özdeşliğini doğrudan ispatlayın. $|A| - |B| = k$ olan ikililerden, $\Sigma A + \Sigma B = |\mu| + k^2$ olacak biçimde bütün parçaları çift sayı olan $\mu$ bölüntülerine bir eşleme bulun.
 3. Eşlemenizi Sudler'in eşlemelerinden biriyle karşılaştırın.
 :::
 

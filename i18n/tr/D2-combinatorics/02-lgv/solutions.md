@@ -81,7 +81,7 @@ $A_i$ noktasından $B_j$ noktasına giden bir yol, yarı uzunluğu $i + j + 1$ o
 :::
 
 ::: hint exr:lgv-other-involution
-@exr:lgv-swap-involution alıştırmasının 1. maddesi gereğince değişim, köşelerin çoklu kümesini korur. Yani iki ya da daha fazla yol üzerindeki köşelerin kümesi aynı kalır ve $v$ de kalır. $v$ üzerinden geçen yollar indekslerini korur, bu yüzden $i$ ve $j$ de kalır. @lem:sign-exchange gereğince işaret değişir.
+@exr:lgv-swap-involution alıştırmasının 1. maddesi gereğince değişim, köşelerin çoklu kümesini korur. Yani iki ya da daha fazla yol üzerindeki köşelerin kümesi aynı kalır ve $v$ de kalır. $v$ üzerinden geçen yollar indislerini korur, bu yüzden $i$ ve $j$ de kalır. @lem:sign-exchange gereğince işaret değişir.
 :::
 
 ::: hint exr:lgv-macmahon-two

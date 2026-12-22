@@ -34,10 +34,10 @@ burada $E$ bir polinomdur ve $\zeta$, $Q$'nun köklerini katlılıkları $m_\zet
 @fig:acf-poles içindeki resim üç paydanın köklerini gösterir. Birincisinde, $x/(1 - x - x^2)$ için kökler $1/\varphi \approx 0.618$ ve $-\varphi$ değerleridir. $\rho = 1/\varphi$ ile $P(\rho) = \rho$ ve $Q'(\rho) = -1 - 2\rho = -\sqrt5$ olur. Böylece sabit $1/\sqrt5$ olur ve $F_n = \varphi^n/\sqrt5 + O(\varphi^{-n})$ bulunur. Hata o kadar küçüktür ki $F_n$, her $n \ge 0$ için $\varphi^n / \sqrt5$ değerine en yakın tam sayıdır.
 
 ::: figure fig:acf-poles {fig=d2-acf-poles width=1.0}
-Üç paydanın karmaşık düzlemdeki kökleri; birim çember kesikli çizilmiştir. Renkli daire, büyümeyi veren kökü işaretler. Sol: $1 - x - x^2$; $1/\varphi$ noktasında bir baskın kökü var. Orta: $(1 - x)(1 - x^2)(1 - x^3)$; bütün kökleri birim çember üzerindedir ve 1'deki üç katlı kök katlılığı sayesinde kazanır. Sağ: $1 - 4x^2 + x^4$; iki baskın kökü $\pm 0.518$ değerleridir ve tek $n$ için katsayılar 0'dır.
+Üç paydanın karmaşık düzlemdeki kökleri; birim çember kesikli çizilmiştir. Renkli daire, büyümeyi veren kökü işaretler. Sol: $1 - x - x^2$; $1/\varphi$ noktasında bir baskın kökü var. Orta: $(1 - x)(1 - x^2)(1 - x^3)$; bütün kökleri birim çember üzerindedir ve 1'deki üç katlı kök katlılığı sayesinde kazanır. Sağ: $1 - 4x^2 + x^4$; iki baskın kökü $\pm 0.518$ değerleridir ve $n$ tek sayı olduğunda katsayılar 0'dır.
 :::
 
-Orta panelde, $n$ sayısının parçaları 1, 2 ve 3 olan bölüntülerinin üreteç fonksiyonu $1/\bigl((1 - x)(1 - x^2)(1 - x^3)\bigr)$ ifadesidir. Bütün kutupları birim çember üzerindedir: katlılığı 3 olan $1$, katlılığı 2 olan $-1$ ve 1'in iki küpkökü $e^{\pm 2\pi i/3}$. En büyük katlılık 1 kökündedir, bu yüzden o kazanır. Burada $Q_1(x) = (1 + x)(1 + x + x^2)$ ve $Q_1(1) = 6$ olur, @eq:acf-rational ise $n^2/12$ verir. Kesin sayı, $(n + 3)^2/12$ değerine en yakın tam sayıdır ve @eq:acf-rational içindeki $1 + O(1/n)$ çarpanı gereklidir.
+Orta panelde, $n$ sayısının her parçası 1, 2 ya da 3 olan bölüntülerinin üreteç fonksiyonu $1/\bigl((1 - x)(1 - x^2)(1 - x^3)\bigr)$ ifadesidir. Bütün kutupları birim çember üzerindedir: katlılığı 3 olan $1$, katlılığı 2 olan $-1$ ve 1'in iki küpkökü $e^{\pm 2\pi i/3}$. En büyük katlılık 1 kökündedir, bu yüzden o kazanır. Burada $Q_1(x) = (1 + x)(1 + x + x^2)$ ve $Q_1(1) = 6$ olur, @eq:acf-rational ise $n^2/12$ verir. Kesin sayı, $(n + 3)^2/12$ değerine en yakın tam sayıdır ve @eq:acf-rational içindeki $1 + O(1/n)$ çarpanı gereklidir.
 
 Sağ panelde payda $x^2$ cinsinden bir polinomdur. Bu, @eq:tfm-domino-3n içindeki $3 \times n$ şeridinin domino döşemelerinin paydasıdır. İki baskın kökü $\pm\rho$ aynı katlılıktadır ve teorem uygulanmaz. $c \rho^{-n}$ ve $c' (-\rho)^{-n}$ terimleri tek $n$ için birbirini götürür, çift $n$ için toplanır. Genel olarak birkaç baskın tekillik periyodik çarpanlar verir ve doğru araç, $A(x) = B(x^2)$ yazmak ya da hepsinin katkılarını toplamaktır.
 
@@ -68,7 +68,7 @@ $$ (1 - z/\log 2) A(z) = \frac{-(z - \log 2)/\log 2}{2 - e^z} \to \frac{1}{2 \lo
 $c = 1/(2 \log 2)$ ile @thm:acf-meromorphic formülü verir.
 :::
 
-@fig:acf-surjections içindeki resim formülün ne kadar iyi olduğunu gösterir. Göreli hatası her adımda yaklaşık $\log 2 / 6.32 \approx 0.11$ çarpanı kadar düşer, tıpkı sıradaki kutupların öngördüğü gibi. $n = 10$ için formülün göreli hatası $5 \cdot 10^{-11}$ kadardır ve formül yuvarlandığında $n \le 16$ olan her $n$ için kesin $a_n$ değerini verir.
+@fig:acf-surjections içindeki resim formülün ne kadar iyi olduğunu gösterir. Göreli hatası her adımda yaklaşık $\log 2 / 6.32 \approx 0.11$ ile çarpılarak küçülür, tıpkı sıradaki kutupların öngördüğü gibi. $n = 10$ için formülün göreli hatası $5 \cdot 10^{-11}$ kadardır ve formül yuvarlandığında $n \le 16$ olan her $n$ için kesin $a_n$ değerini verir.
 
 ::: figure fig:acf-surjections {fig=d2-acf-surjections width=0.9}
 $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ ifadesinin, $[n]$ kümesinin sıralı küme bölüntülerinin sayısına yaklaşım olarak göreli hatası; logaritmik ölçekte, $n$ 1'den 20'ye kadar. Noktalar, eğimi yaklaşık $\log_{10} 0.1097 \approx -0.96$ olan ve renkli çizilen bir doğru üzerinde yer alır. $\log 2 \pm 2 \pi i$ kutup çifti bunu öngörür. Hatanın işareti, bu iki karmaşık kutbun katkıları döndükçe, yaklaşık $4.3$ periyotlu $+, +, -, -$ örüntüsünü izler.

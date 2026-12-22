@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Zincir, elemanları ikişer ikişer karşılaştırılabilir olan bir kümedir; antizincir ise elemanları ikişer ikişer karşılaştırılamaz olan bir kümedir. $[s, t]$ aralığı, $s \le u \le t$ olan $u$ elemanlarının kümesidir ve her aralık sonluysa kısmi sıralı küme yerel sonludur. Dereceli bir kısmi sıralı kümenin, her örtme boyunca bir artan bir rank fonksiyonu vardır.
+- Zincir, elemanları ikişer ikişer karşılaştırılabilir olan bir kümedir; antizincir ise elemanları ikişer ikişer karşılaştırılamaz olan bir kümedir. $[s, t]$ aralığı, $s \le u \le t$ olan $u$ elemanlarının kümesidir ve her aralık sonluysa kısmi sıralı küme yerel sonludur. Dereceli bir kısmi sıralı kümenin, her örtme boyunca 1 artan bir rank fonksiyonu vardır.
 - Kafes, her eleman ikilisinin bir en küçük üst sınırı ve bir en büyük alt sınırı olan kısmi sıralı kümedir. Başlıca örnekler Boole kafesi $B_n$, bölen kafesi $D_n$, $\mathbb{F}_p^n$'nin alt uzaylarının kafesi $L_n(p)$ ve bölüntü kafesi $\Pi_n$'dir. $\Pi_n$'nin her aralığı daha küçük bölüntü kafeslerinin çarpımıdır.
 - Yerel sonlu bir kısmi sıralı kümenin geliş cebiri, aralıklar üzerindeki fonksiyonları $(f g)(s, t) = \sum_{s \le u \le t} f(s, u) \, g(u, t)$ çarpımıyla birlikte içerir. Bir fonksiyonun tersi, ancak ve ancak köşegen üzerindeki değerleri sıfırdan farklıysa vardır ve ters, aralıklar boyunca bir indirgeme bağıntısıyla bulunur.
 - Möbius fonksiyonu $\mu$, her aralıkta $1$ olan zeta fonksiyonu $\zeta$'nın tersidir. $\mu(s, s) = 1$ ve $\mu(s, t) = -\sum_{s \le u < t} \mu(s, u)$ eşitliklerini sağlar ve bir kısmi sıralı küme üzerindeki toplamları aşağıdan ve yukarıdan ters çevirir.

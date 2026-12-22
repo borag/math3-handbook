@@ -17,7 +17,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:qan-box-count {level=1}
-$3 \times 3$ kutusuna sığan 4'ün bölüntülerini listeleyin ve @fig:qan-q-pascal içindeki $\binom{6}{3}_q$ polinomunda $q^4$'ün katsayısını bulun. Aynısını 3'ün bölüntüleri için yapın.
+4'ün $3 \times 3$ kutusuna sığan bölüntülerini listeleyin ve @fig:qan-q-pascal içindeki $\binom{6}{3}_q$ polinomunda $q^4$'ün katsayısını bulun. Aynısını 3'ün bölüntüleri için yapın.
 :::
 
 ::: exercise exr:qan-small-subspaces {level=1 compute=true}
@@ -61,7 +61,7 @@ $P_n(x) = \prod_{i=0}^{n-1} (1 + q^i x)$ olsun. $P_n(x) = (1 + x) \, P_{n-1}(qx)
 
 ::: exercise exr:qan-alternating-sum {level=3 lean=true}
 1. $n \ge 1$ için $\sum_{k=0}^{n} (-1)^k q^{\binom{k}{2}} \binom{n}{k}_q = 0$ olduğunu gösterin.
-2. Tek $n$ için $\sum_{k=0}^{n} (-1)^k \binom{n}{k}_q = 0$ olduğunu gösterin. Toplamı $n = 2$ ve $n = 4$ için hesaplayın.
+2. $n$ tek sayı olduğunda $\sum_{k=0}^{n} (-1)^k \binom{n}{k}_q = 0$ olduğunu gösterin. Toplamı $n = 2$ ve $n = 4$ için hesaplayın.
 :::
 
 ::: lean exr:qan-alternating-sum

@@ -17,7 +17,7 @@ $U$ ve $D$ harflerinden oluşan, her harften $n$ tane içeren ve her önekinde $
 ::: lean def:invol-dyck-path
 :::
 
-Bu, @sec:catalan-numbers kısmındaki tanımdır. $2n$ uzunluğu için “$n$ yarı uzunluğu” deriz, böylece indeks $C_n$ ile uyuşur. @prop:gf-dyck-count gereğince $n$ yarı uzunluklu $C_n$ tane Dyck yolu vardır.
+Bu, @sec:catalan-numbers kısmındaki tanımdır. $2n$ uzunluğu için “$n$ yarı uzunluğu” deriz, böylece indis $C_n$ ile uyuşur. @prop:gf-dyck-count gereğince $n$ yarı uzunluklu $C_n$ tane Dyck yolu vardır.
 
 ::: definition def:invol-plane-tree (Düzlem ağacı)
 Her köşenin çocuklarının soldan sağa bir sıraya konduğu bir [[rooted-tree|köklü ağaç]]a **düzlem ağacı** (plane tree) denir. Denk olarak, bir düzlem ağacı bir kök ile düzlem ağaçlarından oluşan sonlu bir $(T_1, \dots, T_k)$ listesidir, $k \ge 0$; bu ağaçlar sırayla kökün çocuklarının alt ağaçlarıdır.
@@ -92,9 +92,9 @@ $x_1, \dots, x_N$ tam sayılar olsun. Her $i$ için $x_i \le 1$ ve $k = x_1 + \d
 ::: proof
 $x$'i her $j$ tam sayısı için $x_{j+N} = x_j$ koyarak periyodik olarak genişletin. Kısmi toplamları da her $j$ tam sayısı için $s_j - s_{j-1} = x_j$ ve $s_0 = 0$ ile genişletin. O zaman $s_{j+N} = s_j + k$ olur. $r$ kadar döndürmenin kısmi toplamları $s_{r+1} - s_r, \dots, s_{r+N} - s_r$ sayılarıdır. $s_{j+N} > s_j$ olduğundan, $r$ kadar döndürme ancak ve ancak şu koşul sağlanıyorsa iyidir:
 $$ s_j > s_r \qquad \text{şu tam sayıların her biri için: } j > r . $$ {#eq:invol-good-index}
-@eq:invol-good-index koşulunu sağlayan her $r$ tam sayısına iyi indeks diyelim. O zaman $r$ ancak ve ancak $r + N$ iyi ise iyidir.
+@eq:invol-good-index koşulunu sağlayan her $r$ tam sayısına iyi indis diyelim. O zaman $r$ ancak ve ancak $r + N$ iyi ise iyidir.
 
-$j \to \infty$ iken $s_j$ toplamları $+\infty$'a, $j \to -\infty$ iken $-\infty$'a ıraksar. Bu yüzden her $v$ tam sayısı için $\{ j : s_j \le v \}$ kümesi boş değildir ve en büyük bir $r(v)$ elemanı vardır. O zaman her adım en çok 1 olduğundan $s_{r(v)} \le v < s_{r(v)+1} \le s_{r(v)} + 1$ olur. Demek ki $s_{r(v)} = v$ ve sonraki her toplam $v$'yi aştığından $r(v)$ iyi bir indekstir. Tersine, iyi bir $r$ indeksi, $s_j \le s_r$ sağlayan en büyük $j$'dir, yani $r = r(s_r)$. Böylece $v \mapsto r(v)$, tam sayılardan iyi indekslere giden artan bir eşlemedir. $s_{j+N} = s_j + k$ olduğundan $r(v + k) = r(v) + N$ olur. Dolayısıyla $0, 1, \dots, N - 1$ indeksleri arasında tam olarak $k$ iyi indeks vardır: bunlar $k$ ardışık $v$ tam sayısı için $r(v)$ değerleridir.
+$j \to \infty$ iken $s_j$ toplamları $+\infty$'a, $j \to -\infty$ iken $-\infty$'a ıraksar. Bu yüzden her $v$ tam sayısı için $\{ j : s_j \le v \}$ kümesi boş değildir ve en büyük bir $r(v)$ elemanı vardır. O zaman her adım en çok 1 olduğundan $s_{r(v)} \le v < s_{r(v)+1} \le s_{r(v)} + 1$ olur. Demek ki $s_{r(v)} = v$ ve sonraki her toplam $v$'yi aştığından $r(v)$ iyi bir indistir. Tersine, iyi bir $r$ indisi, $s_j \le s_r$ sağlayan en büyük $j$'dir, yani $r = r(s_r)$. Böylece $v \mapsto r(v)$, tam sayılardan iyi indislere giden artan bir eşlemedir. $s_{j+N} = s_j + k$ olduğundan $r(v + k) = r(v) + N$ olur. Dolayısıyla $0, 1, \dots, N - 1$ indisleri arasında tam olarak $k$ iyi indis vardır: bunlar $k$ ardışık $v$ tam sayısı için $r(v)$ değerleridir.
 :::
 
 Lemma Dvoretzky ve Motzkin'e [@dvoretzky1947] uzanır. Raney 1960'ta kuvvet serilerinin bileşke tersi üzerine bir makalede onun bir biçimini ispatladı [@raney1960]. @fig:invol-cycle-lemma içindeki resim, $N = 7$ ve $k = 1$ için adımları $\pm 1$ olan durumu gösterir.
@@ -163,6 +163,6 @@ Her kelimenin toplamı $k = a - b \ge 1$ olur. $(w, r)$ çiftlerini son ispattak
 Bu, @thm:ballot teoremidir: bütün kısmi toplamları pozitif olan bir kelime, $A$ adayının her oydan sonra önde olduğu bir sayım sırasıdır. D1'in ispatı yansıma ilkesini kullanmıştı. Devir lemması yansımanın yerine bir döndürme koyar ve her adım en çok 1 olduğu sürece $\pm 1$ dışındaki adımlara da uygulanır. Bölüm 12 bu serbestliği, çocuk sayısı herhangi bir sayı olan ağaçları saymak için kullanır.
 
 ::: check chk:invol-catalan
-1. Yığın okumasıyla, Dyck yolu $UUDUDDUD$ olan $[4]$ kümesinin kesişmeyen bölüntüsünü bulun.
+1. Yığın okumasıyla, $[4]$ kümesinin, Dyck yolu $UUDUDDUD$ olan kesişmeyen bölüntüsünü bulun.
 2. $DUUDUDU$ kelimesinin iyi döndürmesini ve konturu bu döndürmenin ilk harfi atılmış hâli olan düzlem ağacını bulun.
 :::

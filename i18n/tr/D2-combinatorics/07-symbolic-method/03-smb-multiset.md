@@ -58,7 +58,7 @@ $$ \sum_{n=1}^{N} b_n \sum_{k \ge 1} \frac{x^{nk}}{k} = \sum_{k \ge 1} \frac{1}{
 Bu ifade, $x^N$'ye kadar $\sum_k B(x^k)/k$ ile aynıdır.
 :::
 
-@eq:smb-multiset içindeki sağ taraftaki seri, $B$'nin [Pólya üsteli]{.idx}dir. Bu seri $\exp B(x)$ değildir. $k \ge 2$ olan terimler tekrar eden nesneleri düzeltir ve Bölüm 8, düz $\exp B(x)$ serisinin etiketli nesnelerden oluşan kümeleri saydığını gösterir. İlk örnek tam sayı bölüntüleridir.
+@eq:smb-multiset içindeki sağ taraftaki seri, $B$'nin [Pólya üsteli]{.idx}dir. Bu seri $\exp B(x)$ değildir. $k \ge 2$ olan terimler tekrar eden nesneler için gereken düzeltmeyi yapar ve Bölüm 8, düz $\exp B(x)$ serisinin etiketli nesnelerden oluşan kümeleri saydığını gösterir. İlk örnek tam sayı bölüntüleridir.
 
 ::: corollary cor:smb-partitions-again (Çoklu küme olarak bölüntüler)
 $\mathcal{I}$, pozitif tam sayıların sınıfı olsun. O zaman $\operatorname{MSET}(\mathcal{I})$ tam sayı bölüntülerinin sınıfıdır ve serisi @eq:gf-euler-product ile verilen Euler çarpımıdır. Ayrıca şu eşitlik geçerlidir:
@@ -130,7 +130,7 @@ $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log
 :::
 
 ::: proof
-$k \ge 1$'i sabitleyin ve $\rho$ dönmesi $(\beta_1, \dots, \beta_k)$ dizisini $(\beta_2, \dots, \beta_k, \beta_1)$ dizisine göndersin. $k$ terimli devirler, dizilerin $\rho$'nun kuvvetleri altındaki sınıflarıdır. Bir $s$ dizisi için, $\rho^j s = s$ olan $j \in \{0, \dots, k-1\}$ kümesi $k$ modülünde toplamaya göre kapalıdır. Dolayısıyla bu küme, en küçük pozitif elemanı $d$'nin katlarının kümesidir ve $d$, $k$'yi böler. O zaman $s, \rho s, \dots, \rho^{d-1} s$ farklıdır ve $s$'nin devrinde $d$ dizi vardır ve her biri $k/d$ dönmeyle sabit kalır. Böylece her devir, $\rho^j s = s$ olan tam olarak $k$ tane $(s, j)$ ikilisi verir ve $k$ terimli devirler bu ikililerin $1/k$ katıdır.
+$k \ge 1$'i sabitleyin ve $\rho$ dönmesi $(\beta_1, \dots, \beta_k)$ dizisini $(\beta_2, \dots, \beta_k, \beta_1)$ dizisine göndersin. $k$ terimli devirler, dizilerin $\rho$'nun kuvvetleri altındaki sınıflarıdır. Bir $s$ dizisi için, $\rho^j s = s$ olan $j \in \{0, \dots, k-1\}$ kümesi $k$ modülünde toplamaya göre kapalıdır. Dolayısıyla bu küme, en küçük pozitif elemanı $d$'nin katlarının kümesidir ve $d$, $k$'yi böler. O zaman $s, \rho s, \dots, \rho^{d-1} s$ birbirinden farklıdır ve $s$'nin devrinde $d$ dizi vardır ve her biri $k/d$ dönmeyle sabit kalır. Böylece her devir, $\rho^j s = s$ olan tam olarak $k$ tane $(s, j)$ ikilisi verir ve $k$ terimli devirler bu ikililerin $1/k$ katıdır.
 
 İkilileri $j$'ye göre sayın. $g = \gcd(j, k)$ olsun. Bir dizi, indisler $k$ modülünde alınmak üzere, ancak ve ancak her $i$ için $\beta_i = \beta_{i+g}$ ise $\rho^j$ ile sabit kalır, çünkü $j$'nin $k$ modülündeki katları $g$'nin katlarıdır. Böyle bir dizi, $k/g$ kez tekrarlanan $g$ terimli bir bloktur ve serisi $B(x^{k/g})^g$ olur. $\gcd(j, k) = g$ olan $j$'ler, $\gcd(j', k/g) = 1$ olan $g j'$ biçimindedir ve bunlardan $\varphi(k/g)$ tane vardır. $d = k/g$ ile $k$ terimli devirlerin serisi şudur:
 $$ \frac{1}{k} \sum_{d \mid k} \varphi(d) \, B(x^d)^{k/d} . $$
@@ -144,5 +144,5 @@ ve bu değer $n = 6$ için $(64 + 8 + 2 \cdot 4 + 2 \cdot 2)/6 = 14$'tür. Böl�
 ::: check chk:smb-multiset
 1. $p(0), \dots, p(4)$ değerlerinden 5'in bölüntü sayısını bulmak için @alg:smb-polya-exp algoritmasını kullanın.
 2. Bir $\mathcal{B}$ sınıfında büyüklüğü 1 olan iki nesne var ve başka büyüklükte nesne yok. $\operatorname{MSET}(\mathcal{B})$ içinde büyüklüğü 3 olan kaç nesne vardır, $\operatorname{PSET}(\mathcal{B})$ içinde kaç nesne vardır?
-3. Uzunluğu 4 olan ikili kolyeleri saymak için @eq:smb-necklaces formülünü kullanın ve kolyeleri sıralayın.
+3. Uzunluğu 4 olan ikili kolyeleri saymak için @eq:smb-necklaces formülünü kullanın ve kolyeleri listeleyin.
 :::

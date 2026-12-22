@@ -112,7 +112,7 @@ $n = 4$ için çarpım $(1 + q)(1 + q + q^2)(1 + q + q^2 + q^3) = 1 + 3q + 5q^2 
 
 ## Kabarcık sıralaması
 
-[Kabarcık sıralaması]{.idx} listeyi tekrar tekrar baştan sona geçer ve yanlış sırada olan iki komşuyu her seferinde yer değiştirir. @fig:pst-bubble-sort içindeki resim bunu $4132$ üzerinde gösterir.
+[Kabarcık sıralaması]{.idx} listeyi tekrar tekrar baştan sona geçer ve yanlış sırada olan iki komşunun her seferinde yerini değiştirir. @fig:pst-bubble-sort içindeki resim bunu $4132$ üzerinde gösterir.
 
 ```go file=examples/D2/permstat/permstat.go region=bubble
 for pass := len(a) - 1; pass > 0; pass-- {
@@ -129,7 +129,7 @@ for pass := len(a) - 1; pass > 0; pass-- {
 $4132$ üzerinde kabarcık sıralaması, yükseklikleri $w_i$ olan çubuklarla çizilmiştir. Renkli çubuklar bir sonraki adımda yer değiştirir. Her yer değiştirme bir inversiyonu ortadan kaldırır, bu yüzden $\operatorname{inv}(4132) = 4$ yer değiştirme vardır.
 :::
 
-$w_i > w_{i+1}$ olan iki komşunun yer değiştirmesi, @lem:sign-exchange ispatındaki gibi $(i, i + 1)$ inversiyonunu ortadan kaldırır ve başka hiçbir çifti değiştirmez. Yani kabarcık sıralaması tam olarak $\operatorname{inv}(w)$ yer değiştirme yapar; bu, @prop:asy-insertion-cost önermesindeki eklemeli sıralamanın kaydırma sayısıyla aynıdır. Yalnızca komşuları yer değiştiren hiçbir yöntem daha iyisini yapamaz, çünkü böyle her yer değiştirme $\operatorname{inv}$ değerini 1 değiştirir. Dolayısıyla $\operatorname{inv}(w)$, $w$'yi sıralayan komşu yer değiştirmelerinin en küçük sayısıdır. Grup diliyle bu, $w$'nin $(i \; i + 1)$ transpozisyonlarının bir çarpımı olarak uzunluğudur.
+$w_i > w_{i+1}$ olan iki komşunun yer değiştirmesi, @lem:sign-exchange ispatındaki gibi $(i, i + 1)$ inversiyonunu ortadan kaldırır ve başka hiçbir çifti değiştirmez. Yani kabarcık sıralaması tam olarak $\operatorname{inv}(w)$ yer değiştirme yapar; bu, @prop:asy-insertion-cost önermesindeki eklemeli sıralamanın kaydırma sayısıyla aynıdır. Yalnızca komşuların yerini değiştiren hiçbir yöntem daha iyisini yapamaz, çünkü böyle her yer değiştirme $\operatorname{inv}$ değerini 1 değiştirir. Dolayısıyla $\operatorname{inv}(w)$, $w$'yi sıralayan komşu yer değiştirmelerinin en küçük sayısıdır. Grup diliyle bu, $w$'nin $(i \; i + 1)$ transpozisyonlarının bir çarpımı olarak uzunluğudur.
 
 ::: check chk:pst-inversions
 1. $w = 2413$ permütasyonunun Lehmer kodunu bulun ve @eq:pst-inv-code eşitliğini kontrol edin.

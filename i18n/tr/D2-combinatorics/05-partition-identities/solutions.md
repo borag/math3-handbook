@@ -39,15 +39,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ptid-rogers-ramanujan
-1. Aralarındaki fark en az 2 olan parçalar: $10$, $9 + 1$, $8 + 2$, $7 + 3$, $6 + 4$, $6 + 3 + 1$. $\{1, 4, 6, 9\}$ içindeki parçalar: $9 + 1$, $6 + 4$, $6 + 1 + 1 + 1 + 1$, $4 + 4 + 1 + 1$, altı tane 1 ile $4$ ve on tane 1. Her birinden altı tane vardır.
-2. En az 2 olan ve aralarındaki fark en az 2 olan parçalar: $10$, $8 + 2$, $7 + 3$, $6 + 4$. $\{2, 3, 7, 8\}$ içindeki parçalar: $8 + 2$, $7 + 3$, $3 + 3 + 2 + 2$, $2 + 2 + 2 + 2 + 2$. Her birinden dört tane vardır.
+1. Parçaları arasındaki fark en az 2 olanlar: $10$, $9 + 1$, $8 + 2$, $7 + 3$, $6 + 4$, $6 + 3 + 1$. Parçaları $\{1, 4, 6, 9\}$ kümesinden olanlar: $9 + 1$, $6 + 4$, $6 + 1 + 1 + 1 + 1$, $4 + 4 + 1 + 1$, altı tane 1 ile $4$ ve on tane 1. Her birinden altı tane vardır.
+2. Parçaları en az 2 olan ve parçaları arasındaki fark en az 2 olanlar: $10$, $8 + 2$, $7 + 3$, $6 + 4$. Parçaları $\{2, 3, 7, 8\}$ kümesinden olanlar: $8 + 2$, $7 + 3$, $3 + 3 + 2 + 2$, $2 + 2 + 2 + 2 + 2$. Her birinden dört tane vardır.
 3. $k = 1$ terimi 1 verir, $k = 2$ terimi 5'in parçaları en çok 2 olan 3 bölüntüsünü verir ve $k = 3$ terimi 1 verir. Toplam 5 olur.
 :::
 
 ## Alıştırmalar
 
 ::: solution exr:ptid-partitions-of-seven
-1. Farklı parçalar: $7$, $6 + 1$, $5 + 2$, $4 + 3$, $4 + 2 + 1$. Tek parçalar: $7$, $5 + 1 + 1$, $3 + 3 + 1$, $3 + 1 + 1 + 1 + 1$ ve yedi tane 1.
+1. Parçaları birbirinden farklı olanlar: $7$, $6 + 1$, $5 + 2$, $4 + 3$, $4 + 2 + 1$. Bütün parçaları tek sayı olanlar: $7$, $5 + 1 + 1$, $3 + 3 + 1$, $3 + 1 + 1 + 1 + 1$ ve yedi tane 1.
 2. $G_2$ bunları $7$, $5 + 2$, $6 + 1$, $4 + 3$, $4 + 2 + 1$ bölüntülerine gönderir. Sylvester dönüşümü bunları $4 + 3$, $5 + 2$, $4 + 2 + 1$, $6 + 1$, $7$ bölüntülerine gönderir. İkisi $5 + 1 + 1$ üzerinde aynı sonucu verir.
 3. $4 + 3$, $5 + 2$, $4 + 2 + 1$, $6 + 1$, $7$ görüntülerinin öbek sayıları $1, 2, 2, 2, 1$'dir ve bölüntülerin farklı parça sayıları $1, 2, 2, 2, 1$'dir.
 :::
@@ -71,7 +71,7 @@ reviewed_by: ""
 
 ::: solution exr:ptid-twice
 1. Bu, $k = 3$ için @prop:ptid-k-regular önermesidir.
-2. Hiçbir parça ikiden çok kez geçmez: $6$, $5 + 1$, $4 + 2$, $4 + 1 + 1$, $3 + 3$, $3 + 2 + 1$, $2 + 2 + 1 + 1$. 3'e bölünen parçası yok: $5 + 1$, $4 + 2$, $4 + 1 + 1$, $2 + 2 + 2$, $2 + 2 + 1 + 1$, $2 + 1 + 1 + 1 + 1$ ve altı tane 1. $G_3$ dönüşümü birinciyi, ikinciyi, üçüncüyü ve beşinciyi sabit bırakır; $2 + 2 + 2 \mapsto 6$, $2 + 1 + 1 + 1 + 1 \mapsto 3 + 2 + 1$ ve altı tane 1'i $3 + 3$ bölüntüsüne gönderir.
+2. Hiçbir parçası ikiden çok kez geçmeyenler: $6$, $5 + 1$, $4 + 2$, $4 + 1 + 1$, $3 + 3$, $3 + 2 + 1$, $2 + 2 + 1 + 1$. 3'e bölünen parçası olmayanlar: $5 + 1$, $4 + 2$, $4 + 1 + 1$, $2 + 2 + 2$, $2 + 2 + 1 + 1$, $2 + 1 + 1 + 1 + 1$ ve altı tane 1. $G_3$ dönüşümü birinciyi, ikinciyi, üçüncüyü ve beşinciyi sabit bırakır; $2 + 2 + 2 \mapsto 6$, $2 + 1 + 1 + 1 + 1 \mapsto 3 + 2 + 1$ ve altı tane 1'i $3 + 3$ bölüntüsüne gönderir.
 3. $\prod_{j \ge 1} (1 + q^j + q^{2j}) = (q^3; q^3)_\infty / (q; q)_\infty$.
 :::
 
@@ -90,7 +90,7 @@ reviewed_by: ""
 ::: solution exr:ptid-pentagonal-dots
 1. $n = k(3k - 1)/2$ için $24n + 1 = 36k^2 - 12k + 1 = (6k - 1)^2$ olur. Tersine, $24n + 1 = m^2$ ise $m$ sayısı 6 ile aralarında asaldır, yani $m \equiv \pm 1 \pmod 6$ olur. $k$ bir tam sayı olmak üzere $m = 6k - 1$ ya da $m = -(6k - 1)$ yazın ve $n$ için çözün.
 2. $24 \cdot 70 + 1 = 41^2$ ve $41 = 6 \cdot 7 - 1$ olduğundan $70$ için $k = 7$ olur. $24 \cdot 80 + 1 = 1921$ bir kare değildir. $24 \cdot 100 + 1 = 49^2$ ve $-49 = 6 \cdot (-8) - 1$ olduğundan $100$ için $k = -8$ olur.
-3. $k$ indeksli beşgen, bir önceki beşgenle iki kenarı paylaşır. Üç yeni kenarının her birinde $k$ nokta vardır ve iki köşe ortaktır, bu yüzden $3k - 2$ nokta ekler.
+3. $k$ indisli beşgen, bir önceki beşgenle iki kenarı paylaşır. Üç yeni kenarının her birinde $k$ nokta vardır ve iki köşe ortaktır, bu yüzden $3k - 2$ nokta ekler.
 :::
 
 ::: hint exr:ptid-franklin-full
@@ -101,7 +101,7 @@ reviewed_by: ""
 
 ::: hint exr:ptid-gauss
 1. @cor:ptid-gauss-identities ispatını izleyin ve yerine koymaları @thm:ptid-triple-product ispatındaki gibi gerekçelendirin.
-2. Çarpımı $(q; q)_\infty (q; q^2)_\infty$ olarak yazın. $q^n$ katsayısı, $\lambda$ farklı parçalı, $\mu$ farklı tek parçalı ve $|\lambda| + |\mu| = n$ olan $(\lambda, \mu)$ çiftlerini $(-1)^{\ell(\lambda) + \ell(\mu)}$ işaretiyle sayar.
+2. Çarpımı $(q; q)_\infty (q; q^2)_\infty$ olarak yazın. $q^n$ katsayısı, $\lambda$'nın parçaları birbirinden farklı, $\mu$'nün parçaları birbirinden farklı tek sayılar ve $|\lambda| + |\mu| = n$ olan $(\lambda, \mu)$ çiftlerini $(-1)^{\ell(\lambda) + \ell(\mu)}$ işaretiyle sayar.
 3. $1 + q^0$ çarpanı 2 olduğundan sol taraf $2 \prod (1 - q^{2n})(1 + q^{2n})^2$ olur. Sağ taraf $2 \sum_{k \ge 0} q^{k(k+1)}$ olur. Sonra $(q^2; q^2)_\infty (-q^2; q^2)_\infty = (q^4; q^4)_\infty$ ve $(-q^2; q^2)_\infty = 1/(q^2; q^4)_\infty$ eşitliklerini kullanın.
 :::
 
@@ -113,7 +113,7 @@ reviewed_by: ""
 
 ::: hint exr:ptid-self-conjugate
 1. Karenin sağındaki ve altındaki bölgeler birbirinin eşleniğidir. Sağdaki bölge, en çok $d$ parçalı herhangi bir bölüntüdür ve iki bölgenin toplam büyüklüğü onun büyüklüğünün iki katıdır.
-2. Simetrik kancaları soymak farklı tek parçalar verir. Farklı tek parçalı bölüntülerin serisi $\prod_{j \ge 1} (1 + q^{2j - 1})$'dir.
+2. Simetrik kancaları soymak, birbirinden farklı ve tek sayı olan parçalar verir. Parçaları birbirinden farklı tek sayılar olan bölüntülerin serisi $\prod_{j \ge 1} (1 + q^{2j - 1})$'dir.
 3. $n = 0, \dots, 12$ için sayılar $1, 1, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3$'tür.
 :::
 
@@ -126,7 +126,7 @@ reviewed_by: ""
 ::: hint exr:ptid-no-part-one
 1. $(q; q)_\infty$ içinden $1 - q$ çarpanını çıkarın.
 2. @eq:ptid-pentagonal eşitliğini $1/(1 - q) = 1 + q + q^2 + \dots$ ile çarpın. Böylece $c_n$, $n$'ye kadar olan genelleştirilmiş beşgen sayıların işaretlerinin toplamı olur. İşaretler $+, -, -, +, +, \dots$ biçiminde çiftler hâlinde gelir.
-3. B hamlesi $t$ parçasını ekler ve bu parça yalnızca $t = 1$ iken 1'dir. Yani bunlar $s > t = 1$ olan bölüntülerdir, yani $\lambda_1 - \lambda_2 \ge 2$ olan ya da tek parçalı bölüntülerdir, sabit nokta $2$ hariç.
+3. B hamlesi $t$ parçasını ekler ve bu parça yalnızca $t = 1$ iken 1'dir. Yani bunlar $s > t = 1$ olan bölüntülerdir, yani $\lambda_1 - \lambda_2 \ge 2$ olan ya da yalnızca bir parçası olan bölüntülerdir, sabit nokta $2$ hariç.
 :::
 
 ::: hint exr:ptid-wright-proof

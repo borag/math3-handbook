@@ -23,7 +23,7 @@ Teoremi ispatsız veriyoruz. Stokastik bir matris için bu ifade, $\rho = 1$ ve 
 
 ## Bu bölümün büyüme hızları
 
-Yan yana iki 1 içermeyen kelimeler için matrisin satırları $(1, 1)$ ve $(1, 0)$'dır, karesi pozitiftir ve $\rho$, $\lambda^2 - \lambda - 1$ polinomunun kökü, yani [[golden-ratio|altın oran]] $\varphi \approx 1.618$'dir. Böylece bu kısıt her harf için $\log_2 \varphi \approx 0.694$ bit taşır. Yan yana üç 1 içermeyen kelimelerin büyüme hızı $\lambda^3 - \lambda^2 - \lambda - 1$ polinomunun en büyük kökü, yaklaşık 1.839'dur; öbekleri tek uzunlukta olan kelimelerinki ise, sayıları olan $2F_n$'nin de gösterdiği gibi, yine $\varphi$'dir.
+Yan yana iki 1 içermeyen kelimeler için matrisin satırları $(1, 1)$ ve $(1, 0)$'dır, karesi pozitiftir ve $\rho$, $\lambda^2 - \lambda - 1$ polinomunun kökü, yani [[golden-ratio|altın oran]] $\varphi \approx 1.618$'dir. Böylece bu kısıt her harf için $\log_2 \varphi \approx 0.694$ bit taşır. Yan yana üç 1 içermeyen kelimelerin büyüme hızı $\lambda^3 - \lambda^2 - \lambda - 1$ polinomunun en büyük kökü, yaklaşık 1.839'dur; öbeklerinin uzunluğu tek sayı olan kelimelerinki ise, sayıları olan $2F_n$'nin de gösterdiği gibi, yine $\varphi$'dir.
 
 4 uzunluklu bir örüntüden kaçınan kelimelerin paydası $x^4 + (1 - 2x) c_w(x)$'tir ve büyüme hızı, bu paydanın en küçük kökünün tersidir. Kendi üzerine daha çok binen örüntülerden daha fazla kelime kaçınır:
 
@@ -44,6 +44,6 @@ Kare tahtalar için @eq:tfm-kasteleyn ifadesinin logaritması bir Riemann toplam
 
 ::: check chk:tfm-growth
 1. 0, 1 ve 2 harflerinden oluşan ve yan yana iki harfi eşit olmayan kelimelerin sayısının büyüme hızını bulun.
-2. Öbekleri tek uzunlukta olan kelimelerin matrisinin bir kuvveti pozitif midir? Cevabı dört durumun çizgesinden açıklayın.
+2. Öbeklerinin uzunluğu tek sayı olan kelimelerin matrisinin bir kuvveti pozitif midir? Cevabı dört durumun çizgesinden açıklayın.
 3. Tabloyu kullanarak, 0011 ile 0101 örüntülerinden hangisinden uzunluğu 20 olan daha çok kelimenin kaçındığına karar verin.
 :::

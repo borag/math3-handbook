@@ -29,7 +29,7 @@ Biçimi $(2, 2)$ olan ve elemanları en çok 3 olan yarı standart tabloları li
 :::
 
 ::: exercise exr:lgv-one-row {level=2}
-$\operatorname{PP}(1, b, c) = \binom{b + c}{b}$ eşitliğini iki yolla gösterin: @prop:lgv-plane-partition-tiling içindeki yolla ve $H(1, b, c)$ eşkenar dörtgen döşemeleriyle.
+$\operatorname{PP}(1, b, c) = \binom{b + c}{b}$ eşitliğini iki yolla gösterin: @prop:lgv-plane-partition-tiling içindeki kafes yoluyla ve $H(1, b, c)$ eşkenar dörtgen döşemeleriyle.
 :::
 
 ::: exercise exr:lgv-swap-involution {level=2}

@@ -29,7 +29,7 @@ $(q)_k$ gösterimi Bölüm 4'teki gösterimdir. Orada @eq:qan-box-limit eşitli�
 
 Ana bölüntü sınıfları için çarpımlar artık kısadır:
 $$ \sum_{n \ge 0} p(n) \, q^n = \frac{1}{(q; q)_\infty} , \qquad \prod_{j \ge 1} (1 + q^j) = (-q; q)_\infty , \qquad \prod_{j \text{ tek}} \frac{1}{1 - q^j} = \frac{1}{(q; q^2)_\infty} . $$ {#eq:ptid-three-products}
-İkinci seri farklı parçalı bölüntüleri, üçüncü seri tek parçalı bölüntüleri sayar. Parçaları en çok $k$ olan bir bölüntünün serisi, @eq:gf-partitions-at-most gereğince $1/(q)_k$'dir.
+İkinci seri parçaları birbirinden farklı olan bölüntüleri, üçüncü seri bütün parçaları tek sayı olan bölüntüleri sayar. Parçaları en çok $k$ olan bir bölüntünün serisi, @eq:gf-partitions-at-most gereğince $1/(q)_k$'dir.
 
 @thm:odd-equals-distinct ispatı tek satıra iner. Her $1 + q^j$ çarpanı $(1 - q^{2j})/(1 - q^j)$'dir, dolayısıyla
 $$ (-q; q)_\infty = \frac{(q^2; q^2)_\infty}{(q; q)_\infty} = \frac{1}{(q; q^2)_\infty} , $$ {#eq:ptid-odd-distinct}
@@ -52,7 +52,7 @@ Eşlenik alma, $n$'nin bölüntüleri üzerinde, parça sayısını en büyük p
 ::: lean prop:ptid-at-most-k-parts
 :::
 
-Bölüm 4 aynı seriyi bir Gauss binom katsayısının limiti olarak (@cor:qan-box-limit) ve Euler çarpımlarında bir katsayı olarak (@thm:qan-euler-infinite) buldu. Tam $k$ farklı parçalı bölüntülerin serisi $q^{k(k+1)/2} / (q)_k$'dir (@eq:qan-distinct-by-parts): parçalardan $k, k - 1, \dots, 1$ merdivenini çıkarın. Aynı hamleyi başka merdivenlerle @sec:ptid-triple-product ve @sec:ptid-rogers-ramanujan kısımlarında yine kullanırız.
+Bölüm 4 aynı seriyi bir Gauss binom katsayısının limiti olarak (@cor:qan-box-limit) ve Euler çarpımlarında bir katsayı olarak (@thm:qan-euler-infinite) buldu. Tam $k$ parçalı ve parçaları birbirinden farklı olan bölüntülerin serisi $q^{k(k+1)/2} / (q)_k$'dir (@eq:qan-distinct-by-parts): parçalardan $k, k - 1, \dots, 1$ merdivenini çıkarın. Aynı hamleyi başka merdivenlerle @sec:ptid-triple-product ve @sec:ptid-rogers-ramanujan kısımlarında yine kullanırız.
 
 ## Durfee karesi
 
@@ -91,5 +91,5 @@ Bu özdeşlik, bu bölümün yeniden kullandığı bir yöntemin örneğidir. Bi
 ::: check chk:ptid-generating-functions
 1. $6 + 4 + 3 + 3 + 1$ bölüntüsünün Durfee karesini ve karenin sağındaki ile altındaki iki bölüntüyü bulun.
 2. @eq:ptid-durfee eşitliğinin sol tarafında $q^5$'in katsayısını bulun ve $p(5)$ ile karşılaştırın.
-3. 3 modülünde 1'e denk parçalardan oluşan bölüntülerin üreteç fonksiyonunu bir $q$-Pochhammer sembolüyle yazın.
+3. Bütün parçaları 3 modülünde 1'e denk olan bölüntülerin üreteç fonksiyonunu bir $q$-Pochhammer sembolüyle yazın.
 :::

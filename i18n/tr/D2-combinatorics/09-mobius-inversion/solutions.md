@@ -101,7 +101,7 @@ reviewed_by: ""
 
 ::: solution exr:mob-zeta-chains
 1. $2 \delta - \zeta = \delta - \eta$ köşegende 1 değerini alır, bu yüzden @thm:mob-incidence-inverse gereğince tersinirdir. $[s, t]$ üzerinde $i > \ell$ için $\eta^i$ kuvvetleri sıfırlanır ve $(\delta - \eta) \sum_{i=0}^{\ell} \eta^i = \delta - \eta^{\ell + 1}$. Bu yüzden ters, $[s, t]$ üzerinde $\sum_i \eta^i$'dir ve $(s, t)$ noktasındaki değeri $\sum_i c_i$, yani bütün zincirlerin sayısıdır.
-2. $\varnothing$'den $[n]$'ye $i$ uzunluğundaki bir zincir, elemanları sırayla $i$ boş olmayan gruba ekler. Bu, $[n]$'nin sıralı bir küme bölüntüsüdür ve toplam $1, 1, 3, 13, 75, \dots$ Fubini sayılarıdır.
+2. $\varnothing$'den $[n]$'ye $i$ uzunluğundaki bir zincir, elemanları boş olmayan $i$ grup hâlinde, sırayla ekler. Bu, $[n]$'nin sıralı bir küme bölüntüsüdür ve toplam, $1, 1, 3, 13, 75, \dots$ Fubini sayılarından biridir.
 3. 0'dan $n$'ye bir zincir, iç elemanlarının seçimidir; bu, $\{1, \dots, n - 1\}$'in bir alt kümesidir, bu yüzden $2^{n-1}$ tane vardır. Madde 1 gereğince sayı $\sum_i \binom{n-1}{i-1} = 2^{n-1}$'dir, çünkü $\eta^i(0, n) = \binom{n-1}{i-1}$.
 :::
 
@@ -114,7 +114,7 @@ Madde 1'de $\dim W = j$ olan $[\{\mathbf{0}\}, W]$ aralıkları $L_j(p)$'nin kop
 :::
 
 ::: hint exr:mob-hall-fubini
-Madde 1'de sayılar $c_1 = 1$, $c_2 = 13$ ve $c_3 = 18$'dir ve $-1 + 13 - 18 = -6$. 2. maddede blokları $u$ ile işaretleyen sıralı küme bölüntülerinin serisi $1/(1 - u (\exp x - 1))$'dir ve $u = -1$ için $\exp(-x)$ elde edilir. 3. maddede cevap $m - 1$'dir.
+Madde 1'de sayılar $c_1 = 1$, $c_2 = 13$ ve $c_3 = 18$'dir ve $-1 + 13 - 18 = -6$. 2. maddede bloklar $u$ ile işaretlendiğinde sıralı küme bölüntülerinin serisi $1/(1 - u (\exp x - 1))$'dir ve $u = -1$ için $\exp(-x)$ elde edilir. 3. maddede cevap $m - 1$'dir.
 :::
 
 ::: hint exr:mob-forests

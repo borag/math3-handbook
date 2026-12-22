@@ -96,7 +96,7 @@ Knuth bu soruyu 1968'de yığınlar ve kuyruklar için sordu [@knuth1968, Kısı
 Uzunluğu 3 olan bir örüntü için kaçınanların sayısı $4^n$ gibi büyür, çünkü $C_n \le 4^n$'dir. Daha uzun örüntüler için kesin sayımlar nadirdir. Bóna, $1342$'den kaçınanları saydı; bunlar $8^n$ gibi büyür [@bona1997]. $1234$'ten kaçınanlar ise $9^n$ gibi büyür. $1324$ için bilinen bir formül yoktur. Stanley ve Wilf, her örüntüden kaçınanların sayısının en çok üstel olduğu sanısını ortaya attı; Marcus ve Tardos bunu 2004'te ispatladı.
 
 ::: theorem thm:pst-marcus-tardos (Marcus-Tardos teoremi)
-Her $p$ örüntüsü için, her $n$ için $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ olacak biçimde bir $c_p$ sabiti vardır.
+Her $p$ örüntüsü için, $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ eşitsizliğini bütün $n$ değerleri için birden sağlayan bir $c_p$ sabiti vardır.
 :::
 
 Bunu ispatlamıyoruz. İspat, soruyu 0-1 matrisleri üzerine bir soruya çevirir: $p$'nin permütasyon matrisinden kaçınan bir matristeki 1'lerin sayısı en çok bir sabit çarpı $n$'dir [@marcus2004]. Bunu, her $c^n$'den hızlı büyüyen $|S_n| = n!$ ile karşılaştırın. Demek ki herhangi tek bir örüntüden kaçınanlar, $S_n$'nin sıfıra giden bir payıdır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birim karelerden oluşan 3 satır ve 4 sütunluk bir şerit dominolarla 11 farklı biçimde kaplanabilir. @fig:tfm-opening içindeki resim bunları çiziyor. 3 satır ve $n$ sütunluk bir şerit için $n = 0, 2, 4, \dots$ için sayılar $1, 3, 11, 41, 153, 571, \dots$ olur ve her biri, kendinden öncekinin dört katından ondan da önceki sayı çıkarılarak bulunur. Bu kural nereden geliyor ve hiçbir kuralın görünmediği 8 satırlık bir şerit için onu nasıl bulursunuz?
+Birim karelerden oluşan 3 satır ve 4 sütunluk bir şerit dominolarla 11 farklı biçimde kaplanabilir. @fig:tfm-opening içindeki resim bunları çiziyor. 3 satır ve $n$ sütunluk bir şeritte, $n = 0, 2, 4, \dots$ için sayılar $1, 3, 11, 41, 153, 571, \dots$ olur ve her biri, kendinden öncekinin dört katından ondan da önceki sayı çıkarılarak bulunur. Bu kural nereden geliyor ve hiçbir kuralın görünmediği 8 satırlık bir şerit için onu nasıl bulursunuz?
 
 ::: figure fig:tfm-opening {fig=d2-tfm-opening width=1.0}
 3 satır ve 4 sütunluk bir şeridin 11 domino döşemesi. Dik duran dominolar bir renkle, yatay duranlar başka bir renkle boyanmıştır. Her döşemede iki sütun arasındaki bir kesim bazı yatay dominoları keser ve kesimin örüntüsü, @sec:tfm-tilings kısmındaki transfer matrisinin bir durumudur.

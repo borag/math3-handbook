@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:smb-motzkin-first
 1. $HHH$, $HUD$, $UDH$ ve $UHD$.
 2. $\binom{6}{0} C_0 + \binom{6}{2} C_1 + \binom{6}{4} C_2 + \binom{6}{6} C_3 = 1 + 15 + 30 + 5 = 51$.
-3. 4 köşeli yol; kökün iki çocuğu olduğu ve bu çocuklardan solunun ya da sağının bir çocuğu olduğu ağaçlar; bir çocuklu ve o çocuğun iki çocuğu olan kök. Bunlar $4 = M_3$ ağaçtır.
+3. 4 köşeli yol; kökün iki çocuğu olduğu ve bu çocuklardan solunun ya da sağının bir çocuğu olduğu ağaçlar; tek çocuğu olan ve bu çocuğunun iki çocuğu bulunan kök. Bunlar $4 = M_3$ ağaçtır.
 :::
 
 ::: solution exr:smb-parts-one-two
@@ -81,7 +81,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:smb-mean-leaves
-1. $N(n, k) = N(n, n + 1 - k)$ olduğundan, $k$ yaprak sayısı ile $n + 1 - k$ aynı dağılımı vardır. Bu yüzden ortalamaları eşittir ve toplamları $n + 1$'dir.
+1. $N(n, k) = N(n, n + 1 - k)$ olduğundan, $k$ yaprak sayısı ile $n + 1 - k$ aynı dağılıma sahiptir. Bu yüzden ortalamaları eşittir ve toplamları $n + 1$'dir.
 2. Türev alınca $u = 1$ için $P_u = x + x P_u/(1 - P)^2$ bulunur. $1 - P = x/P$ ve $P^2 = P - x$ olduğundan bu, $P_u = x^2/(2x - P)$ olur. Şimdi $2x - P = \sqrt{1 - 4x} \, P$ olur, bu yüzden $P_u = x(1 - P)/\sqrt{1 - 4x} = x \bigl( 1/\sqrt{1 - 4x} + 1 \bigr)/2$. Bunun $x^{n+1}$'in katsayısı $\binom{2n}{n}/2$'dir ve $C_n$'ye bölünce $(n + 1)/2$ bulunur.
 :::
 
@@ -111,7 +111,7 @@ $C_{uu}(x, 1) = 2x^2 (1 - x)/(1 - 2x)^3$, bu yüzden $\mathbb{E} \bigl( \chi (\c
 :::
 
 ::: hint exr:smb-schroeder-paths
-Düzlemi $45°$ döndürün: $(1, 0)$, $(0, 1)$ ve $(1, 1)$ adımları $U$, $D$ ve $F$ olur. $k$ yukarı adımlı bir yolun $n - k$ yatay adımı vardır ve toplam $n + k$ adımı vardır. Değerler $1, 2, 6, 22, 90, 394, 1806, 8558, 41\,586$'dır.
+Düzlemi $45°$ döndürün: $(1, 0)$, $(0, 1)$ ve $(1, 1)$ adımları $U$, $D$ ve $F$ olur. $k$ yukarı adımlı bir yolun $n - k$ düz adımı vardır ve toplam $n + k$ adımı vardır. Değerler $1, 2, 6, 22, 90, 394, 1806, 8558, 41\,586$'dır.
 :::
 
 ::: hint exr:smb-otter-small

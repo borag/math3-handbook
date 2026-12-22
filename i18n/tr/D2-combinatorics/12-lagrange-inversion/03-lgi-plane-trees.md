@@ -104,7 +104,7 @@ $$ [x^n] \, T = \frac{1}{n} [w^{n-1}] \, (1 + w)^{mn} = \frac{1}{n} \binom{mn}{n
 @fig:lgi-fuss-catalan içindeki resim, üç iç düğümlü 12 üçlü ağacı gösterir.
 
 ::: figure fig:lgi-fuss-catalan {fig=d2-lgi-fuss-catalan width=1.0}
-Üç iç düğümlü $C^{(3)}_3 = 12$ üçlü ağaç. İç düğümler dolu, her ağacın 7 yaprağı ise içi boş çizilmiştir. Ağaçlar, diğer iki iç düğümü tutan kök alt ağaçlarına göre gruplanmıştır. İlk üç grupta ikisi de sol, orta ya da sağ alt ağaçtadır, son grupta ise iki farklı alt ağaçtadırlar. Her grubun kendi rengi vardır.
+Üç iç düğümlü $C^{(3)}_3 = 12$ üçlü ağaç. İç düğümler dolu, her ağacın 7 yaprağı ise içi boş çizilmiştir. Ağaçlar, kökün diğer iki iç düğümü içeren alt ağaçlarına göre gruplanmıştır. İlk üç grupta ikisi de sırasıyla sol, orta ya da sağ alt ağaçtadır, son grupta ise iki farklı alt ağaçtadırlar. Her grubun kendi rengi vardır.
 :::
 
 ## Düzgün rastgele bir düzlem ağacı

@@ -45,7 +45,7 @@ $\mathcal{A}$ ve $\mathcal{B}$, üreteç fonksiyonları $A(x)$ ve $B(x)$ olan s�
 :::
 
 ::: proof
-Toplamın $n$ büyüklüğündeki bir nesnesi, iki kopyadan birinin $n$ büyüklüğündeki bir nesnesidir. Bu yüzden bunlardan $a_n + b_n$ tane vardır ve bu sayı sonludur. $n$ büyüklüğündeki bir ikili, bir $0 \le k \le n$ için $k$ ve $n - k$ büyüklüklerindeki iki nesnenin ikilisidir. Bu yüzden bunlardan $\sum_{k=0}^{n} a_k b_{n-k}$ tane vardır. Bu, @eq:gf-convolution çarpma ilkesine göre $A(x) B(x)$ içindeki $x^n$'nin katsayısıdır. @eq:smb-class-gf dilinde,
+Toplamın $n$ büyüklüğündeki bir nesnesi, iki kopyadan birinin $n$ büyüklüğündeki bir nesnesidir. Bu yüzden bunlardan $a_n + b_n$ tane vardır ve bu sayı sonludur. $n$ büyüklüğündeki bir ikili, bir $0 \le k \le n$ için $k$ ve $n - k$ büyüklüklerindeki iki nesnenin ikilisidir. Bu yüzden bunlardan $\sum_{k=0}^{n} a_k b_{n-k}$ tane vardır. Bu, @eq:gf-convolution çarpma kuralına göre $A(x) B(x)$ içindeki $x^n$'nin katsayısıdır. @eq:smb-class-gf dilinde,
 $$ \sum_{(\alpha, \beta)} x^{\lvert \alpha \rvert + \lvert \beta \rvert} = \sum_{\alpha} x^{\lvert \alpha \rvert} \sum_{\beta} x^{\lvert \beta \rvert} = A(x) B(x) . $$
 :::
 

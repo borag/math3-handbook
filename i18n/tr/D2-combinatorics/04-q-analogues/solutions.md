@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:qan-binomial-theorem
 1. Çarpım $1 + (1 + q + q^2 + q^3) x + (q + q^2 + 2q^3 + q^4 + q^5) x^2 + (q^3 + q^4 + q^5 + q^6) x^3 + q^6 x^4$'tür. Bu, $\sum_k q^{\binom{k}{2}} \binom{4}{k}_q x^k$ toplamıdır.
 2. Yalnızca $S = \{1, 3\}$.
-3. Solda, $i_1 \le i_2$ ve $i_1 + i_2 = 3$ olan $q^i x$ çarpan çiftleri $(0, 3)$ ve $(1, 2)$'dir. Sağda $1/((1 - q)(1 - q^2))$, 3'ün parçaları 1 ve 2 olan bölüntülerini sayar. Bunlar $1 + 1 + 1$ ve $1 + 2$'dir. İki taraf da 2 verir.
+3. Solda, $i_1 \le i_2$ ve $i_1 + i_2 = 3$ olan $q^i x$ çarpan çiftleri $(0, 3)$ ve $(1, 2)$'dir. Sağda $1/((1 - q)(1 - q^2))$, 3'ün, her parçası 1 ya da 2 olan bölüntülerini sayar. Bunlar $1 + 1 + 1$ ve $1 + 2$'dir. İki taraf da 2 verir.
 :::
 
 ::: answer chk:qan-chains
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:qan-box-count
-En çok 3 parçalı ve her parçası en çok 3 olan 4'ün bölüntüleri $(3, 1)$, $(2, 2)$ ve $(2, 1, 1)$'dir. $\binom{6}{3}_q$ içinde $q^4$'ün katsayısı 3'tür. 3'ün bölüntüleri $(3)$, $(2, 1)$ ve $(1, 1, 1)$'dir ve üçü de sığar, bu yüzden $q^3$'ün katsayısı da 3'tür.
+4'ün, en çok 3 parçalı ve her parçası en çok 3 olan bölüntüleri $(3, 1)$, $(2, 2)$ ve $(2, 1, 1)$'dir. $\binom{6}{3}_q$ içinde $q^4$'ün katsayısı 3'tür. 3'ün bölüntüleri $(3)$, $(2, 1)$ ve $(1, 1, 1)$'dir ve üçü de sığar, bu yüzden $q^3$'ün katsayısı da 3'tür.
 :::
 
 ::: solution exr:qan-small-subspaces

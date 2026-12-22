@@ -17,7 +17,7 @@ $1 \le k \le n$ için $\operatorname{des}(w) = k - 1$ olan $w \in S_n$ permütas
 ::: lean def:pst-eulerian-number
 :::
 
-Yani $A_n(x) = \sum_{w \in S_n} x^{\operatorname{des}(w) + 1}$ olur; bu, $\operatorname{des} + 1$ istatistiğinin üreteç polinomudur. Bir birimlik kaydırma aşağıdaki özdeşlikleri daha sade yapar. Knuth'u izliyoruz [@knuth1998, Kısım 5.1.3]; başka kitaplar $\operatorname{des}(w) = k$ ile sayar ve indeksi kaydırır. $n = 3$ için $123$ permütasyonunun hiç inişi yoktur, $132$, $213$, $231$ ve $312$ permütasyonlarının birer inişi, $321$ permütasyonunun iki inişi vardır. Böylece $A(3, 1) = 1$, $A(3, 2) = 4$, $A(3, 3) = 1$ olur.
+Yani $A_n(x) = \sum_{w \in S_n} x^{\operatorname{des}(w) + 1}$ olur; bu, $\operatorname{des} + 1$ istatistiğinin üreteç polinomudur. Bir birimlik kaydırma aşağıdaki özdeşlikleri daha sade yapar. Knuth'u izliyoruz [@knuth1998, Kısım 5.1.3]; başka kitaplar $\operatorname{des}(w) = k$ ile sayar ve indisi kaydırır. $n = 3$ için $123$ permütasyonunun hiç inişi yoktur, $132$, $213$, $231$ ve $312$ permütasyonlarının birer inişi, $321$ permütasyonunun iki inişi vardır. Böylece $A(3, 1) = 1$, $A(3, 2) = 4$, $A(3, 3) = 1$ olur.
 
 ::: proposition prop:pst-eulerian-recurrence (Euleryen sayılar için indirgeme bağıntısı)
 $A(1, 1) = 1$ olur ve $n \ge 2$ ile $1 \le k \le n$ için şu bağıntı geçerlidir:

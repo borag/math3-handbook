@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İndirgeme bağıntısı $\mu(s, t)$ değerini $t$'nin altındaki değerlerden hesaplar. P. Hall, $[s, t]$ aralığına bir bütün olarak bakan bir formül buldu: $\mu(s, t)$, bu aralıktaki zincirlerin işaretleri sırayla değişen bir sayımıdır. Bölümün ikinci yarısı Bölüm 7'deki kolyelere döner. Bölenler üzerindeki Möbius ters çevirmesi, periyodik olmayan kolyeleri, Lyndon kelimelerini ve $\mathbb{F}_p$ üzerindeki indirgenemez polinomları sayar.
+İndirgeme bağıntısı $\mu(s, t)$ değerini $t$'nin altındaki değerlerden hesaplar. P. Hall, $[s, t]$ aralığına bir bütün olarak bakan bir formül buldu: $\mu(s, t)$, bu aralıktaki zincirlerin işaretleri sırayla değişen bir sayımıdır. Kısmın ikinci yarısı Bölüm 7'deki kolyelere döner. Bölenler üzerindeki Möbius ters çevirmesi, periyodik olmayan kolyeleri, Lyndon kelimelerini ve $\mathbb{F}_p$ üzerindeki indirgenemez polinomları sayar.
 
 ## Zincirler ve Möbius fonksiyonu
 
@@ -66,7 +66,7 @@ Bu sayı aynı zamanda $k$ harf üzerinde $n$ uzunluklu ilkel kolyelerin sayıs�
 $P(n)$, $n$ uzunluklu ilkel kelimelerin sayısı olsun. @lem:mob-primitive gereğince $k^n$ kelimenin her biri, uzunluğu $n$'yi bölen bir $d$ sayısı olan tek bir $u$ ilkel kelimesi için $u^{n/d}$ biçimindedir. Bu yüzden $k^n = \sum_{d \mid n} P(d)$ olur ve @eq:mob-classical, $P(n) = \sum_{d \mid n} \mu(n/d) \, k^d$ sonucunu verir. Lemma gereğince her ilkel kolye $n$ ilkel kelime içerir, dolayısıyla $P(n)/n$ ilkel kolye vardır. $n$ döndürme farklı olduğundan her birinin tek bir Lyndon kelimesi, yani en küçük üyesi vardır. $d \mapsto n/d$ değişikliği @eq:mob-lyndon sonucunu verir.
 :::
 
-$k = 2$ ve $n = 6$ için $M_2(6) = (64 - 8 - 4 + 2)/6 = 9$ olur. $n$ uzunluklu bir kolye, uzunluğu $n$'yi bölen $d$ olan bir ilkel $u$ kolyesinin $u^{n/d}$ sınıfıdır. Bu yüzden bütün kolyelerin sayısı $\sum_{d \mid n} M_k(d)$ olur; $k = 2$ ve $n = 6$ için bu $2 + 1 + 2 + 9 = 14$ eder; bu, @eq:smb-necklaces formülünün Euler phi fonksiyonuyla bulduğu sonuçtur.
+$k = 2$ ve $n = 6$ için $M_2(6) = (64 - 8 - 4 + 2)/6 = 9$ olur. $n$ uzunluklu bir kolye, $u$'nun kolyesi ilkel ve uzunluğu $n$'yi bölen bir $d$ sayısı olmak üzere $u^{n/d}$ kelimesinin sınıfıdır. Bu yüzden bütün kolyelerin sayısı $\sum_{d \mid n} M_k(d)$ olur; $k = 2$ ve $n = 6$ için bu $2 + 1 + 2 + 9 = 14$ eder; bu, @eq:smb-necklaces formülünün Euler phi fonksiyonuyla bulduğu sonuçtur.
 
 ## Duval algoritması
 
@@ -85,7 +85,7 @@ Lyndon kelimeleri bütün kelimeleri kurar. K.-T. Chen, R. H. Fox ve R. C. Lyndo
 10. çarpanları çıktı sırasıyla döndürün
 :::
 
-5 ile 7 arasındaki satırların döngüsünde $w_i \cdots w_{j-1}$ parçası, uzunluğu $j - k$ olan bir Lyndon kelimesinin kuvveti ve ardından o kelimenin bir önekidir. 8. satır Lyndon kelimesinin kopyalarını çıktı olarak verir, geri kalan yeniden okunur. Her harf sınırlı sayıda karşılaştırılır, bu yüzden algoritma $O(n)$ karşılaştırma kullanır. Bir kelime ancak ve ancak algoritma tek bir çarpan döndürüyorsa Lyndon kelimesidir. `examples/D2/poset` içindeki `LyndonWords` bu testle Lyndon kelimelerini listeler ve testi $k \le 3$ ve $n \le 10$ için @eq:mob-lyndon formülünü kontrol eder:
+Döngüde, yani 5., 6. ve 7. satırlarda, $w_i \cdots w_{j-1}$ parçası, uzunluğu $j - k$ olan bir Lyndon kelimesinin kuvveti ve ardından o kelimenin bir önekidir. 8. satır Lyndon kelimesinin kopyalarını çıktı olarak verir, geri kalan yeniden okunur. Her harf sınırlı sayıda karşılaştırılır, bu yüzden algoritma $O(n)$ karşılaştırma kullanır. Bir kelime ancak ve ancak algoritma tek bir çarpan döndürüyorsa Lyndon kelimesidir. `examples/D2/poset` içindeki `LyndonWords` bu testle Lyndon kelimelerini listeler ve testi $k \le 3$ ve $n \le 10$ için @eq:mob-lyndon formülünü kontrol eder:
 
 ```go file=examples/D2/poset/poset.go region=duval
 i := 0
@@ -117,7 +117,7 @@ $$ p^n = \sum_{d \mid n} d \, I_d \quad \text{ve} \quad I_n = \frac{1}{n} \sum_{
 :::
 
 ::: proof
-$\mathcal{I}$, boyut olarak derecenin alındığı monik indirgenemez polinomlar sınıfı olsun. Tek türlü çarpanlara ayırma gereğince monik polinomlar, $\mathcal{I}$ elemanlarının çoklu kümeleridir ve $n$ dereceli $p^n$ tane vardır. @thm:smb-multiset gereğince şu eşitlik vardır:
+$\mathcal{I}$, büyüklük olarak derecenin alındığı monik indirgenemez polinomlar sınıfı olsun. Tek türlü çarpanlara ayırma gereğince monik polinomlar, $\mathcal{I}$ elemanlarının çoklu kümeleridir ve $n$ dereceli $p^n$ tane vardır. @thm:smb-multiset gereğince şu eşitlik vardır:
 $$ \frac{1}{1 - p x} = \exp \Bigl( \sum_{m \ge 1} \frac{I(x^m)}{m} \Bigr) . $$
 @lem:smb-exp-log ile iki tarafın logaritmasını alın. Sol taraf $\sum_n p^n x^n / n$ verir ve sağ tarafta $x^n$'nin katsayısı $\sum_{d \mid n} I_d / (n/d)$ olur. $n$ ile çarparak $p^n = \sum_{d \mid n} d \, I_d$ bulunur. Sonra @eq:mob-classical, $n I_n = \sum_{d \mid n} \mu(n/d) \, p^d$ verir; bu da $n M_p(n)$'dir.
 

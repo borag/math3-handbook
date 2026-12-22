@@ -20,7 +20,7 @@ Her fonksiyonun baskın tekilliklerini ve katsayılarının asimptotik biçimini
 
 1. $\dfrac{1}{1 - 3x + 2x^2}$.
 2. $\dfrac{1 + x}{(1 - 2x)^3 (1 + 3x)}$.
-3. $\dfrac{1}{(1 - x)(1 - x^2)}$, yani parçaları 1 ve 2 olan bölüntüler. Kesin sayı olan $\lfloor n/2 \rfloor + 1$ ile karşılaştırın.
+3. $\dfrac{1}{(1 - x)(1 - x^2)}$, yani her parçası 1 ya da 2 olan bölüntüler. Kesin sayı olan $\lfloor n/2 \rfloor + 1$ ile karşılaştırın.
 :::
 
 ::: exercise exr:acf-factorial-bound {level=1}
@@ -98,7 +98,7 @@ $t_n$, $[n]$ kümesinin involüsyonlarının sayısı olsun ve $r$, $r + r^2 = n
 :::
 
 ::: exercise exr:acf-distinct-parts {level=3 compute=true}
-$q(n)$, $n$ sayısının farklı parçalı bölüntülerinin sayısı olsun ve serisi $Q(r) = \prod_m (1 + r^m)$ olsun.
+$q(n)$, $n$ sayısının parçaları birbirinden farklı olan bölüntülerinin sayısı olsun ve serisi $Q(r) = \prod_m (1 + r^m)$ olsun.
 
 1. $\log(1 + e^{-xt})$ ifadesi $x$'e göre azaldığından, $\sum_{k \ge 1} (-1)^{k+1}/k^2 = \pi^2/12$ eşitliğini kullanarak $\log Q(e^{-t}) \le \int_0^\infty \log(1 + e^{-xt}) \, dx = \pi^2/(12t)$ olduğunu gösterin.
 2. $q(n) \le e^{\pi\sqrt{n/3}}$ sonucunu çıkarın.

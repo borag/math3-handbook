@@ -27,12 +27,12 @@ devri vardır.
 :::
 
 ::: proof
-$A = (a_0 \, a_1 \cdots a_{j-1})$, $\sigma$'nın bir devri olsun ve indisler $j$ modülüne göre alınsın. $A$ içindeki bir ikili, $1 \le t \le j - 1$ için $\{a_i, a_{i+t}\}$ biçimindedir ve $\sigma$ onu $\{a_{i+1}, a_{i+1+t}\}$ ikilisine gönderir. Yani $\sigma$, devir boyunca $\min(t, j - t)$ uzaklığını korur. $t < j/2$ uzaklığındaki $j$ ikili, uzunluğu $j$ olan bir devir oluşturur ve böyle $\lfloor (j - 1)/2 \rfloor$ uzaklık vardır. $j$ çift ise $j/2$ uzaklığındaki $j/2$ ikili, uzunluğu $j/2$ olan bir devir oluşturur, çünkü $\sigma^{j/2}$ her birinin iki ucunu yer değiştirir.
+$A = (a_0 \, a_1 \cdots a_{j-1})$, $\sigma$'nın bir devri olsun ve indisler $j$ modülüne göre alınsın. $A$ içindeki bir ikili, $1 \le t \le j - 1$ için $\{a_i, a_{i+t}\}$ biçimindedir ve $\sigma$ onu $\{a_{i+1}, a_{i+1+t}\}$ ikilisine gönderir. Yani $\sigma$, devir boyunca $\min(t, j - t)$ uzaklığını korur. $t < j/2$ uzaklığındaki $j$ ikili, uzunluğu $j$ olan bir devir oluşturur ve böyle $\lfloor (j - 1)/2 \rfloor$ uzaklık vardır. $j$ çift ise $j/2$ uzaklığındaki $j/2$ ikili, uzunluğu $j/2$ olan bir devir oluşturur, çünkü $\sigma^{j/2}$ her birinin iki ucunun yerini değiştirir.
 
 $B$, uzunluğu $l$ olan ikinci bir devir olsun. $a \in A$ ve $b \in B$ için bir $\{a, b\}$ ikilisi, $\sigma^s$ altında ancak ve ancak $\sigma^s(a) = a$ ve $\sigma^s(b) = b$ ise kendisine döner, çünkü $\sigma^s(a)$ $A$ içinde kalır. Bu da $j \mid s$ ve $l \mid s$ demektir. Dolayısıyla ikilinin devrinin uzunluğu $\operatorname{lcm}(j, l)$'dir. Bu türden $j l$ ikili, $j l / \operatorname{lcm}(j, l) = \gcd(j, l)$ devir oluşturur. Devir çiftlerini sayın: uzunluğu $j$ olan iki devirden oluşan $\binom{m_j}{2}$ çift vardır ve her biri $j$ devir verir; uzunlukları $j < l$ olan çiftler ise $m_j m_l$ tanedir. Tek ve çift $j$ birlikte, her devrin içinde $\lfloor j/2 \rfloor$ devir verir.
 :::
 
-$n = 4$ için @eq:pol-s3-s4 içindeki $S_4$'ün beş devir tipi 6 ikiliyi şöyle hareket ettirir. Birim permütasyon $p_1^6$ verir. $(1\,2)$ transpozisyonu $\{1, 2\}$ ve $\{3, 4\}$ ikililerini sabit bırakır, öteki dört ikiliyi iki 2-devir hâlinde yer değiştirir. Ayrık iki transpozisyon da aynısını yapar. Bir 3-devir iki 3-devir verir, bir 4-devir ise bir 4-devir ve bir 2-devir verir. Böylece devir indeksi şudur:
+$n = 4$ için @eq:pol-s3-s4 içindeki $S_4$'ün beş devir tipi 6 ikiliyi şöyle hareket ettirir. Birim permütasyon $p_1^6$ verir. $(1\,2)$ transpozisyonu $\{1, 2\}$ ve $\{3, 4\}$ ikililerini sabit bırakır, öteki dört ikilinin yerlerini iki 2-devir hâlinde değiştirir. Ayrık iki transpozisyon da aynısını yapar. Bir 3-devir iki 3-devir verir, bir 4-devir ise bir 4-devir ve bir 2-devir verir. Böylece devir indeksi şudur:
 $$ Z(S_4^{(2)}) = \tfrac{1}{24} \bigl( p_1^6 + 9 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2 p_4 \bigr) . $$ {#eq:pol-pairs-4}
 
 ## Sayım
@@ -55,7 +55,7 @@ $$ 1 + y + 2 y^2 + 3 y^3 + 2 y^4 + y^5 + y^6 . $$
 İzomorfizma farkıyla 4 köşeli 11 çizge, ayrıt sayısına göre 0'dan 6'ya kadar sütunlar hâlinde. $1, 1, 2, 3, 2, 1, 1$ sütun büyüklükleri envanterin katsayılarıdır. 3 ayrıtlı çizgeler, yalıtılmış bir köşesi olan üçgen, yol ve yıldızdır; bunlar renklidir.
 :::
 
-@eq:pol-graph-count içindeki toplam, $n!$ permütasyondan çok daha az olan $n$ tam sayı bölüntüsü üzerinden alınır. @alg:pol-graph-count algoritması hesabın tamamıdır.
+@eq:pol-graph-count içindeki toplam, $n$ sayısının tam sayı bölüntüleri üzerinden alınır; bunların sayısı, permütasyonların sayısı olan $n!$'den çok daha azdır. @alg:pol-graph-count algoritması hesabın tamamıdır.
 
 ::: algorithm alg:pol-graph-count (Çizgeler, izomorfizma farkıyla)
 1. girdi: bir $n \ge 1$ sayısı
@@ -88,7 +88,7 @@ $g_n$'nin ilk değerleri şunlardır:
 $$ 1, 2, 4, 11, 34, 156, 1044, 12346, 274668, 12005168 \qquad (n = 1, \dots, 10) . $$
 @eq:pol-graph-count içindeki birim permütasyon terimi $2^{\binom{n}{2}}/n!$'dir ve toplamın büyük kısmını oluşturur. $n = 10$ için bu terim yaklaşık $9\,695\,870$, toplam ise $12\,005\,168$'dir ve $n$ büyüdükçe oran 1'e yakınsar [@harary1973]. Yani $n$ köşeli çizgelerin çoğunun birim permütasyondan başka simetrisi yoktur ve $n!$ adlandırmasının hepsi birbirinden farklıdır.
 
-Bir çizge, bağlantılı bileşenlerinin çoklu kümesidir ve iki çizge, ancak ve ancak bileşenlerinin çoklu kümeleri izomorfizma farkıyla aynıysa izomorftur. Dolayısıyla çizgeler, boyutu köşe sayısı olan bağlantılı çizgelerin $\operatorname{MSET}$'idir ve @thm:smb-multiset gereğince şu eşitlik elde edilir:
+Bir çizge, bağlantılı bileşenlerinin çoklu kümesidir ve iki çizge, ancak ve ancak bileşenlerinin çoklu kümeleri izomorfizma farkıyla aynıysa izomorftur. Dolayısıyla çizgeler, büyüklüğü köşe sayısı olan bağlantılı çizgelerin $\operatorname{MSET}$'idir ve @thm:smb-multiset gereğince şu eşitlik elde edilir:
 $$ 1 + \sum_{n \ge 1} g_n x^n = \prod_{n \ge 1} \frac{1}{(1 - x^n)^{c_n}} , $$
 burada $c_n$, bağlantılı çizgelerin izomorfizma farkıyla sayısıdır. Bölüm 7'deki köklü ağaçlarda olduğu gibi bu, her $c_n$ değerini $g_1, \dots, g_n$ ve önceki $c_j$ değerlerinden bulur. Değerler $1, 1, 2, 6, 21, 112, 853, 11\,117, 261\,080, 11\,716\,571$'dir. @fig:pol-graph-counts içindeki resim iki sayımı D1'deki etiketli sayımla karşılaştırır.
 
@@ -99,5 +99,5 @@ $n = 1, \dots, 10$ için $n$ köşeli çizgelerin izomorfizma farkıyla sayısı
 ::: check chk:pol-graphs
 1. $[5]$'in $(1\,2\,3)(4\,5)$ permütasyonunun ikililer üzerindeki devirlerini bulun.
 2. @eq:pol-pairs-4 eşitliğini kullanarak 4 köşeli ve 3 ayrıtlı çizgelerin sayısını bulun.
-3. $c_4$ değerini $g_1, \dots, g_4$ değerlerinden bulun ve 4 köşeli 6 bağlantılı çizgeyi sıralayın.
+3. $c_4$ değerini $g_1, \dots, g_4$ değerlerinden bulun ve 4 köşeli 6 bağlantılı çizgeyi listeleyin.
 :::

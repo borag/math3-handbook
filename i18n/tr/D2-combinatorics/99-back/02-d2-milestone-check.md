@@ -18,23 +18,23 @@ Bu kontrol kitabın dönüm noktasını sınar: bir kuvvet serisinin tersini Lag
 
 4. $w = 31524$ için $\operatorname{inv}(w)$ değerini, $L(w)$ Lehmer kodunu, iniş kümesini ve $\operatorname{maj}(w)$ değerini bulun. $[4]$ kümesinin kaç permütasyonunun tek bir inişi vardır ve kaç permütasyonunun tek bir aşımı vardır? $\operatorname{maj}(w) = 2$ olan kaç $w \in S_4$ vardır? Liste yapmayın, bir teorem kullanın.
 5. Gauss binom katsayısı $\binom{4}{2}_q$ değerini $q$ cinsinden bir polinom olarak hesaplayın. Katsayılarını bir kutudaki bölüntülerin sayısı olarak okuyun ve bu bölüntüleri listeleyin. Sonra $\mathbb{F}_2^4$ uzayının 2 boyutlu alt uzaylarının sayısını bulun.
-6. 7'nin ve 8'in farklı parçalı bölüntülerini listeleyin. Her durumda, çift sayıda parçası olanların sayısıyla tek sayıda parçası olanların sayısını karşılaştırın ve sonucu beşgen sayı teoremiyle açıklayın. Sonra $p(0), \dots, p(9) = 1, 1, 2, 3, 5, 7, 11, 15, 22, 30$ değerlerinden Euler'in indirgeme bağıntısıyla $p(10)$ değerini hesaplayın.
+6. 7'nin ve 8'in, parçaları birbirinden farklı olan bölüntülerini listeleyin. Her durumda, çift sayıda parçası olanların sayısıyla tek sayıda parçası olanların sayısını karşılaştırın ve sonucu beşgen sayı teoremiyle açıklayın. Sonra $p(0), \dots, p(9) = 1, 1, 2, 3, 5, 7, 11, 15, 22, 30$ değerlerinden Euler'in indirgeme bağıntısıyla $p(10)$ değerini hesaplayın.
 
 ## Üreteç fonksiyonlar
 
 7. $t_n$, $3 \times n$ boyutlu bir şeridin domino döşemelerinin sayısı olsun. $n$ tek ise neden $t_n = 0$ olur? $t_n = 4 t_{n-2} - t_{n-4}$ indirgeme bağıntısından $t_4$ ve $t_6$ değerlerini hesaplayın ve $m$ büyürken $t_{2m}$ dizisinin büyüme hızını bulun.
-8. Sembolik yöntemi kullanarak $n$'nin tek parçalı bileşimlerinin üreteç fonksiyonunu ve $n = 6$ için bunların sayısını bulun. Sonra $n$'nin bütün parçaları en çok 3 olan bölüntülerinin üreteç fonksiyonunu ve $n = 6$ için bunların sayısını bulun.
+8. Sembolik yöntemi kullanarak $n$'nin bütün parçaları tek sayı olan bileşimlerinin üreteç fonksiyonunu ve $n = 6$ için bunların sayısını bulun. Sonra $n$'nin bütün parçaları en çok 3 olan bölüntülerinin üreteç fonksiyonunu ve $n = 6$ için bunların sayısını bulun.
 9. $[n]$ kümesinin involüsyonlarının üstel üreteç fonksiyonunu ve $[5]$ kümesinin involüsyonlarının sayısını bulun. Sonra bütün etiketli çizgelerin serisinin logaritmasını kullanarak $[4]$ üzerindeki bağlantılı etiketli çizgelerin sayısını bulun.
 
 ## Sıra ve simetri
 
-10. Bölenlerin sıralamasında $\mu(1, 12)$ ve $\mu(1, 30)$ değerlerini, $\Pi_4$ bölüntü kafesinde de $\mu(\hat{0}, \hat{1})$ değerini bulun. Sonra Möbius ters çevirmesini kullanarak iki harfle yazılan, uzunluğu 6 olan Lyndon kelimelerini sayın.
+10. Bölenlerin sıralamasında $\mu(1, 12)$ ve $\mu(1, 30)$ değerlerini, $\Pi_4$ bölüntü kafesinde de $\mu(\hat{0}, \hat{1})$ değerini bulun. Sonra Möbius ters çevirmesini kullanarak iki harfli bir alfabe üzerindeki, uzunluğu 6 olan Lyndon kelimelerini sayın.
 11. 2 renkte 6 boncuklu kolyeleri sayın; bir çevirmeyle birbirinden elde edilen iki kolye aynı sayılır. Sonra yansımaya da izin verilen bilezikleri sayın.
 12. $S_4$ grubunun 6 köşe çiftine etkisinin devir indeksini yazın. Bunu kullanarak izomorfizma farkıyla 4 köşeli çizgelerin sayısını ve yine izomorfizma farkıyla 4 köşeli ve 3 ayrıtlı çizgelerin sayısını bulun.
 
 ## Asimptotik ve ters çevirme
 
-13. $n$'nin parçaları 1 ve 2 olan bileşimlerinin üreteç fonksiyonu $1/(1 - x - x^2)$ ifadesidir. Baskın kutbunu bulun ve bileşimlerin sayısı için bir asimptotik formül verin. Sonra $[4]$ kümesinin sıralı küme bölüntülerinin sayısı olan $a_4$ değerini $n! / \bigl(2 (\log 2)^{n+1}\bigr)$ tahminiyle karşılaştırın. Son olarak, $e^x$ için eyer noktası sınırını kullanarak $n! \ge (n/e)^n$ olduğunu ispatlayın.
+13. $n$'nin her parçası 1 ya da 2 olan bileşimlerinin üreteç fonksiyonu $1/(1 - x - x^2)$ ifadesidir. Baskın kutbunu bulun ve bileşimlerin sayısı için bir asimptotik formül verin. Sonra $[4]$ kümesinin sıralı küme bölüntülerinin sayısı olan $a_4$ değerini $n! / \bigl(2 (\log 2)^{n+1}\bigr)$ tahminiyle karşılaştırın. Son olarak, $e^x$ için eyer noktası sınırını kullanarak $n! \ge (n/e)^n$ olduğunu ispatlayın.
 14. $T(x) = x \, (1 + T(x))^3$ olsun. Lagrange ters çevirme formülünü kullanarak $[x^n] \, T$ ve $[x^3] \, T^2$ değerlerini bulun ve $[x^n] \, T$ değerinin neyi saydığını söyleyin. Sonra 3 çocuklu iki düğümü, 1 çocuklu bir düğümü olan ve çocuklu başka düğümü olmayan düzlem ağaçlarını sayın.
 15. $T = x e^T$ denklemini ve Lagrange ters çevirme formülünü kullanarak Cayley formülünü yeniden ispatlayın. Sonra $[5]$ üzerindeki 2 ağaçlı köklü ormanları ve $[6]$ üzerinde $1, \dots, 6$ köşelerinin dereceleri $3, 2, 2, 1, 1, 1$ olan ağaçları sayın.
 

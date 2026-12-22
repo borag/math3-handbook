@@ -48,7 +48,7 @@ $$ \prod_{i=0}^{k-1} \frac{p^n - p^i}{p^k - p^i} = \prod_{i=0}^{k-1} \frac{p^{n-
 Son adım pay ve paydayı $[n - k]_p!$ ile çarpar.
 :::
 
-$p = 2$ ve $n = 3$ için teorem $\binom{3}{1}_2 = 7$ doğru ve $\binom{3}{2}_2 = 7$ düzlem verir. @fig:qan-fano içindeki resim bunları çizer. Her $\{\mathbf{0}, \mathbf{v}\}$ doğrusu bir noktadır ve adı $\mathbf{v}$'dir. Her düzlem sıfırdan farklı üç vektör içerir ve üç noktadan geçen bir doğru ya da çember olarak çizilir. Bu resim [Fano düzlemi]{.idx}dir. Her iki nokta tek bir doğru üzerindedir ve her iki doğru tek bir noktada kesişir.
+$p = 2$ ve $n = 3$ için teorem $\binom{3}{1}_2 = 7$ doğru ve $\binom{3}{2}_2 = 7$ düzlem verir. @fig:qan-fano içindeki resim bunları çizer. Her $\{\mathbf{0}, \mathbf{v}\}$ doğrusu bir noktadır ve adı $\mathbf{v}$'dir. Her düzlem sıfırdan farklı üç vektör içerir ve üç noktadan geçen bir doğru ya da çember olarak çizilir. Bu resim [Fano düzlemi]{.idx}dir. Herhangi iki nokta tek bir doğru üzerinde birlikte bulunur ve herhangi iki doğru tek bir noktada kesişir.
 
 ::: figure fig:qan-fano {fig=d2-qan-fano width=0.7}
 $\mathbb{F}_2^3$'ün 1 boyutlu 7 alt uzayı nokta olarak, 2 boyutlu 7 alt uzayı da altı düz doğru ve renkli bir çember olarak gösteriliyor. 1 boyutlu alt uzay 2 boyutlu alt uzayın içinde olduğunda nokta doğru üzerindedir. Çember, $x_1 + x_2 + x_3 = 0$ düzlemidir.
@@ -60,7 +60,7 @@ $\mathbb{F}_2^3$'ün 1 boyutlu 7 alt uzayı nokta olarak, 2 boyutlu 7 alt uzayı
 
 $U$, $\mathbb{F}_p^n$'nin $k$ boyutlu bir alt uzayı olsun. $U$'nun bir tabanının vektörlerini $k \times n$ boyutlu bir $A$ matrisinin satırları olarak yazın. Satır uzayı $U$, rankı $k$'dir. $\mathbb{F}_p$ üzerinde satır indirgeme, $A$'yı indirgenmiş basamak biçiminde bir $R$ matrisine dönüştürür (@thm:rref-exists). Satır işlemleri satır uzayını değiştirmez. Dolayısıyla $R$, $k$ pivotlu, satır uzayı $U$ olan, indirgenmiş basamak biçiminde bir $k \times n$ matristir.
 
-$R$ matrisi yalnızca $U$'ya bağlıdır. $R'$ böyle ikinci bir matris olsun. $R$'yi $R'$'nün üstüne yığıp $2k$ satırlı bir $B$ matrisi oluşturun. $R'$'nün her satırı $U$ içindedir, yani $R$'nin satırlarının bir bileşimidir ve satır işlemleri onu sıfıra indirger. Bu yüzden $B$'nin indirgenmiş basamak biçimi, $k$ sıfır satırın üstünde $R$'dir. İki bloğu değiştirip $R$'nin satırlarını sıfırlayın: aynı $B$'nin indirgenmiş basamak biçimi, sıfır satırların üstünde $R'$ olarak da çıkar. İndirgenmiş basamak biçimi tektir (@thm:rref-unique), dolayısıyla $R' = R$'dir. Tersine, $k$ pivotlu indirgenmiş basamak biçimindeki her $k \times n$ matris, kendi satır uzayının matrisidir. Bu bir eşleme verir:
+$R$ matrisi yalnızca $U$'ya bağlıdır. $R'$ böyle ikinci bir matris olsun. $R$'yi $R'$'nün üstüne yığıp $2k$ satırlı bir $B$ matrisi oluşturun. $R'$'nün her satırı $U$ içindedir, yani $R$'nin satırlarının bir bileşimidir ve satır işlemleri onu sıfıra indirger. Bu yüzden $B$'nin indirgenmiş basamak biçimi, $k$ sıfır satırın üstünde $R$'dir. İki bloğun yerini değiştirip $R$'nin satırlarını sıfırlayın: aynı $B$'nin indirgenmiş basamak biçimi, sıfır satırların üstünde $R'$ olarak da çıkar. İndirgenmiş basamak biçimi tektir (@thm:rref-unique), dolayısıyla $R' = R$'dir. Tersine, $k$ pivotlu indirgenmiş basamak biçimindeki her $k \times n$ matris, kendi satır uzayının matrisidir. Bu bir eşleme verir:
 $$ \{\text{boyutu } k \text{ olan, şu uzayın alt uzayları: } \mathbb{F}_p^n\} \longleftrightarrow \{k \times n \text{ boyutlu, elemanları şu cisimde: } \mathbb{F}_p \text{, indirgenmiş basamak biçiminde ve pivot sayısı } k \text{ olan matrisler}\} . $$ {#eq:qan-rref-bijection}
 
 Şimdi bu matrisleri pivot sütunlarına, $c_1 < c_2 < \dots < c_k$ sütunlarına göre sınıflandırın. İndirgenmiş basamak biçimi elemanların çoğunu belirler. $i$. satırın $c_i$ sütununda bir 1 vardır, solunda sıfırlar vardır ve diğer pivot sütunlarında sıfırlar vardır. $i$. satırın geri kalan elemanları $c_i$'nin sağında, pivot içermeyen sütunlardadır. Bu elemanlar serbesttir: onların her seçimi, aynı pivotlara sahip indirgenmiş basamak biçiminde bir matris verir.
@@ -92,14 +92,14 @@ burada son eşitlik @thm:qan-partitions-in-box teoreminden gelir. İkinci ispat 
 ::: algorithm alg:qan-rref-enumerate (Alt uzayları basamak biçimlerine göre saymak)
 1. girdi: bir $p$ asalı ve $0 \le k \le n$ tam sayıları
 2. $\mathcal{R} \leftarrow \varnothing$, matrislerden oluşan bir küme
-3. $\mathbb{F}_p^n$ içinde $k$ farklı, sıfırdan farklı vektörden oluşan her $\{\mathbf{v}_1, \dots, \mathbf{v}_k\}$ kümesi için:
+3. $\mathbb{F}_p^n$ içinde sıfırdan ve birbirinden farklı $k$ vektörden oluşan her $\{\mathbf{v}_1, \dots, \mathbf{v}_k\}$ kümesi için:
 4. | $A \leftarrow$ satırları $\mathbf{v}_1, \dots, \mathbf{v}_k$ olan $k \times n$ matris
 5. | $R \leftarrow$ $A$'nın $\mathbb{F}_p$ üzerindeki indirgenmiş basamak biçimi
 6. | $R$'nin $k$ pivotu varsa: $R$'yi $\mathcal{R}$ kümesine ekleyin
 7. $|\mathcal{R}|$ değerini döndürün
 :::
 
-$k$ boyutlu her alt uzayın, $k$ farklı sıfırdan farklı vektörden oluşan bir tabanı vardır, dolayısıyla algoritma onu bulur. İki vektör kümesi ancak ve ancak aynı alt uzayı geriyorlarsa aynı $R$'yi verir. `examples/D2/qbinom` içindeki `CountSubspaces` programı algoritmayı çalıştırır. Programın satır indirgemesi bir pivota bölerken $p$ modülünde $a^{p-2}$ tersini kullanır. Fermat'nın küçük teoremi gereğince bu sayı gerçekten terstir.
+$k$ boyutlu her alt uzayın, sıfırdan ve birbirinden farklı $k$ vektörden oluşan bir tabanı vardır, dolayısıyla algoritma onu bulur. İki vektör kümesi ancak ve ancak aynı alt uzayı geriyorlarsa aynı $R$'yi verir. `examples/D2/qbinom` içindeki `CountSubspaces` programı algoritmayı çalıştırır. Programın satır indirgemesi bir pivota bölerken $p$ modülünde $a^{p-2}$ tersini kullanır. Fermat'nın küçük teoremi gereğince bu sayı gerçekten terstir.
 
 ```go file=examples/D2/qbinom/qbinom.go region=rref
 for c := 0; c < n && r < len(a); c++ {

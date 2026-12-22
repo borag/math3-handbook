@@ -16,4 +16,4 @@ Bölüm 5, bölüntülerin üreteç fonksiyonlarıyla devam eder: Durfee karesi,
 
 ## Başka kitaplar
 
-[@andrews1976, Bölüm 3], Gauss polinomlarını ve limitlerini birçok özdeşlikle birlikte işler. [@stanley2012, Bölüm 1], sonlu cisimler üzerindeki alt uzayları ve bayrakları sayar ve $q$-binom teoremini daha yüksek bir düzeyde ispatlar. [@kac2002], $q$-tam sayıları, Gauss katsayılarını ve $q$-binom teoremlerini, $q$ cinsinden türevler ve integrallerle bir kalkülüs olarak geliştirir.
+[@andrews1976, Bölüm 3], Gauss polinomlarını ve limitlerini birçok özdeşlikle birlikte işler. [@stanley2012, Bölüm 1], sonlu cisimler üzerindeki alt uzayları ve bayrakları sayar ve $q$-binom teoremini daha yüksek bir düzeyde ispatlar. [@kac2002], $q$-tam sayıları, Gauss katsayılarını ve $q$-binom teoremlerini, $q$ cinsinden türevler ve integrallerle bir analiz olarak geliştirir.

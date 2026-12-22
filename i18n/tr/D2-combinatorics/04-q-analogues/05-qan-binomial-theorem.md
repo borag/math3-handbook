@@ -33,10 +33,10 @@ $$ q^{\binom{k}{2}} \binom{n-1}{k}_q + q^{n-1} q^{\binom{k-1}{2}} \binom{n-1}{k-
 ::: proof
 İkinci ispat sayarak yapılır. Çarpımı açmak için her $1 + q^i x$ çarpanından ya 1 terimini ya da $q^i x$ terimini seçin. $S \subseteq \{0, 1, \dots, n - 1\}$, $q^i x$ seçtiğiniz $i$ değerlerinin kümesi olsun. Bu seçim $q^{\sum S} x^{|S|}$ terimini verir. Burada $\sum S$, $S$'nin elemanlarının toplamıdır. Yani $x^k$'nin katsayısı, $0$'dan $n - 1$'e kadar $k$ farklı sayıdan oluşan $S = \{s_1 < s_2 < \dots < s_k\}$ kümeleri üzerinden alınan şu toplamdır:
 $$ \sum_{S} q^{\sum S} , $$
- $\mu_i = s_i - (i - 1)$ koyun. $s_{i+1} \ge s_i + 1$ olduğundan bu sayılar $0 \le \mu_1 \le \mu_2 \le \dots \le \mu_k \le n - k$ eşitsizliklerini sağlar. Tersten okununca bunlar $k \times (n - k)$ kutusuna sığan bir bölüntü oluşturur ve böyle her bölüntü, $s_i = \mu_i + i - 1$ ile tek bir $S$'den gelir. $s_i$ sayılarının toplamı $|\mu| + (0 + 1 + \dots + (k - 1)) = |\mu| + \binom{k}{2}$'dir. Yani $x^k$'nin katsayısı, kutudaki bölüntüler üzerinden alınan $q^{|\mu|}$ toplamının $q^{\binom{k}{2}}$ katıdır. Bu toplam da @thm:qan-partitions-in-box gereğince $\binom{n}{k}_q$'dur.
+$\mu_i = s_i - (i - 1)$ koyun. $s_{i+1} \ge s_i + 1$ olduğundan bu sayılar $0 \le \mu_1 \le \mu_2 \le \dots \le \mu_k \le n - k$ eşitsizliklerini sağlar. Tersten okununca bunlar $k \times (n - k)$ kutusuna sığan bir bölüntü oluşturur ve böyle her bölüntü, $s_i = \mu_i + i - 1$ ile tek bir $S$'den gelir. $s_i$ sayılarının toplamı $|\mu| + (0 + 1 + \dots + (k - 1)) = |\mu| + \binom{k}{2}$'dir. Yani $x^k$'nin katsayısı, kutudaki bölüntüler üzerinden alınan $q^{|\mu|}$ toplamının $q^{\binom{k}{2}}$ katıdır. Bu toplam da @thm:qan-partitions-in-box gereğince $\binom{n}{k}_q$'dur.
 :::
 
-İkinci ispat, farklı parçalı bölüntüler hakkında bir önermedir. $k$ farklı sayıdan oluşan bir $S$ kümesi, parçalarından biri 0 olabilen, $k$ farklı parçalı bir bölüntüdür. Ondan $0, 1, \dots, k - 1$ merdivenini çıkarınca en çok $k$ parçalı bir bölüntü kalır. Aynı merdiveni, farklı parçalı bölüntülerin sayısının üreteç fonksiyonunun @eq:gf-distinct-product çarpımı olduğunu gösteren ispatta görmüştünüz.
+İkinci ispat, parçaları birbirinden farklı olan bölüntüler hakkında bir önermedir. $k$ farklı sayıdan oluşan bir $S$ kümesi, parçalarından biri 0 olabilen, $k$ parçalı ve parçaları birbirinden farklı bir bölüntüdür. Ondan $0, 1, \dots, k - 1$ merdivenini çıkarınca en çok $k$ parçalı bir bölüntü kalır. Aynı merdiveni, parçaları birbirinden farklı olan bölüntülerin sayısının üreteç fonksiyonunun @eq:gf-distinct-product çarpımı olduğunu gösteren ispatta görmüştünüz.
 
 @eq:qan-q-binomial çarpımının, çarpanların tersleri için ikinci bir sonlu biçimi vardır.
 
@@ -71,9 +71,9 @@ $k$ ve $m$ sabit olsun. $i < n$ için $1 + q^i x$ çarpanlarının çarpımında
 
 Her iki ispat da sağ tarafı bölüntüler olarak okur. @eq:qan-euler-all içinde $x^k q^m$'nin katsayısı, $m$'nin en çok $k$ parçalı bölüntülerinin sayısıdır; parçalar, $k$ sayıdan oluşan bir çoklu kümenin sıfırdan farklı elemanlarıdır. @eq:qan-euler-distinct içinde bu katsayı, toplamı $m$ olan ve $\ge 0$ olan $k$ farklı sayıdan oluşan kümelerin sayısıdır.
 
-Euler'in çarpımları, D1 Bölüm 7'deki üreteç fonksiyonları özel durum olarak içerir. @eq:qan-euler-distinct içinde $x = q$ koyun. Sol taraf, farklı parçalı bölüntülerin @eq:gf-distinct-product üreteç fonksiyonu olan $\prod_{i \ge 1} (1 + q^i)$ olur ve $\binom{k}{2} + k = \binom{k+1}{2}$ olduğundan şunu buluruz:
+Euler'in çarpımları, D1 Bölüm 7'deki üreteç fonksiyonları özel durum olarak içerir. @eq:qan-euler-distinct içinde $x = q$ koyun. Sol taraf, parçaları birbirinden farklı olan bölüntülerin @eq:gf-distinct-product üreteç fonksiyonu olan $\prod_{i \ge 1} (1 + q^i)$ olur ve $\binom{k}{2} + k = \binom{k+1}{2}$ olduğundan şunu buluruz:
 $$ \prod_{i \ge 1} (1 + q^i) = \sum_{k \ge 0} \frac{q^{\binom{k+1}{2}}}{(1 - q)(1 - q^2) \cdots (1 - q^k)} . $$ {#eq:qan-distinct-by-parts}
-$k$ indisli terim, tam $k$ tane farklı parçası olan bölüntüleri sayar: $\binom{k+1}{2}$ hücreli $k, k - 1, \dots, 1$ merdivenini çıkarın, en çok $k$ parçalı bir bölüntü kalır. Aynı biçimde @eq:qan-euler-all içinde $x = q$ koymak şunu verir:
+$k$ indisli terim, tam $k$ parçalı ve parçaları birbirinden farklı olan bölüntüleri sayar: $\binom{k+1}{2}$ hücreli $k, k - 1, \dots, 1$ merdivenini çıkarın, en çok $k$ parçalı bir bölüntü kalır. Aynı biçimde @eq:qan-euler-all içinde $x = q$ koymak şunu verir:
 $$ \prod_{i \ge 1} \frac{1}{1 - q^i} = \sum_{k \ge 0} \frac{q^k}{(1 - q)(1 - q^2) \cdots (1 - q^k)} , $$ {#eq:qan-all-by-parts}
 yani Euler'in @eq:gf-euler-product çarpımının parça sayısına göre ayrılmış hâli. Bu iki yerine koyma geçerlidir, çünkü $x^k$ terimi $q^k$ olur ve $q$'nun her kuvvetine yalnızca sonlu sayıda terim katkı yapar. Bölüm 5 bu türden özdeşliklerle ve Euler'in beşgen sayı teoremiyle devam eder.
 

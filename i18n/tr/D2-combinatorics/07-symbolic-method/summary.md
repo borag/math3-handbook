@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 - Kombinatoryal sınıf, her büyüklükte yalnızca sonlu sayıda nesne bulunan, büyüklüğü olan nesnelerin kümesidir. Üreteç fonksiyonu, nesneleri üzerinden $x^{\lvert \alpha \rvert}$ terimlerinin toplamıdır.
-- Kabul edilebilir yapı, parçalarının sayım dizilerini sonucun sayım dizisine dönüştürür. Sınıfların toplamı ve çarpımı, serilerinin toplamı ve çarpımı olur.
-- $\mathcal{B}$ sınıfının nesnelerinden oluşan diziler, büyüklüğü 0 olan nesne içermiyorsa $1/(1 - B(x))$ serisine sahiptir. Parçaları $S$ kümesinden gelen $n$ sayısının bileşimlerinin serisi $1/(1 - \sum_{s \in S} x^s)$'dir ve $n \ge 1$ için $2^{n-1}$ bileşim vardır.
+- Kabul edilebilir yapı, parçalarının sayma dizilerini sonucun sayma dizisine dönüştürür. Sınıfların toplamı ve çarpımı, serilerinin toplamı ve çarpımı olur.
+- Büyüklüğü 0 olan nesnesi bulunmayan bir $\mathcal{B}$ sınıfının nesnelerinden oluşan dizilerin serisi $1/(1 - B(x))$'dir. $n$ sayısının, parçaları $S$ kümesinden gelen bileşimlerinin serisi $1/(1 - \sum_{s \in S} x^s)$'dir ve $n \ge 1$ için $2^{n-1}$ bileşim vardır.
 - Çoklu kümelerin serisi $\prod_n (1 - x^n)^{-b_n}$'dir. Bu seri, Pólya üstelidir: $\exp \sum_k B(x^k)/k$. Katsayıları $n a_n = \sum_k c_k a_{n-k}$ indirgeme bağıntısını sağlar ve burada $c_k = \sum_{d \mid k} d \, b_d$'dir.
 - Farklı nesnelerden oluşan kümelerin serisi $\prod_n (1 + x^n)^{b_n}$'dir. Devirlerin serisi ise $\sum_k \frac{\varphi(k)}{k} \log \frac{1}{1 - B(x^k)}$'dır ve bu seri kolyeleri sayar.
 - Özyinelemeli bir tanım, seri için bir denklem verir ve bu denklemin kuvvet serisi olan tek bir çözümü vardır. Motzkin sayıları $M = 1 + xM + x^2 M^2$ denklemini, büyük Schröder sayıları $R = 1 + xR + xR^2$ denklemini sağlar.
@@ -23,4 +23,4 @@ reviewed_by: ""
 | $\operatorname{SEQ}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu dizilerin SEQ(B) sınıfı | @sec:smb-sequence |
 | $\operatorname{MSET}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu çoklu kümelerin MSET(B) sınıfı | @sec:smb-multiset |
 | $\operatorname{PSET}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu kümelerin PSET(B) sınıfı | @sec:smb-multiset |
-| $\operatorname{CYC}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan dönme farkıyla belirlenen boş olmayan dizilerin CYC(B) sınıfı | @sec:smb-multiset |
+| $\operatorname{CYC}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan ve dönme farkıyla belirlenen, boş olmayan dizilerin CYC(B) sınıfı | @sec:smb-multiset |

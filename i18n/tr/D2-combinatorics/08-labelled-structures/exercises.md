@@ -65,7 +65,7 @@ $a_n$, $[n]$ kümesinin sıralı küme bölüntülerinin sayısı olsun; bunlar�
 
 ::: exercise exr:lbl-rooted-forests {level=2 lean=true}
 1. $[2]$ ve $[3]$ üzerindeki köklü ormanları listeleyin ve bunların $(n + 1)^{n-1}$ tane olduğunu kontrol edin.
-2. $[n]$ üzerindeki köklü ormanlardan, kökü $n + 1$ olan $[n + 1]$ üzerindeki köklü ağaçlara giden eşlemeyi tanımlayın ve kökü herhangi bir köşe olan, $[n + 1]$ üzerindeki köklü ağaçların neden bunların $n + 1$ katı olduğunu açıklayın.
+2. $[n]$ üzerindeki köklü ormanlardan, $[n + 1]$ üzerindeki, kökü $n + 1$ olan köklü ağaçlara giden eşlemeyi tanımlayın ve $[n + 1]$ üzerindeki, kökü herhangi bir köşe olan köklü ağaçların sayısının neden bunların sayısının $n + 1$ katı olduğunu açıklayın.
 :::
 
 ::: exercise exr:lbl-even-cycles {level=2}
@@ -73,7 +73,7 @@ $b_n$, $[n]$ kümesinin bütün devirlerinin uzunluğu çift olan permütasyonla
 
 1. Bunların $B$ serisinin $(1 - x^2) B' = x B$ ve $B^2 = 1/(1 - x^2)$ eşitliklerini sağladığını gösterin.
 2. $b_{2m} = \bigl( 1 \cdot 3 \cdots (2m - 1) \bigr)^2$ olduğunu ve tek $n$ için $b_n = 0$ olduğunu çıkarın.
-3. @eq:lbl-odd-cycles ile karşılaştırın: çift $n$ için yalnızca çift uzunluklu devirleri olan permütasyonlar, yalnızca tek uzunluklu devirleri olanlar kadardır. Bunu $n = 4$ için listeleyerek kontrol edin.
+3. @eq:lbl-odd-cycles ile karşılaştırın: çift $n$ için bütün devirlerinin uzunluğu çift olan permütasyonlar ile bütün devirlerinin uzunluğu tek sayı olan permütasyonlar eşit sayıdadır. Bunu $n = 4$ için listeleyerek kontrol edin.
 :::
 
 ::: exercise exr:lbl-exp-formula-proof {level=3}
@@ -110,8 +110,8 @@ $c_n$, $[n]$ kümesinin bağlantılı dönüşümlerinin sayısı olsun.
 D. André'nin alterne permütasyonların serisini bulduğu [@andre1879] çalışmasını okuyun.
 
 1. Notta seri için verilen denklemi bulun ve @thm:lbl-andre ispatıyla karşılaştırın.
-2. $[n]$ üzerinde azalan ikili ağaç, etiketleri kökten başlayan her yol boyunca azaldığı bir ikili ağaçtır. En büyük etiketten ayırmayı kullanarak $[n]$ kümesinin permütasyonlarından bu ağaçlara giden bir eşleme verin.
-3. $n$ tek olsun. $[n]$ üzerindeki yukarı-aşağı permütasyonların, her köşesinin 0 ya da 2 çocuğu olan ağaçlara karşılık geldiğini gösterin. Kökünün sol alt ağacında 3 köşe bulunan, $[5]$ üzerindeki 8 tane böyle ağacı çizin.
+2. $[n]$ üzerinde azalan ikili ağaç, etiketleri kökten başlayan her yol boyunca azalan bir ikili ağaçtır. En büyük etiketten ayırmayı kullanarak $[n]$ kümesinin permütasyonlarından bu ağaçlara giden bir eşleme verin.
+3. $n$ tek sayı olsun. $[n]$ üzerindeki yukarı-aşağı permütasyonların, her köşesinin 0 ya da 2 çocuğu olan ağaçlara karşılık geldiğini gösterin. Kökünün sol alt ağacında 3 köşe bulunan, $[5]$ üzerindeki 8 tane böyle ağacı çizin.
 :::
 
 ::: exercise exr:lbl-riddell {level=4 source=riddell1953}
@@ -133,6 +133,6 @@ E. N. Gilbert'in etiketli köşeler üzerindeki bağlantılı çizgeleri çizgi 
 A. Joyal'in yapı türünü tanımladığı [@joyal1981] çalışmasının ilk kısmını okuyun.
 
 1. Tanımı ifade edin ve @sec:lbl-classes içindeki yeniden etiketlemenin, yapıların eşlemeler boyunca taşınması olduğunu açıklayın.
-2. Bir türün türevi, yapılarını fazladan bir noktası olan bir küme üzerine koyar. Serisinin, serinin türevi olduğunu gösterin.
+2. Bir türün türevi, yapılarını fazladan bir noktası olan bir küme üzerine koyar. Türevin serisinin, türün serisinin türevi olduğunu gösterin.
 3. Devirlerin türevinin diziler olduğunu, serisinin $\bigl( \log \frac{1}{1 - x} \bigr)' = \frac{1}{1 - x}$ olduğunu gösterin ve bunu devri fazladan noktada keserek açıklayın.
 :::

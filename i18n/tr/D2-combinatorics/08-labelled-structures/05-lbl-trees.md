@@ -52,9 +52,9 @@ $[12]$ kümesinin bir dönüşümünün fonksiyon çizgesi. İki bileşeni vard�
 :::
 
 ::: theorem thm:lbl-mappings (Dönüşümler)
-$\mathcal{M}$, $m_n = n^n$ olan dönüşümlerin sınıfı olsun. O zaman $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$ ve
+$\mathcal{M}$ dönüşümlerin sınıfı olsun; burada $m_n = n^n$. O zaman $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$ ve
 $$ M(x) = \sum_{n \ge 0} n^n \frac{x^n}{n!} = \frac{1}{1 - T(x)} . $$ {#eq:lbl-mappings}
-Fonksiyon çizgesi yönsüz bir çizge olarak bağlantılı olan bağlantılı dönüşümlerin serisi $\log \frac{1}{1 - T(x)}$'tir.
+Bağlantılı dönüşümlerin, yani fonksiyon çizgesi yönsüz bir çizge olarak bağlantılı olanların serisi $\log \frac{1}{1 - T(x)}$'tir.
 :::
 
 ::: proof

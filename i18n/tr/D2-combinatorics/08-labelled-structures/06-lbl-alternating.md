@@ -88,10 +88,10 @@ $1 \le k \le n$ olsun ve $w$, $w_1 = k + 1$ olan bir aşağı-yukarı permütasy
 Son iddialar için: $[n + 1]$ kümesinin $n + 1$ ile başlayan bir aşağı-yukarı permütasyonu, $n + 1$ ve onu izleyen, $[n]$ kümesinin bir yukarı-aşağı permütasyonudur, bu yüzden $T(n, n) = E_n$. $k$ üzerinden toplam, $[n + 1]$ kümesinin bütün aşağı-yukarı permütasyonlarını sayar ve bunlar $E_{n+1}$ tanedir.
 :::
 
-@eq:lbl-boustrophedon eşitliğinde $n$. satır soldan sağa kurulur ve her adım, $n - 1$. satırın sağdan sola okunan bir elemanını ekler. Yani @fig:lbl-boustrophedon içindeki resimde görüldüğü gibi satırlar, satırların sırayla soldan sağa ve sağdan sola gittiği eski yazı biçimi [boustrophedon]{.idx} gibi okunur.
+@eq:lbl-boustrophedon eşitliğinde $n$. satır soldan sağa kurulur ve her adım, $n - 1$. satırın sağdan sola okunan bir elemanını ekler. Yani @fig:lbl-boustrophedon içindeki resimde görüldüğü gibi satırlar, eski bir yazı biçimi olan [boustrophedon]{.idx} gibi okunur; bu yazıda satırlar dönüşümlü olarak bir soldan sağa, bir sağdan sola gider.
 
 ::: figure fig:lbl-boustrophedon {fig=d2-lbl-boustrophedon width=0.85}
-$n \le 6$ için boustrophedon üçgeni; çift satırlar soldan sağa, tek satırlar sağdan sola yazılmıştır. İlk satırdan sonraki her satır 0 ile başlar ve sonraki her eleman, satırında kendinden önceki eleman ile aynı yandaki üst elemanın toplamıdır. Oklar elemanların sırasını gösterir ve her satırın renkli son elemanı $E_n$'dir.
+$n \le 6$ için boustrophedon üçgeni; çift numaralı satırlar soldan sağa, tek numaralı satırlar sağdan sola yazılmıştır. İlk satırdan sonraki her satır 0 ile başlar ve sonraki her eleman, satırında kendinden önceki eleman ile aynı yandaki üst elemanın toplamıdır. Oklar elemanların sırasını gösterir ve her satırın renkli son elemanı $E_n$'dir.
 :::
 
 ::: algorithm alg:lbl-boustrophedon (Boustrophedon)

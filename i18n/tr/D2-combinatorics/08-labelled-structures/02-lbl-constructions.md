@@ -20,7 +20,7 @@ $\mathcal{A}$ ve $\mathcal{B}$ etiketli sınıflar olsun ve $\alpha \in \mathcal
 $\alpha$ ile $\beta$'nın bir etiketli çarpımı $[k + m]$ üzerinde bir nesnedir, bu yüzden $\mathcal{A} \star \mathcal{B}$ bir etiketli sınıftır. @fig:lbl-relabel, büyüklüğü 3 olan bir devirli permütasyon ile büyüklüğü 2 olan bir ayrıtın çarpımlarından birini gösteriyor.
 
 ::: figure fig:lbl-relabel {fig=d2-lbl-relabel width=0.9}
-Bir etiketli çarpım. Solda, her biri kendi renginde, $[3]$ üzerinde bir devir ve $[2]$ üzerinde bir ayrıt var. $\{2, 4, 5\}$ etiketleri devire, $\{1, 3\}$ etiketleri ayrıta gider ve her parçada sıra korunur. Sağda çarpım, yani $[5]$ üzerinde bir nesne var. Devrin kümesini seçmenin öteki 9 yolu öteki 9 çarpımı verir.
+Bir etiketli çarpım. Solda, her biri kendi renginde, $[3]$ üzerinde bir devir ve $[2]$ üzerinde bir ayrıt var. $\{2, 4, 5\}$ etiketleri devre, $\{1, 3\}$ etiketleri ayrıta gider ve her parçada sıra korunur. Sağda çarpım, yani $[5]$ üzerinde bir nesne var. Devrin kümesini seçmenin öteki 9 yolu öteki 9 çarpımı verir.
 :::
 
 ::: theorem thm:lbl-product (Etiketli çarpım)

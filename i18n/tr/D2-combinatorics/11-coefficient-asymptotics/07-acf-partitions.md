@@ -58,7 +58,7 @@ Aynı adımlar birçok çarpım için işe yarar. Farklı parçalı bölüntüle
 
 ::: algorithm alg:acf-compare (Kesin değerlere karşı asimptotik biçimler)
 1. girdi: kesin tam sayılardan oluşan bir $a_n$ dizisi ve asimptotik biçiminin logaritması olan bir $\ell(n)$ fonksiyonu
-2. bir boyut listesindeki her $n$ için:
+2. bir büyüklük listesindeki her $n$ için:
 3. | $\lambda \gets \log a_n$, $a_n$ tam sayısının bitlerinden
 4. | $n$ değerini ve $\exp\bigl(\ell(n) - \lambda\bigr)$ değerini, yani biçimin $a_n$'ye oranını yazdırın
 :::

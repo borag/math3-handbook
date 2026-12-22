@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: exercise exr:mob-pi4 {level=1 compute=true}
 1. $\Pi_4$ içinde $0, 1, 2, 3$ rankındaki eleman sayılarının $1, 6, 7, 1$ olduğunu kontrol edin.
 2. @fig:mob-opening içindeki $\mu(\hat{0}, \sigma)$ değerlerini @eq:mob-partition-mu ile kontrol edin ve her rankın değerlerinin toplamının $(-1)^{4-k} c(4, k)$ olduğunu kontrol edin.
-3. `examples/D2/poset` içindeki `Partitions` ve `Mobius` programlarını $n = 5$ ve $n = 6$ için çalıştırın ve $\mu(\hat{0}, \hat{1})$ değerini @thm:mob-partition-lattice ile karşılaştırın.
+3. `examples/D2/poset` içindeki `Partitions` ve `Mobius` fonksiyonlarını $n = 5$ ve $n = 6$ için çalıştırın ve $\mu(\hat{0}, \hat{1})$ değerini @thm:mob-partition-lattice ile karşılaştırın.
 :::
 
 ::: exercise exr:mob-mirsky {level=2}
@@ -63,7 +63,7 @@ $A_1, \dots, A_n$, sonlu bir $U$ kümesinin alt kümeleri olsun ve $S_j$, büyü
 ::: exercise exr:mob-lyndon-six {level=2 compute=true}
 1. Uzunluğu 6 olan 9 ikili Lyndon kelimesini listeleyin.
 2. $0110100110010110$ kelimesinin Lyndon çarpanlarına ayrılışını @alg:mob-duval ile bulun.
-3. `examples/D2/poset` içindeki `LyndonWords` programını $k = 3$ ve $n \le 8$ için çalıştırın ve sayıları @eq:mob-lyndon ile karşılaştırın.
+3. `examples/D2/poset` içindeki `LyndonWords` fonksiyonunu $k = 3$ ve $n \le 8$ için çalıştırın ve sayıları @eq:mob-lyndon ile karşılaştırın.
 :::
 
 ::: exercise exr:mob-zeta-chains {level=2}
@@ -99,9 +99,9 @@ $m_k = \mu(\{\mathbf{0}\}, \mathbb{F}_p^k)$ olsun.
 ::: exercise exr:mob-forests {level=3 compute=true}
 Döngüsü olmayan bir çizgeye orman denir. $[n]$ üzerindeki orman sayıları $n = 1, 2, 3, 4$ için $1, 2, 7, 38$'dir.
 
-1. @prop:mob-connected-graphs ispatındaki argümanın, $[n]$ üzerindeki ağaç sayısını, $\mu(\tau, \hat{1})$ sayısı ile $\tau$'nun bloklarının orman sayılarının çarpımının çarpımlarının $\tau$ üzerinden toplamı olarak verdiğini açıklayın.
+1. @prop:mob-connected-graphs ispatındaki argümanın $[n]$ üzerindeki ağaç sayısını neden şu toplam olarak verdiğini açıklayın: her $\tau$ için $\mu(\tau, \hat{1})$, $\tau$'nun bloklarının orman sayılarının çarpımıyla çarpılır ve sonuçlar toplanır.
 2. $[4]$ üzerindeki ağaç sayısını bu yolla hesaplayın ve Cayley formülüyle karşılaştırın.
-3. `examples/D2/poset` içindeki `ConnectedByInversion` programını $n \le 6$ için çalıştırın ve onu, $1, 2, 7, 38, 291, 2932$ orman sayılarından ağaçları sayacak biçimde değiştirin.
+3. `examples/D2/poset` içindeki `ConnectedByInversion` fonksiyonunu $n \le 6$ için çalıştırın ve onu, $1, 2, 7, 38, 291, 2932$ orman sayılarından ağaçları sayacak biçimde değiştirin.
 :::
 
 ::: exercise exr:mob-weisner {level=4 source=weisner1935}
@@ -118,11 +118,11 @@ P. Hall, sonlu bir grubu üreten eleman demetlerini, grubun alt grupları üzeri
 1. $f(W)$, germesi $W$ olan $(\mathbf{v}_1, \dots, \mathbf{v}_s)$ vektör demetlerinin sayısı olsun. $\sum_{Z \subseteq W} f(Z) = p^{s \dim W}$ olduğunu gösterin.
 2. $f(V) = \sum_{j=0}^{k} (-1)^{k-j} p^{\binom{k-j}{2}} \binom{k}{j}_p \, p^{sj}$ olduğunu çıkarın.
 3. $f(V) = (p^s - 1)(p^s - p) \cdots (p^s - p^{k-1})$ olduğunu doğrudan gösterin ve iki formülü $p = 2$, $k = 2$ ve $s = 3$ için kontrol edin.
-4. Alt uzayların yerine $n$'nin bölenlerini alarak $k \in [n]$ içinde $\gcd(k, n) = 1$ olan $k$ sayısının $\sum_{d \mid n} \mu(n/d) \, d$ olduğunu gösterin.
+4. Alt uzayların yerine $n$'nin bölenlerini alarak $\gcd(k, n) = 1$ olan $k \in [n]$ sayılarının kaç tane olduğunun $\sum_{d \mid n} \mu(n/d) \, d$ ile verildiğini gösterin.
 :::
 
 ::: exercise exr:mob-rota-chromatic {level=4 source=rota1964}
-G.-C. Rota, bir çizgenin kromatik polinomunu yazmak için Möbius fonksiyonunu kullandı. $G$, $[n]$ üzerinde bir çizge olsun. $G$'nin $x$ renkle bir uygun boyaması, her ayrıtın iki ucuna farklı renk veren bir $h : [n] \to [x]$ dönüşümüdür ve [kromatik polinom]{.idx} $P_G(x)$ bu dönüşümleri sayar. $G$'nin bağ kafesi $L_G$, blokları $G$'nin bağlantılı bir alt çizgesini geren $\sigma \in \Pi_n$ bölüntülerinin, inceltme ile sıralanmış kümesidir.
+G.-C. Rota, bir çizgenin kromatik polinomunu yazmak için Möbius fonksiyonunu kullandı. $G$, $[n]$ üzerinde bir çizge olsun. $G$'nin $x$ renkle bir uygun boyaması, her ayrıtın iki ucuna farklı renk veren bir $h : [n] \to [x]$ dönüşümüdür ve [kromatik polinom]{.idx} $P_G(x)$ bu dönüşümleri sayar. $G$'nin bağ kafesi $L_G$, her bloğu $G$'nin bağlantılı bir alt çizgesini geren $\sigma \in \Pi_n$ bölüntülerinin, inceltme ile sıralanmış kümesidir.
 
 1. Bir $h : [n] \to [x]$ dönüşümü için $\kappa(h)$, $G$'nin $h(u) = h(v)$ olan $uv$ ayrıtlarından oluşan çizgenin bileşenlerine karşılık gelen bölüntü olsun. $\kappa(h) \in L_G$ olduğunu ve ancak ve ancak $h$, $\sigma$'nın blokları üzerinde sabitse $\kappa(h) \ge \sigma$ olduğunu gösterin.
 2. $P_G(x)$ polinomunun $\sum_{\sigma \in L_G} \mu_{L_G}(\hat{0}, \sigma) \, x^{\lvert \sigma \rvert}$ olduğunu ispatlayın.
@@ -135,7 +135,7 @@ $$ \mu(\hat{0}, \hat{1}) = \sum \mu(\hat{0}, y) \, \zeta(y, z) \, \mu(z, \hat{1}
 burada toplam, $y$ ile $z$'nin ikisinin de $a$'nın tümleyeni olduğu $(y, z)$ ikilileri üzerindendir.
 
 1. Formülü $B_3$ içinde $a = \{1\}$ için kontrol edin.
-2. Bir elemanın tümleyeni yoksa $\mu(\hat{0}, \hat{1}) = 0$ olduğunu çıkarın.
+2. Tümleyeni olmayan en az bir eleman varsa $\mu(\hat{0}, \hat{1}) = 0$ olduğunu çıkarın.
 3. $p^2 \mid n$ iken $D_n$ içinde $p$ elemanının tümleyeni olmadığını gösterin ve @thm:mob-divisor ile karşılaştırın.
 4. $\Pi_3$ içinde her elemanın bir tümleyeni olduğunu gösterin ve formülü $a = \{1, 2\} \{3\}$ ile kontrol edin.
 :::

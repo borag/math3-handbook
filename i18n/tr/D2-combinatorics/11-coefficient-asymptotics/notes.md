@@ -22,4 +22,4 @@ Bölüm 12, $T = x \, \phi(T)$ gibi denklemleri çözen serilerin katsayıların
 
 ## Başka kitaplar
 
-P. Flajolet ve R. Sedgewick [@flajolet2009, Bölüm IV ile VIII arası], bütün bölüm için standart kaynaktır. Çok daha fazla örnek, transfer teoremlerinin ve Hayman teoreminin tam ispatları burada yer alır. H. S. Wilf [@wilf2006, Bölüm 5], katsayıların asimptotiğine kısa ve okunaklı bir giriştir. N. G. de Bruijn [@debruijn1958], eyer noktası yöntemini ve ona yakın yöntemleri derinlemesine ele alır.
+P. Flajolet ve R. Sedgewick [@flajolet2009, Bölüm IV-VIII], bütün bölüm için standart kaynaktır. Çok daha fazla örnek, transfer teoremlerinin ve Hayman teoreminin tam ispatları burada yer alır. H. S. Wilf [@wilf2006, Bölüm 5], katsayıların asimptotiğine kısa ve okunaklı bir giriştir. N. G. de Bruijn [@debruijn1958], eyer noktası yöntemini ve ona yakın yöntemleri derinlemesine ele alır.

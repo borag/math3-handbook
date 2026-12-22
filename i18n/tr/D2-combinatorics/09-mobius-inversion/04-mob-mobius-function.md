@@ -49,7 +49,7 @@ Sonlu bir kısmi sıralı küme için indirgeme bağıntısı bir algoritmadır.
 6. $\mu(s_i, s_j)$ değerlerini döndürün
 :::
 
-Algoritma en çok $N^3$ karşılaştırma ve toplama kullanır. `examples/D2/poset` içinde bir kısmi sıralı küme, elemanları böyle bir listede olan, $s \le t$ bağıntısının matrisidir ve döngü şöyle okunur:
+Algoritma en çok $N^3$ karşılaştırma ve toplama kullanır. `examples/D2/poset` içinde bir kısmi sıralı küme, elemanları böyle bir listede olan, $s \le t$ bağıntısının matrisidir ve döngü şöyledir:
 
 ```go file=examples/D2/poset/poset.go region=mobius
 for s := 0; s < p.N; s++ {

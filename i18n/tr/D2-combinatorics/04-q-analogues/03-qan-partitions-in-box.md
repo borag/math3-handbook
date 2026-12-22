@@ -74,6 +74,6 @@ $q = 1$ için @eq:qan-q-vandermonde, Vandermonde özdeşliği olur. $q$'nun kuvv
 
 ::: check chk:qan-partitions-in-box
 1. $1100101$ kelimesinin yolunu çizin ve onun üstündeki bölüntüyü bulun. Bölüntünün büyüklüğünün inversiyon sayısı olduğunu kontrol edin.
-2. $2 \times 3$ kutusuna sığan bölüntüleri sıralayın ve $\binom{5}{2}_q$ ile karşılaştırın.
+2. $2 \times 3$ kutusuna sığan bölüntüleri listeleyin ve $\binom{5}{2}_q$ ile karşılaştırın.
 3. @eq:qan-q-vandermonde eşitliğini $m = n = 2$ ve $k = 2$ için kontrol edin.
 :::

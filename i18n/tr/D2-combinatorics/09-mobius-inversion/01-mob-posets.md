@@ -13,7 +13,7 @@ Bir $P$ kısmi sıralı kümesinin sıralamasını, F1'in $s \preceq t$ yazdığ
 ## Zincirler ve antizincirler
 
 ::: definition def:mob-chain (Zincir)
-Bir $P$ kısmi sıralı kümesindeki **zincir** (chain), her iki elemanı karşılaştırılabilir olan bir $C \subseteq P$ alt kümesidir: $s \le t$ ya da $t \le s$. $k + 1$ elemanlı sonlu bir zincirin uzunluğu $k$'dir. Bir zincire $P$'nin başka hiçbir elemanı, sonuç hâlâ zincir kalacak biçimde eklenemiyorsa zincir maksimaldir.
+Bir $P$ kısmi sıralı kümesindeki **zincir** (chain), herhangi iki elemanı karşılaştırılabilir olan bir $C \subseteq P$ alt kümesidir: $s \le t$ ya da $t \le s$. $k + 1$ elemanlı sonlu bir zincirin uzunluğu $k$'dir. Bir zincire $P$'nin başka hiçbir elemanı, sonuç hâlâ zincir kalacak biçimde eklenemiyorsa zincir maksimaldir.
 :::
 
 ::: lean def:mob-chain
@@ -33,10 +33,10 @@ Sonlu bir zinciri $u_0 < u_1 < \dots < u_k$ diye yazarız. Uzunluğu elemanları
 :::
 
 ::: example ex:mob-chains-boolean (Alt kümelerin zincirleri ve antizincirleri)
-$[n]$'nin alt kümelerini kapsama ile sıralayın. Bir maksimal zincir $\varnothing \subset \{a_1\} \subset \{a_1, a_2\} \subset \dots \subset [n]$ biçimindedir; burada $a_1, \dots, a_n$, $[n]$'yi bir sırayla sıralar. Yani her biri $n$ uzunluğunda $n!$ maksimal zincir vardır. Her $k$ için $[n]$'nin $k$ elemanlı alt kümeleri $\binom{n}{k}$ büyüklüğünde bir antizincir oluşturur, çünkü aynı büyüklükte farklı iki küme birbirini kapsamaz.
+$[n]$'nin alt kümelerini kapsama ile sıralayın. Bir maksimal zincir $\varnothing \subset \{a_1\} \subset \{a_1, a_2\} \subset \dots \subset [n]$ biçimindedir; burada $a_1, \dots, a_n$, $[n]$'yi bir sırayla listeler. Yani her biri $n$ uzunluğunda $n!$ maksimal zincir vardır. Her $k$ için $[n]$'nin $k$ elemanlı alt kümeleri $\binom{n}{k}$ büyüklüğünde bir antizincir oluşturur, çünkü aynı büyüklükte farklı iki küme birbirini kapsamaz.
 :::
 
-$[n]$'nin alt kümelerinin en büyük antizincirinin büyüklüğü $\binom{n}{\lfloor n/2 \rfloor}$'dir. Bu, aşırı kombinatorik üzerine sonraki bir cildin ispatladığı [Sperner teoremi]{.idx}dir. $n$ büyüklüğündeki bir kısmi sıralı küme, en büyük antizincirinin büyüklüğü 1 olduğunda bir zincirdir; en uzun zincirinin uzunluğu 0 olduğunda bir antizincirdir. @exr:mob-mirsky, zincirler ile antizincirlerin birbirini nasıl dengelediğini gösterir.
+$[n]$'nin alt kümelerinin en büyük antizincirinin büyüklüğü $\binom{n}{\lfloor n/2 \rfloor}$'dir. Bu, ekstremal kombinatorik üzerine sonraki bir cildin ispatladığı [Sperner teoremi]{.idx}dir. $n$ büyüklüğündeki bir kısmi sıralı küme, en büyük antizincirinin büyüklüğü 1 olduğunda bir zincirdir; en uzun zincirinin uzunluğu 0 olduğunda bir antizincirdir. @exr:mob-mirsky, zincirler ile antizincirlerin birbirini nasıl dengelediğini gösterir.
 
 ## Aralıklar
 

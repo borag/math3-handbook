@@ -47,10 +47,10 @@ Düzensiz sıralama, uzunluğu 1 olan hiçbir devri olmayan bir permütasyondur.
 ::: lean cor:lbl-derangements-egf
 :::
 
-Bu, D1'deki @eq:gf-derangement-egf serisidir; orada sabit noktalardan bulunmuştu, burada ise devirlerden gelir. Tek uzunluklu devirler karekök içeren bir seri ve seriden daha kolay kullanılan bir indirgeme bağıntısı verir.
+Bu, D1'deki @eq:gf-derangement-egf serisidir; orada sabit noktalardan bulunmuştu, burada ise devirlerden gelir. Uzunluğu tek sayı olan devirler karekök içeren bir seri ve seriden daha kolay kullanılan bir indirgeme bağıntısı verir.
 
-::: proposition prop:lbl-odd-cycles (Tek uzunluklu devirler)
-$a_n$, $[n]$ kümesinin bütün devirlerinin uzunluğu tek olan permütasyonlarının sayısı olsun. Bunların serisi $A(x) = \exp \sum_{k \text{ tek}} x^k/k$, $A(x)^2 = \frac{1 + x}{1 - x}$ eşitliğini sağlar ve şu eşitlikler vardır:
+::: proposition prop:lbl-odd-cycles (Uzunluğu tek sayı olan devirler)
+$a_n$, $[n]$ kümesinin bütün devirlerinin uzunluğu tek sayı olan permütasyonlarının sayısı olsun. Bunların serisi $A(x) = \exp \sum_{k \text{ tek}} x^k/k$, $A(x)^2 = \frac{1 + x}{1 - x}$ eşitliğini sağlar ve şu eşitlikler vardır:
 $$ a_{2m} = \bigl( 1 \cdot 3 \cdots (2m - 1) \bigr)^2 , \qquad a_{2m+1} = (2m + 1) \, a_{2m} . $$ {#eq:lbl-odd-cycles}
 :::
 

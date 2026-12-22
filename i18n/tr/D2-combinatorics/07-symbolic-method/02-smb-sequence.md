@@ -64,7 +64,7 @@ $k$ parçalı bileşimler $\mathcal{I}^k$ sınıfıdır, serisi $x^k/(1 - x)^k$'
 @fig:smb-compositions içindeki resim, aynı sayıları seri kullanmadan verir. $n$'nin bir bileşimi, bir çubuğun $n - 1$ boşluğu arasından yapılan kesimlerin bir kümesidir ve $k$ parçalı bir bileşim $k - 1$ kesimin bir kümesidir. Parçalar kısıtlandığında seri işe yarar.
 
 - Parçalar $\{1, 2\}$ içinde: seri $1/(1 - x - x^2)$'dir ve sayı Fibonacci sayısı $F_{n+1}$'dir. Bunlar $1 \times n$ şeridin kare ve dominolarla döşemeleridir, aynı zamanda @prop:tfm-domino-2n içindeki $2 \times n$ şeridin domino döşemeleridir.
-- Tek parçalar: $\sum_{s \text{ tek}} x^s = x/(1 - x^2)$ ve seri $(1 - x^2)/(1 - x - x^2)$'dir. Katsayıları $n \ge 1$ için $F_n$'dir ve bunu göstermeniz @exr:smb-odd-parts alıştırmasında istenir.
+- Bütün parçalar tek sayı: $\sum_{s \text{ tek}} x^s = x/(1 - x^2)$ ve seri $(1 - x^2)/(1 - x - x^2)$'dir. Katsayıları $n \ge 1$ için $F_n$'dir ve bunu göstermeniz @exr:smb-odd-parts alıştırmasında istenir.
 - Parçalar en az 2: seri $(1 - x)/(1 - x - x^2)$'dir ve sayı $n \ge 2$ için $F_{n-1}$'dir.
 
 ## Kısıtlı diziler

@@ -24,7 +24,7 @@ Yarı uzunluğu 3 olan beş Dyck yolunu yazın. Her yol için, konturu o yol ola
 
 ::: exercise exr:invol-binomial-squares {level=2}
 İşaret değiştiren bir involüsyonla şunu ispatlayın:
-$$ \sum_{k=0}^{n} (-1)^k \binom{n}{k}^2 = \begin{cases} (-1)^{n/2} \binom{n}{n/2} & \text{eğer } n \text{ çift ise,} \\ 0 & \text{eğer } n \text{ tek ise.} \end{cases} $$
+$$ \sum_{k=0}^{n} (-1)^k \binom{n}{k}^2 = \begin{cases} (-1)^{n/2} \binom{n}{n/2} & \text{eğer } n \text{ çift sayı ise,} \\ 0 & \text{eğer } n \text{ tek sayı ise.} \end{cases} $$
 $[n]$ kümesinin $\lvert S \rvert + \lvert T \rvert = n$ sağlayan $(S, T)$ alt küme çiftlerini ve $(-1)^{\lvert S \rvert}$ işaretini kullanın.
 :::
 

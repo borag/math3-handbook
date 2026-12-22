@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-Bölüm 2, birbirine değmeyen kafes yolu ailelerini bir determinantla sayar; ispatı, iki yolun kuyruklarını ilk buluştukları yerde değiştiren bir involüsyondur. Bölüm 5, beşgen sayı teoremini Franklin involüsyonuyla ispatlar ve involüsyon ilkesinin kendisi için kurulduğu Rogers-Ramanujan özdeşliklerini ifade eder. Bölüm 9, içerme ve dışlama ilkesini bir kısmi sıralı kümenin Möbius fonksiyonuna genelleştirir. Bölüm 12 ise devir lemmasını Lagrange ters çevirme formülü ve ağaçların sayımı için kullanır. D6'da simetrik fonksiyonların birçok özdeşliği, işaret değiştiren involüsyonlarla ispatlanır.
+Bölüm 2, birbirine değmeyen kafes yolu ailelerini bir determinantla sayar; ispatı, iki yolun kuyruklarının yerini ilk buluştukları noktada değiştiren bir involüsyondur. Bölüm 5, beşgen sayı teoremini Franklin involüsyonuyla ispatlar ve involüsyon ilkesinin kendisi için kurulduğu Rogers-Ramanujan özdeşliklerini ifade eder. Bölüm 9, içerme ve dışlama ilkesini bir kısmi sıralı kümenin Möbius fonksiyonuna genelleştirir. Bölüm 12 ise devir lemmasını Lagrange ters çevirme formülü ve ağaçların sayımı için kullanır. D6'da simetrik fonksiyonların birçok özdeşliği, işaret değiştiren involüsyonlarla ispatlanır.
 
 ## Başka kitaplar
 

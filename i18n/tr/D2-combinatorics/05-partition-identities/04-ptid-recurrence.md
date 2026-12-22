@@ -70,9 +70,9 @@ for m := 1; m <= n; m++ {
 }
 ```
 
-Testler `Numbers` fonksiyonunu, $n \le 1000$ için $1/(1 - q^j)$ serilerinin çarpımıyla, $n \le 30$ için de tek tek sıralanmış bölüntülerin sayısıyla karşılaştırır. Ayrıca şu değerleri kontrol eder:
+Testler `Numbers` fonksiyonunu, $n \le 1000$ için $1/(1 - q^j)$ serilerinin çarpımıyla, $n \le 30$ için de tek tek listelenmiş bölüntülerin sayısıyla karşılaştırır. Ayrıca şu değerleri kontrol eder:
 $$ p(100) = 190569292 , \quad p(200) = 3972999029388 , \quad p(1000) = 24061467864032622473692149727991 . $$
-D1, `examples/D1/partitions` içinde $p(n)$ değerini çarpımla hesapladı. O program ile bu program aynı sonucu verir ve önceki bölümün teoremi bunun nedenini açıklar.
+D1, `examples/D1/partitions` içinde $p(n)$ değerini çarpımla hesapladı. O program ile bu program aynı sonucu verir ve önceki kısmın teoremi bunun nedenini açıklar.
 
 ## MacMahon'un tablosu
 

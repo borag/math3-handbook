@@ -13,7 +13,7 @@ reviewed_by: ""
 - $q$-Vandermonde özdeşliği bir kelimeyi ikiye keser ve iki parça arasındaki inversiyonlar $q$'nun kuvvetini verir.
 - $\mathbb{F}_p$ cismi üzerinde tersinir $n \times n$ matrislerin sayısı $p^{\binom{n}{2}} (p - 1)^n [n]_p!$ ifadesidir. $\mathbb{F}_p^n$ uzayının $k$ boyutlu alt uzaylarının sayısı ise $\binom{n}{k}_p$ olur.
 - Pivotları sabit olan indirgenmiş basamak biçimlerinin sayısı, pivotların $\lambda$ bölüntüsü için $p^{|\lambda|}$ olur. Bu, alt uzayları kutudaki her bölüntü için bir hücre olacak biçimde hücrelere ayırır.
-- $q$-binom teoremi: $\prod_{i<n} (1 + q^i x) = \sum_k q^{\binom{k}{2}} \binom{n}{k}_q x^k$. Limitleri, bölüntüleri parça sayılarına göre sayan Euler'in iki çarpımıdır.
+- $q$-binom teoremi: $\prod_{i<n} (1 + q^i x) = \sum_k q^{\binom{k}{2}} \binom{n}{k}_q x^k$. Limitleri, Euler'in bölüntüleri parça sayılarına göre sayan iki çarpımıdır.
 - $\mathbb{F}_p^n$ uzayının maksimal alt uzay zincirlerinin sayısı $[n]_p!$ olur, tıpkı $[n]$ kümesinin sıralamalarının sayısının $n!$ olması gibi. $q$-multinom katsayısı, adımları verilmiş zincirleri sayar.
 
 ## Semboller

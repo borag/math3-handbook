@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:tfm-growth
 1. Matris, boyutu 3 olan $J - I$ matrisidir. En büyük özdeğeri 2'dir ve sayı $3 \cdot 2^{n-1}$ olur.
-2. Hayır. $(0, \text{tek})$ ve $(1, \text{çift})$ durumlarını bir tarafa, diğer ikisini öbür tarafa koyun. Her ayrıt bir taraftan diğerine gider, bu yüzden her kapalı yürüyüşün uzunluğu çifttir ve tek $n$ için $A^n$ matrisinin köşegeni 0'dır.
+2. Hayır. $(0, \text{tek})$ ve $(1, \text{çift})$ durumlarını bir tarafa, diğer ikisini öbür tarafa koyun. Her ayrıt bir taraftan diğerine gider, bu yüzden her kapalı yürüyüşün uzunluğu çifttir ve tek sayı olan $n$ için $A^n$ matrisinin köşegeni 0'dır.
 3. 0101'in büyüme hızı daha büyüktür, bu yüzden büyük $n$ için ondan kaçınan kelime sayısı daha fazladır. $n = 20$ için sayılar 0101 için 374 140 ve 0011 için 266 079'dur.
 :::
 
@@ -63,7 +63,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tfm-no-three-ones
-1. Bir 0, 0 durumuna götürür. Bir 1 ise $j < 2$ için $j$ durumundan $j + 1$ durumuna götürür. Böylece $A$ matrisinin satırları $(1, 1, 0)$, $(1, 0, 1)$ ve $(1, 0, 0)$ olur.
+1. 0 harfi 0 durumuna götürür. 1 harfi ise $j < 2$ için $j$ durumundan $j + 1$ durumuna götürür. Böylece $A$ matrisinin satırları $(1, 1, 0)$, $(1, 0, 1)$ ve $(1, 0, 0)$ olur.
 2. $f_j$, $j$ durumundan sonra gelebilecek kelimelerin sayısı olsun. O zaman $f_2 = 1 + x f_0$ ve $j < 2$ için $f_j = 1 + x f_0 + x f_{j+1}$ olur. $f_2$'yi $f_1$'de, $f_1$'i de $f_0$'da yerine koyunca $f_0 (1 - x - x^2 - x^3) = 1 + x + x^2$ elde edilir. Sayılar $1, 2, 4, 7, 13, 24, 44, 81$'dir.
 :::
 

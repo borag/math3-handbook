@@ -39,7 +39,7 @@ $A_i$ her adımda en az 1 azaldığı için $\alpha_1 \ge \dots \ge \alpha_a \ge
 Wright'ın dönüşümünün $A = \{7, 5, 4, 1\}$, $B = \{3, 0\}$ ikilisi üzerindeki etkisi; burada $k = 4 - 2 = 2$. $4, 3, 2, 1$ ve $1, 0$ merdivenleri geriye $\alpha = 3 + 2 + 2$ ve $\beta = 2$ bırakır. $\lambda = 6 + 4 + 3 + 3 + 1$ bölüntüsü, renkli çizilen 2 satır ve 4 sütunlu bir dikdörtgendir; sağında $\beta$, altında $\alpha$'nın eşleniği olan $3 + 3 + 1$ vardır. Büyüklüğü $20 - 3 = 17$'dir.
 :::
 
-Merdivenler $a(a + 1)/2$ ve $b(b - 1)/2$ hücre içerir. Böylece $\Sigma A + \Sigma B = |\alpha| + |\beta| + a(a + 1)/2 + b(b - 1)/2$ olur, $|\lambda| = ab + |\alpha| + |\beta|$ ise. Fark şudur:
+Merdivenler $a(a + 1)/2$ ve $b(b - 1)/2$ hücre içerir. Böylece $\Sigma A + \Sigma B = |\alpha| + |\beta| + a(a + 1)/2 + b(b - 1)/2$ olur, buna karşılık $|\lambda| = ab + |\alpha| + |\beta|$'dır. Fark şudur:
 $$ \frac{a(a + 1)}{2} + \frac{b(b - 1)}{2} - ab = \frac{(a - b)^2 + (a - b)}{2} = \frac{k(k + 1)}{2} . $$ {#eq:ptid-wright-weight}
 
 ::: lemma lem:ptid-wright (Wright'ın eşlemesi)

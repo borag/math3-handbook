@@ -46,7 +46,7 @@ $$ a_N (K - \varepsilon)^{n - N} \le a_n \le a_N (K + \varepsilon)^{n - N} . $$
 $n$. dereceden kökleri alın. Her $c > 0$ sabiti için $c^{1/n} \to 1$ olduğundan iki tarafın $n$. dereceden kökleri $K - \varepsilon$ ve $K + \varepsilon$ değerlerine yakınsar. Yani yeterince büyük bütün $n$ için $K - 2\varepsilon \le a_n^{1/n} \le K + 2\varepsilon$ olur.
 :::
 
-Lemmanın karşıtı geçersizdir. Çift $n$ için $a_n = 2^n$, tek $n$ için $a_n = 2^{n+1}$ olan dizide $a_n^{1/n} \to 2$ olur ama oranlar sırayla 4 ve 1'dir. @fig:acf-ratio içindeki resim bu kitaptaki üç dizinin oranlarını gösterir. Fibonacci sayılarının oranları $\varphi$'ye hızla ulaşır. Catalan sayılarının oranları $C_{n+1}/C_n = 2(2n + 1)/(n + 2) = 4 - 6/(n + 2)$ olur ve 4'e yalnızca $1/n$ hızıyla yaklaşır.
+Lemmanın karşıtı geçersizdir. Çift $n$ için $a_n = 2^n$, tek $n$ için $a_n = 2^{n+1}$ olan dizide $a_n^{1/n} \to 2$ olur ama oranlar dönüşümlü olarak 4 ve 1'dir. @fig:acf-ratio içindeki resim bu kitaptaki üç dizinin oranlarını gösterir. Fibonacci sayılarının oranları $\varphi$'ye hızla ulaşır. Catalan sayılarının oranları $C_{n+1}/C_n = 2(2n + 1)/(n + 2) = 4 - 6/(n + 2)$ olur ve 4'e yalnızca $1/n$ hızıyla yaklaşır.
 
 ::: figure fig:acf-ratio {fig=d2-acf-ratio width=0.9}
 Catalan sayıları, Motzkin sayıları ve Fibonacci sayıları için $n \le 40$ olmak üzere $a_{n+1}/a_n$ oranları ve büyüme hızları olan 4, 3 ve $\varphi \approx 1.618$ değerlerinde renkli kesikli doğrular. Fibonacci oranları $n = 8$'den itibaren üç basamak doğrulukla $\varphi$ ile uyuşur. Diğer ikisi limitlerine aşağıdan, $1/n$ gibi yaklaşır.

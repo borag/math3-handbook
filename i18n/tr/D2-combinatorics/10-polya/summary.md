@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Sonlu bir $X$ kümesi üzerindeki permütasyon grubu, $X$'in permütasyonlarından oluşan, bileşke ve ters alma altında kapalı bir kümedir. Devirli grup $C_n$, dihedral grup $D_n$, simetrik grup $S_n$ ve bir küpün 24 dönmesi başlıca örneklerdir.
-- Bir $G$ grubu, $X$'in boyamaları üzerinde $g \cdot f = f \circ g^{-1}$ ile etki eder. Yörüngeler, boyamaların $G$'ye göre sınıflarıdır. Yörünge-sabitleyen teoremi gereğince $\lvert G \cdot y \rvert \cdot \lvert G_y \rvert = \lvert G \rvert$.
+- Bir $G$ grubu, $X$'in boyamaları üzerinde $g \cdot f = f \circ g^{-1}$ ile etki eder. Yörüngeler, boyamaların $G$ farkıyla sınıflarıdır. Yörünge-sabitleyen teoremi gereğince $\lvert G \cdot y \rvert \cdot \lvert G_y \rvert = \lvert G \rvert$.
 - Burnside lemması: yörünge sayısı, sabit nokta sayısının ortalamasıdır, $\frac{1}{\lvert G \rvert} \sum_g \operatorname{fix}(g)$. Bir boyama ancak ve ancak $g$'nin devirleri üzerinde sabit ise $g$ tarafından sabit bırakılır. Bu yüzden $g$, $k$ renkle $k^{c(g)}$ boyamayı sabit bırakır.
 - $n$ boncuklu ve $k$ renkli $\frac{1}{n} \sum_{d \mid n} \varphi(d) \, k^{n/d}$ kolye vardır. $n$ asal olduğunda Fermat'nın küçük teoremi çıkar. Yansıma farkıyla da alınan kolyeler olan bilezikler, yansımaların devirleriyle sayılır.
 - $Z(G)$ devir indeksi, $g \in G$ üzerinden $p_1^{m_1(g)} \cdots p_n^{m_n(g)}$ ifadesinin ortalamasıdır. Burada $m_j(g)$, uzunluğu $j$ olan devirlerin sayısıdır. $S_n$ için bu, $z_m = \prod_j j^{m_j} m_j!$ olmak üzere $\sum_m p^m / z_m$ olur.
