@@ -55,23 +55,23 @@ Açık Möbius şeridi $E_1$ yönlendirilebilir değildir.
 :::
 
 ::: proof
-$E_1$'in bir yönlendirmesi olduğunu varsayalım. Düzlemin her $z$ noktasında, $dq_z$'nin $E_1$'in yönlendirmesine götürdüğü $T_z\mathbb{R}^2$ yönlendirmesini seçin. $q$ küçük daireleri $E_1$'in açık kümelerine difeomorfik olarak götürdüğü için bu, düzlemin sürekli bir noktasal yönlendirmesidir. Düzlem bağlantılıdır, bu yüzden her noktada standart yönlendirme ya da onun tersidir. $q \circ \tau = q$ eşitliğinden $dq_{\tau(z)} \circ d\tau_z = dq_z$ bulunur. Böylece $d\tau_z$, $z$'deki seçilmiş yönlendirmeyi $\tau(z)$'deki seçilmiş yönlendirmeye götürür ve $\det d\tau > 0$ olur. Bu, $\det d\tau = -1$ ile çelişir.
+$E_1$'in bir yönlendirmesi olduğunu varsayalım. Düzlemin her $z$ noktasında, $dq_z$'nin $E_1$'in yönlendirmesine götürdüğü $T_z\mathbb{R}^2$ yönlendirmesini seçin. $q$ küçük diskleri $E_1$'in açık kümeleri üzerine difeomorf olarak götürdüğü için bu, düzlemin sürekli bir noktasal yönlendirmesidir. Düzlem bağlantılıdır, bu yüzden her noktada standart yönlendirme ya da onun tersidir. $q \circ \tau = q$ eşitliğinden $dq_{\tau(z)} \circ d\tau_z = dq_z$ bulunur. Böylece $d\tau_z$, $z$'deki seçilmiş yönlendirmeyi $\tau(z)$'deki seçilmiş yönlendirmeye götürür ve $\det d\tau > 0$ olur. Bu, $\det d\tau = -1$ ile çelişir.
 :::
 
-Aynı akıl yürütme, bağlantılı bir örtünün yönlendirmesini ters çeviren difeomorfizmalar grubuyla alınan her bölüm için geçerlidir. Gerçek projektif uzay $\mathbb{R}P^n$, $S^n$'nin $a(p) = -p$ antipodal dönüşümüyle bölümüdür (@def:smf-real-projective-space) ve $\pi \colon S^n \to \mathbb{R}P^n$ bölüm dönüşümü bir yerel difeomorfizmadır (@thm:smf-projective). $S^n$'yi dış normalle yönlendirin: $T_pS^n$'nin bir $(v_1, \dots, v_n)$ tabanı, $(p, v_1, \dots, v_n)$ tabanı $\mathbb{R}^{n+1}$'in pozitif tabanıysa pozitiftir. O zaman $-p$ noktasında $da_p(v_i) = -v_i$ olur ve $(-p, -v_1, \dots, -v_n)$ tabanı, determinant anlamında $(p, v_1, \dots, v_n)$ tabanının $(-1)^{n+1}$ katıdır. Yani $a$, $n$ tekse $S^n$'nin yönlendirmesini korur, $n$ çiftse tersine çevirir. @fig:stk-projective, $n = 2$ durumunu gösterir.
+Aynı akıl yürütme, bağlantılı bir örtünün yönlendirmesini ters çeviren difeomorfizmalar grubuyla alınan her bölüm uzayı için geçerlidir. Gerçek projektif uzay $\mathbb{R}P^n$, $S^n$'nin $a(p) = -p$ antipodal dönüşümüyle bölümüdür (@def:smf-real-projective-space) ve $\pi \colon S^n \to \mathbb{R}P^n$ bölüm dönüşümü bir yerel difeomorfizmadır (@thm:smf-projective). $S^n$'yi dış normalle yönlendirin: $T_pS^n$'nin bir $(v_1, \dots, v_n)$ tabanı, $(p, v_1, \dots, v_n)$ tabanı $\mathbb{R}^{n+1}$'in pozitif tabanıysa pozitiftir. O zaman $-p$ noktasında $da_p(v_i) = -v_i$ olur ve $(-p, -v_1, \dots, -v_n)$ tabanı, determinant anlamında $(p, v_1, \dots, v_n)$ tabanının $(-1)^{n+1}$ katıdır. Yani $a$, $n$ tek sayıysa $S^n$'nin yönlendirmesini korur, $n$ çift sayıysa tersine çevirir. @fig:stk-projective, $n = 2$ durumunu gösterir.
 
 ::: figure fig:stk-projective {fig=g4-stk-projective width=1.0}
 $S^2$'nin antipodal dönüşümü yönlendirmeyi tersine çevirir. (a) Kuzey kutbu yakınında, dışarıdan bakınca saat yönünün tersine dolaşılan küçük bir $p_1 p_2 p_3$ üçgeni ve güney kutbu yakınındaki, dışarıdan bakınca saat yönünde dolaşılan $-p_1, -p_2, -p_3$ görüntüsü. (b) Aynı iki üçgen, kuzey kutbunun üstünden ve güney kutbunun altından dönme yönleriyle birlikte görülüyor.
 :::
 
 ::: proposition prop:stk-projective ($\mathbb{R}P^n$'nin yönlendirilebilirliği)
-$n \ge 1$ için $\mathbb{R}P^n$ ancak ve ancak $n$ tek ise yönlendirilebilirdir.
+$n \ge 1$ için $\mathbb{R}P^n$ ancak ve ancak $n$ tek sayı ise yönlendirilebilirdir.
 :::
 
 ::: proof
-$n$ tek olsun. $[p] = \pi(p)$ noktasında $T_{[p]}\mathbb{R}P^n$'ye, $d\pi_p$'nin $T_pS^n$ yönlendirmesinden götürdüğü yönlendirmeyi verin. $\pi \circ a = \pi$ olduğundan ve $a$ yönlendirmeyi koruduğundan $-p$ noktası da aynı yönlendirmeyi verir. $S^n$'nin küçük tanım kümeli pozitif haritalarının $\pi$ altındaki görüntüleri bu noktasal yönlendirmenin pozitif haritalarıdır, dolayısıyla yönlendirme süreklidir.
+$n$ tek sayı olsun. $[p] = \pi(p)$ noktasında $T_{[p]}\mathbb{R}P^n$'ye, $d\pi_p$'nin $T_pS^n$ yönlendirmesinden götürdüğü yönlendirmeyi verin. $\pi \circ a = \pi$ olduğundan ve $a$ yönlendirmeyi koruduğundan $-p$ noktası da aynı yönlendirmeyi verir. $S^n$'nin küçük tanım kümeli pozitif haritalarının $\pi$ altındaki görüntüleri bu noktasal yönlendirmenin pozitif haritalarıdır, dolayısıyla yönlendirme süreklidir.
 
-$n$ çift olsun ve $\mathbb{R}P^n$'nin bir yönlendirmesi olduğunu varsayalım. Onu @prop:stk-mobius ispatındaki gibi $\pi$ ile $S^n$'ye geri çekin. $S^n$ bağlantılı olduğundan geri çekme, dış yönlendirme ya da onun tersidir. $\pi \circ a = \pi$ olduğundan $a$ geri çekmeyi korur, ancak $a$, $S^n$'nin yönlendirmesini tersine çevirir. Bu bir çelişkidir.
+$n$ çift sayı olsun ve $\mathbb{R}P^n$'nin bir yönlendirmesi olduğunu varsayalım. Onu @prop:stk-mobius ispatındaki gibi $\pi$ ile $S^n$'ye geri çekin. $S^n$ bağlantılı olduğundan geri çekme, dış yönlendirme ya da onun tersidir. $\pi \circ a = \pi$ olduğundan $a$ geri çekmeyi korur, ancak $a$, $S^n$'nin yönlendirmesini tersine çevirir. Bu bir çelişkidir.
 :::
 
 @prop:smf-so3-ball gereğince $SO(3)$, $\mathbb{R}P^3$'e homeomorftur. $SO(3)$ yönlendirilebilirdir, çünkü her Lie grubu, sol değişmez vektör alanlarından oluşan bir çatıyla yönlendirilebilirdir (@exr:stk-lie-orientable). Bölüm 12 bu alanlara geri döner.

@@ -48,7 +48,7 @@ $$ F(\mathbf{v}) = I + \frac{\sin \lVert \mathbf{v} \rVert}{\lVert \mathbf{v} \r
 3. $G(\mathbf{v}) = \big( \sin(\lVert \mathbf{v} \rVert/2) \, \mathbf{v}/\lVert \mathbf{v} \rVert, \ \cos(\lVert \mathbf{v} \rVert/2) \big)$ ve $G(\mathbf{0}) = (0, 0, 0, 1)$ olsun. Bu, $\bar B$'den $\{ \mathbf{x} \in S^3 : x^4 \ge 0 \}$ kapalı üst yarım küresi üzerine bir homeomorfizmadır; tersi $\mathbf{x} \mapsto 2\arccos(x^4) \, (x^1, x^2, x^3)/\lVert (x^1, x^2, x^3) \rVert$ ve $(0, 0, 0, 1) \mapsto \mathbf{0}$'dır. $\lVert \mathbf{v} \rVert = \pi$ için $G(-\mathbf{v}) = -G(\mathbf{v})$ olur ve bu, $x^4 = 0$ ekvatorunun bir noktasıdır. $\mathbb{R}^4$ içinde $0$'dan geçen her doğru kapalı üst yarım küreyle bir noktada ya da ekvatorun iki karşıt noktasında kesişir. Yani $\mathbb{R}P^3$, ekvatorunun karşıt noktaları yapıştırılmış kapalı üst yarım küredir; bu, @sec:smf-four-examples içindeki $\mathbb{R}P^2$ gibidir. $G$ aracılığıyla bu, $\bar B/{\sim}$'dır.
 :::
 
-@fig:smf-so3-ball bu yuvarı gösteriyor. Açısı $\pi$'den küçük bir dönmenin yakınında açık yuvar iyi bir haritadır. Açısı $\pi$ olan bir dönmenin yakınında küçük bir komşuluk, bir çapın karşıt uçlarında duran ve düz yüzleriyle yuvarın merkezinden geçerek yapıştırılan iki yarım yuvardır. Dolayısıyla resim orada bir harita değildir ve başka haritalara ihtiyacımız vardır.
+@fig:smf-so3-ball bu yuvarı gösteriyor. Açısı $\pi$'den küçük bir dönmenin yakınında açık yuvar iyi bir haritadır. Açısı $\pi$ olan bir dönmenin yakınında küçük bir komşuluk, bir çapın karşıt uçlarında duran ve düz yüzleri boyunca, yuvarın merkezi üzerinden birbirine yapıştırılan iki yarım yuvardır. Dolayısıyla resim orada bir harita değildir ve başka haritalara ihtiyacımız vardır.
 
 ::: figure fig:smf-so3-ball {fig=g4-smf-so3-ball width=0.55}
 $\pi$ yarıçaplı kapalı yuvar olarak dönme grubu. Merkez, birim matris $I$'dır. $R_1$ noktası düşey eksen etrafında $\pi/2$ kadar dönmedir, $R_2$ ise okuyucuya doğru bir eksen etrafında $2\pi/3$ kadar dönmedir. Kesikli çapın iki ucu tek bir $R_3$ dönmesidir: birinci koordinat ekseni etrafında $\pi$ kadar dönme.
@@ -95,7 +95,7 @@ yani $B^{\mathsf T} A$'nın açısı $\pi$'den küçüktür ve $A \in V_B$.
 
 ## Dönmelerle hesap yapmak
 
-`examples/G4/atlas` paketi bu formülleri koda döker. Eksen ve açı, $A$'nın izinden ve çarpık simetrik kısmından gelir; yalnızca $\pi$ açısının yakınında çarpık simetrik kısım $0$'a yakındır ve bunun yerine eksen $A + I = 2\mathbf{n}\mathbf{n}^{\mathsf T}$ matrisinden bulunur.
+`examples/G4/atlas` paketi bu formülleri koda döker. Eksen ve açı, $A$'nın izinden ve çarpık simetrik kısmından gelir; $\pi$ açısının yakını bunun dışındadır, çünkü orada çarpık simetrik kısım $0$'a yakındır ve eksen onun yerine $A + I = 2\mathbf{n}\mathbf{n}^{\mathsf T}$ matrisinden bulunur.
 
 ::: algorithm alg:smf-axis-angle (Bir dönmenin ekseni ve açısı)
 Girdi: bir $A \in SO(3)$ dönmesi.

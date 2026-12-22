@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:lgp-so4-dimension {level=1}
-$\mathfrak{so}(4)$ için, yani ters simetrik $4 \times 4$ matrisler için bir taban yazın ve $\dim SO(4) = 6$ olduğunu sonuç olarak çıkarın. $U(2)$ ve $SL(2, \mathbb{C})$ gruplarının gerçek Lie grupları olarak boyutlarını bulun. Bu üç grubun hangileri kompakttır?
+$\mathfrak{so}(4)$ için, yani çarpık simetrik $4 \times 4$ matrisler için bir taban yazın ve $\dim SO(4) = 6$ olduğunu sonuç olarak çıkarın. $U(2)$ ve $SL(2, \mathbb{C})$ gruplarının gerçek Lie grupları olarak boyutlarını bulun. Bu üç grubun hangileri kompakttır?
 :::
 
 ::: exercise exr:lgp-so3-commutator {level=1}
@@ -60,7 +60,7 @@ $s \colon V_I \to S^3$, @eq:lgp-section ile verilen dönüşüm olsun.
 :::
 
 ::: exercise exr:lgp-so4 {level=3}
-$\mathbb{R}^4$ uzayını $\mathbb{H}$ ile özdeşleyin ve $p$ ile $q$ birim kuaterniyonları için $F_{(p, q)}(x) = p x \bar{q}$ olsun.
+$\mathbb{R}^4$ uzayını $\mathbb{H}$ ile özdeşleştirin ve $p$ ile $q$ birim kuaterniyonları için $F_{(p, q)}(x) = p x \bar{q}$ olsun.
 
 1. $(p, q) \mapsto F_{(p, q)}$ dönüşümünün $S^3 \times S^3 \to SO(4)$ Lie grubu homomorfizması olduğunu gösterin.
 2. Çekirdeğini bulun.
@@ -87,7 +87,7 @@ Lie, dönüşüm gruplarını infinitezimal üreteçleri aracılığıyla incele
 Von Neumann, matrislerin her kapalı grubunun bir Lie grubu olduğunu gösterdi [@vonneumann1929]. Yönteminin bir adımı, matrislerin sürekli tek parametreli gruplarının üstel olduğudur.
 
 1. $\gamma \colon \mathbb{R} \to \mathrm{GL}_n(\mathbb{R})$ sürekli bir homomorfizma olsun. Küçük $t$ için $\gamma(t)$ matrisinin $\log$ fonksiyonunun tanım kümesinde olduğunu gösterin.
-2. Küçük $t$ için $\log\gamma(t/2) = \frac{1}{2}\log\gamma(t)$ olduğunu, sonra $[0, 1]$ aralığındaki ikili rasyonel $r$ sayıları için $\log\gamma(rt) = r \log\gamma(t)$ olduğunu gösterin.
+2. Küçük $t$ için $\log\gamma(t/2) = \frac{1}{2}\log\gamma(t)$ olduğunu, sonra $[0, 1]$ aralığındaki dyadik rasyonel $r$ sayıları için $\log\gamma(rt) = r \log\gamma(t)$ olduğunu gösterin.
 3. Bir $A$ için $\gamma(t) = e^{tA}$ olduğunu ve bu yüzden $\gamma$ dönüşümünün pürüzsüz olduğunu sonuç olarak çıkarın.
 :::
 
@@ -95,7 +95,7 @@ Von Neumann, matrislerin her kapalı grubunun bir Lie grubu olduğunu gösterdi 
 Hamilton kuaterniyonları 1843'te buldu [@hamilton1844].
 
 1. $q \bar{q} = |q|^2$ olduğunu ve $q \ne 0$ için $q^{-1} = \bar{q}/|q|^2$ olduğunu gösterin; böylece $\mathbb{H}$ bir bölme cebiridir.
-2. $|pq| = |p| \, |q|$ eşitliğinden, dört karenin iki toplamının çarpımı için Euler özdeşliğini çıkarın.
+2. $|pq| = |p| \, |q|$ eşitliğinden, her biri dört karenin toplamı olan iki sayının çarpımı için Euler özdeşliğini çıkarın.
 3. $q^2 = -1$ olan bir $q$ kuaterniyonunun saf birim kuaterniyon olduğunu gösterin; böylece $-1$'in karekökleri bir $S^2$ küresi oluşturur.
 :::
 

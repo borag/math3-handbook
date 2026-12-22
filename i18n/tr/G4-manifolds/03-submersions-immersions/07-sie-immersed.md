@@ -20,7 +20,7 @@ Yapı, alt küme tarafından belirlenmez. $E$, $(-\pi, \pi)$ üzerinde $\beta(t)
 $$ \beta'(0) = (2, 1) , \qquad \tilde\beta'(0) = (2, -1) . $$
 Böylece $E$'nin bir daldırılmış altmanifold olarak iki yapısı vardır: $E_\beta$ ve $E_{\tilde\beta}$. Bunların $T_{(0,0)}E$ teğet doğruları farklıdır. $E_\beta$'da orijin çevresindeki küçük bir yay, eğimi $1/2$ olan yaydır. $E_{\tilde\beta}$'da eğimi $-1/2$ olan yaydır. İkisi de alt uzay topolojisi değildir, çünkü @prop:sie-figure-eight gereğince iki dönüşümden hiçbiri, bu topolojiyle donatılmış $E$ üzerine bir homeomorfizma değildir.
 
-@prop:sie-dense-line içindeki $\gamma(\mathbb{R}) \subseteq T^2$ yoğun doğrusu, boyutu $1$ olan bir daldırılmış altmanifolddur. Topolojisi $\mathbb{R}$'nin topolojisidir ve alt uzay topolojisinden çok uzaktır: $T^2$'nin her küçük açık dairesi, $\gamma(\mathbb{R})$ ile doğrunun sonsuz sayıda ayrık aralığında kesişir.
+@prop:sie-dense-line içindeki $\gamma(\mathbb{R}) \subseteq T^2$ yoğun doğrusu, boyutu $1$ olan bir daldırılmış altmanifolddur. Topolojisi $\mathbb{R}$'nin topolojisidir ve alt uzay topolojisinden çok uzaktır: $T^2$'nin her küçük açık diski, $\gamma(\mathbb{R})$ ile doğrunun sonsuz sayıda ayrık aralığında kesişir.
 
 ## Altmanifoldlara giden dönüşümler
 

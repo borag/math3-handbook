@@ -47,10 +47,10 @@ $$ [X, [Y, Z]] + [Y, [Z, X]] + [Z, [X, Y]] = 0 . $$ {#eq:vff-jacobi}
 $$ YZXh - YXZh - ZXYh + XZYh , \qquad ZXYh - ZYXh - XYZh + YXZh . $$
 $X$, $Y$, $Z$'nin altı sıralamasının her biri iki kez, her işaretle bir kez görünür. Bu yüzden toplam $0$'dır.
 3. $[fX, gY]$ ifadesini $h$ üzerine uygulayın. Çarpım kuralı gereğince $fX(gYh) = fg \, XYh + f \, (Xg) \, Yh$ ve $gY(fXh) = gf \, YXh + g \, (Yf) \, Xh$ olur. Farkı alın.
-4. @lem:vff-related-functions iki kez uygulanırsa $X_1 X_2 (f \circ F) = X_1 \big( (Y_2 f) \circ F \big) = (Y_1 Y_2 f) \circ F$ olur. $1$ ile $2$'nin yerleri değiştirilmiş aynı ifadeyi çıkarın ve @lem:vff-related-functions bir kez daha uygulayın.
+4. @lem:vff-related-functions iki kez uygulanırsa $X_1 X_2 (f \circ F) = X_1 \big( (Y_2 f) \circ F \big) = (Y_1 Y_2 f) \circ F$ olur. $1$ ile $2$'nin yerleri değiştirilmiş aynı ifadeyi çıkarın ve @lem:vff-related-functions lemmasını bir kez daha uygulayın.
 :::
 
-Madde 4, bir difeomorfizma için $F_*[X, Y] = [F_*X, F_*Y]$ olduğunu söyler. Demek ki @eq:vff-bracket-coordinates bir harita kullansa da parantez haritadan bağımsızdır. 3. madde, parantezin $C^\infty(M)$ üzerinde doğrusal olmadığını gösterir: $f$ ve $g$'nin türevleri işe karışır. Ters simetrik olan ve @eq:vff-jacobi eşitliğine uyan çift doğrusal bir çarpımı olan bir vektör uzayına Lie cebiri denir. Böylece $\mathfrak{X}(M)$ parantezle bir Lie cebiridir ve $\dim M \ge 1$ olduğunda sonsuz boyutludur.
+Madde 4, bir difeomorfizma için $F_*[X, Y] = [F_*X, F_*Y]$ olduğunu söyler. Demek ki @eq:vff-bracket-coordinates bir harita kullansa da parantez haritadan bağımsızdır. 3. madde, parantezin $C^\infty(M)$ üzerinde doğrusal olmadığını gösterir: $f$ ve $g$'nin türevleri işe karışır. Çarpık simetrik olan ve @eq:vff-jacobi eşitliğine uyan çift doğrusal bir çarpımı olan bir vektör uzayına Lie cebiri denir. Böylece $\mathfrak{X}(M)$ parantezle bir Lie cebiridir ve $\dim M \ge 1$ olduğunda sonsuz boyutludur.
 
 ## Kürenin dönme alanları
 

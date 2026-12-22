@@ -120,14 +120,14 @@ Haritada $h = 1 - 2/D$ ve $D = 1 + u^2 + v^2$'dir. Buna göre $dh = (4u/D^2) \, 
 
 ::: solution exr:tlie-tori-not-isometric
 1. Açılarla yapılan parametrizasyon, $\mathbb{R}^2$'deki küçük bir açık kareyi düz simidin bir açık kümesine gönderir ve metrik $du^2 + dv^2$'ye geri çekilir. Dolayısıyla bu, Öklid metrikli düzlemin bir açık kümesinden bir izometridir.
-2. $F$'nin düz simitten dönel simide bir izometri olduğunu varsayın. $q$ dış çember üzerinde olsun ve $p = F^{-1}(q)$ olsun. 1. maddeye göre $p$'nin bir $U$ komşuluğu düzlemin bir açık kümesine izometriktir. Bu durumda $F(U)$, $q$'nun bir komşuluğudur ve $F$, $U$'yu üzerine izometrik olarak gönderir; dolayısıyla $F(U)$ de düzlemin bir açık kümesine izometriktir. Düzlemde $K = 0$'dır. @thm:egr-theorema-egregium gereğince yerel bir izometri $K$'yi korur, dolayısıyla $K(q) = 0$. Ama $K(q) = 1/(b(a + b)) > 0$.
+2. $F$'nin düz simitten dönel simit üzerine bir izometri olduğunu varsayın. $q$ dış çember üzerinde olsun ve $p = F^{-1}(q)$ olsun. 1. maddeye göre $p$'nin bir $U$ komşuluğu düzlemin bir açık kümesine izometriktir. Bu durumda $F(U)$, $q$'nun bir komşuluğudur ve $F$, $U$'yu bu komşuluğun üzerine izometrik olarak gönderir; dolayısıyla $F(U)$ de düzlemin bir açık kümesine izometriktir. Düzlemde $K = 0$'dır. @thm:egr-theorema-egregium gereğince yerel bir izometri $K$'yi korur, dolayısıyla $K(q) = 0$. Ama $K(q) = 1/(b(a + b)) > 0$.
 3. $v = \pm\pi/2$ çemberlerinde $K = \cos v/(b(a + b\cos v)) = 0$'dır. Dolayısıyla orada $K$'nin değeri bir çelişki vermez. $\cos v \ne 0$ olan her nokta işe yarar.
 :::
 
 ::: solution exr:tlie-killing-bracket
 1. Bir fonksiyon için $\mathcal{L}_{[X, Y]} f = X(Yf) - Y(Xf)$'dir; bu, parantezin tanımıdır. Bir kovektör alanı $A$ için @eq:tlie-lie-formula eşitliğini iki kez uygulayın:
 $$ (\mathcal{L}_X \mathcal{L}_Y A)(Z) = X(Y(A(Z))) - X(A([Y, Z])) - Y(A([X, Z])) + A([Y, [X, Z]]) . $$
-$X$ ile $Y$'yi değiştirip çıkarın. Ortadaki terimler sadeleşir ve geriye $[X, Y](A(Z)) - A([X, [Y, Z]] - [Y, [X, Z]])$ kalır. Jacobi özdeşliği gereğince $[X, [Y, Z]] - [Y, [X, Z]] = [[X, Y], Z]$. Dolayısıyla fark, yine @eq:tlie-lie-formula gereğince $(\mathcal{L}_{[X, Y]} A)(Z)$'dir. $k$ argüman için aynı hesap, her seferinde bir argümanla yapılır.
+$X$ ile $Y$'nin yerini değiştirin ve farkı alın. Ortadaki terimler sadeleşir ve geriye $[X, Y](A(Z)) - A([X, [Y, Z]] - [Y, [X, Z]])$ kalır. Jacobi özdeşliği gereğince $[X, [Y, Z]] - [Y, [X, Z]] = [[X, Y], Z]$. Dolayısıyla fark, yine @eq:tlie-lie-formula gereğince $(\mathcal{L}_{[X, Y]} A)(Z)$'dir. $k$ argüman için aynı hesap, her seferinde bir argümanla yapılır.
 2. $\mathcal{L}_X g = 0$ ve $\mathcal{L}_Y g = 0$ ise $\mathcal{L}_{[X, Y]} g = \mathcal{L}_X 0 - \mathcal{L}_Y 0 = 0$.
 3. @exr:tlie-bracket-translation gereğince $[-y \, \partial_x + x \, \partial_y, \partial_x] = -\partial_y$ ve bu bir Killing alanıdır.
 :::
@@ -148,7 +148,7 @@ Böylece $X \mapsto (Y(p), DY(p))$ doğrusal dönüşümü Killing alanları üz
 
 ::: solution exr:tlie-compute
 1. `TestEllipseOnSphere` testi, $4096$ adımlı `Length` ile $6.3544750680$ uzunluğunu verir. Görüntünün $200000$ kenarlı çokgeninin uzunluğu $6.3544750676$'dır. Olması gerektiği gibi $4 \times 10^{-10}$ hassasiyetle uyuşurlar: $S^2$ üzerindeki bir eğrinin uzunluğu haritaya bağlı değildir.
-2. $[0, 1]$ üzerinde $n = 4$, $8$, $16$ ve $32$ ile Simpson kuralının hataları $-9.822 \times 10^{-5}$, $-6.917 \times 10^{-6}$, $-4.316 \times 10^{-7}$ ve $-2.696 \times 10^{-8}$'dir. Her ikiye katlamada hata yaklaşık $16$'ya bölünür, dolayısıyla yöntemin mertebesi $4$'tür. $100$, $200$ ve $400$ kenarlı çokgenin hataları $-1.843 \times 10^{-3}$, $-4.609 \times 10^{-4}$ ve $-1.152 \times 10^{-4}$'tür ve her adımda $4$ kat azalır. Bir kiriş, yayından uzunluğunun küpü mertebesinde bir terim kadar kısadır, dolayısıyla hata $O(n^{-2})$'dir. Bütün periyot üzerinde, integrand pürüzsüz ve periyodik olduğundan Simpson kuralı mertebe $4$'ten çok daha hızlı yakınsar. Testin $[0, 1]$ aralığını kullanmasının nedeni budur.
+2. $[0, 1]$ üzerinde $n = 4$, $8$, $16$ ve $32$ ile Simpson kuralının hataları $-9.822 \times 10^{-5}$, $-6.917 \times 10^{-6}$, $-4.316 \times 10^{-7}$ ve $-2.696 \times 10^{-8}$'dir. Her ikiye katlamada hata yaklaşık $16$'ya bölünür, dolayısıyla yöntemin mertebesi $4$'tür. $100$, $200$ ve $400$ kenarlı çokgenin hataları $-1.843 \times 10^{-3}$, $-4.609 \times 10^{-4}$ ve $-1.152 \times 10^{-4}$'tür ve her adımda dörtte birine iner. Bir kiriş, yayından uzunluğunun küpü mertebesinde bir terim kadar kısadır, dolayısıyla hata $O(n^{-2})$'dir. Bütün periyot üzerinde, integrand pürüzsüz ve periyodik olduğundan Simpson kuralı mertebe $4$'ten çok daha hızlı yakınsar. Testin $[0, 1]$ aralığını kullanmasının nedeni budur.
 3. $L_x$ için ızgaradaki en büyük eleman formülle $2.8 \times 10^{-10}$, akışla $1.9 \times 10^{-8}$'dir. Bunlar yuvarlama hatalarıdır ve $L_x$ bir Killing alanıdır. Ölçekleme alanı için iki yöntem de orijinde en büyük elemanı $8.000$ verir. Bu, $8(1 - u^2 - v^2)/D^3$'ün $0$'daki değeridir ve ölçekleme alanı bir Killing alanı değildir.
 :::
 

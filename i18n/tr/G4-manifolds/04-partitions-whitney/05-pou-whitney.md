@@ -41,7 +41,7 @@ Her koşul bir yönler kümesini dışarıda bırakır ve boyut sayımı, $N$ b�
 $$ \sigma \colon (M \times M \setminus \Delta) \times \mathbb{R} \to \mathbb{R}^N , \qquad \sigma(\mathbf{x}, \mathbf{y}, t) = t (\mathbf{x} - \mathbf{y}) , $$
 burada $\Delta$ köşegendir. Tanım kümesi, çarpımın açık bir alt kümesi olan $2n + 1$ boyutlu bir manifolddur (@prop:smf-product, @prop:smf-open-subset). Teğet yönleri şu dönüşümün değerleridir:
 $$ \tau \colon TM \to \mathbb{R}^N , \qquad \tau(\mathbf{x}, v) = d\iota_{\mathbf{x}}(v) , $$
-burada $\iota$ içerme dönüşümüdür. Tanım kümesi $2n$ boyutlu teğet demettir (@thm:tgt-tangent-bundle) ve doğal haritalarda pürüzsüzdür. Bir $\mathbf{a}$ vektörü, ancak ve ancak $\sigma$ dönüşümünün bir değeri ise bir kesene paraleldir; $\mathbf{a}$, ancak ve ancak $\tau$ dönüşümünün bir değeri ise bir teğet uzayda yer alır.
+burada $\iota$ içerme dönüşümüdür. Tanım kümesi $2n$ boyutlu teğet demettir (@thm:tgt-tangent-bundle) ve $\tau$ doğal haritalarda pürüzsüzdür. Bir $\mathbf{a}$ vektörü, ancak ve ancak $\sigma$ dönüşümünün bir değeri ise bir kesene paraleldir; $\mathbf{a}$, ancak ve ancak $\tau$ dönüşümünün bir değeri ise bir teğet uzayda yer alır.
 
 ::: theorem thm:pou-whitney (Whitney gömme teoremi, kompakt biçim)
 $M$ kompakt pürüzsüz bir $n$ boyutlu manifold olsun. O zaman $M$'nin $\mathbb{R}^{2n+1}$ içine pürüzsüz bir gömmesi ve $\mathbb{R}^{2n}$ içine bir daldırması vardır.

@@ -52,7 +52,7 @@ Bir teğet vektör bir oktur. Bir kovektör en iyi paralel doğrular ailesi olar
 Doğru yığını olarak bir kovektör. (a) $f(x, y) = x^2 + 2y^2$ fonksiyonunun $p = (1, 0.5)$ noktası yakınındaki $f = 0.25k$ seviye eğrileri. (b) $df_p = 2 \, dx + 2 \, dy$ kovektörü, $p$ yakınındaki bölgeden geçen $2x + 2y = 0.25k$ seviye doğrularıyla çizilmiştir. $p$ noktasındaki $\mathbf{v} = (0.25, 0.125)$ teğet vektörü, $p$'den geçen doğrudan sonra üçüncü doğruda biter, çünkü $df_p(\mathbf{v}) = 0.75$.
 :::
 
-Bu resim koordinat değişimine uyar. Düzlemi $x$ yönünde $2$ katına uzatın. Bir ok uzar ve bileşenleri $2$ katına çıkar. Bir doğru yığını seyrekleşir ve bileşenleri $2$ kat küçülür. Okun kestiği doğru sayısı değişmez.
+Bu resim koordinat değişimine uyar. Düzlemi $x$ yönünde $2$ katına uzatın. Bir ok uzar ve bileşenleri $2$ katına çıkar. Bir doğru yığını seyrekleşir ve bileşenleri yarıya iner. Okun kestiği doğru sayısı değişmez.
 
 ## Kotanjant demet
 

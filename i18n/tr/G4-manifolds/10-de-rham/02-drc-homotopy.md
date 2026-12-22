@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Delinmiş düzlemde orijin etrafında bir kez dolanan bir döngü, orijini geçmeden birim çembere taşınabilir. Kapalı bir $1$-formun integrali bu taşımada değişmez, çünkü döngüler, üzerinde Stokes teoreminin uygulandığı bir şerit sınırlar (@exr:df-annulus). @fig:drc-homotopy böyle iki döngüyü ve aralarındaki şeridi gösteriyor. Bu kısım genel ifadeyi ispatlar: pürüzsüz homotop dönüşümler, de Rham kohomolojisinde aynı dönüşümleri indükler.
+Delinmiş düzlemde orijin etrafında bir kez dolanan bir döngü, orijinden geçmeden birim çembere taşınabilir. Kapalı bir $1$-formun integrali bu taşımada değişmez, çünkü döngüler, üzerinde Stokes teoreminin uygulandığı bir şeridi sınırlar (@exr:df-annulus). @fig:drc-homotopy böyle iki döngüyü ve aralarındaki şeridi gösteriyor. Bu kısım genel ifadeyi ispatlar: pürüzsüz homotop dönüşümler, de Rham kohomolojisinde aynı dönüşümleri indükler.
 
 ::: figure fig:drc-homotopy {fig=g4-drc-homotopy width=1.0}
 Delinmiş düzlemde bir homotopi. (a) Birim çember ve orijin etrafında bir kez dolanan ikinci bir döngü; ikisi, beş farklı $t$ anında çizilen pürüzsüz bir $H(\cdot, t)$ homotopisiyle birleştirilmiştir. (b) $H$'nin tanımlı olduğu $S^1 \times [0, 1]$ silindiri ve iki sınır çemberi. Kapalı bir $1$-formun $H^*\omega$ geri çekmesi silindirde kapalıdır ve Stokes teoremi iki çember üzerinde aynı integrali verir.
@@ -32,7 +32,7 @@ $$ i_1^*\omega - i_0^*\omega = d(K\omega) + K(d\omega) . $$ {#eq:drc-homotopy-fo
 ::: proof
 $i_{t+s} = \theta_s \circ i_t$ olduğundan $i_{t+s}^*\omega = i_t^*(\theta_s^*\omega)$ elde ederiz. $s = 0$'da türev alın. $\theta_s^*\omega$'nın $s = 0$'daki türevi Lie türevi $\mathcal{L}_{\partial_t}\omega$'dır (@def:tlie-lie-derivative), dolayısıyla $\frac{d}{dt} i_t^*\omega = i_t^*(\mathcal{L}_{\partial_t}\omega)$ olur. Cartan formülü @eq:dfm-cartan şunu verir:
 $$ \frac{d}{dt} i_t^*\omega = i_t^* \, d(i_{\partial_t}\omega) + i_t^* \, i_{\partial_t}(d\omega) = d\big( i_t^* i_{\partial_t}\omega \big) + i_t^* i_{\partial_t}(d\omega) . $$
-$t = 0$'dan $t = 1$'e integral alın. Sol tarafın integrali, her noktada analizin temel teoremi gereğince $i_1^*\omega - i_0^*\omega$ olur. Sağ tarafta $d$, $t$ üzerindeki integralle yer değiştirir, çünkü koordinatlarda $d$ katsayıların $x$'e göre türevini alır ve integral işareti altında türev alabiliriz. Bu, @eq:drc-homotopy-formula eşitliğini verir.
+$t = 0$'dan $t = 1$'e integral alın. Sol tarafın integrali, her noktada analizin temel teoremi gereğince $i_1^*\omega - i_0^*\omega$ olur. Sağ tarafta $d$, $t$ üzerindeki integralle değişmelidir, çünkü koordinatlarda $d$ katsayıların $x$'e göre türevini alır ve integral işareti altında türev alabiliriz. Bu, @eq:drc-homotopy-formula eşitliğini verir.
 :::
 
 ## Homotopi değişmezliği
@@ -59,7 +59,7 @@ $n = 2$ için $H^1(\mathbb{R}^2 \setminus \{0\}) \cong H^1(S^1) \cong \mathbb{R}
 
 ## Poincaré lemması
 
-Her $x \in U$ ve her $t \in [0, 1]$ için $tx \in U$ ise $U \subseteq \mathbb{R}^n$ kümesi $0$'a göre yıldız biçimlidir. $0$ merkezli bir yuvar, $0$'ı içeren bir dışbükey küme ve tepesi $0$ olan bir koni yıldız biçimlidir. Dairesel halka değildir. @fig:drc-star, homotopi operatörünün integral aldığı ışınları gösteriyor.
+Her $x \in U$ ve her $t \in [0, 1]$ için $tx \in U$ ise $U \subseteq \mathbb{R}^n$ kümesi $0$'a göre yıldız biçimlidir. $0$ merkezli bir yuvar, $0$'ı içeren bir dışbükey küme ve tepesi $0$ olan bir koni yıldız biçimlidir. Dairesel halka yıldız biçimli değildir. @fig:drc-star, homotopi operatörünün integral aldığı ışınları gösteriyor.
 
 ::: figure fig:drc-star {fig=g4-drc-star width=1.0}
 Poincaré lemması. (a) $\mathbb{R}^2$'de dışbükey olmayan yıldız biçimli bir açık küme ve $0$ merkezinden birkaç noktaya giden doğru parçaları. Kapalı bir $1$-formun $f(x) = \int_0^1 \omega_{tx}(x) \, dt$ ilkeli bu doğru parçaları boyunca integral alır. (b) Dairesel halka yıldız biçimli değildir: $0$'dan bir noktaya giden doğru parçası kümenin içinde kalmaz ve halkadaki açı formunun ilkeli yoktur.
@@ -75,7 +75,7 @@ $h$, @eq:pou-step ile verilen pürüzsüz basamak fonksiyonu olsun: $t \le 0$ i�
 
 İspat açık bir ilkel verir: $\omega = d(KH^*\omega)$. Kapalı bir $1$-form $\omega = \sum_i a_i \, dx^i$ için $H^*\omega = \sum_i a_i(h(t)x) \big( h(t) \, dx^i + h'(t) \, x^i \, dt \big)$ olur ve $s = h(t)$ yerine koyması şunu verir:
 $$ KH^*\omega = \int_0^1 \sum_{i=1}^n a_i(h(t) x) \, x^i \, h'(t) \, dt = \int_0^1 \sum_{i=1}^n a_i(s x) \, x^i \, ds . $$ {#eq:drc-ray-primitive}
-Bu, $\omega$'nın $0$'dan $x$'e giden doğru parçası boyunca eğrisel integralidir. Aynı yerine koyma her $k$ derecesinde $KH^*\omega$'yı N2'deki koni operatörüne dönüştürür. Böylece @thm:drc-poincare-lemma, N2'nin ispatsız ifade ettiği @thm:poincare-lemma-forms teoremini ispatlar. Bir manifoldun her noktasının bir yuvara giden bir haritası vardır, dolayısıyla pozitif dereceli her kapalı form, her noktanın yakınında tamdır. De Rham grupları, yerel ilkellerin birbirine yapıştırılamamasını ölçer.
+Bu, $\omega$'nın $0$'dan $x$'e giden doğru parçası boyunca eğrisel integralidir. Aynı yerine koyma her $k$ derecesinde $KH^*\omega$'yı N2'deki koni operatörüne dönüştürür. Böylece @thm:drc-poincare-lemma, N2'nin ispatsız ifade ettiği @thm:poincare-lemma-forms teoremini ispatlar. Bir manifoldun her noktasının bir yuvarın üzerine giden bir haritası vardır, dolayısıyla pozitif dereceli her kapalı form, her noktanın yakınında tamdır. De Rham grupları, yerel ilkellerin birbirine yapıştırılamamasını ölçer.
 
 ::: check chk:drc-homotopy
 1. Her $k$ için $H^k(\mathbb{R}^n)$ grubunu ve bir açık yuvarın $H^k$ grubunu bulun.

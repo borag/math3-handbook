@@ -1,5 +1,5 @@
 ---
-title: Düzenli bir noktanın yakınında kanonik biçim
+title: Regüler bir noktanın yakınında kanonik biçim
 source: content/G4-manifolds/05-vector-fields-flows/07-vff-canonical.md
 source_hash: "f5c94064"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -29,7 +29,7 @@ yani kutupsal koordinatlar. Jacobi determinantının mutlak değeri $s$'dir, bu 
 :::
 
 ::: figure fig:vff-flow-box {fig=g4-vff-flow-box width=1.0}
-(a) $p = (1, 0)$ yakınında dönme alanının bir akış kutusu: daire yayları integral eğrileridir, ışınlar ise $t$ değerinin sabit olduğu eğrilerdir. (b) Aynı kutu $(t, s)$ haritasında, yani $\lvert t \rvert \le 0.6$, $0.6 \le s \le 1.4$ dikdörtgeni olarak: burada alan $\partial/\partial t$'dir ve eğrileri yatay doğrulardır.
+(a) $p = (1, 0)$ yakınında dönme alanının bir akış kutusu: çember yayları integral eğrileridir, ışınlar ise $t$ değerinin sabit olduğu eğrilerdir. (b) Aynı kutu $(t, s)$ haritasında, yani $\lvert t \rvert \le 0.6$, $0.6 \le s \le 1.4$ dikdörtgeni olarak: burada alan $\partial/\partial t$'dir ve eğrileri yatay doğrulardır.
 :::
 
 ## Birden çok alan aynı anda
@@ -41,7 +41,7 @@ Birden çok alan aynı anda düzleştirilebilir mi? Koordinat alanları değişm
 Tekil bir noktada akış kutusu teoremi bir şey söylemez ve eğriler pek çok şey yapabilir. $\mathbb{R}^2$ üzerindeki doğrusal alanlar ana durumları gösterir. $2 \times 2$ bir $A$ matrisi için $X(\mathbf{x}) = A\mathbf{x}$ alanının akışı, matris üsteli ile $\theta_t(\mathbf{x}) = e^{tA}\mathbf{x}$ olur ve $A$ tersinir olduğunda tek sıfırı $\mathbf{0}$'dır.
 
 - Kaynak, $A = I$: $e^t \mathbf{x}$ eğrileri ışınlar boyunca dışarı doğru uzaklaşır.
-- Kuyu, $A = -I$: $e^{-t}\mathbf{x}$ eğrileri orijine doğru akar.
+- Çukur, $A = -I$: $e^{-t}\mathbf{x}$ eğrileri orijine doğru akar.
 - Eyer, $A = \operatorname{diag}(1, -1)$: $(e^t x, e^{-t} y)$ eğrileri $xy = \text{sabit}$ hiperbolleri ile iki eksendir.
 - Merkez, $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ dönme matrisi: eğriler çemberlerdir.
 

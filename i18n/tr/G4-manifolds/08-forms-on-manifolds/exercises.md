@@ -55,7 +55,7 @@ $S^2$'nin güney haritası $\varphi_S(x, y, z) = (x, y)/(1 + z)$ için ters dön
 :::
 
 ::: exercise exr:dfm-cartan-functions {level=2}
-1. Cartan formülünü @eq:dfm-cartan bir $f$ fonksiyonu için ve onun $df$ diferansiyeli için kontrol edin.
+1. @eq:dfm-cartan ile verilen Cartan formülünü bir $f$ fonksiyonu için ve onun $df$ diferansiyeli için kontrol edin.
 2. $\mathbb{R}^2$ üzerinde $X = -y \, \partial_x + x \, \partial_y$ olsun. $\mathcal{L}_X(x \, dy)$ ifadesini Cartan formülüyle ve @eq:dfm-lie-coordinates ile hesaplayın.
 3. Aynı alan için $\mathcal{L}_X(dx \wedge dy)$ ifadesini hesaplayın ve bunun akış için ne anlama geldiğini söyleyin.
 :::
@@ -127,8 +127,8 @@ $E = (\cos(z - t), 0, 0)$ ve $B = (0, \cos(z - t), 0)$ olsun.
 `examples/G4/forms` paketi, $\mathbb{R}^n$ üzerindeki bir formu indis kümelerinden polinomlara giden bir dönüşüm olarak saklar (@alg:dfm-exterior-algebra, @alg:dfm-d).
 
 1. `NewForm` ve `Plus` ile $\mathbb{R}^4$ üzerinde $w = x_1 x_2 \, dx_3 + x_4^2 \, dx_1$ formunu kurun ve `w.D()` ile `w.D().D()` ifadelerini yazdırın. İlkini elle kontrol edin.
-2. `RandomForm` ile $d \circ d = 0$ eşitliğini, $\mathbb{R}^4$ üzerinde dereceleri $0$ ile $3$ arasında olan ve katsayılarının derecesi en çok $4$ olan $200$ rastgele form üzerinde test edin.
-3. `Lie`, `Interior` ve `D` ile Cartan formülünü, dereceleri $0$ ile $4$ arasında olan $100$ rastgele form üzerinde ve rastgele polinom alanlarla test edin.
+2. `RandomForm` ile $d \circ d = 0$ eşitliğini, $\mathbb{R}^4$ üzerinde dereceleri $0$'dan $3$'e kadar olan ve katsayılarının derecesi en çok $4$ olan $200$ rastgele form üzerinde test edin.
+3. `Lie`, `Interior` ve `D` ile Cartan formülünü, dereceleri $0$'dan $4$'e kadar olan $100$ rastgele form üzerinde ve rastgele polinom alanlarla test edin.
 4. $\omega = dx_1 \wedge dx_3 + dx_2 \wedge dx_4$ için $\omega \wedge \omega$ ifadesini hesaplayın ve @eq:dfm-canonical ile karşılaştırın.
 :::
 

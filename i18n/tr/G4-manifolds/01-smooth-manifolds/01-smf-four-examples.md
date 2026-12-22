@@ -12,7 +12,7 @@ Tanımlardan önce, @fig:smf-opening içindeki dört test uzayına tek tek bakı
 
 Birim küre şudur:
 $$ S^2 = \{ (x, y, z) \in \mathbb{R}^3 : x^2 + y^2 + z^2 = 1 \} . $$
-Küre $\mathbb{R}^3$ içinde yaşar ve topolojisini $\mathbb{R}^3$'ün bir alt uzayı olarak alır. Kuzey kutbunun $(0, 0, 1)$ yakınında küre, açık birim daire üzerinde $z = \sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Bu yüzden $(x, y, z) \mapsto (x, y)$ dönüşümü orada koordinat verir. Bu dönüşüm ekvatorda bozulur, çünkü orada kürenin iki noktası dairenin bir noktasının üzerinde durur. Bu türden altı dönüşüm, yani $x > 0$, $x < 0$, $y > 0$, $y < 0$, $z > 0$ ve $z < 0$ yarı uzaylarının her biri için bir tane, küreyi örter. Başka bir yol iki dönüşüm kullanır: kuzey ve güney kutbundan yapılan stereografik izdüşümler (@sec:smf-atlases).
+Küre $\mathbb{R}^3$ içinde yaşar ve topolojisini $\mathbb{R}^3$'ün bir alt uzayı olarak alır. Kuzey kutbunun $(0, 0, 1)$ yakınında küre, açık birim disk üzerinde $z = \sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Bu yüzden $(x, y, z) \mapsto (x, y)$ dönüşümü orada koordinat verir. Bu dönüşüm ekvatorda bozulur, çünkü orada kürenin iki noktası diskin bir noktasının üzerinde durur. Bu türden altı dönüşüm, yani $x > 0$, $x < 0$, $y > 0$, $y < 0$, $z > 0$ ve $z < 0$ yarı uzaylarının her biri için bir tane, küreyi örter. Başka bir yol iki dönüşüm kullanır: kuzey ve güney kutbundan yapılan stereografik izdüşümler (@sec:smf-atlases).
 
 Hiçbir dönüşüm tek başına bütün küre üzerinde koordinat veremez. Böyle bir dönüşüm, $S^2$'den $\mathbb{R}^2$'nin bir açık kümesi üzerine bir homeomorfizma olurdu. Ama $S^2$ kompakttır ve $\mathbb{R}^2$'nin boş olmayan bir açık kümesi kompakt değildir. Böyle bir küme ya bütün $\mathbb{R}^2$'dir ve sınırlı değildir, ya da kapalı değildir, çünkü $\mathbb{R}^2$ bağlantılıdır. Bu yüzden küre üzerinde her zaman en az iki koordinat dönüşümüne ihtiyacımız vardır ve bunların örtüştükleri yerde nasıl uyuştuğunu sormamız gerekir.
 
@@ -30,7 +30,7 @@ Gerçek projektif düzlem $\mathbb{R}P^2$, $\mathbb{R}^3$ içinde $0$'dan geçen
 
 Koordinatlar, doğruların kestiği bir düzlemden gelir. $0$'dan geçen ve $z = 0$ düzleminde olmayan bir doğru, $z = 1$ düzlemiyle tek bir $(s, t, 1)$ noktasında kesişir ve $(s, t)$ o doğrunun koordinatlarıdır. $z \ne 0$ olmak üzere $(x, y, z)$'den geçen doğru $(x/z, y/z)$ koordinatlarını alır. $z = 0$ düzlemindeki doğruların bu dönüşümde koordinatı yoktur. Onlar $x = 1$ düzleminden ya da $y = 1$ düzleminden koordinat alır (@fig:smf-projective). Her doğru bu üç düzlemden en az biriyle kesişir, bu yüzden üç dönüşüm $\mathbb{R}P^2$'yi örter.
 
-@fig:smf-opening (c) içindeki daire, aşağıdan bakılan $z \le 0$ alt yarım küresidir. $0$'dan geçen her doğru kapalı alt yarım küreyle kesişir: doğru yatay değilse bir noktada, yatay ise ekvatorun iki karşıt noktasında. Demek ki $\mathbb{R}P^2$, karşıt sınır noktaları yapıştırılmış kapalı dairedir.
+@fig:smf-opening (c) içindeki disk, aşağıdan bakılan $z \le 0$ alt yarım küresidir. $0$'dan geçen her doğru kapalı alt yarım küreyle kesişir: doğru yatay değilse bir noktada, yatay ise ekvatorun iki karşıt noktasında. Demek ki $\mathbb{R}P^2$, karşıt sınır noktaları yapıştırılmış kapalı disktir.
 
 ## Dönme grubu
 

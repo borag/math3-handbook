@@ -34,10 +34,10 @@ Koşul yalnızca $F^{-1}(Z)$ noktaları hakkındadır. $F(M)$ ile $Z$ kesişmiyo
 
 1. $Z = \{ q \}$ bir nokta ise $T_qZ = 0$ olur ve $F \pitchfork \{ q \}$, her $p \in F^{-1}(q)$ noktasında $dF_p$'nin örten olması demektir. Yani $F$, ancak ve ancak $q$ noktası $F$'nin bir regüler değeri ise $\{ q \}$ kümesine transversaldır.
 2. $\dim M + \dim Z < \dim N$ ise @eq:pou-transverse içindeki toplamın boyutu en çok $\dim M + \dim Z$'dir ve bu çok küçüktür. Bu yüzden $F \pitchfork Z$ ancak $F(M)$ ile $Z$ kesişmediğinde geçerlidir. $\mathbb{R}^3$ içindeki iki eğri ancak ayrık olduklarında transversaldır.
-3. $\mathbb{R}^2$ içinde $Z$, $x$ ekseni, $M_c$ ise $y = x^2 - c$ parabolü olsun. $c > 0$ için $(\pm \sqrt{c}, 0)$ noktalarında kesişirler ve orada $M_c$'nin teğet doğrusunun eğimi $\pm 2\sqrt{c} \ne 0$'dır. Böylece iki doğru $\mathbb{R}^2$'yi gerer ve kesişme transversaldır. $c = 0$ için $\mathbf{0}$ noktasında aynı teğet doğruyla değerler ve transversal değildirler. $c < 0$ için ayrıktırlar, bu yüzden transversaldırlar. @fig:pou-transverse üç durumu çizer.
+3. $\mathbb{R}^2$ içinde $Z$, $x$ ekseni, $M_c$ ise $y = x^2 - c$ parabolü olsun. $c > 0$ için $(\pm \sqrt{c}, 0)$ noktalarında kesişirler ve orada $M_c$'nin teğet doğrusunun eğimi $\pm 2\sqrt{c} \ne 0$'dır. Böylece iki doğru $\mathbb{R}^2$'yi gerer ve kesişme transversaldır. $c = 0$ için $\mathbf{0}$ noktasında aynı teğet doğruyla birbirlerine değerler ve transversal değildirler. $c < 0$ için ayrıktırlar, bu yüzden transversaldırlar. @fig:pou-transverse üç durumu çizer.
 
 ::: figure fig:pou-transverse {fig=g4-pou-transverse width=1.0}
-$x$ ekseni $Z$ ve $M_c$ parabolü: $y = x^2 - c$. (a) $c = 0.6$ için iki eğri, teğet doğrular çizilmiş olarak, iki noktada transversal biçimde kesişir. (b) $c = 0$ için $\mathbf{0}$ noktasında tek bir ortak teğet doğruyla değerler: transversal değildir. (c) $c = -0.4$ için ayrıktırlar ve bu yüzden transversaldırlar. $c$'nin küçük bir değişimi (b) durumunu (a) ya da (c) durumuna çevirir, ama (a) ve (c) durumlarını korur.
+$x$ ekseni $Z$ ve $M_c$ parabolü: $y = x^2 - c$. (a) $c = 0.6$ için iki eğri, teğet doğrular çizilmiş olarak, iki noktada transversal biçimde kesişir. (b) $c = 0$ için $\mathbf{0}$ noktasında tek bir ortak teğet doğruyla birbirlerine değerler: transversal değildir. (c) $c = -0.4$ için ayrıktırlar ve bu yüzden transversaldırlar. $c$'nin küçük bir değişimi (b) durumunu (a) ya da (c) durumuna çevirir, ama (a) ve (c) durumlarını korur.
 :::
 
 ## Bir altmanifoldun ters görüntüsü

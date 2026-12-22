@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:stk-circle-xdy
-$c$ haritası $\int_0^{2\pi} \cos^2 t \, dt = \pi$ verir. İkinci harita pozitiftir ve bir noktayı kaçırır, bu yüzden @lem:stk-null-sets uygulanır ve geri çekme $2\cos^2 2t \, dt$ olur, $\int_0^{\pi} 2\cos^2 2t \, dt = \pi$'dir. $P = 0$ ve $Q = x$ ile @prop:stk-green gereğince integral, dairenin alanı olan $\pi$'dir.
+$c$ haritası $\int_0^{2\pi} \cos^2 t \, dt = \pi$ verir. İkinci harita pozitiftir ve bir noktayı kaçırır, bu yüzden @lem:stk-null-sets uygulanır ve geri çekme $2\cos^2 2t \, dt$ olur, $\int_0^{\pi} 2\cos^2 2t \, dt = \pi$'dir. $P = 0$ ve $Q = x$ ile @prop:stk-green gereğince integral, diskin alanı olan $\pi$'dir.
 :::
 
 ::: solution exr:stk-annulus
@@ -62,7 +62,7 @@ $c$ haritası $\int_0^{2\pi} \cos^2 t \, dt = \pi$ verir. İkinci harita pozitif
 :::
 
 ::: solution exr:stk-rp1
-Tek olan $n = 1$ için @prop:stk-projective yönlendirilebilirliği verir. İkinci yolda, $t \mapsto t + \pi$ dönüşümü $(\cos t, \sin t)$ noktasını negatifine götürür ve $(\cos 2t, \sin 2t)$ noktasını sabit bırakır, dolayısıyla dönüşüm iyi tanımlıdır. Birebir ve örtendir. $\mathbb{R}P^1$ üzerindeki $t \in (\alpha, \alpha + \pi)$ haritasında ve $S^1$ üzerindeki bir açı haritasında $t \mapsto 2t$ olur, bu bir yerel difeomorfizmadır. Dolayısıyla $\mathbb{R}P^1$, yönlendirilebilir olan $S^1$'e difeomorftur.
+Tek sayı olan $n = 1$ için @prop:stk-projective yönlendirilebilirliği verir. İkinci yolda, $t \mapsto t + \pi$ dönüşümü $(\cos t, \sin t)$ noktasını negatifine götürür ve $(\cos 2t, \sin 2t)$ noktasını sabit bırakır, dolayısıyla dönüşüm iyi tanımlıdır. Birebir ve örtendir. $\mathbb{R}P^1$ üzerindeki $t \in (\alpha, \alpha + \pi)$ haritasında ve $S^1$ üzerindeki bir açı haritasında $t \mapsto 2t$ olur, bu bir yerel difeomorfizmadır. Dolayısıyla $\mathbb{R}P^1$, yönlendirilebilir olan $S^1$ ile difeomorftur.
 :::
 
 ::: solution exr:stk-preserving
@@ -89,7 +89,7 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 
 ::: solution exr:stk-green-area
 1. $(a\cos t, b\sin t)$ ile $x \, dy - y \, dx = ab \, dt$ olur, dolayısıyla alan $\frac12 \cdot 2\pi ab = \pi ab$'dir.
-2. Kutupsal koordinatlarda $x \, dy - y \, dx = r^2 \, dt$ olur, dolayısıyla alan $\frac12 \int_0^{2\pi} (1 + \cos t)^2 \, dt = \frac12 (2\pi + \pi) = \frac{3\pi}{2}$'dir. Sivri noktadaki $\epsilon$ yarıçaplı daireyi çıkarın. Geri kalan $D_\epsilon$ kümesinin sınırında iki köşe vardır ve Green formülü, @exr:stk-square-corners alıştırmasındaki gibi onun üzerinde geçerlidir. $\epsilon \to 0$ iken $D_\epsilon$'nin alanı $D$'nin alanına yaklaşır ve küçük yay üzerindeki integral en çok $\frac12 \epsilon^2 \cdot 2\pi$ olur, bu da $0$'a yaklaşır.
+2. Kutupsal koordinatlarda $x \, dy - y \, dx = r^2 \, dt$ olur, dolayısıyla alan $\frac12 \int_0^{2\pi} (1 + \cos t)^2 \, dt = \frac12 (2\pi + \pi) = \frac{3\pi}{2}$'dir. Sivri noktadaki $\epsilon$ yarıçaplı diski çıkarın. Geri kalan $D_\epsilon$ kümesinin sınırında iki köşe vardır ve Green formülü, @exr:stk-square-corners alıştırmasındaki gibi onun üzerinde geçerlidir. $\epsilon \to 0$ iken $D_\epsilon$'nin alanı $D$'nin alanına yaklaşır ve küçük yay üzerindeki integral en çok $\frac12 \epsilon^2 \cdot 2\pi$ olur, bu da $0$'a yaklaşır.
 :::
 
 ::: solution exr:stk-s3-volume
@@ -111,7 +111,7 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 ::: solution exr:stk-lie-orientable
 1. $L_g$, tersi $L_{g^{-1}}$ olan bir difeomorfizmadır, dolayısıyla $d(L_g)_e$ bir izomorfizmadır ve $E_i(g) = d(L_g)_e E_i(e)$ bir tabandır.
 2. Bir haritada, pürüzsüz $E_1, \dots, E_n$ alanlarının bileşenleri her noktada tersinir olan pürüzsüz bir matris oluşturur. Tersinin satırları, $\theta^i(E_j) = \delta^i_j$ olan pürüzsüz $1$-formlar $\theta^i$ verir. O zaman $\mu = \theta^1 \wedge \dots \wedge \theta^n$ için $\mu(E_1, \dots, E_n) = 1$ olur, dolayısıyla $\mu$ bir hacim formudur ve @thm:stk-volume-form-orientable gereğince $G$ yönlendirilebilirdir.
-3. $SO(3)$ bir Lie grubudur, dolayısıyla yönlendirilebilirdir. @thm:smf-so3 ve @prop:smf-so3-ball onu $\mathbb{R}P^3$ ile özdeşleştirir, $3$ tek olduğundan bu, @prop:stk-projective gereğince yönlendirilebilirdir.
+3. $SO(3)$ bir Lie grubudur, dolayısıyla yönlendirilebilirdir. @thm:smf-so3 ve @prop:smf-so3-ball onu $\mathbb{R}P^3$ ile özdeşleştirir, $3$ tek sayı olduğundan bu, @prop:stk-projective gereğince yönlendirilebilirdir.
 :::
 
 ::: solution exr:stk-klein-cover
@@ -134,14 +134,14 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 
 ::: solution exr:stk-samelson1969
 1. Kompaktlık, yakınsak bir alt dizi aracılığıyla @lem:stk-crossing lemmasının 2. maddesindeki düzgün $s_0$ değerini verir. $M$ kapalı bir alt küme ise aynı argüman $M \cap \bar B_k$ üzerinde, $k$ yarıçaplı $B_k$ yuvarındaki $M$ noktaları için işe yarayan bir $s_k > 0$ sabiti verir. $M \cap \bar B_k$ üzerinde $s_0(p) \le s_{k+1}$ olan ve bir birimin ayrışımıyla kurulan sürekli bir fonksiyon, $s_0$'ın yerini alır. $W$ sayımı da kompaktlık kullanır, çünkü $\deg_2 u_x$ için $M$'nin kompakt olması gerekir. Kapalı bir $M$ için bunu, sabit bir noktadan başlayan bir yolun kesişimlerinin paritesiyle değiştirin; bu, uçları sabit tutan homotopilerde değişmezdir.
-2. Açık şerit, @eq:surf-mobius altında $|v| < 1/2$ görüntüsüdür. $v \to 1/2$ iken $\mathbf{r}(u, v)$ noktaları, açık şeritte olmayan kenar noktalarına yakınsar. Dolayısıyla şerit kapalı değildir.
+2. Açık şerit, @eq:surf-mobius altında $|v| < 1/2$ kümesinin görüntüsüdür. $v \to 1/2$ iken $\mathbf{r}(u, v)$ noktaları, açık şeritte olmayan kenar noktalarına yakınsar. Dolayısıyla şerit kapalı değildir.
 3. $\mathbb{R}P^2$ kompakttır, dolayısıyla görüntüsü kompakt ve kapalıdır. Görüntü gömülü bir altmanifold olsaydı, sınırı olmayan kompakt bir hiperyüzey olurdu ve @thm:stk-compact-hypersurface gereğince yönlendirilebilirdi. Bir difeomorfizma yönlendirmeyi geri taşır, bu da @prop:stk-projective ile çelişir.
 :::
 
 ::: solution exr:stk-compute
 1. $\operatorname{div} \mathbf{F} = 3x^2$ ve $\iiint_{|x| \le 1} 3x^2 \, dV = \int_0^1 r^2 \cdot 4\pi r^2 \, dr = \frac{4\pi}{5}$'tir. `SphereIntegral` bu değeri yuvarlama hatası farkıyla verir, `TestSphereExact` bunu kontrol eder.
 2. Derecesi en çok $4$ olan $20$ rastgele alan için (tohum $1$), $12$ düğümlü $8$ panelle en büyük fark yaklaşık $1.5 \times 10^{-14}$'tür. Haritalardaki integrandlar pürüzsüzdür, bu yüzden Gauss-Legendre kuralının hatası düğüm sayısıyla hızla düşer.
-3. Açı haritası pozitiftir ve yüzey, haritada çıkarılan dairenin dışındadır. Dolayısıyla çemberdeki dışa doğru vektör daireye doğru bakar ve çember, @exr:stk-annulus alıştırmasının iç çemberi gibi saat yönünde gider. Bu yüzden kod, saat yönünün tersindeki integralin eksilisini alır. Delik üzerindeki ve tümleyeni üzerindeki iki tarafın toplamı $\int_T d\omega = 0$'dır.
+3. Açı haritası pozitiftir ve yüzey, haritada çıkarılan diskin dışındadır. Dolayısıyla çemberdeki dışa doğru vektör diske doğru bakar ve çember, @exr:stk-annulus alıştırmasının iç çemberi gibi saat yönünde gider. Bu yüzden kod, saat yönünün tersindeki integralin eksilisini alır. Delik üzerindeki ve tümleyeni üzerindeki iki tarafın toplamı $\int_T d\omega = 0$'dır.
 4. Hata, $2$ düğümlü $1$ panelle $-7.2$, $4$ düğümle $-1.8 \times 10^{-3}$ ve $6$ düğümle $-6.6 \times 10^{-8}$'dir. $6$ düğümlü $2$ panelden itibaren $-7.6 \times 10^{-9}$ civarında kalır (bağıl $3.4 \times 10^{-11}$); bu, `SO3Density` içindeki sonlu farkların hatasıdır. `TestSO3` yoğunluğu yalnızca bir noktada, hacmi ise $10^{-8}$ hassasiyetle kontrol eder.
 :::
 

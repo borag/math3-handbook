@@ -22,7 +22,7 @@ $\mathbb{R}^3$ üzerinde $\ker dz$, $\ker(dz + x \, dx)$ ve $\ker(dz + x \, dy)$
 $h$, $\mathbb{R}^2$ üzerinde pürüzsüz olsun ve $\mathcal{D}$, $z = h(x, y) + c$ yüzeylerinin teğet düzlemlerinden oluşan düzlem alanı olsun.
 
 1. $X = \partial/\partial x + h_x \, \partial/\partial z$ ve $Y = \partial/\partial y + h_y \, \partial/\partial z$ alanlarının $\mathcal{D}$'nin bir çatısı olduğunu ve $[X, Y] = 0$ olduğunu gösterin.
-2. $(0, 0, 1)$ yakınındaki $p^\perp$ düzlemlerinin $L_x, L_y$ çatısı değişmeli değildir. Parantezinin yine de düzlemlerin içinde kaldığını @thm:frb-integrable-involutive ile açıklayın.
+2. $(0, 0, 1)$ yakınındaki $p^\perp$ düzlemlerinin $L_x, L_y$ çatısı değişmeli değildir. Parantezinin neden yine de düzlemlerin içinde kaldığını @thm:frb-integrable-involutive ile açıklayın.
 :::
 
 ::: exercise exr:frb-radial-planes {level=2}
@@ -79,7 +79,7 @@ Deahna, uygun koşulları sağlayan bir Pfaff denkleminin integral manifoldları
 ::: exercise exr:frb-reeb1952 {level=4 source=reeb1952}
 Reeb, kompakt bir yaprağın yakınındaki yaprakları inceledi [@reeb1952]. Reeb'in kararlılık teoremi şunu söyler: temel grubu sonlu olan kompakt bir yaprağın, kompakt yaprakların birleşimi olan bir komşuluğu vardır.
 
-1. Dolu simidin Reeb yapraklanmasında, her iç yaprağın, kapanışı sınır simidini içeren açık dairenin birebir bir daldırmasının görüntüsü olduğunu gösterin.
+1. Dolu simidin Reeb yapraklanmasında, her iç yaprağın açık diskin birebir bir daldırmasının görüntüsü olduğunu ve yaprağın kapanışının sınır simidini içerdiğini gösterin.
 2. Yapraklara transversal olan $x \in [0, 1]$, $y = 0$, $z = 0$ yayını alın. $(x_0, 0, 0)$ noktasından başlayarak bir yaprağı simidin etrafında bir kez izleyin ve yaprağın yayı bir sonraki kez nerede kestiğini bulun.
 3. Simit yaprağının kararlılık teoremiyle neden çelişmediğini açıklayın.
 :::
@@ -87,7 +87,7 @@ Reeb, kompakt bir yaprağın yakınındaki yaprakları inceledi [@reeb1952]. Ree
 ::: exercise exr:frb-chow1939 {level=4 source=chow1939}
 Chow, @thm:frb-chow teoremini doğrusal kısmi diferansiyel denklem sistemleri için ispatladı [@chow1939]. Kontak düzlemleri için bunu elle ispatlayın.
 
-1. $(0, 0, 0)$ noktasından çıkan ve $\ker(dz - y \, dx)$'e teğet olan bir eğrinin her $(a, b, c)$ noktasına ulaştığını gösterin. $(0, 0)$ noktasından $(a, b)$ noktasına giden gölgenin bir doğru parçasını ve uygun alanlı bir döngüyü kullanın.
+1. Her $(a, b, c)$ noktasına, $(0, 0, 0)$ noktasından çıkan ve $\ker(dz - y \, dx)$'e teğet olan bir eğriyle ulaşıldığını gösterin. Gölge olarak $(0, 0)$ noktasından $(a, b)$ noktasına giden doğru parçasını ve uygun alanlı bir döngüyü kullanın.
 2. İnvolütif bir $\mathcal{D}$ için, $p$ noktasından $\mathcal{D}$'ye teğet eğrilerle ulaşılan noktaların $p$'den geçen yaprağın içinde kaldığını gösterin.
 3. $\mathbb{R}^3$ üzerinde rankı $2$ olan, ne involütif ne de her noktada parantez üreten bir distribüsyon bulun.
 :::

@@ -16,7 +16,7 @@ Killing, 1892'de çizgi elemanı olan bir uzayın hareketlerini inceledi [@killi
 
 ## Buradan nereye
 
-Bölüm 8, alterne kovaryant tensörleri, yani diferansiyel formları, $f \mapsto df$ dönüşümünü genişleten dış türevle birlikte inceler. Lie türevi orada Cartan formülü $\mathcal{L}_X = d \, i_X + i_X \, d$ içinde yeniden karşımıza çıkar. Bölüm 9 formların integralini alır ve bir Riemann manifoldunun hacmi bu integrallerden biridir. Bölüm 10, @prop:tlie-angle-form içindeki açı formunu çemberin birinci de Rham kohomolojisine dönüştürür. Bölüm 12 her Lie grubuna, sol ötelemelerinin koruduğu bir metrik verir ve @thm:tlie-killing-sphere içindeki $\mathrm{SO}(3)$ Lie cebirini yeniden bulur. G8, Riemann geometrisi kitabıdır. Levi-Civita koneksiyonunu ve eğrilik tensörünü metrikten kurar, en kısa uzunluklu eğriler olarak da jeodezikleri verir.
+Bölüm 8, alterne kovaryant tensörleri, yani diferansiyel formları, $f \mapsto df$ dönüşümünü genişleten dış türevle birlikte inceler. Lie türevi orada Cartan formülü $\mathcal{L}_X = d \, i_X + i_X \, d$ içinde yeniden karşımıza çıkar. Bölüm 9 formların integralini alır ve bir Riemann manifoldunun hacmi bu integrallerden biridir. Bölüm 10, @prop:tlie-angle-form içindeki açı formunu çemberin birinci de Rham kohomolojisine dönüştürür. Bölüm 12 her Lie grubuna, sol ötelemelerinin koruduğu bir metrik verir ve @thm:tlie-killing-sphere içindeki $\mathrm{SO}(3)$ Lie cebirini yeniden bulur. G8, Riemann geometrisi kitabıdır. Levi-Civita koneksiyonunu ve eğrilik tensörünü metrikten kurar; jeodezikleri de en kısa uzunluklu eğriler olarak ele alır.
 
 ## Başka kitaplar
 

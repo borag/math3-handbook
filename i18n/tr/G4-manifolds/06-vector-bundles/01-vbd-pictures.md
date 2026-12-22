@@ -30,7 +30,7 @@ dönüşümü, $\pi^{-1}(J)$ kümesinden $J \times \mathbb{R}$ kümesine bir bir
 
 $E_0$ ya da $E_1$ demetinin kesiti, her $p$ için $\pi(s(p)) = p$ olan bir $s \colon S^1 \to E$ dönüşümüdür. Yani her lifte bir nokta seçer. Silindirin $p \mapsto (p, 1)$ kesiti vardır ve bu kesitin sıfırı yoktur. Şeridin böyle bir kesiti yoktur.
 
-::: example ex:vbd-mobius-section (Şeridin her kesiti sıfır olur)
+::: example ex:vbd-mobius-section (Şeridin her kesitinin bir sıfırı vardır)
 $s \colon S^1 \to E_1$ sürekli bir kesit olsun. Her $t$ için $s(\cos t, \sin t) = [t, f(t)]$ yazın. Burada $f(t)$ yüksekliği $t$ açısında alınır. Her $t$ yakınında $f$ fonksiyonu, bir $J$ yayı için $\Phi_J \circ s$ dönüşümünün ikinci bileşenidir, dolayısıyla $f$ süreklidir. $t + 2\pi$ açısı aynı noktayı adlandırır, bu yüzden $[t + 2\pi, f(t + 2\pi)] = [t, f(t)] = [t + 2\pi, -f(t)]$ olur ve
 $$ f(t + 2\pi) = -f(t) . $$
 $f(0) = 0$ ise $s$, $(1, 0)$ noktasında sıfır olur. Değilse $f(0)$ ile $f(2\pi)$ zıt işaretlidir ve ara değer teoremi gereğince $f$ fonksiyonunun $(0, 2\pi)$ içinde bir sıfırı vardır. İki durumda da bir $p$ noktasında $s(p) = 0$ olur. @fig:vbd-opening içindeki (b) panelinde $f(t) = 0.8\cos(t/2)$ olur ve bu fonksiyon $t = \pi$ noktasında sıfırdır.
@@ -40,7 +40,7 @@ Demek ki silindir ve şerit, her noktanın yakınında aynı olsalar da birbirin
 
 ## Çemberin teğet demeti
 
-Bölüm 2'deki $TS^1$ teğet demeti, çember üzerinde bir doğru ailesidir. @ex:tgt-circle-bundle gereğince $(p, c) \mapsto (p, c \, \partial_\theta|_p)$ dönüşümü, $S^1 \times \mathbb{R}$ kümesinden $TS^1$ kümesine bir difeomorfizmadır ve her lifte doğrusaldır. Dolayısıyla $TS^1$ silindirdir, şerit değildir. Düzlemin vektörlerinden oluşan bir küme olarak $T_pS^1$, $p$ noktasından geçen ve $p$'ye ortogonal olan doğrudur. $\partial_\theta|_p$ ise $p = (x, y)$ noktasında $(-y, x)$ vektörüdür.
+Bölüm 2'deki $TS^1$ teğet demeti, çember üzerinde bir doğru ailesidir. @ex:tgt-circle-bundle gereğince $(p, c) \mapsto (p, c \, \partial_\theta|_p)$ dönüşümü, $S^1 \times \mathbb{R}$ kümesinden $TS^1$ üzerine bir difeomorfizmadır ve her lifte doğrusaldır. Dolayısıyla $TS^1$ silindirdir, şerit değildir. Düzlemin vektörlerinden oluşan bir küme olarak $T_pS^1$, $p$ noktasından geçen ve $p$'ye ortogonal olan doğrudur. $\partial_\theta|_p$ ise $p = (x, y)$ noktasında $(-y, x)$ vektörüdür.
 
 ::: check chk:vbd-pictures
 1. $E_1$ içinde $[\pi, 2] = [-\pi, -2]$ midir? $[\pi, 2] = [3\pi, 2]$ midir?

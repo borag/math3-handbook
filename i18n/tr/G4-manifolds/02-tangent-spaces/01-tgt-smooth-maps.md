@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1, üzerinde kalkülüs yapabilelim diye bir manifolda haritalarını verdi. İlk kullanım, bir manifold üzerindeki bir fonksiyonun ne zaman pürüzsüz olduğunu ve iki manifold arasındaki bir dönüşümün ne zaman pürüzsüz olduğunu söylemektir. Her iki durumda kural aynıdır: dönüşüme haritalar aracılığıyla bakın ve sonucun N2 anlamında pürüzsüz olup olmadığını sorun.
+Bölüm 1, üzerinde analiz yapabilelim diye bir manifolda haritalarını verdi. İlk kullanım, bir manifold üzerindeki bir fonksiyonun ne zaman pürüzsüz olduğunu ve iki manifold arasındaki bir dönüşümün ne zaman pürüzsüz olduğunu söylemektir. Her iki durumda kural aynıdır: dönüşüme haritalar aracılığıyla bakın ve sonucun N2 anlamında pürüzsüz olup olmadığını sorun.
 
 ## Haritalarda pürüzsüz dönüşümler
 
@@ -47,10 +47,10 @@ Son ifade, yeni dilde pürüzsüz bir haritanın tersi pürüzsüz olan pürüzs
 ::: example ex:tgt-height (Kürenin yükseklik fonksiyonu)
 $S^2$ üzerindeki $h(x, y, z) = z$ yükseklik fonksiyonu pürüzsüzdür. $\varphi_N^{-1}(\mathbf{u}) = \big( 2\mathbf{u}, s - 1 \big)/(s + 1)$ ve $s = \lVert \mathbf{u} \rVert^2$ olan stereografik $\varphi_N$ haritasında (@ex:smf-stereographic) yerel temsilci şudur:
 $$ \hat{h}(\mathbf{u}) = h \circ \varphi_N^{-1}(\mathbf{u}) = \frac{s - 1}{s + 1} . $$ {#eq:tgt-height-north}
-Bu, paydası en az $1$ olan polinomların oranıdır, dolayısıyla $\mathbb{R}^2$ üzerinde pürüzsüzdür. $\varphi_N$ haritası kuzey kutbu $N$'yi içermez. $\varphi_S^{-1}(\mathbf{u}) = (2\mathbf{u}, 1 - s)/(1 + s)$ olan $\varphi_S$'de $\hat{h}(\mathbf{u}) = (1 - s)/(1 + s)$ buluruz. Bu, $\mathbf{0} = \varphi_S(N)$ yakınında pürüzsüzdür.
+Bu, iki polinomun, paydası en az $1$ olan bir oranıdır, dolayısıyla $\mathbb{R}^2$ üzerinde pürüzsüzdür. $\varphi_N$ haritası kuzey kutbu $N$'yi içermez. $\varphi_S^{-1}(\mathbf{u}) = (2\mathbf{u}, 1 - s)/(1 + s)$ olan $\varphi_S$'de $\hat{h}(\mathbf{u}) = (1 - s)/(1 + s)$ buluruz. Bu, $\mathbf{0} = \varphi_S(N)$ yakınında pürüzsüzdür.
 :::
 
-@eq:tgt-height-north içindeki $\hat{h}$'nin seviye kümeleri $s = \text{sabit}$ çemberleridir: düzlemde görülen enlem çemberleri. Aynı argüman her $f(x, y, z)$ polinomu için, daha genel olarak $S^2$'yi içeren $\mathbb{R}^3$'ün bir açık kümesi üzerindeki her pürüzsüz $f$ fonksiyonu için de çalışır. $f \circ \varphi^{-1}$ yerel temsilcisi, $f$'nin $\mathbb{R}^3$'e giden pürüzsüz $\varphi^{-1}$ dönüşümüyle bileşkesidir. Yani $\mathbb{R}^3$'ün pürüzsüz bir fonksiyonunun $S^2$'ye kısıtlaması pürüzsüzdür. Aynısı $S^n$ için, matrisler uzayındaki $SO(3)$ için ve haritalarının tersleri çevresindeki uzaya pürüzsüz giden her manifold için geçerlidir.
+@eq:tgt-height-north içindeki $\hat{h}$'nin seviye kümeleri $s = \text{sabit}$ çemberleridir: düzlemde görülen enlem çemberleri. Aynı argüman her $f(x, y, z)$ polinomu için, daha genel olarak $\mathbb{R}^3$'ün $S^2$'yi içeren bir açık kümesi üzerindeki her pürüzsüz $f$ fonksiyonu için de çalışır. $f \circ \varphi^{-1}$ yerel temsilcisi, $f$'nin $\mathbb{R}^3$'e giden pürüzsüz $\varphi^{-1}$ dönüşümüyle bileşkesidir. Yani $\mathbb{R}^3$'ün pürüzsüz bir fonksiyonunun $S^2$'ye kısıtlaması pürüzsüzdür. Aynısı $S^n$ için, matrisler uzayındaki $SO(3)$ için ve haritalarının tersleri, çevresindeki uzaya giden pürüzsüz dönüşümler olan her manifold için geçerlidir.
 
 ::: example ex:tgt-inclusion (Kürenin içerme dönüşümü)
 $\iota \colon S^2 \to \mathbb{R}^3$ içerme dönüşümü pürüzsüzdür. $\mathbb{R}^3$'ün $\mathrm{id}$ haritasıyla, $\varphi_N$ haritasındaki yerel temsilcisi $\varphi_N^{-1}$'in kendisidir ve bu pürüzsüzdür. Görüntüsü açık değildir, bu yüzden $\iota$, açık herhangi bir kümenin üzerine bir difeomorfizma değildir. Bölüm 3 böyle bir dönüşüme gömme der.
@@ -63,7 +63,7 @@ Bu, $s \ne 1$ olan yerde pürüzsüzdür. Genel olarak $\varphi_i \circ \pi$, $\
 :::
 
 ::: example ex:tgt-column (Kuzey kutbuna etki eden dönme grubu)
-$F \colon SO(3) \to S^2$, $F(A) = A\mathbf{e}_3$ olsun; bu, kuzey kutbunun görüntüsüdür. $A$'nın üçüncü sütunu bir birim vektördür, bu yüzden $F$'nin değerleri $S^2$ içindedir. $F$, matrisler üzerindeki bir bir doğrusal dönüşümünün kısıtlamasıdır. $SO(3)$'ün bir $c$ Cayley haritasında (@prop:smf-cayley), $F \circ c^{-1}(\mathbf{w}) = (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}\mathbf{e}_3$ ifadesi $\mathbb{R}^3$'e giden pürüzsüz bir dönüşümdür, çünkü bir matrisin tersi elemanlarının pürüzsüz bir fonksiyonudur. Ardından bir stereografik harita uygulamak pürüzsüz bir yerel temsilci verir. Yani $F$ pürüzsüzdür. Onun $I$ noktasındaki diferansiyeli @sec:tgt-differential kısmında hesaplanır.
+$F \colon SO(3) \to S^2$, $F(A) = A\mathbf{e}_3$ olsun; bu, kuzey kutbunun görüntüsüdür. $A$'nın üçüncü sütunu bir birim vektördür, bu yüzden $F$'nin değerleri $S^2$ içindedir. $F$, matrisler üzerindeki bir doğrusal dönüşümün kısıtlamasıdır. $SO(3)$'ün bir $c$ Cayley haritasında (@prop:smf-cayley), $F \circ c^{-1}(\mathbf{w}) = (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}\mathbf{e}_3$ ifadesi $\mathbb{R}^3$'e giden pürüzsüz bir dönüşümdür, çünkü bir matrisin tersi elemanlarının pürüzsüz bir fonksiyonudur. Ardından bir stereografik harita uygulamak pürüzsüz bir yerel temsilci verir. Yani $F$ pürüzsüzdür. Onun $I$ noktasındaki diferansiyeli @sec:tgt-differential kısmında hesaplanır.
 :::
 
 ## Difeomorfizmalar
@@ -72,7 +72,7 @@ $F \colon SO(3) \to S^2$, $F(A) = A\mathbf{e}_3$ olsun; bu, kuzey kutbunun gör�
 Birebir örten olan ve tersi $F^{-1} \colon N \to M$ pürüzsüz olan pürüzsüz bir $F \colon M \to N$ dönüşümüne **manifoldların difeomorfizması** (diffeomorphism of manifolds) denir. Aralarında bir difeomorfizma bulunan iki manifolda **difeomorf** (diffeomorphic) denir.
 :::
 
-Birim haritalarıyla $\mathbb{R}^n$'nin açık kümeleri için bu, N2'nin [[diffeomorphism|difeomorfizması]]dır. Difeomorf manifoldlar kalkülüs açısından aynıdır. Bir difeomorfizma bir homeomorfizmadır ve @prop:tgt-composition iki difeomorfizmanın bileşkesinin ve bir difeomorfizmanın tersinin difeomorfizma olduğunu gösterir. Her pürüzsüz $\varphi \colon U \to \varphi(U)$ haritası, @prop:tgt-composition gereğince bir difeomorfizmadır.
+Birim haritalarıyla $\mathbb{R}^n$'nin açık kümeleri için bu, N2'nin [[diffeomorphism|difeomorfizması]]dır. Difeomorf manifoldlar analiz açısından aynıdır. Bir difeomorfizma bir homeomorfizmadır ve @prop:tgt-composition iki difeomorfizmanın bileşkesinin ve bir difeomorfizmanın tersinin difeomorfizma olduğunu gösterir. Her pürüzsüz $\varphi \colon U \to \varphi(U)$ haritası, @prop:tgt-composition gereğince bir difeomorfizmadır.
 
 İşte birkaç ilk örnek. $S^2$'nin dönmeleri $S^2$'nin difeomorfizmalarıdır, çünkü bir $A$ dönmesi ve tersi $A^{\mathsf T}$, $\mathbb{R}^3$'ün doğrusal dönüşümleridir. Antipodal dönüşüm $\mathbf{x} \mapsto -\mathbf{x}$ aynı nedenle $S^2$'nin bir difeomorfizmasıdır. Stereografik haritalarda $\varphi_S \circ (-\mathrm{id}) \circ \varphi_N^{-1}(\mathbf{u}) = -\mathbf{u}$ biçimini alır. $\mathbb{R}^4$'teki $S^1 \times S^1$ simidi ile $\mathbb{R}^3$'teki dönel simit, birinin iki açısını ötekinin iki açısına gönderen dönüşümle difeomorftur.
 

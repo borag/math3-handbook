@@ -19,7 +19,7 @@ Sınırı olan her kompakt bağlantılı pürüzsüz $1$-manifold, $S^1$ çember
 ::: proof
 Üç adımda bir taslak veriyoruz; ayrıntılar [@milnor1965, Ek] içindedir.
 
-1. @sec:pou-uses içindeki gibi bir birimin ayrışımıyla, her teğet doğru üzerine noktaya pürüzsüz bağlı bir iç çarpım koyun. O zaman her noktanın yay uzunluğuyla bir parametrizasyonu vardır: bir aralıktan, $\lVert \gamma' \rVert = 1$ olan ve açık bir kümeye difeomorfizma olan bir $\gamma$ dönüşümü.
+1. @sec:pou-uses içindeki gibi bir birimin ayrışımıyla, her teğet doğru üzerine noktaya pürüzsüz bağlı bir iç çarpım koyun. O zaman her noktanın yay uzunluğuyla bir parametrizasyonu vardır: bir aralıktan, $\lVert \gamma' \rVert = 1$ olan ve açık bir küme üzerine difeomorfizma olan bir $\gamma$ dönüşümü.
 2. Görüntüleri kesişen iki yay uzunluğu parametrizasyonu karşılaştırılabilir. Parametrelerde, ikisinin uyuştuğu küme bir ya da iki aralıktır ve her birinde parametreler bir öteleme ya da bir yansımayla farklılaşır. Tek aralık ise iki parametrizasyon daha uzun bir aralıkta birleşir. İki aralık ise görüntülerin birleşimi bir çemberdir.
 3. Genişletilemeyen bir yay uzunluğu parametrizasyonu alın. Çember ortaya çıkmıyorsa, kompaktlıktan dolayı uzunluğu sonludur ve iki ucunun her biri manifoldun bir sınır noktasına yakınsar. Yani manifold, iki sınır noktalı bir yaydır.
 
@@ -31,11 +31,11 @@ Sınırı olan her kompakt bağlantılı pürüzsüz $1$-manifold, $S^1$ çember
 Bundan sonra $M$ ve $N$ aynı $n$ boyutlu pürüzsüz manifoldlardır; $M$ kompakttır ve sınırı yoktur, $F \colon M \to N$ pürüzsüzdür.
 
 ::: lemma lem:pou-stack (Kayıt yığını)
-$y$, $F$'nin bir regüler değeri olsun. O zaman $F^{-1}(y)$ sonludur, bu küme $\{ p_1, \dots, p_k \}$ olsun; ayrıca $y$'nin öyle bir açık komşuluğu $V$ vardır ki $F^{-1}(V)$, her biri $F$ ile $V$ üzerine difeomorfik olarak gönderilen açık $U_1, \dots, U_k$ kümelerinin ayrık birleşimidir. Özellikle $V$'nin her noktası tam olarak $k$ ters görüntüsü olan bir regüler değerdir.
+$y$, $F$'nin bir regüler değeri olsun. O zaman $F^{-1}(y)$ sonludur, bu küme $\{ p_1, \dots, p_k \}$ olsun; ayrıca $y$'nin öyle bir açık komşuluğu $V$ vardır ki $F^{-1}(V)$, her biri $F$ ile $V$ üzerine difeomorf olarak gönderilen açık $U_1, \dots, U_k$ kümelerinin ayrık birleşimidir. Özellikle $V$'nin her noktası tam olarak $k$ ters görüntüsü olan bir regüler değerdir.
 :::
 
 ::: proof
-Her $p \in F^{-1}(y)$ noktasında $dF_p$ örtendir, dolayısıyla $n$ boyutlu uzaylar arasında bir izomorfizmadır. Ters fonksiyon teoremine (@thm:tgt-inverse-function) göre $F$, $p$'nin açık bir komşuluğunu $y$'nin açık bir komşuluğuna difeomorfik olarak gönderir. Özellikle $p$, kendi yakınındaki tek $F^{-1}(y)$ noktasıdır. Yani $F^{-1}(y)$, noktaları yalıtılmış olan ve kompakt $M$ uzayının kapalı bir alt kümesi olan bir kümedir ve sonludur. $p_i$ noktalarının ikişer ikişer ayrık ve $V_i$ üzerine gönderilen $U'_i$ komşuluklarını alın. $F(M \setminus \bigcup_i U'_i)$ kümesi kompakttır ve $y$'yi içermez. $V$, $V_i$ kümelerinin bu kompakt kümenin tümleyeniyle kesişimi olsun ve $U_i = U'_i \cap F^{-1}(V)$ alın.
+Her $p \in F^{-1}(y)$ noktasında $dF_p$ örtendir, dolayısıyla $n$ boyutlu uzaylar arasında bir izomorfizmadır. Ters fonksiyon teoremine (@thm:tgt-inverse-function) göre $F$, $p$'nin açık bir komşuluğunu $y$'nin açık bir komşuluğu üzerine difeomorf olarak gönderir. Özellikle $p$, kendi yakınındaki tek $F^{-1}(y)$ noktasıdır. Yani $F^{-1}(y)$, noktaları yalıtılmış olan ve kompakt $M$ uzayının kapalı bir alt kümesi olan bir kümedir ve sonludur. $p_i$ noktalarının ikişer ikişer ayrık ve $V_i$ üzerine gönderilen $U'_i$ komşuluklarını alın. $F(M \setminus \bigcup_i U'_i)$ kümesi kompakttır ve $y$'yi içermez. $V$, $V_i$ kümelerinin bu kompakt kümenin tümleyeniyle kesişimi olsun ve $U_i = U'_i \cap F^{-1}(V)$ alın.
 :::
 
 Yani $\# F^{-1}(y)$ sayısı regüler değerler üzerinde yerel olarak sabittir. Bir kritik değerde değişebilir. $S^1$ çemberinin $(x, y) \mapsto y$ yüksekliği için ters görüntü sayısı, $\pm 1$ kritik değerleri arasında $2$, dışında $0$'dır. Yani her kritik değerde $2$ sıçrar. Parite değişmez ve sonraki lemma nedenini gösterir.
@@ -77,7 +77,7 @@ $M$ sınırı olmayan kompakt pürüzsüz bir $n$-manifold, $N$ bağlantılı p�
 ::: proof
 $y$ ve $z$, $F$'nin regüler değerleri olsun. @lem:pou-homogeneity içindeki gibi $\phi(y) = z$ olan bir $\phi$ alın. $K$, $N$'nin birim dönüşümünden $\phi$'ye pürüzsüz bir homotopi ise $(p, t) \mapsto K\big( F(p), t \big)$, $F$'den $\phi \circ F$'ye pürüzsüz bir homotopidir. $z$'nin $\phi \circ F$ altındaki ters görüntüsü $F^{-1}(y)$'dir ve $\phi$ difeomorfizma olduğundan $z$, $\phi \circ F$'nin bir regüler değeridir. @lem:pou-homotopy-count, $F$ ve $\phi \circ F$ için $z$ değerinde uygulanınca şu bulunur:
 $$ \# F^{-1}(z) \equiv \# (\phi \circ F)^{-1}(z) = \# F^{-1}(y) \pmod 2 . $$
-İkinci ifade için hem $F$'nin hem $G$'nin regüler olduğu bir $y$ değeri alın; iki sıfır ölçülü kümenin birleşimi sıfır ölçülü olduğundan @thm:pou-sard gereğince böyle bir değer vardır. O zaman @lem:pou-homotopy-count uygulanır.
+İkinci ifade için hem $F$ hem $G$ için regüler olan bir $y$ değeri alın; iki sıfır ölçülü kümenin birleşimi sıfır ölçülü olduğundan @thm:pou-sard gereğince böyle bir değer vardır. O zaman @lem:pou-homotopy-count uygulanır.
 :::
 
 ::: definition def:pou-mod2-degree (Mod 2 derece)
@@ -100,7 +100,7 @@ $F \colon S^1 \to S^1$ dönüşümü için sayım inceltilebilir. Regüler bir $
 :::
 
 ::: algorithm alg:pou-degree (Çember dönüşümünün derecesi)
-Girdi: açılar üzerinde verilen pürüzsüz bir $F$ çember dönüşümü, bir $y$ değeri ve $m$ örnek noktası sayısı.
+Girdi: açılar üzerinde verilen pürüzsüz bir $F$ çember dönüşümü, bir $y$ değeri ve örnek noktaların sayısı $m$.
 
 1. $i = 0, \dots, m$ için $\theta_i = 2\pi i/m$ ve $d_i = F(\theta_i) - y$ alın; $d_i$ değerini $(-\pi, \pi]$ aralığına indirin.
 2. $d_i$ ve $d_{i+1}$ zıt işaretli ve $\lvert d_{i+1} - d_i \rvert < \pi$ olan her $i < m$ için $[\theta_i, \theta_{i+1}]$ içinde bir ters görüntü sayın; $d_{i+1} > d_i$ ise işareti $+1$, değilse $-1$ olsun.
@@ -159,7 +159,7 @@ $\bar{B}^n$, $\mathbb{R}^n$'nin kapalı birim yuvarı olsun; sınırı $S^{n-1}$
 $S^{n-1}$ üzerindeki her $\mathbf{x}$ için $r(\mathbf{x}) = \mathbf{x}$ olan pürüzsüz bir $r \colon \bar{B}^n \to S^{n-1}$ dönüşümü yoktur.
 :::
 
-Bir uzayı bir alt kümesine gönderen ve alt kümenin her noktasını sabit bırakan dönüşüme **retraksiyon** (retraction) denir. Önerme, kürenin yuvarın pürüzsüz bir retraktı olmadığını söyler.
+Bir uzayı bir alt kümesi üzerine gönderen ve alt kümenin her noktasını sabit bırakan dönüşüme **retraksiyon** (retraction) denir. Önerme, kürenin yuvarın pürüzsüz bir retraktı olmadığını söyler.
 
 ::: proof
 $n = 1$ için $[-1, 1]$ yuvarı bağlantılıdır ve $S^0 = \{ \pm 1 \}$ değildir; bu yüzden yuvarın $S^0$ üzerine sürekli bir dönüşümü bile yoktur. $n \ge 2$ olsun ve böyle bir $r$ bulunduğunu varsayın. Şu dönüşümü tanımlayın:

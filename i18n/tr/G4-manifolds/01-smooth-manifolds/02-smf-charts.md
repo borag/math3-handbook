@@ -8,7 +8,7 @@ reviewed_by: ""
 
 G1, $n$ boyutlu bir [[topological-manifold|topolojik manifold]] tanımlamıştı (@def:ury-manifold). Bu, üç özelliği olan bir $M$ uzayıdır:
 
-1. $M$, [[hausdorff-space|Hausdorff]] uzayıdır: birbirinden farklı iki noktanın ayrık açık komşulukları vardır;
+1. $M$, [[hausdorff-space|Hausdorff]] uzayıdır: birbirinden farklı herhangi iki noktanın ayrık açık komşulukları vardır;
 2. $M$, [[second-countable|ikinci sayılabilir]] uzaydır: topolojisinin sayılabilir bir tabanı vardır;
 3. $M$, $n$ boyutlu yerel Öklidyendir: her $p$ noktasının, $\mathbb{R}^n$'nin bir açık kümesi üzerine bir $\varphi \colon U \to \varphi(U)$ homeomorfizması bulunan bir $U$ açık komşuluğu vardır.
 
@@ -25,7 +25,7 @@ olur. Burada $\varphi_S$, $S$'den yapılan izdüşümdür ve $S^2 \setminus \{ S
 :::
 
 ::: example ex:smf-stereographic (Stereografik haritanın tersi)
-$\varphi_N$ dönüşümünün $U_N = S^2 \setminus \{ N \}$ kümesinden $\mathbb{R}^2$'ye bir homeomorfizma olduğunu ve tersinin
+$\varphi_N$ dönüşümünün $U_N = S^2 \setminus \{ N \}$ kümesinden $\mathbb{R}^2$ üzerine bir homeomorfizma olduğunu ve tersinin
 $$ \varphi_N^{-1}(\mathbf{u}) = \frac{\big( 2u^1, \ 2u^2, \ \lVert \mathbf{u} \rVert^2 - 1 \big)}{\lVert \mathbf{u} \rVert^2 + 1} . $$ {#eq:smf-stereo-inverse}
 olduğunu kontrol edelim. Sağ tarafa $\sigma(\mathbf{u})$ deyin ve $s = \lVert \mathbf{u} \rVert^2$ yazın. $4s + (s - 1)^2 = (s + 1)^2$ olduğu için $\sigma(\mathbf{u})$ noktası küre üzerindedir ve üçüncü koordinatı $(s - 1)/(s + 1)$, $1$'den küçüktür. İlk iki koordinatı $2\mathbf{u}/(s + 1)$'dir ve $1 - (s - 1)/(s + 1) = 2/(s + 1)$ olduğundan $\varphi_N(\sigma(\mathbf{u})) = \mathbf{u}$ olur.
 

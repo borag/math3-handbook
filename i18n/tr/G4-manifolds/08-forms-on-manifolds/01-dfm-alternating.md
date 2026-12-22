@@ -19,7 +19,7 @@ Bu, $u$ ve $v$ vektörlerinin paralelkenarının alanıdır. $u$'dan $v$'ye dön
 $V$, $n$ boyutlu bir gerçek vektör uzayı olsun. Bölüm 7'de $V$ üzerindeki kovaryant $k$-tensörlerin uzayı, yani $V^k \to \mathbb{R}$ biçimindeki $k$-doğrusal dönüşümlerin uzayı, $T^k(V^*)$ ile yazılmıştı (@def:tlie-tensor-field). Bir paralelkenarın alanı bunlardan biridir ve fazladan bir özelliği vardır.
 
 ::: definition def:dfm-alternating-tensor (Alterne tensör)
-$V$ üzerinde bir kovaryant $k$-tensör $\alpha$, argümanlarından ikisinin yeri her değiştiğinde işaret değiştiriyorsa **alterne tensör** (alternating tensor) denir:
+$V$ üzerinde bir kovaryant $k$-tensör $\alpha$, argümanlarından ikisinin yeri her değiştiğinde işaret değiştiriyorsa bu tensöre **alterne tensör** (alternating tensor) denir:
 $$ \alpha(v_1, \dots, v_i, \dots, v_j, \dots, v_k) = -\alpha(v_1, \dots, v_j, \dots, v_i, \dots, v_k) . $$
 Alterne $k$-tensörler, $T^k(V^*)$ uzayının bir alt uzayı olan $\Lambda^k(V^*)$ uzayını oluşturur. $\Lambda^0(V^*) = \mathbb{R}$ alırız. $k = 1$ için koşul boş olduğundan $\Lambda^1(V^*) = V^*$ olur.
 :::
@@ -49,7 +49,7 @@ $\alpha \in \Lambda^k(V^*)$, $\beta \in \Lambda^l(V^*)$ ve $\gamma \in \Lambda^m
 2. $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.
 3. $\beta \wedge \alpha = (-1)^{kl} \, \alpha \wedge \beta$. Özel olarak, bir $\omega$ kovektörü için $\omega \wedge \omega = 0$ olur.
 
-Kural 1, @eq:dfm-wedge eşitliğinden açıktır. Kural 2 için, toplamların yeniden gruplanmasıyla iki taraf da $k + l + m$ yuvanın permütasyonları üzerinden alınan toplamın $1/(k! \, l! \, m!)$ katıdır. Kural 3 için, son $l$ yuvayı ilk $k$ yuvanın önüne taşıyan permütasyon $kl$ yer değiştirmenin çarpımıdır. $\omega \wedge \omega = 0$ kuralı tek dereceli her $\omega$ için geçerlidir ama çift derecede bozulabilir. $\mathbb{R}^4$ üzerinde,
+Kural 1, @eq:dfm-wedge eşitliğinden açıktır. Kural 2 için, toplamların yeniden gruplanmasıyla iki taraf da $k + l + m$ yuvanın permütasyonları üzerinden alınan toplamın $1/(k! \, l! \, m!)$ katıdır. Kural 3 için, son $l$ yuvayı ilk $k$ yuvanın önüne taşıyan permütasyon $kl$ yer değiştirmenin çarpımıdır. $\omega \wedge \omega = 0$ kuralı derecesi tek sayı olan her $\omega$ için geçerlidir ama derece çift sayı olduğunda bozulabilir. $\mathbb{R}^4$ üzerinde,
 $$ (dx^1 \wedge dx^2 + dx^3 \wedge dx^4) \wedge (dx^1 \wedge dx^2 + dx^3 \wedge dx^4) = 2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4 , $$ {#eq:dfm-square}
 çünkü iki çapraz terim kural 3 gereğince eşittir ve $dx^1 \wedge dx^2 \wedge dx^1 \wedge dx^2$ karelerinde tekrarlanan bir çarpan vardır.
 
@@ -99,7 +99,7 @@ $$ i_v(\alpha \wedge \beta) = (i_v \alpha) \wedge \beta + (-1)^k \, \alpha \wedg
 
 ## Bilgisayarla alterne tensörler
 
-Katsayıları polinom olan $\mathbb{R}^n$ üzerindeki bir form, bir programda kesin olarak temsil edilebilir. Artan bir $I \subseteq \{1, \dots, n\}$ indis kümesi bir bit maskesidir: $dx^i$ için $i - 1$ numaralı bit. Bir form, maskelerden polinomlara giden bir dönüşümdür. Yalnızca $dx^I \wedge dx^J$ kamasının işareti emek ister.
+$\mathbb{R}^n$ üzerinde, katsayıları polinom olan bir form, bir programda kesin olarak temsil edilebilir. Artan bir $I \subseteq \{1, \dots, n\}$ indis kümesi bir bit maskesidir: $dx^i$ için $i - 1$ numaralı bit. Bir form, maskelerden polinomlara giden bir dönüşümdür. Yalnızca $dx^I \wedge dx^J$ kamasının işareti emek ister.
 
 ::: algorithm alg:dfm-exterior-algebra (Polinom formların dış cebiri)
 Girdi: $\mathbb{R}^n$ üzerinde katsayıları polinom olan, bit maskelerinden polinomlara dönüşümler olarak saklanan $\alpha = \sum_I a_I \, dx^I$ ve $\beta = \sum_J b_J \, dx^J$ formları; bir polinom dönüşümü $F \colon \mathbb{R}^m \to \mathbb{R}^n$; bir nokta ve vektörler.

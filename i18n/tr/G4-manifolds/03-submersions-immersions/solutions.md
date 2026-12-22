@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:sie-link-g3
 1. $f = x^2 + y^2 + z^2$ için $f^{-1}(4)$'tür. $(0, 0, 2)$ noktasında gradyan $(0, 0, 4)$'tür, bu yüzden teğet düzlem $(a, b, 0)$ vektörlerinin kümesidir.
-2. $(x, y, z) \mapsto (x, y, z - x^2 + y^2)$ dönüşümü, yüzeyi $z = 0$ düzlemine gönderen, $\mathbb{R}^3$'ün bir difeomorfizmasıdır.
+2. $(x, y, z) \mapsto (x, y, z - x^2 + y^2)$ dönüşümü, yüzeyi $z = 0$ düzlemi üzerine gönderen, $\mathbb{R}^3$'ün bir difeomorfizmasıdır.
 :::
 
 ## Alıştırmalar
@@ -79,14 +79,14 @@ $ad - bc$ fonksiyonunun gradyanı $(d, -c, -b, a)$'dır. Yalnızca sıfır matri
 $c'(t) = (3t^2 - 1, 2t)$ hızı yalnızca $t = 0$ ve $3t^2 = 1$ ise sıfır olur ve bu imkânsızdır. Dolayısıyla $c$ her aralıkta bir daldırmadır. $s \ne t$ için $c(s) = c(t)$ ise $s^2 = t^2$ olduğundan $s = -t$ olur ve $t^3 - t = -(t^3 - t)$ ifadesi $t^3 = t$ verir, yani $\{s, t\} = \{1, -1\}$. Tek çift nokta $c(1) = c(-1) = (0, 1)$'dir.
 
 - $\mathbb{R}$ üzerinde $c$, birebir olmayan bir daldırmadır.
-- $(-1, \infty)$ üzerinde $c$, birebir bir daldırmadır. $t \to -1$ iken $c(t)$ noktası $c(1)$'e yakınsar, bu yüzden @prop:sie-figure-eight içindeki gibi $(1/2, 3/2)$'nin görüntüsü, görüntü içinde açık değildir ve $c$ bir gömme değildir.
+- $(-1, \infty)$ üzerinde $c$, birebir bir daldırmadır. $t \to -1$ iken $c(t)$ noktası $c(1)$'e yakınsar, bu yüzden @prop:sie-figure-eight içindeki gibi $(1/2, 3/2)$ aralığının görüntüsü, görüntü içinde açık değildir ve $c$ bir gömme değildir.
 - $(-1, 1)$ üzerinde $c$ bir pürüzsüz gömmedir. $[-1, 1]/(-1 \sim 1)$ çemberinin, kompakt görüntüsü üzerine bir homeomorfizma olan sürekli ve birebir bir dönüşümüne genişler ve $c$, bunun bir noktası çıkarılmış çembere kısıtlamasıdır.
 
 $(t^3, t^2)$ dönüşümü birebir ve görüntüsü üzerine bir homeomorfizmadır; tersi $(x, y) \mapsto x^{1/3}$'tür. Hızı $(3t^2, 2t)$, $0$'da sıfırdır, bu yüzden daldırma değildir ve pürüzsüz gömme de değildir.
 :::
 
 ::: solution exr:sie-eight-not-submanifold
-$E$'nin boyutu $k$ olan bir gömülü altmanifold olduğunu varsayın. Ayrık değildir, bu yüzden $k \ge 1$. $\beta$ ve $\tilde\beta$ eğrileri $\mathbb{R}^2$ içine pürüzsüzdür, değerleri $E$ içindedir ve $t = 0$'da orijinden $(2, 1)$ ve $(2, -1)$ hızlarıyla geçer. @prop:sie-tangent-subspace gereğince ikisi de $T_{(0,0)}E$ içindedir, bu yüzden $k = 2$. O zaman $E$, $\mathbb{R}^2$ içinde açık olurdu. Ama $\sin^2 2t = 4\sin^2 t \cos^2 t$ olduğundan $E$'nin her noktası $x^2 = 4y^2(1 - y^2)$ denklemini sağlar ve sıfırdan farklı bir polinom açık bir dairede sıfır olamaz. Dolayısıyla $E$ gömülü bir altmanifold değildir.
+$E$'nin boyutu $k$ olan bir gömülü altmanifold olduğunu varsayın. Ayrık değildir, bu yüzden $k \ge 1$. $\beta$ ve $\tilde\beta$ eğrileri $\mathbb{R}^2$ içine pürüzsüzdür, değerleri $E$ içindedir ve $t = 0$'da orijinden $(2, 1)$ ve $(2, -1)$ hızlarıyla geçer. @prop:sie-tangent-subspace gereğince ikisi de $T_{(0,0)}E$ içindedir, bu yüzden $k = 2$. O zaman $E$, $\mathbb{R}^2$ içinde açık olurdu. Ama $\sin^2 2t = 4\sin^2 t \cos^2 t$ olduğundan $E$'nin her noktası $x^2 = 4y^2(1 - y^2)$ denklemini sağlar ve sıfırdan farklı bir polinom açık bir diskin tamamında sıfır olamaz. Dolayısıyla $E$ gömülü bir altmanifold değildir.
 
 $E \setminus \{(0, 0)\}$ kümesi $(-\pi, 0) \cup (0, \pi)$'nin görüntüsüdür ve iki parça onun $\{ y < 0 \}$ ve $\{ y > 0 \}$ açık kümeleridir. $(0, \pi)$ üzerinde $\beta$, $[0, \pi]/(0 \sim \pi)$ çemberinin, kompakt görüntüsü üzerine bir homeomorfizma olan sürekli ve birebir bir dönüşümüne genişler. Dolayısıyla $\beta$, $(0, \pi)$'nin orijini çıkarılmış ilmek üzerine bir homeomorfizmasıdır. Aynısı $(-\pi, 0)$ için de geçerlidir. Böylece $\beta$'nın $(-\pi, 0) \cup (0, \pi)$'ye kısıtlaması bir pürüzsüz gömmedir ve görüntüsü $E \setminus \{(0, 0)\}$, boyutu $1$ olan gömülü bir altmanifolddur.
 :::
@@ -94,13 +94,13 @@ $E \setminus \{(0, 0)\}$ kümesi $(-\pi, 0) \cup (0, \pi)$'nin görüntüsüdür
 ::: solution exr:sie-tangent-on
 $dF_A(B) = B^{\mathsf{T}} A + A^{\mathsf{T}} B$ dönüşümünün çekirdeği için $B = AC$ yazın; burada $C = A^{\mathsf{T}} B$. O zaman $B^{\mathsf{T}} A = C^{\mathsf{T}} A^{\mathsf{T}} A = C^{\mathsf{T}}$ ve $A^{\mathsf{T}} B = C$, dolayısıyla $dF_A(B) = C^{\mathsf{T}} + C$ olur ve bu, ancak ve ancak $C$ çarpık simetrik ise sıfırdır.
 
-Eğrilerle: soldan çarpma $L_A(X) = AX$, $M(n, \mathbb{R})$'nin $O(n)$'yi kendisine gönderen bir doğrusal izomorfizmasıdır. $O(n)$ içinde $I$'dan geçen ve $\gamma'(0) = C$ olan bir $\gamma$ eğrisi, $A$'dan geçen ve hızı $AC$ olan $A\gamma$ eğrisini verir ve $A$'dan geçen her eğri, $I$'dan geçen $A^{-1}\gamma$ eğrisinden elde edilir. @prop:sie-tangent-subspace gereğince hızlar $T_A O(n) = A \, T_I O(n)$ eşitliğini verir.
+Eğrilerle: soldan çarpma $L_A(X) = AX$, $M(n, \mathbb{R})$'nin $O(n)$'yi kendi üzerine gönderen bir doğrusal izomorfizmasıdır. $O(n)$ içinde $I$'dan geçen ve $\gamma'(0) = C$ olan bir $\gamma$ eğrisi, $A$'dan geçen ve hızı $AC$ olan $A\gamma$ eğrisini verir ve $A$'dan geçen her eğri, $I$'dan geçen $A^{-1}\gamma$ eğrisinden elde edilir. @prop:sie-tangent-subspace gereğince hızlar $T_A O(n) = A \, T_I O(n)$ eşitliğini verir.
 
 $A = \operatorname{diag}(1, -1)$ ve $C = \begin{pmatrix} 0 & -s \\ s & 0 \end{pmatrix}$ için $AC = \begin{pmatrix} 0 & -s \\ -s & 0 \end{pmatrix}$. Yani $T_A O(2)$, köşegeni sıfır olan simetrik matrislerin doğrusudur.
 :::
 
 ::: solution exr:sie-graph-saddle
-$\varphi(x, y, z) = (x, y, z - xy)$ dönüşümü, tersi $\varphi^{-1}(u_1, u_2, u_3) = (u_1, u_2, u_3 + u_1 u_2)$ olan bir $\mathbb{R}^3$ difeomorfizmasıdır ve $S$'yi $u_3 = 0$ düzlemine gönderir. $F = z - xy$ fonksiyonunun gradyanı $(-y, -x, 1)$'dir ve hiçbir zaman sıfır olmaz, bu yüzden $0$ bir regüler değerdir ve $S = F^{-1}(0)$.
+$\varphi(x, y, z) = (x, y, z - xy)$ dönüşümü, tersi $\varphi^{-1}(u_1, u_2, u_3) = (u_1, u_2, u_3 + u_1 u_2)$ olan bir $\mathbb{R}^3$ difeomorfizmasıdır ve $S$'yi $u_3 = 0$ düzlemi üzerine gönderir. $F = z - xy$ fonksiyonunun gradyanı $(-y, -x, 1)$'dir ve hiçbir zaman sıfır olmaz, bu yüzden $0$ bir regüler değerdir ve $S = F^{-1}(0)$.
 
 $(u_1, u_2) = (1, 2)$ olan $p = (1, 2, 2)$ noktasında $\varphi$'nin koordinat vektörleri $D\varphi^{-1}$'in sütunlarıdır: $\partial/\partial u_1 = (1, 0, u_2) = (1, 0, 2)$ ve $\partial/\partial u_2 = (0, 1, u_1) = (0, 1, 1)$. @eq:sie-kernel gereğince teğet düzlem, $\nabla F(p) = (-2, -1, 1)$ vektörünün çekirdeği, yani $-2a - b + c = 0$ düzlemidir. İki vektör de bu denklemi sağlar, dolayısıyla iki betimleme uyuşur.
 :::
@@ -108,7 +108,7 @@ $(u_1, u_2) = (1, 2)$ olan $p = (1, 2, 2)$ noktasında $\varphi$'nin koordinat v
 ::: solution exr:sie-cone
 1. $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ açık kümesinde $g = x^2 + y^2 - z^2$ fonksiyonunun kritik noktası yoktur, bu yüzden $C \setminus \{\mathbf{0}\} = g^{-1}(0) \cap (\mathbb{R}^3 \setminus \{\mathbf{0}\})$ bu açık kümenin gömülü bir altmanifoldudur ve açık kümenin dilim haritaları $\mathbb{R}^3$'ün dilim haritalarıdır.
 2. İzdüşüm süreklidir ve sürekli tersi $(x, y) \mapsto (x, y, \sqrt{x^2 + y^2})$'dir.
-3. $C_+$'nın gömülü bir altmanifold olduğunu varsayın. $C_+ \setminus \{\mathbf{0}\}$, 1. maddedeki yüzeyin açık bir alt kümesi olduğundan boyutu $2$'dir. $P = T_{\mathbf{0}} C_+$ olsun ve $P$'nin $p$ izdüşümünün birebir olduğu bir koordinat düzlemi seçin. O zaman $d(p \circ \iota)_{\mathbf{0}}$ bir izomorfizmadır. Ters fonksiyon teoremi gereğince $p$, $C_+$ içinde $\mathbf{0}$'ın bir komşuluğunu düzlemin açık bir kümesi üzerine difeomorfik olarak gönderir ve $C_+$, $\mathbf{0}$ yakınında bu küme üzerinde pürüzsüz bir fonksiyonun grafiğidir. $(x, y)$-düzlemi üzerinde fonksiyon $\sqrt{x^2 + y^2}$'dir ve $\mathbf{0}$'da türevlenebilir değildir. $(x, z)$-düzlemi üzerinde bu imkânsızdır, çünkü $C_+$'nın $(0, t, t)$ ve $(0, -t, t)$ noktaları aynı $(0, t)$ noktasının üzerindedir. $(y, z)$-düzlemi için de durum aynıdır. Dolayısıyla $C_+$ gömülü bir altmanifold değildir.
+3. $C_+$'nın gömülü bir altmanifold olduğunu varsayın. $C_+ \setminus \{\mathbf{0}\}$, 1. maddedeki yüzeyin açık bir alt kümesi olduğundan boyutu $2$'dir. $P = T_{\mathbf{0}} C_+$ olsun ve $P$'nin $p$ izdüşümünün birebir olduğu bir koordinat düzlemi seçin. O zaman $d(p \circ \iota)_{\mathbf{0}}$ bir izomorfizmadır. Ters fonksiyon teoremi gereğince $p$, $C_+$ içinde $\mathbf{0}$'ın bir komşuluğunu düzlemin açık bir kümesi üzerine difeomorf olarak gönderir ve $C_+$, $\mathbf{0}$ yakınında bu küme üzerinde pürüzsüz bir fonksiyonun grafiğidir. $(x, y)$-düzlemi üzerinde fonksiyon $\sqrt{x^2 + y^2}$'dir ve $\mathbf{0}$'da türevlenebilir değildir. $(x, z)$-düzlemi üzerinde bu imkânsızdır, çünkü $C_+$'nın $(0, t, t)$ ve $(0, -t, t)$ noktaları aynı $(0, t)$ noktasının üzerindedir. $(y, z)$-düzlemi için de durum aynıdır. Dolayısıyla $C_+$ gömülü bir altmanifold değildir.
 :::
 
 ::: solution exr:sie-hopf-fibre
@@ -124,7 +124,7 @@ Jacobi matrisi $\begin{pmatrix} 1 & 1 \\ 2(x + y) & 2(x + y) \end{pmatrix}$'dir.
 ::: solution exr:sie-level-set-chart
 $\{ z > 0 \}$ üzerinde $u = x$, $v = y$, $s = x^2 + y^2 + z^2 - 1$ denklemlerinin, $1 + s - u^2 - v^2 > 0$ olduğunda tek çözümü $z = \sqrt{1 + s - u^2 - v^2}$'dir. Dolayısıyla $\varphi$, yarı uzaydan $\{ 1 + s > u^2 + v^2 \}$ açık kümesine birebir örten bir dönüşümdür ve pürüzsüz tersi şudur:
 $$ \varphi^{-1}(u, v, s) = \big( u, v, \sqrt{1 + s - u^2 - v^2} \big) . $$
-Bir nokta ancak ve ancak $s = 0$ ise $S^2$ içindedir, bu yüzden $\varphi$, dilim koordinatı sonda olan bir dilim haritasıdır. Onun $\hat\varphi(x, y, z) = (x, y)$ haritası, üst yarı kürenin daireye izdüşümüdür. $z = \sqrt{1 - x^2 - y^2}$ için @prop:sie-graph içindeki grafik haritası, açık dairenin üzerindeki silindirde tanımlı $(x, y, z - \sqrt{1 - x^2 - y^2})$ olan farklı bir dilim haritasıdır, ama aynı $\hat\varphi$ haritasını verir.
+Bir nokta ancak ve ancak $s = 0$ ise $S^2$ içindedir, bu yüzden $\varphi$, dilim koordinatı sonda olan bir dilim haritasıdır. Onun $\hat\varphi(x, y, z) = (x, y)$ haritası, üst yarım kürenin diske izdüşümüdür. $z = \sqrt{1 - x^2 - y^2}$ için @prop:sie-graph içindeki grafik haritası, açık diskin üzerindeki silindirde tanımlı $(x, y, z - \sqrt{1 - x^2 - y^2})$ olan farklı bir dilim haritasıdır, ama aynı $\hat\varphi$ haritasını verir.
 :::
 
 ::: solution exr:sie-dense-not-embedded
@@ -151,8 +151,8 @@ Her $dF_p$, aynı boyutlu uzaylar arasında birebir bir doğrusal dönüşümdü
 Stereografik görüntünün üçüncü koordinatı için $X_3 = x_3/(1 - x_4)$ yazın.
 
 1. Güney kutbu üzerindeki lif $(0, e^{it})$, yani $(0, 0, \cos t, \sin t)$ noktalarıdır ve görüntüleri $(0, 0, \cos t/(1 - \sin t))$'dir. Görüntü $X_3 = 0$ düzlemini yalnızca $t = -\pi/2$'de, $D$ içinde bulunan orijinde keser. $t = \pi/2$ noktası izdüşümün kutbudur.
-2. $r = \sqrt{1 + |a|^2}$ ve $a \ne 0$ olsun. Lif üzerinde $x_3 = \cos t/r$ ve $x_4 = \sin t/r$'dir, bu yüzden ancak ve ancak $\cos t = 0$ ise $X_3 = 0$ olur. $t = \pi/2$'de $z_1 = ia/r$ noktası, eksenden $(|a|/r)/(1 - 1/r) = |a|/(r - 1)$ uzaklıkta bir noktaya izdüşer. $r < 1 + |a|$ olduğundan bu uzaklık $1$'den büyüktür. $t = -\pi/2$'de uzaklık $|a|/(r + 1) < 1$'dir. Yani iki noktadan yalnızca biri $D$ içindedir.
-3. $t = -\pi/2$'de $dx_3/dt = -\sin t/r = 1/r$ ve $x_3 = 0$'dır, bu yüzden $dX_3/dt = (1/r)/(1 + 1/r) \ne 0$. Lif düzlemi, dolayısıyla $D$ dairesini, bir noktada transversal olarak keser ve düzlemle diğer kesişimi kapalı dairenin dışındadır. Böylece $D$ ile kesişimlerin işaretli sayısı $\pm 1$'dir ve bağlanma sayısı $\pm 1$'dir. 1. madde gereğince güney kutbu üzerindeki lif için de aynısı geçerlidir.
+2. $r = \sqrt{1 + |a|^2}$ ve $a \ne 0$ olsun. Lif üzerinde $x_3 = \cos t/r$ ve $x_4 = \sin t/r$'dir, bu yüzden ancak ve ancak $\cos t = 0$ ise $X_3 = 0$ olur. $t = \pi/2$'de $z_1 = ia/r$ noktası, eksenden $(|a|/r)/(1 - 1/r) = |a|/(r - 1)$ uzaklıkta bir noktaya izdüşer. $r < 1 + |a|$ olduğundan bu uzaklık $1$'den büyüktür. $t = -\pi/2$'de uzaklık $|a|/(r + 1) < 1$'dir. Yani iki noktadan tam olarak biri $D$ içindedir.
+3. $t = -\pi/2$'de $dx_3/dt = -\sin t/r = 1/r$ ve $x_3 = 0$'dır, bu yüzden $dX_3/dt = (1/r)/(1 + 1/r) \ne 0$. Lif düzlemi, dolayısıyla $D$ diskini, bir noktada transversal olarak keser ve düzlemle diğer kesişimi kapalı diskin dışındadır. Böylece $D$ ile kesişimlerin işaretli sayısı $\pm 1$'dir ve bağlanma sayısı $\pm 1$'dir. 1. madde gereğince güney kutbu üzerindeki lif için de aynısı geçerlidir.
 :::
 
 ::: solution exr:sie-whitney

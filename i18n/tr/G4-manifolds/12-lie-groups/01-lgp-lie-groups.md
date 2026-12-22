@@ -19,7 +19,7 @@ Pürüzsüz dönüşümler sürekli olduğundan, bir Lie grubu @def:spq-topologi
 Aşağıdaki örnekler bölümün her kısmında yeniden karşımıza çıkar.
 
 1. Toplamayla birlikte $\mathbb{R}^n$ uzayı bir Lie grubudur, çünkü $(x, y) \mapsto x - y$ doğrusaldır.
-2. Yukarıdaki hesaba göre $S^1$ çemberi. $S^1 \subset \mathbb{R}^2$ üzerindeki çarpım, $\mathbb{R}^2 \times \mathbb{R}^2 \to \mathbb{R}^2$ polinom dönüşümünün kısıtlamasıdır. Değerleri gömülü $S^1$ altmanifoldunda olan, $\mathbb{R}^2$'ye pürüzsüz bir dönüşüm, $S^1$'e pürüzsüzdür (@thm:sie-immersed-smooth).
+2. Yukarıdaki hesaba göre $S^1$ çemberi. $S^1 \subset \mathbb{R}^2$ üzerindeki çarpım, $\mathbb{R}^2 \times \mathbb{R}^2 \to \mathbb{R}^2$ biçimindeki bir polinom dönüşümün kısıtlamasıdır. Değerleri gömülü $S^1$ altmanifoldunda olan, $\mathbb{R}^2$'ye giden pürüzsüz bir dönüşüm, $S^1$'e giden bir dönüşüm olarak da pürüzsüzdür (@thm:sie-immersed-smooth).
 3. İki Lie grubunun çarpımı, @prop:smf-product içindeki çarpım yapısıyla ve her çarpandaki çarpımla birlikte bir Lie grubudur. Bu yüzden @ex:smf-torus içindeki $T^n = S^1 \times \dots \times S^1$ simidi, $S^1$ gibi değişmeli bir Lie grubudur.
 4. Tersinir matrisler $\mathrm{GL}_n(\mathbb{R})$, $M(n, \mathbb{R}) = \mathbb{R}^{n^2}$ içinde bir açık küme oluşturur (@ex:smf-gl). $AB$'nin elemanları, $A$ ile $B$'nin elemanlarının polinomlarıdır. Cramer kuralına göre $A^{-1}$'in elemanları, $\mathrm{GL}_n(\mathbb{R})$ üzerinde sıfır olmayan $\det A$'ya bölünmüş polinomlardır. Böylece $\mathrm{GL}_n(\mathbb{R})$, boyutu $n^2$ olan bir Lie grubudur ve aynı biçimde $\mathrm{GL}_n(\mathbb{C})$ boyutu $2n^2$ olan bir Lie grubudur.
 5. Doğrunun afin grubu $\mathrm{Aff}^+(\mathbb{R})$, doğrunun $a > 0$ olan $x \mapsto ax + b$ dönüşümlerinden oluşur. Dönüşümü, $a > 0$ açık yarı düzlemindeki $(a, b)$ ikilisi olarak yazarız. Bileşke şunu verir:
@@ -34,7 +34,7 @@ yani bir çarpımın uzunluğu, uzunlukların çarpımıdır.
 
 6. Birim kuaterniyonlar $S^3 \subset \mathbb{R}^4$ küresini oluşturur. $|pq| = |p||q|$ eşitliği gereğince bunlardan ikisinin çarpımı yine bir birim kuaterniyondur ve $q \in S^3$'ün tersi $\bar{q}$'dür. Çarpım, $\mathbb{R}^4$'ün çift doğrusal bir dönüşümünün kısıtlamasıdır. Bu yüzden $S^3$, boyutu $3$ olan bir Lie grubudur ve **birim kuaterniyonlar grubu** (group of unit quaternions) olarak adlandırılır. $ij = -ji$ olduğundan değişmeli değildir.
 
-Her manifold bir Lie grubu değildir. Aşağıdaki @prop:lgp-orientable, bir Lie grubunun teğet demetinin aşikâr olduğunu gösterir. Bu yüzden sıfırsız vektör alanı olmayan $S^2$ (@prop:drc-hairy-ball) hiçbir Lie grubu yapısı taşımaz. Yönlendirilebilir olmayan $\mathbb{R}P^2$ de taşımaz. Küreler arasında yalnızca $S^0$, $S^1$ ve $S^3$ Lie grubudur. Bu teoremi G12 açıklar.
+Her manifoldun bir Lie grubu olduğu doğru değildir. Aşağıdaki @prop:lgp-orientable, bir Lie grubunun teğet demetinin aşikâr olduğunu gösterir. Bu yüzden sıfırsız vektör alanı olmayan $S^2$ (@prop:drc-hairy-ball) hiçbir Lie grubu yapısı taşımaz. Yönlendirilebilir olmayan $\mathbb{R}P^2$ de taşımaz. Küreler arasında yalnızca $S^0$, $S^1$ ve $S^3$ Lie grubudur. Bu teoremi G12 açıklar.
 
 @fig:lgp-opening bölümün üç Lie grubunu gösterir: çember, birim kuaterniyonların $S^3$ küresi ve @prop:smf-so3-ball içindeki yuvar olarak dönme grubu $SO(3)$.
 

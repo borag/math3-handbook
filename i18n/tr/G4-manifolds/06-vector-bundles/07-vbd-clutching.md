@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$S^2$ küresi, ekvator boyunca birbirine yapıştırılmış iki dairedir. Her dairenin üzerindeki demet bir çarpımdır ve bütün demet, iki çarpımın ekvator boyunca nasıl yapıştırıldığıyla belirlenir. Yapıştırma, matrislerden oluşan bir döngüdür. Bu kısım $TS^2$ teğet demetini bu yolla okur ve @thm:vbd-ts2-nontrivial teoremini ispatlar.
+$S^2$ küresi, ekvator boyunca birbirine yapıştırılmış iki disktir. Her diskin üzerindeki demet bir çarpımdır ve bütün demet, iki çarpımın ekvator boyunca nasıl yapıştırıldığıyla belirlenir. Yapıştırma, matrislerden oluşan bir döngüdür. Bu kısım $TS^2$ teğet demetini bu yolla okur ve @thm:vbd-ts2-nontrivial teoremini ispatlar.
 
 ## Matris döngülerinden demetler
 
@@ -130,7 +130,7 @@ $$ g_{SN}(p) = b(p) \, a(p)^{-1} , \qquad p \in S^2 \setminus \{ N, S \} . $$ {#
 $$ A_s(\theta) = b\big( \varphi_S^{-1}((1 - s)\mathbf{u}) \big) \, a\big( \varphi_N^{-1}((1 - s)\mathbf{u}) \big)^{-1} , \qquad \mathbf{u} = (\cos\theta, \sin\theta) . $$
 $\varphi_S^{-1}((1 - s)\mathbf{u})$ noktası ekvatordan $b$'nin tanımlı olduğu $N$'ye gider, $\varphi_N^{-1}((1 - s)\mathbf{u})$ ise $a$'nın tanımlı olduğu $S$'ye gider. Böylece $A_s(\theta)$ tersinirdir ve $(s, \theta)$ bakımından pürüzsüzdür. $s = 0$ için iki nokta da ekvatorun $\mathbf{u}$ noktasıdır ve @eq:vbd-frame-split gereğince $A_0 = c_{TS^2}$ olur. $s = 1$ için $A_1(\theta) = b(N) \, a(S)^{-1}$ döngüsü sabittir. @lem:vbd-winding-homotopy gereğince $w(c_{TS^2}) = w(A_1) = 0$ olur. Bu, @prop:vbd-clutching-degree ile çelişir, dolayısıyla global çatı yoktur.
 
-Aynı argüman daha fazlasını gösterir. İki kapak üzerinde aşikârlaştırmaları olan $S^2$ üzerindeki bir demet aşikârsa, yapıştırma fonksiyonu sabit bir döngüye deforme edilebilir ve dolanım sayısı $0$'dır. Bu yüzden $m \ne 0$ için $E_{R_m}$ aşikâr değildir. $S^2$ üzerinde rankı $2$ olan yönlendirilmiş demetlerin izomorfizma sınıflarının, determinantı pozitif bir yapıştırma fonksiyonunun dolanım sayısı aracılığıyla tam sayılara karşılık geldiği gösterilebilir [@steenrod1951]. $\varphi_S$ haritasını $(u^1, u^2) \mapsto (u^1, -u^2)$ yansımasıyla değiştirirsek, $TS^2$'nin yapıştırma fonksiyonu dolanım sayısı $-2$ olan bir dönme döngüsü olur (@exr:vbd-clutching-ts2).
+Aynı argüman daha fazlasını gösterir. $S^2$ üzerinde, iki kapak üzerinde aşikârlaştırmaları olan bir demet aşikârsa, yapıştırma fonksiyonu sabit bir döngüye deforme edilebilir ve dolanım sayısı $0$'dır. Bu yüzden $m \ne 0$ için $E_{R_m}$ aşikâr değildir. $S^2$ üzerinde rankı $2$ olan yönlendirilmiş demetlerin izomorfizma sınıflarının, determinantı pozitif bir yapıştırma fonksiyonunun dolanım sayısı aracılığıyla tam sayılara karşılık geldiği gösterilebilir [@steenrod1951]. $\varphi_S$ haritasını $(u^1, u^2) \mapsto (u^1, -u^2)$ yansımasıyla değiştirirsek, $TS^2$'nin yapıştırma fonksiyonu dolanım sayısı $-2$ olan bir dönme döngüsü olur (@exr:vbd-clutching-ts2).
 
 ## Çember üzerindeki doğru demetleri
 

@@ -61,10 +61,10 @@ $p_1, \dots, p_m$, $n \ge 2$ olmak üzere $\mathbb{R}^n$ içinde farklı noktala
 :::
 
 ::: exercise exr:drc-genus-two {level=3}
-$\Sigma_2$, cinsi $2$ olan yüzey olsun. Bu yüzey, her biri kapalı bir daire çıkarılmış bir simit olan $U$ ve $V$ açık kümelerinin birleşimidir ve $U \cap V$ açık bir dairesel halkadır.
+$\Sigma_2$, cinsi $2$ olan yüzey olsun. Bu yüzey, her biri kapalı bir disk çıkarılmış bir simit olan $U$ ve $V$ açık kümelerinin birleşimidir ve $U \cap V$ açık bir dairesel halkadır.
 
-1. Bir noktası çıkarılmış simidin Betti sayılarının $1, 2, 0$ olduğunu gösterin. Simidi, bir noktası çıkarılmış simit ile küçük bir dairenin birleşimi olarak alıp Mayer-Vietoris kullanın.
-2. Kapalı bir dairesi çıkarılmış simidin gruplarının, bir noktası çıkarılmış simidinkilerle aynı olduğunu gösterin.
+1. Bir noktası çıkarılmış simidin Betti sayılarının $1, 2, 0$ olduğunu gösterin. Simidi, bir noktası çıkarılmış simit ile küçük bir diskin birleşimi olarak alıp Mayer-Vietoris kullanın.
+2. Kapalı bir diski çıkarılmış simidin gruplarının, bir noktası çıkarılmış simidinkilerle aynı olduğunu gösterin.
 3. $\Sigma_2 = U \cup V$ için Mayer-Vietoris kullanarak $b_1(\Sigma_2) = 4$ ve $b_2(\Sigma_2) = 1$ olduğunu ispatlayın. $H^2(\Sigma_2) \ne 0$ olduğunu kullanabilirsiniz (@thm:drc-top-cohomology teoreminin madde 2'si).
 :::
 
@@ -73,7 +73,7 @@ $F \colon S^n \to S^n$ pürüzsüz bir dönüşüm olsun.
 
 1. Her $x$ için $F(x) \ne x$ ise, $F$ dönüşümünün antipodal dönüşüme homotop olduğunu gösterin. Homotopiyi $F(x)$ noktasından $-x$ noktasına giden büyük çember boyunca kurun. $\deg F = (-1)^{n+1}$ sonucuna varın.
 2. Her $x$ için $F(x) \ne -x$ ise $\deg F = 1$ olduğunu gösterin.
-3. $n$ çift olsun. $F$ dönüşümünün, $F(x) = x$ olan bir noktası ya da $F(x) = -x$ olan bir noktası olduğunu gösterin.
+3. $n$ çift sayı olsun. $F$ dönüşümünün, $F(x) = x$ olan bir noktası ya da $F(x) = -x$ olan bir noktası olduğunu gösterin.
 :::
 
 ::: exercise exr:drc-derham1931 {level=4 source=derham1931}
@@ -85,17 +85,17 @@ De Rham'ın tezi, kapalı bir manifold hakkında iki önerme ispatlar [@derham19
 :::
 
 ::: exercise exr:drc-bott1982 {level=4 source=bott1982}
-Bott ve Tu, sonluluğu, dualiteyi ve Künneth formülünü iyi bir örtü üzerinde tek bir tümevarımla ispatlar [@bott1982, Kısım 5].
+Bott ve Tu, sonluluğu, dualiteyi ve Künneth formülünü bir iyi örtü üzerinde tek bir tümevarımla ispatlar [@bott1982, Kısım 5].
 
 1. $M$ manifoldunun sonlu bir iyi örtüsü olsun. Açık kümelerin sayısı üzerinden tümevarımla, her $H^k(M)$ grubunun sonlu boyutlu olduğunu ispatlayın. $U_1 \cup \dots \cup U_{m-1}$ ve $U_m$ için @eq:drc-mayer-vietoris dizisini kullanın ve kesişimin $m - 1$ kümeli bir iyi örtüsü olduğunu gösterin.
 2. $H^1_c(\mathbb{R})$, $\mathbb{R}$ üzerinde kompakt destekli kapalı $1$-formların, $f$ kompakt destekli olmak üzere $df$ formlarına göre bölüm uzayı olsun. $\int_{\mathbb{R}}$ dönüşümünün bir $H^1_c(\mathbb{R}) \cong \mathbb{R}$ izomorfizması olduğunu gösterin.
-3. $H^1_c(\mathbb{R}) \ne H^1(\mathbb{R})$ olduğunu ve @eq:drc-poincare-pairing içindeki gibi ikisinden hangisinin $H^0(\mathbb{R})$ ile eşleştiğini açıklayın.
+3. neden $H^1_c(\mathbb{R}) \ne H^1(\mathbb{R})$ olduğunu ve @eq:drc-poincare-pairing içindeki gibi ikisinden hangisinin $H^0(\mathbb{R})$ ile eşleştiğini açıklayın.
 :::
 
 ::: exercise exr:drc-compute-betti {level=2 compute=true}
 `examples/G4/cohomology` paketi, @alg:drc-betti ile Betti sayılarını hesaplar.
 
-1. Simidi ve Klein şişesini, $3 \times 4$ karelik test yardımcısı `grid` ile kurun (testler $3 \times 3$ ve $4 \times 4$ kullanır) ve Betti sayılarını iki cisim üzerinde de hesaplayın.
+1. Simidi ve Klein şişesini, `grid` test yardımcısıyla $3 \times 4$ kare üzerinde kurun (testler $3 \times 3$ ve $4 \times 4$ kullanır) ve Betti sayılarını iki cisim üzerinde de hesaplayın.
 2. Sekizyüzlünün $\pm e_1, \pm e_2, \pm e_3$ olmak üzere $6$ köşesi ve $8$ üçgeni vardır. Betti sayılarını hesaplayın ve dörtyüzlünün Betti sayılarıyla karşılaştırın.
 3. $S^3$ uzayının bir üçgenlemesi olan $4$-simpleksin sınırının Betti sayılarını hesaplayın.
 :::

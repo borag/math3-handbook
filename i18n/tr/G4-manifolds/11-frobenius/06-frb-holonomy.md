@@ -84,6 +84,6 @@ Bu teoreme **Chow teoremi** (Chow's theorem) denir ve onu ispatsız veriyoruz [@
 
 ::: check chk:frb-holonomy
 1. @eq:frb-contact-frame içindeki $X$ ve $Y$ alanlarının bir $(x, y, z)$ noktasından başlayan dört akışının oluşturduğu boşluğu hesaplayın.
-2. $(1, 0)$ noktasından başlayıp saat yönünün tersine bir kez dolaşılan birim çemberi, $(1, 0, 0)$ noktasından başlayan ve $\ker(dz - y \, dx)$'e teğet bir eğriye yükseltin. Eğri nerede biter?
+2. $(1, 0)$ noktasından başlayıp saat yönünün tersine bir kez dolaşılan birim çemberi, $(1, 0, 0)$ noktasından başlayan ve $\ker(dz - y \, dx)$'e teğet bir eğriye kaldırın. Eğri nerede biter?
 3. Araba için $[S, [V, S]]$ ve $[V, [V, S]]$ ifadelerini hesaplayın.
 :::

@@ -10,7 +10,7 @@ Bu kontrol kitabın dönüm noktasını sınar: sınırı olan, kompakt, yönlen
 
 ## Manifoldlar ve dönüşümler
 
-1. $\mathbb{R}P^2$ noktalarını $[x : y : z]$ ile yazın. $\mathbb{R}P^2$'yi örten üç harita verin ve tanım kümelerini belirtin. $\{x \ne 0\}$ üzerindeki haritadan $\{y \ne 0\}$ üzerindeki haritaya geçiş dönüşümünü, tanım kümesini ve Jacobi determinantını bulun. Atlas neden pürüzsüzdür? Determinant, kesişim üzerinde tek bir işaret korur mu?
+1. $\mathbb{R}P^2$ noktalarını $[x : y : z]$ ile yazın. $\mathbb{R}P^2$'yi örten üç harita verin ve tanım kümelerini belirtin. $\{x \ne 0\}$ üzerindeki haritadan $\{y \ne 0\}$ üzerindeki haritaya geçiş dönüşümünü, tanım kümesini ve Jacobi determinantını bulun. Atlas neden pürüzsüzdür? Determinantın işareti kesişim üzerinde hep aynı mı kalır?
 2. $SO(3)$'ün, gerçek $3 \times 3$ matrislerin $M(3, \mathbb{R}) = \mathbb{R}^9$ uzayında kompakt bir gömülü altmanifold olduğunu gösterin. Boyutunu ve $I$ noktasındaki ve bir $A$ dönmesindeki teğet uzaylarını bulun. $SO(3)$ neden $O(3)$ içinde hem açık hem kapalıdır?
 3. Her pürüzsüz manifoldun bir Riemann metriği olduğunu göstermek için birimin ayrışımını kullanın. Aynı yöntem, hiçbir yerde sıfır olmayan yerel vektör alanlarına uygulandığında $S^2$ üzerinde başarısız olur. Başarısız olan adımı bulun ve hangi teoremin hiçbir onarımın mümkün olmadığını gösterdiğini söyleyin.
 

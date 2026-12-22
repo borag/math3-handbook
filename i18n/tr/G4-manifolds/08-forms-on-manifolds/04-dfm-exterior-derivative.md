@@ -45,7 +45,7 @@ Varlık için, her haritada $\Omega(U)$ üzerinde $d_U$'yu @eq:dfm-d-coordinates
 :::
 
 ::: definition def:dfm-exterior-derivative (Dış türev)
-@thm:dfm-exterior-derivative içindeki $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ dönüşümleri ailesine, $M$ üzerindeki **manifold üzerinde dış türev** (exterior derivative on a manifold) denir.
+@thm:dfm-exterior-derivative içindeki $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ dönüşümleri ailesine, $M$ için **manifold üzerinde dış türev** (exterior derivative on a manifold) denir.
 :::
 
 $d(df) = 0$ kuralı bütün formlara genişler.
@@ -60,11 +60,11 @@ Bir haritada çalışın; orada $d\omega = \sum_I d\omega_I \wedge dx^I$ olur. �
 
 $\mathbb{R}^n$ üzerinde özellik 3, @thm:d-squared-zero ispatındaki gibi, ikinci türevlerin $\partial_i \partial_j f = \partial_j \partial_i f$ simetrisidir.
 
-## d geri çekmeyle yer değiştirir
+## d geri çekmeyle değişmelidir
 
-Formülün haritaya bağlı olmamasının ikinci bir nedeni daha vardır. Harita değişimi, $\mathbb{R}^n$ içindeki açık kümeler arasında bir $\tau$ difeomorfizmasıdır ve iki haritadaki bileşenler $\tau^*$ geri çekmesiyle ilişkilidir. N2, geri çekmenin $d$ ile yer değiştirdiğini ispatlamıştı (@thm:pullback-commutes-d). Bu yüzden bir haritadaki formül, diğer haritadaki formüle geri çekilir. Aynı şey manifoldların bütün pürüzsüz dönüşümleri için geçerlidir.
+Formülün haritaya bağlı olmamasının ikinci bir nedeni daha vardır. Harita değişimi, $\mathbb{R}^n$ içindeki açık kümeler arasında bir $\tau$ difeomorfizmasıdır ve iki haritadaki bileşenler $\tau^*$ geri çekmesiyle ilişkilidir. N2, geri çekmenin $d$ ile değişmeli olduğunu ispatlamıştı (@thm:pullback-commutes-d). Bu yüzden bir haritadaki formül, diğer haritadaki formüle geri çekilir. Aynı şey manifoldların bütün pürüzsüz dönüşümleri için geçerlidir.
 
-::: theorem thm:dfm-pullback-d (Geri çekme d ile yer değiştirir)
+::: theorem thm:dfm-pullback-d (Geri çekme d ile değişmelidir)
 $F \colon M \to N$ pürüzsüz ve $\omega \in \Omega^k(N)$ olsun. O zaman $F^*(d\omega) = d(F^*\omega)$ olur.
 :::
 
@@ -196,7 +196,7 @@ func (w Form) Lie(X []Poly) Form {
 }
 ```
 
-Aritmetik kesindir, bu yüzden testler yaklaşık değerleri değil, özdeşlikleri kontrol eder. $\mathbb{R}^4$ üzerinde dereceleri $0$ ile $3$ arasında olan ve katsayılarının derecesi en çok $4$ olan $200$ rastgele formda $d(d\omega)$ sıfır formdur. $100$ rastgele çiftte özellik 2'deki çarpım kuralı, işaretiyle birlikte geçerlidir. $20$ rastgele polinom $F \colon \mathbb{R}^3 \to \mathbb{R}^4$ dönüşümü için @thm:dfm-pullback-d geçerlidir ve $F^*$ kama çarpımını korur. $\mathbb{R}^3$ üzerinde $30$ rastgele $1$-form ve alan çifti için @eq:dfm-invariant-formula geçerlidir. Bir test de rastgele bir alan için @prop:dfm-grad-curl-div içindeki üç formülü doğrular.
+Aritmetik kesindir, bu yüzden testler yaklaşık değerleri değil, özdeşlikleri kontrol eder. $\mathbb{R}^4$ üzerinde dereceleri $0$'dan $3$'e kadar olan ve katsayılarının derecesi en çok $4$ olan $200$ rastgele formda $d(d\omega)$ sıfır formdur. $100$ rastgele çiftte özellik 2'deki çarpım kuralı, işaretiyle birlikte geçerlidir. $20$ rastgele polinom $F \colon \mathbb{R}^3 \to \mathbb{R}^4$ dönüşümü için @thm:dfm-pullback-d geçerlidir ve $F^*$ kama çarpımını korur. $\mathbb{R}^3$ üzerinde $30$ rastgele $1$-form ve alan çifti için @eq:dfm-invariant-formula geçerlidir. Bir test de rastgele bir alan için @prop:dfm-grad-curl-div içindeki üç formülü doğrular.
 
 ::: check chk:dfm-exterior-derivative
 1. $\mathbb{R}^3$ üzerinde $d(xy \, dz)$ ve $d(d(xy \, dz))$ ifadelerini hesaplayın.

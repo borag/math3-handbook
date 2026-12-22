@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kapalı daire bir manifold değildir: kenar çemberinin bir noktasının, $\mathbb{R}^2$'nin bir açık kümesine homeomorf olan bir komşuluğu yoktur. Bir kenar noktasının yakınında yarı düzlemin bir parçası gibi görünür. Bölüm 9'daki Stokes teoremi bu tür uzaylara ihtiyaç duyar, çünkü bir bölge üzerindeki integrali bölgenin kenarı üzerindeki bir integralle ilişkilendirir.
+Kapalı disk bir manifold değildir: kenar çemberinin bir noktasının, $\mathbb{R}^2$'nin bir açık kümesine homeomorf olan bir komşuluğu yoktur. Bir kenar noktasının yakınında yarı düzlemin bir parçası gibi görünür. Bölüm 9'daki Stokes teoremi bu tür uzaylara ihtiyaç duyar, çünkü bir bölge üzerindeki integrali bölgenin kenarı üzerindeki bir integralle ilişkilendirir.
 
 ## Yarı uzay
 
@@ -16,7 +16,7 @@ $$ \mathbb{H}^n = \{ (x^1, \dots, x^n) \in \mathbb{R}^n : x^n \ge 0 \} , $$
 Bu kümenin $\mathbb{R}^n$ içindeki içi $x^n > 0$ kümesidir. Sınırı ise $x^n = 0$ hiperdüzlemidir. Bu hiperdüzlemi $\partial \mathbb{H}^n$ ile yazar ve $\mathbb{R}^{n-1}$ ile özdeşleştiririz.
 :::
 
-$\mathbb{H}^n$'nin açık kümeleri, $O$ kümesi $\mathbb{R}^n$'de açık olmak üzere $O \cap \mathbb{H}^n$ biçimindeki kümelerdir. Böyle bir küme, $\{ \lVert \mathbf{x} \rVert < 1, x^n \ge 0 \}$ yarım dairesi gibi, $\partial \mathbb{H}^n$'nin noktalarını içerebilir. Bu küme üzerindeki bir dönüşüm için, tanım kümesine küçük bir yuvarın sığmadığı bu noktalarda pürüzsüzlüğün bir anlamı gerekir.
+$\mathbb{H}^n$'nin açık kümeleri, $O$ kümesi $\mathbb{R}^n$'de açık olmak üzere $O \cap \mathbb{H}^n$ biçimindeki kümelerdir. Böyle bir küme, $\{ \lVert \mathbf{x} \rVert < 1, x^n \ge 0 \}$ yarım diski gibi, $\partial \mathbb{H}^n$'nin noktalarını içerebilir. Bu küme üzerindeki bir dönüşüm için, tanım kümesine küçük bir yuvarın sığmadığı bu noktalarda pürüzsüzlüğün bir anlamı gerekir.
 
 $A \subseteq \mathbb{R}^n$ kümesinden $\mathbb{R}^k$'ya giden bir $F$ dönüşümü, $A$'nın her noktasının $\mathbb{R}^n$'de bir açık komşuluğu $O$ ve $O \cap A$ üzerinde $F$ ile çakışan pürüzsüz bir $\tilde F \colon O \to \mathbb{R}^k$ dönüşümü varsa pürüzsüzdür. $\mathbb{R}^n$'nin bir açık kümesi $A$ için bu, olağan anlamdır. $\mathbb{H}^n$'nin bir açık kümesi üzerindeki bir dönüşüm için, $\tilde F$'nin $\partial \mathbb{H}^n$'nin bir noktasındaki kısmi türevleri, $F$'nin $\mathbb{H}^n$ içinden alınan fark bölümlerinin limitleridir. Dolayısıyla genişletmeye bağlı değildirler.
 
@@ -32,7 +32,7 @@ Bir $n$-manifoldun her noktasının $\mathbb{R}^n$'nin bir açık yuvarı üzeri
 $M$ sınırı olan bir manifold olsun. Bir $p \in M$ noktası, $p$'deki bir harita onu $\mathbb{H}^n$'nin içine, yani $x^n > 0$ kümesine gönderiyorsa bir iç noktadır; bir harita onu $\partial \mathbb{H}^n$'ye gönderiyorsa bir sınır noktasıdır. $M$'nin sınır noktalarının $\partial M$ kümesine **manifoldun sınırı** (boundary of a manifold), iç noktalarının $\operatorname{Int} M$ kümesine **manifoldun içi** (interior of a manifold) denir.
 :::
 
-Bu sözcükler, topolojide bir alt kümenin sınırından ve içinden farklıdır; onlar alt kümenin çevresindeki bir uzaya bağlıdır. Açık daire, $\mathbb{R}^2$'nin bir alt kümesi olarak, topolojik sınırı çember olan bir kümedir. Bir manifold olarak sınırı boştur, çünkü birim dönüşüm $\mathbb{R}^2$'ye giden bir haritadır. Kapalı daire $\bar D$ için iki anlam aynı çemberi verir ama bunun nedeni ispat gerektirir: @ex:smf-closed-ball.
+Bu sözcükler, topolojide bir alt kümenin sınırından ve içinden farklıdır; onlar alt kümenin çevresindeki bir uzaya bağlıdır. Açık disk, $\mathbb{R}^2$'nin bir alt kümesi olarak, topolojik sınırı çember olan bir kümedir. Bir manifold olarak sınırı boştur, çünkü birim dönüşüm $\mathbb{R}^2$'ye giden bir haritadır. Kapalı disk $\bar D$ için iki anlam aynı çemberi verir ama bunun nedeni ispat gerektirir: @ex:smf-closed-ball.
 
 Bir nokta hem iç nokta hem sınır noktası olabilir mi? O zaman bir harita onu $x^n > 0$ içine, ikinci bir harita $\partial \mathbb{H}^n$ içine gönderirdi. Geçiş dönüşümü, $\mathbb{R}^n$'nin bir açık kümesinden, $\partial \mathbb{H}^n$'nin bir noktasının $\mathbb{H}^n$ içindeki bir komşuluğu üzerine bir homeomorfizma olurdu. Bu mümkün değildir. Pürüzsüz manifoldlar için Bölüm 2 bunu ters fonksiyon teoremiyle, topolojik manifoldlar için G5 boyutun değişmezliğinin araçlarıyla ispatlar. Şimdi bunu kullanıyoruz.
 
@@ -58,20 +58,20 @@ $$ \varphi(\mathbf{x}) = \big( \psi(\mathbf{x}/\lVert \mathbf{x} \rVert), \ 1 - 
 Tersi $(\mathbf{u}, t) \mapsto (1 - t)\psi^{-1}(\mathbf{u})$ dönüşümüdür. İki dönüşüm de $\mathbb{R}^n \setminus \{ \mathbf{0} \}$ ve $\mathbb{R}^n$'nin açık kümeleri üzerindeki pürüzsüz dönüşümlerin bileşkeleri olarak pürüzsüzdür. Dolayısıyla bu haritalar ve birim harita pürüzsüz bir atlas oluşturur ve haritalar birim küreyi $t = 0$'a gönderdiği için $\partial \bar B^n = S^{n-1}$'dir.
 :::
 
-@fig:smf-boundary, kapalı daire $\bar B^2$'nin bir kenar noktasındaki bir haritasını ve dolu simidin bir haritasını gösteriyor.
+@fig:smf-boundary, kapalı disk $\bar B^2$'nin bir kenar noktasındaki bir haritasını ve dolu simidin bir haritasını gösteriyor.
 
 ::: figure fig:smf-boundary {fig=g4-smf-boundary width=1.0}
-Sınırı olan manifoldların haritaları. Kapalı dairenin kenarındaki boyalı bir parça, $\mathbb{H}^2$ yarı düzleminin bir yarım dairesine gider ve kenar $x^2 = 0$ doğrusu üzerine düşer. Dolu simidin yüzeyindeki bir yama, yarı uzayın $\partial \mathbb{H}^3$ tabanı üzerinde duran bir kutuya gider.
+Sınırı olan manifoldların haritaları. Kapalı diskin kenarındaki gölgeli bir parça, $\mathbb{H}^2$ yarı düzleminin bir yarım diskine gider ve kenar $x^2 = 0$ doğrusu üzerine düşer. Dolu simidin yüzeyindeki bir yama, yarı uzayın $\partial \mathbb{H}^3$ tabanı üzerinde duran bir kutuya gider.
 :::
 
 İşte ayrıntıları alıştırmalara bırakılan başka örnekler.
 
 1. Kapalı üst yarım küre $\{ \mathbf{x} \in S^2 : z \ge 0 \}$. Ekvatorun $x > 0$ olan bir noktasının yakınında $(x, y, z) \mapsto (y, z)$ dönüşümü $\mathbb{H}^2$'ye giden bir haritadır. Sınırı ekvatordur.
-2. Sınırsız bir $M$ manifoldu ile bir aralığın çarpımı $M \times [0, 1]$. Haritaları, $M$'nin haritalarının $[0, 1]$'in haritalarıyla çarpımlarıdır. Sınırı $M \times \{ 0 \} \cup M \times \{ 1 \}$'dir.
+2. Sınırı olmayan bir $M$ manifoldu ile bir aralığın çarpımı $M \times [0, 1]$. Haritaları, $M$'nin haritalarının $[0, 1]$'in haritalarıyla çarpımlarıdır. Sınırı $M \times \{ 0 \} \cup M \times \{ 1 \}$'dir.
 3. Dolu simit $S^1 \times \bar B^2$. Sınırı $S^1 \times S^1$ simididir.
 
 ::: pitfall
-$[0, 1]^2$ kapalı karesi, kapalı daireye homeomorf olduğu için sınırı olan topolojik bir manifolddur. Ama $\mathbb{R}^2$ içinde doğal biçimde sınırı olan pürüzsüz bir manifold değildir. Bir köşede çeyrek düzlem $\{ x \ge 0, y \ge 0 \}$ gibi görünür ve $\mathbb{R}^2$'de $0$'ın bir komşuluğunun hiçbir difeomorfizması bir çeyrek düzlemi bir yarı düzlem üzerine göndermez. Böyle bir difeomorfizmanın $0$'daki diferansiyeli çeyrek düzlemi bir yarı düzlem üzerine gönderirdi. Oysa tersinir bir doğrusal dönüşüm çeyrek düzlemi açısı $\pi$'den küçük bir açısal bölge üzerine götürür. $[0, 1] \times [0, 1]$ gibi sınırı olan iki manifoldun çarpımı da aynı biçimde köşelere sahiptir. Bazı kitaplar ve Mathlib, haritaları $\{ x^1 \ge 0, \dots, x^k \ge 0 \}$ kümelerine giden köşeli manifoldları kullanır. G4 bunları geliştirmez. Bölüm 9, köşelere izin veren Stokes teoremi biçimini verir ve böylece teorem bir küp için de geçerli olur.
+$[0, 1]^2$ kapalı karesi, kapalı diske homeomorf olduğu için sınırı olan topolojik bir manifolddur. Ama $\mathbb{R}^2$ içinde doğal biçimde sınırı olan pürüzsüz bir manifold değildir. Bir köşede çeyrek düzlem $\{ x \ge 0, y \ge 0 \}$ gibi görünür ve $\mathbb{R}^2$'de $0$'ın bir komşuluğunun hiçbir difeomorfizması bir çeyrek düzlemi bir yarı düzlem üzerine göndermez. Böyle bir difeomorfizmanın $0$'daki diferansiyeli çeyrek düzlemi bir yarı düzlem üzerine gönderirdi. Oysa tersinir bir doğrusal dönüşüm çeyrek düzlemi açısı $\pi$'den küçük bir açısal bölge üzerine götürür. $[0, 1] \times [0, 1]$ gibi sınırı olan iki manifoldun çarpımı da aynı biçimde köşelere sahiptir. Bazı kitaplar ve Mathlib, haritaları $\{ x^1 \ge 0, \dots, x^k \ge 0 \}$ kümelerine giden köşeli manifoldları kullanır. G4 bunları geliştirmez. Bölüm 9, Stokes teoreminin köşelere izin veren biçimini verir ve böylece teorem bir küp için de geçerli olur.
 :::
 
 ::: check chk:smf-boundary

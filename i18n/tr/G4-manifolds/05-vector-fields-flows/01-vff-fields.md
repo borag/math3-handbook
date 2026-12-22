@@ -16,7 +16,7 @@ Toplam ve katlar her noktada alınır: $(X + Y)_p = X_p + Y_p$ ve $(cX)_p = c X_
 
 Bir $(U, (x^i))$ haritasında, $p \in U$ olan her $X_p$ vektörünün @eq:tgt-components gereğince bileşenleri vardır:
 $$ X_p = \sum_{i=1}^n X^i(p) \, \frac{\partial}{\partial x^i}\Big|_p , \qquad X^i(p) = X_p(x^i) . $$ {#eq:vff-components}
-$X^i \colon U \to \mathbb{R}$ fonksiyonları, $X$'in bu haritadaki bileşen fonksiyonlarıdır. $TM$ üzerindeki @eq:tgt-natural-chart doğal haritasında $X$'in yerel temsilcisi $\mathbf{x} \mapsto (\mathbf{x}, X^1, \dots, X^n)$ olur ve bileşenler $\mathbf{x}$'in fonksiyonları olarak yazılır. Bu yüzden $X$ ancak ve ancak bir atlasın her haritasında bileşen fonksiyonları pürüzsüz ise pürüzsüzdür. $\mathbb{R}^n$ içinde özdeşlik haritasıyla donatılmış açık bir kümede pürüzsüz bir vektör alanı, N2'nin pürüzsüz vektör alanıdır.
+$X^i \colon U \to \mathbb{R}$ fonksiyonları, $X$'in bu haritadaki bileşen fonksiyonlarıdır. $TM$ üzerindeki @eq:tgt-natural-chart doğal haritasında $X$'in yerel temsilcisi $\mathbf{x} \mapsto (\mathbf{x}, X^1, \dots, X^n)$ olur ve bileşenler $\mathbf{x}$'in fonksiyonları olarak yazılır. Bu yüzden $X$ ancak ve ancak bir atlasın her haritasında bileşen fonksiyonları pürüzsüz ise pürüzsüzdür. $\mathbb{R}^n$ içinde birim haritayla donatılmış açık bir kümede pürüzsüz bir vektör alanı, N2'nin pürüzsüz vektör alanıdır.
 
 ## İlk örnekler
 
@@ -48,11 +48,11 @@ $\mathbb{R}^3$ üzerinde $Z(x, y, z) = (-y, x, 0)$ olsun. $p \in S^2$ için $p \
 $T^2$, @ex:smf-torus içindeki açı haritalarıyla birlikte @eq:smf-torus dönel simiti olsun. İki açı haritası, her açıda $2\pi$'nin bir katı kadar bir ötelemeyle birbirinden ayrılır ve bu ötelemenin Jacobi matrisi birim matristir. Bu yüzden $a$ ve $b$ sabitleri için $a \, \partial/\partial u + b \, \partial/\partial v$ alanı her açı haritasında aynıdır ve $T^2$ üzerinde pürüzsüz bir vektör alanıdır. $(a, b) \ne (0, 0)$ ise sıfırı yoktur. @fig:vff-opening içindeki (b) paneli $a = 1$, $b = \frac12$ durumunu gösterir. $\mathbb{R}^3$ vektörü olarak bu alan $a \, \mathbf{x}_u + b \, \mathbf{x}_v$'dir.
 :::
 
-## Tek boyutlu küreler üzerinde hiçbir yerde sıfır olmayan alanlar
+## Boyutu tek sayı olan küreler üzerinde hiçbir yerde sıfır olmayan alanlar
 
-Çemberde ve simitte sıfırı olmayan alanlar vardır. Tek boyutlu her küre de böyledir.
+Çemberde ve simitte sıfırı olmayan alanlar vardır. Boyutu tek sayı olan her küre de böyledir.
 
-::: proposition prop:vff-odd-spheres (Tek boyutlu küreler)
+::: proposition prop:vff-odd-spheres (Boyutu tek sayı olan küreler)
 $S^{2n - 1} \subseteq \mathbb{R}^{2n}$ üzerinde
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 alanı pürüzsüz bir vektör alanıdır ve her noktada $\lVert X(p) \rVert = 1$ olur. Özellikle sıfırı yoktur.
@@ -68,7 +68,7 @@ $z_k = x_{2k - 1} + i x_{2k}$ ile @eq:vff-odd-field alanı, $\mathbb{C}^n$ üzer
 (a) $S^1$'in dönme alanı, @eq:vff-odd-field içindeki $n = 1$ durumu. (b) $S^3$ üzerindeki Hopf alanı, $n = 2$ durumu, $(0, 0, 0, 1)$ noktasından $\mathbb{R}^3$ içine yapılan stereografik izdüşümden sonra. Oklar $t \mapsto e^{it}z$ biçimindeki beş çember boyunca uzanır. Bu çemberlerin herhangi ikisi birbirine geçmiştir.
 :::
 
-Çift boyutlu küreler üzerinde bu fikir işlemez, çünkü $\mathbb{R}^{2n + 1}$ tek boyutludur ve karmaşık bir uzay değildir. G3, $S^2$ üzerindeki her alanın bir sıfırı olduğunu ispatladı. Bu bölümün son kısmı bu teoremi hatırlatır ve Bölüm 10 onu her çift boyutlu küre için ispatlar.
+Boyutu çift olan küreler üzerinde bu fikir işlemez, çünkü $\mathbb{R}^{2n + 1}$ uzayının boyutu tek sayıdır, yani bu uzay karmaşık bir uzay değildir. G3, $S^2$ üzerindeki her alanın bir sıfırı olduğunu ispatladı. Bu bölümün son kısmı bu teoremi hatırlatır ve Bölüm 10 onu boyutu çift olan her küre için ispatlar.
 
 ## Türetme olarak alanlar
 

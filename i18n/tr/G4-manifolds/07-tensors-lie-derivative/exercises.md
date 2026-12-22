@@ -99,18 +99,18 @@ $X$ ve $Y$ pürüzsüz vektör alanları, $A$ da pürüzsüz bir kovaryant tens�
 :::
 
 ::: exercise exr:tlie-riemann {level=4 source=riemann1868}
-Riemann'ın 1854'te verilen ve ölümünden sonra basılan *Ueber die Hypothesen, welche der Geometrie zu Grunde liegen* [@riemann1868] konuşmasını okuyun. Riemann, $n$ boyutlu bir manifoldu nasıl tanımlıyor? Bir doğrunun uzunluğunu nasıl ölçmeyi öneriyor ve diferansiyellerdeki bir kuadratik formun karekökünü neden seçiyor? Eğrilik ölçüsü hakkında ne söylüyor ve her noktada kaç sayıya ihtiyaç duyuyor?
+Riemann'ın 1854'te verilen ve ölümünden sonra basılan *Ueber die Hypothesen, welche der Geometrie zu Grunde liegen* [@riemann1868] konuşmasını okuyun. Riemann, $n$ boyutlu bir manifoldu nasıl betimliyor? Bir çizginin uzunluğunu nasıl ölçmeyi öneriyor ve diferansiyellerdeki bir kuadratik formun karekökünü neden seçiyor? Eğrilik ölçüsü hakkında ne söylüyor ve her noktada kaç sayıya ihtiyaç duyuyor?
 :::
 
 ::: exercise exr:tlie-killing {level=4 source=killing1892}
-Killing'in *Ueber die Grundlagen der Geometrie* [@killing1892] kitabının, kuadratik çizgi elemanı olan bir uzayın hareketlerini anlatan kısımlarını okuyun. Sonsuz küçük hareketler hangi denklem sistemini sağlar ve bu sistem @eq:tlie-killing-equation ile nasıl ilişkilidir? Sonra şu sınırı ispatlayın. Bağlantılı bir Riemann $n$-manifoldu üzerinde, $p$ noktasında $X(p) = 0$ ve bir haritada $DX(p) = 0$ olan bir $X$ Killing alanının $0$ olduğunu gösterin. Killing alanlarının boyutu en çok $n(n + 1)/2$ olan bir uzay oluşturduğunu sonuç olarak çıkarın. @prop:tlie-killing-plane önermesinin ispatını izleyin: $X$'in ikinci türevleri $X$ ve $DX$ ile belirlenir.
+Killing'in *Ueber die Grundlagen der Geometrie* [@killing1892] çalışmasının, kuadratik çizgi elemanı olan bir uzayın hareketlerini anlatan kısımlarını okuyun. Sonsuz küçük hareketler hangi denklem sistemini sağlar ve bu sistem @eq:tlie-killing-equation ile nasıl ilişkilidir? Sonra şu sınırı ispatlayın. Bağlantılı bir Riemann $n$-manifoldu üzerinde, $p$ noktasında $X(p) = 0$ ve bir haritada $DX(p) = 0$ olan bir $X$ Killing alanının $0$ olduğunu gösterin. Killing alanlarının boyutu en çok $n(n + 1)/2$ olan bir uzay oluşturduğunu sonuç olarak çıkarın. @prop:tlie-killing-plane önermesinin ispatını izleyin: $X$'in ikinci türevleri $X$ ve $DX$ ile belirlenir.
 :::
 
 ::: exercise exr:tlie-compute {level=2 compute=true}
 `examples/G4/metric` paketinde `Length`, `ImageLength`, `LieFormula` ve `LieFlow` vardır; metrikler `RoundStereo` ve `Euclid`'dir.
 
 1. $c(t) = (\cos t, \frac12 \sin t)$, $0 \le t \le 2\pi$ eğrisi stereografik haritada bir elipstir. Onun $S^2$ üzerindeki uzunluğunu `Length` ile, $\mathbb{R}^3$ içinde $\psi(c(t_k))$ görüntülerinden geçen çokgenin uzunluğunu `ImageLength` ile hesaplayın. Uyuşuyorlar mı?
-2. İki yöntem ne kadar hızlı yakınsar? Adım sayısı iki katına çıktığında hatanın küçüldüğü çarpanı bulun.
+2. İki yöntem ne kadar hızlı yakınsar? Adım sayısı iki katına çıktığında hatanın kaçta birine indiğini bulun.
 3. Yuvarlak metrik için $\mathcal{L}_X g$ ifadesinin en büyük elemanını, $[-2, 2]^2$ ızgarası üzerinde $0.5$ adımıyla, $X = L_x$ ve $u \, \partial_u + v \, \partial_v$ ölçekleme alanı için hesaplayın. Hem `LieFormula` hem de `LieFlow` kullanın. Hangi alan bir Killing alanıdır?
 :::
 

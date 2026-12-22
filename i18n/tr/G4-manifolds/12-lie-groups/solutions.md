@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:lgp-closed-subgroups
 1. $\mathbf{x} \in \mathbb{R}^3$ için $R \hat{\mathbf{w}} R^{\mathsf{T}} \mathbf{x} = R(\mathbf{w} \times R^{\mathsf{T}}\mathbf{x}) = R\mathbf{w} \times RR^{\mathsf{T}}\mathbf{x} = R\mathbf{w} \times \mathbf{x}$.
-2. Her $t$ için $e^{tX}$ köşegeninde $1$ olan bir üst üçgensel matris ise, türevi olan $X$ matrisi $t = 0$'da kesin üst üçgenseldir. Tersine $e^{tcE} = I + tcE$. Bu yüzden Lie cebirini $E$ gerer.
+2. Her $t$ için $e^{tX}$ köşegeninde $1$ olan bir üst üçgensel matris ise, $t = 0$'daki türevi olan $X$ matrisi kesin üst üçgenseldir. Tersine $e^{tcE} = I + tcE$. Bu yüzden Lie cebirini $E$ gerer.
 3. Evet: $e^{i\theta} \mapsto R_{2\theta}$ pürüzsüz ve çarpımsaldır. Türevi $i$'yi $2J_2$'ye gönderir ve çekirdeği $\{1, -1\}$'dir.
 :::
 
@@ -75,7 +75,7 @@ $g = \begin{pmatrix} p & q \\ r & s \end{pmatrix}$ için $(p, q, r, s)$ koordina
 :::
 
 ::: solution exr:lgp-log-rotation
-1. @lem:smf-axis gereğince $0 \le \theta \le \pi$ için $R = R(\mathbf{n}, \theta)$. @eq:lgp-rodrigues eşitliğinden $\operatorname{tr} R = 3 + (1 - \cos\theta) \operatorname{tr} K^2 = 3 - 2(1 - \cos\theta) = 1 + 2\cos\theta$, çünkü $\operatorname{tr} K^2 = -2$. Koşullar $\theta = 0$ ve $\theta = \pi$ durumlarını dışarıda bırakır. $I$ ve $K^2$ terimleri simetrik, $K$ ters simetriktir, bu yüzden $R - R^{\mathsf{T}} = 2\sin\theta \, K$.
+1. @lem:smf-axis gereğince $0 \le \theta \le \pi$ için $R = R(\mathbf{n}, \theta)$. @eq:lgp-rodrigues eşitliğinden $\operatorname{tr} R = 3 + (1 - \cos\theta) \operatorname{tr} K^2 = 3 - 2(1 - \cos\theta) = 1 + 2\cos\theta$, çünkü $\operatorname{tr} K^2 = -2$. Koşullar $\theta = 0$ ve $\theta = \pi$ durumlarını dışarıda bırakır. $I$ ve $K^2$ terimleri simetrik, $K$ çarpık simetriktir, bu yüzden $R - R^{\mathsf{T}} = 2\sin\theta \, K$.
 2. Matrisin sütunları $e_2, e_3, e_1$ ve izi $0$'dır, bu yüzden $\cos\theta = -\frac{1}{2}$ ve $\theta = 2\pi/3$. O zaman $\mathbf{w} = (1, 1, 1)$ için $R - R^{\mathsf{T}} = \hat{\mathbf{w}}$ ve $\mathbf{n} = (1, 1, 1)/\sqrt{3}$.
 :::
 
@@ -126,7 +126,7 @@ $R_{(c, d)}(a, b) = (ac, ad + b)$, bu yüzden $v_1^R(c, d) = c \, \partial/\part
 ::: solution exr:lgp-vonneumann1929
 1. $\gamma$ süreklidir ve $\gamma(0) = I$; $\log$'un tanım kümesi de $I$'nın bir komşuluğudur.
 2. $\gamma(t/2)^2 = \gamma(t)$ ve hem $2\log\gamma(t/2)$ hem $\log\gamma(t)$, $\gamma(t)$'nin küçük logaritmalarıdır; bu yüzden $\exp$'in $0$ yakınında birebir olması gereğince eşittirler. Tümevarımla $\log\gamma(t/2^k) = 2^{-k}\log\gamma(t)$ ve $m/2^k \le 1$ iken $\log\gamma(mt/2^k) = m 2^{-k} \log\gamma(t)$; çünkü $\gamma(mt/2^k) = \gamma(t/2^k)^m$ ifadesi $I$'ya yakın kalır.
-3. Küçük bir $t_0$ seçin ve $A = \log\gamma(t_0)/t_0$ olsun. O zaman $[0, 1]$ içinde ikili rasyonel olan $r$ için $s = rt_0$ iken $\gamma(s) = e^{sA}$ olur; süreklilikle bu, $[0, t_0]$ içindeki her $s$ için, homomorfizma özelliğiyle de her $s$ için geçerlidir.
+3. Küçük bir $t_0$ seçin ve $A = \log\gamma(t_0)/t_0$ olsun. O zaman $[0, 1]$ içinde dyadik rasyonel olan $r$ için $s = rt_0$ iken $\gamma(s) = e^{sA}$ olur; süreklilikle bu, $[0, t_0]$ içindeki her $s$ için, homomorfizma özelliğiyle de her $s$ için geçerlidir.
 :::
 
 ::: solution exr:lgp-hamilton1844
@@ -144,7 +144,7 @@ $R_{(c, d)}(a, b) = (ac, ad + b)$, bu yüzden $v_1^R(c, d) = c \, \partial/\part
 ::: solution exr:lgp-compute
 1. $\mathbf{w} = (1, 2, 2)$ için iki matris yaklaşık $10^{-15}$ içinde örtüşür. $t = 10, 100, 1000$ için farklar yaklaşık $2 \cdot 10^{-14}$, $2 \cdot 10^{-13}$ ve $10^{-12}$'dir. Hata, kare almalardan dolayı yaklaşık $\lVert t\mathbf{w} \rVert$ ile orantılı büyür ve görünür herhangi bir hatanın çok altında kalır.
 2. $\mathbb{C}^2$'nin $(x_1, y_1, x_2, y_2)$ gerçek koordinatlarında, @sec:lgp-matrix-groups kısmındakilerden yeniden sıralanmış olarak, $\operatorname{diag}(i, -i)$'nin gerçek biçimi $\operatorname{diag}(J_2, -J_2)$ blok matrisidir ve üsteli $\operatorname{diag}(R_t, R_{-t})$'dir. Bu matris ilk kez $t = \pi$'de $-I$, ilk kez $t = 2\pi$'de $I$ olur; program bunu aramasının adım inceliğinde bulur.
-3. $7$ tohumlu rastgele matris için iki taraf da $1.82005310643$'tür ve göreli fark $6 \cdot 10^{-15}$ civarındadır. $q = \frac{1}{2}(1 + i - j + k)$ için $q$ ve $-q$ matrisleri tamamen örtüşür, çünkü her eleman iki koordinatın çarpımıdır.
+3. $7$ tohumlu rastgele matris için iki taraf da $1.82005310643$'tür ve bağıl fark $6 \cdot 10^{-15}$ civarındadır. $q = \frac{1}{2}(1 + i - j + k)$ için $q$ ve $-q$ matrisleri tamamen örtüşür, çünkü her eleman iki koordinatın çarpımıdır.
 :::
 
 ::: solution exr:lgp-lean

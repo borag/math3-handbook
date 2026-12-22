@@ -38,13 +38,13 @@ $B^0(M) = 0$ olduğundan $H^0(M) = Z^0(M)$, $df = 0$ olan pürüzsüz fonksiyonl
 
 ## Sınıfların çarpımları
 
-Formların kama çarpımı sınıflara geçer. $\omega$ kapalı bir $k$-form, $\eta$ kapalı bir $l$-form olsun. O zaman $d(\omega \wedge \eta) = d\omega \wedge \eta + (-1)^k \omega \wedge d\eta = 0$. $\eta = d\sigma$ tamsa $\omega \wedge \eta = (-1)^k d(\omega \wedge \sigma)$ tamdır ve $\omega$ ile $\eta$'nın rolleri değiştirilince de aynısı geçerlidir. Dolayısıyla
+Formların kama çarpımı sınıflara geçer. $\omega$ kapalı bir $k$-form, $\eta$ kapalı bir $l$-form olsun. O zaman $d(\omega \wedge \eta) = d\omega \wedge \eta + (-1)^k \omega \wedge d\eta = 0$. $\eta = d\sigma$ tamsa $\omega \wedge \eta = (-1)^k d(\omega \wedge \sigma)$ tamdır ve $\omega$ ile $\eta$'nın rolleri karşılıklı değiştirilince de aynısı geçerlidir. Dolayısıyla
 $$ [\omega] \wedge [\eta] = [\omega \wedge \eta] $$ {#eq:drc-wedge}
 iyi tanımlıdır. $H^*(M) = \bigoplus_{k=0}^n H^k(M)$ direkt toplamı bu çarpımla bir halkadır ve $[\eta] \wedge [\omega] = (-1)^{kl} [\omega] \wedge [\eta]$ olur. $\theta$ ve $\varphi$ açılarıyla $T^2$ simidinde $[d\theta] \wedge [d\varphi] = [d\theta \wedge d\varphi]$ olur ve @sec:drc-spheres-tori kısmı bu sınıfın $0$ olmadığını gösterir.
 
 ## İndüklenmiş dönüşümler
 
-$F \colon M \to N$ pürüzsüz bir dönüşüm olsun. Geri çekme $d$ ile yer değiştirir (@thm:dfm-pullback-d). Dolayısıyla $F^*$ kapalı formları kapalı formlara, tam formları tam formlara götürür: $F^*(d\eta) = d(F^*\eta)$.
+$F \colon M \to N$ pürüzsüz bir dönüşüm olsun. Geri çekme $d$ ile değişmelidir (@thm:dfm-pullback-d). Dolayısıyla $F^*$ kapalı formları kapalı formlara, tam formları tam formlara götürür: $F^*(d\eta) = d(F^*\eta)$.
 
 ::: definition def:drc-induced-map (İndüklenmiş dönüşüm)
 Pürüzsüz bir $F \colon M \to N$ dönüşümünün $k$. derecedeki **indüklenmiş dönüşüm**ü (induced map) şu doğrusal dönüşümdür:

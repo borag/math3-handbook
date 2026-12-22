@@ -10,7 +10,7 @@ Bir manifold üzerinde teğet vektörleri tanımlamadan önce, cevabı zaten bil
 
 ## Küre üzerindeki eğrilerin hızları
 
-N2, bir $\mathbf{v} \in \mathbb{R}^3$ vektörü, $S^2$ içindeki bir $\boldsymbol{\gamma}$ eğrisinin $\boldsymbol{\gamma}(0) = \mathbf{p}$ olan $\boldsymbol{\gamma}'(0)$ hızı olduğunda, onu $\mathbf{p}$ noktasında $S^2$'ye teğet sayar. Bu vektörler seviye kümesinin [[tangent-space-level-set|teğet uzayı]] $T_{\mathbf{p}}S^2$'yi oluşturur (@def:tangent-space-level-set).
+N2, bir $\mathbf{v} \in \mathbb{R}^3$ vektörü, $S^2$ içinde $\boldsymbol{\gamma}(0) = \mathbf{p}$ olan bir $\boldsymbol{\gamma}$ eğrisinin $\boldsymbol{\gamma}'(0)$ hızı olduğunda, onu $\mathbf{p}$ noktasında $S^2$'ye teğet sayar. Bu vektörler seviye kümesinin [[tangent-space-level-set|teğet uzayı]] $T_{\mathbf{p}}S^2$'yi oluşturur (@def:tangent-space-level-set).
 
 ::: example ex:tgt-sphere-velocities (Kürenin teğet düzlemi)
 $\mathbf{p} \in S^2$ olsun. O zaman $T_{\mathbf{p}}S^2 = \mathbf{p}^\perp = \{ \mathbf{v} \in \mathbb{R}^3 : \mathbf{p} \cdot \mathbf{v} = 0 \}$.
@@ -32,12 +32,12 @@ Aynı ispat $S^n \subseteq \mathbb{R}^{n+1}$ için de işler. Bu, N2'deki @prop:
 
 ## Bir hızın bir fonksiyona yaptığı
 
-Bir hız fonksiyonların türevini alabilir. $f$, $S^2$'yi içeren $\mathbb{R}^3$'ün bir açık kümesinde pürüzsüz olsun ve $\boldsymbol{\gamma}$, $S^2$ içinde $\boldsymbol{\gamma}(0) = \mathbf{p}$ ve $\boldsymbol{\gamma}'(0) = \mathbf{v}$ olan bir eğri olsun. Zincir kuralına göre şu eşitlik vardır:
+Bir hız fonksiyonların türevini alabilir. $f$, $\mathbb{R}^3$'ün $S^2$'yi içeren bir açık kümesinde pürüzsüz olsun ve $\boldsymbol{\gamma}$, $S^2$ içinde $\boldsymbol{\gamma}(0) = \mathbf{p}$ ve $\boldsymbol{\gamma}'(0) = \mathbf{v}$ olan bir eğri olsun. Zincir kuralına göre şu eşitlik vardır:
 $$ \frac{d}{dt} f\big( \boldsymbol{\gamma}(t) \big) \Big|_{t = 0} = \nabla f(\mathbf{p}) \cdot \mathbf{v} = D_{\mathbf{v}} f(\mathbf{p}) , $$ {#eq:tgt-velocity-derivative}
-ve bu, $f$'nin $\mathbf{p}$ noktasında $\mathbf{v}$ boyunca [[directional-derivative|yönlü türevi]]dir (@def:directional-derivative). Sayı yalnızca $\mathbf{v}$'ye bağlıdır, eğriye bağlı değildir. Ayrıca yalnızca $f$'nin küre üzerindeki değerlerine bağlıdır: $S^2$ üzerinde aynı olan iki fonksiyon, $S^2$ içindeki her eğri boyunca türevleri aynıdır.
+ve bu, $f$'nin $\mathbf{p}$ noktasında $\mathbf{v}$ boyunca [[directional-derivative|yönlü türevi]]dir (@def:directional-derivative). Sayı yalnızca $\mathbf{v}$'ye bağlıdır, eğriye bağlı değildir. Ayrıca yalnızca $f$'nin küre üzerindeki değerlerine bağlıdır: $S^2$ üzerinde aynı olan iki fonksiyonun, $S^2$ içindeki her eğri boyunca türevleri aynıdır.
 
 ::: example ex:tgt-height-velocity (Bir eğri boyunca yükseklik fonksiyonu)
-$f(x, y, z) = z$ fonksiyonunu ve ekvator üzerindeki $\mathbf{p} = (1, 0, 0)$ noktasını alın. $\mathbf{v} = (0, a, b) \in \mathbf{p}^\perp$ için @eq:tgt-velocity-derivative, $D_{\mathbf{v}} f(\mathbf{p}) = b$ verir. $g(x, y, z) = z + x^2 + y^2 + z^2 - 1$ fonksiyonu $S^2$ üzerinde $f$ ile aynıdır ve $\nabla g(\mathbf{p}) \cdot \mathbf{v} = (2, 0, 1) \cdot (0, a, b) = b$ olur. Ama teğet olmayan $\mathbf{w} = (1, 0, 0)$ boyunca $f$ ve $g$'nin türevleri $0$ ve $2$'dir.
+$f(x, y, z) = z$ fonksiyonunu ve ekvator üzerindeki $\mathbf{p} = (1, 0, 0)$ noktasını alın. $\mathbf{v} = (0, a, b) \in \mathbf{p}^\perp$ için @eq:tgt-velocity-derivative, $D_{\mathbf{v}} f(\mathbf{p}) = b$ verir. $g(x, y, z) = z + x^2 + y^2 + z^2 - 1$ fonksiyonu $S^2$ üzerinde $f$ ile aynıdır ve onun için de $\nabla g(\mathbf{p}) \cdot \mathbf{v} = (2, 0, 1) \cdot (0, a, b) = b$ olur. Ama teğet olmayan $\mathbf{w} = (1, 0, 0)$ boyunca $f$ ve $g$'nin türevleri $0$ ve $2$'dir.
 :::
 
 Böylece $\mathbf{p}$ noktasındaki bir $\mathbf{v}$ teğet vektörü, $S^2$ üzerindeki pürüzsüz fonksiyonlar üzerinde $f \mapsto D_{\mathbf{v}} f(\mathbf{p})$ dönüşümünü verir. Bu dönüşümün iki özelliği vardır. $f$'ye göre doğrusaldır. Çarpım kuralına uyar:
@@ -46,7 +46,7 @@ $$ D_{\mathbf{v}}(fg)(\mathbf{p}) = f(\mathbf{p}) \, D_{\mathbf{v}} g(\mathbf{p}
 
 ## Projektif düzlemle ilgili sorun
 
-Şimdi aynısını $\mathbb{R}P^2$ üzerinde deneyin. Noktaları $\mathbb{R}^3$ içinde $\mathbf{0}$'dan geçen doğrulardır ve herhangi bir $\mathbb{R}^N$'nin alt kümesi olarak verilmez. Bir $\gamma \colon (-\delta, \delta) \to \mathbb{R}P^2$ eğrisinin bir vektör olarak $\gamma'(0)$ türevi yoktur, çünkü noktalarını birbirinden çıkaracağımız bir vektör uzayı yoktur. Bir harita seçip $\varphi \circ \gamma$ eğrisinin $\mathbb{R}^2$ içindeki hızını kullanabiliriz. Ama o zaman cevap haritaya bağlı olur ve haritadan haritaya nasıl değiştiğini açıklamamız gerekir.
+Şimdi aynısını $\mathbb{R}P^2$ üzerinde deneyin. Noktaları $\mathbb{R}^3$ içinde $\mathbf{0}$'dan geçen doğrulardır ve $\mathbb{R}P^2$ hiçbir $\mathbb{R}^N$'nin alt kümesi olarak verilmemiştir. Bir $\gamma \colon (-\delta, \delta) \to \mathbb{R}P^2$ eğrisinin bir vektör olarak $\gamma'(0)$ türevi yoktur, çünkü noktalarını birbirinden çıkaracağımız bir vektör uzayı yoktur. Bir harita seçip $\varphi \circ \gamma$ eğrisinin $\mathbb{R}^2$ içindeki hızını kullanabiliriz. Ama o zaman cevap haritaya bağlı olur ve haritadan haritaya nasıl değiştiğini açıklamamız gerekir.
 
 Üç çıkış yolu vardır ve üçü de kitaplarda geçer.
 

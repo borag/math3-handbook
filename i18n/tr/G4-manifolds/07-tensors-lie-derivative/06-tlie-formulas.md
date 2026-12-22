@@ -33,7 +33,7 @@ Sol tarafın $t = 0$'daki türevi $X_p(A(Y_1, \dots, Y_k))$ olur. Sağ taraf, $t
 $$ (\mathcal{L}_X A)(Y_1, \dots, Y_k) = X\big( A(Y_1, \dots, Y_k) \big) - \sum_{i=1}^k A(Y_1, \dots, [X, Y_i], \dots, Y_k) . $$
 $p$ noktasındaki her vektör, @sec:tlie-tensor-bundles kısmındaki gibi bir tümsek fonksiyonu yoluyla pürüzsüz bir vektör alanının değeridir. Bu yüzden bu formül $(\mathcal{L}_X A)_p$ değerini belirler ve pek çok kitap onu tanım olarak alır. Bir kovektör alanı için formül $(\mathcal{L}_X \omega)(Y) = X(\omega(Y)) - \omega([X, Y])$ olur.
 
-::: proposition prop:tlie-lie-d (Lie türevi ile d yer değiştirir)
+::: proposition prop:tlie-lie-d (Lie türevi d ile değişmelidir)
 Pürüzsüz bir $f$ fonksiyonu ve pürüzsüz bir $X$ vektör alanı için $\mathcal{L}_X(df) = d(\mathcal{L}_X f) = d(Xf)$. Özel olarak, bir haritada $\mathcal{L}_X(dx^i) = dX^i$.
 :::
 
@@ -151,7 +151,7 @@ func LieFlow(g Metric, X flow.Field, x []float64, t, h float64, m int) [][]float
 }
 ```
 
-Bölüm 5'teki `examples/G4/flow` paketi akışı sağlar. Testler, $S^2$ üzerinde stereografik haritadaki $L_x$, $L_y$ ve $L_z$ dönme alanlarını kontrol eder; bunlar $uv \, \partial_u + \frac{1}{2}(1 - u^2 + v^2) \, \partial_v$, $\frac{1}{2}(v^2 - u^2 - 1) \, \partial_u - uv \, \partial_v$ ve $-v \, \partial_u + u \, \partial_v$ alanlarıdır. $[-2, 2]^2$ ızgarasında, $X = L_x$ için $\mathcal{L}_X g$ değerinin en büyük elemanı formülle yaklaşık $3 \times 10^{-10}$, akışla yaklaşık $2 \times 10^{-8}$ olur. Ölçekleme alanı için ikisi de, bu hatalar farkıyla, @sec:tlie-lie-derivative kısmındaki $8(1 - u^2 - v^2)/D^3$ değerini verir. Dönel simit üzerinde $\partial_u$ için $0$ çıkar ve $\partial_v$ için $\mathcal{L}_{\partial_v} g = -2b\sin v \, (a + b\cos v) \, du^2$ olur. Bir test akış yönteminin mertebesini de gösterir: $t = 0.1$, $0.05$ ve $0.025$ için hatalar yaklaşık $0.13$, $0.034$ ve $0.0085$'tir, yani $4$ kat azalırlar.
+Bölüm 5'teki `examples/G4/flow` paketi akışı sağlar. Testler, $S^2$ üzerinde stereografik haritadaki $L_x$, $L_y$ ve $L_z$ dönme alanlarını kontrol eder; bunlar $uv \, \partial_u + \frac{1}{2}(1 - u^2 + v^2) \, \partial_v$, $\frac{1}{2}(v^2 - u^2 - 1) \, \partial_u - uv \, \partial_v$ ve $-v \, \partial_u + u \, \partial_v$ alanlarıdır. $[-2, 2]^2$ ızgarasında, $X = L_x$ için $\mathcal{L}_X g$ değerinin en büyük elemanı formülle yaklaşık $3 \times 10^{-10}$, akışla yaklaşık $2 \times 10^{-8}$ olur. Ölçekleme alanı için ikisi de, bu hatalar farkıyla, @sec:tlie-lie-derivative kısmındaki $8(1 - u^2 - v^2)/D^3$ değerini verir. Dönel simit üzerinde $\partial_u$ için $0$ çıkar ve $\partial_v$ için $\mathcal{L}_{\partial_v} g = -2b\sin v \, (a + b\cos v) \, du^2$ olur. Bir test akış yönteminin mertebesini de gösterir: $t = 0.1$, $0.05$ ve $0.025$ için hatalar yaklaşık $0.13$, $0.034$ ve $0.0085$'tir, yani her adımda dörtte birine inerler.
 
 ## Değişmez tensör alanları
 

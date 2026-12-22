@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Simit üzerinde kapalı bir $1$-form $\omega$ için, $\int_a \omega$ ve $\int_b \omega$ sayıları $\omega$'nın sınıfını belirler (@prop:drc-torus). $a$ ve $b$ döngüleri hiçbir forma bağlı değildir. Bunlar simidin iki bağımsız çevrimidir, yani hiçbir şeyin sınırı olmayan kapalı eğrilerdir. De Rham teoremi bunun her manifoldda geçerli olduğunu söyler. De Rham grupları, yalnızca topolojiye bağlı olan çevrimlerden kurulmuş gruplara dualdir.
+Simit üzerinde kapalı bir $1$-form $\omega$ için, $\int_a \omega$ ve $\int_b \omega$ sayıları $\omega$'nın sınıfını belirler (@prop:drc-torus). $a$ ve $b$ döngüleri hiçbir forma bağlı değildir. Bunlar simidin iki bağımsız çevrimidir, yani hiçbir şeyin sınırı olmayan kapalı eğrilerdir. De Rham teoremi bunun her manifoldda geçerli olduğunu söyler. De Rham grupları, çevrimlerden kurulan ve yalnızca topolojiye bağlı olan gruplara dualdir.
 
 ## Zincirler üzerinde integral
 
-N2'de formların tekil küpler ve küp zincirleri üzerinde integrali alındı (@def:singular-cube) ve bunlar için Stokes teoremi ispatlandı (@thm:stokes-cube). Aynı tanımlar bir $M$ manifoldu üzerinde de çalışır. $M$ içinde pürüzsüz bir tekil $k$-küp, pürüzsüz bir $c \colon [0, 1]^k \to M$ dönüşümüdür. Bir $k$-zincir ise bu tür küplerin gerçek katsayılı biçimsel toplamıdır. Bir $k$-formun bir küp üzerindeki integrali $\int_c \omega = \int_{[0,1]^k} c^*\omega$ ile verilir. Sınır $\partial c$, yüzlerin alterne toplamıdır. $c^*$, $d$ ile yer değiştirdiği için küpler için Stokes teoremi, $M$ içindeki her $c$ zinciri için şunu verir:
+N2'de formların tekil küpler ve küp zincirleri üzerinde integrali alındı (@def:singular-cube) ve bunlar için Stokes teoremi ispatlandı (@thm:stokes-cube). Aynı tanımlar bir $M$ manifoldu üzerinde de çalışır. $M$ içinde pürüzsüz bir tekil $k$-küp, pürüzsüz bir $c \colon [0, 1]^k \to M$ dönüşümüdür. Bir $k$-zincir ise bu tür küplerin gerçek katsayılı biçimsel toplamıdır. Bir $k$-formun bir küp üzerindeki integrali $\int_c \omega = \int_{[0,1]^k} c^*\omega$ ile verilir. Sınır $\partial c$, yüzlerin alterne toplamıdır. $c^*$, $d$ ile değişmeli olduğu için küpler için Stokes teoremi, $M$ içindeki her $c$ zinciri için şunu verir:
 $$ \int_c d\eta = \int_{\partial c} \eta $$ {#eq:drc-chain-stokes}
 $\partial z = 0$ ise $z$ zincirine çevrim, $z = \partial c$ ise sınır denir. Küpsel teoride ayrıca dejenere küpler, yani değişkenlerinden birine bağlı olmayan küpler, bölüm alınarak atılır. Bunların integralleri $0$'dır.
 
@@ -36,7 +36,7 @@ Her manifoldun bir iyi örtüsü vardır. Bir Riemann metriği seçin ve $M$'yi 
 Her $M$ manifoldu ve her $k$ için @eq:drc-de-rham-map de Rham dönüşümü bir izomorfizmadır. Bu dönüşüm @eq:drc-wedge kama çarpımını tekil kohomolojinin kup çarpımına götürür.
 :::
 
-Buna **de Rham teoremi** (de Rham theorem) denir. Bunu ispatlamıyoruz [@lee2013, Bölüm 18]. Fikir, bir iyi örtünün açık kümelerinin sayısı üzerinden tümevarımdır. Her iki tarafın da bir Mayer-Vietoris dizisi vardır ve $I$, işaret farkıyla bu iki diziyle yer değiştirir. $\mathbb{R}^n$ için her iki taraf da $0$ derecesinde $\mathbb{R}$, daha yüksek derecelerde $0$'dır. Bu, solda @thm:drc-poincare-lemma ile, sağda bir koni inşasıyla görülür. Homolojik cebirin beş lemması, izomorfizmayı $U$, $V$ ve $U \cap V$'den $U \cup V$'ye taşır.
+Buna **de Rham teoremi** (de Rham theorem) denir. Bunu ispatlamıyoruz [@lee2013, Bölüm 18]. Fikir, bir iyi örtünün açık kümelerinin sayısı üzerinden tümevarımdır. Her iki tarafın da bir Mayer-Vietoris dizisi vardır ve $I$, işaret farkıyla bu iki diziyle değişmelidir. $\mathbb{R}^n$ için her iki taraf da $0$ derecesinde $\mathbb{R}$, daha yüksek derecelerde $0$'dır. Bu, solda @thm:drc-poincare-lemma ile, sağda bir koni inşasıyla görülür. Homolojik cebirin beş lemması, izomorfizmayı $U$, $V$ ve $U \cap V$'den $U \cup V$'ye taşır.
 
 Mayer-Vietoris ile aynı tümevarım teoremin bir kısmını ispatlar. $M$'nin sonlu bir iyi örtüsü varsa her $H^k(M)$ sonlu boyutludur, çünkü @eq:drc-mayer-vietoris dizisinden $\dim H^k(U \cup V) \le \dim H^k(U) + \dim H^k(V) + \dim H^{k-1}(U \cap V)$ çıkar. Böylece kompakt bir manifoldun Betti sayıları sonludur. Tekil homoloji sürekli dönüşümlerle tanımlanır ve homeomorf uzaylar için aynıdır. O hâlde @thm:drc-de-rham gereğince kompakt manifoldların Betti sayıları topolojik değişmezlerdir: homeomorf manifoldların Betti sayıları, pürüzsüz yapıları farklı olsa bile aynıdır.
 
@@ -52,7 +52,7 @@ Dolayısıyla her $k$ için $b_k(M) = b_{n-k}(M)$ olur.
 
 Eşleşme, @eq:drc-wedge ve @prop:stk-exact-zero gereğince iyi tanımlıdır. Dejenere olmamasına **Poincaré dualitesi** (Poincaré duality) denir ve bunu ispatlamıyoruz [@bott1982, Kısım 5]. İspat, @thm:drc-de-rham için olduğu gibi bir iyi örtü üzerinde Mayer-Vietoris kullanır ve açık kümeler üzerinde kompakt destekli formlarla yürür. $S^2$ üzerinde eşleşme, $1$ sabitini alan formuyla eşleştirir. $T^2$ üzerinde $\int_{T^2} d\theta \wedge d\varphi = 4\pi^2$ iken $d\theta \wedge d\theta = 0$ olur, dolayısıyla $[d\theta]$, $[d\varphi]$ ile eşleşir. $\mathbb{R}P^2$ için dualite bozulur, çünkü $b_0 = 1$ ve $b_2 = 0$'dır. Yönlendirme gereklidir.
 
-$n$ tek ise @eq:drc-euler-characteristic içindeki $(-1)^k b_k$ ve $(-1)^{n-k} b_{n-k}$ terimleri birbirini götürür, dolayısıyla tek boyutlu her kompakt yönlendirilebilir manifold için $\chi(M) = 0$ olur. $\mathbb{R}P^3$ ve $T^3$ için bu, yukarıdaki değerlerle uyuşur.
+$n$ tek sayı ise @eq:drc-euler-characteristic içindeki $(-1)^k b_k$ ve $(-1)^{n-k} b_{n-k}$ terimleri birbirini götürür, dolayısıyla boyutu tek sayı olan her kompakt yönlendirilebilir manifold için $\chi(M) = 0$ olur. $\mathbb{R}P^3$ ve $T^3$ için bu, yukarıdaki değerlerle uyuşur.
 
 ## Bilgisayarla Betti sayıları
 

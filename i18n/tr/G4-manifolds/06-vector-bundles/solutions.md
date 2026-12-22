@@ -59,7 +59,7 @@ Dönüşüm pürüzsüzdür, her lif üzerinde doğrusaldır ve her lif üzerind
 ::: solution exr:vbd-mobius-not-cylinder
 1. $E_0 = S^1 \times \mathbb{R}$ içinde $v$'nin işareti, sıfır kesitin tümleyeni üzerinde sıfırı olmayan sürekli bir fonksiyondur. Bu yüzden her bileşen üzerinde sabittir ve iki işaret de görülür. $S^1 \times (0, \infty)$ ve $S^1 \times (-\infty, 0)$ kümelerinin her biri bağlantılıdır.
 2. $0 \le \tau \le 2\pi$ için $\tau \mapsto [t + \tau, 1]$ yolu sıfır kesitten kaçınır ve $[t + 2\pi, 1] = [t, -1]$ noktasında biter. $v \ne 0$ olan her $[s, v]$ noktası, kendi lifindeki bir doğru parçasıyla $[s, \pm 1]$ noktasına, şerit boyunca da $[t, \pm 1]$ noktasına bağlanır. Böylece tümleyen bağlantılıdır.
-3. Bir izomorfizma her lif üzerinde doğrusal olduğu için sıfır kesiti sıfır kesite götürür. Bu durumda $E_0$ içindeki tümleyeni $E_1$ içindeki tümleyene homeomorfik olarak götürürdü. Madde 1 ve 2 gereğince bu imkânsızdır.
+3. Bir izomorfizma her lif üzerinde doğrusal olduğu için sıfır kesiti sıfır kesite götürür. Bu durumda $E_0$ içindeki tümleyeni $E_1$ içindeki tümleyene homeomorf olarak götürürdü. Madde 1 ve 2 gereğince bu imkânsızdır.
 :::
 
 ::: solution exr:vbd-rank-sum
@@ -117,7 +117,7 @@ $$ Y_1 = (-x_2, x_1, x_4, -x_3) , \quad Y_2 = (-x_3, -x_4, x_1, x_2) , \quad Y_3
 2. $e_m \in \{ i, j, k \}$ için $q e_m = (q e_m \bar{q}) q$'dur ve $q e_m \bar{q}$, $\sum_l A_{lm} e_l$ biçiminde bir sanal kuaterniyondur. Böylece $Y_m = \sum_l A_{lm} e_l q = \sum_l A_{lm} X_l$.
 3. $q = \cos\alpha + i\sin\alpha$ ile: $qi\bar{q} = i$, $qj\bar{q} = \cos 2\alpha \, j + \sin 2\alpha \, k$ ve $qk\bar{q} = -\sin 2\alpha \, j + \cos 2\alpha \, k$. Böylece
 $$ A(q) = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos 2\alpha & -\sin 2\alpha \\ 0 & \sin 2\alpha & \cos 2\alpha \end{pmatrix} , $$
-bu, $i$ ekseni etrafında $2\alpha$ açısıyla dönmedir. İki çatı $q = \pm 1$ noktalarında çakışır ve $q$ hareket ettikçe birbirine göre iki kat hızlı döner.
+bu, $i$ ekseni etrafında $2\alpha$ açısıyla dönmedir. İki çatı $q = \pm 1$ noktalarında çakışır ve $q$ hareket ettikçe birbirine göre $q$'nun hareketinin iki katı hızla döner.
 :::
 
 ::: solution exr:vbd-tube-curve
@@ -126,7 +126,7 @@ bu, $i$ ekseni etrafında $2\alpha$ açısıyla dönmedir. İki çatı $q = \pm 
 3. Teklik gereğince, $L$'nin ötesine devam ettirilen $U$ çözümü $U(t + L) = \cos\alpha \, U(t) + \sin\alpha \, W(t)$ ve $W(t + L) = -\sin\alpha \, U(t) + \cos\alpha \, W(t)$ eşitliklerini sağlar, çünkü iki taraf da $t = 0$'daki değerleri aynı olan, aynı doğrusal denklemin çözümleridir. Sonra toplam formülleri gereğince şu eşitlik elde edilir:
 $$ V(t + L) = \cos(\tfrac{\alpha t}{L} + \alpha)\big( \cos\alpha \, U + \sin\alpha \, W \big) - \sin(\tfrac{\alpha t}{L} + \alpha)\big( -\sin\alpha \, U + \cos\alpha \, W \big) = V(t) , $$
 Böylece $V$, $C$ üzerinde pürüzsüz bir birim normal alandır ve $V, T \times V$, $NC$'nin ortonormal bir çatısıdır.
-4. Çatı, $Z = T \times V$ ile $NC \cong C \times \mathbb{R}^2$, $(p, aV + bZ) \mapsto (p, (a, b))$ aşikârlaştırmasını verir. Bu, $NC_\varepsilon$'u $C \times \{ a^2 + b^2 < \varepsilon^2 \}$ üzerine, yani $S^1 \times D^2$'nin bir kopyasına gönderir. @thm:vbd-tubular gereğince küçük $\varepsilon$ için $E$, $NC_\varepsilon$'u $U_\varepsilon$ tüpü üzerine difeomorfik olarak gönderir.
+4. Çatı, $Z = T \times V$ ile $NC \cong C \times \mathbb{R}^2$, $(p, aV + bZ) \mapsto (p, (a, b))$ aşikârlaştırmasını verir. Bu, $NC_\varepsilon$'u $C \times \{ a^2 + b^2 < \varepsilon^2 \}$ üzerine, yani $S^1 \times D^2$'nin bir kopyasına gönderir. @thm:vbd-tubular gereğince küçük $\varepsilon$ için $E$, $NC_\varepsilon$'u $U_\varepsilon$ tüpü üzerine difeomorf olarak gönderir.
 :::
 
 ::: solution exr:vbd-line-bundles
@@ -145,7 +145,7 @@ bu, $\cos\alpha = -\cos 2\theta$ ve $\sin\alpha = \sin 2\theta$ olan $\alpha$ a�
 :::
 
 ::: solution exr:vbd-steenrod
-Steenrod, I. Kesimde bir koordinat demetini; bir demet uzayı $B$, bir taban uzayı $X$, bir izdüşüm $p$, bir lif $Y$ ve $Y$'nin homeomorfizmalarından oluşan bir $G$ grubuyla tanımlar. Ayrıca $X$'in $V_j$ açık kümeleriyle bir örtüsü ve $\phi_j \colon V_j \times Y \to p^{-1}(V_j)$ koordinat fonksiyonları vardır. $x \in V_i \cap V_j$ üzerinde $g_{ji}(x) = \phi_{j, x}^{-1} \phi_{i, x}$ dönüşümü $G$'nin bir elemanıdır ve $x$'e sürekli bağlıdır. Bu koordinat dönüşümleri üçlü kesişimlerde $g_{kj}(x) g_{ji}(x) = g_{ki}(x)$ eşitliğini sağlar; bu, $\mathrm{GL}(k, \mathbb{R})$ yerine $G$ grubu ve indisler diğer sırada olmak üzere @eq:vbd-cocycle eşitliğidir. Varlık teoreminde demet uzayını, $V_j \times Y$ kümelerinin ayrık birleşiminden, aynı $x$ üzerindeki noktaları koordinat dönüşümleriyle yapıştırarak kurar; bu, @thm:vbd-cocycle teoreminin kurulumudur. II. Kesimde bir $S^n$ küresini, kesişimi $S^{n-1}$ ekvatorunu içeren iki kümeyle örter. Demet, $S^{n-1}$ ekvatoru üzerindeki tek bir koordinat dönüşümüyle belirlenir ve Steenrod bu türden bir $T \colon S^{n-1} \to G$ dönüşümüne onun karakteristik dönüşümü der. $n = 2$ ve $G = \mathrm{GL}(k, \mathbb{R})$ için bu, @def:vbd-clutching tanımındaki yapıştırma fonksiyonudur ve Steenrod, $S^n$ üzerindeki demetleri, $G$'nin bileşenlerinin etkisi farkıyla, karakteristik dönüşümlerin homotopi sınıflarıyla sınıflandırır.
+Steenrod, Kısım I'de bir koordinat demetini; bir demet uzayı $B$, bir taban uzayı $X$, bir izdüşüm $p$, bir lif $Y$ ve $Y$'nin homeomorfizmalarından oluşan bir $G$ grubuyla tanımlar. Ayrıca $X$'in $V_j$ açık kümeleriyle bir örtüsü ve $\phi_j \colon V_j \times Y \to p^{-1}(V_j)$ koordinat fonksiyonları vardır. $x \in V_i \cap V_j$ üzerinde $g_{ji}(x) = \phi_{j, x}^{-1} \phi_{i, x}$ dönüşümü $G$'nin bir elemanıdır ve $x$'e sürekli bağlıdır. Bu koordinat dönüşümleri üçlü kesişimlerde $g_{kj}(x) g_{ji}(x) = g_{ki}(x)$ eşitliğini sağlar; bu, $\mathrm{GL}(k, \mathbb{R})$ yerine $G$ grubu ve indisler diğer sırada olmak üzere @eq:vbd-cocycle eşitliğidir. Varlık teoreminde demet uzayını, $V_j \times Y$ kümelerinin ayrık birleşiminden, aynı $x$ üzerindeki noktaları koordinat dönüşümleriyle yapıştırarak kurar; bu, @thm:vbd-cocycle teoreminin kurulumudur. Kısım II'de bir $S^n$ küresini, kesişimi $S^{n-1}$ ekvatorunu içeren iki kümeyle örter. Demet, $S^{n-1}$ ekvatoru üzerindeki tek bir koordinat dönüşümüyle belirlenir ve Steenrod bu türden bir $T \colon S^{n-1} \to G$ dönüşümüne onun karakteristik dönüşümü der. $n = 2$ ve $G = \mathrm{GL}(k, \mathbb{R})$ için bu, @def:vbd-clutching tanımındaki yapıştırma fonksiyonudur ve Steenrod, $S^n$ üzerindeki demetleri, $G$'nin bileşenlerinin etkisi farkıyla, karakteristik dönüşümlerin homotopi sınıflarıyla sınıflandırır.
 :::
 
 ::: solution exr:vbd-milnorstasheff
@@ -167,5 +167,5 @@ example (B F : Type*) [TopologicalSpace B] [NormedAddCommGroup F] [NormedSpace �
   Bundle.Trivial.vectorBundle ℝ B F
 ```
 
-Çarpım demetinin, tüm $B$ üzerinde tek bir aşikârlaştırması vardır: `Bundle.Trivial.trivialization B F`. Kendisiyle koordinat değişimi, $F$'nin birim dönüşümdür; bu, @ex:vbd-product örneğindeki sabit $I$ koçevrimidir. $B$ bir manifold olduğunda pürüzsüz sürüm `Bundle.Trivial.contMDiffVectorBundle` örneğidir.
+Çarpım demetinin, tüm $B$ üzerinde tek bir aşikârlaştırması vardır: `Bundle.Trivial.trivialization B F`. Kendisiyle koordinat değişimi, $F$'nin birim dönüşümüdür; bu, @ex:vbd-product örneğindeki sabit $I$ koçevrimidir. $B$ bir manifold olduğunda pürüzsüz sürüm `Bundle.Trivial.contMDiffVectorBundle` örneğidir.
 :::

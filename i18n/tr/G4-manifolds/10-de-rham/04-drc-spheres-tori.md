@@ -25,7 +25,7 @@ $n = 1$ durumu @prop:drc-circle önermesidir. $n \ge 2$ olsun ve sonucun $S^{n-1
 
 ## Simit
 
-$T^2 = S^1 \times S^1$ simidinin, $2\pi$'nin katları farkıyla tanımlı $\theta$ ve $\varphi$ açı koordinatları vardır. $d\theta$ ve $d\varphi$ formları $T^2$ üzerinde kapalı $1$-formlardır ve $d\theta \wedge d\varphi$ bir $2$-formdur. $a$, $t \in [0, 2\pi]$ için $a$, $t \mapsto (t, 0)$ döngüsü ve $b$, $t \mapsto (0, t)$ döngüsü olsun; bunlar @fig:drc-opening içindeki iki döngüdür.
+$T^2 = S^1 \times S^1$ simidinin, $2\pi$'nin katları farkıyla tanımlı $\theta$ ve $\varphi$ açı koordinatları vardır. $d\theta$ ve $d\varphi$ formları $T^2$ üzerinde kapalı $1$-formlardır ve $d\theta \wedge d\varphi$ bir $2$-formdur. $t \in [0, 2\pi]$ için $a$, $t \mapsto (t, 0)$ döngüsü ve $b$, $t \mapsto (0, t)$ döngüsü olsun; bunlar @fig:drc-opening içindeki iki döngüdür.
 
 ::: proposition prop:drc-torus (Simit)
 $H^0(T^2) \cong \mathbb{R}$. $H^1(T^2) \cong \mathbb{R}^2$ olur, $[d\theta], [d\varphi]$ sınıfları bir tabandır ve kapalı bir $1$-form $\omega$'nın sınıfı $\frac{1}{2\pi} \big( \int_a \omega \big) [d\theta] + \frac{1}{2\pi} \big( \int_b \omega \big) [d\varphi]$ olur. $H^2(T^2) \cong \mathbb{R}$ olur ve bu grup $[d\theta \wedge d\varphi]$ tarafından gerilir.
@@ -54,7 +54,7 @@ $$ \chi(M) = \sum_{k=0}^n (-1)^k b_k(M) . $$ {#eq:drc-euler-characteristic}
 Şimdiye kadar: $b_0$ bileşenleri sayar, $\chi(S^n) = 1 + (-1)^n$ ve $\chi(T^2) = 1 - 2 + 1 = 0$ olur. $g$ cinsli kapalı $\Sigma_g$ yüzeyi bağlantılı ve yönlendirilebilirdir; Betti sayılarını @ex:drc-genus örneği hesaplar.
 
 ::: example ex:drc-genus ($g$ cinsli yüzey)
-$S$, $H^2(S) \cong \mathbb{R}$ olan kompakt, bağlantılı, yönlendirilmiş bir yüzey olsun. $D$, $S$ içinde açık bir daire olsun ve $S^\circ$, $S$'den $D$ içindeki daha küçük bir kapalı dairenin çıkarılmasıyla elde edilen küme olsun. O zaman $S = S^\circ \cup D$ olur ve $A = S^\circ \cap D$ bir dairesel halkadır; $H^1(A)$, $\sigma = d\theta / 2\pi$ olmak üzere $[\sigma]$ tarafından gerilir.
+$S$, $H^2(S) \cong \mathbb{R}$ olan kompakt, bağlantılı, yönlendirilmiş bir yüzey olsun. $D$, $S$ içinde açık bir disk olsun ve $S^\circ$, $S$'den $D$ içindeki daha küçük bir kapalı diskin çıkarılmasıyla elde edilen küme olsun. O zaman $S = S^\circ \cup D$ olur ve $A = S^\circ \cap D$ bir dairesel halkadır; $H^1(A)$, $\sigma = d\theta / 2\pi$ olmak üzere $[\sigma]$ tarafından gerilir.
 
 1. Üç küme de bağlantılıdır, bu yüzden @eq:drc-mayer-vietoris dizisinde ilk $\delta$ sıfırdır. $H^1(D) = H^2(D) = H^2(A) = 0$ olduğundan dizi $0 \to H^1(S) \to H^1(S^\circ) \to H^1(A) \xrightarrow{\delta} H^2(S) \to H^2(S^\circ) \to 0$ biçiminde sürer.
 2. @eq:drc-connecting gereğince $\delta[\sigma]$, $d\rho \wedge \sigma$ formunun sınıfıdır; burada $\rho$, yarıçapın $A$ boyunca $0$'dan $1$'e yükselen bir fonksiyonudur. İntegrali $\pm 1$'dir, bu yüzden $\delta \ne 0$ olur (@prop:stk-exact-zero).

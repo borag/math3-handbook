@@ -32,7 +32,7 @@ $t \in J_p - s$ için $\gamma(t) = \gamma_p(s + t)$ eğrisi $q$'dan başlar ve h
 
 ## Başlangıç değerlerine pürüzsüz bağımlılık
 
-Akış, $t$'de olduğu gibi $p$'de de pürüzsüzdür. Bunun için çözümlerin başlangıç değerlerine pürüzsüz bağımlılığı gerekir. N3, sürekli bağımlılığı ispatlar (@thm:cmap-dependence). Pürüzsüz bağımlılık N4'ün bir teoremidir (@cor:dep-ck) ve burada ispatsız veriyoruz; onu [@lee2013, Appendix D] de ispatlar.
+Akış, $t$'de olduğu gibi $p$'de de pürüzsüzdür. Bunun için çözümlerin başlangıç değerlerine pürüzsüz bağımlılığı gerekir. N3, sürekli bağımlılığı ispatlar (@thm:cmap-dependence). Pürüzsüz bağımlılık N4'ün bir teoremidir (@cor:dep-ck) ve burada ispatsız veriyoruz; onu [@lee2013, Ek D] de ispatlar.
 
 ::: lemma lem:vff-smooth-dependence (Başlangıç değerlerine pürüzsüz bağımlılık)
 $F \colon W \to \mathbb{R}^n$, $\mathbb{R}^n$'nin açık bir $W$ alt kümesi üzerinde pürüzsüz olsun ve $\mathbf{x}_0 \in W$ olsun. Bir $\varepsilon > 0$, $W$ içinde $\mathbf{x}_0$'ı içeren açık bir $V$ kümesi ve pürüzsüz bir $\Phi \colon (-\varepsilon, \varepsilon) \times V \to W$ dönüşümü vardır öyle ki her $\mathbf{x} \in V$ için $t \mapsto \Phi(t, \mathbf{x})$ eğrisi $\mathbf{y}' = F(\mathbf{y})$, $\mathbf{y}(0) = \mathbf{x}$ problemini çözer.
@@ -54,7 +54,7 @@ $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun; akış tanım kümesi $
 ::: proof
 Madde 3, @lem:vff-group-law ile aynıdır. Önce 1. maddeyi ispatlarız.
 
-*Yerel bir akış.* $q \in M$ olsun. @lem:vff-smooth-dependence önermesini $q$ noktasındaki bir $(U, \varphi)$ haritasında $\hat{X}$ bileşenlerine uygulayın. Bu, bir $\varepsilon > 0$, $q$'yu içeren açık bir $U_0$ kümesi ve $(-\varepsilon, \varepsilon) \times \varphi(U_0)$ üzerinde pürüzsüz bir $\Phi$ dönüşümü verir. $p \in U_0$ için $t \mapsto \varphi^{-1}(\Phi(t, \varphi(p)))$ eğrisi, $p$'den başlayan bir integral eğrisidir. @thm:vff-integral-curves gereğince bu eğri $\gamma_p$'nin bir kısıtlamasıdır. Böylece $(-\varepsilon, \varepsilon) \times U_0 \subseteq \mathcal{D}$ olur ve $\theta$ orada pürüzsüzdür.
+*Yerel bir akış.* $q \in M$ olsun. @lem:vff-smooth-dependence lemmasını $q$ noktasındaki bir $(U, \varphi)$ haritasında $\hat{X}$ bileşenlerine uygulayın. Bu, bir $\varepsilon > 0$, $q$'yu içeren açık bir $U_0$ kümesi ve $(-\varepsilon, \varepsilon) \times \varphi(U_0)$ üzerinde pürüzsüz bir $\Phi$ dönüşümü verir. $p \in U_0$ için $t \mapsto \varphi^{-1}(\Phi(t, \varphi(p)))$ eğrisi, $p$'den başlayan bir integral eğrisidir. @thm:vff-integral-curves gereğince bu eğri $\gamma_p$'nin bir kısıtlamasıdır. Böylece $(-\varepsilon, \varepsilon) \times U_0 \subseteq \mathcal{D}$ olur ve $\theta$ orada pürüzsüzdür.
 
 *Bütün $\mathcal{D}$.* $\mathcal{W}$, $\mathcal{D}$ içinde $\theta$'nın pürüzsüz olduğu bir $I \times U$ komşuluğuna sahip olan $(t, p) \in \mathcal{D}$ noktalarının kümesi olsun. Burada $I$, $0$ ve $t$'yi içeren açık bir aralık, $U$ ise açık bir kümedir. O zaman $\mathcal{W}$ açıktır ve $\theta$, $\mathcal{W}$ üzerinde pürüzsüzdür. $\mathcal{W} = \mathcal{D}$ olduğunu gösteririz. Diyelim ki $(t_0, p_0) \in \mathcal{D} \setminus \mathcal{W}$ ve $t_0 > 0$; $t_0 < 0$ durumu aynıdır. $\tau$, $(t, p_0) \notin \mathcal{W}$ olan $t \ge 0$ değerlerinin infimumu olsun. $p_0$'daki yerel akış $\tau > 0$ verir ve $\tau \le t_0$ olduğundan $\tau \in J_{p_0}$'dır. $q_0 = \theta_\tau(p_0)$ olsun ve $q_0$'daki yerel akış için $\varepsilon$ ile $U_0$'ı alın. $\gamma_{p_0}$'ın sürekliliğinden, $\theta_{t_1}(p_0) \in U_0$ olacak biçimde bir $t_1 \in (\tau - \varepsilon, \tau)$ vardır. $t_1 < \tau$ olduğundan $(t_1, p_0)$ noktası $\mathcal{W}$ içindedir ve $\theta$'nın pürüzsüz olduğu bir $I \times U_1$ komşuluğuna sahiptir. $U_1$'i, $\theta_{t_1}(U_1) \subseteq U_0$ olacak biçimde küçültün. $p \in U_1$ ve $|t - t_1| < \varepsilon$ için 3. madde şunu verir:
 $$ \theta(t, p) = \theta\big( t - t_1, \theta(t_1, p) \big) , $$
@@ -65,7 +65,7 @@ Madde 2. $\mathcal{D}$ açık olduğundan $M_t$ açıktır. $p \in M_t$ olsun. @
 Madde 4. Küçük $|s|$ için 3. madde $\theta_t(\gamma_p(s)) = \gamma_p(s + t)$ verir. $s = 0$'daki türev, zincir kuralı (@thm:tgt-chain-rule) gereğince $d(\theta_t)_p(\gamma_p'(0)) = \gamma_p'(t)$ olur ve bu istenen eşitliktir.
 :::
 
-İspat, yerel bilginin bir eğri boyunca nasıl yayıldığını gösterir: $\gamma_{p_0}$'ın her noktasının yakınında akış kısa bir süre pürüzsüzdür ve grup yasası bu kısa parçaları bütün eğriye birleştirir.
+İspat, yerel bilginin bir eğri boyunca nasıl yayıldığını gösterir: $\gamma_{p_0}$'ın her noktasının yakınında akış kısa bir süre pürüzsüzdür ve grup yasası bu kısa parçaları birleştirerek bütün eğriyi verir.
 
 ::: example ex:vff-sphere-flow (Dönme alanının akışı)
 @ex:vff-latitude gereğince, $S^2$ üzerindeki $Z = (-y, x, 0)$ dönme alanının akışı şudur:

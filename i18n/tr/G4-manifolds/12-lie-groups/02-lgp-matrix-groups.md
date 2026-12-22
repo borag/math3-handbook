@@ -48,7 +48,7 @@ Tablo, $n = 1$ için $U(1) = S^1$ ve $n = 2$ için $SO(2) = S^1$ verir. İkisini
 
 $A \in SU(2)$ matrisinin ilk sütunu $\mathbb{C}^2$'de bir birim vektör $(\alpha, \beta)$'dır ve ikinci sütunu, birinciye ortogonal bir birim vektördür. Böyle bir vektör, $|\lambda| = 1$ olmak üzere $\lambda(-\bar{\beta}, \bar{\alpha})$ biçimindedir ve o zaman $\det A = \lambda(|\alpha|^2 + |\beta|^2) = \lambda$. Yani $\det A = 1$ koşulu şunu gerektirir:
 $$ A = \begin{pmatrix} \alpha & -\bar{\beta} \\ \beta & \bar{\alpha} \end{pmatrix} , \qquad |\alpha|^2 + |\beta|^2 = 1 . $$ {#eq:lgp-su2}
-$A \mapsto (\alpha, \beta)$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır ve $SU(2)$'den $S^3 \subset \mathbb{C}^2$ üzerine bir difeomorfizmadır. @sec:lgp-lie-groups kısmında bulunan $S^3$'ün grup yapısına uyar. $q = a + bi + cj + dk$ kuaterniyonunu şuna gönderin:
+$A \mapsto (\alpha, \beta)$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır ve $SU(2)$'den $S^3 \subset \mathbb{C}^2$ üzerine bir difeomorfizmadır. $S^3$'ün @sec:lgp-lie-groups kısmında bulunan grup yapısına uyar. $q = a + bi + cj + dk$ kuaterniyonunu şuna gönderin:
 $$ \varphi(q) = \begin{pmatrix} a + bi & -c - di \\ c - di & a - bi \end{pmatrix} . $$ {#eq:lgp-quaternion-matrix}
 $\varphi$ doğrusaldır ve doğrudan çarpma ile $\varphi(i)^2 = \varphi(j)^2 = \varphi(k)^2 = -I$ ve $\varphi(i)\varphi(j) = \varphi(k)$ bulunur. Yani $\varphi$, @eq:lgp-hamilton kurallarına uyar ve çarpımsaldır, $\det \varphi(q) = |q|^2$ olur. $\alpha = a + bi$ ve $\beta = c - di$ ile @eq:lgp-su2 biçimindedir. Böylece $\varphi$, birim kuaterniyonlardan $SU(2)$ üzerine bir Lie grubu izomorfizmasıdır.
 

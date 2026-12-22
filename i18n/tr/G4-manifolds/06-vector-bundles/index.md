@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - geçiş fonksiyonlarını hesaplamak, koçevrim koşulunu kontrol etmek ve bir koçevrimden demet kurmak;
 - bir demetin global bir çatıyla aşikâr olup olmadığına karar vermek ve $TS^1$, $TT^2$ ve $TS^3$'ün aşikâr olduğunu ispatlamak;
 - altdemetleri, Whitney toplamlarını, dualleri, tensör çarpımlarını, Hom demetlerini ve geri çekmeleri oluşturmak ve geçiş fonksiyonlarını hesaplamak;
-- $\mathbb{R}^n$ içindeki bir altmanifoldun normal demetini tanımlamak ve kompakt altmanifoldlar için tüp komşuluk teoremini ispatlamak;
+- $\mathbb{R}^n$ içindeki bir altmanifoldun normal demetini betimlemek ve kompakt altmanifoldlar için tüp komşuluk teoremini ispatlamak;
 - $S^2$ üzerinde yapıştırmayla demetler kurmak ve yapıştırma dönüşümünün dolanım sayısıyla $TS^2$'nin aşikâr olmadığını ispatlamak;
 - çember üzerindeki doğru demetlerini sınıflandırmak;
 - bir programla koçevrim koşulunu kontrol etmek ve bir yapıştırma derecesini hesaplamak.

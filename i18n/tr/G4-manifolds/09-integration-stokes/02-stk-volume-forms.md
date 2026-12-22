@@ -33,10 +33,10 @@ $T^2$ simidi, açı haritalarının $d\theta \wedge d\varphi$ hacim formuna sahi
 ## Yönlendirmeyi koruyan dönüşümler
 
 ::: definition def:stk-orientation-preserving (Yönlendirmeyi koruyan dönüşümler)
-$M$ ve $N$ aynı boyutlu yönlendirilmiş manifoldlar ve $F \colon M \to N$ yerel bir difeomorfizma olsun. Her $dF_p$, $T_pM$ uzayının pozitif tabanlarını $T_{F(p)}N$ uzayının pozitif tabanlarına götürüyorsa $F$'ye **yön koruyan** (orientation preserving) dönüşüm, pozitif tabanları negatif tabanlara götürüyorsa yön değiştiren dönüşüm denir.
+$M$ ve $N$ aynı boyutlu yönlendirilmiş manifoldlar ve $F \colon M \to N$ yerel bir difeomorfizma olsun. Her $dF_p$, $T_pM$ uzayının pozitif tabanlarını $T_{F(p)}N$ uzayının pozitif tabanlarına götürüyorsa $F$'ye **yön koruyan** (orientation preserving) dönüşüm, pozitif tabanları negatif tabanlara götürüyorsa yönlendirmeyi tersine çeviren dönüşüm denir.
 :::
 
-$\mu$, $N$ üzerinde pozitif bir hacim formu ise geri çekmenin tanımı gereğince $F$ ancak ve ancak $F^*\mu$ formu $M$ üzerinde pozitif ise yönlendirmeyi korur. $\mathbb{R}^n$ içindeki açık kümeler arasındaki bir dönüşüm için bu, Jacobi determinantının işaretidir (@prop:dfm-top-pullback). Bir harita, $\mathbb{R}^n$'ye giden bir dönüşüm olarak ancak ve ancak yönlendirmeyi koruyorsa pozitiftir. $S^n$ küresinin antipodal dönüşümü, $n$ tek ise dış yönlendirmeyi korur, $n$ çift ise değiştirir. Bunu @sec:stk-orientation kısmında gördük.
+$\mu$, $N$ üzerinde pozitif bir hacim formu ise geri çekmenin tanımı gereğince $F$ ancak ve ancak $F^*\mu$ formu $M$ üzerinde pozitif ise yönlendirmeyi korur. $\mathbb{R}^n$ içindeki açık kümeler arasındaki bir dönüşüm için bu, Jacobi determinantının işaretidir (@prop:dfm-top-pullback). Bir harita, $\mathbb{R}^n$'ye giden bir dönüşüm olarak ancak ve ancak yönlendirmeyi koruyorsa pozitiftir. $S^n$ küresinin antipodal dönüşümü, $n$ tek sayı ise dış yönlendirmeyi korur, $n$ çift sayı ise tersine çevirir. Bunu @sec:stk-orientation kısmında gördük.
 
 ## Yönlendirme çift örtüsü
 
@@ -51,13 +51,13 @@ $M$, $n \ge 1$ boyutlu bir manifold olsun. $p \in M$ ve $o$, $T_pM$ uzayının b
 :::
 
 ::: proof
-$U^+$ üzerindeki $x \circ \pi$ ile $V^+$ üzerindeki $y \circ \pi$ haritaları, $o_x(p) = o_y(p)$ olan $(p, o_x(p))$ noktalarının kümesinde kesişir. Bu küme, $y \circ x^{-1}$ geçişinin determinantının pozitif olduğu $U \cap V$ parçasıdır. Bu parça açıktır ve $\widetilde{M}$'nin iki haritasının geçişi orada $y \circ x^{-1}$'dir. Öbür durumlar aynıdır. Yani haritalar pürüzsüz bir atlas oluşturur ve bu haritalarda $\pi$ yerel bir difeomorfizmadır. Aynı $p$ üzerindeki $\widetilde{M}$'nin iki farklı noktası ayrık $U^+$ ve $U^-$ kümelerinde yer alır. $M$'nin farklı noktaları üzerindeki noktalar ise $M$'nin açık kümelerinin ters görüntüleriyle ayrılır. $M$'nin sayılabilir bir atlası, $\widetilde{M}$'nin sayılabilir bir atlasını verir. Son olarak, $U^+$ üzerindeki $x \circ \pi$ haritası, $(p, o_x(p))$ noktasındaki verilen yönlendirmeyi $o_x(p)$ koordinat yönlendirmesine götürür, dolayısıyla pozitif bir haritadır. $U^-$ üzerinde harita, ilk koordinatının işareti değiştirildikten sonra pozitif olur.
+$U^+$ üzerindeki $x \circ \pi$ ile $V^+$ üzerindeki $y \circ \pi$ haritaları, $o_x(p) = o_y(p)$ olan $(p, o_x(p))$ noktalarının kümesinde kesişir. Bu küme, $y \circ x^{-1}$ geçişinin determinantının pozitif olduğu $U \cap V$ parçasıdır. Bu parça açıktır ve $\widetilde{M}$'nin iki haritasının geçişi orada $y \circ x^{-1}$'dir. Öbür durumlar aynıdır. Yani haritalar pürüzsüz bir atlas oluşturur ve bu haritalarda $\pi$ yerel bir difeomorfizmadır. $\widetilde{M}$'nin aynı $p$ üzerindeki iki farklı noktası ayrık $U^+$ ve $U^-$ kümelerinde yer alır. $M$'nin farklı noktaları üzerindeki noktalar ise $M$'nin açık kümelerinin ters görüntüleriyle ayrılır. $M$'nin sayılabilir bir atlası, $\widetilde{M}$'nin sayılabilir bir atlasını verir. Son olarak, $U^+$ üzerindeki $x \circ \pi$ haritası, $(p, o_x(p))$ noktasındaki verilen yönlendirmeyi $o_x(p)$ koordinat yönlendirmesine götürür, dolayısıyla pozitif bir haritadır. $U^-$ üzerinde harita, ilk koordinatının işareti değiştirildikten sonra pozitif olur.
 :::
 
 $M$ yönlendirilmişse $\widetilde{M}$, her yönlendirme için bir tane olmak üzere $M$'nin iki kopyasıdır. İlgi çekici olanlar öbür durumlardır.
 
 ::: example ex:stk-projective-cover ($\mathbb{R}P^2$'nin örtüsü)
-$o_p$, $T_pS^2$ uzayının dış yönlendirmesi olmak üzere $p \mapsto (\pi(p), d\pi_p(o_p))$ dönüşümü, $S^2$'den $\mathbb{R}P^2$'nin yönlendirme çift örtüsü üzerine bir difeomorfizmadır. Bu dönüşüm birebirdir, çünkü $a$ yönlendirmeyi değiştirir: $p$ ve $-p$ noktaları $\pi(p)$ noktasında iki farklı yönlendirme verir. Haritalarda dönüşüm $\pi$'nin kendisidir, dolayısıyla yerel bir difeomorfizmadır. Yani @def:stk-orientation-cover içindeki örtü küredir ve antipodal dönüşüm iki yaprağını değiştirir.
+$o_p$, $T_pS^2$ uzayının dış yönlendirmesi olmak üzere $p \mapsto (\pi(p), d\pi_p(o_p))$ dönüşümü, $S^2$'den $\mathbb{R}P^2$'nin yönlendirme çift örtüsü üzerine bir difeomorfizmadır. Bu dönüşüm birebirdir, çünkü $a$ yönlendirmeyi tersine çevirir: $p$ ve $-p$ noktaları $\pi(p)$ noktasında iki farklı yönlendirme verir. Haritalarda dönüşüm $\pi$'nin kendisidir, dolayısıyla yerel bir difeomorfizmadır. Yani @def:stk-orientation-cover içindeki örtü küredir ve antipodal dönüşüm iki yaprağının yerini değiştirir.
 :::
 
 $E_1$ Möbius şeridi için örtü $S^1 \times \mathbb{R}$ silindiridir ve @fig:stk-double-cover içindeki resmin gösterdiği gibi şeridin çevresinde iki kez dolanır. Şeridin $[t, v]$ noktası, $(t, v)$ noktasında $(\partial_t, \partial_v)$ ile gelen yönlendirmeyle birlikte, ters yönlendirmeli $[t + 2\pi, -v]$ ile aynıdır. Dolayısıyla örtü, düzlemin $(t, v) \sim (t + 4\pi, v)$ bağıntısıyla bölümüdür.
@@ -68,7 +68,7 @@ Möbius şeridinin yönlendirme çift örtüsü. (a) Orta çemberi ve bir tur so
 
 ## Sınır yönlendirmesi
 
-Kapalı birim dairede sınır çemberi genellikle daire solda kalacak biçimde saat yönünün tersine dolaşılır. $1 \le |x| \le 2$ dairesel halkasında dış çember saat yönünün tersine, iç çember saat yönünde dolaşılır. Tek bir kural ikisini de verir.
+Kapalı birim diskte sınır çemberi genellikle disk solda kalacak biçimde saat yönünün tersine dolaşılır. $1 \le |x| \le 2$ dairesel halkasında dış çember saat yönünün tersine, iç çember saat yönünde dolaşılır. Tek bir kural ikisini de verir.
 
 $M$'nin sınırı olsun ve $p \in \partial M$ olsun. Değerleri $\mathbb{H}^n = \{x^n \ge 0\}$ yarı uzayında olan bir sınır haritasında $dx^n(v) < 0$ ise $v \in T_pM$ vektörü dışa doğrudur (@def:smf-half-space). Bu, sınır haritasına bağlı değildir, çünkü bir geçiş $\partial \mathbb{H}^n$'yi kendi içine, iç kısmı iç kısma götürür. Dolayısıyla sınır üzerinde $\partial y^n / \partial x^n > 0$ olur.
 
@@ -76,10 +76,10 @@ $M$'nin sınırı olsun ve $p \in \partial M$ olsun. Değerleri $\mathbb{H}^n = 
 $M$, $n \ge 1$ boyutlu, sınırı olan, yönlendirilmiş bir manifold olsun. $\partial M$'nin **sınır yönlendirmesi** (boundary orientation) şöyledir: dışa doğru bir $N$ vektörü için $(N, v_1, \dots, v_{n-1})$, $T_pM$ uzayının pozitif bir tabanı ise $T_p\partial M$ uzayının $(v_1, \dots, v_{n-1})$ tabanı pozitiftir. $n = 1$ için, dışa doğru bir vektör $T_pM$ uzayının pozitif tabanı ise sınır noktası $+1$ işaretini alır, değilse $-1$ alır.
 :::
 
-Kısaca, dış normal önce gelir. Dışa doğru iki vektörden biri, öbürünün pozitif bir katı ile $\partial M$'nin bir teğet vektörünün toplamıdır, dolayısıyla kural $N$'ye bağlı değildir. $[a, b]$ aralığında $\partial_t$ yönlendirmesiyle $b$ noktası $+1$, $a$ noktası $-1$ alır. Kapalı daire için $p = (1, 0)$ noktasında dışa doğru vektör $e_1$'dir ve $(e_1, e_2)$ pozitiftir, dolayısıyla $e_2$ pozitiftir: çember saat yönünün tersine dolaşılır. Dairesel halkanın iç çemberinde $(1, 0)$ noktasında dışa doğru vektör $-e_1$'dir ve $(-e_1, -e_2)$ pozitiftir, dolayısıyla çember saat yönünde dolaşılır. @fig:stk-boundary bu kuralları çizer.
+Kısaca, dış normal önce gelir. Dışa doğru iki vektörden biri, öbürünün pozitif bir katı ile $\partial M$'nin bir teğet vektörünün toplamıdır, dolayısıyla kural $N$'ye bağlı değildir. $[a, b]$ aralığında $\partial_t$ yönlendirmesiyle $b$ noktası $+1$, $a$ noktası $-1$ alır. Kapalı disk için $p = (1, 0)$ noktasında dışa doğru vektör $e_1$'dir ve $(e_1, e_2)$ pozitiftir, dolayısıyla $e_2$ pozitiftir: çember saat yönünün tersine dolaşılır. Dairesel halkanın iç çemberinde $(1, 0)$ noktasında dışa doğru vektör $-e_1$'dir ve $(-e_1, -e_2)$ pozitiftir, dolayısıyla çember saat yönünde dolaşılır. @fig:stk-boundary bu kuralları çizer.
 
 ::: figure fig:stk-boundary {fig=g4-stk-boundary width=1.0}
-Önce dış normal. (a) Kapalı daire: her sınır noktasında dış $N$ normali ile pozitif $v$ teğeti saat yönünün tersine bir ikili oluşturur. (b) Dairesel halka: dış çember saat yönünün tersine, iç çember saat yönünde dolaşılır ve her iki durumda da bölge solda kalır. (c) Dolu silindir: üstte sınır yönlendirmesi yukarıdan bakıldığında saat yönünün tersine, altta yukarıdan bakıldığında saat yönünde, yan yüzde dıştan bakıldığında saat yönünün tersine döner.
+Önce dış normal. (a) Kapalı disk: her sınır noktasında dış $N$ normali ile pozitif $v$ teğeti saat yönünün tersine bir ikili oluşturur. (b) Dairesel halka: dış çember saat yönünün tersine, iç çember saat yönünde dolaşılır ve her iki durumda da bölge solda kalır. (c) Dolu silindir: üstte sınır yönlendirmesi yukarıdan bakıldığında saat yönünün tersine, altta yukarıdan bakıldığında saat yönünde, yan yüzde dıştan bakıldığında saat yönünün tersine döner.
 :::
 
 Sınır yönlendirmesi süreklidir. $(U, x)$ pozitif bir sınır haritası olsun. Bir sınır noktasında $-\partial_n$ dışa doğrudur ve $(-\partial_n, \partial_1, \dots, \partial_{n-1})$, $(\partial_1, \dots, \partial_n)$ tabanından $n - 1$ yer değiştirme ve bir işaret değişikliğiyle elde edilir. Böylece $\partial M$'nin $(x^1, \dots, x^{n-1})$ haritası her noktada $(-1)^n$ işaretini taşır. Özel olarak,
@@ -97,5 +97,5 @@ $p \in S^{n-1}$ noktasında $p$ vektörü yuvardan dışa doğrudur. $T_pS^{n-1}
 ::: check chk:stk-volume-forms
 1. $x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy$ ifadesi $\mathbb{R}^3$ üzerinde bir hacim formu mudur? Peki $S^2$ üzerinde, içerme dönüşümüyle geri çekildikten sonra?
 2. $[0, 1] \times \mathbb{R}$ şeridini $(\partial_t, \partial_v)$ ile yönlendirin. İki sınır doğrusunun her biri hangi yöne doğru gider?
-3. $S^2$ küresinin $(x, y, z) \mapsto (x, y, -z)$ dönüşümünün dış yönlendirmeyi değiştirdiğini gösterin.
+3. $S^2$ küresinin $(x, y, z) \mapsto (x, y, -z)$ dönüşümünün dış yönlendirmeyi tersine çevirdiğini gösterin.
 :::

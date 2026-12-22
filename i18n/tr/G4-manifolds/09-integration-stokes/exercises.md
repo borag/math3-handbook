@@ -64,7 +64,7 @@ $(0, \pi/2) \times (0, 2\pi)^2$ üzerinde $\psi(\eta, a, b) = (\cos\eta \cos a, 
 :::
 
 ::: exercise exr:stk-green-sphere {level=2}
-Birim küre üzerinde $z$ yükseklik olsun ve $\Delta z = -2z$ olsun (@ex:stk-cap).
+Birim küre üzerinde $z$ yükseklik olsun; $\Delta z = -2z$'dir (@ex:stk-cap).
 
 1. Küresel haritada $\int_{S^2} z^2 \, dA$ integralini hesaplayın.
 2. @prop:stk-green-identities ile $\int_{S^2} |\operatorname{grad} z|^2 \, dA$ integralini bulun ve $\operatorname{grad} z$'nin $\sqrt{1 - z^2}$ uzunluğuyla kontrol edin.
@@ -123,7 +123,7 @@ Samelson'ın notu, $\mathbb{R}^n$'nin kapalı alt küme olan her hiperyüzeyinin
 
 1. $\mathbf{F} = (x^3, 0, 0)$ için `SphereIntegral` ile $\int_{S^2} \Phi_{\mathbf{F}}$ değerini hesaplayın ve @prop:stk-gauss ile karşılaştırın.
 2. Üst yarım küre üzerinde `RandomField` ile üretilen $20$ rastgele alanla `HemisphereStokes` kullanın ve iki tarafın en büyük farkını bildirin.
-3. $R = 2$, $r = 3/4$ olan simit üzerinde ve açı haritasından yarıçapı $1$ olan bir daire çıkarılarak `PuncturedTorusStokes` kullanın. Sınır integralinin işaretini açıklayın.
+3. $R = 2$, $r = 3/4$ olan simit üzerinde ve açı haritasından yarıçapı $1$ olan bir disk çıkarılarak `PuncturedTorusStokes` kullanın. Sınır integralinin işaretini açıklayın.
 4. @ex:stk-so3-volume içindeki $\operatorname{Vol}(SO(3)) = 16\sqrt{2}\pi^2$ eşitliğini `SO3Volume` ile kontrol edin ve düğüm sayısı arttıkça hatanın nasıl düştüğünü bildirin.
 :::
 

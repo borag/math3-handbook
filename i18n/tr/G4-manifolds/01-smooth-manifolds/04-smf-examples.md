@@ -44,7 +44,7 @@ alt uzay topolojisiyle topolojik bir $n$-manifolddur ve tek haritalı $\pi(\math
 $\Gamma(f)$, $\mathbb{R}^{n+k}$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir. $\pi \colon \Gamma(f) \to U$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır, bu yüzden süreklidir. Birebir ve örtendir ve tersi $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$'tir. Bu ters, $f$ sürekli olduğu için süreklidir. Yani $\pi$, $U$ açık kümesi üzerine bir homeomorfizmadır ve $\Gamma(f)$ yerel Öklidyendir. Tek haritalı bir atlas pürüzsüzdür.
 :::
 
-$S^2$'nin üst yarım küresi $\{ z > 0 \}$, açık birim daire üzerinde $f(x, y) = \sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Demek ki @sec:smf-four-examples içindeki grafik haritaları bu türden haritalardır.
+$S^2$'nin üst yarım küresi $\{ z > 0 \}$, açık birim disk üzerinde $f(x, y) = \sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Demek ki @sec:smf-four-examples içindeki grafik haritaları bu türden haritalardır.
 
 ## Çarpımlar
 
@@ -67,7 +67,7 @@ $n$ çarpanlı $T^n = S^1 \times \dots \times S^1$ simidi, @prop:smf-product ger
 :::
 
 ::: figure fig:smf-torus-charts {fig=g4-smf-torus-charts width=1.0}
-Simidin dört açı haritası. Her panelde bir haritanın tanım kümesi boyalıdır. Harita, panel başlıklarında söylendiği gibi, tüpün çevresindeki $u = 0$ ya da $u = \pi$ çemberini ve deliğin çevresindeki $v = 0$ ya da $v = \pi$ çemberini dışarıda bırakır. Simidin her noktası en az bir tanım kümesinde yer alır.
+Simidin dört açı haritası. Her panelde bir haritanın tanım kümesi gölgelidir. Harita, panel başlıklarında söylendiği gibi, tüpün çevresindeki $u = 0$ ya da $u = \pi$ çemberini ve deliğin çevresindeki $v = 0$ ya da $v = \pi$ çemberini dışarıda bırakır. Simidin her noktası en az bir tanım kümesinde yer alır.
 :::
 
 Başka çarpımlar daha fazla örnek verir: $S^1 \times \mathbb{R}$ silindiri, $3$ boyutlu $S^2 \times S^1$ manifoldu ve $4$ boyutlu $S^2 \times S^2$.
@@ -98,7 +98,7 @@ $S^n$'nin stereografik haritaları ve grafik haritaları birlikte pürüzsüz bi
 @lem:smf-ambient-charts koşullarını kontrol ediyoruz. $\varphi_N$ için @eq:smf-stereo-n formülü $\mathbb{R}^{n+1}$'nin $\{ x^{n+1} < 1 \}$ açık kümesinde anlamlıdır ve orada pürüzsüzdür. Aynısı $\{ x^{n+1} > -1 \}$ üzerinde $\varphi_S$ için de geçerlidir. $\varphi_N^{-1}$ ters dönüşümü, paydası en az $1$ olan polinomların bir oranıdır, bu yüzden $\mathbb{R}^n$ üzerinde pürüzsüzdür. $\varphi_S^{-1}$ de öyledir. $\gamma_i^\pm$ haritası, bir koordinatı unutan, $\mathbb{R}^{n+1}$ üzerindeki doğrusal bir dönüşümün kısıtlamasıdır. Tersi $B^n$ üzerinde pürüzsüzdür, çünkü orada $1 - \lVert \mathbf{u} \rVert^2 > 0$'dır ve karekök $(0, \infty)$ üzerinde pürüzsüzdür. Dolayısıyla $2n + 4$ haritanın herhangi ikisi uyumludur ve haritalar $S^n$'yi örter. @thm:smf-maximal-atlas gereğince stereografik atlas, grafik atlası ve bunların birleşimi tek bir maksimal atlasta yer alır.
 :::
 
-İspat hiçbir geçiş dönüşümünü yazmadı. Doğrudan bir hesap yine de yararlıdır: bir kontrol olarak ve sayı kaynağı olarak. $n = 2$ alın. $\varphi_N^{-1}(\mathbf{u})$'nun üçüncü koordinatı $(\lVert \mathbf{u} \rVert^2 - 1)/(\lVert \mathbf{u} \rVert^2 + 1)$'dir ve bu, ancak ve ancak $\lVert \mathbf{u} \rVert > 1$ olduğunda pozitiftir. Yani $U_N$ ile $U_3^+$ üst yarım küresinin kesişimi, kuzey haritasında birim daire değil $\lVert \mathbf{u} \rVert > 1$ kümesidir ve orada $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(\lVert \mathbf{u} \rVert^2 + 1)$ olur. Bir bilgisayar testi böyle yanlış tanım kümelerini bulur.
+İspat hiçbir geçiş dönüşümünü yazmadı. Doğrudan bir hesap yine de yararlıdır: bir kontrol olarak ve sayı kaynağı olarak. $n = 2$ alın. $\varphi_N^{-1}(\mathbf{u})$'nun üçüncü koordinatı $(\lVert \mathbf{u} \rVert^2 - 1)/(\lVert \mathbf{u} \rVert^2 + 1)$'dir ve bu, ancak ve ancak $\lVert \mathbf{u} \rVert > 1$ olduğunda pozitiftir. Yani $U_N$ ile $U_3^+$ üst yarım küresinin kesişimi, kuzey haritasında birim disk değil $\lVert \mathbf{u} \rVert > 1$ kümesidir ve orada $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(\lVert \mathbf{u} \rVert^2 + 1)$ olur. Bir bilgisayar testi böyle yanlış tanım kümelerini bulur.
 
 `examples/G4/atlas` paketi $S^2$'nin sekiz haritasını bu biçimde verir. Her sıralı ikili için @alg:smf-transition algoritmasını çalıştırır. $8 \cdot 7 = 56$ sıralı ikiliden tam $50$'sinde haritalar örtüşür: yalnızca karşılıklı grafik haritaları $U_i^+$ ve $U_i^-$ örtüşmez. Her kesişimde Jacobi determinantı, @thm:smf-sphere teoreminin öngördüğü gibi $0$'dan uzak kalır.
 

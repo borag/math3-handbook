@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:smf-examples
 1. Hayır. $\mathrm{diag}(1, 0)$ matrisinin rankı $1$'dir, $\mathrm{diag}(1, \varepsilon)$ matrisinin rankı ise her $\varepsilon \ne 0$ için $2$'dir. Dolayısıyla $\mathrm{diag}(1, 0)$ etrafındaki hiçbir yuvar kümenin içinde kalmaz.
-2. İki açı haritasından üçünün $\alpha \times \beta \times \gamma$ çarpımları $2^3 = 8$ harita verir. Boyut $1 + 1 + 1 = 3$'tür.
+2. Her biri iki açı haritasından biri olan $\alpha$, $\beta$ ve $\gamma$ için $\alpha \times \beta \times \gamma$ çarpımları $2^3 = 8$ harita verir. Boyut $1 + 1 + 1 = 3$'tür.
 3. @eq:smf-stereographic eşitliğinde $z$ yerine $-z$ konularak $\varphi_S^{-1}(\mathbf{u}) = \big( 2\mathbf{u}, 1 - \lVert \mathbf{u} \rVert^2 \big)/(1 + \lVert \mathbf{u} \rVert^2)$ olur. Üçüncü koordinatı ancak ve ancak $\lVert \mathbf{u} \rVert < 1$ ise pozitiftir. Bu küme üzerinde $\gamma_3^+ \circ \varphi_S^{-1}(\mathbf{u}) = 2\mathbf{u}/(1 + \lVert \mathbf{u} \rVert^2)$.
 :::
 
@@ -107,7 +107,7 @@ $\alpha_\pi$'nin tanım kümesi $S^1 \setminus \{ (-1, 0) \}$, $\varphi_N$'inki 
 :::
 
 ::: solution exr:smf-hemisphere
-Ekvatorun $x > 0$ olan bir noktası yakınında, $H \cap \{ x > 0 \}$ üzerinde $\varphi(x, y, z) = (y, z)$ olsun. Bu, bu kümeyi $\mathbb{H}^2$'nin açık kümesi olan $\{ y^2 + z^2 < 1, z \ge 0 \}$ yarım dairesi üzerine gönderir ve tersi $(y, z) \mapsto (\sqrt{1 - y^2 - z^2}, y, z)$'dir. Ters, açık daire üzerinde pürüzsüz bir dönüşüme genişler, dolayısıyla @sec:smf-boundary anlamında pürüzsüzdür. Aynı biçimde $x < 0$ üzerinde $(x, y, z) \mapsto (y, z)$ ile $y > 0$ ve $y < 0$ üzerinde $(x, y, z) \mapsto (x, z)$ birer haritadır. $z > 0$ üzerindeki $\gamma_3^+$ ile birlikte $H$'yi örterler.
+Ekvatorun $x > 0$ olan bir noktası yakınında, $H \cap \{ x > 0 \}$ üzerinde $\varphi(x, y, z) = (y, z)$ olsun. Bu, bu kümeyi $\mathbb{H}^2$'nin açık kümesi olan $\{ y^2 + z^2 < 1, z \ge 0 \}$ yarım diski üzerine gönderir ve tersi $(y, z) \mapsto (\sqrt{1 - y^2 - z^2}, y, z)$'dir. Ters, açık disk üzerinde pürüzsüz bir dönüşüme genişler, dolayısıyla @sec:smf-boundary anlamında pürüzsüzdür. Aynı biçimde $x < 0$ üzerinde $(x, y, z) \mapsto (y, z)$ ile $y > 0$ ve $y < 0$ üzerinde $(x, y, z) \mapsto (x, z)$ birer haritadır. $z > 0$ üzerindeki $\gamma_3^+$ ile birlikte $H$'yi örterler.
 
 Geçiş dönüşümleri pürüzsüzdür. $x > 0$ üzerindeki haritadan $\gamma_3^+$'ya geçiş $z > 0$ üzerinde $(y, z) \mapsto (\sqrt{1 - y^2 - z^2}, y)$'dir. $x > 0$ üzerindeki haritadan $y > 0$ üzerindeki haritaya geçiş $y > 0$ üzerinde $(y, z) \mapsto (\sqrt{1 - y^2 - z^2}, z)$'dir. Diğerleri aynı biçimdedir. Haritalar $z = 0$ olan noktaları $\partial \mathbb{H}^2$'ye, $z > 0$ olan noktaları açık yarı düzleme gönderir. Dolayısıyla $\partial H$ ekvatordur.
 :::
@@ -143,7 +143,7 @@ $I$ indis kümeli bir koordinat haritası için $\mathcal{V}_I = \{ X \in \mathc
 ::: solution exr:smf-log-chart
 @prop:smf-so3-ball gereğince $F$, $B$ üzerinde sürekli ve birebirdir. $\mathbf{n}$ etrafında $\theta < \pi$ açılı bir dönme $F(\theta\mathbf{n})$'dir, dolayısıyla $F(B) = V$. $\theta = \lVert \mathbf{v} \rVert$ ve $\mathbf{n} = \mathbf{v}/\lVert \mathbf{v} \rVert$ ile @eq:smf-cayley gereğince şu bulunur:
 $$ h(\mathbf{v}) = c \circ F(\mathbf{v}) = -\tan(\lVert \mathbf{v} \rVert/2) \, \frac{\mathbf{v}}{\lVert \mathbf{v} \rVert} , \qquad h(\mathbf{0}) = \mathbf{0} . $$
-$r \mapsto \tan(r/2)$ fonksiyonu $[0, \pi)$ üzerinde $0$'dan $\infty$'a artar. Dolayısıyla $h$, $B$'den $\mathbb{R}^3$ üzerine birebir örtendir ve tersi $\mathbf{w} \mapsto -2\arctan(\lVert \mathbf{w} \rVert) \, \mathbf{w}/\lVert \mathbf{w} \rVert$'dir. $\mathbf{0}$'dan uzakta iki dönüşüm de pürüzsüzdür. $\mathbf{0}$'da $h(\mathbf{v}) = -g(\lVert \mathbf{v} \rVert^2) \, \mathbf{v}$ yazın, burada $g(r^2) = \tan(r/2)/r$. $\tan(r/2)/r$'nin kuvvet serisinde yalnızca $r$'nin çift kuvvetleri vardır, dolayısıyla $g$, $0$ yakınında pürüzsüzdür ve $h$ pürüzsüzdür. Ters de $\mathbf{0}$'da aynı biçimde pürüzsüzdür, çünkü $\arctan(r)/r$ de yalnızca çift kuvvetler içerir.
+$r \mapsto \tan(r/2)$ fonksiyonu $[0, \pi)$ üzerinde $0$'dan $\infty$'a artar. Dolayısıyla $h$, $B$'den $\mathbb{R}^3$ üzerine birebir örtendir ve tersi $\mathbf{w} \mapsto -2\arctan(\lVert \mathbf{w} \rVert) \, \mathbf{w}/\lVert \mathbf{w} \rVert$'dir. $\mathbf{0}$ dışında iki dönüşüm de pürüzsüzdür. $\mathbf{0}$'da $h(\mathbf{v}) = -g(\lVert \mathbf{v} \rVert^2) \, \mathbf{v}$ yazın, burada $g(r^2) = \tan(r/2)/r$. $\tan(r/2)/r$'nin kuvvet serisinde yalnızca $r$'nin çift kuvvetleri vardır, dolayısıyla $g$, $0$ yakınında pürüzsüzdür ve $h$ pürüzsüzdür. Ters de $\mathbf{0}$'da aynı biçimde pürüzsüzdür, çünkü $\arctan(r)/r$ de yalnızca çift kuvvetler içerir.
 
 Dolayısıyla $h$, $B$'den $\mathbb{R}^3$ üzerine bir difeomorfizmadır. $c$, @prop:smf-cayley gereğince $V$'den $\mathbb{R}^3$ üzerine bir homeomorfizma olduğundan $F = c^{-1} \circ h$, $B$'den $V$ üzerine bir homeomorfizmadır. $(V, F^{-1})$'in Cayley haritası $(V, c)$ ile geçiş dönüşümleri $h$ ve $h^{-1}$'dir ve pürüzsüzdür. İkinci bir Cayley haritası $c_B$ için geçiş dönüşümü, @thm:smf-so3 gereğince pürüzsüz olan $(c_B \circ c^{-1}) \circ h$'dir ve tersi de pürüzsüzdür. Dolayısıyla $(V, F^{-1})$, @thm:smf-so3 teoremindeki atlasla uyumludur ve maksimal atlastadır.
 :::
@@ -153,11 +153,11 @@ $M$'nin bir $(U, \varphi)$ haritası için şunlar olsun:
 $$ \Phi_0(p, t) = (\varphi(p), t) \text{, tanım kümesi: } U \times [0, 1) , \qquad \Phi_1(p, t) = (\varphi(p), 1 - t) \text{, tanım kümesi: } U \times (0, 1] . $$
 İkisi de $\mathbb{R}^n \times [0, \infty) = \mathbb{H}^{n+1}$'in açık kümeleri üzerine gönderir ve homeomorfizmadır. $M \times [0, 1]$'i örterler ve $M \times [0, 1]$ bir çarpım olarak Hausdorff ve ikinci sayılabilirdir. Bir geçiş dönüşümü $(\mathbf{x}, t) \mapsto (\psi \circ \varphi^{-1}(\mathbf{x}), t)$ ya da $(\psi \circ \varphi^{-1}(\mathbf{x}), 1 - t)$'dir ve pürüzsüzdür, $\mathbb{R}^{n+1}$'in bir açık kümesine pürüzsüz bir genişlemesi vardır. Dolayısıyla bu haritalar pürüzsüz bir atlas oluşturur. $t = 0$ ya da $t = 1$ olan noktaları $\partial \mathbb{H}^{n+1}$'e, diğerlerini açık yarı uzaya gönderirler. Dolayısıyla $\partial(M \times [0, 1]) = M \times \{ 0, 1 \}$.
 
-Kare için, birinci çarpan $[0, 1]$'in de sınırı vardır. $(0, 0)$ köşesindeki çarpım haritası bir komşuluğu, $\mathbb{H}^2$'nin açık kümesi olmayan, çeyrek düzlemin $\{ x \ge 0, y \ge 0 \}$ parçası üzerine gönderir. Dolayısıyla çarpım haritaları @def:smf-manifold-with-boundary anlamında harita değildir. Köşenin bir komşuluğundan $\mathbb{H}^2$'nin bir açık kümesi üzerine homeomorfizmalar vardır, ama @sec:smf-boundary kısmındaki tuzak gereğince hiçbiri çarpım koordinatlarında pürüzsüz ve tersi pürüzsüz değildir.
+Kare için, birinci çarpan $[0, 1]$'in de sınırı vardır. $(0, 0)$ köşesindeki çarpım haritası bir komşuluğu, $\mathbb{H}^2$'nin açık kümesi olmayan, çeyrek düzlemin $\{ x \ge 0, y \ge 0 \}$ parçası üzerine gönderir. Dolayısıyla çarpım haritaları @def:smf-manifold-with-boundary anlamında harita değildir. Köşenin bir komşuluğundan $\mathbb{H}^2$'nin bir açık kümesi üzerine homeomorfizmalar vardır, ama @sec:smf-boundary kısmındaki “Dikkat” kutusu gereğince hiçbiri çarpım koordinatlarında pürüzsüz ve tersi pürüzsüz değildir.
 :::
 
 ::: solution exr:smf-riemann
-Riemann birinci kısmın §1'inde ayrık manifoldları sürekli olanlardan ayırır ve sürekli bir manifoldun özel durumlarına onun noktaları der. §2'de genişlemiş manifoldları adım adım kurar. Sürekli bir manifoldda belirli bir biçimde hareket eden bir nokta, tek katlı genişlemiş bir manifold verir. Belirli bir biçimde başka birine geçen tek katlı genişlemiş bir manifold, iki katlı genişlemiş bir manifold verir. Genel olarak $n$ katlı genişlemiş bir manifold, bu biçimde $(n - 1)$ katlı birinden gelir.
+Riemann birinci kısmın §1'inde ayrık manifoldları sürekli olanlardan ayırır ve sürekli bir manifoldun özel durumlarına onun noktaları der. §2'de yayılmış manifoldları adım adım kurar. Sürekli bir manifoldda belirli bir biçimde hareket eden bir nokta, tek katlı yayılmış bir manifold verir. Belirli bir biçimde başka birine geçen tek katlı yayılmış bir manifold, iki katlı yayılmış bir manifold verir. Genel olarak $n$ katlı yayılmış bir manifold, bu biçimde $(n - 1)$ katlı birinden gelir.
 
 §3'te öbür yönden gider. Seviye kümeleri bir boyut eksik manifoldlar olan, konumun sürekli bir fonksiyonu, manifoldu bu seviye kümelerine böler. Bu adımı yinelemek, bir konumun belirlenmesini $n$ nicelik belirlemesine, yani $n$ koordinata indirger.
 
@@ -176,12 +176,12 @@ Girişte “birinci temel teorem”, komşuluklarla ve türevlenebilir koordinat
 
 ::: solution exr:smf-compute
 1. $s = \lVert \mathbf{u} \rVert^2$ olmak üzere @eq:smf-stereo-inverse gereğince $\varphi_N^{-1}(\mathbf{u}) = (2\mathbf{u}, s - 1)/(s + 1)$ olur. Üçüncü koordinatı ancak ve ancak $s > 1$ ise pozitiftir ve orada $\gamma_3^+ \circ \varphi_N^{-1}(\mathbf{u}) = 2\mathbf{u}/(s + 1)$ olur. Jacobi matrisi $\frac{2}{s + 1} \big( I - \frac{2\mathbf{u}\mathbf{u}^{\mathsf T}}{s + 1} \big)$'dir. $2$ boyutta determinantı $\frac{4}{(s + 1)^2} \big( 1 - \frac{2s}{s + 1} \big) = \frac{4(1 - s)}{(1 + s)^3}$'tür.
-2. `TestNorthToUpperGraph` testi, kapalı biçimleri `Transition` ve `Jacobian` ile $[-3, 3]^2$'nin $1000$ rastgele noktasında karşılaştırır ve `Transition`'ın kesişimi ancak ve ancak $s > 1$ ise bildirdiğini kontrol eder. $\mathbf{u} = (2, 0)$ noktasında determinant $4(1 - 4)/125 = -12/125 = -0.096$'dır.
+2. `TestNorthToUpperGraph` testi, kapalı formülleri `Transition` ve `Jacobian` ile $[-3, 3]^2$'nin $1000$ rastgele noktasında karşılaştırır ve `Transition`'ın kesişimi ancak ve ancak $s > 1$ ise bildirdiğini kontrol eder. $\mathbf{u} = (2, 0)$ noktasında determinant $4(1 - 4)/125 = -12/125 = -0.096$'dır.
 3. `TestGraphAtlas` testi, farklı haritaların $56$ sıralı çiftinde `Check` çalıştırır. Tanım kümeleri karşıt açık yarım küreler olan, karşıt grafik haritalarının, yani $i = 1, 2, 3$ için $\gamma_i^+$ ve $\gamma_i^-$ çiftlerinin $6$ sıralı çifti dışında bütün çiftler örtüşür. Dolayısıyla $50$ çift örtüşür ve her biri testi geçer.
 :::
 
 ::: solution exr:smf-lean
-Mathlib'de, her Öklid uzayındaki küreyi stereografik haritalarla pürüzsüz bir manifold yapan `EuclideanSpace.instIsManifoldSphere` örneği vardır. Dolayısıyla `inferInstance` onu bulur. İkinci ispat, her haritalı uzayda geçerli olan `mem_chart_source` lemmasıdır:
+Mathlib'de, bir Öklid uzayındaki her küreyi stereografik haritalarla pürüzsüz bir manifold yapan `EuclideanSpace.instIsManifoldSphere` örneği vardır. Dolayısıyla `inferInstance` onu bulur. İkinci ispat, her haritalı uzayda geçerli olan `mem_chart_source` lemmasıdır:
 
 ```lean
 open Manifold in

@@ -63,7 +63,7 @@ $f \colon S^1 \to S^1$, $f(z) = z^2$ olsun. $q = (\cos s, \sin s)$ yazın.
 :::
 
 ::: exercise exr:vbd-normal-level-set {level=2}
-$F \colon \mathbb{R}^n \to \mathbb{R}^{n - m}$ pürüzsüz olsun, $c$ de regüler değeri olsun ve $M = F^{-1}(c)$ alın.
+$F \colon \mathbb{R}^n \to \mathbb{R}^{n - m}$ pürüzsüz olsun, $c$ de $F$'nin bir regüler değeri olsun ve $M = F^{-1}(c)$ alın.
 
 1. $\nabla F^1, \dots, \nabla F^{n - m}$ gradyanlarının $NM$ için bir global çatı olduğunu, dolayısıyla $NM$'nin aşikâr olduğunu gösterin.
 2. $S^{n-1} \subseteq \mathbb{R}^n$ için ve $(\sqrt{x^2 + y^2} - 2)^2 + z^2 = 1$ simiti için çatıyı verin.

@@ -32,7 +32,7 @@ burada $dF_p$ pozitif tabanları pozitif tabanlara götürüyorsa işaret $+1$, 
 :::
 
 ::: proof
-Her $p \in F^{-1}(q)$ noktasında $dF_p$ bir izomorfizmadır, bu yüzden ters fonksiyon teoremi gereğince $F$, $p$ yakınında bir difeomorfizmadır. Dolayısıyla ters görüntü ayrıktır ve kompakt $M$ içinde kapalı olduğu için sonludur. $F^{-1}(q) = \{p_1, \dots, p_m\}$ olsun. @lem:pou-stack içindeki gibi, $F^{-1}(V) = U_1 \sqcup \dots \sqcup U_m$ olacak biçimde bağlantılı bir açık $V \ni q$ vardır ve $F$ her $U_i$'yi $V$ üzerine difeomorfik olarak götürür. $V$'yi küçültün ki her $F|_{U_i}$ yönlendirmeyi korusun ya da ters çevirsin; işaret $\det dF_{p_i}$'nin işareti olan $\epsilon_i$'dir. Desteği $V$ içinde olan ve $\int_N \omega = 1$ koşulunu sağlayan bir $\omega$ $n$-formu alın; bu, bir tümsek fonksiyonu çarpı bir haritanın pozitif formudur. O zaman $F^*\omega$'nın desteği $F^{-1}(V)$ içindedir ve @thm:stk-integral-well-defined gereğince şu eşitlik geçerlidir:
+Her $p \in F^{-1}(q)$ noktasında $dF_p$ bir izomorfizmadır, bu yüzden ters fonksiyon teoremi gereğince $F$, $p$ yakınında bir difeomorfizmadır. Dolayısıyla ters görüntü ayrıktır ve kompakt $M$ içinde kapalı olduğu için sonludur. $F^{-1}(q) = \{p_1, \dots, p_m\}$ olsun. @lem:pou-stack içindeki gibi, $F^{-1}(V) = U_1 \sqcup \dots \sqcup U_m$ olacak biçimde bağlantılı bir açık $V \ni q$ vardır ve $F$ her $U_i$'yi $V$ üzerine difeomorf olarak götürür. $V$'yi küçültün ki her $F|_{U_i}$ yönlendirmeyi korusun ya da ters çevirsin; işaret $\det dF_{p_i}$'nin işareti olan $\epsilon_i$'dir. Desteği $V$ içinde olan ve $\int_N \omega = 1$ koşulunu sağlayan bir $\omega$ $n$-formu alın; bu, bir tümsek fonksiyonu çarpı bir haritanın pozitif formudur. O zaman $F^*\omega$'nın desteği $F^{-1}(V)$ içindedir ve @thm:stk-integral-well-defined gereğince şu eşitlik geçerlidir:
 $$ \int_M F^*\omega = \sum_{i=1}^m \int_{U_i} (F|_{U_i})^*\omega = \sum_{i=1}^m \epsilon_i \int_V \omega = \sum_{i=1}^m \epsilon_i . $$
 $F$ örten değilse, görüntünün dışındaki bir nokta ters görüntüsü olmayan bir regüler değerdir.
 :::
@@ -44,7 +44,7 @@ $S^1$'den kendisine bir $F$ dönüşümü ve bir $f \colon \mathbb{R} \to \mathb
 ::: algorithm alg:drc-degree ($S^2$'nin bir dönüşümünün derecesini ters görüntüleri sayarak bulmak)
 Girdi: $S^2$'den kendisine pürüzsüz bir $F$ dönüşümü, stereografik haritada $z$'nin fonksiyonu olarak; kuzey kutbunda ters görüntüsü olmayan bir regüler değer $w$.
 
-1. $F(z) = w$ için Newton yöntemini $\mathbb{R}^2$'de, yarıçapları $0.03$ ile $40$ arasında olan çemberler üzerindeki bir başlangıç noktaları ızgarasından çalıştırın.
+1. $F(z) = w$ için Newton yöntemini $\mathbb{R}^2$'de, yarıçapları $0.03$'ten $40$'a kadar olan çemberler üzerindeki bir başlangıç noktaları ızgarasından çalıştırın.
 2. Yakınsayan çözümleri tutun ve $10^{-7}$ içinde birbirine uyan iki çözümü bir sayın.
 3. Her çözümde $\det dF$'yi merkezî farklarla hesaplayın ve işaretini ekleyin.
 
@@ -91,16 +91,16 @@ $x^i$ koordinatının işaretini değiştiren $r_i$ yansıması, $S^n$'nin yönl
 :::
 
 ::: proposition prop:drc-hairy-ball (Tüylü top teoremi)
-$S^n$ üzerinde ancak ve ancak $n$ tek ise sıfırı olmayan bir vektör alanı vardır.
+$S^n$ üzerinde ancak ve ancak $n$ tek sayı ise sıfırı olmayan bir vektör alanı vardır.
 :::
 
 ::: proof
-$n = 2m - 1$ tek ise $X(x) = (-x^2, x^1, -x^4, x^3, \dots, -x^{2m}, x^{2m-1})$, $x \cdot X(x) = 0$ olduğundan $S^n$'ye teğettir ve $|X(x)| = 1$'dir. Tersine, $X$, $S^n$ üzerinde sıfırı olmayan bir vektör alanı olsun ve $v(x) = X(x)/|X(x)|$ olsun; bu, $x$'e ortogonal bir birim vektördür. O zaman
+$n = 2m - 1$ tek sayı ise $X(x) = (-x^2, x^1, -x^4, x^3, \dots, -x^{2m}, x^{2m-1})$, $x \cdot X(x) = 0$ olduğundan $S^n$'ye teğettir ve $|X(x)| = 1$'dir. Tersine, $X$, $S^n$ üzerinde sıfırı olmayan bir vektör alanı olsun ve $v(x) = X(x)/|X(x)|$ olsun; bu, $x$'e ortogonal bir birim vektördür. O zaman
 $$ H(x, t) = \cos(\pi t) \, x + \sin(\pi t) \, v(x) $$
-için $|H(x, t)| = 1$'dir, yani $H$, $S^n$ içinde birim dönüşümden antipodal dönüşüme giden pürüzsüz bir homotopidir. Dolayısıyla $\deg a = \deg \mathrm{id} = 1$ olur ve @prop:drc-antipodal gereğince $(-1)^{n+1} = 1$'dir. Yani $n$ tektir.
+için $|H(x, t)| = 1$'dir, yani $H$, $S^n$ içinde birim dönüşümden antipodal dönüşüme giden pürüzsüz bir homotopidir. Dolayısıyla $\deg a = \deg \mathrm{id} = 1$ olur ve @prop:drc-antipodal gereğince $(-1)^{n+1} = 1$'dir. Yani $n$ tek sayıdır.
 :::
 
-$n = 2$ için bu, **çift boyutlu küreler için tüylü top teoremi**nin (hairy ball theorem for even spheres) ilk durumudur: $S^2$ üzerindeki her vektör alanının bir sıfırı vardır. @fig:drc-hairy-ball bir sıfırı olan bir alanı ve sıfırı olmayan bir alanın vereceği homotopiyi gösteriyor. İspat, G3'teki ispatın (@thm:ggb-hairy-ball) aksine indeks teorisi kullanmaz.
+$n = 2$ için bu, **boyutu çift sayı olan küreler için tüylü top teoremi**nin (hairy ball theorem for even spheres) ilk durumudur: $S^2$ üzerindeki her vektör alanının bir sıfırı vardır. @fig:drc-hairy-ball bir sıfırı olan bir alanı ve sıfırı olmayan bir alanın vereceği homotopiyi gösteriyor. İspat, G3'teki ispatın (@thm:ggb-hairy-ball) aksine indeks teorisi kullanmaz.
 
 ::: figure fig:drc-hairy-ball {fig=g4-drc-hairy-ball width=1.0}
 Tüylü top. (a) Düzlemin sabit bir alanının, kuzey kutbundan stereografik izdüşümün tersi altında $S^2$ üzerindeki görüntüsü. Akış çizgileri kuzey kutbundan geçen çemberlerdir ve alan yalnızca orada sıfırdır; indeksi $2$'dir. (b) $S^1$ üzerinde $v(x)$ birim alanının sıfırı yoktur ve $t \mapsto \cos(\pi t) \, x + \sin(\pi t) \, v(x)$ yayları her noktayı antipoduna taşır. $S^2$ üzerinde böyle bir homotopi, derecesi $-1$ olan antipodal dönüşümü birim dönüşüme homotop yapardı.

@@ -20,7 +20,7 @@ $T^*M$'nin doğal haritasında $\omega$'nın yerel temsilcisi $\mathbf{x} \mapst
 $f \in C^\infty(M)$ olsun. @def:tgt-differential içindeki $df_p$ diferansiyelleri, her $X$ vektör alanı için $df(X) = Xf$ olan bir $df$ kovektör alanı oluşturur. @eq:tgt-df-coordinates gereğince bir haritadaki bileşenleri, pürüzsüz olan $\partial f/\partial x^i$ kısmi türevleridir. Bu yüzden $df$ pürüzsüz bir kovektör alanıdır. Koordinat fonksiyonları, $U$ üzerinde sabit $\delta^i_j$ bileşenli $dx^i$ kovektör alanlarını verir.
 :::
 
-Her kovektör alanı bir diferansiyel değildir. Bir haritada $\omega = df$ ise $\omega_i = \partial f/\partial x^i$ olur ve karışık kısmi türevlerin eşitliği şunu verir:
+Her kovektör alanı bir diferansiyel olmak zorunda değildir. Bir haritada $\omega = df$ ise $\omega_i = \partial f/\partial x^i$ olur ve karışık kısmi türevlerin eşitliği şunu verir:
 $$ \frac{\partial \omega_i}{\partial x^j} = \frac{\partial \omega_j}{\partial x^i} \qquad \text{şu değerlerin her biri için: } i, j . $$ {#eq:tlie-closed}
 $\mathbb{R}^2$ üzerindeki $x \, dy$ alanı bu testi geçemez, çünkü $\partial x/\partial x = 1$ ve $\partial 0/\partial y = 0$'dır. Bu yüzden $x \, dy$, hiçbir açık kümede hiçbir $f$ fonksiyonu için $df$ değildir. @eq:tlie-closed testi, N2'deki [[closed-field|kapalı alan]] testidir (@def:closed-field). Aşağıdaki açı formu bu testi geçer, ama yine de bir diferansiyel değildir.
 
@@ -50,7 +50,7 @@ Dolayısıyla $\omega = (-y \, dx + x \, dy)/(x^2 + y^2)$ kovektör alanı $P^*\
 Açı formu. (a) Negatif $x$-ekseni çıkarılmış düzlemde, $\theta \in (-\pi, \pi)$ için açının $\theta = k\pi/6$ seviye çizgileri. Her $d\theta_p$ kovektörü, $p$'den geçen ışın üzerinde $0$'dır ve çizgiler, $\lVert d\theta_p \rVert = 1/r$'nin büyük olduğu orijin yakınında sıklaşır. (b) $\theta \in (-\pi, \pi)$ için $\theta$'nın birim çember boyunca grafiği. Kesimde $2\pi$ kadar sıçrar, oysa $d\theta$ orada pürüzsüzdür.
 :::
 
-Bir kovektör alanının diferansiyel olup olmadığını test etmek için, N2'deki gibi onun eğriler boyunca integralini alırız. Bir $\gamma \colon [a, b] \to M$ eğrisi, sürekli ise ve $a = t_0 < t_1 < \dots < t_k = b$ bölüntüsünün her aralığında pürüzsüz ise parçalı pürüzsüzdür.
+Bir kovektör alanının diferansiyel olup olmadığını test etmek için, N2'deki gibi onun eğriler boyunca integralini alırız. Bir $\gamma \colon [a, b] \to M$ eğrisi, sürekli ise ve bir $a = t_0 < t_1 < \dots < t_k = b$ bölüntüsünün her aralığında pürüzsüz ise parçalı pürüzsüzdür.
 
 ::: definition def:tlie-line-integral (Bir kovektör alanının eğrisel integrali)
 $\omega$, $M$ üzerinde pürüzsüz bir kovektör alanı olsun ve $\gamma \colon [a, b] \to M$, $t_0 < \dots < t_k$ bölüntüsüyle parçalı pürüzsüz olsun. $\omega$'nın $\gamma$ boyunca eğrisel integrali şudur:
@@ -69,7 +69,7 @@ Dolayısıyla bir diferansiyelin, $\gamma(a) = \gamma(b)$ olan kapalı bir eğri
 $\mathbb{R}^2 \setminus \{0\}$ üzerinde $\omega = (-y \, dx + x \, dy)/(x^2 + y^2)$ olsun ve $\iota \colon S^1 \to \mathbb{R}^2 \setminus \{0\}$ içerme dönüşümü olsun.
 
 1. $\omega$, @eq:tlie-closed koşulunu sağlar ve bir $\theta$ açı fonksiyonunun pürüzsüz olduğu her açık kümede $\omega = d\theta$'dır.
-2. $\omega$'nın $c(t) = (\cos t, \sin t)$, $t \in [0, 2\pi]$ birim çemberi boyunca bir kez dolaşan eğrisel integrali $2\pi$'dir.
+2. $\omega$'nın $c(t) = (\cos t, \sin t)$, $t \in [0, 2\pi]$ birim çemberi boyunca bir tam tur için eğrisel integrali $2\pi$'dir.
 3. $\mathbb{R}^2 \setminus \{0\}$ üzerinde $df = \omega$ olan pürüzsüz bir $f$ fonksiyonu yoktur.
 4. $S^1$ üzerindeki $\iota^*\omega$ kovektör alanının sıfırı yoktur ve $S^1$ üzerinde $df = \iota^*\omega$ olan pürüzsüz bir $f$ fonksiyonu yoktur.
 :::

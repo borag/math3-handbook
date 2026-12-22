@@ -19,7 +19,7 @@ $$ U_i = \{ [\mathbf{x}] : x^i \ne 0 \} , \qquad \varphi_i[\mathbf{x}] = \Big( \
 $\lambda$ çarpanı sadeleştiği için değer, $\mathbf{x}$'in doğru üzerindeki seçimine bağlı değildir. $\varphi_i[\mathbf{x}]$ noktası, @fig:smf-projective içinde $n = 2$ için gösterildiği gibi, doğrunun $x^i = 1$ afin düzlemiyle kesiştiği yeri kaydeder. Bunlar $\mathbb{R}P^n$'nin afin haritalarıdır.
 
 ::: figure fig:smf-projective {fig=g4-smf-projective width=0.6}
-$\mathbb{R}P^2$'nin afin haritaları. $0$'dan geçen bir $\ell$ doğrusu $x = 1$, $y = 1$ ve $z = 1$ düzlemleriyle birer noktada kesişir. Bu noktalar, doğrunun üç haritadaki koordinatlarıdır. Kesikli $\ell'$ doğrusu $x = 0$ düzleminde yer alır. $x = 1$ düzlemiyle kesişmez, bu yüzden $U_1$ tanım kümesinde değildir.
+$\mathbb{R}P^2$'nin afin haritaları. $0$'dan geçen bir $\ell$ doğrusu $x = 1$, $y = 1$ ve $z = 1$ düzlemleriyle birer noktada kesişir. Bu noktalar, doğrunun üç haritadaki koordinatlarını verir. Kesikli $\ell'$ doğrusu $x = 0$ düzleminde yer alır. $x = 1$ düzlemiyle kesişmez, bu yüzden $U_1$ tanım kümesinde değildir.
 :::
 
 ::: theorem thm:smf-projective (Projektif uzay bir manifolddur)
@@ -58,7 +58,7 @@ Yani $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ kümesi $\mathbb{R}P^n$'dir. Harita bulm
 $$ S = \{ \mathbf{p} + A\mathbf{p} : \mathbf{p} \in P \} . $$ {#eq:smf-grassmann-graph}
 Gerçekten, $S$'nin $Q$ boyunca $P$ üzerine izdüşümü birebirdir, çünkü çekirdeği $S \cap Q = \{ \mathbf{0} \}$'dır. Boyutlar gereğince bu izdüşüm $P$ üzerine örtendir. $A$ dönüşümü, $\mathbf{p}$'yi $S$'nin $\mathbf{p}$ üzerindeki noktasının $Q$ kısmına götürür. Tersine, her $A \colon P \to Q$ doğrusal dönüşümünün grafiği $U_Q$ içindedir. $\varphi_{P,Q}(S) = A$ olsun ve $P$'den $Q$'ya doğrusal dönüşümlerin uzayını, $P$ ve $Q$'nun tabanlarıyla $\mathbb{R}^{k(n-k)}$ ile özdeşleyin.
 
-Koordinatlarla: $n$ indisten $k$ tanesini, yani bir $I$ kümesini seçin. $P$, $i \in I$ için $\mathbf{e}_i$ koordinat vektörlerinin germesi, $Q$ ise öbürlerinin germesi olsun. Bir $S$ alt uzayı, rankı $k$ olan $n \times k$ boyutlu bir $X$ matrisinin sütun uzayıdır. $S \in U_Q$ olması, ancak ve ancak indisleri $I$ içinde olan satırların $k \times k$ boyutlu $X_I$ matrisinin tersinir olmasıyla eşdeğerdir. $X X_I^{-1}$ matrisi de $S$'yi gerer ve indisleri $I$ içinde olan satırları birim matrisi oluşturur. Öbür $n - k$ satırı, $A$'nın $(n - k) \times k$ boyutlu matrisini oluşturur.
+Koordinatlarla: $n$ indisten $k$ tanesini, yani bir $I$ kümesini seçin. $P$, $i \in I$ için $\mathbf{e}_i$ koordinat vektörlerinin germesi, $Q$ ise öbürlerinin germesi olsun. Bir $S$ alt uzayı, rankı $k$ olan $n \times k$ boyutlu bir $X$ matrisinin sütun uzayıdır. $S \in U_Q$ olması, indisleri $I$ içinde olan satırların $k \times k$ boyutlu $X_I$ matrisinin tersinir olmasıyla eşdeğerdir. $X X_I^{-1}$ matrisi de $S$'yi gerer ve indisleri $I$ içinde olan satırları birim matrisi oluşturur. Öbür $n - k$ satırı, $A$'nın $(n - k) \times k$ boyutlu matrisini oluşturur.
 
 ::: proposition prop:smf-grassmannian-dimension (Grassmann manifoldu $k(n - k)$ boyutlu bir manifolddur)
 $\dim P = k$ olan bütün $\mathbb{R}^n = P \oplus Q$ ayrışımları için $(U_Q, \varphi_{P,Q})$ haritaları @thm:smf-chart-lemma koşullarını sağlar. Dolayısıyla $\mathrm{Gr}(k, \mathbb{R}^n)$, $k(n - k)$ boyutlu bir pürüzsüz manifolddur. $k = 1$ için bu, aynı topolojiye ve aynı pürüzsüz yapıya sahip $\mathbb{R}P^{n-1}$'dir.
@@ -67,7 +67,7 @@ $\dim P = k$ olan bütün $\mathbb{R}^n = P \oplus Q$ ayrışımları için $(U_
 ::: proof
 Koşul 1 sağlanır: $\varphi_{P,Q}$, $U_Q$'yu $P \to Q$ doğrusal dönüşümlerinin bütün uzayı üzerine götüren bir birebir örten dönüşümdür.
 
-Koşul 2 ve 3. $S \in U_Q$, $A$'nın grafiği olsun ve $\mathbb{R}^n = P' \oplus Q'$, $\pi_{P'}$ ve $\pi_{Q'}$ izdüşümleriyle ikinci bir ayrışım olsun. $L_A = \pi_{P'} \circ (\mathrm{id} + A) \colon P \to P'$ dönüşümü, $\mathbf{p}$'yi $S$'nin $\mathbf{p} + A\mathbf{p}$ noktasının $P'$ kısmına götürür. Çekirdeği, $\mathbf{p} + A\mathbf{p} \in Q'$ olan $\mathbf{p}$'lerin kümesidir. Dolayısıyla $S \in U_{Q'}$ olması, ancak ve ancak $L_A$'nın tersinir olmasıyla, yani tabanlarda $\det L_A \ne 0$ olmasıyla eşdeğerdir. $\det L_A$, $A$'nın elemanlarının bir polinomu olduğu için bu, $A$ üzerinde açık bir koşuldur. Bu küme üzerinde şu eşitlik vardır:
+Koşul 2 ve 3. $S \in U_Q$, $A$'nın grafiği olsun ve $\mathbb{R}^n = P' \oplus Q'$, $\pi_{P'}$ ve $\pi_{Q'}$ izdüşümleriyle ikinci bir ayrışım olsun. $L_A = \pi_{P'} \circ (\mathrm{id} + A) \colon P \to P'$ dönüşümü, $\mathbf{p}$'yi $S$'nin $\mathbf{p} + A\mathbf{p}$ noktasının $P'$ kısmına götürür. Çekirdeği, $\mathbf{p} + A\mathbf{p} \in Q'$ olan $\mathbf{p}$'lerin kümesidir. Dolayısıyla $S \in U_{Q'}$ olması, $L_A$'nın tersinir olmasıyla, yani tabanlarda $\det L_A \ne 0$ olmasıyla eşdeğerdir. $\det L_A$, $A$'nın elemanlarının bir polinomu olduğu için bu, $A$ üzerinde açık bir koşuldur. Bu küme üzerinde şu eşitlik vardır:
 $$ \varphi_{P',Q'} \circ \varphi_{P,Q}^{-1}(A) = \pi_{Q'} \circ (\mathrm{id} + A) \circ L_A^{-1} , $$
 çünkü $S$'nin $P'$ kısmı $\mathbf{p}'$ olan noktası $(\mathrm{id} + A) L_A^{-1} \mathbf{p}'$'dür. Cramer kuralı gereğince $L_A^{-1}$'in elemanları, $A$'nın elemanlarının polinomlarının $\det L_A$'ya bölünmesiyle elde edilir. Dolayısıyla geçiş dönüşümü pürüzsüzdür.
 

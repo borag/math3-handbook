@@ -65,7 +65,7 @@ Böylece $\tan(\theta/2) = e^t \tan(\theta_0/2)$ olur ve $\theta(t) = 2\arctan\b
 :::
 
 ::: solution exr:vff-plane-brackets
-1. İki alan da doğrusaldır: $X = A\mathbf{x}$ ve $Y = \mathbf{x}$, burada $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. @eq:vff-bracket-coordinates gereğince $[X, Y] = DY \, X - DX \, Y = A\mathbf{x} - A\mathbf{x} = 0$. @thm:vff-commuting-flows gereğince akışlar değişmelidir: bir dönme, $\mathbf{x} \mapsto e^s \mathbf{x}$ ölçeklemesiyle yer değiştirir.
+1. İki alan da doğrusaldır: $X = A\mathbf{x}$ ve $Y = \mathbf{x}$, burada $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. @eq:vff-bracket-coordinates gereğince $[X, Y] = DY \, X - DX \, Y = A\mathbf{x} - A\mathbf{x} = 0$. @thm:vff-commuting-flows gereğince akışlar değişmelidir: bir dönme, $\mathbf{x} \mapsto e^s \mathbf{x}$ ölçeklemesiyle değişmelidir.
 2. $[\partial/\partial x, x^2 \, \partial/\partial y]$ için yalnızca $X^1 \, \partial Y^2/\partial x = 2x$ kalır, yani parantez $2x \, \partial/\partial y$ olur. $X = (x, 0)$ ve $Y = (0, x^2)$ için ikinci bileşen $X^1 \, \partial Y^2/\partial x = 2x^2$, birinci bileşen $-Y^2 \, \partial X^1/\partial y = 0$ olur. Yani $[x \, \partial/\partial x, \ x^2 \, \partial/\partial y] = 2x^2 \, \partial/\partial y$.
 :::
 
@@ -85,7 +85,7 @@ Geçiş dönüşümünün tersi $\mathbf{u} = \mathbf{w}/\lVert \mathbf{w} \rVer
 ::: solution exr:vff-bracket-derivation
 $Y$ için, sonra $X$ için çarpım kuralıyla,
 $$ X\big( Y(fg) \big) = X(f \, Yg + g \, Yf) = (Xf)(Yg) + f \, X(Yg) + (Xg)(Yf) + g \, X(Yf) . $$
-$X$ ile $Y$'yi değiştirin ve çıkarın. $(Xf)(Yg) + (Xg)(Yf)$ terimleri ikisinde de bulunur ve sadeleşir, geriye $f \, [X, Y]g + g \, [X, Y]f$ kalır. Örnek için $\mathbb{R}$ üzerinde $X = Y = d/dx$ ve $f = g = x$ alın, nokta $0$ olsun. O zaman $X(Y(x^2)) = 2$ olur, oysa $f(0) \, X(Yg)(0) + g(0) \, X(Yf)(0) = 0$. Yani $X \circ Y$ bir türetme değildir: ikinci türevler yüzünden çarpım kuralı sağlanmaz.
+$X$ ile $Y$'nin yerini değiştirin ve farkı alın. $(Xf)(Yg) + (Xg)(Yf)$ terimleri ikisinde de bulunur ve sadeleşir, geriye $f \, [X, Y]g + g \, [X, Y]f$ kalır. Örnek için $\mathbb{R}$ üzerinde $X = Y = d/dx$ ve $f = g = x$ alın, nokta $0$ olsun. O zaman $X(Y(x^2)) = 2$ olur, oysa $f(0) \, X(Yg)(0) + g(0) \, X(Yf)(0) = 0$. Yani $X \circ Y$ bir türetme değildir: ikinci türevler yüzünden çarpım kuralı sağlanmaz.
 :::
 
 ::: solution exr:vff-s3-frame
@@ -126,7 +126,7 @@ $s = u^2 + v^2$ ile $1 - z = 2/(1 + s)$, $z = (s - 1)/(s + 1)$ ve $y = 2v/(1 + s
 :::
 
 ::: solution exr:vff-kronecker-period
-1. @eq:smf-torus içindeki $\mathbf{x}$ dönüşümü, $\mathbf{x}(u, v) = \mathbf{x}(u', v')$ eşitliğini ancak ve ancak $u - u'$ ve $v - v'$ ikisi de $2\pi\mathbb{Z}$ içindeyse sağlar. Yani $\gamma(t + T) = \gamma(t)$ ancak ve ancak $T = 2\pi k$ ve $\alpha T = 2\pi m$ olacak biçimde $k$ ve $m$ tam sayıları varsa geçerlidir. İkinci koşul $ka/b$ sayısının tam sayı olduğunu söyler, yani $b$, $ka$'yı böler ve $a$ ile $b$'nin ortak böleni olmadığından $b$, $k$'yı böler. $T > 0$ olan en küçük değer $2\pi b$'dir. Bu sürede $u$ açısı $2\pi b$, $v$ açısı $2\pi a$ kadar artar, yani eğri $u$ yönünde $b$ kez, $v$ yönünde $|a|$ kez dolanır.
+1. @eq:smf-torus içindeki $\mathbf{x}$ dönüşümü, $\mathbf{x}(u, v) = \mathbf{x}(u', v')$ eşitliğini ancak ve ancak $u - u'$ ve $v - v'$ ikisi de $2\pi\mathbb{Z}$ içindeyse sağlar. Yani $\gamma(t + T) = \gamma(t)$ ancak ve ancak $T = 2\pi k$ ve $\alpha T = 2\pi m$ olacak biçimde $k$ ve $m$ tam sayıları varsa geçerlidir. İkinci koşul $ka/b$ sayısının tam sayı olduğunu söyler, yani $b$, $ka$'yı böler ve $a$ ile $b$'nin ortak böleni olmadığından $b$, $k$'yi böler. $T > 0$ olan en küçük değer $2\pi b$'dir. Bu sürede $u$ açısı $2\pi b$, $v$ açısı $2\pi a$ kadar artar, yani eğri $u$ yönünde $b$ kez, $v$ yönünde $|a|$ kez dolanır.
 2. $T \ne 0$ olan bir periyot, $k \ne 0$ ile $T = 2\pi k$ ve $\alpha T = 2\pi m$ verirdi. O zaman $\alpha = m/k$ rasyonel olurdu.
 :::
 
@@ -139,11 +139,11 @@ $R_{-t}\mathbf{e}_1 = (\cos t, -\sin t, 0)$ olduğundan bunun $t = 0$'daki türe
 ::: solution exr:vff-commuting-local
 Plan: $d\theta_t$ diferansiyelinin $p$ yakınında $Y$'yi $Y$'ye taşıdığını göstermek, böylece $\theta_t$'nin $\psi$-eğrilerini $\psi$-eğrilerine taşıdığını görmek, sonra bütün dönüşümler tanımlı olacak biçimde $U$ ve $\varepsilon$ seçmek.
 
-$M$ yerine $[X, Y] = 0$ olan açık $W$ kümesini alın. Eğriler $W$ içinde kaldığı sürece, kısıtlamaların $W$ üzerindeki akışları $\theta$ ve $\psi$ ile uyuşur. Kompakt bir komşuluğa uygulanan @lem:vff-uniform-time ve @thm:vff-fundamental-flows içindeki akış tanım kümelerinin açıklığı sayesinde, $p \in U$ olan bir $\varepsilon > 0$ ve $U \subseteq U' \subseteq W$ açık kümeleri vardır ve üç özellik sağlanır. Birincisi, $|s| < \varepsilon$ için $\psi_s(U) \subseteq U'$. İkincisi, $q \in U'$ ve $|t| < \varepsilon$ için $\theta_t(q)$ tanımlıdır. Üçüncüsü, $q \in U$ ve $|s|, |t| < \varepsilon$ için $\psi_s(\theta_t(q))$ tanımlıdır.
+$M$ yerine $[X, Y] = 0$ olan açık $W$ kümesini alın. Eğriler $W$ içinde kaldığı sürece, $W$'ye kısıtlanan alanların akışları $\theta$ ve $\psi$ ile uyuşur. Kompakt bir komşuluğa uygulanan @lem:vff-uniform-time ve @thm:vff-fundamental-flows içindeki akış tanım kümelerinin açıklığı sayesinde, bir $\varepsilon > 0$ ve $p \in U$ olan $U \subseteq U' \subseteq W$ açık kümeleri vardır ve üç özellik sağlanır. Birincisi, $|s| < \varepsilon$ için $\psi_s(U) \subseteq U'$. İkincisi, $q \in U'$ ve $|t| < \varepsilon$ için $\theta_t(q)$ tanımlıdır. Üçüncüsü, $q \in U$ ve $|s|, |t| < \varepsilon$ için $\psi_s(\theta_t(q))$ tanımlıdır.
 
-Adım 1. $q \in U'$ ve $|t| < \varepsilon$ için $d(\theta_t)_q(Y_q) = Y_{\theta_t(q)}$ olur. $0$ ile $t$ arasındaki $r$ için $V(r) = d(\theta_{-r})_{\theta_r(q)}\big( Y_{\theta_r(q)} \big)$ alın. @thm:vff-commuting-flows ispatındaki hesap yalnızca $r \mapsto \theta_r(q)$ eğrisini kullanır ve $V' = 0$ verir. Böylece $V(t) = V(0) = Y_q$ olur ve $d\theta_t$'nin buna uygulanması iddiadır.
+Adım 1. $q \in U'$ ve $|t| < \varepsilon$ için $d(\theta_t)_q(Y_q) = Y_{\theta_t(q)}$ olur. $0$ ile $t$ arasındaki $r$ için $V(r) = d(\theta_{-r})_{\theta_r(q)}\big( Y_{\theta_r(q)} \big)$ alın. @thm:vff-commuting-flows ispatındaki hesap yalnızca $r \mapsto \theta_r(q)$ eğrisini kullanır ve $V' = 0$ verir. Böylece $V(t) = V(0) = Y_q$ olur ve $d\theta_t$ buna uygulanınca iddia elde edilir.
 
-Adım 2. $q \in U$ ve $|t| < \varepsilon$ sabitleyin ve $|s| < \varepsilon$ için $\sigma(s) = \theta_t(\psi_s(q))$ alın. $\psi_s(q) \in U'$ noktasında Adım 1 ile $\sigma'(s) = d\theta_t\big( Y_{\psi_s(q)} \big) = Y_{\sigma(s)}$ olur. Yani $\sigma$, $\theta_t(q)$ noktasından başlayan $Y$'nin bir integral eğrisidir. @thm:vff-integral-curves içindeki teklik gereğince $\sigma(s) = \psi_s(\theta_t(q))$ olur.
+Adım 2. $q \in U$ ve $|t| < \varepsilon$ sabitleyin ve $|s| < \varepsilon$ için $\sigma(s) = \theta_t(\psi_s(q))$ alın. $\psi_s(q) \in U'$ noktasında Adım 1 ile $\sigma'(s) = d\theta_t\big( Y_{\psi_s(q)} \big) = Y_{\sigma(s)}$ olur. Yani $\sigma$, $Y$'nin $\theta_t(q)$ noktasından başlayan bir integral eğrisidir. @thm:vff-integral-curves içindeki teklik gereğince $\sigma(s) = \psi_s(\theta_t(q))$ olur.
 :::
 
 ::: solution exr:vff-two-parameter
@@ -153,7 +153,7 @@ Her $s$ için $c(s, 0) = \psi_{-s}\psi_s(p) = p$ olduğundan her $\partial_s^k \
 :::
 
 ::: solution exr:vff-linear-part
-1. İki haritada $X_q$ vektörünün bileşenleri $\hat{X}(\mathbf{x})$ ve $\tilde{X}(\tau(\mathbf{x}))$'dir, burada $\mathbf{x}$, $q$'nun birinci koordinatıdır. Bölüm 2'deki taban değişimi formülü gereğince bileşenler $D\tau(\mathbf{x})$ Jacobi matrisiyle değişir.
+1. İki haritada $X_q$ vektörünün bileşenleri $\hat{X}(\mathbf{x})$ ve $\tilde{X}(\tau(\mathbf{x}))$'dir, burada $\mathbf{x}$, $q$'nun birinci haritadaki koordinatıdır. Bölüm 2'deki taban değişimi formülü gereğince bileşenler $D\tau(\mathbf{x})$ Jacobi matrisiyle değişir.
 2. Madde 1'deki eşitliğin $\hat{p}$ noktasındaki türevini çarpım kuralıyla alın:
 $$ D\tilde{X}(\tau(\hat{p})) \, D\tau(\hat{p}) = D^2\tau(\hat{p})\big( \hat{X}(\hat{p}), \cdot \big) + D\tau(\hat{p}) \, D\hat{X}(\hat{p}) . $$
 İlk terim $\hat{X}(\hat{p}) = \mathbf{0}$ içerir, bu yüzden kaybolur ve sağdan $D\tau(\hat{p})^{-1}$ ile çarpmak formülü verir. $X_p \ne 0$ olduğunda $\tau$'nun ikinci türevleri formülde kalır.

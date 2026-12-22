@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Pfaff problemi, bir $1$-formun ya da bir $1$-form sisteminin mümkün olduğunca az fonksiyonla nasıl yazılabileceğini ve bir $\theta = 0$ denkleminin ne zaman verilen boyutta integral manifoldları olduğunu sorar. Jacobi ve Clebsch bu problemi birinci mertebeden doğrusal kısmi diferansiyel denklem sistemleri üzerinden inceledi. Clebsch, operatörlerinin parantezleri bu operatörlerin birer bileşimi olan bir sisteme tam dedi ve 1866'da tam sistemlerin nasıl integre edileceğini gösterdi [@clebsch1866]. Deahna, 1840'ta bir toplam denklemler sisteminin involütiflik koşulu altında integral manifoldları olduğunu zaten ispatlamıştı [@deahna1840] (@exr:frb-deahna1840).
+Pfaff problemi, bir $1$-formun ya da bir $1$-form sisteminin mümkün olduğunca az fonksiyonla nasıl yazılabileceğini ve bir $\theta = 0$ denkleminin ne zaman verilen boyutta integral manifoldları olduğunu sorar. Jacobi ve Clebsch bu problemi birinci mertebeden doğrusal kısmi diferansiyel denklem sistemleri üzerinden inceledi. Clebsch, operatörlerinin parantezleri bu operatörlerin birer doğrusal bileşimi olan bir sisteme tam dedi ve 1866'da tam sistemlerin nasıl integre edileceğini gösterdi [@clebsch1866]. Deahna, 1840'ta bir toplam denklemler sisteminin involütiflik koşulu altında integral manifoldları olduğunu zaten ispatlamıştı [@deahna1840] (@exr:frb-deahna1840).
 
 Frobenius 1877'de bir $1$-formun çift doğrusal kovaryantını kullanarak tam bir inceleme verdi [@frobenius1877]. Bu kovaryant daha sonra $d\theta$ oldu. Bugün onun adını taşıyan teoremi ve $1$-formların normal biçimlerini ispatladı (@exr:frb-frobenius1877). Hawkins bu çalışmayı ve onun Cartan'ın dış formlar hesabı üzerindeki etkisini izler [@hawkins2005]. Cartan, dış diferansiyel sistemler teorisine Pfaff sistemleri üzerine yazdığı makalelerle başladı [@cartan1899; @cartan1901] ve teoriyi @eq:frb-differential-ideal sürümü üzerine kurdu. 1945 tarihli kitabı bu teoriyi bir araya getirir [@cartan1945].
 
@@ -16,7 +16,7 @@ Reeb, yapraklanmaların incelenmesini Ehresmann yanındaki tezinde kurdu. Tez 19
 
 ## Buradan nereye
 
-Bölüm 12, bir Lie grubunun Lie cebiri verilmiş olan bağlantılı alt grubunu bulmak için Frobenius teoremini kullanır. Bir alt cebirde değer alan sol değişmez alanlar involütif bir distribüsyon gererler ve birim elemandan geçen yaprak alt gruptur. G8, vektör demetleri üzerine konneksiyonlar koyar. Bir konneksiyon yatay düzlemlerden oluşan bir distribüsyon tanımlar ve eğriliği bu düzlemlerin involütif olmaktan ne kadar saptığını ölçer. Yerel modeli $\ker(dz - y \, dx)$ olan kontak yapılar, G16'daki kontak geometrisinin konusudur. @sec:frb-holonomy kısmındaki araba, C24'teki kontrol teorisinin ilk örneğidir. Orada Chow teoremi, kontrol edilebilirliğin temel testidir.
+Bölüm 12, bir Lie grubunun Lie cebiri verilmiş olan bağlantılı alt grubunu bulmak için Frobenius teoremini kullanır. Bir alt cebirde değer alan sol değişmez alanlar involütif bir distribüsyon gererler ve birim elemandan geçen yaprak alt gruptur. G8, vektör demetleri üzerine bağlantılar (connections) koyar. Bir bağlantı yatay düzlemlerden oluşan bir distribüsyon tanımlar ve eğriliği bu düzlemlerin involütif olmaktan ne kadar saptığını ölçer. Yerel modeli $\ker(dz - y \, dx)$ olan kontak yapılar, G16'daki kontak geometrisinin konusudur. @sec:frb-holonomy kısmındaki araba, C24'teki kontrol teorisinin ilk örneğidir. Orada Chow teoremi, kontrol edilebilirliğin temel testidir.
 
 ## Başka kitaplar
 

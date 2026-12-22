@@ -40,7 +40,7 @@ determinantı da $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8
 $\iota$ dönüşümü, birim çembere göre ters çevirmedir. @fig:smf-transition bunun kutupsal bir ızgaraya ne yaptığını gösteriyor. $0$ noktasından çıkan her ışın kendine gider, $r$ yarıçaplı çember $1/r$ yarıçaplı çembere gider ve birim çember sabit kalır. Jacobi determinantının işareti negatiftir: $\iota$ yönlendirmeyi tersine çevirir.
 
 ::: figure fig:smf-transition {fig=g4-smf-transition width=0.9}
-İki stereografik haritanın $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$ geçiş dönüşümü. (a) Yarıçapları $0.5$, $1$ ve $2$ olan ve boyalı bir dilimi bulunan kutupsal ızgara. (b) Görüntüsü: $0.5$ ve $2$ yarıçaplı çemberler yer değiştirir, ışınlar ve birim çember yerinde kalır, dilim birim çemberin dışına geçer.
+İki stereografik haritanın $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$ geçiş dönüşümü. (a) Yarıçapları $0.5$, $1$ ve $2$ olan ve gölgeli bir dilimi bulunan kutupsal ızgara. (b) Görüntüsü: $0.5$ ve $2$ yarıçaplı çemberler yer değiştirir, ışınlar ve birim çember yerinde kalır, dilim birim çemberin dışına geçer.
 :::
 
 ## Atlaslar
@@ -75,7 +75,7 @@ $\mathcal{A}$, bir topolojik manifold $M$'nin pürüzsüz bir atlası olsun.
 :::
 
 ::: proof
-1. $\mathcal{A}$'nın her haritası, atlas tanımı gereğince $\mathcal{A}$'nın öbür haritalarıyla uyumludur. Kendisiyle de uyumludur, çünkü kendisine geçiş dönüşümü birim dönüşümdür. Böylece $\mathcal{A} \subseteq \overline{\mathcal{A}}$ olur ve $\overline{\mathcal{A}}$'nın tanım kümeleri $M$'yi örter. $\overline{\mathcal{A}}$'nın iki haritası @lem:smf-compatible-pair ile birbiriyle uyumludur. Yani $\overline{\mathcal{A}}$ bir pürüzsüz atlastır.
+1. $\mathcal{A}$'nın her haritası, atlas tanımı gereğince $\mathcal{A}$'nın öbür haritalarıyla uyumludur. Kendisiyle de uyumludur, çünkü kendisine geçiş dönüşümü birim dönüşümdür. Böylece $\mathcal{A} \subseteq \overline{\mathcal{A}}$ olur ve $\overline{\mathcal{A}}$'nın tanım kümeleri $M$'yi örter. $\overline{\mathcal{A}}$'nın herhangi iki haritası @lem:smf-compatible-pair ile birbiriyle uyumludur. Yani $\overline{\mathcal{A}}$ bir pürüzsüz atlastır.
 
 Maksimaldir. $(U, \varphi)$, $\overline{\mathcal{A}}$'nın her haritasıyla uyumlu bir harita olsun. O zaman $\mathcal{A} \subseteq \overline{\mathcal{A}}$'nın her haritasıyla uyumludur, dolayısıyla $\overline{\mathcal{A}}$'dadır. Böyle tek atlas odur. $\mathcal{M}$, $\mathcal{A} \subseteq \mathcal{M}$ koşulunu sağlayan maksimal bir atlas olsun. $\mathcal{M}$'nin her haritası $\mathcal{A}$'nın her haritasıyla uyumludur, yani $\mathcal{M} \subseteq \overline{\mathcal{A}}$ olur. $\mathcal{M}$ maksimal ve $\overline{\mathcal{A}}$ bir atlas olduğundan $\mathcal{M} = \overline{\mathcal{A}}$ bulunur.
 
@@ -156,7 +156,7 @@ Manifold koşullarını kontrol etmek kalıyor. $M$, haritalar sayesinde yerel �
 
 ## Bir atlası bilgisayarla test etmek
 
-Bir atlasın bilgisayarla yapılan testi, bir haritadaki yanlış işaret ya da yanlış tanım kümesi gibi hataları çabuk bulur. `examples/G4/atlas` paketi, $S^2$'nin bir haritasını dört fonksiyonla tanımlar: tanım kümesinin noktaları için bir test, $\varphi$ dönüşümü, $\varphi^{-1}$ tersi ve görüntüsünün noktaları için bir test.
+Bir atlasın bilgisayarla yapılan testi, bir haritadaki yanlış işaret ya da yanlış tanım kümesi gibi hataları çabuk bulur. `examples/G4/atlas` paketi, $S^2$'nin bir haritasını dört fonksiyonla betimler: tanım kümesinin noktaları için bir test, $\varphi$ dönüşümü, $\varphi^{-1}$ tersi ve görüntüsünün noktaları için bir test.
 
 ::: algorithm alg:smf-transition (Bir atlasın geçiş dönüşümlerini test etmek)
 Girdi: $S^2$'nin iki haritası $(U, \varphi)$ ve $(V, \psi)$, bir $[-L, L]^2$ karesi, bir $n$ ızgara boyutu ve bir $m > 0$ payı.

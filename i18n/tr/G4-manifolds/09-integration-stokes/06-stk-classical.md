@@ -93,10 +93,10 @@ func HemisphereStokes(F PolyField, m, n int) (lhs, rhs float64) {
 }
 ```
 
-Bileşenleri en çok $4$. dereceden polinom olan üç rastgele alan için iki taraf, her üç bölgede ve ayrıca bir dairesi çıkarılmış simitte de $10^{-10}$ hassasiyetle eşit çıkar (@exr:stk-compute). $(-y, x, 0)$ alanı için yarım kürede her iki taraf $2\pi$ olur.
+Bileşenleri en çok $4$. dereceden polinom olan üç rastgele alan için iki taraf, her üç bölgede ve ayrıca bir diski çıkarılmış simitte de $10^{-10}$ hassasiyetle eşit çıkar (@exr:stk-compute). $(-y, x, 0)$ alanı için yarım kürede her iki taraf $2\pi$ olur.
 
 ::: check chk:stk-classical
 1. @prop:stk-gauss sonucunu kullanarak $\mathbf{F} = (x, y, z)$ alanının birim küreden akısını bulun.
 2. Dışa doğru normalli silindirin yan yüzünde (@alg:stk-stokes-check), üst çember yukarıdan bakıldığında neden saat yönünde gider?
-3. $\frac{1}{2}(x \, dy - y \, dx)$ formunun sınır integralinden yararlanarak birim daire $D$ için $\iint_D dx \, dy$ değerini hesaplayın.
+3. $\frac{1}{2}(x \, dy - y \, dx)$ formunun sınır integralinden yararlanarak birim disk $D$ için $\iint_D dx \, dy$ değerini hesaplayın.
 :::

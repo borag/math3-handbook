@@ -26,7 +26,7 @@ $\mathbb{R}^2$ üzerinde bu parantezleri @eq:vff-bracket-coordinates ile hesapla
 :::
 
 ::: exercise exr:vff-linear-pushforward {level=1}
-$A$ ve $B$, $A$ tersinir olan gerçek $n \times n$ matrisler olsun ve $\mathbb{R}^n$ üzerinde $X(\mathbf{x}) = B\mathbf{x}$ olsun. $A_*X$'in $\mathbf{x} \mapsto ABA^{-1}\mathbf{x}$ alanı olduğunu gösterin. $A = \operatorname{diag}(2, 1)$ ve $X = -y \, \partial/\partial x + x \, \partial/\partial y$ dönme alanı için $A_*X$'i ve $A_*X$'in eğrilerini bulun.
+$A$ ve $B$ gerçek $n \times n$ matrisler, $A$ da tersinir olsun ve $\mathbb{R}^n$ üzerinde $X(\mathbf{x}) = B\mathbf{x}$ olsun. $A_*X$'in $\mathbf{x} \mapsto ABA^{-1}\mathbf{x}$ alanı olduğunu gösterin. $A = \operatorname{diag}(2, 1)$ ve $X = -y \, \partial/\partial x + x \, \partial/\partial y$ dönme alanı için $A_*X$'i ve $A_*X$'in eğrilerini bulun.
 :::
 
 ::: exercise exr:vff-stereographic-coordinate {level=2}
@@ -123,12 +123,12 @@ Jacobi'nin, ölümünden sonra Clebsch'in yayımladığı *Nova methodus* adlı 
 ::: exercise exr:vff-compute {level=2 compute=true}
 `examples/G4/flow` paketinde `Flow`, `Hopf`, `Rotation` ve `Gap` var.
 
-1. `Hopf` alanı için `Flow`'u $(\frac12, \frac12, \frac12, \frac12)$ noktasından $t = 2$'ye kadar $n = 10$, $20$ ve $40$ adımla çalıştırın ve $t \mapsto e^{it}z$ kesin eğrisiyle karşılaştırın. $n$ iki katına çıkınca hata hangi çarpanla azalıyor? Bu, yöntem hakkında ne söylüyor?
+1. `Hopf` alanı için `Flow`'u $(\frac12, \frac12, \frac12, \frac12)$ noktasından $t = 2$'ye kadar $n = 10$, $20$ ve $40$ adımla çalıştırın ve $t \mapsto e^{it}z$ kesin eğrisiyle karşılaştırın. $n$ iki katına çıkınca hata kaçta birine iniyor? Bu, yöntem hakkında ne söylüyor?
 2. $\mathbf{q} = (0.3, -0.5, 0.7)$ olsun. $t = 0.2, 0.1, \dots, 0.00625$ için $\lVert \texttt{Gap}(L_x, L_y, \mathbf{q}, t, 50) \rVert / t^2$ değerini hesaplayın. Bu değer hangi sayıya yakınsıyor ve ne kadar hızlı? Farkın $t^2$'ye bölünmesiyle elde edilen vektör hangi vektöre yakınsıyor?
 :::
 
 ::: exercise exr:vff-lean {level=2 lean=true}
-Mathlib'de `VectorField.lieBracket 𝕜 V W x`, normlu bir uzay üzerindeki iki vektör alanının parantezidir ve $V, W \colon E \to E$ dönüşümleri olarak verilir. Bu, @prop:vff-bracket-coordinates içindeki gibi $DW(x) \, V(x) - DV(x) \, W(x)$ ifadesidir. Parantezin çarpık simetrik olduğunu, yani @thm:vff-bracket-jacobi içindeki 1. maddeyi gösterin.
+Mathlib'de `VectorField.lieBracket 𝕜 V W x`, normlu bir uzay üzerinde $V, W \colon E \to E$ dönüşümleri olarak verilen iki vektör alanının parantezidir. Bu, @prop:vff-bracket-coordinates içindeki gibi $DW(x) \, V(x) - DV(x) \, W(x)$ ifadesidir. Parantezin çarpık simetrik olduğunu, yani @thm:vff-bracket-jacobi içindeki 1. maddeyi gösterin.
 
 ```lean
 example (V W : ℝ × ℝ → ℝ × ℝ) (x : ℝ × ℝ) :

@@ -82,7 +82,7 @@ Bir birimin ayrışımı, nesneler $[0, 1]$ içindeki ağırlıklarla toplanabil
 $$ \langle v, w \rangle_p = \sum_\alpha \psi_\alpha(p) \, \langle v, w \rangle_{\alpha, p} $$
 Gerçekten, bu ifade simetrik ve çift doğrusaldır; ayrıca $v \ne 0$ için $\langle v, v \rangle_p > 0$ olur, çünkü her terim en az $0$'dır ve $\psi_\alpha(p) > 0$ olan bir terim pozitiftir. İç çarpımların dışbükey bileşimleri iç çarpımdır.
 
-Her özellik korunmaz. Sıfırı olmayan bir vektör alanı, $S^2$'nin her haritasında sabit bir alan olarak vardır. Pozitif ağırlıklı sıfırdan farklı vektörlerin toplamı $0$ olabilir, bu yüzden bu tür alanları yapıştırmak sıfırlar doğurabilir. G3, $S^2$ üzerindeki her vektör alanının bir sıfırı olduğunu ispatladı, dolayısıyla bu başarısızlık giderilemez. Sıfırdan farklı olmak dışbükey bir koşul değildir ve birimin ayrışımları yalnızca dışbükey koşulları yapıştırır.
+Her özelliğin korunduğu doğru değildir. Sıfırı olmayan bir vektör alanı, $S^2$'nin her haritasında sabit bir alan olarak vardır. Pozitif ağırlıklı sıfırdan farklı vektörlerin toplamı $0$ olabilir, bu yüzden bu tür alanları yapıştırmak sıfırlar doğurabilir. G3, $S^2$ üzerindeki her vektör alanının bir sıfırı olduğunu ispatladı, dolayısıyla bu başarısızlık giderilemez. Sıfırdan farklı olmak dışbükey bir koşul değildir ve birimin ayrışımları yalnızca dışbükey koşulları yapıştırır.
 
 ::: check chk:pou-uses
 1. $\mathbb{R}$ üzerinde, $[-1, 1]$ için desteği $(-2, 2)$ içinde olan bir tümsek fonksiyonunu $h$ basamağıyla bulun.

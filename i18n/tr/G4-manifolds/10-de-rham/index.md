@@ -12,7 +12,7 @@ Tam olmayan kapalı bir form bir deliği saptar. Çember üzerindeki açı formu
 Tam olmayan kapalı formlar. (a) Eşit açılı çentikler olarak çizilmiş $d\theta$ açı formuyla çember ve integrali $2\pi$. (b) $a$ ve $b$ döngüleriyle simit. $d\theta$ ve $d\varphi$ formlarının $a$ üzerindeki integralleri $2\pi$ ve $0$, $b$ üzerindeki integralleri $0$ ve $2\pi$'dir. (c) Ters kare vektör alanının dışa doğru akısıyla küre; bu alanın $2$-formunun orijin etrafındaki her küre üzerindeki integrali $4\pi$'dir.
 :::
 
-Kısım 10.1, de Rham gruplarını, indüklenmiş dönüşümleri ve sınıfların çarpımını tanımlar ve çemberi hesaplar. Kısım 10.2, homotopik dönüşümlerin aynı dönüşümleri indüklediğini bir homotopi operatörüyle ispatlar ve Poincaré lemmasını türetir. Kısım 10.3, iki açık kümenin birleşiminin Mayer-Vietoris dizisini kurar ve çember için bağlantı dönüşümünü hesaplar. Kısım 10.4, küreleri ve simiti hesaplar, Betti sayılarını ve Euler karakteristiğini tanımlar.
+Kısım 10.1, de Rham gruplarını, indüklenmiş dönüşümleri ve sınıfların çarpımını tanımlar ve çemberi hesaplar. Kısım 10.2, homotop dönüşümlerin aynı dönüşümleri indüklediğini bir homotopi operatörüyle ispatlar ve Poincaré lemmasını türetir. Kısım 10.3, iki açık kümenin birleşiminin Mayer-Vietoris dizisini kurar ve çember için bağlantı dönüşümünü hesaplar. Kısım 10.4, küreleri ve simidi hesaplar, Betti sayılarını ve Euler karakteristiğini tanımlar.
 
 Kısım 10.5, projektif uzayları küreden hesaplar ve en yüksek derecenin yönlendirilebilirliği saptadığını gösterir. Kısım 10.6, bir dönüşümün derecesini integralle tanımlar, derecenin ters görüntüleri işaretleriyle saydığını ispatlar ve tüylü top teoremini ve cebirin temel teoremini türetir. Kısım 10.7, de Rham gruplarını $\mathbb{R}$ üzerinde tekil kohomolojiyle özdeşleştiren de Rham teoremini ve Poincaré dualitesini ifade eder. Kısım 10.8, G3'teki $V - E + F$ Euler karakteristiğinin Betti sayılarının alterne toplamı olduğunu ispatlar ve Gauss-Bonnet teoremini sınıfların bir özdeşliği olarak okur.
 
@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir dönüşümün derecesini integralle ve ters görüntüleri işaretleriyle sayarak hesaplamak;
 - tüylü top teoremini ve cebirin temel teoremini dereceyle ispatlamak;
 - de Rham teoremini ve Poincaré dualitesini ifade etmek ve bunlarla Betti sayılarını kontrol etmek;
-- üçgenlenmiş yüzeylerin Betti sayılarını sınır matrislerinden, $S^2$ dönüşümlerinin derecelerini ise bilgisayarla hesaplamak.
+- üçgenlenmiş yüzeylerin Betti sayılarını sınır matrislerinden ve $S^2$ dönüşümlerinin derecelerini bilgisayarla hesaplamak.
 
 ## Ön koşullar
 

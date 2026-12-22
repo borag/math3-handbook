@@ -66,7 +66,7 @@ $\mathbb{R}^3$ içinde $0$'dan geçen bir $S$ düzlemi için $D(S) = S^\perp$ ol
 :::
 
 ::: exercise exr:smf-gr-atlas {level=3}
-$\mathrm{Gr}(2, \mathbb{R}^4)$ içinde $I = \{ 1, 2 \}$ ve $J = \{ 1, 3 \}$ olan koordinat haritalarını alın. $I$ haritası, sütunları $X = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ a & b \\ c & d \end{pmatrix}$ matrisinin gerdiği düzlemi $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ matrisine götürür. Bu koordinatlarda $I$ haritasından $J$ haritasına geçiş dönüşümünün tanım kümesini bulun ve geçiş dönüşümünü hesaplayın.
+$\mathrm{Gr}(2, \mathbb{R}^4)$ içinde $I = \{ 1, 2 \}$ ve $J = \{ 1, 3 \}$ olan koordinat haritalarını alın. $I$ haritası, $X = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ a & b \\ c & d \end{pmatrix}$ matrisinin sütunlarının gerdiği düzlemi $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ matrisine götürür. Bu koordinatlarda $I$ haritasından $J$ haritasına geçiş dönüşümünün tanım kümesini bulun ve geçiş dönüşümünü hesaplayın.
 :::
 
 ::: exercise exr:smf-gr-compact {level=3}
@@ -82,11 +82,11 @@ $M$ sınırı olmayan pürüzsüz bir $n$-manifold olsun. $M \times [0, 1]$'in, 
 :::
 
 ::: exercise exr:smf-riemann {level=4 source=riemann1868}
-Riemann'ın 1854 tarihli geometrinin hipotezleri üzerine dersinin birinci kısmını okuyun [@riemann1868]. Daha az boyutlu bir yapıdan $n$ katlı yayılmış bir manifoldu nasıl kurar ve bir konumun belirlenmesini nasıl $n$ sayıya indirger? @def:smf-smooth-manifold tanımının hangi kısımları onda yoktur? Riemann ayrıca, bir konumun sonsuz sayıda sayı gerektirdiği manifoldlardan da söz eder. Onun örneklerini verin.
+Riemann'ın 1854 tarihli geometrinin hipotezleri üzerine dersinin birinci kısmını okuyun [@riemann1868]. Daha az boyutlu bir manifolddan $n$ katlı yayılmış bir manifoldu nasıl kurar ve bir konumun belirlenmesini nasıl $n$ sayıya indirger? @def:smf-smooth-manifold tanımının hangi kısımları onda yoktur? Riemann ayrıca, bir konumun sonsuz sayıda sayı gerektirdiği manifoldlardan da söz eder. Onun örneklerini verin.
 :::
 
 ::: exercise exr:smf-whitney {level=4 source=whitney1936}
-Whitney'in 1936 tarihli makalesinin girişini ve birinci kısmını okuyun [@whitney1936]. Whitney, $C^r$ sınıfından bir manifoldu bir $M$ kümesi ve açık birim yuvarın $M$ içine giden $\phi_i$ dönüşümleri ile tanımlar ve dört varsayım kullanır: $(\alpha)$ ile $(\delta)$ arası. Varsayımlarını @thm:smf-chart-lemma teoreminin koşullarıyla eşleştirin ve $(\gamma)$ varsayımının rolünü açıklayın. “Birinci temel teorem” diye neyi adlandırır ve bir dipnotta bu bölümün hangi örneğini anar?
+Whitney'in 1936 tarihli makalesinin girişini ve birinci kısmını okuyun [@whitney1936]. Whitney, $C^r$ sınıfından bir manifoldu bir $M$ kümesi ve açık birim yuvarın $M$ içine giden $\phi_i$ dönüşümleri ile tanımlar ve dört varsayım kullanır: $(\alpha)$-$(\delta)$. Varsayımlarını @thm:smf-chart-lemma teoreminin koşullarıyla eşleştirin ve $(\gamma)$ varsayımının rolünü açıklayın. “Birinci temel teorem” diye neyi adlandırır ve bir dipnotta bu bölümün hangi örneğini anar?
 :::
 
 ::: exercise exr:smf-compute {level=2 compute=true}

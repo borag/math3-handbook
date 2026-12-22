@@ -39,7 +39,7 @@ N2'deki gradyan özellikleri @eq:tlie-gradient eşitliğinden gelir ve her Riema
 Gradyan metriğe bağlıdır, diferansiyel ise bağlı değildir. İndüklenmiş metrikle $\mathbb{R}^N$'nin bir altmanifoldunda gradyan bir izdüşümdür.
 
 ::: proposition prop:tlie-gradient-height (Küre üzerinde yüksekliğin gradyanı)
-$M \subseteq \mathbb{R}^N$ indüklenmiş metrikli gömülü bir altmanifold olsun ve $f = F|_M$ olsun; burada $F$, $M$'yi içeren $\mathbb{R}^N$'nin bir açık kümesi üzerinde pürüzsüz bir fonksiyondur. O zaman $\operatorname{grad} f(p)$, $\nabla F(p)$'nin $T_pM$ üzerine ortogonal izdüşümüdür. Yuvarlak $S^2$ üzerinde $h(x, y, z) = z$ yüksekliği için şu eşitlik geçerlidir:
+$M \subseteq \mathbb{R}^N$ indüklenmiş metrikli gömülü bir altmanifold olsun ve $f = F|_M$ olsun; burada $F$, $\mathbb{R}^N$'nin $M$'yi içeren bir açık kümesi üzerinde pürüzsüz bir fonksiyondur. O zaman $\operatorname{grad} f(p)$, $\nabla F(p)$'nin $T_pM$ üzerine ortogonal izdüşümüdür. Yuvarlak $S^2$ üzerinde $h(x, y, z) = z$ yüksekliği için şu eşitlik geçerlidir:
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 Bu alan yalnızca kutuplarda $0$'dır. Diğer her noktada $p$'den geçen meridyene teğettir, kuzey kutbuna doğru yönelir ve uzunluğu $\sqrt{1 - z^2}$'dir.
 :::
@@ -51,7 +51,7 @@ $P \nabla F(p)$ izdüşüm olsun. $v \in T_pM$ için $\langle P\nabla F(p), v \r
 Yani $\operatorname{grad} h$'nin integral eğrileri, güney kutbundan kuzey kutbuna giden meridyenlerdir. Her eğri, $t \to -\infty$ iken $h$'nin minimumuna, $t \to +\infty$ iken maksimumuna yakınsar. Alan kutuplarda $0$ olduğu için eğri hiçbir kutba ulaşmaz. Kuzey kutbundan alınan $\varphi_N$ stereografik haritasında gradyan, $u \, \partial_u + v \, \partial_v$ radyal alanıdır (@exr:tlie-sphere-gradient). İntegral eğrileri, orijinden çıkıp sonsuza giden $t \mapsto e^t (u_0, v_0)$ ışınlarıdır.
 
 ::: example ex:tlie-torus-gradient (Simit üzerinde yüksekliğin gradyanı)
-$T$, @eq:sie-upright-torus ile verilen dik simit olsun ve yükseklik, @ex:sie-torus-height içindeki $h = (2 + \cos v) \sin u$ olsun. Bu, $a = 2$ ve $b = 1$ için @eq:smf-torus ile verilen simittir; yalnızca $y$ ve $z$ eksenleri yer değiştirmiştir. Bu değişim iç çarpımı korur, bu yüzden @eq:tlie-torus-metric gereğince indüklenmiş metrik $(2 + \cos v)^2 \, du^2 + dv^2$'dir. @eq:tlie-gradient-coordinates gereğince gradyan şudur:
+$T$, @eq:sie-upright-torus ile verilen dik simit olsun ve yükseklik, @ex:sie-torus-height içindeki $h = (2 + \cos v) \sin u$ olsun. Bu, $a = 2$ ve $b = 1$ için @eq:smf-torus ile verilen simittir; yalnızca $y$ ve $z$ eksenleri yer değiştirmiştir. Bu yer değiştirme iç çarpımı korur, bu yüzden @eq:tlie-torus-metric gereğince indüklenmiş metrik $(2 + \cos v)^2 \, du^2 + dv^2$'dir. @eq:tlie-gradient-coordinates gereğince gradyan şudur:
 $$ \operatorname{grad} h = \frac{\cos u}{2 + \cos v} \, \frac{\partial}{\partial u} - \sin u \sin v \, \frac{\partial}{\partial v} . $$ {#eq:tlie-torus-gradient}
 Bu alan ancak ve ancak $\cos u = 0$ ve $\sin v = 0$ ise $0$'dır: yükseklikleri $3$, $1$, $-1$ ve $-3$ olan, @ex:sie-torus-height içindeki dört kritik noktada. @fig:tlie-gradient içindeki resim alanı ve bazı integral eğrilerini gösterir.
 :::

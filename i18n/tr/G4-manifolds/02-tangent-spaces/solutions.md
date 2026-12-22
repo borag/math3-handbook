@@ -73,7 +73,7 @@ Bileşenleri $\mathbb{R}^3$ vektörleri olarak alırsak iç çarpımlar şöyled
 ::: solution exr:tgt-powers
 $k = 1$ için formül $v(f) = v(f)$ olur. $k - 1$ için doğruysa @eq:tgt-leibniz şunu verir:
 $$ v(f^k) = v(f \cdot f^{k-1}) = f(p) \, (k - 1) f(p)^{k-2} v(f) + f(p)^{k-1} v(f) = k f(p)^{k-1} v(f) . $$
-$f(p) \ne 0$ ise $p \in U$ olan bir açık kümede $f \ne 0$ olur ve $1/f$, $U$ üzerinde pürüzsüzdür. @prop:tgt-local ve @prop:tgt-open-subset gereğince $v$, $U$ üzerindeki pürüzsüz fonksiyonlara etki eder. $U$ üzerinde $f \cdot (1/f) = 1$ eşitliğinden ve @prop:tgt-constants ile $0 = f(p) \, v(1/f) + v(f)/f(p)$ olur. Dolayısıyla $v(1/f) = -v(f)/f(p)^2$ bulunur.
+$f(p) \ne 0$ ise $p$'yi içeren bir $U$ açık kümesinde $f \ne 0$ olur ve $1/f$, $U$ üzerinde pürüzsüzdür. @prop:tgt-local ve @prop:tgt-open-subset gereğince $v$, $U$ üzerindeki pürüzsüz fonksiyonlara etki eder. $U$ üzerinde $f \cdot (1/f) = 1$ eşitliğinden ve @prop:tgt-constants ile $0 = f(p) \, v(1/f) + v(f)/f(p)$ olur. Dolayısıyla $v(1/f) = -v(f)/f(p)^2$ bulunur.
 :::
 
 ::: solution exr:tgt-equator
@@ -87,7 +87,7 @@ $a$ dönüşümü $\varphi_N^{-1}(\mathbf{u}) = (2\mathbf{u}, s - 1)/(s + 1)$ no
 :::
 
 ::: solution exr:tgt-odd-powers
-$F = \psi_l^{-1} \circ \psi_k \colon \mathbb{R}_k \to \mathbb{R}_l$ olsun; bu, gerçek tek dereceli kök ile $t \mapsto (t^k)^{1/l}$ dönüşümüdür. $\psi_k$ ve $\psi_l$ haritalarındaki yerel temsilcisi $\psi_l \circ F \circ \psi_k^{-1} = \mathrm{id}$ olur ve $F^{-1}$'inki de birim dönüşümdür. Dolayısıyla $F$ bir difeomorfizmadır. $\mathbb{R}_k \to \mathbb{R}_l$ birim dönüşümünün yerel temsilcisi $s \mapsto (s^{1/k})^l = s^{l/k}$ olur. $k$, $l$'yi bölüyorsa bu, $m = l/k$ olmak üzere $s^m$ kuvvetidir ve pürüzsüzdür. $l$, $k$'yi bölüyorsa ve $l < k$ ise $m = k/l > 1$ tek tam sayısıyla $s^{1/m}$ olur ve $0$ noktasında türevi yoktur. Dolayısıyla ikinci durumda birim dönüşüm yalnızca $k = l$ iken pürüzsüzdür.
+$F = \psi_l^{-1} \circ \psi_k \colon \mathbb{R}_k \to \mathbb{R}_l$ olsun; bu, gerçek tek dereceli kök ile $t \mapsto (t^k)^{1/l}$ dönüşümüdür. $\psi_k$ ve $\psi_l$ haritalarındaki yerel temsilcisi $\psi_l \circ F \circ \psi_k^{-1} = \mathrm{id}$ olur ve $F^{-1}$'inki de birim dönüşümdür. Dolayısıyla $F$ bir difeomorfizmadır. $\mathbb{R}_k \to \mathbb{R}_l$ birim dönüşümünün yerel temsilcisi $s \mapsto (s^{1/k})^l = s^{l/k}$ olur. $k$, $l$'yi bölüyorsa bu, $m = l/k$ olmak üzere $s^m$ kuvvetidir ve pürüzsüzdür. $l$, $k$'yi bölüyorsa ve $l < k$ ise $m = k/l > 1$ bir tek sayı olmak üzere $s^{1/m}$ olur ve $0$ noktasında türevi yoktur. Dolayısıyla ikinci durumda birim dönüşüm yalnızca $k = l$ iken pürüzsüzdür.
 :::
 
 ::: solution exr:tgt-rp1
@@ -112,7 +112,7 @@ Analizin temel teoremi gereğince $L(f) = f(1) - f(0)$ olur, dolayısıyla $L$ d
 :::
 
 ::: solution exr:tgt-dtheta
-$\mathbf{p} = (\cos\theta, \sin\theta)$ noktasında $\omega_{\mathbf{p}}(\mathbf{v}) = -p^2 v^1 + p^1 v^2$, $\mathbb{R}^2$ üzerinde bir doğrusal formdur. $\omega_{\mathbf{p}} \circ d\iota_p$ dönüşümü $T_pS^1$ üzerinde bir doğrusal formdur; alıştırmadaki kovektör budur. @ex:tgt-circle-bundle gereğince $d\iota(\partial_\theta|_p) = (-\sin\theta, \cos\theta)$ olur, dolayısıyla $\omega_p(\partial_\theta|_p) = \sin^2\theta + \cos^2\theta = 1$ bulunur. Bir $\theta$ açı haritası için $d\theta_p(\partial_\theta|_p) = 1$ olur ve $T^*_pS^1$'in boyutu $1$'dir. Dolayısıyla $p$ noktasındaki her açı haritası için $\omega_p = d\theta_p$ olur. Bir açı haritasının doğal haritasında $S^1 \times \mathbb{R} \to T^*S^1$, $(p, t) \mapsto (p, t\omega_p)$ dönüşümünün temsilcisi $(\theta, t) \mapsto (\theta, t)$ olur. Dolayısıyla bu bir difeomorfizmadır. $\omega$ kovektör alanı $S^1$'in tamamında tanımlıdır, ama hiçbir $\theta$ fonksiyonu tamamında tanımlı değildir; Bölüm 10 bunu kesinleştirir.
+$\mathbf{p} = (\cos\theta, \sin\theta)$ noktasında $\omega_{\mathbf{p}}(\mathbf{v}) = -p^2 v^1 + p^1 v^2$, $\mathbb{R}^2$ üzerinde bir doğrusal formdur. $\omega_{\mathbf{p}} \circ d\iota_p$ dönüşümü $T_pS^1$ üzerinde bir doğrusal formdur; alıştırmadaki kovektör budur. @ex:tgt-circle-bundle gereğince $d\iota(\partial_\theta|_p) = (-\sin\theta, \cos\theta)$ olur, dolayısıyla $\omega_p(\partial_\theta|_p) = \sin^2\theta + \cos^2\theta = 1$ bulunur. Bir $\theta$ açı haritası için $d\theta_p(\partial_\theta|_p) = 1$ de sağlanır ve $T^*_pS^1$'in boyutu $1$'dir. Dolayısıyla $p$ noktasındaki her açı haritası için $\omega_p = d\theta_p$ olur. Bir açı haritasının doğal haritasında $S^1 \times \mathbb{R} \to T^*S^1$, $(p, t) \mapsto (p, t\omega_p)$ dönüşümünün temsilcisi $(\theta, t) \mapsto (\theta, t)$ olur. Dolayısıyla bu bir difeomorfizmadır. $\omega$ kovektör alanı $S^1$'in tamamında tanımlıdır, ama hiçbir $\theta$ fonksiyonu tamamında tanımlı değildir; Bölüm 10 bunu kesinleştirir.
 :::
 
 ::: solution exr:tgt-hadamard-star
@@ -154,7 +154,7 @@ Milnor, $SO(4)$ grubuyla $S^4$ üzerindeki $3$-küre demetlerini alır; bunlar $
 :::
 
 ::: solution exr:tgt-kervaire
-Kervaire kapalı $10$ boyutlu bir manifold kurar. $S^5$'in teğet demetinin daire demetinin iki kopyasını plumbing ile birleştirir; bu, sınırı bir homotopi $9$-küresi olan pürüzsüz bir manifold verir. Sonra sınır üzerine bir koni koyarak onu kapatır. Sonucun kombinatoryal bir üçgenlemesi vardır ama pürüzsüz bir yapısı yoktur; üstelik hiçbir pürüzsüz manifolda homotopi denk bile değildir. Değişmez, her kapalı $4$-bağlantılı $10$-manifold için $H^5(M; \mathbb{Z}/2)$ üzerindeki bir kuadratik formdan tanımlanan $\Phi(M) \in \mathbb{Z}/2$ değeridir. Onun manifoldunda $\Phi = 1$ olur. Pürüzsüzlük gerektiren adım, bu türden her pürüzsüz manifold için $\Phi(M) = 0$ olduğunun ispatıdır. Bu ispat $M$'nin teğet demetini ve onun karakteristik sınıflarını kullanır; oysa bir topolojik manifoldun bu anlamda bir teğet demeti olmayabilir.
+Kervaire kapalı $10$ boyutlu bir manifold kurar. $S^5$'in teğet demetinin disk demetinin iki kopyasını plumbing ile birleştirir; bu, sınırı bir homotopi $9$-küresi olan pürüzsüz bir manifold verir. Sonra sınır üzerine bir koni koyarak onu kapatır. Sonucun kombinatoryal bir üçgenlemesi vardır ama pürüzsüz bir yapısı yoktur; üstelik hiçbir pürüzsüz manifolda homotopi denk bile değildir. Değişmez, her kapalı $4$-bağlantılı $10$-manifold için $H^5(M; \mathbb{Z}/2)$ üzerindeki bir kuadratik formdan tanımlanan $\Phi(M) \in \mathbb{Z}/2$ değeridir. Onun manifoldunda $\Phi = 1$ olur. Pürüzsüzlük gerektiren adım, bu türden her pürüzsüz manifold için $\Phi(M) = 0$ olduğunun ispatıdır. Bu ispat $M$'nin teğet demetini ve onun karakteristik sınıflarını kullanır; oysa bir topolojik manifoldun bu anlamda bir teğet demeti olmayabilir.
 :::
 
 ::: solution exr:tgt-compute
@@ -162,7 +162,7 @@ Kervaire kapalı $10$ boyutlu bir manifold kurar. $S^5$'in teğet demetinin dair
 $$ \frac{\partial}{\partial u^j} \frac{2u^i}{s - 1} = \frac{2\delta_{ij}}{s - 1} - \frac{4u^i u^j}{(s - 1)^2} , $$
 ve bu, verilen matristir. $2 \times 2$ bir matris için $\det(I - a\mathbf{u}\mathbf{u}^{\mathsf T}) = 1 - as$ olduğundan determinant $\frac{4}{(s - 1)^2}\big( 1 - \frac{2s}{s - 1} \big) = -\frac{4(s + 1)}{(s - 1)^3}$ eder ve bu, @eq:tgt-double-cover-det eşitliğidir.
 2. `TestQuotient` testi, ikisini $[-3, 3]^2$ içinde $1000$ rastgele noktada karşılaştırır; elemanlar için bağıl tolerans $10^{-5}$, determinant için $10^{-4}$ alınır. $\mathbf{u} = (2, 0)$ noktasında $s = 4$ olur ve determinant $-20/27 \approx -0.740741$ eder. $\mathbf{u} = (0.5, 0)$ noktasında $s = 1/4$ olur ve $320/27 \approx 11.851852$ eder. Zıt işaretler iki yarım küreden gelir: $s > 1$ üst yarım küre, $s < 1$ alt yarım küredir.
-3. $\mathbf{u} = (2, 0)$ noktasında matris $\frac{2}{3}\begin{pmatrix} 1 - 8/3 & 0 \\ 0 & 1 \end{pmatrix}$ olur, dolayısıyla $d\pi(\partial/\partial u^1)$, $\varphi_3$ haritasının ilk koordinat vektörünün $-10/9$ katıdır. Test bunu `Pushforward` ile kontrol eder. Dönüşüm, $(2, 0)$ noktasını ve $\mathbf{e}_1$ vektörünü sabit bırakan $u^2 \mapsto -u^2$ yansımasıyla değişimlidir. Dolayısıyla $\mathbf{e}_1$'in görüntüsü de yansıma altında sabittir ve ikinci bileşeni $0$ olur.
+3. $\mathbf{u} = (2, 0)$ noktasında matris $\frac{2}{3}\begin{pmatrix} 1 - 8/3 & 0 \\ 0 & 1 \end{pmatrix}$ olur, dolayısıyla $d\pi(\partial/\partial u^1)$, $\varphi_3$ haritasının ilk koordinat vektörünün $-10/9$ katıdır. Test bunu `Pushforward` ile kontrol eder. Dönüşüm, $(2, 0)$ noktasını ve $\mathbf{e}_1$ vektörünü sabit bırakan $u^2 \mapsto -u^2$ yansımasıyla değişmelidir. Dolayısıyla $\mathbf{e}_1$'in görüntüsü de yansıma altında sabittir ve ikinci bileşeni $0$ olur.
 :::
 
 ::: solution exr:tgt-lean

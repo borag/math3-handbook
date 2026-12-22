@@ -23,7 +23,7 @@ $M$, sınırı olan ya da olmayan, $n$ boyutlu yönlendirilmiş bir manifold ols
 2. Genel durumda pozitif ya da negatif haritalardan oluşan bir $\{(U_\alpha, x_\alpha)\}$ atlası ve $\operatorname{supp} \rho_\alpha \subseteq U_\alpha$ olan bir $\{\rho_\alpha\}$ birimin ayrışımı alın ve şunu yazın:
 $$ \int_M \omega = \sum_\alpha \int_M \rho_\alpha \, \omega . $$ {#eq:stk-integral-sum}
 
-Bu sayıya $M$ üzerinde $\omega$ **diferansiyel formun integrali** (integral of a differential form) denir. $n = 0$ için $\int_M f$, noktalar üzerinde işaretleriyle birlikte $\pm f(p)$ değerlerinin toplamıdır.
+Bu sayıya $M$ üzerinde $\omega$ için **diferansiyel formun integrali** (integral of a differential form) denir. $n = 0$ için $\int_M f$, noktalar üzerinde işaretleriyle birlikte $\pm f(p)$ değerlerinin toplamıdır.
 :::
 
 @eq:stk-integral-sum içindeki toplam sonludur: kompakt $\operatorname{supp} \omega$ kümesi, $\rho_\alpha$ desteklerinden yalnızca sonlu sayıda olanıyla kesişir, çünkü bu destekler yerel sonlu bir aile oluşturur. Her terim, 1. madde gereğince tek bir haritadaki integraldir. @fig:stk-partition-integral, $S^2$'nin alan formu ve iki stereografik harita için toplamı gösteriyor.
@@ -35,9 +35,9 @@ Bu sayıya $M$ üzerinde $\omega$ **diferansiyel formun integrali** (integral of
 ::: proof
 Tanımın 1. maddesinde $y$, $V \supseteq \operatorname{supp} \omega$ üzerinde işareti $\epsilon'$ olan ikinci bir harita olsun. $G = x \circ y^{-1}$ geçişinin $\det dG$ değeri $\epsilon \epsilon'$ işaretini taşır ve $y(U \cap V)$ üzerinde $(y^{-1})^*\omega = G^*(x^{-1})^*\omega$ olur. Her iki formun desteği $U \cap V$'nin görüntülerindedir. Bu yüzden $\epsilon \epsilon'$ işaretiyle @eq:stk-change-sign eşitliği $\epsilon' \int (y^{-1})^*\omega = \epsilon \int (x^{-1})^*\omega$ verir.
 
-$\{\sigma_\beta\}$, benzer ikinci bir atlas için ikinci bir birimin ayrışımı olsun. Her $\rho_\alpha \sigma_\beta \omega$ çarpımının desteği iki atlasın her birinde tek bir haritada kompakttır ve bunlardan yalnızca sonlu sayıda olanı $0$ değildir. 1. madde ve tek haritadaki doğrusallık gereğince
+$\{\sigma_\beta\}$, benzer ikinci bir atlas için ikinci bir birimin ayrışımı olsun. Her $\rho_\alpha \sigma_\beta \omega$ çarpımının desteği kompakttır ve iki atlasın her birinden bir haritanın tanım kümesinde kalır; bu çarpımlardan yalnızca sonlu sayıda olanı $0$ değildir. 1. madde ve tek haritadaki doğrusallık gereğince
 $$ \sum_\alpha \int_M \rho_\alpha \omega = \sum_\alpha \sum_\beta \int_M \rho_\alpha \sigma_\beta \omega = \sum_\beta \int_M \sigma_\beta \omega . $$
-Doğrusallık, her haritadaki doğrusallıktan çıkar. $M$'nin pozitif bir haritası $-M$'nin negatif haritasıdır ve tersi de geçerlidir. Bu yüzden her $\epsilon$ işareti değişir, her terim de değişir. $F$ yönlendirmeyi koruyorsa, $M$'nin her $x$ haritası için $x \circ F$, $N$'nin $x$ ile aynı işaretli bir haritasıdır. $\rho_\alpha \circ F$ fonksiyonları bu haritalar için bir birimin ayrışımı oluşturur. $F^*(\rho_\alpha \omega)$'nın $x \circ F$ haritalarındaki integrali ile $\rho_\alpha \omega$'nın $x$ haritasındaki integrali aynı integraldir. Son olarak, $\epsilon$ işaretli bir haritada pozitif bir hacim formunun negatif olmayan bir katının $f$ katsayısı için $\epsilon f \ge 0$ olur. Kat $p$ noktasında pozitifse $\rho_\alpha(p) > 0$ olan bir $\alpha$ alın. $\rho_\alpha \omega$ teriminin integrali, açık bir kümede pozitif olan sürekli bir $\epsilon \rho_\alpha f \ge 0$ fonksiyonunun integralini alır, dolayısıyla terim pozitiftir.
+Doğrusallık, her haritadaki doğrusallıktan çıkar. $M$'nin pozitif bir haritası $-M$'nin negatif haritasıdır ve tersi de geçerlidir. Bu yüzden her $\epsilon$ işareti değişir, her terim de değişir. $F$ yönlendirmeyi koruyorsa, $M$'nin her $x$ haritası için $x \circ F$, $N$'nin $x$ ile aynı işaretli bir haritasıdır. $\rho_\alpha \circ F$ fonksiyonları bu haritalar için bir birimin ayrışımı oluşturur. $F^*(\rho_\alpha \omega)$'nın $x \circ F$ haritalarındaki integrali ile $\rho_\alpha \omega$'nın $x$ haritasındaki integrali aynı integraldir. Son olarak, $\epsilon$ işaretli bir haritada pozitif bir hacim formunun negatif olmayan bir katının $f$ katsayısı için $\epsilon f \ge 0$ olur. Kat $p$ noktasında pozitifse $\rho_\alpha(p) > 0$ olan bir $\alpha$ alın. $\rho_\alpha \omega$ teriminin integrali, açık bir kümede pozitif olan sürekli bir $\epsilon \rho_\alpha f \ge 0$ fonksiyonunun integralidir, dolayısıyla terim pozitiftir.
 :::
 
 ## Sıfır ölçülü kümeler
@@ -64,7 +64,7 @@ $$ \int_{S^2} \omega = \int_0^{2\pi} \int_0^\pi \sin\varphi \, d\varphi \, d\the
 $\varphi_N$ haritası aynı sayıyı daha fazla işle verir. Yalnızca kuzey kutbunu kaçırır, negatiftir ve @eq:dfm-area-stereo eşitliğinden $\int_{S^2} \omega = -\int_{\mathbb{R}^2} \big(-4(1 + u^2 + v^2)^{-2}\big) \, du \, dv = 2\pi \int_0^\infty 4 r (1 + r^2)^{-2} \, dr = 4\pi$ elde edilir.
 
 ::: figure fig:stk-partition-integral {fig=g4-stk-partition-integral width=1.0}
-Haritalar üzerinde bir toplam olarak integral. (a) Birimin ayrışımının $\rho_N$ fonksiyonuyla küre; $z = -1/2$ altında $1$, $z = 1/2$ üstünde $0$, gölgelendirme olarak gösterilmiştir. (b) $\rho_N \omega$ integrandının $\varphi_N$ haritasındaki büyüklüğü, $u^2 + v^2 \le 3$ dairesinde desteklenen bir gölgelendirme olarak. (c) Aynı integrandın $r$ ile çarpımı, $r = \sqrt{u^2 + v^2}$ değerine karşı. Eğrinin altındaki alan $1$'dir, dolayısıyla $\rho_N \omega$ parçası $2\pi$'dir. $\rho_S \omega$'nın $\varphi_S$ içindeki parçası $z \mapsto -z$ simetrisi gereğince aynıdır ve toplam $4\pi$'dir.
+Haritalar üzerinde bir toplam olarak integral. (a) Birimin ayrışımının $\rho_N$ fonksiyonuyla küre; $z = -1/2$ altında $1$, $z = 1/2$ üstünde $0$, gölgelendirme olarak gösterilmiştir. (b) $\rho_N \omega$ integrandının $\varphi_N$ haritasındaki büyüklüğü, $u^2 + v^2 \le 3$ diskinde desteklenen bir gölgelendirme olarak. (c) Aynı integrandın $r$ ile çarpımı, $r = \sqrt{u^2 + v^2}$ değerine karşı. Eğrinin altındaki alan $1$'dir, dolayısıyla $\rho_N \omega$ parçası $2\pi$'dir. $\rho_S \omega$'nın $\varphi_S$ içindeki parçası $z \mapsto -z$ simetrisi gereğince aynıdır ve toplam $4\pi$'dir.
 :::
 
 ::: proposition prop:stk-torus-area (Simidin alanı)
@@ -77,7 +77,7 @@ Kısmi türevler $\psi_u \times \psi_v = r(R + r\cos v) N$ verir ve $R + r\cos v
 
 ## Altmanifoldlar üzerinde integraller
 
-Bir $N$ manifoldu üzerindeki $k$-form $\omega$, $N$'nin sınırı olan ya da olmayan, yönlendirilmiş, kompakt, $k$ boyutlu bir $S \subseteq N$ altmanifoldu üzerinde integrali alınabilir: $\iota$ içerme dönüşümü için $\int_S \omega = \int_S \iota^*\omega$ yazın. $\mathbb{R}^n$ içindeki bir eğri için bu, N2'deki eğrisel integraldir. $\mathbb{R}^3$ içindeki bir yüzey için bu, N2'deki akıdır; çünkü ikisi de pozitif bir haritada bir geri çekmenin integralidir. @prop:dfm-angle-form içindeki $d\theta$ açı formu için $(0, 2\pi)$ üzerindeki $c(t)$ haritası bir noktayı kaçırır ve $d\theta$'yı $dt$'ye geri çeker. Böylece
+Bir $N$ manifoldu üzerindeki bir $k$-form $\omega$'nın, $N$'nin sınırı olan ya da olmayan, yönlendirilmiş, kompakt, $k$ boyutlu bir $S \subseteq N$ altmanifoldu üzerindeki integrali alınabilir: $\iota$ içerme dönüşümü için $\int_S \omega = \int_S \iota^*\omega$ yazın. $\mathbb{R}^n$ içindeki bir eğri için bu, N2'deki eğrisel integraldir. $\mathbb{R}^3$ içindeki bir yüzey için bu, N2'deki akıdır; çünkü ikisi de pozitif bir haritada bir geri çekmenin integralidir. @prop:dfm-angle-form içindeki $d\theta$ açı formu için $(0, 2\pi)$ üzerindeki $c(t)$ haritası bir noktayı kaçırır ve $d\theta$'yı $dt$'ye geri çeker. Böylece
 $$ \int_{S^1} d\theta = 2\pi . $$ {#eq:stk-angle-integral}
 Açılarının $d\theta \wedge d\varphi$ formuyla $T^2$ simidi aynı yolla $\int_{T^2} d\theta \wedge d\varphi = 4\pi^2$ verir.
 
@@ -89,7 +89,7 @@ Haritalar ve bir birimin ayrışımı bir hesaplama yöntemi de verir. @eq:stk-i
 girdi: $\mathbb{R}^3$ üzerinde, $\Phi_F = F_1 \, dy \wedge dz + F_2 \, dz \wedge dx + F_3 \, dx \wedge dy$ $2$-formunu temsil eden bir $F$ vektör alanı; panel sayısı ve Gauss-Legendre düğüm sayısı.
 
 1. $[0, 1]$ üzerinde @eq:pou-step içindeki pürüzsüz $h$ basamağıyla $\rho_S = h(z + 1/2)$ ve $\rho_N = 1 - \rho_S$ olsun. O zaman $\rho_N$, $z \ge 1/2$ için, $\rho_S$ ise $z \le -1/2$ için sıfırdır.
-2. $\varphi_N$ haritasında $\rho_N$'nin desteği $u^2 + v^2 \le 3$ dairesidir. $\psi = \varphi_N^{-1}$ olmak üzere $\rho_N \, F(\psi) \cdot (\psi_u \times \psi_v)$ ifadesinin bu daire üzerinde kutupsal koordinatlarla integralini alın ve haritanın $-1$ işaretiyle çarpın.
+2. $\varphi_N$ haritasında $\rho_N$'nin desteği $u^2 + v^2 \le 3$ diskidir. $\psi = \varphi_N^{-1}$ olmak üzere $\rho_N \, F(\psi) \cdot (\psi_u \times \psi_v)$ ifadesinin bu disk üzerinde kutupsal koordinatlarla integralini alın ve haritanın $-1$ işaretiyle çarpın.
 3. Aynısını $\rho_S$ için $\varphi_S$ haritasında, $+1$ işaretiyle yapın.
 
 çıktı: iki parça ve toplamları, $\int_{S^2} \Phi_F$.
@@ -126,6 +126,6 @@ $F(p) = p$ için $\Phi_F$ alan formuna kısıtlanır ve program iki parçayı $2
 
 ::: check chk:stk-integration
 1. $\int_{S^1} (x \, dy - y \, dx)$ integralini önce $c(t)$ haritasıyla, sonra saat yönündeki $c(-t)$ haritasıyla hesaplayın.
-2. Birim daire üzerinde standart yönlendirmeyle $\omega = dx \wedge dy$ ve $(0, 1) \times (0, 2\pi)$ üzerinde $G(r, t) = (r\cos t, r\sin t)$ olsun. $\int \omega$ değerini bulmak için @eq:stk-change-sign ve @lem:stk-null-sets kullanın.
+2. Birim disk üzerinde standart yönlendirmeyle $\omega = dx \wedge dy$ ve $(0, 1) \times (0, 2\pi)$ üzerinde $G(r, t) = (r\cos t, r\sin t)$ olsun. $\int \omega$ değerini bulmak için @eq:stk-change-sign ve @lem:stk-null-sets kullanın.
 3. Tanım neden $\omega$'nın kompakt destekli olmasını istiyor? $\mathbb{R}$ üzerinde, @eq:stk-integral-sum toplamının $0$ olmayan sonsuz sayıda terimi olduğu bir form verin.
 :::

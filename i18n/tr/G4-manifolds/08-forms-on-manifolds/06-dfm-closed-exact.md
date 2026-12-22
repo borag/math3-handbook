@@ -30,7 +30,7 @@ $k$ dereceli kapalı formlar bir vektör uzayı oluşturur ve tam formlar bir al
 
 ## Açı formu
 
-$\mathbb{R}^2 \setminus \{0\}$ üzerinde $d\theta = (-y \, dx + x \, dy)/(x^2 + y^2)$ açı formu kapalıdır ve tam değildir (@prop:tlie-angle-form). Onun $S^1$ çemberine geri çekmesi, çemberin $d\theta$ olan $1$-formudur. $S^1$ üzerinde her $1$-form kapalıdır ve kapalı formlar sıralanabilir.
+$\mathbb{R}^2 \setminus \{0\}$ üzerinde $d\theta = (-y \, dx + x \, dy)/(x^2 + y^2)$ açı formu kapalıdır ve tam değildir (@prop:tlie-angle-form). Onun $S^1$ çemberine geri çekmesi, çemberin $d\theta$ $1$-formudur. $S^1$ üzerinde her $1$-form kapalıdır ve kapalı formların listesi verilebilir.
 
 ::: proposition prop:dfm-angle-form (Çemberin kapalı formları)
 $\eta$, $S^1$ üzerinde bir $1$-form olsun ve $c = \frac{1}{2\pi} \int_{S^1} \eta$ olsun. Burada integral, @def:tlie-line-integral tanımındaki eğrisel integraldir ve $\theta$'nın arttığı yönde bir tur alınır. O zaman $S^1$ üzerinde, bir sabit farkıyla tek olan ve şu eşitliği sağlayan pürüzsüz bir $f$ fonksiyonu vardır:
@@ -60,14 +60,14 @@ $$ h^*\omega = d\alpha , \qquad \alpha = -2 \, (x_1 \, dy_1 - y_1 \, dx_1 + x_2 
 ::: proof
 Madde 1 için $d(r^{-3}) = -3 r^{-5} (x \, dx + y \, dy + z \, dz)$ olur ve $(x \, dx + y \, dy + z \, dz) \wedge \Phi = r^2 \, dx \wedge dy \wedge dz$ olur. @eq:dfm-d-phi eşitliğindeki $d\Phi = 3 \, dx \wedge dy \wedge dz$ ile çarpım kuralı şunu verir:
 $$ d\sigma = -3 r^{-3} \, dx \wedge dy \wedge dz + 3 r^{-3} \, dx \wedge dy \wedge dz = 0 . $$
-Madde 2 için $S^2$ üzerinde $r = 1$ olduğundan $\sigma$'nın geri çekmesi $\Phi$'nin geri çekmesidir ve bu, @sec:dfm-forms gereğince $\omega$'dır. Kapalı bir formun geri çekmesi olarak ve üst dereceli bir form olarak kapalıdır. Madde 3 için $d(x_j \, dy_j - y_j \, dx_j) = 2 \, dx_j \wedge dy_j$ olur, bu yüzden $\mathbb{R}^4$ üzerinde $d\alpha = -4 (dx_1 \wedge dy_1 + dx_2 \wedge dy_2)$ olur. Bunun $S^3$'e geri çekmesi, @eq:dfm-hopf-pullback gereğince $h^*\omega$'dır.
+Madde 2 için $S^2$ üzerinde $r = 1$ olduğundan $\sigma$'nın geri çekmesi $\Phi$'nin geri çekmesidir ve bu, @sec:dfm-forms gereğince $\omega$'dır. Hem kapalı bir formun geri çekmesi hem de bir üst form olduğu için kapalıdır. Madde 3 için $d(x_j \, dy_j - y_j \, dx_j) = 2 \, dx_j \wedge dy_j$ olur, bu yüzden $\mathbb{R}^4$ üzerinde $d\alpha = -4 (dx_1 \wedge dy_1 + dx_2 \wedge dy_2)$ olur. Bunun $S^3$'e geri çekmesi, @eq:dfm-hopf-pullback gereğince $h^*\omega$'dır.
 :::
 
 $\omega$, $S^2$ üzerinde tam mıdır? $\omega = d\eta$ olsaydı, Bölüm 9'daki Stokes teoremi $\int_{S^2} \omega = 0$ verirdi. Ama $S^2$'nin alanı $4\pi$'dir. Demek ki $\omega$ kapalıdır ve tam değildir. Delinmiş düzlemin $1$ boyutlu bir deliği olduğu gibi, kürenin de $2$ boyutlu bir deliği vardır. Aynı argüman $\sigma$'nın $\mathbb{R}^3 \setminus \{0\}$ üzerinde tam olmadığını gösterir. Madde 3, Hopf dönüşümünün deliği yok ettiğini gösterir: $S^2$ üzerinde tam olmayan kapalı $\omega$ formu, $S^3$ üzerinde tam bir forma geri çekilir. Bölüm 10, $S^3$ üzerindeki her kapalı $2$-formun tam olduğunu ispatlar.
 
 ## Poincaré lemması {#sec:dfm-closed-exact-link-n2 link=N2}
 
-$\mathbb{R}^n$'nin yıldız biçimli bir açık kümesinde, $k \ge 1$ olan her kapalı $k$-form tamdır (@thm:poincare-lemma-forms). N2 bunu, merkezden çıkan ışınlar boyunca integral alan bir $K$ koni operatörüyle ispatladı. Bir manifoldun her noktasının bir yuvara giden bir haritası olduğundan $M$ üzerindeki kapalı bir form her noktanın yakınında tamdır. $M$'nin tamamında tamlığın önündeki engel globaldir, açı formu ile alan formu bunu gösterir. Bu örneklerde yerel ilkelleri birleştirmek başarısız olur, çünkü ilkeller kesişimlerde tam olması gerekmeyen kapalı formlarla birbirinden ayrılır. N2'deki formlar için [[closed-form|kapalı formlar]] ve [[exact-form|tam formlar]] kavramlarına bakın.
+$\mathbb{R}^n$'nin yıldız biçimli bir açık kümesinde, $k \ge 1$ olan her kapalı $k$-form tamdır (@thm:poincare-lemma-forms). N2 bunu, merkezden çıkan ışınlar boyunca integral alan bir $K$ koni operatörüyle ispatladı. Bir manifoldun her noktasının bir yuvarın üzerine giden bir haritası olduğundan $M$ üzerindeki kapalı bir form her noktanın yakınında tamdır. $M$'nin tamamında tamlığın önündeki engel globaldir, açı formu ile alan formu bunu gösterir. Bu örneklerde yerel ilkelleri birleştirmek başarısız olur, çünkü ilkeller kesişimlerde tam olması gerekmeyen kapalı formlarla birbirinden ayrılır. N2'deki formlar için [[closed-form|kapalı formlar]] ve [[exact-form|tam formlar]] kavramlarına bakın.
 
 ::: check chk:dfm-closed-exact
 1. $\eta = x \, dy - y \, dx$ formu $\mathbb{R}^2$ üzerinde kapalı mıdır? Onun $S^1$'e geri çekmesi tam mıdır?

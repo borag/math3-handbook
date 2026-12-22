@@ -17,11 +17,11 @@ $\mathcal{D}$, $M$ üzerinde bir distribüsyon olsun. $\mathcal{D}$'nin **integr
 Burada $T_pS$, $S$'nin teğet uzayının içerme dönüşümünün diferansiyeli altındaki görüntüsüdür. $z = c$ düzlemleri $\ker dz$'nin integral manifoldlarıdır ve $0$ merkezli küreler $p^\perp$ düzlemlerinin integral manifoldlarıdır. Bir doğru alanı için, bir yerel çatının integral eğrilerinin görüntüleri integral manifoldlarıdır.
 
 ::: definition def:frb-integrable (İntegrallenebilir distribüsyon)
-$M$ üzerinde bir $\mathcal{D}$ distribüsyonu, $M$'nin her noktası $\mathcal{D}$'nin bir integral manifoldu üzerinde bulunuyorsa $\mathcal{D}$'ye **integrallenebilir distribüsyon** (integrable distribution) denir.
+$M$ üzerinde bir $\mathcal{D}$ distribüsyonuna, $M$'nin her noktası $\mathcal{D}$'nin bir integral manifoldu üzerinde bulunuyorsa **integrallenebilir distribüsyon** (integrable distribution) denir.
 :::
 
 ::: definition def:frb-involutive (İnvolütif distribüsyon)
-$M$ üzerinde bir $\mathcal{D}$ distribüsyonu, her açık $U$ kümesi için ve $U$ üzerinde $\mathcal{D}$ içinde yer alan her $X$, $Y$ alanı için $[X, Y]$ parantezi de $U$ üzerinde $\mathcal{D}$ içinde yer alıyorsa $\mathcal{D}$'ye **involütif** (involutive) denir.
+$M$ üzerinde bir $\mathcal{D}$ distribüsyonuna, her açık $U$ kümesi için ve $U$ üzerinde $\mathcal{D}$ içinde yer alan her $X$, $Y$ alanı için $[X, Y]$ parantezi de $U$ üzerinde $\mathcal{D}$ içinde yer alıyorsa **involütif** (involutive) denir.
 :::
 
 Her noktanın yakınında bir $X_1, \dots, X_k$ yerel çatısını test etmek yeter. $\mathcal{D}$ içindeki her alan, noktanın yakınında $\sum_i f^i X_i$ biçimindedir. @thm:vff-bracket-jacobi teoreminin 3. maddesi gereğince

@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:pou-partitions
 1. $h(t) + h(1 - t) = 1$ olduğundan $\psi_2(x) = h(x + 1/2)$ ve $\psi_1(x) = 1 - \psi_2(x) = h(1/2 - x)$ alın. O zaman $\operatorname{supp} \psi_1 = (-\infty, 1/2] \subseteq U_1$ ve $\operatorname{supp} \psi_2 = [-1/2, \infty) \subseteq U_2$ olur. $\psi_2(x) = h\big( (x + 1)/2 \big)$ seçimi işe yaramaz: desteği $[-1, \infty)$, $U_2$ içinde değildir.
-2. $K_j = \{ \lVert \mathbf{x} \rVert \le 1 - 1/(j + 1) \}$ kapalı dairelerini alın. Her biri kompakttır, $K_j$ yarıçapı $1 - 1/(j + 2)$ olan açık dairenin içindedir, bu daire $\operatorname{int} K_{j+1}$ içindedir ve birleşim açık dairedir.
+2. $K_j = \{ \lVert \mathbf{x} \rVert \le 1 - 1/(j + 1) \}$ kapalı disklerini alın. Her biri kompakttır, $K_j$ yarıçapı $1 - 1/(j + 2)$ olan açık diskin içindedir, bu disk $\operatorname{int} K_{j+1}$ içindedir ve birleşim açık disktir.
 3. Desteği $\{ (1, 0) \}$ içinde olan bir fonksiyon bu nokta dışında $0$'dır, süreklilikten her yerde $0$'dır. O zaman öbür fonksiyon $(1, 0)$ noktasında $1$'dir, yani desteği $(1, 0)$ noktasını içerir ve yayın içinde kalmaz. $\{ (1, 0) \}$ kümesi açık değildir, bu yüzden bu örtü bir açık örtü değildir.
 :::
 
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pou-transversality
-1. Birincisi $x$ eksenini $t = 0$ ve $t = \pm 1$ noktalarında, $(1, -1)$ ve $(1, 2)$ hızlarıyla keser. Bunlar eksen üzerinde değildir, bu yüzden eksenle birlikte $\mathbb{R}^2$'yi gererler ve dönüşüm transversaldır. Parabol eksenini $t = 0$ noktasında, eksen içinde kalan $(1, 0)$ hızıyla keser. Bu yüzden transversal değildir.
+1. Birincisi $x$ eksenini $t = 0$ ve $t = \pm 1$ noktalarında, $(1, -1)$ ve $(1, 2)$ hızlarıyla keser. Bunlar eksen üzerinde değildir, bu yüzden eksenle birlikte $\mathbb{R}^2$'yi gererler ve dönüşüm transversaldır. Parabol, ekseni $t = 0$ noktasında, eksen içinde kalan $(1, 0)$ hızıyla keser. Bu yüzden transversal değildir.
 2. $S^2 \cap Z = \{ (0, 0, \pm 1) \}$. Bu noktalarda $T S^2$ düzlemi $xy$-düzlemidir, $TZ$ $z$ eksenidir ve toplam $\mathbb{R}^3$'tür.
 3. Farklı oldukları zaman. $\mathbf{0}$'dan geçen iki farklı düzlem $\mathbb{R}^3$'ü gerer, bir düzlemin kendisiyle toplamı ise yalnızca o düzlemi verir.
 :::
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:pou-link-g3
 1. $4$ köşesi, $6$ ayrıtı ve $4$ üçgeni vardır, yani $V - E + F = 2$.
-2. Her üçgenin $3$ ayrıtı vardır ve her ayrıt $2$ üçgende bulunur, bu yüzden $E = 3F/2 = 27$. Ya da ızgaranın $9$ yatay, $9$ dikey ve $9$ köşegen ayrıtını sayın.
+2. Her üçgenin $3$ ayrıtı vardır ve her ayrıt $2$ üçgende bulunur, bu yüzden $E = 3F/2 = 27$. Ya da ızgaranın $9$ yatay, $9$ düşey ve $9$ köşegen ayrıtını sayın.
 3. Evet. $t$ dönüşümü bir homeomorfizmadır, çünkü tersi çember üzerindeki bir noktayı, ondan geçen ışının kareyi kestiği noktaya götürür. $x = 1$ ayrıtında $t(1, s) = (1, s)/\sqrt{1 + s^2}$, $x = 1$ doğrusunun tamamına genişler ve hızı $\mathbf{0}$ değildir: açısı $\arctan s$'dir ve türevi $1/(1 + s^2) > 0$'dır. Öbür ayrıtlar simetriyle gelir.
 :::
 
@@ -117,7 +117,7 @@ Hız $\gamma_k'(t) = (i e^{it}, \ ik e^{ikt})$'dir ve $Z$'nin bir $(z, 1)$ nokta
 :::
 
 ::: solution exr:pou-lean
-Lemma, $\mathbb{R}$'nin kendi modeliyle uygulanır.
+Lemma, model olarak $\mathbb{R}$'nin kendisi alınarak uygulanır.
 
 ```lean
 open Manifold Set ContDiff in
@@ -126,7 +126,7 @@ example {s t : Set ℝ} (hs : IsClosed s) (ht : IsClosed t) (hd : Disjoint s t) 
   exists_contMDiffMap_zero_one_of_isClosed 𝓘(ℝ, ℝ) hs ht hd
 ```
 
-Mathlib ispatı, @prop:pou-cutoff ispatındaki gibi, fonksiyonu $\mathbb{R}$'nin $s$ ve $t$ tümleyenleriyle örtüsüne bağlı bir pürüzsüz birimin ayrışımından kurar.
+Mathlib ispatı, @prop:pou-cutoff ispatındaki gibi, fonksiyonu $\mathbb{R}$'nin $s$ ile $t$'nin tümleyenleriyle örtüsüne bağlı bir pürüzsüz birimin ayrışımından kurar.
 :::
 
 ::: solution exr:pou-sard-line

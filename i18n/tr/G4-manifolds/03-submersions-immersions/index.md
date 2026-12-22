@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir pürüzsüz dönüşüm birçok biçimde difeomorfizma olmaktan çıkabilir. @fig:sie-opening içindeki (a) eğrisinin hızı hiçbir yerde sıfır olmaz ama eğri bir noktadan iki kez geçer. (b) panelindeki doğru bir simit üzerinde dolanır ve hiç kapanmaz, bu yüzden her noktasının yakınına tekrar tekrar döner. (c) panelindeki çemberler, $S^3$ küresinden $S^2$ küresine giden bir dönüşümün lifleridir ve bunlardan herhangi ikisi birbirine halka gibi geçmiştir. Üç dönüşümün de diferansiyellerinin rankı olabilecek en büyük değerdedir ama yine de farklı biçimlerde davranırlar.
 
 ::: figure fig:sie-opening {fig=g4-sie-opening width=1.0}
-(a) $-\pi < t < \pi$ için $\beta(t) = (\sin 2t, \sin t)$ sekiz şekli. Aralığın iki ucu da $\beta(0)$ noktasına yaklaşır. (b) $0 \le t \le 10$ için, karşılıklı kenarları yapıştırılmış birim kare içinde çizilen simit üzerindeki $t \mapsto (t, \sqrt{2}\,t)$ doğrusu. (c) $S^3$'ün $\mathbb{R}^3$'e stereografik izdüşümünden sonra Hopf dönüşümü $S^3 \to S^2$'nin altı lifi; birim çember ve dikey eksen de iki lif daha oluşturur.
+(a) $-\pi < t < \pi$ için $\beta(t) = (\sin 2t, \sin t)$ sekiz şekli. Aralığın iki ucu da $\beta(0)$ noktasına yaklaşır. (b) $0 \le t \le 10$ için, karşılıklı kenarları yapıştırılmış birim kare içinde çizilen simit üzerindeki $t \mapsto (t, \sqrt{2}\,t)$ doğrusu. (c) $S^3$'ün $\mathbb{R}^3$'e stereografik izdüşümünden sonra Hopf dönüşümü $S^3 \to S^2$'nin altı lifi; birim çember ve düşey eksen de iki lif daha oluşturur.
 :::
 
 Bu bölüm pürüzsüz dönüşümleri diferansiyellerinin rankına göre sınıflandırır. Bir daldırmanın diferansiyeli her noktada birebirdir, bir batırmanınki ise örtendir. Rank teoremi, sabit ranklı bir dönüşümün uygun haritalarda doğrusal bir izdüşüme benzediğini söyler. Ondan altmanifoldları bulmanın iki yolu çıkar: gömmelerin görüntüleri olarak ve regüler değerlerin seviye kümeleri olarak. İkinci yol, hiçbir harita yazmadan kürelerin, ortogonal grupların ve özel doğrusal grupların manifold olduğunu gösterir. Bölüm, (b) panelindeki doğru gibi daldırılmış altmanifoldlarla ve onların pürüzsüz dönüşümler arasındaki yeriyle biter.
@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $O(n)$, $SO(3)$, $SL(n, \mathbb{R})$ ve $O(2, 1)$ gruplarının boyutunu ve teğet uzaylarını hesaplamak;
 - batırmaların yerel kesitlerini kullanmak ve Hopf dönüşümünün lifleri çember olan bir batırma olduğunu göstermek;
 - gömülü ve daldırılmış altmanifoldları birbirinden ayırmak ve bir altmanifolda giden bir dönüşümün ne zaman pürüzsüz olduğunu bilmek;
-- bir diferansiyelin rankını tekil değerlerle, Hopf dönüşümünün liflerini ise bir programla hesaplamak.
+- bir programla, bir diferansiyelin rankını tekil değerleri kullanarak ve Hopf dönüşümünün liflerini hesaplamak.
 
 ## Ön koşullar
 

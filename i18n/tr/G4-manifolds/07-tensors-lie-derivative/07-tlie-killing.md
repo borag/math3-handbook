@@ -14,7 +14,7 @@ Bir Riemann manifoldunun bir akış oluşturan izometrilerinin hızı bir vektö
 $(M, g)$ Riemann manifoldu üzerinde $\mathcal{L}_X g = 0$ koşulunu sağlayan pürüzsüz bir vektör alanı $X$'e **Killing alanı** (Killing field) denir.
 :::
 
-@thm:tlie-invariance gereğince, $X$ ancak ve ancak akışının her $\theta_t$ dönüşümü tanım kümesinden görüntüsüne bir izometri ise bir Killing alanıdır. Bir haritada @eq:tlie-lie-2-tensor, tanımı Killing denklemine çevirir. Bu denklem $X^k$ bileşenleri için doğrusal bir kısmi diferansiyel denklem sistemidir:
+@thm:tlie-invariance gereğince, $X$ ancak ve ancak akışının her $\theta_t$ dönüşümü tanım kümesinden görüntüsü üzerine bir izometri ise bir Killing alanıdır. Bir haritada @eq:tlie-lie-2-tensor, tanımı Killing denklemine çevirir. Bu denklem $X^k$ bileşenleri için doğrusal bir kısmi diferansiyel denklem sistemidir:
 $$ \sum_k \Big( X^k \, \frac{\partial g_{ij}}{\partial x^k} + g_{kj} \, \frac{\partial X^k}{\partial x^i} + g_{ik} \, \frac{\partial X^k}{\partial x^j} \Big) = 0 \qquad \text{şu değerlerin her biri için: } i, j . $$ {#eq:tlie-killing-equation}
 Denklem $X$'te doğrusaldır, bu yüzden Killing alanları bir vektör uzayı oluşturur. @exr:tlie-killing-bracket alıştırması, iki Killing alanının parantezinin de bir Killing alanı olduğunu gösterir, yani Killing alanları bir Lie cebiri oluşturur.
 
@@ -45,7 +45,7 @@ Yuvarlak metrikli $S^2$'nin Killing alanları, $\mathbf{a} \in \mathbb{R}^3$ olm
 ::: proof
 $X$, $S^2$ üzerinde bir Killing alanı olsun. $S^2$ kompakt olduğundan $\theta$ akışı, @thm:vff-compact-complete gereğince $\mathbb{R} \times S^2$ üzerinde tanımlıdır. @thm:tlie-invariance gereğince her $\theta_t$ bir izometridir.
 
-$\Phi(r, \mathbf{p}) = r\mathbf{p}$ dönüşümü, $(0, \infty) \times S^2$'den $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ kümesine bir difeomorfizmadır ve tersi $\mathbf{x} \mapsto (|\mathbf{x}|, \mathbf{x}/|\mathbf{x}|)$'tir. Diferansiyeli, $\mathbf{v} \in T_{\mathbf{p}}S^2$ ve $\mathbf{v} \perp \mathbf{p}$ için $d\Phi(s, \mathbf{v}) = s\mathbf{p} + r\mathbf{v}$'dir. Bu yüzden $|s\mathbf{p} + r\mathbf{v}|^2 = s^2 + r^2|\mathbf{v}|^2$ olur; bu da şunu söyler:
+$\Phi(r, \mathbf{p}) = r\mathbf{p}$ dönüşümü, $(0, \infty) \times S^2$'den $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ kümesi üzerine bir difeomorfizmadır ve tersi $\mathbf{x} \mapsto (|\mathbf{x}|, \mathbf{x}/|\mathbf{x}|)$'tir. Diferansiyeli, $\mathbf{v} \in T_{\mathbf{p}}S^2$ ve $\mathbf{v} \perp \mathbf{p}$ için $d\Phi(s, \mathbf{v}) = s\mathbf{p} + r\mathbf{v}$'dir. Bu yüzden $|s\mathbf{p} + r\mathbf{v}|^2 = s^2 + r^2|\mathbf{v}|^2$ olur; bu da şunu söyler:
 $$ \Phi^* \bar{g} = dr^2 + r^2 g . $$
 $\Psi_t(r, \mathbf{p}) = (r, \theta_t(\mathbf{p}))$ olsun. O zaman $\Psi_t^*(dr^2 + r^2 g) = dr^2 + r^2 \, \theta_t^* g = dr^2 + r^2 g$ olur. Dolayısıyla $r\mathbf{p}$'yi $r\theta_t(\mathbf{p})$'ye gönderen $\Phi \circ \Psi_t \circ \Phi^{-1}$ dönüşümleri, $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ üzerinde $\bar{g}$'nin izometrileridir. Bunlar $\tilde{X}(r\mathbf{p}) = r X(\mathbf{p})$ alanının akışını oluşturur, yani bu alan $\bar{g}$'nin bir Killing alanıdır.
 
@@ -56,7 +56,7 @@ $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ kümesi bağlantılıdır, bu yüzden @p
 Yuvarlak kürenin $L_x$, $L_y$ ve $L_z$ Killing alanları. Her biri küreyi bir eksen etrafında döndürür ve eksenin küreyi kestiği iki noktada $0$'dır. $S^2$'nin her Killing alanı bu üç alanın doğrusal bileşimidir.
 :::
 
-@thm:tlie-killing-sphere içindeki Lie cebiri, Bölüm 12'de incelenen $\mathrm{SO}(3)$ dönme grubunun Lie cebiridir. Bir yüzeyin olabilecek en fazla simetrisi kürededir: @exr:tlie-killing alıştırması, bağlantılı bir $n$-manifoldun Killing alanlarının en çok $n(n + 1)/2$ boyutlu, yani $\mathbb{R}^n$ için olan boyutta bir uzay oluşturduğunu gösterir. $n = 2$ için bu sınır $3$'tür.
+@thm:tlie-killing-sphere içindeki Lie cebiri, Bölüm 12'de incelenen $\mathrm{SO}(3)$ dönme grubunun Lie cebiridir. Bir yüzeyin olabilecek en fazla simetrisi kürededir: @exr:tlie-killing alıştırması, bağlantılı bir $n$-manifoldun Killing alanlarının en çok $n(n + 1)/2$ boyutlu bir uzay oluşturduğunu gösterir; bu sayı, $\mathbb{R}^n$ için bulunan boyuttur. $n = 2$ için bu sınır $3$'tür.
 
 ## İki simit
 

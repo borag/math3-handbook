@@ -51,7 +51,7 @@ Birincisi için $d\theta = -dx \wedge dy + dy \wedge dx = -2 \, dx \wedge dy$ ve
 :::
 
 ::: solution exr:frb-sphere-rank
-$\mathcal{D} = \ker(x_1 dx_1 + \dots + x_n dx_n)$ rankı $n - 1$'dir. $x_n \ne 0$ olan yerde @eq:frb-kernel-frame, $i < n$ için $\partial/\partial x_i - (x_i / x_n) \, \partial/\partial x_n$ çatısını verir.
+$\mathcal{D} = \ker(x_1 dx_1 + \dots + x_n dx_n)$ distribüsyonunun rankı $n - 1$'dir. $x_n \ne 0$ olan yerde @eq:frb-kernel-frame, $i < n$ için $\partial/\partial x_i - (x_i / x_n) \, \partial/\partial x_n$ çatısını verir.
 :::
 
 ::: solution exr:frb-which-involutive
@@ -71,7 +71,7 @@ $\ker dz$ involütiftir ve integral yüzeyleri $z = c$ yüzeyleridir. $dz + x \,
 ::: solution exr:frb-steering
 $\sigma = 1/\cos^2\psi$ alın. $S$ sabit olduğundan $[V, S] = -\partial V / \partial\psi = -(\sigma / \ell) \, \partial/\partial\varphi$. Buna $E$ deyin. $E$ yalnızca $\psi$'ye bağlıdır ve $V$'nin $\partial/\partial\psi$ yönünde bileşeni yoktur, bu yüzden $DE \, V = 0$ ve
 $$ [V, E] = -DV \, E = \frac{\sigma}{\ell} \frac{\partial V}{\partial \varphi} = \frac{\sigma}{\ell} \Big( -\sin\varphi \, \frac{\partial}{\partial x} + \cos\varphi \, \frac{\partial}{\partial y} \Big) . $$
-$S$, $\psi$ yönünü, $E$ ise $\varphi$ yönünü verir. $V$ ve $[V, E]$ alanlarının $x$, $y$ yönündeki kısımlarının determinantı $\sigma / \ell \ne 0$'dır. Yani dört alan gerer. @thm:frb-chow gereğince araba her konfigürasyona ulaşır, yani park edebilir.
+$S$, $\psi$ yönünü, $E$ ise $\varphi$ yönünü verir. $V$ ve $[V, E]$ alanlarının $x$, $y$ yönündeki kısımlarının determinantı $\sigma / \ell \ne 0$'dır. Yani dört alan teğet uzayı gerer. @thm:frb-chow gereğince araba her konfigürasyona ulaşır, yani park edebilir.
 :::
 
 ::: solution exr:frb-compat-exp
@@ -89,7 +89,7 @@ $\mathcal{D}$ içindeki $X$, $Y$ için @eq:dfm-invariant-formula, $d\theta^a(X, 
 :::
 
 ::: solution exr:frb-leaf-space
-1. $\alpha = a/b$ en sade biçimde olsun. $h(u, v) = bv - au$ fonksiyonu $2\pi$ modülünde tanımlıdır ve yapraklar üzerinde sabittir. $a$ ile $b$ ortak çarpan içermediğinden her seviye kümesi tek bir kapalı eğridir, yani tek bir yapraktır. İndüklenen $T^2/\mathcal{D} \to S^1$ dönüşümü sürekli bir birebir örten dönüşümdür. $h$ bir batırma olduğundan açık bir dönüşümdür. Dolayısıyla bir homeomorfizmadır.
+1. $\alpha = a/b$ en sade biçimde olsun. $h(u, v) = bv - au$ fonksiyonu $2\pi$ modülünde tanımlıdır ve yapraklar üzerinde sabittir. $a$ ile $b$ ortak çarpan içermediğinden her seviye kümesi tek bir kapalı eğridir, yani tek bir yapraktır. İndüklenen $T^2/\mathcal{D} \to S^1$ dönüşümü sürekli bir birebir örten dönüşümdür. $h$ bir batırma, dolayısıyla açık bir dönüşüm olduğundan indüklenen dönüşüm de açıktır. Demek ki indüklenen dönüşüm bir homeomorfizmadır.
 2. $U \subseteq T^2/\mathcal{D}$ açık ve boş olmayan bir küme olsun. Ters görüntüsü açık, boş olmayan ve yaprakların birleşimidir. Tümleyeni $C$ kapalıdır ve yaprakların birleşimidir. $C$ boş olmasaydı bir yaprak içerirdi, bu yaprak yoğun olduğundan $C = T^2$ ve $U$ boş olurdu. Yani $C = \emptyset$ ve $U$ bütün uzaydır.
 3. Böyle bir fonksiyon süreklidir ve yoğun bir yaprak üzerinde sabittir, bu yüzden sabittir.
 :::
@@ -107,19 +107,19 @@ $\mathcal{D}$ içindeki $X$, $Y$ için @eq:dfm-invariant-formula, $d\theta^a(X, 
 :::
 
 ::: solution exr:frb-reeb1952
-1. $c$ sabitli yaprak, açık dairenin $(x, y) \mapsto \big( x, y, 1/(1 - r^2) + c \bmod 1 \big)$ dönüşümü altındaki görüntüsüdür. Bu dönüşüm birebir bir daldırmadır, çünkü bir grafiğin ardından gelen $\mathbb{R} \to S^1$ örtüsüdür ve bu örtü grafik üzerinde birebirdir. Herhangi bir ışın boyunca $r \to 1$ iken yükseklik, $1$ modülünde her değeri sonsuz kez alır, bu yüzden sınır simidinin her noktası yaprağın noktalarının limitidir.
-2. $(x_0, 0, 0)$ noktasından geçen yaprakta $c = -1/(1 - x_0^2)$. Yaprak bir sonraki kez $1/(1 - x_1^2) = 1/(1 - x_0^2) + 1$ olan yayı keser, yani $x_1 = 1/\sqrt{2 - x_0^2}$. $(1 - x_0^2)^2 > 0$ olduğundan $x_1 > x_0$ ve dönüşler $1$'e artarak yaklaşır: yaprak simide doğru spiral çizer.
+1. $c$ sabitli yaprak, açık diskin $(x, y) \mapsto \big( x, y, 1/(1 - r^2) + c \bmod 1 \big)$ dönüşümü altındaki görüntüsüdür. Bu dönüşüm birebir bir daldırmadır, çünkü bir grafiğin ardından gelen $\mathbb{R} \to S^1$ örtüsüdür ve bu örtü grafik üzerinde birebirdir. Herhangi bir ışın boyunca $r \to 1$ iken yükseklik, $1$ modülünde her değeri sonsuz kez alır, bu yüzden sınır simidinin her noktası yaprağın noktalarının limitidir.
+2. $(x_0, 0, 0)$ noktasından geçen yaprakta $c = -1/(1 - x_0^2)$. Yaprak yayı bir sonraki kez $1/(1 - x_1^2) = 1/(1 - x_0^2) + 1$ olduğu yerde keser, yani $x_1 = 1/\sqrt{2 - x_0^2}$. $(1 - x_0^2)^2 > 0$ olduğundan $x_1 > x_0$ ve dönüşler $1$'e artarak yaklaşır: yaprak simide doğru spiral çizer.
 3. Simidin temel grubu $\mathbb{Z}^2$'dir ve sonsuzdur, bu yüzden teorem uygulanmaz. Gerçekten de yakındaki yapraklar düzlemlerdir ve kompakt değildir.
 :::
 
 ::: solution exr:frb-chow1939
 1. $t \mapsto (ta, tb)$ doğru parçası boyunca yükseklik $\int_0^1 tb \cdot a \, dt = ab/2$ kadar artar. $(a, b)$ noktasında, $(a, b)$'den geçen $\rho$ yarıçaplı bir çember ekleyin. Saat yönünde yüksekliği $+\pi\rho^2$, saat yönünün tersine $-\pi\rho^2$ kadar değiştirir. Yönü ve $\pi\rho^2 = \lvert c - ab/2 \rvert$ olacak şekilde $\rho$'yu seçin.
 2. $\gamma$, $\gamma(0) = p$ olan ve $\mathcal{D}$'ye teğet bir eğri olsun. $T$, $\gamma(t)$'nin $p$'den geçen $L$ yaprağında olduğu $t$ değerlerinin kümesi olsun. $\gamma(t)$ noktasındaki düz haritada, $\gamma$'nın son $n - k$ koordinatının türevi $0$ olduğundan $\gamma$, $t$'ye yakın zamanlarda tek bir dilimde kalır. Bu dilim bağlantılı bir integral manifoldudur. $L$ ile kesişirse $L$'nin içindedir. Yani $T$ hem açık hem kapalıdır ve $T$ bütün aralıktır.
-3. $x > 0$ için $\phi(x) = e^{-1/x}$ ve $x \le 0$ için $\phi(x) = 0$ olsun ve $\partial/\partial x$ ile $\partial/\partial y + \phi \, \partial/\partial z$'nin gerdiği düzlemleri alın. Parantez $\phi' \, \partial/\partial z$'dir. $x > 0$ için çatı ve parantez gerer. $x < 0$ için düzlemler yataydır ve bütün parantezler onların içindedir.
+3. $x > 0$ için $\phi(x) = e^{-1/x}$ ve $x \le 0$ için $\phi(x) = 0$ olsun ve $\partial/\partial x$ ile $\partial/\partial y + \phi \, \partial/\partial z$'nin gerdiği düzlemleri alın. Parantez $\phi' \, \partial/\partial z$'dir. $x > 0$ için çatı ve parantez teğet uzayı gerer. $x < 0$ için düzlemler yataydır ve bütün parantezler onların içindedir.
 :::
 
 ::: solution exr:frb-compute-surface
-1. Her parçada $200$ adımla iki sıra, $0.25$ adımlı ızgarada $e^{ab}$ ile yaklaşık $10^{-11}$ içinde uyuşur. Adım sayısı iki katına çıktığında hata, yuvarlama baskın olana kadar, dördüncü mertebeden bir yöntemde olduğu gibi yaklaşık $16$ kat düşer.
+1. Her parçada $200$ adımla iki sıra, $0.25$ adımlı ızgarada $e^{ab}$ ile yaklaşık $10^{-11}$ içinde uyuşur. Adım sayısı iki katına çıktığında hata, yuvarlama baskın olana kadar, dördüncü mertebeden bir yöntemde olduğu gibi yaklaşık $16$'da birine düşer.
 2. `SolveXY` $0$, `SolveYX` $ab$ verir; yuvarlama hatası farkıyla bu değerler kesindir, çünkü eğimler zamanın düşük dereceli polinomlarıdır. Fark $-ab$ ve $0$ noktasındaki kusur $1$'dir.
 3. Önce $x$ boyunca $u(a, 0) = u_0 e^a$ ve sonra $u(a, b) = u_0 e^a + ab$. Önce $y$ boyunca $u(0, b) = u_0$ ve sonra $u(a, b) = u_0 e^a$. Fark $ab$'dir. Kusur $x - 1$'dir ve $0$'da $-1$'dir, bu yüzden fark, $-ab$ çarpı kusurdur.
 :::

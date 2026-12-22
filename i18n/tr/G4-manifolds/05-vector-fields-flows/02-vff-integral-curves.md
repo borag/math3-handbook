@@ -83,7 +83,7 @@ Yarıçapları $2$ ve $0.75$ olan simit üzerinde $\partial/\partial u + \alpha 
 
 ## Kaçan eğriler
 
-Bir integral eğrisinin bütün zamanlar için tanımlı olması gerekmez. $M = \mathbb{R}$ üzerinde $X = x^2 \, \partial/\partial x$ alanını alın. İntegral eğrileri $x' = x^2$ denklemini çözer. $x_0 \ne 0$ için $x(0) = x_0$ olan çözüm şudur:
+Bir integral eğrisi bütün zamanlar için tanımlı olmayabilir. $M = \mathbb{R}$ üzerinde $X = x^2 \, \partial/\partial x$ alanını alın. İntegral eğrileri $x' = x^2$ denklemini çözer. $x_0 \ne 0$ için $x(0) = x_0$ olan çözüm şudur:
 $$ x(t) = \frac{x_0}{1 - x_0 t} , $$ {#eq:vff-escape}
 çünkü türevi $x_0^2/(1 - x_0 t)^2 = x(t)^2$'dir. $x_0 > 0$ için çözüm $(-\infty, 1/x_0)$ üzerinde tanımlıdır ve $t \to 1/x_0$ iken $x(t)$ sonsuza ıraksar. O anın yakınında sınırsız olduğu için $1/x_0$'ın ötesine genişletilemez. $x_0 < 0$ için $(1/x_0, \infty)$ üzerinde tanımlıdır, $x_0 = 0$ için ise $\mathbb{R}$ üzerinde sabit eğridir. @fig:vff-escape içindeki resim bu eğrileri gösterir.
 

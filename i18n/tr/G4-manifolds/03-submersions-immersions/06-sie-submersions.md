@@ -29,11 +29,11 @@ Bir yerel kesit. (a) $F(x, y) = x + y^2/4$ batırmasının $x + y^2/4 = c$ seviy
 :::
 
 ::: proposition prop:sie-open-map (Batırmalar açık dönüşümlerdir)
-Bir $\pi \colon M \to N$ batırması açık kümeleri açık kümelere gönderir. $M$ kompakt ve boş değilse ve $N$ bağlantılıysa, bir $\pi \colon M \to N$ batırması örtendir ve $N$ kompakttır.
+Bir $\pi \colon M \to N$ batırması açık kümeleri açık kümelere gönderir. $M$ kompaktsa ve boş değilse, $N$ de bağlantılıysa, bir $\pi \colon M \to N$ batırması örtendir ve $N$ kompakttır.
 :::
 
 ::: proof
-$W \subseteq M$ açık ve $p \in W$ olsun. $\sigma(\pi(p)) = p$ olan bir $\sigma \colon V \to M$ yerel kesiti alalım. $\sigma^{-1}(W)$ kümesi açıktır, $\pi(p)$ noktasını içerir ve $\pi(W)$ içinde kalır, çünkü $q = \pi(\sigma(q))$ ve $\sigma(q) \in W$'dir. Yani $\pi(W)$ açıktır. $M$ kompaktsa $\pi(M)$ kompakttır, dolayısıyla Hausdorff uzayı $N$ içinde kapalıdır, ayrıca açıktır. $N$ bağlantılı ve $M$ boş değilse $\pi(M) = N$ olur.
+$W \subseteq M$ açık ve $p \in W$ olsun. $\sigma(\pi(p)) = p$ olan bir $\sigma \colon V \to M$ yerel kesiti alalım. $\sigma^{-1}(W)$ kümesi açıktır, $\pi(p)$ noktasını içerir ve $\pi(W)$ içinde kalır, çünkü $q = \pi(\sigma(q))$ ve $\sigma(q) \in W$'dir. Yani $\pi(W)$ açıktır. $M$ kompaktsa $\pi(M)$ kompakttır, dolayısıyla Hausdorff uzayı $N$ içinde kapalıdır, ayrıca açıktır. $N$ bağlantılıysa ve $M$ boş değilse $\pi(M) = N$ olur.
 :::
 
 Dolayısıyla boş olmayan kompakt bir manifoldun $\mathbb{R}^n$ içine ($n \ge 1$) batırması yoktur, çünkü $\mathbb{R}^n$ bağlantılıdır ve kompakt değildir. Özel olarak, boş olmayan kompakt bir manifold üzerindeki her pürüzsüz fonksiyonun bir kritik noktası vardır. Bu, bir maksimumun varlığından da çıkar.
@@ -85,7 +85,7 @@ $c$, $\mathbb{C}$ üzerinde dolaşırken bu değerler $\mathbb{C} = \mathbb{R}^2
 
 Lifin $iz$ yönü, $z$ noktasındaki üçüncü teğet vektördür ve $dH_z(iz) = 0$ olur. $T_zS^3$'ün $iz, \mathbf{v}, i\mathbf{v}$ ortonormal tabanında $dH_z$'nin matrisinin bir sütunu sıfırdır ve diğer iki sütun uzunluğu $2$ olan ortogonal vektörlerdir.
 
-Lifleri görmek için, $S^3$'ten $(0, i)$ noktasını çıkarıp $(x_1, x_2, x_3, x_4) \mapsto (x_1, x_2, x_3)/(1 - x_4)$ stereografik dönüşümüyle $\mathbb{R}^3$'e izdüşürelim. $S^3$ içindeki bir çember, $\mathbb{R}^3$ içinde bir çembere gider. $(0, i)$ noktasından geçiyorsa bir doğruya gider. $N$ üzerindeki lif $\{ (e^{it}, 0) \}$ kümesidir ve $(x_1, x_2)$ düzleminin birim çemberine gider. Güney kutbu üzerindeki lif $\{ (0, e^{it}) \}$ kümesidir, $(0, i)$ noktasından geçer ve $x_3$ eksenine gider. @fig:sie-hopf içindeki resim bu ikisini ve bir enlem çemberinin altı noktası üzerindeki lifleri gösterir. Herhangi iki lif birbirine bir kez halka gibi geçmiştir: biri ötekinin sınırladığı dairenin içinden geçer.
+Lifleri görmek için, $S^3$'ten $(0, i)$ noktasını çıkarıp $(x_1, x_2, x_3, x_4) \mapsto (x_1, x_2, x_3)/(1 - x_4)$ stereografik dönüşümüyle $\mathbb{R}^3$'e izdüşürelim. $S^3$ içindeki bir çember, $\mathbb{R}^3$ içinde bir çembere gider. $(0, i)$ noktasından geçiyorsa bir doğruya gider. $N$ üzerindeki lif $\{ (e^{it}, 0) \}$ kümesidir ve $(x_1, x_2)$ düzleminin birim çemberine gider. Güney kutbu üzerindeki lif $\{ (0, e^{it}) \}$ kümesidir, $(0, i)$ noktasından geçer ve $x_3$ eksenine gider. @fig:sie-hopf içindeki resim bu ikisini ve bir enlem çemberinin altı noktası üzerindeki lifleri gösterir. Herhangi iki lif birbirine bir kez halka gibi geçmiştir: biri ötekinin sınırladığı diskin içinden geçer.
 
 ::: figure fig:sie-hopf {fig=g4-sie-hopf width=1.0}
 Hopf dönüşümü. (a) $S^2$ üzerinde kuzey kutbu, güney kutbu ve $30^\circ$ kuzey enlem çemberi üzerindeki altı nokta. (b) Bunların $S^3$ içindeki lifleri, stereografik izdüşümle $\mathbb{R}^3$ içinde çizilmiş. Kuzey kutbu üzerindeki lif birim çemberdir, güney kutbu üzerindeki lif düşey eksendir ve diğer altısı birim çemberin çevresindeki bir simit üzerinde durur. Bunlardan herhangi ikisi birbirine halka gibi geçmiştir.

@@ -67,10 +67,10 @@ $M$ kompakt ve boş olmayan, $N$ bağlantılı olsun, $\dim M = \dim N$ olsun ve
 :::
 
 ::: exercise exr:sie-hopf {level=4 source=hopf1931}
-Hopf, $H$'nin herhangi iki lifinin birbirine halka gibi geçmiş olduğunu gösterdi. @fig:sie-hopf içindeki stereografik resimde çalışın. $D$, $x_3 = 0$ düzleminde, $N$ üzerindeki lifin sınırladığı açık birim daire olsun.
+Hopf, $H$'nin herhangi iki lifinin birbirine halka gibi geçmiş olduğunu gösterdi. @fig:sie-hopf içindeki stereografik resimde çalışın. $D$, $x_3 = 0$ düzleminde, $N$ üzerindeki lifin sınırladığı açık birim disk olsun.
 
-1. Güney kutbu üzerindeki lifin $D$'yi orijinde bir kez kestiğini gösterin.
-2. $q$, ne $N$ ne de güney kutbu olsun ve $\varphi_N(q) = a$ olsun. $q$ üzerindeki lif $t \mapsto e^{it}(a, 1)/\sqrt{1 + |a|^2}$ eğrisidir. Bu lifin $x_3 = 0$ düzlemini $t = \pm\pi/2$ için kestiğini ve bu iki noktadan yalnızca birinin $D$ içinde olduğunu gösterin.
+1. Güney kutbu üzerindeki lifin $D$'yi yalnızca bir kez, orijinde kestiğini gösterin.
+2. $q$, ne $N$ ne de güney kutbu olsun ve $\varphi_N(q) = a$ olsun. $q$ üzerindeki lif $t \mapsto e^{it}(a, 1)/\sqrt{1 + |a|^2}$ eğrisidir. Bu lifin $x_3 = 0$ düzlemini $t = \pm\pi/2$ için kestiğini ve bu iki noktadan tam olarak birinin $D$ içinde olduğunu gösterin.
 3. $\mathbb{R}^3$ içinde iki ayrık çemberin bağlanma sayısı, bunlardan birinin, ötekinin sınırladığı bir yüzeyi kestiği noktaları işaretleriyle sayar. Madde 2'deki kesişimin transversal olduğunu gösterin ve $q$ üzerindeki lifle $N$ üzerindeki lifin bağlanma sayısının $\pm 1$ olduğu sonucuna varın.
 :::
 

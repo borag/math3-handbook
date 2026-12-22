@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Uzayda bir elektrik alanı $E$ ve bir manyetik alan $B$, $\mathbb{R}^3$ üzerinde $t$ zamanıyla değişen iki vektör alanıdır. Maxwell'in dört denklemi bunları, $\rho$ yük yoğunluğunu ve $J$ akım yoğunluğunu birbirine bağlar. Formlar dilinde $E$ ve $B$, $\mathbb{R}^4$ üzerinde tek bir $2$-formdur ve dört denklem ikiye iner: $dF = 0$ ve $d{\star}F = j$. @fig:dfm-maxwell formu bir tablo olarak ve türevini gösterir.
+Uzayda bir elektrik alanı $E$ ve bir manyetik alan $B$, $\mathbb{R}^3$ üzerinde $t$ zamanıyla değişen iki vektör alanıdır. Maxwell'in dört denklemi bunları, $\rho$ yük yoğunluğunu ve $J$ akım yoğunluğunu birbirine bağlar. Formlar dilinde $E$ ve $B$, $\mathbb{R}^4$ üzerinde tek bir $2$-formdur ve dört denklem ikiye iner: $dF = 0$ ve $d{\star}F = j$. @fig:dfm-maxwell formu bir tablo olarak, bir de türevini gösterir.
 
 Işık hızının ve boşluk sabitlerinin $1$ olduğu birimleri kullanırız. $\mathbb{R}^4$ uzayının koordinatları $(t, x, y, z)$'dir ve $E \cdot dx$, $E_x \, dx + E_y \, dy + E_z \, dz$ ifadesini gösterir.
 
@@ -33,7 +33,7 @@ $$ \operatorname{div} B = 0 , \qquad \operatorname{curl} E + \partial_t B = 0 . 
 $d(B_x \, dy \wedge dz)$ ifadesinde $dB_x$'ten yalnızca $\partial_x B_x \, dx$ ve $\partial_t B_x \, dt$ kalır. Birincisi $\partial_x B_x \, dx \wedge dy \wedge dz$ verir. İkincisi $\partial_t B_x \, dt \wedge dy \wedge dz = \partial_t B_x \, dy \wedge dz \wedge dt$ verir, çünkü $dt$'yi iki çarpanın ötesine taşımak işaret değiştirmez. $d(E_x \, dx \wedge dt)$ ifadesinde yalnızca $\partial_y E_x$ ve $\partial_z E_x$ kalır. Bunlar $-\partial_y E_x \, dx \wedge dy \wedge dt$ ve $\partial_z E_x \, dz \wedge dx \wedge dt$ verir. Aynısı devirli sıralarda da geçerlidir. $dy \wedge dz \wedge dt$ katsayısını toplarsak $\partial_y E_z - \partial_z E_y + \partial_t B_x$ buluruz. Bu, $\operatorname{curl} E + \partial_t B$ ifadesinin $x$ bileşenidir. Öbür katsayılar da aynı biçimde çıkar. Dört taban $3$-formu bağımsızdır, bu da son iddiayı verir.
 :::
 
-Birinci denklem manyetik yük olmadığını söyler. İkincisi Faraday yasasıdır: zamanla değişen bir manyetik alan, bir çevrim boyunca bir elektrik alanı doğurur. İspat, @eq:dfm-grad-curl-div eşitliğinin dört boyuttaki hâlidir.
+Birinci denklem manyetik yük olmadığını söyler. İkincisi Faraday yasasıdır: zamanla değişen bir manyetik alan, bir döngü boyunca bir elektrik alanı doğurur. İspat, @eq:dfm-grad-curl-div eşitliğinin dört boyuttaki hâlidir.
 
 ## Yıldız ve kaynaklar
 
@@ -41,7 +41,7 @@ Birinci denklem manyetik yük olmadığını söyler. İkincisi Faraday yasasıd
 $$ {\star}(dy \wedge dz) = -\, dx \wedge dt , \qquad {\star}(dx \wedge dt) = dy \wedge dz , $$ {#eq:dfm-minkowski-star}
 ve devirli sıralarda da aynısı geçerlidir. Böylece ${\star}F$, $F$'de $E$'nin yerine $-B$, $B$'nin yerine $E$ konularak elde edilir ve ${\star}{\star}F = -F$ olur. Yük ve akım şu $3$-formda birleşir:
 $$ j = \rho \, dx \wedge dy \wedge dz - (J_x \, dy \wedge dz + J_y \, dz \wedge dx + J_z \, dx \wedge dy) \wedge dt . $$
-@eq:dfm-maxwell-df eşitliğinde $E$ ve $B$ değiştirilirse, $d{\star}F$ ifadesinin $dx \wedge dy \wedge dz$ katsayısı $\operatorname{div} E$ olur. Öbür üç katsayı ise $\partial_t E - \operatorname{curl} B$ ifadesinin bileşenleridir. Dolayısıyla $d{\star}F = j$ denklemi şu ikilidir:
+@eq:dfm-maxwell-df eşitliğinde $E$ ve $B$'nin yerine bu alanlar konursa, $d{\star}F$ ifadesinin $dx \wedge dy \wedge dz$ katsayısı $\operatorname{div} E$ olur. Öbür üç katsayı ise $\partial_t E - \operatorname{curl} B$ ifadesinin bileşenleridir. Dolayısıyla $d{\star}F = j$ denklemi şu ikilidir:
 $$ \operatorname{div} E = \rho , \qquad \operatorname{curl} B - \partial_t E = J . $$
 Bunlar Gauss yasası ve Maxwell düzeltmesiyle Ampère yasasıdır. $d^2 = 0$ olduğundan $d{\star}F = j$ denklemi $dj = 0$ olmasını gerektirir. Kısa bir hesap şunu verir:
 $$ dj = -(\partial_t \rho + \operatorname{div} J) \, dx \wedge dy \wedge dz \wedge dt , $$ {#eq:dfm-charge}

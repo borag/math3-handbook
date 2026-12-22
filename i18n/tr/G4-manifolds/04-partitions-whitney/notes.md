@@ -12,7 +12,7 @@ Whitney'nin 1930'lardaki makaleleri soyut manifoldu başlı başına bir konu ya
 
 Kritik değerlerin ölçüsünü fonksiyonlar için A. P. Morse inceledi. 1935'te Brown, pürüzsüz bir dönüşümün regüler değerlerinin yoğun olduğunu ispatladı [@brown1935]. Sard 1942'de, @sec:pou-sard içindeki pürüzsüzlük koşulu altında kritik değerlerin sıfır ölçülü olduğunu ispatladı. Bu koşul keskindir [@sard1942]. @thm:pou-sard için verilen ispat, Milnor'un 1965 tarihli kitabındaki ispattır [@milnor1965]. Bu kitap ayrıca mod $2$ dereceyi ve @sec:pou-degree-mod-2 içindeki Brouwer teoreminin ispatını da verir.
 
-Brouwer sabit nokta teoremini 1911'de ispatladı. Aynı makalede simpleksel yaklaşımla tanımladığı bir dönüşümün derecesini kullandı [@brouwer1911]. Cairns pürüzsüz manifoldları 1935'te üçgenledi [@cairns1935]. Whitehead 1940'ta, her pürüzsüz manifoldun altbölüntü farkıyla tek olan pürüzsüz bir üçgenlemesi olduğunu ispatladı [@whitehead1940]. Boy, projektif düzlemin $\mathbb{R}^3$ içindeki daldırmasını 1901 tarihli, 1903'te yayımlanan tezinde buldu. Hilbert'in öğrencisiydi ve Hilbert ondan böyle bir daldırmanın olmadığını ispatlamasını istemişti [@boy1903].
+Brouwer sabit nokta teoremini 1911'de ispatladı. Bunun için, bir dönüşümün aynı makalede simpleksel yaklaştırmayla tanımladığı derecesini kullandı [@brouwer1911]. Cairns pürüzsüz manifoldları 1935'te üçgenledi [@cairns1935]. Whitehead 1940'ta, her pürüzsüz manifoldun altbölüntü farkıyla tek olan pürüzsüz bir üçgenlemesi olduğunu ispatladı [@whitehead1940]. Boy, projektif düzlemin $\mathbb{R}^3$ içindeki daldırmasını 1901 tarihli, 1903'te yayımlanan tezinde buldu. Hilbert'in öğrencisiydi ve Hilbert ondan böyle bir daldırmanın olmadığını ispatlamasını istemişti [@boy1903].
 
 ## Buradan nereye
 

@@ -35,7 +35,7 @@ $\exp(v) = \gamma_v(1)$ ile tanımlanan $\exp \colon \mathfrak{g} \to G$ dönü�
 $s \in \mathbb{R}$ için $t \mapsto \gamma_v(st)$ eğrisi, $0$'da hızı $sv$ olan bir tek parametreli alt gruptur. Teoreme göre $\gamma_{sv}(t) = \gamma_v(st)$ olur ve $\exp(tv) = \gamma_v(t)$ elde ederiz: tek parametreli alt gruplar, $t \mapsto \exp(tv)$ eğrileridir.
 
 ::: proposition prop:lgp-exp-local (Üstel dönüşümün özellikleri)
-1. $\exp$ dönüşümü pürüzsüzdür ve $d\exp_0 \colon \mathfrak{g} \to T_eG$ birim dönüşümdür. Dolayısıyla $\exp$, $\mathfrak{g}$ içinde $0$'ın bir komşuluğunu $e$'nin bir komşuluğu üzerine difeomorfik olarak götürür.
+1. $\exp$ dönüşümü pürüzsüzdür ve $d\exp_0 \colon \mathfrak{g} \to T_eG$ birim dönüşümdür. Dolayısıyla $\exp$, $\mathfrak{g}$ içinde $0$'ın bir komşuluğunu $e$'nin bir komşuluğu üzerine difeomorf olarak götürür.
 2. $H$ bir matris Lie grubuysa ve $A \in \mathfrak{h}$ ise $\exp(A) = e^A$ olur. Özel olarak her $t$ için $e^{tA} \in H$.
 :::
 
@@ -62,7 +62,7 @@ $$ e^{tK} = I + \Big( t - \frac{t^3}{3!} + \frac{t^5}{5!} - \cdots \Big) K + \Bi
 Bu, @eq:smf-rodrigues içindeki $R(\mathbf{n}, t)$, yani $\mathbf{n}$ etrafında $t$ kadar dönmedir. @lem:smf-axis gereğince her dönme bir $R(\mathbf{n}, \theta)$'dır, dolayısıyla $\exp$ örtendir. $\mathfrak{so}(3)$'ün her elemanı bir birim $\mathbf{n}$ için $cK$'dır ve $\exp(t cK) = R(\mathbf{n}, ct)$.
 :::
 
-Bölüm 1 bu formülle @eq:smf-rodrigues olarak, verilen bir eksen ve açıyla tanımlı bir dönme biçiminde karşılaşmıştı. Şimdi formül $\theta \hat{\mathbf{n}}$ ters simetrik matrisinin üstelidir, dolayısıyla her dönme bir tek parametreli alt grup üzerindedir. Bu formüle **Rodrigues formülü** (Rodrigues' formula) denir [@rodrigues1840]. @prop:smf-so3-ball içindeki yuvarda $\mathbf{v}$ noktası $R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert) = \exp(\hat{\mathbf{v}})$ dönmesini temsil eder. Yani yuvar, $\exp$'in uzunluğu en çok $\pi$ olan vektörler üzerindeki görüntüsüdür. Bir tek parametreli alt grup bir çap boyunca ilerler, bir sınır noktasında yuvardan çıkar ve aynı dönmeyi temsil eden karşıt noktadan geri girer (@fig:lgp-exponential).
+Bölüm 1 bu formülle @eq:smf-rodrigues olarak, verilen bir eksen ve açıyla tanımlı bir dönme biçiminde karşılaşmıştı. Şimdi formül $\theta \hat{\mathbf{n}}$ çarpık simetrik matrisinin üstelidir, dolayısıyla her dönme bir tek parametreli alt grup üzerindedir. Bu formüle **Rodrigues formülü** (Rodrigues' formula) denir [@rodrigues1840]. @prop:smf-so3-ball içindeki yuvarda $\mathbf{v}$ noktası $R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert) = \exp(\hat{\mathbf{v}})$ dönmesini temsil eder. Yani yuvar, $\exp$'in uzunluğu en çok $\pi$ olan vektörler üzerindeki görüntüsüdür. Bir tek parametreli alt grup bir çap boyunca ilerler, bir sınır noktasında yuvardan çıkar ve aynı dönmeyi temsil eden karşıt noktadan geri girer (@fig:lgp-exponential).
 
 ::: figure fig:lgp-exponential {fig=g4-lgp-exponential width=1.0}
 @prop:smf-so3-ball içindeki $\pi$ yarıçaplı yuvarda $SO(3)$'ün tek parametreli alt grupları. (a) $t \mapsto \exp(t\hat{\mathbf{n}})$ biçimindeki üç alt grup, her biri $I$ merkezinden geçen bir çaptır ve $t = -\pi$'den $t = \pi$'ye kadar gider. (b) $t \in [0, 2\pi]$ için $R(\mathbf{n}, t)$ alt grubu: $t = \pi$'de sınıra ulaşır, aynı dönme olan karşıt noktaya atlar ve merkeze döner.

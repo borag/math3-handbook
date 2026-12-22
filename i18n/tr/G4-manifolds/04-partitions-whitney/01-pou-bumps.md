@@ -57,7 +57,7 @@ $$ b_{r,R}(\mathbf{x}) = h\Big( \frac{R^2 - \lVert \mathbf{x} \rVert^2}{R^2 - r^
 Bu, $R = 2r$ alınarak @lem:tgt-bump ispatındaki fonksiyondur. $h$ ile bir polinomun bileşkesi olduğu için pürüzsüzdür. $h$'nin argümanı, $\lVert \mathbf{x} \rVert \le r$ iken en az $1$ ve $\lVert \mathbf{x} \rVert \ge R$ iken en çok $0$'dır. Yani $\bar{B}_r$ kapalı yuvarı üzerinde $b_{r,R} = 1$, $B_R$ açık yuvarının dışında $b_{r,R} = 0$ ve her yerde $0 \le b_{r,R} \le 1$ olur. @fig:pou-bump (c), $\mathbb{R}^2$ üzerinde $b_{1,2}$ fonksiyonunu çizer.
 
 ::: figure fig:pou-bump {fig=g4-pou-bump width=1.0}
-(a) @eq:pou-flat ile verilen düz $g(t) = e^{-1/t}$ fonksiyonu ve ilk iki türevi $g'$ ile $g''$. Hepsi $t \le 0$ için $0$'dır. (b) @eq:pou-step ile verilen pürüzsüz $h$ basamağı ve türevi $h'$. (c) $\mathbb{R}^2$ üzerinde @eq:pou-bump-rn ile verilen $b_{1,2}$ tümsek fonksiyonu. Yarıçapı $1$ olan dairede $1$'e eşittir ve yarıçapı $2$ olan dairenin dışında $0$'dır.
+(a) @eq:pou-flat ile verilen düz $g(t) = e^{-1/t}$ fonksiyonu ve ilk iki türevi $g'$ ile $g''$. Hepsi $t \le 0$ için $0$'dır. (b) @eq:pou-step ile verilen pürüzsüz $h$ basamağı ve türevi $h'$. (c) $\mathbb{R}^2$ üzerinde @eq:pou-bump-rn ile verilen $b_{1,2}$ tümsek fonksiyonu. Yarıçapı $1$ olan diskte $1$'e eşittir ve yarıçapı $2$ olan diskin dışında $0$'dır.
 :::
 
 Bir öteleme $b_{r,R}(\mathbf{x} - \mathbf{a})$, $\bar{B}_r(\mathbf{a})$ üzerinde $1$ ve $B_R(\mathbf{a})$ dışında $0$'dır. $b_{r,R}$ fonksiyonunun desteği, yani $0$ olmadığı kümenin kapanışı (@def:ury-support), $\bar{B}_R$ kapalı yuvarıdır. Bu fonksiyonlarla genel nesneyi adlandırabiliriz.

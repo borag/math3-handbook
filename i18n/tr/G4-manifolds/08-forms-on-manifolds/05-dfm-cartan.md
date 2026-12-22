@@ -14,13 +14,13 @@ $S^2$ üzerinde iki akış ve alan formu $\omega$. (a) $X = -y \, \partial_x + x
 
 ## Bir formun Lie türevi
 
-$X$, akışı $\theta$ olan $M$ üzerinde bir vektör alanı olsun. Bölüm 7, bir $A$ kovaryant tensör alanının Lie türevini $(\mathcal{L}_X A)_p = \frac{d}{dt}\big|_{t=0} (\theta_t^* A)_p$ ile tanımladı (@def:tlie-lie-derivative). Bir $k$-form $\omega$ için her $\theta_t^*\omega$, @def:dfm-pullback gereğince bir $k$-formdur. $p$ noktasındaki alterne tensörler bir alt uzay oluşturur ve bir alt uzaydaki eğrinin türevi o alt uzayda kalır. Dolayısıyla $\mathcal{L}_X \omega$ yine bir $k$-formdur. $\alpha \in \Omega^k(M)$ ve $\beta$ formları için üç kuralı vardır.
+$X$, $M$ üzerinde akışı $\theta$ olan bir vektör alanı olsun. Bölüm 7, bir $A$ kovaryant tensör alanının Lie türevini $(\mathcal{L}_X A)_p = \frac{d}{dt}\big|_{t=0} (\theta_t^* A)_p$ ile tanımladı (@def:tlie-lie-derivative). Bir $k$-form $\omega$ için her $\theta_t^*\omega$, @def:dfm-pullback gereğince bir $k$-formdur. $p$ noktasındaki alterne tensörler bir alt uzay oluşturur ve bir alt uzaydaki eğrinin türevi o alt uzayda kalır. Dolayısıyla $\mathcal{L}_X \omega$ yine bir $k$-formdur. $\alpha \in \Omega^k(M)$ ve $\beta$ formları için üç kuralı vardır.
 
 1. Bir $f$ fonksiyonu için $\mathcal{L}_X f = Xf$.
 2. $\mathcal{L}_X(\alpha \wedge \beta) = \mathcal{L}_X \alpha \wedge \beta + \alpha \wedge \mathcal{L}_X \beta$.
 3. $\mathcal{L}_X(d\alpha) = d(\mathcal{L}_X \alpha)$.
 
-Kural 1, @eq:tlie-lie-function eşitliğidir. Kural 2 için, @sec:dfm-pullback kısmındaki kural 2 gereğince $\theta_t^*(\alpha \wedge \beta) = \theta_t^*\alpha \wedge \theta_t^*\beta$ olur ve kama çarpımı çift doğrusal olduğundan $t$'ye göre türev çarpım kuralını izler. Kural 3 için, @thm:dfm-pullback-d gereğince $\theta_t^*(d\alpha) = d(\theta_t^*\alpha)$ olur. Bir haritada $\theta_t^*\alpha$'nın bileşenleri $(t, x)$'e göre pürüzsüzdür. Bu yüzden $t$'ye göre $0$'daki türev, $d$'yi oluşturan $x$'e göre kısmi türevlerle yer değiştirir.
+Kural 1, @eq:tlie-lie-function eşitliğidir. Kural 2 için, @sec:dfm-pullback kısmındaki kural 2 gereğince $\theta_t^*(\alpha \wedge \beta) = \theta_t^*\alpha \wedge \theta_t^*\beta$ olur ve kama çarpımı çift doğrusal olduğundan $t$'ye göre türev çarpım kuralını izler. Kural 3 için, @thm:dfm-pullback-d gereğince $\theta_t^*(d\alpha) = d(\theta_t^*\alpha)$ olur. Bir haritada $\theta_t^*\alpha$'nın bileşenleri $(t, x)$'e göre pürüzsüzdür. Bu yüzden $t$'ye göre $0$'daki türev, $d$'yi oluşturan $x$'e göre kısmi türevlerle değişmelidir.
 
 Bu kurallar $\mathcal{L}_X$'i bir haritada hesaplar. Kural 3 gereğince $\mathcal{L}_X(dx^i) = d(Xx^i) = dX^i$. Kural 1 ve 2 gereğince şu bulunur:
 $$ \mathcal{L}_X\big( f \, dx^{i_1} \wedge \dots \wedge dx^{i_k} \big) = (Xf) \, dx^{i_1} \wedge \dots \wedge dx^{i_k} + \sum_{r=1}^k f \, dx^{i_1} \wedge \dots \wedge dX^{i_r} \wedge \dots \wedge dx^{i_k} . $$ {#eq:dfm-lie-coordinates}
@@ -48,7 +48,7 @@ $$ (Xf) \, dg^1 \wedge \dots \wedge dg^k + \sum_{r=1}^{k} f \, dg^1 \wedge \dots
 Dolayısıyla $P\tilde{\omega} = \mathcal{L}_X \tilde{\omega}$ olur ve yerellik gereğince $(P\omega)_p = (\mathcal{L}_X \omega)_p$ olur. Yani $P = \mathcal{L}_X$.
 :::
 
-Paket, @eq:dfm-cartan eşitliğini $\mathbb{R}^4$ üzerinde $0$ ile $4$ arası derecelerde $100$ rastgele form ve rastgele polinom alanlarla kontrol eder. Orada $\mathcal{L}_X$, @eq:dfm-lie-coordinates ile bulunur; yani test iki bağımsız hesabı karşılaştırır. Aynı test kural 3'ü de doğrular.
+Paket, @eq:dfm-cartan eşitliğini $\mathbb{R}^4$ üzerinde dereceleri $0$'dan $4$'e kadar olan $100$ rastgele form ve rastgele polinom alanlarla kontrol eder. Orada $\mathcal{L}_X$, @eq:dfm-lie-coordinates ile bulunur; yani test iki bağımsız hesabı karşılaştırır. Aynı test kural 3'ü de doğrular.
 
 ## Dönme alan formunu korur
 
@@ -60,7 +60,7 @@ Sonra Cartan formülü $\mathcal{L}_X \omega = d(dz) + i_X(d\omega) = 0$ verir, 
 
 $z$ yüksekliğinin gradyan alanı $Y = e_3 - z \, p$ (@prop:tlie-gradient-height) farklı davranır. Değeri $\omega(Y, w) = \det(p, e_3 - zp, w) = \det(p, e_3, w) = (p \times e_3) \cdot w$ olduğundan şunlar bulunur:
 $$ i_Y \omega = y \, dx - x \, dy , \qquad \mathcal{L}_Y \omega = d(y \, dx - x \, dy) = -2 \, dx \wedge dy = -2z \, \omega . $$ {#eq:dfm-gradient-lie}
-Son adım için $dx \wedge dy(v, w) = e_3 \cdot (v \times w)$ olur ve teğet vektörler için $v \times w = \omega(v, w) \, p$ olur; dolayısıyla $S^2$ üzerinde $dx \wedge dy = z \, \omega$. $-2z$ oranı, akışın hücreleri sıkıştırdığı kuzey yarısında negatiftir. Ekvatordan başlayan bir noktada akış boyunca $z(t) = \tanh t$ olur. Yakınındaki alan $\exp\big( -\int_0^t 2\tanh s \, ds \big) = \operatorname{sech}^2 t$ çarpanıyla küçülür; (b) paneli de bunu gösterir.
+Son adım için $dx \wedge dy(v, w) = e_3 \cdot (v \times w)$ olur ve teğet vektörler için $v \times w = \omega(v, w) \, p$ olur; dolayısıyla $S^2$ üzerinde $dx \wedge dy = z \, \omega$. $-2z$ oranı, akışın hücreleri sıkıştırdığı kuzey yarısında negatiftir. Ekvatordan başlayan bir noktada akış boyunca $z(t) = \tanh t$ olur. Yakınındaki alan $\exp\big( -\int_0^t 2\tanh s \, ds \big) = \operatorname{sech}^2 t$ çarpanıyla çarpılarak küçülür; (b) paneli de bunu gösterir.
 
 ## Hacmi koruyan akışlar
 

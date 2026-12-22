@@ -25,13 +25,13 @@ $\pi \colon SO(3) \to S^2$, $\pi(A) = A e_3$ dönüşümü örten bir batırmad�
 :::
 
 ::: proof
-$\pi$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır, bu yüzden pürüzsüzdür. Her $u$ birim vektörü bir $A \in SO(3)$ matrisinin üçüncü sütunudur: $u$'yu $(v, w, u)$ ortonormal tabanına tamamlayın ve determinant $-1$ ise $v$ ile $w$'yu değiştirin. Yani $\pi$ örtendir. @prop:lgp-exp-local gereğince $d\pi_I(\hat{\mathbf{w}}) = \hat{\mathbf{w}} e_3 = \mathbf{w} \times e_3$ olur. $\mathbf{w}$, $\mathbb{R}^3$ üzerinde dolaştıkça bu vektörler $T_{e_3} S^2 = e_3^{\perp}$ düzlemini doldurur. Yani $d\pi_I$ örtendir. $B \in SO(3)$ için $\pi \circ L_B = B \circ \pi$ olur; burada $B$, $S^2$ üzerinde bir difeomorfizma olarak etki eder. $I$'da türev alın: $d\pi_B \circ d(L_B)_I = B \circ d\pi_I$ örtendir, dolayısıyla $d\pi_B$ örtendir. Son olarak $\pi(A) = \pi(B)$, $A^{-1} B e_3 = e_3$ demektir ve bu da $A^{-1}B \in SO(2)$ demektir (@lem:smf-axis).
+$\pi$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır, bu yüzden pürüzsüzdür. Her $u$ birim vektörü bir $A \in SO(3)$ matrisinin üçüncü sütunudur: $u$'yu $(v, w, u)$ ortonormal tabanına tamamlayın ve determinant $-1$ ise $v$ ile $w$'nin yerini değiştirin. Yani $\pi$ örtendir. @prop:lgp-exp-local gereğince $d\pi_I(\hat{\mathbf{w}}) = \hat{\mathbf{w}} e_3 = \mathbf{w} \times e_3$ olur. $\mathbf{w}$, $\mathbb{R}^3$ üzerinde dolaştıkça bu vektörler $T_{e_3} S^2 = e_3^{\perp}$ düzlemini doldurur. Yani $d\pi_I$ örtendir. $B \in SO(3)$ için $\pi \circ L_B = B \circ \pi$ olur; burada $B$, $S^2$ üzerinde bir difeomorfizma olarak etki eder. $I$'da türev alın: $d\pi_B \circ d(L_B)_I = B \circ d\pi_I$ örtendir, dolayısıyla $d\pi_B$ örtendir. Son olarak $\pi(A) = \pi(B)$, $A^{-1} B e_3 = e_3$ demektir ve bu da $A^{-1}B \in SO(2)$ demektir (@lem:smf-axis).
 :::
 
 $\pi$'nin lifleri çemberlerdir ve $S^2$'nin her noktası için bir tanedir. Bir $A$ dönmesi, pozitif bir $(Ae_1, Ae_2, Ae_3)$ ortonormal çatısıdır ve $\pi$ çatıyı üçüncü vektörüne gönderir. $u$ üzerindeki lif, $u$ noktasındaki ve birbirinden $u$ etrafında bir dönmeyle ayrılan çatıların çemberidir (@fig:lgp-sphere-quotient). Aynı dönüşüm $SO(3)$'ü $S^2$'nin birim teğet demetiyle özdeşleştirir. Gerçekten de $Ae_1$, $S^2$'ye $Ae_3$ noktasında teğet bir birim vektördür ve $Ae_2 = Ae_3 \times Ae_1$ bu durumda belirlenmiştir.
 
 ::: figure fig:lgp-sphere-quotient {fig=g4-lgp-sphere-quotient width=1.0}
-$SO(3)$'ten $S^2$'ye $\pi(A) = Ae_3$ batırması; bir dönme $(Ae_1, Ae_2, Ae_3)$ çatısı olarak çizilmiştir. (a) Dört nokta üzerindeki çatılar: her çatı, görüntüsü olan $Ae_3$ noktasına yerleştirilmiştir. (b) Tek bir $u$ noktası üzerindeki lif: $A \, SO(2)$ yan kümesinin, birbirinden $u$ etrafında dönmelerle ayrılan altı çatısı.
+$SO(3)$'ten $S^2$ üzerine giden $\pi(A) = Ae_3$ batırması; bir dönme $(Ae_1, Ae_2, Ae_3)$ çatısı olarak çizilmiştir. (a) Dört nokta üzerindeki çatılar: her çatı, görüntüsü olan $Ae_3$ noktasına yerleştirilmiştir. (b) Tek bir $u$ noktası üzerindeki lif: $A \, SO(2)$ yan kümesinin, birbirinden $u$ etrafında dönmelerle ayrılan altı çatısı.
 :::
 
 Bu örüntü her geçişli etki için geçerlidir.

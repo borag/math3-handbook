@@ -15,11 +15,11 @@ $$ 0 \to \Omega^k(M) \xrightarrow{\ \alpha\ } \Omega^k(U) \oplus \Omega^k(V) \xr
 $$ \alpha(\omega) = (\omega|_U, \ \omega|_V), \qquad \beta(\mu, \nu) = \nu|_{U \cap V} - \mu|_{U \cap V} . $$
 
 ::: lemma lem:drc-short-exact (Tamlık)
-@eq:drc-short-exact dizisi tamdır ve $\alpha$ ile $\beta$, $d$ ile yer değiştirir.
+@eq:drc-short-exact dizisi tamdır ve $\alpha$ ile $\beta$, $d$ ile değişmelidir.
 :::
 
 ::: proof
-$d$ yerel olduğu için kısıtlama $d$ ile yer değiştirir. $\alpha(\omega) = 0$ ise $\omega$, $U$ üzerinde ve $V$ üzerinde $0$'dır, yani $\omega = 0$. Sonra $\beta \circ \alpha = 0$ olur. $\beta(\mu, \nu) = 0$ ise $\mu$ ve $\nu$, $U \cap V$ üzerinde aynıdır ve $M$ üzerinde $\alpha(\omega) = (\mu, \nu)$ olan bir $\omega$ formuna yapışır. Demek ki dizi ortada tamdır. Son yer için $\operatorname{supp} \rho_U \subseteq U$ ve $\operatorname{supp} \rho_V \subseteq V$ olacak şekilde $\{\rho_U, \rho_V\}$ bir birimin ayrışımı olsun (@thm:pou-partition-exists). $\sigma \in \Omega^k(U \cap V)$ olsun. $\rho_V \sigma$ formu, $U \setminus V$'nin her noktasının yakınında $0$'dır, bu yüzden $0$ ile genişletilmesi $U$ üzerinde pürüzsüz bir formdur. Aynı biçimde $\rho_U \sigma$, $0$ ile $V$'ye genişler. O zaman şu eşitlik geçerlidir:
+$d$ yerel olduğu için kısıtlama $d$ ile değişmelidir. $\alpha(\omega) = 0$ ise $\omega$, $U$ üzerinde ve $V$ üzerinde $0$'dır, yani $\omega = 0$. Sonra $\beta \circ \alpha = 0$ olur. $\beta(\mu, \nu) = 0$ ise $\mu$ ve $\nu$, $U \cap V$ üzerinde aynıdır ve $M$ üzerinde $\alpha(\omega) = (\mu, \nu)$ olan bir $\omega$ formuna yapışır. Demek ki dizi ortada tamdır. Son yer için $\operatorname{supp} \rho_U \subseteq U$ ve $\operatorname{supp} \rho_V \subseteq V$ olacak şekilde $\{\rho_U, \rho_V\}$ bir birimin ayrışımı olsun (@thm:pou-partition-exists). $\sigma \in \Omega^k(U \cap V)$ olsun. $\rho_V \sigma$ formu, $U \setminus V$'nin her noktasının yakınında $0$'dır, bu yüzden $0$ ile genişletilmesi $U$ üzerinde pürüzsüz bir formdur. Aynı biçimde $\rho_U \sigma$, $0$ ile $V$'ye genişler. O zaman şu eşitlik geçerlidir:
 $$ \beta(-\rho_V \sigma, \ \rho_U \sigma) = \rho_U \sigma + \rho_V \sigma = \sigma , $$
 ve $\beta$ örtendir.
 :::
@@ -66,7 +66,7 @@ $$ 0 \to H^0(S^1) \to \mathbb{R}^2 \xrightarrow{\ \beta^*\ } \mathbb{R}^2 \xrigh
 $\beta^*$ dönüşümü $(a, b)$ sabit ikilisini $A$ üzerinde ve $B$ üzerinde $b - a$ fonksiyonuna gönderir, yani görüntüsü boyutu $1$ olan köşegendir. Tamlık gereğince $\delta$ örtendir ve çekirdeğinin boyutu $1$'dir. Böylece $H^1(S^1) \cong \mathbb{R}^2 / \text{köşegen} \cong \mathbb{R}$. Bu, @prop:drc-circle ile uyumludur.
 
 ::: figure fig:drc-mayer-vietoris {fig=g4-drc-mayer-vietoris width=1.0}
-Çemberin bağlantı dönüşümü. (a) $U$ ve $V$ yayları ve kesişimleri; iki bileşenden $A$ sağda, $B$ soldadır. (b) Bir birimin ayrışımının $\rho_U$ fonksiyonu, açıya karşı. Alt noktanın yakınında $0$'dır, $A$ içinde $1$'e yükselir ve $B$ içinde yeniden $0$'a düşer. (c) $A$ üzerinde $1$, $B$ üzerinde $0$ olan $\sigma$ fonksiyonu için $\omega = d\rho_U \wedge \sigma$ formu. $A$ içinde integrali $1$ olan bir tümsektir.
+Çemberin bağlantı dönüşümü. (a) $U$ ve $V$ yayları ve kesişimleri; iki bileşenden $A$ sağda, $B$ soldadır. (b) Bir birimin ayrışımının $\rho_U$ fonksiyonu, açıya göre. Alt noktanın yakınında $0$'dır, $A$ içinde $1$'e yükselir ve $B$ içinde yeniden $0$'a düşer. (c) $A$ üzerinde $1$, $B$ üzerinde $0$ olan $\sigma$ fonksiyonu için $\omega = d\rho_U \wedge \sigma$ formu. $A$ içinde integrali $1$ olan bir tümsektir.
 :::
 
 Bağlantı dönüşümü hesaplanabilir. $\sigma$, $A$ üzerinde $1$, $B$ üzerinde $0$ olsun; bu, $U \cap V$ üzerinde kapalı bir $0$-formdur. @eq:drc-connecting gereğince $\delta[\sigma]$, $A$ üzerindeki $d\rho_U$ $1$-formunun $0$ ile genişletilmesinin sınıfıdır. $\rho_U$ fonksiyonu, $U$'nun içermediği alt noktanın yakınında sıfırdır. $\rho_U = 1 - \rho_V$ olduğundan, $V$'nin içermediği üst noktanın yakınında $1$'e eşittir. $A$ boyunca saat yönünün tersine giderken $\rho_U$, alt noktanın yakınındaki $0$'dan üst noktanın yakınındaki $1$'e yükselir. Böylece

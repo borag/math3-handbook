@@ -18,11 +18,11 @@ Kısım 7.3'teki metrikler G8'in başlangıcıdır. G8; Levi-Civita koneksiyonun
 
 ## G9 Diferansiyel Topoloji
 
-Bölüm 4, kompakt manifoldlar için Sard teoremini ve Whitney gömme teoremini ispatladı ve mod $2$ dereceyi tanımlamak için regüler değerleri kullandı. G9 bu araçların ve Kısım 4.6'daki transversalliğin üzerine kurulur. Bir Morse fonksiyonu, her kritik nokta için bir kulp olacak biçimde bir manifoldu kulplardan kurar. Kobordizm, manifoldları sınır oldukları manifoldlara göre sınıflandırır ve G9'un dönüm noktası Smale'in h-kobordizm teoremidir. G9 için G4 ve G5 gerekir.
+Bölüm 4, Sard teoremini ve kompakt manifoldlar için Whitney gömme teoremini ispatladı ve mod $2$ dereceyi tanımlamak için regüler değerleri kullandı. G9 bu araçların ve Kısım 4.6'daki transversalliğin üzerine kurulur. Bir Morse fonksiyonu, her kritik nokta için bir kulp olacak biçimde bir manifoldu kulplardan kurar. Kobordizm, manifoldları sınır oldukları manifoldlara göre sınıflandırır ve G9'un dönüm noktası Smale'in h-kobordizm teoremidir. G9 için G4 ve G5 gerekir.
 
 ## G11 Karakteristik Sınıflar
 
-Kısım 6.7'deki, $TS^2$'nin yapıştırma fonksiyonu iki kez döner ve $\chi(S^2) = 2$'dir. G11 bu uyumu açıklar. Bir vektör demeti üzerine bir koneksiyon koyar, onun eğriliğinde polinomlar alır ve de Rham sınıfları koneksiyona bağlı olmayan kapalı formlar elde eder. Bunlar Euler, Chern ve Pontryagin sınıflarıdır ve Chern-Gauss-Bonnet teoremi Euler sınıfını $\chi$'ye bağlar. G11 için G5 ve G8 gerekir.
+Kısım 6.7'deki, $TS^2$'nin yapıştırma fonksiyonu iki kez döner ve $\chi(S^2) = 2$'dir. G11 bu uyumu açıklar. Bir vektör demeti üzerine bir koneksiyon koyar, bu koneksiyonun eğriliğinin polinomlarını alır ve de Rham sınıfları koneksiyona bağlı olmayan kapalı formlar elde eder. Bunlar Euler, Chern ve Pontryagin sınıflarıdır ve Chern-Gauss-Bonnet teoremi Euler sınıfını $\chi$'ye bağlar. G11 için G5 ve G8 gerekir.
 
 ## G12 Lie Grupları
 
@@ -30,7 +30,7 @@ Bölüm 12, bir Lie grubunun Lie cebirini, üstel dönüşümü, kapalı alt gru
 
 ## G16 Simplektik Geometri
 
-Kısım 2.7'deki kotanjant demet, Kısım 8.8'deki kanonik formları taşır ve $\omega = -d\lambda$ 2-formu kapalı ve dejenere olmayandır. G16 böyle bir forma sahip manifoldları inceler. Darboux teoremi, $\omega$'nın standart form olduğu yerel koordinatlar verir, yani bir simplektik manifoldun yerel değişmezi yoktur. Cartan formülünün gösterdiği gibi, Hamilton akışları $\omega$'yı korur. Kısım 11.2'deki, $\theta \wedge d\theta$'nın hiç sıfır olmadığı kontak düzlemleri, bu teorinin tek boyutlardaki karşılığıdır. G16'da kontak manifoldlar üzerine bir bölüm vardır ve bu el kitabında onlar için ayrı bir cilt yoktur. G16 için G4 ve G5 gerekir.
+Kısım 2.7'deki kotanjant demet, Kısım 8.8'deki kanonik formları taşır ve $\omega = -d\lambda$ 2-formu kapalı ve dejenere olmayandır. G16 böyle bir forma sahip manifoldları inceler. Darboux teoremi, $\omega$'nın standart form olduğu yerel koordinatlar verir, yani bir simplektik manifoldun yerel değişmezi yoktur. Cartan formülünün gösterdiği gibi, Hamilton akışları $\omega$'yı korur. Kısım 11.2'deki, $\theta \wedge d\theta$'nın hiç sıfır olmadığı kontak düzlemleri, bu teorinin, boyutun tek sayı olduğu durumdaki karşılığıdır. G16'da kontak manifoldlar üzerine bir bölüm vardır ve bu el kitabında onlar için ayrı bir cilt yoktur. G16 için G4 ve G5 gerekir.
 
 ## C8 Klasik Mekanik
 
@@ -38,7 +38,7 @@ Bir mekanik sistemin konfigürasyonları bir $Q$ manifoldu oluşturur. Sabit bir
 
 ## Fizik ciltleri
 
-Kısım 8.7, Maxwell denklemlerini uzay-zaman üzerindeki bir 2-form için $dF = 0$ ve $d{\star}F = j$ olarak yazdı. C15 Genel Görelilik, uzay-zamanın düz metriğini eğriliği olan bir Lorentz metriğiyle değiştirir. G21 Ayar Teorisi, $F$'yi $SU(2)$ gibi bir Lie grubuna sahip bir demet üzerindeki koneksiyonun eğriliğiyle değiştirir. C14 Kuantum Mekaniği, elektronun spini için Kısım 12.7'deki çift örtüyü kullanır. C16 Kuantum Alan Teorisi, G11 ve G12 üzerine kurulur.
+Kısım 8.7, Maxwell denklemlerini uzay-zaman üzerindeki bir 2-form için $dF = 0$ ve $d{\star}F = j$ olarak yazdı. C15 Genel Görelilik, uzay-zamanın düz metriğinin yerine eğriliği olan bir Lorentz metriği koyar. G21 Ayar Teorisi, $F$'nin yerine, $SU(2)$ gibi bir Lie grubuna sahip bir demet üzerindeki bir koneksiyonun eğriliğini koyar. C14 Kuantum Mekaniği, elektronun spini için Kısım 12.7'deki çift örtüyü kullanır. C16 Kuantum Alan Teorisi, G11 ve G12 üzerine kurulur.
 
 ## Diğer ciltler
 

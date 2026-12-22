@@ -25,11 +25,11 @@ Sol değişmez alanlar. (a) $S^1$ üzerinde $\partial_\theta$ alanı, her noktad
 $v \in T_eG$ için $v^L(g) = d(L_g)_e v$ alanını $v^L$ ile gösteririz. Bunlar @prop:lgp-orientable içindeki $E_k$ alanlarıdır ve sonraki teorem, bunların bütün sol değişmez alanlar olduğunu gösterir.
 
 ::: definition def:lgp-lie-algebra (Lie cebiri)
-Ters simetrik, yani $[y, x] = -[x, y]$ olan ve aşağıdaki Jacobi özdeşliğini sağlayan bir $[\cdot, \cdot] \colon \mathfrak{g} \times \mathfrak{g} \to \mathfrak{g}$ çift doğrusal dönüşümüyle (parantezle) birlikte bir $\mathfrak{g}$ gerçek vektör uzayına **Lie cebiri** (Lie algebra) denir. Jacobi özdeşliği şudur:
+Çarpık simetrik, yani $[y, x] = -[x, y]$ olan ve aşağıdaki Jacobi özdeşliğini sağlayan bir $[\cdot, \cdot] \colon \mathfrak{g} \times \mathfrak{g} \to \mathfrak{g}$ çift doğrusal dönüşümüyle (parantezle) birlikte bir $\mathfrak{g}$ gerçek vektör uzayına **Lie cebiri** (Lie algebra) denir. Jacobi özdeşliği şudur:
 $$ [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0 . $$
 :::
 
-Bir manifold üzerindeki pürüzsüz vektör alanları $\mathfrak{X}(M)$, @thm:vff-bracket-jacobi gereğince sonsuz boyutlu bir Lie cebiri oluşturur. Vektörel çarpımla birlikte $\mathbb{R}^3$ uzayı, @prop:vff-rotation-brackets ispatındaki vektörel çarpımın Jacobi özdeşliği gereğince bir Lie cebiridir. Parantezi $0$ olan her vektör uzayı değişmeli bir Lie cebiridir. $[A, B] = AB - BA$ komütatörüyle birlikte $M(n, \mathbb{R})$ uzayı bir Lie cebiridir: Jacobi özdeşliğinin on iki çarpımını açın, altı çift hâlinde sadeleşirler.
+Bir manifold üzerindeki pürüzsüz vektör alanları $\mathfrak{X}(M)$, @thm:vff-bracket-jacobi gereğince sonsuz boyutlu bir Lie cebiri oluşturur. Vektörel çarpımla birlikte $\mathbb{R}^3$ uzayı, vektörel çarpımın @prop:vff-rotation-brackets ispatındaki Jacobi özdeşliği gereğince bir Lie cebiridir. Parantezi $0$ olan her vektör uzayı değişmeli bir Lie cebiridir. $[A, B] = AB - BA$ komütatörüyle birlikte $M(n, \mathbb{R})$ uzayı bir Lie cebiridir: Jacobi özdeşliğinin on iki çarpımını açın, altı çift hâlinde sadeleşirler.
 
 ::: theorem thm:lgp-lie-algebra (Bir Lie grubunun Lie cebiri)
 $G$ bir Lie grubu olsun.
@@ -44,7 +44,7 @@ $G$ bir Lie grubu olsun.
 $$ d(L_g)_h \, v^L(h) = d(L_g)_h \, d(L_h)_e \, v = d(L_{gh})_e \, v = v^L(gh) , $$
 yani $v^L$ sol değişmezdir. $X$ sol değişmezse $X(g) = X(g e) = d(L_g)_e X(e) = X(e)^L(g)$ olur. $v \mapsto v^L$ dönüşümü doğrusaldır, $v^L(e) = v$ olduğundan birebirdir ve ispatladığımız üzere sol değişmez alanların üzerine örtendir.
 2. $X$ ve $Y$ sol değişmez olsun. Her $g$ için ikisi de kendileriyle $L_g$-ilişkilidir. @thm:vff-bracket-jacobi içindeki 4. madde gereğince $[X, Y]$ kendisiyle $L_g$-ilişkilidir, yani sol değişmezdir.
-3. 1\. ve 2. maddeler gereğince, $u = [v^L, w^L](e) = [v, w]$ için $[v^L, w^L] = u^L$ olur. Yani 1. maddedeki izomorfizma, $T_eG$'nin parantezini alanların parantezine taşır. Alanların parantezi çift doğrusal ve ters simetriktir, Jacobi özdeşliğini de sağlar (@thm:vff-bracket-jacobi), dolayısıyla $T_eG$'nin parantezi de bunları sağlar.
+3. 1\. ve 2. maddeler gereğince, $u = [v^L, w^L](e) = [v, w]$ için $[v^L, w^L] = u^L$ olur. Yani 1. maddedeki izomorfizma, $T_eG$'nin parantezini alanların parantezine taşır. Alanların parantezi çift doğrusal ve çarpık simetriktir, Jacobi özdeşliğini de sağlar (@thm:vff-bracket-jacobi), dolayısıyla $T_eG$'nin parantezi de bunları sağlar.
 :::
 
 Bu parantezle birlikte $T_eG$ uzayına $G$ **Lie grubunun Lie cebiri** (Lie algebra of a Lie group) denir ve bu cebir $\mathfrak{g}$ ya da $\operatorname{Lie}(G)$ ile gösterilir. Boyutu $G$'nin boyutudur. Afin grup için kısmın başındaki hesap, $(1, 0)$ noktasında $v_1 = \partial/\partial a$ ve $v_2 = \partial/\partial b$ için $[v_1, v_2] = v_2$ olduğunu söyler. $T^n$ gibi değişmeli bir grupta sol değişmez alanlar, parantezleri sıfır olan açı alanlarının sabit bileşimleridir. Bu yüzden $\mathfrak{t}^n = \mathbb{R}^n$'nin parantezi $0$'dır.
@@ -65,18 +65,18 @@ $g = I$ için bu $AB - BA$'dır.
 $\iota \colon H \to \mathrm{GL}_n(\mathbb{R})$ içerme dönüşümü olsun ve $A \in T_I H$ alalım. $h \in H$ için $H$'nin sol ötelemesi, $\mathrm{GL}_n(\mathbb{R})$'nin sol ötelemesinin kısıtlamasıdır. Dolayısıyla $A$'nın $H$ üzerindeki sol değişmez alanı $h \mapsto hA$'dır ve $\mathrm{GL}_n(\mathbb{R})$ üzerindeki $A^L$ ile $\iota$-ilişkilidir. @thm:vff-bracket-jacobi içindeki 4. madde gereğince, $H$ üzerinde böyle iki alanın parantezi $[A^L, B^L]$ ile $\iota$-ilişkilidir. $I$ noktasında bu, $\mathfrak{h}$ içinde $A$ ile $B$'nin parantezinin $AB - BA$ olduğunu söyler. Dolayısıyla $AB - BA$, $T_I H$ içindedir.
 :::
 
-@prop:lgp-dimensions tablosu artık şu Lie cebirlerini verir: ters simetrik matrislerin $\mathfrak{so}(n)$ cebiri, izi $0$ olan matrislerin $\mathfrak{sl}(n, \mathbb{R})$ cebiri, $\mathfrak{u}(n)$ ve $\mathfrak{su}(n)$. Hepsinde parantez komütatördür. Doğrudan kontroller uyuşur: $A^{\mathsf{T}} = -A$ ve $B^{\mathsf{T}} = -B$ ise $(AB - BA)^{\mathsf{T}} = BA - AB$ olur ve $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ eşitliği her $A$ ve $B$ için $\operatorname{tr}[A, B] = 0$ verir. Afin grubun matris biçiminde $v_1 = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ ve $v_2 = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ için $v_1 v_2 - v_2 v_1 = v_2$ olur, kısmın ilk hesabında bulunduğu gibi.
+@prop:lgp-dimensions tablosu artık şu Lie cebirlerini verir: çarpık simetrik matrislerin $\mathfrak{so}(n)$ cebiri, izi $0$ olan matrislerin $\mathfrak{sl}(n, \mathbb{R})$ cebiri, $\mathfrak{u}(n)$ ve $\mathfrak{su}(n)$. Hepsinde parantez komütatördür. Doğrudan kontroller uyuşur: $A^{\mathsf{T}} = -A$ ve $B^{\mathsf{T}} = -B$ ise $(AB - BA)^{\mathsf{T}} = BA - AB$ olur ve $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ eşitliği her $A$ ve $B$ için $\operatorname{tr}[A, B] = 0$ verir. Afin grubun matris biçiminde $v_1 = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ ve $v_2 = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ için $v_1 v_2 - v_2 v_1 = v_2$ olur, kısmın ilk hesabında bulunduğu gibi.
 
 ## Boyutu üç olan üç Lie cebiri
 
-$\mathbf{w} \in \mathbb{R}^3$ için $\hat{\mathbf{w}}$, $\hat{\mathbf{w}} \mathbf{x} = \mathbf{w} \times \mathbf{x}$ olan ters simetrik matris olsun (@sec:smf-rotations).
+$\mathbf{w} \in \mathbb{R}^3$ için $\hat{\mathbf{w}}$, $\hat{\mathbf{w}} \mathbf{x} = \mathbf{w} \times \mathbf{x}$ olan çarpık simetrik matris olsun (@sec:smf-rotations).
 
 ::: proposition prop:lgp-so3-cross (Dönme cebiri vektörel çarpımdır)
 $\mathbf{w} \mapsto \hat{\mathbf{w}}$ dönüşümü, $\mathbb{R}^3$'ten $\mathfrak{so}(3)$'ün üzerine bir doğrusal izomorfizmadır ve $[\hat{\mathbf{a}}, \hat{\mathbf{b}}] = (\mathbf{a} \times \mathbf{b})^\wedge$ olur. Yani $\mathfrak{so}(3)$, vektörel çarpımla birlikte $\mathbb{R}^3$'tür.
 :::
 
 ::: proof
-Ters simetrik bir $3 \times 3$ matrisin köşegen üstünde üç serbest elemanı vardır. Bunlar işaret farkıyla $\mathbf{w}$'nin elemanlarıdır, dolayısıyla dönüşüm bir izomorfizmadır. $\mathbf{x} \in \mathbb{R}^3$ için vektörel çarpımın Jacobi özdeşliği şunu verir:
+Çarpık simetrik bir $3 \times 3$ matrisin köşegen üstünde üç serbest elemanı vardır. Bunlar işaret farkıyla $\mathbf{w}$'nin elemanlarıdır, dolayısıyla dönüşüm bir izomorfizmadır. $\mathbf{x} \in \mathbb{R}^3$ için vektörel çarpımın Jacobi özdeşliği şunu verir:
 $$ [\hat{\mathbf{a}}, \hat{\mathbf{b}}] \mathbf{x} = \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) - \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) = (\mathbf{a} \times \mathbf{b}) \times \mathbf{x} . $$
 :::
 
@@ -84,7 +84,7 @@ $A_1 = \hat{\mathbf{e}}_1$, $A_2 = \hat{\mathbf{e}}_2$, $A_3 = \hat{\mathbf{e}}_
 $$ [A_1, A_2] = A_3 , \qquad [A_2, A_3] = A_1 , \qquad [A_3, A_1] = A_2 . $$ {#eq:lgp-so3-brackets}
 Bölüm 5'teki $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$ dönme alanları, $\mathbf{x} \mapsto \hat{\mathbf{a}} \mathbf{x}$ doğrusal alanlarıdır. Ama @prop:vff-rotation-brackets onlara eksi işaretli $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ parantezini vermişti. $V_{\mathbf{a}}$ alanları grubun üzerinde değil, $\mathbb{R}^3$ üzerindedir ve işareti @sec:lgp-actions açıklar.
 
-$SU(2)$ grubunun Lie cebiri, izi $0$ olan ters Hermitsel matrislerin $\mathfrak{su}(2)$ cebiridir. @eq:lgp-quaternion-matrix bunu, gerçek kısmı $0$ olan $bi + cj + dk$ kuaterniyonlarıyla özdeşleştirir. Bunlar üzerinde $ij - ji = 2k$ olur ve döngüsel olarak böyle sürer. Dolayısıyla $X_1 = \frac{1}{2}\varphi(i)$, $X_2 = \frac{1}{2}\varphi(j)$, $X_3 = \frac{1}{2}\varphi(k)$ için $[X_1, X_2] = X_3$, $[X_2, X_3] = X_1$, $[X_3, X_1] = X_2$ olur. Bunlar @eq:lgp-so3-brackets parantezleridir. $X_k \mapsto A_k$ dönüşümü, $SU(2) = S^3$ ile $SO(3)$ farklı manifoldlar olsa da, $\mathfrak{su}(2) \cong \mathfrak{so}(3)$ Lie cebirlerinin bir izomorfizmasıdır. Arkasındaki grup dönüşümünü @sec:lgp-su2-so3 bulur.
+$SU(2)$ grubunun Lie cebiri, izi $0$ olan çarpık Hermitsel matrislerin $\mathfrak{su}(2)$ cebiridir. @eq:lgp-quaternion-matrix bunu, gerçek kısmı $0$ olan $bi + cj + dk$ kuaterniyonlarıyla özdeşleştirir. Bunlar üzerinde $ij - ji = 2k$ olur ve döngüsel olarak böyle sürer. Dolayısıyla $X_1 = \frac{1}{2}\varphi(i)$, $X_2 = \frac{1}{2}\varphi(j)$, $X_3 = \frac{1}{2}\varphi(k)$ için $[X_1, X_2] = X_3$, $[X_2, X_3] = X_1$, $[X_3, X_1] = X_2$ olur. Bunlar @eq:lgp-so3-brackets parantezleridir. $X_k \mapsto A_k$ dönüşümü, $SU(2) = S^3$ ile $SO(3)$ farklı manifoldlar olsa da, $\mathfrak{su}(2) \cong \mathfrak{so}(3)$ Lie cebirlerinin bir izomorfizmasıdır. Arkasındaki grup dönüşümünü @sec:lgp-su2-so3 bulur.
 
 $\mathfrak{sl}(2, \mathbb{R})$ cebirinin tabanı şudur:
 $$ H = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} , \quad E = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} , \quad F = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix} , \qquad [H, E] = 2E , \quad [H, F] = -2F , \quad [E, F] = H . $$ {#eq:lgp-sl2-brackets}

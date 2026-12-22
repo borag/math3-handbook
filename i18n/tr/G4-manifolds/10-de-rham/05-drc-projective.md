@@ -21,18 +21,18 @@ $S^n$ üzerinde bir $\eta$ formu için $\pi^*\omega = d\eta$ olsun. O zaman $\pi
 :::
 
 ::: proposition prop:drc-projective (Projektif uzaylar)
-$n \ge 1$ olsun. O zaman $H^0(\mathbb{R}P^n) \cong \mathbb{R}$ ve $0 < k < n$ için $H^k(\mathbb{R}P^n) = 0$ olur. En yüksek grup $H^n(\mathbb{R}P^n)$, $n$ tek ise $\mathbb{R}$, $n$ çift ise $0$'dır.
+$n \ge 1$ olsun. O zaman $H^0(\mathbb{R}P^n) \cong \mathbb{R}$ ve $0 < k < n$ için $H^k(\mathbb{R}P^n) = 0$ olur. En yüksek grup $H^n(\mathbb{R}P^n)$, $n$ tek sayı ise $\mathbb{R}$, $n$ çift sayı ise $0$'dır.
 :::
 
 ::: proof
-@lem:drc-invariant ve @thm:drc-spheres gereğince yalnızca $0$ ve $n$ dereceleri sıfırdan farklı olabilir. $0$ derecesinde sabitler değişmezdir. $n$ derecesinde $\mu$, $S^n$ üzerindeki hacim formu olsun. Antipodal dönüşüm, $n$ tek ise $S^n$'nin yönlendirmesini korur, $n$ çift ise ters çevirir (@prop:stk-projective). Bu yüzden $\int_{S^n} a^*\mu = (-1)^{n+1} \int_{S^n} \mu$ olur. İntegral $H^n(S^n)$ üzerinde bir izomorfizma olduğundan $a^*[\mu] = (-1)^{n+1}[\mu]$ bulunur. Sınıf ancak ve ancak $n$ tek ise değişmezdir.
+@lem:drc-invariant ve @thm:drc-spheres gereğince yalnızca $0$ ve $n$ derecelerindeki gruplar sıfırdan farklı olabilir. $0$ derecesinde sabitler değişmezdir. $n$ derecesinde $\mu$, $S^n$ üzerindeki hacim formu olsun. Antipodal dönüşüm, $n$ tek sayı ise $S^n$'nin yönlendirmesini korur, $n$ çift sayı ise ters çevirir (@prop:stk-projective). Bu yüzden $\int_{S^n} a^*\mu = (-1)^{n+1} \int_{S^n} \mu$ olur. İntegral $H^n(S^n)$ üzerinde bir izomorfizma olduğundan $a^*[\mu] = (-1)^{n+1}[\mu]$ bulunur. Sınıf ancak ve ancak $n$ tek sayı ise değişmezdir.
 :::
 
 Böylece $\mathbb{R}P^2$ için $b_0 = 1$ ve $b_1 = b_2 = 0$ olur, $\chi(\mathbb{R}P^2) = 1$ çıkar; bu, $\chi(S^2) = 2$ değerinin yarısıdır. $SO(3)$ dönme grubu $\mathbb{R}P^3$'e homeomorftur (@prop:smf-so3-ball), bu yüzden @thm:drc-de-rham gereğince Betti sayıları $1, 0, 0, 1$'dir. @exr:drc-klein alıştırması Klein şişesini simidin bir bölüm uzayı olarak aynı yolla ele alır.
 
 ## En yüksek derece
 
-Projektif uzaylar bir örüntü gösterir. $\mathbb{R}P^n$ ancak ve ancak $n$ tek ise yönlendirilebilirdir ve bu, $H^n(\mathbb{R}P^n) \ne 0$ olduğu durumdur. İntegral, bir yönde bunun nedenini verir.
+Projektif uzaylar bir örüntü gösterir. $\mathbb{R}P^n$ ancak ve ancak $n$ tek sayı ise yönlendirilebilirdir ve bu, $H^n(\mathbb{R}P^n) \ne 0$ olduğu durumdur. İntegral, bir yönde bunun nedenini verir.
 
 ::: theorem thm:drc-top-cohomology (En yüksek derece kohomolojisi)
 $M$, boyutu $n \ge 1$ olan, sınırı olmayan, kompakt ve bağlantılı bir manifold olsun.
@@ -42,7 +42,7 @@ $M$, boyutu $n \ge 1$ olan, sınırı olmayan, kompakt ve bağlantılı bir mani
 
 ::: proof
 1. Tam bir $n$-formun integrali $0$'dır (@prop:stk-exact-zero), bu yüzden dönüşüm iyi tanımlıdır. Doğrusaldır. Pozitif bir hacim formunun (@thm:stk-volume-form-orientable) integrali pozitiftir, bu yüzden dönüşüm örtendir. Birebir olduğunu, yani integrali $0$ olan bir $n$-formun tam olduğunu ispatlamıyoruz. İspat, $M$'yi sonlu sayıda haritayla örter ve formun integralini tek bir haritaya taşır; bunun için $\mathbb{R}^n$ içinde kompakt destekli formlar için Poincaré lemması kullanılır [@lee2013, Bölüm 17].
-2. $\pi \colon \widetilde{M} \to M$ yönlendirme çift örtüsü (@def:stk-orientation-cover) ve $\tau$ her lifin iki noktasını değiştiren dönüşüm olsun. O zaman $\widetilde{M}$ kompakt ve yönlendirilmiştir ve $\tau$ yönlendirmesini ters çevirir. $\widetilde{M}$ bağlantılıdır: bir $C$ bileşeni $M$ üzerine gider, çünkü $\pi(C)$ hem açık hem kompakttır. $C \ne \widetilde{M}$ ise $C$ her lifle bir kez kesişir ve $M$'nin yönlendirmesinin sürekli bir seçimi olur; böyle bir seçim yoktur. $\omega$, $M$ üzerinde bir $n$-form olsun. $\pi \circ \tau = \pi$ olduğundan $\int_{\widetilde{M}} \pi^*\omega = \int_{\widetilde{M}} \tau^*\pi^*\omega = -\int_{\widetilde{M}} \pi^*\omega$ olur. Böylece integral $0$'dır ve madde 1 gereğince $\pi^*\omega$ tamdır. @lem:drc-invariant içindeki gibi $\tau$ üzerinden ortalama almak, $\omega$'nın tam olduğunu gösterir.
+2. $\pi \colon \widetilde{M} \to M$ yönlendirme çift örtüsü (@def:stk-orientation-cover) ve $\tau$ her lifin iki noktasının yerini değiştiren dönüşüm olsun. O zaman $\widetilde{M}$ kompakt ve yönlendirilmiştir ve $\tau$ yönlendirmesini ters çevirir. $\widetilde{M}$ bağlantılıdır: bir $C$ bileşeni $M$ üzerine gider, çünkü $\pi(C)$ hem açık hem kompakttır. $C \ne \widetilde{M}$ ise $C$ her lifle bir kez kesişir ve $M$'nin yönlendirmesinin sürekli bir seçimi olur; böyle bir seçim yoktur. $\omega$, $M$ üzerinde bir $n$-form olsun. $\pi \circ \tau = \pi$ olduğundan $\int_{\widetilde{M}} \pi^*\omega = \int_{\widetilde{M}} \tau^*\pi^*\omega = -\int_{\widetilde{M}} \pi^*\omega$ olur. Böylece integral $0$'dır ve madde 1 gereğince $\pi^*\omega$ tamdır. @lem:drc-invariant içindeki gibi $\tau$ üzerinden ortalama almak, $\omega$'nın tam olduğunu gösterir.
 :::
 
 Madde 2'de madde 1'i $\widetilde{M}$ için kullandık, yani madde 2 ispatlamadığımız adıma dayanır. $\mathbb{R}P^n$ için bu adıma gerek yoktu, çünkü $H^n(S^n)$ grubunu biliyoruz. Simit için @prop:drc-torus önermesi madde 1'i doğrudan ispatladı.

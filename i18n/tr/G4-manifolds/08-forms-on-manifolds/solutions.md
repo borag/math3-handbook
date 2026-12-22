@@ -111,7 +111,7 @@ $w = 0$'da madde 1 aynı değeri verir.
 ::: solution exr:dfm-pendulum
 1. $dH = \sin q \, dq + p \, dp$ ve @eq:dfm-hamilton-equations $X_H = p \, \partial_q - \sin q \, \partial_p$ verir. O zaman $X_H H = p \sin q - \sin q \, p = 0$.
 2. Eğri üzerinde $\sin(q/2) = k \sin s$, dolayısıyla $\cos q = 1 - 2k^2 \sin^2 s$ ve $\frac12 p^2 = 2k^2 \cos^2 s$. O zaman $H = 2k^2 - 1$. $p = \pm 2\cos(q/2)$ üzerinde $\frac12 p^2 = 2\cos^2(q/2) = 1 + \cos q$, dolayısıyla $H = 1$.
-3. $X_H = 0$ olduğu yerler $p = 0$ ve $\sin q = 0$ noktalarıdır: $H$'nin minimumu olan $H = -1$ ile $q = 0$ tabanı ve ayırıcı eğri üzerinde bulunan $H = 1$ ile $q = \pi$ tepesi.
+3. $X_H = 0$ olduğu yerler $p = 0$ ve $\sin q = 0$ noktalarıdır: $H$'nin minimumu olan $H = -1$ ile $q = 0$ alt noktası ve ayırıcı eğri üzerinde bulunan $H = 1$ ile $q = \pi$ üst noktası.
 4. $X_H = -z \, \partial_y + y \, \partial_z$, yani $x$-ekseni etrafındaki dönme, @chk:dfm-symplectic içindeki gibi.
 :::
 
@@ -130,7 +130,7 @@ $w = 0$'da madde 1 aynı değeri verir.
 ::: solution exr:dfm-prove-cartan
 1. $\mathcal{L}_X(f \, dg) = (Xf) \, dg + f \, d(Xg)$. Öbür tarafta $d(i_X(f \, dg)) = d(f \, Xg) = (Xg) \, df + f \, d(Xg)$ ve $i_X(df \wedge dg) = (Xf) \, dg - (Xg) \, df$. Toplam $(Xf) \, dg + f \, d(Xg)$ olur.
 2. $D = \mathcal{L}_X i_Y - i_Y \mathcal{L}_X$ olsun. $\mathcal{L}_X$ bir türetme, $i_Y$ ise $-1$ dereceli bir antitüretme olduğundan $D$ de $-1$ dereceli bir antitüretmedir. Bir fonksiyon üzerinde $D f = 0 - i_Y(Xf) = 0$. $df$ üzerinde $D(df) = X(Yf) - i_Y d(Xf) = X(Yf) - Y(Xf) = [X, Y] f = i_{[X, Y]} df$. Fonksiyonlar üzerinde $0$ olan $-1$ dereceli bir antitüretme fonksiyonlar üzerinden doğrusaldır, dolayısıyla bir haritada $dx^i$ üzerindeki değerleriyle belirlenir. İki taraf orada çakışır.
-3. $\mathcal{L}_X \mathcal{L}_Y - \mathcal{L}_Y \mathcal{L}_X$, $d$ ile değişen $0$ dereceli yerel bir türetmedir. Fonksiyonlar üzerinde $X(Yf) - Y(Xf) = [X, Y] f$ olur. @thm:dfm-cartan ispatındaki argümanla bu, $\mathcal{L}_{[X, Y]}$'ye eşittir.
+3. $\mathcal{L}_X \mathcal{L}_Y - \mathcal{L}_Y \mathcal{L}_X$, $d$ ile değişmeli olan, $0$ dereceli yerel bir türetmedir. Fonksiyonlar üzerinde $X(Yf) - Y(Xf) = [X, Y] f$ olur. @thm:dfm-cartan ispatındaki argümanla bu, $\mathcal{L}_{[X, Y]}$'ye eşittir.
 :::
 
 ::: solution exr:dfm-gauge

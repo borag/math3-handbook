@@ -33,7 +33,7 @@ $$ D_{\mathbf{v}}|_{\mathbf{a}} f = D_{\mathbf{v}} f(\mathbf{a}) = \sum_{i=1}^n 
 Özellikle $\partial/\partial x^i|_{\mathbf{a}} \colon f \mapsto \partial_i f(\mathbf{a})$ kısmi türevleri $\mathbf{a}$ noktasında türetmelerdir. $S^2$ üzerinde bir eğrinin hızı, @eq:tgt-velocity-derivative ile bir türetme verir.
 :::
 
-$C^\infty(M)$ üzerindeki her doğrusal dönüşüm bir türetme değildir. $\mathbb{R}$ üzerinde $f \mapsto f(0)$ dönüşümü doğrusaldır ama $f = g = 1$ için @eq:tgt-leibniz denkleminin solu $1$, sağı $2$ verir. $f \mapsto f''(0)$ dönüşümü de türetme değildir, çünkü $(fg)'' = f''g + 2f'g' + fg''$ ifadesinde fazladan $2f'(0)g'(0)$ terimi vardır. Bir türetme, $f$'nin yalnızca $p$ noktasındaki birinci türevlerini görür. @fig:tgt-derivation içindeki resim bunu gösterir: $D_{\mathbf{v}} f(\mathbf{a})$, $f$ grafiğinin $\mathbf{a}$ noktasından $\mathbf{v}$ yönünde geçen doğru üzerindeki eğimidir.
+$C^\infty(M)$ üzerindeki her doğrusal dönüşümün bir türetme olduğu doğru değildir. $\mathbb{R}$ üzerinde $f \mapsto f(0)$ dönüşümü doğrusaldır ama $f = g = 1$ için @eq:tgt-leibniz denkleminin solu $1$, sağı $2$ verir. $f \mapsto f''(0)$ dönüşümü de türetme değildir, çünkü $(fg)'' = f''g + 2f'g' + fg''$ ifadesinde fazladan $2f'(0)g'(0)$ terimi vardır. Bir türetme, $f$'nin yalnızca $p$ noktasındaki birinci türevlerini görür. @fig:tgt-derivation içindeki resim bunu gösterir: $D_{\mathbf{v}} f(\mathbf{a})$, $f$ grafiğinin $\mathbf{a}$ noktasından $\mathbf{v}$ yönünde geçen doğru üzerindeki eğimidir.
 
 ::: figure fig:tgt-derivation {fig=g4-tgt-derivation width=1.0}
 Eğim olarak bir türetme. (a) $f(x, y) = 1 + x^2/2 - y^2/3 + xy/4$ fonksiyonunun düzlem üzerindeki grafiği; $\mathbf{a} = (0.5, 0.5)$ noktasından $\mathbf{v} = (1, 0.6)$ yönünde geçen doğru, grafiğin bu doğrunun üstündeki eğrisi ve bu eğrinin $\mathbf{a}$ noktasındaki teğet doğrusu. (b) Teğet doğrusu aynı olan $t \mapsto f(\mathbf{a} + t\mathbf{v})$ fonksiyonu; teğet doğrunun eğimi $D_{\mathbf{v}} f(\mathbf{a})$'dır.
@@ -63,7 +63,7 @@ $$ b(\mathbf{x}) = H\Big( \frac{4r^2 - \lVert \mathbf{x} \rVert^2}{3r^2} \Big) $
 $\mathbb{R}^n$ üzerinde pürüzsüzdür; $\lVert \mathbf{x} \rVert \le r$ için $1$'e, $\lVert \mathbf{x} \rVert \ge 2r$ için $0$'a eşittir. $U$ üzerinde $\beta = b \circ \varphi$, $U$ dışında $\beta = 0$ olsun. $K = \varphi^{-1}(\bar{B}_{2r})$ kümesi, kompakt bir kümenin sürekli $\varphi^{-1}$ dönüşümü altındaki görüntüsü olarak kompakttır. $M$ Hausdorff olduğundan $K$ kapalıdır. $U$ açık kümesi üzerinde $\beta$, $b$ ile haritanın bileşkesi olarak pürüzsüzdür. $M \setminus K$ açık kümesi üzerinde $\beta = 0$ olur. Bu iki açık küme $M$'yi örter, bu yüzden $\beta$ pürüzsüzdür. $\beta$, $p$'yi içeren $\varphi^{-1}(B_r)$ açık kümesi üzerinde $1$'e eşittir.
 :::
 
-Bir manifoldun Hausdorff koşulunun kalkülüs için önemli olduğu yer burasıdır. İki orijinli doğru üzerinde, bir orijindeki tümsek öbür orijin yakınında sıfır olamaz ve ispat bozulur.
+Bir manifoldun Hausdorff koşulunun analiz için önemli olduğu yer burasıdır. İki orijinli doğru üzerinde, bir orijindeki tümsek öbür orijin yakınında sıfır olamaz ve ispat bozulur.
 
 ::: proposition prop:tgt-local (Türetmeler yereldir)
 $v \in T_pM$ olsun ve $f, g \in C^\infty(M)$ fonksiyonları $p$'nin bir komşuluğunda aynı olsun. O zaman $v(f) = v(g)$ olur.

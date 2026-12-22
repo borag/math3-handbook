@@ -56,7 +56,7 @@ $F \colon M \to N$ pürüzsüz olsun. $M$ üzerindeki $X$ ve $N$ üzerindeki $Y$
 
 ## Haritada dönme alanı
 
-@eq:smf-stereographic içindeki $\varphi_N(x, y, z) = (x, y)/(1 - z)$ stereografik haritası, $S^2 \setminus \{N\}$ kümesinden $\mathbb{R}^2$ üzerine bir difeomorfizmadır. $z$'yi değiştirmez ve $z$ eksenine göre dönmelerle sıra değiştirir:
+@eq:smf-stereographic içindeki $\varphi_N(x, y, z) = (x, y)/(1 - z)$ stereografik haritası, $S^2 \setminus \{N\}$ kümesinden $\mathbb{R}^2$ üzerine bir difeomorfizmadır. $z$'yi değiştirmez ve $z$ ekseni etrafındaki dönmelerle değişmelidir:
 $$ \varphi_N(R_t \, p) = \frac{1}{1 - z} \begin{pmatrix} x\cos t - y\sin t \\ x\sin t + y\cos t \end{pmatrix} = \rho_t \, \varphi_N(p) , $$
 burada $\rho_t$, düzlemin $t$ kadar dönmesidir. @prop:vff-related-flows gereğince $(\varphi_N)_*Z$ alanının akışı $\rho_t$'dir, yani bu alan düzlemin dönme alanıdır:
 $$ (\varphi_N)_* Z = -u^2 \, \frac{\partial}{\partial u^1} + u^1 \, \frac{\partial}{\partial u^2} . $$ {#eq:vff-stereographic-rotation}

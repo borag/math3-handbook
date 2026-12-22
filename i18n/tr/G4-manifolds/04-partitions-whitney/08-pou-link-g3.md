@@ -10,7 +10,7 @@ Bir yüzey üçgenlere, $n$ boyutlu bir manifold da $n$ boyutlu simplekslere kes
 
 ## Pürüzsüz üçgenlemeler
 
-$\mathbb{R}^N$ içinde $k$ boyutlu bir simpleks, genel konumdaki $k + 1$ noktanın dışbükey örtüsüdür: bir doğru parçası, bir üçgen, bir dörtyüzlü ve böyle devam eder. Bir simpleksel kompleks $K$, $\mathbb{R}^N$ içinde, üyelerinin yüzlerini içeren ve iki üyesinin ortak bir yüzde kesiştiği ya da hiç kesişmediği simpleksler ailesidir. Ayrıca her noktanın, üyelerin yalnızca sonlu sayıda olanıyla kesişen bir komşuluğu vardır. Birleşimi $\lvert K \rvert$, $\mathbb{R}^N$ içinde kapalı bir alt kümedir.
+$\mathbb{R}^N$ içinde $k$ boyutlu bir simpleks, genel konumdaki $k + 1$ noktanın dışbükey örtüsüdür: bir doğru parçası, bir üçgen, bir dörtyüzlü ve böyle devam eder. Bir simpleksel kompleks $K$, $\mathbb{R}^N$ içinde, üyelerinin yüzlerini içeren ve herhangi iki üyesinin ortak bir yüzde kesiştiği ya da hiç kesişmediği simpleksler ailesidir. Ayrıca her noktanın, üyelerin yalnızca sonlu sayıda olanıyla kesişen bir komşuluğu vardır. Birleşimi $\lvert K \rvert$, $\mathbb{R}^N$ içinde kapalı bir alt kümedir.
 
 ::: definition def:pou-triangulation (Manifoldun üçgenlemesi)
 $M$ pürüzsüz bir $n$ boyutlu manifold olsun. Bir $t \colon \lvert K \rvert \to M$ homeomorfizmasıyla birlikte verilen bir $K$ simpleksel kompleksine $M$ için bir **manifoldun üçgenlemesi** (triangulation of a manifold) denir. $t$'nin $K$'nın her kapalı $\sigma$ simpleksine kısıtlaması, $\sigma$'nın kendi düzlemindeki bir komşuluğunda pürüzsüz bir dönüşüme genişliyorsa üçgenleme pürüzsüzdür. Bu dönüşümün $\sigma$'nın her noktasında birebir bir diferansiyeli olmalıdır.
@@ -19,7 +19,7 @@ $M$ pürüzsüz bir $n$ boyutlu manifold olsun. Bir $t \colon \lvert K \rvert \t
 Dönel simidin $9$ köşeli pürüzsüz bir üçgenlemesi vardır: açıların $[0, 2\pi]^2$ karesini $3 \times 3$ kareden oluşan bir ızgaraya bölün ve her kareyi bir köşegen boyunca kesin. Sonra $18$ üçgeni simide gönderin. Izgara her yönde $3$ kare ister. $2$ kare olsaydı iki farklı üçgenin üç köşesi aynı olurdu ve simpleksel kompleks buna izin vermez.
 
 ::: theorem thm:pou-triangulation (Pürüzsüz manifoldların üçgenlemeleri vardır)
-Her pürüzsüz manifoldun pürüzsüz bir üçgenlemesi vardır. Bir manifoldun iki pürüzsüz üçgenlemesinin, simpleksel kompleks olarak izomorf olan altbölüntüleri vardır.
+Her pürüzsüz manifoldun pürüzsüz bir üçgenlemesi vardır. Bir manifoldun herhangi iki pürüzsüz üçgenlemesinin, simpleksel kompleks olarak izomorf olan altbölüntüleri vardır.
 :::
 
 Cairns varlığı kompakt manifoldlar için 1935'te ispatladı [@cairns1935], Whitehead ise teklikle birlikte genel teoremi 1940'ta verdi [@whitehead1940]. İspat, $M$'yi @thm:pou-whitney ile $\mathbb{R}^N$ içine gömer, $\mathbb{R}^N$'yi $M$'ye göre genel konumdaki küçük küplere keser ve her küpün içinde kalan $M$ parçalarını üçgenlemek için transversallik kullanır. Biz ispatı vermiyoruz. $4$ ve daha yüksek boyutlu topolojik manifoldların üçgenlemesi hiç olmayabilir, bu yüzden burada pürüzsüz yapı önem taşır.

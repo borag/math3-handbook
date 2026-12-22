@@ -81,7 +81,7 @@ bunu $d\varphi_p$ ve @eq:tgt-basis uygulayarak görürsünüz. $v^i = v(x^i)$ sa
 ::: example ex:tgt-north-pole (Kuzey kutbunda koordinat vektörleri)
 $S^2$'nin $\varphi_S$ haritasını alın: $\varphi_S(N) = \mathbf{0}$ ve $\varphi_S^{-1}(\mathbf{u}) = (2\mathbf{u}, 1 - s)/(1 + s)$. $f$, $\mathbb{R}^3$ üzerinde pürüzsüz bir fonksiyon olsun ve onun $S^2$'ye kısıtlamasını kullanın. @eq:tgt-coordinate-vector ve zincir kuralı gereğince şu eşitlik vardır:
 $$ \frac{\partial}{\partial u^1}\Big|_N f = \frac{\partial}{\partial u^1} f\big( \varphi_S^{-1}(\mathbf{u}) \big) \Big|_{\mathbf{u} = \mathbf{0}} = \nabla f(N) \cdot \frac{\partial \varphi_S^{-1}}{\partial u^1}(\mathbf{0}) = \nabla f(N) \cdot (2, 0, 0) , $$
-çünkü $\partial s/\partial u^1 = 2u^1$, $\mathbf{0}$'da sıfırdır. Yani $\partial/\partial u^1|_N$, $2\mathbf{e}_1$ boyunca yönlü türev gibi, $\partial/\partial u^2|_N$ ise $2\mathbf{e}_2$ boyunca yönlü türev gibi etki eder. Bunlar @sec:tgt-velocities içindeki $N^\perp$ düzlemini gererler. $2$ çarpanı, $\varphi_S$ haritasının $N$ yakınında uzunlukları $2$ kat küçülttüğünü söyler.
+çünkü $\partial s/\partial u^1 = 2u^1$, $\mathbf{0}$'da sıfırdır. Yani $\partial/\partial u^1|_N$, $2\mathbf{e}_1$ boyunca yönlü türev gibi, $\partial/\partial u^2|_N$ ise $2\mathbf{e}_2$ boyunca yönlü türev gibi etki eder. Bunlar @sec:tgt-velocities içindeki $N^\perp$ düzlemini gererler. $2$ çarpanı, $\varphi_S$ haritasının $N$ yakınında uzunlukları yarıya indirdiğini söyler.
 :::
 
 ## Koordinatlarda diferansiyel
@@ -158,7 +158,7 @@ Yani @sec:tgt-velocities kısmındaki ilk yol da $T_pM$'yi verir. $p$'den geçen
 Şimdi $M$, $\mathbb{R}^N$ içinde bir küme olduğunda $T_pM$'yi N2'deki teğet uzayla karşılaştırıyoruz. $\iota \colon M \to \mathbb{R}^N$ içerme dönüşümünün $d\iota_p \colon T_pM \to T_p\mathbb{R}^N = \mathbb{R}^N$ diferansiyeli vardır.
 
 ::: proposition prop:tgt-level-set (Türetmeler ve hızlar uyuşur)
-$M \subseteq \mathbb{R}^N$, haritaları @lem:smf-ambient-charts koşullarını sağlayan pürüzsüz bir $n$-manifold olsun. Yani her ters harita $\mathbb{R}^N$ içine pürüzsüzdür ve her harita, $\mathbb{R}^N$'nin açık bir kümesi üzerindeki pürüzsüz bir dönüşümün kısıtlamasıdır. O zaman $d\iota_p$ birebirdir ve görüntüsü, $M$ kümesinin N2 anlamındaki $T_pM$ teğet uzayıdır (@def:tangent-space-level-set). $M$, pürüzsüz bir $\mathbf{G}$ dönüşümünün $\mathbf{G} = \mathbf{c}$ seviye kümesi ise ve $p$, $\mathbf{G}$'nin regüler noktasıysa, bu görüntü $\ker D\mathbf{G}(p)$'dir.
+$M \subseteq \mathbb{R}^N$, haritaları @lem:smf-ambient-charts koşullarını sağlayan pürüzsüz bir $n$-manifold olsun. Yani her ters harita $\mathbb{R}^N$'ye giden pürüzsüz bir dönüşümdür ve her harita, $\mathbb{R}^N$'nin açık bir kümesi üzerindeki pürüzsüz bir dönüşümün kısıtlamasıdır. O zaman $d\iota_p$ birebirdir ve görüntüsü, $M$ kümesinin N2 anlamındaki $T_pM$ teğet uzayıdır (@def:tangent-space-level-set). $M$, pürüzsüz bir $\mathbf{G}$ dönüşümünün $\mathbf{G} = \mathbf{c}$ seviye kümesi ise ve $p$, $\mathbf{G}$'nin regüler noktasıysa, bu görüntü $\ker D\mathbf{G}(p)$'dir.
 :::
 
 ::: proof

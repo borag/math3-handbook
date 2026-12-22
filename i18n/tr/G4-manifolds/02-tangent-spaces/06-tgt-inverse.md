@@ -38,10 +38,10 @@ $\mathbf{u}$ vektörü, $2/(s - 1) - 4s/(s - 1)^2 = -2(s + 1)/(s - 1)^2$ özdeğ
 $$ \det D\hat{\pi}(\mathbf{u}) = -\frac{4(s + 1)}{(s - 1)^3} , $$ {#eq:tgt-double-cover-det}
 ve bu değer $s \ne 1$ olan yerde hiçbir zaman sıfır olmaz. $\mathbf{u} = (2, 0)$ için değeri $-20/27$, $\mathbf{u} = (0.5, 0)$ için $320/27$'dir. `examples/G4/tangent` paketi Jacobi matrisini @alg:tgt-pushforward ile hesaplar ve $-0.740741$ ile $11.851852$ değerlerini bulur; bunlar altı basamağa kadar aynı değerlerdir.
 
-Determinantın işareti, $\varphi_N$ haritasının $s < 1$ ve $s > 1$ yarım küreleri arasında değişir; bunlar güney ve kuzey yarım kürelerdir. Antipodal dönüşüm birini ötekine gönderir ve $\pi$ bunları birbirinden ayıramaz. Bölüm 9 bunu $\mathbb{R}P^2$'nin yönlendirilebilir olmadığının ispatına dönüştürür. @fig:tgt-double-cover içindeki resim, $\mathbf{p}$ ve $-\mathbf{p}$ çevresindeki, $\mathbb{R}P^2$'nin bir dairesinin üzerine giden iki küçük daireyi gösterir.
+Determinantın işareti, $\varphi_N$ haritasının $s < 1$ ve $s > 1$ yarım küreleri arasında değişir; bunlar güney ve kuzey yarım kürelerdir. Antipodal dönüşüm birini ötekine gönderir ve $\pi$ bunları birbirinden ayıramaz. Bölüm 9 bunu $\mathbb{R}P^2$'nin yönlendirilebilir olmadığının ispatına dönüştürür. @fig:tgt-double-cover içindeki resim, $\mathbf{p}$ ve $-\mathbf{p}$ çevresindeki, $\mathbb{R}P^2$'nin bir diskinin üzerine giden iki küçük diski gösterir.
 
 ::: figure fig:tgt-double-cover {fig=g4-tgt-double-cover width=1.0}
-$S^2 \to \mathbb{R}P^2$ çift örtüsü. (a) $S^2$ üzerinde $\mathbf{p}$ ve $-\mathbf{p}$ antipodal noktalarının çevresindeki iki küçük daire; her birinde işaretli bir yön vardır. (b) Bunların $\mathbb{R}P^2$'nin $\varphi_3$ afin haritasındaki ortak görüntüsü. İki işaretli yön zıt yönlerde dönmüş olarak gelir, çünkü antipodal dönüşüm kürenin yönlendirmesini tersine çevirir.
+$S^2 \to \mathbb{R}P^2$ çift örtüsü. (a) $S^2$ üzerinde $\mathbf{p}$ ve $-\mathbf{p}$ antipodal noktalarının çevresindeki iki küçük disk; her birinde işaretli bir yön vardır. (b) Bunların $\mathbb{R}P^2$'nin $\varphi_3$ afin haritasındaki ortak görüntüsü. İki işaretli yön zıt yönlerde dönmüş olarak gelir, çünkü antipodal dönüşüm kürenin yönlendirmesini tersine çevirir.
 :::
 
 ## Boyutun ve sınırın değişmezliği

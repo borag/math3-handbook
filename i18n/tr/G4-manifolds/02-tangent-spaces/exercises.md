@@ -70,7 +70,7 @@ $p \in M$ olsun. $p$ noktasından geçen ve $\gamma(0) = \sigma(0) = p$ olan iki
 ::: exercise exr:tgt-product {level=3}
 $M$ ve $N$ pürüzsüz manifoldlar olsun ve $\pi_1 \colon M \times N \to M$ ile $\pi_2 \colon M \times N \to N$ izdüşümleri verilsin. Şu dönüşümün bir izomorfizma olduğunu gösterin:
 $$ T_{(p, q)}(M \times N) \to T_pM \oplus T_qN , \qquad v \mapsto \big( d(\pi_1)_{(p, q)}(v), \, d(\pi_2)_{(p, q)}(v) \big) $$
-$S^1 \times S^1$ simidinin teğet uzaylarını bu yolla tanımlayın ve $T(S^1 \times S^1)$'in $S^1 \times S^1 \times \mathbb{R}^2$ ile difeomorf olduğunu gösterin.
+$S^1 \times S^1$ simidinin teğet uzaylarını bu yolla betimleyin ve $T(S^1 \times S^1)$'in $S^1 \times S^1 \times \mathbb{R}^2$ ile difeomorf olduğunu gösterin.
 :::
 
 ::: exercise exr:tgt-boundary-diffeo {level=3}
@@ -86,7 +86,7 @@ $E = \{ (\mathbf{p}, \mathbf{v}) \in \mathbb{R}^3 \times \mathbb{R}^3 : \lVert \
 :::
 
 ::: exercise exr:tgt-milnor {level=4 source=milnor1956}
-Milnor'un $7$-küreye homeomorf manifoldlar üzerine 1956 tarihli makalesini okuyun [@milnor1956]. Hangi $7$-manifoldları kuruyor ve bunları $S^4$ üzerindeki hangi demetlerden kuruyor? Hangi $\lambda$ değişmezini tanımlıyor ve bu değişmez, bu manifoldlardan bazılarının neden $S^7$ ile difeomorf olmadığını nasıl gösteriyor? Bunların $S^7$ ile homeomorf olduğunu nasıl ispatlıyor?
+Milnor'un $7$-küreye homeomorf manifoldlar üzerine 1956 tarihli makalesini okuyun [@milnor1956]. Hangi $7$-manifoldları kuruyor ve bunları $S^4$ üzerindeki hangi demetlerden kuruyor? Hangi $\lambda$ değişmezini tanımlıyor ve bu değişmez, bu manifoldlardan bazılarının $S^7$ ile difeomorf olmadığını neden gösteriyor? Bunların $S^7$ ile homeomorf olduğunu nasıl ispatlıyor?
 :::
 
 ::: exercise exr:tgt-kervaire {level=4 source=kervaire1960}
@@ -97,7 +97,7 @@ Kervaire'in 1960 tarihli makalesini okuyun [@kervaire1960]. Onun manifoldunun bo
 `examples/G4/tangent` paketinde, $S^2 \to \mathbb{R}P^2$ bölüm dönüşümünün $\varphi_N$ haritasından $\varphi_3$ afin haritasına yerel temsilcisi olan `QuotientLocal` vardır.
 
 1. $\hat{\pi}(\mathbf{u}) = 2\mathbf{u}/(s - 1)$ dönüşümünün Jacobi matrisinin, $s = \lVert \mathbf{u} \rVert^2$ olmak üzere, $\frac{2}{s - 1} \big( I - \frac{2\mathbf{u}\mathbf{u}^{\mathsf T}}{s - 1} \big)$ olduğunu gösterin.
-2. Bu matrisi ve @eq:tgt-double-cover-det determinantını, $\lvert s - 1 \rvert \ge 0.2$ olan $[-3, 3]^2$ içindeki $1000$ rastgele noktada `Jacobian` ile karşılaştırın. $\mathbf{u} = (2, 0)$ ve $(0.5, 0)$ noktalarında determinantlar nedir?
+2. Bu matrisi ve @eq:tgt-double-cover-det determinantını, $[-3, 3]^2$ içindeki, $\lvert s - 1 \rvert \ge 0.2$ olan $1000$ rastgele noktada `Jacobian` ile karşılaştırın. $\mathbf{u} = (2, 0)$ ve $(0.5, 0)$ noktalarında determinantlar nedir?
 3. `Pushforward` ile $\partial/\partial u^1$ koordinat vektörünün $\mathbf{u} = (2, 0)$ noktasındaki $d\pi$ görüntüsünü bulun. Cevapta neden yalnızca birinci bileşen var?
 :::
 

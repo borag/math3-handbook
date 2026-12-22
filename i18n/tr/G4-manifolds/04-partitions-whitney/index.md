@@ -12,7 +12,7 @@ reviewed_by: ""
 (a) Üç yarıçapta çizilen $U_1$, $U_2$ ve $U_3$ açık yaylarıyla örtülen $S^1$ çemberi. (b) Üç yay örtüsüne bağlı bir pürüzsüz birimin ayrışımı $\psi_1, \psi_2, \psi_3$, $\theta \in [0, 2\pi]$ açısı üzerinde çizilmiştir. Üç grafik üst üste yığılmıştır, bu yüzden en üstteki eğri $\psi_1 + \psi_2 + \psi_3 = 1$ eğrisidir. Her $\psi_k$, kendi yayının dışında $0$'dır.
 :::
 
-Bu bölümde tümsek fonksiyonları ve pürüzsüz birimin ayrışımlarını kurar, onları parçaları yapıştırmak için kullanırız. İkinci araç ölçümdür: Sard teoremi, pürüzsüz bir dönüşümün kritik değerlerinin sıfır ölçülü bir küme oluşturduğunu söyler. Bu iki araçla, Whitney'nin yaptığı gibi, $n$ boyutlu her kompakt manifoldu $\mathbb{R}^{2n+1}$ içine gömeriz. Bu, Bölüm 1'deki şu soruyu cevaplar: haritalarla tanımlanan bir manifold sonuçta bir $\mathbb{R}^N$ uzayının alt kümesi midir? Sard teoremi ayrıca transversalliği ve bir dönüşümün mod $2$ derecesini, onunla da Brouwer sabit nokta teoremini verir.
+Bu bölümde tümsek fonksiyonları ve pürüzsüz birimin ayrışımlarını kurar, onları parçaları yapıştırmak için kullanırız. İkinci araç ölçüdür: Sard teoremi, pürüzsüz bir dönüşümün kritik değerlerinin sıfır ölçülü bir küme oluşturduğunu söyler. Bu iki araçla, Whitney'nin yaptığı gibi, $n$ boyutlu her kompakt manifoldu $\mathbb{R}^{2n+1}$ içine gömeriz. Bu, Bölüm 1'deki şu soruyu cevaplar: haritalarla tanımlanan bir manifold sonuçta bir $\mathbb{R}^N$ uzayının alt kümesi midir? Sard teoremi ayrıca transversalliği ve bir dönüşümün mod $2$ derecesini, onunla da Brouwer sabit nokta teoremini verir.
 
 ## Hedefler
 

@@ -71,7 +71,7 @@ $\partial M$ boşsa $\int_M \Delta f \, dV_g = 0$ ve $\int_M f \, \Delta f \, dV
 :::
 
 ::: proof
-Bir $X$ vektör alanı için $d$'nin çarpım kuralı $d(f \, i_X dV_g) = df \wedge i_X dV_g + f \, d(i_X dV_g)$ verir. $df \wedge dV_g = 0$ olduğundan, $i_X$'in antitüretme kuralı $df \wedge i_X dV_g = (Xf) \, dV_g$ verir. Böylece $\operatorname{div}(fX) = Xf + f \operatorname{div} X$ olur. $X = \operatorname{grad} h$ ve $Xf = \langle \operatorname{grad} f, \operatorname{grad} h \rangle$ ile @thm:stk-divergence birinci özdeşliği verir. İkincisi için $f$ ile $h$'yi değiştirin ve çıkarın. $\partial M$ boş olduğunda birinci özdeşlikte önce $f = 1$, sonra $h = f$ alın.
+Bir $X$ vektör alanı için $d$'nin çarpım kuralı $d(f \, i_X dV_g) = df \wedge i_X dV_g + f \, d(i_X dV_g)$ verir. $df \wedge dV_g = 0$ olduğundan, $i_X$'in antitüretme kuralı $df \wedge i_X dV_g = (Xf) \, dV_g$ verir. Böylece $\operatorname{div}(fX) = Xf + f \operatorname{div} X$ olur. $X = \operatorname{grad} h$ ve $Xf = \langle \operatorname{grad} f, \operatorname{grad} h \rangle$ ile @thm:stk-divergence birinci özdeşliği verir. İkincisi için $f$ ile $h$'nin yerlerini değiştirin ve çıkarın. $\partial M$ boş olduğunda birinci özdeşlikte önce $f = 1$, sonra $h = f$ alın.
 :::
 
 Sınırı olmayan kompakt ve bağlantılı bir manifoldda, $\Delta f = 0$ olan bir fonksiyonun son özdeşlik gereğince $\operatorname{grad} f = 0$ olur, yani fonksiyon sabittir. $S^2$ üzerinde $\Delta z = -2z$ ifadesi $\int_{S^2} z \, dA = 0$ ve $\int_{S^2} |\operatorname{grad} z|^2 \, dA = 2 \int_{S^2} z^2 \, dA$ sonuçlarını verir (@exr:stk-green-sphere). Bir Riemann manifoldu üzerinde Laplace operatörü ve özdeğerleri G8'in konusudur.

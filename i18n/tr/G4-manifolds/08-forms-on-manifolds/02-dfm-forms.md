@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir manifold üzerinde $1$-form, Bölüm 7'deki gibi bir kovektör alanıdır. @fig:dfm-opening içindeki (a) paneli, düzlemde bir fonksiyonun $df$ diferansiyelini seviye çizgilerinin istifi olarak çiziyor. Bir $2$-form her teğet uzaya alterne bir $2$-tensör yerleştirir. (b) paneli bunlardan birini $S^2$ üzerinde, her biri bir dönüş yönü taşıyan küçük karelerden oluşan bir alan olarak çiziyor.
+Bir manifold üzerinde $1$-form, Bölüm 7'deki gibi bir kovektör alanıdır. @fig:dfm-opening içindeki (a) paneli, düzlemde bir fonksiyonun $df$ diferansiyelini seviye çizgilerinin yığını olarak çiziyor. Bir $2$-form her teğet uzaya alterne bir $2$-tensör yerleştirir. (b) paneli bunlardan birini $S^2$ üzerinde, her biri bir dönüş yönü taşıyan küçük karelerden oluşan bir alan olarak çiziyor.
 
 ## Alterne tensörlerin demeti
 
@@ -16,10 +16,10 @@ $(U, (x^i))$ bir harita olsun. Her $p \in U$ için $dx^1|_p, \dots, dx^n|_p$ kov
 $$ \alpha_I = \alpha\Big( \frac{\partial}{\partial x^{i_1}}\Big|_p, \dots, \frac{\partial}{\partial x^{i_k}}\Big|_p \Big) . $$ {#eq:dfm-components}
 İkinci bir $(\tilde{x}^j)$ haritasında @eq:tgt-covector-change, her $d\tilde{x}^j$ ifadesini $dx^i$'lerin bir bileşimi olarak yazar. Bunlardan $k$ tanesinin kama çarpımını alın ve @eq:dfm-wedge-det ile açın:
 $$ d\tilde{x}^J = \sum_I \det\Big( \frac{\partial \tilde{x}^{j_a}}{\partial x^{i_b}} \Big)_{a, b = 1}^{k} \, dx^I . $$ {#eq:dfm-basis-change}
-Katsayılar, Jacobi matrisinin $k \times k$ minörleridir ve kesişim üzerinde pürüzsüz fonksiyonlardır. @sec:vbd-constructions içindeki gibi, $(dx^I)$ çatıları $\Lambda^kT^*M$ uzayına, geçiş fonksiyonları bu minörler olan, rankı $\binom{n}{k}$ olan pürüzsüz bir vektör demeti yapısı verir. Bu demet, $T^kT^*M$ demetinin bir alt demetidir ve $\Lambda^1T^*M = T^*M$ olur.
+Katsayılar, Jacobi matrisinin $k \times k$ minörleridir ve kesişim üzerinde pürüzsüz fonksiyonlardır. @sec:vbd-constructions içindeki gibi, $(dx^I)$ çatıları $\Lambda^kT^*M$ uzayına, geçiş fonksiyonları bu minörler olan, rankı $\binom{n}{k}$ olan pürüzsüz bir vektör demeti yapısı verir. Bu demet, $T^kT^*M$ demetinin bir altdemetidir ve $\Lambda^1T^*M = T^*M$ olur.
 
 ::: definition def:dfm-k-form (Diferansiyel form)
-$\Lambda^kT^*M$ demetinin pürüzsüz bir $\omega$ kesitine, yani her $p$ noktasında $T_pM$ üzerinde $p$'ye göre pürüzsüz değişen alterne bir $k$-tensör $\omega_p$ veren kesite, $M$ üzerinde $k$ dereceli bir **manifold üzerinde diferansiyel form** (differential form on a manifold) ya da $k$-form denir. Bir $0$-form, pürüzsüz bir fonksiyondur. $M$ üzerindeki $k$-formların vektör uzayını $\Omega^k(M)$ ile gösteririz.
+$\Lambda^kT^*M$ demetinin pürüzsüz bir $\omega$ kesitine, yani her $p$ noktasında $T_pM$ üzerinde $p$'ye göre pürüzsüz değişen alterne bir $k$-tensör $\omega_p$ veren kesite, derecesi $k$ olan bir **manifold üzerinde diferansiyel form** (differential form on a manifold) ya da $M$ üzerinde bir $k$-form denir. Bir $0$-form, pürüzsüz bir fonksiyondur. $M$ üzerindeki $k$-formların vektör uzayını $\Omega^k(M)$ ile gösteririz.
 :::
 
 Yani bir $k$-form, $k$ mertebeli alterne bir kovaryant tensör alanıdır (@def:tlie-tensor-field). Bir haritada şu biçimdedir:
@@ -45,7 +45,7 @@ Bileşen pozitiftir, bu yüzden $(\varphi, \theta)$ haritası @fig:dfm-opening i
 :::
 
 ::: figure fig:dfm-area-form {fig=g4-dfm-area-form width=1.0}
-$S^2$'nin alan formu iki haritada. (a) Küre üzerinde $\pi/3 \le \varphi \le \pi/2$, $\pi/6 \le \theta \le \pi/3$ hücresi, ekvatordan $30^\circ$ enlemine kadar, bir köşede $\partial_\varphi$ ve $\partial_\theta$ koordinat vektörleriyle. (b) Hücre $(\varphi, \theta)$ haritasında, $\theta$ yatay ve $\varphi$ dikey çizilmiş bir dikdörtgendir. Alanı, $\sin\varphi$ fonksiyonunun hücre üzerindeki integralidir: $\pi/12 \approx 0.2618$. (c) Hücre, kuzey kutbundan stereografik haritada; $1 \le r \le \sqrt3$ dairesel halkasının $\pi/6$ ile $\pi/3$ açıları arasında kalan parçasıdır. $4/(1 + u^2 + v^2)^2$ fonksiyonunun bunun üzerindeki integrali yine $\pi/12$'dir.
+$S^2$'nin alan formu iki haritada. (a) Küre üzerinde $\pi/3 \le \varphi \le \pi/2$, $\pi/6 \le \theta \le \pi/3$ hücresi, ekvatordan $30^\circ$ enlemine kadar, bir köşede $\partial_\varphi$ ve $\partial_\theta$ koordinat vektörleriyle. (b) Hücre $(\varphi, \theta)$ haritasında, $\theta$ yatay ve $\varphi$ düşey çizilmiş bir dikdörtgendir. Alanı, $\sin\varphi$ fonksiyonunun hücre üzerindeki integralidir: $\pi/12 \approx 0.2618$. (c) Hücre, kuzey kutbundan stereografik haritada; $1 \le r \le \sqrt3$ dairesel halkasının $\pi/6$ ile $\pi/3$ açıları arasında kalan parçasıdır. $4/(1 + u^2 + v^2)^2$ fonksiyonunun bunun üzerindeki integrali yine $\pi/12$'dir.
 :::
 
 @eq:smf-stereographic içindeki $(u, v) = \varphi_N(x, y, z)$ stereografik haritasında aynı form şudur:
@@ -76,7 +76,7 @@ biçimindeki antisimetrik matrislerin uzayıdır ve $dR_{ij}|_I(\hat{a}) = \hat{
 
 ## N2'nin formları {#sec:dfm-forms-link-n2 link=N2}
 
-N2, $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde $k$ dereceli bir [[differential-form|diferansiyel form]] tanımını $\sum_I a_I \, dx_I$ ifadesi olarak verdi (@def:k-form) ve @def:wedge-product ile kama çarpımını tanımladı. Bir açık küme, tek haritası birim dönüşüm olan bir manifolddur. Bu haritada @eq:dfm-form-coordinates, $dx_i$ yerine $dx^i$ yazılmış hâliyle N2'nin ifadesidir. Yani N2'nin formları, $\mathbb{R}^n$'in açık kümeleri üzerinde @def:dfm-k-form içindeki formlardır ve N2'nin [[wedge-product|kama çarpımı]] bu kısımdaki kama çarpımıdır. N2, $dx_I$ simgelerini biçimsel olarak okudu. Burada $dx^I|_p$, $T_pU = \mathbb{R}^n$ üzerinde alterne bir tensördür ve vektörler üzerindeki değeri, onların matrisinin bir minörüdür. Bir manifoldda yeni olan şey, N2'nin değişken değiştirmesiyle geri çekme olarak karşılaştığı @eq:dfm-basis-change harita değişimidir.
+N2, $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde $k$ dereceli bir [[differential-form|diferansiyel form]] tanımını $\sum_I a_I \, dx_I$ ifadesi olarak verdi (@def:k-form) ve @def:wedge-product ile kama çarpımını tanımladı. Bir açık küme, tek haritası birim dönüşüm olan bir manifolddur. Bu haritada @eq:dfm-form-coordinates, $dx_i$ yerine $dx^i$ yazılmış hâliyle N2'nin ifadesidir. Yani N2'nin formları, $\mathbb{R}^n$'nin açık kümeleri üzerinde @def:dfm-k-form içindeki formlardır ve N2'nin [[wedge-product|kama çarpımı]] bu kısımdaki kama çarpımıdır. N2, $dx_I$ simgelerini biçimsel olarak okudu. Burada $dx^I|_p$, $T_pU = \mathbb{R}^n$ üzerinde alterne bir tensördür ve vektörler üzerindeki değeri, onların matrisinin bir minörüdür. Bir manifoldda yeni olan şey, N2'nin, bir değişken değiştirmeyle geri çekme olarak karşılaştığı @eq:dfm-basis-change harita değişimidir.
 
 ::: check chk:dfm-forms
 1. $\mathbb{R}^2$ üzerindeki $dx \wedge dy$ $2$-formunu, $x = r \cos t$, $y = r \sin t$ kutupsal koordinatlarında @eq:dfm-basis-change ile yazın.

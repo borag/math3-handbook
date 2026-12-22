@@ -28,10 +28,10 @@ $\mathcal{D}$, $M$ üzerinde bir distribüsyon olsun. $\mathcal{D}$'nin bir yapr
 $\mathcal{D}$, $M$ üzerinde rankı $k$ olan involütif bir distribüsyon olsun. $M$'nin her noktasından $\mathcal{D}$'nin tek bir yaprağı geçer. Bu yapraklar, $M$'nin $k$ boyutlu bir yapraklanmasının yapraklarıdır ve bu yapraklanmanın teğet düzlemleri $\mathcal{D}$'dir. Her yaprak her düz haritayı en çok sayılabilir sayıda dilimde keser.
 :::
 
-Bunu ispatsız veriyoruz; bkz. [@lee2013, Theorem 19.21]. $p$ noktasından geçen yaprak, $\mathcal{D}$'ye teğet parçalı pürüzsüz bir eğrinin $p$'ye bağladığı noktalar kümesidir. İş, bu kümeye düz haritaların dilimlerinden bir topoloji ve bir pürüzsüz yapı vermektir. Bir yaprak, @sec:sie-immersed kısmındaki gibi daldırılmış bir altmanifolddur ve gömülü olması gerekmez. Sayılabilirlik, $M$'nin ikinci sayılabilir topolojisinden gelir.
+Bunu ispatsız veriyoruz; bkz. [@lee2013, Teorem 19.21]. $p$ noktasından geçen yaprak, $\mathcal{D}$'ye teğet parçalı pürüzsüz bir eğrinin $p$'ye bağladığı noktalar kümesidir. İş, bu kümeye düz haritaların dilimlerinden bir topoloji ve bir pürüzsüz yapı vermektir. Bir yaprak, @sec:sie-immersed kısmındaki gibi daldırılmış bir altmanifolddur ve gömülü olması gerekmez. Sayılabilirlik, $M$'nin ikinci sayılabilir topolojisinden gelir.
 
 ::: proposition prop:frb-spheres-foliation (Küreler)
-$\mathbb{R}^3 \setminus \{0\}$ üzerinde $\mathcal{D}_p = p^\perp$ düzlemlerinin yaprakları, $r > 0$ için $S_r = \{ \lvert x \rvert = r \}$ kürelerdir. Bunlar $2$ boyutlu bir yapraklanma oluşturur.
+$\mathbb{R}^3 \setminus \{0\}$ üzerinde $\mathcal{D}_p = p^\perp$ düzlemlerinin yaprakları, $r > 0$ için $S_r = \{ \lvert x \rvert = r \}$ küreleridir. Bunlar $2$ boyutlu bir yapraklanma oluşturur.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ Bu formun sıfırı yoktur: $r = 1$ için ikinci terim $-2r \, dr \ne 0$ olur. $
 $$ z = \frac{1}{1 - r^2} + c , \qquad r < 1 , $$ {#eq:frb-reeb-leaves}
 Bunlar duvara yaklaşırken sınırsız yükselen kaselerdir. Duvarda $\ker\theta$ silindirin teğet düzlemidir ve bu bir yapraktır.
 
-Form $z \mapsto z + 1$ dönüşümü altında değişmez, bu yüzden $z$ modulo $1$ alınarak dolu simit $D^2 \times S^1$ üzerine geçer. Dolu simit üzerindeki bu yapraklanmaya **Reeb yapraklanması** (Reeb foliation) denir. Sınır simidi bir yapraktır. Diğer her yaprak açık dairenin bir kopyasıdır, yani bir düzlemdir ve sınır yaprağına yaklaşırken simidin etrafına sonsuz kez dolanır. @fig:frb-reeb içindeki resim yaprakları gösteriyor.
+Form $z \mapsto z + 1$ dönüşümü altında değişmez, bu yüzden $z$ modulo $1$ alınarak dolu simit $D^2 \times S^1$ üzerine geçer. Dolu simit üzerindeki bu yapraklanmaya **Reeb yapraklanması** (Reeb foliation) denir. Sınır simidi bir yapraktır. Diğer her yaprak açık diskin bir kopyasıdır, yani bir düzlemdir ve sınır yaprağına yaklaşırken simidin etrafına sonsuz kez dolanır. @fig:frb-reeb içindeki resim yaprakları gösteriyor.
 
 ::: figure fig:frb-reeb {fig=g4-frb-reeb width=1.0}
 Reeb yapraklanması. (a) Dolu silindirin $y = 0$ kesiti: birkaç $c$ için $z = 1/(1 - x^2) + c$ eğrileri ve bir yaprak olan duvarın iki doğrusu. (b) @eq:frb-reeb-leaves yapraklarından ikisi, dolu silindir içinde yarıdan kesilmiş yüzeyler olarak; duvar bir ızgarayla çizilmiştir. Yükseklikler küçültülmüş ölçekle çizilmiştir. Dolu simitte kaseler dolanır ve sınır simidine yaklaşır.

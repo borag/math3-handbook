@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathbb{R}^{\times}$ determinant dönüşümü pürüzsüz ve çarpımsaldır, $I$ noktasındaki türevi de izdir (@sec:sie-level-sets). $S^1$'den $SO(2)$'ye giden $e^{i\theta} \mapsto R_\theta$ dönüşümü de pürüzsüz ve çarpımsaldır. Bu türden dönüşümler bu bölümün bütün yapısını kendileriyle taşır ve bu kısım bunun nasıl olduğunu gösterir. Sonra @sec:lgp-matrix-groups kısmında açık kalan bir soruyu yanıtlar: $\mathrm{GL}_n(\mathbb{R})$'nin hangi alt grupları altmanifolddur.
+$\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathbb{R}^{\times}$ determinant dönüşümü pürüzsüz ve çarpımsaldır, $I$ noktasındaki türevi de izdir (@sec:sie-level-sets). $S^1$'den $SO(2)$ üzerine giden $e^{i\theta} \mapsto R_\theta$ dönüşümü de pürüzsüz ve çarpımsaldır. Bu türden dönüşümler bu bölümün bütün yapısını kendileriyle taşır ve bu kısım bunun nasıl olduğunu gösterir. Sonra @sec:lgp-matrix-groups kısmında açık kalan bir soruyu yanıtlar: $\mathrm{GL}_n(\mathbb{R})$'nin hangi alt grupları altmanifolddur.
 
 ::: definition def:lgp-homomorphism (Lie grubu homomorfizması)
 Lie grupları arasında, her $g, h \in G$ için $F(gh) = F(g) F(h)$ koşulunu sağlayan pürüzsüz bir $F \colon G \to H$ dönüşümüne **Lie grubu homomorfizması** (Lie group homomorphism) denir. $F$ aynı zamanda bir difeomorfizma ise $F$'ye Lie gruplarının bir izomorfizması denir.
@@ -67,7 +67,7 @@ Sol taraf her $k$ için $H$ içindedir ve $H$ kapalıdır, dolayısıyla $e^{X +
 
 *Adım 2: $\mathfrak{h}$ dışındaki küçük üstel değerler $H$'yi ıskalar.* $M(n, \mathbb{R}) = \mathfrak{h} \oplus \mathfrak{m}$ olacak şekilde bir $\mathfrak{m}$ tümleyeni seçin. Şunu iddia ediyoruz: öyle bir $\varepsilon > 0$ vardır ki $0 < \lVert Y \rVert < \varepsilon$ olan her $Y \in \mathfrak{m}$ için $e^Y \notin H$ olur. Değilse, $Y_k \in \mathfrak{m}$, $Y_k \ne 0$, $Y_k \to 0$ ve $e^{Y_k} \in H$ olan $Y_k$ vardır. $Y_k / \lVert Y_k \rVert \to Y$ olacak şekilde bir alt diziye geçin. Bu durumda $Y \in \mathfrak{m}$ ve $\lVert Y \rVert = 1$ olur. $t$'yi sabitleyin ve $m_k$, $t / \lVert Y_k \rVert$ sayısının tam kısmı olsun. O zaman $e^{m_k Y_k} = (e^{Y_k})^{m_k} \in H$ olur ve $\big| m_k \lVert Y_k \rVert - t \big| \le \lVert Y_k \rVert$ olduğundan $m_k Y_k \to tY$ olur. $H$ kapalı olduğundan $e^{tY} \in H$ bulunur. Bu her $t$ için geçerlidir, dolayısıyla $Y \in \mathfrak{h} \cap \mathfrak{m} = \{0\}$ olur ve bu $\lVert Y \rVert = 1$ ile çelişir.
 
-*Adım 3: bir dilim haritası.* $\Phi \colon \mathfrak{h} \times \mathfrak{m} \to \mathrm{GL}_n(\mathbb{R})$, $\Phi(X, Y) = e^X e^Y$ olsun. Bunun $(0, 0)$ noktasındaki türevi, $M(n, \mathbb{R})$ üzerine bir izomorfizma olan $(X, Y) \mapsto X + Y$ dönüşümüdür. Ters fonksiyon teoremi gereğince $\Phi$, $(0, 0)$ noktasının bir $U_{\mathfrak{h}} \times U_{\mathfrak{m}}$ komşuluğunu, $I$'yı içeren açık bir $W$ kümesi üzerine difeomorfik olarak gönderir ve $U_{\mathfrak{m}}$'yi Adım 2'deki $\varepsilon$ yarıçaplı yuvarın içinde alırız. $X \in U_{\mathfrak{h}}$, $Y \in U_{\mathfrak{m}}$ için $g = e^X e^Y \in W$ olsun. $g \in H$ ise $e^Y = e^{-X} g \in H$ olur, dolayısıyla Adım 2 gereğince $Y = 0$ çıkar. Tersine $e^X \in H$ olur. Böylece şu eşitlik bulunur:
+*Adım 3: bir dilim haritası.* $\Phi \colon \mathfrak{h} \times \mathfrak{m} \to \mathrm{GL}_n(\mathbb{R})$, $\Phi(X, Y) = e^X e^Y$ olsun. Bunun $(0, 0)$ noktasındaki türevi, $M(n, \mathbb{R})$ üzerine bir izomorfizma olan $(X, Y) \mapsto X + Y$ dönüşümüdür. Ters fonksiyon teoremi gereğince $\Phi$, $(0, 0)$ noktasının bir $U_{\mathfrak{h}} \times U_{\mathfrak{m}}$ komşuluğunu, $I$'yı içeren açık bir $W$ kümesi üzerine difeomorf olarak gönderir ve $U_{\mathfrak{m}}$'yi Adım 2'deki $\varepsilon$ yarıçaplı yuvarın içinde alırız. $X \in U_{\mathfrak{h}}$, $Y \in U_{\mathfrak{m}}$ için $g = e^X e^Y \in W$ olsun. $g \in H$ ise $e^Y = e^{-X} g \in H$ olur, dolayısıyla Adım 2 gereğince $Y = 0$ çıkar. Tersine $e^X \in H$ olur. Böylece şu eşitlik bulunur:
 $$ H \cap W = \Phi(U_{\mathfrak{h}} \times \{0\}) . $$
 $\mathfrak{h}$ ve $\mathfrak{m}$ tabanlarıyla $\Phi^{-1}$, $H$ için $I$ noktasında bir dilim haritasıdır (@def:sie-slice-chart). $h \in H$ noktasında, $L_h$ sol ötelemesi $\mathrm{GL}_n(\mathbb{R})$'nin $H$'yi $H$ üzerine gönderen bir difeomorfizmasıdır, dolayısıyla $L_h \circ \Phi$ dönüşümü $h$ noktasında bir dilim haritası verir. @thm:sie-slice-chart gereğince $H$ gömülü bir altmanifolddur ve $I$ noktasındaki teğet uzayı, $d\Phi_{(0, 0)}$'nin $\mathfrak{h} \times \{0\}$ üzerindeki görüntüsü, yani $\mathfrak{h}$'dir.
 :::
@@ -84,16 +84,16 @@ $T^2$ simidinin iki tek parametreli alt grubu. (a) Eğim $2/3$: $(e^{3it}, e^{2i
 
 ## Alt cebirlerden alt gruplar
 
-Kapalı bir alt grubun bir Lie alt cebiri vardır ve @thm:lgp-homomorphism teoreminin 2. maddesi, içerme dönüşümünün parantezleri parantezlere taşıdığını söyler. Ters yön, bunu öngören Bölüm 11'deki Frobenius teoreminden geçer.
+Kapalı bir alt grubun bir Lie alt cebiri vardır ve @thm:lgp-homomorphism teoreminin 2. maddesi, içerme dönüşümünün parantezleri parantezlere taşıdığını söyler. Karşıtı ise Bölüm 11'deki Frobenius teoreminden geçer; o bölüm bunu önceden haber vermişti.
 
 ::: proposition prop:lgp-subalgebra (Alt cebirler alt grupları verir)
-$G$ bir Lie grubu ve $\mathfrak{h} \subseteq \mathfrak{g}$ bir Lie alt cebiri olsun. O zaman $D_g = \{ v^L(g) : v \in \mathfrak{h} \}$ distribüsyonunun $e$ noktasından geçen yaprağı bir $H$ alt grubudur ayrıca Lie cebiri $\mathfrak{h}$ olan bir Lie grubu olan daldırılmış bir altmanifolddur.
+$G$ bir Lie grubu ve $\mathfrak{h} \subseteq \mathfrak{g}$ bir Lie alt cebiri olsun. O zaman $D_g = \{ v^L(g) : v \in \mathfrak{h} \}$ distribüsyonunun $e$ noktasından geçen yaprağı bir $H$ alt grubudur. Bu $H$ aynı zamanda daldırılmış bir altmanifolddur ve Lie cebiri $\mathfrak{h}$ olan bir Lie grubudur.
 :::
 
 Bir taslak veriyoruz. $D$ distribüsyonu, $v$ değerleri $\mathfrak{h}$'nin bir tabanında dolaşırken $v^L$ alanlarınca gerilir ve $[v, w] \in \mathfrak{h}$ olmak üzere $[v^L, w^L] = [v, w]^L$ olur, dolayısıyla $D$ involütiftir. @thm:frb-global-frobenius yaprakları verir. Her $L_g$, $D$'yi kendine gönderir, dolayısıyla yaprakları yapraklara gönderir. $h \in H$ için $L_{h^{-1}}$, $H$ yaprağını $h^{-1}h = e$ noktasından geçen bir yaprağa, yani yine $H$'ye gönderir. Böylece her $h \in H$ için $h^{-1}H = H$ olur ve $H$ bir alt gruptur. Yaprak üzerinde grup işlemlerinin pürüzsüzlüğü, Bölüm 11'in ispatlamadığı bir yaprak özelliğine ihtiyaç duyar [@lee2013]. $\mathfrak{h}$'nin $(1, \sqrt{2})$ ile gerildiği $T^2$'de yapraklar @prop:frb-kronecker-leaves içindeki doğrulardır ve $H$ yoğun doğrudur.
 
 ::: check chk:lgp-closed-subgroups
 1. $R(\mathbf{a} \times \mathbf{b}) = R\mathbf{a} \times R\mathbf{b}$ eşitliğinden yola çıkarak $R \in SO(3)$ için $R \hat{\mathbf{w}} R^{\mathsf{T}} = \widehat{R\mathbf{w}}$ olduğunu gösterin.
-2. @eq:lgp-closed-algebra eşitliğini kullanarak, köşegeninde $1$ olan üst üçgensel matrislerin oluşturduğu $\mathrm{GL}_2(\mathbb{R})$ kapalı alt grubunun Lie cebirini bulun.
+2. @eq:lgp-closed-algebra eşitliğini kullanarak, $\mathrm{GL}_2(\mathbb{R})$'nin, köşegeninde $1$ olan üst üçgensel matrislerden oluşan kapalı alt grubunun Lie cebirini bulun.
 3. $e^{i\theta} \mapsto R_{2\theta}$ dönüşümü $S^1$'den $SO(2)$'ye bir Lie grubu homomorfizması mıdır? $1$ noktasındaki türevi nedir ve çekirdeği nedir?
 :::

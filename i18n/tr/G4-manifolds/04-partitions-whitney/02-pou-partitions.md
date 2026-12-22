@@ -33,7 +33,7 @@ Her topolojik $M$ manifoldunun, her $j$ için $K_j \subseteq \operatorname{int} 
 :::
 
 ::: proof
-Her $p$ noktasının bir $(U, \varphi)$ haritası ve $\varphi(p)$ çevresinde $\bar{B} \subseteq \varphi(U)$ olan bir $B$ yuvarı vardır. $\varphi^{-1}(\bar{B})$ kümesi kompakttır ve $M$ Hausdorff olduğundan kapalıdır. Dolayısıyla kapanışı kompakt olan açık kümeler topolojinin bir tabanını oluşturur. Sayılabilir bir tabanın her açık kümesi bu tür kümelerin birleşimidir. Bu yüzden ikinci sayılabilirlik sayesinde, kapanışları kompakt olan ve $M$'yi örten sayılabilir çoklukta $V_1, V_2, \dots$ açık kümesi seçebiliriz (böyle bir kümenin içinde kalan sayılabilir tabanın her üyesi $V_i$'lerden biridir).
+Her $p$ noktasının bir $(U, \varphi)$ haritası ve $\varphi(p)$ çevresinde $\bar{B} \subseteq \varphi(U)$ olan bir $B$ yuvarı vardır. $\varphi^{-1}(\bar{B})$ kümesi kompakttır ve $M$ Hausdorff olduğundan kapalıdır. Dolayısıyla kapanışı kompakt olan açık kümeler topolojinin bir tabanını oluşturur. Sayılabilir bir tabanın her açık kümesi bu tür kümelerin birleşimidir. Bu yüzden ikinci sayılabilirlik sayesinde, kapanışları kompakt olan ve $M$'yi örten sayılabilir çoklukta $V_1, V_2, \dots$ açık kümesi seçebiliriz (sayılabilir tabanın, böyle bir kümenin içinde kalan her üyesi $V_i$'lerden biridir).
 
 $K_1 = \bar{V}_1$ olsun. $K_j$ kurulmuş olsun. Bu küme kompakttır ve $V_i$'lerle örtülür, dolayısıyla bir $m$ için $K_j \subseteq V_1 \cup \dots \cup V_m$ olur ve $m \ge j + 1$ alabiliriz. $K_{j+1} = \bar{V}_1 \cup \dots \cup \bar{V}_m$ olsun. Bu küme kompakttır, içi $V_1 \cup \dots \cup V_m \supseteq K_j$ kümesini içerir ve $V_{j+1}$'i de içerir. Böylece $K_j$'lerin birleşimi her $V_i$'yi içerir ve $M$'ye eşittir.
 :::
@@ -69,7 +69,7 @@ Teorem ayrıca pürüzsüz bir manifoldun parakompakt olduğunu da gösterir: bi
 $S^1$ üzerinde noktaları $\theta$ açılarıyla yazarız. $\theta$ ve $c$ açılı noktalar arasındaki açıya $d(\theta, c) \in [0, \pi]$ deriz. $k = 1, 2, 3$ için $c_k = 2\pi (k - 1)/3$ olsun ve $U_k$, $d(\theta, c_k) < 1.4$ olan noktaların açık yayı olsun. $1.4 > \pi/3$ olduğundan üç yay, @fig:pou-opening içindeki gibi çemberi örter. Resimdeki birimin ayrışımının hesabı, her yay için bir tümsekle, yukarıdaki ispatı izler.
 
 ::: algorithm alg:pou-partition (Çemberde bir birimin ayrışımı)
-Girdi: üç yayın $c_1, c_2, c_3$ merkezleri, $r > \pi/3$ ve $w < \pi$ olmak üzere $0 < r < R < w$ yarıçapları ve $m$ test noktası sayısı.
+Girdi: üç yayın $c_1, c_2, c_3$ merkezleri, $r > \pi/3$ ve $w < \pi$ olmak üzere $0 < r < R < w$ yarıçapları ve test noktalarının sayısı $m$.
 
 1. $k = 1, 2, 3$ için $\beta_k(\theta) = h\big( (R^2 - d(\theta, c_k)^2)/(R^2 - r^2) \big)$ olsun. Burada $h$, @eq:pou-step ile verilen basamaktır.
 2. $\beta = \beta_1 + \beta_2 + \beta_3$ ve $\psi_k = \beta_k/\beta$ olsun.
@@ -78,7 +78,7 @@ Girdi: üç yayın $c_1, c_2, c_3$ merkezleri, $r > \pi/3$ ve $w < \pi$ olmak ü
 Çıktı: üç $\psi_k$ fonksiyonu, toplamın en büyük hatası ve desteklerin kontrol sonucu.
 :::
 
-$\beta_k$ fonksiyonu pürüzsüzdür: $d(\theta, c_k)^2 = (\theta - c_k)^2$, uygun bir $\theta$ seçimiyle $d < R$ olan açıların yakınında pürüzsüzdür. $d \ge R$ olan açıların yakınında, $d$'nin pürüzsüz olmadığı $c_k$'nin karşı noktası dâhil, $\beta_k = 0$ olur. Ayrıca $d(\theta, c_k) \le r$ olan yerde $\beta_k = 1$ olur ve $r > \pi/3$ olduğundan bu üç kapalı yay çemberi örter. Dolayısıyla $\beta \ge 1$ olur ve 2. adım hiçbir zaman $0$'a bölmez. $\psi_k$'nin desteği $d(\theta, c_k) \le R$ kapalı yayıdır ve $R < 1.4$ olduğunda $U_k$ içindedir. `examples/G4/whitney` paketi algoritmayı $r = 1.1$, $R = 1.3$ ve $w = 1.4$ ile çalıştırır.
+$\beta_k$ fonksiyonu pürüzsüzdür: $d(\theta, c_k)^2 = (\theta - c_k)^2$, uygun bir $\theta$ seçimiyle $d < R$ olan açıların yakınında pürüzsüzdür. $d \ge R$ olan açıların yakınında, $c_k$'nin karşısındaki, $d$'nin pürüzsüz olmadığı nokta dâhil, $\beta_k = 0$ olur. Ayrıca $d(\theta, c_k) \le r$ olan yerde $\beta_k = 1$ olur ve $r > \pi/3$ olduğundan bu üç kapalı yay çemberi örter. Dolayısıyla $\beta \ge 1$ olur ve 2. adım hiçbir zaman $0$'a bölmez. $\psi_k$'nin desteği $d(\theta, c_k) \le R$ kapalı yayıdır ve $R < 1.4$ olduğunda $U_k$ içindedir. `examples/G4/whitney` paketi algoritmayı $r = 1.1$, $R = 1.3$ ve $w = 1.4$ ile çalıştırır.
 
 ```go file=examples/G4/whitney/partition.go region=partition
 // Flat is the function g(t) = exp(-1/t) for t > 0 and 0 for t <= 0, smooth with all derivatives 0 at 0.
@@ -163,13 +163,13 @@ $$ \psi_S(x, y, z) = h(2z + 1) , \qquad \psi_N(x, y, z) = h(-2z) . $$ {#eq:pou-s
 @lem:pou-step gereğince $\psi_S + \psi_N = h(2z + 1) + h\big( 1 - (2z + 1) \big) = 1$ olur. $\psi_S$ fonksiyonu $z \le -1/2$ olan yerde $0$'dır, dolayısıyla desteği $U_S$ içindedir. $\psi_N$ fonksiyonu $z \ge 0$ olan yerde $0$'dır, dolayısıyla desteği $U_N$ içindedir. Böylece $(\psi_N, \psi_S)$, $(U_N, U_S)$ örtüsüne bağlı pürüzsüz bir birimin ayrışımıdır. @fig:pou-sphere-partition iki fonksiyonu gölgelendirir.
 
 ::: figure fig:pou-sphere-partition {fig=g4-pou-sphere-partition width=1.0}
-$S^2$ üzerinde @eq:pou-sphere-partition birimin ayrışımı. (a) $\psi_S(x, y, z) = h(2z + 1)$ fonksiyonu; $1$ olduğu yerde tam renkli, $0$ olduğu yerde soluk gösterilir. Güney kutbu $S$ çevresindeki $z \le -1/2$ başlığında sıfırdır. (b) $\psi_N = 1 - \psi_S$ fonksiyonu; üst yarı kürede sıfırdır. Her destek bir kutbu dışarıda bırakır, dolayısıyla bir stereografik haritanın tanım kümesinde yer alır.
+$S^2$ üzerinde @eq:pou-sphere-partition birimin ayrışımı. (a) $\psi_S(x, y, z) = h(2z + 1)$ fonksiyonu; $1$ olduğu yerde tam renkli, $0$ olduğu yerde soluk gösterilir. Güney kutbu $S$ çevresindeki $z \le -1/2$ başlığında sıfırdır. (b) $\psi_N = 1 - \psi_S$ fonksiyonu; üst yarım kürede sıfırdır. Her destek bir kutbu dışarıda bırakır, dolayısıyla bir stereografik haritanın tanım kümesinde yer alır.
 :::
 
 $S^2$ üzerindeki bir $f$ fonksiyonu artık $\psi_N f$ ile $\psi_S f$ toplamıdır. Birincisi, desteğinin tamamını gören $\varphi_N$ haritasında, ikincisi $\varphi_S$ haritasında yaşar. Manifoldlar üzerindeki birçok ispat bu ayrımla başlar: bir önermeyi desteği tek bir haritada olan fonksiyonlar için ispatlayın ve toplayın.
 
 ::: check chk:pou-partitions
 1. $\mathbb{R}$ üzerinde $U_1 = (-\infty, 1)$ ve $U_2 = (-1, \infty)$ örtüsü için, $h$ basamağıyla bu örtüye bağlı bir pürüzsüz birimin ayrışımı yazın.
-2. $\mathbb{R}^2$ içindeki $\{ \lVert \mathbf{x} \rVert < 1 \}$ açık dairesi için bir kompakt tüketim verin.
-3. $S^1$ üzerinde, bir yaydan oluşan $S^1 \setminus \{ (1, 0) \}$ ve $\{ (1, 0) \}$ kümesinden oluşan örtüye bağlı bir pürüzsüz birimin ayrışımı neden bulunamaz?
+2. $\mathbb{R}^2$ içindeki $\{ \lVert \mathbf{x} \rVert < 1 \}$ açık diski için bir kompakt tüketim verin.
+3. $S^1$ üzerinde, $S^1 \setminus \{ (1, 0) \}$ yayı ile $\{ (1, 0) \}$ kümesinden oluşan örtüye bağlı bir pürüzsüz birimin ayrışımı neden bulunamaz?
 :::

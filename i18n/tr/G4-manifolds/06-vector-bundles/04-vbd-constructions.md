@@ -63,7 +63,7 @@ Doğru demetlerinde geçiş fonksiyonları sıfırdan farklı sayılardır ve ç
 
 ## Geri çekme demetleri
 
-$f \colon N \to M$ pürüzsüz bir dönüşümü, $M$ üzerindeki bir demeti $N$ üzerine geri taşımamızı sağlar. $q \in N$ üzerindeki lif, $E$'nin $f(q)$ üzerindeki lifidir.
+Pürüzsüz bir $f \colon N \to M$ dönüşümü, $M$ üzerindeki bir demeti $N$ üzerine geri taşımamızı sağlar. $q \in N$ üzerindeki lif, $E$'nin $f(q)$ üzerindeki lifidir.
 
 ::: definition def:vbd-pullback (Geri çekme demeti)
 $\pi \colon E \to M$ rankı $k$ olan bir vektör demeti ve $f \colon N \to M$ pürüzsüz bir dönüşüm olsun. **Geri çekme demeti** (pullback bundle)
@@ -82,7 +82,7 @@ Yerel aşikârlaştırmalar $f^{-1}(U_\alpha)$ üzerinde $(q, v) \mapsto (q, \ma
 $g \colon P \to N$ ve $f \colon N \to M$ iki dönüşümü için $(f \circ g)^*E \cong g^*(f^*E)$ olur, çünkü ikisinin de $x$ noktasındaki lifi $E_{f(g(x))}$'tir. Geri çekmeler yukarıdaki yapılara da uyar: $f^*(E \oplus F) \cong f^*E \oplus f^*F$ olur, dualler ve tensör çarpımları için de aynıdır.
 
 ::: check chk:vbd-constructions
-1. Rankları $k$ ve $l$ için $E \oplus F$, $E^*$, $E \otimes F$ ve $\mathrm{Hom}(E, F)$ demetlerinin rankları nedir?
+1. $k$ ve $l$ rankları için $E \oplus F$, $E^*$, $E \otimes F$ ve $\mathrm{Hom}(E, F)$ demetlerinin rankları nedir?
 2. @prop:vbd-mobius koçevrimini kullanarak, $E_1 \oplus E_0$ demetinin alt $B$ yayı üzerindeki geçiş fonksiyonunu yazın.
 3. $p = (0, 0, 1)$ için @eq:vbd-ts2-sum dönüşümünün $(p, (1, 2, 2))$'ye gönderdiği $T_pS^2 \oplus \mathbb{R}$ içindeki $(v, c)$ vektörünü bulun.
 :::

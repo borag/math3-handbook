@@ -68,7 +68,7 @@ Her bileşeni yönlendirmek yeterlidir; öyleyse $M$ bağlantılı olsun ve yön
 
 ## Jordan-Brouwer ayırma teoremi
 
-$W$ sayımı, $M$'nin içini dışından da ayırır. Bu, **Jordan-Brouwer ayırma teoremi**dir (Jordan-Brouwer separation theorem).
+$W$ sayımı ayrıca $M$'nin içini dışından ayırır. Bu, **Jordan-Brouwer ayırma teoremi**dir (Jordan-Brouwer separation theorem).
 
 ::: theorem thm:stk-jordan-brouwer (Jordan-Brouwer ayırma teoremi)
 $M$, $\mathbb{R}^n$ içinde sınırı olmayan, kompakt ve bağlantılı bir hiperyüzey olsun, $n \ge 2$. O zaman $\mathbb{R}^n \setminus M$'nin tam iki bileşeni vardır: $W = 1$ olan sınırlı bileşen, yani iç, ve $W = 0$ olan sınırsız bileşen, yani dış. $M$ kümesi her ikisinin de sınırıdır.

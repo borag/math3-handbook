@@ -21,7 +21,7 @@ N2, küp zincirleri ve uzaydaki yüzeyler için Stokes teoremini ispatladı ve P
 Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 - bir atlastan pürüzsüz bir manifold kurmak ve $S^n$, $T^n$, $\mathbb{R}P^n$, Grassmann manifoldlarının, $SO(3)$ grubunun ve kapalı yuvarın, sınırı olan ya da olmayan birer manifold olduğunu göstermek;
-- haritalarda teğet uzayları ve diferansiyelleri hesaplamak, eğrilerin hızları, türetmeler ve koordinatlar arasında geçiş yapmak;
+- haritalarda teğet uzayları ve diferansiyelleri hesaplamak, eğrilerin hız vektörleri, türetmeler ve koordinatlar arasında geçiş yapmak;
 - $O(n)$ ya da $SO(3)$ gibi bir seviye kümesinin bir altmanifold olduğunu göstermek için rank teoremini ve regüler değerleri kullanmak, bir gömmeyi birebir daldırmadan ayırt etmek;
 - yerel nesneleri birimin ayrışımlarıyla yapıştırmak, Sard teoremini ispatlamak ve $n$ boyutlu kompakt bir manifoldu $\mathbb{R}^{2n+1}$ içine gömmek;
 - bir vektör alanının akışını bulmak, Lie parantezlerini ve Lie türevlerini hesaplamak ve bunlarla iki akışın değişmeli olup olmadığını test etmek;
@@ -36,7 +36,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 Kitap, G1 Topoloji, A2 İleri Doğrusal Cebir ve N2 Çok Değişkenli Analiz kitaplarını bitirmiş üniversite üçüncü sınıf öğrencileri içindir. Modern geometrinin ve fiziğin dilini öğrenmek isteyen, kendi kendine çalışan yetişkinler için de yazılmıştır. Kitabı bir arkadaş grubuyla birlikte okuyabilirsiniz: her kısmın resimleri ve hesapları paylaşmak ve birlikte kontrol etmek için uygundur.
 
-G1'den uzayları, dönüşümleri, bölüm uzaylarını, bağlantılılığı, kompaktlığı, sayılabilirliği ve birimin ayrışımlarını anlatan Bölüm 1 ile 7 arası gerekir. Metriklenebilirlik ve parakompakt uzaylar üzerine Kısım 10.1, 10.2 ve 10.4 ile üstel yasa üzerine Kısım 12.4 de gerekir. A2'den bölüm uzayları ve dualite (Bölüm 2 ve 3), çift doğrusal formlar (Bölüm 10), tensör çarpımları (Bölüm 11) ve dış cebir (Bölüm 12) gerekir. N2'den tam türev (Bölüm 4), ters ve kapalı fonksiyon teoremleri (Bölüm 8) ve değişken değiştirme (Bölüm 11) gerekir. Ayrıca eğrisel integraller ve Green teoremi (Bölüm 12 ve 13), Stokes ve Gauss teoremleri (Bölüm 15) ve formlara ilk bakış (Bölüm 16) gerekir. Bu kitap bu konuları yeniden öğretmez. Her bölüm, kullandığı sonuçları bir kaynak göstererek hatırlatan kısa bir paragrafla başlar ve sonra devam eder.
+G1'den uzayları, dönüşümleri, bölüm uzaylarını, bağlantılılığı, kompaktlığı, sayılabilirliği ve birimin ayrışımlarını anlatan Bölüm 1-7 gerekir. Metriklenebilirlik ve parakompakt uzaylar üzerine Kısım 10.1, 10.2 ve 10.4 ile üstel yasa üzerine Kısım 12.4 de gerekir. A2'den bölüm uzayları ve dualite (Bölüm 2 ve 3), çift doğrusal formlar (Bölüm 10), tensör çarpımları (Bölüm 11) ve dış cebir (Bölüm 12) gerekir. N2'den tam türev (Bölüm 4), ters ve kapalı fonksiyon teoremleri (Bölüm 8) ve değişken değiştirme (Bölüm 11) gerekir. Ayrıca eğrisel integraller ve Green teoremi (Bölüm 12 ve 13), Stokes ve Gauss teoremleri (Bölüm 15) ve formlara ilk bakış (Bölüm 16) gerekir. Bu kitap bu konuları yeniden öğretmez. Her bölüm, kullandığı sonuçları bir kaynak göstererek hatırlatan kısa bir paragrafla başlar ve sonra devam eder.
 
 G3 Eğriler ve Yüzeyler gerekli değildir. Onu okuduysanız, bazı bölümlerin sonundaki “Bağlantı” adlı kısımlar sizin içindir. Bu kısımlar, G3'ün yüzeylerinin, birinci temel formunun ve Gauss-Bonnet teoreminin bu kitaba nasıl oturduğunu gösterir. Bu kısımları atlayabilirsiniz.
 
@@ -60,7 +60,7 @@ Bu kitapta Lean kodu içeren kutular yoktur. Lean kütüphanesi Mathlib'de pür�
 
 ## Nasıl okunmalı
 
-Resmi çizin. Bir manifoldun kendine ait bir resmi yoktur ama dört sınama uzayının her birinin vardır. $S^2$ uzaydaki küredir, $T^2$ karşılıklı kenarları yapıştırılmış bir karedir ve $\mathbb{R}P^2$ kenarındaki karşılıklı noktaları yapıştırılmış bir dairedir. $SO(3)$, kenarındaki karşılıklı noktaları yapıştırılmış, yarıçapı $\pi$ olan bir yuvardır. Bir tanım soyut olduğunda, önce onu bu dört uzayda test edin. Sonra teoremin niceliğini iki haritada hesaplayın ve iki cevabın uyuştuğunu kontrol edin.
+Resmi çizin. Bir manifoldun kendine ait bir resmi yoktur ama dört test uzayının her birinin vardır. $S^2$ uzaydaki küredir, $T^2$ karşılıklı kenarları yapıştırılmış bir karedir ve $\mathbb{R}P^2$ kenarındaki karşılıklı noktaları yapıştırılmış bir disktir. $SO(3)$, kenarındaki karşılıklı noktaları yapıştırılmış, yarıçapı $\pi$ olan bir yuvardır. Bir tanım soyut olduğunda, önce onu bu dört uzayda test edin. Sonra teoremin niceliğini iki haritada hesaplayın ve iki cevabın uyuştuğunu kontrol edin.
 
 Bu kitaptaki birçok hesap koordinatlarla yapılır ve işaret ya da indis hatası yapmak kolaydır. Her sonucu küre üzerinde kontrol edin: orada iki stereografik harita her formülü iki kez verir. Kitabın Go programları cebiri kontrol edebilir ama ilk örnekleri elle yapın.
 
@@ -72,14 +72,14 @@ Yeni semboller şunlardır. Bölüm 2, $M$ üzerindeki pürüzsüz fonksiyonlar 
 
 ## Dört kesim
 
-Kesim I, Bölüm 1 ile 4 arası, nesneleri kurar. Bölüm 1 pürüzsüz manifoldları atlaslarıyla tanımlar, Bölüm 2 pürüzsüz dönüşümleri, teğet vektörleri ve diferansiyelleri tanımlar. Bölüm 3 rank teoremini ispatlar ve batırmaları, daldırmaları, gömmeleri ve altmanifoldları inceler. Bölüm 4 tümsek fonksiyonlarını ve birimin ayrışımlarını kurar, Sard ve Whitney teoremlerini ispatlar. Kesim II, Bölüm 5 ile 7 arası, bir manifold üzerine alanlar koyar. Bölüm 5 vektör alanlarını, akışlarını ve Lie parantezini inceler. Bölüm 6 vektör demetlerini, Bölüm 7 tensör alanlarını, Riemann metriklerini ve Lie türevini inceler. Kesim III, Bölüm 8 ile 10 arası, integral alır. Bölüm 8 bir manifold üzerinde diferansiyel formları ve dış türevi tanımlar. Bölüm 9 yönlendirmeyi tanımlar, formların integralini alır ve Stokes teoremini ispatlar. Bölüm 10 de Rham kohomolojisini kurar ve küreler, simitler ve projektif uzaylar için hesaplar. Kesim IV, Bölüm 11 ve 12, iki tür yapıyı inceler. Bölüm 11 düzlem alanları üzerine Frobenius teoremini ispatlar, Bölüm 12 Lie gruplarına ilk bakıştır.
+Kesim I, yani Bölüm 1-4, nesneleri kurar. Bölüm 1 pürüzsüz manifoldları atlaslarıyla tanımlar, Bölüm 2 pürüzsüz dönüşümleri, teğet vektörleri ve diferansiyelleri tanımlar. Bölüm 3 rank teoremini ispatlar ve batırmaları, daldırmaları, gömmeleri ve altmanifoldları inceler. Bölüm 4 tümsek fonksiyonlarını ve birimin ayrışımlarını kurar, Sard ve Whitney teoremlerini ispatlar. Kesim II, yani Bölüm 5-7, bir manifold üzerine alanlar koyar. Bölüm 5 vektör alanlarını, akışlarını ve Lie parantezini inceler. Bölüm 6 vektör demetlerini, Bölüm 7 tensör alanlarını, Riemann metriklerini ve Lie türevini inceler. Kesim III, yani Bölüm 8-10, integral alır. Bölüm 8 bir manifold üzerinde diferansiyel formları ve dış türevi tanımlar. Bölüm 9 yönlendirmeyi tanımlar, formların integralini alır ve Stokes teoremini ispatlar. Bölüm 10 de Rham kohomolojisini kurar ve küreler, simitler ve projektif uzaylar için hesaplar. Kesim IV, yani Bölüm 11 ve 12, iki tür yapıyı inceler. Bölüm 11 düzlem alanları üzerine Frobenius teoremini ispatlar, Bölüm 12 Lie gruplarına ilk bakıştır.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
-- Bir dönemlik çekirdek yol: Bölüm 1 ile 5 arası ve 7 ile 9 arası, Kısım 10.1 ile 10.4 arası.
-- Dönüm noktasına giden kısa yol: Bölüm 1 ve 2, Kısım 3.1 ile 3.5 arası, 4.1 ile 4.3 arası, 7.1 ve 7.2, Bölüm 8 ile 10 arası.
-- G12 Lie Grupları'na ve fizik ciltlerine giden Lie grubu yolu: Bölüm 1 ile 3 arası, 5 ve 12, Kısım 7.3.
-- G8 Riemann Geometrisi'ne giden yol: Bölüm 1 ile 7 arası ve Kısım 9.7.
+- Bir dönemlik çekirdek yol: Bölüm 1-5 ve 7-9, Kısım 10.1-10.4.
+- Dönüm noktasına giden kısa yol: Bölüm 1 ve 2, Kısım 3.1-3.5, 4.1-4.3, 7.1 ve 7.2, Bölüm 8-10.
+- G12 Lie Grupları'na ve fizik ciltlerine giden Lie grubu yolu: Bölüm 1-3, 5 ve 12, Kısım 7.3.
+- G8 Riemann Geometrisi'ne giden yol: Bölüm 1-7 ve Kısım 9.7.
 - Hesaplama yolu: her bölümün Go programı içeren kısımları, her biri kendi bölümünde kendinden önceki kısımlardan sonra, Hesaplama alıştırmalarıyla birlikte.

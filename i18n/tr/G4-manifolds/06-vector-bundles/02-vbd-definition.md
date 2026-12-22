@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tanım, @sec:vbd-pictures içindeki iki özelliği ister: her noktanın üzerinde bir vektör uzayı ve işlemlere uyan, küçük açık kümeler üzerinde bir çarpım yapısı.
+Tanım, @sec:vbd-pictures içindeki iki özelliği ister: her noktanın üzerinde bir vektör uzayı ve küçük açık kümeler üzerinde, işlemlere uyan bir çarpım yapısı.
 
 ::: definition def:vbd-vector-bundle (Vektör demeti)
 $M$ pürüzsüz bir manifold ve $k \ge 0$ bir tam sayı olsun. $M$ üzerinde $k$ rankında pürüzsüz bir **vektör demeti** (vector bundle), pürüzsüz ve örten bir $\pi \colon E \to M$ dönüşümü olan pürüzsüz bir $E$ manifoldudur ve şu koşulları sağlar:
@@ -21,10 +21,10 @@ $E$ manifoldu toplam uzay, $M$ taban ve $\pi$ izdüşümdür. Rankı $1$ olan bi
 @def:vbd-vector-bundle tanımındaki 2. koşulda olduğu gibi bir $\Phi$ dönüşümüne, $E$'nin $U$ üzerinde **yerel aşikârlaştırma**sı (local trivialization) denir. $\xi \in E_p$ için $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ yazarız. Böylece $\Phi_p \colon E_p \to \mathbb{R}^k$ doğrusal bir izomorfizmadır. Bütün $M$ üzerinde bir yerel aşikârlaştırma, global bir aşikârlaştırmadır.
 :::
 
-@fig:vbd-trivialization, üst üste binen aralıklar üzerinde tek bir doğru demetinin iki yerel aşikârlaştırmasını çiziyor.
+@fig:vbd-trivialization, üst üste binen aralıklar üzerinde aynı doğru demetinin iki yerel aşikârlaştırmasını çiziyor.
 
 ::: figure fig:vbd-trivialization {fig=g4-vbd-trivialization width=1.0}
-$U_\alpha \cup U_\beta$ aralığı üzerinde, bir doğru şeridi olarak çizilen bir doğru demeti. (a) $U_\alpha$ üzerindeki $\Phi_\alpha$ aşikârlaştırması, $U_\alpha$ üzerindeki doğruları dikey yapar ve $\pm 1$ yüksekliklerini işaretler. (b) $U_\beta$ üzerindeki $\Phi_\beta$ aşikârlaştırması aynısını başka işaretlerle yapar. (c) Kesişimde $\Phi_\alpha$ içindeki yükseklik, $\Phi_\beta$ içindeki yüksekliğin $g_{\alpha\beta}(p)$ katıdır ve $g_{\alpha\beta}(p)$ çarpanı $p$ ile değişir.
+$U_\alpha \cup U_\beta$ aralığı üzerinde, doğrulardan oluşan bir şerit olarak çizilen bir doğru demeti. (a) $U_\alpha$ üzerindeki $\Phi_\alpha$ aşikârlaştırması, $U_\alpha$ üzerindeki doğruları düşey yapar ve $\pm 1$ yüksekliklerini işaretler. (b) $U_\beta$ üzerindeki $\Phi_\beta$ aşikârlaştırması aynısını başka işaretlerle yapar. (c) Kesişimde $\Phi_\alpha$ içindeki yükseklik, $\Phi_\beta$ içindeki yüksekliğin $g_{\alpha\beta}(p)$ katıdır ve $g_{\alpha\beta}(p)$ çarpanı $p$ ile değişir.
 :::
 
 ## İlk örnekler
@@ -76,11 +76,11 @@ $$ g_{\alpha\beta}(p) \, g_{\beta\gamma}(p) = g_{\alpha\gamma}(p) , \qquad p \in
 
 2. $p \in U_\alpha$ ve $v \in \mathbb{R}^k$ olan $(\alpha, p, v)$ üçlüleri üzerinde $(\beta, p, w) \sim (\alpha, p, g_{\alpha\beta}(p) w)$ olsun. Bu bağıntı, $g_{\alpha\alpha} = I$ olduğu için yansımalı, $g_{\beta\alpha} = g_{\alpha\beta}^{-1}$ olduğu için simetrik ve @eq:vbd-cocycle gereğince geçişkendir. $E$, $[\alpha, p, v]$ sınıflarının kümesi ve $\pi[\alpha, p, v] = p$ olsun. $E_p$ lifi, $p \in U_\alpha$ olan herhangi bir $\alpha$ üzerinden, $[\alpha, p, v] + [\alpha, p, w] = [\alpha, p, v + w]$ ile bir vektör uzayıdır. $g_{\alpha\beta}(p)$ doğrusal olduğu için bu, $\alpha$'ya bağlı değildir.
 
-Her $\alpha$ için ve $V \subseteq U_\alpha$ olan $M$'nin her $(V, \varphi)$ haritası için, $\pi^{-1}(V)$ üzerinde $\psi[\alpha, p, v] = (\varphi(p), v)$ olsun. @thm:smf-chart-lemma teoreminin koşullarını, $\mathbb{R}^{n + k}$ içine giden bu dönüşümler için kontrol ederiz. Her $\psi$, $\varphi(V) \times \mathbb{R}^k$ açık kümesi üzerine birebir örtendir. Bir kesişimin görüntüsü açık olan $\varphi(V \cap V') \times \mathbb{R}^k$ kümesidir. $V' \subseteq U_\beta$ olan ikinci bir $\psi'$ dönüşümü için geçiş şudur:
+Her $\alpha$ için ve $M$'nin $V \subseteq U_\alpha$ olan her $(V, \varphi)$ haritası için, $\pi^{-1}(V)$ üzerinde $\psi[\alpha, p, v] = (\varphi(p), v)$ olsun. @thm:smf-chart-lemma teoreminin koşullarını, $\mathbb{R}^{n + k}$ içine giden bu dönüşümler için kontrol ederiz. Her $\psi$, $\varphi(V) \times \mathbb{R}^k$ açık kümesi üzerine birebir örtendir. Bir kesişimin görüntüsü açık olan $\varphi(V \cap V') \times \mathbb{R}^k$ kümesidir. $V' \subseteq U_\beta$ olan ikinci bir $\psi'$ dönüşümü için geçiş şudur:
 $$ \psi' \circ \psi^{-1}(\mathbf{x}, v) = \big( \varphi' \circ \varphi^{-1}(\mathbf{x}), \ g_{\beta\alpha}(\varphi^{-1}(\mathbf{x})) \, v \big) , $$
 ve bu pürüzsüzdür. $M$ ikinci sayılabilir olduğundan, sayılabilir çoklukta böyle $V$ kümesi $M$'yi örter. $E$'nin aynı lifteki iki noktası aynı tanım kümesinde yer alır ve farklı liflerdeki iki nokta, $M$ Hausdorff olduğundan, ayrık $V$ kümelerinin ters görüntülerinde yer alır. Böylece $E$, $n + k$ boyutlu pürüzsüz bir manifolddur.
 
-Bu haritalarda $\pi$, $(\mathbf{x}, v) \mapsto \mathbf{x}$ ve ardından $\varphi^{-1}$ olur, dolayısıyla pürüzsüzdür. $\Phi_\alpha[\alpha, p, v] = (p, v)$ dönüşümü, $\pi^{-1}(U_\alpha)$ kümesinin $U_\alpha \times \mathbb{R}^k$ üzerine birebir örten bir dönüşümdür ve liflerde doğrusaldır. Haritalarda birim dönüşümdür, bu yüzden bir difeomorfizmadır. Son olarak $\Phi_\alpha \circ \Phi_\beta^{-1}(p, w) = \Phi_\alpha[\beta, p, w] = \Phi_\alpha[\alpha, p, g_{\alpha\beta}(p) w] = (p, g_{\alpha\beta}(p) w)$ olur.
+Bu haritalarda $\pi$, $(\mathbf{x}, v) \mapsto \mathbf{x}$ ve ardından $\varphi^{-1}$ olur, dolayısıyla pürüzsüzdür. $\Phi_\alpha[\alpha, p, v] = (p, v)$ dönüşümü, $\pi^{-1}(U_\alpha)$ kümesinden $U_\alpha \times \mathbb{R}^k$ üzerine birebir örten bir dönüşümdür ve liflerde doğrusaldır. Haritalarda birim dönüşümdür, bu yüzden bir difeomorfizmadır. Son olarak $\Phi_\alpha \circ \Phi_\beta^{-1}(p, w) = \Phi_\alpha[\beta, p, w] = \Phi_\alpha[\alpha, p, g_{\alpha\beta}(p) w] = (p, g_{\alpha\beta}(p) w)$ olur.
 :::
 
 $TM$ için koçevrim koşulu zincir kuralıdır: $\varphi_\alpha \circ \varphi_\gamma^{-1}$ dönüşümünün Jacobi matrisi, $\varphi_\alpha \circ \varphi_\beta^{-1}$ ve $\varphi_\beta \circ \varphi_\gamma^{-1}$ dönüşümlerinin Jacobi matrislerinin çarpımıdır. Bunu $TS^2$ üzerinde sayısal olarak deneyebiliriz. Kürenin $\varphi_N$ ve $\varphi_S$ dışında altı grafik haritası da vardır: $x^i$ koordinatının işaretinin sabit olduğu yarım kürede bu koordinatı atın.
@@ -256,7 +256,7 @@ Her lifte doğrusal bir izomorfizma olan, $M$ üzerindeki bir $F \colon E \to E'
 :::
 
 ::: proof
-$F$ birebir örtendir ve tersi her lifte doğrusaldır. Her noktanın yakınında, $E$'nin $\Phi$ ve $E'$'nin $\Phi'$ yerel aşikârlaştırmalarını tek bir $U$ kümesi üzerinde seçin. O zaman $A(p)$ tersinir olmak üzere $\Phi' \circ F \circ \Phi^{-1}(p, v) = (p, A(p) v)$ ve $\Phi \circ F^{-1} \circ \Phi'^{-1}(p, w) = (p, A(p)^{-1} w)$ olur. Cramer kuralı gereğince $A(p)^{-1}$'in elemanları pürüzsüzdür, dolayısıyla $F^{-1}$ pürüzsüzdür.
+$F$ birebir örtendir ve tersi her lifte doğrusaldır. Her noktanın yakınında, $E$'nin $\Phi$ ve $E'$'nin $\Phi'$ yerel aşikârlaştırmalarını aynı $U$ kümesi üzerinde seçin. O zaman $A(p)$ tersinir olmak üzere $\Phi' \circ F \circ \Phi^{-1}(p, v) = (p, A(p) v)$ ve $\Phi \circ F^{-1} \circ \Phi'^{-1}(p, w) = (p, A(p)^{-1} w)$ olur. Cramer kuralı gereğince $A(p)^{-1}$'in elemanları pürüzsüzdür, dolayısıyla $F^{-1}$ pürüzsüzdür.
 :::
 
 Bir örtü üzerindeki iki koçevrim, pürüzsüz $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$ dönüşümleri için $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ olduğunda izomorf demetler verir: $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ dönüşümleri bir araya gelerek bir izomorfizma oluşturur. $\Phi_\alpha$ aşikârlaştırmaları olan bir $E$ demeti, $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$ ile, geçiş fonksiyonlarından @thm:vbd-cocycle teoreminin kurduğu demete izomorftur. Dolayısıyla o demet, izomorfizma farkıyla tektir.
