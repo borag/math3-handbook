@@ -1,0 +1,7 @@
+# The labels of figs/C5/c5-gmm-steps.py in Turkish.
+'$\text{wait}$': '$\text{bekleme}$'
+'$\text{duration}$': '$\text{süre}$'
+'(a)~start, $\ell = -1262.39$': '(a)~başlangıç, $\ell = -1262.39$'
+'(b)~3 steps, $\ell = -1108.49$': '(b)~3 adım, $\ell = -1108.49$'
+'(c)~10 steps, $\ell = -1054.88$': '(c)~10 adım, $\ell = -1054.88$'
+'(d)~21 steps, $\ell = -1046.39$': '(d)~21 adım, $\ell = -1046.39$'

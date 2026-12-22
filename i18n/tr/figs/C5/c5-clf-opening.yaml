@@ -1,0 +1,5 @@
+# The labels of figs/C5/c5-clf-opening.py in Turkish.
+'mean radius': 'ort. yarıçap'
+'mean concave points': 'ort. içbükey noktalar'
+'benign': 'iyi huylu'
+'malignant': 'kötü huylu'

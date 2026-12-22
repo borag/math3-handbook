@@ -1,0 +1,7 @@
+# The labels of figs/C5/c5-clf-roc.py in Turkish.
+'false positive rate': 'yanlış pozitif oranı'
+'sensitivity': 'duyarlılık'
+'LDA': 'LDA'
+'QDA': 'QDA'
+'logistic': 'lojistik'
+'15-NN': '15-NN'

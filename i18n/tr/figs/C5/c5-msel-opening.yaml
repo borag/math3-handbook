@@ -1,0 +1,5 @@
+# The labels of figs/C5/c5-msel-opening.py in Turkish.
+'$\text{degree}$': '$\text{derece}$'
+'$\text{mean squared error}$': '$\text{hata kareler ort.}$'
+'training': 'eğitim'
+'test': 'test'

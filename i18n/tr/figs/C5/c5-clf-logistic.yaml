@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-clf-logistic.py in Turkish.
+'malignant': 'kötü huylu'
+'benign': 'iyi huylu'
+'14 beyond': '14 dışarıda'

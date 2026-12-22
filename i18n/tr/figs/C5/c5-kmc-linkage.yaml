@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-kmc-linkage.py in Turkish.
+'(a)~single linkage, ARI = 1': '(a)~tek bağlantı, ARI = 1'
+'(b)~complete linkage, ARI = 0.206': '(b)~tam bağlantı, ARI = 0.206'
+'(c)~Ward linkage, ARI = 0.298': '(c)~Ward bağlantısı, ARI = 0.298'

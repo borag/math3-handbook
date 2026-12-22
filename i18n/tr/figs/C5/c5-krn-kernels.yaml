@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-krn-kernels.py in Turkish.
+'(a)~linear, $xy$': '(a)~doğrusal, $xy$'
+'(b)~polynomial, $(1 + xy)^2$': '(b)~polinom, $(1 + xy)^2$'
+'(c)~Gaussian, $e^{-(x - y)^2 / 2}$': '(c)~Gauss, $e^{-(x - y)^2 / 2}$'

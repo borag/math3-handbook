@@ -1,0 +1,12 @@
+# The labels of figs/C5/c5-rgl-opening.py in Turkish.
+'fixed acidity': 'sabit asitlik'
+'volatile acidity': 'uçucu asitlik'
+'citric acid': 'sitrik asit'
+'residual sugar': 'kalıntı şeker'
+'chlorides': 'klorürler'
+'free sulfur dioxide': 'serbest kükürt dioksit'
+'total sulfur dioxide': 'toplam kükürt dioksit'
+'density': 'yoğunluk'
+'pH': 'pH'
+'sulphates': 'sülfatlar'
+'alcohol': 'alkol'

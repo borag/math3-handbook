@@ -1,0 +1,4 @@
+# The labels of figs/C5/c5-msel-pitfall.py in Turkish.
+'$\text{CV error}$': '$\text{CV hatası}$'
+'selection inside the folds': 'seçim katların içinde'
+'selection outside the folds': 'seçim katların dışında'
