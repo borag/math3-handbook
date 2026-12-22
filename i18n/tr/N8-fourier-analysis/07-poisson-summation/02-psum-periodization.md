@@ -1,7 +1,7 @@
 ---
 title: "Periyodikleştirme"
 source: content/N8-fourier-analysis/07-poisson-summation/02-psum-periodization.md
-source_hash: "5d2197c8"
+source_hash: "9256ebef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $f = \mathbf{1}_{[0, 1)}$ kutusu için her yerde $f_{\mathrm{per}} = 1$'dir: her
 $f(x) = \frac1\sigma e^{-\pi x^2/\sigma^2}$ Gauss fonksiyonu (kesikli çizgi) ve periyodikleştirmesi (düz çizgi). (a) $\sigma = 0.2$: ötelenmiş kopyalar neredeyse hiç örtüşmez ve $f_{\mathrm{per}}$, yüksekliği $5$ olan ayrı tümseklerin bir sırasıdır. (b) $\sigma = 1$: kopyalar örtüşür ve $f_{\mathrm{per}}$, $0.9136$ ile $1.0864$ arasında kalır.
 :::
 
-::: proposition prop:psum-periodization-coefficients (Bir periyodikleştirmenin katsayıları)
+::: proposition prop:psum-periodization-coefficients (Bir periyodikleştirmenin katsayıları) {lean="none: Mathlib has Poisson summation for Schwartz functions but no periodization of an L1 function"}
 $f \in L^1(\mathbb{R})$ olsun.
 
 1. @eq:psum-periodization serisi hemen her $x$ için mutlak yakınsar ve $\int_0^1 |f_{\mathrm{per}}| \le \lVert f \rVert_1$ olur.
@@ -51,7 +51,7 @@ Madde 3. $0 \le x \le 1$ için $|x + n| \ge |n| - 1$, dolayısıyla $n \ne 0$ i�
 
 Kısım 4.6, [[heat-kernel-circle|çember üzerinde ısı çekirdeğini]] $H_t(\theta) = \sum_n e^{-n^2 t} e^{in\theta}$ Fourier serisiyle tanımladı. Seri $H_t > 0$ olduğunu göstermez ve oradaki ispat ısı denkleminden geçti. Periyodikleştirme bunu hemen gösterir.
 
-::: proposition prop:psum-heat-positive (Gauss fonksiyonlarının toplamı olarak ısı çekirdeği)
+::: proposition prop:psum-heat-positive (Gauss fonksiyonlarının toplamı olarak ısı çekirdeği) {lean="none: Mathlib has no heat kernel on the circle"}
 $t > 0$ ve her gerçek $\theta$ için şu geçerlidir:
 $$ H_t(\theta) = \sqrt{\frac{\pi}{t}} \, \sum_{k \in \mathbb{Z}} e^{-(\theta - 2\pi k)^2/(4t)} . $$ {#eq:psum-heat}
 Özel olarak $H_t(\theta) > 0$'dır.

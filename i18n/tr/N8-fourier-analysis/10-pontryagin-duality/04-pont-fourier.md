@@ -1,7 +1,7 @@
 ---
 title: "Bir grup üzerinde Fourier dönüşümü"
 source: content/N8-fourier-analysis/10-pontryagin-duality/04-pont-fourier.md
-source_hash: "86730f14"
+source_hash: "705c3813"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bu, $\mathbb{T}$ üzerindeki $e_n$ ortonormal sistemini ve @thm:fagr-orthogonali
 
 ## Çarpımlar
 
-::: proposition prop:pont-dual-product (Bir çarpımın duali)
+::: proposition prop:pont-dual-product (Bir çarpımın duali) {lean="none: Mathlib has no dual of a product of locally compact abelian groups"}
 $G$ ve $H$ LCA grupları olsun. $\chi \in \hat G$ ve $\psi \in \hat H$ için $(\chi \otimes \psi)(x, y) = \chi(x) \psi(y)$ olsun. O zaman $(\chi, \psi) \mapsto \chi \otimes \psi$, topolojik grupların bir $\hat G \times \hat H \cong \widehat{G \times H}$ izomorfizmasıdır.
 :::
 

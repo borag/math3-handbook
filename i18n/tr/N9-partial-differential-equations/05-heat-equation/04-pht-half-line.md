@@ -1,7 +1,7 @@
 ---
 title: "Yarı doğru"
 source: content/N9-partial-differential-equations/05-heat-equation/04-pht-half-line.md
-source_hash: "6b08017d"
+source_hash: "42dc2584"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Uzun bir çubuk $x > 0$ boyunca uzanıyor; başlangıcı $g$'dir ve $x = 0$ ucu $0$ sıcaklığında tutuluyor. $g$'yi, tek fonksiyon olacak biçimde, yani $g(-y) = -g(y)$ ile, bütün doğruya genişletin. O zaman $y > 0$'daki her sıcak damla için $-y$'de bir soğuk damla, onun yansıması vardır ve $x = 0$'da etkileri birbirini götürür.
 
-::: proposition prop:pht-half-line (Sabit sıcaklıkta bir duvar)
+::: proposition prop:pht-half-line (Sabit sıcaklıkta bir duvar) {lean="none: needs the solution of the Cauchy problem for the heat equation with odd extension, which Mathlib does not have"}
 $g$, $(0, \infty)$ üzerinde sınırlı ve ölçülebilir olsun ve $x \ge 0$ ve $t > 0$ için şunu alın:
 $$ u(x, t) = \int_0^\infty \big( K_t(x - y) - K_t(x + y) \big) g(y) \, dy . $$ {#eq:pht-half-line}
 O zaman $u$, $[0, \infty) \times (0, \infty)$ üzerinde süreklidir ve $u(0, t) = 0$'dır. $(0, \infty) \times (0, \infty)$ üzerinde pürüzsüzdür ve orada $u_t = u_{xx}$ denklemini çözer. $g$, $x_0 > 0$'da sürekli ise $(x, t) \to (x_0, 0)$ iken $u(x, t) \to g(x_0)$ olur. $g = 1$ için şu geçerlidir:

@@ -1,7 +1,7 @@
 ---
 title: "Fejér teoremi"
 source: content/N8-fourier-analysis/02-convergence-summability/05-fejr-fejer.md
-source_hash: "37ec82d4"
+source_hash: "4d122878"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $N \ge 0$ için şu fonksiyona **Fejér çekirdeği** (Fejér kernel) denir:
 $$ F_N(t) = \frac{D_0(t) + D_1(t) + \dots + D_N(t)}{N + 1} . $$
 :::
 
-::: proposition prop:fejr-fejer-formula (Fejér çekirdeği)
+::: proposition prop:fejr-fejer-formula (Fejér çekirdeği) {lean="none: Mathlib has no Fejér kernel"}
 $N \ge 0$ olsun.
 
 1. Çember üzerinde integrallenebilir her $f$ için $\sigma_N f = F_N * f$ olur.
@@ -52,7 +52,7 @@ Madde 4. Madde 3, $F_N \ge 0$ olduğunu gösterir; ortalama, madde 2'deki $e^{i0
 
 ## Teorem
 
-::: theorem thm:fejr-fejer (Fejér teoremi)
+::: theorem thm:fejr-fejer (Fejér teoremi) {lean="none: Mathlib has no Fejér kernel and no Cesàro means of Fourier series"}
 $f$ çember üzerinde integrallenebilir olsun.
 
 1. $f$ sürekliyse $\sigma_N f \to f$ yakınsaması çember üzerinde düzgündür.
@@ -84,7 +84,7 @@ N7, Kısım 5.2 madde 1'i Banach-Steinhaus teoremiyle ispatladı. $C(\mathbb{T})
 
 @prop:fejr-fejer-formula önermesinin 4. maddesi gereğince $F_N$ en çok $N + 1$'dir ve $t^{-2}$ gibi azalır; bu, N6'daki çekirdeklerin biçimidir. $f$'yi $[-\pi, \pi)$'den $\mathbb{R}$ üzerinde periyodik bir fonksiyona genişletin; bu fonksiyon yerel integrallenebilirdir. Bir $\theta$ noktası, @def:ldiff-lebesgue-point tanımının anlamında bu genişlemenin bir Lebesgue noktasıysa $f$'nin bir Lebesgue noktasıdır.
 
-::: corollary cor:fejr-lebesgue-points (Lebesgue noktalarında yakınsaklık)
+::: corollary cor:fejr-lebesgue-points (Lebesgue noktalarında yakınsaklık) {lean="none: Mathlib has Lebesgue points but no Fejér means of Fourier series"}
 $f \in L^1(\mathbb{T})$ olsun. $f$'nin her $\theta$ Lebesgue noktasında $\sigma_N f(\theta) \to f(\theta)$ olur. Demek ki hemen her yerde $\sigma_N f \to f$ olur.
 :::
 

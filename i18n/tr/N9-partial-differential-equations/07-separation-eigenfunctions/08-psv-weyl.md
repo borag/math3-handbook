@@ -1,14 +1,14 @@
 ---
 title: "Weyl yasası"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/08-psv-weyl.md
-source_hash: "757acf19"
+source_hash: "35439c89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $U$'nun kaç özdeğeri en çok $\lambda$'dır? $L$ uzunluğundaki bir tel için bunlardan yaklaşık $\frac{L\sqrt\lambda}{\pi}$ tane vardır (@eq:strm-weyl). Daha yüksek boyutlarda genel olarak $\lambda_k$'ler için bir formül yoktur, ama sayımın basit bir limiti vardır. Bu limit $U$'nun hacmini görür, başka hiçbir şeyi görmez. Sayımın kafes noktalarının bir sayımı olduğu bir küple başlıyoruz.
 
-::: lemma lem:psv-cube (Bir küp üzerinde sayma)
+::: lemma lem:psv-cube (Bir küp üzerinde sayma) {lean="none: Mathlib has no comparison of the number of lattice points in a ball with its volume"}
 $a, \lambda > 0$ ve $R = \frac{a\sqrt\lambda}{\pi}$ olsun. $N_0$, bütün $m_i \ge 1$ ve $|m| \le R$ olan $m \in \mathbb{Z}^n$'lerin sayısı, $N_1$ ise bütün $m_i \ge 0$ ve $|m| \le R$ olanların sayısı olsun. O zaman $N_0$, kenarı $a$ olan bir açık küpün $N(\lambda)$ fonksiyonudur ve şu geçerlidir:
 $$ \frac{\omega_n}{2^n} \max(R - \sqrt n, 0)^n \le N_0 \le \frac{\omega_n}{2^n} R^n \le N_1 \le \frac{\omega_n}{2^n} (R + \sqrt n)^n . $$ {#eq:psv-cube}
 :::
@@ -19,7 +19,7 @@ Küpün özdeğerleri, $m_i \ge 1$ ile $\frac{\pi^2}{a^2} |m|^2$'dir (@eq:psv-bo
 $N_0$ için $m$'ye, $0$'a en uzak köşesi $m$ olan birim küpü bağlayın. Bu küpler üst üste binmez; $O$'nun ve $R$ yarıçaplı yuvarın içindedirler. $|y| \le R - \sqrt n$ ve bütün $y_i > 0$ olan her $y \in O$'yu örterler, çünkü yukarı yuvarlama $y$'yi en çok $\sqrt n$ kadar kaydırır. $N_1$ için $m$'ye, $0$'a en yakın köşesi $m$ olan birim küpü bağlayın. Bu küpler, aşağı yuvarlama gereğince, $R$ yarıçaplı yuvarın $O$'daki parçasını örter. $O$'nun ve $R + \sqrt n$ yarıçaplı yuvarın içindedirler.
 :::
 
-::: theorem thm:psv-weyl (Weyl yasası)
+::: theorem thm:psv-weyl (Weyl yasası) {lean="none: Mathlib has no Weyl law for the Dirichlet eigenvalues"}
 $U \subset \mathbb{R}^n$ sınırlı, açık ve boş olmayan bir küme ve $\partial U$ sıfır ölçülü bir küme olsun. O zaman şu geçerlidir:
 $$ \lim_{\lambda \to \infty} \frac{N(\lambda)}{\lambda^{n/2}} = \frac{\omega_n |U|}{(2\pi)^n} . $$ {#eq:psv-weyl}
 :::

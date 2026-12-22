@@ -1,7 +1,7 @@
 ---
 title: "Hermite fonksiyonları"
 source: content/N8-fourier-analysis/06-plancherel/04-plch-hermite.md
-source_hash: "62ad2e96"
+source_hash: "013ce67d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \lVert h_n \rVert_2^2 = 2^{n - 1/2} \, n! , \qquad e_n = \frac{h_n}{\lVert h_
 Özvektör özelliği, indisi yükselten bir operatörden gelir. $g \in \mathcal{S}(\mathbb{R})$ için $C g(x) = x g(x) - \frac{1}{2\pi} g'(x)$ olsun. @prop:ftr-derivative önermesindeki türev ve moment kuralları gereğince $g'$'nün dönüşümü $2\pi i \xi \hat g$, $x g$'nin dönüşümü $\frac{i}{2\pi} \hat g'$'dür. Demek ki şu geçerlidir:
 $$ \widehat{C g}(\xi) = \frac{i}{2\pi} \hat g'(\xi) - i \xi \hat g(\xi) = -i \, C \hat g(\xi) . $$ {#eq:plch-ladder}
 
-::: proposition prop:plch-hermite-transform (Hermite fonksiyonlarının dönüşümleri)
+::: proposition prop:plch-hermite-transform (Hermite fonksiyonlarının dönüşümleri) {lean="none: Mathlib has no Hermite functions"}
 Her $n \ge 0$ için $\hat h_n = (-i)^n h_n$ olur.
 :::
 
@@ -55,7 +55,7 @@ $$ \hat h_{n+1} = \sqrt{2\pi} \, \widehat{C h_n} = -i \sqrt{2\pi} \, C \hat h_n 
 $[-3, 3]$ üzerinde normalleştirilmiş $e_0, \dots, e_4$ Hermite fonksiyonları. $e_n$ fonksiyonunun $n$ sıfırı vardır ve paritesi $n$'ninkidir. Çift olanlar $0$'da $1.1892$, $-0.8409$ ve $0.7282$ değerlerini alır.
 :::
 
-::: theorem thm:plch-hermite-basis (Hermite tabanı)
+::: theorem thm:plch-hermite-basis (Hermite tabanı) {lean="none: Mathlib has no Hermite functions and no Hermite basis of L2 of the line"}
 $e_0, e_1, e_2, \dots$ fonksiyonları $L^2(\mathbb{R})$'nin bir [[complete-orthonormal-system|tam ortonormal sistemini]] oluşturur.
 :::
 
@@ -67,7 +67,7 @@ $$ \int |f(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx \le \lVert f \rVert_2 \Big( \in
 Demek ki baskın yakınsaklık, serinin terim terim integralini almamıza izin verir ve $\hat \varphi(\xi) = \sum_k \frac{(-2\pi i \xi)^k}{k!} \int x^k \varphi(x) \, dx = 0$ olur. $\varphi$ fonksiyonu integrallenebilirdir, dolayısıyla @cor:ftr-injective gereğince hemen her yerde $\varphi = 0$'dır. Demek ki hemen her yerde $f = 0$'dır ve sistem @def:hilb-complete-system gereğince tamdır.
 :::
 
-::: corollary cor:plch-eigenvalues (Dönüşüm köşegendir)
+::: corollary cor:plch-eigenvalues (Dönüşüm köşegendir) {lean="none: Mathlib has no Hermite basis and no spectral decomposition of the transform"}
 $f \in L^2(\mathbb{R})$ için şu geçerlidir:
 $$ \mathcal{F} f = \sum_{n=0}^{\infty} (-i)^n \langle e_n, f \rangle \, e_n . $$
 $\mathcal{F}$'nin özdeğerleri $1, -i, -1, i$'dir (@fig:plch-eigenvalues). $(-i)^k$'nin özuzayı, $n \equiv k \pmod 4$ olan $e_n$'lerin kapalı germesidir ve $L^2(\mathbb{R})$ bu dört özuzayın ortogonal toplamıdır. Ayrıca $\mathcal{F}^4 = I$ ve $\mathcal{F}^2 f(x) = f(-x)$ olur.

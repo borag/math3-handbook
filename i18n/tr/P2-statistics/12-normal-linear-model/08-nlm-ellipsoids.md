@@ -1,7 +1,7 @@
 ---
 title: Güven elipsoitleri
 source: content/P2-statistics/12-normal-linear-model/08-nlm-ellipsoids.md
-source_hash: "1870c168"
+source_hash: "45f06034"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Her katsayı için bir [[confidence-interval|güven aralığı]], her seferinde 
 Normal doğrusal modelde şu kümeye $\boldsymbol{\beta}$ için $1 - \alpha$ düzeyindeki **güven elipsoidi** (confidence ellipsoid) denir:
 $$ E_\alpha = \big\{\mathbf{b} \in \mathbb{R}^p : (\hat{\boldsymbol{\beta}} - \mathbf{b})^{\mathsf T}X^{\mathsf T}X(\hat{\boldsymbol{\beta}} - \mathbf{b}) \le p\,s^2F_{p, n-p, \alpha}\big\} . $$ {#eq:nlm-ellipsoid}
 $q$ tane bağımsız $C\boldsymbol{\beta}$ bileşimi için elipsoit, $M = CGC^{\mathsf T}$ olmak üzere $\{\mathbf{d} \in \mathbb{R}^q : (C\hat{\boldsymbol{\beta}} - \mathbf{d})^{\mathsf T}M^{-1}(C\hat{\boldsymbol{\beta}} - \mathbf{d}) \le q\,s^2F_{q, n-p, \alpha}\}$ kümesidir.
+:::
+
+::: lean def:nlm-confidence-ellipsoid
 :::
 
 ::: proposition prop:nlm-ellipsoid (Elipsoidin kapsaması doğrudur)

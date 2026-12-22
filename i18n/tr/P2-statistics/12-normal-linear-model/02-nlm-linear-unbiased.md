@@ -1,7 +1,7 @@
 ---
 title: Doğrusal yansız kestiriciler
 source: content/P2-statistics/12-normal-linear-model/02-nlm-linear-unbiased.md
-source_hash: "70907fcb"
+source_hash: "0c88339c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Bu kısımda ve bir sonrakinde, @def:nlm-normal-linear-model tanımının yalnı
 $\theta = \mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ için bir kestirici, sabit bir $\mathbf{c} \in \mathbb{R}^n$ vektörüyle $\mathbf{c}^{\mathsf T}\mathbf{Y}$ biçiminde yazılabiliyorsa doğrusaldır. Buna ek olarak her $\boldsymbol{\beta} \in \mathbb{R}^p$ için $E\,\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ ise bu kestiriciye **doğrusal yansız kestirici** (linear unbiased estimator) denir.
 :::
 
+::: lean def:nlm-linear-unbiased
+:::
+
 Ortalama $E\,\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{c}^{\mathsf T}X\boldsymbol{\beta}$'dır. Bu ortalama, her $\boldsymbol{\beta}$ için $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$'ya ancak ve ancak iki doğrusal fonksiyon çakışırsa eşittir, yani şu eşitlik sağlanırsa:
 $$ X^{\mathsf T}\mathbf{c} = \mathbf{a} . $$ {#eq:nlm-unbiased}
 Varyans $\operatorname{Var}\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{c}^{\mathsf T}(\sigma^2 I_n)\mathbf{c} = \sigma^2\lVert \mathbf{c} \rVert^2$'dir. Demek ki doğrusal yansız kestiricileri karşılaştırmak bir geometri problemidir: @eq:nlm-unbiased koşulunu sağlayan $\mathbf{c}$ vektörleri arasında en kısa olanı bulun.
 
 ::: definition def:nlm-blue (En iyi doğrusal yansız kestirici)
 $\mathbf{c}_*^{\mathsf T}\mathbf{Y}$, $\theta$'nın bir doğrusal yansız kestiricisi olsun. $\theta$'nın her $\mathbf{c}^{\mathsf T}\mathbf{Y}$ doğrusal yansız kestiricisi için ve $\boldsymbol{\beta}$ ile $\sigma^2$'nin her değerinde $\operatorname{Var}\mathbf{c}_*^{\mathsf T}\mathbf{Y} \le \operatorname{Var}\mathbf{c}^{\mathsf T}\mathbf{Y}$ ise bu kestiriciye **en iyi doğrusal yansız kestirici** (best linear unbiased estimator) denir.
+:::
+
+::: lean def:nlm-blue
 :::
 
 Kısa adı BLUE'dur. Sınıftaki bütün kestiriciler yansız olduğu için en küçük varyans, sınıftaki en küçük [[mean-squared-error|hata kareler ortalaması]] da olur.
@@ -46,6 +52,9 @@ $X$'in rankı $p$ olduğunda her $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ doğ
 Bir $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ doğrusal fonksiyonunun en az bir doğrusal yansız kestiricisi varsa bu fonksiyona **kestirilebilir fonksiyon** (estimable function) denir.
 :::
 
+::: lean def:nlm-estimable
+:::
+
 ::: proposition prop:nlm-estimable (Hangi fonksiyonlar kestirilebilir)
 $X$, herhangi bir ranka sahip $n \times p$ boyutlu bir matris olsun.
 
@@ -56,6 +65,9 @@ $X$, herhangi bir ranka sahip $n \times p$ boyutlu bir matris olsun.
 ::: proof
 1. @eq:nlm-unbiased gereğince yansız bir $\mathbf{c}$ ancak ve ancak bir $\mathbf{c}$ için $\mathbf{a} = X^{\mathsf T}\mathbf{c}$ ise vardır, yani $\mathbf{a}$, $X$'in satırlarının bir bileşimi ise.
 2. $\mathbf{a} = X^{\mathsf T}\mathbf{c}$ yazın. O zaman $\mathbf{a}^{\mathsf T}\mathbf{b} = \mathbf{c}^{\mathsf T}X\mathbf{b}$ olur. Normal denklemlerin her $\mathbf{b}$ çözümü aynı $X\mathbf{b}$ vektörünü verir; bu vektör $\mathbf{y}$'nin sütun uzayına ortogonal izdüşümüdür (@prop:lsq-projection). Bu yüzden $\mathbf{a}^{\mathsf T}\mathbf{b}$, $\mathbf{b}$'nin seçimine bağlı değildir.
+:::
+
+::: lean prop:nlm-estimable
 :::
 
 ::: example ex:nlm-two-groups (Katsayısı fazla iki grup)

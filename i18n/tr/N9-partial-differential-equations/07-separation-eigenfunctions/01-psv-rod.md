@@ -1,7 +1,7 @@
 ---
 title: "Çubuk ve tel"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/01-psv-rod.md
-source_hash: "8ae2210c"
+source_hash: "4b85af8a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Sol taraf $x$'e, sağ taraf $t$'ye bağlı değildir, dolayısıyla ikisi de ayn
 $$ \lambda = \Big( \frac{k\pi}{L} \Big)^2 , \qquad X(x) = \sin \frac{k\pi x}{L} , \qquad k = 1, 2, 3, \dots , $$ {#eq:psv-rod-modes}
 ayrıca $T = e^{-\lambda t}$'dir.
 
-::: definition def:psv-separation (Değişkenlerine ayırma)
+::: definition def:psv-separation (Değişkenlerine ayırma) {lean="none: an informal description of a method, not a definition to state"}
 Homojen sınır koşullarıyla verilen doğrusal bir denklem için **değişkenlerine ayırma** (separation of variables) yönteminin iki parçası vardır. Önce, daha az değişkenli fonksiyonların çarpımı olan bütün çözümleri bulun. Sonra genel bir çözümü bu çarpımların sonlu ya da sonsuz bir toplamı olarak yazın.
 :::
 
@@ -33,7 +33,7 @@ $g$'nin sinüs katsayıları ve çarpımların serisi şunlardır:
 $$ b_k = \frac2L \int_0^L g(x) \sin \frac{k\pi x}{L} \, dx , \qquad u(x, t) = \sum_{k=1}^\infty b_k \, e^{-(k\pi/L)^2 t} \sin \frac{k\pi x}{L} \quad (t > 0) . $$ {#eq:psv-rod-series}
 $t = 0$'da bir güçlük vardır. Sürekli bir fonksiyonun $\sum_k b_k \sin \frac{k\pi x}{L}$ serisi her noktada yakınsamak zorunda değildir. Demek ki formülde $t = 0$ koyamayız. Maksimum ilkesi yardım eder.
 
-::: theorem thm:psv-rod (Bir çubukta ısı)
+::: theorem thm:psv-rod (Bir çubukta ısı) {lean="none: Mathlib has no solution of the heat equation on an interval by a Fourier sine series with differentiation term by term"}
 $g$, $[0, L]$ üzerinde $g(0) = g(L) = 0$ ile sürekli olsun ve $u$, $t > 0$ için @eq:psv-rod-series ile, $t = 0$ için $u(x, 0) = g(x)$ ile verilsin.
 
 1. $u$ fonksiyonunun $[0, L] \times (0, \infty)$ üzerinde her mertebeden sürekli türevleri vardır. Bunlar terim terim alınabilir ve $u_t = u_{xx}$'tir. Ayrıca $x = 0$ ve $x = L$ için $u = 0$'dır.
@@ -69,7 +69,7 @@ $L$ uzunluğundaki bir tel iki ucundan sabitlenmiştir. $g$ konumuyla ve $h$ hı
 $$ u_{tt} = c^2 u_{xx} , \qquad u(0, t) = u(L, t) = 0 , \qquad u(x, 0) = g(x) , \quad u_t(x, 0) = h(x) . $$ {#eq:psv-string}
 Burada büyük $k$ için terimleri küçülten hiçbir çarpan yoktur, dolayısıyla pürüzsüzlük verilerden gelmelidir.
 
-::: proposition prop:psv-string (Verileri pürüzsüz olan tel)
+::: proposition prop:psv-string (Verileri pürüzsüz olan tel) {lean="none: Mathlib has no solution of the wave equation on an interval by a Fourier sine series with differentiation term by term"}
 $[0, L]$ üzerinde $g$, $C^2$ sınıfından ve $h$, $C^1$ sınıfından olsun; $x = 0$ ve $x = L$'de $g = g'' = h = 0$ köşe koşulları sağlansın. $a_k$ ve $b_k$, $g$ ve $h$'nin sinüs katsayıları, $\omega_k = \frac{ck\pi}{L}$ olsun. O zaman
 $$ u(x, t) = \sum_{k=1}^\infty \Big( a_k \cos \omega_k t + \frac{b_k}{\omega_k} \sin \omega_k t \Big) \sin \frac{k\pi x}{L} $$ {#eq:psv-string-series}
 serisi $[0, L] \times \mathbb{R}$ üzerinde mutlak ve düzgün yakınsar, orada $C^2$ sınıfındandır ve @eq:psv-string problemini çözer.

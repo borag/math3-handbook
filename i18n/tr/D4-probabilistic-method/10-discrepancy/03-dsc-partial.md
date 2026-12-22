@@ -1,7 +1,7 @@
 ---
 title: "Kısmi boyama lemması"
 source: content/D4-probabilistic-method/10-discrepancy/03-dsc-partial.md
-source_hash: "7cceb562"
+source_hash: "0a8efebb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Rastgele bir boyamanın bazı toplamları büyüktür, çünkü her noktaya ayn�
 
 ::: definition def:dsc-partial-coloring (Kısmi boyama)
 Sonlu bir $X$ kümesinin bir $y \colon X \to \{-1, 0, 1\}$ fonksiyonuna **kısmi boyama** (partial coloring) denir. $y(j) \ne 0$ olan $j$ noktaları boyalıdır, $y(j) = 0$ olan noktalar boyalı değildir. $S \subseteq X$ için $y(S) = \sum_{j \in S} y(j)$ olsun.
+:::
+
+::: lean def:dsc-partial-coloring
 :::
 
 Bir boyama, hiç sıfırı olmayan bir kısmi boyamadır. İki $\chi_1$ ve $\chi_2$ boyaması şu kısmi boyamayı verir:
@@ -63,6 +66,9 @@ $$ \sum_{0 \le i \le \alpha n} \binom{n}{i} \le 2^{h(\alpha) n} . $$
 $x = \alpha/(1 - \alpha)$ olsun. O zaman $0 < x \le 1$'dir, dolayısıyla her $i \le \alpha n$ için $x^{i - \alpha n} \ge 1$'dir. Böylece
 $$ \sum_{0 \le i \le \alpha n} \binom{n}{i} \le \sum_{i=0}^{n} \binom{n}{i} x^{i - \alpha n} = x^{-\alpha n} (1 + x)^n . $$
 Burada $1 + x = 1/(1 - \alpha)$ ve $x^{-\alpha n} = \alpha^{-\alpha n} (1 - \alpha)^{\alpha n}$'dir. Dolayısıyla sağ taraf $\alpha^{-\alpha n} (1 - \alpha)^{-(1 - \alpha) n} = 2^{h(\alpha) n}$'dir.
+:::
+
+::: lean prop:dsc-binomial-sum
 :::
 
 $\sum_{i \le \alpha n} \binom{n}{i}$ sayısı, $\{-1, 1\}^n$ Hamming küpünün, verilen bir noktaya uzaklığı en çok $\alpha n$ olan noktalarını sayar. $\alpha = 1/10$ için üç basamağa kadar $h(0.1) = 0.469$ buluruz. Dolayısıyla verilen bir boyamaya uzaklığı en çok $n/10$ olan $2^{0.469 n}$'den az boyama vardır. @fig:dsc-binomial, $h$'yi kesin toplamlarla karşılaştırıyor.

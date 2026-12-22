@@ -1,7 +1,7 @@
 ---
 title: "Poisson toplama formülü"
 source: content/N8-fourier-analysis/07-poisson-summation/03-psum-formula.md
-source_hash: "12e97d3f"
+source_hash: "53d16418"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $f \in \mathcal{S}(\mathbb{R})$ ise @thm:ftr-schwartz-invariant gereğince $\hat
 
 @eq:psum-poisson özdeşliğine **Poisson toplama formülü** (Poisson summation formula) denir. Gauss fonksiyonu durumu, N5'in teta fonksiyonu için ifade ettiği olgudur ve Kısım 7.4 ona geri döner.
 
-::: proposition prop:psum-coth (Kısım 3.4'ten bir toplam)
+::: proposition prop:psum-coth (Kısım 3.4'ten bir toplam) {lean="none: Mathlib has the series of the cotangent but not this sum in terms of coth"}
 $$ \sum_{n \in \mathbb{Z}} \frac{1}{1 + n^2} = \pi \coth \pi = 3.1533481\ldots $$ {#eq:psum-coth}
 Demek ki @thm:ltwo-sobolev-embedding teoremindeki $C_1$ sabiti $s = 1$ için $(\pi \coth \pi)^{1/2} = 1.7757669\ldots$'dur.
 :::
@@ -74,7 +74,7 @@ $L$'yi $(1, 0)$ ve $(\frac12, \frac{\sqrt3}{2})$ gersin, dolayısıyla $\operato
 (a) $L$ altıgen kafesi ve alanı $0.8660$ olan bir hücresi. (b) $L^*$ dual kafesi ve alanı $1.1547$ olan bir hücresi. $L^*$'ın en kısa vektörleri $L$'nin sıralarına diktir ve $1.1547$ olan uzunlukları, sıralar arasındaki $0.8660$ uzaklığının çarpmaya göre tersidir.
 :::
 
-::: theorem thm:psum-lattice (Bir kafes için Poisson toplama formülü)
+::: theorem thm:psum-lattice (Bir kafes için Poisson toplama formülü) {lean="none: Mathlib has Poisson summation on the line only, not for a lattice in Rn"}
 $L$, $\mathbb{R}^n$'de bir kafes olsun. $f$, $\mathbb{R}^n$ üzerinde sürekli olsun ve bazı $C, \delta > 0$ sayıları için $|f(x)| \le C (1 + |x|)^{-n-\delta}$ ve $|\hat f(\xi)| \le C (1 + |\xi|)^{-n-\delta}$ olsun. O zaman her $x \in \mathbb{R}^n$ için
 $$ \sum_{v \in L} f(x + v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \hat f(w) \, e^{2\pi i w \cdot x} , $$ {#eq:psum-lattice}
 olur ve iki seri de mutlak yakınsar. Bu, her $f \in \mathcal{S}(\mathbb{R}^n)$ için geçerlidir.

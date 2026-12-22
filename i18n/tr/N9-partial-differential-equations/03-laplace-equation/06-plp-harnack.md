@@ -1,7 +1,7 @@
 ---
 title: "Harnack eşitsizliği"
 source: content/N9-partial-differential-equations/03-laplace-equation/06-plp-harnack.md
-source_hash: "f98753e2"
+source_hash: "27d00710"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Değerleri $u \ge 0$ olan bir harmonik fonksiyon, bir noktada büyük ve yakındaki bir noktada küçük olamaz. Bunun nedeni, ikinci nokta çevresindeki bir yuvarın, birinci nokta çevresindeki bir yuvarı içermesidir.
 
-::: lemma lem:plp-harnack-step (Bir adım)
+::: lemma lem:plp-harnack-step (Bir adım) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 $u \ge 0$, $U$ üzerinde harmonik olsun. $|x - y| \le r$ ve $\bar B(x, 2r) \subseteq U$ olsun. O zaman $u(y) \le 2^n u(x)$'tir.
 :::
 
@@ -21,7 +21,7 @@ $$ u(y) = \frac{1}{\omega_n r^n} \int_{B(y, r)} u \, d\xi \le \frac{1}{\omega_n 
 
 ## Kompakt kümeler
 
-::: theorem thm:plp-harnack (Harnack eşitsizliği)
+::: theorem thm:plp-harnack (Harnack eşitsizliği) {lean="none: Mathlib has no Harnack inequality"}
 $U$ açık ve bağlantılı olsun; $K \subset U$ kompakt ve boştan farklı olsun. Yalnızca $n$, $U$ ve $K$'ye bağlı olan öyle bir $C$ sabiti vardır ki,
 $$ \max_K u \le C \min_K u $$ {#eq:plp-harnack}
 eşitsizliği, $U$ üzerinde $u \ge 0$ olan her $u$ harmonik fonksiyonu için geçerlidir.
@@ -63,7 +63,7 @@ Düzlemde sınırlar $\frac{R - \rho}{R + \rho}$ ve $\frac{R + \rho}{R - \rho}$'
 
 ## Monoton diziler
 
-::: corollary cor:plp-harnack-principle (Harnack ilkesi)
+::: corollary cor:plp-harnack-principle (Harnack ilkesi) {lean="none: Mathlib has no Harnack inequality and no Harnack principle"}
 $U$ açık ve bağlantılı olsun; $u_1 \le u_2 \le \dots$, $U$ üzerinde harmonik fonksiyonlar olsun. $u_k(x_0)$ sayıları bir $x_0 \in U$ noktası için sınırlıysa $u_k$, $U$'nun her kompakt alt kümesi üzerinde bir harmonik fonksiyona düzgün yakınsar. Değilse $U$'nun her kompakt alt kümesi üzerinde düzgün olarak $u_k \to \infty$ olur.
 :::
 

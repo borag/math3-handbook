@@ -1,7 +1,7 @@
 ---
 title: "Kalan sınıfı cisimleri ve lifler"
 source: content/A7-commutative-algebra/02-localization/07-lclz-fibres.md
-source_hash: "987ca29f"
+source_hash: "a97b8bfa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Bir spektrumun her noktasına bir cisim bağlıdır. $\mathbb{Z}$ için $(p)$ no
 $\mathfrak{p}$, $A$'nın bir asalı olsun. $\mathfrak{p}$ için **asal idealin kalan sınıfı cismi** (residue field of a prime ideal), $A_{\mathfrak{p}}$ yerel halkasının kalan sınıfı cismi olan $k(\mathfrak{p}) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$ cismidir.
 :::
 
+::: lean def:lclz-residue-field
+:::
+
 @eq:lclz-quotient gereğince $k(\mathfrak{p}) \cong (A/\mathfrak{p})_{\mathfrak{p}}$'dir; bu, $A/\mathfrak{p}$ tamlık bölgesinin $A \setminus \mathfrak{p}$'nin görüntüsünde yerelleştirmesidir. Bu görüntü $A/\mathfrak{p}$'nin sıfırdan farklı bütün elemanlarının kümesidir, dolayısıyla $k(\mathfrak{p})$, $A/\mathfrak{p}$'nin kesirler cismidir. Bir $\mathfrak{m}$ maksimal ideali için $A/\mathfrak{m}$ tamlık bölgesi zaten bir cisimdir ve $k(\mathfrak{m}) = A/\mathfrak{m}$'dir. $k[x, y]$ için $(x)$ noktasının kalan sınıfı cismi $k(y)$, $(0)$ noktasınınki $k(x, y)$'dir.
 
 ::: definition def:lclz-fibre (Bir halka homomorfizmasının lifi)
 $\varphi : A \to B$ bir halka homomorfizması ve $\mathfrak{p}$, $A$'nın bir asalı olsun. $\varphi$ için $\mathfrak{p}$ üzerindeki **halka homomorfizmasının lifi** (fibre of a ring homomorphism), $B$'nin $\varphi^{-1}(\mathfrak{q}) = \mathfrak{p}$ olan $\mathfrak{q}$ asallarının $(\varphi^*)^{-1}(\mathfrak{p})$ kümesidir.
+:::
+
+::: lean def:lclz-fibre
 :::
 
 ::: theorem thm:lclz-fibre (Lif bir spektrumdur)
@@ -26,6 +32,9 @@ $\varphi : A \to B$ bir halka homomorfizması ve $\mathfrak{p}$, $A$'nın bir as
 $S = A \setminus \mathfrak{p}$ ve $T = \varphi(S)$ diyelim. @sec:lclz-modules kısmı gereğince halka olarak $B \otimes_A A_{\mathfrak{p}} \cong T^{-1}B$'dir. $A_{\mathfrak{p}}$ üzerinde $k(\mathfrak{p}) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$ ile tensör çarpımı almak o zaman şunu verir:
 $$ B \otimes_A k(\mathfrak{p}) \cong T^{-1}B / \mathfrak{p}\, T^{-1}B . $$
 @thm:lclz-prime-correspondence gereğince $T^{-1}B$'nin asalları, $B$'nin $T$ ile kesişmeyen $\mathfrak{q}$ asallarıyla eşleşir. Şimdi $\mathfrak{q}$, ancak ve ancak $\varphi^{-1}(\mathfrak{q})$, $S$ ile kesişmiyorsa, yani $\varphi^{-1}(\mathfrak{q}) \subseteq \mathfrak{p}$ ise $T$ ile kesişmez. @prop:prsp-functorial gereğince bölüm halkasının asalları, $\mathfrak{p}T^{-1}B$'yi içeren $T^{-1}\mathfrak{q}$ asallarıdır. @thm:lclz-prime-correspondence gereğince $T^{-1}\mathfrak{q}$'nun daraltılmışı $\mathfrak{q}$ olduğundan bu, ancak ve ancak $\varphi(\mathfrak{p}) \subseteq \mathfrak{q}$ ise, yani $\mathfrak{p} \subseteq \varphi^{-1}(\mathfrak{q})$ ise olur. İki koşul birlikte $\varphi^{-1}(\mathfrak{q}) = \mathfrak{p}$ der.
+:::
+
+::: lean thm:lclz-fibre
 :::
 
 Bir $B = A[x]/(g)$ bölüm halkası için lif halkası $k(\mathfrak{p})[x]/(\bar g)$'dir. $\mathbb{Z} \to \mathbb{Z}[i] = \mathbb{Z}[x]/(x^2 + 1)$ ve bir $p$ asalı için lif halkası $\mathbb{F}_p[x]/(x^2 + 1)$'dir. Üç durum ortaya çıkar (@fig:lclz-gaussian-fibres) ve bunlar @sec:prsp-opening kısmının elle bulduğu noktalardır.

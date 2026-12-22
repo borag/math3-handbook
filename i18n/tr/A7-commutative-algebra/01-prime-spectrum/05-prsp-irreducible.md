@@ -1,7 +1,7 @@
 ---
 title: "İndirgenemez kümeler ve jenerik noktalar"
 source: content/A7-commutative-algebra/01-prime-spectrum/05-prsp-irreducible.md
-source_hash: "12cefef5"
+source_hash: "937a69d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $A = k[x, y]/(xy)$, yani iki eksenin halkası olsun. Spektrumu $V(\bar{x})$ ve $
 
 ::: definition def:prsp-irreducible (İndirgenemez uzay ve indirgenemez bileşen)
 Bir $X$ topolojik uzayı boş değilse ve $X$, her ikisi de $X$'ten farklı olan iki kapalı alt kümenin birleşimi değilse $X$'e **indirgenemez topolojik uzay** (irreducible topological space) denir. $X$'in bir alt kümesi, alt küme topolojisiyle indirgenemez olduğunda indirgenemezdir. $X$'in, daha büyük hiçbir indirgenemez alt kümenin içinde yer almayan indirgenemez bir alt kümesine $X$'in bir **indirgenemez bileşen**i (irreducible component) denir.
+:::
+
+::: lean def:prsp-irreducible
 :::
 
 Tümleyenlere geçersek $X$, ancak ve ancak $X \ne \emptyset$ ise ve $X$'in boş olmayan herhangi iki açık kümesi kesişiyorsa indirgenemezdir. O zaman boş olmayan her açık küme yoğundur. Tek bir nokta indirgenemezdir. $\mathbb{R}^2$ düzlemi alışılmış topolojisiyle indirgenemez değildir, çünkü iki küçük disk birbiriyle kesişmez.
@@ -23,6 +26,9 @@ Bütün kısım boyunca iki olgu kullanılır.
 
 ::: definition def:prsp-generic-point (Jenerik nokta)
 $Z$, bir topolojik uzayın kapalı bir alt kümesi olsun. Bir $z \in Z$ noktası için $\{z\}$'nin kapanışı $Z$ ise $z$'ye $Z$'nin bir **jenerik nokta**sı (generic point) denir.
+:::
+
+::: lean def:prsp-generic-point
 :::
 
 Jenerik noktası olan bir küme, 1. olgu gereğince indirgenemezdir. $\mathbb{R}^2$ içinde yalnızca tek noktalı kümelerin jenerik noktası vardır. Bir spektrumda her indirgenemez kapalı kümenin bir jenerik noktası, yalnız bir jenerik noktası vardır.
@@ -39,6 +45,9 @@ Tersine, $Z$ indirgenemez bir kapalı küme olsun ve $P = I(Z)$ diyelim. $Z \neq
 $\mathfrak{q}$, $Z = V(\mathfrak{p})$'nin bir jenerik noktası ise $V(\mathfrak{q}) = V(\mathfrak{p})$'dir. Her ikisi de radikal idealdir, dolayısıyla @thm:prsp-correspondence gereğince $\mathfrak{q} = \mathfrak{p}$'dir. Bu, biricikliği ve $\mathfrak{p} = I(Z)$ eşitliğini ispatlar; birebir eşleme bundan çıkar.
 :::
 
+::: lean thm:prsp-irreducible
+:::
+
 Yani $\operatorname{Spec} A$'nın bir noktası, indirgenemez bir kapalı küme ile aynı şeydir. $\operatorname{Spec}\mathbb{Z}[x]$'in $(p)$ noktası $p$ üzerindeki lifin, $(x^2 + 1)$ noktası eğrinin, $(0)$ ise bütün yüzeyin yerini tutar.
 
 ## Minimal asallar
@@ -53,12 +62,18 @@ $I$, $A$'nın bir ideali ve $\mathfrak{p}$, $I$'yı içeren bir asal olsun. O za
 $\Sigma$, $I \subseteq \mathfrak{q} \subseteq \mathfrak{p}$ olan $\mathfrak{q}$ asallarının, ters kapsamayla sıralanmış kümesi olsun. $\mathfrak{p}$'yi içerir. $(\mathfrak{q}_j)$, $\Sigma$ içinde boş olmayan bir zincir ve $\mathfrak{q} = \bigcap_j \mathfrak{q}_j$ olsun. Bu, $I$'yı içerir ve $1$'i içermez. $ab \in \mathfrak{q}$ ve $a \notin \mathfrak{q}$ olsun; diyelim ki $a \notin \mathfrak{q}_k$. O zaman $b \in \mathfrak{q}_k$'dir, dolayısıyla $b$, her $\mathfrak{q}_j \supseteq \mathfrak{q}_k$'nin içindedir. Her $\mathfrak{q}_j \subseteq \mathfrak{q}_k$, $a$'yı içermez, dolayısıyla $b$'yi içerir. Demek ki $b \in \mathfrak{q}$'dur ve $\mathfrak{q}$ asaldır. $\mathfrak{q}$, zincir için $\Sigma$ içinde bir sınırdır. Zorn lemması gereğince $\Sigma$'nın ters sıralamaya göre bir maksimal elemanı, yani $\mathfrak{p}$'nin içinde $I$ üzerinde minimal bir asal vardır.
 :::
 
+::: lean prop:prsp-minimal-exist
+:::
+
 ::: corollary cor:prsp-minimal-components (Minimal asallar ve indirgenemez bileşenler)
 $\operatorname{Spec} A$'nın indirgenemez bileşenleri, $A$'nın $\mathfrak{p}$ minimal asalları için $V(\mathfrak{p})$ kümeleridir ve bunların jenerik noktaları minimal asallardır. Aynı biçimde $V(I)$'nın indirgenemez bileşenleri, $I$ üzerinde minimal olan $\mathfrak{p}$ asalları için $V(\mathfrak{p})$ kümeleridir.
 :::
 
 ::: proof
 Bileşenler kapalı ve indirgenemezdir, dolayısıyla @thm:prsp-irreducible gereğince her biri bir $\mathfrak{p}$ asalı için $V(\mathfrak{p})$'dir. Ancak ve ancak $\mathfrak{q} \subseteq \mathfrak{p}$ ise $V(\mathfrak{p}) \subseteq V(\mathfrak{q})$ olduğundan, $V(\mathfrak{p})$ kümesi ancak ve ancak $\mathfrak{p}$ minimal ise indirgenemez kapalı kümeler arasında maksimaldir. Her indirgenemez küme, indirgenemez olan kapanışının içindedir. Dolayısıyla maksimal indirgenemez kümeler, maksimal indirgenemez kapalı kümelerdir. $V(I)$ için bunu @prop:prsp-functorial ile $A/I$'ya uygulayın.
+:::
+
+::: lean cor:prsp-minimal-components
 :::
 
 Her asal bir minimal asal içerdiğinden @cor:prsp-radical-primes, $\mathfrak{p}$ minimal asalları üzerinden $\operatorname{nil}(A) = \bigcap \mathfrak{p}$ verir.

@@ -1,7 +1,7 @@
 ---
 title: "Örnekleme teoremi"
 source: content/N8-fourier-analysis/07-poisson-summation/06-psum-sampling.md
-source_hash: "a257f56e"
+source_hash: "13a49d26"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $0$'dan başka hiçbir bant sınırlı fonksiyon, sınırlı bir aralığın dı
 $$ \operatorname{sinc}(u) = \frac{\sin \pi u}{\pi u}, \qquad \operatorname{sinc}(0) = 1 . $$
 Bu fonksiyon $0$'da $1$, öbür her tam sayıda $0$'dır. @ex:ftr-four ve @thm:plch-plancherel gereğince $\operatorname{sinc}$'in $L^2(\mathbb{R})$'deki dönüşümü $\mathbf{1}_{[-1/2, 1/2]}$'dir.
 
-::: theorem thm:psum-sampling (Örnekleme teoremi)
+::: theorem thm:psum-sampling (Örnekleme teoremi) {lean="none: Mathlib has no band-limited functions and no sampling theorem"}
 $f \in L^2(\mathbb{R})$, $[-\frac W2, \frac W2]$'ye bant sınırlı ve sürekli olsun. O zaman şu geçerlidir:
 $$ f(x) = \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) \operatorname{sinc}(Wx - n) \qquad (x \in \mathbb{R}) . $$ {#eq:psum-sampling}
 Seri her $x$'te mutlak yakınsar ve $|n| \le N$ üzerinden kısmi toplamları $f$'ye $\mathbb{R}$ üzerinde düzgün ve $L^2(\mathbb{R})$ içinde yakınsar. Ayrıca şu geçerlidir:
@@ -96,7 +96,7 @@ $W = 1$ ile, logaritmik ölçeklerde, $N$'ye göre, $0.05$ adımlı bir ızgara 
 
 $f$ bant sınırlı olmadığında ya da $W$ fazla küçük olduğunda, örneklerin ne içerdiğini Poisson toplama formülü söyler.
 
-::: corollary cor:psum-aliasing (Frekansların katlanması)
+::: corollary cor:psum-aliasing (Frekansların katlanması) {lean="none: Mathlib has Poisson summation for Schwartz functions but not under the decay hypotheses of the book"}
 $f$, @thm:psum-poisson teoreminin varsayımlarını sağlasın ve $W > 0$ olsun. O zaman her gerçek $\xi$ için şu geçerlidir:
 $$ \sum_{k \in \mathbb{Z}} \hat f(\xi + kW) = \frac1W \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) e^{-2\pi i n\xi/W} . $$ {#eq:psum-folding}
 $Sf(x) = \sum_n f(\frac nW) \operatorname{sinc}(Wx - n)$ örnekleme serisi şunu sağlar:

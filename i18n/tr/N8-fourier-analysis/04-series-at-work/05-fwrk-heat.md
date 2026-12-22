@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde ısı denklemi"
 source: content/N8-fourier-analysis/04-series-at-work/05-fwrk-heat.md
-source_hash: "c7ec7aec"
+source_hash: "a69b33e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Fourier $u = a(t) b(\theta)$ biçiminde çözümler aradı. O zaman $a' b = a b'
 
 Sıradaki teorem, bu tahminin bir çözüm ve tek çözüm olduğunu ispatlar.
 
-::: theorem thm:fwrk-heat (Çember üzerinde ısı denklemi)
+::: theorem thm:fwrk-heat (Çember üzerinde ısı denklemi) {lean="none: Mathlib has no heat equation on the circle"}
 $f$, $\mathbb{T}$ üzerinde sürekli ve $\sum_n |\hat f(n)| < \infty$ olsun. $u$'yu $t > 0$ için @eq:fwrk-heat-series ile tanımlayın ve $u(\theta, 0) = f(\theta)$ koyun.
 
 1. $u$ fonksiyonunun $\mathbb{T} \times (0, \infty)$ üzerinde, terim terim elde edilen her mertebeden kısmi türevleri vardır ve orada $u_t = u_{\theta\theta}$ olur.

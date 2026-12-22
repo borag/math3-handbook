@@ -1,7 +1,7 @@
 ---
 title: "Maksimum ilkesi"
 source: content/N9-partial-differential-equations/05-heat-equation/05-pht-maximum.md
-source_hash: "0507112a"
+source_hash: "43bd5302"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \Gamma_T = \overline{U_T} \setminus U_T = \big( \overline U \times \{0\} \big
 $T = 1$ ile, $U = (0, 1)$ aralığı üzerindeki $U_T$ uzay-zaman silindiri. $\Gamma_T$ parabolik sınırı kalın çizgidir: taban ve iki yan. Kesikli çizilen açık üst yüz $U_T$'ye aittir. Silindirin içindeki bir en büyük $P$ değerinde $u_t = 0$, üst yüzdeki bir en büyük $Q$ değerinde $u_t \ge 0$'dır.
 :::
 
-::: theorem thm:pht-maximum (Zayıf maksimum ilkesi)
+::: theorem thm:pht-maximum (Zayıf maksimum ilkesi) {lean="none: Mathlib has no weak maximum principle for the heat equation on a cylinder"}
 $U$ sınırlı ve açık, $u$ da $\overline{U_T}$ üzerinde sürekli olsun. $u_t$, $u_{x_i}$ ve $u_{x_i x_j}$'nin $U_T$ üzerinde var ve sürekli olduğunu varsayalım; burada $t = T$ üst yüzünde $u_t$ soldan türevdir. $U_T$ üzerinde $u_t \le \Delta u$ ise şu geçerlidir:
 $$ \max_{\overline{U_T}} u = \max_{\Gamma_T} u . $$ {#eq:pht-maximum}
 $u_t \ge \Delta u$ ise, maksimum yerine minimum konarak aynı şey geçerlidir.
@@ -39,7 +39,7 @@ $\varepsilon > 0$ ve $v(x, t) = u(x, t) - \varepsilon t$ olsun. O zaman $U_T$ ü
 Demek ki $v$ maksimumunu $\Gamma_T$ üzerinde alır. $\overline{U_T}$ üzerinde $u \le v + \varepsilon T \le \max_{\Gamma_T} v + \varepsilon T \le \max_{\Gamma_T} u + \varepsilon T$ elde ederiz. $\varepsilon \to 0$ olsun. Bu, @eq:pht-maximum içinde $\le$'yi verir; $\ge$ ise açıktır. Minimum için $-u$'yu kullanın.
 :::
 
-::: corollary cor:pht-uniqueness-bounded (Sınırlı bir küme üzerinde teklik ve kararlılık)
+::: corollary cor:pht-uniqueness-bounded (Sınırlı bir küme üzerinde teklik ve kararlılık) {lean="none: needs the weak maximum principle for the heat equation, which Mathlib does not have"}
 $u_1, u_2$, @thm:pht-maximum teoremindeki düzenlilik koşullarını sağlasın. $U_T$ üzerinde $\partial_t u_i = \Delta u_i + f_i$ ve $\Gamma_T$ üzerinde $u_i = g_i$ olduğunu, ayrıca $|f_1 - f_2| \le F$ olduğunu varsayalım.
 
 1. $\displaystyle \max_{\overline{U_T}} |u_1 - u_2| \le \max_{\Gamma_T} |g_1 - g_2| + T F$.

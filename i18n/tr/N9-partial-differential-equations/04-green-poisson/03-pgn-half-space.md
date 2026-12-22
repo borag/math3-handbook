@@ -1,7 +1,7 @@
 ---
 title: "Yarı uzay"
 source: content/N9-partial-differential-equations/04-green-poisson/03-pgn-half-space.md
-source_hash: "f712007b"
+source_hash: "35970db0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $x \in \mathbb{R}^n_+$ ve düzlemin bir noktası olarak $y \in \mathbb{R}^{n-1}$
 $$ \int_{\mathbb{R}^{n-1}} P(x, y) \, dy = \frac{2}{n\omega_n} \int_{\mathbb{R}^{n-1}} \frac{dw}{(1 + |w|^2)^{n/2}} = \frac{2 (n - 1) \omega_{n-1}}{n \omega_n} \int_0^{\pi/2} \sin^{n-2}\theta \, d\theta . $$ {#eq:pgn-half-space-mass}
 $W_m = \int_0^{\pi/2} \sin^m \theta \, d\theta$ olsun. Birim yuvarın dilimleri $\omega_n = 2\omega_{n-1} W_n$ verir, bir kısmi integrasyon da $n W_n = (n - 1) W_{n-2}$ verir. Demek ki $n \omega_n = 2 (n - 1) \omega_{n-1} W_{n-2}$'dir ve kütle $1$'dir.
 
-::: proposition prop:pgn-half-space (Yarı uzay için Poisson formülü)
+::: proposition prop:pgn-half-space (Yarı uzay için Poisson formülü) {lean="none: Mathlib has no Poisson kernel of the half-space and no boundary limits of its integral"}
 $g$, $\mathbb{R}^{n-1}$ üzerinde sınırlı ve sürekli olsun ve şunu alın:
 $$ u(x) = \int_{\mathbb{R}^{n-1}} P(x, y) \, g(y) \, dy = \frac{2 x_n}{n\omega_n} \int_{\mathbb{R}^{n-1}} \frac{g(y)}{|x - y|^n} \, dy , \qquad x_n > 0 . $$ {#eq:pgn-half-space-formula}
 O zaman $u$, $\mathbb{R}^n_+$ üzerinde harmoniktir, $|u| \le \sup |g|$'dir ve her $y_0 \in \mathbb{R}^{n-1}$ için $x \to (y_0, 0)$ iken $u(x) \to g(y_0)$ olur. Sınırlı fonksiyonlar arasında, $\mathbb{R}^n_+$ üzerinde sınır değerleri bunlar olan biricik harmonik fonksiyon budur.

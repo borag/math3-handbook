@@ -1,7 +1,7 @@
 ---
 title: "Alt harmonik fonksiyonlar"
 source: content/N9-partial-differential-equations/03-laplace-equation/08-plp-subharmonic.md
-source_hash: "fad830ab"
+source_hash: "cf455acc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $-v$ alt harmonikse $v$ fonksiyonu üst harmoniktir.
 
 Bir harmonik fonksiyon hem alt harmonik hem üst harmoniktir. Bir boyutta bu eşitsizlik, kirişlerinin altında kalan dışbükey fonksiyonları betimler. $\mathbb{R}^n$'de, şimdi göstereceğimiz gibi, bir alt harmonik fonksiyon harmonik fonksiyonların altında kalır.
 
-::: proposition prop:plp-subharmonic-rules (Alt harmonik fonksiyonlar için kurallar)
+::: proposition prop:plp-subharmonic-rules (Alt harmonik fonksiyonlar için kurallar) {lean="none: needs the spherical mean of a subharmonic function in R^n and the maximum principle, which Mathlib does not have"}
 $v$ ve $w$, $U$ üzerinde alt harmonik olsun.
 
 1. $\max(v, w)$ ve, $a, b \ge 0$ olmak üzere, $av + bw$ fonksiyonları $U$ üzerinde alt harmoniktir.
@@ -50,7 +50,7 @@ Adı veren madde 4'tür: bir alt harmonik fonksiyon, sınır değerleri aynı ol
 
 $v$ alt harmonik olsun ve bir yuvarın içinde $v$'nin yerine, küre üzerindeki değerleri aynı olan harmonik fonksiyonu koyun. Yeni fonksiyon $v$'den büyük ya da ona eşittir, hâlâ alt harmoniktir ve yuvarda harmoniktir.
 
-::: proposition prop:plp-lift (Harmonik yükseltme)
+::: proposition prop:plp-lift (Harmonik yükseltme) {lean="none: needs the Poisson integral for a ball in R^n, which Mathlib does not have"}
 $v$, $U$ üzerinde alt harmonik olsun ve $B$, $\bar B \subset U$ olan bir açık yuvar olsun. $\bar B$ üzerinde sürekli, $B$ üzerinde harmonik ve $\partial B$ üzerinde $h = v$ olan bir $h$ fonksiyonunun var olduğunu varsayalım. Şunu alın:
 $$ V = h \ \text{ şurada: } B , \qquad V = v \ \text{ şurada: } U \setminus B . $$ {#eq:plp-lift}
 

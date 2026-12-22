@@ -1,7 +1,7 @@
 ---
 title: "Durağan durumlar"
 source: content/N9-partial-differential-equations/03-laplace-equation/01-plp-opening.md
-source_hash: "b93ae88f"
+source_hash: "7276ae19"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $p(tx) = t^k p(x)$ ise $p$ polinomu $k$. dereceden homojendir. Böyle bir polino
 Hangi harmonik fonksiyonlar yalnızca orijine uzaklığa bağlıdır? $r = |x|$ ve $\varphi$, $C^2$ sınıfından olmak üzere $u(x) = \varphi(r)$ olsun. $r^2 = \sum x_j^2$ eşitliğinden $\partial r/\partial x_j = x_j/r$ elde ederiz ve zincir kuralını iki kez uygulamak şunu verir:
 $$ \Delta u = \varphi''(r) + \frac{n - 1}{r} \, \varphi'(r) , \qquad r > 0 . $$ {#eq:plp-radial-laplacian}
 
-::: proposition prop:plp-radial (Radyal harmonik fonksiyonlar)
+::: proposition prop:plp-radial (Radyal harmonik fonksiyonlar) {lean="none: Mathlib has no Laplacian of a radial function in R^n in terms of r"}
 $0 \le a < b \le \infty$ olsun ve $\varphi$, $(a, b)$ üzerinde $C^2$ sınıfından olsun. $u(x) = \varphi(|x|)$ fonksiyonu $a < |x| < b$ kabuğu üzerinde ancak ve ancak şu koşulu sağlayan $A$ ve $B$ sabitleri varsa harmoniktir:
 $$ \varphi(r) = A \log r + B \ \ (n = 2) , \qquad \varphi(r) = A r^{2 - n} + B \ \ (n \ge 3) . $$ {#eq:plp-radial}
 :::

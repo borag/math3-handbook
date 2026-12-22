@@ -1,7 +1,7 @@
 ---
 title: "Sabit katsayılı her denklem"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/05-pfs-malgrange.md
-source_hash: "482a3048"
+source_hash: "ff027c5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $Q$, derecesi en çok $m$ olan bir polinom olsun. O zaman $Q(\lambda) = \sum_j Q
 
 ## Teorem
 
-::: theorem thm:pfs-malgrange (Malgrange-Ehrenpreis teoremi)
+::: theorem thm:pfs-malgrange (Malgrange-Ehrenpreis teoremi) {lean="none: Mathlib has no Malgrange-Ehrenpreis theorem and no operator P(D) on distributions"}
 $P$, $n$ değişkenli, karmaşık katsayılı ve sıfır polinomu olmayan bir polinom olsun. O zaman $P(\partial)$'nin bir $E \in \mathcal{D}'(\mathbb{R}^n)$ temel çözümü vardır.
 
 $m$, $P$'nin derecesi ve $P_m = \sum_{|\alpha| = m} a_\alpha z^\alpha$ olsun. $P_m(\eta) \ne 0$ olan bir $\eta \in \mathbb{R}^n$, birbirinden farklı $\lambda_0, \dots, \lambda_m$ gerçek sayılarını ve @lem:pfs-weights lemmasının $a_j$ ağırlıklarını seçin. O zaman

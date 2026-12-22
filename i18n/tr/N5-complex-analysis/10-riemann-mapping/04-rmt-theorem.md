@@ -1,7 +1,7 @@
 ---
 title: Riemann dönüşüm teoremi
 source: content/N5-complex-analysis/10-riemann-mapping/04-rmt-theorem.md
-source_hash: "c5e575cb"
+source_hash: "526aa96d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $f_1$ ve $f_2$, bir $U$ bölgesini $\mathbb{D}$ üzerine gönderen konform dön�
 $T = f_2 \circ f_1^{-1}$ dönüşümü, $\mathbb{D}$'yi $\mathbb{D}$ üzerine gönderen ve $T(0) = 0$ olan bir konform dönüşümdür. @thm:conf-disc-automorphisms gereğince bu bir dönmedir, $T(w) = e^{i\theta} w$. Zincir kuralından ve @prop:conf-inverse önermesinden,
 $$ e^{i\theta} = T'(0) = \frac{f_2'(a)}{f_1'(a)} > 0 , $$
 olur. Bu yüzden $e^{i\theta} = 1$ ve $f_2 = T \circ f_1 = f_1$ bulunur.
+:::
+
+::: lean thm:rmt-uniqueness
 :::
 
 ## Sonuçlar

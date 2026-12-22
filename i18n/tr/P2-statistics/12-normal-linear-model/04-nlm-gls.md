@@ -1,7 +1,7 @@
 ---
 title: Genelleştirilmiş en küçük kareler
 source: content/P2-statistics/12-normal-linear-model/04-nlm-gls.md
-source_hash: "e060d42d"
+source_hash: "dfab77aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\sigma^2(X^{\mathsf T}X)^{-1}$ değildir ve Bölüm 10'daki standart hatalar ya
 $\operatorname{Cov}\boldsymbol{\varepsilon} = \sigma^2 V$ olan modelde **genelleştirilmiş en küçük kareler** (generalized least squares) kestiricisi, $(\mathbf{y} - X\mathbf{b})^{\mathsf T}V^{-1}(\mathbf{y} - X\mathbf{b})$ ifadesini en küçük yapan $\hat{\boldsymbol{\beta}}_{\mathrm{GLS}}$ vektörüdür, yani şudur:
 $$ \hat{\boldsymbol{\beta}}_{\mathrm{GLS}} = (X^{\mathsf T}V^{-1}X)^{-1}X^{\mathsf T}V^{-1}\mathbf{Y} . $$ {#eq:nlm-gls}
 $V = \operatorname{diag}(v_1, \dots, v_n)$ olduğunda, $w_i = \frac{1}{v_i}$ ağırlıklarıyla $\sum_i w_i(y_i - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2$ ifadesini en küçük yapar; bu duruma **ağırlıklı en küçük kareler** (weighted least squares) denir.
+:::
+
+::: lean def:nlm-gls
 :::
 
 Ağırlıklı en küçük karelerin ağırlıkları, varyansların tersleridir. Varyansı iki kat olan bir okuma yarı kadar sayılır. @eq:nlm-gls formülü, problemi sıradan bir probleme çeviren bir sonraki teoremden çıkar.

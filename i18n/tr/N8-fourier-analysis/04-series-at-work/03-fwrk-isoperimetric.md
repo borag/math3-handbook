@@ -1,7 +1,7 @@
 ---
 title: "İzoperimetrik eşitsizlik"
 source: content/N8-fourier-analysis/04-series-at-work/03-fwrk-isoperimetric.md
-source_hash: "2dbb2c6d"
+source_hash: "034ba519"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $z = x + iy$, $\mathbb{R}$ üzerinde $C^1$ sınıfından ve $2\pi$ periyotlu ols
 $$ \mathcal{A}(z) = \frac12 \int_{-\pi}^{\pi} \big( x(\theta) y'(\theta) - y(\theta) x'(\theta) \big) \, d\theta $$ {#eq:fwrk-signed-area}
 sayısına eğrinin işaretli alanı deriz. Saat yönünün tersine dolaşılan basit kapalı bir eğri için Green teoremi, @prop:area-line-integral biçiminde, $\mathcal{A}(z)$'nin eğrinin içindeki bölgenin alanı olduğunu söyler.
 
-::: proposition prop:fwrk-area (Katsayılarla uzunluk ve alan)
+::: proposition prop:fwrk-area (Katsayılarla uzunluk ve alan) {lean="none: Mathlib has no area of a closed curve"}
 $z$, $\mathbb{R}$ üzerinde $C^1$ sınıfından ve $2\pi$ periyotlu olsun ve $c_n = \hat z(n)$ olsun. O zaman şunlar olur:
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} |z'(\theta)|^2 \, d\theta = \sum_{n \in \mathbb{Z}} n^2 |c_n|^2 , \qquad \mathcal{A}(z) = \pi \sum_{n \in \mathbb{Z}} n |c_n|^2 . $$ {#eq:fwrk-area}
 :::
@@ -35,7 +35,7 @@ $n$ ve $-n$ terimlerinin bir resmi vardır. $c_n e^{in\theta} + c_{-n} e^{-in\th
 
 $C^1$ sınıfından bir eğrinin uzunluğu $L = \int |z'|$'dir. $|z'|$ hızı sabitken @eq:fwrk-area içindeki birinci formül $L$'nin kendisini verir; yay uzunluğu burada devreye girer.
 
-::: theorem thm:fwrk-isoperimetric (İzoperimetrik eşitsizlik)
+::: theorem thm:fwrk-isoperimetric (İzoperimetrik eşitsizlik) {lean="none: Mathlib has no area enclosed by a simple closed curve and no isoperimetric inequality"}
 $C$, $\mathbb{R}$ üzerinde $C^1$ sınıfından, hız vektörü sıfırdan farklı olan periyodik bir dönüşümle parametrelenmiş basit kapalı bir eğri olsun. $L$ uzunluğu, $A$ ise içindeki bölgenin alanı olsun. O zaman
 $$ 4\pi A \le L^2 , $$
 olur ve eşitlik, ancak ve ancak $C$ bir çember ise sağlanır.

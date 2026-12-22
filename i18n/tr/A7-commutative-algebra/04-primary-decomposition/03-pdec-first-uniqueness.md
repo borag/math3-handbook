@@ -1,7 +1,7 @@
 ---
 title: "Birinci teklik teoremi"
 source: content/A7-commutative-algebra/04-primary-decomposition/03-pdec-first-uniqueness.md
-source_hash: "48c7e209"
+source_hash: "fc78355e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ $I$, bir $A$ halkasının bir ideali olsun. $I$'nın bir primer ayrışımı, he
 2. hiçbir $\mathfrak{q}_i$, ötekilerin $r = 1$ için $A$ olan $\bigcap_{j \neq i} \mathfrak{q}_j$ kesişimini içermez.
 :::
 
+::: lean def:pdec-minimal-decomposition
+:::
+
 Her primer ayrışım minimal yapılabilir. @lem:pdec-intersection gereğince radikali aynı olan parçaların kesişimi, radikali yine aynı olan primer bir idealdir, dolayısıyla onların yerine kesişimlerini koyarız. Sonra, ötekilerin kesişimini içeren bir parça bulunduğu sürece, böyle bir parçayı atarız. Kesişim her adımda $I$ olarak kalır ve radikaller birbirinden farklı kalır. A4, @thm:noeth-lasker-noether ile bu şunu verir:
 
 ::: proposition prop:pdec-minimal-exists (Minimal ayrışımlar vardır)
 Bir Noether halkasında her $I \neq A$ idealinin bir minimal primer ayrışımı vardır.
+:::
+
+::: lean prop:pdec-minimal-exists
 :::
 
 Demek ki $(x^2, xy) = (x) \cap (x^2, y)$ minimaldir: $(x)$ ve $(x, y)$ radikalleri farklıdır, $x \notin (x^2, y)$ ve $y \notin (x)$ olur. $\mathbb{Z}$ içinde, A4, @sec:noeth-primary kısmındaki $(360) = (8) \cap (9) \cap (5)$ ayrışımı minimaldir. Genel olarak, A4, @prop:noeth-primary-z gereğince $\mathbb{Z}$'nin sıfırdan farklı primer idealleri, $p$ asal ve $e \ge 1$ olmak üzere $(p^e)$'lerdir. Böyle ideallerin, $p$'leri birbirinden farklı olan sonlu bir kesişimini $p^e$'lerin çarpımı üretir. Demek ki $n \ge 2$ için $(n)$'nin minimal ayrışımı, kılık değiştirmiş $n = p_1^{e_1} \cdots p_r^{e_r}$ çarpanlara ayrılışıdır. @exr:pdec-integers bunu $n = 12$ için yapar.
@@ -41,6 +47,9 @@ Burada boş bir kesişim $A$ demektir.
 $\operatorname{rad}(I : x) = \mathfrak{p}$'nin asal olduğunu varsayalım. O zaman $\mathfrak{p} \neq A$ olur, dolayısıyla @eq:pdec-radical-colon içindeki kesişim bir $T \neq \emptyset$ kümesi üzerindendir. $\mathfrak{p}$, $i \in T$ olan hiçbir $\mathfrak{p}_i$'yi içermeseydi her $i \in T$ için bir $a_i \in \mathfrak{p}_i \setminus \mathfrak{p}$ seçebilirdik. Bunların çarpımı $i \in T$ olan her $\mathfrak{p}_i$'nin, dolayısıyla $\mathfrak{p}$'nin içindedir ve bu, $\mathfrak{p}$'nin asal olmasıyla çelişir. Demek ki bir $i \in T$ için $\mathfrak{p} \supseteq \mathfrak{p}_i$ olur. Ayrıca $\mathfrak{p} \subseteq \mathfrak{p}_i$, dolayısıyla $\mathfrak{p} = \mathfrak{p}_i$ olur.
 
 Tersine, $i$'yi sabit tutalım. @def:pdec-minimal-decomposition tanımının 2. maddesi gereğince $x_i \notin \mathfrak{q}_i$ olan bir $x_i \in \bigcap_{j \neq i} \mathfrak{q}_j$ vardır. @eq:pdec-radical-colon içinde yalnızca $i$ indisi kalır, dolayısıyla $\operatorname{rad}(I : x_i) = \mathfrak{p}_i$ olur.
+:::
+
+::: lean thm:pdec-first-uniqueness
 :::
 
 @exr:pdec-first-uniqueness adımları ayrıntılı yazar. İspat hiçbir zincir koşulu kullanmaz. Minimallik önemlidir: yukarıdaki fazlalıklı ayrışımda $(x, y)$ radikali iki kez geçer.

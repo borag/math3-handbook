@@ -1,7 +1,7 @@
 ---
 title: "Herhangi bir sınırlı açık küme"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/05-psv-general.md
-source_hash: "0886458e"
+source_hash: "7a8eefc6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Sağ taraf yalnızca $u$'yu içerir ve test fonksiyonları $L^2(U)$'da yoğundur
 
 $V(U)$'nun fonksiyonları, $\partial U$'nun yakınında sıfır olan fonksiyonların limitleridir. Sınırdaki $0$ değerinden anladığımız budur. Bu, hiçbir sınır noktasında bir değer gerektirmez. N11 bu uzayı $H_0^1(U)$ adıyla inceler.
 
-::: proposition prop:psv-poincare (Sıfır sınır değerleri için Poincaré eşitsizliği)
+::: proposition prop:psv-poincare (Sıfır sınır değerleri için Poincaré eşitsizliği) {lean="none: Mathlib has no Poincare inequality for functions with zero boundary values"}
 $U$, aralarındaki uzaklık $d$ olan iki paralel düzlemin arasında olsun. O zaman şu geçerlidir:
 $$ \int_U u^2 \, dx \le \Big( \frac d\pi \Big)^2 D(u, u) \qquad \text{şunların hepsi için: } u \in V(U) , $$ {#eq:psv-poincare}
 ve $D$ iç çarpımıyla $V(U)$ bir Hilbert uzayıdır.
@@ -36,7 +36,7 @@ Böyle bir $u$, $\lambda$'ya ait bir özfonksiyondur.
 
 $v = u$ seçimi $\lambda > 0$ verir. $u$ ve $v$, $\lambda \ne \mu$'ye ait özfonksiyonlarsa $\lambda \langle u, v \rangle = D(u, v) = \mu \langle u, v \rangle$'dir, dolayısıyla $L^2(U)$'da ortogonaldirler.
 
-::: proposition prop:psv-classical (Klasik özfonksiyonlar)
+::: proposition prop:psv-classical (Klasik özfonksiyonlar) {lean="none: needs the Green identity on a bounded domain and elliptic regularity, which Mathlib does not have"}
 $u$, $\overline U$ üzerinde sürekli ve $U$'da $C^2$ sınıfından olsun; $\partial U$ üzerinde $u = 0$ ve $\int_U |\nabla u|^2 \, dx < \infty$ olsun. O zaman, alışılmış gradyanıyla, $u \in V(U)$'dur. Ayrıca $U$'da $-\Delta u = \lambda u$ ve $u \ne 0$ ise $u$, $\lambda$ Dirichlet özdeğerine ait bir özfonksiyondur.
 :::
 
@@ -50,7 +50,7 @@ Demek ki @prop:psv-rectangle önermesinin sinüslü çarpımları ve @thm:psv-di
 
 ## Varlık
 
-::: theorem thm:psv-eigenfunctions (Sınırlı bir açık kümenin özfonksiyonları)
+::: theorem thm:psv-eigenfunctions (Sınırlı bir açık kümenin özfonksiyonları) {lean="none: Mathlib has no Sobolev space H^1_0 of a bounded open set and no Rellich compactness theorem"}
 $U \subset \mathbb{R}^n$ sınırlı, açık ve boş olmayan bir küme olsun.
 
 1. Dirichlet özdeğerleri, $\lambda_k \to \infty$ olan bir $0 < \lambda_1 \le \lambda_2 \le \cdots$ dizisi oluşturur; bu dizide her özdeğer, özuzayının sonlu olan boyutu kadar kez yer alır. $L^2(U)$'nun bir tam ortonormal sistemini oluşturan, $\lambda_k$'ye ait $\varphi_k$ özfonksiyonları vardır.
@@ -93,7 +93,7 @@ Bundan sonra $\varphi_k$, 2. maddenin pürüzsüz fonksiyonudur. $\varphi_k$'nin
 
 3\. madde gereğince $u \in V(U)$ için $D(u, u) = \sum \lambda_k c_k^2 \ge \lambda_1 \sum c_k^2 = \lambda_1 \lVert u \rVert^2$'dir. Eşitlik yalnızca $\lambda_1$'in özfonksiyonları ve $u = 0$ için geçerlidir. Demek ki $\frac{1}{\lambda_1}$, Poincaré eşitsizliğindeki en iyi sabittir.
 
-::: proposition prop:psv-first (İlk özfonksiyon)
+::: proposition prop:psv-first (İlk özfonksiyon) {lean="none: needs the Dirichlet eigenfunctions and the Harnack inequality, which Mathlib does not have"}
 $U$ ayrıca bağlantılı olsun. O zaman $\lambda_1$ özdeğeri basittir, yani $\lambda_1 < \lambda_2$'dir ve $\varphi_1$'in $U$'da sıfırı yoktur. Başka bir özdeğere ait her özfonksiyon her iki işareti de alır.
 :::
 

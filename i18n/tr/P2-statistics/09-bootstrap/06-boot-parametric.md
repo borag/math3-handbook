@@ -1,7 +1,7 @@
 ---
 title: Parametrik bootstrap
 source: content/P2-statistics/09-bootstrap/06-boot-parametric.md
-source_hash: "6f950b34"
+source_hash: "4acf8eb5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:boot-parametric (Parametrik bootstrap)
 $\hat\theta$, $\{P_\theta\}$ modelinde $\theta$'nın bir kestirimi olsun; örneğin [[maximum-likelihood-estimator|en çok olabilirlik kestiricisi]] (@def:mle-mle). $P_{\hat\theta}$ dağılımından b.a.d. $X_1^*, \dots, X_n^*$ örneklemleri çekip istatistiği bunların her birinde hesaplamaya **parametrik bootstrap** (parametric bootstrap) denir. Standart hata, yanlılık ve aralıklar bu kopyalardan Kısım 3 ve Kısım 4'teki gibi hesaplanır.
+:::
+
+::: lean def:boot-parametric
 :::
 
 Tek değişiklik, örneklem çektiğimiz dağılımdır. Go paketinde `Resample`, $F_n$'den çeker. Parametrik sürüm onu $P_{\hat\theta}$'dan çeken bir fonksiyonla değiştirir; örneğin P1'in kantil dönüşümüyle (@thm:quantile-transform). Kodun geri kalanı aynı kalır.

@@ -1,7 +1,7 @@
 ---
 title: "Bir telin uçları"
 source: content/N9-partial-differential-equations/06-wave-equation/03-pwv-reflection.md
-source_hash: "780238ce"
+source_hash: "8528f42f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $x \ge 0$ yarı doğrusu üzerindeki bir telin $x = 0$'da sabit bir ucu vardır. $x \ge ct$ için d'Alembert formülü $[x - ct, x + ct] \subseteq [0, \infty)$ üzerindeki verileri kullanır ve çözümü verir. $x < ct$ için, telin olmadığı negatif noktalardaki $g$ ve $h$'yi sorar. Verileri, uç simetri gereği durgun kalacak biçimde genişletiriz. $\mathbb{R}$ üzerinde $\varphi(-x) = -\varphi(x)$ olan bir $\varphi$ fonksiyonu tek fonksiyondur ve tek fonksiyon olan veriler için çözüm $x$'e göre tek fonksiyondur. Demek ki $x = 0$'da $0$'dır.
 
-::: proposition prop:pwv-reflection (Sabit uçlar)
+::: proposition prop:pwv-reflection (Sabit uçlar) {lean="none: needs the uniqueness of the solution of the wave equation with fixed ends, which Mathlib does not have"}
 $c > 0$ olsun.
 
 1. $[0, \infty)$ üzerinde $g$, $C^2$ sınıfından ve $h$, $C^1$ sınıfından olsun.

@@ -1,7 +1,7 @@
 ---
 title: H(U) uzayı
 source: content/N5-complex-analysis/10-riemann-mapping/01-rmt-space.md
-source_hash: "12204fe6"
+source_hash: "844dbc7c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $C(U)$ metrik uzayı tamdır ve $H(U)$ onun kapalı bir alt kümesidir. Dolayıs
 $(f_k)$, $\rho$ için bir Cauchy dizisi olsun. Her $n$ ve her $\varepsilon \in (0, 1)$ için, $k, l \ge N$ iken $\rho(f_k, f_l) < 2^{-n} \varepsilon$ olacak şekilde bir $N$ vardır ve o zaman $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ olur. Demek ki $K_n$ üzerindeki kısıtlamalar, maksimum normuna göre bir Cauchy dizisi oluşturur. Her $z \in U$ için $f_k(z)$ sayıları bir Cauchy dizisi oluşturur ve bunun bir limiti $f(z)$ vardır. $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ eşitsizliğinde $l \to \infty$ alınca $k \ge N$ için $\lVert f_k - f \rVert_{K_n} \le \varepsilon$ elde edilir. Yani her $K_n$ üzerinde $f_k \to f$ düzgün yakınsar. $U$'nun her noktası bir $K_n$'nin iç kısmındadır. Orada $f$, sürekli fonksiyonların düzgün limitidir, bu yüzden $f$ süreklidir. Her kompakt küme bir $K_n$ içinde kalır, bu yüzden $f_k \to f$ yerel düzgün yakınsar ve @prop:rmt-metric gereğince $\rho(f_k, f) \to 0$ olur. Böylece $C(U)$ tamdır (@def:cmpl-complete).
 
 $f_k \in H(U)$ ve $C(U)$ içinde $f_k \to f$ ise, Weierstrass teoremi (@thm:cif-weierstrass) gereğince $f$ holomorftur. Böylece $H(U)$ kapalıdır ve tam bir metrik uzayın kapalı alt kümeleri de tamdır.
+:::
+
+::: lean thm:rmt-complete
 :::
 
 Weierstrass'ın aynı teoremine göre $f \mapsto f'$ dönüşümü $H(U)$'dan $H(U)$'ya süreklidir: $f_k \to f$ yerel düzgün yakınsıyorsa $f_k' \to f'$ de yerel düzgün yakınsar. Özellikle her $a \in U$ için $f \mapsto f'(a)$, $H(U)$ üzerinde sürekli bir fonksiyondur. Dönüşüm teoreminin ispatı, bir fonksiyon kümesi üzerinde $|f'(a)|$ değerini maksimum yapacaktır ve bu süreklilik, ispatın ihtiyaç duyduğu şeyin ilk yarısıdır. İkinci yarısı kompaktlıktır; o da sonraki kısmın konusudur.

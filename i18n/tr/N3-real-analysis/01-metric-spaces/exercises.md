@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/01-metric-spaces/exercises.md
-source_hash: "3421a882"
+source_hash: "a3253f67"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ $1 < p < \infty$ olsun ve $q$, $\tfrac1p + \tfrac1q = 1$ ile verilsin. Bir gerç
 $\Omega$, her $x_k$ değeri 0 ya da 1 olan $x = (x_1, x_2, \dots)$ dizilerinin kümesi olsun. $x \ne y$ için $d(x, y) = 2^{-m}$ alın. Burada $m$, $x_k \ne y_k$ olan en küçük $k$'dir. Ayrıca $d(x, x) = 0$ alın.
 
 1. $d$'nin $\Omega$ üzerinde bir ultrametrik olduğunu ve $d(x, y) \le \tfrac12$ olduğunu ispatlayın.
-2. $\overline{B}(x, 2^{-m})$ kapalı yuvarının, ilk $m$ terimde $x$ ile aynı olan dizilerin kümesi olduğunu gösterin. Bunun $2^{-m-1}$ yarıçaplı iki ayrık kapalı yuvarın birleşimi olduğunu gösterin ve yuvarları @fig:ms-p-adic-tree içindeki gibi bir ikili ağaç olarak çizin.
+2. $m \ge 1$ olsun. $\overline{B}(x, 2^{-m})$ kapalı yuvarının, ilk $m - 1$ terimde $x$ ile aynı olan dizilerin kümesi olduğunu gösterin. Bunun $2^{-m-1}$ yarıçaplı iki ayrık kapalı yuvarın birleşimi olduğunu gösterin ve yuvarları @fig:ms-p-adic-tree içindeki gibi bir ikili ağaç olarak çizin.
 3. $f(x) = \sum_k 2x_k / 3^k$ olsun. $d(x, y) = 2^{-m}$ olduğunda $3^{-m} \le |f(x) - f(y)| \le 3^{1-m}$ olduğunu gösterin. $f$'nin birebir olduğunu çıkarın.
 4. $\ell^\infty$'un $\Omega$ üzerindeki alt uzay metriğinin ayrık metrik olduğunu gösterin.
 :::

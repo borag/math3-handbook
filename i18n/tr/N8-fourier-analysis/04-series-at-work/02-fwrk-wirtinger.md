@@ -1,14 +1,14 @@
 ---
 title: "Wirtinger eşitsizliği"
 source: content/N8-fourier-analysis/04-series-at-work/02-fwrk-wirtinger.md
-source_hash: "3eb90884"
+source_hash: "c5bbf9b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Ortalaması $0$ olan bir fonksiyon işaret değiştirmek zorundadır ve işaret değiştiren bir fonksiyon, türevi bir yerde büyük olmadıkça büyük olamaz. Fourier serileri bunu kesinleştirir. $f$'nin katsayıları $\hat f(n)$ ise $f'$ fonksiyonunun katsayıları $in \hat f(n)$'dir ve $n$ çarpanının mutlak değeri her $n \ne 0$ için en az $1$'dir.
 
-::: theorem thm:fwrk-wirtinger (Wirtinger eşitsizliği)
+::: theorem thm:fwrk-wirtinger (Wirtinger eşitsizliği) {lean="none: Mathlib has no Wirtinger inequality and no piecewise C1 functions on the circle"}
 $f$, $\mathbb{T}$ üzerinde sürekli ve parçalı $C^1$ olsun ve ortalaması $\hat f(0) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta) \, d\theta = 0$ olsun. O zaman
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} |f(\theta)|^2 \, d\theta \le \frac{1}{2\pi} \int_{-\pi}^{\pi} |f'(\theta)|^2 \, d\theta , $$ {#eq:fwrk-wirtinger}
 yani $\lVert f \rVert_2 \le \lVert f' \rVert_2$ olur. Eşitlik, ancak ve ancak bazı $a, b \in \mathbb{C}$ sabitleri için $f(\theta) = a \cos\theta + b \sin\theta$ ise sağlanır.
@@ -36,7 +36,7 @@ $f$'nin periyodu $\ell > 0$ ve bir periyot üzerindeki ortalaması $0$ olsun; $f
 $$ \int_0^\ell |f(x)|^2 \, dx \le \Big( \frac{\ell}{2\pi} \Big)^2 \int_0^\ell |f'(x)|^2 \, dx . $$ {#eq:fwrk-wirtinger-period}
 Bir aralık üzerindeki bir fonksiyon periyodik olmak zorunda değildir, ama uçlardaki sıfır değerleri sıfır ortalama kadar iş görür.
 
-::: proposition prop:fwrk-wirtinger-interval (Uçlarda sıfır olan fonksiyonlar için Wirtinger eşitsizliği)
+::: proposition prop:fwrk-wirtinger-interval (Uçlarda sıfır olan fonksiyonlar için Wirtinger eşitsizliği) {lean="none: Mathlib has no Wirtinger inequality and no piecewise C1 functions"}
 $g$, $[0, \pi]$ üzerinde sürekli ve parçalı $C^1$ olsun ve $g(0) = g(\pi) = 0$ olsun. O zaman
 $$ \int_0^\pi |g(x)|^2 \, dx \le \int_0^\pi |g'(x)|^2 \, dx , $$
 olur ve eşitlik, ancak ve ancak bir $c$ sabiti için $g(x) = c \sin x$ ise sağlanır. $[0, \ell]$ üzerinde sabit $(\ell/\pi)^2$'dir.

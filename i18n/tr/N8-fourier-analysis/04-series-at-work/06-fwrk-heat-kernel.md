@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde ısı çekirdeği"
 source: content/N8-fourier-analysis/04-series-at-work/06-fwrk-heat-kernel.md
-source_hash: "07f02574"
+source_hash: "c4a0ea4c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $H_1(0) = \sum_n e^{-n^2} = 1.7726372$ tepe değeri $\sqrt\pi = 1.7724539$'a yak
 
 ## Bir iyi çekirdek
 
-::: proposition prop:fwrk-heat-kernel-good (Çember üzerinde ısı çekirdeği bir iyi çekirdektir)
+::: proposition prop:fwrk-heat-kernel-good (Çember üzerinde ısı çekirdeği bir iyi çekirdektir) {lean="none: Mathlib has no heat kernel on the circle and no good kernels"}
 $(H_t)_{t > 0}$ ailesi, $n \to \infty$ yerine $t \to 0$ ile @def:fejr-good-kernel anlamında, $t \to 0$ iken bir iyi çekirdekler ailesidir. Daha kesin olarak, her $t > 0$ için:
 
 1. $\frac{1}{2\pi} \int_{-\pi}^{\pi} H_t = 1$;

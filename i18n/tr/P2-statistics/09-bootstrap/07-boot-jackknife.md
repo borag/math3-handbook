@@ -1,7 +1,7 @@
 ---
 title: Jackknife
 source: content/P2-statistics/09-bootstrap/07-boot-jackknife.md
-source_hash: "ce3e2baa"
+source_hash: "51ed4dcc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bilgisayarlar binlerce yeniden örneklem çekebilmeden önce istatistikçiler da
 $\hat\theta = s(x_1, \dots, x_n)$ olsun. Birini dışarıda bırakan kestirim $\hat\theta_{(i)}$, $x_i$ olmadan kalan $n - 1$ değerin istatistiğidir ve $\hat\theta_{(\cdot)} = \frac1n \sum_i \hat\theta_{(i)}$ bunların ortalamasıdır. $\hat\theta$'nın yanlılığının ve varyansının **jackknife** kestirimleri şunlardır:
 $$ \hat b_J = (n - 1)\big( \hat\theta_{(\cdot)} - \hat\theta \big) , \qquad v_J = \frac{n - 1}{n} \sum_{i=1}^n \big( \hat\theta_{(i)} - \hat\theta_{(\cdot)} \big)^2 . $$
 Yanlılığı düzeltilmiş kestirim $\hat\theta_J = \hat\theta - \hat b_J = n\hat\theta - (n - 1)\hat\theta_{(\cdot)}$'dir ve $\sqrt{v_J}$ jackknife standart hatasıdır.
+:::
+
+::: lean def:boot-jackknife
 :::
 
 $n - 1$ çarpanları garip görünür. Birini dışarıda bırakan kestirimler birbirine, $\hat\theta$'nın bağımsız kopyalarının olacağından çok daha yakındır, çünkü herhangi ikisi $n - 2$ değeri paylaşır. Çarpanlar bunu telafi eder; sonraki iki sonuç bunu gösteriyor.
@@ -57,6 +60,9 @@ Her $\hat\theta_{(i)}$, $n - 1$ tane b.a.d. değerin istatistiğidir, bu yüzden
 $$ E\, \hat\theta_J = n\theta + a + \frac bn - (n - 1)\theta - a - \frac{b}{n-1} = \theta + b\Big( \frac1n - \frac{1}{n-1} \Big) = \theta - \frac{b}{n(n-1)} . $$
 :::
 
+::: lean thm:boot-jackknife-bias
+:::
+
 Yerine koyma ilkesiyle bulunan varyans için @prop:boot-plug-in-variance gereğince $E\, \hat\sigma_n^2 = \sigma^2 - \frac{\sigma^2}{n}$ olur, dolayısıyla $a = -\sigma^2$ ve $b = 0$'dır ve onun jackknife düzeltmesi yansızdır. @exr:boot-jackknife-variance bunun tam olarak $S_n^2$ olduğunu gösteriyor.
 
 ## Varyans
@@ -70,6 +76,9 @@ $\hat\theta = \bar x$ için jackknife yanlılık kestirimi 0'dır ve $v_J = \fra
 ::: proof
 $x_i$ olmadan ortalama $\hat\theta_{(i)} = \frac{n\bar x - x_i}{n - 1}$'dir. Bu değerlerin ortalaması $\frac{n\bar x - \bar x}{n-1} = \bar x$'dir, dolayısıyla $\hat b_J = 0$ olur. Ayrıca $\hat\theta_{(i)} - \bar x = \frac{\bar x - x_i}{n - 1}$ olduğundan
 $$ v_J = \frac{n-1}{n} \sum_{i=1}^n \frac{(x_i - \bar x)^2}{(n-1)^2} = \frac1n \cdot \frac{1}{n-1} \sum_{i=1}^n (x_i - \bar x)^2 = \frac{s^2}{n} . $$
+:::
+
+::: lean prop:boot-jackknife-mean
 :::
 
 Uyku verisi için birini dışarıda bırakan ortalamalar 1.24 ile 1.76 arasında değişen $\frac{15.8 - x_i}{9}$ değerleridir ve jackknife standart hatası $\frac{s}{\sqrt{10}} = 0.389$'dur. Ortalamaların oranı ya da korelasyon gibi pürüzsüz istatistikler için jackknife ve bootstrap standart hataları birbirine yakındır. Efron, jackknife'ı bootstrap'e doğrusal bir yaklaşım olarak tanımladı [@efron1979, s. 1]. @fig:boot-jackknife uyku verisinin birini dışarıda bırakan ortalamalarını ve ortancalarını gösteriyor.

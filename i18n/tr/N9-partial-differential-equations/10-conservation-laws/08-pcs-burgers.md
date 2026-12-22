@@ -1,7 +1,7 @@
 ---
 title: "Viskozite"
 source: content/N9-partial-differential-equations/10-conservation-laws/08-pcs-burgers.md
-source_hash: "061a8417"
+source_hash: "3bfbfbbc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Denklemin, son kısımlardaki gibi, integralini alırız. $U_x = u$ ve $U_t + \f
 $$ u = -2\varepsilon \frac{\phi_x}{\phi} . $$ {#eq:pcs-cole-hopf}
 Bu, Hopf [@hopf1950] ve Cole'un [@cole1951] bulduğu **Cole-Hopf dönüşümü**dür (Cole-Hopf transformation).
 
-::: proposition prop:pcs-cole-hopf (Viskoziteli Burgers denklemi)
+::: proposition prop:pcs-cole-hopf (Viskoziteli Burgers denklemi) {lean="none: Mathlib has no Cole-Hopf transform and no differentiation under the integral for this heat convolution"}
 $\varepsilon > 0$ olsun, $g$, $|g| \le B$ ile ölçülebilir olsun ve $G(x) = \int_0^x g(y) \, dy$ olsun. $A(y; x, t) = \frac{(x - y)^2}{2t} + G(y)$ ve şu olsun:
 $$ u^\varepsilon(x, t) = \frac{\int_{-\infty}^\infty \frac{x - y}{t} \, e^{-A(y; x, t)/(2\varepsilon)} \, dy}{\int_{-\infty}^\infty e^{-A(y; x, t)/(2\varepsilon)} \, dy} \qquad (t > 0) . $$ {#eq:pcs-cole-hopf-solution}
 O zaman $u^\varepsilon$'un $t > 0$ için her mertebeden sürekli türevleri vardır, orada @eq:pcs-viscous-burgers denklemini çözer ve $|u^\varepsilon| \le B$'yi sağlar. $g$, $x_0$'da sürekliyse $(x, t) \to (x_0, 0)$ iken $u^\varepsilon(x, t) \to g(x_0)$ olur.
@@ -38,7 +38,7 @@ O zaman $u^\varepsilon$'un $t > 0$ için her mertebeden sürekli türevleri vard
 
 Üsteki $A$ fonksiyonu, $L(q) = \frac12 q^2$ olduğundan, Lax-Oleinik formülünün @eq:pcs-action fonksiyonudur. Sonraki teoremin nedeni budur. $u^\varepsilon(x, t)$ sayısı, $A$'nın en küçük olduğu yerde en büyük olan bir ağırlıkla $\frac{x - y}{t}$'nin ortalamasıdır. Küçük $\varepsilon$ için bütün ağırlık minimum noktasının yakınındadır.
 
-::: theorem thm:pcs-vanishing (Küçük viskozite)
+::: theorem thm:pcs-vanishing (Küçük viskozite) {lean="none: needs the Laplace method for the integrals of the Cole-Hopf formula and the Lax-Oleinik formula, which Mathlib does not have"}
 $g$ sınırlı ve ölçülebilir olsun, $u^\varepsilon$, @eq:pcs-cole-hopf-solution fonksiyonu olsun ve $u$, @eq:pcs-burgers Burgers denkleminin $g$ verileriyle, @eq:pcs-lax-oleinik ile verilen entropi çözümü olsun. O zaman
 $$ u^\varepsilon(x, t) \to u(x, t) \qquad \text{şu durumda: } \varepsilon \to 0 $$ {#eq:pcs-vanishing}
 yakınsaması, $t > 0$ ve $x \notin N_t$ olan her $(x, t)$ noktasında, yani $A(\cdot; x, t)$'nin tek bir minimum noktasının olduğu yerde geçerlidir. Her $t$ için bunlar, sayılabilir sayıda nokta dışında bütün $x$'lerdir, dolayısıyla hemen hemen bütün noktalardır. Ayrıca bütün $t > 0$ ve $R > 0$ için $\int_{-R}^R |u^\varepsilon(x, t) - u(x, t)| \, dx \to 0$ olur.

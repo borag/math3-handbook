@@ -1,7 +1,7 @@
 ---
 title: "Öngörü"
 source: content/P2-statistics/07-bayesian-inference/06-conj-predictive.md
-source_hash: "ed35f984"
+source_hash: "bc3d91f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:conj-predictive (Sonsal öngörü dağılımı)
 $Y$, $\theta$ verildiğinde $X$'ten bağımsız, kütle ya da yoğunluk fonksiyonu $g(y \mid \theta)$ olan yeni bir gözlem olsun. $Y$'nin **sonsal öngörü dağılımı** (posterior predictive distribution), şu kütle ya da yoğunluk fonksiyonuna sahiptir:
 $$ p(y \mid x) = \int_\Theta g(y \mid \theta) \, \pi(\theta \mid x) \, d\theta . $$
+:::
+
+::: lean def:conj-predictive
 :::
 
 Bu, $(\theta, X, Y)$ ortak dağılımı altında $X = x$ verildiğinde $Y$'nin dağılımıdır. Ardışıklık kuralı (@prop:conj-rule-of-succession), tek bir Bernoulli denemesi durumudur.

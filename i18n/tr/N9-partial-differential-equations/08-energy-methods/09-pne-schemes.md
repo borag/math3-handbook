@@ -1,7 +1,7 @@
 ---
 title: "Bir enerjiyi koruyan şemalar"
 source: content/N9-partial-differential-equations/08-energy-methods/09-pne-schemes.md
-source_hash: "1f85e4c3"
+source_hash: "892d22a1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ \langle AV, W \rangle = -\langle DV, DW \rangle . $$ {#eq:pne-sum-parts}
 $\mu = \frac{\tau}{\delta^2}$ olsun. Açık şema ikinci farkı eski anda, kapalı şema ise yeni anda alır (@alg:pht-schemes). Bu ikisinin ortalamasını alan şemaya **Crank-Nicolson şeması** (Crank-Nicolson scheme) denir [@cranknicolson1947]:
 $$ U^{k+1} - U^k = \frac\mu2 \big( A U^{k+1} + A U^k \big) . $$ {#eq:pne-crank}
 
-::: proposition prop:pne-crank (Norm her adım için düşer)
+::: proposition prop:pne-crank (Norm her adım için düşer) {lean="none: needs the invertibility of the Crank-Nicolson matrix and Taylor bounds for the scheme, a long computation not done here"}
 1. Her $\mu > 0$ ve her $U^k$ satırı için @eq:pne-crank denkleminin tek bir $U^{k+1}$ çözümü vardır. Şunu sağlar:
 $$ \lVert U^{k+1} \rVert^2 = \lVert U^k \rVert^2 - \frac\mu2 \, \lVert D (U^{k+1} + U^k) \rVert^2 , $$ {#eq:pne-crank-energy}
 ve $U^k \ne 0$ ise $\lVert U^{k+1} \rVert < \lVert U^k \rVert$'dir.
@@ -61,7 +61,7 @@ Norm her şey değildir. $\mu \le 1$ için iki yarım adım da maksimum ilkesini
 $u_{tt} = c^2 u_{xx}$ için @eq:pwv-leapfrog sıçramalı şeması, $\lambda = \frac{c\tau}{\delta}$ Courant sayısıyla, $U^{k+1} - 2U^k + U^{k-1} = \lambda^2 A U^k$ biçimindedir. Enerjisi aynı anda iki satıra aittir:
 $$ E^{k+1/2} = \frac12 \Big\lVert \frac{U^{k+1} - U^k}{\tau} \Big\rVert^2 + \frac{c^2}{2\delta^2} \, \langle D U^{k+1} , D U^k \rangle . $$ {#eq:pne-leapfrog-energy}
 
-::: proposition prop:pne-leapfrog (Sıçramalı şema bir enerjiyi korur)
+::: proposition prop:pne-leapfrog (Sıçramalı şema bir enerjiyi korur) {lean="none: needs the summation by parts for the leapfrog scheme with the boundary values, a long computation not done here"}
 1. Her $\lambda > 0$ için, sıçramalı şemanın bir çözümünün $E^{k+1/2}$ enerjisi $k$'ye bağlı değildir.
 2. $M^k = \frac12 (U^{k+1} + U^k)$ ortalamasıyla şu geçerlidir:
 $$ E^{k+1/2} \ge \frac{1 - \lambda^2}{2} \Big\lVert \frac{U^{k+1} - U^k}{\tau} \Big\rVert^2 + \frac{c^2}{2\delta^2} \lVert D M^k \rVert^2 . $$ {#eq:pne-leapfrog-positive}

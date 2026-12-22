@@ -1,7 +1,7 @@
 ---
 title: Olabilirlik aralıkları
 source: content/P2-statistics/05-interval-estimation/06-cint-likelihood.md
-source_hash: "064114c6"
+source_hash: "0c78e05b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Wald aralığı, [[log-likelihood]] fonksiyonunu tepe noktasındaki bir paraboll
 $\hat\theta_n$, $\ell_n$ log-olabilirliğini maksimum yapsın. $1 - \alpha$ düzeyindeki **olabilirlik aralığı** (likelihood interval) şu kümedir:
 $$ \bigl\{ \theta \in \Theta : 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta)\bigr) \le \chi^2_{1, \alpha} \bigr\} . $$
 $\alpha = 0.05$ için $\chi^2_{1, 0.05} = 3.841 = 1.96^2$ olur, bu yüzden küme $\ell_n(\theta) \ge \ell_n(\hat\theta_n) - 1.92$ koşulunu sağlayan $\theta$ değerlerini tutar.
+:::
+
+::: lean def:cint-likelihood-interval
 :::
 
 $\ell_n$ içbükey ise, üstel ailede olduğu gibi (Bölüm 3), küme bir aralıktır. Genel durumda aralıkların birleşimi olabilir ve “aralık” adı yalnızca alışkanlıktan kullanılır.

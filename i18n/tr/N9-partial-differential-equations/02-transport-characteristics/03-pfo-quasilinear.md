@@ -1,7 +1,7 @@
 ---
 title: "Kuazi doğrusal denklemler"
 source: content/N9-partial-differential-equations/02-transport-characteristics/03-pfo-quasilinear.md
-source_hash: "9ca69fbd"
+source_hash: "e4633d2a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Demek ki ilk $n - 1$ sütun yüzeyin teğet uzayını gerer ve $a$ yönü bu uza
 $u_x + \frac12 u_y = 0$'ın karakteristik doğruları. (a) Kalın eğri, buluştuğu her doğruyu bir kez ve doğrununkinden farklı bir yönde keser. Demek ki değerleri $u$'yu bu doğrular üzerinde belirler. (b) Kalın eğri, doğrulardan biridir. Değerleri sabit olmak zorundadır ve öteki doğrular üzerindeki $u$ hakkında hiçbir şey söylemez.
 :::
 
-::: theorem thm:pfo-local (Yerel varlık ve teklik)
+::: theorem thm:pfo-local (Yerel varlık ve teklik) {lean="none: Mathlib has no method of characteristics for a quasilinear first-order equation"}
 $n \ge 2$ olsun; $a$ ve $c$, $W \subseteq \mathbb{R}^n \times \mathbb{R}$ açık kümesi üzerinde $C^1$ sınıfından olsun; $\gamma \colon V \to \mathbb{R}^n$ ve $g \colon V \to \mathbb{R}$, $V \subseteq \mathbb{R}^{n-1}$ açık kümesi üzerinde $C^1$ sınıfından olsun ve $y \in V$ için $(\gamma(y), g(y)) \in W$ olsun. Veriler $y_0 \in V$'de karakteristik olmasın. O zaman, $y_0 \in V_0$ olan bir $V_0 \subseteq V$ açık kümesi ve $\gamma(V_0) \subseteq N$ olan bir $N \subseteq \mathbb{R}^n$ açık kümesi vardır ki tek bir $C^1$ $u \colon N \to \mathbb{R}$ fonksiyonu, $(x, u(x)) \in W$ olmak üzere $N$'de @eq:pfo-quasilinear denklemini ve bütün $y \in V_0$ için $u(\gamma(y)) = g(y)$'yi sağlar.
 :::
 

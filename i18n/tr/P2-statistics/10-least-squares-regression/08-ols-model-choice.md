@@ -1,7 +1,7 @@
 ---
 title: Model seçimi
 source: content/P2-statistics/10-least-squares-regression/08-ols-model-choice.md
-source_hash: "555eab7d"
+source_hash: "e8929512"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Bir modeli yeni veride test etmenin doğrudan bir yolu, verinin bir kısmını a
 ::: definition def:ols-loocv (Birini dışarıda bırakan çapraz doğrulama)
 $\hat y_{(i)} = \mathbf{x}_i^{\mathsf T}\hat{\boldsymbol{\beta}}_{(i)}$, $i$ numaralı gözlem olmadan yapılan uyumun $Y_i$ için öngörüsü olsun. Modelin birini dışarıda bırakan **çapraz doğrulama** (cross-validation) hatası şudur:
 $$ \operatorname{CV} = \frac1n\sum_{i=1}^n \big(Y_i - \hat y_{(i)}\big)^2 . $$
+:::
+
+::: lean def:ols-loocv
 :::
 
 Her öngörü hatası dürüsttür: $i$ noktası kendi öngörüsüne katılmamıştır. Mervyn Stone 1974'te çapraz doğrulamayı hem bir öngörücü seçmek hem de onu değerlendirmek için inceledi [@stone1974]. Tanım $n$ uyum ister, ama en küçük kareler için tek bir uyum yeter.

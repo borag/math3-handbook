@@ -1,7 +1,7 @@
 ---
 title: "İntegral çözümleri"
 source: content/N9-partial-differential-equations/10-conservation-laws/02-pcs-integral.md
-source_hash: "89e33809"
+source_hash: "c19e6953"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Birçok kitap *zayıf çözüm* der. Tanım, $u$'nun ölçüsü $0$ olan bir kü
 
 Uygulamada, $t > 0$ için denklemi ve verileri ayrı ayrı kontrol ederiz. Bir $w(t)$ fonksiyonu için, ölçüsü $0$ olan öyle bir $N \subset (0, \infty)$ kümesi varsa ki $t \notin N$ olmak üzere $t \to 0$ iken $w(t) \to c$ olsun, *hemen her $t$ için* $t \to 0$ iken $w(t) \to c$ yazarız.
 
-::: lemma lem:pcs-start (Veriler)
+::: lemma lem:pcs-start (Veriler) {lean="none: needs a cutoff in time with integrals of the data over bounded intervals, a computation not done here"}
 $u$ sınırlı ve ölçülebilir olsun, $\mathbb{R} \times (0, \infty)$ üzerindeki bütün $\psi$ test fonksiyonları için $\iint (u\psi_t + f(u)\psi_x) \, dx \, dt = 0$ olsun ve şu sağlansın:
 $$ \int_{-R}^R |u(x, t) - g(x)| \, dx \to 0 \quad \text{şu durumda: } t \to 0 \text{, şunlar için: hemen her } t , \text{ her } R > 0 . $$ {#eq:pcs-data}
 O zaman $u$, @eq:pcs-law denkleminin bir integral çözümüdür.
@@ -43,7 +43,7 @@ Sıçrama $0$ olabilir: $u_- = u_+$ olmasına izin veririz. Bir $q$ niceliği i�
 $(x, t)$ düzleminde, solda $u_-$ ve sağda $u_+$ limitleriyle bir $x = \sigma(t)$ eğrisi. $(1, -\sigma'(t))$ vektörü eğriye normaldir. Disk, bir test fonksiyonunun desteğidir.
 :::
 
-::: theorem thm:pcs-rankine-hugoniot (Bir sıçramanın hızı)
+::: theorem thm:pcs-rankine-hugoniot (Bir sıçramanın hızı) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 $f \in C^1(\mathbb{R})$ olsun ve $u$'nun $D$'de $x = \sigma(t)$ eğrisi boyunca bir sıçraması olsun. O zaman
 $$ \iint \big( u\psi_t + f(u)\psi_x \big) \, dx \, dt = \int_I \big( \sigma'(t) \, [u] - [f(u)] \big) \, \psi(\sigma(t), t) \, dt $$ {#eq:pcs-jump-integral}
 eşitliği $D$ üzerindeki her $\psi$ test fonksiyonu için geçerlidir. Demek ki sol taraf bütün bu $\psi$'ler için ancak ve ancak

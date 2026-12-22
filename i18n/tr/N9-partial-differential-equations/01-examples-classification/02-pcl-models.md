@@ -1,7 +1,7 @@
 ---
 title: "Model denklemler"
 source: content/N9-partial-differential-equations/01-examples-classification/02-pcl-models.md
-source_hash: "e73f322e"
+source_hash: "58ef610b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Burada $\nu$ dışa doğru normaldir, dolayısıyla $\mathbf{F} \cdot \nu > 0$ b
 $x$ ekseni boyunca bir $F$ akısı için, $x$'ten $x + h$'ye uzanan bir kutudaki denge. Soldan $F(x)$ girer, sağdan $F(x + h)$ çıkar ve kaynak $f$ ekler.
 :::
 
-::: proposition prop:pcl-balance (Bir denge yasasının diferansiyel biçimi)
+::: proposition prop:pcl-balance (Bir denge yasasının diferansiyel biçimi) {lean="none: Mathlib has the divergence theorem only for boxes in Fin n to R, not for a vector field F(x, t) with a time derivative under the integral over all boxes"}
 $J$ bir açık aralık olsun. $u$ ve $u_t$, $U \times J$ üzerinde sürekli, $f$ sürekli, $\mathbf{F}(\cdot, t)$ $U$ üzerinde $C^1$ sınıfından ve $\operatorname{div} \mathbf{F}$, $U \times J$ üzerinde sürekli olsun. O zaman @eq:pcl-balance bütün kapalı $Q \subseteq U$ kutuları ve bütün $t \in J$ için ancak ve ancak şu koşulla sağlanır:
 $$ u_t + \operatorname{div} \mathbf{F} = f \qquad \text{şu kümede: } U \times J . $$ {#eq:pcl-balance-pde}
 :::

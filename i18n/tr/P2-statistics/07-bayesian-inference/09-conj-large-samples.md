@@ -1,7 +1,7 @@
 ---
 title: "Büyük örneklemler ve Bayes faktörleri"
 source: content/P2-statistics/07-bayesian-inference/09-conj-large-samples.md
-source_hash: "9a6dd17e"
+source_hash: "d944dfdd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Aynı veri için, her biri kendi önsel dağılımına sahip $M_0$ ve $M_1$ mode
 
 ::: definition def:conj-bayes-factor (Bayes faktörü)
 $m_0(x)$ ve $m_1(x)$, verinin $M_0$ ve $M_1$ modellerindeki marjinal yoğunlukları olsun. $M_0$'ın $M_1$'e karşı **Bayes faktörü** (Bayes factor) $B_{01}(x) = \frac{m_0(x)}{m_1(x)}$ değeridir.
+:::
+
+::: lean def:conj-bayes-factor
 :::
 
 Modellerin önsel olasılıkları $P(M_0)$ ve $P(M_1)$ ise Bayes kuralı şunu verir:

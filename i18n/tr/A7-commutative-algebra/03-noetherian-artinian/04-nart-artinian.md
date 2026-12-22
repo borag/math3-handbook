@@ -1,7 +1,7 @@
 ---
 title: "Artin halkaları"
 source: content/A7-commutative-algebra/03-noetherian-artinian/04-nart-artinian.md
-source_hash: "4cff8630"
+source_hash: "feb980d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir Artin halkasında her asal ideal maksimaldir. Demek ki sıfırdan farklı bi
 $\mathfrak{p}$, $A$ Artin halkasının bir asalı olsun. $A/\mathfrak{p}$'nin idealleri, $A$'nın $\mathfrak{p}$'yi içeren idealleriyle eşleşir, dolayısıyla $A/\mathfrak{p}$ içindeki azalan zincirler durur. Böylece $A/\mathfrak{p}$ bir Artin tamlık bölgesidir, dolayısıyla A4, @prop:noeth-artinian-domain gereğince bir cisimdir ve $\mathfrak{p}$ maksimaldir. Asalların bir $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1$ zinciri, $\mathfrak{p}_0$'ı has bir idealin içinde bir maksimal ideal yapardı; bu olanaksızdır. Demek ki @def:prsp-krull-dimension gereğince $\dim A = 0$ olur.
 :::
 
+::: lean prop:nart-primes-maximal
+:::
+
 @exr:nart-primes-maximal, $A/\mathfrak{p}$ içindeki $(x) \supseteq (x^2) \supseteq \cdots$ zincirinden doğrudan bir ispat verir.
 
 ::: proposition prop:nart-finite-maximal (Sonlu sayıda maksimal ideal)
@@ -24,6 +27,9 @@ Bir Artin halkasının yalnızca sonlu sayıda maksimal ideali vardır.
 
 ::: proof
 $A$'nın maksimal ideallerinin bütün $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ sonlu kesişimlerinin kümesini ele alalım. Minimal koşulu gereğince bu kümenin bir $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ minimal elemanı vardır. Her $\mathfrak{m}$ maksimal ideali için $\mathfrak{m} \cap \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ kesişimi kümenin içindedir ve daha küçük değildir, dolayısıyla $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$'ye eşittir. O zaman $\mathfrak{m} \supseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n \supseteq \mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_n$ olur. $\mathfrak{m}$ asal olduğundan bir $\mathfrak{m}_i$'yi içerir ve o zaman $\mathfrak{m} = \mathfrak{m}_i$ olur.
+:::
+
+::: lean prop:nart-finite-maximal
 :::
 
 Her asal maksimal olduğundan, bir Artin halkasının Jacobson radikali, yani maksimal ideallerin kesişimi, bütün asalların kesişimidir. @thm:prsp-nilradical gereğince bu, nilradikaldir. A6 onun nilpotent olduğunu ispatladı (A6, @thm:jrad-artinian-nilpotent). Üç olguyu kaydediyoruz.
@@ -36,6 +42,9 @@ olur, bu ideal nilpotenttir ve bir $N \ge 1$ için $(\mathfrak{m}_1 \mathfrak{m}
 
 ::: proof
 İlk iki iddia yukarıda gösterildi. Üçüncüsü için $\operatorname{nil}(A)^N = 0$ olan bir $N$ alın ve $\mathfrak{m}_1 \cdots \mathfrak{m}_r \subseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$ kapsamasını kullanın.
+:::
+
+::: lean cor:nart-artinian-radical
 :::
 
 Demek ki $\operatorname{Spec} A$ sonlu bir $\{\mathfrak{m}_1, \dots, \mathfrak{m}_r\}$ kümesidir. Her nokta kapalıdır, çünkü @eq:prsp-closure-point gereğince $V(\mathfrak{m}_i) = \{\mathfrak{m}_i\}$ olur. Noktaları kapalı olan sonlu bir kümenin her alt kümesi kapalıdır, dolayısıyla topoloji ayrıktır.

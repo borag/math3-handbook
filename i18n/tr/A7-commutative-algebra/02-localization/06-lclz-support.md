@@ -1,7 +1,7 @@
 ---
 title: "Sıfırlayan ve destek"
 source: content/A7-commutative-algebra/02-localization/06-lclz-support.md
-source_hash: "84a218b2"
+source_hash: "fe5bd73f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ $k[x]$ üzerindeki $k[x]/(x)$ modülü $(x)$ noktasında yaşar: öteki her $\ma
 $A$ üzerindeki bir $M$ modülü için **modülün sıfırlayanı** (annihilator of a module), $\operatorname{Ann}(M) = \{a \in A : am = 0 \text{, şu elemanların her biri için: } m \in M\}$ idealidir.
 :::
 
+::: lean def:lclz-annihilator
+:::
+
 ::: definition def:lclz-support (Bir modülün desteği)
 $A$ üzerindeki bir $M$ modülü için **modülün desteği** (support of a module), $\operatorname{Supp} M = \{\mathfrak{p} \in \operatorname{Spec} A : M_{\mathfrak{p}} \neq 0\}$ kümesidir.
+:::
+
+::: lean def:lclz-support
 :::
 
 @prop:lclz-exact-local gereğince ancak ve ancak $\operatorname{Supp} M$ boş ise $M = 0$'dır. Bir $A/I$ devirli modülü için sıfırlayan $I$'dır. @eq:lclz-quotient gereğince $(A/I)_{\mathfrak{p}} = A_{\mathfrak{p}}/IA_{\mathfrak{p}}$'dir ve @lem:lclz-ideals gereğince bu, ancak ve ancak $I$, $A \setminus \mathfrak{p}$ ile kesişiyorsa, yani $I \not\subseteq \mathfrak{p}$ ise $0$'dır. Dolayısıyla
@@ -27,6 +33,9 @@ $M$ sonlu üreteçli bir $A$-modül olsun. O zaman $\operatorname{Supp} M = V(\o
 $\mathfrak{p}$, $\operatorname{Ann}(M) \not\subseteq \mathfrak{p}$ olan bir asal olsun ve $a \notin \mathfrak{p}$ olan bir $a \in \operatorname{Ann}(M)$ seçin. O zaman her $m/s \in M_{\mathfrak{p}}$ için $m/s = am/(as) = 0$'dır, dolayısıyla $\mathfrak{p} \notin \operatorname{Supp} M$'dir. İspatın bu yarısı sonluluk gerektirmez.
 
 Tersine, $m_1, \dots, m_n$, $M$'yi üretsin ve $M_{\mathfrak{p}} = 0$ olduğunu varsayalım. O zaman her $m_i/1 = 0$'dır, dolayısıyla bir $u_i \notin \mathfrak{p}$ için $u_i m_i = 0$'dır. $u = u_1 \cdots u_n$ çarpımı $\mathfrak{p}$ içinde değildir ve her $m_i$'yi sıfırlar, dolayısıyla $u \in \operatorname{Ann}(M)$ ve $\operatorname{Ann}(M) \not\subseteq \mathfrak{p}$'dir.
+:::
+
+::: lean thm:lclz-support
 :::
 
 Düzlem üzerindeki iki modül, desteğin ne gördüğünü gösterir (@fig:lclz-support). $k[x, y]/(xy)$ için destek $V(xy)$, yani iki eksendir. $k[x, y]/(x^2, xy)$ için $V(x^2, xy) = V(x)$, yani $y$-eksenidir, çünkü $x^2$'yi içeren bir asal $x$'i içerir. Bu modül $k[x, y]/(x)$'ten farklıdır, ama yalnızca orijinde. $y \notin \mathfrak{p}$ olan bir $\mathfrak{p} \ni x$ asalında $y$ elemanı tersinirdir, dolayısıyla $x = xy/y$, $(x^2, xy)A_{\mathfrak{p}}$'nin içindedir ve iki yerelleştirme aynıdır. Destek, @ex:prsp-embedded örneğinde karşılaşılan bu gömülü noktayı unutur.
@@ -43,6 +52,9 @@ Bir $0 \to M' \to M \to M'' \to 0$ tam dizisi için $\operatorname{Supp} M = \op
 
 ::: proof
 $0 \to M'_{\mathfrak{p}} \to M_{\mathfrak{p}} \to M''_{\mathfrak{p}} \to 0$ dizisi tamdır. Dolayısıyla ancak ve ancak $M'_{\mathfrak{p}} = 0$ ve $M''_{\mathfrak{p}} = 0$ ise $M_{\mathfrak{p}} = 0$'dır.
+:::
+
+::: lean prop:lclz-support-exact
 :::
 
 Dolayısıyla $M \oplus N$'nin desteği $\operatorname{Supp} M \cup \operatorname{Supp} N$'dir. $\mathbb{Z}/12 \cong \mathbb{Z}/4 \oplus \mathbb{Z}/3$ için, $V(12)$'nin öngördüğü gibi, $\{(2), (3)\}$'tür. Aynı biçimde $k[x]/(x^2(x - 1))$'in $k[x]$ üzerindeki desteği $V(x^2(x - 1)) = \{(x), (x - 1)\}$'dir. $(x)$'te $x - 1$ çarpanı tersinirdir ve yerel halka, bir nilpotenti olan $k[x]_{(x)}/(x^2)$'dir. $(x - 1)$'de ise $k[x]_{(x - 1)}/(x - 1) \cong k$'dir.

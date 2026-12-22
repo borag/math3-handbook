@@ -1,7 +1,7 @@
 ---
 title: Pivotlar
 source: content/P2-statistics/05-interval-estimation/02-cint-pivots.md
-source_hash: "d8f9e072"
+source_hash: "1405cde4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:cint-pivot (Pivot)
 Veriye ve parametreye bağlı, $P_\theta$ altındaki dağılımı her $\theta \in \Theta$ için aynı ve bilinen bir $Q(X, \theta)$ fonksiyonuna **pivot** denir.
+:::
+
+::: lean def:cint-pivot
 :::
 
 Pivot bir istatistik değildir, çünkü $\theta$ içerir. $\sigma$ bilinen normal bir örneklem için $\frac{\sqrt n(\bar X_n - \mu)}{\sigma}$, dağılımı $\mathcal N(0, 1)$ olan bir pivottur. $\sigma$ bilinmiyorsa onun yerine $S_n$ koyun: @cor:sdist-t-normal-sample gereğince $\frac{\sqrt n(\bar X_n - \mu)}{S_n}$ her $\mu$ ve $\sigma$ için $t(n - 1)$ dağılımına sahiptir.
@@ -24,6 +27,9 @@ Her $x$ için $\theta \mapsto Q(x, \theta)$ sürekli ve kesin monoton ise $C(X)$
 Her $\theta$ için $\{\theta \in C(X)\}$ ve $\{a \le Q(X, \theta) \le b\}$ olayları aynıdır. $P_\theta$ altında $Q(X, \theta)$ değişkeninin dağılım fonksiyonu $G$'dir ve süreklidir, dolayısıyla $P(Q = a) = 0$ olur ve şu eşitlik elde edilir:
 $$ P_\theta(\theta \in C(X)) = G(b) - G(a) = 1 - \alpha_2 - \alpha_1 = 1 - \alpha . $$
 $Q(x, \cdot)$ sürekli ve kesin artan ise $a \le Q(x, \theta) \le b$ koşulunu sağlayan $\theta$ kümesi, $Q(x, \theta) = a$ ve $Q(x, \theta) = b$ denklemlerinin çözümleri arasındaki, $\Theta$'ya kırpılmış aralıktır. Azalan bir $Q$ için durum aynıdır, yalnızca uçlar yer değiştirir.
+:::
+
+::: lean thm:cint-pivot-interval
 :::
 
 Olağan seçim $\alpha_1 = \alpha_2 = \frac\alpha2$, yani eşit kuyruklardır. @fig:cint-pivot, $t$ pivotu için pivotun dağılımından aralığa geçişi gösteriyor.

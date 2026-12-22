@@ -1,14 +1,14 @@
 ---
 title: "Notlar"
 source: content/G5-algebraic-topology/10-cup-products/notes.md
-source_hash: "150ca00f"
+source_hash: "b2b4db36"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Künneth 1923'te manifoldların bir çarpımının Betti sayılarını ve burulmasını hesapladı [@kunneth1923]; bu, @thm:cup-kunneth teoreminin homoloji biçimidir. Kohomoloji üzerindeki çarpım ancak kohomolojinin kendisinden sonra geldi. Alexander kohomolojiyi 1936'da [@alexander1936], bağlantılılık halkası dediği bir kozincir çarpımıyla birlikte tanımladı. Whitney'nin 1938 tarihli makalesi [@whitney1938b] ön yüzler ve arka yüzlerle @eq:cup-cup formülünü, kap çarpımını ve kup çarpımı adını verdi.
+Künneth, manifoldların bir çarpımının Betti sayılarını 1923'te [@kunneth1923], burulmasını 1924'te [@kunneth1924] hesapladı; bu, @thm:cup-kunneth teoreminin homoloji biçimidir. Kohomoloji üzerindeki çarpım ancak kohomolojinin kendisinden sonra geldi. Alexander kohomolojiyi 1936'da [@alexander1936], bağlantılılık halkası dediği bir kozincir çarpımıyla birlikte tanımladı. Whitney'nin 1938 tarihli makalesi [@whitney1938b] ön yüzler ve arka yüzlerle @eq:cup-cup formülünü, kap çarpımını ve kup çarpımı adını verdi.
 
 Hopf, $S^3 \to S^2$ dönüşümlerinin değişmezini 1931'de [@hopf1931], iki noktanın ters görüntülerinin bağlanma sayısı olarak tanımladı. Kendi dönüşümünün değişmezinin $1$ olduğunu gösterdi; bu, farklı boyutlu küreler arasında sıfıra homotop olmayan ilk dönüşümdür. $C_f$'deki kup karesiyle verilen tanım, kup çarpımlarından sonra geldi. Borsuk antipodal noktalar hakkındaki teoremi 1933'te [@borsuk1933], onu Ulam'ın tahmin ettiğine dair bir açıklamayla ispatladı. Stone ve Tukey, jambonlu sandviç teoremini bütün boyutlarda ölçüler için 1942'de ispatladı [@stonetukey1942].
 

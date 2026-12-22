@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüzleştirme ve zamanın yönü"
 source: content/N9-partial-differential-equations/05-heat-equation/08-pht-smoothing.md
-source_hash: "25670ece"
+source_hash: "b4d45711"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 @thm:pht-cauchy gereğince $K_t * g$ çözümü, $g$'nin sıçramaları olsa bile, $t > 0$ için pürüzsüzdür. Daha fazlası doğrudur: uzay ve zamanın küçük bir parçasındaki her çözüm, dışarıda ne olursa olsun, pürüzsüzdür.
 
-::: definition def:pht-smoothing (Pürüzsüzleştirme etkisi)
+::: definition def:pht-smoothing (Pürüzsüzleştirme etkisi) {lean="none: an informal name for the smoothness of solutions for t > 0, not a definition to state"}
 Bir evrim denkleminin çözümlerinin, $t = 0$'daki verileri pürüzsüz olmadığında da, her $t > 0$ anında her mertebeden türevleri varsa, denklemin bir **pürüzsüzleştirme etkisi** (smoothing effect) vardır.
 :::
 
 Taşıma denkleminin böyle bir etkisi yoktur: bir köşeyi taşır ve korur.
 
-::: proposition prop:pht-interior (İçeride pürüzsüzlük)
+::: proposition prop:pht-interior (İçeride pürüzsüzlük) {lean="none: Mathlib has no interior regularity for the heat equation with a cutoff and a heat kernel representation"}
 $U \subset \mathbb{R}^n$ açık olsun; $u$'nun $U \times (0, T]$ üzerinde sürekli $u_t$, $u_{x_i}$, $u_{x_i x_j}$ türevleri olsun ve orada $u_t = \Delta u$ olsun.
 
 1. $u$'nun $U \times (0, T]$ üzerinde her mertebeden sürekli kısmi türevleri vardır.

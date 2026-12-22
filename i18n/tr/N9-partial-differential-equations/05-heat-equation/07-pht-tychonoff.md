@@ -1,7 +1,7 @@
 ---
 title: "Tychonoff örneği"
 source: content/N9-partial-differential-equations/05-heat-equation/07-pht-tychonoff.md
-source_hash: "41d2bff7"
+source_hash: "ee6bd818"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $t \le 0$ için $0$ olan, daha sonra ise $0$ olmayan bir $\varphi$ fonksiyonu is
 $$ \varphi(t) = e^{-1/t^2} \ \text{ şunun için: } t > 0 , \qquad \varphi(t) = 0 \ \text{ şunun için: } t \le 0 $$ {#eq:pht-flat}
 Bütün türevleri $0$'da $0$'dır (@ex:tay-flat). $t > 0$ için türevleri büyüktür ve soru, serinin yakınsayıp yakınsamadığıdır.
 
-::: lemma lem:pht-flat-derivatives (Düz fonksiyonun türevleri)
+::: lemma lem:pht-flat-derivatives (Düz fonksiyonun türevleri) {lean="none: Mathlib has no Cauchy estimates for the derivatives of exp(-1/t^2) of all orders in this form"}
 Bütün $k \ge 0$ ve $t > 0$ için şu geçerlidir:
 $$ |\varphi^{(k)}(t)| \le k! \Big( \frac8t \Big)^k e^{-1/(2t^2)} \le k! \, 8^k \Big( \frac ke \Big)^{k/2} , $$ {#eq:pht-flat-bound}
 burada $k = 0$ için son çarpan $1$'dir.
@@ -30,7 +30,7 @@ Demek ki $\frac{1}{(1+w)^2}$'nin gerçek kısmı en az $\frac12$, $\frac{1}{z^2}
 İkincisi için $s = \frac1t$ alın. $s^k e^{-s^2/2}$ fonksiyonu $s > 0$ üzerinde maksimumunu $ks^{k-1} = s^{k+1}$ olan yerde, dolayısıyla $s = \sqrt k$'de alır. Oradaki değer $k^{k/2} e^{-k/2}$'dir.
 :::
 
-::: theorem thm:pht-tychonoff (Tychonoff örneği)
+::: theorem thm:pht-tychonoff (Tychonoff örneği) {lean="none: needs the bounds for the derivatives of the flat function and a series of them, which Mathlib does not have"}
 $\varphi$, @eq:pht-flat fonksiyonu olsun. @eq:pht-tychonoff serisi bütün $(x, t) \in \mathbb{R}^2$ için yakınsar ve $u$ toplamının şu özellikleri vardır.
 
 1. $u$'nun $\mathbb{R}^2$ üzerinde her mertebeden sürekli kısmi türevleri vardır ve $u_t = u_{xx}$'tir.

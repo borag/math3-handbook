@@ -1,7 +1,7 @@
 ---
 title: İspat
 source: content/N5-complex-analysis/10-riemann-mapping/05-rmt-proof.md
-source_hash: "07f3a21e"
+source_hash: "eaef5949"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\mathcal{S}_a$ ailesi boş değildir.
 $b \in \mathbb{C} \setminus U$ seçin. $z - b$ fonksiyonu $U$ üzerinde birebirdir ve orada sıfırı yoktur. @prop:rmt-square-root gereğince $U$ üzerinde birebir bir $h$ karekökü vardır ve $h(U)$ kümesi $-h(U)$ kümesiyle kesişmez. $h(U)$ kümesi açıktır, bu yüzden $\rho > 0$ olmak üzere bir $D(h(a), \rho)$ diski içerir. O zaman $-h(U)$ kümesi $D(-h(a), \rho)$ diskini içerir ve $h(U)$ bu diskle kesişmez: her $z \in U$ için $|h(z) + h(a)| \ge \rho$. Böylece
 $$ g_0(z) = \frac{\rho}{h(z) + h(a)} $$
 fonksiyonu $U$ üzerinde holomorf ve birebirdir ve $|g_0| \le 1$ olur. Sabit değildir, bu yüzden maksimum modül ilkesine göre $|g_0| < 1$ olur. $\varphi_{g_0(a)}$ diskin bir otomorfizmasıdır ve $g_0(a)$'yı $0$'a götürür (@prop:conf-phi), bu yüzden $\varphi_{g_0(a)} \circ g_0$ dönüşümü $\mathcal{S}_a$ içinde yer alır.
+:::
+
+::: lean prop:rmt-nonempty
 :::
 
 ## En büyük türev

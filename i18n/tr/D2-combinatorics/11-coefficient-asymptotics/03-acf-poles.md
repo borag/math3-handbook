@@ -1,7 +1,7 @@
 ---
 title: Rasyonel ve meromorf fonksiyonlar
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "ba468b33"
+source_hash: "f0fd0b5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ $[n]$ kümesinin [[derangement|düzensiz sıralamalarının]] sayısı olan $D_n
 :::
 
 ::: proof
-@cor:lbl-derangements-egf gereğince $\sum D_n z^n/n! = e^{-z}/(1 - z)$ olur. Bu fonksiyon $z = 1$ dışında analitiktir ve orada $(1 - z) A(z) \to e^{-1}$ olur. @thm:acf-meromorphic her $R' > 1$ ile uygulanır. İkinci iddia için $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$ olduğundan $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$ olur. Bu da $n \ge 1$ için $\tfrac12$'den küçüktür.
+@cor:lbl-derangements-egf gereğince $\sum D_n z^n/n! = e^{-z}/(1 - z)$ olur. Bu fonksiyon $z = 1$ dışında analitiktir ve orada $(1 - z) A(z) \to e^{-1}$ olur. @thm:acf-meromorphic her $R' > 1$ ile uygulanır. İkinci iddia için $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$ olduğundan $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$ olur, çünkü işaretler almaşıktır ve terimler azalır. $n \ge 1$ için bu en çok $\tfrac12$'dir.
 :::
 
 ::: lean prop:acf-derangements

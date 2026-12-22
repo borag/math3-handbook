@@ -1,7 +1,7 @@
 ---
 title: "Krull kesişim teoremi"
 source: content/A7-commutative-algebra/08-completion-artin-rees/07-acmp-krull-intersection.md
-source_hash: "bb4c6cf4"
+source_hash: "6399a7cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $N$ modülü A4, @prop:noeth-fg-module gereğince sonlu üreteçlidir. Determina
 3. $M = A$ alın. 1. maddede $1 \notin I$ olduğundan $1 - r \neq 0$'dır. O zaman bir tamlık bölgesinde $(1 - r)N = 0$, $N = 0$ verir.
 :::
 
+::: lean thm:acmp-krull-intersection
+:::
+
 2\. madde, genellikle **Krull kesişim teoremi** (Krull intersection theorem) denen ifadedir. 3. maddenin ispatı, bir tamlık bölgesi üzerindeki, $ax = 0$ olmasının $a = 0$ ya da $x = 0$ olmasını gerektirdiği bir $M$ modülü için de aynıdır. $I$ üzerinde bir koşul gereklidir. $I = (3)$ ile $\mathbb{Z}/6$ içinde kesişim $N = (3)$'tür ve $r = 3$, $(1 - 3) \cdot 3 = -6 = 0$ eşitliğini sağlar. $\mathbb{Z}/6$'nın $(3)$'teki tamlaması $\mathbb{Z}/3$'tür, dolayısıyla $N$'yi unutur.
 
 ::: corollary cor:acmp-embeds (Bir yerel Noether halkası tamlamasının içine gömülür)
@@ -37,6 +40,9 @@ $A$, maksimal ideali $\mathfrak{m}$ olan bir yerel Noether halkası ve $\hat{\ }
 
 ::: proof
 Çekirdek $\bigcap \mathfrak{m}^nM$ olduğundan 1. madde, teoremin 2. maddesidir. 2. madde için teoremi, $\mathfrak{m}^n(M/N)$ alt modülü $(N + \mathfrak{m}^nM)/N$ olan $M/N$'ye uygulayın. 3. madde için $a \in J\hat{A} \cap A$ olsun. $\hat{A} \to A/\mathfrak{m}^n$ dönüşümü $J\hat{A}$'yı $(J + \mathfrak{m}^n)/\mathfrak{m}^n$'ye gönderir. Demek ki her $n$ için $a \in J + \mathfrak{m}^n$ ve 2. madde gereğince $a \in J$ olur.
+:::
+
+::: lean cor:acmp-embeds
 :::
 
 3\. madde, $A$'nın bir elemanının bir idealin içinde olup olmadığına, kuvvet serileriyle hesabın olanaklı olduğu $\hat{A}$ içinde karar vermemizi sağlar.

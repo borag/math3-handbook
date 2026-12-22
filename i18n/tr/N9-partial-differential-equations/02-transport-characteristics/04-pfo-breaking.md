@@ -1,7 +1,7 @@
 ---
 title: "Çözümler kırıldığında"
 source: content/N9-partial-differential-equations/02-transport-characteristics/04-pfo-breaking.md
-source_hash: "3d2483de"
+source_hash: "d5fb175f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Komşu doğrular ne zaman buluşur? $\xi$'den çıkan doğrunun $t$ zamanındaki
 $$ \Phi_t(\xi) = \xi + t F(\xi) , \qquad F = a \circ g . $$ {#eq:pfo-phi}
 $\Phi_t'(\xi) = 1 + tF'(\xi) > 0$ olduğu sürece $\Phi_t$ dönüşümü noktaların sırasını korur. Bunun bir $\xi$ için bozulduğu ilk zaman, en negatif $F'(\xi)$ ile $-1/F'(\xi)$'dir.
 
-::: theorem thm:pfo-breaking (Kırılma zamanı)
+::: theorem thm:pfo-breaking (Kırılma zamanı) {lean="none: Mathlib has no method of characteristics for a quasilinear first-order equation and no time of breaking"}
 $a, g \in C^1(\mathbb{R})$, $F = a \circ g$ ve $m = \inf_{\xi \in \mathbb{R}} F'(\xi)$ olsun; $m = -\infty$ olabilir. $m \ge 0$ ise $T = \infty$, $-\infty < m < 0$ ise $T = -\frac1m$, $m = -\infty$ ise $T = 0$ olsun.
 
 1. $T > 0$ ise @eq:pfo-conservation probleminin $\mathbb{R} \times [0, T)$ üzerinde $C^1$ sınıfından tek bir $u$ çözümü vardır. Bu çözüm bütün $\xi \in \mathbb{R}$ ve $0 \le t < T$ için $u(\Phi_t(\xi), t) = g(\xi)$'yi sağlar.

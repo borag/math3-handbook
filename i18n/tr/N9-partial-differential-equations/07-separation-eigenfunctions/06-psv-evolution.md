@@ -1,7 +1,7 @@
 ---
 title: "Herhangi bir sınırlı açık küme üzerinde ısı ve dalgalar"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/06-psv-evolution.md
-source_hash: "71c68786"
+source_hash: "c2ab9b23"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $U$ sınırlı, açık ve boş olmayan bir küme olsun ve $\lambda_k$ ile $\varp
 $$ u(x, t) = \sum_{k=1}^\infty c_k \, e^{-\lambda_k t} \varphi_k(x) , \qquad c_k = \langle g, \varphi_k \rangle . $$ {#eq:psv-heat-series}
 $\varphi_k$'lerin $U$'nun içindeki türevleri için bir sınıra ihtiyacımız var. Onu $U \times \mathbb{R}$'ye geçiş verir.
 
-::: lemma lem:psv-interior (İçeride bir sınır)
+::: lemma lem:psv-interior (İçeride bir sınır) {lean="none: Mathlib has no interior elliptic regularity for weak eigenfunctions"}
 $K \subset U$ kompakt, $0 < \varepsilon < \mathrm{dist}(K, \partial U)$ ve $\partial^\alpha$, $x$'e göre bir türev olsun. Öyle bir $C$ sabiti vardır ki her sonlu $f = \sum b_k \varphi_k$ toplamı için şu geçerlidir:
 $$ \max_K |\partial^\alpha f| \le C \Big( \sum b_k^2 \, e^{2\varepsilon\sqrt{\lambda_k}} \Big)^{1/2} . $$
 :::
@@ -19,7 +19,7 @@ $$ \max_K |\partial^\alpha f| \le C \Big( \sum b_k^2 \, e^{2\varepsilon\sqrt{\la
 $h(x, s) = \sum b_k e^{\sqrt{\lambda_k} s} \varphi_k(x)$ fonksiyonu $U \times \mathbb{R}$'de harmoniktir ve $h(x, 0) = f(x)$'tir. $\rho_\varepsilon$, $\mathbb{R}^{n+1}$ üzerinde, $\varepsilon$ yarıçaplı yuvarın dışında $0$ olan radyal bir yumuşatıcı olsun. $K$'nin yakınındaki $x$ için @eq:plp-mollified gereğince $f(x) = \int h(y, s) \rho_\varepsilon(x - y, -s) \, dy \, ds$'dir. $\partial^\alpha$ türevi $\rho_\varepsilon$'un üzerine düşer. Cauchy-Schwarz eşitsizliği gereğince $|\partial^\alpha f(x)|^2$, en çok bir sabit çarpı $\int_{-\varepsilon}^{\varepsilon} \int_U h^2 \, dy \, ds$'dir. İçteki integral $\sum b_k^2 e^{2\sqrt{\lambda_k} s} \le \sum b_k^2 e^{2\varepsilon\sqrt{\lambda_k}}$'dir.
 :::
 
-::: proposition prop:psv-heat-general (Sınırlı bir açık küme üzerinde ısı)
+::: proposition prop:psv-heat-general (Sınırlı bir açık küme üzerinde ısı) {lean="none: needs the Dirichlet eigenfunctions of a bounded open set, which Mathlib does not have"}
 $g \in L^2(U)$ olsun.
 
 1. @eq:psv-heat-series serisi ve bütün türev serileri $U \times (0, \infty)$'un kompakt alt kümeleri üzerinde düzgün yakınsar. Demek ki $u$ orada $C^\infty$ sınıfındandır ve $u_t = \Delta u$'dur.

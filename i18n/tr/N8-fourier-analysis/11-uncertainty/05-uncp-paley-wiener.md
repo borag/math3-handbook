@@ -1,7 +1,7 @@
 ---
 title: "Paley-Wiener teoremi"
 source: content/N8-fourier-analysis/11-uncertainty/05-uncp-paley-wiener.md
-source_hash: "b6c8b63a"
+source_hash: "0effc65e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Böyle bir $F$'ye tipi $\tau$ olan **üstel tipte tam fonksiyon** (entire functi
 
 Demek ki tipin $\tau$ olması, tipin en çok $\tau$ olması demektir. $e^{i\tau z}$, $\sin \tau z$ ve $\cos \tau z$ fonksiyonlarının tipi $\tau$, polinomların tipi $0$'dır, $e^{z^2}$'nin ise tipi yoktur.
 
-::: theorem thm:uncp-paley-wiener (Paley-Wiener teoremi)
+::: theorem thm:uncp-paley-wiener (Paley-Wiener teoremi) {lean="none: Mathlib has no Paley-Wiener theorem"}
 $f \in L^2(\mathbb{R})$ ve $M \ge 0$ olsun. Aşağıdakiler denktir.
 
 1. $|\xi| > M$ olan hemen her $\xi$ için $\hat f(\xi) = 0$'dır.

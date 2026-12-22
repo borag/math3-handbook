@@ -1,7 +1,7 @@
 ---
 title: Bootstrap neden işe yarar
 source: content/P2-statistics/09-bootstrap/05-boot-consistency.md
-source_hash: "fb245888"
+source_hash: "5f887e30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ Dolayısıyla $n(X_{(n)} - X_{(n)}^*)$ için bootstrap dağılım fonksiyonu, $n
 Yeniden örneklem, en büyük veri değerini ancak ve ancak $n$ bağımsız $J_j$ indeksinin hiçbiri ona işaret etmiyorsa kaçırır. Her indeks onu $1 - \frac1n$ olasılıkla kaçırır, dolayısıyla $P^*(X_{(n)}^* < X_{(n)}) = (1 - \frac1n)^n$ olur. $\ln(1 - u) \le -u$ olduğundan $(1 - \frac1n)^n \le e^{-1}$ bulunur ve @lem:clt-exp-limit, $c_n = -1$ ile limiti $e^{-1}$ olarak verir.
 
 Gerçek dağılım için ancak ve ancak bütün $X_i < \theta - \frac tn$ ise $n(\theta - X_{(n)}) > t$ olur. Bunun olasılığı $(1 - \frac{t}{n\theta})^n$ olur ve @lem:clt-exp-limit, $c_n = -\frac t\theta$ ile limiti verir. $t = 0$ noktasında gerçek dağılım fonksiyonu 0'dır, bootstrap dağılım fonksiyonu ise $P^*(X_{(n)}^* = X_{(n)}) \ge 1 - e^{-1}$ olur.
+:::
+
+::: lean thm:boot-max-fails
 :::
 
 @fig:boot-max, bir örneklem için 0 noktasındaki sıçramayı gösterir.

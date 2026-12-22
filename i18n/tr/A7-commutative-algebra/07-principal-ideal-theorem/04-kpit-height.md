@@ -1,7 +1,7 @@
 ---
 title: "Yükseklik teoremi"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/04-kpit-height.md
-source_hash: "7250ab83"
+source_hash: "df093d96"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $J = (y_1, \dots, y_{n - 1}) \subseteq \mathfrak{q}$ diyelim. $J$'yi ve $x_n$'yi
 *Tümevarım.* O hâlde $A/J$ içinde $\mathfrak{p}/J$ asalı, $x_n$'nin sınıfının ürettiği esas ideal üzerinde minimaldir. @thm:kpit-principal gereğince yüksekliği en çok $1$'dir. $\mathfrak{q}/J$'yi kesin olarak içerir, dolayısıyla $\mathfrak{q}/J$'nin yüksekliği $0$'dır, yani $\mathfrak{q}$, $J$ üzerinde minimaldir. $J$'nin $n - 1$ üreteci olduğundan tümevarım $\operatorname{ht}(\mathfrak{q}) \le n - 1$ verir.
 :::
 
+::: lean thm:kpit-height
+:::
+
 @eq:kpit-change hilesi, $\mathfrak{p}$ asalı $(y_1, \dots, y_{n - 1}, x_n)$ üzerindeki biricik asal olarak kalırken $x_1, \dots, x_{n - 1}$'i $\mathfrak{q}$'nun $y_i$ elemanlarıyla takas eder. Örneğin $A = k[x, y]_{(x, y)}$, $\mathfrak{p} = (x, y)$ ve $\mathfrak{p}$'nin hemen altındaki bir asal olan $\mathfrak{q} = (y^2 - x^3)$ olsun; üreteçler $x_1 = y$ ve $x_2 = x$ olsun. O zaman $x \notin \mathfrak{q}$'dur ve $y^2 = (y^2 - x^3) + x^2 \cdot x$, $r = 2$ ile @eq:kpit-change eşitliğidir. Demek ki $y_1 = y^2 - x^3$'tür ve $\mathfrak{q}$ bu tek eleman üzerinde minimaldir. O hâlde $\operatorname{ht}(\mathfrak{q}) \le 1$ ve $\operatorname{ht}(\mathfrak{p}) \le 2$ olur.
 
 @fig:kpit-cutting geometriyi gösterir. Cebirsel kapalı bir cisim üzerinde her denklem bir bileşenin boyutunu en çok bir düşürür.
@@ -40,6 +43,9 @@ $(A, \mathfrak{m}, k)$ bir yerel Noether halkası olsun. Her asallar zinciri $\m
 1. Bir $(A, \mathfrak{m}, k)$ yerel Noether halkası için
 $$ \dim A \le \dim_k \mathfrak{m}/\mathfrak{m}^2 < \infty . $$ {#eq:kpit-embedding-bound}
 2. Bir Noether halkasının her $\mathfrak{p}$ asalının yüksekliği sonludur ve en çok $\mathfrak{p}$'nin üreteçlerinin sayısıdır.
+:::
+
+::: lean cor:kpit-local-finite
 :::
 
 İspat @exr:kpit-local-finite alıştırmasıdır. Bu, Bölüm 1'de verilen bir sözü yerine getirir. Bir Noether halkasının kendisinin boyutu, @sec:kpit-examples kısmındaki Nagata örneğinin gösterdiği gibi, yine de sonsuz olabilir. $(x, y)$'de yerelleştirilmiş $k[x, y]$ için @eq:kpit-embedding-bound eşitsizliğinin iki tarafı da $2$'dir. Sivri noktalı eğri için, yani $A = k[x, y]_{(x, y)}/(y^2 - x^3)$ için, sol taraf $1$, sağ taraf $2$'dir, çünkü $y^2 - x^3 \in \mathfrak{m}^2$'dir. Bölüm 11, eşitliğin geçerli olduğu yerel halkaları, yani düzenli yerel halkaları inceler.

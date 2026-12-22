@@ -1,7 +1,7 @@
 ---
 title: "Karşıt"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/05-kpit-converse.md
-source_hash: "c70f1dc2"
+source_hash: "95f2f0dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $\mathfrak{q}$, $I_i$ üzerinde minimal olsun. $I_{i - 1}$'i içerir, dolayısı
 
 Sonunda $I_n \subseteq \mathfrak{p}$ olur, dolayısıyla $\mathfrak{p}$, $I_n$ üzerinde minimal olan ve yüksekliği $n$ olan bir $\mathfrak{q}$ asalını içerir. $\mathfrak{q} \neq \mathfrak{p}$ ise $\operatorname{ht}(\mathfrak{p}) \ge n + 1$ olur. Demek ki $\mathfrak{p} = \mathfrak{q}$, $I_n$ üzerinde minimaldir.
 2. @cor:kpit-local-finite gereğince $d = \operatorname{ht}(\mathfrak{m})$ sonludur. 1. maddeyi $\mathfrak{m}$'ye uygulayın. Her asal $\mathfrak{m}$'nin içindedir, dolayısıyla $\mathfrak{m}$, $(x_1, \dots, x_d)$'yi içeren biricik asaldır ve bu idealin radikali $\mathfrak{m}$'dir.
+:::
+
+::: lean thm:kpit-converse
 :::
 
 İspat, @fig:kpit-converse içindeki resmin gösterdiği gibi, her $x_i$'yi asaldan kaçınmayla seçer. 1. madde, $\mathfrak{p}$'nin $(x_1, \dots, x_n)$'nin radikali olduğunu söylemez. @sec:kpit-examples kısmındaki burulmuş kübikte olduğu gibi, onun üzerinde başka asallar da minimal olabilir. 2. maddenin elemanları bir parametre sistemidir; bu kavramı Bölüm 9 inceler.

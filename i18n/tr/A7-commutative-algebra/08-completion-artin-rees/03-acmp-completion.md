@@ -1,7 +1,7 @@
 ---
 title: "Tamlama"
 source: content/A7-commutative-algebra/08-completion-artin-rees/03-acmp-completion.md
-source_hash: "048fbacc"
+source_hash: "71e71ce7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $M/I^nM$ bölüm modülü, $M$'nin bir elemanını $I^nM$ içindeki bir hata far
 Bir $A$-modülü $M$'nin **$I$-adik tamlama**sı ($I$-adic completion) şu ters limittir:
 $$ \hat{M} = \varprojlim M/I^nM = \Big\{ (x_n)_{n \ge 1} : x_n \in M/I^nM , \; x_{n+1} \mapsto x_n \text{, şu değerlerin her biri için: } n \Big\} . $$
 $M = A$ için bu, işlemleri her bileşende yapılan bir $\hat{A}$ halkasıdır ve $\hat{M}$, $(a_n)(x_n) = (a_nx_n)$ ile bir $\hat{A}$-modülüdür.
+:::
+
+::: lean def:acmp-completion
 :::
 
 ::: figure fig:acmp-inverse-limit {fig=a7-acmp-inverse-limit width=0.7}
@@ -32,6 +35,9 @@ $(M_n)$, $M$'nin, her $n$ için $I^nM \subseteq M_n$ ve $M_{n+c} \subseteq I^nM$
 $I^nM \subseteq M_n$ kapsamaları $(x_n) \mapsto (x_n \bmod M_n)$ dönüşümünü verir. Öteki yönde $M_{n+c} \subseteq I^nM$, $M/M_{n+c} \to M/I^nM$ dönüşümlerini verir. Bunlar $(y_n)$'yi, bileşenleri $y_{n+c} \bmod I^nM$ olan diziye gönderir. Bileşenleri uyumlu olduğundan iki bileşke de bir diziyi kendisine gönderir.
 :::
 
+::: lean lem:acmp-compare
+:::
+
 @prop:acmp-same-topology önermesinin ispatı gereğince her kararlı $I$-filtrasyonu bu koşulu sağlar.
 
 ## Kuvvet serileri ve $p$-adik tam sayılar
@@ -42,6 +48,9 @@ Her $A$ halkası için $A[x_1, \dots, x_n]$'nin $(x_1, \dots, x_n)$'deki tamlama
 
 ::: proof
 $\mathfrak{a} = (x_1, \dots, x_n)$ olsun. $\mathfrak{a}^m$ ideali, terimlerinin hepsinin derecesi en az $m$ olan polinomlardan oluşur. Demek ki $\mathfrak{a}^m$ modülündeki her sınıfın, derecesi $m$'den küçük olan tek bir temsilcisi vardır. Uyumlu bir dizi, dereceleri $m$'den küçük olan $s_m$ polinomlarının bir dizisidir; burada $s_m$, derecesi $m$ olan terimleri atılmış $s_{m+1}$'dir. Bu, terimlerin tek bir formal toplamıyla, yani kesilmişleri $s_m$ olan bir $f$ kuvvet serisiyle aynı şeydir (@fig:acmp-power-series). Bir toplamın ya da çarpımın derecesi $m$'den küçük olan terimleri yalnızca çarpanların böyle terimlerine bağlıdır, dolayısıyla işlemler uyuşur.
+:::
+
+::: lean prop:acmp-power-series
 :::
 
 ::: figure fig:acmp-power-series {fig=a7-acmp-power-series width=0.75}
@@ -85,6 +94,9 @@ Adım doğrudur, çünkü $a' = (a - bc)/p$ ile $a/b = c + p\,a'/b$ olur. $\math
 Bir $A$-modülü $M$'ye, $M \to \hat{M}$ bir izomorfizma olduğunda $I$-adik tam denir. Maksimal ideali $\mathfrak{m}$ olan ve $\mathfrak{m}$-adik tam olan bir $A$ yerel halkasına **tam yerel halka** (complete local ring) denir.
 :::
 
+::: lean def:acmp-complete-local
+:::
+
 Demek ki tam bir modül Hausdorff'tur ve $y_n \in I^nM$ olan her $\sum y_n$ toplamının $M$ içinde tek bir değeri vardır. $\hat{M}$'nin kendisi tam mıdır? Topolojisi $I^n\hat{M}$ alt modülleriyle verilir. Bunları $\hat{M} \to M/I^nM$ dönüşümlerinin çekirdekleriyle karşılaştırmalıyız ve burada idealin sonlu üreteçli olması gerekir.
 
 ::: proposition prop:acmp-complete (Tamlama tamdır)
@@ -101,6 +113,9 @@ $\eta_i = \sum_{j \ge n} y_{ij}$ toplamı $\hat{M}$'nin bir elemanını tanımla
 @eq:acmp-same-quotients gereğince $M$'nin ve $\hat{M}$'nin kuleleri aynıdır ve $\hat{M}$, kendi kulesinin limitine izomorf olarak gider. $\hat{A}$ için $I^n\hat{A} = (I\hat{A})^n$ olduğuna dikkat edin.
 :::
 
+::: lean prop:acmp-complete
+:::
+
 Bir Noether halkasında her ideal sonlu üreteçlidir, dolayısıyla orada önerme her zaman uygulanır. Sonlu üreteçli olmayan bir ideal için $\hat{M}$ tam olmayabilir. Bunu burada ispatlamıyoruz.
 
 ::: proposition prop:acmp-local (Bir maksimal idealde tamlama)
@@ -112,6 +127,9 @@ $\mathfrak{m}$, bir $A$ halkasının bir maksimal ideali, $\hat{A}$ ise $\mathfr
 
 ::: proof
 $\mathfrak{n}$, $\hat{A} \to A/\mathfrak{m}$ örten dönüşümünün çekirdeği olsun. Bu bir has idealdir ve $\hat{A}/\mathfrak{n} \cong A/\mathfrak{m}$ olur. $a = (a_n)$, $\mathfrak{n}$'nin dışında bir eleman olsun. $A/\mathfrak{m}^n$'nin biricik asal ideali $\mathfrak{m}/\mathfrak{m}^n$'dir ve $a_n$ onun içinde değildir. Demek ki $a_n$, tersi $b_n$ olan tersinir bir elemandır. Tersler biriciktir, dolayısıyla $b_n$'ler uyumludur ve $(b_n)$, $a$'nın tersidir. O hâlde $\mathfrak{n}$'nin dışındaki her eleman tersinirdir ve $\hat{A}$, maksimal ideali $\mathfrak{n}$ olan bir yerel halkadır (A6, @prop:flen-local-ideal). 2. madde, $\mathfrak{n} = \mathfrak{m}\hat{A}$ ideali için $n = 1$ ile, @prop:acmp-complete önermesidir.
+:::
+
+::: lean prop:acmp-local
 :::
 
 Demek ki $\mathbb{Z}_p$, maksimal ideali $(p)$ ve kalan sınıfı cismi $\mathbb{F}_p$ olan bir tam yerel halkadır, $k[[x_1, \dots, x_n]]$ ise kalan sınıfı cismi $k$ olan bir tam yerel halkadır. Herhangi bir $\mathfrak{m}$ maksimal ideali için $A \to A_{\mathfrak{m}}$ yerelleştirmesi $A/\mathfrak{m}^n \cong A_{\mathfrak{m}}/\mathfrak{m}^nA_{\mathfrak{m}}$ izomorfizmalarını verir, çünkü $A/\mathfrak{m}^n$ zaten yereldir. Demek ki $A$ ile $A_{\mathfrak{m}}$'nin tamlaması aynıdır.

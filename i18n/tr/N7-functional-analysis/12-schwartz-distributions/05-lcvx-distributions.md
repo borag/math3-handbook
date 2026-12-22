@@ -1,7 +1,7 @@
 ---
 title: "Distribüsyonlar"
 source: content/N7-functional-analysis/12-schwartz-distributions/05-lcvx-distributions.md
-source_hash: "f0c95a8e"
+source_hash: "88645570"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ $\varphi$'nin $K$ desteği birleşimin içinde olsun. Her $x \in K$'nin, ailenin
 
 Sürekli bir $g$ için @prop:lcvx-function-determined, $u_g$'nin $V$ üzerinde ancak ve ancak $V$ üzerinde $g = 0$ ise sıfır olduğunu gösterir. Demek ki $\operatorname{supp} u_g = \operatorname{supp} g$ olur.
 
-::: proposition prop:lcvx-point-support (Desteği bir nokta olan distribüsyonlar)
+::: proposition prop:lcvx-point-support (Desteği bir nokta olan distribüsyonlar) {lean="none: the proof needs the Taylor formula in several variables with bounds for all the derivatives of the remainder, which Mathlib does not have"}
 $u \in \mathcal{D}'(\mathbb{R}^n)$ ve $\operatorname{supp} u \subseteq \{0\}$ olsun. O zaman şu eşitliği sağlayan bir $m$ ve $c_\alpha$ sabitleri vardır:
 $$ \langle u, \varphi \rangle = \sum_{|\alpha| \le m} c_\alpha \, \partial^\alpha \varphi(0) \qquad (\varphi \in C_c^\infty(\mathbb{R}^n)) . $$
 :::

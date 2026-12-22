@@ -1,7 +1,7 @@
 ---
 title: "Harmonik osilatör"
 source: content/N8-fourier-analysis/11-uncertainty/03-uncp-oscillator.md
-source_hash: "14949012"
+source_hash: "f12dac45"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $(xf)' = f + x f'$ olduğundan şu geçerlidir:
 $$ C D f = x^2 f - \frac{1}{4\pi^2} f'' - \frac{1}{2\pi} f , \qquad D C f = x^2 f - \frac{1}{4\pi^2} f'' + \frac{1}{2\pi} f . $$ {#eq:uncp-commutator}
 Demek ki $DC - CD = \frac1\pi I$ ve $A = 4\pi^2 CD + 2\pi I = 4\pi^2 DC - 2\pi I$'dır.
 
-::: proposition prop:uncp-oscillator (Osilatör)
+::: proposition prop:uncp-oscillator (Osilatör) {lean="none: Mathlib has no harmonic oscillator and no Hermite functions"}
 $A$, $\mathcal{S}(\mathbb{R})$ üzerindeki @eq:uncp-oscillator operatörü olsun.
 
 1. $n \ge 0$ için $A h_n = 2\pi (2n + 1) h_n$'dir. $f \in \mathcal{S}(\mathbb{R})$ ve $f \ne 0$ olmak üzere $A f = \lambda f$ ise bir $n$ için $\lambda = 2\pi(2n + 1)$'dir ve $f$, $h_n$'nin bir katıdır.

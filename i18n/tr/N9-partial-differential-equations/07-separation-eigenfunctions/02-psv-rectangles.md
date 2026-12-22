@@ -1,7 +1,7 @@
 ---
 title: "Dikdörtgenler"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/02-psv-rectangles.md
-source_hash: "fe381422"
+source_hash: "fad96fb0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $Q = (0, a_1) \times \dots \times (0, a_n)$, $\mathbb{R}^n$'de bir kutu olsun. $
 $$ s_m(x) = \prod_{i=1}^n \sin \frac{m_i \pi x_i}{a_i} , \qquad \lambda_m = \pi^2 \sum_{i=1}^n \frac{m_i^2}{a_i^2} . $$ {#eq:psv-box}
 Bunlardan yeterince var mıdır? @sec:psv-weyl kısmı kosinüsleri de gerektirir, dolayısıyla biraz daha fazlasını ispatlıyoruz. Her değişkende iki listeden birini seçeriz: $m_i \ge 1$ olan bütün $\sin \frac{m_i \pi x_i}{a_i}$'ler ya da $m_i \ge 0$ olan bütün $\cos \frac{m_i \pi x_i}{a_i}$'ler.
 
-::: proposition prop:psv-rectangle (Bir kutu üzerinde çarpımlar)
+::: proposition prop:psv-rectangle (Bir kutu üzerinde çarpımlar) {lean="none: Mathlib has no completeness of products of sine functions in L2 of a box"}
 Her $x_i$ değişkeni için iki listeden birini seçin. Her listeden bir fonksiyon alınarak kurulan çarpımlar $L^2(Q)$'da ortogonaldir ve hiçbiri $0$ değildir. $f \in L^2(Q)$ bunların hepsine ortogonal ise hemen her yerde $f = 0$'dır. Demek ki normlarına bölündükten sonra $L^2(Q)$'nun bir tam ortonormal sistemini oluştururlar. Her çarpım, @eq:psv-box eşitliğindeki $\lambda_m$ ile $-\Delta u = \lambda_m u$ denklemini sağlar.
 :::
 

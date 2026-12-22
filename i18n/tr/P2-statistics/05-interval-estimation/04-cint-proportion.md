@@ -1,7 +1,7 @@
 ---
 title: Bir oran
 source: content/P2-statistics/05-interval-estimation/04-cint-proportion.md
-source_hash: "4dcba510"
+source_hash: "2a64833f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Kusur, kestirilen standart hatadadır. Gerçek standart hatayı koruyun ve veril
 ::: definition def:cint-wilson (Wilson skor aralığı)
 $1 - \alpha$ düzeyli **Wilson skor aralığı** (Wilson score interval) şu kümedir:
 $$ \Bigl\{ p \in [0, 1] : \lvert \hat p - p \rvert \le z_{\alpha/2} \sqrt{\frac{p(1-p)}{n}} \Bigr\} . $$
+:::
+
+::: lean def:cint-wilson
 :::
 
 Bu küme yaklaşık olarak bir $1 - \alpha$ aralığıdır: sabit her $p$ için $\frac{\hat p - p}{\sqrt{p(1-p)/n}}$ dağılımda $\mathcal N(0, 1)$'e yakınsar. Wald pivotunun aksine bu pivot kestirim gerektirmez.
@@ -57,6 +60,9 @@ Agresti ve Coull, basit bir kuralın $\%95$'lik Wilson aralığına çok benzer 
 
 ::: definition def:cint-clopper-pearson (Clopper-Pearson aralığı)
 $x$ gözlenen sayı olsun. $p_L(x)$ alt sınırı, $x = 0$ ise 0'dır; değilse $P_p(X \ge x) = \frac\alpha2$ denkleminin $p$ çözümüdür. $p_U(x)$ üst sınırı, $x = n$ ise 1'dir; değilse $P_p(X \le x) = \frac\alpha2$ denkleminin çözümüdür. $[p_L(x), p_U(x)]$ aralığına **Clopper-Pearson aralığı** (Clopper-Pearson interval) denir.
+:::
+
+::: lean def:cint-clopper-pearson
 :::
 
 Yani $p_L$, $x$ kadar büyük bir sayının hâlâ çok nadir olmadığı en küçük $p$'dir; $p_U$ da öbür yanda aynı şeydir (@fig:cint-clopper). Aşağıdaki ispatın 1. maddesi gereğince çözümler vardır ve tektir. Hesap için, düzgün değişkenlerle @prop:desc-order-statistic-cdf, $P_p(X \ge k) = P(U_{(k)} \le p)$ verir. Burada $U_{(k)}$, parametreleri $k$ ve $n - k + 1$ olan beta dağılımına sahiptir. Bu yüzden $p_L(x)$, o beta dağılımının $\frac\alpha2$ kantilidir ve Bölüm 2'deki eksik beta fonksiyonu onu hesaplar.

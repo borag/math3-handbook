@@ -1,7 +1,7 @@
 ---
 title: "Tamlamalar Noether halkasıdır"
 source: content/A7-commutative-algebra/08-completion-artin-rees/06-acmp-noetherian.md
-source_hash: "1406fba8"
+source_hash: "5e46f3f3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ h_i \equiv \sum_{n < m + d_i} u_{i,n} \pmod{\mathfrak{a}^m} \qquad \text{şu 
 Her $m$ için, $\mathfrak{a}^m$ modülünde $f - \sum_i h_i f_i$ elemanı yeterince büyük her $n$ için $g_n$'ye eşittir, dolayısıyla $\mathfrak{a}^m$ içindedir. O hâlde $f - \sum_i h_i f_i \in \bigcap \mathfrak{a}^m = 0$ olur.
 :::
 
+::: lean lem:acmp-graded
+:::
+
 ::: theorem thm:acmp-noetherian (Tamlamalar Noether halkasıdır)
 $A$ bir Noether halkası ve $I$, $A$'nın bir ideali olsun. O zaman $I$-adik tamlama $\hat{A}$ bir Noether halkasıdır.
 :::
@@ -37,12 +40,18 @@ $A$ bir Noether halkası ve $I$, $A$'nın bir ideali olsun. O zaman $I$-adik tam
 $\mathfrak{a} = I\hat{A}$ olsun. @prop:acmp-complete gereğince $\hat{A}$, $\mathfrak{a}$-adik tamdır ve her $n$ için $\hat{A}/\mathfrak{a}^n \cong A/I^n$ olur. Bu izomorfizmalar uyumludur, dolayısıyla $\mathfrak{a}^n/\mathfrak{a}^{n+1} \cong I^n/I^{n+1}$ ve $\operatorname{gr}_{\mathfrak{a}}(\hat{A}) \cong \operatorname{gr}_I(A)$ olur. $I = (a_1, \dots, a_s)$ olsun. $a_i$'lerin $I/I^2$ içindeki sınıfları $\operatorname{gr}_I(A)$'yı $A/I$ üzerinde bir cebir olarak üretir. Demek ki $\operatorname{gr}_I(A)$, $(A/I)[x_1, \dots, x_s]$'nin bir bölüm halkasıdır. Bu halka Hilbert taban teoremi gereğince Noether halkasıdır (A4, @thm:noeth-hilbert-basis, @cor:noeth-polynomials). Şimdi @lem:acmp-graded, $R = \hat{A}$'ya uygulanır.
 :::
 
+::: lean thm:acmp-noetherian
+:::
+
 ::: corollary cor:acmp-power-series (Kuvvet serisi halkaları Noether halkasıdır)
 $A$ bir Noether halkası ise $A[[x_1, \dots, x_n]]$ Noether halkasıdır. Özel olarak her $k$ cismi için $k[[x_1, \dots, x_n]]$ Noether halkasıdır ve $p$-adik tam sayıların $\mathbb{Z}_p$ halkası Noether halkasıdır.
 :::
 
 ::: proof
 @prop:acmp-power-series gereğince $A[[x_1, \dots, x_n]]$ halkası, A4, @cor:noeth-polynomials gereğince Noether halkası olan $A[x_1, \dots, x_n]$'nin bir tamlamasıdır. $\mathbb{Z}_p$ halkası, $\mathbb{Z}$'nin $(p)$'deki tamlamasıdır.
+:::
+
+::: lean cor:acmp-power-series
 :::
 
 Bir Noether halkasının her tamlaması, bir kuvvet serisi halkasının bir bölüm halkasıdır. $I = (a_1, \dots, a_s)$ olsun. $x_i \mapsto a_i$ olan $A[x_1, \dots, x_s] \to A$ dönüşümü örtendir. Bu, $A$'yı $A[x_1, \dots, x_s]$ üzerinde sonlu üreteçli bir modül yapar ve $(x_1, \dots, x_s)^n A = I^n$ olur. @thm:acmp-exact teoreminin 1. maddesi gereğince tamlama $A[[x_1, \dots, x_s]] \to \hat{A}$ örtendir. Demek ki $\hat{A}$'nın elemanları, $a_1, \dots, a_s$'nin, katsayıları $A$ içinde olan kuvvet serileridir. $A = \mathbb{Z}$ ve $I = (p)$ için bu, $\mathbb{Z}_p \cong \mathbb{Z}[[x]]/(x - p)$ verir (@exr:acmp-zp-power-series).

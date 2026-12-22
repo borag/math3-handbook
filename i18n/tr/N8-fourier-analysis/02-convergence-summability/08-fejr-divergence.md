@@ -1,7 +1,7 @@
 ---
 title: "Iraksaklık"
 source: content/N8-fourier-analysis/02-convergence-summability/08-fejr-divergence.md
-source_hash: "c08219d3"
+source_hash: "dccfe26e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sup normunda küçük olan, ama $0$'da büyük kısmi toplamları olan bloklar t
 $$ Q_n(\theta) = \sum_{k=1}^{n} \frac{\sin k\theta}{k} , $$
 fonksiyonundan kurulur.
 
-::: lemma lem:fejr-sine-sums (Sinüs toplamları sınırlıdır)
+::: lemma lem:fejr-sine-sums (Sinüs toplamları sınırlıdır) {lean="none: a bound on a trigonometric sum by a careful estimate; Mathlib has no such bound"}
 Her $n \ge 1$ ve her gerçek $\theta$ için $|Q_n(\theta)| \le 1 + \pi$ olur.
 :::
 
@@ -40,7 +40,7 @@ burada ikinci biçim $2 \sin m\theta \sin k\theta = \cos (m - k)\theta - \cos (m
 $$ S_m B_{m,n}(0) = \sum_{k=1}^{n} \frac1k \ge \log (n + 1) , $$
 bu, toplamın $\int_1^{n+1} \frac{dx}{x}$ ile karşılaştırılmasından çıkar.
 
-::: theorem thm:fejr-divergent (Fejér'in serisi ıraksayan sürekli fonksiyonu)
+::: theorem thm:fejr-divergent (Fejér'in serisi ıraksayan sürekli fonksiyonu) {lean="none: Fejér's construction of a continuous function with a divergent Fourier series is not in Mathlib"}
 $q \ge 1$ için $n_q = 2^{q^3}$ ve $m_q = 2 n_q$ olsun; ayrıca şunu alın:
 $$ f(\theta) = \sum_{q=1}^{\infty} \frac{1}{q^2} B_{m_q, n_q}(\theta) . $$
 O zaman $f$ çember üzerinde süreklidir, $f(0) = 0$'dır ve her $q$ için $S_{m_q} f(0) \ge q \log 2$ olur. Demek ki $f$'nin Fourier serisi $0$'da ıraksar.

@@ -1,7 +1,7 @@
 ---
 title: Öngörü ve örneklem büyüklüğü
 source: content/P2-statistics/05-interval-estimation/07-cint-prediction.md
-source_hash: "093bd817"
+source_hash: "f8651bcf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir güven aralığı bir parametreyle ilgilidir. İkinci ilacı düşünen bir 
 ::: definition def:cint-prediction-interval (Öngörü aralığı)
 $X_1, \ldots, X_n, X_{n+1}$, $P_\theta$ dağılımlı ve b.a.d. olsun; burada $X_{n+1}$, görmediğimiz gelecekteki bir değerdir. $1 - \alpha$ düzeyinde bir **öngörü aralığı** (prediction interval), $X_1, \ldots, X_n$ değerlerinden hesaplanan ve şu koşulu sağlayan rastgele bir $[L, U]$ aralığıdır:
 $$ P_\theta(L \le X_{n+1} \le U) \ge 1 - \alpha \quad \text{şu değerlerin her biri için: } \theta . $$
+:::
+
+::: lean def:cint-prediction-interval
 :::
 
 $[L, U]$ de $X_{n+1}$ de rastgeledir. Olasılık iki hata kaynağını hesaba katar: dağılımın kestirimlerindeki hata ve yeni değerin ortalaması etrafındaki saçılma.
@@ -53,6 +56,9 @@ Bir çalışmadan önce $n$'yi, aralığın yarı genişliği seçilen bir $E$ o
 
 ::: proof
 1\. madde, $z_{\alpha/2} \frac{\sigma}{\sqrt n} \le E$ eşitsizliğinin $n$ için çözülmesidir. 2. madde için: her $\hat p \in [0, 1]$ için $\hat p(1 - \hat p) \le \frac14$'tür ve eşitlik $\frac12$'de sağlanır; böylece yarı genişlik en çok $\frac{z_{\alpha/2}}{2\sqrt n}$'dir ve 1. madde $\sigma = \frac12$ ile uygulanır.
+:::
+
+::: lean prop:cint-sample-size
 :::
 
 ::: example ex:cint-poll (Bir anket ve bir pil testi)

@@ -1,7 +1,7 @@
 ---
 title: "H'den L'ye"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/06-phj-duality.md
-source_hash: "d1fd4a56"
+source_hash: "1dffb283"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $H(p) = \frac12 p^2 + \frac18 p^4$'ün grafiği ve orijinden geçen $q = \frac32
 $a > 1$ ile $H(p) = \frac{|p|^a}{a}$ olsun ve $b$, $\frac1a + \frac1b = 1$ olan sayı olsun. Sabit tutulan $|p| = r$ için $p \cdot q$ çarpımı en çok $r|q|$'dur ve $p$, $q$ yönünü gösteriyorsa eşitlik sağlanır. $r|q| - \frac{r^a}{a}$ fonksiyonu $r^{a - 1} = |q|$'da en büyüktür. $r^a = |q|^{a/(a - 1)} = |q|^b$ olduğundan bu, $L(q) = r^a \big( 1 - \frac1a \big) = \frac{|q|^b}{b}$ verir. Demek ki @eq:phj-young, Young eşitsizliğidir. $a = 2$ için $L = H$'dir.
 :::
 
-::: proposition prop:phj-duality (L, H'yi belirler)
+::: proposition prop:phj-duality (L, H'yi belirler) {lean="none: Mathlib has no Legendre transform of a convex superlinear function with the duality H = L*"}
 $H \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey ve süperlineer olsun.
 
 1. @eq:phj-lagrangian içindeki maksimum her $q$ için vardır ve $L$ dışbükey ve süperlineerdir.

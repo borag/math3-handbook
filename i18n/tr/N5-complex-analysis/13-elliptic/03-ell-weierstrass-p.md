@@ -1,7 +1,7 @@
 ---
 title: Weierstrass fonksiyonu
 source: content/N5-complex-analysis/13-elliptic/03-ell-weierstrass-p.md
-source_hash: "9131248a"
+source_hash: "4d7f0aab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ $$ \wp(z) = \frac{1}{z^2} + \sum_{n = 1}^{\infty} (2n + 1) \, G_{2n + 2} \, z^{2
 $|z| < |\omega|$ için geometrik seri, $u = z/\omega$ ile $\frac{1}{(1 - u)^2} = \sum_{k \ge 0} (k + 1) u^k$ verir, dolayısıyla şu eşitlik geçerlidir:
 $$ \frac{1}{(z - \omega)^2} - \frac{1}{\omega^2} = \frac{1}{\omega^2} \left( \frac{1}{(1 - z/\omega)^2} - 1 \right) = \sum_{k = 1}^{\infty} (k + 1) \frac{z^k}{\omega^{k + 2}} . $$
 $|z| = \rho < r$ olacak biçimde bir $z$ seçin. $\sum'_\omega \sum_k (k + 1) \rho^k |\omega|^{-k-2}$ çift serisi yakınsar. Gerçekten, $k \ge 1$ için $|\omega|^{-k-2} \le r^{-k+1} |\omega|^{-3}$ olur ve $\sum_k (k + 1)(\rho/r)^k$ ile $\sum'_\omega |\omega|^{-3}$ serilerinin ikisi de yakınsar. Böylece önce $\omega$ üzerinden toplayabiliriz ve bu, $z^k$ için $(k + 1) G_{k + 2}$ katsayısını verir. Tek sayı olan $k$ değerleri düşer, çünkü onlar için $G_{k + 2} = 0$ olur.
+:::
+
+::: lean prop:ell-wp-laurent
 :::
 
 Serinin sabit terimi $0$'dır. Bu, @cor:ell-same-poles sonucunun açık bıraktığı toplamsal sabiti belirler: $\wp$, esas kısımları $(z - \omega)^{-2}$ olan ve $z \to 0$ iken $\wp(z) - z^{-2} \to 0$ koşulunu sağlayan tek eliptik fonksiyondur.

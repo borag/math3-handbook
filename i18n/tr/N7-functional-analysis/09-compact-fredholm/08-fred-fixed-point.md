@@ -1,14 +1,14 @@
 ---
 title: "Schauder sabit nokta teoremi"
 source: content/N7-functional-analysis/09-compact-fredholm/08-fred-fixed-point.md
-source_hash: "cfac8d8a"
+source_hash: "8d51ed3a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Kompaktlık, doğrusal olmayan denklemlerde de yardımcı olur. N3, Brouwer teoremini ifade etti: $\mathbb{R}^n$'nin kapalı birim yuvarının kendi içine her sürekli dönüşümünün bir sabit noktası vardır (@thm:cmap-brouwer). Schauder aynısını 1930'da Banach uzaylarının kompakt dışbükey kümeleri için ispatladı [@schauder1930]. İspat, dönüşüme sonlu boyutlu kümeler üzerindeki dönüşümlerle yaklaşır. Bu kısımda skalerler gerçektir. Karmaşık normlu bir uzay aynı zamanda gerçek bir normlu uzaydır, dolayısıyla bu bir kısıtlama değildir.
 
-::: lemma lem:fred-brouwer-convex (Kompakt dışbükey kümeler için Brouwer teoremi)
+::: lemma lem:fred-brouwer-convex (Kompakt dışbükey kümeler için Brouwer teoremi) {lean="none: Mathlib has no fixed point theorem of Brouwer"}
 $E$ sonlu boyutlu gerçek bir normlu uzay ve $C \subseteq E$ boş olmayan, kompakt ve dışbükey olsun. O zaman her sürekli $f \colon C \to C$ dönüşümünün bir sabit noktası vardır.
 :::
 
@@ -24,7 +24,7 @@ Demek ki $r$ süreklidir ve $f \circ r$, $\bar B$'yi sürekli olarak $C \subsete
 Solda: kapalı bir diskin kendi içine sürekli bir $f$ dönüşümü, $p$ noktalarından $f(p)$'ye oklarla çizilmiş olarak, ve onun sabit noktası. Sağda: @thm:fred-schauder-fixed-point teoreminin ispatındaki yaklaşım. $x_i$ noktaları kümenin bir $\varepsilon$-ağını oluşturur ve $P_\varepsilon(x)$, $x$'e uzaklığı $\varepsilon$'dan küçük olan $x_i$'lerin bir ortalamasıdır, dolayısıyla bunların dışbükey örtüsünün içindedir.
 :::
 
-::: theorem thm:fred-schauder-fixed-point (Schauder sabit nokta teoremi)
+::: theorem thm:fred-schauder-fixed-point (Schauder sabit nokta teoremi) {lean="none: the proof needs the fixed point theorem of Brouwer, which Mathlib does not have"}
 1. $C$, normlu bir $X$ uzayının boş olmayan kompakt dışbükey bir alt kümesi olsun. Her sürekli $f \colon C \to C$ dönüşümünün bir sabit noktası vardır.
 2. $D$, bir $X$ Banach uzayının boş olmayan kapalı sınırlı dışbükey bir alt kümesi ve $f \colon D \to D$, $f(D)$ göreli kompakt olan sürekli bir dönüşüm olsun. O zaman $f$'nin bir sabit noktası vardır.
 :::
@@ -42,7 +42,7 @@ $P_\varepsilon$, $C$ üzerinde süreklidir ve değerleri $x_1, \dots, x_m$'nin $
 
 N3, Peano teoremini Euler çokgenleriyle ispatladı (@thm:asc-peano ve sistemler için @exr:asc-peano-rn). Schauder teoremi, yaklaşık çözümler olmadan, ikinci bir ispat verir.
 
-::: corollary cor:fred-peano (Sistemler için Peano teoremi)
+::: corollary cor:fred-peano (Sistemler için Peano teoremi) {lean="none: the proof needs the fixed point theorem of Schauder; Mathlib has only the theorem of Picard and Lindelöf, which needs a Lipschitz condition"}
 $t_0 \in \mathbb{R}$, $u_0 \in \mathbb{R}^n$ ve $a, r, b > 0$ olsun. $G$, $R = [t_0, t_0 + a] \times \{ u : |u - u_0| \le r \}$ üzerinde sürekli olsun ve $R$ üzerinde $|G| \le b$ olsun. $h = \min(a, r/b)$ koyun. O zaman $u' = G(t, u)$, $u(t_0) = u_0$ probleminin $J = [t_0, t_0 + h]$ üzerinde bir çözümü vardır.
 :::
 
@@ -54,7 +54,7 @@ O zaman $|(\Phi u)(t) - u_0| \le b h \le r$, dolayısıyla $\Phi(D) \subseteq D$
 
 Teorem yalnızca varlık verir. $u' = 2 \sqrt{|u|}$, $u(0) = 0$ probleminin $u = 0$ ve $u = t^2$ çözümleri vardır, dolayısıyla tek bir çözüm veren büzülme ilkesi ona uygulanamaz.
 
-::: corollary cor:fred-nonlinear (Doğrusal olmayan bir integral denklemi)
+::: corollary cor:fred-nonlinear (Doğrusal olmayan bir integral denklemi) {lean="none: an application of the fixed point theorem of Schauder, which Mathlib does not have"}
 $k$, $[0, 1]^2$ üzerinde sürekli ve $g \in C[0, 1]$ olsun; değerleri gerçek olsun. O zaman
 $$ u(x) = g(x) + \int_0^1 k(x, y) \sin u(y) \, dy $$
 denkleminin bir $u \in C[0, 1]$ çözümü vardır.

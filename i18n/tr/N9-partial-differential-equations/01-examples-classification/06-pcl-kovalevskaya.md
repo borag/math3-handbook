@@ -1,7 +1,7 @@
 ---
 title: "Analitik veriler"
 source: content/N9-partial-differential-equations/01-examples-classification/06-pcl-kovalevskaya.md
-source_hash: "2efab579"
+source_hash: "596098a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ burada $\zeta$, $j$ yerindedir. İntegrant $(\zeta, x)$'e göre sürekli ve her 
 $R > 0$ olsun. $A_1, \dots, A_n$ ve $B$, elemanları $P_R$ üzerinde sınırlı holomorf fonksiyonlar olan $N \times N$ matrisler olsun. Şunu tanımlayalım:
 $$ Lv = \sum_{j=1}^{n} A_j(x) v_{x_j} + B(x) v . $$ {#eq:pcl-operator}
 
-::: theorem thm:pcl-kovalevskaya (Cauchy-Kovalevskaya, doğrusal sistemler)
+::: theorem thm:pcl-kovalevskaya (Cauchy-Kovalevskaya, doğrusal sistemler) {lean="none: Mathlib has no Cauchy-Kovalevskaya theorem and no majorant method for power series in several variables"}
 $u_0 \colon P_R \to \mathbb{C}^N$ holomorf ve sınırlı, $0 < \delta < R$ olsun ve şunlar tanımlansın:
 $$ C = \sum_{j=1}^{n} \lVert A_j \rVert_R + \delta \lVert B \rVert_R , \qquad T = \frac{\delta}{eC} \quad (T = \infty \text{, eğer } C = 0) . $$
 
@@ -80,7 +80,7 @@ $$ W_t = -W_s + \sum_j A_j(s, x) W_{x_j} + B(s, x) W , \qquad W(0, s, x) = u_0(x
 Bunun katsayıları $t$'yi içermez. O zaman $u(t, x) = W(t, t, x)$, $u_t = W_t + W_s = \sum_j A_j(t, x) u_{x_j} + B(t, x) u$ ve $u(0, x) = u_0(x)$'i sağlar. Bir $f(t, x)$ sağ tarafı bir bilinmeyen daha gerektirir: onu, $\partial_t u_{N+1} = 0$ denklemi ve $u_{N+1} = 1$ verisiyle $f \cdot u_{N+1}$ olarak yazın.
 :::
 
-::: corollary cor:pcl-second-order (İkinci mertebeden denklemler)
+::: corollary cor:pcl-second-order (İkinci mertebeden denklemler) {lean="none: follows from the Cauchy-Kovalevskaya theorem, which Mathlib does not have"}
 $a_{ij}$, $b_i$, $e_i$, $d$, $g$, $P_R$ üzerinde sınırlı holomorf fonksiyonlar olsun; $u_0$, $u_1$ de $P_R$ üzerinde holomorf, $u_0$, $\nabla u_0$ ve $u_1$ sınırlı olsun. O zaman her $r < R$ için öyle bir $T > 0$ vardır ki şu problemin
 $$ u_{tt} = \sum_{i,j} a_{ij} u_{x_i x_j} + \sum_i e_i u_{t x_i} + \sum_i b_i u_{x_i} + d u_t + g u , \qquad u(0, x) = u_0 , \ u_t(0, x) = u_1 $$ {#eq:pcl-ck-second}
 $|t| < T$, $x \in P_r$ için tek bir holomorf çözümü vardır.

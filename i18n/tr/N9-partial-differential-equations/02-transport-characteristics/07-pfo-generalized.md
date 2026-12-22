@@ -1,7 +1,7 @@
 ---
 title: "Genelleştirilmiş çözümler"
 source: content/N9-partial-differential-equations/02-transport-characteristics/07-pfo-generalized.md
-source_hash: "21b0fafb"
+source_hash: "2b1ba470"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir çıkış yolu, $u$'nun türevini almak yerine denklemi test etmektir. $\psi
 $$ \int_0^\infty \int_{\mathbb{R}^n} u \, (\psi_t + b \cdot \nabla \psi) \, dx \, dt + \int_{\mathbb{R}^n} g(x) \psi(x, 0) \, dx = 0 . $$ {#eq:pfo-integrated}
 Bütün türevler artık $\psi$'nin üzerindedir. Denklem, $u$ ve $g$ [[locally-integrable-function|yerel integrallenebilir]] olduğunda anlamlıdır. @eq:pfo-integrated böyle her $\psi$ için sağlanıyorsa, $u$'nun taşıma denklemini $g$ başlangıç değeriyle integrallenmiş anlamda çözdüğünü söyleriz.
 
-::: proposition prop:pfo-integrated (Pürüzlü başlangıç değerleri)
+::: proposition prop:pfo-integrated (Pürüzlü başlangıç değerleri) {lean="none: Mathlib has no weak solutions of the transport equation tested against C1 functions with compact support"}
 $b \in \mathbb{R}^n$ olsun ve $g$, $\mathbb{R}^n$ üzerinde yerel integrallenebilir olsun. O zaman $u(x, t) = g(x - bt)$, $\mathbb{R}^n \times [0, \infty)$ üzerindeki kompakt destekli her $C^1$ $\psi$ fonksiyonu için @eq:pfo-integrated denklemini çözer. Tersine, $u$, $\mathbb{R}^n \times [0, \infty)$ üzerinde yerel integrallenebilirse ve bütün bu $\psi$'ler için @eq:pfo-integrated denklemini çözüyorsa, hemen her $(x, t)$ için $u(x, t) = g(x - bt)$ olur.
 :::
 

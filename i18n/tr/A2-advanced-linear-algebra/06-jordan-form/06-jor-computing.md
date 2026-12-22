@@ -1,7 +1,7 @@
 ---
 title: Jordan biçiminin hesaplanması
 source: content/A2-advanced-linear-algebra/06-jordan-form/06-jor-computing.md
-source_hash: "b27dd6d8"
+source_hash: "576a754c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $n = 10$ ve $\varepsilon = 10^{-10}$ alalım. Bir eleman $10^{-10}$ kadar deği�
 $N_{10} + \varepsilon E$ matrisinin özdeğerleri karmaşık düzlemde. $\varepsilon = 10^{-10}$ için yarıçapı $0.1$ olan çemberin üzerinde, $\varepsilon = 10^{-5}$ için yarıçapı $10^{-1/2} \approx 0.32$ olan çemberin üzerinde yer alırlar. Bozulmamış $N_{10}$ matrisinin tek özdeğeri $0$'dır.
 :::
 
-Bir bilgisayar, çift duyarlıkta her elemanı yaklaşık $10^{-16}$ bağıl hatayla saklar. Önerme gereğince, boyutu $n$ olan bir Jordan bloğundaki bir özdeğer yaklaşık $(10^{-16})^{1/n}$ kadar oynayabilir. Bu değer $n = 2$ için $10^{-8}$, $n = 16$ için $0.1$ olur. Bu yüzden büyük bir Jordan bloğu olan bir matrisin hesaplanan özdeğerleri, tekrarlanan tek bir değer olarak değil, bir küme olarak çıkar. @ex:jor-four örneğindeki $A$ için, çift duyarlıkta standart bir özdeğer yordamı $2$'ye yakın dört sayı verir. Bu sayılar $2$'den yaklaşık $10^{-8}$ kadar farklıdır ve en az ikisi birbirine eşit değildir. Hesaplanan rankların da aynı sorunu vardır: rank, sıfırdan farklı pivotların sayısıdır ve $10^{-12}$ büyüklüğündeki bir pivot, yuvarlanmış bir $0$ da olabilir, gerçek bir küçük sayı da.
+Bir bilgisayar, çift duyarlıkta her elemanı yaklaşık $10^{-16}$ bağıl hatayla saklar. Önerme gereğince, boyutu $n$ olan bir Jordan bloğundaki bir özdeğer yaklaşık $(10^{-16})^{1/n}$ kadar oynayabilir. Bu değer $n = 2$ için $10^{-8}$, $n = 16$ için $0.1$ olur. Bu yüzden büyük bir Jordan bloğu olan bir matrisin hesaplanan özdeğerleri, tekrarlanan tek bir değer olarak değil, bir küme olarak çıkar. @ex:jor-four örneğindeki $A$ matrisinin boyutu $3$ olan bir bloğu ve boyutu $1$ olan bir bloğu vardır, bu yüzden hesaplanan özdeğerlerinden üçü yaklaşık $(10^{-16})^{1/3} \approx 5 \cdot 10^{-6}$ kadar oynayabilir. Bir bilgisayarda NumPy, $2$ değerini ve $2$'ye uzaklığı $1.3 \cdot 10^{-5}$ olan üç farklı sayı verdi. Sayılar kullanılan sayısal kütüphaneye bağlıdır: başka bir bilgisayarda en büyük uzaklık $2.2 \cdot 10^{-8}$ idi. Hesaplanan rankların da aynı sorunu vardır: rank, sıfırdan farklı pivotların sayısıdır ve $10^{-12}$ büyüklüğündeki bir pivot, yuvarlanmış bir $0$ da olabilir, gerçek bir küçük sayı da.
 
 ::: remark rem:jor-generic (Tipik bir matris köşegenleştirilebilirdir)
 Önerme öbür yüzü de gösterir. Her karmaşık matrisin yakınında farklı özdeğerli bir matris vardır ve böyle bir matris köşegenleştirilebilirdir (@cor:jor-complex ve @thm:jor-existence, madde 2). Yani köşegenleştirilebilir matrisler, karmaşık $n \times n$ matrisler uzayında yoğundur ve elemanları rastgele olan bir matris $1$ olasılıkla köşegenleştirilebilirdir. Jordan biçimi, rastgele matrisler için değil, yapılı matrisler için önem taşır: eşlik matrisleri, diferansiyel operatörlerin matrisleri ve tekrarlanan özdeğerli Markov zincirlerinin matrisleri gibi.

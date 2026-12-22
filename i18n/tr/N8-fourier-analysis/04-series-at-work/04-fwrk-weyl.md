@@ -1,7 +1,7 @@
 ---
 title: "Weyl'in eşit dağılım teoremi"
 source: content/N8-fourier-analysis/04-series-at-work/04-fwrk-weyl.md
-source_hash: "37b485b3"
+source_hash: "bdb2468d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \lim_{N \to \infty} \frac{1}{N} \, \# \{ 1 \le n \le N : x_n - \lfloor x_n \r
 
 Her aralık, terimlerden uzunluğunun öngördüğü payı alır.
 
-::: theorem thm:fwrk-weyl-criterion (Weyl ölçütü)
+::: theorem thm:fwrk-weyl-criterion (Weyl ölçütü) {lean="none: Mathlib has no uniform distribution modulo 1 and no Weyl criterion"}
 Gerçek sayılardan oluşan bir $x_1, x_2, \dots$ dizisi için aşağıdakiler denktir.
 
 1. Dizi $1$ modülünde düzgün dağılımlıdır.
@@ -45,7 +45,7 @@ Uzaklık fonksiyonları süreklidir ve bunların periyodu $1$'dir. O zaman $g_- 
 
 ## Bir sayının katları
 
-::: theorem thm:fwrk-equidistribution (Katların eşit dağılımı)
+::: theorem thm:fwrk-equidistribution (Katların eşit dağılımı) {lean="none: Mathlib has no uniform distribution modulo 1 of sequences"}
 $x_n = n\alpha$ dizisi, ancak ve ancak $\alpha$ irrasyonel ise $1$ modülünde düzgün dağılımlıdır.
 :::
 
@@ -59,7 +59,7 @@ $\alpha = \sqrt2$, $N = 1000$ ve $k = 1$ için (3)'teki ortalamanın mutlak değ
 
 Weyl 1916'da çok daha fazlasını ispatladı. Aşağıdaki sonuç ispatsız ifade edilmiştir.
 
-::: proposition prop:fwrk-polynomial-sequences (Polinom dizileri)
+::: proposition prop:fwrk-polynomial-sequences (Polinom dizileri) {lean="none: Mathlib has no uniform distribution modulo 1 and no Weyl differencing"}
 $p(x) = a_d x^d + \dots + a_1 x + a_0$ polinomunun katsayıları gerçek olsun ve $a_1, \dots, a_d$'den en az biri irrasyonel olsun. O zaman $p(1), p(2), \dots$ dizisi $1$ modülünde düzgün dağılımlıdır [@weyl1916].
 :::
 
@@ -91,7 +91,7 @@ for n := 1; n <= length; n++ {
 
 $2, 4, 8, 16, 32, 64, 128, 256, 512, 1024$ kuvvetlerinin onda üçü $1$ ile başlar. İlk $1000$ kuvvetten $301$ tanesi $1$ ile başlar.
 
-::: corollary cor:fwrk-benford (İkinin kuvvetlerinin ilk basamakları)
+::: corollary cor:fwrk-benford (İkinin kuvvetlerinin ilk basamakları) {lean="none: Mathlib has no uniform distribution modulo 1"}
 Her $d \in \{1, \dots, 9\}$ rakamı için, $2^n$'nin $d$ ile başladığı $n \le N$ sayılarının oranı, $N \to \infty$ iken $\log_{10}(1 + \frac1d)$'ye yakınsar.
 :::
 

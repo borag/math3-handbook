@@ -1,7 +1,7 @@
 ---
 title: "Riemann problemi ve uzun zamanlar"
 source: content/N9-partial-differential-equations/10-conservation-laws/07-pcs-riemann.md
-source_hash: "c0c901f8"
+source_hash: "b07bcfa9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ g(x) = u_- \ \text{ şunun için: } x < 0 , \qquad g(x) = u_+ \ \text{ şunun için: } x > 0 $$ {#eq:pcs-riemann-data}
 verileriyle ele alınan hâline **Riemann problemi** (Riemann problem) denir. Veriler her ölçekte aynı görünür, dolayısıyla çözüm yalnızca $\frac xt$'ye bağlıdır. Bu problem, daha uzun çözümlerin ve @sec:pcs-godunov içindeki sayısal yöntemin yapı taşıdır.
 
-::: theorem thm:pcs-riemann (Riemann problemi)
+::: theorem thm:pcs-riemann (Riemann problemi) {lean="none: needs the entropy solution theory with jumps and fans, which Mathlib does not have"}
 $f \in C^1(\mathbb{R})$ kesin dışbükey olsun. @eq:pcs-riemann-data verileriyle entropi çözümü şudur:
 
 1. $u_- = u_+$ ise, sabit;
@@ -68,7 +68,7 @@ $t > 1$ için bunun $(0, \pi)$'de tek bir $z$ çözümü vardır, çünkü $\fra
 
 @ex:pcs-box içinde yükseklik $\frac{1}{\sqrt t}$ gibi düşer. Bu genel bir olgudur.
 
-::: proposition prop:pcs-decay (Azalma)
+::: proposition prop:pcs-decay (Azalma) {lean="none: needs the Lax-Oleinik formula, which Mathlib does not have"}
 $f \in C^2(\mathbb{R})$, $f'' \ge \theta > 0$ ile verilsin, $g$ sınırlı ve integrallenebilir olsun ve $u$, @eq:pcs-lax-oleinik çözümü olsun. O zaman bütün $t > 0$ ve $x \notin N_t$ için şu geçerlidir:
 $$ |u(x, t)| \le \Big( \frac{2}{\theta t} \int_{-\infty}^\infty |g(y)| \, dy \Big)^{1/2} . $$ {#eq:pcs-decay}
 :::

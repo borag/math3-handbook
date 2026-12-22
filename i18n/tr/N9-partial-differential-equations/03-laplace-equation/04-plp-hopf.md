@@ -1,7 +1,7 @@
 ---
 title: "Sınır noktası"
 source: content/N9-partial-differential-equations/03-laplace-equation/04-plp-hopf.md
-source_hash: "ec2c9c84"
+source_hash: "1b628a13"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $u$, $U$ üzerinde harmonik olsun, sabit olmasın ve $\bar U$ üzerindeki maksimumunu bir $z$ sınır noktasında alsın. $z$'den $U$'nun içine doğru ilerlediğimizde fonksiyon azalır. Demek ki $\nu$ yönündeki türevi en az $0$'dır. Hopf lemması daha fazlasını söyler: bu türev pozitiftir.
 
-::: theorem thm:plp-hopf (Hopf'un sınır noktası lemması)
+::: theorem thm:plp-hopf (Hopf'un sınır noktası lemması) {lean="none: Mathlib has no Hopf boundary point lemma and no interior ball condition"}
 $B = B(c, R)$, $z \in \partial B$ ve $\nu = (z - c)/R$ olsun. $u$, $B$ üzerinde $C^2$ sınıfından ve $B \cup \{z\}$ üzerinde sürekli olsun; $B$ üzerinde $\Delta u \ge 0$ olsun ve şu sağlansın:
 $$ u(x) < u(z) \quad \text{şu noktaların her biri için: } x \in B . $$
 O zaman şu geçerlidir:
@@ -58,7 +58,7 @@ Durağan bir sıcaklık için $h = 0$, ısı geçirmeyen bir sınır demektir. $
 
 $z \in \partial B$ olan bir $B \subseteq U$ yuvarı varsa $U$'nun $z \in \partial U$ noktasında bir iç yuvarı vardır deriz. $\partial U$, $C^1$ sınıfındansa $\partial B$ ve $\partial U$'nun $z$'deki teğet düzlemleri aynıdır. Demek ki $B$ ve $U$'nun $z$'deki dışa doğru normalleri de aynıdır. $C^2$ sınıfından bir sınırın her noktasında bir iç yuvar vardır [@gilbargtrudinger2001, Kısım 3.2].
 
-::: corollary cor:plp-neumann (Bir sabit farkıyla teklik)
+::: corollary cor:plp-neumann (Bir sabit farkıyla teklik) {lean="none: needs the Green identities on a domain with a normal derivative, which Mathlib does not have"}
 $U$ sınırlı, açık ve bağlantılı olsun; sınırı $C^1$ sınıfından olsun ve her sınır noktasında bir iç yuvarı olsun. $u_1$ ve $u_2$, aynı $f$ ve $h$ verileriyle @eq:plp-neumann Neumann problemini çözsün. O zaman $u_1 - u_2$ sabittir.
 :::
 

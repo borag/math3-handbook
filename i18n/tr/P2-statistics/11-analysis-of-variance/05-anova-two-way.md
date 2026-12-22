@@ -1,7 +1,7 @@
 ---
 title: İki faktör
 source: content/P2-statistics/11-analysis-of-variance/05-anova-two-way.md
-source_hash: "f3f7464c"
+source_hash: "e2142ad0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ Y_{ijl} = \mu + \alpha_i + \beta_j + \gamma_{ij} + \varepsilon_{ijl} , \qquad
 Burada $\varepsilon_{ijl}$ bağımsız ve $\mathcal{N}(0, \sigma^2)$ dağılımlıdır, ayrıca $\sum_i \alpha_i = \sum_j \beta_j = 0$, her $j$ için $\sum_i \gamma_{ij} = 0$, her $i$ için $\sum_j \gamma_{ij} = 0$ olur. Bu modelin analizine **iki yönlü varyans analizi** (two-way analysis of variance) denir. Her hücrede aynı sayıda birim bulunan tasarıma **dengeli tasarım** (balanced design) denir.
 :::
 
+::: lean def:anova-two-way-model
+:::
+
 $\alpha_i$ ve $\beta_j$ ana etkilerdir. Hücre ortalaması $\mu_{ij} = \mu + \alpha_i + \beta_j + \gamma_{ij}$ olur.
 
 ::: definition def:anova-interaction (Etkileşim)
 $\gamma_{ij} = \mu_{ij} - \overline{\mu}_{i\cdot} - \overline{\mu}_{\cdot j} + \overline{\mu}_{\cdot\cdot}$ sayısına $(i, j)$ hücresinin **etkileşim etkisi** (interaction) denir. Burada nokta, o indis üzerinden alınan ortalamayı gösterir. En az bir $\gamma_{ij} \ne 0$ ise faktörler etkileşir.
+:::
+
+::: lean def:anova-interaction
 :::
 
 Etkileşim yoksa çeşit değişikliğinin etkisi her planda aynıdır ve hücre ortalamalarının $j$'ye göre çizgileri paraleldir (@fig:anova-interaction).

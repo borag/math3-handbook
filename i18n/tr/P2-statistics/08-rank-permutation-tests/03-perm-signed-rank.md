@@ -1,7 +1,7 @@
 ---
 title: Wilcoxon işaretli rank testi
 source: content/P2-statistics/08-rank-permutation-tests/03-perm-signed-rank.md
-source_hash: "976d62d0"
+source_hash: "bbb3f721"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X_1, \dots, X_n$, $\theta$ etrafında simetrik olan sürekli bir dağılımdan 
 İşaretli rank istatistiği, pozitif değerlerin büyüklüklerinin ranklarının toplamıdır:
 $$ W^+ = \sum_{i : X_i > 0} R_i^+ . $$
 $H_0 : \theta = 0$ için **Wilcoxon işaretli rank testi** (Wilcoxon signed-rank test), $W^+$ değeri $\frac{n(n+1)}{4}$'ten uzak olduğunda reddeder.
+:::
+
+::: lean def:perm-signed-rank
 :::
 
 ::: theorem thm:perm-signed-rank-null (İşaretli rank istatistiğinin sıfır dağılımı)
@@ -93,6 +96,9 @@ Böylece $H_0 : \theta = \theta_0$ testi, $\theta_0$'ın üstündeki Walsh ortal
 
 ::: definition def:perm-hodges-lehmann (Hodges-Lehmann kestiricisi)
 Simetrik bir dağılımın $\theta$ merkezinin **Hodges-Lehmann kestiricisi** (Hodges-Lehmann estimator), $1 \le i \le j \le n$ için $\frac{X_i + X_j}{2}$ Walsh ortalamalarının ortancasıdır.
+:::
+
+::: lean def:perm-hodges-lehmann
 :::
 
 Darwin'in verisinde 120 Walsh ortalamasının ortancası inçin sekizde biri cinsinden 25'tir, yani 3.1 inçtir (@fig:perm-walsh). Ortalama 20.9, ortanca 24'tür. Kestirici ikisinin arasında kalır: ortanca gibi birkaç aşırı değere dayanıklıdır, ortalama gibi bütün veriyi kullanır. Hodges ve Lehmann onu 1963'te önerdi [@hodges1963].

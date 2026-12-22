@@ -1,7 +1,7 @@
 ---
 title: "Formülün verdikleri"
 source: content/N9-partial-differential-equations/04-green-poisson/05-pgn-consequences.md
-source_hash: "1124d6f0"
+source_hash: "2e8dd6e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @thm:plp-harnack, pozitif bir harmonik fonksiyonun değerlerini karşılaştırır. Poisson formülü bir yuvar için en iyi sabitleri verir.
 
-::: proposition prop:pgn-harnack (Bir yuvarda Harnack eşitsizliği)
+::: proposition prop:pgn-harnack (Bir yuvarda Harnack eşitsizliği) {lean="none: needs the Poisson formula for a ball in R^n, which Mathlib does not have"}
 $u \ge 0$, $\mathbb{R}^n$'deki $B(a, R)$ üzerinde harmonik ve $|x - a| = \rho < R$ olsun. O zaman şu geçerlidir:
 $$ \frac{R^{n-2} (R - \rho)}{(R + \rho)^{n-1}} \, u(a) \le u(x) \le \frac{R^{n-2} (R + \rho)}{(R - \rho)^{n-1}} \, u(a) . $$ {#eq:pgn-harnack}
 Her $\rho$ için, solda ve sağda eşitliği sağlayan pozitif harmonik fonksiyonlar vardır.
@@ -28,7 +28,7 @@ $n = 2$ için sabitler, N5'teki gibi (@thm:harm-harnack), $\frac{R - \rho}{R + \
 
 ## Yansıma
 
-::: proposition prop:pgn-reflection ($\mathbb{R}^n$'de yansıma ilkesi)
+::: proposition prop:pgn-reflection ($\mathbb{R}^n$'de yansıma ilkesi) {lean="none: needs the converse of the mean value property in R^n, which Mathlib does not have"}
 $W$, $\mathbb{R}^n$'de, $x_n = 0$ düzlemine göre yansıma olan $x \mapsto x^*$ altında simetrik bir açık küme olsun. $W^+$, $W$'nin $x_n > 0$ olan parçası, $I$ da $x_n = 0$ olan parçası olsun. $v$, $W^+ \cup I$ üzerinde sürekli, $W^+$ üzerinde harmonik ve $I$ üzerinde $0$ olsun. O zaman
 $$ V(x) = v(x) \ \text{ şurada: } W^+ \cup I , \qquad V(x) = -v(x^*) \ \text{ şu koşulla: } x \in W , \ x_n < 0 , $$ {#eq:pgn-reflection}
 fonksiyonu $W$ üzerinde harmoniktir.

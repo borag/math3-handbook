@@ -1,7 +1,7 @@
 ---
 title: Kontrastlar ve çoklu karşılaştırmalar
 source: content/P2-statistics/11-analysis-of-variance/04-anova-contrasts.md
-source_hash: "78c6a24e"
+source_hash: "a53d0c77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $F$ testi gübrelerin birbirinden farklı olduğunu söyler, hangilerinin farkl�
 
 ::: definition def:anova-contrast (Kontrast)
 $\sum_i c_i = 0$ olmak üzere $\psi = \sum_i c_i\mu_i$ biçimindeki bir ifadeye grup ortalamalarının bir **kontrast**ı (contrast) denir. Kestirimi $\hat\psi = \sum_i c_i\overline{Y}_{i\cdot}$ olur.
+:::
+
+::: lean def:anova-contrast
 :::
 
 $\sum_i c_i = 0$ olduğu için bir kontrast $\mu$'ye bağlı değildir: $\psi = \sum_i c_i\alpha_i$. $\mu_2 - \mu_1$ farkı $c = (-1, 1, 0, 0)$ olan bir kontrasttır. Azotun etkisi olan $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$ de öyledir. Grup ortalamaları bağımsızdır ve varyansları $\frac{\sigma^2}{n_i}$'dir. Bu yüzden $\hat\psi$ yansızdır ve varyansı $\sigma^2\sum_i \frac{c_i^2}{n_i}$ olur.

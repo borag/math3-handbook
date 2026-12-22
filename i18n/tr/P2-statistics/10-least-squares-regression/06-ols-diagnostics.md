@@ -1,7 +1,7 @@
 ---
 title: Tanılama
 source: content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md
-source_hash: "b4926667"
+source_hash: "4bf55389"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $\hat Y_i = \sum_j h_{ij}Y_j$ uyum değeri, yanıtların ağırlıklı bir topla
 $i$ gözleminin **şapka değeri** (hat value), $H$ şapka matrisinin köşegen elemanı $h_{ii}$'dir.
 :::
 
+::: lean def:ols-hat-value
+:::
+
 Birçok kitap ve program $h_{ii}$'ye noktanın kaldıraç etkisi (leverage) der. $h_{ii} = \frac{\partial \hat Y_i}{\partial Y_i}$ olduğundan, $Y_i$'deki 1'lik bir değişiklik uyum değerini $h_{ii}$ kadar oynatır. Şapka değeri yalnızca $X$'e bağlıdır, yanıtlara bağlı değildir.
 
 ::: proposition prop:ols-hat-value-bounds (Şapka değerleri için sınırlar)
@@ -35,6 +38,9 @@ $$ \frac1n \le h_{ii} \le 1 \quad \text{şu değerlerin her biri için: } i , \q
 
 ::: proof
 Toplam, @prop:ols-hat-properties gereğince $\operatorname{tr} H = p$'dir. $H$ simetrik ve idempotent olduğundan $h_{ii} = (H^2)_{ii} = \sum_j h_{ij}^2 \ge h_{ii}^2$ olur, yani $0 \le h_{ii} \le 1$. Aynı argüman $H - \frac1n\mathbf{1}\mathbf{1}^{\mathsf T}$ simetrik idempotent matrisine uygulanırsa $h_{ii} \ge \frac1n$ elde edilir (@exr:ols-line-hat-values).
+:::
+
+::: lean prop:ols-hat-value-bounds
 :::
 
 Şapka değerlerinin ortalaması $\frac pn$'dir. Yaygın bir pratik kural, $h_{ii} > \frac{2p}{n}$ olan noktayı işaretler. Bir doğru için @prop:ols-simple-formulas gereğince $h_{ii} = \frac1n + \frac{(x_i - \bar x)^2}{S_{xx}}$ olur, yani büyük bir şapka değeri, diğerlerinden uzak bir $x_i$ demektir. Anscombe'un 4. kümesinde on şapka değeri $0.1$'dir ve $x = 19$ noktasında $h_{ii} = 1$'dir: $y$ değeri ne olursa olsun doğru ondan geçer.
@@ -58,6 +64,9 @@ Bir nokta, o olmadan uyum çok değiştiğinde önemlidir. $\hat{\boldsymbol{\be
 ::: definition def:ols-cooks-distance (Cook uzaklığı)
 $i$ gözlemi için şu sayıya **Cook uzaklığı** (Cook's distance) denir:
 $$ D_i = \frac{\lVert X\hat{\boldsymbol{\beta}} - X\hat{\boldsymbol{\beta}}_{(i)} \rVert^2}{p s^2} . $$
+:::
+
+::: lean def:ols-cooks-distance
 :::
 
 Bu, nokta silindiğinde bütün uyum değerlerinin $s^2$ biriminde ne kadar oynadığını ölçer. R. Dennis Cook, onu 1977'de her noktanın kestirime katkısının bir ölçüsü olarak önerdi [@cook1977]. Tanım $n$ uyum gerektirir. Sonraki lemma bunları bire indirir.
@@ -99,6 +108,9 @@ Bir doğru için $R^2 = r^2$'dir; bu, $x$ ile $y$ korelasyonunun karesidir.
 
 ::: proof
 $\mathbf{Y} - \bar Y\mathbf{1} = (\hat{\mathbf{Y}} - \bar Y\mathbf{1}) + \mathbf{e}$ yazın. Birinci vektör, $\mathbf{1}$ de olduğu için $C(X)$ içindedir ve $\mathbf{e}$, @prop:ols-hat-properties gereğince $C(X)$'e ortogonaldir. Pisagor teoremi bu eşitliği verir. Bir doğru için $\hat Y_i - \bar Y = \hat\beta_1(x_i - \bar x)$ olduğundan $\operatorname{ESS} = \hat\beta_1^2 S_{xx} = \frac{S_{xy}^2}{S_{xx}}$ ve $\frac{\operatorname{ESS}}{\operatorname{TSS}} = \frac{S_{xy}^2}{S_{xx}S_{yy}} = r^2$ olur.
+:::
+
+::: lean prop:ols-r2-decomposition
 :::
 
 Yay için $\operatorname{TSS} = 10$ ve $\operatorname{RSS} = 1.9$'dur, dolayısıyla $R^2 = 0.81 = 0.9^2$'dir: uyum, uzama miktarlarının değişiminin $\%81$'ini açıklar.

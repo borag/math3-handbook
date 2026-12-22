@@ -1,7 +1,7 @@
 ---
 title: "Tam elemanlar"
 source: content/A7-commutative-algebra/05-integral-extensions/02-intx-integral.md
-source_hash: "4a645cd3"
+source_hash: "0983c671"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,21 @@ $$ b^n + a_1 b^{n-1} + \dots + a_{n-1} b + a_n = 0 $$ {#eq:intx-integral-equatio
 olduğunda $A$ üzerinde bir **tam eleman** (integral element) denir. $b$'nin $A$ üzerinde tam olduğunu da söyleriz ve @eq:intx-integral-equation eşitliğine bir tam bağımlılık denklemi deriz.
 :::
 
+::: lean def:intx-integral
+:::
+
 ::: definition def:intx-integral-extension (Tam genişleme)
 $B$'nin her elemanı $A$ üzerinde tam olduğunda $B$ halkası $A$ üzerinde tamdır. O zaman $A \subseteq B$'ye bir **tam genişleme** (integral extension) denir. Bir $\varphi : A \to B$ halka homomorfizması, $B$, $\varphi(A)$ üzerinde tam olduğunda tamdır.
 :::
 
+::: lean def:intx-integral-extension
+:::
+
 ::: definition def:intx-finite-algebra (Sonlu cebir)
 Bir $B$ $A$-cebirine, $B$ bir $A$-modülü olarak sonlu üreteçli olduğunda $A$ üzerinde bir **sonlu cebir** (finite algebra) denir.
+:::
+
+::: lean def:intx-finite-algebra
 :::
 
 Sonlu üreteçli bir $A$-modülüne sonlu $A$-modülü de deriz.
@@ -46,6 +55,9 @@ eşitliğini sağlayan $a_1, \dots, a_n \in I$ vardır.
 $\theta(m_i) \in IM$ olduğundan ve $IM$, $c_j \in I$ olmak üzere $\sum_j c_j m_j$ toplamlarının kümesi olduğundan, $p_{ij} \in I$ olmak üzere $\theta(m_i) = \sum_j p_{ij} m_j$ yazabiliriz. $x$, $M$ üzerinde $\theta$ olarak etki etsin. $\theta$, $A$-doğrusal olduğundan bu, $M$'yi değişmeli $A[x]$ halkası üzerinde bir modül yapar. $P = (p_{ij})$ ve $Q = x I_n - P$ olsun; bu, $A[x]$ üzerinde bir $n \times n$ matristir. Bağıntılar, her $i$ için $\sum_j Q_{ij} m_j = 0$ olduğunu söyler. A6, @prop:talg-adjugate gereğince $\operatorname{adj}(Q) Q = \det(Q) I_n$, dolayısıyla her $l$ için
 $$ \det(Q)\, m_l = \sum_i \operatorname{adj}(Q)_{li} \sum_j Q_{ij} m_j = 0 . $$
 Demek ki $\det(Q)$, $M$ üzerinde sıfır olarak etki eder. Determinantı açmak $\det(Q) = x^n + a_1 x^{n-1} + \dots + a_n$ verir; burada $a_l$, $P$'nin $l$ elemanının çarpımlarının bir toplamıdır. Böyle her çarpım $I$'nın içindedir. $x$ yerine $\theta$ koymak @eq:intx-determinant-trick eşitliğini verir.
+:::
+
+::: lean lem:intx-determinant-trick
 :::
 
 $\det(xI_n - P)$ polinomu $P$'nin karakteristik polinomudur. $M = A^n$, tabanı $m_1, \dots, m_n$ olan serbest bir modül olduğunda, $I = A$ için lemma, $P$'nin devriği için Cayley-Hamilton teoremidir (A6, @thm:talg-cayley-hamilton) ve ispat onun arkasındaki ek matris argümanıdır. Lemmanın özü, $M$'nin serbest olmayabilmesidir (@fig:intx-determinant-trick).
@@ -79,6 +91,9 @@ $A \subseteq B$ ve $b \in B$ olsun. Aşağıdakiler denktir.
 (4), (1)'i gerektirir. $\theta : M \to M$, $b$ ile çarpma olsun; bu, $\theta(M) \subseteq M = AM$ olan $A$-doğrusal bir dönüşümdür. @lem:intx-determinant-trick, $I = A$ ile, $(b^n + a_1 b^{n-1} + \dots + a_n) M = 0$ olan $a_1, \dots, a_n \in A$ verir. $M$ sadık olduğundan $b^n + a_1 b^{n-1} + \dots + a_n = 0$ olur.
 :::
 
+::: lean thm:intx-integral-criteria
+:::
+
 Yararlı olan 4. maddedir: bir denklem olmadan tam olmayı verir. Sıradaki önerme, tam elemanların toplamlarının ve çarpımlarının tam olduğunu göstermek için 3. maddeyi kullanır. @exr:intx-sqrt2-sqrt3 alıştırmasının gösterdiği gibi, bunların denklemlerini elle bulmak emek ister.
 
 ::: proposition prop:intx-tower (Tam elemanlar bir halka oluşturur ve kuleler)
@@ -95,6 +110,9 @@ $A \subseteq B \subseteq C$ halkalar olsun.
 2. $A_l = A[b_1, \dots, b_l]$ koyun. $b_l$ elemanı $A$ üzerinde, dolayısıyla $A_{l-1}$ üzerinde tamdır ve $A_l = A_{l-1}[b_l]$, $A_{l-1}$-modülü olarak bazı $y_1, \dots, y_s$ tarafından üretilir. $x_1, \dots, x_r$, $A_{l-1}$'i $A$-modülü olarak üretiyorsa $x_i y_j$ çarpımları $A_l$'yi $A$-modülü olarak üretir. $l$ üzerinde tümevarım ispatı bitirir.
 3. $b, c \in B$ tam olsun. 2. madde gereğince $A[b, c]$ sonlu bir $A$-modülüdür ve $b + c$, $b - c$ ve $bc$'yi içerir. @thm:intx-integral-criteria teoreminin 3. maddesi bunların tam olduğunu gösterir.
 4. $c \in C$, $c^n + b_1 c^{n-1} + \dots + b_n = 0$ ve $b_i \in B$ olsun. 2. madde gereğince $B' = A[b_1, \dots, b_n]$ sonlu bir $A$-modülüdür. $c$ elemanı $B'$ üzerinde tamdır, dolayısıyla $B'[c]$ sonlu bir $B'$-modülüdür ve 2. maddedeki gibi sonlu bir $A$-modülüdür. @thm:intx-integral-criteria teoreminin 3. maddesi $c$'nin $A$ üzerinde tam olduğunu gösterir.
+:::
+
+::: lean prop:intx-tower
 :::
 
 1\. ve 2. maddeler birlikte, sonlu tipli bir cebirin ancak ve ancak tam ise sonlu olduğunu söyler. $A = \mathbb{Z}$ ve $B = \mathbb{C}$ için 3. madde, $\mathbb{Z}$ üzerinde tam olan karmaşık sayıların bir halka oluşturduğunu söyler. Bu bölümün son kısmı buna geri döner.

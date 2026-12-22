@@ -1,7 +1,7 @@
 ---
 title: Birkaç aralık birden
 source: content/P2-statistics/05-interval-estimation/08-cint-simultaneous.md
-source_hash: "56a74a02"
+source_hash: "44e68de3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Her $C_j$, $\theta_j$ için $1 - \frac{\alpha}{k}$ düzeyinde bir güven kümesi
 ::: proof
 Kümelerden en az biri ıskaladığında aile başarısız olur. Birleşim sınırı (@thm:union-bound) gereğince şu geçerlidir:
 $$ P_\theta\Bigl(\bigcup_{j=1}^k \{\theta_j \notin C_j\}\Bigr) \le \sum_{j=1}^k P_\theta(\theta_j \notin C_j) \le k \cdot \frac\alpha k = \alpha . $$
+:::
+
+::: lean prop:cint-bonferroni
 :::
 
 S22 bu kuralı çok sayıda test için bir düzeltme olarak tanıttı. Bedeli genişliktir. $k = 3$ normal aralık için $z_{\alpha/2}$ noktası 1.96'dan $z_{0.0083} = 2.39$'a, $k = 20$ için $z_{0.00125} = 3.02$'ye çıkar. Iskalamalar nadiren birlikte olduğunda sınır kesine yakındır. Aşağıdaki bantta olduğu gibi kümeler güçlü biçimde bağımlıysa daha iyi aileler vardır.

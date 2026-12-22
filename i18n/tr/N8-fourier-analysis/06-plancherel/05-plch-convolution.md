@@ -1,7 +1,7 @@
 ---
 title: "Çarpımlar, evrişim ve otokorelasyon"
 source: content/N8-fourier-analysis/06-plancherel/05-plch-convolution.md
-source_hash: "60eb57f0"
+source_hash: "47016d1b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 $$ \mathcal{F}\big(f(\cdot - h)\big)(\xi) = e^{-2\pi i h \cdot \xi} \mathcal{F} f(\xi) , \quad \mathcal{F}\big(e^{2\pi i x \cdot \eta} f\big)(\xi) = \mathcal{F} f(\xi - \eta) , \quad \mathcal{F} \overline{f}(\xi) = \overline{\mathcal{F} f(-\xi)} , $$ {#eq:plch-rules}
 Gerçekten de @thm:plch-plancherel teoreminin 2. maddesi gereğince bunlar, yoğun $\mathcal{S}(\mathbb{R}^n)$ kümesini içeren $L^1 \cap L^2$ üzerinde geçerlidir. 1\. madde gereğince her taraf $f$'nin, değerleri $L^2$'de olan sürekli bir fonksiyonudur. Demek ki her kural $L^2$'ye genişler.
 
-::: proposition prop:plch-product (Bir çarpımın dönüşümü)
+::: proposition prop:plch-product (Bir çarpımın dönüşümü) {lean="none: Mathlib has no transform of a product of two L2 functions as a convolution"}
 $f, g \in L^2(\mathbb{R}^n)$ olsun. O zaman $f g \in L^1(\mathbb{R}^n)$'dir,
 $$ (\mathcal{F} f * \mathcal{F} g)(\xi) = \int \mathcal{F} f(\zeta) \, \mathcal{F} g(\xi - \zeta) \, d\zeta $$
 integrali her $\xi$ için mutlak yakınsar ve her $\xi$ için $\widehat{f g}(\xi) = (\mathcal{F} f * \mathcal{F} g)(\xi)$ olur.
@@ -30,7 +30,7 @@ $f \in L^2(\mathbb{R}^n)$ için $f$'nin otokorelasyonu şudur:
 $$ A_f(x) = \int \overline{f(y)} \, f(y + x) \, dy = \langle f, f(\cdot + x) \rangle . $$ {#eq:plch-autocorrelation}
 Bu, $f$'nin kendi ötelemesine ne kadar benzediğini ölçer. Cauchy-Schwarz eşitsizliği gereğince her $x$ için tanımlıdır ve $|A_f(x)| \le A_f(0) = \lVert f \rVert_2^2$ olur. $L^2$'de ötelemenin sürekliliği (@prop:lsp-translation) gereğince süreklidir.
 
-::: proposition prop:plch-autocorrelation (Otokorelasyon ve $|\hat f|^2$)
+::: proposition prop:plch-autocorrelation (Otokorelasyon ve $|\hat f|^2$) {lean="none: Mathlib has no autocorrelation of a function"}
 $f \in L^2(\mathbb{R}^n)$ olsun. O zaman $|\mathcal{F} f|^2 \in L^1(\mathbb{R}^n)$ olur ve her $x$ için şu geçerlidir:
 $$ A_f(x) = \int |\mathcal{F} f(\xi)|^2 \, e^{2\pi i x \cdot \xi} \, d\xi . $$ {#eq:plch-autocorrelation-transform}
 Ayrıca $A_f \in L^1(\mathbb{R}^n)$ ise hemen her yerde $\hat A_f = |\mathcal{F} f|^2$ olur.

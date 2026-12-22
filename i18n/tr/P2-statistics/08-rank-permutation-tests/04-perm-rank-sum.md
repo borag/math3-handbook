@@ -1,7 +1,7 @@
 ---
 title: Rank toplamı testi
 source: content/P2-statistics/08-rank-permutation-tests/04-perm-rank-sum.md
-source_hash: "03fc1153"
+source_hash: "bc6c15bc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ U = \#\{(i, j) : X_i < Y_j\} . $$
 **Rank toplamı testi** (rank-sum test), ya da Wilcoxon-Mann-Whitney testi, $W$ ortalaması olan $\frac{n(N+1)}{2}$ değerinden uzak olduğunda $H_0$'ı reddeder.
 :::
 
+::: lean def:perm-rank-sum
+:::
+
 @fig:perm-rank-sum içindeki resim iki örneklemin ranklarını tek bir doğru üzerinde, @fig:perm-u-grid içindeki resim ise $U$'nun saydığı çiftleri gösteriyor.
 
 ::: proposition prop:perm-u-pairs (Rank toplamı ve çiftler)
@@ -24,6 +27,9 @@ Eşitlik yoksa $W = U + \frac{n(n+1)}{2}$ olur.
 
 ::: proof
 $Y$ değerlerinin $j$'inci en küçüğü $Y_{(j)}$ olsun. Birleştirilmiş örneklemde onun altında $Y$'nin $j - 1$ değeri ve $X_i < Y_{(j)}$ koşulunu sağlayan $X_i$ değerleri bulunur; bu yüzden rankı $j + \#\{i : X_i < Y_{(j)}\}$ olur. $j$ üzerinden toplamak $W = \frac{n(n+1)}{2} + U$ verir.
+:::
+
+::: lean prop:perm-u-pairs
 :::
 
 İki biçim farklı ihtiyaçlara yanıt verir. Rank toplamı elle hızlı hesaplanır. $U$ sayısının ise bir anlamı vardır: $\frac{U}{mn}$, $X < Y$ olan çiftlerin oranıdır ve $E \, 1\{X_i < Y_j\} = P(X < Y)$ olduğundan $P(X < Y)$ olasılığının bir [[unbiased-estimator|yansız kestiricisidir]]. $H_0$ altında bu olasılık $\frac12$'dir.

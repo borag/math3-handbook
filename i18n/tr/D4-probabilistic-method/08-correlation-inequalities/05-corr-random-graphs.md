@@ -1,7 +1,7 @@
 ---
 title: "Rastgele çizgelerde ve küme ailelerinde kullanımlar"
 source: content/D4-probabilistic-method/08-correlation-inequalities/05-corr-random-graphs.md
-source_hash: "fa69cc22"
+source_hash: "eee3b53b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $\mathcal{M}$ maksimal bir kesişen aile olsun: ona hiçbir küme eklenemez. $[n
 Her $\mathcal{A}_i$ maksimal bir $\mathcal{M}_i$ kesişen ailesinin içindedir ve aileleri genişletmek birleşimi yalnızca genişletebilir. $\mathcal{M}_i^c = \mathcal{P}([n]) \setminus \mathcal{M}_i$ tümleyenleri, her biri $2^{n-1}$ kümeli aşağı kümelerdir. Düzgün ölçü için @cor:corr-harris-product gereğince
 $$ \frac{1}{2^n} \Big| \bigcap_{i=1}^{k} \mathcal{M}_i^c \Big| \ge \Big( \frac{1}{2} \Big)^k . $$
 $\mathcal{M}_i$'lerin birleşimi bu kesişimin tümleyenidir, dolayısıyla en çok $2^n - 2^{n-k}$ kümesi vardır.
+:::
+
+::: lean prop:corr-kleitman-union
 :::
 
 $k \le n$ için sınır keskindir: $i = 1, \dots, k$ için $\{S : i \in S\}$ ailelerinin birleşimi, $[k]$ ile kesişen kümelerin ailesidir ve $2^n - 2^{n-k}$ kümesi vardır. $k > n$ için sınır bir tam sayı değildir ve @exr:corr-kleitman-sharp gerçek maksimumu bulur.

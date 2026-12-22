@@ -1,7 +1,7 @@
 ---
 title: "Herhangi bir halkada kesirler"
 source: content/A7-commutative-algebra/02-localization/01-lclz-opening.md
-source_hash: "1f14e29e"
+source_hash: "8da8b479"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ u(at - bs) = 0 \quad \text{şu elemanlardan biri için: } u \in S . $$ {#eq:l
 $A$ için $S$'de **halkanın yerelleştirmesi** (localization of a ring), ikililerin $a/s$ sınıflarının $S^{-1}A$ kümesidir; işlemleri şunlardır:
 $$ \frac{a}{s} + \frac{b}{t} = \frac{at + bs}{st} , \qquad \frac{a}{s} \cdot \frac{b}{t} = \frac{ab}{st} . $$
 $\iota : A \to S^{-1}A$, $a \mapsto a/1$ dönüşümü kanonik dönüşümdür.
+:::
+
+::: lean def:lclz-localization
 :::
 
 Bu, A6'nın yerelleştirilmiş modülünün (@def:injf-localized-module) $M = A$ için olanıdır; üzerinde bir de çarpım vardır. Bağıntı geçişkendir: $u(at - bs) = 0$ ve $v(bw - ct) = 0$ ise
@@ -32,6 +35,9 @@ $\varphi : A \to B$, her $s \in S$ için $\varphi(s)$, $B$'nin tersinir bir elem
 
 ::: proof
 $\psi$ varsa $\psi(a/s)\varphi(s) = \psi(a/s)\psi(s/1) = \psi(a/1) = \varphi(a)$'dır, dolayısıyla $\psi$ verilen formüldür. Bu formül iyi tanımlıdır: $u(at - bs) = 0$ ise $\varphi(u)(\varphi(a)\varphi(t) - \varphi(b)\varphi(s)) = 0$'dır. $\varphi(u)$, $\varphi(s)$ ve $\varphi(t)$ tersinir olduğundan $\varphi(a)\varphi(s)^{-1} = \varphi(b)\varphi(t)^{-1}$'dir. $\varphi$ toplamları ve çarpımları koruduğundan formül de korur.
+:::
+
+::: lean thm:lclz-universal
 :::
 
 Dolayısıyla evrensel özelliği taşıyan bir halka, biricik bir izomorfizma farkıyla, $S^{-1}A$'dır. Örneğin $\mathbb{Z}/6 \to \mathbb{Z}/3$ bölüm dönüşümü $2$'yi tersinir bir elemana götürür, dolayısıyla $S^{-1}(\mathbb{Z}/6)$ üzerinden geçer ve @exr:lclz-z6, oradan gelen dönüşümün bir izomorfizma olduğunu gösterir.

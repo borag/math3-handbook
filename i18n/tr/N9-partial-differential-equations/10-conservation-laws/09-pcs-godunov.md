@@ -1,7 +1,7 @@
 ---
 title: "Godunov şeması"
 source: content/N9-partial-differential-equations/10-conservation-laws/09-pcs-godunov.md
-source_hash: "d1e7c22f"
+source_hash: "5c78fc4d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ func (c Convex) Step(u []float64, mu float64) []float64 {
 }
 ```
 
-::: proposition prop:pcs-godunov (Godunov şemasının özellikleri)
+::: proposition prop:pcs-godunov (Godunov şemasının özellikleri) {lean="none: needs the monotonicity of the Godunov flux with the CFL condition and a total variation bound, a long computation not done here"}
 $f$ kesin dışbükey olsun, bütün $j$'ler için $|U_j^0| \le B$ olsun, $M$, @eq:pcs-speed-bound sayısı olsun ve $\frac\tau h M \le 1$ olsun.
 
 1. Şema monotondur: $V_j^0$, $|V_j^0| \le B$ olan ikinci bir veri kümesiyse ve bütün $j$'ler için $U_j^0 \le V_j^0$ ise, bütün $j$ ve $k$'ler için $U_j^k \le V_j^k$ olur. Özel olarak bütün değerler $\inf_j U_j^0$ ile $\sup_j U_j^0$ arasında kalır.

@@ -1,7 +1,7 @@
 ---
 title: "Aşağı inme"
 source: content/A7-commutative-algebra/05-integral-extensions/05-intx-going-down.md
-source_hash: "b448bae1"
+source_hash: "de1d7d81"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ olur.
 $c_l \in I$ ve $b_l \in B$ olmak üzere $y = c_1 b_1 + \dots + c_m b_m$ yazın. @prop:intx-tower önermesinin 2. maddesi gereğince $M = A[b_1, \dots, b_m]$ sonlu bir $A$-modülüdür ve $yM \subseteq IM$ olur. @lem:intx-determinant-trick, $y$ ile çarpma için, $(y^n + a_1 y^{n-1} + \dots + a_n) M = 0$ olan $a_1, \dots, a_n \in I$ verir. $1 \in M$ olduğundan bu @eq:intx-ideal-equation eşitliğidir.
 :::
 
+::: lean lem:intx-ideal-integral
+:::
+
 ::: lemma lem:intx-minpoly-ideal (Bir asal üzerinde minimal polinomlar)
 $A$, kesirler cismi $K$ olan tam kapalı bir bölge, $\mathfrak{p}$, $A$'nın bir asalı ve $L$, $K$'yi içeren bir cisim olsun. $y \in L$, @eq:intx-ideal-equation eşitliğini bütün $a_i \in \mathfrak{p}$ ile sağlıyorsa $K$ üzerindeki minimal polinomu şudur:
 $$ m_y = x^r + u_1 x^{r-1} + \dots + u_r \quad \text{öyle ki } u_1, \dots, u_r \in \mathfrak{p} . $$
@@ -29,6 +32,9 @@ $$ m_y = x^r + u_1 x^{r-1} + \dots + u_r \quad \text{öyle ki } u_1, \dots, u_r 
 
 ::: proof
 @lem:intx-minpoly gereğince $m_y$, $A[x]$'in içindedir. $y_1, \dots, y_r$, onun $L$ üzerindeki bir parçalanma cismindeki kökleri, yani $y$'nin $K$ üzerindeki eşlenikleri olsun. $m_y$, @eq:intx-ideal-equation içindeki polinomu böldüğünden her $y_j$, @eq:intx-ideal-equation eşitliğini sağlar. @prop:intx-tower önermesinin 2. maddesi gereğince $C = A[y_1, \dots, y_r]$ sonlu bir $A$-modülüdür. Her $y_j^n = -(a_1 y_j^{n-1} + \dots + a_n)$, $\mathfrak{p}C$'nin içindedir, dolayısıyla $y_j$, $\mathfrak{p}C$'nin radikalinin içindedir. Her $u_i$, işaret farkıyla, $y_j$'lerin tam sayı katsayılı ve sabit terimi olmayan bir polinomudur. Demek ki $u_i$ de radikalin içindedir ve bir $t$ için $c = u_i^t \in \mathfrak{p}C$ olur. $A \subseteq C$ için @lem:intx-ideal-integral gereğince $e_j \in \mathfrak{p}$ olmak üzere $c^N = -(e_1 c^{N-1} + \dots + e_N)$ olur. $c \in A$ olduğundan sağ taraf $\mathfrak{p}$'nin içindedir. Demek ki $c^N \in \mathfrak{p}$ olur ve $\mathfrak{p}$ asal olduğundan $u_i \in \mathfrak{p}$ olur.
+:::
+
+::: lean lem:intx-minpoly-ideal
 :::
 
 ## Teorem
@@ -47,6 +53,9 @@ $$ m_s(x) = a^{-r} m_y(ax) = x^r + v_1 x^{r-1} + \dots + v_r , \qquad v_i = u_i/
 Bu monik polinom, $m_y$ indirgenemez olduğundan $K$ üzerinde indirgenemezdir, dolayısıyla $s$'nin minimal polinomudur. $s \in B$ elemanı $A$ üzerinde tamdır, dolayısıyla @lem:intx-minpoly gereğince $v_i \in A$ olur. O zaman $a^i v_i = u_i \in \mathfrak{p}'$ ve $a \notin \mathfrak{p}'$, $v_i \in \mathfrak{p}'$ verir. Demek ki $s^r = -(v_1 s^{r-1} + \dots + v_r)$, $\mathfrak{p}'B \subseteq \mathfrak{p}B \subseteq \mathfrak{q}$ içindedir ve $s \in \mathfrak{q}$ olur; bu bir çelişkidir.
 
 Demek ki $U^{-1}(\mathfrak{p}'B)$, $U^{-1}B$'nin bir has idealidir ve bir $\mathfrak{n}$ maksimal idealinin içindedir. @thm:lclz-prime-correspondence gereğince $\mathfrak{n}$'nin $B$ içindeki $\mathfrak{q}'$ ters görüntüsü, $\mathfrak{p}'B$'yi içeren ve $U$ ile kesişmeyen bir asaldır. $\mathfrak{q}'$, $B \setminus \mathfrak{q}$ ile kesişmediğinden $\mathfrak{q}' \subseteq \mathfrak{q}$ elde ederiz. $A \setminus \mathfrak{p}'$ ile kesişmediğinden $\mathfrak{q}' \cap A \subseteq \mathfrak{p}'$ elde ederiz. Ayrıca $\mathfrak{p}' \subseteq \mathfrak{p}'B \cap A \subseteq \mathfrak{q}' \cap A$ olur. Demek ki $\mathfrak{q}' \cap A = \mathfrak{p}'$ olur.
+:::
+
+::: lean thm:intx-going-down
 :::
 
 Yukarı çıkmada olduğu gibi teorem bütün bir zinciri yükseltir, bu kez en üstten aşağıya doğru (@fig:intx-going-down). $\mathbb{Z}[x] \subseteq \mathbb{Z}[i][x]$ içinde $\mathbb{Z}[x]$ tabanı bir tek türlü çarpanlama bölgesidir, dolayısıyla @prop:intx-ufd-normal gereğince tam kapalıdır. $(x, 5)$'in üstündeki $(x, 2 + i)$'den başlayın ve $(5) \subset (x, 5)$ boyunca aşağı inin. $\mathbb{Z}[i][x]/(2 \pm i) \cong \mathbb{F}_5[x]$ olduğundan $(2 + i)$ de $(2 - i)$ de $(5)$'in üstünde bulunur. $2 - i$, $\mathbb{Z}[i]$ içinde $2 + i$'nin bir katı olmadığından yalnızca $(2 + i)$, $(x, 2 + i)$'nin içindedir. Demek ki teorem $\mathfrak{p}'$'nün üstündeki asallar arasından seçmek zorundadır ve ispat bunu $U$ kümesiyle yapar.

@@ -1,7 +1,7 @@
 ---
 title: "Serbest Schrödinger denklemi"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/06-fpde-schrodinger.md
-source_hash: "e6651602"
+source_hash: "3329f589"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Kuantum mekaniğinde $t$ anındaki bir parçacık karmaşık bir $u(\cdot, t)$ f
 $$ i u_t + \Delta u = 0 . $$ {#eq:fpde-schrodinger}
 @sec:fpde-examples kısmının tablosu gereğince çarpan $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$'dir. Bu, ısı denkleminin $it$ sanal zamanındaki çarpanıdır. Şimdi $|h_t| = 1$'dir ve $t$ negatif olabilir.
 
-::: theorem thm:fpde-schrodinger (Serbest Schrödinger denklemi)
+::: theorem thm:fpde-schrodinger (Serbest Schrödinger denklemi) {lean="none: Mathlib has no Schrödinger equation for tempered distributions"}
 $f \in \mathcal{S}'(\mathbb{R}^n)$ olsun.
 
 1. $u'(t) = i \Delta u(t)$ ve $u(0) = f$ olan, her $[-T, T]$ aralığında sınırlı yalnızca bir $u(t) \in \mathcal{S}'(\mathbb{R}^n)$, $t \in \mathbb{R}$, ailesi vardır. Bu aile $u(t) = T_{h_t} f$'dir.
@@ -33,7 +33,7 @@ $T_{h_{-t}}$ operatörü $T_{h_t}$'yi geri alır. Isı denklemi, @exr:fpde-backw
 $\operatorname{Re} z > 0$ olan karmaşık bir $z$ zamanındaki ısı denklemi için şöyle olsun:
 $$ g_z(x) = \frac{1}{(4\pi z)^{n/2}} \, e^{-|x|^2/(4z)} , \qquad (4\pi z)^{-n/2} = |4\pi z|^{-n/2} e^{-i n \arg(z)/2} , \quad |\arg z| < \frac\pi2 . $$
 
-::: proposition prop:fpde-dispersion (Çekirdek ve dağılma sınırı)
+::: proposition prop:fpde-dispersion (Çekirdek ve dağılma sınırı) {lean="none: Mathlib has no Schrödinger kernel and no dispersive bound"}
 $f \in L^1(\mathbb{R}^n)$ ve $t \ne 0$ olsun. @thm:fpde-schrodinger teoreminin $u(t)$ çözümü şu fonksiyondur:
 $$ u(x, t) = \frac{1}{(4\pi i t)^{n/2}} \int_{\mathbb{R}^n} e^{i|x - y|^2/(4t)} \, f(y) \, dy , \qquad \frac{1}{(4\pi i t)^{n/2}} = \frac{e^{-i\pi n \operatorname{sgn}(t)/4}}{(4\pi|t|)^{n/2}} , $$ {#eq:fpde-schrodinger-kernel}
 ve her $x$ için $|u(x, t)| \le (4\pi|t|)^{-n/2} \, \lVert f \rVert_1$'dir.

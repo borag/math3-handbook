@@ -1,7 +1,7 @@
 ---
 title: "Ters çevirme formülü"
 source: content/N8-fourier-analysis/05-fourier-transform/06-ftr-inversion.md
-source_hash: "0b10baa7"
+source_hash: "7f11a3da"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Adım 3. 1\. maddede $f$ sınırlı ve düzgün süreklidir, dolayısıyla her $
 
 1\. madde ayrıca $\mathcal{S}(\mathbb{R}^n)$ üzerinde $\hat{\hat f}(x) = f(-x)$ verir, dolayısıyla dört dönüşüm art arda birim dönüşümü verir. Bölüm 6, bunun izin verdiği $1$, $-i$, $-1$ ve $i$ özdeğerlerini bulur. 2\. maddenin $\hat f \in L^1$ varsayımı, bir aralığın gösterge fonksiyonu için sağlanmaz. Kısım 5.7 o dönüşümü has olmayan bir integral olarak ters çevirir.
 
-::: corollary cor:ftr-injective (Teklik)
+::: corollary cor:ftr-injective (Teklik) {lean="none: Mathlib has Fourier inversion for continuous functions with integrable transform but no uniqueness for all of L1"}
 $f, g \in L^1(\mathbb{R}^n)$ ve $\hat f = \hat g$ olsun. O zaman hemen her yerde $f = g$ olur.
 :::
 

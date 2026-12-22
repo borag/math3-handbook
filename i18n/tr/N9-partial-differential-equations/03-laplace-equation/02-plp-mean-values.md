@@ -1,7 +1,7 @@
 ---
 title: "Ortalama değerler"
 source: content/N9-partial-differential-equations/03-laplace-equation/02-plp-mean-values.md
-source_hash: "535e2e5e"
+source_hash: "a905a19d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $u$, $x$'te tanımlıysa $M_u(x, 0) = u(x)$ alırız.
 
 $u$, $\bar B(x, R)$ üzerinde sürekliyse $M_u(x, r)$, $r \in [0, R]$'nin sürekli bir fonksiyonudur. Gerçekten de $u$ bu kompakt yuvar üzerinde düzgün süreklidir. Demek ki $r$, belirli bir $\delta$'dan daha az değiştiğinde $u(x + r\xi)$ bütün $\xi$'ler için birden $\varepsilon$'dan daha az değişir.
 
-::: lemma lem:plp-mean-derivative (Ortalamanın türevi)
+::: lemma lem:plp-mean-derivative (Ortalamanın türevi) {lean="none: Mathlib has no derivative of the spherical mean in the radius and no Gauss divergence theorem on a ball"}
 $u$, $\bar B(x, R)$'yi içeren bir açık küme üzerinde $C^2$ sınıfından olsun. $0 < r < R$ için şu geçerlidir:
 $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n r^{n-1}} \int_{B(x, r)} \Delta u \, dy . $$ {#eq:plp-mean-derivative}
 :::
@@ -82,7 +82,7 @@ $\mathbb{R}^3$'te $a = (0, 0.6, 0.8)$ için, dolayısıyla $|a| = 1$ iken, $1/|x
 
 Teoremin 2. maddesi $u$'nun ikinci türevleri olduğunu varsayar. Şimdi bu varsayımı kaldırıyoruz.
 
-::: theorem thm:plp-converse (Ortalama değer özelliğinin karşıtı)
+::: theorem thm:plp-converse (Ortalama değer özelliğinin karşıtı) {lean="none: Mathlib has no converse of the mean value property in R^n"}
 $u$, $U$ üzerinde sürekli olsun ve her $\bar B(x, r) \subseteq U$ kapalı yuvarı için $u(x) = M_u(x, r)$ olsun. O zaman $u$'nun $U$ üzerinde her mertebeden sürekli türevi vardır ve $u$ harmoniktir.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Hardy belirsizlik ilkesi"
 source: content/N8-fourier-analysis/11-uncertainty/04-uncp-hardy.md
-source_hash: "1e5c2538"
+source_hash: "5bf1d66d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir $e^{-\pi a x^2}$ Gauss fonksiyonunun dönüşümü $e^{-\pi \xi^2 / a}$ gibi azalır. Bir fonksiyonun ve dönüşümünün ikisi birden bu çiftten daha hızlı azalamaz ve sınırda yalnızca Gauss fonksiyonları vardır.
 
-::: theorem thm:uncp-hardy (Hardy teoremi)
+::: theorem thm:uncp-hardy (Hardy teoremi) {lean="none: Mathlib has no Hardy uncertainty theorem"}
 $a, b, K > 0$ ve $f : \mathbb{R} \to \mathbb{C}$, şunu sağlayan ölçülebilir bir fonksiyon olsun:
 $$ |f(x)| \le K e^{-\pi a x^2} \ \text{ hemen her nokta için: } x , \qquad |\hat f(\xi)| \le K e^{-\pi b \xi^2} \ \text{ her frekans için: } \xi . $$ {#eq:uncp-hardy-bounds}
 
@@ -27,7 +27,7 @@ $b = \frac12, 1, 2$ için $f$'nin $e^{-\pi x^2}$ sınırı (düz çizgi) ve dön
 
 İspat, $\hat f$'yi karmaşık düzleme genişletir ve eksenler üzerindeki sınırları kullanır. Maksimum modül ilkesi sınırlı bir bölge gerektirir. Sınırsız bir sektörde bozulabilir: $e^{-iz^2}$'nin modülü, birinci çeyrek düzlemin iki kenarında $1$, $z = r e^{i\pi/4}$'te ise $e^{r^2}$'dir. Sıradaki sonuç, ilkenin daha yavaş büyüyen fonksiyonlar için geçerli olduğunu söyler.
 
-::: proposition prop:uncp-phragmen-lindelof (Bir sektör için Phragmén-Lindelöf ilkesi)
+::: proposition prop:uncp-phragmen-lindelof (Bir sektör için Phragmén-Lindelöf ilkesi) {lean="none: Mathlib has the Phragmén-Lindelöf principle for strips and quadrants but not for a sector of any angle"}
 $0 < \theta \le \pi$ ve $S = \{ r e^{i\varphi} : r > 0, \ 0 < \varphi < \theta \}$ olsun. $G$, $\overline S$ üzerinde sürekli ve $S$ üzerinde holomorf olsun ve iki sınır ışını üzerinde $|G| \le M$ olsun. $K, B \ge 0$ ve $0 \le \rho < \frac{\pi}{\theta}$ sabitleriyle
 $$ |G(z)| \le K e^{B |z|^\rho} \qquad (z \in S) $$ {#eq:uncp-sector-growth}
 olduğunu varsayalım. O zaman $\overline S$ üzerinde $|G| \le M$ olur.

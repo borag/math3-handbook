@@ -1,7 +1,7 @@
 ---
 title: "Bütün uzayda teklik"
 source: content/N9-partial-differential-equations/05-heat-equation/06-pht-growth.md
-source_hash: "1bd43b4f"
+source_hash: "a1f7490f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bu, sabit bir çarpan farkıyla, $t$ yerine $t - S$ konmuş çekirdektir, dolay�
 $A = 1$ ve $a = \frac14$ ile $A e^{ax^2}$ sınırı (kesikli) ve $n = 1$, $S = \frac12$ ve $\mu = 0.1$, $0.01$, $0.001$ ile $\mu \Phi_S(x, 0)$ karşılaştırma fonksiyonu (düz çizgi). Düşey ölçek logaritmiktir. Düz çizgiyle çizilen her eğri kesikli eğriyi keser ve oradan itibaren, her $t \ge 0$ anında, ondan daha büyüktür. $\mu$ azalınca kesişme dışarı doğru kayar.
 :::
 
-::: theorem thm:pht-growth (Büyüme sınırıyla maksimum ilkesi)
+::: theorem thm:pht-growth (Büyüme sınırıyla maksimum ilkesi) {lean="none: needs the weak maximum principle for the heat equation and the Gaussian comparison functions, which Mathlib does not have"}
 $T > 0$ olsun, $u$, $\mathbb{R}^n \times [0, T]$ üzerinde sürekli olsun ve $u_t$, $u_{x_i}$ ve $u_{x_i x_j}$, $\mathbb{R}^n \times (0, T]$ üzerinde sürekli olsun. Orada $u_t \le \Delta u$ olduğunu ve $A, a > 0$ sabitleriyle şunun geçerli olduğunu varsayalım:
 $$ u(x, t) \le A e^{a|x|^2} \qquad \text{şunların hepsi için: } x \in \mathbb{R}^n , \; 0 \le t \le T . $$ {#eq:pht-growth-solution}
 O zaman şu geçerlidir:
@@ -51,7 +51,7 @@ Bunun hangi veriler için ve hangi çözümler sınıfında olduğunu söylemeli
 
 *Çözümler.* $\mathcal{E}_T$, $\mathbb{R}^n \times [0, T]$ üzerinde sürekli olan, $\mathbb{R}^n \times (0, T]$ üzerinde sürekli $u_t$, $u_{x_i}$, $u_{x_i x_j}$ türevleri olan ve $\mathbb{R}^n \times [0, T]$ üzerinde bir $|u(x, t)| \le B e^{b|x|^2}$ sınırını sağlayan bütün $u$ fonksiyonlarının kümesi olsun. $B$ ve $b$ sabitleri $u$'ya bağlı olabilir.
 
-::: corollary cor:pht-well-posed (Isı denklemi için Cauchy problemi)
+::: corollary cor:pht-well-posed (Isı denklemi için Cauchy problemi) {lean="none: needs the solution formula and the maximum principle for the heat equation, which Mathlib does not have"}
 Yukarıdaki gibi $g$ ve $T$ için
 $$ u_t = \Delta u \ \text{ şurada: } \mathbb{R}^n \times (0, T] , \qquad u(x, 0) = g(x) $$
 probleminin $\mathcal{E}_T$ sınıfında tek bir çözümü vardır ve $t > 0$ için onu @eq:pht-solution verir. Çözüm verilere sürekli bağlıdır: $u_1, u_2$, $g_1$ ve $g_2$ için çözümler olsun.

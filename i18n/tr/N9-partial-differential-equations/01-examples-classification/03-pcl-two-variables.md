@@ -1,7 +1,7 @@
 ---
 title: "İki değişkende ikinci mertebeden denklemler"
 source: content/N9-partial-differential-equations/01-examples-classification/03-pcl-two-variables.md
-source_hash: "9e81c9a5"
+source_hash: "ccce82bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Bu adi denklemin çözümlerine @eq:pcl-second-order denkleminin karakteristikle
 $y'$ için olan denklemde $-2b$ vardır. $u_{xx} + 2 u_{xy} - 3 u_{yy} = 0$ için eğimler $y'^2 - 2y' - 3 = 0$'ı çözer, dolayısıyla $-3$ ve $1$ değil, $3$ ve $-1$'dir. Kontrol için: $\varphi = y - 3x$'in gradyanı $\nabla \varphi = (-3, 1)$'dir ve $Q(-3, 1) = 9 - 6 - 3 = 0$'dır.
 :::
 
-::: lemma lem:pcl-first-integral (Çözüm eğrileri üzerinde sabit olan bir fonksiyon)
+::: lemma lem:pcl-first-integral (Çözüm eğrileri üzerinde sabit olan bir fonksiyon) {lean="none: Mathlib has no solution curves of a first-order linear equation in two variables and no first integrals"}
 $\lambda$, $(x_0, y_0)$ yakınında $C^\infty$ sınıfından gerçek bir fonksiyon olsun. O zaman $(x_0, y_0)$ yakınında $C^\infty$ sınıfından, $\varphi_x + \lambda \varphi_y = 0$ ve $\varphi_y \ne 0$ olan bir $\varphi$ fonksiyonu vardır.
 :::
 
@@ -82,7 +82,7 @@ $Y(x; s)$, $y' = \lambda(x, y)$ denkleminin $y(x_0) = s$ olan çözümü olsun. 
 
 Gerçek bir fonksiyon, bir noktanın yakınında, $x - x_0$ ve $y - y_0$'ın o noktanın yakınında yakınsayan bir kuvvet serisinin toplamıysa, o noktanın yakınında gerçek analitiktir. Sonraki teoremde “düşük mertebeli terimler”; $\xi$, $\eta$, $v$, $v_\xi$ ve $v_\eta$'nın bir fonksiyonu demektir.
 
-::: theorem thm:pcl-canonical (Kanonik biçimler)
+::: theorem thm:pcl-canonical (Kanonik biçimler) {lean="none: needs local characteristic coordinates from the inverse function theorem and the change of variables in a second-order operator, which Mathlib does not have"}
 $a$, $b$, $c$ bir $P$ noktasının yakınında $C^\infty$ sınıfından ve $P$'de $(a, b, c) \ne (0, 0, 0)$ olsun. @eq:pcl-second-order denkleminin $P$ yakınındaki bütün noktalarda aynı tipte olduğunu varsayın. O zaman $P$ yakınında $C^\infty$ sınıfından öyle bir değişken değiştirme vardır ki, sıfırı olmayan bir fonksiyona bölündükten sonra denklem şu biçimi alır:
 
 1. hiperbolik durumda $v_{\xi\eta} + \text{düşük mertebeli terimler} = 0$;

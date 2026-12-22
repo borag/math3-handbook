@@ -1,7 +1,7 @@
 ---
 title: "Artin-Rees lemması"
 source: content/A7-commutative-algebra/08-completion-artin-rees/04-acmp-artin-rees.md
-source_hash: "e81ddd96"
+source_hash: "e172cc1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $N \subseteq M$ olsun. $N$'nin $M$'den aldığı topoloji $N \cap I^nM$ alt mod�
 ::: definition def:acmp-rees-algebra (Rees cebiri)
 $I$ idealinin **Rees cebiri** (Rees algebra), $A[t]$ polinom halkasının şu alt halkasıdır:
 $$ A[It] = \Big\{ \sum_{n} a_n t^n : a_n \in I^n \Big\} = A \oplus It \oplus I^2t^2 \oplus \cdots $$
+:::
+
+::: lean def:acmp-rees-algebra
 :::
 
 $I^m I^n \subseteq I^{m+n}$ olduğundan çarpma altında kapalıdır. $t$ değişkeni $I$'nın kuvvetini kaydeder (@fig:acmp-rees). $\mathbb{Z}[(2)t]$'nin $6t$ elemanı $1$. derecededir, $6 = 6t^0$ ise $0$. derecede başka bir elemandır. $1 \notin (2)$ olduğundan $t$ elemanı $\mathbb{Z}[(2)t]$ içinde değildir.
@@ -29,6 +32,9 @@ $A$ bir Noether halkası ve $I$, $A$'nın bir ideali ise $A[It]$ bir Noether hal
 $I = (a_1, \dots, a_s)$ olsun. $I^n$'nin her elemanı, $a \in A$ olmak üzere $a\, a_{i_1} \cdots a_{i_n}$ terimlerinin bir toplamıdır. Demek ki $A[It]$ bir $A$-cebiri olarak $a_1t, \dots, a_st$ ile üretilir ve $x_i \mapsto a_it$ olan $A[x_1, \dots, x_s] \to A[It]$ dönüşümü örtendir. A4, @cor:noeth-polynomials gereğince $A[x_1, \dots, x_s]$ halkası ve bölüm halkaları Noether halkasıdır.
 :::
 
+::: lean prop:acmp-rees-noetherian
+:::
+
 $(M_n)$, $M$'nin bir $I$-filtrasyonu olsun. $M^* = \bigoplus_{n \ge 0} M_nt^n$ ise $m_n \in M_n$ olan $\sum m_nt^n$ sonlu toplamlarının grubu olsun. $I^iM_n \subseteq M_{i+n}$ olduğundan bu, $(at^i)(mt^n) = (am)\,t^{i+n}$ ile $A[It]$ üzerinde bir modüldür.
 
 ::: lemma lem:acmp-stable-finite (Kararlı, sonlu üreteçli demektir)
@@ -43,6 +49,9 @@ $$ M_{n+1} = \sum_{j=0}^{c} I^{n+1-j}M_j = I \sum_{j=0}^{c} I^{n-j}M_j \subseteq
 Demek ki $M_{n+1} = IM_n$ olur.
 :::
 
+::: lean lem:acmp-stable-finite
+:::
+
 ## Lemma
 
 ::: theorem thm:acmp-artin-rees (Artin-Rees lemması)
@@ -54,6 +63,9 @@ $$ I^nN \subseteq N \cap I^nM \subseteq I^{n-c}N \qquad \text{şu değerlerin he
 
 ::: proof
 $(I^nM)$ filtrasyonu kararlıdır, dolayısıyla @lem:acmp-stable-finite gereğince $M^* = \bigoplus I^nM\,t^n$ sonlu üreteçli bir $A[It]$-modülüdür. $N^* = \bigoplus (N \cap I^nM)\,t^n$ koyun. $I^i(N \cap I^nM) \subseteq N \cap I^{i+n}M$ olduğundan $A[It]$ altında kapalıdır. Demek ki $M^*$'ın bir alt modülüdür. @prop:acmp-rees-noetherian gereğince $A[It]$ halkası Noether halkasıdır, dolayısıyla $N^*$ sonlu üreteçlidir (A4, @prop:noeth-fg-module). Bu kez sonlu üreteçli $N$ modülü için @lem:acmp-stable-finite gereğince $(N \cap I^nM)$ filtrasyonu kararlıdır. Bu @eq:acmp-artin-rees eşitliğidir, @eq:acmp-sandwich ise $N \cap I^cM \subseteq N$ olmasından çıkar.
+:::
+
+::: lean thm:acmp-artin-rees
 :::
 
 Bu ifadeye **Artin-Rees lemması** (Artin-Rees lemma) denir. @eq:acmp-sandwich gereğince $N$'nin $M$'den aldığı topoloji, $N$'nin $I$-adik topolojisidir. @eq:acmp-artin-rees içindeki en küçük $c$'ye kayma deriz.

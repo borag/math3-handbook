@@ -1,7 +1,7 @@
 ---
 title: Birkaç ortalamayı karşılaştırmak
 source: content/P2-statistics/11-analysis-of-variance/01-anova-one-way.md
-source_hash: "e98f8084"
+source_hash: "6bf40da8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $i$ grubundaki $j$ biriminin yanıtını $Y_{ij}$ ile yazın; burada $i = 1, \ld
 Şu modele **tek yönlü varyans analizi** (one-way analysis of variance) modeli denir:
 $$ Y_{ij} = \mu + \alpha_i + \varepsilon_{ij} , \qquad i = 1, \ldots, k , \quad j = 1, \ldots, n_i , $$ {#eq:anova-one-way}
 burada $\varepsilon_{ij}$ hataları bağımsız ve $\mathcal{N}(0, \sigma^2)$ dağılımlıdır, parametreler de $\sum_i n_i\alpha_i = 0$ yan koşulunu sağlar. $\alpha_i$ sayısına $i$ grubunun **işlem etkisi** (treatment effect) denir, $\mu_i = \mu + \alpha_i$ ise $i$ grubunun ortalamasıdır.
+:::
+
+::: lean def:anova-one-way-model
 :::
 
 $\mu_1, \ldots, \mu_k$ grup ortalamaları $k$ serbest sayıdır. Model onları $k + 1$ parametreyle yazar, bu yüzden $\mu$ ile $\alpha_i$ değerlerini belirlemek için bir koşul gerekir. Yan koşulla birlikte $\mu = \frac1N\sum_i n_i\mu_i$, grup ortalamalarının ağırlıklı ortalamasıdır ve $\alpha_i = \mu_i - \mu$ olur. Model, grupların yalnızca ortalamalarıyla farklılaştığını varsayar: $\sigma^2$ varyansı bütün gruplarda aynıdır. @sec:anova-assumptions bunu kontrol eder.

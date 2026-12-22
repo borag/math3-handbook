@@ -1,7 +1,7 @@
 ---
 title: Kareler toplamları ve F testi
 source: content/P2-statistics/11-analysis-of-variance/02-anova-sums-of-squares.md
-source_hash: "5aed931a"
+source_hash: "e5a64a24"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Tek yönlü bir düzenin verileri için toplam, gruplar arası ve gruplar içi k
 $$ \operatorname{SST} = \sum_{i,j} (Y_{ij} - \overline{Y}_{\cdot\cdot})^2 , \qquad \operatorname{SSB} = \sum_i n_i (\overline{Y}_{i\cdot} - \overline{Y}_{\cdot\cdot})^2 , \qquad \operatorname{SSW} = \sum_{i,j} (Y_{ij} - \overline{Y}_{i\cdot})^2 . $$
 :::
 
+::: lean def:anova-sums-of-squares
+:::
+
 $\operatorname{SSB}$ değerine **gruplar arası kareler toplamı** (between-group sum of squares) denir: grup ortalamaları birbirinden uzak olduğunda büyür. $\operatorname{SSW}$ değerine **gruplar içi kareler toplamı** (within-group sum of squares) denir: grupların içindeki dağılımı ölçer ve $\frac{\operatorname{SSW}}{N - k}$, $k$ örneklem varyansını $n_i - 1$ ağırlıklarıyla birleştirir.
 
 ::: theorem thm:anova-decomposition (Kareler toplamlarının ayrışımı)
@@ -25,6 +28,9 @@ Herhangi $y_{ij}$ sayıları için $\operatorname{SST} = \operatorname{SSB} + \o
 $y_{ij} - \overline{y}_{\cdot\cdot} = (\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}) + (y_{ij} - \overline{y}_{i\cdot})$ yazın ve karesini alın:
 $$ \operatorname{SST} = \sum_{i,j}(\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot})^2 + \sum_{i,j}(y_{ij} - \overline{y}_{i\cdot})^2 + 2\sum_i (\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}) \sum_j (y_{ij} - \overline{y}_{i\cdot}) . $$
 Terimi $j$'ye bağlı olmadığı için birinci toplam $\operatorname{SSB}$'dir. İkincisi $\operatorname{SSW}$'dir. Son terimde iç toplam her $i$ için $n_i\overline{y}_{i\cdot} - n_i\overline{y}_{i\cdot} = 0$ olur.
+:::
+
+::: lean thm:anova-decomposition
 :::
 
 @fig:anova-decomposition, Lan'ın yirmi parselinin her biri için ayrışımı gösteriyor. Alt parçaların kareleri toplamı $\operatorname{SSB} = 85$, üst parçaların kareleri toplamı $\operatorname{SSW} = 48$ eder.
@@ -43,6 +49,9 @@ Merkezlenmiş $\mathbf{y} - \overline{y}_{\cdot\cdot}\mathbf{1}$ veri vektörü,
 
 ::: definition def:anova-mean-square (Kareler ortalamaları ve F istatistiği)
 $\operatorname{MSB} = \frac{\operatorname{SSB}}{k - 1}$ niceliğine gruplar arası **kareler ortalaması** (mean square), $\operatorname{MSW} = \frac{\operatorname{SSW}}{N - k}$ niceliğine de gruplar içi kareler ortalaması denir. $F = \frac{\operatorname{MSB}}{\operatorname{MSW}}$ oranına $F$ istatistiği denir.
+:::
+
+::: lean def:anova-mean-square
 :::
 
 Her kareler ortalaması, bir kareler toplamının kendi serbestlik derecesine bölünmesidir. $k$ grup ortalaması vardır ve bunlar genel ortalamaya tek bir doğrusal bağıntıyla bağlıdır, bu yüzden $\operatorname{SSB}$'nin $k - 1$ serbestlik derecesi vardır. Her gruptaki $n_i$ sapmanın toplamı 0'dır, bu yüzden $\operatorname{SSW}$'nin $\sum_i (n_i - 1) = N - k$ serbestlik derecesi vardır. Serbestlik dereceleri de toplamlar gibi birbirine eklenir: $(k - 1) + (N - k) = N - 1$. Her değişim kaynağı için kareler toplamını, serbestlik derecesini, kareler ortalamasını ve $F$ istatistiğini listeleyen tabloya **ANOVA tablosu** (ANOVA table) denir.
@@ -134,6 +143,9 @@ $k = 2$ için $F = T^2$ olur; burada $T$, @prop:hyt-two-sample içindeki birleş
 $k = 2$ ile $\overline{y}_{\cdot\cdot} = \frac{n_1\overline{y}_{1\cdot} + n_2\overline{y}_{2\cdot}}{n_1 + n_2}$ olur, bu yüzden $\overline{y}_{1\cdot} - \overline{y}_{\cdot\cdot} = \frac{n_2}{N}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})$ ve $\overline{y}_{2\cdot} - \overline{y}_{\cdot\cdot} = -\frac{n_1}{N}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})$ olur. O zaman şu eşitlik geçerlidir:
 $$ \operatorname{SSB} = \frac{n_1n_2^2 + n_2n_1^2}{N^2}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2 = \frac{(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2}{\frac{1}{n_1} + \frac{1}{n_2}} . $$
 $\operatorname{MSB} = \operatorname{SSB}$ olur ve $\operatorname{MSW}$, $N - 2$ serbestlik dereceli birleştirilmiş $s_p^2$ varyansıdır. Böylece $F = \frac{(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2}{s_p^2(1/n_1 + 1/n_2)} = T^2$ olur. $T \sim t(N - 2)$ ise $T^2 \sim F(1, N - 2)$ olur ve $\mathbb{P}(T^2 \ge t^2) = \mathbb{P}(|T| \ge |t|)$ eşitliği geçerlidir.
+:::
+
+::: lean prop:anova-f-two-groups
 :::
 
 ::: check chk:anova-sums-of-squares

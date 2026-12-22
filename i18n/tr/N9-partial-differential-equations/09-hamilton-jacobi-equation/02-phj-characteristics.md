@@ -1,7 +1,7 @@
 ---
 title: "Eğimi taşıyan karakteristikler"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/02-phj-characteristics.md
-source_hash: "0e39dfb4"
+source_hash: "8e9f12a3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Kuazi doğrusal bir denklemde katsayılar bir yön verir. Burada başta görüne
 $$ \sum_{j=1}^n F_{p_j} u_{x_j x_i} + F_z u_{x_i} + F_{x_i} = 0 . $$ {#eq:phj-differentiated}
 Bu denklem ikinci türevlere göre doğrusaldır ve $u_{x_i}$ için, yönü $D_pF$ olan bir taşıma denklemidir. Bu yüzden bu yönü izleriz.
 
-::: proposition prop:phj-characteristics (Karakteristik sistem)
+::: proposition prop:phj-characteristics (Karakteristik sistem) {lean="none: needs the symmetry of the second derivatives along a curve with the chain rule for F(Du, u, x), a long computation not done here"}
 $u$, bir $N \subseteq \mathbb{R}^n$ açık kümesi üzerinde @eq:phj-general denkleminin bir $C^2$ çözümü, $x(s)$ de $N$'de $x' = D_pF(\nabla u(x), u(x), x)$'in bir çözümü olsun. O zaman $z(s) = u(x(s))$ ve $p(s) = \nabla u(x(s))$, $x(s)$ ile birlikte şunları sağlar:
 $$ x' = D_pF , \qquad z' = p \cdot D_pF , \qquad p' = -D_xF - pF_z , $$ {#eq:phj-system}
 burada $F$'nin türevleri $(p(s), z(s), x(s))$ noktasında alınır.
@@ -43,7 +43,7 @@ $u(0, y) = y^2$ ile $u_x u_y = u$'nun karakteristik şeritleri. Kalın eğri, $y
 $$ q(y) \cdot \frac{\partial \gamma}{\partial y_j}(y) = \frac{\partial g}{\partial y_j}(y) \quad (1 \le j \le n - 1) , \qquad F(q(y), g(y), \gamma(y)) = 0 . $$ {#eq:phj-admissible}
 $q(y)$'nin $n$ bileşeni için olan bu $n$ denklemin hiç çözümü olmayabilir ya da birkaç çözümü olabilir. $|\nabla u| = 1$ ve bir doğru üzerinde $u = 0$ için iki çözüm vardır, bunlar iki birim normaldir: cephe iki yandan birine doğru ilerleyebilir. Demek ki bir $y_0$ noktasındaki eğim verilere aittir.
 
-::: theorem thm:phj-local (Yerel varlık ve teklik)
+::: theorem thm:phj-local (Yerel varlık ve teklik) {lean="none: Mathlib has no method of characteristics for a fully nonlinear first-order equation"}
 $n \ge 2$ olsun; $F$, $W$ üzerinde $C^2$ sınıfından olsun; $\gamma \colon V \to \mathbb{R}^n$ ve $g \colon V \to \mathbb{R}$, $V \subseteq \mathbb{R}^{n-1}$ açık kümesi üzerinde $C^2$ sınıfından olsun. $y_0 \in V$ olsun ve $p_0 \in \mathbb{R}^n$, $(p_0, g(y_0), \gamma(y_0)) \in W$ olmak üzere, $y_0$'da $q(y_0)$'ın yerine konduğunda @eq:phj-admissible denklemlerini sağlasın. Sütunları aşağıdakiler olan $n \times n$ matrisin
 $$ \frac{\partial \gamma}{\partial y_1}(y_0) , \; \dots , \; \frac{\partial \gamma}{\partial y_{n-1}}(y_0) , \; D_pF\big( p_0, g(y_0), \gamma(y_0) \big) $$ {#eq:phj-noncharacteristic}
 tersinir olduğunu varsayın. O zaman, $y_0 \in V_0$ olan bir $V_0 \subseteq V$ açık kümesi ve $\gamma(V_0) \subseteq N$ olan bir $N \subseteq \mathbb{R}^n$ açık kümesi vardır ki tek bir $C^2$ $u \colon N \to \mathbb{R}$ fonksiyonu, $N$'de @eq:phj-general denklemini, $y \in V_0$ için $u(\gamma(y)) = g(y)$'yi ve $\nabla u(\gamma(y_0)) = p_0$'ı sağlar.

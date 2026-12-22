@@ -1,7 +1,7 @@
 ---
 title: Kafesler ve periyotlar
 source: content/N5-complex-analysis/13-elliptic/01-ell-lattices.md
-source_hash: "c5f85623"
+source_hash: "66ff90d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ |m \omega_1 + n \omega_2| \ge h \max(|m|, |n|) . $$ {#eq:ell-lattice-bound}
 
 ::: proof
 $m \omega_1 + n \omega_2$ noktasının $\mathbb{R} \omega_1$ doğrusuna uzaklığı, tabanı $|\omega_1|$ ve alanı $|n| A$ olan bir paralelkenarın yüksekliğidir, yani $|n| A / |\omega_1|$'dir. Aynı biçimde $\mathbb{R} \omega_2$ doğrusuna uzaklık $|m| A / |\omega_2|$'dir. Bir noktanın modülü, $0$'dan geçen herhangi bir doğruya uzaklığından küçük değildir. Bu yüzden $|m \omega_1 + n \omega_2| \ge \max(|n| A / |\omega_1|, |m| A / |\omega_2|) \ge h \max(|m|, |n|)$. Yarıçapı $R$ olan bir disk $m \omega_1 + n \omega_2$ noktasını yalnızca $\max(|m|, |n|) \le R / h$ ise içerebilir ve bu yalnızca sonlu sayıda ikiliye izin verir.
+:::
+
+::: lean lem:ell-lattice-bound
 :::
 
 Farklı tabanlar aynı kafesi gerebilir. $(\omega_1 + \omega_2, \omega_2)$ ikilisi $(\omega_1, \omega_2)$ ile aynı kafesi gerer, ama $(2\omega_1, \omega_2)$ daha küçük bir kafes gerer. @sec:ell-modular kısmında bir kafesin bütün tabanları betimleniyor.

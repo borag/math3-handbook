@@ -1,7 +1,7 @@
 ---
 title: Kolmogorov-Smirnov testi
 source: content/P2-statistics/08-rank-permutation-tests/07-perm-ks.md
-source_hash: "a63ae816"
+source_hash: "0849fb2a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Ampirik dağılım fonksiyonu $F_n$ olan b.a.d. bir örneklem ve sürekli bir $F_0$ dağılım fonksiyonu için Kolmogorov-Smirnov istatistiği şudur:
 $$ D_n = \sup_x |F_n(x) - F_0(x)| . $$
 $H_0$: “dağılım $F_0$'dır” hipotezi için **Kolmogorov-Smirnov testi** (Kolmogorov-Smirnov test), büyük $D_n$ değerlerinde reddeder.
+:::
+
+::: lean def:perm-ks
 :::
 
 [[glivenko-cantelli-theorem|Glivenko-Cantelli teoremi]] gereğince $H_0$ altında $D_n \to 0$ hemen hemen kesin olarak (@thm:desc-glivenko-cantelli). Başka bir $F$ dağılımı altında $D_n$, $\sup_x |F(x) - F_0(x)| > 0$ değerine yakınsar. P1, $H_0$ altında $D_n$'nin dağılımının $F_0$'a bağlı olmadığını ifade etti (@prop:sim-ks-free) ve ispatı alıştırma olarak bıraktı. İspat aşağıdadır; $D_n$'yi $n$ adımda hesaplayan bir formülle birlikte.

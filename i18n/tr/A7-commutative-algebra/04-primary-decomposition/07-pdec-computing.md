@@ -1,7 +1,7 @@
 ---
 title: "Ayrışımları hesaplamak"
 source: content/A7-commutative-algebra/04-primary-decomposition/07-pdec-computing.md
-source_hash: "490d939e"
+source_hash: "26d91b5e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ (I, uv) = (I, u) \cap (I, v) . $$ {#eq:pdec-split}
 $uv$ çarpımı sağdaki iki idealin de içindedir; bu, kapsamalardan birini verir. Üç idealin hepsi tek terimli ideallerdir. A4, @lem:noeth-monomial-membership gereğince bir polinom ancak ve ancak terimlerinin her biri tek terimli bir idealin içinde ise o idealin içindedir, dolayısıyla sağdaki iki idealin de içinde olan bir $w$ tek terimlisini test etmek yeter. $w \in I$ ise iş bitmiştir. Aksi hâlde, aynı lemmanın 1. maddesi gereğince $u$, $w$'yu böler ve $v$, $w$'yu böler. $u$ ile $v$'nin ortak değişkeni olmadığından $uv$, $w$'yu böler ve $w \in (I, uv)$ olur.
 :::
 
+::: lean prop:pdec-monomial
+:::
+
 @exr:pdec-monomial ayrıntıları sorar. Özdeşliği kullanmak için, $I$'nın iki ya da daha çok değişkenli minimal bir $m$ üretecini, $u = x_i^{a}$, $m$'nin bir değişkeninin tam kuvveti olmak üzere $m = uv$ olarak yazın. O zaman $I = (I, u) \cap (I, v)$ olur ve $u$ ile $v$, $m$'yi has olarak böldüğünden yeni ideallerin ikisi de $I$'dan büyüktür. Her yeni ideal üzerinde yineleyin. Ortaya çıkan her üreteç, $I$'nın üreteçlerinin $L$ en küçük ortak katını böler ve her adım ideale $L$'nin en az bir bölenini daha koyar. Demek ki bir dalda en çok $L$'nin bölenlerinin sayısı kadar adım vardır. Her adım iki ideal oluşturur, dolayısıyla sürecin tamamı durur. Süreç, değişkenlerin kuvvetlerinin ürettiği ideallerle biter.
 
 ::: lemma lem:pdec-monomial-pieces (Değişkenlerin kuvvetlerinin ürettiği idealler)
@@ -32,6 +35,9 @@ $A = k[x_1, \dots, x_n]$ içinde, değişkenler birbirinden farklı ve her $a_j 
 Bir tek terimli ancak ve ancak bir $x_{i_j}$'nin üssü en az $a_j$ ise $\mathfrak{q}$'nun içindedir. 2. madde için, $\mathfrak{q}$'nun dışında $w_l \in J_l$ tek terimlilerini seçin. Bunların en küçük ortak katı her $J_l$'nin içindedir. $x_{i_j}$'nin ondaki üssü, $x_{i_j}$'nin $w_l$'lerdeki üslerinin en büyüğüdür ve bu, $a_j$'den küçüktür. Demek ki $\mathfrak{q}$'nun dışındadır.
 
 1\. madde için, radikal her $x_{i_j}$'yi içerir ve $\mathfrak{p}$ asaldır, dolayısıyla $\operatorname{rad}(\mathfrak{q}) = \mathfrak{p}$ olur. $B$, öteki değişkenlerin polinom halkası olsun. Her $f$, $f_0 \in B$ ve $f_1 \in \mathfrak{p}$ olmak üzere $f_0 + f_1$'dir. Büyük $N$ için $\mathfrak{p}^N \subseteq \mathfrak{q}$ olduğundan $f_1$'in sınıfı $\mathfrak{q}$ modülünde nilpotenttir. $\mathfrak{p}$'nin değişkenlerinin $\mathfrak{q}$ dışındaki tek terimlileri, $B$-modülü olarak $A/\mathfrak{q}$'nun bir tabanını oluşturur. Demek ki $A/\mathfrak{q}$, $B$ tamlık bölgesi üzerinde serbesttir ve $f_0 \neq 0$ ise $f_0 g \in \mathfrak{q}$ olması $g \in \mathfrak{q}$ olmasını zorunlu kılar. Şimdi $f \notin \mathfrak{p}$, dolayısıyla $f_0 \neq 0$ olsun ve $fg \in \mathfrak{q}$ olsun. O zaman $f_0 g \equiv -f_1 g$, dolayısıyla $\mathfrak{q}$ modülünde $f_0^N g \equiv (-f_1)^N g \equiv 0$ ve $g \in \mathfrak{q}$ olur. Demek ki $\mathfrak{q}$ modülünde her sıfır bölen $\mathfrak{p}$'nin içindedir ve nilpotenttir.
+:::
+
+::: lean lem:pdec-monomial-pieces
 :::
 
 Yapraklardaki parçalar minimal olmayabilir. Bir yaprak başka bir yaprağı içerebilir ve birkaç yaprağın radikali aynı olabilir. Bu yüzden @sec:pdec-first-uniqueness kısmındaki gibi temizlik yaparız.

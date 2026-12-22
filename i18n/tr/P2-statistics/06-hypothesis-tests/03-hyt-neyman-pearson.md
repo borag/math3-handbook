@@ -1,7 +1,7 @@
 ---
 title: Neyman-Pearson lemması
 source: content/P2-statistics/06-hypothesis-tests/03-hyt-neyman-pearson.md
-source_hash: "ba519693"
+source_hash: "fafef49d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kesikli veriler için @def:hyt-test tanımındaki testler her büyüklüğe ula�
 
 ::: definition def:hyt-randomized (Rastgeleleştirilmiş test)
 Örnek uzaydan $[0, 1]$ aralığına giden bir $\phi$ fonksiyonuna **rastgeleleştirilmiş test** (randomized test) denir. Bu test, $x$ verisinde, bağımsız bir çekilişle, $H_0$'ı $\phi(x)$ olasılığıyla reddeder. Güç fonksiyonu $\beta(\theta) = E_\theta \phi(X)$'tir ve büyüklüğü, $\beta$'nın $\Theta_0$ üzerindeki supremumudur.
+:::
+
+::: lean def:hyt-randomized
 :::
 
 @def:hyt-test tanımındaki bir test, $\phi = \mathbf 1_R$ olan durumdur.
@@ -34,6 +37,9 @@ testinin büyüklüğü $E_0 \phi^*(X) = \alpha$ olur.
 $$ E_1 \phi^* - E_1 \phi \ge k\,(E_0 \phi^* - E_0 \phi) = k\,(\alpha - E_0 \phi) \ge 0 . $$
 
 Madde 1. $f_0$ altında $\{L = \infty\}$ olayının olasılığı 0'dır, bu yüzden $L(X)$ hemen hemen kesin olarak değerleri $[0, \infty)$ içinde olan bir rastgele değişkendir. $G(c) = P_0(L(X) > c)$ olsun. Bu fonksiyon artmayandır ve sağdan süreklidir, ayrıca $c \to \infty$ iken $G(c) \to 0$ olur. $k = \inf\{c \ge 0 : G(c) \le \alpha\}$ olsun. Sağdan süreklilikten $G(k) \le \alpha$ çıkar. $k > 0$ ise $c < k$ için $G(c) > \alpha$ olur, dolayısıyla $P_0(L(X) \ge k) = \lim_{c \uparrow k} G(c) \ge \alpha$ olur. $k = 0$ ise $P_0(L(X) \ge 0) = 1 \ge \alpha$ olur. İki durumda da $G(k) \le \alpha \le G(k) + P_0(L(X) = k)$ olur. Payda pozitifse $\gamma = \frac{\alpha - G(k)}{P_0(L(X) = k)}$, değilse $\gamma = 0$ alın. O zaman $E_0 \phi^* = G(k) + \gamma P_0(L(X) = k) = \alpha$ olur.
+:::
+
+::: lean thm:hyt-neyman-pearson
 :::
 
 Neyman ve Pearson sonucu 1933 tarihli makalelerinde, basit bir hipotezin testi için en iyi bölgeyi bulma yolu olarak ispatladı [@neyman1933]. Makale ona bir ad vermedi. Neyman ona 1938'de lemma demeye başladı ve **Neyman-Pearson lemması** (Neyman-Pearson lemma) adı 1945'e gelindiğinde basılı yayınlarda yer alıyordu [@miller2026n].

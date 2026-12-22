@@ -1,7 +1,7 @@
 ---
 title: UMP testleri
 source: content/P2-statistics/06-hypothesis-tests/04-hyt-ump.md
-source_hash: "fb778134"
+source_hash: "0af2f16f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Neyman-Pearson lemması yalnızca iki dağılımı karşılaştırır. Gerçek a
 $\phi$, $H_0 : \theta \in \Theta_0$ için $\alpha$ düzeyinde bir test olsun. $\Theta_1$ içindeki her $\theta$ ve $\alpha$ düzeyindeki her $\psi$ testi için $E_\theta \phi(X) \ge E_\theta \psi(X)$ ise $\phi$ testine $\alpha$ düzeyinde bir **düzgün en güçlü test** (uniformly most powerful test) denir.
 :::
 
+::: lean def:hyt-ump
+:::
+
 Kısaca UMP test deriz. Bir UMP test, alternatifin her noktasında $\alpha$ düzeyindeki testler arasında en büyük güce sahiptir. Böyle bir test var olmayabilir. Var olduğunda test seçimi sonuçlanmış olur.
 
 ## Monoton olabilirlik oranı
@@ -20,6 +23,9 @@ Kısaca UMP test deriz. Bir UMP test, alternatifin her noktasında $\alpha$ düz
 $\Theta \subseteq \mathbb R$ olsun. Her $\theta < \theta'$ için, değerleri $[0, \infty]$ içinde olan ve $f_\theta(x)$ ile $f_{\theta'}(x)$'in ikisinin birden 0 olmadığı her $x$ için
 $$ \frac{f_{\theta'}(x)}{f_\theta(x)} = g\bigl(T(x)\bigr) $$
 eşitliğini sağlayan azalmayan bir $g$ fonksiyonu varsa, $\{f_\theta : \theta \in \Theta\}$ ailesinin $T$ istatistiğine göre bir **monoton olabilirlik oranı** (monotone likelihood ratio) vardır denir.
+:::
+
+::: lean def:hyt-mlr
 :::
 
 Oran, $\theta'$ değerinin veriyi $\theta$ değerinden ne kadar daha iyi açıkladığını söyler. Monoton olabilirlik oranlı bir ailede, daha büyük bir $T$ her zaman daha büyük parametreyi destekler.

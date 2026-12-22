@@ -1,7 +1,7 @@
 ---
 title: "Kümeleri dengelemek"
 source: content/D4-probabilistic-method/10-discrepancy/01-dsc-opening.md
-source_hash: "f0ea2e25"
+source_hash: "ca363ecd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \chi(S) = \sum_{j \in S} \chi(j) , $$ {#eq:dsc-set-sum}
 ve $\chi(\emptyset) = 0$ olsun. $\chi$'nin $\mathcal{S}$ üzerindeki **diskrepans**ı (discrepancy) $\operatorname{disc}(\mathcal{S}, \chi) = \max_i \lvert \chi(S_i) \rvert$, $\mathcal{S}$'nin diskrepansı ise
 $$ \operatorname{disc}(\mathcal{S}) = \min_{\chi} \operatorname{disc}(\mathcal{S}, \chi) , $$
 yani $2^{\lvert X \rvert}$ boyamanın hepsi üzerinden alınan minimumdur.
+:::
+
+::: lean def:dsc-discrepancy
 :::
 
 $\chi(S)$ toplamı, $S$'nin rengi $+1$ olan noktalarının sayısından rengi $-1$ olanların sayısının çıkarılmasıyla elde edilir. Dolayısıyla $\chi(S) \equiv \lvert S \rvert \pmod 2$'dir ve büyüklüğü tek sayı olan bir küme için her boyamada $\lvert \chi(S) \rvert \ge 1$'dir. D1'de $\chi(G)$ simgesi bir çizgenin kromatik sayısıdır. Bu bölümde $\chi$ her zaman işaretlerle bir boyamadır ve $\chi(S)$, @eq:dsc-set-sum toplamıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Temel çözümler"
 source: content/N7-functional-analysis/12-schwartz-distributions/07-lcvx-fundamental.md
-source_hash: "3c0efe99"
+source_hash: "28ba064c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\Delta = \partial_1^2 + \dots + \partial_n^2$ olsun. $r = |x|$ olmak üzere rad
 Solda: düzlemde $E_2(x) = \frac{1}{2 \pi} \log |x|$'in düzey eğrileri, $0$ merkezli çemberler. Sağda: $|x| \le 2$ için, $0$'dan geçen bir doğru boyunca $E_2$ ve $E_3(x) = -\frac{1}{4 \pi |x|}$. İkisi de $0$'da $-\infty$'a ıraksar, $E_3$ daha hızlı.
 :::
 
-::: theorem thm:lcvx-fundamental-laplace (Laplace operatörünün temel çözümleri)
+::: theorem thm:lcvx-fundamental-laplace (Laplace operatörünün temel çözümleri) {lean="none: Mathlib has no Green formula for the region outside a ball"}
 1. $\mathbb{R}^2$ üzerinde $E_2(x) = \frac{1}{2 \pi} \log |x|$, $\Delta E_2 = \delta$ eşitliğini sağlar.
 2. $\mathbb{R}^3$ üzerinde $E_3(x) = - \frac{1}{4 \pi |x|}$, $\Delta E_3 = \delta$ eşitliğini sağlar.
 :::
@@ -49,7 +49,7 @@ $u \in \mathcal{D}'(\mathbb{R}^n)$ ve $f \in C_c^\infty(\mathbb{R}^n)$ için evr
 $$ (u * f)(x) = \langle u , f(x - \cdot) \rangle , $$
 burada $f(x - \cdot)$, $y \mapsto f(x - y)$ test fonksiyonudur. $u = u_g$ için bu, N6'nın $g * f$ evrişimidir ve $\delta * f = f$'dir.
 
-::: proposition prop:lcvx-solve (Lu = f'yi çözmek)
+::: proposition prop:lcvx-solve (Lu = f'yi çözmek) {lean="none: Mathlib has no convolution of a distribution and a test function"}
 $u \in \mathcal{D}'(\mathbb{R}^n)$ ve $f \in C_c^\infty(\mathbb{R}^n)$ olsun.
 
 1. $u * f$ fonksiyonu pürüzsüzdür ve $\partial^\alpha (u * f) = u * \partial^\alpha f = (\partial^\alpha u) * f$ olur.
@@ -68,7 +68,7 @@ fonksiyonu $\Delta u = f$'nin bir çözümüdür. Öteki her çözüm ondan harm
 
 Sabit katsayılı operatörlerin hepsinin bir temel çözümü var mıdır? Malgrange ve Ehrenpreis, birbirinden bağımsız olarak, evet yanıtını verdi [@malgrange1956; @ehrenpreis1954].
 
-::: theorem thm:lcvx-malgrange-ehrenpreis (Malgrange-Ehrenpreis)
+::: theorem thm:lcvx-malgrange-ehrenpreis (Malgrange-Ehrenpreis) {lean="none: Mathlib has no theorem on fundamental solutions of operators with constant coefficients"}
 $\mathbb{R}^n$ üzerinde sabit katsayılı her $L \ne 0$ diferansiyel operatörünün bir temel çözümü vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Kaynaklar"
 source: content/N9-partial-differential-equations/05-heat-equation/03-pht-duhamel.md
-source_hash: "3b164216"
+source_hash: "1015b30f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ u_t = \Delta u + f \ \text{ şunun için: } t > 0 , \qquad u(x, 0) = 0 . $$ {
 $s$'den $s + ds$'ye kadar olan kısa sürede kaynak, $y$ noktasında sıcaklığa $f(y, s) \, ds$ ekler. Bu miktar, $s$ anındaki bir başlangıçmış gibi yayılır. Bütün $y$ ve $s$ üzerinden toplarız:
 $$ u(x, t) = \int_0^t \int_{\mathbb{R}^n} K_{t-s}(x - y) f(y, s) \, dy \, ds . $$ {#eq:pht-duhamel}
 
-::: definition def:pht-duhamel (Duhamel ilkesi)
+::: definition def:pht-duhamel (Duhamel ilkesi) {lean="none: an informal description of a method, not a definition to state"}
 **Duhamel ilkesi** (Duhamel's principle), kaynağı $f$ ve başlangıcı $0$ olan doğrusal bir evrim denklemini ele alır. Çözümün, $s$ anında $f(\cdot, s)$ verileriyle başlayan kaynaksız çözümlerin $s$ üzerinden integrali olduğunu söyler.
 :::
 
@@ -35,7 +35,7 @@ $c > 0$ bir sabit olmak üzere $\int |\partial_t K_r(z)| \, dz = \frac{c}{r}$'di
 $$ \int_{\mathbb{R}^n} |\partial_{z_i} K_r(z)| \, dz = \frac{1}{2r} \int_{\mathbb{R}^n} |z_i| K_r(z) \, dz = \frac{1}{\sqrt{\pi r}} . $$ {#eq:pht-kernel-gradient}
 Gerçekten de öteki değişkenler üzerinden integral alındıktan sonra son integral $2 \int_0^\infty \frac{z}{\sqrt{4\pi r}} e^{-z^2/(4r)} \, dz = \frac{4r}{\sqrt{4\pi r}}$'dir.
 
-::: theorem thm:pht-duhamel (Duhamel formülü)
+::: theorem thm:pht-duhamel (Duhamel formülü) {lean="none: Mathlib has no Duhamel formula and no differentiation of the parameter integral of a heat convolution"}
 $f$, $\mathbb{R}^n \times [0, \infty)$ üzerinde sürekli ve sınırlı olsun; $f_{x_1}, \dots, f_{x_n}$ kısmi türevleri de orada sürekli ve sınırlı olsun. $u$, $t > 0$ için @eq:pht-duhamel ile verilsin ve $u(x, 0) = 0$ olsun.
 
 1. $u$, $\mathbb{R}^n \times [0, \infty)$ üzerinde süreklidir ve $|u(x, t)| \le t \sup |f|$'dir.

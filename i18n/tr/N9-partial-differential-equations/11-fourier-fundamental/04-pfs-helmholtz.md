@@ -1,7 +1,7 @@
 ---
 title: "Laplace ve Helmholtz denklemleri"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/04-pfs-helmholtz.md
-source_hash: "b1ed2531"
+source_hash: "e3c07e7a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Her birim zamanda bir birim ısı veren bir kaynak, ısı kaçabiliyorsa, durağan bir sıcaklığa götürür. Geçmişten gelen bütün darbelerin $K_{t-s}$ etkilerini toplarız.
 
-::: proposition prop:pfs-laplace (Üç ya da daha çok boyutta Laplace operatörü)
+::: proposition prop:pfs-laplace (Üç ya da daha çok boyutta Laplace operatörü) {lean="none: Mathlib has no fundamental solution of the Laplacian as a distribution and no time integral of the heat kernel"}
 $n \ge 3$ olsun.
 
 1. $x \ne 0$ için ısı çekirdeğinin zaman üzerinden integrali @def:pgn-phi tanımının $\Phi$ fonksiyonudur:
@@ -45,7 +45,7 @@ $e^{-ikt}$ çarpanıyla birincisi $\frac{e^{ik(|x| - t)}}{4\pi|x|}$'dir. Tepeler
 $k = 2\pi$ için dışa giden dalga; demek ki dalga boyu $1$'dir. (a) $0$, $\frac18$ ve $\frac14$ zamanlarında $r \operatorname{Re} \big( E_k e^{-ikt} \big) = \frac{1}{4\pi} \cos k(r - t)$ değerleri: tepeler dışarı doğru hareket eder. (b) $u = E_k$ ve $u = \overline{E_k}$ için $r|\partial_r u - iku|$ değerleri. Birincisi $\frac{1}{4\pi r}$'dir ve $0$'a yakınsar. İkincisi $\frac{2k}{4\pi} = 1$'e yakınsar.
 :::
 
-::: proposition prop:pfs-helmholtz (Dışa giden çözüm)
+::: proposition prop:pfs-helmholtz (Dışa giden çözüm) {lean="none: Mathlib has no fundamental solution of the Helmholtz operator and no Green identity on balls for the radiation condition"}
 $k > 0$ olsun.
 
 1. $\mathbb{R}^3$ üzerinde $-\Delta E_k - k^2 E_k = \delta$'dır.

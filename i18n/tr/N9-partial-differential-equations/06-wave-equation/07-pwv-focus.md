@@ -1,7 +1,7 @@
 ---
 title: "Odak ve azalma"
 source: content/N9-partial-differential-equations/06-wave-equation/07-pwv-focus.md
-source_hash: "b2457735"
+source_hash: "4bcc0e58"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ u(x, t) = \frac{(r + t) \gamma(r + t) + (r - t) \gamma(r - t)}{2r} + \frac{1}
 
 Orijinden uzakta bu, $\frac1r$ çarpanlı iki dalganın bir toplamıdır. Merkeze ilerleyen dalga $\frac1r$ gibi büyür.
 
-::: proposition prop:pwv-focus (Bir odakta bir türevin kaybı)
+::: proposition prop:pwv-focus (Bir odakta bir türevin kaybı) {lean="none: needs Kirchhoff's formula with radial data, which Mathlib does not have"}
 $\mathbb{R}^3$'te $u_{tt} = \Delta u$'yu radyal verilerle ele alalım.
 
 1. $g(x) = \gamma(|x|)$, $C^3$ sınıfından ve $h(x) = \eta(|x|)$, $C^2$ sınıfından ise $t \ge 0$ için $u(0, t) = \gamma(t) + t \gamma'(t) + t \eta(t)$'dir.
@@ -49,7 +49,7 @@ $t > 4$ için dalga dışa ilerler. $r < t$ için @eq:pwv-radial içindeki ikinc
 
 Odaktan sonra dalga gitgide büyüyen küreler üzerine yayılır. Enerjisi $\frac12 (u_t^2 + |\nabla u|^2)$'nin integralidir ve Bölüm 8 bunun değişmediğini gösterir. Enerji, genişliği sabit, alanı $4\pi t^2$'ye yakın bir kabuktadır. Bu yüzden $u$'nun $\frac1t$ gibi düşmesi beklenir. Kirchhoff formülü bunu, bir sabitle, ispatlar.
 
-::: proposition prop:pwv-decay (Üç boyutta azalma)
+::: proposition prop:pwv-decay (Üç boyutta azalma) {lean="none: needs Kirchhoff's formula and surface integrals on spheres, which Mathlib does not have"}
 $g \in C^3(\mathbb{R}^3)$ ve $h \in C^2(\mathbb{R}^3)$, $B(0, a)$ yuvarının dışında $0$ olsun. $\mathbb{R}^3$ üzerinde $|g| \le A$, $|\nabla g| \le A_1$ ve $|h| \le B$ olsun. O zaman bütün $x \in \mathbb{R}^3$ ve $t > 0$ için şu geçerlidir:
 $$ |u(x, t)| \le \frac at \big( A + aA_1 + aB \big) . $$ {#eq:pwv-decay}
 $t$'nin kuvveti en iyisidir: $g = 0$ ise ve $h(x) = \eta(|x|) \ge 0$ özdeş olarak $0$ değilse $|x| = t \ge \frac a2$ için $u(x, t) = \frac{1}{2t} \int_0^a s \, \eta(s) \, ds > 0$'dır.

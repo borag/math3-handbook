@@ -1,7 +1,7 @@
 ---
 title: "Fourier dönüşümü"
 source: content/N8-fourier-analysis/08-tempered-distributions/04-tdis-fourier.md
-source_hash: "c76d9594"
+source_hash: "098783ba"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ $T = 1 + 2 \cos 2\pi x = 1 + e^{2\pi i x} + e^{-2\pi i x}$ olsun. 2\. madde gere
 
 ## İşaret fonksiyonu ve esas değer
 
-::: proposition prop:tdis-principal-value (İşaret ve esas değer)
+::: proposition prop:tdis-principal-value (İşaret ve esas değer) {lean="none: Mathlib has no principal value distribution"}
 $\mathbb{R}$ üzerinde şunlar geçerlidir:
 $$ \widehat{\operatorname{sgn}} = \frac{1}{\pi i} \operatorname{pv} \frac{1}{\xi} , \qquad \widehat{\operatorname{pv} \tfrac1x} = -\pi i \operatorname{sgn}(\xi) . $$ {#eq:tdis-sign}
 :::

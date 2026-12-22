@@ -1,7 +1,7 @@
 ---
 title: "Noether halkaları"
 source: content/A7-commutative-algebra/03-noetherian-artinian/02-nart-noetherian.md
-source_hash: "6fe04ee7"
+source_hash: "294a201f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $A$ bir Noether halkası olsun.
 1\. madde A4, @prop:noeth-quotient önermesidir, 2. madde ise @prop:lclz-noetherian önermesidir. 3. madde için, $x_i \mapsto b_i$ olan $A[x_1, \dots, x_n] \to B$ dönüşümü örtendir. Polinom halkası A4, @cor:noeth-polynomials gereğince Noether halkasıdır, dolayısıyla 1. madde gereğince $B$ de Noether halkasıdır. 4. madde için, $A \times A'$'nün her ideali $I \times I'$ biçimindedir, çünkü ideal, $(a, a')$ elemanlarının her biriyle birlikte $(1, 0)(a, a') = (a, 0)$ elemanını da içerir. Artan bir $I_n \times I'_n$ zinciri, $I_n$ ve $I'_n$ zincirlerinin her ikisi de durduğunda durur.
 :::
 
+::: lean prop:nart-stability
+:::
+
 Demek ki $\mathbb{Z}[i]$, $k[x, y]/(xy)$, $\mathbb{Z}[\tfrac12]$ ve $\mathbb{Z}[x]_{(2, x)}$ Noether halkalarıdır. Bir Noether halkasının bir alt halkası Noether halkası olmayabilir (A4, @pit:noeth-subring).
 
 ## Noether tümevarımı
@@ -29,6 +32,9 @@ Zincir koşulunun maksimal biçimi, bütün idealler hakkındaki iddiaları bir 
 
 ::: definition def:nart-noetherian-induction (Noether tümevarımı)
 $A$ bir halka ve $P$, $A$'nın ideallerinin bir özelliği olsun. $P$'yi her ideal için **Noether tümevarımı** (Noetherian induction) ile ispatlamak, bir tek adımı ispatlamaktır: $P$, $I$'yı kesin olarak içeren her ideal için geçerliyse $I$ için de geçerlidir.
+:::
+
+::: lean def:nart-noetherian-induction
 :::
 
 Bu adım, hiçbir şeyin $I$'yı kesin olarak içermediği $I = A$ durumunu kapsar, dolayısıyla $P(A)$ doğrudan ispatlanmalıdır. Bu, $\mathbb{N}$ üzerindeki güçlü tümevarımın benzeridir ve en büyük idealden aşağıya doğru yürütülür. Adım çoğu kez has idealler için ifade edilir ve $P(A)$ elle kontrol edilir.
@@ -41,6 +47,9 @@ $A$ bir Noether halkası olsun. @def:nart-noetherian-induction içindeki adım $
 $P$'yi sağlamayan ideallerin $\Sigma$ kümesinin boş olmadığını varsayalım. $A$ Noether halkası olduğundan $\Sigma$'nın bir $I$ maksimal elemanı vardır. $I$'yı kesin olarak içeren her ideal $\Sigma$'nın dışındadır, dolayısıyla $P$'yi sağlar. Adım gereğince $I$ da $P$'yi sağlar; bu bir çelişkidir.
 :::
 
+::: lean prop:nart-noetherian-induction
+:::
+
 Aynı argüman, minimal elemanlarla, bir Noether uzayının kapalı kümeleri için de işe yarar. @thm:prsp-components ispatının varlık kısmı buydu. @exr:nart-product-primes başka bir kullanım verir: bir Noether halkasında her has ideal, kendisini içeren asalların bir çarpımını içerir.
 
 ## Radikaller ve kuvvetleri
@@ -49,6 +58,9 @@ Genel bir halkada $I$'nın radikali $I$'dan uzak olabilir. Bir Noether halkasın
 
 ::: proposition prop:nart-radical-power (Radikalin bir kuvveti)
 $A$ bir Noether halkası ve $I$ bir ideal olsun. O zaman bir $N \ge 1$ için $\operatorname{rad}(I)^N \subseteq I$ olur. Özel olarak $\operatorname{nil}(A)$ nilradikali nilpotenttir.
+:::
+
+::: lean prop:nart-radical-power
 :::
 
 İspat @exr:nart-radical-power alıştırmasıdır. $\operatorname{rad}(I)$ idealinin sonlu sayıda üreteci vardır, her birinin $I$ içinde bir kuvveti vardır ve idealin yüksek bir kuvveti, içinde bir üretecin çok kez geçtiği çarpımların toplamlarından oluşur. $I = 0$ durumu ikinci iddiayı verir, çünkü $\operatorname{rad}(0) = \operatorname{nil}(A)$ olur.

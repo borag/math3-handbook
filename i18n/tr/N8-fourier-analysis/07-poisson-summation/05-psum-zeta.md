@@ -1,7 +1,7 @@
 ---
 title: "Zeta fonksiyonu ve Gauss toplamları"
 source: content/N8-fourier-analysis/07-poisson-summation/05-psum-zeta.md
-source_hash: "e16e3e7d"
+source_hash: "a85280c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Sayılar teorisi üzerine T1 cildi, tek sayı olan bir $p$ asalı için Legendre
 $G(p)$'nin, $0$'dan başlayarak birim adımlarla birleştirilmiş kısmi toplamları. (a) $p = 5$: yol gerçek eksen üzerinde $\sqrt5 = 2.2361$'de biter. (b) $p = 13$: yol $\sqrt{13} = 3.6056$'da biter. $n$ ve $p - n$'nin adımları eşittir, dolayısıyla yolun ikinci yarısı birinci yarıyı ters sırayla yineler.
 :::
 
-::: proposition prop:psum-gauss-sum (Gauss toplamının değeri)
+::: proposition prop:psum-gauss-sum (Gauss toplamının değeri) {lean="none: Mathlib has the square of a Gauss sum but not the sign of the quadratic Gauss sum"}
 Her $N \ge 1$ tam sayısı için şu geçerlidir:
 $$ G(N) = \frac{(1 + i)(1 + i^{-N})}{2} \, \sqrt N . $$ {#eq:psum-gauss-sum}
 Özel olarak, tek sayı olan bir $p$ asalı için $p \equiv 1 \pmod 4$ ise $G(p) = \sqrt p$, $p \equiv 3 \pmod 4$ ise $G(p) = i\sqrt p$ olur.

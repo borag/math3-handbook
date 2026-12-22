@@ -1,7 +1,7 @@
 ---
 title: "Dar ve geniş"
 source: content/N8-fourier-analysis/11-uncertainty/01-uncp-examples.md
-source_hash: "8cbf5597"
+source_hash: "3b21569e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\delta > 0$ olmak üzere $g(x) = f(\delta x)$ ise $\hat g(\xi) = \delta^{-1} \h
 
 En sıkı anlamda genişlik, dışında fonksiyonun $0$ olduğu bir aralığın uzunluğudur. Bu ölçüyle hiçbir fonksiyon iki tarafta birden dar değildir ve bunun nedeni karmaşık analizden gelir.
 
-::: proposition prop:uncp-compact-support (Kompakt destekli fonksiyonların dönüşümleri)
+::: proposition prop:uncp-compact-support (Kompakt destekli fonksiyonların dönüşümleri) {lean="none: Mathlib has no entire extension of the transform of a function with compact support"}
 $f \in L^1(\mathbb{R})$, $[-R, R]$ dışında hemen her yerde $0$ olsun.
 
 1. Aşağıdaki

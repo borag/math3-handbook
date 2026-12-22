@@ -1,7 +1,7 @@
 ---
 title: "Gizli ikinci dereceden denklemler"
 source: content/S18-exponentials-and-logarithms/09-exponential-equations/03-xeq-quadratic.md
-source_hash: "8cd179fe"
+source_hash: "06adf213"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $u = e^x$ ile $e^{-x} = \frac{1}{u}$ olur. $u + \frac{1}{u} = 4$ denklemini $u >
 $y = e^x + e^{-x}$ eğrisi $y$ eksenine göre simetriktir ve en alçak noktası $(0, 2)$'dir. $y = 4$ doğrusu onunla $x \approx -1.317$ ve $x \approx 1.317$ noktalarında kesişir.
 :::
 
-İkinci dereceden denklemin diskriminantı bize daha fazlasını söyler. $e^x + e^{-x} = k$ için $u^2 - ku + 1 = 0$ elde ederiz ve diskriminant $k^2 - 4$ olur. $k < 2$ için gerçek kök $u$ yoktur, dolayısıyla çözüm de yoktur. Bu, @fig:xeq-symmetric içindeki resimde görüldüğü gibi, her $x$ için $e^x + e^{-x} \ge 2$ olduğunu ispatlar.
+İkinci dereceden denklemin diskriminantı bize daha fazlasını söyler. $e^x + e^{-x} = k$ için $u^2 - ku + 1 = 0$ elde ederiz ve diskriminant $k^2 - 4$ olur. $-2 < k < 2$ için diskriminant negatiftir, bu yüzden gerçek kök $u$ yoktur. $k \le -2$ için gerçek kökler vardır, ama çarpımları $1$, toplamları $k$ olduğundan ikisi de negatiftir; oysa $u = e^x$ hiçbir zaman negatif değildir. Demek ki $k < 2$ için çözüm yoktur. Bu, @fig:xeq-symmetric içindeki resimde görüldüğü gibi, her $x$ için $e^x + e^{-x} \ge 2$ olduğunu ispatlar.
 
 ::: check chk:xeq-quadratic
 1. $4^x - 3 \cdot 2^x + 2 = 0$ denklemini çözün.

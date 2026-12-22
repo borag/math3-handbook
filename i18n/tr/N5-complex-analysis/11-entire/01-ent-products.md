@@ -1,7 +1,7 @@
 ---
 title: Sonsuz çarpımlar
 source: content/N5-complex-analysis/11-entire/01-ent-products.md
-source_hash: "d3711e58"
+source_hash: "c37bb0d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ |Q_M - Q_N| = |Q_N| \, \Big| \prod_{n = N + 1}^{M} (1 + a_n) - 1 \Big| \le 2 
 Sağ taraf $N \to \infty$ iken $0$'a yakınsar, dolayısıyla $Q_N$'ler bir Cauchy dizisi oluşturur ve bir $Q$ limitleri vardır. $|Q_N| \ge 0.35$ olduğundan $|Q| \ge 0.35$ olur ve $Q \ne 0$'dır.
 :::
 
+::: lean thm:ent-product-convergence
+:::
+
 $a_n \ge 0$ için karşıtı da geçerlidir. Çarpımı açın: $\prod_{n \le N} (1 + a_n) \ge 1 + \sum_{n \le N} a_n$. Demek ki $1 + a_n$ çarpanlarının çarpımı, ancak ve ancak $\sum a_n$ yakınsarsa yakınsar. Karmaşık $a_n$ için $\sum a_n$ serisi yakınsarken çarpım ıraksayabilir (@exr:ent-products-converge).
 
 Logaritmalar ikinci bir bakış sağlar. $|a_n| < 1$ ise esas logaritma (@def:cps-principal-log) $1 + a_n = e^{\operatorname{Log}(1 + a_n)}$ verir ve $P_N = \exp \sum_{n \le N} \operatorname{Log}(1 + a_n)$ olur. @prop:cps-log-series gereğince $|a| \le \frac{1}{2}$ için $|\operatorname{Log}(1 + a) - a| \le |a|^2$ olur. Bu yüzden mutlak yakınsak $\sum a_n$ için logaritmalar serisi de mutlak yakınsar.
@@ -65,6 +68,9 @@ Demek ki $(F_N)$, $K$ üzerinde düzgün Cauchy'dir. $F$ limiti @thm:cif-weierst
 3. $K$'nin iç kısmında, $f_1, \dots, f_{n_0 - 1}$ çarpanlarının sıfırları dışında şu eşitlikler geçerlidir:
 $$ \frac{F'}{F} = \sum_{n < n_0} \frac{f_n'}{f_n} + \frac{Q'}{Q} , \qquad \frac{Q_N'}{Q_N} = \sum_{n = n_0}^{N} \frac{f_n'}{f_n} . $$
 @thm:cif-weierstrass gereğince $Q_N' \to Q'$ yerel düzgün yakınsar. $|Q_N| \ge 0.35$ olduğundan $Q_N'/Q_N$ oranları $Q'/Q$'ya yerel düzgün yakınsar.
+:::
+
+::: lean thm:ent-product-holomorphic
 :::
 
 Çarpımlarla toplamların bu kadar yakın olmasının nedeni @eq:ent-log-derivative formülüdür: logaritmik türev (@def:argp-log-derivative) bir çarpımı bir toplama çevirir. @sec:ent-sine kısmında bu formül sinüs için kullanılıyor.

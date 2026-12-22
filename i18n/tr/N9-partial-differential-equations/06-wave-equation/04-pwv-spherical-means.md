@@ -1,7 +1,7 @@
 ---
 title: "Küresel ortalamalar"
 source: content/N9-partial-differential-equations/06-wave-equation/04-pwv-spherical-means.md
-source_hash: "3c98086d"
+source_hash: "ad9fae18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $r > 0$ için bu, $u(\cdot, t)$ fonksiyonu için @def:plp-spherical-mean tanım�
 (a) Sabit tutulan bir $x$ noktası etrafındaki $\partial B(x, r)$ küreleri, burada $r = \frac12, 1, \frac32$ ile. (b) $\mathbb{R}^3$'te $w(y) = \cos y_1$'in, $x = 0$ etrafındaki $r$ yarıçaplı küre üzerindeki ortalaması. Bu, $r = 0$'daki değeri $w(0) = 1$ olan, $r$'nin çift fonksiyonu $\frac{\sin r}{r}$'dir.
 :::
 
-::: proposition prop:pwv-epd (Euler, Poisson ve Darboux denklemi)
+::: proposition prop:pwv-epd (Euler, Poisson ve Darboux denklemi) {lean="none: Mathlib has no spherical means in R^n with their derivative in the radius"}
 $n \ge 2$ ve $x \in \mathbb{R}^n$ olsun.
 
 1. $k \ge 2$ ile $w \in C^k(\mathbb{R}^n)$ olsun. O zaman $M(x, r) = \frac{1}{n\omega_n} \int_{S^{n-1}} w(x + rz) \, d\sigma(z)$, $\mathbb{R}^n \times \mathbb{R}$ üzerinde $C^k$ sınıfındandır. $M(x, 0) = w(x)$, $M_r(x, 0) = 0$ ve $M_{rr}(x, 0) = \frac1n \Delta w(x)$'tir. $r \ne 0$ için şu geçerlidir:
@@ -41,7 +41,7 @@ $$ r^{n-1} M_r(x, r) = \frac{1}{n\omega_n} \int_{B(x, r)} \Delta w \, dy = \int_
 
 $n = 3$ için @eq:pwv-epd denklemi bir telin denklemine dönüşür.
 
-::: corollary cor:pwv-string (Üç boyutta $rM$ fonksiyonu)
+::: corollary cor:pwv-string (Üç boyutta $rM$ fonksiyonu) {lean="none: needs the Euler-Poisson-Darboux equation for spherical means, which Mathlib does not have"}
 $n = 3$ olsun; $u$ ve $M$, @prop:pwv-epd önermesinin 2. maddesindeki gibi olsun. O zaman $v(r, t) = rM(r, t)$, $\mathbb{R} \times [0, T]$ üzerinde $C^2$ sınıfındandır ve $r$'ye göre tek fonksiyondur. Şunu sağlar:
 $$ v_{tt} = v_{rr} , \qquad v(r, 0) = rM_g(x, r) , \quad v_t(r, 0) = rM_h(x, r) , \qquad v_r(0, t) = u(x, t) . $$ {#eq:pwv-radial-string}
 :::

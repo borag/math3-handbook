@@ -1,14 +1,14 @@
 ---
 title: "Ölçüler ve pozitif tanımlı diziler"
 source: content/N8-fourier-analysis/03-l2-theory/06-ltwo-measures.md
-source_hash: "3b3b321b"
+source_hash: "884db162"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir Fourier katsayısı $e^{-in\theta}$'nın bir integralidir ve bu integral $f(\theta) \, d\theta / 2\pi$ yerine bir ölçüye göre alınabilir. $\mathbb{T}$ çemberi kompakt bir metrik uzaydır, dolayısıyla üzerindeki her sonlu Borel ölçüsü bir Radon ölçüsüdür (@thm:rmk-regular). $\mathbb{T}$ üzerinde bir karmaşık ölçü, $\nu_1, \nu_2$ Borel kümeleri üzerinde işaretli ölçüler (@def:radn-signed) olmak üzere $\mu = \nu_1 + i \nu_2$'dir ve $\int f \, d\mu = \int f \, d\nu_1 + i \int f \, d\nu_2$ olur.
 
-::: definition def:ltwo-fourier-stieltjes (Fourier-Stieltjes katsayısı)
+::: definition def:ltwo-fourier-stieltjes (Fourier-Stieltjes katsayısı) {lean="none: Mathlib has no Fourier-Stieltjes coefficients of complex measures on the circle"}
 $\mu$, $\mathbb{T}$ üzerinde bir karmaşık ölçü olsun. $\mu$'nün **Fourier-Stieltjes katsayıları** (Fourier-Stieltjes coefficients) şunlardır:
 $$ \hat\mu(n) = \int_{\mathbb{T}} e^{-in\theta} \, d\mu(\theta) , \qquad n \in \mathbb{Z} . $$
 :::
@@ -21,7 +21,7 @@ $\frac{1}{2\pi}$ çarpanı yoktur. $f \in L^1(\mathbb{T})$ ile $d\mu = f(\theta)
 
 Katsayılar, integrallenebilir bir fonksiyonu belirledikleri gibi (@thm:fser-uniqueness), ölçüyü de belirler.
 
-::: proposition prop:ltwo-measure-unique (Ölçüler için teklik)
+::: proposition prop:ltwo-measure-unique (Ölçüler için teklik) {lean="none: Mathlib has no Fourier-Stieltjes coefficients of complex measures"}
 $\mu$, $\mathbb{T}$ üzerinde her $n$ için $\hat\mu(n) = 0$ olan bir karmaşık ölçü ise $\mu = 0$'dır.
 :::
 
@@ -40,7 +40,7 @@ $$ \sum_{j, k = 0}^{N} c_{j-k} \, z_j \, \overline{z_k} \ge 0 \qquad \text{şunl
 
 Demek ki her $(c_{j-k})_{j,k=0}^{N}$ Toeplitz matrisi pozitif yarı tanımlıdır. $N = 0$ ile $c_0 \ge 0$ elde ederiz. Form gerçek değerli olduğundan matrisler Hermitseldir, dolayısıyla $c_{-m} = \overline{c_m}$ olur. $0$ ve $m$ indislerinin $2 \times 2$ matrisinin determinantı $c_0^2 - |c_m|^2 \ge 0$'dır, dolayısıyla $|c_m| \le c_0$ olur.
 
-::: theorem thm:ltwo-herglotz (Herglotz teoremi)
+::: theorem thm:ltwo-herglotz (Herglotz teoremi) {lean="none: Mathlib has no positive definite sequences and no Herglotz theorem"}
 Bir $(c_n)_{n \in \mathbb{Z}}$ dizisi, ancak ve ancak $\mathbb{T}$ üzerinde her $n$ için $\hat\mu(n) = c_n$ olan sonlu bir pozitif $\mu$ Borel ölçüsü varsa pozitif tanımlıdır. Böyle yalnız bir ölçü vardır ve $\mu(\mathbb{T}) = c_0$'dır.
 :::
 

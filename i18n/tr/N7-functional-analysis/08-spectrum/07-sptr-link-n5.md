@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: Hardy uzayı üzerinde kaydırma"
 source: content/N7-functional-analysis/08-spectrum/07-sptr-link-n5.md
-source_hash: "b879ea19"
+source_hash: "e2bc63e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Aynı vektör fonksiyonların değerlerini verir. $k_w = (1, \overline{w}, \over
 
 $S(E) \subseteq E$ olan kapalı bir $E$ alt uzayına $S$ altında değişmez denir. Beurling bunların hepsini betimledi [@beurling1949]. Teoremini ispatsız veriyoruz. $\mathbb{D}$ üzerinde sınırlı bir holomorf $u$ fonksiyonuna, $|u| \le 1$ ise ve $u$'nun radyal limitlerinin modülü çemberin hemen her noktasında $1$ ise iç fonksiyon denir.
 
-::: theorem thm:sptr-beurling (Beurling teoremi)
+::: theorem thm:sptr-beurling (Beurling teoremi) {lean="none: Mathlib has no Hardy space and no inner functions, and the book states the theorem without a proof"}
 $E \ne \{0\}$, $H^2$'nin $S(E) \subseteq E$ olan kapalı bir alt uzayı olsun. O zaman bir $u$ iç fonksiyonu için $E = u H^2 = \{ u F : F \in H^2 \}$ olur ve $u$, modülü $1$ olan bir çarpan farkıyla tektir.
 :::
 
@@ -46,7 +46,7 @@ $E = E_w$ için $u$ fonksiyonu, @def:ent-blaschke tanımının $\frac{z - w}{1 -
 
 N5, $\mathbb{D}$ üzerinde sınırlı bir holomorf $h$ fonksiyonunun $a_n$ sıfırlarının $\sum_n (1 - |a_n|) < \infty$ koşulunu sağladığını ve sıfırları bunlar olan Blaschke çarpımının yakınsadığını ispatladı (@thm:ent-blaschke-condition). Bu çarpıma bölmek $h$'yi sınırlı bırakır.
 
-::: proposition prop:sptr-blaschke-factorization (Blaschke çarpanlara ayırması)
+::: proposition prop:sptr-blaschke-factorization (Blaschke çarpanlara ayırması) {lean="none: Mathlib has no infinite Blaschke products and no Hardy space"}
 $h$, $\mathbb{D}$ üzerinde holomorf ve sınırlı olsun, her yerde $0$ olmasın ve $c = \sup_{\mathbb{D}} |h|$ olsun. $B$, sıfırları $h$'nin mertebeleri kadar tekrarlanan sıfırları olan @eq:ent-blaschke-infinite Blaschke çarpımı olsun. O zaman $h = B u$ olur; burada $u$, $\mathbb{D}$ üzerinde holomorftur, sıfırı yoktur ve $\sup_{\mathbb{D}} |u| = c$'dir.
 :::
 

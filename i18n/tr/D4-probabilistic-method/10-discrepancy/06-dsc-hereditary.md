@@ -1,7 +1,7 @@
 ---
 title: "Kalıtsal diskrepans"
 source: content/D4-probabilistic-method/10-discrepancy/06-dsc-hereditary.md
-source_hash: "c5a56d18"
+source_hash: "be6c643a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\mathcal{S} = (S_1, \dots, S_m)$, $n, m \ge 1$ olmak üzere, $[n]$ üzerinde bi
 $$ \operatorname{herdisc}(\mathcal{S}) = \max_{J} \operatorname{disc}(\mathcal{S}|_J) , $$
 değeridir; maksimum, boş olmayan bütün $J \subseteq [n]$ kümeleri üzerinden alınır. $\mathcal{S}$'nin **doğrusal diskrepans**ı (linear discrepancy) ise şudur:
 $$ \operatorname{lindisc}(\mathcal{S}) = \max_{w \in [-1, 1]^n} \; \min_{x \in \{-1, 1\}^n} \; \max_i \Bigl\lvert \sum_{j \in S_i} (x_j - w_j) \Bigr\rvert . $$ {#eq:dsc-lindisc}
+:::
+
+::: lean def:dsc-hereditary
 :::
 
 $w$ üzerinden maksimum vardır: sonlu sayıda $x$ üzerinden minimum, kapalı $[-1, 1]^n$ küpü üzerinde $w$'nin sürekli bir fonksiyonudur.

@@ -1,14 +1,14 @@
 ---
 title: "Plancherel teoremi ve ters çevirme"
 source: content/N8-fourier-analysis/10-pontryagin-duality/06-pont-plancherel.md
-source_hash: "c08e9994"
+source_hash: "47e0450f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @prop:pont-gelfand gereğince $\hat G$ grubunun, bir çarpan farkıyla belirli bir Haar ölçüsü vardır. Ters çevirme formülü bu çarpanı belirler.
 
-::: theorem thm:pont-inversion ($G$ üzerinde ters çevirme)
+::: theorem thm:pont-inversion ($G$ üzerinde ters çevirme) {lean="none: Mathlib has no Fourier inversion on a locally compact abelian group"}
 $G$, $dx$ Haar ölçüsüyle bir LCA grubu olsun. $\hat G$ üzerinde yalnızca bir $d\chi$ Haar ölçüsü vardır ki $\hat f \in L^1(\hat G)$ olan her $f \in L^1(G)$, hemen her $x \in G$ için ve $f$ sürekli ise her $x$ için
 $$ f(x) = \int_{\hat G} \hat f(\chi) \, \chi(x) \, d\chi $$ {#eq:pont-inversion}
 eşitliğini sağlar.
@@ -16,7 +16,7 @@ eşitliğini sağlar.
 
 $d\chi$ ölçüsüne $dx$'in dual ölçüsü denir. $dx$ yerine $c \, dx$ koyarsak $\hat f$, $c$ ile çarpılır, dolayısıyla $d\chi$'nin yerini $c^{-1} d\chi$ alır.
 
-::: theorem thm:pont-plancherel ($G$ üzerinde Plancherel teoremi)
+::: theorem thm:pont-plancherel ($G$ üzerinde Plancherel teoremi) {lean="none: Mathlib has no Plancherel theorem on a locally compact abelian group"}
 $G$ bir LCA grubu olsun ve $\hat G$'ye dual ölçüyü verin. $f \in L^1(G) \cap L^2(G)$ ise $\hat f \in L^2(\hat G)$'dir ve şu geçerlidir:
 $$ \int_G |f(x)|^2 \, dx = \int_{\hat G} |\hat f(\chi)|^2 \, d\chi . $$ {#eq:pont-plancherel}
 $f \mapsto \hat f$ dönüşümü, $L^2(G)$'den $L^2(\hat G)$ üzerine üniter bir operatöre tek bir biçimde genişler.

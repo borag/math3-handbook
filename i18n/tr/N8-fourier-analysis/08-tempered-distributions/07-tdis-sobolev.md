@@ -1,7 +1,7 @@
 ---
 title: "$\\mathbb{R}^n$ üzerinde Sobolev uzayları"
 source: content/N8-fourier-analysis/08-tempered-distributions/07-tdis-sobolev.md
-source_hash: "bd7801f9"
+source_hash: "8efd4775"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $(1 + |\xi|^2)^{s/2}$ çarpanı yavaş artan bir fonksiyondur. Demek ki $(1 + |\
 $s = -1, 0, 1, 2$ için $[-2, 2]$ üzerinde $(1 + \xi^2)^s$ ağırlıkları. $\xi = 1$'deki değerleri $\frac12, 1, 2, 4$'tür.
 :::
 
-::: proposition prop:tdis-sobolev-integer (Tam sayı mertebe)
+::: proposition prop:tdis-sobolev-integer (Tam sayı mertebe) {lean="none: Mathlib has Sobolev spaces by the Bessel potential and the derivatives of Sobolev functions, but not the characterization of integer order by derivatives in L2"}
 $m \ge 0$ bir tam sayı ve $T \in \mathcal{S}'(\mathbb{R}^n)$ olsun. O zaman $T \in H^m(\mathbb{R}^n)$ olması, ancak ve ancak bütün $|\beta| \le m$ için $\partial^\beta T \in L^2(\mathbb{R}^n)$ ise geçerlidir.
 :::
 
@@ -29,7 +29,7 @@ $m \ge 0$ bir tam sayı ve $T \in \mathcal{S}'(\mathbb{R}^n)$ olsun. O zaman $T 
 @thm:tdis-l2-restriction ve @prop:tdis-rules gereğince $\partial^\beta T \in L^2$ olması, ancak ve ancak $(2\pi \xi)^\beta \hat T \in L^2$ ise geçerlidir. $\sum_{|\beta| \le m} (2\pi \xi)^{2\beta}$ polinomu $1$ ve $(2\pi \xi_j)^{2m}$ terimlerini içerir, dolayısıyla $c, C > 0$ sabitleriyle $c (1 + |\xi|^2)^m$ ile $C (1 + |\xi|^2)^m$ arasındadır.
 :::
 
-::: proposition prop:tdis-delta-sobolev (Delta)
+::: proposition prop:tdis-delta-sobolev (Delta) {lean="none: Mathlib has no computation of the Sobolev order of the delta"}
 $a \in \mathbb{R}^n$ olsun. O zaman $\delta_a \in H^s(\mathbb{R}^n)$ olması, ancak ve ancak $s < -\frac n2$ ise geçerlidir.
 :::
 
@@ -39,7 +39,7 @@ $|\hat \delta_a| = |e^{-2\pi i a \cdot \xi}| = 1$'dir. Kutupsal koordinatlarda (
 
 $\mathbb{R}$ üzerindeki $\mathbf{1}_{[-1/2, 1/2]}$ kutusu için $|\hat f(\xi)|^2 = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$'dir, dolayısıyla kutu ancak ve ancak $s < \frac12$ ise $H^s(\mathbb{R})$'dedir. Bu, Kısım 3.4'teki kare dalganın eşiğidir. Kutunun $\delta_{-1/2} - \delta_{1/2}$ türevi $H^{s-1}$'dedir, yani mertebesi bir düşüktür.
 
-::: theorem thm:tdis-sobolev-embedding (Sobolev gömmesi)
+::: theorem thm:tdis-sobolev-embedding (Sobolev gömmesi) {lean="none: Mathlib proves that the transform of a Sobolev function of order s greater than n/2 is in L1, but not that the function is of class Ck with these bounds"}
 $k \ge 0$ bir tam sayı olmak üzere $s > \frac n2 + k$ olsun ve $T \in H^s(\mathbb{R}^n)$ olsun. O zaman $T$, $k$ kez sürekli türevlenebilen bir $f$ fonksiyonudur. $|\beta| \le k$ için, $|x| \to \infty$ iken $\partial^\beta f(x) \to 0$ olur ve şu geçerlidir:
 $$ \sup_x |\partial^\beta f(x)| \le C \lVert f \rVert_{H^s} , \qquad C^2 = (2\pi)^{2|\beta|} \int_{\mathbb{R}^n} (1 + |\xi|^2)^{|\beta| - s} \, d\xi < \infty . $$ {#eq:tdis-embedding}
 :::

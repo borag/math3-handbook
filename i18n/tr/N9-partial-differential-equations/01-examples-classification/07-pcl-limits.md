@@ -1,7 +1,7 @@
 ---
 title: "Analitik verilerin gizledikleri"
 source: content/N9-partial-differential-equations/01-examples-classification/07-pcl-limits.md
-source_hash: "55f052a0"
+source_hash: "85e2a41f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cauchy-Kovalevskaya teoremi, karakteristik olmayan bir yüzey ile analitik veril
 
 $t = 0$ doğrusu ısı denklemi için karakteristiktir. $u_t = u_{xx}$ denklemi, $\partial_t^k u = \partial_x^{2k} u$ olduğundan, $u$'nun $t = 0$'da $t$'ye göre bütün türevlerini verir. Demek ki $t$'ye göre tek bir formal kuvvet serisi vardır. Kovalevskaya bu serinin ıraksayabildiğini gösterdi [@kovalevskaya1875].
 
-::: proposition prop:pcl-heat-diverges (Isı denklemi için ıraksak bir seri)
+::: proposition prop:pcl-heat-diverges (Isı denklemi için ıraksak bir seri) {lean="none: needs the radius of convergence of a power series in two variables built from the heat equation; Mathlib has no such formal solution"}
 $u_0(x) = \frac{1}{1 + x^2}$ olsun. Aşağıdaki seri
 $$ \sum_{k=0}^{\infty} \frac{t^k}{k!} u_0^{(2k)}(x) $$ {#eq:pcl-heat-series}
 her gerçek $x$ ve her $t \ne 0$ için ıraksar. Demek ki bir $(x, 0)$ noktasının yakınında gerçek analitik olan ve orada $u(x, 0) = u_0(x)$ ile $u_t = u_{xx}$'i sağlayan hiçbir $u$ fonksiyonu yoktur.

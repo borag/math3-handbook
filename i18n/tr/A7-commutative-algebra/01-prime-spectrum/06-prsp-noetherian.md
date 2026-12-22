@@ -1,7 +1,7 @@
 ---
 title: "Noether uzayları"
 source: content/A7-commutative-algebra/01-prime-spectrum/06-prsp-noetherian.md
-source_hash: "5b093ae3"
+source_hash: "8863f6d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir Noether halkasında ideallerin sonsuz, kesin artan bir zinciri yoktur (A4, @
 
 ::: definition def:prsp-noetherian-space (Noether topolojik uzayı)
 Bir $X$ topolojik uzayının kapalı alt kümelerinin her azalan $F_1 \supseteq F_2 \supseteq \dots$ zinciri duruyorsa, yani bir $n$ için $F_n = F_{n + 1} = \dots$ oluyorsa $X$'e **Noether topolojik uzayı** (Noetherian topological space) denir.
+:::
+
+::: lean def:prsp-noetherian-space
 :::
 
 Halkalardaki gibi $X$, ancak ve ancak kapalı alt kümelerinin boş olmayan her kümesinin bir minimal elemanı varsa bir Noether uzayıdır. Bir Noether uzayının her alt kümesi bir Noether uzayıdır, çünkü $Y$'nin $Y \cap F_n$ kapalı kümelerinin azalan bir zinciri $X$ içinde azalan $\overline{Y \cap F_n}$ zincirini verir ve $Y \cap \overline{Y \cap F_n} = Y \cap F_n$'dir.
@@ -22,6 +25,9 @@ $A$ bir Noether halkası ise $\operatorname{Spec} A$ bir Noether topolojik uzay�
 $Z_1 \supseteq Z_2 \supseteq \dots$, $\operatorname{Spec} A$'nın kapalı alt kümeleri olsun. @thm:prsp-correspondence gereğince $I(Z_1) \subseteq I(Z_2) \subseteq \dots$ ideallerin artan bir zinciridir. $A$ Noether halkası olduğundan bu zincir durur ve $Z_n$ kapalı olduğundan $Z_n = V(I(Z_n))$'dir. Dolayısıyla $Z_n$'lerin zinciri de durur.
 :::
 
+::: lean prop:prsp-noetherian-space
+:::
+
 İspat yalnızca radikal ideallerin artan zincirlerini kullanır, dolayısıyla karşıtı doğru değildir. $A = k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ olsun. $x_i^2 = 0$ olduğundan her asal her $x_i$'yi içerir, dolayısıyla $\operatorname{Spec} A$ tek bir noktadan, $(x_1, x_2, \dots)$'dan oluşur ve bir Noether uzayıdır. Ama $(x_1) \subsetneq (x_1, x_2) \subsetneq \dots$ zinciri hiç durmaz, çünkü $x_1 = \dots = x_n = 0$ koymak $x_{n + 1} \notin (x_1, \dots, x_n)$ olduğunu gösterir.
 
 ::: theorem thm:prsp-components (Bir Noether uzayının sonlu sayıda bileşeni vardır)
@@ -32,6 +38,9 @@ $X$ bir Noether topolojik uzayı olsun. O zaman $X$, sonlu sayıda indirgenemez 
 Varlık, A4, @prop:noeth-components önermesindeki Noether tümevarımı akıl yürütmesidir. $\mathcal{S}$, $X$'in, indirgenemez kapalı kümelerin sonlu birleşimi olmayan kapalı alt kümelerinin kümesi olsun. $\mathcal{S}$'nin boş olmadığını varsayalım ve $F$ bir minimal eleman olsun. $\emptyset$ boş birleşim olduğundan $F \neq \emptyset$'dir. $F$ indirgenemez de değildir, dolayısıyla $F_1, F_2$, $F$'den küçük kapalı kümeler olmak üzere $F = F_1 \cup F_2$'dir. Minimallik gereği bunlar $\mathcal{S}$ içinde değildir, dolayısıyla indirgenemez kapalı kümelerin sonlu birleşimleridir ve $F$ de öyledir. Bu, $F \in \mathcal{S}$ ile çelişir.
 
 Yinelenen kümeleri, sonra da başka birinin içinde kesin olarak yer alan her $Z_i$'yi atın. $Z$ bir bileşen olsun. O zaman $Z = (Z \cap Z_1) \cup \dots \cup (Z \cap Z_r)$'dir; bu, $Z$'nin kapalı alt kümelerinin bir birleşimidir. $Z$ indirgenemez olduğundan bir $i$ için $Z \subseteq Z_i$'dir ve $Z$ bir bileşen olduğundan $Z = Z_i$'dir. Tersine, $Z_i$ bir bileşenin içindedir ve ispatladığımıza göre bu bileşen bir $Z_j$'dir. O zaman $Z_i \subseteq Z_j$ olması $i = j$ verir, dolayısıyla $Z_i$ bir bileşendir.
+:::
+
+::: lean thm:prsp-components
 :::
 
 @cor:prsp-minimal-components ve @prop:prsp-noetherian-space ile birlikte bu, halkalar hakkında bir önerme verir. $A$ bir Noether halkası ve $I$ bir ideal olsun. $V(I)$'nın bileşenleri $I$ üzerinde minimal olan asallarla eşleşir ve $V(I)$, $\operatorname{Spec} A$'nın bir alt kümesi olarak bir Noether uzayıdır. Dolayısıyla $I$ üzerinde sonlu sayıda minimal asal $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ vardır. Özel olarak $A$'nın sonlu sayıda minimal asalı vardır. @prop:prsp-minimal-exist gereğince $I$'yı içeren her asal $\mathfrak{p}_i$'lerden birini içerir, dolayısıyla @cor:prsp-radical-primes şunu verir:

@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet çekirdeği"
 source: content/N8-fourier-analysis/02-convergence-summability/02-fejr-dirichlet.md
-source_hash: "d29a7a60"
+source_hash: "36dfbff7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
 
 Bu, N3'teki @eq:baire-dirichlet-kernel çekirdeğidir ve Bölüm 1, $S_N f = D_N * f$ yazdı.
 
-::: proposition prop:fejr-dirichlet-formula (Evrişim olarak kısmi toplamlar)
+::: proposition prop:fejr-dirichlet-formula (Evrişim olarak kısmi toplamlar) {lean="none: Mathlib has no Dirichlet kernel and no partial sums as a convolution"}
 $f$ çember üzerinde integrallenebilir ve $N \ge 0$ olsun.
 
 1. $S_N f = D_N * f$'dir, yani her $\theta$ için $S_N f(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - t) D_N(t) \, dt$ olur.

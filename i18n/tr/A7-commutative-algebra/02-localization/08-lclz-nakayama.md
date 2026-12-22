@@ -1,7 +1,7 @@
 ---
 title: "Yerel halkalar ve Nakayama lemması"
 source: content/A7-commutative-algebra/02-localization/08-lclz-nakayama.md
-source_hash: "c975af07"
+source_hash: "5b58f534"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $M$ sonlu üreteçli bir $A$-modül ve $\mathfrak{p}$ bir asal olsun. $M_{\mathf
 
 ::: proof
 @prop:lclz-local gereğince $A_{\mathfrak{p}}$ halkası, maksimal ideali $\mathfrak{p}A_{\mathfrak{p}}$ ve kalan sınıfı cismi $k(\mathfrak{p})$ olan bir yerel halkadır. $M_{\mathfrak{p}}$ modülü, $M$'nin üreteçlerinin görüntüleriyle üretilir. A6, @prop:jrad-minimal-generators önermesini ve A6, @cor:jrad-lift-generators sonucunu $A_{\mathfrak{p}}$ üzerinde $M_{\mathfrak{p}}$'ye uygulayın.
+:::
+
+::: lean prop:lclz-generators
 :::
 
 Bu vektör uzayı aynı zamanda $M \otimes_A k(\mathfrak{p})$'dir. Gerçekten, bir $R$ halkası üzerindeki bir $N$ modülü için $N \otimes_R R/I \cong N/IN$'dir ve A6, @thm:injf-localization-tensor gereğince $M \otimes_A k(\mathfrak{p}) \cong M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k(\mathfrak{p})$'dir. Dolayısıyla sayım için yalnızca $k(\mathfrak{p})$'ye indirgenmiş bir sunum matrisi gerekir. $M$'nin $n$ üreteci varsa ve $P$'nin sütunları bunların bağıntılarını üretiyorsa $M \otimes_A k(\mathfrak{p})$, $\bar P$'nin, boyutu $n - \operatorname{rank}\bar P$ olan koçekirdeğidir. A6'nın Fitting idealleri (@def:talg-fitting-ideal) bu rankları bütün asallar için aynı anda kaydeder.
@@ -46,6 +49,9 @@ $M$ ve $N$ sonlu üreteçli $A$-modülleri için $\operatorname{Supp}(M \otimes_
 
 ::: proof
 A6, @thm:injf-localization-tensor gereğince $(M \otimes_A N)_{\mathfrak{p}} \cong M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} N_{\mathfrak{p}}$'dir. $k = k(\mathfrak{p})$ diyelim. $k$ ile tensör çarpımı almak ve tensör çarpımının birleşme özelliğini kullanmak, iki vektör uzayının bir tensör çarpımı olan $(M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k) \otimes_k (N_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k)$'yi verir. Bu, ancak ve ancak her iki çarpan da sıfırdan farklıysa sıfırdan farklıdır. @prop:lclz-generators gereğince bir çarpan, ancak ve ancak modül $\mathfrak{p}$'de $0$ ise $0$'dır ve aynısı, sonlu üreteçli olan $M_{\mathfrak{p}} \otimes N_{\mathfrak{p}}$ için de geçerlidir.
+:::
+
+::: lean cor:lclz-support-tensor
 :::
 
 Örneğin $\mathbb{Z}/4 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/2$'dir ve desteği $\{(2)\} = V(4) \cap V(6)$'dır. Sonlu üreteçlilik olmadan bu geçersizdir: her iki destek de $(2)$'yi içerdiği hâlde $\mathbb{Q} \otimes \mathbb{Z}/2 = 0$'dır.

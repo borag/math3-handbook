@@ -1,7 +1,7 @@
 ---
 title: Yerine koyma ilkesi
 source: content/P2-statistics/09-bootstrap/01-boot-plug-in.md
-source_hash: "3e342476"
+source_hash: "b7a7af4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathcal{F}$, $\mathbb{R}$ üzerinde tanımlı ve her ampirik dağılım fonksi
 
 ::: definition def:boot-functional (İstatistiksel fonksiyonel)
 $T : \mathcal{F} \to \mathbb{R}$ biçimindeki bir dönüşüme **istatistiksel fonksiyonel** (statistical functional) denir. Veri, $F \in \mathcal{F}$ dağılımından bir [[iid-sample|b.a.d. örneklem]] olduğunda, $\theta = T(F)$ sayısı $T$'nin betimlediği parametredir.
+:::
+
+::: lean def:boot-functional
 :::
 
 ::: example ex:boot-functionals (Dört fonksiyonel)
@@ -29,6 +32,9 @@ $F$'nin bir fonksiyonu olmayan bir parametre b.a.d. verilerden kestirilemez, ç�
 
 ::: definition def:boot-plug-in (Yerine koyma kestirimi)
 $\theta = T(F)$ parametresini, aynı fonksiyonelin ampirik dağılım fonksiyonuna uygulanmasıyla bulunan $\hat\theta = T(F_n)$ ile kestirmeye **yerine koyma ilkesi** (plug-in principle) denir. $T(F_n)$ sayısı, $\theta$'nın yerine koyma kestirimidir.
+:::
+
+::: lean def:boot-plug-in
 :::
 
 Beklenen değer için $T(F_n) = \sum_i x_i \cdot \frac1n = \bar x$ olur. Varyans için $F_n$'nin beklenen değeri $\bar x$ olduğundan şu bulunur:
@@ -53,6 +59,9 @@ $\bar X_n$'nin $\frac{\sigma^2}{n}$ varyansının yerine koyma kestirimi $\frac{
 
 ::: proof
 @def:desc-sample-variance gereğince $\hat\sigma_n^2 = \frac{n-1}{n} S_n^2$ ve $E\, S_n^2 = \sigma^2$ (Bölüm 3). Dolayısıyla $E\, \hat\sigma_n^2 = \frac{n-1}{n} \sigma^2$ olur ve @def:pest-bias içindeki yanlılık $\frac{n-1}{n}\sigma^2 - \sigma^2 = -\frac{\sigma^2}{n}$'dir. $\bar X_n$'nin varyansı $F \mapsto \frac1n \operatorname{Var}_F(X)$ fonksiyonelidir ve bunun yerine koyma değeri $\frac1n \hat\sigma_n^2$'dir.
+:::
+
+::: lean prop:boot-plug-in-variance
 :::
 
 Yanlılık $\frac1n$ mertebesindedir, $\hat\sigma_n^2$'nin standart hatası ise $\frac{1}{\sqrt n}$ mertebesindedir. Bu yüzden büyük $n$ için yanlılık, rastgele hataya göre küçüktür. Bu örüntü pürüzsüz fonksiyoneller için yaygındır ve Kısım 7 yanlılığı gidermek için bunu kullanır.

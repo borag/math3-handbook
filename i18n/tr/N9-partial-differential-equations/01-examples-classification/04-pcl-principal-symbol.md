@@ -1,7 +1,7 @@
 ---
 title: "Daha çok değişken"
 source: content/N9-partial-differential-equations/01-examples-classification/04-pcl-principal-symbol.md
-source_hash: "ef1989e1"
+source_hash: "04afd649"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $n = 2$ için iki özdeğerin çarpımı $\det M = ac - b^2$'dir, dolayısıyla 
 $k \Delta u - u_t = 0$ ısı denkleminin özdeğerleri $k, \dots, k, 0$'dır. $(x, t)$ değişkenlerinde $u_{xx} = 0$ denkleminin işaretleri de $(+, 0)$'dır. Onu dışarıda bırakmak için birçok kitap ayrıca, sıfır özdeğerinin yönünde $1$ mertebeli türevin de denklemde bulunmasını ister.
 :::
 
-::: proposition prop:pcl-sylvester (İşaret sayıları ve normal biçimler)
+::: proposition prop:pcl-sylvester (İşaret sayıları ve normal biçimler) {lean="none: Mathlib has no Sylvester law of inertia for real quadratic forms with the numbers of positive and negative eigenvalues"}
 1. Jacobi matrisi tersinir olan, $C^2$ sınıfından bir $y = y(x)$ değişken değiştirmesi, bir noktada $n_+$, $n_-$ ve $n_0$'ı değiştirmez.
 2. $a_{ij}$'ler sabitse, @eq:pcl-linear-n denklemini şu biçime getiren tersinir bir doğrusal değişken değiştirme vardır:
 $$ v_{y_1 y_1} + \dots + v_{y_p y_p} - v_{y_{p+1} y_{p+1}} - \dots - v_{y_{p+q} y_{p+q}} + \text{terimler, mertebesi en çok } 1 = f , $$
@@ -70,7 +70,7 @@ Tanım gereği eliptik bir operatörün karakteristik yüzeyi yoktur. $\partial_
 
 $u$'nun $S$ üzerindeki Cauchy verileri, $u$ ve onun $S$ üzerindeki $\partial_\nu u = \nabla u \cdot \nu$ normal türevidir. Bunlar ve denklem, $u$'nun $S$ üzerindeki ikinci türevlerini verir mi?
 
-::: proposition prop:pcl-cauchy-data (Cauchy verileri ve ikinci türevler)
+::: proposition prop:pcl-cauchy-data (Cauchy verileri ve ikinci türevler) {lean="none: Mathlib has no Cauchy data on a hypersurface and no computation of second derivatives from them"}
 @eq:pcl-linear-n denkleminin katsayıları ve $f$, $S$'nin bir $P$ noktasının yakınında sürekli olsun.
 
 1. $S$, $P$'de karakteristik olmasın ve $u$ ile $w$, $P$ yakınında $C^2$ sınıfından, $S$ üzerindeki Cauchy verileri aynı olan çözümler olsun. O zaman $P$'deki bütün ikinci türevleri eşittir.

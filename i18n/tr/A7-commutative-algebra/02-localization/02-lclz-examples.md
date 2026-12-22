@@ -1,7 +1,7 @@
 ---
 title: "Bir elemanda ve bir asalda yerelleştirme"
 source: content/A7-commutative-algebra/02-localization/02-lclz-examples.md
-source_hash: "710a7aa7"
+source_hash: "8d074989"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 $f \in A$ ve $S = \{1, f, f^2, \dots\}$ olsun. $A_f = S^{-1}A$ halkası, $A$'nın $f$ elemanında yerelleştirmesidir. Elemanları $a/f^n$ kesirleridir.
 :::
 
+::: lean def:lclz-away
+:::
+
 $f$ nilpotent ve $f^n = 0$ ise $0 \in S$ ve $A_f = 0$'dır. @exr:lclz-nilpotent karşıtını ispatlar. $A_f$ halkasının, bir değişken daha kullanan bir sunumu da vardır.
 
 ::: proposition prop:lclz-away-quotient (Bir elemanı tersinir yapmak)
 $f \in A$ için, $A$ üzerinde kanonik dönüşüm olan ve $x$'i $1/f$'ye götüren bir $A[x]/(fx - 1) \to A_f$ izomorfizması vardır.
+:::
+
+::: lean prop:lclz-away-quotient
 :::
 
 İspat @exr:lclz-away-quotient alıştırmasındadır. $B = A[x]/(fx - 1)$ içinde $f$'nin sınıfı tersinirdir ve tersi $x$'tir, dolayısıyla @thm:lclz-universal geriye doğru bir dönüşüm verir. Dolayısıyla $k[x]_x \cong k[x, y]/(xy - 1)$, yani hiperbolün halkası, ve $k[x, y]_x \cong k[x, y, z]/(xz - 1)$, yani uzayda bir yüzeydir. @sec:lclz-ideals kısmının ispatladığı gibi $k[x, y]_x$'in spektrumu $D(x)$, yani bir doğrusu çıkarılmış düzlemdir (@fig:lclz-away).
@@ -28,6 +34,9 @@ Bir $\mathfrak{p}$ asalı için $A \setminus \mathfrak{p}$ kümesi çarpımsald�
 
 ::: definition def:lclz-at-prime (Bir asal idealde yerelleştirme)
 $\mathfrak{p}$, $A$'nın bir asalı ve $S = A \setminus \mathfrak{p}$ olsun. $A_{\mathfrak{p}} = S^{-1}A$ halkası, $A$'nın $\mathfrak{p}$ asalında yerelleştirmesidir. Elemanları $s \notin \mathfrak{p}$ olan $a/s$ kesirleridir.
+:::
+
+::: lean def:lclz-at-prime
 :::
 
 $\mathfrak{p}$'nin dışındaki elemanlar, $\mathfrak{p}$ noktasında sıfır olmayan fonksiyonlardır. Yani $A_{\mathfrak{p}}$, $\mathfrak{p}$'de sıfırdan farklı olan bütün fonksiyonları payda olarak kabul eder. $A = \mathbb{Z}$ ve $\mathfrak{p} = (p)$ için bu, $\mathbb{Z}_{(p)}$'yi, yani A4'ün (@prop:idom-local) $p \nmid b$ olan $a/b$ kesirlerini verir. Bir tamlık bölgesi ve $\mathfrak{p} = (0)$ için kesirler cismini verir. $k[x, y]_{(x, y)}$ içinde paydalar, $h(0, 0) \neq 0$ olan $h$ polinomlarıdır. Bu halkanın elemanları, orijinde tanımlı olan rasyonel fonksiyonlardır. @sec:lclz-ideals $A_{\mathfrak{p}}$'nin asallarını bulur: bunlar $\mathfrak{p}$'nin içindeki asallardır. $\mathbb{Z}_{(5)}$ için bunlar $(0)$ ve $(5)$'tir (@fig:lclz-z-p).
@@ -50,6 +59,9 @@ $(\mathbb{Z}/12)_{(2)} \cong \mathbb{Z}/4$ ve $(\mathbb{Z}/12)_{(3)} \cong \math
 
 ::: proof
 $(2)$'de $S$ kümesi, tek sayıların sınıflarıdır. $\mathbb{Z}/12 \to \mathbb{Z}/4$ dönüşümü tek sayıların sınıflarını tersinir elemanlara götürür, dolayısıyla @thm:lclz-universal, örten olan $\psi(a/s) = as^{-1}$'i verir. $\mathbb{Z}/4$ içinde $as^{-1} = 0$ ise $4 \mid a$'dır, dolayısıyla $\mathbb{Z}/12$ içinde $3a = 0$'dır. $3 \in S$ olduğundan $a/s = 0$'dır ve $\psi$ birebirdir. $(3)$'te aynı akıl yürütme, $4 \notin (3)$'ün $3$'ün her katını sıfırladığı kullanılarak, $\mathbb{Z}/3$ ile işler.
+:::
+
+::: lean prop:lclz-z12
 :::
 
 $\mathbb{Z}/12 \to (\mathbb{Z}/12)_{(2)}$'nin çekirdeği $(4)$'tür: $12$'nin $3$ çarpanı tersinir olur ve yalnızca $4$ çarpanı kalır. Aynı biçimde $(\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e$'dir; burada $p^e$, $p$'nin $n$'yi bölen en büyük kuvvetidir (@exr:lclz-z12).

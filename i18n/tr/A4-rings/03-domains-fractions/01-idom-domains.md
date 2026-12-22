@@ -1,7 +1,7 @@
 ---
 title: Tamlık bölgeleri
 source: content/A4-rings/03-domains-fractions/01-idom-domains.md
-source_hash: "4a2ab58c"
+source_hash: "9f4d87e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

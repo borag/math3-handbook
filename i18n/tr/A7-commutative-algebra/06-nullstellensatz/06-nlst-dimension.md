@@ -1,7 +1,7 @@
 ---
 title: "Bir afin cebirin boyutu"
 source: content/A7-commutative-algebra/06-nullstellensatz/06-nlst-dimension.md
-source_hash: "22ef5fb2"
+source_hash: "e3ef43f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ c_0 + c_1 h + \dots + c_s h^s = 0 , \qquad c_i \in k[g_1, \dots, g_d] , $$
 bağıntısı vardır. $s$'si olabildiğince küçük olan birini seçin. O zaman $s \geq 1$'dir. Ayrıca $c_0 \neq 0$'dır, çünkü aksi hâlde $A$ tamlık bölgesinde $h$'ye bölebilirdik. $\mathfrak{p}$ modülünde bağıntı, $c_0$'ın sınıfının $0$ olduğunu söyler. Ama $c_0$, $g_1, \dots, g_d$'nin sıfırdan farklı bir polinomudur ve bunların sınıfları cebirsel bağımsızdır; bu bir çelişkidir. Demek ki $e < d$ olur.
 :::
 
+::: lean lem:nlst-dimension-drop
+:::
+
 ::: lemma lem:nlst-height-one (Yüksekliği bir olan asallar)
 $A$, kesirler cisminin $k$ üzerindeki aşkınlık derecesi $d$ olan, $k$ üzerinde bir afin bölge olsun. $\mathfrak{p}$, yüksekliği $1$ olan bir asal ideal olsun. O zaman $A/\mathfrak{p}$'nin kesirler cisminin $k$ üzerindeki aşkınlık derecesi $d - 1$'dir.
 :::
@@ -32,6 +35,9 @@ $A$, kesirler cisminin $k$ üzerindeki aşkınlık derecesi $d$ olan, $k$ üzeri
 Önce $\mathfrak{q}$'nun yüksekliğinin $1$ olduğunu gösterelim. $\mathfrak{q} = (0)$ ise $(0)$ da $\mathfrak{p}$ de $(0)$'ın üstünde bulunur; bunu @prop:intx-incomparability yasaklar. $P$'nin $(0) \subsetneq \mathfrak{q}' \subsetneq \mathfrak{q}$ olan bir $\mathfrak{q}'$ asalının var olduğunu varsayalım. $P$ halkası bir tek türlü çarpanlama bölgesidir (A4, @cor:pring-z-ufd), dolayısıyla @prop:intx-ufd-normal gereğince tam kapalıdır. @thm:intx-going-down gereğince $A$'nın, $\mathfrak{p}' \cap P = \mathfrak{q}'$ olan bir $\mathfrak{p}' \subsetneq \mathfrak{p}$ asalı vardır. O zaman $\mathfrak{p}' \neq (0)$ olur; bu, $\mathfrak{p}$'nin yüksekliğinin $1$ olmasıyla çelişir.
 
 $\mathfrak{q}$ asalı sıfırdan farklı bir polinomu, dolayısıyla onun indirgenemez çarpanlarından birini, yani $f$'yi içerir. $(f)$ ideali, $\mathfrak{q}$'nun içinde sıfırdan farklı bir asaldır, dolayısıyla $\mathfrak{q} = (f)$ olur. $f$ polinomu sabit değildir. Diyelim ki $y_d$ onda geçiyor. $f$'nin sıfırdan farklı bir katının $y_d$'ye göre derecesi pozitiftir, dolayısıyla $y_1, \dots, y_{d-1}$'in sıfırdan farklı hiçbir polinomu $(f)$ içinde değildir. O hâlde $y_1, \dots, y_{d-1}$'in $P/\mathfrak{q}$ içindeki sınıfları cebirsel bağımsızdır. $P/\mathfrak{q}$ için aşkınlık derecesi en az $d - 1$'dir ve @lem:nlst-dimension-drop gereğince $d$'den küçüktür. Son olarak $A/\mathfrak{p}$, $P/\mathfrak{q}$ üzerinde tamdır, dolayısıyla kesirler cismi $P/\mathfrak{q}$'nunki üzerinde cebirseldir ve aşkınlık derecesi aynıdır.
+:::
+
+::: lean lem:nlst-height-one
 :::
 
 ## Teorem
@@ -50,6 +56,9 @@ $d = \operatorname{trdeg}_k K$ olsun ve $\mathfrak{p}_0 \subsetneq \mathfrak{p}_
 Zincir maksimal olsun. $m = d$ olduğunu $d$ üzerinden tümevarımla gösteririz. $d = 0$ ise $A$, $k$ cismi üzerinde cebirseldir, dolayısıyla tamdır. Demek ki $A$, @prop:intx-field gereğince bir cisimdir ve $m = 0$'dır. $d \geq 1$ olsun. $\mathfrak{p}_0 = (0)$'dır. $m = 0$ ise $(0)$ bir maksimal idealdir ve $A$ bir cisimdir. @thm:nlst-zariski gereğince $k$'nin sonlu bir genişlemesidir, dolayısıyla $d = 0$ olur; bu bir çelişkidir. Demek ki $m \geq 1$'dir ve $\mathfrak{p}_1$'in yüksekliği $1$'dir, çünkü $(0)$ ile $\mathfrak{p}_1$'in kesin olarak arasında hiçbir asal yoktur. @lem:nlst-height-one gereğince $A/\mathfrak{p}_1$ afin bölgesinin aşkınlık derecesi $d - 1$'dir. $\mathfrak{p}_1/\mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m/\mathfrak{p}_1$ asalları onda maksimal bir zincir oluşturur. Tümevarım gereğince $m - 1 = d - 1$ olur.
 :::
 
+::: lean thm:nlst-dimension
+:::
+
 Cebirsel kapalı bir cisim üzerindeki bir $X$ indirgenemez varyetesi için $\dim k[X]$, $X$ üzerindeki cebirsel bağımsız fonksiyonların en büyük sayısıdır.
 
 ::: corollary cor:nlst-polynomial-dimension (Bir polinom halkasının boyutu)
@@ -64,6 +73,9 @@ $k$ bir cisim ve $P = k[x_1, \dots, x_n]$ olsun.
 1. $k(x_1, \dots, x_n)$ cisminin aşkınlık tabanı $x_1, \dots, x_n$'dir. $(0)$'dan bir $\mathfrak{m}$ maksimal idealine giden, olabilecek en büyük uzunluktaki bir asallar zinciri, $P$'nin maksimal bir zinciridir, dolayısıyla uzunluğu $n$'dir.
 2. $\mathfrak{p}$'nin yüksekliği $1$ olsun. $\mathfrak{p}$ indirgenemez bir $f$ polinomu içerir ve $(f)$ asal olmak üzere $(0) \subsetneq (f) \subseteq \mathfrak{p}$ olur. Demek ki $\mathfrak{p} = (f)$'dir. Tersine, $f$ indirgenemez olsun ve $\mathfrak{q}$, $(0) \neq \mathfrak{q} \subseteq (f)$ olan bir asal olsun. O zaman $\mathfrak{q}$ indirgenemez bir $g$ içerir ve $f$, $g$'yi böler. Demek ki $(g) = (f)$ ve $\mathfrak{q} = (f)$ olur. $P/(f)$'nin boyutu @lem:nlst-height-one ile teoremden çıkar.
 3. @cor:intx-dimension gereğince $\dim A = \dim k[y_1, \dots, y_d]$'dir ve bu, 1. madde gereğince $d$'dir. @prop:nlst-finite-field-normalization gereğince böyle $d$'lerden biri en çok $n$'dir.
+:::
+
+::: lean cor:nlst-polynomial-dimension
 :::
 
 @fig:nlst-chain, @eq:prsp-poly-chain zincirini $n = 3$ için, değişkenler $z$, $y$, $x$ sırasında olmak üzere çizer.
@@ -90,6 +102,9 @@ $$ \operatorname{ht}\mathfrak{p} + \dim A/\mathfrak{p} = \dim A . $$ {#eq:nlst-h
 Önce 2. maddeyi ispatlıyoruz. $s$, $\mathfrak{p}$'den $\mathfrak{q}$'ya giden böyle bir zincirin uzunluğu olsun. Zinciri, $\mathfrak{q}$'dan bir maksimal ideale giden ve yine başka bir asala yer kalmayan bir zincirle sürdürün. $\mathfrak{q}$ modülünde, eklenen parça $A/\mathfrak{q}$'nun maksimal bir zinciridir, dolayısıyla @thm:nlst-dimension gereğince uzunluğu $\dim A/\mathfrak{q}$'dur. $\mathfrak{p}$ modülünde, bütün zincir $A/\mathfrak{p}$'nin, uzunluğu $\dim A/\mathfrak{p}$ olan maksimal bir zinciridir. Demek ki $s = \dim A/\mathfrak{p} - \dim A/\mathfrak{q}$ olur.
 
 1\. madde için $(0)$'dan $\mathfrak{p}$'ye giden, uzunluğu $\operatorname{ht}\mathfrak{p}$ olan bir zincir alın. Ona hiçbir asal eklenemez, dolayısıyla 2. madde $\operatorname{ht}\mathfrak{p} = \dim A - \dim A/\mathfrak{p}$ eşitliğini verir.
+:::
+
+::: lean prop:nlst-catenary
 :::
 
 Verilen iki asal arasındaki böyle zincirlerin hepsinin uzunluğunun aynı ve sonlu olduğu bir halkaya *katener* denir. Önerme, @eq:prsp-height-dim eşitsizliğini afin bölgeler için bir eşitliğe dönüştürür.

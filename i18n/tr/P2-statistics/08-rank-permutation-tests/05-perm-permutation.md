@@ -1,7 +1,7 @@
 ---
 title: Permütasyon testleri
 source: content/P2-statistics/08-rank-permutation-tests/05-perm-permutation.md
-source_hash: "53626fde"
+source_hash: "6529af0b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ p(z) = \frac{1}{N!} \, \#\{\pi : T(z \circ \pi) \ge T(z)\} . $$
 $\alpha$ düzeyindeki **permütasyon testi** (permutation test), $p(z) \le \alpha$ olduğunda $H_0$'ı reddeder.
 :::
 
+::: lean def:perm-permutation-test
+:::
+
 $T$ yalnızca hangi değerlerin hangi gruba düştüğüne bağlıysa, $\binom{N}{m}$ bölünüşün her biri $m! \, n!$ permütasyondan doğar ve $p(z)$ bölünüşlerin bir oranıdır. p-değeri, $T$'nin permütasyon dağılımının (@def:perm-permutation-distribution) gözlenen değerdeki üst kuyruğudur. Düzey bir sayma olgusuna dayanır.
 
 ::: lemma lem:perm-count (İnce bir üst kuyrukta az değer bulunur)
@@ -26,6 +29,9 @@ $t_1, \dots, t_M$ gerçek sayılar, $q_k = \frac1M \#\{j : t_j \ge t_k\}$ ve $\a
 
 ::: proof
 $q_k \le \alpha$ olan hiçbir $k$ yoksa ispatlanacak bir şey yoktur. Öyle değilse, $q_k \le \alpha$ olan $k$'ler arasından $t_k$'si en küçük olan bir $k^*$ seçin. Böyle her $k$ için $t_k \ge t_{k^*}$ olur; bu yüzden $k$, $M q_{k^*} \le \alpha M$ elemanlı $\{j : t_j \ge t_{k^*}\}$ kümesindedir.
+:::
+
+::: lean lem:perm-count
 :::
 
 ::: theorem thm:perm-exact-level (Permütasyon testleri düzeylerini tutar)

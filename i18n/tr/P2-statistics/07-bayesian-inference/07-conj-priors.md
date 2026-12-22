@@ -1,7 +1,7 @@
 ---
 title: "Bir önsel seçmek"
 source: content/P2-statistics/07-bayesian-inference/07-conj-priors.md
-source_hash: "b66cbf90"
+source_hash: "5ecdd674"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bilgi veren bir önsel, önceki bilgiyi özetler: aynı tohum çeşidiyle yapıl
 
 ::: definition def:conj-improper (Uygun olmayan önsel)
 $\int_\Theta \pi(\theta) \, d\theta = \infty$ olan bir $\pi(\theta) \ge 0$ fonksiyonuna **uygun olmayan önsel** (improper prior) denir. $\int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta < \infty$ ise $\pi(\theta \mid x) \propto \pi(\theta) f(x \mid \theta)$ sonsal dağılımı uygun bir dağılımdır ve onu @def:conj-posterior tanımındaki gibi kullanırız.
+:::
+
+::: lean def:conj-improper
 :::
 
 ::: example ex:conj-flat-normal (Normal ortalama üzerinde düz bir önsel)
@@ -34,6 +37,9 @@ $p$ üzerinde düz olan bir önsel, $\eta = \ln\frac{p}{1-p}$ log bahis oranı �
 
 ::: definition def:conj-jeffreys (Jeffreys önseli)
 Tek bir gerçek değerli parametresi olan bir model ve @def:mle-fisher-information içindeki Fisher bilgisi $I(\theta)$ için **Jeffreys önseli** (Jeffreys prior) $\pi_J(\theta) \propto \sqrt{I(\theta)}$ olarak tanımlanır.
+:::
+
+::: lean def:conj-jeffreys
 :::
 
 ::: proposition prop:conj-jeffreys-invariant (Jeffreys önselinin değişmezliği)

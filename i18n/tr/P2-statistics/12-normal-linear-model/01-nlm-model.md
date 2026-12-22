@@ -1,7 +1,7 @@
 ---
 title: Normal doğrusal model
 source: content/P2-statistics/12-normal-linear-model/01-nlm-model.md
-source_hash: "a85337f4"
+source_hash: "023599d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 10, normal hataları yalnızca sonda, $t$ istatistiklerinin dağılımla
 $X$, rankı $p$ olan ve $p < n$ koşulunu sağlayan, bilinen bir $n \times p$ matris olsun. Şu modele **normal doğrusal model** (normal linear model) denir:
 $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad \boldsymbol{\varepsilon} \sim \mathcal{N}_n(\mathbf{0}, \sigma^2 I_n) , $$
 burada $\boldsymbol{\beta} \in \mathbb{R}^p$ ve $\sigma^2 > 0$ bilinmeyen parametrelerdir. Denk olarak, $\mathbf{Y} \sim \mathcal{N}_n(X\boldsymbol{\beta}, \sigma^2 I_n)$.
+:::
+
+::: lean def:nlm-normal-linear-model
 :::
 
 Bu, @def:ols-linear-model içindeki [[linear-regression-model|doğrusal regresyon modelinin]] normal hatalı hâlidir. [[design-matrix|Tasarım matrisi]] $X$ sabittir. Regresörler bir anketteki gibi rastgeleyse gözlenen değerleri üzerinden koşullu olarak çalışırız ve bölümün bütün ifadeleri $X$ verildiğinde geçerlidir.

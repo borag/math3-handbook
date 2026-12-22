@@ -1,7 +1,7 @@
 ---
 title: "Hopf-Lax formülü"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/07-phj-hopf-lax.md
-source_hash: "c7822885"
+source_hash: "69ca9186"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ $0$ anındaki $y$ noktasından $t$ anındaki $x$ noktasına hız vektörü deği
 Bu kısımda $H$ dışbükey ve süperlineer, $L$ onun @eq:phj-lagrangian ile verilen Lagranjiyeni, $g$ ise $K$ sabitiyle Lipschitz'dir. **Hopf-Lax formülü** (Hopf-Lax formula) şudur:
 $$ u(x, t) = \min_{y \in \mathbb{R}^n} \Big\{ tL\Big( \frac{x - y}{t} \Big) + g(y) \Big\} \quad (t > 0) , \qquad u(x, 0) = g(x) . $$ {#eq:phj-hopf-lax}
 
-::: theorem thm:phj-hopf-lax (Hopf-Lax formülü)
+::: theorem thm:phj-hopf-lax (Hopf-Lax formülü) {lean="none: Mathlib has no Hopf-Lax formula and no Legendre transform"}
 $H \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey ve süperlineer, $g$ de $K$ sabitiyle Lipschitz olsun ve $u$, @eq:phj-hopf-lax ile tanımlansın.
 
 1. Yalnızca $H$ ve $K$'ye bağlı öyle bir $R$ sayısı vardır ki minimum vardır ve her $y$ minimum noktası $|x - y| \le Rt$'yi sağlar.

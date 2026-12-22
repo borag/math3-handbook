@@ -1,7 +1,7 @@
 ---
 title: "Harris eşitsizliği"
 source: content/D4-probabilistic-method/08-correlation-inequalities/02-corr-harris.md
-source_hash: "19422126"
+source_hash: "373b7914"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Bu iki formül @eq:corr-harris eşitsizliğini verir.
 $f$ ve $g$ azalansa $-f$ ve $-g$ artandır ve $\mathbb{E}[(-f)(-g)] \ge \mathbb{E}[-f] \, \mathbb{E}[-g]$, $f$ ve $g$ için @eq:corr-harris eşitsizliğidir. İki yukarı küme ya da iki aşağı küme için $f = \mathbf{1}_{\mathcal{A}}$ ve $g = \mathbf{1}_{\mathcal{B}}$ alın; o zaman $fg = \mathbf{1}_{\mathcal{A} \cap \mathcal{B}}$ olur. @eq:corr-kleitman için, $\mu_p(\mathcal{A}) = |\mathcal{A}|/2^n$ olacak biçimde her $p_i = 1/2$ alın ve $4^n$ ile çarpın.
 :::
 
+::: lean thm:corr-harris
+:::
+
 @fig:corr-harris iki adımı gösteriyor. Birincisi teoremi her yarıda kullanır. İkincisi, iki yarının $f$ ve $g$ için aynı sırada olan beklenen değerlerini karşılaştırır. $n = 1$ için birinci adım bir eşitliktir ve ikincisi ispatın tamamıdır: $\mathbb{E}[fg] - \mathbb{E}[f] \, \mathbb{E}[g] = p_1 (1 - p_1) \big(f(\{1\}) - f(\emptyset)\big)\big(g(\{1\}) - g(\emptyset)\big)$.
 
 ::: figure fig:corr-harris {fig=d4-corr-harris width=1}
@@ -47,6 +50,9 @@ $\mu_p$, @thm:corr-harris teoremindeki gibi, $f$ artan ve $g$ azalan olsun. O za
 
 ::: proof
 $-g$ fonksiyonu artandır, dolayısıyla @thm:corr-harris $\mathbb{E}[f \cdot (-g)] \ge \mathbb{E}[f] \, \mathbb{E}[-g]$ verir. $-1$ ile çarpın. Aileler için $f = \mathbf{1}_{\mathcal{A}}$ ve $g = \mathbf{1}_{\mathcal{D}}$ alın.
+:::
+
+::: lean prop:corr-decreasing
 :::
 
 Bu, @fig:corr-opening içindeki resmi açıklar.
@@ -67,6 +73,9 @@ burada $\mathcal{A}_i^c = \mathcal{P}([n]) \setminus \mathcal{A}_i$'dir. Birinci
 
 ::: proof
 $k$ üzerinde tümevarım kullanırız; $k = 1$ için ikisi de eşitliktir. $k \ge 2$ olsun. $\mathcal{B} = \mathcal{A}_1 \cap \dots \cap \mathcal{A}_{k-1}$ ailesi bir yukarı kümedir, dolayısıyla @thm:corr-harris $\mu_p(\mathcal{B} \cap \mathcal{A}_k) \ge \mu_p(\mathcal{B}) \, \mu_p(\mathcal{A}_k)$ verir. Tümevarım varsayımı $\mu_p(\mathcal{B})$'yi alttan sınırlar. Aşağı kümelerin kesişimleri aşağı küme olduğundan aynı adımlar aşağı kümeler için de işler. $\mathcal{A}_i^c$ tümleyenleri, $\mu_p(\mathcal{A}_i^c) = 1 - \mu_p(\mathcal{A}_i)$ olan aşağı kümelerdir ve bu ikinci eşitsizliği verir.
+:::
+
+::: lean cor:corr-harris-product
 :::
 
 İkinci eşitsizlik, $\mathcal{A}_i$'lerden hiçbirinin gerçekleşmemesi olasılığını alttan sınırlar. Yerel lemmadan (@thm:lll-general) farklı olarak, bağımlılıklar üzerinde hiçbir koşul gerektirmez. Bölüm 9 onu Janson eşitsizliğiyle birlikte kullanır.

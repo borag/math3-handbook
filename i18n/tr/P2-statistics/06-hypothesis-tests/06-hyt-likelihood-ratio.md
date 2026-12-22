@@ -1,7 +1,7 @@
 ---
 title: Olabilirlik oranı testleri
 source: content/P2-statistics/06-hypothesis-tests/06-hyt-likelihood-ratio.md
-source_hash: "ac922707"
+source_hash: "2bddb44e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Neyman-Pearson lemması, iki olabilirlik fonksiyonunun oranı büyük olduğunda
 $L_n$, verinin [[likelihood-function|olabilirlik fonksiyonu]] olsun (@def:mle-likelihood). $H_0 : \theta \in \Theta_0$ için olabilirlik oranı istatistiği şudur:
 $$ \Lambda_n = \frac{\sup_{\theta \in \Theta_0} L_n(\theta)}{\sup_{\theta \in \Theta} L_n(\theta)} . $$
 $\Lambda_n$ küçük olduğunda, yani $-2 \ln \Lambda_n$ bir kritik değerden büyük olduğunda $H_0$'ı reddeden teste **olabilirlik oranı testi** (likelihood ratio test) denir.
+:::
+
+::: lean def:hyt-lrt
 :::
 
 Her zaman $0 \le \Lambda_n \le 1$ olur, çünkü daha büyük küme üzerindeki supremum en az o kadar büyüktür. $\hat\theta_n$, $L_n$'yi $\Theta$ üzerinde ve $\hat\theta_{0}$ onu $\Theta_0$ üzerinde maksimum yapıyorsa şu olur:

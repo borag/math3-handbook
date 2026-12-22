@@ -1,7 +1,7 @@
 ---
 title: "Örnekler"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/07-kpit-examples.md
-source_hash: "deb763ee"
+source_hash: "8651aa2d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ x^i w^j , \qquad x^i y w^j , \qquad x^i z w^j . $$
 Bunların $s^{3i} t^{3j}$, $s^{3i + 2} t^{3j + 1}$ ve $s^{3i + 1} t^{3j + 2}$ görüntüleri birbirinden farklı tek terimlilerdir, çünkü $s$'nin üssünün $3$ modülündeki değeri türü söyler ve o zaman $i$ ile $j$ belirlenir. Demek ki $\mathfrak{P}$ içindeki bir bileşim sıfırdır ve $\mathfrak{P} = I$ olur. $R/\mathfrak{P}$ halkası, bir tamlık bölgesi olan $k[s, t]$'nin bir alt halkasına izomorftur, dolayısıyla $\mathfrak{P}$ asaldır.
 2. $B = k[s^3, s^2 t, s t^2, t^3] \cong R/\mathfrak{P}$ halkası, iki değişkenli bir polinom halkası olan $k[s^3, t^3]$'ü içerir ve $s$ ile $t$ onun üzerinde tamdır. Demek ki $B$, $k[s^3, t^3]$ üzerinde tamdır ve @cor:intx-dimension ile @cor:nlst-polynomial-dimension gereğince $\dim B = 2$'dir. @eq:nlst-height-dim gereğince $\operatorname{ht}(\mathfrak{P}) = 4 - 2 = 2$ olur.
 3. $\mathfrak{m} = (x, y, z, w)$ olsun. $\mathfrak{P}$ ideali, derecesi $2$'den küçük sıfırdan farklı bir form içermez ve derecesi $2$ olan formları, doğrusal bağımsız olan üç minörün bileşimleridir. $\mathfrak{m}\mathfrak{P}$'nin her elemanında yalnızca derecesi $3$ ve daha büyük olan terimler vardır. Demek ki derecesi $2$ olan kısmı almak, $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$'yi, boyutu $3$ olan bir uzayın üzerine gönderir. $\mathfrak{P} = (g_1, g_2)$ olsaydı $g_1$ ile $g_2$'nin sınıfları $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$'yi gererdi; bu olanaksızdır.
+:::
+
+::: lean prop:kpit-twisted-cubic
 :::
 
 Doğrusal formlardan oluşan bir $2 \times n$ matrisin minörleri kuadriktir ve kısa bir program bunları listeler.

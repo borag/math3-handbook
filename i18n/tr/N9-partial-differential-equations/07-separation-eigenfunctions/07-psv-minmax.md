@@ -1,7 +1,7 @@
 ---
 title: "Min-max ve karşılaştırma"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/07-psv-minmax.md
-source_hash: "b73a4dfd"
+source_hash: "ecc4a69f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\frac{D(u, u)}{\lVert u \rVert^2}$ sayısı, $u \in V(U)$, $u \ne 0$'ın [[rayleigh-quotient|Rayleigh bölümüdür]]. Minimumu $\lambda_1$'dir (@sec:psv-general). Öteki özdeğerlerin de, hiçbir özfonksiyonun adını anmayan benzer bir formülü vardır. $U$ sınırlı, açık ve boş olmayan bir küme olsun.
 
-::: theorem thm:psv-minmax (Courant'ın min-max formülü)
+::: theorem thm:psv-minmax (Courant'ın min-max formülü) {lean="none: needs the Dirichlet eigenfunctions of a bounded open set, which Mathlib does not have"}
 Her $k \ge 1$ için şu geçerlidir:
 $$ \lambda_k = \min_{\dim E = k} \ \max_{u \in E, \, u \ne 0} \frac{D(u, u)}{\lVert u \rVert^2} , $$ {#eq:psv-minmax}
 burada $E$, $V(U)$'nun $k$ boyutlu alt uzayları üzerinden geçer. Minimuma $\varphi_1, \dots, \varphi_k$'nin germesi için ulaşılır.
@@ -26,7 +26,7 @@ $N(\lambda)$ ya da $N_U(\lambda)$, en çok $\lambda$ olan $\lambda_k$'lerin, yin
 
 ## Daha büyük kümelerin tonları daha düşüktür
 
-::: corollary cor:psv-monotone (Bölgeye göre monotonluk)
+::: corollary cor:psv-monotone (Bölgeye göre monotonluk) {lean="none: needs the min-max formula for the Dirichlet eigenvalues, which Mathlib does not have"}
 $U$ ve $U'$ sınırlı, açık ve boş olmayan kümeler olsun.
 
 1. $U \subseteq U'$ ise bütün $k$'ler için $\lambda_k(U') \le \lambda_k(U)$'dur.
