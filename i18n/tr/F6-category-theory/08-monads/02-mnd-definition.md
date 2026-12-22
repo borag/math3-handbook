@@ -1,7 +1,7 @@
 ---
 title: "Monadlar ve komonadlar"
 source: content/F6-category-theory/08-monads/02-mnd-definition.md
-source_hash: "0adb9018"
+source_hash: "072dc810"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısım, herhangi bir kategori üzerinde monadı ve onun düali olan komonad�
 $\mathcal{C}$ bir kategori olsun. $\mathcal{C}$ üzerinde bir **monad**, bir $T \colon \mathcal{C} \to \mathcal{C}$ funktörü ile iki doğal dönüşümden, $\eta \colon 1_{\mathcal{C}} \Rightarrow T$ ve $\mu \colon T \circ T \Rightarrow T$'den oluşan ve her $X$ nesnesi için şu eşitlikleri sağlayan bir $(T, \eta, \mu)$ üçlüsüdür:
 $$ \mu_X \circ T(\mu_X) = \mu_X \circ \mu_{T(X)} , \qquad \mu_X \circ \eta_{T(X)} = 1_{T(X)} = \mu_X \circ T(\eta_X) . $$
 $\eta$ dönüşümü birim, $\mu$ ise çarpmadır. Birinci eşitlik birleşme yasası, öbür ikisi birim yasalarıdır.
+:::
+
+::: lean def:mnd-monad
 :::
 
 Bir monad, iki [[natural-transformation|doğal dönüşümü]] olan bir $T$ [[functor|funktörüdür]] ve yasalar, $T(T(T(X)))$'ten ve $T(X)$'ten çıkan morfizmaları karşılaştırır. @fig:mnd-laws içindeki resim yasaları listeler için izler.
@@ -78,6 +81,9 @@ $P$ bir kısmi sıralı küme olsun. $P$ üzerinde bir monad, her $x$ için $x \
 Bir $c \colon P \to P$ funktörü, nesneler üzerinde $x \le y$'yi $c(x) \le c(y)$'ye gönderen bir fonksiyondur, çünkü her hom-kümesinin en çok bir elemanı vardır. Bir $1 \Rightarrow c$ doğal dönüşümü, $x \to c(x)$ morfizmalarının bir ailesidir, dolayısıyla ancak ve ancak her $x$ için $x \le c(x)$ ise vardır ve o zaman tektir. Doğallık kareleri değişmelidir, çünkü uçları aynı olan iki morfizma eşittir. Aynı biçimde, bir $c \circ c \Rightarrow c$ doğal dönüşümü ancak ve ancak her $x$ için $c(c(x)) \le c(x)$ ise vardır. Üç yasa, uçları aynı olan morfizmalar arasındaki eşitliklerdir, bu yüzden geçerlidir. Son olarak, $x \le c(x)$ koşulunu $c(x)$ elemanına uygulayınca $c(x) \le c(c(x))$ bulunur, bu yüzden $c(c(x)) = c(x)$ olur.
 :::
 
+::: lean prop:mnd-closure-operator
+:::
+
 Üç örnek verelim.
 
 1. $X$ bir topolojik uzay olsun. $(\mathcal{P}(X), \subseteq)$ kısmi sıralı kümesi üzerinde $A \mapsto \overline{A}$ kapanışı, $A \subseteq \overline{A}$ ve $\overline{\overline{A}} = \overline{A}$ koşullarını sağlar. Sonlu birleşimleri korur, dolayısıyla monotondur (@thm:tsp-closure-axioms). Demek ki her Kuratowski [[kuratowski-closure-operator|kapanış operatörü]] $\mathcal{P}(X)$ üzerinde bir monaddır. @fig:mnd-closure içindeki resim, $3$ nokta üzerinde bir tanesini gösterir.
@@ -106,6 +112,9 @@ $$ \mu_X \circ T(\eta_X) = G(\varepsilon_{F(X)}) \circ G(F(\eta_X)) = G(\varepsi
 Birleşme yasası için $\varepsilon$'nun doğallığını $\varepsilon_{F(X)} \colon F G F(X) \to F(X)$ morfizmasına uygulayalım. Bu, $\varepsilon_{F(X)} \circ F G(\varepsilon_{F(X)}) = \varepsilon_{F(X)} \circ \varepsilon_{F G F(X)}$ verir. $G$ uygulanınca şu bulunur:
 $$ \mu_X \circ T(\mu_X) = G(\varepsilon_{F(X)}) \circ G(\varepsilon_{F G F(X)}) = \mu_X \circ \mu_{T(X)} . $$
 Komonad kısmı, $\eta$ ile $\varepsilon$'nun rolleri değiştirilmiş aynı ispattır ve @exr:mnd-from-adjunction alıştırmasında yazılır.
+:::
+
+::: lean thm:mnd-from-adjunction
 :::
 
 Üç örnek verelim.

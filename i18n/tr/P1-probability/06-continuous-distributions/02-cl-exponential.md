@@ -1,7 +1,7 @@
 ---
 title: Üstel dağılım
 source: content/P1-probability/06-continuous-distributions/02-cl-exponential.md
-source_hash: "927c1743"
+source_hash: "3ed4ecb5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $\lambda > 0$ olsun. Bir $X$ rastgele değişkeninin yoğunluğu aşağıdaki fonksiyonsa $X$'in **hız**ı $\lambda$ olan **üstel dağılım**ı (exponential distribution) vardır denir:
 $$ f(x) = \begin{cases} \lambda e^{-\lambda x} , & x \ge 0 , \\ 0 , & x < 0 . \end{cases} $$
 Bunu $X \sim \operatorname{Exp}(\lambda)$ diye yazarız.
+:::
+
+::: lean def:exponential-law
 :::
 
 Yoğunluğun $[0, b]$ üzerindeki integrali $1 - e^{-\lambda b}$'dir ve bu, 1'e yakınsar. Dolayısıyla dağılım fonksiyonu ve kuyruk şöyledir:
@@ -68,6 +71,9 @@ $$ \mathbb{P}\Big( \frac{G_n}{n} > t \Big) = \Big( 1 - \frac{\lambda}{n} \Big)^{
 $n \to \infty$ iken @prop:elem-exp-limit gereğince $(1 - \lambda/n)^n \to e^{-\lambda}$ olur. Logaritmanın sürekliliğinden $n \ln(1 - \lambda/n) \to -\lambda$ çıkar. Ayrıca $nt - 1 < \lfloor nt \rfloor \le nt$ olduğundan $\lfloor nt \rfloor / n \to t$ olur. Üs $-\lambda t$'ye yakınsar ve üstel fonksiyonun sürekliliğinden kuyruk $e^{-\lambda t}$'ye yakınsar. Böylece $\mathbb{P}(G_n / n \le t) \to 1 - e^{-\lambda t} = F(t)$ olur. Beklenen değer, @prop:dl-geometric-mean-variance gereğince $\frac1n \cdot \frac{n}{\lambda} = \frac1\lambda$ olur.
 :::
 
+::: lean prop:exponential-geometric-limit
+:::
+
 @fig:cl-exponential içindeki (b) paneli, $\lambda = 1$ için yakınsamayı gösteriyor. Varyanslar da yakınsar: $\operatorname{Var}(G_n / n) = (1 - \lambda/n) / \lambda^2 \to 1/\lambda^2$. Bölüm 11 bu tür bir limite dağılımda yakınsama der.
 
 ## Bellek yokluğu
@@ -84,6 +90,9 @@ $$ \mathbb{P}(X > s + t \mid X > s) = \mathbb{P}(X > t) . $$
 $\{X > s + t\}$ olayı $\{X > s\}$ olayının içindedir ve $\mathbb{P}(X > s) = e^{-\lambda s} > 0$'dır. @eq:cl-exponential-tail gereğince
 $$ \mathbb{P}(X > s + t \mid X > s) = \frac{\mathbb{P}(X > s + t)}{\mathbb{P}(X > s)} = \frac{e^{-\lambda (s + t)}}{e^{-\lambda s}} = e^{-\lambda t} = \mathbb{P}(X > t) . $$
 Yani $X > s$ verildiğinde $X - s$ değişkeninin kuyruğu $t \ge 0$ için $e^{-\lambda t}$'dir ve değişken negatif değildir. Koşullu dağılım fonksiyonu $t \ge 0$ için $1 - e^{-\lambda t}$, $t < 0$ için 0'dır. Bu, $\operatorname{Exp}(\lambda)$ dağılımının dağılım fonksiyonudur.
+:::
+
+::: lean thm:exponential-memoryless
 :::
 
 @fig:cl-memoryless ispatı bir resim olarak gösteriyor. Yoğunluğu $s$'de kesin, sağdaki parçayı tutun, 0'a taşıyın ve $e^{-\lambda s}$'ye bölün. Sonuç, ilk yoğunluktur. Atomlar yaşlanmaz.
@@ -111,6 +120,9 @@ $$ \min(X_1, \ldots, X_n) \sim \operatorname{Exp}(\lambda_1 + \cdots + \lambda_n
 $M = \min(X_1, \ldots, X_n)$ ve $t \ge 0$ olsun. Minimum, ancak ve ancak her $X_i$ değeri $t$'yi aştığında $t$'yi aşar. $\{X_i \le t\}$ olayları karşılıklı bağımsızdır, dolayısıyla tümleyenleri $\{X_i > t\}$ de karşılıklı bağımsızdır (@prop:cp-independent-complements). Bu yüzden
 $$ \mathbb{P}(M > t) = \prod_{i=1}^n \mathbb{P}(X_i > t) = \prod_{i=1}^n e^{-\lambda_i t} = e^{-(\lambda_1 + \cdots + \lambda_n) t} . $$
 $t < 0$ için $\mathbb{P}(M \le t) = 0$ olur. Bu, $\operatorname{Exp}(\lambda_1 + \cdots + \lambda_n)$ dağılımının dağılım fonksiyonudur, dolayısıyla @thm:cdf-determines-distribution gereğince $M$ bu dağılıma sahiptir.
+:::
+
+::: lean prop:cl-exponential-minimum
 :::
 
 Hızlar toplanır. Yetişkinlerden gelen çağrıların dakikada 2, çocuklardan gelen çağrıların ise bundan bağımsız olarak dakikada 1 hızla geldiğini varsayın. O zaman iki türden birinin ilk çağrısı 3 hızıyla gelir.

@@ -1,7 +1,7 @@
 ---
 title: Genel eşlenik funktör teoremi
 source: content/F6-category-theory/07-adjoint-functor-theorems/03-aft-general.md
-source_hash: "91c5a27a"
+source_hash: "e32a0110"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım önceki iki kısmı bir araya getirir. $X$ noktasındaki bir sol eşl
 
 ::: definition def:aft-comma (Virgül kategorisi)
 $G \colon \mathcal{D} \to \mathcal{C}$ bir funktör, $X$ de $\mathcal{C}$'nin bir nesnesi olsun. $(X \downarrow G)$ **virgül kategorisi** (comma category) şöyle tanımlanır: nesneleri, $\mathcal{D}$'nin bir $A$ nesnesi ile bir $a \colon X \to G(A)$ morfizmasından oluşan $(A, a)$ ikilileridir. Bir $(A, a) \to (B, b)$ morfizması, $G(h) \circ a = b$ olacak biçimde $\mathcal{D}$'nin bir $h \colon A \to B$ morfizmasıdır. Bileşkeler ve birimler $\mathcal{D}$'dekilerdir.
+:::
+
+::: lean def:aft-comma
 :::
 
 $(A, a) \mapsto A$ funktörü, $(X \downarrow G)$'den $\mathcal{D}$'ye giden unutkan funktördür. $(A, a)$'dan $(B, b)$'ye giden morfizmaların hom-kümesi $\mathcal{D}(A, B)$'nin bir alt kümesidir, bu yüzden $(X \downarrow G)$ yerel olarak küçüktür. $\mathcal{C} = \mathsf{Set}$ ve $X = \{\ast\}$ olduğunda, bir $\{\ast\} \to G(A)$ morfizması $G(A)$'nın bir elemanıdır. O zaman $(\{\ast\} \downarrow G)$, @def:yon-elements içindeki $\operatorname{el}(G)$ elemanlar kategorisidir. Genel olarak $(X \downarrow G) = \operatorname{el}(\mathcal{C}(X, G(-)))$ olur. Üç örnek şöyledir.
@@ -28,6 +31,9 @@ Bir $(A, \eta)$ ikilisi, ancak ve ancak $(X \downarrow G)$'nin bir başlangıç 
 @def:adj-universal-arrow gereğince $(A, \eta)$, ancak ve ancak $(X \downarrow G)$'nin her $(Y, f)$ nesnesi için $G(h) \circ \eta = f$ koşulunu sağlayan tek bir $h \colon A \to Y$ varsa evrenseldir. Bu $h$'ler $(A, \eta) \to (Y, f)$ morfizmalarıdır, yani bu, $(A, \eta)$'nın başlangıç nesnesi olduğunu söyler. İkinci ifade @thm:adj-universal-arrows ile çıkar.
 :::
 
+::: lean lem:aft-comma-initial
+:::
+
 ::: lemma lem:aft-comma-complete (Virgül kategorileri tamdır)
 $\mathcal{D}$ tam olsun ve $G \colon \mathcal{D} \to \mathcal{C}$ limitleri korusun. O zaman $\mathcal{C}$'nin her $X$ nesnesi için $(X \downarrow G)$ tamdır ve $\mathcal{D}$'ye giden unutkan funktörü limitleri korur.
 :::
@@ -38,12 +44,18 @@ $J$ küçük olmak üzere $K \colon J \to (X \downarrow G)$ bir diyagram olsun v
 $(B, b)$, $q_j \colon (B, b) \to (A_j, a_j)$ morfizmalarından oluşan bir koniye sahip bir nesne olsun. $q_j$'ler $\mathcal{D}$'de $j \mapsto A_j$ üzerinde bir koni oluşturur, dolayısıyla her $j$ için $p_j \circ m = q_j$ olacak biçimde tek bir $m \colon B \to L$ vardır. O zaman her $j$ için $G(p_j) \circ G(m) \circ b = G(q_j) \circ b = a_j$ olur, bu yüzden $\ell$'nin tekliğinden $G(m) \circ b = \ell$ çıkar. Yani $m$, bir $(B, b) \to (L, \ell)$ morfizmasıdır ve her $j$ için $p_j \circ m = q_j$ koşulunu sağlayan tek morfizmadır. Böylece $(L, \ell)$, $p_j$ bacaklarıyla $K$'nin bir limitidir.
 :::
 
+::: lean lem:aft-comma-complete
+:::
+
 ## Çözüm kümesi koşulu
 
 $\mathcal{D}$ tam olduğunda ve $G$ limitleri koruduğunda, @lem:aft-comma-complete, @thm:aft-initial ve @lem:aft-comma-initial, her virgül kategorisinin bir zayıf başlangıç kümesi olur olmaz bir sol eşlenik verir. Bu, Freyd'in koşuludur.
 
 ::: definition def:aft-solution-set (Çözüm kümesi koşulu)
 $G \colon \mathcal{D} \to \mathcal{C}$ funktörü, $\mathcal{C}$'nin her $X$ nesnesi için $f_i \colon X \to G(A_i)$, $i \in I$, morfizmalarından oluşan ve şu özelliği taşıyan bir küme olduğunda **çözüm kümesi koşulu** (solution set condition) denen koşulu sağlar. Her $f \colon X \to G(Y)$ morfizması, bir $i \in I$ ve bir $h \colon A_i \to Y$ için $f = G(h) \circ f_i$ biçimindedir. $(A_i, f_i)$ ikililerinin kümesi, $X$ noktasında bir çözüm kümesidir.
+:::
+
+::: lean def:aft-solution-set
 :::
 
 Yani $X$ noktasındaki bir çözüm kümesi, $(X \downarrow G)$'nin bir zayıf başlangıç kümesidir. $h$ morfizmasının tek olması gerekmez. @fig:aft-solution-set içindeki resim koşulu ve onun sonlu bir durumunu gösterir. Dört örnek şöyledir.
@@ -74,6 +86,9 @@ Tersine, $G$ limitleri korusun ve çözüm kümesi koşulunu sağlasın; $\mathc
 4. @thm:aft-initial ispatı gereğince $(E, x)$, $(X \downarrow G)$'nin bir başlangıç nesnesidir.
 
 @lem:aft-comma-initial gereğince $(E, x)$, $X$'ten $G$'ye bir evrensel oktur. $X$ keyfi olduğundan, @thm:adj-universal-arrows gereğince $G$'nin bir sol eşleniği vardır.
+:::
+
+::: lean thm:aft-general
 :::
 
 Bu teoreme **genel eşlenik funktör teoremi** (general adjoint functor theorem) denir. İspat, $F(X)$'i bir çözüm kümesinin nesnelerinin çarpımındaki bir eşitleyici olarak kurar. @fig:aft-general içindeki resim adımları gösterir ve onları her adımın görülebildiği bir durumda çalıştırır.

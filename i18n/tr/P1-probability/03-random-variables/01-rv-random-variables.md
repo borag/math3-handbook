@@ -1,7 +1,7 @@
 ---
 title: Rastgele değişkenler
 source: content/P1-probability/03-random-variables/01-rv-random-variables.md
-source_hash: "35d03054"
+source_hash: "f40f4edd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ $X^{-1}(B) = \{\omega \in \Omega : X(\omega) \in B\}$ kümesini $\{X \in B\}$ di
 $(\Omega, \mathcal{F})$ bir ölçülebilir uzay olsun. Her Borel kümesi $B \in \mathcal{B}(\mathbb{R})$ için $X^{-1}(B) \in \mathcal{F}$ ise $X : \Omega \to \mathbb{R}$ fonksiyonuna **ölçülebilir fonksiyon** (measurable function) denir.
 :::
 
+::: lean def:rv-measurable-function
+:::
+
 ::: definition def:random-variable (Rastgele değişken)
 $(\Omega, \mathcal{F}, \mathbb{P})$ bir olasılık uzayı olsun. Ölçülebilir bir $X : \Omega \to \mathbb{R}$ fonksiyonuna **rastgele değişken** (random variable) denir. Yani her Borel kümesi $B$ için $\{X \in B\}$ bir olaydır ve $\mathbb{P}(X \in B)$ bir anlam taşır.
+:::
+
+::: lean def:random-variable
 :::
 
 Tanım bütün Borel kümeleri için bir koşul koyar ve bunlar çok sayıdadır. Sıradaki sonuç, $(-\infty, x]$ yarı doğrularının yeterli olduğunu gösterir. Bu yüzden “her $x$ için $\{X \le x\}$ bir olaydır” koşulu doğru koşuldur. Bu koşul, tam olarak $\mathbb{P}(X \le x)$ sayılarının var olmasını sağlayan koşuldur ve diğer bütün $\{X \in B\}$ olayları ondan çıkar.
@@ -69,6 +75,9 @@ Maksimum için, ancak ve ancak $X \le x$ ve $Y \le x$ ise $\max(X, Y) \le x$ olu
 Toplam için @exr:rv-halflines-other alıştırmasındaki $<$ koşulunu kullanırız. Şunu iddia ediyoruz:
 $$ \{X + Y < x\} = \bigcup_{q \in \mathbb{Q}} \big(\{X < q\} \cap \{Y < x - q\}\big) . $$
 $X(\omega) < q$ ve $Y(\omega) < x - q$ ise $X(\omega) + Y(\omega) < x$ olur. Tersine, $X(\omega) + Y(\omega) < x$ ise $X(\omega) < x - Y(\omega)$ olur ve bu iki sayı arasında bir rasyonel sayı $q$ vardır. O zaman $X(\omega) < q$ ve $Y(\omega) < x - q$. Birleşim sayılabilir $\mathbb{Q}$ kümesi üzerinden alındığı için bir olaydır.
+:::
+
+::: lean prop:rv-sums
 :::
 
 $XY$ ve $X^2$ gibi çarpımlar da rastgele değişkenlerdir (@exr:rv-products). Her sürekli ya da monoton $g$ fonksiyonu için $g(X)$ de öyledir (@sec:rv-transformations). Uygulamada, olağan işlemlerle yazabileceğiniz rastgele değişkenlerin her fonksiyonu bir rastgele değişkendir.

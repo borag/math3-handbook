@@ -1,7 +1,7 @@
 ---
 title: Cayley teoremi yeniden
 source: content/F6-category-theory/04-yoneda/01-yon-cayley.md
-source_hash: "9f59478c"
+source_hash: "971f31ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \sigma(k) = \sigma(\rho_k(1)) = \rho_k(\sigma(1)) = g k = \lambda_g(k) . $$
 Böylece $\sigma = \lambda_g$ olur ve $g$, $\sigma$ tarafından $\sigma(1)$ olarak belirlenir. Cayley teoremiyle birlikte, $g \mapsto \lambda_g$, $G$'den bu birebir örten fonksiyonlar grubunun üzerine bir izomorfizmadır.
 :::
 
+::: lean thm:yon-cayley
+:::
+
 İspat, $\sigma$'yı tek bir değerden, $\sigma(1)$'den bulur, çünkü sağ çarpmalar $1$'i her elemana taşır. Bu adım Yoneda lemmasının kalbidir.
 
 ## Kısmi sıralı kümeler
@@ -36,6 +39,9 @@ $P$ bir kısmi sıralı küme olsun. Her $x, x' \in P$ için ancak ve ancak $\ma
 
 ::: proof
 $x \le x'$ olsun. $y \le x$ ise geçişkenlikle $y \le x'$ olur, yani $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$. Tersine, $x \le x$ olduğundan $x \in \mathord{\downarrow} x$ olur, bu yüzden $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$ ise $x \le x'$ çıkar. Fonksiyon birebirdir, çünkü $\mathord{\downarrow} x = \mathord{\downarrow} x'$ ise $x \le x'$ ve $x' \le x$ olur, dolayısıyla $x = x'$.
+:::
+
+::: lean prop:yon-down-sets
 :::
 
 @fig:yon-down-sets, $12$'nin bölenlerini bölünebilirlik ile sıralanmış olarak gösterir (@ex:cat-divisors). Bu kısmi sıralı kümenin $10$ aşağı kümesi vardır. Bunların altısı $\mathord{\downarrow} x$ biçimindedir, diğer dördü, örneğin $\{1, 2, 3\}$, bu biçimde değildir.

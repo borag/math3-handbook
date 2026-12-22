@@ -1,7 +1,7 @@
 ---
 title: Jensen eşitsizliği
 source: content/P1-probability/04-expectation/07-exp-jensen.md
-source_hash: "efb78c13"
+source_hash: "9973f4da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \varphi\big(\mathbb{E}[X]\big) \le \mathbb{E}\big[\varphi(X)\big] . $$
 Şimdi $m$ noktası için @lem:exp-supporting-line lemmasındaki $c$ sayısını alın. Her sonuçta $\varphi(X) \ge \varphi(m) + c(X - m)$ olur. İki taraf da integrallenebilirdir, bu yüzden monotonluk ve doğrusallık (@thm:linearity-expectation) şunu verir:
 $$ \mathbb{E}[\varphi(X)] \ge \varphi(m) + c \, (\mathbb{E}[X] - m) = \varphi(m) . $$
 İçbükey bir $\varphi$ için bunu dışbükey $-\varphi$ fonksiyonuna uygulayın.
+:::
+
+::: lean thm:jensen
 :::
 
 @fig:exp-jensen ispatı gösteriyor. Ortalamadaki destek doğrusu grafiğin altında kalır. $\varphi(X)$'in ortalaması, doğrunun ortalamasından küçük değildir. Doğrunun ortalaması da doğrunun $\mathbb{E}[X]$ noktasındaki değeridir, yani $\varphi(\mathbb{E}[X])$.

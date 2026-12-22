@@ -1,7 +1,7 @@
 ---
 title: σ-cebirler ve Kolmogorov aksiyomları
 source: content/P1-probability/01-probability-spaces/03-ps-axioms.md
-source_hash: "92fc11e9"
+source_hash: "05539d4d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\Omega$ bir küme olsun. $\Omega$'nın alt kümelerinden oluşan bir $\mathcal{
 3. $A_1, A_2, A_3, \ldots \in \mathcal{F}$ ise $\bigcup_{n=1}^{\infty} A_n \in \mathcal{F}$.
 
 O zaman $(\Omega, \mathcal{F})$ ikilisine **ölçülebilir uzay** (measurable space) denir.
+:::
+
+::: lean def:sigma-algebra
 :::
 
 σ (sigma) harfi, birleşim için eski bir sözcük olan “toplam” (sum) sözcüğünü simgeler ve 3. kuralın sayılabilir çoklukta küme hakkında olduğunu hatırlatır. Bir σ-cebir, ihtiyaç duyduğumuz diğer işlemler altında da kapalıdır. Sonraki önerme bunu gösterir.
@@ -62,6 +65,9 @@ $\mathcal{C}$, $\Omega$'nın alt kümelerinden oluşan bir aile olsun. $\mathcal
 $\mathcal{C}$'yi içeren en az bir σ-cebir vardır, yani $\mathcal{P}(\Omega)$. Dolayısıyla kesişim, boş olmayan bir ailenin üzerinden alınır. Kesişime $\mathcal{G}$ diyelim: bir küme, $\mathcal{C} \subseteq \mathcal{F}$ olan her $\sigma$-cebir $\mathcal{F}$ içindeyse $\mathcal{G}$ içindedir. Böyle her $\mathcal{F}$, $\Omega$'yı içerir, bu yüzden $\Omega \in \mathcal{G}$ olur. $A \in \mathcal{G}$ ise $A$, böyle her $\mathcal{F}$ içindedir, dolayısıyla $A^c$ de hepsinin içindedir ve $A^c \in \mathcal{G}$ olur. Sayılabilir birleşimler de aynı biçimde çalışır. Yani $\mathcal{G}$ bir σ-cebirdir. Böyle her $\mathcal{F}$, $\mathcal{C}$'yi içerir, bu yüzden $\mathcal{G}$ de $\mathcal{C}$'yi içerir. Kesişimin tanımına göre, böyle her $\mathcal{F}$ için $\mathcal{G} \subseteq \mathcal{F}$ olur.
 :::
 
+::: lean prop:ps-generated
+:::
+
 ::: example ex:ps-generated-two (İki olayın σ-cebiri)
 $A$ ve $B$, $\Omega$'nın genel konumda iki alt kümesi olsun. Bunlar $\Omega$'yı dört parçaya, yani $A \cap B$, $A \cap B^c$, $A^c \cap B$ ve $A^c \cap B^c$ atomlarına ayırır; bunu @fig:ps-sigma-algebra (a) gösterir. @prop:ps-sigma-closed gereğince her atom $\sigma(\{A, B\})$ içindedir. Atomların her birleşimi de onun içindedir. Atomların her seçimi için bir tane olmak üzere böyle $2^4 = 16$ birleşim vardır ve (b) paneli hepsini gösterir. Bu 16 küme tümleyen ve birleşim altında kapalıdır: atomların bir birleşiminin tümleyeni, öteki atomların birleşimidir. Yani $\sigma(\{A, B\})$'nin tam 16 üyesi vardır. @exr:ps-generated-partition, $k$ atomu aynı biçimde ele alır.
 :::
@@ -78,6 +84,9 @@ $\mathbb{R}$ üzerinde en çok kullanılan σ-cebir aralıklar tarafından üret
 $(\Omega, \mathcal{F})$ bir ölçülebilir uzay olsun. $\mathcal{F}$'nin her üyesine bir **olay** (event) denir.
 :::
 
+::: lean def:event-general
+:::
+
 Yani olay, $\Omega$'nın keyfî bir alt kümesi değildir. Modelin ölçebildiği bir alt kümedir. Sonlu bir modelde $\mathcal{F} = \mathcal{P}(\Omega)$ alırız ve ayrık matematik dersindeki gibi her alt küme bir olaydır.
 
 ::: definition def:probability-space (Olasılık uzayı)
@@ -88,6 +97,9 @@ $(\Omega, \mathcal{F})$ bir ölçülebilir uzay olsun. $(\Omega, \mathcal{F})$ �
 $$ \mathbb{P}\left(\bigcup_{n=1}^{\infty} A_n\right) = \sum_{n=1}^{\infty} \mathbb{P}(A_n) . $$
 
 O zaman $(\Omega, \mathcal{F}, \mathbb{P})$ üçlüsüne **olasılık uzayı** (probability space) denir.
+:::
+
+::: lean def:probability-space
 :::
 
 İkişerli ayrık, her $i \ne j$ için $A_i \cap A_j = \varnothing$ demektir. $\mathbb{P}$'nin değerleri $[0, 1]$ içinde olduğundan sağdaki [[series]] negatif olmayan terimlerden oluşur. Aşağıda göreceğimiz gibi kısmi toplamları 1 ile sınırlıdır, bu yüzden @prop:ser-nonneg-bounded gereğince yakınsar. Toplamı kümelerin sırasına bağlı değildir (@prop:ser-rearrange-absolute). Bu, birleşimin sıraya bağlı olmamasıyla uyumludur.
@@ -104,6 +116,9 @@ $c = \mathbb{P}(\varnothing)$ olsun. $\varnothing, \varnothing, \varnothing, \ld
 Sonlu sayıda küme için $k > n$ iken $A_k = \varnothing$ alın. $A_1, A_2, \ldots$ dizisi ikişerli ayrıktır ve birleşimi $A_1 \cup \cdots \cup A_n$'dir. Sayılabilir toplamsallık $\mathbb{P}(A_1) + \cdots + \mathbb{P}(A_n) + 0 + 0 + \cdots$ toplamını verir. Bu da sonlu toplamdır.
 :::
 
+::: lean prop:ps-finite-additivity
+:::
+
 Şimdi ayrık matematik dersindeki sonlu modelin yeni çerçeveye uyduğunu kontrol edebiliriz.
 
 ::: proposition prop:finite-space-is-probability-space (Sonlu uzaylar olasılık uzaylarıdır)
@@ -116,6 +131,9 @@ $\Omega$ sonlu bir küme olsun ve $p : \Omega \to [0, \infty)$, $\sum_{\omega \i
 Sayılabilir toplamsallık için $A_1, A_2, \ldots$, birleşimi $A$ olan ikişerli ayrık alt kümeler olsun. $\Omega$ sonlu ve kümeler ayrık olduğundan, bunlardan yalnızca sonlu sayıda tanesi boş değildir. Bunlar $A_1, \ldots, A_m$ arasında olsun. O zaman $A = A_1 \cup \cdots \cup A_m$ olur ve $A$'nın her sonucu tek bir $A_k$ içindedir. Böylece $A$ üzerindeki toplam parçalanır:
 $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) = \sum_{k=1}^{m} \sum_{\omega \in A_k} p(\omega) = \sum_{k=1}^{m} \mathbb{P}(A_k) . $$
 $k > m$ olan terimler $\mathbb{P}(\varnothing) = 0$'dır, bu yüzden sayılabilir toplam aynı sonlu toplamdır.
+:::
+
+::: lean prop:finite-space-is-probability-space
 :::
 
 ::: example ex:ps-two-dice-space (Olasılık uzayı olarak iki zar)

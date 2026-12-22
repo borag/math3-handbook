@@ -1,7 +1,7 @@
 ---
 title: "Ultrafiltre monadı"
 source: content/F6-category-theory/08-monads/06-mnd-ultrafilter.md
-source_hash: "d39fe42b"
+source_hash: "64bf678b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $X$ bir kompakt Hausdorff uzayı olsun. O zaman $(X, \lim)$, ultrafiltre monadı
 $\mathfrak{U}$, $\beta X$ üzerinde bir ultrafiltre olsun ve $y = a(\beta a(\mathfrak{U}))$ olsun. $V$, $y \in V$ olan bir açık küme olsun. $\beta a(\mathfrak{U})$, $y$'ye yakınsadığından $a^{-1}(V) = \{\mathcal{F} : \lim \mathcal{F} \in V\}$ kümesi $\mathfrak{U}$'nun içindedir. $\lim \mathcal{F} \in V$ ise $V$ açık olduğundan $V \in \mathcal{F}$ olur. Demek ki $a^{-1}(V) \subseteq \widehat{V}$ ve $\widehat{V} \in \mathfrak{U}$ olur. Bu, $V \in \mu_X(\mathfrak{U})$ demektir. Demek ki $\mu_X(\mathfrak{U})$, $y$'ye yakınsar ve limitlerin tekliği gereğince $a(\mu_X(\mathfrak{U})) = y$ olur. Bu, birleşme yasasıdır.
 
 $f \colon X \to Y$ sürekli olsun. $\mathcal{U}$, $x$'e yakınsıyorsa $f(\mathcal{U})$, $f(x)$'e yakınsar (@thm:fil-closure-filters). Demek ki $f(\lim \mathcal{U}) = \lim \beta f(\mathcal{U})$ olur ve bu, $f$'nin bir cebir morfizması olduğunu söyler.
+:::
+
+::: lean thm:mnd-manes
 :::
 
 Üç örnek verelim.

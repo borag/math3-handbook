@@ -1,7 +1,7 @@
 ---
 title: Koruma ve yaratma
 source: content/F6-category-theory/05-limits/06-lim-preservation.md
-source_hash: "57e7d48d"
+source_hash: "a845bace"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $F \colon \mathcal{C} \to \mathcal{E}$ bir funktör ve $D \colon J \to \mathcal{
 Kolimitleri korumak, yansıtmak ve yaratmak düal özelliklerdir.
 :::
 
+::: lean def:lim-preserves
+:::
+
 İki olgu bu özellikleri kullanmayı kolaylaştırır. Birincisi, bir $m \colon T \to L$ koni izomorfizmasıyla bir $(L, p)$ limitine izomorf olan bir $(T, t)$ konisi kendisi de bir limittir. Bir $(S, s)$ konisi $L$ üzerinden tek bir $h$ ile çarpanlanır, bu yüzden $T$ üzerinden $m^{-1} \circ h$ ile çarpanlanır, başka bir morfizmayla çarpanlanmaz. İkincisi, @thm:lim-unique gereğince bir funktör, $D$'nin bir limitini bir limite gönderir göndermez $D$'nin limitini korur.
 
 Yaratma, üç özelliğin en güçlüsüdür.
@@ -32,6 +35,9 @@ $F$, $D$'nin limitlerini yaratsın ve $F \circ D$'nin bir limiti olsun. O zaman 
 
 ::: proof
 $(M, q)$, $F \circ D$'nin bir limiti olsun. Tanım gereğince $D$ üzerinde, $(F(T), F t)$ konisi $(M, q)$'ya izomorf olan bir $(T, t)$ konisi vardır. Yukarıdaki ilk olgu gereğince $(F(T), F t)$, $F \circ D$'nin bir limitidir. $F$, $D$'nin limitlerini yansıttığı için $(T, t)$, $D$'nin bir limitidir. $F$ bu limiti bir limite gönderdiği için $D$'nin limitini korur.
+:::
+
+::: lean lem:lim-creates-preserves
 :::
 
 ## Hom-funktörleri
@@ -48,6 +54,9 @@ izomorfizması vardır ve bu, $h \mapsto (p_i \circ h)_i$ fonksiyonuyla verilir.
 $(L, p)$, $D \colon J \to \mathcal{C}$'nin bir limiti olsun. @prop:lim-set gereğince $i \mapsto \operatorname{Hom}(X, D(i))$ diyagramının bir limiti, uyumlu ailelerin $K$ kümesidir: yani her $u \colon i \to j$ için $h_i \colon X \to D(i)$ ve $D(u) \circ h_i = h_j$ olan $(h_i)$ aileleri. Böyle bir aile, $D$ üzerinde tepe nesnesi $X$ olan bir konidir. @def:lim-limit gereğince bu aile tek bir $h \colon X \to L$ için $(p_i \circ h)_i$ biçimindedir. Yani $h \mapsto (p_i \circ h)_i$ fonksiyonu, $\operatorname{Hom}(X, L)$'den $K$'ya birebir örten bir fonksiyondur.
 
 Bu birebir örten fonksiyon bir koni izomorfizmasıdır: $\operatorname{Hom}(X, p)$ konisinin görüntüsünün bacakları $h \mapsto p_i \circ h$ fonksiyonlarıdır ve bunlar, bu fonksiyondan sonra $K$'nın izdüşümleridir. Dolayısıyla bu kısmın ilk olgusu gereğince bu bacaklarla $\operatorname{Hom}(X, L)$ bir limittir.
+:::
+
+::: lean thm:lim-hom-preserves
 :::
 
 Teorem, bir limite giden bir morfizmanın, parçalara giden morfizmaların uyumlu bir ailesi olduğunu söyler. Üç durum tanıdıktır.
@@ -72,6 +81,9 @@ $D \colon J \to \mathsf{Grp}$, $J$ küçük olan bir diyagram olsun ve $(M, q)$,
 Yansıtma için $(T, t)$, görüntüsü $\mathsf{Set}$ içinde bir limit olan, $\mathsf{Grp}$ içindeki bir koni olsun. Her $i$ için $t_i(a) = t_i(b)$ olan $a, b \in T$ elemanları eşittir. Gerçekten, bir noktalı kümeden $a$'ya ve $b$'ye giden fonksiyonlar $U \circ D$ üzerindeki aynı koniyi çarpanlar ve bir koni bir limit üzerinden yalnızca tek bir biçimde çarpanlanır. $(S, s)$ bir grup konisi olsun. $t_i \circ h = s_i$ olan tek bir $h \colon S \to T$ fonksiyonu vardır. $x, y \in S$ için
 $$ t_i(h(xy)) = s_i(xy) = s_i(x) s_i(y) = t_i(h(x)) \, t_i(h(y)) = t_i(h(x) h(y)) $$
 eşitliği bütün $i$ için geçerlidir, dolayısıyla $h(xy) = h(x) h(y)$ olur. Yani $h$ bir homomorfizmadır ve koniyi çarpanlayan tek homomorfizmadır, çünkü kümeler arasındaki tek fonksiyondur.
+:::
+
+::: lean prop:lim-grp-creates
 :::
 
 Aynı ispat, $\mathsf{Ab}$, $\mathsf{Ring}$, $\mathsf{CRing}$ ve $\mathsf{Mod}_R$'den $\mathsf{Set}$'e giden unutkan funktörlerin limitleri yarattığını gösterir. @lem:lim-creates-preserves gereğince bu kategorilerin bütün limitleri vardır, çünkü $\mathsf{Set}$'in vardır. Unutkan funktörler kolimitleri korumaz.
@@ -110,6 +122,9 @@ $$ p_{i, Y} \circ L(f) \circ m_X = D(i)(f) \circ t_{i, X} = t_{i, Y} \circ T(f) 
 İkisi de $D_Y$ üzerindeki aynı koniyi çarpanlar, dolayısıyla eşittirler ve $m$ doğaldır. Her bileşen tek olduğu için $m$, tek koni morfizmasıdır.
 :::
 
+::: lean thm:lim-pointwise
+:::
+
 Düal önerme kolimitleri her nesnede hesaplar, dolayısıyla $[\mathcal{C}, \mathsf{Set}]$ hem tam hem kotamdır. Üç örnek aşağıdadır.
 
 1. *Etkiler.* $G$-kümeleri, $\mathsf{B}G \to \mathsf{Set}$ funktörleridir. İki $G$-kümesi $X$ ve $Y$'nin çarpımı, $g \cdot (x, y) = (g \cdot x, g \cdot y)$ ile $X \times Y$'dir. Koçarpım ayrık birleşimdir ve $G$ her parçaya etki eder.
@@ -125,6 +140,9 @@ $$ \lim_{i} \lim_{j} D(i, j) \cong \lim_{(i, j)} D(i, j) \cong \lim_{j} \lim_{i}
 
 ::: proof
 $i \mapsto \lim_j D(i, j)$ diyagramı üzerinde tepe nesnesi $T$ olan bir koni, $i$ bakımından uyumlu olan $T \to \lim_j D(i, j)$ morfizmaları ailesidir. @def:lim-limit gereğince bu morfizmaların her biri, $j$ bakımından uyumlu bir $T \to D(i, j)$ ailesidir. Dolayısıyla koni, $I$ ve $J$'nin morfizmalarıyla uyumlu bir $t_{ij} \colon T \to D(i, j)$ ailesidir. Bunlar $I \times J$'nin morfizmalarını üretir, dolayısıyla bu, $D$ üzerinde bir konidir. Bu karşılık gelme $T$ bakımından doğaldır, dolayısıyla iki limit aynı $\operatorname{Cone}(-, D)$ ön demetini temsil eder ve @prop:lim-representation ile @thm:yon-unique gereğince izomorftur. İkinci izomorfizma simetriden çıkar.
+:::
+
+::: lean cor:lim-commute
 :::
 
 Örneğin $(X \times Y) \times Z \cong X \times (Y \times Z)$, çünkü ikisi de üç nesne üzerindeki ayrık diyagramın limitidir. $\mathsf{Grp}$ içinde $f \times f' \colon A \times A' \to B \times B'$ homomorfizmasının çekirdeği $\ker f \times \ker f'$'dir, çünkü bir çekirdek bir eşitleyicidir ve eşitleyiciler çarpımlarla yer değiştirir. Limitler genel olarak kolimitlerle yer değiştirmez. @sec:lim-filtered kısmı yer değiştirdikleri bir durum bulur.

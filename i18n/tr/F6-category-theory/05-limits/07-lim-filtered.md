@@ -1,7 +1,7 @@
 ---
 title: Filtreli kolimitler
 source: content/F6-category-theory/05-limits/07-lim-filtered.md
-source_hash: "d84d3507"
+source_hash: "e99950cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Aşağıdaki üç koşul sağlandığında $J$ kategorisine **filtreli kategori*
 3. $u, v \colon i \to j$ paralel morfizmaları için $w \circ u = w \circ v$ olacak şekilde bir $w \colon j \to k$ morfizması vardır.
 
 $J$ küçük ve filtreli olmak üzere bir $D \colon J \to \mathcal{C}$ diyagramının kolimitine **filtreli kolimit** (filtered colimit) denir.
+:::
+
+::: lean def:lim-filtered
 :::
 
 Üç tür kategori filtrelidir.
@@ -43,6 +46,9 @@ Yine koşul 2 gereğince, bütün $j_e$ nesnelerinden bir $j_1$ nesnesine $b_e \
 $$ w \circ a_{k'} \circ F(e) = c \circ b_e \circ w_e \circ a_{k'} \circ F(e) = c \circ b_e \circ w_e \circ a_k = w \circ a_k . $$
 :::
 
+::: lean lem:lim-finite-cocone
+:::
+
 ## Kümelerin filtreli kolimitleri
 
 @prop:lim-set önermesindeki kolimitte $\sim$ bağıntısı üretilen bir bağıntıdır ve iki eleman uzun bir adım zinciriyle eşit olabilir. Filtreli bir biçim için tek adım yeter.
@@ -59,6 +65,9 @@ yani $(i, x) \approx (l, z)$.
 $\approx$ bağıntısı $\sim$'nın üreteç çiftlerini içerir: $u \colon i \to j$ için $u$ ve $1_j$ alınır. $(i, x) \approx (j, y)$ ise ($u$ ve $v$ ile) $(i, x) \sim (k, D(u)(x)) = (k, D(v)(y)) \sim (j, y)$ olur. Yani $\approx$, üreteç çiftlerini içeren en küçük denklik bağıntısıdır ve bu $\sim$'dır.
 
 Son iddia için, $s_i(x) = s_i(x')$ olsun; $D(u)(x) = D(v)(x')$ olacak şekilde $u, v \colon i \to k$ vardır. Koşul 3, $c \circ u = c \circ v$ olan bir $c$ verir ve $w = c \circ u$ işe yarar. Karşıt yön $\approx$ tanımından açıktır.
+:::
+
+::: lean prop:lim-filtered-set
 :::
 
 @fig:lim-filtered içindeki resim, birleşimi $\mathbb{Q}$ olan bir grup zincirinin ilk satırlarını çizer.
@@ -90,6 +99,9 @@ $$ D(j^\ast, e)(z_k) = D(b, k')(D(j, e)(y_k)) = D(b, k')(y_{k'}) = z_{k'} , $$
 olur ve $z = (z_k)$, $D(j^\ast, -)$'nin uyumlu bir ailesidir. Görüntüsü $\varphi([j^\ast, z]) = ([j^\ast, z_k])_k = (c_k)$'dir.
 
 *Birebir.* $[j, x]$ ve $[j', x']$ aynı görüntüye sahip olsun. Koşul 2 gereğince ikisini de tek bir nesneye taşıyabiliriz, yani $j = j'$ olsun. Her $k$ nesnesi için $C(k)$ içinde $[j, x_k] = [j, x'_k]$ olur, dolayısıyla $D(w_k, k)(x_k) = D(w_k, k)(x'_k)$ olan bir $w_k \colon j \to m_k$ vardır. @lem:lim-finite-cocone gereğince $w_k$'lerin sonlu diyagramının bir kokonisi ve her $w_k$'den geçen bir $b \colon j \to m$ morfizması vardır. O zaman bütün $k$ için $D(b, k)(x_k) = D(b, k)(x'_k)$ olur. Yani $x$'in ve $x'$'nin $\lim_k D(m, k)$ içindeki görüntüleri eşittir ve $[j, x] = [j, x']$ olur.
+:::
+
+::: lean thm:lim-filtered-commute
 :::
 
 İki varsayım da gereklidir. İki örnek bunu gösterir, üçüncüsü teoremin iş başında olduğunu gösterir.

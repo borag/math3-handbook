@@ -1,7 +1,7 @@
 ---
 title: Düzgün dağılım
 source: content/P1-probability/06-continuous-distributions/01-cl-uniform.md
-source_hash: "af81f25b"
+source_hash: "9a6ac4cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bölüm 1, bir aralık üzerindeki düzgün olasılığı bir olasılık uzayı 
 $a < b$ gerçek sayılar olsun. Bir $X$ rastgele değişkeninin yoğunluğu aşağıdaki fonksiyonsa $X$'in $[a, b]$ üzerinde **düzgün dağılım**ı (uniform distribution) vardır denir:
 $$ f(x) = \begin{cases} \dfrac{1}{b - a} , & a \le x \le b , \\[1ex] 0 , & \text{aksi hâlde.} \end{cases} $$
 Bunu $X \sim \operatorname{Unif}(a, b)$ diye yazarız.
+:::
+
+::: lean def:uniform-law
 :::
 
 Yoğunluk $[a, b]$ üzerinde sabittir ve integrali $(b - a) \cdot \frac{1}{b - a} = 1$ olur. Bir yoğunluğun tek tek noktalardaki değerleri hiçbir olasılığı değiştirmez (@prop:rv-density-facts). Bu yüzden açık $(a, b)$ aralığı aynı dağılımı verir ve iki durumu ayırmayız. Yoğunluğu integre etmek dağılım fonksiyonunu verir:

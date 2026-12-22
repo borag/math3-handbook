@@ -1,7 +1,7 @@
 ---
 title: Tekliği, bileşkeyi ve limitler
 source: content/F6-category-theory/06-adjunctions/05-adj-preserves.md
-source_hash: "176f21ca"
+source_hash: "a4352ddb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ G(\theta_{X'} \circ F(u)) \circ \eta_X = G(\theta_{X'}) \circ \eta_{X'} \circ
 $F'(u) \circ \theta_X$ ve $\theta_{X'} \circ F(u)$ ikisi de $G(h) \circ \eta_X = \eta'_{X'} \circ u$ koşulunu sağlayan $h \colon F(X) \to F'(X')$ morfizmalarıdır, bu yüzden eşittirler. Sağ eşlenikler için olan ifade, $F$'den $Y$ nesnelerine giden evrensel oklarla kurulan düal ifadedir.
 :::
 
+::: lean thm:adj-unique
+:::
+
 Bu yüzden bir funktörün sol eşleniğinden söz edebiliriz. Bir sol eşleniğin her tanımı, birimleri koruyan tek bir izomorfizma farkıyla aynı nesneyi verir. Örneğin $S$ üzerinde serbest bir Abel grubu $\mathbb{Z}^{(S)}$ olarak, serbest grubun komütatör alt grubuna göre bölüm grubu olarak ya da $S$ üzerinde serbest $\mathbb{Z}$-modül olarak kurulabilir. Bu üç kurulumun her birinin aynı unutkan funktörün bir sol eşleniği olduğu bilindiğinde, @thm:adj-unique bunların hiçbir hesap yapmadan örtüştüğünü söyler.
 
 ## Eşlenikliklerin bileşkesi
@@ -36,6 +39,9 @@ $$ \mathcal{E}(F'(F(X)), Z) \xrightarrow{\ \varphi'\ } \mathcal{D}(F(X), G'(Z)) 
 İki birebir örten fonksiyonun bileşkesi birebir örtendir. $u \colon X_1 \to X$, $h \colon F'(F(X)) \to Z$ ve $k \colon Z \to Z_1$ için, $\varphi'$ ile ilgili @eq:adj-natural eşitliği, $u$ yerine $F(u)$ konularak, $\varphi'(k \circ h \circ F'(F(u))) = G'(k) \circ \varphi'(h) \circ F(u)$ verir. Sonra $\varphi$ ile ilgili @eq:adj-natural eşitliği, $k$ yerine $G'(k)$ konularak şunu verir:
 $$ \varphi(\varphi'(k \circ h \circ F'(F(u)))) = G(G'(k)) \circ \varphi(\varphi'(h)) \circ u , $$
 bu da bileşke için @eq:adj-natural eşitliğidir.
+:::
+
+::: lean prop:adj-compose
 :::
 
 Üç örnek, @prop:adj-compose önermesi ile @thm:adj-unique teoreminin birlikte nasıl işlediğini gösterir.
@@ -54,6 +60,9 @@ $F \dashv G$ bir eşleniklik olsun ve $G \colon \mathcal{D} \to \mathcal{C}$ ols
 $D \colon J \to \mathcal{D}$, limiti $(L, p)$ olan bir diyagram olsun. $G$ bir funktör olduğundan $(G(L), G p)$, $G \circ D$ üzerinde bir koni olur. $(T, t)$, $G \circ D$ üzerinde bir koni olsun ve $t_i \colon T \to G(D(i))$ olsun. $J$ içindeki $u \colon i \to j$ için @eq:adj-natural-inverse eşitliği şunu verir:
 $$ D(u) \circ \varphi^{-1}(t_i) = \varphi^{-1}(G(D(u)) \circ t_i) = \varphi^{-1}(t_j) , $$
 dolayısıyla $\varphi^{-1}(t_i) \colon F(T) \to D(i)$ devrikleri $D$ üzerinde bir koni oluşturur. $v \colon T \to G(L)$ için @eq:adj-natural-inverse eşitliği $\varphi^{-1}(G(p_i) \circ v) = p_i \circ \varphi^{-1}(v)$ verir. $\varphi^{-1}$ birebir olduğundan, $G(p_i) \circ v = t_i$ eşitliği ancak ve ancak $p_i \circ \varphi^{-1}(v) = \varphi^{-1}(t_i)$ ise geçerlidir. @def:lim-limit gereğince, bütün $i$ için $p_i \circ m = \varphi^{-1}(t_i)$ olacak şekilde tek bir $m \colon F(T) \to L$ vardır. Böylece $v = \varphi(m)$, bütün $i$ için $G(p_i) \circ v = t_i$ koşulunu sağlayan tek morfizmadır ve $(G(L), G p)$, $G \circ D$'nin bir limitidir. $F$ için olan ifade düal ifadedir.
+:::
+
+::: lean thm:adj-preserves-limits
 :::
 
 @fig:adj-preserves içindeki resim ispatı, $X$'te doğal olan birebir örten fonksiyonlardan oluşan bir zincir olarak yazar. Birinci ve üçüncü fonksiyon eşleniklikten, ikincisi ise @prop:lim-representation içindeki gibi limitten gelir.

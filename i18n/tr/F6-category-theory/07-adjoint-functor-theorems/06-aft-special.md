@@ -1,7 +1,7 @@
 ---
 title: Özel eşlenik funktör teoremi
 source: content/F6-category-theory/07-adjoint-functor-theorems/06-aft-special.md
-source_hash: "6946171e"
+source_hash: "15431222"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:aft-subobject (Alt nesne)
 $X$, bir $\mathcal{C}$ kategorisinin nesnesi olsun. Bir $u \colon A \to A'$ izomorfizması için $m = m' \circ u$ ise $m \colon A \to X$ ve $m' \colon A' \to X$ [[monomorphism|monomorfizmaları]] denktir. $X$'e giden monomorfizmaların bir denklik sınıfına **alt nesne** (subobject) denir; böyle bir sınıf $X$'in bir alt nesnesidir. $X$'in alt nesnelerini $\operatorname{Sub}(X)$ ile yazarız ve bir $u$ morfizması için $m = m' \circ u$ ise $[m] \le [m']$ yazarız.
+:::
+
+::: lean def:aft-subobject
 :::
 
 $m = m' \circ u$ eşitliğindeki $u$ morfizması tektir, çünkü $m'$ bir monomorfizmadır. $u$ ayrıca bir monomorfizmadır, çünkü $m$ bir monomorfizmadır. $[m] \le [m']$ ve $[m'] \le [m]$ ise $m = m' \circ u$ ve $m' = m \circ u'$ olur. Bu durumda $m \circ u' \circ u = m$ ve $u' \circ u = 1$ elde edilir, aynı biçimde $u \circ u' = 1$ olur. Böylece $\le$, $\operatorname{Sub}(X)$ üzerinde bir kısmi sıralamadır. Dört örnek verelim.
@@ -31,12 +34,18 @@ Bir denklik sınıfı öz sınıf olabilir, çünkü $A$ yerine onunla izomorf h
 Her $X$ nesnesi için, $X$'e giden ve $X$'in her alt nesnesinden bir üye içeren bir monomorfizmalar kümesi varsa $\mathcal{C}$ kategorisine **iyi kuvvetli** (well-powered) denir.
 :::
 
+::: lean def:aft-well-powered
+:::
+
 Yukarıdaki dört kategori iyi kuvvetlidir: $X$'in alt kümeleri, $G$'nin alt grupları, bir topolojiyle donatılmış $X$ alt kümeleri ve $K$'nin kapalı alt kümeleri her biri bir küme oluşturur. Halkalar, modüller ve vektör uzayları kategorileri de öyledir. $\mathsf{Ord}^{\mathrm{op}}$ kategorisi ise değildir. Bir ön sıralamanın her morfizması monomorfizmadır ve izomorf ordinaller eşittir, bu yüzden $\mathsf{Ord}^{\mathrm{op}}$ içinde $\alpha$'nın alt nesneleri $\beta \ge \alpha$ ordinalleridir. Bunlar bir öz sınıf oluşturur.
 
 ## Koayırıcı kümeler
 
 ::: definition def:aft-coseparating (Koayırıcı küme)
 Birbirinden farklı her $f, g \colon X \to Y$ morfizma çifti için, $h \circ f \ne h \circ g$ olacak biçimde $q \in Q$ ve $h \colon Y \to q$ varsa, bir $\mathcal{C}$ kategorisinin nesnelerinden oluşan $Q$ kümesine **koayırıcı küme** (coseparating set) denir. $\{q\}$ bir koayırıcı küme ise $q$ nesnesine **koayırıcı** (coseparator) denir.
+:::
+
+::: lean def:aft-coseparating
 :::
 
 Üç örnek verelim.
@@ -81,6 +90,9 @@ $m \colon (A, a) \to (B, b)$ ve $m' \colon (A', a') \to (B, b)$, $(X \downarrow 
 $h \ne k \colon (A, a) \to (B, b)$ olsun. O zaman $\mathcal{D}$ içinde $h \ne k$ olur, dolayısıyla $t \circ h \ne t \circ k$ olacak biçimde $q \in Q$ ve $t \colon B \to q$ vardır. O zaman $t$ bir $(B, b) \to (q, G(t) \circ b)$ morfizmasıdır ve $(q, G(t) \circ b) \in Q'$ olur.
 :::
 
+::: lean lem:aft-comma-special
+:::
+
 ::: lemma lem:aft-special-initial (Koayırıcı kümeden başlangıç nesneleri)
 $\mathcal{A}$, bir $Q$ koayırıcı kümesi olan tam ve iyi kuvvetli bir kategori olsun. O zaman $\mathcal{A}$'nın bir başlangıç nesnesi vardır.
 :::
@@ -95,12 +107,18 @@ dolayısıyla $m$ bir monomorfizma olduğundan $e \circ v^{-1} \circ n_i = 1_M$ 
 Varlık için $Y$ bir nesne olsun. $J$, $q \in Q$ ve $h \colon Y \to q$ olan $(q, h)$ ikililerinin kümesi olsun. $j \colon Y \to \prod_{(q, h) \in J} q$ morfizmasının bileşenleri $h$ olsun ve $k \colon P \to \prod_{(q, h) \in J} q$ morfizmasının bileşenleri $\pi_q$ olsun. $j \circ a = j \circ b$ ise her $(q, h) \in J$ için $h \circ a = h \circ b$ olur, $Q$ koayırıcı olduğundan $a = b$ olur. Yani $j$ bir monomorfizmadır. $(V, v_1, v_2)$, $v_1 \colon V \to P$ ve $v_2 \colon V \to Y$ olmak üzere $k$ ile $j$'nin bir geri çekmesi olsun. @prop:lim-mono-pullback gereğince $v_1$ bir monomorfizmadır, dolayısıyla $[m] \le [v_1]$ olur ve bir $w$ için $m = v_1 \circ w$ olur. O zaman $v_2 \circ w$, $M$'den $Y$'ye giden bir morfizmadır, yani $Y$, $M$'den bir morfizma alır.
 :::
 
+::: lean lem:aft-special-initial
+:::
+
 ::: theorem thm:aft-special (Özel eşlenik funktör teoremi)
 $\mathcal{D}$, koayırıcı kümesi olan tam ve iyi kuvvetli bir kategori olsun ve $G \colon \mathcal{D} \to \mathcal{C}$ bir funktör olsun. O zaman $G$'nin bir sol eşleniği, ancak ve ancak $G$ limitleri koruyorsa vardır.
 :::
 
 ::: proof
 Bir sağ eşlenik limitleri korur (@thm:adj-preserves-limits). Tersine, $G$ limitleri korusun. $\mathcal{C}$'nin her $X$ nesnesi için $(X \downarrow G)$ kategorisi, @lem:aft-comma-special gereğince @lem:aft-special-initial lemmasının koşullarını sağlar. Dolayısıyla bir başlangıç nesnesi vardır ve @lem:aft-comma-initial gereğince $G$'nin bir sol eşleniği vardır.
+:::
+
+::: lean thm:aft-special
 :::
 
 Bu teoreme **özel eşlenik funktör teoremi** (special adjoint functor theorem) denir. İspatı $F(X)$'i, $P = \prod_{(q, f) \in Q'} q$ ve bileşenleri $f$ olan $p \colon X \to G(P)$ için, $(P, p)$'nin en küçük alt nesnesi olarak kurar. Üç örnek bunun ne verdiğini gösterir.

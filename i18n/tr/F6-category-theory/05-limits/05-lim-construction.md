@@ -1,7 +1,7 @@
 ---
 title: Çarpımlardan ve eşitleyicilerden limitler
 source: content/F6-category-theory/05-limits/05-lim-construction.md
-source_hash: "ca3f44b4"
+source_hash: "5951b882"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Diyagramların biçimleri, küçük kategoriler kadar çoktur. Ama bütün limit
 
 ::: definition def:lim-complete (Tam ve kotam kategori)
 $J$ küçük olmak üzere her $D \colon J \to \mathcal{C}$ diyagramının bir limiti varsa $\mathcal{C}$ kategorisine **tam kategori** (complete category) denir. Böyle her diyagramın bir kolimiti varsa $\mathcal{C}$'ye **kotam kategori** (cocomplete category) denir. Her sonlu diyagramın bir limiti varsa kategorinin sonlu limitleri vardır.
+:::
+
+::: lean def:lim-complete
 :::
 
 Biçim küçük olmalıdır ve ilgi çeken tam kategoriler büyüktür. Bölüm 7, bütün küçük limitlere sahip küçük bir kategorinin bir ön sıralama olduğunu gösterir.
@@ -37,6 +40,9 @@ $$ \pi_u \circ s \circ h = q_j = D(u) \circ q_i = \pi_u \circ t \circ h . $$
 Bir çarpıma giden aynı bileşenli iki morfizma eşittir, dolayısıyla $s \circ h = t \circ h$. O hâlde $e \circ m = h$ olan tek bir $m \colon T \to L$ vardır ve $p_i \circ m = \pi_i \circ h = q_i$ olur.
 
 Teklik için $m' \colon T \to L$ morfizması bütün $i$ için $p_i \circ m' = q_i$ sağlasın. O zaman $e \circ m'$ morfizmasının bileşenleri $q_i$'dir, yani $e \circ m' = h$. $e$ bir monomorfizma olduğundan $m' = m$. Sonlu bir diyagramda iki çarpım da sonludur ve bu, son iddiayı ispatlar.
+:::
+
+::: lean thm:lim-products-equalizers
 :::
 
 @fig:lim-construction içindeki resim iki paralel morfizmayı çizer.
@@ -77,6 +83,9 @@ $\mathsf{Top}$ kategorisi tam ve kotamdır. $D \colon J \to \mathsf{Top}$, $J$ k
 Kolimitler durumu, [[final-topology|varış topolojisi]] ile aynıdır. $S$'den çıkan bir fonksiyon, ancak ve ancak her $s_i$ ile bileşkesi sürekli ise süreklidir (G1, @thm:tmap-final-universal).
 :::
 
+::: lean thm:lim-top
+:::
+
 Bir çarpım için izdüşümlerin başlangıç topolojisi çarpım topolojisidir. Bir eşitleyici için alt uzay topolojisidir. Bir koeşitleyici için tek bir fonksiyonun varış topolojisi bölüm topolojisidir. Böylece @thm:lim-top teoremi, önceki kısımların kullandığı G1'deki üç evrensel özelliği içerir.
 
 Cebirsel kategoriler @thm:lim-products-equalizers teoreminden ve onun düalinden çıkar.
@@ -103,6 +112,9 @@ $P$, bir kategori olarak görülen bir kısmi sıralı küme olsun. Aşağıdaki
 Bir $D \colon J \to P$ diyagramı üzerinde tepe nesnesi $t$ olan bir koni, ancak ve ancak $t$, $\{D(i)\}$ değerler kümesinin bir alt sınırı ise vardır ve o zaman tektir. $t$'den $t'$'ye bir koni morfizması, ancak ve ancak $t \le t'$ ise vardır. Dolayısıyla $D$'nin bir limiti, değerler kümesinin en büyük alt sınırıdır. Her $A \subseteq P$ alt kümesi, $A$ üzerindeki ayrık diyagramın değerler kümesidir. Böylece madde 1 ile madde 2 denktir.
 
 Madde 2'yi varsayın. $A \subseteq P$ olsun ve $U$ onun üst sınırlarının kümesi olsun. $b$, $U$'nun en büyük alt sınırı olsun. Her $a \in A$, $U$'nun bir alt sınırıdır, dolayısıyla $a \le b$ ve $b$, $A$'nın bir üst sınırıdır. $A$'nın her $c$ üst sınırı $U$'dadır, dolayısıyla $b \le c$. Böylece $b$, $A$'nın en küçük üst sınırıdır ve madde 3 sağlanır. Madde 3, tanım gereğince madde 2'yi gerektirir. Kolimitler en küçük üst sınırlar olduğundan, düal argüman madde 3 ile madde 4'ün denk olduğunu gösterir.
+:::
+
+::: lean prop:lim-complete-lattice
 :::
 
 Bir kümenin alt kümeleri, içerme ile sıralandığında, sınırları kesişimler ve birleşimler olan bir tam kafes oluşturur. Bir uzayın açık kümeleri de bir tam kafes oluşturur ama onun en büyük alt sınırı kesişimin içidir, kesişimin kendisi değil. $\mathbb{R}$ kısmi sıralı kümesi tam değildir, çünkü $\mathbb{R}$'nin kendisinin en büyük alt sınırı yoktur. Genişletilmiş doğru $[-\infty, \infty]$ ise $\mathbb{R}$'nin [[least-upper-bound|en küçük üst sınır]] özelliği gereğince tamdır.

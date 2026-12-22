@@ -1,7 +1,7 @@
 ---
 title: Normal dağılım
 source: content/P1-probability/06-continuous-distributions/03-cl-normal.md
-source_hash: "d1d25304"
+source_hash: "e27dfa8f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\mu \in \mathbb{R}$ ve $\sigma > 0$ olsun. Bir $X$ rastgele değişkeninin yoğ
 $$ f(x) = \frac{1}{\sigma \sqrt{2\pi}} \exp\Big( -\frac{(x - \mu)^2}{2 \sigma^2} \Big) , \qquad x \in \mathbb{R} . $$ {#eq:cl-normal-density}
 Bunu $X \sim \mathcal{N}(\mu, \sigma^2)$ diye yazarız. $\mathcal{N}(0, 1)$ dağılımına **standart normal dağılım** (standard normal distribution) denir; yoğunluğu şudur:
 $$ \varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2} . $$
+:::
+
+::: lean def:normal-law
 :::
 
 Normal dağılıma Gauss dağılımı da denir. $Z$ harfi çoğu kez standart normal bir değişkenin yerine geçer. Analiz dersinde $\varphi$, has olmayan bir integralin örneği olarak karşımıza çıkmıştı (@ex:tech-normal-density).
@@ -61,6 +64,9 @@ $$ \int_{-b}^{b} z^2 \varphi(z) \, dz = \big[ -z \varphi(z) \big]_{-b}^{b} + \in
 $b \to \infty$ iken $b \varphi(b) \to 0$ olur, çünkü $b \ge 2$ için $b e^{-b^2/2} \le b e^{-b} \to 0$'dır (@prop:exp-dominates-polynomials). Son integral @thm:normal-density-integrates gereğince 1'e yakınsar. Böylece @thm:lotus gereğince $\mathbb{E}[Z^2] = 1$ ve $\operatorname{Var}(Z) = 1 - 0^2 = 1$ bulunur.
 :::
 
+::: lean prop:cl-standard-normal-moments
+:::
+
 Her normal dağılım, kaydırılmış ve uzatılmış bir standart normal dağılımdır.
 
 ::: theorem thm:normal-affine (Normal değişkenlerin afin dönüşümleri)
@@ -75,6 +81,9 @@ $$ f_Y(y) = \frac{1}{\lvert a \rvert \sigma \sqrt{2\pi}} \exp\Big( -\frac{\big( 
 Çünkü $\big( (y - b)/a - \mu \big)^2 = (y - b - a\mu)^2 / a^2$'dir. Bu, ortalaması $a\mu + b$ ve standart sapması $\lvert a \rvert \sigma$ olan @eq:cl-normal-density yoğunluğudur. İki özel durum $a = 1/\sigma$, $b = -\mu/\sigma$ ve $a = \sigma$, $b = \mu$ durumlarıdır.
 :::
 
+::: lean thm:normal-affine
+:::
+
 $X = \mu + \sigma Z$ alındığında, doğrusallık ve @prop:variance-formula gereğince $\mathbb{E}[X] = \mu$ ve $\operatorname{Var}(X) = \sigma^2$ bulunur. Demek ki $\mathcal{N}(\mu, \sigma^2)$ dağılımının parametreleri onun ortalaması ve varyansıdır, $\sigma$ da standart sapmasıdır.
 
 ## Dağılım fonksiyonu
@@ -82,6 +91,9 @@ $X = \mu + \sigma Z$ alındığında, doğrusallık ve @prop:variance-formula ge
 ::: definition def:standard-normal-cdf (Standart normal dağılım fonksiyonu)
 $\mathcal{N}(0, 1)$ dağılımının dağılım fonksiyonu şudur:
 $$ \Phi(x) = \int_{-\infty}^{x} \varphi(t) \, dt = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{x} e^{-t^2/2} \, dt , \qquad x \in \mathbb{R} . $$
+:::
+
+::: lean def:standard-normal-cdf
 :::
 
 $\varphi$ simetrik olduğundan $\Phi(0) = \frac12$ ve $\Phi(-x) = 1 - \Phi(x)$ olur. @thm:normal-affine gereğince her normal olasılık $\Phi$'nin bir değeridir: $X \sim \mathcal{N}(\mu, \sigma^2)$ ise şu eşitlik geçerlidir:

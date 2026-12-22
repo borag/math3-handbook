@@ -1,7 +1,7 @@
 ---
 title: Chernoff sınırları ve Hoeffding eşitsizliği
 source: content/P1-probability/10-laws-of-large-numbers/03-lln-exponential-bounds.md
-source_hash: "094525ff"
+source_hash: "f8c4ad20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ L'(h) = -p + q(h), \qquad L''(h) = q(h)\big(1 - q(h)\big), \qquad \text{burad
 Böylece $L'(0) = 0$ ve her $q \in [0, 1]$ için $q(1 - q) \le \frac14$ olduğundan $L''(h) \le \frac14$. Lagrange kalanlı Taylor teoremine (@thm:taylor-lagrange) göre, 0 ile $h$ arasında bir $\xi$ için $L(h) = L(0) + L'(0) h + \frac12 L''(\xi) h^2 \le \frac{h^2}{8}$. Dolayısıyla $\mathbb{E}[e^{tX}] \le e^{h^2/8} = e^{t^2 (b-a)^2/8}$.
 :::
 
+::: lean lem:lln-hoeffding-lemma
+:::
+
 ::: theorem thm:hoeffding (Hoeffding eşitsizliği)
 $X_1, \ldots, X_n$, $a_i \le X_i \le b_i$ olan bağımsız rastgele değişkenler olsun ve $S_n = X_1 + \cdots + X_n$ olsun. O zaman her $s > 0$ için,
 $$ \mathbb{P}\big(S_n - \mathbb{E}[S_n] \ge s\big) \le \exp\Big( -\frac{2 s^2}{\sum_{i=1}^n (b_i - a_i)^2} \Big) , $$
@@ -76,6 +79,9 @@ $$ \mathbb{E}\big[e^{t(S_n - \mathbb{E}[S_n])}\big] = \prod_{i=1}^n \mathbb{E}[e
 $c = \sum_i (b_i - a_i)^2$ yazalım. @thm:chernoff-bound ispatındaki gibi,
 $$ \mathbb{P}\big(S_n - \mathbb{E}[S_n] \ge s\big) \le e^{-ts} \, e^{t^2 c / 8} . $$
 $-ts + \frac{t^2 c}{8}$ üssü $t = \frac{4s}{c}$ noktasında en küçüktür ve orada $-\frac{2s^2}{c}$'ye eşittir. Alt kuyruk için bunu $-X_i$ değişkenlerine uygulayın. Ortalama için $s = n\varepsilon$ ve $c = n(b-a)^2$ alın ve iki kuyruğun sınırlarını toplayın.
+:::
+
+::: lean thm:hoeffding
 :::
 
 Adil bir para için $a = 0$, $b = 1$ ve $\varepsilon = 0.1$ ile $\mathbb{P}(S_n \ge 0.6\,n) \le e^{-0.02\,n}$ bulunur. Bu, @fig:lln-chernoff içindeki kesikli çizgidir; Chernoff sınırının biraz üstündedir ve aynı türden bir azalma gösterir.

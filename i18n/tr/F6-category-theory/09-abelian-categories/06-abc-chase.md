@@ -1,7 +1,7 @@
 ---
 title: "Diyagram takipleri"
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "97555792"
+source_hash: "fd03b931"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Burada iki satır da tamdır.
 Madde 1 için $x \in A_3$, $a_3(x) = 0$ eşitliğini sağlasın. O zaman $a_4(f_3(x)) = g_3(a_3(x)) = 0$ olur, dolayısıyla $a_4$ mono olduğundan $f_3(x) = 0$'dır. $A_3$'teki tamlık gereğince bir $y \in A_2$ için $x = f_2(y)$ olur. O zaman $g_2(a_2(y)) = a_3(f_2(y)) = 0$ olur, dolayısıyla $B_2$'deki tamlık gereğince bir $z' \in B_1$ için $a_2(y) = g_1(z')$ olur. $a_1$ epi olduğundan bir $z \in A_1$ için $z' = a_1(z)$ olur. O zaman $a_2(f_1(z)) = g_1(a_1(z)) = a_2(y)$ olur, dolayısıyla $a_2$ mono olduğundan $f_1(z) = y$'dir. Demek ki $x = f_2(f_1(z)) = 0$ olur ve $a_3$ monodur.
 
 Madde 2 düal takiptir ve @exr:abc-prove-five onu yürütür. Madde 3, madde 1 ve 2'den çıkar, çünkü modüllerin birebir örten bir homomorfizması bir izomorfizmadır.
+:::
+
+::: lean thm:abc-five
 :::
 
 @fig:abc-five içindeki resim, madde 1'deki takibin altı adımını gösterir.
@@ -62,6 +65,9 @@ $\delta$'yı tanımlamak için $z \in \ker c$ olsun. $p$ epi olduğundan bir $y 
 $\ker c$'deki tamlık: $y \in \ker b$ için $p(y)$'yi $y$ ile kaldırabiliriz ve o zaman $b(y) = 0$, $x = 0$ verir, dolayısıyla $\delta(p(y)) = 0$ olur. Tersine, $\delta(z) = 0$, yani bir $w \in A$ için $x = a(w)$ olsun. O zaman $b(y - i(w)) = i'(x) - i'(a(w)) = 0$ olur, dolayısıyla $y - i(w) \in \ker b$ ve $p(y - i(w)) = p(y) = z$'dir.
 
 $\operatorname{coker} a$'daki tamlık: $\delta(z)$ sınıfı, $\operatorname{coker} b$'de $i'(x) = b(y)$'nin sınıfına gider ve bu $0$'dır. Tersine, $x \in A'$ bir $y \in B$ için $i'(x) = b(y)$ eşitliğini sağlasın. O zaman $c(p(y)) = p'(b(y)) = p'(i'(x)) = 0$ olur, dolayısıyla $z = p(y) \in \ker c$'dir ve tanım gereğince $\delta(z) = x + \operatorname{im} a$ olur. $\ker b$'deki ve $\operatorname{coker} b$'deki tamlık ile son iki önerme aynı türden takiplerdir ve @exr:abc-prove-snake onları yürütür.
+:::
+
+::: lean thm:abc-snake
 :::
 
 @fig:abc-snake içindeki resim, $\delta$'nın kuruluşunu ve $\delta$'nın bir izomorfizma olduğu bir örneği gösterir.

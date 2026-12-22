@@ -1,7 +1,7 @@
 ---
 title: Toplam olasılık ve Bayes kuralı
 source: content/P1-probability/02-conditional-probability/02-cp-total-bayes.md
-source_hash: "25ad7c00"
+source_hash: "9c5f501b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$\mathbb{P}(A) = \sum_{i} \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i).$$
 $A \cap B_i$ kümeleri ikişerli ayrıktır, çünkü $B_i$ kümeleri ayrıktır. Birleşimleri $A \cap \bigcup_i B_i = A \cap \Omega = A$ olur. Sayılabilir toplamsallık (sonlu bir bölüntü için sonlu toplamsallık) $\mathbb{P}(A) = \sum_i \mathbb{P}(A \cap B_i)$ verir ve çarpma kuralı gereği $\mathbb{P}(A \cap B_i) = \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i)$ olur.
 :::
 
+::: lean thm:total-probability
+:::
+
 Teoremdeki serinin terimleri negatif değildir, bu yüzden toplamı terimlerin sırasına bağlı değildir (N1, Bölüm 4). Bir bölüntü olasılığı $0$ olan olayları da içerebilir. Onları toplamdan çıkarırız, çünkü onlar için $\mathbb{P}(A \cap B_i) \le \mathbb{P}(B_i) = 0$ olur.
 
 ::: example ex:cp-random-number-of-rolls (Rastgele sayıda zar atışı)
@@ -65,6 +68,9 @@ $$\mathbb{P}(B_j \mid A) = \frac{\mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)}{\sum
 
 ::: proof
 Tanım ve çarpma kuralı gereği $\mathbb{P}(B_j \mid A) = \mathbb{P}(A \cap B_j)/\mathbb{P}(A) = \mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)/\mathbb{P}(A)$ olur. Toplam olasılık kuralı, paydadaki $\mathbb{P}(A)$ değerini toplam olarak yazar.
+:::
+
+::: lean thm:bayes
 :::
 
 $B$ ve $B^c$ olmak üzere iki durumda kural şöyle yazılır:

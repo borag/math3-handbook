@@ -1,7 +1,7 @@
 ---
 title: Eşlenik denklikler
 source: content/F6-category-theory/06-adjunctions/07-adj-equivalence.md
-source_hash: "235100e6"
+source_hash: "50cc7e14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir kategori denkliğinin (@def:eqv-equivalence) iki doğal izomorfizması vard�
 
 ::: definition def:adj-adjoint-equivalence (Eşlenik denklik)
 $\mathcal{C}$ ile $\mathcal{D}$ arasındaki **eşlenik denklik** (adjoint equivalence), $F \colon \mathcal{C} \to \mathcal{D}$ olmak üzere, birimi $\eta$ ve kobirimi $\varepsilon$ doğal izomorfizma olan bir $F \dashv G$ eşlenikliğidir.
+:::
+
+::: lean def:adj-adjoint-equivalence
 :::
 
 Eşlenik denklik, üçgen özdeşliklerini ek koşul olarak taşıyan bir kategori denkliğidir. Üçgen özdeşliklerinin tersini alırsak $F(\eta_X)^{-1} \circ \varepsilon_{F(X)}^{-1} = 1$ ve $\eta_{G(Y)}^{-1} \circ G(\varepsilon_Y)^{-1} = 1$ elde ederiz. Bunlar, birimi $\varepsilon^{-1} \colon 1 \Rightarrow F \circ G$ ve kobirimi $\eta^{-1} \colon G \circ F \Rightarrow 1$ olan eşlenikliğin üçgen özdeşlikleridir. Demek ki bir eşlenik denklikte $G \dashv F$ de geçerlidir.
@@ -24,6 +27,9 @@ $G$ funktörü, ters denkliği $F$ ve doğal izomorfizmaları $\varepsilon^{-1}$
 $X$, $\mathcal{C}$'nin bir nesnesi olsun. $(F(X), \eta_X)$ ikilisinin $X$'ten $G$'ye bir evrensel ok olduğunu gösterelim. $f \colon X \to G(Y)$ verilsin. Bir $h \colon F(X) \to Y$ morfizması için $G(h) \circ \eta_X = f$ olması ancak ve ancak $G(h) = f \circ \eta_X^{-1}$ ise mümkündür. $G$ tam sadık olduğundan bu özelliği sağlayan tek bir $h$ vardır.
 
 @thm:adj-universal-arrows gereğince $\eta_X$ evrensel okları, $G$'nin birimi $\eta$ olan bir sol eşleniğini verir. Bu eşleniğin funktörü, $\eta$'yı doğal yapan tek funktördür. Verilen $F$ funktörü $\eta$'yı doğal yaptığından sol eşlenik $F$'dir. $\varepsilon'$ bu eşlenikliğin kobirimi olsun. @thm:adj-unit-counit gereğince kobirim $\varphi(h) = G(h) \circ \eta_X$ birebir örten fonksiyonuyla belirlenir, dolayısıyla tektir. $G$ tam sadık olduğundan @thm:adj-reflective gereğince $\varepsilon'$ bir doğal izomorfizmadır. Teoremden önceki açıklama gereğince $G \dashv F$ de geçerlidir.
+:::
+
+::: lean thm:adj-adjoint-equivalence
 :::
 
 Özel olarak, $F$'nin bir ters denkliği hem $F$'nin sol eşleniği hem de sağ eşleniğidir. @thm:adj-unique gereğince bu, bir doğal izomorfizma farkıyla tektir. İşte üç örnek.
@@ -42,6 +48,9 @@ $F \dashv G$, $F \colon \mathcal{C} \to \mathcal{D}$ olan, birimi $\eta$ ve kobi
 
 ::: proof
 $X$, $\mathcal{C}_1$ içinde olsun. Birinci üçgen özdeşliği $\varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)}$ der. $F(\eta_X)$ bir izomorfizma olduğundan $\varepsilon_{F(X)} = F(\eta_X)^{-1}$ de bir izomorfizmadır, dolayısıyla $F(X)$, $\mathcal{D}_1$ içindedir. Aynı biçimde ikinci üçgen özdeşliği, $\mathcal{D}_1$ içindeki $Y$ için $\eta_{G(Y)} = G(\varepsilon_Y)^{-1}$ verir, dolayısıyla $G(Y)$, $\mathcal{C}_1$ içindedir. $\eta$'nın ve $\varepsilon$'un kısıtlamaları, kısıtlanmış funktörler arasında doğal izomorfizmalardır ve üçgen özdeşliklerini sağlarlar, çünkü bu özdeşlikler $\mathcal{C}$ ve $\mathcal{D}$ içinde geçerlidir. Dolayısıyla bir eşlenik denklik oluştururlar.
+:::
+
+::: lean prop:adj-fixed
 :::
 
 Bir Galois bağlantısı için @prop:adj-galois-closure daha fazlasını söyler: her $f(x)$ elemanı $\mathcal{D}_1$ içindedir ve her $g(y)$ elemanı $\mathcal{C}_1$ içindedir. Bir fonksiyonun görüntüleri için $\mathcal{C}_1$, liflerin birleşimlerinin kümesidir ve $\mathcal{D}_1$, görüntünün alt kümelerinin kümesidir; bunu @fig:adj-galois içinde görürsünüz. Cebirsel kapalı bir cisim üzerindeki polinomların sıfır kümeleri ve sıfırlayan idealleri için $\mathcal{C}_1$, polinom kümelerinin sıfır kümelerinden oluşur. Hilbert'in sıfır yeri teoremi (Nullstellensatz), $\mathcal{D}_1$'in radikal ideallerden oluştuğunu söyler. Yansıtıcı bir alt kategori için $\varepsilon$ her yerde bir izomorfizmadır ve $\mathcal{C}_1$, $\mathcal{A}$'nın nesnelerine izomorf olan nesnelerin tam alt kategorisidir. Değişmelileştirme için $\mathcal{C}_1$ değişmeli grupları içerir.

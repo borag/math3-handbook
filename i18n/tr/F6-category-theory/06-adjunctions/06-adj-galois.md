@@ -1,7 +1,7 @@
 ---
 title: Galois bağlantıları
 source: content/F6-category-theory/06-adjunctions/06-adj-galois.md
-source_hash: "5114a6cb"
+source_hash: "ae4fe416"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kısmi sıralı kümeler arasındaki eşleniklikler en basit eşlenikliklerdir v
 $P$ ve $Q$ [[partial-order|kısmi sıralı kümeler]] olsun. $P$ ile $Q$ arasındaki bir **Galois bağlantısı** (Galois connection), her $x \in P$ ve $y \in Q$ için
 $$ f(x) \le y \iff x \le g(y) $$ {#eq:adj-galois}
 koşulunu sağlayan $f \colon P \to Q$ ve $g \colon Q \to P$ monoton fonksiyonlarından oluşan bir çifttir. $f$'ye alt eşlenik, $g$'ye üst eşlenik deriz. Bazı kitaplar sıralamayı ters çeviren $f$ ve $g$ fonksiyonlarını kullanır ve $y \le f(x) \iff x \le g(y)$ yazar. Böyle bir çift, $P$ ile karşıt kısmi sıralı küme $Q^{\mathrm{op}}$ arasında bir Galois bağlantısıdır.
+:::
+
+::: lean def:adj-galois
 :::
 
 Bir Galois bağlantısı, $P$'nin ve $Q$'nun kategorileri arasında bir $f \dashv g$ eşlenikliğidir. Birim $x \le g(f(x))$ olduğunu, kobirim ise $f(g(y)) \le y$ olduğunu söyler. İşte üç örnek.
@@ -40,6 +43,9 @@ $f \colon P \to Q$ ve $g \colon Q \to P$ bir Galois bağlantısı olsun ve $c = 
 4. @eq:adj-galois gereğince $f(x) \le y$ olan $x$'lerin kümesi, $x \le g(y)$ olan $x$'lerin kümesidir ve bu kümenin en büyük elemanı $g(y)$'dir. İkinci ifade aynı biçimde gösterilir.
 :::
 
+::: lean prop:adj-galois-closure
+:::
+
 Madde 4'e göre bir monoton fonksiyonun en çok bir üst eşleniği ve en çok bir alt eşleniği vardır; bu, kısmi sıralı kümeler için @thm:adj-unique teoremidir. Bir kısmi sıralı kümede limit en büyük alt sınırdır, kolimit ise en küçük üst sınırdır. Bu yüzden @thm:adj-preserves-limits, bir alt eşleniğin var olan bütün en küçük üst sınırları koruduğunu ve bir üst eşleniğin bütün en büyük alt sınırları koruduğunu söyler. Örneğin $f^\ast$'ın iki yanda da eşleniği olduğu için birleşimleri ve kesişimleri korur; $f_\ast$ ise birleşimleri korur ama kesişimleri korumak zorunda değildir. Tam kafesler için bunun karşıtı, hiçbir büyüklük koşulu olmadan geçerlidir.
 
 ::: proposition prop:adj-galois-meets (Tam kafesler arasındaki eşlenikler)
@@ -49,6 +55,9 @@ $$ f(x) = \bigwedge \{ y \in Q : x \le g(y) \} . $$
 
 ::: proof
 $T_x = \{ y : x \le g(y) \}$ olsun. $g$ en büyük alt sınırları koruduğundan $g(f(x)) = \bigwedge_{y \in T_x} g(y)$ olur ve $x$ bu elemanların bir alt sınırıdır, dolayısıyla $x \le g(f(x))$ olur. $f(x) \le y$ ise $x \le g(f(x)) \le g(y)$ olur. $x \le g(y)$ ise $y \in T_x$ olur, dolayısıyla $f(x) \le y$ olur. $x \le x'$ için $T_{x'} \subseteq T_x$ olduğundan $f$ monotondur.
+:::
+
+::: lean prop:adj-galois-meets
 :::
 
 Bir uzayın kapanışı buna bir örnektir. $X$'in kapalı kümeleri bir tam kafes oluşturur, $j$ içerme fonksiyonu kesişimleri korur ve formül $\overline{A}$'yı, $A$'yı içeren kapalı kümelerin kesişimi olarak verir. O zaman @prop:adj-galois-closure, G1, @thm:tsp-closure-axioms içindeki Kuratowski aksiyomlarından ikisini, yani $A \subseteq \overline{A}$ ve $\overline{\overline{A}} = \overline{A}$ aksiyomlarını verir. Ayrıca $A \subseteq B$ için $\overline{A} \subseteq \overline{B}$ olduğunu da verir. Diğer iki aksiyom, $\varnothing$ kapalı olduğu ve iki kapalı kümenin birleşimi kapalı olduğu için sağlanır. $\mathcal{P}(X)$'in kapalı elemanları kapalı kümelerdir. @fig:adj-closure içindeki resim bunu üç noktalı bir uzay için gösterir.

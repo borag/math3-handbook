@@ -1,7 +1,7 @@
 ---
 title: Kantiller ve simülasyon
 source: content/P1-probability/03-random-variables/07-rv-quantiles.md
-source_hash: "1d1873d2"
+source_hash: "88492196"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir bilgisayar bize $(0, 1)$ aralığında düzgün seçilmiş bir nokta gibi da
 $F$ bir dağılım fonksiyonu olsun. Onun **kantil fonksiyonu** (quantile function), şu şekilde tanımlanan $F^{-1} : (0, 1) \to \mathbb{R}$ fonksiyonudur:
 $$ F^{-1}(u) = \inf \{ x \in \mathbb{R} : F(x) \ge u\} . $$
 Bir $X$ rastgele değişkeni için $F_X^{-1}$ yazarız. $\mathbb{P}(X \le m) \ge \frac12$ ve $\mathbb{P}(X \ge m) \ge \frac12$ koşullarını sağlayan bir $m$ sayısı $X$'in bir **ortanca**sıdır (median) ve $F_X^{-1}(\frac12)$ en küçük ortancadır.
+:::
+
+::: lean def:quantile-function
 :::
 
 Buradaki [[infimum|infimum]] bir gerçek sayıdır. $\{x : F(x) \ge u\}$ kümesi boş değildir, çünkü $x \to \infty$ iken $F(x) \to 1 > u$ olur. Alttan sınırlıdır, çünkü $x \to -\infty$ iken $F(x) \to 0 < u$ olur. Burada $0 < u < 1$ kullanıyoruz ve $u = 0$ ile $u = 1$ bu yüzden dışarıda bırakılır.
@@ -54,6 +57,9 @@ $F$, @thm:cdf-properties teoreminin 1'den 3'e kadar olan maddelerindeki özellik
 Borel kümeleriyle birlikte $(0, 1)$ olasılık uzayını ve @def:uniform-interval tanımındaki düzgün olasılığı alın; $U(\omega) = \omega$ olsun. @prop:rv-quantile-switch önermesinin ispatı yalnızca varsayımdaki $F$ özelliklerini kullanır, bu yüzden burada da geçerlidir. Her $x$ için şunu verir:
 $$ \{X \le x\} = \{ \omega \in (0, 1) : F^{-1}(\omega) \le x \} = \{ \omega \in (0, 1) : \omega \le F(x) \} = (0, F(x)] \cap (0, 1) . $$
 Bu bir aralıktır, dolayısıyla bir olaydır ve @prop:rv-halflines gereğince $X$ bir rastgele değişkendir. Olasılığı aralığın uzunluğu olan $F(x)$'tir, yani $F_X(x) = \mathbb{P}(X \le x) = F(x)$.
+:::
+
+::: lean thm:quantile-transform
 :::
 
 @thm:cdf-properties ile birlikte bu, @sec:rv-distribution-functions kısmındaki soruyu cevaplar. Bir $F : \mathbb{R} \to \mathbb{R}$ fonksiyonu, ancak ve ancak azalmayan ve sağdan sürekli ise ve 0'dan 1'e gidiyorsa bir rastgele değişkenin dağılım fonksiyonudur. Yani bir dağılım böyle herhangi bir fonksiyonla verilebilir ve her seferinde bir olasılık uzayı kurmak zorunda kalmayız. İspat, @thm:uniform-interval-exists teoremindeki düzgün dağılımdan bir olasılık uzayı kurdu.

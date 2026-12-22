@@ -1,7 +1,7 @@
 ---
 title: Geometrik ve negatif binom
 source: content/P1-probability/05-discrete-distributions/02-dl-geometric.md
-source_hash: "6319430c"
+source_hash: "d7545783"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Başarı olasılığı $p$ olan bağımsız denemeler yapın, $0 < p \le 1$ olsu
 $0 < p \le 1$ olsun. $T$ rastgele değişkeni şu eşitliği sağlasın:
 $$ \mathbb{P}(T = n) = (1 - p)^{n - 1} p , \qquad n = 1, 2, 3, \ldots $$
 O zaman $T$ rastgele değişkeni $p$ parametreli **geometrik dağılım**a (geometric distribution) sahiptir deriz. Bunu $T \sim \operatorname{Geom}(p)$ diye yazarız.
+:::
+
+::: lean def:geometric
 :::
 
 Olasılıklar, oranı $1 - p$ olan bir geometrik dizi oluşturur, adı da buradan gelir. Toplamları, @eq:ser-geometric geometrik serisine göre $p / (1 - (1 - p)) = 1$ olur. Kuyruğun da basit bir biçimi vardır: $T > n$, ilk $n$ denemenin hepsinin başarısız olması demektir, bu yüzden şu eşitlik geçerlidir:
@@ -48,6 +51,9 @@ $$ \mathbb{P}(T > m + n \mid T > m) = \mathbb{P}(T > n) $$
 O zaman $T$'ye **belleksiz** (memoryless) denir.
 :::
 
+::: lean def:memoryless
+:::
+
 ::: theorem thm:geometric-memoryless (Geometrik dağılımın belleği yoktur)
 $0 < p < 1$ olmak üzere $T \sim \operatorname{Geom}(p)$ ise $T$ belleksizdir. Üstelik $m \ge 0$ için, $T > m$ verildiğinde $T - m$'nin koşullu dağılımı yine $\operatorname{Geom}(p)$'dir.
 :::
@@ -56,6 +62,9 @@ $0 < p < 1$ olmak üzere $T \sim \operatorname{Geom}(p)$ ise $T$ belleksizdir. �
 $q = 1 - p$ olsun. $\{T > m + n\}$ olayı $\{T > m\}$ içinde yer alır, bu yüzden @eq:dl-geometric-tail denklemine göre şu bulunur:
 $$ \mathbb{P}(T > m + n \mid T > m) = \frac{\mathbb{P}(T > m + n)}{\mathbb{P}(T > m)} = \frac{q^{m+n}}{q^m} = q^n = \mathbb{P}(T > n) . $$
 İkinci iddia için $k \ge 1$ alın. O zaman $\mathbb{P}(T - m = k \mid T > m) = \mathbb{P}(T = m + k) / \mathbb{P}(T > m) = q^{m+k-1} p / q^m = q^{k-1} p$ olur.
+:::
+
+::: lean thm:geometric-memoryless
 :::
 
 Yani altı atışta hiç altı gelmediyse, sonraki altı atışta da altı gelmeme şansı $(\frac56)^6 \approx 0.33$'tür, başlangıçtakiyle aynı. Zarın belleği yoktur ve bekleyiş her başarısızlıktan sonra yeniden başlar. @fig:dl-geometric bunu bir resim olarak gösterir: ilk $m$ çubuğu kesin, kalanları $m$ yer sola kaydırın ve $1 / \mathbb{P}(T > m)$ çarpanıyla uzatın. Sonuç özgün dağılımdır. $\{1, 2, 3, \ldots\}$ üzerindeki dağılımlar arasında bu özelliğe yalnızca geometrik dağılımlar sahiptir (@exr:dl-memoryless-characterization).
@@ -77,6 +86,9 @@ $$ \mathbb{P}(N = n) = \binom{n - 1}{r - 1} p^r (1 - p)^{n - r} , \qquad n = r, 
 O zaman $N$ rastgele değişkeni $r$ ve $p$ parametreli **negatif binom dağılımı**na (negative binomial distribution) sahiptir deriz. Bunu $N \sim \operatorname{NegBin}(r, p)$ diye yazarız.
 :::
 
+::: lean def:negative-binomial
+:::
+
 Bu sayılar neden toplamda 1 eder? $n \ge r$ için $\{N_r = n\}$ olayları ayrıktır ve birleşimleri en az $r$ başarının gerçekleşmesi olayıdır. $H_1, H_2, \ldots$ başarıları bağımsızdır ve $\sum_n \mathbb{P}(H_n) = \infty$ olur. Bu yüzden Borel ve Cantelli'nin ikinci lemması (@thm:borel-cantelli-second) gereğince 1 olasılıkla sonsuz sayıda başarı gerçekleşir ve birleşimin olasılığı 1'dir. Ad, bir seriden gelir: $\sum_{n \ge r} \binom{n-1}{r-1} q^{n-r} = (1 - q)^{-r}$ özdeşliği, @thm:binomial-series teoremindeki binom serisinin $-r$ negatif üsle yazılmış hâlidir.
 
 ::: proposition prop:dl-negative-binomial-sum (r'inci başarı, r bekleyişin toplamıdır)
@@ -85,6 +97,9 @@ $G_1 = N_1$ ve $j \ge 2$ için $G_j = N_j - N_{j-1}$, ardışık başarılar ara
 
 ::: proof
 $j \ge 2$, $m \ge 1$ ve $k \ge 1$ olsun. $\{N_{j-1} = m\}$ olayı $1, \ldots, m$ denemelerine bağlıdır. Bu olay verildiğinde $G_j = k$, $m + 1, \ldots, m + k - 1$ denemelerinde başarısızlık ve $m + k$ denemesinde başarı demektir; bu olay başka denemelere bağlıdır. Bağımsızlık gereği $q = 1 - p$ ile $\mathbb{P}(N_{j-1} = m, \, G_j = k) = \mathbb{P}(N_{j-1} = m) \, q^{k-1} p$ olur. $m$ üzerinden toplayın; $\{N_{j-1} = m\}$ olaylarının toplam olasılığı 1'dir, bu yüzden $\mathbb{P}(G_j = k) = q^{k-1} p$ olur. $N_r = G_1 + \cdots + G_r$ toplamı teleskopiktir ve doğrusallık ile @prop:dl-geometric-mean-variance birlikte $\mathbb{E}[N_r] = r/p$ verir.
+:::
+
+::: lean prop:dl-negative-binomial-sum
 :::
 
 Aynı gerekçe, $G_1, \ldots, G_r$ bekleyişlerinin bağımsız rastgele değişkenler olduğunu da gösterir. Bölüm 7 bunu kesinleştirir ve bağımsız değişkenlerin varyanslarının toplandığını gösterir. O zaman $\operatorname{Var}(N_r) = r (1 - p) / p^2$ olur. @fig:dl-negative-binomial dağılımı üç $r$ değeri için gösterir. $r$ büyüdükçe $r$ bekleyişin toplamı yayılır ve binom dağılımında olduğu gibi çan biçimini alır.

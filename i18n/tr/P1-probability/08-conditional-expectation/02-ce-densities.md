@@ -1,7 +1,7 @@
 ---
 title: Koşullu yoğunluklar
 source: content/P1-probability/08-conditional-expectation/02-ce-densities.md
-source_hash: "59178c5a"
+source_hash: "ded63849"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Yeniden ölçeklenmiş bir dilim olarak koşullu yoğunluk. (a) $0 < x < y$ böl
 $(X, Y)$ ikilisinin $f_{X,Y}$ ortak yoğunluğu olsun (@def:joint-density) ve $x$, $0 < f_X(x) < \infty$ olan bir nokta olsun. $Y$'nin $X = x$ verildiğinde **koşullu yoğunluk**u (conditional density) şu fonksiyondur:
 $$ f_{Y \mid X}(y \mid x) = \frac{f_{X,Y}(x, y)}{f_X(x)} . $$
 Doğrunun bir $B$ kümesi için $\mathbb{P}(Y \in B \mid X = x) = \int_B f_{Y \mid X}(y \mid x) \, dy$ yazarız.
+:::
+
+::: lean def:conditional-density
 :::
 
 Son satır bir tanımdır, teorem değildir: sol tarafın Bölüm 2'den gelen bir anlamı yoktur. Kısa aralıklarla yapılan hesap tanımın nedenidir ve $f_{X,Y}$, $X = x$ doğrusunun yakınında sürekli olduğu sürece aynı hesap işler (@exr:ce-slice-limit). “$X = x$ verildiğinde” sözlerinin neden bu özeni gerektirdiğini Kısım 6 gösterir.
@@ -66,6 +69,9 @@ $$ \int_0^1 p \, (n + 1) p^n \, dp = \frac{n + 1}{n + 2} . $$
 ::: definition def:ce-value-density (Bir değer verildiğinde koşullu beklenen değer, yoğunlukla)
 $(X, Y)$ ikilisinin bir ortak yoğunluğu olsun ve $0 < f_X(x) < \infty$ olsun. $\int |y| \, f_{Y \mid X}(y \mid x) \, dy < \infty$ ise $Y$'nin $X = x$ verildiğinde koşullu beklenen değeri şudur:
 $$ \mathbb{E}[Y \mid X = x] = \int_{-\infty}^{\infty} y \, f_{Y \mid X}(y \mid x) \, dy . $$
+:::
+
+::: lean def:ce-value-density
 :::
 
 Kısım 1'deki gibi sonuç, $x$'in bir $g(x) = \mathbb{E}[Y \mid X = x]$ fonksiyonudur: $Y$'nin $X$ üzerine regresyon fonksiyonu. İki otobüs için $\mathbb{E}[Y \mid X = x] = \int_x^\infty y e^{-(y - x)} \, dy = x + 1$: birinci otobüs ne zaman gelirse gelsin, ikinci otobüs ortalama bir birim sonra gelir. Ayrıca $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, yani $(0, y)$ aralığının orta noktasıdır.

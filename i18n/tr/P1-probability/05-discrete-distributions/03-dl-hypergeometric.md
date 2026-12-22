@@ -1,7 +1,7 @@
 ---
 title: Hipergeometrik
 source: content/P1-probability/05-discrete-distributions/03-dl-hypergeometric.md
-source_hash: "6dd874ff"
+source_hash: "92c6c20d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir torbada $N$ top var ve bunlardan $K$ tanesi kırmızı. Geri koymadan rastge
 $N \ge 1$, $0 \le K \le N$ ve $1 \le n \le N$ tam sayılar olsun. Bir $X$ rastgele değişkeni şu eşitliği sağlasın:
 $$ \mathbb{P}(X = k) = \frac{\binom{K}{k} \binom{N - K}{n - k}}{\binom{N}{n}} , \qquad k = 0, 1, \ldots, n , $$
 burada $b > a$ için $\binom{a}{b} = 0$ kabul edilir. O zaman $X$ rastgele değişkeni $N$, $K$ ve $n$ parametreli **hipergeometrik dağılım**a (hypergeometric distribution) sahiptir deriz. Bunu $X \sim \operatorname{Hyp}(N, K, n)$ diye yazarız.
+:::
+
+::: lean def:hypergeometric
 :::
 
 Bu kabul, $k > K$ olduğunda ya da $n - k > N - K$ olduğunda, yani torbada bir renkten çok az top bulunduğunda olasılığı 0 yapar. Olasılıkların toplamı 1'dir, çünkü $n$ toptan oluşan kümeler kırmızı top sayılarına göre ayrışır. @fig:dl-hypergeometric-urn bir torbayı ve kırmızı top sayısının dağılımını gösteriyor.
@@ -67,6 +70,9 @@ $$ \mathbb{P}(X_N = k) = \frac{(K_N)_k}{k!} \cdot \frac{(N - K_N)_{n-k}}{(n-k)!}
 $(N)_n$'yi ilk $k$ çarpanına ve son $n - k$ çarpanına ayırın. O zaman kesir, $n$ oranın çarpımıdır:
 $$ \prod_{i=0}^{k-1} \frac{K_N - i}{N - i} \cdot \prod_{j=0}^{n-k-1} \frac{N - K_N - j}{N - k - j} . $$
 Sabit $i$ ve $j$ için pay ve paydayı $N$'ye bölün: ilk oranlar $p$'ye, ikinci oranlar $1 - p$'ye yaklaşır. Sonlu sayıda yakınsak çarpanın çarpımı, limitlerin çarpımına yakınsar; bu da $p^k (1-p)^{n-k}$'dir.
+:::
+
+::: lean prop:hypergeometric-binomial-limit
 :::
 
 Ampul kutusu, orta büyüklükteki bir torba için hatanın büyüklüğünü gösterir: 0.584'e karşı 0.599. Uygulamada kullanılan bir kurala göre, örneklem torbanın yaklaşık onda birinden küçükse binom yaklaşımı iyidir.

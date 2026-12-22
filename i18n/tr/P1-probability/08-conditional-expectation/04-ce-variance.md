@@ -1,7 +1,7 @@
 ---
 title: Koşullu varyans formülü
 source: content/P1-probability/08-conditional-expectation/04-ce-variance.md
-source_hash: "35cb9fce"
+source_hash: "136262f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bu toplam bir rastlantı değildir. On iki bitkiden birini rastgele seçin, topr
 $\mathbb{E}[Y^2] < \infty$ olsun, $X$ kesikli olsun ya da $(X, Y)$ çiftinin bir ortak yoğunluğu olsun ve $g(x) = \mathbb{E}[Y \mid X = x]$ olsun. $Y$'nin $X = x$ verildiğinde **koşullu varyans**ı (conditional variance), $Y$'nin koşullu dağılım altındaki varyansıdır:
 $$ \operatorname{Var}(Y \mid X = x) = \mathbb{E}\big[(Y - g(x))^2 \mid X = x\big] = \mathbb{E}[Y^2 \mid X = x] - g(x)^2 . $$
 $Y$'nin $X$ verildiğindeki koşullu varyansı, $\operatorname{Var}(Y \mid X) = v(X)$ rastgele değişkenidir. Burada $v(x) = \operatorname{Var}(Y \mid X = x)$'tir.
+:::
+
+::: lean def:conditional-variance
 :::
 
 $\operatorname{Var}(Y \mid X = x)$ ifadesinin ikinci biçimi, $\mathbb{P}(\cdot \mid X = x)$ olasılığı için @prop:variance-formula önermesidir. @prop:ce-take-out ile birlikte rastgele değişken şöyle yazılır: $\operatorname{Var}(Y \mid X) = \mathbb{E}\big[(Y - \mathbb{E}[Y \mid X])^2 \mid X\big] = \mathbb{E}[Y^2 \mid X] - \mathbb{E}[Y \mid X]^2$.

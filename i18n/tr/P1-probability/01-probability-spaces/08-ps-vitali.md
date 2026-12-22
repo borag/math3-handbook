@@ -1,7 +1,7 @@
 ---
 title: "Neden bütün alt kümeler değil: Vitali kümesi"
 source: content/P1-probability/01-probability-spaces/08-ps-vitali.md
-source_hash: "df8472c7"
+source_hash: "ab286c42"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $[0, 1)$ aralığının rasyonellere göre sınıfları. İlk üç satır, payda
 
 ::: definition def:ps-vitali-set (Vitali kümesi)
 Her sınıftan tek bir nokta içeren bir $V \subseteq [0, 1)$ kümesine **Vitali kümesi** (Vitali set) denir: her $x \in [0, 1)$ için $x - v \in \mathbb{Q}$ olacak biçimde tek bir $v \in V$ vardır.
+:::
+
+::: lean def:ps-vitali-set
 :::
 
 Bir Vitali kümesi elde etmek için, sayılamaz çoklukta sınıfın her birinden aynı anda bir nokta seçeriz. Seçim aksiyomu böyle bir seçimin var olduğunu söyler. Hiç kimse bir Vitali kümesini nokta nokta yazamaz ve bu, onun tuhaf doğasının bir işaretidir.

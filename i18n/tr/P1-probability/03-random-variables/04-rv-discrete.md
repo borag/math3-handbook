@@ -1,7 +1,7 @@
 ---
 title: Kesikli rastgele değişkenler
 source: content/P1-probability/03-random-variables/04-rv-discrete.md
-source_hash: "28a29772"
+source_hash: "9b140dca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ reviewed_by: ""
 $\mathbb{P}(X \in S) = 1$ olacak şekilde sayılabilir bir $S \subseteq \mathbb{R}$ kümesi varsa, $X$ rastgele değişkenine **kesikli rastgele değişken** (discrete random variable) denir.
 :::
 
+::: lean def:rv-discrete
+:::
+
 $S$ kümesi sonlu ya da sayılabilir sonsuz olabilir. Sayılabilir bir küme Borel kümesidir, çünkü noktaların sayılabilir bir birleşimidir ve her $\{x\} = [x, x]$ noktası kapalı bir aralıktır. Böylece $\mathbb{P}(X \in S)$ ifadesinin bir anlamı vardır.
 
 ::: definition def:pmf (Olasılık kütle fonksiyonu)
 $X$ rastgele değişkeninin **olasılık kütle fonksiyonu** (probability mass function, pmf), $p_X(x) = \mathbb{P}(X = x)$ olan $p_X : \mathbb{R} \to [0, 1]$ fonksiyonudur.
+:::
+
+::: lean def:pmf
 :::
 
 @thm:cdf-properties teoreminin 4. maddesine göre $p_X(x)$, $F_X$'in $x$ noktasındaki sıçramasıdır. Sonraki sonuç, kesikli bir rastgele değişken için pmf'nin bütün olasılıkları belirlediğini söyler.

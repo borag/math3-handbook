@@ -1,7 +1,7 @@
 ---
 title: Bir üreteci ve bir örnekleyiciyi test etmek
 source: content/P1-probability/13-simulation/08-sim-testing.md
-source_hash: "4b54a2a3"
+source_hash: "e23569da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $O_1, \dots, O_k$ sayılarının $p_1, \dots, p_k$ olasılıklarına göre **ki-
 $$ X^2 = \sum_{i=1}^{k} \frac{(O_i - E_i)^2}{E_i} , \qquad E_i = n p_i . $$
 :::
 
+::: lean def:sim-chi-squared
+:::
+
 Büyük bir $X^2$, bazı sayıların beklenen değerlerinden, her gözün doğal ölçeğinde ölçülerek, uzak olduğunu söyler. $X^2$'nin ortalamasını bulmak kolaydır.
 
 ::: proposition prop:sim-chi-squared-mean (İstatistiğin ortalaması)
@@ -26,6 +29,9 @@ $n$ değer bağımsızsa ve her biri $i$ gözüne $p_i > 0$ olasılıkla düşü
 ::: proof
 Her $O_i$, $p_i$ olasılıklı $n$ bağımsız denemedeki başarı sayısıdır. Bu yüzden $O_i$ binom dağılımlıdır ve ortalaması $n p_i$, varyansı $n p_i (1 - p_i)$ olur (@thm:binomial-mean-variance). Böylece $\mathbb{E}[(O_i - E_i)^2] = n p_i (1 - p_i)$ olur ve şu eşitlik vardır:
 $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{k} (1 - p_i) = k - 1 . $$
+:::
+
+::: lean prop:sim-chi-squared-mean
 :::
 
 Karl Pearson 1900'de, $n \to \infty$ iken $X^2$'nin dağılımının $k - 1$ serbestlik dereceli ki-kare dağılımına, yani @def:cl-chi-squared tanımındaki $\chi^2(k - 1)$ dağılımına yaklaştığını ispatladı [@pearson1900]. Bunu ispatsız veriyoruz. Her $E_i$ en az 5 olduğunda yaklaşım iyidir. Bu dağılımların $\%95$ noktaları, yani $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$ olan $c$ sayıları şunlardır:
@@ -44,6 +50,9 @@ bir program bu uzaklığı sıralanmış örnekten hesaplar (@fig:rv-ecdf içind
 
 ::: proposition prop:sim-ks-free (Uzaklığın dağılımı F'ye bağlı değildir)
 $X_1, \dots, X_n$ bağımsız olsun ve sürekli bir $F$ dağılım fonksiyonuna sahip olsun. O zaman $D_n$'nin dağılımı bütün bu $F$'ler için aynıdır: $(0, 1)$ üzerinde $n$ bağımsız düzgün değişkenin ampirik dağılım fonksiyonu $G_n$ olmak üzere, $\sup_{0 \le t \le 1} |G_n(t) - t|$ dağılımıdır.
+:::
+
+::: lean prop:sim-ks-free
 :::
 
 İspatı @exr:sim-ks-free alıştırmasına bırakıyoruz. Planı, @thm:inverse-transform ile $X_k = F^{-1}(U_k)$ yazmaktır, böylece $F_n(x) = G_n(F(x))$ olur.
@@ -85,6 +94,9 @@ Girdi: $x_0 < 2^{31}$ olan tek sayı bir tohum. Çıktı: $(0, 1)$ içinde $u_1,
 
 1. $k = 0, 1, 2, \dots$ için:
 2. | $x_{k+1} = 65539 \, x_k \bmod 2^{31}$ olsun ve $u_{k+1} = x_{k+1} / 2^{31}$ değerini döndürün.
+:::
+
+::: lean alg:randu
 :::
 
 Çarpan, $65539 = 2^{16} + 3$ olduğu için seçildi; böylece çarpım bir kaydırma ve iki toplamadır ve o zamanın makinelerinde hızlıdır. Ölümcül bir özelliği var. $2^{32}$, $2^{31}$'in katı olduğu için karesi şudur:

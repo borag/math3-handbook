@@ -1,7 +1,7 @@
 ---
 title: "Abel kategorileri"
 source: content/F6-category-theory/09-abelian-categories/04-abc-abelian.md
-source_hash: "165e506b"
+source_hash: "48e80455"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir **Abel kategorisi** (abelian category), şu koşulları sağlayan bir $\math
 1. $\mathcal{A}$'nın her morfizmasının bir çekirdeği ve bir koçekirdeği vardır,
 2. $\mathcal{A}$'nın her monomorfizması, koçekirdeğinin bir çekirdeğidir ve
 3. $\mathcal{A}$'nın her epimorfizması, çekirdeğinin bir koçekirdeğidir.
+:::
+
+::: lean def:abc-abelian
 :::
 
 Bir $m$ monomorfizması bir $g$ morfizmasının çekirdeği ise kendi $c$ koçekirdeğinin de bir çekirdeğidir. Gerçekten $g m = 0$, dolayısıyla $g = v c$ olur ve $c h = 0$ olan her $h$, $g h = v c h = 0$ eşitliğini sağlar, dolayısıyla $h$, $m$ üzerinden çarpanlara ayrılır. Demek ki koşul 2, her monomorfizmanın bir morfizmanın çekirdeği olduğunu söyler. Koşul 2 ve 3 birbirinin düalidir ve bir Abel kategorisinin karşıt kategorisi de bir Abel kategorisidir (@def:cat-opposite).
@@ -44,6 +47,9 @@ $\mathcal{A}$ bir Abel kategorisi olsun ve yukarıdaki gösterimi kullanalım. �
 Düal argüman $\bar f q$'nun epi olduğunu gösterir. $i \bar f$ mono olduğundan $\bar f$ monodur ve $\bar f q$ epi olduğundan $\bar f$ epidir. @def:abc-abelian ardındaki açıklama gereğince $\bar f$ bir izomorfizmadır.
 
 Tersine, her $\bar f$'nin bir izomorfizma olduğunu varsayalım ve $m \colon X \to Y$ mono olsun. @prop:abc-mono-kernel gereğince çekirdeği $0 \to X$'tir. $1_X$ birim morfizması $0 \to X$'in bir koçekirdeğidir, dolayısıyla $q = 1_X$ alabiliriz. O zaman $\bar m$ bir izomorfizma olmak üzere $m = i \bar m$ olur. $i$, $m$'nin $c$ koçekirdeğinin bir çekirdeği olduğundan $m = i \bar m$ de öyledir. Demek ki koşul 2 geçerlidir ve koşul 3 bunun düalidir.
+:::
+
+::: lean thm:abc-coimage-image
 :::
 
 Üç örnek verelim.
@@ -83,6 +89,9 @@ $\mathcal{C}$ küçük bir kategori ve $\mathcal{A}$ bir Abel kategorisi olsun. 
 
 ::: proof
 $\alpha, \beta \colon F \Rightarrow G$ doğal dönüşümleri için $(\alpha_X + \beta_X)_X$ ailesi doğaldır, çünkü bilineerlik gereğince $G(g) \circ (\alpha_X + \beta_X) = (\alpha_{X'} + \beta_{X'}) \circ F(g)$ olur. Demek ki $[\mathcal{C}, \mathcal{A}]$ ön toplamsaldır. Biçarpımlar, çekirdekler ve koçekirdekler sonlu limitler ve kolimitlerdir ve @thm:lim-pointwise ile onun düali gereğince $[\mathcal{C}, \mathcal{A}]$'da vardırlar ve her $X$'te hesaplanırlar. Sabit $0$ funktörü bir sıfır nesnesidir. Bir $\alpha$ dönüşümü ancak ve ancak çekirdeği $0$ ise (@prop:abc-mono-kernel), yani ancak ve ancak her $\ker \alpha_X$, $0$ ise, yani ancak ve ancak her $\alpha_X$ mono ise monodur. $\alpha$ mono ise her $\alpha_X$, koçekirdeğinin bir çekirdeğidir, dolayısıyla ikisi de her $X$'te hesaplandığından $\alpha$ da koçekirdeğinin bir çekirdeğidir. Epimorfizmalar için düal olarak aynısı geçerlidir. Her $\alpha_X$'i bir izomorfizma olan bir dönüşüm, tersi $(\alpha_X^{-1})_X$ olan bir izomorfizmadır.
+:::
+
+::: lean prop:abc-functor-category
 :::
 
 Üç örnek verelim.

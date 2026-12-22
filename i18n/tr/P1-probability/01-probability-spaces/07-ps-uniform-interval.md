@@ -1,7 +1,7 @@
 ---
 title: Aralık üzerinde düzgün olasılık
 source: content/P1-probability/01-probability-spaces/07-ps-uniform-interval.md
-source_hash: "eeda1b06"
+source_hash: "233d3690"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\Omega = [0, 1]$ alıyoruz. σ-cebir olarak, @sec:ps-axioms içindeki gibi, $[0
 $[0, 1]$ üzerindeki **düzgün olasılık** (uniform probability), $([0, 1], \mathcal{B}([0, 1]))$ üzerinde şu koşulu sağlayan bir $\mathbb{P}$ olasılık ölçüsüdür:
 $$ \mathbb{P}([c, d]) = d - c \quad \text{şu değerlerin her biri için: } 0 \le c \le d \le 1 . $$
 Bu olasılıkla seçilen bir $\omega$ noktasına $[0, 1]$ aralığında düzgün seçilmiş nokta denir.
+:::
+
+::: lean def:uniform-interval
 :::
 
 Tanım, henüz kurmadığımız bir şeyi ister. Yalnızca aralıkların üzerindeki değerleri belirler ve bir Borel kümesi, aralıkların bir birleşiminden çok daha karmaşık olabilir. Böyle bir ölçü var mıdır ve tek midir? İki sorunun cevabı da evettir.
@@ -53,6 +56,9 @@ $\mathbb{P}$, $[0, 1]$ üzerindeki düzgün olasılık olsun.
 2. Örneğin $c < d$ için $[c, d] = (c, d) \cup \{c\} \cup \{d\}$ ayrık bir birleşimdir. 1. madde ve sonlu toplamsallıkla $\mathbb{P}((c, d)) = \mathbb{P}([c, d]) = d - c$ olur. Yarı açık aralıklar da aynı biçimde çıkar.
 3. $C = \{x_1, x_2, \ldots\}$ kümesini tekrarsız sıralayın. O zaman $C$, $\{x_k\}$ kümelerinin ayrık birleşimidir ve sayılabilir toplamsallık $\mathbb{P}(C) = \sum_k 0 = 0$ verir. $[0, 1]$ içindeki rasyonel sayılar sayılabilir bir küme oluşturur.
 4. Bu, 2. maddenin değerleriyle sayılabilir toplamsallıktır.
+:::
+
+::: lean prop:ps-uniform-consequences
 :::
 
 Üçüncü madde ilk bakışta şaşırtıcıdır. Rasyonel sayılar $[0, 1]$ içinde her yerdedir: her aralık, ne kadar kısa olursa olsun, birini içerir. Yine de düzgün seçilen bir nokta $0$ olasılıkla rasyoneldir. İrrasyonel sayıların olasılığı $1$'dir.
@@ -92,6 +98,9 @@ $$ \frac{\ell / 2}{\pi d / 4} = \frac{2 \ell}{\pi d} . $$
 4. | $[0, d/2]$ aralığında düzgün bir $x$ ve $[0, \pi/2]$ aralığında düzgün bir $\theta$ açısı çekin
 5. | $x \le \frac{\ell}{2} \sin\theta$ ise $h = h + 1$ olsun
 6. $\pi$ için $2 \ell n / (d h)$ kestirimini döndürün
+:::
+
+::: lean alg:buffon
 :::
 
 Aşağıdaki Go fonksiyonu @alg:buffon içindeki döngüyü çalıştırır. Açıyı çekmek için $\pi$'yi kullanmaz: birim karenin bir noktasını, nokta çeyrek daireye düşene kadar çeker ve bu noktanın açısı düzgündür. Böylece program, yalnızca iğneleri kullanan dürüst bir $\pi$ kestirimi verir.

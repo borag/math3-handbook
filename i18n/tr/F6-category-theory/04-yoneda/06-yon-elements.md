@@ -1,7 +1,7 @@
 ---
 title: Elemanlar kategorisi
 source: content/F6-category-theory/04-yoneda/06-yon-elements.md
-source_hash: "46728d41"
+source_hash: "8f9c450c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $F$'nin bir evrensel elemanı, her elemandan kendisine tek bir morfizma giden bi
 
 ::: definition def:yon-elements (Elemanlar kategorisi)
 $F$, $\mathcal{C}$ üzerinde bir ön demet olsun. $F$'nin **elemanlar kategorisi** (category of elements) $\operatorname{el}(F)$'nin nesneleri, $X$ bir $\mathcal{C}$ nesnesi ve $x \in F(X)$ olmak üzere $(X, x)$ ikilileridir. Bir $(Y, y) \to (X, x)$ morfizması, $\mathcal{C}$'nin $F(f)(x) = y$ olan bir $f \colon Y \to X$ morfizmasıdır. Bileşkeler ve birimler $\mathcal{C}$'ninkilerdir. Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü için $\operatorname{el}(G)$ kategorisinin nesneleri aynıdır ve bir $(X, x) \to (Y, y)$ morfizması, $G(f)(x) = y$ olan bir $f \colon X \to Y$ morfizmasıdır.
+:::
+
+::: lean def:yon-elements
 :::
 
 Bileşke, $\operatorname{el}(F)$'nin bir morfizmasıdır: $g \colon Z \to Y$ için $F(f)(x) = y$ ve $F(g)(y) = z$ ise $F(f \circ g)(x) = F(g)(F(f)(x)) = z$ olur. $F(1_X) = 1_{F(X)}$ olduğundan $1_X$ birim morfizması bir $(X, x) \to (X, x)$ morfizmasıdır. Kurallar $\mathcal{C}$'de geçerli olduğu için burada da geçerlidir. $(X, x) \mapsto X$, $f \mapsto f$ ataması bir $\operatorname{el}(F) \to \mathcal{C}$ funktörüdür.
@@ -22,6 +25,9 @@ $F$, yerel olarak küçük bir $\mathcal{C}$ kategorisi üzerinde bir ön demet 
 
 ::: proof
 $\operatorname{el}(F)$'nin $(Y, y) \to (A, a)$ morfizmaları, $F(f)(a) = y$ olan $f \colon Y \to A$ morfizmalarıdır. Bu yüzden $(A, a)$, ancak ve ancak her $(Y, y)$ için böyle tek bir $f$ var ise sondur. Bu, @def:yon-universal-element tanımıdır. @prop:yon-universal gereğince $F$, ancak ve ancak bir evrensel elemanı var ise temsil edilebilirdir. Kovaryant durum, $\operatorname{el}(G)$'nin okları ters çevrilerek aynı biçimde gösterilir.
+:::
+
+::: lean thm:yon-elements
 :::
 
 @thm:yon-elements ile birlikte @thm:yon-unique, basit bir olgunun bir durumu olur: bir kategorinin iki son nesnesi tek bir izomorfizma ile izomorftur. Her birinden öbürüne tek bir morfizma, kendisine de tek bir morfizma, yani birim morfizma vardır.

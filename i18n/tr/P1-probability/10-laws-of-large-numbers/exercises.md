@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/10-laws-of-large-numbers/exercises.md
-source_hash: "ff371b4d"
+source_hash: "d57330b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -119,6 +119,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 ```
 
 Sonra `MeasureTheory.tendstoInMeasure_of_tendsto_ae` teoreminin bu sonucu zayıf yasaya nasıl çevirdiğini sözle açıklayın. Mathlib teoremi yalnızca ikişerli bağımsızlık ister. Bunu @thm:strong-law ile karşılaştırın.
+:::
+
+::: lean exr:lln-lean-strong-law
 :::
 
 ::: exercise exr:lln-strong-law-details {level=3}

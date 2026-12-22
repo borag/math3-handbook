@@ -1,7 +1,7 @@
 ---
 title: "Gömme teoremi"
 source: content/F6-category-theory/09-abelian-categories/07-abc-embedding.md
-source_hash: "effd4b5d"
+source_hash: "5f7e70aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısım Freyd-Mitchell gömme teoremini ifade eder: her küçük Abel kategor
 
 ::: theorem thm:abc-freyd-mitchell (Freyd-Mitchell gömme teoremi)
 $\mathcal{A}$ küçük bir Abel kategorisi olsun. O zaman bir $R$ halkası ve [[fully-faithful-functor|tam sadık]], iki yandan tam bir $F \colon \mathcal{A} \to \mathsf{Mod}_R$ funktörü vardır.
+:::
+
+::: lean thm:abc-freyd-mitchell
 :::
 
 Teoremi ispatsız ifade ediyoruz. Bu **Freyd-Mitchell gömme teoremi** (Freyd-Mitchell embedding theorem), bu bölümdekilerden daha çok araç gerektirir. Bir ispat $\mathcal{A}$'yı, sonsuz toplamları olan ve sıfırdan farklı morfizmaları ayırt eden injektif bir $E$ nesnesi bulunan bir $\mathcal{D}$ Abel kategorisinin $\mathcal{D}^{\mathrm{op}}$ karşıtına gömer. O zaman $F$, $\mathcal{D}^{\mathrm{op}}$ üzerinde bir $\operatorname{Hom}(G, -)$ hom-funktörüdür; burada $G$, $E$'nin kopyalarının $\mathcal{D}$'deki bir çarpımıdır ve $R$, $G$'nin endomorfizmalar halkasından gelir. Üç örnek teoremin ne iddia ettiğini gösterir.

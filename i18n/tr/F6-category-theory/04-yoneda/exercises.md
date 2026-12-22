@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F6-category-theory/04-yoneda/exercises.md
-source_hash: "f6c73fa5"
+source_hash: "44cf6469"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ example {C : Type*} [Category C] (X Y : C) (e : yoneda.obj X ≅ yoneda.obj Y) :
 ```
 
 @thm:yon-lemma teoremindeki birebir örten fonksiyon `yonedaEquiv` olarak verilir ve bir `F` ön demetinin `X` ile temsili, `F.RepresentableBy X` yapısıdır.
+:::
+
+::: lean exr:yon-lean-iso
 :::
 
 ## Konuşalım

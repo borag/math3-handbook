@@ -1,7 +1,7 @@
 ---
 title: Markov özelliği
 source: content/P1-probability/12-markov/01-markov-property.md
-source_hash: "88f7fdf9"
+source_hash: "75665a73"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ P(i, j) \ge 0 \quad \text{ve} \quad \sum_{j \in S} P(i, j) = 1 \quad \text{ş
 $i$'nin satırı, $j \in S$ için $P(i, j)$ sayılarının listesidir. Her satır $S$ üzerinde bir dağılımdır.
 :::
 
+::: lean def:transition-matrix
+:::
+
 ::: definition def:markov-chain (Markov zinciri)
 $P$, $S$ üzerinde bir geçiş matrisi ve $\mu$, $S$ üzerinde bir dağılım olsun. Değerleri $S$ içinde olan bir $X_0, X_1, \dots$ dizisi, her $i$ için $\mathbb{P}(X_0 = i) = \mu(i)$ ise ve
 $$ \mathbb{P}(X_{n+1} = j \mid X_0 = i_0, \dots, X_{n-1} = i_{n-1}, X_n = i) = P(i, j) $$ {#eq:markov-property}
 koşulu her $n \ge 0$ için ve $\mathbb{P}(X_0 = i_0, \dots, X_n = i) > 0$ olan bütün $i_0, \dots, i_{n-1}, i, j$ durumları için sağlanıyorsa, başlangıç dağılımı $\mu$ ve geçiş matrisi $P$ olan bir [Markov zinciri]{.idx} olur.
+:::
+
+::: lean def:markov-chain
 :::
 
 @eq:markov-property denklemi **Markov özelliği**dir. İki şey söyler. Bütün geçmiş verildiğinde bir sonraki durumun dağılımı yalnızca şimdiki $i$ durumuna bağlıdır. Bu dağılım her $n$ anında aynıdır: $P(i, \cdot)$ satırı $n$'ye bağlı değildir. Bu ikinci özelliğe sahip zincirlere zamana göre homojen denir. Bu kitapta her zincir zamana göre homojendir.
@@ -59,6 +65,9 @@ Girdi: $0, 1, \dots, m - 1$ durumları üzerinde bir $P$ geçiş matrisi, bir $x
 2. | $i = x_{t-1}$ olsun. Önceki bütün çekilişlerden bağımsız olarak $[0, 1)$ üzerinde düzgün bir $U$ çekin.
 3. | $x_t$, $U < P(i, 0) + P(i, 1) + \dots + P(i, j)$ koşulunu sağlayan ilk $j$ durumu olsun.
 4. $x_0, x_1, \dots, x_n$ yolunu döndürün.
+:::
+
+::: lean alg:markov-simulate
 :::
 
 Algoritmanın 3. adımı, $i$ satırındaki dağılım için Bölüm 3'ün ters dönüşüm yöntemidir (@thm:quantile-transform): önceki durumlar ne olursa olsun, $j$ durumu $P(i, j)$ olasılığıyla çıkar. Böylece yol, $\mu$ yerine $x_0$ noktasındaki nokta kütlesi alınarak @eq:markov-path denklemini sağlar ve @prop:markov-path gereğince bir Markov zinciridir. $\mu$ dağılımından çekilen rastgele bir $x_0$ başlangıcı, $\mu$ başlangıç dağılımını verir. Go paketi `examples/P1/markov` bir zinciri `P` matrisi olarak tutar. `Step` yöntemi 3. adımı yapar ve `Simulate` fonksiyonundaki döngü algoritmanın kendisidir.
@@ -119,6 +128,9 @@ Sözle: $A$ verildiğinde $X_m, X_{m+1}, \dots$ dizisi, $i$'de başlayan ve geç
 
 ::: proof
 İspatı @exr:markov-restart alıştırmasına bırakıyoruz.
+:::
+
+::: lean prop:markov-restart
 :::
 
 Bir Markov zincirinin geçmişini “unutmasının” nedeni bu önermedir. Beşer birimi olan iki kumarbazın, oraya gelmek için hangi oyunları oynamış olurlarsa olsunlar, geleceği aynıdır.

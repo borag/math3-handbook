@@ -1,7 +1,7 @@
 ---
 title: Uzun dönemler, tersinirlik ve PageRank
 source: content/P1-probability/12-markov/08-markov-ergodic.md
-source_hash: "49426bdf"
+source_hash: "d9f832c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ \pi(i) \, P(i, j) = \pi(j) \, P(j, i) \quad \text{şu durumların hepsi için
 Bir zincir, @eq:markov-detailed-balance denklemini sağlayan bir $\pi$ dağılımına sahipse **tersinir** (reversible) zincirdir.
 :::
 
+::: lean def:reversible-chain
+:::
+
 ::: proposition prop:detailed-balance-stationary (Ayrıntılı denge bir durağan dağılım verir)
 $\pi$, $P$ için ayrıntılı dengeyi sağlıyorsa $\pi$ durağandır. Ayrıca $\pi$'den başlayan zincir, zamanda ileri ve geri aynı görünür: her $n$ için $(X_n, X_{n-1}, \dots, X_0)$ yolunun dağılımı $(X_0, X_1, \dots, X_n)$ yolununkiyle aynıdır.
 :::
@@ -51,6 +54,9 @@ $\pi$, $P$ için ayrıntılı dengeyi sağlıyorsa $\pi$ durağandır. Ayrıca $
 @eq:markov-detailed-balance denklemini $i$ üzerinden toplayın: $j$ satırının toplamı 1 olduğundan $\sum_i \pi(i) P(i, j) = \pi(j) \sum_i P(j, i) = \pi(j)$ olur. İkinci iddia için @eq:markov-path ve ayrıntılı dengeyi her seferinde bir çarpana uygulayın:
 $$ \pi(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i_n) = P(i_1, i_0) \, \pi(i_1) P(i_1, i_2) \cdots P(i_{n-1}, i_n) = \cdots = \pi(i_n) P(i_n, i_{n-1}) \cdots P(i_1, i_0) . $$
 Sol taraf, $X_0, \dots, X_n$ yolunun $i_0, \dots, i_n$ olma olasılığıdır; sağ taraf ise bu dizinin ters çevrilmiş $i_n, \dots, i_0$ yolu olma olasılığıdır.
+:::
+
+::: lean prop:detailed-balance-stationary
 :::
 
 Sözle söylersek, @eq:markov-detailed-balance denklemi durağan durumda $i$'den $j$'ye akışın, her çift için, $j$'den $i$'ye akışa eşit olduğunu söyler. Ehrenfest zinciri tersinirdir: $\binom{M}{k} 2^{-M} \frac{M - k}{M} = \binom{M}{k+1} 2^{-M} \frac{k + 1}{M}$ olur, bu da @ex:markov-ehrenfest-stationary örneğinin ikinci özdeşliğidir. Kumarbazın iflası gibi yalnızca komşu tam sayılar arasında hareket eden her zincir bu biçimdedir.

@@ -1,7 +1,7 @@
 ---
 title: Rastgele vektörler ve ortak dağılım fonksiyonları
 source: content/P1-probability/07-joint-distributions/01-jd-random-vectors.md
-source_hash: "3ba67120"
+source_hash: "35e8dcc3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir ok tahtaya saplanır. $X$ okun merkezden ölçülen yatay koordinatı, $Y$ d
 $X_1, \ldots, X_n$, tek bir $(\Omega, \mathcal{F}, \mathbb{P})$ olasılık uzayı üzerinde tanımlı rastgele değişkenler olsun. $\Omega$'dan $\mathbb{R}^n$'ye giden şu dönüşüme **rastgele vektör** (random vector) denir:
 $$ \omega \mapsto \big(X_1(\omega), \ldots, X_n(\omega)\big) $$
 Onu $(X_1, \ldots, X_n)$ diye yazarız. $n = 2$ için $(X, Y)$ yazarız ve rastgele ikiliden söz ederiz.
+:::
+
+::: lean def:random-vector
 :::
 
 Bir rastgele değişkenle ilgili olaylar, doğrunun Borel kümeleri $B$ için $\{X \in B\}$ kümeleridir. Bir ikili için düzlemin Borel kümelerine ihtiyacımız vardır. $(a, b] \times (c, d]$ dikdörtgenleri aralıkların işini görür: düzlemin Borel kümelerinin $\mathcal{B}(\mathbb{R}^2)$ σ-cebiri, bütün dikdörtgenleri içeren ve $\mathbb{R}^2$'nin alt kümelerinden oluşan en küçük σ-cebirdir. Düzlemin her açık kümesi, köşeleri rasyonel olan dikdörtgenlerin sayılabilir birleşimidir. Bu yüzden açık kümeler, kapalı kümeler, daireler, üçgenler ve yarı düzlemler Borel kümeleridir. Aynı kuruluş kutularla yapılırsa $\mathcal{B}(\mathbb{R}^n)$ elde edilir.
@@ -44,6 +47,9 @@ $$ F_{X,Y}(x, y) = \mathbb{P}(X \le x, \ Y \le y) . $$
 $(X_1, \ldots, X_n)$ rastgele vektörü için bu fonksiyon $F(x_1, \ldots, x_n) = \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n)$ olur.
 :::
 
+::: lean def:joint-cdf
+:::
+
 ::: example ex:jd-two-dice-cdf (İki zar)
 Kırmızı bir zarı ve mavi bir zarı atın. $X$ ve $Y$ bu zarların sayıları olsun. 36 sonuç eşit olasılıklıdır. $1 \le i, j \le 6$ tam sayıları için $\{X \le i, Y \le j\}$ olayının $ij$ sonucu vardır, yani $F_{X,Y}(i, j) = ij / 36$. Tam sayıların arasında fonksiyon sabittir: $F_{X,Y}(2.5, 4) = F_{X,Y}(2, 4) = \frac{8}{36}$. Koordinatlardan biri 1'in altındaysa fonksiyon 0'dır ve $F_{X,Y}(x, 7) = F_{X,Y}(x, 6)$, $X$'in dağılım fonksiyonudur.
 :::
@@ -68,12 +74,18 @@ Bu, istenen formüldür ve bir olasılık en az 0'dır.
 Madde 3 ile 5 arası. Monotonluk nedeniyle $x = -n$, $y = n$ ya da $h = k = 1/n$ almak yeter. $\{X \le -n, Y \le y\}$ olayları boş kümeye azalır, $\{X \le x, Y \le n\}$ olayları $\{X \le x\}$ olayına artar ve $\{X \le x + 1/n, Y \le y + 1/n\}$ olayları $\{X \le x, Y \le y\}$ olayına azalır. Olasılığın sürekliliği (@thm:continuity-of-probability) limitleri verir.
 :::
 
+::: lean thm:jd-joint-cdf-properties
+:::
+
 Madde 1, tek değişkenli duruma göre yenidir: her değişkende monotonluk yeterli değildir. $x + y \ge 0$ iken $F(x, y) = 1$, diğer durumlarda $F(x, y) = 0$ olsun. Bu $F$, her değişkende azalmayandır ve limitleri 0 ve 1'dir. Ama $(-1, 1] \times (-1, 1]$ karesi için madde 1 $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$ verirdi. Demek ki bu $F$ hiçbir rastgele vektörün ortak dağılım fonksiyonu değildir.
 
 Tek değişkende olduğu gibi, ortak dağılım fonksiyonu ortak dağılımı belirler. Dikdörtgenler kesişim altında kapalıdır ve $\mathcal{B}(\mathbb{R}^2)$'yi üretir, bu yüzden @thm:rv-uniqueness için kullandığımız ölçülerin tekliği burada da uygulanır.
 
 ::: theorem thm:jd-joint-cdf-determines (Ortak dağılım fonksiyonu ortak dağılımı belirler)
 İki rastgele vektör $(X, Y)$ ve $(X', Y')$ aynı ortak dağılım fonksiyonuna sahipse, her Borel kümesi $B \subseteq \mathbb{R}^2$ için $\mathbb{P}((X, Y) \in B) = \mathbb{P}((X', Y') \in B)$ olur. (İspat N6'dadır.)
+:::
+
+::: lean thm:jd-joint-cdf-determines
 :::
 
 ## Çözümlü bir örnek

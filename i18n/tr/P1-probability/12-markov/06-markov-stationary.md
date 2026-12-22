@@ -1,7 +1,7 @@
 ---
 title: Durağan dağılımlar
 source: content/P1-probability/12-markov/06-markov-stationary.md
-source_hash: "24333ab4"
+source_hash: "1d13e2eb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $S$ üzerindeki bir $\pi$ dağılımı şu koşulu sağlıyorsa, bu dağılıma $P$ geçiş matrisinin **durağan dağılım**ı (stationary distribution) denir:
 $$ \sum_{i \in S} \pi(i) \, P(i, j) = \pi(j) \quad \text{şu durumların her biri için: } j \in S . $$ {#eq:markov-stationary}
 Satır biçiminde bu, $\pi P = \pi$ demektir.
+:::
+
+::: lean def:stationary-distribution
 :::
 
 $X_0$ dağılımı $\pi$ ise @thm:chapman-kolmogorov gereğince $X_1$ dağılımı $\pi P = \pi$ olur ve tümevarımla her $X_n$ dağılımı $\pi$ olur. Daha fazlası da doğrudur. @prop:markov-path gereğince $X_1, X_2, \dots$ dizisi, geçiş matrisi $P$ ve başlangıç dağılımı $\pi P = \pi$ olan bir zincirdir. Yani $X_0, X_1, \dots$ ile aynı dağılıma sahiptir: $\pi$'den başlatılan bir zincir, her andan itibaren aynı görünür. Zincir yine de hareket eder; yalnızca dağılımı sabit kalır.
@@ -70,6 +73,9 @@ $$ \pi(k) \sum_{n=1}^{N} \mathbb{P}_k(T_k \ge n) = 1 - b_{N-1} . $$
 $N \to \infty$ iken sol taraf, kuyruk formülüyle $\pi(k) \mathbb{E}_k[T_k]$'ya yaklaşır. Sağ tarafta $b_{N-1} \le \sum_i \pi(i) \mathbb{P}_i(H_k > N - 1)$'dir ve bu, @lem:markov-geometric-tail gereğince 0'a yaklaşır. Böylece her $k$ için $\pi(k) \mathbb{E}_k[T_k] = 1$ olur. Bu, $\pi$'yi belirler; yani durağan dağılım tektir ve varlık kısmındaki dağılımdır.
 :::
 
+::: lean thm:stationary-exists-unique
+:::
+
 @eq:markov-kac formülü, genel durağan süreçler için 1947'de ispatlayan Mark Kac'ın adıyla anılan Kac lemmasıdır [@kac1947]. Bir dağılımı bir süreye çevirir: durağan olasılığı $\pi(k)$ olan bir durum, ortalama olarak her $\frac{1}{\pi(k)}$ adımda bir ziyaret edilir. Hava durumu zincirinde, yağmurlu bir günü sonraki yağmurlu gün ortalama $\frac{46}{12} \approx 3.83$ gün sonra, güneşli bir günü sonraki güneşli gün ortalama $\frac{46}{21} \approx 2.19$ gün sonra izler.
 
 ## Durağan dağılımı hesaplamak
@@ -84,6 +90,9 @@ Girdi: $0, \dots, m - 1$ durumları üzerinde bir $P$ geçiş matrisi, bir $\del
 3. | $\mu' = \mu P$ hesaplayın, yani $\mu'(j) = \sum_i \mu(i) P(i, j)$.
 4. | $\frac12 \sum_j |\mu'(j) - \mu(j)| < \delta$ ise $\mu'$ değerini döndürün.
 5. | $\mu = \mu'$ yapın.
+:::
+
+::: lean alg:power-iteration
 :::
 
 Algoritmanın 4. adımındaki nicelik, Kısım 7'de tanımlanan, iki dağılım arasındaki uzaklıktır. Go paketinin `PowerIteration` yöntemi bu algoritmadır; 3. adım için `Forward` kullanır.

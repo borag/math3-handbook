@@ -1,7 +1,7 @@
 ---
 title: Bağımsızlık
 source: content/P1-probability/02-conditional-probability/03-cp-independence.md
-source_hash: "0f32cac1"
+source_hash: "6e8f47ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\mathbb{P}(S_7 \mid A) = \mathbb{P}(S_7)$ eşitliği, $\mathbb{P}(S_7 \cap A) =
 ::: definition def:independent-events-general (Bağımsız olaylar)
 Bir olasılık uzayının $A$ ve $B$ olayları şu eşitliği sağladığında bu olaylara **bağımsız** (independent) denir:
 $$\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B).$$
+:::
+
+::: lean def:independent-events-general
 :::
 
 $\mathbb{P}(B) > 0$ iken $\mathbb{P}(B)$'ye bölün: $A$ ve $B$ olayları ancak ve ancak $\mathbb{P}(A \mid B) = \mathbb{P}(A)$ ise bağımsızdır. Yani zar örneğinde $A$ ile $S_7$ bağımsızdır, $A$ ile $S_8$ bağımsız değildir.
@@ -37,6 +40,9 @@ $A$, $B$, $C$ gibi üç olay için her ikilinin bağımsız olmasını isteyebil
 Bir $(A_i)_{i \in I}$ olay ailesi, indislerin her sonlu ve boş olmayan $J \subseteq I$ kümesi için şu eşitliği sağladığında bu aileye **karşılıklı bağımsız** (mutually independent) denir:
 $$\mathbb{P}\Big(\bigcap_{j \in J} A_j\Big) = \prod_{j \in J} \mathbb{P}(A_j).$$
 $I$ içindeki her $i \ne j$ için $A_i$ ve $A_j$ bağımsız olduğunda aileye **ikişerli bağımsız** (pairwise independent) denir.
+:::
+
+::: lean def:mutually-independent
 :::
 
 Üç olay için karşılıklı bağımsızlık dört eşitlik ister: üç ikilinin her biri için birer eşitlik ve $\mathbb{P}(A \cap B \cap C) = \mathbb{P}(A) \, \mathbb{P}(B) \, \mathbb{P}(C)$. Aile sonsuz olabilir, nitekim sonraki kısımdaki bir madenî paranın atışları böyledir. Tanım yine yalnızca sonlu alt ailelere bakar. Başka bir sözcük eklemeden olayların bağımsız olduğunu söylediğimizde, karşılıklı bağımsız olduklarını kastederiz.
@@ -72,6 +78,9 @@ Olayları teker teker değiştirmek yeterlidir. Bir olayı tümleyeniyle değiş
 O hâlde $k \in I$ olsun ve $J \subseteq I$ sonlu olsun. $k \notin J$ ise $J$ için eşitlikte hiçbir şey değişmez. $k \in J$ ise $C = \bigcap_{j \in J, j \ne k} A_j$ alın; bu, $J$ içindeki öbür olayların kesişimidir ($J = \{k\}$ iken $C = \Omega$). $C$ kümesi, $C \cap A_k$ ile $C \cap A_k^c$ kümelerinin ayrık birleşimidir, bu yüzden şu eşitlik sağlanır:
 $$\mathbb{P}(C \cap A_k^c) = \mathbb{P}(C) - \mathbb{P}(C \cap A_k) = \prod_{j \ne k} \mathbb{P}(A_j) - \mathbb{P}(A_k) \prod_{j \ne k} \mathbb{P}(A_j) = \mathbb{P}(A_k^c) \prod_{j \ne k} \mathbb{P}(A_j),$$
 burada çarpımlar $j \in J$ üzerinden alınır ve eski ailenin bağımsızlığını iki kez kullandık. Bu, $A_k$ yerine $A_k^c$ konarak $J$ için yazılan çarpım kuralıdır.
+:::
+
+::: lean prop:cp-independent-complements
 :::
 
 ::: example ex:cp-reliability (Seri ve paralel)

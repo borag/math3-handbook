@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F6-category-theory/05-limits/exercises.md
-source_hash: "c892133d"
+source_hash: "c0526e68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ example {C : Type*} [Category C] {T T' : C} (hT : IsTerminal T) (hT' : IsTermina
 ```
 
 Sonra `IsTerminal.uniqueUpToIso` ile tek satırlık ispatı bulun.
+:::
+
+::: lean exr:lim-lean-terminal
 :::
 
 ## Konuşalım

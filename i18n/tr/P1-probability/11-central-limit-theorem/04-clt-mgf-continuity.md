@@ -1,7 +1,7 @@
 ---
 title: Moment üreten fonksiyonlar ve limitler
 source: content/P1-probability/11-central-limit-theorem/04-clt-mgf-continuity.md
-source_hash: "f6a96b80"
+source_hash: "21c9f995"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $c_n$ gerçek sayılar olsun ve $c_n \to c$ olsun. O zaman $\big(1 + \frac{c_n}{
 Büyük $n$ için $|c_n| < \frac n2$ olur, dolayısıyla $1 + \frac{c_n}{n} > \frac12$ ve logaritma tanımlıdır. $|y| \le \frac12$ için $\ln(1 + y)$'nin Taylor açılımı $|\ln(1 + y) - y| \le y^2$ verir. $y = \frac{c_n}{n}$ alırsak şu eşitsizlik çıkar:
 $$ \Big| n \ln\Big(1 + \frac{c_n}{n}\Big) - c_n \Big| \le \frac{c_n^2}{n} \to 0 , $$
 çünkü $c_n$ sınırlıdır. Böylece $n \ln(1 + \frac{c_n}{n}) \to c$ olur ve üstel fonksiyon süreklidir.
+:::
+
+::: lean lem:clt-exp-limit
 :::
 
 $|y| \le \frac12$ için $|\ln(1 + y) - y| \le y^2$ sınırı, $\ln(1 + y) - y = -\frac{y^2}{2} + \frac{y^3}{3} - \cdots$ serisinden gelir. İlk teriminden sonraki terimlerin mutlak değerleri en çok $\frac{y^2}{2}(|y| + |y|^2 + \cdots) \le \frac{y^2}{2}$ eder.

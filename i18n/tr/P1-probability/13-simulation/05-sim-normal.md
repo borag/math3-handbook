@@ -1,7 +1,7 @@
 ---
 title: Normal örnekler
 source: content/P1-probability/13-simulation/05-sim-normal.md
-source_hash: "ffb34118"
+source_hash: "2a6c4129"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta 
 O zaman $Z_1$ ve $Z_2$ bağımsızdır ve her biri standart normaldir.
 :::
 
+::: lean thm:box-muller
+:::
+
 İspatı @exr:sim-box-muller-full alıştırmasına bırakıyoruz. Bu alıştırma, $(Z_1, Z_2)$ yoğunluğunu @ex:jd-polar-normal örneğindeki gibi hesaplar ve ispatı N2'ye dayanan @thm:jd-change-of-variables teoremini Bölüm 7'den alır. Bu teorem şunu söyler: $T$, düzlemin açık kümeleri arasında, $S$ tersi de pürüzsüz olan pürüzsüz bir birebir örten fonksiyonsa $T(X, Y)$'nin yoğunluğu $f(S(u, v)) \, |J_S(u, v)|$ olur. Burada $f$, $(X, Y)$'nin yoğunluğudur ve $J_S$, $S$'nin Jacobi determinantıdır.
 
 ::: algorithm alg:box-muller (Box-Muller dönüşümü)
@@ -24,6 +27,9 @@ Girdi: bir düzgün sayı kaynağı. Çıktı: iki bağımsız standart normal �
 1. $(0, 1]$ üzerinde düzgün $U_1$ ve $[0, 1)$ üzerinde düzgün $U_2$ çekin.
 2. $R = \sqrt{-2 \ln U_1}$ ve $\Theta = 2\pi U_2$ değerlerini hesaplayın.
 3. $R \cos\Theta$ ve $R \sin\Theta$ değerlerini döndürün.
+:::
+
+::: lean alg:box-muller
 :::
 
 @fig:box-muller içindeki resim dönüşümün ne yaptığını gösteriyor. $u_1 < e^{-2} \approx 0.135$ şeridi, yarıçapı 2 olan çemberin dışına gider ve bu, $\mathbb{P}(Z_1^2 + Z_2^2 > 4) = e^{-2}$ olasılığıdır.

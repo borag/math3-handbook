@@ -1,7 +1,7 @@
 ---
 title: Monte Carlo kestirimleri ve hataları
 source: content/P1-probability/13-simulation/06-sim-monte-carlo.md
-source_hash: "6a1c785a"
+source_hash: "898d72dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir simülasyon çoğunlukla bir sayıyla biter: bir ortalama, bir olasılık, b
 $X_1, X_2, \dots$, $X$'in dağılımına sahip bağımsız değişkenler olsun ve $h$, $\mathbb{E}[h(X)^2] < \infty$ koşulunu sağlayan bir fonksiyon olsun. $\theta = \mathbb{E}[h(X)]$ için $n$ örnekten elde edilen **Monte Carlo kestiricisi** (Monte Carlo estimator) şudur:
 $$ \hat\theta_n = \frac1n \sum_{k=1}^{n} h(X_k) . $$
 $s_n^2 = \frac{1}{n - 1} \sum_{k=1}^{n} \big( h(X_k) - \hat\theta_n \big)^2$ örneklem varyansıyla, $s_n / \sqrt n$ sayısı kestirimin [standart hatası]{.idx} olur.
+:::
+
+::: lean def:monte-carlo-estimator
 :::
 
 Kestirici birçok durumu kapsar. Bir $\mathbb{P}(X \in A)$ olasılığı, $h = \mathbf{1}_A$ fonksiyonunun ortalamasıdır. Bir $\int_0^1 h(u) \, du$ integrali, düzgün bir $U$ için $\mathbb{E}[h(U)]$ değeridir.
@@ -29,6 +32,9 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 
 ::: proof
 $Y_k = h(X_k)$ değişkenleri, $h(X)$'in dağılımına sahip bağımsız değişkenlerdir (@prop:jd-functions-independent); ortalamaları $\theta$, varyansları $\sigma^2$'dir. Madde 1, beklenen değerin doğrusallığından ve bağımsız değişkenler için @thm:variance-of-sum sonucundan gelir: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Madde 2, $Y_k$ için güçlü büyük sayılar yasasıdır (@thm:strong-law). Madde 3 için: standartlaştırılmış toplam $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$, @thm:clt gereğince dağılımda $\mathcal N(0, 1)$'e yakınsar. $\Phi$ sürekli olduğu için $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
+:::
+
+::: lean thm:monte-carlo-error
 :::
 
 Uygulamada $\sigma$ bilinmez ve program onun yerine $s_n$ kullanır. O zaman $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ aralığının asimptotik düzeyi $0.95$ olur; @def:confidence-interval tanımı ve ardındaki not bunu söyler.
@@ -79,6 +85,9 @@ $h$ monotonsa $\rho \le 0$ olur, dolayısıyla $\operatorname{Var}(A) \le \frac{
 $h(U)$ ve $h(1 - U)$ aynı dağılıma sahiptir, bu yüzden varyansları aynı $\sigma^2$'dir. @thm:variance-of-sum gereğince şu eşitlik vardır:
 $$ \operatorname{Var}(A) = \frac14 \big( \sigma^2 + \sigma^2 + 2 \rho \sigma^2 \big) = \frac{\sigma^2}{2} (1 + \rho) . $$
 Monoton bir $h$ için $\rho \le 0$ olduğunun ispatını @exr:sim-antithetic-monotone alıştırmasına bırakıyoruz.
+:::
+
+::: lean prop:sim-antithetic
 :::
 
 Bir çift, $h$'nin iki hesabına mal olur. Adil karşılaştırma, varyansı $\frac{\sigma^2}{2}$ olan iki bağımsız örneğin ortalamasıyladır. Böylece antitetik çiftler varyansı $1 + \rho$ çarpanıyla azaltır ve tam olarak $\rho < 0$ olduğunda işe yarar. Monotonluktan uzak bir $h$ fonksiyonu için yöntem kaybettirebilir: $h(u) = (u - \frac12)^2$ için $h(1 - u) = h(u)$ ve $\rho = 1$ olur.

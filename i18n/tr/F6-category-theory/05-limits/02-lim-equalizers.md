@@ -1,7 +1,7 @@
 ---
 title: Eşitleyiciler ve koeşitleyiciler
 source: content/F6-category-theory/05-limits/02-lim-equalizers.md
-source_hash: "d8655129"
+source_hash: "0bab7023"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $f, g \colon X \to Y$, bir $\mathcal{C}$ kategorisinin morfizmaları olsun. $f \circ e = g \circ e$ olan bir $e \colon E \to X$ morfizması şu özelliği sağlıyorsa, ona $f$ ile $g$'nin bir **eşitleyici**si (equalizer) denir: $f \circ h = g \circ h$ olan her $h \colon T \to X$ morfizması için, $e \circ u = h$ olan tek bir $u \colon T \to E$ vardır.
 
 $q \circ f = q \circ g$ olan bir $q \colon Y \to Q$ morfizması şu özelliği sağlıyorsa, ona $f$ ile $g$'nin bir **koeşitleyici**si (coequalizer) denir: $k \circ f = k \circ g$ olan her $k \colon Y \to Z$ için, $v \circ q = k$ olan tek bir $v \colon Q \to Z$ vardır.
+:::
+
+::: lean def:lim-equalizer
 :::
 
 $\mathcal{C}$ içindeki bir koeşitleyici, $\mathcal{C}^{\mathrm{op}}$ içinde bir eşitleyicidir. @fig:lim-equalizer içindeki resim, sonlu kümeler arasındaki bir fonksiyon çifti için her iki özelliği de çizer.
@@ -40,6 +43,9 @@ $f \colon G \to H$ bir grup homomorfizması olsun. $\ker f \to G$ içermesi, $f$
 
 ::: proof
 @ex:lim-equalizers gereğince $f$ ile $1$'in eşitleyicisi $\{x \in G : f(x) = 1\}$ alt grubudur ve bu, $f$'nin [[group-kernel|çekirdeği]]dir. Değişmeli gruplarda ancak ve ancak $(f - g)(x) = 0$ ise $f(x) = g(x)$ olur. Bu yüzden $f$ ile $g$'nin eşitleyicisi $\ker(f - g)$'dir ve bu da $f - g$ ile $0$'ın eşitleyicisidir.
+:::
+
+::: lean prop:lim-kernel-equalizer
 :::
 
 Böylece $\mathsf{Ab}$ içinde her eşitleyici bir çekirdektir. Bölüm 9, çekirdekleri ve koçekirdekleri Abel kategorilerinin temeli yapar.

@@ -1,7 +1,7 @@
 ---
 title: Markov zincirleri ve Metropolis algoritması
 source: content/P1-probability/13-simulation/07-sim-metropolis.md
-source_hash: "a16ec707"
+source_hash: "f821f35b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Girdi: bir sabit çarpan farkıyla bilinen, $S$ üzerinde bir $\pi$ dağılımı
 5. $x_0, x_1, \dots, x_n$ yolunu döndürün.
 :::
 
+::: lean alg:metropolis
+:::
+
 Adım 3, $\min\big(1, \pi(j) / \pi(i)\big)$ olasılığıyla kabul eder. Algoritma yalnızca $\pi$ değerlerinin oranlarını kullanır, bu yüzden $\pi$'nin sabit çarpanı sadeleşir.
 
 ::: theorem thm:metropolis-stationary (Metropolis zincirinin durağan dağılımı π'dir)
@@ -44,6 +47,9 @@ $$ \pi(i) P(i, j) = Q(i, j) \min\big( \pi(i), \pi(j) \big) = Q(j, i) \min\big( \
 $i = j$ için iki taraf eşittir. Böylece @prop:detailed-balance-stationary gereğince $\pi$ durağandır.
 
 $Q(i, j) > 0$ ise $P(i, j) > 0$ olur, çünkü $\pi(j) > 0$'dır. Yani $Q$ altında pozitif olasılıklı her yol, $P$ altında da pozitif olasılıklıdır ve $Q$ indirgenemez olduğunda $P$ da indirgenemezdir. Ergodik teorem (@thm:markov-ergodic) ortalamaların yakınsamasını verir. $P(i, i) > 0$ olan bir $i$ durumunun periyodu 1'dir, bu yüzden indirgenemez zincir aperiyodiktir (@prop:markov-period-class) ve @thm:markov-convergence dağılımın yakınsamasını verir.
+:::
+
+::: lean thm:metropolis-stationary
 :::
 
 Adım 3 $\min\big(1, \pi(j) Q(j, i) / (\pi(i) Q(i, j))\big)$ olasılığıyla kabul ediyorsa, teorem simetrik olmayan bir öneriyle de geçerlidir. Bu, Keith Hastings'in (1970) Metropolis-Hastings algoritmasıdır [@hastings1970]; @exr:sim-hastings alıştırmasında bunu ispatlıyoruz.

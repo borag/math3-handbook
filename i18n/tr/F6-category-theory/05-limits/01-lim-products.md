@@ -1,7 +1,7 @@
 ---
 title: Çarpımlar ve koçarpımlar
 source: content/F6-category-theory/05-limits/01-lim-products.md
-source_hash: "2d4a9b40"
+source_hash: "997f87fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 3 bu nesnelerle kısaca karşılaşmıştı (@sec:eqv-invariance). İşt
 
 ::: definition def:lim-terminal (Son ve başlangıç nesneleri)
 $\mathcal{C}$ bir kategori olsun. Her $X$ nesnesi için $X \to T$ biçiminde tek bir morfizma varsa, $\mathcal{C}$'nin $T$ nesnesine **son nesne** (terminal object) denir. Her $X$ nesnesi için $I \to X$ biçiminde tek bir morfizma varsa, $I$ nesnesine **başlangıç nesnesi** (initial object) denir.
+:::
+
+::: lean def:lim-terminal
 :::
 
 $\mathcal{C}$'nin bir başlangıç nesnesi, $\mathcal{C}^{\mathrm{op}}$'nin bir son nesnesidir. Bu yüzden son nesneler hakkındaki her ifade, düalite ilkesi (@thm:cat-duality) gereğince başlangıç nesneleri hakkında da bir ifade verir.
@@ -34,6 +37,9 @@ $T$ ve $T'$ bir kategorinin iki son nesnesi olsun. $T \to T'$ biçiminde tek bir
 $f \colon T \to T'$ ve $g \colon T' \to T$ bu yönlerdeki tek morfizmalar olsun. O zaman $g \circ f$ ve $1_T$ ikisi de $T \to T$ morfizmalarıdır. $T$ son nesne olduğundan böyle yalnızca bir morfizma vardır, yani $g \circ f = 1_T$. Aynı biçimde $f \circ g = 1_{T'}$ olur. Demek ki $f$ bir izomorfizmadır ve $T \to T'$ biçimindeki tek morfizmadır. Başlangıç nesneleri durumu düal önermedir.
 :::
 
+::: lean prop:lim-terminal-unique
+:::
+
 ## Çarpımlar
 
 İki kümenin çarpımı iki izdüşümüyle birlikte gelir ve ona giden bir fonksiyon bir fonksiyon çiftidir. Tanım bu özelliği korur ve elemanları bırakır.
@@ -42,6 +48,9 @@ $f \colon T \to T'$ ve $g \colon T' \to T$ bu yönlerdeki tek morfizmalar olsun.
 $\mathcal{C}$ bir kategori olsun ve $(X_i)_{i \in I}$, bir $I$ kümesiyle indekslenmiş bir nesne ailesi olsun. Ailenin bir **kategorik çarpım**ı (categorical product), $p_i \colon P \to X_i$ morfizmalarıyla, yani izdüşümlerle birlikte bir $P$ nesnesidir ve şu özelliği taşır. Her $T$ nesnesi ve her $f_i \colon T \to X_i$ morfizma ailesi için, bütün $i$ değerlerinde $p_i \circ u = f_i$ olacak biçimde tek bir $u \colon T \to P$ morfizması vardır.
 
 Ailenin bir **koçarpım**ı (coproduct), $\iota_i \colon X_i \to S$ morfizmalarıyla, yani içermelerle birlikte bir $S$ nesnesidir ve şu özelliği taşır. Her $f_i \colon X_i \to T$ ailesi için, bütün $i$ değerlerinde $v \circ \iota_i = f_i$ olacak biçimde tek bir $v \colon S \to T$ vardır.
+:::
+
+::: lean def:lim-product
 :::
 
 Bir çarpım için $\prod_i X_i$, bir koçarpım için $\coprod_i X_i$ yazarız. İki nesne için $X \times Y$ ve $X \sqcup Y$ yazarız. $f$, $g$ çifti için $u$ morfizması $\langle f, g \rangle \colon T \to X \times Y$, $v$ morfizması ise $[f, g] \colon X \sqcup Y \to T$ olur. $\mathcal{C}$'deki bir koçarpım, $\mathcal{C}^{\mathrm{op}}$'te bir çarpımdır.

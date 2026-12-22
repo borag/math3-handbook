@@ -1,7 +1,7 @@
 ---
 title: Stone-Čech kompaktlaştırması
 source: content/F6-category-theory/07-adjoint-functor-theorems/05-aft-stone-cech.md
-source_hash: "bc6da751"
+source_hash: "c0a8c33a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $(K_i)_{i \in J}$, kompakt Hausdorff uzaylarından oluşan bir aile olsun. Çarp
 $f, g \colon K \to L$, kompakt Hausdorff uzayları arasında sürekli dönüşümler olsun. Bunların $\mathsf{Top}$ içindeki eşitleyicisi, alt uzay topolojisiyle $E = \{ x \in K : f(x) = g(x) \}$ kümesidir. Bu küme, $\{ (y, y) : y \in L \}$ köşegeninin, $x \mapsto (f(x), g(x))$ ile verilen ve $L \times L$ içine giden sürekli dönüşüm altındaki ters görüntüsüdür. $L$ Hausdorff olduğu için köşegen kapalıdır, dolayısıyla $E$, $K$ içinde kapalıdır. O zaman $E$, @thm:tcpt-closed-subset gereğince kompakttır ve $K$'nin bir alt uzayı olarak Hausdorff'tur. Yani $E$, $\mathsf{CHaus}$ içinde bir eşitleyicidir.
 
 @thm:lim-products-equalizers gereğince $\mathsf{CHaus}$ tamdır ve her limit, $\mathsf{Top}$ içindekilerle aynı olan çarpımlardan ve eşitleyicilerden kurulur. Dolayısıyla $I$ limitleri korur.
+:::
+
+::: lean prop:aft-compact-complete
 :::
 
 Hausdorff koşulu iki yerde kullanılır: kapalı köşegen için ve daha sonra büyüklük sınırı için. Hausdorff olmayan kompakt uzayların da Tychonoff teoremi gereğince aynı çarpımları vardır, ama Hausdorff olmayan bir uzaya giden iki dönüşümün eşitleyicisi kapalı olmak zorunda değildir.
@@ -56,6 +59,9 @@ $I \colon \mathsf{CHaus} \to \mathsf{Top}$ içermesinin bir sol eşleniği $\bet
 @prop:aft-compact-complete gereğince $\mathsf{CHaus}$ tamdır ve $I$ limitleri korur. $X$ bir uzay olsun, $\kappa = 2^{2^{|X|}}$ olsun ve $M$, $|M| = \kappa$ olan bir küme olsun. $\Sigma$, alttaki kümesi $M$'nin bir alt kümesi olan bir $K$ kompakt Hausdorff uzayı ile sürekli bir $f \colon X \to K$ dönüşümünden oluşan $(K, f)$ ikililerinin kümesi olsun. $A \subseteq M$ üzerindeki bir topoloji $\mathcal{P}(A)$'nın bir alt kümesidir, dolayısıyla $\Sigma$ bir kümedir.
 
 $g \colon X \to L$, kompakt bir Hausdorff uzayına giden sürekli bir dönüşüm olsun. $L'$, $g(X)$'in $L$ içindeki kapanışı olsun. $L'$, @thm:tcpt-closed-subset gereğince kompakttır ve alt uzay olarak Hausdorff'tur; $g(X)$ da $L'$ içinde yoğundur. @lem:aft-dense-bound gereğince $|L'| \le 2^{2^{|g(X)|}} \le \kappa$ olur. $L'$ uzayının topolojisini bir $\beta'$ birebir örten fonksiyonuyla $M$'nin bir alt kümesine taşıyın; sonuç $K$ olsun ve $f = \beta' \circ g$ olsun. O zaman $(K, f) \in \Sigma$ olur ve $g$, önce $f$'yi, sonra $K \to L'$ homeomorfizmasını, sonra da $L' \to L$ içermesini uygulamaktır. Yani $\Sigma$, $X$ noktasında bir çözüm kümesidir ve @thm:aft-general bir sol eşlenik verir.
+:::
+
+::: lean prop:aft-stone-cech
 :::
 
 @thm:adj-unique gereğince bu $\beta X$, $X$'ten gelen dönüşümleri koruyan tek bir homeomorfizma farkıyla @prop:adj-stone-cech içindeki uzaydır. İki ispat farklı araçlar kullanır. Bölüm 6'daki ispat $[0, 1]$ aralığına ve ona giden dönüşümlere ihtiyaç duyar ve somut bir model verir. Buradaki ispat yalnızca Tychonoff teoremine ve @lem:aft-dense-bound sonucuna ihtiyaç duyar; aralık hiç görünmez. @sec:aft-special kısmı, özel eşlenik funktör teoremiyle üçüncü bir ispat verir; orada aralık bir koayırıcı olarak geri döner.

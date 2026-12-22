@@ -1,7 +1,7 @@
 ---
 title: Eşleniklikler
 source: content/F6-category-theory/06-adjunctions/02-adj-definition.md
-source_hash: "d1e99e92"
+source_hash: "ec52322f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \varphi_{X, Y} \colon \mathcal{D}(F(X), Y) \to \mathcal{C}(X, G(Y)) , $$
 birebir örten fonksiyonlardan oluşan ve $X$'te ve $Y$'de doğal olan bir ailedir: $\mathcal{C}$'deki her $u \colon X' \to X$ morfizması, $\mathcal{D}$'deki her $h \colon F(X) \to Y$ ve $k \colon Y \to Y'$ morfizması için
 $$ \varphi_{X', Y'}(k \circ h \circ F(u)) = G(k) \circ \varphi_{X, Y}(h) \circ u . $$ {#eq:adj-natural}
 O zaman $F$'ye $G$ için bir **sol eşlenik** (left adjoint), $G$'ye de $F$ için bir **sağ eşlenik** (right adjoint) denir. Bunu $F \dashv G$ diye yazarız.
+:::
+
+::: lean def:adj-adjunction
 :::
 
 $\varphi(h) \colon X \to G(Y)$ morfizması, $h \colon F(X) \to Y$ morfizmasının devriğidir ve $\varphi^{-1}(f)$, $f$'nin devriğidir. $\varphi$'nin indislerini çoğunlukla yazmayız. Sol eşlenik $F$, bir hom-kümesinde soldaki, yani birinci yerde görünendir. Sağ eşlenik $G$ ise ikinci yerde görünür.
@@ -52,6 +55,9 @@ $$ \varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)} , \qquad G(\varepsilon_Y) \circ
 burada $X$, $\mathcal{C}$'nin, $Y$ de $\mathcal{D}$'nin herhangi bir nesnesidir.
 :::
 
+::: lean def:adj-unit-counit
+:::
+
 Serbest grupta $\eta_S \colon S \to U(F(S))$, @sec:adj-free içindeki gibi harflerin içerilmesidir. $\varepsilon_G \colon F(U(G)) \to G$ kobirimi, harflere kısıtlaması $U(G)$'nin birim fonksiyonu olan homomorfizmadır. $F(U(G))$'nin harfleri $G$'nin elemanlarıdır, bu yüzden $\varepsilon_G$, bir $g_1^{\pm 1} \cdots g_n^{\pm 1}$ kelimesini $G$'de hesaplanan $g_1^{\pm 1} \cdots g_n^{\pm 1}$ çarpımına gönderir. Yani kelimelerin değerini hesaplar. Serbest modülde $\varepsilon_N \colon R^{(N)} \to N$, bir $\sum r_n e_n$ biçimsel doğrusal bileşimini $N$'nin $\sum r_n n$ elemanına gönderir. Serbest monoidde $\varepsilon_M$, $M$'nin elemanlarından oluşan bir kelimenin çarpımını hesaplar.
 
 Sıradaki teorem bu bölümün ana aracıdır. Birimin ve kobirimin eşlenikliği belirlediğini ve üçgen özdeşliklerini sağlayan herhangi iki doğal dönüşümün bir eşleniklikten geldiğini gösterir.
@@ -80,6 +86,9 @@ $$ \varphi(\psi(f)) = G(\varepsilon_Y) \circ G(F(f)) \circ \eta_X = G(\varepsilo
 Demek ki $\varphi$ ve $\psi$ birbirinin tersi olan birebir örten fonksiyonlardır. @eq:adj-natural için $u \colon X' \to X$ ve $k \colon Y \to Y'$ olsun. $\eta$'nın doğallığı gereğince şu olur:
 $$ \varphi(k \circ h \circ F(u)) = G(k) \circ G(h) \circ G(F(u)) \circ \eta_{X'} = G(k) \circ G(h) \circ \eta_X \circ u = G(k) \circ \varphi(h) \circ u . $$
 Son olarak $\varphi(1_{F(X)}) = \eta_X$ ve $\psi(1_{G(Y)}) = \varepsilon_Y$ olduğundan $\varphi$'nin birimi ve kobirimi $\eta$ ve $\varepsilon$'dur.
+:::
+
+::: lean thm:adj-unit-counit
 :::
 
 Böylece bir eşleniklik, üçgen özdeşliklerini sağlayan bir $(F, G, \eta, \varepsilon)$ dörtlüsüdür ve hiçbir birebir örten fonksiyon yazmadan bir eşlenikliği kontrol edebiliriz. @fig:adj-triangles içindeki resim iki özdeşliği çizer. Bir $X$ kümesi üzerindeki serbest monoidde $F(\eta_X)$ morfizması, bir $x_1 \cdots x_n$ kelimesini tek harfli kelimelerden oluşan $(x_1) \cdots (x_n)$ kelimesine çevirir ve $\varepsilon_{F(X)}$ bunları tekrar ardı ardına yazıp $x_1 \cdots x_n$ yapar. Bir $M$ monoidi için $\eta_{U(M)}$ fonksiyonu $m$'yi tek harfli $(m)$ kelimesine çevirir ve $U(\varepsilon_M)$ onu çarparak $m$'ye döndürür.
@@ -127,6 +136,9 @@ $\eta_S$ fonksiyonuyla birlikte $F(S)$ serbest grubu bir evrensel oktur: $S$'den
 $G \colon \mathcal{D} \to \mathcal{C}$ bir funktör ve $X$, $\mathcal{C}$'nin bir nesnesi olsun. $X$'ten $G$'ye bir **evrensel ok** (universal arrow), $\mathcal{D}$'nin bir $A$ nesnesi ile bir $\eta \colon X \to G(A)$ morfizmasından oluşan ve şu özelliği taşıyan bir $(A, \eta)$ çiftidir: $\mathcal{D}$'nin her $Y$ nesnesi ve her $f \colon X \to G(Y)$ için $G(h) \circ \eta = f$ olan tek bir $h \colon A \to Y$ vardır. Düal olarak, bir $F \colon \mathcal{C} \to \mathcal{D}$ funktöründen $\mathcal{D}$'nin bir $Y$ nesnesine bir evrensel ok, $\varepsilon \colon F(B) \to Y$ olan ve her $f \colon F(X) \to Y$ morfizmasının tek bir $h \colon X \to B$ için $\varepsilon \circ F(h)$ olduğu bir $(B, \varepsilon)$ çiftidir.
 :::
 
+::: lean def:adj-universal-arrow
+:::
+
 $X$'ten $G$'ye bir evrensel ok, @def:yon-universal-element içindeki gibi $\mathcal{C}(X, G(-)) \colon \mathcal{D} \to \mathsf{Set}$ funktörünün bir evrensel elemanıdır: eleman $\eta \in \mathcal{C}(X, G(A))$'dır ve funktör $h$'yi $f \mapsto G(h) \circ f$ fonksiyonuna gönderir. Böylece @thm:yon-unique gereğince, $X$'ten $G$'ye giden iki evrensel ok $(A, \eta)$ ve $(A', \eta')$, $G(h) \circ \eta = \eta'$ olan tek bir $h \colon A \to A'$ ile ilişkilidir ve $h$ bir izomorfizmadır. Üç örnek:
 
 1. $(F(S), \eta_S)$, @thm:pres-universal gereğince, $S$ kümesinden $U \colon \mathsf{Grp} \to \mathsf{Set}$ funktörüne giden bir evrensel oktur.
@@ -145,6 +157,9 @@ Tersine, her $X$ için bir $(A_X, \eta_X)$ evrensel oku seçin ve $F(X) = A_X$ a
 $h \colon F(X) \to Y$ için $\varphi(h) = G(h) \circ \eta_X$ olsun. Evrensel özellik gereğince bu birebir örtendir. $\varphi(k \circ h) = G(k) \circ \varphi(h)$ olduğundan $Y$'de doğaldır. $X$'te de doğaldır, çünkü $u \colon X' \to X$ için şu olur:
 $$ \varphi(h \circ F(u)) = G(h) \circ G(F(u)) \circ \eta_{X'} = G(h) \circ \eta_X \circ u = \varphi(h) \circ u . $$
 Demek ki $\varphi$ bir eşlenikliktir ve $\varphi(1_{F(X)}) = \eta_X$ onun birimidir.
+:::
+
+::: lean thm:adj-universal-arrows
 :::
 
 İspat her nesne için bir evrensel ok seçer. Nesneler $\mathsf{Set}$'te olduğu gibi bir öz sınıf oluşturduğunda bu, seçim aksiyomunun sınıflar için bir biçimini kullanır ve temeller üzerine kitaplar bu noktayı ele alır. Bu bölümün örneklerinde indirgenmiş kelimelerin grubu gibi doğal bir seçim vardır. Düalite gereğince, $F \colon \mathcal{C} \to \mathcal{D}$ funktörünün bir sağ eşleniği, ancak ve ancak her $Y$ için $F$'den gelen bir $(B_Y, \varepsilon_Y)$ evrensel oku varsa vardır.

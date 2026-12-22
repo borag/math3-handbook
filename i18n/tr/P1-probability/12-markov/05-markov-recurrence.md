@@ -1,7 +1,7 @@
 ---
 title: Kalıcılık ve geçicilik
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "37dedf46"
+source_hash: "1ebc89da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ zincir hiç geri dönmezse $T_i = \infty$ alınır. $n \ge 1$ olduğuna dikkat e
 
 ::: definition def:recurrent-state (Kalıcı ve geçici durumlar)
 $f_i = 1$ ise $i$ durumu **kalıcı durum** (recurrent state) olur, yani $i$'den başlayan zincir 1 olasılıkla $i$'ye geri döner. $f_i < 1$ ise $i$ durumu **geçici durum** (transient state) olur.
+:::
+
+::: lean def:recurrent-state
 :::
 
 Kalıcı bir durum tekrar tekrar ziyaret edilir. Geçici bir durum yalnızca sonlu sayıda ziyaret edilir.
@@ -55,6 +58,9 @@ $f_i = 1$ olsun ve serinin toplamı $U$ olacak şekilde yakınsadığını varsa
 Geçici durumda toplamın kesin değeri için @eq:markov-renewal-sum eşitliğinde $N \to \infty$ alalım. Sağ taraf $f_i U$'ya yaklaşır: en fazla $f_i U$'dur ve her sabit $M$ için en az $\sum_{m \le M} g_m U_{N - M}$'dir. Böylece $U - 1 = f_i U$ olur.
 :::
 
+::: lean thm:recurrence-criterion
+:::
+
 Beklenen değerin doğrusallığına göre (@thm:linearity-expectation) $U_N$, $0, 1, \dots, N$ zamanlarında $i$'ye yapılan ziyaretlerin beklenen sayısıdır. Yani ölçüt şunu söyler: ziyaretlerin beklenen sayısı sonsuzsa $i$ kalıcıdır.
 
 Kalıcılık, periyot gibi bir sınıfın içinde ortaktır.
@@ -71,6 +77,9 @@ $C$ kapalı olmayan bir sınıf olsun: $P(i, j) > 0$ olan $i \in C$ ve $j \notin
 $C$ sonlu kapalı bir sınıf ve $i \in C$ olsun. $i$'den başlayan zincir $C$ içinde kalır, yani her $n$ için $\sum_{j \in C} P^n(i, j) = 1$ ve $\sum_{j \in C} \sum_n P^n(i, j) = \infty$ olur. Serilerin sonlu bir toplamı ancak bir seri sonsuzsa sonsuzdur. Bu yüzden bir $j \in C$ için $\sum_n P^n(i, j) = \infty$ olur. $C$ bir sınıf olduğundan var olan $P^a(j, i) > 0$ koşulunu sağlayan $a$'yı alalım. @eq:markov-ck-lower gereğince $P^{a+n}(j, j) \ge P^a(j, i) P^n(i, j)$ olur ve $n$ üzerinden toplamak $\sum_m P^m(j, j) = \infty$ olduğunu gösterir. Yani $j$ kalıcıdır ve ispatın ilk paragrafı gereğince $i$ de kalıcıdır.
 :::
 
+::: lean prop:markov-recurrence-class
+:::
+
 @ex:markov-classes örneğindeki zincirde 1 ve 2 durumları geçici, 3, 4 ve 5 durumları kalıcıdır. Kumarbazın iflasında $1, \dots, N - 1$ durumları geçicidir. Sonlu bir zincirin geçici durumu bir daha dönülmemek üzere terk edilir: zincir geçici durumlarda yalnızca sonlu sayıda adım harcar, sonra kapalı bir sınıftadır.
 
 ## Pólya teoremi
@@ -79,6 +88,9 @@ $C$ sonlu kapalı bir sınıf ve $i \in C$ olsun. $i$'den başlayan zincir $C$ i
 
 ::: theorem thm:polya-recurrence (Pólya teoremi)
 $\mathbb{Z}^d$ üzerindeki basit rastgele yürüyüş $d = 1$ ve $d = 2$ için kalıcı, $d = 3$ için geçicidir.
+:::
+
+::: lean thm:polya-recurrence
 :::
 
 Yürüyüş indirgenemezdir, bu yüzden @prop:markov-recurrence-class gereğince 0 durumunu incelemek yeter. Yürüyüşün periyodu 2'dir, yani tek $n$ için $P^n(0, 0) = 0$ olur. $P^{2n}(0, 0)$ değerlerinin büyüklüğüne ihtiyacımız var.
@@ -90,6 +102,9 @@ $$ \frac{1}{2 \sqrt n} \le a_n \le \frac{1}{\sqrt{2n + 1}} . $$
 
 ::: proof
 İspatı @exr:markov-central-binomial alıştırmasına bırakıyoruz.
+:::
+
+::: lean lem:markov-central-binomial
 :::
 
 Stirling formülü (@thm:stirling) tam büyüklüğü verir: $a_n \sim \frac{1}{\sqrt{\pi n}}$. İspat için lemmadaki sınırlar yeter.
@@ -122,6 +137,9 @@ Kalıcı bir durum geri döner, ama dönüşün beklenen süresi sonsuz olabilir
 
 ::: definition def:positive-recurrent (Pozitif ve sıfır kalıcılık)
 Kalıcı bir $i$ durumu, $\mathbb{E}_i[T_i] < \infty$ ise **pozitif kalıcı durum** (positive recurrent state), $\mathbb{E}_i[T_i] = \infty$ ise [sıfır kalıcı]{.idx} durumdur.
+:::
+
+::: lean def:positive-recurrent
 :::
 
 ::: example ex:markov-walk-null (Doğru üzerindeki yürüyüş sıfır kalıcıdır)

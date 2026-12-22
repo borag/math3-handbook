@@ -1,7 +1,7 @@
 ---
 title: Koşullu beklenen değer bir rastgele değişken olarak
 source: content/P1-probability/08-conditional-expectation/03-ce-tower.md
-source_hash: "b9101036"
+source_hash: "8040f8cd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Açılıştaki hesap $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot \frac16 = \mathbb
 ::: definition def:conditional-expectation (Bir rastgele değişkene göre koşullu beklenen değer)
 $Y$'nin bir beklenen değeri olsun. $X$ kesikli olsun ya da $(X, Y)$'nin bir ortak yoğunluğu olsun. @def:conditional-expectation-value ya da @def:ce-value-density bir sayı verdiği noktalarda $g(x) = \mathbb{E}[Y \mid X = x]$ olsun, diğer noktalarda $g(x) = 0$ olsun. $Y$'nin $X$'e göre **koşullu beklenen değer**i (conditional expectation) şu rastgele değişkendir:
 $$ \mathbb{E}[Y \mid X] = g(X) . $$
+:::
+
+::: lean def:conditional-expectation
 :::
 
 $g(x) = 0$ koyduğumuz noktalar önem taşımaz. Kesikli bir $X$ için bunlar $p_X(x) = 0$ olan değerlerdir ve $X$ bu değerleri hiçbir zaman almaz. Yoğunluk olduğunda bu noktalar, $X$'in olasılık 0 ile vurduğu bir küme oluşturur. Bunu @thm:tower-rule ispatında göstereceğiz. Her iki durumda da bütün örneklerimizde $g$ bir Borel fonksiyonudur, bu yüzden @prop:rv-function-of-rv gereğince $g(X)$ bir rastgele değişkendir.
@@ -67,12 +70,18 @@ $X$ ve $Y$, @thm:tower-rule içindeki gibi olsun ve $h(X)$'in bir rastgele deği
 $X = x$ verildiğinde $h(X)$ çarpanı, $h(x)$ sabitidir. Kesikli durumda $\mathbb{E}[h(X) Y \mid X = x] = \sum_y h(x) \, y \, p_{Y \mid X}(y \mid x) = h(x) \, g(x)$ olur. Yoğunluklu durum, toplam yerine integralle aynıdır. $\mathbb{E}[h(X) \mid X]$ için $Y = 1$ değişkenini kullanın. Şimdi $x$ yerine $X$ koyun.
 :::
 
+::: lean prop:ce-take-out
+:::
+
 ::: proposition prop:independent-conditioning (Bağımsız bir değişkene göre koşullama)
 $X$ ve $Y$ bağımsız olsun; $X$ kesikli olsun ya da $(X, Y)$'nin bir ortak yoğunluğu olsun ve $Y$'nin bir beklenen değeri olsun. O zaman $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$'dir, yani bir sabittir.
 :::
 
 ::: proof
 @ex:ce-pmf-examples ya da @ex:ce-density-examples örneğinin 3. maddesi gereğince, $p_X(x) > 0$ ya da $f_X(x) > 0$ olan her $x$ için $Y$'nin $X = x$ verildiğindeki koşullu dağılımı, $Y$'nin dağılımıdır. Bu $x$ değerleri için $g(x) = \mathbb{E}[Y]$ olur ve olasılık 1 ile $\mathbb{E}[Y \mid X] = g(X) = \mathbb{E}[Y]$ bulunur.
+:::
+
+::: lean prop:independent-conditioning
 :::
 
 Karşıtı doğru değildir: $X$ ve $Y$ bağımlı olduğunda da $\mathbb{E}[Y \mid X]$ sabit olabilir. $X$, $\{-1, 0, 1\}$ üzerinde düzgün olsun. $X = 0$ iken $Y = 0$ olsun, $X = \pm 1$ iken $Y$, olasılıkları $\frac12$ olan $\pm 1$ değerlerini alsın. O zaman $\mathbb{E}[Y \mid X] = 0 = \mathbb{E}[Y]$ olur, ama $|Y| = |X|$ olduğundan $Y$, $X$'e bağlıdır. @exr:ce-mean-independence bu özelliği bağımsızlıkla sıfır kovaryans arasına yerleştirir.

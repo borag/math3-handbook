@@ -1,7 +1,7 @@
 ---
 title: "Monadın cebirleri"
 source: content/F6-category-theory/08-monads/03-mnd-algebras.md
-source_hash: "b6377511"
+source_hash: "5a257be7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $T(X)$'in bir elemanı, $X$'in elemanlarıyla yazılmış biçimsel bir ifadedir
 $(T, \eta, \mu)$, $\mathcal{C}$ üzerinde bir monad olsun. $T$'nin bir **cebir**i (algebra for a monad), bir $X$ nesnesi ile yapı dönüşümü denen bir $a \colon T(X) \to X$ morfizmasından oluşan ve şu eşitlikleri sağlayan bir $(X, a)$ çiftidir:
 $$ a \circ \eta_X = 1_X , \qquad a \circ \mu_X = a \circ T(a) . $$
 Bir $f \colon (X, a) \to (Y, b)$ cebir morfizması, $f \circ a = b \circ T(f)$ olan bir $f \colon X \to Y$ morfizmasıdır.
+:::
+
+::: lean def:mnd-algebra
 :::
 
 Birinci yasa, tek bir elemanın değerini hesaplamanın o elemanı geri verdiğini söyler. İkincisi, iç içe geçmiş bir ifadenin değerini iki yolla hesaplayabileceğimizi söyler: onu $\mu_X$ ile düzleştirip sonra değerini hesaplayabiliriz ya da önce iç ifadelerin, sonra dıştakinin değerini hesaplayabiliriz. @fig:mnd-algebra içindeki resim iki yasayı $\mathbb{Z}/3\mathbb{Z}$ üzerindeki toplam için izler.

@@ -1,7 +1,7 @@
 ---
 title: Serbest ve unutkan
 source: content/F6-category-theory/06-adjunctions/01-adj-free.md
-source_hash: "95080d27"
+source_hash: "b9dfa4c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $U(h) \circ \eta_S$ fonksiyonu $s$'yi $h(s)$'ye gönderir, yani $h$'nin harflere
 Doğallık için $s' \in S'$ alalım. $F(u)$ homomorfizması $s'$ harfini $u(s')$ harfine gönderir. Böylece
 $$ (k \circ h \circ F(u))(s') = k(h(u(s'))) = \big(U(k) \circ \varphi_{S, G}(h) \circ u\big)(s') , $$
 olur ve $S' \to U(G')$ yönündeki iki fonksiyon aynıdır.
+:::
+
+::: lean prop:adj-free-group
 :::
 
 @fig:adj-free içindeki resim, $S = \{a, b\}$ ve $G = S_3$ için bu birebir örten fonksiyonu gösterir. $\varphi(a) = (1\,2)$ ve $\varphi(b) = (1\,2\,3)$ olsun ve $\bar\varphi$, bu değerlerin tanımladığı homomorfizma olsun. Permütasyonları A3'teki gibi sağdan sola bileşkeleriz. Böylece $\bar\varphi(ab) = (1\,2)(1\,2\,3) = (2\,3)$ olur, çünkü $1 \mapsto 2 \mapsto 1$, $2 \mapsto 3 \mapsto 3$ ve $3 \mapsto 1 \mapsto 2$. Aynı şekilde $\bar\varphi(ba) = (1\,3)$ ve $\bar\varphi(b^2) = (1\,3\,2)$ bulunur. $S_3$'ün her elemanı bir değerdir, bu yüzden $\bar\varphi$ örtendir.

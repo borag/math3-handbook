@@ -1,7 +1,7 @@
 ---
 title: Poisson
 source: content/P1-probability/05-discrete-distributions/04-dl-poisson.md
-source_hash: "fadced1f"
+source_hash: "d989ba49"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir kitap sayfasında yaklaşık 2000 karakter vardır. Dizgicinin her karakteri
 $\lambda > 0$ olsun. Değerlerini $\{0, 1, 2, \ldots\}$ kümesinden alan bir $X$ rastgele değişkeni şu eşitliği sağlasın:
 $$ \mathbb{P}(X = k) = e^{-\lambda} \frac{\lambda^k}{k!} , \qquad k = 0, 1, 2, \ldots $$
 O zaman $X$ rastgele değişkeni $\lambda$ parametreli **Poisson dağılımı**na (Poisson distribution) sahiptir deriz. Bunu $X \sim \operatorname{Poisson}(\lambda)$ diye yazarız.
+:::
+
+::: lean def:poisson
 :::
 
 Sayılar pozitiftir ve üstel seri gereği toplamları $e^{-\lambda} e^{\lambda} = 1$ eder. Demek ki tanım bir olasılık kütle fonksiyonu verir. Siméon Denis Poisson bu dağılımı 1837'de, binom dağılımının bir limiti olarak buldu [@poisson1837].
@@ -60,6 +63,9 @@ $$ -x - 2x^2 \le -\frac{x}{1 - x} \le \log(1 - x) \le -x . $$
 Soldaki eşitsizlik, $\frac{x}{1-x} = x + \frac{x^2}{1 - x}$ ve $\frac{1}{1-x} \le 2$ olduğu için geçerlidir. $x = p_n$ koyun ve $n$ ile çarpın:
 $$ -n p_n - 2 (n p_n) p_n \le n \log(1 - p_n) \le -n p_n . $$
 $n p_n \to \lambda$ ve $p_n \to 0$ olduğundan iki sınır da $-\lambda$'ya gider. Böylece $n \log(1 - p_n) \to -\lambda$ olur. Üstel fonksiyon sürekli olduğundan $(1 - p_n)^n = e^{n \log(1 - p_n)} \to e^{-\lambda}$ olur.
+:::
+
+::: lean thm:poisson-limit
 :::
 
 $p_n = \lambda / n$ için $(1 - \lambda/n)^n \to e^{-\lambda}$ limiti, analiz dersindeki $(1 + x/n)^n \to e^x$ limitidir (@prop:elem-exp-limit). Yukarıdaki ispat, $n p_n \to \lambda$ olan her dizi için geçerlidir. @fig:dl-poisson-limit binom dağılımlarının limite ne kadar hızlı yaklaştığını gösteriyor.

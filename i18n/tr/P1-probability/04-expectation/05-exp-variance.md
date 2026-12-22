@@ -1,7 +1,7 @@
 ---
 title: Varyans, standart sapma ve momentler
 source: content/P1-probability/04-expectation/05-exp-variance.md
-source_hash: "f0577866"
+source_hash: "d7ca5039"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Oynaması hiçbir şeye mal olmayan iki oyun düşünün. Birincisinde adil bir 
 $X$, $\mathbb{E}[X^2] < \infty$ olan bir rastgele değişken olsun ve $\mu = \mathbb{E}[X]$ olsun. $X$'in **varyans**ı (variance) şudur:
 $$ \operatorname{Var}(X) = \mathbb{E}\big[(X - \mu)^2\big] , $$
 $X$'in **standart sapma**sı (standard deviation) ise $\sigma = \sqrt{\operatorname{Var}(X)}$ sayısıdır. Değişkenin adını belirtmemiz gerektiğinde $\sigma_X$ yazarız.
+:::
+
+::: lean def:variance
 :::
 
 Tanım $\mu$'ya ihtiyaç duyar, bu yüzden $X$ integrallenebilir olmalıdır. Bu, her $x$ için $|x| \le \frac12 (1 + x^2)$ olduğundan $\mathbb{E}[X^2] < \infty$ koşulundan çıkar. O zaman $(X - \mu)^2 = X^2 - 2\mu X + \mu^2$, doğrusallık nedeniyle integrallenebilirdir. Varyans bir karenin ortalaması olduğu için en az 0'dır. Birimi, $X$'in biriminin karesidir: metre cinsinden bir uzunluk için varyans metrekare cinsindendir. Standart sapmanın birimi $X$'in birimidir ve $X - \mu$ sapmasının tipik büyüklüğüdür.
@@ -63,6 +66,9 @@ Ortalama $X$'i, varyans $X^2$'yi kullanır. Daha yüksek kuvvetler şeklin başk
 $k \ge 1$ bir tam sayı olsun ve $X$, $\mathbb{E}[|X|^k] < \infty$ olan bir rastgele değişken olsun. $X$'in $k$ mertebeden **moment**i (moment) $\mathbb{E}[X^k]$ sayısıdır ve $k$ mertebeden merkezî momenti $\mathbb{E}[(X - \mathbb{E}[X])^k]$'dir.
 :::
 
+::: lean def:moment
+:::
+
 Yani ortalama birinci moment, varyans ikinci merkezî momenttir. @thm:lotus gereğince, kesikli bir $X$ için $\mathbb{E}[X^k] = \sum_x x^k p_X(x)$ ve yoğunluğu olan bir $X$ için $\mathbb{E}[X^k] = \int x^k f_X(x) \, dx$ olur.
 
 ::: proposition prop:exp-lower-moments (Alt momentler vardır)
@@ -71,6 +77,9 @@ $\mathbb{E}[|X|^k] < \infty$ ve $1 \le j \le k$ ise $\mathbb{E}[|X|^j] < \infty$
 
 ::: proof
 $|x| \le 1$ için $|x|^j \le 1$ ve $|x| > 1$ için $|x|^j \le |x|^k$ olur. Bu yüzden $|X|^j \le 1 + |X|^k$ olur ve monotonluk $\mathbb{E}[|X|^j] \le 1 + \mathbb{E}[|X|^k] < \infty$ verir.
+:::
+
+::: lean prop:exp-lower-moments
 :::
 
 ::: example ex:exp-moments-worked (Çözümlü bir örnek: düzgün dağılımın momentleri)

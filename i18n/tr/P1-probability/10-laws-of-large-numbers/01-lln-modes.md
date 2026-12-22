@@ -1,7 +1,7 @@
 ---
 title: Üç tür yakınsama
 source: content/P1-probability/10-laws-of-large-numbers/01-lln-modes.md
-source_hash: "e4b4b668"
+source_hash: "39803435"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \mathbb{P}(|X_n - X| > \varepsilon) \to 0 \quad \text{şu durumda: } n \to \i
 Bunu $X_n \xrightarrow{\mathbb{P}} X$ diye yazarız.
 :::
 
+::: lean def:convergence-in-probability
+:::
+
 $X_n$, $[0, \frac1n]$ üzerinde düzgün olsun. O zaman $\frac1n \le \varepsilon$ olur olmaz $\mathbb{P}(|X_n - 0| > \varepsilon) = 0$ olur, bu yüzden $X_n \xrightarrow{\mathbb{P}} 0$. $X_n$, $\frac1n$ olasılıkla $n$, aksi hâlde 0 olsun. O zaman $\mathbb{P}(|X_n| > \varepsilon) \le \frac1n$ olur, dolayısıyla yine $X_n \xrightarrow{\mathbb{P}} 0$, oysa her $n$ için $\mathbb{E}[X_n] = 1$'dir. Olasılıkta yakınsama ortalamalar hakkında hiçbir şey söylemez: küçük olasılıklı büyük bir değer onu bozmaz.
 
 ## Hemen hemen kesin yakınsama
@@ -28,6 +31,9 @@ $X_n$, $[0, \frac1n]$ üzerinde düzgün olsun. O zaman $\frac1n \le \varepsilon
 $X, X_1, X_2, \ldots$ aynı olasılık uzayında tanımlı rastgele değişkenler olsun. Şu koşul sağlanıyorsa dizi $X$'e **hemen hemen kesin yakınsar** (converges almost surely):
 $$ \mathbb{P}\big(\{\omega : X_n(\omega) \to X(\omega)\}\big) = 1 . $$
 Bunu $X_n \to X$ h.h.k. ya da $X_n \xrightarrow{\text{h.h.k.}} X$ diye yazarız.
+:::
+
+::: lean def:almost-sure-convergence
 :::
 
 Tanımdaki küme bir olaydır. Limit tanımına göre $X_n(\omega) \to X(\omega)$ olması, her $k \ge 1$ için, tüm $n \ge N$ değerlerinde $|X_n(\omega) - X(\omega)| \le \frac1k$ olacak biçimde bir $N$ bulunması demektir. Yani şu eşitlik vardır:
@@ -44,6 +50,9 @@ Yazı tura atmada @sec:lln-strong-law kısmındaki güçlü yasa, tura oranını
 $X, X_1, X_2, \ldots$ dağılım fonksiyonları $F, F_1, F_2, \ldots$ olan rastgele değişkenler olsun. Şu koşul sağlanıyorsa dizi $X$'e **dağılımda yakınsar** (converges in distribution):
 $$ F_n(x) \to F(x) \quad \text{şu koşulu sağlayan her } x \text{ için: } F \text{ orada süreklidir.} $$
 Bunu $X_n \xrightarrow{d} X$ diye yazarız.
+:::
+
+::: lean def:convergence-in-distribution
 :::
 
 Neden yalnızca süreklilik noktalarında? Sabitler olarak $X_n = \frac1n$ ve $X = 0$ olsun. Makul her yakınsama kavramı $X_n \to X$ vermelidir. Ama her $n$ için $F_n(0) = \mathbb{P}(\frac1n \le 0) = 0$ iken $F(0) = 1$'dir. 0 noktası $F$'nin bir sıçrama noktasıdır ve tanım onu yok sayar. Her $x \ne 0$ için $F_n(x) \to F(x)$ olur. Bölüm 11 dağılımda yakınsamayı ayrıntılı inceler, çünkü merkezî limit teoremi bu türden bir ifadedir.
@@ -71,6 +80,9 @@ $$ F_n(x) \le F(x + \varepsilon) + \mathbb{P}(|X_n - X| > \varepsilon) . $$
 Aynı biçimde, $X \le x - \varepsilon$ ise $X_n \le x$ ya da $|X_n - X| > \varepsilon$ olur, bu yüzden $F(x - \varepsilon) \le F_n(x) + \mathbb{P}(|X_n - X| > \varepsilon)$. $n \to \infty$ olsun. Büyük hata olasılıkları 0'a gider ve
 $$ F(x - \varepsilon) \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le F(x + \varepsilon) . $$
 Şimdi $\varepsilon \to 0$ olsun. $F$, $x$'te sürekli olduğundan iki uç da $F(x)$'e gider ve böylece $F_n(x) \to F(x)$ olur.
+:::
+
+::: lean prop:lln-probability-implies-distribution
 :::
 
 Karşıtlar yanlıştır. @fig:lln-modes gerektirmeleri ve geri dönüşü engelleyen örnekleri gösteriyor.
@@ -101,6 +113,9 @@ $X, X_1, X_2, \ldots$ aynı olasılık uzayında tanımlı rastgele değişkenle
 
 ::: proof
 $k \ge 1$ sabit olsun ve $B_k$, sonsuz çoklukta $n$ için $|X_n - X| > \frac1k$ olduğu olay olsun. Borel ve Cantelli'nin birinci lemması gereğince (@thm:borel-cantelli-first), $\mathbb{P}(B_k) = 0$. $B = \bigcup_k B_k$ olsun. Birleşim sınırına göre (@thm:union-bound), $\mathbb{P}(B) \le \sum_k \mathbb{P}(B_k) = 0$. $\omega \notin B$ ise her $k$ için yalnızca sonlu çoklukta $n$ için $|X_n(\omega) - X(\omega)| > \frac1k$ olur. Yani $X_n(\omega) \to X(\omega)$ olur ve bu, olasılığı 0 olan bir olayın dışında geçerlidir.
+:::
+
+::: lean lem:lln-fast-convergence
 :::
 
 ::: pitfall pit:lln-same-space (Aynı uzayda iki değişken)

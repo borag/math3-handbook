@@ -1,7 +1,7 @@
 ---
 title: Zayıf başlangıç kümelerinden başlangıç nesneleri
 source: content/F6-category-theory/07-adjoint-functor-theorems/02-aft-initial.md
-source_hash: "45eecba9"
+source_hash: "1152bc19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Başlangıç nesnesi, bütün kategorinin bir limitidir. Bu kısım bütün kate
 
 ::: definition def:aft-weakly-initial (Zayıf başlangıç kümesi)
 $\mathcal{C}$ bir kategori olsun. $\mathcal{C}$ kategorisinin nesnelerinden oluşan bir $W$ kümesinde, $\mathcal{C}$ kategorisinin her $X$ nesnesi için bir $w \in W$ ve en az bir $w \to X$ morfizması varsa, $W$ kümesine **zayıf başlangıç kümesi** (weakly initial set) denir.
+:::
+
+::: lean def:aft-weakly-initial
 :::
 
 Bir $I$ başlangıç nesnesi, $\{I\}$ zayıf başlangıç kümesini verir. Fark şudur: $W$ kümesinden çıkan morfizmaların tek olması gerekmez. Üç örnek şöyledir.
@@ -46,6 +49,9 @@ $$ h = h \circ m \circ r \circ e = k \circ m \circ r \circ e = k , $$
 çünkü $h \circ m = k \circ m$. Demek ki her nesneye $E$ nesnesinden tek bir morfizma vardır ve $E$ başlangıç nesnesidir.
 :::
 
+::: lean thm:aft-initial
+:::
+
 Üçüncü örnekte, zayıf başlangıç kümesinin çarpımı $P = \mathbb{Z}/1 \times \mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/6$ ve $p = (0, 1, 1, 1)$ ile $(P, p)$ ikilisidir. Bu ikili, izomorfizma farkıyla resimdeki $(\mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/6, (1, 1, 1))$ ikilisidir. $(P, p)$ ikilisinin bir endomorfizması $p$ elemanını sabit bırakır, dolayısıyla $p$ elemanının her katını da sabit bırakır. @fig:aft-weakly-initial içindeki resmin arkasındaki program, bu $6$ katın tek ortak sabit nokta olduğunu bulur. Böylece $E = \langle p \rangle$ olur ve $(E, p) \cong (\mathbb{Z}/6, 1)$ ikilisi başlangıç nesnesidir: $g^6 = 1$ olduğundan $1 \mapsto g$ olan bir $\mathbb{Z}/6 \to G$ homomorfizması vardır ve tektir. $\mathcal{E}$ kategorisi tam değildir. $(\mathbb{Z}/2, 0)$ ikilisinin sayılabilir sonsuz kopyasının bir $(Q, q)$ çarpımı, sonlu $\mathcal{E}((\mathbb{Z}/2, 0), (Q, q))$ kümesinden $\prod_n \mathcal{E}((\mathbb{Z}/2, 0), (\mathbb{Z}/2, 0))$ kümesine bir birebir örten fonksiyon verirdi. Her çarpanın $0$ ve birim olmak üzere $2$ elemanı olduğundan, bu kümeler çarpımının $2^{\aleph_0}$ elemanı vardır. Dolayısıyla $\mathcal{E}$ içinde böyle bir çarpım yoktur. İspat yalnızca dört ikilinin çarpımını ve sonlu bir morfizma kümesinin eşitleyicisini kullanır ve bunlar $\mathcal{E}$ içinde vardır.
 
 ## Küçük bir tam kategori bir ön sıralamadır
@@ -58,6 +64,9 @@ $\mathcal{C}$ küçük bir tam kategori olsun. O zaman $\mathcal{C}$ kategorisin
 
 ::: proof
 $f \ne g$ olan iki $X \to Y$ morfizması olduğunu varsayalım. $I$, $\mathcal{C}$ kategorisinin bütün morfizmalarının kümesi olsun ve $Y^I = \prod_{i \in I} Y$ olsun. Her $T \subseteq I$ alt kümesi için $u_T \colon X \to Y^I$, $i$ noktasındaki bileşeni $i \in T$ iken $f$, $i \notin T$ iken $g$ olan morfizma olsun. Farklı alt kümeler farklı bileşenler verir, bu yüzden @def:lim-product içindeki teklik gereğince $T \mapsto u_T$ birebirdir. Her $u_T$, $\mathcal{C}$ kategorisinin bir morfizmasıdır, dolayısıyla bu, birebir bir $j \colon \mathcal{P}(I) \to I$ fonksiyonu verir. $j(T)$ elemanını $T$ kümesine, diğer her elemanı $\varnothing$ kümesine gönderen $I \to \mathcal{P}(I)$ fonksiyonu örtendir. Bu, @thm:cantor-power-set ile çelişir.
+:::
+
+::: lean thm:aft-freyd-preorder
 :::
 
 Demek ki @thm:aft-initial içindeki zayıf başlangıç kümesi, bir ön sıralama dışında, bütün nesneler olamaz. Ön sıralama olmayan bir tam kategorinin nesneleri bir öz sınıf oluşturur ve teorem, bunların arasında her nesneye kendisinden bir morfizma bulunan bir küme ister. $\mathsf{Ord}^{\mathrm{op}}$ içinde böyle bir küme yoktur: bir ordinal kümesi $W$ için $\gamma = \bigcup W$ üst sınırı vardır ve $\gamma + 1$ ordinali, $\mathsf{Ord}^{\mathrm{op}}$ içinde $W$ kümesinden hiçbir morfizma almaz.

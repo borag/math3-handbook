@@ -1,7 +1,7 @@
 ---
 title: de Moivre ve Laplace teoremi
 source: content/P1-probability/11-central-limit-theorem/03-clt-de-moivre.md
-source_hash: "4c66e5d6"
+source_hash: "af9609c7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Girdi: $n$ sıra sayısı ve $m$ top sayısı. Çıktı: gözlerin $c_0, \ldots,
 4. | $r = 1, \ldots, n$ için: $\frac12$ olasılıkla $k = k + 1$ olsun
 5. | $c_k = c_k + 1$ olsun
 6. $c_0, \ldots, c_n$ değerlerini döndürün
+:::
+
+::: lean alg:galton-board
 :::
 
 `examples/P1/galton` içindeki Go fonksiyonu `Board` bu algoritmadır. `rng.IntN(2)` çağrısı adil bir paradır.

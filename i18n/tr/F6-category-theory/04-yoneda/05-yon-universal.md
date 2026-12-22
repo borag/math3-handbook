@@ -1,7 +1,7 @@
 ---
 title: Evrensel özellikler
 source: content/F6-category-theory/04-yoneda/05-yon-universal.md
-source_hash: "03e50b4a"
+source_hash: "4f0ee796"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Yoneda lemmasına göre, bir $\operatorname{Hom}(-, A) \Rightarrow F$ doğal dö
 $\mathcal{C}$ yerel olarak küçük bir kategori ve $F$, $\mathcal{C}$ üzerinde bir ön demet olsun. Bir $A$ nesnesi ile bir $a \in F(A)$ elemanından oluşan bir $(A, a)$ ikilisi şu özelliği taşıyorsa, bu ikiliye $F$'nin bir **evrensel eleman**ı (universal element) denir: her $Y$ nesnesi ve her $y \in F(Y)$ için $F(f)(a) = y$ olan tek bir $f \colon Y \to A$ morfizması vardır. Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörünün evrensel elemanı, $a \in G(A)$ olan ve her $Y$ ile her $y \in G(Y)$ için $G(f)(a) = y$ olan tek bir $f \colon A \to Y$ bulunan bir $(A, a)$ ikilisidir.
 :::
 
+::: lean def:yon-universal-element
+:::
+
 ::: proposition prop:yon-universal (Evrensel elemanlar temsillerdir)
 $F$, yerel olarak küçük bir kategori üzerinde bir ön demet olsun. Bir $(A, a)$ ikilisi, ancak ve ancak $\alpha^a \colon \operatorname{Hom}(-, A) \Rightarrow F$ bir doğal izomorfizma ise $F$'nin evrensel elemanıdır. Yani $F$'nin $(A, \alpha)$ temsilleri, $\alpha \mapsto (A, \alpha_A(1_A))$ ile evrensel elemanlarla eşleşir. Aynısı, $\operatorname{Hom}(A, -)$ ile, bir $\mathcal{C} \to \mathsf{Set}$ funktörü için de geçerlidir.
 :::
 
 ::: proof
 $\alpha^a_Y$ fonksiyonu $f$'yi $F(f)(a)$'ya gönderir. Dolayısıyla $(A, a)$, ancak ve ancak her $\alpha^a_Y$ birebir örten ise evrenseldir. @thm:fnt-componentwise-iso gereğince bu, $\alpha^a$ doğal dönüşümünün izomorfizma olması demektir. @thm:yon-lemma gereğince her $\alpha \colon \operatorname{Hom}(-, A) \Rightarrow F$ dönüşümü tek bir $a$ için $\alpha^a$'dır; bu $a$ elemanı $a = \alpha_A(1_A)$'dır. Kovaryant durum, @cor:yon-covariant ile aynı biçimde çıkar.
+:::
+
+::: lean prop:yon-universal
 :::
 
 Bir teorem $(A, a)$'nın bir funktörün evrensel elemanı olduğunu söylediğinde, $A$ nesnesinin $a$ ile birlikte bir **evrensel özellik** (universal property) taşıdığını söyleriz. @sec:yon-representable kısmındaki örnekler evrensel özelliklerdir. Kuvvet kümesi için $(\{0, 1\}, \{1\})$, $\mathcal{P}$'nin evrensel elemanıdır: her $T \subseteq Y$ alt kümesi, tek bir $f \colon Y \to \{0, 1\}$ fonksiyonu için $f^{-1}(\{1\})$'dir. Gruplar için $(\mathbb{Z}, 1)$, unutkan funktörün evrensel elemanıdır.
@@ -56,6 +62,9 @@ $F$, yerel olarak küçük bir kategori üzerinde bir ön demet olsun ve $(A, a)
 
 ::: proof
 @prop:yon-universal gereğince $\alpha^a \colon \operatorname{Hom}(-, A) \Rightarrow F$ ve $\alpha^b \colon \operatorname{Hom}(-, B) \Rightarrow F$ doğal izomorfizmalardır. Dolayısıyla $\gamma = (\alpha^b)^{-1} \circ \alpha^a$, $\operatorname{Hom}(-, A)$'dan $\operatorname{Hom}(-, B)$'ye bir doğal izomorfizmadır. @cor:yon-iso gereğince $\gamma = \operatorname{Hom}(-, h)$ olacak biçimde bir $h \colon A \to B$ izomorfizması vardır ve $h = \gamma_A(1_A)$'dır. O zaman $\alpha^b_A(h) = \alpha^a_A(1_A)$ olur, bu da $F(h)(b) = a$ demektir. $h' \colon A \to B$ için de $F(h')(b) = a$ ise $\alpha^b_A(h') = \alpha^b_A(h)$ olur ve $\alpha^b_A$ birebir olduğundan $h' = h$ çıkar. Kovaryant durum @cor:yon-covariant ile aynıdır ya da birinci durumu $\mathcal{C}^{\mathrm{op}}$ kategorisine uygulayarak çıkar.
+:::
+
+::: lean thm:yon-unique
 :::
 
 Teorem @ex:yon-universal örneklerine uygulandığında şunu söyler. $S$ üzerindeki iki serbest grup, $S$'yi sabit bırakan tek bir izomorfizma ile izomorftur. $V$ ve $W$'nin iki tensör çarpımı, $v \otimes w$'yi $v \otimes' w$'ye gönderen tek bir doğrusal dönüşümle izomorftur; bu, A2, @thm:tp-universal teoreminin madde 2'sidir. $X$ ve $Y$'nin iki çarpımı, izdüşümlere uyan tek bir dönüşümle homeomorftur. Bunların her biri önceden ayrı bir ispattı, şimdi her biri tek bir satırdır.

@@ -1,7 +1,7 @@
 ---
 title: Sözde rastgele sayılar
 source: content/P1-probability/13-simulation/01-sim-generators.md
-source_hash: "6691bd01"
+source_hash: "f8ef1743"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu bölümdeki her yöntem, düzgün sayılardan oluşan bir kaynakla başlar. B
 Bir **sözde rastgele üreteç** (pseudorandom generator), durumların sonlu bir $\Sigma$ kümesinden, adım adı verilen bir $f : \Sigma \to \Sigma$ dönüşümünden ve çıktı adı verilen bir $g : \Sigma \to [0, 1)$ dönüşümünden oluşur. Tohum adı verilen bir $s_0$ durumundan başlayarak $s_{k+1} = f(s_k)$ durumlarını hesaplar ve $k = 1, 2, \dots$ için $u_k = g(s_k)$ sayılarını döndürür.
 :::
 
+::: lean def:pseudorandom-generator
+:::
+
 Tanımda olasılık yoktur. $u_1, u_2, \dots$ sayıları, tohumun verdiği sabit bir dizidir. Bir üreteç, sorduğumuz sorular için dizi bağımsız düzgün değişkenlerden alınmış bir örneklem gibi davrandığında iyidir.
 
 ::: proposition prop:sim-period (Her üreteç yinelenir)
@@ -22,6 +25,9 @@ Bir üretecin $|\Sigma| = N$ durumu olsun. O zaman her tohum için $0 \le \mu < 
 
 ::: proof
 $s_0, s_1, \dots, s_N$ olmak üzere $N + 1$ durum, $N$ elemanlı bir kümede bulunur. Güvercin yuvası ilkesine göre bunlardan ikisi eşittir: $\mu + \lambda \le N$ olacak biçimde $\mu \ge 0$ ve $\lambda \ge 1$ için $s_\mu = s_{\mu + \lambda}$. Adım bir dönüşümdür, bu yüzden $s_{\mu + 1} = f(s_\mu) = f(s_{\mu + \lambda}) = s_{\mu + \lambda + 1}$ olur. Tümevarımla her $k \ge \mu$ için $s_{k + \lambda} = s_k$ bulunur. $u_k = g(s_k)$ çıktıları da aynı biçimde yinelenir.
+:::
+
+::: lean prop:sim-period
 :::
 
 Böyle $\lambda$ sayılarının en küçüğüne, üretecin bu tohumdan başlayan [periyot]{.idx} denir. Periyottan daha fazla sayı kullanan bir simülasyon aynı sayıları iki kez kullanır ve bu durumda hata çubukları yanlış olur.

@@ -1,7 +1,7 @@
 ---
 title: Ortak kütle fonksiyonları, ortak yoğunluklar ve marjinaller
 source: content/P1-probability/07-joint-distributions/02-jd-joint-densities.md
-source_hash: "2358e12b"
+source_hash: "1cd018c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Adil bir madenî parayı üç kez atın. $X$ ilk iki atıştaki tura sayısı, $
 ::: definition def:jd-joint-pmf (Ortak olasılık kütle fonksiyonu)
 Bir $(X, Y)$ rastgele vektörü, değerlerini sayılabilir bir $S \subseteq \mathbb{R}^2$ kümesinden alıyorsa kesiklidir. Bu vektörün **ortak olasılık kütle fonksiyonu** (joint probability mass function), kısaca ortak pmf, şöyle tanımlanır:
 $$ p_{X,Y}(x, y) = \mathbb{P}(X = x, \ Y = y) , \qquad (x, y) \in \mathbb{R}^2 . $$
+:::
+
+::: lean def:jd-joint-pmf
 :::
 
 İkili, ancak ve ancak $X$ ve $Y$ kesikli olduğunda kesiklidir: $X$ değerlerini $S_1$ kümesinden, $Y$ ise $S_2$ kümesinden alıyorsa $(X, Y)$ değerlerini sayılabilir $S_1 \times S_2$ kümesinden alır. Ortak pmf en az 0'dır, $S$'nin dışında 0'dır ve değerlerinin toplamı sayılabilir toplamsallık gereği 1'dir. Düzlemin bir $B$ kümesi için şu eşitlik geçerlidir:
@@ -28,6 +31,9 @@ Para örneğinde üçüncü atış yazı olduğunda $X = Y$, tura olduğunda $Y 
 
 ::: definition def:marginal (Marjinal dağılım)
 $(X, Y)$ bir rastgele vektör olsun. $X$'in dağılımı ve $Y$'nin dağılımı, $(X, Y)$'nin **marjinal dağılım**larıdır (marginal distributions), kısaca marjinallerdir. Aynı biçimde $(X_1, \ldots, X_n)$'nin marjinalleri, $X_i$ koordinatlarının dağılımlarıdır.
+:::
+
+::: lean def:marginal
 :::
 
 ::: proposition prop:jd-marginal-pmf (Marjinal pmf'ler)
@@ -56,6 +62,9 @@ $$ \mathbb{P}(a < X \le b, \ c < Y \le d) = \int_a^b \!\! \int_c^d f(x, y) \, dy
 $(X, Y)$'nin bir ortak yoğunluğunu $f_{X,Y}$ ile gösteririz. $(X_1, \ldots, X_n)$'nin ortak yoğunluğu, $\mathbb{R}^n$ içindeki kutularla aynı biçimde tanımlanır.
 :::
 
+::: lean def:joint-density
+:::
+
 Dikdörtgenlerden diğer bölgeleri elde ederiz. $B$, sonlu sayıda doğru ve grafikle sınırlanan bir bölge olsun. O zaman şu eşitlik geçerlidir:
 $$ \mathbb{P}\big((X, Y) \in B\big) = \iint_B f_{X,Y}(x, y) \, dx \, dy . $$
 Her iki taraf da dikdörtgenler üzerinde aynı değeri alan olasılıklardır ve N6 bunların bütün Borel kümelerinde aynı olduğunu ispatlar. Özellikle $F_{X,Y}(x, y) = \int_{-\infty}^x \int_{-\infty}^y f$ olur, $f$'nin altındaki toplam hacim 1'dir ve $f$'nin sürekli olduğu bir noktada $\partial^2 F_{X,Y} / \partial x \, \partial y = f$. @fig:jd-joint-density-surface içindeki resim bir ortak yoğunluğu yüzey olarak gösteriyor.
@@ -73,6 +82,9 @@ $$ f_X(x) = \int_{-\infty}^{\infty} f(x, y) \, dy , \qquad f_Y(y) = \int_{-\inft
 $\{X \le x\}$ olayı, $B = (-\infty, x] \times \mathbb{R}$ yarı düzlemi için $\{(X, Y) \in B\}$ olayıdır. $B$ üzerindeki hacmi, $y$ üzerindeki integral içte olacak şekilde bir ardışık integral olarak hesaplayın:
 $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y) \, dy \Big) du = \int_{-\infty}^{x} f_X(u) \, du . $$
 Bu, yoğunluğun tanımıdır (@def:density). $Y$ için ispat, $x$ üzerindeki integral içte olacak şekilde aynıdır.
+:::
+
+::: lean prop:jd-marginal-density
 :::
 
 ::: example ex:jd-x-plus-y (Kare üzerinde bir yoğunluk)
@@ -108,6 +120,9 @@ $$ \mathbb{E}[g(X, Y)] = \iint_{\mathbb{R}^2} g(x, y) \, f(x, y) \, dx \, dy . $
 
 ::: proof
 Madde 1'in ispatı, @thm:lotus teoreminin 1. maddesinin ispatıyla kelimesi kelimesine aynıdır: $S$'nin $(x, y)$ noktalarını $g$'nin değerine göre gruplayın. Madde 2 N6'da ispatlanır. Sonlu sayıda $v_k$ değeri alan ve $B_k$ bölgelerinde sabit olan bir $g$ için bu, $\mathbb{P}(g(X, Y) = v_k) = \iint_{B_k} f$ eşitliğinden çıkar.
+:::
+
+::: lean thm:jd-lotus
 :::
 
 Örneğin @ex:jd-x-plus-y içindeki $x + y$ yoğunluğu için $\mathbb{E}[XY] = \int_0^1 \int_0^1 xy(x + y) \, dy \, dx = 2 \int_0^1 \int_0^1 x^2 y \, dy \, dx = \frac13$.

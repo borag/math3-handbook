@@ -1,7 +1,7 @@
 ---
 title: Dallanma süreçleri
 source: content/P1-probability/09-generating-functions-and-transforms/03-gf-branching.md
-source_hash: "437a5aad"
+source_hash: "978bdeb6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $(p_k)_{k \ge 0}$, $\{0, 1, 2, \ldots\}$ üzerinde bir olasılık kütle fonksiy
 $$ Z_{n+1} = \xi_{n,1} + \xi_{n,2} + \cdots + \xi_{n, Z_n} , \qquad n \ge 0 , $$
 $Z_0, Z_1, Z_2, \ldots$ dizisine **dallanma süreci** (branching process) denir. Galton-Watson süreci de denir. Şu sayıya **tükenme olasılığı** (extinction probability) denir:
 $$ q = \mathbb{P}(Z_n = 0 \text{ şu değerlerden biri için: } n) . $$
+:::
+
+::: lean def:branching-process
 :::
 
 Burada $Z_n$, $n$'inci kuşağın büyüklüğüdür ve $\xi_{n,i}$, $n$'inci kuşağın $i$'inci üyesinin çocuk sayısıdır. Ortalama çocuk sayısını $\mu = \sum_k k p_k$ ile yazarız. Bu değer $+\infty$ da olabilir.
@@ -71,6 +74,9 @@ $\mu \le 1$ olsun ve $0 \le s < 1$ alalım. Ortalama değer teoremine (@thm:mean
 $\mu > 1$ olsun. $G'(s_0) > 1$ olan bir $s_0 < 1$ seçin ve $s_0 < s < 1$ alın. Ortalama değer teoremi, $h(1) - h(s) = h'(c)(1 - s)$ olacak şekilde bir $c \in (s, 1)$ verir ve $h'(c) > G'(s_0) - 1 > 0$ olur. Yani $h(s) < 0$. $h(0) \ge 0$ olduğundan ara değer teoremi (@thm:intermediate-value), $h$'nin $[0, s]$ içinde bir sıfırını verir. Böylece $G$'nin 1'in altında bir sabit noktası vardır ve madde 1 gereğince $q < 1$ olur.
 :::
 
+::: lean thm:extinction-probability
+:::
+
 $p_1 = 1$ durumu basit olduğu için dışarıda bırakıldı: her adamın tek bir oğlu vardır, her $n$ için $Z_n = 1$ olur ve $\mu = 1$ olduğu hâlde $q = 0$ olur. Açılıştaki dağılım için $\mu = 1.25 > 1$ ve teorem $q = \frac12$ olduğunu doğrular.
 
 ## Simülasyon
@@ -86,6 +92,9 @@ Teorem simülasyonla sınanabilir. Süreci çok kez çalıştırır ve sönen ç
 6. | | döl dağılımından $z$ değer çekin ve $z$'yi bunların toplamına eşitleyin
 7. | $z = 0$ ise $e$'ye 1 ekleyin
 8. $e / N$ değerini, yani sönen çalıştırmaların oranını döndürün
+:::
+
+::: lean alg:branching
 :::
 
 Go sürümü her değeri ters çevirmeyle çeker: bir düzgün sayıyı dağılımın $p_0, p_0 + p_1, \ldots$ kısmi toplamlarıyla karşılaştırır.

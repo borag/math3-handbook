@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/11-central-limit-theorem/exercises.md
-source_hash: "f5d03ce4"
+source_hash: "3bed82bc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ example {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpace Ω']
 ```
 
 Sonra ifadenin neden $\sigma\sqrt n$ ile değil $\sqrt n$ ile bölündüğünü ve @prop:clt-affine önermesinin bunu @thm:clt teoremiyle nasıl bağladığını açıklayın.
+:::
+
+::: lean exr:clt-lean
 :::
 
 ::: exercise exr:clt-berry-esseen-n {level=2}

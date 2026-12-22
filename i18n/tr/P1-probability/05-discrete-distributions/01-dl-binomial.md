@@ -1,7 +1,7 @@
 ---
 title: Bernoulli ve binom
 source: content/P1-probability/05-discrete-distributions/01-dl-binomial.md
-source_hash: "968fce9e"
+source_hash: "75fdca01"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ En basit rastgele değişken iki değer alır. Deney ne olursa olsun, 1 değerin
 $0 \le p \le 1$ olsun. $\mathbb{P}(X = 1) = p$ ve $\mathbb{P}(X = 0) = 1 - p$ ise $X$ rastgele değişkeni $p$ parametreli **Bernoulli dağılımı**na (Bernoulli distribution) sahiptir deriz. Bunu $X \sim \operatorname{Ber}(p)$ diye yazarız.
 :::
 
+::: lean def:bernoulli
+:::
+
 $\mathbb{P}(A) = p$ olan bir $A$ olayının $\mathbf{1}_A$ göstergesi $\operatorname{Ber}(p)$ dağılımına sahiptir ve her Bernoulli değişkeni, $\{X = 1\}$ olayının göstergesidir. Bölüm 4, $\mathbb{E}[\mathbf{1}_A] = p$ ve $\operatorname{Var}(\mathbf{1}_A) = p(1 - p)$ sonuçlarını hesapladı (@ex:exp-variance-examples). Tura gelme olasılığı $p$ olan bir madenî paranın atışı, kız olan bir yenidoğan ve ilk yılında bozulan bir lamba örnek olarak verilebilir. Hangi sonucun başarı olduğunu söylediğimiz anda her biri bir Bernoulli denemesidir.
 
 ## Çok sayıda deneme
@@ -26,6 +29,9 @@ $\mathbb{P}(A) = p$ olan bir $A$ olayının $\mathbf{1}_A$ göstergesi $\operato
 $n \ge 1$ bir tam sayı ve $0 \le p \le 1$ olsun. $X$ rastgele değişkeni şu eşitliği sağlasın:
 $$ \mathbb{P}(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}, \qquad k = 0, 1, \ldots, n . $$
 O zaman $X$ rastgele değişkeni $n$ ve $p$ parametreli **binom dağılımı**na (binomial distribution) sahiptir deriz. Bunu $X \sim \operatorname{Bin}(n, p)$ diye yazarız.
+:::
+
+::: lean def:binomial
 :::
 
 Her birinin başarı olasılığı $p$ olan $n$ bağımsız denemedeki başarı sayısı bu dağılıma sahiptir. Tam olarak $k$ başarılı olan bir deneme dizisi, $k$ tane bir içeren $n$ harflik bir kelimedir. Bağımsızlık gereği böyle her kelimenin olasılığı $p^k (1 - p)^{n-k}$'dir ve başarıların yerlerinin her seçimi için bir tane olmak üzere $\binom{n}{k}$ tane böyle kelime vardır. Binom teoremi, olasılıkların toplamının $(p + 1 - p)^n = 1$ olduğunu gösterir, yani tanım bir olasılık kütle fonksiyonu verir. $\operatorname{Bin}(1, p)$ dağılımı $\operatorname{Ber}(p)$'dir.
@@ -74,6 +80,9 @@ $0 < p < 1$ olmak üzere $X \sim \operatorname{Bin}(n, p)$ olsun ve $b(k) = \mat
 $0 \le k < n$ için şu eşitlik geçerlidir:
 $$ \frac{b(k + 1)}{b(k)} = \frac{\binom{n}{k+1}}{\binom{n}{k}} \cdot \frac{p}{1 - p} = \frac{(n - k) \, p}{(k + 1)(1 - p)} . $$
 Bu oran ancak ve ancak $(n - k) p > (k + 1)(1 - p)$, yani $k < (n+1)p - 1$ ise 1'den büyüktür. Böylece değerler $k < (n+1)p - 1$ iken artar, sonra azalır. En büyük değer, $k \ge (n+1)p - 1$ olan ilk $k$ noktasındadır ve bu nokta $\lceil (n+1)p - 1 \rceil$'dir. $(n+1)p$ bir tam sayı değilse bu, $\lfloor (n+1)p \rfloor$'ye eşittir. Tam sayı ise $k = (n+1)p - 1$ noktasında oran 1'dir ve hem $k$ hem de $k + 1$ en büyük değeri verir.
+:::
+
+::: lean prop:dl-binomial-mode
 :::
 
 Sınav için $(n + 1)p = \frac{11}{4}$ olduğundan tepe değer 2'dir, @ex:dl-quiz bunu bulmuştu.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F6-category-theory/06-adjunctions/exercises.md
-source_hash: "8750287d"
+source_hash: "7649b019"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -118,6 +118,9 @@ example {C D : Type*} [Category C] [Category D] {F : C ⥤ D} {G : D ⥤ C}
 ```
 
 Mathlib'in bileşkeyi okların sırasıyla yazdığına dikkat edin: `f ≫ g`, $g \circ f$ demektir.
+:::
+
+::: lean exr:adj-lean-triangle
 :::
 
 ## Konuşalım

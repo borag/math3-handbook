@@ -1,7 +1,7 @@
 ---
 title: Rastgele değişkenin fonksiyonları
 source: content/P1-probability/03-random-variables/06-rv-transformations.md
-source_hash: "a8ad583a"
+source_hash: "a7317723"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ ve integrand $J$ üzerinde sürekli olduğundan analizin temel teoremi gereğinc
 $g$ azalan ise $\{Y \le y\} = \{X \ge h(y)\}$ olur ve aynı adımlar, $h' < 0$ olmak üzere, $-f_X(h(y)) h'(y)$ türevini verir. Her iki durumda da türev $f_X(h(y)) \lvert h'(y) \rvert$ olur.
 
 $F_Y$ fonksiyonu $\mathbb{R}$ üzerinde süreklidir: $J$ içinde türevlenebilirdir, $J$'nin bir uç noktasında ise olasılığın sürekliliği gereğince 0'a ya da 1'e yaklaşır. $J$'nin en çok iki uç noktası dışında sürekli bir türevi vardır, bu yüzden @prop:rv-density-facts önermesinin ters yönü gereğince bu türev $Y$'nin bir yoğunluğudur.
+:::
+
+::: lean thm:density-transform
 :::
 
 $\lvert h'(y) \rvert$ çarpanı, dönüşümün gerilmesidir. $g$ uzun bir aralığı kısa bir aralığa sıkıştırdığı yerde aynı olasılık daha kısa bir uzunluğa oturur, bu yüzden yoğunluk artar. Bir sonucu kontrol etmenin iyi bir yolu, integralinin 1 olduğuna bakmaktır.

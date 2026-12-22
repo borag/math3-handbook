@@ -1,7 +1,7 @@
 ---
 title: Dağılımlar
 source: content/P1-probability/03-random-variables/02-rv-distributions.md
-source_hash: "3653c268"
+source_hash: "251313f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bu taşımadan sonra sonuçlara artık ihtiyaç yoktur. $\mathbb{P}(4.5 < S \le 
 $X$, $(\Omega, \mathcal{F}, \mathbb{P})$ üzerinde bir rastgele değişken olsun. $X$'in **dağılım**ı (distribution), Borel kümeleri üzerinde şöyle tanımlanan $\mu_X$ fonksiyonudur:
 $$ \mu_X(B) = \mathbb{P}(X \in B) = \mathbb{P}\big(X^{-1}(B)\big), \qquad B \in \mathcal{B}(\mathbb{R}) . $$
 Bu fonksiyona $X$'in yasası (law) da denir. $\mu_X = \mu$ olduğunda $X$'in $\mu$ dağılımına sahip olduğunu söyler ve $X \sim \mu$ yazarız.
+:::
+
+::: lean def:distribution
 :::
 
 $\mu_X(B)$ değerleri vardır, çünkü $X$ ölçülebilirdir: her $X^{-1}(B)$ bir olaydır. @sec:rv-random-variables kısmındaki tanımın ikinci nedeni budur.
@@ -57,6 +60,9 @@ $\mu$, $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$ üzerinde bir olasılık ölçüs
 
 ::: proof
 Her Borel kümesi $B$ için $X^{-1}(B) = B$ ters görüntüsü $\mathcal{B}(\mathbb{R})$ içindedir, bu yüzden $X$ ölçülebilirdir ve $\mu_X(B) = \mu(X^{-1}(B)) = \mu(B)$ olur.
+:::
+
+::: lean prop:rv-canonical
 :::
 
 Bu yüzden bir olasılık kitabı, bir olasılık uzayı adı vermeden “$\mu$ dağılımlı bir $X$ rastgele değişkeni olsun” diyebilir: böyle bir uzay her zaman vardır. @sec:rv-quantiles kısmında, bir bilgisayarın kullanabileceği, düzgün $[0, 1]$ uzayı üzerinde başka bir tane kurarız.

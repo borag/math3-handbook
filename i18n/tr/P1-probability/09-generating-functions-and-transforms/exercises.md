@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/09-generating-functions-and-transforms/exercises.md
-source_hash: "6ebe078f"
+source_hash: "e0e59479"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Bu alıştırma, @alg:branching algoritmasının `examples/P1/branching` paketin
 
 ::: exercise exr:gf-lean-mgf-normal {level=2 lean=true}
 Mathlib'de `ProbabilityTheory.mgf X P t`, `P` ölçüsü altında moment üreten fonksiyon $\mathbb{E}[e^{tX}]$ değeridir. `HasLaw X (gaussianReal μ v) P` ise $X$'in $\mathcal{N}(\mu, v)$ dağılımına sahip olduğunu söyler. @prop:mgf-normal önermesini Lean'de yazın ve `ProbabilityTheory.mgf_gaussianReal` teoremiyle ispatlayın. Varyans $v$ hangi tiptedir?
+:::
+
+::: lean exr:gf-lean-mgf-normal
 :::
 
 ::: exercise exr:gf-binary-branching {level=2}

@@ -1,7 +1,7 @@
 ---
 title: Bağımsız rastgele değişkenler
 source: content/P1-probability/07-joint-distributions/03-jd-independence.md
-source_hash: "2956749d"
+source_hash: "f0591ac5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kırmızı bir zarla mavi bir zar atın. Kırmızı zardaki sayı, mavi zardaki 
 Aynı olasılık uzayında tanımlı $X_1, \ldots, X_n$ rastgele değişkenleri her $B_1, \ldots, B_n \subseteq \mathbb{R}$ Borel kümesi için şu eşitliği sağlıyorsa bunlara **bağımsız rastgele değişkenler** (independent random variables) denir:
 $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n) = \mathbb{P}(X_1 \in B_1) \cdots \mathbb{P}(X_n \in B_n) $$
 Sonsuz bir rastgele değişken ailesi, her sonlu alt ailesi bağımsızsa bağımsızdır.
+:::
+
+::: lean def:independent-random-variables
 :::
 
 Bir $I$ kümesinin dışındaki indisler için $B_i = \mathbb{R}$ alın: çarpım formülü o zaman indisleri $I$ içinde olan değişkenler için geçerli olur. Yani $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ olayları, Borel kümelerinin her seçimi için @def:mutually-independent anlamında karşılıklı bağımsızdır.
@@ -54,6 +57,9 @@ $$ F_{X,Y}(x, y) = \int_{-\infty}^x g \cdot \int_{-\infty}^y h = \int_{-\infty}^
 Bu durumda @thm:jd-independence-criterion bağımsızlığı verir.
 :::
 
+::: lean thm:independence-product-density
+:::
+
 ::: example ex:jd-independence-tests (Üç yoğunluk)
 1. $[0, 1]^2$ üzerinde $f(x, y) = 4xy$: bu $(2x)(2y)$'dir, dolayısıyla $X$ ve $Y$ bağımsızdır ve her birinin $[0, 1]$ üzerindeki yoğunluğu $2t$'dir.
 2. $[0, 1]^2$ üzerinde $f(x, y) = x + y$ (@ex:jd-x-plus-y): marjinallerin çarpımı $(x + \frac12)(y + \frac12)$'dir. Bu, $(0, 0)$ noktasında ve onun bir komşuluğunda $x + y$'den farklıdır. Yani $X$ ve $Y$ bağımlıdır.
@@ -74,6 +80,9 @@ $X_1, \ldots, X_n$ bağımsız olsun ve $g_1, \ldots, g_n : \mathbb{R} \to \math
 
 ::: proof
 $B_i$ Borel kümeleri için $\{g_i(X_i) \in B_i\} = \{X_i \in g_i^{-1}(B_i)\}$ olur ve $g_i^{-1}(B_i)$ kümeleri Borel'dir. Yani $g_i(X_i)$ için çarpım formülü, $X_i$ için başka kümelerle yazılmış çarpım formülüdür. İkinci iddia için $V = (X_1, \ldots, X_k)$ ve $W = (X_{k+1}, \ldots, X_n)$ olsun. Tek noktalı kümelerle çarpım formülü, bütün $v$ ve $w$ değerleri için $\mathbb{P}(V = v, W = w) = \mathbb{P}(V = v) \, \mathbb{P}(W = w)$ verir. Böylece $V$ ve $W$ bağımsız kesikli rastgele vektörlerdir. @thm:independence-product-density teoreminin 1. maddesinin ispatı, $x$ ve $y$ yerine $v$ ve $w$ noktalarıyla, herhangi $G$ ve $H$ fonksiyonları için $\mathbb{P}(G(V) \in B, H(W) \in C) = \mathbb{P}(G(V) \in B) \, \mathbb{P}(H(W) \in C)$ verir.
+:::
+
+::: lean prop:jd-functions-independent
 :::
 
 Gruplama iddiası “kesikli” sözcüğü olmadan da, N6'daki teklik teoremiyle geçerlidir. Biz onu yalnızca kesikli değişkenler ve ortak yoğunluğu olan değişkenler için kullanıyoruz; orada çarpanlara ayrılmış yoğunluktan çıkar.

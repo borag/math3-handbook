@@ -1,7 +1,7 @@
 ---
 title: "Toplamsal kategoriler"
 source: content/F6-category-theory/09-abelian-categories/02-abc-additive.md
-source_hash: "3b76f417"
+source_hash: "dd52de03"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Değişmeli grupların $f, g \colon A \to B$ homomorfizmalarının $(f + g)(x) =
 ::: definition def:abc-preadditive (Ön toplamsal kategori)
 Bir **ön toplamsal kategori** (preadditive category), bir $\mathcal{C}$ kategorisi ile her $\operatorname{Hom}(X, Y)$ kümesi üzerinde, bileşkeyi bilineer yapan bir değişmeli grup yapısından oluşur. Yani bütün $k \colon W \to X$, $f, g \colon X \to Y$ ve $h \colon Y \to Z$ morfizmaları için şunlar geçerlidir:
 $$ h \circ (f + g) = h \circ f + h \circ g , \qquad (f + g) \circ k = f \circ k + g \circ k . $$
+:::
+
+::: lean def:abc-preadditive
 :::
 
 Bilineerlik $h \circ 0 = 0$ ve $0 \circ k = 0$ ile $h \circ (-f) = -(h \circ f)$ eşitliklerini verir. Üç örnek verelim.
@@ -50,12 +53,18 @@ Demek ki $A \oplus B$ bir çarpımdır. Bütün morfizmaları ters çevirip $i_k
 Madde 2 için, dört $p_k i_j$ eşitliği $i_1$ ve $i_2$'nin seçimi gereğince geçerlidir. $e = i_1 p_1 + i_2 p_2$ alın. O zaman $p_1 e = p_1 i_1 p_1 + p_1 i_2 p_2 = p_1$ ve aynı biçimde $p_2 e = p_2$ olur. $1_P$ birim morfizması da $p_1 1_P = p_1$ ve $p_2 1_P = p_2$ eşitliklerini sağlar. Çarpımın evrensel özelliğindeki teklik gereğince $e = 1_P$ olur. Düal argüman önermeyi bir koçarpım için ispatlar.
 :::
 
+::: lean thm:abc-biproduct
+:::
+
 Demek ki ön toplamsal bir kategoride aynı nesnelerin sonlu bir çarpımı ile sonlu bir koçarpımı aynı nesnedir. A3'ün gösterdiği gibi $\mathsf{Ab}$'de $A \times B$ çarpımı ile $A \oplus B$ direkt toplamı uyuşur. $\mathsf{Grp}$'de $G \times H$ çarpımı ile $G \ast H$ serbest çarpımı farklıdır ve @exr:abc-grp-not-additive, $\mathsf{Grp}$'nin ön toplamsal bir yapısı olmadığını gösterir. @exr:abc-prove-biproduct, madde 1'in koçarpım yarısını düalite kullanmadan yazar.
 
 ## Toplamsal kategoriler ve toplamsal funktörler
 
 ::: definition def:abc-additive (Toplamsal kategori ve toplamsal funktör)
 Bir **toplamsal kategori** (additive category), bir sıfır nesnesi ve herhangi iki nesnesinin bir biçarpımı olan ön toplamsal bir kategoridir. Ön toplamsal kategoriler arasındaki bir $F \colon \mathcal{C} \to \mathcal{D}$ funktörü, $\mathcal{C}$'nin bütün $f, g \colon X \to Y$ morfizmaları için $F(f + g) = F(f) + F(g)$ ise bir **toplamsal funktör**dür (additive functor).
+:::
+
+::: lean def:abc-additive
 :::
 
 Nesne sayısı üzerinde tümevarımla, bir toplamsal kategoride nesnelerin her sonlu ailesinin bir biçarpımı vardır. Bir toplamsal funktör bir biçarpımın beş eşitliğini korur, çünkü bunlar yalnızca bileşkeleri, toplamları, sıfırları ve birim morfizmaları kullanır. Demek ki her biçarpımı bir biçarpıma gönderir. $F(0) = F(0 + 0) = F(0) + F(0)$ olduğundan sıfır morfizmalarını da sıfır morfizmalarına gönderir. Toplamsal kategorilere üç örnek verelim.
@@ -89,6 +98,9 @@ dolayısıyla $f \mapsto (f_{ij})$, $\operatorname{Hom}(A, B)$'den, elemanları 
 ::: proof
 $f$'nin iki yanına $1_B = \sum_i i_i p_i$ ve $1_A = \sum_j i_j p_j$ yerleştirin. Bilineerlik $f = \sum_{i, j} i_i (p_i f i_j) p_j$ verir ve bu, gösterilen formüldür. Demek ki elemanlar $f$'yi belirler. Tersine, herhangi bir $(h_{ij})$ matrisi için $h = \sum_{i, j} i_i h_{ij} p_j$ morfizması $p_k h i_l = h_{kl}$ eşitliğini sağlar, çünkü $i \ne k$ için $p_k i_i = 0$ ve $j \ne l$ için $p_j i_l = 0$ olur. Demek ki fonksiyon birebir örtendir. Bilineerlik gereğince toplam eleman eleman alınır. Bileşke için şu bulunur:
 $$ (g f)_{kj} = p_k g f i_j = p_k g \Big( \sum_i i_i p_i \Big) f i_j = \sum_i g_{ki} f_{ij} . $$
+:::
+
+::: lean prop:abc-matrices
 :::
 
 $\mathsf{Ab}$'de $A_j = B_i = \mathbb{Z}$ olduğunda her $f_{ij}$ bir tam sayıyla çarpmadır ve @prop:abc-matrices, $f$'nin tam sayı matrisini verir (@prop:modh-free-matrices). Biçarpımın dönüşümleri de matristir: $i_1 = \left(\begin{smallmatrix} 1 \\ 0 \end{smallmatrix}\right)$ ve $p_1 = \left(\begin{smallmatrix} 1 & 0 \end{smallmatrix}\right)$. Bir $R$ halkası ve bir $M$ modülü için $M^n$'nin endomorfizmaları, $\operatorname{End}(M)$ halkası üzerindeki $n \times n$ matrislerdir. $M = R$ için, dönüşümler soldan etki ettiğinde bu halka $R^{\mathrm{op}}$'tur ve A4'ün matrisleri geri gelir.

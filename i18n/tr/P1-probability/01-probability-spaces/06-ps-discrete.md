@@ -1,7 +1,7 @@
 ---
 title: Kesikli olasılık uzayları
 source: content/P1-probability/01-probability-spaces/06-ps-discrete.md
-source_hash: "5cbf2f6e"
+source_hash: "81174b61"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ ve bu, $[0, \infty]$ içinde bir sayıdır. $A = \{a_1, a_2, a_3, \ldots\}$ tekr
 $\Omega$ sayılabilir bir küme olsun ve $p : \Omega \to [0, \infty)$, $\sum_{\omega \in \Omega} p(\omega) = 1$ olan ağırlıklar olsun. Her $A \subseteq \Omega$ için şunu alalım:
 $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) . $$
 $(\Omega, \mathcal{P}(\Omega), \mathbb{P})$ üçlüsüne bir **kesikli olasılık uzayı** (discrete probability space), $p$'ye de bu uzayın ağırlık fonksiyonu denir.
+:::
+
+::: lean def:discrete-probability-space
 :::
 
 Tanım bu üçlüye olasılık uzayı der. Sonraki önerme, üçlünün bu adı hak ettiğini gösterir.

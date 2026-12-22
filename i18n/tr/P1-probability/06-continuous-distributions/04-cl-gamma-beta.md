@@ -1,7 +1,7 @@
 ---
 title: Gama ve beta dağılımları
 source: content/P1-probability/06-continuous-distributions/04-cl-gamma-beta.md
-source_hash: "7045e80b"
+source_hash: "4f86ec32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Burada ikinci terim $k = 0$ için yoktur. Demek ki $1 - Q$, $(0, \infty)$ üzeri
 $\alpha > 0$ ve $\lambda > 0$ olsun. Bir $X$ rastgele değişkeninin yoğunluğu aşağıdaki fonksiyonsa $X$'in şekil parametresi $\alpha$ ve hız parametresi $\lambda$ olan **gama dağılımı** (gamma distribution) vardır denir:
 $$ f(x) = \begin{cases} \dfrac{\lambda^\alpha}{\Gamma(\alpha)} \, x^{\alpha - 1} e^{-\lambda x} , & x > 0 , \\[1ex] 0 , & x \le 0 . \end{cases} $$
 Bunu $X \sim \operatorname{Gamma}(\alpha, \lambda)$ diye yazarız.
+:::
+
+::: lean def:gamma-law
 :::
 
 $t = \lambda x$ dönüşümü $\int_0^\infty \lambda^\alpha x^{\alpha - 1} e^{-\lambda x} \, dx$ integralini $\int_0^\infty t^{\alpha - 1} e^{-t} \, dt = \Gamma(\alpha)$ integraline çevirir, bu yüzden $f$ bir yoğunluktur. $\operatorname{Gamma}(1, \lambda)$ dağılımı $\operatorname{Exp}(\lambda)$ dağılımıdır. $\alpha = r$ tam sayısı için bu dağılım, yukarıda bulduğumuz $r$'inci olayı bekleme süresinin limit dağılımıdır. Bölüm 7, $r$ tane bağımsız $\operatorname{Exp}(\lambda)$ değişkeninin toplamının $\operatorname{Gamma}(r, \lambda)$ dağılımına sahip olduğunu ispatlar. Bu, @prop:dl-negative-binomial-sum önermesinin sürekli karşılığıdır.
@@ -83,6 +86,9 @@ $c \to 0$ ve $d \to 1$ iken, $\alpha, \beta > 0$ olduğu için köşeli parantez
 3. $m = 1$ için $\mathrm{B}(1, n) = \int_0^1 (1 - x)^{n - 1} \, dx = \frac1n = \frac{(n - 1)!}{n!}$. Formül $m$ için geçerliyse, madde 2 $\mathrm{B}(m + 1, n) = \frac{m}{m + n} \cdot \frac{(m - 1)! (n - 1)!}{(m + n - 1)!} = \frac{m! \, (n - 1)!}{(m + n)!}$ verir. Bu, $m + 1$ için formüldür.
 :::
 
+::: lean prop:cl-beta-function
+:::
+
 Madde 3, her $\alpha, \beta > 0$ için geçerli olan şu genel özdeşliği akla getirir:
 $$ \mathrm{B}(\alpha, \beta) = \frac{\Gamma(\alpha) \, \Gamma(\beta)}{\Gamma(\alpha + \beta)} , $$ {#eq:cl-beta-gamma}
 İspatı $\Gamma(\alpha)\Gamma(\beta)$ çarpımını bir çeyrek düzlem üzerinde integral olarak yazar ve değişkenleri değiştirir. Bölüm 7 bunu, gereken ortak yoğunluklarla birlikte verir.
@@ -91,6 +97,9 @@ $$ \mathrm{B}(\alpha, \beta) = \frac{\Gamma(\alpha) \, \Gamma(\beta)}{\Gamma(\al
 $\alpha > 0$ ve $\beta > 0$ olsun. Bir $X$ rastgele değişkeninin yoğunluğu aşağıdaki fonksiyonsa $X$'in parametreleri $\alpha$ ve $\beta$ olan **beta dağılımı** (beta distribution) vardır denir:
 $$ f(x) = \begin{cases} \dfrac{x^{\alpha - 1} (1 - x)^{\beta - 1}}{\mathrm{B}(\alpha, \beta)} , & 0 < x < 1 , \\[1ex] 0 , & \text{aksi hâlde.} \end{cases} $$
 Bunu $X \sim \operatorname{Beta}(\alpha, \beta)$ diye yazarız.
+:::
+
+::: lean def:beta-law
 :::
 
 $\operatorname{Beta}(1, 1)$ dağılımı $\operatorname{Unif}(0, 1)$ dağılımıdır. $n$ bağımsız düzgün sayının maksimumu $\operatorname{Beta}(n, 1)$ dağılımına sahiptir, çünkü $\mathrm{B}(n, 1) = \frac1n$. $X \sim \operatorname{Beta}(\alpha, \beta)$ ise, @thm:density-transform ve @prop:cl-beta-function önermesinin 1. maddesi gereğince $1 - X \sim \operatorname{Beta}(\beta, \alpha)$ olur. @fig:cl-beta içindeki resim biçimleri gösteriyor. $\alpha = \beta$ için yoğunluk $\frac12$ etrafında simetriktir. İki parametre de 1'in altındaysa U biçimlidir, ikisi de 1'in üstündeyse tek tepelidir.
@@ -108,6 +117,9 @@ $$ \mathbb{E}[X] = \frac{\alpha}{\alpha + \beta} , \qquad \operatorname{Var}(X) 
 @thm:lotus gereğince, @prop:cl-beta-function önermesinin 2. maddesiyle $\mathbb{E}[X] = \mathrm{B}(\alpha + 1, \beta) / \mathrm{B}(\alpha, \beta) = \frac{\alpha}{\alpha + \beta}$ olur. Madde 2'yi iki kez uygulayın: $\mathbb{E}[X^2] = \mathrm{B}(\alpha + 2, \beta) / \mathrm{B}(\alpha, \beta) = \frac{(\alpha + 1) \alpha}{(\alpha + \beta + 1)(\alpha + \beta)}$. O zaman şu bulunur:
 $$ \operatorname{Var}(X) = \frac{\alpha (\alpha + 1)}{(\alpha + \beta)(\alpha + \beta + 1)} - \frac{\alpha^2}{(\alpha + \beta)^2} = \frac{\alpha \big( (\alpha + 1)(\alpha + \beta) - \alpha (\alpha + \beta + 1) \big)}{(\alpha + \beta)^2 (\alpha + \beta + 1)} , $$
 Paydaki parantezin değeri $\beta$'dır.
+:::
+
+::: lean prop:cl-beta-moments
 :::
 
 $\operatorname{Beta}(\alpha, \beta)$ dağılımının beklenen değeri, $\alpha + \beta$ içinde $\alpha$'nın payıdır. İki parametre sabit bir oranla büyüdüğünde varyans 0'a yakınsar ve dağılım beklenen değerinin yakınında toplanır.

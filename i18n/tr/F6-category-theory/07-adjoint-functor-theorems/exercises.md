@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F6-category-theory/07-adjoint-functor-theorems/exercises.md
-source_hash: "bc3f2cf9"
+source_hash: "01461966"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ example {C : Type u} [Category.{v} C] {D : Type u'} [Category.{v} D]
 ```
 
 Mathlib'in, $G$'nin bir sol eşleniği olduğu önermesini `G.IsRightAdjoint` diye yazdığına dikkat edin.
+:::
+
+::: lean exr:aft-lean
 :::
 
 ## Konuşalım

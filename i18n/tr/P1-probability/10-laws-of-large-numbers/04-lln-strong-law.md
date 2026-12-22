@@ -1,7 +1,7 @@
 ---
 title: Güçlü büyük sayılar yasası
 source: content/P1-probability/10-laws-of-large-numbers/04-lln-strong-law.md
-source_hash: "ba31a7e3"
+source_hash: "7acd565d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \mathbb{P}\big(|\overline{X}_n - \mu| > \varepsilon\big) = \mathbb{P}\big(T_n
 $\sum_n \frac{1}{n^2}$ serisi yakınsaktır, dolayısıyla her $\varepsilon > 0$ için $\sum_n \mathbb{P}(|\overline{X}_n - \mu| > \varepsilon) < \infty$ olur. @lem:lln-fast-convergence gereğince $\overline{X}_n$ hemen hemen kesin olarak $\mu$'ye yakınsar.
 :::
 
+::: lean thm:strong-law-fourth-moment
+:::
+
 Chebyshev eşitsizliği $\frac{\sigma^2}{n\varepsilon^2}$ sınırını verirdi ve $\sum \frac1n$ ıraksar. Dördüncü moment, serinin yakınsamasını sağlayan $\frac1n$ çarpanını kazandırır. @fig:lln-borel-cantelli bir koşu için mekanizmayı gösterir: ortalamanın $\mu \pm \varepsilon$ bandının dışında kaldığı $n$ zamanları sonludur.
 
 ::: figure fig:lln-borel-cantelli {fig=p1-borel-cantelli-strong width=1}
@@ -49,6 +52,9 @@ $A_1, A_2, \ldots$ aynı $p$ olasılığına sahip bağımsız olaylar olsun ve 
 
 ::: proof
 @thm:strong-law-fourth-moment teoremini $X_i = \mathbf{1}_{A_i}$ gösterge değişkenlerine, $\mu = p$ ve $K = 1$ ile uygulayın.
+:::
+
+::: lean cor:lln-frequency
 :::
 
 Bölüm 1'de olasılık aksiyomlarını, sıklık gibi davranan sayılar için kurallar olarak aldık. Bu sonuç çemberi kapatır: bu aksiyomlar üzerine kurulan modelde sıklıklar olasılıklara yakınsar. Gerçek dünyanın modele uyduğunu ispatlamaz. Modelin, tanımlamak için kurulduğu deneyimle tutarlı olduğunu gösterir.

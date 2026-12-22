@@ -1,7 +1,7 @@
 ---
 title: Genel tanım
 source: content/P1-probability/08-conditional-expectation/06-ce-general.md
-source_hash: "a8ab0630"
+source_hash: "b5fde472"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $X$ bir rastgele değişken ve $Y$ integrallenebilir bir rastgele değişken ols
 2. Her Borel kümesi $B$ için $\mathbb{E}[Y \, \mathbf{1}_{\{X \in B\}}] = \mathbb{E}[Z \, \mathbf{1}_{\{X \in B\}}]$ olur.
 
 Böyle bir $Z$'ye $\mathbb{E}[Y \mid X]$'in bir versiyonu da denir.
+:::
+
+::: lean def:ce-general
 :::
 
 ::: theorem thm:conditional-expectation-exists (Koşullu beklenen değerin varlığı ve tekliği)

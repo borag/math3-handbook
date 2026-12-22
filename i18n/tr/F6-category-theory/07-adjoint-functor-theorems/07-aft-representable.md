@@ -1,7 +1,7 @@
 ---
 title: Temsil edilebilir funktörler
 source: content/F6-category-theory/07-adjoint-functor-theorems/07-aft-representable.md
-source_hash: "e79a58aa"
+source_hash: "3fc13d47"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\mathcal{C}$ tam bir kategori olsun ve $H \colon \mathcal{C} \to \mathsf{Set}$ 
 $H \cong \mathcal{C}(A, -)$ ise $H$, @thm:lim-hom-preserves gereğince limitleri korur. Bir $x \in H(A)$ evrensel elemanı, @def:yon-universal-element gereğince istenen özelliğe sahip olan $\{(A, x)\}$ kümesini verir.
 
 Tersine, $\mathbf{1} = \{\ast\}$ olsun. Bir $y \in H(Y)$ elemanı bir $\mathbf{1} \to H(Y)$ fonksiyonudur, bu yüzden $\operatorname{el}(H)$ kategorisi $(\mathbf{1} \downarrow H)$ virgül kategorisidir. $H$ limitleri koruduğu için bu kategori, @lem:aft-comma-complete gereğince tamdır. $(A_i, x_i)$ ikilileri onun bir zayıf başlangıç kümesini oluşturur. @thm:aft-initial gereğince $\operatorname{el}(H)$ kategorisinin bir başlangıç nesnesi vardır ve @thm:yon-elements gereğince bu, $H$'nin bir evrensel elemanıdır. Böylece $H$ temsil edilebilirdir.
+:::
+
+::: lean thm:aft-representable
 :::
 
 Teorem, çözüm kümesini tek bir $\mathbf{1}$ nesnesinde kullanır. @thm:aft-general ise her $X$ kümesinde bir çözüm kümesi isterdi. Dört örnek verelim. İlk üçünde temsil eden nesne elle kurulabilir, ama teorem onun varlığını bu inşa olmadan ispatlar. Dördüncü funktör temsil edilebilir değildir.

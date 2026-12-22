@@ -1,7 +1,7 @@
 ---
 title: İki değişkenli normal dağılım
 source: content/P1-probability/07-joint-distributions/07-jd-bivariate-normal.md
-source_hash: "2849785b"
+source_hash: "ee2a2e10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ x^2 - 2\rho xy + y^2 = (1 - \rho^2) x^2 + (y - \rho x)^2 . $$ {#eq:jd-complet
 $-1 < \rho < 1$ olsun. Bir $(X, Y)$ rastgele vektörünün ortak yoğunluğu aşağıdaki fonksiyonsa $(X, Y)$'nin korelasyonu $\rho$ olan standart **iki değişkenli normal dağılım**ı (bivariate normal distribution) vardır denir:
 $$ f_\rho(x, y) = \frac{1}{2\pi\sqrt{1 - \rho^2}} \exp\Big( -\frac{x^2 - 2\rho xy + y^2}{2(1 - \rho^2)} \Big) . $$
 Daha genel olarak, $\mu_1, \mu_2 \in \mathbb{R}$ ve $\sigma_1, \sigma_2 > 0$ için $(\mu_1 + \sigma_1 X, \ \mu_2 + \sigma_2 Y)$ vektörü; ortalamaları $\mu_1, \mu_2$, standart sapmaları $\sigma_1, \sigma_2$ ve korelasyonu $\rho$ olan iki değişkenli normal dağılıma sahiptir.
+:::
+
+::: lean def:bivariate-normal
 :::
 
 $\rho = 0$ için yoğunluk, $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$ standart normal yoğunluğuyla $\varphi(x) \varphi(y)$'dir: bu, @fig:jd-joint-density-surface içindeki ok atışıdır.
@@ -54,6 +57,9 @@ $(X, Y)$, $\rho$ korelasyonlu iki değişkenli normal dağılıma sahip olsun. O
 
 ::: proof
 $X$ ve $Y$ bağımsızsa, @prop:jd-covariance-rules gereğince korelasyonsuzdur, yani $\rho = 0$. Tersine, $\rho = 0$ için standart yoğunluk $\varphi(x) \varphi(y)$ çarpımıdır, bu yüzden standart çift @thm:independence-product-density gereğince bağımsızdır. Genel çift $(\mu_1 + \sigma_1 X, \mu_2 + \sigma_2 Y)$ de o zaman @prop:jd-functions-independent gereğince bağımsızdır.
+:::
+
+::: lean thm:jd-bivariate-normal-independence
 :::
 
 Önermenin 3. maddesi ayrıca, standart iki değişkenli normal bir çiftin her $aX + bY$ doğrusal bileşiminin normal olduğunu gösterir. Gerçekten de $aX + bY$, $(a + b\rho) Z_1 + b s Z_2$ ile aynı dağılıma sahiptir. Bu, iki bağımsız normal değişkenin toplamıdır ve @ex:jd-normal-sum gereğince normaldir. Varyansı $(a + b\rho)^2 + b^2 s^2 = a^2 + 2ab\rho + b^2$'dir, tıpkı @thm:variance-of-sum sonucunun öngördüğü gibi.

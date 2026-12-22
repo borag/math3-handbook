@@ -1,7 +1,7 @@
 ---
 title: Yoneda lemması
 source: content/F6-category-theory/04-yoneda/03-yon-lemma.md
-source_hash: "7af5e5f0"
+source_hash: "b37793e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \theta \colon \operatorname{Nat}(\operatorname{Hom}(-, X), F) \to F(X) , \qqu
 fonksiyonu birebir örtendir. Tersi, $x \in F(X)$ elemanını, $f \colon Y \to X$ için $\alpha^x_Y(f) = F(f)(x)$ bileşenlerine sahip $\alpha^x$ dönüşümüne gönderir.
 2. $\mathcal{C}$ küçük olsun. O zaman $\theta$, $X$'te ve $F$'de doğaldır. $h \colon X' \to X$ için ve bir $\beta \colon F \Rightarrow G$ ön demet morfizması için
 $$ \theta(\alpha \circ \operatorname{Hom}(-, h)) = F(h)(\theta(\alpha)) , \qquad \theta(\beta \circ \alpha) = \beta_X(\theta(\alpha)) . $$
+:::
+
+::: lean thm:yon-lemma
 :::
 
 Burada $\operatorname{Hom}(-, h) \colon \operatorname{Hom}(-, X') \Rightarrow \operatorname{Hom}(-, X)$, $g \mapsto h \circ g$ dönüşümüdür. Bu dönüşüm doğaldır, çünkü $h \circ (g \circ f) = (h \circ g) \circ f$.
@@ -70,6 +73,9 @@ $\mathcal{C}$ yerel olarak küçük bir kategori olsun. Her $\alpha \colon \oper
 @thm:yon-lemma gereğince $\alpha = \alpha^h$ olacak biçimde tek bir $h \in \operatorname{Hom}(X, Y)$ vardır, yani $h = \alpha_X(1_X)$. $f \colon Z \to X$ için $\alpha^h_Z(f) = \operatorname{Hom}(f, Y)(h) = h \circ f$. Demek ki $\alpha^h = \operatorname{Hom}(-, h)$.
 :::
 
+::: lean cor:yon-hom
+:::
+
 ## Kovaryant biçim
 
 $\mathcal{C}$ hakkındaki her önermenin, $\mathcal{C}^{\mathrm{op}}$ hakkında bir düal önermesi vardır (@thm:cat-duality). Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü, $\mathcal{C}^{\mathrm{op}}$ üzerinde bir ön demettir ve $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. Böylece lemmanın ikinci bir biçimi vardır.
@@ -80,6 +86,9 @@ $\mathcal{C}$ yerel olarak küçük bir kategori, $G \colon \mathcal{C} \to \mat
 
 ::: proof
 @thm:yon-lemma teoremini $\mathcal{C}^{\mathrm{op}}$ üzerindeki $G$ ön demetine ve $A$ nesnesine uygulayın. $\mathcal{C}$'nin bir $f \colon A \to Y$ morfizması, $\mathcal{C}^{\mathrm{op}}$'un bir $Y \to A$ morfizmasıdır ve $G$ onu $G(f)$'ye gönderir.
+:::
+
+::: lean cor:yon-covariant
 :::
 
 Kovaryant biçim, işlemler hakkındaki bir soruyu yanıtlar. $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktör olsun. Bir $\tau \colon U \Rightarrow U$ doğal dönüşümü, her grup için bir $\tau_G \colon G \to G$ fonksiyonudur ve her $\psi$ homomorfizması için $\psi(\tau_G(g)) = \tau_{G'}(\psi(g))$ sağlanır. $g \mapsto g^n$ fonksiyonları bu türden işlemlerdir. Başkaları var mı? @ex:yon-representable gereğince $U \cong \operatorname{Hom}(\mathbb{Z}, -)$. Dolayısıyla @cor:yon-covariant gereğince işlemler, $U(\mathbb{Z}) = \mathbb{Z}$ kümesinin elemanlarıyla eşleşir ve $n$ için olan işlem $g \mapsto g^n$'dir. Bütün gruplar üzerinde tanımlı, bütün homomorfizmalarla değişen tek değişkenli her işlem bir kuvvettir.

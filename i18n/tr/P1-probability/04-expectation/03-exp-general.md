@@ -1,7 +1,7 @@
 ---
 title: Genel tanım
 source: content/P1-probability/04-expectation/03-exp-general.md
-source_hash: "4b631cdd"
+source_hash: "3a047b69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $X \ge 0$, bir olasılık uzayında tanımlı bir rastgele değişken olsun. Bek
 $$ \mathbb{E}[X] = \lim_{n \to \infty} \mathbb{E}[\psi_n(X)] \in [0, \infty] $$
 Şimdi $X$ herhangi bir rastgele değişken olsun ve $X^+ = \max(X, 0)$ ile $X^- = \max(-X, 0)$ alalım. Böylece $X = X^+ - X^-$ ve $|X| = X^+ + X^-$ olur. $\mathbb{E}[|X|] < \infty$ olduğunda $X$'e **integrallenebilir** (integrable) deriz. O zaman $\mathbb{E}[X^+]$ ve $\mathbb{E}[X^-]$ sonludur ve $X$'in beklenen değeri şudur:
 $$ \mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-] . $$
+:::
+
+::: lean def:expectation-general
 :::
 
 $X$'in beklenen değeri, $X$'in $\Omega$ üzerinde $\mathbb{P}$ ölçüsüne göre integralidir ve $\int_\Omega X \, d\mathbb{P}$ diye de yazılır. Her $\mathbb{E}[\psi_n(X)]$ yalnızca $\mathbb{P}(a \le X < b)$ ve $\mathbb{P}(X \ge n)$ olasılıklarını kullanır. Bu yüzden beklenen değer yalnızca $X$'in dağılımına bağlıdır: aynı dağılıma sahip iki rastgele değişkenin beklenen değeri aynıdır ya da ikisinin de beklenen değeri yoktur.

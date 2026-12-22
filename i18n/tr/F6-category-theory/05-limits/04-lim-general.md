@@ -1,7 +1,7 @@
 ---
 title: Bir diyagramın limiti
 source: content/F6-category-theory/05-limits/04-lim-general.md
-source_hash: "af7be8c3"
+source_hash: "e490004c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:lim-diagram (Diyagram)
 $J$ küçük bir kategori ve $\mathcal{C}$ bir kategori olsun. Bir $D \colon J \to \mathcal{C}$ funktörüne bu **kategoride diyagram** (diagram in a category) denir ve $J$'ye diyagramın biçimi denir. $J$'nin sonlu sayıda morfizması varsa diyagram sonludur.
+:::
+
+::: lean def:lim-diagram
 :::
 
 Biçim, diyagramın hangi nesnelere ve morfizmalara sahip olduğunu söyler. $D$ funktörü bunları $\mathcal{C}$ içinde çizer. Önceki kısımların biçimleri şunlardır.
@@ -29,6 +32,9 @@ $D \colon J \to \mathcal{C}$ bir diyagram olsun. $J$'nin her $i$ nesnesi için b
 Her $u \colon i \to j$ için $s_j \circ D(u) = s_i$ olacak biçimde $s_i \colon D(i) \to S$ morfizmaları olan bir $S$ nesnesine de bu **diyagram üzerinde kokoni** (cocone over a diagram) denir.
 :::
 
+::: lean def:lim-cone
+:::
+
 $D$ üzerindeki koniler ve morfizmaları, $\mathcal{C}$'nin bileşkesiyle bir kategori oluşturur. Bir $D \colon J \to \mathcal{C}$ diyagramı üzerinde bir koni, $D^{\mathrm{op}} \colon J^{\mathrm{op}} \to \mathcal{C}^{\mathrm{op}}$ diyagramı üzerinde bir kokonidir.
 
 Tepe nesnesi $T$ olan bir koni bir doğal dönüşümdür. $\Delta T \colon J \to \mathcal{C}$, $\Delta T(i) = T$ ve $\Delta T(u) = 1_T$ olan sabit funktör olsun. Bir $t \colon \Delta T \Rightarrow D$ doğal dönüşümünün bileşenleri $t_i \colon T \to D(i)$'dir ve $u \colon i \to j$ için karesi $D(u) \circ t_i = t_j \circ 1_T$ olur. Bu, bir koninin koşuludur.
@@ -37,6 +43,9 @@ Tepe nesnesi $T$ olan bir koni bir doğal dönüşümdür. $\Delta T \colon J \t
 
 ::: definition def:lim-limit (Limit ve kolimit)
 $D \colon J \to \mathcal{C}$ bir diyagram olsun. $D$ üzerindeki bir $(L, p)$ konisi için, $D$ üzerindeki her $(T, t)$ konisine karşılık $J$'nin her $i$ nesnesinde $p_i \circ u = t_i$ olan tek bir $u \colon T \to L$ morfizması varsa, $(L, p)$ konisine bu **diyagramın limiti** (limit of a diagram) denir. Bir $(S, s)$ kokonisi için, her $(T, t)$ kokonisine karşılık her $i$'de $v \circ s_i = t_i$ olan tek bir $v \colon S \to T$ varsa, $(S, s)$ kokonisine bu **diyagramın kolimiti** (colimit of a diagram) denir.
+:::
+
+::: lean def:lim-limit
 :::
 
 Yani bir limit, $D$ üzerindeki konilerin kategorisinin bir son nesnesidir; bir kolimit ise kokonilerin kategorisinin bir başlangıç nesnesidir. Bir limitin tepe nesnesine $\lim D$, bir kolimitin tepe nesnesine $\operatorname{colim} D$ yazarız. $p_i$ morfizmaları limitin izdüşümleridir, $s_i$ morfizmaları da kolimitin içermeleridir; bunlar kümeler arasındaki izdüşümler ya da içermeler olmasa bile böyle adlandırılır. @fig:lim-cone içindeki resim, kospan biçimi için bir koniyi, bir limiti ve çarpanlara ayırmayı çizer.
@@ -55,6 +64,9 @@ $(L, p)$ ve $(L', p')$, aynı $D$ diyagramının limitleri olsun. Her $i$ için 
 İki limit, $D$ üzerindeki konilerin kategorisinin son nesneleridir. @prop:lim-terminal-unique gereğince tek bir $m \colon (L', p') \to (L, p)$ koni morfizması vardır ve bu bir koni izomorfizmasıdır. Tersi bir koni morfizmasıdır, dolayısıyla $\mathcal{C}$'de bir izomorfizmadır. Kolimitler için durum düal önermedir.
 :::
 
+::: lean thm:lim-unique
+:::
+
 Teorem iki limitin eşit olduğunu söylemez ve $L$ ile $L'$ arasında yalnızca bir izomorfizma olduğunu da söylemez. İzdüşümlere uyan bir izomorfizma olduğunu ve bunun tek olduğunu söyler. İki ya da daha çok elemanlı bir $X$ kümesinin $X \times X$ çarpımı için, iki koordinatın yerini değiştirmek izdüşümlere uymayan bir $X \times X$ izomorfizmasıdır.
 
 ## Temsil olarak limitler
@@ -67,6 +79,9 @@ $\mathcal{C}$ yerel olarak küçük bir kategori ve $D \colon J \to \mathcal{C}$
 
 ::: proof
 $\operatorname{Cone}(-, D)$'nin bir evrensel elemanı, her $t \in \operatorname{Cone}(T, D)$ elemanının tek bir $u \colon T \to L$ için $\operatorname{Cone}(u, D)(p) = p \circ u$ olduğu bir $L$ nesnesi ve bir $p \in \operatorname{Cone}(L, D)$ elemanıdır (@def:yon-universal-element). Bu, @def:lim-limit koşuludur. @prop:yon-universal gereğince bir evrensel eleman $u \mapsto p \circ u$ doğal izomorfizmasını verir.
+:::
+
+::: lean prop:lim-representation
 :::
 
 Bu önerme ile @thm:lim-unique teoremi, @thm:yon-unique teoreminin bir özel durumudur. Önerme ayrıca $\operatorname{Hom}(T, \lim D)$'nin tepe nesnesi $T$ olan konilerin kümesi olduğunu söyler. Bu anlamda limit, bütün konilerin nesnesidir.
@@ -85,6 +100,9 @@ $D \colon J \to \mathsf{Set}$ bir diyagram olsun ve $J$ küçük olsun.
 ::: proof
 1. Her $p_i$ bir fonksiyondur ve $D(u) \circ p_i = p_j$ uyumluluk koşuludur, dolayısıyla $(L, p)$ bir konidir. $(T, t)$ bir koni olsun. $\tau \in T$ için $(t_i(\tau))_i$ ailesi uyumludur, çünkü $D(u)(t_i(\tau)) = t_j(\tau)$. Demek ki $m(\tau) = (t_i(\tau))_i$, $p_i \circ m = t_i$ olan bir $T \to L$ fonksiyonudur. Bu eşitlikler $m(\tau)$'nun her koordinatını belirlediği için tek fonksiyon odur.
 2. $s_i$ fonksiyonları bir kokoni oluşturur, çünkü $(i, x) \sim (j, D(u)(x))$. $(T, t)$ bir kokoni olsun. $(i, x)$ ve $(j, y)$ çiftleri üzerinde $t_i(x) = t_j(y)$ bağıntısı bir denklik bağıntısıdır ve üreten çiftleri içerir, çünkü $t_j(D(u)(x)) = t_i(x)$. Dolayısıyla $v([(i, x)]) = t_i(x)$ iyi tanımlıdır ve $v \circ s_i = t_i$ olur. Her sınıf bir $s_i(x)$ olduğundan böyle tek fonksiyon odur.
+:::
+
+::: lean prop:lim-set
 :::
 
 Bir kospan için bu, @ex:lim-pullbacks örneğindeki lif çarpımını verir. Paralel bir çift için @ex:lim-equalizers ve @ex:lim-coequalizers örneklerindeki eşitleyiciyi ve koeşitleyiciyi verir.

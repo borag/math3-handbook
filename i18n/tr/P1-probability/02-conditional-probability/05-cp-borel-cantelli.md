@@ -1,7 +1,7 @@
 ---
 title: Borel ve Cantelli lemmaları
 source: content/P1-probability/02-conditional-probability/05-cp-borel-cantelli.md
-source_hash: "0cb13b57"
+source_hash: "6aa91d29"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $A_1, A_2, \dots$ olaylar olsun. “$A_n$'lerden sonsuz çoğu gerçekleşir” 
 ::: definition def:limsup-events (Olayların üst limiti)
 $A_1, A_2, \dots$ olaylar olsun. $A_n$ olaylarından kurulan şu kümeye **olayların üst limiti** (limit superior of events) denir:
 $$\limsup_{n \to \infty} A_n = \bigcap_{m=1}^{\infty} \bigcup_{n=m}^{\infty} A_n.$$
+:::
+
+::: lean def:limsup-events
 :::
 
 ::: proposition prop:cp-limsup-infinitely-often (Üst limit “sonsuz kez”dir)
@@ -50,6 +53,9 @@ $$\mathbb{P}\big(\limsup_n A_n\big) \le \mathbb{P}(U_m) \le \sum_{n=m}^{\infty} 
 Sağ taraf yakınsak bir serinin kuyruğudur, bu yüzden $m \to \infty$ iken $0$'a yakınsar (N1, Bölüm 4). Sol taraf $m$'ye bağlı değildir, bu yüzden $0$'dır.
 :::
 
+::: lean thm:borel-cantelli-first
+:::
+
 Birinci lemma bağımsızlık gerektirmez. Birinci oyunda $\sum 1/n^2 = \pi^2/6$ sonludur, bu yüzden 1 olasılıkla yalnızca sonlu sayıda tura gelir.
 
 ::: example ex:cp-long-runs (Uzun tura serileri)
@@ -72,6 +78,9 @@ $\bigcup_{m} \bigcap_{n \ge m} A_n^c$ tümleyeninin olasılığının $0$ olduğ
 $m$'yi sabitleyin ve $N \ge m$ alın. @prop:cp-independent-complements gereğince $A_n^c$ olayları karşılıklı bağımsızdır, bu yüzden şu eşitsizlik sağlanır:
 $$\mathbb{P}\Big(\bigcap_{n=m}^{N} A_n^c\Big) = \prod_{n=m}^{N} \big(1 - \mathbb{P}(A_n)\big) \le \prod_{n=m}^{N} e^{-\mathbb{P}(A_n)} = \exp\Big(-\sum_{n=m}^{N} \mathbb{P}(A_n)\Big).$$
 Seri ıraksar, bu yüzden $m$'den $N$'ye kısmi toplamları $N \to \infty$ iken sonsuza ıraksar ve sağ taraf $0$'a yakınsar. $\bigcap_{n=m}^{N} A_n^c$ olayları $N$ büyüdükçe küçülür ve kesişimleri $\bigcap_{n \ge m} A_n^c$ olur. Olasılığın yukarıdan sürekliliğine göre $\mathbb{P}\big(\bigcap_{n \ge m} A_n^c\big) = \lim_{N} \mathbb{P}\big(\bigcap_{n=m}^{N} A_n^c\big) = 0$ olur.
+:::
+
+::: lean thm:borel-cantelli-second
 :::
 
 İkinci oyunda atışlar bağımsızdır ve $\sum 1/n = \infty$ olur, bu yüzden 1 olasılıkla sonsuz sayıda tura gelir. İki lemma birlikte bağımsız olaylar için keskin bir kural verir: $\sum \mathbb{P}(A_n)$ sonluysa sonsuz çoğunun gerçekleşme olasılığı $0$, sonsuzsa $1$'dir.

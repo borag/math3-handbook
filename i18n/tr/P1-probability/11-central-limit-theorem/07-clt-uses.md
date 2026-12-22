@@ -1,7 +1,7 @@
 ---
 title: Normal yaklaşımın kullanımı
 source: content/P1-probability/11-central-limit-theorem/07-clt-uses.md
-source_hash: "e1ccb2e0"
+source_hash: "08032f24"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ bu nicelik güçlü yasa gereğince hemen hemen kesin olarak $\sigma$'ya yakıns
 
 ::: definition def:confidence-interval (Güven aralığı)
 $\theta$ bilinmeyen bir sayı olsun ve $L$ ile $U$, verilerden hesaplanan, $L \le U$ olan rastgele değişkenler olsun. $\mathbb{P}(L \le \theta \le U) \ge 1 - \alpha$ olduğunda $[L, U]$ aralığı, $\theta$ için $1 - \alpha$ düzeyinde bir **güven aralığı**dır (confidence interval). $[L_n, U_n]$ aralıklarından oluşan bir dizi, $\mathbb{P}(L_n \le \theta \le U_n) \to 1 - \alpha$ olduğunda asimptotik $1 - \alpha$ düzeyine sahiptir.
+:::
+
+::: lean def:confidence-interval
 :::
 
 Varyansı sonlu olan bağımsız ve aynı dağılımlı veriler için şu aralığın asimptotik düzeyi $0.95$'tir:

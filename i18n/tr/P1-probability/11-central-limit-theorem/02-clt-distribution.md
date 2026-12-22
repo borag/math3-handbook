@@ -1,7 +1,7 @@
 ---
 title: Dağılımda yakınsama
 source: content/P1-probability/11-central-limit-theorem/02-clt-distribution.md
-source_hash: "5997d351"
+source_hash: "d527be63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ $F_n$ ve $F$, $Z_n$ ile $Z$'nin dağılım fonksiyonları olsun. O zaman $y_n = 
 $F$, $x$'te sürekli olduğundan ve $F$'nin süreklilik noktaları yoğun olduğundan, $F(x'') - F(x') < \varepsilon$ olacak biçimde $F$'nin $x' < x < x''$ süreklilik noktaları vardır. $y_n \to x$ olduğundan, yeterince büyük her $n$ için $x' < y_n < x''$ olur. $F_n$ artan olduğundan
 $$ F_n(x') \le F_n(y_n) \le F_n(x'') . $$
 Sol taraf $F(x') > F(x) - \varepsilon$ değerine, sağ taraf $F(x'') < F(x) + \varepsilon$ değerine gider. Böylece yeterince büyük her $n$ için $|F_n(y_n) - F(x)| < 2\varepsilon$ olur.
+:::
+
+::: lean prop:clt-affine
 :::
 
 $a_n = \frac{\sigma}{\sqrt n}$ için çarpan 0'a gider ve önerme uygulanmaz. Bu doğrudur: $\overline{X}_n = \mu + \frac{\sigma}{\sqrt n} Z_n$, $\mu$ sabitine yakınsar; bu, zayıf yasadır (@thm:weak-law). Merkezî limit teoremi aynı hataya $\sqrt n$ kuvvetinde bir büyüteçle bakar.

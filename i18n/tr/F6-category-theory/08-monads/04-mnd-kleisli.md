@@ -1,7 +1,7 @@
 ---
 title: "Kleisli ve Eilenberg-Moore kategorileri"
 source: content/F6-category-theory/08-monads/04-mnd-kleisli.md
-source_hash: "29632279"
+source_hash: "365ec511"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Her eşleniklik bir monad verir. Bu kısım geri yönde gider: her monad bir eş
 $(T, \eta, \mu)$, $\mathcal{C}$ üzerinde bir monad olsun. $\mathcal{C}_T$ **Kleisli kategorisi**nin (Kleisli category) nesneleri $\mathcal{C}$'nin nesneleridir. $\mathcal{C}_T$'de bir $X \to Y$ morfizması, $\mathcal{C}$'de bir $f \colon X \to T(Y)$ morfizmasıdır. $f \colon X \to T(Y)$ ile $g \colon Y \to T(Z)$'nin bileşkesi şudur:
 $$ g \circ_T f = \mu_Z \circ T(g) \circ f , $$
 ve $X$'in birim morfizması $\eta_X$'tir.
+:::
+
+::: lean def:mnd-kleisli
 :::
 
 Bir kategorinin yasaları monadın yasalarından çıkar. $f \colon X \to T(Y)$ için $\eta$'nın doğallığı ve sol birim yasası $f \circ_T \eta_X = \mu_Y \circ T(f) \circ \eta_X = \mu_Y \circ \eta_{T(Y)} \circ f = f$ verir. Sağ birim yasası $\eta_Y \circ_T f = \mu_Y \circ T(\eta_Y) \circ f = f$ verir. $h \colon Z \to T(W)$ için $\mu$'nün doğallığı ve birleşme yasası şunu verir:
@@ -66,6 +69,9 @@ for x, y := range f {
 $T$, $\mathcal{C}$ üzerinde bir monad olsun. $\mathcal{C}^T$ **Eilenberg-Moore kategorisi**nin (Eilenberg-Moore category) nesneleri $T$'nin cebirleri, morfizmaları cebir morfizmalarıdır. $U^T \colon \mathcal{C}^T \to \mathcal{C}$ unutkan funktörü $(X, a)$'yı $X$'e gönderir.
 :::
 
+::: lean def:mnd-eilenberg-moore
+:::
+
 @sec:mnd-algebras gereğince liste monadının Eilenberg-Moore kategorisi $\mathsf{Mon}$'dur, belki monadınınki noktalı kümelerin kategorisidir. Kuvvet kümesi monadınınki, tam kafeslerin ve en küçük üst sınırları koruyan fonksiyonların kategorisidir.
 
 ::: theorem thm:mnd-eilenberg-moore (Her monad bir eşleniklikten gelir)
@@ -78,6 +84,9 @@ $T$, $\mathcal{C}$ üzerinde bir monad olsun.
 ::: proof
 1. $(T(X), \mu_X)$ çifti, @sec:mnd-algebras kısmındaki serbest cebirdir ve $T(f)$ bir cebir morfizmasıdır. $b \circ \mu_Y = b \circ T(b)$ birleşme yasası, $b \colon (T(Y), \mu_Y) \to (Y, b)$'nin bir cebir morfizması olduğunu söyler. Bir $h \colon (Y, b) \to (Y', b')$ cebir morfizması için kobirimin doğallığı $h \circ b = b' \circ T(h)$'dir ve bu, tanımın kendisidir. Üçgen özdeşlikleri $\mu_X \circ T(\eta_X) = 1$ ve $b \circ \eta_Y = 1$, yani sağ birim yasası ve cebirin birim yasasıdır. @thm:adj-unit-counit gereğince bu bir eşlenikliktir. Monadı, birimi $\eta$ ve çarpması $U^T(\mu_X) = \mu_X$ olan $U^T F^T = T$'dir.
 2. $F_T$ funktörü bileşkeleri korur, çünkü birim yasası ve $\eta$'nın doğallığı gereğince $F_T(g) \circ_T F_T(f) = \mu \circ T(\eta) \circ T(g) \circ \eta \circ f = \eta \circ g \circ f$ olur. $G_T$ funktörü bileşkeleri korur, çünkü birleşme yasası ve $\mu$'nün doğallığı gereğince $G_T(g \circ_T f) = \mu \circ T(\mu) \circ T(T(g)) \circ T(f) = \mu \circ T(g) \circ \mu \circ T(f)$ olur. İkisi de birim morfizmaları korur, çünkü $F_T(1_X) = \eta_X$ ve $G_T(\eta_X) = \mu_X \circ T(\eta_X) = 1$. $\mathcal{C}_T(F_T(X), Y)$ ve $\mathcal{C}(X, G_T(Y))$ hom-kümelerinin ikisi de $X \to T(Y)$ morfizmalarının kümesidir. Birim ve kobirim diliyle, birim $\eta_X$'tir ve $Y$'deki kobirim, bir $T(Y) \to Y$ Kleisli morfizması olarak okunan $1_{T(Y)}$'dir. Üçgen özdeşlikleri $1_{T(X)} \circ_T (\eta_{T(X)} \circ \eta_X) = \eta_X$ ve $\mu_Y \circ \eta_{T(Y)} = 1$'dir. $g \colon Y \to T(Y')$ için kobirimin doğallığı $\mu_{Y'} \circ T(g) = \mu_{Y'} \circ \eta_{T(Y')} \circ \mu_{Y'} \circ T(g)$ olduğunu söyler ve bu, sol birim yasasıdır. Son olarak $G_T F_T(f) = \mu_Y \circ T(\eta_Y) \circ T(f) = T(f)$ ve $G_T(1_{T(X)}) = \mu_X$ olur.
+:::
+
+::: lean thm:mnd-eilenberg-moore
 :::
 
 ## Kleisli başlangıç, Eilenberg-Moore son nesnedir
@@ -93,6 +102,9 @@ $F \dashv G$, birimi $\eta$, kobirimi $\varepsilon$ ve monadı $T$ olan bir eşl
 
 1. $U^T \circ K = G$ ve $K \circ F = F^T$ olan tek bir $K \colon \mathcal{D} \to \mathcal{C}^T$ funktörü vardır. Bu funktör $K(Y) = (G(Y), G(\varepsilon_Y))$ ve $K(h) = G(h)$ ile verilir.
 2. $G \circ L = G_T$ ve $L \circ F_T = F$ olan tek bir $L \colon \mathcal{C}_T \to \mathcal{D}$ funktörü vardır. Bu funktör $L(X) = F(X)$ ve $f \colon X \to T(Y)$ için $L(f) = \varepsilon_{F(Y)} \circ F(f)$ ile verilir.
+:::
+
+::: lean thm:mnd-initial-terminal
 :::
 
 $K$ funktörü, eşlenikliğin **karşılaştırma funktörü**dür (comparison functor).

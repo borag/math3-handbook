@@ -1,7 +1,7 @@
 ---
 title: Kesikli dağılımlar
 source: content/P1-probability/13-simulation/03-sim-discrete.md
-source_hash: "c2379529"
+source_hash: "80305d49"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,10 +24,16 @@ $$ q(j) = \frac1n \Big( \mathrm{Prob}(j) + \sum_{i \,:\, \mathrm{Alias}(i) = j} 
 $q = p$ ise tablo, $p$ dağılımı için bir takma ad tablosudur.
 :::
 
+::: lean def:alias-table
+:::
+
 Örnekleyici, $\{0, \dots, n - 1\}$ üzerinde düzgün bir $I$ sütunu ve $[0, 1)$ üzerinde düzgün bir $V$ çeker. Bunlar bağımsızdır. $V < \mathrm{Prob}(I)$ ise $I$'yı, değilse $\mathrm{Alias}(I)$'yı döndürür. $j$ değeri iki yolla çıkar. $j$ sütunu kendi değerini $\frac1n \mathrm{Prob}(j)$ olasılığıyla korur. Takma adı $j$ olan her $i$ sütunu da $j$'yi $\frac1n (1 - \mathrm{Prob}(i))$ olasılığıyla verir. Toplam, @eq:sim-alias-law ile verilen $q(j)$'dir. Böylece örnekleyici $q$'dan çeker. Tablo $p$ için bir takma ad tablosuysa $p$'den çeker.
 
 ::: proposition prop:alias-correct (Her dağılımın bir takma ad tablosu vardır)
 $p$, $\{0, \dots, n - 1\}$ üzerinde bir dağılım olsun. O zaman $p$'nin bir takma ad tablosu vardır ve aşağıdaki dengeleme bir tabloyu $O(n)$ adımda kurar. Tablonun en fazla $n - 1$ sütununda $\mathrm{Prob}(i) < 1$ olur.
+:::
+
+::: lean prop:alias-correct
 :::
 
 İspatı @exr:sim-alias-split alıştırmasına bırakıyoruz. Planı şudur: henüz bitmemiş sütunların yüksekliklerinin toplamı her zaman onların sayısına eşittir. Aşağıdaki algoritma, düşük ve yüksek değerleri iki listede tutan Michael Vose'un (1991) biçimindeki dengelemedir [@walker1977; @vose1991].
@@ -41,6 +47,9 @@ Girdi: $\{0, \dots, n - 1\}$ üzerinde bir $p$ dağılımı. Çıktı: bir takma
 4. | $h(l) = h(l) - (1 - h(s))$ alın. $h(l) < 1$ ise $l$'yi Large'dan Small'a taşıyın.
 5. Small ya da Large içinde kalan her $i$ için $\mathrm{Prob}(i) = 1$ ve $\mathrm{Alias}(i) = i$ alın.
 6. Örnek çekmek için: $\{0, \dots, n - 1\}$ üzerinde düzgün bir $I$ ve $[0, 1)$ üzerinde düzgün bir $V$ çekin. $V < \mathrm{Prob}(I)$ ise $I$'yı, değilse $\mathrm{Alias}(I)$'yı döndürün.
+:::
+
+::: lean alg:alias-method
 :::
 
 Örnekleyici bir `IntN` ve bir `Float64` çağrısı kullanır.

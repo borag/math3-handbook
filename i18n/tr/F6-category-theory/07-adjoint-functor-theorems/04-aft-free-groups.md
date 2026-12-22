@@ -1,7 +1,7 @@
 ---
 title: Sözcüksüz serbest gruplar
 source: content/F6-category-theory/07-adjoint-functor-theorems/04-aft-free-groups.md
-source_hash: "7c596724"
+source_hash: "8b4aeb18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktörünün bir sol eşleni�
 $g \colon S \to K$, bir $K$ grubuna giden bir fonksiyon olsun ve $K' = \langle g(S) \rangle$ olsun. @prop:aft-size-bound gereğince $|K'| \le \kappa$ olur, dolayısıyla $K'$ kümesinden $M$'nin bir $A$ alt kümesi üzerine bir $\beta$ birebir örten fonksiyonu vardır. $K'$ içindeki grup yapısını $A$'ya taşıyın, sonuç $H$ olsun ve $f = \beta \circ g$ olsun. O zaman $(H, f) \in \Sigma$ olur ve $g = \varphi \circ f$ olur; burada $\varphi$, $\beta^{-1}$ ile $K' \to K$ içerme homomorfizmasının bileşkesidir. Demek ki $\Sigma$, $S$ noktasında bir çözüm kümesidir ve @thm:aft-general bir sol eşlenik verir.
 :::
 
+::: lean prop:aft-free-group
+:::
+
 @thm:aft-general teoreminin ispatı burada açık hâle getirilebilir. $P = \prod_{(H, f) \in \Sigma} H$ olsun ve $p \colon S \to P$, bileşenleri $f$ olan fonksiyon olsun. $F = \langle p(S) \rangle \subseteq P$ olsun. Bir $g \colon S \to K$ fonksiyonu için, ispattaki gibi $(H, f)$ ve $\varphi$ seçin. O zaman $\varphi \circ \pi_{(H, f)}$ homomorfizmasının $F$'ye kısıtlanışı, $p(s)$ elemanını $g(s)$ elemanına gönderen bir homomorfizmadır. $p(S)$ üzerinde aynı olan iki homomorfizma $F$ üzerinde de aynıdır. Böylece $(F, p)$, $S$'den $U$'ya bir evrensel oktur.
 
 $p$ fonksiyonu birebirdir. $s \ne t$ için $\Sigma$ içinde, $H \cong \mathbb{Z}/2$, $f(s) = 1$ ve $f(t) = 0$ olan bir $(H, f)$ ikilisi vardır. O zaman $p(s)$ ve $p(t)$ elemanlarının $(H, f)$ indisindeki bileşenleri farklıdır.
@@ -58,6 +61,9 @@ $I \colon \mathsf{Ab} \to \mathsf{Grp}$ içerme funktörünün bir sol eşleniğ
 Değişmeli grupların çarpımı değişmelidir, değişmeli bir grubun alt grubu da öyledir. Bu yüzden değişmeli grupların $\mathsf{Grp}$ içindeki çarpımları ve eşitleyicileri $\mathsf{Ab}$ içinde bulunur ve $\mathsf{Ab}$ tam alt kategori olduğundan orada da çarpım ve eşitleyicidir. @thm:lim-products-equalizers gereğince $\mathsf{Ab}$ tamdır ve $I$ limitleri korur, çünkü limitler iki kategoride de çarpımlardan ve eşitleyicilerden aynı biçimde kurulur.
 
 $G$ bir grup olsun. Değişmeli bir gruba giden bir $f \colon G \to A$ homomorfizması, görüntüsü $f(G)$ üzerinden çarpanlarına ayrılır; $f(G)$ en çok $|G|$ elemanlı değişmeli bir gruptur. Dolayısıyla alttaki kümesi $G$'nin bir alt kümesi olan bir $B$ değişmeli grubu ile bir $f \colon G \to B$ homomorfizmasından oluşan $(B, f)$ ikilileri, $G$ noktasında bir çözüm kümesi oluşturur. @thm:aft-general gereğince $I$'nın bir sol eşleniği vardır.
+:::
+
+::: lean prop:aft-abelianization
 :::
 
 @thm:adj-unique gereğince bu sol eşlenik, @prop:adj-abelianization içindeki $G \mapsto G^{\mathrm{ab}}$ funktörüdür. Aynı argüman [[free-abelian-group|serbest Abel grubunu]] ve bir $R$ halkası üzerindeki [[free-module|serbest modülü]] de verir: bir $T$ kümesi tarafından üretilen bir alt modülün en çok $\max(|T|, |R|, \aleph_0)$ elemanı vardır. Ayrıca serbest halkayı ve serbest monoidi, elemanlarını betimlemeden verir. Her durumda @thm:aft-general varlığı ispatlar, bir normal biçim bulmak için ise ayrı bir argüman gerekir.

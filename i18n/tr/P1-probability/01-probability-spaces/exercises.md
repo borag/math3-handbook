@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/01-probability-spaces/exercises.md
-source_hash: "13774197"
+source_hash: "e551fd61"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 ```
 
 Burada `⋃ n, A n` dizinin birleşimidir ve `∑' n` bir serinin toplamıdır. İfadeyi @thm:union-bound ile karşılaştırın. Lean ifadesi teoremin hangi varsayımına gerek duymuyor?
+:::
+
+::: lean exr:ps-lean-union-bound
 :::
 
 ::: exercise exr:ps-buffon-simulation {level=2 compute=true}

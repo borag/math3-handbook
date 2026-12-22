@@ -1,7 +1,7 @@
 ---
 title: Olasılık üreten fonksiyonlar
 source: content/P1-probability/09-generating-functions-and-transforms/01-gf-pgf.md
-source_hash: "680ba1ff"
+source_hash: "ac135854"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Polinom, $X$'in bütün dağılımını taşır: $s^k$'nin katsayısı $\mathbb{
 $X$, değerlerini $\{0, 1, 2, \ldots\}$ kümesinden alan bir rastgele değişken olsun ve $p_k = \mathbb{P}(X = k)$ olsun. $X$'in **olasılık üreten fonksiyon**u (probability generating function), serinin mutlak yakınsadığı her gerçek $s$ sayısı için şöyle tanımlanır:
 $$ G_X(s) = \mathbb{E}[s^X] = \sum_{k=0}^{\infty} p_k s^k , $$
 Burada $s^0 = 1$ alınır, $s = 0$ için de.
+:::
+
+::: lean def:pgf
 :::
 
 Kısaca pgf yazarız. $|s| \le 1$ için $\sum_k p_k |s|^k \le \sum_k p_k = 1$ olur. Bu yüzden seri $[-1, 1]$ üzerinde mutlak yakınsar ve [[radius-of-convergence]] $R$ en az 1'dir (@prop:ps-radius). Pgf yalnızca $X$'in dağılımına bağlıdır, bu yüzden bir dağılımın pgf'sinden de söz ederiz.
@@ -71,6 +74,9 @@ Madde 1. 0 ve 1'deki değerler tanımdan çıkar. $[0, 1)$ üzerinde $G'$ ve $G'
 Madde 3. $G_X$ ve $G_Y$ fonksiyonları $(0, \varepsilon)$ açık aralığında eşittir, bu yüzden her mertebeden türevleri orada eşittir. Bir kuvvet serisinin türevleri yarıçap içinde süreklidir. $s \to 0$ iken sağdan limit alın: her $k$ için $G_X^{(k)}(0) = G_Y^{(k)}(0)$ olur. Madde 2 gereğince her $k$ için $\mathbb{P}(X = k) = \mathbb{P}(Y = k)$ olur.
 :::
 
+::: lean prop:gf-pgf-properties
+:::
+
 Zar örneğinde $G'(1)$ beklenen değerdi. Aynısı her pgf için geçerlidir; yarıçap 1 olduğunda değerin yerine bir limit kullanılır.
 
 ::: proposition prop:gf-pgf-moments (Pgf'den momentler)
@@ -82,6 +88,9 @@ $$ \operatorname{Var}(X) = G''(1) + G'(1) - G'(1)^2 . $$
 
 ::: proof
 $0 \le s < 1$ için $G'(s) = \sum_{k \ge 1} k p_k s^{k-1}$ olur; bu, negatif olmayan katsayılı bir seridir. @lem:gf-limit-at-one gereğince limiti $\sum_k k p_k = \mathbb{E}[X]$'tir. Aynı biçimde $G''(s) = \sum_{k \ge 2} k (k-1) p_k s^{k-2}$, $\sum_k k(k-1) p_k = \mathbb{E}[X(X-1)]$'e yakınsar (@thm:lotus). $\mathbb{E}[X^2] < \infty$ ise doğrusallıkla $\mathbb{E}[X^2] = \mathbb{E}[X(X-1)] + \mathbb{E}[X]$ olur ve @prop:variance-formula, $\operatorname{Var}(X) = \mathbb{E}[X^2] - \mathbb{E}[X]^2$ verir.
+:::
+
+::: lean prop:gf-pgf-moments
 :::
 
 $R > 1$ ise $G$, 1'de türevlenebilirdir ve limitler $G'(1)$ ve $G''(1)$ değerleridir. Aynı biçimde 1'deki $k$'inci türev, $\mathbb{E}[X (X-1) \cdots (X - k + 1)]$ faktöriyel momentini verir.

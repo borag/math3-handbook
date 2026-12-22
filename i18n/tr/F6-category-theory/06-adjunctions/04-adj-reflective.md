@@ -1,7 +1,7 @@
 ---
 title: Yansıtıcı alt kategoriler
 source: content/F6-category-theory/06-adjunctions/04-adj-reflective.md
-source_hash: "380d39a1"
+source_hash: "77f9ae84"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:adj-reflective (Yansıtıcı alt kategori)
 $\mathcal{A}$, bir $\mathcal{C}$ kategorisinin tam alt kategorisi, $I \colon \mathcal{A} \to \mathcal{C}$ de içerme funktörü olsun. $I$'nın bir $R \colon \mathcal{C} \to \mathcal{A}$ sol eşleniği varsa $\mathcal{A}$'ya $\mathcal{C}$ içinde bir **yansıtıcı alt kategori** (reflective subcategory) denir. $R(X)$'e $X$'in $\mathcal{A}$ içindeki yansıması deriz.
+:::
+
+::: lean def:adj-reflective
 :::
 
 @thm:adj-universal-arrows gereğince, $\mathcal{A}$ ancak ve ancak $\mathcal{C}$'nin her $X$ nesnesi için, $\mathcal{A}$'nın bir nesnesine giden ve şu özelliği olan bir $\eta_X \colon X \to R(X)$ morfizması varsa yansıtıcıdır. Bu özellik şudur: $X$'ten $\mathcal{A}$'nın bir nesnesine giden her morfizma, $\eta_X$ üzerinden tek bir biçimde çarpanlara ayrılır. Sıradaki teorem, yansımanın $\mathcal{A}$'nın nesnelerini değiştirmediğini gösterir. Teorem, sağ eşleniği tam sadık olan her eşleniklik için geçerlidir.
@@ -26,6 +29,9 @@ $F \dashv G$ bir eşleniklik olsun; $F \colon \mathcal{C} \to \mathcal{D}$, biri
 $$ \varphi(b \circ \varepsilon_Y) = G(b) \circ \varphi(\varepsilon_Y) = G(b) . $$
 Demek ki $\mathcal{D}(Y, Y')$'den $\mathcal{C}(G(Y), G(Y'))$'ye giden $b \mapsto G(b)$ fonksiyonu, önce $\varepsilon_Y^\ast \colon b \mapsto b \circ \varepsilon_Y$ fonksiyonu, sonra $\varphi$ birebir örten fonksiyonu uygulanarak elde edilir. Böylece $G$ ancak ve ancak her $Y$ ve $Y'$ için $\varepsilon_Y^\ast \colon \mathcal{D}(Y, Y') \to \mathcal{D}(F(G(Y)), Y')$ birebir örten ise tam sadıktır. $\varepsilon_Y$ bir izomorfizma ise $\varepsilon_Y^{-1}$ ile bileşke almak, $\varepsilon_Y^\ast$ fonksiyonunun tersidir. Tersine, her $\varepsilon_Y^\ast$ birebir örten olsun. $Y' = F(G(Y))$ için $s \circ \varepsilon_Y = 1_{F(G(Y))}$ olacak şekilde bir $s \colon Y \to F(G(Y))$ vardır. O zaman $(\varepsilon_Y \circ s) \circ \varepsilon_Y = \varepsilon_Y = 1_Y \circ \varepsilon_Y$ olur ve $Y' = Y$ için $\varepsilon_Y^\ast$ birebir olduğundan $\varepsilon_Y \circ s = 1_Y$ bulunur. Yani $\varepsilon_Y$, tersi $s$ olan bir izomorfizmadır.
 2. $\mathcal{C}$'de $a \colon X \to X'$ olsun. Birim $\eta_{X'} = \varphi(1_{F(X')})$ ile verilir. @eq:adj-natural-inverse içinde $k = 1$, $f = \eta_{X'}$ ve $u = a$ alalım: $\varphi^{-1}(\eta_{X'} \circ a) = F(a)$. Demek ki $a \mapsto F(a)$ fonksiyonu, önce $a \mapsto \eta_{X'} \circ a$ fonksiyonu, sonra $\varphi^{-1}$ birebir örten fonksiyonu uygulanarak elde edilir. Madde 1'deki gibi, bu fonksiyonlar her $X$ ve $X'$ için ancak ve ancak her $\eta_{X'}$ bir izomorfizma ise birebir örtendir.
+:::
+
+::: lean thm:adj-reflective
 :::
 
 Yansıtıcı bir alt kategori için @thm:adj-reflective şunu söyler: $\mathcal{A}$'nın her $A$ nesnesi için $\varepsilon_A \colon R(I(A)) \to A$ kobirimi bir izomorfizmadır. İkinci üçgen özdeşliği gereğince $I(\varepsilon_A) \circ \eta_{A} = 1_A$ olur, bu yüzden $\eta_A$ da bir izomorfizmadır. Zaten $\mathcal{A}$ içinde olan bir nesne, kendi yansımasıdır.
@@ -48,6 +54,9 @@ $E$ içindeki bir ${\sim}$ için $X \to X/{\sim}$ bölüm dönüşümü $R$'nin 
 $f \colon X \to H$ sürekli olsun ve $f(x) = f(x')$ olduğunda $x \sim_f x'$ diyelim. @thm:spq-quotient-universal gereğince $f$, birebir ve sürekli bir $X/{\sim_f} \to H$ dönüşümü indirger. Bu yüzden $X/{\sim_f}$ bir Hausdorff uzayıdır ve ${\sim_f}$, $E$ içindedir. Böylece $R \subseteq {\sim_f}$ olur ve $f$, $R$'nin her sınıfında sabittir. @thm:spq-quotient-universal bir kez daha uygulanırsa, tek bir sürekli $\bar f$ için $f = \bar f \circ q$ bulunur.
 :::
 
+::: lean prop:adj-hausdorff
+:::
+
 Dördüncü yansıma, G1'deki Stone-Čech kompaktlaştırmasıdır. $\mathsf{CHaus}$, $\mathsf{Top}$'un kompakt Hausdorff uzaylarından oluşan tam alt kategorisi olsun. G1, tam regüler bir $X$ uzayı için $\beta X$'i kurar, ama bu inşa her uzay için işler.
 
 ::: proposition prop:adj-stone-cech (Kompakt Hausdorff uzayları yansıtıcıdır)
@@ -56,6 +65,9 @@ $X$ bir topolojik uzay olsun, $J$ sürekli $X \to [0, 1]$ dönüşümlerinin kü
 
 ::: proof
 @thm:tych-stone-cech ispatının varlık kısmını bu $X$ için okuyun. O ispat, $X$'in tam regülerliğini yalnızca $e$'nin bir gömme olduğunu göstermek için kullanır. Geri kalanlar, yani $\beta X$'in kompaktlığı, $\bar f = e_K^{-1} \circ \varphi$ inşası ve $e(X)$'in yoğunluğundan gelen teklik, her $X$ uzayı için geçerlidir. Demek ki $(\beta X, e)$, $X$'ten $\mathsf{CHaus} \to \mathsf{Top}$ içerme funktörüne giden bir evrensel oktur ve @thm:adj-universal-arrows sol eşlenik $\beta$'yı verir.
+:::
+
+::: lean prop:adj-stone-cech
 :::
 
 $X$ tam regüler olduğunda $e$ bir gömmedir ve $\beta X$, G1'deki [[stone-cech-compactification|Stone-Čech kompaktlaştırmasıdır]]. $X$ tam regüler değilse $e$ birimi noktaları özdeşleştirebilir. @fig:adj-stone-cech içindeki resim, sonlu bir uzayın uç durumunu gösterir. Sonlu bir Hausdorff uzayı ayrıktır ve ayrık bir uzaya giden sürekli bir dönüşüm her [[top-component|bileşen]] üzerinde sabittir (G1, @thm:tcon-image). Sonlu bir uzayın sonlu sayıda bileşeni vardır, bunların her biri kapalıdır, dolayısıyla açıktır da. Bu yüzden $X$'ten bir kompakt Hausdorff uzayına giden bir fonksiyon ancak ve ancak bileşenler üzerinde sabit ise süreklidir ve sonlu bir uzayın yansıması, bileşenlerinin ayrık kümesidir.

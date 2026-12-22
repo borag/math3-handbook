@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/02-conditional-probability/exercises.md
-source_hash: "897c0b1d"
+source_hash: "2eedf42c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
 ```
 
 İfadeyi, $A, A^c$ bölüntüsü için @thm:bayes ile karşılaştırın. Lean ifadesi @thm:bayes teoreminin hangi kısmını içermiyor?
+:::
+
+::: lean exr:cp-bayes-lean
 :::
 
 ::: exercise exr:cp-secretary-sim {level=2 compute=true}

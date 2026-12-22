@@ -1,7 +1,7 @@
 ---
 title: Doğrusallık ve bir fonksiyonun beklenen değeri
 source: content/P1-probability/04-expectation/04-exp-linearity.md
-source_hash: "152baecc"
+source_hash: "823b0262"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Bu, koşulu ispatlar. Toplamlar sonlu olduğunda, $g(x) > 0$ olan terimleri ve $
 Madde 2. Genel ispat N6'dadır. Burada şu durumu ispatlıyoruz: $g$, $X$'in değerlerini içeren bir $J$ açık aralığında türevlenebilir olsun; $g' > 0$ olsun ve $g'$ sürekli olsun. O zaman $g$ kesin artandır ve @thm:density-transform teoremine göre $Y = g(X)$ değişkeninin $g(J)$ üzerindeki yoğunluğu $f_Y(y) = f_X(h(y)) \, h'(y)$ olur; burada $h$, $g$'nin tersidir. $y = g(x)$, $x = h(y)$ değişken değiştirmesi şunu verir:
 $$ \int_{g(J)} |y| \, f_Y(y) \, dy = \int_{g(J)} |y| \, f_X(h(y)) \, h'(y) \, dy = \int_J |g(x)| \, f_X(x) \, dx , $$
 ve mutlak değerler olmadan da aynısı geçerlidir.
+:::
+
+::: lean thm:lotus
 :::
 
 ::: example ex:exp-lotus-examples (Fonksiyonların beklenen değerleri)

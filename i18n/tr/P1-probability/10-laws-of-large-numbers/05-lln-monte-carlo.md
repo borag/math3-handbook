@@ -1,7 +1,7 @@
 ---
 title: Monte Carlo integrali
 source: content/P1-probability/10-laws-of-large-numbers/05-lln-monte-carlo.md
-source_hash: "7056c693"
+source_hash: "ddcc92f4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Bu yönteme **Monte Carlo integrali** (Monte Carlo integration) denir. Nicholas 
 5. | $\overline{y} = \overline{y} + (y - \overline{y}) / i$ olsun
 6. $\varepsilon = (b - a)(M - m) \sqrt{\ln(2/\delta) / (2n)}$ olsun
 7. $\overline{y}$ kestirimini ve $\varepsilon$ hata çubuğunu döndürün
+:::
+
+::: lean alg:monte-carlo
 :::
 
 Algoritmanın 5. adımı, ilk $i$ değerin ortalamasını büyük bir toplam tutmadan günceller. `examples/P1/montecarlo` içindeki Go fonksiyonu `Mean`, bir örnek döndüren `draw` fonksiyonuyla verilen her sınırlı rastgele değişken için bu döngüyü çalıştırır. Ayrıca, Bölüm 11'deki standart hata için sapmaların kareler toplamını da tutar.

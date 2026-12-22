@@ -1,7 +1,7 @@
 ---
 title: "Beck monadiklik teoremi"
 source: content/F6-category-theory/08-monads/05-mnd-beck.md
-source_hash: "f0f3be2a"
+source_hash: "392cb152"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $K \colon \mathcal{D} \to \mathcal{C}^T$ karşılaştırma funktörü monoidler 
 ::: definition def:mnd-split-coequalizer (Parçalanan koeşitleyici)
 Bir kategoride bir **parçalanan koeşitleyici** (split coequalizer), $f, g \colon A \to B$, $e \colon B \to C$, $s \colon C \to B$ ve $t \colon B \to A$ morfizmalarından oluşan ve şu eşitlikleri sağlayan bir diyagramdır:
 $$ e \circ f = e \circ g , \qquad e \circ s = 1_C , \qquad f \circ t = 1_B , \qquad g \circ t = s \circ e . $$
+:::
+
+::: lean def:mnd-split-coequalizer
 :::
 
 Bu ad yerindedir: $e$, $f$ ile $g$'nin bir [[coequalizer|koeşitleyicisidir]]. $h \colon B \to Z$, $h \circ f = h \circ g$ eşitliğini sağlasın. O zaman şu eşitlikler geçerlidir:
@@ -37,6 +40,9 @@ $G \colon \mathcal{D} \to \mathcal{C}$ bir funktör olsun. $G(f)$ ile $G(g)$, $\
 Bir $G \colon \mathcal{D} \to \mathcal{C}$ funktörünün bir $F$ sol eşleniği varsa ve $T = G F$ monadının $K \colon \mathcal{D} \to \mathcal{C}^T$ karşılaştırma funktörü bir [[equivalence-of-categories|kategorilerin denkliği]] ise $G$'ye **monadik funktör** (monadic functor) denir.
 :::
 
+::: lean def:mnd-monadic
+:::
+
 Yani $\mathcal{D}$'nin nesneleri, denklik farkıyla, $T$'nin cebirleridir. Üç örnek verelim.
 
 1. $\mathsf{Mon} \to \mathsf{Set}$ unutkan funktörü monadiktir ve $K$ bir izomorfizmadır (@thm:mnd-list-monoids).
@@ -57,6 +63,9 @@ Koşulun $G$'yi monadik yaptığını ispatlarız, tersini ise @exr:mnd-beck isp
 $$ k \circ \varepsilon_{F G(Y)} = \varepsilon_{Y'} \circ F G(\varepsilon_{Y'}) \circ F T(u) = \varepsilon_{Y'} \circ F(u \circ G(\varepsilon_Y)) = k \circ F G(\varepsilon_Y) . $$
 Adım 3 gereğince bir $h \colon Y \to Y'$ için $k = h \circ \varepsilon_Y$ olur. O zaman üçgen özdeşliği ve $\eta$'nın doğallığı gereğince $G(h) = G(h) \circ G(\varepsilon_Y) \circ \eta_{G(Y)} = G(k) \circ \eta_{G(Y)} = G(\varepsilon_{Y'}) \circ \eta_{G(Y')} \circ u = u$ olur.
 5. *Sonuç.* $K$ tam sadık ve [[essentially-surjective-functor|özünde örten]] olduğundan bir denkliktir (@thm:eqv-criterion).
+:::
+
+::: lean thm:mnd-beck
 :::
 
 ## Cebirsel kategoriler monadiktir
@@ -85,6 +94,9 @@ $U \colon \mathsf{Top} \to \mathsf{Set}$ unutkan funktörünün bir sol eşleni�
 Sol eşlenik, $D$ ayrık uzay funktörüdür (@prop:adj-discrete-indiscrete). Eşlenikliğin birebir örten fonksiyonu bir fonksiyonu kendisine gönderir, bu yüzden birim ve kobirim birim fonksiyonlardır. Demek ki $U D$ monadı birim monaddır. @thm:mnd-initial-terminal ardındaki üçüncü örnek gereğince $K = U$ olur ve bu tam değildir. Demek ki $K$ bir denklik değildir.
 
 @thm:mnd-beck diliyle, $U$, $U$-parçalanan çiftlerin koeşitleyicilerini yansıtmaz. $Y$, $\{0, 1\}$ üzerindeki ayrık uzay, $Y'$ de aşikâr uzay olsun. $q \colon Y \to Y'$ birim fonksiyonu $1_Y, 1_Y$ çiftini eşitler ve $U(q)$, $\mathsf{Set}$'te $1, 1$ çiftinin bir parçalanan koeşitleyicisidir. Ama $1_Y$, $q$ üzerinden çarpanlara ayrılmaz, çünkü $Y' \to Y$ birim fonksiyonu sürekli değildir.
+:::
+
+::: lean prop:mnd-top-not-monadic
 :::
 
 Demek ki bir unutkan funktörün monadının cebirleri yalnızca işlemleri ve eşitlikleri görür. Bir topoloji bu biçimde değildir. @sec:mnd-ultrafilter kısmı, kompakt Hausdorff uzaylarının, listelerin yerine ultrafiltreler konarak, bu biçimde olduğunu gösterir.

@@ -1,7 +1,7 @@
 ---
 title: Bağımsız değişkenlerin toplamları
 source: content/P1-probability/07-joint-distributions/04-jd-sums.md
-source_hash: "6a89f410"
+source_hash: "a6443816"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ reviewed_by: ""
 $$ (p * q)(k) = \sum_{j \in \mathbb{Z}} p(j) \, q(k - j) , \qquad k \in \mathbb{Z} . $$
 2. $f$ ve $g$, $\mathbb{R}$ üzerinde parçalı sürekli ve $\int |f| < \infty$, $\int |g| < \infty$ koşullarını sağlayan fonksiyonlar olsun. Bunların evrişimi, integralin yakınsadığı her $s$ için şu fonksiyondur:
 $$ (f * g)(s) = \int_{-\infty}^{\infty} f(x) \, g(s - x) \, dx , \qquad s \in \mathbb{R} , $$
+:::
+
+::: lean def:jd-convolution
 :::
 
 $j \mapsto k - j$ dönüşümü $p * q = q * p$ olduğunu gösterir. Yoğunluklar için de $x \mapsto s - x$ ile aynı sonuç geçerlidir.
@@ -47,6 +50,9 @@ $$ \mathbb{P}(X + Y = k) = \sum_{j=0}^{k} e^{-\lambda} \frac{\lambda^j}{j!} \, e
 $n$ değişken için $n$ üzerinden tümevarım kullanın. $S = X_1 + \cdots + X_{n-1}$ toplamı $(X_1, \ldots, X_{n-1})$'in bir fonksiyonudur, bu yüzden @prop:jd-functions-independent gereğince $X_n$'den bağımsızdır. Tümevarımla $S \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_{n-1})$ olur ve iki değişkenli durum ispatı tamamlar.
 :::
 
+::: lean thm:jd-poisson-sum
+:::
+
 Aynı biçimde, bağımsız $\operatorname{Bin}(m, p)$ ve $\operatorname{Bin}(n, p)$ değişkenlerinin toplamı bir $\operatorname{Bin}(m + n, p)$ değişkenidir (@exr:jd-binomial-sum).
 
 ## Bir toplamın yoğunluğu
@@ -64,6 +70,9 @@ $$ \mathbb{P}(X + Y \le t) = \int_{-\infty}^{\infty} f_X(x) \Big( \int_{-\infty}
 Burada sabit bir $x$ için iç integralde $y = s - x$ koyduk. $f_X(x) f_Y(s - x)$ integrandı en az 0 olduğu için iki integralin sırasını değiştirebiliriz:
 $$ \mathbb{P}(X + Y \le t) = \int_{-\infty}^{t} \Big( \int_{-\infty}^{\infty} f_X(x) f_Y(s - x) \, dx \Big) ds = \int_{-\infty}^{t} (f_X * f_Y)(s) \, ds . $$
 Bu her $t$ için geçerlidir, bu yüzden $f_X * f_Y$, $X + Y$ değişkeninin bir yoğunluğudur (@def:density).
+:::
+
+::: lean thm:convolution-density
 :::
 
 ::: example ex:jd-uniform-sum (Çözümlü bir örnek: iki düzgün sayının toplamı)

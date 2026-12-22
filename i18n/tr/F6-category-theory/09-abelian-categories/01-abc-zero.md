@@ -1,7 +1,7 @@
 ---
 title: "Sıfır nesneleri ve sıfır morfizmaları"
 source: content/F6-category-theory/09-abelian-categories/01-abc-zero.md
-source_hash: "8c91a719"
+source_hash: "2f294454"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathsf{Ab}$'de $0$ aşikâr grubundan her $A$ grubuna tek bir homomorfizma var
 
 ::: definition def:abc-zero (Sıfır nesnesi ve sıfır morfizması)
 $\mathcal{C}$ bir kategori olsun. $\mathcal{C}$'nin bir **sıfır nesnesi** (zero object), hem başlangıç hem son nesne olan bir $0$ nesnesidir. $\mathcal{C}$'nin bir $0$ sıfır nesnesi varsa, $X$ ve $Y$ nesneleri için $0_{X, Y} \colon X \to Y$ **sıfır morfizması** (zero morphism), tek $X \to 0$ morfizması ile tek $0 \to Y$ morfizmasının $X \to 0 \to Y$ bileşkesidir.
+:::
+
+::: lean def:abc-zero
 :::
 
 $X$ ve $Y$ belli olduğunda $0_{X, Y}$ yerine $0$ yazarız. İki sıfır nesnesi $0$ ve $0'$, ikisi de başlangıç nesnesi olduğundan, tek bir $u \colon 0 \to 0'$ izomorfizmasıyla izomorftur. $X \to 0' \to Y$ bileşkesi $X \to 0 \xrightarrow{u} 0' \to Y$'dir, çünkü $0'$'ne gelen ve $0'$'nden çıkan morfizmalar tektir. Bu da $X \to 0 \to Y$'dir, dolayısıyla sıfır morfizması sıfır nesnesinin seçimine bağlı değildir. $f \colon Y \to Z$ ve $g \colon W \to X$ morfizmaları için şunlar geçerlidir:

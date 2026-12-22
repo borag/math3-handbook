@@ -1,7 +1,7 @@
 ---
 title: Ön demetler ve temsil edilebilir funktörler
 source: content/F6-category-theory/04-yoneda/02-yon-representable.md
-source_hash: "1568fcad"
+source_hash: "e52eb655"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\operatorname{Hom}(-, X)$ funktörü, $\mathcal{C}^{\mathrm{op}} \to \mathsf{Se
 
 ::: definition def:yon-presheaf (Ön demet)
 $\mathcal{C}$ bir kategori olsun. $\mathcal{C}$ üzerinde bir **ön demet** (presheaf), $F \colon \mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ funktörüdür. Ön demetlerin bir morfizması, bir doğal dönüşümdür. Küçük bir $\mathcal{C}$ kategorisi için $\mathcal{C}$ üzerindeki ön demetler, $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ funktör kategorisini oluşturur (@def:fnt-functor-category).
+:::
+
+::: lean def:yon-presheaf
 :::
 
 Yani bir ön demet, her $X$ nesnesi için bir $F(X)$ kümesi verir. Her $f \colon Y \to X$ için de ters yönde bir $F(f) \colon F(X) \to F(Y)$ fonksiyonu verir. Bunlar için $F(1_X) = 1_{F(X)}$ ve $F(g \circ f) = F(f) \circ F(g)$ geçerlidir. $F(X)$ kümesinin bir elemanına $F$'nin $X$'teki bir elemanı denir. Bir $\alpha \colon F \Rightarrow G$ doğal dönüşümünün her $X$ için bir $\alpha_X \colon F(X) \to G(X)$ fonksiyonu vardır ve $f \colon Y \to X$ için karesi $\alpha_Y \circ F(f) = G(f) \circ \alpha_X$ olarak yazılır. $F$'den $G$'ye doğal dönüşümlerin sınıfını $\operatorname{Nat}(F, G)$ ile yazarız. $\mathcal{C}$ küçükse bu bir kümedir.
@@ -30,6 +33,9 @@ Yani bir ön demet, her $X$ nesnesi için bir $F(X)$ kümesi verir. Her $f \colo
 $\mathcal{C}$ yerel olarak küçük bir kategori olsun. Bir $A$ nesnesi ve bir $\alpha \colon \operatorname{Hom}(-, A) \Rightarrow F$ doğal izomorfizması varsa, $\mathcal{C}$ üzerindeki $F$ ön demetine **temsil edilebilir funktör** (representable functor) denir. $(A, \alpha)$ ikilisi $F$'nin bir temsilidir ve $A$, $F$'yi temsil eder. Aynı biçimde, bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü, bir $A$ nesnesi için $\operatorname{Hom}(A, -)$'ye doğal olarak izomorfsa temsil edilebilirdir.
 :::
 
+::: lean def:yon-representable
+:::
+
 Hom-funktörleri, $\alpha$ birim olacak biçimde temsil edilebilirdir. İlk ilginç örnek kuvvet kümesidir.
 
 ::: proposition prop:yon-power-set (Kuvvet kümesi temsil edilebilirdir)
@@ -40,6 +46,9 @@ Kontravaryant kuvvet kümesi funktörü $\mathcal{P} \colon \mathsf{Set}^{\mathr
 Her $\alpha_X$ birebir örtendir. Tersi, bir $S$ alt kümesini, $S$ üzerinde $1$ ve $S$ dışında $0$ olan gösterge fonksiyonuna gönderir. Doğallık için $f \colon Y \to X$ ve $\chi \colon X \to \{0, 1\}$ alın. O zaman
 $$ \alpha_Y(\chi \circ f) = (\chi \circ f)^{-1}(1) = f^{-1}(\chi^{-1}(1)) = \mathcal{P}(f)(\alpha_X(\chi)) . $$
 Böylece $f$'nin karesi değişmelidir ve $\alpha$ bir doğal izomorfizmadır (@def:fnt-natural-iso).
+:::
+
+::: lean prop:yon-power-set
 :::
 
 @fig:yon-representable içindeki resim bu birebir örten fonksiyonu üç elemanlı bir küme için çizer. Aynı ispat uzaylar için de işler, tek bir değişiklikle: iki noktalı kümeye, ancak ve ancak $\chi^{-1}(1)$ açık ise $\chi$'nin sürekli olduğu bir topoloji gerekir. Açık kümeleri $\varnothing$, $\{1\}$ ve $S$ olan Sierpiński uzayı $S = \{0, 1\}$ (G1, @ex:tsp-five) bu uzaydır.
@@ -54,6 +63,9 @@ $\mathsf{Top}$ üzerindeki açık kümelerin $\mathcal{T}$ ön demeti, Sierpińs
 
 ::: proof
 $\chi \colon X \to S$ herhangi bir fonksiyon olsun. $\varnothing$ ve $S$ açık kümelerinin ters görüntüleri $\varnothing$ ve $X$'tir ve bunlar açıktır. Dolayısıyla ancak ve ancak $\chi^{-1}(1)$ açık ise $\chi$ süreklidir. Bu yüzden $\chi \mapsto \chi^{-1}(1)$, $X \to S$ sürekli dönüşümlerinden $X$'in açık kümelerine birebir örten bir fonksiyondur ve tersi, $U$'nun gösterge fonksiyonudur. Doğallık, @prop:yon-power-set ispatındaki hesaptır.
+:::
+
+::: lean prop:yon-sierpinski
 :::
 
 @fig:yon-sierpinski içindeki resim, üç noktalı bir uzayı ve onun bir açık kümesini $S$'ye giden bir fonksiyon olarak gösterir.
@@ -79,6 +91,9 @@ Bir $R$ halkasını tersinir elemanlarının $R^{\times}$ kümesine (A4, @def:rn
 
 ::: proof
 Bir homomorfizma $1$'i korur, dolayısıyla tersi $b$ olan bir $a$ tersinir elemanını, tersi $\varphi(b)$ olan bir $\varphi(a)$ tersinir elemanına gönderir. Yani funktör iyi tanımlıdır. A4, @prop:rquo-universal gereğince bir $\mathbb{Z}[x, y]/(xy - 1) \to R$ homomorfizması, çekirdeği $xy - 1$'i içeren bir $\Phi \colon \mathbb{Z}[x, y] \to R$ homomorfizmasıyla aynı şeydir. A4, @prop:pring-universal önce $\mathbb{Z}[x]$'e, sonra $\mathbb{Z}[x][y]$'ye uygulanırsa böyle bir $\Phi$, $R$ içinde $ab = 1$ olan bir $(a, b) = (\Phi(x), \Phi(y))$ ikilisiyle aynı şeydir. Bir tersinir elemanın tek bir tersi vardır, dolayısıyla bu ikililer $R$'nin $a$ tersinir elemanlarıyla eşleşir. Birebir örten fonksiyon doğaldır, çünkü bir $R \to R'$ homomorfizması $a$ üzerine iki tarafta da aynı biçimde etki eder.
+:::
+
+::: lean prop:yon-ring-units
 :::
 
 Her örnekte temsil, tek bir elemanla belirlenir. $\mathcal{P}$ için bu, birim fonksiyonun görüntüsü olan $\{0, 1\}$ içindeki $\{1\}$ alt kümesidir. Gruplar üzerindeki $U$ için $1 \in \mathbb{Z}$, tersinir elemanlar için ise $x$'tir. Sonraki kısımdaki Yoneda lemması bunun hep böyle olduğunu gösterir.

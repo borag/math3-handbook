@@ -1,7 +1,7 @@
 ---
 title: Aksiyomların sonuçları
 source: content/P1-probability/01-probability-spaces/04-ps-rules.md
-source_hash: "695af17e"
+source_hash: "1dc5df47"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $B_n$ kümelerinin birleşimi, $A_n$ kümelerinin birleşimiyle aynıdır. Her $
 Şimdi sayılabilir toplamsallık ve monotonluk (@thm:probability-properties, 3. madde, $B_n \subseteq A_n$ ile) şunu verir:
 $$ \mathbb{P}\left(\bigcup_{n} A_n\right) = \mathbb{P}\left(\bigcup_{n} B_n\right) = \sum_{n} \mathbb{P}(B_n) \le \sum_{n} \mathbb{P}(A_n) . $$
 Sonlu sayıda olay için son olaydan sonraki indekslerde $A_k = \varnothing$ alın.
+:::
+
+::: lean thm:union-bound
 :::
 
 İspatın yöntemi, yani olayları aynı birleşime sahip ayrık parçalarla değiştirmek, bu bölümün ana aracıdır. Süreklilik için onu @sec:ps-continuity kısmında yeniden kullanırız.

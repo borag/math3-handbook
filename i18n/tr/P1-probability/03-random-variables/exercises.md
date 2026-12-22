@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/03-random-variables/exercises.md
-source_hash: "3ef6aefe"
+source_hash: "600de234"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ example (μ : Measure ℝ) [IsProbabilityMeasure μ] :
 ```
 
 Bu bölümün hangi teoremi, ikinci ifadedeki $x$ noktasının $F^{-1}(\frac12)$ ortancası için bir üst sınır verdiğini söyler?
+:::
+
+::: lean exr:rv-lean-cdf-limits
 :::
 
 ::: exercise exr:rv-ecdf-compute {level=2 compute=true}

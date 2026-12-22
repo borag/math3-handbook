@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/F6-category-theory/09-abelian-categories/exercises.md
-source_hash: "d1d1ca96"
+source_hash: "725f94d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ example {C : Type*} [Category C] [Preadditive C] {X Y : C} (f : X ⟶ Y)
     (h : ∀ {Z : C} (g : Z ⟶ X), g ≫ f = 0 → g = 0) : Mono f := by
   sorry
 ```
+:::
+
+::: lean exr:abc-lean
 :::
 
 ## Konuşalım

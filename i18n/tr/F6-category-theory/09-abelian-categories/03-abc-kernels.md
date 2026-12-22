@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekler ve koçekirdekler"
 source: content/F6-category-theory/09-abelian-categories/03-abc-kernels.md
-source_hash: "749bba1f"
+source_hash: "c6c31502"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Değişmeli grupların bir $f \colon A \to B$ homomorfizmasının çekirdeği, $
 
 ::: definition def:abc-kernel (Çekirdek ve koçekirdek)
 $\mathcal{C}$ sıfır nesnesi olan bir kategori, $f \colon X \to Y$ de bir morfizma olsun. $f k = 0$ olan bir $k \colon K \to X$ morfizması verilsin; $f g = 0$ olan her $g \colon W \to X$ morfizması için $g = k u$ olan tek bir $u \colon W \to K$ varsa $k$'ye **morfizmanın çekirdeği** (kernel of a morphism) denir; böyle bir $k$, $f$'nin bir çekirdeğidir. $f$'nin bir **koçekirdek**i (cokernel), $c f = 0$ olan bir $c \colon Y \to C$ morfizmasıdır; öyle ki $h f = 0$ olan her $h \colon Y \to V$ için $h = v c$ olan tek bir $v \colon C \to V$ vardır.
+:::
+
+::: lean def:abc-kernel
 :::
 
 Bir çekirdek için $\ker f \to X$, bir koçekirdek için $Y \to \operatorname{coker} f$ yazarız; bunların nesneleri için de $\ker f$ ve $\operatorname{coker} f$ yazarız. $f$'nin bir çekirdeği, $f$ ile $0 \colon X \to Y$'nin bir [[equalizer|eşitleyicisidir]] (@def:lim-equalizer), çünkü $f g = 0 g$, $f g = 0$ demektir. $\mathsf{Ab}$'de bu @prop:lim-kernel-equalizer önermesidir. Bir koçekirdek, $f$ ile $0$'ın bir [[coequalizer|koeşitleyicisidir]]. Demek ki bir çekirdek, her [[categorical-limit|limit]] gibi, tek bir izomorfizma farkıyla tektir. Bir çekirdek bir monomorfizmadır: $k u = k u'$ ise $g = k u$, $f g = 0$ eşitliğini sağlar ve $u$'nun tekliği $u = u'$ verir. Düal olarak bir koçekirdek bir epimorfizmadır. Dört örnek verelim.
@@ -38,6 +41,9 @@ $\mathcal{C}$ sıfır nesnesi olan bir kategori ve $f \colon X \to Y$ olsun.
 Madde 1 için $g \colon W \to X$, $f g = 0$ eşitliğini sağlasın. O zaman $f g = f 0$ olur, dolayısıyla $f$ mono olduğundan $g = 0$'dır. Demek ki $g$, $0 \to X$ üzerinden çarpanlara ayrılır ve $W \to 0$ çarpanı tektir. Demek ki $0 \to X$, $f$'nin bir çekirdeğidir.
 
 Madde 2 için, madde 1'deki gibi, birinci ifade ikinciyi verir. İkinciyi varsayalım ve $f g = f g'$ olsun. O zaman bilineerlik gereğince $f (g - g') = f g - f g' = 0$ olur, dolayısıyla $g - g' = 0$ ve $g = g'$ bulunur. Demek ki $f$ monodur. İkinci ve üçüncü ifadeler denktir, çünkü bir $g \colon W \to X$ morfizması ancak ve ancak $g = 0$ ise $0 \to X$ üzerinden çarpanlara ayrılır.
+:::
+
+::: lean prop:abc-mono-kernel
 :::
 
 Madde 2, ön toplamsal yapı olmadan geçerli değildir. $\mathsf{Set}_\ast$'da $f \colon \{\ast, a, b\} \to \{\ast, c\}$, $\ast$'ı $\ast$'a, $a$ ve $b$'nin ikisini de $c$'ye göndersin. Taban noktasının ters görüntüsü $\{\ast\}$'dır, dolayısıyla $f$'nin çekirdeği $0$'dır. Ama $f$ birebir değildir, dolayısıyla bir monomorfizma değildir. @prop:abc-mono-kernel önermesinin düali, ön toplamsal bir kategoride $f$'nin ancak ve ancak $Y \to 0$, $f$'nin bir koçekirdeği ise bir [[epimorphism|epimorfizma]] olduğunu söyler. $\mathsf{Ab}$'de bu, bir epimorfizmanın örten olduğunu söyler, çünkü $B / \operatorname{im} f = 0$ olur.

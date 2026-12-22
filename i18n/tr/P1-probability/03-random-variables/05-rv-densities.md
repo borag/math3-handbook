@@ -1,7 +1,7 @@
 ---
 title: Yoğunluklar
 source: content/P1-probability/03-random-variables/05-rv-densities.md
-source_hash: "02828162"
+source_hash: "9a3ca5ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Yani $r$ yakınında olasılık, uzunluk birimi başına yaklaşık $2r$'dir. $f
 Bir $X$ rastgele değişkeni için, her sınırlı aralıkta Riemann integrallenebilir olan ve şu eşitliği sağlayan bir $f : \mathbb{R} \to [0, \infty)$ fonksiyonuna **yoğunluk** (density) denir:
 $$ F_X(x) = \int_{-\infty}^{x} f(t) \, dt \qquad \text{şu değerlerin her biri için: } x \in \mathbb{R} . $$
 $X$'in bir yoğunluğunu $f_X$ ile gösteririz ve $X$'in yoğunluğu vardır ya da $X$ süreklidir deriz. Yoğunluğa olasılık yoğunluğu da denir.
+:::
+
+::: lean def:density
 :::
 
 İntegral, bir yarı doğru üzerinde has olmayan bir [[riemann-integral|Riemann integralidir]] (N1, Bölüm 12). $f$ fonksiyonu, has olmayan integraller yakınsadığı sürece, sonlu sayıda noktanın yakınında sınırsız da olabilir. $x \to \infty$ alıp @thm:cdf-properties teoreminin 3. maddesini kullanınca $\int_{-\infty}^{\infty} f(t) \, dt = 1$ bulunur.

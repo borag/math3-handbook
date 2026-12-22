@@ -1,7 +1,7 @@
 ---
 title: Moment üreten fonksiyonlar
 source: content/P1-probability/09-generating-functions-and-transforms/04-gf-mgf.md
-source_hash: "e2956351"
+source_hash: "42ee8a62"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bunu geometrik seri olarak açın: $\frac{\lambda}{\lambda - t} = \sum_{n \ge 0}
 ::: definition def:mgf (Moment üreten fonksiyon)
 $X$ bir rastgele değişken olsun. $X$'in **moment üreten fonksiyon**u (moment generating function), bu beklenen değerin sonlu olduğu her gerçek $t$ sayısı için şöyle tanımlanır:
 $$ M_X(t) = \mathbb{E}[e^{tX}] , $$
+:::
+
+::: lean def:mgf
 :::
 
 Kısaca mgf yazarız. $e^{tX}$ değişkeni pozitiftir, bu yüzden beklenen değeri her zaman $[0, \infty]$ içinde vardır (@def:expectation-general) ve $M_X(0) = 1$ olur. Mgf yalnızca $X$'in dağılımına bağlıdır. @thm:lotus gereğince, kesikli bir $X$ için $M_X(t) = \sum_x e^{tx} p_X(x)$ ve yoğunluğu olan bir $X$ için $M_X(t) = \int e^{tx} f_X(x) \, dx$ olur. Bir sayma değişkeni $X$ için $M_X(t) = G_X(e^t)$ olur.
@@ -64,6 +67,9 @@ $Y_0, Y_1, Y_2, \ldots$ için $Y_k \ge 0$ olan rastgele değişkenler olsun ve $
 Genel ispat N6'dadır. Burada bütün $Y_k$ değişkenlerinin tek bir kesikli $X$ değişkeninin fonksiyonu olduğu, yani $Y_k = g_k(X)$ olduğu durumu ele alalım. @thm:lotus gereğince $\mathbb{E}[S] = \sum_x \sum_k g_k(x) p_X(x)$ olur. Terimler negatif değildir, bu yüzden iki toplamın sırası değeri değiştirmez ve sonuç $\sum_k \sum_x g_k(x) p_X(x) = \sum_k \mathbb{E}[Y_k]$ olur.
 :::
 
+::: lean lem:gf-series-expectation
+:::
+
 ::: theorem thm:mgf-moments (Mgf'den momentler)
 $h > 0$ olsun ve $(-h, h)$ içindeki her $t$ için $M_X(t) < \infty$ olsun. O zaman $X$'in bütün momentleri sonludur ve $|t| < h$ için şu eşitlik geçerlidir:
 $$ M_X(t) = \sum_{n \ge 0} \frac{\mathbb{E}[X^n]}{n!} \, t^n . $$
@@ -76,6 +82,9 @@ $$ \sum_{n \ge 0} \frac{u^n \, \mathbb{E}[|X|^n]}{n!} = \mathbb{E}[e^{u|X|}] < \
 Özellikle her $\mathbb{E}[|X|^n]$ sonludur. Şimdi $e^{tX} = \sum_n (tX)^n / n!$ serisinin her terimini pozitif kısmı $P_n$ ve negatif kısmı $N_n$ olarak ayırın. Böylece $(tX)^n / n! = P_n - N_n$ ve $P_n + N_n = u^n |X|^n / n!$ olur. @lem:gf-series-expectation sonucunu $\sum P_n$ ve $\sum N_n$ serilerine uygulayın. İki beklenen değer de sonludur, bu yüzden doğrusallık (@thm:linearity-expectation) şunu verir:
 $$ M_X(t) = \mathbb{E}\Big[ \sum_n P_n \Big] - \mathbb{E}\Big[ \sum_n N_n \Big] = \sum_n \big( \mathbb{E}[P_n] - \mathbb{E}[N_n] \big) = \sum_n \frac{t^n \, \mathbb{E}[X^n]}{n!} . $$
 Demek ki $M_X$, yakınsaklık yarıçapı en az $h$ olan bir [[power-series]]dir. @thm:power-series-differentiable gereğince $(-h, h)$ üzerinde her mertebeden türeve sahiptir ve 0'daki $n$'inci türev, $t^n$ katsayısının $n!$ katıdır, yani $\mathbb{E}[X^n]$'dir.
+:::
+
+::: lean thm:mgf-moments
 :::
 
 Böylece $\mathbb{E}[X] = M_X'(0)$ ve $\operatorname{Var}(X) = M_X''(0) - M_X'(0)^2$ olur. @fig:gf-mgf-moments üstel dağılım için serinin ilk iki terimini gösteriyor.
@@ -100,6 +109,9 @@ $X$ ve $Y$ bağımsız rastgele değişkenler olsun. O zaman $M_X(t)$ ve $M_Y(t)
 
 ::: proof
 @prop:jd-functions-independent gereğince $e^{tX}$ ve $e^{tY}$ bağımsızdır. Beklenen değerleri sonludur, bu yüzden @thm:expectation-product-independent, $\mathbb{E}[e^{tX} e^{tY}] = \mathbb{E}[e^{tX}] \, \mathbb{E}[e^{tY}]$ sonucunu verir ve $e^{tX} e^{tY} = e^{t(X+Y)}$ olur. $n$ değişken için $X_1 + \cdots + X_{n-1}$ toplamı $X_n$'den bağımsızdır, bu yüzden $n$ üzerinde tümevarım ikinci iddiayı verir.
+:::
+
+::: lean thm:mgf-sum-independent
 :::
 
 Örneğin $X_1$ ve $X_2$, $\operatorname{Exp}(1)$ dağılımına sahip bağımsız değişkenler olsun. $X_1 + X_2$ toplamının mgf'si $t < 1$ için $1/(1 - t)^2$'dir. Bu, $\operatorname{Gamma}(2, 1)$ dağılımının mgf'sidir (@fig:gf-mgf-sum). Bir sonraki kısım, bu olgunun toplamın dağılımını belirlediğini gösterir.

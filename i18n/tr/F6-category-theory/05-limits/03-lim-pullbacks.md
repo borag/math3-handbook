@@ -1,7 +1,7 @@
 ---
 title: Geri çekmeler ve ileri itmeler
 source: content/F6-category-theory/05-limits/03-lim-pullbacks.md
-source_hash: "57fe6598"
+source_hash: "04fc8da9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $X$ ile $Y$'nin bir çarpımı bütün ikilileri alır. Çoğu zaman yalnızca b
 $f \colon X \to Z$ ve $g \colon Y \to Z$ bir kategorinin morfizmaları olsun. $f$ ve $g$ için bir **geri çekme karesi** (pullback square), $p_1 \colon P \to X$ ve $p_2 \colon P \to Y$ morfizmalarıyla birlikte bir $P$ nesnesidir; bunlar için $f \circ p_1 = g \circ p_2$ olmalı ve şu özellik sağlanmalıdır. $f \circ a = g \circ b$ koşulunu sağlayan $a \colon T \to X$ ve $b \colon T \to Y$ morfizmalarına sahip her $T$ için, $p_1 \circ u = a$ ve $p_2 \circ u = b$ olacak biçimde tek bir $u \colon T \to P$ vardır.
 
 Düal olarak $f \colon A \to B$ ve $g \colon A \to C$ olsun. $f$ ve $g$ için bir **ileri itme karesi** (pushout square), $j_1 \colon B \to S$ ve $j_2 \colon C \to S$ morfizmalarıyla birlikte bir $S$ nesnesidir; bunlar için $j_1 \circ f = j_2 \circ g$ olmalıdır. Ayrıca $b \circ f = c \circ g$ koşulunu sağlayan her $b \colon B \to T$, $c \colon C \to T$ ikilisi, tek bir $v \colon S \to T$ için $b = v \circ j_1$ ve $c = v \circ j_2$ biçiminde çarpanlara ayrılmalıdır.
+:::
+
+::: lean def:lim-pullback
 :::
 
 $P$ nesnesini $X \times_Z Y$ ile yazarız ve ona $f$ ile $g$'nin lif çarpımı deriz. $S$ nesnesini $B \sqcup_A C$ ile yazarız. Bir çizimde $P$'deki küçük köşe işareti, karenin bir geri çekme olduğunu söyler. @fig:lim-pullback içindeki resim, kareyi ve sonlu kümelerin bir lif çarpımını çizer.
@@ -47,6 +50,9 @@ Yukarıdaki diyagramda sağ karenin bir geri çekme olduğunu varsayın. O zaman
 Şimdi dış dikdörtgenin bir geri çekme olduğunu varsayalım. $d \circ s = y \circ m$ koşulunu sağlayan $s \colon T \to D$ ve $m \colon T \to B$ alalım. O zaman $e \circ d \circ s = e \circ y \circ m = z \circ b \circ m$ olur. Bu yüzden $x \circ n = s$ ve $b \circ a \circ n = b \circ m$ olacak biçimde tek bir $n \colon T \to A$ vardır. $a \circ n = m$ olduğunu göstermeliyiz. $a \circ n$ ve $m$ iki $T \to B$ morfizmasıdır; $b$ ile bileşkeleri aynıdır ve $y$ ile bileşkeleri de aynıdır, çünkü $y \circ a \circ n = d \circ x \circ n = d \circ s = y \circ m$. Sağ kare bir geri çekmedir, bu yüzden $(d \circ s, b \circ m)$ ikilisinin $B$ üzerinden çarpanlara ayrılması tektir ve $a \circ n = m$ olur. $x \circ n' = s$ ve $a \circ n' = m$ koşullarını sağlayan ikinci bir $n'$ de dikdörtgenin eşitliklerini sağlar, dolayısıyla $n' = n$ olur.
 :::
 
+::: lean prop:lim-pasting
+:::
+
 ::: figure fig:lim-pasting {fig=f6-lim-pasting width=0.85}
 Yapıştırma lemması. Solda: yan yana iki kare, her biri bir geri çekme, köşe işaretleri $A$ ve $B$'dedir. Sağda: dış dikdörtgen, o da bir geri çekmedir. Program, en çok dört elemanlı kümeler arasında $300$ rastgele $d \colon D \to E$, $e \colon E \to F$ ve $z \colon C \to F$ fonksiyonu alır. $B = E \times_F C$ ve $A = D \times_E B$ kümelerini ikililer kümesi olarak oluşturur ve $(p, (q, r)) \mapsto (p, r)$ fonksiyonunun $A$'dan $D \times_F C$'ye birebir örten olduğunu kontrol eder. Aynı veriler üzerinde öbür yarıyı da kontrol eder: dikdörtgen ve sağ kare geri çekme ise sol kare de bir geri çekmedir.
 :::
@@ -63,6 +69,9 @@ $g \colon Y \to Z$ bir monomorfizma, $f \colon X \to Z$ herhangi bir morfizma ve
 $p_1 \circ u = p_1 \circ u'$ koşulunu sağlayan $u, u' \colon T \to P$ alalım. O zaman
 $$ g \circ p_2 \circ u = f \circ p_1 \circ u = f \circ p_1 \circ u' = g \circ p_2 \circ u' . $$
 $g$ bir monomorfizma olduğundan $p_2 \circ u = p_2 \circ u'$ olur. Böylece $u$ ve $u'$, $(p_1 \circ u, p_2 \circ u)$ ikilisinin $P$ üzerinden iki çarpanlara ayrılışıdır, dolayısıyla eşittirler.
+:::
+
+::: lean prop:lim-mono-pullback
 :::
 
 $\mathsf{Set}$ içinde bu, @ex:lim-pullbacks örneğindeki gibi, bir alt kümenin ters görüntüsünün bir alt küme olduğunu söyler. Düal önerme, bir epimorfizmanın ileri itmesinin bir epimorfizma olduğunu söyler.

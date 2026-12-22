@@ -1,7 +1,7 @@
 ---
 title: Eşleniklik galerisi
 source: content/F6-category-theory/06-adjunctions/03-adj-gallery.md
-source_hash: "4f6cede3"
+source_hash: "48e78ce4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Birim $\pi_G \colon G \to G^{\mathrm{ab}}$ homomorfizmasıdır; $\varepsilon_A \
 
 ::: proof
 A3, @prop:hom-abelianization önermesinin 3. maddesi gereğince $\pi_G$ bölüm dönüşümü, $G$'den $I$'ya giden bir evrensel oktur. Bu yüzden @thm:adj-universal-arrows, birimi $\pi$ olan bir sol eşlenik verir. Teoremin kurduğu funktör, $f$'yi $h \circ \pi_G = \pi_H \circ f$ eşitliğini sağlayan tek $h$ homomorfizmasına gönderir ve bu $f^{\mathrm{ab}}$'dir. Değişmeli bir $A$ grubunun komütatör alt grubu aşikârdır. @thm:adj-unit-counit gereğince $\varepsilon_A$ kobirimi, $1_A$'nın devriğidir: $\varepsilon_A \circ \pi_A = 1_A$ olan $A^{\mathrm{ab}} \to A$ homomorfizmasıdır. $\pi_A$, $A \to A/\{0\}$ izomorfizması olduğundan $\varepsilon_A$ onun tersidir.
+:::
+
+::: lean prop:adj-abelianization
 :::
 
 Örneğin $S_3^{\mathrm{ab}} = S_3/A_3 \cong \mathbb{Z}/2$ olur; bu, işarettir. Dolayısıyla $S_3$'ten bir değişmeli $A$ grubuna giden homomorfizmalar, $\mathbb{Z}/2 \to A$ homomorfizmalarıdır; $2a = 0$ olan her $a \in A$ elemanı için bir tane vardır. $S$ üzerindeki serbest grubun değişmelileştirmesi $\mathbb{Z}^{(S)}$'dir; @sec:adj-preserves kısmı bunu eşlenikliklerin bileşkesini alarak gösterir.
@@ -44,6 +47,9 @@ olur; burada iki birebir örten fonksiyon da bir fonksiyonu kendisine gönderir.
 
 ::: proof
 Her $V$ için $f^{-1}(V)$, $D(S)$'de açık olduğundan her $f \colon D(S) \to X$ fonksiyonu süreklidir. $g^{-1}(\varnothing) = \varnothing$ ve $g^{-1}(S) = X$ açık olduğundan her $g \colon X \to I(S)$ fonksiyonu süreklidir. Dolayısıyla iki eşitlikte de iki taraf aynı fonksiyonları içerir. Birebir örten fonksiyonlar birim fonksiyonlar olduğundan doğallık şunu söyler: sürekli bir $u$ dönüşümüyle bileşke alıp sonra topolojiyi unutmak, önce unutup sonra $U(u)$ ile bileşke almakla aynıdır. $U$ fonksiyonları değiştirmediği için bu doğrudur.
+:::
+
+::: lean prop:adj-discrete-indiscrete
 :::
 
 $D \dashv U$ eşlenikliğinin birimi $S \to U(D(S))$ birim fonksiyonudur; $D(U(X)) \to X$ kobirimi ise noktalar üzerindeki birim fonksiyondur ve ayrık topolojiden $X$'in topolojisine süreklidir. $U \dashv I$ için birim, aşikâr topolojiye sürekli olan $X \to I(U(X))$ birim fonksiyonudur. @fig:adj-gallery içindeki resim üç funktörü çizer; üstteki funktör alttakinin sol eşleniği olduğunda iki funktörün arasında $\bot$ simgesi vardır.
@@ -80,6 +86,9 @@ $\mathsf{Set}$'te iki değişkenli bir fonksiyon, değerleri fonksiyon olan tek 
 ::: proof
 1. $f \mapsto \hat f$ fonksiyonunun tersi, $g \colon X \to Z^Y$ fonksiyonunu $(x, y) \mapsto g(x)(y)$ fonksiyonuna gönderir. $u \colon X' \to X$ ve $k \colon Z \to Z'$ için @eq:adj-natural eşitliğinin iki tarafı da $(x', y)$ çiftini $k(f(u(x'), y))$ değerine gönderir, bu yüzden birebir örten fonksiyon doğaldır.
 2. G1, @thm:fsp-exponential-law teoreminin 1. maddesi gereğince, $f$ sürekliyse her $\hat f(x)$ süreklidir ve $\hat f \colon X \to C(Y, Z)$ süreklidir. Aynı teoremin 2. maddesi gereğince, $Y$ yerel kompakt Hausdorff olduğunda sürekli bir $g \colon X \to C(Y, Z)$ dönüşümü, $f(x, y) = g(x)(y)$ sürekli dönüşümü için $\hat f$'dir. Yani $f \mapsto \hat f$, sürekli dönüşümler arasında birebir örten bir fonksiyondur. $C(Y, k)$, $k$ ile bileşke almak olduğundan ve $u \times 1_Y$ sürekli olduğundan doğallık, madde 1'deki hesaptır.
+:::
+
+::: lean prop:adj-exponential
 :::
 
 $Z$ noktasındaki kobirim, $1_{Z^Y}$'nin devriği olan $\mathrm{ev} \colon Z^Y \times Y \to Z$, $(g, y) \mapsto g(y)$ değerlendirme fonksiyonudur. $X$ noktasındaki birim $X \to (X \times Y)^Y$, $x \mapsto (y \mapsto (x, y))$ fonksiyonudur. @eq:adj-transpose gereğince her $f \colon X \times Y \to Z$ fonksiyonu $\mathrm{ev} \circ (\hat f \times 1_Y)$ biçimindedir; @fig:adj-exponential içindeki resim bunu üç küçük küme için gösterir. Önerme, sonlu kümeler için $|Z|^{|X| |Y|} = (|Z|^{|Y|})^{|X|}$ sayımını verir.

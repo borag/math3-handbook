@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/12-markov/exercises.md
-source_hash: "bb77d9ee"
+source_hash: "24d9e1d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -108,6 +108,9 @@ example {n : Type*} [Fintype n] [DecidableEq n] (P : Matrix n n ℝ)
 ```
 
 Sonra ikinci örneğin bölümün hangi önermesini ifade ettiğini ve birinci örneğin neden onun tümevarım adımı olduğunu açıklayın.
+:::
+
+::: lean exr:markov-lean
 :::
 
 ::: exercise exr:markov-pagerank-compute {level=2 compute=true}

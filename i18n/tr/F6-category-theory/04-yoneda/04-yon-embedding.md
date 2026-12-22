@@ -1,7 +1,7 @@
 ---
 title: Yoneda gömmesi
 source: content/F6-category-theory/04-yoneda/04-yon-embedding.md
-source_hash: "28bc97a3"
+source_hash: "8ddf57f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Bir $h \colon X \to X'$ morfizması, $\operatorname{Hom}(-, h) \colon \operatorn
 $\mathcal{C}$ küçük olsun. $\mathsf{y}(X) = \operatorname{Hom}(-, X)$ ve $\mathsf{y}(h) = \operatorname{Hom}(-, h)$ olan $\mathsf{y} \colon \mathcal{C} \to [\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ funktörüne **Yoneda gömmesi** (Yoneda embedding) denir.
 :::
 
+::: lean def:yon-embedding
+:::
+
 ::: theorem thm:yon-embedding (Yoneda gömmesi tam sadıktır)
 $\mathcal{C}$ küçük olsun. $\mathsf{y}$ funktörü tam sadıktır: her $X$ ve $X'$ nesnesi için $h \mapsto \operatorname{Hom}(-, h)$ fonksiyonu, $\operatorname{Hom}(X, X')$ kümesinden $\operatorname{Nat}(\operatorname{Hom}(-, X), \operatorname{Hom}(-, X'))$ kümesine birebir örten bir fonksiyondur.
 :::
 
 ::: proof
 @cor:yon-hom gereğince, $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ biçimindeki her doğal dönüşüm, tek bir $h \colon X \to X'$ için $\operatorname{Hom}(-, h)$'dir. Bu, fonksiyonun örten ve birebir olduğunu söyler.
+:::
+
+::: lean thm:yon-embedding
 :::
 
 Demek ki $\mathcal{C}$, $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ kategorisinin, bir $\operatorname{Hom}(-, X)$ ile izomorf olan ön demetlerden, yani temsil edilebilir ön demetlerden oluşan tam alt kategorisine denktir. Bu, @thm:eqv-criterion gereğince çıkar, çünkü $\mathsf{y}$ tam sadıktır ve böyle her ön demet, görüntüsündeki bir nesneye izomorftur. Bir grubun bir permütasyon grubu olması gibi, küçük bir kategori de denklik farkıyla $\mathsf{Set}$'e giden funktörlerin bir kategorisinin tam alt kategorisidir.
@@ -42,6 +48,9 @@ $\mathcal{C}$ yerel olarak küçük bir kategori, $X$ ve $X'$ de nesneler olsun.
 
 ::: proof
 $h$ bir izomorfizma ise $\operatorname{Hom}(-, h^{-1})$, $\operatorname{Hom}(-, h)$'nin bir tersidir. Tersine, $\alpha$ tersi $\beta$ olan bir doğal izomorfizma olsun. @cor:yon-hom gereğince bir $h \colon X \to X'$ ve bir $k \colon X' \to X$ için $\alpha = \operatorname{Hom}(-, h)$ ve $\beta = \operatorname{Hom}(-, k)$ olur. O zaman $\operatorname{Hom}(-, k \circ h) = \beta \circ \alpha$ birim dönüşümdür, yani $\operatorname{Hom}(-, 1_X)$'tir. @cor:yon-hom içindeki teklik gereğince $k \circ h = 1_X$ olur. Aynı biçimde $h \circ k = 1_{X'}$ olur.
+:::
+
+::: lean cor:yon-iso
 :::
 
 Yani bir nesne, izomorfizma farkıyla, kendisine giden morfizmalar ve bunların bileşkeleri tarafından belirlenir. Aynı biçimde uygulanan @cor:yon-covariant gereğince, kendisinden çıkan morfizmalar da aynı işi görür. Bölümün başındaki cümlenin kesin biçimi budur.

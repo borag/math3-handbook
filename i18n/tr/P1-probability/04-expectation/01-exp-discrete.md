@@ -1,7 +1,7 @@
 ---
 title: Kesikli bir rastgele değişkenin beklenen değeri
 source: content/P1-probability/04-expectation/01-exp-discrete.md
-source_hash: "9d033469"
+source_hash: "2b7b6854"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \sum_{x \in S} |x| \, p_X(x) < \infty , $$
 o zaman $X$'in bir **beklenen değer**i (expectation) vardır; buna ortalama da denir. Beklenen değer şu sayıdır:
 $$ \mathbb{E}[X] = \sum_{x \in S} x \, p_X(x) . $$
 $|x| \, p_X(x)$ toplamı sonsuzsa $X$'in beklenen değeri yoktur.
+:::
+
+::: lean def:expectation-discrete
 :::
 
 $S$ sonluysa koşul sağlanır ve $\mathbb{E}[X]$, zarda olduğu gibi sonlu bir ağırlıklı ortalamadır. $S$ sonsuzsa onu $x_1, x_2, \ldots$ diye sıralayın. Koşul, $\sum_k x_k \, p_X(x_k)$ serisinin mutlak yakınsak olduğunu söyler. O zaman her sıralama, @prop:ser-rearrange-absolute gereğince aynı toplamı verir ve $\mathbb{E}[X]$ iyi tanımlıdır.

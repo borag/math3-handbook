@@ -1,7 +1,7 @@
 ---
 title: Kesikli bir değişkene göre koşullama
 source: content/P1-probability/08-conditional-expectation/01-ce-discrete.md
-source_hash: "3d106fb9"
+source_hash: "eb4fd29f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Bir tablodan koşullu olasılık kütle fonksiyonu. (a) $X$ (dört atışın ilk
 ::: definition def:conditional-pmf (Koşullu olasılık kütle fonksiyonu)
 $X$ ve $Y$, aynı olasılık uzayında tanımlı, ortak olasılık kütle fonksiyonu $p_{X,Y}$ olan kesikli rastgele değişkenler olsun ve $x$, $p_X(x) > 0$ olan bir değer olsun. $Y$'nin $X = x$ verildiğindeki **koşullu olasılık kütle fonksiyonu** (conditional probability mass function) şu fonksiyondur:
 $$ p_{Y \mid X}(y \mid x) = \mathbb{P}(Y = y \mid X = x) = \frac{p_{X,Y}(x, y)}{p_X(x)} . $$
+:::
+
+::: lean def:conditional-pmf
 :::
 
 Sabit bir $x$ için bunu $y$'nin fonksiyonu olarak düşündüğümüzde $p_{Y \mid X}(\cdot \mid x)$ yazarız.
@@ -61,6 +64,9 @@ Bir koşullu dağılımımız olunca onun ortalamasını alabiliriz. Dört atı�
 ::: definition def:conditional-expectation-value (Bir değer verildiğinde koşullu beklenen değer)
 $X$ ve $Y$ kesikli olsun ve $p_X(x) > 0$ olsun. $\sum_y |y| \, p_{Y \mid X}(y \mid x) < \infty$ ise $Y$'nin $X = x$ verildiğindeki koşullu beklenen değeri şu sayıdır:
 $$ \mathbb{E}[Y \mid X = x] = \sum_y y \, p_{Y \mid X}(y \mid x) . $$
+:::
+
+::: lean def:conditional-expectation-value
 :::
 
 Bu, @def:expectation-discrete içindeki beklenen değerin $\mathbb{P}(\cdot \mid X = x)$ olasılığı için alınmış hâlidir. Dolayısıyla $Y$ bakımından doğrusaldır ve bilinçsiz istatistikçi kuralı geçerlidir: bu seri mutlak yakınsaksa $\mathbb{E}[h(Y) \mid X = x] = \sum_y h(y) \, p_{Y \mid X}(y \mid x)$ olur. $Y$'nin bir beklenen değeri varsa her $\mathbb{E}[Y \mid X = x]$ vardır, çünkü $|y| \, p_{Y \mid X}(y \mid x) \le |y| \, p_Y(y) / p_X(x)$.

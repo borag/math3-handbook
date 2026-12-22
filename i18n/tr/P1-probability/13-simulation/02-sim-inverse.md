@@ -1,7 +1,7 @@
 ---
 title: Ters dönüşüm
 source: content/P1-probability/13-simulation/02-sim-inverse.md
-source_hash: "cb1bed54"
+source_hash: "32d15057"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $F$ bir dağılım fonksiyonu olsun.
 Madde 1, @thm:quantile-transform teoreminin kendisidir: değiştirme kuralına göre $\mathbb{P}(X \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Madde 2'yi @exr:sim-integral-transform alıştırmasına bırakıyoruz.
 :::
 
+::: lean thm:inverse-transform
+:::
+
 Madde 2'deki sonuca olasılık integral dönüşümü denir. $F$'nin sürekli olması gerekir: $X \in \{0, 1\}$ olan bir madenî para için $F(X)$ yalnızca $\frac12$ ve 1 değerlerini alır. @sec:sim-testing kısmında, sürekli bir örnekleyicinin her testini düzgün sayıların bir testine çevirmek için 2. madde kullanılıyor.
 
 ::: algorithm alg:inverse-transform (Ters dönüşümle örnekleme)
@@ -30,6 +33,9 @@ Girdi: bir dağılımın $F^{-1}$ kantil fonksiyonu. Çıktı: dağılımdan bir
 
 1. $(0, 1)$ üzerinde düzgün bir $U$ çekin. Üreteç 0 döndürdüyse yeniden çekin.
 2. $F^{-1}(U)$ değerini döndürün.
+:::
+
+::: lean alg:inverse-transform
 :::
 
 `examples/P1/sampling` içindeki Go fonksiyonu `Inverse` bu algoritmadır.

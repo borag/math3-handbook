@@ -1,7 +1,7 @@
 ---
 title: Koşullu olasılık
 source: content/P1-probability/02-conditional-probability/01-cp-conditioning.md
-source_hash: "a1f1263b"
+source_hash: "dbc0139b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Yakınlaştırma olarak koşullama. (a) İki zarın 36 sonucu; $B$ olayı (topla
 ::: definition def:conditional-probability (Koşullu olasılık)
 $(\Omega, \mathcal{F}, \mathbb{P})$ bir olasılık uzayı ve $B$, $\mathbb{P}(B) > 0$ olan bir olay olsun. Her $A$ olayı için aşağıdaki sayıya, $B$ verilmişken $A$'nın **koşullu olasılık** (conditional probability) değeri denir:
 $$\mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)}.$$
+:::
+
+::: lean def:conditional-probability
 :::
 
 $\mathbb{P}(A \mid B)$ ifadesini “$B$ verilmişken $A$'nın olasılığı” diye okuyun. $B$ olayı bildiğimiz şeydir. Tanım, $B$'nin zaman bakımından $A$'dan önce geldiğini söylemez; yalnızca hesabı $B$ içinde yaptığımızı söyler.

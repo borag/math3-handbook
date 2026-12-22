@@ -1,7 +1,7 @@
 ---
 title: "Tam diziler ve iki yandan tam funktörler"
 source: content/F6-category-theory/09-abelian-categories/05-abc-exact.md
-source_hash: "5735b743"
+source_hash: "5eb916e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Bir [[additive-functor|toplamsal funktör]] sıfır morfizmalarını sıfır mor
 $F \colon \mathcal{A} \to \mathcal{B}$, Abel kategorileri arasında bir toplamsal funktör olsun. $\mathcal{A}$'nın her $0 \to A \to B \to C \to 0$ kısa tam dizisi için $0 \to F(A) \to F(B) \to F(C)$ dizisi tam ise $F$ bir **soldan tam funktör**dür (left exact functor). Böyle her dizi için $F(A) \to F(B) \to F(C) \to 0$ tam ise $F$ bir **sağdan tam funktör**dür (right exact functor). $F$ hem soldan hem sağdan tam ise, yani kısa tam dizileri kısa tam dizilere gönderiyorsa bir **iki yandan tam funktör**dür (exact functor).
 :::
 
+::: lean def:abc-exact-functor
+:::
+
 Soldan tam bir funktör her $0 \to A \to B \to C$ tam dizisini bir tam diziye gönderir. Gerçekten $A \to B \to \operatorname{im}(B \to C) \to 0$ kısa tamdır ve $\operatorname{im}(B \to C) \to C$ monodur. $0 \to A \to B \to B/A \to 0$ durumunun gösterdiği gibi soldan tam bir funktör monomorfizmaları korur. Demek ki $F(\operatorname{im}) \to F(C)$ monodur ve $F(B) \to F(C)$'nin çekirdeği $F(A)$'dır. Demek ki bir funktör ancak ve ancak çekirdekleri koruyorsa soldan tamdır. Düal olarak bir funktör ancak ve ancak koçekirdekleri koruyorsa sağdan tamdır.
 
 ::: theorem thm:abc-hom-left-exact (Hom-funktörleri soldan tamdır)
@@ -58,6 +61,9 @@ değişmeli grupların bir tam dizisidir; burada $f_\ast(h) = f h$'dir. $A \xrig
 $f_\ast$ ve $g_\ast$ dönüşümleri bilineerlik gereğince homomorfizmadır. $f$ mono olduğundan $f h = f h'$, $h = h'$ verir, dolayısıyla $f_\ast$ birebirdir. $g f = 0$ olduğundan $g_\ast f_\ast = 0$ olur, dolayısıyla $f_\ast$'ın görüntüsü $g_\ast$'ın çekirdeğinin içindedir. $h \colon X \to B$, $g h = 0$ eşitliğini sağlasın. $f$ morfizması $g$'nin bir çekirdeğidir, dolayısıyla bir $u \colon X \to A$ için $h = f u$ ve $h = f_\ast(u)$ olur. Demek ki $g_\ast$'ın çekirdeği $f_\ast$'ın görüntüsünün içindedir ve dizi tamdır.
 
 İkinci önerme, birincisinin $\mathcal{A}^{\mathrm{op}}$ Abel kategorisi için olan hâlidir; orada $C \to B \to A \to 0$ ters çevrilince $0 \to C \to B \to A$ olur ve $\operatorname{Hom}_{\mathcal{A}^{\mathrm{op}}}(X, -) = \operatorname{Hom}_{\mathcal{A}}(-, X)$'tir. Bu, düalite ilkesidir (@thm:cat-duality).
+:::
+
+::: lean thm:abc-hom-left-exact
 :::
 
 İspat, çekirdeğin evrensel özelliğinin $\operatorname{Hom}(X, B)$'nin elemanları üzerinde okunmasıdır. Çekirdek bir limit olduğundan bu, @thm:lim-hom-preserves teoreminden de çıkar. $\operatorname{Hom}(X, -)$ funktörünün sağdan tam olması gerekmez. @fig:abc-left-exact içindeki resim $\operatorname{Hom}(\mathbb{Z}/2, -)$'yi bir kısa tam diziye uygular ve @exr:abc-hom-not-right-exact ayrıntıları kontrol eder.
@@ -74,6 +80,9 @@ $F \colon \mathcal{A} \to \mathcal{B}$ ve $G \colon \mathcal{B} \to \mathcal{A}$
 
 ::: proof
 $G$ funktörü bir [[right-adjoint|sağ eşleniktir]], dolayısıyla bütün limitleri korur (@thm:adj-preserves-limits). $g \colon B \to C$'nin bir çekirdeği, $g$ ile $0$'ın bir eşitleyicisidir ve $G(0) = 0$'dır. Demek ki $G$, $g$'nin bir çekirdeğini $G(g)$'nin bir çekirdeğine gönderir. $0 \to A \to B \to C$ tam ise $A \to B$, $B \to C$'nin bir çekirdeğidir. Demek ki $G(A) \to G(B)$, $G(B) \to G(C)$'nin bir çekirdeğidir ve $0 \to G(A) \to G(B) \to G(C)$ tamdır. $F$ için olan önerme bunun düalidir ve @exr:abc-prove-adjoint onu ayrıntılı yazar.
+:::
+
+::: lean prop:abc-adjoint-exact
 :::
 
 Üç örnek verelim.

@@ -1,7 +1,7 @@
 ---
 title: Bağımsız değişkenlerin toplamları
 source: content/P1-probability/09-generating-functions-and-transforms/02-gf-sums.md
-source_hash: "2b4049eb"
+source_hash: "13f134bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $X_1 + \cdots + X_{n-1}$ toplamı ilk $n - 1$ değişkenin bir fonksiyonudur, bu
 $X_1, \ldots, X_n$, $\{0, 1, 2, \ldots\}$ içinde değer alan bağımsız değişkenler olsun ve $S = X_1 + \cdots + X_n$ olsun. O zaman $|s| \le 1$ için $G_S(s) = G_{X_1}(s) \cdots G_{X_n}(s)$. Bütün $X_i$ aynı $G$ pgf'sine sahipse $G_S = G^n$.
 :::
 
+::: lean cor:gf-pgf-sum-many
+:::
+
 Pgf'lerin tekliğiyle birlikte (@prop:gf-pgf-properties, madde 3), çarpım kuralı bir toplamın dağılımını belirler. Bu, Bölüm 5'te emek isteyen sonuçların kısa ispatlarını verir.
 
 ::: example ex:gf-sum-laws (Örnek: klasik dağılımların toplamları)
@@ -71,6 +74,9 @@ $$ \mathbb{P}(S = k) = \sum_{n \ge 0} \mathbb{P}(N = n, \, S_n = k) = \sum_{n \g
 $s^k$ ile çarpın ve $k$ üzerinden toplayın. $|s| \le 1$ için çift seri mutlak yakınsar, çünkü terimlerinin mutlak değerlerinin toplamı en çok $\sum_{n, k} \mathbb{P}(N = n) \mathbb{P}(S_n = k) = 1$'dir. Bu yüzden önce $k$ üzerinden toplayabiliriz:
 $$ G_S(s) = \sum_{n \ge 0} \mathbb{P}(N = n) \sum_{k \ge 0} \mathbb{P}(S_n = k) s^k = \sum_{n \ge 0} \mathbb{P}(N = n) \, G_X(s)^n = G_N\big( G_X(s) \big) , $$
 Burada @cor:gf-pgf-sum-many kullanıldı. Son adım $|G_X(s)| \le 1$ olduğunu kullanır, bu yüzden $G_N$ serisi $G_X(s)$ noktasında yakınsar.
+:::
+
+::: lean prop:gf-random-sum
 :::
 
 ::: example ex:gf-eggs (Örnek: çatlayan yumurtalar)

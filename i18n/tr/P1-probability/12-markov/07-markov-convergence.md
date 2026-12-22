@@ -1,7 +1,7 @@
 ---
 title: Durağan dağılıma yakınsama
 source: content/P1-probability/12-markov/07-markov-convergence.md
-source_hash: "edca9e4e"
+source_hash: "c11f547d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:total-variation (Toplam varyasyon uzaklığı)
 $S$ üzerindeki iki $\mu$ ve $\nu$ dağılımı arasındaki **toplam varyasyon uzaklığı** (total variation distance) şudur:
 $$ d_{TV}(\mu, \nu) = \max_{B \subseteq S} |\mu(B) - \nu(B)| . $$
+:::
+
+::: lean def:total-variation
 :::
 
 Uzaklık, iki dağılımın tek bir olaya verdiği olasılıklar arasındaki en büyük farktır. 0 ile 1 arasındadır. Yalnızca $\mu = \nu$ olduğunda 0'dır ve iki dağılım ayrık kümeler üzerinde yaşıyorsa 1'dir. $S$ sonsuz ise maksimum bir supremumdur, ama sonraki önerme bu supremumun bir kümede elde edildiğini gösterir.
@@ -37,6 +40,9 @@ Go paketinin `TV` fonksiyonu @eq:markov-tv ifadesini hesaplar. Hava durumu zinci
 $S$ üzerindeki iki $\mu$ ve $\nu$ dağılımının bir **bağlaşım**ı (coupling), aynı olasılık uzayında tanımlı, $X \sim \mu$ ve $Y \sim \nu$ olan bir $(X, Y)$ rastgele değişken çiftidir.
 :::
 
+::: lean def:coupling
+:::
+
 Her dağılım çiftinin bir bağlaşımı vardır: $X$ ve $Y$'yi bağımsız alın. Başka bağlaşımlar $X$ ile $Y$'yi mümkün olduğunca sık eşit yapar.
 
 ::: lemma lem:coupling-inequality (Bağlaşım eşitsizliği)
@@ -47,6 +53,9 @@ $(X, Y)$, $\mu$ ve $\nu$ dağılımlarının bir bağlaşımı ise $d_{TV}(\mu, 
 Her $B$ olayı için şu eşitsizlik vardır:
 $$ \mu(B) - \nu(B) = \mathbb{P}(X \in B) - \mathbb{P}(Y \in B) \le \mathbb{P}(X \in B, Y \notin B) \le \mathbb{P}(X \ne Y) , $$
 çünkü $\{X \in B\}$ olayı, $\{X \in B, Y \notin B\}$ ile $\{Y \in B\}$ olaylarının birleşimi içinde yer alır. Öbür işaret için $X$ ile $Y$'nin yerini değiştirin.
+:::
+
+::: lean lem:coupling-inequality
 :::
 
 İki dağılım arasındaki uzaklığı sınırlamak için, bu dağılımlara sahip ve yüksek olasılıkla eşit olan iki değişken kurun. Markov zincirlerinde bu değişkenler zincirin iki kopyasıdır.
@@ -71,6 +80,9 @@ $$ \sum_j |\mathbb{P}(X_n = j) - \mathbb{P}(Y_n = j)| = \sum_j |\mathbb{P}(X_n =
 @prop:markov-tv-formula gereğince $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur. Şimdi $\nu = \pi$ alın; böylece $\nu P^n = \pi$ olur. $tm \le n < (t + 1) m$ için şu eşitsizlik vardır:
 $$ d_{TV}(\mu P^n, \pi) \le (1 - \varepsilon)^t \le \frac{1}{1 - \varepsilon} \big((1 - \varepsilon)^{1/m}\big)^n , $$
 bu da $C = \frac{1}{1 - \varepsilon}$ ve $\alpha = (1 - \varepsilon)^{1/m}$ ile iddianın kendisidir. Lemmadaki $m$ ve $\varepsilon$ sabitleri çift zincirinin her başlangıcı için geçerlidir, bu yüzden $C$ ve $\alpha$, $\mu$'ya bağlı değildir. $\mu$, $i$ noktasındaki nokta kütlesi ise $|P^n(i, j) - \pi(j)| \le d_{TV}(\mu P^n, \pi) \to 0$ olur.
+:::
+
+::: lean thm:markov-convergence
 :::
 
 İspat yakınsamadan fazlasını verir: herhangi iki başlangıç için $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur. @exr:markov-coupling-glue alıştırması, bu eşitsizliği bağlaşım eşitsizliğinden elde etmeye yarayan bağlaşımı kurar. $T$ zamanına kadar $Y$'yi, ondan sonra $X$'i izleyen bir zincir yine $\nu$'dan başlayan bir zincirdir ve $X_n$'den yalnızca $T > n$ olduğunda farklıdır.

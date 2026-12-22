@@ -1,7 +1,7 @@
 ---
 title: Normal dağılımdan türeyen dağılımlar
 source: content/P1-probability/06-continuous-distributions/05-cl-normal-functions.md
-source_hash: "6480e05d"
+source_hash: "a56b9c88"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bu yoğunluk @ex:rv-square örneğindeki yöntemle bulunur (ispatı @exr:cl-norm
 $k \ge 1$ bir tam sayı olsun. $k$ serbestlik dereceli **ki-kare dağılımı** (chi-squared distribution), $\operatorname{Gamma}(\frac{k}{2}, \frac12)$ dağılımıdır. Yoğunluğu şudur:
 $$ f(x) = \frac{1}{2^{k/2} \, \Gamma(k/2)} \, x^{k/2 - 1} e^{-x/2} , \qquad x > 0 , $$
 $x \le 0$ için de $f(x) = 0$'dır. Bunu $\chi^2(k)$ ile gösteririz.
+:::
+
+::: lean def:cl-chi-squared
 :::
 
 @thm:gamma-mean-variance gereğince $\chi^2(k)$ dağılımının beklenen değeri $\frac{k/2}{1/2} = k$, varyansı $\frac{k/2}{1/4} = 2k$'dır. $\chi^2(2)$ dağılımı $\operatorname{Gamma}(1, \frac12) = \operatorname{Exp}(\frac12)$ dağılımıdır. @fig:cl-chi-squared içindeki resim bazı $k$ değerleri için yoğunlukları gösterir. Bölüm 7, aynı hıza sahip bağımsız gama değişkenlerinin toplamının, şekil parametreleri toplanmış bir gama değişkeni olduğunu ispatlar. @exr:cl-normal-square alıştırmasıyla birlikte bu, aşağıdaki olguyu verir. Bu olguyu burada yalnızca örneklerde kullanırız.
@@ -46,6 +49,9 @@ Bir deniz feneri, düz bir kıyıdan $\gamma$ uzaklıkta, kıyının $x_0$ nokta
 $x_0 \in \mathbb{R}$ ve $\gamma > 0$ olsun. Bir $X$ rastgele değişkeninin yoğunluğu aşağıdaki fonksiyonsa $X$'in merkezi $x_0$ ve ölçeği $\gamma$ olan **Cauchy dağılımı** (Cauchy distribution) vardır denir:
 $$ f(x) = \frac{\gamma}{\pi \big( \gamma^2 + (x - x_0)^2 \big)} , \qquad x \in \mathbb{R} . $$
 Bunu $X \sim \operatorname{Cauchy}(x_0, \gamma)$ ile yazarız. $\operatorname{Cauchy}(0, 1)$ dağılımına standart Cauchy dağılımı denir.
+:::
+
+::: lean def:cauchy-law
 :::
 
 ::: proposition prop:cl-cauchy-tangent (Deniz feneri)

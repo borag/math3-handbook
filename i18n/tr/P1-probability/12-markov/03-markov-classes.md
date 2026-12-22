@@ -1,7 +1,7 @@
 ---
 title: Sınıflar ve periyotlar
 source: content/P1-probability/12-markov/03-markov-classes.md
-source_hash: "dde980f7"
+source_hash: "e6bf9fc6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir zincirin bazı durumları birbirine ulaşabilir, bazıları ulaşamaz. 5 bir
 
 ::: definition def:markov-accessible (Ulaşılabilir ve haberleşen durumlar)
 $P$, $S$ üzerinde bir geçiş matrisi olsun. Bir $n \ge 0$ için $P^n(i, j) > 0$ ise $j$ durumuna $i$ durumundan [ulaşılabilir]{.idx} denir ve $i \to j$ yazılır. $i \to j$ ve $j \to i$ ise $i$ ve $j$ durumları haberleşir ve $i \leftrightarrow j$ yazılır.
+:::
+
+::: lean def:markov-accessible
 :::
 
 @eq:markov-paths gereğince, $P^n(i, j) > 0$ olması için geçiş çizgesinde $i$'den $j$'ye oklar boyunca uzunluğu $n$ olan bir yürüyüş olması gerekir ve yeter: negatif olmayan terimlerden oluşan bir toplam, bir terim pozitifse pozitiftir. Yani çizgede $i$'den $j$'ye yönlü bir yürüyüş varsa $i \to j$ olur. Uzunluğu 0 olan yürüyüş sayesinde her duruma kendisinden ulaşılabilir, çünkü $P^0(i, i) = 1$'dir.
@@ -35,10 +38,16 @@ Sözle: $i$'den $k$'ye $m + n$ adımda gitmenin bir yolu, $m$ anında $j$'den ge
 $\leftrightarrow$ bağıntısının denklik sınıfları (@def:equivalence-class), zincirin **haberleşen sınıf**larıdır (communicating class). Bir $C$ durum kümesi, bir haberleşen sınıfsa ve her $i \in C$ ile $j \notin C$ için $P(i, j) = 0$ ise **kapalı sınıf**tır (closed class). $P(i, i) = 1$ olan bir $i$ durumu **yutucu durum**dur (absorbing state).
 :::
 
+::: lean def:communicating-class
+:::
+
 Kapalı bir sınıfa giren zincir ondan hiç çıkmaz. Yutucu bir $i$ durumu tek başına $\{i\}$ kapalı sınıfını oluşturur. Kumarbazın iflasında 0 ve $N$ durumları yutucudur. $1, \dots, N - 1$ durumları tek bir sınıf oluşturur ve bu sınıf kapalı değildir: 1'den zincir $q$ olasılıkla 0'a gider.
 
 ::: definition def:irreducible-chain (İndirgenemez zincir)
 Bütün durumları haberleşiyorsa, yani $S$ tek bir haberleşen sınıfsa zincir **indirgenemez**dir (irreducible).
+:::
+
+::: lean def:irreducible-chain
 :::
 
 Hava durumu zinciri indirgenemezdir, çünkü matrisinin her girdisi pozitiftir. $\mathbb{Z}$ üzerindeki basit rastgele yürüyüş indirgenemezdir: $i$'den $j > i$'ye sağa doğru $j - i$ adımda gider. Ehrenfest zinciri de aynı nedenle indirgenemezdir. Bir çizge üzerindeki rastgele yürüyüş, ancak ve ancak çizge [[connected-graph|bağlantılı]] (@def:connected) ise indirgenemezdir, çünkü okları çizgenin ayrıtlarıdır, iki yönde de.
@@ -61,6 +70,9 @@ Ehrenfest zinciri her adımda bir top taşır. Bu yüzden sol torbadaki top say�
 $i$, bir $n \ge 1$ için $P^n(i, i) > 0$ olan bir durum olsun ve $R(i) = \{n \ge 1 : P^n(i, i) > 0\}$ olası dönüş zamanlarının kümesi olsun. $i$ durumunun **periyodu** (period) $d(i)$, $R(i)$'nin en büyük ortak bölenidir: $R(i)$'nin her elemanını bölen en büyük pozitif tam sayı. $d(i) = 1$ ise $i$ durumu aperiyodiktir. Bütün durumları aperiyodikse bir zincir **aperiyodik**tir (aperiodic).
 :::
 
+::: lean def:period
+:::
+
 Pozitif tam sayılardan oluşan sonsuz bir kümenin en büyük ortak böleni vardır ve bu, kümenin sonlu sayıda elemanının en büyük ortak bölenidir. Kümenin $a_1 < a_2 < \cdots$ elemanlarını sıralayın ve $g_k$, $a_1, \dots, a_k$ sayılarının en büyük ortak böleni olsun (@def:gcd, ikişer ikişer alınır). O zaman $g_{k+1}$, $g_k$'yi böler, yani $g_1 \ge g_2 \ge \cdots \ge 1$ olur. Artmayan bir pozitif tam sayı dizisi bir $k$'dan sonra sabittir. Son değeri her $a_k$'yi böler ve bu özelliği taşıyan en büyük sayıdır.
 
 $R(i)$ kümesi toplamaya göre kapalıdır: $m, n \in R(i)$ ise @eq:markov-ck-lower gereğince $P^{m+n}(i, i) \ge P^m(i, i) P^n(i, i) > 0$ olur. $P(i, i) > 0$ ise $1 \in R(i)$ ve $d(i) = 1$ olur.
@@ -71,6 +83,9 @@ Haberleşen iki durumun periyodu aynıdır. Özel olarak, indirgenemez bir zinci
 
 ::: proof
 $i \ne j$ ve $i \leftrightarrow j$ olsun. $P^a(i, j) > 0$ ve $P^b(j, i) > 0$ olacak şekilde $a$ ve $b$ alın. @eq:markov-ck-lower gereğince $P^{a+b}(i, i) \ge P^a(i, j) P^b(j, i) > 0$ olur, yani $a + b \in R(i)$. $n \in R(j)$ için, $i$'den $j$'ye, sonra $j$'den $n$ adımda yine $j$'ye, sonra $j$'den $i$'ye giden yürüyüş $P^{a+n+b}(i, i) \ge P^a(i, j) P^n(j, j) P^b(j, i) > 0$ verir. Böylece $d(i)$ hem $a + b$'yi hem $a + n + b$'yi böler ve onların farkı olan $n$'yi böler. Yani $d(i)$, $R(j)$'nin bir ortak bölenidir ve $d(i) \le d(j)$ olur. Aynı akıl yürütme $i$ ve $j$ değiştirilerek $d(j) \le d(i)$ verir.
+:::
+
+::: lean prop:markov-period-class
 :::
 
 ::: example ex:markov-ehrenfest-period (Ehrenfest zincirinin periyodu 2'dir)
@@ -101,6 +116,9 @@ $A$, toplamaya göre kapalı olan ve en büyük ortak böleni 1 olan pozitif tam
 İspatı @exr:markov-large-returns alıştırmasına bırakıyoruz.
 :::
 
+::: lean lem:markov-aperiodic-power
+:::
+
 ::: proposition prop:markov-positive-power (Pozitif kuvvetler)
 $P$, sonlu bir $S$ kümesi üzerinde indirgenemez ve aperiyodik bir zincirin geçiş matrisi olsun. O zaman bütün $i, j$ durumları ve bütün $n \ge n_0$ için $P^n(i, j) > 0$ olacak şekilde bir $n_0$ vardır.
 :::
@@ -109,6 +127,9 @@ $P$, sonlu bir $S$ kümesi üzerinde indirgenemez ve aperiyodik bir zincirin ge�
 Her $i$ durumu için $R(i)$ kümesi toplamaya göre kapalıdır ve en büyük ortak böleni 1'dir, bu yüzden @lem:markov-aperiodic-power gereğince her $n \ge N_i$ sayısını içerir. Her $i, j$ çifti için, indirgenemezlik gereğince $P^{m_{ij}}(i, j) > 0$ olacak şekilde $m_{ij}$ seçin. $n \ge N_i + m_{ij}$ için @eq:markov-ck-lower şunu verir:
 $$ P^n(i, j) \ge P^{n - m_{ij}}(i, i) \, P^{m_{ij}}(i, j) > 0 . $$
 $n_0$'ı, sonlu sayıdaki $N_i + m_{ij}$ sayılarının en büyüğü olarak alın.
+:::
+
+::: lean prop:markov-positive-power
 :::
 
 Önerme periyodik zincirlerde geçerli değildir: Ehrenfest zincirinde her tek $n$ için $P^n(0, 0) = 0$ olur. Bazı $P^n(i, j)$ değerlerinin her $n$ için 0 olduğu indirgenebilir zincirlerde de geçerli değildir. Kısım 7 bunu, bir zincirin iki kopyasını buluşturmak için kullanır.

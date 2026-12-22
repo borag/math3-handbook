@@ -1,7 +1,7 @@
 ---
 title: Dağılım fonksiyonları
 source: content/P1-probability/03-random-variables/03-rv-distribution-functions.md
-source_hash: "7cf14f52"
+source_hash: "8791e870"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir dağılım, bütün Borel kümeleri üzerinde tanımlı bir fonksiyondur ve 
 Bir $X$ rastgele değişkeninin **dağılım fonksiyonu** (distribution function), şu eşitlikle verilen $F_X : \mathbb{R} \to [0, 1]$ fonksiyonudur:
 $$ F_X(x) = \mathbb{P}(X \le x) = \mu_X\big((-\infty, x]\big) . $$
 Birçok kitap buna birikimli dağılım fonksiyonu ya da cdf der. Yalnızca bir rastgele değişken söz konusu olduğunda $F_X$ yerine $F$ yazarız.
+:::
+
+::: lean def:distribution-function
 :::
 
 $X$, adil bir madenî paranın üç kez atılışında gelen tura sayısı olsun. $x < 0$ için $\{X \le x\}$ olayı boştur, bu yüzden $F(x) = 0$. $0 \le x < 1$ için bu olay $\{X = 0\}$'dır, bu yüzden $F(x) = \frac18$. $1 \le x < 2$ için bu olay $\{X \le 1\}$'dir ve olasılığı $\frac18 + \frac38 = \frac48$'dir. Sonra $[2, 3)$ üzerinde $F(x) = \frac78$ ve $x \ge 3$ için $F(x) = 1$ olur. @fig:rv-cdf-discrete grafiği gösteriyor: $X$'in değerlerinde sıçrayan bir merdiven. Her sıçramanın büyüklüğü, o değerin olasılığıdır.
@@ -88,6 +91,9 @@ $F_X$ fonksiyonu her aralığın olasılığını verir. Peki her $B$ Borel küm
 $\mu$ ve $\nu$, $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$ üzerinde olasılık ölçüleri olsun ve her $x \in \mathbb{R}$ için $\mu((-\infty, x]) = \nu((-\infty, x])$ olsun. O zaman her $B$ Borel kümesi için $\mu(B) = \nu(B)$ olur.
 :::
 
+::: lean thm:rv-uniqueness
+:::
+
 Bu teoremi burada ispatlamıyoruz. Teorem, ölçülerin tekliği üzerine genel bir sonuçtan çıkar, çünkü yarı doğrular kesişim altında kapalıdır ve $\mathcal{B}(\mathbb{R})$'yi üretir; N6 bunu tam olarak ispatlar. Bu, @thm:uniform-interval-exists teoreminin teklik yarısıyla aynı türden bir olgudur. Billingsley (1995) ispatı olasılık çerçevesinde verir [@billingsley1995].
 
 ::: theorem thm:cdf-determines-distribution (Bir dağılım fonksiyonu dağılımı belirler)
@@ -96,6 +102,9 @@ $X$ ve $Y$, belki farklı olasılık uzaylarında tanımlı, rastgele değişken
 
 ::: proof
 @prop:rv-distribution-is-probability gereğince $\mu_X$ ve $\mu_Y$ dağılımları $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$ üzerinde olasılık ölçüleridir ve her $x$ için $\mu_X((-\infty, x]) = F_X(x) = F_Y(x) = \mu_Y((-\infty, x])$ olur. Şimdi @thm:rv-uniqueness, $\mu_X = \mu_Y$ verir.
+:::
+
+::: lean thm:cdf-determines-distribution
 :::
 
 Teklik teoremi olmadan da epey yol alabiliriz: yukarıdaki aralık formülleri, $\mu_X$ ve $\mu_Y$'nin bütün aralıklarda ve ayrık aralıkların bütün sonlu birleşimlerinde uyuştuğunu elle gösterir. @exr:rv-cdf-determines sizden bunu yapmanızı ister. Teorem, bütün öbür Borel kümelerini de ekler.

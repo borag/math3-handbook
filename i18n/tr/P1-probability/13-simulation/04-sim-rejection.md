@@ -1,7 +1,7 @@
 ---
 title: Reddetme örneklemesi
 source: content/P1-probability/13-simulation/04-sim-rejection.md
-source_hash: "1e631e2e"
+source_hash: "7ba34bc7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $M g$ fonksiyonu zarftır. $f$ ve $g$'nin ikisinin de integrali 1 olduğu için 
 
 ::: definition def:rejection-sampler (Reddetme örnekleyicisi)
 $f$, $g$ ve $M$, @eq:sim-envelope koşulunu sağlasın. $f$ için $g$ önerisiyle kurulan **reddetme örnekleyicisi** (rejection sampler) şu adımları yineler: $g$ yoğunluklu bir $Y$ ve $[0, 1]$ üzerinde düzgün bir $V$ çekin; $V$, $Y$'den ve önceki tüm çekimlerden bağımsızdır. $V M g(Y) \le f(Y)$ ise örnekleyici kabul eder ve $X = Y$ değerini verir. Değilse reddeder ve baştan başlar. Maliyeti $N$, ilk kabule kadar geçen tur sayısıdır.
+:::
+
+::: lean def:rejection-sampler
 :::
 
 $(Y, V M g(Y))$ noktası $M g$ grafiğinin altında düzgündür: birinci koordinatı $g$ yoğunluklu, birinci koordinat verildiğinde yüksekliği $M g(Y)$ değerine kadar düzgündür. Test, $f$ grafiğinin altındaki noktaları tutar. Bu noktalar $f$ altında düzgündür ve $f$ grafiğinin altındaki düzgün bir noktanın birinci koordinatı $f$ yoğunluğuna sahiptir. @fig:rejection içindeki resim bu noktaları gösteriyor.
@@ -46,12 +49,18 @@ $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} =
 $k \ge 1$ üzerinden toplayın: $\mathbb{P}(X \le x) = F(x)$. Bu, 2. maddedir. O zaman son eşitlik $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$ olur ve bu, $N$ ile $X$'in bağımsızlığıdır (@thm:jd-independence-criterion).
 :::
 
+::: lean thm:rejection-correct
+:::
+
 ::: algorithm alg:rejection (Reddetme örneklemesi)
 Girdi: hedef yoğunluk $f$, örnekleyicisi olan bir öneri yoğunluğu $g$ ve $f \le M g$ olan $M$. Çıktı: $f$'den bir örnek ve tur sayısı.
 
 1. $k = 1, 2, \dots$ için:
 2. | $g$'den $Y$, $[0, 1)$ üzerinde düzgün olarak $V$ çekin.
 3. | $V M g(Y) \le f(Y)$ ise $Y$ ve $k$ değerlerini döndürün.
+:::
+
+::: lean alg:rejection
 :::
 
 Paketin `Reject` Go fonksiyonu bu algoritmadır. Testi bölme olmadan $V M g(Y) \le f(Y)$ biçiminde yazar, bu yüzden test $g(Y)$ küçük ya da 0 olduğunda da çalışır.

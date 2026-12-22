@@ -1,7 +1,7 @@
 ---
 title: Markov ve Chebyshev eşitsizlikleri
 source: content/P1-probability/04-expectation/06-exp-inequalities.md
-source_hash: "0b30db36"
+source_hash: "db721c0f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $\{|X - \mu| \ge t\}$ ve $\{(X - \mu)^2 \ge t^2\}$ olayları eşittir. @thm:mark
 $$ \mathbb{P}\big((X - \mu)^2 \ge t^2\big) \le \frac{\mathbb{E}[(X - \mu)^2]}{t^2} = \frac{\operatorname{Var}(X)}{t^2} . $$
 :::
 
+::: lean thm:chebyshev-inequality
+:::
+
 Demek ki bir değişken, ortalamasının 2 standart sapma yakınında en az $\frac34$ olasılıkla, 3 standart sapma yakınında en az $\frac89$ olasılıkla bulunur. Bu sınırlar varyansı olan her dağılım için geçerlidir. Verilen bir dağılım için gerçek olasılıklar çoğu zaman çok daha büyüktür; @fig:exp-chebyshev-bound bunu gösteriyor.
 
 ::: figure fig:exp-chebyshev-bound {fig=p1-chebyshev-bound width=1}
@@ -69,6 +72,9 @@ $\mathbb{E}[X^2] < \infty$ olsun. O zaman ancak ve ancak $\mathbb{P}(X = \mu) = 
 
 ::: proof
 $\mathbb{P}(X = \mu) = 1$ ise $(X - \mu)^2$ 1 olasılıkla 0'dır ve beklenen değeri 0'dır. Tersine, $\operatorname{Var}(X) = 0$ olsun. @thm:chebyshev-inequality teoremine göre her $n \ge 1$ için $\mathbb{P}(|X - \mu| \ge \frac1n) \le 0$ olur. $\{|X - \mu| \ge \frac1n\}$ olayları $n$ ile artar ve birleşimleri $\{X \ne \mu\}$'dür. Olasılığın sürekliliğiyle (@thm:continuity-of-probability) $\mathbb{P}(X \ne \mu) = \lim_n 0 = 0$ bulunur.
+:::
+
+::: lean prop:exp-variance-zero
 :::
 
 Bölüm 10'da Chebyshev eşitsizliği, $n$ bağımsız denemenin ortalamasına uygulanarak zayıf büyük sayılar yasasını ispatlar. Denemelerin ortalaması, 1'e yakın bir olasılıkla beklenen değere yakındır.
