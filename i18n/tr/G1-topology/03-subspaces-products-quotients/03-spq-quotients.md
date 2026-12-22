@@ -1,5 +1,5 @@
 ---
-title: Bölümler
+title: Bölüm uzayları
 source: content/G1-topology/03-subspaces-products-quotients/03-spq-quotients.md
 source_hash: "98316c8f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -49,7 +49,7 @@ $f^{-1}(V)$ açık olsun. $f$ örten olduğu için $f(f^{-1}(V)) = V$ olur. $f$ 
 N3'te, kompakt bir $K$ metrik uzayından bir metrik uzaya giden sürekli bir dönüşüm kapalıdır. $K$'nin kapalı bir alt kümesi kompakttır (@prop:cpt-closed-subset), görüntüsü kompakttır (@thm:mcont-compact-image) ve kompakt kümeler kapalıdır (@prop:cpt-closed-bounded). Bölüm 5 aynısını genel olarak kompakt uzaylar için ispatlar.
 
 ::: proposition prop:spq-circle (Bölüm uzayı olarak çember)
-$[0, 1]$ üzerindeki $\sim$ bağıntısı $0$'ı $1$'e yapıştırsın ve başka hiçbir şey yapmasın. O zaman $[0, 1]/{\sim}$, $S^1$ çemberine homeomorftur.
+$[0, 1]$ üzerindeki $\sim$ bağıntısı $0$'ı $1$'e yapıştırsın ve başka hiçbir noktayı yapıştırmasın. O zaman $[0, 1]/{\sim}$, $S^1$ çemberine homeomorftur.
 :::
 
 ::: proof
@@ -74,12 +74,12 @@ Uzayda Möbius şeridi. Kalın çizilen kenarı, kapanmadan önce iki kez dolana
 
 Möbius şeridi ve simit $\mathbb{R}^3$ içinde durur. Klein şişesi ve projektif düzlem $\mathbb{R}^3$ içine gömülmez, ama bunun ispatı bu cildin ötesinde araçlar ister. Her biri $\mathbb{R}^4$ içine gömülür.
 
-İkinci tür yapıştırma, bütün bir kümeyi bir noktaya büzer. $A \subseteq X$ için, $A$'nın bütün noktalarını tek bir sınıfa ve öteki her noktayı ayrı bir sınıfa koyan bağıntı $X/A$ uzayını verir. $[0, 1]/\{ 0, 1 \}$ aralığı, @prop:spq-circle içindeki çemberdir. Aynı biçimde, sınır çemberi büzülmüş kapalı $D^2$ dairesi küredir: şu dönüşüm
+İkinci tür yapıştırma, bütün bir kümeyi bir noktaya büzer. $A \subseteq X$ için, $A$'nın bütün noktalarını tek bir sınıfa ve öteki her noktayı ayrı bir sınıfa koyan bağıntı $X/A$ uzayını verir. $[0, 1]/\{ 0, 1 \}$ aralığı, @prop:spq-circle içindeki çemberdir. Aynı biçimde, sınır çemberi büzülmüş kapalı $D^2$ diski küredir: şu dönüşüm
 $$ g(r \cos\theta, r \sin\theta) = (\sin \pi r \cos\theta, \sin \pi r \sin\theta, -\cos \pi r) $$
-$D^2$'yi $S^2$ üzerine gönderir, sınır çemberini kuzey kutbuna gönderir ve açık daire üzerinde birebirdir. Dönüşüm sürekli ve kapalıdır, dolayısıyla $D^2/S^1 \cong S^2$ olur (@fig:spq-collapse).
+$D^2$'yi $S^2$ üzerine gönderir, sınır çemberini kuzey kutbuna gönderir ve açık disk üzerinde birebirdir. Dönüşüm sürekli ve kapalıdır, dolayısıyla $D^2/S^1 \cong S^2$ olur (@fig:spq-collapse).
 
 ::: figure fig:spq-collapse {fig=g1-spq-collapse width=0.85}
-(a) Sınır çemberi $S^1$ kalın çizilmiş kapalı $D^2$ dairesi. (b) $g$ dönüşümü merkez etrafındaki çemberleri enlem çemberlerine, bütün sınır çemberini ise kuzey kutbu $N$'ye gönderir. Böylece $D^2/S^1$ küredir.
+(a) Sınır çemberi $S^1$ kalın çizilmiş kapalı $D^2$ diski. (b) $g$ dönüşümü merkez etrafındaki çemberleri enlem çemberlerine, bütün sınır çemberini ise kuzey kutbu $N$'ye gönderir. Böylece $D^2/S^1$ küredir.
 :::
 
 Bölüm uzayları kötü davranabilir. $\mathbb{R}$'nin bir bölüm uzayı aşikâr topolojiye sahip olabilir (@exr:spq-r-mod-q) ve iki bölüm dönüşümünün çarpımının bir bölüm dönüşümü olması gerekmez. Bir bölüm uzayının bir alt uzayının da bölüm topolojisine sahip olması gerekmez. Evrensel özellik her durumda geçerlidir ve asıl iş, verilen bir dönüşümün bölüm dönüşümü olduğunu ispatlamaktır.

@@ -16,7 +16,7 @@ Kompaktlığı test etmek için bütün açık örtülere bakmamız gerekir. J. 
 $\mathcal{S}$, $X$ uzayının topolojisinin bir alt tabanı olsun (@def:tsp-subbasis). $X$'in $\mathcal{S}$ üyeleriyle yapılan her örtüsünün sonlu bir alt örtüsü varsa $X$ kompakttır.
 :::
 
-İspat Zorn lemmasını kullanır (@thm:cho-zorn). $X$'in kompakt olmadığını varsayın. Sonlu alt örtüsü olmayan açık örtüler arasında Zorn lemması maksimal bir $\mathcal{C}$ verir. $\mathcal{C}$'nin $\mathcal{S}$ içinde kalan üyeleri $X$'i örtemez ve onların kaçırdığı bir nokta, $\mathcal{C}$'nin sonlu bir alt örtüsüne götürür. Ayrıntıları @exr:tych-alexander-proof alıştırması istiyor.
+İspat Zorn lemmasını kullanır (@thm:cho-zorn). $X$'in kompakt olmadığını varsayın. Sonlu alt örtüsü olmayan açık örtüler arasında Zorn lemması maksimal bir $\mathcal{C}$ verir. $\mathcal{C}$'nin $\mathcal{S}$ içinde kalan üyeleri $X$'i örtemez ve onların örtmediği bir nokta, $\mathcal{C}$'nin sonlu bir alt örtüsüne götürür. Ayrıntıları @exr:tych-alexander-proof alıştırması istiyor.
 
 $X_i$ içinde açık olan $U$ kümeleri için $p_i^{-1}(U)$ kümeleri, çarpım topolojisinin bir alt tabanıdır. Bu alt tabanla lemma, @thm:tych-tychonoff için ikinci bir ispat verir.
 
@@ -51,7 +51,7 @@ $Y = \prod_i Y_i$ çarpımı, bütün koordinatları $\infty$ olan noktayı içe
 Dört indis için Kelley'nin $Y_i = X_i \cup \{ \infty \}$ uzayları; her $X_i$ kümesi kendi satırında. Kesikli yol $X_1$ ve $X_2$'den birer nokta alır, diğer satırlarda $\infty$ noktasını alır: $F_1 \cap F_2$ içinde yer alır. Düz yol her $X_i$'den bir nokta alır: bütün $F_i$ kümelerinde yer alır ve bir seçim fonksiyonudur.
 :::
 
-$Y_i$ uzayları Hausdorff değildir, çünkü $X_i$ sonsuz olduğunda, $X_i$'nin bir noktasını içeren her iki açık küme kesişir. Bu bir rastlantı değildir. Tychonoff teoreminin kompakt Hausdorff uzayları için olan hâli ZF içinde ultrafiltre lemmasına denktir ve ultrafiltre lemması seçim aksiyomunu gerektirmez. Bu iki olguyu ispatsız veriyoruz. Tablo, bu bölümdeki her ifadenin bedelini gösteriyor.
+$Y_i$ uzayları Hausdorff değildir, çünkü $X_i$ sonsuz olduğunda, $X_i$'nin bir noktasını içeren herhangi iki açık küme kesişir. Bu bir rastlantı değildir. Tychonoff teoreminin kompakt Hausdorff uzayları için olan hâli ZF içinde ultrafiltre lemmasına denktir ve ultrafiltre lemması seçim aksiyomunu gerektirmez. Bu iki olguyu ispatsız veriyoruz. Tablo, bu bölümdeki her ifadenin bedelini gösteriyor.
 
 | İfade | ZF içinde gereken ilke |
 | --- | --- |

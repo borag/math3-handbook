@@ -18,7 +18,7 @@ $X$ topolojik uzayında birbirinden farklı her $x$ ve $y$ noktası için $x \in
 Her metrik uzay bir Hausdorff uzayıdır, bir Hausdorff uzayının her alt uzayı da öyledir. Sorgenfrey doğrusu bir Hausdorff uzayıdır, çünkü topolojisi $\mathbb{R}$'nin olağan topolojisinden daha incedir. Şu uzaylar Hausdorff uzayı değildir:
 
 - iki ya da daha çok noktalı, aşikâr topolojili bir uzay ve Sierpiński uzayı;
-- sonlu tümleyenler topolojili sonsuz bir küme, çünkü boş olmayan her iki açık küme kesişir;
+- sonlu tümleyenler topolojili sonsuz bir küme, çünkü boş olmayan herhangi iki açık küme kesişir;
 - @prop:spq-two-origins önermesindeki iki orijinli doğru.
 
 ::: proposition prop:tcpt-unique-limits (Limitler tektir)
@@ -32,7 +32,7 @@ $x \ne y$ olmak üzere $x_n \to x$ ve $x_n \to y$ olsun. $x \in U$ ve $y \in V$ 
 ::: lean prop:tcpt-unique-limits
 :::
 
-Bunun karşıtı yanlıştır. Sayılabilir tümleyenler topolojili sayılamaz bir küme Hausdorff uzayı değildir, çünkü boş olmayan her iki açık küme kesişir. Ama bu uzayda bir dizi ancak bir indisten itibaren sabitse yakınsar (@prop:tsp-cocountable-sequences), bu yüzden dizinin en çok bir limiti vardır.
+Bunun karşıtı yanlıştır. Sayılabilir tümleyenler topolojili sayılamaz bir küme Hausdorff uzayı değildir, çünkü boş olmayan herhangi iki açık küme kesişir. Ama bu uzayda bir dizi ancak bir indisten itibaren sabitse yakınsar (@prop:tsp-cocountable-sequences), bu yüzden dizinin en çok bir limiti vardır.
 
 Şimdi kompakt kümeleri yararlı kılan olguları ispatlayalım. İlki hiçbir ayırma özelliği gerektirmez.
 
@@ -41,7 +41,7 @@ $X$ kompakt uzayının kapalı bir $F$ alt kümesi kompakttır.
 :::
 
 ::: proof
-$\mathcal{U}$, birleşimi $F$'yi içeren $X$'in açık kümelerinden oluşan bir aile olsun. Ona $X \setminus F$ açık kümesini ekleyin. Bu, $X$'in bir açık örtüsünü verir ve bu örtünün sonlu bir alt örtüsü vardır. Alt örtüdeki $\mathcal{U}$ kümeleri $F$'yi örter.
+$\mathcal{U}$, $X$'in açık kümelerinden oluşan ve birleşimi $F$'yi içeren bir aile olsun. Ona $X \setminus F$ açık kümesini ekleyin. Bu, $X$'in bir açık örtüsünü verir ve bu örtünün sonlu bir alt örtüsü vardır. Alt örtüdeki $\mathcal{U}$ kümeleri $F$'yi örter.
 :::
 
 ::: lean thm:tcpt-closed-subset
@@ -69,7 +69,7 @@ $f \colon X \to Y$ sürekli ve $K \subseteq X$ kompakt olsun. O zaman $f(K)$ kom
 :::
 
 ::: proof
-$\mathcal{V}$, birleşimi $f(K)$'yi içeren $Y$'nin açık kümelerinden oluşan bir aile olsun. $V \in \mathcal{V}$ için $f^{-1}(V)$ ters görüntüleri açıktır ve birleşimleri $K$'yi içerir. Bunların sonlu tanesi, $f^{-1}(V_1), \dots, f^{-1}(V_n)$, $K$'yi içerir. O zaman $V_1, \dots, V_n$ kümeleri $f(K)$'yi içerir.
+$\mathcal{V}$, $Y$'nin açık kümelerinden oluşan ve birleşimi $f(K)$'yi içeren bir aile olsun. $V \in \mathcal{V}$ için $f^{-1}(V)$ ters görüntüleri açıktır ve birleşimleri $K$'yi içerir. Bunların sonlu tanesi, $f^{-1}(V_1), \dots, f^{-1}(V_n)$, $K$'yi içerir. O zaman $V_1, \dots, V_n$ kümeleri $f(K)$'yi içerir.
 :::
 
 ::: lean thm:tcpt-image
@@ -88,10 +88,10 @@ $F \subseteq X$ kapalı olsun. O zaman @thm:tcpt-closed-subset gereğince $F$ ko
 ::: lean thm:tcpt-homeomorphism
 :::
 
-Bu teorem, iki uzayın homeomorf olduğunu ispatlamanın yaygın bir yoludur. Örneğin $t \mapsto (\cos 2\pi t, \sin 2\pi t)$ ile verilen $[0, 1] \to S^1$ dönüşümü $0$ ile $1$'i aynı noktaya götürür ve $[0, 1]/\{0, 1\}$ bölümünden $S^1$ üzerine sürekli bir birebir örten dönüşüm verir. Bölüm, $[0, 1]$'in sürekli görüntüsü olarak kompakttır ve $S^1$ bir Hausdorff uzayıdır, bu yüzden ikisi homeomorftur. Her iki koşul da önemlidir. Ayrık topolojili $[0, 1]$ aralığından olağan topolojili $[0, 1]$ aralığına giden birim dönüşüm, bir Hausdorff uzayı üzerine sürekli bir birebir örten dönüşümdür. Bu dönüşüm homeomorfizma değildir, çünkü ayrık uzay kompakt değildir.
+Bu teorem, iki uzayın homeomorf olduğunu ispatlamanın yaygın bir yoludur. Örneğin $t \mapsto (\cos 2\pi t, \sin 2\pi t)$ ile verilen $[0, 1] \to S^1$ dönüşümü $0$ ile $1$'i aynı noktaya götürür ve $[0, 1]/\{0, 1\}$ bölüm uzayından $S^1$ üzerine sürekli bir birebir örten dönüşüm verir. Bölüm uzayı, $[0, 1]$'in sürekli görüntüsü olarak kompakttır ve $S^1$ bir Hausdorff uzayıdır, bu yüzden ikisi homeomorftur. Her iki koşul da önemlidir. Ayrık topolojili $[0, 1]$ aralığından olağan topolojili $[0, 1]$ aralığına giden birim dönüşüm, bir Hausdorff uzayı üzerine sürekli bir birebir örten dönüşümdür. Bu dönüşüm homeomorfizma değildir, çünkü ayrık uzay kompakt değildir.
 
 ::: check chk:tcpt-hausdorff
 1. Şu uzaylardan hangileri Hausdorff uzayıdır: $\mathbb{Q}$, Sierpiński uzayı, sayılabilir tümleyenler topolojisiyle $\mathbb{R}$?
-2. İki orijinli $L$ doğrusunda $K = q([-1, 1] \times \{ 1 \})$ kümesinin kompakt olduğunu ve $0_2$ noktasının kapanışında yer aldığını gösterin. Yani $K$ kapalı değildir.
+2. İki orijinli $L$ doğrusunda $K = q([-1, 1] \times \{ 1 \})$ kümesinin kompakt olduğunu ve $0_2$ noktasının bu kümenin kapanışında yer aldığını gösterin. Yani $K$ kapalı değildir.
 3. $[0, 1)$ aralığından $S^1$ üzerine sürekli bir birebir örten dönüşüm bulun. Burada @thm:tcpt-homeomorphism neden uygulanamaz?
 :::

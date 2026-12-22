@@ -27,7 +27,7 @@ Her $x \in X$ ve $x$'in her $N$ komşuluğu için $x \in V \subseteq N$ olan yol
 Bütünsel özellik de yerel özelliği vermez. @prop:tcon-comb içindeki tarak uzayı $K$ yol bağlantılıdır ve $x = (0, \tfrac12)$ noktasında yerel bağlantılı değildir. $N$, $K$'nin $x$'e uzaklığı $\tfrac14$'ten küçük olan noktalarının kümesi olsun ve $V \subseteq N$, $x \in V$ olacak şekilde açık olsun. O zaman $V$, bir $n$ için $(1/n, \tfrac12)$ noktasını içerir. $1/(n + 1) < c < 1/n$ olacak şekilde bir $c$ alın. $N$'nin hiçbir noktasının birinci koordinatı $c$ değildir. Bu yüzden $V$, birinci koordinatı $c$'den küçük olan noktalarıyla birinci koordinatı $c$'den büyük olan noktalarının birleşimidir. İki küme de $V$ içinde açıktır ve boş değildir. Dolayısıyla $V$ bağlantılı değildir. @fig:tcon-local içindeki resim $N$ kümesini gösterir.
 
 ::: figure fig:tcon-local {fig=g1-tcon-local width=0.75}
-$x = (0, \tfrac12)$ yakınında tarak uzayı. $x$ merkezli $\tfrac14$ yarıçaplı daire, tarağı düşey doğru parçalarından oluşan bir $N$ kümesinde keser. $N$ içinde $x$'i içeren bir açık küme iki doğru parçasının parçalarını içerir ve aralarındaki $c$ noktasından geçen düşey bir doğru onu ayırır.
+$x = (0, \tfrac12)$ yakınında tarak uzayı. $x$ merkezli $\tfrac14$ yarıçaplı disk, tarağı düşey doğru parçalarından oluşan bir $N$ kümesinde keser. $N$ içinde $x$'i içeren bir açık küme iki doğru parçasının parçalarını içerir ve aralarındaki $c$ noktasından geçen düşey bir doğru onu ayırır.
 :::
 
 ::: theorem thm:tcon-open-path-connected (Açık kümelerin bileşenleri)

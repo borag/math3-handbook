@@ -19,7 +19,7 @@ $D_0 = \{ 0, 1 \}$ için $U_1 = X \setminus B$ alın. Bu küme açıktır ve $A$
 
 $D_{n-1}$ için kümelerin seçildiğini varsayın. $D_n$ içindeki yeni bir nokta $r = (2k + 1)/2^n$ biçimindedir ve $D_{n-1}$ içindeki iki komşusu $r^- = k/2^{n-1}$ ile $r^+ = (k + 1)/2^{n-1}$ arasında yer alır. $\overline{U_{r^-}}$ kapalı kümesi $U_{r^+}$ açık kümesinin içindedir, bu yüzden adım şu koşulu sağlayan bir $U_r$ açık kümesi verir:
 $$ \overline{U_{r^-}} \subseteq U_r \subseteq \overline{U_r} \subseteq U_{r^+} . $$
-Şimdi $D_n$ içindeki her iki komşu $r < s$ için $\overline{U_r} \subseteq U_s$ doğrudur. $D_n$ içinde herhangi bir $r < s$ için, $r'$ sayısı $r$'nin sağındaki komşusu olsun. O zaman $\overline{U_r} \subseteq U_{r'}$ olur ve kümeler $D_n$ boyunca büyüdüğü için $U_{r'} \subseteq U_s$ olur. Böylece koşul $D_n$ içindeki bütün ikililer için sağlanır.
+Şimdi $D_n$ içindeki herhangi iki komşu $r < s$ için $\overline{U_r} \subseteq U_s$ doğrudur. $D_n$ içinde herhangi bir $r < s$ için, $r'$ sayısı $r$'nin sağındaki komşusu olsun. O zaman $\overline{U_r} \subseteq U_{r'}$ olur ve kümeler $D_n$ boyunca büyüdüğü için $U_{r'} \subseteq U_s$ olur. Böylece koşul $D_n$ içindeki bütün ikililer için sağlanır.
 
 $(U_r)_{r \in D}$ kümeleri @lem:ury-family lemmasının koşullarını sağlar, bu yüzden lemmadaki $f$ fonksiyonu süreklidir. $A \subseteq U_0$ üzerinde $f \le 0$ olur, yani $f = 0$ olur. $B$'nin bir noktası $U_1$ içinde değildir, bu yüzden orada $f \ge 1$ olur ve $f = 1$ olur.
 :::
@@ -58,7 +58,7 @@ Uzay bir piksel ızgarasıysa ispat bilgisayarda çalıştırılabilir. İki pik
 1. girdi: $A$ ve $B$ piksel kümeleri ve bir $n$ derinliği
 2. $U_0 \gets$ $A$'nın kapanışı; $U_{2^n} \gets$ $B$'nin tümleyeni
 3. $s = 2^{n-k}$ olmak üzere $k = 1$'den $n$'ye kadar her $k$ için
-4. | $s$'nin $2^n$'den küçük her tek katı $i$ için
+4. | $s$'nin $2^n$'den küçük, tek sayılı her $i$ katı için
 5. | | $U_i \gets$ $U_{i-s}$ kümesine, $U_{i+s}$ kümesinin tümleyenine olduğundan daha yakın olan pikseller
 6. | | $U_{i-s}$, $U_i$'nin tam içinde değilse ya da $U_i$, $U_{i+s}$'nin tam içinde değilse: başarısızlık döndürün
 7. $x \in U_i$ olan en küçük $i$ için $f(x) = i/2^n$, böyle bir $i$ yoksa $f(x) = 1$ döndürün

@@ -48,7 +48,7 @@ $\mathbb{Q}$ grubu $\mathbb{R}$ üzerinde ötelemelerle etki eder ve $\mathbb{R}
 :::
 
 ::: exercise exr:spq-cone-suspension {level=2}
-1. $C S^1$ konisinin, $(p, t) \mapsto (1 - t) p$ dönüşümüyle $D^2$ kapalı dairesine homeomorf olduğunu gösterin.
+1. $C S^1$ konisinin, $(p, t) \mapsto (1 - t) p$ dönüşümüyle $D^2$ kapalı diskine homeomorf olduğunu gösterin.
 2. $S S^1$ süspansiyonunun $S^2$ küresine homeomorf olduğunu gösterin.
 :::
 
@@ -81,7 +81,7 @@ $\mathbb{R}^\omega$ içinde $x_k = (1/k, 1/k, 1/k, \dots)$ olsun.
 :::
 
 ::: exercise exr:spq-projective-plane {level=3}
-$D^2$ kapalı birim daire olsun; sınır çemberi üzerindeki $x$ için $x \sim -x$ olsun ve başka yapıştırma olmasın. $D^2/{\sim}$ uzayının $\mathbb{R}P^2$'ye homeomorf olduğunu gösterin. $D^2$'den $S^2$'nin üst yarısına giden $(u, v) \mapsto (u, v, \sqrt{1 - u^2 - v^2})$ dönüşümünü kullanın. Sonra $D^2/{\sim}$ uzayının neden $a b a b$ kelimesine sahip kare olduğunu açıklayın.
+$D^2$ kapalı birim disk olsun; sınır çemberi üzerindeki $x$ için $x \sim -x$ olsun ve başka yapıştırma olmasın. $D^2/{\sim}$ uzayının $\mathbb{R}P^2$'ye homeomorf olduğunu gösterin. $D^2$'den $S^2$'nin üst yarısına giden $(u, v) \mapsto (u, v, \sqrt{1 - u^2 - v^2})$ dönüşümünü kullanın. Sonra $D^2/{\sim}$ uzayının neden $a b a b$ kelimesine sahip kare olduğunu açıklayın.
 :::
 
 ::: exercise exr:spq-closed-subgroup {level=3}

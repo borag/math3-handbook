@@ -9,10 +9,10 @@ reviewed_by: ""
 N3'te metrik uzaylar arasındaki bir dönüşüm, $x$'e yakın noktaları $f(x)$'e yakın noktalara götürüyorsa süreklidir. N3'ün Bölüm 5'i, bunun ancak ve ancak her açık kümenin ters görüntüsü açıksa sağlandığını ispatlar (@thm:mcont-open-preimage). İkinci biçim yalnızca açık kümeleri kullanır. Bu yüzden her topolojik uzayda anlamlıdır ve bu bölüm, @fig:tmap-opening içindeki gibi, onu tanım olarak alır.
 
 ::: figure fig:tmap-opening {fig=g1-tmap-opening width=1}
-Düzlemden $\mathbb{R}$'ye giden $f(x, y) = x^2 + y^2$ dönüşümü. $V = (1, 2.25)$ açık aralığının ters görüntüsü, boyalı açık halkadır. Halkanın her $p$ noktasının, halkanın içinde kalan bir $B$ dairesi vardır ve $f(B)$, $V$ içinde kalan bir aralıktır.
+Düzlemden $\mathbb{R}$'ye giden $f(x, y) = x^2 + y^2$ dönüşümü. $V = (1, 2.25)$ açık aralığının ters görüntüsü, boyalı açık halkadır. Halkanın her $p$ noktasının, halkanın içinde kalan bir $B$ diski vardır ve $f(B)$, $V$ içinde kalan bir aralıktır.
 :::
 
-Bölüm önce tanımın N3'tekiyle aynı biçimlere sahip olduğunu ispatlar: kapalı kümelerle, her noktadaki komşuluklarla ve bir tabanla. Sonra daha küçük dönüşümlerden bileşke, kısıtlama ve kapalı parçalar üzerindeki dönüşümleri yapıştırma yoluyla sürekli dönüşümler kurar. Topoloji açısından iki uzay, aralarında bir homeomorfizma olduğunda aynıdır. Bölüm, noktası çıkarılmış çember ile doğru arasında ve doğru ile bir aralık arasında homeomorfizmalar bulur. Ayrıca tersi sürekli olmayan, sürekli bir birebir örten dönüşüm de bulur.
+Bölüm önce tanımın N3'tekiyle aynı biçimlere sahip olduğunu ispatlar: kapalı kümelerle, her noktadaki komşuluklarla ve bir tabanla. Sonra daha küçük dönüşümlerden bileşke, kısıtlama ve kapalı parçalar üzerindeki dönüşümleri yapıştırma yoluyla sürekli dönüşümler kurar. Topoloji açısından iki uzay, aralarında bir homeomorfizma olduğunda aynıdır. Bölüm, bir noktası çıkarılmış çember ile doğru arasında ve doğru ile bir aralık arasında homeomorfizmalar bulur. Ayrıca tersi sürekli olmayan, sürekli bir birebir örten dönüşüm de bulur.
 
 Açık dönüşümler ve kapalı dönüşümler, açık ya da kapalı kümeleri aynı türden kümelere gönderir. Bir dönüşüm ailesi, bütün dönüşümleri sürekli yapan, tanım kümesi üzerinde en kaba bir topoloji ya da değer kümesi üzerinde en ince bir topoloji verir. Bölüm 3 alt uzayları, çarpımları ve bölüm uzaylarını bu yolla kurar. Bölüm dizilerle biter: sürekli dönüşümler limitleri korur, ama genel olarak bunun karşıtı bozulur.
 

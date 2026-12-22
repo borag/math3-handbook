@@ -19,7 +19,7 @@ Bu kümeleri alt taban kabul eden topolojiye $C(X, Y)$ üzerinde **kompakt-açı
 
 Bundan sonra, aksini söylemedikçe $C(X, Y)$ kompakt-açık topolojiye sahiptir. Tek noktalı bir küme kompakttır, bu yüzden $V(\{ x \}, U)$ kümeleri açıktır ve kompakt-açık topoloji, $C(X, Y)$ üzerindeki noktasal topolojiden daha incedir. @fig:fsp-opening içindeki resim bir $V(K, U)$ kümesini gösteriyor.
 
-::: theorem thm:fsp-compact-open-metric (Metrik hedefin kompakt-açık topolojisi)
+::: theorem thm:fsp-compact-open-metric (Hedef metrik uzay olduğunda kompakt-açık topoloji)
 $X$ bir topolojik uzay ve $(Y, d)$ bir metrik uzay olsun. $C(X, Y)$ üzerinde kompakt-açık topoloji, kompakt yakınsama topolojisidir.
 :::
 
@@ -49,7 +49,7 @@ $f \ne g$ olsun, diyelim ki $f(x) \ne g(x)$. $f(x)$'i içeren $U$ ile $g(x)$'i i
 $C(X, Y)$ üzerindeki noktasal topoloji de aynı ispatla Hausdorff'tur. Kompakt-açık topoloji $Y$'nin yapısından daha fazlasını korur: $Y$ regüler ise $C(X, Y)$ de regülerdir (@exr:fsp-regular).
 
 ::: check chk:fsp-compact-open
-1. $C([0, 1], \mathbb{R})$ içinde $V([0, 1], (0, \infty))$ kümesini tanımlayın. Bu küme düzgün metrikte açık mıdır? Neden?
+1. $C([0, 1], \mathbb{R})$ içinde $V([0, 1], (0, \infty))$ kümesini betimleyin. Bu küme düzgün metrikte açık mıdır? Neden?
 2. $V(K, U) \cap V(K', U) = V(K \cup K', U)$ olduğunu gösterin.
 3. $C(\mathbb{R}, \mathbb{R})$ içinde $f(0) = 0$ olan dönüşümlerin kümesi kapalı mıdır?
 :::

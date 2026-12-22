@@ -52,7 +52,7 @@ Program bunları her seferinde bir nokta ekleyerek kurar. $0, \dots, k$ noktalar
 1. girdi: $n$; noktası olmayan uzayla başlayın
 2. $k = 0, \dots, n - 1$ için, $0, \dots, k - 1$ üzerindeki her uzayı genişlemeleriyle değiştirin:
 3. | her açık $S$ kümesi ve her $y \in T$ için $S \subseteq U_y$ koşulunu sağlayan her kapalı $T$ kümesi için:
-4. | | $U_k = S \cup \{k\}$ olsun; her $y \in T$ için $k$'yı $U_y$'ye ekleyin
+4. | | $U_k = S \cup \{k\}$ olsun; her $y \in T$ için $k$'yi $U_y$'ye ekleyin
 5. $n$ nokta üzerindeki uzayların sayısını döndürün
 :::
 
@@ -108,7 +108,7 @@ $\mathcal{B}$ ve $\mathcal{B}'$, sırasıyla $\mathcal{T}$ ve $\mathcal{T}'$'yi 
 $\mathcal{T} \subseteq \mathcal{T}'$ ise her $B \in \mathcal{B}$, $\mathcal{T}'$ içindedir ve @thm:tsp-basis-criterion içindeki madde 2, $B'$'yi verir. Tersine, $U \in \mathcal{T}$ ve $x \in U$ olsun. $x \in B \subseteq U$ olan bir $B \in \mathcal{B}$ seçin, sonra $x \in B' \subseteq B$ olan $B'$'yi seçin. Böylece $U \in \mathcal{T}'$ olur.
 :::
 
-$\mathbb{R}^2$'de açık daireler ve açık kareler aynı topolojiyi verir, çünkü bir noktanın çevresindeki her daire o noktanın çevresinde bir kare içerir ve her kare bir daire içerir.
+$\mathbb{R}^2$'de açık diskler ve açık kareler aynı topolojiyi verir, çünkü bir noktanın çevresindeki her disk o noktanın çevresinde bir kare içerir ve her kare bir disk içerir.
 
 ::: example ex:tsp-sorgenfrey (Sorgenfrey doğrusu)
 $a < b$ olmak üzere $[a, b)$ yarı açık aralıkları $\mathbb{R}$ üzerinde bir taban oluşturur: bunlardan ikisinin kesişimi boştur ya da yine bu biçimdedir. Bu aralıkların ürettiği topolojiyle birlikte $\mathbb{R}$'ye **Sorgenfrey doğrusu** (Sorgenfrey line) denir ve $\mathbb{R}_{\ell}$ ile gösterilir. Standart topolojiden kesin olarak daha incedir. $x \in (a, b)$ için $[x, b)$ aralığı $x$'i içerir ve $(a, b)$ içinde yer alır, bu yüzden @prop:tsp-finer-bases gereğince $\mathbb{R}_{\ell}$ daha incedir. $[0, 1)$ kümesi $\mathbb{R}_{\ell}$'de açıktır ama $\mathbb{R}$'de açık değildir, çünkü $0$ çevresindeki hiçbir açık aralık onun içinde kalmaz (@fig:tsp-sorgenfrey).

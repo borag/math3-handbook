@@ -63,7 +63,7 @@ $\mathcal{U}$, $\mathbb{R}$'nin bir açık örtüsü olsun. Her $n \in \mathbb{Z
 :::
 
 ::: figure fig:metz-refinement {fig=g1-metz-refinement width=0.9}
-(a) $\mathbb{R}$'nin $(-n, n)$ aralıklarıyla örtüsü yerel sonlu değildir: her nokta, sonlu tanesi dışında hepsinin içindedir. (b) $n \in \mathbb{Z}$ için $(n - 1, n + 1)$ aralıkları, yerel sonlu bir inceltme oluşturur.
+(a) $\mathbb{R}$'nin $(-n, n)$ aralıklarından oluşan açık örtüsü yerel sonlu değildir: her nokta, sonlu tanesi dışında hepsinin içindedir. (b) $n \in \mathbb{Z}$ için $(n - 1, n + 1)$ aralıkları, yerel sonlu bir inceltme oluşturur.
 :::
 
 ## Parakompakt Hausdorff uzayları normaldir
@@ -90,7 +90,7 @@ $X$ parakompakt bir Hausdorff uzayı ve $(U_i)_{i \in I}$ bir açık örtü olsu
 ::: lean thm:metz-partition
 :::
 
-İspat, @thm:ury-partition ispatını izler; sonlu örtüler için olan daraltma lemması yerine yerel sonlu örtüler için bir küçültme lemması kullanılır. Bunu @exr:metz-partition alıştırması istiyor. Bu biçimde birimin ayrışımları, bir manifold üzerindeki yerel nesneleri, örneğin teğet uzaylardaki metrikleri ya da bir denklemin yerel çözümlerini, global nesnelere yapıştırır.
+İspat, @thm:ury-partition ispatını izler; sonlu örtüler için olan daraltma lemması yerine yerel sonlu örtüler için bir daraltma lemması kullanılır. Bunu @exr:metz-partition alıştırması istiyor. Bu biçimde birimin ayrışımları, bir manifold üzerindeki yerel nesneleri, örneğin teğet uzaylardaki metrikleri ya da bir denklemin yerel çözümlerini, global nesnelere yapıştırır.
 
 ## Metrik uzaylar parakompakttır
 
@@ -124,13 +124,13 @@ Aile yerel sonludur. $x \in X$ olsun. $x \in V_{\alpha, n}$ olacak şekilde $\al
 :::
 
 ::: figure fig:metz-rudin {fig=g1-metz-rudin width=0.85}
-Rudin'in ispatının (b) kısmı. $\beta$ için bir $c$ merkezinin büyük yuvarı $B(c, 3 \cdot 2^{-i})$, $U_\beta$ içindedir ve sonraki bir $\gamma$ indeksi için bir $c'$ merkezi $U_\beta$ dışındadır. Bu yüzden $c$ ve $c'$ çevresindeki $2^{-i}$ yarıçaplı küçük yuvarlar birbirinden $2^{-i}$'den fazla uzaktır.
+Rudin'in ispatının (b) maddesi. $\beta$ için bir $c$ merkezinin büyük yuvarı $B(c, 3 \cdot 2^{-i})$, $U_\beta$ içindedir ve sonraki bir $\gamma$ indisi için bir $c'$ merkezi $U_\beta$ dışındadır. Bu yüzden $c$ ve $c'$ çevresindeki $2^{-i}$ yarıçaplı küçük yuvarlar birbirinden $2^{-i}$'den fazla uzaktır.
 :::
 
 İspat, yerel sonluluktan fazlasını verir. Sabit bir $n$ için $V_{\alpha, n}$ kümeleri birbirinden $2^{-n}$'den fazla uzaktır. Kısım 5 bunu kullanır.
 
 ::: check chk:metz-paracompact
 1. Bütün $(-1/n, 1/n)$ aralıklarının ailesi $\mathbb{R}$ içinde yerel sonlu mudur? $\mathbb{R} \setminus \{ 0 \}$ içinde?
-2. $\mathbb{R}^2$'nin, $\mathbb{Z}^2$ noktaları çevresindeki $1$ yarıçaplı açık dairelerle örtüsü yerel sonlu mudur?
+2. $\mathbb{R}^2$'nin, $\mathbb{Z}^2$ noktaları çevresindeki $1$ yarıçaplı açık disklerle örtüsü yerel sonlu mudur?
 3. Rudin'in ispatında örtünün sıralanması neden gereklidir?
 :::

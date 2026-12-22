@@ -28,7 +28,7 @@ Sonlu sayıda kompakt uzayın çarpımı kompakttır.
 :::
 
 ::: proof
-Tümevarımla, iki uzay $X$ ve $Y$ için göstermek yeterlidir. $\mathcal{U}$, $X \times Y$ uzayının bir açık örtüsü olsun. Her $x \in X$ için $\{ x \} \times Y$ dilimi $Y$'ye homeomorftur, bu yüzden kompakttır ve $\mathcal{U}$'nun sonlu sayıda kümesi onu örter. $N_x$ bunların birleşimi olsun. @thm:tcpt-tube gereğince $N_x$, bir $W_x \times Y$ tüpü içerir. $W_x$ açık kümeleri $X$'i örter, bu yüzden bunların sonlu tanesi, $W_{x_1}, \dots, W_{x_m}$, $X$'i örter. O zaman $W_{x_j} \times Y$ tüpleri $X \times Y$ uzayını örter. $\mathcal{U}$'nun sonlu sayıda kümesi her tüpü örter, bu yüzden $\mathcal{U}$'nun sonlu sayıda kümesi $X \times Y$ uzayını örter.
+Tümevarımla, iki uzay $X$ ve $Y$ için göstermek yeterlidir. $\mathcal{U}$, $X \times Y$ uzayının bir açık örtüsü olsun. Her $x \in X$ için $\{ x \} \times Y$ dilimi $Y$'ye homeomorftur, bu yüzden kompakttır ve $\mathcal{U}$'nun sonlu sayıda kümesi onu örter. $N_x$ bunların birleşimi olsun. @thm:tcpt-tube gereğince $N_x$, bir $W_x \times Y$ tüpü içerir. $W_x$ açık kümeleri $X$'i örter, bu yüzden bunların sonlu tanesi, $W_{x_1}, \dots, W_{x_m}$, $X$'i örter. O zaman $W_{x_j} \times Y$ tüpleri $X \times Y$ uzayını örter. Her tüpü $\mathcal{U}$'nun sonlu sayıda kümesi örter, bu yüzden $\mathcal{U}$'nun sonlu sayıda kümesi $X \times Y$ uzayını örter.
 :::
 
 ::: lean thm:tcpt-finite-product
@@ -36,7 +36,7 @@ Tümevarımla, iki uzay $X$ ve $Y$ için göstermek yeterlidir. $\mathcal{U}$, $
 
 Bu teoremle Heine-Borel teoremini yeniden elde ederiz. $[a_1, b_1] \times \dots \times [a_n, b_n]$ kutusu, kompakt aralıkların çarpımı olarak kompakttır. $\mathbb{R}^n$ uzayının kapalı ve sınırlı bir alt kümesi böyle bir kutunun içinde yer alır, bu yüzden @thm:tcpt-closed-subset gereğince kompakttır. Tersine, $\mathbb{R}^n$ uzayının kompakt bir alt kümesi @thm:tcpt-compact-closed gereğince kapalıdır ve sınırlıdır, çünkü $0$ merkezli $k$ yarıçaplı açık yuvarlar onu örter.
 
-Teoremin bir karşıtı da vardır. $X \times Y$ kompakt ve boş değilse, $X$ ve $Y$ izdüşümlerin görüntüleri olarak kompakttır (@thm:tcpt-image). Bölüm 9, kompakt uzayların her çarpımının, kaç çarpan olursa olsun, kompakt olduğunu ispatlar. Tüp lemması bunu vermez, çünkü her seferinde bir çarpan ekler.
+Teoremin bir karşıtı da vardır. $X \times Y$ kompaktsa ve boş değilse, $X$ ve $Y$ izdüşümlerin görüntüleri olarak kompakttır (@thm:tcpt-image). Bölüm 9, kompakt uzayların her çarpımının, kaç çarpan olursa olsun, kompakt olduğunu ispatlar. Tüp lemması bunu vermez, çünkü her seferinde bir çarpan ekler.
 
 ::: check chk:tcpt-products
 1. $S^1 \times S^1$ simidinin ve $S^1 \times [0, 1]$ silindirinin kompakt olduğunu gösterin.

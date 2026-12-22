@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:tych-proof
 1. Karşıt yönde: $B$ temel açık kümesi, $n$ tane $p_{i_k}^{-1}(U_{i_k})$ kümesinin kesişimidir ve bir filtre sonlu kesişimler altında kapalıdır. Sonsuz sayıda üyenin kesişimi filtrede olmak zorunda değildir.
-2. Aşikâr bir uzayda her filtre her noktaya yakınsar. Bu yüzden $X_i$'nin her noktası $p_i(\mathcal{U})$'nun bir limitidir ve ispat çarpımın herhangi bir $x$ noktasını seçebilir.
+2. Aşikâr topolojili bir uzayda her filtre her noktaya yakınsar. Bu yüzden $X_i$'nin her noktası $p_i(\mathcal{U})$'nun bir limitidir ve ispat çarpımın herhangi bir $x$ noktasını seçebilir.
 3. @thm:fil-closure-filters teoreminin 3. maddesi gereğince bir Hausdorff uzayında bir filtrenin en çok bir limiti vardır. Yani her $x_i$ tektir ve $x$ de tektir.
 :::
 
@@ -108,11 +108,11 @@ $\mathcal{U} \in \beta \mathbb{N}$ olsun, $y = \bar{f}(\mathcal{U})$ alın ve $V
 :::
 
 ::: solution exr:tych-linear-extension
-$X = \{ 0, 1 \}^{P \times P}$ uzayının bir $R$ noktası, $P$ üzerinde bir bağıntıdır ve $R(p, q) = 1$ olduğunda $p \mathrel{R} q$ yazılır. Uzay @thm:tych-cantor-cube gereğince kompakttır. Sonlu bir $F \subseteq P$ için $C_F$, $F$ üzerindeki kısıtlaması $F$ üzerinde $\le$ bağıntısını içeren bir tam sıralama olan bağıntıların kümesi olsun. Koşul yalnızca $F \times F$ içindeki koordinatları kullanır, bu yüzden $C_F$ kapalıdır. Boş değildir: sonlu bir kümedeki kısmi sıralamanın bir doğrusal genişlemesi vardır, bu genişleme tekrar tekrar bir minimal eleman alınarak kurulur ve $F \times F$ dışındaki herhangi değerler onu tamamlar. $C_{F_1 \cup \dots \cup F_n} \subseteq C_{F_1} \cap \dots \cap C_{F_n}$ olduğundan bu kümeler sonlu kesişim özelliğine sahiptir. @thm:tcpt-fip gereğince bir $R$ hepsinin içindedir. Herhangi $p, q, r \in P$ için $R \in C_{\{ p, q, r \}}$ bu üç nokta üzerinde bir tam sıralamanın yasalarını verir ve $p \le q$ iken $p \mathrel{R} q$ olur. Yani $R$, $\le$ bağıntısını genişleten bir tam sıralamadır.
+$X = \{ 0, 1 \}^{P \times P}$ uzayının bir $R$ noktası, $P$ üzerinde bir bağıntıdır ve $R(p, q) = 1$ olduğunda $p \mathrel{R} q$ yazılır. Uzay @thm:tych-cantor-cube gereğince kompakttır. Sonlu bir $F \subseteq P$ için $C_F$, $F$ üzerindeki kısıtlaması $F$ üzerinde $\le$ bağıntısını içeren bir tam sıralama olan bağıntıların kümesi olsun. Koşul yalnızca $F \times F$ içindeki koordinatları kullanır, bu yüzden $C_F$ kapalıdır. Boş değildir: sonlu bir kümedeki kısmi sıralama bir tam sıralamaya genişletilebilir, bu tam sıralama tekrar tekrar bir minimal eleman alınarak kurulur ve $F \times F$ dışındaki herhangi değerler onu tamamlar. $C_{F_1 \cup \dots \cup F_n} \subseteq C_{F_1} \cap \dots \cap C_{F_n}$ olduğundan bu kümeler sonlu kesişim özelliğine sahiptir. @thm:tcpt-fip gereğince bir $R$ hepsinin içindedir. Herhangi $p, q, r \in P$ için $R \in C_{\{ p, q, r \}}$ bu üç nokta üzerinde bir tam sıralamanın yasalarını verir ve $p \le q$ iken $p \mathrel{R} q$ olur. Yani $R$, $\le$ bağıntısını genişleten bir tam sıralamadır.
 :::
 
 ::: solution exr:tych-not-sequential
-$n_0 < n_1 < \dots$ olsun ve $A = \{ n_k : k \text{ çift} \}$ alın. O zaman çift $k$ için $f_{n_k}(A) = 1$ ve tek $k$ için $0$ olur. $A$ koordinatına izdüşüm süreklidir, bu yüzden $(f_{n_k})$ yakınsasaydı ayrık $\{ 0, 1 \}$ uzayında $(f_{n_k}(A))$ da yakınsardı. Yakınsamaz, çünkü iki değeri de tekrar tekrar alır. $X$ uzayı @thm:tych-cantor-cube gereğince kompakttır.
+$n_0 < n_1 < \dots$ olsun ve $A = \{ n_k : k \text{ çift} \}$ alın. O zaman çift sayı olan $k$ için $f_{n_k}(A) = 1$ ve tek sayı olan $k$ için $0$ olur. $A$ koordinatına izdüşüm süreklidir, bu yüzden $(f_{n_k})$ yakınsasaydı ayrık $\{ 0, 1 \}$ uzayında $(f_{n_k}(A))$ da yakınsardı. Yakınsamaz, çünkü iki değeri de tekrar tekrar alır. $X$ uzayı @thm:tych-cantor-cube gereğince kompakttır.
 :::
 
 ::: solution exr:tych-bounded-sequences

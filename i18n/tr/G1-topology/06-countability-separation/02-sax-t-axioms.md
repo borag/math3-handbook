@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 5, bir Hausdorff uzayını iki noktanın ayrılmasıyla tanımladı (@def:tcpt-hausdorff). Bu kısım daha zayıf ve daha güçlü biçimler ekler. $T_0$ ile $T_4$ arasındaki eski adlar, ayırma anlamına gelen Almanca Trennung sözcüğünden gelir.
 
 ::: definition def:sax-t0 ($T_0$ uzayı)
-Bir $X$ uzayında birbirinden farklı her iki nokta için, bu noktalardan birini içeren ve diğerini içermeyen bir açık küme varsa $X$ uzayına **$T_0$ uzayı** ($T_0$ space) denir.
+Bir $X$ uzayında birbirinden farklı herhangi iki nokta için, bu noktalardan birini içeren ve diğerini içermeyen bir açık küme varsa $X$ uzayına **$T_0$ uzayı** ($T_0$ space) denir.
 :::
 
 ::: lean def:sax-t0
@@ -45,7 +45,7 @@ Her $F$ kapalı kümesi ve her $x \notin F$ noktası için ayrık $U \supseteq F
 :::
 
 ::: definition def:sax-normal (Normal uzay)
-Ayrık her iki $F$ ve $G$ kapalı kümesi için ayrık $U \supseteq F$ ve $V \supseteq G$ açık kümeleri varsa bir $X$ $T_1$ uzayına **normal uzay** (normal space) denir.
+Ayrık herhangi iki $F$ ve $G$ kapalı kümesi için ayrık $U \supseteq F$ ve $V \supseteq G$ açık kümeleri varsa bir $X$ $T_1$ uzayına **normal uzay** (normal space) denir.
 :::
 
 ::: lean def:sax-normal
@@ -90,7 +90,7 @@ Solda: ayrık $V$ ve $W$ açık kümelerinde bir $x$ noktası ve bir $F$ kapalı
 
 ## Sonlu uzaylar
 
-Sonlu bir kümede bu kısmın aksiyomlarını test etmek kolaydır. Bölüm 1'den hatırlayın: sonlu bir uzayın her $x$ noktasının en küçük bir $U_x$ açık kümesi vardır. @prop:sax-t1-closed gereğince sonlu bir $T_1$ uzayı ayrıktır, çünkü bütün alt kümeleri sonludur. Bu yüzden $n$ nokta üzerinde tek bir topoloji $T_1$ uzayıdır ve regüler ve normal olan da yalnızca odur. @def:sax-regular ve @def:sax-normal tanımlarındaki koşulların $T_1$ olmadan hâli daha ilginçtir. $x$'i içeren her açık küme $U_x$'i içerir ve bir $C$ kümesini içeren her açık küme, $y \in C$ için $U_y$ kümelerinin $H(C)$ birleşimini içerir. Bu yüzden bir $x$ noktası ve bir $C$ kapalı kümesi, ancak ve ancak $U_x$ kümesi $H(C)$ ile kesişmiyorsa ayrık açık kümelerde yer alır.
+Sonlu bir kümede bu kısmın aksiyomlarını test etmek kolaydır. Bölüm 1'den hatırlayın: sonlu bir uzayın her $x$ noktasının en küçük bir $U_x$ açık kümesi vardır. @prop:sax-t1-closed gereğince sonlu bir $T_1$ uzayı ayrıktır, çünkü bütün alt kümeleri sonludur. Bu yüzden $n$ nokta üzerinde tek bir topoloji $T_1$ uzayıdır ve regüler ve normal olan da yalnızca odur. @def:sax-regular ve @def:sax-normal tanımlarındaki koşullar $T_1$ olmadan daha ilginçtir. $x$'i içeren her açık küme $U_x$'i içerir ve bir $C$ kümesini içeren her açık küme, $y \in C$ için $U_y$ kümelerinin $H(C)$ birleşimini içerir. Bu yüzden bir $x$ noktası ve bir $C$ kapalı kümesi, ancak ve ancak $U_x$ kümesi $H(C)$ ile kesişmiyorsa ayrık açık kümelerde yer alır.
 
 ::: algorithm alg:sax-classify (Noktaların ve kapalı kümelerin ayrılmasını test etmek)
 1. girdi: $U_x$ kümeleriyle verilen sonlu bir uzay

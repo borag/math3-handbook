@@ -26,7 +26,7 @@ $(x_n)$, $\rho$ için bir Cauchy dizisi olsun. Bu dizi $d$ için de bir Cauchy d
 $|g(x) - g(y)|$ terimi, $F$'ye yakın ve ondan farklı uzaklıklarda olan iki nokta için büyüktür. $U$'nun sınırına doğru giden bir dizi artık bir Cauchy dizisi değildir (@fig:cplt-open-subset).
 
 ::: figure fig:cplt-open-subset {fig=g1-cplt-open-subset width=0.9}
-Düzlemdeki bir açık $U$ dairesi için @thm:cplt-open-subset teoremindeki metrik. (a) $x_n$ noktaları $F$ sınır çemberine doğru gider; $d$ için yakındırlar. (b) Bir yarıçap boyunca $g(x) = 1/d(x, F)$ fonksiyonunun grafiği: $g(x_n)$ değerleri sınırsız büyür, bu yüzden $x_n$ noktaları $\rho$ için birbirinden uzaktır.
+Düzlemdeki bir açık $U$ diski için @thm:cplt-open-subset teoremindeki metrik. (a) $x_n$ noktaları $F$ sınır çemberine doğru gider; $d$ için yakındırlar. (b) Bir yarıçap boyunca $g(x) = 1/d(x, F)$ fonksiyonunun grafiği: $g(x_n)$ değerleri sınırsız büyür, bu yüzden $x_n$ noktaları $\rho$ için birbirinden uzaktır.
 :::
 
 ::: theorem thm:cplt-alexandrov (Alexandroff ve Hausdorff)
@@ -49,7 +49,7 @@ $Y$, bir $(X, d)$ metrik uzayının bir alt uzayı olsun. $Y$ tam metriklenebili
 :::
 
 ::: proof
-$\rho$, $Y$ üzerinde uyumlu tam bir metrik olsun ve $\overline{Y}$, $Y$'nin $X$ içindeki kapanışı olsun. $n \ge 1$ için $W_n$, $d$-çapı $1/n$'den küçük olan ve $Y$ ile kesişimi $\rho$-çapı $1/n$'den küçük bir küme olan $X$'in açık $V$ kümelerinin birleşimi olsun. Her $W_n$ açıktır. Her $y \in Y$, $W_n$ içindedir. $y$ merkezli $1/(3n)$ yarıçaplı $\rho$-yuvarı $Y$'de açıktır, bu yüzden $X$'in bir açık $V$ kümesi için $V \cap Y$'ye eşittir ve $V$'yi $d$-çapı $1/n$'den küçük olacak şekilde küçültebiliriz.
+$\rho$, $Y$ üzerinde uyumlu tam bir metrik olsun ve $\overline{Y}$, $Y$'nin $X$ içindeki kapanışı olsun. $n \ge 1$ için $W_n$, $X$'in, $d$-çapı $1/n$'den küçük olan ve $Y$ ile kesişiminin $\rho$-çapı $1/n$'den küçük olan açık $V$ kümelerinin birleşimi olsun. Her $W_n$ açıktır. Her $y \in Y$, $W_n$ içindedir. $y$ merkezli $1/(3n)$ yarıçaplı $\rho$-yuvarı $Y$'de açıktır, bu yüzden $X$'in bir açık $V$ kümesi için $V \cap Y$'ye eşittir ve $V$'yi $d$-çapı $1/n$'den küçük olacak şekilde küçültebiliriz.
 
 Böylece $Y \subseteq \overline{Y} \cap \bigcap_n W_n$ olur. $x$ sağ tarafta olsun. $W_n$'nin tanımındaki gibi $x$'i içeren $V_n$ açık kümelerini seçin ve $y_n \in V_1 \cap \dots \cap V_n \cap Y$ alın; $x \in \overline{Y}$ olduğundan bu mümkündür. $m \ge n$ için hem $y_m$ hem $y_n$, $V_n \cap Y$ içindedir, bu yüzden $\rho(y_m, y_n) < 1/n$ olur. Yani $(y_n)$, $\rho$ için Cauchy'dir ve bir $y \in Y$ noktasına yakınsar; $d$ için de yakınsar. Ama $d(y_n, x) < 1/n$ olduğundan $x = y \in Y$ olur. Böylece $Y = \overline{Y} \cap \bigcap_n W_n$ olur. Kapalı $\overline{Y}$ kümesi bir $G_\delta$ kümesidir, bu yüzden $Y$ de öyledir.
 :::

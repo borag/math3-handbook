@@ -56,7 +56,7 @@ Bir $x$ noktası ancak ve ancak bir $\mathcal{G} \supseteq \mathcal{F}$ filtresi
 :::
 
 ::: proof
-$x$ bir kümelenme noktası olsun. $N \in \mathcal{N}(x)$ ve $A \in \mathcal{F}$ olmak üzere $N \cap A$ kümeleri boş değildir ve $(N \cap A) \cap (N' \cap A') = (N \cap N') \cap (A \cap A')$ yine bu biçimdedir. Yani bir filtre tabanı oluştururlar. Bu bazın $\mathcal{G}$ filtresi her $A = X \cap A$ kümesini ve her $N = N \cap X$ kümesini içerir, dolayısıyla $\mathcal{G} \supseteq \mathcal{F}$ ve $\mathcal{G} \to x$. Tersine, $\mathcal{G} \supseteq \mathcal{F}$ filtresi $x$'e yakınsıyorsa $x$, $\mathcal{G}$'nin bir kümelenme noktasıdır, dolayısıyla daha küçük olan $\mathcal{F}$ ailesinin de kümelenme noktasıdır.
+$x$ bir kümelenme noktası olsun. $N \in \mathcal{N}(x)$ ve $A \in \mathcal{F}$ olmak üzere $N \cap A$ kümeleri boş değildir ve $(N \cap A) \cap (N' \cap A') = (N \cap N') \cap (A \cap A')$ yine bu biçimdedir. Yani bir filtre tabanı oluştururlar. Bu tabanın $\mathcal{G}$ filtresi her $A = X \cap A$ kümesini ve her $N = N \cap X$ kümesini içerir, dolayısıyla $\mathcal{G} \supseteq \mathcal{F}$ ve $\mathcal{G} \to x$. Tersine, $\mathcal{G} \supseteq \mathcal{F}$ filtresi $x$'e yakınsıyorsa $x$, $\mathcal{G}$'nin bir kümelenme noktasıdır, dolayısıyla daha küçük olan $\mathcal{F}$ ailesinin de kümelenme noktasıdır.
 :::
 
 ::: lean lem:fil-cluster-finer
@@ -66,7 +66,7 @@ Bu, @thm:fil-cluster-subnet teoreminin filtre dilindeki hâlidir ve alt ağın y
 
 Bir dönüşüm bir filtreyi ileri taşır. $f \colon X \to Y$ bir dönüşüm ve $\mathcal{F}$, $X$ üzerinde bir filtre olsun. *Görüntü filtresi* şudur:
 $$ f(\mathcal{F}) = \{ B \subseteq Y : f^{-1}(B) \in \mathcal{F} \} . $$ {#eq:fil-image-filter}
-Bu bir filtredir: $f^{-1}(Y) = X$, $f^{-1}(\emptyset) = \emptyset$ ve ters görüntüler içermeleri ve kesişimleri korur. $A \in \mathcal{F}$ olmak üzere $f(A)$ kümeleri $f(\mathcal{F})$'nin bir bazını oluşturur, çünkü $f^{-1}(B) \in \mathcal{F}$ ise $f(f^{-1}(B)) \subseteq B$ olur ve $A \subseteq f^{-1}(f(A))$. Bir $x \colon \mathbb{N} \to X$ dizisi için, $\mathbb{N}$'nin Fréchet filtresinin (@def:club-frechet) görüntüsü kuyrukların filtresidir.
+Bu bir filtredir: $f^{-1}(Y) = X$, $f^{-1}(\emptyset) = \emptyset$ ve ters görüntüler içermeleri ve kesişimleri korur. $A \in \mathcal{F}$ olmak üzere $f(A)$ kümeleri $f(\mathcal{F})$'nin bir tabanını oluşturur, çünkü $f^{-1}(B) \in \mathcal{F}$ ise $f(f^{-1}(B)) \subseteq B$ olur ve $A \subseteq f^{-1}(f(A))$. Bir $x \colon \mathbb{N} \to X$ dizisi için, $\mathbb{N}$'nin Fréchet filtresinin (@def:club-frechet) görüntüsü kuyrukların filtresidir.
 
 ## Kapanış, süreklilik ve limitler
 
@@ -83,7 +83,7 @@ Bu bir filtredir: $f^{-1}(Y) = X$, $f^{-1}(\emptyset) = \emptyset$ ve ters gör�
 
 2. $f$ dönüşümü, her $V \in \mathcal{N}(f(x))$ için $x$'in bir $U$ komşuluğunun $U \subseteq f^{-1}(V)$ sağlaması durumunda, yani $f^{-1}(V) \in \mathcal{N}(x)$ olduğunda $x$'te süreklidir. Bu, $\mathcal{N}(f(x)) \subseteq f(\mathcal{N}(x))$ demektir. $\mathcal{F} \supseteq \mathcal{N}(x)$ ise $f(\mathcal{F}) \supseteq f(\mathcal{N}(x)) \supseteq \mathcal{N}(f(x))$.
 
-3. $X$ bir Hausdorff uzayı olsun ve $\mathcal{F}$, $x$'e ve $y \ne x$ noktasına yakınsasın. $U \ni x$ ve $V \ni y$ ayrık açık kümeleri $\mathcal{F}$ içindedir ve $U \cap V = \emptyset$ de öyledir, bu ise yanlıştır. Tersine, hiçbir ayrık açık küme çifti $x \ne y$ noktalarını ayırmıyorsa, $N \in \mathcal{N}(x)$ ve $M \in \mathcal{N}(y)$ olmak üzere $N \cap M$ kümeleri boş değildir ve bir filtre tabanı oluşturur. Bu bazın filtresi $\mathcal{N}(x)$ ve $\mathcal{N}(y)$'yi içerir, dolayısıyla iki noktaya da yakınsar.
+3. $X$ bir Hausdorff uzayı olsun ve $\mathcal{F}$, $x$'e ve $y \ne x$ noktasına yakınsasın. $U \ni x$ ve $V \ni y$ ayrık açık kümeleri $\mathcal{F}$ içindedir ve $U \cap V = \emptyset$ de öyledir, bu ise yanlıştır. Tersine, hiçbir ayrık açık küme çifti $x \ne y$ noktalarını ayırmıyorsa, $N \in \mathcal{N}(x)$ ve $M \in \mathcal{N}(y)$ olmak üzere $N \cap M$ kümeleri boş değildir ve bir filtre tabanı oluşturur. Bu tabanın filtresi $\mathcal{N}(x)$ ve $\mathcal{N}(y)$'yi içerir, dolayısıyla iki noktaya da yakınsar.
 :::
 
 ::: lean thm:fil-closure-filters

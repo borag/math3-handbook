@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:sax-countability
 1. $A \subseteq X$ ve $x \in A$ olsun, $B_1, B_2, \dots$ da $X$ içinde $x$ noktasındaki bir komşuluk tabanı olsun. $B_n \cap A$ kümeleri $A$ içinde $x$'in komşuluklarıdır. $A$ içinde $x$'in bir komşuluğu, $W$ kümesi $X$ içinde $x$'in bir komşuluğu olmak üzere bir $W \cap A$ kümesi içerir, dolayısıyla bir $B_n \cap A$ kümesi de içerir.
-2. $\mathbb{R}$ doğrusu ikinci sayılabilirdir, bu yüzden bir Lindelöf uzayıdır. Sorgenfrey doğrusu @prop:sax-sorgenfrey gereğince bir Lindelöf uzayıdır. Sayılamaz bir ayrık uzay değildir.
+2. $\mathbb{R}$ doğrusu ikinci sayılabilirdir, bu yüzden bir Lindelöf uzayıdır. Sorgenfrey doğrusu @prop:sax-sorgenfrey gereğince bir Lindelöf uzayıdır. Sayılamaz bir ayrık uzay ise Lindelöf uzayı değildir.
 3. $0$'ın her komşuluğu, büyük her $n$ için $1/n$ sayısını içeren bir $[0, \varepsilon)$ aralığı içerir. Yani $1/n \to 0$. $[0, 1)$ komşuluğu hiçbir $-1/n$ terimini içermez, bu yüzden $-1/n$ dizisi $0$'a yakınsamaz.
 :::
 
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sax-products
-1. $L$ ekseni kapalı ve ayrıktır, bu yüzden $L$'nin her alt kümesi kapalıdır ve $\mathbb{Z} \times \{ 0 \}$ kapalı ve ayrıktır. Sayılabilirdir, bu yüzden Jones lemması yalnızca $2^{\aleph_0} \le 2^{\aleph_0}$ verir ve hiçbir şeyi dışlamaz. Gerçekte, çift noktalardaki ve tek noktalardaki $1/4$ yarıçaplı teğet diskler ayrık açık kümeler verir.
+1. $L$ ekseni kapalı ve ayrıktır, bu yüzden $L$'nin her alt kümesi kapalıdır ve $\mathbb{Z} \times \{ 0 \}$ kapalı ve ayrıktır. Sayılabilirdir, bu yüzden Jones lemması yalnızca $2^{\aleph_0} \le 2^{\aleph_0}$ verir ve hiçbir şeyi dışlamaz. Gerçekte, çift sayılı noktalardaki ve tek sayılı noktalardaki $1/4$ yarıçaplı teğet diskler ayrık açık kümeler verir.
 2. @prop:sax-products gereğince birinci sayılabilirdir. İkinci sayılabilir değildir, çünkü alt uzayı $\mathbb{R}_{\ell} \times \{ 0 \}$ Sorgenfrey doğrusunun bir kopyasıdır ve o ikinci sayılabilir değildir.
 3. $L$ uzayı ayrık ve sayılamazdır, bu yüzden noktalarından oluşan örtünün sayılabilir bir alt örtüsü yoktur.
 :::

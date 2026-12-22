@@ -56,7 +56,7 @@ $U_1, \dots, U_n$, normal bir $X$ uzayının bir açık örtüsü olsun. O zaman
 İspat iç içe üç örtü kullanır: $\psi_i$ fonksiyonları $\overline{W_i}$ üzerinde $1$'dir, $V_i$'nin dışında sıfırdır ve destekleri $U_i$'nin içinde kalır. @fig:ury-partition, bir aralığın örtüsü için bu fonksiyonları gösterir.
 
 ::: figure fig:ury-partition {fig=g1-ury-partition width=0.95}
-Eksenin altında gösterilen dört açık $U_i$ aralığıyla örtü için $[0, 4]$ üzerinde bir birimin ayrışımı. (a) Destekleri $U_i$ içinde kalan $\psi_i$ fonksiyonları. (b) Her noktada toplamı $1$ eden $\varphi_i = \psi_i / (\psi_1 + \dots + \psi_4)$ oranları.
+Dört açık $U_i$ aralığından oluşan ve eksenin altında gösterilen örtü için $[0, 4]$ üzerinde bir birimin ayrışımı. (a) Destekleri $U_i$ içinde kalan $\psi_i$ fonksiyonları. (b) Her noktada toplamı $1$ eden $\varphi_i = \psi_i / (\psi_1 + \dots + \psi_4)$ oranları.
 :::
 
 ## Manifoldlar
@@ -64,13 +64,13 @@ Eksenin altında gösterilen dört açık $U_i$ aralığıyla örtü için $[0, 
 Birimin ayrışımlarının başlıca kullanımı, her noktanın yakınında $\mathbb{R}^n$'ye benzeyen uzaylar olan manifoldlardadır.
 
 ::: definition def:ury-manifold (Topolojik manifold)
-$n$ boyutlu bir **topolojik manifold** (topological manifold), her noktasının, $\mathbb{R}^n$'in bir açık kümesi üzerine bir $h \colon U \to h(U)$ homeomorfizması olan açık bir $U$ komşuluğuna sahip olduğu, Hausdorff ve ikinci sayılabilir bir $X$ uzayıdır. $(U, h)$ ikilisi bir haritadır.
+$n$ boyutlu bir **topolojik manifold** (topological manifold), her noktasının, $\mathbb{R}^n$'nin bir açık kümesi üzerine bir $h \colon U \to h(U)$ homeomorfizması olan açık bir $U$ komşuluğuna sahip olduğu, Hausdorff ve ikinci sayılabilir bir $X$ uzayıdır. $(U, h)$ ikilisi bir haritadır.
 :::
 
 ::: lean def:ury-manifold
 :::
 
-$\mathbb{R}^n$'in bir açık kümesi, tek haritalı bir manifolddur. $S^n$ küresi $n$ boyutlu bir manifolddur: kuzey ve güney kutuplarından yapılan iki stereografik izdüşüm onu örten haritalardır. Simit $2$ boyutlu bir manifolddur. İki koşul kendiliğinden gelmez. İki orijinli doğru, yani $\mathbb{R}$'nin iki kopyasının $x \ne 0$ noktalarında yapıştırılmasıyla elde edilen bölüm uzayı, her noktanın yakınında haritalara sahiptir ama Hausdorff değildir. Ayrık topolojili sayılamaz bir küme $0$ boyutlu haritalara sahiptir ama ikinci sayılabilir değildir.
+$\mathbb{R}^n$'nin bir açık kümesi, tek haritalı bir manifolddur. $S^n$ küresi $n$ boyutlu bir manifolddur: kuzey ve güney kutuplarından yapılan iki stereografik izdüşüm onu örten haritalardır. Simit $2$ boyutlu bir manifolddur. İki koşul kendiliğinden gelmez. İki orijinli doğru, yani $\mathbb{R}$'nin iki kopyasının $x \ne 0$ noktalarında yapıştırılmasıyla elde edilen bölüm uzayı, her noktanın yakınında haritalara sahiptir ama Hausdorff değildir. Ayrık topolojili sayılamaz bir küme $0$ boyutlu haritalara sahiptir ama ikinci sayılabilir değildir.
 
 Bir manifold haritalarla tanımlanır ve herhangi bir $\mathbb{R}^N$ içinde bulunması gerekmez. Kompakt bir manifold için birimin ayrışımı, bir $\mathbb{R}^N$ içinde bir yer verir.
 

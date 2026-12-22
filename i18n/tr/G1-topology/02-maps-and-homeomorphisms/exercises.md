@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:tmap-finite-maps {level=1}
 $X = \{ a, b, c \}$ kümesinin açık kümeleri $\varnothing$, $\{ a \}$, $\{ a, b \}$ ve $X$ olsun.
 
-1. $X \to X$ dönüşümlerinden hangilerinin sürekli olduğunu belirleyin: $f$, $a$ ile $b$'yi değiştirir ve $c$'yi sabit tutar; $g$, $a, b, c$'yi sırasıyla $a, a, b$'ye gönderir; $h$, $a, b, c$'yi sırasıyla $a, c, c$'ye gönderir.
+1. Şu $X \to X$ dönüşümlerinden hangilerinin sürekli olduğunu belirleyin: $f$, $a$ ile $b$'nin yerini değiştirir ve $c$'yi sabit tutar; $g$, $a, b, c$'yi sırasıyla $a, a, b$'ye gönderir; $h$, $a, b, c$'yi sırasıyla $a, c, c$'ye gönderir.
 2. Tek $X \to X$ homeomorfizmasının birim dönüşüm olduğunu gösterin.
 :::
 

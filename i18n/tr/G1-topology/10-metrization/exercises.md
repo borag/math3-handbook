@@ -81,5 +81,5 @@ Urysohn'un metriklenebilirlik problemi üzerine yazdığı makaleyi okuyun. Göm
 :::
 
 ::: exercise exr:metz-bing-paper {level=4 source=bing1951}
-Bing'in makalesi, her ayrık kapalı küme ailesi $(F_s)_{s \in S}$ için $U_s \supseteq F_s$ olan ayrık açık kümeler varsa bir $T_1$ uzayına koleksiyon bakımından normal der. Her metriklenebilir uzayın koleksiyon bakımından normal olduğunu gösterin. ($x \in F_s$ için, $x$ noktasının $t \ne s$ olan $F_t$ kümelerinin birleşimine uzaklığını kullanın.) Sonra koleksiyon bakımından normal bir uzayın normal olduğunu gösterin.
+Bing'in makalesi, kapalı kümelerin her ayrık $(F_s)_{s \in S}$ ailesi için $U_s \supseteq F_s$ olan ve birbiriyle kesişmeyen açık $U_s$ kümeleri varsa bir $T_1$ uzayına koleksiyon bakımından normal der. Her metriklenebilir uzayın koleksiyon bakımından normal olduğunu gösterin. ($x \in F_s$ için, $x$ noktasının $t \ne s$ olan $F_t$ kümelerinin birleşimine uzaklığını kullanın.) Sonra koleksiyon bakımından normal bir uzayın normal olduğunu gösterin.
 :::

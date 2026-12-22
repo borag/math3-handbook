@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Urysohn teoremi sayılabilir bir taban ister. Bir metrik uzayın tabanı sayılamaz olabilir ama yine de daha zayıf bir anlamda sayılabilirdir: sayılabilir sayıda yerel sonlu ailenin birleşimidir.
+Urysohn teoremi sayılabilir bir taban ister. Bir metrik uzayın, sayılamaz olabilen ama yine de daha zayıf bir anlamda sayılabilir olan bir tabanı vardır: bu taban, sayılabilir sayıda yerel sonlu ailenin birleşimidir.
 
 ::: definition def:metz-sigma-locally-finite ($\sigma$-yerel sonlu aile)
 Bir uzayın alt kümelerinden oluşan bir aileye, sayılabilir sayıda yerel sonlu ailenin birleşimi olduğunda **σ-yerel sonlu** (σ-locally finite) denir.

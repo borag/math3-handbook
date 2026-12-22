@@ -12,7 +12,7 @@ reviewed_by: ""
 - Tüp lemması (@thm:tcpt-tube) sonlu çarpımların kompaktlığını verir (@thm:tcpt-finite-product) ve bununla Heine-Borel teoremini de verir.
 - Kompaktlık sayılabilir kompaktlığı, o da yığılma noktası kompaktlığını verir. Dizisel kompaktlık da sayılabilir kompaktlığı verir (@thm:tcpt-variants). $[0, \omega_1)$ uzayı dizisel kompakttır ve kompakt değildir (@prop:tcpt-omega-one). Metrik uzaylarda dört biçim birbirine denktir.
 - Yerel kompakt bir Hausdorff uzayına (@def:tcpt-locally-compact) bir nokta eklediğimizde kompakt bir Hausdorff uzayı elde ederiz (@def:tcpt-one-point, @thm:tcpt-one-point). $\mathbb{R}^n$ için $S^n$ küresini elde ederiz (@prop:tcpt-sphere).
-- Bir has dönüşüm, kompakt kümelerin ters görüntülerini kompakt kümelere götürür (@def:tcpt-proper). Yerel kompakt bir Hausdorff uzayına giden bir has dönüşüm kapalı bir dönüşümdür (@prop:tcpt-proper-closed).
+- Bir has dönüşüm altında kompakt kümelerin ters görüntüleri kompakttır (@def:tcpt-proper). Yerel kompakt bir Hausdorff uzayına giden bir has dönüşüm kapalı bir dönüşümdür (@prop:tcpt-proper-closed).
 
 ## Semboller
 

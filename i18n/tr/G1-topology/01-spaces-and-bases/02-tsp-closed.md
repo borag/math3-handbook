@@ -41,7 +41,7 @@ $A$'nın **sınır**ı (boundary) $\partial A = \overline{A} \setminus \operator
 Demek ki $\overline{A}$, $A$'yı içeren en küçük kapalı kümedir ve $\operatorname{int} A$, $A$'nın içinde kalan en büyük açık kümedir. Bir $F$ kümesi ancak ve ancak $\overline{F} = F$ ise kapalıdır, bir $U$ kümesi de ancak ve ancak $\operatorname{int} U = U$ ise açıktır. Tümleyen birini ötekine çevirir: $X \setminus \overline{A} = \operatorname{int}(X \setminus A)$, çünkü $A$'yı içeren bir $F$ kapalı kümesinin tümleyeni, $X \setminus A$ içinde kalan bir açık kümedir. @fig:tsp-closure-interior içindeki resim, düzlemin bir kümesi için bu üç kümeyi gösterir.
 
 ::: figure fig:tsp-closure-interior {fig=g1-tsp-closure-interior width=1.0}
-$A$ kümesi, merkezinden kenarına bir yarık çıkarılmış açık daire, üstünde bir kıl ve bir $q$ noktasıdır. İçi, yarıklı dairedir. Kapanışı yarığı ve çemberi doldurur. Sınırı çember, yarık, kıl ve $q$'dur.
+$A$ kümesi, merkezinden kenarına bir yarık çıkarılmış açık disk, üstünde bir kıl ve bir $q$ noktasıdır. İçi, yarıklı disktir. Kapanışı yarığı ve çemberi doldurur. Sınırı çember, yarık, kıl ve $q$'dur.
 :::
 
 ::: definition def:tsp-limit-point (Yığılma noktası)

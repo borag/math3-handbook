@@ -64,7 +64,7 @@ Fox'un 1945 tarihli makalesini okuyun. Dönüşümler uzayındaki bir topolojide
 :::
 
 ::: exercise exr:fsp-arens-paper {level=4 source=arens1946}
-Arens'in 1946 tarihli makalesini okuyun. Yerel kompakt bir $X$ Hausdorff uzayı için kompakt-açık topolojinin, değerlendirmeyi sürekli kılan $C(X, Y)$ üzerindeki en kaba topoloji olduğunu, Arens'in ispatladığı gibi gösterin.
+Arens'in 1946 tarihli makalesini okuyun. Yerel kompakt bir $X$ Hausdorff uzayı için kompakt-açık topolojinin, $C(X, Y)$ üzerinde değerlendirmeyi sürekli kılan en kaba topoloji olduğunu, Arens'in ispatladığı gibi gösterin.
 :::
 
 ::: exercise exr:fsp-ascoli-paper {level=4 source=ascoli1884}

@@ -23,11 +23,11 @@ reviewed_by: ""
 ::: answer chk:tcpt-products
 1. $S^1$ çemberi $\mathbb{R}^2$'de kapalı ve sınırlıdır, bu yüzden kompakttır; $[0, 1]$ de öyledir. @thm:tcpt-finite-product teoremini uygulayın.
 2. $[0, 1] \times \mathbb{R}$ kümesi sınırlı olmadığı için kompakt değildir. İkinci küme kapalıdır ve $[-1, 1]^2$ karesinin içindedir, bu yüzden kompakttır.
-3. $C \subseteq X \times Y$ kapalı olsun ve $\pi$, $Y$'ye izdüşüm olmak üzere $y \notin \pi(C)$ olsun. O zaman $(X \times Y) \setminus C$ açık kümesi $X \times \{ y \}$'yi içerir. Çarpanların rolleri değiştirilerek uygulanan tüp lemması, $X \times W$ kümesi $C$ ile ayrık olacak şekilde $y$'yi içeren açık bir $W$ kümesi verir. Böylece $W$, $\pi(C)$'ye değmez ve $\pi(C)$ kapalıdır.
+3. $C \subseteq X \times Y$ kapalı olsun ve $\pi$, $Y$'ye izdüşüm olmak üzere $y \notin \pi(C)$ olsun. O zaman $(X \times Y) \setminus C$ açık kümesi $X \times \{ y \}$'yi içerir. Çarpanların rolleri değiştirilerek uygulanan tüp lemması, $X \times W$ kümesi $C$ ile ayrık olacak şekilde $y$'yi içeren açık bir $W$ kümesi verir. Böylece $W$, $\pi(C)$ ile kesişmez ve $\pi(C)$ kapalıdır.
 :::
 
 ::: answer chk:tcpt-variants
-1. $F$, sayılabilir kompakt bir $X$ uzayında kapalı olsun ve $U_1, U_2, \dots$, $F$'yi örten $X$'in açık kümeleri olsun. $X \setminus F$ kümesini ekleyin ve $X$'in sonlu bir alt örtüsünü alın.
+1. $F$, sayılabilir kompakt bir $X$ uzayında kapalı olsun ve $U_1, U_2, \dots$, $X$'in $F$'yi örten açık kümeleri olsun. $X \setminus F$ kümesini ekleyin ve $X$'in sonlu bir alt örtüsünü alın.
 2. Ayrık topolojide hayır: $\mathbb{N}$ kümesinin yığılma noktası yoktur. Sonlu tümleyenler topolojisinde evet: her nokta her sonsuz kümenin yığılma noktasıdır, çünkü çevresindeki bir açık küme yalnızca sonlu sayıda noktayı dışarıda bırakır.
 3. $\omega_1$ çevresindeki her açık küme, sayılabilir ordinaller içeren bir $(\alpha, \omega_1]$ aralığı içerir, bu yüzden $\omega_1$ bir yığılma noktasıdır. Sayılabilir ordinallerin bir $(\alpha_n)$ dizisinin, @prop:tcpt-omega-one ispatındaki gibi, sayılabilir bir $\gamma$ supremumu vardır. O zaman $(\gamma, \omega_1]$, hiçbir terim içermeyen ve $\omega_1$ çevresinde bulunan bir açık kümedir.
 :::
@@ -112,11 +112,11 @@ $X \setminus U_y$ kümesi kapalıdır, bu yüzden $f(X \setminus U_y)$ kapalıd�
 :::
 
 ::: solution exr:tcpt-compact-nbhds
-$x \in U \subseteq K$ olacak şekilde $U$ açık ve $K$ kompakt alın. $K$ kümesi kompakt bir Hausdorff uzayıdır ve $x$ noktası ile $K \setminus (U \cap W)$ kümesi ayrıktır. İkinci küme $K$ içinde kapalıdır, bu yüzden kompakttır. $K$ içinde uygulanan @thm:tcpt-compact-closed teoremi gereğince $K$ içinde açık olan, $A \ni x$ ve $B \supseteq K \setminus (U \cap W)$ ayrık kümeleri vardır. $V = A \cap U \cap W$ olsun; bu, $X$ içinde açıktır. $K$ kapalı olduğu için kapanışı $K$ içindedir ve $K \setminus B$, $K$ içinde kapalı olup $A$'yı içerdiği için kapanış $B$'ye değmez. Böylece $\overline{V} \subseteq K \setminus B \subseteq U \cap W \subseteq W$ olur ve $\overline{V}$, $K$'nin kapalı bir alt kümesi olarak kompakttır.
+$x \in U \subseteq K$ olacak şekilde $U$ açık ve $K$ kompakt alın. $K$ kümesi kompakt bir Hausdorff uzayıdır ve $x$ noktası ile $K \setminus (U \cap W)$ kümesi ayrıktır. İkinci küme $K$ içinde kapalıdır, bu yüzden kompakttır. $K$ içinde uygulanan @thm:tcpt-compact-closed teoremi gereğince $K$ içinde açık olan, $A \ni x$ ve $B \supseteq K \setminus (U \cap W)$ ayrık kümeleri vardır. $V = A \cap U \cap W$ olsun; bu, $X$ içinde açıktır. $K$ kapalı olduğu için kapanışı $K$ içindedir ve $K \setminus B$, $K$ içinde kapalı olup $A$'yı içerdiği için kapanış $B$ ile kesişmez. Böylece $\overline{V} \subseteq K \setminus B \subseteq U \cap W \subseteq W$ olur ve $\overline{V}$, $K$'nin kapalı bir alt kümesi olarak kompakttır.
 :::
 
 ::: solution exr:tcpt-not-sequential
-$S = \{ n_2, n_4, n_6, \dots \}$ olsun. $n_k$ indisleri farklı olduğu için çift $k$ için $x_{n_k}(S) = 1$ ve tek $k$ için $x_{n_k}(S) = 0$ olur. $S$ koordinatına izdüşüm süreklidir, bu yüzden $x_{n_k} \to x$ ise $\{ 0, 1 \}$ ayrık uzayında $x_{n_k}(S) \to x(S)$ olur. Ama bu dizi iki değeri de sonsuz kez alır, bu yüzden yakınsamaz.
+$S = \{ n_2, n_4, n_6, \dots \}$ olsun. $n_k$ indisleri farklı olduğu için çift sayı olan $k$ için $x_{n_k}(S) = 1$ ve tek sayı olan $k$ için $x_{n_k}(S) = 0$ olur. $S$ koordinatına izdüşüm süreklidir, bu yüzden $x_{n_k} \to x$ ise $\{ 0, 1 \}$ ayrık uzayında $x_{n_k}(S) \to x(S)$ olur. Ama bu dizi iki değeri de sonsuz kez alır, bu yüzden yakınsamaz.
 :::
 
 ::: solution exr:tcpt-bicompact

@@ -9,7 +9,7 @@ reviewed_by: ""
 Lynn Steen ve Arthur Seebach, her biri sahip olduğu ve olmadığı özelliklerin listesiyle birlikte 143 uzayı bir kitapta topladılar [@steen1978]. Böyle bir tablo, “normal olmayan ayrılabilir bir regüler uzay var mı?” gibi sorulara bir bakışta cevap verir. @fig:sax-table, bu ciltteki on beş uzayı ve Bölüm 5 ve 6'nın on özelliğini içeren bu türden küçük bir tablodur.
 
 ::: figure fig:sax-table {fig=g1-sax-table width=1.0}
-On özelliğe karşı on beş uzay: $T_0$, $T_1$, Hausdorff ($T_2$), regüler (reg), normal (nor), birinci sayılabilir (1C), ikinci sayılabilir (2C), ayrılabilir (sep), Lindelöf (Lin) ve kompakt (cpt). Dolu kare uzayın özelliğe sahip olduğunu, boş kare sahip olmadığını gösterir.
+On özelliğe karşı on beş uzay: $T_0$, $T_1$, Hausdorff ($T_2$), regüler (reg), normal (nor), birinci sayılabilir (1S), ikinci sayılabilir (2S), ayrılabilir (ayr), Lindelöf (Lin) ve kompakt (kpt). Dolu kare uzayın özelliğe sahip olduğunu, boş kare sahip olmadığını gösterir.
 :::
 
 Tablodaki elemanların çoğu bu cildin sonuçlarından çıkar. Bir satırdan fazla açıklama gerektiren satırların nedenlerini veriyoruz.

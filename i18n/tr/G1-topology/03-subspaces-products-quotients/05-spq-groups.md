@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Pek çok uzay bir grup işlemi taşır ve bu işlem süreklidir. Doğru sayıları toplar, birim karmaşık sayılardan oluşan çember onları çarpar, tersinir $n \times n$ matrisler de çarpılır. Çarpım uzayları, işlemin sürekliliğinin ne anlama geldiğini söylememizi sağlar.
+Pek çok uzay bir grup işlemi taşır ve bu işlem süreklidir. Doğru, sayıları toplar, birim karmaşık sayılardan oluşan çember onları çarpar, tersinir $n \times n$ matrisler de çarpılır. Çarpım uzayları, işlemin sürekliliğinin ne anlama geldiğini söylememizi sağlar.
 
 ::: definition def:spq-topological-group (Topolojik grup)
 Üzerinde bir topoloji olan bir $G$ grubunda $G \times G \to G$, $(g, h) \mapsto g h$ çarpma işlemi çarpım topolojisi için sürekliyse ve $G \to G$, $g \mapsto g^{-1}$ ters alma dönüşümü sürekliyse, $G$'ye **topolojik grup** (topological group) denir.

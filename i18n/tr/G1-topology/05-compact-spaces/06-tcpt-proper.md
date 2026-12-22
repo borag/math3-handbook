@@ -25,7 +25,7 @@ Bazı örnekler:
 @fig:tcpt-proper, has olan bir dönüşümle has olmayan bir dönüşümü karşılaştırır.
 
 ::: figure fig:tcpt-proper {fig=g1-tcpt-proper width=0.9}
-Solda: $x^3 - x$ fonksiyonunun grafiği. Dikey eksendeki $[-1, 1]$ aralığının ters görüntüsü, yatay eksende işaretli, sınırlı ve kapalı bir kümedir. Sağda: $\arctan x$ fonksiyonunun grafiği. $[-2, 2]$ aralığının ters görüntüsü bütün doğrudur ve kompakt değildir.
+Solda: $x^3 - x$ fonksiyonunun grafiği. Düşey eksendeki $[-1, 1]$ aralığının ters görüntüsü, yatay eksende işaretli, sınırlı ve kapalı bir kümedir. Sağda: $\arctan x$ fonksiyonunun grafiği. $[-2, 2]$ aralığının ters görüntüsü bütün doğrudur ve kompakt değildir.
 :::
 
 ::: proposition prop:tcpt-proper-closed (Has dönüşümler kapalıdır)

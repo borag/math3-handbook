@@ -1,5 +1,5 @@
 ---
-title: Alt uzaylar, çarpımlar ve bölümler
+title: Alt uzaylar, çarpımlar ve bölüm uzayları
 source: content/G1-topology/03-subspaces-products-quotients/index.md
 source_hash: "8c01b675"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -14,7 +14,7 @@ Bir kâğıt kareyi alın ve üst kenarını alt kenarına yapıştırın: bir t
 
 Bu bölüm eski uzaylardan yeni uzayları üç yolla kurar. Bir uzayın bir alt kümesi, açık kümelerin izleriyle bir uzaydır. Uzayların bir çarpımı, izdüşümleri sürekli yapan en kaba topolojiyle bir uzaydır. Bir uzayın bir denklik bağıntısına göre bir bölüm uzayı, bölüm dönüşümünü sürekli yapan en ince topolojiyle bir uzaydır. Bunlar Bölüm 2'deki başlangıç ve varış topolojileridir. Her birinin, içine ya da dışına giden hangi dönüşümlerin sürekli olduğunu söyleyen bir evrensel özelliği vardır.
 
-Bölüm uzaylarıyla uzayları yapıştırırız. Simit, Möbius şeridi, Klein şişesi ve projektif düzlem bir kareden elde edilir. Sınırı bir noktaya büzülmüş bir daire bir küredir ve bir noktada birleştirilen iki çember bir sekiz rakamı oluşturur. Bölüm, uzaylar üzerinde etki eden topolojik gruplarla ve bu etkilerin yörünge uzaylarıyla sona erer.
+Bölüm uzaylarıyla uzayları yapıştırırız. Simit, Möbius şeridi, Klein şişesi ve projektif düzlem bir kareden elde edilir. Sınırı bir noktaya büzülmüş bir disk bir küredir ve bir noktada birleştirilen iki çember bir sekiz rakamı oluşturur. Bölüm, uzaylar üzerinde etki eden topolojik gruplarla ve bu etkilerin yörünge uzaylarıyla sona erer.
 
 ## Hedefler
 

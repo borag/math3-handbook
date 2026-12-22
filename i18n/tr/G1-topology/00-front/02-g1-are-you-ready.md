@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın N3 Gerçek Analiz ve F3 Kümeler Teorisi kitaplarından kullandığı becerileri kontrol eder. 15 sorusu vardır. Soruları kalemle, bilgisayarsız çözün. Çoğu kişinin yaklaşık 50 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:g1-answers içindedir ve her cevap, o beceriyi öğreten N3 ya da F3 kısmının adını verir. Sorularda $\mathbb{R}$ ve $\mathbb{R}^2$ olağan metrikleriyle alınır.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu yanlış yaptıysanız, cevabının adını verdiği kısmı, bu kitapta o soruya ihtiyaç duyan bölüme gelmeden önce okuyun. Soru 1 ile 6 arası Bölüm 1'den itibaren gerekir. Soru 7 ile 10 arası Bölüm 4 ve 5 için, soru 11 ve 12 Bölüm 11 için gerekir. Soru 13 ile 15 arası Bölüm 5, 6, 8 ve 9 için gerekir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu yanlış yaptıysanız, cevabının adını verdiği kısmı, bu kitapta o soruya ihtiyaç duyan bölüme gelmeden önce okuyun. 1'den 6'ya kadar olan sorular Bölüm 1'den itibaren gerekir. 7'den 10'a kadar olan sorular Bölüm 4 ve 5 için, soru 11 ve 12 Bölüm 11 için gerekir. 13'ten 15'e kadar olan sorular Bölüm 5, 6, 8 ve 9 için gerekir.
 
 ## Açık ve kapalı kümeler
 

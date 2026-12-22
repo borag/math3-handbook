@@ -39,7 +39,7 @@ Madde 1 için $X$ yol bağlantılı ve boş olmayan bir uzay olsun ve $a \in X$ 
 ::: lean thm:tcon-paths
 :::
 
-Madde 1'in karşıtı bozulur. @fig:tcon-opening içindeki topoloğun sinüs eğrisi bağlantılıdır ama yol bağlantılı değildir (@prop:mcon-sine-curve). Yol bileşenleri $G$ grafiği ve $J$ doğru parçasıdır; tek bileşeni ise bütün uzaydır. $G$ yol bileşeni kapalı değildir. Demek ki bileşenlerin aksine yol bileşenlerinin kapalı olması gerekmez.
+Madde 1'in karşıtı doğru değildir. @fig:tcon-opening içindeki topoloğun sinüs eğrisi bağlantılıdır ama yol bağlantılı değildir (@prop:mcon-sine-curve). Yol bileşenleri $G$ grafiği ve $J$ doğru parçasıdır; tek bileşeni ise bütün uzaydır. $G$ yol bileşeni kapalı değildir. Demek ki bileşenlerin aksine yol bileşenlerinin kapalı olması gerekmez.
 
 Tarak uzayı, farklı bir ders veren ikinci bir örnektir. $B = [0, 1] \times \{ 0 \}$ taban olsun, $T_0 = \{ 0 \} \times [0, 1]$ ve $n \ge 1$ için $T_n = \{ 1/n \} \times [0, 1]$ de dişler olsun. Tarak uzayı $K = B \cup T_0 \cup \bigcup_{n \ge 1} T_n$ kümesidir.
 

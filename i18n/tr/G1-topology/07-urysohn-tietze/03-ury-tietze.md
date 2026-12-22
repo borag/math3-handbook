@@ -61,7 +61,7 @@ Birinci iddia için $h \colon \mathbb{R} \to (-1, 1)$, $h(t) = t/(1 + |t|)$ home
 ::: lean thm:ury-tietze-unbounded
 :::
 
-$\mathbb{R}^n$'ye ya da bir $[0, 1]^J$ küpüne giden bir dönüşüm, @thm:spq-product-universal gereğince her seferinde bir koordinat olacak biçimde genişler. Her hedef işe yaramaz. Düzlemin kapalı bir kümesi olan $S^1$ çemberinin birim dönüşümünün, kapalı diskten $S^1$ üzerine sürekli bir genişlemesi yoktur. Bu olgunun ispatı cebirsel topolojinin araçlarını kullanır.
+$\mathbb{R}^n$'ye ya da bir $[0, 1]^J$ küpüne giden bir dönüşüm, @thm:spq-product-universal gereğince her seferinde bir koordinat olacak biçimde genişler. Bazı hedef uzaylar için bu doğru değildir. Düzlemin kapalı bir kümesi olan $S^1$ çemberinin birim dönüşümünün, kapalı diskten $S^1$ üzerine sürekli bir genişlemesi yoktur. Bu olgunun ispatı cebirsel topolojinin araçlarını kullanır.
 
 ::: check chk:ury-tietze
 1. $A = \{ 0, 1 \} \subseteq \mathbb{R}$ olsun ve $f(0) = 1$, $f(1) = -1$ olsun. $f$'nin $\mathbb{R} \to [-1, 1]$ biçiminde bir genişlemesini verin.

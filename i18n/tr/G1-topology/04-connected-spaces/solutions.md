@@ -49,8 +49,8 @@ reviewed_by: ""
 ::: solution exr:tcon-plane-sets
 1. Yol bağlantılı. $x$'i rasyonel olan bir nokta, kendisinden geçen düşey doğru üzerindedir, $y$'si rasyonel olan bir nokta da yatay doğru üzerindedir. Bu doğrular kümenin içindedir ve $x$'i rasyonel olan her düşey doğru, $y$'si rasyonel olan her yatay doğruyla kesişir.
 2. Bağlantılı değil: $x = \sqrt{2}$ düşey doğrusu onu ayırır.
-3. Bağlantılı değil: iki açık daire ayrıktır, açıktır ve boş değildir.
-4. Yol bağlantılı: iki daireden birinin bir noktasından $(1, 0)$'a giden doğru parçası, uç noktası dışında dairenin içindedir.
+3. Bağlantılı değil: iki açık disk ayrıktır, açıktır ve boş değildir.
+4. Yol bağlantılı: iki diskten birinin bir noktasından $(1, 0)$'a giden doğru parçası, uç noktası dışında diskin içindedir.
 :::
 
 ::: solution exr:tcon-q-cantor

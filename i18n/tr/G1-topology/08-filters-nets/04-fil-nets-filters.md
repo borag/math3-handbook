@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Son iki kısım aynı teoremleri iki kez ispatladı. Bu kısım nedenini gösteriyor: her ağ bir filtre verir, her filtre bir ağ verir ve ikisinin limitleri ile kümelenme noktaları aynıdır.
 
-*Bir ağın filtresi.* $(x_d)_{d \in D}$, $X$ içinde bir ağ olsun. Bu ağın *kuyrukları* $T_d = \{ x_e : e \ge d \}$ kümeleridir. Kuyruklar boş değildir ve $f$, $d$ ile $d'$ için bir üst sınırsa $T_d \cap T_{d'} \supseteq T_f$ olur. Böylece kuyruklar bir filtre tabanı oluşturur ve bu bazın filtresi ağın *kuyruk filtresi*dir. Bir $A$ kümesi ancak ve ancak bir kuyruk içeriyorsa, yani ağ sonunda $A$ içindeyse bu filtrededir. @fig:fil-tails düzlemdeki bir dizinin kuyruklarını gösteriyor.
+*Bir ağın filtresi.* $(x_d)_{d \in D}$, $X$ içinde bir ağ olsun. Bu ağın *kuyrukları* $T_d = \{ x_e : e \ge d \}$ kümeleridir. Kuyruklar boş değildir ve $f$, $d$ ile $d'$ için bir üst sınırsa $T_d \cap T_{d'} \supseteq T_f$ olur. Böylece kuyruklar bir filtre tabanı oluşturur ve bu tabanın filtresi ağın *kuyruk filtresi*dir. Bir $A$ kümesi ancak ve ancak bir kuyruk içeriyorsa, yani ağ sonunda $A$ içindeyse bu filtrededir. @fig:fil-tails düzlemdeki bir dizinin kuyruklarını gösteriyor.
 
 ::: figure fig:fil-tails {fig=g1-fil-tails width=0.85}
 Orijine doğru sarmal çizerek yaklaşan $x_n = (1/n) (\cos n, \sin n)$ dizisinin kuyrukları. $T_1$, $T_3$ ve $T_6$ kuyrukları dıştan içe doğru koyulaşan tonlarla çizilmiştir ve her birinin dışbükey örtüsü gösterilmiştir. Her kuyruk bir sonrakini içerir ve orijin çevresindeki her disk bir kuyruk içerir; kesik çizgili disk $T_6$'yı içerir.

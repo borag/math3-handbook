@@ -47,13 +47,13 @@ Sorgenfrey düzleminin karşı köşegeni $L$. Her $(x, -x)$ noktasının, köş
 Karşı köşegen ayrılabilirliğin alt uzaylara geçmediğini de gösterir: $L$, ayrılabilir bir uzayın sayılamaz ayrık bir alt uzayıdır. Normal olmayan regüler bir uzayın ikinci örneği kapalı üst yarı düzlemde yaşar.
 
 ::: definition def:sax-moore-plane (Moore düzlemi)
-$\Gamma = \{ (x, y) \in \mathbb{R}^2 : y \ge 0 \}$ olsun. $y > 0$ olan bir noktanın temel komşulukları, o noktanın çevresinde $y > 0$ içinde kalan açık disklerdir. Bir $(x, 0)$ noktasının temel komşulukları, $D$ merkezi $(x, r)$ ve yarıçapı $r > 0$ olan açık disk olmak üzere $\{ (x, 0) \} \cup D$ kümeleridir. Bu kümeler $\Gamma$ üzerinde bir topolojinin tabanını oluşturur. $\Gamma$ uzayına **Moore düzlemi** (Moore plane) denir. Niemytzki düzlemi de denir.
+$\Gamma = \{ (x, y) \in \mathbb{R}^2 : y \ge 0 \}$ olsun. $y > 0$ olan bir noktanın temel komşulukları, o noktanın çevresinde $y > 0$ içinde kalan açık disklerdir. Bir $(x, 0)$ noktasının temel komşulukları, $D$, merkezi $(x, r)$ ve yarıçapı $r > 0$ olan açık disk olmak üzere $\{ (x, 0) \} \cup D$ kümeleridir. Bu kümeler $\Gamma$ üzerinde bir topolojinin tabanını oluşturur. $\Gamma$ uzayına **Moore düzlemi** (Moore plane) denir. Niemytzki düzlemi de denir.
 :::
 
 $D$ diski $y = 0$ eksenine yalnızca $(x, 0)$ noktasında dokunur. Bu yüzden $(x, 0)$ noktasının bir temel komşuluğu eksenin başka hiçbir noktasını içermez. @fig:sax-moore-plane bu kümeleri gösterir.
 
 ::: figure fig:sax-moore-plane {fig=g1-sax-moore-plane width=0.9}
-Moore düzlemi. Eksenin üstündeki bir noktanın çevresinde küçük açık diskler vardır. Eksen üzerindeki bir noktanın, eksene o noktada dokunan ve her biri o nokta eklenmiş açık diskleri vardır. $a$ noktasında yarıçapları $r$ ve $r/2$ olan ikisi, $b$ noktasında ise biri çizilmiştir.
+Moore düzlemi. Eksenin üstündeki bir noktanın çevresinde küçük açık diskler vardır. Eksen üzerindeki bir noktanın, eksene o noktada dokunan ve her birine o nokta eklenmiş açık diskleri vardır. $a$ noktasında yarıçapları $r$ ve $r/2$ olan ikisi, $b$ noktasında ise biri çizilmiştir.
 :::
 
 ::: proposition prop:sax-moore-plane (Moore düzlemi)
@@ -68,10 +68,10 @@ Her temel küme $y > 0$ içinde açık bir disk içerir, bu yüzden koordinatlar
 Moore düzleminde Jones lemması. Eksenin noktaları bir $A$ kümesine ve tümleyenine ayrılır. $U_A$ açık kümesi, $A$'nın noktalarındaki teğet disklerin birleşimidir, $V_A$ ise diğer noktalardaki teğet disklerin birleşimidir. $U_A$ içindeki rasyonel bir $q$ noktası bu ayrımı kaydeder.
 :::
 
-Baire kategori teoremi (@thm:baire-category) daha fazlasını verir: eksenin rasyonel noktaları ile eksenin diğer noktaları kapalı kümelerdir ve bu iki kümeyi içeren ayrık açık kümeler yoktur [@steen1978]. Jones lemmasını noktalara büzülen sayılabilir açık örtü aileleri olan böyle uzayların bir incelemesinde ispatlamıştır [@jones1937].
+Baire kategori teoremi (@thm:baire-category) daha fazlasını verir: eksenin rasyonel noktaları ile eksenin diğer noktaları kapalı kümelerdir ve bu iki kümeyi içeren ayrık açık kümeler yoktur [@steen1978]. Jones, lemmasını, noktalara büzülen sayılabilir açık örtü aileleri olan böyle uzayların bir incelemesinde ispatlamıştır [@jones1937].
 
 ::: check chk:sax-products
 1. Moore düzleminin $\mathbb{Z} \times \{ 0 \}$ alt uzayının kapalı ve ayrık olduğunu gösterin. Jones lemması, $\{ (n, 0) : n \text{ çift} \}$ ve $\{ (n, 0) : n \text{ tek} \}$ kümelerini içeren ayrık açık kümeleri dışlar mı?
-2. Sorgenfrey düzlemi birinci sayılabilir mi? İkinci sayılabilir mi?
+2. Sorgenfrey düzlemi birinci sayılabilir midir? İkinci sayılabilir midir?
 3. @prop:sax-sorgenfrey-plane önermesindeki kapalı $L$ kümesinin Lindelöf uzayı olmadığını gösterin.
 :::

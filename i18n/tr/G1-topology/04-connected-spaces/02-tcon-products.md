@@ -38,5 +38,5 @@ $U$ sınırlı dizilerin kümesi, $V$ sınırsız dizilerin kümesi olsun. Bu k�
 ::: check chk:tcon-products
 1. Sierpiński uzayının $[0, 1]$ ile çarpımının bağlantılı olduğunu gösterin.
 2. $X$ bağlantılı ve $Y$ iki noktalı bir ayrık uzay ise $X \times Y$ bağlantılı mıdır?
-3. Bir indeksten itibaren $0$ olan dizilerin kümesinin, çarpım topolojisiyle $\mathbb{R}^\omega$ içinde yoğun olduğunu, kutu topolojisiyle ise yoğun olmadığını gösterin.
+3. Bir indisten itibaren $0$ olan dizilerin kümesinin, çarpım topolojisiyle $\mathbb{R}^\omega$ içinde yoğun olduğunu, kutu topolojisiyle ise yoğun olmadığını gösterin.
 :::

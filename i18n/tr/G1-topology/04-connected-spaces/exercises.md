@@ -11,7 +11,7 @@ $\mathbb{R}^2$'nin bu alt kümelerinden hangileri bağlantılı, hangileri yol b
 
 1. En az bir koordinatı rasyonel olan noktaların kümesi.
 2. İki koordinatı da rasyonel olan noktaların kümesi.
-3. $(0, 0)$ ve $(2, 0)$ merkezli, yarıçapı $1$ olan açık dairelerin birleşimi.
+3. $(0, 0)$ ve $(2, 0)$ merkezli, yarıçapı $1$ olan açık disklerin birleşimi.
 4. Aynı birleşime $(1, 0)$ noktası eklenmiş hâli.
 :::
 

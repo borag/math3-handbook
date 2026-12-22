@@ -19,7 +19,7 @@ Her $p_i$ süreklidir, bu yüzden $\mathcal{F} \to x$ ise @thm:fil-closure-filte
 ::: lean lem:tych-projection
 :::
 
-Temel açık kümelerin sonlu olması ispatın can alıcı noktasıdır: bir filtre sonlu kesişimler altında kapalıdır, sonsuz kesişimler altında değil. Kutu topolojisinde lemma geçersizdir, teorem de geçersizdir (@prop:tych-box).
+Temel açık kümelerin yalnızca sonlu sayıda koordinatı kısıtlaması ispatın can alıcı noktasıdır: bir filtre sonlu kesişimler altında kapalıdır, sonsuz kesişimler altında değil. Kutu topolojisinde lemma geçersizdir, teorem de geçersizdir (@prop:tych-box).
 
 ## İspat
 

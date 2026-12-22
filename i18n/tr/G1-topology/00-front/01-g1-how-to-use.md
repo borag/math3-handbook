@@ -33,7 +33,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, N3 Gerçek Analiz ve F3 Kümeler Teorisi kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve analizde karşılaştığı uzayların genel çerçevesini isteyen yetişkinler için de yazılmıştır. G5 Cebirsel Topoloji, G4 Manifoldlar, N6 Ölçü ve F6 Kategori Teorisi ondan başlar.
 
-N3'ten en çok Bölüm 2 ile 6 arası gerekir: metrik uzaylarda açık ve kapalı kümeler, tamlık, kompaktlık, süreklilik ve bağlantılılık. Bu kitabın Bölüm 11'i, N3'ün tamlık ve Baire teoremi üzerine olan Bölüm 3 ve 9'unu kullanır. Bölüm 12, N3'ün düzgün yakınsaklık ve Arzelà-Ascoli teoremi üzerine olan Bölüm 7 ve 10'unu kullanır. F3'ten ordinaller ve ilk sayılamaz ordinal $\omega_1$ (Bölüm 3 ve 6) ile $\mathbb{R}$'nin ve kuvvet kümesinin kardinalleri (Bölüm 6) gerekir. Zorn lemmasıyla birlikte seçim aksiyomu da gerekir (Bölüm 7). Bölüm 8 ve 9 ayrıca F3'ün Bölüm 9'undaki, bir küme üzerindeki filtreleri ve ultrafiltreleri kullanır. Birçok okur N2 Çok Değişkenli Analiz ve F2 Mantık kitaplarını da okumuştur. Bu kitap onlara dayanmaz, ama Bağlantı kısımları onlarla nerede buluştuğunu söyler. Önce @sec:g1-are-you-ready kısmındaki testi çözün. Yaklaşık 50 dakika sürer. Her cevap, o beceriyi öğreten N3 ya da F3 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
+N3'ten en çok Bölüm 2-6 gerekir: metrik uzaylarda açık ve kapalı kümeler, tamlık, kompaktlık, süreklilik ve bağlantılılık. Bu kitabın Bölüm 11'i, N3'ün tamlık ve Baire teoremi üzerine olan Bölüm 3 ve 9'unu kullanır. Bölüm 12, N3'ün düzgün yakınsaklık ve Arzelà-Ascoli teoremi üzerine olan Bölüm 7 ve 10'unu kullanır. F3'ten ordinaller ve ilk sayılamaz ordinal $\omega_1$ (Bölüm 3 ve 6) ile $\mathbb{R}$'nin ve kuvvet kümesinin kardinalleri (Bölüm 6) gerekir. Zorn lemmasıyla birlikte seçim aksiyomu da gerekir (Bölüm 7). Bölüm 8 ve 9 ayrıca F3'ün Bölüm 9'undaki, bir küme üzerindeki filtreleri ve ultrafiltreleri kullanır. Birçok okur N2 Çok Değişkenli Analiz ve F2 Mantık kitaplarını da okumuştur. Bu kitap onlara dayanmaz, ama Bağlantı kısımları onlarla nerede buluştuğunu söyler. Önce @sec:g1-are-you-ready kısmındaki testi çözün. Yaklaşık 50 dakika sürer. Her cevap, o beceriyi öğreten N3 ya da F3 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -68,13 +68,13 @@ Mathlib, bir `X` tipi üzerindeki topoloji için `TopologicalSpace X`, açık k�
 
 ## Dört kesim
 
-Kesim I, Bölüm 1 ile 3 arası, uzayları ve dönüşümleri verir. Bir topolojinin aksiyomlarını beş denk biçimde ifade eder, sürekli dönüşümleri ve homeomorfizmaları tanımlar. Sonra eski uzaylardan alt uzaylar, çarpımlar ve bölüm uzayları olarak yeni uzaylar kurar; örnekler simit, Möbius şeridi ve projektif düzlemdir. Kesim II, Bölüm 4 ile 7 arası, uzayların özelliklerini inceler: bağlantılılık, kompaktlık, sayılabilirlik aksiyomları ve ayırma aksiyomları. Normal bir uzay üzerinde sürekli fonksiyonlar kuran iki teoremle, Urysohn lemması ve Tietze genişleme teoremiyle biter. Kesim III, Bölüm 8 ve 9, dizilerin yerine ağları ve filtreleri koyar, kompaktlığı ultrafiltrelerle karakterize eder ve Tychonoff teoremini ispatlar; teoremin başlıca kullanımı Stone-Čech kompaktlaştırmasıdır. Kesim IV, Bölüm 10 ile 12 arası, metrik uzaylara geri döner. Hangi uzayların metriklenebilir, hangilerinin tam metriklenebilir olduğunu ve bir sürekli dönüşümler uzayının hangi topolojiye sahip olması gerektiğini sorar.
+Kesim I, Bölüm 1-3, uzayları ve dönüşümleri verir. Bir topolojinin aksiyomlarını beş denk biçimde ifade eder, sürekli dönüşümleri ve homeomorfizmaları tanımlar. Sonra eski uzaylardan alt uzaylar, çarpımlar ve bölüm uzayları olarak yeni uzaylar kurar; örnekler simit, Möbius şeridi ve projektif düzlemdir. Kesim II, Bölüm 4-7, uzayların özelliklerini inceler: bağlantılılık, kompaktlık, sayılabilirlik aksiyomları ve ayırma aksiyomları. Normal bir uzay üzerinde sürekli fonksiyonlar kuran iki teoremle, Urysohn lemması ve Tietze genişleme teoremiyle biter. Kesim III, Bölüm 8 ve 9, dizilerin yerine ağları ve filtreleri koyar, kompaktlığı ultrafiltrelerle karakterize eder ve Tychonoff teoremini ispatlar; teoremin başlıca kullanımı Stone-Čech kompaktlaştırmasıdır. Kesim IV, Bölüm 10-12, metrik uzaylara geri döner. Hangi uzayların metriklenebilir, hangilerinin tam metriklenebilir olduğunu ve bir sürekli dönüşümler uzayının hangi topolojiye sahip olması gerektiğini sorar.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
-- Dönüm noktasına, Tychonoff teoremine giden yol: Bölüm 1 ile 3 arası ve 5, sonra Bölüm 8 ve 9.
-- Manifoldlara ve cebirsel topolojiye (G4 ve G5) giden yol: Bölüm 1 ile 7 arası, sonra Kısım 10.1, 10.2 ve 10.4 ve Kısım 12.4.
-- Ölçüye ve fonksiyonel analize (N6 ve N7) giden yol: Bölüm 1 ile 3 arası, Bölüm 5 ile 7 arası, Bölüm 9 ve Bölüm 11 ile 12.
-- Metrik uzayları iyi bilen bir okur için yol: Bölüm 1 ile 3 arası hızlıca, sonra Bölüm 6 ile 12 arası.
+- Dönüm noktasına, Tychonoff teoremine giden yol: Bölüm 1-3 ve 5, sonra Bölüm 8 ve 9.
+- Manifoldlara ve cebirsel topolojiye (G4 ve G5) giden yol: Bölüm 1-7, sonra Kısım 10.1, 10.2 ve 10.4 ve Kısım 12.4.
+- Ölçüye ve fonksiyonel analize (N6 ve N7) giden yol: Bölüm 1-3, Bölüm 5-7, Bölüm 9 ve Bölüm 11 ile 12.
+- Metrik uzayları iyi bilen bir okur için yol: Bölüm 1-3 hızlıca, sonra Bölüm 6-12.

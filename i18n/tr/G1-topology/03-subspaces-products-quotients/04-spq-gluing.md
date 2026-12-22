@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki uzayı yapıştırmak için önce onları yan yana koyarız. $X \sqcup Y$ ayrık birleşimi, $X$'in bir kopyasıyla $Y$'nin, birbiriyle kesişmeyen bir kopyasının birleşimidir. Bu birleşim, iki içerme dönüşümünün varış topolojisine sahiptir; yani bir $W$ kümesi, ancak ve ancak $W \cap X$ kümesi $X$ içinde ve $W \cap Y$ kümesi $Y$ içinde açık ise açıktır. İki kopya da $X \sqcup Y$ içinde açıktır ve $X \sqcup Y$'den çıkan bir dönüşüm, ancak ve ancak $X$'e ve $Y$'ye kısıtlamaları sürekli ise süreklidir. Sonra bir bölüm uzayıyla yapıştırırız.
+İki uzayı yapıştırmak için önce onları yan yana koyarız. $X \sqcup Y$ ayrık birleşimi, $X$ ile $Y$'nin birbiriyle kesişmeyen birer kopyasının birleşimidir. Bu birleşim, iki içerme dönüşümünün varış topolojisine sahiptir; yani bir $W$ kümesi, ancak ve ancak $W \cap X$ kümesi $X$ içinde ve $W \cap Y$ kümesi $Y$ içinde açık ise açıktır. İki kopya da $X \sqcup Y$ içinde açıktır ve $X \sqcup Y$'den çıkan bir dönüşüm, ancak ve ancak $X$'e ve $Y$'ye kısıtlamaları sürekli ise süreklidir. Sonra bir bölüm uzayıyla yapıştırırız.
 
 ::: definition def:spq-wedge (Kama toplamı)
 $X$ ve $Y$, seçilmiş $x_0 \in X$ ve $y_0 \in Y$ noktalarıyla birer uzay olsun. $X \sqcup Y$'nin, $x_0$'ı $y_0$'a yapıştıran ve başka hiçbir şeyi yapıştırmayan bölüm uzayına $X$ ile $Y$'nin **kama toplamı** (wedge sum) denir ve $X \vee Y$ ile gösterilir.
@@ -24,11 +24,11 @@ $X$ ve $Y$ birer uzay, $A \subseteq X$ kapalı ve $f \colon A \to Y$ sürekli ol
 ::: lean def:spq-adjunction
 :::
 
-Sınıflar, $y \in Y$ için $\{ y \} \cup f^{-1}(y)$ kümeleri ve $X \setminus A$'nın tek tek noktalarıdır. İki durumu zaten biliyoruz. $A = \{ x_0 \}$ ve $f(x_0) = y_0$ ise yapıştırma uzayı $X \vee Y$ kama toplamıdır. $Y$ tek bir nokta ise yapıştırma uzayı, büzülmüş $X/A$ uzayıdır. $A$ kapalı olduğundan, $Y$'den $X \cup_f Y$ içine giden dönüşüm bir gömmedir; bunu burada ispatlamıyoruz. Yani $Y$ yeni uzayın içinde durur ve $X \setminus A$ ona kenarı boyunca yapıştırılır. Örneğin $D^2$ dairesini, karmaşık gösterimle sınırının $z \mapsto z^2$ dönüşümü boyunca çembere eklemek, @sec:spq-quotients kısmındaki projektif düzlemi verir.
+Sınıflar, $y \in Y$ için $\{ y \} \cup f^{-1}(y)$ kümeleri ve $X \setminus A$'nın tek tek noktalarıdır. İki durumu zaten biliyoruz. $A = \{ x_0 \}$ ve $f(x_0) = y_0$ ise yapıştırma uzayı $X \vee Y$ kama toplamıdır. $Y$ tek bir nokta ise yapıştırma uzayı, büzülmüş $X/A$ uzayıdır. $A$ kapalı olduğundan, $Y$'den $X \cup_f Y$ içine giden dönüşüm bir gömmedir; bunu burada ispatlamıyoruz. Yani $Y$ yeni uzayın içinde durur ve $X \setminus A$ ona kenarı boyunca yapıştırılır. Örneğin $D^2$ diskini, karmaşık gösterimle sınırının $z \mapsto z^2$ dönüşümü boyunca çembere eklemek, @sec:spq-quotients kısmındaki projektif düzlemi verir.
 
 İki yapıştırma daha, tek bir $X$ uzayından yeni uzaylar verir. $X$ üzerindeki koni şudur:
 $$ C X = (X \times [0, 1]) / (X \times \{ 1 \}) , $$
-bu uzay $X$'in her noktasını tek bir yeni noktaya, tepe noktasına bağlar. $S X$ süspansiyonu, $X \times \{ 1 \}$'in bir noktaya ve $X \times \{ -1 \}$'in başka bir noktaya büzüldüğü $X \times [-1, 1]$ uzayıdır. Çember üzerindeki koni bir dairedir ve çemberin süspansiyonu bir küredir (@exr:spq-cone-suspension).
+bu uzay $X$'in her noktasını tek bir yeni noktaya, tepe noktasına bağlar. $S X$ süspansiyonu, $X \times \{ 1 \}$'in bir noktaya ve $X \times \{ -1 \}$'in başka bir noktaya büzüldüğü $X \times [-1, 1]$ uzayıdır. Çember üzerindeki koni bir disktir ve çemberin süspansiyonu bir küredir (@exr:spq-cone-suspension).
 
 ::: figure fig:spq-wedge {fig=g1-spq-wedge width=0.95}
 (a) $S^1 \vee S^1$ kama toplamı: $x_0$ noktasında yapıştırılmış iki çember. (b) Çember üzerindeki koni: $t$ büyüdükçe her $S^1 \times \{ t \}$ çemberi küçülür ve en üstteki çember tepe noktasına büzülür.

@@ -32,7 +32,7 @@ $f \colon X \to Y$ bir dönüşüm ve $\mathcal{U}$, $X$ üzerinde bir ultrafilt
 ::: lean prop:fil-image-ultrafilter
 :::
 
-İspat @exr:fil-image-ultra alıştırmasındadır. Bölüm 9, bu olguyu bir çarpımın faktörleri üzerine izdüşümleriyle birlikte kullanır.
+İspat @exr:fil-image-ultra alıştırmasındadır. Bölüm 9, bu olguyu bir çarpımın çarpanları üzerine izdüşümleriyle birlikte kullanır.
 
 Ultrafiltrelere karşılık gelen ağların bir adı vardır.
 

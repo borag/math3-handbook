@@ -75,7 +75,7 @@ Bir metrik uzay, ancak ve ancak her Cauchy dizisi yakınsıyorsa bir düzgün uz
 :::
 
 ::: proof
-Uzay bir düzgün uzay olarak tam olsun ve $(x_n)$ bir Cauchy dizisi olsun. Dizinin kuyrukları bir filtre tabanı oluşturur ve bu bazın filtresi bir Cauchy filtresidir. Filtre bir $x$ noktasına yakınsar, bu yüzden $x$ merkezli her yuvar bir kuyruk içerir ve $x_n \to x$ olur. Tersine, her Cauchy dizisi yakınsasın ve $\mathcal{F}$ bir Cauchy filtresi olsun. $A_n \times A_n \subseteq U_{1/n}$ olan $A_n \in \mathcal{F}$ kümelerini ve $x_n \in A_1 \cap \dots \cap A_n$ noktalarını seçin. $m \ge n$ için $x_m$ ve $x_n$ noktaları $A_n$ içindedir, bu yüzden $d(x_m, x_n) < 1/n$ olur ve bir $x$ için $x_n \to x$ olur. $A_n$'nin her noktasının $x_n$'e uzaklığı $1/n$'den küçüktür, dolayısıyla $A_n \subseteq B(x, 1/n + d(x_n, x))$ olur ve bu yuvar $\mathcal{F}$'ye aittir. Yarıçapı $0$'a gider, bu yüzden $x$ merkezli her yuvar $\mathcal{F}$'ye aittir ve $\mathcal{F} \to x$ olur.
+Uzay bir düzgün uzay olarak tam olsun ve $(x_n)$ bir Cauchy dizisi olsun. Dizinin kuyrukları bir filtre tabanı oluşturur ve bu tabanın filtresi bir Cauchy filtresidir. Filtre bir $x$ noktasına yakınsar, bu yüzden $x$ merkezli her yuvar bir kuyruk içerir ve $x_n \to x$ olur. Tersine, her Cauchy dizisi yakınsasın ve $\mathcal{F}$ bir Cauchy filtresi olsun. $A_n \times A_n \subseteq U_{1/n}$ olan $A_n \in \mathcal{F}$ kümelerini ve $x_n \in A_1 \cap \dots \cap A_n$ noktalarını seçin. $m \ge n$ için $x_m$ ve $x_n$ noktaları $A_n$ içindedir, bu yüzden $d(x_m, x_n) < 1/n$ olur ve bir $x$ için $x_n \to x$ olur. $A_n$'nin her noktasının $x_n$'e uzaklığı $1/n$'den küçüktür, dolayısıyla $A_n \subseteq B(x, 1/n + d(x_n, x))$ olur ve bu yuvar $\mathcal{F}$'ye aittir. Yarıçapı $0$'a gider, bu yüzden $x$ merkezli her yuvar $\mathcal{F}$'ye aittir ve $\mathcal{F} \to x$ olur.
 :::
 
 ::: lean prop:cplt-metric-complete
@@ -84,7 +84,7 @@ Uzay bir düzgün uzay olarak tam olsun ve $(x_n)$ bir Cauchy dizisi olsun. Dizi
 Demek ki bir topolojik grubun, metrik olmadan da kendi Cauchy filtreleri ve kendi tamlığı vardır. Toplama altında $\mathbb{Q}$ grubu tam değildir ve tamlaması $\mathbb{R}$'dir. Bir düzgün uzayın topolojisi @def:ury-completely-regular içindeki ayırma özelliğine sahiptir ve ancak ve ancak dolayların kesişimi $\Delta_X$ ise bir $T_1$ topolojisidir. Tersine, her tam regüler uzayın, topolojisini veren bir düzgün yapısı vardır [@engelking1989]. @fig:cplt-classes içindeki resim üç yapı türünü gösteriyor.
 
 ::: figure fig:cplt-classes {fig=g1-cplt-classes width=0.8}
-Metriklerden topolojilere. Bir metrik bir düzgün yapı verir ve $T_1$ topolojili bir düzgün yapı tam regüler bir topoloji verir. Her ok bir şeyi unutur: $(0, 1)$ üzerinde aynı topolojiye sahip iki metrik farklı düzgün yapılar verebilir. Her tam regüler topoloji bir düzgün yapıdan gelir, ama yalnızca metriklenebilir olan bir metrikten gelir. $\{ 0, 1 \}^{\mathbb{R}}$ grubunun bir düzgün yapısı vardır ve uyumlu bir metriği yoktur.
+Metriklerden topolojilere. Bir metrik bir düzgün yapı verir ve $T_1$ topolojili bir düzgün yapı tam regüler bir topoloji verir. Her ok bir şeyi unutur: $(0, 1)$ üzerinde aynı topolojiye sahip iki metrik farklı düzgün yapılar verebilir. Her tam regüler topoloji bir düzgün yapıdan gelir, ama yalnızca metriklenebilir olanlar bir metrikten gelir. $\{ 0, 1 \}^{\mathbb{R}}$ grubunun bir düzgün yapısı vardır ve uyumlu bir metriği yoktur.
 :::
 
 ::: check chk:cplt-uniform

@@ -67,7 +67,7 @@ $\beta \mathbb{N}$ uzayının $2^{\mathfrak{c}}$ noktası vardır; burada $\math
 Üst sınır kolaydır, çünkü bir ultrafiltre $\mathcal{P}(\mathbb{N})$'nin bir alt kümesidir ve $\mathcal{P}(\mathcal{P}(\mathbb{N}))$'nin $2^{\mathfrak{c}}$ elemanı vardır. Alt sınırı ispatlamıyoruz; Engelking bir ispat verir [@engelking1989].
 
 ::: figure fig:tych-beta-n {fig=g1-tych-beta-n width=0.9}
-$\beta \mathbb{N}$ uzayı. $\iota(0), \iota(1), \dots$ noktaları bir doğru üzerinde yer alır ve yalıtılmış noktalardır; serbest ultrafiltreler sağdaki kapalı kümeyi oluşturur. $A$ çift sayılar olmak üzere $\hat{A}$ kümesi boyalıdır. Bu küme, $n$ çift olan $\iota(n)$ noktalarını ve $A$'yı içeren serbest ultrafiltreleri içerir. Tümleyeni, yani tek sayılar için olan küme de açıktır.
+$\beta \mathbb{N}$ uzayı. $\iota(0), \iota(1), \dots$ noktaları bir doğru üzerinde yer alır ve yalıtılmış noktalardır; serbest ultrafiltreler sağdaki kapalı kümeyi oluşturur. $A$ çift sayılar olmak üzere $\hat{A}$ kümesi boyalıdır. Bu küme, $n$ çift sayı olan $\iota(n)$ noktalarını ve $A$'yı içeren serbest ultrafiltreleri içerir. Tümleyeni, yani tek sayılar için olan küme de açıktır.
 :::
 
 Gerçek sayıların sınırlı bir $(x_n)$ dizisi, $\mathbb{N}$'den kompakt bir aralığa giden bir dönüşümdür. 3. madde gereğince $\beta \mathbb{N}$'ye genişler. Genişlemenin serbest bir $\mathcal{U}$ ultrafiltresindeki değeri, $(x_n)$'nin $\mathcal{U}$ boyunca bir limitidir ve her sınırlı dizi için vardır. Bu tür limitler, her sınırlı diziye, yakınsak dizilerde olağan limitle çakışan bir limit atamanın bir yolunu verir.

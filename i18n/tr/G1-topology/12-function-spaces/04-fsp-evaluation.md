@@ -62,7 +62,7 @@ $f, g \colon X \to Y$ sürekli olsun. Her $x$ için $H(x, 0) = f(x)$ ve $H(x, 1)
 ::: lean def:fsp-homotopy
 :::
 
-$H_t = H(\cdot, t)$ dönüşümleri, $t$ değeri $0$ ile $1$ arasında ilerledikçe $f$ dönüşümünü $g$ dönüşümüne dönüştürür (@fig:fsp-homotopy). Örneğin herhangi iki $f, g \colon X \to \mathbb{R}^n$ dönüşümü, $H(x, t) = (1 - t) f(x) + t g(x)$ homotopisiyle homotoptur.
+$H_t = H(\cdot, t)$ dönüşümleri, $t$ değeri $0$'dan $1$'e ilerledikçe $f$ dönüşümünü $g$ dönüşümüne dönüştürür (@fig:fsp-homotopy). Örneğin herhangi iki $f, g \colon X \to \mathbb{R}^n$ dönüşümü, $H(x, t) = (1 - t) f(x) + t g(x)$ homotopisiyle homotoptur.
 
 ::: figure fig:fsp-homotopy {fig=g1-fsp-homotopy width=0.9}
 Düzlemdeki iki ilmek arasında, kare kare çizilmiş bir homotopi: $t = 0, 1/4, 1/2, 3/4, 1$ için $H_t \colon S^1 \to \mathbb{R}^2$ dönüşümleri. $f = H_0$ ilmeği bir çemberdir ve $g = H_1$ daha küçük bir elipstir. $t \mapsto H_t$ yolu $C(S^1, \mathbb{R}^2)$ uzayında ilerler.

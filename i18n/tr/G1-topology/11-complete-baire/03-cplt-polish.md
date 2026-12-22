@@ -39,7 +39,7 @@ $x$ noktasını, kısmi bölümleri $x_0 + 1, x_1 + 1, x_2 + 1, \dots$ olan irra
 :::
 
 ::: proof
-Açılımın tekliği gereğince dönüşüm birebir örtendir. İlk kısmi bölümleri $a_1, \dots, a_k$ olan sayılar, $I(a_1, \dots, a_k)$ açık aralığının irrasyonellerini oluşturur. $k = 1$ için bu aralık $(1/(a_1 + 1), 1/a_1)$ aralığıdır ve her adımda sonraki bölümün aralığı, aynı biçimde bir alt aralıktır (@fig:cplt-continued-fraction). Yani $\Phi$ her silindiri bir açık aralığın irrasyonellerinin kümesinin üzerine gönderir ve $\Phi^{-1}$ süreklidir. Uç noktaların paydaları en az Fibonacci sayıları kadar hızlı büyüdüğünden, $k$'inci adımın aralıklarının uzunlukları en çok $2^{-(k - 1)}$ olur. Yani $x$ ve $\varepsilon > 0$ için öyle bir $k$ vardır ki $\Phi(N_{(x_0, \dots, x_k)})$, $\Phi(x)$ merkezli $\varepsilon$-aralığının içinde kalır ve $\Phi$ süreklidir.
+Açılımın tekliği gereğince dönüşüm birebir örtendir. İlk kısmi bölümleri $a_1, \dots, a_k$ olan sayılar, $I(a_1, \dots, a_k)$ açık aralığının irrasyonellerini oluşturur. $k = 1$ için bu aralık $(1/(a_1 + 1), 1/a_1)$ aralığıdır ve her adımda sonraki kısmi bölümün aralığı, aynı biçimde bir alt aralıktır (@fig:cplt-continued-fraction). Yani $\Phi$ her silindiri bir açık aralığın irrasyonellerinin kümesinin üzerine gönderir ve $\Phi^{-1}$ süreklidir. Uç noktaların paydaları en az Fibonacci sayıları kadar hızlı büyüdüğünden, $k$'inci adımın aralıklarının uzunlukları en çok $2^{-(k - 1)}$ olur. Yani $x$ ve $\varepsilon > 0$ için öyle bir $k$ vardır ki $\Phi(N_{(x_0, \dots, x_k)})$, $\Phi(x)$ merkezli $\varepsilon$-aralığının içinde kalır ve $\Phi$ süreklidir.
 :::
 
 ::: figure fig:cplt-continued-fraction {fig=g1-cplt-continued-fraction width=1.0}

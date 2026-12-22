@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:ury-metric-formula
-Uzaklıklar $d(x, A) = \max(x, 0)$ ve $d(x, B)$ için $x \le 2$ iken $2 - x$, $[2, 3]$ üzerinde $0$ ve $x \ge 3$ iken $x - 3$'tür. Böylece $(-\infty, 0]$ üzerinde $g = 0$, $[0, 2]$ üzerinde $g(x) = x/2$, $[2, 3]$ üzerinde $g = 1$ ve $x \ge 3$ için $g(x) = x/(2x - 3)$ olur. $[3, \infty)$ üzerinde fonksiyon $1$'den $\tfrac12$'ye doğru düşer ve $\tfrac12$'nin üstünde kalır. Dolayısıyla $\{ g < \tfrac14 \} = (-\infty, \tfrac12)$ ve $\{ g < \tfrac12 \} = (-\infty, 1)$. $x > 3$ için ancak ve ancak $x > \tfrac92$ ise $x/(2x - 3) < \tfrac34$ olur, dolayısıyla $\{ g < \tfrac34 \} = (-\infty, \tfrac32) \cup (\tfrac92, \infty)$.
+Uzaklıklar şöyledir: $d(x, A) = \max(x, 0)$; $d(x, B)$ ise $x \le 2$ iken $2 - x$, $[2, 3]$ üzerinde $0$ ve $x \ge 3$ iken $x - 3$'tür. Böylece $(-\infty, 0]$ üzerinde $g = 0$, $[0, 2]$ üzerinde $g(x) = x/2$, $[2, 3]$ üzerinde $g = 1$ ve $x \ge 3$ için $g(x) = x/(2x - 3)$ olur. $[3, \infty)$ üzerinde fonksiyon $1$'den $\tfrac12$'ye doğru düşer ve $\tfrac12$'nin üstünde kalır. Dolayısıyla $\{ g < \tfrac14 \} = (-\infty, \tfrac12)$ ve $\{ g < \tfrac12 \} = (-\infty, 1)$. $x > 3$ için ancak ve ancak $x > \tfrac92$ ise $x/(2x - 3) < \tfrac34$ olur, dolayısıyla $\{ g < \tfrac34 \} = (-\infty, \tfrac32) \cup (\tfrac92, \infty)$.
 :::
 
 ::: solution exr:ury-partition-03
@@ -81,7 +81,7 @@ Sorgenfrey doğrusu regüler olduğu için bir $T_1$ uzayıdır. $F$ kapalı ve 
 :::
 
 ::: solution exr:ury-lean
-Urysohn fonksiyonunun $(-\infty, \tfrac12)$ ve $(\tfrac12, \infty)$ kümelerindeki ters görüntüleri açık kümelerdir.
+$(-\infty, \tfrac12)$ ve $(\tfrac12, \infty)$ kümelerinin Urysohn fonksiyonu altındaki ters görüntüleri, aranan açık kümelerdir.
 
 ```lean
 example {X : Type*} [TopologicalSpace X] [NormalSpace X] {s t : Set X}
@@ -109,13 +109,13 @@ example {X : Type*} [TopologicalSpace X] [NormalSpace X] {s t : Set X}
 ::: solution exr:ury-manifold-proof
 1. $U_i$ üzerinde $g_i = \varphi_i h_i$ ve $X \setminus \operatorname{supp} \varphi_i$ üzerinde $g_i = 0$ olsun. Kesişimde $\varphi_i = 0$ olduğundan iki kural uyuşur. İki küme açıktır ve $\operatorname{supp} \varphi_i \subseteq U_i$ olduğundan $X$'i örter. Her kural kendi kümesi üzerinde süreklidir, dolayısıyla $g_i$, @thm:tmap-pasting gereğince süreklidir.
 2. $F(x) = F(y)$ olsun. $\sum_i \varphi_i(x) = 1$ olduğundan bir $\varphi_i(x) > 0$ vardır ve o zaman $\varphi_i(y) = \varphi_i(x) > 0$. Dolayısıyla $x$ ve $y$, $\operatorname{supp} \varphi_i \subseteq U_i$ içinde yer alır ve $\varphi_i(x) h_i(x) = \varphi_i(y) h_i(y)$ eşitliği $h_i(x) = h_i(y)$ verir. $h_i$ haritası birebirdir, dolayısıyla $x = y$.
-3. $F$ dönüşümü, kompakt $X$ uzayından görüntüsüne, yani bir Hausdorff uzayına giden sürekli bir birebir örten dönüşümdür. @thm:tcpt-homeomorphism gereğince görüntüsüne bir homeomorfizmadır, dolayısıyla bir gömmedir.
+3. $F$ dönüşümü, kompakt $X$ uzayından görüntüsüne, yani bir Hausdorff uzayına giden sürekli bir birebir örten dönüşümdür. @thm:tcpt-homeomorphism gereğince görüntüsü üzerine bir homeomorfizmadır, dolayısıyla bir gömmedir.
 :::
 
 ::: solution exr:ury-cube-proof
 1. $[0, 1]$ aralığı bir metrik uzaydır, dolayısıyla @thm:sax-metric-normal gereğince normaldir ve @prop:ury-hierarchy gereğince tam regülerdir. $[0, 1]^J$ çarpımı ve her alt uzayı, önermenin 3. maddesi gereğince tam regülerdir. Bunlardan birine homeomorf olan bir uzay da tam regülerdir.
 2. $x \ne y$ olsun. $\{ y \}$ kümesi kapalıdır, dolayısıyla $f(x) = 0$ ve $f(y) = 1$ olan bir $f \in J$ vardır. O zaman $e(x)$ ve $e(y)$, $f$ koordinatında farklıdır.
-3. $p_f(e(y)) = f(y) < 1$ olan bir $y \in X$ alın. $U$ dışında $f = 1$ olduğundan $y \in U$. Dolayısıyla $e(U)$, $e(X) \cap p_f^{-1}([0, 1))$ kümesini içerir; bu küme $e(X)$ içinde açıktır ve $e(x)$'i içerir. Böylece $e(U)$, $e(X)$ içinde açıktır. $e$ dönüşümü sürekli, birebir ve görüntüsüne açıktır, dolayısıyla bir gömmedir.
+3. $p_f(e(y)) = f(y) < 1$ olan bir $y \in X$ alın. $U$ dışında $f = 1$ olduğundan $y \in U$. Dolayısıyla $e(U)$, $e(X) \cap p_f^{-1}([0, 1))$ kümesini içerir; bu küme $e(X)$ içinde açıktır ve $e(x)$'i içerir. Böylece $e(U)$, $e(X)$ içinde açıktır. $e$ dönüşümü sürekli, birebir ve görüntüsü üzerine açıktır, dolayısıyla bir gömmedir.
 :::
 
 ::: solution exr:ury-moore-cr
@@ -123,7 +123,7 @@ Moore düzlemi regüler olduğu için bir $T_1$ uzayıdır. $D$ diski, $(u - a)^
 
 Fonksiyon $v > 0$ olan noktalarda süreklidir; orada $q$ süreklidir ve topoloji olağandır. $p$'de: $p$ noktasındaki $\delta$ yarıçaplı taban kümesi $(u - a)^2 + v^2 < 2 \delta v$ koşulunu sağlayan kümedir ve orada $q < \delta/\varepsilon$. Dolayısıyla orada $f < \delta/\varepsilon$ ve $f$, $p$'de süreklidir. Eksenin başka bir $(b, 0)$ noktasında $\delta = |b - a|/2$ alın. $(b, 0)$ noktasındaki $\delta$ yarıçaplı taban kümesinde $|u - a| > \delta$ ve $v < 2\delta$ olduğundan $q > \delta^2/(4 \varepsilon \delta) = \delta/(4\varepsilon)$. Yarıçapı $\eta \le \delta$ olacak şekilde küçültün: o zaman $v < 2\eta$ ve $q > \delta^2/(4 \varepsilon \eta)$ olur, bu da $\eta \le \delta^2/(4\varepsilon)$ iken en az $1$'dir. Dolayısıyla $(b, 0)$ yakınında $f = 1$.
 
-Böylece $p \notin F$ olan her kapalı $F$ için $\{ p \} \cup D$ taban kümesi $F$'yi içermez ve $f$, $p$'de $0$, $F$ üzerinde $1$'dir. Eksenin üstündeki bir $x$ noktası ve $x \notin F$ olan kapalı bir $F$ için, eksenin üstünde kalan ve $F$'yi içermeyen bir $B(x, s)$ diski alın ve $f(y) = \min(1, |y - x|/s)$ alın. Bu fonksiyon, kapalı yarı düzlemin olağan topolojisi için süreklidir, dolayısıyla daha ince olan Moore topolojisi için de süreklidir ve $F$ üzerinde $1$'dir.
+Böylece $p \notin F$ olan her kapalı $F$ için $\{ p \} \cup D$ taban kümesi $F$ ile kesişmez ve $f$, $p$'de $0$, $F$ üzerinde $1$'dir. Eksenin üstündeki bir $x$ noktası ve $x \notin F$ olan kapalı bir $F$ için, eksenin üstünde kalan ve $F$ ile kesişmeyen bir $B(x, s)$ diski alın ve $f(y) = \min(1, |y - x|/s)$ alın. Bu fonksiyon, kapalı yarı düzlemin olağan topolojisi için süreklidir, dolayısıyla daha ince olan Moore topolojisi için de süreklidir ve $F$ üzerinde $1$'dir.
 :::
 
 ::: solution exr:ury-urysohn-paper

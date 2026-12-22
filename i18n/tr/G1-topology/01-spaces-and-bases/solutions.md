@@ -79,7 +79,7 @@ Kapalı kümeler $\mathbb{Z}$ ve sonlu kümelerdir, boş olmayan her açık küm
 
 ::: solution exr:tsp-product-order
 1. $X$ ve $Y$ kümeleri taban kümelerinin birleşimleridir, bu yüzden çarpımlar $X \times Y$'yi örter. $(x, y) \in (B_1 \times C_1) \cap (B_2 \times C_2)$ ise $B_1 \cap B_2$ içinde $x$'i içeren bir $B_3$ ve $C_1 \cap C_2$ içinde $y$'yi içeren bir $C_3$ seçin. O zaman $(x, y) \in B_3 \times C_3 \subseteq (B_1 \times C_1) \cap (B_2 \times C_2)$ olur.
-2. Çarpımlar $(a, b) \times (c, d)$ açık kutularıdır. Bir noktanın çevresindeki her daire o noktanın çevresinde bir kutu içerir ve her kutu bir daire içerir. @prop:tsp-finer-bases gereğince iki taban aynı topolojiyi verir.
+2. Çarpımlar $(a, b) \times (c, d)$ açık kutularıdır. Bir noktanın çevresindeki her disk o noktanın çevresinde bir kutu içerir ve her kutu bir disk içerir. @prop:tsp-finer-bases gereğince iki taban aynı topolojiyi verir.
 :::
 
 ::: solution exr:tsp-sorgenfrey

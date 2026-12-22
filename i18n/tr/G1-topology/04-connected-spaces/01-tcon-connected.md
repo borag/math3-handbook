@@ -38,7 +38,7 @@ $(U, V)$ bir ayrışım ise $U$ açıktır ve $V$'nin tümleyeni olarak kapalıd
 
 Hem açık hem kapalı olan bir kümeye açık-kapalı küme deriz. Bazı örnekler:
 
-- Aşikâr bir uzay bağlantılıdır, çünkü tek açık kümeleri $\varnothing$ ve $X$'tir. Açık kümeleri $\varnothing$, $\{ 1 \}$ ve $\{ 0, 1 \}$ olan $\{ 0, 1 \}$ Sierpiński uzayı da bağlantılıdır, çünkü $\{ 1 \}$ kapalı değildir.
+- Aşikâr topolojili bir uzay bağlantılıdır, çünkü tek açık kümeleri $\varnothing$ ve $X$'tir. Açık kümeleri $\varnothing$, $\{ 1 \}$ ve $\{ 0, 1 \}$ olan $\{ 0, 1 \}$ Sierpiński uzayı da bağlantılıdır, çünkü $\{ 1 \}$ kapalı değildir.
 - İki ya da daha fazla noktalı bir ayrık uzay bağlantılı değildir, çünkü her nokta açık-kapalıdır.
 - Sorgenfrey doğrusu bağlantılı değildir: $[0, \infty)$ kümesi $[a, b)$ biçimindeki taban kümelerinin birleşimidir ve tümleyeni $(-\infty, 0)$ da öyledir.
 - Olağan topolojisiyle $\mathbb{R}$'nin bir alt kümesi ancak ve ancak bir aralıksa bağlantılıdır (@thm:mcon-intervals).

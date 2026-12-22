@@ -18,7 +18,7 @@ $x \in U \subseteq N$ koşulunu sağlayan bir $U$ açık kümesi varsa, bir $N \
 @fig:tsp-neighbourhoods içindeki resimde olduğu gibi, bir komşuluğun açık olması gerekmez. Bir metrik uzayda $N$, ancak ve ancak bir $B(x, r)$ yuvarını içeriyorsa $x$ noktasının komşuluğudur.
 
 ::: figure fig:tsp-neighbourhoods {fig=g1-tsp-neighbourhoods width=0.9}
-Solda: $x \in U \subseteq N$ koşulunu sağlayan bir $U$ açık kümesi var, dolayısıyla $N$, $x$ noktasının komşuluğudur. Sağda: kapalı kare $S$, kenarındaki bir $x$ noktasının komşuluğu değildir, çünkü $x$ merkezli her daire $S$'nin dışına taşar.
+Solda: $x \in U \subseteq N$ koşulunu sağlayan bir $U$ açık kümesi var, dolayısıyla $N$, $x$ noktasının komşuluğudur. Sağda: kapalı kare $S$, kenarındaki bir $x$ noktasının komşuluğu değildir, çünkü $x$ merkezli her disk $S$'nin dışına taşar.
 :::
 
 Bir $U$ kümesi, ancak ve ancak kendi noktalarının her birinin komşuluğuysa açıktır. $U$ açıksa $U$'nun kendisini alın. Tersine, her $x \in U$ için $x \in U_x \subseteq U$ koşulunu sağlayan bir $U_x$ açık kümesi seçin. O zaman $U$, $U_x$ kümelerinin birleşimidir, dolayısıyla açıktır.

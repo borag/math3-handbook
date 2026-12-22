@@ -113,7 +113,7 @@ Son iki satır şunu yazdırır:
 
 ::: solution exr:cplt-nn-sigma-compact
 1. $K$ kompakt olsun. $\mathcal{N}$ bir Hausdorff uzayı olduğundan $K$ kapalıdır. $n$ koordinatına izdüşüm süreklidir, bu yüzden $K$'yı ayrık $\mathbb{N}$ uzayının kompakt, yani sonlu bir alt kümesine gönderir. Bu kümenin en büyük elemanı $b_n$ olsun. Tersine, $K$ kapalı ve $b$ ile sınırlıysa $K$, @thm:tych-tychonoff gereğince kompakt olan $\prod_n \{ 0, \dots, b_n \}$ kümesinin kapalı bir alt kümesidir. Dolayısıyla $K$ kompakttır.
-2. Boş olmayan bir açık küme, uzunluğu $k$ olan bir $s$ için bir $N_s$ silindirini içerir ve $k$ koordinatı $N_s$ üzerinde sınırlı değildir. Yani kompakt bir kümenin içi boştur ve kapalı olduğundan hiçbir yerde yoğun değildir. $\mathcal{N} = \bigcup_n K_n$ ve her $K_n$ kompakt ise $\mathcal{N} \setminus K_n$ kümeleri yoğun ve açıktır, kesişimleri boştur ve bu @cor:cplt-baire ile çelişir.
+2. Boş olmayan bir açık küme, uzunluğu $k$ olan bir $s$ için bir $N_s$ silindirini içerir ve $k$ koordinatı $N_s$ üzerinde sınırlı değildir. Yani kompakt bir kümenin içi boştur ve kapalı olduğundan hiçbir yerde yoğun olmayan bir kümedir. $\mathcal{N} = \bigcup_n K_n$ ve her $K_n$ kompakt ise $\mathcal{N} \setminus K_n$ kümeleri yoğun ve açıktır, kesişimleri boştur ve bu @cor:cplt-baire ile çelişir.
 :::
 
 ::: solution exr:cplt-irrationals-nn

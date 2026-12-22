@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:metz-urysohn
 1. @lem:metz-embedding içinde $F$'nin birebir olması: $X \setminus \{ y \}$ kümesi açık olmalıdır.
-2. Orijin merkezli $1$ yarıçaplı $B$ ve $2$ yarıçaplı $B'$ daireleri iyi bir ikili oluşturur. $g(x) = \min(1, \max(0, 2 - |x|))$ fonksiyonu $\overline{B}$ üzerinde $1$, $B'$ dışında $0$'dır ve iki çember arasında doğrusal olarak azalır.
+2. Orijin merkezli $1$ yarıçaplı $B$ ve $2$ yarıçaplı $B'$ diskleri iyi bir ikili oluşturur. $g(x) = \min(1, \max(0, 2 - |x|))$ fonksiyonu $\overline{B}$ üzerinde $1$, $B'$ dışında $0$'dır ve iki çember arasında doğrusal olarak azalır.
 3. Sorgenfrey doğrusu ikinci sayılabilir değildir (@prop:sax-sorgenfrey). Metrik uzaylar dışında sayılabilir yoğun bir küme sayılabilir bir taban vermez.
 :::
 
@@ -28,8 +28,8 @@ reviewed_by: ""
 
 ::: answer chk:metz-paracompact
 1. $\mathbb{R}$ içinde değil: $0$'ın her komşuluğu bütün aralıklarla kesişir. $\mathbb{R} \setminus \{ 0 \}$ içinde kümeler $(-1/n, 1/n) \setminus \{ 0 \}$'dır ve $x$'in $|x|/2$ yarıçaplı komşuluğu $n$ için olan kümeyle yalnızca $1/n > |x|/2$ iken kesişir. Dolayısıyla aile orada yerel sonludur.
-2. Evet. Bir noktayı merkez alan $1$ yarıçaplı daire yalnızca merkezleri $2$'den küçük uzaklıkta olan dairelerle kesişir ve $\mathbb{Z}^2$ içinde böyle sonlu sayıda merkez vardır.
-3. (b) kısmı, $\beta \ne \gamma$ olan iki indis için, bir indisin merkezinin öbürünün kümesi dışında kalmasını ister. Sıralamayla, sonraki $\gamma$ indisinin $c'$ merkezi $U_\beta$ içinde değildir, çünkü $\gamma$ onun en küçük indisidir.
+2. Evet. Bir noktayı merkez alan $1$ yarıçaplı disk yalnızca merkezleri $2$'den küçük uzaklıkta olan disklerle kesişir ve $\mathbb{Z}^2$ içinde böyle sonlu sayıda merkez vardır.
+3. (b) maddesi, $\beta \ne \gamma$ olan iki indis için, bir indisin merkezinin öbürünün kümesi dışında kalmasını ister. Sıralamayla, sonraki $\gamma$ indisinin $c'$ merkezi $U_\beta$ içinde değildir, çünkü $\gamma$ onun en küçük indisidir.
 :::
 
 ::: answer chk:metz-nagata-smirnov
@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:metz-which
-1. Metriklenebilir değil: $\mathbb{R}$ üzerindeki sonlu tümleyenler topolojisinde boş olmayan iki açık küme kesişir, bu yüzden uzay Hausdorff değildir.
+1. Metriklenebilir değil: $\mathbb{R}$ üzerindeki sonlu tümleyenler topolojisinde boş olmayan herhangi iki açık küme kesişir, bu yüzden uzay Hausdorff değildir.
 2. Metriklenebilir, ayrık metrikle.
 3. Metriklenebilir, $\mathbb{R}$'nin alt uzayı olarak (@ex:metz-first).
 4. Metriklenebilir değil: $\omega_1$ noktasında birinci sayılabilir değildir (@ex:metz-not-metrizable).
@@ -123,7 +123,7 @@ $K_0 = K_{-1} = \emptyset$ alın. $\mathcal{U}$ bir açık örtü olsun. $n \ge 
 :::
 
 ::: solution exr:metz-long-line
-$L_\alpha$ kümesi $(\alpha + 1, 0)$ noktasının altındaki açık ışındır, bu yüzden $L$ içinde açıktır ve alt uzay topolojisi sıralama topolojisidir. En küçük elemanı $(0, 0)$'dır. En büyük elemanı yoktur ve yoğundur: $(\beta, s)$ noktasının üstünde $(\beta, (1 + s)/2)$ vardır ve $(\beta, s) < (\gamma, t)$ arasında, $\beta = \gamma$ ise $s$ ile $t$'nin orta noktası, $\beta < \gamma$ ise $(\beta, (1 + s)/2)$ vardır. $\beta \le \alpha$ ve $q$ rasyonel olan $(\beta, q)$ noktalarının $D$ kümesi, $\alpha + 1$ sayılabilir olduğu için sayılabilirdir ve aynı argüman her iki nokta arasına $D$'den bir nokta koyar. En küçük üst sınırlar vardır: üst sınırı olan boş olmayan bir $A$ kümesi için, $\gamma$ sayısını $A$'nın noktalarının birinci koordinatlarının supremumu alın. $A$'nın hiçbir noktasının birinci koordinatı $\gamma$ değilse en küçük üst sınır $(\gamma, 0)$'dır. Bazılarının birinci koordinatı $\gamma$ ise en küçük üst sınır, $s$ onların ikinci koordinatlarının supremumu olmak üzere $(\gamma, s)$'dir ya da bu supremum $1$ ise $(\gamma + 1, 0)$'dır; $A$'nın üst sınırı bu durumda $\gamma + 1 \le \alpha$ olmasını sağlar.
+$L_\alpha$ kümesi $(\alpha + 1, 0)$ noktasının altındaki açık ışındır, bu yüzden $L$ içinde açıktır ve alt uzay topolojisi sıralama topolojisidir. En küçük elemanı $(0, 0)$'dır. En büyük elemanı yoktur ve yoğundur: $(\beta, s)$ noktasının üstünde $(\beta, (1 + s)/2)$ vardır ve $(\beta, s) < (\gamma, t)$ arasında, $\beta = \gamma$ ise $s$ ile $t$'nin orta noktası, $\beta < \gamma$ ise $(\beta, (1 + s)/2)$ vardır. $\beta \le \alpha$ ve $q$ rasyonel olan $(\beta, q)$ noktalarının $D$ kümesi, $\alpha + 1$ sayılabilir olduğu için sayılabilirdir ve aynı argüman herhangi iki nokta arasına $D$'den bir nokta koyar. En küçük üst sınırlar vardır: üst sınırı olan boş olmayan bir $A$ kümesi için, $\gamma$ sayısını $A$'nın noktalarının birinci koordinatlarının supremumu alın. $A$'nın hiçbir noktasının birinci koordinatı $\gamma$ değilse en küçük üst sınır $(\gamma, 0)$'dır. Bazılarının birinci koordinatı $\gamma$ ise en küçük üst sınır, $s$ onların ikinci koordinatlarının supremumu olmak üzere $(\gamma, s)$'dir ya da bu supremum $1$ ise $(\gamma + 1, 0)$'dır; $A$'nın üst sınırı bu durumda $\gamma + 1 \le \alpha$ olmasını sağlar.
 
 $D \setminus \{ (0, 0) \}$ kümesi uç noktaları olmayan sayılabilir yoğun bir sıralamadır ve $\mathbb{Q} \cap (0, 1)$ de öyledir. @thm:dfn-cantor gereğince aralarında bir sıra izomorfizması vardır ve bunu $(0, 0) \mapsto 0$ ile genişleterek $\varphi \colon D \to \mathbb{Q} \cap [0, 1)$ elde ederiz. $\Phi(p) = \sup \{ \varphi(d) : d \in D, d \le p \}$ alın. $D$ ve $\mathbb{Q}$'nun yoğunluğu ve iki taraftaki en küçük üst sınırlar, $\Phi$'yi $L_\alpha$'dan $[0, 1)$ üzerine bir sıra izomorfizması yapar. Bir sıra izomorfizması açık aralıkları açık aralıklara gönderir, dolayısıyla sıralama topolojilerinin bir homeomorfizmasıdır. $L$'nin her $(\beta, s)$ noktası $L_\beta$ içindedir, bu yüzden $L$ yerel metriklenebilirdir.
 :::
@@ -133,11 +133,11 @@ Urysohn uzayın normal olduğunu ve sayılabilir bir tabanı bulunduğunu varsay
 :::
 
 ::: solution exr:metz-rudin-paper
-$n$ sabit olsun ve $\beta \ne \gamma$ alın. @thm:metz-stone ispatının (b) kısmı, $V_{\beta, n}$ kümesinin her noktasının $V_{\gamma, n}$ kümesinin her noktasına $2^{-n}$'den büyük uzaklıkta olduğunu gösterir. $B(x, 2^{-n-1})$ yuvarının iki noktasının uzaklığı $2^{-n}$'den küçüktür, bu yüzden bu yuvar en çok bir $V_{\alpha, n}$ kümesiyle kesişir. Dolayısıyla $\{ V_{\alpha, n} \}_\alpha$ ailesi ayrıktır. Her $m \ge 1$ için kurulumu $1/m$ yarıçaplı yuvarların örtüsüne uygulayın. Bu, $n \ge 1$ için $\{ V^{(m)}_{\alpha, n} \}_\alpha$ ayrık ailelerinin birleşimi olan bir inceltme verir. @prop:metz-metric-basis ispatı yalnızca $m$ için inceltmenin $X$'i örttüğünü ve kümelerinin $1/m$ yarıçaplı yuvarların içinde kaldığını kullanır. Böylece $V^{(m)}_{\alpha, n}$ kümeleri bir taban oluşturur ve bu taban, $m$ ve $n$ ile indislenen sayılabilir çoklukta ayrık ailenin birleşimidir.
+$n$ sabit olsun ve $\beta \ne \gamma$ alın. @thm:metz-stone ispatının (b) maddesi, $V_{\beta, n}$ kümesinin her noktasının $V_{\gamma, n}$ kümesinin her noktasına $2^{-n}$'den büyük uzaklıkta olduğunu gösterir. $B(x, 2^{-n-1})$ yuvarının iki noktasının uzaklığı $2^{-n}$'den küçüktür, bu yüzden bu yuvar en çok bir $V_{\alpha, n}$ kümesiyle kesişir. Dolayısıyla $\{ V_{\alpha, n} \}_\alpha$ ailesi ayrıktır. Her $m \ge 1$ için kurulumu $1/m$ yarıçaplı yuvarların örtüsüne uygulayın. Bu, $n \ge 1$ için $\{ V^{(m)}_{\alpha, n} \}_\alpha$ ayrık ailelerinin birleşimi olan bir inceltme verir. @prop:metz-metric-basis ispatı yalnızca $m$ için inceltmenin $X$'i örttüğünü ve kümelerinin $1/m$ yarıçaplı yuvarların içinde kaldığını kullanır. Böylece $V^{(m)}_{\alpha, n}$ kümeleri bir taban oluşturur ve bu taban, $m$ ve $n$ ile indislenen sayılabilir çoklukta ayrık ailenin birleşimidir.
 :::
 
 ::: solution exr:metz-bing-paper
-$(F_s)_{s \in S}$, bir metrik uzayda kapalı kümelerin ayrık bir ailesi olsun. Ayrık bir aile yerel sonludur, bu yüzden her $s$ için $t \ne s$ olan $F_t$ kümelerinin birleşimi $G_s$, @lem:metz-closure-union gereğince kapalıdır. Ayrıca $F_s \cap G_s = \emptyset$ olur, çünkü $F_s$'nin bir noktası bir $F_t$ içinde de olsaydı, yalnızca bir kümeyle kesişen bir komşuluğu olmazdı. $x \in F_s$ için $r(x) = d(x, G_s)/3 > 0$ alın, ya da $G_s$ boşsa $r(x) = 1$ alın ve $U_s$ kümesini $x \in F_s$ için $B(x, r(x))$ yuvarlarının birleşimi alın. $s \ne t$ için $y \in U_s \cap U_t$ olduğunu varsayın. O zaman bir $x \in F_s$ için $y \in B(x, r(x))$ ve bir $x' \in F_t$ için $y \in B(x', r(x'))$ olur; $r(x) \ge r(x')$ olsun. O zaman $d(x, x') < 2 r(x)$ olur. Ama $x' \in G_s$ olduğu için $d(x, x') \ge 3 r(x)$ olur ve bu yanlıştır. Dolayısıyla $U_s$ kümeleri ayrıktır.
+$(F_s)_{s \in S}$, bir metrik uzayda kapalı kümelerin ayrık bir ailesi olsun. Ayrık bir aile yerel sonludur, bu yüzden her $s$ için $t \ne s$ olan $F_t$ kümelerinin birleşimi $G_s$, @lem:metz-closure-union gereğince kapalıdır. Ayrıca $F_s \cap G_s = \emptyset$ olur, çünkü $F_s$'nin bir noktası bir $F_t$ içinde de olsaydı, yalnızca bir kümeyle kesişen bir komşuluğu olmazdı. $x \in F_s$ için $r(x) = d(x, G_s)/3 > 0$ alın, ya da $G_s$ boşsa $r(x) = 1$ alın ve $U_s$ kümesini $x \in F_s$ için $B(x, r(x))$ yuvarlarının birleşimi alın. $s \ne t$ için $y \in U_s \cap U_t$ olduğunu varsayın. O zaman bir $x \in F_s$ için $y \in B(x, r(x))$ ve bir $x' \in F_t$ için $y \in B(x', r(x'))$ olur; $r(x) \ge r(x')$ olsun. O zaman $d(x, x') < 2 r(x)$ olur. Ama $x' \in G_s$ olduğu için $d(x, x') \ge 3 r(x)$ olur ve bu yanlıştır. Dolayısıyla $U_s$ kümeleri birbiriyle kesişmez.
 
 Normallik için $F$ ve $G$ ayrık kapalı kümeler olsun. $\{ F, G \}$ ailesi ayrıktır: $F \cup G$ dışındaki bir noktanın $X \setminus (F \cup G)$ komşuluğu, $F$'nin bir noktasının $X \setminus G$ komşuluğu ve $G$'nin bir noktasının $X \setminus F$ komşuluğu vardır. Bu yüzden $F$'yi ve $G$'yi içeren ayrık açık kümeler vardır.
 :::

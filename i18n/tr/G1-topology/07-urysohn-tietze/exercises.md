@@ -15,7 +15,7 @@ $X = [0, 3]$ olsun ve açık örtü $U_1 = [0, 2)$ ile $U_2 = (1, 3]$ olsun. Bu 
 :::
 
 ::: exercise exr:ury-supports {level=1}
-$\mathbb{R} \to \mathbb{R}$ biçimindeki her fonksiyonun desteğini bulun.
+$\mathbb{R} \to \mathbb{R}$ biçimindeki şu fonksiyonların her birinin desteğini bulun.
 
 1. $f(x) = \max(0, 1 - |x|)$.
 2. $x \ne 0$ için $f(x) = x \sin(1/x)$ ve $f(0) = 0$.
@@ -76,7 +76,7 @@ Lean'de Mathlib ile, normal bir uzayın iki ayrık kapalı kümesinin ayrık aç
 ::: exercise exr:ury-moore-cr {level=3}
 Moore düzleminin tam regüler olduğunu gösterin. Eksenin bir $p = (a, 0)$ noktası ve $D$, merkezi $(a, \varepsilon)$ ve yarıçapı $\varepsilon$ olan açık disk olmak üzere $\{ p \} \cup D$ taban kümesi için $f(p) = 0$ alın. Düzlemde eksenin üstünde kalan diğer noktalarda şunu alın:
 $$ f(u, v) = \min \Big( 1, \frac{(u - a)^2 + v^2}{2 \varepsilon v} \Big) $$
-alın ve eksenin diğer noktalarında $f = 1$ alın. $f$'nin sürekli olduğunu ve $f < 1$ koşulunun tam olarak $\{ p \} \cup D$ üzerinde sağlandığını gösterin. Eksenin üstündeki noktaları da ele alın.
+Eksenin diğer noktalarında $f = 1$ alın. $f$'nin sürekli olduğunu ve $f < 1$ koşulunun tam olarak $\{ p \} \cup D$ üzerinde sağlandığını gösterin. Eksenin üstündeki noktaları da ele alın.
 :::
 
 ::: exercise exr:ury-urysohn-paper {level=4 source=urysohn1925}

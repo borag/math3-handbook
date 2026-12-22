@@ -19,6 +19,6 @@ reviewed_by: ""
 | --- | --- | --- |
 | $C(X, Y)$ | X'ten Y'ye sürekli dönüşümlerin kompakt-açık topolojili uzayı | @sec:fsp-compact-open |
 | $V(K, U)$ | f(K) kümesi U içinde olan sürekli f dönüşümlerinin kümesi, kompakt-açık topolojinin bir alt taban kümesi | @sec:fsp-compact-open |
-| $B_K(f, \varepsilon)$ | K üzerinde d(f, g) değerlerinin supremumu ε'dan küçük olan g dönüşümleri, kompakt yakınsama topolojisinin bir taban kümesi | @sec:fsp-uniform |
+| $B_K(f, \varepsilon)$ | K üzerinde d(f, g) değerlerinin supremumu ε'dan küçük olan g dönüşümleri, kompakt yakınsama topolojisinin bir temel kümesi | @sec:fsp-uniform |
 | $\operatorname{ev}$ | değerlendirme dönüşümü, ev(f, x) = f(x) | @sec:fsp-evaluation |
 | $\hat{f}$ | x'i, y'yi f(x, y)'ye götüren dönüşüme gönderen üstel yasa dönüşümü | @sec:fsp-evaluation |

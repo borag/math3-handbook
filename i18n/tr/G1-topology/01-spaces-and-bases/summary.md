@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- $X$ üzerindeki bir topoloji, $\varnothing$ ile $X$'i içeren ve birleşimler ile sonlu kesişimler altında kapalı olan bir küme ailesidir; bu ailenin kümelerine açık küme denir (@def:tsp-topology). Bir metrik uzayın açık kümeleri bir topoloji oluşturur. Ayrık, aşikâr, sonlu tümleyenler ve sayılabilir tümleyenler topolojileri ile Sierpiński uzayı başka örneklerdir ve bunların çoğu hiçbir metrikten gelmez.
+- $X$ üzerindeki bir topoloji, $\varnothing$ ile $X$'i içeren ve birleşimler ile sonlu kesişimler altında kapalı olan bir küme ailesidir; bu ailenin kümelerine açık küme denir (@def:tsp-topology). Bir metrik uzayın açık kümeleri bir topoloji oluşturur. Ayrık, aşikâr, sonlu tümleyenler ve sayılabilir tümleyenler topolojileri ile Sierpiński uzayı başka örneklerdir ve bunların birçoğu hiçbir metrikten gelmez.
 - Tümleyeni açık olan küme kapalıdır. Kapanış, bir kümeyi içeren en küçük kapalı kümedir; iç, kümenin içinde kalan en büyük açık kümedir; sınır da bu ikisinin farkıdır. Bir nokta, ancak ve ancak onu içeren her açık küme kümeyle kesişiyorsa kapanıştadır (@prop:tsp-closure-limit-points).
 - Kapanış bir Kuratowski kapanış operatörüdür ve böyle her operatör tek bir topolojiden gelir (@thm:tsp-closure-axioms). Kapanış ve tümleyen, bir kümeden en çok 14 küme verir (@thm:tsp-fourteen).
 - Bir küme, ancak ve ancak her noktasının bir komşuluğuysa açıktır. Dizilerin limitleri tek olmak zorunda değildir ve sayılabilir tümleyenler topolojisinde diziler kapanışı bulamaz (@prop:tsp-cocountable-sequences).

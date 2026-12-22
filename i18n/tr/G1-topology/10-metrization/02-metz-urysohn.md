@@ -60,6 +60,6 @@ Demek ki regüler uzaylar arasında ikinci sayılabilir olanlar tam olarak ayrı
 
 ::: check chk:metz-urysohn
 1. @thm:metz-urysohn teoreminin ispatının hangi adımı $T_1$ koşulunu kullanır?
-2. $\mathbb{R}^2$ düzleminin, merkezleri ve yarıçapları rasyonel olan açık dairelerden oluşan sayılabilir bir tabanı vardır. İyi bir ikili söyleyin ve onun Urysohn fonksiyonunun taslağını çizin.
+2. $\mathbb{R}^2$ düzleminin, merkezleri ve yarıçapları rasyonel olan açık disklerden oluşan sayılabilir bir tabanı vardır. İyi bir ikili söyleyin ve onun Urysohn fonksiyonunun taslağını çizin.
 3. Sorgenfrey doğrusu regülerdir ve sayılabilir bir yoğun kümesi vardır. Teorem neden uygulanamaz?
 :::

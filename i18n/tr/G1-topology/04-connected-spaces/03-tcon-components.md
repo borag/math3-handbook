@@ -18,7 +18,7 @@ $X$ bir topolojik uzay ve $x \in X$ olsun. $X$'in $x$'i içeren bütün bağlant
 ::: proposition prop:tcon-components-partition (Bileşenler)
 $X$ bir topolojik uzay olsun.
 
-1. Her $C(x)$ bileşeni bağlantılı ve kapalıdır; $x$'i içeren $X$'in en büyük bağlantılı alt kümesidir.
+1. Her $C(x)$ bileşeni bağlantılı ve kapalıdır; $X$'in $x$'i içeren en büyük bağlantılı alt kümesidir.
 2. İki bileşen ya eşittir ya da ayrıktır, yani bileşenler $X$'i bölüntüler.
 3. $X$'in sonlu sayıda bileşeni varsa bunların her biri açıktır.
 :::
@@ -52,9 +52,9 @@ $X$ bir topolojik uzay olsun.
 ::: proof
 Madde 1 ve 2, @exr:tcon-quasi-proof alıştırmasıdır. Madde 3 için her $S_n$ doğru parçası $X$'te kapalıdır. Başka hiçbir doğru parçasıyla kesişmeyen düşey bir şeridin izi olduğu için aynı zamanda açıktır. Böylece her $n$ için $X \setminus S_n$, $p$'yi içeren açık-kapalı bir kümedir ve $Q(p) \subseteq \{ p, q \}$ olur.
 
-$W$, $p$'yi içeren açık-kapalı bir küme olsun. $W$ açık olduğu için $p$ merkezli bir dairedeki $X$ noktalarını içerir, dolayısıyla yeterince büyük her $n$ için $S_n$ ile kesişir. $W \cap S_n$ kümesi bağlantılı $S_n$ içinde açık-kapalıdır, yani $S_n$'ye eşittir. Böylece $W$, yeterince büyük her $n$ için $(1/n, 1)$ noktalarını ve $W$ kapalı olduğu için bunların limiti olan $q$'yu içerir. Demek ki $Q(p) = \{ p, q \}$.
+$W$, $p$'yi içeren açık-kapalı bir küme olsun. $W$ açık olduğu için $p$ merkezli bir diskteki $X$ noktalarını içerir, dolayısıyla yeterince büyük her $n$ için $S_n$ ile kesişir. $W \cap S_n$ kümesi bağlantılı $S_n$ içinde açık-kapalıdır, yani $S_n$'ye eşittir. Böylece $W$, yeterince büyük her $n$ için $(1/n, 1)$ noktalarını ve $W$ kapalı olduğu için bunların limiti olan $q$'yu içerir. Demek ki $Q(p) = \{ p, q \}$.
 
-Madde 2 gereğince $C(p)$ bileşeni $\{ p, q \}$ içinde kalır. İki noktanın çevresinde ayrık daireler vardır, bu yüzden $\{ p, q \}$ bağlantılı değildir ve $C(p) = \{ p \}$ olur.
+Madde 2 gereğince $C(p)$ bileşeni $\{ p, q \}$ içinde kalır. İki noktanın çevresinde ayrık diskler vardır, bu yüzden $\{ p, q \}$ bağlantılı değildir ve $C(p) = \{ p \}$ olur.
 :::
 
 ::: lean prop:tcon-quasi

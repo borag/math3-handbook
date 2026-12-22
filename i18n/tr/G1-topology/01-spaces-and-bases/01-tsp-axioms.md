@@ -19,7 +19,7 @@ Bir $(X, \mathcal{T})$ ikilisine **topolojik uzay** (topological space), $\mathc
 ::: lean def:tsp-topology
 :::
 
-Tümevarımla, madde 3 sonlu sayıda açık kümenin kesişimini de verir. Topoloji açık olduğunda uzay için $X$ yazarız. @thm:mtop-open-set-algebra gereğince bir metrik uzayın açık kümeleri bir topoloji oluşturur: metriğin topolojisi. $\mathbb{R}$ üzerinde bu, standart topolojidir. Madde 3 sonsuz ailelere genişlemez: $\mathbb{R}$'de $(-1/n, 1/n)$ açık aralıklarının kesişimi $\{0\}$'dır ve bu küme açık değildir.
+Tümevarımla, madde 3 sonlu sayıda açık kümenin kesişimini de verir. Topoloji belli olduğunda uzay için $X$ yazarız. @thm:mtop-open-set-algebra gereğince bir metrik uzayın açık kümeleri bir topoloji oluşturur: metriğin topolojisi. $\mathbb{R}$ üzerinde bu, standart topolojidir. Madde 3 sonsuz ailelere genişlemez: $\mathbb{R}$'de $(-1/n, 1/n)$ açık aralıklarının kesişimi $\{0\}$'dır ve bu küme açık değildir.
 
 ::: example ex:tsp-five (Beş topoloji)
 $X$ bir küme olsun.
@@ -31,7 +31,7 @@ $X$ bir küme olsun.
 5. $X = \{0, 1\}$ üzerinde $\{\varnothing, \{1\}, X\}$ ailesi bir topolojidir. Bu uzay **Sierpiński uzayı**dır (Sierpiński space).
 :::
 
-Madde 1, 2 ve 5 doğrudan kontrol edilir. Madde 3 için $U_i$ kümeleri açık, tümleyenleri de $F_i$ olsun. De Morgan ile (@prop:sets-de-morgan-families), $U_i$'lerin birleşiminin tümleyeni $F_i$'lerin kesişimidir. Bazı $U_i$ boş değilse bu kesişim sonlu $F_i$ kümesinin içinde kalır. $U_1 \cap U_2$'nin tümleyeni $F_1 \cup F_2$'dir ve bu küme sonludur. Madde 4'ün ispatı aynıdır, çünkü iki sayılabilir kümenin birleşimi sayılabilirdir.
+Madde 1, 2 ve 5 doğrudan kontrol edilir. Madde 3 için $U_i$ kümeleri açık, tümleyenleri de $F_i$ olsun. De Morgan ile (@prop:sets-de-morgan-families), $U_i$'lerin birleşiminin tümleyeni $F_i$'lerin kesişimidir. $U_i$ kümelerinden en az biri boş değilse bu kesişim sonlu $F_i$ kümesinin içinde kalır. $U_1 \cap U_2$'nin tümleyeni $F_1 \cup F_2$'dir ve bu küme sonludur. Madde 4'ün ispatı aynıdır, çünkü iki sayılabilir kümenin birleşimi sayılabilirdir.
 
 Sonlu bir küme üzerinde sonlu tümleyenler topolojisi ayrıktır. Sonsuz bir küme üzerinde, sonlu tümleyenler topolojisinin boş olmayan iki açık kümesi $U$ ve $V$ her zaman kesişir: $U \cap V$'nin tümleyeni sonludur, bu yüzden kesişim sonsuzdur.
 

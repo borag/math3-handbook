@@ -23,12 +23,12 @@ Bazı örnekler:
 - Ayrık bir uzay ancak ve ancak sonlu ise kompakttır: noktalar bir açık örtü oluşturur ve bu örtünün hiçbir öz parçası örtü değildir.
 - Sonlu tümleyenler topolojisinde her $A$ alt kümesi kompakttır. $A$'nın bir açık örtüsünü ve bu örtünün $A$ ile kesişen bir $U$ kümesini alın. O zaman $A \setminus U$ sonludur ve örtünün sonlu sayıda başka kümesi onu kapsar.
 - $[0, 1]$ aralığı @thm:cpt-heine-borel gereğince kompakttır, $\mathbb{R}$ ise kompakt değildir: $(-n, n)$ aralıkları onu örter ve bunların sonlu tanesi yalnızca sınırlı bir küme örter.
-- Sorgenfrey doğrusunda $[0, 1]$ kümesi kompakt değildir. $n \ge 2$ için $[0, 1 - 1/n)$ kümeleri ve $[1, 2)$ kümesi açıktır ve $[0, 1]$ kümesini örter. $1$ noktası yalnızca $[1, 2)$ içindedir ve diğer kümelerin sonlu tanesi bir $(1 - 1/m, 1)$ aralığının her noktasını kaçırır.
+- Sorgenfrey doğrusunda $[0, 1]$ kümesi kompakt değildir. $n \ge 2$ için $[0, 1 - 1/n)$ kümeleri ve $[1, 2)$ kümesi açıktır ve $[0, 1]$ kümesini örter. $1$ noktası yalnızca $[1, 2)$ içindedir ve diğer kümelerin sonlu tanesi bir $(1 - 1/m, 1)$ aralığının hiçbir noktasını örtmez.
 
 Tümleyenleri aldığımızda açık kümelerle yapılan örtüler kapalı kümelerden oluşan ailelere dönüşür. Bir kümeler ailesinin her sonlu parçasının kesişimi boş değilse ailenin sonlu kesişim özelliği vardır (@def:cpt-fip). @fig:tcpt-fip böyle bir aileyi gösteriyor.
 
 ::: figure fig:tcpt-fip {fig=g1-tcpt-fip width=0.75}
-Bir diskin dört kapalı kümesi $F_1, \dots, F_4$. Bunların her ikisi ve her üçü kesişir, dördünün ortak noktası da boyalı noktadır. Kompakt bir uzayda, sonlu kesişim özelliği olan bir aile için bu her zaman olur.
+Bir diskin dört kapalı kümesi $F_1, \dots, F_4$. Bunların herhangi ikisi ve herhangi üçü kesişir, dördünün ortak noktası da boyalı noktadır. Kompakt bir uzayda, sonlu kesişim özelliği olan bir aile için bu her zaman olur.
 :::
 
 ::: theorem thm:tcpt-fip (Kapalı kümelerle kompaktlık)

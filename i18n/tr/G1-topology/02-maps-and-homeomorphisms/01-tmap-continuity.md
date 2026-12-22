@@ -18,7 +18,7 @@ $Y$'nin her $V$ açık kümesi için $f^{-1}(V)$ kümesi $X$'te açık olduğund
 $X$ ve $Y$ metrik topolojileriyle birer metrik uzay olduğunda bu, açık kümelerle süreklilik üzerine olan @thm:mcont-open-preimage gereğince N3'ün sürekliliğidir. Yani N3'ün sürekli olduğunu ispatladığı her dönüşüm, örneğin $\mathbb{R}^n$ üzerinde koordinatların bir polinomu, burada da süreklidir.
 
 ::: example ex:tmap-sierpinski (Sierpiński uzayında dönüşümler)
-$S = \{ 0, 1 \}$ kümesi, açık kümeleri $\varnothing$, $\{ 1 \}$ ve $S$ olan [[sierpinski-space]] olsun. $S \to S$ biçimindeki dört dönüşümden birim dönüşüm ve iki sabit dönüşüm süreklidir. $0$ ile $1$'i değiştiren dönüşüm sürekli değildir: $\{ 1 \}$ açık kümesinin ters görüntüsü $\{ 0 \}$'dır ve bu küme açık değildir.
+$S = \{ 0, 1 \}$ kümesi, açık kümeleri $\varnothing$, $\{ 1 \}$ ve $S$ olan [[sierpinski-space]] olsun. $S \to S$ biçimindeki dört dönüşümden birim dönüşüm ve iki sabit dönüşüm süreklidir. $0$ ile $1$'in yerini değiştiren dönüşüm sürekli değildir: $\{ 1 \}$ açık kümesinin ters görüntüsü $\{ 0 \}$'dır ve bu küme açık değildir.
 :::
 
 İki durum daha hiç iş gerektirmez. $X$ ayrık topolojiye sahipse her $X \to Y$ dönüşümü süreklidir, çünkü $X$'in her kümesi açıktır. $Y$ aşikâr topolojiye sahipse her $X \to Y$ dönüşümü süreklidir, çünkü $\varnothing$ ve $Y$'nin ters görüntüleri $\varnothing$ ve $X$'tir. $(X, \mathcal{T})$'den $(X, \mathcal{T}')$'ye birim dönüşüm, ancak ve ancak her $\mathcal{T}'$-açık küme $\mathcal{T}$-açık olduğunda, yani $\mathcal{T}$, $\mathcal{T}'$'den daha ince olduğunda (@def:tsp-finer) süreklidir.

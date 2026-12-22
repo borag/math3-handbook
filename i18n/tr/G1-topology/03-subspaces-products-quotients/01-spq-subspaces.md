@@ -20,7 +20,7 @@ $$ \bigcup_i (U_i \cap A) = \Big( \bigcup_i U_i \Big) \cap A , \qquad (U_1 \cap 
 Topoloji $X$'e bağlıdır. $Y = [0, 1]$ içinde $[0, \tfrac12)$ kümesi, $(-\tfrac12, \tfrac12)$ kümesinin izi olarak açıktır, ama $\mathbb{R}$ içinde açık değildir (@fig:spq-subspace). $X$ bir metrik uzay olduğunda alt uzay topolojisinin açık kümeleri, N3'ün göreli açık kümeleridir. Bu yüzden $\mathbb{R}^n$'nin her alt kümesi, orada sahip olduğu topolojiyi korur.
 
 ::: figure fig:spq-subspace {fig=g1-spq-subspace width=0.95}
-(a) Düzlemin açık bir $D$ dairesi, $A$ doğrusunu açık bir aralıkta keser ve bu aralık $A$ içinde açıktır. (b) $\mathbb{R}$'nin $Y = [0, 1]$ alt uzayında $[0, \tfrac12)$ kümesi, $(-\tfrac12, \tfrac12)$ kümesinin izi olarak açıktır.
+(a) Düzlemin açık bir $D$ diski, $A$ doğrusunu açık bir aralıkta keser ve bu aralık $A$ içinde açıktır. (b) $\mathbb{R}$'nin $Y = [0, 1]$ alt uzayında $[0, \tfrac12)$ kümesi, $(-\tfrac12, \tfrac12)$ kümesinin izi olarak açıktır.
 :::
 
 $A$'nın kapalı kümeleri, $F$ kümesi $X$ içinde kapalı olmak üzere $F \cap A$ kümeleridir, çünkü $A \setminus (U \cap A) = (X \setminus U) \cap A$. Kapanışlar da aynı biçimde davranır. $B \subseteq A$ için $B$'nin $X$ içindeki kapanışını $\overline{B}$ ile gösterelim. $\overline{B} \cap A$ kümesi $A$ içinde kapalıdır ve $B$'yi içerir. $A$ içinde kapalı olan ve $B$'yi içeren bir küme, $X$ içinde kapalı ve $B \subseteq F$ olan bir $F$ için $F \cap A$ biçimindedir, bu yüzden $\overline{B} \subseteq F$ olur. Demek ki $B$'nin $A$ içindeki kapanışı $\overline{B} \cap A$'dır. $\mathcal{B}$, $X$'in bir tabanı ise $B \in \mathcal{B}$ olmak üzere $B \cap A$ kümeleri $A$'nın bir tabanıdır, çünkü $U \cap A$ kümesi, $B \subseteq U$ olan $B \cap A$ kümelerinin birleşimidir.
