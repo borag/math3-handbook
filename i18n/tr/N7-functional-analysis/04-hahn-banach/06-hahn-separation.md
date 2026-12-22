@@ -36,7 +36,7 @@ $c = \sup_A f$ olsun. O zaman $c$ sonludur ve $f(a) \le c \le f(b)$ olur. Ayrıc
 @thm:hahn-separation-open teoremine **Hahn-Banach ayırma teoremi** (Hahn-Banach separation theorem) denir. @fig:hahn-separation içindeki resim onu düzlemde gösteriyor.
 
 ::: figure fig:hahn-separation {fig=n7-hahn-separation width=0.55}
-Kenarı kesikli çizilmiş açık bir $A$ dairesi ve kapalı bir $B$ üçgeni. $f(x, y) = x + 0.3 y$ ve $c = 0.25$ için $f = c$ doğrusu onları ayırır: $A$ üzerinde $f < c$, $B$ üzerinde $f > c$'dir.
+Kenarı kesikli çizilmiş açık bir $A$ diski ve kapalı bir $B$ üçgeni. $f(x, y) = x + 0.3 y$ ve $c = 0.25$ için $f = c$ doğrusu onları ayırır: $A$ üzerinde $f < c$, $B$ üzerinde $f > c$'dir.
 :::
 
 Teorem kompaktlık gerektirmez ve kümeler arasındaki uzaklık $0$ olabilir. Örneğin $y < 0$ açık yarı düzlemi ile $y \ge 0$ kapalı yarı düzlemi $f(x, y) = y$ ve $c = 0$ ile ayrılır, ama kesin olarak ayrılmaz.
@@ -56,7 +56,7 @@ $U = A + B(0, \delta)$, $a \in A$ ve $\lVert u \rVert < \delta$ olan $a + u$ nok
 Teoremin iki koşulu da önemlidir. @fig:hahn-strict içindeki resim, koşulların sağlandığı bir durumu ve hiçbir doğrunun kesin olarak ayırmadığı iki kapalı kümelik bir durumu gösteriyor.
 
 ::: figure fig:hahn-strict {fig=n7-hahn-strict width=0.95}
-Solda: $y \ge \frac12 (x + 0.4)^2 + 0.8$ kapalı dışbükey kümesi ve kompakt bir daire. Aralarında, birbirine en yakın iki noktadan geçen, pozitif genişlikte bir şerit vardır. Sağda: $x > 0$ olmak üzere $x y \ge 1$ ve $y \le 0$ kapalı dışbükey kümeleri. Bunlar ayrıktır, ama aralarındaki uzaklık $0$'dır ve onları yalnızca $y = 0$ doğrusu ayırır.
+Solda: $y \ge \frac12 (x + 0.4)^2 + 0.8$ kapalı dışbükey kümesi ve kompakt bir disk. Aralarında, birbirine en yakın iki noktadan geçen, pozitif genişlikte bir şerit vardır. Sağda: $x > 0$ olmak üzere $x y \ge 1$ ve $y \le 0$ kapalı dışbükey kümeleri. Bunlar ayrıktır, ama aralarındaki uzaklık $0$'dır ve onları yalnızca $y = 0$ doğrusu ayırır.
 :::
 
 @fig:hahn-strict içindeki sağ resimde, $f(x, y) = \alpha x + \beta y$, $y \le 0$ yarı düzlemi üzerinde üstten sınırlı olsun. O zaman $\alpha = 0$ ve $\beta \ge 0$ olur. Demek ki yarı düzlem üzerinde $\sup f = 0$, öteki küme üzerinde ise, $x \to \infty$ iken $(x, 1/x)$ noktaları boyunca, $\inf f = 0$ olur. Buradan, hiçbir fonksiyonelin iki kümeyi kesin olarak ayırmadığı çıkar.
@@ -77,10 +77,10 @@ Açıklık ya da kapalılık koşulu, bir alt uzay için bile kaldırılamaz.
 $\ell^2$ içinde $c_{00}$ alt uzayı dışbükey ve yoğundur ve $x_0 = (1, \frac12, \frac13, \ldots)$, $c_{00}$ içinde değildir. $f \in (\ell^2)^*$ ve $c_{00}$ üzerinde $f \le c$ olduğunu varsayın. O zaman $c_{00}$ üzerinde $f = 0$ olur, çünkü öyle olmasaydı bir $y \in c_{00}$ için $f(t y)$, $t$'ye göre sınırsız olurdu. Yoğunluk gereğince $\ell^2$ üzerinde $f = 0$ olur. Demek ki hiçbir kapalı hiperdüzlem $c_{00}$'ı $x_0$'dan ayırmaz. $c_{00}$ kümesi ne açık ne de kapalıdır.
 :::
 
-Dışbükeylik de kaldırılamaz. @fig:hahn-not-convex içindeki resim, düzlemde hiçbir doğrunun ayırmadığı iki ayrık küme çiftini gösteriyor. Soldaki çiftte bir daire bir halkanın deliğindedir. Sağdaki çiftte iki tarağın dişleri birbirinin arasına girer.
+Dışbükeylik de kaldırılamaz. @fig:hahn-not-convex içindeki resim, düzlemde hiçbir doğrunun ayırmadığı iki ayrık küme çiftini gösteriyor. Soldaki çiftte bir disk bir halkanın deliğindedir. Sağdaki çiftte iki tarağın dişleri birbirinin arasına girer.
 
 ::: figure fig:hahn-not-convex {fig=n7-hahn-not-convex width=0.95}
-Solda: bir halka ve deliğindeki bir daire. Sağda: dişleri birbirinin arasına giren iki tarak. Her çiftte iki küme ayrık ve kapalıdır, ama hiçbir doğrunun iki yanında birer küme yoktur. Her çiftte iki kümeden en az biri dışbükey değildir.
+Solda: bir halka ve deliğindeki bir disk. Sağda: dişleri birbirinin arasına giren iki tarak. Her çiftte iki küme ayrık ve kapalıdır, ama hiçbir doğrunun iki yanında birer küme yoktur. Her çiftte iki kümeden en az biri dışbükey değildir.
 :::
 
 ## Ayıran bir doğruyu hesaplamak
@@ -134,7 +134,7 @@ return z, (minP + maxQ) / 2, true
 $z$ kayan noktalı aritmetikle hesaplandığından, 4. adımdaki test $10^{-12}$'lik göreli bir tolerans kullanır. $P = \{ (0, 0), (1, 0) \}$ ve $Q = \{ (0, 2), (1, 2) \}$ için program $z = (0, -2)$ ve $c = -2$ döndürür. Demek ki $f(x, y) = -2 y$'dir ve $f = c$ doğrusu, iki doğru parçasının tam ortasındaki $y = 1$ doğrusudur. Birbirini kesen $P = \{ (0, 0), (2, 2) \}$ ve $Q = \{ (0, 2), (2, 0) \}$ doğru parçaları için örtülerin kesiştiğini bildirir. $D$ içinde $m$ nokta varken program yaklaşık $m^2$ doğru parçasına bakar.
 
 ::: check chk:hahn-separation
-1. $2 x + y = c$ doğrusunun, açık birim daireyi $(2, 1)$ noktasından ayırdığı bütün $c$'leri bulun.
+1. $2 x + y = c$ doğrusunun, açık birim diski $(2, 1)$ noktasından ayırdığı bütün $c$'leri bulun.
 2. $\mathbb{R}$'nin boş olmayan, ayrık, kapalı ve dışbükey iki alt kümesinin her zaman kesin olarak ayrılabildiğini gösterin. Bu, $\mathbb{R}^2$ içinde neden bozulur?
 3. @thm:hahn-separation-strict teoreminin ispatında $B$'nin kompakt olduğunu nerede kullanırız?
 :::

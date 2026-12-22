@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:wtop-krein-milman
 1. Üçgenin uç noktaları üç köşesi, karenin uç noktaları dört köşesidir.
-2. Hayır. Açık dairenin her noktası, dairedeki kısa bir doğru parçasının orta noktasıdır, dolayısıyla dairenin hiçbir uç noktası yoktur. Daire kapalı değildir, dolayısıyla kompakt değildir.
+2. Hayır. Açık diskin her noktası, diskteki kısa bir doğru parçasının orta noktasıdır, dolayısıyla diskin hiçbir uç noktası yoktur. Disk kapalı değildir, dolayısıyla kompakt değildir.
 3. Yuvar, köşeleri $\pm (1, 0)$ ve $\pm (0, 1)$ olan, $45$ derece döndürülmüş karedir. Köşeleri, @prop:wtop-extreme-ck önermesinin söylediği gibi, $\pm \delta_1$ ve $\pm \delta_2$'dir.
 :::
 
@@ -73,7 +73,7 @@ $$ |\mu_n - \lambda|([0, 1]) \ge |\mu_n(N) - \lambda(N)| + |\mu_n([0, 1] \setmin
 :::
 
 ::: solution exr:wtop-plane-balls
-$\lVert \cdot \rVert_1$'in yuvarı, köşeleri $\pm e_1$, $\pm e_2$ olan bir karedir. $\lVert \cdot \rVert_\infty$'un yuvarı, köşeleri $(\pm 1, \pm 1)$ olan karedir. İki durumda da uç noktalar dört köşedir: bir iç nokta ya da bir kenarın içindeki bir nokta, karedeki kısa bir doğru parçasının orta noktasıdır. $\lVert \cdot \rVert_2$'nin yuvarı dairedir ve çemberin her noktası bir uç noktadır. $\lVert y \rVert, \lVert z \rVert \le 1$ ve $\lVert u \rVert = 1$ olmak üzere $u = \frac12 (y + z)$ ise, paralelkenar yasası $\lVert y - z \rVert^2 = 2 \lVert y \rVert^2 + 2 \lVert z \rVert^2 - 4 \lVert u \rVert^2 \le 0$ verir, dolayısıyla $y = z$ olur. Her kare köşelerinin dışbükey örtüsüdür ve dairenin her noktası, çemberin iki noktası arasındaki bir kirişin üzerindedir.
+$\lVert \cdot \rVert_1$'in yuvarı, köşeleri $\pm e_1$, $\pm e_2$ olan bir karedir. $\lVert \cdot \rVert_\infty$'un yuvarı, köşeleri $(\pm 1, \pm 1)$ olan karedir. İki durumda da uç noktalar dört köşedir: bir iç nokta ya da bir kenarın içindeki bir nokta, karedeki kısa bir doğru parçasının orta noktasıdır. $\lVert \cdot \rVert_2$'nin yuvarı disktir ve çemberin her noktası bir uç noktadır. $\lVert y \rVert, \lVert z \rVert \le 1$ ve $\lVert u \rVert = 1$ olmak üzere $u = \frac12 (y + z)$ ise, paralelkenar yasası $\lVert y - z \rVert^2 = 2 \lVert y \rVert^2 + 2 \lVert z \rVert^2 - 4 \lVert u \rVert^2 \le 0$ verir, dolayısıyla $y = z$ olur. Her kare köşelerinin dışbükey örtüsüdür ve diskin her noktası, çemberin iki noktası arasındaki bir kirişin üzerindedir.
 :::
 
 ::: solution exr:wtop-norms

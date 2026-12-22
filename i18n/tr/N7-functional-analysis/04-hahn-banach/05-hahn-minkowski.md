@@ -83,7 +83,7 @@ return g
 @ex:hahn-gauge-triangle örneğindeki üçgen için üç kenar $(a_i, b_i) = ((0, -3), 3)$, $((3, 3), 3)$ ve $((-3, 0), 3)$ verir. Demek ki program, örnekteki gibi, $\max(-y, x + y, -x)$ ifadesini hesaplar. $0$, $C$'nin içinde iken 3. adımdaki $0$ sayısı hiçbir şeyi değiştirmez. Yalnızca programı, $0$'ı çevrelemeyen bir köşe listesinden korur.
 
 ::: check chk:hahn-minkowski
-1. $\mathbb{R}^2$ içinde, $0$ merkezli ve $2$ yarıçaplı dairenin ve $\{ (x, y) : x < 1 \}$ yarı düzleminin Minkowski fonksiyonelini bulun.
+1. $\mathbb{R}^2$ içinde, $0$ merkezli ve $2$ yarıçaplı diskin ve $\{ (x, y) : x < 1 \}$ yarı düzleminin Minkowski fonksiyonelini bulun.
 2. @ex:hahn-gauge-triangle örneğindeki üçgen için $p_C(-2, 3)$ değerini ve $0$'dan çıkıp $(-2, 3)$ noktasından geçen ışının $C$'den çıktığı noktayı bulun.
-3. $(\frac12, 0)$ merkezli ve $1$ yarıçaplı açık daire $\mathbb{R}^2$ içinde yutucu mudur? Dengeli midir?
+3. $(\frac12, 0)$ merkezli ve $1$ yarıçaplı açık disk $\mathbb{R}^2$ içinde yutucu mudur? Dengeli midir?
 :::

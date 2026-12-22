@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Dışbükey bir çokgen köşelerinin dışbükey örtüsüdür ve bir daire, sınır çemberinin dışbükey örtüsüdür. İki durumda da küme, kümenin bir doğru parçasının içinde olmayan noktalarının dışbükey örtüsüdür. Bu kısım bu betimlemeyi zayıf ve zayıf-yıldız topolojilerdeki kompakt dışbükey kümelere genişletir.
+Dışbükey bir çokgen köşelerinin dışbükey örtüsüdür ve bir disk, sınır çemberinin dışbükey örtüsüdür. İki durumda da küme, kümenin bir doğru parçasının içinde olmayan noktalarının dışbükey örtüsüdür. Bu kısım bu betimlemeyi zayıf ve zayıf-yıldız topolojilerdeki kompakt dışbükey kümelere genişletir.
 
 ::: definition def:wtop-extreme (Uç nokta)
 $A$, bir vektör uzayının dışbükey bir alt kümesi olsun. Şu özelliği taşıyan $u \in A$ noktalarına, $A$ için, **dışbükey kümenin uç noktaları** (extreme points of a convex set) denir: $y, z \in A$ ve $0 < t < 1$ olmak üzere $u = (1 - t) y + t z$ ise $y = z = u$ olur. $A$'nın uç noktalarının kümesi için $\operatorname{ext} A$ yazarız.
@@ -14,10 +14,10 @@ $A$, bir vektör uzayının dışbükey bir alt kümesi olsun. Şu özelliği ta
 
 @sec:bsp-isomorphism kısmındaki gibi, $t = \frac12$'yi test etmek yeterlidir. $y \ne z$ ve $t \le \frac12$ olmak üzere $u = (1 - t) y + t z$ ise $u$, $y$ ile $y + 2t (z - y)$'nin orta noktasıdır ve bunlar $y$'den $z$'ye giden doğru parçasındadır. $t > \frac12$ durumu, $y$ ile $z$ yer değiştirdiğinde aynıdır.
 
-@fig:wtop-extreme içindeki resim üç küme gösteriyor. Dışbükey bir çokgenin uç noktaları köşeleridir. Kapalı bir dairenin uç noktaları sınır çemberinin noktalarıdır. $\{ x^2 + y^2 \le 1, \ y \ge 0 \}$ kapalı yarım dairesi için uç noktalar, iki $(\pm 1, 0)$ ucu dahil, üst yarım çemberin noktalarıdır. Çapın öteki noktaları, çapın iki noktasının orta noktalarıdır.
+@fig:wtop-extreme içindeki resim üç küme gösteriyor. Dışbükey bir çokgenin uç noktaları köşeleridir. Kapalı bir diskin uç noktaları sınır çemberinin noktalarıdır. $\{ x^2 + y^2 \le 1, \ y \ge 0 \}$ kapalı yarım diski için uç noktalar, iki $(\pm 1, 0)$ ucu dahil, üst yarım çemberin noktalarıdır. Çapın öteki noktaları, çapın iki noktasının orta noktalarıdır.
 
 ::: figure fig:wtop-extreme {fig=n7-wtop-extreme width=0.95}
-Dışbükey bir çokgen, kapalı bir daire ve kapalı bir yarım daire; uç noktaları kalın çizilmiştir: beş köşe, çemberin tamamı ve iki ucuyla birlikte üst yarım çember.
+Dışbükey bir çokgen, kapalı bir disk ve kapalı bir yarım disk; uç noktaları kalın çizilmiştir: beş köşe, çemberin tamamı ve iki ucuyla birlikte üst yarım çember.
 :::
 
 Sıradaki algoritma, düzlemin sonlu bir kümesinin dışbükey örtüsünün uç noktalarını bulur. Noktaları sıralar ve bir noktayı yalnızca sınırın kesin olarak sola döndüğü yerde tutar.
@@ -75,7 +75,7 @@ Adım 3. $A_0$, $\operatorname{conv}(\operatorname{ext} A)$'nın $E$ içindeki k
 @fig:wtop-krein-milman içindeki resim, adımları düzlemdeki bir küme için gösteriyor. Banach-Alaoglu teoremiyle birlikte teorem, her $X$ normlu uzayı için $\overline{B}_{X^*}$'a uygulanır. Refleksif bir uzayda, @thm:wtop-reflexive-ball gereğince $\overline{B}_X$'e uygulanır.
 
 ::: figure fig:wtop-krein-milman {fig=n7-wtop-krein-milman width=0.95}
-Solda: bir daire ile onun dışındaki bir noktanın $A$ dışbükey örtüsü. Uç noktaları, kalın çizilen, bu nokta ve çemberin uzaktaki yayıdır ve $A$ onların dışbükey örtüsüdür. Sağda: bir $\psi$ fonksiyoneli, seviye doğruları ve $\psi$'nin $A$ üzerinde en büyük olduğu $A_\psi$ yüzü. Burada $A_\psi$ sınırın bir doğru parçasıdır ve iki ucu $A$'nın uç noktalarıdır.
+Solda: bir disk ile onun dışındaki bir noktanın $A$ dışbükey örtüsü. Uç noktaları, kalın çizilen, bu nokta ve çemberin uzaktaki yayıdır ve $A$ onların dışbükey örtüsüdür. Sağda: bir $\psi$ fonksiyoneli, seviye doğruları ve $\psi$'nin $A$ üzerinde en büyük olduğu $A_\psi$ yüzü. Burada $A_\psi$ sınırın bir doğru parçasıdır ve iki ucu $A$'nın uç noktalarıdır.
 :::
 
 ## Bazı birim yuvarların uç noktaları
@@ -92,7 +92,7 @@ $$ \mu = a \, \frac{\mu_U}{a} + (1 - a) \, \frac{\mu_{K \setminus U}}{1 - a} , $
 ve sağdaki iki ölçünün normu $1$'dir ve bunlar farklıdır. Demek ki her açık küme için $|\mu|(U) \in \{ 0, 1 \}$ olur. $K$'nin her noktasının $|\mu|(U) = 0$ olan açık bir $U$ komşuluğu olsaydı, bunların sonlu sayıda olanı $K$'yi örterdi ve $|\mu|(K) = 0$ olurdu. Demek ki öyle bir $t$ vardır ki her açık $U \ni t$ için $|\mu|(U) = 1$'dir. $|\mu|$ ölçüsü dıştan düzenlidir (@def:rmk-radon), dolayısıyla $|\mu|(\{t\}) = 1$ ve $|\mu|(K \setminus \{t\}) = 0$ olur. Buradan $|\mu(\{t\})| = 1$ olmak üzere $\mu = \mu(\{t\}) \, \delta_t$ çıkar.
 :::
 
-Karmaşık skalerler için aynı ispat, uç noktaların $t \in K$, $a \in \mathbb{C}$ ve $|a| = 1$ olmak üzere $a \, \delta_t$ ölçüleri olduğunu gösterir. İspatın ilk parçasında $1$, $\mathbb{C}$'nin kapalı birim dairesinin bir uç noktasıdır, dolayısıyla yine $\mu(\{t\}) = \nu(\{t\}) = 1$ olur.
+Karmaşık skalerler için aynı ispat, uç noktaların $t \in K$, $a \in \mathbb{C}$ ve $|a| = 1$ olmak üzere $a \, \delta_t$ ölçüleri olduğunu gösterir. İspatın ilk parçasında $1$, $\mathbb{C}$'nin kapalı birim diskinin bir uç noktasıdır, dolayısıyla yine $\mu(\{t\}) = \nu(\{t\}) = 1$ olur.
 
 @thm:wtop-alaoglu ve @thm:wtop-krein-milman gereğince $\overline{B}_{C(K)^*}$, $\sum_i |b_i| \le 1$ olan $\sum_i b_i \delta_{t_i}$ bileşimlerinin zayıf-yıldız kapanışıdır. Demek ki toplam değişimi en çok $1$ olan her işaretli ölçü, Kısım 7.4'teki Riemann toplamlarının Lebesgue ölçüsü için olduğu gibi, sonlu sayıda atomu olan ölçülerin bir ağının zayıf-yıldız limitidir.
 
@@ -132,6 +132,6 @@ Böyle her $h$ için $r_h = 4 a - 2$ olsun ve $P$, böyle her $h$ için $h(t) = 
 
 ::: check chk:wtop-krein-milman
 1. Köşeleri $(0, 0)$, $(1, 0)$, $(0, 1)$ olan üçgenin ve $[0, 1]^2$ karesinin uç noktalarını bulun.
-2. $\mathbb{R}^2$ içindeki açık daire, uç noktalarının dışbükey örtüsü müdür? @thm:wtop-krein-milman teoreminin hangi varsayımı bozulur?
+2. $\mathbb{R}^2$ içindeki açık disk, uç noktalarının dışbükey örtüsü müdür? @thm:wtop-krein-milman teoreminin hangi varsayımı bozulur?
 3. $K = \{ 1, 2 \}$ olsun. O zaman $C(K)^*$, $|\nu_1| + |\nu_2|$ normuyla $\mathbb{R}^2$'dir. Birim yuvarını çizin ve @prop:wtop-extreme-ck önermesini kontrol edin.
 :::

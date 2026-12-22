@@ -64,7 +64,7 @@ Birkaç teorem ispatsız verilir, çünkü ispatları uzundur ya da sonraki kita
 Bir teoremi okumadan önce hesap yapın. Dört operatör her bölümde geri gelir.
 
 - $L^2[0, 1]$ üzerinde $(Vf)(x) = \int_0^x f$ ile verilen Volterra operatörü $V$. $1$'i $x$'e, $x$'i $x^2/2$'ye, $x^{n-1}/(n-1)!$'i $x^n/n!$'e gönderir. Normu $2/\pi$'dir, özdeğeri yoktur ve spektrumu $\{0\}$'dır.
-- $\ell^2$ üzerinde $S(x_1, x_2, \ldots) = (0, x_1, x_2, \ldots)$ ile verilen sağa kaydırma $S$. Her normu korur, ama örten değildir ve özdeğeri yoktur. Spektrumu kapalı birim dairedir. Sola kaydırmanın ise $|z| < 1$ koşulunu sağlayan her $z$ sayısı bir özdeğeridir; buna karşılık gelen özvektör $(1, z, z^2, \ldots)$'dir.
+- $\ell^2$ üzerinde $S(x_1, x_2, \ldots) = (0, x_1, x_2, \ldots)$ ile verilen sağa kaydırma $S$. Her normu korur, ama örten değildir ve özdeğeri yoktur. Spektrumu kapalı birim disktir. Sola kaydırmanın ise $|z| < 1$ koşulunu sağlayan her $z$ sayısı bir özdeğeridir; buna karşılık gelen özvektör $(1, z, z^2, \ldots)$'dir.
 - $L^2[0, 1]$ üzerinde $(Mf)(x) = x f(x)$ ile verilen çarpma operatörü $M$. Öz-eşleniktir, spektrumu $[0, 1]$'dir ve özdeğeri yoktur.
 - Yukarıdaki telin operatörü $K$. Kompakt ve öz-eşleniktir; özdeğerleri $1/(n^2\pi^2)$, özfonksiyonları $\sqrt{2} \sin(n\pi x)$'tir.
 

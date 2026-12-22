@@ -17,7 +17,7 @@ Her $x \in X$ için $I_x = [-\lVert x \rVert, \lVert x \rVert]$ olsun ve şu uza
 $$ P = \prod_{x \in X} I_x , $$
 çarpım topolojisiyle (@def:spq-product). $P$'nin bir $p$ noktası, $X$ üzerinde, her $x$ için $|p(x)| \le \lVert x \rVert$ olan bir fonksiyondur. Her $I_x$ kompakttır, dolayısıyla @thm:tych-tychonoff gereğince $P$ kompakttır.
 
-Adım 1: yuvar $P$'nin içindedir. Her $f \in \overline{B}_{X^*}$ için $|f(x)| \le \lVert x \rVert$'tir, dolayısıyla $f$, $P$'nin bir noktasıdır. $\iota$, $\overline{B}_{X^*}$'ın $P$'ye bu kapsama dönüşümü olsun. Zayıf-yıldız topolojisi $f \mapsto f(x)$ dönüşümlerinin başlangıç topolojisidir ve çarpım topolojisi $p \mapsto p(x)$ izdüşümlerinin başlangıç topolojisidir. Bu dönüşümler $\overline{B}_{X^*}$ üzerinde çakışır, dolayısıyla $\iota$, zayıf-yıldız topolojisiyle $\overline{B}_{X^*}$'dan, $P$'nin alt uzay topolojisiyle $\iota(\overline{B}_{X^*})$ görüntüsü üzerine bir homeomorfizmadır.
+Adım 1: yuvar $P$'nin içindedir. Her $f \in \overline{B}_{X^*}$ için $|f(x)| \le \lVert x \rVert$'tir, dolayısıyla $f$, $P$'nin bir noktasıdır. $\iota$, $\overline{B}_{X^*}$'ın $P$'ye bu içerme dönüşümü olsun. Zayıf-yıldız topolojisi $f \mapsto f(x)$ dönüşümlerinin başlangıç topolojisidir ve çarpım topolojisi $p \mapsto p(x)$ izdüşümlerinin başlangıç topolojisidir. Bu dönüşümler $\overline{B}_{X^*}$ üzerinde çakışır, dolayısıyla $\iota$, zayıf-yıldız topolojisiyle $\overline{B}_{X^*}$'dan, $P$'nin alt uzay topolojisiyle $\iota(\overline{B}_{X^*})$ görüntüsü üzerine bir homeomorfizmadır.
 
 Adım 2: görüntü kapalıdır. Bir $p \in P$ noktası, ancak ve ancak $p$ doğrusal ise görüntüdedir, çünkü o zaman $|p(x)| \le \lVert x \rVert$, $p \in \overline{B}_{X^*}$ verir. Demek ki görüntü şu kümelerin kesişimidir:
 $$ \{ p \in P : p(x + y) = p(x) + p(y) \} , \qquad \{ p \in P : p(t x) = t \, p(x) \} , $$
@@ -26,10 +26,10 @@ bütün $x, y \in X$ ve $t \in \mathbb{R}$ için. $p \mapsto p(x)$ izdüşümler
 Adım 3: görüntü kompakttır. Kompakt bir uzayın kapalı bir alt kümesi kompakttır (@thm:tcpt-closed-subset), dolayısıyla $\iota(\overline{B}_{X^*})$ kompakttır. Onun homeomorf görüntüsü olan $\overline{B}_{X^*}$ de kompakttır.
 :::
 
-Karmaşık skalerler için aynı ispat, aralıkların yerine $\mathbb{C}$'nin $\{ |z| \le \lVert x \rVert \}$ daireleriyle işler. @fig:wtop-alaoglu içindeki resim, 1. adımı $X = \mathbb{R}^2$ ve üç vektör için gösteriyor.
+Karmaşık skalerler için aynı ispat, aralıkların yerine $\mathbb{C}$'nin $\{ |z| \le \lVert x \rVert \}$ diskleriyle işler. @fig:wtop-alaoglu içindeki resim, 1. adımı $X = \mathbb{R}^2$ ve üç vektör için gösteriyor.
 
 ::: figure fig:wtop-alaoglu {fig=n7-wtop-alaoglu width=0.6}
-Öklid düzleminin dual yuvarının, $f \mapsto (f(e_1), f(e_2), f(e_1 + e_2))$ ile üç aralığın $[-1, 1] \times [-1, 1] \times [-\sqrt2, \sqrt2]$ çarpımının içine gönderilmiş hâli. Görüntü, düz bir eliptik dairedir. 2. adımın doğrusal koşullarından biri olan $p_3 = p_1 + p_2$ düzleminde yatar.
+Öklid düzleminin dual yuvarının, $f \mapsto (f(e_1), f(e_2), f(e_1 + e_2))$ ile üç aralığın $[-1, 1] \times [-1, 1] \times [-\sqrt2, \sqrt2]$ çarpımının içine gönderilmiş hâli. Görüntü, düz bir eliptik disktir. 2. adımın doğrusal koşullarından biri olan $p_3 = p_1 + p_2$ düzleminde yatar.
 :::
 
 Teoremin kısa bir biçimi vardır: $X^*$'ın her sınırlı zayıf-yıldız kapalı alt kümesi zayıf-yıldız kompakttır. Böyle bir küme bir $r \overline{B}_{X^*}$ yuvarının içindedir ve bu yuvar, $\overline{B}_{X^*}$'ın $f \mapsto r f$ zayıf-yıldız homeomorfizması altındaki görüntüsü olarak zayıf-yıldız kompakttır. Onun kapalı bir alt kümesi kompakttır. Demek ki kompakt bir $K$ Hausdorff uzayı üzerindeki Radon olasılık ölçüleri $C(K)^*$'ın zayıf-yıldız kompakt bir alt kümesini oluşturur. Bunlar, $\nu(1) = 1$ olan ve her $u \ge 0$ için $\nu(u) \ge 0$ olan $\nu \in \overline{B}_{C(K)^*}$'lardır ve bu koşullar zayıf-yıldız kapalı bir küme tanımlar.

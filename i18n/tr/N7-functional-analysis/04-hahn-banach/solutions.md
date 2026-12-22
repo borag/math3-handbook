@@ -33,13 +33,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hahn-minkowski
-1. Daire için, ancak ve ancak $\lVert x \rVert_2 \le 2 t$ ise $x \in t C$ olur, dolayısıyla $p_C(x) = \lVert x \rVert_2/2$'dir. Yarı düzlem için, ancak ve ancak $x < t$ ise $(x, y) \in t C$ olur, dolayısıyla $p_C(x, y) = \max(x, 0)$'dır. Bu $p_C$, $x \le 0$ yarı düzlemi üzerinde $0$'dır.
+1. Disk için, ancak ve ancak $\lVert x \rVert_2 \le 2 t$ ise $x \in t C$ olur, dolayısıyla $p_C(x) = \lVert x \rVert_2/2$'dir. Yarı düzlem için, ancak ve ancak $x < t$ ise $(x, y) \in t C$ olur, dolayısıyla $p_C(x, y) = \max(x, 0)$'dır. Bu $p_C$, $x \le 0$ yarı düzlemi üzerinde $0$'dır.
 2. $p_C(-2, 3) = \max(2, -3, 1) = 2$. Işın $C$'den, $x = -1$ kenarı üzerindeki $(-2, 3)/2 = (-1, \frac32)$ noktasında çıkar.
-3. $0$ merkezli ve $\frac12$ yarıçaplı daireyi içerir, dolayısıyla yutucudur. Dengeli değildir: $(1.2, 0)$ içindedir, ama $(-1.2, 0)$ içinde değildir.
+3. $0$ merkezli ve $\frac12$ yarıçaplı diski içerir, dolayısıyla yutucudur. Dengeli değildir: $(1.2, 0)$ içindedir, ama $(-1.2, 0)$ içinde değildir.
 :::
 
 ::: answer chk:hahn-separation
-1. Açık birim dairede $2 x + y < \sqrt5$'tir ve $\sqrt5$ supremumdur. $(2, 1)$ noktasında değer $5$'tir. Demek ki doğru, $\sqrt5 \le c \le 5$ için ayırır.
+1. Açık birim diskte $2 x + y < \sqrt5$'tir ve $\sqrt5$ supremumdur. $(2, 1)$ noktasında değer $5$'tir. Demek ki doğru, $\sqrt5 \le c \le 5$ için ayırır.
 2. $\mathbb{R}$'nin boş olmayan kapalı dışbükey alt kümeleri kapalı aralıklardır. $A$ ve $B$ ayrık ise biri ötekinin solundadır; $\alpha = \sup A$ ve $\beta = \inf B$ olmak üzere, diyelim ki $A \subseteq (-\infty, \alpha]$ ve $B \subseteq [\beta, \infty)$ olsun. O zaman $\alpha \in A$ ve $\beta \in B$, dolayısıyla $\alpha < \beta$ olur ve $c = \frac12 (\alpha + \beta)$ kesin olarak ayırır. $\mathbb{R}^2$ içinde, @fig:hahn-strict içindeki sağ resmin iki kümesi, yani $x y \ge 1$ ve $x > 0$ olan küme ile $y \le 0$ yarı düzlemi, kesin olarak ayrılamaz.
 3. $B$ üzerinde $A$'ya uzaklığın bir $2 \delta > 0$ minimumunu bulmak için. Kompaktlık olmadan infimum, @fig:hahn-strict içindeki sağ resimdeki gibi, $0$ olabilir.
 :::
