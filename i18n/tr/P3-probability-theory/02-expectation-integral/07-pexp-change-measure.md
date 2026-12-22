@@ -37,7 +37,7 @@ $$ \mathbb{Q}(A) = \mathbb{E}\big[Z \mathbf{1}_A\big] , \qquad A \in \mathcal{F}
 $Z = d\mathbb{Q}/d\mathbb{P}$ yazarız ve $\mathbb{Q}$ altındaki beklenen değer için $\mathbb{E}_\mathbb{Q}$ kullanırız. $\mathbb{P}$'den $\mathbb{Q}$'ya geçişe **olasılık değişimi** (change of probability) denir.
 :::
 
-$\mathbb{Q}$ bir olasılıktır: $\mathbb{Q}(\Omega) = \mathbb{E}[Z] = 1$ ve sayılabilir toplamsallık, seriler için monoton yakınsaklıktan çıkar. Bu, N6'daki yoğunluklu ölçüdür (@prop:mct-density-measure) ve $\mathbb{P}(A) = 0$ ise $\mathbb{Q}(A) = 0$ olur. Radon ve Nikodym teoremi (N6, @thm:radn-radon-nikodym) tersini verir: $\mathcal{F}$ üzerinde bu özelliğe sahip her $\mathbb{Q}$ olasılığının, hemen hemen kesin olarak biricik bir $Z$ yoğunluğu vardır.
+$\mathbb{Q}$ bir olasılıktır: $\mathbb{Q}(\Omega) = \mathbb{E}[Z] = 1$ ve sayılabilir toplamsallık, seriler için monoton yakınsaklıktan çıkar. Bu, N6'daki yoğunluklu ölçüdür (@prop:mct-density-measure) ve $\mathbb{P}(A) = 0$ ise $\mathbb{Q}(A) = 0$ olur. Radon ve Nikodym teoremi (N6, @thm:radn-radon-nikodym) karşıtını verir: $\mathcal{F}$ üzerinde bu özelliğe sahip her $\mathbb{Q}$ olasılığının, hemen hemen kesin olarak biricik bir $Z$ yoğunluğu vardır.
 
 ::: proposition prop:pexp-change-law (Olasılık değişimi altında beklenen değerler)
 $\mathbb{Q}$, $\mathbb{P}$'ye göre $Z$ yoğunluğuna sahip olsun.

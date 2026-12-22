@@ -73,7 +73,7 @@ ve bu toplamın en küçük değerini $m = \frac{\sum x_iy_i}{\sum x_i^2}$ için
 :::
 
 ::: exercise exr:fit-converse {level=4}
-Bir tablonun adımları eşit ve $h$ olsun, bütün $k$. farkları da $s \ne 0$ sayısına eşit olsun. Tablonun noktalarının $k$. dereceden bir polinom üzerinde olduğunu ispatlayın. Bu, @prop:fit-degree önermesinin tersidir.
+Bir tablonun adımları eşit ve $h$ olsun, bütün $k$. farkları da $s \ne 0$ sayısına eşit olsun. Tablonun noktalarının $k$. dereceden bir polinom üzerinde olduğunu ispatlayın. Bu, @prop:fit-degree önermesinin karşıtıdır.
 :::
 
 ## Konuşalım

@@ -84,7 +84,7 @@ Sonlu olan $\mu(A_1)$ değerini sadeleştirin.
 
 Teoremin 2. maddesi, ölçüsü sonlu bir küme ister. $\mu$, $\mathbb{N}$ üzerindeki sayma ölçüsü ve $A_n = \{n, n + 1, \dots\}$ olsun; bu, @fig:salg-continuity içindeki sağ paneldir. Her $A_n$ sonsuzdur, bu yüzden her $n$ için $\mu(A_n) = \infty$ olur. Hiçbir sayı her $A_n$ içinde değildir, bu yüzden $\bigcap_n A_n = \emptyset$ kümesinin ölçüsü $0$'dır ve $0 \ne \lim \infty$. Bir $A_m$ kümesinin ölçüsünün sonlu olması yeterlidir, çünkü diziyi $A_m$'den başlatabiliriz.
 
-Teoremin Bölüm 3'te işe yarayan bir tersi vardır: $\mu(\emptyset) = 0$ olan ve artan diziler boyunca sürekli olan sonlu toplamsal bir $\mu$ bir ölçüdür. Gerçekten de ayrık $E_n$ için $A_N = E_1 \cup \dots \cup E_N$ sonlu birleşimleri $\bigcup_n E_n$ kümesine doğru artar ve $\mu(A_N) = \sum_{n \le N} \mu(E_n)$ olur.
+Teoremin Bölüm 3'te işe yarayan bir karşıtı vardır: $\mu(\emptyset) = 0$ olan ve artan diziler boyunca sürekli olan sonlu toplamsal bir $\mu$ bir ölçüdür. Gerçekten de ayrık $E_n$ için $A_N = E_1 \cup \dots \cup E_N$ sonlu birleşimleri $\bigcup_n E_n$ kümesine doğru artar ve $\mu(A_N) = \sum_{n \le N} \mu(E_n)$ olur.
 
 ::: check chk:salg-measures
 1. @fig:salg-weights içindeki ağırlıklar için $\mu(\{a, b, c\})$, $\mu(\{c, d, e\})$ ve $\mu(\{a, b, c\} \cup \{c, d, e\})$ değerlerini hesaplayın ve @prop:salg-subadditive önermesinin 2. maddesini kontrol edin.

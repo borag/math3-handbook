@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S16, dört işlemin ve karekökün çizilebilir uzunlukları yine çizilebilir uzunluklara dönüştürdüğünü gösterdi (@thm:cns-field). Önce bunu karmaşık sayılara genişletiriz. Sonra tersini ispatlarız: cetvel ve pergelle atılan bir adım, bir karekök almaktan fazlasını yapmaz.
+S16, dört işlemin ve karekökün çizilebilir uzunlukları yine çizilebilir uzunluklara dönüştürdüğünü gösterdi (@thm:cns-field). Önce bunu karmaşık sayılara genişletiriz. Sonra karşıtını ispatlarız: cetvel ve pergelle atılan bir adım, bir karekök almaktan fazlasını yapmaz.
 
 ## Toplamlar, çarpımlar ve karekökler
 
@@ -34,7 +34,7 @@ $\mathbb{Q}$, $\mathbb{C}$'nin en küçük alt cismi olduğundan her rasyonel sa
 
 ## Bir adım en çok bir karekök ekler
 
-Tersi için koordinatları kaydeden bir cisim gerekir. $\mathbb{R}$'nin bir $F$ alt cismi için, bir noktanın iki koordinatı da $F$'de ise o noktaya $F$ üzerinde bir nokta deriz.
+Karşıtı için koordinatları kaydeden bir cisim gerekir. $\mathbb{R}$'nin bir $F$ alt cismi için, bir noktanın iki koordinatı da $F$'de ise o noktaya $F$ üzerinde bir nokta deriz.
 
 ::: proposition prop:rcc-new-point-degree (Yeni bir noktanın derecesi 1 ya da 2'dir)
 $F$, $\mathbb{R}$'nin bir alt cismi olsun ve elimizdeki her nokta $F$ üzerinde olsun. O zaman bir adım daha atılarak elde edilen nokta, $d \geq 0$ olan bir $d \in F$ için $F(\sqrt d)$ üzerindedir. Özellikle $[F(\sqrt d) : F]$, 1 ya da 2'dir.

@@ -66,7 +66,7 @@ $v$ düşey bir doğru olsun. @thm:cop-coordinates gereği her yatay doğru ona 
 (a) Eğimi $\tfrac12$ olan paralel doğrular: yatay değişimi 2, düşey değişimi 1 olan eğim üçgenleri iki doğruda da aynıdır. (b) $P$ noktasından geçen, eğimleri $m_1$ ve $m_2$ olan doğrular. $Q$ ve $R$ noktaları, iki doğru üzerinde $P$ noktasının bir adım sağındadır ve $QR$ düşeydir, uzunluğu $|m_1 - m_2|$'dir.
 :::
 
-S14'te $-\frac{1}{m}$ sayısına $m$'nin çarpmaya göre tersinin ters işaretlisi denmişti ve bu test, bir eğim üçgenini dik açıyla döndürerek ispatlanmıştı. Burada ispat, Pisagor bağıntısını ve karşıtını kullanır. İki ispat farklı olgulara dayanır ve aynı testi verir.
+S14'te $-\frac{1}{m}$ sayısına $m$'nin çarpmaya göre karşıtının ters işaretlisi denmişti ve bu test, bir eğim üçgenini dik açıyla döndürerek ispatlanmıştı. Burada ispat, Pisagor bağıntısını ve karşıtını kullanır. İki ispat farklı olgulara dayanır ve aynı testi verir.
 
 ::: example ex:cop-foot (Bir noktanın bir doğruya uzaklığı)
 $P = (6, 1)$ noktasının $y = 2x - 1$ denklemli $\ell$ doğrusuna uzaklığını bulun.

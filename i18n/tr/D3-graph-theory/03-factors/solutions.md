@@ -106,7 +106,7 @@ $R = V(G) \setminus (S \cup T)$ olsun ve $C$, $G - S - T$ çizgesinin bir bileş
 $$ f(C) + e_G(C, T) \equiv e_H(C, S) + e_{G - H}(C, T) \pmod 2 . $$
 Demek ki her tek bileşenin ya $S$'ye giden bir $H$ ayrıtı ya da $T$'ye giden bir $G - H$ ayrıtı vardır. Tek bileşenler üzerinden toplayın:
 $$ q(S, T) \le e_H(S, R) + e_{G - H}(T, R) . $$
-$S$'nin köşelerinin $f(S)$ tane $H$ ayrıtı vardır, bu yüzden $e_H(S, R) \le f(S) - e_H(S, T)$ olur. Bir $v \in T$ köşesinin $G - S$ içinde $\deg_{G - S}(v)$ ayrıtı vardır ve bunların $f(v) - e_H(v, S)$ tanesi $H$'dedir. Bu yüzden $e_{G - H}(T, R) \le \sum_{v \in T} \deg_{G - S}(v) - f(T) + e_H(S, T)$ olur. İki sınırın toplamı koşuldur. Tutte'nin makalesi tersini düzenekten ispatlar: Tutte teoremini $G_f$ çizgesine uygular ve $G_f$ içindeki kümenin dikkatli seçimi $S$ ve $T$ kümelerini verir.
+$S$'nin köşelerinin $f(S)$ tane $H$ ayrıtı vardır, bu yüzden $e_H(S, R) \le f(S) - e_H(S, T)$ olur. Bir $v \in T$ köşesinin $G - S$ içinde $\deg_{G - S}(v)$ ayrıtı vardır ve bunların $f(v) - e_H(v, S)$ tanesi $H$'dedir. Bu yüzden $e_{G - H}(T, R) \le \sum_{v \in T} \deg_{G - S}(v) - f(T) + e_H(S, T)$ olur. İki sınırın toplamı koşuldur. Tutte'nin makalesi karşıtını düzenekten ispatlar: Tutte teoremini $G_f$ çizgesine uygular ve $G_f$ içindeki kümenin dikkatli seçimi $S$ ve $T$ kümelerini verir.
 :::
 
 ::: solution exr:fctr-sumner-square

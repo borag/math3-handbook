@@ -31,7 +31,7 @@ $C \subseteq \mathbb{R}^n$ dışbükey ve $X$ bir uzay olsun. $X \to C$ biçimin
 :::
 
 ::: exercise exr:fsp-lean {level=2 lean=true}
-Lean'de Mathlib ile şunları ispatlayın: yerel kompakt bir $X$ uzayı için $C(X, Y) \times X \to Y$ değerlendirme dönüşümü süreklidir; sürekli bir $X \times Y \to Z$ dönüşümü sürekli bir $X \to C(Y, Z)$ dönüşümü verir; yerel kompakt bir $Y$ için bunun tersi de geçerlidir. İspatların kullandığı aksiyomları yazdırın.
+Lean'de Mathlib ile şunları ispatlayın: yerel kompakt bir $X$ uzayı için $C(X, Y) \times X \to Y$ değerlendirme dönüşümü süreklidir; sürekli bir $X \times Y \to Z$ dönüşümü sürekli bir $X \to C(Y, Z)$ dönüşümü verir; yerel kompakt bir $Y$ için bunun karşıtı da geçerlidir. İspatların kullandığı aksiyomları yazdırın.
 :::
 
 ::: lean exr:fsp-lean

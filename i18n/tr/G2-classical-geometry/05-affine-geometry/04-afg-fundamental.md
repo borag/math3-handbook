@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir afin birebir örten dönüşüm doğruları doğrulara taşır. $\mathbb{R}$ üzerinde, boyut en az $2$ ise bunun tersi de doğrudur.
+Bir afin birebir örten dönüşüm doğruları doğrulara taşır. $\mathbb{R}$ üzerinde, boyut en az $2$ ise bunun karşıtı da doğrudur.
 
 ::: theorem thm:afg-fundamental (Afin geometrinin temel teoremi)
 $n \ge 2$ olsun ve $f \colon \mathbb{R}^n \to \mathbb{R}^n$, her doğruyu bir doğruya taşıyan birebir örten bir dönüşüm olsun. O zaman $f$ afindir.

@@ -95,7 +95,7 @@ $\mathbb{R}^3$ üzerindeki $\mathbf{F}(x, y, z) = (yz, \, xz + 2y, \, xy)$ alan�
 
 ## Yıldız biçimli kümeler
 
-@prop:li-conservative-closed önermesinin tersi, deliği olmayan kümelerde geçerlidir. Bu tür kümelerin en basit sınıfı, sıradaki tanımdaki sınıftır.
+@prop:li-conservative-closed önermesinin karşıtı, deliği olmayan kümelerde geçerlidir. Bu tür kümelerin en basit sınıfı, sıradaki tanımdaki sınıftır.
 
 ::: definition def:star-shaped (Yıldız biçimli küme)
 $U \subseteq \mathbb{R}^n$ kümesi, her $\mathbf{x} \in U$ için $\mathbf{c}$'den $\mathbf{x}$'e giden doğru parçası $U$ içinde kalıyorsa, bir $\mathbf{c} \in U$ noktasına göre **yıldız biçimli**dir (star-shaped).
@@ -107,7 +107,7 @@ Bir [[convex-set|dışbükey küme]], kendi her noktasına göre yıldız biçim
 (a) Beş köşeli bir yıldızın içi, merkezi $\mathbf{c}$'ye göre yıldız biçimlidir: $\mathbf{c}$'den yıldızın her noktasına giden doğru parçası yıldızın içinde kalır. Dışbükey değildir. (b) Bir halka yıldız biçimli değildir. Halkanın her $\mathbf{c}$ noktası için deliğin öbür tarafında bir $\mathbf{x}$ noktası vardır ve $\mathbf{c}$'den $\mathbf{x}$'e giden doğru parçası deliği keser.
 :::
 
-Tersinin ispatı, $\mathbf{c}$'den çıkan doğru parçaları boyunca bir integralin uç noktaya göre, yani integral değişkeni olmayan bir değişkene göre türevini alır.
+Karşıtının ispatı, $\mathbf{c}$'den çıkan doğru parçaları boyunca bir integralin uç noktaya göre, yani integral değişkeni olmayan bir değişkene göre türevini alır.
 
 ::: lemma lem:li-differentiate-under (İntegralin altında türev alma)
 $V \subseteq \mathbb{R}^n$ açık olsun ve $\varphi \colon [0, 1] \times V \to \mathbb{R}$ sürekli olsun. $\mathbf{x} \in V$ noktasının $i$'inci koordinatına göre $\partial \varphi / \partial x_i$ kısmi türevi var olsun ve $[0, 1] \times V$ üzerinde sürekli olsun. O zaman $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ fonksiyonunun kısmi türevi vardır ve şudur:

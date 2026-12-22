@@ -51,7 +51,7 @@ $$ \frac{1}{\tan^2 t} + 1 = \frac{1}{\sin^2 t} \quad \text{burada } \sin t \ne 0
 
 ## Çemberin her noktası
 
-Pisagor özdeşliği, $(\cos t, \sin t)$ noktasının birim çember üzerinde olduğunu söyler. Tersi de doğrudur: birim çemberin her noktası bu biçimdedir.
+Pisagor özdeşliği, $(\cos t, \sin t)$ noktasının birim çember üzerinde olduğunu söyler. Karşıtı da doğrudur: birim çemberin her noktası bu biçimdedir.
 
 ::: proposition prop:idn-converse (Kareleri toplamı 1 olan iki sayı)
 $a^2 + b^2 = 1$ olacak biçimde $a$ ve $b$ sayıları verilsin. O zaman $\cos t = a$ ve $\sin t = b$ olan bir $t$ sayısı vardır. $0 \le t < 2\pi$ olan böyle tek bir $t$ vardır.

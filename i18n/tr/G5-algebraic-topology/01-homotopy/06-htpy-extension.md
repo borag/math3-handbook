@@ -98,7 +98,7 @@ Teta çizgesinde $c$ ayrıtı bütün köşeleri içeren bir alt çizgedir ve b�
 $(X, A)$ çiftinin homotopi genişleme özelliği olsun ve $A \to X$ içermesi bir homotopi denkliği olsun. O zaman $A$, $X$'in bir deformasyon retraktıdır.
 :::
 
-Ayrıca, her $f \colon X \to Y$ dönüşümü için dönüşüm silindirinin $X \times \{ 0 \}$ tabanının, $M_f$ içinde $X$'in kapalı bir kopyası olduğunu da ispatsız ifade ediyoruz. $(M_f, X)$ çiftinin homotopi genişleme özelliği vardır; bunu da ispatsız ifade ediyoruz [@hatcher2002, Bölüm 0]. $f$ bir homotopi denkliği ise, $X$'in $M_f$ içine $j$ dönüşümü de öyledir, çünkü $f = r j$ ve $r$, @thm:htpy-mapping-cylinder içindeki homotopi denkliğidir. Böylece @prop:htpy-hep-retract, $X$'i $M_f$'nin bir deformasyon retraktı yapar ve $Y$ de öyledir. Bu, @prop:htpy-common-retract önermesinin tersini verir.
+Ayrıca, her $f \colon X \to Y$ dönüşümü için dönüşüm silindirinin $X \times \{ 0 \}$ tabanının, $M_f$ içinde $X$'in kapalı bir kopyası olduğunu da ispatsız ifade ediyoruz. $(M_f, X)$ çiftinin homotopi genişleme özelliği vardır; bunu da ispatsız ifade ediyoruz [@hatcher2002, Bölüm 0]. $f$ bir homotopi denkliği ise, $X$'in $M_f$ içine $j$ dönüşümü de öyledir, çünkü $f = r j$ ve $r$, @thm:htpy-mapping-cylinder içindeki homotopi denkliğidir. Böylece @prop:htpy-hep-retract, $X$'i $M_f$'nin bir deformasyon retraktı yapar ve $Y$ de öyledir. Bu, @prop:htpy-common-retract önermesinin karşıtını verir.
 
 ::: proposition prop:htpy-retract-converse (Deformasyon retraktlarıyla homotopi tipi)
 $X$ ve $Y$ uzayları, ancak ve ancak ikisinin de birer kopyasını deformasyon retraktı olarak içeren bir $Z$ uzayı varsa aynı homotopi tipindedir.

@@ -60,7 +60,7 @@ $\mathbb{Z}/30$ halkasının her idempotent elemanı, $15$, $10$ ve $6$ sayılar
 
 ## Bir halkayı ayırmak
 
-$R \times S$ halkasının $(1, 0)$ ve $(0, 1)$ idempotent elemanları iki çarpanı taşır. Tersi de doğrudur: bir idempotent eleman bir halkayı iki çarpana ayırır.
+$R \times S$ halkasının $(1, 0)$ ve $(0, 1)$ idempotent elemanları iki çarpanı taşır. Karşıtı da doğrudur: bir idempotent eleman bir halkayı iki çarpana ayırır.
 
 ::: proposition prop:rcrt-idempotent-split (Bir idempotent eleman bir halkayı ayırır)
 $R$ değişmeli bir halka ve $e$, $R$'nin bir idempotent elemanı olsun. O zaman $1 - e$ idempotenttir, $e(1 - e) = 0$ olur ve

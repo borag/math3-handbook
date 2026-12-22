@@ -47,7 +47,7 @@ $v$, $\Gamma[\psi/p]$ kümesini sağlasın ve $w$'yi @lem:plf-substitution-value
 
 Aynı ispat, $n$ formülün aynı anda yerine konması için de işler. Böylece F1'in harflerle ilgili her yasası bütün formüller için geçerlidir. $\models \neg (p \wedge q) \leftrightarrow (\neg p \vee \neg q)$ ifadesinden her $\varphi$ ve $\psi$ için $\models \neg (\varphi \wedge \psi) \leftrightarrow (\neg \varphi \vee \neg \psi)$ elde ederiz, dolayısıyla $\neg (\varphi \wedge \psi) \equiv \neg \varphi \vee \neg \psi$ olur. Harflerle yazılmış bir yasa bir şemadır: bir tabloyu kontrol etmek sonsuz sayıda totolojiyi ispatlar.
 
-Tersi doğru değildir. $(p \to q)[p/q]$ formülü $(p \to p)$ olur ve bu bir totolojidir, oysa $p \to q$ totoloji değildir.
+Karşıtı doğru değildir. $(p \to q)[p/q]$ formülü $(p \to p)$ olur ve bu bir totolojidir, oysa $p \to q$ totoloji değildir.
 
 ## Değiştirme
 

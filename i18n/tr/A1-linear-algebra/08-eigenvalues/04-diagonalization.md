@@ -58,7 +58,7 @@ $n$ tane farklı gerçek özdeğeri olan $n \times n$ boyutlu bir matris köşeg
 $n$ özdeğerin her biri için bir özvektör seçin. @thm:eigenvectors-independent gereğince bunlar $\mathbb{R}^n$ içinde $n$ bağımsız vektördür, yani bir taban oluştururlar. @thm:diagonalizable-criterion teoremini uygulayın.
 :::
 
-Bunun tersi yanlıştır. $I$ birim matrisinin yalnızca 1 özdeğeri vardır ve zaten köşegendir. @ex:eig-eigenspaces-b içindeki $B$ matrisinin 1 özdeğeri katlıdır ve özuzaylarının boyutları 2 ile 1'dir, toplam 3 eder. Yani $B$ köşegenleştirilebilirdir; $P$, $(-1, 1, 0)$, $(-1, 0, 1)$, $(1, 1, 1)$ vektörlerinden kurulur ve $D = \operatorname{diag}(1, 1, 4)$ olur.
+Bunun karşıtı yanlıştır. $I$ birim matrisinin yalnızca 1 özdeğeri vardır ve zaten köşegendir. @ex:eig-eigenspaces-b içindeki $B$ matrisinin 1 özdeğeri katlıdır ve özuzaylarının boyutları 2 ile 1'dir, toplam 3 eder. Yani $B$ köşegenleştirilebilirdir; $P$, $(-1, 1, 0)$, $(-1, 0, 1)$, $(1, 1, 1)$ vektörlerinden kurulur ve $D = \operatorname{diag}(1, 1, 4)$ olur.
 
 ::: example ex:eig-not-diagonalizable (Bir karşı örnek)
 $S = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ kayması köşegenleştirilebilir değildir. @ex:eig-eigenspaces-shear gereğince tek özuzayı $x$ eksenidir, boyutu 1'dir ve $1 < 2$. $Q = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ dönmesi de gerçek matrislerle köşegenleştirilebilir değildir, çünkü hiç gerçek özvektörü yoktur. @sec:complex-eigenvalues, karmaşık sayılara izin verildiğinde $Q$'nun köşegenleştirilebilir olduğunu ama $S$'nin olmadığını gösterir.

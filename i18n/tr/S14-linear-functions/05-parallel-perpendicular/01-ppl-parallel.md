@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir demir yolunun rayları birbirinden hep aynı uzaklıkta kalmalıdır, bu yüzden hiç kesişmezler. Bir ızgara üzerinde iki ray, $y = \tfrac{1}{2}x + 3$ ve $y = \tfrac{1}{2}x - 1$ doğruları olabilir. Bölüm 3'te, eğimleri aynı ve $y$-kesişimleri farklı olan iki doğrunun hiç kesişmediğini ispatladık. Burada bunun tersini de ispatlıyoruz: hiç kesişmeyen iki doğrunun eğimi aynıdır. Yani düşey olmayan doğrular için “paralel” ile “eğimleri eşit” aynı şeyi söyler.
+Bir demir yolunun rayları birbirinden hep aynı uzaklıkta kalmalıdır, bu yüzden hiç kesişmezler. Bir ızgara üzerinde iki ray, $y = \tfrac{1}{2}x + 3$ ve $y = \tfrac{1}{2}x - 1$ doğruları olabilir. Bölüm 3'te, eğimleri aynı ve $y$-kesişimleri farklı olan iki doğrunun hiç kesişmediğini ispatladık. Burada bunun karşıtını da ispatlıyoruz: hiç kesişmeyen iki doğrunun eğimi aynıdır. Yani düşey olmayan doğrular için “paralel” ile “eğimleri eşit” aynı şeyi söyler.
 
 ## Paralel doğrular
 

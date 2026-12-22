@@ -39,7 +39,7 @@ $x \notin S$ için $\{X = x\}$ olayı, olasılığı 0 olan $\{X \notin S\}$ ola
 
 $B$ bir Borel kümesi olsun. $B \cap S$ kümesi sayılabilirdir ve $\{X \in B \cap S\}$ olayı, $x \in B \cap S$ için $\{X = x\}$ olaylarının ayrık birleşimidir. Sayılabilir toplamsallık $\mathbb{P}(X \in B \cap S) = \sum_{x \in B \cap S} p_X(x)$ eşitliğini verir. Terimler negatif değildir, bu yüzden toplam terimlerin sırasına bağlı değildir (N1, Bölüm 4). Ayrıca $\mathbb{P}(X \in B \setminus S) \le \mathbb{P}(X \notin S) = 0$ olduğundan $\mathbb{P}(X \in B) = \mathbb{P}(X \in B \cap S)$ olur. $B = \mathbb{R}$ alırsak $\sum_{x \in S} p_X(x) = \mathbb{P}(X \in S) = 1$ buluruz.
 
-Tersi için, Bölüm 1'deki @def:discrete-probability-space tanımı, $\mathbb{P}(\{x\}) = p(x)$ olan bir $(S, \mathcal{P}(S), \mathbb{P})$ olasılık uzayı verir. Bu uzayda $X(\omega) = \omega$ olsun. Bütün alt kümelerin olay olduğu sayılabilir bir uzayda her fonksiyon bir rastgele değişkendir, $\mathbb{P}(X \in S) = 1$ olur ve $\mathbb{P}(X = x) = \mathbb{P}(\{x\}) = p(x)$ olur.
+Karşıtı için, Bölüm 1'deki @def:discrete-probability-space tanımı, $\mathbb{P}(\{x\}) = p(x)$ olan bir $(S, \mathcal{P}(S), \mathbb{P})$ olasılık uzayı verir. Bu uzayda $X(\omega) = \omega$ olsun. Bütün alt kümelerin olay olduğu sayılabilir bir uzayda her fonksiyon bir rastgele değişkendir, $\mathbb{P}(X \in S) = 1$ olur ve $\mathbb{P}(X = x) = \mathbb{P}(\{x\}) = p(x)$ olur.
 :::
 
 ::: lean prop:pmf-sums-to-one

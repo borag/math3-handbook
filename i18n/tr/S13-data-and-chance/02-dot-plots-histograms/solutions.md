@@ -146,5 +146,5 @@ $c$'nin altındaki, $c - d$ biçimindeki her değeri $c + d$ değeriyle eşleşt
 ::: solution exr:dph-sym-count
 $c$'nin altındaki her değer $d > 0$ için $c - d$ biçimindedir ve $c$'nin üstündeki her değer $d > 0$ için $c + d$ biçimindedir. Simetriden dolayı, her $d$ için $c - d$ ve $c + d$ aynı sıklığa sahiptir. $c$'nin altındaki değerlerin sayısı, bütün $d > 0$ için $c - d$ sıklıklarının toplamıdır. $c$'nin üstündeki değerlerin sayısı, aynı $d$ değerleri için $c + d$ sıklıklarının toplamıdır. İki toplamın terimleri eşittir, bu yüzden toplamlar eşittir.
 
-Tersi yanlıştır. 1, 2, 4 verisinde 2'nin altında bir değer, üstünde bir değer vardır. Ama veri 2'ye göre simetrik değildir, çünkü 1'in sıklığı 1, 3'ün sıklığı 0'dır.
+Karşıtı yanlıştır. 1, 2, 4 verisinde 2'nin altında bir değer, üstünde bir değer vardır. Ama veri 2'ye göre simetrik değildir, çünkü 1'in sıklığı 1, 3'ün sıklığı 0'dır.
 :::

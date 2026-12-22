@@ -90,7 +90,7 @@ $b = \frac12$ için pay en az $\frac34$ olduğundan $\kappa_s > 0$ olur ve indek
 
 Dört tepe noktası teoremi, çember olmayan ve $C^3$ sınıfından her basit kapalı eğri için, $\kappa_s$ işaret değiştirdiğinde de geçerlidir. Mukhopadhyaya bunu 1909'da ovaller için [@mukhopadhyaya1909], Adolf Kneser ise 1912'de bütün basit kapalı eğriler için ispatladı. Bütün basit kapalı eğriler için kısa bir ispat Robert Osserman'a aittir [@osserman1985]. O, eğriyi içeren en küçük çemberi kullanır. Eğrinin bu çemberle $n$ ayrı parçada kesiştiğini varsayalım. O zaman $n \ge 2$ olur ya da parçalardan biri çemberin bir yayıdır. Eğrinin en az $2n$ tepe noktası vardır, parçalardan biri yay ise iki tane daha vardır [@deturck2006].
 
-@thm:gpc-four-vertex ispatında $\kappa_s'$ en az dört kez işaret değiştirir, dolayısıyla $\kappa_s$ fonksiyonunun en az iki yerel maksimumu ve iki yerel minimumu vardır. Bunun tersi de doğrudur ve basit bir kapalı eğrinin eğriliği üzerindeki tek koşulun bu olduğunu gösterir.
+@thm:gpc-four-vertex ispatında $\kappa_s'$ en az dört kez işaret değiştirir, dolayısıyla $\kappa_s$ fonksiyonunun en az iki yerel maksimumu ve iki yerel minimumu vardır. Bunun karşıtı da doğrudur ve basit bir kapalı eğrinin eğriliği üzerindeki tek koşulun bu olduğunu gösterir.
 
 ::: theorem thm:gpc-dahlberg (Dahlberg)
 $\kappa$, çember üzerinde sürekli bir fonksiyon olsun ve ya sıfırdan farklı bir sabit olsun ya da en az iki yerel maksimumu ve en az iki yerel minimumu olsun. O zaman, $t$ parametreli noktadaki eğriliği $\kappa(t)$ olan basit bir kapalı eğri vardır [@dahlberg2005].

@@ -27,7 +27,7 @@ $D(f \,\|\, g) = \infty$ ise ispatlanacak bir şey yoktur. Değilse $f$-olasıl�
 $$ E_f Y = \int_{\{f > 0\}} f(x) \frac{g(x)}{f(x)} \, dx = \int_{\{f > 0\}} g(x) \, dx \le 1 . $$
 Logaritma içbükey olduğundan Jensen eşitsizliği (@thm:jensen) şunu verir:
 $$ -D(f \,\|\, g) = E_f \ln Y \le \ln E_f Y \le \ln 1 = 0 . $$
-Logaritma kesin içbükey olduğundan birinci eşitsizlik yalnızca $Y$ sabitse, yani olasılık 1 ile $Y = c$ ise eşitliğe dönüşür. İkincisi yalnızca $E_f Y = 1$ ise eşitliğe dönüşür ve bu $c = 1$ olmasını zorlar. Böylece $D = 0$ ise, $f$-olasılığı 0 olan bir küme dışında, $f > 0$ olan yerlerde $g = f$ olur. Tersi açıktır.
+Logaritma kesin içbükey olduğundan birinci eşitsizlik yalnızca $Y$ sabitse, yani olasılık 1 ile $Y = c$ ise eşitliğe dönüşür. İkincisi yalnızca $E_f Y = 1$ ise eşitliğe dönüşür ve bu $c = 1$ olmasını zorlar. Böylece $D = 0$ ise, $f$-olasılığı 0 olan bir küme dışında, $f > 0$ olan yerlerde $g = f$ olur. Karşıtı açıktır.
 :::
 
 ::: example ex:mle-kl-exponential

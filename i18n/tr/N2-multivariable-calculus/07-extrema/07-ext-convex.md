@@ -56,7 +56,7 @@ Tersine, $f$ dışbükey olsun, $\mathbf{x} \in C$ ve $\mathbf{h} \in \mathbb{R}
 2\. madde için $\mathbf{x} \ne \mathbf{y}$, $0 < t < 1$ ve $\mathbf{z} = (1 - t)\mathbf{x} + t\mathbf{y}$ olsun. O zaman $\mathbf{x} \ne \mathbf{z}$ olur ve yukarıdaki Taylor formülünün $\mathbf{z}$'den $\mathbf{x}$'e yazılmış hâlinde son terim pozitiftir. Böylece $f(\mathbf{x}) > f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{x} - \mathbf{z})$ olur ve $\mathbf{y}$ için de aynısı geçerlidir. @prop:ext-convex-tangent ispatındaki ağırlıklı toplam şimdi $(1 - t) f(\mathbf{x}) + t f(\mathbf{y}) > f(\mathbf{z})$ verir.
 :::
 
-2\. maddenin tersi geçerli değildir: $x^4 + y^4$ kesin dışbükeydir ama Hesse matrisi orijinde sıfırdır.
+2\. maddenin karşıtı geçerli değildir: $x^4 + y^4$ kesin dışbükeydir ama Hesse matrisi orijinde sıfırdır.
 
 ::: example ex:ext-convex-examples (Bazı dışbükey fonksiyonlar)
 1. $A$ simetrik bir matris olmak üzere $f(\mathbf{x}) = \tfrac12 \mathbf{x}^{\mathsf T} A \mathbf{x} - \mathbf{b}^{\mathsf T}\mathbf{x}$ kuadratik fonksiyonunun Hesse matrisi $H_f = A$'dır. $A$ pozitif yarı tanımlıysa fonksiyon dışbükeydir, $A$ pozitif tanımlıysa kesin dışbükeydir. @fig:ext-convex-bowl içindeki resimde gösterilen fonksiyonda $A = \begin{bmatrix} 1 & 1/4 \\ 1/4 & 2 \end{bmatrix}$ ve $D = 2 - \tfrac{1}{16} > 0$'dır.

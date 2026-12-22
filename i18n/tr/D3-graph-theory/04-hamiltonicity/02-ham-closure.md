@@ -123,7 +123,7 @@ for i := 1; 2*i < n; i++ {
 return true
 ```
 
-Test, `Chvatal` testini geçen her çizgenin kapanışının tam olduğunu doğrular. Tersi doğru değildir. @fig:ham-closure içindeki çizgenin dereceleri $2, 3, 3, 3, 3, 4, 4$'tür. $i = 3$ için $d_3 = 3$ ve $d_4 = 3 < 4$ olduğundan Chvátal koşulu bozulur, ama kapanış tamdır.
+Test, `Chvatal` testini geçen her çizgenin kapanışının tam olduğunu doğrular. Karşıtı doğru değildir. @fig:ham-closure içindeki çizgenin dereceleri $2, 3, 3, 3, 3, 4, 4$'tür. $i = 3$ için $d_3 = 3$ ve $d_4 = 3 < 4$ olduğundan Chvátal koşulu bozulur, ama kapanış tamdır.
 
 Chvátal koşulu, türünün en iyisidir. Bir dizi bu koşulu sağlamıyorsa, dereceleri terim terim en az bu dizi kadar büyük olan ve Hamilton çizgesi olmayan bir çizge vardır [@chvatal1972b]. Pósa'nın daha eski bir koşulu [@posa1962] özel bir durumdur.
 

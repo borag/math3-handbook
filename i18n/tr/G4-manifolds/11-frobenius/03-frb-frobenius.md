@@ -46,7 +46,7 @@ Adım 3: harita. Rankı $k - 1$ için yapılan varsayım gereğince $V$'nin $0$ 
 
 ## Değişmeli alanlar koordinat alanlarıdır
 
-Koordinat alanları değişmelidir ve bağımsızdır. Kısım 5.7 bunun tersini vaat etmişti.
+Koordinat alanları değişmelidir ve bağımsızdır. Kısım 5.7 bunun karşıtını vaat etmişti.
 
 ::: theorem thm:frb-commuting-frame (Değişmeli çatılar)
 $X_1, \dots, X_k$, $p \in M$ yakınında, bütün $i, j$ için $[X_i, X_j] = 0$ olan ve $p$ noktasında bağımsız olan pürüzsüz alanlar olsun. $p$ noktasında, $i \le k$ için $X_i = \partial/\partial x^i$ olan bir $(x^i)$ haritası vardır.

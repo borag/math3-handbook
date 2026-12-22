@@ -54,7 +54,7 @@ ve bu eleman $J$ içindedir. Dolayısıyla $I = E_{11} + \dots + E_{nn} \in J$ v
 Her sol ideal, $dI$ skaler matrisleri için $M_n(D) \cong D^{n^2}$ uzayının bir sol alt uzayıdır; bu yüzden sol ideallerin kesin azalan bir zincirinin uzunluğu en çok $n^2$'dir. Aynısı sağ idealler için de geçerlidir. Demek ki $M_n(D)$ sol ve sağ Artin halkasıdır (bkz. @def:flen-left-artinian). Son ifadeler @prop:ssm-matrix-ring, @prop:ssm-matrix-simple ve @ex:ssm-end-column ile gösterilir.
 :::
 
-Bu bölümün geri kalanı tersini ispatlar. Sol Artin halkası olan basit bir halka bir $M_n(D)$ halkasıdır (@thm:artw-wedderburn) ve yarı basit bir halka bu tür halkaların çarpımıdır (@thm:artw-artin-wedderburn).
+Bu bölümün geri kalanı karşıtını ispatlar. Sol Artin halkası olan basit bir halka bir $M_n(D)$ halkasıdır (@thm:artw-wedderburn) ve yarı basit bir halka bu tür halkaların çarpımıdır (@thm:artw-artin-wedderburn).
 
 ::: pitfall pit:artw-end-op
 $\operatorname{End}_{M_n(D)}(D^n)$ halkası $D^{\mathrm{op}}$'dir, $D$ değil. $\rho_d(v) = vd$ dönüşümü doğrusaldır ve $\rho_d \rho_{d'}(v) = v d' d$ olduğundan $\rho_d \rho_{d'} = \rho_{d'd}$ olur. Bir cisimde ya da $q \mapsto \bar q$ ile kendi karşıt halkasına izomorf olan $\mathbb{H}$ kuaterniyonlarında bu fark görünmez. Genelde görünür, bu yüzden tarafı takip edin.

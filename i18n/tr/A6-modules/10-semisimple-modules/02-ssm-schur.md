@@ -48,7 +48,7 @@ Aynısı bir grup cebirinde de olur. $C_3 = \langle g \rangle$ devirli grubu, $x
 
 Sonlu boyut da gereklidir. Rasyonel fonksiyonların $k(t)$ cismi, her cisim gibi, kendi üzerinde basit bir modüldür. Onun $k(t)$ üzerindeki endomorfizmaları, $k(t)$'nin elemanlarıyla çarpımlardır ve bu, $k$'den büyüktür (@exr:ssm-which-simple).
 
-::: pitfall pit:ssm-schur-converse (Tersi doğru değildir)
+::: pitfall pit:ssm-schur-converse (Karşıtı doğru değildir)
 Endomorfizma halkası bir bölme halkası olan bir modül basit olmak zorunda değildir. $R = T_2(k)$, bir $k$ cismi üzerindeki üst üçgen matrisler ve $M = k^2$ sütun modülü olsun. Bir $R$-doğrusal dönüşüm, $E_{11}$, $E_{12}$ ve $E_{22}$ ile değişen bir $B$ matrisidir. Birinci koşul $B$'yi köşegen yapar, $B = \operatorname{diag}(a, b)$, ikinci koşul ise $a = b$ verir. Yani $\operatorname{End}_R(M) = k$ olur ve bu bir cisimdir. Ama $k e_1$ bir alt modüldür, bu yüzden $M$ basit değildir.
 :::
 

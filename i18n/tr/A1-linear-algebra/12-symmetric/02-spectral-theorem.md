@@ -25,7 +25,7 @@ Gerçek bir $A$ kare matrisinin, $Q$ ve $\Lambda$ gerçek olmak üzere bir $A = 
 ::: proof
 $A = Q\Lambda Q^{\mathsf T}$ ise $A^{\mathsf T} = (Q^{\mathsf T})^{\mathsf T}\Lambda^{\mathsf T}Q^{\mathsf T} = Q\Lambda Q^{\mathsf T} = A$ olur, çünkü bir köşegen matris kendi devriğine eşittir.
 
-Tersi için $n$ boyutu üzerinden tümevarım kullanırız. $1 \times 1$ bir $[a]$ matrisi $[1][a][1]$ biçimindedir. $n \ge 2$ olsun ve boyutu $n - 1$ olan her gerçek simetrik matrisin bir spektral ayrışımı olduğunu varsayalım. $A$, boyutu $n$ olan gerçek simetrik bir matris olsun.
+Karşıtı için $n$ boyutu üzerinden tümevarım kullanırız. $1 \times 1$ bir $[a]$ matrisi $[1][a][1]$ biçimindedir. $n \ge 2$ olsun ve boyutu $n - 1$ olan her gerçek simetrik matrisin bir spektral ayrışımı olduğunu varsayalım. $A$, boyutu $n$ olan gerçek simetrik bir matris olsun.
 
 $A$'nın karakteristik polinomunun, cebirin temel teoremine göre, belki karmaşık olan bir kökü vardır. @thm:symmetric-real-eigenvalues gereğince bu $\lambda_1$ kökü gerçektir ve gerçek bir özvektörü vardır. Onu uzunluğuna bölerek bir $\mathbf{q}_1$ birim özvektörü elde edin. $\mathbf{q}_1$'i $\mathbb{R}^n$'nin $\mathbf{q}_1, \mathbf{w}_2, \dots, \mathbf{w}_n$ ortonormal tabanına tamamlayın: bir taban oluşturacak biçimde $n - 1$ vektör ekleyin ve @thm:gram-schmidt içindeki Gram-Schmidt yöntemini uygulayın; bu yöntem ilk vektör olarak $\mathbf{q}_1$'i korur. $Q_1$, sütunları bu vektörler olan ortogonal matris olsun ve $B = Q_1^{\mathsf T}AQ_1$ matrisine bakın.
 

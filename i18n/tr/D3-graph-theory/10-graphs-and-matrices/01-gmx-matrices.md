@@ -70,7 +70,7 @@ Spektrumları aynı olan iki çizge **eşspektrumlu**dur (cospectral).
 ::: lean def:gmx-cospectral
 :::
 
-İzomorf çizgeler eşspektrumludur. Tersi geçerli değildir. @prop:gmx-spectra-examples gereğince $K_{1,4}$ yıldızının spektrumu $2, 0, 0, 0, -2$'dir. $C_4$ döngüsünün özdeğerleri $2, 0, 0, -2$'dir ve yalıtılmış bir köşe 0 özdeğerini ekler. Yani $K_{1,4}$ ile fazladan bir köşeli $C_4$, @fig:gmx-cospectral içinde görüldüğü gibi eşspektrumludur. Bunlardan biri bağlantılı, öbürü değildir ve dereceleri farklıdır. Yani spektrum bir çizgenin bağlantılı olup olmadığını söylemez. Ama $n$'yi, $m$'yi ve üçgen sayısını söyler. İki çizgenin Laplace spektrumları farklıdır: yıldız için $0, 1, 1, 1, 5$, öbür çizge için $0, 0, 2, 2, 4$. @thm:laplacian-components gereğince iki sıfır, iki bileşeni gösterir.
+İzomorf çizgeler eşspektrumludur. Karşıtı geçerli değildir. @prop:gmx-spectra-examples gereğince $K_{1,4}$ yıldızının spektrumu $2, 0, 0, 0, -2$'dir. $C_4$ döngüsünün özdeğerleri $2, 0, 0, -2$'dir ve yalıtılmış bir köşe 0 özdeğerini ekler. Yani $K_{1,4}$ ile fazladan bir köşeli $C_4$, @fig:gmx-cospectral içinde görüldüğü gibi eşspektrumludur. Bunlardan biri bağlantılı, öbürü değildir ve dereceleri farklıdır. Yani spektrum bir çizgenin bağlantılı olup olmadığını söylemez. Ama $n$'yi, $m$'yi ve üçgen sayısını söyler. İki çizgenin Laplace spektrumları farklıdır: yıldız için $0, 1, 1, 1, 5$, öbür çizge için $0, 0, 2, 2, 4$. @thm:laplacian-components gereğince iki sıfır, iki bileşeni gösterir.
 
 ::: figure fig:gmx-cospectral {fig=d3-gmx-cospectral width=0.55}
 Beş köşeli iki eşspektrumlu çizge. Solda: $K_{1,4}$ yıldızı. Sağda: $C_4$ döngüsü ve ayrıtı olmayan bir köşe. İkisinin de spektrumu $2, 0, 0, 0, -2$'dir.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir Hamilton döngüsü için bilinen verimli bir test yoktur. Problem NP-tamdır; Karp'ın 21 probleminden biridir [@karp1972]. D12 Algoritmalar ve D14 Hesaplama Karmaşıklığı bunun ne anlama geldiğini açıklar. Bu yüzden P = NP olmadıkça bu bölümdeki yeter koşulların, kontrolü kolay bir tersi olamaz. Bu kısım, bütün sıralar üzerinden yapılan bir aramadan çok daha hızlı, kesin bir algoritma ve yoğun çizgeler için hızlı bir sezgisel yöntem verir.
+Bir Hamilton döngüsü için bilinen verimli bir test yoktur. Problem NP-tamdır; Karp'ın 21 probleminden biridir [@karp1972]. D12 Algoritmalar ve D14 Hesaplama Karmaşıklığı bunun ne anlama geldiğini açıklar. Bu yüzden P = NP olmadıkça bu bölümdeki yeter koşulların, kontrolü kolay bir karşıtı olamaz. Bu kısım, bütün sıralar üzerinden yapılan bir aramadan çok daha hızlı, kesin bir algoritma ve yoğun çizgeler için hızlı bir sezgisel yöntem verir.
 
 ## Alt kümeler üzerinde dinamik programlama
 

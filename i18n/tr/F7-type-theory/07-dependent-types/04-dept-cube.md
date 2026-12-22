@@ -126,7 +126,7 @@ F sisteminin (@def:sysf-typing) tiplerini ve terimlerini şöyle çevirin: $\for
 Şimdi türetim üzerinde, bütün bu $\Theta$ bağlamları için tümevarım yapın. var, ${\to}\mathrm{I}$ ve ${\to}\mathrm{E}$ kuralları sırasıyla start ile weakening, abstraction ve application kurallarına dönüşür. ${\forall}\mathrm{I}$ için $X \notin \operatorname{FTV}(\Gamma)$ olmak üzere $\Gamma \vdash M : A$ olsun. O zaman $\Theta, X : *$ gereken biçimde bir bağlamdır, çünkü $\Gamma'$ içindeki hiçbir tip $X$'i kullanmaz. Tümevarım hipotezi $\Theta, X : * \vdash M' : A'$ verir ve abstraction $\Theta \vdash \lambda X{:}*.M' : \Pi X{:}*.A'$ verir. ${\forall}\mathrm{E}$ için birinci iddia $\Theta \vdash B' : *$ verir, application kuralı $\Theta \vdash M'\,B' : A'[X := B']$ verir ve $A'[X := B']$, $A[X := B]$'nin çevirisidir.
 :::
 
-Tersi de geçerlidir [@barendregt1992].
+Karşıtı da geçerlidir [@barendregt1992].
 
 ::: check chk:dept-cube
 1. $\mathrm{Nat} \to *$ türü hangi kuralı gerektirir ve hangi köşelerde bu kural vardır?

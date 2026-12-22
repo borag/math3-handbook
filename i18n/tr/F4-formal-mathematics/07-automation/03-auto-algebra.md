@@ -49,7 +49,7 @@ $e_1$ ve $e_2$, $x_1, \dots, x_n$ değişkenlerinden, tam sayılardan, toplamada
 ::: proof
 Normal biçimi hesaplayan her adım, değişmeli bir halkanın bir aksiyomunu kullanır: dağılma özelliği, birleşme özelliği, değişme özelliği ya da $0$ ile $1$ için kurallar. Bu yüzden her değişmeli halkada, her ifade değişkenlerin bütün değerleri için kendi normal biçimine eşittir. $e_1$ ile $e_2$'nin normal biçimleri aynıysa, her değişmeli halkada $e_1 = e_2$ olur.
 
-Tersi için, tam sayı katsayılı polinomların $\mathbb{Z}[x_1, \dots, x_n]$ halkasını alın ve her değişkene $x_i$'nin kendisini değer olarak verin. Bir polinom, tam sayı katsayılı tek terimlilerin sonlu bir toplamıdır ve iki polinom ancak ve ancak her tek terimlide katsayıları aynı ise eşittir. Bir normal biçim, sabit bir sırayla yazılmış böyle bir toplamdır. Bu yüzden $e_1$ ile $e_2$'nin normal biçimleri farklıysa, $e_1$ ile $e_2$ farklı polinomlardır ve $e_1 = e_2$ bu halkada geçerli olmaz.
+Karşıtı için, tam sayı katsayılı polinomların $\mathbb{Z}[x_1, \dots, x_n]$ halkasını alın ve her değişkene $x_i$'nin kendisini değer olarak verin. Bir polinom, tam sayı katsayılı tek terimlilerin sonlu bir toplamıdır ve iki polinom ancak ve ancak her tek terimlide katsayıları aynı ise eşittir. Bir normal biçim, sabit bir sırayla yazılmış böyle bir toplamdır. Bu yüzden $e_1$ ile $e_2$'nin normal biçimleri farklıysa, $e_1$ ile $e_2$ farklı polinomlardır ve $e_1 = e_2$ bu halkada geçerli olmaz.
 :::
 
 Yani `ring`, değişmeli halkaların denklemleri için bir karar yöntemidir (@def:auto-decision-procedure). İki normal biçimi hesaplar ve bunlar aynıysa, her tarafın ortak biçime eşit olduğunu gösteren bir ispat kurar. Sonra çekirdek bu ispatı denetler. Normal biçim, `ring` taktiğinin neyi ispatlamadığını da açıklar:

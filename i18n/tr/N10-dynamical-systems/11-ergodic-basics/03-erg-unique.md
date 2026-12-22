@@ -23,7 +23,7 @@ Tersine, her $\varphi \in C(X)$ için $A_n \varphi$ ortalamaları bir sabite dü
 ::: proof
 Yakınsamanın bir $\varphi$ için bozulduğunu varsayalım. O zaman bir $\varepsilon > 0$, $x_i$ noktaları ve $n_i \to \infty$ vardır ve her $i$ için $|A_{n_i} \varphi(x_i) - J(\varphi)| \ge \varepsilon$ olur. @thm:erg-krylov-bogolyubov gereğince, $\psi \mapsto A_{n_i} \psi(x_i)$ fonksiyonellerinin bir alt dizisi bir değişmez $J'$ integraline yakınsar ve $|J'(\varphi) - J(\varphi)| \ge \varepsilon$ olur. Demek ki $J' \ne J$ olur, bu da varsayımla çelişir.
 
-Tersi için, $A_n \varphi$ ortalamaları $c(\varphi)$ sabitine düzgün yakınsasın ve $J$ herhangi bir değişmez integral olsun. Doğrusallık ve değişmezlik gereğince $J(A_n \varphi) = \frac1n \sum_{k<n} J(\varphi \circ f^k) = J(\varphi)$ olur. Ayrıca $|J(A_n \varphi) - c(\varphi)| \le \|A_n \varphi - c(\varphi)\| \to 0$ olur. Böylece her $\varphi$ için $J(\varphi) = c(\varphi)$ olur ve $J$ belirlenmiş olur.
+Karşıtı için, $A_n \varphi$ ortalamaları $c(\varphi)$ sabitine düzgün yakınsasın ve $J$ herhangi bir değişmez integral olsun. Doğrusallık ve değişmezlik gereğince $J(A_n \varphi) = \frac1n \sum_{k<n} J(\varphi \circ f^k) = J(\varphi)$ olur. Ayrıca $|J(A_n \varphi) - c(\varphi)| \le \|A_n \varphi - c(\varphi)\| \to 0$ olur. Böylece her $\varphi$ için $J(\varphi) = c(\varphi)$ olur ve $J$ belirlenmiş olur.
 :::
 
 Güçlü olan kısım düzgün yakınsamadır. Ortalamalar her noktada yakınsar, istisnai başlangıç noktası yoktur ve yakınsama hızı başlangıç noktasına bağlı değildir.

@@ -59,7 +59,7 @@ $$ (x, y)^2 = (x^2, xy, y^2) \subsetneq (x^2, y) \subsetneq (x, y) , $$
 bu yüzden $Q$, iki ardışık kuvvetin kesin olarak arasında yer alır.
 
 ::: pitfall pit:noeth-prime-power (Bir asalın kuvveti primer olmak zorunda değildir)
-Tersi de geçersizdir. $R = F[x, y, z]/(xy - z^2)$ olsun ve $P$, $x$ ile $z$'nin sınıfları tarafından üretilen asal ideal olsun; $R/P \cong F[y]$ olur. O zaman $xy = z^2 \in P^2$ olur. Ama $x \notin P^2$ ve $y$'nin hiçbir kuvveti $P$ içinde değildir, bu yüzden $P^2$ primer değildir. Fakat maksimal bir idealin kuvveti her zaman primerdir ve @exr:noeth-two-decompositions bunu $(x, y)^2$ için ispatlar.
+Karşıtı da geçersizdir. $R = F[x, y, z]/(xy - z^2)$ olsun ve $P$, $x$ ile $z$'nin sınıfları tarafından üretilen asal ideal olsun; $R/P \cong F[y]$ olur. O zaman $xy = z^2 \in P^2$ olur. Ama $x \notin P^2$ ve $y$'nin hiçbir kuvveti $P$ içinde değildir, bu yüzden $P^2$ primer değildir. Fakat maksimal bir idealin kuvveti her zaman primerdir ve @exr:noeth-two-decompositions bunu $(x, y)^2$ için ispatlar.
 :::
 
 ## Lasker ve Noether teoremi

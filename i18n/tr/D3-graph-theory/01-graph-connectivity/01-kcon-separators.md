@@ -17,7 +17,7 @@ $G - S$ çizgesinin birden fazla [[connected-component|bileşeni]] varsa $S \sub
 ::: lean def:kcon-separating-set
 :::
 
-$x$'i $y$'den ayıran bir küme, $x$'ten $y$'ye giden her yolu keser ve bunun tersi de doğrudur. $x$ ve $y$ komşuysa, diğer köşelerden oluşan hiçbir küme onları ayıramaz. @fig:kcon-opening içinde $\{d\}$ kümesi $a$'yı $e$'den, $\{a, c\}$ kümesi $b$'yi $d$'den ayırır.
+$x$'i $y$'den ayıran bir küme, $x$'ten $y$'ye giden her yolu keser ve bunun karşıtı da doğrudur. $x$ ve $y$ komşuysa, diğer köşelerden oluşan hiçbir küme onları ayıramaz. @fig:kcon-opening içinde $\{d\}$ kümesi $a$'yı $e$'den, $\{a, c\}$ kümesi $b$'yi $d$'den ayırır.
 
 ::: definition def:kcon-connectivity (Bağlantılılık)
 $G - S$ bağlantısız olacak ya da yalnızca bir köşesi kalacak biçimdeki $S \subseteq V(G)$ kümelerinin en küçük boyutuna $G$ çizgesinin **bağlantılılık** (connectivity) sayısı denir ve bu sayı $\kappa(G)$ ile gösterilir.

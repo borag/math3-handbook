@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@thm:irrt-mod-p gereğince, bir asal modülünde indirgenemez olan monik bir polinom $\mathbb{Q}$ üzerinde indirgenemezdir. Tersinin de doğru olmasını umabiliriz: indirgenemez bir polinom, bir asal modülünde indirgenemez kalmalıdır. Bu kısım, bu umudun $x^4 + 1$ için bile boşa çıktığını gösterir.
+@thm:irrt-mod-p gereğince, bir asal modülünde indirgenemez olan monik bir polinom $\mathbb{Q}$ üzerinde indirgenemezdir. Karşıtının da doğru olmasını umabiliriz: indirgenemez bir polinom, bir asal modülünde indirgenemez kalmalıdır. Bu kısım, bu umudun $x^4 + 1$ için bile boşa çıktığını gösterir.
 
 ## Önerme
 

@@ -75,7 +75,7 @@ Köşegenlerinin dört yarısı eşit olan bir dikdörtgen, köşegenleri dik a�
 :::
 
 ::: pitfall pit:cng-converse (Bir bilgi ve karşıtı)
-Dikdörtgenin köşegenleri eşittir. Bir öğrenci bunu tersinden okur: “Köşegenleri eşit olan bir dörtgen dikdörtgendir.” Bu yanlıştır. Birinin orta noktasında, ötekinin bir ucundan 1 cm uzakta dik açıyla kesişen 6 cm'lik iki doğru parçası çizin. Dört uç, köşegenleri eşit olan bir deltoit oluşturur ve bu deltoidin hiç dik açısı yoktur. Karşıtı yalnızca paralelkenar için geçerlidir. @exr:cng-rectangle-test bunu gösterir.
+Dikdörtgenin köşegenleri eşittir. Bir öğrenci bunu karşıtından okur: “Köşegenleri eşit olan bir dörtgen dikdörtgendir.” Bu yanlıştır. Birinin orta noktasında, ötekinin bir ucundan 1 cm uzakta dik açıyla kesişen 6 cm'lik iki doğru parçası çizin. Dört uç, köşegenleri eşit olan bir deltoit oluşturur ve bu deltoidin hiç dik açısı yoktur. Karşıtı yalnızca paralelkenar için geçerlidir. @exr:cng-rectangle-test bunu gösterir.
 :::
 
 ::: example ex:cng-rhombus (Eşkenar dörtgenin bir köşegeni)

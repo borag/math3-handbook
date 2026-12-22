@@ -37,7 +37,7 @@ $\mathrm{fst}$ için $C = A$ alın. $c$ için öncül $\Gamma, x : A, y : B \vda
 $\mathrm{snd}$ için $C = B[x := \mathrm{fst}\,z]$ alın. $c$ için öncül $y : B[x := \mathrm{fst}\,(x, y)]$ ister. $\mathrm{fst}\,(x, y)$, $x$'e hesaplanır, bu yüzden bu tip hesaplama farkıyla $B$'ye eşittir. Sonuç $\mathrm{snd}\,p : B[x := \mathrm{fst}\,p]$'dir ve $\mathrm{snd}\,(a, b)$ aynı biçimde $b$'ye hesaplanır.
 :::
 
-Tersi için η-kuralı gerekir: $p$, hesaplama farkıyla $(\mathrm{fst}\,p, \mathrm{snd}\,p)$'ye eşittir (@exr:dept-elim-from-proj). İzdüşümleri olan ya da bağımlı eleyicisi olan bir Σ-tipine güçlü toplam denir.
+Karşıtı için η-kuralı gerekir: $p$, hesaplama farkıyla $(\mathrm{fst}\,p, \mathrm{snd}\,p)$'ye eşittir (@exr:dept-elim-from-proj). İzdüşümleri olan ya da bağımlı eleyicisi olan bir Σ-tipine güçlü toplam denir.
 
 Tip olarak önermeler anlayışında $\Sigma x{:}A.\,P\,x$ tipinin bir terimi, $P\,x$ olacak şekilde bir $x$ bulunduğunun ispatıdır ve $\mathrm{fst}$ onun tanığını verir. Zayıf toplamın yalnızca eleyicisi vardır ve bu eleyicideki $C$ tipinde $z$ serbest değildir. $C := A$ ile yine $\mathrm{fst}$ elde edilir, ama $\mathrm{snd}$ elde edilmez.
 

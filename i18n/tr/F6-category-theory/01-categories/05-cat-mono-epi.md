@@ -60,7 +60,7 @@ $\mathsf{Set}$, $\mathsf{Grp}$, $\mathsf{Ab}$, $\mathsf{Ring}$, $\mathsf{Vect}_K
 ::: proof
 $m \colon X \to Y$ birebir olsun ve $m \circ g = m \circ h$ olsun. O zaman her $w$ için $m(g(w)) = m(h(w))$ olur, yani $g(w) = h(w)$ ve $g = h$ dönüşüm olarak eşittir. Bu kategorilerin her birinde bir morfizma kendi dönüşümüyle belirlenir, bu yüzden $g = h$ morfizma olarak da eşittir.
 
-Tersi için $m$ bir monomorfizma olsun ve $X$ içinde $x \neq x'$ olsun. Bir test nesnesi $T$ ve $x$ ile $x'$ elemanlarını seçen $g, h \colon T \to X$ morfizmalarını alın:
+Karşıtı için $m$ bir monomorfizma olsun ve $X$ içinde $x \neq x'$ olsun. Bir test nesnesi $T$ ve $x$ ile $x'$ elemanlarını seçen $g, h \colon T \to X$ morfizmalarını alın:
 
 1. $\mathsf{Set}$ ve $\mathsf{Top}$ içinde $T$ tek noktalı bir küme ya da uzaydır, $g$ ve $h$ değerleri $x$ ve $x'$ olan sabit dönüşümlerdir;
 2. $\mathsf{Grp}$ ve $\mathsf{Ab}$ içinde $T = \mathbb{Z}$, $g(n) = x^n$ ve $h(n) = x'^n$ olur; toplamsal gösterimde bunlar $nx$ ve $nx'$ diye yazılır;
@@ -116,7 +116,7 @@ $\mathsf{Grp}$ içinde bir morfizma, ancak ve ancak örten ise epimorfizmadır.
 :::
 
 ::: proof
-Örten bir homomorfizma, $\mathsf{Set}$ içindeki gibi sağdan sadeleşir. Tersi için $f \colon G \to H$ bir homomorfizma olsun ve görüntüsü $K = f(G)$, $H$'nin tamamı olmasın. $H$'den çıkan, $K$ üzerinde aynı olan ama birbirinden farklı iki $g_1, g_2$ homomorfizması kuracağız [@linderholm1970].
+Örten bir homomorfizma, $\mathsf{Set}$ içindeki gibi sağdan sadeleşir. Karşıtı için $f \colon G \to H$ bir homomorfizma olsun ve görüntüsü $K = f(G)$, $H$'nin tamamı olmasın. $H$'den çıkan, $K$ üzerinde aynı olan ama birbirinden farklı iki $g_1, g_2$ homomorfizması kuracağız [@linderholm1970].
 
 $X$, $K$'nin $H$ içindeki $yK$ sol yan kümelerinin kümesi ile yeni bir $\infty$ noktasının birleşimi olsun. $\operatorname{Sym}(X)$, $X$'in birebir örten dönüşümlerinin grubu olsun. $g_1 \colon H \to \operatorname{Sym}(X)$ dönüşümünü $g_1(h)(yK) = hyK$ ve $g_1(h)(\infty) = \infty$ ile tanımlayın. Bu, $H$'nin kendi yan kümeleri üzerindeki etkisidir, bu yüzden $g_1$ bir homomorfizmadır. $\sigma \in \operatorname{Sym}(X)$, $K$ yan kümesi ile $\infty$ noktasını yer değiştirsin ve öbür noktaları sabit bıraksın. $g_2(h) = \sigma \, g_1(h) \, \sigma^{-1}$ olsun. Bir homomorfizmanın eşlemesi yine bir homomorfizmadır.
 

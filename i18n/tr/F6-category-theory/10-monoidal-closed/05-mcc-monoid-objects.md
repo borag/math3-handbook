@@ -70,7 +70,7 @@ ve bunlar @def:mnd-monad tanımının yasalarıdır. İki doğal dönüşüm, bi
 Bir monad, bileşkeyle endofunktörlerde bir monoid nesnesidir; burada bir $M$ monoidinin $T = M \times -$ monadı için gösterilmiştir. Solda: $\mu \colon T T \to T$'nin bir monoid nesnesi olarak birleşme özelliği; burada $T T$, $T \circ T$ bileşkesidir. $\mu \otimes 1_T$ morfizması $\mu T$ yatay bileşkesidir, $1_T \otimes \mu$ ise $T \mu$'dür. Sağda: toplamaya göre $M = \mathbb{Z}/3$ için $\mathsf{Set}$ üzerindeki $T = M \times -$ monadı, $X = \{a, b\}$ kümesinde. $T T T(X)$'in $(1, (2, (0, a)))$ elemanı iki yolda da $(0, a)$'ya gider. Program iki yolu $T T T(X)$'in $54$ elemanının hepsinde, birim yasalarını da $\eta(x) = (0, x)$ ile kontrol eder. Ayrıca $\{0, 1, 2\}$ üzerindeki $3^9$ ikili işlemin hepsini dolaşır. Monad yasaları bunların tam olarak $11$ tanesi için geçerlidir; bunlar, birimi $0$ olan birleşmeli işlemlerdir.
 :::
 
-Şeklin son kontrolü tersini küçük bir durumda gösterir. Bölüm 8'in liste monadı da bir monoid nesnesidir ve çarpması, listelerden oluşan bir listeyi düzleştirir.
+Şeklin son kontrolü karşıtını küçük bir durumda gösterir. Bölüm 8'in liste monadı da bir monoid nesnesidir ve çarpması, listelerden oluşan bir listeyi düzleştirir.
 
 ::: check chk:mcc-monoid-objects
 1. $(\mathsf{Set}, \times, 1)$'in, nesnesi iki elemanlı bir küme olan bütün monoid nesnelerini izomorfizma farkıyla bulun.

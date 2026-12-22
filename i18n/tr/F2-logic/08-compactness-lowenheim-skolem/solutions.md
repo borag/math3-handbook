@@ -120,7 +120,7 @@ $A$'nın her demeti bir $A_k$ kümesindedir, bu yüzden $\mathfrak{A}$ iyi tanı
 :::
 
 ::: solution exr:lsk-finite-below
-$T$'nin böyle bir küme olduğunu varsayın. O zaman $(\mathbb{N}, <)$, $T$'nin bir modelidir. $c, c_0, c_1, \dots$ sabitlerini ve $c_i < c$ ile $i \neq j$ için $\neg c_i = c_j$ cümlelerini ekleyin. Sonlu bir parçanın, $c$ büyük bir değerle yorumlanan bir $(\mathbb{N}, <)$ modeli vardır. Kümenin tamamının bir modelinde altında sonsuz sayıda eleman bulunan bir eleman vardır; bu bir çelişkidir. Her elemanın altında sonlu sayıda eleman bulunan bir doğrusal sıralama bir iyi sıralamadır: boş olmayan bir alt kümeden bir $x$ elemanı alın; alt kümenin $x$'e eşit ya da $x$'in altında olan sonlu sayıdaki elemanının en küçüğü, alt kümenin en küçük elemanıdır. Tersi doğru değildir: bütün sayıların üstüne bir eleman eklenmiş $\mathbb{N}$ bir iyi sıralamadır ve yeni elemanın altında sonsuz sayıda eleman vardır.
+$T$'nin böyle bir küme olduğunu varsayın. O zaman $(\mathbb{N}, <)$, $T$'nin bir modelidir. $c, c_0, c_1, \dots$ sabitlerini ve $c_i < c$ ile $i \neq j$ için $\neg c_i = c_j$ cümlelerini ekleyin. Sonlu bir parçanın, $c$ büyük bir değerle yorumlanan bir $(\mathbb{N}, <)$ modeli vardır. Kümenin tamamının bir modelinde altında sonsuz sayıda eleman bulunan bir eleman vardır; bu bir çelişkidir. Her elemanın altında sonlu sayıda eleman bulunan bir doğrusal sıralama bir iyi sıralamadır: boş olmayan bir alt kümeden bir $x$ elemanı alın; alt kümenin $x$'e eşit ya da $x$'in altında olan sonlu sayıdaki elemanının en küçüğü, alt kümenin en küçük elemanıdır. Karşıtı doğru değildir: bütün sayıların üstüne bir eleman eklenmiş $\mathbb{N}$ bir iyi sıralamadır ve yeni elemanın altında sonsuz sayıda eleman vardır.
 :::
 
 ::: solution exr:lsk-connected

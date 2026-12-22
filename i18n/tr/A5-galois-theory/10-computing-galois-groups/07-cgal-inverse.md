@@ -29,7 +29,7 @@ $$ G \cong (\mathbb{Z}/p_1)^\times \times \dots \times (\mathbb{Z}/p_r)^\times \
 2. $A = C_2 \times C_2$ için $p_1 = 3$ ve $p_2 = 5$ alın. O zaman $G \cong C_2 \times C_4$ olur ve $E$, karelerin sabit cismidir. @prop:cycl-quadratic-subfield gereğince $\sqrt{-3} \in \mathbb{Q}(\zeta_3)$ ve $\sqrt 5 \in \mathbb{Q}(\zeta_5)$ olduğundan $E = \mathbb{Q}(\sqrt{-3}, \sqrt 5)$ bulunur.
 :::
 
-Kronecker-Weber teoremi (@thm:cycl-kronecker-weber) tersini ekler: $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cismin içindedir. Yani $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cisimde yer alır. Ama her zaman, ispatın kullandığı, $m$'nin tek ve kareden arınmış olduğu $\mathbb{Q}(\zeta_m)$ cisimlerinden birinde yer almaz; örneğin $\mathbb{Q}(i)$ yer almaz.
+Kronecker-Weber teoremi (@thm:cycl-kronecker-weber) karşıtını ekler: $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cismin içindedir. Yani $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cisimde yer alır. Ama her zaman, ispatın kullandığı, $m$'nin tek ve kareden arınmış olduğu $\mathbb{Q}(\zeta_m)$ cisimlerinden birinde yer almaz; örneğin $\mathbb{Q}(i)$ yer almaz.
 
 ## Değişmeli grupların ötesi
 

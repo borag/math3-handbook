@@ -123,7 +123,7 @@ $fg$ içinde $x^{i + j}$'in katsayısı $\sum_k a_k b_{i + j - k}$'dir. $k < i$ 
 ::: solution exr:pring-pid-field
 1. $f \mapsto f(0)$ dönüşümü $R[x]$'ten $R$ üzerine bir homomorfizmadır. Monik $x$ ile bölme $f = xq + f(0)$ verir, bu yüzden çekirdeği $(x)$'tir ve @thm:rquo-first-isomorphism gereğince $R[x]/(x) \cong R$.
 2. $R$ tamlık bölgesi olduğundan $(x)$ asal idealdir (@thm:rquo-prime-maximal), bu yüzden $x$ asal elemandır (@prop:ufd-prime-ideal), dolayısıyla indirgenemezdir. Bir PID'de @prop:ufd-pid-irreducible-maximal, $(x)$'in maksimal olduğunu söyler. Böylece $R \cong R[x]/(x)$ bir cisimdir.
-3. $R$ cisim ise @cor:ufd-polynomial-field gereğince $R[x]$ bir PID'dir. 2. madde tersini verir.
+3. $R$ cisim ise @cor:ufd-polynomial-field gereğince $R[x]$ bir PID'dir. 2. madde karşıtını verir.
 4. $(a, x)$ idealini alın. $(a, x) = (d)$ olsun. O zaman $d \mid a$, bu yüzden $\deg d = 0$ ve $d \in R$. Ayrıca $d \mid x$, bu yüzden $x = d h$ olur ve baş katsayıları karşılaştırmak $d$'nin tersinir olduğunu gösterir. Böylece $1 \in (a, x)$ olur; $1 = ag + xh$ yazılabilir. Sabit terimler $1 = a g(0)$ verir, bu yüzden $a$ tersinirdir ve bu $a$'nın seçimiyle çelişir.
 :::
 

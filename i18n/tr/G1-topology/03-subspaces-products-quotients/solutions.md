@@ -107,7 +107,7 @@ $f$ örten olduğundan her $y \in Y$, bir $x$ için $f(x)$ biçimindedir ve $g$,
 :::
 
 ::: solution exr:spq-box-fails
-1. Bir $y$ noktası çevresindeki bir temel açık küme, sonlu sayıda $n_1, \dots, n_m$ koordinatını açık aralıklarla kısıtlar. Her koordinat dizisi yakınsıyorsa, $k$-inci nokta $k$ yeterince büyükken bu aralıkların her birinde, dolayısıyla temel kümede yer alır. Tersi, izdüşümler sürekli olduğundan geçerlidir. Burada $x_k$'nin her koordinatı $1/k \to 0$ olur.
+1. Bir $y$ noktası çevresindeki bir temel açık küme, sonlu sayıda $n_1, \dots, n_m$ koordinatını açık aralıklarla kısıtlar. Her koordinat dizisi yakınsıyorsa, $k$-inci nokta $k$ yeterince büyükken bu aralıkların her birinde, dolayısıyla temel kümede yer alır. Karşıtı, izdüşümler sürekli olduğundan geçerlidir. Burada $x_k$'nin her koordinatı $1/k \to 0$ olur.
 2. $\prod_n (-1/n, 1/n)$ kutusu hiçbir $x_k$ içermez, çünkü $x_k$'nin $n = k$ koordinatı $1/k$'dır. $x_k$ kutu topolojisinde $y$'ye yakınsarsa daha kaba olan çarpım topolojisinde de yakınsar, bu yüzden madde 1 gereğince $y = 0$ olur. Dolayısıyla limit yoktur.
 :::
 

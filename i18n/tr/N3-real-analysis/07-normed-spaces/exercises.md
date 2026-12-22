@@ -89,7 +89,7 @@ Bu olguları Mathlib ile Lean 4 içinde ifade edin ve her birini kütüphanenin 
 :::
 
 ::: exercise exr:nsp-absolute-series {level=3}
-@thm:nsp-absolute-series içindeki teoremin tersini ispatlayın. $V$, her mutlak yakınsak serinin yakınsadığı bir normlu uzay olsun ve $(x_n)$, $V$ içinde bir Cauchy dizisi olsun.
+@thm:nsp-absolute-series içindeki teoremin karşıtını ispatlayın. $V$, her mutlak yakınsak serinin yakınsadığı bir normlu uzay olsun ve $(x_n)$, $V$ içinde bir Cauchy dizisi olsun.
 
 1. Her $m \ge n_j$ için $\lVert x_m - x_{n_j} \rVert < 2^{-j}$ olacak biçimde $n_1 < n_2 < \dots$ seçin.
 2. $\sum_j (x_{n_{j+1}} - x_{n_j})$ serisinin mutlak yakınsadığını gösterin ve $(x_{n_j})$ alt dizisinin yakınsadığını çıkarın.

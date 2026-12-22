@@ -15,7 +15,7 @@ Bir formülün $\mathsf{Q}$ içinde temsil ettiği fonksiyona **temsil edilebili
 2. Bütün $n_1, \dots, n_k$ için şu koşul sağlandığında, bir $\varphi(x_1, \dots, x_k)$ formülü bir $R \subseteq \mathbb{N}^k$ kümesini $\mathsf{Q}$ içinde temsil eder: $(n_1, \dots, n_k) \in R$ ise $\mathsf{Q} \vdash \varphi(\bar{n}_1, \dots, \bar{n}_k)$, değilse $\mathsf{Q} \vdash \neg \varphi(\bar{n}_1, \dots, \bar{n}_k)$.
 :::
 
-$f$ fonksiyonunu temsil eden bir formül, $\mathfrak{N} \models \mathsf{Q}$ olduğu için $f$'nin grafiğini $\mathfrak{N}$ içinde de tanımlar. Tersi genel olarak doğru değildir: bir formül grafiği $\mathfrak{N}$ içinde tanımlayabilir, ama $\mathsf{Q}$ onun hakkında hiçbir şey ispatlamayabilir. Temsil etmek ispat ister, her girdi için bir ispat.
+$f$ fonksiyonunu temsil eden bir formül, $\mathfrak{N} \models \mathsf{Q}$ olduğu için $f$'nin grafiğini $\mathfrak{N}$ içinde de tanımlar. Karşıtı genel olarak doğru değildir: bir formül grafiği $\mathfrak{N}$ içinde tanımlayabilir, ama $\mathsf{Q}$ onun hakkında hiçbir şey ispatlamayabilir. Temsil etmek ispat ister, her girdi için bir ispat.
 
 ::: example ex:inc-representable (Temsil edilebilir fonksiyonlar ve kümeler)
 1. $x_1 + x_2 = y$ formülü toplamayı temsil eder. @prop:pa-numerals içindeki madde 1 gereğince $\mathsf{Q} \vdash \bar{n} + \bar{m} = \overline{n + m}$ olur, sonra eşitlik kuralları $\mathsf{Q} \vdash \forall y \, (\bar{n} + \bar{m} = y \leftrightarrow y = \overline{n + m})$ sonucunu verir. Çarpma da aynı biçimde temsil edilir.

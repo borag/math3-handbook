@@ -38,7 +38,7 @@ $R$ bir halka, $M$ bir sağ $R$-modül, $N$ bir sol $R$-modül ve $A$ bir deği�
 4. Etkisi olmayan bir hedef. $\beta : \mathbb{C} \times \mathbb{C} \to \mathbb{R}$, $\beta(z, w) = \operatorname{Re}(zw)$ dönüşümü $\mathbb{C}$-dengelidir, çünkü $\operatorname{Re}((zr)w) = \operatorname{Re}(z(rw))$. Ama $i$ çarpanı dışarı çıkmaz: $\beta(i, 1) = 0$, oysa $i\,\beta(1, 1) = i$.
 :::
 
-$R$ değişmeli olduğunda, bir $R$-modülü $P$'ye giden bir [[bilinear-map|çift doğrusal dönüşüm]] $\beta : M \times N \to P$ dengelidir, çünkü $\beta(mr, n) = r\beta(m, n) = \beta(m, rn)$. Bunun tersinin geçerli olmadığını 4. madde gösterir.
+$R$ değişmeli olduğunda, bir $R$-modülü $P$'ye giden bir [[bilinear-map|çift doğrusal dönüşüm]] $\beta : M \times N \to P$ dengelidir, çünkü $\beta(mr, n) = r\beta(m, n) = \beta(m, rn)$. Bunun karşıtının geçerli olmadığını 4. madde gösterir.
 
 ## Yanlar neden önemli
 

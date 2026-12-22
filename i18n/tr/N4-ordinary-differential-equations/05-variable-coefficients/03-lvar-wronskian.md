@@ -67,7 +67,7 @@ $(y_1, y_1')(0) = (1, 0)$ ve $(y_2, y_2')(0) = (0, 1)$ olan $y'' + \frac{t}{4} y
 
 ## Çözüm olmayan fonksiyonlar
 
-Keyfi fonksiyonlar için yalnızca bir yön kalır. Bir noktada $W(y_1, \dots, y_n)(t_0) \ne 0$ ise fonksiyonlar bağımsızdır. $J$ üzerindeki bir $\sum c_k y_k = 0$ bağıntısının $n - 1$ kez türevi alınabilir. Bu, $c_k$ için $t_0$ noktasında @eq:lvar-wronskian-scalar matrisini taşıyan bir doğrusal sistem verir, dolayısıyla bütün $c_k = 0$ olur. Tersi geçersizdir.
+Keyfi fonksiyonlar için yalnızca bir yön kalır. Bir noktada $W(y_1, \dots, y_n)(t_0) \ne 0$ ise fonksiyonlar bağımsızdır. $J$ üzerindeki bir $\sum c_k y_k = 0$ bağıntısının $n - 1$ kez türevi alınabilir. Bu, $c_k$ için $t_0$ noktasında @eq:lvar-wronskian-scalar matrisini taşıyan bir doğrusal sistem verir, dolayısıyla bütün $c_k = 0$ olur. Karşıtı geçersizdir.
 
 ::: example ex:lvar-wronskian-counter (Wronskiyeni sıfır olan bağımsız fonksiyonlar)
 $\mathbb{R}$ üzerinde $y_1(t) = t^3$ ve $y_2(t) = t^2 |t|$ olsun. İkisi de $C^2$ sınıfındandır ve $y_2' = 3t|t|$, $y_2'' = 6|t|$ olur. Wronskiyenleri

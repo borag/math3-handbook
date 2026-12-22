@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her tam form kapalıdır. Bu kısım tersini soruyor. Cevap, Bölüm 12'de kapalı alanlarda olduğu gibi, $U$ kümesinin biçimine bağlıdır.
+Her tam form kapalıdır. Bu kısım karşıtını soruyor. Cevap, Bölüm 12'de kapalı alanlarda olduğu gibi, $U$ kümesinin biçimine bağlıdır.
 
 ## Tam olmayan bir kapalı form
 

@@ -19,7 +19,7 @@ $M$'nin alt modüllerinin her artan zinciri duruyorsa, $R$-modülü $M$ **artan 
 ::: lean def:noeth-acc
 :::
 
-Bölüm 4, koşulu esas ideal bölgeleri için ispatladı (@lem:ufd-ascending-principal). İspat zincirin birleşimini aldı ve onun üretecini kullandı. Her alt modül sonlu üreteçli olduğunda aynı fikir işe yarar ve tersi de doğrudur. Koşulun üçüncü biçimi maksimal elemanlardan söz eder: alt modüllerin bir $\mathcal{S}$ kümesinin bir $N$ elemanına, $\mathcal{S}$'nin hiçbir elemanı $N$'yi kesin olarak kapsamıyorsa $\mathcal{S}$'de *maksimal* denir.
+Bölüm 4, koşulu esas ideal bölgeleri için ispatladı (@lem:ufd-ascending-principal). İspat zincirin birleşimini aldı ve onun üretecini kullandı. Her alt modül sonlu üreteçli olduğunda aynı fikir işe yarar ve karşıtı da doğrudur. Koşulun üçüncü biçimi maksimal elemanlardan söz eder: alt modüllerin bir $\mathcal{S}$ kümesinin bir $N$ elemanına, $\mathcal{S}$'nin hiçbir elemanı $N$'yi kesin olarak kapsamıyorsa $\mathcal{S}$'de *maksimal* denir.
 
 ::: theorem thm:noeth-equivalent (Zincir koşulunun üç biçimi)
 Bir $R$-modülü $M$ için aşağıdakiler denktir.

@@ -32,7 +32,7 @@ $O$ üzerinden geçen dört doğru, $\ell$ doğrusunu $A$, $B$, $C$, $D$ noktala
 Bir $\ell$ doğrusundan bir $m$ doğrusuna **projektivite** (projectivity), sonlu sayıda perspektivitenin çarpımıdır: $\ell = \ell_0 \to \ell_1 \to \dots \to \ell_k = m$.
 :::
 
-@prop:pmap-perspectivity-projective gereğince her projektivite, doğrular arasında bir projektif dönüşümdür. Tersi bir sonraki teoremden sonra gelir; bu teorem, bir doğru için @thm:pmap-frame teoremidir.
+@prop:pmap-perspectivity-projective gereğince her projektivite, doğrular arasında bir projektif dönüşümdür. Karşıtı bir sonraki teoremden sonra gelir; bu teorem, bir doğru için @thm:pmap-frame teoremidir.
 
 ::: theorem thm:pmap-three-points (Üç nokta doğrular arasındaki dönüşümü belirler)
 $A$, $B$, $C$, bir $\ell$ doğrusunun farklı noktaları; $A'$, $B'$, $C'$ de bir $m$ doğrusunun farklı noktaları olsun. $\varphi(A) = A'$, $\varphi(B) = B'$ ve $\varphi(C) = C'$ olan tek bir $\varphi \colon \ell \to m$ projektif dönüşümü vardır. $\ell$ üzerindeki her $X$ için $\varphi(X)$, $(A', B'; C', X') = (A, B; C, X)$ olan $X'$ noktasıdır.

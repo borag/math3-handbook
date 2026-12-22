@@ -106,5 +106,5 @@ $U$, $\Gamma$, $f$ ve $g$, @thm:cif-general-formula ispatındaki gibi olsun ve $
 
 1. $U$ içindeki her kompakt $K$ için $g$'nin $\Gamma^* \times K$ üzerinde düzgün sürekli olduğunu gösterin ve $h$'nin sürekli olduğunu çıkarın.
 2. $\Gamma$ üzerindeki integrallerle $U$ içindeki bir üçgenin sınırı üzerindeki integrallerin sırasını değiştirin ve @prop:cif-integral-holomorphic kullanmadan $h$'nin holomorf olduğunu çıkarın.
-3. @thm:cif-general-formula teoreminin tersini gösterin: $U$ üzerinde holomorf her $f$ için $\oint_\Gamma f = 0$ ise, $a \notin U$ olan her $a$ için $n(\Gamma, a) = 0$ olur.
+3. @thm:cif-general-formula teoreminin karşıtını gösterin: $U$ üzerinde holomorf her $f$ için $\oint_\Gamma f = 0$ ise, $a \notin U$ olan her $a$ için $n(\Gamma, a) = 0$ olur.
 :::

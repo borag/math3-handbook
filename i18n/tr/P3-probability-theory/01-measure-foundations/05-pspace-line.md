@@ -22,7 +22,7 @@ Değerlerin yaklaşık $\%30$'u tam olarak $1$'dir. Başka hiçbir değer iki ke
 
 ## Dağılım fonksiyonları
 
-$F(x) = \mathbb{P}(X \le x)$ dağılım fonksiyonu bir rastgele değişkenin dağılımını belirler (P1, @thm:cdf-determines-distribution ve @thm:pspace-law-unique). N6 bunun tersini verir ve bu, fonksiyonlardan dağılım kurmamızı sağlar.
+$F(x) = \mathbb{P}(X \le x)$ dağılım fonksiyonu bir rastgele değişkenin dağılımını belirler (P1, @thm:cdf-determines-distribution ve @thm:pspace-law-unique). N6 bunun karşıtını verir ve bu, fonksiyonlardan dağılım kurmamızı sağlar.
 
 Hatırlayalım (N6, @thm:omeas-stieltjes). $F \colon \mathbb{R} \to [0, 1]$ azalmayan ve sağdan sürekli olsun; $x \to -\infty$ için $F(x) \to 0$ ve $x \to \infty$ için $F(x) \to 1$ olsun. O zaman $\mathbb{R}$'nin Borel kümeleri üzerinde, her $x$ için $\mu((-\infty, x]) = F(x)$ olacak şekilde tek bir $\mu$ olasılığı vardır.
 

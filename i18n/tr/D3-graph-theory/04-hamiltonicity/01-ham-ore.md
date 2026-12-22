@@ -15,7 +15,7 @@ $G$ çizgesinin bir **Hamilton yolu** (Hamiltonian path), $G$'nin her köşesini
 ::: lean def:ham-hamiltonian-path
 :::
 
-Bir Hamilton çizgesi izlenebilirdir: döngünün bir ayrıtını silin. Bunun tersi doğru değildir. $P_n$ yolu izlenebilirdir ve $n \ge 3$ için hiç döngüsü yoktur. İki soru birbirine yakındır ve bir numara ikinci soruyu birinciye çevirir. $G \vee K_1$ *katılımı*, $G$ çizgesine, $G$'nin her köşesine komşu olan yeni bir $y$ köşesi eklenerek elde edilen çizgedir.
+Bir Hamilton çizgesi izlenebilirdir: döngünün bir ayrıtını silin. Bunun karşıtı doğru değildir. $P_n$ yolu izlenebilirdir ve $n \ge 3$ için hiç döngüsü yoktur. İki soru birbirine yakındır ve bir numara ikinci soruyu birinciye çevirir. $G \vee K_1$ *katılımı*, $G$ çizgesine, $G$'nin her köşesine komşu olan yeni bir $y$ köşesi eklenerek elde edilen çizgedir.
 
 ::: proposition prop:ham-traceable (Döngülerden yollara)
 En az iki köşesi olan bir $G$ çizgesi, ancak ve ancak $G \vee K_1$ bir Hamilton çizgesi ise izlenebilirdir.

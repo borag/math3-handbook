@@ -50,7 +50,7 @@ Bu, S16'nın @thm:cns-impossible (a) için duyurduğu ispattır. @thm:rcc-cube i
 :::
 
 ::: pitfall pit:rcc-power-not-enough (2'nin bir kuvveti gereklidir, yeterli değildir)
-@thm:rcc-wantzel, çizilebilir bir sayının derecesinin 2'nin bir kuvveti olduğunu söyler. Tersini söylemez. 4. dereceden olup çizilebilir olmayan sayılar vardır; @sec:rcc-converse bir örnek verir. Bir sayının çizilebilir olduğunu ispatlamak için @thm:rcc-tower içindeki gibi bir kule gösterin.
+@thm:rcc-wantzel, çizilebilir bir sayının derecesinin 2'nin bir kuvveti olduğunu söyler. Karşıtını söylemez. 4. dereceden olup çizilebilir olmayan sayılar vardır; @sec:rcc-converse bir örnek verir. Bir sayının çizilebilir olduğunu ispatlamak için @thm:rcc-tower içindeki gibi bir kule gösterin.
 :::
 
 ::: check chk:rcc-degree

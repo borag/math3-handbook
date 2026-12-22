@@ -41,7 +41,7 @@ Toplam, kutupları $1/2$ ve $3$ noktalarında olan bir rasyonel fonksiyondur. Bu
 
 ## Laurent teoremi
 
-Bunun tersi, bu kısmın ana teoremidir. Bir dairesel halka üzerinde holomorf olan her fonksiyon, orada bir Laurent serisinin toplamıdır. İspat, iki çember için Cauchy formülü olan @eq:cif-annulus ile başlar ve Bölüm 4'te tek çember için yapıldığı gibi her integrali bir geometrik seriye açar. @fig:laur-two-circles iki çemberi gösteriyor.
+Bunun karşıtı, bu kısmın ana teoremidir. Bir dairesel halka üzerinde holomorf olan her fonksiyon, orada bir Laurent serisinin toplamıdır. İspat, iki çember için Cauchy formülü olan @eq:cif-annulus ile başlar ve Bölüm 4'te tek çember için yapıldığı gibi her integrali bir geometrik seriye açar. @fig:laur-two-circles iki çemberi gösteriyor.
 
 ::: figure fig:laur-two-circles {fig=n5-laur-two-circles width=0.5}
 $r = 1$ ve $R = 3$ olan $A(a; r, R)$ halkası, $\rho_1 = 1.5$ ve $\rho_2 = 2.5$ olan $C(a, \rho_1)$ ve $C(a, \rho_2)$ çemberleri ve aralarında $|z - a| = 2$ olan bir $z$ noktası. Dış çemberde $|z - a| / |\zeta - a| = 0.8$, iç çemberde $|\zeta - a| / |z - a| = 0.75$'tir. İki oran da $1$'den küçüktür, bu yüzden iki geometrik seri de yakınsar.

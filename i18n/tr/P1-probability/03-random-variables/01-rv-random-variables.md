@@ -37,7 +37,7 @@ $(\Omega, \mathcal{F})$ bir ölçülebilir uzay ve $X : \Omega \to \mathbb{R}$ b
 ::: proof
 $X$ ölçülebilir ise $\{X \le x\} = X^{-1}((-\infty, x])$ kümesi $\mathcal{F}$ içindedir, çünkü bir yarı doğru bir Borel kümesidir.
 
-Tersi için her $x$ için $\{X \le x\} \in \mathcal{F}$ olduğunu varsayın ve $\mathcal{G}$, $X^{-1}(B) \in \mathcal{F}$ olan $B \subseteq \mathbb{R}$ kümelerinin ailesi olsun. $\mathcal{G}$'nin $\mathbb{R}$ üzerinde bir σ-cebir olduğunu gösteririz. Önce $X^{-1}(\mathbb{R}) = \Omega \in \mathcal{F}$. Sonra ters görüntüler tümleyenlere ve birleşimlere uyar:
+Karşıtı için her $x$ için $\{X \le x\} \in \mathcal{F}$ olduğunu varsayın ve $\mathcal{G}$, $X^{-1}(B) \in \mathcal{F}$ olan $B \subseteq \mathbb{R}$ kümelerinin ailesi olsun. $\mathcal{G}$'nin $\mathbb{R}$ üzerinde bir σ-cebir olduğunu gösteririz. Önce $X^{-1}(\mathbb{R}) = \Omega \in \mathcal{F}$. Sonra ters görüntüler tümleyenlere ve birleşimlere uyar:
 $$ X^{-1}(\mathbb{R} \setminus B) = \Omega \setminus X^{-1}(B), \qquad X^{-1}\Big(\bigcup_n B_n\Big) = \bigcup_n X^{-1}(B_n) . $$
 Dolayısıyla $B$ ile $B_1, B_2, \ldots$ kümeleri $\mathcal{G}$ içindeyse $\mathbb{R} \setminus B$ ve $\bigcup_n B_n$ de oradadır, çünkü $\mathcal{F}$ bir σ-cebirdir.
 

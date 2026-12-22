@@ -26,7 +26,7 @@ $\prod_{i < j} (x_j - x_i)$ çarpımını açın. Her terim, her çarpandan $x_j
 $$ \prod_{1 \le i < j \le n} (x_j - x_i) = \sum_{T} (-1)^{e(T)}\, x^{s(T)} , $$ {#eq:invol-tournament-sum}
 burada toplam $[n]$ üzerindeki bütün turnuvalar üzerinden alınır. $n = 3$ için çarpımın $2^3 = 8$ terimi vardır. Bunlardan ikisi $x_1x_2x_3$ ve $-x_1x_2x_3$'tür: 3 uzunluklu iki döngüden, yani $1 \to 2 \to 3 \to 1$ ve $1 \to 3 \to 2 \to 1$ döngülerinden gelirler ve ikisi de her oyuncuya bir galibiyet verir. İnvolüsyonun birbirine götürdüğü şey bu tür çiftlerdir.
 
-Bir turnuvada oyuncular, her oyuncu sıralamada kendinden aşağıdaki bütün oyuncuları yenecek biçimde sıralanabiliyorsa bu turnuvaya [geçişli]{.idx} denir. O zaman puanlar, bir sırayla, $0, 1, \dots, n - 1$ olur. Bunun tersi de doğrudur.
+Bir turnuvada oyuncular, her oyuncu sıralamada kendinden aşağıdaki bütün oyuncuları yenecek biçimde sıralanabiliyorsa bu turnuvaya [geçişli]{.idx} denir. O zaman puanlar, bir sırayla, $0, 1, \dots, n - 1$ olur. Bunun karşıtı da doğrudur.
 
 ::: lemma lem:invol-distinct-scores (Farklı puanlar)
 Puanlarının hepsi farklı olan $[n]$ üzerindeki bir turnuva geçişlidir.

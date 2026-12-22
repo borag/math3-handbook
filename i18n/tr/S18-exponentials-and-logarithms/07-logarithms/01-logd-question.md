@@ -49,7 +49,7 @@ $b > 0$ ve $y > 0$ olsun; $p$ ve $q$ tam sayı, $q \ge 1$ olsun. O zaman ancak v
 :::
 
 ::: proof
-$u$ ve $v$ pozitif sayıları için “$u < v$ ise $u^q < v^q$” kuralı, $u < v$ eşitsizliğini kendisiyle $q$ kez çarparak bulunur. Tersi de doğrudur: $u \ge v$ ise $u^q \ge v^q$. Demek ki ancak ve ancak $u^q < v^q$ ise $u < v$ olur; $>$ ve $=$ için de durum aynıdır. Bunu $u = b^{p/q}$ ve $v = y$ için uygulayın. Kuvvetin kuvveti kuralına (@thm:rexp-laws) göre $u^q = b^{(p/q) \cdot q} = b^p$ olur.
+$u$ ve $v$ pozitif sayıları için “$u < v$ ise $u^q < v^q$” kuralı, $u < v$ eşitsizliğini kendisiyle $q$ kez çarparak bulunur. Karşıtı da doğrudur: $u \ge v$ ise $u^q \ge v^q$. Demek ki ancak ve ancak $u^q < v^q$ ise $u < v$ olur; $>$ ve $=$ için de durum aynıdır. Bunu $u = b^{p/q}$ ve $v = y$ için uygulayın. Kuvvetin kuvveti kuralına (@thm:rexp-laws) göre $u^q = b^{(p/q) \cdot q} = b^p$ olur.
 :::
 
 ::: example ex:logd-compare

@@ -79,7 +79,7 @@ $A = D + R$ olsun ve $D$, $A$ matrisinin köşegeni olsun. Jacobi yöntemi $Ax =
 :::
 
 ::: exercise exr:man-diag-dominant {level=2}
-$A$ Hermitsel ve kesin olarak köşegen baskın olsun, her $i$ için $a_{ii} > 0$ olsun. $A$ matrisinin pozitif tanımlı olduğunu ispatlamak için @thm:man-gershgorin teoremini kullanın. Tersi doğru mudur?
+$A$ Hermitsel ve kesin olarak köşegen baskın olsun, her $i$ için $a_{ii} > 0$ olsun. $A$ matrisinin pozitif tanımlı olduğunu ispatlamak için @thm:man-gershgorin teoremini kullanın. Karşıtı doğru mudur?
 :::
 
 ::: exercise exr:man-row-sums {level=2}

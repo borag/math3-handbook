@@ -76,7 +76,7 @@ Bir $E \subseteq \mathbb{R}$ kümesi ancak ve ancak $B$ bir Borel kümesi ve $N$
 :::
 
 ::: proof
-$E$ ölçülebilirse 5. ifadedeki $H$'yi $B$ olarak ve $E \setminus H$'yi $N$ olarak alın. Dış ölçüsü $0$ olan $N$ için 3. ifade gereğince $m(G) = 0$ olacak biçimde bir $G_\delta$ kümesi $G \supseteq N$ vardır. Tersi, $\mathcal{L}$'nin Borel kümelerini ve sıfır ölçülü kümelerin alt kümelerini içermesinden gelir.
+$E$ ölçülebilirse 5. ifadedeki $H$'yi $B$ olarak ve $E \setminus H$'yi $N$ olarak alın. Dış ölçüsü $0$ olan $N$ için 3. ifade gereğince $m(G) = 0$ olacak biçimde bir $G_\delta$ kümesi $G \supseteq N$ vardır. Karşıtı, $\mathcal{L}$'nin Borel kümelerini ve sıfır ölçülü kümelerin alt kümelerini içermesinden gelir.
 :::
 
 ## Neredeyse sonlu bir aralık birleşimi

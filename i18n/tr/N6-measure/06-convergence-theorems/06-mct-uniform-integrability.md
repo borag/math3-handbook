@@ -51,7 +51,7 @@ $$ \limsup_n \int |f_n - f| \le \varepsilon + 0 + \varepsilon . $$
 $\varepsilon$ keyfî olduğundan $\int |f_n - f| \to 0$ bulunur. Son olarak $|\int f_n - \int f| \le \int |f_n - f|$ olur.
 :::
 
-Teorem $\mu(X) < \infty$ koşulunu ister. $[0, \infty)$ üzerinde $w_n = \frac1n \mathbf{1}_{[0, n]}$ platoları için $M \ge 1$ iken $\tau(M) = 0$ olur, ama $\int w_n = 1$ ve $w_n \to 0$ olur. Tersi de doğrudur: $\mu(X) < \infty$ ise, hemen her yerde $f_n \to f$ ise ve hepsi integrallenebilir ise, $\int |f_n - f| \to 0$ olması $(f_n)$ dizisinin düzgün integrallenebilir olduğunu gösterir (@exr:mct-vitali-converse). Yani sonlu bir ölçü uzayında düzgün integrallenebilirlik tam da doğru koşuldur.
+Teorem $\mu(X) < \infty$ koşulunu ister. $[0, \infty)$ üzerinde $w_n = \frac1n \mathbf{1}_{[0, n]}$ platoları için $M \ge 1$ iken $\tau(M) = 0$ olur, ama $\int w_n = 1$ ve $w_n \to 0$ olur. Karşıtı da doğrudur: $\mu(X) < \infty$ ise, hemen her yerde $f_n \to f$ ise ve hepsi integrallenebilir ise, $\int |f_n - f| \to 0$ olması $(f_n)$ dizisinin düzgün integrallenebilir olduğunu gösterir (@exr:mct-vitali-converse). Yani sonlu bir ölçü uzayında düzgün integrallenebilirlik tam da doğru koşuldur.
 
 ::: check chk:mct-uniform-integrability
 1. Sonlu bir ölçü uzayında $\{\mathbf{1}_A : A \in \mathcal{A}\}$ ailesinin kuyruk fonksiyonunu bulun.

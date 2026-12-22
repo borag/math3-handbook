@@ -121,7 +121,7 @@ Bir histogramda her sütunun alanı sıklığıdır. Yan yana iki sütunun geni�
 :::
 
 ::: exercise exr:dph-sym-count {level=3}
-Veriler $c$ değerine göre simetriktir. $c$'nin altındaki veri değerlerinin sayısının, $c$'nin üstündeki veri değerlerinin sayısına eşit olduğunu ispatlayın. Tersi doğru mudur? Bir ispat ya da bir karşı örnek verin.
+Veriler $c$ değerine göre simetriktir. $c$'nin altındaki veri değerlerinin sayısının, $c$'nin üstündeki veri değerlerinin sayısına eşit olduğunu ispatlayın. Karşıtı doğru mudur? Bir ispat ya da bir karşı örnek verin.
 :::
 
 ## Konuşalım

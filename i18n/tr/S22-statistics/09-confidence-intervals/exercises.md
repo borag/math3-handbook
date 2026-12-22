@@ -91,7 +91,7 @@ Bir oran için %95'lik aralığın uzunluğunun $3.92\sqrt{\frac{\hat{p}(1 - \ha
 :::
 
 ::: exercise exr:cfi-overlap {level=3}
-İki bağımsız örneklem $\hat{p}_1 \pm m_1$ ve $\hat{p}_2 \pm m_2$ %95'lik aralıklarını veriyor. İki aralık üst üste binmiyorsa, @def:cfi-difference-interval tanımındaki $p_1 - p_2$ için %95'lik aralığın 0'ı içermediğini ispatlayın. Tersinin yanlış olduğunu göstermek için @fig:cfi-two içindeki resmi kullanın.
+İki bağımsız örneklem $\hat{p}_1 \pm m_1$ ve $\hat{p}_2 \pm m_2$ %95'lik aralıklarını veriyor. İki aralık üst üste binmiyorsa, @def:cfi-difference-interval tanımındaki $p_1 - p_2$ için %95'lik aralığın 0'ı içermediğini ispatlayın. Karşıtının yanlış olduğunu göstermek için @fig:cfi-two içindeki resmi kullanın.
 :::
 
 ::: exercise exr:cfi-wilson {level=4 source=wilson1927}

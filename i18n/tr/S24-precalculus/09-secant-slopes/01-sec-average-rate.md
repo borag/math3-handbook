@@ -55,7 +55,7 @@ $(1, 1)$ noktasından $(2, 4)$ noktasına giden kesenin $h = 1$'i ve eğimi 3't�
 
 $h \ne 0$ olduğu için $h$'ye bölmek serbesttir. Bölmeden sonra $2 + h$ formülü $h = 0$ için de anlamlıdır. Bunu @sec:sec-shrinking kısmında kullanacağız.
 
-Bir doğru için bütün kesenler doğrunun kendisidir, bu yüzden bütün ortalama değişim hızları eşittir. Bunun tersi de doğrudur.
+Bir doğru için bütün kesenler doğrunun kendisidir, bu yüzden bütün ortalama değişim hızları eşittir. Bunun karşıtı da doğrudur.
 
 ::: proposition prop:sec-linear (Sabit ortalama değişim hızı bir doğru demektir)
 Bütün gerçek sayılarda tanımlı bir $f$ fonksiyonunun ortalama değişim hızı, ancak ve ancak bir $c$ sayısı için $f(x) = mx + c$ ise her aralıkta aynı $m$ sayısıdır.

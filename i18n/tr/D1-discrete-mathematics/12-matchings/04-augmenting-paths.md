@@ -36,7 +36,7 @@ Değişim, $P$ üzerindeki $k$ tane $M$ ayrıtını çıkarır ve $P$ yolunun ö
 
 ## Berge teoremi
 
-Bu kısmın ana olgusu bunun tersidir: artırıcı yol yoksa eşleme zaten en büyüktür. Berge bunu 1957'de tüm çizgeler için ispatladı [@berge1957].
+Bu kısmın ana olgusu bunun karşıtıdır: artırıcı yol yoksa eşleme zaten en büyüktür. Berge bunu 1957'de tüm çizgeler için ispatladı [@berge1957].
 
 ::: theorem thm:berge (Berge teoremi)
 Bir $G$ çizgesindeki bir $M$ eşlemesi, ancak ve ancak $G$ çizgesinde $M$ için artırıcı yol yoksa en büyük eşlemedir.

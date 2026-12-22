@@ -45,7 +45,7 @@ Sonra ${\to}\mathrm{I}^3$ kuralı $\varphi \to \chi$'yi, ${\to}\mathrm{I}^2$ kur
 ::: example ex:pnd-curry (İki öncül ya da tek bir tümel evetleme)
 Her $\varphi$, $\psi$ ve $\chi$ için $\varphi \to (\psi \to \chi) \vdash (\varphi \wedge \psi) \to \chi$:
 $$ \dfrac{\dfrac{\dfrac{\varphi \to (\psi \to \chi) \quad \dfrac{[\varphi \wedge \psi]^1}{\varphi}\ {\wedge}\mathrm{E}}{\psi \to \chi}\ {\to}\mathrm{E} \qquad \dfrac{[\varphi \wedge \psi]^1}{\psi}\ {\wedge}\mathrm{E}}{\chi}\ {\to}\mathrm{E}}{(\varphi \wedge \psi) \to \chi}\ {\to}\mathrm{I}^1 $$
-Tersi olan $(\varphi \wedge \psi) \to \chi \vdash \varphi \to (\psi \to \chi)$, @chk:pnd-and-implies sorusudur. Bir programda, bir biçimden diğerine geçişe körileme (currying) denir.
+Karşıtı olan $(\varphi \wedge \psi) \to \chi \vdash \varphi \to (\psi \to \chi)$, @chk:pnd-and-implies sorusudur. Bir programda, bir biçimden diğerine geçişe körileme (currying) denir.
 :::
 
 Böyle bir türetimi nasıl buluruz? Aşağıdan yukarıya doğru çalışın. Bir $\alpha \to \beta$ koşullu önermesini türetmek için yeni bir etiketle $\alpha$'yı varsayın ve $\beta$'yı türetin. Bir tümel evetlemeyi türetmek için iki parçasını da türetin. Hedef bir atom ya da $\bot$ olduğunda varsayımlara bakın ve onlardan birine bir eleme kuralı uygulayın. @ex:pnd-curry örneğinde $(\varphi \wedge \psi) \to \chi$ hedefi bir koşullu önermedir, bu yüzden $\varphi \wedge \psi$'yi varsayarız. $\chi$ hedefi, $\varphi \to (\psi \to \chi)$ varsayımının sonundadır, bu yüzden iki kez eleme yaparız ve $\varphi$ ile $\psi$ öncülleri ${\wedge}\mathrm{E}$ ile $\varphi \wedge \psi$'den gelir.

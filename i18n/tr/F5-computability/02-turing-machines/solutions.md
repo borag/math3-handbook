@@ -138,7 +138,7 @@ Böylece makine yalnızca $\sqcup$ ve $1$ kullanır ve @eq:turm-registers yerine
 :::
 
 ::: solution exr:turm-lean
-`Turing.Tape Γ`, kafanın altındaki `head` simgesine ve ondan dışarı doğru giden, `Turing.ListBlank Γ` türünde `left` ve `right` adlı iki listeye sahip bir yapıdır. Her biri bir liste ve ardından sonsuza dek boşluklardır. Boşluk, `Γ` içindeki varsayılan elemandır, `[Inhabited Γ]` hipotezinin nedeni budur. Yani bir Mathlib şeridi, $u\,q\,v$ kelimeleri gibi, bir kaydırma farkıyla bizim şeridimizdir: kafa her zaman orijindedir ve bir hareket listeleri kaydırır. `Turing.Tape.move_left_right`, sola ve sonra sağa bir hareketin şeridi geri verdiğini, simp lemması olan `Turing.Tape.move_right_left` ise tersini söyler.
+`Turing.Tape Γ`, kafanın altındaki `head` simgesine ve ondan dışarı doğru giden, `Turing.ListBlank Γ` türünde `left` ve `right` adlı iki listeye sahip bir yapıdır. Her biri bir liste ve ardından sonsuza dek boşluklardır. Boşluk, `Γ` içindeki varsayılan elemandır, `[Inhabited Γ]` hipotezinin nedeni budur. Yani bir Mathlib şeridi, $u\,q\,v$ kelimeleri gibi, bir kaydırma farkıyla bizim şeridimizdir: kafa her zaman orijindedir ve bir hareket listeleri kaydırır. `Turing.Tape.move_left_right`, sola ve sonra sağa bir hareketin şeridi geri verdiğini, simp lemması olan `Turing.Tape.move_right_left` ise karşıtını söyler.
 
 ```lean
 import Mathlib

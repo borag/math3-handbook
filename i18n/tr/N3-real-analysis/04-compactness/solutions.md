@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:cpt-cantor-set
 1. $\tfrac14 = 0.020202\dots_3$ sayısı $C$ içindedir. $\tfrac{3}{10} = 0.02200220\dots_3$ sayısı $C$ içindedir. $3$ ile çarpmanın $0.9, 2.7, 2.1, 0.3$ adımları bunu gösterir. $\tfrac59$ sayısı çıkarılan $(\tfrac13, \tfrac23)$ aralığındadır, bu yüzden $C$ içinde değildir. $\tfrac79 = 0.20222\dots_3$ sayısı $C$ içindedir ve $C_2$'nin $[\tfrac23, \tfrac79]$ aralığının sağ ucudur.
-2. $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ ise, $\sum_k 2 \cdot 3^{-k} = 1$ olduğundan $1 - x = \sum_k (2 - a_k) 3^{-k}$ olur. $2 - a_k$ basamakları yine $\{0, 2\}$ içindedir. Bu yüzden @prop:cpt-cantor-digits gereğince $x \in C$ ise $1 - x \in C$ olur. Tersi, bunu $1 - x$'e uygulayarak çıkar.
+2. $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ ise, $\sum_k 2 \cdot 3^{-k} = 1$ olduğundan $1 - x = \sum_k (2 - a_k) 3^{-k}$ olur. $2 - a_k$ basamakları yine $\{0, 2\}$ içindedir. Bu yüzden @prop:cpt-cantor-digits gereğince $x \in C$ ise $1 - x \in C$ olur. Karşıtı, bunu $1 - x$'e uygulayarak çıkar.
 3. $C_{10}$ aşamasında uzunluğu $3^{-10}$ olan $2^{10} = 1024$ aralık vardır. Toplam uzunluk $(2/3)^{10} = 1024/59049 \approx 0.0173$'tür.
 :::
 

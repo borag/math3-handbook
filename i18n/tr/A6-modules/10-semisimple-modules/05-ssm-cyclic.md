@@ -89,7 +89,7 @@ Teoremin diliyle, $\mathbb{F}_2$ üzerinde $x^2 - 1 = (x + 1)^2$ ve $\mathbb{F}_
 Solda: $\mathbb{F}_2[C_2]$'nin dört elemanı. $g$ ile çarpma $1$ ile $g$'yi değiştirir, $0$ ve $1 + g$'yi sabit bırakır. Sağda: üç alt modül, bir zincir. Ortadaki $L = \{0, 1 + g\}$ basittir ve tümleyeni yoktur.
 :::
 
-Her sonlu $G$ grubu için Maschke teoremi, $\operatorname{char} k$ sayısı $|G|$'yi bölmediğinde $k[G]$'nin yarı basit olduğunu söyler [@maschke1899]. @thm:ssm-cyclic-group teoreminin 1. maddesi, bunun devirli grup için hâlidir ve tersini de içerir. A8 teoremi her sonlu grup için ispatlar ve @exr:ssm-maschke1899 ana adımı verir.
+Her sonlu $G$ grubu için Maschke teoremi, $\operatorname{char} k$ sayısı $|G|$'yi bölmediğinde $k[G]$'nin yarı basit olduğunu söyler [@maschke1899]. @thm:ssm-cyclic-group teoreminin 1. maddesi, bunun devirli grup için hâlidir ve karşıtını da içerir. A8 teoremi her sonlu grup için ispatlar ve @exr:ssm-maschke1899 ana adımı verir.
 
 ::: check chk:ssm-cyclic
 1. $\mathbb{C}[C_3]$ ve $\mathbb{Q}[C_3]$'ü cisimlerin çarpımı olarak yazın.

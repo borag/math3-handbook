@@ -26,7 +26,7 @@ $\mathfrak{N}$ içinde doğru olan her $\Sigma_1$ cümlesi $\mathsf{Q}$ içinde 
 $\varphi$ sınırlı olmak üzere $\exists y_1 \cdots \exists y_n \, \varphi$ doğru olsun. O zaman bazı $m_1, \dots, m_n$ için $\mathfrak{N} \models \varphi[m_1, \dots, m_n]$ olur. @prop:pa-delta-zero-absolute gereğince $\mathsf{Q} \vdash \varphi(\bar{m}_1, \dots, \bar{m}_n)$ elde edilir. ${\exists}\mathrm{I}$ kuralını $n$ kez kullanmak $\mathsf{Q} \vdash \exists y_1 \cdots \exists y_n \, \varphi$ sonucunu verir.
 :::
 
-Bu özelliğe **$\Sigma_1$-tamlık** ($\Sigma_1$-completeness) denir. $\mathfrak{N} \models \mathsf{Q}$ olduğu için tersi de geçerlidir: bir $\Sigma_1$ cümlesi $\mathsf{Q}$ içinde ancak ve ancak doğru ise ispatlanabilir. Aynısı, teoremleri doğru olan ve $\mathsf{Q}$ teorisini kapsayan her tutarlı $T$ teorisi için de geçerlidir, örneğin $\mathsf{PA}$.
+Bu özelliğe **$\Sigma_1$-tamlık** ($\Sigma_1$-completeness) denir. $\mathfrak{N} \models \mathsf{Q}$ olduğu için karşıtı da geçerlidir: bir $\Sigma_1$ cümlesi $\mathsf{Q}$ içinde ancak ve ancak doğru ise ispatlanabilir. Aynısı, teoremleri doğru olan ve $\mathsf{Q}$ teorisini kapsayan her tutarlı $T$ teorisi için de geçerlidir, örneğin $\mathsf{PA}$.
 
 $\Pi_1$ cümleleri için bunun benzeri bir şey geçerli değildir. Doğru bir $\forall y \, \varphi(y)$ $\Pi_1$ cümlesinin sonsuz sayıda doğru örneği vardır ve her birinin bir ispatı vardır, ama bu ispatlar tek bir ispat oluşturmaz. @sec:ginc-halting, aksiyomları h.s. olan ve $\mathsf{Q}$ teorisini kapsayan her tutarlı $T$ teorisinin, bir $\Pi_1$ cümlesine denk olan doğru bir cümleyi ispatlayamadığını gösterir. Bu asimetri @thm:cenum-complement içindeki asimetridir: doğru $\Sigma_1$ cümleleri h.s.'dir, değillemelerinin ise olmadığı görülecektir.
 

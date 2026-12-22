@@ -124,9 +124,9 @@ $U_{1,2}$ için eşitsizlikler $x_1, x_2 \ge 0$, $x_1 \le 1$, $x_2 \le 1$ ve $x_
 :::
 
 ::: solution exr:grd-rado-paper
-Son kısım için $|I| < |J|$ olsun. 2. özellik gereğince $J$'nin $|I| + 1$ elemanlı bir $J'$ alt kümesi bağımsızdır. Özel durum, $I \cup \{e\}$ bağımsız olacak biçimde bir $e \in J' \setminus I \subseteq J \setminus I$ verir. Yani özel durum 3. özelliği gerektirir ve tersi açıktır.
+Son kısım için $|I| < |J|$ olsun. 2. özellik gereğince $J$'nin $|I| + 1$ elemanlı bir $J'$ alt kümesi bağımsızdır. Özel durum, $I \cup \{e\}$ bağımsız olacak biçimde bir $e \in J' \setminus I \subseteq J \setminus I$ verir. Yani özel durum 3. özelliği gerektirir ve karşıtı açıktır.
 
-Rado'nun sonucu, @thm:grd-rado-edmonds teoreminin “matroid ise açgözlü yöntem optimaldir” yönüdür. Metindeki ispat yalnızca değiştirme aksiyomunu ve 2. özelliği kullanır, her ispatın böyle olması gerektiği gibi. Tersini Edmonds ispatladı [@edmonds1971] ve teorem artık iki adı da taşıyor.
+Rado'nun sonucu, @thm:grd-rado-edmonds teoreminin “matroid ise açgözlü yöntem optimaldir” yönüdür. Metindeki ispat yalnızca değiştirme aksiyomunu ve 2. özelliği kullanır, her ispatın böyle olması gerektiği gibi. Karşıtını Edmonds ispatladı [@edmonds1971] ve teorem artık iki adı da taşıyor.
 :::
 
 ::: solution exr:grd-gale-paper

@@ -17,7 +17,7 @@ Bir $\Gamma$ formül kümesinin her sonlu alt kümesi sağlanabilir ise $\Gamma$
 ::: lean def:psc-finitely-satisfiable
 :::
 
-Sağlanabilir bir küme sonlu sağlanabilirdir, çünkü $\Gamma$ kümesini sağlayan bir atama, $\Gamma$ kümesinin her alt kümesini de sağlar. Teoremin içeriği bunun tersidir.
+Sağlanabilir bir küme sonlu sağlanabilirdir, çünkü $\Gamma$ kümesini sağlayan bir atama, $\Gamma$ kümesinin her alt kümesini de sağlar. Teoremin içeriği bunun karşıtıdır.
 
 ::: theorem thm:psc-compactness (Kompaktlık)
 1. Bir formül kümesi ancak ve ancak sonlu sağlanabilirse sağlanabilirdir.

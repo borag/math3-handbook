@@ -28,7 +28,7 @@ Bir $T$ ikili dizgiler ağacından geçen *sonsuz yol*, her $n$ için $b_0 b_1 \
 ::: lean def:psc-infinite-path
 :::
 
-Sonsuz yol, $\mathbb{N}$'den $\{0, 1\}$'e bir fonksiyondur (@def:sequence). Sonsuz yolu olan bir ağaç sonsuzdur, çünkü yolun her uzunluktaki başlangıç dilimini içerir. Lemma tersini verir.
+Sonsuz yol, $\mathbb{N}$'den $\{0, 1\}$'e bir fonksiyondur (@def:sequence). Sonsuz yolu olan bir ağaç sonsuzdur, çünkü yolun her uzunluktaki başlangıç dilimini içerir. Lemma karşıtını verir.
 
 ::: theorem thm:psc-konig (König lemması)
 Her sonsuz ikili dizgiler ağacının bir sonsuz yolu vardır.

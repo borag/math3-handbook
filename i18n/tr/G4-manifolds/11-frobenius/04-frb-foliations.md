@@ -18,7 +18,7 @@ $\mathbb{R}^3 \setminus \{0\}$ kümesinin kürelerle yapraklanması. (a) $0$ mer
 Birleşimi $M$ olan, ayrık, bağlantılı, boş olmayan, $k$ boyutlu daldırılmış altmanifoldlardan oluşan ve şu özelliği taşıyan bir aileye $M$'nin $k$ boyutlu bir **yapraklanma**sı (foliation) denir; bu altmanifoldlar **yapraklanmanın yaprakları**dır (leaves of the foliation). $M$'nin her noktasının bir $(U, (x^i))$ haritası vardır ve bu haritada her yaprağın $U$ ile kesişimi, $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ dilimlerinin bir birleşimidir.
 :::
 
-Bir yapraklanmanın yapraklarının teğet düzlemleri bir distribüsyon oluşturur. Tanımdaki haritalar bu distribüsyon için düzdür, bu yüzden @thm:frb-frobenius gereğince distribüsyon involütiftir. Tersi için en büyük integral manifoldlar gerekir.
+Bir yapraklanmanın yapraklarının teğet düzlemleri bir distribüsyon oluşturur. Tanımdaki haritalar bu distribüsyon için düzdür, bu yüzden @thm:frb-frobenius gereğince distribüsyon involütiftir. Karşıtı için en büyük integral manifoldlar gerekir.
 
 ::: definition def:frb-leaf (Bir distribüsyonun yaprağı)
 $\mathcal{D}$, $M$ üzerinde bir distribüsyon olsun. $\mathcal{D}$'nin bir yaprağı, $\mathcal{D}$'nin bağlantılı bir integral manifoldudur ve kendisiyle kesişen, $\mathcal{D}$'nin her bağlantılı integral manifoldunu içerir.

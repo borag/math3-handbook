@@ -38,7 +38,7 @@ $a > 0$ ve $b > 0$ olsun. $X_n$ bağımsız olsun. $X_n$, $\frac12 (1 + n^{-b})$
 
 ::: exercise exr:slaw-kronecker-weights {level=2}
 1. $x_n$ gerçek sayılar olsun ve $\sum_n x_n / n$ yakınsak olsun. @lem:slaw-kronecker lemmasını $b_n = n$ ile kullanarak $\frac1n \sum_{k \le n} x_k \to 0$ olduğunu gösterin.
-2. Tersinin geçersiz olduğunu gösterin: $x_n = 1 / \log(n + 1)$ için ortalamalar $0$'a yakınsar ama $\sum_n x_n / n$ ıraksar.
+2. Karşıtının geçersiz olduğunu gösterin: $x_n = 1 / \log(n + 1)$ için ortalamalar $0$'a yakınsar ama $\sum_n x_n / n$ ıraksar.
 3. Tüm $n$ için $b_n = 1$ olsun, yani $b_n$ sonsuza ıraksamasın. $\sum_n x_n / b_n$ yakınsak olup $\frac{1}{b_n} \sum_{k \le n} x_k \not\to 0$ olan $x_n$ sayıları bulun. @lem:slaw-kronecker ispatı $b_n \to \infty$ koşulunu nerede kullanır?
 :::
 

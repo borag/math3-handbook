@@ -124,5 +124,5 @@ $K$, $\mathbb{R}^n$'nin bir alt kümesi olsun. Ancak ve ancak $K$ şu beş özel
 4. $K$ dışbükeydir: herhangi iki noktası arasındaki doğru parçasını içerir;
 5. $K$, her $0 < t < 1$ için $t\mathbf{x} \in K$ olan her $\mathbf{x}$ noktasını içerir.
 
-Tersi için $K$'nin ölçer fonksiyonu olan $\nu(\mathbf{x}) = \inf \{ t > 0 : \mathbf{x} / t \in K \}$ fonksiyonunu alın.
+Karşıtı için $K$'nin ölçer fonksiyonu olan $\nu(\mathbf{x}) = \inf \{ t > 0 : \mathbf{x} / t \in K \}$ fonksiyonunu alın.
 :::

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Harmonik fonksiyonlar ortalama değer özelliğine sahiptir. Bu kısım bunun tersini ispatlar ve onu harmonik ve holomorf fonksiyonları bir doğrunun ötesine genişletmek için kullanır.
+Harmonik fonksiyonlar ortalama değer özelliğine sahiptir. Bu kısım bunun karşıtını ispatlar ve onu harmonik ve holomorf fonksiyonları bir doğrunun ötesine genişletmek için kullanır.
 
 ## Ortalama değerler fonksiyonu harmonik yapar
 
-::: theorem thm:harm-mean-value-converse (Ortalama değer teoreminin tersi)
+::: theorem thm:harm-mean-value-converse (Ortalama değer teoreminin karşıtı)
 $u$, $U$ açık kümesinde sürekli olsun ve ortalama değer özelliğine sahip olsun. O zaman $u$, $U$ üzerinde harmoniktir.
 :::
 

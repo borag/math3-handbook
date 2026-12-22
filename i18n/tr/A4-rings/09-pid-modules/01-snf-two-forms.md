@@ -46,7 +46,7 @@ $R$ bir değişmeli halka olsun. $R$ üzerindeki iki $n \times k$ matrisi $A$ ve
 ::: lean def:snf-equivalent
 :::
 
-Denklik bir denklik bağıntısıdır, çünkü her boyuttaki tersinir matrisler bir grup oluşturur. @prop:modh-free-matrices gereğince $R$ üzerindeki bir kare matris ancak ve ancak determinantı $R$'nin tersinir bir elemanıysa tersinirdir. @prop:modh-change-presentation gereğince denk matrisler izomorf modülleri sunar. Tersi doğru değildir: $1 \times 1$ matrisi $(2)$ ve $2 \times 2$ matrisi $\operatorname{diag}(1, 2)$ ikisi de $\mathbb{Z}/2$'yi sunar ve farklı boyutlu matrisler hiçbir zaman denk değildir. @sec:snf-uniqueness modülün doğru değişmezini bulur.
+Denklik bir denklik bağıntısıdır, çünkü her boyuttaki tersinir matrisler bir grup oluşturur. @prop:modh-free-matrices gereğince $R$ üzerindeki bir kare matris ancak ve ancak determinantı $R$'nin tersinir bir elemanıysa tersinirdir. @prop:modh-change-presentation gereğince denk matrisler izomorf modülleri sunar. Karşıtı doğru değildir: $1 \times 1$ matrisi $(2)$ ve $2 \times 2$ matrisi $\operatorname{diag}(1, 2)$ ikisi de $\mathbb{Z}/2$'yi sunar ve farklı boyutlu matrisler hiçbir zaman denk değildir. @sec:snf-uniqueness modülün doğru değişmezini bulur.
 
 $R$ üzerindeki bir matrisin satırları üzerindeki *elemanter işlemler* şunlardır:
 

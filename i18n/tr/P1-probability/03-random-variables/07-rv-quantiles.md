@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bilgisayar bize $(0, 1)$ aralığında düzgün seçilmiş bir nokta gibi davranan sayılar verir. @ex:rv-exponential-from-uniform örneğinde $u \mapsto -\ln u$ dönüşümü böyle bir sayıyı üstel dağılımlı bir bekleme süresine çevirdi. Düzgün bir sayıyı, istediğimiz herhangi bir $F$ dağılım fonksiyonuna sahip bir rastgele değişkene çevirebilir miyiz? $F$ sürekli ve kesin artan ise cevap, $F^{-1}$ ters fonksiyonunu uygulamaktır. Genel bir $F$ sıçramalara ve düz parçalara sahip olabilir ve o zaman tersi yoktur. Bu kısım her zaman işe yarayan bir yedek kurar ve böylece @thm:cdf-properties teoreminin tersini ispatlar.
+Bir bilgisayar bize $(0, 1)$ aralığında düzgün seçilmiş bir nokta gibi davranan sayılar verir. @ex:rv-exponential-from-uniform örneğinde $u \mapsto -\ln u$ dönüşümü böyle bir sayıyı üstel dağılımlı bir bekleme süresine çevirdi. Düzgün bir sayıyı, istediğimiz herhangi bir $F$ dağılım fonksiyonuna sahip bir rastgele değişkene çevirebilir miyiz? $F$ sürekli ve kesin artan ise cevap, $F^{-1}$ ters fonksiyonunu uygulamaktır. Genel bir $F$ sıçramalara ve düz parçalara sahip olabilir ve o zaman tersi yoktur. Bu kısım her zaman işe yarayan bir yedek kurar ve böylece @thm:cdf-properties teoreminin karşıtını ispatlar.
 
 ## Kantil fonksiyonu
 

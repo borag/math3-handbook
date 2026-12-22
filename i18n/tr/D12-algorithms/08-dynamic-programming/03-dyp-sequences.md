@@ -123,7 +123,7 @@ Değişiklikleri bir resimde saymak daha kolaydır. $x$'i $y$'nin üstüne harf 
 $x$ ve $y$ kelimelerinin *düzenleme uzaklığı* $d(x, y)$, $x$ ile $y$'nin bir hizalamasının en küçük maliyetidir.
 :::
 
-Maliyeti $k$ olan her hizalama, $x$'i $y$'ye çeviren $k$ değişikliklik bir liste verir. Wagner ve Fischer tersini gösterdi: $x$'i $y$'ye çeviren en az değişiklik sayısı, bir hizalamanın en küçük maliyetidir [@wagner1974]. Yani $d(x, y)$, $x$'i $y$'ye çeviren en az ekleme, silme ve değiştirme sayısıdır. Levenshtein bu uzaklığı, bu tür hataları düzelten kodlar için kullandı [@levenshtein1966]. Örneğin $d(\text{kitten}, \text{sitting}) = 3$: k yerine s, e yerine i koyun ve g ekleyin.
+Maliyeti $k$ olan her hizalama, $x$'i $y$'ye çeviren $k$ değişikliklik bir liste verir. Wagner ve Fischer karşıtını gösterdi: $x$'i $y$'ye çeviren en az değişiklik sayısı, bir hizalamanın en küçük maliyetidir [@wagner1974]. Yani $d(x, y)$, $x$'i $y$'ye çeviren en az ekleme, silme ve değiştirme sayısıdır. Levenshtein bu uzaklığı, bu tür hataları düzelten kodlar için kullandı [@levenshtein1966]. Örneğin $d(\text{kitten}, \text{sitting}) = 3$: k yerine s, e yerine i koyun ve g ekleyin.
 
 ::: theorem thm:dyp-edit-distance (Düzenleme uzaklığı için indirgeme bağıntısı)
 $d(i, j) = d(x_{\le i}, y_{\le j})$ olsun. O zaman $d(i, 0) = i$, $d(0, j) = j$ ve $i, j \ge 1$ için

@@ -74,7 +74,7 @@ Madde 3'e de üçgen eşitsizliği denir: $\mathbf{y}$ üzerinden yapılan bir d
 
 Uzaklık koordinatları kontrol altında tutar. $\lVert \mathbf{x} \rVert^2$, $x_i^2$ terimini içeren bir kareler toplamı olduğundan,
 $$ |x_i - y_i| \le d(\mathbf{x}, \mathbf{y}) \quad \text{şu değerlerin her biri için: } i . $$ {#eq:rn-coordinate-bound}
-Yani iki nokta yakınsa, her koordinat çifti de yakındır. Tersi de doğrudur: her $i$ için $|x_i - y_i| \le \delta$ ise $d(\mathbf{x}, \mathbf{y}) \le \sqrt{n\delta^2} = \sqrt n \, \delta$ olur. @sec:rn-other-norms bu iki olguyu normlar arasındaki eşitsizliklere dönüştürür.
+Yani iki nokta yakınsa, her koordinat çifti de yakındır. Karşıtı da doğrudur: her $i$ için $|x_i - y_i| \le \delta$ ise $d(\mathbf{x}, \mathbf{y}) \le \sqrt{n\delta^2} = \sqrt n \, \delta$ olur. @sec:rn-other-norms bu iki olguyu normlar arasındaki eşitsizliklere dönüştürür.
 
 ::: pitfall
 Norm, koordinatların büyüklüklerinin toplamı değildir. $\mathbf{x} = (3, 4)$ için $\lVert \mathbf{x} \rVert = 5$ iken $|3| + |4| = 7$'dir. Aynı biçimde $\lVert \mathbf{x} + \mathbf{y} \rVert$ genel olarak $\lVert \mathbf{x} \rVert + \lVert \mathbf{y} \rVert$ değerinden küçüktür: $\mathbf{x} = (1, 0)$ ve $\mathbf{y} = (0, 1)$ için iki taraf $\sqrt 2$ ve $2$ olur.

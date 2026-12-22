@@ -55,7 +55,7 @@ $L/K$ cebirsel olmak üzere $K \subseteq E \subseteq L$ cisimler olsun.
 2. $L$'nin her elemanı $K$ üzerinde ayrılabilirdir, madde 1 gereğince $E$ üzerinde de ayrılabilirdir. $E$'nin her elemanı $L$ içinde yer alır, bu yüzden $K$ üzerinde ayrılabilirdir.
 :::
 
-Tersi de doğrudur: $L/E$ ve $E/K$ ayrılabilir ise $L/K$ da ayrılabilirdir. Madde 1 bunu vermez, çünkü $L$'nin bir elemanının $K$ üzerindeki minimal polinomu, $E$ üzerindeki minimal polinomundan daha büyüktür. @cor:sepn-separable-tower bunu, @sec:sepn-embeddings kısmında gömmeleri sayarak ispatlar.
+Karşıtı da doğrudur: $L/E$ ve $E/K$ ayrılabilir ise $L/K$ da ayrılabilirdir. Madde 1 bunu vermez, çünkü $L$'nin bir elemanının $K$ üzerindeki minimal polinomu, $E$ üzerindeki minimal polinomundan daha büyüktür. @cor:sepn-separable-tower bunu, @sec:sepn-embeddings kısmında gömmeleri sayarak ispatlar.
 
 ::: pitfall pit:sepn-perfect-not-all (Mükemmellik, taban cismin bir özelliğidir)
 $\mathbb{F}_p(t)$ cisminin mükemmel olmaması, onun her genişlemesini ayrılamaz yapmaz. $p$ tek olduğunda $\mathbb{F}_p(t)(\sqrt{t})$ genişlemesi ayrılabilirdir, çünkü $x^2 - t$ polinomunun türevi $2x$'tir ve polinom bu türevle aralarında asaldır. Ayrılabilirlik her elemanın bir özelliğidir ve yalnızca mükemmel cisimler bunu bütün cebirsel genişlemeler için garanti eder.

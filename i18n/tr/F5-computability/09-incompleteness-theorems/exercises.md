@@ -56,7 +56,7 @@ Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonunun anca
 :::
 
 ::: exercise exr:ginc-represented-computable {level=3}
-@thm:ginc-representability teoreminin tersini ispatlayın: $\mathsf{Q}$ içinde temsil edilebilen her tam $f \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu hesaplanabilirdir.
+@thm:ginc-representability teoreminin karşıtını ispatlayın: $\mathsf{Q}$ içinde temsil edilebilen her tam $f \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu hesaplanabilirdir.
 :::
 
 ::: exercise exr:ginc-productive {level=3}

@@ -81,7 +81,7 @@ Bir operatörün farklı tabanlardaki matrisleri @eq:change-of-basis ile birbiri
 $B = P^{-1}AP$ olacak biçimde tersinir bir $n \times n$ boyutlu $P$ matrisi varsa, $n \times n$ boyutlu $A$ ve $B$ matrisleri **benzer**dir (similar).
 :::
 
-Demek ki bir operatörün iki tabandaki matrisleri benzerdir. Tersi de doğrudur: $B = P^{-1}AP$ ise @thm:invertible-matrix gereğince $P$'nin sütunları $\mathbb{R}^n$'nin bir $\mathcal{B}'$ tabanıdır ve $B$, $A$'nın dönüşümünün bu tabandaki matrisidir. Benzer matrisler, aynı operatörün farklı tabanlardan görülen matrisleridir.
+Demek ki bir operatörün iki tabandaki matrisleri benzerdir. Karşıtı da doğrudur: $B = P^{-1}AP$ ise @thm:invertible-matrix gereğince $P$'nin sütunları $\mathbb{R}^n$'nin bir $\mathcal{B}'$ tabanıdır ve $B$, $A$'nın dönüşümünün bu tabandaki matrisidir. Benzer matrisler, aynı operatörün farklı tabanlardan görülen matrisleridir.
 
 ::: proposition prop:similar-equivalence (Benzerlik bir denklik bağıntısıdır)
 Her kare matris kendisine benzerdir. $A$, $B$'ye benzerse $B$ de $A$'ya benzerdir. $A$, $B$'ye ve $B$, $C$'ye benzerse $A$, $C$'ye benzerdir.

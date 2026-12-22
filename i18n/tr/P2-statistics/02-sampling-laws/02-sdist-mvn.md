@@ -75,7 +75,7 @@ Düzlemde üç normal yoğunluğun eş düzey eğrileri. Her biri $(\mathbf{x} -
 
 ## Korelasyonsuz bileşenler bağımsızdır
 
-Herhangi rastgele değişkenler için bağımsızlık sıfır kovaryansı gerektirir, tersi doğru değildir. Bir normal vektörün bileşenleri için tersi de doğrudur.
+Herhangi rastgele değişkenler için bağımsızlık sıfır kovaryansı gerektirir, karşıtı doğru değildir. Bir normal vektörün bileşenleri için karşıtı da doğrudur.
 
 ::: theorem thm:sdist-mvn-independence (Bir normal vektörün korelasyonsuz blokları bağımsızdır)
 $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ olsun ve $\mathbf{X}$'i $\mathbb{R}^{p_1}$ içinde $\mathbf{X}_1$ ve $\mathbb{R}^{p_2}$ içinde $\mathbf{X}_2$ olmak üzere iki bloğa ayırın. $\Sigma$ da aynı biçimde $\Sigma_{11}$, $\Sigma_{12}$, $\Sigma_{21}$ ve $\Sigma_{22}$ bloklarına ayrılsın. O zaman $\mathbf{X}_1$ ve $\mathbf{X}_2$, ancak ve ancak $\Sigma_{12} = 0$ ise, yani $\mathbf{X}_1$'in her bileşeni $\mathbf{X}_2$'nin her bileşeniyle korelasyonsuz ise bağımsızdır. İkiden fazla blok için de aynısı geçerlidir.

@@ -132,7 +132,7 @@ $$ \det(\lambda I - P^{-1}AP) = \det P^{-1} \det(\lambda I - A) \det P = \det(\l
 çünkü $\det P^{-1} \det P = \det I = 1$. Özdeğerler köklerdir (@thm:eigenvalue-root), iz ve determinant ise katsayılardır (@prop:eig-charpoly-coefficients).
 :::
 
-Tersi doğru değildir; @pit:similar-invariants içinde olduğu gibi. $I$ birim matrisinin ve $S$ kaymasının ikisi de $(\lambda - 1)^2$ polinomuna sahiptir, ama her $P$ için $P^{-1}IP = I$ olduğundan hiçbir taban değişimi $I$ matrisini $S$ matrisine dönüştürmez.
+Karşıtı doğru değildir; @pit:similar-invariants içinde olduğu gibi. $I$ birim matrisinin ve $S$ kaymasının ikisi de $(\lambda - 1)^2$ polinomuna sahiptir, ama her $P$ için $P^{-1}IP = I$ olduğundan hiçbir taban değişimi $I$ matrisini $S$ matrisine dönüştürmez.
 
 ::: remark rem:eig-no-formula (Programlar özdeğerleri nasıl bulur)
 $n \le 4$ için bir polinomun köklerine ilişkin formüller vardır, $n \ge 5$ için genel olarak yoktur. Asıl sorun daha önce başlar. Bir polinomun bir katsayısındaki küçük bir değişiklik köklerini çok uzağa kaydırabilir, bu yüzden önce $p_A$ polinomunu sonra köklerini hesaplayan bir program doğruluk kaybeder. Programlar özdeğerleri, matrisin kendisi üzerinde çalışan yinelemelerle bulur. @sec:power-method kısmındaki kuvvet yöntemi ve Bölüm 10'un hazırladığı QR algoritması bunlara örnektir [@trefethenbau1997, Ders 25]. Karakteristik polinom, ispatlar için ve elle yapılan küçük matrisler için bir araçtır.

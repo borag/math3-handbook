@@ -108,7 +108,7 @@ Parçalar $\{0, 1, 2\}$ ve $\{3, 4, 5\}$ olsun ve $0, 3, 1, 4, 2, 5$ döngüsüy
 :::
 
 ::: solution exr:kur-blocks
-Düzlemsel bir çizgenin alt çizgesi düzlemseldir, bu yüzden düzlemsel bir çizgenin blokları düzlemseldir. Tersi için blok sayısı üzerinden tümevarım kullanın ve bileşenleri yan yana çizin. Birden fazla bloğu olan bağlantılı bir çizgenin, yalnızca bir $x$ kesim köşesi içeren bir $B$ bloğu vardır. $G - (V(B) \setminus \{x\})$ çizgesini tümevarımla çizin ve @thm:kur-plane-facts teoreminin 3. maddesi gereğince $B$'yi $x$ dış yüzünde olacak biçimde çizin. $B$'nin çizimini küçültün ve $x$'in iki kopyası aynı noktada olacak şekilde $x$'te bir yüzün içine koyun.
+Düzlemsel bir çizgenin alt çizgesi düzlemseldir, bu yüzden düzlemsel bir çizgenin blokları düzlemseldir. Karşıtı için blok sayısı üzerinden tümevarım kullanın ve bileşenleri yan yana çizin. Birden fazla bloğu olan bağlantılı bir çizgenin, yalnızca bir $x$ kesim köşesi içeren bir $B$ bloğu vardır. $G - (V(B) \setminus \{x\})$ çizgesini tümevarımla çizin ve @thm:kur-plane-facts teoreminin 3. maddesi gereğince $B$'yi $x$ dış yüzünde olacak biçimde çizin. $B$'nin çizimini küçültün ve $x$'in iki kopyası aynı noktada olacak şekilde $x$'te bir yüzün içine koyun.
 :::
 
 ::: solution exr:kur-degree-five-count

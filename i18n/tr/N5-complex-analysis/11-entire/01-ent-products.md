@@ -39,7 +39,7 @@ $$ |Q_M - Q_N| = |Q_N| \, \Big| \prod_{n = N + 1}^{M} (1 + a_n) - 1 \Big| \le 2 
 Sağ taraf $N \to \infty$ iken $0$'a yakınsar, dolayısıyla $Q_N$'ler bir Cauchy dizisi oluşturur ve bir $Q$ limitleri vardır. $|Q_N| \ge 0.35$ olduğundan $|Q| \ge 0.35$ olur ve $Q \ne 0$'dır.
 :::
 
-$a_n \ge 0$ için tersi de geçerlidir. Çarpımı açın: $\prod_{n \le N} (1 + a_n) \ge 1 + \sum_{n \le N} a_n$. Demek ki $1 + a_n$ çarpanlarının çarpımı, ancak ve ancak $\sum a_n$ yakınsarsa yakınsar. Karmaşık $a_n$ için $\sum a_n$ serisi yakınsarken çarpım ıraksayabilir (@exr:ent-products-converge).
+$a_n \ge 0$ için karşıtı da geçerlidir. Çarpımı açın: $\prod_{n \le N} (1 + a_n) \ge 1 + \sum_{n \le N} a_n$. Demek ki $1 + a_n$ çarpanlarının çarpımı, ancak ve ancak $\sum a_n$ yakınsarsa yakınsar. Karmaşık $a_n$ için $\sum a_n$ serisi yakınsarken çarpım ıraksayabilir (@exr:ent-products-converge).
 
 Logaritmalar ikinci bir bakış sağlar. $|a_n| < 1$ ise esas logaritma (@def:cps-principal-log) $1 + a_n = e^{\operatorname{Log}(1 + a_n)}$ verir ve $P_N = \exp \sum_{n \le N} \operatorname{Log}(1 + a_n)$ olur. @prop:cps-log-series gereğince $|a| \le \frac{1}{2}$ için $|\operatorname{Log}(1 + a) - a| \le |a|^2$ olur. Bu yüzden mutlak yakınsak $\sum a_n$ için logaritmalar serisi de mutlak yakınsar.
 

@@ -30,7 +30,7 @@ $j$ ve $\mathbf{x} \in L_j$ vektörünü sabitleyin. $\mathbf{x}$'in bir ayrış
 
 Madde 1'e göre her $A_i$, $A_i^2 = A_i$ olan simetrik bir matristir. Bu yüzden @thm:nlm-idempotent-chi-squared gereğince $Q_i \sim \chi^2(r_i)$ olur. $A_i$ aynı zamanda $L_i$ üzerine izdüşüm matrisidir (@prop:orth-projection-matrix). $A_iA_j = 0$ koşulu da, @prop:nlm-craig ispatındaki gibi, $L_j$'yi $L_i$'ye ortogonal yapar. Bu durumda $A_1\mathbf{Z}, \dots, A_k\mathbf{Z}$ vektörleri @cor:sdist-independent-projections gereğince bağımsızdır. Uzunlukların kareleri $Q_i = \lVert A_i\mathbf{Z}\rVert^2$ de bağımsızdır. Bu, madde 2'yi ispatlar.
 
-Tersi için: bir izdüşüm matrisinin rankı, onun [[trace|izine]] eşittir (@thm:sdist-projection-chi-squared). Böylece $\sum_i r_i = \sum_i \operatorname{tr}A_i = \operatorname{tr}I_n = n$ olur.
+Karşıtı için: bir izdüşüm matrisinin rankı, onun [[trace|izine]] eşittir (@thm:sdist-projection-chi-squared). Böylece $\sum_i r_i = \sum_i \operatorname{tr}A_i = \operatorname{tr}I_n = n$ olur.
 :::
 
 İspat, son adıma kadar yalnızca doğrusal cebir kullanır. Rankların toplanabilirliği, parçaları karşılıklı ortogonal alt uzaylara zorlar. Sonra normal dağılım, ortogonal parçaları bağımsız yapar. @fig:nlm-cochran içinde bu ayrışım çizilmiştir.

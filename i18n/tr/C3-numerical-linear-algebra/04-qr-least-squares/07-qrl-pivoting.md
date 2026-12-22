@@ -32,7 +32,7 @@ $$ \lvert r_{ii} \rvert = 6.59 , \ 5.50 , \ 2.29 , \ 9.9 \cdot 10^{-16} , \ 6.9 
 
 ## Kahan örneği
 
-$R$'nin köşegenindeki büyük bir boşluk, tekil değerlerde de bir boşluk olduğunu gösterir. Tersi doğru değildir: $\sigma_n$ çok küçükken köşegen yavaş yavaş azalabilir.
+$R$'nin köşegenindeki büyük bir boşluk, tekil değerlerde de bir boşluk olduğunu gösterir. Karşıtı doğru değildir: $\sigma_n$ çok küçükken köşegen yavaş yavaş azalabilir.
 
 ::: definition def:qrl-kahan-matrix (Kahan matrisi)
 $0 < \theta < \pi/2$, $s = \sin \theta$ ve $c = \cos \theta$ olsun. Şu matrise $n$ mertebeli **Kahan matrisi** (Kahan matrix) denir:

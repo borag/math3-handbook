@@ -40,7 +40,7 @@ Her nilpotent grup çözülebilirdir.
 Bir merkezî seri $G$'nin normal alt gruplarından oluşur, bu yüzden her $G_{i+1}$, $G_i$ içinde normaldir ve seri bir alt normal seridir. Yukarıda gördüğümüz gibi çarpanları değişmelidir.
 :::
 
-Tersi doğru değildir. $S_3$'ün merkezi $\{e\}$'dir, bu yüzden $S_3$'ün bir merkezî serisinin hiçbir katmanı $\{e\}$'den başlayamaz: sondaki aşikâr olmayan $G_{n-1}$ terimi $[G, G_{n-1}] = \{e\}$ koşulunu sağlardı ve dolayısıyla merkezde yer alırdı. Demek ki $S_3$ çözülebilirdir ama nilpotent değildir.
+Karşıtı doğru değildir. $S_3$'ün merkezi $\{e\}$'dir, bu yüzden $S_3$'ün bir merkezî serisinin hiçbir katmanı $\{e\}$'den başlayamaz: sondaki aşikâr olmayan $G_{n-1}$ terimi $[G, G_{n-1}] = \{e\}$ koşulunu sağlardı ve dolayısıyla merkezde yer alırdı. Demek ki $S_3$ çözülebilirdir ama nilpotent değildir.
 
 ## Alt ve üst merkezî seriler
 

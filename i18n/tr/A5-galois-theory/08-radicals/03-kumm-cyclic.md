@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@thm:kumm-pure, $n$. dereceden birim kökler mevcutken bir $n$. dereceden kök eklemenin devirli bir genişleme verdiğini söyler. Bu kısım tersini ispatlar: derecesi $n$ olan her devirli genişleme bir $n$. dereceden kök tarafından üretilir. Kök, genişlemeden eşleniklerin ağırlıklı bir toplamıyla, yani Lagrange rezolventiyle kurulur.
+@thm:kumm-pure, $n$. dereceden birim kökler mevcutken bir $n$. dereceden kök eklemenin devirli bir genişleme verdiğini söyler. Bu kısım karşıtını ispatlar: derecesi $n$ olan her devirli genişleme bir $n$. dereceden kök tarafından üretilir. Kök, genişlemeden eşleniklerin ağırlıklı bir toplamıyla, yani Lagrange rezolventiyle kurulur.
 
 ## Lagrange rezolventleri
 

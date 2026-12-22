@@ -34,7 +34,7 @@ yani kutupsal koordinatlar. Jacobi determinantının mutlak değeri $s$'dir, bu 
 
 ## Birden çok alan aynı anda
 
-Birden çok alan aynı anda düzleştirilebilir mi? Koordinat alanları değişmelidir, çünkü $[\partial/\partial x^i, \partial/\partial x^j] = 0$ olur; ayrıca her noktada bağımsızdırlar. Bu yüzden $[X, Y] \ne 0$ olan iki $X$ ve $Y$ alanı hiçbir haritanın ilk iki koordinat alanı olamaz. @sec:vff-bracket içindeki $\partial/\partial x$ ve $x \, \partial/\partial y$ alanları, $x \ne 0$ olan her noktada bağımsızdır, ama böyle bir noktanın yakınında birlikte düzleştirilemezler. Tersi doğrudur: $X_1, \dots, X_k$ değişmeliyse ve $p$ noktasında bağımsızsa, $p$ noktasında $i \le k$ için $X_i = \partial/\partial x^i$ olan bir harita vardır. Bölüm 11 bunu, @thm:vff-commuting-flows içindeki değişmeli akışları kullanarak Frobenius teoremi ile ispatlar.
+Birden çok alan aynı anda düzleştirilebilir mi? Koordinat alanları değişmelidir, çünkü $[\partial/\partial x^i, \partial/\partial x^j] = 0$ olur; ayrıca her noktada bağımsızdırlar. Bu yüzden $[X, Y] \ne 0$ olan iki $X$ ve $Y$ alanı hiçbir haritanın ilk iki koordinat alanı olamaz. @sec:vff-bracket içindeki $\partial/\partial x$ ve $x \, \partial/\partial y$ alanları, $x \ne 0$ olan her noktada bağımsızdır, ama böyle bir noktanın yakınında birlikte düzleştirilemezler. Karşıtı doğrudur: $X_1, \dots, X_k$ değişmeliyse ve $p$ noktasında bağımsızsa, $p$ noktasında $i \le k$ için $X_i = \partial/\partial x^i$ olan bir harita vardır. Bölüm 11 bunu, @thm:vff-commuting-flows içindeki değişmeli akışları kullanarak Frobenius teoremi ile ispatlar.
 
 ## Tekil noktalar
 

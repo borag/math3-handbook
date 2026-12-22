@@ -43,8 +43,8 @@ Sezgici türetimler verin.
 ::: exercise exr:pnd-distributive {level=2}
 Dört iddianın sezgici türetimlerini verin.
 
-1. $\varphi \wedge (\psi \vee \chi) \vdash_{\mathrm{i}} (\varphi \wedge \psi) \vee (\varphi \wedge \chi)$ ve tersi.
-2. $\varphi \vee (\psi \wedge \chi) \vdash_{\mathrm{i}} (\varphi \vee \psi) \wedge (\varphi \vee \chi)$ ve tersi.
+1. $\varphi \wedge (\psi \vee \chi) \vdash_{\mathrm{i}} (\varphi \wedge \psi) \vee (\varphi \wedge \chi)$ ve karşıtı.
+2. $\varphi \vee (\psi \wedge \chi) \vdash_{\mathrm{i}} (\varphi \vee \psi) \wedge (\varphi \vee \chi)$ ve karşıtı.
 :::
 
 ::: exercise exr:pnd-linear {level=2}

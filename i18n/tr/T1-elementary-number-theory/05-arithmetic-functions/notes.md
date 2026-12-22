@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Öklid'in mükemmel sayılar için kuralı, *Öğeler*'in IX. kitabını kapatır [@joyce1996ix36]. 6, 28, 496 ve 8128 olmak üzere dört mükemmel sayı da antik çağda biliniyordu. Dokuzuncu yüzyılda Thābit ibn Qurra, @exr:arf-amicable alıştırmasındaki dost sayı çiftleri kuralını verdi. Euler, Öklid kuralının tersini, yaklaşık 1747'de yazdığı ve ölümünden sonra, ancak 1849'da basılan, dost sayılar üzerine bir makalede ispatladı [@euler1849]. 1996'dan beri Mersenne asallarının aranması birçok bilgisayarda yürütülen ortak bir projedir ve bilinen 52 Mersenne asalının tablosu herkese açıktır [@gimps].
+Öklid'in mükemmel sayılar için kuralı, *Öğeler*'in IX. kitabını kapatır [@joyce1996ix36]. 6, 28, 496 ve 8128 olmak üzere dört mükemmel sayı da antik çağda biliniyordu. Dokuzuncu yüzyılda Thābit ibn Qurra, @exr:arf-amicable alıştırmasındaki dost sayı çiftleri kuralını verdi. Euler, Öklid kuralının karşıtını, yaklaşık 1747'de yazdığı ve ölümünden sonra, ancak 1849'da basılan, dost sayılar üzerine bir makalede ispatladı [@euler1849]. 1996'dan beri Mersenne asallarının aranması birçok bilgisayarda yürütülen ortak bir projedir ve bilinen 52 Mersenne asalının tablosu herkese açıktır [@gimps].
 
 Möbius ters çevirme formülünü 1832'de, kuvvet serilerinin ters çevrilmesi üzerine bir makalede verdi [@mobius1832]. @exr:arf-lambert içindeki seriler bu makaleden gelir. Dirichlet, 1849'da hiperbol yöntemiyle $\tau(n)$ fonksiyonunun ortalama değerini $O(\sqrt{x})$ hatasıyla buldu ve aynı makalede $\varphi(n)$ fonksiyonunun ortalama değerini de buldu [@dirichlet1849].
 

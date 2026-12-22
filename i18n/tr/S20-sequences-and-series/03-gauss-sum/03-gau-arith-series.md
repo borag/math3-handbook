@@ -81,7 +81,7 @@ Ana şöyle yazıyor: “3'er 3'er 5'ten 95'e kadar $\frac{95 - 5}{3} = 30$ teri
 
 @thm:gau-sum içindeki ikinci biçimi açın:
 $$ S_n = \frac{d}{2} n^2 + \left(a_1 - \frac{d}{2}\right) n. $$
-Yani sabit $p$ ve $q$ sayılarıyla $S_n = pn^2 + qn$ olur. Kural $n$'ye göre ikinci derecedendir ve sabit terimi yoktur. Tersi de doğrudur.
+Yani sabit $p$ ve $q$ sayılarıyla $S_n = pn^2 + qn$ olur. Kural $n$'ye göre ikinci derecedendir ve sabit terimi yoktur. Karşıtı da doğrudur.
 
 ::: proposition prop:gau-quadratic (İkinci dereceden kurallı toplamlar)
 $p$ ve $q$ sayı olsun. Bir dizinin toplamları her $n \ge 1$ için $S_n = pn^2 + qn$ ise dizi aritmetiktir ve $a_1 = p + q$, adım $d = 2p$'dir.

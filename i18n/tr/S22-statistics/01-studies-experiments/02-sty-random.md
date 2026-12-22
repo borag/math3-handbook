@@ -27,7 +27,7 @@ $$ \frac{\binom{N-1}{n-1}}{\binom{N}{n}} = \frac{(N-1)\cdots(N-n+1)}{(n-1)\cdots
 
 Sınıfta her öğrenciye sorulma olasılığı $\frac{5}{30} = \frac{1}{6}$'dır. Gerçekten de 142 506 grubun $\binom{29}{4} = 23\,751$ tanesi belirli bir öğrenciyi içerir ve $\frac{23\,751}{142\,506} = \frac{1}{6}$'dır.
 
-Önermenin tersi yanlıştır. Bir yöntem her üyeye aynı şansı verip yine de basit rastgele örneklem olmayabilir. 30 öğrenciyi 5'erli 6 sıraya dizin ve bir zar atarak bir sıra seçin. Her öğrenci $\frac16$ olasılıkla seçilir, ama farklı sıralardan gelen 5 kişilik bir grup asla örneklem olamaz. Sonraki bölümlerin formülleri bu tür tasarımlar için değil, basit rastgele örneklemler içindir.
+Önermenin karşıtı yanlıştır. Bir yöntem her üyeye aynı şansı verip yine de basit rastgele örneklem olmayabilir. 30 öğrenciyi 5'erli 6 sıraya dizin ve bir zar atarak bir sıra seçin. Her öğrenci $\frac16$ olasılıkla seçilir, ama farklı sıralardan gelen 5 kişilik bir grup asla örneklem olamaz. Sonraki bölümlerin formülleri bu tür tasarımlar için değil, basit rastgele örneklemler içindir.
 
 ## Örnekleme çerçevesi
 

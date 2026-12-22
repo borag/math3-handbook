@@ -145,7 +145,7 @@ $-0.9$, $-0.5$, $0$, $0.5$ ve $0.9$ korelasyonlu iki değişkenli normal dağıl
 
 ## Korelasyonsuz olmak bağımsız olmak değildir
 
-Bağımsız değişkenler korelasyonsuzdur. Tersi yanlıştır. $X$, $-1$, $0$, $1$ değerlerini her biri $\frac13$ olasılıkla alsın ve $Y = X^2$ olsun. O zaman $\mathbb{E}[X] = 0$ ve $XY = X^3 = X$, dolayısıyla $\operatorname{Cov}(X, Y) = \mathbb{E}[X] - \mathbb{E}[X] \, \mathbb{E}[Y] = 0$. Ama $Y$, $X$'in bir fonksiyonudur: $\mathbb{P}(X = 0, Y = 0) = \frac13$, oysa $\mathbb{P}(X = 0) \, \mathbb{P}(Y = 0) = \frac19$. @fig:jd-zero-correlation-dependent içindeki resim bu örneği ve sürekli bir örneği gösteriyor.
+Bağımsız değişkenler korelasyonsuzdur. Karşıtı yanlıştır. $X$, $-1$, $0$, $1$ değerlerini her biri $\frac13$ olasılıkla alsın ve $Y = X^2$ olsun. O zaman $\mathbb{E}[X] = 0$ ve $XY = X^3 = X$, dolayısıyla $\operatorname{Cov}(X, Y) = \mathbb{E}[X] - \mathbb{E}[X] \, \mathbb{E}[Y] = 0$. Ama $Y$, $X$'in bir fonksiyonudur: $\mathbb{P}(X = 0, Y = 0) = \frac13$, oysa $\mathbb{P}(X = 0) \, \mathbb{P}(Y = 0) = \frac19$. @fig:jd-zero-correlation-dependent içindeki resim bu örneği ve sürekli bir örneği gösteriyor.
 
 ::: figure fig:jd-zero-correlation-dependent {fig=p1-zero-correlation-dependent width=1}
 Korelasyonsuz ama bağımlı. (a) $X$, $\{-1, 0, 1\}$ üzerinde düzgün ve $Y = X^2$: ortak olasılık kütle fonksiyonunun, her biri $\frac13$ olasılıklı üç noktası. (b) $X$, $[-1, 1]$ üzerinde düzgün ve $Y = X^2$, simüle edilmiş 200 çift. Noktalardan geçen en iyi doğru yatay $y = \mathbb{E}[Y] = \frac13$ doğrusudur (kesikli): $Y$, $X$'in bir fonksiyonu olduğu hâlde doğrusal bir eğilim yoktur.

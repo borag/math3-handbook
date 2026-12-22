@@ -41,7 +41,7 @@ $\rho$ metriği, $[0, 1]^J$'ye çarpım topolojisinden daha ince bir topoloji ve
 
 ## Bing teoremi ve Smirnov teoremi
 
-Her noktanın, ailenin en çok bir kümesiyle kesişen bir komşuluğu varsa aileye *ayrık* denir. Rudin'in @thm:metz-stone ispatı, kümeleri birbirinden $2^{-n}$'den fazla uzak olan $\{ V_{\alpha, n} \}_\alpha$ aileleri verir. Böyle bir aile ayrıktır ve @prop:metz-metric-basis ispatıyla birlikte σ-ayrık bir taban verir. Bing 1951'de tersini ispatladı.
+Her noktanın, ailenin en çok bir kümesiyle kesişen bir komşuluğu varsa aileye *ayrık* denir. Rudin'in @thm:metz-stone ispatı, kümeleri birbirinden $2^{-n}$'den fazla uzak olan $\{ V_{\alpha, n} \}_\alpha$ aileleri verir. Böyle bir aile ayrıktır ve @prop:metz-metric-basis ispatıyla birlikte σ-ayrık bir taban verir. Bing 1951'de karşıtını ispatladı.
 
 ::: theorem thm:metz-bing (Bing metriklenebilirlik teoremi)
 Bir uzay, ancak ve ancak regülerse ve sayılabilir sayıda ayrık ailenin birleşimi olan bir tabanı varsa metriklenebilirdir.
@@ -61,7 +61,7 @@ Parakompakt bir Hausdorff uzayı, ancak ve ancak yerel metriklenebilirse metrikl
 :::
 
 ::: proof
-Metriklenebilir bir uzay yerel metriklenebilirdir. Tersi için $X$ parakompakt Hausdorff ve yerel metriklenebilir olsun. Metriklenebilir açık kümeler $X$'i örter. $\mathcal{C}$ yerel sonlu bir açık inceltme olsun. Her $C \in \mathcal{C}$ metriklenebilir bir açık kümede yer alır, dolayısıyla metriklenebilirdir ve bir $d_C$ metriği vardır. $m \ge 1$ için $\mathcal{A}_m$, $C \in \mathcal{C}$ ve $y \in C$ olmak üzere bütün $B_C(y, 1/m)$ yuvarlarından oluşan, $X$'in örtüsü olsun. Bu yuvarlar $C$ içinde açıktır, dolayısıyla $X$ içinde açıktır. $\mathcal{D}_m$, $\mathcal{A}_m$'nin yerel sonlu bir açık inceltmesi ve $\mathcal{D}$ da $\mathcal{D}_m$ ailelerinin birleşimi olsun. O zaman $\mathcal{D}$ σ-yerel sonludur.
+Metriklenebilir bir uzay yerel metriklenebilirdir. Karşıtı için $X$ parakompakt Hausdorff ve yerel metriklenebilir olsun. Metriklenebilir açık kümeler $X$'i örter. $\mathcal{C}$ yerel sonlu bir açık inceltme olsun. Her $C \in \mathcal{C}$ metriklenebilir bir açık kümede yer alır, dolayısıyla metriklenebilirdir ve bir $d_C$ metriği vardır. $m \ge 1$ için $\mathcal{A}_m$, $C \in \mathcal{C}$ ve $y \in C$ olmak üzere bütün $B_C(y, 1/m)$ yuvarlarından oluşan, $X$'in örtüsü olsun. Bu yuvarlar $C$ içinde açıktır, dolayısıyla $X$ içinde açıktır. $\mathcal{D}_m$, $\mathcal{A}_m$'nin yerel sonlu bir açık inceltmesi ve $\mathcal{D}$ da $\mathcal{D}_m$ ailelerinin birleşimi olsun. O zaman $\mathcal{D}$ σ-yerel sonludur.
 
 $\mathcal{D}$ bir tabandır. $W$ açık olsun ve $x \in W$ alın. $\mathcal{C}$ içinde $x$'i içeren yalnızca sonlu sayıda $C_1, \dots, C_k$ kümesi vardır. Her $l$ için $W \cap C_l$ kümesi $C_l$ içinde açıktır, dolayısıyla $B_{C_l}(x, \varepsilon_l) \subseteq W$ olacak biçimde bir $\varepsilon_l > 0$ vardır. Bütün $l$ için $2/m < \varepsilon_l$ olacak biçimde $m$ seçin. $\mathcal{D}_m$ içinde $x$'i içeren bir $D$ vardır ve bir $C$ ile $y$ için $D \subseteq B_C(y, 1/m)$ olur. O zaman $x \in C$ olur, yani bir $l$ için $C = C_l$ ve $D \subseteq B_{C_l}(x, 2/m) \subseteq W$ elde edilir. @thm:metz-paracompact-normal gereğince $X$ normaldir, dolayısıyla regülerdir ve @thm:metz-nagata-smirnov onun metriklenebilir olduğunu gösterir.
 :::

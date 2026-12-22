@@ -131,7 +131,7 @@ reviewed_by: ""
 
 ::: solution exr:rcrt-qin
 1. Bir çözüm, $\gcd(12, 18) = 6$ modülünde $x \equiv a$ ve $x \equiv b$ koşullarını sağlar, bu yüzden $a \equiv b \pmod 6$. Tersine, $a \equiv b \pmod 6$ olsun ve $x$, @cor:rcrt-f1 gereğince çözümü olan $x \equiv a \pmod 4$, $x \equiv b \pmod 9$ sistemini çözsün. O hâlde $x \equiv b \equiv a \pmod 3$, bu yüzden $x \equiv a \pmod{12}$. Ayrıca $x \equiv a \equiv b \pmod 2$, bu yüzden $x \equiv b \pmod{18}$.
-2. Birinci sistemin bir çözümü $x \equiv a \pmod 4$ ve $x \equiv b \pmod 9$ koşullarını sağlar ve 1. madde tersini verir. $a = 5$, $b = 11$ için: $x \equiv 1 \pmod 4$ ve $x \equiv 2 \pmod 9$ koşulları $x \equiv 29 \pmod{36}$ verir. Kontrol: $29 \equiv 5 \pmod{12}$ ve $29 \equiv 11 \pmod{18}$.
+2. Birinci sistemin bir çözümü $x \equiv a \pmod 4$ ve $x \equiv b \pmod 9$ koşullarını sağlar ve 1. madde karşıtını verir. $a = 5$, $b = 11$ için: $x \equiv 1 \pmod 4$ ve $x \equiv 2 \pmod 9$ koşulları $x \equiv 29 \pmod{36}$ verir. Kontrol: $29 \equiv 5 \pmod{12}$ ve $29 \equiv 11 \pmod{18}$.
 3. Bazı $m_i$'yi bölen her $p$ asalı için, onlardan birini bölen $p$'nin en büyük kuvveti $p^e$ olsun ve $p^e \mid m_i$ olan bir $i$ seçin. $n_i$, $i$'ye verilen asal kuvvetlerin çarpımı olsun. O hâlde $n_i \mid m_i$, $n_i$'ler ikişer ikişer aralarında asaldır ve çarpımları $\operatorname{lcm}(m_1, \dots, m_k)$'dır. Sistem çözülebilirse, her asal için 1. maddedeki akıl yürütmeyle $x \equiv a_i \pmod{n_i}$ sistemiyle aynı çözümlere sahiptir.
 :::
 

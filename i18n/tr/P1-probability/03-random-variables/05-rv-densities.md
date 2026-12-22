@@ -40,7 +40,7 @@ Tersine, $F$, $X$'in dağılım fonksiyonu olsun. $F$ sürekliyse ve sonlu sayı
 
 3. Bu, her $a < x$ için $x \mapsto \int_{a}^{x} f(t) \, dt$ fonksiyonuna uygulanan analizin temel teoremidir (N1, Bölüm 11).
 
-Tersi için istisna noktaları $c_1 < \cdots < c_m$ olsun. Aralarındaki her aralıkta $F$'nin sürekli türevi $f$'dir, bu yüzden temel teorem, o aralıktaki $x < y$ için $F(y) - F(x) = \int_x^y f$ verir. İki taraf da $x$ ve $y$'de süreklidir, bu yüzden formül kapalı aralıkta da geçerlidir ve parçaları toplayınca bütün $x < y$ için geçerli olur. $x \to -\infty$ alın: o zaman $F(x) \to 0$ olur ve böylece $F(y) = \int_{-\infty}^{y} f$ bulunur.
+Karşıtı için istisna noktaları $c_1 < \cdots < c_m$ olsun. Aralarındaki her aralıkta $F$'nin sürekli türevi $f$'dir, bu yüzden temel teorem, o aralıktaki $x < y$ için $F(y) - F(x) = \int_x^y f$ verir. İki taraf da $x$ ve $y$'de süreklidir, bu yüzden formül kapalı aralıkta da geçerlidir ve parçaları toplayınca bütün $x < y$ için geçerli olur. $x \to -\infty$ alın: o zaman $F(x) \to 0$ olur ve böylece $F(y) = \int_{-\infty}^{y} f$ bulunur.
 :::
 
 ::: lean prop:rv-density-facts

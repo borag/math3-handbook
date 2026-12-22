@@ -14,7 +14,7 @@ Sık yapılan bir hata, bir neden göstermesi mümkün olmayan verilerde neden g
 Yalnızca B olayı A olayından sonra geldiği için B'nin A'dan kaynaklandığı sonucuna varmaya **post hoc yanılgısı** denir. Adı, “post hoc, ergo propter hoc” Latince söz öbeğinden gelir: bundan sonra, öyleyse bundan dolayı.
 :::
 
-Huff bu hataya ayırdığı bölümü “Post Hoc Rides Again” diye adlandırır [@huff1954]. Hata doğaldır, çünkü bir neden her zaman sonucundan önce gelir. Ama bunun tersi doğru değildir: pek çok olay, bir sonucun nedeni olmadan ondan önce gelir.
+Huff bu hataya ayırdığı bölümü “Post Hoc Rides Again” diye adlandırır [@huff1954]. Hata doğaldır, çünkü bir neden her zaman sonucundan önce gelir. Ama bunun karşıtı doğru değildir: pek çok olay, bir sonucun nedeni olmadan ondan önce gelir.
 
 ::: example ex:mis-cold (Nezleye çare)
 Nezle olan bir adam bir hafta boyunca bitki çayı içer. Haftanın sonunda nezle geçer. Adam çayın kendisini iyileştirdiğini söyler. Ama nezlelerin çoğu hiçbir tedavi olmadan bir iki hafta içinde geçer, bu yüzden bu durum çay için bir kanıt sunmaz. Çayı test etmek için Bölüm 1'deki gibi çay alan bir grup ve çay almayan bir grup gerekir.

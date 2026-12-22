@@ -18,7 +18,7 @@ $S$'nin köşeleri, kümenin çevresindeki sırayla birleştirilirse $S$'yi içe
 Solda: on iki nokta ve dışbükey örtüleri. Köşeler dolu noktalardır. İçi boş her nokta, üç köşenin oluşturduğu bir üçgenin içinde yer alır. Sağda: soldan sağa kurulan monoton zincirin alt zinciri. Yeni $r$ noktası son kenarla birlikte sağa dönüş yapar, bu yüzden $q$ noktası zincirden çıkar (kesikli kenarlar) ve zincir $r$'ye devam eder.
 :::
 
-$S$'nin diğer noktalarının oluşturduğu bir üçgenin içindeki nokta köşe değildir. Genel konumdaki noktalar için bunun tersi de doğrudur ve bu, yalnızca üçgenleri kullanan bir test verir.
+$S$'nin diğer noktalarının oluşturduğu bir üçgenin içindeki nokta köşe değildir. Genel konumdaki noktalar için bunun karşıtı da doğrudur ve bu, yalnızca üçgenleri kullanan bir test verir.
 
 ::: proposition prop:cgeo-corner (Köşeler ve üçgenler)
 $S$ genel konumda sonlu bir nokta kümesi ve $p$, $S$'nin bir noktası olsun. O zaman $p$, ancak ve ancak köşeleri $S$'nin diğer üç noktası olan hiçbir üçgenin içinde bulunmuyorsa $S$'nin bir köşesidir.

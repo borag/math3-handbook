@@ -23,7 +23,7 @@ $f(x, y) = x^2 - y^2$ olsun. Gradyanı $(2x, -2y)$ yalnızca orijinde sıfırdı
 $z = x^2 - y^2$ eyeri. $x$ ekseni boyunca grafik, yukarı doğru açılan $z = x^2$ parabolünü izler. $y$ ekseni boyunca ise aşağı doğru açılan $z = -y^2$ parabolünü izler.
 :::
 
-@thm:second-derivative-test-rn gereğince, Hesse matrisi belirsiz olan bir kritik nokta eyer noktasıdır. Tersi doğru değildir. Bir eyer noktasının Hesse matrisi yarı tanımlı olabilir ve bu durumda @sec:ext-second-test kısmındaki test bir şey söylemez. $\det H_f(\mathbf{a}) = 0$ olan böyle bir kritik noktaya dejenere denir.
+@thm:second-derivative-test-rn gereğince, Hesse matrisi belirsiz olan bir kritik nokta eyer noktasıdır. Karşıtı doğru değildir. Bir eyer noktasının Hesse matrisi yarı tanımlı olabilir ve bu durumda @sec:ext-second-test kısmındaki test bir şey söylemez. $\det H_f(\mathbf{a}) = 0$ olan böyle bir kritik noktaya dejenere denir.
 
 ## Dejenere kritik noktalar
 

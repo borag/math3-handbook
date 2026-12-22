@@ -50,7 +50,7 @@ $$ \sum_{i=1}^{k} s_i \ge \binom{k}{2} \quad \text{şu değerler için: } k = 1,
 :::
 
 ::: proof
-Koşulun gerekli olduğunu yukarıda gösterdik. Tersi için $s_i$ sayıları @eq:dig-landau koşulunu sağlasın ve $1, \dots, n$ köşelerini alalım. $K_n$'nin, $i$ köşesinin tam olarak $s_i$ oyun kazandığı bir yönlendirmesini arıyoruz. İki parçalı bir $H$ çizgesi kuralım. $X$ tarafında köşelerin her $\{u, v\}$ ikilisi için bir köşe vardır; bu bir oyundur. $Y$ tarafında her $v$ köşesinin $s_v$ kopyası vardır. $\{u, v\}$ oyunu, $u$'nun bütün kopyalarına ve $v$'nin bütün kopyalarına komşudur.
+Koşulun gerekli olduğunu yukarıda gösterdik. Karşıtı için $s_i$ sayıları @eq:dig-landau koşulunu sağlasın ve $1, \dots, n$ köşelerini alalım. $K_n$'nin, $i$ köşesinin tam olarak $s_i$ oyun kazandığı bir yönlendirmesini arıyoruz. İki parçalı bir $H$ çizgesi kuralım. $X$ tarafında köşelerin her $\{u, v\}$ ikilisi için bir köşe vardır; bu bir oyundur. $Y$ tarafında her $v$ köşesinin $s_v$ kopyası vardır. $\{u, v\}$ oyunu, $u$'nun bütün kopyalarına ve $v$'nin bütün kopyalarına komşudur.
 
 $X$ için Hall koşulunu (@thm:hall) kontrol edelim. $S$ bir oyun kümesi olsun ve $U$ bu oyunlarda oynayan köşelerin kümesi olsun, $\lvert U \rvert = k$. $S$'nin komşuları $U$'nun köşelerinin bütün kopyalarıdır, bu yüzden
 $$ \lvert N(S) \rvert = \sum_{v \in U} s_v \ge s_1 + \dots + s_k \ge \binom{k}{2} \ge \lvert S \rvert . $$

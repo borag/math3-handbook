@@ -12,7 +12,7 @@ Bir projenin görevleri, bir programın dersleri ve bir hesap tablosunun hücrel
 Yönlü bir çizgenin yönlü döngüsü yoksa çizgeye döngüsüz denir. Yönlü bir çizgenin bir topolojik sırası, bütün köşelerinin her biri bir kez geçen ve her $(v_i, v_j)$ yayı için $i < j$ olan bir $v_1, v_2, \dots, v_n$ listesidir.
 :::
 
-D3, döngüsüz çizgeleri ve onların sıralarını inceler. Burada bir sırayı hızlıca buluyoruz. Çizgenin bir $w_0, w_1, \dots, w_k = w_0$ döngüsü varsa hiçbir sıra yoktur: $w_0, w_1, \dots, w_k$ köşelerinin listedeki konumları kesin olarak artardı, ama son köşe birinci köşedir. Tersi de doğrudur ve derinlik öncelikli arama bunu ispatlar.
+D3, döngüsüz çizgeleri ve onların sıralarını inceler. Burada bir sırayı hızlıca buluyoruz. Çizgenin bir $w_0, w_1, \dots, w_k = w_0$ döngüsü varsa hiçbir sıra yoktur: $w_0, w_1, \dots, w_k$ köşelerinin listedeki konumları kesin olarak artardı, ama son köşe birinci köşedir. Karşıtı da doğrudur ve derinlik öncelikli arama bunu ispatlar.
 
 ::: theorem thm:gra-topological-sort (Bitiş zamanlarıyla topolojik sıralama)
 Yönlü bir çizgenin ancak ve ancak döngüsüzse bir topolojik sırası vardır. Döngüsüz bir çizgede yapılan derinlik öncelikli aramada her $(u, v)$ yayı için $f(v) < f(u)$ olur. Bu yüzden köşeleri bitiş zamanlarının azalan sırasıyla dizmek bir topolojik sıra verir ve bu sıra $O(n + m)$ adımda bulunur.

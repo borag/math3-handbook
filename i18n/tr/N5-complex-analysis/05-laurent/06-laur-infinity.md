@@ -45,7 +45,7 @@ Madde 1, @thm:laur-riemann-removable ile birlikte yeniden [[liouville-theorem|Li
 
 ## Küre üzerinde meromorf fonksiyonlar
 
-Bir $f$ fonksiyonu $\mathbb{C}$ üzerinde meromorf, bir $\{ |z| > R \}$ kümesinde holomorf ve $\infty$ noktasında kaldırılabilir bir tekil noktası ya da kutbu varsa $\hat{\mathbb{C}}$ üzerinde meromorftur. $P/Q$ rasyonel fonksiyonu bu türdendir. Onun $\mathbb{C}$ içindeki kutupları $Q$'nun sıfırları arasındadır. $\infty$ noktasında ise $\deg P - \deg Q$ pozitifse bu mertebeden bir kutbu, değilse kaldırılabilir bir tekil noktası vardır. Tersi bu kısmın ana sonucudur.
+Bir $f$ fonksiyonu $\mathbb{C}$ üzerinde meromorf, bir $\{ |z| > R \}$ kümesinde holomorf ve $\infty$ noktasında kaldırılabilir bir tekil noktası ya da kutbu varsa $\hat{\mathbb{C}}$ üzerinde meromorftur. $P/Q$ rasyonel fonksiyonu bu türdendir. Onun $\mathbb{C}$ içindeki kutupları $Q$'nun sıfırları arasındadır. $\infty$ noktasında ise $\deg P - \deg Q$ pozitifse bu mertebeden bir kutbu, değilse kaldırılabilir bir tekil noktası vardır. Karşıtı bu kısmın ana sonucudur.
 
 ::: theorem thm:laur-rational (Küre üzerinde meromorf fonksiyonlar rasyoneldir)
 $f$, $\hat{\mathbb{C}}$ üzerinde meromorf olsun. O zaman $f$ bir rasyonel fonksiyondur. Daha açık söylersek, $a_1, \dots, a_k$, $f$'nin $\mathbb{C}$ içindeki kutupları, $P_j$, $f$'nin $a_j$ noktasındaki esas kısmı ve $P_\infty$, $f$'nin $\infty$ noktasındaki esas kısmı olsun. O zaman öyle bir $c$ sabiti vardır ki

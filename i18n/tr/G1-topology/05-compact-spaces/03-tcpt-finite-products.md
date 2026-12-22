@@ -36,7 +36,7 @@ Tümevarımla, iki uzay $X$ ve $Y$ için göstermek yeterlidir. $\mathcal{U}$, $
 
 Bu teoremle Heine-Borel teoremini yeniden elde ederiz. $[a_1, b_1] \times \dots \times [a_n, b_n]$ kutusu, kompakt aralıkların çarpımı olarak kompakttır. $\mathbb{R}^n$ uzayının kapalı ve sınırlı bir alt kümesi böyle bir kutunun içinde yer alır, bu yüzden @thm:tcpt-closed-subset gereğince kompakttır. Tersine, $\mathbb{R}^n$ uzayının kompakt bir alt kümesi @thm:tcpt-compact-closed gereğince kapalıdır ve sınırlıdır, çünkü $0$ merkezli $k$ yarıçaplı açık yuvarlar onu örter.
 
-Teoremin bir tersi de vardır. $X \times Y$ kompakt ve boş değilse, $X$ ve $Y$ izdüşümlerin görüntüleri olarak kompakttır (@thm:tcpt-image). Bölüm 9, kompakt uzayların her çarpımının, kaç çarpan olursa olsun, kompakt olduğunu ispatlar. Tüp lemması bunu vermez, çünkü her seferinde bir çarpan ekler.
+Teoremin bir karşıtı da vardır. $X \times Y$ kompakt ve boş değilse, $X$ ve $Y$ izdüşümlerin görüntüleri olarak kompakttır (@thm:tcpt-image). Bölüm 9, kompakt uzayların her çarpımının, kaç çarpan olursa olsun, kompakt olduğunu ispatlar. Tüp lemması bunu vermez, çünkü her seferinde bir çarpan ekler.
 
 ::: check chk:tcpt-products
 1. $S^1 \times S^1$ simidinin ve $S^1 \times [0, 1]$ silindirinin kompakt olduğunu gösterin.

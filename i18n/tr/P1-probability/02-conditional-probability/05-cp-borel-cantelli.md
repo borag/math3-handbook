@@ -64,7 +64,7 @@ Adil bir madenî parayı sonsuza kadar atın. $A_n$, “$n, n+1, \dots, 2n-1$ nu
 
 ## İkinci lemma {#sec:cp-second-lemma}
 
-Birinci lemmanın tersi bağımsızlık olmadan geçersizdir. $\mathbb{P}(A) = 1/2$ olan tek bir $A$ olayı alın ve her $n$ için $A_n = A$ yazın. O zaman $\sum \mathbb{P}(A_n) = \infty$ olur, ama $\limsup A_n = A$ olayının olasılığı $1$ değil, $1/2$'dir. Bağımsızlık varsa tersi de geçerlidir. İspatta şu eşitsizliği kullanırız:
+Birinci lemmanın karşıtı bağımsızlık olmadan geçersizdir. $\mathbb{P}(A) = 1/2$ olan tek bir $A$ olayı alın ve her $n$ için $A_n = A$ yazın. O zaman $\sum \mathbb{P}(A_n) = \infty$ olur, ama $\limsup A_n = A$ olayının olasılığı $1$ değil, $1/2$'dir. Bağımsızlık varsa karşıtı da geçerlidir. İspatta şu eşitsizliği kullanırız:
 $$1 - x \le e^{-x} \quad \text{her gerçek sayı için: } x.$$
 Bunu ispatlamak için $g(x) = e^{-x} - 1 + x$ olsun. O zaman $g(0) = 0$ ve $g'(x) = 1 - e^{-x}$ olur. Bu türev $x < 0$ için negatif, $x > 0$ için pozitiftir. Böylece $g$, $x = 0$'daki $0$ değerine kadar düşer ve ondan sonra yükselir, dolayısıyla her $x$ için $g(x) \ge 0$ olur.
 

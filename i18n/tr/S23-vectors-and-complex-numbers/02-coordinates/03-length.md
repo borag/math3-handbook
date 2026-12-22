@@ -41,7 +41,7 @@ $AB$ uzaklığı, $A$'dan $B$'ye giden okun uzunluğudur ve @thm:coord-arrow ger
 ::: example ex:coord-triangle-sides
 $A = (1, 1)$, $B = (5, 3)$ ve $C = (0, 3)$ olsun. O zaman $\overrightarrow{AB} = (4, 2)$, $\overrightarrow{AC} = (-1, 2)$ ve $\overrightarrow{BC} = (-5, 0)$ olur. Böylece
 $$ AB = \sqrt{20}, \qquad AC = \sqrt{5}, \qquad BC = 5. $$
-$AB^2 + AC^2 = 20 + 5 = 25 = BC^2$ olduğundan, Pisagor bağıntısının tersi $A$ köşesindeki açının dik açı olduğunu söyler. Dik açılar için daha kısa bir test Bölüm 3'te verilir.
+$AB^2 + AC^2 = 20 + 5 = 25 = BC^2$ olduğundan, Pisagor bağıntısının karşıtı $A$ köşesindeki açının dik açı olduğunu söyler. Dik açılar için daha kısa bir test Bölüm 3'te verilir.
 :::
 
 ## Birim vektörler

@@ -49,7 +49,7 @@ $$ 2^n - 1 = \left(2^k\right)^m - 1 = \left(2^k - 1\right)\left(2^{k(m-1)} + \do
 $k \ge 2$ olduğundan ilk çarpan en az 3'tür. $m \ge 2$ olduğundan ikinci çarpan en az $2^k + 1$'dir, yani o da 1'den büyüktür. Demek ki $2^n - 1$, 1'den büyük iki doğal sayının çarpımıdır.
 :::
 
-Örneğin $2^6 - 1 = 63$ ve hem $2^2 - 1 = 3$ hem $2^3 - 1 = 7$ sayısı 63'ü böler. Bunun tersi doğru değildir: 11 asaldır ama $2^{11} - 1 = 2047 = 23 \cdot 89$ olur. Yani önerme bazı sayıların asal olmadığını gösterir ama bir sayının asal olduğunu hiçbir zaman göstermez.
+Örneğin $2^6 - 1 = 63$ ve hem $2^2 - 1 = 3$ hem $2^3 - 1 = 7$ sayısı 63'ü böler. Bunun karşıtı doğru değildir: 11 asaldır ama $2^{11} - 1 = 2047 = 23 \cdot 89$ olur. Yani önerme bazı sayıların asal olmadığını gösterir ama bir sayının asal olduğunu hiçbir zaman göstermez.
 
 ## Negatif oranlar
 

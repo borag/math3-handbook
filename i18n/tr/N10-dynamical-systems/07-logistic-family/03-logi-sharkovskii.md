@@ -95,7 +95,7 @@ Her çevrim bir sabit noktayı zorunlu kılar: $x_1 < \cdots < x_n$ bir çevrim 
 
 ## Her kuyruk ortaya çıkar
 
-Sharkovskii tersini de ispatladı: her $n$ için periyotları $n$ ile ondan sonra gelen sayılardan ibaret olan bir dönüşüm vardır. Yapı, verilen bir dönüşümün periyotlarını ikiye katlar. Sürekli bir $g \colon [0, 1] \to [0, 1]$ için $D g$, $[0, 1]$ üzerinde şöyle tanımlanan dönüşüm olsun:
+Sharkovskii karşıtını da ispatladı: her $n$ için periyotları $n$ ile ondan sonra gelen sayılardan ibaret olan bir dönüşüm vardır. Yapı, verilen bir dönüşümün periyotlarını ikiye katlar. Sürekli bir $g \colon [0, 1] \to [0, 1]$ için $D g$, $[0, 1]$ üzerinde şöyle tanımlanan dönüşüm olsun:
 $$ D g(x) = \frac23 + \frac{g(3x)}{3} \quad \left( 0 \le x \le \frac13 \right) , \qquad D g(x) = x - \frac23 \quad \left( \frac23 \le x \le 1 \right) , $$ {#eq:logi-doubling}
 ve $D g$, $[\frac13, \frac23]$ üzerinde doğrusal olsun.
 

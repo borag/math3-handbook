@@ -82,7 +82,7 @@ ve çarpımı, @def:wedge-exterior-product içindeki kama çarpımını çift do
 
 ## Tek testte bağımsızlık
 
-@prop:wedge-alternating-rules önermesinin 4. maddesi, bağımlı vektörlerin kama çarpımının 0 olduğunu söyler. Bunun tersi de doğrudur ve vektörlerin bütün bileşimleri hakkındaki bir soruyu tek bir hesaba çevirir.
+@prop:wedge-alternating-rules önermesinin 4. maddesi, bağımlı vektörlerin kama çarpımının 0 olduğunu söyler. Bunun karşıtı da doğrudur ve vektörlerin bütün bileşimleri hakkındaki bir soruyu tek bir hesaba çevirir.
 
 ::: theorem thm:wedge-independence (Tek bir kama çarpımıyla bağımsızlık)
 $V$ sonlu boyutlu olsun. $v_1, \dots, v_k \in V$ vektörleri ancak ve ancak $v_1 \wedge \dots \wedge v_k \ne 0$ ise doğrusal bağımsızdır.

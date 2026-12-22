@@ -51,7 +51,7 @@ $K$ içindeki her $x \ne y$ için $f(x) \ne f(y)$ olan bir $f \in A$ varsa, $K$ 
 ::: lean def:sw-separates-points
 :::
 
-Demek ki yoğun bir alt cebir noktaları ayırır ve hiçbir noktada sıfır olmaz. @sec:sw-theorem içindeki Stone-Weierstrass teoremi bunun tersidir. Sabitleri içeren bir cebir hiçbir noktada sıfır olmaz. Birebir olan bir fonksiyonu içeren bir cebir, $[a, b]$ üzerindeki polinomların $x$ ile yaptığı gibi, noktaları ayırır.
+Demek ki yoğun bir alt cebir noktaları ayırır ve hiçbir noktada sıfır olmaz. @sec:sw-theorem içindeki Stone-Weierstrass teoremi bunun karşıtıdır. Sabitleri içeren bir cebir hiçbir noktada sıfır olmaz. Birebir olan bir fonksiyonu içeren bir cebir, $[a, b]$ üzerindeki polinomların $x$ ile yaptığı gibi, noktaları ayırır.
 
 Bir cebirin noktaları ayırıp ayırmadığı $K$'ye bağlıdır. @fig:sw-separation içindeki resim çift polinomları gösterir. $[-1, 1]$ üzerinde her biri $a$ ve $-a$ noktalarında aynı değeri alır. $[0, 1]$ üzerinde $x^2$ çift polinomu birebirdir, bu yüzden çift polinomlar orada noktaları ayırır.
 

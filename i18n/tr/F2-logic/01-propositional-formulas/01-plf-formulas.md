@@ -59,7 +59,7 @@ $\varphi$ ile biten bir kuruluş dizisi alın. Son dizgi, @def:plf-formula tanı
 ::: lean lem:plf-forms
 :::
 
-Tersi de doğrudur: bir değişken ve $\bot$ formüldür, $\psi$ ve $\chi$ formülse $\neg \psi$ ve $(\psi \circ \chi)$ de formüldür. $\psi$ için bir kuruluş dizisini $\chi$ için bir kuruluş dizisine ekleyin ve yeni dizgiyi sona koyun. Demek ki formüller, üç kuralın ürettiği dizgilerdir. Başka bir deyişle formüller kümesi, atomik formülleri içeren ve kurallar altında kapalı olan en küçük dizgiler kümesidir (@exr:plf-smallest-set).
+Karşıtı da doğrudur: bir değişken ve $\bot$ formüldür, $\psi$ ve $\chi$ formülse $\neg \psi$ ve $(\psi \circ \chi)$ de formüldür. $\psi$ için bir kuruluş dizisini $\chi$ için bir kuruluş dizisine ekleyin ve yeni dizgiyi sona koyun. Demek ki formüller, üç kuralın ürettiği dizgilerdir. Başka bir deyişle formüller kümesi, atomik formülleri içeren ve kurallar altında kapalı olan en küçük dizgiler kümesidir (@exr:plf-smallest-set).
 
 Lemma, bir dizginin formül olmadığını göstermeye de yarar. $(p)$ dizgisi bir parantezle başlar, bu yüzden $(\psi \circ \chi)$ biçiminde olmalıdır, ama hiçbir ikili bağlaç içermez. $p \wedge q$ dizgisinde birden çok sembol vardır ve dizgi bir değişkenle başlar; bu yüzden dört biçimden hiçbirinde değildir.
 

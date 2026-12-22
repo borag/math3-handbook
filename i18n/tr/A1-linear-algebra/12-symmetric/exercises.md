@@ -125,7 +125,7 @@ $A$ matrisinin bir [esas minör]{.idx}ü, satırları ve sütunları $i_1 < \dot
 
 1. Pozitif yarı tanımlı bir matrisin bütün esas minörlerinin en az 0 olduğunu gösterin.
 2. Pozitif yarı tanımlı olmayan ama bütün öncü esas minörleri en az 0 olan simetrik bir $3 \times 3$ matris bulun.
-3. 1\. maddenin tersini ispatlayın. $\det(tI + A) = t^n + E_1t^{n-1} + \dots + E_n$ eşitliğini kullanın. Burada $E_k$, $k$ boyutlu esas minörlerin toplamıdır.
+3. 1\. maddenin karşıtını ispatlayın. $\det(tI + A) = t^n + E_1t^{n-1} + \dots + E_n$ eşitliğini kullanın. Burada $E_k$, $k$ boyutlu esas minörlerin toplamıdır.
 :::
 
 ## Konuşalım

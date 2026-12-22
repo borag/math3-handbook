@@ -32,7 +32,7 @@ $x \ne y$ olmak üzere $x_n \to x$ ve $x_n \to y$ olsun. $x \in U$ ve $y \in V$ 
 ::: lean prop:tcpt-unique-limits
 :::
 
-Bunun tersi yanlıştır. Sayılabilir tümleyenler topolojili sayılamaz bir küme Hausdorff uzayı değildir, çünkü boş olmayan her iki açık küme kesişir. Ama bu uzayda bir dizi ancak bir indisten itibaren sabitse yakınsar (@prop:tsp-cocountable-sequences), bu yüzden dizinin en çok bir limiti vardır.
+Bunun karşıtı yanlıştır. Sayılabilir tümleyenler topolojili sayılamaz bir küme Hausdorff uzayı değildir, çünkü boş olmayan her iki açık küme kesişir. Ama bu uzayda bir dizi ancak bir indisten itibaren sabitse yakınsar (@prop:tsp-cocountable-sequences), bu yüzden dizinin en çok bir limiti vardır.
 
 Şimdi kompakt kümeleri yararlı kılan olguları ispatlayalım. İlki hiçbir ayırma özelliği gerektirmez.
 

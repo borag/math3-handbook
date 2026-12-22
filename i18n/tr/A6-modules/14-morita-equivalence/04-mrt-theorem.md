@@ -50,7 +50,7 @@ $S = \operatorname{End}_R(P)^{\mathrm{op}}$ olan bir proüreteç $P$ için Morit
 $R = k \times k$, $e_1 = (1, 0)$ ve $e_2 = (0, 1)$ olsun ve $P = Re_1 \oplus Re_1 \oplus Re_2$ alın. Bu modül sonlu üreteçli ve projektiftir. Bir üreteçtir de, çünkü $Re_1 \oplus Re_2 = R$ onun bir toplam terimidir. $Re_1$'den $Re_2$'ye giden tek dönüşüm $0$'dır, çünkü $Re_1$ üzerinde $e_1x = x$ ve $e_1Re_2 = 0$'dır. Geri yönde de aynı şey geçerlidir. Böylece $\operatorname{End}_R(P) \cong \operatorname{End}_R(Re_1^2) \times \operatorname{End}_R(Re_2) \cong M_2(k) \times k$ olur ve devrik alma, karşıt halkasını yine $M_2(k) \times k$'ye izomorf yapar. Yani $k \times k \sim M_2(k) \times k$.
 :::
 
-Tersi de doğrudur. $F \colon R\text{-Mod} \to S\text{-Mod}$, $G$ ile bir denklik olsun ve $P = G(S)$ alın. O zaman $P$ bir proüreteçtir, $\operatorname{End}_R(P) \cong \operatorname{End}_S(S) \cong S^{\mathrm{op}}$ olur ve $F \cong \operatorname{Hom}_R(P, -)$ olur, çünkü $\operatorname{Hom}_R(P, M) \cong \operatorname{Hom}_S(S, FM) \cong FM$. Ayrıntılar @exr:mrt-converse alıştırmasında istenir.
+Karşıtı da doğrudur. $F \colon R\text{-Mod} \to S\text{-Mod}$, $G$ ile bir denklik olsun ve $P = G(S)$ alın. O zaman $P$ bir proüreteçtir, $\operatorname{End}_R(P) \cong \operatorname{End}_S(S) \cong S^{\mathrm{op}}$ olur ve $F \cong \operatorname{Hom}_R(P, -)$ olur, çünkü $\operatorname{Hom}_R(P, M) \cong \operatorname{Hom}_S(S, FM) \cong FM$. Ayrıntılar @exr:mrt-converse alıştırmasında istenir.
 
 ::: check chk:mrt-theorem
 1. $R^2$ proüreteci hangi halkayı verir?

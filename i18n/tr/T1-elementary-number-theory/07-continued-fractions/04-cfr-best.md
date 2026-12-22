@@ -28,7 +28,7 @@ $$
 ifadesinin iki terimi aynı işaretlidir ve $|qx - p| \geq |q_n x - p_n| + |q_{n+1} x - p_{n+1}| > |q_n x - p_n|$ olur. Son iddialar için $n \geq 1$ olsun; o zaman $q_n < q_{n+1}$ olur. Eşitsizliği $q \leq q_n$ olan $q$ sayısına bölün.
 :::
 
-Tersi de doğrudur: $x$'in her en iyi yaklaşımı bir yakınsayandır (@exr:cfr-best-converse). @fig:cfr-lattice-sail geometrik anlamı verir. $|qx - p|/\sqrt{1 + x^2}$ sayısı, $(q, p)$ kafes noktasının $p = xq$ doğrusuna uzaklığıdır. Yani en iyi yaklaşımlar, doğruya kendilerinden önceki bütün noktalardan daha çok yaklaşan kafes noktalarıdır.
+Karşıtı da doğrudur: $x$'in her en iyi yaklaşımı bir yakınsayandır (@exr:cfr-best-converse). @fig:cfr-lattice-sail geometrik anlamı verir. $|qx - p|/\sqrt{1 + x^2}$ sayısı, $(q, p)$ kafes noktasının $p = xq$ doğrusuna uzaklığıdır. Yani en iyi yaklaşımlar, doğruya kendilerinden önceki bütün noktalardan daha çok yaklaşan kafes noktalarıdır.
 
 ::: figure fig:cfr-lattice-sail {fig=t1-cfr-lattice-sail width=0.6}
 $(q, p)$ kafes noktaları ve $p = \sqrt 2\, q$ doğrusu. Doğrunun altındaki noktaların dışbükey örtüsünün (mavi) köşeleri $(1, 1)$, $(5, 7)$, $(29, 41), \dots$ noktalarıdır, yani çift yakınsayanlardır. Üstteki noktaların örtüsünün (turkuaz) köşeleri $(2, 3)$, $(12, 17), \dots$ noktalarıdır, yani tek yakınsayanlardır.
@@ -46,7 +46,7 @@ $x$ irrasyonel ve $N \geq 1$ olsun. $1 \leq q \leq N$ ve $|qx - p| < 1/N$ olacak
 $k = 0, \dots, N$ için $kx - \lfloor kx \rfloor$ biçimindeki $N + 1$ sayı $[0, 1)$ aralığındadır. $[0, 1)$ aralığını $[j/N, (j + 1)/N)$ biçimindeki $N$ aralığa bölün. Güvercin yuvası ilkesi (@cor:card-pigeonhole) gereğince, $k < l$ olmak üzere $k$ ve $l$ indisli iki sayı aynı aralıktadır. O zaman $q = l - k$ ve $p = \lfloor lx \rfloor - \lfloor kx \rfloor$ için $|qx - p| < 1/N$ ve $|x - p/q| < 1/(qN) \leq 1/q^2$ olur. $x$ irrasyonel olduğundan $|qx - p| > 0$ olur. $N > 1/|qx - p|$ almak yeni bir kesir verir ve bu böyle sürer.
 :::
 
-Yakınsayanlar aynı sınırı @thm:cfr-error ile verir. Bunun kısmi bir tersi, verilen bir kesrin yakınsayan olup olmadığına karar verir.
+Yakınsayanlar aynı sınırı @thm:cfr-error ile verir. Bunun kısmi bir karşıtı, verilen bir kesrin yakınsayan olup olmadığına karar verir.
 
 ::: theorem thm:cfr-legendre-criterion (Legendre ölçütü)
 $x$ irrasyonel olsun. $q \geq 1$ ve $|x - p/q| < 1/(2q^2)$ ise $p/q$, $x$'in bir yakınsayanıdır.

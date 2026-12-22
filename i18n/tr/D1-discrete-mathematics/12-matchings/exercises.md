@@ -90,7 +90,7 @@ $G$, tarafları $X$ ve $Y$ olan ve @eq:match-tutte-condition koşulunu sağlayan
 :::
 
 ::: exercise exr:match-konig-hall {level=3}
-@thm:konig, @thm:hall teoreminden ispatlanmıştı. Tersini ispatlayın: @thm:konig teoremini kabul edin ve $G$ çizgesi @eq:match-hall-condition koşulunu sağlasın. $C$ bir en küçük köşe örtüsü olsun ve $S = X \setminus C$ olsun.
+@thm:konig, @thm:hall teoreminden ispatlanmıştı. Karşıtını ispatlayın: @thm:konig teoremini kabul edin ve $G$ çizgesi @eq:match-hall-condition koşulunu sağlasın. $C$ bir en küçük köşe örtüsü olsun ve $S = X \setminus C$ olsun.
 
 1. $N(S) \subseteq C \cap Y$ olduğunu gösterin.
 2. Buradan $\lvert C \rvert \ge \lvert X \rvert$ olduğunu ve $G$ çizgesinin $X$'i örten bir eşlemesi olduğunu çıkarın.

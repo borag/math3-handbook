@@ -12,7 +12,7 @@ reviewed_by: ""
 Bir $G$ çizgesinde **eşleme** (matching), $G$'nin ayrıtlarından oluşan ve hiçbir iki ayrıtının ortak ucu olmayan bir $M$ kümesidir. Bir köşe, $M$'nin bir ayrıtının ucuysa $M$ tarafından [örtülür]{.idx}, değilse [serbesttir]{.idx}.
 :::
 
-Ayrıt sayısı en büyük olan eşleme bir [en büyük eşleme]{.idx}dir ve büyüklüğü $\nu(G)$ ile yazılır. Bir eşlemeye $G$'nin hiçbir ayrıtı eklenemiyorsa o eşleme [maksimal]{.idx}dir. Her en büyük eşleme maksimaldir, ama tersi doğru değildir: $(a, b, c, d)$ yolunda $\{bc\}$ eşlemesi maksimaldir, $\{ab, cd\}$ ise daha büyüktür.
+Ayrıt sayısı en büyük olan eşleme bir [en büyük eşleme]{.idx}dir ve büyüklüğü $\nu(G)$ ile yazılır. Bir eşlemeye $G$'nin hiçbir ayrıtı eklenemiyorsa o eşleme [maksimal]{.idx}dir. Her en büyük eşleme maksimaldir, ama karşıtı doğru değildir: $(a, b, c, d)$ yolunda $\{bc\}$ eşlemesi maksimaldir, $\{ab, cd\}$ ise daha büyüktür.
 
 @fig:matching içindeki resimde taraflar $X = \{x_1, \dots, x_5\}$ ve $Y = \{y_1, \dots, y_5\}$'dir ve komşuluklar şöyledir:
 $$ N(x_1) = \{y_1, y_2\}, \quad N(x_2) = \{y_1, y_3\}, \quad N(x_3) = \{y_2, y_4, y_5\}, \quad N(x_4) = \{y_1\}, \quad N(x_5) = \{y_1, y_3\} . $$

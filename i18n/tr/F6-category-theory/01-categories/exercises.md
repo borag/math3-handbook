@@ -81,7 +81,7 @@ Bu önerme, kitabın $g \circ f$ gösteriminde @def:cat-mono-epi içindeki iki s
 :::
 
 ::: exercise exr:cat-epi-dense {level=3}
-@prop:cat-epi-hausdorff önermesinin tersini ispatlayın: $\mathsf{Haus}$ içindeki bir $e \colon X \to Y$ epimorfizmasının görüntüsü yoğundur. (İpucu: $C$, $e(X)$'in kapanışı olsun. $Y$'nin iki kopyasını $C$ boyunca yapıştırın, sonucun $Z$ Hausdorff olduğunu gösterin ve $Y \to Z$ olan iki içerme dönüşümünü karşılaştırın.)
+@prop:cat-epi-hausdorff önermesinin karşıtını ispatlayın: $\mathsf{Haus}$ içindeki bir $e \colon X \to Y$ epimorfizmasının görüntüsü yoğundur. (İpucu: $C$, $e(X)$'in kapanışı olsun. $Y$'nin iki kopyasını $C$ boyunca yapıştırın, sonucun $Z$ Hausdorff olduğunu gösterin ve $Y \to Z$ olan iki içerme dönüşümünü karşılaştırın.)
 :::
 
 ::: exercise exr:cat-localization {level=3}

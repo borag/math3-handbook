@@ -16,7 +16,7 @@ reviewed_by: ""
 8. S18'deki kirişler, $e^x$ fonksiyonunun 0 noktasındaki kesen eğimlerini 1 değerine sıkıştırır. Bu yüzden $e^x$ fonksiyonunun $a$ noktasındaki eğimi $e^a$ olur. $b > 0$ tabanı için $b^x$ fonksiyonunun eğimi $(\ln b)\, b^a$ olur.
 9. $\cos h < \frac{\sin h}{h} < 1$ sıkıştırması, $\sin x$ fonksiyonunun 0 noktasındaki eğimini 1 olarak verir. Toplam formülleri ise $a$ noktasında $\sin x$ için $\cos a$, $\cos x$ için $-\sin a$ eğimini verir. Bunlar için radyan gerekir.
 10. $f$ fonksiyonunun eğim fonksiyonu, her $x$ değerini grafiğin $x$ noktasındaki eğimine gönderir. İşareti, $f$ fonksiyonunun nerede yükselip nerede alçaldığını gösterir ve bir grafikten çizilebilir.
-11. Eğimi olan bir zirve ya da çukurda eğim 0 olur. Tersi doğru değildir: $x^3$ fonksiyonunun 0 noktasında düz bir noktası vardır. Eğim fonksiyonunun bir sıfırı, en büyük kutuda $x = 2$ olduğu gibi, bir zirve ya da çukur için adayı gösterir.
+11. Eğimi olan bir zirve ya da çukurda eğim 0 olur. Karşıtı doğru değildir: $x^3$ fonksiyonunun 0 noktasında düz bir noktası vardır. Eğim fonksiyonunun bir sıfırı, en büyük kutuda $x = 2$ olduğu gibi, bir zirve ya da çukur için adayı gösterir.
 
 ## Semboller
 

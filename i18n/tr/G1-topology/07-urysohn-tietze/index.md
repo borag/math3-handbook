@@ -19,7 +19,7 @@ Urysohn lemması, normal bir uzayda ayrık iki kapalı küme için böyle bir fo
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - dyadik rasyonel sayılarla indislenmiş iç içe bir açık küme ailesinden sürekli bir fonksiyon kurmak;
-- Urysohn lemmasını ve tersini ispatlamak;
+- Urysohn lemmasını ve karşıtını ispatlamak;
 - normal bir uzayın kapalı kümelerinden sınırlı ve sınırsız sürekli fonksiyonları genişletmek;
 - normal bir uzayda sonlu bir açık örtü için bir birimin ayrışımı kurmak ve bunu kompakt bir manifoldu $\mathbb{R}^N$ içine gömmek için kullanmak;
 - bir uzayı metriklenebilir, normal, tam regüler, regüler, Hausdorff sırası içinde yerleştirmek ve her basamak için bir örnek vermek.

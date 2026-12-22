@@ -29,7 +29,7 @@ Tersine, $P = (x, y) \neq O$ ise $r = \sqrt{x^2 + y^2}$ olur ve $\theta$, $\cos\
 :::
 
 ::: proof
-$P \neq O$ için ilk ifade @prop:uci-point önermesidir. $P = O$ için $r = 0$ olur ve her $\theta$ için iki taraf da 0'dır. Tersi için @prop:uci-point, $r = \sqrt{x^2 + y^2}$ eşitliğini ve $\theta$ üzerindeki iki koşulu verir. @def:polar-argument uyarınca, $\cos\theta = \frac{x}{r}$ ve $\sin\theta = \frac{y}{r}$ koşullarını sağlayan $\theta$ sayıları, $|z| = r$ olduğundan, tam olarak $z = x + iy$ sayısının argümanlarıdır. Esas argüman bunlardan biridir.
+$P \neq O$ için ilk ifade @prop:uci-point önermesidir. $P = O$ için $r = 0$ olur ve her $\theta$ için iki taraf da 0'dır. Karşıtı için @prop:uci-point, $r = \sqrt{x^2 + y^2}$ eşitliğini ve $\theta$ üzerindeki iki koşulu verir. @def:polar-argument uyarınca, $\cos\theta = \frac{x}{r}$ ve $\sin\theta = \frac{y}{r}$ koşullarını sağlayan $\theta$ sayıları, $|z| = r$ olduğundan, tam olarak $z = x + iy$ sayısının argümanlarıdır. Esas argüman bunlardan biridir.
 :::
 
 Yani $P$ noktasının kutupsal koordinatları, $x + iy$ sayısının modülü ve bir argümanıdır. $\theta$'yı bulmak için @prop:polar-arg-formula önermesini kullanın: önce bölgeyi, sonra arktanjantı bulun.

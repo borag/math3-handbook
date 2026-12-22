@@ -66,7 +66,7 @@ Projektif dönüşüm doğruları korur. Bu özelliği taşıyan dönüşümlere
 Bir projektif düzlemin noktaları üzerinde, her doğruyu bir doğruya götüren birebir örten dönüşüme o düzlemin bir **kolineasyon**u (collineation) denir.
 :::
 
-$\mathbf{P}^2(F)$'nin her projektif dönüşümü bir kolineasyondur. Bazı cisimlerde bunun tersi geçersizdir. $\mathbf{P}^2(\mathbb{C})$ üzerinde $[x : y : z] \mapsto [\bar{x} : \bar{y} : \bar{z}]$ dönüşümü bir kolineasyondur, çünkü $ax + by + cz = 0$ doğrusunun eşleniği $\bar{a}x + \bar{b}y + \bar{c}z = 0$ doğrusudur. Bu dönüşüm projektif değildir (@exr:pmap-conjugation). @sec:pmap-frames, $\mathbb{R}$ üzerinde tersinin doğru olduğunu gösterir.
+$\mathbf{P}^2(F)$'nin her projektif dönüşümü bir kolineasyondur. Bazı cisimlerde bunun karşıtı geçersizdir. $\mathbf{P}^2(\mathbb{C})$ üzerinde $[x : y : z] \mapsto [\bar{x} : \bar{y} : \bar{z}]$ dönüşümü bir kolineasyondur, çünkü $ax + by + cz = 0$ doğrusunun eşleniği $\bar{a}x + \bar{b}y + \bar{c}z = 0$ doğrusudur. Bu dönüşüm projektif değildir (@exr:pmap-conjugation). @sec:pmap-frames, $\mathbb{R}$ üzerinde karşıtının doğru olduğunu gösterir.
 
 ::: check chk:pmap-transformations
 1. $[2 : 3 : 1]$ noktasının @ex:pmap-chart-map dönüşümü altındaki görüntüsünü ve bu görüntünün $z \ne 0$ haritasındaki noktasını bulun.

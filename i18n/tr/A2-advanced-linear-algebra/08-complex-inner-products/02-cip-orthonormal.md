@@ -14,7 +14,7 @@ $$ \lVert u + v \rVert^2 = \langle u + v, u + v \rangle = \lVert u \rVert^2 + \l
 
 Her $c$ karmaşık sayısı için uzunluk $\lVert cv \rVert = |c|\,\lVert v \rVert$ eşitliğini sağlar, çünkü $\langle cv, cv \rangle = \overline{c}c\langle v, v \rangle = |c|^2\lVert v \rVert^2$. Özel olarak $\lVert iv \rVert = \lVert v \rVert$ olur; @fig:cip-c2-vector içindeki resim bunu göstermişti.
 
-$u$ ve $v$ ortogonal ise @eq:cip-expand şunu verir: $\lVert u + v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2$. $\mathbb{R}$ üzerinde bunun tersi de doğrudur, ama $\mathbb{C}$ üzerinde bozulur. $\mathbb{C}^1$ içinde $u = 1$ ve $v = i$ alın. O zaman $\lVert u + v \rVert^2 = |1 + i|^2 = 2 = \lVert u \rVert^2 + \lVert v \rVert^2$ olur, ama $\langle u, v \rangle = \overline{1}\,i = i \neq 0$. Pisagor yalnızca $\langle u, v \rangle$ sayısının gerçek kısmını görür.
+$u$ ve $v$ ortogonal ise @eq:cip-expand şunu verir: $\lVert u + v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2$. $\mathbb{R}$ üzerinde bunun karşıtı da doğrudur, ama $\mathbb{C}$ üzerinde bozulur. $\mathbb{C}^1$ içinde $u = 1$ ve $v = i$ alın. O zaman $\lVert u + v \rVert^2 = |1 + i|^2 = 2 = \lVert u \rVert^2 + \lVert v \rVert^2$ olur, ama $\langle u, v \rangle = \overline{1}\,i = i \neq 0$. Pisagor yalnızca $\langle u, v \rangle$ sayısının gerçek kısmını görür.
 
 A1'deki ortogonal ayrışım, katsayı doğru yuvada olmak koşuluyla aktarılır. $e \neq 0$ olsun ve $c = \langle e, v \rangle / \lVert e \rVert^2$ alın. O zaman şu eşitlik geçerlidir:
 $$ \langle e, v - ce \rangle = \langle e, v \rangle - c\,\lVert e \rVert^2 = 0 , $$

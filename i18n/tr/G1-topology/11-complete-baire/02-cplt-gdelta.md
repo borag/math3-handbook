@@ -42,7 +42,7 @@ $$ \rho(x, y) = d(x, y) + \sum_{n \ge 1} 2^{-n} \min \bigl( |g_n(x) - g_n(y)|, 1
 ::: lean thm:cplt-alexandrov
 :::
 
-Tersi her metrik uzayda geçerlidir.
+Karşıtı her metrik uzayda geçerlidir.
 
 ::: theorem thm:cplt-gdelta-converse (Tam metriklenebilir alt uzaylar $G_\delta$ kümeleridir)
 $Y$, bir $(X, d)$ metrik uzayının bir alt uzayı olsun. $Y$ tam metriklenebilir ise $Y$, $X$'in bir $G_\delta$ kümesidir.

@@ -13,6 +13,6 @@ reviewed_by: ""
 5. Toplamı olmayan seriye ıraksak seri denir. Kısmi toplamlar her sayıyı aşıyorsa ya da her sayının altına iniyorsa seri ıraksaktır. $0 + 0 + \dots$ dışındaki her aritmetik seri ıraksaktır.
 6. $1 + \frac12 + \frac13 + \dots$ harmonik serisi ıraksaktır. Oresme'nin gruplaması $H_{2^m} \ge 1 + \frac m2$ eşitsizliğini verir. Kısmi toplamlar $\ln n + 0.5772$ gibi yavaş büyür.
 7. $1 - 1 + 1 - \dots$ serisi ıraksaktır, çünkü kısmi toplamları 1 ile 0 arasında sıçrar. Parantezler ıraksak bir seriyi değiştirebilir ve toplamı olduğunu varsayan bir hesap yanlış bir cevap verebilir.
-8. Bir serinin toplamı varsa terimleri 0'ın yakınında yerleşir. Tersi yanlıştır: harmonik serinin terimleri 0'ın yakınında yerleşir ve serinin toplamı yoktur.
+8. Bir serinin toplamı varsa terimleri 0'ın yakınında yerleşir. Karşıtı yanlıştır: harmonik serinin terimleri 0'ın yakınında yerleşir ve serinin toplamı yoktur.
 9. Bütün terimler en az 0 ise ve kısmi toplamlar bir $M$ sınırının altında kalıyorsa, serinin $M$'den büyük olmayan bir toplamı vardır. Bu sonuç gerçek sayıların tamlığına dayanır.
 10. Karşılaştırma: $0 \le a_k \le b_k$ ise ve $\sum b_k$ serisinin toplamı varsa $\sum a_k$ serisinin de vardır. $\sum a_k$ serisi ıraksaksa $\sum b_k$ serisi de ıraksaktır. Böylece $\sum \frac1{k^2}$ serisinin 2'nin altında bir toplamı vardır ve bu toplam $\frac{\pi^2}{6}$'dır, $\sum \frac1{\sqrt k}$ serisi ise ıraksaktır. $1 + 1 + \frac1{2!} + \frac1{3!} + \dots$ serisinin toplamı $e$'dir.

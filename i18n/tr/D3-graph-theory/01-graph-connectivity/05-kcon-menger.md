@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki kasaba arasındaki çok sayıda ayrık güzergâh, bu kasabaları birbirinden ayıran büyük bir kasaba kümesi gerektirir. Menger teoremi bunun tersini verir. Bu bölümün merkezî teoremidir ve D1'deki Kőnig ve Hall teoremleri onun özel durumlarıdır.
+İki kasaba arasındaki çok sayıda ayrık güzergâh, bu kasabaları birbirinden ayıran büyük bir kasaba kümesi gerektirir. Menger teoremi bunun karşıtını verir. Bu bölümün merkezî teoremidir ve D1'deki Kőnig ve Hall teoremleri onun özel durumlarıdır.
 
 ## Ayrık yollar
 

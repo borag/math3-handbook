@@ -12,7 +12,7 @@ Bir polinomun derecesi sabittir, bu yüzden en çok girdilerinin sabit bir kuvve
 $E$ ve $F$ değişkenlerden ve $\mathbb{N}$ içindeki sabitlerden $+$, $\cdot$ ve $u^v$ ile kurulmak üzere, $R(a) \iff \exists x_1 \cdots \exists x_k \, E(a, x) = F(a, x)$ biçimindeki bir $R \subseteq \mathbb{N}^n$ bağıntısına **üstel Diofant bağıntısı** (exponential Diophantine relation) denir.
 :::
 
-Her Diofant bağıntısı üstel Diofant bağıntısıdır. Sonraki teorem tersini verir: her $u^v$ alt terimini, en içtekinden başlayarak, $w = u^v$ olan yeni bir $w$ bilinmeyeni ile değiştirin ve @prop:mrdp-closure önermesini kullanın.
+Her Diofant bağıntısı üstel Diofant bağıntısıdır. Sonraki teorem karşıtını verir: her $u^v$ alt terimini, en içtekinden başlayarak, $w = u^v$ olan yeni bir $w$ bilinmeyeni ile değiştirin ve @prop:mrdp-closure önermesini kullanın.
 
 ::: theorem thm:mrdp-exponential (Üs alma Diofant'tır)
 $\{ (a, k, y) : a \ge 2, \, k \ge 1, \, y = y_k(a) \}$ bağıntısı ve $\{ (m, n, k) : m = n^k \}$ bağıntısı Diofant'tır. Dolayısıyla her üstel Diofant bağıntısı Diofant'tır.

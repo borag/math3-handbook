@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathsf{PA}$'nın her aksiyomu $\mathfrak{N}$ içinde doğrudur, bu yüzden $\mathsf{PA}$'nın her teoremi de $\mathfrak{N}$ içinde doğrudur. Tersi doğru değildir. Bu kısım, $\mathsf{PA}$ ve modelleri hakkında bunu farklı yönlerden gösteren üç teoremi ifade eder. İspatları bu kitabın kapsamı dışındadır. İlki, $0$'a ulaşmadan önce uzun süre büyüyen sayı dizileri hakkındadır.
+$\mathsf{PA}$'nın her aksiyomu $\mathfrak{N}$ içinde doğrudur, bu yüzden $\mathsf{PA}$'nın her teoremi de $\mathfrak{N}$ içinde doğrudur. Karşıtı doğru değildir. Bu kısım, $\mathsf{PA}$ ve modelleri hakkında bunu farklı yönlerden gösteren üç teoremi ifade eder. İspatları bu kitabın kapsamı dışındadır. İlki, $0$'a ulaşmadan önce uzun süre büyüyen sayı dizileri hakkındadır.
 
 ## Goodstein dizileri
 

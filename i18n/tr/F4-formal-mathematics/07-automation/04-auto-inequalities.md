@@ -62,7 +62,7 @@ Dört eşitsizlikten $y$'nin yok edilmesi. Solda: düzlemdeki çözüm kümesi, 
 ::: proof
 Katsayılar varsa çözüm yoktur: bir $x$ çözümü için her eşitsizliği $\lambda_i \ge 0$ ile çarpın ve toplayın. Sol taraf $(\sum_i \lambda_i a_i) \cdot x = 0$ olur, dolayısıyla $0 \le \sum_i \lambda_i b_i$ olur; kesin bir eşitsizliğe ait bir $\lambda_i > 0$ varsa $0 < \sum_i \lambda_i b_i$ olur. İki durum da $\lambda_i$ seçimiyle çelişir.
 
-Tersi için $n$ üzerinde tümevarım kullanırız ve biraz daha fazlasını ispatlarız. Aşağıdaki sistemlerin her eşitsizliği, ilk sistemin eşitsizliklerinin negatif olmayan katsayılarla bir bileşimidir. Böyle bir eşitsizlik, ancak ve ancak bileşimde kesin bir eşitsizliğin katsayısı pozitif ise kesindir.
+Karşıtı için $n$ üzerinde tümevarım kullanırız ve biraz daha fazlasını ispatlarız. Aşağıdaki sistemlerin her eşitsizliği, ilk sistemin eşitsizliklerinin negatif olmayan katsayılarla bir bileşimidir. Böyle bir eşitsizlik, ancak ve ancak bileşimde kesin bir eşitsizliğin katsayısı pozitif ise kesindir.
 
 $n = 0$ ise her eşitsizlik $0 \le b_i$ ya da $0 < b_i$ biçimindedir. Sistemin çözümü yoktur, bu yüzden bunlardan biri yanlıştır: $b_i < 0$ ya da $i \in J$ ve $b_i \le 0$. $\lambda_i = 1$ alın, diğer bütün katsayıları $0$ alın.
 

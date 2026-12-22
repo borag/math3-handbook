@@ -36,7 +36,7 @@ $n \times n$ boyutlu bir kare $Q$ matrisi için şunlar denktir:
 :::
 
 ::: proof
-1 ve 2. maddeler @thm:one-sided-inverse gereğince denktir: kare matrislerde $Q^{\mathsf T}Q = I$ olması $Q^{\mathsf T}$'yi $Q$'nun tersi yapar, o zaman $QQ^{\mathsf T} = I$ de olur. Tersi de $Q$ yerine $Q^{\mathsf T}$ konarak aynı biçimde gösterilir.
+1 ve 2. maddeler @thm:one-sided-inverse gereğince denktir: kare matrislerde $Q^{\mathsf T}Q = I$ olması $Q^{\mathsf T}$'yi $Q$'nun tersi yapar, o zaman $QQ^{\mathsf T} = I$ de olur. Karşıtı da $Q$ yerine $Q^{\mathsf T}$ konarak aynı biçimde gösterilir.
 
 1\. madde, @eq:transpose-dot gereğince 4. maddeyi verir: $(Q\mathbf{x}) \cdot (Q\mathbf{y}) = \mathbf{x}^{\mathsf T}Q^{\mathsf T}Q\mathbf{y} = \mathbf{x}^{\mathsf T}\mathbf{y}$. $\mathbf{y} = \mathbf{x}$ alınırsa 4. madde 3. maddeyi verir.
 

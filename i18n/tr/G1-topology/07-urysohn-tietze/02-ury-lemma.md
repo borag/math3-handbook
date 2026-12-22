@@ -39,7 +39,7 @@ Urysohn lemmasının verdiği bir fonksiyona $A$ ve $B$ için bir *Urysohn fonks
 @fig:ury-dyadic içindeki resimdeki iki disk için $d(x, A)/(d(x, A) + d(x, B))$ Urysohn fonksiyonunun grafiği, düzlemin üzerinde bir yüzey olarak. Fonksiyon $A$ üzerinde $0$ yüksekliğinde, $B$ üzerinde $1$ yüksekliğinde düzdür. Üzerindeki üç eğri, @fig:ury-dyadic içindeki resimdeki $U_{1/4}$, $U_{1/2}$ ve $U_{3/4}$ kümelerinin kenarlarının üzerinde durur.
 :::
 
-Lemmanın bir tersi vardır, bu yüzden Urysohn fonksiyonlarının varlığı normalliğin başka bir biçimidir.
+Lemmanın bir karşıtı vardır, bu yüzden Urysohn fonksiyonlarının varlığı normalliğin başka bir biçimidir.
 
 ::: proposition prop:ury-converse (Fonksiyonlar normallik verir)
 $X$ bir $T_1$ uzayı olsun ve herhangi iki ayrık kapalı $A$ ve $B$ kümesi için $A$ üzerinde $f = 0$ ve $B$ üzerinde $f = 1$ olan sürekli bir $f \colon X \to [0, 1]$ bulunsun. O zaman $X$ normaldir.

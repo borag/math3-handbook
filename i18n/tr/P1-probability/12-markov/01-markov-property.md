@@ -47,7 +47,7 @@ $n$ üzerinden tümevarım uygularız. $n = 0$ için formül $\mathbb{P}(X_0 = i
 $$ \mathbb{P}(A_{n+1}) = \mathbb{P}(A_n) \, \mathbb{P}(X_{n+1} = i_{n+1} \mid A_n) = \mathbb{P}(A_n) \, P(i_n, i_{n+1}) $$
 bulunur ve tümevarım hipotezi $A_{n+1}$ için formülü verir.
 
-Tersi için $\mathbb{P}(A_n) > 0$ olan bir $A_n$ olayı ve onun son durumu $i_n = i$ alalım. Koşullu olasılığın tanımı (@def:conditional-probability) ile $n$ ve $n + 1$ için @eq:markov-path denklemi şunu verir:
+Karşıtı için $\mathbb{P}(A_n) > 0$ olan bir $A_n$ olayı ve onun son durumu $i_n = i$ alalım. Koşullu olasılığın tanımı (@def:conditional-probability) ile $n$ ve $n + 1$ için @eq:markov-path denklemi şunu verir:
 $$ \mathbb{P}(X_{n+1} = j \mid A_n) = \frac{\mathbb{P}(A_n \cap \{X_{n+1} = j\})}{\mathbb{P}(A_n)} = \frac{\mu(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i) P(i, j)}{\mu(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i)} = P(i, j) . $$
 :::
 

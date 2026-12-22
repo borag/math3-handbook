@@ -91,7 +91,7 @@ $(EG - F^2)^2 = s^4$'e bölün.
 
 $x = u + v$ ve $t = u - v$ değişkenlerinde denklem $\theta_{xx} - \theta_{tt} = \sin\theta$ olur. $\sin\theta$ yerine $\theta$ olsaydı bu, fizikteki Klein-Gordon denklemi olurdu ve ad buna yapılmış bir şakadır. Denklem örneğin bükülmüş bir tel üzerindeki bir sarkaç dizisini betimler.
 
-Tersi de doğrudur. $\theta$, basit bağlantılı bir açık küme üzerinde $0 < \theta < \pi$ olacak biçimde @eq:ccs-sine-gordon denklemini sağlasın. $e = g = 0$ ve $f = \sin\theta$ ile @eq:ccs-chebyshev-metric katsayılarını alın. Gauss denklemi sağlanır, çünkü iki tarafı da $-1$'dir. Codazzi-Mainardi denklemleri de @thm:ccs-chebyshev teoreminin ispatındaki hesabın tersten okunmasıyla sağlanır. O zaman Bonnet teoremi (@thm:egr-bonnet) bu katsayılara sahip bir yüzey verir ve bu yüzeyin eğriliği $-1$'dir. Dolayısıyla $K = -1$ olan yüzeyler ile $0 < \theta < \pi$ olan sine-Gordon çözümleri, rijit hareketler farkıyla birbirine karşılık gelir.
+Karşıtı da doğrudur. $\theta$, basit bağlantılı bir açık küme üzerinde $0 < \theta < \pi$ olacak biçimde @eq:ccs-sine-gordon denklemini sağlasın. $e = g = 0$ ve $f = \sin\theta$ ile @eq:ccs-chebyshev-metric katsayılarını alın. Gauss denklemi sağlanır, çünkü iki tarafı da $-1$'dir. Codazzi-Mainardi denklemleri de @thm:ccs-chebyshev teoreminin ispatındaki hesabın tersten okunmasıyla sağlanır. O zaman Bonnet teoremi (@thm:egr-bonnet) bu katsayılara sahip bir yüzey verir ve bu yüzeyin eğriliği $-1$'dir. Dolayısıyla $K = -1$ olan yüzeyler ile $0 < \theta < \pi$ olan sine-Gordon çözümleri, rijit hareketler farkıyla birbirine karşılık gelir.
 
 ::: example ex:ccs-kink (Kink ve psödoküre)
 $w = u + v$ ve $\theta = 4\arctan e^w$ olsun. $t = \tan(\theta/4) = e^w$ ile yarım açı formülleri $\sin(\theta/2) = 2t/(1 + t^2) = \operatorname{sech} w$ ve $\cos(\theta/2) = (1 - t^2)/(1 + t^2) = -\tanh w$ verir. Böylece şu bulunur:
@@ -160,7 +160,7 @@ Bu, $r > \operatorname{arcosh} 2$ için $2\pi$'den büyüktür.
 
 ## Bilgisayarla yüzeyler
 
-@thm:ccs-sine-gordon teoreminin tersi gereğince @eq:ccs-sine-gordon denkleminin bir çözümü $K = -1$ olan bir yüzey verir. Denklem, bir dikdörtgen üzerinde $\theta$'yı iki kenardaki $\theta(u, v_0)$ ve $\theta(u_0, v)$ değerlerinden belirler; buna Goursat problemi denir. $h$ adımlı bir ızgara, her hücreyi üç köşesinden kapatır.
+@thm:ccs-sine-gordon teoreminin karşıtı gereğince @eq:ccs-sine-gordon denkleminin bir çözümü $K = -1$ olan bir yüzey verir. Denklem, bir dikdörtgen üzerinde $\theta$'yı iki kenardaki $\theta(u, v_0)$ ve $\theta(u_0, v)$ değerlerinden belirler; buna Goursat problemi denir. $h$ adımlı bir ızgara, her hücreyi üç köşesinden kapatır.
 
 ::: algorithm alg:ccs-goursat (Bir ızgarada sine-Gordon denklemi)
 Girdi: $0 \le i, j \le n$ için $a_i = \theta(u_0 + ih, v_0)$ ve $b_j = \theta(u_0, v_0 + jh)$ değerleri; $a_0 = b_0$.

@@ -86,7 +86,7 @@ $\partial D$ sınırının içeriği sıfırdır, bu yüzden her $\varepsilon > 
 Kenarı $2^{-k}$ olan ızgara için iç alan $a_k$ ve dış alan $A_k$, yukarıdaki gibi $a_k \le m(D) \le A_k$ eşitsizliğini sağlar. Bunlar, o ızgara için $1_D$'nin alt ve üst toplamıdır. $1_D$ Riemann integrallenebilir olduğundan (N2, @thm:mult-integrable-content-zero), $k \to \infty$ iken iki toplam da $\int 1_D = v(D)$ değerine yakınsar. Yani $m(D) = v(D)$.
 :::
 
-Tersi geçerli değildir. $S$ şişman Cantor kümesi ve $E = S \times [0, 1]$ olsun. $S_k \times [0, 1]$ kümelerinin alanı $\frac12 + 2^{-k-1}$'dir ve azalarak $E$'ye yakınsar, bu yüzden $m(E) = \frac12$. Ama hiçbir kare $E$'nin içinde kalmaz, bu yüzden her iç sayım $0$'dır, dış sayımlar ise $\frac12$'ye yakınsar (@exr:omeas-dyadic-counts). Yani $E$ Jordan ölçülebilir değildir, ama bir Lebesgue ölçüsü vardır.
+Karşıtı geçerli değildir. $S$ şişman Cantor kümesi ve $E = S \times [0, 1]$ olsun. $S_k \times [0, 1]$ kümelerinin alanı $\frac12 + 2^{-k-1}$'dir ve azalarak $E$'ye yakınsar, bu yüzden $m(E) = \frac12$. Ama hiçbir kare $E$'nin içinde kalmaz, bu yüzden her iç sayım $0$'dır, dış sayımlar ise $\frac12$'ye yakınsar (@exr:omeas-dyadic-counts). Yani $E$ Jordan ölçülebilir değildir, ama bir Lebesgue ölçüsü vardır.
 
 ## Ötelemeler ve genişletmeler
 

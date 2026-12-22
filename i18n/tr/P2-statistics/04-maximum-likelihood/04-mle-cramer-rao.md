@@ -39,7 +39,7 @@ $n = 10$ sayımdan bir Poisson ortalaması için üç yansız kestiricinin varya
 $g(\theta)$ için yansız bir $T$ kestiricisinin varyansı her $\theta \in \Theta$ için Cramér-Rao alt sınırı $\frac{g'(\theta)^2}{n I(\theta)}$'ya eşitse $T$'ye bir **etkin kestirici** (efficient estimator) denir.
 :::
 
-Etkin bir kestirici, Bölüm 3'teki en küçük varyanslı yansız kestiricidir, ama tersi doğru değildir: en iyi yansız kestirici alt sınıra ulaşmak zorunda değildir. @thm:mle-cramer-rao ispatı, alt sınıra ne zaman ulaşıldığını söyler. Cauchy-Schwarz eşitsizliğinde eşitlik yalnızca iki rastgele değişken orantılıysa sağlanır.
+Etkin bir kestirici, Bölüm 3'teki en küçük varyanslı yansız kestiricidir, ama karşıtı doğru değildir: en iyi yansız kestirici alt sınıra ulaşmak zorunda değildir. @thm:mle-cramer-rao ispatı, alt sınıra ne zaman ulaşıldığını söyler. Cauchy-Schwarz eşitsizliğinde eşitlik yalnızca iki rastgele değişken orantılıysa sağlanır.
 
 ::: corollary cor:mle-efficiency (Alt sınıra ne zaman ulaşılır)
 @thm:mle-cramer-rao varsayımları altında ve $g'(\theta) \neq 0$ iken, $g(\theta)$ için yansız bir $T$ kestiricisi ancak ve ancak şu koşulu sağlayan bir $a(\theta) \neq 0$ fonksiyonu varsa etkindir:

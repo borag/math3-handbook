@@ -146,7 +146,7 @@ Bağımsızlık için $\sum a_i\mathbf{u}_i + \sum b_j\mathbf{k}_j = \mathbf{0}$
 
 ::: hint exr:rank-normal-form
 1. İspattaki $\mathcal{B} = (\mathbf{v}_1, \dots, \mathbf{v}_r, \mathbf{k}_1, \dots, \mathbf{k}_q)$ tabanını alın ve $T\mathbf{v}_1, \dots, T\mathbf{v}_r$ listesini $W$'nin bir $\mathcal{C}$ tabanına tamamlayın.
-2. $\mathbb{R}^n$ ve $\mathbb{R}^m$ tabanları değiştirildikten sonra her iki matris de aynı $N_r$ matrisine eşit olur. Tersi için, tersinir çarpanlar rankı değiştirmez; bunu @prop:similar-trace ispatında olduğu gibi kullanın.
+2. $\mathbb{R}^n$ ve $\mathbb{R}^m$ tabanları değiştirildikten sonra her iki matris de aynı $N_r$ matrisine eşit olur. Karşıtı için, tersinir çarpanlar rankı değiştirmez; bunu @prop:similar-trace ispatında olduğu gibi kullanın.
 :::
 
 ::: hint exr:hermite-interpolation

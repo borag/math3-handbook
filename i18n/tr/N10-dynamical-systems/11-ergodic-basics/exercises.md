@@ -91,7 +91,7 @@ $f$, $J$ integraliyle tek türlü ergodik olsun.
 
 1. @thm:erg-unique-uniform teoremini şu biçimde ispatlayın: her $\varphi$ ve $\varepsilon > 0$ için, her $n \ge N$ ve her $x$ için $|A_n \varphi(x) - J(\varphi)| < \varepsilon$ olacak şekilde bir $N$ vardır.
 2. Özdeş olarak $0$ olmayan her $\psi \ge 0$ için $J(\psi) > 0$ olsun. $f$ dönüşümünün her yörüngesinin yoğun olduğunu gösterin.
-3. Madde 2'nin tersini ispatlayın: her yörünge yoğunsa, özdeş olarak $0$ olmayan her $\psi \ge 0$ için $J(\psi) > 0$ olur. İki özelliğin de @exr:erg-unique-not-minimal içindeki dönüşümde sağlanmadığını kontrol edin.
+3. Madde 2'nin karşıtını ispatlayın: her yörünge yoğunsa, özdeş olarak $0$ olmayan her $\psi \ge 0$ için $J(\psi) > 0$ olur. İki özelliğin de @exr:erg-unique-not-minimal içindeki dönüşümde sağlanmadığını kontrol edin.
 :::
 
 ::: exercise exr:erg-weyl-torus {level=3}

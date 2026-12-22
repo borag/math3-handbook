@@ -54,7 +54,7 @@ $G \colon \mathcal{D} \to \mathcal{C}$ funktörünün bir $F$ sol eşleniği ols
 :::
 
 ::: proof
-Koşulun $G$'yi monadik yaptığını ispatlarız, tersini ise @exr:mnd-beck ispatlar. $\eta$ ve $\varepsilon$ birim ve kobirim, $T = G F$ ve $K$ karşılaştırma funktörü olsun.
+Koşulun $G$'yi monadik yaptığını ispatlarız, karşıtını ise @exr:mnd-beck ispatlar. $\eta$ ve $\varepsilon$ birim ve kobirim, $T = G F$ ve $K$ karşılaştırma funktörü olsun.
 
 1. *Serbest sunumlar $G$-parçalanandır.* $(X, a)$ bir cebir olsun. $\mathcal{D}$'deki $F(a), \varepsilon_{F(X)} \colon F T(X) \to F(X)$ çifti $G$ altında $T(a)$ ve $\mu_X$'e gider. Yukarıdaki birinci örnek gereğince $a$, $s = \eta_X$ ve $t = \eta_{T(X)}$ ile bu çiftin bir parçalanan koeşitleyicisidir.
 2. *$K$ [[essentially-surjective-functor|özünde örtendir]].* Varsayım gereğince adım 1, çiftin bir $q \colon F(X) \to Y$ koeşitleyicisini ve $\varphi \circ G(q) = a$ olan bir $\varphi \colon G(Y) \to X$ izomorfizmasını verir. $\varphi$'nin bir $K(Y) \to (X, a)$ cebir morfizması olduğunu, yani $\varphi \circ G(\varepsilon_Y) = a \circ T(\varphi)$ olduğunu gösterelim. $G(q) = \varphi^{-1} \circ a$ bir parçalanan epimorfizmadır, $T(G(q))$ da öyledir. Bu yüzden iki tarafı $T(G(q))$'dan sonra karşılaştırmak yeter. $\varepsilon$'nun $q$'daki doğallığı $\varphi \circ G(\varepsilon_Y) \circ T(G(q)) = \varphi \circ G(q) \circ \mu_X = a \circ \mu_X$ verir. Öbür taraf $a \circ T(\varphi \circ G(q)) = a \circ T(a)$'dır. $(X, a)$'nın birleşme yasası gereğince bunlar eşittir. Bir cebir morfizması $\mathcal{C}$'de bir izomorfizma ise tersi de bir cebir morfizmasıdır. Demek ki $K(Y) \cong (X, a)$ olur.

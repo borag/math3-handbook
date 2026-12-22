@@ -36,7 +36,7 @@ $G$'nin, $H$'nin her $h$ köşesi için bir tane olmak üzere, şu iki özelliğ
 
 Her dal kümesinin içindeki bütün ayrıtları daraltın, öbür köşeleri silin ve $H$'nin gerek duymadığı ayrıtları silin. Sonuç $H$'dir. Tersine, bir silme ve daraltma dizisi (@def:kcon-contraction) bir minör verir ve bu minörün dal kümeleri birleşen köşelerin kümeleridir. Bir minörün minörü de bir minördür: dal kümelerinin birleşimini alın.
 
-$G$ içindeki bir $H$ altbölüntüsü, $H$'yi bir minör olarak verir. Bir dal kümesi için bir dal köşesini, ondan başlayan yolların iç köşeleriyle birlikte alın, ancak iç köşesi olan her yoldan bir iç köşeyi dışarıda bırakın. Böylece bir topolojik minör bir minördür. Tersi doğru değildir. @fig:kur-minor içindeki resimde Petersen çizgesinin beş parmaklığı daraltılarak $K_5$ elde edilir, ama Petersen çizgesinin $K_5$'in hiçbir altbölüntüsü yoktur.
+$G$ içindeki bir $H$ altbölüntüsü, $H$'yi bir minör olarak verir. Bir dal kümesi için bir dal köşesini, ondan başlayan yolların iç köşeleriyle birlikte alın, ancak iç köşesi olan her yoldan bir iç köşeyi dışarıda bırakın. Böylece bir topolojik minör bir minördür. Karşıtı doğru değildir. @fig:kur-minor içindeki resimde Petersen çizgesinin beş parmaklığı daraltılarak $K_5$ elde edilir, ama Petersen çizgesinin $K_5$'in hiçbir altbölüntüsü yoktur.
 
 ::: figure fig:kur-minor {fig=d3-kur-minor width=0.42}
 Bir $K_5$ minörünün beş dal kümesiyle Petersen çizgesi, her küme için bir renk. Her dal kümesi, bir dış köşeyi bir iç köşeye bağlayan bir koldur. Her iki dal kümesi, dış döngünün ya da içteki beş köşeli yıldızın bir ayrıtıyla bağlanır.

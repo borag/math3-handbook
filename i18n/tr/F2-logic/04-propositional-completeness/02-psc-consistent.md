@@ -29,7 +29,7 @@ Her $\Gamma$ formül kümesi ve her $\varphi$ formülü için:
 :::
 
 ::: proof
-1. $\Gamma \vdash \bot$ ise ${\bot}\mathrm{E}$ her $\psi$ için $\Gamma \vdash \psi$ verir. Tersi $\psi = \bot$ durumudur.
+1. $\Gamma \vdash \bot$ ise ${\bot}\mathrm{E}$ her $\psi$ için $\Gamma \vdash \psi$ verir. Karşıtı $\psi = \bot$ durumudur.
 2. $\Gamma \cup \{\neg \varphi\} \vdash \bot$ olsun. @prop:pnd-move-assumption ispatındaki gibi, açık $\neg \varphi$ yapraklarına yeni bir $n$ etiketi verin ve $\mathrm{RAA}^n$ uygulayın: bu, $\Gamma \vdash \varphi$ verir. Tersine, $\Gamma \vdash \varphi$ olsun. $\varphi$'nin bir türetiminden ve $\varphi \to \bot$ olan $\neg \varphi$ yaprağından ${\to}\mathrm{E}$ kuralı $\bot$ verir. Yani $\Gamma \cup \{\neg \varphi\} \vdash \bot$.
 3. @prop:pnd-move-assumption gereğince, ancak ve ancak $\Gamma \vdash \varphi \to \bot$ ise $\Gamma \cup \{\varphi\} \vdash \bot$ olur ve $\varphi \to \bot$ formülü $\neg \varphi$'dir.
 4. $\Gamma \vdash \bot$ ise @prop:pnd-finite-assumptions gereğince sonlu bir $\Gamma_0 \subseteq \Gamma$ için $\Gamma_0 \vdash \bot$ olur. Tersine, sonlu bir alt küme $\bot$ türetirse zayıflatma (@prop:pnd-weakening) ile $\Gamma$ da türetir.

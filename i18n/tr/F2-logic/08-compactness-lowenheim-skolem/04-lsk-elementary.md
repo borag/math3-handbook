@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: lean def:lsk-elementary-equivalence
 :::
 
-@thm:fol-isomorphism-invariance gereğince izomorf yapılar elemanter denktir. Tersi doğru değildir. @prop:lsk-nonstandard-n önermesindeki $\mathfrak{M}$ yapısı $\operatorname{Th}(\mathfrak{N})$ teorisinin bir modelidir, bu yüzden $\operatorname{Th}(\mathfrak{N}) \subseteq \operatorname{Th}(\mathfrak{M})$ olur. Her $\sigma$ cümlesi için $\sigma$ ve $\neg \sigma$ cümlelerinden biri $\operatorname{Th}(\mathfrak{N})$ içindedir ve $\mathfrak{M}$ ikisini birden sağlamaz. Dolayısıyla $\operatorname{Th}(\mathfrak{M}) = \operatorname{Th}(\mathfrak{N})$ ve $\mathfrak{M} \equiv \mathfrak{N}$ olur, ama $\mathfrak{M} \not\cong \mathfrak{N}$ olur. Aynı akıl yürütme, $\operatorname{Th}(\mathfrak{A})$ teorisinin modellerinin tam olarak $\mathfrak{A}$ ile elemanter denk olan yapılar olduğunu gösterir.
+@thm:fol-isomorphism-invariance gereğince izomorf yapılar elemanter denktir. Karşıtı doğru değildir. @prop:lsk-nonstandard-n önermesindeki $\mathfrak{M}$ yapısı $\operatorname{Th}(\mathfrak{N})$ teorisinin bir modelidir, bu yüzden $\operatorname{Th}(\mathfrak{N}) \subseteq \operatorname{Th}(\mathfrak{M})$ olur. Her $\sigma$ cümlesi için $\sigma$ ve $\neg \sigma$ cümlelerinden biri $\operatorname{Th}(\mathfrak{N})$ içindedir ve $\mathfrak{M}$ ikisini birden sağlamaz. Dolayısıyla $\operatorname{Th}(\mathfrak{M}) = \operatorname{Th}(\mathfrak{N})$ ve $\mathfrak{M} \equiv \mathfrak{N}$ olur, ama $\mathfrak{M} \not\cong \mathfrak{N}$ olur. Aynı akıl yürütme, $\operatorname{Th}(\mathfrak{A})$ teorisinin modellerinin tam olarak $\mathfrak{A}$ ile elemanter denk olan yapılar olduğunu gösterir.
 
 ## Elemanter alt yapılar
 
@@ -32,7 +32,7 @@ Ayrıca $\mathfrak{B}$'ye $\mathfrak{A}$'nın bir *elemanter genişlemesi* denir
 ::: lean def:lsk-elementary-substructure
 :::
 
-$n = 0$ durumu, $\mathfrak{A} \preccurlyeq \mathfrak{B}$ olmasının $\mathfrak{A} \equiv \mathfrak{B}$ olmasını gerektirdiğini gösterir. Tersi doğru değildir: @exr:lsk-shifted-n alıştırması, daha büyük yapıya izomorf olan ve bu yüzden onunla elemanter denk olan, ama elemanter alt yapı olmayan bir alt yapı verir. Bu bağıntı zincirler boyunca iyi davranır.
+$n = 0$ durumu, $\mathfrak{A} \preccurlyeq \mathfrak{B}$ olmasının $\mathfrak{A} \equiv \mathfrak{B}$ olmasını gerektirdiğini gösterir. Karşıtı doğru değildir: @exr:lsk-shifted-n alıştırması, daha büyük yapıya izomorf olan ve bu yüzden onunla elemanter denk olan, ama elemanter alt yapı olmayan bir alt yapı verir. Bu bağıntı zincirler boyunca iyi davranır.
 
 ::: proposition prop:lsk-elementary-chain (Elemanter alt yapı zincirleri)
 $\mathfrak{A}$, $\mathfrak{B}$ ve $\mathfrak{C}$ birer $\mathcal{L}$-yapısı olsun.

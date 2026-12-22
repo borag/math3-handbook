@@ -71,7 +71,7 @@ Limit yoksa esas değer tanımsızdır.
 ::: lean def:res-principal-value
 :::
 
-İkisi de bir **Cauchy esas değeri** (Cauchy principal value) tanımıdır. N1 anlamındaki has olmayan integral (@def:improper-integral), iki ucun birbirinden bağımsız hareket etmesine izin verir. Bu integral yakınsaksa esas değer vardır ve değeri aynıdır. Tersi yanlıştır. $\frac{x}{1 + x^2}$ fonksiyonu tektir, bu yüzden $\int_{-R}^{R} = 0$ ve esas değer $0$'dır. Ama $\int_0^R \frac{x \, dx}{1 + x^2} = \frac12 \ln(1 + R^2) \to \infty$ olur. Aynı biçimde $\operatorname{PV} \int_{-1}^{1} \frac{dx}{x} = 0$ iken $\int_0^1 \frac{dx}{x}$ ıraksar.
+İkisi de bir **Cauchy esas değeri** (Cauchy principal value) tanımıdır. N1 anlamındaki has olmayan integral (@def:improper-integral), iki ucun birbirinden bağımsız hareket etmesine izin verir. Bu integral yakınsaksa esas değer vardır ve değeri aynıdır. Karşıtı yanlıştır. $\frac{x}{1 + x^2}$ fonksiyonu tektir, bu yüzden $\int_{-R}^{R} = 0$ ve esas değer $0$'dır. Ama $\int_0^R \frac{x \, dx}{1 + x^2} = \frac12 \ln(1 + R^2) \to \infty$ olur. Aynı biçimde $\operatorname{PV} \int_{-1}^{1} \frac{dx}{x} = 0$ iken $\int_0^1 \frac{dx}{x}$ ıraksar.
 
 $\Gamma_R$ üzerindeki kontur integralleri $[-R, R]$ gibi simetrik aralıklar kullanır, bu yüzden esas değerleri hesaplar. İntegrand yalnızca $\frac1x$ gibi azalıyorsa yarım çember artık $0$ vermez.
 

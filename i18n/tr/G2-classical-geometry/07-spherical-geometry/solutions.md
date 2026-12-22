@@ -103,7 +103,7 @@ $\langle x, A' \rangle \ge 0$ yarım küresi, @thm:sph-girard teoreminin ispatı
 :::
 
 ::: hint exr:sph-two-reflections
-İki yansıma da $u$'yu sabit tutar ve $u$'ya ortogonal $P$ düzlemini kendisine götürür. $P$ içinde bunlar, $0$'dan geçen ve aralarındaki açı $\theta$ olan iki doğruya göre yansımalardır ve çarpımları $2\theta$ kadar dönmedir. Tersi için eksenden geçen ve aralarındaki açı bunun yarısı olan iki büyük çember alın.
+İki yansıma da $u$'yu sabit tutar ve $u$'ya ortogonal $P$ düzlemini kendisine götürür. $P$ içinde bunlar, $0$'dan geçen ve aralarındaki açı $\theta$ olan iki doğruya göre yansımalardır ve çarpımları $2\theta$ kadar dönmedir. Karşıtı için eksenden geçen ve aralarındaki açı bunun yarısı olan iki büyük çember alın.
 :::
 
 ::: hint exr:sph-solve-sas

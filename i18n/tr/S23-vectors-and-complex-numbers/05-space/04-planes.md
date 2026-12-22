@@ -21,7 +21,7 @@ $\mathbf{p} = (x, y, z)$ ve $c = \mathbf{n} \cdot \mathbf{a}$ ile bu, $n_1 x + n
 ::: proof
 İlk kısım geometriden aldığımız bilgidir: @prop:space-angle gereğince $\overrightarrow{AP} = \mathbf{p} - \mathbf{a}$ vektörü ancak ve ancak iç çarpım $0$ ise $\mathbf{n}$'ye diktir. $P = A$ için de iç çarpım $0$'dır. Bileşenlerle $\mathbf{n} \cdot \mathbf{p} = n_1 x + n_2 y + n_3 z$ olur, bu yüzden @eq:space-plane eşitliği $n_1 x + n_2 y + n_3 z = \mathbf{n} \cdot \mathbf{a} = c$ biçiminde okunur.
 
-Tersi için $\mathbf{n} \cdot \mathbf{a} = c$ olan bir $A$ noktası bulun. $\mathbf{n}$'nin bir bileşeni $0$ değildir, örneğin $n_1$. O zaman $A = (c / n_1, 0, 0)$ işe yarar, diğer durumlar da aynıdır. Bu durumda $\mathbf{n} \cdot \mathbf{p} = c$ denklemi $\mathbf{n} \cdot \mathbf{p} = \mathbf{n} \cdot \mathbf{a}$ olur, bu da @eq:space-plane eşitliğidir. İlk kısma göre bu denklemin noktaları, $A$'dan geçen ve normali $\mathbf{n}$ olan düzlemi oluşturur.
+Karşıtı için $\mathbf{n} \cdot \mathbf{a} = c$ olan bir $A$ noktası bulun. $\mathbf{n}$'nin bir bileşeni $0$ değildir, örneğin $n_1$. O zaman $A = (c / n_1, 0, 0)$ işe yarar, diğer durumlar da aynıdır. Bu durumda $\mathbf{n} \cdot \mathbf{p} = c$ denklemi $\mathbf{n} \cdot \mathbf{p} = \mathbf{n} \cdot \mathbf{a}$ olur, bu da @eq:space-plane eşitliğidir. İlk kısma göre bu denklemin noktaları, $A$'dan geçen ve normali $\mathbf{n}$ olan düzlemi oluşturur.
 :::
 
 ::: lean prop:space-plane-equation

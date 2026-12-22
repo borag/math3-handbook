@@ -19,7 +19,7 @@ Aşağıdaki koşullar sağlanıyorsa $G$ grubuna, iki alt grubu $H$ ile $K$'nin
 3. $HK = G$, yani $G$'nin her elemanı $h \in H$ ve $k \in K$ olmak üzere bir $hk$ çarpımıdır.
 :::
 
-@def:sdp-direct-product ile verilen $G \times H$ direkt çarpımı, $G \times \{e\}$ ve $\{e\} \times H$ alt gruplarının iç direkt çarpımıdır. İkisi de normaldir, bunu @sec:sdp-external kısmında gördük, yalnızca $(e, e)$ noktasında kesişirler ve $(g, e)(e, h) = (g, h)$ olur. Aşağıdaki teorem bunun tersini verir.
+@def:sdp-direct-product ile verilen $G \times H$ direkt çarpımı, $G \times \{e\}$ ve $\{e\} \times H$ alt gruplarının iç direkt çarpımıdır. İkisi de normaldir, bunu @sec:sdp-external kısmında gördük, yalnızca $(e, e)$ noktasında kesişirler ve $(g, e)(e, h) = (g, h)$ olur. Aşağıdaki teorem bunun karşıtını verir.
 
 ::: lemma lem:sdp-commute (Yalnızca birim elemanda kesişen normal alt gruplar)
 $H$ ve $K$, $G$'nin $H \cap K = \{e\}$ olan normal alt grupları olsun. O zaman her $h \in H$ ve $k \in K$ için $hk = kh$ olur.

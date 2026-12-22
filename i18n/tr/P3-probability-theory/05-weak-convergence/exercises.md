@@ -14,7 +14,7 @@ $X_n$, $\{1/n, 2/n, \ldots, n/n\}$ kümesinin $n$ noktası üzerinde, $U$ ise $[
 :::
 
 ::: exercise exr:wconv-dirac {level=1}
-$x_n$ ve $x$, bir $S$ metrik uzayının noktaları olsun. @ex:wconv-point-masses örneği, $x_n \to x$ ise $\delta_{x_n} \Rightarrow \delta_x$ olduğunu gösterir. Tersini ispatlayın. $f(y) = \max(0, 1 - d(y, x)/\varepsilon)$ fonksiyonunu kullanın.
+$x_n$ ve $x$, bir $S$ metrik uzayının noktaları olsun. @ex:wconv-point-masses örneği, $x_n \to x$ ise $\delta_{x_n} \Rightarrow \delta_x$ olduğunu gösterir. Karşıtını ispatlayın. $f(y) = \max(0, 1 - d(y, x)/\varepsilon)$ fonksiyonunu kullanın.
 :::
 
 ::: exercise exr:wconv-normal-tight {level=1}

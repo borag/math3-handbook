@@ -59,7 +59,7 @@ $f$'nin $a$'da bir zirvesi ya da çukuru varsa ve grafiğinin $(a, f(a))$ noktas
 $f$'nin $a$'da bir zirvesi olsun ve eğim $m$ olsun. $h_n = \frac1n$ adımları için, belirli bir indisten sonra $a + h_n$ aralığın içinde kalır. Bu yüzden $f(a + h_n) - f(a) \le 0$ olur ve kesen eğimleri $\le 0$ olur. $\le 0$ olan sayıların limiti $\le 0$'dır, bunu @exr:sql-sign verir, dolayısıyla $m \le 0$. $h_n = -\frac1n$ için pay $\le 0$, payda negatiftir. Böylece kesen eğimleri $\ge 0$ olur ve $m \ge 0$ çıkar. Sonuç olarak $m = 0$. $f$'nin $a$'da bir çukuru varsa, $-f$'nin orada bir zirvesi vardır ve @prop:sec-sum-rule gereğince eğimi $-m$'dir. Yani $-m = 0$.
 :::
 
-Tersi yanlıştır. $y = x^3$ grafiğinin orijinde eğimi $3 \cdot 0^2 = 0$'dır ama grafik iki yanda da yükselir: $x < 0$ için $x^3 < 0$, $x > 0$ için $x^3 > 0$. Orijin bir düz noktadır, ne zirvedir ne çukurdur. @fig:sec-peaks üç durumu gösteriyor.
+Karşıtı yanlıştır. $y = x^3$ grafiğinin orijinde eğimi $3 \cdot 0^2 = 0$'dır ama grafik iki yanda da yükselir: $x < 0$ için $x^3 < 0$, $x > 0$ için $x^3 > 0$. Orijin bir düz noktadır, ne zirvedir ne çukurdur. @fig:sec-peaks üç durumu gösteriyor.
 
 ::: figure fig:sec-peaks {fig=s24-sec-peaks width=0.9}
 (a) $y = x^3 - 3x$ fonksiyonunun, teğetleri yatay olan bir zirvesi ve bir çukuru. (b) $y = x^3$ fonksiyonunun orijindeki düz noktası: teğet yataydır, yani $x$ eksenidir, ama grafik iki yanda da yükselir ve onu keser.

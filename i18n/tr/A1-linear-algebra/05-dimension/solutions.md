@@ -146,7 +146,7 @@ $j, k \ge 1$ doğal sayıları için $\int_0^{\pi} \sin jx \sin kx \, dx$ integr
 :::
 
 ::: hint exr:hyperplanes
-1\. madde için sıfırdan farklı bir satırın rankı 1'dir. Tersi için hiperdüzlemin bir tabanını $(n - 1) \times n$ boyutlu bir matrisin satırları yapın ve sıfır uzayından sıfırdan farklı bir $\mathbf{a}$ alın. 2. madde için @eq:intersection-bound ve tümevarımı kullanın: bir $X$ alt uzayı bir hiperdüzlemle en az $\dim X - 1$ boyutunda kesişir.
+1\. madde için sıfırdan farklı bir satırın rankı 1'dir. Karşıtı için hiperdüzlemin bir tabanını $(n - 1) \times n$ boyutlu bir matrisin satırları yapın ve sıfır uzayından sıfırdan farklı bir $\mathbf{a}$ alın. 2. madde için @eq:intersection-bound ve tümevarımı kullanın: bir $X$ alt uzayı bir hiperdüzlemle en az $\dim X - 1$ boyutunda kesişir.
 :::
 
 ::: hint exr:oddtown

@@ -19,7 +19,7 @@ $V$, $f(x)$ noktasının bir komşuluğu olsun. $x$ noktasının öyle bir $U$ k
 ::: lean prop:tmap-sequential
 :::
 
-Tersi bozulur. Tersin N3'teki ispatı, bir noktanın etrafındaki $1/n$ yarıçaplı yuvarları kullanır. Bunlar, noktaya doğru küçülen sayılabilir bir komşuluk ailesidir. Bazı uzaylarda böyle bir aile yoktur.
+Karşıtı bozulur. Tersin N3'teki ispatı, bir noktanın etrafındaki $1/n$ yarıçaplı yuvarları kullanır. Bunlar, noktaya doğru küçülen sayılabilir bir komşuluk ailesidir. Bazı uzaylarda böyle bir aile yoktur.
 
 ::: example ex:tmap-cocountable (Limitleri koruyan ama sürekli olmayan bir dönüşüm)
 $\mathbb{R}_c$, sayılabilir tümleyenler topolojisiyle donatılmış $\mathbb{R}$ olsun. $\mathbb{R}_d$ ise ayrık topolojiyle donatılmış $\mathbb{R}$ olsun. @prop:tsp-cocountable-sequences gereğince, bir dizi $\mathbb{R}_c$ içinde ancak ve ancak belli bir yerden sonra bütün $n$ için $x_n = x$ olduğunda $x$ noktasına yakınsar. $\mathbb{R}_d$ içinde de aynısı geçerlidir, çünkü $\{ x \}$, $x$ noktasının bir komşuluğudur. Bu yüzden $\mathbb{R}_c \to \mathbb{R}_d$ birim dönüşümü bütün limitleri korur. Ama sürekli değildir: $\{ 0 \}$ kümesi $\mathbb{R}_d$ içinde açıktır, $\mathbb{R}_c$ içinde ise açık değildir, çünkü tümleyeni sayılabilir değildir.

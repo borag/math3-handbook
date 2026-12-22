@@ -43,7 +43,7 @@ Teklik ispatı hiçbir Lipschitz koşulu kullanmadı. Korunan bir nicelik olan p
 
 ## Tamlık testi
 
-Denklem tam ve $F$ fonksiyonu $C^2$ sınıfındansa $M_y = F_{ty}$ ve $N_t = F_{yt}$ olur ve bu ikisi eşittir. Yıldız biçimli bir kümede bunun tersi de doğrudur.
+Denklem tam ve $F$ fonksiyonu $C^2$ sınıfındansa $M_y = F_{ty}$ ve $N_t = F_{yt}$ olur ve bu ikisi eşittir. Yıldız biçimli bir kümede bunun karşıtı da doğrudur.
 
 ::: theorem thm:foe-exact-test (Tamlık testi)
 $U$ düzlemin [[star-shaped]] olan bir açık kümesi olsun (örneğin bir daire ya da bir açık dikdörtgen) ve $M$ ile $N$ fonksiyonları $U$ üzerinde $C^1$ sınıfından olsun. $M + N y' = 0$ denklemi $U$ üzerinde ancak ve ancak şu eşitlik sağlanıyorsa tamdır:

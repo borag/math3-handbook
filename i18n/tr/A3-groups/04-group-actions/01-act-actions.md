@@ -53,7 +53,7 @@ Tersine, bir $\rho : G \to S_X$ homomorfizması, $g \cdot x = \rho(g)(x)$ ile bi
 1. $\sigma_{g^{-1}}(\sigma_g(x)) = g^{-1} \cdot (g \cdot x) = (g^{-1}g) \cdot x = x$ ve aynı biçimde $\sigma_g(\sigma_{g^{-1}}(x)) = x$.
 2. $\sigma_{gh}(x) = (gh) \cdot x = g \cdot (h \cdot x) = \sigma_g(\sigma_h(x))$, dolayısıyla $\sigma_{gh} = \sigma_g \sigma_h$.
 
-Tersi için, @prop:hom-basic gereğince $\rho(e)$, $S_X$'in birim elemanıdır ve $\rho(gh) = \rho(g)\rho(h)$ bir etkinin ikinci kuralıdır.
+Karşıtı için, @prop:hom-basic gereğince $\rho(e)$, $S_X$'in birim elemanıdır ve $\rho(gh) = \rho(g)\rho(h)$ bir etkinin ikinci kuralıdır.
 :::
 
 Yani, noktalar numaralandırıldığında, $G$'nin $n$ noktalı bir küme üzerindeki bir etkisi, bir $G \to S_n$ homomorfizmasıyla aynı şeydir. Bu homomorfizmanın çekirdeği, her noktayı sabit bırakan elemanların kümesidir.

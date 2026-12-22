@@ -66,7 +66,7 @@ $$ a_{n+1} - a_n = p(n^2 + 2n + 1) + q(n + 1) + r - (pn^2 + qn + r) = 2pn + p + 
 Bu, $n$ cinsinden eğimi $2p$ olan doğrusal bir formüldür. @prop:npt-linear gereğince bu dizinin farklarının hepsi $2p$'dir.
 :::
 
-Asıl işe yarayan kısım tersidir. Bir tabloyu formüle çevirir.
+Asıl işe yarayan kısım karşıtıdır. Bir tabloyu formüle çevirir.
 
 ::: theorem thm:npt-second (Sabit ikinci farklar)
 $(a_n)$, bütün ikinci farkları $s$ sayısına eşit olan bir dizi olsun. O zaman öyle $q$ ve $r$ sayıları vardır ki şu eşitlik sağlanır:

@@ -147,7 +147,7 @@ Smith, her mertebeden kare alt matrislerin determinantlarıyla ve bunların en b
 :::
 
 ::: solution exr:snf-frobenius1879
-Frobenius, $d_k = \Delta_k / \Delta_{k-1}$ oranlarına matrisin elemanter bölenleri (Elementartheiler) der. Bu bölümde bunlar değişmez çarpanlardır ve elemanter bölenler, Weierstrass'ın polinom matrisleri üzerindeki çalışmasındaki gibi, onların asal kuvvet kısımlarıdır. Frobenius, $\Delta_k$ değerlerinin satır ve sütunların tersinir değişimleriyle değişmediğini, yani denk matrislerin değişmez çarpanlarının aynı olduğunu ve köşegen biçimin tersini verdiğini gösterir. @thm:snf-uniqueness ispatı ise değişmezleri $R^n / \operatorname{im} A$ modülüne bağlar ve bu, farklı boyutlu sunumları da kapsar.
+Frobenius, $d_k = \Delta_k / \Delta_{k-1}$ oranlarına matrisin elemanter bölenleri (Elementartheiler) der. Bu bölümde bunlar değişmez çarpanlardır ve elemanter bölenler, Weierstrass'ın polinom matrisleri üzerindeki çalışmasındaki gibi, onların asal kuvvet kısımlarıdır. Frobenius, $\Delta_k$ değerlerinin satır ve sütunların tersinir değişimleriyle değişmediğini, yani denk matrislerin değişmez çarpanlarının aynı olduğunu ve köşegen biçimin karşıtını verdiğini gösterir. @thm:snf-uniqueness ispatı ise değişmezleri $R^n / \operatorname{im} A$ modülüne bağlar ve bu, farklı boyutlu sunumları da kapsar.
 :::
 
 ::: solution exr:snf-kaplansky1949

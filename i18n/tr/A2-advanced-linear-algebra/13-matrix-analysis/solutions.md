@@ -108,7 +108,7 @@ Her $x$ için $\lVert Ax \rVert_1 = \sum_i |\sum_j a_{ij} x_j| \le \sum_j |x_j| 
 :::
 
 ::: solution exr:man-diag-dominant
-Özdeğerler @thm:cip-self-adjoint-real gereğince gerçektir. @thm:man-gershgorin gereğince her biri $R_i < a_{ii}$ olan bir $|z - a_{ii}| \le R_i$ diskinde yer alır, bu yüzden her biri pozitiftir ve $A$ pozitif tanımlıdır. Tersi yanlıştır: $\begin{bmatrix} 2 & 2 \\ 2 & 3 \end{bmatrix}$ matrisinin özdeğerleri $(5 \pm \sqrt{17})/2 > 0$'dır, ama ilk satırı baskın değildir.
+Özdeğerler @thm:cip-self-adjoint-real gereğince gerçektir. @thm:man-gershgorin gereğince her biri $R_i < a_{ii}$ olan bir $|z - a_{ii}| \le R_i$ diskinde yer alır, bu yüzden her biri pozitiftir ve $A$ pozitif tanımlıdır. Karşıtı yanlıştır: $\begin{bmatrix} 2 & 2 \\ 2 & 3 \end{bmatrix}$ matrisinin özdeğerleri $(5 \pm \sqrt{17})/2 > 0$'dır, ama ilk satırı baskın değildir.
 :::
 
 ::: solution exr:man-row-sums

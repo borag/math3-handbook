@@ -63,7 +63,7 @@ Dış merkezlikleri aynı olan iki konik, benzer şekillerdir.
 Her koniği, odağı $(0, 0)$ ve doğrultmanı kendi $p > 0$ değeriyle $x = -p$ olacak biçimde taşıyalım. O zaman konik $x^2 + y^2 = e^2(x + p)^2$ eğrisidir. $k > 0$ olmak üzere $(x, y) \mapsto (kx, ky)$ büyütmesi onu $X^2 + Y^2 = e^2(X + kp)^2$ eğrisine götürür, çünkü her terim $k^2$ çarpanını kazanır. Böylece $e$ ve $p$ ile verilen konik, $e$ ve $1$ ile verilen koniğin $p$ çarpanıyla büyütülmüş hâlidir. Aynı $e$ değerine sahip iki konik, aynı eğrinin birer büyütmesidir.
 :::
 
-Bütün parabollerde $e = 1$ olduğundan hepsi benzerdir. Bu, @prop:con-parabolas-similar ile verilen sonucun yeniden ortaya çıkmasıdır. @sec:fdx-ellipse-hyperbola bunun tersini gösterir: dış merkezlik şekilden, $\frac{b}{a}$ oranı olarak okunabilir.
+Bütün parabollerde $e = 1$ olduğundan hepsi benzerdir. Bu, @prop:con-parabolas-similar ile verilen sonucun yeniden ortaya çıkmasıdır. @sec:fdx-ellipse-hyperbola bunun karşıtını gösterir: dış merkezlik şekilden, $\frac{b}{a}$ oranı olarak okunabilir.
 
 ## İleriye bakış: kutupsal biçimde tek bir denklem
 

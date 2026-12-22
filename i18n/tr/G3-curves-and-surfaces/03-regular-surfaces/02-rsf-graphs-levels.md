@@ -53,7 +53,7 @@ burada $F$, pürüzsüz olduğu $W = \{ \rho > 0 \}$ açık kümesi üzerinde ta
 
 ## Her yüzey yerel olarak bir grafiktir
 
-@thm:rsf-graph teoreminin tersi her noktanın yakınında geçerlidir.
+@thm:rsf-graph teoreminin karşıtı her noktanın yakınında geçerlidir.
 
 ::: proposition prop:rsf-local-graph (Regüler yüzeyler yerel olarak grafiktir)
 $S$ bir regüler yüzey ve $\mathbf{p} \in S$ olsun. O zaman $\mathbb{R}^3$ içinde $\mathbf{p} \in V$ olan bir $V$ açık kümesi vardır öyle ki $V \cap S$, bir koordinat düzleminin bir açık kümesi üzerinde pürüzsüz bir fonksiyonun grafiğidir: $z = f(x, y)$, $y = f(x, z)$ ya da $x = f(y, z)$.

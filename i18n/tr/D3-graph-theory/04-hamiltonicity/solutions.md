@@ -104,7 +104,7 @@ Bu 0 değildir ve @thm:ham-grinberg ile çelişir.
 :::
 
 ::: solution exr:ham-line-graph
-$T = e_1 e_2 \dots e_k$ olsun; burada $e_i$ ve $e_{i+1}$ ayrıtları $x_i$ köşesini paylaşır ve indisler $k$ modülündedir. Basit bir çizgenin kapalı patikasında $k \ge 3$'tür. $T$ üzerinde olmayan her $f$ ayrıtının bir ucu $T$ üzerindedir ve bu uç bir $x_i$'dir. $f$ ayrıtını, böyle bir $i$ için $F_i$ kümesine koyun. Ayrıtları $e_1, F_1, e_2, F_2, \dots, e_k, F_k$ sırasıyla dizin. Listede yan yana gelen iki ayrıt, uygun $i$ için $x_i$ köşesini içerir; $F_k$ ve $e_1$ için de durum böyledir. Böylece liste, $L(G)$ çizgesinin bir Hamilton döngüsüdür. Harary ve Nash-Williams bu ölçütü bir tersiyle birlikte ispatladılar.
+$T = e_1 e_2 \dots e_k$ olsun; burada $e_i$ ve $e_{i+1}$ ayrıtları $x_i$ köşesini paylaşır ve indisler $k$ modülündedir. Basit bir çizgenin kapalı patikasında $k \ge 3$'tür. $T$ üzerinde olmayan her $f$ ayrıtının bir ucu $T$ üzerindedir ve bu uç bir $x_i$'dir. $f$ ayrıtını, böyle bir $i$ için $F_i$ kümesine koyun. Ayrıtları $e_1, F_1, e_2, F_2, \dots, e_k, F_k$ sırasıyla dizin. Listede yan yana gelen iki ayrıt, uygun $i$ için $x_i$ köşesini içerir; $F_k$ ve $e_1$ için de durum böyledir. Böylece liste, $L(G)$ çizgesinin bir Hamilton döngüsüdür. Harary ve Nash-Williams bu ölçütü bir karşıtıyla birlikte ispatladılar.
 :::
 
 ::: solution exr:ham-tough-bounds

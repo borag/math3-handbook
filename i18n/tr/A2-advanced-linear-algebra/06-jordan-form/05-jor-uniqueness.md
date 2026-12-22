@@ -26,7 +26,7 @@ Nilpotent bir $N$ için teorem, @prop:jor-dot-rows ile söylenenin aynısını y
 Bölüm açılışındaki $N_1$ ve $N_2$ için kuvvetlerin rankları $4, 2, 0$ ve $4, 1, 0$'dır. $N_1$ için nokta diyagramının satırlarında $2$ ve $2$ nokta vardır, yani $N_1 = J_2(0) \oplus J_2(0)$. $N_2$ için satırlarda $3$ ve $1$ nokta vardır, yani $N_2 = J_2(0) \oplus J_1(0) \oplus J_1(0)$. İki matrisin Jordan biçimleri farklıdır.
 :::
 
-Benzer matrislerin rankları aynı olduğundan, Jordan biçimleri de aynıdır. Tersi de doğrudur, çünkü bir matris kendi Jordan biçimlerinin her birine benzerdir. Bu, açılıştaki benzerlik sorusunu yanıtlar.
+Benzer matrislerin rankları aynı olduğundan, Jordan biçimleri de aynıdır. Karşıtı da doğrudur, çünkü bir matris kendi Jordan biçimlerinin her birine benzerdir. Bu, açılıştaki benzerlik sorusunu yanıtlar.
 
 ::: theorem thm:jor-similarity (Benzerlik testi)
 $A$ ve $B$, karakteristik polinomları $F$ üzerinde parçalanan $n \times n$ matrisler olsun. Aşağıdakiler denktir.

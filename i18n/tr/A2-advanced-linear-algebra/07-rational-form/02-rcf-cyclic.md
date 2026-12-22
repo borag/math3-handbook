@@ -48,7 +48,7 @@ $$ \det(xI - C) = (-1)^{1+d} \, p(x) \, (-1)^{d-1} = p(x). $$
 Bu satır işlemleri determinantı değiştirmez (A1, @thm:det-elimination). Demek ki $\chi_C = p$. Ardından $i < d$ için $C e_i = e_{i+1}$ olduğundan $e_1, Ce_1, \dots, C^{d-1} e_1$ bağımsızdır. O zaman $m_{C, e_1}$ polinomunun derecesi $d$'dir ve bu polinom $m_C$'yi böler, $m_C$ de $\chi_C = p$'yi böler (@thm:minp-cayley-hamilton). Üçü de $d$ dereceli monik olduğundan $m_C = p$ olur.
 :::
 
-Demek ki $T$, ancak ve ancak $V$'nin $T$'nin matrisini bir eşlik matrisi yapan bir tabanı varsa devirlidir. Bu durumda 3. maddeye göre $m_T = \chi_T$ olur. Tersi de doğrudur: $m_T = \chi_T$ ise $T$ devirlidir (@cor:rcf-cyclic-test, Kısım 7.5).
+Demek ki $T$, ancak ve ancak $V$'nin $T$'nin matrisini bir eşlik matrisi yapan bir tabanı varsa devirlidir. Bu durumda 3. maddeye göre $m_T = \chi_T$ olur. Karşıtı da doğrudur: $m_T = \chi_T$ ise $T$ devirlidir (@cor:rcf-cyclic-test, Kısım 7.5).
 
 ::: example ex:rcf-cyclic-three (R^3 içinde devirli bir vektör)
 $A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$ olsun. Bu, Bölüm 5'teki @fig:minp-krylov içindeki matristir. Orada $v = (1, 1, 0)$ için $m_{A,v} = (x - 2)^2$ bulunmuştu, yani $Z(v)$ bir düzlemdir. Şimdi $v = (1, 1, 1)$ alın:

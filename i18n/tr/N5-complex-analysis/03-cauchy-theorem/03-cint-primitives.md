@@ -40,7 +40,7 @@ Bu, N2'deki gradyan teoreminin (@thm:gradient-theorem) karmaşık biçimidir. Bu
 @prop:cint-circle-powers gereğince $\oint_{C(0,1)} dz/z = 2\pi i \ne 0$ olur. Yani $1/z$'nin $\mathbb{C} \setminus \{0\}$ üzerinde ilkeli yoktur ve logaritmanın tüm $\mathbb{C} \setminus \{0\}$ üzerinde tanımlı bir dalı yoktur. Bu, @prop:cps-no-global-log sonucudur ve şimdi bir integralle ispatlanmıştır. Yarıklı düzlem $\mathbb{C} \setminus (-\infty, 0]$ üzerinde esas logaritma $1/z$'nin bir ilkelidir ve çember yarığı keser.
 :::
 
-## Tersi
+## Karşıtı
 
 Kapalı eğriler boyunca integralleri sıfır olan sürekli bir fonksiyonun bir ilkeli vardır: sabit bir noktadan $z$'ye alınan integral. Sonraki lemma onun türevini hesaplar.
 

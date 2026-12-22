@@ -27,7 +27,7 @@ $W$, bir $V$ iç çarpım uzayının alt uzayı olsun.
 
 ::: proof
 1. Her $\mathbf{w}$ için $\langle \mathbf{0}, \mathbf{w} \rangle = 0$ olduğundan $\mathbf{0} \in W^{\perp}$. $\mathbf{u}$ ve $\mathbf{v}$, $W^{\perp}$ içinde ve $c$ bir sayı ise $W$'nin her $\mathbf{w}$ vektörü için $\langle \mathbf{u} + c\mathbf{v}, \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{w} \rangle + c\langle \mathbf{v}, \mathbf{w} \rangle = 0$. $\mathbf{v}$ hem $W$ içinde hem $W^{\perp}$ içindeyse kendisine ortogonaldir, yani $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ ve pozitiflikten $\mathbf{v} = \mathbf{0}$.
-2. $\mathbf{v}$ her $\mathbf{w}_i$'ye ortogonal ve $\mathbf{w} = c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ ise $\langle \mathbf{v}, \mathbf{w} \rangle = c_1\langle \mathbf{v}, \mathbf{w}_1 \rangle + \dots + c_k\langle \mathbf{v}, \mathbf{w}_k \rangle = 0$. Tersi de doğrudur, çünkü her $\mathbf{w}_i$ vektörü $W$ içindedir.
+2. $\mathbf{v}$ her $\mathbf{w}_i$'ye ortogonal ve $\mathbf{w} = c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ ise $\langle \mathbf{v}, \mathbf{w} \rangle = c_1\langle \mathbf{v}, \mathbf{w}_1 \rangle + \dots + c_k\langle \mathbf{v}, \mathbf{w}_k \rangle = 0$. Karşıtı da doğrudur, çünkü her $\mathbf{w}_i$ vektörü $W$ içindedir.
 3. $W$'nin her vektörüne ortogonal olan bir vektör, daha küçük olan $U$ kümesinin her vektörüne de ortogonaldir. Her vektör $\mathbf{0}$'a ortogonaldir. $V^{\perp}$ içindeki bir vektör hem $V$ içinde hem $V^{\perp}$ içindedir, bu yüzden 1. maddeden $\mathbf{0}$'dır.
 :::
 

@@ -42,7 +42,7 @@ $\alpha$ sonsuz bir ordinal olsun. O zaman $\omega \subseteq \alpha$ olur. $\alp
 ::: lean prop:crd-initial-limit
 :::
 
-Tersi doğru değildir: $\omega \cdot 2$ bir limit ordinaldir ve sayılabilirdir.
+Karşıtı doğru değildir: $\omega \cdot 2$ bir limit ordinaldir ve sayılabilirdir.
 
 ## Bir kümenin kardinali
 

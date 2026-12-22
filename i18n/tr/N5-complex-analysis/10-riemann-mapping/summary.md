@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Bir $U$ bölgesinin kompakt kümelerle bir tükenişi, $C(U)$ üzerinde yakınsaklığı yerel düzgün yakınsaklık olan bir metrik verir (@def:rmt-exhaustion, @prop:rmt-metric). Bu uzay tamdır ve $H(U)$ onda kapalıdır (@thm:rmt-complete).
 - Her kompakt küme üzerinde sınırlı olan aileye yerel sınırlı denir. Her dizisinin yerel düzgün yakınsak bir alt dizisi olan aileye normal denir (@def:rmt-locally-bounded, @def:rmt-normal-family). Cauchy kestirimleri sayesinde yerel sınırlı bir aile, kompakt kümeler üzerinde eş süreklidir (@prop:rmt-equicontinuous).
-- Montel teoremi: $H(U)$ içinde yerel sınırlı bir aile normaldir (@thm:rmt-montel). Tersi de geçerlidir.
+- Montel teoremi: $H(U)$ içinde yerel sınırlı bir aile normaldir (@thm:rmt-montel). Karşıtı da geçerlidir.
 - Basit bağlantılı bir bölgede, sıfırı olmayan birebir bir fonksiyonun birebir bir karekökü vardır ve bu karekökün görüntüsü, görüntünün negatifiyle kesişmez (@prop:rmt-square-root). Birebir dönüşümlerin yerel düzgün limitleri ya birebirdir ya da sabittir (@thm:rmt-injective-limit).
 - Riemann dönüşüm teoremi: $U \ne \mathbb{C}$ olan basit bağlantılı bir bölgeden $\mathbb{D}$ üzerine, $f(a) = 0$ ve $f'(a) > 0$ koşullarını sağlayan tek bir konform dönüşüm vardır (@thm:rmt-riemann-mapping, @thm:rmt-uniqueness). Dolayısıyla basit bağlantılı bölgelerin iki sınıfı vardır (@cor:rmt-two-classes).
 - İspat, diske giden birebir dönüşümler arasından $|f'(a)|$ değeri en büyük olanı alır. Bu dönüşüm Montel teoremi sayesinde vardır ve örtendir, çünkü bir karekök ile iki disk dönüşümü $|f'(a)|$ değerini daha da büyütürdü (@prop:rmt-extremal, @prop:rmt-onto, @eq:rmt-koebe-derivative).

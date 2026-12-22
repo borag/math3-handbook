@@ -97,7 +97,7 @@ Eşleme toplamsaldır, birebir örtendir, $1$'i korur ve $\overline{pq} = \bar q
 :::
 
 ::: solution exr:lmod-ibn-op
-@prop:lmod-iso-matrices gereğince $R^m \cong R^n$, $R$ üzerinde $AB = I_m$ ve $BA = I_n$ olan matrisler verir. @exr:lmod-transpose-op içindeki hesap dikdörtgen matrisler için de geçerlidir, bu yüzden $R^{\mathrm{op}}$ üzerinde devrikler $B^{\mathsf{T}}A^{\mathsf{T}} = I_m$ ve $A^{\mathsf{T}}B^{\mathsf{T}} = I_n$ eşitliklerini sağlar. Yani $(R^{\mathrm{op}})^n \cong (R^{\mathrm{op}})^m$. $R^{\mathrm{op}}$ halkasından $(R^{\mathrm{op}})^{\mathrm{op}} = R$ halkasına aynı adım tersini verir. Sağ $R$-modülleri sol $R^{\mathrm{op}}$-modülleridir, bu yüzden sağ modüller için değişmez taban sayısı aynı koşuldur.
+@prop:lmod-iso-matrices gereğince $R^m \cong R^n$, $R$ üzerinde $AB = I_m$ ve $BA = I_n$ olan matrisler verir. @exr:lmod-transpose-op içindeki hesap dikdörtgen matrisler için de geçerlidir, bu yüzden $R^{\mathrm{op}}$ üzerinde devrikler $B^{\mathsf{T}}A^{\mathsf{T}} = I_m$ ve $A^{\mathsf{T}}B^{\mathsf{T}} = I_n$ eşitliklerini sağlar. Yani $(R^{\mathrm{op}})^n \cong (R^{\mathrm{op}})^m$. $R^{\mathrm{op}}$ halkasından $(R^{\mathrm{op}})^{\mathrm{op}} = R$ halkasına aynı adım karşıtını verir. Sağ $R$-modülleri sol $R^{\mathrm{op}}$-modülleridir, bu yüzden sağ modüller için değişmez taban sayısı aynı koşuldur.
 :::
 
 ::: solution exr:lmod-rotation-c3

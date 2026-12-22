@@ -41,7 +41,7 @@ Bir çizge ancak ve ancak bir tek kulak ayrışımı varsa faktör-kritiktir. O 
 ::: proof
 Faktör-kritik bir çizgeye ayrıt sayısı tek olan bir kulak ya da kapalı kulak eklemek faktör-kritik bir çizge verir (@exr:gmat-factor-critical-ears). Kulak sayısı üzerinden tümevarımla, $K_1$ faktör-kritik olduğundan, tek kulak ayrışımı olan bir çizge faktör-kritiktir.
 
-Tersi için $G$ faktör-kritik olsun, $w$ bir köşe olsun ve $M$, $G - w$ çizgesinin bir mükemmel eşlemesi olsun. Bir $H$ alt çizgesine, $P_0 = w$ olan bir tek kulak ayrışımı varsa ve $M$'nin $H$ içinde bir ucu olan her ayrıtı $H$'nin ayrıtıysa iyi diyelim. $\{w\}$ alt çizgesi iyidir, çünkü $w$ serbesttir. $H$, ayrıt sayısı en büyük olan iyi bir alt çizge olsun. $H = G$ olduğunu göstereceğiz.
+Karşıtı için $G$ faktör-kritik olsun, $w$ bir köşe olsun ve $M$, $G - w$ çizgesinin bir mükemmel eşlemesi olsun. Bir $H$ alt çizgesine, $P_0 = w$ olan bir tek kulak ayrışımı varsa ve $M$'nin $H$ içinde bir ucu olan her ayrıtı $H$'nin ayrıtıysa iyi diyelim. $\{w\}$ alt çizgesi iyidir, çünkü $w$ serbesttir. $H$, ayrıt sayısı en büyük olan iyi bir alt çizge olsun. $H = G$ olduğunu göstereceğiz.
 
 $G$'nin $u, v \in H$ olan bir $uv$ ayrıtı $H$ içinde değilse, bu ayrıt $H$ için tek ayrıtlı, yani ayrıt sayısı tek olan bir kulaktır. Ayrıt $M$ içinde değildir, bu yüzden $H + uv$ iyidir ve bu bir çelişkidir. O hâlde $H \ne G$ ise $G$'nin $H$ dışında bir köşesi vardır ve $G$ bağlantılı olduğundan, $u \in H$ ve $v \notin H$ olan bir $uv$ ayrıtı vardır. $v$ köşesi $w$ değildir, bu yüzden $M$ onu örter. $M'$, $G - v$ çizgesinin bir mükemmel eşlemesi olsun.
 
@@ -54,7 +54,7 @@ O zaman $P = u\,v\,Q[v, z]$ yolunun ayrıt sayısı tektir, iç köşeleri $H$ d
 
 ## Gallai lemması
 
-$G$'nin $v$ köşesini örtmeyen bir en büyük eşlemesi ancak ve ancak $\nu(G - v) = \nu(G)$ ise vardır. Faktör-kritik bir çizgede her köşe bu özelliğe sahiptir. Bağlantılı çizgeler için tersi de doğrudur. Gallai'nin bu lemması, tek tek köşelerden @sec:gmat-gallai-edmonds içindeki yapıya geçişin adımıdır.
+$G$'nin $v$ köşesini örtmeyen bir en büyük eşlemesi ancak ve ancak $\nu(G - v) = \nu(G)$ ise vardır. Faktör-kritik bir çizgede her köşe bu özelliğe sahiptir. Bağlantılı çizgeler için karşıtı da doğrudur. Gallai'nin bu lemması, tek tek köşelerden @sec:gmat-gallai-edmonds içindeki yapıya geçişin adımıdır.
 
 ::: lemma lem:gmat-gallai (Gallai lemması)
 $G$ bağlantılı olsun ve $G$'nin her köşesi için o köşeyi örtmeyen bir en büyük eşleme bulunsun. O zaman $G$ faktör-kritiktir.

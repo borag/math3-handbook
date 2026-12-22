@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 2, bir kuvvet serisinin yakınsaklık diskinde holomorf olduğunu gösterdi (@thm:cps-holomorphic). Cauchy formülü bunun tersini verir. Holomorf bir fonksiyon, her noktanın yakınında bir kuvvet serisidir ve bu seri, o nokta çevresinde tanım kümesinin içinde kalan en büyük diskte yakınsar.
+Bölüm 2, bir kuvvet serisinin yakınsaklık diskinde holomorf olduğunu gösterdi (@thm:cps-holomorphic). Cauchy formülü bunun karşıtını verir. Holomorf bir fonksiyon, her noktanın yakınında bir kuvvet serisidir ve bu seri, o nokta çevresinde tanım kümesinin içinde kalan en büyük diskte yakınsar.
 
 ## Taylor serisi
 

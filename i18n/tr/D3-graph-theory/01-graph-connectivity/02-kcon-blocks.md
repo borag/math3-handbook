@@ -45,7 +45,7 @@ $B_1$ ve $B_2$ iki köşeyi ortak kullanıyorsa nota göre $B_1 \cup B_2$ bağla
 
 Şimdi $B_1$ ve $B_2$ bloklarının $v$ köşesini ortak kullandığını varsayalım. Hiçbir blok yalnızca $v$ köşesinden oluşmaz, çünkü yalıtılmış bir köşe başka bir blokta bulunmaz. Bu yüzden $B_1 - v$ ve $B_2 - v$ boş değildir. $G - v$ çizgesinde $B_1 - v$ ile $B_2 - v$ arasında bir $P$ yolu olduğunu varsayalım. O zaman $B_1 \cup B_2 \cup P$ çizgesinin kesim köşesi yoktur: $v$ çıkarılınca $P$ aracılığıyla bağlantılı kalır, başka bir köşe çıkarılınca da iki blok $v$'de birleşik kalır ve $P$'nin parçaları bunlara bağlı olur. Bu, $B_1$'in maksimal olmasıyla çelişir. Demek ki böyle bir yol yoktur ve $v$ bir kesim köşesidir.
 
-Tersi için $v$ bir kesim köşesi olsun ve $x$ ile $y$, $v$'nin $G - v$ çizgesinin farklı bileşenlerindeki komşuları olsun. $vx$ ve $vy$ ayrıtları ortak bir döngü üzerinde bulunmaz, çünkü böyle bir döngünün geri kalanı $G - v$ içinde $x$ ile $y$'yi birleştirirdi. İkisi de aynı $B$ blokunda bulunsaydı $B$'nin en az üç köşesi olurdu, yani 2-bağlantılı olurdu ve $B - v$, $x$ ile $y$'yi birleştirirdi. Demek ki $vx$ ve $vy$ farklı bloklarda bulunur ve ikisi de $v$'yi içerir.
+Karşıtı için $v$ bir kesim köşesi olsun ve $x$ ile $y$, $v$'nin $G - v$ çizgesinin farklı bileşenlerindeki komşuları olsun. $vx$ ve $vy$ ayrıtları ortak bir döngü üzerinde bulunmaz, çünkü böyle bir döngünün geri kalanı $G - v$ içinde $x$ ile $y$'yi birleştirirdi. İkisi de aynı $B$ blokunda bulunsaydı $B$'nin en az üç köşesi olurdu, yani 2-bağlantılı olurdu ve $B - v$, $x$ ile $y$'yi birleştirirdi. Demek ki $vx$ ve $vy$ farklı bloklarda bulunur ve ikisi de $v$'yi içerir.
 :::
 
 ## Blok-kesim köşesi ağacı

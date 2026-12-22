@@ -12,7 +12,7 @@ reviewed_by: ""
 $R$'nin bir $I$ sol idealinin her elemanı nilpotent ise bu ideale **nil ideal** denir. Bir $m \geq 1$ için $I^m = 0$ ise bu ideale **nilpotent ideal** denir. Burada $I^m$, bütün $x_i \in I$ için $x_1 \cdots x_m$ çarpımlarının toplamlarından oluşan kümedir.
 :::
 
-Nilpotent bir sol ideal nildir, çünkü $x^m \in I^m$. Tersi doğru değildir. $R = k[x_1, x_2, \dots]/(x_1^2, x_2^3, x_3^4, \dots)$ halkasında $I$, $x_i$'ler tarafından üretilen ideal olsun. $I$'nın her elemanı, sabit terimi $0$ olan ve sonlu sayıda değişmeli nilpotent elemana bağlı bir polinomdur, bu yüzden nilpotenttir. Ama $x_n^n \neq 0$ elemanı $I^n$ içindedir, bu yüzden her $n$ için $I^n \neq 0$.
+Nilpotent bir sol ideal nildir, çünkü $x^m \in I^m$. Karşıtı doğru değildir. $R = k[x_1, x_2, \dots]/(x_1^2, x_2^3, x_3^4, \dots)$ halkasında $I$, $x_i$'ler tarafından üretilen ideal olsun. $I$'nın her elemanı, sabit terimi $0$ olan ve sonlu sayıda değişmeli nilpotent elemana bağlı bir polinomdur, bu yüzden nilpotenttir. Ama $x_n^n \neq 0$ elemanı $I^n$ içindedir, bu yüzden her $n$ için $I^n \neq 0$.
 
 ::: proposition prop:jrad-nil-in-radical (Nil idealler radikalin içindedir)
 $R$'nin her nil sol ideali $I$, $J(R)$ içindedir.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir $\Sigma_1$ formülü $\exists y \, \varphi(x, y)$ bir aramadır: $y = 0, 1, 2, \dots$ değerlerini deneyin ve her seferinde $\varphi$'ye karar verin. Bu yüzden her $\Sigma_1$ kümesi h.s. kümedir. Bu kısım tersini ispatlar. Bir yazmaç programının çalışmasını bir $\Sigma_1$ formülü olarak yazar ve çalışmanın tamamı üzerinde niceleme yapmak için Gödel'in $\beta$ fonksiyonunu kullanır.
+Bir $\Sigma_1$ formülü $\exists y \, \varphi(x, y)$ bir aramadır: $y = 0, 1, 2, \dots$ değerlerini deneyin ve her seferinde $\varphi$'ye karar verin. Bu yüzden her $\Sigma_1$ kümesi h.s. kümedir. Bu kısım karşıtını ispatlar. Bir yazmaç programının çalışmasını bir $\Sigma_1$ formülü olarak yazar ve çalışmanın tamamı üzerinde niceleme yapmak için Gödel'in $\beta$ fonksiyonunu kullanır.
 
 ## Bir programın grafiği
 

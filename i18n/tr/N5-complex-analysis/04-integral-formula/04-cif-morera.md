@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Goursat teoremi, bir holomorf fonksiyonun her üçgenin sınırı üzerindeki integralinin $0$ olduğunu söyler. Bunun tersi sürekli fonksiyonlar için geçerlidir ve holomorf fonksiyonların limitlerinin holomorf olduğunu gösteren araç budur.
+Goursat teoremi, bir holomorf fonksiyonun her üçgenin sınırı üzerindeki integralinin $0$ olduğunu söyler. Bunun karşıtı sürekli fonksiyonlar için geçerlidir ve holomorf fonksiyonların limitlerinin holomorf olduğunu gösteren araç budur.
 
 ## Morera teoremi
 

@@ -112,7 +112,7 @@ Birinci toplam @cor:moivre-full-turn uyarınca 0'dır. İkinci toplam, $\frac{4\
 :::
 
 ::: hint exr:plr-rose-cartesian
-Her ad için $r^2\cos 2\theta = x^2 - y^2$'dir. Tersi için $\rho = OP$ alın ve $x^2 - y^2 \ge 0$ ile $x^2 - y^2 < 0$ durumlarını ayrı ayrı ele alın.
+Her ad için $r^2\cos 2\theta = x^2 - y^2$'dir. Karşıtı için $\rho = OP$ alın ve $x^2 - y^2 \ge 0$ ile $x^2 - y^2 < 0$ durumlarını ayrı ayrı ele alın.
 :::
 
 ::: solution exr:plr-rose-cartesian

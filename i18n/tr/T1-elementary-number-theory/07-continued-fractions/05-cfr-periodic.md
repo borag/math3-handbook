@@ -26,7 +26,7 @@ Açılım sonsuzdur, bu yüzden $x$ irrasyoneldir. $y = x_m = [\overline{a_m, \d
 
 ## Lagrange teoremi
 
-Tersi daha zordur. İspatı açılımı yalnızca tam sayılarla yürütür. $(P + \sqrt D)/Q$ ifadesinin payını ve paydasını $|Q|$ ile çarparsak $x = (P_0 + \sqrt d)/Q_0$ biçimini buluruz; burada $Q_0 \mid d - P_0^2$ ve $d = D Q^2$.
+Karşıtı daha zordur. İspatı açılımı yalnızca tam sayılarla yürütür. $(P + \sqrt D)/Q$ ifadesinin payını ve paydasını $|Q|$ ile çarparsak $x = (P_0 + \sqrt d)/Q_0$ biçimini buluruz; burada $Q_0 \mid d - P_0^2$ ve $d = D Q^2$.
 
 ::: proposition prop:cfr-sqrt-algorithm (Tam sayılarla açılım)
 $x = (P_0 + \sqrt d)/Q_0$ olsun; burada sayılar tam sayıdır, $d > 0$ kare değildir, $Q_0 \neq 0$ ve $Q_0 \mid d - P_0^2$. Şunları tanımlayın:
@@ -56,7 +56,7 @@ $$
 $k \to \infty$ iken iki yakınsayan da $x \neq x'$ sayısına yakınsar, bu yüzden son kesir 1'e yakınsar. Böylece yeterince büyük her $k$ için $x_k' < 0$ olur. Bu $k$ değerleri için $x_k > 1 > 0 > x_k'$ olur. O zaman $x_k - x_k' = 2\sqrt d/Q_k > 0$ eşitsizliğinden $Q_k > 0$ çıkar. Ayrıca $x_k x_k' = (P_k^2 - d)/Q_k^2 < 0$ eşitsizliğinden $|P_k| < \sqrt d$ çıkar. Son olarak $Q_k \leq Q_k Q_{k+1} = d - P_{k+1}^2 \leq d$ olur. Böylece büyük $k$ için $(P_k, Q_k)$ ikilileri sonlu sayıda değer alır ve bir ikili tekrar eder: $l \geq 1$ olmak üzere $(P_j, Q_j) = (P_{j+l}, Q_{j+l})$. O zaman $x_j = x_{j+l}$ olur ve her tam bölüm sonraki bütün tam bölümleri belirlediği için her $n \geq j$ için $a_{n+l} = a_n$ olur.
 :::
 
-Euler 1737'de periyodik açılımların ikinci dereceden denklemleri çözdüğünü gösterdi [@euler1744], tersini ise Lagrange 1770'te ispatladı [@lagrange1770a].
+Euler 1737'de periyodik açılımların ikinci dereceden denklemleri çözdüğünü gösterdi [@euler1744], karşıtını ise Lagrange 1770'te ispatladı [@lagrange1770a].
 
 ## Saf periyodik açılımlar
 

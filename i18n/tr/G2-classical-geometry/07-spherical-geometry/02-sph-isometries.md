@@ -36,7 +36,7 @@ $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ ve $|x - y|^2 = 2 - 2 \lan
 
 ## Bütün izometriler
 
-Her $A \in \mathrm{O}(3)$ ortogonal matrisi iç çarpımları korur, bu yüzden küreyi kendisine götürür ve bir izometridir. Tersi, bu kısmın ana teoremidir.
+Her $A \in \mathrm{O}(3)$ ortogonal matrisi iç çarpımları korur, bu yüzden küreyi kendisine götürür ve bir izometridir. Karşıtı, bu kısmın ana teoremidir.
 
 ::: theorem thm:sph-isometries (Kürenin izometrileri)
 $S^2$'nin her izometrisi, tek bir ortogonal matrisin kısıtlamasıdır. Böylece kürenin izometrileri bir grup oluşturur ve bu grup $\mathrm{O}(3)$'tür.

@@ -23,7 +23,7 @@ Tarafları $X$ ve $Y$ olan iki parçalı bir çizgede, ancak ve ancak her $S \su
 :::
 
 ::: proof
-Koşulun gerekli olduğunu yukarıda gösterdik. Tersi için $\lvert X \rvert$ üzerinde güçlü tümevarım kullanırız. $\lvert X \rvert = 1$ ise $X$'in köşesinin bir komşusu vardır ve bu ayrıt eşlemedir. $\lvert X \rvert \ge 2$ olsun ve @eq:match-hall-condition sağlansın. İki durum vardır.
+Koşulun gerekli olduğunu yukarıda gösterdik. Karşıtı için $\lvert X \rvert$ üzerinde güçlü tümevarım kullanırız. $\lvert X \rvert = 1$ ise $X$'in köşesinin bir komşusu vardır ve bu ayrıt eşlemedir. $\lvert X \rvert \ge 2$ olsun ve @eq:match-hall-condition sağlansın. İki durum vardır.
 
 Durum 1: $\emptyset \ne S \subsetneq X$ olan her $S$ kümesi için $\lvert N(S) \rvert \ge \lvert S \rvert + 1$. Bir $x \in X$ ve $x$'in bir $y$ komşusunu seçin, ikisini de $G$'den silin. Küçük çizgede boş olmayan bir $S \subseteq X \setminus \{x\}$ kümesi en çok $y$ komşusunu yitirmiştir, bu yüzden en az $\lvert S \rvert + 1 - 1 = \lvert S \rvert$ komşusu kalır. Tümevarımla, küçük çizgede $X \setminus \{x\}$'i örten bir eşleme vardır. $xy$ ayrıtıyla birlikte bu eşleme $X$'i örter.
 

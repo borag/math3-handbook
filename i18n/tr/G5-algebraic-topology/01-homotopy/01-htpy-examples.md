@@ -36,7 +36,7 @@ $q \colon X \to Y$ bir bölüm dönüşümü olsun. O zaman $q \times \mathrm{id
 :::
 
 ::: proof
-$p = q \times \mathrm{id}$ dönüşümü sürekli ve örtendir. $W$, $p$'nin bölüm topolojisiyle donatılmış $Y \times I$ kümesi olsun. $p$ sürekli olduğu için $Y \times I$'nın her açık kümesi $W$'de açıktır. Tersini gösterelim: $j \colon Y \times I \to W$ birim dönüşümü süreklidir.
+$p = q \times \mathrm{id}$ dönüşümü sürekli ve örtendir. $W$, $p$'nin bölüm topolojisiyle donatılmış $Y \times I$ kümesi olsun. $p$ sürekli olduğu için $Y \times I$'nın her açık kümesi $W$'de açıktır. Karşıtını gösterelim: $j \colon Y \times I \to W$ birim dönüşümü süreklidir.
 
 $p \colon X \times I \to W$ dönüşümü süreklidir. İkinci çarpan olarak $I$ alınırsa, @thm:fsp-exponential-law içindeki 1. madde gereğince $\hat{p}(x)(t) = (q(x), t)$ ile verilen $\hat{p} \colon X \to C(I, W)$ dönüşümü süreklidir. $q(x) = q(x')$ olduğunda $\hat{p}$, $x$ ve $x'$ noktalarında aynı değeri alır. Bu yüzden @thm:spq-quotient-universal gereğince, $h(y)(t) = (y, t)$ olan sürekli bir $h \colon Y \to C(I, W)$ dönüşümü vardır. $I$ yerel kompakt bir Hausdorff uzayıdır, bu yüzden @thm:fsp-exponential-law içindeki 2. madde gereğince $Y \times I$'dan $W$'ye giden $(y, t) \mapsto h(y)(t) = (y, t)$ dönüşümü süreklidir. Bu dönüşüm $j$'dir.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir $A$ matrisi her $\mathbf{x}$ vektörünü $A\mathbf{x}$ vektörüne dönüştürür ve @prop:mulvec-linear gereğince toplamları ve katları korur. @rem:every-linear-map içinde bunun tersini gördük: toplamları ve katları koruyan, $\mathbb{R}^n$'den $\mathbb{R}^m$'ye giden her dönüşüm bir matristen gelir. Bölüm 4, polinomlar, matrisler ve fonksiyonlar gibi çok daha fazla vektör uzayı getirdi. Bu uzaylar arasında toplamları ve katları koruyan dönüşümler bu bölümün konusudur.
+Bir $A$ matrisi her $\mathbf{x}$ vektörünü $A\mathbf{x}$ vektörüne dönüştürür ve @prop:mulvec-linear gereğince toplamları ve katları korur. @rem:every-linear-map içinde bunun karşıtını gördük: toplamları ve katları koruyan, $\mathbb{R}^n$'den $\mathbb{R}^m$'ye giden her dönüşüm bir matristen gelir. Bölüm 4, polinomlar, matrisler ve fonksiyonlar gibi çok daha fazla vektör uzayı getirdi. Bu uzaylar arasında toplamları ve katları koruyan dönüşümler bu bölümün konusudur.
 
 ::: definition def:linear-map (Doğrusal dönüşüm)
 $V$ ve $W$ vektör uzayları olsun. $V$'den $W$'ye bir $T$ dönüşümü, $V$'nin bütün $\mathbf{u}$, $\mathbf{v}$ vektörleri ve her $c$ sayısı için

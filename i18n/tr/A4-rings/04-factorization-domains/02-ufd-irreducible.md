@@ -50,7 +50,7 @@ $p$ asal olsun ve $p = ab$ olsun. O zaman $p \mid ab$, dolayısıyla $p \mid a$ 
 ::: lean prop:ufd-prime-irreducible
 :::
 
-Bunun tersi doğru değildir. Karşı örneği norm yardımıyla buluruz.
+Bunun karşıtı doğru değildir. Karşı örneği norm yardımıyla buluruz.
 
 ## a + b√−5 sayılarının halkası
 
@@ -80,7 +80,7 @@ Düzlemde $\mathbb{Z}[\sqrt{-5}]$ kafesi; $a + b\sqrt{-5}$ noktası $(a, b\sqrt 
 Demek ki $\mathbb{Z}[\sqrt{-5}]$ içinde indirgenemez bir eleman asal olmak zorunda değildir ve indirgenemez elemanlara çarpanlara ayırma tek türlü değildir. Bölümün geri kalanı, bir tamlık bölgesinde bu iki sorunu da ortadan kaldıran koşulları bulur.
 
 ::: pitfall pit:ufd-norm-not-prime (Asal norm ve asal eleman)
-$N(x)$ bir asal sayı ise $x$ indirgenemezdir, çünkü has bir çarpanın normu $N(x)$'in has bir çarpanı olurdu. Bunun tersi yanlıştır: $3$, $\mathbb{Z}[\sqrt{-5}]$ içinde normu 9 olan indirgenemez bir elemandır ve $\mathbb{Z}[i]$ içinde de asal eleman olan $3$'ün normu 9'dur.
+$N(x)$ bir asal sayı ise $x$ indirgenemezdir, çünkü has bir çarpanın normu $N(x)$'in has bir çarpanı olurdu. Bunun karşıtı yanlıştır: $3$, $\mathbb{Z}[\sqrt{-5}]$ içinde normu 9 olan indirgenemez bir elemandır ve $\mathbb{Z}[i]$ içinde de asal eleman olan $3$'ün normu 9'dur.
 :::
 
 ::: check chk:ufd-irreducible

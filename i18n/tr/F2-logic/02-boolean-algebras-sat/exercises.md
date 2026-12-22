@@ -73,7 +73,7 @@ $V = \{p_0, p_1, \dots\}$ olsun. $\mathcal{L}_V$ cebirinin atomu olmadığını 
 
 1. $\ell$ literalinden $m$ literaline bir yol varsa, 2-CNF'yi sağlayan ve $\ell$'yi doğru yapan her atamanın $m$'yi de doğru yaptığını gösterin.
 2. Bir $p$ için $p$'den $\neg p$'ye bir yol ve $\neg p$'den $p$'ye bir yol varsa 2-CNF'nin sağlanamaz olduğunu sonuç olarak çıkarın.
-3. Tersini ispatlayın. Böyle bir $p$ yoksa değişkenleri birer birer atayın: $\ell$'den $\overline{\ell}$'ye yolu olmayan bir $\ell$ literali seçin, $\ell$'den erişilebilen her literali doğru yapın ve bunu yineleyin. Hiçbir tümcenin yanlış olmadığını kontrol edin.
+3. Karşıtını ispatlayın. Böyle bir $p$ yoksa değişkenleri birer birer atayın: $\ell$'den $\overline{\ell}$'ye yolu olmayan bir $\ell$ literali seçin, $\ell$'den erişilebilen her literali doğru yapın ve bunu yineleyin. Hiçbir tümcenin yanlış olmadığını kontrol edin.
 4. Yöntemi $p \vee q$, $\neg p \vee q$, $p \vee \neg q$, $\neg p \vee \neg q$ üzerinde çalıştırın.
 :::
 

@@ -46,7 +46,7 @@ Sabit hızla giden iki arabanın süreye göre aldığı yol. A arabası $(2, 16
 
 ## Orijinden geçen her doğru
 
-Tersi de doğrudur: orijinden geçen bir doğru her zaman bir doğru orantının grafiğidir.
+Karşıtı da doğrudur: orijinden geçen bir doğru her zaman bir doğru orantının grafiğidir.
 
 ::: proposition prop:prp-line-converse (Orijinden geçen bir doğru orantılıdır)
 Bir ilişkinin $(x, y)$ noktaları orijinden geçen bir doğru üzerinde dursun ve bu doğru düşey eksen olmasın. O zaman $y$, $x$ ile orantılıdır.

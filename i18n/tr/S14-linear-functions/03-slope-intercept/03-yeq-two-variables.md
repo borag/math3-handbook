@@ -38,7 +38,7 @@ $px + qy = r$ iki bilinmeyenli birinci dereceden bir denklem olsun.
 2. $q = 0$ olsun. O zaman $p \neq 0$ ve denklem $px = r$ olur. Çözümleri, $x = \tfrac{r}{p}$ olan ve $y$'si herhangi bir sayı olan ikililerdir. Bunlar, $(\tfrac{r}{p}, 0)$ noktasından geçen düşey doğrunun noktalarıdır.
 :::
 
-Demek ki iki bilinmeyenli her birinci dereceden denklemin grafiği bir doğrudur. Tersi de doğrudur. $x = k$ düşey doğrusu, $1x + 0y = k$ denkleminin grafiğidir. Düşey olmayan bir doğru, @thm:yeq-unique gereği bir $y = mx + b$ denkleminin grafiğidir ve bu denklem $-mx + 1y = b$ ile aynıdır. Yani düzlemin doğruları ile iki bilinmeyenli birinci dereceden denklemler birbirine karşılık gelir.
+Demek ki iki bilinmeyenli her birinci dereceden denklemin grafiği bir doğrudur. Karşıtı da doğrudur. $x = k$ düşey doğrusu, $1x + 0y = k$ denkleminin grafiğidir. Düşey olmayan bir doğru, @thm:yeq-unique gereği bir $y = mx + b$ denkleminin grafiğidir ve bu denklem $-mx + 1y = b$ ile aynıdır. Yani düzlemin doğruları ile iki bilinmeyenli birinci dereceden denklemler birbirine karşılık gelir.
 
 Dükkâna dönelim. $2x + 3y = 12$ denklemi $3y = -2x + 12$ ve $y = -\tfrac{2}{3}x + 4$ verir. Grafiği, eğimi $-\tfrac{2}{3}$ ve $y$-kesişimi 4 olan doğrudur. Bir kalem fazla almak, $\tfrac{2}{3}$ defter eksik almak demektir. Hikâyede yalnızca doğal sayılar anlamlıdır, bu yüzden Mai'nin doğru üzerinde $(0, 4)$, $(3, 2)$ ve $(6, 0)$ olmak üzere üç seçeneği vardır.
 

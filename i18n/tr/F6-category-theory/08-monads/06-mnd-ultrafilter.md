@@ -68,7 +68,7 @@ $X$ bir kompakt Hausdorff uzayı olsun. O zaman $(X, \lim)$, ultrafiltre monadı
 :::
 
 ::: proof
-İlk iki ifadeyi ispatlarız, tersini ise @exr:mnd-manes ispatlar. $a = \lim$ olsun. $x$ noktasındaki esas ultrafiltre $x$'in her komşuluğunu içerir, dolayısıyla $x$'e yakınsar ve $a \circ \eta_X = 1$ olur.
+İlk iki ifadeyi ispatlarız, karşıtını ise @exr:mnd-manes ispatlar. $a = \lim$ olsun. $x$ noktasındaki esas ultrafiltre $x$'in her komşuluğunu içerir, dolayısıyla $x$'e yakınsar ve $a \circ \eta_X = 1$ olur.
 
 $\mathfrak{U}$, $\beta X$ üzerinde bir ultrafiltre olsun ve $y = a(\beta a(\mathfrak{U}))$ olsun. $V$, $y \in V$ olan bir açık küme olsun. $\beta a(\mathfrak{U})$, $y$'ye yakınsadığından $a^{-1}(V) = \{\mathcal{F} : \lim \mathcal{F} \in V\}$ kümesi $\mathfrak{U}$'nun içindedir. $\lim \mathcal{F} \in V$ ise $V$ açık olduğundan $V \in \mathcal{F}$ olur. Demek ki $a^{-1}(V) \subseteq \widehat{V}$ ve $\widehat{V} \in \mathfrak{U}$ olur. Bu, $V \in \mu_X(\mathfrak{U})$ demektir. Demek ki $\mu_X(\mathfrak{U})$, $y$'ye yakınsar ve limitlerin tekliği gereğince $a(\mu_X(\mathfrak{U})) = y$ olur. Bu, birleşme yasasıdır.
 

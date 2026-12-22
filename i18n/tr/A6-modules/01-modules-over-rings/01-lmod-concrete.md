@@ -12,7 +12,7 @@ A4, üç tür değişmeli halka üzerindeki modülleri tanıttı. Bu kısım, ha
 
 Bir $\mathbb{Z}$-modül bir değişmeli gruptur ve her değişmeli grup, $na = a + \dots + a$ olacak biçimde, tek bir yolla bir $\mathbb{Z}$-modüldür (A4, @prop:modh-abelian-z). Halka hiçbir şey eklemez: [[submodule|alt modüller]] alt gruplardır ve [[module-homomorphism|homomorfizmalar]] grup homomorfizmalarıdır. Bu yüzden $\mathbb{Z}/12$ grubu, 12'nin her böleni için bir tane olmak üzere altı alt modüle sahip bir $\mathbb{Z}$-modüldür. $\mathbb{Z}/4 \oplus \mathbb{Z}/2$ ise sekiz alt modüle sahip bir $\mathbb{Z}$-modüldür.
 
-Bir $\varphi: R \to S$ halka homomorfizması, her $S$-modülü bir $R$-modüle çevirir ve çarpım $rm = \varphi(r)m$ ile verilir (A4, @ex:modh-examples). $\mathbb{Z} \to \mathbb{Z}/n$ dönüşümü için bunun tersi de doğrudur.
+Bir $\varphi: R \to S$ halka homomorfizması, her $S$-modülü bir $R$-modüle çevirir ve çarpım $rm = \varphi(r)m$ ile verilir (A4, @ex:modh-examples). $\mathbb{Z} \to \mathbb{Z}/n$ dönüşümü için bunun karşıtı da doğrudur.
 
 ::: proposition prop:lmod-zn-modules (n modülünde tam sayılar üzerinde modüller)
 $n \geq 1$ olsun. Bir $\mathbb{Z}/n$-modül, her $a \in A$ için $na = 0$ olan bir $A$ değişmeli grubuyla aynı şeydir. Çarpım $(k + n\mathbb{Z})a = ka$ ile verilir.

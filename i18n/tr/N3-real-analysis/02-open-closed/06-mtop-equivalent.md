@@ -28,7 +28,7 @@ $X$ üzerindeki $d$ ve $d'$ metrikleri için şunlar birbirine denktir:
 ::: proof
 1'den 2'ye: $B_d(x, r)$ yuvarı $d$ için açıktır (@prop:mtop-ball-open), bu yüzden $d'$ için de açıktır ve bir $B_{d'}(x, s)$ yuvarı içerir. Öbür yarı aynıdır.
 
-2'den 1'e: $U$, $d$ için açık olsun ve $x \in U$ olsun. Bir $B_d(x, r)$ yuvarı $U$ içindedir ve 2'ye göre bir $B_{d'}(x, s)$ yuvarı $B_d(x, r)$ içindedir. Böylece $U$, $d'$ için açıktır ve tersi de aynı biçimde gösterilir.
+2'den 1'e: $U$, $d$ için açık olsun ve $x \in U$ olsun. Bir $B_d(x, r)$ yuvarı $U$ içindedir ve 2'ye göre bir $B_{d'}(x, s)$ yuvarı $B_d(x, r)$ içindedir. Böylece $U$, $d'$ için açıktır ve karşıtı da aynı biçimde gösterilir.
 
 2'den 3'e: $d'(x_n, x) \to 0$ olsun ve $r > 0$ olsun. $s$'yi 2'deki gibi seçin. Büyük $n$ için $x_n$ noktası $B_{d'}(x, s)$ içinde, dolayısıyla $B_d(x, r)$ içindedir ve böylece $d(x_n, x) \to 0$ olur.
 

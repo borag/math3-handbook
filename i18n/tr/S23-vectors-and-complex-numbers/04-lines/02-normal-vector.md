@@ -25,7 +25,7 @@ Bileşenlerle, $\mathbf{p} = (x, y)$ ve $c = \mathbf{n} \cdot \mathbf{a}$ için 
 
 $\mathbf{d}$, $\ell$'nin bir doğrultu vektörü olsun. $\mathbf{n} \cdot \mathbf{d} = 0$ olduğundan bu bilgi, $k \ne 0$ için $\mathbf{d} = k\mathbf{m}$ verir. Demek ki $\mathbf{m}$ de $\ell$'nin bir doğrultu vektörüdür. $P$, $\ell$ üzerindeyse bir $t$ için $\mathbf{p} - \mathbf{a} = t\mathbf{m}$ olur ve $\mathbf{n} \cdot (\mathbf{p} - \mathbf{a}) = t\,\mathbf{n} \cdot \mathbf{m} = 0$ bulunur. $\mathbf{n} \cdot (\mathbf{p} - \mathbf{a}) = 0$ ise bu bilgi, bir $t$ için $\mathbf{p} - \mathbf{a} = t\mathbf{m}$ verir, yani $P$ doğru üzerindedir. Bileşenlerle $\mathbf{n} \cdot \mathbf{p} = n_1 x + n_2 y$ olduğundan @eq:line-normal eşitliği $n_1 x + n_2 y = \mathbf{n} \cdot \mathbf{a} = c$ olur.
 
-Tersi için $n_1 a_1 + n_2 a_2 = c$ koşulunu sağlayan bir $A$ noktası bulun. $n_1 \ne 0$ ise $A = (c / n_1, 0)$, $n_1 = 0$ ise $A = (0, c / n_2)$ alın. O zaman $n_1 x + n_2 y = c$ denklemi $\mathbf{n} \cdot \mathbf{p} = \mathbf{n} \cdot \mathbf{a}$ demektir, bu da @eq:line-normal eşitliğidir. İlk kısma göre bu noktalar, $A$'dan geçen ve $\mathbf{m}$ boyunca uzanan doğruyu oluşturur ve $\mathbf{n}$ bu doğrunun bir normal vektörüdür.
+Karşıtı için $n_1 a_1 + n_2 a_2 = c$ koşulunu sağlayan bir $A$ noktası bulun. $n_1 \ne 0$ ise $A = (c / n_1, 0)$, $n_1 = 0$ ise $A = (0, c / n_2)$ alın. O zaman $n_1 x + n_2 y = c$ denklemi $\mathbf{n} \cdot \mathbf{p} = \mathbf{n} \cdot \mathbf{a}$ demektir, bu da @eq:line-normal eşitliğidir. İlk kısma göre bu noktalar, $A$'dan geçen ve $\mathbf{m}$ boyunca uzanan doğruyu oluşturur ve $\mathbf{n}$ bu doğrunun bir normal vektörüdür.
 :::
 
 ::: lean prop:line-normal-equation

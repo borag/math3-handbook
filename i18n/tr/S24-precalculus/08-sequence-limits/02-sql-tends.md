@@ -80,7 +80,7 @@ Her yakınsak dizi sınırlıdır.
 $a_n \to L$ olsun. $\varepsilon = 1$ alın: $n \ge N$ için $|a_n - L| < 1$ olacak biçimde bir $N$ vardır. Bu $n$ değerleri için @thm:ieq-triangle uyarınca $|a_n| \le |a_n - L| + |L| < 1 + |L|$ olur. Geriye yalnızca sonlu sayıda terim kalır: $a_1, \dots, a_{N-1}$. $B$, $|a_1|, \dots, |a_{N-1}|$ ve $1 + |L|$ sayılarının en büyüğü olsun. O zaman her $n$ için $|a_n| \le B$ olur.
 :::
 
-Bunun tersi yanlıştır: $(-1)^n$ dizisi 1 ile sınırlıdır ve limiti yoktur. Ama önerme, ıraksaklık için hızlı bir test verir. $\sqrt{n}$ dizisi sınırlı değildir, bu yüzden limiti yoktur.
+Bunun karşıtı yanlıştır: $(-1)^n$ dizisi 1 ile sınırlıdır ve limiti yoktur. Ama önerme, ıraksaklık için hızlı bir test verir. $\sqrt{n}$ dizisi sınırlı değildir, bu yüzden limiti yoktur.
 
 ::: check chk:sql-tends
 1. $a_n = \frac{3}{n}$ için, her $n \ge N$ olduğunda $|a_n| < 0.01$ olacak biçimde bir $N$ bulun.

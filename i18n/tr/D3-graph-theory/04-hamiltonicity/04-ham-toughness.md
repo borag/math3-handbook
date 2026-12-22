@@ -38,7 +38,7 @@ $t(G) \le 2/3$ olan bir çizge. $S = \{s, t\}$ kümesi üç bileşen bırakır: 
 
 ## Petersen çizgesi
 
-@thm:ham-tough-necessary teoreminin tersi doğru değildir ve Petersen çizgesi bunu gösterir. 4 köşeli bir bağımsız $S$ kümesi alın; bu, olabilecek en büyük büyüklüktür. $S$'nin her köşesinin üç komşusu vardır ve $S$'nin köşelerine değen $12$ ayrıt birbirinden farklıdır. Öbür $6$ köşe arasında $15 - 12 = 3$ ayrıt kalır. Bu 6 köşenin her biri bu ayrıtlardan en az birinin ucudur, çünkü üç komşusunun hepsi $S$ içinde olan bir köşe, $S$ kümesini 5 köşeli bir bağımsız kümeye genişletirdi. Demek ki bu 3 ayrıt bir mükemmel eşleme oluşturur ve $c(G - S) = 3$ olur. Bu da $t \le 4/3$ verir.
+@thm:ham-tough-necessary teoreminin karşıtı doğru değildir ve Petersen çizgesi bunu gösterir. 4 köşeli bir bağımsız $S$ kümesi alın; bu, olabilecek en büyük büyüklüktür. $S$'nin her köşesinin üç komşusu vardır ve $S$'nin köşelerine değen $12$ ayrıt birbirinden farklıdır. Öbür $6$ köşe arasında $15 - 12 = 3$ ayrıt kalır. Bu 6 köşenin her biri bu ayrıtlardan en az birinin ucudur, çünkü üç komşusunun hepsi $S$ içinde olan bir köşe, $S$ kümesini 5 köşeli bir bağımsız kümeye genişletirdi. Demek ki bu 3 ayrıt bir mükemmel eşleme oluşturur ve $c(G - S) = 3$ olur. Bu da $t \le 4/3$ verir.
 
 `examples/D3/hamilton` içindeki `Toughness` fonksiyonu $2^{10}$ kümenin hepsini dener ve daha küçük bir oran bulmaz, yani Petersen çizgesinin dayanıklılığı tam olarak $4/3$'tür. Petersen çizgesi 1-dayanıklı olmanın da ötesindedir ve @sec:ham-obstructions kısmında Hamilton döngüsü olmadığı ispatlanır. Fonksiyon $2^n (n + m)$ ile orantılı sürede çalışır, bu yüzden yalnızca küçük çizgelerde işe yarar.
 

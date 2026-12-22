@@ -104,7 +104,7 @@ $x_i = a_i$ ile $\mathfrak{A} \models \sigma$ olur. $\mathfrak{B} \models \sigma
 :::
 
 ::: solution exr:dfn-z-not-categorical
-@exr:dfn-z-plus-z gereğince $\mathbb{Z} + \mathbb{Z}$, $\operatorname{Th}(\mathbb{Z}, <)$'in bir modelidir ve sayılabilirdir. $\mathbb{Z}$'de herhangi iki elemanın arasında yalnızca sonlu sayıda eleman vardır. $\mathbb{Z} + \mathbb{Z}$'de ise $(0, 0)$ ile $(1, 0)$ arasında sonsuz sayıda eleman vardır. Bir izomorfizma bu özelliği korur, dolayısıyla iki sıralama izomorf değildir. Bir çelişki yoktur: @thm:dfn-vaught kategorikliğin tamlığı verdiğini söyler, tersini söylemez.
+@exr:dfn-z-plus-z gereğince $\mathbb{Z} + \mathbb{Z}$, $\operatorname{Th}(\mathbb{Z}, <)$'in bir modelidir ve sayılabilirdir. $\mathbb{Z}$'de herhangi iki elemanın arasında yalnızca sonlu sayıda eleman vardır. $\mathbb{Z} + \mathbb{Z}$'de ise $(0, 0)$ ile $(1, 0)$ arasında sonsuz sayıda eleman vardır. Bir izomorfizma bu özelliği korur, dolayısıyla iki sıralama izomorf değildir. Bir çelişki yoktur: @thm:dfn-vaught kategorikliğin tamlığı verdiğini söyler, karşıtını söylemez.
 :::
 
 ::: solution exr:dfn-compute

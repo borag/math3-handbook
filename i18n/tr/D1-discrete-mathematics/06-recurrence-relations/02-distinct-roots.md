@@ -65,7 +65,7 @@ $$ a_n = b_1 r_1^n + b_2 r_2^n + \dots + b_k r_k^n \qquad \text{şu değerlerin 
 :::
 
 ::: proof
-Bu biçimdeki diziler, @prop:rec-geometric-solution önermesi ve @prop:rec-solutions önermesinin 2. maddesi gereğince çözümlerdir. Tersini burada $k = 2$ için, her $k$ için ise Kısım 3'te, @thm:repeated-roots-solution teoreminin bir durumu olarak ispatlıyoruz.
+Bu biçimdeki diziler, @prop:rec-geometric-solution önermesi ve @prop:rec-solutions önermesinin 2. maddesi gereğince çözümlerdir. Karşıtını burada $k = 2$ için, her $k$ için ise Kısım 3'te, @thm:repeated-roots-solution teoreminin bir durumu olarak ispatlıyoruz.
 
 $k = 2$, kökler $r_1 \ne r_2$ ve $(a_n)$ bir çözüm olsun. Şu koşulu sağlayan $b_1$ ve $b_2$ arıyoruz:
 $$ b_1 + b_2 = a_0 , \qquad b_1 r_1 + b_2 r_2 = a_1 . $$

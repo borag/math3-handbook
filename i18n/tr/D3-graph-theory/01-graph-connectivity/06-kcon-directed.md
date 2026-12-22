@@ -29,7 +29,7 @@ Bir eşitsizlik Kısım 5'teki gibidir, öbürü bir algoritmadan gelir.
 
 ## Birim akışlar ve artık çizge
 
-Algoritma çalışırken bir yol bir yayını başka bir yola bırakabilir, bu yüzden algoritma yalnızca kullanılan yayların kümesini tutar. $s$'den $t$'ye bir [birim akış]{.idx}, $s$ ve $t$ dışındaki her köşede içeri giren yay sayısı ile dışarı çıkan yay sayısı eşit olan bir $F$ yay kümesidir. Akışın [değer]{.idx}i, $s$'den çıkan $F$ yaylarının sayısından $s$'ye giren $F$ yaylarının sayısının çıkarılmasıyla bulunur. $s$'den $t$'ye $k$ tane yay ayrık yolun birleşimi, değeri $k$ olan bir birim akıştır ve bunun tersi de doğrudur.
+Algoritma çalışırken bir yol bir yayını başka bir yola bırakabilir, bu yüzden algoritma yalnızca kullanılan yayların kümesini tutar. $s$'den $t$'ye bir [birim akış]{.idx}, $s$ ve $t$ dışındaki her köşede içeri giren yay sayısı ile dışarı çıkan yay sayısı eşit olan bir $F$ yay kümesidir. Akışın [değer]{.idx}i, $s$'den çıkan $F$ yaylarının sayısından $s$'ye giren $F$ yaylarının sayısının çıkarılmasıyla bulunur. $s$'den $t$'ye $k$ tane yay ayrık yolun birleşimi, değeri $k$ olan bir birim akıştır ve bunun karşıtı da doğrudur.
 
 ::: lemma lem:kcon-flow-paths (Birim akış kendi yollarını içerir)
 Değeri $k$ olan bir birim akış, $s$'den $t$'ye yay ayrık $k$ yönlü yol içerir.

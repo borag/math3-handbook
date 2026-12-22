@@ -46,7 +46,7 @@ Demek ki normal bir uzayın alt uzayı, normal olmasa bile tam regülerdir. @fig
 Uzay sınıfları iç içe kutular olarak gösteriliyor: dışta Hausdorff uzayları, içte metriklenebilir uzaylar var. Her bant, dış sınıfta olup iç sınıfta olmayan uzayları içerir. Dıştan içe doğru bunlar: @ex:sax-k-line örneğindeki $K$-topolojisiyle $\mathbb{R}$, Hewitt'in uzayı, Sorgenfrey düzlemi ve Moore düzlemi, $[0, \omega_1)$ uzayı ve Sorgenfrey doğrusu, ve $\mathbb{R}$ doğrusu.
 :::
 
-Tam regüler uzayların hiç fonksiyon kullanmayan bir betimlemesi vardır. $J$ kümesiyle indislenen $[0, 1]$ kopyalarının çarpımı olan $[0, 1]^J$ küpü, @prop:ury-hierarchy gereğince tam regülerdir ve her alt uzayı da öyledir. Bunun tersi de doğrudur.
+Tam regüler uzayların hiç fonksiyon kullanmayan bir betimlemesi vardır. $J$ kümesiyle indislenen $[0, 1]$ kopyalarının çarpımı olan $[0, 1]^J$ küpü, @prop:ury-hierarchy gereğince tam regülerdir ve her alt uzayı da öyledir. Bunun karşıtı da doğrudur.
 
 ::: theorem thm:ury-cube-embedding (Küpe gömme)
 Bir $X$ uzayı, ancak ve ancak bir $J$ kümesi için bir $[0, 1]^J$ küpünün bir alt uzayına homeomorfsa tam regülerdir.

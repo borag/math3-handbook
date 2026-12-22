@@ -31,7 +31,7 @@ tamdır.
 :::
 
 ::: proof
-Madde 1'i ispatlıyoruz. Madde 2, @exr:exc-natural alıştırmasıdır. Üç yerin her birinde önce görüntünün çekirdeğin içinde olduğunu, sonra tersini gösteririz.
+Madde 1'i ispatlıyoruz. Madde 2, @exr:exc-natural alıştırmasıdır. Üç yerin her birinde önce görüntünün çekirdeğin içinde olduğunu, sonra karşıtını gösteririz.
 
 $H_n(B_\bullet)$'de: $j_* i_* = (j i)_* = 0$'dır. $b$, $j_* [b] = 0$ olan bir çevrim olsun; yani bir $c' \in C_{n+1}$ için $j(b) = \partial c'$ olsun. $c' = j(b')$ yazın. O zaman $j(b - \partial b') = 0$ olur, dolayısıyla bir $a$ için $b - \partial b' = i(a)$'dır. Ayrıca $i(\partial a) = \partial b = 0$'dır, dolayısıyla $a$ bir çevrimdir ve $i_* [a] = [b]$ olur.
 

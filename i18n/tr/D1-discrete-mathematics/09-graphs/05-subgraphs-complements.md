@@ -45,7 +45,7 @@ Aynı $V$ köşe kümesine sahip olan ve iki farklı köşesi ancak ve ancak $G$
 
 $G$ ve $\overline{G}$ çizgelerinin ayrıtları birlikte $\binom{n}{2}$ ikilinin hepsidir ve hiçbir ikili ikisinde birden yoktur. Bu yüzden her $v$ köşesi için şu eşitlikler geçerlidir:
 $$ \lvert E(G) \rvert + \lvert E(\overline{G}) \rvert = \binom{n}{2} , \qquad \deg_G(v) + \deg_{\overline{G}}(v) = n - 1 $$ {#eq:graph-complement-counts}
-Çünkü diğer $n - 1$ köşenin her biri, iki çizgeden yalnızca birinde $v$'nin komşusudur. Tümleyenin tümleyeni yine $G$'dir. @fig:complement içindeki resim, 6 ayrıtlı bir çizgeyi ve 4 ayrıtlı tümleyenini gösterir. $K_n$ çizgesinin tümleyeni $n$ köşeli boş çizgedir. $G$'nin bir kliği $\overline{G}$'nin bir bağımsız kümesidir ve tersi de doğrudur.
+Çünkü diğer $n - 1$ köşenin her biri, iki çizgeden yalnızca birinde $v$'nin komşusudur. Tümleyenin tümleyeni yine $G$'dir. @fig:complement içindeki resim, 6 ayrıtlı bir çizgeyi ve 4 ayrıtlı tümleyenini gösterir. $K_n$ çizgesinin tümleyeni $n$ köşeli boş çizgedir. $G$'nin bir kliği $\overline{G}$'nin bir bağımsız kümesidir ve karşıtı da doğrudur.
 
 ::: figure fig:complement {fig=d1-complement width=0.75}
 Solda: $1, 2, 3, 4, 5$ döngüsü ve $13$ kirişi olan $G$ çizgesi. Sağda: tümleyeni $\overline{G}$; $14$, $24$, $25$, $35$ ayrıtları renkli, $G$'nin ayrıtları soluk çizilmiş. İki çizge birlikte 10 ikilinin hepsini içerir ve her köşenin iki çizgede toplam 4 komşusu vardır.

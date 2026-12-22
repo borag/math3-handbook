@@ -14,7 +14,7 @@ $\mathbb{C}$ üzerindeki bir uzay aynı zamanda $\mathbb{R}$ üzerinde de bir uz
 $F$, $K$'nin bir alt cismi olsun ve $V$, $K$ üzerinde bir uzay olsun. Aynı $V$ kümesi, aynı toplamayla ve $cv$ katlarının yalnızca $c$ değeri $F$'de olduğunda alınmasıyla, $F$ üzerinde bir uzaydır. $K$-uzayından bu $F$-uzayına geçmeye **skalerlerin kısıtlanması** (restriction of scalars) denir.
 :::
 
-$F$ içindeki skalerler için uzay kuralları, $K$ içindeki skalerler için olan kuralların içindedir, bu yüzden ispat gerekmez. $K$ üzerindeki bir alt uzay, $F$ üzerinde de bir alt uzaydır ve $K$-doğrusal bir dönüşüm $F$-doğrusaldır. Tersi geçerli değildir: daha çok $F$-alt uzayı ve daha çok $F$-doğrusal dönüşüm vardır.
+$F$ içindeki skalerler için uzay kuralları, $K$ içindeki skalerler için olan kuralların içindedir, bu yüzden ispat gerekmez. $K$ üzerindeki bir alt uzay, $F$ üzerinde de bir alt uzaydır ve $K$-doğrusal bir dönüşüm $F$-doğrusaldır. Karşıtı geçerli değildir: daha çok $F$-alt uzayı ve daha çok $F$-doğrusal dönüşüm vardır.
 
 ::: example ex:fld-c-over-r (Karmaşık sayılar bir gerçek düzlem olarak)
 $\mathbb{C}$'nin skalerlerini $\mathbb{C}$'den $\mathbb{R}$'ye kısıtlayın. $1$ ve $i$ sayıları $\mathbb{R}$ üzerinde bir taban oluşturur: her $z$, $a$, $b$ gerçek olmak üzere tek bir biçimde $a \cdot 1 + b \cdot i$ olarak yazılır. Yani $\mathbb{R}$ üzerinde $\mathbb{C}$, $\mathbb{R}^2$ düzlemidir ve $z = 3 + 2i$ sayısının koordinatları, @fig:fld-c-over-r içindeki (a) resminde olduğu gibi, $(3, 2)$'dir.

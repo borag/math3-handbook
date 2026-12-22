@@ -64,7 +64,7 @@ $\mathbb{F}_{16}^\times$ grubunun on beş elemanı $\alpha^k$ bir çemberin çev
 Verilen bir $a$ için $\operatorname{ind}_g(a)$ değerini bulmak, ayrık logaritma problemidir. $\mathbb{F}_{16}$ için tablo bunu hemen yanıtlar. $p$'nin yaklaşık 600 basamaklı olduğu bir asal cisim için hiçbir tablo hiçbir bilgisayara sığmaz ve hızlı bir yöntem bilinmez. Karakteristiği küçük olan $\mathbb{F}_{2^n}$ cisimleri çok daha zayıftır, bu yüzden T1'in Diffie-Hellman anahtar değişimi büyük asal cisimleri kullanır.
 
 ::: pitfall pit:ffld-generator-words (Cismin bir üreteci her zaman grubun üreteci değildir)
-$\mathbb{F}_2[x]/(x^4 + x^3 + x^2 + x + 1)$ içinde $x$'in sınıfı olan $\beta$, polinom 4. dereceden indirgenemez olduğu için $\mathbb{F}_{16}$ cismini $\mathbb{F}_2$ üzerinde bir cisim olarak üretir. Ama $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$ olduğundan $\beta^5 = 1$'dir. Yani $\beta$'nın mertebesi 5'tir ve $\mathbb{F}_{16}^\times$ grubunu üretmez. Kodlar üzerine kitaplar $\mathbb{F}_q^\times$ grubunun bir üretecine ilkel eleman der. Böyle bir eleman, Bölüm 4 anlamında da bir ilkel elemandır, ama tersi doğru değildir; $\beta$ bunu gösterir.
+$\mathbb{F}_2[x]/(x^4 + x^3 + x^2 + x + 1)$ içinde $x$'in sınıfı olan $\beta$, polinom 4. dereceden indirgenemez olduğu için $\mathbb{F}_{16}$ cismini $\mathbb{F}_2$ üzerinde bir cisim olarak üretir. Ama $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$ olduğundan $\beta^5 = 1$'dir. Yani $\beta$'nın mertebesi 5'tir ve $\mathbb{F}_{16}^\times$ grubunu üretmez. Kodlar üzerine kitaplar $\mathbb{F}_q^\times$ grubunun bir üretecine ilkel eleman der. Böyle bir eleman, Bölüm 4 anlamında da bir ilkel elemandır, ama karşıtı doğru değildir; $\beta$ bunu gösterir.
 :::
 
 ::: check chk:ffld-cyclic

@@ -34,7 +34,7 @@ $a \ge 2$ olsun. $x^2 - (a^2 - 1) y^2 = 1$ denkleminin $(x, y) \in \mathbb{N}^2$
 :::
 
 ::: proof
-Bu ikililer çözümdür. Tersi için $y$ üzerinde güçlü tümevarım kullanırız. Değişmez şudur: ikinci bileşeni $y$'den küçük olan her çözüm bir $(x_m, y_m)$'dir. $(x, y)$ bir çözüm olsun. $y = 0$ ise $x = 1 = x_0$ olur. $y \ge 1$ ise $x'$ ve $y'$ şöyle olsun:
+Bu ikililer çözümdür. Karşıtı için $y$ üzerinde güçlü tümevarım kullanırız. Değişmez şudur: ikinci bileşeni $y$'den küçük olan her çözüm bir $(x_m, y_m)$'dir. $(x, y)$ bir çözüm olsun. $y = 0$ ise $x = 1 = x_0$ olur. $y \ge 1$ ise $x'$ ve $y'$ şöyle olsun:
 $$ x' + y' \sqrt{d} = (x + y \sqrt{d})(a - \sqrt{d}) , \quad \text{yani} \quad x' = a x - d y , \; y' = a y - x . $$
 O zaman yukarıdakiyle aynı kuralla $x'^2 - d y'^2 = 1$ olur. $y' < y$ olur, çünkü $(a - 1)^2 < d$ olduğundan $(a - 1)^2 y^2 < 1 + d y^2 = x^2$ eşitsizliği sağlanır. $y' \ge 0$ olur, çünkü $y \ge 1$ olduğundan $x^2 = 1 + d y^2 \le a^2 y^2$ sağlanır. $x' > 0$ olur, çünkü $d < a^2$ olduğundan $d^2 y^2 < a^2 (1 + d y^2) = a^2 x^2$ sağlanır. Değişmez gereğince bir $m$ için $(x', y') = (x_m, y_m)$ olur ve $x + y \sqrt{d} = (x_m + y_m \sqrt{d})(a + \sqrt{d})$ eşitliği $(x, y) = (x_{m + 1}, y_{m + 1})$ sonucunu verir.
 :::

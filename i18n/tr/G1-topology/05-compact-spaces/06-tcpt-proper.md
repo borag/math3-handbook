@@ -39,7 +39,7 @@ $C \subseteq X$ kapalı olsun ve $y$, $f(C)$ kümesinin kapanışında bir nokta
 ::: lean prop:tcpt-proper-closed
 :::
 
-Bir nokta kompakt olduğundan, has bir dönüşümün $f^{-1}(y)$ lifleri kompakttır. Tersi doğru değildir. $\arctan \colon \mathbb{R} \to \mathbb{R}$ dönüşümü birebirdir, bu yüzden her lifin en çok bir noktası vardır, ama has değildir. Kapalı da değildir: görüntüsü $(-\pi/2, \pi/2)$ kapalı değildir. @exr:tcpt-closed-fibres alıştırması, lifleri kompakt olan kapalı bir dönüşümün has olduğunu gösterir. Yani güzel uzaylarda has dönüşümler, lifleri kompakt olan kapalı dönüşümlerdir.
+Bir nokta kompakt olduğundan, has bir dönüşümün $f^{-1}(y)$ lifleri kompakttır. Karşıtı doğru değildir. $\arctan \colon \mathbb{R} \to \mathbb{R}$ dönüşümü birebirdir, bu yüzden her lifin en çok bir noktası vardır, ama has değildir. Kapalı da değildir: görüntüsü $(-\pi/2, \pi/2)$ kapalı değildir. @exr:tcpt-closed-fibres alıştırması, lifleri kompakt olan kapalı bir dönüşümün has olduğunu gösterir. Yani güzel uzaylarda has dönüşümler, lifleri kompakt olan kapalı dönüşümlerdir.
 
 Has dönüşümler tek nokta kompaktlaştırmasına da uyar. Sürekli bir $f \colon X \to Y$ dönüşümü, $f^*(\infty) = \infty$ olacak biçimde $f^* \colon X^* \to Y^*$ dönüşümüne genişler. $X$ ve $Y$ yerel kompakt Hausdorff uzayları olduğunda, $f^*$ ancak ve ancak $f$ has ise süreklidir, çünkü $\infty$ noktasını içeren açık kümeler kompakt kümelerin tümleyenleridir. Sözle söylersek, has bir dönüşüm sonsuza giden noktaları sonsuza giden noktalara gönderir.
 

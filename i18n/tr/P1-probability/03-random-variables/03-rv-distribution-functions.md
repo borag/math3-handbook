@@ -109,7 +109,7 @@ $X$ ve $Y$, belki farklı olasılık uzaylarında tanımlı, rastgele değişken
 
 Teklik teoremi olmadan da epey yol alabiliriz: yukarıdaki aralık formülleri, $\mu_X$ ve $\mu_Y$'nin bütün aralıklarda ve ayrık aralıkların bütün sonlu birleşimlerinde uyuştuğunu elle gösterir. @exr:rv-cdf-determines sizden bunu yapmanızı ister. Teorem, bütün öbür Borel kümelerini de ekler.
 
-Bunun bir tersi de vardır: @thm:cdf-properties teoremindeki 1, 2 ve 3 özelliklerine sahip her fonksiyon, bir rastgele değişkenin dağılım fonksiyonudur. Bunu @sec:rv-quantiles kısmında kantil fonksiyonuyla ispatlıyoruz. Yani doğru üzerinde bir dağılım, dağılımı farkıyla bir rastgele değişken ve 0'dan 1'e giden azalmayan, sağdan sürekli bir fonksiyon, aynı nesnenin üç görünümüdür.
+Bunun bir karşıtı da vardır: @thm:cdf-properties teoremindeki 1, 2 ve 3 özelliklerine sahip her fonksiyon, bir rastgele değişkenin dağılım fonksiyonudur. Bunu @sec:rv-quantiles kısmında kantil fonksiyonuyla ispatlıyoruz. Yani doğru üzerinde bir dağılım, dağılımı farkıyla bir rastgele değişken ve 0'dan 1'e giden azalmayan, sağdan sürekli bir fonksiyon, aynı nesnenin üç görünümüdür.
 
 ::: pitfall pit:rv-less-or-equal (Küçük mü, küçük ya da eşit mi?)
 $x$'te bir sıçrama varsa $\mathbb{P}(X \le x)$ ve $\mathbb{P}(X < x)$ sayıları birbirinden farklıdır. Üç atışta gelen tura sayısı için $\mathbb{P}(X \le 1) = \frac12$ ama $\mathbb{P}(X < 1) = \frac18$'dir. Bu yüzden her formülü dikkatle okuyun ve sıçrama noktalarında kontrol edin. Bazı kitaplar, çoğunlukla eski olanlar, $F(x) = \mathbb{P}(X < x)$ diye tanımlar. Onların $F$'si soldan süreklidir ve aralıklar için formülleri uçlarda değişir.

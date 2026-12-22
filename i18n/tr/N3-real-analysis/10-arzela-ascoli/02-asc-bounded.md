@@ -15,7 +15,7 @@ Bir $X$ kümesi üzerindeki gerçek fonksiyonlardan oluşan bir $\mathcal{F}$ ai
 ::: lean def:asc-pointwise-bounded
 :::
 
-$C(K)$'nin bir alt kümesi, ancak ve ancak $C(K)$ normlu uzayının sınırlı bir kümesi ise düzgün sınırlıdır. Düzgün sınırlı bir aile noktasal sınırlıdır. Tersi $[0, 1]$ üzerinde bile geçersizdir.
+$C(K)$'nin bir alt kümesi, ancak ve ancak $C(K)$ normlu uzayının sınırlı bir kümesi ise düzgün sınırlıdır. Düzgün sınırlı bir aile noktasal sınırlıdır. Karşıtı $[0, 1]$ üzerinde bile geçersizdir.
 
 ::: example ex:asc-pointwise-not-uniform (Düzgün sınırı olmayan noktasal sınırlar)
 $n \ge 1$ için $f_n$, $[0, 1]$ üzerinde $(\tfrac1{2n}, \tfrac1n)$ dışında $0$ olan ve orta noktası $\tfrac{3}{4n}$'de $n$ değerini alan çadır fonksiyonu olsun. $x = 0$ noktasında bütün değerler $0$'dır. $x > 0$ için yalnızca $\tfrac{1}{2n} < x$ ve $x < \tfrac1n$ koşullarını sağlayan $n$ değerleri $0$'dan farklı bir değer verir ve bu tür $n$ sayıları en çok sonlu tanedir. Demek ki aile noktasal sınırlıdır. Ama $\lVert f_n \rVert_\infty = n$ olduğundan aile düzgün sınırlı değildir. Aile $0$'da eş sürekli de değildir: her $\delta > 0$ ve her $n > 1/\delta$ için $\tfrac{3}{4n}$ noktasının $0$'a uzaklığı $\delta$'dan küçüktür ve $f_n$ bu iki nokta arasında $n \ge 1$ kadar değişir.

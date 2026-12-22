@@ -38,7 +38,7 @@ $$ U(n) = \{ [a] \in \mathbb{Z}/n : \gcd(a, n) = 1 \} $$
 kümesidir ve çarpımı $[a][b] = [ab]$ ile verilir. Elemanlarına $n$ modülündeki [tersinir eleman]{.idx}lar denir.
 :::
 
-$\gcd(a, n) = 1$ koşulu, sınıfın $a$ temsilcisine bağlı değildir. Gerçekten, $a' = a + kn$ ise $a'$ ile $n$'nin bir ortak böleni $a$'yı da böler ve tersi de geçerlidir.
+$\gcd(a, n) = 1$ koşulu, sınıfın $a$ temsilcisine bağlı değildir. Gerçekten, $a' = a + kn$ ise $a'$ ile $n$'nin bir ortak böleni $a$'yı da böler ve karşıtı da geçerlidir.
 
 ::: proposition prop:grp-units-group (Tersinir elemanlar bir grup oluşturur)
 $n \geq 2$ için $U(n)$, mertebesi $\varphi(n)$ olan bir değişmeli gruptur. Burada $\varphi$ Euler fonksiyonudur.

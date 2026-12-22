@@ -114,7 +114,7 @@ $c_i$ katsayıları $E$ içinde olmak üzere $m_{\alpha, E} = x^n + c_{n-1}x^{n-
 $\alpha = \sqrt{1 + \sqrt 2}$ olsun. $\alpha$, $E = \mathbb{Q}(\sqrt 2)$ üzerinde $x^2 - (1 + \sqrt 2)$ polinomunun köküdür ve $E$ cismi $\mathbb{Q}$ üzerinde cebirseldir. Bu yüzden $\alpha$, $\mathbb{Q}$ üzerinde cebirseldir ve ispat derecesini $2 \cdot 2 = 4$ ile sınırlar. Burada polinomu bulmak kolaydır: $\alpha^2 - 1 = \sqrt 2$ eşitliği $(\alpha^2 - 1)^2 = 2$ verir, yani $\alpha$ sayısı $x^4 - 2x^2 - 1$ polinomunun köküdür.
 :::
 
-Böylece tam sayılar, dört işlem ve her dereceden köklerle yazabildiğimiz sayıların hepsi cebirseldir. Bölüm 9, bunun tersinin doğru olmadığını gösterir: $x^5 - 4x + 2$ polinomunun kökleri cebirseldir ve hiçbiri bu biçimde yazılamaz.
+Böylece tam sayılar, dört işlem ve her dereceden köklerle yazabildiğimiz sayıların hepsi cebirseldir. Bölüm 9, bunun karşıtının doğru olmadığını gösterir: $x^5 - 4x + 2$ polinomunun kökleri cebirseldir ve hiçbiri bu biçimde yazılamaz.
 
 ::: check chk:fext-finite-algebraic
 1. $\sqrt 3 + \sqrt[4]{5}$ sayısının $\mathbb{Q}$ üzerindeki derecesini polinom hesaplamadan sınırlayın.
