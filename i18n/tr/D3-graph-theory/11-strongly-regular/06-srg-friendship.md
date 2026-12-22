@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi girişteki partiye dönüyoruz. En az iki köşesi olan ve birbirinden farklı her iki köşesinin tek bir ortak komşusu bulunan bir çizgeye **dostluk çizgesi** (friendship graph) denir.
+Şimdi girişteki partiye dönüyoruz. En az iki köşesi olan ve birbirinden farklı herhangi iki köşesinin tek bir ortak komşusu bulunan bir çizgeye **dostluk çizgesi** (friendship graph) denir.
 
 ::: definition def:srg-windmill (Yel değirmeni çizgesi)
 $m \ge 1$ için, tek bir ortak köşesi (merkezi) olan ve başka ortak köşesi bulunmayan $m$ üçgenden oluşan çizgeye $m$ kanatlı **yel değirmeni çizgesi** (windmill graph) denir. Bu çizgenin $2m + 1$ köşesi vardır.
@@ -42,13 +42,13 @@ $G$ sonlu bir dostluk çizgesi olsun. O zaman:
 :::
 
 ::: figure fig:srg-friendship-proof {fig=d3-srg-friendship-proof width=0.6}
-@prop:srg-friendship-regular önermesinin ispatındaki $\phi$ dönüşümü. $u$ ve $v$ köşeleri komşu değildir. $u$'nun her $x$ komşusu, $x$ ile $v$'nin ortak komşusu olan $\phi(x)$ köşesine gider; bu köşe altında çizilmiştir. Aynı görüntüye sahip $u$'nun iki komşusu, $u$ ile birlikte bir 4-döngü oluştururdu.
+@prop:srg-friendship-regular önermesinin ispatındaki $\phi$ dönüşümü. $u$ ve $v$ köşeleri komşu değildir. $u$'nun her $x$ komşusu, $x$ ile $v$'nin ortak komşusu olan $\phi(x)$ köşesine gider; bu köşe $x$'in altında çizilmiştir. $u$'nun aynı görüntüye sahip iki komşusu, $u$ ile birlikte bir 4-döngü oluştururdu.
 :::
 
 ::: proof (@thm:srg-friendship teoreminin ispatı)
 Önce bir $w$ köşesinin diğer bütün köşelere komşu olduğunu varsayalım. $x \ne w$ olsun. $x$ ile $w$'nin tek bir ortak komşusu vardır ve $w$ dışındaki her köşe $w$'nin komşusudur. Yani $x$'in $w$ dışında tek bir komşusu vardır. Böylece $G - w$ çizgesi bir mükemmel eşlemedir ve $G$, merkezi $w$ olan bir yel değirmenidir.
 
-Şimdi hiçbir köşenin diğer bütün köşelere komşu olmadığını varsayalım. @prop:srg-friendship-regular gereğince $G$, bir $k$ için $k$-düzenlidir. $G$ tam çizge değildir, çünkü $n \ge 3$ için $K_n$'nin diğer bütün köşelere komşu bir köşesi vardır ve $K_2$ bir dostluk çizgesi değildir. Her iki köşenin bir ortak komşusu olduğundan $G$, $(n, k, 1, 1)$ parametreleriyle güçlü düzenli çizgedir ve bağlantılıdır. @eq:srg-relation, $k(k - 2) = n - k - 1$ verir, yani $n = k^2 - k + 1$ olur. $k \le 2$ için bu, $n \le 3$ verir. En çok 3 köşesi olan tek dostluk çizgesi $K_3$'tür ve onun diğer bütün köşelere komşu bir köşesi vardır. Demek ki $k \ge 3$ olur.
+Şimdi hiçbir köşenin diğer bütün köşelere komşu olmadığını varsayalım. @prop:srg-friendship-regular gereğince $G$, bir $k$ için $k$-düzenlidir. $G$ tam çizge değildir, çünkü $n \ge 3$ için $K_n$'nin diğer bütün köşelere komşu bir köşesi vardır ve $K_2$ bir dostluk çizgesi değildir. Herhangi iki köşenin tek bir ortak komşusu olduğundan $G$, $(n, k, 1, 1)$ parametreleriyle güçlü düzenli çizgedir ve bağlantılıdır. @eq:srg-relation, $k(k - 2) = n - k - 1$ verir, yani $n = k^2 - k + 1$ olur. $k \le 2$ için bu, $n \le 3$ verir. En çok 3 köşesi olan tek dostluk çizgesi $K_3$'tür ve onun diğer bütün köşelere komşu bir köşesi vardır. Demek ki $k \ge 3$ olur.
 
 Burada $a - c = 0$ ve $\Delta = 4(k - 1)$'dir. Parametreler, $a = c - 1$ olan konferans çizgelerinin parametreleri değildir. Bu yüzden @thm:srg-integrality gereğince $m = \sqrt{k - 1}$ bir tam sayıdır ve $r = m$, $s = -m$ olur. @eq:srg-multiplicities gereğince $g - f = 2k/(2m) = (m^2 + 1)/m$ bulunur. Bu bir tam sayıdır, dolayısıyla $m$, $m^2 + 1$'i böler ve bu yüzden 1'i de böler. Böylece $m = 1$ ve $k = 2$ olur, bu da $k \ge 3$ ile çelişir. Demek ki bu durum gerçekleşmez.
 :::

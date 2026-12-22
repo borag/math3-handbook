@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dig-de-bruijn
-1. Her konumdan başlayıp sonun etrafından okunan sekiz kelime $000$, $001$, $010$, $101$, $011$, $111$, $110$ ve $100$'dür. Bunlar uzunluğu 3 olan bütün ikili kelimelerdir.
+1. Her konumdan başlayıp sonu dolanarak okunan sekiz kelime $000$, $001$, $010$, $101$, $011$, $111$, $110$ ve $100$'dür. Bunlar uzunluğu 3 olan bütün ikili kelimelerdir.
 2. $3^1 = 3$ köşesi ve $3^2 = 9$ yayı vardır; üçü ilmektir.
 3. Evet. 1 köşesinin giriş ve çıkış derecesi 2'dir, diğerlerinin 1 ve 1'dir ve altta yatan çizge bağlantılıdır. Bir Euler devresi $1 \to 2 \to 3 \to 1 \to 4 \to 1$'dir.
 :::
@@ -79,7 +79,7 @@ Geçişli turnuvalar $(0, 1, 2, 3)$ verir; $4! = 24$ sıranın her biri için bi
 ::: solution exr:dig-de-bruijn-3-2
 Köşeler $0, 1, 2$ harfleridir ve her $a$ ile $b$ için $a \to b$ bir yaydır; $a = b$ olduğunda ilmektir. 0'dan başlayan bir Euler devresi şudur:
 $$ 0 \to 0 \to 1 \to 0 \to 2 \to 1 \to 1 \to 2 \to 2 \to 0 , $$
-ve son harfleri $0\,1\,0\,2\,1\,1\,2\,2\,0$ dizisini verir. Sonun etrafından okunan dokuz kelimesi $01, 10, 02, 21, 11, 12, 22, 20, 00$'dır. `DeBruijn(3, 2)` bu diziyi döndürür.
+ve son harfleri $0\,1\,0\,2\,1\,1\,2\,2\,0$ dizisini verir. Sonu dolanarak okunan dokuz kelimesi $01, 10, 02, 21, 11, 12, 22, 20, 00$'dır. `DeBruijn(3, 2)` bu diziyi döndürür.
 :::
 
 ::: solution exr:dig-three-kings
@@ -103,7 +103,7 @@ Tersine, bir $k < n$ için $s_1 + \dots + s_k = \binom{k}{2}$ olsun ve $X$, puan
 :::
 
 ::: solution exr:dig-richardson-strong
-$W_1$ ve $W_2$, uzunluklarının pariteleri farklı olan $r$'den $v$'ye iki yürüyüş olsun ve $P$, $v$'den $r$'ye bir yürüyüş olsun. O zaman $W_1 P$ ve $W_2 P$ kapalı yürüyüşlerdir ve birinin uzunluğu tektir. Tek uzunluklu bir kapalı yürüyüş tek uzunluklu bir yönlü döngü içerir: içinde bir köşe tekrarlanıyorsa, yürüyüş iki daha kısa kapalı yürüyüşe ayrılır ve bunlardan biri tektir. Bu, varsayımla çelişir.
+$W_1$ ve $W_2$, $r$'den $v$'ye giden, uzunluklarının pariteleri farklı olan iki yürüyüş olsun ve $P$, $v$'den $r$'ye bir yürüyüş olsun. O zaman $W_1 P$ ve $W_2 P$ kapalı yürüyüşlerdir ve birinin uzunluğu tek sayıdır. Uzunluğu tek sayı olan bir kapalı yürüyüş, uzunluğu tek sayı olan bir yönlü döngü içerir: içinde bir köşe tekrarlanıyorsa, yürüyüş iki daha kısa kapalı yürüyüşe ayrılır ve bunlardan birinin uzunluğu tek sayıdır. Bu, varsayımla çelişir.
 
 Demek ki her $v$ köşesinin $r$'den $v$'ye giden her yürüyüşün paritesi olan bir $p(v)$ paritesi vardır ve her $vw$ yayı için $p(w) \ne p(v)$. $K$, $p(v) = 0$ olan köşelerin kümesi olsun; bunlar $r$'den çift uzaklıktaki köşelerdir. Hiçbir yayın iki ucu da $K$'de değildir, bu yüzden $K$ bağımsızdır. $D$'nin tek bir köşesi varsa $K = \{r\}$ olur. Aksi hâlde $D$ güçlü olduğu için her $v \notin K$ köşesinden çıkan bir $vw$ yayı vardır ve $p(w) = 0$, yani $w \in K$. Demek ki $K$ bir çekirdektir.
 :::
@@ -117,7 +117,7 @@ Robbins, bir kentin bütün sokaklarının, her yerden başka her yere hâlâ gi
 :::
 
 ::: solution exr:dig-landau-paper
-Landau, tavukların gaga sırası gibi bir hayvan topluluğunun üyeleri arasındaki baskınlık bağıntılarını inceledi ve hangi galibiyet sayısı listelerinin ortaya çıkabileceğini sordu. Puan teoremi ispatı buradakinden daha uzundur. Sonradan birçok kısa ispat geldi ve Hall teoremiyle ispat bunlardan biridir. Bu ispat soruyu oyunların galibiyetlerle eşlenmesine dönüştürür.
+Landau, tavukların gagalama sırası gibi bir hayvan topluluğunun üyeleri arasındaki baskınlık bağıntılarını inceledi ve hangi galibiyet sayısı listelerinin ortaya çıkabileceğini sordu. Landau'nun puan teoremi için verdiği ispat buradakinden daha uzundur. Sonradan birçok kısa ispat geldi ve Hall teoremiyle ispat bunlardan biridir. Bu ispat soruyu oyunların galibiyetlerle eşlenmesine dönüştürür.
 :::
 
 ::: solution exr:dig-semi-kernel-paper

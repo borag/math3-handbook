@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:lcol-voigt
 1. $w = 1$, $x_1 = a$, $x_2 = 3$, $x_3 = b$, $y_1 = 5$, $y_2 = 6$ ve $y_3 = 2$ alın. $x_1$ köşesi, rengi şimdi $b$ olan $u$'ya komşudur, bu yüzden $a$'yı alabilir. Aynı şekilde $x_3$, $b$'yi alabilir.
 2. Ayrıt olmasaydı $u$ ve $v$ aynı rengi alabilirdi. Böyle bir ikili için hiçbir düzenek yapılmaz ve o zaman her düzeneğin bir boyaması olur.
-3. 4-döngüsünü döngü boyunca yönlendirin. Her köşenin çıkış derecesi 1'dir. Euler alt çizgeler boş küme ve döngünün tamamıdır, ikisi de çifttir ve tek olan yoktur. Bu yüzden büyüklüğü 2 olan listeler yeterlidir.
+3. 4-döngüsünü döngü boyunca yönlendirin. Her köşenin çıkış derecesi 1'dir. Euler alt çizgeleri boş küme ve döngünün tamamıdır, ikisi de çifttir ve tek olan yoktur. Bu yüzden büyüklüğü 2 olan listeler yeterlidir.
 :::
 
 ::: answer chk:lcol-galvin
@@ -72,7 +72,7 @@ Bir ağacın her alt çizgesi bir ormandır ve ayrıtı olan bir ormanın derece
 
 ::: solution exr:lcol-planar-bipartite
 1. İki parçalı çizgenin bir tarafında $G$'nin ayrıtları, öbür tarafında $(v, 1), (v, 2)$ yerleri vardır ve bir $e$ ayrıtı, iki ucunun dört yerine bağlanır. Bir $S$ ayrıt kümesinin komşuları, uçlarının $2|V(S)|$ yeridir ve varsayımdan $2|V(S)| \ge |S|$ olur. Bu yüzden @thm:hall ile her ayrıtı örten bir eşleme vardır. Her ayrıtı, yerini aldığı uçtan uzağa doğru yönlendirin. Her köşenin iki yeri vardır, bu yüzden çıkış derecesi en çok 2'dir.
-2. $F$ boş olmayan bir Euler alt çizge olsun. Bir köşeden başlayıp $F$'nin yaylarını, bir köşe tekrarlanana kadar izleyin. Bu, $F$ içinde yönlü bir döngü verir. Yaylarını çıkarmak her köşedeki dengeyi korur, bu yüzden $F$, ortak yayı olmayan yönlü döngülerin birleşimidir. Her biri iki parçalı çizgenin bir döngüsüdür, bu yüzden uzunluğu çifttir ve $|F|$ çifttir.
+2. $F$ boş olmayan bir Euler alt çizgesi olsun. Bir köşeden başlayıp $F$'nin yaylarını, bir köşe tekrarlanana kadar izleyin. Bu, $F$ içinde yönlü bir döngü verir. Yaylarını çıkarmak her köşedeki dengeyi korur, bu yüzden $F$, ortak yayı olmayan yönlü döngülerin birleşimidir. Her biri iki parçalı çizgenin bir döngüsüdür, bu yüzden uzunluğu çifttir ve $|F|$ çifttir.
 :::
 
 ::: solution exr:lcol-acyclic-kernel
@@ -82,7 +82,7 @@ Bir ağacın her alt çizgesi bir ormandır ve ayrıtı olan bir ormanın derece
 :::
 
 ::: solution exr:lcol-even-cycle-kernel
-Yaylar $v_i \to v_{i+1}$ olsun, indisler $2n$ modülünde alınsın. Köşelerin öz bir alt kümesi üzerindeki üretilmiş alt çizge, yönlü yolların birleşimidir, bu yüzden @exr:lcol-acyclic-kernel ile bir çekirdeği vardır. Döngünün tamamının çekirdeği $\{v_2, v_4, \dots, v_{2n}\}$'dir: bu köşelerden hiçbir ikisini bir yay birleştirmez ve her $v_{2i-1}$'in $v_{2i}$'ye yayı vardır. Bütün çıkış dereceleri 1'dir, bu yüzden büyüklüğü 2 olan listeler yeterlidir. Tek uzunlukta bir döngü için, bütün çıkış dereceleri en çok 1 olan bir yönlendirmede her köşeden bir yay çıkar, çünkü yay ve köşe sayıları eşittir. Yani yönlendirme döngüsel yönlendirmedir ve @exr:lcol-kernel-small alıştırmasındaki argümanla çekirdeği yoktur.
+Yaylar $v_i \to v_{i+1}$ olsun, indisler $2n$ modülünde alınsın. Köşelerin öz bir alt kümesi üzerindeki üretilmiş alt çizge, yönlü yolların birleşimidir, bu yüzden @exr:lcol-acyclic-kernel ile bir çekirdeği vardır. Döngünün tamamının çekirdeği $\{v_2, v_4, \dots, v_{2n}\}$'dir: bu köşelerden hiçbir ikisini bir yay birleştirmez ve her $v_{2i-1}$'in $v_{2i}$'ye yayı vardır. Bütün çıkış dereceleri 1'dir, bu yüzden büyüklüğü 2 olan listeler yeterlidir. Tek uzunlukta bir döngü için, bütün çıkış dereceleri en çok 1 olan bir yönlendirmede her köşeden tam olarak bir yay çıkar, çünkü yay ve köşe sayıları eşittir. Yani yönlendirme döngüsel yönlendirmedir ve @exr:lcol-kernel-small alıştırmasındaki argümanla çekirdeği yoktur.
 :::
 
 ::: solution exr:lcol-precolor
@@ -106,5 +106,5 @@ Makale @lem:lcol-stable-kernel ve @thm:lcol-kernel-coloring sonuçlarını izler
 :::
 
 ::: solution exr:lcol-alon-tarsi-paper
-Derecesi $d_1 + \dots + d_n$ olan bir polinomda $x_1^{d_1} \cdots x_n^{d_n}$'nin katsayısı sıfır değilse, $|S_i| > d_i$ olduğunda polinom $S_1 \times \dots \times S_n$ üzerinde sıfır değildir. Yaylar üzerinden $\prod (x_u - x_v)$ için bu katsayı, işaret farkıyla, çift Euler alt çizgelerin sayısı eksi tek olanların sayısıdır.
+Derecesi $d_1 + \dots + d_n$ olan bir polinomda $x_1^{d_1} \cdots x_n^{d_n}$'nin katsayısı sıfır değilse, $|S_i| > d_i$ olduğunda polinom $S_1 \times \dots \times S_n$ üzerinde sıfır değildir. Yaylar üzerinden $\prod (x_u - x_v)$ için bu katsayı, işaret farkıyla, çift Euler alt çizgelerinin sayısı eksi tek olanların sayısıdır.
 :::

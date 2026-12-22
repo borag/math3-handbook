@@ -41,7 +41,7 @@ Uzunluğu çift olan her döngü 2-seçilebilirdir.
 :::
 
 ::: proof
-Döngü $v_1 v_2 \dots v_{2n}$ olsun ve $L$ her köşeye 2 boyutlu bir liste versin. Bütün listeler eşitse, örneğin $\{\alpha, \beta\}$ ise, indisi tek olan köşelere $\alpha$'yı, diğerlerine $\beta$'yı verin. Uzunluk çift olduğu için bu boyama uygundur.
+Döngü $v_1 v_2 \dots v_{2n}$ olsun ve $L$ her köşeye 2 boyutlu bir liste versin. Bütün listeler eşitse, örneğin $\{\alpha, \beta\}$ ise, indisi tek sayı olan köşelere $\alpha$'yı, diğerlerine $\beta$'yı verin. Uzunluk çift olduğu için bu boyama uygundur.
 
 Aksi hâlde ardışık iki köşenin listeleri farklıdır. Döngüyü $L(v_1) \ne L(v_{2n})$ olacak şekilde numaralandırın. İki liste de 2 boyutludur, bu yüzden $L(v_1)$ içinde $L(v_{2n})$ içinde olmayan bir $\alpha$ rengi vardır. $v_1$'e $\alpha$ rengini verin. Sonra $v_2, v_3, \dots, v_{2n}$ köşelerini bu sırayla boyayın. $i \le 2n - 1$ olan her $v_i$'nin boyanmış tek bir komşusu vardır, $v_{i-1}$, bu yüzden iki renginden biri boştur. Son köşe $v_{2n}$'in boyanmış iki komşusu vardır, $v_{2n-1}$ ve $v_1$. Ama $c(v_1) = \alpha$ rengi $L(v_{2n})$ içinde değildir, bu yüzden yalnızca $v_{2n-1}$ bir rengi engeller ve $v_{2n}$ diğer rengi alır.
 :::

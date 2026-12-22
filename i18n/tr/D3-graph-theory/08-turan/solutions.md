@@ -51,7 +51,7 @@ $n = 1, \dots, 8$ için: $t_2(n) = 0, 1, 2, 4, 6, 9, 12, 16$; $t_3(n) = 0, 1, 3,
 :::
 
 ::: solution exr:tur-saturated
-$n \ge r$ olduğundan ve parça boyutları en çok 1 farklı olduğundan her parça boş değildir. Yeni ayrıt, bir parçadaki $u$ ile $v$'yi birleştirsin. Öbür $r - 1$ parçanın her birinden bir köşe alın. $u$ ve $v$ ile birlikte bir $K_{r+1}$ oluştururlar.
+$n \ge r$ olduğundan ve parça boyutları en çok 1 farklı olduğundan hiçbir parça boş değildir. Yeni ayrıt, bir parçadaki $u$ ile $v$'yi birleştirsin. Öbür $r - 1$ parçanın her birinden bir köşe alın. $u$ ve $v$ ile birlikte bir $K_{r+1}$ oluştururlar.
 :::
 
 ::: solution exr:tur-path-caro-wei
@@ -71,13 +71,13 @@ $e(G) \le n^2/4$ içindeki eşitlik, @eq:tur-cs-degrees içinde de eşitliği zo
 :::
 
 ::: solution exr:tur-caro-wei-equality
-$K_{k_1}, \dots, K_{k_j}$ kliklerinin ayrık birleşimi için iki taraf da $j$'ye eşittir. Karşıt yön için $v$ en küçük dereceli köşe olsun, derecesi $d$ olsun ve $G' = G - N[v]$ alalım, burada $N[v] = N(v) \cup \{v\}$. $N[v]$'nin her köşesinin derecesi en az $d$'dir, yani sınıra en çok $\frac{1}{d+1}$ katar ve $d + 1$ köşe en çok 1 katar. $G'$ içindeki dereceler $G$ içindekilerden büyük değildir. Böylece tümevarımla şunu elde ederiz:
+$K_{k_1}, \dots, K_{k_j}$ kliklerinin ayrık birleşimi için iki taraf da $j$'ye eşittir. Karşıt yön için $v$ en küçük dereceli köşe olsun, derecesi $d$ olsun ve $G' = G - N[v]$ alalım, burada $N[v] = N(v) \cup \{v\}$. $N[v]$'nin her köşesinin derecesi en az $d$'dir, yani sınıra en çok $\frac{1}{d+1}$ katar ve bu $d + 1$ köşe birlikte en çok 1 katar. $G'$ içindeki dereceler $G$ içindekilerden büyük değildir. Böylece tümevarımla şunu elde ederiz:
 $$ \alpha(G) \ge 1 + \alpha(G') \ge 1 + \sum_{x \in G'} \frac{1}{\deg_{G'} x + 1} \ge \sum_{x \in G} \frac{1}{\deg_G x + 1} . $$
 Eşitlik varsa $N[v]$'nin her köşesinin derecesi $d$'dir ve $N(v)$'yi $G'$'ye bağlayan ayrıt yoktur. Demek ki $N[v]$, bütün derecelerin $|N[v]| - 1$ olduğu bir bileşendir, yani bir kliktir. Eşitlik $G'$ için de geçerlidir ve tümevarım ispatı tamamlar.
 :::
 
 ::: solution exr:tur-turan-unique
-$G$, $K_{r+1}$ içermesin, $t_r(n)$ ayrıtı olsun ve $n > r$ olsun. $A$'yı @thm:tur-turan ispatındaki gibi alın. Oradaki bütün eşitsizlikler eşitliktir. Yani $A$ dışındaki her köşe, $A$'nın tek bir köşesi dışındaki bütün köşelerine bağlıdır ve $e(G - A) = t_r(n - r)$'dir. $A = \{a_1, \dots, a_r\}$ olsun ve $Q_i$, $a_i$'ye bağlı olmayan dış köşelerin kümesi olsun. $Q_i$'nin iki köşesi komşu değildir, yoksa $A \setminus \{a_i\}$ ile birlikte bir $K_{r+1}$ oluştururlar. Yani $G - A$, parçaları $Q_i$ olan tam $r$ parçalı çizgenin bir alt çizgesidir. Bu çizgenin @prop:tur-edge-count gereğince en çok $t_r(n - r)$ ayrıtı vardır, bu yüzden $G - A$ ona eşittir ve $Q_i$'lerin boyutları en çok 1 farklıdır. Böylece $G$, parçaları $Q_i \cup \{a_i\}$ olan tam $r$ parçalı çizgedir ve $T_r(n)$'dir.
+$G$, $K_{r+1}$ içermesin, $t_r(n)$ ayrıtı olsun ve $n > r$ olsun. $A$'yı @thm:tur-turan ispatındaki gibi alın. Oradaki bütün eşitsizlikler eşitliktir. Yani $A$ dışındaki her köşe, $A$'nın tek bir köşesi dışındaki bütün köşelerine bağlıdır ve $e(G - A) = t_r(n - r)$'dir. $A = \{a_1, \dots, a_r\}$ olsun ve $Q_i$, $a_i$'ye bağlı olmayan dış köşelerin kümesi olsun. $Q_i$'nin herhangi iki köşesi komşu değildir, yoksa $A \setminus \{a_i\}$ ile birlikte bir $K_{r+1}$ oluştururlar. Yani $G - A$, parçaları $Q_i$ olan tam $r$ parçalı çizgenin bir alt çizgesidir. Bu çizgenin @prop:tur-edge-count gereğince en çok $t_r(n - r)$ ayrıtı vardır, bu yüzden $G - A$ ona eşittir ve $Q_i$'lerin boyutları en çok 1 farklıdır. Böylece $G$, parçaları $Q_i \cup \{a_i\}$ olan tam $r$ parçalı çizgedir ve $T_r(n)$'dir.
 :::
 
 ::: solution exr:tur-motzkin-straus
@@ -85,11 +85,11 @@ $f$, kapalı ve sınırlı $\Delta$ kümesinde süreklidir, yani bir maksimumu v
 :::
 
 ::: solution exr:tur-odd-girth
-@thm:tur-andrasfai ispatını, uzunluğu $\ell \ge 2k + 1 \ge 5$ olan en kısa tek uzunlukta döngü $C$ ile izleyin. Döngünün kirişi yoktur ve $C$ dışındaki her köşenin $C$ üzerinde aynı argümanla en çok iki komşusu vardır. Yani $\sum_{v \in C} \deg v \le 2n$. Ama toplam $\ell \cdot \frac{2n}{2k+1} \ge 2n$'den büyüktür. Parçaları $t$ boyutlu olan $C_{2k+1}$ çizgesinin şişirilmesinde en kısa tek uzunlukta döngünün uzunluğu $2k + 1$'dir ve her derece $2t = \frac{2n}{2k+1}$'dir.
+@thm:tur-andrasfai ispatını, uzunluğu $\ell \ge 2k + 1 \ge 5$ olan en kısa tek uzunlukta döngü $C$ ile izleyin. Döngünün kirişi yoktur ve $C$ dışındaki her köşenin $C$ üzerinde aynı argümanla en çok iki komşusu vardır. Yani $\sum_{v \in C} \deg v \le 2n$. Ama toplam $\ell \cdot \frac{2n}{2k+1} \ge 2n$'den büyüktür. $C_{2k+1}$ çizgesinin, parçaları $t$ boyutlu olan şişirilmesinde en kısa tek uzunlukta döngünün uzunluğu $2k + 1$'dir ve her derece $2t = \frac{2n}{2k+1}$'dir.
 :::
 
 ::: solution exr:tur-polarity
-$x \cdot z = 0$ olan $z$'ler 2 boyutlu bir alt uzay oluşturur, $p^2 - 1$ sıfırdan farklı vektörü vardır, yani $p + 1$ nokta oluşturur. $x$'in komşuları, $x$'in kendisi dışındaki bu noktalardır. Dolayısıyla $x$ mutlaksa $\deg x = p$, değilse $p + 1$'dir. $x_1^2 + x_2^2 + x_3^2 = 0$ denkleminin sıfırdan farklı $p^2 - 1$ çözümü vardır ve bunlar $p + 1$ nokta oluşturur. Yani $p + 1$ mutlak nokta vardır ve şu eşitlik geçerlidir:
+$x \cdot z = 0$ olan $z$'ler 2 boyutlu bir alt uzay oluşturur, sıfırdan farklı $p^2 - 1$ vektörü vardır, yani $p + 1$ nokta oluşturur. $x$'in komşuları, $x$'in kendisi dışındaki bu noktalardır. Dolayısıyla $x$ mutlaksa $\deg x = p$, değilse $p + 1$'dir. $x_1^2 + x_2^2 + x_3^2 = 0$ denkleminin sıfırdan farklı $p^2 - 1$ çözümü vardır ve bunlar $p + 1$ nokta oluşturur. Yani $p + 1$ mutlak nokta vardır ve şu eşitlik geçerlidir:
 $$ 2 e(\operatorname{ER}_p) = (p + 1)\, p + p^2 (p + 1) = p (p + 1)^2 . $$
 :::
 
@@ -102,7 +102,7 @@ Makale, boyutu $n$'nin yinelenen logaritması gibi büyüyen parçalar bulur. $r
 :::
 
 ::: solution exr:tur-andrasfai-paper
-Teorem, @rem:tur-andrasfai-general içindeki teoremdir. Keskin çizgeler, parçaları $a$ boyutlu olan $C_5$'in bir şişirilmesini, $3a$ boyutlu $r - 2$ parçalı bir Turán çizgesine birleştirir.
+Teorem, @rem:tur-andrasfai-general içindeki teoremdir. Keskin çizgeler, $C_5$'in, parçaları $a$ boyutlu olan bir şişirilmesini, her birinin boyutu $3a$ olan $r - 2$ parçalı bir Turán çizgesine bağlar.
 :::
 
 ::: solution exr:tur-motzkin-straus-paper
@@ -110,5 +110,5 @@ Makale Turán teoremini @sec:tur-more-proofs içindeki gibi türetir. Maksimuma,
 :::
 
 ::: solution exr:tur-kst-paper
-$K_{s,t}$ içermeyen, $n$ köşeli bir $G$ çizgesinin komşuluk matrisinde 1'lerden oluşan $s \times t$ bir blok yoktur. Köşegen 0 olduğundan böyle bir bloğun satır ve sütun kümeleri ayrık olurdu, yani bir $K_{s,t}$ verirdi. Matrisin $2e(G)$ tane 1'i vardır ve makalenin sütunlar üzerinden @thm:tur-kst sayımıyla ispatlanan sınırı teoremi verir.
+$K_{s,t}$ içermeyen, $n$ köşeli bir $G$ çizgesinin komşuluk matrisinde 1'lerden oluşan $s \times t$ boyutunda bir blok yoktur. Köşegen 0 olduğundan böyle bir bloğun satır ve sütun kümeleri ayrık olurdu, yani bir $K_{s,t}$ verirdi. Matrisin $2e(G)$ tane 1'i vardır ve makalenin sütunlar üzerinden @thm:tur-kst sayımıyla ispatlanan sınırı teoremi verir.
 :::

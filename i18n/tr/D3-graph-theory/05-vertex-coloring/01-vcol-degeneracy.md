@@ -75,7 +75,7 @@ $v$ seçildiği anda geriye kalan köşe kümesi, $\delta(H) = d_v$ olan bir $H$
 @fig:vcol-degeneracy küçük bir çizge için sırayı gösteriyor. Çizgenin en küçük derecesi 2 olan bir alt çizgesi, yani bir üçgen vardır ve en küçük derecesi 3 olan bir alt çizgesi yoktur. Yani çizge 2-dejeneredir ve bu sırayla yapılan açgözlü boyama üç renk kullanır.
 
 ::: figure fig:vcol-degeneracy {fig=d3-vcol-degeneracy width=1.0}
-Yedi köşeli 2-dejenere bir çizgenin en küçük en sonda sırası. (a) Her köşenin indeksi onun sıradaki yerini verir ve disklerdeki sayılar açgözlü renklerdir. (b) Köşeler sırayla dizilmiş, her ayrıt bir yay olarak çizilmiştir. Hiçbir köşenin solunda ikiden çok yay yoktur.
+Yedi köşeli 2-dejenere bir çizgenin en küçük en sonda sırası. (a) Her köşenin indisi onun sıradaki yerini verir ve disklerdeki sayılar açgözlü renklerdir. (b) Köşeler sırayla dizilmiş, her ayrıt bir yay olarak çizilmiştir. Hiçbir köşenin solunda ikiden çok yay yoktur.
 :::
 
 Bu sınır açgözlü sınırdan hiçbir zaman daha kötü değildir, çünkü $\delta(H) \le \Delta(G)$. Bir yıldız için sınır 2'dir ve bu kesin değerdir. Düzlemsel çizgeler 5-dejeneredir, çünkü her düzlemsel çizgenin derecesi en çok 5 olan bir köşesi vardır, dolayısıyla bunlar için $\chi \le 6$ olur. Bu, D1'in @prop:col-six-colors önermesidir.

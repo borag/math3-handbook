@@ -42,7 +42,7 @@ Petersen çizgesi Hamilton çizgesi olmaya yakındır. Herhangi bir köşesi ç�
 
 ## Grinberg formülü
 
-$G$, bir $C$ Hamilton döngüsü olan bir düzlem çizgesi olsun. Döngü kapalı bir eğridir ve $G$'nin yüzlerini $C$'nin içindeki ve dışındaki yüzler olarak ikiye ayırır. $f'_k$ ve $f''_k$, içerideki ve dışarıdaki uzunluğu $k$ olan yüzlerin sayıları olsun.
+$G$, bir $C$ Hamilton döngüsü olan bir düzlem çizgesi olsun. Döngü kapalı bir eğridir ve $G$'nin yüzlerini $C$'nin içindeki ve dışındaki yüzler olarak ikiye ayırır. Uzunluğu $k$ olan yüzlerin içerideki sayısı $f'_k$, dışarıdaki sayısı $f''_k$ olsun.
 
 ::: theorem thm:ham-grinberg (Grinberg)
 $C$, bir $G$ düzlem çizgesinin bir Hamilton döngüsü ise şu eşitlik sağlanır:

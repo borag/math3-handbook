@@ -15,7 +15,7 @@ $G$, yalıtılmış köşesi olmayan bir çizge olsun. $G$'nin **ayrıt örtüs�
 ::: lean def:gmat-edge-cover
 :::
 
-Yalnız köşesi olan bir çizgenin ayrıt örtüsü yoktur, bu yüzden tanım bu çizgeleri dışarıda bırakır. Bir ayrıt iki köşeyi örter, bu yüzden $\beta'(G) \ge n/2$ olur. Eşitlik ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sağlanır. $\alpha$, $\beta$, $\nu$ ve $\beta'$ sayıları iki çift oluşturur: biri köşeler için, biri ayrıtlar için.
+Yalıtılmış köşesi olan bir çizgenin ayrıt örtüsü yoktur, bu yüzden tanım bu çizgeleri dışarıda bırakır. Bir ayrıt iki köşeyi örter, bu yüzden $\beta'(G) \ge n/2$ olur. Eşitlik ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sağlanır. $\alpha$, $\beta$, $\nu$ ve $\beta'$ sayıları iki çift oluşturur: biri köşeler için, biri ayrıtlar için.
 
 ::: theorem thm:gmat-gallai-identities (Gallai özdeşlikleri)
 $n$ köşeli her $G$ çizgesi için şu eşitlik geçerlidir:
@@ -48,7 +48,7 @@ $G$ iki parçalı ise ve yalıtılmış köşesi yoksa $\alpha(G) = \beta'(G)$ o
 @thm:konig ile $\nu(G) = \beta(G)$ olur. @thm:gmat-gallai-identities ile $\alpha = n - \beta = n - \nu = \beta'$ bulunur.
 :::
 
-Sözle: yalıtılmış köşesi olmayan iki parçalı bir çizgede, ikişer ikişer komşu olmayan köşelerin en büyük kümesinin büyüklüğü, bütün köşelere değen ayrıtların en küçük kümesinin büyüklüğüne eşittir. Tek uzunluktaki $C_5$ döngüsü için iki sayı farklıdır: $\alpha(C_5) = 2$ ve $\beta'(C_5) = 3$. Genel durumda aradaki farkı eksiklik ölçer: @thm:gmat-tutte-berge ile $\beta'(G) = (n + \operatorname{def}(G))/2$ olur.
+Sözle: yalıtılmış köşesi olmayan iki parçalı bir çizgede, ikişer ikişer komşu olmayan köşelerin en büyük kümesinin büyüklüğü, bütün köşelere değen ayrıtların en küçük kümesinin büyüklüğüne eşittir. Uzunluğu tek sayı olan $C_5$ döngüsü için iki sayı farklıdır: $\alpha(C_5) = 2$ ve $\beta'(C_5) = 3$. Genel durumda aradaki farkı eksiklik ölçer: @thm:gmat-tutte-berge ile $\beta'(G) = (n + \operatorname{def}(G))/2$ olur.
 
 ::: check chk:gmat-gallai-identities
 1. 5 köşeli $P_5$ yol çizgesi için $\alpha$, $\beta$, $\nu$ ve $\beta'$ değerlerini bulun.

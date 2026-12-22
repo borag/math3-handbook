@@ -1,16 +1,16 @@
 ---
-title: Tek döngüler ve tek bileşenler
+title: Uzunluğu tek sayı olan döngüler ve tek bileşenler
 source: content/D3-graph-theory/02-general-matchings/01-gmat-odd-components.md
 source_hash: "b5e8336e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-D1'in eşlemeleri her çizgede vardır ama D1'in artırıcı yol araması iki parçalı bir çizge ister. Tek uzunlukta döngüler aramayı bozar, tek bileşenler ise mükemmel eşlemeleri engeller.
+D1'in eşlemeleri her çizgede vardır ama D1'in artırıcı yol araması iki parçalı bir çizge ister. Uzunluğu tek sayı olan döngüler aramayı bozar, köşe sayısı tek sayı olan bileşenler ise mükemmel eşlemeleri engeller.
 
 ## En büyük eşlemeler
 
-$G$ çizgesinin bir $M$ [[matching|eşleme]]sinin, ortak ucu olmayan ayrıtlardan oluşan bir küme olduğunu hatırlayın (@def:matching). Bir köşe, $M$'nin bir ayrıtının ucuysa $M$ tarafından örtülür, değilse serbesttir. En çok ayrıtı olan eşlemeye $G$'nin bir **en büyük eşleme** (maximum matching) denir. Bu sayıya **eşleme sayısı** (matching number) denir ve $\nu(G)$ ile gösterilir. En büyük eşleme tek olmak zorunda değildir ve kendisine hiçbir ayrıt eklenemeyen bir eşleme en büyük olmak zorunda değildir.
+$G$ çizgesinin bir $M$ [[matching|eşleme]]sinin, ortak ucu olmayan ayrıtlardan oluşan bir küme olduğunu hatırlayın (@def:matching). Bir köşe, $M$'nin bir ayrıtının ucuysa $M$ tarafından örtülür, değilse serbesttir. En çok ayrıtı olan eşlemeye $G$'nin bir **en büyük eşleme**si (maximum matching) denir. Bu eşlemenin ayrıt sayısına **eşleme sayısı** (matching number) denir ve $\nu(G)$ ile gösterilir. En büyük eşleme tek olmak zorunda değildir ve kendisine hiçbir ayrıt eklenemeyen bir eşleme en büyük olmak zorunda değildir.
 
 Berge teoremi (@thm:berge) her çizgede geçerlidir: bir $M$ eşlemesi ancak ve ancak $G$'de $M$ için bir [[augmenting-path|artırıcı yol]] yoksa en büyüktür. En büyük eşlemeyi bulmak için artırıcı yolları bulmak yeterlidir. İki parçalı bir çizgede @alg:bipartite-matching algoritmasının araması bunları bulur. Genel bir çizgede ise, @fig:gmat-odd-cycle içindeki resmin gösterdiği gibi, arama başarısız olabilir.
 
@@ -18,11 +18,11 @@ Berge teoremi (@thm:berge) her çizgede geçerlidir: bir $M$ eşlemesi ancak ve 
 D1'in araması; $r\,a\,b\,c\,d$ 5-döngüsü, ek $f$ köşesi ve $M = \{ab, cd\}$ üzerinde. Oklar aramanın sırasını gösterir. Arama $d$'ye en son ulaşır ve durur, oysa $r\,d\,c\,b\,a\,f$ bir artırıcı yoldur.
 :::
 
-@fig:gmat-odd-cycle, @pit:match-odd-cycles örneğini yineler. $r$'den başlayan arama her köşeyi bir kez ziyaret eder. $a$'ya $M$ dışındaki bir ayrıtla ulaşır, bu yüzden $a$'dan yalnızca $M$'nin $ab$ ayrıtı boyunca ayrılabilir. Artırıcı yol ise $a$'ya $M$'nin $ba$ ayrıtıyla ulaşır ve $af$ boyunca ayrılır. İki parçalı bir çizgede her köşe, $r$'den başlayan bütün alterne yollarda ya çift sırada ya da tek sırada yer alır. $r$'den geçen tek uzunlukta bir döngü, köşelerinin her birine iki tür sıra da verir. @sec:gmat-blossom, tek uzunlukta döngüleri daraltarak aramayı onarır.
+@fig:gmat-odd-cycle, @pit:match-odd-cycles örneğini yineler. $r$'den başlayan arama her köşeyi bir kez ziyaret eder. $a$'ya $M$ dışındaki bir ayrıtla ulaşır, bu yüzden $a$'dan yalnızca $M$'nin $ab$ ayrıtı boyunca ayrılabilir. Artırıcı yol ise $a$'ya $M$'nin $ba$ ayrıtıyla ulaşır ve $af$ boyunca ayrılır. İki parçalı bir çizgede her köşe, $r$'den başlayan bütün alterne yollarda ya hep çift sırada ya da hep tek sırada yer alır. $r$'den geçen, uzunluğu tek sayı olan bir döngü, köşelerinin her birine iki tür sıra da verir. @sec:gmat-blossom, uzunluğu tek sayı olan döngüleri daraltarak aramayı onarır.
 
 ## Tek bileşenler ve eksiklik
 
-$H$ çizgesinin tek sayıda köşesi olan bir [[connected-component|bileşen]]ine $H$'nin bir **tek bileşen** (odd component) denir. $\operatorname{odd}(H)$, $H$'nin tek bileşenlerinin sayısıdır. D1, mükemmel eşlemesi olan bir çizge için Tutte koşulunu @eq:match-tutte-condition ispatladı: $G - S$'nin her tek bileşeni, $S$ içindeki kendi eşine bir köşe gönderir. Aynı sayım her eşlemeyi sınırlar.
+$H$ çizgesinin tek sayıda köşesi olan bir [[connected-component|bileşen]]ine $H$'nin bir **tek bileşen**i (odd component) denir. $\operatorname{odd}(H)$, $H$'nin tek bileşenlerinin sayısıdır. D1, mükemmel eşlemesi olan bir çizge için Tutte koşulunu @eq:match-tutte-condition ispatladı: $G - S$'nin her tek bileşeni, $S$ içindeki kendi eşine bir köşe gönderir. Aynı sayım her eşlemeyi sınırlar.
 
 ::: definition def:gmat-deficiency (Eksiklik)
 $G$ çizgesinin bir $S$ köşe kümesi için $\operatorname{def}_G(S) = \operatorname{odd}(G - S) - \lvert S \rvert$ olsun. $G$'nin **eksiklik** (deficiency) değeri şudur:
@@ -43,9 +43,9 @@ $G$'nin $n$ köşesi olsun ve $S$ bir köşe kümesi olsun.
 :::
 
 ::: proof
-Köşe sayısı, $G - S$'nin $K$ bileşenleri üzerinden toplanarak $n = \lvert S \rvert + \sum_K \lvert K \rvert$ olur. 2'ye göre bu toplam $\operatorname{odd}(G - S)$'ye denktir ve $\lvert S \rvert \equiv -\lvert S \rvert$ olur. Bu, 1. maddeyi verir.
+Köşe sayısı, $G - S$'nin $K$ bileşenleri üzerinden toplanarak $n = \lvert S \rvert + \sum_K \lvert K \rvert$ olur. 2 modülünde bu toplam $\operatorname{odd}(G - S)$'ye denktir ve $\lvert S \rvert \equiv -\lvert S \rvert$ olur. Bu, 1. maddeyi verir.
 
-$M$ bir eşleme olsun. Bir $K$ tek bileşeni $K$ içindeki $M$ ayrıtlarıyla örtülürse $\lvert K \rvert$ çift olur. Bu yüzden her tek bileşenin ya serbest olan ya da $K$ dışındaki bir köşeyle eşleşen bir köşesi vardır. $G - S$'nin iki bileşenini birleştiren ayrıt olmadığından bu köşe $S$ içindedir. En çok $\lvert S \rvert$ tek bileşen $S$ içinde bir eş bulur, bu yüzden en az $\operatorname{odd}(G - S) - \lvert S \rvert$ tanesi serbest bir köşe içerir. Bir eşleme $2\lvert M \rvert$ köşeyi örter, bu yüzden her $S$ için $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ olur.
+$M$ bir eşleme olsun. Bir $K$ tek bileşeni $K$ içindeki $M$ ayrıtlarıyla örtülürse $\lvert K \rvert$ çift olur. Bu yüzden her tek bileşenin ya serbest olan ya da $K$ dışındaki bir köşeyle eşleşen bir köşesi vardır. $G - S$'nin iki bileşenini birleştiren ayrıt olmadığından $K$ dışındaki bu köşe $S$ içindedir. En çok $\lvert S \rvert$ tek bileşen $S$ içinde bir eş bulur, bu yüzden en az $\operatorname{odd}(G - S) - \lvert S \rvert$ tanesi serbest bir köşe içerir. Bir eşleme $2\lvert M \rvert$ köşeyi örter, bu yüzden her $S$ için $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ olur.
 :::
 
 ::: example

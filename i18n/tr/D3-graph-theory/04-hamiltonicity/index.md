@@ -19,7 +19,7 @@ D1'de Dirac teoremi ispatlandı: $n \ge 3$ köşeli bir çizgenin bütün derece
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - Ore, Chvátal ve Chvátal-Erdős koşullarıyla ve kapanışıyla bir çizgenin Hamilton çizgesi olduğunu ispatlamak;
-- Hamilton döngüleri hakkındaki bir önermeyi Hamilton yolları hakkındaki bir önermeye ve tersine çevirmek;
+- Hamilton döngüleri hakkındaki bir önermeyi Hamilton yolları hakkındaki bir önermeye, ikincisini de birincisine çevirmek;
 - bir çizgenin Hamilton döngüsü olmadığını dayanıklılıkla, iki parçalı bir sayımla, bir durum incelemesiyle ya da Grinberg formülüyle göstermek;
 - 20 köşeli bir çizgenin Hamilton döngüsünü $2^n n^2$ zamanda kesin olarak, büyük bir rastgele çizgenin Hamilton döngüsünü ise döndürmelerle bulmak.
 

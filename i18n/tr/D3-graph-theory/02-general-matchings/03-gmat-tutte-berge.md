@@ -30,7 +30,7 @@ $\operatorname{odd}(G - S) - \lvert S \rvert = \operatorname{def}(G)$ koşulunu 
 ::: lean def:gmat-barrier
 :::
 
-Bir çizgenin birçok engeli olabilir. $G$'nin mükemmel eşlemesi varsa boş küme bir engeldir. Tek uzunlukta bir döngü için de boş küme bir engeldir, çünkü geriye bir tek bileşen bırakır ve $\nu = (n - 1)/2$ olur. @fig:gmat-barrier üç köşeli bir engeli gösteriyor.
+Bir çizgenin birçok engeli olabilir. $G$'nin mükemmel eşlemesi varsa boş küme bir engeldir. Uzunluğu tek sayı olan bir döngü için de boş küme bir engeldir, çünkü geriye köşe sayısı tek olan bir bileşen bırakır ve $\nu = (n - 1)/2$ olur. @fig:gmat-barrier üç köşeli bir engeli gösteriyor.
 
 ::: figure fig:gmat-barrier {fig=d3-gmat-barrier width=0.75}
 İçi boş gösterilen $S = \{s_1, s_2, s_3\}$ kümesi bir engeldir. $G - S$ çizgesinin tek bileşenleri $u_1$, $u_2$, $u_3$, $abc$ ve $def$, çift bileşeni $gh$'dir. Bu yüzden $\operatorname{def}(G) = 5 - 3 = 2$ ve $\nu(G) = (14 - 2)/2 = 6$ olur.
@@ -38,7 +38,7 @@ Bir çizgenin birçok engeli olabilir. $G$'nin mükemmel eşlemesi varsa boş k�
 
 ::: corollary cor:gmat-barrier-maximum (Engeller ve en büyük eşlemeler)
 1. $M$, $G$'nin bir eşlemesi ve $S$, $2\lvert M \rvert = n - \operatorname{odd}(G - S) + \lvert S \rvert$ koşulunu sağlayan bir köşe kümesi olsun. O zaman $M$ bir en büyük eşlemedir ve $S$ bir engeldir.
-2. $S$ bir engel ve $M$ bir en büyük eşleme olsun. O zaman $M$, $S$'nin her köşesini $G - S$'nin bir tek bileşeninin bir köşesiyle eşler ve $S$'nin farklı köşeleri için farklı bileşenler kullanılır. $G - S$'nin her tek $K$ bileşeninde tek bir köşe, $K$'nin bir köşesiyle eşlenmemiştir. $G - S$'nin her çift bileşeni, kendi içindeki $M$ ayrıtlarıyla örtülür.
+2. $S$ bir engel ve $M$ bir en büyük eşleme olsun. O zaman $M$, $S$'nin her köşesini $G - S$'nin tek bileşenlerinden birinin bir köşesiyle eşler ve $S$'nin farklı köşeleri için farklı bileşenler kullanılır. $G - S$'nin köşe sayısı tek olan her $K$ bileşeninde, $K$'nin bir köşesiyle eşlenmemiş tam olarak bir köşe vardır. $G - S$'nin her çift bileşeni, kendi içindeki $M$ ayrıtlarıyla örtülür.
 :::
 
 ::: proof

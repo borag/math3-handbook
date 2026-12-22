@@ -19,15 +19,15 @@ $$ \deg(v)\, p_v = \sum_{w \in N(v)} p_w \qquad \text{şu iç köşelerin her bi
 Yani her iç köşe, komşularının ağırlık merkezinde durur. İki koordinat, matrisi aynı olan iki doğrusal denklem sistemi verir.
 
 ::: proposition prop:kur-barycentre-solution (Esnek yay denklemlerinin tek bir çözümü vardır)
-$G$ bağlantılı olsun. O zaman @eq:kur-barycentre denkleminin tek bir çözümü vardır. $G$ 3-bağlantılı ise her iç köşe çokgenin iç bölgesinde, sınırın dışında yer alır.
+$G$ bağlantılı olsun. O zaman @eq:kur-barycentre denkleminin tek bir çözümü vardır. $G$ 3-bağlantılı ise her iç köşe çokgenin iç bölgesindedir, sınırının üzerinde değildir.
 :::
 
 ::: proof
 $I$ iç köşelerin kümesi olsun ve $M$, $x$ koordinatları için sistemin $I$ ile indekslenen matrisi olsun. $(v, v)$ elemanı $\deg(v)$'dir. $(v, w)$ elemanı, $vw$ bir ayrıt ise $-1$, değilse $0$'dır. $\mathbf{x} \in \mathbb{R}^I$ için, @eq:gmx-laplacian-form içindeki gibi,
 $$ \mathbf{x}^{\mathsf T} M \mathbf{x} = \sum_{vw \in E(G[I])} (x_v - x_w)^2 + \sum_{v \in I} d_C(v)\, x_v^2 , $$
-olur. Burada $d_C(v)$, $v$'nin $C$ üzerindeki komşu sayısıdır. Bu değer 0 ise $\mathbf{x}$, $G[I]$'nin her $D$ bileşeninde sabittir ve $v$'nin $C$ üzerinde bir komşusu varsa $x_v = 0$'dır. $G$ bağlantılı olduğundan her $D$ böyle bir köşe içerir. Böylece $\mathbf{x} = 0$ olur, $M$ matrisi pozitif tanımlı ve tersinirdir ve sistemin tek bir çözümü vardır.
+olur. Burada $d_C(v)$, $v$'nin $C$ üzerindeki komşu sayısıdır. Bu ifade 0 ise $\mathbf{x}$, $G[I]$'nin her $D$ bileşeninde sabittir ve $v$'nin $C$ üzerinde bir komşusu varsa $x_v = 0$'dır. $G$ bağlantılı olduğundan her $D$ böyle bir köşe içerir. Böylece $\mathbf{x} = 0$ olur, $M$ matrisi pozitif tanımlı ve tersinirdir ve sistemin tek bir çözümü vardır.
 
-Şimdi $G$ 3-bağlantılı olsun ve $\ell$, düzlemde çokgen üzerindeki maksimumu $\mu$ olan doğrusal bir fonksiyon olsun. Hiçbir üç köşe bir doğru üzerinde olmadığından en çok iki köşe noktasında $\ell = \mu$ olur. Bir iç köşenin $\ell(p_v) \ge \mu$ sağladığını varsayalım ve $\nu \ge \mu$, bütün köşeler üzerinde $\ell(p_v)$'nin en büyük değeri olsun. $D$, $G[I]$'nin $\nu$ değerinde bir köşesi olan bir bileşeni olsun. $\nu$ değerindeki bir köşe komşularının ortalamasıdır, dolayısıyla bütün komşuları da $\nu$ değerindedir. Bu yüzden $D$'nin tamamı ve $D$'nin $C$ üzerindeki bütün komşuları $\nu$ değerindedir. Bu komşular çokgenin köşe noktalarıdır, bu yüzden $\nu = \mu$ olur ve $D$'nin $C$ üzerinde en çok iki komşusu vardır. Bu iki köşe $D$'yi $C$'nin diğer köşelerinden ayırır ve bu, 3-bağlantılılıkla çelişir. Demek ki her iç $v$ ve her $\ell$ için $\ell(p_v) < \mu$ olur. Bu da $p_v$'nin çokgenin iç bölgesinde, sınırın dışında olduğunu söyler.
+Şimdi $G$ 3-bağlantılı olsun ve $\ell$, düzlemde çokgen üzerindeki maksimumu $\mu$ olan doğrusal bir fonksiyon olsun. Hiçbir üç köşe bir doğru üzerinde olmadığından en çok iki köşe noktasında $\ell = \mu$ olur. Bir iç köşenin $\ell(p_v) \ge \mu$ sağladığını varsayalım ve $\nu \ge \mu$, bütün köşeler üzerinde $\ell(p_v)$'nin en büyük değeri olsun. $D$, $G[I]$'nin $\nu$ değerinde bir köşesi olan bir bileşeni olsun. $\nu$ değerindeki bir köşe komşularının ortalamasıdır, dolayısıyla bütün komşuları da $\nu$ değerindedir. Bu yüzden $D$'nin tamamı ve $D$'nin $C$ üzerindeki bütün komşuları $\nu$ değerindedir. Bu komşular çokgenin köşe noktalarıdır, bu yüzden $\nu = \mu$ olur ve $D$'nin $C$ üzerinde en çok iki komşusu vardır. Bu iki köşe $D$'yi $C$'nin diğer köşelerinden ayırır ve bu, 3-bağlantılılıkla çelişir. Demek ki her iç $v$ ve her $\ell$ için $\ell(p_v) < \mu$ olur. Bu da $p_v$'nin çokgenin iç bölgesinde olduğunu, sınırının üzerinde olmadığını söyler.
 :::
 
 Tutte teoreminin geri kalanı, her köşenin çevresindeki komşuların sırası üzerine daha uzun bir akıl yürütme ister. Biz teoremi yalnızca ifade ediyoruz.
@@ -42,7 +42,7 @@ $G$ 3-bağlantılı bir düzlemsel çizge olsun ve $C$, $G$'nin bir çiziminin b
 Girdi: 3-bağlantılı bir düzlemsel $G$ çizgesi ve $G$'nin bir çiziminin bir yüz döngüsü $c_1 \dots c_k$.
 
 1. $c_1, \dots, c_k$ köşelerini bu sırayla dışbükey bir çokgenin köşe noktalarına yerleştirin
-2. her diğer $v$ köşesi için, $p_v$'nin koordinatları üzerine @eq:kur-barycentre denkleminin iki denklemini yazın
+2. her diğer $v$ köşesi için, $p_v$'nin koordinatları için @eq:kur-barycentre denkleminin verdiği iki denklemi yazın
 3. iki doğrusal sistemi çözün
 4. her $vw$ ayrıtını $p_v$'den $p_w$'ye giden doğru parçası olarak çizin
 :::
@@ -107,7 +107,7 @@ I. Fáry bunu 1948'de doğrudan bir tümevarımla ispatladı [@fary1948]. Tutte'
 3-bağlantılı bir düzlemsel çizgenin bütün çizimlerinde yüzleri aynı döngüler sınırlar.
 :::
 
-Yani 3-bağlantılı bir düzlemsel çizgenin tek bir yüz kümesi ve tek bir duali vardır. 2-bağlantılı bir çizgenin birçok tane olabilir: bir 2-ayırımın bir tarafını ters çevirirseniz bazı yüzler değişir. Küpün her çiziminde 6 yüz vardır ve Tutte'nin yöntemi bunlardan herhangi birini dış yüz olarak kullanabilir.
+Yani 3-bağlantılı bir düzlemsel çizgenin tek bir yüz kümesi ve tek bir duali vardır. 2-bağlantılı bir çizgenin birçok yüz kümesi ve duali olabilir: bir 2-ayırımın bir tarafını ters çevirirseniz bazı yüzler değişir. Küpün her çiziminde 6 yüz vardır ve Tutte'nin yöntemi bunlardan herhangi birini dış yüz olarak kullanabilir.
 
 ::: check chk:kur-tutte
 1. $K_4$'ü, dış yüzü bir üçgen olacak şekilde @alg:kur-tutte-embedding ile çizin. Dördüncü köşe nerededir?

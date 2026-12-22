@@ -20,7 +20,7 @@ Bir $H$ çizgesinin her $uv$ ayrıtını $u$'dan $v$'ye giden bir yolla değişt
 Uzunluğu 1 olan bir yola izin verilir, bu yüzden $H$ kendisinin bir altbölüntüsüdür. Her yolu tek bir yay olarak okursak, $H$'nin bir altbölüntüsünün çizimi $H$'nin bir çizimidir. Bu yüzden düzlemsel olmayan bir topolojik minörü olan çizge düzlemsel değildir. $G$'nin bir [Kuratowski alt çizgesi]{.idx}, $K_5$'in ya da $K_{3,3}$'ün bir altbölüntüsü olan alt çizgesidir. @fig:kur-subdivision içindeki resim, Petersen çizgesinde böyle bir alt çizgeyi gösteriyor.
 
 ::: figure fig:kur-subdivision {fig=d3-kur-subdivision width=0.42}
-Petersen çizgesinin kalın çizilmiş bir Kuratowski alt çizgesi. $K_{3,3}$'ün bir parçasının dal köşeleri noktalar, öbür parçanın dal köşeleri karelerdir. Kalın yolların bir ya da iki ayrıtı vardır. İçi boş köşe ve ondan çıkan üç noktalı ayrıt kullanılmaz.
+Petersen çizgesinin kalın çizilmiş bir Kuratowski alt çizgesi. $K_{3,3}$'ün bir parçasının dal köşeleri noktalar, öbür parçanın dal köşeleri karelerdir. Kalın yolların bir ya da iki ayrıtı vardır. İçi boş köşe ve ondan çıkan, noktalı çizilmiş üç ayrıt kullanılmaz.
 :::
 
 $H$'nin bir altbölüntüsünde dal köşelerinin dereceleri $H$'dekilerle aynıdır, öbür köşelerin derecesi 2'dir. Petersen çizgesi kübiktir, bu yüzden dal köşelerinin derecesi 4 olması gereken $K_5$'in hiçbir altbölüntüsünü içermez.
@@ -36,10 +36,10 @@ $G$'nin, $H$'nin her $h$ köşesi için bir tane olmak üzere, şu iki özelliğ
 
 Her dal kümesinin içindeki bütün ayrıtları daraltın, öbür köşeleri silin ve $H$'nin gerek duymadığı ayrıtları silin. Sonuç $H$'dir. Tersine, bir silme ve daraltma dizisi (@def:kcon-contraction) bir minör verir ve bu minörün dal kümeleri birleşen köşelerin kümeleridir. Bir minörün minörü de bir minördür: dal kümelerinin birleşimini alın.
 
-$G$ içindeki bir $H$ altbölüntüsü, $H$'yi bir minör olarak verir. Bir dal kümesi için bir dal köşesini, ondan başlayan yolların iç köşeleriyle birlikte alın, ancak iç köşesi olan her yoldan bir iç köşeyi dışarıda bırakın. Böylece bir topolojik minör bir minördür. Karşıtı doğru değildir. @fig:kur-minor içindeki resimde Petersen çizgesinin beş parmaklığı daraltılarak $K_5$ elde edilir, ama Petersen çizgesinin $K_5$'in hiçbir altbölüntüsü yoktur.
+$G$ içindeki bir $H$ altbölüntüsü, $H$'yi bir minör olarak verir. Bir dal kümesi için bir dal köşesini, ondan başlayan yolların iç köşeleriyle birlikte alın, ancak iç köşesi olan her yoldan bir iç köşeyi dışarıda bırakın. Böylece bir topolojik minör bir minördür. Karşıtı doğru değildir. @fig:kur-minor içindeki resimde Petersen çizgesinin beş kolu daraltılarak $K_5$ elde edilir, ama Petersen çizgesinin $K_5$'in hiçbir altbölüntüsü yoktur.
 
 ::: figure fig:kur-minor {fig=d3-kur-minor width=0.42}
-Bir $K_5$ minörünün beş dal kümesiyle Petersen çizgesi, her küme için bir renk. Her dal kümesi, bir dış köşeyi bir iç köşeye bağlayan bir koldur. Her iki dal kümesi, dış döngünün ya da içteki beş köşeli yıldızın bir ayrıtıyla bağlanır.
+Bir $K_5$ minörünün beş dal kümesiyle Petersen çizgesi, her küme için bir renk. Her dal kümesi, bir dış köşeyi bir iç köşeye bağlayan bir koldur. Herhangi iki dal kümesi, dış döngünün ya da içteki beş köşeli yıldızın bir ayrıtıyla bağlanır.
 :::
 
 Bir çizge ailesi, kendi çizgelerinin her minörünü içeriyorsa bu aileye **minör-kapalı** (minor-closed) denir.

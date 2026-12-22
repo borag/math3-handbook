@@ -11,13 +11,13 @@ reviewed_by: ""
 ## Ayrık yollar
 
 ::: definition def:kcon-disjoint-paths (Ayrık yollar)
-Bir $x$ köşesinden bir $y$ köşesine giden yollar, hiçbir ikisi $x$ ve $y$ dışında ortak köşe paylaşmıyorsa bu yollara **iç ayrık yollar** (internally disjoint paths) denir. $A, B \subseteq V(G)$ kümeleri için bir [$A$-$B$ yolu]{.idx}, ilk köşesi $A$ içindeki tek köşesi ve son köşesi $B$ içindeki tek köşesi olan bir yoldur. Her $A$-$B$ yolunun $X$ içinde bir köşesi varsa, bir $X$ köşe kümesi [$A$'yı $B$'den ayırır]{.idx}.
+Bir $x$ köşesinden bir $y$ köşesine giden yolların herhangi ikisinin $x$ ve $y$ dışında ortak köşesi yoksa bu yollara **iç ayrık yollar** (internally disjoint paths) denir. $A, B \subseteq V(G)$ kümeleri için bir [$A$-$B$ yolu]{.idx}, ilk köşesi $A$ içindeki tek köşesi ve son köşesi $B$ içindeki tek köşesi olan bir yoldur. Her $A$-$B$ yolunun $X$ içinde bir köşesi varsa, bir $X$ köşe kümesi [$A$'yı $B$'den ayırır]{.idx}.
 :::
 
 ::: lean def:kcon-disjoint-paths
 :::
 
-$A \cap B$ içindeki tek bir köşe, uzunluğu 0 olan bir $A$-$B$ yoludur. $A$'dan $B$'ye giden bir yürüyüş bir $A$-$B$ yolu içerir: onu bir yola kısaltın, sonra $A$ içindeki son köşesinden $B$ içindeki sonraki köşeye kadar olan parçayı alın.
+$A \cap B$ kümesinin her köşesi, tek başına, uzunluğu 0 olan bir $A$-$B$ yoludur. $A$'dan $B$'ye giden bir yürüyüş bir $A$-$B$ yolu içerir: onu bir yola kısaltın, sonra $A$ içindeki son köşesinden $B$ içindeki sonraki köşeye kadar olan parçayı alın.
 
 $G$'nin $k$ tane ayrık $A$-$B$ yolu varsa, $A$'yı $B$'den ayıran bir kümenin bu yolların her birinde ayrı bir köşesi vardır, dolayısıyla kümenin en az $k$ köşesi vardır. @fig:kcon-menger, iki sayının da 3 olduğu bir durumu gösteriyor.
 
@@ -28,18 +28,18 @@ $s$'den $t$'ye giden üç iç ayrık yol ve $s$'yi $t$'den ayıran, içi boş k�
 ## Teorem
 
 ::: theorem thm:kcon-menger (Menger teoremi)
-1. Her $G$ çizgesi ve tüm $A, B \subseteq V(G)$ kümeleri için, $A$'yı $B$'den ayıran bir kümenin en küçük boyutu, ayrık $A$-$B$ yollarının en büyük sayısına eşittir.
-2. Komşu olmayan iki $x$ ve $y$ köşesi için, $x$'i $y$'den ayıran bir köşe kümesinin en küçük boyutu, $x$'ten $y$'ye giden iç ayrık yolların en büyük sayısına eşittir.
+1. Her $G$ çizgesi ve tüm $A, B \subseteq V(G)$ kümeleri için, $A$'yı $B$'den ayıran bir kümenin en küçük büyüklüğü, ayrık $A$-$B$ yollarının en büyük sayısına eşittir.
+2. Komşu olmayan iki $x$ ve $y$ köşesi için, $x$'i $y$'den ayıran bir köşe kümesinin en küçük büyüklüğü, $x$'ten $y$'ye giden iç ayrık yolların en büyük sayısına eşittir.
 :::
 
 1\. maddenin aşağıdaki ispatı Göring'e aittir [@goring2000]. Ayrıt sayısı üzerinden tümevarımı ve Kısım 4'teki daraltmayı kullanır. Bir $e = xy$ ayrıtı için, $A$ ne $x$'i ne de $y$'yi içeriyorsa $A' = A$ olsun, aksi hâlde $A'$, $A \setminus \{x, y\}$ kümesine $v_e$ eklenerek elde edilen küme olsun. $B'$ kümesini aynı biçimde tanımlayın.
 
 ::: proof
-$k$, $A$'yı $B$'den ayıran bir kümenin en küçük boyutu olsun. $G$'nin $k$ tane ayrık $A$-$B$ yolu olduğunu ayrıt sayısı üzerinden tümevarımla gösteririz. $G$'nin ayrıtı yoksa $A$-$B$ yolları $A \cap B$ içindeki tek köşelerdir. O zaman $A \cap B$ ayırır, yani $k = \lvert A \cap B \rvert$ olur ve bu köşeler $k$ tane ayrık yoldur.
+$k$, $A$'yı $B$'den ayıran bir kümenin en küçük büyüklüğü olsun. $G$'nin $k$ tane ayrık $A$-$B$ yolu olduğunu ayrıt sayısı üzerinden tümevarımla gösteririz. $G$'nin ayrıtı yoksa $A$-$B$ yolları $A \cap B$ kümesinin tek tek köşeleridir. O zaman $A \cap B$ ayırır, yani $k = \lvert A \cap B \rvert$ olur ve bu köşeler $k$ tane ayrık yoldur.
 
 $e = xy$ bir ayrıt olsun ve $G$'nin $k$ tane ayrık $A$-$B$ yolu olmadığını varsayalım. O zaman $G/e$ çizgesinin de $k$ tane ayrık $A'$-$B'$ yolu yoktur. Gerçekten, bunlardan en çok biri $v_e$'den geçer ve $G$'de, $A$-$B$ yolları içeren ayrık yürüyüşlere dönüşürler. Tümevarımla, $k$'den az köşeli bir $Y$ kümesi $G/e$ içinde $A'$'yı $B'$'den ayırır. $v_e \notin Y$ ise $Y$, $G$ içinde $A$'yı $B$'den ayırır, çünkü bir $A$-$B$ yolunun $G/e$ içindeki görüntüsü bir $A'$-$B'$ yolu içerir. Bu, $k$'nin seçimiyle çelişir. Demek ki $v_e \in Y$ olur ve $X = (Y \setminus \{v_e\}) \cup \{x, y\}$ kümesi $G$ içinde $A$'yı $B$'den ayırır; $\lvert X \rvert = \lvert Y \rvert + 1 \le k$ olur. Dolayısıyla $\lvert X \rvert = k$ olur.
 
-Şimdi $G - e$ çizgesini ele alalım. $S$, $G - e$ içinde $A$'yı $X$'ten ayırsın. $G$'nin bir $A$-$B$ yolu $P$, $X$ ile kesişir; $X$'in ilk köşesine kadar olan parçası $e$'yi kullanmaz, çünkü $e$'nin iki ucu da $X$ içindedir. Bu parça $G - e$'nin bir $A$-$X$ yoludur, dolayısıyla $S$ ile kesişir. Böylece $S$, $G$ içinde $A$'yı $B$'den ayırır ve $\lvert S \rvert \ge k$ olur. Tümevarımla $G - e$'nin $k$ tane ayrık $A$-$X$ yolu vardır ve aynı biçimde $k$ tane ayrık $X$-$B$ yolu vardır. $X$'in her köşesi birinci yollardan birini bitirir ve ikinci yollardan birini başlatır.
+Şimdi $G - e$ çizgesini ele alalım. $S$, $G - e$ içinde $A$'yı $X$'ten ayırsın. $G$'nin bir $A$-$B$ yolu $P$, $X$ ile kesişir; $X$ içindeki ilk köşesine kadar olan parçası $e$'yi kullanmaz, çünkü $e$'nin iki ucu da $X$ içindedir. Bu parça $G - e$'nin bir $A$-$X$ yoludur, dolayısıyla $S$ ile kesişir. Böylece $S$, $G$ içinde $A$'yı $B$'den ayırır ve $\lvert S \rvert \ge k$ olur. Tümevarımla $G - e$'nin $k$ tane ayrık $A$-$X$ yolu vardır ve aynı biçimde $k$ tane ayrık $X$-$B$ yolu vardır. $X$'in her köşesi birinci yollardan birini bitirir ve ikinci yollardan birini başlatır.
 
 Bir $A$-$X$ yolu $P$ ile bir $X$-$B$ yolu $Q$, $X$ dışında bir $u$ köşesini paylaşmaz. Aksi hâlde $P$'nin $u$'ya kadar olan kısmı, ardından $Q$'nun $u$'dan sonrası, $A$'dan $B$'ye giden ve $X$'e hiç uğramayan bir yürüyüş olurdu. Böylece $x \in X$ köşesinde biten $P$ yolu ile $x$'te başlayan $Q$ yolu yalnızca $x$'te buluşur ve birlikte $A$'dan $B$'ye giden bir yol oluştururlar. Bu biçimde oluşan $k$ yol ayrıktır ve her biri bir $A$-$B$ yolu içerir. Bu, varsayımımızla çelişir.
 
@@ -67,17 +67,17 @@ $S$ en çok $k - 2$ köşeli olsun ve $G - e - S$ bağlantısız olsun. $G - S$ 
 ::: theorem thm:kcon-whitney-k-connected (Whitney teoremi)
 $G$'nin en az iki köşesi olsun.
 
-1. $G$ ancak ve ancak her iki köşesi $k$ tane iç ayrık yolla birleştiriliyorsa $k$-bağlantılıdır.
-2. $G$ ancak ve ancak her iki köşesi $k$ tane ayrıt ayrık yolla birleştiriliyorsa $k$-ayrıt-bağlantılıdır.
+1. $G$ ancak ve ancak herhangi iki köşesi $k$ tane iç ayrık yolla birleştiriliyorsa $k$-bağlantılıdır.
+2. $G$ ancak ve ancak herhangi iki köşesi $k$ tane ayrıt ayrık yolla birleştiriliyorsa $k$-ayrıt-bağlantılıdır.
 :::
 
 ::: proof
-1. Her iki köşenin $k$ tane iç ayrık yolla birleştirildiğini varsayalım. O zaman $G$'nin en az $k + 1$ köşesi vardır, çünkü en çok bir yolun iç köşesi yoktur. $k$'den az köşeli bir $S$ kümesi, $S$ dışındaki iki köşe arasındaki $k$ yoldan birini kaçırır, dolayısıyla $G - S$ bağlantılıdır. Tersine, $G$ $k$-bağlantılı ve $x \ne y$ olsun. $x$ ve $y$ komşu değilse, onları ayıran her kümenin en az $k$ köşesi vardır ve @thm:kcon-menger $k$ yol verir. $xy$ bir ayrıt ise, @lem:kcon-delete-edge gereğince $G - xy$ çizgesi $(k - 1)$-bağlantılıdır, dolayısıyla ilk durum gereğince $x$'ten $y$'ye giden $k - 1$ iç ayrık yolu vardır. $xy$ ayrıtı $k$'inci yoldur.
-2. $k$'den az ayrıtlı bir küme, $k$ ayrıt ayrık yoldan birini kaçırır. Tersine, $G$ $k$-ayrıt-bağlantılı ise $k$'den az ayrıtlı hiçbir küme $x$'i $y$'ye yolsuz bırakmaz ve @thm:kcon-menger-edge $k$ tane ayrıt ayrık yol verir.
+1. Herhangi iki köşenin $k$ tane iç ayrık yolla birleştirildiğini varsayalım. O zaman $G$'nin en az $k + 1$ köşesi vardır, çünkü en çok bir yolun iç köşesi yoktur. $k$'den az köşeli bir $S$ kümesi, $S$ dışındaki iki köşe arasındaki $k$ yoldan en az biriyle kesişmez, dolayısıyla $G - S$ bağlantılıdır. Tersine, $G$ $k$-bağlantılı ve $x \ne y$ olsun. $x$ ve $y$ komşu değilse, onları ayıran her kümenin en az $k$ köşesi vardır ve @thm:kcon-menger $k$ yol verir. $xy$ bir ayrıt ise, @lem:kcon-delete-edge gereğince $G - xy$ çizgesi $(k - 1)$-bağlantılıdır, dolayısıyla ilk durum gereğince $x$'ten $y$'ye giden $k - 1$ iç ayrık yolu vardır. $xy$ ayrıtı $k$'inci yoldur.
+2. $k$'den az ayrıtlı bir küme, $k$ ayrıt ayrık yoldan en az birinin hiçbir ayrıtını içermez. Tersine, $G$ $k$-ayrıt-bağlantılı ise $k$'den az ayrıtlı hiçbir küme $x$'i $y$'ye yolsuz bırakmaz ve @thm:kcon-menger-edge $k$ tane ayrıt ayrık yol verir.
 :::
 
 ::: example
-[[petersen-graph|Petersen çizgesi]] 3-bağlantılıdır. Onu @fig:kcon-ears içindeki gibi numaralandırın: dış döngü $0, \dots, 4$, kollar $i\,(i+5)$ ve iç ayrıtlar $5\,7$, $7\,9$, $9\,6$, $6\,8$, $8\,5$. $i$ ve $5 + i$ üzerine uygulanan, 5 modülünde $i \mapsto i + 1$ ve $i \mapsto -i$ dönüşümleri gözetilmezse, komşu olmayan her köşe çifti $\{0, 2\}$, $\{5, 6\}$, $\{0, 6\}$ ve $\{0, 7\}$ çiftlerinden biridir. Her birini üç iç ayrık yol birleştirir: $0\,1\,2$, $0\,4\,3\,2$, $0\,5\,7\,2$; $5\,8\,6$, $5\,0\,1\,6$, $5\,7\,9\,6$; $0\,1\,6$, $0\,5\,8\,6$, $0\,4\,9\,6$; $0\,5\,7$, $0\,1\,2\,7$, $0\,4\,9\,7$. Dolayısıyla @thm:kcon-whitney-k-connected gereğince $\kappa = 3$ olur.
+[[petersen-graph|Petersen çizgesi]] 3-bağlantılıdır. Onu @fig:kcon-ears içindeki gibi numaralandırın: dış döngü $0, \dots, 4$, kollar $i\,(i+5)$ ve iç ayrıtlar $5\,7$, $7\,9$, $9\,6$, $6\,8$, $8\,5$. $i$ ve $5 + i$ üzerine uygulanan, 5 modülünde $i \mapsto i + 1$ ve $i \mapsto -i$ dönüşümleri farkıyla, komşu olmayan her köşe çifti $\{0, 2\}$, $\{5, 6\}$, $\{0, 6\}$ ve $\{0, 7\}$ çiftlerinden biridir. Her birini üç iç ayrık yol birleştirir: $0\,1\,2$, $0\,4\,3\,2$, $0\,5\,7\,2$; $5\,8\,6$, $5\,0\,1\,6$, $5\,7\,9\,6$; $0\,1\,6$, $0\,5\,8\,6$, $0\,4\,9\,6$; $0\,5\,7$, $0\,1\,2\,7$, $0\,4\,9\,7$. Dolayısıyla @thm:kcon-whitney-k-connected gereğince $\kappa = 3$ olur.
 :::
 
 ## Yelpazeler ve döngüler
@@ -115,7 +115,7 @@ $X$'in $k$'den az köşesi olsun. O zaman $G - X$ bağlantılıdır ve $A$'dan b
 Dirac, @thm:kcon-whitney-two-connected teoremini iki köşeden $k$ köşeye genişletti [@dirac1960].
 
 ::: proposition prop:kcon-dirac-cycle (Döngüler üzerine Dirac teoremi)
-$k \ge 2$ olsun. $k$-bağlantılı bir çizgede her $k$ köşe ortak bir döngü üzerinde bulunur.
+$k \ge 2$ olsun. $k$-bağlantılı bir çizgede herhangi $k$ köşe ortak bir döngü üzerinde bulunur.
 :::
 
 ::: proof

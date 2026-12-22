@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:ecol-konig
 1. $uv$ ayrıtının henüz rengi yoktur, bu yüzden $u$'daki ayrıtların en çok $\Delta - 1$ tanesi renklidir. $\Delta$ renkten biri boştur.
-2. $c(ux) = 1$ ve $c(vx) = 2$ olan $uvx$ üçgeninde, 2 rengi $u$'da, 1 rengi $v$'de boştur. $v$'den çıkan $21$-yolu $v x u$'dur ve $u$'da biter. Değiştirmeden sonra 2 rengi $v$'de boştur ama $u$'da artık boş değildir. İki parçalılık yol köşelerinin hangi tarafta olduğunu verir ve bu, $u$'nun yol üzerinde olmadığını gösterir.
+2. $c(ux) = 1$ ve $c(vx) = 2$ olan $uvx$ üçgeninde, 2 rengi $u$'da, 1 rengi $v$'de boştur. $v$'den çıkan $21$-yolu $v x u$'dur ve $u$'da biter. Değişimden sonra 2 rengi $v$'de boştur ama $u$'da artık boş değildir. İki parçalılık yol köşelerinin hangi tarafta olduğunu verir ve bu, $u$'nun yol üzerinde olmadığını gösterir.
 3. $Q_3$ çizgesinin köşeleri üç bitlik kelimelerdir ve her ayrıt bir biti değiştirir. Her ayrıta, değiştirdiği bitin konumunu renk olarak verin.
 :::
 
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ecol-classes
-1. İkisi de birinci sınıftır. Dış döngüyün köşeleri döngüsel sırayla $r_1, \dots, r_n$ olsun ve $n$ modülünde $1, \dots, n$ renklerini kullanın. $r_i$'ye giden kolun rengi $i$, $r_i r_{i+1}$ dış döngü ayrıtının rengi $i + 2$ olsun. $r_i$'de renkler $i$, $i + 1$ ve $i + 2$'dir ve $n \ge 3$ için bunlar farklıdır. Merkezde renkler $1, \dots, n$'dir.
+1. İkisi de birinci sınıftır. Dış döngünün köşeleri döngüsel sırayla $r_1, \dots, r_n$ olsun ve $n$ modülünde $1, \dots, n$ renklerini kullanın. $r_i$'ye giden kolun rengi $i$, $r_i r_{i+1}$ dış döngü ayrıtının rengi $i + 2$ olsun. $r_i$'de renkler $i$, $i + 1$ ve $i + 2$'dir ve $n \ge 3$ için bunlar farklıdır. Merkezde renkler $1, \dots, n$'dir.
 2. $K_{2n+1}$ çizgesinin $n(2n + 1) = 2n^2 + n$ ayrıtı vardır. $n - 1$ ayrıt çıkarılınca $2n^2 + 1$ ayrıt kalır. Bu $n - 1$ ayrıtın en çok $2n - 2$ ucu vardır, bu yüzden bir köşe $2n$ derecesini korur. Yani $\Delta = 2n$ ve $2n^2 + 1 > 2n \cdot n$.
 3. $K_4$'ün köşe sayısı çifttir, bu yüzden aşırı dolu değildir. Birinci sınıftır: $\{12, 34\}$, $\{13, 24\}$ ve $\{14, 23\}$ mükemmel eşlemeleri renk sınıflarıdır. Bir ayrıtının altbölüntüsü alınmış $K_4$, @fig:ecol-overfull gereğince aşırı doludur, bu yüzden ikinci sınıftır.
 :::
@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:ecol-small
-$C_n$ döngü çizgesi için çift $n$'de $\chi' = 2$ olur, renkler dönüşümlü verilir. Tek $n$'de çizge tek mertebeli düzenli olduğu için $\chi' = 3$ olur. Yıldız için $\chi'(K_{1,n}) = n$ olur, çünkü bütün ayrıtlar merkezde buluşur. $K_{2,3}$ için @thm:ecol-konig gereğince $\chi' = 3$. Prizmanın $a b c c' b' a' a$ Hamilton döngüsü vardır. Bu döngünün ayrıtlarına sırayla 1 ve 2 renkleri verilir, diğer $ac$, $bb'$ ve $a'c'$ ayrıtları 3 rengiyle bir mükemmel eşleme oluşturur. Yani $\chi' = 3$. $W_n$ tekerleği için @chk:ecol-classes cevabındaki boyamadan dolayı $\chi' = n$.
+$C_n$ döngü çizgesi için çift $n$'de $\chi' = 2$ olur, renkler dönüşümlü verilir. $n$ tek sayı ise köşe sayısı tek sayı olan düzenli bir çizge olduğu için $\chi' = 3$ olur. Yıldız için $\chi'(K_{1,n}) = n$ olur, çünkü bütün ayrıtlar merkezde buluşur. $K_{2,3}$ için @thm:ecol-konig gereğince $\chi' = 3$. Prizmanın $a b c c' b' a' a$ Hamilton döngüsü vardır. Bu döngünün ayrıtlarına sırayla 1 ve 2 renkleri verilir, diğer $ac$, $bb'$ ve $a'c'$ ayrıtları 3 rengiyle bir mükemmel eşleme oluşturur. Yani $\chi' = 3$. $W_n$ tekerleği için @chk:ecol-classes cevabındaki boyamadan dolayı $\chi' = n$.
 :::
 
 ::: solution exr:ecol-line-k4
@@ -61,16 +61,16 @@ $a_i$'deki üç ayrıt farklı renklere sahiptir, bu yüzden $i$. satırda $1, 2
 :::
 
 ::: solution exr:ecol-complete
-1. Çift $n$ için $K_n$'nin 1-faktörizasyonunun $n - 1$ mükemmel eşlemesi vardır ve bunlar renk sınıflarını oluşturur. Tek $n$ için $K_n$ tek mertebeli düzenlidir, bu yüzden @thm:ecol-overfull gereğince ikinci sınıftır ve $\chi'(K_n) = n$.
+1. Çift $n$ için $K_n$'nin 1-faktörizasyonunun $n - 1$ mükemmel eşlemesi vardır ve bunlar renk sınıflarını oluşturur. $n$ tek sayı ise $K_n$, köşe sayısı tek sayı olan düzenli bir çizgedir, bu yüzden @thm:ecol-overfull gereğince ikinci sınıftır ve $\chi'(K_n) = n$.
 2. $K_n - e$ çizgesinin $n(n - 1)/2 - 1$ ayrıtı vardır ve $n \ge 4$ olduğundan $\Delta = n - 1$. Çizge şu koşulda aşırı doludur:
 $$ \frac{n(n - 1)}{2} - 1 > (n - 1) \cdot \frac{n - 1}{2} , $$
-yani $(n - 1)/2 > 1$, ya da $n > 3$. Bu yüzden tek $n \ge 5$ için ikinci sınıftır. $n = 3$ için $K_3 - e$, birinci sınıf olan $P_3$ yoludur.
+yani $(n - 1)/2 > 1$, ya da $n > 3$. Bu yüzden tek sayı olan her $n \ge 5$ için ikinci sınıftır. $n = 3$ için $K_3 - e$, birinci sınıf olan $P_3$ yoludur.
 :::
 
 ::: solution exr:ecol-cut-vertex
 $G$'nin $r$ renkli bir ayrıt boyaması olsun. Her köşenin farklı renkli $r$ ayrıtı vardır, bu yüzden her renk sınıfı bir mükemmel eşlemedir. $G - v$ çizgesinin, $v$'nin hiçbir komşusunu içermeyen bileşenleri $G$'nin bileşenleridir. $v$ bir kesim köşesi olduğundan, $G - v$'nin en az iki bileşeni $v$'nin komşularını içerir. Bunlardan biri $C$ olsun ve $v$'den $C$'ye giden ayrıt sayısı $s$ olsun. Bu durumda $1 \le s \le r - 1$.
 
-$M$ bir renk sınıfı olsun. $C$'nin köşeleri, $C$ içindeki $M$ ayrıtlarıyla ikişer ikişer ve olası bir tane $v$'den gelen $M$ ayrıtıyla örtülür. Bu yüzden $v$'deki $M$ ayrıtı $C$'ye gidiyorsa $|C|$ tektir, gitmiyorsa çifttir. Birinci durum $s \ge 1$ renk için, öbür durum $r - s \ge 1$ renk için gerçekleşir. Bu bir çelişkidir.
+$M$ bir renk sınıfı olsun. $C$'nin köşeleri, $C$ içindeki $M$ ayrıtlarıyla ikişer ikişer ve olası bir tane $v$'den gelen $M$ ayrıtıyla örtülür. Bu yüzden $v$'deki $M$ ayrıtı $C$'ye gidiyorsa $|C|$ tek sayıdır, gitmiyorsa çift sayıdır. Birinci durum $s \ge 1$ renk için, öbür durum $r - s \ge 1$ renk için gerçekleşir. Bu bir çelişkidir.
 :::
 
 ::: solution exr:ecol-petersen-line
@@ -88,8 +88,8 @@ Bir $uv$ ayrıtı alın. $u$'ya, yaprak olan $p_1, \dots, p_{\Delta - 1}$ komşu
 :::
 
 ::: solution exr:ecol-shannon-sharp
-1. $\lfloor 3\Delta/2 \rfloor$ ayrıtının herhangi ikisi bir uç paylaşır, bu yüzden $\chi' \ge \lfloor 3\Delta/2 \rfloor$ ve @thm:ecol-shannon eşitliği verir. Tek $\Delta$ için paralel ayrıtların en büyük sayısı $\lceil \Delta/2 \rceil = (\Delta + 1)/2$'dir.
-2. Tek $\Delta$ için $\Delta + \mu = (3\Delta + 1)/2$, oysa $\lfloor 3\Delta/2 \rfloor = (3\Delta - 1)/2$.
+1. $\lfloor 3\Delta/2 \rfloor$ ayrıtının herhangi ikisi bir uç paylaşır, bu yüzden $\chi' \ge \lfloor 3\Delta/2 \rfloor$ ve @thm:ecol-shannon eşitliği verir. $\Delta$ tek sayı ise paralel ayrıtların en büyük sayısı $\lceil \Delta/2 \rceil = (\Delta + 1)/2$'dir.
+2. $\Delta$ tek sayı ise $\Delta + \mu = (3\Delta + 1)/2$, oysa $\lfloor 3\Delta/2 \rfloor = (3\Delta - 1)/2$.
 3. $\mu \le \Delta/2$ ise $\Delta + \mu \le 3\Delta/2$. Kromatik indeks bir tam sayıdır, bu yüzden $\chi' \le \lfloor 3\Delta/2 \rfloor$.
 :::
 
@@ -108,7 +108,7 @@ $u$'da $\gamma_1, \dots, \gamma_k$ renkleri $u$'daki ayrıtlarda kalır ve $d$ e
 ::: solution exr:ecol-parity-lemma
 $M$ bir renk sınıfı olsun. Her köşe üç renkle de buluşur, bu yüzden $M$ bir mükemmel eşlemedir. $M$'nin $S$ içindeki ayrıtları $S$'nin çift sayıda köşesini örter ve $S$'nin geri kalan her köşesi, $S$'den çıkan bir $M$ ayrıtıyla buluşur. Bu yüzden $S$'den çıkan $M$ ayrıtlarının sayısı, $|S|$ eksi bir çift sayıdır.
 
-$e$ bir köprü olsun ve $S$, $G - e$'nin bir bileşeninin köşe kümesi olsun. Bu durumda $S$'den çıkan tek ayrıt $e$'dir. Onun rengi bu kesimde bir kez, diğer iki renk 0 kez görünür. Bu sayıların paritesi farklıdır ve bu, birinci kısımla çelişir.
+$e$ bir köprü olsun ve $S$, $G - e$'nin bir bileşeninin köşe kümesi olsun. Bu durumda $S$'den çıkan tek ayrıt $e$'dir. Onun rengi bu kesimde bir kez, diğer iki renk 0 kez görünür. Bu sayıların paritesi farklıdır ve bu, alıştırmanın ilk yarısıyla çelişir.
 :::
 
 ::: solution exr:ecol-petersen-parity
@@ -119,7 +119,7 @@ $e$ bir köprü olsun ve $S$, $G - e$'nin bir bileşeninin köşe kümesi olsun.
 
 ::: solution exr:ecol-petersen-vertex
 1. $P - v$ çizgesinin 9 köşesi vardır: $v$'nin üç komşusunun derecesi 2, diğer altısının derecesi 3'tür. $P - v$ çizgesinin üç renkli bir ayrıt boyaması olduğunu varsayın. Her renk sınıfı $M$, derecesi 3 olan altı köşenin hepsini örter. Çift sayıda köşe örter, bu yüzden derecesi 2 olan üç köşeden 0 ya da 2 tanesini örter. Derecesi 2 olan her köşe üç sınıftan ikisi tarafından örtülür, bu yüzden üç sınıf toplam 6 böyle köşe örter. Dolayısıyla her sınıf bunlardan tam olarak ikisini örter ve her renk derecesi 2 olan tek bir köşede boştur. $v$'yi geri koyun ve her $vx$ ayrıtına $x$'te boş olan rengi verin. Bu üç renk farklıdır, yani bu, $P$'nin üç renkli bir ayrıt boyamasıdır ve @thm:ecol-petersen-class-two ile çelişir.
-2. $H$'nin $n_H$ köşesi olsun, $n_H$ tek olsun ve $H$'nin $3(n_H - 1)/2$'den çok ayrıtı olsun. $n_H = 9$ için $H$'nin 12'den çok ayrıtı olmalıdır ama $P - v$'nin 12 ayrıtı vardır. $n_H = 7$ için $H$'nin 9'dan fazla ayrıtı olmalıdır. $P$'nin yedi köşesi $15 - 9 + e$ ayrıt üretir. Burada $e \le 2$, diğer üç köşe arasındaki ayrıt sayısıdır, çünkü $P$'de üçgen yoktur. Yani en çok 8 ayrıt üretirler. $n_H = 5$ için $H$'nin 6'dan fazla ayrıtı olmalıdır. Beş köşeli ve 6 ayrıtlı bir çizgenin bir döngüsü vardır. Uzunluğu en çok 4 olan döngü yoksa döngünün uzunluğu 5'tir ve altıncı ayrıt onun bir kirişidir, bu da uzunluğu 3 ya da 4 olan bir döngü verir. Ama $P$'nin çevresi 5'tir. $n_H \le 3$ için $H$'nin $\Delta(H) = 3$ olması mümkün değildir.
+2. $H$'nin $n_H$ köşesi olsun, $n_H$ tek sayı olsun ve $H$'nin $3(n_H - 1)/2$'den çok ayrıtı olsun. $n_H = 9$ için $H$'nin 12'den çok ayrıtı olmalıdır ama $P - v$'nin 12 ayrıtı vardır. $n_H = 7$ için $H$'nin 9'dan fazla ayrıtı olmalıdır. $P$'nin yedi köşesi $15 - 9 + e$ ayrıt üretir. Burada $e \le 2$, diğer üç köşe arasındaki ayrıt sayısıdır, çünkü $P$'de üçgen yoktur. Yani en çok 8 ayrıt üretirler. $n_H = 5$ için $H$'nin 6'dan fazla ayrıtı olmalıdır. Beş köşeli ve 6 ayrıtlı bir çizgenin bir döngüsü vardır. Uzunluğu en çok 4 olan döngü yoksa döngünün uzunluğu 5'tir ve altıncı ayrıt onun bir kirişidir, bu da uzunluğu 3 ya da 4 olan bir döngü verir. Ama $P$'nin çevresi 5'tir. $n_H \le 3$ için $H$'nin $\Delta(H) = 3$ olması mümkün değildir.
 :::
 
 ::: solution exr:ecol-konig-paper
@@ -128,13 +128,13 @@ $G$'nin tarafları $X$ ve $Y$, $G'$'nin kopya tarafları $X'$ ve $Y'$ olsun. Yen
 
 ::: solution exr:ecol-misra-paper
 1. İspat, yelpazenin maksimallik özelliğini yalnızca bir kez kullanır: $d$, $u$'da boş değilse $d$ renkli $uw$ ayrıtının $w$ ucu yelpazededir. Madde 1'deki yelpaze yalnızca bu durum gerçekleştiğinde ya da $d$ rengi $u$'da boş olduğunda durur.
-2. Tablo, bir köşedeki bir rengin ayrıtını $O(1)$ sürede verir ve listeler boş bir rengi $O(1)$ sürede verir. Yelpaze köşeleri üzerindeki bir işaret, üyeliği $O(1)$ sürede test eder. Yelpazenin en çok $\Delta + 1 \le n$ köşesi vardır, bu yüzden $O(n)$ sürede büyür. Yolun en çok $n$ köşesi vardır ve tablo onu $O(n)$ sürede izler. Bir değiştirme boş renkleri yalnızca yolun iki ucunda değiştirir ve her ayrıt için iki tablo elemanını değiştirir. Döndürme en çok $n$ ayrıtı değiştirir. Böylece bir adım $O(n)$ sürer ve tablolar $O(n\Delta) \le O(mn)$ sürede kurulduktan sonra algoritma $O(mn)$ sürede çalışır.
+2. Tablo, bir köşedeki bir rengin ayrıtını $O(1)$ sürede verir ve listeler boş bir rengi $O(1)$ sürede verir. Yelpaze köşeleri üzerindeki bir işaret, üyeliği $O(1)$ sürede test eder. Yelpazenin en çok $\Delta + 1 \le n$ köşesi vardır, bu yüzden $O(n)$ sürede büyür. Yolun en çok $n$ köşesi vardır ve tablo onu $O(n)$ sürede izler. Bir yol değişimi boş renkleri yalnızca yolun iki ucunda değiştirir ve her ayrıt için iki tablo elemanını değiştirir. Döndürme en çok $n$ ayrıtı değiştirir. Böylece bir adım $O(n)$ sürer ve tablolar $O(n\Delta) \le O(mn)$ sürede kurulduktan sonra algoritma $O(mn)$ sürede çalışır.
 :::
 
 ::: solution exr:ecol-shannon-paper
 1. $G$'nin bir kopyası $G'$'yi alın ve her $x$ köşesini kopyası $x'$'e $\Delta - d(x)$ yeni paralel ayrıtla bağlayın. Bu durumda her köşenin derecesi $\Delta$ olur ve hiçbir ilmek oluşmaz.
-2. Düzenli çoklu çizge $\Delta/2$ tane 2-faktöre ayrışır. Her 2-faktör ayrık döngülerin birleşimidir ve bunların bazılarının uzunluğu 2 olabilir. Çift uzunlukta bir döngü iki renk, tek uzunlukta bir döngü üç renk ister. Bu yüzden her 2-faktör kendi renklerinden en çok üç tanesini ister ve $3\Delta/2$ renk yeter. $G$'ye kısıtlayın.
-3. Tek dereceli düzenli bir çoklu çizgenin 2-faktörizasyonu yoktur, çünkü bir 2-faktörizasyon her köşeye çift derece verir. Bu durumda yöntem $\Delta$ yerine $\Delta + 1$ ister ve $3(\Delta + 1)/2$ verir. Bu da $\lfloor 3\Delta/2 \rfloor = (3\Delta - 1)/2$'den 2 fazladır.
+2. Düzenli çoklu çizge $\Delta/2$ tane 2-faktöre ayrışır. Her 2-faktör ayrık döngülerin birleşimidir ve bunların bazılarının uzunluğu 2 olabilir. Çift uzunlukta bir döngü iki renk, tek uzunlukta bir döngü üç renk ister. Bu yüzden her 2-faktör, yalnızca kendisine ait en çok üç renk ister ve $3\Delta/2$ renk yeter. $G$'ye kısıtlayın.
+3. Derecesi tek sayı olan düzenli bir çoklu çizgenin 2-faktörizasyonu yoktur, çünkü bir 2-faktörizasyon her köşeye çift derece verir. Bu durumda yöntem $\Delta$ yerine $\Delta + 1$ ister ve $3(\Delta + 1)/2$ verir. Bu da $\lfloor 3\Delta/2 \rfloor = (3\Delta - 1)/2$'den 2 fazladır.
 :::
 
 ::: solution exr:ecol-holyer-paper

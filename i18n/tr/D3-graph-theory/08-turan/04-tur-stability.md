@@ -39,7 +39,7 @@ $t \ge 1$ olsun. 5-döngünün her köşesini $t$ köşeli bir bağımsız küme
 Bu çizge, @fig:tur-blowup içindeki resimde çizilen, $C_5$'in [şişirilme]{.idx}sidir. Bu nedenle @thm:tur-andrasfai içindeki $2/5$ sabiti küçültülemez. Teoremin ayrıtlar cinsinden ne söylediğine dikkat edin. $\delta > 2n/5$ olan bir çizgenin $n^2/5$'ten çok ayrıtı vardır. Bu, Mantel'in $n^2/4$ değerinin çok altındadır. En küçük derece üzerindeki bir koşul, ayrıt sayısı üzerindeki bir koşuldan daha güçlüdür ve kesin yapıyı verir.
 
 ::: figure fig:tur-blowup {fig=d3-tur-blowup width=0.4}
-Parçaları 2 köşeli olan $C_5$'in şişirilmesi. Her köşe, iki komşu parçanın dört köşesine bağlıdır, bu yüzden $\delta = 4 = 2n/5$. Çizge üçgen içermez ve kalın 5-döngü onun iki parçalı olmadığını gösterir.
+$C_5$'in, parçaları 2 köşeli olan şişirilmesi. Her köşe, iki komşu parçanın dört köşesine bağlıdır, bu yüzden $\delta = 4 = 2n/5$. Çizge üçgen içermez ve kalın 5-döngü onun iki parçalı olmadığını gösterir.
 :::
 
 ## Genel ifade
@@ -49,13 +49,13 @@ Aynı makale, bütün $r$ değerleri için $K_{r+1}$'i ele alır [@andrasfai1974
 ::: remark rem:tur-andrasfai-general (Andrásfai, Erdős ve Sós)
 $r \ge 2$ olsun. $n$ köşeli, $K_{r+1}$ içermeyen ve şu koşulu sağlayan bir çizge $r$-boyanabilirdir:
 $$ \delta(G) > \frac{3r - 4}{3r - 1}\, n $$
-$r = 2$ için sabit $2/5$'tir. Parçaları $a$ köşeli olan $C_5$'in şişirilmesini ve $T_{r-2}(3a(r-2))$ çizgesini alın, birinin her köşesini ötekinin her köşesine bağlayın. Bu çizge $(3r-1)a$ köşe üzerinde $(3r-4)a$ dereceli düzenlidir, $K_{r+1}$ içermez ve $r + 1$ renk gerektirir. Dolayısıyla sabit keskindir.
+$r = 2$ için sabit $2/5$'tir. $C_5$'in, parçaları $a$ köşeli olan şişirilmesini ve $T_{r-2}(3a(r-2))$ çizgesini alın, birinin her köşesini ötekinin her köşesine bağlayın. Bu çizge $(3r-1)a$ köşe üzerinde $(3r-4)a$ dereceli düzenlidir, $K_{r+1}$ içermez ve $r + 1$ renk gerektirir. Dolayısıyla sabit keskindir.
 :::
 
 İkinci bir kararlılık türü dereceleri değil ayrıtları sayar. Erdős ve Simonovits, $K_{r+1}$ içermeyen ve $t_r(n) - o(n^2)$ ayrıtlı bir çizgenin, $o(n^2)$ ayrıt eklenip çıkarılarak $T_r(n)$'e dönüştürülebileceğini ispatladı. Yani ekstremale yakın çizgeler, ekstremal çizgeye yakındır. D7 Ekstremal Kombinatorik bunu düzenlilik lemmasıyla ispatlar.
 
 ::: check chk:tur-stability
-1. @thm:tur-andrasfai ispatı neden herhangi tek uzunlukta bir döngüye değil, en kısa tek uzunlukta döngüye ihtiyaç duyar?
+1. @thm:tur-andrasfai ispatı neden tek uzunlukta herhangi bir döngüye değil, bunların en kısasına ihtiyaç duyar?
 2. Petersen çizgesinin üçgen içermediğini ve iki parçalı olmadığını gösterin. Bu neden @thm:tur-andrasfai ile çelişmez?
 3. 6 köşeli, üçgen içermeyen, $\delta = 2$ olan ve iki parçalı olmayan bir çizge bulun.
 :::

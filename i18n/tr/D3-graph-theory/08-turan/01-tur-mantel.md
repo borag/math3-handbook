@@ -43,7 +43,7 @@ $e(G)$ bir tam sayı olduğundan $e(G) \le \lfloor n^2/4 \rfloor$ olur.
 $$ e(G) \le \sum_{v \in B} \deg v \le (n - \alpha)\, \alpha \le \frac{n^2}{4} . $$ {#eq:tur-mantel-chain}
 Son adım $(n - 2\alpha)^2 \ge 0$ eşitsizliğidir.
 
-Şimdi $e(G) = \lfloor n^2/4 \rfloor$ olsun. O zaman $(n - \alpha) \alpha = \lfloor n^2/4 \rfloor$ olur, yani $\alpha$ sayısı $\lfloor n/2 \rfloor$ ya da $\lceil n/2 \rceil$'dir. @eq:tur-mantel-chain içindeki ilk eşitsizlik bir eşitliktir, bu yüzden hiçbir ayrıtın iki ucu da $B$ içinde değildir. İkincisi de bir eşitliktir, bu yüzden $B$'nin her köşesinin derecesi $\alpha$'dır ve $A$'nın tümüne komşudur. Böylece $G$, tarafları $A$ ve $B$ olan tam iki parçalı çizgedir.
+Şimdi $e(G) = \lfloor n^2/4 \rfloor$ olsun. O zaman $(n - \alpha) \alpha = \lfloor n^2/4 \rfloor$ olur, yani $\alpha$ sayısı $\lfloor n/2 \rfloor$ ya da $\lceil n/2 \rceil$'dir. @eq:tur-mantel-chain içindeki ilk eşitsizlik bir eşitliktir, bu yüzden hiçbir ayrıtın iki ucu da $B$ içinde değildir. İkincisi de bir eşitliktir, bu yüzden $B$'nin her köşesinin derecesi $\alpha$'dır ve bu köşe $A$'nın bütün köşelerine komşudur. Böylece $G$, tarafları $A$ ve $B$ olan tam iki parçalı çizgedir.
 :::
 
 Üçüncü ispat, her ayrıtın iki ucundaki dereceleri sayar. Her $v$ köşesi $\deg v$ ayrıtın bir ucudur, bu yüzden

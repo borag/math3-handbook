@@ -21,7 +21,7 @@ $T$ ağacı, $a\,b\,c\,d\,e$ yoludur. $b$ köşesine fazladan bir $f$ yaprağı,
 :::
 
 ::: exercise exr:gmat-ge-path-star {level=1}
-$n$ çift ve $n$ tek olmak üzere $P_n$ yolunun, ayrıca $k \ge 2$ için $K_{1,k}$ yıldızının $D$, $A$ ve $C$ kümelerini bulun.
+$n$'nin çift sayı ve tek sayı olduğu durumlarda $P_n$ yolunun, ayrıca $k \ge 2$ için $K_{1,k}$ yıldızının $D$, $A$ ve $C$ kümelerini bulun.
 :::
 
 ::: exercise exr:gmat-tree-unique {level=2}
@@ -33,7 +33,7 @@ $P$, Petersen çizgesi olsun. Her $v$ köşesi için $P - v$ çizgesinin 4 ayrı
 :::
 
 ::: exercise exr:gmat-edge-through {level=2}
-$G$, köprüsüz ve 3-düzenli bir çizge olsun ve $xy$, $G$'nin bir ayrıtı olsun. $G$'nin bir mükemmel eşlemesinin $xy$ ayrıtını içerdiğini ispatlayın. @thm:gmat-tutte teoremini $G - x - y$ çizgesine uygulayın ve @cor:gmat-petersen-again ispatını izleyin.
+$G$, köprüsüz ve 3-düzenli bir çizge olsun ve $xy$, $G$'nin bir ayrıtı olsun. $G$'nin, $xy$ ayrıtını içeren bir mükemmel eşlemesi olduğunu ispatlayın. @thm:gmat-tutte teoremini $G - x - y$ çizgesine uygulayın ve @cor:gmat-petersen-again ispatını izleyin.
 :::
 
 ::: exercise exr:gmat-blossom-run {level=2}
@@ -57,7 +57,7 @@ $H$ faktör-kritik olsun ve $P$, $H$'nin tek sayıda ayrıtı olan bir kulağı 
 :::
 
 ::: exercise exr:gmat-stability {level=3}
-@lem:gmat-stability lemmasını ispatlayın. $D(G - a) \subseteq D(G)$ için bir $v \in D(G - a)$ köşesi, $v$'yi dışarıda bırakan $G - a$'nın bir $M'$ en büyük eşlemesi, $a$'ya komşu bir $b \in D(G)$ köşesi ve $b$'yi dışarıda bırakan $G$'nin bir $N$ en büyük eşlemesi alın. $M' \mathbin{\triangle} N$ kümesinin $b$'yi içeren bileşenini inceleyin.
+@lem:gmat-stability lemmasını ispatlayın. $D(G - a) \subseteq D(G)$ için bir $v \in D(G - a)$ köşesi, $G - a$'nın $v$'yi dışarıda bırakan bir $M'$ en büyük eşlemesi, $a$'ya komşu bir $b \in D(G)$ köşesi ve $G$'nin $b$'yi dışarıda bırakan bir $N$ en büyük eşlemesi alın. $M' \mathbin{\triangle} N$ kümesinin $b$'yi içeren bileşenini inceleyin.
 :::
 
 ::: exercise exr:gmat-dulmage-mendelsohn {level=3}
@@ -72,7 +72,7 @@ $G$, parçaları $X$ ve $Y$, Gallai-Edmonds kümeleri $D$, $A$ ve $C$ olan iki p
 :::
 
 ::: exercise exr:gmat-tutte-matrix {level=4}
-$G$'nin köşeleri $1, \dots, n$ olsun. $G$'nin Tutte matrisi $T$'de, $i < j$ olan her $ij$ ayrıtı için $T_{ij} = x_{ij}$ ve $T_{ji} = -x_{ij}$ olur; burada her ayrıt için yeni bir $x_{ij}$ değişkeni alınır. Öteki elemanlar için $T_{ij} = 0$ olur. $\det T$ ifadesinin ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sıfır polinomu olmadığını ispatlayın [@tutte1947]. Tek uzunlukta bir devri olan her permütasyonu, tek uzunluktaki bir devrini ters yönde dolaşan permütasyonla eşleyin.
+$G$'nin köşeleri $1, \dots, n$ olsun. $G$'nin Tutte matrisi $T$'de, $i < j$ olan her $ij$ ayrıtı için $T_{ij} = x_{ij}$ ve $T_{ji} = -x_{ij}$ olur; burada her ayrıt için yeni bir $x_{ij}$ değişkeni alınır. Öteki elemanlar için $T_{ij} = 0$ olur. $\det T$ ifadesinin ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sıfır polinomu olmadığını ispatlayın [@tutte1947]. Uzunluğu tek sayı olan bir devri bulunan her permütasyonu, uzunluğu tek sayı olan bir devrini ters yönde dolaşan permütasyonla eşleyin.
 :::
 
 ::: exercise exr:gmat-anderson {level=4}

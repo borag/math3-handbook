@@ -39,7 +39,7 @@ $H$ bir $f$-faktör olsun. $H$'nin her ayrıtı için o ayrıtın iki dış kö�
 Tersine, $N$, $G_f$'nin bir mükemmel eşlemesi olsun. $v$'nin bir iç köşesinin komşuları $v$'nin dış köşeleridir, bu yüzden $v$'nin iç köşeleri $v$'nin $\deg_G(v) - f(v)$ dış köşesini alır. $v$'nin geri kalan $f(v)$ dış köşesi, $G$'deki ayrıtları boyunca karşı uçtaki eşleriyle eşlenir. $H$, $G$'nin iki dış köşesi birbiriyle eşlenmiş ayrıtlarının kümesi olsun. O zaman her $v$ köşesi $H$'nin tam olarak $f(v)$ ayrıtı üzerindedir, yani $H$ bir $f$-faktördür.
 :::
 
-Düzeneğin $\sum_v (2 \deg_G(v) - f(v)) = 4m - \sum_v f(v)$ köşesi vardır. Bu yüzden çiçek algoritması, $G$'nin bir $f$-faktörü olup olmadığına polinom zamanda karar verir ve bir tane bulur.
+Düzeneğin $\sum_v (2 \deg_G(v) - f(v)) = 4m - \sum_v f(v)$ köşesi vardır. Bu yüzden çiçek algoritması, $G$'nin bir $f$-faktörü olup olmadığına polinom zamanda karar verir ve varsa bir tane bulur.
 
 ::: algorithm alg:fctr-f-factor (Düzenekle bir $f$-faktör)
 1. bir $v$ için $f(v) > \deg_G(v)$ ise $f$-faktör olmadığını bildirin
@@ -89,7 +89,7 @@ Sonra `blossom.Max` düzeneği eşler ve dış uçları eşlenmiş ayrıtlar fak
 
 ## f-faktör teoremi
 
-Tutte teoremini $G_f$ çizgesine uygulamak, $G$'nin kendisi üzerine bir koşul verir. Bir $X$ köşe kümesi için $f(X) = \sum_{v \in X} f(v)$ yazın. Ayrık $S$ ve $T$ kümeleri için, $f(C)$ ile $C$ ve $T$ arasındaki ayrıtların sayısının toplamı tek ise $G - S - T$ çizgesinin bir $C$ bileşenine *tek* deyin ve $q(S, T)$ tek bileşenlerin sayısı olsun.
+Tutte teoremini $G_f$ çizgesine uygulamak, $G$'nin kendisi üzerine bir koşul verir. Bir $X$ köşe kümesi için $f(X) = \sum_{v \in X} f(v)$ yazın. Ayrık $S$ ve $T$ kümeleri için, $f(C)$ ile $C$ ve $T$ arasındaki ayrıtların sayısının toplamı tek sayı ise $G - S - T$ çizgesinin bir $C$ bileşenine *tek* deyin ve $q(S, T)$ tek bileşenlerin sayısı olsun.
 
 ::: theorem thm:fctr-f-factor (Tutte'nin $f$-faktör teoremi)
 Bir $G$ çizgesinin ancak ve ancak köşelerin bütün ayrık $S$ ve $T$ kümeleri için

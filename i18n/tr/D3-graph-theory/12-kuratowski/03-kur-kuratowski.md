@@ -27,7 +27,7 @@ $G$'den yalıtılmış köşeleri silebiliriz. En çok dört köşeli çizgeler 
 
 Şimdi $G$'nin 2-bağlantılı olduğunu ve bir $\{x, y\}$ ayırıcı kümesi bulunduğunu varsayalım. O zaman $G = G_1 \cup G_2$ olur. Burada $G_1$ ve $G_2$ yalnızca $x$ ve $y$'yi paylaşır ve her birinin $\{x, y\}$ dışında bir köşesi vardır. $H_i = G_i + xy$ olsun. $xy$ ayrıtı yoksa eklenir. $G_2$'nin $\{x, y\}$ dışındaki bir köşesinin derecesi en az 2'dir, bu yüzden $G_2$'nin en az iki ayrıtı vardır ve $H_1$'in $G$'den daha az ayrıtı vardır. Aynısı $H_2$ için de geçerlidir.
 
-$H_1$'in bir $K$ Kuratowski alt çizgesi olsaydı, $G_1$'de $xy$ ayrıtı bulunmadığından $K$ bu ayrıtı kullanırdı. 2-bağlantılılık gereğince $G_2$'de, $\{x, y\}$ dışındaki bir köşeden geçen, $x$'ten $y$'ye giden bir yol vardır. $xy$ yerine bu yolu koyarsak $G$'nin bir Kuratowski alt çizgesini elde ederiz. Böylece $H_1$'in ve aynı biçimde $H_2$'nin Kuratowski alt çizgesi yoktur ve $G$'nin seçimi gereğince ikisi de düzlemseldir. $H_2$'yi, $xy$ dış yüzünde olacak biçimde çizin. Bu çizimi $H_1$'in $xy$ ayrıtındaki bir yüzünün içine, $xy$'nin iki kopyası çakışacak biçimde koyun. $G$, $xy$'yi içermiyorsa sonra $xy$'yi silin. Bu, $G$'nin bir çizimidir ve bir çelişkidir.
+$H_1$'in bir $K$ Kuratowski alt çizgesi olsaydı, $G_1$'in Kuratowski alt çizgesi olmadığından $K$, $xy$ ayrıtını kullanırdı. 2-bağlantılılık gereğince $G_2$'de, $\{x, y\}$ dışındaki bir köşeden geçen, $x$'ten $y$'ye giden bir yol vardır. $xy$ yerine bu yolu koyarsak $G$'nin bir Kuratowski alt çizgesini elde ederiz. Böylece $H_1$'in ve aynı biçimde $H_2$'nin Kuratowski alt çizgesi yoktur ve $G$'nin seçimi gereğince ikisi de düzlemseldir. $H_2$'yi, $xy$ dış yüzünde olacak biçimde çizin. Bu çizimi $H_1$'in $xy$ ayrıtındaki bir yüzünün içine, $xy$'nin iki kopyası çakışacak biçimde koyun. $G$, $xy$'yi içermiyorsa sonra $xy$'yi silin. Bu, $G$'nin bir çizimidir ve bir çelişkidir.
 :::
 
 ## Tümevarım adımı
@@ -43,7 +43,7 @@ $G/e$'yi çizin ve $z$, $e$'nin dönüştüğü köşe olsun. $G/e - z$ çizgesi
 
 $x_1, \dots, x_k$, $X$'in köşeleri olsun ve $C$ üzerindeki sıralarıyla dizilsin. Her $i$ için $P_i$, $C$'nin $x_i$'den $x_{i+1}$'e giden ve $X$'in başka köşesini içermeyen yolu olsun. Burada $x_{k+1} = x_1$ alınır. Üç durum ortaya çıkar.
 
-**Durum 1: $Y$ tek bir $P_i$ yolu üzerindedir.** $z$'den $Y \setminus X$ köşelerine giden yayları silin ve $z$'ye artık $x$ deyin. Geriye kalan çizimde $x$'ten $x_i$'ye ve $x_{i+1}$'e giden yaylar ile $P_i$ yolu bir $F$ yüzünü sınırlar. $y$'yi $F$ içinde $x$'e yakın bir yere koyun ve onu $x$'e kısa bir doğru parçasıyla bağlayın. Her $u \in Y$ için $yu$ ayrıtını, $z$'den $u$'ya giden eski yay boyunca, ona yakın ve $F$ içinde çizin. @fig:kur-thomassen içindeki resim bunu gösteriyor. $G$'nin bir çizimini elde ederiz.
+**Durum 1: $Y$'nin tamamı aynı $P_i$ yolu üzerindedir.** $z$'den $Y \setminus X$ köşelerine giden yayları silin ve $z$'ye artık $x$ deyin. Geriye kalan çizimde $x$'ten $x_i$'ye ve $x_{i+1}$'e giden yaylar ile $P_i$ yolu bir $F$ yüzünü sınırlar. $y$'yi $F$ içinde $x$'e yakın bir yere koyun ve onu $x$'e kısa bir doğru parçasıyla bağlayın. Her $u \in Y$ için $yu$ ayrıtını, $z$'den $u$'ya giden eski yay boyunca, ona yakın ve $F$ içinde çizin. @fig:kur-thomassen içindeki resim bunu gösteriyor. $G$'nin bir çizimini elde ederiz.
 
 **Durum 2: $X$ ve $Y$'nin üç ortak köşesi $u_1, u_2, u_3$ vardır.** $C$ döngüsü, bu köşeler arasındaki üç yolun birleşimidir. Bu yollar, $x$'ten ve $y$'den $u_1, u_2, u_3$'e giden ayrıtlar ve $xy$ ayrıtıyla birlikte, $x, y, u_1, u_2, u_3$ dal köşeleriyle $K_5$'in bir altbölüntüsünü oluşturur.
 
@@ -53,7 +53,7 @@ $G$'nin Kuratowski alt çizgesi olmadığı için 2. ve 3. durumlar olamaz. @fig
 :::
 
 ::: figure fig:kur-thomassen {fig=d3-kur-thomassen width=1.0}
-@lem:kur-extend-embedding lemmasının 1. durumu. (a) $G/e$'nin çizimi: $C$ döngüsünün içinde $z$ köşesi, $x$'in komşuları $x_1, \dots, x_4$ (noktalar) ve $y$'nin komşuları (kareler); bunların hepsi $x_1$'den $x_2$'ye giden $P_1$ yolu üzerindedir. (b) $G$'nin çizimi: $x$, $z$'nin yerini alır; $y$, $x_1$ ve $x_2$'ye giden yayların arasında durur ve $P_1$'e giden yaylarını korur.
+@lem:kur-extend-embedding lemmasının 1. durumu. (a) $G/e$'nin çizimi: $C$ döngüsünün içinde $z$ köşesi, $x$'in komşuları $x_1, \dots, x_4$ (noktalar) ve $y$'nin komşuları (kareler); $y$'nin komşularının hepsi $x_1$'den $x_2$'ye giden $P_1$ yolu üzerindedir. (b) $G$'nin çizimi: $x$, $z$'nin yerini alır; $y$, $x_1$ ve $x_2$'ye giden yayların arasında durur ve $P_1$'e giden yaylarını korur.
 :::
 
 ::: figure fig:kur-thomassen-cases {fig=d3-kur-thomassen-cases width=1.0}

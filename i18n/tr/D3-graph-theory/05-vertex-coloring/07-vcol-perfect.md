@@ -15,7 +15,7 @@ $G$ çizgesinin her $H$ üretilmiş alt çizgesi için $\chi(H) = \omega(H)$ ise
 ::: lean def:vcol-perfect
 :::
 
-$K_4$ ile $C_5$ çizgelerinin ayrık birleşiminde $\chi = \omega = 4$ olur, ama bu çizge mükemmel değildir: üretilmiş alt çizgesi $C_5$ için $\chi = 3$ ve $\omega = 2$'dir. Hiçbir mükemmel çizge, $r \ge 2$ olmak üzere $C_{2r+1}$ tek uzunlukta döngüsünü üretilmiş alt çizge olarak içermez.
+$K_4$ ile $C_5$ çizgelerinin ayrık birleşiminde $\chi = \omega = 4$ olur, ama bu çizge mükemmel değildir: üretilmiş alt çizgesi $C_5$ için $\chi = 3$ ve $\omega = 2$'dir. Hiçbir mükemmel çizge, $r \ge 2$ olmak üzere uzunluğu tek sayı olan $C_{2r+1}$ döngüsünü üretilmiş alt çizge olarak içermez.
 
 İki parçalı çizgeler mükemmeldir, çünkü üretilmiş bir $H$ alt çizgesi iki parçalıdır ve $\chi(H) = \omega(H) \le 2$ olur. Bunların tümleyenleri de mükemmeldir.
 
@@ -24,9 +24,9 @@ $H$ iki parçalı ise $\overline{H}$ mükemmeldir.
 :::
 
 ::: proof
-$\overline{H}$ çizgesinin üretilmiş bir alt çizgesi, $H$ çizgesinin üretilmiş bir alt çizgesinin tümleyenidir ve bu alt çizge yine iki parçalıdır. Bu yüzden $n$ köşeli her iki parçalı $H$ için $\chi(\overline{H}) = \omega(\overline{H})$ olduğunu göstermek yeter.
+$\overline{H}$ çizgesinin üretilmiş bir alt çizgesi, $H$ çizgesinin üretilmiş bir alt çizgesinin tümleyenidir ve bu alt çizge yine iki parçalıdır. Bu yüzden $n$ köşeli ve iki parçalı her $H$ çizgesi için $\chi(\overline{H}) = \omega(\overline{H})$ olduğunu göstermek yeter.
 
-$\overline{H}$ çizgesinin bir kliği $H$ çizgesinin bir bağımsız kümesidir, bu yüzden $\omega(\overline{H}) = \alpha(H)$ olur. $\overline{H}$ çizgesinin bir renk sınıfı $H$ çizgesinin bir kliğidir. $H$ çizgesinde üçgen olmadığından her sınıf ya tek bir köşedir ya da $H$ çizgesinin bir ayrıtının iki ucudur. Boyutu 2 olan $j$ sınıflı bir boyama $n - j$ renk kullanır ve bu $j$ ayrıt $H$ çizgesinin bir eşlemesini oluşturur. Tersine, $j$ ayrıtlı bir eşleme böyle bir boyama verir. Dolayısıyla $\chi(\overline{H}) = n - \nu(H)$ olur. Kőnig teoremine (@thm:konig) göre $\nu(H) = \beta(H)$ ve Gallai özdeşliklerine (@thm:gmat-gallai-identities) göre $n - \beta(H) = \alpha(H)$ olur. Bunları birleştirince $\chi(\overline{H}) = \alpha(H) = \omega(\overline{H})$ bulunur.
+$\overline{H}$ çizgesinin bir kliği $H$ çizgesinin bir bağımsız kümesidir, bu yüzden $\omega(\overline{H}) = \alpha(H)$ olur. $\overline{H}$ çizgesinin bir renk sınıfı $H$ çizgesinin bir kliğidir. $H$ çizgesinde üçgen olmadığından her sınıf ya tek bir köşedir ya da $H$ çizgesinin bir ayrıtının iki ucudur. Büyüklüğü 2 olan $j$ sınıfı bulunan bir boyama $n - j$ renk kullanır ve bu $j$ ayrıt $H$ çizgesinin bir eşlemesini oluşturur. Tersine, $j$ ayrıtlı bir eşleme böyle bir boyama verir. Dolayısıyla $\chi(\overline{H}) = n - \nu(H)$ olur. Kőnig teoremine (@thm:konig) göre $\nu(H) = \beta(H)$ ve Gallai özdeşliklerine (@thm:gmat-gallai-identities) göre $n - \beta(H) = \alpha(H)$ olur. Bunları birleştirince $\chi(\overline{H}) = \alpha(H) = \omega(\overline{H})$ bulunur.
 :::
 
 Demek ki Kőnig teoremi, mükemmel bir çizge hakkında bir önermedir.
@@ -128,7 +128,7 @@ return order
 $G$ çizgesi ancak ve ancak @alg:vcol-lexbfs ile elde edilen sıralamanın tersi mükemmel bir eleme sıralamasıysa kirişlidir.
 :::
 
-“Eğer” yönü @thm:vcol-chordal-peo teoremidir, diğer yönü atlıyoruz. Daha iyi bir veri yapısıyla arama ve sıralamanın test edilmesi $O(n + m)$ zaman alır. Program $O(n^2)$ zaman alır. `Chordal` fonksiyonu aramayı çalıştırır ve sıralamayı test eder, `ChordalColor` ise @fig:vcol-chordal ile gösterildiği gibi arama sırasıyla açgözlü boyama yapar.
+“Yeter” yönü @thm:vcol-chordal-peo teoremidir, diğer yönü atlıyoruz. Daha iyi bir veri yapısıyla arama ve sıralamanın test edilmesi $O(n + m)$ zaman alır. Program $O(n^2)$ zaman alır. `Chordal` fonksiyonu aramayı çalıştırır ve sıralamayı test eder, `ChordalColor` ise @fig:vcol-chordal ile gösterildiği gibi arama sırasıyla açgözlü boyama yapar.
 
 ::: figure fig:vcol-chordal {fig=d3-vcol-chordal width=1.0}
 Sekiz köşeli kirişli bir çizge. (a) Sayılar, @alg:vcol-lexbfs ile elde edilen sıralamanın tersi olan mükemmel bir eleme sıralamasını verir. Her köşenin sonraki komşuları bir klik oluşturur. (b) Arama sırasıyla yapılan açgözlü boyama dört renk kullanır, ortadaki kliğin köşe sayısı kadar.
@@ -142,10 +142,10 @@ Sekiz köşeli kirişli bir çizge. (a) Sayılar, @alg:vcol-lexbfs ile elde edil
 Bir çizge ancak ve ancak tümleyeni mükemmelse mükemmeldir.
 :::
 
-L. Lovász bunu 1972'de ispatladı [@lovasz1972b]. $r \ge 2$ olmak üzere üretilmiş bir $C_{2r+1}$ tek uzunlukta döngüsüne [tek delik]{.idx} denir, bunun tümleyenine de [tek karşı delik]{.idx} denir. @def:vcol-perfect tanımından sonraki gözlem ve mükemmel çizge teoremi gereğince mükemmel bir çizge bunların hiçbirini içermez.
+L. Lovász bunu 1972'de ispatladı [@lovasz1972b]. $r \ge 2$ olmak üzere uzunluğu tek sayı olan, üretilmiş bir $C_{2r+1}$ döngüsüne [tek delik]{.idx} denir, bunun tümleyenine de [tek karşı delik]{.idx} denir. @def:vcol-perfect tanımından sonraki gözlem ve mükemmel çizge teoremi gereğince mükemmel bir çizge bunların hiçbirini içermez.
 
 ::: theorem thm:vcol-strong-perfect (Güçlü mükemmel çizge teoremi)
-Bir çizge ancak ve ancak tek delik ve tek karşı delik içermiyorsa mükemmeldir.
+Bir çizge ancak ve ancak hiçbir tek delik (uzunluğu tek sayı olan delik) ve hiçbir tek karşı delik içermiyorsa mükemmeldir.
 :::
 
 M. Chudnovsky, N. Robertson, P. Seymour ve R. Thomas bunu 2006'da, 179 sayfalık bir makalede ispatladı [@chudnovsky2006].

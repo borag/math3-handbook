@@ -20,7 +20,7 @@ $G - v$ çizgesinin bileşen sayısı $G$'ninkinden fazlaysa $G$ çizgesinin $v$
 Kesim köşesi, [[bridge|köprü]]nün (@def:bridge) köşe biçimidir. $uv$ bir köprüyse ve $\deg u \ge 2$ ise $u$ bir kesim köşesidir. Ancak bir köşeyi ortak kullanan iki üçgenin bir kesim köşesi vardır ve hiç köprüsü yoktur.
 
 ::: definition def:kcon-block (Blok)
-$G$ çizgesinin, kendi kesim köşesi olmayan maksimal bağlantılı bir $B$ alt çizgesine $G$'nin bir **blok** (block) denir. Maksimal demek, $G$'nin kesim köşesi olmayan ve $B$'yi içeren daha büyük bir bağlantılı alt çizgesi yoktur demektir.
+$G$ çizgesinin, kendi kesim köşesi olmayan maksimal bağlantılı bir $B$ alt çizgesine $G$'nin bir **blok**u (block) denir. Maksimal demek, $G$'nin kesim köşesi olmayan ve $B$'yi içeren daha büyük bir bağlantılı alt çizgesi yoktur demektir.
 :::
 
 ::: lean def:kcon-block
@@ -43,7 +43,7 @@ $G$'nin farklı iki bloku $B_1$ ve $B_2$ en çok bir köşeyi ortak kullanır. B
 
 $B_1$ ve $B_2$ iki köşeyi ortak kullanıyorsa nota göre $B_1 \cup B_2$ bağlantılıdır ve kesim köşesi yoktur. Maksimallik gereğince $B_1 = B_1 \cup B_2 = B_2$ olur, bu bir çelişkidir.
 
-Şimdi $B_1$ ve $B_2$ bloklarının $v$ köşesini ortak kullandığını varsayalım. Hiçbir blok yalnızca $v$ köşesinden oluşmaz, çünkü yalıtılmış bir köşe başka bir blokta bulunmaz. Bu yüzden $B_1 - v$ ve $B_2 - v$ boş değildir. $G - v$ çizgesinde $B_1 - v$ ile $B_2 - v$ arasında bir $P$ yolu olduğunu varsayalım. O zaman $B_1 \cup B_2 \cup P$ çizgesinin kesim köşesi yoktur: $v$ çıkarılınca $P$ aracılığıyla bağlantılı kalır, başka bir köşe çıkarılınca da iki blok $v$'de birleşik kalır ve $P$'nin parçaları bunlara bağlı olur. Bu, $B_1$'in maksimal olmasıyla çelişir. Demek ki böyle bir yol yoktur ve $v$ bir kesim köşesidir.
+Şimdi $B_1$ ve $B_2$ bloklarının $v$ köşesini ortak kullandığını varsayalım. Bu iki bloktan hiçbiri yalnızca $v$ köşesinden oluşmaz, çünkü yalıtılmış bir köşe başka bir blokta bulunmaz. Bu yüzden $B_1 - v$ ve $B_2 - v$ boş değildir. $G - v$ çizgesinde $B_1 - v$ ile $B_2 - v$ arasında bir $P$ yolu olduğunu varsayalım. O zaman $B_1 \cup B_2 \cup P$ çizgesinin kesim köşesi yoktur: $v$ çıkarılınca $P$ aracılığıyla bağlantılı kalır, başka bir köşe çıkarılınca da iki blok $v$'de birleşik kalır ve $P$'nin parçaları bunlara bağlı olur. Bu, $B_1$'in maksimal olmasıyla çelişir. Demek ki böyle bir yol yoktur ve $v$ bir kesim köşesidir.
 
 Karşıtı için $v$ bir kesim köşesi olsun ve $x$ ile $y$, $v$'nin $G - v$ çizgesinin farklı bileşenlerindeki komşuları olsun. $vx$ ve $vy$ ayrıtları ortak bir döngü üzerinde bulunmaz, çünkü böyle bir döngünün geri kalanı $G - v$ içinde $x$ ile $y$'yi birleştirirdi. İkisi de aynı $B$ blokunda bulunsaydı $B$'nin en az üç köşesi olurdu, yani 2-bağlantılı olurdu ve $B - v$, $x$ ile $y$'yi birleştirirdi. Demek ki $vx$ ve $vy$ farklı bloklarda bulunur ve ikisi de $v$'yi içerir.
 :::

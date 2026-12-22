@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$H$ iki parçalı ise, Turán çizgesi $T_2(n)$ büyük $n$ için $H$'yi içerir ve son kısımların sınırları hiçbir şey söylemez. Bu kısım, $\operatorname{ex}(n, H)$ değerinin o zaman $n^2$'den çok daha küçük olduğunu gösteriyor. 4-döngü için, sonlu bir geometriden alınan bir çizgeyle kesin mertebeyi, yani $n^{3/2}$'yi bulur.
+$H$ iki parçalı ise, Turán çizgesi $T_2(n)$ büyük $n$ için $H$'yi içerir ve önceki kısımların sınırları hiçbir şey söylemez. Bu kısım, $\operatorname{ex}(n, H)$ değerinin o zaman $n^2$'den çok daha küçük olduğunu gösteriyor. 4-döngü için, sonlu bir geometriden alınan bir çizgeyle kesin mertebeyi, yani $n^{3/2}$'yi bulur.
 
 ## Kővári-Sós-Turán sınırı
 
@@ -88,6 +88,6 @@ Brown, $\mathbb{F}_p^3$ içindeki kürelerden, $K_{3,3}$ içermeyen ve yaklaşı
 
 ::: check chk:tur-bipartite
 1. @thm:tur-kst teoremi $s = 1$ için ne verir? Bunu $K_{1,t}$ içermeyen çizgelerle kontrol edin.
-2. $\mathbb{F}_2$ üzerindeki projektif düzlemin noktalarını sıralayın ve $\operatorname{ER}_2$'yi çizin.
+2. $\mathbb{F}_2$ üzerindeki projektif düzlemin noktalarını listeleyin ve $\operatorname{ER}_2$'yi çizin.
 3. İki farklı noktanın vektörlerinin neden doğrusal bağımsız olduğunu açıklayın.
 :::

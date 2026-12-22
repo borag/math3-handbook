@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir partide her iki konuğun tek bir ortak arkadaşı vardır. O zaman bir konuk, öbür konukların hepsinin arkadaşıdır. Bu, P. Erdős, A. Rényi ve V. T. Sós'un dostluk teoremidir [@erdos1966]. İspatı, komşuluk matrisinin özdeğerlerini kullanır. İspattaki çizgeler güçlü düzenlidir: iki köşenin ortak komşu sayısı yalnızca bu iki köşenin komşu olup olmadığına bağlıdır. @fig:srg-opening içindeki resim bunu Petersen çizgesi için gösteriyor.
+Bir partide herhangi iki konuğun tek bir ortak arkadaşı vardır. O zaman bir konuk, öbür konukların hepsinin arkadaşıdır. Bu, P. Erdős, A. Rényi ve V. T. Sós'un dostluk teoremidir [@erdos1966]. İspatı, komşuluk matrisinin özdeğerlerini kullanır. İspattaki çizgeler güçlü düzenlidir: iki köşenin ortak komşu sayısı yalnızca bu iki köşenin komşu olup olmadığına bağlıdır. @fig:srg-opening içindeki resim bunu Petersen çizgesi için gösteriyor.
 
 ::: figure fig:srg-opening {fig=d3-srg-opening width=0.45}
 Petersen çizgesi. Komşu $u$ ve $v$ köşelerinin ortak komşusu yoktur. Komşu olmayan $x$ ve $y$ köşelerinin ise tek bir ortak komşusu vardır: $w$ köşesi. Her köşe çifti bu iki çiftten biri gibi davranır.

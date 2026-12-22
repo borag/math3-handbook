@@ -16,7 +16,7 @@ Düzlemdeki sonlu sayıda bölgeli haritalar için dört renk teoreminin Coq isp
 
 ## Topolojisiz haritalar
 
-Bir ispat asistanı tanımlara ihtiyaç duyar ve düzlemin topolojisini biçimselleştirmek zordur. Bu yüzden ispat, Kısım 7'deki döndürme sistemlerine yakın, kombinatoryal bir nesneyle çalışır: bir [hiperharita]{.idx} ile. Bir hiperharita, dartlardan oluşan sonlu bir $D$ kümesi ile, $\alpha \circ \nu \circ \varphi$ çarpımı özdeşlik olacak biçimde üç $\alpha$, $\nu$ ve $\varphi$ permütasyonundan oluşur. Bir döndürme sisteminde $\alpha$ bir dartı ters çevirir, $\nu$ bir dartı ilk köşesindeki devirli sırada geriye doğru döndürür, $\varphi$ ise bir yüz yürüyüşünde sonraki darta geçiş adımıdır.
+Bir ispat asistanı tanımlara ihtiyaç duyar ve düzlemin topolojisini biçimselleştirmek zordur. Bu yüzden ispat, Kısım 7'deki döndürme sistemlerine yakın, kombinatoryal bir nesneyle çalışır: bir [hiperharita]{.idx} ile. Bir hiperharita, dartlardan oluşan sonlu bir $D$ kümesi ile, $\alpha \circ \nu \circ \varphi$ çarpımı birim permütasyon olacak biçimde üç $\alpha$, $\nu$ ve $\varphi$ permütasyonundan oluşur. Bir döndürme sisteminde $\alpha$ bir dartı ters çevirir, $\nu$ bir dartı ilk köşesindeki devirli sırada geriye doğru döndürür, $\varphi$ ise bir yüz yürüyüşünde sonraki darta geçiş adımıdır.
 
 $\alpha$, $\nu$ ve $\varphi$ permütasyonlarının devirleri ayrıtları, köşeleri ve yüzleri verir. Şu eşitliği sağlayan bir hiperharitaya düzlemsel denir:
 $$ E + N + F = |D| + 2C , $$

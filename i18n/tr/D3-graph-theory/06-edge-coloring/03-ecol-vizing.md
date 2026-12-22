@@ -23,7 +23,7 @@ $c$, $G$ çizgesinin kısmi bir ayrıt boyaması olsun ve $uv_0$ renksiz bir ayr
 $u$ köşesinde bir $v_0, v_1, v_2$ yelpazesi; dört renk ve $\Delta = 3$. $uv_0$ ayrıtı kesik çizgiyle gösterilmiştir: henüz rengi yoktur. Süslü parantezler boş renkleri verir. $uv_1$ ayrıtının 1 rengi $v_0$ köşesinde boştur, $uv_2$ ayrıtının 2 rengi de $v_1$ köşesinde boştur. Yelpaze maksimaldir, çünkü $v_2$ köşesinde boş olan tek renk 1'dir ve $uv_1$ zaten yelpazededir.
 :::
 
-Yelpaze, eksik rengi boyunca taşımamızı sağlar. Her yelpaze ayrıtı bir sonrakinin rengini alır.
+Yelpaze, eksik rengi yelpaze boyunca kaydırmamızı sağlar. Her yelpaze ayrıtı bir sonrakinin rengini alır.
 
 ::: lemma lem:ecol-fan-rotation (Yelpazenin döndürülmesi)
 $v_0, \dots, v_k$, $u$ köşesinde bir yelpaze olsun ve $d$, hem $u$ hem de $v_k$ köşesinde boş olan bir renk olsun. $1 \le i \le k$ için $uv_{i-1}$ ayrıtına $uv_i$ ayrıtının eski rengini verin ve $uv_k$ ayrıtına $d$ rengini verin. Sonuç, $uv_0$ ayrıtının bir renge sahip olduğu kısmi bir ayrıt boyamasıdır; başka hiçbir ayrıt renk kazanmaz ya da kaybetmez.
@@ -46,7 +46,7 @@ $G$, en büyük derecesi $\Delta$ olan bir çizge olsun, $c$, $G$'nin $\Delta + 
 ::: proof
 $F = v_0, \dots, v_k$, $u$ köşesinde maksimal bir yelpaze olsun. $c_0$, $u$ köşesinde boş bir renk, $d$ de $v_k$ köşesinde boş bir renk olsun. $d$ rengi $u$ köşesinde boşsa, $F$'yi @lem:ecol-fan-rotation ile döndürün.
 
-Şimdi $d$ rengi $u$ köşesinde boş olmasın ve $uw$, $d$ renkli ayrıt olsun. $w$ yelpazede olmasaydı, $d$ rengi $v_k$ köşesinde boş olduğu için $w$ sona eklenebilirdi. Demek ki $0 \le j < k$ olan bir $j$ için $w = v_{j+1}$'dir ve yelpazenin tanımına göre $d$ rengi $v_j$ köşesinde boştur. $P$, $u$ köşesinden başlayan $c_0 d$-yolu olsun. Yol $uv_{j+1}$ ayrıtıyla başlar. $P$ üzerinde $c_0$ ile $d$ renklerini değiştirin. Artık $d$ rengi $u$ köşesinde boştur.
+Şimdi $d$ rengi $u$ köşesinde boş olmasın ve $uw$, $d$ renkli ayrıt olsun. $w$ yelpazede olmasaydı, $d$ rengi $v_k$ köşesinde boş olduğu için $w$ sona eklenebilirdi. Demek ki $0 \le j < k$ olan bir $j$ için $w = v_{j+1}$'dir ve yelpazenin tanımına göre $d$ rengi $v_j$ köşesinde boştur. $P$, $u$ köşesinden başlayan $c_0 d$-yolu olsun. Yol $uv_{j+1}$ ayrıtıyla başlar. $P$ üzerinde $c_0$ ile $d$ renklerinin yerini değiştirin. Artık $d$ rengi $u$ köşesinde boştur.
 
 Bu değişim yalnızca $P$'nin ayrıtlarını ve yalnızca $c_0$ ile $d$ renklerini değiştirir. $u$ köşesinde boş olan $c_0$ rengini taşıyan hiçbir yelpaze ayrıtı yoktur. Bu yüzden değişen tek yelpaze ayrıtı $uv_{j+1}$'dir ve artık $c_0$ rengini taşır. $c_0$ ve $d$ dışındaki bir rengin bir köşede boş olup olmadığı değişmez. $d$ renginin boş olduğu bir köşenin $P$'de en çok bir ayrıtı vardır, yani ya $P$'nin bir ucudur ya da $P$ üzerinde değildir. $P$'nin iki ucu $u$ ve bir başka köşedir. İki durum vardır.
 
@@ -77,12 +77,12 @@ Alt sınır @eq:col-index-lower ile verilir. Üst sınır için hiç renkli ayr�
 
 ::: algorithm alg:ecol-misra-gries (Misra-Gries algoritması)
 1. her $uv$ ayrıtı için sırayla: $u$ köşesinde maksimal bir $v_0 = v, v_1, \dots, v_k$ yelpazesi kurun
-2. $c_0$, $u$ köşesinde boş bir renk ve $d$, $v_k$ köşesinde boş bir renk olsun; $d$ rengi $u$ köşesinde boş değilse, $u$ köşesinden başlayan $c_0 d$-yolu üzerinde $c_0$ ile $d$'yi değiştirin
+2. $c_0$, $u$ köşesinde boş bir renk ve $d$, $v_k$ köşesinde boş bir renk olsun; $d$ rengi $u$ köşesinde boş değilse, $u$ köşesinden başlayan $c_0 d$-yolu üzerinde $c_0$ ile $d$'nin yerini değiştirin
 3. $v_w$, $d$ renginin boş olduğu ve $v_0, \dots, v_w$ dizisinin hâlâ bir yelpaze olduğu ilk yelpaze köşesi olsun
 4. $v_0, \dots, v_w$ dizisini döndürün ve $uv_w$ ayrıtına $d$ rengini verin
 :::
 
-İspat, 3. adımın her zaman bir köşe bulduğunu gösterir. `examples/D3/edgecolor` içinde program $c_0$ ve $d$ renklerini `a` ve `b` adlarıyla çağırır.
+İspat, 3. adımın her zaman bir köşe bulduğunu gösterir. `examples/D3/edgecolor` içinde program $c_0$ ve $d$ renklerine `a` ve `b` adlarını verir.
 
 ```go file=examples/D3/edgecolor/edgecolor.go region=misragries
 u := e[0]
@@ -122,7 +122,7 @@ for i := 0; i < w; i++ { // rotate: each fan edge takes the color of the next
 c[u][fan[w]], c[fan[w]][u] = b, b
 ```
 
-Bir yelpazenin en çok $\Delta$ köşesi, bir yolun en çok $n$ köşesi vardır. Misra ve Gries, uygun tablolarla bir adımın $O(n)$ sürede yapılabileceğini gösterdi, bu yüzden algoritma $O(mn)$ sürede çalışır. Testler `MisraGries` fonksiyonunu 200 köşeye kadar 60 rastgele çizgede, Petersen çizgesinde, $K_9$, $K_{10}$ ve $Q_5$ küpünde çalıştırır. Her seferinde `Proper`, sonucun $\Delta + 1$ renkli bir ayrıt boyaması olduğunu kontrol eder.
+Bir yelpazenin en çok $\Delta$ köşesi, bir yolun en çok $n$ köşesi vardır. Misra ve Gries, uygun tablolarla bir adımın $O(n)$ sürede yapılabileceğini gösterdi, bu yüzden algoritma $O(mn)$ sürede çalışır. Testler `MisraGries` fonksiyonunu en çok 200 köşeli 60 rastgele çizgede, Petersen çizgesinde, $K_9$, $K_{10}$ ve $Q_5$ küpünde çalıştırır. Her seferinde `Proper`, sonucun $\Delta + 1$ renkli bir ayrıt boyaması olduğunu kontrol eder.
 
 Algoritma, $\Delta$ rengin yetip yetmediğine karar vermez. İki parçalı bir çizgede $\Delta + 1$ renk kullanabilir; oysa @alg:ecol-bipartite $\Delta$ renk kullanır. @sec:ecol-classes, bu kararın zor olduğunu gösterir.
 

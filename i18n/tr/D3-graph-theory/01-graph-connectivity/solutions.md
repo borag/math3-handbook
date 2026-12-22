@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:kcon-three-connected
 1. Evet. Parçalar $a_1, a_2, a_3$ ve $b_1, b_2, b_3$ ise $a_1b_1$ daraltması, $a_2\,b_2\,a_3\,b_3$ 4-döngüsüne komşu bir merkez verir, yani $W_4$ tekerleğini.
-2. On ikisinin hepsi. $x, y$ köşeleri, $Q_3$'ün bir eşlemeyle birleşen iki 4-döngü $C$ ve $C'$ olarak ayrılışında $C$ içinde olsun, $z$ de üçüncü bir köşe olsun. $z \in C$ ise $C$'nin son köşesi $C'$ döngüsünün tamamına eşleşir. $z \in C'$ ise $C - \{x, y\}$ bir ayrıt, $C' - z$ bir yoldur ve $C - \{x, y\}$'ten çıkan iki eşleme ayrıtından biri $z$'ye uğramaz. Böylece hiçbir $\{x, y, z\}$ kümesi $Q_3$'ü ayırmaz ve @lem:kcon-bad-contraction uygulanır.
+2. On ikisinin hepsi. $x, y$ köşeleri, $Q_3$'ün bir eşlemeyle birleşen iki 4-döngü $C$ ve $C'$ olarak ayrılışında $C$ içinde olsun, $z$ de üçüncü bir köşe olsun. $z \in C$ ise $C$'nin kalan son köşesi, tamamı duran $C'$ döngüsündeki bir köşeyle eşleşir. $z \in C'$ ise $C - \{x, y\}$ bir ayrıt, $C' - z$ bir yoldur ve $C - \{x, y\}$'ten çıkan iki eşleme ayrıtından biri $z$'yi içermez. Böylece hiçbir $\{x, y, z\}$ kümesi $Q_3$'ü ayırmaz ve @lem:kcon-bad-contraction uygulanır.
 3. $v$'nin dış döngü üzerindeki bir komşusunun komşuları $h$, $v$ ve bir dış döngü köşesi daha olur ve $h$ ile $v$ tek bir köşe olur.
 :::
 
@@ -72,11 +72,11 @@ $12 - 8 + 1 = 5$ yolu vardır, örneğin $P_0 = 000\,001\,011\,010\,000$, $P_1 =
 :::
 
 ::: solution exr:kcon-line-graph
-$L(G')$'de $x'x$'ten $yy'$'ye bir yol, ardışık ayrıtların bir uç paylaştığı $x'x, e_1, \dots, e_{r-1}, yy'$ dizisidir. Burada $e_1$'in ucu $x$, $e_{r-1}$'in ucu $y$'dir, bu yüzden $e_1, \dots, e_{r-1}$, $G$'de $x$'ten $y$'ye bir yol içerir. Tersine, $G$'de $x$'ten $y$'ye bir yol aynı biçimde $L(G')$'de bir yol verir. Böylece $L(G')$'nin iç ayrık yolları $G$'nin ayrıt ayrık yollarını verir ve tersi de geçerlidir. $G$'nin bir ayrıt kümesi, ancak ve ancak $L(G')$'de $x'x$'ten $yy'$'ye giden her yolu keserse $x$'ten $y$'ye giden her yolu keser. $x'x$ ve $yy'$ komşu olmadığından, @thm:kcon-menger teoreminin $L(G')$'deki 2. maddesi, $G$'deki @thm:kcon-menger-edge teoremidir.
+$L(G')$'de $x'x$'ten $yy'$'ye bir yol, ardışık ayrıtların bir uç paylaştığı $x'x, e_1, \dots, e_{r-1}, yy'$ dizisidir. Burada $e_1$'in ucu $x$, $e_{r-1}$'in ucu $y$'dir, bu yüzden $e_1, \dots, e_{r-1}$, $G$'de $x$'ten $y$'ye bir yol içerir. Tersine, $G$'de $x$'ten $y$'ye bir yol aynı biçimde $L(G')$'de bir yol verir. Böylece $L(G')$'nin iç ayrık yolları $G$'nin ayrıt ayrık yollarını verir ve bunun karşıtı da geçerlidir. $G$'nin bir ayrıt kümesi, ancak ve ancak $L(G')$'de $x'x$'ten $yy'$'ye giden her yolu keserse $x$'ten $y$'ye giden her yolu keser. $x'x$ ve $yy'$ komşu olmadığından, @thm:kcon-menger teoreminin $L(G')$'deki 2. maddesi, $G$'deki @thm:kcon-menger-edge teoremidir.
 :::
 
 ::: solution exr:kcon-diameter-two
-$\delta = \delta(G)$ olsun, en küçük ayrıt kesimi $[X, \overline{X}]$'in $k < \delta$ ayrıtı olduğunu varsayalım ve $a = \lvert X \rvert$ alalım. $X$'in bir köşesinin $X$ içinde en çok $a - 1$ komşusu vardır, bu yüzden $\overline{X}$ içinde en az $\delta - a + 1$ komşusu vardır. $a \le \delta$ ise kesimin en az $a(\delta - a + 1) \ge \delta$ ayrıtı vardır, çünkü $a(\delta - a + 1) - \delta = (a - 1)(\delta - a) \ge 0$. Böylece $\lvert X \rvert > \delta > k$ olur ve aynı biçimde $\lvert \overline{X} \rvert > k$. Kesimin $k$ ayrıtı her tarafta en çok $k$ köşeye değer. Bu yüzden bazı $x \in X$ ve $y \in \overline{X}$ köşelerinin kesimin karşı tarafında komşusu yoktur ve ortak komşuları da yoktur, bu bir çelişkidir.
+$\delta = \delta(G)$ olsun, en küçük ayrıt kesimi $[X, \overline{X}]$'in $k < \delta$ ayrıtı olduğunu varsayalım ve $a = \lvert X \rvert$ alalım. $X$'in bir köşesinin $X$ içinde en çok $a - 1$ komşusu vardır, bu yüzden $\overline{X}$ içinde en az $\delta - a + 1$ komşusu vardır. $a \le \delta$ ise kesimin en az $a(\delta - a + 1) \ge \delta$ ayrıtı vardır, çünkü $a(\delta - a + 1) - \delta = (a - 1)(\delta - a) \ge 0$. Böylece $\lvert X \rvert > \delta > k$ olur ve aynı biçimde $\lvert \overline{X} \rvert > k$. Kesimin $k$ ayrıtı her tarafta en çok $k$ köşeye değer. Bu yüzden bir $x \in X$ ve bir $y \in \overline{X}$ köşesinin kesimin karşı tarafında komşusu yoktur ve ortak komşuları da yoktur, bu bir çelişkidir.
 :::
 
 ::: solution exr:kcon-dirac-sharp
@@ -110,11 +110,11 @@ bu bir çelişkidir. En az $2k - 2$ ortalama derece $m \ge (k - 1)n > (k - 1)(n 
 :::
 
 ::: solution exr:kcon-whitney-sharp
-$H_1$ ve $H_2$, $K_{c+1}$'in kopyaları olsun. $H_1$'de $x_1, \dots, x_b$ köşelerini, $H_2$'de $u_1, \dots, u_a$ köşelerini seçin. $i \le a$ için $x_iu_i$ ayrıtlarını ve $a < i \le b$ için $x_iu_a$ ayrıtlarını ekleyin. $b \le c$ olduğundan $H_1$'in bazı köşeleri $c$ derecesinde kalır, bu yüzden $\delta = c$. $\{u_1, \dots, u_a\}$ kümesi ayırır ve $b$ yeni ayrıt bir ayrıt kesimi oluşturur, bu yüzden $\kappa \le a$ ve $\kappa' \le b$. $a$'dan az köşeli bir küme ya da $b \le c$'den az ayrıtlı bir küme, iki kopyayı da bağlantılı bırakır ve $i \le a$ için $x_iu_i$ ayrıtlarından birini ya da yeni ayrıtlardan birini dışarıda bırakır. Böylece $\kappa = a$ ve $\kappa' = b$.
+$H_1$ ve $H_2$, $K_{c+1}$'in kopyaları olsun. $H_1$'de $x_1, \dots, x_b$ köşelerini, $H_2$'de $u_1, \dots, u_a$ köşelerini seçin. $i \le a$ için $x_iu_i$ ayrıtlarını ve $a < i \le b$ için $x_iu_a$ ayrıtlarını ekleyin. $b \le c$ olduğundan $H_1$'in en az bir köşesinin derecesi $c$ olarak kalır, bu yüzden $\delta = c$. $\{u_1, \dots, u_a\}$ kümesi ayırır ve $b$ yeni ayrıt bir ayrıt kesimi oluşturur, bu yüzden $\kappa \le a$ ve $\kappa' \le b$. $a$'dan az köşeli bir küme ya da $b \le c$'den az ayrıtlı bir küme, iki kopyayı da bağlantılı bırakır ve $i \le a$ için $x_iu_i$ ayrıtlarından birini ya da yeni ayrıtlardan birini dışarıda bırakır. Böylece $\kappa = a$ ve $\kappa' = b$.
 :::
 
 ::: solution exr:kcon-fewer-pairs
-Komşu olmayan her ikilinin yerel sayısı en az $k$'dir. $S$, $k$ köşeli bir ayırıcı küme olsun ve $i$, $v_i \notin S$ olan en küçük indeks olsun, yani $i \le k + 1$. $G - S$'nin başka bir bileşenindeki bir $w$ köşesinin indeksi $i$'den büyüktür, $v_i$'ye komşu değildir ve $\kappa(v_i, w) \le k$.
+Komşu olmayan her ikilinin yerel sayısı en az $k$'dir. $S$, $k$ köşeli bir ayırıcı küme olsun ve $i$, $v_i \notin S$ olan en küçük indis olsun, yani $i \le k + 1$. $G - S$'nin başka bir bileşenindeki bir $w$ köşesinin indisi $i$'den büyüktür; $w$, $v_i$'ye komşu değildir ve $\kappa(v_i, w) \le k$.
 
 `Kappa` içinde `best` değişkeni hiçbir zaman $k$'nin altına düşmez. Dış döngüyü `for s := 0; s < n && s <= best; s++` olarak değiştirin; burada `s`, $v_{s+1}$ anlamına gelir. Döngü $s = i - 1$'e ulaşır ve o zaman `best` değeri $k$ olur, bu yüzden $s = k$'den sonra durur. `Local` en çok $(k + 1)n$ kez çalışır.
 :::

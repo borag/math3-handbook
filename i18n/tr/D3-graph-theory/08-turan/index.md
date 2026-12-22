@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $T_r(n)$ Turán çizgesini ve $t_r(n)$ ayrıt sayısını hesaplamak, Turán teoremini tümevarımla ve Zykov simetrileştirmesiyle ispatlamak;
 - Caro-Wei sınırını rastgele bir sıralamayla ispatlamak ve Turán teoremini ondan ve Motzkin-Straus teoreminden elde etmek;
 - üçgen içermeyen ve en küçük derecesi $2n/5$'in üstünde olan bir çizgenin iki parçalı olduğunu ispatlamak;
-- $\operatorname{ex}(n, K_{s,t})$ değerini çift sayımla sınırlamak ve bir projektif düzlemden 4-döngü içermeyen çizgeler kurmak;
+- $\operatorname{ex}(n, K_{s,t})$ değerini çifte sayımla sınırlamak ve bir projektif düzlemden 4-döngü içermeyen çizgeler kurmak;
 - Erdős-Stone teoremini ifade etmek ve onunla $\operatorname{ex}(n, H)$ değerini $o(n^2)$ hatayla bulmak.
 
 ## Ön koşullar

@@ -86,5 +86,5 @@ Tutte'nin “How to draw a graph” makalesini [@tutte1963] ve Hopcroft ile Tarj
 :::
 
 ::: exercise exr:kur-papers-four-color {level=4}
-Gonthier'nin anlatımını [@gonthier2008] ve Robertson, Sanders, Seymour ve Thomas'ın makalesini [@robertson1997] okuyun. Her ispat için okuyucunun neye güvenmesi gerektiğini sıralayın. Sonra Ringel ve Youngs'ın $K_n$ çizgesinin cinsini nasıl belirlediğini [@ringel1968] okuyun ve cinsi $g \ge 1$ olan yüzeyler için neden bilgisayara gerek olmadığını açıklayın.
+Gonthier'nin anlatımını [@gonthier2008] ve Robertson, Sanders, Seymour ve Thomas'ın makalesini [@robertson1997] okuyun. Her ispat için okuyucunun nelere güvenmesi gerektiğini listeleyin. Sonra Ringel ve Youngs'ın $K_n$ çizgesinin cinsini nasıl belirlediğini [@ringel1968] okuyun ve cinsi $g \ge 1$ olan yüzeyler için neden bilgisayara gerek olmadığını açıklayın.
 :::

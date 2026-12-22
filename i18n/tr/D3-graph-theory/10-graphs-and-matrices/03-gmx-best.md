@@ -59,20 +59,20 @@ $\ell_v$ yayları, $r$'ye yönelen bir $T$ köklü yönlü ağacı oluşturur. $
 
 Şimdi her köşe için, $W$'nin ondan çıkan diğer yayları hangi sırayla kullandığını kaydedin. $r$'de bunlar $e_0$ dışındaki $\deg^{+}(r) - 1$ yaydır, $r$ dışındaki bir $v$'de ise $\ell_v$ dışındaki yaylardır. Bu, $\prod_v (\deg^{+}(v) - 1)!$ seçim verir. $T$ ve sıraların $W$'yi belirlediğini, ayrıca her $T$ ve her sıra seçiminin bir $W$'den geldiğini göstereceğiz.
 
-$T$ ve sıralar verildiğinde $e_0$ ile başlayın ve her köşeden, sırasındaki kullanılmamış bir sonraki yayla çıkın; $\ell_v$ ise diğerlerinin hepsinden sonra gelsin. Bu verilerle tek yürüyüş budur, yani $W$ belirlidir. Yürüyüş $r$'den farklı bir $v$ köşesine girdiğinde, $v$'ye giren yay sayısı $v$'den çıkan yay sayısından fazladır, bu yüzden $v$'den çıkan bir yay kullanılmamıştır. Böylece yürüyüş $r$'de durur ve $r$'den çıkan bütün yaylar kullanılmıştır. Bir $u$ köşesinden çıkan bir yayın kullanılmadığını varsayın. O zaman $u \ne r$'dir ve en son gelen $\ell_u$ yayı kullanılmamıştır. Onun bitişi $w$'nin kullanılmamış bir giriş yayı vardır. $w \ne r$ ise yürüyüş $w$'ye eşit sayıda girmiş ve çıkmıştır, bu yüzden $w$'den çıkan kullanılmamış bir yay da vardır ve $\ell_w$ kullanılmamıştır. $T$'yi bu biçimde $r$'ye kadar izleyin. O zaman $r$'nin kullanılmamış bir giriş yayı vardır; oysa yürüyüş $r$'ye çıkış sayısı kadar, yani $\deg^{+}(r) = \deg^{-}(r)$ kez girmiştir. Bu bir çelişkidir. Demek ki yürüyüş bir Euler devresidir, son çıkışları $T$'nin yayları, sıraları da verilen sıralardır.
+$T$ ve sıralar verildiğinde $e_0$ ile başlayın ve her köşeden, sırasındaki kullanılmamış bir sonraki yayla çıkın; $\ell_v$ ise diğerlerinin hepsinden sonra gelsin. Bu verilerle tek yürüyüş budur, yani $W$ belirlidir. Yürüyüş $r$'den farklı bir $v$ köşesine girdiğinde, kullandığı yaylardan $v$'ye girenlerin sayısı $v$'den çıkanların sayısından fazladır, bu yüzden $v$'den çıkan bir yay kullanılmamıştır. Böylece yürüyüş $r$'de durur ve $r$'den çıkan bütün yaylar kullanılmıştır. Bir $u$ köşesinden çıkan bir yayın kullanılmadığını varsayın. O zaman $u \ne r$'dir ve en son gelen $\ell_u$ yayı kullanılmamıştır. Onun bitişi $w$'nin kullanılmamış bir giriş yayı vardır. $w \ne r$ ise yürüyüş $w$'ye eşit sayıda girmiş ve çıkmıştır, bu yüzden $w$'den çıkan kullanılmamış bir yay da vardır ve $\ell_w$ kullanılmamıştır. $T$'yi bu biçimde $r$'ye kadar izleyin. O zaman $r$'nin kullanılmamış bir giriş yayı vardır; oysa yürüyüş $r$'ye çıkış sayısı kadar, yani $\deg^{+}(r) = \deg^{-}(r)$ kez girmiştir. Bu bir çelişkidir. Demek ki yürüyüş bir Euler devresidir, son çıkışları $T$'nin yayları, sıraları da verilen sıralardır.
 :::
 
 @fig:gmx-best ispatı küçük bir çizge üzerinde tersten çalıştırıyor.
 
 ::: figure fig:gmx-best {fig=d3-gmx-best width=0.75}
-$1, 2, 3$ üzerinde, her iki köşe arasında iki yay bulunan tam yönlü çizge. Solda: renkli gösterilen $T = \{2 \to 1, 3 \to 1\}$ köklü yönlü ağacı ve ilk yay $e_0 = 1 \to 2$. Sağda: bunun verdiği $1, 2, 3, 2, 1, 3, 1$ Euler devresi; yaylar sırayla numaralanmıştır. Burada $\tau_1 = 3$ ve her çıkış derecesi 2'dir, yani $\operatorname{ec} = 3$.
+$1, 2, 3$ üzerinde, herhangi iki köşe arasında iki yönde de yay bulunan tam yönlü çizge. Solda: renkli gösterilen $T = \{2 \to 1, 3 \to 1\}$ köklü yönlü ağacı ve ilk yay $e_0 = 1 \to 2$. Sağda: bunun verdiği $1, 2, 3, 2, 1, 3, 1$ Euler devresi; yaylar sırayla numaralanmıştır. Burada $\tau_1 = 3$ ve her çıkış derecesi 2'dir, yani $\operatorname{ec} = 3$.
 :::
 
-## de Bruijn dizilerini saymak
+## De Bruijn dizilerini saymak
 
 @def:dig-de-bruijn-graph içindeki $B(k, n)$ de Bruijn çizgesinin bir Euler devresi bir de Bruijn dizisi verir ve her dizi tek bir devreden gelir. Bu yüzden de Bruijn dizilerinin sayısı, kaydırmalar farkıyla, $\operatorname{ec}(B(k, n))$'dir.
 
-::: proposition prop:gmx-de-bruijn-count (de Bruijn dizilerinin sayısı)
+::: proposition prop:gmx-de-bruijn-count (De Bruijn dizilerinin sayısı)
 $k \ge 2$ ve $n \ge 2$ için, $k$ ve $n$ değerlerine ait de Bruijn dizileri kaydırmalar farkıyla tam olarak $(k!)^{k^{n-1}}/k^n$ tanedir.
 :::
 
@@ -88,5 +88,5 @@ $k = 2$ için bu $2^{2^{n-1} - n}$'dir; Bölüm 9'daki de Bruijn sayımıdır. $
 ::: check chk:gmx-best
 1. $n$ köşeli yönlü döngü için $\tau_r$ değerini bulun ve onun için @eq:gmx-best denklemini kontrol edin.
 2. Bir köşedeki iki ilmek bir yönlü çizge oluşturur. Euler devrelerini @eq:gmx-best ile sayın.
-3. Bir yönlü çizgede 1'den 2'ye iki yay ve 2'den 1'e iki yay var. $\tau_1$ ve $\operatorname{ec}$ değerlerini bulun ve devreleri sıralayın.
+3. Bir yönlü çizgede 1'den 2'ye iki yay ve 2'den 1'e iki yay var. $\tau_1$ ve $\operatorname{ec}$ değerlerini bulun ve devreleri listeleyin.
 :::

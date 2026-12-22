@@ -17,12 +17,12 @@ Bir $G$ çizgesinin ancak ve ancak $G$'nin köşelerinden oluşan her $S$ kümes
 ::: lean thm:gmat-tutte
 :::
 
-İspat, mükemmel eşleme ortaya çıkmadığı sürece $G$'ye ayrıt ekler. Ayrıtlar koşulun bozulmasına yardım etmez. $e$ ayrıtı, $G - S$'nin iki bileşenini birleştirsin. O zaman iki tek bileşen bir çift bileşen olur, bir tek ve bir çift bileşen bir tek bileşen olur ya da iki çift bileşen bir çift bileşen olur. Yani her $S$ için $\operatorname{odd}(G + e - S) \le \operatorname{odd}(G - S)$ olur.
+İspat, mükemmel eşleme ortaya çıkmadığı sürece $G$'ye ayrıt ekler. Ayrıtlar koşulun bozulmasına yardım etmez. $e$ ayrıtı, $G - S$'nin iki bileşenini birleştirsin. O zaman şu üç durumdan biri olur: köşe sayıları tek olan iki bileşen, köşe sayısı çift olan bir bileşende birleşir; köşe sayısı tek olan bir bileşen ile çift olan bir bileşen, köşe sayısı tek olan bir bileşende birleşir; köşe sayıları çift olan iki bileşen, köşe sayısı çift olan bir bileşende birleşir. Yani her $S$ için $\operatorname{odd}(G + e - S) \le \operatorname{odd}(G - S)$ olur.
 
 ::: proof
 @eq:match-tutte-condition gerekliliği verdi. Karşıtı için $G$ koşulu sağlasın ve $G$'nin mükemmel eşlemesi olmadığını varsayalım. $S = \emptyset$ kümesi $\operatorname{odd}(G) = 0$ verir, yani $n$ çifttir. Çizgenin mükemmel eşlemesi olmadığı sürece $G$'ye ayrıtları birer birer ekleyin. Sonuç, $G$'nin köşeleri üzerinde mükemmel eşlemesi olmayan bir $G^*$ çizgesidir ve her yeni ayrıt bir mükemmel eşleme oluştururdu. Yukarıdaki gözleme göre $G^*$ de koşulu sağlar. $S$, $G^*$'nin diğer bütün köşelere komşu olan köşelerinin kümesi olsun.
 
-Önce $G^* - S$'nin her bileşeninin tam çizge olduğunu varsayalım. $G^*$'nin bir mükemmel eşlemesini kurarız ve bu bir çelişkidir. Koşul en çok $\lvert S \rvert$ tek bileşen verir. Her tek bileşenin bir köşesini $S$'nin kendi köşesiyle eşleyin; bu mümkündür, çünkü $S$'nin her köşesi bütün köşelere komşudur. Her bileşenin geri kalanı çift sayıda köşeye sahiptir ve tamdır, bu yüzden mükemmel eşlemesi vardır. $S$'nin hâlâ serbest olan köşeleri bir tam çizge oluşturur. Bunların sayısı $\lvert S \rvert - \operatorname{odd}(G^* - S)$, @prop:gmat-deficiency-parity ile çifttir, bu yüzden onların da bir mükemmel eşlemesi vardır. @fig:gmat-tutte-proof bu durumu gösterir.
+Önce $G^* - S$'nin her bileşeninin tam çizge olduğunu varsayalım. $G^*$'nin bir mükemmel eşlemesini kurarız ve bu bir çelişkidir. Koşul en çok $\lvert S \rvert$ tek bileşen verir. Her tek bileşenin bir köşesini $S$'nin yalnız ona ayrılan bir köşesiyle eşleyin; bu mümkündür, çünkü $S$'nin her köşesi bütün köşelere komşudur. Her bileşenin geri kalanı çift sayıda köşeye sahiptir ve tamdır, bu yüzden mükemmel eşlemesi vardır. $S$'nin hâlâ serbest olan köşeleri bir tam çizge oluşturur. Bunların sayısı $\lvert S \rvert - \operatorname{odd}(G^* - S)$, @prop:gmat-deficiency-parity ile çifttir, bu yüzden onların da bir mükemmel eşlemesi vardır. @fig:gmat-tutte-proof bu durumu gösterir.
 
 ::: figure fig:gmat-tutte-proof {fig=d3-gmat-tutte-proof width=0.6}
 İspatın ilk durumu. İçi boş $s_1$ ve $s_2$ köşeleri $S$'yi oluşturur ve $G^* - S$'nin bileşenleri tamdır. Kalın ayrıtlar, ispatın kurduğu mükemmel eşlemeyi oluşturur: $s_1$, $x$'i alır, $s_2$ üçgenden $a$'yı alır ve geri kalanlar bileşenlerin içinde çiftlenir.
@@ -46,7 +46,7 @@ En çok iki köprüsü olan her kübik çizgenin mükemmel eşlemesi vardır.
 :::
 
 ::: proof
-$S$ köşelerin bir kümesi olsun ve $K$, $S$'ye $m_K$ ayrıtı olan $G - S$'nin bir tek bileşeni olsun. @thm:match-petersen ispatındaki gibi $m_K$ tektir. $m_K = 1$ ise bu tek ayrıt bir köprüdür ve farklı bileşenler farklı köprüler verir. Yani en çok iki tek bileşen için $m_K = 1$ olur ve diğerleri için $m_K \ge 3$ olur. $S$'nin köşeleri en çok $3 \lvert S \rvert$ ayrıtın uçlarıdır, bu yüzden
+$S$ köşelerin bir kümesi olsun ve $K$, $G - S$'nin köşe sayısı tek olan ve $S$'ye $m_K$ ayrıtı bulunan bir bileşeni olsun. @thm:match-petersen ispatındaki gibi $m_K$ tek sayıdır. $m_K = 1$ ise bu tek ayrıt bir köprüdür ve farklı bileşenler farklı köprüler verir. Yani en çok iki tek bileşen için $m_K = 1$ olur ve diğerleri için $m_K \ge 3$ olur. $S$'nin köşeleri en çok $3 \lvert S \rvert$ ayrıtın uçlarıdır, bu yüzden
 $$ 3 \operatorname{odd}(G - S) - 4 \le \sum_K m_K \le 3 \lvert S \rvert . $$
 Böylece $\operatorname{odd}(G - S) \le \lvert S \rvert + 4/3$ ve $\operatorname{odd}(G - S) \le \lvert S \rvert + 1$ olur. Kübik bir çizgede $3n = 2m$ olduğundan $n$ çifttir ve @prop:gmat-deficiency-parity, $\operatorname{odd}(G - S) - \lvert S \rvert$ sayısını çift yapar. Yani $\operatorname{odd}(G - S) \le \lvert S \rvert$ olur ve @thm:gmat-tutte uygulanır.
 :::
@@ -71,7 +71,7 @@ $H - S$ içinde $Y - S$'nin köşeleri tek bir bileşende yer alır. Diğer her 
 :::
 
 ::: check chk:gmat-tutte
-1. $G - S$'nin iki tek bileşeni arasına bir ayrıt eklemenin $\operatorname{odd}(G - S)$ sayısını 2 azalttığını gösterin.
+1. $G - S$'nin köşe sayısı tek olan iki bileşeni arasına bir ayrıt eklemenin $\operatorname{odd}(G - S)$ sayısını 2 azalttığını gösterin.
 2. @thm:gmat-tutte ispatında $d$'deki $M_1$ ayrıtı neden $G^*$'nin bir ayrıtıdır?
 3. Tek bir köprüsü olan bir kübik çizge çizin ve onun bir mükemmel eşlemesini bulun.
 :::

@@ -20,7 +20,7 @@ Bu test, bu kitabın D1 Ayrık Matematik ve A1 Doğrusal Cebir kitaplarından ku
 
 ## Eşlemeler
 
-6. Hall teoremini ifade edin. Parçaları $\{a, b, c, d\}$ ve $\{1, 2, 3, 4\}$ olan iki parçalı çizgede $a$, $b$ ve $c$ köşeleri yalnızca 1 ve 2'ye komşudur, $d$ ise 3 ve 4'e komşudur. $a$, $b$, $c$ ve $d$'yi kapsayan bir eşleme var mıdır? Hall koşulunun bozulduğu bir küme varsa onu adlandırın.
+6. Hall teoremini ifade edin. Parçaları $\{a, b, c, d\}$ ve $\{1, 2, 3, 4\}$ olan iki parçalı çizgede $a$, $b$ ve $c$ köşeleri yalnızca 1 ve 2'ye komşudur, $d$ ise 3 ve 4'e komşudur. $a$, $b$, $c$ ve $d$'yi örten bir eşleme var mıdır? Hall koşulunun bozulduğu bir küme varsa onu adlandırın.
 7. $P$ yolunun köşeleri sırayla $1, \dots, 6$'dır ve $M = \{23, 45\}$, $P$'nin bir eşlemesidir. $M$ için bir artırıcı yol ve onun verdiği daha büyük eşlemeyi bulun. Berge teoremini ifade edin.
 8. Kőnig teoremini ifade edin. $K_{2,3}$ için bir en büyük eşleme ve bir en küçük köşe örtüsü bulun.
 

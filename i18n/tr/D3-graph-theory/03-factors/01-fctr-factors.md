@@ -26,7 +26,7 @@ $k \ge 0$ olsun. $G$'nin bir **k-faktör**ü (k-factor), $G$'nin her köşesinin
 ::: lean def:fctr-k-factor
 :::
 
-Bir 1-faktörün ayrıtları bir mükemmel eşleme oluşturur ve her mükemmel eşleme bir 1-faktörün ayrıt kümesidir. Bir 2-faktör, birlikte bütün köşelerden geçen ayrık döngülerin bir kümesidir. Hamilton döngüsü, yalnızca bir döngüden oluşan bir 2-faktördür. $n$ köşeli bir çizgenin bir $k$-faktörünün $kn/2$ ayrıtı vardır, bu yüzden $kn$ çifttir. Özellikle köşe sayısı tek olan bir çizgenin 1-faktörü yoktur.
+Bir 1-faktörün ayrıtları bir mükemmel eşleme oluşturur ve her mükemmel eşleme bir 1-faktörün ayrıt kümesidir. Bir 2-faktör, birlikte bütün köşelerden geçen ayrık döngülerin bir kümesidir. Hamilton döngüsü, yalnızca bir döngüden oluşan bir 2-faktördür. $n$ köşeli bir çizgenin bir $k$-faktörünün $kn/2$ ayrıtı vardır, bu yüzden $kn$ çifttir. Özellikle köşe sayısı tek sayı olan bir çizgenin 1-faktörü yoktur.
 
 ::: definition def:fctr-factorization (Faktörizasyon)
 $G$'nin bir *faktörizasyonu*, ayrıt kümeleri $E(G)$'yi bölüntüleyen, $G$'nin faktörlerinden oluşan bir kümedir. 1-faktörlerden oluşan bir faktörizasyona **1-faktörizasyon** (1-factorization), 2-faktörlerden oluşan bir faktörizasyona **2-faktörizasyon** (2-factorization) denir. Bir çizgenin 1-faktörizasyonu ya da 2-faktörizasyonu varsa çizgeye sırasıyla *1-faktörize edilebilir* ya da *2-faktörize edilebilir* denir.
@@ -48,7 +48,7 @@ Her $n \ge 1$ için $K_{2n}$ tam çizgesinin bir 1-faktörizasyonu vardır.
 ::: proof
 @prop:col-round-robin, $K_{2n}$ için $2n - 1$ renkli bir ayrıt boyama verir. Her renk sınıfı bir eşlemedir, bu yüzden en çok $n$ ayrıtı vardır. $2n - 1$ sınıfta $n(2n - 1)$ ayrıt vardır, bu yüzden her sınıfın tam olarak $n$ ayrıtı vardır ve her sınıf bir mükemmel eşlemedir.
 
-Boyamayı açık biçimde yazalım. $\infty$ ve $0, 1, \dots, 2n - 2$ köşelerini alın ve aritmetiği $2n - 1$ modülünde yapın. $i = 0, \dots, 2n - 2$ için $F_i$ faktörünün ayrıtları $\infty i$ ayrıtı ve $j = 1, \dots, n - 1$ için $\{i - j, i + j\}$ ayrıtlarıdır. $a, b \ne \infty$ olan bir $ab$ ayrıtı, $a + b \equiv 2i$ olduğunda $F_i$ içindedir. $2n - 1$ tek olduğu için 2'nin $2n - 1$ modülünde tersi vardır, dolayısıyla böyle tek bir $i$ vardır. $\infty a$ ayrıtı yalnızca $F_a$ içindedir.
+Boyamayı açık biçimde yazalım. $\infty$ ve $0, 1, \dots, 2n - 2$ köşelerini alın ve aritmetiği $2n - 1$ modülünde yapın. $i = 0, \dots, 2n - 2$ için $F_i$ faktörünün ayrıtları $\infty i$ ayrıtı ve $j = 1, \dots, n - 1$ için $\{i - j, i + j\}$ ayrıtlarıdır. $a, b \ne \infty$ olan bir $ab$ ayrıtı, $a + b \equiv 2i$ olduğunda $F_i$ içindedir. $2n - 1$ tek sayı olduğu için 2'nin $2n - 1$ modülünde tersi vardır, dolayısıyla böyle tek bir $i$ vardır. $\infty a$ ayrıtı yalnızca $F_a$ içindedir.
 :::
 
 Sıradaki teoremin ispatı bir seferde bir mükemmel eşlemeyi çıkarır.

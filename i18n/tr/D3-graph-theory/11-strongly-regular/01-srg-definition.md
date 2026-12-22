@@ -12,8 +12,8 @@ Bir düzenli çizgede her köşenin komşu sayısı aynıdır. Güçlü düzenli
 $G$, $n$ köşeli, ne tam çizge ne de ayrıtsız olan bir çizge olsun. Aşağıdaki koşullar sağlanıyorsa $G$ çizgesine $(n, k, a, c)$ parametreli bir **güçlü düzenli çizge** (strongly regular graph) denir:
 
 1. her köşenin derecesi $k$'dır;
-2. komşu olan her iki köşenin tam $a$ ortak komşusu vardır;
-3. komşu olmayan, birbirinden farklı her iki köşenin tam $c$ ortak komşusu vardır.
+2. komşu olan herhangi iki köşenin tam $a$ ortak komşusu vardır;
+3. komşu olmayan, birbirinden farklı herhangi iki köşenin tam $c$ ortak komşusu vardır.
 :::
 
 ::: lean def:srg-strongly-regular
@@ -23,7 +23,7 @@ $K_n$ çizgesini ve tümleyenini hariç tutarız, çünkü bunlar için $a$ ile 
 
 ## Örnekler
 
-$C_5$ döngü çizgesi $(5, 2, 0, 1)$ parametreleriyle güçlü düzenlidir. Komşu iki köşenin ortak komşusu yoktur. Komşu olmayan iki köşenin ortak komşusu ise aralarındaki köşe ortak komşudur.
+$C_5$ döngü çizgesi $(5, 2, 0, 1)$ parametreleriyle güçlü düzenlidir. Komşu iki köşenin ortak komşusu yoktur. Komşu olmayan iki köşenin ortak komşusu ise aralarındaki köşedir.
 
 Petersen çizgesinin köşeleri $\{1, \dots, 5\}$ kümesinin 2 elemanlı alt kümeleridir ve ayrık alt kümeler komşudur (@def:graph-petersen). Ayrık iki $A$ ve $B$ alt kümesi beş elemandan dördünü örter, bu yüzden ikisiyle de ayrık olan bir 2 elemanlı alt küme yoktur. Bir ortak elemanı olan $A$ ve $B$ alt kümeleri üç elemanı örter ve kalan iki eleman, ikisiyle de ayrık olan tek 2 elemanlı alt kümeyi oluşturur. Demek ki Petersen çizgesinin parametreleri $(10, 3, 0, 1)$'dir.
 

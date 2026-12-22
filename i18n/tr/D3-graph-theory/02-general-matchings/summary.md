@@ -10,7 +10,7 @@ reviewed_by: ""
 - Engel, eksikliğe ulaşan bir $S$ kümesidir. Bir eşlemenin en büyük olduğunu ispatlar ve her en büyük eşleme onu örter.
 - Her $v$ için $G - v$'nin bir mükemmel eşlemesi varsa $G$ çizgesi faktör-kritiktir. Bunlar, tek kulak ayrışımı olan çizgelerdir.
 - Gallai-Edmonds kümeleri $D$, $A$ ve $C$ bütün en büyük eşlemeleri anlatır: $G[D]$ çizgesinin bileşenleri faktör-kritiktir, $G[C]$ çizgesinin bir mükemmel eşlemesi vardır ve $A$, $G[D]$ çizgesinin farklı bileşenlerine eşlenir.
-- Edmonds'ın çiçek algoritması alterne ağaçlar büyütür, tek uzunlukta döngüleri daraltır ve $n^3$ ile orantılı sürede bir en büyük eşleme ile bir engel bulur.
+- Edmonds'ın çiçek algoritması alterne ağaçlar büyütür, uzunluğu tek sayı olan döngüleri daraltır ve $n^3$ ile orantılı sürede bir en büyük eşleme ile bir engel bulur.
 - Gallai özdeşlikleri: $\alpha + \beta = n$ ve $\nu + \beta' = n$. Bir en büyük eşleme, en küçük bir ayrıt örtüsüne genişletilebilir.
 
 ## Semboller

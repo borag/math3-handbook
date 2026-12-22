@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Göring'in Menger teoreminin ispatı kısadır ama yolların nasıl bulunacağını söylemez. D1, iki parçalı bir çizgenin en büyük eşlemesini [[augmenting-path|artırıcı yollarla]] buldu (@alg:bipartite-matching). Aynı fikir ayrık yolları da bulur ve en iyi yönlü çizgelerde çalışır.
+Göring'in Menger teoreminin ispatı kısadır ama yolların nasıl bulunacağını söylemez. D1, iki parçalı bir çizgenin en büyük eşlemesini [[augmenting-path|artırıcı yollarla]] buldu (@alg:bipartite-matching). Aynı fikir ayrık yolları da bulur ve en iyi biçimde yönlü çizgelerde çalışır.
 
 ## Yönlü çizgeler
 
@@ -29,7 +29,7 @@ Bir eşitsizlik Kısım 5'teki gibidir, öbürü bir algoritmadan gelir.
 
 ## Birim akışlar ve artık çizge
 
-Algoritma çalışırken bir yol bir yayını başka bir yola bırakabilir, bu yüzden algoritma yalnızca kullanılan yayların kümesini tutar. $s$'den $t$'ye bir [birim akış]{.idx}, $s$ ve $t$ dışındaki her köşede içeri giren yay sayısı ile dışarı çıkan yay sayısı eşit olan bir $F$ yay kümesidir. Akışın [değer]{.idx}i, $s$'den çıkan $F$ yaylarının sayısından $s$'ye giren $F$ yaylarının sayısının çıkarılmasıyla bulunur. $s$'den $t$'ye $k$ tane yay ayrık yolun birleşimi, değeri $k$ olan bir birim akıştır ve bunun karşıtı da doğrudur.
+Algoritma çalışırken bir yol bir yayını başka bir yola bırakabilir, bu yüzden algoritma yalnızca kullanılan yayların kümesini tutar. $s$'den $t$'ye bir [birim akış]{.idx}, $s$ ve $t$ dışındaki her köşede köşeye giren $F$ yaylarının sayısı ile köşeden çıkan $F$ yaylarının sayısı eşit olacak biçimde seçilmiş bir $F$ yay kümesidir. Akışın [değer]{.idx}i, $s$'den çıkan $F$ yaylarının sayısından $s$'ye giren $F$ yaylarının sayısının çıkarılmasıyla bulunur. $s$'den $t$'ye $k$ tane yay ayrık yolun birleşimi, değeri $k$ olan bir birim akıştır ve bunun karşıtı da doğrudur.
 
 ::: lemma lem:kcon-flow-paths (Birim akış kendi yollarını içerir)
 Değeri $k$ olan bir birim akış, $s$'den $t$'ye yay ayrık $k$ yönlü yol içerir.
@@ -61,7 +61,7 @@ Sonraki ispat algoritmanın doğru olduğunu gösterir, dolayısıyla @thm:kcon-
 ::: proof
 Her adımdan sonra $F$ bir birim akıştır ve değeri bir artar. Gerçekten de yolun bir $uv$ yayını alın. $uv$'yi $F$'ye eklemek ya da $vu$'yu $F$'den çıkarmak, $u$'daki çıkan yay eksi giren yay dengesine bir ekler, $v$'deki dengeden bir alır. Yani denge yalnızca $s$ ve $t$'de değişir.
 
-Şimdi arama $X$ kümesiyle durmuş olsun, yani $s \in X$ ve $t \notin X$. $u \in X$ ve $v \notin X$ olan bir $uv$ yayı $F$'dedir, çünkü aksi hâlde $D_F$'de $uv$ yayı vardır ve arama $v$'ye ulaşır. $v \notin X$ ve $u \in X$ olan bir $vu$ yayı $F$'de değildir, aynı nedenle, bu kez $D_F$'nin $uv$ yayıyla. Dengeyi $X$ üzerinde toplayın: yalnızca $s$ sayılır ve $X$'in içindeki yaylar birbirini götürür. Yani $F$'nin değeri olan $k$, $D$'nin $X$'ten dışarıya giden yaylarının sayısıdır. Bu yaylar $s$'den $t$'ye giden her yönlü yolla kesişir ve @lem:kcon-flow-paths gereğince $F$, yay ayrık $k$ yol içerir.
+Şimdi arama $X$ kümesiyle durmuş olsun, yani $s \in X$ ve $t \notin X$. $u \in X$ ve $v \notin X$ olan bir $uv$ yayı $F$'dedir, çünkü aksi hâlde $D_F$'de $uv$ yayı vardır ve arama $v$'ye ulaşır. $v \notin X$ ve $u \in X$ olan bir $vu$ yayı aynı nedenle $F$'de değildir; bu kez $D_F$'de $uv$ yayı bulunurdu. Dengeyi $X$ üzerinde toplayın: yalnızca $s$ sayılır ve $X$'in içindeki yaylar birbirini götürür. Yani $F$'nin değeri olan $k$, $D$'nin $X$'ten dışarıya giden yaylarının sayısıdır. Bu yaylar $s$'den $t$'ye giden her yönlü yolla kesişir ve @lem:kcon-flow-paths gereğince $F$, yay ayrık $k$ yol içerir.
 :::
 
 Her adım bir yolu $n + m$ ile orantılı sürede bulur ve en çok $\deg^{+}(s)$ adım vardır, çünkü her yol $s$'den kendi yayıyla çıkar. Yani algoritma $\deg^{+}(s)(n + m)$ ile orantılı sürede çalışır. @fig:kcon-augment iki adımlı bir çalışmayı gösteriyor.

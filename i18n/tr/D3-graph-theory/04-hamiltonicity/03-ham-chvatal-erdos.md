@@ -13,7 +13,7 @@ $G$ çizgesinin $n \ge 3$ köşesi olsun. $\kappa(G) \ge \alpha(G)$ ise $G$ bir 
 :::
 
 ::: proof
-$k = \kappa(G)$ yazalım. $\alpha(G) = 1$ ise $G = K_n$ olur ve bu bir Hamilton çizgesidir. Öyleyse $\alpha(G) \ge 2$ olsun. O zaman $k \ge 2$ olur ve $G$'nin bir döngüsü vardır. $C$ en uzun döngülerden biri olsun. @prop:kcon-dirac-cycle gereğince her $k$ köşe ortak bir döngü üzerindedir, bu yüzden $C$'nin en az $k$ köşesi vardır.
+$k = \kappa(G)$ yazalım. $\alpha(G) = 1$ ise $G = K_n$ olur ve bu bir Hamilton çizgesidir. Öyleyse $\alpha(G) \ge 2$ olsun. O zaman $k \ge 2$ olur ve $G$'nin bir döngüsü vardır. $C$ en uzun döngülerden biri olsun. @prop:kcon-dirac-cycle gereğince herhangi $k$ köşe ortak bir döngü üzerindedir, bu yüzden $C$'nin en az $k$ köşesi vardır.
 
 Bir $x$ köşesinin $C$ üzerinde olmadığını varsayalım. Yelpaze lemması (@lem:kcon-fan) gereğince $x$'ten $V(C)$'ye giden, yalnızca $x$'i ortak kullanan ve $C$ ile yalnızca $u_1, \dots, u_k$ uç köşelerinde kesişen $k$ tane $P_1, \dots, P_k$ yolu vardır. $C$ boyunca bir yön seçelim ve $u_i^+$, $u_i$'den sonra gelen köşe olsun. Üç olgu göstereceğiz. Her biri, aksi hâlde $C$'den daha uzun bir döngü bulunacağını söyler.
 

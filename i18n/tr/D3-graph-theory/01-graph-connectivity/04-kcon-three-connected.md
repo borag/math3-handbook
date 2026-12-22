@@ -11,7 +11,7 @@ Kulak ayrışımı, 2-bağlantılı bir çizgeyi bir döngüden kurar. 3-bağlan
 ## Daraltma
 
 ::: definition def:kcon-contraction (Bir ayrıtın daraltılması)
-$e = xy$, bir $G$ çizgesinin bir ayrıtı olsun. $e$'nin **daraltma** (contraction) işlemi $G/e$ çizgesini verir. Bu işlem $x$ ve $y$ köşelerini siler, yeni bir $v_e$ köşesi ekler ve $v_e$'yi, $G$'de $x$'e ya da $y$'ye komşu olan her köşeye bağlar.
+$e = xy$, bir $G$ çizgesinin bir ayrıtı olsun. $e$'nin **daraltma** (contraction) işlemi $G/e$ çizgesini verir. Bu işlem $x$ ve $y$ köşelerini siler, yeni bir $v_e$ köşesi ekler ve $v_e$'yi, $G$'de $x$'e ya da $y$'ye komşu olan diğer her köşeye bağlar.
 :::
 
 ::: lean def:kcon-contraction
@@ -48,7 +48,7 @@ $K_4$'ten farklı her 3-bağlantılı $G$ çizgesinin, $G/e$ çizgesini 3-bağla
 
 Hiçbir ayrıtın iyi olmadığını varsayalım. @lem:kcon-bad-contraction gereğince her $xy$ ayrıtı için $\{x, y, z\}$ kümesinin $G$'yi ayırdığı bir $z$ köşesi vardır. Bütün $xy$ ayrıtları ve bu tür $z$ köşeleri arasından, $G - \{x, y, z\}$ çizgesinin en az köşeli bir $C$ bileşeni olacak biçimde seçim yapalım. Gözlem gereğince $z$ köşesinin $C$ içinde bir $v$ komşusu vardır. $zv$ ayrıtı da kötüdür, yani $\{z, v, w\}$ kümesinin $G$'yi ayırdığı bir $w$ köşesi vardır.
 
-$xy$ bir ayrıt olduğundan, $w$ olmayan $x$ ve $y$ köşeleri $G - \{z, v, w\}$ çizgesinin aynı bileşeninde yer alır. Bu yüzden $G - \{z, v, w\}$ çizgesinin, ne $x$'i ne de $y$'yi içeren bir $D$ bileşeni vardır. Gözlem gereğince $v$ köşesinin $D$ içinde bir $u$ komşusu vardır. Bu $u$, $x$, $y$ ya da $z$ değildir, dolayısıyla $G - \{x, y, z\}$ içindedir ve $v \in C$ köşesine komşudur. Bu nedenle $u \in C$ olur. Şimdi $D$, $G - \{x, y, z\}$ çizgesinin $C$ ile kesişen bağlantılı bir alt çizgesidir, yani $D \subseteq C$ olur. Üstelik $v \in C$ köşesi $D$ içinde değildir. Böylece $D$, $C$'den daha az köşeye sahiptir ve bu, $C$'nin seçimiyle çelişir.
+$xy$ bir ayrıt olduğundan, $x$ ve $y$ köşelerinden $w$'den farklı olanlar $G - \{z, v, w\}$ çizgesinin aynı bileşeninde yer alır. Bu yüzden $G - \{z, v, w\}$ çizgesinin, ne $x$'i ne de $y$'yi içeren bir $D$ bileşeni vardır. Gözlem gereğince $v$ köşesinin $D$ içinde bir $u$ komşusu vardır. Bu $u$, $x$, $y$ ya da $z$ değildir, dolayısıyla $G - \{x, y, z\}$ içindedir ve $v \in C$ köşesine komşudur. Bu nedenle $u \in C$ olur. Şimdi $D$, $G - \{x, y, z\}$ çizgesinin $C$ ile kesişen bağlantılı bir alt çizgesidir, yani $D \subseteq C$ olur. Üstelik $v \in C$ köşesi $D$ içinde değildir. Böylece $D$, $C$'den daha az köşeye sahiptir ve bu, $C$'nin seçimiyle çelişir.
 :::
 
 Böylece iyi ayrıtları daraltmak, herhangi bir 3-bağlantılı çizgeden $K_4$'e iner. Yukarı çıkış yolu, daraltmanın tersi olan ve çizgeyi 3-bağlantılı tutan bir [köşe bölme]{.idx} işlemidir.
@@ -74,7 +74,7 @@ $n \ge 3$ için $W_n$ **tekerlek** (wheel) çizgesi, [dış döngü]{.idx} adı 
 
 $W_3$ tekerleği $K_4$'tür ve @fig:kcon-contraction içindeki ortadaki çizge $W_4$'tür. Her tekerlek 3-bağlantılıdır: merkez çıkarılınca bir döngü kalır ve merkez bütün diğer köşelere bağlıdır. $n \ge 4$ için $W_n$'nin bir dış döngü ayrıtının daraltılması $W_{n-1}$'i verir. Bir kolun daraltılmasıyla elde edilen çizge 3-bağlantılı değildir.
 
-Tutte daha fazlasını sordu: hiçbir ayrıtı birleştirmeyen, yani $e$'nin hiçbir üçgen üzerinde olmadığı bir daraltma. Tekerlekler, bunun mümkün olmadığı çizgelerdir. $n \ge 4$ olan $W_n$ içinde herhangi bir ayrıtın silinmesi 2 dereceli bir köşe bırakır ve her dış döngü ayrıtı merkezle bir üçgen üzerindedir.
+Tutte daha fazlasını istedi: hiçbir ayrıtı birleştirmeyen, yani $e$'nin hiçbir üçgen üzerinde olmadığı bir daraltma. Tekerlekler, bunun mümkün olmadığı çizgelerdir. $n \ge 4$ olan $W_n$ içinde herhangi bir ayrıtın silinmesi 2 dereceli bir köşe bırakır ve her dış döngü ayrıtı merkezle bir üçgen üzerindedir.
 
 ::: theorem thm:kcon-tutte-wheel (Tutte tekerlek teoremi)
 $G$, tekerlek olmayan 3-bağlantılı bir çizge olsun. O zaman $G$'nin, $G - e$ çizgesini 3-bağlantılı yapan ya da hiçbir üçgen üzerinde olmayıp $G/e$ çizgesini 3-bağlantılı yapan bir $e$ ayrıtı vardır.

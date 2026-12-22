@@ -40,7 +40,7 @@ $G$, $k$-kritik bir çizge olsun.
 ::: exercise exr:vcol-wheel-polynomial {level=2 compute=true}
 $W_n$, dış döngüsünde $n$ köşe bulunan tekerlek çizgesi olsun. Şunu gösterin:
 $$ P(W_n, k) = k \bigl( (k - 2)^n + (-1)^n (k - 2) \bigr) . $$
-Buradan çift ve tek $n$ için $\chi(W_n)$ değerini çıkarın. Formülü $3 \le n \le 8$ için `examples/D1/coloring` içindeki `ChromaticPolynomial` ve `Wheel(n)` çizgesiyle kontrol edin.
+Buradan çift ve tek $n$ için $\chi(W_n)$ değerini çıkarın. Formülü $3 \le n \le 8$ için `ChromaticPolynomial` ve `examples/D1/coloring` içindeki `Wheel(n)` çizgesiyle kontrol edin.
 :::
 
 ::: exercise exr:vcol-components {level=2}
@@ -54,7 +54,7 @@ Buradan çift ve tek $n$ için $\chi(W_n)$ değerini çıkarın. Formülü $3 \l
 
 1. $W_5$ çizgesinin ve @fig:vcol-hajos içindeki Moser iğinin $\chi = 4$ olduğunu ve herhangi bir ayrıt çıkarılınca $\chi = 3$ olduğunu kontrol edin.
 2. Ayrıtlar üzerindeki bu testin iki çizgenin de 4-kritik olduğunu neden gösterdiğini açıklayın.
-3. Dış döngü çift uzunlukta olan hiçbir tekerleğin neden 4-kritik olmadığını açıklayın.
+3. Dış döngüsünün uzunluğu çift sayı olan hiçbir tekerleğin neden 4-kritik olmadığını açıklayın.
 :::
 
 ::: exercise exr:vcol-zykov {level=3}

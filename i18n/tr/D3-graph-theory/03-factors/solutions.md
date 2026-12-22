@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:fctr-claw-free
 1. $K_{2,3}$ pençesiz değildir: iki köşeli parçadaki bir köşenin üç komşusu vardır ve bunlar birbirine komşu değildir. Sekizyüzlü pençesizdir: bir köşenin dört komşusu bir 4-döngü oluşturur ve bir 4-döngünün herhangi üç köşesi arasında komşu iki köşe bulunur.
-2. Yeni bileşende $s$'den gelen $1$ köşe, $a$ tek bileşenin her birinden tek sayıda köşe ve öbür bileşenlerden çift sayıda köşe vardır. Bu yüzden köşe sayısının paritesi $1 + a$'nın paritesiyle aynıdır.
+2. Yeni bileşende $s$'den gelen $1$ köşe, köşe sayısı tek olan $a$ bileşenin her birinden tek sayıda köşe ve öbür bileşenlerden çift sayıda köşe vardır. Bu yüzden köşe sayısının paritesi $1 + a$'nın paritesiyle aynıdır.
 3. Petersen çizgesinde üçgen yoktur, bu yüzden bir köşenin üç komşusu ikişer ikişer komşu değildir ve köşeyle birlikte bir pençe oluşturur. @fig:fctr-every-edge içindeki resim bir mükemmel eşleme gösteriyor.
 :::
 
@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:fctr-small
-1. $K_4$ için: $\{01, 23\}$, $\{02, 13\}$, $\{03, 12\}$. Parçaları $a_0, a_1, a_2$ ve $b_0, b_1, b_2$ olan $K_{3,3}$ için: indisler 3 modülünde alınarak $t = 0, 1, 2$ için $F_t = \{a_i b_{i+t}\}$ faktörü.
+1. $K_4$ için: $\{01, 23\}$, $\{02, 13\}$, $\{03, 12\}$. Parçaları $a_0, a_1, a_2$ ve $b_0, b_1, b_2$ olan $K_{3,3}$ için: indisler 3 modülünde alınarak $t = 0, 1, 2$ için $F_t = \{a_i b_{i+t}\}$ faktörleri.
 2. Bir 2-faktör, 5 köşenin hepsinden geçen ve uzunlukları en az 3 olan döngülerin bir kümesidir ve $5$, böyle iki uzunluğun toplamı değildir. Demek ki 2-faktör tek bir 5-döngüdür. Walecki yapısı $k = 2$ ile $4\,0\,1\,3\,2$ ve $4\,1\,2\,0\,3$ döngülerini verir.
 3. $K_4$'ün mükemmel eşlemeleri 1. maddedeki üç eşlemedir. $012$ üçgeni $01$, $02$ ve $12$ ayrıtlarını, yani her eşlemeden bir ayrıt içerir.
 :::
@@ -71,7 +71,7 @@ $N$, $G_f$'nin $H$ $f$-faktörünü veren bir mükemmel eşlemesi olsun. $H$'nin
 :::
 
 ::: solution exr:fctr-claw-critical
-$G$, 2-bağlantılı ve pençesiz bir çizge, $n$ tek ve $v$ bir köşe olsun. O zaman $G - v$ bağlantılıdır, $G$'nin üretilmiş bir alt çizgesi olarak pençesizdir ve $n - 1$ köşesi, yani çift sayıda köşesi vardır. @thm:fctr-sumner gereğince bir mükemmel eşlemesi vardır. Demek ki $G$ faktör-kritiktir.
+$G$, 2-bağlantılı ve pençesiz bir çizge, $n$ tek sayı ve $v$ bir köşe olsun. O zaman $G - v$ bağlantılıdır, $G$'nin üretilmiş bir alt çizgesi olarak pençesizdir ve $n - 1$ köşesi, yani çift sayıda köşesi vardır. @thm:fctr-sumner gereğince bir mükemmel eşlemesi vardır. Demek ki $G$ faktör-kritiktir.
 :::
 
 ::: solution exr:fctr-paths-two
@@ -87,7 +87,7 @@ $K_5$ ve $K_6$ üzerinde $f(v_i) = d_i$ ile çalıştırılan `FFactor`, 1. ve 3
 :::
 
 ::: solution exr:fctr-plesnik-sharp
-$S = \{s_1, \dots, s_{r-2}\}$ olsun. $r$ tane öbek alın. Her öbek, $K_{r+2}$'den bütün köşelerinden birlikte geçen iki ayrık yolun, yani bir $a_1 a_2 \dots a_r$ yolunun ve bir $b_1 b_2$ ayrıtının çıkarılmasıyla elde edilir. O zaman $a_2, \dots, a_{r-1}$ köşelerinin derecesi $r - 1$, öbürlerinin derecesi $r$ olur. Her öbekte $s_j$'yi $a_{j+1}$'e bağlayın. Artık her köşenin derecesi $r$'dir ve $r$ tek olduğundan $n = (r - 2) + r(r + 2)$ çifttir. $G - S$ çizgesinin her biri $r + 2$ köşeli $r$ bileşeni vardır, hepsi tektir ve $r > \lvert S \rvert$ olur. Demek ki $G$'nin mükemmel eşlemesi yoktur. $r = 3$ için bu, @fig:tutte-odd içindeki çizgedir.
+$S = \{s_1, \dots, s_{r-2}\}$ olsun. $r$ tane öbek alın. Her öbek, $K_{r+2}$'den bütün köşelerinden birlikte geçen iki ayrık yolun, yani bir $a_1 a_2 \dots a_r$ yolunun ve bir $b_1 b_2$ ayrıtının çıkarılmasıyla elde edilir. O zaman $a_2, \dots, a_{r-1}$ köşelerinin derecesi $r - 1$, öbürlerinin derecesi $r$ olur. Her öbekte $s_j$'yi $a_{j+1}$'e bağlayın. Artık her köşenin derecesi $r$'dir ve $r$ tek sayı olduğundan $n = (r - 2) + r(r + 2)$ çifttir. $G - S$ çizgesinin her biri $r + 2$ köşeli $r$ bileşeni vardır, hepsinin köşe sayısı tek sayıdır ve $r > \lvert S \rvert$ olur. Demek ki $G$'nin mükemmel eşlemesi yoktur. $r = 3$ için bu, @fig:tutte-odd içindeki çizgedir.
 
 $F$, $r - 2$'den az ayrıttan oluşan bir küme olsun. Bir öbeğin $r + 2$ köşesinin öbek içindeki derecesi en az $r - 1$'dir. Bir öbeğin bir ayrıt kesiminin küçük tarafında $j$ köşe olsun. Bunların her birinin o tarafta en çok $j - 1$ komşusu vardır, bu yüzden kesimin en az $j(r - j)$ ayrıtı vardır. $1 \le j \le (r + 1)/2$ için bu sayı en az $r - 1$'dir. Demek ki her öbek $G - F$ içinde bağlantılı kalır. Her öbeği bir noktaya daraltın. Sonuç, ayrıt bağlantılılığı $r - 2$ olan $K_{r-2, r}$'dir. Dolayısıyla $G - F$ bağlantılıdır ve $G$, $(r - 2)$-ayrıt-bağlantılıdır.
 :::
@@ -104,7 +104,7 @@ Petersen, değişmezler teorisinden bir soruyu yanıtladı. $1, \dots, n$ köşe
 ::: solution exr:fctr-tutte-paper
 $R = V(G) \setminus (S \cup T)$ olsun ve $C$, $G - S - T$ çizgesinin bir bileşeni olsun. $G$'nin $C$'den çıkan ayrıtları $S$'ye ya da $T$'ye gider. $H$'deki dereceler $f(C) = 2 e_H(C) + e_H(C, S) + e_H(C, T)$ verir. $e_G(C, T) + e_H(C, T) \equiv e_G(C, T) - e_H(C, T) \pmod 2$ olduğundan,
 $$ f(C) + e_G(C, T) \equiv e_H(C, S) + e_{G - H}(C, T) \pmod 2 . $$
-Demek ki her tek bileşenin ya $S$'ye giden bir $H$ ayrıtı ya da $T$'ye giden bir $G - H$ ayrıtı vardır. Tek bileşenler üzerinden toplayın:
+Demek ki her tek bileşenin $S$'ye giden bir $H$ ayrıtı veya $T$'ye giden bir $G - H$ ayrıtı vardır. Tek bileşenler üzerinden toplayın:
 $$ q(S, T) \le e_H(S, R) + e_{G - H}(T, R) . $$
 $S$'nin köşelerinin $f(S)$ tane $H$ ayrıtı vardır, bu yüzden $e_H(S, R) \le f(S) - e_H(S, T)$ olur. Bir $v \in T$ köşesinin $G - S$ içinde $\deg_{G - S}(v)$ ayrıtı vardır ve bunların $f(v) - e_H(v, S)$ tanesi $H$'dedir. Bu yüzden $e_{G - H}(T, R) \le \sum_{v \in T} \deg_{G - S}(v) - f(T) + e_H(S, T)$ olur. İki sınırın toplamı koşuldur. Tutte'nin makalesi karşıtını düzenekten ispatlar: Tutte teoremini $G_f$ çizgesine uygular ve $G_f$ içindeki kümenin dikkatli seçimi $S$ ve $T$ kümelerini verir.
 :::

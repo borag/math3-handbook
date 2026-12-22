@@ -52,7 +52,7 @@ $G$, $n$ köşeli, $m$ ayrıtlı ve $f$ yüzlü bağlantılı bir düzlem çizge
 Köşe ve ayrıt sayıları yapıdan gelir. $G$'nin iki yüzü, $G$'nin köşelerinden kaçınan ve ayrıtları birer birer kesen bir eğriyle birleştirilir. Bir $e$ ayrıtının her kesilişi $e^{*}$ boyunca atılan bir adımdır, bu yüzden $G^{*}$ bağlantılıdır. Euler formülü düzlem çoklu çizgeleri için @thm:euler-formula ile aynı ispatla geçerlidir, bu yüzden $G^{*}$'ın $2 - f + m$ yüzü vardır ve bu sayı, $G$ için Euler formülü gereğince $n$'dir. $f$ yüzünün üzerinde $\ell$ ayrıt yanı bulunuyorsa yüzün uzunluğu $\ell$'dir; $f$ içindeki bir köprü iki kez sayılır. Her yan, $f^{*}$ köşesinde bir ayrıt ucu verir, bu yüzden $f^{*}$'ın derecesi $\ell$'dir; burada bir ilmek iki kez sayılır.
 :::
 
-Gerçekte $G^{*}$'ın her yüzü $G$'nin tek bir köşesini içerir ve $(G^{*})^{*}$ yine $G$'dir; @exr:kur-dual-dual bunu ister. $G$'nin yüzlerinin, ortak ayrıtı olan yüzler farklı renk alacak biçimde boyanması, $G^{*}$'ın köşelerinin boyanmasıdır. Yani haritalar için dört renk teoremi, dual çizgelere uygulanan düzlemsel çizgeler için dört renk teoremidir.
+Gerçekte $G^{*}$'ın her yüzü $G$'nin tek bir köşesini içerir ve $(G^{*})^{*}$ yine $G$'dir; @exr:kur-dual-dual bunu ister. $G$'nin yüzlerinin, ortak ayrıtı olan yüzler farklı renk alacak biçimde boyanması, $G^{*}$'ın köşelerinin boyanmasıdır. Yani haritalar için dört renk teoremi, düzlemsel çizgeler için dört renk teoreminin dual çizgelere uygulanmış hâlidir.
 
 ## Üçgenlemeler
 
@@ -85,7 +85,7 @@ $n \ge 3$ olsun.
 Önce, $T - x$ bağlantılıdır. $T - x$'in her bileşeni $x$'in bir komşusunu içerir ve $x$'in bütün komşuları bağlantılı $L_x$ çizgesi üzerindedir. Yani $T$ 2-bağlantılıdır. Sonra $y \ne x$ olsun. $T - \{x, y\}$'nin her bileşeni $x$'in bir komşusunu içerir; yoksa $\{y\}$ onu $x$'ten ayırırdı ve bu, 2-bağlantılılıkla çelişirdi. $x$'in $y$ dışındaki komşuları $L_x - y$ üzerindedir. Bu bir yol ya da döngüdür, dolayısıyla bağlantılıdır. Bu yüzden $T - \{x, y\}$ bağlantılıdır ve $T$ 3-bağlantılıdır.
 :::
 
-Önermenin 3. ve 4. maddeleri gereğince Bölüm 7 ve Bölüm 6, bir düzlem çizgesine üçgenleme olana kadar ayrıt ekleyebilirdi. $n \ge 4$ köşeli bir üçgenlemenin duali kübiktir, çünkü her yüzün uzunluğu 3'tür. Köprüsü de yoktur, çünkü $T$'nin ilmeği yoktur (@exr:kur-dual-loops).
+Önermenin 3. ve 4. maddeleri gereğince Bölüm 7 ve Bölüm 6, bir düzlem çizgesine üçgenleme olana kadar ayrıt ekleyebilmişti. $n \ge 4$ köşeli bir üçgenlemenin duali kübiktir, çünkü her yüzün uzunluğu 3'tür. Köprüsü de yoktur, çünkü $T$'nin ilmeği yoktur (@exr:kur-dual-loops).
 
 ::: check chk:kur-plane-graphs
 1. Bir düzlem üçgenlemesinin 12 köşesi var. Kaç ayrıtı ve kaç yüzü vardır?

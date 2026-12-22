@@ -89,7 +89,7 @@ if float64(n) > f*(f+3)/2+eps || float64(n) > g*(g+3)/2+eps {
 return true, ""
 ```
 
-$r$ ve $s$ tam sayıları tam sayı karekökünden gelir, bu yüzden 3. adım kayan noktalı sayı kullanmaz. Krein adımı küçük bir toleransla kayan noktalı sayı kullanır, çünkü bir konferans çizgesinin özdeğerleri irrasyoneldir. Testler $n \le 50$ olan 56 olurlu parametre kümesini listeler. Olurlu bir küme için bir çizge bulunması gerekmez; notlarda böyle iki küme verilir.
+$r$ ve $s$ tam sayıları tam sayı karekökünden gelir, bu yüzden 3. adım kayan noktalı sayı kullanmaz. Krein adımı küçük bir toleransla kayan noktalı sayı kullanır, çünkü bir konferans çizgesinin özdeğerleri irrasyoneldir. Testler $n \le 50$ olan 56 olurlu parametre kümesini listeler. Olurlu bir küme için bir çizge bulunmayabilir; notlarda böyle iki küme verilir.
 
 ::: check chk:srg-integrality
 1. $(21, 10, 4, 5)$ kümesinin @eq:srg-relation bağıntısını sağladığını gösterin ve bunun bir konferans çizgesine mi yoksa tam sayı özdeğerli bir çizgeye mi ait olduğuna karar verin.

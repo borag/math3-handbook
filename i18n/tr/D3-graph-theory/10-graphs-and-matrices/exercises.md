@@ -45,7 +45,7 @@ türetin ve Cauchy-Schwarz eşitsizliğini çıkarın.
 :::
 
 ::: exercise exr:gmx-complete-digraph-circuits {level=3 compute=true}
-$K_n^{*}$, her iki köşe arasında iki yönde de yayı olan $n$ köşeli yönlü çizge olsun. $\operatorname{ec}(K_n^{*}) = n^{n-2}\big((n-2)!\big)^n$ olduğunu gösterin. $n = 3$ ve $n = 4$ durumlarını `EulerCircuits` ile kontrol edin.
+$K_n^{*}$, herhangi iki köşe arasında iki yönde de yayı olan $n$ köşeli yönlü çizge olsun. $\operatorname{ec}(K_n^{*}) = n^{n-2}\big((n-2)!\big)^n$ olduğunu gösterin. $n = 3$ ve $n = 4$ durumlarını `EulerCircuits` ile kontrol edin.
 :::
 
 ::: exercise exr:gmx-find-matching {level=3}
@@ -53,7 +53,7 @@ $K_n^{*}$, her iki köşe arasında iki yönde de yayı olan $n$ köşeli yönl�
 :::
 
 ::: exercise exr:gmx-odd-cycle-bounds {level=3}
-$n$ tek olsun. $C_n$ için Hoffman sınırını ve oran sınırını hesaplayın ve bunları $\chi(C_n) = 3$ ve $\alpha(C_n) = (n - 1)/2$ ile karşılaştırın.
+$n$ tek sayı olsun. $C_n$ için Hoffman sınırını ve oran sınırını hesaplayın ve bunları $\chi(C_n) = 3$ ve $\alpha(C_n) = (n - 1)/2$ ile karşılaştırın.
 :::
 
 ::: exercise exr:gmx-three-eigenvalues {level=3}
@@ -77,7 +77,7 @@ $p$, sıfır olmayan bir polinom olsun ve $x_i$ değişkeninde derecesi en çok 
 :::
 
 ::: exercise exr:gmx-wilf-equality {level=4}
-$G$ bağlantılı olsun. Ancak ve ancak $G$ tam çizge ya da tek uzunlukta bir döngü ise $\chi(G) = 1 + \lambda_1(G)$ olduğunu gösterin [@wilf1967]. Önce @prop:gmx-perron-graph ile, $G$ çizgesinin her has üretilmiş alt çizgesi $H$ için $\lambda_1(H) < \lambda_1(G)$ olduğunu gösterin.
+$G$ bağlantılı olsun. Ancak ve ancak $G$ tam çizge ya da tek uzunlukta bir döngü ise $\chi(G) = 1 + \lambda_1(G)$ olduğunu gösterin [@wilf1967]. Önce @prop:gmx-perron-graph ile, $G$ çizgesinin her üretilmiş öz alt çizgesi $H$ için $\lambda_1(H) < \lambda_1(G)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:gmx-fiedler-paper {level=4}

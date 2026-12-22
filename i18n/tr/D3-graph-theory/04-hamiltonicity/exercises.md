@@ -47,7 +47,7 @@ Sıralı bir derece listesi alan bir `Chvatal` sürümü yazın. Bunu $2, 2, 2, 
 :::
 
 ::: exercise exr:ham-closure-traceable {level=3}
-$G$'nin $n \ge 2$ köşesi olsun ve $u, v$, $\deg(u) + \deg(v) \ge n - 1$ koşulunu sağlayan, komşu olmayan iki köşe olsun. $G$'nin ancak ve ancak $G + uv$ izlenebilir ise izlenebilir olduğunu ispatlayın. @prop:ham-traceable önermesini kullanın. Komşu olmayan her iki köşenin derece toplamı en az $n - 1$ ise $G$'nin izlenebilir olduğu sonucunu çıkarın.
+$G$'nin $n \ge 2$ köşesi olsun ve $u, v$, $\deg(u) + \deg(v) \ge n - 1$ koşulunu sağlayan, komşu olmayan iki köşe olsun. $G$'nin ancak ve ancak $G + uv$ izlenebilir ise izlenebilir olduğunu ispatlayın. @prop:ham-traceable önermesini kullanın. Komşu olmayan herhangi iki köşenin derece toplamı en az $n - 1$ ise $G$'nin izlenebilir olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:ham-posa {level=3}
@@ -74,7 +74,7 @@ $G$ bağlantılı ve tam olmayan bir çizge olsun. $\kappa(G)/\alpha(G) \le t(G)
 :::
 
 ::: exercise exr:ham-bondy-paper {level=4}
-Her iki köşesi bir Hamilton yolunun uçları olan çizgeye *Hamilton-bağlantılı* denir. $G$'nin $n \ge 3$ köşesi olsun ve $u, v$, $\deg(u) + \deg(v) \ge n + 1$ koşulunu sağlayan, komşu olmayan iki köşe olsun. $G$'nin ancak ve ancak $G + uv$ Hamilton-bağlantılı ise Hamilton-bağlantılı olduğunu ispatlayın [@bondy1976]. İki $x, y$ köşesi için $x$ ve $y$'ye komşu yeni bir $z$ köşesi ekleyin ve @thm:ham-closure teoremini uygulayın.
+Herhangi iki köşesi bir Hamilton yolunun uçları olan çizgeye *Hamilton-bağlantılı* denir. $G$'nin $n \ge 3$ köşesi olsun ve $u, v$, $\deg(u) + \deg(v) \ge n + 1$ koşulunu sağlayan, komşu olmayan iki köşe olsun. $G$'nin ancak ve ancak $G + uv$ Hamilton-bağlantılı ise Hamilton-bağlantılı olduğunu ispatlayın [@bondy1976]. İki $x, y$ köşesi için $x$ ve $y$'ye komşu yeni bir $z$ köşesi ekleyin ve @thm:ham-closure teoremini uygulayın.
 :::
 
 ::: exercise exr:ham-chvatal-erdos-paper {level=4}

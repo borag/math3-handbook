@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çift dereceli bir düzenli çizgenin köşe sayısı tek olabilir ve o zaman çizgenin 1-faktörü yoktur. 2-faktör için böyle bir engel yoktur. Petersen, çift dereceli her düzenli çizgenin bir 2-faktörü olduğunu ispatladı. Onun fikri Euler devrelerini Kőnig teoremiyle birleştirir.
+Çift dereceli bir düzenli çizgenin köşe sayısı tek sayı olabilir ve o zaman çizgenin 1-faktörü yoktur. 2-faktör için böyle bir engel yoktur. Petersen, çift dereceli her düzenli çizgenin bir 2-faktörü olduğunu ispatladı. Onun fikri Euler devrelerini Kőnig teoremiyle birleştirir.
 
 ## Petersen'in 2-faktör teoremi
 
@@ -29,7 +29,7 @@ Solda: 4-düzenli bir çizge olan sekizyüzlü ve oklarla gösterilen $0\,1\,3\,
 :::
 
 ::: figure fig:fctr-two-factor {fig=d3-fctr-two-factor width=0.4}
-@fig:fctr-euler-split içindeki mükemmel eşleme $0 \to 2 \to 4 \to 0$ ve $1 \to 3 \to 5 \to 1$ biçiminde gönderir, bu yüzden 2-faktör iki üçgendir (düz çizgi). Öbür ayrıtlar $0\,1\,2\,3\,4\,5$ altıgenini (kesikli çizgi), yani ikinci bir 2-faktörü oluşturur.
+@fig:fctr-euler-split içindeki mükemmel eşleme $0 \to 2 \to 4 \to 0$ ve $1 \to 3 \to 5 \to 1$ oklarını verir, bu yüzden 2-faktör iki üçgendir (düz çizgi). Öbür ayrıtlar $0\,1\,2\,3\,4\,5$ altıgenini (kesikli çizgi), yani ikinci bir 2-faktörü oluşturur.
 :::
 
 ::: corollary cor:fctr-two-factorable (Çift dereceli düzenli çizgeler)

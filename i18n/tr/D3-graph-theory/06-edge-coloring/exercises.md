@@ -12,7 +12,7 @@ $C_n$ döngü çizgesinin, $K_{1,n}$ yıldızının, $K_{2,3}$'ün, prizmanın v
 
 ::: exercise exr:ecol-line-k4 {level=1}
 1. $L(K_4)$ çizgesinin $K_{2,2,2}$ oktahedronu olduğunu gösterin.
-2. $S$, bir çizgenin her iki ayrıtının bir uç paylaştığı bir ayrıt kümesi olsun. $S$'nin bütün ayrıtlarının ortak bir köşe içerdiğini ya da $S$'nin bir üçgenin ayrıtları olduğunu gösterin.
+2. $S$, bir çizgenin, herhangi iki ayrıtı bir uç paylaşan bir ayrıt kümesi olsun. $S$'nin bütün ayrıtlarının ortak bir köşe içerdiğini ya da $S$'nin bir üçgenin ayrıtları olduğunu gösterin.
 3. $\Delta(G) \ge 3$ olan her $G$ çizgesi için $\omega(L(G)) = \Delta(G)$ olduğunu çıkarın.
 :::
 
@@ -21,8 +21,8 @@ $K_{3,3}$ çizgesinin tarafları $\{a_1, a_2, a_3\}$ ve $\{b_1, b_2, b_3\}$ olsu
 :::
 
 ::: exercise exr:ecol-complete {level=2}
-1. Çift $n$ için $\chi'(K_n) = n - 1$ ve tek $n$ için $\chi'(K_n) = n$ olduğunu gösterin. @thm:fctr-complete-one-factorization ve @thm:ecol-overfull sonuçlarını kullanın.
-2. Tek $n \ge 5$ için $K_n - e$ çizgesinin ikinci sınıf olduğunu gösterin. $n = 3$ için ne olur?
+1. Çift $n$ için $\chi'(K_n) = n - 1$ ve tek sayı olan $n$ için $\chi'(K_n) = n$ olduğunu gösterin. @thm:fctr-complete-one-factorization ve @thm:ecol-overfull sonuçlarını kullanın.
+2. $n \ge 5$ tek sayı ise $K_n - e$ çizgesinin ikinci sınıf olduğunu gösterin. $n = 3$ için ne olur?
 :::
 
 ::: exercise exr:ecol-cut-vertex {level=2}
@@ -42,8 +42,8 @@ Açgözlü ayrıt boyama, ayrıtları verilen bir sırayla alır ve her ayrıta,
 :::
 
 ::: exercise exr:ecol-shannon-sharp {level=2}
-1. En büyük derecesi $\Delta$ olan Shannon üçgeninin $\chi' = \lfloor 3\Delta/2 \rfloor$ olduğunu ve tek $\Delta$ için katlılığının $\mu = (\Delta + 1)/2$ olduğunu gösterin.
-2. Tek $\Delta$ için @thm:ecol-vizing-multigraph sınırının bu çoklu çizge için gerçek değerden bir fazla olduğunu gösterin.
+1. En büyük derecesi $\Delta$ olan Shannon üçgeninin $\chi' = \lfloor 3\Delta/2 \rfloor$ olduğunu ve tek sayı olan $\Delta$ için katlılığının $\mu = (\Delta + 1)/2$ olduğunu gösterin.
+2. $\Delta$ tek sayı ise @thm:ecol-vizing-multigraph sınırının bu çoklu çizge için gerçek değerden bir fazla olduğunu gösterin.
 3. @thm:ecol-vizing-multigraph teoreminin, $\mu \le \Delta/2$ olan her çoklu çizge için @thm:ecol-shannon teoremini verdiğini gösterin.
 :::
 
@@ -94,7 +94,7 @@ Shannon sınırının [@shannon1949] çift $\Delta$ için 2-faktörlerle kısa b
 
 1. $G$, en büyük derecesi çift $\Delta$ olan, ilmeksiz bir çoklu çizge olsun. $G$'nin, ilmeksiz $\Delta$-düzenli bir çoklu çizgenin alt çizgesi olduğunu gösterin. $G$'nin iki kopyasını kullanın.
 2. $G$'nin ayrıtlarını $3\Delta/2$ renkle boyamak için, Euler turlarıyla yapılan ispatı ilmeksiz çoklu çizgelerde de çalışan @cor:fctr-two-factorable sonucunu kullanın.
-3. Bu yöntem tek $\Delta$ için neden daha zayıf bir sınır verir?
+3. Bu yöntem, $\Delta$ tek sayı olduğunda neden daha zayıf bir sınır verir?
 :::
 
 ::: exercise exr:ecol-holyer-paper {level=4}

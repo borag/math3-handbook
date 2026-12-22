@@ -37,7 +37,7 @@ Bir $H$ çizgesinin [ayrıt çizgesi]{.idx} $L(H)$'nin köşeleri $H$'nin ayrıt
 :::
 
 ::: exercise exr:kcon-diameter-two {level=2}
-Her iki köşesi arasındaki uzaklığın en çok 2 olduğu bir $G$ çizgesi için $\kappa'(G) = \delta(G)$ olduğunu ispatlayın. $\delta(G)$'den az ayrıtı olan en küçük bir ayrıt kesimi $[X, \overline{X}]$ alın, $\lvert X \rvert > \delta(G)$ olduğunu gösterin ve aralarındaki uzaklık en az 3 olan iki köşe bulun.
+Herhangi iki köşesi arasındaki uzaklığın en çok 2 olduğu bir $G$ çizgesi için $\kappa'(G) = \delta(G)$ olduğunu ispatlayın. $\delta(G)$'den az ayrıtı olan en küçük bir ayrıt kesimi $[X, \overline{X}]$ alın, $\lvert X \rvert > \delta(G)$ olduğunu gösterin ve aralarındaki uzaklık en az 3 olan iki köşe bulun.
 :::
 
 ::: exercise exr:kcon-dirac-sharp {level=2}
@@ -45,7 +45,7 @@ $k \ge 2$ olsun. $K_{k, k+1}$ çizgesinin $k$-bağlantılı olduğunu, ama büy�
 :::
 
 ::: exercise exr:kcon-block-tree {level=3}
-@thm:kcon-block-tree ispatını tamamlayın: blok-kesim köşesi çizgesinin döngüsü olmadığını gösterin. Çizgenin $B_1\,c_1\,B_2\,c_2 \dots B_r\,c_r\,B_1$ döngüsüne sahip olduğunu varsayın ve $B_1 \cup \dots \cup B_r$ kümesinin bağlantılı olduğunu ve kesim köşesi bulunmadığını gösterin.
+@thm:kcon-block-tree ispatını tamamlayın: blok-kesim köşesi çizgesinin döngüsü olmadığını gösterin. Çizgenin $B_1\,c_1\,B_2\,c_2 \dots B_r\,c_r\,B_1$ döngüsüne sahip olduğunu varsayın ve $B_1 \cup \dots \cup B_r$ birleşiminin bağlantılı olduğunu ve kesim köşesi bulunmadığını gösterin.
 :::
 
 ::: exercise exr:kcon-closed-ears {level=3}

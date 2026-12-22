@@ -15,13 +15,13 @@ $k \ge 1$ olsun. $\chi(G) = k$ ise ve $G$'nin her öz alt çizgesi $H$ için $\c
 ::: lean def:vcol-critical
 :::
 
-1-kritik çizge $K_1$, 2-kritik çizge $K_2$'dir. 3-kritik bir çizge @thm:col-two-colorable gereğince tek uzunlukta bir döngü içerir, bu yüzden tek uzunlukta bir döngüdür. $k \ge 4$ için böyle bir liste bilinmiyor. $K_k$ çizgesi $k$-kritiktir ve @fig:vcol-critical üç tane 4-kritik çizgeyi gösteriyor.
+1-kritik çizge $K_1$, 2-kritik çizge $K_2$'dir. 3-kritik bir çizge @thm:col-two-colorable gereğince uzunluğu tek sayı olan bir döngü içerir, bu yüzden kendisi böyle bir döngüdür. $k \ge 4$ için böyle bir liste bilinmiyor. $K_k$ çizgesi $k$-kritiktir ve @fig:vcol-critical üç tane 4-kritik çizgeyi gösteriyor.
 
 ::: figure fig:vcol-critical {fig=d3-vcol-critical width=1.0}
 Üç 4-kritik çizge: (a) $K_4$, (b) $W_5$ tekerleği ve (c) $W_7$ tekerleği; her biri dört renkle boyanmıştır. Bütün boyamaların taranması, her çizgenin $\chi = 4$ olduğunu ve herhangi bir ayrıt silindiğinde bu özelliği kaybettiğini gösterir.
 :::
 
-Her tek tekerlek $W_{2r+1}$ 4-kritiktir. Dış döngü üç renk isteyen tek uzunlukta bir döngüdür ve merkez bu renklerin hepsini görür. Dış döngüdeki bir $v$ köşesinde bir kolu silersek, dış döngüyü üç renkle boyarız; öyle ki yalnızca $v$ köşesi 3 rengini taşısın. Sonra merkeze 3 rengini veririz. Bir dış döngü ayrıtını silersek dış döngü iki renkli bir yola dönüşür ve merkez üçüncü rengi alır.
+Dış döngüsünün uzunluğu tek sayı olan her $W_{2r+1}$ tekerleği 4-kritiktir. Dış döngü, uzunluğu tek sayı olduğundan üç renk ister ve merkez bu renklerin hepsini görür. Dış döngüdeki bir $v$ köşesinde bir kolu silersek, dış döngüyü üç renkle boyarız; öyle ki yalnızca $v$ köşesi 3 rengini taşısın. Sonra merkeze 3 rengini veririz. Bir dış döngü ayrıtını silersek dış döngü iki renkli bir yola dönüşür ve merkez üçüncü rengi alır.
 
 $k$-kritik bir çizge bağlantılıdır, çünkü aksi hâlde bir bileşen $k$ renk isterdi (@exr:vcol-critical-connected). $\chi(G) = k$ olan her $G$ çizgesi bir $k$-kritik alt çizge içerir: kromatik sayısı $k$ olan alt çizgeler arasından köşe sayısı ile ayrıt sayısının toplamı en az olanı alın. Bu yüzden kritik çizgeler için geçerli olan bir $\chi$ sınırı bütün çizgeler için geçerlidir.
 
@@ -35,7 +35,7 @@ Her $k$-kritik $G$ çizgesi için $\delta(G) \ge k - 1$ olur.
 Bir $v$ köşesinin derecesi en çok $k - 2$ olsun. $G - v$ bir öz alt çizgedir, bu yüzden $k - 1$ renkle uygun bir boyaması vardır. $v$'nin komşuları bu renklerin en çok $k - 2$ tanesini kullanır, bu yüzden bir renk $v$ için boş kalır. Bu, $G$'yi $k - 1$ renkle boyar ve bu imkânsızdır.
 :::
 
-Bir $S$ köşe kümesi, $G - S$ bağlantılı değilse bağlantılı bir $G$ çizgesini [ayırır]{.idx}. [Ayırıcı klik]{.idx}, klik olan bir ayırıcı kümedir. Bir kesim köşesi, boyutu 1 olan bir ayırıcı kliktir.
+Bir $S$ köşe kümesi, $G - S$ bağlantılı değilse bağlantılı bir $G$ çizgesini [ayırır]{.idx}. [Ayırıcı klik]{.idx}, klik olan bir ayırıcı kümedir. Bir kesim köşesi, büyüklüğü 1 olan bir ayırıcı kliktir.
 
 ::: proposition prop:vcol-critical-no-cut (Ayırıcı klik yoktur)
 Bir $k$-kritik çizgenin ayırıcı kliği yoktur. Özel olarak, $k \ge 3$ olan bir $k$-kritik çizge 2-bağlantılıdır.
@@ -44,7 +44,7 @@ Bir $k$-kritik çizgenin ayırıcı kliği yoktur. Özel olarak, $k \ge 3$ olan 
 ::: proof
 $S$, $k$-kritik bir $G$ çizgesinin bir kliği olsun ve $G - S$ bağlantılı olmasın. $G - S$'nin bileşenlerini, köşe kümeleri $A$ ve $B$ olan boş olmayan iki gruba ayırın. $G_1 = G[A \cup S]$ ve $G_2 = G[B \cup S]$ olsun. Her $G_i$, $G$'nin bir köşesini içermez, bu yüzden $k - 1$ renkle uygun bir $c_i$ boyamasına sahiptir. $S$'nin köşeleri ikişer ikişer komşudur, bu yüzden hem $c_1$ hem $c_2$ altında farklı renkler alırlar. $c_2$'nin renklerini, her $s \in S$ için $c_2(s) = c_1(s)$ olacak şekilde yeniden adlandırın. $G$'nin hiçbir ayrıtı $A$'yı $B$'ye bağlamaz, bu yüzden $c_1$ ve $c_2$ birlikte $G$'nin $k - 1$ renkle uygun bir boyamasını verir. Bu imkânsızdır.
 
-İkinci iddia için, bir kesim köşesi boyutu 1 olan bir ayırıcı kliktir.
+İkinci iddia için, bir kesim köşesi büyüklüğü 1 olan bir ayırıcı kliktir.
 :::
 
 ## Ayrıt bağlantılılığı
@@ -56,7 +56,7 @@ $k \ge 2$ olan her $k$-kritik çizge $(k - 1)$-ayrıt-bağlantılıdır.
 :::
 
 ::: proof
-$G$ $k$-kritik olsun ve en çok $k - 2$ ayrıtlık bir $F$ kümesi $G$'yi bağlantısız yapsın. $X$, $G - F$'nin bir bileşeninin köşe kümesi ve $Y = V(G) \setminus X$ olsun. İkisi de boş değildir ve $X$ ile $Y$ arasındaki her ayrıt $F$ içindedir. $G[X]$ ve $G[Y]$ öz alt çizgelerdir, bu yüzden $1, \dots, k - 1$ renkleriyle uygun boyamaları vardır. Bunların renk sınıfları $X_1, \dots, X_{k-1}$ ve $Y_1, \dots, Y_{k-1}$ olsun; bazıları belki boştur.
+$G$, $k$-kritik bir çizge olsun ve en çok $k - 2$ ayrıtlık bir $F$ kümesi $G$'yi bağlantısız yapsın. $X$, $G - F$'nin bir bileşeninin köşe kümesi ve $Y = V(G) \setminus X$ olsun. İkisi de boş değildir ve $X$ ile $Y$ arasındaki her ayrıt $F$ içindedir. $G[X]$ ve $G[Y]$ öz alt çizgelerdir, bu yüzden $1, \dots, k - 1$ renkleriyle uygun boyamaları vardır. Bunların renk sınıfları $X_1, \dots, X_{k-1}$ ve $Y_1, \dots, Y_{k-1}$ olsun; bazıları belki boştur.
 
 $F$'nin hiçbir ayrıtının $X_i$'yi $Y_{\pi(i)}$'ye bağlamadığı bir $\pi$ renk permütasyonu arıyoruz. O zaman $X_i$ üzerindeki $i$ rengi ve $Y_{\pi(i)}$ üzerindeki $i$ rengi, $G$'nin $k - 1$ renkle uygun bir boyamasını verir ve bu bir çelişkidir. $H$, tarafları $\{X_1, \dots, X_{k-1}\}$ ve $\{Y_1, \dots, Y_{k-1}\}$ olan iki parçalı çizge olsun; $F$'nin hiçbir ayrıtı $X_i$'yi $Y_j$'ye bağlamadığında $X_i$ ile $Y_j$ komşu olsun. $H$'nin bir mükemmel eşlemesine ihtiyacımız var.
 
@@ -69,7 +69,7 @@ Sınır $K_k$ için kesindir: $K_k$ çizgesi $(k - 1)$-ayrıt-bağlantılıdır 
 
 ## Kritik çizgelerin yapısı
 
-İki teoremi daha ispatsız veriyoruz. Birincisi, en küçük derece olan $k - 1$ dereceli köşelerle ilgilidir. [Gallai ağacı]{.idx}, her bloğu bir tam çizge ya da tek uzunlukta bir döngü olan bağlantılı bir çizgedir.
+İki teoremi daha ispatsız veriyoruz. Birincisi, en küçük derece olan $k - 1$ dereceli köşelerle ilgilidir. [Gallai ağacı]{.idx}, her bloğu bir tam çizge ya da uzunluğu tek sayı olan bir döngü olan bağlantılı bir çizgedir.
 
 ::: theorem thm:vcol-gallai-low (Düşük köşeler için Gallai teoremi)
 $G$, $k \ge 4$ olan bir $k$-kritik çizge olsun ve $L$, derecesi $k - 1$ olan köşelerin kümesi olsun. O zaman $G[L]$'nin her bileşeni bir Gallai ağacıdır.

@@ -31,7 +31,7 @@ $$ \operatorname{ex}(n, H) \ge t_r(n) \ge \left(1 - \frac{1}{r}\right) \frac{(n 
 
 ## Turán yoğunluğu
 
-$\operatorname{ex}(n, H) / \binom{n}{2}$ oranı, $n$ köşeli ve $H$ içermeyen bir çizgenin en büyük ayrıt yoğunluğudur. Bu oran $n$ ile artmaz. $n$ köşeli, $\operatorname{ex}(n, H)$ ayrıtlı ve $H$ içermeyen bir $G$ çizgesi alın ve köşeleri sırayla çıkarın. Her ayrıt, $G - v$ çizgelerinin $n$ tanesinden $n - 2$ tanesinde kalır ve her $G - v$, $H$ içermez. Bu yüzden $n \operatorname{ex}(n - 1, H) \ge (n - 2) \operatorname{ex}(n, H)$ olur. İddiayı elde etmek için $n(n-1)(n-2)/2$ ile bölün. Böylece aşağıdaki limit vardır.
+$\operatorname{ex}(n, H) / \binom{n}{2}$ oranı, $n$ köşeli ve $H$ içermeyen bir çizgenin en büyük ayrıt yoğunluğudur. Bu oran $n$ ile artmaz. $n$ köşeli, $\operatorname{ex}(n, H)$ ayrıtlı ve $H$ içermeyen bir $G$ çizgesi alın ve her köşeyi ayrı ayrı, her seferinde yalnızca birini, çıkarın. Her ayrıt, $n$ tane $G - v$ çizgesinin $n - 2$ tanesinde kalır ve her $G - v$, $H$ içermez. Bu yüzden $n \operatorname{ex}(n - 1, H) \ge (n - 2) \operatorname{ex}(n, H)$ olur. İddiayı elde etmek için $n(n-1)(n-2)/2$ ile bölün. Böylece aşağıdaki limit vardır.
 
 ::: definition def:tur-turan-density (Turán yoğunluğu)
 Bir $H$ çizgesinin **Turán yoğunluğu** (Turán density) şudur:

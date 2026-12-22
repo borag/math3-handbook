@@ -26,11 +26,11 @@ $\det T(G)$ polinomu ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sıfı
 ::: proof
 @thm:det-formula ile $\det T = \sum_\sigma \operatorname{sgn}\sigma \prod_i T_{i\sigma(i)}$. Bir terim sıfırdan farklıysa her $i$ için $i\sigma(i)$ bir ayrıttır. O zaman $\sigma$'nın sabit noktası yoktur ve devirlerinin her biri $G$'nin ayrıtlarını izler. Uzunluğu 2 olan bir $(i\,j)$ devri $ij$ ayrıtını iki kez kullanır ve $T_{ij}T_{ji} = -x_{ij}^2$ verir.
 
-Önce tek uzunlukta bir devri olan $\sigma$ permütasyonlarının terimlerini götürelim. $\sigma$'nın tek uzunluktaki devirleri üzerindeki köşeler arasından en küçüğünü alın. $\sigma'$, bu köşeden geçen tek uzunluktaki devrin ters çevrildiği $\sigma$ olsun. O zaman $\sigma'$'nın tek uzunluktaki devirleri küme olarak $\sigma$'nınkilerle aynıdır, bu yüzden aynı seçim onu geri çevirir ve $\sigma'' = \sigma$ olur. Devrin uzunluğu en az 3'tür, dolayısıyla $\sigma' \ne \sigma$. İki permütasyonun devir uzunlukları aynıdır, bu yüzden $\operatorname{sgn}\sigma' = \operatorname{sgn}\sigma$. Ters çevirme, devir üzerindeki her $T_{i\sigma(i)}$ çarpanını $T_{\sigma(i)i} = -T_{i\sigma(i)}$ ile değiştirir. Devrin uzunluğu tek olduğundan çarpım işaret değiştirir. Böylece $\sigma$ ve $\sigma'$'nın terimleri birbirini götürür.
+Önce tek uzunlukta bir devri olan $\sigma$ permütasyonlarının terimlerini götürelim. $\sigma$'nın tek uzunluktaki devirleri üzerindeki köşeler arasından en küçüğünü alın. $\sigma'$, bu köşeden geçen tek uzunluktaki devrin ters çevrildiği $\sigma$ olsun. O zaman $\sigma'$'nın tek uzunluktaki devirleri küme olarak $\sigma$'nınkilerle aynıdır, bu yüzden aynı seçim onu geri çevirir ve $\sigma'' = \sigma$ olur. Devrin uzunluğu en az 3'tür, dolayısıyla $\sigma' \ne \sigma$. İki permütasyonun devir uzunlukları aynıdır, bu yüzden $\operatorname{sgn}\sigma' = \operatorname{sgn}\sigma$. Ters çevirme, devir üzerindeki her $T_{i\sigma(i)}$ çarpanını $T_{\sigma(i)i} = -T_{i\sigma(i)}$ ile değiştirir. Devrin uzunluğu tek sayı olduğundan çarpım işaret değiştirir. Böylece $\sigma$ ve $\sigma'$'nın terimleri birbirini götürür.
 
 Geriye kalan terimler, bütün devirleri çift uzunlukta olan permütasyonlardan gelir. Çift uzunluktaki bir devrin birer atlayarak alınan ayrıtları, köşelerinin bir mükemmel eşlemesini verir ve uzunluğu 2 olan bir devir tek bir ayrıttır. Yani $G$'nin mükemmel eşlemesi yoksa hiçbir terim kalmaz ve $\det T = 0$ olur.
 
-$M$ bir mükemmel eşleme olsun ve $\sigma_M$, $M$'nin her ayrıtının iki ucunu yer değiştirsin. Bu permütasyonun uzunluğu 2 olan $n/2$ devri vardır, dolayısıyla $\operatorname{sgn}\sigma_M = (-1)^{n/2}$ ve terimi $(-1)^{n/2}\prod_{e \in M}(-x_e^2) = \prod_{e \in M} x_e^2$ olur. Yalnızca çift uzunlukta devirleri olan başka bir permütasyon bu tek terimliyi veriyorsa her değişkeni ikinci kuvvetten içerir. Uzunluğu en az 4 olan bir devir, ayrı ayrıtları birer kez kullanır. Bu yüzden permütasyonun yalnızca $M$'nin ayrıtları üzerinde uzunluğu 2 olan devirleri vardır. O, $\sigma_M$'dir ve katsayı 1'dir.
+$M$ bir mükemmel eşleme olsun ve $\sigma_M$, $M$'nin her ayrıtının iki ucunun yerini değiştirsin. Bu permütasyonun uzunluğu 2 olan $n/2$ devri vardır, dolayısıyla $\operatorname{sgn}\sigma_M = (-1)^{n/2}$ ve terimi $(-1)^{n/2}\prod_{e \in M}(-x_e^2) = \prod_{e \in M} x_e^2$ olur. Yalnızca çift uzunlukta devirleri olan başka bir permütasyon bu tek terimliyi veriyorsa her değişkeni ikinci kuvvetten içerir. Uzunluğu en az 4 olan bir devir, birbirinden farklı ayrıtları birer kez kullanır. Bu yüzden permütasyonun yalnızca $M$'nin ayrıtları üzerinde uzunluğu 2 olan devirleri vardır. O, $\sigma_M$'dir ve katsayı 1'dir.
 :::
 
 @fig:gmx-tutte-matrix teoremi $K_4$ için gösteriyor. Orada $\det T$, bir polinomun karesidir. Bu, çift boyutlu her çarpık simetrik matris için geçerlidir: bu polinom Pfaffian'dır ve A2 onu alterne formlarla ele alır.
@@ -64,7 +64,7 @@ $G$'nin $n$ köşesi olsun ve $q$ bir asal sayı olsun. $T(G)$'nin her değişke
 ::: algorithm alg:gmx-tutte-test (Mükemmel eşleme için rastgele bir test)
 Girdi: $n$ köşeli bir $G$ çizgesi ve bir $q$ asal sayısı.
 
-1. $n$ tekse, hayır çıktısını verin
+1. $n$ tek sayıysa, hayır çıktısını verin
 2. $i < j$ olan her $ij$ ayrıtı için $s_{ij}$ değerini $\{0, \dots, q - 1\}$ kümesinden düzgün seçin; $s_{ij}$ değerini $(i, j)$ konumuna, $q - s_{ij}$ değerini $(j, i)$ konumuna koyun
 3. Bu matrisin rankını $q$ modülünde Gauss yok etmesiyle hesaplayın
 4. Rank $n$ ise evet, değilse hayır çıktısını verin
@@ -98,7 +98,7 @@ Yalnızca alt sınırı ispatlıyoruz. $M$ bir en büyük eşleme olsun ve $U$, 
 
 ## Domino döşemeleri
 
-Bir domino, bir tahtanın iki komşu karesini örter. Bir $m \times n$ tahtanın dominolarla döşemesi, $P_m \square P_n$ ızgara çizgesinin bir mükemmel eşlemesidir: her domino, iki kare arasındaki bir ayrıttır. $m = 2$ için sol sütunda bir dikey domino ya da iki yatay domino bulunur. Bu yüzden $f(n)$ döşeme sayısı $f(n) = f(n - 1) + f(n - 2)$ bağıntısını sağlar, burada $f(1) = 1$ ve $f(2) = 2$. Bunlar Fibonacci sayılarıdır ve $f(5) = 8$'dir. @fig:gmx-dominoes sekiz döşemeyi gösteriyor.
+Bir domino, bir tahtanın iki komşu karesini örter. Bir $m \times n$ tahtanın dominolarla döşemesi, $P_m \square P_n$ ızgara çizgesinin bir mükemmel eşlemesidir: her domino, iki kare arasındaki bir ayrıttır. $m = 2$ için sol sütunda bir düşey domino ya da iki yatay domino bulunur. Bu yüzden $f(n)$ döşeme sayısı $f(n) = f(n - 1) + f(n - 2)$ bağıntısını sağlar, burada $f(1) = 1$ ve $f(2) = 2$. Bunlar Fibonacci sayılarıdır ve $f(5) = 8$'dir. @fig:gmx-dominoes sekiz döşemeyi gösteriyor.
 
 Daha geniş tahtalar için böyle kısa bir yineleme bilinmiyor. P. W. Kasteleyn ile ondan bağımsız olarak H. N. V. Temperley ve M. E. Fisher bir çarpım formülü buldu [@kasteleyn1961; @temperley1961].
 
@@ -107,14 +107,14 @@ Bir $m \times n$ tahtanın domino döşemesi sayısı
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \left( 4\cos^2\frac{\pi j}{m+1} + 4\cos^2\frac{\pi k}{n+1} \right) . $$
 :::
 
-Bunu ispatlamıyoruz. Fikir, ızgaranın Tutte matrisinde işaretleri öyle seçmektir ki Pfaffian'ının bütün terimleri aynı işareti taşısın. O zaman sayı, özdeğerleri yolların özdeğerlerinden gelen bir matrisin determinantının mutlak değerinin karekökü olur. $m = 2$ ve $n = 5$ için çarpanlar $1 + 3$, $1 + 1$ ve $1 + 0$'dır ve çarpım 8'dir. $4 \times 4$ tahta için çarpım 36'dır. $m$ ve $n$ ikisi de tekse, $j = (m+1)/2$ ve $k = (n+1)/2$ için çarpan 0'dır ve olması gereken de budur.
+Bunu ispatlamıyoruz. Fikir, ızgaranın Tutte matrisinde işaretleri öyle seçmektir ki Pfaffian'ının bütün terimleri aynı işareti taşısın. O zaman sayı, özdeğerleri yolların özdeğerlerinden gelen bir matrisin determinantının mutlak değerinin karekökü olur. $m = 2$ ve $n = 5$ için çarpanlar $1 + 3$, $1 + 1$ ve $1 + 0$'dır ve çarpım 8'dir. $4 \times 4$ tahta için çarpım 36'dır. $m$ ve $n$ ikisi de tek sayıysa, $j = (m+1)/2$ ve $k = (n+1)/2$ için çarpan 0'dır ve olması gereken de budur.
 
 ::: figure fig:gmx-dominoes {fig=d3-gmx-dominoes width=0.85}
-Solda: $2 \times 5$ tahtanın sekiz domino döşemesi. Sağda: $4 \times 4$ tahtanın 36 döşemesinden biri ve onun verdiği ızgara çizgesinin mükemmel eşlemesi.
+Solda: $2 \times 5$ tahtanın sekiz domino döşemesi. Sağda: $4 \times 4$ tahtanın 36 döşemesinden biri ve ızgara çizgesinin, bu döşemenin verdiği mükemmel eşlemesi.
 :::
 
 ::: check chk:gmx-tutte-matrix
-1. $n$ tek olduğunda $\det T(G) = 0$ olduğunu, yalnızca $T^{\mathsf T} = -T$ bilgisinden gösterin.
+1. $n$ tek sayı olduğunda $\det T(G) = 0$ olduğunu, yalnızca $T^{\mathsf T} = -T$ bilgisinden gösterin.
 2. $1, 2, 3, 4$ yolu için $\det T(P_4)$ değerini bulun.
 3. $2 \times 3$ tahtanın domino döşemesi sayısını iki yolla bulun: yinelemeyle ve @thm:gmx-kasteleyn ile.
 :::

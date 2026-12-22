@@ -9,16 +9,16 @@ reviewed_by: ""
 @def:srg-conference-graph ile tanımlanan konferans çizgelerinin özdeğerleri irrasyoneldir, bu yüzden tam sayılık koşulu onları sınırlamaz. Sayı teorisi, $p \equiv 1 \pmod 4$ olan her $p$ asalı için bir tane verir. $p$ modülünde $0, 1, \dots, p - 1$ kalanlarıyla çalışırız (@def:congruence). Sıfırdan farklı bir $x$ kalanı, bir $y$ için $x \equiv y^2 \pmod p$ ise $x$'e [p modülünde kare]{.idx} denir.
 
 ::: proposition prop:srg-squares-mod-p (Bir asal modülünde kareler)
-$p$ bir tek asal sayı olsun. O zaman:
+$p$, tek sayı olan bir asal olsun. O zaman:
 
 1. sıfırdan farklı $p - 1$ kalanın tam $(p - 1)/2$ tanesi karedir;
-2. iki karenin çarpımı bir karedir, bir kare ile bir kare olmayanın çarpımı kare olmayandır, iki kare olmayanın çarpımı bir karedir;
+2. iki karenin çarpımı bir karedir, bir kare ile kare olmayan bir kalanın çarpımı kare değildir, kare olmayan iki kalanın çarpımı bir karedir;
 3. $p \equiv 1 \pmod 4$ ise $-1$ bir karedir.
 :::
 
 ::: proof
-1. $x^2 \equiv y^2$ ise $p$, $(x - y)(x + y)$ çarpımını böler, dolayısıyla @thm:euclid-lemma gereğince $x \equiv y$ ya da $x \equiv -y$ olur. $p$ tek olduğundan, $y \not\equiv 0$ için $y \not\equiv -y$ olur. Yani her karenin sıfırdan farklı kalanlar arasında tam iki karekökü vardır ve $(p - 1)/2$ kare vardır.
-2. Karelerin çarpımı, köklerin çarpımının karesidir. $q = y^2$ sıfırdan farklı bir kare olsun ve $y'$, $y$'nin tersi olsun (@prop:inverse-mod-n). $qt$ bir $z^2$ karesi ise $t = (y'z)^2$ bir karedir. Yani bir kare ile kare olmayanın çarpımı kare olmayandır. Kare olmayan bir $t$ seçin. $x \mapsto tx$ dönüşümü birebirdir, bu yüzden $(p - 1)/2$ kareyi $(p - 1)/2$ kare olmayana örten biçimde gönderir. Dolayısıyla her kare olmayan, $q$ bir kare olmak üzere $tq$ biçimindedir ve $(tq)(tq') = t^2qq'$ bir karedir.
+1. $x^2 \equiv y^2$ ise $p$, $(x - y)(x + y)$ çarpımını böler, dolayısıyla @thm:euclid-lemma gereğince $x \equiv y$ ya da $x \equiv -y$ olur. $p$ tek sayı olduğundan, $y \not\equiv 0$ için $y \not\equiv -y$ olur. Yani her karenin sıfırdan farklı kalanlar arasında tam iki karekökü vardır ve $(p - 1)/2$ kare vardır.
+2. Karelerin çarpımı, köklerin çarpımının karesidir. $q = y^2$ sıfırdan farklı bir kare olsun ve $y'$, $y$'nin tersi olsun (@prop:inverse-mod-n). $qt$ bir $z^2$ karesi ise $t = (y'z)^2$ bir karedir. Yani bir kare ile kare olmayan bir kalanın çarpımı kare değildir. Kare olmayan bir $t$ seçin. $x \mapsto tx$ dönüşümü birebirdir, bu yüzden $(p - 1)/2$ kareyi, kare olmayan $(p - 1)/2$ kalana örten biçimde gönderir. Dolayısıyla kare olmayan her kalan, $q$ bir kare olmak üzere $tq$ biçimindedir ve $(tq)(tq') = t^2qq'$ bir karedir.
 3. $1, \dots, p - 1$ içindeki her $x$'i $-x$ ile eşleştirin. O zaman $m = ((p - 1)/2)!$ olmak üzere $(p - 1)! \equiv (-1)^{(p - 1)/2}\, m^2$ olur. $(p - 1)/2$ üssü çifttir. Wilson teoremi (@exr:pc-wilson) $(p - 1)! \equiv -1$ verir, yani $-1 \equiv m^2$.
 :::
 
@@ -51,7 +51,7 @@ $$ \Big(p, \ \frac{p - 1}{2}, \ \frac{p - 5}{4}, \ \frac{p - 1}{4}\Big) . $$
 :::
 
 ::: proof
-İki tür dönüşüm $P(p)$'nin otomorfizmalarıdır: bütün farkları koruyan $x \mapsto x + b$ ötelemeleri ve $q$ sıfırdan farklı bir kare olmak üzere her farkı bir kareyle çarpan $x \mapsto qx$ dönüşümleri. $\{x, y\}$ bir ayrıt olsun. $-x$ ile öteleme onu $\{0, y - x\}$'e götürür, $y - x$ karesinin tersiyle çarpma da (o da bir karedir) bunu $\{0, 1\}$'e götürür. Bir otomorfizma ortak komşu sayısını korur, bu yüzden bütün komşu çiftlerin ortak komşu sayısı $\{0, 1\}$ çiftininkiyle aynıdır. Kare olmayan bir $t$ seçin. Aynı biçimde, iki kare olmayanın oranı bir kare olduğundan, komşu olmayan her çift $\{0, t\}$ çiftine gider. Yani $P(p)$, $k = (p - 1)/2$ ve belirli $a$ ile $c$ değerleriyle güçlü düzenlidir.
+İki tür dönüşüm $P(p)$'nin otomorfizmalarıdır: bütün farkları koruyan $x \mapsto x + b$ ötelemeleri ve $q$ sıfırdan farklı bir kare olmak üzere her farkı bir kareyle çarpan $x \mapsto qx$ dönüşümleri. $\{x, y\}$ bir ayrıt olsun. $-x$ ile öteleme onu $\{0, y - x\}$'e götürür, $y - x$ karesinin tersiyle çarpma da (o da bir karedir) bunu $\{0, 1\}$'e götürür. Bir otomorfizma ortak komşu sayısını korur, bu yüzden bütün komşu çiftlerin ortak komşu sayısı $\{0, 1\}$ çiftininkiyle aynıdır. Kare olmayan bir $t$ seçin. Aynı biçimde, kare olmayan iki kalanın oranı bir kare olduğundan, komşu olmayan her çift $\{0, t\}$ çiftine gider. Yani $P(p)$, $k = (p - 1)/2$ ve belirli $a$ ile $c$ değerleriyle güçlü düzenlidir.
 
 $p - 2k = 1$ olduğundan @prop:srg-complement tümleyene $(p, k, c - 1, a + 1)$ parametrelerini verir. @prop:srg-paley-self-complementary gereğince tümleyenin parametreleri $P(p)$'ninkilerle aynıdır, yani $c = a + 1$. @eq:srg-relation eşitliği $k(k - a - 1) = kc$ biçimini alır, yani $c = k - a - 1$. O zaman $a + 1 = k - a - 1$ olur, bu da $a = (k - 2)/2 = (p - 5)/4$ ve $c = (p - 1)/4$ verir.
 :::
@@ -59,7 +59,7 @@ $p - 2k = 1$ olduğundan @prop:srg-complement tümleyene $(p, k, c - 1, a + 1)$ 
 $p = 13$ için bu, @fig:srg-paley içindeki resimde de görüldüğü gibi, $(13, 6, 2, 3)$'tür. Tanım, $q \equiv 1 \pmod 4$ elemanlı her sonlu cisimde işler. $q = 9$ için $(9, 4, 1, 2)$ parametreli $P(9)$ Paley çizgesi elde edilir, bu da $3 \times 3$ tahtasının kale çizgesidir. İspatta tek bir üçgen bile saymadık. Simetri sayıları sabit yaptı, kendi tümleyenine giden dönüşüm de değerlerini belirledi. $p \equiv 3 \pmod 4$ için aynı kural bir turnuva verir: $y - x$ bir kare olduğunda $x$'ten $y$'ye bir yay vardır (@exr:srg-paley-tournament).
 
 ::: check chk:srg-paley
-1. 17 modülündeki kareleri sıralayın ve $P(17)$'nin parametrelerini verin.
+1. 17 modülündeki kareleri listeleyin ve $P(17)$'nin parametrelerini verin.
 2. 13 modülünde kare olmayan bir $t$ bulun ve $x \mapsto tx$ dönüşümünün $P(13)$'ün $\{0, 1\}$ ayrıtını ayrıt olmayan bir çifte götürdüğünü kontrol edin.
 3. @prop:srg-squares-mod-p ispatı, $m^2 \equiv -1 \pmod{13}$ olan hangi $m$ sayısını verir?
 :::

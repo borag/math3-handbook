@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gmx-tutte-matrix
-1. $\det T = \det T^{\mathsf T} = \det(-T) = (-1)^n \det T$. Tek $n$ için bu $\det T = -\det T$ verir, yani $\det T = 0$.
+1. $\det T = \det T^{\mathsf T} = \det(-T) = (-1)^n \det T$. $n$ tek sayı ise bu $\det T = -\det T$ verir, yani $\det T = 0$.
 2. $P_4$'ün tek mükemmel eşlemesi $\{12, 34\}$'tür. @thm:gmx-tutte-matrix ispatına göre $\det T = (x_{12}x_{34})^2$.
 3. $f(3) = f(2) + f(1) = 3$. @thm:gmx-kasteleyn içinde $m = 2$ ve $n = 3$ için çarpanlar $1 + 4\cos^2(\pi/4) = 3$ ve $1 + 4\cos^2(\pi/2) = 1$'dir, çarpım 3'tür.
 :::
@@ -63,7 +63,7 @@ Eksik ayrıt $34$ olsun. Dereceler $3, 3, 2, 2$'dir ve $L_4$ matrisinin satırla
 ::: solution exr:gmx-tutte-c4
 Matrisin satırları $(0, x_{12}, 0, x_{14})$, $(-x_{12}, 0, x_{23}, 0)$, $(0, -x_{23}, 0, x_{34})$ ve $(-x_{14}, 0, -x_{34}, 0)$'tür. Determinantı
 $$ (x_{12}x_{34} + x_{14}x_{23})^2 = x_{12}^2x_{34}^2 + 2x_{12}x_{23}x_{34}x_{14} + x_{14}^2x_{23}^2 . $$
-$\{12, 34\}$ ve $\{14, 23\}$ eşlemeleri birinci ve son terimi verir. Ortadaki terim, döngü boyunca her iki yönde dolaşan iki permütasyondan gelir.
+$\{12, 34\}$ ve $\{14, 23\}$ eşlemeleri birinci ve son terimi verir. Ortadaki terim, döngü boyunca, her yönde biri olmak üzere, dolaşan iki permütasyondan gelir.
 :::
 
 ::: solution exr:gmx-complete-bipartite-trees
@@ -99,17 +99,17 @@ Evet cevabı her zaman doğrudur, bu yüzden güncel çizgenin her zaman bir mü
 :::
 
 ::: solution exr:gmx-odd-cycle-bounds
-@prop:gmx-spectra-examples gereğince $\lambda_1 = 2$ ve $\lambda_n = 2\cos(\pi(n - 1)/n) = -2\cos(\pi/n)$. Hoffman sınırı $1 + 1/\cos(\pi/n)$'dir ve bu 2'den büyüktür, bu yüzden $\chi \ge 3$ olur ve bu kesindir. Oran sınırı $n\cos(\pi/n)/(1 + \cos(\pi/n))$'dir ve bu $n/2$'den küçüktür. $n$ tek ve $\alpha$ tam sayı olduğundan $\alpha \le (n - 1)/2$ olur ve bu kesindir.
+@prop:gmx-spectra-examples gereğince $\lambda_1 = 2$ ve $\lambda_n = 2\cos(\pi(n - 1)/n) = -2\cos(\pi/n)$. Hoffman sınırı $1 + 1/\cos(\pi/n)$'dir ve bu 2'den büyüktür, bu yüzden $\chi \ge 3$ olur ve bu kesindir. Oran sınırı $n\cos(\pi/n)/(1 + \cos(\pi/n))$'dir ve bu $n/2$'den küçüktür. $n$ tek sayı, $\alpha$ da tam sayı olduğundan $\alpha \le (n - 1)/2$ olur ve bu kesindir.
 :::
 
 ::: solution exr:gmx-three-eigenvalues
-1. @thm:gmx-diameter gereğince çap en çok 1'dir, bu yüzden her iki köşe komşudur.
+1. @thm:gmx-diameter gereğince çap en çok 1'dir, bu yüzden herhangi iki köşe komşudur.
 2. $p(x) = (x - \theta)(x - \eta)$ olsun. Burada $\lambda_1 = k$ olup özvektörü $\mathbf{1}$'dir ve @prop:gmx-perron-graph gereğince basittir. Bu yüzden $\mathbf{1}$'e ortogonal özvektörlerin özdeğerleri $\theta$ ya da $\eta$'dır ve $p(A)$ onları $\mathbf{0}$'a götürür. Ayrıca $p(A)\mathbf{1} = p(k)\mathbf{1}$. $\frac{p(k)}{n}J$ matrisi bu tabanda aynısını yapar, bu yüzden iki matris eşittir. Komşu olmayan $u \ne v$ köşeleri için $(u, v)$ elemanı $(A^2)_{uv} = p(k)/n > 0$ verir, bu yüzden $u$ ve $v$'nin ortak bir komşusu vardır. Çizge tam değildir, çünkü $K_n$'nin iki farklı özdeğeri vardır. Böylece çapı 2'dir.
 :::
 
 ::: solution exr:gmx-kirchhoff
 1. $z$ birleştirilmiş köşe olsun. Diğer köşeler derecelerini korur, çünkü $u$ ve $v$'ye giden ayrıtları $z$'ye giden ayrıtlar olur ve aralarındaki ayrıtlar değişmez. Bu yüzden $G_{uv}$'nin $z$'nin satırı ve sütunu çıkarılmış Laplace matrisi, $G$'nin $u$ ve $v$'nin satırları ve sütunları çıkarılmış Laplace matrisidir. Çoklu çizgeler için @thm:gmx-matrix-tree gereğince determinantı $\tau(G_{uv})$'dir.
-2. $\tau(C_4) = 4$ ve iki komşu köşeyi birleştirmek $\tau = 3$ olan bir üçgen verir. Devre, seri bağlı üç direncin bir dirençle paralelidir ve $1 \cdot 3/(1 + 3) = 3/4$.
+2. $\tau(C_4) = 4$ ve iki komşu köşeyi birleştirmek $\tau = 3$ olan bir üçgen verir. Devre, seri bağlı üç dirence paralel bağlanmış bir dirençtir ve $1 \cdot 3/(1 + 3) = 3/4$.
 :::
 
 ::: solution exr:gmx-kasteleyn-8
@@ -121,7 +121,7 @@ $m$ üzerinden tümevarım. $p = \sum_{i=0}^{t} x_1^i q_i$ yazın; burada $q_t \
 :::
 
 ::: solution exr:gmx-wilf-equality
-Tam çizgeler ve tek uzunlukta döngüler sınıra ulaşır. Karşıtı için önce $H$ has bir üretilmiş alt çizge olsun. $H$'nin $\lambda_1(H)$ için elemanları negatif olmayan bir birim özvektörünü alın; @eq:gmx-perron-chain gereğince böyle bir vektör vardır. Bunu sıfırlarla genişletip $\mathbf{z}$ yapın. O zaman $R_A(\mathbf{z}) = \lambda_1(H)$. $\lambda_1(H) = \lambda_1(G)$ ise $\mathbf{z}$, $G$'nin $\lambda_1$ için sıfır elemanı olan bir özvektörüdür ve bu @prop:gmx-perron-graph ile çelişir. Böylece $\lambda_1(H) < \lambda_1(G)$.
+Tam çizgeler ve tek uzunlukta döngüler sınıra ulaşır. Karşıtı için önce $H$ üretilmiş bir öz alt çizge olsun. $H$'nin $\lambda_1(H)$ için elemanları negatif olmayan bir birim özvektörünü alın; @eq:gmx-perron-chain gereğince böyle bir vektör vardır. Bunu sıfırlarla genişletip $\mathbf{z}$ yapın. O zaman $R_A(\mathbf{z}) = \lambda_1(H)$. $\lambda_1(H) = \lambda_1(G)$ ise $\mathbf{z}$, $G$'nin $\lambda_1$ için sıfır elemanı olan bir özvektörüdür ve bu @prop:gmx-perron-graph ile çelişir. Böylece $\lambda_1(H) < \lambda_1(G)$.
 
 Şimdi $\chi(G) = 1 + \lambda_1(G)$ olsun. @thm:vcol-szekeres-wilf gereğince bir üretilmiş $H$ için $\chi(G) \le 1 + \delta(H)$ olur. Böylece $\delta(H) \ge \lambda_1(G) \ge \lambda_1(H) \ge \bar d(H) \ge \delta(H)$ ve hepsi eşittir. O zaman $H = G$ olur ve $G$, $\lambda_1$ derecesiyle düzenlidir, $\chi = \Delta + 1$. Brooks teoremiyle (@thm:vcol-brooks) $G$ tam çizge ya da tek uzunlukta bir döngüdür.
 :::

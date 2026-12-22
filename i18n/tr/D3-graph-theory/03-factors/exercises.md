@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fctr-small {level=1}
-1. $K_4$ ve $K_{3,3}$ için bir 1-faktörizasyon bulun.
+1. $K_4$ ve $K_{3,3}$ için birer 1-faktörizasyon bulun.
 2. $K_5$'in her 2-faktörünün bir Hamilton döngüsü olduğunu gösterin ve $K_5$ için bir Hamilton ayrışımı bulun.
 3. $K_4$'ün hiçbir mükemmel eşlemesinin bir üçgenin üç ayrıtının üçünden de kaçınmadığını gösterin. Böylece @thm:fctr-schonberger içindeki iki sayısı üçe çıkarılamaz.
 :::
@@ -37,7 +37,7 @@ Bütün $v$ için $f(v) \le \deg_G(v)$ olsun. @thm:fctr-gadget ispatında $G$'ni
 :::
 
 ::: exercise exr:fctr-claw-critical {level=2}
-Köşe sayısı tek olan her 2-bağlantılı pençesiz çizgenin faktör-kritik olduğunu ispatlayın (@def:gmat-factor-critical).
+Köşe sayısı tek sayı olan her 2-bağlantılı pençesiz çizgenin faktör-kritik olduğunu ispatlayın (@def:gmat-factor-critical).
 :::
 
 ::: exercise exr:fctr-paths-two {level=2}
@@ -49,12 +49,12 @@ $H$, ayrıt sayısı çift olan bağlantılı bir çizge olsun. $H$'nin ayrıtla
 :::
 
 ::: exercise exr:fctr-plesnik-sharp {level=3}
-$r \ge 3$ tek olsun. Köşe sayısı çift olan, mükemmel eşlemesi olmayan, $r$-düzenli ve $(r - 2)$-ayrıt-bağlantılı bir çizge kurun. Böylece @thm:fctr-regular-edge-connected içindeki ayrıt bağlantılılığı koşulu zayıflatılamaz. $r = 3$ durumu olan @fig:tutte-odd içindeki çizgeden başlayın.
+$r \ge 3$ tek sayı olsun. Köşe sayısı çift olan, mükemmel eşlemesi olmayan, $r$-düzenli ve $(r - 2)$-ayrıt-bağlantılı bir çizge kurun. Böylece @thm:fctr-regular-edge-connected içindeki ayrıt bağlantılılığı koşulu zayıflatılamaz. $r = 3$ durumu olan @fig:tutte-odd içindeki çizgeden başlayın.
 :::
 
 ::: exercise exr:fctr-bipartite-coloring {level=3}
 1. En büyük derecesi $\Delta$ olan bir iki parçalı çoklu çizgenin, $\Delta$-düzenli bir iki parçalı çoklu çizgenin alt çizgesi olduğunu gösterin.
-2. Kőnig'in ayrıt boyama teoremini çıkarın: her iki parçalı çoklu çizgenin $\Delta$ renkli bir ayrıt boyaması vardır.
+2. Kőnig'in ayrıt boyama teoremini çıkarın: iki parçalı her çoklu çizgenin $\Delta$ renkli bir ayrıt boyaması vardır.
 :::
 
 ::: exercise exr:fctr-petersen-paper {level=4}
@@ -62,7 +62,7 @@ $r \ge 3$ tek olsun. Köşe sayısı çift olan, mükemmel eşlemesi olmayan, $r
 :::
 
 ::: exercise exr:fctr-tutte-paper {level=4}
-@thm:fctr-f-factor içindeki gerekliliği ispatlayın: $H$ bir $f$-faktör olsun ve $G - S - T$ çizgesinin her $C$ tek bileşeni için ya $H$'nin $C$'den $S$'ye giden bir ayrıtı ya da $G - H$'nin $C$'den $T$'ye giden bir ayrıtı olduğunu gösterin. Sonra [@tutte1954] makalesinin yeterliliği düzenekten nasıl ispatladığını okuyun.
+@thm:fctr-f-factor içindeki gerekliliği ispatlayın: $H$ bir $f$-faktör olsun ve $G - S - T$ çizgesinin her $C$ tek bileşeni için $H$'nin $C$'den $S$'ye giden bir ayrıtı veya $G - H$'nin $C$'den $T$'ye giden bir ayrıtı olduğunu gösterin. Sonra [@tutte1954] makalesinin yeterliliği düzenekten nasıl ispatladığını okuyun.
 :::
 
 ::: exercise exr:fctr-sumner-square {level=4}

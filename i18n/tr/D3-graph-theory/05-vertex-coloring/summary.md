@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 - $\omega(G) \le \chi(G)$ ve $n/\alpha(G) \le \chi(G) \le \Delta(G) + 1$ sınırları D1'den gelir. En küçük en sonda sırası $\chi(G) \le \operatorname{col}(G) = 1 + \max_H \delta(H)$ verir. Aralık çizgelerinde sol uçlara göre açgözlü boyama ile $\chi = \omega$ olur.
-- Brooks teoremi: tam çizge ya da tek uzunlukta döngü olmayan bağlantılı bir çizgede $\chi \le \Delta$ olur. Lovász'ın ispatı önce $x$'in komşu olmayan iki komşusunu, en son da $x$'i boyar.
-- Mycielski çizgesi $M(G)$ için $\chi(M(G)) = \chi(G) + 1$ ve $\omega(M(G)) = \omega(G)$ olur. Dolayısıyla her kromatik sayıda üçgensiz çizgeler vardır.
+- Brooks teoremi: tam çizge ya da uzunluğu tek sayı olan bir döngü olmayan bağlantılı bir çizgede $\chi \le \Delta$ olur. Lovász'ın ispatı önce $x$'in komşu olmayan iki komşusunu, en son da $x$'i boyar.
+- Mycielski çizgesi $M(G)$ için $\chi(M(G)) = \chi(G) + 1$ ve $\omega(M(G)) = \omega(G)$ olur. Dolayısıyla her kromatik sayı için üçgensiz çizgeler vardır.
 - Erdős teoremi: her $k$ ve $g$ için çevresi $g$'den büyük ve $\chi > k$ olan bir çizge vardır. İspat, rastgele bir çizgenin her kısa döngüsünden bir köşe siler.
 - $k$-kritik bir çizgede $\delta \ge k - 1$ olur, ayırıcı klik yoktur ve çizge $(k - 1)$-ayrıt-bağlantılıdır. Hajós birleşimi $\chi \ge k$ özelliğini korur ve $\chi \ge k$ olan bütün çizgeleri kurar.
 - Kromatik polinom $P(G, k) = P(G - e, k) - P(G/e, k)$ eşitliğini sağlar. Polinom $n$ dereceli ve monik olup ikinci katsayısı $-m$'dir, katsayılarının işaretleri dönüşümlüdür. Ağaçlar $k(k - 1)^{n-1}$, döngüler $(k - 1)^n + (-1)^n (k - 1)$ verir.

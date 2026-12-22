@@ -29,7 +29,7 @@ Bir renk hem $u$'da hem $v$'de boşsa onu $e$'ye verin. Öyleyse $F(u) \cap F(v)
 
 Birinci olarak, $F(w) \cap F(u) = \emptyset$ olur. Aksi durumda $u$'da ve $w$'de boş olan bir $\gamma$ rengini $uw$'ye verin. O zaman $\beta$ rengi $u$'da ve $v$'de boş olur ve $e$ ayrıtı $\beta$ rengini alır.
 
-İkinci olarak, $F(w) \cap F(v) = \emptyset$ olur. $\gamma$ rengi $w$'de ve $v$'de boş olsun. Birinci iddiaya göre $\alpha$ rengi $w$'de boş değildir, bu yüzden $w$'den başlayan $\alpha\gamma$-yolu $P$ vardır. Uçları $w$ ve bir başka köşedir. $u$ köşesi $P$'nin ucu değilse, $\alpha$ rengi $u$'da boş olduğu için $u$ köşesi $P$ üzerinde değildir. $P$ üzerinde $\alpha$ ile $\gamma$ renklerini değiştirin. O zaman $\alpha$ rengi $w$'de boş olur ve $u$'da hâlâ boştur. $uw$ ayrıtına $\alpha$ rengini verin. Şimdi $\beta$ rengi $u$'da boştur ve $P$'nin $\beta$ renkli bir ayrıtı olmadığı için $v$'de hâlâ boştur. $e$ ayrıtına $\beta$ rengini verin. $u$ köşesi $P$'nin öbür ucuysa, $v$ köşesi $P$ üzerinde değildir, çünkü $v$ bir uç değildir ve $\gamma$ rengi $v$'de boştur. Bu durumda $v$'den başlayan $\alpha\gamma$-yolu farklı bir yoldur ve $u$'da bitmez. Bu yol üzerinde $\alpha$ ile $\gamma$ renklerini değiştirin. O zaman $\alpha$ rengi hem $u$'da hem $v$'de boş olur ve $e$ ayrıtı $\alpha$ rengini alır.
+İkinci olarak, $F(w) \cap F(v) = \emptyset$ olur. $\gamma$ rengi $w$'de ve $v$'de boş olsun. Birinci iddiaya göre $\alpha$ rengi $w$'de boş değildir, bu yüzden $w$'den başlayan $\alpha\gamma$-yolu $P$ vardır. Uçları $w$ ve bir başka köşedir. $u$ köşesi $P$'nin ucu değilse, $\alpha$ rengi $u$'da boş olduğu için $u$ köşesi $P$ üzerinde değildir. $P$ üzerinde $\alpha$ ile $\gamma$ renklerinin yerini değiştirin. O zaman $\alpha$ rengi $w$'de boş olur ve $u$'da hâlâ boştur. $uw$ ayrıtına $\alpha$ rengini verin. Şimdi $\beta$ rengi $u$'da boştur ve $P$'nin $\beta$ renkli bir ayrıtı olmadığı için $v$'de hâlâ boştur. $e$ ayrıtına $\beta$ rengini verin. $u$ köşesi $P$'nin öbür ucuysa, $v$ köşesi $P$ üzerinde değildir, çünkü $v$ bir uç değildir ve $\gamma$ rengi $v$'de boştur. Bu durumda $v$'den başlayan $\alpha\gamma$-yolu farklı bir yoldur ve $u$'da bitmez. Bu yol üzerinde $\alpha$ ile $\gamma$ renklerinin yerini değiştirin. O zaman $\alpha$ rengi hem $u$'da hem $v$'de boş olur ve $e$ ayrıtı $\alpha$ rengini alır.
 
 Böylece $F(u)$, $F(v)$ ve $F(w)$, $k$ rengin ayrık alt kümeleridir ve @eq:ecol-shannon-free ile
 $$ 3k - 3\Delta + 2 \le |F(u)| + |F(v)| + |F(w)| \le k . $$
@@ -44,7 +44,7 @@ Bir çoklu çizgenin [katlılık]{.idx} değeri $\mu(G)$, iki köşeyi birleşti
 İlmeği olmayan her $G$ çoklu çizgesi için $\chi'(G) \le \Delta(G) + \mu(G)$ olur.
 :::
 
-Basit bir çizge için $\mu = 1$ olur ve sınır @thm:ecol-vizing teoremidir. $\Delta$ çift olan Shannon üçgeninde $\mu = \Delta/2$ olur ve iki sınır da $3\Delta/2$ verir, bu da kesindir. İki sınır birbiriyle karşılaştırılamaz: $\mu$ küçükken Vizing sınırı, $\mu$ büyükken Shannon sınırı daha iyidir. İkisi de en iyi olası sınırdır.
+Basit bir çizge için $\mu = 1$ olur ve sınır @thm:ecol-vizing teoremidir. $\Delta$ çift olan Shannon üçgeninde $\mu = \Delta/2$ olur ve iki sınır da $3\Delta/2$ verir; bu, kesin değerdir. İki sınır birbiriyle karşılaştırılamaz: $\mu$ küçükken Vizing sınırı, $\mu$ büyükken Shannon sınırı daha iyidir. İkisi de en iyi olası sınırdır.
 
 ::: check chk:ecol-multigraphs
 1. $\Delta = 5$ olan Shannon üçgenini çizin ve ayrıtlarını yedi renkle boyayın.

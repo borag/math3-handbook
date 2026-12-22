@@ -20,7 +20,7 @@ Bu kontrol, kitabın dönüm noktasını test eder: Kuratowski teoremini ispatla
 5. $m < n$ olsun. $K_{m,n}$ çizgesinin Hamilton döngüsü olmadığını gösterin. Sonra $K_{3,3}$ çizgesinin kapanışını hesaplayın ve Bondy ile Chvátal teoreminin $K_{3,3}$ hakkında size ne söylediğini belirtin.
 6. $M(C_5)$ Mycielski çizgesinin kaç köşesi ve kaç ayrıtı vardır? Kromatik sayısı ve en kısa döngüsünün uzunluğu nedir?
 7. $K_5$ ve $K_{3,4}$ çizgelerinin kromatik indeksini bulun ve her cevabın arkasındaki teoremi söyleyin.
-8. $K_{2,4}$ çizgesinin köşelerine, hiçbirinden uygun boyama seçilemeyen 2 elemanlı listeler verin. Her düzlemsel çizge 4-seçilebilir midir? Kitabın düzlemsel çizgeler ve listeler hakkında neyi ispatladığını söyleyin.
+8. $K_{2,4}$ çizgesinin köşelerine, içlerinden uygun bir boyama seçilemeyecek biçimde 2 elemanlı listeler verin. Her düzlemsel çizge 4-seçilebilir midir? Kitabın düzlemsel çizgeler ve listeler hakkında neyi ispatladığını söyleyin.
 
 ## Ekstremal ve yönlü çizgeler
 

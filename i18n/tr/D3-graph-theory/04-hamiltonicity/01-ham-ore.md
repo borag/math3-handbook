@@ -63,7 +63,7 @@ Dirac teoremi bundan çıkar: her derece en az $n/2$ ise her köşe çiftinin de
 
 $n$ sınırı $n - 1$'e indirilemez. Bir $w$ köşesini paylaşan iki $K_{k+1}$ tam çizgesi alın. Bu çizgenin $n = 2k + 1$ köşesi vardır. Komşu olmayan iki köşe farklı bloklarda bulunur ve her birinin derecesi $k$'dir, yani derece toplamı $2k = n - 1$'dir. Çizgenin bir $w$ kesim köşesi vardır ve $G - w$ çizgesinin iki bileşeni vardır, bu yüzden @prop:conn-hamilton-components gereğince $G$'nin Hamilton döngüsü yoktur. @exr:ham-ore-edges alıştırması, Hamilton döngüsü olmayan bir çizgenin en çok kaç ayrıtı olabileceğini bulmak için Ore teoremini kullanır.
 
-Aynı yöntem Hamilton yolları için de işe yarar. Komşu olmayan her iki köşe için $\deg(u) + \deg(v) \ge n - 1$ ise $G \vee K_1$ çizgesinin $n + 1$ köşesi vardır ve bu çizgedeki derece toplamları en az $n + 1$'dir. Ore teoremi ve @prop:ham-traceable, $G$'nin izlenebilir olduğunu gösterir.
+Aynı yöntem Hamilton yolları için de işe yarar. Komşu olmayan herhangi iki köşe için $\deg(u) + \deg(v) \ge n - 1$ ise $G \vee K_1$ çizgesinin $n + 1$ köşesi vardır ve bu çizgedeki derece toplamları en az $n + 1$'dir. Ore teoremi ve @prop:ham-traceable, $G$'nin izlenebilir olduğunu gösterir.
 
 ::: check chk:ham-ore
 1. Ore teoremi $K_{3,3}$ için uygulanır mı? $K_{3,4}$ için?

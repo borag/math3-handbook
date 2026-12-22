@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:ham-obstructions
 1. Izgara iki parçalıdır. $(i, j)$ köşesini $i + j$ toplamının paritesine göre boyayın. Parçalardan birinde 5 köşe (dört köşe noktası ve merkez), öbüründe 4 köşe vardır. @prop:ham-bipartite-count gereğince ızgara bir Hamilton çizgesi değildir.
-2. Kollar, dış ve iç köşeler arasındaki ayrıtların tamamıdır ve bir döngü iki küme arasında çift sayıda geçiş yapar. Bir ve beş ise tektir.
+2. Kollar, dış ve iç köşeler arasındaki ayrıtların tamamıdır ve bir döngü iki küme arasında çift sayıda geçiş yapar. Bir ve beş ise tek sayıdır.
 3. Döngünün içinde $\sum (k - 2) f'_k = 2 f'_4 = n - 2 = 6$ olur. Bu yüzden üç yüz içeride, üç yüz dışarıdadır.
 :::
 
@@ -89,7 +89,7 @@ $G' = G \vee K_1$ olsun; $n + 1 \ge 3$ köşesi vardır. $G'$ içinde $u$ ve $v$
 :::
 
 ::: solution exr:ham-posa
-Chvátal koşulunu kontrol ederiz. $1 \le i < n/2$ ve $d_i \le i$ olsun. O zaman en az $i$ köşenin derecesi en çok $i$'dir. Birinci koşul gereğince bu, $i < (n - 1)/2$ için olanaksızdır. Demek ki $i = (n - 1)/2$'dir ve $n$ tektir. İkinci koşul gereğince derecesi en çok $i$ olan köşeler en çok $i$ tanedir, bu yüzden $d_{i+1} \ge i + 1$'dir. $n - i = i + 1$ olduğundan bu, $d_{n-i} \ge n - i$ demektir. İspatı @thm:ham-chvatal-degree tamamlar.
+Chvátal koşulunu kontrol ederiz. $1 \le i < n/2$ ve $d_i \le i$ olsun. O zaman en az $i$ köşenin derecesi en çok $i$'dir. Birinci koşul gereğince bu, $i < (n - 1)/2$ için olanaksızdır. Demek ki $i = (n - 1)/2$'dir ve $n$ tek sayıdır. İkinci koşul gereğince derecesi en çok $i$ olan köşeler en çok $i$ tanedir, bu yüzden $d_{i+1} \ge i + 1$'dir. $n - i = i + 1$ olduğundan bu, $d_{n-i} \ge n - i$ demektir. İspatı @thm:ham-chvatal-degree tamamlar.
 :::
 
 ::: solution exr:ham-grinberg-mod3
@@ -108,7 +108,7 @@ $T = e_1 e_2 \dots e_k$ olsun; burada $e_i$ ve $e_{i+1}$ ayrıtları $x_i$ köş
 :::
 
 ::: solution exr:ham-tough-bounds
-$S$, $c(G - S) \ge 2$ olan bir küme olsun. O zaman $S$, $G$'yi ayırır, bu yüzden $\lvert S \rvert \ge \kappa(G)$'dir. $G - S$ çizgesinin her bileşeninden birer köşe almak bir bağımsız küme verir, bu yüzden $c(G - S) \le \alpha(G)$'dir. Dolayısıyla $\lvert S \rvert / c(G - S) \ge \kappa/\alpha$'dır. Büyüklüğü $\kappa$ olan bir ayırıcı küme en az iki bileşen bırakır, bu yüzden $t \le \kappa/2$'dir. Petersen çizgesi için $3/4 \le 4/3 \le 3/2$'dir ve iki sınır da ulaşılmaz.
+$S$, $c(G - S) \ge 2$ olan bir küme olsun. O zaman $S$, $G$'yi ayırır, bu yüzden $\lvert S \rvert \ge \kappa(G)$'dir. $G - S$ çizgesinin her bileşeninden birer köşe almak bir bağımsız küme verir, bu yüzden $c(G - S) \le \alpha(G)$'dir. Dolayısıyla $\lvert S \rvert / c(G - S) \ge \kappa/\alpha$'dır. Büyüklüğü $\kappa$ olan bir ayırıcı küme en az iki bileşen bırakır, bu yüzden $t \le \kappa/2$'dir. Petersen çizgesi için $3/4 \le 4/3 \le 3/2$'dir ve iki sınıra da ulaşılmaz.
 :::
 
 ::: solution exr:ham-bondy-paper
@@ -130,7 +130,7 @@ Böylece $\{w, u_1^+, \dots, u_{k-1}^+\}$, $k \ge \alpha + 1$ köşeli bir bağ�
 ::: solution exr:ham-posa-lemma
 Süreçteki her yolun köşe kümesi $P$'nin köşe kümesidir, bu yüzden her yol en uzun yoldur ve uçlarının bütün komşuları o yol üzerindedir. $x_i$ köşesinde yapılan bir döndürme, $x_i$ ile sonraki köşe arasındaki ayrıtı kaldırır ve bu sonraki köşe uç olur, yani $R$ içinde yer alır. Dolayısıyla $P$'nin $R$ içinde ucu olmayan bir ayrıtı, sürecin her yolunda kalır.
 
-$u \in N(R)$ olsun ve $u \notin R^- \cup R^+$ olduğunu varsayın. O zaman $u$'nun $P$ üzerindeki komşuları $R$ içinde değildir ve $u \notin R$'dir, bu yüzden $P$'nin $u$'daki ayrıtları sürecin her yolunda bulunur. $v \in R$, $u$'nun bir komşusu olsun ve $Q$, ucu $v$ olan sürecin bir yolu olsun. $Q$'nun $u$'daki ayrıtları, $u$'nun $P$ üzerindeki komşularına gider ve bunlar $v$'den farklıdır. Dolayısıyla $u$, $Q$ üzerinde $v$'den önceki köşe değildir ve $Q$'yu $u$'da döndürebiliriz. Yeni uç, $Q$ üzerinde $u$'dan sonraki köşedir; bu, $u$'nun $P$ üzerindeki bir komşusudur ve $R$ içindedir. Bu bir çelişkidir.
+$u \in N(R)$ olsun ve $u \notin R^- \cup R^+$ olduğunu varsayın. O zaman $u$'nun $P$ üzerindeki komşuları $R$ içinde değildir ve $u \notin R$'dir, bu yüzden $P$'nin $u$'daki ayrıtları sürecin her yolunda bulunur. $v \in R$, $u$'nun bir komşusu olsun ve $Q$, sürecin, ucu $v$ olan bir yolu olsun. $Q$'nun $u$'daki ayrıtları, $u$'nun $P$ üzerindeki komşularına gider ve bunlar $v$'den farklıdır. Dolayısıyla $u$, $Q$ üzerinde $v$'den önceki köşe değildir ve $Q$'yu $u$'da döndürebiliriz. Yeni uç, $Q$ üzerinde $u$'dan sonraki köşedir; bu, $u$'nun $P$ üzerindeki bir komşusudur ve $R$ içindedir. Bu bir çelişkidir.
 
 Demek ki $N(R) \subseteq R^- \cup R^+$'dır. $R$'nin her köşesinin en çok bir önceki ve bir sonraki köşesi vardır ve $x_k \in R$ köşesinin sonraki köşesi yoktur. Dolayısıyla $\lvert R^- \cup R^+ \rvert \le \lvert R \rvert + \lvert R \rvert - 1$'dir.
 :::

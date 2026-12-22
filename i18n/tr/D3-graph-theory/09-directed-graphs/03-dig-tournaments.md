@@ -59,7 +59,7 @@ $n$ köşe sayısı üzerinden tümevarım kullanırız. $n = 1$ için yol tek b
 $$ v_1 \to \dots \to v_{i-1} \to v \to v_i \to \dots \to v_{n-1} $$
 :::
 
-@fig:dig-redei bu adımı gösteriyor. Rédei daha fazlasını ispatladı: bir turnuvanın Hamilton yollarının sayısı her zaman tektir. @prop:dig-transitive ve @exr:dig-unique-path gereğince geçişli bir turnuvanın tek bir Hamilton yolu vardır.
+@fig:dig-redei bu adımı gösteriyor. Rédei daha fazlasını ispatladı: bir turnuvanın Hamilton yollarının sayısı her zaman tek sayıdır. @prop:dig-transitive ve @exr:dig-unique-path gereğince geçişli bir turnuvanın tek bir Hamilton yolu vardır.
 
 ::: figure fig:dig-redei {fig=d3-dig-redei width=0.8}
 Ekleme adımı. $v_1 \to \dots \to v_5$ yolu altta uzanır. Yeni $v$ köşesi $v_1$ ve $v_2$'ye yenilir, $v_3$'ü yener, bu yüzden $v_2$ ile $v_3$ arasına girer. Yeni yolun kullandığı, $v$'deki iki yay kalın çizilmiştir.

@@ -43,7 +43,7 @@ $G$ çizgesinde üçgen olmasın ve $n$ çift olmak üzere $n^2/4$ ayrıtı olsu
 :::
 
 ::: exercise exr:tur-odd-girth {level=3}
-$k \ge 2$ olsun ve $G$, $n$ köşeli ve uzunluğu $2k + 1$'den küçük tek uzunlukta döngüsü olmayan bir çizge olsun. $\delta(G) > \frac{2n}{2k + 1}$ koşulunun $G$ çizgesini iki parçalı yapmaya zorladığını gösterin. $C_{2k+1}$ çizgesinin şişirilmesinin sınırı keskin yaptığını gösterin.
+$k \ge 2$ olsun ve $G$, $n$ köşeli ve uzunluğu $2k + 1$'den küçük tek uzunlukta döngüsü olmayan bir çizge olsun. $\delta(G) > \frac{2n}{2k + 1}$ koşulunun $G$ çizgesinin iki parçalı olmasını zorunlu kıldığını gösterin. $C_{2k+1}$ çizgesinin şişirilmesinin sınırı keskin yaptığını gösterin.
 :::
 
 ::: exercise exr:tur-polarity {level=3}

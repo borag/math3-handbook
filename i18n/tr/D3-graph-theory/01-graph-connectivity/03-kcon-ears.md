@@ -31,14 +31,14 @@ Petersen çizgesinin bir kulak ayrışımı: dış döngü $P_0 = 0\,1\,2\,3\,4\
 En az üç köşesi olan bir $G$ çizgesi için aşağıdakiler denktir:
 
 1. $G$ 2-bağlantılıdır;
-2. $G$'nin her iki köşesi ortak bir döngü üzerindedir;
+2. $G$'nin herhangi iki köşesi ortak bir döngü üzerindedir;
 3. $G$'nin bir kulak ayrışımı vardır.
 :::
 
 ::: proof
 (2)'den (1) çıkar. $G - v$ bağlantısız olsun ve $x$ ile $y$ farklı bileşenlerde bulunsun. $x$ ve $y$'den geçen bir döngü, $x$'ten $y$'ye giden ve yalnızca uçlarını paylaşan iki yoldur ve bunlardan biri $v$'den geçmez. Bu, $x$ ve $y$'nin seçimiyle çelişir. Ayrıca $G$ bağlantılıdır, dolayısıyla $G$ 2-bağlantılıdır.
 
-(1)'den (2) çıkar. $x \ne y$ olsun ve $d(x, y)$ uzaklığı üzerinden tümevarım kullanın. $d(x, y) = 1$ ise $\kappa'(G) \ge \kappa(G) \ge 2$ olduğundan @thm:kcon-whitney-inequality gereğince $G - xy$ bağlantılıdır. $G - xy$ içindeki $x$'ten $y$'ye bir yol ve $xy$ ayrıtı bir döngü oluşturur. $d(x, y) \ge 2$ ise $w$, $x$'ten $y$'ye en kısa bir yolda $y$'den önceki köşe olsun. O zaman $d(x, w) = d(x, y) - 1$ olur. Bu yüzden tümevarımla $x$ ve $w$'den geçen bir $C$ döngüsü vardır; bu döngü, $x$'ten $w$'ye giden iki yolun, $P$ ve $Q$'nun birleşimidir. $y \in C$ ise iş bitmiştir. Değilse $G - w$ bağlantılı olduğundan $G - w$ içinde $x$'ten $y$'ye giden bir $R$ yolu vardır. $z$, $R$'nin $C$ üzerindeki son köşesi olsun. $z$, $w$ değildir, bu yüzden onu $P$ üzerinde alabiliriz. O zaman $x$'ten $z$'ye $P$ ve ardından $z$'den $y$'ye $R$ ile $Q$ ve ardından $wy$ ayrıtı, $x$'ten $y$'ye giden ve yalnızca uçlarını paylaşan iki yoldur. Birlikte $x$ ve $y$'den geçen bir döngü oluştururlar.
+(1)'den (2) çıkar. $x \ne y$ olsun ve $d(x, y)$ uzaklığı üzerinden tümevarım kullanın. $d(x, y) = 1$ ise $\kappa'(G) \ge \kappa(G) \ge 2$ olduğundan @thm:kcon-whitney-inequality gereğince $G - xy$ bağlantılıdır. $G - xy$ içindeki $x$'ten $y$'ye bir yol ve $xy$ ayrıtı bir döngü oluşturur. $d(x, y) \ge 2$ ise $w$, $x$'ten $y$'ye en kısa bir yolda $y$'den önceki köşe olsun. O zaman $d(x, w) = d(x, y) - 1$ olur. Bu yüzden tümevarımla $x$ ve $w$'den geçen bir $C$ döngüsü vardır; bu döngü, $x$'ten $w$'ye giden iki yolun, $P$ ve $Q$'nun birleşimidir. $y \in C$ ise iş bitmiştir. Değilse $G - w$ bağlantılı olduğundan $G - w$ içinde $x$'ten $y$'ye giden bir $R$ yolu vardır. $z$, $R$'nin $C$ üzerindeki son köşesi olsun. $z$, $w$ değildir, bu yüzden onu $P$ üzerinde alabiliriz. O zaman şu iki yol $x$'ten $y$'ye gider ve yalnızca uçlarını paylaşır: birincisi $P$ boyunca $z$'ye, sonra $R$ boyunca $y$'ye gider; ikincisi $Q$ boyunca $w$'ye, sonra $wy$ ayrıtıyla $y$'ye gider. Birlikte $x$ ve $y$'den geçen bir döngü oluştururlar.
 
 (3)'ten (1) çıkar. Bir döngü 2-bağlantılıdır. $H$ 2-bağlantılı olsun, $P$ de uçları $a \ne b$ olan bir $H$ kulağı olsun. $H \cup P$'nin 2-bağlantılı olduğunu gösterelim. $v$, $P$'nin bir iç köşesiyse $(H \cup P) - v$, $a$ ve $b$ köşelerinde iki yolun sarktığı $H$'dir. $v \in H$ ise $H - v$ bağlantılıdır ve $P$'nin iç köşeleri $a$'da ya da $b$'de sarkar; bunlardan biri $v$ değildir. Dolayısıyla hiçbir köşe $H \cup P$'yi bağlantısız yapmaz ve kulaklar üzerinden tümevarım (1)'i verir.
 

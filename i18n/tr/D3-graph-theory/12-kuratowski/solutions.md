@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:kur-minors
-1. İkisi için de evet. $Q_3$'ün köşelerini 3 bitlik kelimeler olarak yazın. $\{000, 001\}$, $\{010, 110\}$, $\{100, 101\}$ ve $\{011, 111\}$ dal kümeleri birer ayrıttır ve her ikisi bir ayrıtla birleşir, bu yüzden $K_4$ bir minördür. Altbölüntü için $000$, $001$, $010$, $100$ dal köşelerini alın. $000$ köşesi diğer üçüne komşudur ve $001, 011, 010$ ile $001, 101, 100$ ve $010, 110, 100$ yolları geri kalanları birleştirir.
+1. İkisi için de evet. $Q_3$'ün köşelerini 3 bitlik kelimeler olarak yazın. $\{000, 001\}$, $\{010, 110\}$, $\{100, 101\}$ ve $\{011, 111\}$ dal kümeleri birer ayrıttır ve herhangi ikisi bir ayrıtla birleşir, bu yüzden $K_4$ bir minördür. Altbölüntü için $000$, $001$, $010$, $100$ dal köşelerini alın. $000$ köşesi diğer üçüne komşudur ve $001, 011, 010$ ile $001, 101, 100$ ve $010, 110, 100$ yolları geri kalanları birleştirir.
 2. $C_4$ döngüsü.
 3. $K_5$'in bir altbölüntüsünün beş dal köşesi vardır ve her birinin derecesi 4'tür. Diğer köşelerin derecesi 2'dir.
 :::
@@ -88,7 +88,7 @@ Parçalar $\{a_1, \dots, a_4\}$ ve $\{b_1, \dots, b_4\}$ olsun ve $a_i b_i$ ayr�
 ::: solution exr:kur-outerplanar
 1. $G$ dış düzlemselse, $v$'yi dış yüze koyun ve onu bu yüzün sınırında yer alan bütün köşelere bağlayın. Tersine, $G + v$'yi çizin ve $v$'yi ayrıtlarıyla birlikte silin. $v$'nin noktası artık $G$'nin bir yüzündedir ve $G$'nin bütün köşeleri bu yüzün sınırındadır. @thm:kur-plane-facts teoreminin 3. maddesi gereğince bu yüz dış yüz olabilir.
 
-2. $K_4 + v = K_5$ ve $K_{2,3} + v$ içinde $K_{3,3}$ vardır, bu yüzden 1. madde gereğince ne $K_4$ ne de $K_{2,3}$ dış düzlemseldir; altbölüntüleri ve onları içeren çizgeler de öyledir. Tersine, $G$ dış düzlemsel olmasın. 1. madde ve @thm:kur-kuratowski gereğince $G + v$'nin bir Kuratowski alt çizgesi $K$ vardır. $v \notin K$ ise $K \subseteq G$ olur ve $K$, $K_4$'ün ya da $K_{2,3}$'ün bir altbölüntüsünü içerir. $v$ bir dal köşesiyse $K - v$, $K_4$'ün ya da $K_{2,3}$'ün bir altbölüntüsüdür. $v$ bir yolun iç köşesiyse $K - v$, bir ayrıtı eksik $K_5$'in ya da $K_{3,3}$'ün bir altbölüntüsüdür. Bunlar $K_4$'ün ve $K_{2,3}$'ün altbölüntülerini içerir.
+2. $K_4 + v = K_5$ ve $K_{2,3} + v$ içinde $K_{3,3}$ vardır, bu yüzden 1. madde gereğince ne $K_4$ ne de $K_{2,3}$ dış düzlemseldir; altbölüntüleri ve onları içeren çizgeler de dış düzlemsel değildir. Tersine, $G$ dış düzlemsel olmasın. 1. madde ve @thm:kur-kuratowski gereğince $G + v$'nin bir Kuratowski alt çizgesi $K$ vardır. $v \notin K$ ise $K \subseteq G$ olur ve $K$, $K_4$'ün ya da $K_{2,3}$'ün bir altbölüntüsünü içerir. $v$ bir dal köşesiyse $K - v$, $K_4$'ün ya da $K_{2,3}$'ün bir altbölüntüsüdür. $v$ bir yolun iç köşesiyse $K - v$, bir ayrıtı eksik $K_5$'in ya da $K_{3,3}$'ün bir altbölüntüsüdür. Bunlar $K_4$'ün ve $K_{2,3}$'ün altbölüntülerini içerir.
 :::
 
 ::: solution exr:kur-program-planarity
@@ -120,7 +120,7 @@ Değerler $4, 7, 8, 9, 10, 11, 12, 12, 13, 13, 14$'tür. $x = (7 + \sqrt{1 + 48 
 :::
 
 ::: solution exr:kur-k4-rotation
-Her köşenin derecesi 3'tür ve iki devirli sırası vardır, bu da $2^4 = 16$ döndürme sistemi verir. Bunlardan ikisinin 4 yüz yürüyüşü ve cinsi 0'dır: düzlem çizimi ve onun ayna görüntüsü. Diğer 14'ünün 2 yüz yürüyüşü ve cinsi 1'dir. @thm:kur-genus-integer gereğince $2 - 4 + 6 - f$ çifttir, bu yüzden $f$ çifttir.
+Her köşenin derecesi 3'tür ve iki devirli sırası vardır, bu da $2^4 = 16$ döndürme sistemi verir. Bunlardan ikisinin 4 yüz yürüyüşü vardır ve cinsi 0'dır: düzlem çizimi ve onun ayna görüntüsü. Diğer 14'ünün 2 yüz yürüyüşü vardır ve cinsi 1'dir. @thm:kur-genus-integer gereğince $2 - 4 + 6 - f$ çifttir, bu yüzden $f$ çifttir.
 :::
 
 ::: solution exr:kur-genus-k5-k33
@@ -134,7 +134,7 @@ $m = n(n - 1)/2$ ile @eq:kur-genus-edges, $n^2 - n \le 6n - 12 + 12 g$ biçimini
 :::
 
 ::: solution exr:kur-papers-kuratowski
-Kuratowski'nin makalesi düzlemdeki eğrilerle ve kümelerle çalışır ve ispatı en küçük bir karşı örneği birçok durumla inceler. Thomassen'in ispatında @thm:kcon-contractible-edge teoremi, tümevarımın bir ayrıtı daraltıp 3-bağlantılı kalmasını sağlar. Sonra @lem:kur-extend-embedding lemmasının üç durumu uzun çözümlemenin işini yapar. Wagner'in makalesi minörlü biçimi, @thm:kur-wagner teoremini verir. Ayrıca $K_5$ minörü olmayan bütün çizgeleri tanımlar: bunlar düzlemsel çizgelerden ve 8 köşeli tek bir çizgeden birbirine yapıştırılarak elde edilir.
+Kuratowski'nin makalesi düzlemdeki eğrilerle ve kümelerle çalışır ve ispatı en küçük bir karşı örneği birçok durumla inceler. Thomassen'in ispatında @thm:kcon-contractible-edge teoremi, tümevarımın bir ayrıtı daraltıp 3-bağlantılı kalmasını sağlar. Sonra @lem:kur-extend-embedding lemmasının üç durumu uzun çözümlemenin işini yapar. Wagner'in makalesi minörlü biçimi, @thm:kur-wagner teoremini verir. Ayrıca $K_5$ minörü olmayan bütün çizgeleri betimler: bunlar düzlemsel çizgelerden ve 8 köşeli tek bir çizgeden birbirine yapıştırılarak elde edilir.
 :::
 
 ::: solution exr:kur-papers-drawing

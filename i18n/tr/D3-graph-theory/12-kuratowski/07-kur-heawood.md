@@ -116,11 +116,11 @@ $n \ge 3$ için $\gamma(K_n) = \lceil (n - 3)(n - 4)/12 \rceil$ olur.
 $h = H(g)$ için $(h - 3)(h - 4) \le 12 g$ olur, bu yüzden $K_h$'nin cinsi en çok $g$'dir ve $h$ renk gerektirir. Dolayısıyla, @fig:kur-heawood içindeki resimde görüldüğü gibi, $H(g)$ her $g \ge 1$ için kesin sınırdır.
 
 ::: figure fig:kur-torus {fig=d3-kur-torus width=0.55}
-Simit üzerinde $K_7$. Karenin karşılıklı kenarları yapıştırılmıştır. $i$ köşesi, 1 modülünde alınan $(i/7, 3i/7)$ noktasında durur. Ayrıtlar $(1, 3)/7$, $(2, -1)/7$ ve $(3, 2)/7$ olmak üzere üç doğrultu boyunca uzanır ve 14 yüzün hepsi üçgendir. Her iki köşe komşudur, bu yüzden 7 renk gerekir.
+Simit üzerinde $K_7$. Karenin karşılıklı kenarları yapıştırılmıştır. $i$ köşesi, 1 modülünde alınan $(i/7, 3i/7)$ noktasında durur. Ayrıtlar $(1, 3)/7$, $(2, -1)/7$ ve $(3, 2)/7$ olmak üzere üç doğrultu boyunca uzanır ve 14 yüzün hepsi üçgendir. Herhangi iki köşe komşudur, bu yüzden 7 renk gerekir.
 :::
 
 ::: figure fig:kur-heawood {fig=d3-kur-heawood width=0.7}
-$g = 0, 1, \dots, 10$ için $H(g)$ Heawood sayısı (noktalar), $(7 + \sqrt{1 + 48g})/2$ eğrisinin altında. $g \ge 1$ için bu, $g$ cinsli bir çizgenin en büyük kromatik sayısıdır. $g = 0$ için 4 sınırı dört renk teoremini gerektirir.
+$g = 0, 1, \dots, 10$ için $H(g)$ Heawood sayısı (noktalar), $(7 + \sqrt{1 + 48g})/2$ eğrisinin altında. $g \ge 1$ için bu, cinsi $g$ olan çizgelerin kromatik sayılarının en büyüğüdür. $g = 0$ için 4 sınırı dört renk teoremini gerektirir.
 :::
 
 ::: check chk:kur-heawood

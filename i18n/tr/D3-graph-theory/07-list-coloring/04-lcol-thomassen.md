@@ -123,7 +123,7 @@ for _, w := range g.Neighbors(vk) {
 }
 ```
 
-Testler dış döngüyü uzatmak için bazı dış köşeleri çıkararak döndürmeleriyle rastgele düzlem üçgenlemeleri kurar ve sonucu boyutları 3 ve 5 olan rastgele listeler için kontrol eder. Her adım bir köşeyi çıkarır ya da kısım üzerinde bir aramadan sonra çizgeyi ayırır, bu yüzden çalışma süresi $O(n^2)$'dir.
+Testler, döndürmeleriyle birlikte rastgele düzlem üçgenlemeleri kurar, dış döngüyü uzatmak için bazı dış köşeleri çıkarır ve sonucu boyutları 3 ve 5 olan rastgele listeler için kontrol eder. Her adım bir köşeyi çıkarır ya da kısım üzerinde bir aramadan sonra çizgeyi ayırır, bu yüzden çalışma süresi $O(n^2)$'dir.
 
 ::: check chk:lcol-thomassen
 1. İspatın 2. durumunda $\gamma$ ve $\delta$ neden $v_1$'in renginden farklı olmalı ama $v_{k-1}$'in renginden farklı olmak zorunda değil?

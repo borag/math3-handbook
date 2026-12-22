@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-D1'de Petersen teoremi ispatlandı: köprüsü olmayan kübik bir çizgenin bir mükemmel eşlemesi vardır (@thm:match-petersen). İspat, bir $S$ kümesi ile $G - S$ çizgesinin tek bileşenleri arasındaki ayrıtları sayar. Aynı sayım bütün düzenli çizgeler için işe yarar ve verilen bazı ayrıtlardan kaçınan bir mükemmel eşleme verir.
+D1'de Petersen teoremi ispatlandı: köprüsü olmayan kübik bir çizgenin bir mükemmel eşlemesi vardır (@thm:match-petersen). İspat, bir $S$ kümesi ile $G - S$ çizgesinin köşe sayısı tek olan bileşenleri arasındaki ayrıtları sayar. Aynı sayım bütün düzenli çizgeler için işe yarar ve verilen bazı ayrıtlardan kaçınan bir mükemmel eşleme verir.
 
 ## Ayrıt bağlantılılığı yüksek düzenli çizgeler
 
@@ -17,16 +17,16 @@ $r \ge 2$ olsun ve $G$, köşe sayısı çift olan, $r$-düzenli ve $(r - 1)$-ay
 :::
 
 ::: proof
-$G - F$ için Tutte teoreminin (@thm:gmat-tutte) koşulunu kontrol ederiz. $S$ bir köşe kümesi olsun ve $q$, $G - F - S$ çizgesinin tek bileşenlerinin sayısı olsun. $K$, bunlardan birinin köşe kümesi olsun. $K$'nin köşelerinin $G$ içindeki derecelerinin toplamı $r \lvert K \rvert = 2 e(K) + \lvert [K, \overline{K}] \rvert$ olur; burada $e(K)$, $G$'nin $K$ içindeki ayrıtlarının sayısıdır. $\lvert K \rvert$ tek olduğu için $\lvert [K, \overline{K}] \rvert \equiv r \pmod 2$ olur.
+$G - F$ için Tutte teoreminin (@thm:gmat-tutte) koşulunu kontrol ederiz. $S$ bir köşe kümesi olsun ve $q$, $G - F - S$ çizgesinin tek bileşenlerinin (köşe sayısı tek olanların) sayısı olsun. $K$, bunlardan birinin köşe kümesi olsun. $K$'nin köşelerinin $G$ içindeki derecelerinin toplamı $r \lvert K \rvert = 2 e(K) + \lvert [K, \overline{K}] \rvert$ olur; burada $e(K)$, $G$'nin $K$ içindeki ayrıtlarının sayısıdır. $\lvert K \rvert$ tek sayı olduğu için $\lvert [K, \overline{K}] \rvert \equiv r \pmod 2$ olur.
 
-$n$ çift ve $\lvert K \rvert$ tek olduğundan $K \ne V(G)$ olur. Bu yüzden $[K, \overline{K}]$, $K$'yi öbür köşelerden ayırır ve ayrıt bağlantılılığı gereğince $\lvert [K, \overline{K}] \rvert \ge r - 1$ olur. Pariteyle birlikte $\lvert [K, \overline{K}] \rvert \ge r$ bulunur.
+$n$ çift ve $\lvert K \rvert$ tek sayı olduğundan $K \ne V(G)$ olur. Bu yüzden $[K, \overline{K}]$, $K$'yi öbür köşelerden ayırır ve ayrıt bağlantılılığı gereğince $\lvert [K, \overline{K}] \rvert \ge r - 1$ olur. Pariteyle birlikte $\lvert [K, \overline{K}] \rvert \ge r$ bulunur.
 
 $[K, \overline{K}]$ içindeki bir ayrıtın ya bir ucu $S$ içindedir ya da ayrıt $F$ içindedir, çünkü aksi hâlde öbür ucu $K$ içinde olurdu. $F$ içindeki bir ayrıt, $[K, \overline{K}]$ kümelerinin en çok ikisinde bulunur. Böylece en az $rq - 2 \lvert F \rvert$ ayrıt $S$'yi tek bileşenlere bağlar. $S$'nin köşeleri tam olarak $r \lvert S \rvert$ ayrıtın uçlarıdır, dolayısıyla şu eşitsizlik elde edilir:
 $$ rq - 2(r - 1) \le rq - 2 \lvert F \rvert \le r \lvert S \rvert . $$
 Bu, $q \le \lvert S \rvert + 2 - 2/r < \lvert S \rvert + 2$ verir. $G - F$ çizgesinin köşe sayısı çifttir, bu yüzden @prop:gmat-deficiency-parity içindeki gibi $q \equiv \lvert S \rvert \pmod 2$ olur. Bu yüzden $q \le \lvert S \rvert$ olur ve Tutte teoremi $G - F$ için bir mükemmel eşleme verir.
 :::
 
-İki koşul da gereklidir. Bir köşedeki $r$ ayrıttan oluşan $F$ kümesi o köşeyi yalıtılmış bırakır. D1'deki @fig:tutte-odd içindeki çizge kübiktir ve bağlantılıdır, ama bir köprüsü vardır ve mükemmel eşlemesi yoktur. @exr:fctr-plesnik-sharp alıştırması bu örneği bütün tek $r$ değerlerine genişletir.
+İki koşul da gereklidir. Bir köşedeki $r$ ayrıttan oluşan $F$ kümesi o köşeyi yalıtılmış bırakır. D1'deki @fig:tutte-odd içindeki çizge kübiktir ve bağlantılıdır, ama bir köprüsü vardır ve mükemmel eşlemesi yoktur. @exr:fctr-plesnik-sharp alıştırması bu örneği tek sayı olan bütün $r$ değerlerine genişletir.
 
 ## Kübik çizgeler
 
@@ -67,7 +67,7 @@ $G$, bir $e$ köprüsü olan kübik bir çizge olsun. O zaman $G$'nin her mükem
 :::
 
 ::: proof
-$X$, $G - e$ çizgesinin $e$'nin bir ucunu içeren bileşeninin köşe kümesi olsun. O zaman $[X, \overline{X}] = \{e\}$ ve $3 \lvert X \rvert = 2 e(X) + 1$ olur. Yani $\lvert X \rvert$ tektir. Bir $M$ mükemmel eşlemesi $X$'in köşelerini ikişer ikişer eşler, dolayısıyla $X$'in bir köşesi $X$ dışındaki bir köşeyle eşlenir ve $e \in M$ olur. Bir 1-faktörizasyonun üç faktörü ayrık mükemmel eşlemelerdir ve hepsi $e$'yi içeremez.
+$X$, $G - e$ çizgesinin $e$'nin bir ucunu içeren bileşeninin köşe kümesi olsun. O zaman $[X, \overline{X}] = \{e\}$ ve $3 \lvert X \rvert = 2 e(X) + 1$ olur. Yani $\lvert X \rvert$ tek sayıdır. Bir $M$ mükemmel eşlemesi $X$'in köşelerini ikişer ikişer eşler, dolayısıyla $X$'in bir köşesi $X$ dışındaki bir köşeyle eşlenir ve $e \in M$ olur. Bir 1-faktörizasyonun üç faktörü ayrık mükemmel eşlemelerdir ve üçü birden $e$'yi içeremez.
 :::
 
 @fig:fctr-bridged-cubic tek köprülü kübik bir çizgeyi gösteriyor. @cor:gmat-petersen-again sonucunun söylediği gibi bir mükemmel eşlemesi vardır ama 1-faktörizasyonu yoktur. @fig:tutte-odd içindeki gibi bir köşede üç köprü olunca çizgenin hiç mükemmel eşlemesi olmaz.

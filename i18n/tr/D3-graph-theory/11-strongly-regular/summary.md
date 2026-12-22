@@ -12,7 +12,7 @@ reviewed_by: ""
 - $f$ ve $g$ tam sayı olduğundan, çizge ya bir konferans çizgesidir $(4c + 1, 2c, c - 1, c)$ ya da $r$ ve $s$ tam sayıdır. Krein koşulları ve mutlak sınır, daha fazla parametre kümesini eler.
 - $p \equiv 1 \pmod 4$ olan bir asal $p$ için Paley çizgesi $P(p)$, $x - y$ sıfırdan farklı bir kare olduğunda $x$ ile $y$'yi birleştirir. Kendi tümleyenine izomorftur ve bir konferans çizgesidir.
 - En büyük derecesi $k$ ve çapı 2 olan bir çizgenin en çok $k^2 + 1$ köşesi vardır. Moore çizgeleri bu sınıra ulaşır ve $(k^2 + 1, k, 0, 1)$ parametreleriyle güçlü düzenlidir. Hoffman ve Singleton'a göre $k \in \{2, 3, 7, 57\}$. $k = 3$ olan tek çizge Petersen çizgesidir.
-- Dostluk teoremi: her iki köşesinin tek bir ortak komşusu olan sonlu bir çizge bir yel değirmenidir. Merkez olmasaydı çizge $a = c = 1$ ile güçlü düzenli olurdu ve katlılıklar tam sayı olmazdı.
+- Dostluk teoremi: herhangi iki köşesinin tek bir ortak komşusu olan sonlu bir çizge bir yel değirmenidir. Merkez olmasaydı çizge $a = c = 1$ ile güçlü düzenli olurdu ve katlılıklar tam sayı olmazdı.
 
 ## Semboller
 

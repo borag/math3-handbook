@@ -8,13 +8,13 @@ reviewed_by: ""
 
 ## Tarihçe
 
-K. Menger teoremini 1927'de, eğriler teorisinde bir lemma olarak ispatladı [@menger1927]. İspatı iki parçalı çizgeler durumunu doğru kabul ediyordu. Bu durumu D. Kőnig 1931'de ispatladı [@konig1931]. H. Whitney 1932'de $\kappa \le \kappa' \le \delta$ eşitsizliğini ve Menger teoreminin $k$-bağlantılı çizgeler için biçimini ispatladı [@whitney1932]. Aynı yılın bir başka makalesinde 2-bağlantılı çizgeleri kulak ayrışımlarıyla tanımladı. H. E. Robbins 1939'da, güçlü yönlendirmesi olan çizgelerin köprüsüz bağlantılı çizgeler olduğunu ispatladı [@robbins1939]. G. A. Dirac 1960'ta, $k$-bağlantılı bir çizgenin $k$ köşesinin ortak bir döngü üzerinde bulunduğunu ispatladı [@dirac1960].
+K. Menger teoremini 1927'de, eğriler teorisinde bir lemma olarak ispatladı [@menger1927]. İspatı iki parçalı çizgeler durumunu doğru kabul ediyordu. Bu durumu D. Kőnig 1931'de ispatladı [@konig1931]. H. Whitney 1932'de $\kappa \le \kappa' \le \delta$ eşitsizliğini ve Menger teoreminin $k$-bağlantılı çizgeler için biçimini ispatladı [@whitney1932]. Aynı yılın bir başka makalesinde 2-bağlantılı çizgeleri kulak ayrışımlarıyla tanımladı. H. E. Robbins 1939'da, güçlü yönlendirmesi olan çizgelerin köprüsüz bağlantılı çizgeler olduğunu ispatladı [@robbins1939]. G. A. Dirac 1960'ta, $k$-bağlantılı bir çizgenin herhangi $k$ köşesinin ortak bir döngü üzerinde bulunduğunu ispatladı [@dirac1960].
 
 W. T. Tutte tekerlek teoremini 1961'de ispatladı [@tutte1961]. R. Halin 1969'da, minimal $k$-bağlantılı bir çizgede derecesi $k$ olan köşeyi buldu [@halin1969]. W. Mader 1972'de, büyük bir ortalama derecenin yüksek bağlantılılığa sahip bir alt çizgeyi zorunlu kıldığını ispatladı [@mader1972]. Aynı yıl R. E. Tarjan, derinlik öncelikli aramanın düşük noktalarını kullanarak blokları doğrusal zamanda buldu [@tarjan1972]. C. Thomassen 1980'de daraltılabilir ayrıtlar lemmasını ispatladı ve onu Kuratowski teoreminin kısa bir ispatı için kullandı [@thomassen1980]. F. Göring, Menger teoreminin kısa ispatını 2000'de verdi [@goring2000].
 
 ## Buradan nereye
 
-Bölüm 2, @sec:kcon-ears içindeki yöntemle, faktör-kritik çizgeleri tek kulaklardan kurar. Bölüm 9 Robbins teoremini yeniden ispatlar. C7 Kombinatoryal Optimizasyon cildi en büyük akış en küçük kesim teoremini ispatlar ve @sec:kcon-directed içindeki artırıcı yollar, onun birim kapasiteli durumudur. Bölüm 12, Thomassen'in Kuratowski teoremi ispatı için @thm:kcon-contractible-edge teoremini kullanır. D10, minörler ve ağaç ayrışımlarıyla devam eder.
+Bölüm 2, @sec:kcon-ears içindeki yöntemle, faktör-kritik çizgeleri ayrıt sayısı tek sayı olan kulaklardan kurar. Bölüm 9 Robbins teoremini yeniden ispatlar. C7 Kombinatoryal Optimizasyon cildi en büyük akış en küçük kesim teoremini ispatlar ve @sec:kcon-directed içindeki artırıcı yollar, onun birim kapasiteli durumudur. Bölüm 12, Thomassen'in Kuratowski teoremi ispatı için @thm:kcon-contractible-edge teoremini kullanır. D10, minörler ve ağaç ayrışımlarıyla devam eder.
 
 ## Başka kitaplar
 

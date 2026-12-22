@@ -95,7 +95,7 @@ Gauss yok etme yöntemi $\det L_v$ değerini yaklaşık $n^3$ adımda hesaplar, 
 Girdi: $n \ge 2$ köşeli bir $G$ çizgesi.
 
 1. $M$, son satırı ve sütunu silinmiş, boyutu $n - 1$ olan Laplace matrisi olsun ve $p = 1$ alın
-2. $k = 1, \dots, n - 2$ için: $m_{kk} = 0$ ise $k$. satırı, $k$. sütunda sıfırdan farklı elemanı olan sonraki bir satırla değiştirin, böyle bir satır yoksa 0 çıktısını verin; bütün $i, j > k$ için $m_{ij}$ yerine $(m_{kk} m_{ij} - m_{ik} m_{kj})/p$ yazın; $p = m_{kk}$ alın
+2. $k = 1, \dots, n - 2$ için: $m_{kk} = 0$ ise $k$. satır ile $k$. sütunda sıfırdan farklı elemanı olan sonraki bir satırın yerini değiştirin, böyle bir satır yoksa 0 çıktısını verin; bütün $i, j > k$ için $m_{ij}$ yerine $(m_{kk} m_{ij} - m_{ik} m_{kj})/p$ yazın; $p = m_{kk}$ alın
 3. $m_{n-1, n-1}$ değerini, her satır değişimi için işareti bir kez değiştirerek çıktı olarak verin
 :::
 

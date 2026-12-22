@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Klik sınırı $\chi(G) \ge \omega(G)$ birçok çizge için kesindir ve $\chi(G)$ değerinin her zaman $\omega(G)$ değerine yakın olup olmadığını sormak doğaldır. $C_5, C_7, \dots$ tek uzunlukta döngüleri, $\omega = 2$ iken $\chi = 3$ olabileceğini zaten gösterir. Bu kısım, $\chi(G) \le f(\omega(G))$ biçiminde hiçbir sınırın geçerli olmadığını gösterir: üçgeni olmayan ve kromatik sayısı istenen kadar büyük olan çizgeler vardır. Döngülerin uzunlukları, bu tür çizgeler için uygun bir ölçek sağlar.
+Klik sınırı $\chi(G) \ge \omega(G)$ birçok çizge için kesindir ve $\chi(G)$ değerinin her zaman $\omega(G)$ değerine yakın olup olmadığını sormak doğaldır. Uzunluğu tek sayı olan $C_5, C_7, \dots$ döngüleri, $\omega = 2$ iken $\chi = 3$ olabileceğini zaten gösterir. Bu kısım, $\chi(G) \le f(\omega(G))$ biçiminde hiçbir sınırın geçerli olmadığını gösterir: üçgeni olmayan ve kromatik sayısı istenen kadar büyük olan çizgeler vardır. Döngülerin uzunlukları, bu tür çizgeler için uygun bir ölçek sağlar.
 
 ::: definition def:vcol-girth (Çevre)
 Bir döngü içeren $G$ çizgesinin **çevre** (girth) değeri $g(G)$, $G$ içindeki en kısa döngünün uzunluğudur. Bir ormanın çevresi $\infty$ olarak alınır.

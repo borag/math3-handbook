@@ -12,7 +12,7 @@ D1, düzlemsel çizgelerin 5-boyanabilir olduğunu ispatladı (@thm:five-color) 
 
 Dört renk teoreminin yanlış olduğunu varsayın ve $G$, 4-boyanamayan, olabildiğince az köşeli bir düzlemsel çizge olsun. $G$ maksimal düzlemsel olana kadar ona ayrıtlar ekleyin. Büyük çizgenin bir 4-boyaması $G$'yi de boyar, bu yüzden büyük çizge yine en küçük bir karşı örnektir. Dolayısıyla $G$'yi, $n \ge 5$ köşeli bir düzlem üçgenlemesi olarak alabiliriz. @prop:kur-triangulation-edges gereğince $G$ 3-bağlantılıdır ve en küçük derecesi $\delta$, @cor:col-degree-five gereğince $3 \le \delta \le 5$ koşulunu sağlar.
 
-Derecesi 3 olan bir $v$ köşesi bulunamaz: $G - v$'yi $G$'nin seçimi gereğince boyayın, dört renkten biri $v$'de boştur. Derecesi 4 olan bir köşe de bulunamaz. İspat, @thm:five-color içindeki Kempe zinciri argümanıdır, yalnızca beş komşunun yerine dört komşu vardır. $v$ çevresindeki sıralarıyla $v_1, v_2, v_3, v_4$ komşuları dört renk kullanıyorsa, $v_1$'den ya da $v_2$'den başlayan zincirdeki renkleri değiştirin. Demek ki $\delta = 5$. A. B. Kempe 1879'da derece 5'te durdu [@kempe1879] ve P. J. Heawood 1890'da onun argümanındaki boşluğu buldu [@heawood1890].
+Derecesi 3 olan bir $v$ köşesi bulunamaz: $G - v$'yi $G$'nin seçimi gereğince boyayın, dört renkten biri $v$'de boştur. Derecesi 4 olan bir köşe de bulunamaz. İspat, @thm:five-color içindeki Kempe zinciri argümanıdır, yalnızca beş komşunun yerine dört komşu vardır. $v$ çevresindeki sıralarıyla $v_1, v_2, v_3, v_4$ komşuları dört renk kullanıyorsa, $v_1$'den ya da $v_2$'den başlayan zincirdeki iki rengin yerini değiştirin. Demek ki $\delta = 5$. A. B. Kempe 1879'da derece 5'te durdu [@kempe1879] ve P. J. Heawood 1890'da onun argümanındaki boşluğu buldu [@heawood1890].
 
 Ayırıcı üçgenler de olamaz. Argüman, bir indirgemenin ilk örneğidir.
 
@@ -24,7 +24,7 @@ En küçük bir karşı örnek olan $G$'de her üçgen bir yüzü sınırlar.
 $xyz$, bir yüzü sınırlamayan bir üçgen olsun. O zaman üçgenin her iki tarafında köşeler vardır, çünkü köşesi olmayan bir tarafın ayrıtı da yoktur ve dolayısıyla o taraf bir yüzdür. $G_1$, üçgen ve onun içindeki her şey olsun; $G_2$ de üçgen ve onun dışındaki her şey olsun. İkisinin de köşe sayısı $G$'den azdır, bu yüzden ikisinin de 4-boyamaları vardır. Üçgen her birinde üç farklı renk alır. $G_2$'nin renklerini, $x$, $y$ ve $z$ köşeleri $G_1$'deki renkleri alacak biçimde yeniden adlandırın. İki boyama birlikte $G$'yi boyar. Bu bir çelişkidir.
 :::
 
-G. D. Birkhoff bunu 1913'te uzunluğu 4 olan ayırıcı döngülere ve tek bir köşeyi çevrelemeyen, uzunluğu 5 olan ayırıcı döngülere genişletti [@birkhoff1913].
+G. D. Birkhoff bunu 1913'te uzunluğu 4 olan ayırıcı döngülere ve yalnızca bir köşeyi çevreleyenler dışında, uzunluğu 5 olan ayırıcı döngülere genişletti [@birkhoff1913].
 
 ## Konfigürasyonlar
 

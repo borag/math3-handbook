@@ -61,7 +61,7 @@ Girdi: bir $D$ yönlü çizgesi. Henüz ulaşılmamış her $v$ köşesi için $
 
 1. $v$'ye sıradaki indeksi verin, $\operatorname{low}(v) = \operatorname{index}(v)$ yapın ve $v$'yi yığına itin
 2. her $vw$ yayı için: $w$ henüz ulaşılmamışsa $\operatorname{visit}(w)$ çağırın ve $\operatorname{low}(v) = \min(\operatorname{low}(v), \operatorname{low}(w))$ yapın; aksi hâlde $w$ yığındaysa $\operatorname{low}(v) = \min(\operatorname{low}(v), \operatorname{index}(w))$ yapın
-3. $\operatorname{low}(v) = \operatorname{index}(v)$ ise: yığını $v$'ye kadar boşaltın ve çıkarılan köşeleri bir güçlü bileşen olarak çıktı verin
+3. $\operatorname{low}(v) = \operatorname{index}(v)$ ise: yığını $v$'ye kadar ($v$ dâhil) boşaltın ve çıkarılan köşeleri bir güçlü bileşen olarak çıktı verin
 :::
 
 $\operatorname{low}(v)$ sayısı, aramanın $v$'nin altındaki köşelerden, yığındaki bir köşeye giden tek bir yayla görebildiği en küçük indekstir. Arama, bir $C$ güçlü bileşeninin köşelerine ilk kez onlardan birinde ulaşır. Bu köşeye $C$'nin [kök]{.idx}ü diyoruz. Kök $r$ için $\operatorname{visit}(r)$ çalışırken, $C$'nin her diğer köşesine $r$'den, henüz ulaşılmamış köşeler üzerinden ulaşılabilir. Yani $C$'nin her köşesine $\operatorname{visit}(r)$ içinde, arama ağacında $r$'nin soyundan gelen bir köşe olarak ulaşılır.

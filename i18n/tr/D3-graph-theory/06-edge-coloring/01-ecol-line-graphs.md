@@ -61,7 +61,7 @@ Bölüm 1, ayrıtlar için Menger teoremini ispatladı (@thm:kcon-menger-edge) v
 $x$ ve $y$, $G$'nin iki farklı köşesi olsun. $G'$, $G$'ye iki yeni köşe $x'$ ve $y'$ ile iki yeni ayrıt $a = x'x$ ve $b = yy'$ eklenerek elde edilen çizge olsun. O zaman:
 
 1. $G$'nin bir $F$ ayrıt kümesi, ancak ve ancak $F$, $L(G')$ içinde $a$ ile $b$'yi ayırıyorsa, $G$ içindeki $x$'ten $y$'ye giden her yolu keser;
-2. $G$ içinde $x$'ten $y$'ye ancak ve ancak $L(G')$ içinde $a$'dan $b$'ye $k$ iç ayrık yol varsa $k$ ayrıt-ayrık yol vardır.
+2. $G$ içinde $x$'ten $y$'ye $k$ ayrıt-ayrık yol, ancak ve ancak $L(G')$ içinde $a$'dan $b$'ye $k$ iç ayrık yol varsa vardır.
 
 Böylece @thm:kcon-menger, $L(G')$ içindeki $a$ ve $b$ için uygulandığında @thm:kcon-menger-edge sonucunu verir.
 :::

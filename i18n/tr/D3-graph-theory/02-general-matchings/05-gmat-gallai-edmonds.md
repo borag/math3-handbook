@@ -11,7 +11,7 @@ Bir çizgenin birçok en büyük eşlemesi ve birçok engeli olabilir. Gallai ve
 ## D, A ve C kümeleri
 
 ::: definition def:gmat-gallai-edmonds-sets (Gallai-Edmonds kümeleri)
-$G$ bir çizge olsun. $D(G)$ kümesi, $G$'nin bir en büyük eşlemesinin dışarıda bıraktığı köşeleri içerir. $A(G)$ kümesi, $D(G)$ dışında olup $D(G)$ içinde komşusu bulunan köşeleri içerir. $C(G)$ kümesi geri kalan bütün köşeleri içerir. $D(G), A(G), C(G)$ bölüntüsüne $G$'nin **Gallai-Edmonds ayrışımı** (Gallai-Edmonds decomposition) denir.
+$G$ bir çizge olsun. $D(G)$ kümesi, $G$'nin en az bir en büyük eşlemesinin dışarıda bıraktığı köşeleri içerir. $A(G)$ kümesi, $D(G)$ dışında olup $D(G)$ içinde komşusu bulunan köşeleri içerir. $C(G)$ kümesi geri kalan bütün köşeleri içerir. $D(G), A(G), C(G)$ bölüntüsüne $G$'nin **Gallai-Edmonds ayrışımı** (Gallai-Edmonds decomposition) denir.
 :::
 
 ::: lean def:gmat-gallai-edmonds-sets
@@ -53,7 +53,7 @@ Ayrıtları sayın: $\nu(G') = \bigl( \lvert D \rvert - c(D) + \lvert C \rvert \
 @fig:gmat-gallai-edmonds içinde $\nu = (11 - 3 + 2)/2 = 5$ olur. $\{a_1 d_4, a_2 d_5, d_2 d_3, c_1 c_2, c_3 c_4\}$ eşlemesi $d_1$'i dışarıda bırakır, $\{a_1 d_1, a_2 d_4, d_2 d_3, c_1 c_2, c_3 c_4\}$ eşlemesi ise $d_5$'i dışarıda bırakır. $a_1 c_1$ ve $a_2 c_4$ ayrıtları, 4. madde gereğince hiçbir en büyük eşlemede yer almaz.
 :::
 
-Teorem, @thm:gmat-tutte-berge teoremini bir resme dönüştürür. $A$ kümesi kanonik bir engeldir: $A$'nın her köşesi bir tek bileşen kullanmak zorundadır ve artan her tek bileşen bir serbest köşeye mal olur. @sec:gmat-blossom, bir en büyük eşlemeden $D$, $A$ ve $C$ kümelerini hesaplar.
+Teorem, @thm:gmat-tutte-berge teoremini bir resme dönüştürür. $A$ kümesi kanonik bir engeldir: $A$'nın her köşesi tek bileşenlerden birini kullanmak zorundadır ve artan her tek bileşen bir serbest köşeye mal olur. @sec:gmat-blossom, bir en büyük eşlemeden $D$, $A$ ve $C$ kümelerini hesaplar.
 
 ::: check chk:gmat-gallai-edmonds
 1. $K_{1,3}$ yıldızı ve $P_4$ yol çizgesi için $D$, $A$ ve $C$ kümelerini bulun.

@@ -11,7 +11,7 @@ Mantel'in ekstremal çizgesi iki parçalıdır. $K_{r+1}$'den kaçınmak için $
 ## Turán çizgesi
 
 ::: definition def:tur-complete-multipartite (Tam çok parçalı çizge)
-Köşe kümesi, farklı parçalardaki her iki köşe komşu olacak biçimde parça adı verilen bağımsız kümelere bölünebilen bir çizgeye **tam çok parçalı çizge** (complete multipartite graph) denir. $r$ parçası varsa buna [tam $r$ parçalı çizge]{.idx} denir. Parça büyüklükleri $n_1, \dots, n_r$ ise çizgeyi $K_{n_1, \dots, n_r}$ ile yazarız.
+Köşe kümesi, farklı parçalardaki herhangi iki köşe komşu olacak biçimde parça adı verilen bağımsız kümelere bölünebilen bir çizgeye **tam çok parçalı çizge** (complete multipartite graph) denir. $r$ parçası varsa buna [tam $r$ parçalı çizge]{.idx} denir. Parça büyüklükleri $n_1, \dots, n_r$ ise çizgeyi $K_{n_1, \dots, n_r}$ ile yazarız.
 :::
 
 ::: lean def:tur-complete-multipartite
@@ -59,7 +59,7 @@ $r \ge 1$ olsun. $K_{r+1}$ içermeyen $n$ köşeli bir çizgenin en çok $t_r(n)
 $r = 2$ için bu, Mantel teoremidir, çünkü $t_2(n) = \lfloor n^2/4 \rfloor$.
 
 ::: proof
-$n$ üzerinde tümevarım uygulayın. $n \le r$ ise $t_r(n) = \binom{n}{2}$ olur ve ispatlanacak bir şey kalmaz. $n > r$ olsun ve $G$, $K_{r+1}$ içermeyen ve bu tür $n$ köşeli çizgeler arasında en çok ayrıta sahip olan çizge olsun. O zaman $G$ bir $K_r$ içerir. Gerçekten, $G$ tam değildir. Eksik bir ayrıt eklersek bir $K_{r+1}$ elde ederiz ve bu klik yeni ayrıtı içermelidir. Onun diğer $r - 1$ köşesi, yeni ayrıtın bir ucuyla birlikte $G$'de bir $K_r$ oluşturur.
+$n$ üzerinde tümevarım uygulayın. $n \le r$ ise $t_r(n) = \binom{n}{2}$ olur ve ispatlanacak bir şey kalmaz. $n > r$ olsun ve $G$, $K_{r+1}$ içermeyen ve bu tür $n$ köşeli çizgeler arasında en çok ayrıta sahip çizgelerden biri olsun. O zaman $G$ bir $K_r$ içerir. Gerçekten, $G$ tam değildir. Eksik bir ayrıt eklersek bir $K_{r+1}$ elde ederiz ve bu klik yeni ayrıtı içermelidir. Onun diğer $r - 1$ köşesi, yeni ayrıtın bir ucuyla birlikte $G$'de bir $K_r$ oluşturur.
 
 $A$, $G$'deki bir $K_r$'nin köşe kümesi olsun. $A$ dışındaki bir köşenin $A$'da en çok $r - 1$ komşusu vardır, yoksa $A$ ile birlikte bir $K_{r+1}$ oluşturur. $G - A$ çizgesinin $n - r$ köşesi vardır ve $K_{r+1}$ içermez. Bu yüzden
 $$ e(G) \le \binom{r}{2} + (n - r)(r - 1) + t_r(n - r) . $$
@@ -88,13 +88,13 @@ $r \ge 1$ olsun. $K_{r+1}$ içermeyen ve $t_r(n)$ ayrıtlı $n$ köşeli her çi
 :::
 
 ::: proof
-$G$, $K_{r+1}$ içermeyen ve bu tür $n$ köşeli çizgeler arasında en çok ayrıta sahip olan çizge olsun. @thm:tur-turan gereğince önermedeki her çizge böyle bir çizgedir. “Eşit ya da komşu değil” bağıntısının köşeleri üzerinde bir denklik bağıntısı olduğunu gösteririz. Bağıntı yansıyan ve simetriktir. Geçişken olmadığını varsayalım. O zaman $y$'nin ne $x$'e ne $z$'ye komşu olduğu, ama $x$'in $z$'ye komşu olduğu $x$, $y$, $z$ köşeleri vardır.
+$G$, $K_{r+1}$ içermeyen ve bu tür $n$ köşeli çizgeler arasında en çok ayrıta sahip çizgelerden biri olsun. @thm:tur-turan gereğince önermedeki her çizge böyle bir çizgedir. “Eşit ya da komşu değil” bağıntısının köşeleri üzerinde bir denklik bağıntısı olduğunu gösteririz. Bağıntı yansıyan ve simetriktir. Geçişken olmadığını varsayalım. O zaman $y$'nin ne $x$'e ne $z$'ye komşu olduğu, ama $x$'in $z$'ye komşu olduğu $x$, $y$, $z$ köşeleri vardır.
 
 $\deg y < \deg x$ ise $y$'nin $x$'e simetrileştirmesi $K_{r+1}$ içermeyen ve daha çok ayrıtlı bir çizge verir. Bu imkânsızdır. Aynı biçimde $\deg y \ge \deg z$ olur. Şimdi önce $x$'i $y$'ye, sonra $z$'yi $y$'ye simetrileştirin. İlk adım $xz$ ayrıtını kaldırır, dolayısıyla ikinci adım $\deg z - 1$ ayrıt kaldırır. Ayrıt sayısındaki değişim şudur:
 $$ (\deg y - \deg x) + (\deg y - \deg z + 1) \ge 1 , $$
 bu da yine bir çelişkidir.
 
-Demek ki bağıntının sınıfları bağımsız kümelerdir ve farklı sınıflardaki her iki köşe komşudur: $G$ tam çok parçalıdır. $K_{r+1}$ içermediği için en çok $r$ parçası vardır. @prop:tur-edge-count gereğince bu çizge $T_r(n)$'dir. Bu, Turán teoremini yeniden ispatlar ve $K_{r+1}$ içermeyen, $t_r(n)$ ayrıtlı her çizgenin $T_r(n)$ olduğunu gösterir.
+Demek ki bağıntının sınıfları bağımsız kümelerdir ve farklı sınıflardaki herhangi iki köşe komşudur: $G$ tam çok parçalıdır. $K_{r+1}$ içermediği için en çok $r$ parçası vardır. @prop:tur-edge-count gereğince bu çizge $T_r(n)$'dir. Bu, Turán teoremini yeniden ispatlar ve $K_{r+1}$ içermeyen, $t_r(n)$ ayrıtlı her çizgenin $T_r(n)$ olduğunu gösterir.
 :::
 
 ::: lean thm:tur-turan-unique

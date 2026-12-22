@@ -11,7 +11,7 @@ $\mu_1$ Laplace özdeğeri her zaman 0'dır ve ancak ve ancak $G$ bağlantılı 
 ## İkinci Laplace özdeğeri
 
 ::: definition def:gmx-algebraic-connectivity (Cebirsel bağlantılılık)
-$G$ çizgesinin **cebirsel bağlantılılık** (algebraic connectivity) değeri, en küçük ikinci Laplace özdeğeri olan $\mu_2$'dir. $G$'nin bir **Fiedler vektörü** (Fiedler vector), $L$'nin $\mu_2$ için özvektörüdür.
+$G$ çizgesinin **cebirsel bağlantılılık** (algebraic connectivity) değeri, ikinci en küçük Laplace özdeğeri olan $\mu_2$'dir. $G$'nin bir **Fiedler vektörü** (Fiedler vector), $L$'nin $\mu_2$ için özvektörüdür.
 :::
 
 ::: lean def:gmx-algebraic-connectivity

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Bağlantılılık $\kappa(G)$, bir ayırıcı kümenin en küçük büyüklüğüdür; $K_n$ için $n - 1$'dir. Ayrıt bağlantılılığı $\kappa'(G)$, bir ayrıt kesiminin en küçük büyüklüğüdür. Whitney eşitsizliği $\kappa \le \kappa' \le \delta$ der.
 - Blok, kesim köşesi içermeyen maksimal bağlantılı alt çizgedir. Bağlantılı bir çizgenin blokları ve kesim köşeleri bir ağaç oluşturur ve tek bir derinlik öncelikli arama bunları bulur.
-- En az üç köşesi olan bir çizge, ancak ve ancak her iki köşesi ortak bir döngü üzerinde ise 2-bağlantılıdır; ayrıca ancak ve ancak bir kulak ayrışımı varsa 2-bağlantılıdır. Kapalı kulaklar 2-ayrıt-bağlantılı çizgeleri tanımlar.
+- En az üç köşesi olan bir çizge, ancak ve ancak herhangi iki köşesi ortak bir döngü üzerinde ise 2-bağlantılıdır; ayrıca ancak ve ancak bir kulak ayrışımı varsa 2-bağlantılıdır. Kapalı kulaklar 2-ayrıt-bağlantılı çizgeleri tanımlar.
 - $K_4$ dışındaki her 3-bağlantılı çizgede, $G/e$ çizgesi 3-bağlantılı olacak biçimde bir $e$ ayrıtı vardır.
 - Menger teoremi: $A$'yı $B$'den ayıran bir kümenin en küçük büyüklüğü, ayrık $A$-$B$ yollarının en büyük sayısına eşittir.
 - Artık çizgedeki artırıcı yollar, yay ayrık yönlü yolların en büyük sayısını ve aynı büyüklükte bir kesimi bulur.

@@ -34,12 +34,12 @@ Köşe sayısı çift olan her bağlantılı pençesiz çizgenin bir mükemmel e
 ::: proof
 $G$'nin mükemmel eşlemesi olmadığını varsayalım. Tutte teoremi (@thm:gmat-tutte) gereğince $\operatorname{odd}(G - S) > \lvert S \rvert$ koşulunu sağlayan bir $S$ kümesi vardır. Böyle bir $S$ kümesini en küçük büyüklükte seçin. $G$ bağlantılı ve köşe sayısı çift olduğundan $\operatorname{odd}(G - \emptyset) = 0$ olur, dolayısıyla $S \ne \emptyset$. $n$ çift olduğu için @prop:gmat-deficiency-parity gereğince $\operatorname{odd}(G - S) \equiv \lvert S \rvert \pmod 2$ olur, bu yüzden $\operatorname{odd}(G - S) \ge \lvert S \rvert + 2$.
 
-$s \in S$ alın ve $S' = S - s$ olsun. $s$'nin, $G - S$ çizgesinin $a$ tane tek bileşeninde komşuları olsun. $G - S'$ içinde $s$, bu bileşenleri ve komşusu olduğu çift bileşenleri tek bir bileşende birleştirir. $G - S$ çizgesinin öbür bileşenleri değişmez. Böylece $G - S'$ çizgesinin en az $\operatorname{odd}(G - S) - a$ tek bileşeni vardır; $a$ çiftse en az bir tane daha vardır, çünkü o zaman yeni bileşenin köşe sayısı tektir. $S$'nin seçimi gereğince $\operatorname{odd}(G - S') \le \lvert S' \rvert = \lvert S \rvert - 1$ olur. Böylece şu eşitsizlik elde edilir:
+$s \in S$ alın ve $S' = S - s$ olsun. $s$'nin, $G - S$ çizgesinin köşe sayısı tek olan $a$ bileşeninde komşuları olsun. $G - S'$ içinde $s$, bu bileşenleri ve komşusunun bulunduğu, köşe sayısı çift olan bileşenleri tek bir bileşende birleştirir. $G - S$ çizgesinin öbür bileşenleri değişmez. Böylece $G - S'$ çizgesinin en az $\operatorname{odd}(G - S) - a$ tek bileşeni vardır; $a$ çiftse en az bir tane daha vardır, çünkü o zaman yeni bileşenin köşe sayısı tek sayıdır. $S$'nin seçimi gereğince $\operatorname{odd}(G - S') \le \lvert S' \rvert = \lvert S \rvert - 1$ olur. Böylece şu eşitsizlik elde edilir:
 $$ \lvert S \rvert + 2 - a \le \operatorname{odd}(G - S') \le \lvert S \rvert - 1 , $$
 ve $a \ge 3$ bulunur. Yani $s$'nin $G - S$'nin üç farklı bileşeninde $x$, $y$ ve $z$ komşuları vardır. Bunlar ikişer ikişer komşu değildir, bu yüzden $s, x, y, z$ bir pençe üretir. Bu bir çelişkidir.
 :::
 
-İspat daha fazlasını gösterir: koşulu bozan en küçük bir $S$ kümesinin her köşesi bir pençenin merkezidir. D1'deki @fig:tutte-odd içindeki resimde $s$ merkezinin üç tek bileşende komşusu vardır ve $s$ bir pençenin merkezidir.
+İspat daha fazlasını gösterir: koşulu bozan en küçük bir $S$ kümesinin her köşesi bir pençenin merkezidir. D1'deki @fig:tutte-odd içindeki resimde $s$ merkezinin köşe sayısı tek olan üç bileşende komşusu vardır ve $s$ bir pençenin merkezidir.
 
 İki koşul da gereklidir. İki ayrık üçgen, altı köşeli, mükemmel eşlemesi olmayan pençesiz bir çizge oluşturur. Pençenin kendisi ise dört köşeli bağlantılı bir çizgedir.
 
@@ -51,6 +51,6 @@ Dolayısıyla Sumner teoremi ayrıt çizgelerine uygulanır. Ayrıt çizgesinin 
 
 ::: check chk:fctr-claw-free
 1. $K_{2,3}$ pençesiz midir? @fig:fctr-euler-split içindeki sekizyüzlü pençesiz midir?
-2. @thm:fctr-sumner ispatında $a$ çift olduğunda yeni bileşen neden tektir?
+2. @thm:fctr-sumner ispatında $a$ çift olduğunda yeni bileşenin köşe sayısı neden tek sayıdır?
 3. Petersen çizgesinin mükemmel eşlemesi olduğu hâlde pençesiz olmadığını gösterin.
 :::

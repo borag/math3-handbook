@@ -27,7 +27,7 @@ Her turnuvada, puanı en büyük olan köşe bir kraldır.
 $v$ en büyük puanlı köşe olsun ve $w \ne v$, $v$'nin yenmediği bir köşe olsun, yani $w \to v$. $v$'nin yendiği hiçbir köşenin $w$'yi yenmediğini varsayalım. O zaman $w$, $v$'nin yendiği her köşeyi yener ve $v$'yi de yener. Böylece $s(w) \ge s(v) + 1$ olur ve bu, $v$'nin seçimiyle çelişir. Demek ki bir $x$ için $v \to x \to w$ olur.
 :::
 
-@fig:dig-king bir krala ait yolları gösteriyor. Bir turnuvanın birçok kralı olabilir: uzunluğu 3 olan yönlü döngüde üç köşe de kraldır. Diğerlerinin hepsini yenen bir köşe tek kraldır. Hiçbir köşe diğer hepsini yenmiyorsa en az üç kral vardır (@exr:dig-three-kings).
+@fig:dig-king bir kraldan çıkan yolları gösteriyor. Bir turnuvanın birçok kralı olabilir: uzunluğu 3 olan yönlü döngüde üç köşe de kraldır. Diğerlerinin hepsini yenen bir köşe tek kraldır. Hiçbir köşe diğer hepsini yenmiyorsa en az üç kral vardır (@exr:dig-three-kings).
 
 ::: figure fig:dig-king {fig=d3-dig-king width=0.62}
 Altı köşeli bir turnuva. $v$ kralının puanı en büyük olan 3'tür. $a$, $b$ ve $c$'yi kalın yaylarla yener. $v$'yi yenen $d$ ve $e$'ye ise $v \to a \to d$ ve $v \to b \to e$ kesikli yollarıyla ulaşır. Diğer yaylar incedir.
@@ -86,7 +86,7 @@ Dışbükeylik nedeniyle toplam, puanlar olabildiğince eşit olduğunda en kü�
 
 $n$ köşeli her turnuva, $1 + \lfloor \log_2 n \rfloor$ köşeli bir geçişli turnuva içerir. Gerçekten, bir $v$ köşesinin puanı ortalama olan $(n - 1)/2$'den küçük değildir, dolayısıyla $v$ en az $\lfloor n/2 \rfloor$ köşeyi yener. $v$'yi ve tümevarımla, $v$'nin yendiği köşeler arasındaki bir geçişli turnuvayı alın. Sınırın mertebesi doğrudur. Her oyunun adil bir yazı turayla belirlendiği rastgele bir turnuvada, $k$ köşeli geçişli turnuvaların ortalama sayısı şudur:
 $$ \binom{n}{k} \, k! \, 2^{-\binom{k}{2}} < \left(n \, 2^{-(k-1)/2}\right)^{k} $$
-$k \ge 2 \log_2 n + 2$ için bu sayı 1'den küçüktür, bu yüzden birinci moment ilkesi (@prop:dp-first-moment) gereğince hiç geçişli turnuva içermeyen bir turnuva vardır.
+$k \ge 2 \log_2 n + 2$ için bu sayı 1'den küçüktür, bu yüzden birinci moment ilkesi (@prop:dp-first-moment) gereğince $k$ köşeli hiçbir geçişli turnuva içermeyen bir turnuva vardır.
 
 ::: check chk:dig-kings-scores
 1. $(0, 2, 2, 2)$ bir puan dizisi midir? $(0, 0, 3, 3)$ bir puan dizisi midir?

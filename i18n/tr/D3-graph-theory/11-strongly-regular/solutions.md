@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:srg-definition
 1. Evet. $K_{3,3}$ 3-düzenlidir, komşu iki köşe farklı taraflardadır ve ortak komşuları yoktur, komşu olmayan iki köşe aynı taraftadır ve diğer tarafın 3 köşesinin hepsi onların ortak komşusudur. Parametreler $(6, 3, 0, 3)$'tür.
-2. @prop:srg-complement $(5, 2, 0, 1)$ verir. Tümleyen, $x \sim x \pm 2$ ile tanımlanan beşgen yıldızdır ve bu yine bir 5-döngüdür.
+2. @prop:srg-complement $(5, 2, 0, 1)$ verir. Tümleyen, $x \sim x \pm 2$ ile tanımlanan beş köşeli yıldızdır ve bu yine bir 5-döngüdür.
 3. $4 \cdot 2 = (n - 5) \cdot 2$, yani $n = 9$. $3 \times 3$ tahtasının kale çizgesi bu parametrelere sahiptir.
 :::
 
@@ -79,7 +79,7 @@ Satırlar $K_{m,m}$'nin bir tarafı, sütunlar öbür tarafı olsun. $(i, j)$ ka
 :::
 
 ::: solution exr:srg-minus-one
-$x^2 \equiv -1$ olsun. O zaman $x \not\equiv 0$ ve Fermat'nın küçük teoremi $x^{p - 1} \equiv 1$ verir. Ama $(p - 1)/2$ tektir, yani $x^{p - 1} = (x^2)^{(p - 1)/2} \equiv (-1)^{(p - 1)/2} = -1$. Böylece $1 \equiv -1$ olur ve $p$, 2'yi böler. Bu yanlıştır.
+$x^2 \equiv -1$ olsun. O zaman $x \not\equiv 0$ ve Fermat'nın küçük teoremi $x^{p - 1} \equiv 1$ verir. Ama $(p - 1)/2$ tek sayıdır, yani $x^{p - 1} = (x^2)^{(p - 1)/2} \equiv (-1)^{(p - 1)/2} = -1$. Böylece $1 \equiv -1$ olur ve $p$, 2'yi böler. Bu yanlıştır.
 :::
 
 ::: solution exr:srg-converse
@@ -87,7 +87,7 @@ $k$, $\theta$ ve $\eta$ özdeğerler olsun ve $\nu = (k - \theta)(k - \eta)/n$ o
 :::
 
 ::: solution exr:srg-paley-tournament
-1. @exr:srg-minus-one alıştırması ve @prop:srg-squares-mod-p gereğince $-1$ bir kare değildir ve $x \ne y$ için $y - x$ ile $x - y = -(y - x)$ sayılarından yalnızca biri bir karedir. Yani her iki köşe arasında tek bir yay vardır. $x$'in çıkış derecesi, sıfırdan farklı karelerin sayısı olan $(p - 1)/2$'dir.
+1. @exr:srg-minus-one alıştırması ve @prop:srg-squares-mod-p gereğince $-1$ bir kare değildir ve $x \ne y$ için $y - x$ ile $x - y = -(y - x)$ sayılarından tam olarak biri bir karedir. Yani herhangi iki köşe arasında tek bir yay vardır. $x$'in çıkış derecesi, sıfırdan farklı karelerin sayısı olan $(p - 1)/2$'dir.
 2. Ötelemeler ve karelerle çarpmalar yayları korur. Her $x \to y$ yayını $0 \to 1$ yayına götürürler, bu yüzden iki uçtan da yay gelen köşelerin $\nu$ sayısı her çift için aynıdır. $x \to z$ ve $y \to z$ yayları olan $(\{x, y\}, z)$ üçlülerini sayın. Her $z$'nin giriş derecesi $(p - 1)/2$'dir, yani $p \binom{(p - 1)/2}{2} = \nu \binom p2$. Bu $\nu = (p - 3)/4$ verir.
 :::
 
@@ -108,11 +108,11 @@ Bose'un kullandığı iki sınıflı ilişki şemaları gösteriminde parametrel
 :::
 
 ::: solution exr:srg-huneke-paper
-1. $p$ modülünde $A^2 \equiv J$. Ayrıca $J^2 = nJ$ ve $n = k(k - 1) + 1 \equiv 1$, yani $j \ge 1$ için $J^j \equiv J$ ve $AJ = kJ \equiv J$. $p = 2$ için $A^2 \equiv J$ hemen görülür. Tek $p$ için $A^p = A(A^2)^{(p - 1)/2} \equiv AJ \equiv J$. Sonra $\operatorname{tr} A^p \equiv \operatorname{tr} J = n \equiv 1$.
+1. $p$ modülünde $A^2 \equiv J$. Ayrıca $J^2 = nJ$ ve $n = k(k - 1) + 1 \equiv 1$, yani $j \ge 1$ için $J^j \equiv J$ ve $AJ = kJ \equiv J$. $p = 2$ için $A^2 \equiv J$ hemen görülür. Tek sayı olan $p$ için $A^p = A(A^2)^{(p - 1)/2} \equiv AJ \equiv J$. Sonra $\operatorname{tr} A^p \equiv \operatorname{tr} J = n \equiv 1$.
 2. @thm:walks gereğince $\operatorname{tr} A^p$, $v_0 v_1 \cdots v_{p - 1} v_0$ kapalı yürüyüşlerinin sayısıdır. Başlangıç noktasını döndürmek $p$ yürüyüş verir. İki döndürme eşit olsaydı, $p$ asal olduğundan $p$ döndürmenin hepsi eşit olurdu ve bütün $v_i$ eşit olurdu. İlmek yoktur, bu yüzden bu yanlıştır. Yürüyüşler $p$ elemanlı sınıflara ayrılır ve $\operatorname{tr} A^p \equiv 0$.
 3. Madde 1 ve madde 2 birlikte $0 \equiv 1 \pmod p$ verir. Yani hiçbir asal $k - 1$'i bölmez ve $k = 2$ olur, bu $k \ge 3$ ile çelişir. İspatın geri kalanı @thm:srg-friendship ispatındaki gibidir.
 :::
 
 ::: solution exr:srg-ers-paper
-$u$'dan $v$'ye uzunluğu 2 olan bir yol bir ortak komşudan geçer. İki ortak komşusu olan iki köşe bir 4-döngü üzerindedir ve bir 4-döngünün iki karşılıklı köşesinin iki ortak komşusu vardır. Yani iki koşul birlikte tam olarak şunu söyler: her iki köşenin tek bir ortak komşusu vardır. Tek bir ortak köşesi olan üçgenler bir yel değirmeni çizgesi oluşturur.
+$u$'dan $v$'ye uzunluğu 2 olan bir yol bir ortak komşudan geçer. İki ortak komşusu olan iki köşe bir 4-döngü üzerindedir ve bir 4-döngünün iki karşılıklı köşesinin iki ortak komşusu vardır. Yani iki koşul birlikte tam olarak şunu söyler: herhangi iki köşenin tek bir ortak komşusu vardır. Tek bir ortak köşesi olan üçgenler bir yel değirmeni çizgesi oluşturur.
 :::

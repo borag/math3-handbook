@@ -27,10 +27,10 @@ Her $S$ köşe kümesi için, $S$'nin ürettiği $D[S]$ alt çizgesinin bir çek
 ::: lean def:lcol-kernel-perfect
 :::
 
-Her yönlü çizgenin bir çekirdeği olmak zorunda değildir. @fig:lcol-kernel yönlü üçgeni gösteriyor. Bir çekirdek, köşelerinden en çok birini içerebilir, çünkü her iki köşe bir yayla birleşir. Ama tek bir köşe, işaret ettiği köşeden yay almaz. İkinci çizgenin iki çekirdeği vardır. Yönlü döngüsü olmayan bir yönlü çizge çekirdek-mükemmeldir (@exr:lcol-acyclic-kernel). Bölüm 9 turnuvaları inceler. Turnuvada her iki köşe bir yayla birleşir. Orada çekirdek, diğer her köşeden yay alan tek bir köşedir, bu yüzden çoğu turnuvanın çekirdeği yoktur.
+Her yönlü çizgenin bir çekirdeği olmak zorunda değildir. @fig:lcol-kernel yönlü üçgeni gösteriyor. Bir çekirdek, köşelerinden en çok birini içerebilir, çünkü herhangi iki köşe bir yayla birleşir. Ama tek bir köşe, işaret ettiği köşeden yay almaz. İkinci çizgenin iki çekirdeği vardır. Yönlü döngüsü olmayan bir yönlü çizge çekirdek-mükemmeldir (@exr:lcol-acyclic-kernel). Bölüm 9 turnuvaları inceler. Turnuvada herhangi iki köşe bir yayla birleşir. Orada çekirdek, diğer her köşeden yay alan tek bir köşedir, bu yüzden çoğu turnuvanın çekirdeği yoktur.
 
 ::: figure fig:lcol-kernel {fig=d3-lcol-kernel width=0.8}
-Çekirdekler. (a) Yönlü üçgenin çekirdeği yoktur. (b) 0'dan 3'e bir kirişi olan yönlü 6-döngü. Dolu $\{1, 3, 5\}$ kümesi bir çekirdektir: bağımsızdır ve boş her köşeden ona giden bir yay vardır. $\{0, 2, 4\}$ kümesi diğer çekirdektir.
+Çekirdekler. (a) Yönlü üçgenin çekirdeği yoktur. (b) 0'dan 3'e bir kirişi olan yönlü 6-döngü. Dolu $\{1, 3, 5\}$ kümesi bir çekirdektir: bağımsızdır ve içi boş her köşeden ona giden bir yay vardır. $\{0, 2, 4\}$ kümesi diğer çekirdektir.
 :::
 
 Çekirdekler, sonraki teoremle liste boyamaları verir. Bu teorem, $|L(v)| > \deg^{+}_D(v)$ açgözlü sınırını, yönlü döngüsü olmayan yönlendirmelerden bütün çekirdek-mükemmel yönlendirmelere genişletir.
@@ -87,7 +87,7 @@ $\operatorname{ch}'(G) \ge \Delta(G)$ alt sınırı her çizge için geçerlidir
 @fig:lcol-galvin yönlendirmeyi $K_{3,3}$ için gösteriyor. @thm:lcol-kernel-coloring ispatı bir algoritmadır ve lemma her çekirdeği bulur.
 
 ::: figure fig:lcol-galvin {fig=d3-lcol-galvin width=0.8}
-$K_{3,3}$ için Galvin yönlendirmesi. (a) Ayrıtların 1, 2, 3 renkleriyle uygun bir boyaması. (b) $x_i y_j$ ayrıtı $i$. satırda ve $j$. sütunda olacak biçimde ayrıt çizgesi. Bir satırda yaylar büyük renklere, bir sütunda küçük renklere gider, bu yüzden her köşenin çıkış derecesi 2'dir. 3 renkli üç ayrıt doludur. Bunlar bir çekirdek oluşturur. Bu çekirdek, her $x_i$'nin büyük renkleri, her $y_j$'nin küçük renkleri tercih ettiği kararlı eşlemedir.
+$K_{3,3}$ için Galvin yönlendirmesi. (a) Ayrıtların 1, 2, 3 renkleriyle uygun bir boyaması. (b) $x_i y_j$ ayrıtı $i$. satırda ve $j$. sütunda olacak biçimde ayrıt çizgesi. Bir satırda yaylar büyük renklere, bir sütunda küçük renklere gider, bu yüzden her köşenin çıkış derecesi 2'dir. Rengi 3 olan üç ayrıt doludur. Bunlar bir çekirdek oluşturur. Bu çekirdek, her $x_i$'nin büyük renkleri, her $y_j$'nin küçük renkleri tercih ettiği kararlı eşlemedir.
 :::
 
 ::: algorithm alg:lcol-galvin (Galvin liste ayrıt boyaması)
@@ -96,7 +96,7 @@ Girdi: iki parçalı bir $G$ çizgesi ve her ayrıt için büyüklüğü $\Delta
 1. ayrıtları @alg:ecol-bipartite ile $1, \dots, \Delta$ renkleriyle boyayın ve $D_c$ yukarıdaki yönlendirme olsun
 2. rengi olmayan bir ayrıt varken, listesinden bir $\alpha$ rengi alın
 3. $S$, listelerinde $\alpha$ bulunan renksiz ayrıtların kümesi olsun
-4. her $x$'in büyük renkleri, her $y$'nin küçük renkleri tercih ettiği $S$'nin kararlı bir eşlemesini bulun ve ayrıtlarına $\alpha$ rengini verin
+4. $S$'nin, her $x$'in büyük renkleri, her $y$'nin küçük renkleri tercih ettiği kararlı bir eşlemesini bulun ve ayrıtlarına $\alpha$ rengini verin
 5. $S$'nin diğer ayrıtlarının listelerinden $\alpha$'yı çıkarın
 :::
 

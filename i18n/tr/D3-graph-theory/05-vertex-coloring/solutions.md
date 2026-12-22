@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:vcol-brooks
 1. Yalnızca komşu olmayan $y$ ve $z$ aynı rengi paylaşabilir ve bu, $x$ köşesinde bir renk kazandırır. $x$ dışındaki her köşenin, $x$'e giden ve $y$ ile $z$'den geçmeyen bir yol üzerinde sonraki bir komşusu olmalıdır.
 2. Tarafları $\{a_1, a_2, a_3\}$ ve $\{b_1, b_2, b_3\}$ olarak alın ve $x = a_1$, $y = b_1$, $z = b_2$ seçin. $b_1, b_2, a_2, a_3, b_3, a_1$ sıralaması $1, 1, 2, 2, 1, 2$ renklerini verir.
-3. $\Delta \le 2$ durumunda tek uzunlukta döngüler dışarıda bırakılır. Lemmada tam çizgeler dışarıda bırakılır, çünkü lemma komşu olmayan iki komşusu bulunan bir köşe ister.
+3. $\Delta \le 2$ durumunda uzunluğu tek sayı olan döngüler dışarıda bırakılır. Lemmada tam çizgeler dışarıda bırakılır, çünkü lemma komşu olmayan iki komşusu bulunan bir köşe ister.
 :::
 
 ::: answer chk:vcol-mycielski
@@ -34,14 +34,14 @@ reviewed_by: ""
 
 ::: answer chk:vcol-critical
 1. Çizge $C_5$ yüzünden üç renk ister ve üç renk yeter: yeni köşe, komşularının iki rengini kullanmaz. Öz alt çizgesi $C_5$'in de $\chi = 3$ olduğundan çizge 3-kritik değildir.
-2. Hiçbiri. 3-kritik çizgeler tek uzunlukta döngülerdir ve bunlar 2-düzenlidir.
+2. Hiçbiri. 3-kritik çizgeler, uzunluğu tek sayı olan döngülerdir ve bunlar 2-düzenlidir.
 3. Bu, $K_4$'ün iki kopyasının Hajós birleşimidir, bu yüzden @prop:vcol-hajos-join ile $\chi \ge 4$ olur. $\Delta = 4$ vardır ve çizge tam değildir, bu yüzden Brooks teoremi ile $\chi \le 4$ olur.
 :::
 
 ::: answer chk:vcol-chromatic-polynomial
-1. Her ağaçta olduğu gibi $P(K_{1,3}, k) = k (k - 1)^3$. $K_4 - e$ çizgesinde, derecesi 3 olan iki köşe $k (k - 1)$ boyama alır ve diğerleri $k - 2$ boyama alır, bu yüzden $P = k (k - 1)(k - 2)^2$ olur.
+1. Her ağaçta olduğu gibi $P(K_{1,3}, k) = k (k - 1)^3$. $K_4 - e$ çizgesinde, derecesi 3 olan iki köşe $k (k - 1)$ boyama alır ve diğer köşelerin her biri için $k - 2$ seçenek vardır, bu yüzden $P = k (k - 1)(k - 2)^2$ olur.
 2. Hayır. $n = 4$, $m = 3$ ve $c_1 = 0$ olduğundan, @exr:vcol-components ile çizgenin en az iki bileşeni vardır. O zaman çizge bir üçgen ve bir köşedir ve polinomu $k^4 - 3k^3 + 2k^2$ olur.
-3. $P(C_4, -1) = 14$: iki yönlü döngü dışındaki 16 yönlendirmenin hepsi.
+3. $P(C_4, -1) = 14$: 16 yönlendirmenin, yönlü döngü olan ikisi dışındaki hepsi.
 :::
 
 ::: answer chk:vcol-perfect
@@ -76,9 +76,9 @@ $d = \max_H \delta(H)$ olsun ve $H$ bunu sağlasın. O zaman $H$'nin derecesi en
 :::
 
 ::: solution exr:vcol-critical-connected
-1. Ayrık bir birleşimin kromatik sayısı parçalarının en büyüğüdür, bu yüzden bir parça $\chi = k$ olan bir öz alt çizge olurdu.
+1. Ayrık bir birleşimin kromatik sayısı, parçalarının kromatik sayılarının en büyüğüdür, bu yüzden bir parça $\chi = k$ olan bir öz alt çizge olurdu.
 2. İkisi de öz alt çizgedir, bu yüzden $\chi \le k - 1$ olur. $v$ için ya da $e$'nin bir ucu için yeni bir renk, bir boyamayı $G$'ye genişletir, bu yüzden $\chi \ge k - 1$ olur.
-3. Çizge bağlantılıdır ve derecesi $k - 1 \ge 3$ olduğundan tek uzunlukta döngü değildir. Tam olmasaydı Brooks teoremi $\chi \le k - 1$ verirdi. Demek ki $K_k$'dir.
+3. Çizge bağlantılıdır ve derecesi $k - 1 \ge 3$ olduğundan uzunluğu tek sayı olan bir döngü değildir. Tam olmasaydı Brooks teoremi $\chi \le k - 1$ verirdi. Demek ki $K_k$'dir.
 :::
 
 ::: solution exr:vcol-wheel-polynomial
@@ -94,7 +94,7 @@ Merkez $k$ renkten birini alır. Dış döngü onu kullanmamalıdır ve $k - 1$ 
 ::: solution exr:vcol-critical-small
 1. Program iki çizge için de $\chi = 4$ bildirir ve her ayrıt çıkarıldıktan sonra $\chi = 3$ bildirir. $W_5$'in 10 ayrıtı, iğ çizgesinin 11 ayrıtı vardır.
 2. İki çizgede de yalıtılmış köşe yoktur. Tüm ayrıtları içeren bir öz alt çizge tüm köşeleri de içerir, yani çizgenin kendisidir. Diğer her öz alt çizge bir $e$ ayrıtı için $G - e$ içinde yer alır ve $\chi(G - e) = 3$ olur.
-3. @exr:vcol-wheel-polynomial ile dış döngü çift uzunlukta olan bir tekerleğin $\chi = 3$ olur.
+3. @exr:vcol-wheel-polynomial ile dış döngüsünün uzunluğu çift sayı olan bir tekerlek için $\chi = 3$ olur.
 :::
 
 ::: solution exr:vcol-zykov
@@ -121,7 +121,7 @@ $f$ bir ayrıt olsun. $f = y_1 y_2$ ise $k - 1$ renkli iki boyama birbirine uyar
 :::
 
 ::: solution exr:vcol-brooks-paper
-$H$, $G$'nin bir bileşeni olsun. $\Delta(H) < \Delta$ ise açgözlü boyama $H$'yi en çok $\Delta$ renkle boyar. $\Delta(H) = \Delta \ge 3$ ise $H$ tek uzunlukta bir döngü değildir ve tam da değildir, çünkü derecesi $\Delta$ olan bir tam çizge $K_{\Delta+1}$'dir. @thm:vcol-brooks ile $\chi(H) \le \Delta$ olur. Bileşenler renkleri paylaşabilir. $\Delta = 2$ için $C_5$ döngüsü $K_3$ içermez ve $\chi = 3$ olur.
+$H$, $G$'nin bir bileşeni olsun. $\Delta(H) < \Delta$ ise açgözlü boyama $H$'yi en çok $\Delta$ renkle boyar. $\Delta(H) = \Delta \ge 3$ ise $H$, uzunluğu tek sayı olan bir döngü değildir ve tam da değildir, çünkü derecesi $\Delta$ olan bir tam çizge $K_{\Delta+1}$'dir. @thm:vcol-brooks ile $\chi(H) \le \Delta$ olur. Bileşenler renkleri paylaşabilir. $\Delta = 2$ için $C_5$ döngüsü $K_3$ içermez ve $\chi = 3$ olur.
 :::
 
 ::: solution exr:vcol-lovasz-paper
