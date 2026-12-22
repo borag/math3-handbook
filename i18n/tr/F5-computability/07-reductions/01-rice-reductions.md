@@ -24,7 +24,7 @@ $A$'dan $B$'ye bir çok-bir indirgeme $f$. Solda $f$, $A$'yı $B$'ye, $\mathbb{N
 ::: proposition prop:rice-transitive (İndirgemeler bileşke altında kapalıdır)
 Her $A$, $B$ ve $C$ kümesi için:
 
-1. $A \le_m A$ ve $A \le_m B$ ile $B \le_m C$ ise $A \le_m C$;
+1. $A \le_m A$; ayrıca $A \le_m B$ ve $B \le_m C$ ise $A \le_m C$;
 2. Ancak ve ancak $\mathbb{N} \setminus A \le_m \mathbb{N} \setminus B$ ise $A \le_m B$ olur.
 
 Aynısı $\le_1$ için de geçerlidir.

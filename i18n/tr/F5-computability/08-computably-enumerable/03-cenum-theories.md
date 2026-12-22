@@ -19,7 +19,7 @@ $T$'nin aksiyomu yoksa sonuçları geçerli cümlelerdir ve @prop:henk-listable 
 Liste, $z$ tanığının büyüklüğüne, yaklaşık olarak türetimin uzunluğuna göre sıralanır. @fig:cenum-theory, Hofstadter'in MIU sisteminin teoremlerini bu biçimde listeler [@hofstadter1979]. Sistemin tek aksiyomu $\mathrm{MI}$'dır ve dört yeniden yazma kuralı vardır. Liste her teoreme sonlu zamanda ulaşır. $\mathrm{MU}$'nun eksik olduğunu hiçbir zaman söylemez. Bu soru bir değişmez gerektirir: $\mathrm{I}$ harflerinin sayısı hiçbir zaman $3$'ün katı değildir.
 
 ::: figure fig:cenum-theory {fig=f5-cenum-theory width=1.0}
-MIU sisteminin teoremleri, en kısa türetimlerinin uzunluğuna göre, $0$ ile $3$ adım arasında. Kurallar $x\mathrm{I} \to x\mathrm{IU}$ (1), $\mathrm{M}x \to \mathrm{M}xx$ (2), $\mathrm{III} \to \mathrm{U}$ (3) ve $\mathrm{UU} \to$ hiçbir şey (4) kurallarıdır. Bir ok, uyguladığı kuralın numarasını taşır. Sonraki düzey $14$ teorem ekler. $\mathrm{MU}$ kelimesi hiç görünmez.
+MIU sisteminin teoremleri, en kısa türetimlerinin uzunluğuna göre, $0$ adımdan $3$ adıma kadar. Kurallar $x\mathrm{I} \to x\mathrm{IU}$ (1), $\mathrm{M}x \to \mathrm{M}xx$ (2), $\mathrm{III} \to \mathrm{U}$ (3) ve $\mathrm{UU} \to$ hiçbir şey (4) kurallarıdır. Bir ok, uyguladığı kuralın numarasını taşır. Sonraki düzey $14$ teorem ekler. $\mathrm{MU}$ kelimesi hiç görünmez.
 :::
 
 Church teoreminin sonlu dili için (@thm:rice-church) geçerli cümleler hesaplanabilir sayılabilirdir ve karar verilebilir değildir. Yani bunlar, hesaplanabilir sayılabilir olup kohesaplanabilir sayılabilir olmayan bir kümenin ikinci örneğidir. Geçerli olmayan cümleler, bir karşı modeli olan cümlelerdir ve onları hiçbir program listelemez.

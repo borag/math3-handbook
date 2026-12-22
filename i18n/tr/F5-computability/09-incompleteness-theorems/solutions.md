@@ -68,7 +68,7 @@ $\bar{2} + \bar{2} = \bar{2} + S(\bar{1}) = S(\bar{2} + \bar{1})$ (Q5), $= S(S(\
 :::
 
 ::: solution exr:ginc-search
-$\pi(x, y) = T(x + y) + y$ olduğundan $0$ ile $5$ arasındaki kodlar $x + y \leq 2$ olan ikililerdir ve $6$, çarpımı $0$ olan $(3, 0)$'dır. $7$ kodu $(2, 1)$'dir ve bu çalışır. Böylece `Search`, `TestSearch` testinin kontrol ettiği gibi $(2, 1)$'i $z = 7$ için bulur. Diğer çözüm $(1, 2)$'nin kodu $8$'dir.
+$\pi(x, y) = T(x + y) + y$ olduğundan $0$'dan $5$'e kadar olan kodlar $x + y \leq 2$ olan ikililerdir ve $6$, çarpımı $0$ olan $(3, 0)$'dır. $7$ kodu $(2, 1)$'dir ve bu çalışır. Böylece `Search`, `TestSearch` testinin kontrol ettiği gibi $(2, 1)$'i $z = 7$ için bulur. Diğer çözüm $(1, 2)$'nin kodu $8$'dir.
 :::
 
 ::: solution exr:ginc-factorial
@@ -84,7 +84,7 @@ $\mathsf{Q}$'nun sekiz aksiyomu vardır, bu yüzden teoremleri @thm:cenum-theori
 ::: solution exr:ginc-pi-one
 $S(a) = a$ ve $S(b) = b$ olsun. $y \in \mathbb{N}$ için $a + y = a$ ve $b + y = b$ olsun; her $x$ için $x + a = b$ ve $x + b = a$ olsun. $x \cdot 0 = 0$, $y \neq 0$ için $a \cdot y = b$ ve $b \cdot y = a$, $0 \cdot a = 0 \cdot b = 0$, ve $n \geq 1$ için $n \cdot a = a$, $n \cdot b = b$ olsun. $<$ bağıntısını Q8 ile tanımlayın. $\mathbb{N}$ üzerinde işlemler olağan işlemlerdir.
 
-$a$ ve $b$, $S$ altında sabit olduğundan Q1 ile Q3 sağlanır. $y = a$ ile Q5 için iki taraf da $b$'dir, çünkü $S(b) = b$; $y = b$ ile ikisi de $a$'dır. $y = a$ ile Q7 için: $x = n \geq 1$ ise $n \cdot a + n = a + n = a$; $x = a$ ise $a \cdot a + a = b + a = b = a \cdot a$; $x = b$ ise $b \cdot a + b = a + b = a = b \cdot a$. $y = b$ ve $y \in \mathbb{N}$ durumları benzerdir. Demek ki bu bir $\mathsf{Q}$ modelidir ve içinde $\bar{0} + a = b \neq a$.
+$a$ ve $b$, $S$ altında sabit olduğundan Q1, Q2 ve Q3 sağlanır. $y = a$ ile Q5 için iki taraf da $b$'dir, çünkü $S(b) = b$; $y = b$ ile ikisi de $a$'dır. $y = a$ ile Q7 için: $x = n \geq 1$ ise $n \cdot a + n = a + n = a$; $x = a$ ise $a \cdot a + a = b + a = b = a \cdot a$; $x = b$ ise $b \cdot a + b = a + b = a = b \cdot a$. $y = b$ ve $y \in \mathbb{N}$ durumları benzerdir. Demek ki bu bir $\mathsf{Q}$ modelidir ve içinde $\bar{0} + a = b \neq a$.
 :::
 
 ::: solution exr:ginc-presburger-fails
@@ -116,7 +116,7 @@ $T' = T + \neg \varphi$ olsun. $T \nvdash \varphi$ olduğundan tutarlıdır ve k
 :::
 
 ::: solution exr:ginc-godel1931
-$\mathrm{Prf}_T$ formülünü @prop:ginc-derivability içindeki gibi alın ve $\theta(x, y, w)$, @thm:ginc-representability ispatının çıktı $\bar{1}$ ile onun için kurduğu sınırlı formül olsun. O zaman $\Box G$, $\psi$'nin ilk çarpanı olan $\sigma = \exists x \, \exists w \, \theta(x, \overline{\ulcorner G \urcorner}, w)$ $\Sigma_1$ cümlesini gerektirir. $\sigma$ doğruysa bir $x$, $G$'nin bir türetimini kodlar. Şimdi $T \vdash \neg G$ olsun. O zaman $T \vdash \Box G$, dolayısıyla $T \vdash \sigma$ ve varsayım gereğince $\sigma$ doğrudur. Yani $T \vdash G$ ve $T$ tutarsızdır, bu yüzden yanlış olan $\bar{0} = \bar{1}$ $\Sigma_1$ cümlesini ispatlar.
+$\mathrm{Prf}_T$ formülünü @prop:ginc-derivability içindeki gibi alın ve $\theta(x, y, w)$, @thm:ginc-representability ispatının çıktı $\bar{1}$ ile onun için kurduğu sınırlı formül olsun. O zaman $\Box G$, $\psi$'nin ilk bileşeni olan $\sigma = \exists x \, \exists w \, \theta(x, \overline{\ulcorner G \urcorner}, w)$ $\Sigma_1$ cümlesini gerektirir. $\sigma$ doğruysa bir $x$, $G$'nin bir türetimini kodlar. Şimdi $T \vdash \neg G$ olsun. O zaman $T \vdash \Box G$, dolayısıyla $T \vdash \sigma$ ve varsayım gereğince $\sigma$ doğrudur. Yani $T \vdash G$ ve $T$ tutarsızdır, bu yüzden yanlış olan $\bar{0} = \bar{1}$ $\Sigma_1$ cümlesini ispatlar.
 
 Bu ispatın kullandığı cümleler için varsayım daha zayıftır. $T$, $\omega$-tutarlı olsun ve $\theta$ sınırlı olmak üzere yanlış bir $\exists x \, \exists w \, \theta(x, w)$ cümlesini ispatlasın. $x \sqsubseteq v$ için $\exists u \, (x + u = v)$ yazın ve $\varphi(v) = \exists x \, \exists w \, (x \sqsubseteq v \wedge w \preceq v \wedge \theta(x, w))$ olsun. O zaman $v = x + w$ ile $T \vdash \exists v \, \varphi(v)$. @lem:ginc-order içindeki gibi $\mathsf{Q}$, $x \sqsubseteq \bar{n}$ ve $w \preceq \bar{n}$ olduğunda $x$ ve $w$'nin $j, k \leq n$ olmak üzere $\bar{j}, \bar{k}$ sayı terimleri olduğunu ispatlar. Her $\theta(\bar{j}, \bar{k})$ yanlış ve sınırlıdır, bu yüzden her $n$ için $\mathsf{Q} \vdash \neg \varphi(\bar{n})$ ve $T$, $\omega$-tutarlı değildir.
 
@@ -140,5 +140,5 @@ example : Nat.beta (Nat.unbeta [2, 7, 1]) 1 = 7 := by
   simpa using this
 ```
 
-`Nat.unbeta`, @alg:ginc-witness algoritmasının 2. adımını yürütür: bir listenin kodunu bulur. Mathlib $(c, d)$ çiftini tek bir sayıya paketler.
+`Nat.unbeta`, @alg:ginc-witness algoritmasının 2. adımını yürütür: bir listenin kodunu bulur. Mathlib $(c, d)$ ikilisini tek bir sayıya paketler.
 :::

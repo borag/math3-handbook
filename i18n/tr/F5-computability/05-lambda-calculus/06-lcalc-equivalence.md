@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısımda, λ-terimlerinin Church sayıları üzerinde hesapladığı fonksiyonların kısmi özyinelemeli fonksiyonlar olduğunu ispatlıyoruz. Bir $n = (n_1, \dots, n_k)$ demeti için $F c_n$ yazarız. Bu, $F c_{n_1} \cdots c_{n_k}$ anlamına gelir.
+Bu kısımda, λ-terimlerinin Church sayıları üzerinde hesapladığı fonksiyonlar ile kısmi özyinelemeli fonksiyonların aynı olduğunu ispatlıyoruz. Bir $n = (n_1, \dots, n_k)$ demeti için $F c_n$ yazarız. Bu, $F c_{n_1} \cdots c_{n_k}$ anlamına gelir.
 
 ::: definition def:lcalc-definable (λ-tanımlanabilir fonksiyon)
 Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu için, her $n \in \mathbb{N}^k$ için aşağıdakileri sağlayan kapalı bir $F$ terimi varsa $f$'ye **λ-tanımlanabilir** (λ-definable) denir:
@@ -15,7 +15,7 @@ Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu için, 
 2. $f(n)$ tanımsız ise $F c_n$ teriminin β-normal biçimi yoktur.
 :::
 
-$\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ teriminin *baş redeksi* $(\lambda u.\, M) N$'dir. Bu, en soldaki en dış redekstir ve başka bir redeks üzerindeki bir adım onu baş redeks olarak bırakır.
+$\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ teriminin *baş redeksi* $(\lambda u.\, M) N$'dir. Bu, en soldaki en dıştaki redekstir ve başka bir redeks üzerindeki bir adım onu baş redeks olarak bırakır.
 
 ::: lemma lem:lcalc-head (Baş adımları)
 $P \twoheadrightarrow_\beta \lambda x y.\, y$ ise normal sıra $P A B$ terimini $B$'ye götürür.

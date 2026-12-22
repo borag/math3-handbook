@@ -26,9 +26,9 @@ $q, a \mapsto b, \mathrm{L}, p$ satırı şunu verir:
 $$ \forall t \, \forall x \, \bigl( \mathsf{Q}_q(t, S(x)) \wedge \mathsf{C}_a(t, S(x)) \to \mathsf{Q}_p(S(t), x) \wedge \mathsf{C}_b(S(t), S(x)) \wedge F(t, S(x)) \bigr), $$
 ve kafanın $0$ hücresinde olduğu, orada kaldığı durum için ikinci bir formül verir:
 $$ \forall t \, \bigl( \mathsf{Q}_q(t, 0) \wedge \mathsf{C}_a(t, 0) \to \mathsf{Q}_p(S(t), 0) \wedge \mathsf{C}_b(S(t), 0) \wedge F(t, 0) \bigr). $$
-4. $\eta$, makinenin bir zamanda durduğunu söyler: $\exists t \, \exists x \, \bigvee (\mathsf{Q}_q(t, x) \wedge \mathsf{C}_a(t, x))$ biçimindedir ve $M$'nin satırı olmayan $q, a$ ikilileri üzerinden alınır.
+4. $\eta$, makinenin bir anda durduğunu söyler: $\exists t \, \exists x \, \bigvee (\mathsf{Q}_q(t, x) \wedge \mathsf{C}_a(t, x))$ biçimindedir ve $M$'nin satırı olmayan $q, a$ ikilileri üzerinden alınır.
 
-$\sigma_w$ cümlesi, bu parçalar yazılarak $M$ ve $w$'den hesaplanır. @fig:rice-tableau, bu cümlenin anlattığı çalışmayı, her zaman için bir satırı olan bir tablo olarak gösteriyor.
+$\sigma_w$ cümlesi, bu parçalar yazılarak $M$ ve $w$'den hesaplanır. @fig:rice-tableau, bu cümlenin anlattığı çalışmayı, her an için bir satırı olan bir tablo olarak gösteriyor.
 
 ::: figure fig:rice-tableau {fig=f5-rice-tableau width=1.0}
 İki durumlu meşgul kunduzun tek yönlü makine olarak çalışması, bir tablo biçiminde: $t$ satırı $t$ adım sonraki hücreleri gösterir ve durum kafanın üstündedir. Amaçlanan yapıda, $t$ satırı ve $x$ sütunundaki hücrede $a$ varsa $\mathsf{C}_a(t, x)$ geçerlidir, kafa orada ve $q$ durumundaysa $\mathsf{Q}_q(t, x)$ geçerlidir. Tek yönlü makine olarak $6$ değil $4$ adım sonra durur, çünkü $0$ hücresindeki sola hareketi kafayı orada tutar. Oklar, $\rho$'nun $0$ hücresindeki kafa için olan formülünün $t = 2$'den $t = 3$'e geçişi için ne söylediğini gösterir. $4$. satırda $H$ durumunun satırı yoktur, bu yüzden $\eta$ geçerlidir.

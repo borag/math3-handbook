@@ -26,7 +26,7 @@ Paterson bunu 1970'te Post eşleme probleminden bir indirgemeyle ispatladı. $2 
 
 ## Tam sayılarda denklemler
 
-Hilbert'in 1900 tarihli onuncu problemi, $x^2 - 2 y^2 = 1$ gibi tam sayı katsayılı bir polinom denkleminin tam sayılarda çözümü olup olmadığına karar veren bir yöntem istiyordu. Matiyasevich 1970'te, Davis, Putnam ve Robinson'ın çalışmasını tamamlayarak, böyle bir yöntemin olmadığını ispatladı. İspat, listelenebilir her kümenin, sabit bir $p(a, x_1, \dots, x_k) = 0$ polinomunun doğal sayılarda çözümü olduğu $a$ değerlerinin kümesi olduğunu gösterir [@matiyasevich1970]. Küme olarak $K$ alınırsa, her bilinmeyen $x$ yerine $a^2 + b^2 + c^2 + d^2$ konduğunda $K$'dan bu probleme bir indirgeme elde edilir, çünkü Lagrange'a göre dört karenin toplamları doğal sayılardır. Bölüm 13 bunu ispatlar.
+Hilbert'in 1900 tarihli onuncu problemi, $x^2 - 2 y^2 = 1$ gibi tam sayı katsayılı bir polinom denkleminin tam sayılarda çözümü olup olmadığına karar veren bir yöntem istiyordu. Matiyasevich 1970'te, Davis, Putnam ve Robinson'ın çalışmasını tamamlayarak, böyle bir yöntemin olmadığını ispatladı. İspat, listelenebilir her kümenin, sabit bir $p(a, x_1, \dots, x_k) = 0$ polinom denkleminin doğal sayılarda çözümü olduğu $a$ değerlerinin kümesi olduğunu gösterir [@matiyasevich1970]. Küme olarak $K$ alınırsa, her bilinmeyen $x$ yerine $a^2 + b^2 + c^2 + d^2$ konduğunda $K$'dan bu probleme bir indirgeme elde edilir, çünkü Lagrange'a göre dört karenin toplamları doğal sayılardır. Bölüm 13 bunu ispatlar.
 
 ## Her seferinde tek bir soru
 

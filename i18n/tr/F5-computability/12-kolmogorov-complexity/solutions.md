@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:kolm-descriptions
 1. $11$, ikili düzende $1011$'dir, yani $\mathrm{str}(10) = 011$. $\mathrm{num}(110) = 1110_2 - 1 = 13$. Kod $\hat{s} = 111 \, 0 \, 110$ olur.
 2. $0 \, 100 \, 1$ içinde $100$ kodu $s = 0$ verir ve $\mathrm{num}(s) = 1$ olur, bu yüzden $D$, $1$'i bir kez yazdırır. $0 \, 10$ içinde kod $s$'nin bir bitini duyurur ve program önce biter, bu yüzden $D$'nin çıktısı yoktur.
-3. Boş programda sabit bir $x$ dizgisini yazdıran ve $C(x) > 0$ olan bir $M$ makinesi için $C_M(x) = 0 < C(x)$ olur.
+3. Boş programda, $C(x) > 0$ olan sabit bir $x$ dizgisini yazdıran bir $M$ makinesi için $C_M(x) = 0 < C(x)$ olur.
 :::
 
 ::: answer chk:kolm-incompressible
@@ -86,7 +86,7 @@ $x$, uzunluğu $m$ olan sıkıştırılamaz bir dizgi olsun ve $y = 0^{m + 1}$ a
 :::
 
 ::: solution exr:kolm-prefix-code
-Bir okuyucu, bulabileceği bir yerde biten $\widehat{\ell}$'yi çözer ve sonra $\ell$ bit okur. $d(n)$, $d(n')$'nin öneki ise, kodlar önek içermediğinden uzunlukları kodlayan iki kod aynıdır, yani $\ell = \ell'$ ve $\mathrm{str}(n) = \mathrm{str}(n')$ olur. Uzunluk $2 \lfloor \log_2(\ell + 1) \rfloor + 1 + \ell$'dir ve $\ell \le \log_2(n + 1)$'dir.
+Bir okuyucu, bulabileceği bir yerde biten $\widehat{\ell}$'yi çözer ve sonra $\ell$ bit okur. $d(n)$, $d(n')$'nin öneki ise, kodlar önek içermeyen bir küme oluşturduğundan uzunlukları kodlayan iki kod aynıdır, yani $\ell = \ell'$ ve $\mathrm{str}(n) = \mathrm{str}(n')$ olur. Uzunluk $2 \lfloor \log_2(\ell + 1) \rfloor + 1 + \ell$'dir ve $\ell \le \log_2(n + 1)$'dir.
 :::
 
 ::: solution exr:kolm-pair
@@ -94,7 +94,7 @@ $M$, önce $\widehat{m}$'yi, sonra $m$ bitlik $p$'yi okusun ve geri kalanı $q$ 
 :::
 
 ::: solution exr:kolm-k-upper
-$M$, $\widehat{\ell}$'yi ve sonra $\ell$ bitlik $u$'yu okusun, $u$'yu yazdırsın ve başka her dizgide çıktı vermesin. @exr:kolm-prefix-code gereğince tanım kümesi önek içermez ve $K_M(x) = |x| + 2 \lfloor \log_2(|x| + 1) \rfloor + 1$ olur. @sec:kolm-prefix kısmındaki $K$'nın değişmezliğini uygulayın.
+$M$, $\widehat{\ell}$'yi ve sonra $\ell$ bitlik $u$'yu okusun, $u$'yu yazdırsın ve başka her dizgide çıktı vermesin. @exr:kolm-prefix-code gereğince tanım kümesi önek içermeyen bir kümedir ve $K_M(x) = |x| + 2 \lfloor \log_2(|x| + 1) \rfloor + 1$ olur. @sec:kolm-prefix kısmındaki $K$'nın değişmezliğini uygulayın.
 :::
 
 ::: solution exr:kolm-immune
@@ -110,7 +110,7 @@ $c_i = \sum_{j < i} 2^{-\ell_j}$ olsun ve $p_i$, $c_i$'nin ilk $\ell_i$ ikili ba
 :::
 
 ::: solution exr:kolm-omega-degree
-$K \le_T A$: @sec:kolm-prefix kısmındaki $g$ ile, $e \in K$ ancak ve ancak $V$, $\widehat{g(e)}$ üzerinde duruyorsa geçerlidir. @thm:kolm-omega-halting teoreminin 3. maddesi bunu $\Omega$'nın ilk $|\widehat{g(e)}|$ bitinden karara bağlar. $A \le_T K$: $\Omega$ irrasyonel olduğundan ve $\Omega_{V, s}$, $\Omega$'ya doğru arttığından, $\Omega_{V, s}$'nin ilk $i$ biti bütün büyük $s$ için $\Omega$'nınkilerle aynıdır. Yani $A$ limitte hesaplanabilirdir ve @thm:ahier-limit ile @prop:ahier-empty-jump gereğince $A \le_T \emptyset' \equiv_T K$ olur.
+$K \le_T A$: @sec:kolm-prefix kısmındaki $g$ ile, $e \in K$ ancak ve ancak $V$, $\widehat{g(e)}$ üzerinde duruyorsa geçerlidir. @thm:kolm-omega-halting teoreminin 3. maddesi bunu $\Omega$'nın ilk $|\widehat{g(e)}|$ bitinden karara bağlar. $A \le_T K$: $\Omega$ irrasyonel olduğundan ve $\Omega_{V, s}$, $\Omega$'ya doğru arttığından, $\Omega_{V, s}$'nin ilk $i$ biti yeterince büyük her $s$ için $\Omega$'nınkilerle aynıdır. Yani $A$ limitte hesaplanabilirdir ve @thm:ahier-limit ile @prop:ahier-empty-jump gereğince $A \le_T \emptyset' \equiv_T K$ olur.
 :::
 
 ::: solution exr:kolm-kolmogorov1965
@@ -122,7 +122,7 @@ Chaitin bir biçimsel sistemi, teoremlerini listeleyen bir programın büyüklü
 :::
 
 ::: solution exr:kolm-compute
-1. Örüntü, $\pi$ ve yazı tura atışları için $(C_D, 8 \cdot \text{flate})$ çiftleri, $n = 64$ için $(14, 72)$, $(65, 120)$, $(65, 112)$ ve $n = 8192$ için $(28, 112)$, $(8193, 8272)$, $(8193, 8272)$'dir. $D$ her seferinde kazanır: düz yazımı yalnızca bir bit fazladır, `compress/flate` ise başlık ekler.
+1. Örüntü, $\pi$ ve yazı tura atışları için $(C_D, 8 \cdot \text{flate})$ ikilileri, $n = 64$ için $(14, 72)$, $(65, 120)$, $(65, 112)$ ve $n = 8192$ için $(28, 112)$, $(8193, 8272)$, $(8193, 8272)$'dir. $D$ her seferinde kazanır: düz yazımı yalnızca bir bit fazladır, `compress/flate` ise başlık ekler.
 2. Her sayım kendi sınırının altındadır. $n \le 9$ için `Count(n, 0)` sıfırdır (@chk:kolm-incompressible).
 3. $\Omega_{H, s}$, $3/4$'e ilk olarak $s = 3$'te, $7/8$'e $s = 7$'de ulaşır.
 :::

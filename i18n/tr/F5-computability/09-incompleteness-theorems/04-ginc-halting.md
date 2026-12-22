@@ -14,7 +14,7 @@ $e \in K$ için $\kappa(\bar{e})$ cümleleri $\mathsf{Q}$'nun teoremleridir. Her
 
 ## Tanıklar arasında bir yarış
 
-$\kappa(\bar{e})$ cümlesi doğru olduğunda ispatlanabilir, ama yanlış olduğunda $\mathsf{Q}$'nun onu çürütmesi gerekmez. Rosser'ın yöntemi bunu iki ayrık h.s. küme için düzeltir: birinin tanığını ötekinin tanıklarıyla karşılaştırın ve küçük olan kazansın.
+$\kappa(\bar{e})$ cümlesi doğru olduğunda ispatlanabilir, ama yanlış olduğunda $\mathsf{Q}$ onu çürütmeyebilir. Rosser'ın yöntemi bunu iki ayrık h.s. küme için düzeltir: birinin tanığını ötekinin tanıklarıyla karşılaştırın ve küçük olan kazansın.
 
 ::: proposition prop:ginc-rosser (Rosser karşılaştırması)
 $A, B \subseteq \mathbb{N}$ iki ayrık h.s. küme olsun. Her $e \in A$ için $\mathsf{Q} \vdash \alpha(\bar{e})$ ve her $e \in B$ için $\mathsf{Q} \vdash \neg \alpha(\bar{e})$ olacak şekilde bir $\alpha(x)$ formülü vardır.
@@ -85,7 +85,7 @@ $\operatorname{Th}(\mathfrak{N})$ tam ve tutarlıdır ve $\mathsf{Q}$'yu içerir
 Demek ki doğruluk h.s. değildir. Tarski teoremi (@thm:inc-tarski) daha fazlasını söyler: doğruluk tanımlanabilir bile değildir. Önerme ayrıca F2'nin @exr:inc-th-not-listable alıştırmasını da cevaplar.
 
 ::: check chk:ginc-halting
-1. @thm:ginc-undecidable teoreminin 2. maddesi, @thm:inc-first teoreminin hangi varsayımını düşürür?
+1. @thm:ginc-undecidable teoreminin 2. maddesi, @thm:inc-first teoreminin hangi varsayımına gerek duymaz?
 2. @alg:ginc-rosser algoritmasında $\sigma_e$ ve $\neg \sigma_e$ birlikte görünebilir mi?
 3. $e = 22$ iken $\neg \kappa(\bar{e})$ doğru mudur?
 :::

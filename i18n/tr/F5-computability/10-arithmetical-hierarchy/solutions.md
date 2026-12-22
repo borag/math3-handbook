@@ -89,7 +89,7 @@ $E$, @chk:ahier-index-sets gereğince $\Pi_1$'dir. $\overline{A} = W_a$ ise $f(x
 :::
 
 ::: solution exr:ahier-delta-two
-$K$ kâhini ile $\lfloor x / 2 \rfloor$ hakkında sorun ve tek $x$ için cevabı tersine çevirin. Böylece $A \le_T K \le_T \emptyset'$ olur (@prop:ahier-empty-jump) ve @thm:ahier-limit gereğince $A$ bir $\Delta_2$ kümesidir. $x \mapsto 2x + 1$ eşlemesi $\overline{K}$'yı $A$'ya, $x \mapsto 2x$ eşlemesi $\overline{K}$'yı $\overline{A}$'ya indirger, dolayısıyla ne $A$ ne de $\overline{A}$ h.s.'dir.
+$K$ kâhini ile $\lfloor x / 2 \rfloor$ hakkında sorun ve tek sayı olan $x$ için cevabı tersine çevirin. Böylece $A \le_T K \le_T \emptyset'$ olur (@prop:ahier-empty-jump) ve @thm:ahier-limit gereğince $A$ bir $\Delta_2$ kümesidir. $x \mapsto 2x + 1$ eşlemesi $\overline{K}$'yı $A$'ya, $x \mapsto 2x$ eşlemesi $\overline{K}$'yı $\overline{A}$'ya indirger, dolayısıyla ne $A$ ne de $\overline{A}$ h.s.'dir.
 :::
 
 ::: solution exr:ahier-once
@@ -127,7 +127,7 @@ $U_1(e, x) \iff x \in W_e$ ve $U_{n + 1}(e, x) \iff \exists y \, \neg U_n(e, \pi
 ::: solution exr:ahier-compute
 1. $500$ tahminin $450$'si $100\,000$. aşamaya kadar $1$'e ulaşır: $418$'i bir kez değişir, $32$'si $0$. aşamadan itibaren $1$'dir. Son değişim $749$. aşamadadır.
 2. $P_{374} = \mathrm{dec}(1, 0), \mathrm{dec}(0, 1)$. İki adımlık her tur $R_1$'i $1$ azaltır. $374$ turdan sonra $\mathrm{dec}(1, 0)$, $0$'a atlar ve durur: $2 \cdot 374 + 1 = 749$ adım.
-3. $P_{1298}$ için tahmin $60$'a kadar olan $30$ tek aşamada $1$'dir ve $60$ değişim vardır. `Three` için tahmin $1$, $2$ ve $3$. aşamalarda $1$'dir ve $20$. aşamaya kadar $2$ değişim vardır.
+3. $P_{1298}$ için tahmin $60$'a kadar olan ve numarası tek sayı olan $30$ aşamada $1$'dir ve $60$ değişim vardır. `Three` için tahmin $1$, $2$ ve $3$. aşamalarda $1$'dir ve $20$. aşamaya kadar $2$ değişim vardır.
 :::
 
 ::: solution exr:ahier-lean

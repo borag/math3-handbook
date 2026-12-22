@@ -55,7 +55,7 @@ Her üretken $Y$ kümesinin birebir bir üretken fonksiyonu vardır.
 :::
 
 ::: proof
-$p$, $Y$ için üretken olsun ve $g$ yukarıdaki gibi olsun. $q(e)$ değerini $e$ üzerinden özyinelemeyle tanımlayalım: $q(e)$, $p(e), p(g(e)), \dots, p(g^e(e))$ değerlerinden $q(0), \dots, q(e - 1)$ arasında olmayan ilkidir. Böyle bir değer yoksa $q(e)$, $q(0), \dots, q(e - 1)$ arasında olmayan en küçük sayıdır. O zaman $q$ tam, hesaplanabilir ve birebirdir. $W_e \subseteq Y$ ise $e + 1$ değer farklıdır, bu yüzden bunlardan biri $q$'nun önceki $e$ değeri arasında değildir ve $q(e)$, $Y \setminus W_e$ içinde bir $p(g^k(e))$ değeridir.
+$p$, $Y$ için üretken olsun ve $g$ yukarıdaki gibi olsun. $q(e)$ değerini $e$ üzerinden özyinelemeyle tanımlayalım: $q(e)$, $p(e), p(g(e)), \dots, p(g^e(e))$ değerlerinden $q(0), \dots, q(e - 1)$ arasında olmayan ilkidir. Böyle bir değer yoksa $q(e)$, $q(0), \dots, q(e - 1)$ arasında olmayan en küçük sayıdır. O zaman $q$ tam, hesaplanabilir ve birebirdir. $W_e \subseteq Y$ ise $e + 1$ değer birbirinden farklıdır, bu yüzden bunlardan en az biri $q$'nun önceki $e$ değeri arasında değildir ve $q(e)$, $Y \setminus W_e$ içinde bir $p(g^k(e))$ değeridir.
 :::
 
 ::: proof (@thm:tdeg-myhill-creative ispatı)

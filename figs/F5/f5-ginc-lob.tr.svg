@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.2pt" height="95.03pt" viewBox="0 0 350.2 95.03">
 <!-- figure f5-ginc-lob from figs/F5/f5-ginc-lob.py, function lob; fig:ginc-lob -->
-<metadata id="m3-figure">{"name": "f5-ginc-lob", "source": "figs/F5/f5-ginc-lob.py", "function": "lob", "labels": ["fig:ginc-lob"], "sha256": "1efcdb27a2d567a42cde1ed172f384a15529109046e3387e3253fe32dffd5f84", "alt": "Six boxes in two rows of three, joined by arrows, each a theorem of T. Top row: L if and only if Box L implies phi, from the diagonal lemma; then Box L implies Box phi, by D1, D2 and D3; then Box L implies phi, by the hypothesis. Bottom row: L, by the choice of L; then Box L, by D1; then phi, by modus ponens."}</metadata>
+<metadata id="m3-figure">{"name": "f5-ginc-lob", "source": "figs/F5/f5-ginc-lob.py", "function": "lob", "labels": ["fig:ginc-lob"], "sha256": "41dba83af06f4a7ff877ef901b6bb6a7dcbe7309a0fcb415f4b66068bb4e72c9", "alt": "Six boxes in two rows of three, joined by arrows, each a theorem of T. Top row: L if and only if Box L implies phi, from the diagonal lemma; then Box L implies Box phi, by D1, D2 and D3; then Box L implies phi, by the hypothesis. Bottom row: L, by the choice of L; then Box L, by D1; then phi, by modus ponens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -236,6 +236,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="78.09" y="73.981"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 103.83 54.07 L 86.12 54.07 C 85.58 54.07 85.14 54.52 85.14 55.06 L 85.14 60.22 C 85.14 60.77 85.58 61.21 86.12 61.21 L 103.83 61.21 C 104.38 61.21 104.82 60.77 104.82 60.22 L 104.82 55.06 C 104.82 54.52 104.38 54.07 103.83 54.07 Z M 103.83 54.07 "/>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-2" x="86.615" y="58.743"/>
 </g>

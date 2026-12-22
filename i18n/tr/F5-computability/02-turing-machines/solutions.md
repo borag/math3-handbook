@@ -9,8 +9,8 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:turm-analysis
-1. Kişi elde değerini, $0$ ya da $1$, ve yöntemin neresinde olduğunu hatırlamalıdır: bir sütunu topluyor ya da bitirmiş. Sayıların uzunluğu ne olursa olsun birkaç durum yeter. Rakamların kendisi ve toplamın rakamları yazılır: yirmi rakam, bir zihin durumunun taşıyabileceğinden çok fazladır ve daha uzun sayılar daha da fazlasını isterdi.
-2. Bir kişinin kesin olarak ayırt edebildiği simgeler birbirinden en az belli bir uzaklıkta durur ve bir kare yalnızca sonlu sayıda böyle şekle yer verir. $20$ rakamlı bir sayı, $20$ simgeli bir kelimedir. Kişi onu rakam rakam okur ve iki böyle sayıyı yalnızca farklı oldukları rakamı okuyarak ayırt eder.
+1. Kişi elde değerini, $0$ ya da $1$, ve yöntemin neresinde olduğunu hatırlamalıdır: bir sütunu topluyor ya da bitirmiş. Sayıların uzunluğu ne olursa olsun birkaç durum yeter. Basamakların kendisi ve toplamın basamakları yazılır: yirmi basamak, bir zihin durumunun taşıyabileceğinden çok fazladır ve daha uzun sayılar daha da fazlasını isterdi.
+2. Bir kişinin kesin olarak ayırt edebildiği simgeler birbirinden en az belli bir uzaklıkta durur ve bir kare yalnızca sonlu sayıda böyle şekle yer verir. $20$ basamaklı bir sayı yazımı, $20$ simgeli bir kelimedir. Kişi onu basamak basamak okur ve iki böyle yazımı yalnızca farklı oldukları basamağı okuyarak ayırt eder.
 3. Kişi ilk simgeyi okur, zihin durumunda hatırlar ve kare kare kelimenin sonuna gider. Orada son simgeyi okur ve karşılaştırır. Kâğıt üzerindeki bir işaret, hangi simgelerin karşılaştırıldığını kaydedebilir. Bu, @sec:turm-examples kısmındaki Pal makinesinin planıdır.
 :::
 
@@ -67,19 +67,19 @@ Durumda okunan son simgeyi taşıyın. Satırlar $a \in \{ 0, 1 \}$ için $q_0, 
 :::
 
 ::: solution exr:turm-copy-count
-$w = a_0 \cdots a_{n - 1}$ olsun. İddia: $0 \le j < n$ için $j$. turdan önce $0, \dots, n - 1$ hücreleri $w$ tutar ve $n$ numaralı hücre boştur. $n + 1, \dots, n + j$ hücreleri $a_0 \cdots a_{j - 1}$ kopyasını tutar ve makine $j$ numaralı hücrede $q_0$ durumundadır. $j$. tur $a_j$'yi $1$ adımda işaretler, $n - j - 1$ hücreyi geçerek boşluk olan $n$ numaralı hücreye $1$ adımda gelir ve kopyanın $j$ hücresini geçer. $a_j$'yi $n + j + 1$ numaralı hücreye $1$ adımda yazar. Bu $n + 2$ adımdır. Geri dönüşte $b$, kopyanın $j$ eski hücresini geçer ve boşlukta $a$ olur, $j + 1$ adım. $a$, $w$'nin $n - j - 1$ hücresini geçer ve işareti $1$ adımda geri koyar. Bu $n + 1$ adımdır ve makine, iddianın $j + 1$ için istediği gibi, $j + 1$ numaralı hücrede $q_0$ durumundadır. Bir tur $2n + 3$ adıma mal olur.
+$w = a_0 \cdots a_{n - 1}$ olsun. İddia: $0 \le j < n$ için $j$. turdan önce $0, \dots, n - 1$ hücreleri $w$ tutar ve $n$ numaralı hücre boştur. $n + 1, \dots, n + j$ hücreleri $a_0 \cdots a_{j - 1}$ kopyasını tutar ve makine $j$ numaralı hücrede $q_0$ durumundadır. $j$. tur $a_j$'yi $1$ adımda işaretler, $n - j - 1$ hücreyi geçerek $n$ numaralı hücreye varır, boşluğu $1$ adımda, ardından kopyanın $j$ hücresini geçer. $a_j$'yi $n + j + 1$ numaralı hücreye $1$ adımda yazar. Bu $n + 2$ adımdır. Geri dönüşte $b$, kopyanın $j$ eski hücresini geçer ve boşlukta $a$ olur, $j + 1$ adım. $a$, $w$'nin $n - j - 1$ hücresini geçer ve işareti $1$ adımda geri koyar. Bu $n + 1$ adımdır ve makine, iddianın $j + 1$ için istediği gibi, $j + 1$ numaralı hücrede $q_0$ durumundadır. Bir tur $2n + 3$ adıma mal olur.
 
 $n - 1$. turdan sonra makine boşlukta $q_0$ durumundadır. $e$ olur, $1$ adım, $w$'nin $n$ hücresi üzerinden sola yürür ve $-1$ numaralı hücrede dönerek $0$ numaralı hücrede $h$ durumuna gelir, $n + 1$ adım. Toplam $n(2n + 3) + n + 2 = 2n^2 + 4n + 2 = 2(n + 1)^2$ olur.
 :::
 
 ::: solution exr:turm-unary-binary
-1. Girdinin soluna, arada bir boşlukla, sayaç olarak $0$ yazın. Sonra tekrarlayın: girdinin son $1$'ine kadar sağa yürüyüp onu silin, sayaca kadar sola yürüyüp ona Succ uygulayın ve onun ilk simgesinde bitirin. Sağa yürüyüş artık $1$ bulamadığında boşluğu silin ve sayaçta durun. $j$ turdan sonra sayaç $j$'nin sayısını tutar, yani sonunda $x$'inkini tutar. Bir tur $O(x + \log x)$ adıma mal olur, bu yüzden makine $O(x^2)$ adım sürer.
-2. Tekrarlayın: sayı $0$ ise onu silin ve sağındaki $1$ bloğunda durun. Değilse ondan $1$ çıkarın ve sağındaki birli bloğa bir $1$ ekleyin. Çıkarma, $0$ ile $1$'in rolleri değiştirilmiş Succ'tır. Baştaki sıfır ortaya çıkınca silinir. $x$ turdan sonra sayı $0$'dır ve blok $1^x$'tir.
+1. Girdinin soluna, arada bir boşlukla, sayaç olarak $0$ yazın. Sonra tekrarlayın: girdinin son $1$'ine kadar sağa yürüyüp onu silin, sayaca kadar sola yürüyüp ona Succ uygulayın ve onun ilk simgesinde bitirin. Sağa yürüyüş artık $1$ bulamadığında boşluğu silin ve sayaçta durun. $j$ turdan sonra sayaç $j$'nin yazılışını tutar, yani sonunda $x$'inkini tutar. Bir tur $O(x + \log x)$ adıma mal olur, bu yüzden makine $O(x^2)$ adım sürer.
+2. Tekrarlayın: sayı $0$ ise onu silin ve sağındaki $1$ bloğunda durun. Değilse ondan $1$ çıkarın ve sağındaki birli bloğa bir $1$ ekleyin. Çıkarma, $0$ ile $1$'in rolleri birbiriyle değiştirilmiş Succ'tır. Baştaki sıfır ortaya çıkınca silinir. $x$ turdan sonra sayı $0$'dır ve blok $1^x$'tir.
 3. $M$, $f$'yi birli gösterimde hesaplıyorsa, ikiliyi birliye çeviren, $M$'yi çalıştıran ve geri çeviren makine, üç makineyi art arda çalıştırarak $f$'yi ikili gösterimde hesaplar. @def:turm-computable tanımındaki çıktı koşulu, yani diğer her hücrenin boş olması, her makinenin öncekinin bıraktığı yerden başlamasını sağlar. Diğer yön, çevirilerin sırası değiştirilerek aynıdır.
 :::
 
 ::: solution exr:turm-anbn
-$q_0$ durumunda bir $a$ silinir ve makine $r$ durumunda sona kadar sağa yürür, $t$ durumuna döner ve orada bir $b$ siler. Sonra $k$, solda kalan ilk simgeye geri yürür ve $q_0$'a gider. $q_0$ durumunda bir boşluk, her simgenin eşleştiği anlamına gelir, bu yüzden makine $1$ yazar. $q_0$ durumunda bir $b$ ya da $t$ durumunda bir $a$ veya boşluk uyumsuzluk demektir: makine kalanı siler ve $0$ yazar. Bu, paketteki AnBn tablosudur. Her tur baştan $a$'yı ve sondan $b$'yi kaldırır ve ancak ve ancak $u$ kümedeyse $w = a\,u\,b$ kümededir. Bu, uzunluk üzerinden tümevarımla doğruluğu verir. $a^m b^m$ girdisinde bir tur $1 + (2m - 1) + 1 + 1 + (2m - 2) + 1 = 4m + 1$ adıma mal olur ve son $2$ adım sürer. Yani $a^n b^n$ üzerindeki çalışma $\sum_{m = 1}^{n} (4m + 1) + 2 = 2n^2 + 3n + 2$ adım sürer, yani $n^2$ mertebesindedir.
+$q_0$ durumunda bir $a$ silinir ve makine $r$ durumunda sona kadar sağa yürür, $t$ durumuna geçer ve orada bir $b$ siler. Sonra $k$, silinmeden kalan ilk simgeye geri yürür ve $q_0$'a gider. $q_0$ durumunda bir boşluk, her simgenin eşleştiği anlamına gelir, bu yüzden makine $1$ yazar. $q_0$ durumunda bir $b$ ya da $t$ durumunda bir $a$ veya boşluk uyumsuzluk demektir: makine kalanı siler ve $0$ yazar. Bu, paketteki AnBn tablosudur. Her tur baştan $a$'yı ve sondan $b$'yi kaldırır ve ancak ve ancak $u$ kümedeyse $w = a\,u\,b$ kümededir. Bu, uzunluk üzerinden tümevarımla doğruluğu verir. $a^m b^m$ girdisinde bir tur $1 + (2m - 1) + 1 + 1 + (2m - 2) + 1 = 4m + 1$ adıma mal olur ve son $2$ adım sürer. Yani $a^n b^n$ üzerindeki çalışma $\sum_{m = 1}^{n} (4m + 1) + 2 = 2n^2 + 3n + 2$ adım sürer, yani $n^2$ mertebesindedir.
 :::
 
 ::: solution exr:turm-bounded-space
@@ -132,13 +132,13 @@ Böylece makine yalnızca $\sqcup$ ve $1$ kullanır ve @eq:turm-registers yerine
 :::
 
 ::: solution exr:turm-compute
-1. `TestStatedCounts` testi, Succ'ın $2n + 2$ ve $2n + 3$ sayılarını, Copy'nin $2(n + 1)^2$ sayısını ve Pal'in $\frac{(n + 1)(n + 2)}{2} + 1$ sınırını $\{ 0, 1 \}$ üzerindeki uzunluğu en çok $10$ olan tüm kelimelerde kontrol eder. Pal'in palindromlarda sınıra uyduğunu ve $x, y \le 10$ için Add'in sayılarını kontrol eder.
+1. `TestStatedCounts` testi, Succ'ın $2n + 2$ ve $2n + 3$ sayılarını, Copy'nin $2(n + 1)^2$ sayısını ve Pal'in $\frac{(n + 1)(n + 2)}{2} + 1$ sınırını $\{ 0, 1 \}$ üzerindeki uzunluğu en çok $10$ olan tüm kelimelerde kontrol eder. Pal'in palindromlarda sınıra tam olarak ulaştığını ve $x, y \le 10$ için Add'in sayılarını kontrol eder.
 2. `TestSearch3` testi, $n = 1, 2, 3$ için $\Sigma \ge 1, 4, 6$ ve $S \ge 1, 6, 21$ bulur. $64$, $20\,736$ ve $16\,777\,216$ makineden $50$ adımda duranlar sırasıyla $32$, $9784$ ve $7\,571\,840$'tır. $n = 3$ için birkaç saniye sürer.
 3. `FromRegm(Mult, 2)` makinesinin $78$ durumu vardır. $2, 3$ girdisinde $1277$ adım sonra durur, Mult için bu $49$'dur. $3, 4$ girdisinde $3496$ adım sonra durur, Mult için $94$. Her komut, yazmaçlarla büyüyen şerit üzerinde bir yürüyüşe mal olur.
 :::
 
 ::: solution exr:turm-lean
-`Turing.Tape Γ`, kafanın altındaki `head` simgesine ve ondan dışarı doğru giden, `Turing.ListBlank Γ` türünde `left` ve `right` adlı iki listeye sahip bir yapıdır. Her biri bir liste ve ardından sonsuza dek boşluklardır. Boşluk, `Γ` içindeki varsayılan elemandır, `[Inhabited Γ]` hipotezinin nedeni budur. Yani bir Mathlib şeridi, $u\,q\,v$ kelimeleri gibi, bir kaydırma farkıyla bizim şeridimizdir: kafa her zaman orijindedir ve bir hareket listeleri kaydırır. `Turing.Tape.move_left_right`, sola ve sonra sağa bir hareketin şeridi geri verdiğini, simp lemması olan `Turing.Tape.move_right_left` ise karşıtını söyler.
+`Turing.Tape Γ`, kafanın altındaki `head` simgesine ve ondan dışarı doğru giden, `Turing.ListBlank Γ` türünde `left` ve `right` adlı iki listeye sahip bir yapıdır. Her biri bir liste ve ardından sonsuza dek boşluklardır. Boşluk, `Γ` içindeki varsayılan elemandır, `[Inhabited Γ]` hipotezinin nedeni budur. Yani bir Mathlib şeridi, $u\,q\,v$ kelimeleri gibi, bir kaydırma farkıyla bizim şeridimizdir: kafa her zaman orijindedir ve bir hareket listeleri kaydırır. `Turing.Tape.move_left_right`, sola ve sonra sağa bir hareketin şeridi geri verdiğini, simp lemması olan `Turing.Tape.move_right_left` ise sağa ve sonra sola bir hareket için aynısını söyler.
 
 ```lean
 import Mathlib

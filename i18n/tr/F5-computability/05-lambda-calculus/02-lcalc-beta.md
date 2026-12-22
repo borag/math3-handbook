@@ -14,10 +14,10 @@ $(\lambda x.\, M) N$ biçimindeki terime **redeks** (redex) denir ve onun sonucu
 
 Redeks $P$ içinde her yerde olabilir, bir $\lambda$'nın altında bile. Böylece $(\lambda x.\, x x) a \to_\beta a a$ olur ve $(\lambda x y.\, x) a b \to_\beta (\lambda y.\, a) b \to_\beta a$ $2$ adımda gerçekleşir.
 
-Birkaç redeksi olan bir terimin birkaç indirgenmişi vardır. @fig:lcalc-reduction-graph, $(\lambda x.\, x x)((\lambda y.\, y) z)$ teriminin indirgendiği bütün terimleri çiziyor. Önce dıştaki redeksi sonuçlandırmak içtekini kopyalar ve bu kopyanın sonra iki kez sonuçlandırılması gerekir.
+Birkaç redeksi olan bir terimin birkaç indirgenmişi vardır. @fig:lcalc-reduction-graph, $(\lambda x.\, x x)((\lambda y.\, y) z)$ teriminin indirgendiği bütün terimleri çiziyor. Önce dıştaki redeksi indirgemek içtekini kopyalar, bu yüzden içteki redeksin sonra iki kez indirgenmesi gerekir.
 
 ::: figure fig:lcalc-reduction-graph {fig=f5-lcalc-reduction-graph width=1.0}
-Solda: $(\lambda x.\, x x)((\lambda y.\, y) z)$ teriminin $6$ terimli ve $7$ adımlı indirgeme grafiği. Normal sıra, yani soldaki yol, $z z$'ye $3$ adımda varır; uygulamalı sıra $2$ adımda varır. Sağda: $\Omega = (\lambda x.\, x x)(\lambda x.\, x x)$ yalnızca kendisine indirgenir. $(\lambda x.\, y)\, \Omega$ ise normal sırayla bir adımda $y$'ye ulaşır, uygulamalı sıra ise $\Omega$'yı sonsuza kadar indirger.
+Solda: $(\lambda x.\, x x)((\lambda y.\, y) z)$ teriminin $6$ terimli ve $7$ adımlı indirgeme çizgesi. Normal sıra, yani soldaki yol, $z z$'ye $3$ adımda varır; uygulamalı sıra $2$ adımda varır. Sağda: $\Omega = (\lambda x.\, x x)(\lambda x.\, x x)$ yalnızca kendisine indirgenir. $(\lambda x.\, y)\, \Omega$ ise normal sırayla bir adımda $y$'ye ulaşır, uygulamalı sıra ise $\Omega$'yı sonsuza kadar indirger.
 :::
 
 ## Normal biçimler
@@ -26,16 +26,16 @@ Solda: $(\lambda x.\, x x)((\lambda y.\, y) z)$ teriminin $6$ terimli ve $7$ ad�
 Hiç redeks içermeyen bir terim **β-normal biçim**dedir (β-normal form). $M \twoheadrightarrow_\beta N$ ise ve $N$ β-normal biçimdeyse, $M$ teriminin $N$ normal biçimi vardır.
 :::
 
-Normal biçimdeki bir terim, $\lambda f x.\, f (f x)$ ya da $x (\lambda y.\, y)$ gibi, bitmiş bir sonuçtur. Her terimin normal biçimi yoktur. Şu terimin kendisinden başka indirgenmişi yoktur:
+Normal biçimdeki bir terim, $\lambda f x.\, f (f x)$ ya da $x (\lambda y.\, y)$ gibi, bitmiş bir sonuçtur. Normal biçimi olmayan terimler de vardır. Şu terimin kendisinden başka indirgenmişi yoktur:
 $$ \Omega = (\lambda x.\, x x)(\lambda x.\, x x) $$ {#eq:lcalc-omega}
 Bu yüzden indirgemesi, bitmeyen bir döngü gibi sonsuza kadar sürer. Normal biçimi olan bir terimin yine de sonsuz bir indirgemesi olabilir: $(\lambda x.\, y)\, \Omega$ bir adımda $y$'yi verir, ya da tekrar tekrar kendisini verir.
 
 ## Stratejiler
 
-Bir strateji, hangi redeksin sonuçlandırılacağını seçer. İki strateji standarttır.
+Bir strateji, hangi redeksin indirgeneceğini seçer. İki strateji standarttır.
 
-- *Normal sıra*, en soldaki en dış redeksi sonuçlandırır. Bu, en solda başlayan redekstir: önce fonksiyonlar, sonra argümanlar.
-- *Uygulamalı sıra*, başka redeks içermeyen redeksler arasında en soldakini sonuçlandırır: önce argümanlar, sonra fonksiyonlar.
+- *Normal sıra*, en soldaki en dıştaki redeksi indirger. Bu, en solda başlayan redekstir: önce fonksiyonlar, sonra argümanlar.
+- *Uygulamalı sıra*, başka redeks içermeyen redeksler arasında en soldakini indirger: önce argümanlar, sonra fonksiyonlar.
 
 @fig:lcalc-reduction-graph ikisini karşılaştırıyor. Normal sıra bazı terimlerde daha yavaştır ama normal biçim varsa onu her zaman bulur (@thm:lcalc-standardization).
 

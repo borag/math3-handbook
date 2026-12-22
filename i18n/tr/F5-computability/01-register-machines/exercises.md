@@ -43,7 +43,7 @@ $x$ girdisi üzerinde ancak ve ancak $x$ çiftse duran bir program yazın. Sonra
 ::: exercise exr:rgm-bounded {level=2}
 $P$ bir program, $x$ bir girdi olsun.
 
-1. $P$'nin $x$ üzerindeki çalışması boyunca her yazmacın en çok $B$ kaldığını varsayın. Çalışmanın en çok $n(B + 1)^{m + 1}$ adım içinde ya durduğunu ya da bir konfigürasyonu tekrarladığını gösterin. Burada $n$ komut sayısıdır ve $R_0, \dots, R_m$ çalışmanın kullandığı yazmaçlardır.
+1. $P$'nin $x$ üzerindeki çalışması boyunca her yazmaçtaki sayının en çok $B$ olduğunu varsayın. Çalışmanın en çok $n(B + 1)^{m + 1}$ adım içinde ya durduğunu ya da bir konfigürasyonu tekrarladığını gösterin. Burada $n$ komut sayısıdır ve $R_0, \dots, R_m$ çalışmanın kullandığı yazmaçlardır.
 2. $\mathrm{inc}$ komutu olmayan bir programın her girdi üzerinde ya durduğunu ya da bir konfigürasyonu tekrarladığını çıkarın.
 3. Çalışmasının ne durduğu ne de bir konfigürasyonu tekrarladığı bir program ve bir girdi verin.
 :::

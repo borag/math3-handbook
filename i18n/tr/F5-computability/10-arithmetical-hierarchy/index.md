@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-F2'den: sınırlı formüller (@def:pa-delta-zero), prenex biçim (@thm:fol-prenex), tanımlanabilir kümeler (@def:dfn-definable) ve Tarski teoremi (@thm:inc-tarski). Bölüm 1 ile 6 arasından: eşleme (@alg:rgm-pair), Kleene $T$ yüklemi (@def:murec-t-predicate) ve s-m-n teoremi (@thm:halt-smn). Bölüm 7 ile 9 arasından: indirgemeler (@def:rice-many-one), h.s. kümeler (@thm:cenum-equivalent-forms) ve $\Sigma_1$ kümeleri (@thm:ginc-ce-sigma-one).
+F2'den: sınırlı formüller (@def:pa-delta-zero), prenex biçim (@thm:fol-prenex), tanımlanabilir kümeler (@def:dfn-definable) ve Tarski teoremi (@thm:inc-tarski). Bölüm 1-6'dan: eşleme (@alg:rgm-pair), Kleene $T$ yüklemi (@def:murec-t-predicate) ve s-m-n teoremi (@thm:halt-smn). Bölüm 7-9'dan: indirgemeler (@def:rice-many-one), h.s. kümeler (@thm:cenum-equivalent-forms) ve $\Sigma_1$ kümeleri (@thm:ginc-ce-sigma-one).

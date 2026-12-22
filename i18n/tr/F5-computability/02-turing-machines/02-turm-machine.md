@@ -43,7 +43,7 @@ Bir yazmaç programının çalışması gibi, bir çalışma da makine ve girdi 
 ::: algorithm alg:turm-run (Bir Turing makinesini çalıştırmak)
 1. girdi: bir $M$ makinesi, bir $w$ kelimesi ve adım sayısı için bir $N$ sınırı
 2. $c \leftarrow (q_0, \tau_w, 0)$, $t \leftarrow 0$
-3. $c$ bir durma konfigürasyonu olmadığı sürece: $t = N$ ise durun ve çalışmanın $N$ adım sonra durmadığını bildirin; aksi hâlde $c$ üzerinde bir adım atın ve $t \leftarrow t + 1$ yapın
+3. $c$ bir durma konfigürasyonu olmadığı sürece: $t = N$ ise durun ve çalışmanın $N$ adım sonra henüz durmadığını bildirin; aksi hâlde $c$ üzerinde bir adım atın ve $t \leftarrow t + 1$ yapın
 4. $t$ ve $c$'yi döndürün
 :::
 

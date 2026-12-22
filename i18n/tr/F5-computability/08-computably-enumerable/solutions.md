@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:cenum-sets
 1. Evet. Karar verilebilirdir: $e$'yi çözün ve $0$ değerli bir bileşen arayın.
 2. $P_{\pi_1(z)}$ programı $\pi_1(z)$ girdisinde $\pi_2(z)$ adım içinde duruyorsa $f(z) = \pi_1(z)$, aksi durumda $f(z) = 0$ olur. Boş program $P_0$ hemen durur, bu yüzden $0 \in K$.
-3. $f$ tam olmalıdır, bu yüzden tanıklı bir çift olmayan bir $z$ için de $A$ içinde bir değer almalıdır.
+3. $f$ tam olmalıdır, bu yüzden tanıklı bir ikili olmayan bir $z$ için de $A$ içinde bir değer almalıdır.
 :::
 
 ::: answer chk:cenum-complement
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:cenum-rice-shapiro
 1. Tanım kümesi $5$'i içeren sonlu fonksiyonlar, örneğin $\{ (5, 0) \}$.
 2. Sabit $0$ fonksiyonu tamdır ve onun altındaki hiçbir sonlu fonksiyon sabit $0$ değildir.
-3. Hayır. Tümleyeni $\{ e : W_e \text{ sonsuzdur} \}$ birim fonksiyonunu içerir, onun sonlu parçalarının tanım kümeleri ise sonludur.
+3. Hayır. Tümleyeni $\{ e : W_e \text{ sonsuzdur} \}$ birim fonksiyonu içerir, onun sonlu parçalarının tanım kümeleri ise sonludur.
 :::
 
 ::: answer chk:cenum-recursion
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cenum-inseparable
-1. İkisi için de evet: $\varphi_e(e)$'nin tek bir değeri vardır ve $A$ h.s. olduğu için küme de h.s.'dir.
+1. İkisi için de evet: $\varphi_e(e)$'nin tek bir değeri vardır ve bu küme de $A$ gibi h.s.'dir.
 2. Çift sayılar.
 3. @sec:rice-programs içindeki $g$ ile, $e \in K$ ise $\varphi_{g(e)}$ sabit $0$ fonksiyonudur, değilse boştur. Böylece $g(e) \in A \cup B \iff e \in K$.
 :::
@@ -85,7 +85,7 @@ $f = \varphi_e$ ise grafiği, @exr:murec-graph gereğince, biçim 4 olan $\{ (x,
 :::
 
 ::: solution exr:cenum-cofinite
-Özdeşlik fonksiyonu sınıftadır ve hiçbir sonlu fonksiyon sınıfta değildir, çünkü sonlu bir tanım kümesinin tümleyeni sonsuzdur. @thm:cenum-rice-shapiro gereğince indis kümesi h.s. değildir. Tümleyeninin sınıfı boş fonksiyonu içerir ama birim fonksiyonunu içermez, bu yüzden o da h.s. değildir.
+Birim fonksiyon sınıftadır ve hiçbir sonlu fonksiyon sınıfta değildir, çünkü sonlu bir tanım kümesinin tümleyeni sonsuzdur. @thm:cenum-rice-shapiro gereğince indis kümesi h.s. değildir. Tümleyeninin sınıfı boş fonksiyonu içerir ama birim fonksiyonu içermez, bu yüzden o da h.s. değildir.
 :::
 
 ::: solution exr:cenum-self-domain

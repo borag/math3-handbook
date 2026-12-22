@@ -49,7 +49,7 @@ $f \colon \mathbb{N} \to \mathbb{N}$ tam özyinelemeli ve kesin olarak artan ols
 2. Kesin artan bir $f$, $x$ üzerinde tümevarımla $f(x) \ge x$ sağlar. Yani $x = y$ için $f(x) \ge y$ olur ve $g(y) = \mu x \, [\, f(x) \ge y \,]$ araması bir $x \le y$ değerinde durur. O zaman $y$, ancak ve ancak $f(g(y)) = y$ ise $f$'nin görüntü kümesindedir, çünkü $x < g(y)$ için $f(x) < y$ ve $x > g(y)$ için $f(x) > f(g(y))$ olur. Arama $y$ ile sınırlıdır. İlkel özyinelemeli bir $f$ için bu arama @def:prec-bounded-minimization içindeki sınırlı minimizasyondur ve test ilkel özyinelemelidir.
 :::
 
-$f(x) = x^2$ için bu, karelerin üzerinde tam karekökü verir. @prop:prec-nth-prime içindeki $n$. asal olan $f(n) = p_n$ için ise asallar üzerinde tanımlı olan bir asalın indisini, yani $\mu n \, [\, p_n = y \,]$ değerini verir.
+$f(x) = x^2$ için bu, karelerin üzerinde tam karekökü verir. @prop:prec-nth-prime içindeki $n$. asal olan $f(n) = p_n$ için ise bir asalın indisini, yani asallar üzerinde tanımlı olan $\mu n \, [\, p_n = y \,]$ fonksiyonunu verir.
 
 Sıradaki örnek, henüz kimsenin elle hesaplayamadığı bir kısmi özyinelemeli fonksiyonu gösterir. Goldbach sanısı, $2n \ge 4$ olan her çift sayının iki asalın toplamı olduğunu söyler. Şunu tanımlayalım:
 $$ \gamma(x) = \mu n \, [\, n \ge 2 \text{ ve } 2n \text{ iki asalın toplamı değil} \,]. $$ {#eq:murec-goldbach}
@@ -57,7 +57,7 @@ Parantez içindeki yüklem ilkel özyinelemelidir ve niceleyicileri $2n$ ile sı
 
 ## Bütçeyle değerlendirme
 
-$\mu$ içeren bir terim, yalnızca @alg:prec-eval özyinelemesiyle değerlendirilemez, çünkü değerlendirme sonsuza kadar sürebilir. Paketin değerlendiricisi bir çağrı bütçesi taşır. Bütçe tükendiğinde “şimdilik tanımsız” der: değer tanımsız olabilir ya da daha büyük bir bütçe gerektirebilir ve hiçbir bütçe ikisini ayırt edemez.
+@alg:prec-eval özyinelemesi, $\mu$ içeren bir terimi tek başına değerlendiremez, çünkü değerlendirme sonsuza kadar sürebilir. Paketin değerlendiricisi bir çağrı bütçesi taşır. Bütçe tükendiğinde “şimdilik tanımsız” der: değer tanımsız olabilir ya da daha büyük bir bütçe gerektirebilir ve hiçbir bütçe ikisini ayırt edemez.
 
 ::: algorithm alg:murec-eval (Bir kısmi özyinelemeli terimi bütçeyle değerlendirin)
 Girdi: $k$ argümanlı bir $t$ terimi, $x \in \mathbb{N}^k$ ve bir $b$ bütçesi. Çıktı: $t(x)$ ya da “şimdilik tanımsız”.

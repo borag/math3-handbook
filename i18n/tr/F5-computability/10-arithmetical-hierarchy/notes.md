@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Kleene 1943'te yüklemleri, özyinelemeli bir yüklemin önündeki niceleyici önekine göre sınıflandırdı ve her düzeyin bir alttaki düzeyden daha büyük olduğunu ispatladı [@kleene1943]. Mostowski bunu bağımsız olarak buldu [@mostowski1947]. Turing kâhinli makineleri 1939'da tanıttı [@turing1939]. Post, dereceleri ve sıçramayı 1948'de tanımladı ve bunların Kleene'nin sınıflarıyla bağını ifade etti [@post1948]. Shoenfield, limit lemmasını bir kâhine göre 1959'da ispatladı [@shoenfield1959]. Putnam ve Gold, 1965'te fikrini sonlu sayıda değiştiren tahminleri deneme yanılma yüklemleri ve limitte özyineleme adlarıyla inceledi [@putnam1965; @gold1965]. Kleene'nin ordinal gösterimleri 1938 tarihlidir [@kleene1938]; 1955'te hiperaritmetik kümelerin $\Delta^1_1$ kümeleri olduğunu gösterdi [@kleene1955].
+Kleene 1943'te yüklemleri, özyinelemeli bir yüklemin önündeki niceleyici önekine göre sınıflandırdı ve her düzeyin bir alttaki düzeyden daha büyük olduğunu ispatladı [@kleene1943]. Mostowski bunu bağımsız olarak buldu [@mostowski1947]. Turing kâhinli makineleri 1939'da tanıttı [@turing1939]. Post, dereceleri ve sıçramayı 1948'de tanımladı ve bunların Kleene'nin sınıflarıyla bağını ifade etti [@post1948]. Shoenfield, limit lemmasını bir kâhine göre 1959'da ispatladı [@shoenfield1959]. Putnam ve Gold, 1965'te fikrini sonlu sayıda kez değiştiren tahminleri deneme yanılma yüklemleri ve limitte özyineleme adlarıyla inceledi [@putnam1965; @gold1965]. Kleene'nin ordinal gösterimleri 1938 tarihlidir [@kleene1938]; 1955'te hiperaritmetik kümelerin $\Delta^1_1$ kümeleri olduğunu gösterdi [@kleene1955].
 
 ## Buradan nereye
 

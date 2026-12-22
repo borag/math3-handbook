@@ -30,7 +30,7 @@ Birkaç örnek, operatörün kapsamını gösterir.
 - Tam sayı karekökü $\lfloor \sqrt{x} \rfloor$, $\mu y \, [\, (y + 1)^2 > x \,]$ ifadesidir; bu, @fig:murec-search içindeki üstteki aramadır. Fonksiyon tamdır ve ilkel özyinelemelidir de, çünkü arama $y \le x$ iken durur (@exr:murec-isqrt).
 - $\mu y \, [\, x + y = 3 \,]$, $x \le 3$ için $3 - x$'tir ve $x > 3$ için tanımsızdır.
 - $\mu y \, [\, x + 1 = 0 \,]$ her $x$ için tanımsızdır: tanım kümesi boş olan boş fonksiyondur.
-- $\mu y \, [\, 2y = x \,]$, çift $x$ için $x / 2$'dir ve tek $x$ için tanımsızdır. $y \mapsto 2y$ fonksiyonunun tersini alır ve @prop:murec-inverse aynı şeyi her kesin olarak artan fonksiyon için yapar.
+- $\mu y \, [\, 2y = x \,]$, $x$ çift sayı ise $x / 2$'dir, $x$ tek sayı ise tanımsızdır. $y \mapsto 2y$ fonksiyonunun tersini alır ve @prop:murec-inverse aynı şeyi her kesin olarak artan fonksiyon için yapar.
 
 $P$ özelliği karar verilebilir olduğunda ve her $x$ için $P(x, y)$ olan bir $y$ bulunduğunda arama her zaman durur ve $x \mapsto \mu y \, [\, P(x, y) \,]$ tamdır. O zaman aramanın önceden yazılmış bir sınıra ihtiyacı yoktur, yalnızca sona ereceğinin bir ispatına ihtiyacı vardır. Bölüm 3'teki Ackermann-Péter fonksiyonu bu türdendir: grafiği ilkel özyinelemeli bir yüklemdir (@exr:prec-ackermann-graph), dolayısıyla ilkel özyinelemeli $G(m, n, v)$ yüklemi için $A(m, n) = \mu v \, [\, G(m, n, v) \,]$ olur. Burada $G(m, n, v)$ “$A(m, n) = v$” demektir. Arama durur, çünkü $A$ tamdır. @thm:prec-ackermann-not-pr gereğince hiçbir ilkel özyinelemeli fonksiyon bu aramayı sınırlayamaz.
 

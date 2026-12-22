@@ -24,8 +24,8 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - λ-terimlerinde yakalanma olmadan yerine koymak ve onları normal ve uygulamalı sırayla indirgemek;
 - Church-Rosser teoremini paralel indirgemeyle ispatlamak ve normal biçimlerin tek olduğu sonucuna varmak;
-- Church sayıları, doğruluk değerleri ve çiftlerle hesap yapmak ve özyinelemeyi sabit noktalarla tanımlamak;
-- λ-tanımlanabilir fonksiyonların kısmi özyinelemeli fonksiyonlar olduğunu ispatlamak;
+- Church sayıları, doğruluk değerleri ve ikililerle hesap yapmak ve özyinelemeyi sabit noktalarla tanımlamak;
+- λ-tanımlanabilir fonksiyonlar ile kısmi özyinelemeli fonksiyonların aynı olduğunu ispatlamak;
 - λ-terimlerini $\mathsf{S}$ ve $\mathsf{K}$ kombinatörlerine çevirmek.
 
 ## Ön koşullar

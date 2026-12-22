@@ -34,7 +34,7 @@ Yalnızca bağlı değişkenlerinin adları farklı olan iki terime **α-denklik
 Solda $c_2 = \lambda f x.\, f (f x)$ teriminin, sağda $(\lambda x.\, x x)(\lambda y.\, y)$ teriminin ağacı. $@$ düğümü bir uygulamadır: fonksiyon solda, argüman sağdadır. Kesikli bir yay her bağlı bulunuşu kendi $\lambda$'sına bağlar. Bir yaprağın altındaki sayı, o yaprağın de Bruijn indisidir.
 :::
 
-@fig:lcalc-tree içindeki sayılar adları büsbütün bırakır. Her bağlı bulunuşu, bağlayıcısına çıkarken geçilen $\lambda$ düğümlerinin sayısıyla, yani *de Bruijn indisiyle* değiştirin. O zaman $\lambda x y.\, x$ ve $\lambda y z.\, y$ terimlerinin ikisi de $\lambda\, \lambda\, 1$ olur. İki terim ancak ve ancak indis ağaçları aynı ise α-denktir.
+@fig:lcalc-tree içindeki sayılar adları tamamen ortadan kaldırır. Her bağlı bulunuşu, bağlayıcısına çıkarken geçilen $\lambda$ düğümlerinin sayısıyla, yani *de Bruijn indisiyle* değiştirin. O zaman $\lambda x y.\, x$ ve $\lambda y z.\, y$ terimlerinin ikisi de $\lambda\, \lambda\, 1$ olur. İki terim ancak ve ancak indis ağaçları aynı ise α-denktir.
 
 ::: algorithm alg:lcalc-parse (Bir terimi okuyun)
 Girdi: `\x y. x (y z)` gibi bir dizgi (`\` işareti $\lambda$ yerine kullanılır) ve adlandırılmış terimlerin bir tablosu. Çıktı: terimin ağacı; bağlı değişkenler için de Bruijn indisleri kullanılır.

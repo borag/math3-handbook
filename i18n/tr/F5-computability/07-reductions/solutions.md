@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:rice-reductions
-1. Evet: çift $x$ için $f(x) = 0$, tek $x$ için $f(x) = 1$. Hayır: $0 \in \{ 0 \}$ için $f(0) \in \emptyset$ gerekirdi.
+1. Evet: çift sayı olan $x$ için $f(x) = 0$, tek sayı olan $x$ için $f(x) = 1$. Hayır: $0 \in \{ 0 \}$ için $f(0) \in \emptyset$ gerekirdi.
 2. Hayır. Çift sayılar sonsuzdur ve $\{ 0 \}$ kümesine indirgenir.
 3. Birebirdir, çünkü $\pi$, $\mathbb{N}^2$ kümesinden $\mathbb{N}$ kümesine birebir örten bir fonksiyondur.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:rice-church
 1. O olmadan sayı terimlerinin hepsi aynı değere sahip olabilirdi. Tek elemanı $0$ olan ve $S(0) = 0$ olan yapıda $S$ birebirdir.
 2. $\forall t \, \forall x \, \bigl( \mathsf{Q}_A(t, x) \wedge \mathsf{C}_{\sqcup}(t, x) \to \mathsf{Q}_B(S(t), S(x)) \wedge \mathsf{C}_1(S(t), x) \wedge F(t, x) \bigr)$.
-3. Her zaman değil. Boş şerit üzerindeki meşgul kunduz için $\mathbb{N}$ kümesini alın; $\mathsf{Q}_A$ yalnızca $(0, 0)$ noktasında, $\mathsf{Q}_B$ yalnızca $(1, 1)$ noktasında doğru olsun, diğer her $\mathsf{Q}_q$ boş olsun ve $\mathsf{C}_a$ yalnızca $\iota$ ile $\mathsf{C}_1(1, 0)$ gerektirdiği yerlerde doğru olsun. O zaman $F$ olmadan $\alpha$, $\iota$ ve $\rho$ sağlanır, $\eta$ sağlanmaz. Evet: durmayan bir çalışmanın istenen yapısı geri kalanı yine sağlar, $\eta$'yı sağlamaz.
+3. Her zaman değil. Boş şerit üzerindeki meşgul kunduz için $\mathbb{N}$ kümesini alın; $\mathsf{Q}_A$ yalnızca $(0, 0)$ noktasında, $\mathsf{Q}_B$ yalnızca $(1, 1)$ noktasında doğru olsun, diğer her $\mathsf{Q}_q$ boş olsun ve $\mathsf{C}_a$ yalnızca $\iota$ ile $\mathsf{C}_1(1, 0)$ gerektirdiği yerlerde doğru olsun. O zaman $F$ olmadan $\alpha$, $\iota$ ve $\rho$ sağlanır, $\eta$ sağlanmaz. Evet: durmayan bir çalışmanın amaçlanan yapısı geri kalanı yine sağlar, $\eta$'yı sağlamaz.
 :::
 
 ::: answer chk:rice-mathematics
@@ -120,5 +120,5 @@ theorem out_zero_not_computable :
     simp [Code.eval] at this
 ```
 
-Kodlar kümesi bir indis kümesidir, bu yüzden `rice₂` onun boş ya da her şey olduğunu söyler. `Code.zero` değeri $0$ döndürür ve kümededir; `Code.succ` ise $1$ döndürür ve kümede değildir.
+Kodlar kümesi bir indis kümesidir, bu yüzden `rice₂` onun boş ya da her şey olduğunu söyler. `Code.zero`, $0$ döndürür ve kümededir; `Code.succ` ise $1$ döndürür ve kümede değildir.
 :::

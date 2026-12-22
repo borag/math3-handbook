@@ -23,7 +23,7 @@ $n \ge 0$ ve $B \subseteq \mathbb{N}$ olsun. Şunlar denktir:
 
 ($2 \Rightarrow 1$) $B = W^C_e$ olsun ve $C$, $\Pi_n$ kümesi olsun. Kullanım ilkesi gereğince (@prop:ahier-use) şu denklik geçerlidir:
 $$ x \in B \iff \exists t \, \exists \sigma \, \big( D(x, t, \sigma) \wedge \forall i < |\sigma| \, ((\sigma(i) = 1 \wedge i \in C) \vee (\sigma(i) = 0 \wedge i \notin C)) \big), $$
-Burada $\sigma$ sonlu dizgiler üzerinde dolaşır ve $D(x, t, \sigma)$, $e$ programının $x$ üzerindeki ve cevapları $\sigma$ ile verilen çalışmasının $t$ adım içinde durduğunu ve yalnızca $|\sigma|$ sayısının altındaki sayıları sorduğunu söyler. @prop:ahier-use gereğince $D$ karar verilebilirdir. Soldan sağa doğru, $t$ olarak çalışmanın uzunluğunu alın ve $\sigma$'yı @prop:ahier-use içindeki gibi alın. Sağdan sola doğru, ikinci çarpan $\sigma \subseteq C$ olduğunu söyler, dolayısıyla $D$ çalışmayı $C$ kâhiniyle kontrol eder. Şimdi $i \in C$ ve $i \notin C$ ifadeleri $\Sigma_{n + 1}$ bağıntılarıdır. @thm:ahier-closure gereğince $B$ de öyledir.
+Burada $\sigma$ sonlu dizgiler üzerinde dolaşır ve $D(x, t, \sigma)$, $e$ programının $x$ üzerindeki ve cevapları $\sigma$ ile verilen çalışmasının $t$ adım içinde durduğunu ve yalnızca $|\sigma|$ sayısının altındaki sayıları sorduğunu söyler. @prop:ahier-use gereğince $D$ karar verilebilirdir. Soldan sağa doğru, $t$ olarak çalışmanın uzunluğunu alın ve $\sigma$'yı @prop:ahier-use içindeki gibi alın. Sağdan sola doğru, ikinci bileşen $\sigma \subseteq C$ olduğunu söyler, dolayısıyla $D$ çalışmayı $C$ kâhiniyle kontrol eder. Şimdi $i \in C$ ve $i \notin C$ ifadeleri $\Sigma_{n + 1}$ bağıntılarıdır. @thm:ahier-closure gereğince $B$ de öyledir.
 :::
 
 ::: theorem thm:ahier-post (Post teoremi)

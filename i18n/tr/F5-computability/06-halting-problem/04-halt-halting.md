@@ -9,7 +9,7 @@ reviewed_by: ""
 Evrensel program $P_e$ programını $x$ girdisi üzerinde çalıştırır ve bekler. Çalışma durursa, bunu sonlu sayıda adımdan sonra öğrenir. Çalışma sonsuza kadar sürerse, beklemek hiçbir şey söylemez. **Durma problemi** (halting problem) daha fazlasını ister: $e$ ve $x$ verildiğinde her zaman cevap veren bir algoritma. $P_e$ programı $x$ üzerinde duruyorsa “evet”, durmuyorsa “hayır” demelidir. Bu kısımda böyle bir algoritmanın olmadığını ispatlayacağız.
 
 ::: definition def:halt-halting-set (Durma kümeleri)
-$K = \{ e \in \mathbb{N} : \varphi_e(e) \downarrow \}$ kümesine **durma kümesi** (halting set) denir. Bu, kendi numarası üzerinde duran programların kümesidir. Çiftler için durma kümesi şudur:
+$K = \{ e \in \mathbb{N} : \varphi_e(e) \downarrow \}$ kümesine **durma kümesi** (halting set) denir. Bu, kendi numarası üzerinde duran programların kümesidir. İkililer için durma kümesi şudur:
 $$ K_0 = \{ \pi(e, x) : \varphi_e(x) \downarrow \}. $$
 :::
 
@@ -20,7 +20,7 @@ $K$ kümesine karar verilemez.
 :::
 
 ::: proof
-$K$ kümesine karar verilebildiğini varsayalım. O zaman karakteristik fonksiyonu $\chi_K$ hesaplanabilirdir (@def:rgm-decidable). $D$, $e$ girdisi üzerinde $\chi_K(e)$ değerini hesaplayan ve sonra şunu yapan program olsun:
+$K$ kümesine karar verilebildiğini varsayalım. O zaman gösterge fonksiyonu $\chi_K$ hesaplanabilirdir (@def:rgm-decidable). $D$, $e$ girdisi üzerinde $\chi_K(e)$ değerini hesaplayan ve sonra şunu yapan program olsun:
 - $\chi_K(e) = 1$ ise, hiç durmayan Loop programını çalıştırır;
 - $\chi_K(e) = 0$ ise, $0$ çıktısıyla durur.
 
@@ -33,8 +33,8 @@ $D$ bir programdır, dolayısıyla bir $d$ için $D = P_d$ olur. $P_d$, $e$ üze
 İspattaki $D$ programı. Varsayılan karar vericiye $P_e$ programının $e$ üzerinde durup durmadığını sorar ve tersini yapar: “evet” cevabında döngüye girer, “hayır” cevabında durur. Kendi numarası $d$ verildiğinde, karar vericinin her iki cevabı da yanlıştır.
 :::
 
-::: proposition prop:halt-pairs (Çiftler için durma problemi)
-$K_0$ kümesine karar verilemez. Yani her $e$ ve $x$ için $P_e$ programının $x$ üzerinde durup durmadığına karar veren hiçbir program yoktur.
+::: proposition prop:halt-pairs (İkililer için durma problemi)
+$K_0$ kümesine karar verilemez. Yani $P_e$ programının $x$ üzerinde durup durmadığına bütün $e$ ve $x$ değerleri için karar veren bir program yoktur.
 :::
 
 ::: proof
@@ -43,9 +43,9 @@ Ancak ve ancak $\pi(e, e) \in K_0$ ise $e \in K$ olur. $\chi_{K_0}$ hesaplanabil
 
 Bu, cildin ilk indirgemesidir: hesaplanabilir bir dönüşüm, $K$ hakkındaki bir soruyu $K_0$ hakkındaki bir soruya çevirir. Bölüm 7 bunu indirgemeler teorisine dönüştürür.
 
-@thm:turm-equivalence ve Church-Turing tezi gereğince, bir Turing makinesinin verilen bir şerit üzerinde durup durmadığına karar veren hiçbir algoritma yoktur. Sabit bir $e$ için $W_e$ kümesine karar verilebilir olabilir. Örneğin $P_e$ programında geriye atlama yoksa böyledir. Teorem, her $e$ için çalışan tek bir yöntemi dışarıda bırakır, oysa her bir çalışma ya durur ya durmaz.
+@thm:turm-equivalence ve Church-Turing tezi gereğince, bir Turing makinesinin verilen bir şerit üzerinde durup durmadığına karar veren hiçbir algoritma yoktur. Sabit bir $e$ için $W_e$ kümesi pekâlâ karar verilebilir olabilir. Örneğin $P_e$ programında geriye atlama yoksa böyledir. Teorem, bütün $e$ değerleri için çalışan bir yöntemi dışarıda bırakır, oysa her bir çalışma ya durur ya durmaz.
 
-Mathlib, kodlar ve sabit $n$ girdisi için bu biçimi ispatlar: `ComputablePred.halting_problem n`, “$c$ kodu $n$ üzerinde durur” yükleminin hesaplanabilir olmadığını söyler.
+Mathlib, kodlar ve sabit $n$ girdisi için olan biçimi ispatlar: `ComputablePred.halting_problem n`, “$c$ kodu $n$ üzerinde durur” yükleminin hesaplanabilir olmadığını söyler.
 
 ::: check chk:halt-halting
 1. $0 \in K$ mıdır? $22 \in K$ midir? $\pi(56, 0) \in K_0$ mıdır?

@@ -58,7 +58,7 @@ Aynı fikir, $x \ge y$ olduğunda $x - y$, aksi hâlde $0$ olan $x \mathbin{\dot
 
 ## Kalanlı bölme
 
-$x \in \mathbb{N}$ ve $y \ge 1$ için kalanlı bölme, $x = qy + s$ ve $s < y$ koşulunu sağlayan tek $q, s \in \mathbb{N}$ sayılarını verir. Div programı $x$'in birimlerini $y$'lik turlarla sayar. Her turda $R_2$'nin birimlerini birer birer $R_3$'e taşır ve her biri için $R_1$'den bir birim alır. $R_2$ bittiğinde bir tur tamamlanmıştır: $R_0$'a $1$ ekler ve $R_3$'ü yeniden $R_2$'ye taşır. $R_1$ önce biterse, $R_3$ son, tamamlanmamış turun birimlerini tutar ve bunlar kalandır.
+$x \in \mathbb{N}$ ve $y \ge 1$ için kalanlı bölme, $x = qy + s$ ve $s < y$ koşulunu sağlayan $q, s \in \mathbb{N}$ sayılarını verir; böyle yalnızca bir ikili vardır. Div programı $x$'in birimlerini $y$'lik turlarla sayar. Her turda $R_2$'nin birimlerini birer birer $R_3$'e taşır ve her biri için $R_1$'den bir birim alır. $R_2$ bittiğinde bir tur tamamlanmıştır: $R_0$'a $1$ ekler ve $R_3$'ü yeniden $R_2$'ye taşır. $R_1$ önce biterse, $R_3$ son, tamamlanmamış turun birimlerini tutar ve bunlar kalandır.
 
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(2, 5) & \quad & 6 & \mathrm{dec}(3, 1) \\ 2 & \mathrm{dec}(1, 9) & & 7 & \mathrm{inc}(2) \\ 3 & \mathrm{inc}(3) & & 8 & \mathrm{dec}(4, 6) \\ 4 & \mathrm{dec}(4, 1) & & 9 & \mathrm{halt} \\ 5 & \mathrm{inc}(0) & & & \end{array} $$ {#eq:rgm-div}
 

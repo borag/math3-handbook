@@ -10,7 +10,7 @@ Bir derleyici, bir programın her girdi için durup durmadığını ya da iki pr
 
 $P_c$, $(e, y)$ girdisinde $\Phi(e, e)$ hesabını çalıştıran ve sonra $0$ çıktısını veren iki girdili program olsun. $g(e) = s^1_1(c, e)$ olsun. O zaman $P_{g(e)}$ programı $y$ girdisinde $P_e$ programını $e$ üzerinde çalıştırır, döndürdüğü değeri yok sayar ve $0$ çıktısını verir. Yani her $y$ için şu geçerlidir:
 $$ \varphi_{g(e)}(y) \simeq \begin{cases} 0 & \text{eğer } e \in K, \\ \text{tanımsız} & \text{eğer } e \notin K, \end{cases} $$ {#eq:rice-g}
-$g$ fonksiyonu ilkel özyinelemeli ve birebirdir (@thm:halt-smn, @exr:halt-smn-length). $g$, $P_e$ programının bir girdide durup durmadığı sorusunu, $P_{g(e)}$ programının her girdide ya da herhangi bir girdide durup durmadığı sorusuna çevirir.
+$g$ fonksiyonu ilkel özyinelemeli ve birebirdir (@thm:halt-smn, @exr:halt-smn-length). $g$, $P_e$ programının bir girdide durup durmadığı sorusunu, $P_{g(e)}$ programının bütün girdilerde ya da en az bir girdide durup durmadığı sorusuna çevirir.
 
 ::: proposition prop:rice-totality (Tamlık karar verilemez)
 $\mathrm{Tot} = \{ e : \varphi_e \text{ tam bir fonksiyondur} \}$ kümesi için $K \le_1 \mathrm{Tot}$ olur. Dolayısıyla $\mathrm{Tot}$ karar verilebilir değildir.
@@ -23,7 +23,7 @@ $\mathrm{Tot} = \{ e : \varphi_e \text{ tam bir fonksiyondur} \}$ kümesi için 
 Bu, @exr:halt-total-set sorusunu yanıtlar. Bölüm 8, $\mathrm{Tot}$ kümesinin $K$ kümesinden daha zor olduğunu gösterir: $\mathrm{Tot}$ kümesinden $K$ kümesine giden bir indirgeme yoktur.
 
 ::: proposition prop:rice-equivalence (Denklik karar verilemez)
-Aynı tek argümanlı fonksiyonu hesaplayan program çiftlerinin kümesi $\mathrm{Eq} = \{ \pi(a, b) : \varphi_a = \varphi_b \}$ için $K \le_1 \mathrm{Eq}$ olur. Dolayısıyla $\mathrm{Eq}$ karar verilebilir değildir.
+Aynı tek argümanlı fonksiyonu hesaplayan program ikililerinin kümesi $\mathrm{Eq} = \{ \pi(a, b) : \varphi_a = \varphi_b \}$ için $K \le_1 \mathrm{Eq}$ olur. Dolayısıyla $\mathrm{Eq}$ karar verilebilir değildir.
 :::
 
 ::: proof

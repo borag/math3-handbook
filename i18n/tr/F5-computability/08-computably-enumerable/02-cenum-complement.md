@@ -39,10 +39,10 @@ for s := 0; s <= maxStage; s++ {
 return false, maxStage, false
 ```
 
-@fig:cenum-two-listers bunu çift sayılar üzerinde çalıştırıyor. Bölüm 1'deki HaltsIfEven listeleyicisi $2i$ sayısını $5i + 1$ aşamasında listeler. Aynasındaki HaltsIfOdd, `examples/F5/ce` içinde tanımlıdır ve $2i + 1$ sayısını $5i + 3$ aşamasında listeler. Bu aşamalar, @alg:cenum-decide içindeki $s$ adım bütçeleri değildir. Bir Go listeleyicisi, $x$ üzerindeki çalışma $t$ adım sonra duruyorsa $x$ sayısını $x + t$ aşamasında listeler. Böylece her aşamada denenecek çalışma sayısı sonlu kalır. `TestDecide` testi, her $x < 30$ için cevabı ve aşamayı kontrol eder.
+@fig:cenum-two-listers bunu çift sayılar üzerinde çalıştırıyor. Bölüm 1'deki HaltsIfEven listeleyicisi $2i$ sayısını $5i + 1$ aşamasında listeler. Onun aynadaki karşılığı olan HaltsIfOdd, `examples/F5/ce` içinde tanımlıdır ve $2i + 1$ sayısını $5i + 3$ aşamasında listeler. Bu aşamalar, @alg:cenum-decide içindeki $s$ adım bütçeleri değildir. Bir Go listeleyicisi, $x$ üzerindeki çalışma $t$ adım sonra duruyorsa $x$ sayısını $x + t$ aşamasında listeler. Böylece her aşamada denenecek çalışma sayısı sonlu kalır. `TestDecide` testi, her $x < 30$ için cevabı ve aşamayı kontrol eder.
 
 ::: figure fig:cenum-two-listers {fig=f5-cenum-two-listers width=1.0}
-Çift sayılara iki listeleyiciyle karar vermek. Üstte HaltsIfEven listeleyicisi, altta HaltsIfOdd listeleyicisi var. Her işaret, kendi aşamasında listelenen bir sayıdır, aşamalar $0$'dan $20$'ye kadardır. $7$ için sorulan karar verici, $7$ iki listeden birinde görünene kadar bekler. Alttaki listede $18$. aşamada görünür ve cevap “tek” olur.
+Çift sayılara iki listeleyiciyle karar vermek. Üstte HaltsIfEven listeleyicisi, altta HaltsIfOdd listeleyicisi var. Her işaret, kendi aşamasında listelenen bir sayıdır, aşamalar $0$'dan $20$'ye kadardır. $7$ sayısı sorulan karar verici, $7$ iki listeden birinde görünene kadar bekler. Alttaki listede $18$. aşamada görünür ve cevap “tek” olur.
 :::
 
 Durma kümesi, h.s. olan ve karar verilemeyen ilk kümedir.

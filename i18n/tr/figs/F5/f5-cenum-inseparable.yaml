@@ -1,4 +1,4 @@
 # The labels of figs/F5/f5-cenum-inseparable.py in Turkish.
-'$C \text{, decidable}$': '$C \text{, karar ver.}$'
+'$C \text{, decidable}$': '$C \text{, karar verilebilir}$'
 '$c \in C\text{: then } \varphi_c(c) = 1 \text{, so } c \in B$': '$c \in C\text{: o zaman } \varphi_c(c) = 1 \text{, yani } c \in B$'
 '$c \notin C\text{: then } \varphi_c(c) = 0 \text{, so } c \in A$': '$c \notin C\text{: o zaman } \varphi_c(c) = 0 \text{, yani } c \in A$'

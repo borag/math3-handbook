@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:mrdp-odd-composites {level=1}
-Tek bileşik sayılar kümesinin Diofant kümesi olduğunu gösterin. Bu küme için bir polinom denklemi verin.
+Bileşik tek sayılar kümesinin Diofant kümesi olduğunu gösterin. Bu küme için bir polinom denklemi verin.
 :::
 
 ::: exercise exr:mrdp-order {level=1}

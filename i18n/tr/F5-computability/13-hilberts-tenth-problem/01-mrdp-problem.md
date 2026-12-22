@@ -10,7 +10,7 @@ Bu kısımda Hilbert'in problemini ifade ediyoruz, bilinmeyenlerin $\mathbb{N}$ 
 
 ## Hilbert'in sorusu
 
-Hilbert'in 1900'de Paris'te ortaya koyduğu problemlerden onuncusu, herhangi sayıda bilinmeyeni ve tam sayı katsayıları olan bir Diofant denklemiyle ilgilidir [@hilbert1902b]. Hilbert, “denklemin rasyonel tam sayılarda çözülebilir olup olmadığının sonlu sayıda işlemle belirlenebileceği bir yöntem” istedi. Bizim sözlerimizle, tam sayı katsayılı bir $p(x_1, \dots, x_k)$ polinomunu alan ve $p = 0$ denkleminin $\mathbb{Z}^k$ içinde bir çözümü olup olmadığına karar veren bir algoritma istedi. Hilbert olumlu bir cevap bekliyordu. Olumsuz bir cevap ise Bölüm 1 ile 6 arasındaki algoritma kavramını gerektiriyordu.
+Hilbert'in 1900'de Paris'te ortaya koyduğu problemlerden onuncusu, herhangi sayıda bilinmeyeni ve tam sayı katsayıları olan bir Diofant denklemiyle ilgilidir [@hilbert1902b]. Hilbert, “denklemin rasyonel tam sayılarda çözülebilir olup olmadığının sonlu sayıda işlemle belirlenebileceği bir yöntem” istedi. Bizim sözlerimizle, tam sayı katsayılı bir $p(x_1, \dots, x_k)$ polinomunu alan ve $p = 0$ denkleminin $\mathbb{Z}^k$ içinde bir çözümü olup olmadığına karar veren bir algoritma istedi. Hilbert olumlu bir cevap bekliyordu. Olumsuz bir cevap ise Bölüm 1-6'daki algoritma kavramını gerektiriyordu.
 
 Bu bölümde her polinomun katsayıları tam sayıdır ve aksini söylemedikçe bilinmeyenler $\mathbb{N}$ üzerinde değer alır. Problemin iki sürümü denktir. $p = 0$ denkleminin $\mathbb{Z}$ içinde bir çözümü, ancak ve ancak $p(\pm x_1, \dots, \pm x_k)$ biçimindeki $2^k$ polinomun çarpımının $\mathbb{N}$ içinde bir sıfırı varsa vardır. Tersine, $p = 0$ denkleminin $\mathbb{N}$ içinde bir çözümü, ancak ve ancak $p(y_1^2 + z_1^2 + u_1^2 + v_1^2, \dots) = 0$ denkleminin $\mathbb{Z}$ içinde bir çözümü varsa vardır, çünkü dört karenin toplamları doğal sayılardır (@thm:sqs-four-squares). Böylece sürümlerden biri için bir yöntem, öbürü için de bir yöntem verir.
 
@@ -32,7 +32,7 @@ Bilinmeyenlerin $\mathbb{N}$ içinde olduğu dört örnek:
 Son örnek iki denklem kullanır. $\mathbb{Z}$ üzerinde olduğu gibi $\mathbb{N}$ üzerinde de $p = 0$ ve $q = 0$ denklemleri ancak ve ancak $p^2 + q^2 = 0$ ise birlikte sağlanır. @fig:mrdp-examples içindeki resim ilk örneği gösteriyor.
 
 ::: figure fig:mrdp-examples {fig=f5-mrdp-examples width=1.0}
-Bileşik sayılar, $(x_1 + 2)(x_2 + 2)$ ifadesinin değerleri olarak. Solda: $x_1, x_2 \le 6$ olan her $(x_1, x_2)$ noktasındaki değer. Sağda: $40$'a kadar olan sayılar ve $x_1, x_2 \le 18$ olan noktalardaki değerler işaretlenmiş. Bunlar tam olarak bileşik sayılardır, çünkü $40$'a kadar bir bileşik sayının, iki çarpanı da $2$ ile $20$ arasında olan bir çarpan çifti vardır.
+Bileşik sayılar, $(x_1 + 2)(x_2 + 2)$ ifadesinin değerleri olarak. Solda: $x_1, x_2 \le 6$ olan her $(x_1, x_2)$ noktasındaki değer. Sağda: $40$'a kadar olan sayılar ve $x_1, x_2 \le 18$ olan noktalardaki değerler işaretlenmiş. Bunlar tam olarak bileşik sayılardır, çünkü $40$'a kadar bir bileşik sayının, iki çarpanı da en az $2$ ve en çok $20$ olan bir çarpan çifti vardır.
 :::
 
 ::: proposition prop:mrdp-closure (Kapalılık özellikleri)

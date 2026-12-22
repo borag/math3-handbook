@@ -31,7 +31,7 @@ reviewed_by: ""
 
 ::: answer chk:lcalc-fixed-points
 1. $X = \Theta\, (\lambda x.\, x a)$, çünkü $\Theta F =_\beta F (\Theta F) =_\beta (\Theta F)\, a$.
-2. Normal sıra $\mathsf{Y}\, \mathsf{I} \to_\beta W W \to_\beta \mathsf{I} (W W) \to_\beta W W$ verir, bu bir devirdir. Dolayısıyla @thm:lcalc-standardization gereğince normal biçim yoktur.
+2. Normal sıra $\mathsf{Y}\, \mathsf{I} \to_\beta W W \to_\beta \mathsf{I} (W W) \to_\beta W W$ verir, bu bir döngüdür. Dolayısıyla @thm:lcalc-standardization gereğince normal biçim yoktur.
 :::
 
 ::: answer chk:lcalc-equivalence
@@ -78,7 +78,7 @@ Normal sıra $z$'yi tek adımda verir. Uygulamalı sıra $D D \to_\beta D D D \t
 
 ::: solution exr:lcalc-weak-cr
 1. $M \Rightarrow N_1$ ve $M \Rightarrow N_2$, dolayısıyla ikisi de @thm:lcalc-church-rosser ispatının 3. adımı gereğince $M^*$'a ulaşır ve $\Rightarrow$ bağıntısı $\twoheadrightarrow_\beta$ içinde yer alır.
-2. $b \to a$, $b \to c$, $c \to b$ ve $c \to d$ olsun. Tek adımlık indirgenmişlerin her çifti buluşur, ama $b$'nin $a$ ve $d$ olmak üzere iki normal biçimi vardır. Yani tek adımların buluşması konfluentlik vermez ve @thm:lcalc-church-rosser ispatı paralel indirgemeye ihtiyaç duyar.
+2. $b \to a$, $b \to c$, $c \to b$ ve $c \to d$ olsun. Tek adımlık indirgenmişlerin her ikilisi buluşur, ama $b$'nin $a$ ve $d$ olmak üzere iki normal biçimi vardır. Yani tek adımların buluşması konfluentlik vermez ve @thm:lcalc-church-rosser ispatı paralel indirgemeye ihtiyaç duyar.
 :::
 
 ::: solution exr:lcalc-eater

@@ -21,14 +21,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:murec-compile
-1. $k = 1$, $y = 2$ ve $v = 3$ ile: (1) $R_3 \leftarrow P(R_1, R_2)$, burada $P$ programı $\operatorname{proj}^2_2$ fonksiyonunu hesaplar; (2) $\mathrm{dec}(3, 5)$; (3) $\mathrm{inc}(2)$; (4) 1'e gidin; (5) $\mathrm{copy}(2, 0)$; (6) $\mathrm{halt}$. İlk değer $\operatorname{proj}^2_2(x, 0) = 0$ zaten $0$'dır, bu yüzden program $0$ sabitini, yani tam bir fonksiyonu hesaplar.
+1. $k = 1$, $y = 2$ ve $v = 3$ ile: (1) $R_3 \leftarrow P(R_1, R_2)$, burada $P$ programı $\operatorname{proj}^2_2$ fonksiyonunu hesaplar; (2) $\mathrm{dec}(3, 5)$; (3) $\mathrm{inc}(2)$; (4) 1'e gidin; (5) $\mathrm{copy}(2, 0)$; (6) $\mathrm{halt}$. İlk değer $\operatorname{proj}^2_2(x, 0) = 0$ zaten $0$'dır, bu yüzden program $0$ sabitini, yani bir tam fonksiyonu hesaplar.
 2. $R_c = R_{k + 1}$ argümanların ötesindedir, bu yüzden çalışma başladığında $0$ tutar. Bir çağrı kendi yeni yazmaçlarında çalışır ve önce onları temizler, bu yüzden program çağrıldığında da aynısı geçerlidir.
 3. Çağrı, $R_v$ daha önce ne tutuyorsa tutsun, onu $F$'nin değerine ayarlar.
 :::
 
 ::: answer chk:murec-from-machines
 1. Sağdan kurulursa $\operatorname{code}(0) = 1$, $\operatorname{code}(0, 0) = 3$, $\operatorname{code}(0, 0, 0) = 1 + \pi(0, 3) = 10$, $\operatorname{code}(0, 0, 0, 0) = 1 + \pi(0, 10) = 66$ ve $\operatorname{code}(2, 0, 0, 0, 0) = 1 + \pi(2, 66) = 1 + 2\,346 + 66 = 2\,413$ olur; bu, resimdeki ikinci koddur.
-2. $(3; 1, 0, 0, 0)$ konfigürasyonundan $(1; 1, 0, 0, 0)$ konfigürasyonuna: Add programının 3. komutu olan $\mathrm{dec}(3, 1)$; $R_3 = 0$ olduğu için 1'e atlar. Bu, ispatın son durumudur: $a$ çift ve $v = 0$.
+2. $(3; 1, 0, 0, 0)$ konfigürasyonundan $(1; 1, 0, 0, 0)$ konfigürasyonuna: Add programının 3. komutu olan $\mathrm{dec}(3, 1)$; $R_3 = 0$ olduğu için 1'e atlar. Bu, ispatın son durumudur: $a$ çift sayı ve $v = 0$.
 3. Aramadaki fonksiyon $\overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$ ilkel özyinelemelidir, bu yüzden her $s$ için tanımlıdır.
 :::
 
@@ -90,7 +90,7 @@ $h$, çift sayılarda $x / 2$'dir ve $q$, karelerde $\sqrt{x}$'tir. @prop:murec-
 ::: solution exr:murec-goldbach
 1. $G(n)$ şudur: $n \ge 2 \wedge \neg \exists p \le 2n \, \exists q \le 2n \, [\, p \text{ asal} \wedge q \text{ asal} \wedge p + q = 2n \,]$. Asallar ilkel özyinelemeli bir yüklemdir (@prop:prec-nth-prime) ve sınırlı niceleyiciler sınıfı korur (@thm:prec-closure).
 2. $\gamma'$, ilkel özyinelemeli bir yüklem üzerindeki bir $\mu$ aramasıyla tanımlanır, bu yüzden kısmi özyinelemelidir. $\gamma'(x)$ ancak ve ancak $n \ge x$ olan bir karşı örnek varsa tanımlıdır. Yani karşı örnek yoksa tanım kümesi boştur, en büyük karşı örnek $n_{\max}$ ise tanım kümesi $\{0, 1, \dots, n_{\max}\}$'dir ve sonsuz sayıda karşı örnek varsa tanım kümesi $\mathbb{N}$'nin tamamıdır.
-3. Aramayı çalıştırmak, varsa bir karşı örnek bulur ama çalışmanın hiçbir sonlu parçası hiç olmadığını göstermez: arama çalışırken, durup durmayacağını hiçbir şey söylemez. $\gamma'$'yi bir terim olarak yazmak soruyu “bu fonksiyonun tanım kümesi boş mu?” sorusuna çevirir ve Bölüm 7, Rice teoremiyle, hiçbir programın bu soruyu her kısmi özyinelemeli fonksiyon için yanıtlayamayacağını gösterir. Yani tanım bir yöntem vermez. (Sanı, cevabı belli tek bir sorudur; bu yüzden “evet” ve “hayır” yazdıran iki programdan biri doğrudur. Sorun, hangisinin olduğunu kimsenin bilmemesidir.)
+3. Aramayı çalıştırmak, varsa bir karşı örnek bulur ama çalışmanın hiçbir sonlu parçası, karşı örnek bulunmadığını göstermez: arama çalışırken, durup durmayacağını hiçbir şey söylemez. $\gamma'$'yi bir terim olarak yazmak soruyu “bu fonksiyonun tanım kümesi boş mu?” sorusuna çevirir ve Bölüm 7, Rice teoremiyle, hiçbir programın bu soruyu her kısmi özyinelemeli fonksiyon için yanıtlayamayacağını gösterir. Yani tanım bir yöntem vermez. (Sanı, cevabı belli tek bir sorudur; bu yüzden “evet” ve “hayır” yazdıran iki programdan biri doğrudur. Sorun, hangisinin olduğunu kimsenin bilmemesidir.)
 :::
 
 ::: solution exr:murec-integers
@@ -110,7 +110,7 @@ $h$, çift sayılarda $x / 2$'dir ve $q$, karelerde $\sqrt{x}$'tir. @prop:murec-
 :::
 
 ::: solution exr:murec-step-clear
-Bir komutun $a$ sayısı durumlara göre çözülür: $a = 0$ için $\mathrm{halt}$, $\operatorname{rem}(a, 3) = 1$ için $\mathrm{inc}(\operatorname{quot}(a \mathbin{\dot -} 1, 3))$, $\operatorname{rem}(a, 3) = 2$ için $\mathrm{zero}(\operatorname{quot}(a \mathbin{\dot -} 2, 3))$ ve $\operatorname{rem}(a, 3) = 0$ ve $a \ge 3$ için $(r, j) = \pi^{-1}(\operatorname{quot}(a \mathbin{\dot -} 3, 3))$ ile $\mathrm{dec}$. Her sayı tek bir komutun sayısıdır, bu yüzden programlar hâlâ listelerin kodlarıyla numaralanır. Yazmaç ve hedef, $a$'nın ilkel özyinelemeli fonksiyonlarıdır ve $\operatorname{init}_k$, $\operatorname{Halt}$ ve $\operatorname{step}$'in durumları @thm:murec-step-primitive teoreminin ispatındaki gibidir; bir durum daha vardır: $\mathrm{zero}(r)$ için $\operatorname{set}(\operatorname{set}(c, r + 2, 0), 1, \ell + 1)$. @thm:murec-normal-form teoreminin ispatı yalnızca @thm:murec-step-primitive teoremini kullanır, bu yüzden yeni makine için değişmeden geçer.
+Bir komutun $a$ numarası durumlara göre çözülür: $a = 0$ için $\mathrm{halt}$, $\operatorname{rem}(a, 3) = 1$ için $\mathrm{inc}(\operatorname{quot}(a \mathbin{\dot -} 1, 3))$, $\operatorname{rem}(a, 3) = 2$ için $\mathrm{zero}(\operatorname{quot}(a \mathbin{\dot -} 2, 3))$ ve $\operatorname{rem}(a, 3) = 0$ ve $a \ge 3$ için $(r, j) = \pi^{-1}(\operatorname{quot}(a \mathbin{\dot -} 3, 3))$ ile $\mathrm{dec}$. Her sayı tek bir komutun numarasıdır, bu yüzden programlar hâlâ listelerin kodlarıyla numaralanır. Yazmaç ve hedef, $a$'nın ilkel özyinelemeli fonksiyonlarıdır ve $\operatorname{init}_k$, $\operatorname{Halt}$ ve $\operatorname{step}$'in durumları @thm:murec-step-primitive teoreminin ispatındaki gibidir; bir durum daha vardır: $\mathrm{zero}(r)$ için $\operatorname{set}(\operatorname{set}(c, r + 2, 0), 1, \ell + 1)$. @thm:murec-normal-form teoreminin ispatı yalnızca @thm:murec-step-primitive teoremini kullanır, bu yüzden yeni makine için değişmeden geçer.
 :::
 
 ::: solution exr:murec-graph
@@ -125,7 +125,7 @@ bu, ilkel özyinelemeli bir fonksiyondur. Çalışma $s$ koduyla duruyorsa, tek 
 :::
 
 ::: solution exr:murec-kleene1936
-1. Kleene, her genel özyinelemeli fonksiyonun $\psi(\varepsilon y \, [\, R(x, y) \,])$ biçiminde yazılabileceğini ispatlar; burada $\psi$ ilkel özyinelemeli, $R$ ilkel özyinelemeli bir bağıntıdır ve $\varepsilon y$ onun en küçük $y$ için sembolüdür [@kleene1936]. Onun bağıntısı, verilen fonksiyon için, denklem sisteminden kurulur. İndisi argüman olarak alan, fonksiyona göre $T_k$ gibi düzgün bir yüklem onun sonraki çalışmasında ortaya çıktı ve son biçimi [@kleene1952] içindedir. Bizim $T_k$ yüklemimiz yazmaç programlarının çalışmaları hakkındadır ve indisi $e$ bir programın sayısıdır.
+1. Kleene, her genel özyinelemeli fonksiyonun $\psi(\varepsilon y \, [\, R(x, y) \,])$ biçiminde yazılabileceğini ispatlar; burada $\psi$ ilkel özyinelemeli, $R$ ilkel özyinelemeli bir bağıntıdır ve $\varepsilon y$ onun en küçük $y$ için sembolüdür [@kleene1936]. Onun bağıntısı, verilen fonksiyon için, denklem sisteminden kurulur. İndisi argüman olarak alan, fonksiyona göre $T_k$ gibi düzgün bir yüklem onun sonraki çalışmasında ortaya çıktı ve son biçimi [@kleene1952] içindedir. Bizim $T_k$ yüklemimiz yazmaç programlarının çalışmaları hakkındadır ve indisi $e$ bir programın numarasıdır.
 2. Bir Gödel numarasıyla kodlanmış, denklem sisteminden Herbrand ve Gödel'in yerine koyma ve değiştirme kurallarıyla [@godel1934] $f(\bar{x}) = \bar{y}$ denkleminin bir türetimi. Bir sayının böyle bir türetimi kodladığını denetlemek, burada bir çalışmayı denetlemek gibi ilkel özyinelemelidir ve değer, $U$'nun $R_0$'ı okuduğu gibi son denklemden okunur.
 :::
 

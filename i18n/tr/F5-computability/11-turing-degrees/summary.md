@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Birbirine indirgenen kümeler bir derece oluşturur. m-dereceleri kısmi sıralıdır, $A \oplus B$ birleşimi en küçük üst sınırı verir ve $\deg_m(K)$ en büyük h.s. m-derecesidir (@def:tdeg-m-degree, @prop:tdeg-m-order).
-- Tümleyeni üretken olan h.s. bir kümeye yaratıcı küme denir. $K$ ve $\mathsf{Q}$'yu içeren tutarlı bir h.s. teorinin teoremleri yaratıcıdır (@def:tdeg-creative, @prop:tdeg-k-creative, @prop:tdeg-theory-creative).
+- Tümleyeni üretken olan h.s. bir kümeye yaratıcı küme denir. $K$ yaratıcıdır; $\mathsf{Q}$'yu içeren tutarlı bir h.s. teorinin teoremleri de yaratıcıdır (@def:tdeg-creative, @prop:tdeg-k-creative, @prop:tdeg-theory-creative).
 - Myhill: yaratıcı kümeler $1$-tamdır ve $1$-denk kümeler, ileri geri yöntemiyle hesaplanabilir olarak izomorftur. Yani her yaratıcı küme $K$'nın bir kopyasıdır (@thm:tdeg-myhill-creative, @thm:tdeg-myhill-isomorphism, @prop:tdeg-creative-iso).
 - Post'un basit kümesi h.s. ve karar verilemez bir kümedir, ama yaratıcı değildir (@alg:tdeg-simple, @thm:tdeg-post-simple, @prop:tdeg-simple-not-creative).
 - Turing derecelerinin en küçük bir elemanı $\mathbf{0}$, birleşimleri ve bir sıçraması vardır. Her derece sayılabilirdir ve sayılamaz çoklukta derece vardır (@def:tdeg-turing-degree, @prop:tdeg-uncountable).

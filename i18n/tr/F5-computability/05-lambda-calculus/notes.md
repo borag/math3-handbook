@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Church, λ-gösterimini 1932'de bir mantık sisteminde tanıttı [@church1932]. Kleene ve Rosser bu sistemin 1935'te tutarsız olduğunu ispatladı [@kleenerosser1935], ancak saf hesap ayakta kaldı. Church ve Rosser 1936'da konfluentliği ispatladı [@churchrosser1936]. Church, λ-tanımlanabilir fonksiyonları kullanarak ilk karar verilemez problemi verdi [@church1936a]. Kleene bunların genel özyinelemeli fonksiyonlar olduğunu [@kleene1936a], Turing ise makinelerinin hesapladığı fonksiyonlar olduğunu ispatladı [@turing1937a]. Schönfinkel 1924'te bağlı değişkenleri ortadan kaldırdı [@schonfinkel1924] ve Curry 1930'dan itibaren kombinatör mantığını kurdu [@curry1930]. Paralel indirgemeyle ispat Tait ve Martin-Löf'e, üçgen ise Takahashi'ye aittir [@takahashi1995].
+Church, λ-gösterimini 1932'de bir mantık sisteminde tanıttı [@church1932]. Kleene ve Rosser 1935'te bu sistemin tutarsız olduğunu ispatladı [@kleenerosser1935], ancak saf hesap ayakta kaldı. Church ve Rosser 1936'da konfluentliği ispatladı [@churchrosser1936]. Church, λ-tanımlanabilir fonksiyonları kullanarak ilk karar verilemez problemi verdi [@church1936a]. Kleene bunların genel özyinelemeli fonksiyonlarla aynı olduğunu [@kleene1936a], Turing ise kendi makinelerinin hesapladığı fonksiyonlarla aynı olduğunu ispatladı [@turing1937a]. Schönfinkel 1924'te bağlı değişkenleri ortadan kaldırdı [@schonfinkel1924] ve Curry 1930'dan itibaren kombinatör mantığını kurdu [@curry1930]. Paralel indirgemeyle ispat Tait ve Martin-Löf'e, üçgen ise Takahashi'ye aittir [@takahashi1995].
 
 ## Buradan nereye
 

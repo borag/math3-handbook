@@ -19,7 +19,7 @@ $0 \le c \le n$ olsun. Uzunluğu $n$ olan en az $2^n - 2^{n - c} + 1$ dizgi $c$-
 :::
 
 ::: proof
-$C(x) < n - c$ olan bir $x$ dizgisinin uzunluğu $n - c$'den küçük bir $U$-betimlemesi vardır. Uzunluğu $n - c$'den küçük $2^{n - c} - 1$ dizgi vardır ve her biri en çok bir dizginin betimlemesidir. Bu yüzden uzunluğu $n$ olan en çok $2^{n - c} - 1$ dizgi $c$-sıkıştırılamaz olmaz. $c = 0$ için sınır $2^n - 2^n + 1 = 1$ olur.
+$C(x) < n - c$ olan bir $x$ dizgisinin uzunluğu $n - c$'den küçük bir $U$-betimlemesi vardır. Uzunluğu $n - c$'den küçük $2^{n - c} - 1$ dizgi vardır ve her biri en çok bir dizginin betimlemesidir. Bu yüzden uzunluğu $n$ olan en çok $2^{n - c} - 1$ dizgi $c$-sıkıştırılamaz değildir. $c = 0$ için sınır $2^n - 2^n + 1 = 1$ olur.
 :::
 
 İspat $U$'nun ne olduğunu hiç kullanmaz: her makine için geçerlidir. Bu yüzden $D$ üzerinde, her programı listeleyip çalıştırarak kontrol edilebilir.
@@ -47,7 +47,7 @@ return CountRow{N: n, C: c, Short: len(seen), Bound: 1<<(n-c) - 1}
 Solda: uzunluğu $3$'ten küçük $7$ dizgi ve uzunluğu $3$ olan $8$ dizgi. Her kısa program uzunluğu $3$ olan farklı bir dizgi yazdırsa bile $111$ dizgisi arta kalırdı. Sağda: $n = 1, \dots, 16$ için $2^n - 1$ sınırı ve uzunluğu $n$ olan ve $C_D(x) < n$ sağlayan dizgilerin sayısı (`Count` çıktısından, sıfır olmadığı yerlerde), $2$'nin kuvvetleri ölçeğinde.
 :::
 
-Yani $n$ adil yazı tura atışıyla seçilen bir dizgi, $1 - 2^{-c}$'den büyük bir olasılıkla $c$-sıkıştırılamazdır. Kolmogorov, sıkıştırılamaz dizgilere rastgele denmesini önerdi [@kolmogorov1965]. Bir programın bulabileceği bir örüntü, örneğin $1$'lerden çok daha fazla $0$ bulunması, kısa bir betimleme verir.
+Yani $n$ hilesiz yazı tura atışıyla seçilen bir dizgi, $1 - 2^{-c}$'den büyük bir olasılıkla $c$-sıkıştırılamazdır. Kolmogorov, sıkıştırılamaz dizgilere rastgele denmesini önerdi [@kolmogorov1965]. Bir programın bulabileceği bir örüntü, örneğin $1$'lerden çok daha fazla $0$ bulunması, kısa bir betimleme verir.
 
 Yani “bu dizgi rastgele mi?” sorusunun bir cevabı vardır, ama @sec:kolm-uncomputable hiçbir programın bunu bulamadığını gösterir. Sonsuz diziler için Martin-Löf, etkin testlere dayanan bir tanım verdi [@martinlof1966] ve @sec:kolm-prefix bu tanımın karmaşıklıkla bağını belirtir.
 

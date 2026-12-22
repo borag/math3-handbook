@@ -12,7 +12,7 @@ Hilbert, problemi 1900 tarihli listesinde onuncu sıraya koydu [@hilbert1902b]. 
 
 ## Buradan nereye
 
-Bölüm 14, bir hesaplamanın ne kadar sürdüğünü sorar. $\mathbb{Q}$ üzerindeki problem açıktır, tam sayıların halkaları üzerindeki problem ise 2024'te çözüldü.
+Bölüm 14, bir hesaplamanın ne kadar sürdüğünü sorar. $\mathbb{Q}$ üzerindeki problem açıktır, tam sayılar halkaları üzerindeki problem ise 2024'te çözüldü.
 
 ## Başka kitaplar
 

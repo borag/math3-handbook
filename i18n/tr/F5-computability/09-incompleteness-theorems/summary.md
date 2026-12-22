@@ -6,8 +6,8 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bir $\Sigma_1$ formülü, sınırlı bir formülün önündeki $\exists$ öbeğidir. $\mathsf{Q}$, bir tanık ve @prop:pa-delta-zero-absolute ile her doğru $\Sigma_1$ cümlesini ispatlar (@def:ginc-sigma-one, @thm:ginc-sigma-one-complete, @fig:ginc-sigma-one).
-- Bir yazmaç programının çalışması, $\beta$ fonksiyonuyla kodlanan tek bir dizidir. Bu yüzden bir programın grafiği $\Sigma_1$'dir ve program formülü yazar. $\Sigma_1$ kümeleri tam olarak h.s. kümelerdir (@alg:ginc-sigma-one, @prop:ginc-graph, @thm:ginc-ce-sigma-one, @fig:ginc-beta, @fig:ginc-formula).
+- Bir $\Sigma_1$ formülü, sınırlı bir formülün önündeki $\exists$ bloğudur. $\mathsf{Q}$, bir tanık ve @prop:pa-delta-zero-absolute ile her doğru $\Sigma_1$ cümlesini ispatlar (@def:ginc-sigma-one, @thm:ginc-sigma-one-complete, @fig:ginc-sigma-one).
+- Bir yazmaç programının çalışması, $\beta$ fonksiyonuyla kodlanan tek bir dizidir. Bu yüzden bir programın grafiği $\Sigma_1$'dir ve formülü bir program yazar. $\Sigma_1$ kümeleri tam olarak h.s. kümelerdir (@alg:ginc-sigma-one, @prop:ginc-graph, @thm:ginc-ce-sigma-one, @fig:ginc-beta, @fig:ginc-formula).
 - En küçük tanık ve $\preceq$ karşılaştırmasıyla her tam hesaplanabilir fonksiyon $\mathsf{Q}$ içinde temsil edilebilirdir. Bu, F2'nin ifade ettiği sonucu ispatlar (@lem:ginc-order, @thm:ginc-representability).
 - Rosser karşılaştırması, $\mathsf{Q}$ içinde iki ayrık h.s. kümeyi ayırır. Özyinelemeli ayrılamaz kümelerle birlikte, $\mathsf{Q}$'yu kapsayan hiçbir tutarlı $T$'nin karar verilebilir olmadığını gösterir. Dolayısıyla aksiyomları h.s. olan tutarlı bir $T$ eksiktir. $\operatorname{Th}(\mathfrak{N})$ h.s. değildir (@prop:ginc-rosser, @thm:ginc-undecidable, @alg:ginc-rosser, @prop:ginc-th-n-not-ce, @fig:ginc-rosser).
 - $\mathsf{Q}$ özünde karar verilemezdir ve yorumlar karar verilemezliği $\mathbb{Z}$'ye, halkalara ve Robinson teoremi aracılığıyla $\mathbb{Q}$'ya taşır. Presburger aritmetiği ve gerçek sayılar cismi karar verilebilirdir (@prop:ginc-q-essentially, @prop:ginc-interpretation, @prop:ginc-robinson-q, @fig:ginc-interpretations).

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:prec-pred {level=1}
-1. $\operatorname{pred}$ fonksiyonunun yalnızca başlangıç fonksiyonlarının bileşkesi olmadığını gösterin. (@sec:prec-initial içinde bu tür bileşkeler hakkında söylenenleri kullanın.)
+1. $\operatorname{pred}$ fonksiyonunun başlangıç fonksiyonlarından yalnızca bileşkeyle elde edilemeyeceğini gösterin. (@sec:prec-initial içinde bu tür bileşkeler hakkında söylenenleri kullanın.)
 2. $\operatorname{pred} = \operatorname{Rec}(0, \operatorname{proj}^2_1)$ terimini $3$ noktasında özyinelemeyi açarak hesaplayın ve @alg:prec-eval anlamında çağrıları sayın.
 :::
 
@@ -60,7 +60,7 @@ $f_0, f_1, \dots$, @thm:prec-diagonal içindeki liste ve $D(x) = \max_{e \le x} 
 :::
 
 ::: exercise exr:prec-loop-depth-one {level=3}
-Derinliği en çok $1$ olan her LOOP programı $P$ için, $P$'nin hesapladığı $f$ fonksiyonunun her $x$ için $f(x) \le c\,(\max x + 1)$ eşitsizliğini sağladığı bir $c$ sabiti bulunduğunu ispatlayın. (Çalışma boyunca her yazmacın böyle bir sınırın altında kaldığını gösterin.) Derinliği $1$ olan hiçbir programın $x \cdot y$ hesaplamadığı sonucunu çıkarın.
+Derinliği en çok $1$ olan her LOOP programı $P$ için, $P$'nin hesapladığı $f$ fonksiyonunun her $x$ için $f(x) \le c\,(\max x + 1)$ eşitsizliğini sağladığı bir $c$ sabiti bulunduğunu ispatlayın. (Çalışma boyunca her yazmacın böyle bir sınırın altında kaldığını gösterin.) Derinliği $1$ olan hiçbir programın $x \cdot y$'yi hesaplamadığı sonucunu çıkarın.
 :::
 
 ::: exercise exr:prec-loop-while {level=3}

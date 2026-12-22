@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Schönfinkel 1924'te bunların ortadan kaldırılabileceğini gösterdi: iki sabit terim ve uygulama yeter.
+Schönfinkel 1924'te bağlı değişkenlerin ortadan kaldırılabileceğini gösterdi: iki sabit terim ve uygulama yeter.
 
 Kapalı bir λ-terimine **kombinatör** (combinator) denir. Bunlardan üçünün adı vardır:
 $$ \mathsf{I} = \lambda x.\, x, \qquad \mathsf{K} = \lambda x y.\, x, \qquad \mathsf{S} = \lambda x y z.\, x z (y z). $$ {#eq:lcalc-ski}
@@ -54,10 +54,10 @@ func Bracket(x string, c *CL) *CL {
 Çeviriyi yazmak kısadır, çalıştırmak uzundur. $\mathsf{K}$, $6$ harfli $\mathsf{S}\, (\mathsf{K}\, \mathsf{K})\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$ terimi olur. $c_2$ için $24$, $\mathsf{S}$ için $39$, $\mathsf{succ}$ için $45$ harf gerekir (@fig:lcalc-ski). $x$, $c$ içinde yoksa $[x]\, (c\, x) = c$ diyen dördüncü bir kural çıktıyı kısaltır. Ancak o zaman sonuç, $M$'ye yalnızca $\lambda x.\, c x = c$ η-kuralı farkıyla eşit olur.
 
 ::: figure fig:lcalc-ski {fig=f5-lcalc-ski width=1.0}
-Solda: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, x$ terimi $x$'e $2$ zayıf adımda ulaşır. Sağda: $c_2 = \lambda f x.\, f (f x)$ teriminin $\mathsf{S}$ ve $\mathsf{K}$'ya çevirisinin ağacı, $24$ yapraklıdır. $f$ ve $x$'e uygulandığında en soldaki en dıştaki $21$ zayıf adımda $f (f x)$ terimine ulaşır.
+Solda: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, x$ terimi $x$'e $2$ zayıf adımda ulaşır. Sağda: $c_2 = \lambda f x.\, f (f x)$ teriminin $\mathsf{S}$ ve $\mathsf{K}$'ya çevirisinin ağacı, $24$ yapraklıdır. $f$ ve $x$'e uygulandığında her seferinde en soldaki en dıştaki redeks indirgenerek $21$ zayıf adımda $f (f x)$ terimine ulaşır.
 :::
 
-Zayıf indirgeme β-indirgeme değildir: $\mathsf{S}\, \mathsf{K}$ zayıf normal biçimdedir, ama λ-terimi olarak $\lambda y z.\, z$ terimine indirgenir. Bazı fonksiyonel diller programları $\mathsf{S}$ ve $\mathsf{K}$'ya derler ve bunların grafiklerini indirger.
+Zayıf indirgeme β-indirgeme değildir: $\mathsf{S}\, \mathsf{K}$ zayıf normal biçimdedir, ama λ-terimi olarak $\lambda y z.\, z$ terimine indirgenir. Bazı fonksiyonel diller programları $\mathsf{S}$ ve $\mathsf{K}$'ya derler ve bunların çizgelerini indirger.
 
 ::: check chk:lcalc-combinators
 1. $[x]\, (y\, x)$ ve $[x]\, (x\, y)$ terimlerini hesaplayın ve her birini bir $a$ argümanı üzerinde kontrol edin.

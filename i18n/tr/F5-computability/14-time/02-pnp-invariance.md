@@ -52,7 +52,7 @@ $n$ girdisinde Square'in birim maliyeti $3n + 4$'tür ve çıktısı $2^{2^n}$'d
 :::
 
 ::: proof
-Her biri üç komuttan oluşan $3$ ile $5$ arasındaki satırlardan $r$ kez geçildikten sonra $R_1 = n - r$ ve $R_2 = 2^{2^r}$ olur. Sonra $\mathrm{dec}(1, 6)$ atlar ve $\mathrm{add}$, $R_2$'yi $R_0$'a kopyalar, böylece birim maliyet $2 + 3n + 2$ olur. Çıktının boş olmayan $2^n + 1$ hücresi vardır ve bunların en çok $\ell(n)$ tanesi girdiyi tutmuştu. Bir adım bir hücre yazar.
+$3$'ten $5$'e kadar olan satırlardan, her biri üç komutluk $r$ geçiş yapıldıktan sonra $R_1 = n - r$ ve $R_2 = 2^{2^r}$ olur. Sonra $\mathrm{dec}(1, 6)$ atlar ve $\mathrm{add}$, $R_2$'yi $R_0$'a kopyalar, böylece birim maliyet $2 + 3n + 2$ olur. Çıktının boş olmayan $2^n + 1$ hücresi vardır ve bunların en çok $\ell(n)$ tanesi girdiyi tutmuştu. Bir adım bir hücre yazar.
 :::
 
 $\ell(n) \le 3n + 4$ olduğundan, @thm:pnp-register-cost içindeki logaritmik maliyetin aksine, birim maliyetin hiçbir polinomu bir Turing makinesinin zamanını sınırlamaz.

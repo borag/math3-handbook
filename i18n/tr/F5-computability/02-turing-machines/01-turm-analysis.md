@@ -1,5 +1,5 @@
 ---
-title: Turing'in analizi
+title: Turing'in çözümlemesi
 source: content/F5-computability/02-turing-machines/01-turm-analysis.md
 source_hash: "d12d77df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -14,7 +14,7 @@ Turing bir makineden yola çıkmadı. Kâğıt ve kalemle sabit bir kurala göre
 
 Kâğıt, bir çocuğun aritmetik defteri gibi karelere bölünmüştür ve her karede bir simge bulunur. Turing sonra, hesap yapan her insan için geçerli olan beş kısıtlama öne sürdü.
 
-1. *Sonlu sayıda simge.* Bir insan yalnızca sonlu sayıda simgeyi birbirinden ayırabilir. Sonsuz sayıda simge olsaydı, bazıları birbirinden istenildiği kadar az farklı olurdu ve insan bir karede hangisinin durduğundan emin olamazdı. $17\,325$ gibi uzun bir sayı tek bir simge değildir: insan onu rakam rakam okur.
+1. *Sonlu sayıda simge.* Bir insan yalnızca sonlu sayıda simgeyi birbirinden ayırabilir. Sonsuz sayıda simge olsaydı, bazıları birbirinden istenildiği kadar az farklı olurdu ve insan bir karede hangisinin durduğundan emin olamazdı. $17\,325$ gibi uzun bir sayı tek bir simge değildir: insan onu basamak basamak okur.
 2. *Sonlu sayıda zihin durumu.* İnsanın bundan sonra yapacağı şey, gördüğüne ve zihin durumuna bağlıdır. Zihin durumu, yöntemin hangi adımında olduğunu ve neleri fark ettiğini kaydeder. Turing, simgelerde olduğu gibi aynı nedenle yalnızca sonlu sayıda zihin durumunun hesaba katılmasının yeteceğini ileri sürdü. İnsanın hatırlaması gereken başka her şey kâğıda yazılabilir.
 3. *Sınırlı bir görüş.* İnsan bir anda yalnızca sınırlı sayıda kareyi gözlemler. Daha fazlasını okumak için yer değiştirmesi gerekir.
 4. *Her seferinde bir değişiklik.* Bir eylem, gözlenen karelerden birindeki simgeyi değiştirir ya da dikkati başka karelere kaydırır. Daha büyük bir değişiklik, bu tür eylemlerin bir dizisidir.

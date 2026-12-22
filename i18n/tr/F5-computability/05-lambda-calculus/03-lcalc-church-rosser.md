@@ -21,7 +21,7 @@ $M \twoheadrightarrow_\beta N_1$ ve $M \twoheadrightarrow_\beta N_2$ ise, $N_1 \
 3. $M \Rightarrow M'$ ve $N \Rightarrow N'$ ise $M N \Rightarrow M' N'$;
 4. $M \Rightarrow M'$ ve $N \Rightarrow N'$ ise $(\lambda x.\, M) N \Rightarrow M'[N'/x]$.
 
-Böylece $M \Rightarrow N$, $M$'nin redekslerinden herhangi bir kümeyi aynı anda indirger ve $M \Rightarrow M$ geçerlidir. *Tam açılım* $M^*$ hepsini indirger:
+Böylece $M \Rightarrow N$, $M$'nin redekslerinden oluşan herhangi bir kümeyi aynı anda indirger ve $M \Rightarrow M$ geçerlidir. *Tam açılım* $M^*$ hepsini indirger:
 $$ x^* = x, \quad (\lambda x.\, M)^* = \lambda x.\, M^*, \quad ((\lambda x.\, M) N)^* = M^*[N^*/x], \quad (M N)^* = M^* N^* \text{ diğer durumlarda}. $$ {#eq:lcalc-development}
 
 ::: figure fig:lcalc-diamond {fig=f5-lcalc-diamond width=1.0}
@@ -43,13 +43,13 @@ Solda: her tarafta bir β-adımı eşkenar dörtgeni kapatmaz, çünkü dıştak
 :::
 
 ::: proof
-1. $M =_\beta N$, her iki yönde tek adımlardan oluşan bir $M = M_0, \dots, M_k = N$ zinciridir. $k$ üzerinden tümevarımla, $M$ ile $M_{k - 1}$'in ortak bir indirgenmişi $P$ olsun. $M_{k - 1} \to_\beta M_k$ ise @thm:lcalc-church-rosser, $P$ ile $M_k$'yi birleştirir. Diğer durum doğrudandır.
+1. $M =_\beta N$, iki yönden birinde atılan tek adımlardan oluşan bir $M = M_0, \dots, M_k = N$ zinciridir. $k$ üzerinden tümevarımla, $M$ ile $M_{k - 1}$'in ortak bir indirgenmişi $P$ olsun. $M_{k - 1} \to_\beta M_k$ ise @thm:lcalc-church-rosser, $P$ ile $M_k$'yi birleştirir. Diğer durum doğrudandır.
 2. $M$'nin iki normal biçiminin ortak bir indirgenmişi vardır ve bir normal biçim yalnızca kendisine indirgenir.
 3. Madde 1 gereğince $M$ ile $N$'nin ortak bir indirgenmişi $P$ vardır ve $N$ normal olduğu için $P = N$ olur.
 4. Madde 2'deki gibi, madde 1 kullanılarak.
 :::
 
-Madde 4 hesabı tutarlı kılar: $\lambda x y.\, x \ne_\beta \lambda x y.\, y$. Madde 3, bir sayıya β-eşit olan bir terimin o sayıya indirgendiğini söyler.
+Madde 4 hesabı tutarlı kılar: $\lambda x y.\, x \ne_\beta \lambda x y.\, y$. Madde 3, bir Church sayısına β-eşit olan bir terimin o Church sayısına indirgendiğini söyler.
 
 ## Standartlaştırma
 

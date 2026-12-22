@@ -55,7 +55,7 @@ Tek şerit olarak üç şerit. Yukarıda, kafaları $2$, $0$ ve $3$ hücrelerind
 
 ::: algorithm alg:turm-multitape (Tek şeritte $k$ şeridi simüle etmek)
 1. girdi: $k$ şeritli bir $M$ makinesi ve uzunluğu $n$ olan bir $w$ kelimesi
-2. $w$ kelimesinin soluna $\triangleright$ yazın. Sağa doğru tarayın ve $w$ kelimesinin her $a$ simgesini, $1$. izde $a$, diğer izlerde boşluklar ve ilk sütunda tüm kafa işaretleri olan sütuna çevirin. Son sütundan sonra, $\triangleright$ işaretinden en az bir sütun uzağa $\triangleleft$ yazın ve $\triangleright$ işaretine geri yürüyün
+2. $w$ kelimesinin soluna $\triangleright$ yazın. Sağa doğru tarayın ve $w$ kelimesinin her $a$ simgesini, $1$. izinde $a$, diğer izlerinde boşluklar olan sütuna çevirin; bütün kafa işaretlerini ilk sütuna koyun. Son sütundan sonra, $\triangleright$ işaretinden en az bir sütun uzağa $\triangleleft$ yazın ve $\triangleright$ işaretine geri yürüyün
 3. $\triangleleft$ işaretine kadar sağa doğru tarayın ve her kafa işaretinin altındaki simgeyi durumda tutun; okunan simgeler $a_1, \dots, a_k$ olsun
 4. $\delta(q, a_1, \dots, a_k)$ tanımsızsa durun; aksi hâlde $(b_1, \dots, b_k, D_1, \dots, D_k, p)$ olsun
 5. $\triangleright$ işaretine kadar sola doğru tarayın; $i$ kafasının işaretinde $i$. ize $b_i$ yazın ve işareti $D_i$ yönünde bir sütun oynatın. İşaret $\triangleleft$ ya da $\triangleright$ üzerine giderse önce o işareti bir hücre dışarı alın, bu bir boş sütun ekler
@@ -81,7 +81,7 @@ Go fonksiyonu `SimulateOneTape`, her seferinde bir hücre oynayan tek bir kafayl
 İkinci bir şeridin neyi kazandırdığı ve simülasyonun neye mal olduğu, $n \le 40$ için $0^n$ girdilerinde. Solda, tek şeritli Pal makinesinin adımları $\frac{(n + 1)(n + 2)}{2} + 1$ ve iki şeritli Pal2 makinesinin adımları $3n + 4$. Sağda, Pal2 makinesinin tek şeritli simülasyonunun adımları (düz çizgi) ve Pal2 makinesinin $t = 3n + 4$ adımı için $t^2$ (kesikli çizgi). $n = 4$ değerinden itibaren simülasyon $t^2$ değerinin altında kalır.
 :::
 
-Tek şerit üzerinde birkaç kafası olan bir makine de aynı biçimde, her kafa için bir işaret izi kullanarak simüle edilir. İki boyutlu şeritli makineler de öyledir; bunlar @sec:turm-analysis kısmındaki satırları art arda yazma gerekçesiyle simüle edilir. Her türev, @def:turm-machine tanımındaki makineyle aynı kısmi fonksiyonları hesaplar ve adım maliyeti bir polinomla sınırlıdır.
+Tek şerit üzerinde birkaç kafası olan bir makine de aynı biçimde, her kafa için bir işaret izi kullanarak simüle edilir. İki boyutlu şeritli makineler de öyledir; bunlar @sec:turm-analysis kısmındaki satırları art arda yazma gerekçesiyle simüle edilir. Her varyant, @def:turm-machine tanımındaki makineyle aynı kısmi fonksiyonları hesaplar ve adım maliyeti bir polinomla sınırlıdır.
 
 ::: check chk:turm-variants
 1. @thm:turm-one-way teoreminin 2. maddesinde, $M$ makinesinin $-3$ hücresini $M'$ makinesinin hangi hücresi ve hangi izi tutar? $M$ makinesinin $-3$ hücresinden sola gitmesi $M'$ makinesinin kafasını nereye götürür?

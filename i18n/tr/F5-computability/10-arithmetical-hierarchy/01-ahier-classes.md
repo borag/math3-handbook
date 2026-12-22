@@ -11,18 +11,18 @@ Bir h.s. küme, $R$ karar verilebilir olmak üzere $\{ x : \exists y \, R(x, y) 
 ::: definition def:ahier-sigma-n ($\Sigma_n$ ve $\Pi_n$ bağıntıları)
 $n \ge 1$ olsun. $R \subseteq \mathbb{N}^k$ bağıntısı için, her $x \in \mathbb{N}^k$ olmak üzere
 $$ R(x) \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_n \; D(x, y_1, \dots, y_n) $$
-denkliğini sağlayan karar verilebilir bir $D \subseteq \mathbb{N}^{k + n}$ bağıntısı varsa $R$ bağıntısına **$\Sigma_n$ bağıntısı** ($\Sigma_n$ relation) denir. Burada $n$ niceleyici sırayla değişir ve $\mathsf{Q}$, tek $n$ için $\exists$, çift $n$ için $\forall$ olur. Niceleyicileri $\forall$ ile başlayan aynı biçimdeki bağıntıya **$\Pi_n$ bağıntısı** denir. Hem $\Sigma_n$ hem $\Pi_n$ olan bağıntıya **$\Delta_n$ bağıntısı** denir. Bir $n$ için $\Sigma_n$ olan bir $A \subseteq \mathbb{N}$ kümesine **aritmetik küme** (arithmetical set) denir.
+denkliğini sağlayan karar verilebilir bir $D \subseteq \mathbb{N}^{k + n}$ bağıntısı varsa $R$ bağıntısına **$\Sigma_n$ bağıntısı** ($\Sigma_n$ relation) denir. Burada $n$ niceleyici dönüşümlüdür ve $\mathsf{Q}$, tek sayı olan $n$ için $\exists$, çift sayı olan $n$ için $\forall$ olur. Niceleyicileri $\forall$ ile başlayan aynı biçimdeki bağıntıya **$\Pi_n$ bağıntısı** denir. Hem $\Sigma_n$ hem $\Pi_n$ olan bağıntıya **$\Delta_n$ bağıntısı** denir. Bir $n$ için $\Sigma_n$ olan bir $A \subseteq \mathbb{N}$ kümesine **aritmetik küme** (arithmetical set) denir.
 :::
 
 $\Sigma_n$, $\Pi_n$ ve $\Delta_n$ sınıfları **aritmetik hiyerarşi**yi (arithmetical hierarchy) oluşturur (@fig:ahier-opening). $\neg$ işaretini niceleyicilerin içinden geçirmek, $\Sigma_n$ bağıntılarının tümleyenlerinin $\Pi_n$ olduğunu gösterir. Sonda ya da başta yeni bir değişken üzerinde bir niceleyici kullanmak $\Sigma_n \cup \Pi_n \subseteq \Delta_{n + 1}$ olduğunu gösterir.
 
-$\Sigma_1$ kümeleri h.s. kümelerdir (@thm:cenum-equivalent-forms) ve $\Delta_1$ kümeleri karar verilebilir kümelerdir (@thm:cenum-complement). Aynısı, eşleme fonksiyonu (@alg:rgm-pair) aracılığıyla $\mathbb{N}^k$ üzerinde de geçerlidir. $\Sigma_0$ ya da $\Pi_0$ bağıntısı, karar verilebilir bir bağıntı demektir.
+$\Sigma_1$ kümeleri h.s. kümelerle aynıdır (@thm:cenum-equivalent-forms) ve $\Delta_1$ kümeleri karar verilebilir kümelerle aynıdır (@thm:cenum-complement). Aynısı, eşleme fonksiyonu (@alg:rgm-pair) aracılığıyla $\mathbb{N}^k$ üzerinde de geçerlidir. $\Sigma_0$ ya da $\Pi_0$ bağıntısı, karar verilebilir bir bağıntı demektir.
 
 ## Daraltma
 
 ::: proposition prop:ahier-contraction (Daraltma)
 1. $D$ karar verilebilir ise $\exists y \, \exists z \, D(x, y, z) \iff \exists w \, D(x, \pi_1(w), \pi_2(w))$ ve $\forall y \, \forall z \, D(x, y, z) \iff \forall w \, D(x, \pi_1(w), \pi_2(w))$ olur ve matrisler karar verilebilirdir. Bu yüzden karar verilebilir bir bağıntının önünde yer alan, aynı türden niceleyicilerden oluşan $n$ dönüşümlü blok, ilk blok $\exists$ ise bir $\Sigma_n$ bağıntısı, ilk blok $\forall$ ise bir $\Pi_n$ bağıntısı tanımlar.
-2. Bir bağıntı ancak ve ancak $\mathfrak{N}$ içinde, sınırlı bir formülün (@def:pa-delta-zero) önünde ilk bloğu $\exists$ olan $n$ dönüşümlü sınırsız niceleyici bloğu bulunan bir formülle tanımlanıyorsa $\Sigma_n$'dir. Aynısı, ilk bloğu $\forall$ olan $\Pi_n$ için de geçerlidir.
+2. Bir bağıntı ancak ve ancak $\mathfrak{N}$ içinde, sınırlı bir formülün (@def:pa-delta-zero) önünde ilk bloğu $\exists$ olan $n$ dönüşümlü sınırsız niceleyici bloğu bulunan bir formülle tanımlanıyorsa $\Sigma_n$'dir. Aynısı, ilk blok $\forall$ olmak üzere $\Pi_n$ için de geçerlidir.
 :::
 
 ::: proof
@@ -75,9 +75,9 @@ $n \ge 1$ olsun.
 ::: proof
 Madde 1: $D(f(x), y)$ karar verilebilirdir.
 
-Madde 2, $\wedge$ ve $\vee$ için: bağlı değişkenler birbirinden farklı olduğunda $(\exists y_1 \forall y_2 \cdots D) \wedge (\exists u_1 \forall u_2 \cdots D')$ ifadesi $\exists y_1 \, \exists u_1 \, \forall y_2 \, \forall u_2 \cdots (D \wedge D')$ ifadesine denktir ve @prop:ahier-contraction çiftleri birleştirir. Öne konan bir $\exists y$ ilk bloğa katılır.
+Madde 2, $\wedge$ ve $\vee$ için: bağlı değişkenler birbirinden farklı olduğunda $(\exists y_1 \forall y_2 \cdots D) \wedge (\exists u_1 \forall u_2 \cdots D')$ ifadesi $\exists y_1 \, \exists u_1 \, \forall y_2 \, \forall u_2 \cdots (D \wedge D')$ ifadesine denktir ve @prop:ahier-contraction ikilileri birleştirir. Öne konan bir $\exists y$ ilk bloğa katılır.
 
-Sınırlı niceleyiciler için, $n \ge 0$ üzerinde tümevarımla $\Sigma_n$ ve $\Pi_n$ sınıflarının $\forall y < z$ ve $\exists y < z$ altında kapalı olduğunu ispatlarız. $n = 0$ için bir program $z$ durumu kontrol eder. $n \ge 1$ olsun. Bir $\Sigma_n$ bağıntısı, $P$ bir $\Pi_{n - 1}$ bağıntısı olmak üzere $\exists v \, P$ biçimindedir. O zaman
+Sınırlı niceleyiciler için, $n \ge 0$ üzerinde tümevarımla $\Sigma_n$ ve $\Pi_n$ sınıflarının $\forall y < z$ ve $\exists y < z$ altında kapalı olduğunu ispatlarız. $n = 0$ için bir program $z$ tane durumu kontrol eder. $n \ge 1$ olsun. Bir $\Sigma_n$ bağıntısı, $P$ bir $\Pi_{n - 1}$ bağıntısı olmak üzere $\exists v \, P$ biçimindedir. O zaman
 $$ \forall y < z \, \exists v \, P(x, y, v) \iff \exists s \, \forall y < z \, P(x, y, \operatorname{entry}(s, y + 1)). $$
 Soldan sağa, $v_0, \dots, v_{z - 1}$ tanıklarını tek bir $s$ dizisi olarak kodlayın (@thm:rgm-sequence-coding). $P(x, y, \operatorname{entry}(s, y + 1))$ bağıntısı, 1. madde ve tümleyenler gereğince $\Pi_{n - 1}$ bağıntısıdır ($n = 1$ iken doğrudan). Tümevarım varsayımı gereğince onun $\forall y < z$ hâli de öyledir. Ayrıca $\exists y < z \, \exists v \, P \iff \exists v \, \exists y < z \, P$ olur ve bu, $\Pi_{n - 1}$ için tümevarım varsayımı gereğince $\Sigma_n$ bağıntısıdır. $\Pi_n$ durumu bunun dualidir ve tümleyenlerle çıkar.
 

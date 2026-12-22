@@ -1,5 +1,6 @@
 # The labels of figs/F5/f5-cenum-landscape.py in Turkish.
 '$\text{all sets}$': '$\text{tüm kümeler}$'
+'$\text{c.e.}$': '$\text{h.s.}$'
 '$\text{co-c.e.}$': '$\text{ko-h.s.}$'
-'$\text{decidable}$': '$\text{karar ver.}$'
-'$\text{evens}$': '$\text{çiftler}$'
+'$\text{decidable}$': '$\text{karar verilebilir}$'
+'$\text{evens}$': '$\text{çift sayılar}$'

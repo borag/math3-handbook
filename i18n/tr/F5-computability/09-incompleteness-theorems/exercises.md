@@ -16,7 +16,7 @@ Bu formüllerden hangileri $\Sigma_1$ formülüdür ve hangileri $\mathfrak{N}$ 
 :::
 
 ::: exercise exr:ginc-composite {level=1}
-$\mathfrak{N}$ içinde bileşik sayıları tanımlayan sınırlı bir $\gamma(x)$ formülü yazın. $\mathsf{Q} \vdash \gamma(\overline{91})$ ve $\mathsf{Q} \vdash \neg \gamma(\overline{13})$ olduğunu açıklayın.
+$\mathfrak{N}$ içinde bileşik sayıları tanımlayan sınırlı bir $\gamma(x)$ formülü yazın. $\mathsf{Q} \vdash \gamma(\overline{91})$ ve $\mathsf{Q} \vdash \neg \gamma(\overline{13})$ olmasının nedenini açıklayın.
 :::
 
 ::: exercise exr:ginc-two-plus-two {level=1}

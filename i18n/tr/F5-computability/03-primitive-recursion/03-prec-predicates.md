@@ -51,13 +51,13 @@ $$ \operatorname{quot}(x, d) = \mu q \le x \, [\, x < (q + 1) \cdot d \,], \qqua
 Şunlar ilkel özyinelemelidir:
 
 1. “$x$ asaldır” yüklemi;
-2. $p_0 = 2$, $p_1 = 3$, $p_2 = 5, \dots$ olacak biçimde asalları artan sırayla sıralayan $n \mapsto p_n$ fonksiyonu;
+2. $p_0 = 2$, $p_1 = 3$, $p_2 = 5, \dots$ olacak biçimde asalları artan sırayla listeleyen $n \mapsto p_n$ fonksiyonu;
 3. $p$'nin $x$ içindeki $\operatorname{ex}(p, x)$ üssü: $p \ge 2$ ve $x \ge 1$ için $p^e$'nin $x$'i böldüğü en büyük $e$; $x = 0$ ya da $p \le 1$ olduğunda $0$.
 :::
 
 ::: proof
 1. $x$, ancak ve ancak $x \ge 2$ ve $\forall d < x \, [\, d \le 1 \vee \operatorname{rem}(x, d) \ne 0 \,]$ ise asaldır. Bu, ilkel özyinelemeli yüklemler üzerinde sınırlı bir niceleyicidir.
-2. $p$ asal olsun. $p$'den küçük ya da ona eşit her $q$ asalı $p!$'i böler, dolayısıyla $p! + 1$'i böldüğünde $1$ kalanını bırakır. $p! + 1 \ge 2$ sayısının bir asal çarpanı vardır ve bu çarpan onlardan biri değildir. Yani bu çarpan $p$'den büyük ve en çok $p! + 1$ olan bir asaldır. Böylece $p$'den sonraki asal şudur:
+2. $p$ asal olsun. $p$'den küçük ya da ona eşit her $q$ asalı $p!$'i böler, dolayısıyla $p! + 1$'in $q$'ya bölümünden kalan $1$'dir. $p! + 1 \ge 2$ sayısının bir asal çarpanı vardır ve bu çarpan onlardan biri değildir. Yani bu çarpan $p$'den büyük ve en çok $p! + 1$ olan bir asaldır. Böylece $p$'den sonraki asal şudur:
 $$ \operatorname{next}(p) = \mu y \le p! + 1 \, [\, y > p \wedge y \text{ asal} \,], $$
 bu, sınırı ilkel özyinelemeli olan bir sınırlı minimizasyondur. O zaman $p_0 = 2$ ve $p_{n + 1} = \operatorname{next}(p_n)$ olur; bu, $g(n, p) = \operatorname{next}(p)$ ile $\operatorname{Rec}(2, g)$ özyinelemesidir.
 3. $p \ge 2$ ve $x \ge 1$ için $p^e > e$ olduğundan $p^{x + 1}$, $x$'i bölmez ve üs en çok $x$'tir. Yani $\operatorname{ex}(p, x) = \mu e \le x \, [\, \operatorname{rem}(x, p^{e + 1}) \ne 0 \,]$ olur ve durumlarla bir tanım, $x = 0$ ya da $p \le 1$ olduğunda değeri $0$ yapar.

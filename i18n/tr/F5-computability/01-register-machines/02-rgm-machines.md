@@ -53,11 +53,11 @@ Bir çalışma program ve girdi tarafından belirlenir: durma konfigürasyonu ol
 ::: algorithm alg:rgm-run (Bir programı çalıştırmak)
 1. girdi: bir $P = I_1, \dots, I_n$ programı, bir $x_1, \dots, x_k$ girdisi ve adım sayısı için bir $N$ sınırı
 2. $c \leftarrow (1; 0, x_1, \dots, x_k, 0, \dots, 0)$, $t \leftarrow 0$
-3. $c$ durma konfigürasyonu olmadığı sürece: $t = N$ ise durun ve çalışmanın $N$ adım sonra durmadığını bildirin; aksi hâlde $c \leftarrow c'$ ve $t \leftarrow t + 1$
+3. $c$ durma konfigürasyonu olmadığı sürece: $t = N$ ise durun ve çalışmanın $N$ adım sonra henüz durmadığını bildirin; aksi hâlde $c \leftarrow c'$ ve $t \leftarrow t + 1$
 4. $t$ değerini ve $c$'nin $R_0$ değerini döndürün
 :::
 
-$N$ sınırı vardır, çünkü bir çalışmanın durması gerekmez; $N$ ile herhangi bir çalışmanın başlangıcını izleyebiliriz. Paketin `Step` fonksiyonu bir komutu yerinde uygular. Yazmaç diliminin sonunun ötesindeki bir yazmaç $0$ tutar ve program o yazmacın adını ilk andığında dilim büyür.
+$N$ sınırı vardır, çünkü bir çalışma hiç durmayabilir; $N$ ile herhangi bir çalışmanın başlangıcını izleyebiliriz. Paketin `Step` fonksiyonu bir komutu yerinde uygular. Yazmaç diliminin sonunun ötesindeki bir yazmaç $0$ tutar ve program o yazmacın adını ilk andığında dilim büyür.
 
 ```go file=examples/F5/regm/regm.go region=step
 in := p[c.L-1]

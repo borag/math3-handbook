@@ -31,7 +31,7 @@ Bu türden sonlu bir komut listesine **algoritma** (algorithm) denir. Algoritma 
 
 1928'de Hilbert ve Ackermann yeni bir kapsamda bir algoritma istedi [@hilbert1928]. *Entscheidungsproblem* adlı karar problemi, birinci mertebeden mantığın herhangi bir formülünü alıp onun geçerli olup olmadığına sonlu sayıda adımda karar veren bir algoritma ister. Onu matematiksel mantığın ana problemi olarak adlandırdılar. Önerme mantığı için böyle bir algoritma vardır: F2'nin doğruluk tablosu (@alg:plf-truth-table), bir formülün $n$ değişkeninin $2^n$ atamasının hepsini dolaşır ve formülü her birinde hesaplar.
 
-F2'den Gödel'in tamlık teoremi, istenenin yarısını verir: bir formül geçerliyse, bütün türetimler üzerinde yapılan bir arama sonlu sayıda adımda bir türetim bulur. Formül geçerli değilse arama hiç bitmez. Bir algoritmanın iki durumda da cevap vermesi gerekir.
+F2'deki Gödel tamlık teoremi, istenenin yarısını verir: bir formül geçerliyse, bütün türetimler üzerinde yapılan bir arama sonlu sayıda adımda bir türetim bulur. Formül geçerli değilse arama hiç bitmez. Bir algoritmanın iki durumda da cevap vermesi gerekir.
 
 Church ve Turing 1936'da karar probleminin çözümü olmadığını ispatladı [@church1936; @turing1937]. F2 bu sonucu @cor:inc-church olarak belirtir ve “karar verilebilir” sözcüğünü gayriresmî bir anlamda alarak eksiklik teoreminden ispatlar. Bu cilt, anlamı kesin kılar.
 
@@ -42,7 +42,7 @@ Bir problemin algoritması olduğunu göstermek için bir algoritma yazmak ve on
 1. Hakkında teorem ispatlayacak kadar dar olmalıdır: nesneleri basit ve türce az olmalıdır, böylece hepsi hakkında aynı anda akıl yürütülebilsin.
 2. Henüz kimsenin yazmadığı algoritmalar dahil her algoritmayı kapsayacak kadar geniş olmalıdır. Aksi hâlde, tanımın hiçbir nesnesinin bir problemi çözmediğini gösteren bir ispat, genel olarak algoritmalar hakkında hiçbir şey söylemez.
 
-Bu bölüm, birinci isteği, programları üç tür komuttan oluşan bir makineyle karşılar. İkinci istek ispatlanamaz, çünkü “her algoritma” matematiksel bir sınıf değildir. Bölüm 2 ile 5 arası bunu destekleyen bulgular sunar: dört farklı biçimde tanımlanan dört hesaplama modeli tamamen aynı fonksiyonları hesaplar. Bölüm 4'teki Church-Turing tezinin içeriği budur.
+Bu bölüm, birinci isteği, programları üç tür komuttan oluşan bir makineyle karşılar. İkinci istek ispatlanamaz, çünkü “her algoritma” matematiksel bir sınıf değildir. Bölüm 2-5 bunu destekleyen bulgular sunar: dört farklı biçimde tanımlanan dört hesaplama modeli tamamen aynı fonksiyonları hesaplar. Bölüm 4'teki Church-Turing tezinin içeriği budur.
 
 Bir algoritmanın betimlemesinin iki özelliği hemen önem kazanacak. Zaman ya da bellek için önceden belirlenmiş bir sınır yoktur, bu yüzden bir çalışma sonsuza kadar sürebilir ve bir tanım buna izin vermelidir. Sonsuza kadar süren bir çalışma cevap vermez, bu yüzden algoritmaların hesapladığı fonksiyonlar, çalışmanın durduğu yerde tanımlı olan kısmi fonksiyonlardır.
 

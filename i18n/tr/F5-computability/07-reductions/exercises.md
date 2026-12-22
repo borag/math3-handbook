@@ -56,7 +56,7 @@ Post, teoremini iki harf üzerindeki dominolar için ispatladı. Bunu @thm:rice-
 1. `Search` fonksiyonunu @fig:rice-pcp içindeki örnekte ve onun ilk üç dominosunda $30$ sınırıyla çalıştırın.
 2. İki durumlu meşgul kunduz için boş şerit üzerinde `FromTM` ile örneği kurun. $18$ domino olduğunu ve ilk domino sabitlendiğinde `Search` fonksiyonunun $35$ dominoluk bir eşleşme bulduğunu kontrol edin. Eşleşmenin kelimesini $\#$ harflerinde kesin ve blokları çalışmanın izi ile karşılaştırın.
 3. `ToPCP` uygulayın ve yeniden arayın. Eşleşmede kaç domino ve kaç harf var?
-4. `Derive` fonksiyonunu `ThueFromTM` üzerinde $[A]$ konumundan çalıştırın ve adımları sayın.
+4. `Derive` fonksiyonunu `ThueFromTM` üzerinde $[A]$ kelimesinden çalıştırın ve adımları sayın.
 :::
 
 ::: exercise exr:rice-lean {level=2 lean=true}

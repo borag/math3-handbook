@@ -24,7 +24,7 @@ Ayrıca $f$, ancak ve ancak tam ve hesaplanabilir ise tam özyinelemelidir.
 
 @fig:murec-opening içindeki her ok bir derleyicidir: bir modeldeki bir tanımı, aynı fonksiyonu veren başka bir modeldeki bir tanıma çevirir. Bölüm 2'nin ve @sec:murec-to-machines içindeki derleyiciler, `tm` ve `mu` paketlerinin yaptığı gibi çalıştırılabilen programlardır. Yazmaç programlarından özyinelemeli terimlere giden ok da bir derleyicidir: $U(\mu s \, [\, T_k(e, x, s) \,])$ terimi $e$'den yazılır; $T_k$ ve $U$ bütün programlar için bir kez sabitlenmiştir.
 
-Üç sınıf birbiriyle uyuştuğu için bu cilt *hesaplanabilir*, *kısmi özyinelemeli* ve *Turing hesaplanabilir* sözcüklerini aynı kısmi fonksiyonlar için kullanır ve bir akıl yürütmeyi en kısa yapan modeli seçer. Hesaplanabilir tam bir fonksiyon, tam özyinelemeli bir fonksiyonla aynıdır. Gösterge fonksiyonu hesaplanabilir olan bir kümeye *karar verilebilir* denir (@def:rgm-decidable). Bu, @def:murec-total-recursive anlamında *özyinelemeli* olmakla aynıdır.
+Üç sınıf birbiriyle uyuştuğu için bu cilt *hesaplanabilir*, *kısmi özyinelemeli* ve *Turing hesaplanabilir* sözcüklerini aynı kısmi fonksiyonlar için kullanır ve bir akıl yürütmeyi en kısa yapan modeli seçer. Hesaplanabilir bir tam fonksiyon, tam özyinelemeli bir fonksiyonla aynıdır. Gösterge fonksiyonu hesaplanabilir olan bir kümeye *karar verilebilir* denir (@def:rgm-decidable). Bu, @def:murec-total-recursive anlamında *özyinelemeli* olmakla aynıdır.
 
 ## Dizgiler, tam sayılar ve listeler
 
@@ -34,7 +34,7 @@ Modeller sayılar üzerinde hesap yapar ve Bölüm 1'in kodları hesapları öte
 Kodların aşağıdaki fonksiyonları ilkel özyinelemelidir.
 
 1. $\{1, \dots, b\}$ üzerindeki dizgiler için: son harf, son harf çıkarılmış kalan, sona bir harf ekleme, uzunluk ve birleştirme.
-2. Bir dizginin iki kodu arasındaki dönüşümler: $\operatorname{str}_b(w)$'den $\operatorname{code}(w)$'ye, yani $w$'nin harf dizisi olarak kodundan, ve geri.
+2. Bir dizginin iki kodu arasındaki dönüşümler: $\operatorname{str}_b(w)$'den $\operatorname{code}(w)$'ye, yani $w$'nin harf dizisi olarak koduna, ve oradan geriye.
 3. Tam sayılar için: $\zeta$ kodları üzerinde işaret, mutlak değer, toplama, çıkarma ve çarpma.
 4. Listeler için: uzunluk, $i$. eleman, öne bir eleman ekleme, birleştirme ve tersine çevirme.
 :::

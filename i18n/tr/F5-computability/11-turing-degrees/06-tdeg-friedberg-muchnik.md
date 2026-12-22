@@ -16,13 +16,13 @@ $A \not\le_T B$ ve $B \not\le_T A$ olacak şekilde h.s. $A$ ve $B$ kümeleri var
 *Gereksinimler* şunlardır: $R_{2e}$: $\chi_A \ne \varphi^B_e$ ve $R_{2e + 1}$: $\chi_B \ne \varphi^A_e$, burada $e \in \mathbb{N}$. $i < j$ ise $R_i$'nin önceliği $R_j$'ninkinden *daha yüksektir*. Aşağıdaki inşada $R_i$ bir *tanık* $x_i$ tutar. Bu, $R_i$'nin $\chi \ne \varphi$ olmasını sağlamaya çalıştığı bir sayıdır. $R_i$ harekete geçtiğinde $r_i$ *kısıtını* kaydeder. Bu, çalışmasının kullanımıdır. Bir gereksinim tanığını kaybettiğinde *sıfırlanır*. Harekete geçtikten sonra sıfırlanırsa *zarar görür*.
 :::
 
-Gereksinimler arasındaki çatışmaları bir öncelik sırasıyla çözen inşaya **öncelik yöntemi** (priority method) denir. @fig:tdeg-requirements içindeki resim ilk gereksinimleri sıralar.
+Gereksinimler arasındaki çatışmaları bir öncelik sırasıyla çözen inşaya **öncelik yöntemi** (priority method) denir. @fig:tdeg-requirements içindeki resim ilk gereksinimleri listeler.
 
 ::: figure fig:tdeg-requirements {fig=f5-tdeg-requirements width=0.95}
 Soldan sağa öncelik sırasıyla ilk sekiz gereksinim. Her biri bir kümeyi kâhini olarak okur ve tanığını öbür kümeye koyabilir. $R_i$ yalnızca sağındaki gereksinimlere zarar verebilir.
 :::
 
-$\varphi^{Y}_e(x)[s]$, $e$ kâhinli programının $Y$ kâhiniyle $x$ üzerindeki en çok $s$ adımlık çalışmasını göstersin. Çift $i = 2e$ için $R_i$'nin *kendi* kümesi $A$, kâhin kümesi $B$'dir. Tek $i = 2e + 1$ için bunlar $B$ ve $A$'dır. Bir sayı en az $1$ ise ve o aşamaya kadar kullanılan her sayıdan büyükse o aşamada *tazedir*. Kullanılan sayılar her tanık, $A$ ya da $B$'nin her elemanı ve her kısıttır.
+$\varphi^{Y}_e(x)[s]$, $e$ kâhinli programının $Y$ kâhiniyle $x$ üzerindeki en çok $s$ adımlık çalışmasını göstersin. Çift sayı olan $i = 2e$ için $R_i$'nin *kendi* kümesi $A$, kâhin kümesi $B$'dir. Tek sayı olan $i = 2e + 1$ için bunlar $B$ ve $A$'dır. Bir sayı en az $1$ ise ve o aşamaya kadar kullanılan her sayıdan büyükse o aşamada *tazedir*. Kullanılan sayılar her tanık, $A$ ya da $B$'nin her elemanı ve her kısıttır.
 
 ::: algorithm alg:tdeg-friedberg-muchnik (Friedberg-Muchnik inşası)
 Başlangıçta $A_0 = B_0 = \emptyset$ olur ve hiçbir gereksinimin tanığı yoktur. $s = 1, 2, \dots$ aşamasında:
@@ -61,7 +61,7 @@ Her $i$ için $R_i$ yalnızca sonlu sayıda aşamada harekete geçer, yalnızca 
 ::: proof
 $i$ üzerinde tümevarımla her $i$ için şunu gösteririz: $R_i$ yalnızca sonlu sayıda aşamada harekete geçer. $i \ge 0$ olsun ve bunun her $j < i$ için doğru olduğunu varsayalım. $i = 0$ için böyle bir $j$ yoktur. Sonrasında $j < i$ olan hiçbir $R_j$'nin harekete geçmediği bir $s_0 > i$ aşaması alalım. $R_i$ yalnızca $j < i$ olan bir $R_j$ harekete geçtiğinde sıfırlanır, bu yüzden $s_0$'dan sonra sıfırlanmaz. Böylece $s_0 + 1$ aşamasından itibaren tek bir $x$ tanığı tutar, en çok bir kez daha harekete geçer ve sonlu kez harekete geçmiş olur. Sonlu kez de sıfırlanır.
 
-Şimdi $i = 2e$ olsun ve son tanığı $x$ olsun. $i$'nin tek olduğu durum aynıdır. $x$ son tanık olduğundan, $R_i$ $x$'i aldıktan sonra $j < i$ olan hiçbir $R_j$ harekete geçmez. Tanıklar taze olduğundan her sayı yalnızca bir gereksinimin tanığıdır.
+Şimdi $i = 2e$ olsun ve son tanığı $x$ olsun. $i$'nin tek sayı olduğu durum aynıdır. $x$ son tanık olduğundan, $R_i$ $x$'i aldıktan sonra $j < i$ olan hiçbir $R_j$ harekete geçmez. Tanıklar taze olduğundan her sayı yalnızca bir gereksinimin tanığıdır.
 
 *Durum 1: $R_i$, $x$ ile harekete geçer*; bunu $s_1$ aşamasında, $r$ kullanımıyla yapar. O zaman $x \in A$ olur ve $\varphi^{B_{s_1}}_e(x) = 0$ olur. $s_1$'den sonra $B$'ye giren sayılar, $s_1$'den sonra seçilmiş $j > i$ olan $R_j$ gereksinimlerinin tanıklarıdır, bu yüzden tazedirler ve $r$'den büyüktürler. Böylece $B$ ile $B_{s_1}$, $r$'nin altında aynıdır ve @prop:ahier-use gereğince $\varphi^B_e(x) = 0 \ne 1 = \chi_A(x)$ olur.
 
@@ -80,12 +80,12 @@ Tüm çalışmalar $s$ adımdan sonra durduğundan her aşama sonlu bir hesaplam
 - $3$ ve $4$. aşamalar: `Zero` hemen durur, bu yüzden $R_2$ tanığı $3$'ü $A$'ya, $R_3$ ise $4$'ü $B$'ye koyar, kullanım $0$'dır.
 - $5$. aşama: `Wait`, $2$ üzerinde $A = \{ 3 \}$ kâhiniyle $2$ ve $3$'ü sorar ve durur. $R_1$, $2$'yi $4$ kısıtıyla $B$'ye koyar ve $R_2$ ile $R_3$'e zarar verir. $3$ ve $4$ sayıları $A$ ve $B$'de kalır.
 - $6$. aşama: `Wait`, $1$ üzerinde $B = \{ 2, 4 \}$ ile $3$ kullanımıyla durur. $R_0$, $1$'i $4$ kısıtının altında $A$'ya koyar ve $R_1$'e zarar verir.
-- $7$ ile $10$ arasındaki aşamalar: $R_2$ tanık $11$ ile, $R_1$ tanık $10$ ve kullanım $12$ ile harekete geçer ve bu $R_2$'ye yeniden zarar verir. Sonra $R_2$ tanık $21$ ile, $R_3$ tanık $27$ ile harekete geçer.
+- $7$'den $10$'a kadar olan aşamalar: $R_2$ tanık $11$ ile, $R_1$ tanık $10$ ve kullanım $12$ ile harekete geçer ve bu $R_2$'ye yeniden zarar verir. Sonra $R_2$ tanık $21$ ile, $R_3$ tanık $27$ ile harekete geçer.
 
 `NextIn`, $y \ge x \ge 1$ olan bir sayı verir, asla $0$ vermez, bu yüzden $R_4$ ve $R_5$ hiç harekete geçmez. Bunlar, tanıkları kümenin dışında kaldığı için sağlanır. `Loop` hiç durmaz, bu yüzden $R_6$ ve $R_7$ de hiç harekete geçmez. Sonunda $A = \{ 1, 3, 11, 21 \}$ ve $B = \{ 2, 4, 10, 27 \}$ olur. $R_1$ bir kez, $R_2$ iki kez, $R_3$ bir kez zarar görür.
 
 ::: figure fig:tdeg-run {fig=f5-tdeg-run width=1.0}
-`FriedbergMuchnik` fonksiyonunun `Opponents` karşısında $12$ aşamalık çalışması. Her satır, bir eylemin olduğu bir aşamadır: harekete geçen gereksinim, $A$ ya da $B$'ye koyduğu sayı ve çalışmasının kullanımı. Son sütun, zarar verdiği gereksinimleri sıralar.
+`FriedbergMuchnik` fonksiyonunun `Opponents` karşısında $12$ aşamalık çalışması. Her satır, bir eylemin olduğu bir aşamadır: harekete geçen gereksinim, $A$ ya da $B$'ye koyduğu sayı ve çalışmasının kullanımı. Son sütun, zarar verdiği gereksinimleri listeler.
 :::
 
 ::: figure fig:tdeg-injury {fig=f5-tdeg-injury width=1.0}

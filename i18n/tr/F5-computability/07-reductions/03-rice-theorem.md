@@ -12,7 +12,7 @@ reviewed_by: ""
 Her $a$ ve $b$ için $a \in A$ ve $\varphi_a = \varphi_b$ ise $b \in A$ oluyorsa, $A \subseteq \mathbb{N}$ kümesine **indis kümesi** (index set) denir. Buna denk olarak, tek argümanlı kısmi hesaplanabilir fonksiyonlardan oluşan bir $\mathcal{C}$ kümesi için $A = \{ e : \varphi_e \in \mathcal{C} \}$ olur. İndis kümesi $\emptyset$ ya da $\mathbb{N}$ ise *aşikârdır*.
 :::
 
-$\mathrm{Tot}$, $E$ ve $\{ e : \varphi_e(0) \downarrow \}$ birer indis kümesidir. En çok $10$ komutu olan programların kümesi indis kümesi değildir: dolgu lemması (@prop:halt-padding) gereğince, $10$ komutlu bir program ile $11$ komutlu bir programın fonksiyonu aynı olabilir.
+$\mathrm{Tot}$, $E$ ve $\{ e : \varphi_e(0) \downarrow \}$ birer indis kümesidir. En çok $10$ komutu olan programların kümesi indis kümesi değildir: dolgu lemması (@prop:halt-padding) gereğince, $10$ komutlu bir programla aynı fonksiyonu hesaplayan $11$ komutlu bir program vardır.
 
 ::: theorem thm:rice-rice (Rice teoremi)
 Karar verilebilir bir indis kümesi aşikârdır. Daha kesin söylersek, $A$ bir indis kümesi ve $\emptyset \ne A \ne \mathbb{N}$ ise $K \le_1 A$ ya da $K \le_1 \mathbb{N} \setminus A$ olur.
@@ -38,7 +38,7 @@ Rice teoreminin ispatındaki $P_{h(x)}$ programı; $u \notin A$ ve $a \in A$. Ö
 
 Rice teoremi yalnızca indis kümelerinden söz eder. Bir programın metni ya da çalışma süresi hakkındaki sorulara çoğu zaman karar verilebilir. $P_e$'nin en çok $10$ komutu olup olmadığına, $R_5$ yazmacını kullanıp kullanmadığına ve $0$ girdisinde $100$ adım içinde durup durmadığına karar verilebilir. İlk ikisi programı okur, üçüncüsü onu $100$ adım çalıştırır.
 
-Teorem ayrıca aşikâr olmayan her indis kümesinin $K$ kadar zor olduğunu, daha zor olmadığını da söylemez. $\mathrm{Tot}$ daha zordur, Bölüm 8 bunu gösterir ve Bölüm 10 bu tür kümeleri bir hiyerarşiye yerleştirir. Teorem tek bir programa da uygulanmaz: her sabit $e$ için $e \in A$ sorusunun bir cevabı vardır ve $\{ e \}$ kümesi karar verilebilirdir. Karar verilemezlik, bir soru ailesi hakkında bir gerçektir.
+Teorem ayrıca aşikâr olmayan her indis kümesinin tam $K$ kadar zor olduğunu, yani daha zor olmadığını da söylemez. $\mathrm{Tot}$ daha zordur, Bölüm 8 bunu gösterir ve Bölüm 10 bu tür kümeleri bir hiyerarşiye yerleştirir. Teorem tek bir programa da uygulanmaz: her sabit $e$ için $e \in A$ sorusunun bir cevabı vardır ve $\{ e \}$ kümesi karar verilebilirdir. Karar verilemezlik, bir soru ailesi hakkında bir gerçektir.
 
 Mathlib, teoremi kendi kodları için `ComputablePred.rice` adıyla ispatlar. `ComputablePred.rice₂` biçimi şöyle okunur: hesaplanan fonksiyonların eşitliğine saygı gösteren, karar verilebilir bir $C$ kod kümesi ya her kodu içerir ya da hiçbirini içermez. @exr:rice-lean bunu Lean'de kullanır.
 

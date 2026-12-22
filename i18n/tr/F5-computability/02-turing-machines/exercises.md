@@ -74,7 +74,7 @@ $P$, $R_0, \dots, R_m$ yazmaçlarına sahip ve $x_1, \dots, x_k$ girdisi üzerin
 @prop:turm-two-counters ispatını tamamlayın.
 
 1. $A$ yazmacını $p$ ile çarpan makroyu bir geçici $B$ yazmacıyla yazın. “$p$, $A$'yı bölüyorsa $A$'yı $p$'ye bölüp devam et; bölmüyorsa $A$'yı değiştirmeden $k$. satıra git” makrosunu yazın. Kalanı bir yazmaçta değil, satır numarasında tutun.
-2. $R_0, \dots, R_m$ yazmaçlı bir programı, taslaktaki gibi iki yazmaçlı bir programa çevirin ve adımlar üzerinde tümevarımla bu programın $N = 2^{r_0} 3^{r_1} \cdots p_m^{r_m}$ sayısını koruduğunu ispatlayın.
+2. $R_0, \dots, R_m$ yazmaçlı bir programı, taslaktaki gibi iki yazmaçlı bir programa çevirin ve adımlar üzerinde tümevarımla bu programın bir yazmacında $N = 2^{r_0} 3^{r_1} \cdots p_m^{r_m}$ sayısını tuttuğunu ispatlayın.
 3. $2^x$ sayısını $3^x$ sayısına çeviren başlangıcı ve $N$ sayısını $2^{r_0}$ sayısına çeviren sonu yazın.
 :::
 
@@ -83,7 +83,7 @@ Turing'in makalesinin [@turing1937] 1'den 3'e kadar olan kısımlarını okuyun.
 
 1. Turing'in ilk makinesi boş şeride $0 \sqcup 1 \sqcup 0 \sqcup 1 \cdots$ yazar ve hiç durmaz. Tablosunu @def:turm-machine biçiminde yazın ve uzay-zaman diyagramının ilk satırlarını çizin.
 2. Turing simgeleri yalnızca bir hücre atlayarak, yani “F-karelerine” yazar ve aradaki hücreleri işaretler için kullanır. Neden? Bu bölümdeki hangi makine işaretleri aynı biçimde kullanır?
-3. Turing, sonsuz sayıda $0$ ve $1$ yazan makineye dairesiz der. İkili basamaklarını dairesiz bir makine yazıyorsa gerçek sayıyı hesaplanabilir sayar. Bu bölümde bir makine durarak bir değer hesaplar. $1^n$ girdisinden $n$. basamağı hesaplayan bu bölümdeki bir makineyi Turing anlamında dairesiz bir makineye nasıl çevireceğinizi ve tersini gösterin. Turing'in yazdığı bir basamağı bir daha silmediğini kullanın.
+3. Turing, sonsuz sayıda $0$ ve $1$ yazan makineye dairesiz der. İkili basamaklarını dairesiz bir makinenin yazdığı gerçek sayıya da hesaplanabilir der. Bu bölümde bir makine durarak bir değer hesaplar. $1^n$ girdisinden $n$. basamağı hesaplayan bu bölümdeki bir makineyi Turing anlamında dairesiz bir makineye nasıl çevireceğinizi ve tersini gösterin. Turing'in yazdığı bir basamağı bir daha silmediğini kullanın.
 :::
 
 ::: exercise exr:turm-minsky1961 {level=4 source=minsky1961}
@@ -98,7 +98,7 @@ Minsky'nin Post'un etiket problemi hakkındaki makalesini [@minsky1961] okuyun.
 
 1. @sec:turm-machine kısmında verilen Add adım sayılarını ve @sec:turm-examples kısmında verilen Succ, Copy ve Pal adım sayılarını, uzunluğu en çok $10$ olan bütün kelimeler üzerinde kontrol edin.
 2. $n = 1, 2, 3$ için `Search(n, 50)` çalıştırın ve @sec:turm-busy-beaver kısmındaki alt sınırları kontrol edin. Şampiyonları çalıştırın ve uzay-zaman diyagramlarını `Diagram` ile çizin.
-3. Mult makinesini `FromRegm` ile derleyin, durum sayısını ve birkaç girdi üzerindeki adım sayısını sayın ve Bölüm 1'deki Mult adımlarıyla karşılaştırın.
+3. Mult programını `FromRegm` ile derleyin, durum sayısını ve birkaç girdi üzerindeki adım sayısını sayın ve Bölüm 1'deki Mult adımlarıyla karşılaştırın.
 :::
 
 ::: exercise exr:turm-lean {level=2 lean=true}

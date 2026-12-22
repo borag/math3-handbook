@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mult şimdiden dokuz komuta ihtiyaç duyuyor ve asal sayıları sınayan bir program çok daha fazlasını isterdi. Programcılar bu tür programları komut komut yazmaz. Komut bloklarının yerine geçen satırlar yazarlar ve açıcı denen bir program bu satırları komutlara dönüştürür. Bu kısım, goto, clear, copy ve call olmak üzere dört satırı tanımlar ve açıcının programın anlamını koruduğunu ispatlar. Bundan sonra bu satırları serbestçe kullanabiliriz.
+Mult şimdiden dokuz komuta ihtiyaç duyuyor ve bir sayının asal olup olmadığını test eden bir program çok daha fazlasını isterdi. Programcılar bu tür programları komut komut yazmaz. Komut bloklarının yerine geçen satırlar yazarlar ve açıcı denen bir program bu satırları komutlara dönüştürür. Bu kısım, goto, clear, copy ve call olmak üzere dört satırı tanımlar ve açıcının programın anlamını koruduğunu ispatlar. Bundan sonra bu satırları serbestçe kullanabiliriz.
 
 ## Dört makro
 
@@ -57,7 +57,7 @@ Paketin `ExpandK` fonksiyonu, girdi sayısı verildiğinde bunu gerçekleştirir
 1. $\operatorname{Expand}(M)$'nin bir konfigürasyonuna, sıradaki komutu bir $a_j$ blok başı ya da $a_{n + 1}$ olduğunda ve $R_z = R_t = 0$ olduğunda *temiz* diyelim. $z$ yazmacı hiç artırılmaz, bu yüzden baştan sona $0$ tutar. $t$'yi kullanan her blok onu $0$'da bırakır. Temiz bir konfigürasyonda başlayan bir bloğun, satırının $R_0, \dots, R_m$ yazmaçlarına yaptığı şeyi yaptığını satır satır kontrol ederiz. Blok sonra, $M$'nin bir sonraki gittiği satırın bloğunun başında temiz bir konfigürasyonda biter. Bir komut ve goto için bu tanımın kendisidir. clear ve copy için yukarıdaki döngülerin sayımıdır. Bir çağrı için blok önce $u_0, \dots, u_q$ yazmaçlarını temizler. Böylece $Q$'nun yeniden adlandırılmış kopyası, girdisi $u_1, \dots, u_j$ içinde ve diğer yazmaçlarında $0$ olacak şekilde başlar, tıpkı $Q$'nun bir çalışması gibi. Adımları bu durumda $Q$'nun çalışmasının yeniden adlandırılmış adımlarıdır, dolayısıyla o çalışma durmuyorsa blok da sonsuza kadar sürer. Çalışma durduğunda blok değeri $R_s$'ye kopyalar. Gerçekleştirilen satır sayısı üzerinden tümevarımla, $\operatorname{Expand}(M)$'nin çalışması $M$'nin çalışmasıyla satır satır eşleşen temiz konfigürasyonlardan geçer. $M$, $1, \dots, n$ dışında bir satıra gittiğinde ya da $\mathrm{halt}$ ile karşılaştığında $\operatorname{Expand}(M)$ de $a_{n + 1}$'e atlar ya da $\mathrm{halt}$ ile karşılaşır ve durur.
 2. İlk cümle, değer her iki çalışmada da $R_0$'da olduğu için 1. maddeden çıkar. Bileşke için $G_1, \dots, G_j$ ve $F$, sırasıyla $g_1, \dots, g_j$ ve $f$'yi hesaplayan programlar olsun. Şu makro program
 $$ R_{k + 1} \leftarrow G_1(R_1, \dots, R_k),\ \dots,\ R_{k + j} \leftarrow G_j(R_1, \dots, R_k),\ R_0 \leftarrow F(R_{k + 1}, \dots, R_{k + j}),\ \mathrm{halt} $$
-bazı $g_i(x)$ tanımsız olduğunda sonsuza kadar çalışır. Aksi hâlde $f(g_1(x), \dots, g_j(x))$ tanımlıysa $R_0$'da bu değerle durur, tanımsızsa sonsuza kadar çalışır.
+$g_i(x)$ değerlerinden en az biri tanımsız olduğunda sonsuza kadar çalışır. Aksi hâlde $f(g_1(x), \dots, g_j(x))$ tanımlıysa $R_0$'da bu değerle durur, tanımsızsa sonsuza kadar çalışır.
 :::
 
 Paketin `TestExpand` testi birçok makro programı iki yoldan çalıştırır: her satırı anlamına göre gerçekleştiren `RunMacro` ile ve açılım üzerinde `Run` ile. Sonunda yazmaçları karşılaştırır.
@@ -69,7 +69,7 @@ Bir akış şeması, bir programı oklarla bağlanmış kutular olarak çizer. H
 Örneğin $x \mapsto x^2$ karesi, $R_0 \leftarrow \mathrm{Mult}(R_1, R_1)$, $\mathrm{halt}$ makro programıyla hesaplanabilirdir. Akış şeması iki kutudur ve açılımı, kimsenin yazmasına gerek olmayan birkaç düzine komutluk bir programdır.
 
 ::: check chk:rgm-macros
-1. $\mathrm{clear}(1), \mathrm{inc}(1), \mathrm{halt}$ makro programını düz komutlara açın. Hangi yazmaçları kullanıyor?
+1. $\mathrm{clear}(1), \mathrm{inc}(1), \mathrm{halt}$ makro programını sade komutlara açın. Hangi yazmaçları kullanıyor?
 2. $\mathrm{copy}(r, s)$ açılımı neden $t$ geçici yazmacına ihtiyaç duyar? “$R_r$'yi $R_s$'ye taşı” ile ne ters gider?
 3. Çağrı bloğu, $u_0, \dots, u_q$ yazmaçlarını neden yalnızca çalışmanın başında bir kez değil, her başladığında temizler?
 :::

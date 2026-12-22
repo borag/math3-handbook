@@ -43,10 +43,10 @@ Karar verilebilir bir $R$ için $\psi$, $\chi_R$ gösterge fonksiyonunu temsil e
 
 Böylece F2'nin köşegen lemması (@thm:inc-diagonal) ve orada onun üzerine kurulan her şey artık ispatlara dayanır. $\psi$ formülü, bir sonraki kısmın fikrini zaten içerir. Altında rakibi olmayan bir tanık ister ve @lem:ginc-order, $\mathsf{Q}$'nun bu ikisini karşılaştırmasını sağlar.
 
-Kısmi hesaplanabilir bir fonksiyon için aynı $\psi$ daha azını verir. $f(n)$ tanımsız olduğunda $\mathsf{Q}$ hiçbir $\psi(\bar{n}, \bar{m})$ cümlesini ispatlamaz, ama onları çürütmesi de gerekmez.
+Kısmi hesaplanabilir bir fonksiyon için aynı $\psi$ daha azını verir. $f(n)$ tanımsız olduğunda $\mathsf{Q}$ hiçbir $\psi(\bar{n}, \bar{m})$ cümlesini ispatlamaz, ama onları çürütmeyebilir de.
 
 ::: check chk:ginc-representability
 1. $\mathsf{Q}$ neden $a + \bar{2} = S(S(a))$ eşitliğini ispatlar? Aynı ispat $\bar{2} + a$ için neye ihtiyaç duyardı?
-2. İspatta $\theta$ neden $y < S(w)$ çarpanını içerir?
+2. İspatta $\theta$ neden $y < S(w)$ bileşenini içerir?
 3. @lem:ginc-order kullanarak $\mathsf{Q} \vdash x \preceq \bar{2} \vee \bar{3} \preceq x$ olduğunu gösterin.
 :::

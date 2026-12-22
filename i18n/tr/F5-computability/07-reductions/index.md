@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 6, tek bir problemin, yani durma kümesi $K$'nın, karar verilemez olduğunu ispatladı. Bu bölüm bu sonucu tek bir yöntemle başka problemlere taşır. Bir $B$ probleminin karar verilemez olduğunu göstermek için, $K$ hakkındaki her sorudan, aynı cevaba sahip bir $B$ sorusu hesaplanır. Bu durumda $B$ için bir karar verici $K$'ya karar verirdi. Böyle bir dönüşüme indirgeme denir ve @fig:rice-opening bölümün indirgemelerini çiziyor. İndis kümeleri kutusu, bu tür her kümeyi ya da onun tümleyenini temsil eder. İndirgemeler programlar hakkındaki sorulara, dominolu bir bulmacaya, kelimeler arasındaki denklemlere ve F2'nin mantığına ulaşır.
 
 ::: figure fig:rice-opening {fig=f5-rice-opening width=1.0}
-Bölümün indirgemeleri. Bir problemden diğerine giden her ok, birincinin sorularını aynı cevaba sahip ikincinin sorularına çeviren hesaplanabilir bir dönüşümdür. Böylece karar verilemezlik oklar boyunca akar. Her şey Bölüm 6'daki durma kümesi $K$'dan başlar. Kesikli kutular ispatsız olarak verilmiştir.
+Bölümün indirgemeleri. Bir problemden diğerine giden her ok, birincinin sorularını, ikincinin aynı cevaba sahip sorularına çeviren hesaplanabilir bir dönüşümdür. Böylece karar verilemezlik oklar boyunca akar. Her şey Bölüm 6'daki durma kümesi $K$'dan başlar. Kesikli kutular ispatsız olarak verilmiştir.
 :::
 
 Go paketi `examples/F5/reduce`, Kısım 4 ve 5'teki indirgemeleri kurar ve kontrol eder.

@@ -82,7 +82,7 @@ func AckStack(m, n int, show func([]int)) (value, steps, height int) {
 
 ::: proposition prop:prec-ackermann-computable (Ackermann-Péter fonksiyonu hesaplanabilirdir)
 1. Her $s$ sayı listesi ve tüm $m, n$ için, @alg:prec-ackermann algoritmasının $s, m, n$ yığınından başlayan çalışması, yolda $s$'yi değiştirmeden $s, A(m, n)$ yığınına ulaşır. Özel olarak, $m, n$ girdisinde $A(m, n)$ ile durur.
-2. $A$ tam bir hesaplanabilir fonksiyondur.
+2. $A$ tam ve hesaplanabilir bir fonksiyondur.
 :::
 
 ::: proof

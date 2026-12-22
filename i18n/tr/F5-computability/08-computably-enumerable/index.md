@@ -9,10 +9,10 @@ reviewed_by: ""
 Bölüm 6, hiçbir program karar vermese de durma kümesi $K$'yı dönüşümlü yürütme ile listeledi. @fig:cenum-opening listeyi gösteriyor. $K$'nın her elemanı sonlu bir süre sonra ortaya çıkar, ama henüz ortaya çıkmamış bir sayı yine de gelebilir. Bu bölüm, bir programın bu biçimde listeleyebildiği kümeleri inceler: hesaplanabilir sayılabilir kümeleri. Bunlar, F2'nin listelenebilir dediği kümelerdir ve listelenebilir aksiyomlu bir teorinin teoremleri bunlardan birini oluşturur.
 
 ::: figure fig:cenum-opening {fig=f5-cenum-opening width=1.0}
-Dönüşümlü yürütme $K$'yı listeler. Üstte, $0$'dan $29$'a kadar sayılar kendi sıralarında. Altta, $0$ ile $30$ arasındaki aşamaların listelediği $K$'nın $29$ elemanı, çalışmalarının durma sırasına göre. Her sayıyı listedeki yerine bir çizgi bağlar. Çizgiler $9$ ile $10$'da, $20$ ile $21$'de ve $27$ ile $28$'de kesişir. Programı $\mathrm{dec}(0, 1)$ hiç durmayan $22$ için çizgi yoktur.
+Dönüşümlü yürütme $K$'yı listeler. Üstte, $0$'dan $29$'a kadar sayılar kendi sıralarında. Altta, $0$'dan $30$'a kadar olan aşamaların listelediği $K$'nın $29$ elemanı, çalışmalarının durma sırasına göre. Her sayıyı listedeki yerine bir çizgi bağlar. Çizgiler $9$ ile $10$'da, $20$ ile $21$'de ve $27$ ile $28$'de kesişir. Programı $\mathrm{dec}(0, 1)$ hiç durmayan $22$ için çizgi yoktur.
 :::
 
-Bölümün ikinci yarısı kendi numarasını kullanan programlarla ilgilidir. Kleene özyineleme teoremi, programların her hesaplanabilir dönüşümünün, bir programın fonksiyonunu değiştirmeden bıraktığını söyler. Bu teorem, kendi metnini yazdıran programlar verir ve Rice teoreminin ikinci bir ispatını sağlar.
+Bölümün ikinci yarısı kendi numarasını kullanan programlarla ilgilidir. Kleene özyineleme teoremi, programların her hesaplanabilir dönüşümünün, en az bir programın fonksiyonunu değiştirmeden bıraktığını söyler. Bu teorem, kendi metnini yazdıran programlar verir ve Rice teoreminin ikinci bir ispatını sağlar.
 
 `examples/F5/ce` Go paketi kümeleri listeler, iki listeleyiciden bir kümeye karar verir, kendi metnini yazdıran bir Go programı içerir ve özyineleme teoreminin sabit noktasını çalıştırır.
 

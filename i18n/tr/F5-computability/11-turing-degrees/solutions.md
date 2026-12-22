@@ -57,7 +57,7 @@ Hayır. $f(0) = 1$, $f(1) = 0$ ve $x \ge 2$ için $f(x) = x$ olsun. O zaman $f$ 
 :::
 
 ::: solution exr:tdeg-k-join
-$x \mapsto 2x$, $K$'yı $K \oplus K$'ya indirger. @prop:tdeg-m-order önermesinin 2. maddesinda $f = g$ özdeşlik fonksiyonu alınırsa $h(2x) = h(2x + 1) = x$ elde edilir, bu da $K \oplus K$'nın $K$'ya bir indirgemesidir. Sonra $x \mapsto 2x + 1$, $\overline{K}$'yı $K \oplus \overline{K}$'ya indirger, bu yüzden bu küme @prop:cenum-union ve @prop:cenum-k-ce gereğince h.s. değildir. Ayrıca $x \mapsto 2x$, $\overline{K}$'yı $K \oplus \overline{K}$'nın tümleyenine indirger, bu yüzden tümleyen de h.s. değildir.
+$x \mapsto 2x$, $K$'yı $K \oplus K$'ya indirger. @prop:tdeg-m-order önermesinin 2. maddesinda $f = g$ birim fonksiyon alınırsa $h(2x) = h(2x + 1) = x$ elde edilir, bu da $K \oplus K$'nın $K$'ya bir indirgemesidir. Sonra $x \mapsto 2x + 1$, $\overline{K}$'yı $K \oplus \overline{K}$'ya indirger, bu yüzden bu küme @prop:cenum-union ve @prop:cenum-k-ce gereğince h.s. değildir. Ayrıca $x \mapsto 2x$, $\overline{K}$'yı $K \oplus \overline{K}$'nın tümleyenine indirger, bu yüzden tümleyen de h.s. değildir.
 :::
 
 ::: solution exr:tdeg-finite-simple
@@ -85,7 +85,7 @@ $A \le_T A \oplus B$: $x \in A$ olup olmadığına karar vermek için $2x$ hakk�
 :::
 
 ::: solution exr:tdeg-simple-intersection
-$S_1 \cap S_2$ h.s.'dir: iki kümeyi de listeleyin ve her sayıyı iki listede de göründüğünde alın. Tümleyeni $\overline{S_1}$'yi içerir, bu yüzden sonsuzdur. $W_e$ sonsuz olsun. $W_e \cap S_1$ sonlu bir $F$ kümesi olsaydı, $W_e \setminus F$, $\overline{S_1}$ içinde sonsuz bir h.s. küme olurdu. Demek ki $W_e \cap S_1$ sonsuz bir h.s. kümedir ve $S_2$ ile kesişir. Dolayısıyla $W_e$, $S_1 \cap S_2$ ile kesişir.
+$S_1 \cap S_2$ h.s.'dir: iki kümeyi de listeleyin ve her sayıyı iki listede de göründüğünde alın. Tümleyeni $\overline{S_1}$'yi kapsar, bu yüzden sonsuzdur. $W_e$ sonsuz olsun. $W_e \cap S_1$ sonlu bir $F$ kümesi olsaydı, $W_e \setminus F$, $\overline{S_1}$ içinde sonsuz bir h.s. küme olurdu. Demek ki $W_e \cap S_1$ sonsuz bir h.s. kümedir ve $S_2$ ile kesişir. Dolayısıyla $W_e$, $S_1 \cap S_2$ ile kesişir.
 :::
 
 ::: solution exr:tdeg-above-uncountable
@@ -128,5 +128,5 @@ example (f g : ℕ →. ℕ) (hf : Partrec f) (hg : Partrec g) : f ≡ᵀ g :=
   ⟨partrec_iff_forall_turingReducible.mp hf g, partrec_iff_forall_turingReducible.mp hg f⟩
 ```
 
-`partrec_iff_forall_turingReducible` şunu söyler: $f$ ancak ve ancak her $g$ için $f \le_T g$ ise kısmi özyinelemelidir. `TuringEquivalent`, $f \le_T g$ ve $g \le_T f$ ilişkisidir, bu yüzden iki indirgemeden oluşan çift bunu ispatlar. Yani bütün kısmi özyinelemeli fonksiyonlar tek bir `TuringDegree` içinde yer alır ve bu, en küçük derece olan $\mathbf{0}$'dır.
+`partrec_iff_forall_turingReducible` şunu söyler: $f$ ancak ve ancak her $g$ için $f \le_T g$ ise kısmi özyinelemelidir. `TuringEquivalent`, $f \le_T g$ ve $g \le_T f$ ilişkisidir, bu yüzden iki indirgemeden oluşan ikili bunu ispatlar. Yani bütün kısmi özyinelemeli fonksiyonlar tek bir `TuringDegree` içinde yer alır ve bu, en küçük derece olan $\mathbf{0}$'dır.
 :::

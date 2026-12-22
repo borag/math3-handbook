@@ -18,10 +18,10 @@ Kâhinli programlar @prop:rgm-numbering içindeki yöntemle numaralandırılır.
 $B$ kümesi $A$ kümesine göre hesaplanabiliyorsa $B$ kümesinin $A$ kümesine **Turing indirgenebilir** (Turing reducible) olduğu söylenir ve $B \le_T A$ yazılır. $\chi_B$ fonksiyonunu $A$ kâhiniyle hesaplayan bir kâhinli programa **Turing indirgemesi** denir. $A \le_T B$ ve $B \le_T A$ ise $A \equiv_T B$ yazarız. $A \le_T B$ ise ve $B \le_T A$ değilse $A <_T B$ yazarız.
 :::
 
-`NextIn` programı şudur: $\mathrm{ask}(1, 5), \mathrm{dec}(1, 7), \mathrm{inc}(0), \mathrm{dec}(2, 2), \mathrm{inc}(1), \mathrm{dec}(2, 1)$. $2$ numaralı yazmaç $0$ kalır, bu yüzden $\mathrm{dec}(2, k)$ komutu $k$ komutuna bir atlamadır. $1$, $5$ ve $6$ numaralı komutlar, kâhin evet diyene kadar $x$'i bir bir artırır. $2$ ile $4$ arasındaki komutlar $R_1$'i $R_0$'a taşır. Böylece `NextIn`, kâhin kümesinde bulunan ve $x$'ten küçük olmayan en küçük $y$ sayısını çıktı olarak verir (@fig:ahier-oracle).
+`NextIn` programı şudur: $\mathrm{ask}(1, 5), \mathrm{dec}(1, 7), \mathrm{inc}(0), \mathrm{dec}(2, 2), \mathrm{inc}(1), \mathrm{dec}(2, 1)$. $2$ numaralı yazmaç $0$ kalır, bu yüzden $\mathrm{dec}(2, k)$ komutu $k$ komutuna bir atlamadır. $1$, $5$ ve $6$ numaralı komutlar, kâhin evet diyene kadar $x$'i bir bir artırır. $2$, $3$ ve $4$ numaralı komutlar $R_1$'i $R_0$'a taşır. Böylece `NextIn`, kâhin kümesinde bulunan ve $x$'ten küçük olmayan en küçük $y$ sayısını çıktı olarak verir (@fig:ahier-oracle).
 
 ::: figure fig:ahier-oracle {fig=f5-ahier-oracle width=1.0}
-`NextIn` programı, kâhin olarak asal sayılarla ve girdi $8$ ile çalışıyor. Boyalı hücreler $16$'dan küçük asal sayılardır. Program $8$, $9$ ve $10$'da “hayır”, $11$'de “evet” cevabını alır ve $44$ adım sonra $11$ çıktısıyla durur.
+`NextIn` programı, kâhin olarak asal sayılarla ve girdi $8$ ile çalışıyor. Gölgeli hücreler $16$'dan küçük asal sayılardır. Program $8$, $9$ ve $10$'da “hayır”, $11$'de “evet” cevabını alır ve $44$ adım sonra $11$ çıktısıyla durur.
 :::
 
 ::: algorithm alg:ahier-oracle (Kâhinle çalışma)
@@ -64,13 +64,13 @@ $\varphi^A_e(x) = y$ ise, $\sigma \subseteq B$ olan her $B$ için $\varphi^B_e(x
 
 ::: proof
 1. $\mathrm{ask}(1, 3)$, $\mathrm{inc}(0)$, halt programı $\chi_A$ fonksiyonunu $A$ kâhiniyle hesaplar. Geçişkenlik için $P$, $\chi_A$'yı $B$ kâhiniyle ve $Q$, $\chi_B$'yi $C$ kâhiniyle hesaplasın. $P$ içinde her $\mathrm{ask}(r, k)$ komutunu, $Q$'nun $R_r$ üzerinde çağrılmasıyla değiştirin: çıktı $1$ ise devam edin, $0$ ise $k$ komutuna atlayın. Makrolar (@prop:rgm-macro) daha önceki gibi açılır.
-2. $f(x)$ değerini hesaplayın ve onu sorun. Karar verilebilir bir küme için soru gerekmez. $\overline{A}$ için cevapları değiştirin.
+2. $f(x)$ değerini hesaplayın ve onu sorun. Karar verilebilir bir küme için soru gerekmez. $\overline{A}$ için “evet” ile “hayır” cevaplarının yerini değiştirin.
 3. 1\. maddedeki gibi yapın; $P$ tam olarak $A$ üzerinde dursun.
 :::
 
 ## Göreceleştirme
 
-Bölüm 6'dan 8'e kadar olan ispatlar yalnızca programları çalıştırır ve dönüştürür. Bu yüzden her program sabit bir $A$ kâhinine de soru sorabildiğinde ispatlar yine geçerlidir. Buna göreceleme denir. Özellikle:
+Bölüm 6'dan 8'e kadar olan ispatlar yalnızca programları çalıştırır ve dönüştürür. Bu yüzden her program sabit bir $A$ kâhinine de soru sorabildiğinde ispatlar yine geçerlidir. Buna göreceleştirme denir. Özellikle:
 
 - evrensel bir kâhinli program vardır (@alg:halt-universal);
 - s-m-n teoremi (@thm:halt-smn) ve dolgu lemması (@prop:halt-padding) kâhinli programlar için de geçerlidir;

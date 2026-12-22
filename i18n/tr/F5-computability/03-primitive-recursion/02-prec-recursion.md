@@ -50,7 +50,7 @@ Her denklem, soldaki fonksiyonun tanımı gereğince geçerlidir. Örneğin $x \
 Bir terim bir ağaçtır ve @fig:prec-tree, $\operatorname{mult}$ terimini çizer. İç düğümleri kurallardır, yaprakları başlangıç fonksiyonlarıdır. Aynı fonksiyonun başka terimleri de vardır. Örneğin $\operatorname{mult} \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)$ da değişme özelliği gereğince $x \cdot y$'yi gösterir ama onu başka bir yolla hesaplar.
 
 ::: figure fig:prec-tree {fig=f5-prec-tree width=1.0}
-$\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_3, \operatorname{proj}^3_1))$ terimi bir ağaç olarak. Her kural düğümünün aritesi parantez içinde gösterilmiştir. $\operatorname{add} = \operatorname{Rec}(\operatorname{proj}^1_1, \operatorname{succ} \circ \operatorname{proj}^3_3)$ alt ağacı $5$ düğümlüdür, ağacın tamamı $10$ düğümlüdür. Bir bileşke düğümü önce $g$'yi, sonra $f_1, \dots, f_l$'yi sıralar.
+$\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_3, \operatorname{proj}^3_1))$ terimi bir ağaç olarak. Her kural düğümünün aritesi parantez içinde gösterilmiştir. $\operatorname{add} = \operatorname{Rec}(\operatorname{proj}^1_1, \operatorname{succ} \circ \operatorname{proj}^3_3)$ alt ağacı $5$ düğümlüdür, ağacın tamamı $10$ düğümlüdür. Bir bileşke düğümü önce $g$'yi, sonra $f_1, \dots, f_l$'yi listeler.
 :::
 
 ## Değerlendirme

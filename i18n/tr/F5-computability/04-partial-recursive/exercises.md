@@ -92,7 +92,7 @@ Kleene'nin genel özyinelemeli fonksiyonlar üzerine makalesini okuyun [@kleene1
 ::: exercise exr:murec-gandy1980 {level=4 source=gandy1980}
 Gandy'nin mekanizmaların ilkeleri üzerine makalesini okuyun [@gandy1980].
 
-1. Onun dört ilkesini kendi sözlerinizle ifade edin ve sonlu satırlar üzerindeki bir hücresel otomatın, @fig:murec-gandy içindeki gibi, bu ilkeleri sağladığını kontrol edin.
+1. Onun dört ilkesini kendi sözlerinizle ifade edin ve sonlu sıralar üzerindeki bir hücresel otomatın, @fig:murec-gandy içindeki gibi, bu ilkeleri sağladığını kontrol edin.
 2. Parçalarının hepsinin tek bir adım içinde, her uzaklıkta ve sayıları üzerinde bir sınır olmadan birbirine etki edebildiği bir makine düşünün. Bu makine hangi ilkeyi çiğner ve Gandy'nin teoremi bu makinenin neyi hesapladığı konusunda neden hiçbir şey söylemez?
 :::
 

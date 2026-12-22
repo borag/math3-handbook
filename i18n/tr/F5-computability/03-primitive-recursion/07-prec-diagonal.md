@@ -45,7 +45,7 @@ Go paketindeki `TestDiagonal` testi sayıları sırayla çözer, $d(e) \ne f_e(e
 
 İspat, $f_0, f_1, \dots$ listesi hakkında iki şey kullandı: her $f_e$ tamdır ve $(e, x) \mapsto f_e(x)$ fonksiyonu hesaplanabilirdir. Bu iki özelliğe sahip her liste aynı biçimde köşegenleştirilebilir. Buradan şunlar çıkar:
 
-1. *Hesaplanabilir hiçbir tam fonksiyon listesi, hesaplanabilir her tam fonksiyonu içermez.* $(e, x) \mapsto g_e(x)$ tam ve hesaplanabilirse $x \mapsto g_x(x) + 1$ de tam ve hesaplanabilirdir ve her $g_e$'den farklıdır.
+1. *Hesaplanabilir hiçbir tam fonksiyon listesi, hesaplanabilir tam fonksiyonların hepsini birden içermez.* $(e, x) \mapsto g_e(x)$ tam ve hesaplanabilirse $x \mapsto g_x(x) + 1$ de tam ve hesaplanabilirdir ve her $g_e$'den farklıdır.
 2. *Değerlendirici ilkel özyinelemeli değildir.* $E(e, x) = f_e(x)$ fonksiyonu tamdır ve hesaplanabilirdir. İlkel özyinelemeli olsaydı $d(x) = \operatorname{succ}(E(x, x))$ de öyle olurdu.
 
 Yukarıdaki 2. madde, ilkel özyinelemeli fonksiyonların hesaplanabilir tam fonksiyonların hepsi olmadığının ikinci bir ispatıdır. @thm:prec-ackermann-not-pr ile verilen ispat boşluğun nerede olduğunu daha fazla söyler: mesele büyümedir ve tek bir iç içe özyineleme $A$ için bu boşluğu kapatır. 1. madde ise hiçbir boşluk kapatma işleminin işi bitirmeyeceğini söyler. $A$'yı başlangıç fonksiyonlarına ekleyin, köşegen yöntemi daha büyük sınıfa uygulanır. Hesaplanabilir herhangi bir tam fonksiyon listesi ekleyin, yine uygulanır.

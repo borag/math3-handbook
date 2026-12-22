@@ -63,7 +63,7 @@ $A = \{ e : \varphi_e(e) = 0 \}$ ve $B = \{ e : \varphi_e(e) = 1 \}$ olsun. $A \
 :::
 
 ::: exercise exr:tdeg-post1944 {level=4 source=post1944}
-Post'un konuşmasını okuyun. Tümleyeni sonsuz olan h.s. bir $S$ kümesine, hepsi $\overline{S}$ ile kesişen ikişer ikişer ayrık sonlu $D_0, D_1, \dots$ kümelerinin hesaplanabilir bir dizisi yoksa *hiperbasit* denir. Burada bir program, $n$ girdisi için $D_n$ listesini çıktı olarak verir. Hiperbasit bir kümenin basit olduğunu gösterin. Post, $K$'nın hiperbasit bir kümeye hangi indirgemelerini dışarıda bıraktı?
+Post'un konuşmasını okuyun. Tümleyeni sonsuz olan h.s. bir $S$ kümesine, hepsi $\overline{S}$ ile kesişen ikişer ikişer ayrık sonlu $D_0, D_1, \dots$ kümelerinin hesaplanabilir bir dizisi yoksa *hiperbasit* denir. Burada bir program, $n$ girdisi için $D_n$ listesini çıktı olarak verir. Hiperbasit bir kümenin basit olduğunu gösterin. Post, $K$'nın hiperbasit bir kümeye hangi indirgemelerinin olamayacağını gösterdi?
 :::
 
 ::: exercise exr:tdeg-friedberg1957 {level=4 source=friedberg1957}

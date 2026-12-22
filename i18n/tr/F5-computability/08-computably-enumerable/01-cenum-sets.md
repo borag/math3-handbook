@@ -14,7 +14,7 @@ Bir $A \subseteq \mathbb{N}$ kümesi, bir $e$ için $A = W_e$ ise, yani $A$ tek 
 
 Eski kitaplar bunlara özyinelemeli sayılabilir ya da r.e. der. F2, bir programın listeleyebildiği küme için *listelenebilir küme* sözcüğünü kullandı ve @thm:cenum-equivalent-forms bunun aynı kavram olduğunu gösterir. Tanıma göre $W_0, W_1, W_2, \dots$ bütün h.s. kümelerin bir listesidir ve her küme bu listede birçok kez yer alır. $W_e = A$ olan bir $P_e$ programı, $A$'nın elemanlarında “evet” cevabı verir, diğerlerinde cevap vermez.
 
-Karar verilebilir her küme h.s. kümedir. Bir program $\chi_A$ karakteristik fonksiyonunu hesaplıyorsa, cevap $0$ olduğunda döngüye girecek biçimde değiştirin. Yeni program tam da $A$'nın elemanlarında durur. Mathlib h.s. bir yükleme `REPred` der.
+Karar verilebilir her küme h.s. kümedir. Bir program $\chi_A$ gösterge fonksiyonunu hesaplıyorsa, cevap $0$ olduğunda döngüye girecek biçimde değiştirin. Yeni program tam da $A$'nın elemanlarında durur. Mathlib h.s. bir yükleme `REPred` der.
 
 ::: theorem thm:cenum-equivalent-forms (Tanımın dört biçimi)
 Bir $A \subseteq \mathbb{N}$ kümesi için aşağıdakiler denktir.
@@ -45,7 +45,7 @@ O zaman $f$ tam ve hesaplanabilirdir ve bütün değerleri $A$'dadır. $x \in A$
 Bir h.s. kümenin dört biçimi ve aralarındaki @thm:cenum-equivalent-forms ispatları. Her ok, bir biçimin tanımını sonraki biçimin tanımına çeviren yapıyı adlandırır.
 :::
 
-$2 \Rightarrow 1$ ispatı, Bölüm 6'da yapıldığı gibi $(u, t)$ çiftleri üzerinde dönüşümlü yürütme yapar. Listenin sırası bu yolda kaybolur. @fig:cenum-opening içinde $P_{10}$ programı $10$ girdisinde hemen durur, bu yüzden $10$, $9$'dan önce gelir. Sonsuz bir kümeyi artan sırayla yazan bir program o kümeye karar verirdi (@exr:cenum-squares), bu yüzden $K$ için böyle bir liste yoktur.
+$2 \Rightarrow 1$ ispatı, Bölüm 6'da yapıldığı gibi $(u, t)$ ikilileri üzerinde dönüşümlü yürütme yapar. Listenin sırası bu yolda kaybolur. @fig:cenum-opening içinde $P_{10}$ programı $10$ girdisinde hemen durur, bu yüzden $10$, $9$'dan önce gelir. Sonsuz bir kümeyi artan sırayla yazan bir program o kümeye karar verirdi (@exr:cenum-squares), bu yüzden $K$ için böyle bir liste yoktur.
 
 H.s. kümeler “ve”, “veya”, $\exists$ ve sınırlı $\forall$ altında kapalıdır, ama değilleme ya da sınırsız $\forall$ altında kapalı değildir.
 
@@ -62,7 +62,7 @@ $R \subseteq \mathbb{N}^2$ h.s. ise $\{ x : \exists y \, R(x, y) \}$ h.s.'dir.
 :::
 
 ::: proof
-$1 \Rightarrow 4$ ispatı çiftlerden oluşan kümeler için de işler, bu yüzden karar verilebilir bir $Q$ için $R(x, y) \iff \exists s \, Q(x, y, s)$ olur. O zaman $\exists y \, R(x, y) \iff \exists z \, Q(x, \pi_1(z), \pi_2(z))$ ve $x$ ile $z$ için $Q(x, \pi_1(z), \pi_2(z))$ bağıntısı karar verilebilirdir. Biçim 4 uygulanır.
+$1 \Rightarrow 4$ ispatı ikililerden oluşan kümeler için de işler, bu yüzden karar verilebilir bir $Q$ için $R(x, y) \iff \exists s \, Q(x, y, s)$ olur. O zaman $\exists y \, R(x, y) \iff \exists z \, Q(x, \pi_1(z), \pi_2(z))$ ve $x$ ile $z$ için $Q(x, \pi_1(z), \pi_2(z))$ bağıntısı karar verilebilirdir. Biçim 4 uygulanır.
 :::
 
 Bir tanık üzerindeki arama kümeyi h.s. tutar, ama bir karşı örnek için bütün $y$ değerleri üzerindeki arama tutmaz; bunu @sec:cenum-rice-shapiro kısmında görürüz. @exr:murec-graph gereğince, bir kısmi hesaplanabilir fonksiyonun tanım kümesi ve grafiği h.s.'dir. Tersine, grafiği h.s. olan bir fonksiyon hesaplanabilirdir (@exr:cenum-graph).

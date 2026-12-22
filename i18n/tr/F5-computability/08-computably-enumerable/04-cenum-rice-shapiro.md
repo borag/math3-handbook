@@ -38,7 +38,7 @@ $\mathrm{Tot} = \{ e : \varphi_e \text{ tamdır} \}$, $\overline{\mathrm{Tot}}$,
 :::
 
 ::: proof
-Özdeşlik fonksiyonu tamdır, oysa hiçbir sonlu fonksiyon tam değildir. Bu yüzden tam fonksiyonlar sınıfı soldan sağa yönü bozar ve $\mathrm{Tot}$ h.s. değildir. Diğer üç sınıf boş fonksiyonu içerir; boş fonksiyon her fonksiyonun sonlu bir parçasıdır. Sağdan sola yön gereğince, onu içeren h.s. bir sınıf her kısmi hesaplanabilir fonksiyonu içerir. Üçünden hiçbiri bunu yapmaz, çünkü birim fonksiyonu tamdır ve tanım kümesi sonsuzdur.
+Birim fonksiyon tamdır, oysa hiçbir sonlu fonksiyon tam değildir. Bu yüzden tam fonksiyonlar sınıfı soldan sağa yönü bozar ve $\mathrm{Tot}$ h.s. değildir. Diğer üç sınıf boş fonksiyonu içerir; boş fonksiyon her fonksiyonun sonlu bir parçasıdır. Sağdan sola yön gereğince, onu içeren h.s. bir sınıf her kısmi hesaplanabilir fonksiyonu içerir. Üçünden hiçbiri bunu yapmaz, çünkü birim fonksiyon tamdır ve tanım kümesi sonsuzdur.
 :::
 
 Demek ki $\mathrm{Tot}$ ne h.s. ne de ko-h.s. kümedir. $\mathrm{Tot} \le_m K$ indirgemesi $\mathrm{Tot}$ kümesini h.s. yapardı (@prop:cenum-union), $\overline{K}$ kümesine bir indirgeme ise onu ko-h.s. yapardı. İkisi de yoktur ve $\mathrm{Tot}$, Bölüm 7'de vaat edilen anlamda $K$'dan daha zordur. @fig:cenum-landscape bölümdeki kümeleri yerleştiriyor.

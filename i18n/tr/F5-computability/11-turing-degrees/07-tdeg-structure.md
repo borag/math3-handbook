@@ -1,5 +1,5 @@
 ---
-title: h.s. dereceler
+title: H.s. dereceler
 source: content/F5-computability/11-turing-degrees/07-tdeg-structure.md
 source_hash: "a9811b9b"
 translator: agent:tr-claude-sonnet-5-5-2026-12

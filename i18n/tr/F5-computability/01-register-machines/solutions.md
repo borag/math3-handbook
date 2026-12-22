@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:rgm-algorithms
 1. İkililer $(105, 45)$, $(45, 15)$ ve $(15, 0)$'dır, bu yüzden $\gcd(105, 45) = 15$.
-2. Birinci mertebeden mantığın bir formülünün sonsuz sayıda yorumu vardır ve bunların çoğunun tanım kümesi sonsuzdur. Bu yüzden kural sonlu veriler üzerinde işlemez ve sonlu sayıda adımı yoktur.
+2. Birinci mertebeden mantığın bir formülünün sonsuz sayıda yorumu vardır ve bunların çoğunun evreni sonsuzdur. Bu yüzden kural sonlu veriler üzerinde işlemez ve sonlu sayıda adımı yoktur.
 3. Formül geçerli olduğunda arama bir türetim bulur. Formül geçerli değilse arama sonsuza kadar sürer ve hiçbir adımda cevabın hayır olduğunu söyleyip durabileceğini öğrenmez.
 :::
 
@@ -90,7 +90,7 @@ $$ \begin{array}{llcllcll} 1 & \mathrm{dec}(1, 5) & \quad & 5 & \mathrm{dec}(2, 
 1'den 4'e kadar olan komutlar, ikisinde de birim olduğu sürece $R_1$ ve $R_2$'nin her birinden bir birim alır ve $R_0$'a bir ekler. $R_1$ önce biterse 5'ten 7'ye kadar olan komutlar $R_2$'nin kalanını $R_0$'a taşır ve $R_0$ $y$ ile biter. $R_2$ önce biterse, yani 3. komutta, $R_1$'den alınmış birim zaten sayılmıştır ve 8'den 10'a kadar olan komutlar $R_1$'in kalanını $R_0$'a taşır, $R_0$ $x$ ile biter. $2, 5$ üzerinde $19$ adım sonra $5$ ile durur.
 3. IsEven programı şudur:
 $$ 1\ \mathrm{inc}(0), \quad 2\ \mathrm{dec}(1, 7), \quad 3\ \mathrm{dec}(0, 5), \quad 4\ \mathrm{dec}(2, 2), \quad 5\ \mathrm{inc}(0), \quad 6\ \mathrm{dec}(2, 2), \quad 7\ \mathrm{halt}. $$
-$R_0$, $1$ ile başlar. $R_1$'in her birimi için 3. komut $R_0$'ı $1$'den $0$'a düşürür ya da $0$ bulur ve onu $1$ yapan 5'e atlar. Yani $x$ çift iken $R_0$ $1$ ile, $x$ tek iken $0$ ile biter.
+$R_0$, $1$ ile başlar. $R_1$'in her birimi için 3. komut $R_0$'ı $1$'den $0$'a düşürür ya da $0$ bulur ve onu $1$ yapan 5'e atlar. Yani $x$ çift sayıysa $R_0$ $1$ ile, $x$ tek sayıysa $0$ ile biter.
 :::
 
 ::: solution exr:rgm-codes
@@ -106,11 +106,11 @@ $x$ sayısı ancak ve ancak $y \cdot y = x$ olacak biçimde bir $y \le x$ varsa 
 ::: solution exr:rgm-halts-even
 @sec:rgm-decidable kısmındaki HaltsIfEven programı her turda $R_1$'den $2$ alır, 1. komutta $R_1$ $0$ ise durur ve 2. komutta $R_1$ biterse $5\ \mathrm{dec}(2, 5)$ döngüsüne atlar. $3$'ün katları için:
 $$ 1\ \mathrm{dec}(1, 5), \quad 2\ \mathrm{dec}(1, 6), \quad 3\ \mathrm{dec}(1, 6), \quad 4\ \mathrm{dec}(2, 1), \quad 5\ \mathrm{halt}, \quad 6\ \mathrm{dec}(2, 6). $$
-Her tur $R_1$'den $3$ alır. Bir turun başında $R_1$ $0$ ise çalışma durur. Tur içinde $R_1$ biterse, yani $x$ $3$'ün katı değilse, 6'da döner.
+Her tur $R_1$'den $3$ alır. Bir turun başında $R_1$ $0$ ise çalışma durur. Tur içinde $R_1$ biterse, yani $x$ $3$'ün katı değilse, 6. komutta sonsuza kadar döner.
 :::
 
 ::: solution exr:rgm-bounded
-1. Çalışmanın durma konfigürasyonu olmayan bir konfigürasyonunda $\ell \in \{ 1, \dots, n \}$ ve yazmaçlar $\{ 0, \dots, B \}$ içindedir, bu yüzden en çok $N = n(B + 1)^{m + 1}$ tane vardır. $c_0, \dots, c_N$'nin hiçbiri durma konfigürasyonu değilse bu $N + 1$ konfigürasyon en çok $N$ değer alır ve ikisi eşittir.
+1. Çalışmanın durma konfigürasyonu olmayan bir konfigürasyonunda $\ell \in \{ 1, \dots, n \}$ ve yazmaçlar $\{ 0, \dots, B \}$ içindedir, bu yüzden en çok $N = n(B + 1)^{m + 1}$ tane vardır. $c_0, \dots, c_N$'nin hiçbiri durma konfigürasyonu değilse bu $N + 1$ konfigürasyon en çok $N$ değer alır ve aralarından ikisi birbirine eşittir.
 2. $\mathrm{inc}$ olmadan hiçbir yazmaç başlangıçtaki değerini aşmaz, bu yüzden 1. madde $B$ en büyük girdi olacak biçimde uygulanır.
 3. Girdi $0$ iken $1\ \mathrm{inc}(0)$, $2\ \mathrm{dec}(1, 1)$ programı: 2. komut her zaman 1'e atlar ve $R_0$ her iki adımda $1$ artar. Yani çalışma hiç durmaz ve hiçbir iki konfigürasyon eşit olmaz. $x, 0$ üzerinde Div başka bir örnektir.
 :::
@@ -134,7 +134,7 @@ $$ \begin{array}{llcll} 1 & \mathrm{dec}(1, 8) & \quad & 5 & R_1 \leftarrow \mat
 ::: solution exr:rgm-closure-proof
 Tümleyen için
 $$ 1\ R_{k + 1} \leftarrow P_A(R_1, \dots, R_k), \quad 2\ \mathrm{dec}(k + 1, 4), \quad 3\ \mathrm{halt}, \quad 4\ \mathrm{inc}(0), \quad 5\ \mathrm{halt} $$
-makro programı, $\chi_A(x) = 1$ iken $0$ ile ve $\chi_A(x) = 0$ iken $1$ ile durur. Kesişim için $P_A$'yı çağırın ve değer $0$ ise $R_0 = 0$ ile son $\mathrm{halt}$'a atlayın. Sonra aynısını $P_B$ ile yapın. Sonra $\mathrm{inc}(0)$ ve durun. Birleşim için, iki çağrıdan biri $1$ verir vermez $1$ ile durun, hiçbiri vermezse $0$ ile durun.
+makro programı, $\chi_A(x) = 1$ iken $0$ ile ve $\chi_A(x) = 0$ iken $1$ ile durur. Kesişim için $P_A$'yı çağırın ve değer $0$ ise $R_0 = 0$ ile son $\mathrm{halt}$'a atlayın. Sonra aynısını $P_B$ ile yapın. Sonra $\mathrm{inc}(0)$ uygulayın ve durun. Birleşim için, iki çağrıdan biri $1$ verir vermez $1$ ile durun, hiçbiri vermezse $0$ ile durun.
 
 Sınırlı arama için, $x$ $R_1$'de iken $R_2$'ye $y = 0$ koyun ve şunu yineleyin. $P_A$'yı $R_1, R_2$ üzerinde çağırın. Değer $1$ ise $1$ ile durun. $R_2 = R_1$ ise $0$ ile durun. Aksi hâlde $R_2$'ye $1$ ekleyin. $R_2 = R_1$ testi @exr:rgm-squares alıştırmasındaki gibi yapılır. Döngü en çok $x + 1$ kez çalışır ve her çağrı durur.
 :::
@@ -160,7 +160,7 @@ $f(x, y) = 1$ için $g$ boş fonksiyondur. Hesaplanabilir olan $f(x, y) = (x + 1
 :::
 
 ::: solution exr:rgm-shepherdson
-1. Bizimkine en yakın komutlar bir yazmaca $1$ eklemek, bir yazmaçtan $1$ çıkarmak ve bir yazmaç boşken atlamaktır. Bizimkiler onlarınkinin, onlarınkiler de bizimkilerin makrolarıdır. Değişiklik yapmadan boş yazmaçta atlama, çıkarma yapılan dalda $\mathrm{dec}(r, k)$ ve ardından $\mathrm{inc}(r)$ ile elde edilir. $\mathrm{dec}(r, k)$ ise bir test ve ardından bir çıkarmadır.
+1. Bizimkine en yakın komutlar bir yazmaca $1$ eklemek, bir yazmaçtan $1$ çıkarmak ve bir yazmaç boşken atlamaktır. Bizimkiler onlarınkinin, onlarınkiler de bizimkilerin makrolarıdır. Hiçbir şeyi değiştirmeden, yazmaç boşsa atlamak, $\mathrm{dec}(r, k)$ ile ve çıkarma yapılan dalda onu izleyen $\mathrm{inc}(r)$ ile elde edilir. $\mathrm{dec}(r, k)$ ise bir test ve ardından bir çıkarmadır.
 2. Onların daha büyük kümelerinde silme ve kopyalama komutları vardır ve bunların her birinin küçük kümenin bir bloğu olduğunu gösterirler, tıpkı @alg:rgm-expand algoritmasının clear ve copy için yaptığı gibi. Onların alt programları @prop:rgm-macro önermesindeki çağrılardır.
 3. Makinelerinin hesapladığı fonksiyonların tam olarak kısmi özyinelemeli fonksiyonlar olduğunu ispatlarlar: her kısmi özyinelemeli fonksiyonu, bileşke, özyineleme ve arama için programlar kurarak, yalnızca onları da çalışmaları kodlayarak. Bölüm 4, yazmaç makineleri için iki yönü de ispatlar.
 :::

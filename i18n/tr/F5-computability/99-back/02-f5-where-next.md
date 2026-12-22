@@ -26,4 +26,4 @@ Bu kitabın notları karar problemini Hilbert'ten Turing'e, Hilbert'in onuncu pr
 
 ## Başka kitaplar
 
-Her bölümün sonundaki notlar, bölümün konusunda daha ileri giden kitapları ve makaleleri anar. Cutland'ın kitabı, Bölüm 1 ile 8 arasına yumuşak bir ikinci bakıştır. Rogers, Soare ve Odifreddi'nin kitapları dereceler ve aritmetik hiyerarşi konusunda daha ileri gider. Li ve Vitányi'nin kitabı Kolmogorov karmaşıklığı için başvuru kaynağıdır ve Matiyasevich'in kendi kitabı Hilbert'in onuncu problemini pek çok iyileştirmeyle ele alır.
+Her bölümün sonundaki notlar, bölümün konusunda daha ileri giden kitapları ve makaleleri anar. Cutland'ın kitabı, Bölüm 1-8 için yumuşak bir ikinci bakıştır. Rogers, Soare ve Odifreddi'nin kitapları dereceler ve aritmetik hiyerarşi konusunda daha ileri gider. Li ve Vitányi'nin kitabı Kolmogorov karmaşıklığı için başvuru kaynağıdır ve Matiyasevich'in kendi kitabı Hilbert'in onuncu problemini pek çok iyileştirmeyle ele alır.

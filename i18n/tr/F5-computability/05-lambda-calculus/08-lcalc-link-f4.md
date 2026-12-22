@@ -30,4 +30,4 @@ example : Church.add (two : Church α) three = five := rfl
 
 Çekirdek iki tarafı da $\lambda f x.\, f^5 x$ terimine indirger. Lean özyinelemeyi sabit noktalardan değil, özyineleyicilerden ve iyi temelli özyinelemeden alır. `partial` ile işaretlenmiş programları ispatların dışında tutar.
 
-$\mathsf{mult}$ ile sayılar ve $m + n$ sayısının, $m$ ile $n$ sayılarının toplamı olduğunun ispatı @exr:lcalc-lean alıştırmasındadır.
+$\mathsf{mult}$ ile birlikte Church sayıları ve $m + n$'nin Church sayısının, $m$ ile $n$'nin Church sayılarının toplamı olduğunun ispatı @exr:lcalc-lean alıştırmasındadır.

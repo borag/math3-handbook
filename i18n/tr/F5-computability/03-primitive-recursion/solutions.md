@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:prec-course-of-values
 1. $\overline{h}(3) = \operatorname{code}(F_2, F_1, F_0) = \operatorname{code}(1, 1, 0) = \operatorname{cons}(1, \operatorname{cons}(1, \operatorname{cons}(0, 0)))$.
 2. $y = 0$ ise $g(y, z) = 1$, $y \ge 1$ ise $g(y, z) = \sum_{1 \le i \le y} \operatorname{entry}(z, i)$. Değerler $1, 1, 2, 4, 8$ olur, yani $h(4) = 8$.
-3. $\overline{h}(x, y)$ geçmişinin uzunluğu $y$'dir, bu yüzden $1$ ile $y$ arasındaki elemanlar $h(x, y - 1)$'den $h(x, 0)$'a kadar olan değerlerdir. $i > y$ için $\operatorname{entry}$, @prop:prec-coding içindeki tanımı gereği $0$'dır.
+3. $\overline{h}(x, y)$ geçmişinin uzunluğu $y$'dir, bu yüzden $1$'den $y$'ye kadar olan elemanlar $h(x, y - 1)$'den $h(x, 0)$'a kadar olan değerlerdir. $i > y$ için $\operatorname{entry}$, @prop:prec-coding içindeki tanımı gereği $0$'dır.
 :::
 
 ::: answer chk:prec-ackermann
@@ -74,7 +74,7 @@ Kalanla: $\chi(x, y) = \overline{\operatorname{sg}}(\operatorname{rem}(y, x))$. 
 :::
 
 ::: solution exr:prec-prime-bound
-1. $N = p_0 \cdots p_n + 1 \ge 2$ sayısının bir asal çarpanı $q$ vardır. Her $p_i$, $N$'yi böldüğünde kalan $1$ olur, bu yüzden $q$ bunların hiçbiri değildir ve $q > p_n$ olur. Yani $p_{n + 1} \le q \le N$. Şimdi $p_0 = 2 = 2^{2^0}$ ve her $i \le n$ için $p_i \le 2^{2^i}$ ise
+1. $N = p_0 \cdots p_n + 1 \ge 2$ sayısının bir asal çarpanı $q$ vardır. $N$'nin her $p_i$'ye bölümünden kalan $1$'dir, bu yüzden $q$ bunların hiçbiri değildir ve $q > p_n$ olur. Yani $p_{n + 1} \le q \le N$. Şimdi $p_0 = 2 = 2^{2^0}$ ve her $i \le n$ için $p_i \le 2^{2^i}$ ise
 $$ p_{n + 1} \le 2^{2^0 + 2^1 + \cdots + 2^n} + 1 = 2^{2^{n + 1} - 1} + 1 \le 2^{2^{n + 1}}. $$
 2. $p_n$, altında tam $n$ tane asal bulunan tek $y$ asalıdır ve $p_n \le 2^{2^n}$. Bu yüzden şu olur:
 $$ p_n = \mu y \le 2^{2^n} \, \Bigl[\, y \text{ asal} \wedge \sum_{z < y} \chi_{\mathrm{prime}}(z) = n \,\Bigr], $$

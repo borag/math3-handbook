@@ -19,7 +19,7 @@ Atomik ve değillenmiş atomik formüller. $s = t$ Diofant'tır. $s < t$ de öyl
 
 $\wedge$, $\vee$ ve $\exists z < t$. İlk ikisi için @prop:mrdp-closure geçerlidir. $\exists z < t \, \psi$ ise $\exists z \, (z < t \wedge \psi)$ biçimindedir.
 
-$\forall z < t \, \psi$. $\psi$, $R(z, b)$ Diofant bağıntısını tanımlasın; burada $b$ diğer serbest değişkenleri sıralar. O zaman $\forall z < t \, \psi$ ancak ve ancak $t = 0$ ise ya da $y + 1 = t$ olan bir $y$ için $\forall z \le y \, R(z, b)$ ise sağlanır. Son bağıntı @cor:mrdp-bounded gereğince Diofant'tır ve $t$ polinomunu yerine koymak bunu bozmaz.
+$\forall z < t \, \psi$. $\psi$, $R(z, b)$ Diofant bağıntısını tanımlasın; burada $b$ diğer serbest değişkenleri listeler. O zaman $\forall z < t \, \psi$ ancak ve ancak $t = 0$ ise ya da $y + 1 = t$ olan bir $y$ için $\forall z \le y \, R(z, b)$ ise sağlanır. Son bağıntı @cor:mrdp-bounded gereğince Diofant'tır ve $t$ polinomunu yerine koymak bunu bozmaz.
 :::
 
 @thm:mrdp-ce ile birlikte, h.s. kümeler tam olarak Diofant kümeleridir. Bu teorem cildin dönüm noktasıdır. Bölüm 1 bir bilgisayarın neler yapabileceğini sordu, Bölüm 6 durma problemini buldu. Şimdi cevap, Hilbert'in 1900'de sorduğu tam sayılarla ilgili bir soruya kadar uzanıyor. @thm:mrdp-tenth gereğince, tam sayı katsayılı bir polinom denkleminin çözümü olup olmadığına karar veren bir program yoktur. İspat yetmiş yıl ve dört adım aldı (@fig:mrdp-history).
@@ -32,7 +32,7 @@ Hilbert'in 1900 tarihli probleminden teoreme uzanan bir zaman çizgisi. Davis'in
 
 Jones ve Matiyasevich, bir yazmaç makinesinin bütün bir çalışmasını birkaç büyük sayının basamakları olarak yazdı [@jonesmatiyasevich1984]. Onların ispatı formüllerden ve sınırlı niceleyici teoreminden kaçınır.
 
-$I_1, \dots, I_n$ programı (@def:rgm-program), $\mathrm{halt}$ içermiyorsa ve her $\mathrm{dec}(r, k)$ komutunun $k$ sıçraması $1, \dots, n + 1$ içinde yer alıyorsa *normal biçimdedir*. Her program, aynı durma girdileriyle normal biçime getirilebilir. $\mathrm{halt}$ komutunu, programın hiç kullanmadığı bir $z$ yazmacı için $\mathrm{dec}(z, n + 1)$ ile, $1, \dots, n$ dışına giden her sıçramayı da $n + 1$'e sıçramayla değiştirin. O zaman çalışma, ancak ve ancak $n + 1$. satıra ulaşırsa durur (@def:rgm-configuration).
+$I_1, \dots, I_n$ programı (@def:rgm-program), $\mathrm{halt}$ içermiyorsa ve her $\mathrm{dec}(r, k)$ komutunun $k$ atlama hedefi $1, \dots, n + 1$ içinde yer alıyorsa *normal biçimdedir*. Her program, aynı durma girdileriyle normal biçime getirilebilir. $\mathrm{halt}$ komutunu, programın hiç kullanmadığı bir $z$ yazmacı için $\mathrm{dec}(z, n + 1)$ ile, $1, \dots, n$ dışına giden her atlamayı da $n + 1$'e atlamayla değiştirin. O zaman çalışma, ancak ve ancak $n + 1$. satıra ulaşırsa durur (@def:rgm-configuration).
 
 $s$ adımlı bir çalışmayı, $(\ell_t; r_{0, t}, \dots, r_{m, t})$ konfigürasyonlarını ve $B = 2^K$ tabanını sabitleyin. Her $t$ adımını $B^t$ yerine koyun: $I = \sum_{t \le s} B^t$, $R_j = \sum_t r_{j, t} B^t$ olsun; $Z_j$ sayısının basamağı $r_{j, t} > 0$ olan yerde $1$ olsun; $L_i$ sayısının basamağı $\ell_t = i$ olan yerde $1$ olsun. $\mathrm{dec}(r, k)$ içeren bir $i$ satırı için, $M_i$ sayısının basamağı $\ell_t = i$ ve $r_{r, t} > 0$ olan yerde $1$ olsun ve $X_i = L_i + Z_r - 2 M_i$ alın.
 
@@ -53,7 +53,7 @@ $I_1, \dots, I_n$, $R_0, \dots, R_m$ yazmaçlı normal biçimde bir program olsu
 ::: proof
 Çalışma $s$ adım sonra $n + 1$. satıra ulaşırsa, yukarıdaki sayıları her $j$ için $B / 2 > n + 1$ ve $B / 2 > x_j + s$ olacak biçimde alın; böylece $R_j$'nin her basamağı $B/2$'nin altında kalır. O zaman her koşul basamak basamak sağlanır. (2) bir geometrik seriyi toplar. (6), $[\ell] + [r > 0] = 2 [\ell \wedge r > 0] + [\text{yalnızca biri}]$ eşitliğidir. (7), $r_{j, t} + B/2 - 1$ basamağının $K - 1$ numaralı bitinin ancak ve ancak $r_{j, t} > 0$ ise $1$ olduğunu söyler. (8), $t + 1$ adımının nereden geldiğini, (9) ise $r_{j, t + 1} + [\text{dec}] = r_{j, t} + [\text{inc}]$ ve $r_{j, 0} = x_j$ olduğunu söyler.
 
-Karşıtını yalnızca taslak olarak veriyoruz; ayrıntılar [@jonesmatiyasevich1984] içindedir. (2) gereğince sayıların basamakları $0, \dots, s$ yerlerindedir. (4) ve (5) gereğince her $t$ yerinde $L_i$ içindeki basamağı $1$ olan tek bir $i$ vardır; ona $\ell_t$ diyelim. (3) gereğince $R_j$'nin basamakları $B/2$'nin altındadır, (1) gereğince her $x_j$ de öyledir. Bu yüzden (7) ve (9) içindeki toplamlarda elde yoktur, (8) için de aynısını (1) sağlar. Sonra (7), $Z_j$'yi $r_{j, t} > 0$ göstergesi yapar, (6) ise $M_i$'yi $\ell_t = i$ ve $r_{r, t} > 0$ göstergesi yapar. $(\ell_t; r_{0, t}, \dots)$ değerinin $t$ adımındaki çalışmanın konfigürasyonu olduğu değişmezi ile $t$ üzerinde tümevarım yaparsak, (8) ve (9) $t + 1$ adımını verir. (5) gereğince $n + 1$. satıra $s$ adımında ulaşılır.
+Karşıtını yalnızca taslak olarak veriyoruz; ayrıntılar [@jonesmatiyasevich1984] içindedir. (2) gereğince sayıların basamakları $0, \dots, s$ yerlerindedir. (4) ve (5) gereğince her $t$ yerinde $L_i$ içindeki basamağı $1$ olan tek bir $i$ vardır; ona $\ell_t$ diyelim. (3) gereğince $R_j$'nin basamakları $B/2$'nin altındadır, (1) gereğince her $x_j$ de öyledir. Bu yüzden (7) ve (9) içindeki toplamlarda elde yoktur, (8) için de aynısını (1) sağlar. Sonra (7), $Z_j$'yi $r_{j, t} > 0$ göstergesi yapar, (6) ise $M_i$'yi $\ell_t = i$ ve $r_{r, t} > 0$ göstergesi yapar. $(\ell_t; r_{0, t}, \dots)$ değerinin çalışmanın $t$ adımındaki konfigürasyonu olduğu değişmezi ile $t$ üzerinde tümevarım yaparsak, (8) ve (9) $t + 1$ adımını verir. (5) gereğince $n + 1$. satıra $s$ adımında ulaşılır.
 :::
 
 ::: proof (@thm:mrdp-mrdp için ikinci ispat)
@@ -65,10 +65,10 @@ Girdi: normal biçimde bir program, bir $x$ girdisi ve bir adım sınırı.
 
 1. Programı çalıştırın. Sınır içinde $n + 1$. satıra ulaşmazsa durun.
 2. $B/2 > n + 1$ ve $B/2 > x_j + s$ koşullarını sağlayan en küçük $K$'yi seçin ve her sayıyı basamaklarından, $s$ adımından başlayarak kurun.
-3. @prop:mrdp-register içindeki (1) ile (9) arasındaki koşulları kontrol edin.
+3. @prop:mrdp-register içindeki (1)'den (9)'a kadar olan koşulları kontrol edin.
 :::
 
-Go paketindeki `Arithmetize` bu adımları uygular. `EvenNormal`, $\mathrm{dec}(1, 4)$, $\mathrm{dec}(1, 2)$, $\mathrm{dec}(2, 1)$ programıdır ve ancak ve ancak girdi çiftse $4$. satıra ulaşır. $4$ girdisinde $s = 7$ adım atar, dolayısıyla $K = 5$ ve $B = 32$ olur (@fig:mrdp-register). $R_1$'in tek bir basamağını değiştirmek (9) koşulunu bozar ve `Check` bunu bildirir.
+Go paketindeki `Arithmetize` bu adımları uygular. `EvenNormal`, $\mathrm{dec}(1, 4)$, $\mathrm{dec}(1, 2)$, $\mathrm{dec}(2, 1)$ programıdır ve ancak ve ancak girdi çift sayıysa $4$. satıra ulaşır. $4$ girdisinde $s = 7$ adım atar, dolayısıyla $K = 5$ ve $B = 32$ olur (@fig:mrdp-register). $R_1$'in tek bir basamağını değiştirmek (9) koşulunu bozar ve `Check` bunu bildirir.
 
 ::: figure fig:mrdp-register {fig=f5-mrdp-register width=1.0}
 `EvenNormal` programının $4$ girdisi üzerindeki çalışması; $B = 32$ tabanında, her $t = 0, \dots, 7$ adımı için bir sütun. $R_1$ satırının basamakları $4, 3, 2, 2, 1, 0, 0, 0$'dır, yani $R_1 = 1\,116\,260$. $L_1, L_2, L_3, L_4$ satırları her adımın satırını işaretler; $Z_1$, $M_1$, $X_1$ ise (6) ve (7) koşullarını izler.

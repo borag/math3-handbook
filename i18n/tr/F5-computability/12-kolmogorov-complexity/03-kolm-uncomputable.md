@@ -37,7 +37,7 @@ $c$, @prop:kolm-upper içindeki sabit olsun. $C_s(x)$, $|p| \le |x| + c$ olup $U
 $|p| \le |x| + c$ olan $p$ programları sonludur ve $U$'nun $s$ adımlık bir çalışması bir hesaplamadır. Daha çok adım daha çok durma sağlar, bu yüzden $C_s(x)$ artmaz. $x$'in en kısa betimlemesinin uzunluğu en çok $|x| + c$'dir ve çalışması bir $s_0$ adım içinde durur, bu yüzden $s \ge s_0$ için $C_s(x) = C(x)$ olur. Madde 2 için, $C(x) \le L$ ancak ve ancak bir $s$ için $C_s(x) \le L$ ise sağlanır; bu, @thm:cenum-equivalent-forms içindeki 4. biçimdir. $C(x) < |x|$ olan $x \ne \varepsilon$ dizgileri, $(x, |x| - 1)$ ikilisi bu kümede olanlardır ve $\varepsilon$ bunlardan biri değildir.
 :::
 
-Her $C_s(x)$ tahmini yalnızca aşağı inebilir, ama hiçbir program limitine ne zaman ulaştığını bilemez. @exr:kolm-immune gereğince $C(x) < |x|$ olan $x$ dizgileri doğal bir basit küme oluşturur (@def:tdeg-simple).
+Her $C_s(x)$ tahmini yalnızca aşağı inebilir, ama hiçbir program, tahminin limitine ne zaman ulaştığını bilemez. @exr:kolm-immune gereğince $C(x) < |x|$ olan $x$ dizgileri doğal bir basit küme oluşturur (@def:tdeg-simple).
 
 ::: check chk:kolm-uncomputable
 1. @thm:kolm-uncomputable ispatında $g$'nin tam olması nerede kullanılıyor?

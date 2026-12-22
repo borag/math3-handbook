@@ -12,7 +12,7 @@ Bir yazmaç tek bir doğal sayı tutar. Algoritmalar ise ikililer, listeler, diz
 
 F1, $\mathbb{N}^2$ kümesini
 $$ \pi(m, n) = T(m + n) + n, \qquad T(d) = \frac{d(d + 1)}{2}, $$ {#eq:rgm-pairing}
-eşleme fonksiyonuyla saymıştı ve $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ dönüşümünün birebir örten olduğunu ispatlamıştı (@prop:card-pairing). $m + n = d$ olan ikililer ızgaranın $d$. köşegenini oluşturur. Bu ikililer $T(d)$ ile $T(d) + d = T(d + 1) - 1$ arasındaki $d + 1$ sayıyı $(d, 0), (d - 1, 1), \dots, (0, d)$ sırasıyla alır. Yani ikililer sayılarının sırasına göre dizildiğinde @fig:rgm-pairing içindeki yürüyüşü oluşturur: $(m, n)$ ikilisinden sonraki ikili
+eşleme fonksiyonuyla saymıştı ve $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ dönüşümünün birebir örten olduğunu ispatlamıştı (@prop:card-pairing). $m + n = d$ olan ikililer ızgaranın $d$. köşegenini oluşturur. Bu ikililer $T(d)$'den $T(d) + d = T(d + 1) - 1$'e kadar olan $d + 1$ sayıyı $(d, 0), (d - 1, 1), \dots, (0, d)$ sırasıyla alır. Yani ikililer sayılarının sırasına göre dizildiğinde @fig:rgm-pairing içindeki yürüyüşü oluşturur: $(m, n)$ ikilisinden sonraki ikili
 $$ \operatorname{next}(m, n) = \begin{cases} (m - 1, n + 1) & \text{eğer } m > 0, \\ (n + 1, 0) & \text{eğer } m = 0, \end{cases} $$
 ikilisidir ve $\pi(\operatorname{next}(m, n)) = \pi(m, n) + 1$ olur. Örneğin $\pi(2, 1) = T(3) + 1 = 7$ ve $\pi(3, 5) = T(8) + 5 = 41$ olur.
 
@@ -53,11 +53,11 @@ $R_0 > 0$ ise 2'den 4'e kadar olan komutlar $(m, n)$ ikilisinden $(m - 1, n + 1)
 
 $\pi$ için makro programın açılımı $96$ komut içerir ve $3, 4$ girdisinde $4389$ adım sonra $\pi(3, 4) = 32$ ile durur. UnpairFst, $7$ girdisinde $47$ adım sonra $2$ ile, UnpairSnd ise $56$ adım sonra $1$ ile durur, çünkü $7 = \pi(2, 1)$.
 
-Mathlib'in farklı bir eşlemesi vardır: `Nat.pair`. $\pi(3, 5) = 41$ iken `Nat.pair 3 5 = 28` olur. Bir programın hesapladığı ve tersi de bir programın hesapladığı her $\mathbb{N}^2 \to \mathbb{N}$ birebir örten dönüşümü de aynı işi görür. Bu bölümün Lean alıştırması Mathlib'inkini kullanır.
+Mathlib'in farklı bir eşlemesi vardır: `Nat.pair`. $\pi(3, 5) = 41$ iken `Nat.pair 3 5 = 28` olur. Kendisini bir programın, tersini de bir programın hesapladığı her $\mathbb{N}^2 \to \mathbb{N}$ birebir örten dönüşümü aynı işi görür. Bu bölümün Lean alıştırması Mathlib'inkini kullanır.
 
 ## Sonlu diziler
 
-F2, $(a_1, \dots, a_k)$ dizisini $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$ sayısıyla kodlamıştı; burada $p_i$, $i$. asaldır (@def:inc-godel-number). Bu kod birebirdir ama çoğu sayı hiçbir dizinin kodu değildir: $0$ ile $200$ arasındaki sayılardan yalnızca $27$'si koddur. Bu bölüm dizileri eşleme fonksiyonuyla kodlar ve her sayı tek bir dizinin kodu olur.
+F2, $(a_1, \dots, a_k)$ dizisini $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$ sayısıyla kodlamıştı; burada $p_i$, $i$. asaldır (@def:inc-godel-number). Bu kod birebirdir ama çoğu sayı hiçbir dizinin kodu değildir: $0$'dan $200$'e kadar olan sayılardan yalnızca $27$'si koddur. Bu bölüm dizileri eşleme fonksiyonuyla kodlar ve her sayı tek bir dizinin kodu olur.
 
 ::: theorem thm:rgm-sequence-coding (Dizi kodlaması)
 Doğal sayıların sonlu bir dizisinin kodunu
@@ -79,7 +79,7 @@ bunu sayaç olarak $R_0$ ile yapar ve $\pi_2(z - 1) < z$ olduğundan durur. Teri
 @fig:rgm-prime-powers, $(1, 0, 2)$ dizisinin iki kodunu karşılaştırır. Yinelenen eşleme sondan başlayarak çalışır: $1 + \pi(2, 0) = 4$, sonra $1 + \pi(0, 4) = 15$, sonra $1 + \pi(1, 15) = 152$.
 
 ::: figure fig:rgm-prime-powers {fig=f5-rgm-prime-powers width=1.0}
-$(1, 0, 2)$ dizisinin iki kodu. Üstte: F2'nin asal kuvvetlerle kodu, $2^{1 + 1} \cdot 3^{0 + 1} \cdot 5^{2 + 1} = 1500$. Altta: bu bölümün, sondan yinelenen eşlemeyle kodu: $4$, sonra $15$, sonra $152$. Eşlemeyle her sayı tek bir dizinin koduyken, asal kuvvetlerle $0$ ile $200$ arasındaki sayılardan yalnızca $27$'si koddur.
+$(1, 0, 2)$ dizisinin iki kodu. Üstte: F2'nin asal kuvvetlerle kodu, $2^{1 + 1} \cdot 3^{0 + 1} \cdot 5^{2 + 1} = 1500$. Altta: bu bölümün, sondan yinelenen eşlemeyle kodu: $4$, sonra $15$, sonra $152$. Eşlemeyle her sayı tek bir dizinin koduyken, asal kuvvetlerle $0$'dan $200$'e kadar olan sayılardan yalnızca $27$'si koddur.
 :::
 
 ## Dizgiler

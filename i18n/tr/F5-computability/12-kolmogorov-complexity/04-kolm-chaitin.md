@@ -41,5 +41,5 @@ Kleene'nin Bölüm 9'daki ispatı, Bölüm 8'deki özyinelemeli ayrılamaz küme
 ::: check chk:kolm-chaitin
 1. İspat, $T$'nin $\mathsf{Q}$'yu içerdiğini nerede kullanıyor?
 2. $L_T > 3$ ise $T$ bir $x$ için $C(x) > 3$ önermesini ispatlayabilir mi?
-3. $M_T$, $T$'nin karmaşıklığının $L_T$'nin üstünde olduğunu ispatladığı bir dizgiyi arar. Bu neden $T$'yi tutarsız yapmaz?
+3. $M_T$, karmaşıklığının $L_T$'nin üstünde olduğunu $T$'nin ispatladığı bir dizgiyi arar. Bu neden $T$'yi tutarsız yapmaz?
 :::

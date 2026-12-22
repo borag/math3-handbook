@@ -31,23 +31,23 @@ bu, ilkel özyinelemeli bir yüklemin sınırlı minimizasyonudur (@thm:prec-clo
 :::
 
 ::: theorem thm:murec-step-primitive (Bir adım ilkel özyinelemelidir)
-Her $k \ge 1$ için, her $P_e$ programı ve her $x \in \mathbb{N}^k$ girdisi için şunları sağlayan ilkel özyinelemeli $\operatorname{init}_k(e, x)$ ve $\operatorname{step}(e, c)$ fonksiyonları ile ilkel özyinelemeli bir $\operatorname{Halt}(e, c)$ yüklemi vardır:
+Her $k \ge 1$ için ilkel özyinelemeli $\operatorname{init}_k(e, x)$ ve $\operatorname{step}(e, c)$ fonksiyonları ile ilkel özyinelemeli bir $\operatorname{Halt}(e, c)$ yüklemi vardır ve bunlar her $P_e$ programı ve her $x \in \mathbb{N}^k$ girdisi için şunları sağlar:
 
 1. $\operatorname{init}_k(e, x)$, $P_e$'nin $x$ üzerindeki çalışmasının ilk konfigürasyonu $(1; 0, x_1, \dots, x_k, 0, \dots, 0)$'ın kodudur;
 2. $c$ bir konfigürasyonun kodu ise, $\operatorname{Halt}(e, c)$ ancak ve ancak bu konfigürasyon bir durma konfigürasyonuysa sağlanır, aksi hâlde $\operatorname{step}(e, c)$ sonraki konfigürasyonun kodudur.
 :::
 
 ::: proof
-Komutlar @prop:rgm-numbering içindeki gibi numaralanır: $\mathrm{halt}$ komutu $0$, $\mathrm{inc}(r)$ komutu $2r + 1$ ve $\mathrm{dec}(r, j)$ komutu $2\pi(r, j) + 2$'dir; $e$ ise komut numaralarının listesinin kodudur. Böylece $\ell$. komutun numarası $a = \operatorname{entry}(e, \ell)$'dir, yazmacı tek $a$ için $\operatorname{reg}(a) = \operatorname{quot}(a \mathbin{\dot -} 1, 2)$, çift $a \ge 2$ için $\pi_1(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$'dir ve $\operatorname{reg}(0) = 0$'dır; bir $\mathrm{dec}$ komutunun hedefi $\pi_2(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$'dir. Bunlar ilkel özyinelemeli fonksiyonlardan durumlarla verilen tanımlardır.
+Komutlar @prop:rgm-numbering içindeki gibi numaralanır: $\mathrm{halt}$ komutu $0$, $\mathrm{inc}(r)$ komutu $2r + 1$ ve $\mathrm{dec}(r, j)$ komutu $2\pi(r, j) + 2$'dir; $e$ ise komut numaralarının listesinin kodudur. Böylece $\ell$. komutun numarası $a = \operatorname{entry}(e, \ell)$'dir, yazmacı, $a$ tek sayı ise $\operatorname{reg}(a) = \operatorname{quot}(a \mathbin{\dot -} 1, 2)$, $a \ge 2$ çift sayı ise $\pi_1(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$'dir ve $\operatorname{reg}(0) = 0$'dır; bir $\mathrm{dec}$ komutunun hedefi $\pi_2(\operatorname{quot}(a \mathbin{\dot -} 2, 2))$'dir. Bunlar ilkel özyinelemeli fonksiyonlardan durumlarla verilen tanımlardır.
 
 1. $P_e$'nin adını andığı en büyük yazmaç, $1 \le i \le \operatorname{lh}(e)$ üzerinden $\operatorname{reg}(\operatorname{entry}(e, i))$ değerlerinin sınırlı maksimumudur ve bu, sınır üzerinde bir ilkel özyinelemedir. Yani $m(e, k)$ ilkel özyinelemelidir ve
 $$ \operatorname{init}_k(e, x) = \operatorname{cons}(1, \operatorname{cons}(0, \operatorname{cons}(x_1, \dots \operatorname{cons}(x_k, \operatorname{rep}(0, m(e, k) \mathbin{\dot -} k)) \dots))) $$
 olur; $\operatorname{rep}$, @lem:murec-set ispatındaki fonksiyondur.
 2. $\ell = \operatorname{entry}(c, 1)$ ve $a = \operatorname{entry}(e, \ell)$ olsun. $\ell = 0$ ya da $\ell > \operatorname{lh}(e)$ ya da $a = 0$ olduğunda konfigürasyon durma konfigürasyonudur; bu $\operatorname{Halt}(e, c)$'dir. $r = \operatorname{reg}(a)$ ve $v = \operatorname{entry}(c, r + 2)$ olsun; $v$, $R_r$'nin içeriğidir. $\operatorname{step}(e, c)$'yi durumlara ayırarak tanımlayın:
    - $\operatorname{Halt}(e, c)$ ise: $c$;
-   - $a$ tek ise: $\operatorname{set}(\operatorname{set}(c, r + 2, v + 1), 1, \ell + 1)$;
-   - $a$ çift ve $v > 0$ ise: $\operatorname{set}(\operatorname{set}(c, r + 2, v \mathbin{\dot -} 1), 1, \ell + 1)$;
-   - $a$ çift ve $v = 0$ ise: $\operatorname{set}(c, 1, \pi_2(\operatorname{quot}(a \mathbin{\dot -} 2, 2)))$.
+   - $a$ tek sayı ise: $\operatorname{set}(\operatorname{set}(c, r + 2, v + 1), 1, \ell + 1)$;
+   - $a$ çift sayı ve $v > 0$ ise: $\operatorname{set}(\operatorname{set}(c, r + 2, v \mathbin{\dot -} 1), 1, \ell + 1)$;
+   - $a$ çift sayı ve $v = 0$ ise: $\operatorname{set}(c, 1, \pi_2(\operatorname{quot}(a \mathbin{\dot -} 2, 2)))$.
 
    Bunlar @def:rgm-program içindeki üç durumdur. $r$ yazmacının adı $P_e$ içinde geçer, bu yüzden $r \le m(e, k)$ ve $r + 2 \le \operatorname{lh}(c)$ olur. Bu fonksiyonlar ilkel özyinelemeli fonksiyonların bileşkeleri ve durumlarla tanımlardır, dolayısıyla @thm:prec-closure ve @lem:murec-set gereğince ilkel özyinelemelidir.
 :::
@@ -140,7 +140,7 @@ $$ \varphi^{(k)}_e(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,]). $$ {#eq:murec-nor
 ::: proof
 $T_k(e, x, s)$ şuna denktir:
 $$ \operatorname{lh}(s) \ge 1 \wedge \operatorname{entry}(s, 1) = \operatorname{init}_k(e, x) \wedge \operatorname{Halt}(e, \operatorname{entry}(s, \operatorname{lh}(s))) \wedge \forall i < \operatorname{lh}(s) \, \bigl( i \ge 1 \rightarrow \neg \operatorname{Halt}(e, \operatorname{entry}(s, i)) \wedge \operatorname{entry}(s, i + 1) = \operatorname{step}(e, \operatorname{entry}(s, i)) \bigr). $$
-Gerçekten de bu koşullar, @thm:murec-step-primitive ile $i$ üzerinden tümevarımla, $s$'nin girdilerinin ilk durma konfigürasyonuna kadar $c_0, c_1, \dots$ konfigürasyonlarının kodları olduğunu söyler. Niceleyici $\operatorname{lh}(s)$ ile sınırlıdır, bu yüzden @thm:prec-closure ve @prop:prec-coding gereğince $T_k$ ilkel özyinelemelidir ve $U$, $\operatorname{entry}$ ile $\operatorname{lh}$'nin bileşkesidir.
+Gerçekten de bu koşullar, @thm:murec-step-primitive ile $i$ üzerinden tümevarımla, $s$'nin elemanlarının ilk durma konfigürasyonuna kadar $c_0, c_1, \dots$ konfigürasyonlarının kodları olduğunu söyler. Niceleyici $\operatorname{lh}(s)$ ile sınırlıdır, bu yüzden @thm:prec-closure ve @prop:prec-coding gereğince $T_k$ ilkel özyinelemelidir ve $U$, $\operatorname{entry}$ ile $\operatorname{lh}$'nin bileşkesidir.
 
 Aramanın içindeki fonksiyon $\overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$ tamdır. $P_e$'nin $x$ üzerindeki çalışması durursa, $T_k(e, x, s)$'yi sağlayan tek bir $s$ vardır, arama onu bulur ve $U(s)$, çalışmanın sonunda $R_0$'ın içeriğidir; bu da $\varphi^{(k)}_e(x)$'tir. Çalışma durmazsa hiçbir $s$, $T_k$'yı sağlamaz, arama hiç durmaz ve @eq:murec-normal-form eşitliğinin iki tarafı da tanımsızdır.
 

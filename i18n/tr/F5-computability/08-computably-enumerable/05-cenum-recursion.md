@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir derleyici, bir en iyileyici ve bir programa sayaç ekleyen program, programlardan programlara giden tam hesaplanabilir $f$ dönüşümleridir. Her biri, bir programın hesapladığı fonksiyonu değiştirebilir. **Kleene özyineleme teoremi** (Kleene's recursion theorem), bunların her birinin bir programın fonksiyonunu değiştirmeden bıraktığını söyler [@kleene1938].
+Bir derleyici, bir en iyileyici ve bir programa sayaç ekleyen program, programlardan programlara giden tam hesaplanabilir $f$ dönüşümleridir. Her biri, bir programın hesapladığı fonksiyonu değiştirebilir. **Kleene özyineleme teoremi** (Kleene's recursion theorem), bunların her birinin en az bir programın fonksiyonunu değiştirmeden bıraktığını söyler [@kleene1938].
 
 ::: theorem thm:cenum-recursion (Kleene özyineleme teoremi)
 Her tam hesaplanabilir $f \colon \mathbb{N} \to \mathbb{N}$ için $\varphi_{f(e)} = \varphi_e$ olacak şekilde bir $e$ vardır.

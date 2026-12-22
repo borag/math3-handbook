@@ -46,7 +46,7 @@ $n$ üzerinden tümevarımla $\mathsf{fact}\, c_n =_\beta c_{n!}$ elde edilir ve
 Ackermann-Péter fonksiyonunun (@def:prec-ackermann) sabit nokta kombinatörü olmadan kurulmuş bir terimi bile vardır: $\mathsf{ack} = \lambda m.\, m\, (\lambda f n.\, n f (f c_1))\, \mathsf{succ}$ terimi yinelemeyi yineler (@exr:lcalc-ackermann).
 
 ::: figure fig:lcalc-factorial {fig=f5-lcalc-factorial width=1.0}
-$n \le 6$ için $\mathsf{fact}\, c_n$ teriminden $c_{n!}$ terimine normal sıradaki adımlar, logaritmik ölçekte; $12$ ile $666\,652$ arasında. Kesikli çizgi $n!$'dir: adımlar biraz daha hızlı artar, çünkü $c_{n!}$, $f$'nin $n!$ uygulamasını yazar.
+$n \le 6$ için $\mathsf{fact}\, c_n$ teriminden $c_{n!}$ terimine normal sıradaki adımlar, logaritmik ölçekte; $12$'den $666\,652$'ye kadar. Kesikli çizgi $n!$'dir: adımlar biraz daha hızlı artar, çünkü $c_{n!}$, $f$'nin $n!$ uygulamasını yazar.
 :::
 
 Burada normal sıra gerekir: uygulamalı sıra, $\mathsf{Y}$'nin $\lambda f$'sinin altında indirger ve onun $V V$ terimini sonsuza kadar açar. Argümanları önce değerlendiren diller, özyinelemeli çağrıyı bir $\lambda$ içine sarar.

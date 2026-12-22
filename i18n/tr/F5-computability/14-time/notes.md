@@ -16,4 +16,4 @@ D14, zaman hiyerarşisi teoremini ispatlar. Ayrıca alanı (bellek), rastgeleli�
 
 ## Başka kitaplar
 
-[@sipser2013, Bölüm 7 ve 9], Cook-Levin teoremini bir tabloyla ispatlar. [@arora2009, Bölüm 1 ile 3 arası], simülasyonları, hiyerarşileri ve göreceleştirmeyi daha yüksek bir düzeyde ele alır. [@mathlib2026] içinde birden çok yığınlı makineler olan `Turing.FinTM2` ve polinom zaman olan `Turing.TM2ComputableInPolyTime` vardır (@exr:pnp-lean).
+[@sipser2013, Bölüm 7 ve 9], Cook-Levin teoremini bir tabloyla ispatlar. [@arora2009, Bölüm 1-3], simülasyonları, hiyerarşileri ve göreceleştirmeyi daha yüksek bir düzeyde ele alır. [@mathlib2026] içinde birden çok yığınlı makineler olan `Turing.FinTM2` ve polinom zaman olan `Turing.TM2ComputableInPolyTime` vardır (@exr:pnp-lean).

@@ -33,7 +33,7 @@ adım atar.
 :::
 
 ::: proof
-Uzunluğu $n$ olan bir $x$ dizgisi için $w_x = x \, 0^{2n} \, x^R$ olsun; burada $x^R$, $x$'in tersidir. $S_b(x)$, $M$'nin $w_x$ üzerindeki $b$ sınırındaki geçiş dizisi olsun. $n \le b \le 3n$ ve $y \ne x$ ise $S_b(y) \ne S_b(x)$ olur. Aksi hâlde $b$'de kes ve yapıştır, $x \, 0^{2n} \, y^R$ üzerinde, iki çalışmadan biri gibi biten, yani kafanın altında $1$ ile biten bir çalışma verir. Ama bu kelime bir palindrom değildir.
+Uzunluğu $n$ olan bir $x$ dizgisi için $w_x = x \, 0^{2n} \, x^R$ olsun; burada $x^R$, $x$'in tersten yazılışıdır. $S_b(x)$, $M$'nin $w_x$ üzerindeki $b$ sınırındaki geçiş dizisi olsun. $n \le b \le 3n$ ve $y \ne x$ ise $S_b(y) \ne S_b(x)$ olur. Aksi hâlde $b$'de kes ve yapıştır, $x \, 0^{2n} \, y^R$ üzerinde, iki çalışmadan biri gibi biten, yani kafanın altında $1$ ile biten bir çalışma verir. Ama bu kelime bir palindrom değildir.
 
 Demek ki $S = S_b(x)$ için, uzunluğu $n$ olan ve $S_b(x) = S$ koşulunu sağlayan tek dizgi $x$'tir. $M$'yi bilen bir $M_1$ makinesi $\hat{n}$'yi, $\hat{b}$'yi ve $S$'nin durumlarının $k$ bitlik kodlarını okuyabilir. Uzunluğu $n$ olan her $y$ için $w_y$ üzerinde $M$'yi çalıştırır ve $S_b(y) = S$ olan $y$'yi yazdırır. $c_1$, $M_1$ için @thm:kolm-invariance içindeki sabit olmak üzere şu eşitsizlik geçerlidir:
 $$ C(x) \le 2 \log_2(n + 1) + 2 \log_2(3n + 1) + 2 + k |S_b(x)| + c_1 . $$
@@ -43,7 +43,7 @@ $$ C(x) \le 2 \log_2(n + 1) + 2 \log_2(3n + 1) + 2 + k |S_b(x)| + c_1 . $$
 Sınır, Pal'in çalışma süresi gibi $n^2$ mertebesindedir; dolayısıyla Pal, tek şeritte bir sabit çarpan farkıyla en iyisidir. @fig:kolm-crossing içindeki resim, Pal'in $w_{011}$ üzerindeki geçiş dizilerini gösterir.
 
 ::: figure fig:kolm-crossing {fig=f5-kolm-crossing width=1.0}
-Solda: Pal'in $w_{011} = 011000000110$ üzerindeki çalışması; $92$ adımın her biri için bir satır ve kafanın yolu. Sağda: `Crossings` ile bulunan, $0, \dots, 12$ sınırlarının her birindeki geçiş dizisinin uzunluğu. Ortadaki $6$ sınırı $15$ kez geçilir ve $3$ ile $9$ arasındaki bölgede en kısa dizi $7$ durumludur.
+Solda: Pal'in $w_{011} = 011000000110$ üzerindeki çalışması; $92$ adımın her biri için bir satır ve kafanın yolu. Sağda: `Crossings` ile bulunan, $0, \dots, 12$ sınırlarının her birindeki geçiş dizisinin uzunluğu. Ortadaki $6$ sınırı $15$ kez geçilir ve $3$'ten $9$'a kadar olan bölgede en kısa dizi $7$ durumludur.
 :::
 
 ## Uygulamada sıkıştırma

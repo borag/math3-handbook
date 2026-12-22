@@ -15,7 +15,7 @@ $\Phi_k$'yi hesaplayan bir programa *evrensel program* denir. $\Phi_1$ yerine $\
 :::
 
 ::: theorem thm:halt-universal (Evrensel fonksiyon hesaplanabilirdir)
-Her $k \ge 1$ için evrensel fonksiyon $\Phi_k$ hesaplanabilirdir. Yani $e$ ve $x \in \mathbb{N}^k$ verildiğinde, ancak ve ancak $P_e$ programı $x$ girdisinde durursa duran ve o zaman aynı çıktıyı veren tek bir $U_k$ programı vardır.
+Her $k \ge 1$ için evrensel fonksiyon $\Phi_k$ hesaplanabilirdir. Yani $e$ ve $x \in \mathbb{N}^k$ verildiğinde, ancak ve ancak $P_e$ programı $x$ girdisinde durursa duran ve o zaman aynı çıktıyı veren bir $U_k$ programı vardır.
 :::
 
 ::: proof
@@ -28,12 +28,12 @@ Evrensel bir program, bir bilgisayarın yaptığı gibi, komutları birbiri ard�
 
 $P_e$ programının $R_0, R_1, \dots$ yazmaçları $0$'dan farklı yalnızca sonlu sayıda sayı tutar. Bu yüzden yorumlayıcı hepsini tek bir sayıda saklar:
 $$ G = 2^{R_0} \, 3^{R_1} \, 5^{R_2} \cdots = \prod_{r \ge 0} p_{r + 1}^{R_r}, $$ {#eq:halt-registers}
-burada asallar @exr:rgm-nth-prime alıştırmasındaki gibi $p_1 = 2$'den başlayarak sayılır, yani Bölüm 3'tekinden bir basamak sonradır. Tek türlü çarpanlara ayırma gereğince $G$ yazmaçları belirler. $\mathrm{inc}(r)$ komutu $G$'yi $p_{r + 1}$ ile çarpar. Ancak ve ancak $p_{r + 1}$, $G$'yi bölerse $R_r > 0$ olur ve bu durumda $\mathrm{dec}(r, j)$ komutu $G$'yi $p_{r + 1}$'e böler.
+burada asallar @exr:rgm-nth-prime alıştırmasındaki gibi $p_1 = 2$'den başlayarak sayılır, yani numaraları Bölüm 3'tekinden bir fazladır. Tek türlü çarpanlara ayırma gereğince $G$ yazmaçları belirler. $\mathrm{inc}(r)$ komutu $G$'yi $p_{r + 1}$ ile çarpar. Ancak ve ancak $p_{r + 1}$, $G$'yi bölerse $R_r > 0$ olur ve bu durumda $\mathrm{dec}(r, j)$ komutu $G$'yi $p_{r + 1}$'e böler.
 
 ::: algorithm alg:halt-universal (Evrensel program)
 1. girdi: $e$ ve $x_1, \dots, x_k$; $G \leftarrow p_2^{x_1} \cdots p_{k + 1}^{x_k}$; $\ell \leftarrow 1$
 2. getirme: $c \leftarrow \operatorname{entry}(e, \ell)$; $c = 0$ ise $G$'deki $2$'nin üssünü döndürün
-3. $c$ tek ise: $r \leftarrow (c - 1)/2$; $G \leftarrow G \cdot p_{r + 1}$; $\ell \leftarrow \ell + 1$; 2'ye gidin
+3. $c$ tek sayı ise: $r \leftarrow (c - 1)/2$; $G \leftarrow G \cdot p_{r + 1}$; $\ell \leftarrow \ell + 1$; 2'ye gidin
 4. değilse $(r, j) \leftarrow (\pi_1(\tfrac{c - 2}{2}), \pi_2(\tfrac{c - 2}{2}))$ olsun; $p_{r + 1}$, $G$'yi bölüyorsa $G \leftarrow G / p_{r + 1}$ ve $\ell \leftarrow \ell + 1$ yapın, bölmüyorsa $\ell \leftarrow j$ yapın; 2'ye gidin
 :::
 
@@ -44,7 +44,7 @@ Bir döngü olarak evrensel program. $\ell$ numaralı komutun $c$ sayısını $e
 :::
 
 ::: proof (@thm:halt-universal ispatı, yorumlayıcıyla)
-@alg:halt-universal algoritmasının her satırı Bölüm 1'deki bir makrodur. @sec:rgm-coding ve @sec:rgm-computable kısımlarındaki programlar $\operatorname{entry}$, $\pi_1$, $\pi_2$, çarpımları ve bölümleri hesaplar. @exr:rgm-nth-prime alıştırması $n$. asalı hesaplar. Her test, Rem çağrısını izleyen bir $\mathrm{dec}$ komutudur. @prop:rgm-macro gereğince makro program sade bir yazmaç programına açılır. $t$ üzerinden tümevarımla, $t$. turdan sonra $(\ell, G)$ ikilisi, $P_e$'nin $x$ üzerindeki çalışmasının $c_t$ konfigürasyonunun komut numarası ve @eq:halt-registers kodudur. Böylece döngü ancak ve ancak çalışma durursa biter ve $R_0 = \varphi^{(k)}_e(x)$, $2$'nin üssü olarak elde edilir.
+@alg:halt-universal algoritmasının her satırı Bölüm 1'deki bir makrodur. @sec:rgm-coding ve @sec:rgm-computable kısımlarındaki programlar $\operatorname{entry}$, $\pi_1$, $\pi_2$, çarpımları ve bölme sonuçlarını hesaplar. @exr:rgm-nth-prime alıştırması $n$. asalı hesaplar. Her test, Rem çağrısını izleyen bir $\mathrm{dec}$ komutudur. @prop:rgm-macro gereğince makro program sade bir yazmaç programına açılır. $t$ üzerinden tümevarımla, $t$. turdan sonra $(\ell, G)$ ikilisi, $P_e$'nin $x$ üzerindeki çalışmasının $c_t$ konfigürasyonunun komut numarası ve @eq:halt-registers kodudur. Böylece döngü ancak ve ancak çalışma durursa biter ve $R_0 = \varphi^{(k)}_e(x)$, $2$'nin üssü olarak elde edilir.
 :::
 
 Go dilindeki `UniversalTrace` fonksiyonu @alg:halt-universal algoritmasını büyük tam sayılarla yürütür. @fig:halt-universal-trace onu Add programı üzerinde $1, 1$ girdisiyle çalıştırır. Paketin testleri, her $e < 3000$ ve $x \le 3$ için onu $P_e$'nin doğrudan çalışmalarıyla karşılaştırır. `UniversalMacro` fonksiyonu yorumlayıcıyı bir makro program olarak yazar. Bu programın açılımı olan $U_1$, $1234$ komut ve $137$ yazmaç içerir. Yavaştır: en çok $2$ adımda $x$'in işaretini hesaplayan $P_{24}$ üzerinde, $x = 3$ için $U_1$ $6460$ adım atar.

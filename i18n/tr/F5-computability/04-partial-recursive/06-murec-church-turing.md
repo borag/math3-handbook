@@ -12,7 +12,7 @@ Bölüm 1, algoritmalarla biçimsel olmayan anlamda başlamıştı: bir kişinin
 Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonunun ancak ve ancak hesaplanabilirse, yani kısmi özyinelemeli ya da Turing hesaplanabilir ya da bir yazmaç programıyla hesaplanabilir ise bir algoritmayla hesaplanabileceğini söyleyen iddiaya **Church-Turing tezi** (Church-Turing thesis) denir.
 :::
 
-Bir yön, adı dışında bir teoremdir: yazmaç programı bir algoritmadır, dolayısıyla her hesaplanabilir fonksiyon bir algoritmayla hesaplanır. Öbür yön ise iddianın kendisidir. Kesin bir kavramı biçimsel olmayan bir kavramla karşılaştırır ve biçimsel olmayan bir kavramın, üzerinden bir şeyler ispatlayabileceğimiz bir tanımı yoktur. Bu yüzden tez bir teorem değildir. Bir kavramın çözümlenmesidir, tıpkı sürekli fonksiyonun $\varepsilon$ ve $\delta$ ile tanımı gibi. Tezi, karşılaştığımız her duruma uyduğu için ve lehindeki argümanlar iyi olduğu için kabul ederiz.
+Bir yön, adı dışında her yönüyle bir teoremdir: yazmaç programı bir algoritmadır, dolayısıyla her hesaplanabilir fonksiyon bir algoritmayla hesaplanır. Öbür yön ise iddianın kendisidir. Kesin bir kavramı biçimsel olmayan bir kavramla karşılaştırır ve biçimsel olmayan bir kavramın, üzerinden bir şeyler ispatlayabileceğimiz bir tanımı yoktur. Bu yüzden tez bir teorem değildir. Bir kavramın çözümlenmesidir, tıpkı sürekli fonksiyonun $\varepsilon$ ve $\delta$ ile tanımı gibi. Tezi, karşılaştığımız her duruma uyduğu için ve lehindeki argümanlar iyi olduğu için kabul ederiz.
 
 ## Deliller
 

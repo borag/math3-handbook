@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\Delta_2$ kümelerinin ikinci bir betimlemesi kâhine ihtiyaç duymaz: bir program tahmin yürütür ve fikrini yalnızca sonlu sayıda değiştirir.
+$\Delta_2$ kümelerinin ikinci bir betimlemesi kâhine ihtiyaç duymaz: bir program tahmin yürütür ve fikrini yalnızca sonlu sayıda kez değiştirir.
 
 ::: definition def:ahier-limit-computable (Limitte hesaplanabilir)
 Bir $f \colon \mathbb{N} \to \mathbb{N}$ tam fonksiyonuna, her $x$ için $f(x) = \lim_{s \to \infty} g(x, s)$ olacak biçimde tam hesaplanabilir bir $g \colon \mathbb{N}^2 \to \mathbb{N}$ varsa **limitte hesaplanabilir** (limit computable) denir. Gösterge fonksiyonu limitte hesaplanabilir olan kümeye de limitte hesaplanabilir denir.
@@ -58,7 +58,7 @@ Ancak ve ancak @alg:ahier-limit algoritmasının tahmini sonsuz sayıda aşamada
 $\ell(e, s)$ uzunluğu $s$ arttıkça hiç azalmaz. $P_e$ tam ise ve bir $n$ verilmişse, $n$'nin altındaki girdilerdeki durma zamanlarını sınırlayan bir $s \ge n$ alın. O zaman $\ell(e, s) \ge n$ olur, yani $\ell$ sınırsızdır ve sonsuz sayıda aşamada yükselir. $P_e$ programı $x_0$ girdisinde durmuyorsa $\ell(e, s) \le x_0$ olur, dolayısıyla en çok $x_0$ kez yükselir.
 :::
 
-Bu, $\forall s \, \exists t > s \, g(e, t) = 1$ $\Pi_2$ biçimidir. @fig:ahier-limit iki tür tahmini karşılaştırıyor. Geriye sayan $P_{1298} = \mathrm{dec}(1, 3), \mathrm{dec}(0, 1)$ programı $x$ girdisinde $2x + 1$ adımda durur, bu yüzden tahmini tek aşamalarda $1$'dir. `Three` $= \mathrm{dec}(1, 5), \mathrm{dec}(1, 5), \mathrm{dec}(1, 5), \mathrm{dec}(0, 4)$ programı $0$, $1$ ve $2$ girdilerinde sırasıyla $1$, $2$ ve $3$ adımda durur, daha büyük girdilerde döngüye girer.
+Bu, $\forall s \, \exists t > s \, g(e, t) = 1$ $\Pi_2$ biçimidir. @fig:ahier-limit iki tür tahmini karşılaştırıyor. Geriye sayan $P_{1298} = \mathrm{dec}(1, 3), \mathrm{dec}(0, 1)$ programı $x$ girdisinde $2x + 1$ adımda durur, bu yüzden tahmini, numarası tek sayı olan aşamalarda $1$'dir. `Three` $= \mathrm{dec}(1, 5), \mathrm{dec}(1, 5), \mathrm{dec}(1, 5), \mathrm{dec}(0, 4)$ programı $0$, $1$ ve $2$ girdilerinde sırasıyla $1$, $2$ ve $3$ adımda durur, daha büyük girdilerde döngüye girer.
 
 ::: figure fig:ahier-limit {fig=f5-ahier-limit width=1.0}
 Üst: $e \in K$ için tahminler; $P_2$, $1$. aşamada $1$'e geçer, $P_{374}$ ise $749$. aşamada geçer, $P_{22}$ ise $0$'da kalır. Alt: $P_{1298}$ ve `Three` için tamlık tahminleri.

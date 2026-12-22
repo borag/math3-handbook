@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:halt-universal
 1. $G = 2^2 \cdot 3^0 \cdot 5^1 = 20$. $90 = 2 \cdot 3^2 \cdot 5$ sayısı $R_0 = 1$, $R_1 = 2$, $R_2 = 1$ değerlerini kodlar.
-2. $24 = 2 \cdot 11 + 2$ ve $11 = \pi(3, 1)$ olduğundan $c$, $\mathrm{dec}(3, 1)$ komutudur. $R_3$, $p_4 = 7$ ile birlikte gider; $7$ sayısı $10$'u bölmez, bu yüzden $R_3 = 0$ olur ve yorumlayıcı $G = 10$ ile $1$'e atlar.
+2. $24 = 2 \cdot 11 + 2$ ve $11 = \pi(3, 1)$ olduğundan $c$, $\mathrm{dec}(3, 1)$ komutudur. $R_3$'e karşılık gelen asal $p_4 = 7$'dir; $7$ sayısı $10$'u bölmez, bu yüzden $R_3 = 0$ olur ve yorumlayıcı $G = 10$ ile $1$'e atlar.
 3. $t + 1$: her adım için bir tur ve bir $\mathrm{halt}$ komutunu getiren ya da etiketi programın dışında bulan son bir tur.
 :::
 
@@ -67,7 +67,7 @@ $\#\mathrm{dec}(0, 1) = 2\pi(0, 1) + 2 = 6$ ve bütün yazmaçlar $0$ olduğunda
 :::
 
 ::: solution exr:halt-zero-input
-@thm:halt-universal gereğince $(e, y) \mapsto \Phi(e, e)$ hesaplanabilirdir; bir indisi $q$ olsun. $g(e) = s^1_1(q, e)$ alın. O zaman her $y$ için $\varphi_{g(e)}(y) \simeq \Phi(e, e)$ olur, yani ancak ve ancak $e \in K$ ise $\varphi_{g(e)}(0) \downarrow$ olur. Küme karar verilebilir olsaydı, $\chi_K(e)$ bu kümenin $g(e)$ noktasındaki karakteristik fonksiyonu olurdu ve $K$ karar verilebilir olurdu.
+@thm:halt-universal gereğince $(e, y) \mapsto \Phi(e, e)$ hesaplanabilirdir; bir indisi $q$ olsun. $g(e) = s^1_1(q, e)$ alın. O zaman her $y$ için $\varphi_{g(e)}(y) \simeq \Phi(e, e)$ olur, yani ancak ve ancak $e \in K$ ise $\varphi_{g(e)}(0) \downarrow$ olur. Küme karar verilebilir olsaydı, $\chi_K(e)$ bu kümenin $g(e)$ noktasındaki gösterge fonksiyonu olurdu ve $K$ karar verilebilir olurdu.
 :::
 
 ::: solution exr:halt-total-set
@@ -113,5 +113,5 @@ example : ¬ComputablePred fun c => (Nat.Partrec.Code.eval c 0).Dom :=
   ComputablePred.halting_problem 0
 ```
 
-`ComputablePred.halting_problem_re n`, aynı yüklemin hesaplanabilir sayılabilir olduğunu söyler. Dönüşümlü yürütmenin gösterdiği de budur: $P$'yi $x$ üzerinde çalıştırmak yerine $c$ kodunu $n$ üzerinde çalıştırın; @prop:halt-dovetail ispatı $n$ girdisinde duran kodları listeler. `Nat.Partrec.Code.eval_part`, bir kodun bir girdideki değerlendirmesinin her ikisinin de kısmi hesaplanabilir bir fonksiyonu olduğunu söyler. Bu, @thm:halt-universal teoremidir.
+`ComputablePred.halting_problem_re n`, aynı yüklemin hesaplanabilir sayılabilir olduğunu söyler. Dönüşümlü yürütmenin gösterdiği de budur: $P$'yi $x$ üzerinde çalıştırmak yerine $c$ kodunu $n$ üzerinde çalıştırın; @prop:halt-dovetail ispatı $n$ girdisinde duran kodları listeler. `Nat.Partrec.Code.eval_part`, bir kodun bir girdideki değerinin, kodun ve girdinin kısmi hesaplanabilir bir fonksiyonu olduğunu söyler. Bu, @thm:halt-universal teoremidir.
 :::

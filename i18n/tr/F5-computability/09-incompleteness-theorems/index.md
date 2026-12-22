@@ -21,7 +21,7 @@ Aynı araçlar, F2'de ifade edilen temsil edilebilirlik teoremini ispatlar. Ayr�
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $\Sigma_1$ formüllerini tanımlamak ve $\mathsf{Q}$'nun her doğru $\Sigma_1$ cümlesini ispatladığını göstermek;
-- bir yazmaç programının çalışmasını bir $\Sigma_1$ formülü olarak yazmak ve h.s. kümelerin $\Sigma_1$ kümeleri olduğunu ispatlamak;
+- bir yazmaç programının çalışmasını bir $\Sigma_1$ formülü olarak yazmak ve h.s. kümeler ile $\Sigma_1$ kümelerinin aynı olduğunu ispatlamak;
 - her hesaplanabilir fonksiyonun $\mathsf{Q}$'da temsil edilebilir olduğunu ispatlamak;
 - birinci eksiklik teoremini özyinelemeli ayrılamaz kümelerden Rosser biçiminde türetmek ve aritmetiğin doğrularının h.s. olmadığını göstermek;
 - $\mathsf{Q}$'nun özünde karar verilemez olduğunu göstermek ve karar verilemezliği yorumlarla başka teorilere taşımak;

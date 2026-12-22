@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1914 yılında Axel Thue, verilen bir değiştirme listesiyle iki kelimenin birbirine dönüştürülüp dönüştürülemeyeceğine karar veren bir yöntem sordu. Bu soru durma probleminden eskidir ve cebirden gelir. Post ve Markov soruyu 1947'de, ikisi de Turing makineleriyle yanıtladı.
+1914 yılında Axel Thue, verilen bir değiştirme listesiyle iki kelimenin birbirine dönüştürülüp dönüştürülemeyeceğine karar veren bir yöntem istedi. Bu soru durma probleminden eskidir ve cebirden gelir. Post ve Markov soruyu 1947'de, ikisi de Turing makineleriyle yanıtladı.
 
 ::: definition def:rice-thue-system (Thue sistemi, kelime problemi)
 $\Sigma$ sonlu bir alfabe olsun.
@@ -73,7 +73,7 @@ Solda, kenarlarında $0$ ve $1$ renkleri bulunan dört sayaç karosu. Sağda, al
 Düzlemin bir döşemesi her karenin bir döşemesini verir. Tersine, kenarı $2n + 1$ olan her karenin bir döşemesi olsun. O zaman düzlemin de bir döşemesi vardır: orijin çevresindeki karelerin döşemeleri, her düğümde sonlu sayıda dalı olan sonsuz bir ağaç oluşturur ve König lemması sonsuz bir yol verir. Yani düzlemi döşemeyen bir karo kümesi bir karede başarısız olur ve kareler üzerinde yapılan bir arama bunu bulur. Düzlemi döşemeyen kümeler listelenebilirdir.
 
 ::: theorem thm:rice-tiling (Berger; ispatsız)
-Her sonlu Wang karosu kümesi için onun düzlemi döşeyip döşemediğine karar veren bir algoritma yoktur.
+Sonlu Wang karosu kümelerinin düzlemi döşeyip döşemediğine, bütün kümeler için karar veren bir algoritma yoktur.
 :::
 
 Wang, düzlemi döşeyen her kümenin onu periyodik olarak da döşemesi durumunda problemin karar verilebilir olacağını göstermişti. Berger teoremi 1966'da durma probleminden bir indirgemeyle ispatladı ve bununla düzlemi döşeyen ama periyodik olarak döşemeyen bir karo kümesi buldu.

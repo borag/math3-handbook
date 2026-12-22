@@ -19,7 +19,7 @@ $R_0, R_1, R_2, \dots$ yazmaçları üzerinde, her biri şu dört türden birind
 Program komutlarını sırayla çalıştırır. Bir döngü, başlarken $R_i$ içindeki $n$ sayısını okur ve gövdesini $n$ kez çalıştırır. Gövde içinde $R_i$'de yapılan bir değişiklik $n$'yi değiştirmez. Program, $R_1, \dots, R_k$ yazmaçlarında $x_1, \dots, x_k$ ve diğer her yazmaçta $0$ ile başlatıldığında, her $x \in \mathbb{N}^k$ için $R_0$ içinde $f(x)$ ile bitiyorsa $f \colon \mathbb{N}^k \to \mathbb{N}$ fonksiyonunu *hesaplar*.
 :::
 
-Bir programın *derinliği*, birbirinin içine yerleştirilmiş döngülerin en büyük sayısıdır. Döngüsü olmayan bir programın derinliği $0$'dır. Her LOOP programı durur. Bunu program üzerinden tümevarımla görürüz: döngüsüz bir komut tek adımdır ve bir döngü, duran bir programı sabit sayıda kez çalıştırır. Bu yüzden bir LOOP programı, herhangi $k \ge 1$ sayıda argümanın tam bir fonksiyonunu hesaplar.
+Bir programın *derinliği*, birbirinin içine yerleştirilmiş döngülerin en büyük sayısıdır. Döngüsü olmayan bir programın derinliği $0$'dır. Her LOOP programı durur. Bunu program üzerinden tümevarımla görürüz: döngüsüz bir komut tek adımdır ve bir döngü, duran bir programı sabit sayıda kez çalıştırır. Bu yüzden bir LOOP programı, herhangi $k \ge 1$ sayıda argümanın bir tam fonksiyonunu hesaplar.
 
 ::: algorithm alg:prec-loop (Bir LOOP programını çalıştırın)
 Girdi: bir $p$ LOOP programı ve $r$ yazmaçları. Çıktı: sonundaki yazmaçlar ve yürütülen komutların sayısı.

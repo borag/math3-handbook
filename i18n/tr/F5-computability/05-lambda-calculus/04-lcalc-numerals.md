@@ -30,7 +30,7 @@ Kuvvet için $\mathsf{exp}\, c_m c_n \twoheadrightarrow_\beta \lambda f.\, c_m (
 $n = 0$ için kuvvet $c_1$ değil, $\lambda x.\, x$ verir (@exr:lcalc-exp-zero). Normal sırada $\mathsf{succ}\, c_2$ için $3$ adım, $\mathsf{add}\, c_2 c_3$ için $6$ adım, $\mathsf{mult}\, c_2 c_3$ için $7$ adım ve $\mathsf{exp}\, c_2 c_3$ için $16$ adım gerekir. Uygulamalı sırada sonuncusu $10$ adım sürer. @fig:lcalc-numerals, $c_2 c_2$ indirgemesini izler.
 
 ::: figure fig:lcalc-numerals {fig=f5-lcalc-numerals width=1.0}
-$2^2$ kuvveti olan $c_2 c_2$ teriminin $6$ adımda normal sıralı indirgemesi. Her adımda sonuçlandırılan redeksin altı çizilmiştir. İki bağlı değişken aynı ada sahip olacaksa, değişkenler üs işaretiyle yeniden adlandırılmıştır.
+$2^2$ kuvveti olan $c_2 c_2$ teriminin $6$ adımda normal sıralı indirgemesi. Her adımda indirgenen redeksin altı çizilmiştir. İki bağlı değişken aynı ada sahip olacaksa, değişkenler üs işaretiyle yeniden adlandırılmıştır.
 :::
 
 ::: algorithm alg:lcalc-church (Church sayılarını yazmak ve okumak)

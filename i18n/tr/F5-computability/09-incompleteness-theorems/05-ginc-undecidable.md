@@ -13,7 +13,7 @@ Teoremlerinin kümesi karar verilebilir olmayan bir $T$ teorisine **karar verile
 :::
 
 ::: proposition prop:ginc-q-essentially ($\mathsf{Q}$ özünde karar verilemezdir)
-$\mathsf{Q}$ özünde karar verilemezdir. Üstelik $T \cup \mathsf{Q}$ tutarlı olacak biçimde $\mathcal{L}_A$ içindeki her $T$ teorisi karar verilemezdir. Özel olarak $\mathcal{L}_A$ içindeki geçerli cümlelerin kümesi karar verilemezdir.
+$\mathsf{Q}$ özünde karar verilemezdir. Üstelik $T \cup \mathsf{Q}$'nun tutarlı olduğu, $\mathcal{L}_A$ içindeki her $T$ teorisi karar verilemezdir. Özel olarak $\mathcal{L}_A$ içindeki geçerli cümlelerin kümesi karar verilemezdir.
 :::
 
 ::: proof
@@ -31,10 +31,10 @@ $\mathfrak{N}$, $\mathfrak{A}$ içinde yorumlanabilir olsun. O zaman $\mathfrak{
 :::
 
 ::: proof
-$\chi$, $\mathsf{Q}$'nun sekiz aksiyomunun çevirilerinin tümel evetlemesi olsun. Buna, yorumun formüllerinin bir tanım kümesi, öteki formüllere saygı gösteren bir denklik bağıntısı ve fonksiyonlar tanımladığını söyleyen cümleleri ekleyin. $C$, $T \vdash \chi \to \sigma^*$ olan $\sigma$ cümlelerinin kümesi olsun. $\mathsf{Q} \vdash \sigma$ ise $T$ ve $\chi$'nin her $\mathfrak{M}$ modeli $\mathsf{Q}$'nun bir modelini yorumlar. Bu model $\sigma$'yı sağlar, dolayısıyla $\mathfrak{M} \models \sigma^*$ olur. Böylece $\sigma \in C$. $\mathsf{Q} \vdash \neg \sigma$ ise $\mathfrak{N} \models \neg \sigma$ olur, yani $\mathfrak{A} \models \chi \wedge \neg \sigma^*$ ve $\mathfrak{A} \models T$ olduğundan $\sigma \notin C$ olur. $T$ karar verilebilir olsaydı $C$ de karar verilebilir olurdu. Bu, @thm:ginc-undecidable ile çelişir.
+$\chi$, $\mathsf{Q}$'nun sekiz aksiyomunun çevirilerinin tümel evetlemesi olsun. Buna, yorumun formüllerinin bir evren, öteki formüllere saygı gösteren bir denklik bağıntısı ve fonksiyonlar tanımladığını söyleyen cümleleri ekleyin. $C$, $T \vdash \chi \to \sigma^*$ olan $\sigma$ cümlelerinin kümesi olsun. $\mathsf{Q} \vdash \sigma$ ise hem $T$'nin hem $\chi$'nin modeli olan her $\mathfrak{M}$ $\mathsf{Q}$'nun bir modelini yorumlar. Bu model $\sigma$'yı sağlar, dolayısıyla $\mathfrak{M} \models \sigma^*$ olur. Böylece $\sigma \in C$. $\mathsf{Q} \vdash \neg \sigma$ ise $\mathfrak{N} \models \neg \sigma$ olur, yani $\mathfrak{A} \models \chi \wedge \neg \sigma^*$ ve $\mathfrak{A} \models T$ olduğundan $\sigma \notin C$ olur. $T$ karar verilebilir olsaydı $C$ de karar verilebilir olurdu. Bu, @thm:ginc-undecidable ile çelişir.
 :::
 
-Lagrange'ın dört kare teoremi gereğince doğal sayılar, $a^2 + b^2 + c^2 + e^2$ biçimindeki tam sayılardır. Bu yüzden $\exists a \, \exists b \, \exists c \, \exists e \, (x = a \cdot a + b \cdot b + c \cdot c + e \cdot e)$ formülü $(\mathbb{Z}, +, \cdot)$ içinde $\mathbb{N}$'yi tanımlar. Yorum ayrıca $0$, $S$ ve $<$ için parametresiz tanımlar ister (@def:dfn-interpretation). Burada $0$, $x + x = x$ olan $x$'tir, $1$ birimdir, $S(x) = x + 1$'dir ve $x < y$ ifadesi $\exists a \, \exists b \, \exists c \, \exists e \, (y = x + 1 + a \cdot a + b \cdot b + c \cdot c + e \cdot e)$ anlamına gelir. Önerme şunları verir.
+Lagrange'ın dört kare teoremi gereğince doğal sayılar, $a^2 + b^2 + c^2 + e^2$ biçimindeki tam sayılardır. Bu yüzden $\exists a \, \exists b \, \exists c \, \exists e \, (x = a \cdot a + b \cdot b + c \cdot c + e \cdot e)$ formülü $(\mathbb{Z}, +, \cdot)$ içinde $\mathbb{N}$'yi tanımlar. Yorum ayrıca $0$, $S$ ve $<$ için parametresiz tanımlar ister (@def:dfn-interpretation). Burada $0$, $x + x = x$ olan $x$'tir, $1$ birim elemandır, $S(x) = x + 1$'dir ve $x < y$ ifadesi $\exists a \, \exists b \, \exists c \, \exists e \, (y = x + 1 + a \cdot a + b \cdot b + c \cdot c + e \cdot e)$ anlamına gelir. Önerme şunları verir.
 
 - $\operatorname{Th}(\mathbb{Z}, +, \cdot)$ karar verilemezdir.
 - Değişmeli halkalar teorisi karar verilemezdir, çünkü $\mathbb{Z}$ onun bir modelidir.

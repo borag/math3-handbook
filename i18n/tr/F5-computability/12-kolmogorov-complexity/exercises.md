@@ -19,7 +19,7 @@ Uzunluğu $8192$ olan $(01)^{4096}$ örüntüsünü yazdıran kısa bir Go progr
 :::
 
 ::: exercise exr:kolm-reverse {level=1}
-$x^R$, $x$'in tersi olmak üzere $C(x^R) \le C(x) + c$ olduğunu gösterin. Buradan $|C(x^R) - C(x)| \le c$ sonucunu çıkarın.
+$x^R$, $x$'in tersten yazılışı olmak üzere $C(x^R) \le C(x) + c$ olduğunu gösterin. Buradan $|C(x^R) - C(x)| \le c$ sonucunu çıkarın.
 :::
 
 ::: exercise exr:kolm-double {level=2}

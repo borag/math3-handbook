@@ -18,7 +18,7 @@ Bir $P_e$ programı alın ve programın durduğu girdilerin, yani $W_e$ kümesin
 3. $x = 0, 1, \dots, s$ için: $x$ henüz listelenmemişse ve $P$'nin $x$ üzerindeki çalışması $s - x$ adım içinde duruyorsa, $x$'i listeleyin
 :::
 
-Buna **dönüşümlü yürütme** (dovetailing) denir: bütün girdiler üzerindeki çalışmalar birlikte, her biri birer adım olacak şekilde ilerler. $s$ aşamasında algoritma $P$'yi $x$ üzerinde $t = s - x$ adım çalıştırır. Böylece $x + t = s$ olan $(x, t)$ çiftlerini, her seferinde bir köşegen olacak şekilde, Bölüm 1'deki $\pi(t, x)$ sayılarının sırasıyla dolaşır.
+Buna **dönüşümlü yürütme** (dovetailing) denir: bütün girdiler üzerindeki çalışmalar birlikte, her biri birer adım olacak şekilde ilerler. $s$ aşamasında algoritma $P$'yi $x$ üzerinde $t = s - x$ adım çalıştırır. Böylece $x + t = s$ olan $(x, t)$ ikililerini, her seferinde bir köşegen olacak şekilde, Bölüm 1'deki $\pi(t, x)$ sayılarının sırasıyla dolaşır.
 
 Algoritma hiç durmaz. Go fonksiyonu `Dovetail` ise verilen sayıda aşamadan sonra durur. Her aşama sonlu sayıda adım alır, bu yüzden her aşamaya ulaşılır.
 
@@ -30,10 +30,10 @@ Her $P$ programı için @alg:halt-dovetail, $P$'nin hesapladığı fonksiyonun t
 Bir girdi yalnızca üzerindeki bir çalışma durduktan sonra ve yalnızca bir kez listelenir. $P$, $x$ üzerinde $t$ adım sonra duruyorsa, $b$ adım bütçeli bir çalışma ancak ve ancak $b \ge t$ ise durur. $s \ge x$ aşamasında $x$'in bütçesi $s - x$'tir, bu yüzden $x$'in listelendiği ilk aşama $s = x + t$'dir.
 :::
 
-@fig:halt-dovetail, algoritmayı Bölüm 1'deki HaltsIfEven üzerinde çalıştırır. Bu program $x$ üzerinde ancak ve ancak $x$ çift ise durur. $2i$ üzerindeki çalışma $3i + 1$ adım sürer, bu yüzden $2i$, $5i + 1$ aşamasında listelenir. Çalışmaları hiç bitmeyen tek girdiler her aşamada daha büyük bir bütçe alır ve hiçbir şeyi engellemez. `TestDovetail` testi ilk on iki bulguyu kontrol eder.
+@fig:halt-dovetail, algoritmayı Bölüm 1'deki HaltsIfEven üzerinde çalıştırır. Bu program $x$ üzerinde ancak ve ancak $x$ çift sayı ise durur. $2i$ üzerindeki çalışma $3i + 1$ adım sürer, bu yüzden $2i$, $5i + 1$ aşamasında listelenir. Çalışmaları hiç bitmeyen, tek sayı olan girdiler her aşamada daha büyük bir bütçe alır ve hiçbir şeyi engellemez. `TestDovetail` testi ilk on iki bulguyu kontrol eder.
 
 ::: figure fig:halt-dovetail {fig=f5-halt-dovetail width=0.9}
-HaltsIfEven programının $0$ ile $11$ arasındaki aşamalarda dönüşümlü yürütülmesi. $x$ sütunu girdiyi, $t$ satırı adım bütçesini gösterir ve zaman aşağı doğru akar. $s$ aşaması, $x + t = s$ köşegeninin hücrelerini $x = 0$'dan $x = s$'e kadar dolaşır. Dolu bir hücre, $x$ üzerindeki çalışmanın $(2i, 3i + 1)$ noktasında durduğunu gösterir ve bundan sonra o sütun artık dolaşılmaz. Taralı sütunlar, çalışmaları hiç durmayan tek girdilerdir. $0, 2, 4$ girdileri $1, 6, 11$ aşamalarında listelenir.
+HaltsIfEven programının $0$'dan $11$'e kadar olan aşamalarda dönüşümlü yürütülmesi. $x$ sütunu girdiyi, $t$ satırı adım bütçesini gösterir ve zaman aşağı doğru akar. $s$ aşaması, $x + t = s$ köşegeninin hücrelerini $x = 0$'dan $x = s$'e kadar dolaşır. Dolu bir hücre, $x$ üzerindeki çalışmanın $(2i, 3i + 1)$ noktasında durduğunu gösterir ve bundan sonra o sütun artık dolaşılmaz. Gölgeli sütunlar, çalışmaları hiç durmayan ve tek sayı olan girdilerdir. $0, 2, 4$ girdileri $1, 6, 11$ aşamalarında listelenir.
 :::
 
 $P$'nin $x$ üzerindeki çalışması yerine $P_x$'in $x$ üzerindeki çalışması alınırsa aynı algoritma, @prop:halt-dovetail ispatı gereğince $K$'yı listeler. `DovetailK` fonksiyonu $61$ aşamada $56$ sayı listeler: bunlar $60$'a kadar olan bütün sayılardır, yalnızca $22$, $30$, $39$, $49$ ve $60$ hariç. Bu sayıların programları $\mathrm{dec}(0, 1)$ döngüsüyle başlar. Liste artan sırada değildir: $10$, $9$'dan önce gelir. Hiçbir program $K$'yı artan sıraya koyamaz, çünkü artan sıradaki bir liste üyeliğe karar verir: ancak ve ancak $x$, kendisinden büyük ilk üyeden önce listede görünüyorsa $x \in K$ olur ve $K$ sonsuzdur.

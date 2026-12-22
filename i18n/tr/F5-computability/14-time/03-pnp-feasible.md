@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Durma çalışmalarının süresini sınırlayan hesaplanabilir bir fonksiyon yoktur (@prop:halt-time-bound). Girdide bir sınır verilirse durma problemi karar verilebilir olur ve yalnızca sınır birli yazılmışsa uygulanabilir olur.
 
-Bir Turing makinesi $M$'yi, satırlarını sıralayan $\{ 0, 1 \}$ üzerindeki bir $\langle M \rangle$ kelimesiyle kodlarız. Hiç ulaşılmayan durumların satırları hiçbir şeyi değiştirmez, bu yüzden her makinenin istenildiği kadar uzun kodları vardır. $\{ 0, 1, \# \}$ üzerindeki kelimeler her simge için iki bitle kodlanır. Bu, süreleri yalnızca sabit bir çarpanla değiştirir. $\mathrm{bin}(t)$, $t$'nin ikili yazılışıdır.
+Bir Turing makinesi $M$'yi, satırlarını listeleyen $\{ 0, 1 \}$ üzerindeki bir $\langle M \rangle$ kelimesiyle kodlarız. Hiç ulaşılmayan durumların satırları hiçbir şeyi değiştirmez, bu yüzden her makinenin istenildiği kadar uzun kodları vardır. $\{ 0, 1, \# \}$ üzerindeki kelimeler her simge için iki bitle kodlanır. Bu, süreleri yalnızca sabit bir çarpanla değiştirir. $\mathrm{bin}(t)$, $t$'nin ikili yazılışıdır.
 
 ::: definition def:pnp-bounded-halting (Sınırlı durma)
 Şu kümeye **sınırlı durma problemi** (bounded halting problem) denir:

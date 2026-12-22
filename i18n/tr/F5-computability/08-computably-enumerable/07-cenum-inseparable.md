@@ -27,10 +27,10 @@ $A$, $P_e$ programını $e$ üzerinde çalıştıran ve çıktı $0$ ise duran, 
 İspat, @thm:halt-halting içindeki köşegen yönteminin küçük bir değişikliğle uygulanmasıdır. $c$ programına kendisi sorulur ve ayıran küme, $c$'nin yaptığının tersini öngörür. @fig:cenum-inseparable bunu çizer. $A$ da $B$ de karar verilebilir değildir: karar verilebilir bir $A$ kümeleri ayırırdı, karar verilebilir bir $B$'nin tümleyeni de ayırırdı.
 
 ::: figure fig:cenum-inseparable {fig=f5-cenum-inseparable width=0.85}
-$\mathbb{N}$ içinde $A = \{ e : \varphi_e(e) = 0 \}$ ve $B = \{ e : \varphi_e(e) = 1 \}$ kümeleri ve $A$'yı içeren, $B$'den kaçınan karar verilebilir bir $C$ kümesi. $\chi_C$'nin indisi $c$ yerleştirilemez: $C$'nin içinde kendi üzerinde $1$ verir ve $B$'ye ait olur, $C$'nin dışında $0$ verir ve $A$'ya ait olur.
+$\mathbb{N}$ içinde $A = \{ e : \varphi_e(e) = 0 \}$ ve $B = \{ e : \varphi_e(e) = 1 \}$ kümeleri ve $A$'yı kapsayan, $B$'den kaçınan karar verilebilir bir $C$ kümesi. $\chi_C$'nin indisi $c$ yerleştirilemez: $C$'nin içinde kendi üzerinde $1$ verir ve $B$'ye ait olur, $C$'nin dışında $0$ verir ve $A$'ya ait olur.
 :::
 
-Bölüm 9 bu tür çiftleri teoriler için kullanır. Tutarlı bir teori, $e \in A$ olan her $e$ için “$e \in A$” diyen cümleleri ispatlıyor ve $e \in B$ için bu cümleleri çürütüyorsa, teoremleri karar verilebilir olsaydı $A$'yı $B$'den ayırırdı. Demek ki teori karar verilemezdir ve aksiyomları h.s. ise eksiktir. Bölüm 9 ayrıca böyle bir çifti Tennenbaum teoremini ispatlamak için kullanır.
+Bölüm 9 bu tür ikilileri teoriler için kullanır. Tutarlı bir teori, $e \in A$ olan her $e$ için “$e \in A$” diyen cümleleri ispatlıyor ve $e \in B$ için bu cümleleri çürütüyorsa, teoremleri karar verilebilir olsaydı $A$'yı $B$'den ayırırdı. Demek ki teori karar verilemezdir ve aksiyomları h.s. ise eksiktir. Bölüm 9 ayrıca böyle bir ikiliyi Tennenbaum teoremini ispatlamak için kullanır.
 
 ::: check chk:cenum-inseparable
 1. $\{ e : \varphi_e(e) = 2 \}$ kümesi $A$ ve $B$ ile ayrık mıdır? H.s. midir?

@@ -41,7 +41,7 @@ $x \ge 1$ için $\mathrm{Wr}_x$, $A_1, \dots, A_x, B$ durumlarına ve $i < x$ i�
 $$ \Sigma(x + 1 + 2C) \ge F(F(x)). $$ {#eq:halt-beaver-bound}
 Şimdi $x$ değerini $x^2 > x + 1 + 2C$ olacak kadar büyük alın. $F$ artan olduğundan ve $F(x) \ge x^2$ olduğundan şu geçerlidir:
 $$ F(F(x)) \ge F(x^2) > F(x + 1 + 2C) \ge f(x + 1 + 2C). $$
-@eq:halt-beaver-bound ile bu, böyle her $x$ için $n = x + 1 + 2C$ değerinde $\Sigma(n) > f(n)$ verir. Yani belli bir $n_0$'dan sonraki her $n$ için de geçerlidir.
+@eq:halt-beaver-bound ile bu, böyle her $x$ için $n = x + 1 + 2C$ değerinde $\Sigma(n) > f(n)$ verir. Yani belli bir $n_0$'dan itibaren her $n$ için de geçerlidir.
 
 $\Sigma$ hesaplanabilir olsaydı, $f = \Sigma$ için teorem $\Sigma(n) > \Sigma(n)$ verirdi. $S(n) \ge \Sigma(n)$ olduğundan $S$ fonksiyonu da her tam hesaplanabilir fonksiyondan hızlı büyür ve hesaplanabilir değildir.
 :::

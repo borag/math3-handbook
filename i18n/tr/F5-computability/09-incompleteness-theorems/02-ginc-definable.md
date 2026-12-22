@@ -15,7 +15,7 @@ $\beta(c, d, i)$ değerini hatırlayın: $c$'nin $1 + (i + 1) d$'ye bölümünde
 $P$, $n$ komutlu ve $0, \dots, m$ yazmaçlı bir yazmaç programı olsun ve $k \leq m$ olmak üzere $x_1, \dots, x_k$ girdileriyle çalışsın. Bir konfigürasyon $m + 2$ sayıdır: sıradaki komutun numarası $\ell$, sonra yazmaçlar. $b = m + 2$ alın. $c_0, c_1, \dots, c_t$ çalışması, uzunluğu $b(t + 1)$ olan tek bir dizidir ve burada $c_s$ konfigürasyonu $bs, \dots, bs + m + 1$ yerlerini doldurur. @fig:ginc-beta bunu @prop:rgm-add toplama programı için gösteriyor.
 
 ::: figure fig:ginc-beta {fig=f5-ginc-beta width=1.0}
-Toplama programının $(2, 1)$ üzerindeki çalışması tek bir dizi olarak. $c_0, \dots, c_{11}$ konfigürasyonlarının $12$ tanesinin her biri $5$ eleman verir: sıradaki komut $\ell$ ve $R_0$ ile $R_3$ yazmaçları. $c_s$ konfigürasyonu $5s$ yerinde başlar. $60$ eleman, $d = 59!$ ve $4891$ basamaklı bir $c$ sayısı için $\beta(c, d, i)$ değerleridir.
+Toplama programının $(2, 1)$ üzerindeki çalışması tek bir dizi olarak. $12$ konfigürasyonun, yani $c_0, \dots, c_{11}$'in, her biri $5$ eleman verir: sıradaki komut $\ell$ ve $R_0$'dan $R_3$'e kadar olan yazmaçlar. $c_s$ konfigürasyonu $5s$ yerinde başlar. $60$ eleman, $d = 59!$ ve $4891$ basamaklı bir $c$ sayısı için $\beta(c, d, i)$ değerleridir.
 :::
 
 ::: algorithm alg:ginc-sigma-one (Bir programı $\Sigma_1$ formülüne çevirme)
@@ -40,7 +40,7 @@ Her yazmaç programı $P$ ve her $k$ için @alg:ginc-sigma-one içindeki $\mathr
 :::
 
 ::: proof
-2 ile 4 arasındaki adımlardaki sınırlar, bağlı değişkenin geçmediği terimlerdir; bu yüzden $\exists c \, \exists d \, \exists t$ ifadesinden sonraki formül sınırlıdır. $P$'nin $t$ adım sonra $m$ çıktısıyla durduğunu varsayalım. @thm:inc-beta gereğince bir $c$ ve $d$ çalışmayı kodlar. Init sağlanır, her $s < t$ için $\ell(s)$ komutunun adımı sağlanır ve Fin sağlanır. Tersine, $c$, $d$, $t$ formülü sağlasın ve $c'_s$, $bs, \dots, bs + m + 1$ yerlerinden okunan konfigürasyon olsun. Init, $c'_0$'ın başlangıç olduğunu söyler. $s < t$ için tikel evetlemenin sağlanan terimi, halt olmayan bir komutu adlandırır ve $c'_{s+1}$'in sonraki konfigürasyon olmasını zorunlu kılar. Tümevarımla $c'_s$, çalışmanın $s$ adım sonraki konfigürasyonudur. Fin, çalışmanın $t$ anında $0$ yazmacında $m$ ile durduğunu söyler.
+2., 3. ve 4. adımlardaki sınırlar, bağlı değişkenin geçmediği terimlerdir; bu yüzden $\exists c \, \exists d \, \exists t$ ifadesinden sonraki formül sınırlıdır. $P$'nin $t$ adım sonra $m$ çıktısıyla durduğunu varsayalım. @thm:inc-beta gereğince bir $c$ ve $d$ çalışmayı kodlar. Init sağlanır, her $s < t$ için $\ell(s)$ komutunun adımı sağlanır ve Fin sağlanır. Tersine, $c$, $d$, $t$ formülü sağlasın ve $c'_s$, $bs, \dots, bs + m + 1$ yerlerinden okunan konfigürasyon olsun. Init, $c'_0$'ın başlangıç olduğunu söyler. $s < t$ için tikel evetlemenin sağlanan terimi, halt olmayan bir komutu adlandırır ve $c'_{s+1}$'in sonraki konfigürasyon olmasını zorunlu kılar. Tümevarımla $c'_s$, çalışmanın $s$ adım sonraki konfigürasyonudur. Fin, çalışmanın $t$ anında $0$ yazmacında $m$ ile durduğunu söyler.
 :::
 
 ## Tanıklar
@@ -52,7 +52,7 @@ Girdi: bir $P$ programı ve $n_1, \dots, n_k$ girdileri. Çıktı: $\mathrm{Grap
 
 1. $P$'yi çalıştırın. $t$ adım sonra $m$ çıktısıyla duruyorsa çalışmayı uzunluğu $b(t + 1)$ olan tek bir dizi olarak yazın.
 2. Dizi için $c$ ve $d$ değerlerini @alg:inc-beta ile bulun.
-3. Sınırlı kısmı kontrol edin. $B(i, u)$ atomu bir kalandır. İlk çarpanı $B(i, u)$ olan bir $\exists u < S(c)$ niceleyicisinin tek bir adayı vardır: $u = \beta(c, d, i)$. $\forall s < t$ niceleyicisi $t$ değeri dolaşır.
+3. Sınırlı kısmı kontrol edin. $B(i, u)$ atomu bir kalandır. İlk bileşeni $B(i, u)$ olan bir $\exists u < S(c)$ niceleyicisinin tek bir adayı vardır: $u = \beta(c, d, i)$. $\forall s < t$ niceleyicisi $t$ değeri dolaşır.
 :::
 
 Üçüncü adım tek kısayoldur. $S(c)$ sınırı binlerce basamaklıdır ve @alg:pa-delta-zero içindeki arama asla bitmezdi. Cevap aynıdır, çünkü $B(i, u)$ tek bir $u$ için sağlanır. `examples/F5/arith` içindeki şu listeleme 3. ve 4. adımların etkisini kurar.
@@ -82,7 +82,7 @@ $\exists y_1 \cdots \exists y_n \, \varphi$, $A$'yı tanımlasın. @alg:pa-delta
 Özellikle durma kümesi $K$ (@def:halt-halting-set) $\Sigma_1$'dir. $U$, @alg:halt-universal içindeki evrensel program olsun ve $\kappa(x) = \exists y \, \mathrm{Graph}_U(x, x, y)$ alın. O zaman ancak ve ancak $\mathfrak{N} \models \kappa(\bar{e})$ ise $e \in K$ olur. Bölüm 10 niceleyicileri daha ileri sayar: bu kısımdaki kümeler bir hiyerarşinin ilk basamağıdır.
 
 ::: check chk:ginc-definable
-1. $0$ ile $3$ arası yazmaçları olan bir program için $\mathrm{Init}$ kaç tane $B$ atomu içerir?
+1. $0$'dan $3$'e kadar numaralı yazmaçları olan bir program için $\mathrm{Init}$ kaç tane $B$ atomu içerir?
 2. $\mathrm{Graph}_P$ formülünün adımları halt komutlarını neden dışarıda bırakmalıdır?
 3. $K$'nın tümleyeni bir $\Sigma_1$ kümesi midir?
 :::

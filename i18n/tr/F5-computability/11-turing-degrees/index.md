@@ -19,7 +19,7 @@ H.s. Turing dereceleri. Karar verilebilir kümelerin derecesi olan $\mathbf{0}$ 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - m-derecelerini ve Turing derecelerini, sıralamalarıyla, birleşimleriyle ve sıçramalarıyla birlikte tanımlamak;
-- $K$'nın ve $\mathsf{Q}$'yu içeren tutarlı bir teorinin teoremlerinin yaratıcı olduğunu ispatlamak;
+- $K$'nın yaratıcı olduğunu, $\mathsf{Q}$'yu içeren tutarlı bir teorinin teoremlerinin de yaratıcı olduğunu ispatlamak;
 - Myhill'in teoremlerini ispatlamak: yaratıcı kümeler $1$-tamdır ve $1$-denk kümeler hesaplanabilir olarak izomorftur;
 - basit bir küme inşa etmek ve onun yaratıcı olmadığını göstermek;
 - sonlu genişletmelerle $\mathbf{0}'$'ın altında iki karşılaştırılamaz derece inşa etmek;
@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-F1'den: Cantor teoremi (@thm:cantor-power-set). F2'den: ileri geri yöntemi (@thm:dfn-cantor). Bölüm 6 ile 8 arasından: s-m-n teoremi (@thm:halt-smn), indirgemeler (@def:rice-many-one), h.s. kümeler (@def:cenum-ce) ve parametreli özyineleme teoremi (@prop:cenum-parameters). Bölüm 9 ve 10'dan: Rosser karşılaştırması (@prop:ginc-rosser), kâhinler (@def:ahier-oracle), kullanım ilkesi (@prop:ahier-use) ve sıçrama (@thm:ahier-jump).
+F1'den: Cantor teoremi (@thm:cantor-power-set). F2'den: ileri geri yöntemi (@thm:dfn-cantor). Bölüm 6-8'den: s-m-n teoremi (@thm:halt-smn), indirgemeler (@def:rice-many-one), h.s. kümeler (@def:cenum-ce) ve parametreli özyineleme teoremi (@prop:cenum-parameters). Bölüm 9 ve 10'dan: Rosser karşılaştırması (@prop:ginc-rosser), kâhinler (@def:ahier-oracle), kullanım ilkesi (@prop:ahier-use) ve sıçrama (@thm:ahier-jump).

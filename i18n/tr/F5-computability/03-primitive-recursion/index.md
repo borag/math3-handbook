@@ -14,7 +14,7 @@ Bunlar hesaplanabilir tam fonksiyonların hepsi midir? Hayır. @fig:prec-opening
 @def:prec-ackermann içindeki Ackermann-Péter fonksiyonunun $m, n \le 4$ için $A(m, n)$ değerleri. Her satır, bir önceki satırın yinelenmesidir: $A(m + 1, n + 1) = A(m, A(m + 1, n))$. $m = 0, 1, 2, 3$ satırları $n + 1$, $n + 2$, $2n + 3$ ve $2^{n + 3} - 3$'tür. $m = 4$ satırında $A(4, n)$ değeri, $n + 3$ tane ikiden oluşan bir kulenin $3$ eksiğidir: $A(4, 0) = 2^{2^{2}} - 3 = 13$, $A(4, 1) = 2^{2^{2^{2}}} - 3 = 65\,533$ ve $A(4, 2) = 2^{65\,536} - 3$ sayısı $19\,729$ ondalık basamaklıdır.
 :::
 
-İlk kısım başlangıç fonksiyonlarını ve bileşkeyi kurar, ikinci kısım ilkel özyinelemeyi ekler ve bu biçimde tanımlanan her fonksiyonun hesaplanabilir olduğunu ispatlar. Üçüncü kısım yüklemleri ve sınırlı aramayı kurar, Bölüm 1'deki kodların ilkel özyinelemeli olduğunu gösterir. Dördüncü kısım, her döngünün geçiş sayısının girişte belirlendiği LOOP adlı bir programlama dili verir ve bu dilin hesapladığı fonksiyonların tam da ilkel özyinelemeli fonksiyonlar olduğunu ispatlar. Beşinci kısım, bir özyinelemenin önceki bütün değerlere bakmasına izin verir. Altıncı kısım Ackermann-Péter fonksiyonunu inceler: bu fonksiyon hesaplanabilirdir ve her ilkel özyinelemeli fonksiyondan daha hızlı büyür. Yedinci kısım aynı türden bir sonucu köşegen yöntemiyle ispatlar ve Bölüm 4'teki kısmi fonksiyonlara götüren dersi çıkarır. `examples/F5/prec` Go paketi, ilkel özyinelemeli terimleri değerlendirir ve çağrıları sayar, LOOP programlarını çalıştırır ve Ackermann-Péter fonksiyonunu bir yığınla hesaplar. Böylece metindeki her sayıyı kendiniz kontrol edebilirsiniz.
+İlk kısım başlangıç fonksiyonlarını ve bileşkeyi kurar, ikinci kısım ilkel özyinelemeyi ekler ve bu biçimde tanımlanan her fonksiyonun hesaplanabilir olduğunu ispatlar. Üçüncü kısım yüklemleri ve sınırlı aramayı kurar, Bölüm 1'deki kodların ilkel özyinelemeli olduğunu gösterir. Dördüncü kısım, her döngünün tur sayısının döngüye girişte belirlendiği LOOP adlı bir programlama dili verir ve bu dilin hesapladığı fonksiyonların tam da ilkel özyinelemeli fonksiyonlar olduğunu ispatlar. Beşinci kısım, bir özyinelemenin önceki bütün değerlere bakmasına izin verir. Altıncı kısım Ackermann-Péter fonksiyonunu inceler: bu fonksiyon hesaplanabilirdir ve her ilkel özyinelemeli fonksiyondan daha hızlı büyür. Yedinci kısım aynı türden bir sonucu köşegen yöntemiyle ispatlar ve Bölüm 4'teki kısmi fonksiyonlara götüren dersi çıkarır. `examples/F5/prec` Go paketi, ilkel özyinelemeli terimleri değerlendirir ve çağrıları sayar, LOOP programlarını çalıştırır ve Ackermann-Péter fonksiyonunu bir yığınla hesaplar. Böylece metindeki her sayıyı kendiniz kontrol edebilirsiniz.
 
 ## Hedefler
 
@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - LOOP programları yazmak ve LOOP programlarıyla ilkel özyinelemeli tanımlar arasında iki yönde çeviri yapmak;
 - bir fonksiyonu değerler geçmişi özyinelemesiyle tanımlamak ve onu dizi kodlarıyla ilkel özyinelemeye indirgemek;
 - Ackermann-Péter fonksiyonunun değerlerini elle ve bir yığınla hesaplamak, monotonluğunu ispatlamak ve her ilkel özyinelemeli fonksiyondan daha hızlı büyüdüğünü ispatlamak;
-- hesaplanabilir tam fonksiyonların hiçbir hesaplanabilir listesinin tüm hesaplanabilir tam fonksiyonları içermediğini açıklamak.
+- hesaplanabilir tam fonksiyonların hiçbir hesaplanabilir listesinin hesaplanabilir tam fonksiyonların hepsini birden içermediğini açıklamak.
 
 ## Ön koşullar
 

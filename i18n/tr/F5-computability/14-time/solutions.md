@@ -44,7 +44,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pnp-polynomial
-İlk iddia $O$'nun geçişkenliğidir. Tümleyen için sona $0$ ile $1$'i değiştiren satırlar ekleyin, bu iki adım daha eder. Birleşim ve kesişim için iki şeritli bir makine, girdinin her kopyasında bir makineyi çalıştırır ve cevapları birleştirir. @thm:pnp-multitape tek şeritli makineyi verir.
+İlk iddia $O$'nun geçişkenliğidir. Tümleyen için sona $0$ ile $1$'in yerlerini değiştiren satırlar ekleyin, bu iki adım daha eder. Birleşim ve kesişim için iki şeritli bir makine, girdinin her kopyasında bir makineyi çalıştırır ve cevapları birleştirir. @thm:pnp-multitape tek şeritli makineyi verir.
 :::
 
 ::: solution exr:pnp-bh
@@ -60,7 +60,7 @@ $197 \cdot (128 + 392 + 4 + 5) + 131 = 104\,344$, yani $26\,467$'nin yaklaşık 
 :::
 
 ::: solution exr:pnp-np-sigma
-$A \cup B$ için sertifika, bir doğrulayıcıyı adlandıran bir bit ve ardından onun sertifikasıdır. $A \cap B$ için sertifika bir çifttir. $f$, $A$'yı $B$'ye $r(n)$ zamanda indirgiyorsa, $V_B(f(x), y)$, uzunluğu $p(r(|x|))$ olan sertifikalarla $A$ için bir doğrulayıcıdır.
+$A \cup B$ için sertifika, bir doğrulayıcıyı adlandıran bir bit ve ardından onun sertifikasıdır. $A \cap B$ için sertifika bir ikilidir. $f$, $A$'yı $B$'ye $r(n)$ zamanda indirgiyorsa, $V_B(f(x), y)$, uzunluğu $p(r(|x|))$ olan sertifikalarla $A$ için bir doğrulayıcıdır.
 :::
 
 ::: solution exr:pnp-two-step
@@ -100,7 +100,7 @@ Yanlışlayan bir atama, bir formülün totoloji olmadığını doğrular. $A \i
 :::
 
 ::: solution exr:pnp-baker1975
-$n^i$ saatli kâhinli makineleri $M_1, M_2, \dots$ diye sıralayın, her makine sonsuz kez geçsin. $n_0 = 0$ ve $B_0 = \emptyset$ olsun. $i$. aşamada $n_i > n_{i - 1}^{i - 1}$ ve $n_i^i < 2^{n_i}$ olacak şekilde $n_i$ seçin. $M_i$, $1^{n_i}$ üzerinde en çok $n_i^i$ kelime sorgular ve hepsinin uzunluğu en çok $n_i^i < n_{i + 1}$'dir. $M_i$, $1$ cevabını verirse $B_i = B_{i - 1}$ olsun. Aksi hâlde sorgulamadığı, uzunluğu $n_i$ olan bir kelime ekleyin. $B = \bigcup B_i$, $M_i$'nin sorguladığı kelimelerde $B_{i - 1}$ ile uyuşur, bu yüzden $M_i^B$ $i$. aşamadaki gibi cevap verir ve $1^{n_i}$ üzerinde yanılır. Polinom zamanlı her makine bir $M_i$'dir, dolayısıyla $L_B \notin \mathrm{P}^B$.
+$n^i$ saatli kâhinli makineleri $M_1, M_2, \dots$ diye listeleyin, her makine sonsuz kez geçsin. $n_0 = 0$ ve $B_0 = \emptyset$ olsun. $i$. aşamada $n_i > n_{i - 1}^{i - 1}$ ve $n_i^i < 2^{n_i}$ olacak şekilde $n_i$ seçin. $M_i$, $1^{n_i}$ üzerinde en çok $n_i^i$ kelime sorgular ve hepsinin uzunluğu en çok $n_i^i < n_{i + 1}$'dir. $M_i$, $1$ cevabını verirse $B_i = B_{i - 1}$ olsun. Aksi hâlde sorgulamadığı, uzunluğu $n_i$ olan bir kelime ekleyin. $B = \bigcup B_i$, $M_i$'nin sorguladığı kelimelerde $B_{i - 1}$ ile uyuşur, bu yüzden $M_i^B$ $i$. aşamadaki gibi cevap verir ve $1^{n_i}$ üzerinde yanılır. Polinom zamanlı her makine bir $M_i$'dir, dolayısıyla $L_B \notin \mathrm{P}^B$.
 :::
 
 ::: solution exr:pnp-compute
