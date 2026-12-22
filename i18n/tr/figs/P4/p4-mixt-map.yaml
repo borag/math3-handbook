@@ -1,0 +1,12 @@
+# The labels of figs/P4/p4-mixt-map.py in Turkish.
+'$\text{coupling}$': '$\text{bağlaşım}$'
+'$\text{cycle, hypercube}$': '$\text{döngü, hiperküp}$'
+'$\text{strong stationary time}$': '$\text{güçlü durağanlık zamanı}$'
+'$\text{card shuffles}$': '$\text{kart karmaları}$'
+'$\text{spectral gap}$': '$\text{spektral aralık}$'
+'$t_{\mathrm{mix}}(\varepsilon) \le \lceil t_{\mathrm{rel}} \log(1/(\varepsilon \pi_{\min})) \rceil$': '$t_{\mathrm{mix}}(\varepsilon) \le \lceil t_{\mathrm{rel}} \log(1/(\varepsilon \pi_{\min})) \rceil$'
+'$\text{reversible chains}$': '$\text{tersinir zincirler}$'
+'$\text{conductance}$': '$\text{iletkenlik}$'
+'$t_{\mathrm{mix}}(\tfrac14) \ge 1/(4 \Phi_*)$': '$t_{\mathrm{mix}}(\tfrac14) \ge 1/(4 \Phi_*)$'
+'$\text{chains with a bottleneck}$': '$\text{darboğazlı zincirler}$'
+'$\text{Cheeger}$': '$\text{Cheeger}$'

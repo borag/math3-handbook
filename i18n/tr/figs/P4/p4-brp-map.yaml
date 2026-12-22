@@ -1,0 +1,9 @@
+# The labels of figs/P4/p4-brp-map.py in Turkish.
+'$m < 1$: dies fast': '$m < 1$: hızlı tükenir'
+'$m = 1$: dies slowly': '$m = 1$: yavaş tükenir'
+'$m > 1$: can live forever': '$m > 1$: sonsuza kadar yaşayabilir'
+'total progeny': 'toplam soy'
+'several types': 'birkaç tip'
+'$\rho(M) \text{ in place of } m$': '$m \text{ yerine } \rho(M)$'
+'epidemics': 'salgınlar'
+'$R_0 \text{ in place of } m$': '$m \text{ yerine } R_0$'

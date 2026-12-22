@@ -72,7 +72,7 @@ $$ F(s)G(s) = \int_0^\infty e^{-st} \int_0^t f(t - u)g(u) \, du \, dt = \mathcal
 
 Sıfır başlangıç değerli $p(D)y = g$ denklemi için $p(s)Y(s) = G(s)$ olur, dolayısıyla şunu buluruz:
 $$ Y(s) = H(s)G(s), \qquad H(s) = \frac{1}{p(s)} . $$ {#eq:lsys-transfer}
-$H$ fonksiyonu denklemin [transfer fonksiyonu]{.idx}dur ve ters dönüşümü $h$, [dürtü yanıtı]{.idx}dır. @prop:lsys-convolution gereğince çözüm $y = h * g$ olur; bu, kuvvetin dürtü yanıtıyla integralidir. Bu yine sabitlerin değişimidir: $\mathbf{x}' = A\mathbf{x} + \mathbf{b}$ sistemi için $e^{tA}$'nın dönüşümü büyük $s$ değerlerinde $(sI - A)^{-1}$'dir ve @eq:lsys-variation içindeki integral, $e^{tA}$ ile $\mathbf{b}$'nin evrişimidir. Sanal eksen üzerinde $H(i\omega)$, @ex:lsys-forced-spring içindeki karmaşık genlik $Y$'dir ve $|H(i\omega)|$ rezonans eğrisidir.
+$H$ fonksiyonu denklemin [aktarım fonksiyonu]{.idx}dur ve ters dönüşümü $h$, [darbe yanıtı]{.idx}dır. @prop:lsys-convolution gereğince çözüm $y = h * g$ olur; bu, kuvvetin darbe yanıtıyla integralidir. Bu yine sabitlerin değişimidir: $\mathbf{x}' = A\mathbf{x} + \mathbf{b}$ sistemi için $e^{tA}$'nın dönüşümü büyük $s$ değerlerinde $(sI - A)^{-1}$'dir ve @eq:lsys-variation içindeki integral, $e^{tA}$ ile $\mathbf{b}$'nin evrişimidir. Sanal eksen üzerinde $H(i\omega)$, @ex:lsys-forced-spring içindeki karmaşık genlik $Y$'dir ve $|H(i\omega)|$ rezonans eğrisidir.
 
 ## Basamak girdisi
 
@@ -93,5 +93,5 @@ Dönüşüm $t = 0$ anında başlar ve @eq:lsys-laplace-derivative, $f(0)$ değe
 ::: check chk:lsys-laplace
 1. $\mathcal{L}\{e^{-t}\cos 2t\}$ ifadesini bulun.
 2. $y(0) = 0$ ile $y' + y = 1$ denklemini dönüşümle çözün.
-3. $y'' + 4y = g$ denkleminin transfer fonksiyonu nedir ve dürtü yanıtı nedir?
+3. $y'' + 4y = g$ denkleminin aktarım fonksiyonu nedir ve darbe yanıtı nedir?
 :::

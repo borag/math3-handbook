@@ -58,8 +58,8 @@ $X \sim \operatorname{Exp}(\lambda)$ olsun.
 Bu alıştırma, @alg:branching algoritmasının `examples/P1/branching` paketini kullanır.
 
 1. $(\frac14, \frac14, \frac12)$ dağılımı için `Extinction` ve `Frequency` komutlarını çalıştırın ve @sec:gf-branching kısmındaki sayıları kontrol edin.
-2. Döl dağılımı, 20 çocukta kesilmiş $\operatorname{Poisson}(1.5)$ olsun: $\{20, 21, \ldots\}$ kümesinin kütlesini 20'ye koyun. $q$ değerini hesaplayın ve 10 000 çalıştırmadaki tükenen çalıştırmaların oranıyla karşılaştırın.
-3. Döl dağılımı $\operatorname{Poisson}(1)$ olsun. $n = 10$, 100 ve 1000 için $1 - q_n$ değerini hesaplayın ve $2/n$ ile karşılaştırın. 100 kuşak sonra yaşayan çalıştırmaların oranını tahmin edin.
+2. Yavru dağılımı, 20 çocukta kesilmiş $\operatorname{Poisson}(1.5)$ olsun: $\{20, 21, \ldots\}$ kümesinin kütlesini 20'ye koyun. $q$ değerini hesaplayın ve 10 000 çalıştırmadaki tükenen çalıştırmaların oranıyla karşılaştırın.
+3. Yavru dağılımı $\operatorname{Poisson}(1)$ olsun. $n = 10$, 100 ve 1000 için $1 - q_n$ değerini hesaplayın ve $2/n$ ile karşılaştırın. 100 kuşak sonra yaşayan çalıştırmaların oranını tahmin edin.
 :::
 
 ::: exercise exr:gf-lean-mgf-normal {level=2 lean=true}
@@ -102,7 +102,7 @@ $X_1, \ldots, X_n$ aynı dağılıma sahip bağımsız değişkenler olsun, mome
 :::
 
 ::: exercise exr:gf-generation-variance {level=3}
-Döl dağılımının ortalaması $\mu$, varyansı $\sigma^2$ olsun ve $v_n = \operatorname{Var}(Z_n)$ olsun.
+Yavru dağılımının ortalaması $\mu$, varyansı $\sigma^2$ olsun ve $v_n = \operatorname{Var}(Z_n)$ olsun.
 
 1. $G_{n+1} = G_n \circ G$ eşitliğinin iki kez türevini alın ve $v_{n+1} = \mu^2 v_n + \mu^n \sigma^2$ olduğunu gösterin.
 2. Buradan $\mu \ne 1$ için $v_n = \sigma^2 \mu^{n-1} (\mu^n - 1)/(\mu - 1)$ ve $\mu = 1$ için $v_n = n \sigma^2$ olduğunu çıkarın.
@@ -134,4 +134,4 @@ Bir zarın yüzleri 1, 2, 2, 3, 3, 4, bir başka zarın yüzleri 1, 3, 4, 5, 6, 
 - Bir polinomun bir olasılık dağılımını nasıl taşıyabildiğini ve iki polinomu çarpmanın neden iki bağımsız sayımı topladığını bir arkadaşınıza açıklayın.
 - Bir arkadaşınızla tartışın: üye başına ortalama tam olarak 1 çocuğu olan bir nüfus, her kuşakta ortalama büyüklüğünü 1 olarak korur ama 1 olasılıkla tükenir. İkisi birden nasıl doğru olabilir?
 - Bir grupta, ülkenizde hangi soyadlarının yaygın, hangilerinin nadir olduğunu tartışın. @thm:extinction-probability, birkaç soyadının neden yaygın hâle geldiğini açıklıyor mu?
-- Küçük proje: seçtiğiniz bir döl dağılımı için dallanma simülasyonunu çalıştırın, $G$ eğrisini ve @fig:gf-extinction-fixed-point içindeki örümcek ağını elle çizin ve ikisini de başkalarına gösterin.
+- Küçük proje: seçtiğiniz bir yavru dağılımı için dallanma simülasyonunu çalıştırın, $G$ eğrisini ve @fig:gf-extinction-fixed-point içindeki örümcek ağını elle çizin ve ikisini de başkalarına gösterin.

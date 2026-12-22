@@ -79,7 +79,7 @@ Terimleri $0$'dan başlayarak numaralandırın. $[0, 2]$ için yukarı geçişle
 :::
 
 ::: solution exr:mconv-branching-l2
-1. $\mathcal{F}_n$ verildiğinde $Z_{n+1}$, $Z_n$ tane bağımsız döl sayısının toplamıdır, bu yüzden $\mathbb{E}[Z_{n+1}^2 \mid \mathcal{F}_n] = \sigma^2 Z_n + m^2 Z_n^2$ olur. $m^{2n+2}$'ye bölün.
+1. $\mathcal{F}_n$ verildiğinde $Z_{n+1}$, $Z_n$ tane bağımsız yavru sayısının toplamıdır, bu yüzden $\mathbb{E}[Z_{n+1}^2 \mid \mathcal{F}_n] = \sigma^2 Z_n + m^2 Z_n^2$ olur. $m^{2n+2}$'ye bölün.
 2. Beklenen değerleri alın: $\mathbb{E}[W_{n+1}^2] = \mathbb{E}[W_n^2] + \sigma^2 m^n / m^{2n+2} = \mathbb{E}[W_n^2] + \sigma^2 m^{-n-2}$. $W_0 = 1$ ve $\mathbb{E}[W_n] = 1$ ile şunu elde ederiz:
 $$ \operatorname{Var}(W_n) = \sum_{k=0}^{n-1} \sigma^2 m^{-k-2} = \frac{\sigma^2 (1 - m^{-n})}{m (m - 1)} . $$
 3. Böylece $\mathbb{E}[W_n^2] \le 1 + \sigma^2 / (m(m - 1))$ olur ve @prop:mconv-lp gereğince $W_n \to W$ yakınsaması $L^2$ içinde, dolayısıyla $L^1$ içinde de geçerlidir. Bu durumda $\mathbb{E}[W] = \lim_n \mathbb{E}[W_n] = 1$ ve $W \ge 0$ olduğundan $\mathbb{P}(W > 0) > 0$.

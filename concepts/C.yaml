@@ -6485,11 +6485,11 @@
   term:
     en: equiripple filter
     vi: bộ lọc gợn sóng đều
-    tr: eşit dalgacıklı filtre
+    tr: eşit dalgalanmalı filtre
   forms:
     en: [equiripple filters]
     vi: [các bộ lọc gợn sóng đều]
-    tr: [eşit dalgacıklı filtreler]
+    tr: [eşit dalgalanmalı filtreler]
   home: C6/04-filters/06-fltr-equiripple
   prerequisites: [linear-phase-filter, alternation-theorem-compact, remez-algorithm]
 - id: wide-sense-stationary

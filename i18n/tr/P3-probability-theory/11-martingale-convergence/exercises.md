@@ -31,7 +31,7 @@ Bir kırmızı ve bir mavi topla başlayan Pólya torbasında $\tau = \min\{n : 
 :::
 
 ::: exercise exr:mconv-branching-l2 {level=2}
-$(Z_n)$, $Z_0 = 1$ ile başlayan, döl ortalaması $m > 1$ ve döl varyansı $\sigma^2 < \infty$ olan bir dallanma süreci olsun ve $W_n = Z_n / m^n$ alın.
+$(Z_n)$, $Z_0 = 1$ ile başlayan, yavru ortalaması $m > 1$ ve yavru varyansı $\sigma^2 < \infty$ olan bir dallanma süreci olsun ve $W_n = Z_n / m^n$ alın.
 
 1. $\mathbb{E}[W_{n+1}^2 \mid \mathcal{F}_n] = W_n^2 + \sigma^2 Z_n / m^{2n+2}$ olduğunu gösterin.
 2. $\operatorname{Var}(W_n) = \sigma^2 (1 - m^{-n}) / (m (m - 1))$ eşitliğini çıkarın.

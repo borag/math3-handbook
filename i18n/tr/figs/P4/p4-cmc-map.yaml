@@ -1,0 +1,9 @@
+# The labels of figs/P4/p4-cmc-map.py in Turkish.
+'$\text{irreducible}$': '$\text{indirgenemez}$'
+'$\text{transient}$': '$\text{geçici}$'
+'$\text{recurrent}$': '$\text{kalıcı}$'
+'$\text{null recurrent}$': '$\text{sıfır kalıcı}$'
+'$\text{positive recurrent}$': '$\text{pozitif kalıcı}$'
+'$\text{ergodic theorem}$': '$\text{ergodik teorem}$'
+'$\text{by excursions}$': '$\text{gezintilerle}$'
+'$\text{if aperiodic, by coupling}$': '$\text{aperiyodikse bağlaşımla}$'

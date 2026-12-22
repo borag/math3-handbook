@@ -89,7 +89,7 @@ Her düğümün ya hiç çocuğu olmadığı ya da en az iki çocuğu olduğu d�
 
 ::: exercise exr:lgi-dwass-proof {level=3}
 1. @thm:lgi-dwass teoremini $k = 1$ için, üreteç fonksiyonlar olmadan, soy ağacının Łukasiewicz kelimesini kullanarak devir lemmasıyla ispatlayın.
-2. $p_0 = 1 - p$, $p_2 = p$ olan döl dağılımı için $\mathbb{P}(N = 2m + 1)$ değerini bulun ve seriyi toplayarak $\mathbb{P}(N < \infty) = \min\bigl(1, (1 - p)/p\bigr)$ olduğunu gösterin.
+2. $p_0 = 1 - p$, $p_2 = p$ olan yavru dağılımı için $\mathbb{P}(N = 2m + 1)$ değerini bulun ve seriyi toplayarak $\mathbb{P}(N < \infty) = \min\bigl(1, (1 - p)/p\bigr)$ olduğunu gösterin.
 3. $\lambda < 1$ olan Poisson dağılımı için $\mathbb{P}(N = n)$ değerinin $n^{-3/2} (\lambda e^{1 - \lambda})^n$ gibi azaldığını gösterin.
 :::
 
@@ -110,5 +110,5 @@ R. M. Corless ve ortak yazarları Lambert W fonksiyonunu adlandırdı ve kullan�
 :::
 
 ::: exercise exr:lgi-progeny {level=4 source=dwass1969}
-Dwass'ın makalesini ve Otter'ın 1949 tarihli makalesini [@otter1949] okuyun. Sonlu varyanslı kritik bir döl dağılımı için @eq:lgi-critical eşitliğini yerel limit teoreminden ispatlayın. Sonra, tükenme koşuluna bağlı kritik üstü bir sürecin, döl olasılık üreten fonksiyonu $\phi(qw)/q$ olan kritik altı bir süreç olduğunu gösterin. Burada $q$ tükenme olasılığıdır.
+Dwass'ın makalesini ve Otter'ın 1949 tarihli makalesini [@otter1949] okuyun. Sonlu varyanslı kritik bir yavru dağılımı için @eq:lgi-critical eşitliğini yerel limit teoreminden ispatlayın. Sonra, tükenme koşuluna bağlı kritik üstü bir sürecin, yavru olasılık üreten fonksiyonu $\phi(qw)/q$ olan kritik altı bir süreç olduğunu gösterin. Burada $q$ tükenme olasılığıdır.
 :::

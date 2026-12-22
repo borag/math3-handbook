@@ -1,0 +1,13 @@
+# The labels of figs/P4/p4-drift-map.py in Turkish.
+'$\text{minimal } u \ge 0, \, u = c + Pu \text{ off } A$': '$\text{minimal } u \ge 0, \, A \text{ dışında } u = c + Pu$'
+'$\text{iterate the system}$': '$\text{sistemi yineleyin}$'
+'$\text{bounded, superharmonic off } F$': '$\text{sınırlı}, \, F \text{ dışında üst harmonik}$'
+'$\text{transient}$': '$\text{geçici}$'
+'$\text{smaller outside } F$': '$F \text{ dışında daha küçük}$'
+'$\text{drift} \le 0 \text{ off } F$': '$F \text{ dışında sürüklenme} \le 0$'
+'$\text{recurrent}$': '$\text{kalıcı}$'
+'$\text{drift} \le -\varepsilon \text{ off } F$': '$F \text{ dışında sürüklenme} \le -\varepsilon$'
+'$\text{positive recurrent}$': '$\text{pozitif kalıcı}$'
+'$PV < \infty \text{ on } F$': '$F \text{ üzerinde } PV < \infty$'
+'$\text{drift} \le -g + b \mathbf{1}_F$': '$\text{sürüklenme} \le -g + b \mathbf{1}_F$'
+'$\text{sum over time}$': '$\text{zaman üzerinden toplam}$'

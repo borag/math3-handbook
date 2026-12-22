@@ -11,7 +11,7 @@ $c > 1$ ile $p = c/n$'de bir bileşen köşelerin sabit bir oranını içerir, �
 ## beta(c) oranı
 
 ::: lemma lem:gnp-beta (Dev bileşenin denklemi) {lean="none: branching processes are not in Mathlib"}
-$c > 1$ olsun. $1 - \beta = e^{-c\beta}$ denkleminin $(0, 1)$ içinde tek bir $\beta = \beta(c)$ kökü vardır. $q = 1 - \beta$ sayısı, döl dağılımı, beklenen değeri $c$ olan Poisson dağılımı olarak alınan dallanma sürecinin tükenme olasılığıdır ve $c q < 1$'dir.
+$c > 1$ olsun. $1 - \beta = e^{-c\beta}$ denkleminin $(0, 1)$ içinde tek bir $\beta = \beta(c)$ kökü vardır. $q = 1 - \beta$ sayısı, yavru dağılımı, beklenen değeri $c$ olan Poisson dağılımı olarak alınan dallanma sürecinin tükenme olasılığıdır ve $c q < 1$'dir.
 :::
 
 ::: proof
@@ -50,7 +50,7 @@ Her adım bir köşe keşfeder. $\xi_t$, $t$ adımında etkinleşen köşelerin 
 $$ A_0 = 1 , \qquad A_t = A_{t - 1} - 1 + \xi_t . $$ {#eq:gnp-walk}
 Süreç, $A_t = 0$ olan ilk $t$'de durur ve bu $t$, $v$'nin bileşeninin köşe sayısı $\lvert C(v) \rvert$'dir. $t$ adımında açığa çıkarılan ikililer daha önce hiç açığa çıkarılmamıştır; bu yüzden geçmiş verildiğinde $\xi_t$, deneme sayısı o andaki nötr köşelerin sayısı, olasılığı $p$ olan binom dağılımına sahiptir. Süreç $t$ adımı sonuna kadar $1 + \xi_1 + \dots + \xi_t$ köşe bulmuştur, dolayısıyla $t$ adımında $n - 1 - (\xi_1 + \dots + \xi_{t-1})$ nötr köşe vardır.
 
-Demek ki $A_t$, adımları $\xi_t - 1$ olan ve deneme sayısı yavaşça azalan bir rastgele yürüyüştür. Az sayıda köşe bulunmuşken bu, döl dağılımı $\operatorname{Bin}(n, c/n)$ olan bir dallanma sürecinin yürüyüşüne yakındır. $c > 1$ için yürüyüşün başlangıçtaki sürüklenmesi $c - 1$'dir ve yürüyüş ya kısa sürede biter ya da tırmanır. 0'a ancak nötr köşeler azaldığında, @fig:gnp-exploration içindeki gibi, yaklaşık $\beta n$ adımdan sonra geri döner.
+Demek ki $A_t$, adımları $\xi_t - 1$ olan ve deneme sayısı yavaşça azalan bir rastgele yürüyüştür. Az sayıda köşe bulunmuşken bu, yavru dağılımı $\operatorname{Bin}(n, c/n)$ olan bir dallanma sürecinin yürüyüşüne yakındır. $c > 1$ için yürüyüşün başlangıçtaki sürüklenmesi $c - 1$'dir ve yürüyüş ya kısa sürede biter ya da tırmanır. 0'a ancak nötr köşeler azaldığında, @fig:gnp-exploration içindeki gibi, yaklaşık $\beta n$ adımdan sonra geri döner.
 
 ::: figure fig:gnp-exploration {fig=d4-gnp-exploration width=1}
 (a) Küçük bir çizgenin dört adımdan sonraki keşfi: keşfedilmiş köşeler dolu, etkin köşeler içi boş, nötr köşeler küçük. Açığa çıkarılan ayrıtlar düzdür. (b) 2026 tohumlu $G(400, 2/400)$ için, 0'a her ulaştığında yeni bir köşede yeniden başlatılan $A_t$ yürüyüşü. Kısa gezintiler küçük bileşenlerdir. 0 köşesi yalıtılmıştır; bir sonraki gezinti 296 adımdır, yani dev bileşenin büyüklüğündedir; $\beta(2) \cdot 400 \approx 319$'dur.
@@ -92,7 +92,7 @@ Bu olay üzerinde $\xi_1 + \dots + \xi_t = A_t - 1 + t < (c + 1)t/2$'dir, dolay�
 
 Adım 1, orta büyüklük yoktur. @lem:gnp-exploration lemmasını boş $D$ ile bütün $n$ köşeye ve $k_- \le t \le k_+$ olan bütün $t$'lere uygulayın. En az $1 - n^{-2}$ olasılıkla, bu aralıktaki $t$ adım boyunca süren her keşfin bunlardan sonra en az $(c - 1)t/2 > 0$ etkin köşesi vardır. $k_- \le s \le k_+$ olmak üzere $s$ köşeli bir bileşen, $A_s = 0$ olan bir keşif verirdi. Demek ki yüksek olasılıkla her bileşenin köşe sayısı ya $k_-$'den küçük ya da $k_+$'dan büyüktür ve $k_+$ adım süren her keşfin o anda en az $(c - 1)k_+/2$ etkin köşesi vardır.
 
-Adım 2, küçük kısım. $S$, $\lvert C(v) \rvert < k_-$ olan $v$ köşelerinin sayısı olsun. $\mathbb{P}(\lvert C(v) \rvert < k_-) \to q = 1 - \beta$ olduğunu gösteririz. $k_-$'den az köşe bulunmuşken her $\xi_t$, @lem:gnp-exploration lemmasının ispatındaki gibi bağlaşımla, $\operatorname{Bin}(n - k_-, p)$ ve $\operatorname{Bin}(n, p)$ dağılımları arasında kalır. Dolayısıyla $\lvert C(v) \rvert$, $k_-$'nin altında kaldıkları sürece, döl dağılımları bunlar olan dallanma süreçlerinin $T'$ ve $T''$ toplam büyüklükleri arasındadır:
+Adım 2, küçük kısım. $S$, $\lvert C(v) \rvert < k_-$ olan $v$ köşelerinin sayısı olsun. $\mathbb{P}(\lvert C(v) \rvert < k_-) \to q = 1 - \beta$ olduğunu gösteririz. $k_-$'den az köşe bulunmuşken her $\xi_t$, @lem:gnp-exploration lemmasının ispatındaki gibi bağlaşımla, $\operatorname{Bin}(n - k_-, p)$ ve $\operatorname{Bin}(n, p)$ dağılımları arasında kalır. Dolayısıyla $\lvert C(v) \rvert$, $k_-$'nin altında kaldıkları sürece, yavru dağılımları bunlar olan dallanma süreçlerinin $T'$ ve $T''$ toplam büyüklükleri arasındadır:
 $$ \mathbb{P}(T'' < k_-) \le \mathbb{P}(\lvert C(v) \rvert < k_-) \le \mathbb{P}(T' < k_-) \le \mathbb{P}(T' < \infty) . $$
 Sağ taraf, $\operatorname{Bin}(n - k_-, c/n)$'nin tükenme olasılığıdır ve $q$'ya yakınsar. Gerçekten de $(1 - c(1 - s)/n)^{n - k_-}$ üreten fonksiyonları $[0, 1]$ üzerinde $e^{-c(1 - s)}$'ye düzgün yakınsar ve limitin $q$ kökü basittir, çünkü oradaki $cq$ eğimi 1'den küçüktür. Aynı biçimde $\mathbb{P}(T'' < \infty) \to q$ olur. Son olarak $T'' = t$ olması, toplamı $t - 1$ olan $t$ bağımsız $\operatorname{Bin}(n, p)$ değişkeni gerektirir. $1 - \delta' = 1/c$ ile @lem:gnp-lower-tail gereğince bunun olasılığı en çok $e^{-\delta'^2 c t/2}$'dir, dolayısıyla $\mathbb{P}(k_- \le T'' < \infty) \to 0$ olur. Buradan $\mathbb{E} S = (q + o(1)) n$ çıkar.
 

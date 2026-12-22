@@ -11,7 +11,7 @@ Açılıştaki soyadı örneğine dönelim. Bir adamın $\xi$ oğlu vardır ve $
 ## Model
 
 ::: definition def:branching-process (Dallanma süreci)
-$(p_k)_{k \ge 0}$, $\{0, 1, 2, \ldots\}$ üzerinde bir olasılık kütle fonksiyonu olsun. Buna döl dağılımı diyelim ve olasılık üreten fonksiyonu $G$ olsun. $n \ge 0$ ve $i \ge 1$ için $\xi_{n,i}$, bu dağılıma uyan bağımsız rastgele değişkenler olsun. $Z_0 = 1$ alın ve $Z_n = 0$ ise $Z_{n+1} = 0$ olmak üzere şunu tanımlayın:
+$(p_k)_{k \ge 0}$, $\{0, 1, 2, \ldots\}$ üzerinde bir olasılık kütle fonksiyonu olsun. Buna yavru dağılımı diyelim ve olasılık üreten fonksiyonu $G$ olsun. $n \ge 0$ ve $i \ge 1$ için $\xi_{n,i}$, bu dağılıma uyan bağımsız rastgele değişkenler olsun. $Z_0 = 1$ alın ve $Z_n = 0$ ise $Z_{n+1} = 0$ olmak üzere şunu tanımlayın:
 $$ Z_{n+1} = \xi_{n,1} + \xi_{n,2} + \cdots + \xi_{n, Z_n} , \qquad n \ge 0 , $$
 $Z_0, Z_1, Z_2, \ldots$ dizisine **dallanma süreci** (branching process) denir. Galton-Watson süreci de denir. Şu sayıya **tükenme olasılığı** (extinction probability) denir:
 $$ q = \mathbb{P}(Z_n = 0 \text{ şu değerlerden biri için: } n) . $$
@@ -50,11 +50,11 @@ Sayılar artıyor ve $\frac12$'ye yaklaşıyor gibi görünüyor. $G$'nin sabit 
 @fig:gf-extinction-fixed-point yinelemeyi çizer. Her adım $G$'nin grafiğine çıkar ve köşegene geçer. Adımlar, grafiğin köşegenle ilk buluştuğu noktada durur.
 
 ::: figure fig:gf-extinction-fixed-point {fig=p1-extinction-fixed-point width=1}
-Sabit nokta olarak tükenme olasılığı. (a) $G(s) = \frac14 + \frac14 s + \frac12 s^2$ olasılık üreten fonksiyonu ve köşegen. $s = 0$'dan başlayan merdiven $q_1 = G(0)$, $q_2 = G(q_1)$ ve benzerlerini verir ve en küçük sabit nokta $q = \frac12$'ye tırmanır. (b) Üç Poisson döl dağılımı için $q_n = \mathbb{P}(Z_n = 0)$ sayıları. 0.8 ve 1 ortalamaları için sayılar 1'e yakınsar; ortalama 1 iken yavaş yakınsar. 1.5 ortalaması için $q \approx 0.417$ değerine yakınsar.
+Sabit nokta olarak tükenme olasılığı. (a) $G(s) = \frac14 + \frac14 s + \frac12 s^2$ olasılık üreten fonksiyonu ve köşegen. $s = 0$'dan başlayan merdiven $q_1 = G(0)$, $q_2 = G(q_1)$ ve benzerlerini verir ve en küçük sabit nokta $q = \frac12$'ye tırmanır. (b) Üç Poisson yavru dağılımı için $q_n = \mathbb{P}(Z_n = 0)$ sayıları. 0.8 ve 1 ortalamaları için sayılar 1'e yakınsar; ortalama 1 iken yavaş yakınsar. 1.5 ortalaması için $q \approx 0.417$ değerine yakınsar.
 :::
 
 ::: theorem thm:extinction-probability (Tükenme olasılığı)
-$Z_0, Z_1, \ldots$, döl olasılık üreten fonksiyonu $G$ ve ortalaması $\mu \in [0, \infty]$ olan bir dallanma süreci olsun ve $p_1 < 1$ olsun.
+$Z_0, Z_1, \ldots$, yavru olasılık üreten fonksiyonu $G$ ve ortalaması $\mu \in [0, \infty]$ olan bir dallanma süreci olsun ve $p_1 < 1$ olsun.
 
 1. Tükenme olasılığı $q$, $[0, 1]$ içinde $G(s) = s$ denkleminin en küçük çözümüdür.
 2. $\mu \le 1$ ise $q = 1$, $\mu > 1$ ise $q < 1$ olur.
@@ -84,12 +84,12 @@ $p_1 = 1$ durumu basit olduğu için dışarıda bırakıldı: her adamın tek b
 Teorem simülasyonla test edilebilir. Süreci çok kez çalıştırır ve sönen çalıştırmaları sayarız. Bir çalıştırma sonsuza kadar süremez, bu yüzden onu $n$ kuşak sonra ya da kuşak $M$ büyüklüğüne ulaşınca daha erken durdururuz. Büyük bir kuşağın sönmesi olası değildir: $M$ kolun her biri bağımsız olarak söner, yani olasılık $q^M$'dir.
 
 ::: algorithm alg:branching (Bir dallanma sürecinin tükenme sıklığı)
-1. girdi: $p_0, \ldots, p_m$ döl dağılımı, $n$ kuşak sayısı, $M$ üst sınırı ve $N$ çalıştırma sayısı
+1. girdi: $p_0, \ldots, p_m$ yavru dağılımı, $n$ kuşak sayısı, $M$ üst sınırı ve $N$ çalıştırma sayısı
 2. $e = 0$ olsun
 3. $N$ kez tekrarlayın
 4. | $z = 1$ olsun
 5. | $g = 1, \ldots, n$ için, $0 < z < M$ olduğu sürece
-6. | | döl dağılımından $z$ değer çekin ve $z$'yi bunların toplamına eşitleyin
+6. | | yavru dağılımından $z$ değer çekin ve $z$'yi bunların toplamına eşitleyin
 7. | $z = 0$ ise $e$'ye 1 ekleyin
 8. $e / N$ değerini, yani sönen çalıştırmaların oranını döndürün
 :::
@@ -121,6 +121,6 @@ Her üyenin ortalama bir çocuğu varsa her $n$ için $\mathbb{E}[Z_n] = 1$ olur
 
 ::: check chk:gf-branching
 1. Her hücre $\frac12$ olasılıkla iki hücreye bölünür ve $\frac12$ olasılıkla ölür. $\mu$'yu ve tükenme olasılığını bulun.
-2. Döl dağılımı $\operatorname{Bin}(2, \frac34)$. Tükenme olasılığını bulun.
-3. Bir süreç bir üyeyle değil üç üyeyle başlıyor ve her üye aynı döl dağılımıyla kendi bağımsız ailesini başlatıyor. Tükenme olasılığı neden $q^3$'tür?
+2. Yavru dağılımı $\operatorname{Bin}(2, \frac34)$. Tükenme olasılığını bulun.
+3. Bir süreç bir üyeyle değil üç üyeyle başlıyor ve her üye aynı yavru dağılımıyla kendi bağımsız ailesini başlatıyor. Tükenme olasılığı neden $q^3$'tür?
 :::
