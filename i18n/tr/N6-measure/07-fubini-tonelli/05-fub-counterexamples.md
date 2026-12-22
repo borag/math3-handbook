@@ -81,7 +81,7 @@ $f = \mathbf{1}_D \ge 0$ için Tonelli teoremi bozulur. Sağlanmayan koşul σ-s
 Birim karenin köşegeni. Solda: $x$'ten geçen düşey doğru köşegenle tek bir noktada kesişir; bu, $y$ ekseninin Lebesgue ölçüsü $0$ olan bir noktasıdır. Sağda: $y$'den geçen yatay doğru köşegenle tek bir noktada kesişir; bu, $x$ ekseninin sayma ölçüsü $1$ olan bir noktasıdır.
 :::
 
-Dördüncü örnek daha derindir. Sierpiński, süreklilik hipotezi altında, bütün düşey kesitleri sayılabilir ve bütün yatay kesitlerinin tümleyenleri sayılabilir olan bir $E \subseteq [0, 1]^2$ kümesi kurdu [@sierpinski1920]. İki çarpanda da Lebesgue ölçüsü alındığında $\mathbf{1}_E$ fonksiyonunun iki ardışık integrali $0$ ve $1$ olur. Burada iki ölçü de sonludur ve her kesit ölçülebilirdir. Dolayısıyla @thm:fub-complete gereğince $E$, düzlemde Lebesgue ölçülebilir değildir.
+Dördüncü bir örnek daha derindir. Sierpiński, süreklilik hipotezi altında, bütün düşey kesitleri sayılabilir ve bütün yatay kesitlerinin tümleyenleri sayılabilir olan bir $E \subseteq [0, 1]^2$ kümesi kurdu [@sierpinski1920]. İki çarpanda da Lebesgue ölçüsü alındığında $\mathbf{1}_E$ fonksiyonunun iki ardışık integrali $0$ ve $1$ olur. Burada iki ölçü de sonludur ve her kesit ölçülebilirdir. Dolayısıyla @thm:fub-complete gereğince $E$, düzlemde Lebesgue ölçülebilir değildir.
 
 ::: check chk:fub-counterexamples
 1. Dizilimi değiştirin: $m = n$ iken $b_{mn} = 1$, $n = m + 1$ iken $b_{mn} = -1$ olsun. İki ardışık toplamı da bulun.

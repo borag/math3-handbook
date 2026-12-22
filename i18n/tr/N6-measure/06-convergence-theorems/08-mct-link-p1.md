@@ -48,6 +48,6 @@ burada $\mathbb{E}[S \mid N = n] = \mathbb{E}[S \mathbf{1}_{\{N = n\}}] / \mathb
 
 ::: check chk:mct-link-p1
 1. İntegrallenebilir bir $X$ için $X_n = X \mathbf{1}_{\{|X| \le n\}}$ olsun. $\mathbb{E}[X_n] \to \mathbb{E}[X]$ sonucunu hangi teorem verir?
-2. Adil bir zarı ilk 6 gelene kadar atın. Atışların toplamının ortalamasını bulmak için @ex:mct-wald örneğini kullanın.
+2. Hilesiz bir zarı ilk 6 gelene kadar atın. Atışların toplamının ortalamasını bulmak için @ex:mct-wald örneğini kullanın.
 3. P1'in, $N$'nin $X_1$'den sonra durup durmamaya karar vermek için $X_2$'yi okuduğu karşı örneği, @ex:mct-wald örneğindeki koşulu neden sağlamaz?
 :::

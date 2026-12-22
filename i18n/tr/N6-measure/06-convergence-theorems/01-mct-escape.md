@@ -43,7 +43,7 @@ Madde 2 ve 3'teki integraller harmonik serinin kısmi toplamlarıdır, bu yüzde
 6. $K$, $A$ ve $B$'yi döndürün: tümseklerin $[0, K]$ üzerindeki, platoların $[0, K]$ üzerindeki ve iğnelerin $(\frac1{K + 1}, 1]$ üzerindeki zarf integralleri
 :::
 
-Adım 3 ile 5 arası, Go paketinin tam kesirlerle çalışan şu satırlarıdır.
+Adım 3-5, Go paketinin tam kesirlerle çalışan şu satırlarıdır.
 
 ```go file=examples/N6/limits/limits.go region=escape
 spread, spike = new(big.Rat), new(big.Rat)

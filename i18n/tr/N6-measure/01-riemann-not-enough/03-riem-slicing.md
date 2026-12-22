@@ -39,12 +39,12 @@ $\varphi$'nin her değeri düzeylerden biriyse, alt Lebesgue toplamı $\int_a^b 
 $\varphi$, bir bölüntünün $(x_{i-1}, x_i)$ parçalarında $c_i$ olsun ve $I_k$, $y_{k-1} \le c_i < y_k$ koşulunu sağlayan $i$ değerlerinin kümesi olsun. O zaman $E_k$, $i \in I_k$ olan parçaların ve bazı $x_i$ noktalarının birleşimidir, dolayısıyla $|E_k| = \sum_{i \in I_k} (x_i - x_{i-1})$ olur. Her $i$ tek bir $I_k$ içindedir ve $i \in I_k$ için $y_{k-1} \le c_i < y_k$ geçerlidir. $i$ üzerinden toplamak iki sınırı verir. Her $c_i$ bir düzey ise soldaki sınırda eşitlik olur.
 :::
 
-## Çubuklar ve levhalar
+## Çubuklar ve dilimler
 
-@fig:riem-lebesgue-sum bir alt Lebesgue toplamını iki biçimde gösterir: $E_k$ kümeleri üzerinde $y_{k-1}$ yüksekliğinde çubuklar olarak ve yatay levhalar olarak. $y_{j-1}$ ile $y_j$ arasındaki levha $\{f \ge y_j\}$ kümesinin üzerinde durur.
+@fig:riem-lebesgue-sum bir alt Lebesgue toplamını iki biçimde gösterir: $E_k$ kümeleri üzerinde $y_{k-1}$ yüksekliğinde çubuklar olarak ve yatay dilimler olarak. $y_{j-1}$ ile $y_j$ arasındaki dilim $\{f \ge y_j\}$ kümesinin üzerinde durur.
 
 ::: figure fig:riem-lebesgue-sum {fig=n6-riem-lebesgue-sum width=0.95}
-@fig:riem-opening içindeki fonksiyon ve $y_k = k/10$ düzeyleri. Solda: $E_k$ üzerinde $y_{k-1}$ yüksekliğinde çubuklar. Dört aralıktan oluşan $E_7$ üzerindeki çubuklar vurgu renginde. Sağda: $\{f \ge y_j\}$ üzerinde $y_j - y_{j-1}$ yüksekliğinde levhalar. $\{f \ge 0.7\}$ üzerindeki levha vurgu renginde. İkisi de $0.45$ verir. Bu değer, $0.1$ aralığından daha az bir farkla $\frac12$ integralinin altındadır.
+@fig:riem-opening içindeki fonksiyon ve $y_k = k/10$ düzeyleri. Solda: $E_k$ üzerinde $y_{k-1}$ yüksekliğinde çubuklar. Dört aralıktan oluşan $E_7$ üzerindeki çubuklar vurgu renginde. Sağda: $\{f \ge y_j\}$ üzerinde $y_j - y_{j-1}$ yüksekliğinde dilimler. $\{f \ge 0.7\}$ üzerindeki dilim vurgu renginde. İkisi de $0.45$ verir. Bu değer, $0.1$ aralığından daha az bir farkla $\frac12$ integralinin altındadır.
 :::
 
 İki resim aynı sayıyı verir. $y_0 = 0 \le f$ olsun. O zaman $y_{k-1} = \sum_{j=1}^{k-1} (y_j - y_{j-1})$ olur ve iki sonlu toplamın sırasını değiştirmek şunu verir:

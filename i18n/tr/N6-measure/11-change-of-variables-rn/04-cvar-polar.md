@@ -37,7 +37,7 @@ Aynısı her integrallenebilir Borel $f$ için de geçerlidir. $\sigma$ ölçüs
 :::
 
 ::: proof
-Plan üç adımdan oluşur. $m$ ölçüsünü $(0, \infty) \times S^{n-1}$ üzerinde bir görüntü ölçüsü olarak yazın. Bunun bir çarpım ölçüsüne eşit olduğunu, $[a, b) \times A$ kümeleri üzerinde bir kontrolle ve ölçülerin teklik ilkesiyle gösterin. Sonra çarpıma Tonelli teoremini uygulayın.
+Plan üç adımdan oluşur. $m$ ölçüsünü $(0, \infty) \times S^{n-1}$ üzerinde bir görüntü ölçüsü olarak yazın. Bunun bir çarpım ölçüsüne eşit olduğunu, $[a, b) \times A$ kümeleri üzerinde bir kontrolle ve ölçülerin tekliğiyle gösterin. Sonra çarpıma Tonelli teoremini uygulayın.
 
 $\mathbb{R}^n \setminus \{0\}$ üzerinde $\Pi(x) = (|x|, x / |x|)$ olsun. Bu, tersi $(r, \xi) \mapsto r\xi$ olan ve $(0, \infty) \times S^{n-1}$ kümesine giden bir homeomorfizmadır. $\mathcal{A}$, $(0, \infty)$ ile $S^{n-1}$ kümelerinin Borel σ-cebirlerinin çarpımı olsun. $\Pi$ sürekli olduğundan $\mu = \Pi_* m$ görüntü ölçüsü $\mathcal{A}$ üzerinde tanımlıdır (@def:mfn-image). $\rho$, $(0, \infty)$ üzerinde $\rho(I) = \int_I r^{n-1} \, dr$ ile verilen ölçü olsun.
 
@@ -68,7 +68,7 @@ $a \in \mathbb{R}$ olsun. $|x|^{-a}$ fonksiyonu $B(0, 1)$ birim yuvarı üzerind
 Yani $|x|^{-1}$ düzlemde $0$ yakınında integrallenebilirdir ama doğruda değildir. $0$ yakınında ne kadar çok yer varsa, integrallenebilir bir fonksiyon orada o kadar büyük bir tekillik taşıyabilir.
 
 ::: check chk:cvar-polar
-1. Yarıçapı $R$ olan dairenin alanını bulmak için @eq:cvar-polar-plane eşitliğini kullanın.
+1. Yarıçapı $R$ olan diskin alanını bulmak için @eq:cvar-polar-plane eşitliğini kullanın.
 2. Hangi $a$ değerleri için $|x|^{-a}$, bütün $\mathbb{R}^n$ üzerinde integrallenebilirdir?
 3. $A = \{ \xi \in S^{n-1} : \xi_n > 0 \}$ yarım küresi için $\sigma(A)$ değerini bulun.
 :::

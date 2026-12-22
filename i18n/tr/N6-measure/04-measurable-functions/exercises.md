@@ -56,7 +56,7 @@ $\mu$ sonlu bir ölçü ve $f$ ölçülebilir olsun. $t > 0$ için $\lambda_f(t-
 @alg:mfn-staircase içindeki basamak programını $(0, 1]$ üzerinde $f(x) = 1/x$ için, $10^5$ orta noktalı bir ızgarada çalıştırın.
 
 1. $n \le 12$ için her ızgara noktasında $\varphi_n \le \varphi_{n+1} \le f$ olduğunu ve $f < n$ olan yerlerde $f - \varphi_n \le 2^{-n}$ olduğunu kontrol edin.
-2. $n = 2, 4, 8$ için $m\{f - \varphi_n > 2^{-n}\}$ değerini tahmin edin ve tam değerin $1/(n + 2^{-n})$ olduğunu gösterin.
+2. $n = 2, 4, 8$ için $m\{f - \varphi_n > 2^{-n}\}$ değerini tahmin edin ve kesin değerin $1/(n + 2^{-n})$ olduğunu gösterin.
 :::
 
 ::: exercise exr:mfn-lean {level=2 lean=true}

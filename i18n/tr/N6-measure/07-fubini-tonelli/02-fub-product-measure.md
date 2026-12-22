@@ -42,7 +42,7 @@ Adım 3: bir ölçü. Sayılabilir toplamsallık, Adım 1'in üçüncü maddesin
 3. $\mu$, $\mathbb{R}$ üzerinde bir olasılık ölçüsü olsun ve $\nu = \delta_0$ alın. Her Borel kümesi $E$ için $(\mu \otimes \delta_0)(E) = \int \delta_0(E_x) \, d\mu(x) = \mu(\{x : (x, 0) \in E\})$ olur. Yani çarpım, $\mu$'yü $x$ eksenine taşır.
 :::
 
-Lebesgue kümeleri için $m \otimes m$ tam değildir. $V$ bir Vitali kümesi olsun (@def:riem-vitali-set). $E = \{0\} \times V$ kümesi, $m \otimes m$-ölçüsü $0$ olan $\{0\} \times \mathbb{R}$ içinde yer alır. Ama $E_0 = V$ ölçülebilir değildir, bu yüzden @prop:fub-sections gereğince $E$, $\mathcal{L} \otimes \mathcal{L}$ içinde değildir. Tamlaması, $\mathbb{R}^2$'nin Lebesgue kümeleri üzerindeki Lebesgue ölçüsü $m_2$'dir (@exr:fub-lebesgue-completion).
+Lebesgue kümeleri için $m \otimes m$ tam değildir. $V$ bir Vitali kümesi olsun (@def:riem-vitali-set). $E = \{0\} \times V$ kümesi, $m \otimes m$-ölçüsü $0$ olan $\{0\} \times \mathbb{R}$ içinde yer alır. Ama $E_0 = V$ ölçülebilir değildir, bu yüzden @prop:fub-sections gereğince $E$, $\mathcal{L} \otimes \mathcal{L}$ içinde değildir. $m \otimes m$ ölçüsünün tamlaması, $\mathbb{R}^2$'nin Lebesgue kümeleri üzerindeki Lebesgue ölçüsü $m_2$'dir (@exr:fub-lebesgue-completion).
 
 ::: check chk:fub-product-measure
 1. $\mu = \nu = \frac12(\delta_1 + \delta_2)$ için $(\mu \otimes \nu)(\{(1, 2), (2, 1), (2, 2)\})$ değerini bulun.

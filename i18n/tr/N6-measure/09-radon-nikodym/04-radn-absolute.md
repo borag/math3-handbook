@@ -14,7 +14,7 @@ $\mu$, $\mathcal{A}$ üzerinde bir ölçü olsun ve $\nu$, $\mathcal{A}$ üzerin
 
 $\mu(A) = 0$ ise $A$'nın her ölçülebilir alt kümesi de $\mu$-sıfır kümesidir. Bu yüzden işaretli bir ölçü için $\nu \ll \mu$, $\mu$-sıfır kümelerinin $\nu$ için de sıfır kümesi olması demektir. Bu, ancak ve ancak $|\nu| \ll \mu$ ise doğrudur; bu da ancak ve ancak $\nu^+ \ll \mu$ ve $\nu^- \ll \mu$ ise doğrudur.
 
-Mutlak süreklilik ile karşılıklı tekillik birbirinin karşıtıdır. $\nu \ll \mu$ ve $\nu \perp \mu$ ise $\mu(E) = 0$ ve $\nu(X \setminus E) = 0$ olacak şekilde bir $E$ alın. O zaman $\nu(E) = 0$ da olur, yani $\nu = 0$ olur. @fig:radn-singular, $[0, 1]$ üzerinde üç ölçüyü gösterir; her biri öbür ikisine göre tekildir.
+Mutlak süreklilik ile karşılıklı tekillik birbirinin zıddıdır. $\nu \ll \mu$ ve $\nu \perp \mu$ ise $\mu(E) = 0$ ve $\nu(X \setminus E) = 0$ olacak şekilde bir $E$ alın. O zaman $\nu(E) = 0$ da olur, yani $\nu = 0$ olur. @fig:radn-singular, $[0, 1]$ üzerinde üç ölçüyü gösterir; her biri öbür ikisine göre tekildir.
 
 ::: figure fig:radn-singular {fig=n6-radn-singular width=0.95}
 $[0, 1]$ üzerindeki üç ölçünün $x \mapsto \lambda([0, x])$ dağılım fonksiyonları. Solda: Lebesgue ölçüsü $m$, yani $y = x$ doğrusu. Ortada: $\delta_{1/2}$ nokta kütlesi, tek bir sıçrama. Sağda: Cantor ölçüsü $\mu_c$, yani Cantor fonksiyonu $c$. Her grafiğin altında kalın bir çizgi ya da bir nokta, ölçünün tamamını taşıyan bir kümeyi gösterir: $m$ için $[0, 1]$, sonra $\{\frac12\}$, sonra Cantor kümesi $C$. $C$ kümesi, yapımının 4. düzeyinde, 16 aralık olarak çizilmiştir. $m(C \cup \{\frac12\}) = 0$ olduğundan $[0, 1] \setminus (C \cup \{\frac12\})$ kümesi de $m$'yi taşır.

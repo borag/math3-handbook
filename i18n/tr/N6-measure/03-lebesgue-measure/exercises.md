@@ -55,8 +55,8 @@ $E \subseteq \mathbb{R}$ Lebesgue ölçülebilir olsun, $m(E) < \infty$ olsun ve
 $A_k(K)$, @alg:omeas-dyadic içindeki gibi, $K \subseteq \mathbb{R}^2$ kümesinin dış dyadik alanı olsun.
 
 1. Her kompakt küme $K$ için $A_k(K) \to m(K)$ olduğunu gösterin. İç sayımları da gerektiren @prop:omeas-jordan ile karşılaştırın.
-2. `examples/N6/outer` içindeki `DyadicCounts` programını birim daire için çalıştırın. Dış ve iç alanlar arasındaki fark ilk kez hangi $k$ için $0.01$'in altına düşüyor?
-3. Programı, @sec:omeas-rn içindeki şişman Cantor şeridi $S \times [0, 1]$ için $k \le 10$ olacak biçimde çalıştırın. $k$ değeri $2$ arttığında $A_k - \frac12$ hatası nasıl değişiyor? Daire ile karşılaştırın.
+2. `examples/N6/outer` içindeki `DyadicCounts` programını birim disk için çalıştırın. Dış ve iç alanlar arasındaki fark ilk kez hangi $k$ için $0.01$'in altına düşüyor?
+3. Programı, @sec:omeas-rn içindeki şişman Cantor şeridi $S \times [0, 1]$ için $k \le 10$ olacak biçimde çalıştırın. $k$ değeri $2$ arttığında $A_k - \frac12$ hatası nasıl değişiyor? Disk ile karşılaştırın.
 :::
 
 ::: exercise exr:omeas-lean {level=2 lean=true}

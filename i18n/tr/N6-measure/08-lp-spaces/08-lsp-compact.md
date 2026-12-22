@@ -10,7 +10,7 @@ $\mathbb{R}^n$ içinde bir küme, kapalı ve sınırlı olduğunda kompakttır. 
 
 ## Düzgün koşullar
 
-Küçük bir öteleme, $L^p$ içinde her tek fonksiyonu az değiştirir (@prop:lsp-translation). $w_k$ fonksiyonları için bu düzgün biçimde olmaz. @fig:lsp-translates içindeki resim, $\lVert \tau_h w_k - w_k \rVert_1$ değerini $h$'nin fonksiyonu olarak gösterir.
+Küçük bir öteleme, $L^p$ içinde fonksiyonların her birini tek başına az değiştirir (@prop:lsp-translation). $w_k$ fonksiyonları için bu düzgün biçimde olmaz. @fig:lsp-translates içindeki resim, $\lVert \tau_h w_k - w_k \rVert_1$ değerini $h$'nin fonksiyonu olarak gösterir.
 
 ::: figure fig:lsp-translates {fig=n6-lsp-translates width=0.85}
 $[0, 1]$ üzerinde $w_k(x) = \sin(2 \pi k x)$ ve $k = 1, 2, 4$ için $h \in [0, \frac12]$ boyunca $\lVert \tau_h w_k - w_k \rVert_1$ uzaklığı. Her eğri $0$'dan başlar ve $h = \frac{1}{2k}$ noktasında $\frac{4}{\pi} \approx 1.27$ değerine ulaşır. $k$ büyüdükçe bu tepe $h = 0$'a doğru kayar. Bu yüzden $|h| < \delta$ olduğunda uzaklığı tüm $k$ için küçük yapan tek bir $\delta$ yoktur.
@@ -33,7 +33,7 @@ $\delta > 0$ olsun ve $C = \sup_{f \in \mathcal{F}} \lVert f \rVert_p$ olsun. Ko
 $$ |f * \varphi_\varepsilon(x)| \le C \lVert \varphi_\varepsilon \rVert_q , \qquad |f * \varphi_\varepsilon(x + h) - f * \varphi_\varepsilon(x)| \le \lVert \tau_h f - f \rVert_p \lVert \varphi_\varepsilon \rVert_q . $$
 Koşul 1 ve 2 gereğince, $K$ üzerinde $f * \varphi_\varepsilon$ fonksiyonları sınırlı ve eş süreklidir. Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli) gereğince bunlar, düzgün normlu $C(K)$ içinde tümüyle sınırlı bir küme oluşturur. Öyleyse şu özelliği olan $f_1, \dots, f_N \in \mathcal{F}$ vardır: her $f \in \mathcal{F}$ için, $K$ üzerinde $|f * \varphi_\varepsilon - f_i * \varphi_\varepsilon| < \delta \, m(K)^{-1/p}$ koşulunu sağlayan bir $i$ bulunur. Bu $i$ için $f - f_i$ fonksiyonunu $K$ dışındaki ve $K$ üzerindeki parçalarına ayırın, $K$ üzerindeki parçayı da üçe bölün:
 $$ \lVert f - f_i \rVert_p \le \lVert (f - f_i) \mathbf{1}_{\mathbb{R}^n \setminus K} \rVert_p + \lVert f - f * \varphi_\varepsilon \rVert_p + \lVert (f * \varphi_\varepsilon - f_i * \varphi_\varepsilon) \mathbf{1}_K \rVert_p + \lVert f_i * \varphi_\varepsilon - f_i \rVert_p . $$
-Dört terim en çok $2\delta$, $\delta$, $\delta$ ve $\delta$'dır. Böylece $f_1, \dots, f_N$ merkezli $5 \delta$ yarıçaplı yuvarlar $\mathcal{F}$'yi örter ve $\mathcal{F}$ tümüyle sınırlıdır.
+Dört terim sırasıyla en çok $2\delta$, $\delta$, $\delta$ ve $\delta$'dır. Böylece $f_1, \dots, f_N$ merkezli $5 \delta$ yarıçaplı yuvarlar $\mathcal{F}$'yi örter ve $\mathcal{F}$ tümüyle sınırlıdır.
 :::
 
 İspat bütün aileye, Arzelà ile Ascoli'nin denetlediği pürüzsüz fonksiyonlarla yaklaşır. $\varphi_\varepsilon$ yerine küçük küplerdeki ortalamalar alınırsa aynı fikir, yalnızca basamak fonksiyonlarını kullanan bir ispat verir.

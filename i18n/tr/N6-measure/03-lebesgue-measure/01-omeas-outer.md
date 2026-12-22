@@ -109,7 +109,7 @@ Bir $X$ kümesi üzerinde **dış ölçü** (outer measure), $X$'in bütün alt 
 4. $\mathbb{R}$ üzerinde $E$ sayılabilirse $\mu^*(E) = 0$, değilse $\mu^*(E) = 1$ olsun. Sayılabilir kümelerin sayılabilir birleşimi sayılabilirdir, bu yüzden alt toplamsallık geçerlidir.
 :::
 
-$m^*$'ın inşası her örtü kümesi ailesi için işe yarar. $\mathcal{C}$, $\varnothing$'yi içeren bir $X$ alt küme ailesi olsun ve $\rho(\varnothing) = 0$ olan bir $\rho : \mathcal{C} \to [0, \infty]$ verilsin. Her $E \subseteq X$ kümesinin $\mathcal{C}$ içindeki bir diziyle örtüldüğünü varsayın. Şunu tanımlayın:
+$m^*$'ın inşası her örtü kümesi ailesi için işe yarar. $\mathcal{C}$, $X$'in alt kümelerinden oluşan ve $\varnothing$'yi içeren bir aile olsun ve $\rho(\varnothing) = 0$ olan bir $\rho : \mathcal{C} \to [0, \infty]$ verilsin. Her $E \subseteq X$ kümesinin $\mathcal{C}$ içindeki bir diziyle örtüldüğünü varsayın. Şunu tanımlayın:
 $$ \mu^*(E) = \inf \Big\{ \sum_{k} \rho(C_k) : C_k \in \mathcal{C}, \ E \subseteq \bigcup_k C_k \Big\}. $$ {#eq:omeas-outer-from-cover}
 
 ::: proposition prop:omeas-outer-from-cover

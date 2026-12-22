@@ -97,7 +97,7 @@ $F(x) = \frac{x}{2}$ ($[0, 1)$ üzerinde), $F = \frac34$ ($[1, 2)$ üzerinde), $
 8. $s$ değerini döndürün
 :::
 
-Go paketi `outer` bu adımları tam kesirlerle çalıştırır. Testleri @ex:omeas-stieltjes-merge örneğini ve $F = \lfloor x \rfloor$ için $\mu_F((\frac12, 3]) = 3$ değerini kontrol eder.
+Go paketi `outer` bu adımları kesin kesirlerle çalıştırır. Testleri @ex:omeas-stieltjes-merge örneğini ve $F = \lfloor x \rfloor$ için $\mu_F((\frac12, 3]) = 3$ değerini kontrol eder.
 
 ::: check chk:omeas-stieltjes
 1. @fig:omeas-stieltjes içindeki $F$ için $\mu_F(\{1\})$, $\mu_F([1, 2))$ ve $\mu_F((2, \infty))$ değerlerini bulun.

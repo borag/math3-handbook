@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:ldiff-averages
 1. $A_r f(x) = \frac{1}{2r} \int_{x - r}^{x + r} y^2 \, dy = x^2 + \frac{r^2}{3}$.
-2. Yarı düzlem, $B(0, r)$ dairesinin yarısını kapsar, bu yüzden her $r$ için $A_r f(0) = \frac12$ olur. Oysa $f(0) = 1$'dir.
+2. Yarı düzlem, $B(0, r)$ diskinin yarısını kapsar, bu yüzden her $r$ için $A_r f(0) = \frac12$ olur. Oysa $f(0) = 1$'dir.
 3. Evet. $\{ |x| \ge 1 \}$ üzerinde sınırlıdır ve $\int_{-1}^{1} |x|^{-1/2} \, dx = 4$ olur. Bu yüzden her sınırlı küme üzerindeki integrali sonludur.
 :::
 
@@ -33,13 +33,13 @@ reviewed_by: ""
 
 ::: answer chk:ldiff-nicely
 1. Evet. $(x + h, x + 2h)$ aralığı $B(x, 2h)$ içindedir ve uzunluğu $h$, yuvarın $4h$ uzunluğunun $\frac14$'üdür. Yani $r = 2h$ ve $\kappa = \frac14$ olur.
-2. İkisi için de evet. $B(x, h^2)$ için $r = h^2$ ve $\kappa = 1$ alın. $B(x + (h, 0), h)$ dairesi $B(x, 2h)$ içindedir ve alanı $B(x, 2h)$ alanının $\frac14$'üdür, yani $\kappa = \frac14$ olur.
+2. İkisi için de evet. $B(x, h^2)$ için $r = h^2$ ve $\kappa = 1$ alın. $B(x + (h, 0), h)$ diski $B(x, 2h)$ içindedir ve alanı $B(x, 2h)$ alanının $\frac14$'üdür, yani $\kappa = \frac14$ olur.
 :::
 
 ::: answer chk:ldiff-ftc
 1. $F(x) = \min(x, \frac12)$. O zaman $(0, 1)$ içinde $\frac12$ dışındaki her $x$ için $F'(x) = f(x)$ olur. $\frac12$'de $F$'nin türevi yoktur. Bunlar, $(0, 1)$ içinde $f$'nin Lebesgue noktalarıdır.
 2. Tek aralıkla, $k = 1$ için, tanım mutlak sürekli bir fonksiyonun sürekli olduğunu söyler.
-3. Hayır. Lipschitz fonksiyonu mutlak süreklidir ve $c$ değildir (@prop:ldiff-cantor). Örneğin $c$, $[0, 3^{-j}]$ üzerinde $2^{-j}$ kadar artar ve $(3/2)^j \to \infty$ olur.
+3. Hayır. Bir Lipschitz fonksiyonu mutlak süreklidir, ama $c$ mutlak sürekli değildir (@prop:ldiff-cantor). Örneğin $c$, $[0, 3^{-j}]$ üzerinde $2^{-j}$ kadar artar ve $(3/2)^j \to \infty$ olur.
 :::
 
 ::: answer chk:ldiff-monotone
@@ -61,7 +61,7 @@ $c_0 = c_{k+1} = 0$ alın. Böylece $t_i$ yakınında $f$, $t_i$'nin solunda $c_
 :::
 
 ::: solution exr:ldiff-square-corner
-$r < \frac12$ olsun. Köşede $E \cap B(x, r)$ dairenin dörtte biridir, bu yüzden oran $\frac14$'tür. $(\frac12, 0)$ noktasında dairenin yarısıdır, bu yüzden oran $\frac12$'dir.
+$r < \frac12$ olsun. Köşede $E \cap B(x, r)$ diskin dörtte biridir, bu yüzden oran $\frac14$'tür. $(\frac12, 0)$ noktasında diskin yarısıdır, bu yüzden oran $\frac12$'dir.
 :::
 
 ::: solution exr:ldiff-sqrt
@@ -75,7 +75,7 @@ $$ Mf(x) \ge \frac{1}{2x} \int_0^{2x} f = \frac{1}{2x \lvert \log 2x \rvert} \ge
 :::
 
 ::: solution exr:ldiff-two-indicators
-Fonksiyon $\frac32$ etrafında simetriktir. $\frac32$ noktasında yarıçapı $r$ olan yuvarın kütlesi, $r \le \frac12$ için $0$'dır, $\frac12 \le r \le \frac32$ için $2(r - \frac12)$'dir ve daha büyük $r$ için $2$'dir. $\frac{r - 1/2}{r}$ ortalaması $r = \frac32$ değerinde $\frac23$'e kadar artar ve ondan sonra $\frac1r$ azalır. Demek ki $Mf(\frac32) = \frac23$ olur.
+Fonksiyon $\frac32$ etrafında simetriktir. $\frac32$ noktasında yarıçapı $r$ olan yuvarın içerdiği kütle, $r \le \frac12$ için $0$'dır, $\frac12 \le r \le \frac32$ için $2(r - \frac12)$'dir ve daha büyük $r$ için $2$'dir. $\frac{r - 1/2}{r}$ ortalaması $r = \frac32$ değerinde $\frac23$'e kadar artar ve ondan sonra $\frac1r$ azalır. Demek ki $Mf(\frac32) = \frac23$ olur.
 
 $x \ge 3$ olsun. Yalnızca $[2, 3]$ aralığına ulaşan en iyi yuvar $B(x, x - 2)$'dir ve ortalaması $\frac{1}{2(x - 2)}$'dir. Her iki aralığa ulaşan en iyi yuvar $B(x, x)$'tir ve ortalaması $\frac1x$'tir. Bir aralığın bir parçasını kapsayan bir yuvar, daha büyük bir ortalamayla hepsini kapsayacak kadar büyüyebilir. Bu yüzden şu sağlanır:
 $$ Mf(x) = \max\Big( \frac{1}{2(x - 2)}, \frac1x \Big) , $$
@@ -156,7 +156,7 @@ Dizide $13$ tane bir var, bu yüzden $\sum_j |a_j| = 13$ olur ve hiçbir iki bir
 | $0.25$ | $39$ | $156$ |
 | $0.5$ | $13$ | $78$ |
 
-$j$ konumundaki tek bir bir, $Ma(i) \ge \frac{1}{2|i - j| + 1}$ verir ve yakında başka bir bir yoksa eşitlik sağlanır. Bu yüzden $\alpha = \frac12$ için yalnızca $13$ tane bir sayılır ve $\alpha = \frac14$ için her bir kendisini ve $2$ komşusunu ekler, $3 \cdot 13 = 39$. $\alpha = 0.1$ için $|i - j| \le 4$ uzaklıkları $9 \cdot 13 = 117$ nokta verir. $0$'dan sayıldığında $245$ ve $253$ konumlarındaki birler $249$ noktasını paylaşır. $879$ ve $891$ konumlarındaki birler, aralıklarının arasındaki $3$ noktayı ekler, çünkü $\frac{2}{13} > 0.1$'dir. Böylece sayı $119$ olur.
+$j$ konumundaki tek bir bir, $Ma(i) \ge \frac{1}{2|i - j| + 1}$ verir ve yakında başka bir bir yoksa eşitlik sağlanır. Bu yüzden $\alpha = \frac12$ için yalnızca $13$ tane bir sayılır ve $\alpha = \frac14$ için birlerin her biri kendisini ve $2$ komşusunu ekler, $3 \cdot 13 = 39$. $\alpha = 0.1$ için $|i - j| \le 4$ uzaklıkları $9 \cdot 13 = 117$ nokta verir. $0$'dan sayıldığında $245$ ve $253$ konumlarındaki birler $249$ noktasını paylaşır. $879$ ve $891$ konumlarındaki birler, aralıklarının arasındaki $3$ noktayı ekler, çünkü $\frac{2}{13} > 0.1$'dir. Böylece sayı $119$ olur.
 :::
 
 ::: solution exr:ldiff-lean

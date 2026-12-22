@@ -49,7 +49,7 @@ $\varepsilon \le \frac12$ için $L^1$ hatası $2 \varepsilon \int |y| \varphi(y)
 5. $L^1$ hatası olan $E = h \sum_i |u_i - g(x_i)|$ değerini döndürün
 :::
 
-Adım 2 ile 5 arası, Go paketi `lp` içindeki şu satırlardır.
+Adım 2-5, Go paketi `lp` içindeki şu satırlardır.
 
 ```go file=examples/N6/lp/lp.go region=mollify
 var ys, ws []float64

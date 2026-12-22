@@ -8,7 +8,7 @@ reviewed_by: ""
 
 @fig:haus-opening içindeki üç hesabı, şekildeki sayıların yerine $k$ parça alarak yapalım. Her küme için onu çapları $d_j$ olan küçük $U_1, U_2, \dots$ kümeleriyle örtelim ve $s \ge 0$ üssü için $\sum_j d_j^{\,s}$ toplamına bakalım.
 
-Çeyrek çember. Onu $\pi/(2k)$ açılı $k$ yaya bölelim. Her yay, çapı kendi kirişi olan daire içinde kalır. Kirişin uzunluğu $2 \sin(\pi/(4k))$'dır. Böylece
+Çeyrek çember. Onu $\pi/(2k)$ açılı $k$ yaya bölelim. Her yay, çapı kendi kirişi olan diskin içinde kalır. Kirişin uzunluğu $2 \sin(\pi/(4k))$'dır. Böylece
 $$ \sum_j d_j = 2k \sin\frac{\pi}{4k} \to \frac{\pi}{2}, \qquad \sum_j d_j^{\,2} = 4k \sin^2 \frac{\pi}{4k} \to 0 . $$
 $s = 1$ ile toplamlar yayın uzunluğuna, $s = 2$ ile yayın alanı olan $0$'a yakınsar.
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 Dış ölçüyü yalnızca her başka kümeyi temiz biçimde kesen kümeler üzerinde tutarız. @fig:omeas-split testi gösteriyor. Bir $A$ kümesi, bir test kümesi $E$'yi $A$'nın içindeki parçaya ve $A$'nın dışındaki parçaya böler. Her $E$ için iki parçanın dış ölçüleri toplamı $E$'nin dış ölçüsüne eşitse $A$ testi geçer.
 
 ::: figure fig:omeas-split {fig=n6-omeas-split width=0.95}
-Carathéodory testi. Solda: alanı $1.44\pi$ olan bir $E$ elipsi, bir $A$ dairesi (kesikli) tarafından koyu renkli $E \cap A$ parçasına ve açık renkli $E \setminus A$ parçasına bölünür ve iki alanın toplamı $E$'nin alanına eşittir. Sağda: doğru üzerinde $E = [0.3, 1.6]$, $A = [1, \infty)$ yarı doğrusu tarafından uzunlukları $0.7$ ve $0.6$ olan parçalara bölünür ve bunların toplamı $1.3$'tür.
+Carathéodory testi. Solda: alanı $1.44\pi$ olan bir $E$ elipsi, bir $A$ diski (kesikli) tarafından koyu renkli $E \cap A$ parçasına ve açık renkli $E \setminus A$ parçasına bölünür ve iki alanın toplamı $E$'nin alanına eşittir. Sağda: doğru üzerinde $E = [0.3, 1.6]$, $A = [1, \infty)$ yarı doğrusu tarafından uzunlukları $0.7$ ve $0.6$ olan parçalara bölünür ve bunların toplamı $1.3$'tür.
 :::
 
 Sağdaki panel, @thm:omeas-interval ile şimdiden yapabileceğimiz bir hesaptır: $1.3 = 0.7 + 0.6$. Testi her $E$ için geçmek çok daha fazlasıdır ve @sec:omeas-lebesgue yarı doğruların bunu sağladığını ispatlar.

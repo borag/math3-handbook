@@ -43,7 +43,7 @@ $1 \le p_0 < p < p_1 < \infty$ ve $0 < \theta < 1$ için $\frac1p = \frac{\theta
 :::
 
 ::: exercise exr:lsp-escape {level=1}
-$\mathbb{R}$ üzerinde $f_k = \mathbf{1}_{[k, k + 1]}$ olsun. Her noktada $f_k \to 0$ olduğunu, ama ölçüde ve hiçbir $L^p$ içinde olmadığını gösterin. @prop:lsp-modes içindeki 2. maddenin hangi koşulu bozulur?
+$\mathbb{R}$ üzerinde $f_k = \mathbf{1}_{[k, k + 1]}$ olsun. Her noktada $f_k \to 0$ olduğunu, ama dizinin $0$'a ölçüde yakınsamadığını ve hiçbir $L^p$ içinde de yakınsamadığını gösterin. @prop:lsp-modes içindeki 2. maddenin hangi koşulu bozulur?
 :::
 
 ::: exercise exr:lsp-nearest-step {level=2}

@@ -83,13 +83,13 @@ Demek ki ölçüsü $0$ olan bir küme sayılabilir olmak zorunda değildir. $C$
 N3'teki şişman Cantor kümesi $S$ (@prop:leb-fat-cantor), $k$. adımda $2^{k-1}$ aralığın her birinden yalnızca $4^{-k}$ uzunluklu bir orta aralık çıkarır. Çıkarılan uzunlukların toplamı $\sum_k 2^{k-1} 4^{-k} = \frac12$ eder, dolayısıyla $m(S) = \frac12$ olur. $S$ kümesi kapalıdır ve hiçbir aralık içermez, ama ölçüsü pozitiftir.
 
 ::: remark rem:omeas-l-not-all
-Her küme Lebesgue ölçülebilir değildir: bir Vitali kümesi değildir (@rem:omeas-vitali-fails). Dolayısıyla şu kesin kapsamalar vardır:
+Her kümenin Lebesgue ölçülebilir olduğu doğru değildir: Vitali kümeleri Lebesgue ölçülebilir değildir (@rem:omeas-vitali-fails). Dolayısıyla şu kesin kapsamalar vardır:
 $$ \mathcal{B}(\mathbb{R}) \subsetneq \mathcal{L} \subsetneq \mathcal{P}(\mathbb{R}). $$
 Gerçekten de her Lebesgue ölçülebilir küme, bir Borel kümesinden, ölçüsü $0$ olan bir Borel kümesinin bir alt kümesi kadar farklıdır. Yani $\mathcal{L}$, Borel $\sigma$-cebirinin $m$ altındaki tamlamasıdır. Bunu @sec:omeas-regularity içinde ispatlarız.
 :::
 
 ::: check chk:omeas-lebesgue
 1. $m\big(\bigcup_{n \ge 1} [n, n + \frac{1}{n^2}]\big)$ değerini bulun.
-2. $[0, 1]$ içinde, ondalık açılımında yalnızca $0$ ve $9$ basamakları kullanılan sayıların kümesi sayılabilir mi? Ölçüsü nedir?
+2. $[0, 1]$ içinde, yalnızca $0$ ve $9$ basamaklarını kullanan bir ondalık açılımı bulunan sayıların kümesi sayılabilir mi? Ölçüsü nedir?
 3. @lem:omeas-half-line ispatında, açık olmayan aralıklar için neden @thm:omeas-interval gerekir?
 :::

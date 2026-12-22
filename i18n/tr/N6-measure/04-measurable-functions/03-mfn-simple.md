@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:mfn-opening içindeki basamaklar yalnızca sonlu sayıda değer alır. Bu tür fonksiyonlar integralin tuğlalarıdır: Bölüm 5 her birine bir alan verir, sonra limite geçer.
+@fig:mfn-opening içindeki merdivenler yalnızca sonlu sayıda değer alır. Bu tür fonksiyonlar integralin tuğlalarıdır: Bölüm 5 her birine bir alan verir, sonra limite geçer.
 
 ## Basit fonksiyonlar ve standart biçimleri
 
@@ -51,11 +51,11 @@ $[0, 3]$ üzerinde $f(x) = 1 + \sin(3x)/2 + x/4$ fonksiyonu ve yüksekliği $2^{
 
 Gerçek değerli ölçülebilir bir $f$ için teoremi $f^+$ ve $f^-$ üzerine uygulayın. $\varphi_n^+ - \varphi_n^-$ farkları basittir, her noktada $f$'ye yakınsar ve $|\varphi_n^+ - \varphi_n^-| \le |f|$ sağlar. Böylece her ölçülebilir fonksiyon basit fonksiyonların noktasal limitidir ve her sınırlı fonksiyon bunların düzgün limitidir.
 
-## Basamakları hesaplamak
+## Merdiveni hesaplamak
 
 `examples/N6/simple` paketindeki `Stair` fonksiyonu $s_n(y)$ değerini hesaplar. Paket, bir fonksiyonu $[0, 1]$'in $M$ eşit hücresinin orta noktalarında örnekler ve @thm:mfn-simple-approx teoreminin iki iddiasını orada kontrol eder.
 
-::: algorithm alg:mfn-staircase (Bir fonksiyonun bir ızgara üzerindeki basamakları)
+::: algorithm alg:mfn-staircase (Bir fonksiyonun bir ızgara üzerindeki merdivenleri)
 1. girdi: $x_1, \dots, x_M$ noktalarında $f \ge 0$ değerleri ve en büyük adım $N$
 2. $n = 1, \dots, N$ için:
 3. | her noktada $\varphi_n(x_i) = \min(n, 2^{-n} \lfloor 2^n f(x_i) \rfloor)$ olsun

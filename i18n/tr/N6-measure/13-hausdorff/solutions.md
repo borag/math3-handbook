@@ -98,7 +98,7 @@ $g(x) = (x, f(x))$ dönüşümü için $|g(x) - g(y)| \le \sqrt{1 + L^2} \, |x -
 :::
 
 ::: solution exr:haus-metric-converse
-$\operatorname{dist}(A, B) > 0$ olsun ve $K = \overline{A}$, kapalı bir küme olsun. $K$'nin her noktasının $A$'ya uzaklığı $0$'dır, bu yüzden $K \cap B = \varnothing$. $E = A \cup B$ kümesini $K$ için test kümesi olarak kullanın: $E \cap K = A$ ve $E \setminus K = B$. Yani $\mu^*(A \cup B) = \mu^*(A) + \mu^*(B)$.
+$\operatorname{dist}(A, B) > 0$ olsun ve $K = \overline{A}$ kapalı kümesini alın. $K$'nin her noktasının $A$'ya uzaklığı $0$'dır, bu yüzden $K \cap B = \varnothing$. $E = A \cup B$ kümesini $K$ için test kümesi olarak kullanın: $E \cap K = A$ ve $E \setminus K = B$. Yani $\mu^*(A \cup B) = \mu^*(A) + \mu^*(B)$.
 :::
 
 ::: solution exr:haus-content

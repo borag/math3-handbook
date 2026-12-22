@@ -46,7 +46,7 @@ Yani $m(E) \ge 2 m(E)$ olur ve geriye yalnızca $0$ ile $\infty$ kalır.
 
 ## Banach ve Tarski teoremi
 
-Hausdorff, 1914'te uzayın, $a$ ve $b$ gibi davranan iki dönmesini buldu: bunlarla yazılan boş olmayan hiçbir indirgenmiş kelime özdeşlik dönmesi değildir [@hausdorff1914]. [[axiom-of-choice|Seçim aksiyomu]], küre üzerinde dönmelerin her yörüngesinden bir nokta seçer. Her yörünge, ağacın kesildiği gibi kesilir. Banach ve Tarski ise yuvara geçti [@banachtarski1924].
+Hausdorff, 1914'te uzayın, $a$ ve $b$ gibi davranan iki dönmesini buldu: bunlarla yazılan boş olmayan hiçbir indirgenmiş kelime birim dönüşüm değildir [@hausdorff1914]. [[axiom-of-choice|Seçim aksiyomu]], küre üzerinde dönmelerin her yörüngesinden bir nokta seçer. Her yörünge, ağacın kesildiği gibi kesilir. Banach ve Tarski ise yuvara geçti [@banachtarski1924].
 
 ::: theorem thm:riem-banach-tarski (Banach-Tarski)
 $\mathbb{R}^3$ içindeki kapalı birim yuvarın, katı hareketler grubu altında paradoksal bir ayrışımı vardır. Bu grup, $\mathbb{R}^3$'ün dönmelerinden, ötelemelerinden ve bunların bileşkelerinden oluşur. Beş parça yeter.
@@ -64,6 +64,6 @@ Demek ki $\mathbb{R}^3$'te sonlu toplamsallık bile bütün alt kümelerde ayakt
 
 ::: check chk:riem-paradoxes
 1. $(a b^{-1} a) \cdot (a^{-1} b a)$ çarpımını ve tersini hesaplayın.
-2. $b W(b^{-1})$ kümesinin uzunluğu en çok $1$ olan kelimelerini sıralayın ve $b W(b^{-1})$ ile $W(b)$ kümelerinin neden ayrık olduğunu söyleyin.
+2. $b W(b^{-1})$ kümesinin uzunluğu en çok $1$ olan kelimelerini listeleyin ve $b W(b^{-1})$ ile $W(b)$ kümelerinin neden ayrık olduğunu söyleyin.
 3. @eq:riem-free-halves içinde $\{e\}$, $W(a)$, $W(a^{-1})$, $W(b)$, $W(b^{-1})$ beş kümesinden hangisi kullanılmıyor? Bunun @def:riem-paradoxical için önemi var mı?
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, P1'in bu cilde bıraktığı üç sonucu ispatlar. Sonraki bölümler bu kısma dayanmaz.
+Bu kısım, P1'in ifade edip bu cilde bıraktığı üç sonucu ispatlar. Sonraki bölümler bu kısma dayanmaz.
 
 ## Doğru ve düzlem üzerinde olasılıklar {#sec:salg-probability link=P1}
 

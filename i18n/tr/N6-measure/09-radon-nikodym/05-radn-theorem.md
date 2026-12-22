@@ -12,7 +12,7 @@ $\nu$'nün $\mu$'ye göre bir $g$ yoğunluğu varsa, onu nasıl bulabiliriz? $x$
 $[0, 1]$ üzerinde $\nu = g \cdot m$ ölçüsü, $g(x) = 1 + 0.8 \sin 2\pi x$. Basamak fonksiyonları, $n = 2$, $4$ ve $6$ için $2^{-n}$ uzunluklu dyadik aralıklardaki $\nu(I) / m(I)$ oranlarıdır. $n$ büyüdükçe ince bir eğri olarak çizilen $g$'ye yaklaşırlar.
 :::
 
-::: algorithm alg:radn-dyadic (İki ölçünün ikili oranları)
+::: algorithm alg:radn-dyadic (İki ölçünün dyadik oranları)
 1. girdi: $[0, 1]$ üzerinde $\nu$'nün $F$ dağılım fonksiyonu ile $\mu$'nün $M$ dağılım fonksiyonu, bir $x \in (0, 1]$ noktası ve bir $n$ düzeyi
 2. $k = \lceil 2^n x \rceil - 1$, $s = k 2^{-n}$ ve $t = (k + 1) 2^{-n}$ olsun
 3. $(F(t) - F(s)) / (M(t) - M(s))$ değerini döndürün; bu, $I = (s, t]$ üzerinde $\nu(I) / \mu(I)$ oranıdır

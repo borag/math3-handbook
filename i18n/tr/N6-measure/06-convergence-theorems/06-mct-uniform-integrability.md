@@ -23,7 +23,7 @@ $\tau$ fonksiyonuna $\mathcal{F}$ ailesinin kuyruk fonksiyonu deriz.
 @fig:mct-tails, yukarıdaki $(u_n)$ dizisinin ve @sec:mct-escape kısmındaki $t_n = n \mathbf{1}_{(0, 1/n)}$ iğnelerinin kuyruk fonksiyonlarını çiziyor.
 
 ::: figure fig:mct-tails {fig=n6-mct-tails width=0.9}
-$(0, 1]$ üzerindeki iki dizi için @eq:mct-tail içindeki $\tau(M)$ kuyruk fonksiyonu. $t_n$ iğnelerinde, $n > M$ olan her $t_n$ için $M$'nin üstündeki kütle, onun bütün kütlesi olan $1$'dir. Bu yüzden $\tau(M) = 1$ olur. $u_n$ dizisinde yalnızca $n + 1 > M$ olan $u_n$ fonksiyonlarının $M$'nin üstünde kütlesi vardır ve bu kütleler $\frac1n$ kadar küçüktür. Bu yüzden $M \ge 1$ için $\tau(M) = \frac{1}{\lfloor M \rfloor}$ olur.
+$(0, 1]$ üzerindeki iki dizi için @eq:mct-tail içindeki $\tau(M)$ kuyruk fonksiyonu. $t_n$ iğnelerinde, $n > M$ olan her $t_n$ için $M$'nin üstündeki kütle, onun bütün kütlesi olan $1$'dir. Bu yüzden $\tau(M) = 1$ olur. $u_n$ dizisinde yalnızca $n + 1 > M$ olan $u_n$ fonksiyonlarının $M$'nin üstünde kütlesi vardır ve $\frac1n$ olan bu kütleler küçüktür. Bu yüzden $M \ge 1$ için $\tau(M) = \frac{1}{\lfloor M \rfloor}$ olur.
 :::
 
 Demek ki $(u_n)$ düzgün integrallenebilirdir, iğneler ise değildir. Üç olgu daha fazla örnek verir.

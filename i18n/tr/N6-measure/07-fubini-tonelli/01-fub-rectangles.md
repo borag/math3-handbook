@@ -55,7 +55,7 @@ $E \in \mathcal{A} \otimes \mathcal{B}$ ise her $x \in X$ için $E_x \in \mathca
 :::
 
 ::: proof
-$x$'i sabitleyin ve $\mathcal{G}$, $E_x \in \mathcal{B}$ olan $E \subseteq X \times Y$ kümelerinin ailesi olsun. Bu aile her dikdörtgeni içerir. Bu aile bir σ-cebirdir, çünkü kesit almak tümleyen ve birleşim alma işlemleriyle yer değiştirir:
+$x$'i sabitleyin ve $\mathcal{G}$, $E_x \in \mathcal{B}$ olan $E \subseteq X \times Y$ kümelerinin ailesi olsun. Bu aile her dikdörtgeni içerir. Bu aile bir σ-cebirdir, çünkü kesit almak tümleyen ve birleşim alma işlemleriyle değişmelidir:
 $$ \big((X \times Y) \setminus E\big)_x = Y \setminus E_x, \qquad \Big(\bigcup_n E_n\Big)_x = \bigcup_n (E_n)_x . $$
 Böylece $\mathcal{G}$, $\mathcal{A} \otimes \mathcal{B}$ σ-cebirini içerir. Bir fonksiyon için $\{f_x > t\} = \{f > t\}_x$ olur ve bu küme $\mathcal{B}$ içindedir. $E^y$ ve $f^y$ için ispat aynıdır.
 :::

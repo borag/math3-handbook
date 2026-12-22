@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:mfn-simple
 1. $\varphi = 3 \cdot \mathbf{1}_{[0, 1)} + 2 \cdot \mathbf{1}_{[1, 2]} - \mathbf{1}_{(2, 4]} + 0 \cdot \mathbf{1}_{(-\infty, 0) \cup (4, \infty)}$.
 2. $\varphi_1$, $[0, \frac12)$ üzerinde $0$, $[\frac12, 1)$ üzerinde $\frac12$ ve $[1, 3]$ üzerinde $1$'dir. $\varphi_2$, $k = 0, \dots, 7$ için $[\frac{k}{4}, \frac{k + 1}{4})$ üzerinde $\frac{k}{4}$, $[2, 3]$ üzerinde $2$'dir.
-3. Bölüm 5, $f$'nin integralini $\varphi_n$'lerin integrallerinin limiti olarak tanımlar. $\varphi_n$ artar ve $f$'nin altında kalır, bu yüzden bu limit aşamaz. Noktasal yakınsaklık tek başına yetmez: $n \mathbf{1}_{(0, 1/n)}$ her noktada $0$'a yakınsar ama bu fonksiyonların her birinin alanı $1$'dir.
+3. Bölüm 5, $f$'nin integralini $\varphi_n$'lerin integrallerinin limiti olarak tanımlar. $\varphi_n$ artar ve $f$'nin altında kalır, bu yüzden bu limit gerçek değeri aşamaz. Noktasal yakınsaklık tek başına yetmez: $n \mathbf{1}_{(0, 1/n)}$ her noktada $0$'a yakınsar ama bu fonksiyonların her birinin alanı $1$'dir.
 :::
 
 ::: answer chk:mfn-ae
@@ -56,7 +56,7 @@ reviewed_by: ""
 
 ::: solution exr:mfn-three-values
 1. $\{f > t\}$ kümesi $t < -1$ için $\mathbb{R}$, $-1 \le t < 0$ için $\mathbb{R} \setminus [1, 2)$, $0 \le t < 2$ için $[0, 1)$ ve $t \ge 2$ için $\emptyset$ olur.
-2. $A = [0, 1)$, $B = [1, 2)$ ve $C = \mathbb{R} \setminus [0, 2)$ olsun. Her $f^{-1}(B')$, değeri $B'$ içinde olan $A$, $B$, $C$ kümelerinin birleşimidir. Böylece $8$ küme vardır: $\emptyset$, $A$, $B$, $C$, $A \cup B$, $A \cup C$, $B \cup C$ ve $\mathbb{R}$.
+2. $A = [0, 1)$, $B = [1, 2)$ ve $C = \mathbb{R} \setminus [0, 2)$ olsun. Her $f^{-1}(B')$, $A$, $B$, $C$ kümelerinden değeri $B'$ içinde olanların birleşimidir. Böylece $8$ küme vardır: $\emptyset$, $A$, $B$, $C$, $A \cup B$, $A \cup C$, $B \cup C$ ve $\mathbb{R}$.
 :::
 
 ::: solution exr:mfn-cantor-indicator

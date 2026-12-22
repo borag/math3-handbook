@@ -86,7 +86,7 @@ $T(x) \ge t > 0$ olması $x = p/q$ ve $q \le 1/t$ demektir ve $[0, 1]$ içinde b
 ::: solution exr:riem-finite-unions
 1. $E$, $I_1, \dots, I_n$ aralıklarının ayrık birleşimi ise $\mathbf 1_E = \sum_j \mathbf 1_{I_j}$ bir basamak fonksiyonudur ve $\int \mathbf 1_E = \sum_j |I_j|$ olur. Böylece $|E| = \int \mathbf 1_E$ yalnızca $E$'ye bağlıdır.
 2. Ayrık $E$ ve $F$ için $\mathbf 1_{E \cup F} = \mathbf 1_E + \mathbf 1_F$ olur ve integral doğrusaldır. Her $I_j$ aralığını $x$ kadar ötelemek uzunluğunu değiştirmez.
-3. $r_1, r_2, \dots$ noktaları $\mathcal{E}$ içindedir ama birleşimleri olan $\mathbb{Q} \cap [0, 1]$ içinde değildir: aralıkların sonlu bir birleşimi ya sonludur ya da pozitif uzunluklu bir aralık içerir ve bu aralık irrasyonel sayılar içerir.
+3. $r_1, r_2, \dots$ noktaları $\mathcal{E}$ içindedir ama birleşimleri olan $\mathbb{Q} \cap [0, 1]$ kümesi $\mathcal{E}$ içinde değildir: aralıkların sonlu bir birleşimi ya sonludur ya da pozitif uzunluklu bir aralık içerir ve bu aralık irrasyonel sayılar içerir.
 :::
 
 ::: solution exr:riem-compute
@@ -126,7 +126,7 @@ theorem dirichlet_integral :
 :::
 
 ::: solution exr:riem-vitali-weaker
-$c = m([0, 1))$ olsun. Bütün kümelerin boş olduğu L3 durumu $m(\emptyset) \in \{0, \infty\}$ verir ve $m(\emptyset) = \infty$ olsaydı $m([0, 1)) = \infty$ olurdu. Bu yüzden $m(\emptyset) = 0$'dır ve sonlu toplamsallık ile monotonluk bundan çıkar. $[-1, 2)$, $[0, 1)$ aralığının üç ötelemesinin ayrık birleşimidir, bu yüzden $m([-1, 2)) = 3c$ olur. İspat $c \le \sum_n m(V) \le 3c$ verir ve bu, $0 < c < \infty$ için imkânsızdır. İkinci madde için: $[0, 1)$, $[0, \frac1n)$ aralığının $n$ ötelemesinin ayrık birleşimidir, bu yüzden $m([0, \frac1n)) = \frac1n$ olur ve $[a, a + \frac pq)$, $[0, \frac1q)$ aralığının $p$ ötelemesinin birleşimidir. Bir noktanın ölçüsü $0$'dır, çünkü onun sonsuz sayıda ötelemesi $[0, 1)$ içinde yer alır. Böylece uçları rasyonel olan her aralık kendi uzunluğunu alır.
+$c = m([0, 1))$ olsun. Bütün kümelerin boş olduğu L3 durumu $m(\emptyset) \in \{0, \infty\}$ verir ve $m(\emptyset) = \infty$ olsaydı $m([0, 1)) = \infty$ olurdu. Bu yüzden $m(\emptyset) = 0$'dır ve sonlu toplamsallık ile monotonluk bundan çıkar. $[-1, 2)$, $[0, 1)$ aralığının üç ötelemesinin ayrık birleşimidir, bu yüzden $m([-1, 2)) = 3c$ olur. İspat $c \le \sum_n m(V) \le 3c$ verir ve bu, $0 < c < \infty$ için imkânsızdır. İkinci iddia için: $[0, 1)$, $[0, \frac1n)$ aralığının $n$ ötelemesinin ayrık birleşimidir, bu yüzden $m([0, \frac1n)) = \frac1n$ olur ve $[a, a + \frac pq)$, $[0, \frac1q)$ aralığının $p$ ötelemesinin birleşimidir. Bir noktanın ölçüsü $0$'dır, çünkü onun sonsuz sayıda ötelemesi $[0, 1)$ içinde yer alır. Böylece uçları rasyonel olan her aralık kendi uzunluğunu alır.
 :::
 
 ::: solution exr:riem-not-complete-direct
@@ -148,5 +148,5 @@ Vitali, uzunluğu $1$ olan bir doğru parçasını bir çember gibi döndürür,
 :::
 
 ::: solution exr:riem-lebesgue-problem
-$m([0, 1)) = 1$ iken @exr:riem-vitali-weaker alıştırmasından, uçları rasyonel olan bir aralık kendi uzunluğunu alır. Uçları $a < b$ olan bir aralık, uzunluğu $b - a$'ya yakın böyle aralıkları içerir ve başka aralıkların içinde yer alır, bu yüzden monotonluk ona uzunluğunu verir. Lebesgue problemi yalnızca dış ve iç ölçüleri eşit olan kümeler için çözer ve her kümenin böyle olup olmadığını açık bırakır. @thm:riem-vitali, her kümenin böyle olmadığını gösterir.
+$m([0, 1)) = 1$ iken @exr:riem-vitali-weaker alıştırmasından, uçları rasyonel olan bir aralık kendi uzunluğunu alır. Uçları $a < b$ olan bir aralık, uzunluğu $b - a$'ya yakın böyle aralıkları içerir ve böyle başka aralıkların içinde yer alır, bu yüzden monotonluk ona uzunluğunu verir. Lebesgue problemi yalnızca dış ve iç ölçüleri eşit olan kümeler için çözer ve her kümenin böyle olup olmadığını açık bırakır. @thm:riem-vitali, böyle olmayan kümelerin de bulunduğunu gösterir.
 :::

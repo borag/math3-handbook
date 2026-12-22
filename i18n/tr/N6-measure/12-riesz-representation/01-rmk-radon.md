@@ -34,7 +34,7 @@ Bu ölçü $[0, 1]$ kümesine $\infty$ ölçüsünü verir. $0$'ı içeren her a
 
 Demek ki @def:rmk-radon tanımındaki üç koşul birbirinden farklı şeyler söyler.
 
-Tanım, içten düzenliliği yalnızca açık kümelerde ister. @sec:rmk-theorem kısmının her pozitif fonksiyonel için ispatlayabildiği düzenlilik budur. Bazı uzaylarda bir Radon ölçüsü her Borel kümesinde içten düzenli değildir [@folland1999, Bölüm 7]. Ama ölçüsü sonlu olan kümelerde içten düzenlidir.
+Tanım, içten düzenliliği yalnızca açık kümelerde ister. @sec:rmk-theorem kısmının her pozitif fonksiyonel için ispatlayabildiği düzenlilik budur. Bazı uzaylarda, bir Radon ölçüsünün içten düzenli olmadığı Borel kümeleri bulunabilir [@folland1999, Bölüm 7]. Ama ölçüsü sonlu olan kümelerde içten düzenlidir.
 
 ::: proposition prop:rmk-inner-finite (Ölçüsü sonlu kümelerde içten düzenlilik)
 Bir Radon ölçüsü $\mu$, $\mu(E) < \infty$ olan her Borel kümesi $E$ üzerinde içten düzenlidir.

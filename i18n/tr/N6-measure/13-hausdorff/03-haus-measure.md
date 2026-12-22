@@ -34,7 +34,7 @@ $X$ bir metrik uzay ve $s \ge 0$ olsun.
 ::: proof
 (1) Boş aile $\varnothing$ kümesini örter ve $B$'nin bir örtüsü her $A \subseteq B$ kümesini örter. $E = \bigcup_i E_i$ ve $\varepsilon > 0$ olsun. Her $E_i$ için toplamı en çok $\mathcal{H}^s_\delta(E_i) + \varepsilon 2^{-i}$ olan bir δ-örtüsü alın. Bunlar birlikte $E$'nin bir δ-örtüsünü oluşturur, dolayısıyla $\mathcal{H}^s_\delta(E) \le \sum_i \mathcal{H}^s_\delta(E_i) + \varepsilon \le \sum_i \mathcal{H}^s(E_i) + \varepsilon$ olur. Önce $\varepsilon \to 0$, sonra $\delta \to 0$ alın.
 
-(2) $\operatorname{dist}(A, B) > \delta$ olsun. Çapı en çok $\delta$ olan bir küme hem $A$'yı hem $B$'yi kesemez. Bu yüzden $A \cup B$'nin her δ-örtüsü, $A$'nın bir δ-örtüsüne ve $B$'nin bir δ-örtüsüne ayrılır ve $\mathcal{H}^s_\delta(A \cup B) \ge \mathcal{H}^s_\delta(A) + \mathcal{H}^s_\delta(B)$ olur. $\delta \to 0$ alın ve @thm:haus-metric-borel teoremini kullanın.
+(2) $\operatorname{dist}(A, B) > \delta$ olsun. Çapı en çok $\delta$ olan bir küme hem $A$ ile hem $B$ ile kesişemez. Bu yüzden $A \cup B$'nin her δ-örtüsü, $A$'nın bir δ-örtüsüne ve $B$'nin bir δ-örtüsüne ayrılır ve $\mathcal{H}^s_\delta(A \cup B) \ge \mathcal{H}^s_\delta(A) + \mathcal{H}^s_\delta(B)$ olur. $\delta \to 0$ alın ve @thm:haus-metric-borel teoremini kullanın.
 
 (3) Bir kümenin kapanışı $\overline{U}$, $U$ ile aynı çapa sahiptir.
 :::
@@ -82,7 +82,7 @@ $f : E \to Y$, $r$ oranlı bir benzerlikse $\mathcal{H}^s(f(E)) = r^s \, \mathca
 
 Kesin sabit $\kappa_n = 2^n/\alpha_n$'dir; böylece $\kappa_1 = 1$ ve $\kappa_2 = 4/\pi \approx 1.273$ olur. Bunu ispatsız veriyoruz. Bir yarısı, yine ispatsız verdiğimiz izodiametrik eşitsizlikten çıkar [@mattila1995, Bölüm 4]: bir Borel kümesi $U \subseteq \mathbb{R}^n$ için $m_n(U) \le \alpha_n (\operatorname{diam} U/2)^n$ olur; bu, aynı çaplı bir yuvarın hacmidir. Kapalı $U_j$ kümelerinden oluşan bir örtü için bu, $\sum_j (\operatorname{diam} U_j)^n \ge \frac{2^n}{\alpha_n} \sum_j m_n(U_j)$ verir, yani $\kappa_n \ge 2^n/\alpha_n$ olur. Diğer yarısı için, Bölüm 10'da ispatlanan türden bir örtü teoremi gerekir. $\mathbb{R}^n$ üzerinde $\mathcal{H}^n = m_n$ olmasını isteyen kitaplar, [@mattila1995] kitabında olduğu gibi @def:haus-measure tanımını $\alpha_n/2^n$ ile çarpar.
 
-Sabit, uzaklığa bağlıdır. $\mathbb{R}^n$ üzerinde $d_\infty(x, y) = \max_i |x_i - y_i|$ ile, çapı $t$ olan bir küme yine kenarı $t$ olan bir küpte bulunur ve kenarı $1/k$ olan bir küpün çapı $1/k$'dır. O zaman (2)'nin ispatı $1 \le \kappa_n \le 1$ verir, dolayısıyla $\mathcal{H}^n = m_n$ olur. Mathlib'in ispatladığı durum budur (notlara bakın).
+Sabit, uzaklığa bağlıdır. $\mathbb{R}^n$ üzerinde $d_\infty(x, y) = \max_i |x_i - y_i|$ ile, çapı $t$ olan bir küme yine kenarı $t$ olan bir küpte bulunur ve kenarı $1/k$ olan bir küpün çapı $1/k$'dır. O zaman (2)'nin ispatı $1 \le \kappa_n \le 1$ verir, dolayısıyla tam olarak $\mathcal{H}^n = m_n$ olur. Mathlib'in ispatladığı durum budur (notlara bakın).
 
 ::: example ex:haus-segment
 $\mathbb{R}^n$ içinde uzunluğu $\ell$ olan bir $S$ doğru parçası, $[0, \ell]$ aralığının bir izometri altındaki görüntüsüdür. @prop:haus-lipschitz ve @prop:haus-lebesgue-line gereğince $\mathcal{H}^1(S) = m([0, \ell]) = \ell$ olur.
@@ -91,5 +91,5 @@ $\mathbb{R}^n$ içinde uzunluğu $\ell$ olan bir $S$ doğru parçası, $[0, \ell
 ::: check chk:haus-measure
 1. $\mathcal{H}^0(\{0, \frac12, 1\})$ ve $\mathcal{H}^1(\{0, \frac12, 1\})$ değerlerini bulun.
 2. $\mathbb{R}^2$ içindeki birim karenin sınırının $\mathcal{H}^1$ değerini bulun.
-3. Öklid uzaklığıyla, $\kappa_2 = 4/\pi$ değerini kullanarak birim dairenin $\mathcal{H}^2$ değerini bulun.
+3. Öklid uzaklığıyla, $\kappa_2 = 4/\pi$ değerini kullanarak birim diskin $\mathcal{H}^2$ değerini bulun.
 :::

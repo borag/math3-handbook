@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:salg-two-sets {level=1}
-$X = \{1, 2, 3, 4, 5\}$, $A = \{1, 2, 3\}$ ve $B = \{3, 4\}$ olsun. $\{A, B\}$ ailesinin atomlarını bulun ve $\sigma(\{A, B\})$ içindeki bütün üyeleri sıralayın. $\{1\}$ bir üye midir? $\{1, 2, 5\}$ bir üye midir?
+$X = \{1, 2, 3, 4, 5\}$, $A = \{1, 2, 3\}$ ve $B = \{3, 4\}$ olsun. $\{A, B\}$ ailesinin atomlarını bulun ve $\sigma(\{A, B\})$ içindeki bütün üyeleri listeleyin. $\{1\}$ bir üye midir? $\{1, 2, 5\}$ bir üye midir?
 :::
 
 ::: exercise exr:salg-which-families {level=1}
@@ -32,7 +32,7 @@ Her ailenin $\mathcal{B}(\mathbb{R})$ σ-cebirini ürettiğini gösterin:
 1. kompakt kümeler;
 2. $a < b$ rasyonel olmak üzere $[a, b)$ aralıkları.
 
-Açık dairelerin $\mathcal{B}(\mathbb{R}^2)$ σ-cebirini ürettiğini gösterin.
+Açık disklerin $\mathcal{B}(\mathbb{R}^2)$ σ-cebirini ürettiğini gösterin.
 :::
 
 ::: exercise exr:salg-finite-or-uncountable {level=2}
@@ -52,7 +52,7 @@ $\mathcal{A}$, $\mathbb{R}$'nin sayılabilir ve tümleyeni sayılabilir alt küm
 :::
 
 ::: exercise exr:salg-dirac-completion {level=2}
-$\mathcal{B}(\mathbb{R})$ üzerinde $\mu = \delta_0$ olsun. $\mu$'nün sıfır kümelerini tanımlayın, $\mu$'nün tam olmadığını gösterin ve tamlamasının $\mathbb{R}$'nin bütün alt kümeleri üzerinde $\delta_0$ olduğunu gösterin. $\mathbb{R}$'nin Borel kümesi olmayan bir alt kümesi bulunduğunu kullanabilirsiniz.
+$\mathcal{B}(\mathbb{R})$ üzerinde $\mu = \delta_0$ olsun. $\mu$'nün sıfır kümelerini betimleyin, $\mu$'nün tam olmadığını gösterin ve tamlamasının $\mathbb{R}$'nin bütün alt kümeleri üzerinde $\delta_0$ olduğunu gösterin. $\mathbb{R}$'nin Borel kümesi olmayan bir alt kümesi bulunduğunu kullanabilirsiniz.
 :::
 
 ::: exercise exr:salg-restriction {level=2}

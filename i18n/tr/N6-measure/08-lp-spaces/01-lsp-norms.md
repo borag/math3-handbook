@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümde $(X, \mathcal{A}, \mu)$ bir ölçü uzayıdır ve fonksiyon, $X$ üzerinde $[-\infty, \infty]$ değerlerini alan ölçülebilir bir fonksiyondur. @fig:lsp-opening içindeki $f$ fonksiyonunun büyüklükleri $\int |f|$ ve $(\int f^2)^{1/2}$'dir. Aynı tarif her $p \ge 1$ kuvveti için işe yarar.
+Bu bölümde $(X, \mathcal{A}, \mu)$ bir ölçü uzayıdır ve fonksiyon, $X$ üzerinde, değerleri $[-\infty, \infty]$ içinde olan ölçülebilir bir fonksiyondur. @fig:lsp-opening içindeki $f$ fonksiyonunun büyüklükleri $\int |f|$ ve $(\int f^2)^{1/2}$'dir. Aynı tarif her $p \ge 1$ kuvveti için işe yarar.
 
 ## $\lVert f \rVert_p$ normları
 
@@ -35,7 +35,7 @@ $$ \lVert (x, y) \rVert_p = \big( |x|^p + |y|^p \big)^{1/p}, \qquad \lVert (x, y
 çünkü tek sıfır ölçülü küme $\varnothing$'dir. $p = 2$ durumu, düzlemdeki bir vektörün uzunluğudur. @fig:lsp-unit-balls içindeki resim $\{\lVert (x, y) \rVert_p \le 1\}$ birim yuvarlarını gösterir.
 
 ::: figure fig:lsp-unit-balls {fig=n6-lsp-unit-balls width=0.7}
-Düzlemin $\lVert (x, y) \rVert_p \le 1$ birim yuvarları; $p = 1, 1.5, 2, 4$ ve $\infty$ için, içten dışa doğru. $p = 1$ için yuvar köşesi üzerinde duran bir kare, $p = 2$ için daire, $p = \infty$ için $[-1, 1]^2$ karesidir. Yuvarlar $p$ ile birlikte büyür.
+Düzlemin $\lVert (x, y) \rVert_p \le 1$ birim yuvarları; $p = 1, 1.5, 2, 4$ ve $\infty$ için, içten dışa doğru. $p = 1$ için yuvar köşesi üzerinde duran bir kare, $p = 2$ için disk, $p = \infty$ için $[-1, 1]^2$ karesidir. Yuvarlar $p$ ile birlikte büyür.
 :::
 
 $\{1, \dots, n\}$ üzerindeki sayma ölçüsü, N2'nin $p = 1$ ve $p = \infty$ için kullandığı $\mathbb{R}^n$ normlarını verir. $\mathbb{N}$ üzerindeki sayma ölçüsü dizileri verir: N3'teki $\ell^p$ uzayında olduğu gibi $\lVert x \rVert_p = (\sum_k |x_k|^p)^{1/p}$ ve $\lVert x \rVert_\infty = \sup_k |x_k|$.
@@ -43,10 +43,10 @@ $\{1, \dots, n\}$ üzerindeki sayma ölçüsü, N2'nin $p = 1$ ve $p = \infty$ i
 ## $L^p$ uzayları
 
 ::: definition def:lsp-space ($L^p$ uzayı)
-$1 \le p \le \infty$ olsun. Hemen her yerde eşit olan iki fonksiyona denk deyin. $\lVert f \rVert_p < \infty$ koşulunu sağlayan $f$ fonksiyonlarının sınıflarından oluşan $L^p(\mu)$ kümesine **$L^p$ uzayı** (*$L^p$ space*) denir.
+$1 \le p \le \infty$ olsun. Hemen her yerde eşit olan iki fonksiyona denk deyin. $\lVert f \rVert_p < \infty$ koşulunu sağlayan $f$ fonksiyonlarının sınıflarından oluşan $L^p(\mu)$ kümesine **$L^p$ uzayı** ($L^p$ space) denir.
 :::
 
-Denk fonksiyonların normu aynıdır: $p < \infty$ için @prop:lint-zero-ae önermesinin $|f|^p$ fonksiyonuna uygulanmasıyla, $p = \infty$ için de $\{|f| > M\}$ kümeleri sıfır ölçülü bir kümeyle değiştiği için. N3'ün $L^1[a, b]$ için yaptığı gibi bir sınıfı fonksiyon sayarız ve $f \in L^p$ yazarız. $\mathbb{R}^n$ üzerindeki Lebesgue ölçüsü $m$ için $L^p(\mathbb{R}^n)$, ölçülebilir bir $E$ kümesi üzerindeki $m$ için $L^p(E)$ yazarız. O zaman $L^1(\mu)$ integrallenebilir fonksiyonların uzayıdır (@def:lint-integrable) ve $\lVert f \rVert_1 = \int |f| \, d\mu$ olur.
+Denk fonksiyonların normu aynıdır: $p < \infty$ için @prop:lint-zero-ae önermesinin $|f|^p$ fonksiyonuna uygulanmasıyla, $p = \infty$ için de $\{|f| > M\}$ kümeleri yalnızca sıfır ölçülü bir küme kadar değiştiği için. N3'ün $L^1[a, b]$ için yaptığı gibi bir sınıfı fonksiyon sayarız ve $f \in L^p$ yazarız. $\mathbb{R}^n$ üzerindeki Lebesgue ölçüsü $m$ için $L^p(\mathbb{R}^n)$, ölçülebilir bir $E$ kümesi üzerindeki $m$ için $L^p(E)$ yazarız. O zaman $L^1(\mu)$ integrallenebilir fonksiyonların uzayıdır (@def:lint-integrable) ve $\lVert f \rVert_1 = \int |f| \, d\mu$ olur.
 
 $f \in L^p$ olan bir fonksiyon hemen her yerde sonludur: $p < \infty$ için @prop:lint-finite-ae önermesinin $|f|^p$ fonksiyonuna uygulanmasıyla, $p = \infty$ için de hemen her yerde $|f| \le \lVert f \rVert_\infty$ olduğu için. Bu yüzden $L^p$ içindeki iki fonksiyonun $f + g$ toplamı hemen her yerde tanımlıdır. Toplam $L^p$ içindedir: $p < \infty$ için
 $$ |f + g|^p \le \big( 2 \max(|f|, |g|) \big)^p \le 2^p \big( |f|^p + |g|^p \big) , $$ {#eq:lsp-sum-bound}

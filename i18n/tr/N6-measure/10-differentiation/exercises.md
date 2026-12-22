@@ -47,7 +47,7 @@ $J(x) = \sum_{k} d_k \mathbf{1}_{[x_k, \infty)}(x)$ olsun; burada $d_k > 0$, $\s
 :::
 
 ::: exercise exr:ldiff-vitali-proof {level=3}
-@thm:ldiff-vitali-lemma teoreminin 2. maddesini ispatlayın. $R < \infty$, yarıçapların supremumu olsun. Yuvarları, yarıçapları $(2^{-j-1} R, 2^{-j} R]$ aralığında olan sınıflara ayırın. Her sınıftan sırayla maksimal bir ayrık alt aile seçin ve her $B$ yuvarının, $B \subseteq 5B'$ olacak şekilde seçilmiş bir $B'$ yuvarıyla kesiştiğini gösterin.
+@thm:ldiff-vitali-lemma teoreminin 2. maddesini ispatlayın. $R < \infty$, yarıçapların supremumu olsun. Yuvarları, yarıçapları $(2^{-j-1} R, 2^{-j} R]$ aralığında olan sınıflara ayırın. Her sınıftan sırayla maksimal bir ayrık alt aile seçin ve her $B$ yuvarının, $B \subseteq 5B'$ koşulunu sağlayan, seçilmiş bir $B'$ yuvarıyla kesiştiğini gösterin.
 :::
 
 ::: exercise exr:ldiff-dyadic-maximal {level=3}

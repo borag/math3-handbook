@@ -49,6 +49,6 @@ Burada $q$ rasyonel sayılar üzerinde dolaşır. Bu bir Borel kümesidir, dolay
 Sıfır ölçülü kümeleri görmeyen integral soruları için Borel ve Lebesgue ölçülebilir fonksiyonlar aynıdır. Fark bileşkelerde ortaya çıkar. $g$ Borel ölçülebilir ve $f$ Lebesgue ölçülebilir ise $g \circ f$, @prop:mfn-composition gereğince Lebesgue ölçülebilirdir, ama $f \circ g$ olmak zorunda değildir (@exr:mfn-composition-lebesgue). Pek çok kitabın bir bileşkenin dış fonksiyonunun Borel fonksiyonu olmasını istemesinin nedeni budur.
 
 ::: check chk:mfn-ae
-1. $\mathbb{R}$ üzerinde $f = \mathbf{1}_{\mathbb{Q}}$ ve $g = \mathbf{1}_{\mathbb{Q} \cap [0, 1]} + 2 \cdot \mathbf{1}_{\{\sqrt 2\}}$ olsun. $f$ ve $g$ Lebesgue hemen her yerde eşit midir? $\delta_{\sqrt 2}$-hemen her yerde eşit midir?
+1. $\mathbb{R}$ üzerinde $f = \mathbf{1}_{\mathbb{Q}}$ ve $g = \mathbf{1}_{\mathbb{Q} \cap [0, 1]} + 2 \cdot \mathbf{1}_{\{\sqrt 2\}}$ olsun. $f$ ve $g$ Lebesgue ölçüsüne göre hemen her yerde eşit midir? $\delta_{\sqrt 2}$-hemen her yerde eşit midir?
 2. $[0, 1]$ üzerinde $f_n(x) = x^n$ olsun. Hemen her yerde $f_n$'nin limiti olan ve sürekli olan bir fonksiyon bulun.
 :::

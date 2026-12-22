@@ -19,7 +19,7 @@ Bölümler adımları şu sırayla atar.
 | Adım | Neyi onarır | Bölüm |
 | --- | --- | --- |
 | $\sigma$-cebirler ve ölçüler | limitlerin ürettiği kümelerin büyüklükleri | 2 |
-| Lebesgue ölçüsü | Borel kümelerinde uzunluk, L1 ile L3 birlikte | 3 |
+| Lebesgue ölçüsü | Borel kümelerinde uzunluk, L1-L3 kurallarıyla | 3 |
 | ölçülebilir fonksiyonlar | dilimleri ölçülen fonksiyonlar | 4 |
 | Lebesgue integrali | kesin hâle getirilmiş Lebesgue toplamları | 5 |
 | yakınsaklık teoremleri | @thm:riem-limit-not-integrable | 6 |
@@ -31,19 +31,19 @@ Bölümler adımları şu sırayla atar.
 | Riesz temsili | fonksiyonel olarak ölçüler | 12 |
 | Hausdorff ölçüsü | fraktal kümelerin büyüklükleri | 13 |
 
-## Varış noktası
+## Dönüm noktası
 
 Cilt, ana çizgisini Bölüm 10'da ortalamalar hakkında bir teoremle bitirir. @fig:riem-milestone en basit durumu gösteriyor. $f = \mathbf{1}_{[0, 1]}$ olsun ve $h > 0$ için şunu tanımlayalım:
 $$ A_h f(x) = \frac{1}{2h} \int_{x - h}^{x + h} f = \frac{|[x - h, x + h] \cap [0, 1]|}{2h} , $$
-Bu, $f$'nin $x$ çevresindeki yarı genişliği $h$ olan pencere üzerindeki ortalamasıdır. $x = \frac12$ noktasında $h \le \frac12$ olur olmaz pencere $[0, 1]$ içinde kalır, bu yüzden $A_h f(\frac12) = 1$ olur. $x = -\frac14$ noktasında $h < \frac14$ olur olmaz pencere $[0, 1]$'i kaçırır, bu yüzden $A_h f(-\frac14) = 0$ olur. $x = 0$ noktasında, $h \le 1$ olan her pencerenin yarısı $[0, 1]$ içinde yer alır, bu yüzden $A_h f(0) = \frac12$ olur.
+Bu, $f$'nin $x$ çevresindeki yarı genişliği $h$ olan pencere üzerindeki ortalamasıdır. $x = \frac12$ noktasında $h \le \frac12$ olur olmaz pencere $[0, 1]$ içinde kalır, bu yüzden $A_h f(\frac12) = 1$ olur. $x = -\frac14$ noktasında $h < \frac14$ olur olmaz pencere $[0, 1]$ ile kesişmez, bu yüzden $A_h f(-\frac14) = 0$ olur. $x = 0$ noktasında, $h \le 1$ olan her pencerenin yarısı $[0, 1]$ içinde yer alır, bu yüzden $A_h f(0) = \frac12$ olur.
 
 ::: figure fig:riem-milestone {fig=n6-riem-milestone width=0.95}
 Solda: $f = \mathbf{1}_{[0, 1]}$ ve eksenin altında $x = -\frac14$, $0$ ve $\frac12$ çevresinde yarı genişliği $h = 0.2$ olan pencereler. Sağda: aynı üç nokta için $A_h f(x)$ ortalamalarının $h$'ye göre grafiği. $h \to 0$ iken ortalamalar $0 = f(-\frac14)$ değerine, $1 = f(\frac12)$ değerine ve $f(0) = 1$ olan $x = 0$ sıçramasında $\frac12$ değerine yakınsar.
 :::
 
-Ortalamalar, $0$ ve $1$ sıçramaları dışında her yerde $f(x)$'i geri verir. Bu iki nokta sıfır ölçülü bir küme oluşturur. Varış noktası teoremi, her integrallenebilir fonksiyon için olanın bu olduğunu söyler.
+Ortalamalar, $0$ ve $1$ sıçramaları dışında her yerde $f(x)$'i geri verir. Bu iki nokta sıfır ölçülü bir küme oluşturur. Dönüm noktası teoremi, her integrallenebilir fonksiyon için olanın bu olduğunu söyler.
 
-::: remark rem:riem-milestone (Lebesgue'in türev alma teoremi)
+::: remark rem:riem-milestone (Lebesgue türev teoremi)
 $\mathbb{R}$ üzerindeki her Lebesgue integrallenebilir $f$ fonksiyonu için şu eşitlik geçerlidir:
 $$ \lim_{h \to 0} \frac{1}{2h} \int_{x - h}^{x + h} f = f(x) \qquad \text{şu değerlerin hemen hepsi için: } x . $$
 Bölüm 10 bunu Hardy ve Littlewood'un maksimal fonksiyonuyla ispatlar. Bu, Lebesgue integrali için analizin temel teoremini verir: $F(x) = \int_a^x f$ ise hemen her yerde $F' = f$ olur. Türevi sınırlı olan bir $F$ fonksiyonu için, örneğin @rem:riem-volterra içindeki Volterra fonksiyonu için, $\int_a^b F' = F(b) - F(a)$ olur. Burada var olmayan Riemann integralinin yerini Lebesgue integrali alır.

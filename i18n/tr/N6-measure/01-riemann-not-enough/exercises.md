@@ -48,7 +48,7 @@ $\mathcal{E}$, sınırlı aralıkların sonlu birleşimlerinden oluşan topluluk
 @alg:riem-lebesgue-sum içindeki `examples/N6/slices` paketini ya da kendi programınızı kullanın. $[0, 1]$ üzerinde $f(x) = x^2$ ve $k = 0, \dots, m + 1$ olmak üzere $k/m$ düzeyleri için:
 
 1. $m = 10$, $100$, $1000$ için alt ve üst Lebesgue toplamını, ayrıca $m$ parçalı sol ve orta nokta Riemann toplamlarını hesaplayın.
-2. Tam alt Lebesgue toplamının $\frac1m \sum_{j=1}^{m-1} \left(1 - \sqrt{j/m}\right)$ olduğunu gösterin ve hatasını sol Riemann toplamının hatasıyla karşılaştırın.
+2. Kesin alt Lebesgue toplamının $\frac1m \sum_{j=1}^{m-1} \left(1 - \sqrt{j/m}\right)$ olduğunu gösterin ve hatasını sol Riemann toplamının hatasıyla karşılaştırın.
 :::
 
 ::: exercise exr:riem-lean {level=2 lean=true}

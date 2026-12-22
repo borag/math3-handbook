@@ -16,7 +16,7 @@ Norbert Wiener, 1939'da birçok boyutta yuvarlar üzerinden alınan ortalamalar 
 
 ## Buradan nereye
 
-Bölüm 11, bir $C^1$ dönüşümü $\varphi$ için değişken değiştirme formülünü, $E \mapsto m(\varphi(E))$ ölçüsünü bu bölümün teoremleriyle türevleyerek ispatlar. Bölüm 12, @prop:ldiff-measure-derivative önermesinin $\mathbb{R}^n$ üzerinde ihtiyaç duyduğu Radon ölçülerini kurar. Bölüm 13 her boyuttaki kümeleri ölçer ve aynı türden bir örtü teoremi kullanır. N5 Karmaşık Analiz, dairedeki Dirichlet problemini Poisson çekirdeği ile çözer. @prop:ldiff-approximate-identity önermesinin, radyal olarak azalan integrallenebilir bir majorantı olan çekirdekler için bir çeşitlemesi Poisson çekirdeğini kapsar ve sınırlı harmonik fonksiyonların sınır değerlerini hemen her yerde verir. Fourier analizi üzerine sonraki bir cilt, tekil integralleri maksimal fonksiyonla sınırlar.
+Bölüm 11, bir $C^1$ dönüşümü $\varphi$ için değişken değiştirme formülünü, $E \mapsto m(\varphi(E))$ ölçüsünü bu bölümün teoremleriyle türevleyerek ispatlar. Bölüm 12, @prop:ldiff-measure-derivative önermesinin $\mathbb{R}^n$ üzerinde ihtiyaç duyduğu Radon ölçülerini kurar. Bölüm 13 her boyuttaki kümeleri ölçer ve aynı türden bir örtü teoremi kullanır. N5 Karmaşık Analiz, diskteki Dirichlet problemini Poisson çekirdeği ile çözer. @prop:ldiff-approximate-identity önermesinin, radyal olarak azalan integrallenebilir bir majorantı olan çekirdekler için bir çeşitlemesi Poisson çekirdeğini kapsar ve sınırlı harmonik fonksiyonların sınır değerlerini hemen her yerde verir. Fourier analizi üzerine sonraki bir cilt, tekil integralleri maksimal fonksiyonla sınırlar.
 
 ## Başka kitaplar
 

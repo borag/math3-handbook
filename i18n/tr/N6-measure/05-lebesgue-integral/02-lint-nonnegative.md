@@ -21,7 +21,7 @@ $$ \int f \, d\mu = \sup \Big\{ \int \varphi \, d\mu : \varphi \text{ basit}, \ 
 
 Ayrıca $\int_X f \, d\mu$ ya da $\int f(x) \, d\mu(x)$ yazarız. Lebesgue ölçüsü için $\int f \, dm$ ya da $\int f(x) \, dx$ yazarız. $f$ basitse supremuma, @prop:lint-well-defined önermesinin 3. maddesi gereğince $\varphi = f$ için ulaşılır, bu yüzden iki tanım uyuşur. İki kural hemen çıkar. $0 \le f \le g$ ise $f$'nin altındaki her basit $\varphi$ aynı zamanda $g$'nin de altındadır, dolayısıyla $\int f \, d\mu \le \int g \, d\mu$ olur. $c > 0$ sabiti için $cf$'nin altındaki basit fonksiyonlar, $\varphi \le f$ olan $c\varphi$ fonksiyonlarıdır, dolayısıyla $\int cf \, d\mu = c \int f \, d\mu$ olur.
 
-Tanım bu hâliyle kullanması kolay değildir: supremum büyük bir aile üzerinden alınır. Sıradaki teorem, tek bir dizinin yeterli olduğunu söyler.
+Tanımı bu hâliyle kullanmak kolay değildir: supremum büyük bir aile üzerinden alınır. Sıradaki teorem, tek bir dizinin yeterli olduğunu söyler.
 
 ## Ana lemma
 

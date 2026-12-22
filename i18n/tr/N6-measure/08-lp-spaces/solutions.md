@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:lsp-link-p1
 1. $\frac12$, $\frac{1}{\sqrt 3} \approx 0.577$ ve $1$.
-2. Olasılıkta yakınsar, çünkü $\mathbb{P}(X_n > \varepsilon) \le \frac1n$. $p < \infty$ için $L^p$ içinde de yakınsar, çünkü $\lVert X_n \rVert_p = n^{-1/p}$. $L^\infty$ içinde yakınsamaz ve her zaman hemen hemen kesin de yakınsamaz: uzunluğu $\frac1n$ olan aralıkları $[0, 1)$ çevresine uç uca dizin. $\sum \frac1n = \infty$ olduğundan bu aralıklar her noktayı sonsuz kez örter.
+2. Olasılıkta yakınsar, çünkü $\mathbb{P}(X_n > \varepsilon) \le \frac1n$. $p < \infty$ için $L^p$ içinde de yakınsar, çünkü $\lVert X_n \rVert_p = n^{-1/p}$. $L^\infty$ içinde yakınsamaz ve hemen hemen kesin yakınsama her seçim için geçerli değildir: uzunluğu $\frac1n$ olan aralıkları $[0, 1)$ çevresine uç uca dizin. $\sum \frac1n = \infty$ olduğundan bu aralıklar her noktayı sonsuz kez örter.
 3. $\sigma = \frac12$, yani $\lVert \overline{X}_n - \frac12 \rVert_2 = \frac{1}{2 \sqrt n}$.
 :::
 
@@ -133,7 +133,7 @@ h = Norm(prod, 1) / (Norm(a, p) * Norm(b, q))
 m = Norm(sum, p) / (Norm(a, p) + Norm(b, p))
 ```
 
-$p = \frac32, 2, 3, 6$ için en büyük $H$ değerleri $0.979$, $0.989$, $0.984$ ve $0.960$, en büyük $M$ değerleri $0.981$, $0.974$, $0.987$ ve $0.998$ olmuştur. Hepsi $1$'in altındadır; Hölder ve Minkowski eşitsizlikleri de bunu söyler. $H$ değeri $0.99$'un altında kalır, $M$ ise büyük $p$ için $1$'e yakınsar. Hölder eşitsizliğinde eşitlik $b_i = |a_i|^{p - 1} \operatorname{sign} a_i$ için sağlanır, çünkü o zaman $|b|^q = |a|^p$. Minkowski eşitsizliğinde eşitlik $b = 2a$ için sağlanır. Paketin testleri ikisini de kontrol eder.
+$p = \frac32, 2, 3, 6$ için en büyük $H$ değerleri $0.979$, $0.989$, $0.984$ ve $0.960$, en büyük $M$ değerleri $0.981$, $0.974$, $0.987$ ve $0.998$ olmuştur. Hepsi $1$'in altındadır; Hölder ve Minkowski eşitsizlikleri de bunu söyler. $H$ değeri $0.99$'un altında kalır, $M$ ise büyük $p$ için $1$'e yaklaşır. Hölder eşitsizliğinde eşitlik $b_i = |a_i|^{p - 1} \operatorname{sign} a_i$ için sağlanır, çünkü o zaman $|b|^q = |a|^p$. Minkowski eşitsizliğinde eşitlik $b = 2a$ için sağlanır. Paketin testleri ikisini de kontrol eder.
 :::
 
 ::: solution exr:lsp-lean
@@ -155,7 +155,7 @@ Kod Lean 4.36.0 ve Mathlib ile kontrol edilmiştir.
 :::
 
 ::: solution exr:lsp-dominated-measure
-$L^p$ içinde $f_k \to f$ değilse bir $\delta > 0$ ve $\lVert f_k - f \rVert_p \ge \delta$ koşulunu sağlayan bir alt dizi vardır. Bu alt dizi hâlâ ölçüde yakınsar, bu yüzden @prop:lsp-riesz-subsequence gereğince bir alt dizi daha hemen her yerde $f$'ye yakınsar. O zaman hemen her yerde $|f| \le g$ olur ve $|f_k - f|^p \le (2g)^p$ integrallenebilirdir. Baskın yakınsaklık teoremi gereğince bu alt dizi boyunca $\lVert f_k - f \rVert_p \to 0$ olur. Bu, $\delta$'nın seçimiyle çelişir.
+$L^p$ içinde $f_k \to f$ değilse bir $\delta > 0$ ve $\lVert f_k - f \rVert_p \ge \delta$ koşulunu sağlayan bir alt dizi vardır. Bu alt dizi hâlâ ölçüde yakınsar, bu yüzden @prop:lsp-riesz-subsequence gereğince onun bir alt dizisi hemen her yerde $f$'ye yakınsar. O zaman hemen her yerde $|f| \le g$ olur ve $|f_k - f|^p \le (2g)^p$ integrallenebilirdir. Baskın yakınsaklık teoremi gereğince bu ikinci alt dizi boyunca $\lVert f_k - f \rVert_p \to 0$ olur. Bu, $\delta$'nın seçimiyle çelişir.
 :::
 
 ::: solution exr:lsp-clarkson

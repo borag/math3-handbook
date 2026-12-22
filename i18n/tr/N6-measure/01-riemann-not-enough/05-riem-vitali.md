@@ -48,7 +48,7 @@ $\mathbb{R}$'nin bütün alt kümeleri üzerinde tanımlı, değerleri $[0, \inf
 ::: proof
 $m$'nin üç kuralı sağladığını varsayalım ve $V$ bir Vitali kümesi olsun. $[-1, 1]$ içindeki rasyonel sayıları $q_1, q_2, q_3, \dots$ diye sıralayalım (@thm:rationals-countable) ve $V_n = V + q_n$ diyelim.
 
-$V_n$ kümeleri ayrıktır. $v, w \in V$ için $v + q_n = w + q_k$ ise $v - w = q_k - q_n$ rasyoneldir, yani $v$ ve $w$ aynı sınıftadır. $V$ her sınıftan bir nokta içerdiği için $v = w$ olur, dolayısıyla $q_n = q_k$ olur.
+$V_n$ kümeleri ayrıktır. $v, w \in V$ için $v + q_n = w + q_k$ ise $v - w = q_k - q_n$ rasyoneldir, yani $v$ ve $w$ aynı sınıftadır. $V$ her sınıftan tek bir nokta içerdiği için $v = w$ olur, dolayısıyla $q_n = q_k$ olur.
 
 Birleşimleri $[0, 1)$'i içerir. $x \in [0, 1)$ olsun ve $v$, $x$'in sınıfındaki $V$ noktası olsun. O zaman $x - v$ rasyoneldir ve $(-1, 1)$ içindedir, yani bir $n$ için $x - v = q_n$ olur ve $x = v + q_n \in V_n$ bulunur.
 
@@ -64,13 +64,13 @@ $m(V) = 0$ ise toplam $0$'dır, $m(V) > 0$ ise toplam sonsuzdur. İkisi de $[1, 
 Bir şeyden vazgeçmek gerekir. L1 ve L2 uzunluk derken kastettiğimiz şeydir, bu yüzden adaylar şunlardır.
 
 1. Sayılabilir toplamsallıktan vazgeçmek. Banach, uzunluğun doğrunun bütün alt kümelerine sonlu toplamsal ve öteleme altında değişmeyen bir genişlemesini buldu [@banach1923]. Ama bu genişleme tek değildir ve @prop:riem-wish-consequences önermesinin 3. maddesini sağlamaz.
-2. Seçim aksiyomundan vazgeçmek. Seçimin olmadığı küme teorisi modellerinde doğrunun her alt kümesinin bir uzunluğu vardır [@tomkowiczwagon2016], ama analiz seçimi birçok yerde kullanır.
+2. Seçim aksiyomundan vazgeçmek. Küme teorisinin, seçim aksiyomunun geçerli olmadığı ve doğrunun her alt kümesinin bir uzunluğunun bulunduğu modelleri vardır [@tomkowiczwagon2016], ama analiz seçimi birçok yerde kullanır.
 3. Yalnızca bazı kümeleri ölçmek: limitlerin kullandığı sayılabilir işlemler altında kapalı olan ölçülebilir kümeleri. Bu, Lebesgue'in yoludur [@lebesgue1902] ve bu kitabın yoludur.
 
 Bölüm 2 ve 3 böyle bir topluluğu kurar. $V$ bu topluluğun içinde değildir.
 
 ::: check chk:riem-vitali
 1. $\frac12$, $\frac13$ ile ilişkili mi? $\frac12$, $\frac{\sqrt 2}{2}$ ile ilişkili mi?
-2. @thm:riem-vitali ispatındaki $V + q_n$ kümeleri neden hep $[0, 1)$ içinde değildir ve ispat neden onları mod $1$ almaz?
+2. @thm:riem-vitali ispatındaki $V + q_n$ kümelerinin bazıları neden $[0, 1)$ dışına taşar ve ispat neden onları mod $1$ almaz?
 3. İspatı $[-1, 1]$ içindeki rasyonel sayılar yerine $[-\frac12, \frac12]$ içindekilerle yürütün. Hangi adım bozulur?
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ölçüyü çoğu zaman yalnızca birkaç kümede, örneğin aralıklarda biliriz ve iki ölçünün $\sigma(\mathcal{C})$ içindeki bütün kümelerde eşit olduğunu göstermek isteriz. İki ölçünün aynı değeri verdiği kümelerin ailesi tümleyenler ve ayrık birleşimler altında kapalıdır, ama her zaman kesişimler altında kapalı değildir. Bu kısım bu kapanış kurallarına uyan aileleri önce dört noktalı bir küme üzerinde inceler ve bu tür sorular için ana araç olan π-λ teoremini ispatlar.
+Bir ölçüyü çoğu zaman yalnızca birkaç kümede, örneğin aralıklarda biliriz ve iki ölçünün $\sigma(\mathcal{C})$ içindeki bütün kümelerde eşit olduğunu göstermek isteriz. İki ölçünün aynı değeri verdiği kümelerin ailesi tümleyenler ve ayrık birleşimler altında kapalıdır, ama kesişimler altında kapalı olmayabilir. Bu kısım bu kapanış kurallarına uyan aileleri önce dört noktalı bir küme üzerinde inceler ve bu tür sorular için ana araç olan π-λ teoremini ispatlar.
 
 ## Çözümlü bir örnek
 

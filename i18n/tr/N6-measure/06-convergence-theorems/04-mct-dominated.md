@@ -30,14 +30,14 @@ $$ \lim_{n \to \infty} \int |f_n - f| \, d\mu = 0 , \qquad \text{ve} \qquad \lim
 Buna **baskın yakınsaklık teoremi** (dominated convergence theorem) denir. Her $n$ için $|f_n| \le g$ olan integrallenebilir bir $g$ fonksiyonuna dizi için bir **baskın fonksiyon** (dominating function) denir. @sec:mct-escape kısmındaki ifadeyle bu, integrallenebilir bir zarftır.
 
 ::: proof
-Sayılabilir sayıda koşul, sıfır ölçülü tek bir $N$ kümesinin dışında birlikte sağlanır. $N$ üzerinde bütün fonksiyonları $0$ yapalım. @prop:lint-zero-ae gereğince hiçbir integral değişmez. Artık her noktada $f_n \to f$ ve $|f_n| \le g$ olur, dolayısıyla $|f| \le g$ ve $f$ integrallenebilirdir.
+Sayılabilir sayıda koşul, sıfır ölçülü bir $N$ kümesinin dışında hep birlikte sağlanır. $N$ üzerinde bütün fonksiyonları $0$ yapalım. @prop:lint-zero-ae gereğince hiçbir integral değişmez. Artık her noktada $f_n \to f$ ve $|f_n| \le g$ olur, dolayısıyla $|f| \le g$ ve $f$ integrallenebilirdir.
 
 $h_n = 2g - |f_n - f|$ fonksiyonları en az $0$'dır, çünkü $|f_n - f| \le |f_n| + |f| \le 2g$ ve bu fonksiyonlar $2g$'ye yakınsar. Fatou lemması şunu verir:
 $$ \int 2g \le \liminf_n \int \big(2g - |f_n - f|\big) = \int 2g - \limsup_n \int |f_n - f| . $$
 $\int 2g$ sayısı sonludur, bu yüzden onu çıkarabiliriz: $\limsup_n \int |f_n - f| \le 0$. Bu, @eq:mct-dominated içindeki ilk limittir. İkincisi $\big|\int f_n - \int f\big| \le \int |f_n - f|$ eşitsizliğinden gelir.
 :::
 
-İspat Fatou lemmasını bir kez kullanır. Bu lemma, $2g$ onları aşağıda tuttuğu için kütleyi sonsuza kaçıramayan fonksiyonlara uygulanır. Örnekte teorem şunu verir:
+İspat Fatou lemmasını bir kez kullanır. Bu lemma, $2g$ onları aşağıda tuttuğu için kütlesi sonsuza kaçamayan fonksiyonlara uygulanır. Örnekte teorem şunu verir:
 $$ \lim_{n \to \infty} \int_0^\infty \frac{n \sin(x/n)}{x(1 + x^2)} \, dx = \int_0^\infty \frac{dx}{1 + x^2} = \frac{\pi}{2} . $$
 
 ::: corollary cor:mct-bounded

@@ -12,7 +12,7 @@ Bölüm 5 integrali kurdu. Bu bölüm, bir limitin integralinin ne zaman integra
 Kütle kaybetmenin üç yolu, her biri $n = 1, 2, 4$ için çizildi. Solda: kayan tümsekler $\mathbf{1}_{[n, n + 1]}$. Ortada: iğneler $n \mathbf{1}_{(0, 1/n)}$. Sağda: yayılan platolar $\frac1n \mathbf{1}_{[0, n]}$. Her fonksiyonun alanı $1$'dir ve her dizi her noktada $0$'a yakınsar.
 :::
 
-Bu bölümün teoremleri, bunun ne zaman olamayacağını söyler. Fonksiyonlar artıyorsa hiç kütle kaybolmaz (@sec:mct-monotone). $f_n \ge 0$ olan fonksiyonlarda kütle yalnızca kaybolabilir, hiçbir zaman kazanılmaz (@sec:mct-fatou). Bütün fonksiyonlar tek bir integrallenebilir fonksiyonun altında kalıyorsa hiç kütle kaybolmaz (@sec:mct-dominated). Bu üç teorem integral işareti altında türev almamızı (@sec:mct-parameter), sonlu bir ölçü uzayında baskınlık koşulunu daha zayıf bir koşulla değiştirmemizi (@sec:mct-uniform-integrability) ve serilerin terim terim integralini almamızı (@sec:mct-series) sağlar. Son kısım bunları P1'in beklenen değerlerine uygular (@sec:mct-link-p1).
+Bu bölümün teoremleri, bunun ne zaman olamayacağını söyler. Fonksiyonlar artıyorsa hiç kütle kaybolmaz (@sec:mct-monotone). $f_n \ge 0$ olan fonksiyonlarda kütle yalnızca kaybolabilir, hiçbir zaman kazanılmaz (@sec:mct-fatou). Bütün fonksiyonlar ortak bir integrallenebilir fonksiyonun altında kalıyorsa hiç kütle kaybolmaz (@sec:mct-dominated). Bu üç teorem integral işareti altında türev almamızı (@sec:mct-parameter), sonlu bir ölçü uzayında baskınlık koşulunu daha zayıf bir koşulla değiştirmemizi (@sec:mct-uniform-integrability) ve serilerin terim terim integralini almamızı (@sec:mct-series) sağlar. Son kısım bunları P1'in beklenen değerlerine uygular (@sec:mct-link-p1).
 
 ## Hedefler
 

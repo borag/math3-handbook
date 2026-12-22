@@ -91,9 +91,9 @@ $\mathcal{G}$-ölçülebilir bir fonksiyon $\{1, 2, 3\}$ üzerinde ve $\{4, 5, 6
 :::
 
 ::: solution exr:radn-hahn-proof
-$\sup \{\nu(F) : F \subseteq E\} = \infty$ ise $E \in \mathcal{A}$ kümesine büyük deyin. $X$'in büyük olduğunu varsayın. Büyük bir $E$ için $\nu(F) \ge |\nu(E)| + 1$ olan bir $F \subseteq E$ seçin. O zaman $|\nu(F)| \ge 1$ ve $\nu(E \setminus F) = \nu(E) - \nu(F) \le -1$. Her $G \subseteq E$ için $\nu(G) = \nu(G \cap F) + \nu(G \setminus F)$ olduğundan $F$ ve $E \setminus F$ kümelerinden biri büyüktür.
+$\sup \{\nu(F) : F \subseteq E\} = \infty$ ise $E \in \mathcal{A}$ kümesine büyük deyin. $X$'in büyük olduğunu varsayın. Büyük bir $E$ için $\nu(F) \ge |\nu(E)| + 1$ olan bir $F \subseteq E$ seçin. O zaman $|\nu(F)| \ge 1$ ve $\nu(E \setminus F) = \nu(E) - \nu(F) \le -1$. Her $G \subseteq E$ için $\nu(G) = \nu(G \cap F) + \nu(G \setminus F)$ olduğundan $F$ ve $E \setminus F$ kümelerinden en az biri büyüktür.
 
-$E_0 = X$ ile başlayın. Büyük bir $E_{k-1}$ verildiğinde, onu yukarıdaki gibi bölün; $E_k$ büyük parça, $D_k$ diğer parça olsun. $D_1, D_2, \dots$ kümeleri ayrıktır, çünkü $D_j$ ve $E_j$ ayrıktır ve $k > j$ için $D_k \subseteq E_{k-1} \subseteq E_j$. Her birinde $|\nu(D_k)| \ge 1$ olduğundan $\sum_k \nu(D_k)$ serisi yakınsamaz. Bu, @def:radn-signed ile çelişir. Yani $\sup \nu < \infty$ ve $\nu$ yerine $-\nu$ alınca $\inf \nu > -\infty$.
+$E_0 = X$ ile başlayın. Büyük bir $E_{k-1}$ verildiğinde, onu yukarıdaki gibi bölün; $E_k$ büyük bir parça, $D_k$ diğer parça olsun. $D_1, D_2, \dots$ kümeleri ayrıktır, çünkü $D_j$ ve $E_j$ ayrıktır ve $k > j$ için $D_k \subseteq E_{k-1} \subseteq E_j$. Her birinde $|\nu(D_k)| \ge 1$ olduğundan $\sum_k \nu(D_k)$ serisi yakınsamaz. Bu, @def:radn-signed ile çelişir. Yani $\sup \nu < \infty$ ve $\nu$ yerine $-\nu$ alınca $\inf \nu > -\infty$.
 :::
 
 ::: solution exr:radn-jordan-proof

@@ -28,7 +28,7 @@ $[1, 2] \times [0.25, 1.25]$ karesi (kesikli) ve üç elemanter dönüşüm alt�
 :::
 
 ::: proof
-Plan dört adımdan oluşur. Tekil bir $T$'nin görüntüsü sıfır ölçülü bir hiperdüzlemin içinde kalır. Tersinir bir $T$ Borel ölçülerini bir $c_T$ sabitiyle çarpar. Sabitler çarpılır, bu yüzden elemanter dönüşümler yeter. Sonra sıfır ölçülü kümeler sonucu bütün ölçülebilir kümelere genişletir.
+Plan dört adımdan oluşur. Tekil bir $T$'nin görüntüsü sıfır ölçülü bir hiperdüzlemin içinde kalır. Tersinir bir $T$, Borel kümelerinin ölçüsünü bir $c_T$ sabitiyle çarpar. Sabitler çarpılır, bu yüzden elemanter dönüşümler yeter. Sonra sıfır ölçülü kümeler sonucu bütün ölçülebilir kümelere genişletir.
 
 Önce $\det T = 0$ olsun. O zaman $T(\mathbb{R}^n)$, $a \ne 0$ olmak üzere $H = \{ y : a \cdot y = 0 \}$ hiperdüzleminde yer alır. $a_n \ne 0$ olduğunu varsayalım. Sabit $y_1, \dots, y_{n-1}$ için $H$'nin $y_n$ yönündeki kesiti tek bir noktadır ve ölçüsü $0$'dır. Yani Tonelli teoremi gereğince (@thm:fub-tonelli) $m(H) = 0$ olur. Lebesgue ölçüsü tam olduğundan $H$'nin alt kümesi $T(E)$ ölçülebilirdir ve ölçüsü $0$'dır.
 
@@ -50,7 +50,7 @@ $R$ birebirdir ve $B(0, 1)$ açık birim yuvarını kendi üzerine taşır. @eq:
 :::
 
 ::: check chk:cvar-linear
-1. $\{ x^2 + y^2 \le 1 \}$ dairesinin $T(x, y) = (3x, x + 2y)$ altındaki görüntüsünün alanını bulun.
+1. $\{ x^2 + y^2 \le 1 \}$ diskinin $T(x, y) = (3x, x + 2y)$ altındaki görüntüsünün alanını bulun.
 2. $T(x, y) = (x + y, 2x + 2y)$ için $T(\mathbb{R}^2)$ neden sıfır ölçülü bir kümedir?
 3. $T(x, y) = (y, x)$ yer değiştirmesi için $\det T = -1$'dir. $m(T(E))$ değerini $m(E)$ cinsinden bulun.
 :::

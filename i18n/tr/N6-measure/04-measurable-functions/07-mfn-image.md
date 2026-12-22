@@ -51,7 +51,7 @@ Lebesgue ölçüsü $m$ ile $\mathbb{R}$ üzerinde dört örnek verelim.
 
 $f$, $(X, \mathcal{A}, \mu)$ üzerinde ölçülebilir bir fonksiyon olsun. $f$'nin dağılım fonksiyonu şudur:
 $$ \lambda_f(t) = \mu\{ x : |f(x)| > t \}, \qquad t \ge 0 . $$
-Bu, $\mu$'nün $|f|$ altındaki görüntü ölçüsünün yarı doğrular üzerindeki değeridir: $\lambda_f(t) = |f|_*\mu((t, \infty])$. $\lambda_f$ fonksiyonu, $f$'nin nerede büyük olduğunu unutur ve yalnızca uzayın ne kadarında $|f|$'nin her düzeyin üstünde olduğunu tutar. Bölüm 7, $|f|$'nin integralini yalnızca $\lambda_f$'den hesaplayan katmanlı pasta formülünü ispatlar.
+Bu, $\mu$'nün $|f|$ altındaki görüntü ölçüsünün yarı doğrular üzerindeki değeridir: $\lambda_f(t) = |f|_*\mu((t, \infty])$. $\lambda_f$ fonksiyonu, $f$'nin nerede büyük olduğunu unutur ve yalnızca her düzey için, uzayın ne kadarında $|f|$'nin o düzeyin üstünde olduğunu tutar. Bölüm 7, $|f|$'nin integralini yalnızca $\lambda_f$'den hesaplayan katmanlı pasta formülünü ispatlar.
 
 Bir örnek için $[0, 1]$ üzerinde $\mu = m$ olsun ve $f(x) = 2x$ ($[0, \frac12]$ üzerinde), $f(x) = 1$ ($[\frac12, \frac34]$ üzerinde) ve $f(x) = 4x - 2$ ($[\frac34, 1]$ üzerinde) alınsın. $0 \le t < 1$ için $f(x) > t$ koşulu ancak ve ancak $x > \frac{t}{2}$ ise sağlanır, dolayısıyla $\lambda_f(t) = 1 - \frac{t}{2}$ olur. $1 \le t < 2$ için $f(x) > t$ koşulu ancak ve ancak $x > \frac{t + 2}{4}$ ise sağlanır, dolayısıyla $\lambda_f(t) = \frac{2 - t}{4}$ olur. $t \ge 2$ için $\lambda_f(t) = 0$'dır. $t = 1$ noktasında değer $\frac12$'den $\frac14$'e düşer. Sıçramanın büyüklüğü $\frac14 = m\{f = 1\}$'dir, yani $f$'nin düz parçasının uzunluğudur. @fig:mfn-distribution, $f$ ve $\lambda_f$'yi gösteriyor.
 

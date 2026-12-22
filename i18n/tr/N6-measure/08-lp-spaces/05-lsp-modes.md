@@ -16,7 +16,7 @@ $[0, 1]$ aralığını önce $2$ yarıma, sonra $4$ çeyreğe, sonra $8$ sekizde
 Daktilo dizisi: $[0, 1]$ aralığının yarımlarının, dörtte birlerinin ve sekizde birlerinin parçalarının $f_1, \dots, f_{14}$ gösterge fonksiyonları, her $n$ için bir satır. Parçalar $[0, 1]$ üzerinde tekrar tekrar gezinir ve kısalır. $x = 0.3$ noktası (kesik çizgi) her gezinmede bir parçanın içindedir.
 :::
 
-$n$ numaralı parçanın uzunluğu $2^{-k}$'dir, burada $2^k \le n + 1 < 2^{k+1}$. Bu yüzden her $p < \infty$ için $\lVert f_n \rVert_p = 2^{-k/p} \to 0$ olur. Ama her $x \in [0, 1]$ her gezinmede bir parçanın içindedir ve ikinci gezinmeden başlayarak her gezinmede $x$'i kaçıran bir parça da vardır. Bu yüzden $f_n(x) = 1$ ve $f_n(x) = 0$ durumlarının her biri sonsuz çoklukta $n$ için olur ve $f_n(x)$ hiçbir $x$ için yakınsamaz. Gezinmelerin $[0, 2^{-k}]$ ilk parçaları, @thm:lsp-riesz-fischer içinde söylendiği gibi, her $x \ne 0$ noktasında $0$'a yakınsayan bir alt dizi verir.
+$n$ numaralı parçanın uzunluğu $2^{-k}$'dir, burada $2^k \le n + 1 < 2^{k+1}$. Bu yüzden her $p < \infty$ için $\lVert f_n \rVert_p = 2^{-k/p} \to 0$ olur. Ama her $x \in [0, 1]$ her gezinmede bir parçanın içindedir ve ikinci gezinmeden başlayarak her gezinmede $x$'i içermeyen bir parça da vardır. Bu yüzden $f_n(x) = 1$ ve $f_n(x) = 0$ durumlarının her biri sonsuz çoklukta $n$ için olur ve $f_n(x)$ hiçbir $x$ için yakınsamaz. Gezinmelerin $[0, 2^{-k}]$ ilk parçaları, @thm:lsp-riesz-fischer içinde söylendiği gibi, her $x \ne 0$ noktasında $0$'a yakınsayan bir alt dizi verir.
 
 ## Ölçüde yakınsaklık
 

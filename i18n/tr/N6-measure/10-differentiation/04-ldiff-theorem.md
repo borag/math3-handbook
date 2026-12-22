@@ -58,7 +58,7 @@ $\mathbf{1}_E$ fonksiyonu yerel integrallenebilirdir ve $A_r \mathbf{1}_E(x)$ bu
 Demek ki ölçülebilir bir küme her yere eşit biçimde yayılamaz. Her $I$ aralığı için $m(E \cap I) = \frac12 m(I)$ olan ölçülebilir bir $E \subseteq \mathbb{R}$ kümesi yoktur (@exr:ldiff-half-density). @ex:omeas-fat-cantor-intervals örneğindeki şişman Cantor kümesi hiçbir aralık içermez ama noktalarının hemen hepsi yoğunluk noktasıdır. Bir sınır noktasında oran, @fig:ldiff-density içinde görüldüğü gibi $0$ ile $1$ arasında bir sayıya yakınsayabilir.
 
 ::: figure fig:ldiff-density {fig=n6-ldiff-density width=0.95}
-Solda: bir eşkenar üçgen $E$ ve bir iç nokta, bir kenar üzerindeki nokta, bir köşe ve bir dış nokta çevresinde çizilmiş yarıçapı $r = 0.15$ olan daireler. Sağda: bu dört nokta için $m(E \cap B(x, r)) / m(B(x, r))$ oranının $r$'ye göre grafiği; her biri kendi noktasının renginde. $r \to 0$ iken oran sırasıyla $1$, $\frac12$, $\frac16$ ve $0$'a yakınsar. Köşenin açısı $\frac{\pi}{3}$'tür, yani tam açının altıda biridir.
+Solda: bir eşkenar üçgen $E$ ve bir iç nokta, bir kenar üzerindeki nokta, bir köşe ve bir dış nokta çevresinde çizilmiş yarıçapı $r = 0.15$ olan diskler. Sağda: bu dört nokta için $m(E \cap B(x, r)) / m(B(x, r))$ oranının $r$'ye göre grafiği; her biri kendi noktasının renginde. $r \to 0$ iken oran sırasıyla $1$, $\frac12$, $\frac16$ ve $0$'a yakınsar. Köşenin açısı $\frac{\pi}{3}$'tür, yani tam açının altıda biridir.
 :::
 
 ::: check chk:ldiff-theorem

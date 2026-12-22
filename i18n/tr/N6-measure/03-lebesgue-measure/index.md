@@ -12,7 +12,7 @@ Aralık olmayan bir gerçek sayı kümesinin uzunluğu nedir? @fig:omeas-opening
 Alttaki doğru üzerinde $E = [0.2, 0.5] \cup \{0.9 - 0.3 \cdot 2^{-n} : n \ge 0\} \cup \{0.9\}$ kümesi ve $E$'nin açık aralıklarla üç örtüsü. Yukarıdan başlayarak toplamlar $0.8$, $0.7$ ve $0.40875$'tir. Son örtü, $n \le 5$ için her $0.9 - 0.3 \cdot 2^{-n}$ noktasının çevresine uzunluğu $0.04 \cdot 2^{-n}$ olan bir aralık, geri kalanın çevresine de uzunluğu $0.01$ olan tek bir aralık koyar. Noktaların çevresindeki daha kısa aralıklar toplamı $0.3$'e doğru iter.
 :::
 
-Bölüm 1, $\mathbb{R}$'nin bütün alt kümelerinde bir uzunluk tanımlanamayacağını gösterdi ve Bölüm 2 bir $\sigma$-cebirin ve bir ölçünün çerçevesini verdi. Bu bölüm çerçeveyi doldurur. Dış ölçü her kümeye bir büyüklük verir ama toplamsal değildir (@sec:omeas-outer). Carathéodory testi, üzerinde toplamsal olduğu kümeleri seçer (@sec:omeas-caratheodory) ve aralıklar için bu, Borel kümelerini içeren bir $\sigma$-cebir üzerinde Lebesgue ölçüsünü verir (@sec:omeas-lebesgue, @sec:omeas-regularity). Aynı inşa her ön ölçüyü genişletir (@sec:omeas-extension), artan ve sağdan sürekli her fonksiyon için bir ölçü verir (@sec:omeas-stieltjes) ve $\mathbb{R}^n$'de de işler (@sec:omeas-rn). Son kısım, P1'in kanıtsız kabul ettiği düzgün dağılımın var olduğunu ispatlar (@sec:omeas-link-p1).
+Bölüm 1, $\mathbb{R}$'nin bütün alt kümelerinde bir uzunluk tanımlanamayacağını gösterdi ve Bölüm 2 bir $\sigma$-cebirin ve bir ölçünün çerçevesini verdi. Bu bölüm çerçeveyi doldurur. Dış ölçü her kümeye bir büyüklük verir ama toplamsal değildir (@sec:omeas-outer). Carathéodory testi, dış ölçünün üzerinde toplamsal olduğu kümeleri seçer (@sec:omeas-caratheodory) ve aralıklar için bu, Borel kümelerini içeren bir $\sigma$-cebir üzerinde Lebesgue ölçüsünü verir (@sec:omeas-lebesgue, @sec:omeas-regularity). Aynı inşa her ön ölçüyü genişletir (@sec:omeas-extension), artan ve sağdan sürekli her fonksiyon için bir ölçü verir (@sec:omeas-stieltjes) ve $\mathbb{R}^n$'de de işler (@sec:omeas-rn). Son kısım, P1'in ispatsız kabul ettiği düzgün dağılımın var olduğunu ispatlar (@sec:omeas-link-p1).
 
 ## Hedefler
 
@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - ölçülebilir bir kümeyi bir kompakt küme ile bir açık küme arasına sıkıştırmak;
 - bir ön ölçüyü bir ölçüye genişletmek ve artan, sağdan sürekli bir fonksiyonun Lebesgue-Stieltjes ölçüsünü kurmak;
 - düzlemsel bir ölçüyü sınırlamak için dyadik kareleri saymak ve Lebesgue ölçüsünü Jordan içeriğiyle karşılaştırmak;
-- Lebesgue ölçüsünün, $m([0, 1]^n) = 1$ olan $\mathbb{R}^n$ üzerindeki tek öteleme altında değişmez ölçü olduğunu ispatlamak.
+- Lebesgue ölçüsünün, $\mathbb{R}^n$ üzerinde $m([0, 1]^n) = 1$ olan ve öteleme altında değişmez olan tek ölçü olduğunu ispatlamak.
 
 ## Ön koşullar
 

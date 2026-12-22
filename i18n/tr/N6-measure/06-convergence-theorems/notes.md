@@ -16,7 +16,7 @@ Giuseppe Vitali 1907'de, terimler üzerinde hiçbir sınır olmadan bir serinin 
 
 ## Buradan nereye
 
-Bölüm 7, $f \ge 0$ olan bir fonksiyonu bir çarpım üzerinde iki sırayla da integralini alan Tonelli teoremini ispatlamak için monoton yakınsaklık teoremini kullanır. Bölüm 8, $L^p$ uzaylarını incelemek için üç teoremi kullanır. Bölüm 9, hafif koşullar altında, $\mu$-sıfır kümelerine kütle vermeyen her ölçünün $g \cdot \mu$ biçiminde yoğunluklu bir ölçü olduğunu ispatlar. Bu, @prop:mct-density-measure içindeki gibidir.
+Bölüm 7, $f \ge 0$ olan bir fonksiyonun bir çarpım üzerindeki integralini iki sırayla da alan Tonelli teoremini ispatlamak için monoton yakınsaklık teoremini kullanır. Bölüm 8, $L^p$ uzaylarını incelemek için üç teoremi kullanır. Bölüm 9, hafif koşullar altında, $\mu$-sıfır kümelerine kütle vermeyen her ölçünün $g \cdot \mu$ biçiminde yoğunluklu bir ölçü olduğunu ispatlar. Bu, @prop:mct-density-measure içindeki gibidir.
 
 ## Başka kitaplar
 

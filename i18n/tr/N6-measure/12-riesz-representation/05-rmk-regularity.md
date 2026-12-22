@@ -27,7 +27,7 @@ $$ \mu(U) = \lim_n \int f_n \, d\mu = \lim_n \Lambda f_n = \lim_n \int f_n \, d\
 $U = (0, 4)$ kümesinin gösterge fonksiyonuna doğru artan fonksiyonlar ($U$ boyalı). $L_n = [2^{-n}, 4 - 2^{-n}]$ kompakt kümeleri $U$'ya doğru artar. $f_n$ fonksiyonu $L_n$ üzerinde $1$, $L_{n+1}$ dışında $0$'dır. Bu yüzden $L_n \prec f_n \prec U$ olur ve $f_n$'nin desteği üzerinde $f_{n+1} = 1$'dir. $n = 1, \dots, 4$ için çizilmiştir ve $\int f_n \, dx = 4 - 3 \cdot 2^{-n-1}$'dir.
 :::
 
-$\mathbb{R}^n$ içinde, $\mathbb{R}^n$'den farklı her açık küme $U$, $|x| \le k$ ve $d(x, \mathbb{R}^n \setminus U) \ge 1/k$ koşullarını sağlayan $x \in U$ noktalarından oluşan kompakt kümelerin birleşimidir. Bu yüzden kompakt kümelerde sonlu olan $\mathbb{R}^n$ üzerindeki her Borel ölçüsü bir Radon ölçüsüdür. Bu, Lebesgue ölçüsü için, @def:omeas-stieltjes tanımındaki Lebesgue-Stieltjes ölçüleri için ve her sınırlı kümede integrallenebilir $g \ge 0$ ile $\mu(E) = \int_E g \, dm_n$ ölçüleri için geçerlidir. $\mathbb{R}^n$'nin her açık ya da kapalı alt kümesinde de geçerlidir.
+$\mathbb{R}^n$ içinde, $\mathbb{R}^n$'den farklı her açık küme $U$, $|x| \le k$ ve $d(x, \mathbb{R}^n \setminus U) \ge 1/k$ koşullarını sağlayan $x \in U$ noktalarından oluşan kompakt kümelerin birleşimidir. Bu yüzden $\mathbb{R}^n$ üzerinde kompakt kümelerde sonlu olan her Borel ölçüsü bir Radon ölçüsüdür. Bu, Lebesgue ölçüsü için, @def:omeas-stieltjes tanımındaki Lebesgue-Stieltjes ölçüleri için ve her sınırlı kümede integrallenebilir $g \ge 0$ ile $\mu(E) = \int_E g \, dm_n$ ölçüleri için geçerlidir. $\mathbb{R}^n$'nin her açık ya da kapalı alt kümesinde de geçerlidir.
 
 ## Sürekli fonksiyonlarla yaklaşım
 

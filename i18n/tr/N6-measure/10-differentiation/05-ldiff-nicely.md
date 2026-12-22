@@ -29,7 +29,7 @@ $\mathbb{R}$ üzerinde, $h_k \to 0$ olmak üzere $(x, x + h_k]$ ve $(x - h_k, x]
 $\mathbb{R}^2$ içinde $[0, h]^2$ kareleri $h \to 0$ iken $0$ köşesine iyi biçimde büzülür. İnce dikdörtgenler ise iyi biçimde büzülmez; @fig:ldiff-nicely içindeki resim bunu gösterir. $m(E_k) \ge \kappa \, m(B(x, r_k))$ koşulu, kümelerin yuvardan çok daha ince olmasını engeller.
 
 ::: figure fig:ldiff-nicely {fig=n6-ldiff-nicely width=0.95}
-Solda: $k = 1, \dots, 5$ için $x = 0.3$ noktasını içeren $I_k$ dyadik aralıkları (vurgu rengi), her biri $B(x, 2^{1-k})$ penceresinin (gri) içinde. Sağda: $h = 1$, $0.7$ ve $0.45$ için $[0, h] \times [0, h^2]$ dikdörtgenleri ve bunların uzak köşelerinden geçen, merkezi $0$ olan çeyrek çemberler (kesikli). Böyle bir dikdörtgeni içeren bir $B(0, r)$ dairesi için $r \ge h$ olur, bu yüzden dikdörtgen dairenin en çok $\frac{h}{\pi}$ kadarlık kısmını doldurur. Bu oran $0$'a yakınsar ve dikdörtgenler iyi biçimde büzülmez.
+Solda: $k = 1, \dots, 5$ için $x = 0.3$ noktasını içeren $I_k$ dyadik aralıkları (vurgu rengi), her biri $B(x, 2^{1-k})$ penceresinin (gri) içinde. Sağda: $h = 1$, $0.7$ ve $0.45$ için $[0, h] \times [0, h^2]$ dikdörtgenleri ve bunların uzak köşelerinden geçen, merkezi $0$ olan çeyrek çemberler (kesikli). Böyle bir dikdörtgeni içeren bir $B(0, r)$ diski için $r \ge h$ olur, bu yüzden dikdörtgen diskin en çok $\frac{h}{\pi}$ kadarlık kısmını doldurur. Bu oran $0$'a yakınsar ve dikdörtgenler iyi biçimde büzülmez.
 :::
 
 Ağırlıklı ortalamalar da yerel ortalamalardır. Bu, @def:lsp-mollifier içindeki yumuşatıcıları kapsar.
@@ -48,5 +48,5 @@ Bir $\varphi$ yumuşatıcısı ve $1 \le p < \infty$ için $f \in L^p(\mathbb{R}
 
 ::: check chk:ldiff-nicely
 1. $h \to 0$ iken $(x + h, x + 2h)$ aralıkları $x$'e iyi biçimde büzülür mü? Hangi $r$ ve $\kappa$ ile?
-2. $h \to 0$ iken $B(x, h^2)$ daireleri $\mathbb{R}^2$ içinde $x$'e iyi biçimde büzülür mü? $B(x + (h, 0), h)$ daireleri büzülür mü?
+2. $h \to 0$ iken $B(x, h^2)$ diskleri $\mathbb{R}^2$ içinde $x$'e iyi biçimde büzülür mü? $B(x + (h, 0), h)$ diskleri büzülür mü?
 :::

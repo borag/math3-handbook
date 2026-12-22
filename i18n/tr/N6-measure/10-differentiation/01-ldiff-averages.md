@@ -17,7 +17,7 @@ $$ A_r f(x) = \frac{1}{m(B(x, r))} \int_{B(x, r)} f \, dm . $$ {#eq:ldiff-averag
 $\mathbb{R}$ üzerinde bu, $h = r$ ile Bölüm 1'deki $A_h f$ pencere ortalamasıdır, çünkü pencerenin iki ucu sıfır ölçülü bir küme oluşturur. @fig:ldiff-averages onu bir dikdörtgenin yüksekliği olarak gösterir.
 
 ::: figure fig:ldiff-averages {fig=n6-ldiff-averages width=0.95}
-Solda: $f(x) = 1 + \frac12 \sin 3x + \frac{x}{4}$ sürekli fonksiyonu (mürekkep rengi) ve $x_0 = 1$, $r = 0.6$ için $(x_0 - r, x_0 + r)$ penceresi üzerindeki, $f$'nin altındaki bölgeyle aynı alana sahip dikdörtgen. Yüksekliği $A_r f(x_0) \approx 1.288$'dir. Sağda: $r$'ye karşı $A_r f(x_0)$ (vurgu rengi). Bu değer $f(x_0) \approx 1.321$'e yaklaşır ve $f(x_0) \pm \omega(r)$ kesikli eğrileri arasında kalır. Burada $\omega(r)$, pencere üzerinde $|f(y) - f(x_0)|$ değerinin en büyüğüdür.
+Solda: $f(x) = 1 + \frac12 \sin 3x + \frac{x}{4}$ sürekli fonksiyonu (mürekkep rengi) ve $x_0 = 1$, $r = 0.6$ için $(x_0 - r, x_0 + r)$ penceresi üzerindeki, $f$'nin altındaki bölgeyle aynı alana sahip dikdörtgen. Yüksekliği $A_r f(x_0) \approx 1.288$'dir. Sağda: $r$'ye karşı $A_r f(x_0)$ (vurgu rengi). Bu değer $f(x_0) \approx 1.321$'e yakınsar ve $f(x_0) \pm \omega(r)$ kesikli eğrileri arasında kalır. Burada $\omega(r)$, pencere üzerinde $|f(y) - f(x_0)|$ değerinin en büyüğüdür.
 :::
 
 ::: proposition prop:ldiff-continuous-averages (Sürekli fonksiyonların ortalamaları)

@@ -50,10 +50,10 @@ for _, p := range pts {
 return len(seen)
 ```
 
-$P$ noktalı bir küme için $N_\delta \le P$ olur, bu yüzden düzeyler, çekicinin her kutusu hâlâ çok sayıda nokta içerirken durmalıdır. Go testleri $2 \times 10^5$ ile $10^6$ arasında nokta kullanır. Cantor kümesi için $0.6309$ ($\delta = 3^{-k}$, $k = 2, \dots, 7$) ve Sierpiński üçgeni için $1.6091$ ($\delta = 2^{-k}$, $k = 3, \dots, 8$) eğimlerini bulurlar. Koch eğrisi için eğim $1.2956$, @exr:haus-carpet alıştırmasındaki Sierpiński halısı için $1.8928$'dir. Her biri benzerlik boyutuna $0.05$'ten daha yakındır. @fig:haus-box-loglog bu tür uydurmaları gösteriyor.
+$P$ noktalı bir küme için $N_\delta \le P$ olur, bu yüzden düzeyler, çekicinin her kutusu hâlâ çok sayıda nokta içerirken durmalıdır. Go testleri $2 \times 10^5$ ile $10^6$ arasında nokta kullanır. Cantor kümesi için $0.6309$ ($\delta = 3^{-k}$, $k = 2, \dots, 7$) ve Sierpiński üçgeni için $1.6091$ ($\delta = 2^{-k}$, $k = 3, \dots, 8$) eğimlerini bulurlar. Koch eğrisi için eğim $1.2956$, @exr:haus-carpet alıştırmasındaki Sierpiński halısı için $1.8928$'dir. Her biri benzerlik boyutuna $0.05$'ten daha yakındır. @fig:haus-box-loglog böyle uydurulmuş doğruları gösteriyor.
 
 ::: figure fig:haus-box-loglog {fig=n6-haus-box-loglog width=0.8}
-Kaos oyunundan $2 \times 10^5$ nokta için $\log(1/\delta)$ karşısında $\log N_\delta$. Cantor kümesi ve Koch eğrisi için $\delta = 3^{-k}$, Sierpiński üçgeni için $\delta = 2^{-k}$ alınmıştır. Bu çalıştırma Go testlerinden başka bir rastgele sayı üreteci kullanır. Uydurmalar ilk düzeyleri dışarıda bırakır: Cantor kümesi ve Koch eğrisi için $k \ge 2$, Sierpiński üçgeni için $k \ge 3$ kullanılır. Uydurulan eğimler $0.63$, $1.29$ ve $1.60$; boyutlar ise $0.6309$, $1.2619$ ve $1.5850$.
+Kaos oyunundan $2 \times 10^5$ nokta için $\log(1/\delta)$ karşısında $\log N_\delta$. Cantor kümesi ve Koch eğrisi için $\delta = 3^{-k}$, Sierpiński üçgeni için $\delta = 2^{-k}$ alınmıştır. Bu çalıştırma Go testlerinden başka bir rastgele sayı üreteci kullanır. Doğrular uydurulurken ilk düzeyler dışarıda bırakılır: Cantor kümesi ve Koch eğrisi için $k \ge 2$, Sierpiński üçgeni için $k \ge 3$ kullanılır. Uydurulan eğimler $0.63$, $1.29$ ve $1.60$; boyutlar ise $0.6309$, $1.2619$ ve $1.5850$.
 :::
 
 @fig:haus-dimensions bölümdeki boyutları bir araya getiriyor.

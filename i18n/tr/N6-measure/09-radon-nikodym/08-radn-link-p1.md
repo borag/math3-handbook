@@ -24,7 +24,7 @@ $U$, $[0, 1]$ üzerinde düzgün olsun ve $X = U^2$ alalım. $0 \le t \le 1$ iç
 $U$, $[0, 1]$ üzerinde düzgün olmak üzere $X = U^2$ rastgele değişkeninin dağılımı. Solda: $F_X(t) = \sqrt t$ dağılım fonksiyonu. Sağda: $\frac{1}{2 \sqrt t}$ yoğunluğu ve uzunluğu $2^{-4}$ olan dyadik aralıklardaki $\mu_X(I) / m(I)$ oranları, basamaklar olarak. İlk basamağın yüksekliği $4$'tür ve yoğunluk $0$ yakınında sınırsızdır.
 :::
 
-Bir dağılımın yoğunluğu olmak zorunda değildir. Ayrık bir dağılım sayılabilir bir küme üzerinde taşınır ve Cantor ölçüsü, nokta kütlesi ve yoğunluğu olmayan bir dağılımdır. @prop:radn-line-decomposition gereğince her dağılım; mutlak sürekli, tekil sürekli ve atomik bir kısmın toplamıdır.
+Bir dağılımın yoğunluğu olmak zorunda değildir. Kesikli bir dağılım sayılabilir bir küme üzerinde taşınır ve Cantor ölçüsü, nokta kütlesi ve yoğunluğu olmayan bir dağılımdır. @prop:radn-line-decomposition gereğince her dağılım; mutlak sürekli, tekil sürekli ve atomik bir kısmın toplamıdır.
 
 ### Bir rastgele değişkene göre koşullu beklenen değer
 

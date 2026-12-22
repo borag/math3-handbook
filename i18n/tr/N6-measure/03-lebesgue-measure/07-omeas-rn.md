@@ -26,14 +26,14 @@ $$ |Q| = \sum_{\text{hücre } P \subseteq Q} |P| \le \sum_{j=1}^{N} \ \sum_{\tex
 Yani $m^*(Q) = |Q|$. Herhangi bir $B$ kutusu, hacimleri $|B|$'ye yakın iki kapalı kutunun arasında kalır, bu da $m^*(B) = |B|$ verir.
 :::
 
-@lem:omeas-half-line ispatı $\{x : x_i > a\}$ yarı uzayları için işler, çünkü $x_i = a$ hiperdüzlemi her kutuyu, hacimleri toplamı değişmeyen iki kutuya böler. Her açık küme, köşeleri rasyonel olan açık kutuların sayılabilir birleşimidir, bu yüzden her Borel kümesi ölçülebilirdir ve her kutu için $m(B) = |B|$ olur. @thm:omeas-regularity ispatı da geçer.
+@lem:omeas-half-line ispatı $\{x : x_i > a\}$ yarı uzayları için işler, çünkü $x_i = a$ hiperdüzlemi her kutuyu, hacimlerinin toplamı onun hacmine eşit olan iki kutuya böler. Her açık küme, köşeleri rasyonel olan açık kutuların sayılabilir birleşimidir, bu yüzden her Borel kümesi ölçülebilirdir ve her kutu için $m(B) = |B|$ olur. @thm:omeas-regularity ispatı da aynı biçimde yürür.
 
 ## Kareleri saymak
 
-Düzlemi kenarı $2^{-k}$ olan karelere bölün. $E$'nin içinde kalan kareler $m(E)$ için bir alt sınır, $E$ ile kesişen kareler bir üst sınır verir. @fig:omeas-dyadic-disc bunu birim daire için yapar.
+Düzlemi kenarı $2^{-k}$ olan karelere bölün. $E$'nin içinde kalan kareler $m(E)$ için bir alt sınır, $E$ ile kesişen kareler bir üst sınır verir. @fig:omeas-dyadic-disc bunu birim disk için yapar.
 
 ::: figure fig:omeas-dyadic-disc {fig=n6-omeas-dyadic-disc width=0.95}
-Kenarı $\frac12$, $\frac14$ ve $\frac18$ olan kare ızgaraların üzerinde birim daire. Koyu kareler dairenin içindedir; açık renkli kareler daireyle kesişir ama onun içinde değildir. Koyu alan ve toplam alan, $\pi$ için alttan ve üstten sınır verir.
+Kenarı $\frac12$, $\frac14$ ve $\frac18$ olan kare ızgaraların üzerinde birim disk. Koyu kareler diskin içindedir; açık renkli kareler diskle kesişir ama onun içinde değildir. Koyu alan ve toplam alan, $\pi$ için alttan ve üstten sınır verir.
 :::
 
 ::: algorithm alg:omeas-dyadic (İç ve dış dyadik sayımlar)
@@ -62,7 +62,7 @@ for i := 0; i < nx; i++ {
 }
 ```
 
-Kareler yalnızca ölçüsü $0$ olan kenarlar boyunca çakışır, bu yüzden $a h^2 \le m(E) \le A h^2$ olur. Birim daire için program şu sınırları verir.
+Kareler yalnızca ölçüsü $0$ olan kenarlar boyunca çakışır, bu yüzden $a h^2 \le m(E) \le A h^2$ olur. Birim disk için program şu sınırları verir.
 
 | $k$ | iç alan | dış alan | fark |
 |---|---|---|---|
@@ -74,7 +74,7 @@ $k$ bir arttığında fark yarıya iner: alanı $4^{-k}$ olan yaklaşık $8 \cdo
 
 ## Jordan içeriği
 
-N2, sınırının içeriği sıfır olan bir Jordan ölçülebilir $D$ kümesini (@def:jordan-measurable) ve $v(D) = \int 1_D$ hacmini vermişti. $1_D$'nin bir ızgara üzerindeki alt ve üst Riemann toplamları, @alg:omeas-dyadic algoritmasının iç ve dış alanlarıdır.
+N2, Jordan ölçülebilir, yani sınırının içeriği sıfır olan bir $D$ kümesine (@def:jordan-measurable) $v(D) = \int 1_D$ hacmini vermişti. $1_D$'nin bir ızgara üzerindeki alt ve üst Riemann toplamları, @alg:omeas-dyadic algoritmasının iç ve dış alanlarıdır.
 
 ::: proposition prop:omeas-jordan
 Her Jordan ölçülebilir $D \subseteq \mathbb{R}^n$ kümesi Lebesgue ölçülebilirdir ve $m(D) = v(D)$.
@@ -112,7 +112,7 @@ Bölüm 11, bir $T$ doğrusal dönüşümü için $m(T(E)) = |\det T| \, m(E)$ g
 İspat yine küpleri sayar. $k$ düzeyindeki dyadik küpler, $j_i$ tam sayılar olmak üzere $\prod_i (j_i 2^{-k}, (j_i + 1) 2^{-k}]$ kutularıdır. Bunlar birbirinin ötelemeleridir ve $2^{nk}$ tanesi $(0, 1]^n$ kümesini oluşturur.
 
 ::: theorem thm:omeas-translation-unique (Lebesgue ölçüsünün tekliği)
-$\mu$, $\mathbb{R}^n$'nin Borel kümeleri üzerinde bir ölçü olsun. Her Borel kümesi $E$ ve her $x \in \mathbb{R}^n$ için $\mu(E + x) = \mu(E)$ olsun ve $c = \mu((0, 1]^n) < \infty$ olsun. O zaman Borel kümeleri üzerinde $\mu = c \, m$ olur. Özel olarak Lebesgue ölçüsü, $(0, 1]^n$ kümesine $1$ ölçüsünü veren tek öteleme altında değişmez Borel ölçüsüdür.
+$\mu$, $\mathbb{R}^n$'nin Borel kümeleri üzerinde bir ölçü olsun. Her Borel kümesi $E$ ve her $x \in \mathbb{R}^n$ için $\mu(E + x) = \mu(E)$ olsun ve $c = \mu((0, 1]^n) < \infty$ olsun. O zaman Borel kümeleri üzerinde $\mu = c \, m$ olur. Özel olarak Lebesgue ölçüsü, $(0, 1]^n$ kümesine $1$ ölçüsünü veren, öteleme altında değişmez tek Borel ölçüsüdür.
 :::
 
 ::: proof
@@ -129,6 +129,6 @@ $c < \infty$ koşulu önemlidir. Her boş olmayan Borel kümesine $\infty$ ölç
 
 ::: check chk:omeas-rn
 1. Köşeleri $(0, 0)$, $(1, 0)$, $(0, 1)$ olan üçgenin $m_2$ ölçüsünü @prop:omeas-jordan ile bulun ve köşegen kenarın neden $0$ ölçülü olduğunu söyleyin.
-2. @fig:omeas-dyadic-disc içinde $k = 1$ için $16$ karenin hepsi daireyle neden kesişir?
+2. @fig:omeas-dyadic-disc içinde $k = 1$ için $16$ karenin hepsi diskle neden kesişir?
 3. $E \subseteq \mathbb{R}^3$ ölçülebilir ve $m(E) = 5$ olsun. $m(-2E + (1, 1, 1))$ değerini bulun.
 :::

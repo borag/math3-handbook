@@ -70,7 +70,7 @@ $\mu_F((0, \frac52]) = F(\frac52) - F(0) = 2$. $(n - \frac1k, n]$ aralıkları $
 
 1. Yalnızca $\emptyset$ ve $X$. Başka her $A$ için $E = X$ ile test edin: $1 + 1 > 1$.
 2. Yalnızca $\emptyset$ ve $X$. $A$ tek noktalıysa, örneğin $A = \{1\}$, $E = \{1, 2\}$ ile test edin: $\mu^*(\{1\}) + \mu^*(\{2\}) = 2 > 1$. İki noktalı bir kümenin tümleyeni tek noktalıdır ve test $A$ ile tümleyeninde simetriktir.
-3. Sekiz alt kümenin hepsi. $E \cap A$ ve $E \setminus A$ kümelerinden en çok biri $1$'i içerir ve $1 \in E$ ise bunlardan tek biri içerir.
+3. Sekiz alt kümenin hepsi. $E \cap A$ ve $E \setminus A$ kümelerinden en çok biri $1$'i içerir ve biri ancak ve ancak $1 \in E$ ise içerir.
 :::
 
 ::: solution exr:omeas-stieltjes-points
@@ -96,7 +96,7 @@ $\mu_F((0, \frac52]) = F(\frac52) - F(0) = 2$. $(n - \frac1k, n]$ aralıkları $
 ::: solution exr:omeas-dyadic-counts
 1. $k$. düzeyin kareleri yalnızca kenarlarda kesişir ve kenarların alanı $0$'dır, bu yüzden $A_k(K)$ onların birleşiminin ölçüsüdür. Bu birleşim $K$'yı içerir ve $\delta = \sqrt2 \cdot 2^{-k}$ olmak üzere $K_\delta = \{ x : d(x, K) \le \delta \}$ içinde kalır. $K_\delta$ kümeleri kompakttır ve $K$ kapalı olduğundan $K$'ya azalarak yakınsar. Yukarıdan süreklilik gereğince $m(K) \le A_k(K) \le m(K_\delta) \to m(K)$. İç sayıma gerek yoktur.
 2. Program, $k = 9$ için $3.149094 - 3.133484 \approx 0.0156$ ve $k = 10$ için $3.145397 - 3.137589 \approx 0.0078$ farkını verir. Yani $k = 10$.
-3. $k = 4, 6, 8, 10$ için dış alanlar $0.8750$, $0.7188$, $0.6172$, $0.5605$'tir ve hatalar $0.375$, $0.219$, $0.117$, $0.061$'dir. $k$, $2$ arttığında hata yaklaşık yarıya iner, yani $2^{-k/2}$ gibi azalır. Daire için fark, $k$ $1$ arttığında yarıya iner. $S$'nin $j$. adımındaki boşlukların uzunluğu $4^{-j}$'dir, bu yüzden kenarı $2^{-k}$ olan bir kare bunlara yalnızca $j \le k/2$ için sığar.
+3. $k = 4, 6, 8, 10$ için dış alanlar $0.8750$, $0.7188$, $0.6172$, $0.5605$'tir ve hatalar $0.375$, $0.219$, $0.117$, $0.061$'dir. $k$, $2$ arttığında hata yaklaşık yarıya iner, yani $2^{-k/2}$ gibi azalır. Disk için fark, $k$ $1$ arttığında yarıya iner. $S$'nin $j$. adımındaki boşlukların uzunluğu $4^{-j}$'dir, bu yüzden kenarı $2^{-k}$ olan bir kare bunlara yalnızca $j \le k/2$ için sığar.
 :::
 
 ::: solution exr:omeas-lean

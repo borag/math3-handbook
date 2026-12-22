@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yuvarların birleşiminin ölçüsünü sınırlamak için ayrık yuvarlar isteriz, çünkü onların ölçüleri toplanır. Birbiriyle çakışan yuvarlardan oluşan bir aileden ayrık yuvarlar seçer ve bedelini bir sabitle öderiz. Aşağıdaki **Vitali örtü lemması** (Vitali covering lemma) bunu yapar. Bir $B = B(x, r)$ yuvarı için $3B = B(x, 3r)$ yazarız. Böylece @prop:omeas-dilation gereğince $m(3B) = 3^n m(B)$ olur.
+Yuvarların birleşiminin ölçüsünü sınırlamak için ayrık yuvarlar isteriz, çünkü onların ölçüleri toplanır. Birbiriyle kesişen yuvarlardan oluşan bir aileden ayrık yuvarlar seçer ve bedelini bir sabitle öderiz. Aşağıdaki **Vitali örtü lemması** (Vitali covering lemma) bunu yapar. Bir $B = B(x, r)$ yuvarı için $3B = B(x, 3r)$ yazarız. Böylece @prop:omeas-dilation gereğince $m(3B) = 3^n m(B)$ olur.
 
 ::: theorem thm:ldiff-vitali-lemma (Vitali örtü lemması)
 1. $B_1, \dots, B_k$, $\mathbb{R}^n$ içinde açık yuvarlar olsun. Bunların bazıları, $B_{i_1}, \dots, B_{i_j}$, ayrıktır ve şunu sağlar:
@@ -39,7 +39,7 @@ for _, i := range order {
 ```
 
 ::: figure fig:ldiff-vitali {fig=n6-ldiff-vitali width=0.8}
-Düzlemde on iki daire (gri). Açgözlü seçim, vurgu renginde gösterilen ve birbirinden ayrık olan dört daireyi tutar. Yarıçapı üç katına çıkarılmış daireler (kesikli) on iki dairenin hepsini örter.
+Düzlemde on iki disk (gri). Açgözlü seçim, vurgu renginde gösterilen ve birbirinden ayrık olan dört diski tutar. Yarıçapı üç katına çıkarılmış diskler (kesikli) on iki diskin hepsini örter.
 :::
 
 ::: proof

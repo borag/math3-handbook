@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$f \ge 0$ bir yoğunluk olsun. Bu yoğunluk $A \mapsto \int_A f \, d\mu$ ile bir ölçü verir (@prop:mct-density-measure). $f$ işaret değiştirirse ne olur? $[0, 3]$ üzerinde $f(x) = \pi \cos \pi x + \frac12$ alın. Bu fonksiyon @fig:radn-opening içinde çizilmiştir. $\nu(A) = \int_A f \, dx$ küme fonksiyonu hâlâ sayılabilir toplamsaldır ama negatif olabilir. Dağılım fonksiyonu $F(x) = \sin \pi x + \frac{x}{2}$ kimi yerde artar, kimi yerde azalır. Bu bölümde böyle işaretli ölçüleri inceleriz. Sonra ters soruyu sorarız: hangi ölçülerin yoğunluğu vardır?
+$f \ge 0$ bir yoğunluk olsun. Bu yoğunluk $A \mapsto \int_A f \, d\mu$ ile bir ölçü verir (@prop:mct-density-measure). $f$ işaret değiştirirse ne olur? $[0, 3]$ üzerinde $f(x) = \pi \cos \pi x + \frac12$ alın. Bu fonksiyon @fig:radn-opening içinde çizilmiştir. $\nu(A) = \int_A f \, dx$ küme fonksiyonu hâlâ sayılabilir toplamsaldır ama negatif olabilir. Dağılım fonksiyonu $F(x) = \sin \pi x + \frac{x}{2}$ kimi yerde artar, kimi yerde azalır. Bu bölümde böyle işaretli ölçüleri inceleriz. Sonra karşıt soruyu sorarız: hangi ölçülerin yoğunluğu vardır?
 
 ::: figure fig:radn-opening {fig=n6-radn-opening width=0.95}
 Solda: $[0, 3]$ üzerinde $f(x) = \pi \cos \pi x + \frac12$ yoğunluğu. $f$ ile eksen arasındaki bölge, $f > 0$ olduğu yerde renkli, $f < 0$ olduğu yerde gri boyanmıştır. Sağda: $F(x) = \nu([0, x]) = \sin \pi x + \frac{x}{2}$. $f > 0$ olduğu yerde artar, $f < 0$ olduğu yerde azalır. Sağdaki kesikli çizgiler $f$'nin sıfırlarını, $x_0 \approx 0.551$, $2 - x_0$ ve $2 + x_0$ noktalarını gösterir.

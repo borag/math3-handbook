@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fub-counterexamples
-1. $m$. satır $b_{mm} = 1$ ve $b_{m, m+1} = -1$ değerlerini içerir, toplamı $0$ olur. 1. sütun yalnızca $b_{11} = 1$ değerini, $n \ge 2$ için $n$. sütun $b_{n-1, n} = -1$ ve $b_{nn} = 1$ değerlerini içerir. Yani satırlara göre toplam $0$, sütunlara göre toplam $1$ olur. Bu dizi $a_{mn}$ dizisinin devriğidir ve sonuçlar yer değiştirir.
+1. $m$. satır $b_{mm} = 1$ ve $b_{m, m+1} = -1$ değerlerini içerir, toplamı $0$ olur. 1. sütun yalnızca $b_{11} = 1$ değerini, $n \ge 2$ için $n$. sütun $b_{n-1, n} = -1$ ve $b_{nn} = 1$ değerlerini içerir. Yani satırlara göre toplam $0$, sütunlara göre toplam $1$ olur. Bu dizilim $a_{mn}$ diziliminin devriğidir ve sonuçlar yer değiştirir.
 2. Bölüm kuralı gereğince $\frac{\partial}{\partial y} \frac{y}{x^2 + y^2} = \frac{(x^2 + y^2) - 2 y^2}{(x^2 + y^2)^2} = \frac{x^2 - y^2}{(x^2 + y^2)^2}$ olur.
 3. Hiçbiri. Her biri bir sıra için makul bir cevaptır ve ikisi birbirinden farklıdır. @thm:fub-product-measure teoremindeki çarpım ölçüsü için iki ölçünün de σ-sonlu olması gerekir ve $[0, 1]$ üzerindeki sayma ölçüsü σ-sonlu değildir.
 :::
@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: solution exr:fub-disc
 $|x| \le 1$ için $E_x = \big[-\sqrt{1 - x^2}, \sqrt{1 - x^2}\big]$ olur ve $|x| > 1$ için $E_x = \emptyset$ olur. Aynı biçimde $|y| \le 1$ için $E^y = \big[-\sqrt{1 - y^2}, \sqrt{1 - y^2}\big]$ olur. Böylece şu bulunur:
 $$ m_2(E) = \int_{-1}^{1} 2 \sqrt{1 - x^2} \, dx = \pi , $$
-çünkü $\int_{-1}^1 \sqrt{1 - x^2} \, dx$, yarım dairenin alanı olan $\frac{\pi}{2}$'dir. $x = \sin \theta$ ile bu, $\int_{-\pi/2}^{\pi/2} \cos^2 \theta \, d\theta = \frac{\pi}{2}$ olur.
+çünkü $\int_{-1}^1 \sqrt{1 - x^2} \, dx$, yarım diskin alanı olan $\frac{\pi}{2}$'dir. $x = \sin \theta$ ile bu, $\int_{-\pi/2}^{\pi/2} \cos^2 \theta \, d\theta = \frac{\pi}{2}$ olur.
 :::
 
 ::: solution exr:fub-xy-triangle
@@ -72,7 +72,7 @@ $$ \int_0^1 x \Big( \int_0^x y \, dy \Big) dx = \int_0^1 \frac{x^3}{2} \, dx = \
 ::: solution exr:fub-dirac-product
 Bir dikdörtgen için $(\delta_a \otimes \delta_b)(A \times B) = \delta_a(A) \delta_b(B)$ olur. Bu, $a \in A$ ve $b \in B$ iken $1$, aksi hâlde $0$ olur. Bu da $\delta_{(a, b)}(A \times B)$ değeridir. İki sonlu ölçü, $X \times Y$ kümesini içeren ve $\mathcal{A} \otimes \mathcal{B}$ σ-cebirini üreten dikdörtgenler π-sistemi üzerinde eşittir. Bu yüzden @thm:salg-uniqueness gereğince eşittirler.
 
-İkinci kısım için, $\mu = \delta_a$ ile Tonelli teoremi, $g(x) = \int f(x, y) \, d\nu(y)$ olmak üzere $\int f \, d(\delta_a \otimes \nu) = \int_X g \, d\delta_a$ verir. Ölçülebilir $g \ge 0$ için $\int g \, d\delta_a = g(a)$ olur. Bu, basit $g$ için açıktır ve @thm:mct-monotone gereğince her $g \ge 0$ için de geçerlidir. Böylece integral $g(a) = \int f(a, y) \, d\nu(y)$ olur.
+İkinci iddia için, $\mu = \delta_a$ ile Tonelli teoremi, $g(x) = \int f(x, y) \, d\nu(y)$ olmak üzere $\int f \, d(\delta_a \otimes \nu) = \int_X g \, d\delta_a$ verir. Ölçülebilir $g \ge 0$ için $\int g \, d\delta_a = g(a)$ olur. Bu, basit $g$ için açıktır ve @thm:mct-monotone gereğince her $g \ge 0$ için de geçerlidir. Böylece integral $g(a) = \int f(a, y) \, d\nu(y)$ olur.
 :::
 
 ::: solution exr:fub-rectangle-algebra
@@ -98,7 +98,7 @@ $$ \int_0^1 \frac{x^b - x^a}{\ln x} \, dx = \int_a^b \Big( \int_0^1 x^y \, dx \B
 :::
 
 ::: solution exr:fub-sinc
-$x > 0$ için $\int_0^\infty e^{-xy} \, dy = \frac1x$ olur. $e^{-xy} \sin x$ fonksiyonu süreklidir ve Tonelli teoremi gereği
+$x > 0$ için $\int_0^\infty e^{-xy} \, dy = \frac1x$ olur. $e^{-xy} \sin x$ fonksiyonu süreklidir ve Tonelli teoremi gereğince
 $$ \int_0^R \int_0^\infty e^{-xy} |\sin x| \, dy \, dx = \int_0^R \frac{|\sin x|}{x} \, dx \le R . $$
 Yani fonksiyon $(0, R) \times (0, \infty)$ üzerinde integrallenebilirdir ve Fubini teoremi öbür sıraya izin verir. $-e^{-yx} \frac{y \sin x + \cos x}{1 + y^2}$ ifadesinin $x$'e göre türevi $e^{-yx} \sin x$ olduğundan,
 $$ \int_0^R e^{-xy} \sin x \, dx = \frac{1 - e^{-Ry} (y \sin R + \cos R)}{1 + y^2} . $$

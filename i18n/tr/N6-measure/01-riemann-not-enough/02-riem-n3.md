@@ -47,7 +47,7 @@ for q := 2; q <= qmax; q++ {
 return rs
 ```
 
-Paketin testi, $Q = 8$ için tekrarsız $23$ rasyonel sayı çıktığını kontrol eder. Ayrıca `Cover` ile hesaplanan ispattaki örtünün toplam uzunluğunun $\varepsilon / 2$ değerinin altında kaldığını ve her $r_n$ sayısının kendi aralığının içine düştüğünü kontrol eder.
+Paketin testi, $Q = 8$ için tekrarsız $23$ rasyonel sayı çıktığını kontrol eder. Ayrıca ispattaki örtünün `Cover` ile hesaplanan hâlinin toplam uzunluğunun $\varepsilon / 2$ değerinin altında kaldığını ve her $r_n$ sayısının kendi aralığının içine düştüğünü kontrol eder.
 
 $a < b$ olan bir $[a, b]$ aralığı sıfır ölçülü değildir (@thm:leb-interval-not-null). Sayılamaz [[cantor-set|Cantor kümesi]] ise sıfır ölçülüdür (@ex:leb-cantor-null). Yani sıfır ölçülü olmak, saymayla değil büyüklükle ilgilidir.
 

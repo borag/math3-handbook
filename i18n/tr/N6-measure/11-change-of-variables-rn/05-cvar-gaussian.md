@@ -37,7 +37,7 @@ $n = 1, \dots, 20$ için birim yuvarın $\omega_n$ hacmi (alt satır) ve birim k
 1. girdi: $n \ge 0$
 2. $\omega_0 = 1$ ve $\omega_1 = 2$ ile başlayın ve $k = 2, \dots, n$ için $\omega_k = 2\pi \omega_{k-2} / k$ özyinelemesini uygulayın
 3. $\omega_n$ değerini ve $n \omega_n$ alanını döndürün
-4. kontrol için $[-1, 1]^n$ içinden düzgün dağılımlı $N$ nokta alın, $|x| < 1$ olan $c$ noktayı sayın ve $2^n c / N$ değerini $\omega_n$ ile karşılaştırın
+4. kontrol için $[-1, 1]^n$ içinden düzgün dağılımlı $N$ nokta alın, $|x| < 1$ olan noktaları sayın, sayıları $c$ olsun ve $2^n c / N$ değerini $\omega_n$ ile karşılaştırın
 :::
 
 ```go file=examples/N6/jacobian/jacobian.go region=ball

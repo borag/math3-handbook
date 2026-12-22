@@ -13,7 +13,7 @@ $G$, aynı zamanda yerel kompakt bir Hausdorff uzayı olan bir topolojik grup ol
 :::
 
 ::: theorem thm:rmk-haar (Haar ölçüsünün varlığı ve tekliği)
-Yerel kompakt bir Hausdorff uzayı olan her topolojik grubun bir sol Haar ölçüsü vardır. İki sol Haar ölçüsü, bir $c > 0$ sabit çarpanı kadar farklıdır.
+Yerel kompakt bir Hausdorff uzayı olan her topolojik grubun bir sol Haar ölçüsü vardır. Herhangi iki sol Haar ölçüsünden biri, diğerinin bir $c > 0$ sabitiyle çarpımıdır.
 :::
 
 Bu teoremi ispatlamıyoruz. Alfred Haar ölçüyü 1933'te sayılabilir tabanlı gruplar için kurdu [@haar1933], André Weil ise teoremi bu tür bütün gruplar için ispatladı [@weil1940]. Temel fikir saymaktır. Kompakt bir $K$ ve boş olmayan açık bir $V$ için $(K : V)$, $K$'yi örten $gV$ kümelerinin en küçük sayısı olsun. İçi boş olmayan kompakt bir $K_0$ seçin. $V$ küçüldükçe, $V$ kümeleri uygun seçildiğinde, $(K : V)/(K_0 : V)$ oranları sol değişmez bir içeriğe yakınsar. Bu, kompakt $K$ kümelerinin bir fonksiyonudur, ayrık kümelerde toplamsaldır ve $K_0$'da $1$ değerini alır. Haar ölçüsü bu içerikten kurulur. @exr:rmk-haar1933 alıştırması bunu $\mathbb{R}$ üzerinde hesaplar.

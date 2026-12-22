@@ -51,7 +51,7 @@ $$ \sum_{n > N} \frac{1}{n^n} \le \sum_{n > N} \frac{1}{(N + 1)^n} = \frac{1}{N 
 4. $S$'yi, $\sum_n n^{-n} - S$ için $T$ sınırını ve orta nokta toplamı $Q$'yu döndürün
 :::
 
-$N = 1, \dots, 6$ için kısmi toplamlar $1$, $1.25$, $1.287037$, $1.290943$, $1.291263$ ve $1.291285$'tir. $N = 12$ için $T$ sınırı $10^{-14}$'ün altındadır. Orta nokta toplamları daha yavaştır: $M = 10, 100, 1000$ için hataları yaklaşık $2.0 \cdot 10^{-3}$, $2.9 \cdot 10^{-5}$ ve $3.8 \cdot 10^{-7}$'dir. $x^{-x}$ fonksiyonunun türevi $0$'da logaritmik bir tekilliği vardır, bu yüzden $M$ her 10 kat arttığında hata 100 kat değil, yaklaşık 70 kat azalır. `limits` Go paketi bu adımları çalıştırır ve testleri iki tarafı da $1.2912859970626636$ ile karşılaştırır.
+$N = 1, \dots, 6$ için kısmi toplamlar $1$, $1.25$, $1.287037$, $1.290943$, $1.291263$ ve $1.291285$'tir. $N = 12$ için $T$ sınırı $10^{-14}$'ün altındadır. Orta nokta toplamları daha yavaştır: $M = 10, 100, 1000$ için hataları yaklaşık $2.0 \cdot 10^{-3}$, $2.9 \cdot 10^{-5}$ ve $3.8 \cdot 10^{-7}$'dir. $x^{-x}$ fonksiyonunun türevinin $0$'da logaritmik bir tekilliği vardır, bu yüzden $M$ her 10 katına çıktığında hata 100'de birine değil, yaklaşık 70'te birine iner. `limits` Go paketi bu adımları çalıştırır ve testleri iki tarafı da $1.2912859970626636$ ile karşılaştırır.
 
 ## Borel ve Cantelli'nin birinci lemması
 

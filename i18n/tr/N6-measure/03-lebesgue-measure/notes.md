@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Camille Jordan, 1892'de düzlemdeki sınırlı bir kümeyi, sonlu sayıda kareden oluşan iç ve dış toplamlarla ölçtü [@jordan1892]. Bu, N2'nin içeriğidir ve @prop:omeas-jordan, Lebesgue ölçüsünün bununla uyuştuğunu gösterir. Sonlu örtüler rasyonel sayıları ölçemez. Henry Smith de içinde hiç aralık bulunmayan öyle kapalı kümeler bulmuştu ki küçük sonlu örtüler bunları kaçırır [@smith1875]. Georg Cantor'un 1883 tarihli kümesi [@cantor1883], ölçüsü $0$ olan ama sayılabilir olmayan bir kümenin standart örneği oldu.
+Camille Jordan, 1892'de düzlemdeki sınırlı bir kümeyi, sonlu sayıda kareden oluşan iç ve dış toplamlarla ölçtü [@jordan1892]. Bu, N2'nin içeriğidir ve @prop:omeas-jordan, Lebesgue ölçüsünün bununla uyuştuğunu gösterir. Sonlu örtüler rasyonel sayıları ölçemez. Henry Smith de, içinde hiç aralık bulunmadığı hâlde toplam uzunluğu küçük sonlu örtülerle örtülemeyen kapalı kümeler bulmuştu [@smith1875]. Georg Cantor'un 1883 tarihli kümesi [@cantor1883], ölçüsü $0$ olan ama sayılabilir olmayan bir kümenin standart örneği oldu.
 
 Émile Borel, 1898 tarihli derslerinde sayılabilir örtülere geçti [@borel1898]. Aralıklardan sayılabilir birleşimler ve tümleyenler yoluyla elde edilen kümelere, yani Borel kümelerine bir ölçü verdi ve bu ölçünün sayılabilir toplamsal olmasını istedi. Böyle bir ölçünün var olduğunu ispatlamadı. Bunu Henri Lebesgue, 1902 tarihli tezinde yaptı [@lebesgue1902]. @def:omeas-lebesgue-outer ile verilen dış ölçüyü ve bir iç ölçüyü tanımladı. İkisi uyuştuğunda sınırlı bir kümeye ölçülebilir dedi. Bu, @eq:omeas-lebesgue-original ile verilen koşuldur. Giuseppe Vitali, 1905'te bazı kümelerin bunu sağlamadığını gösterdi [@vitali1905].
 

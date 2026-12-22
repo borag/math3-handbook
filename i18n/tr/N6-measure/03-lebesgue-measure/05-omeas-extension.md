@@ -74,7 +74,7 @@ Böyle bir $\nu$, sonlu toplamsallık ve sınırsız aralıklar için aşağıda
 ## Teklik bozulduğunda
 
 ::: example ex:omeas-not-unique
-$X = \mathbb{Q}$ olsun, $\mathcal{A}$, $(a, b] \cap \mathbb{Q}$ kümelerinin sonlu ayrık birleşimlerinden oluşsun ve $\mathcal{A}$'nın boş olmayan her $A$ kümesi için $\mu_0(A) = \infty$ olsun. Bu, $\sigma$-sonlu olmayan bir ön ölçüdür. $\{q\} = \bigcap_n (q - \frac1n, q] \cap \mathbb{Q}$ olduğundan $\sigma(\mathcal{A})$, $\mathbb{Q}$'nun bütün alt kümelerini içerir. $\mathcal{A}$'nın boş olmayan her kümesi sonsuz olduğundan sayma ölçüsü ve sayma ölçüsünün iki katı $\mu_0$'ı genişletir. Demek ki 3. madde $\sigma$-sonluluğu ister.
+$X = \mathbb{Q}$ olsun, $\mathcal{A}$, $(a, b] \cap \mathbb{Q}$ kümelerinin sonlu ayrık birleşimlerinden oluşsun ve $\mathcal{A}$'nın boş olmayan her $A$ kümesi için $\mu_0(A) = \infty$ olsun. Bu, $\sigma$-sonlu olmayan bir ön ölçüdür. $\{q\} = \bigcap_n (q - \frac1n, q] \cap \mathbb{Q}$ olduğundan $\sigma(\mathcal{A})$, $\mathbb{Q}$'nun bütün alt kümelerini içerir. $\mathcal{A}$'nın boş olmayan her kümesi sonsuz olduğundan hem sayma ölçüsü hem de sayma ölçüsünün iki katı $\mu_0$'ı genişletir. Demek ki 3. madde $\sigma$-sonluluğu ister.
 :::
 
 $\mu$ ölçüsü $\mathcal{M}_{\mu^*}$'nın tamamında tanımlıdır ve bu aile $\sigma(\mathcal{A})$'dan büyük olabilir: uzunluk için bu aile $\mathcal{L}$'dir. $\sigma$-sonlu bir ön ölçü için fazladan gelen kümeler, @cor:omeas-borel-modulo-null içindeki gibi, $\sigma(\mathcal{A})$'nın kümelerinden sıfır ölçülü kümeler kadar farklıdır (@exr:omeas-completion).
@@ -82,5 +82,5 @@ $\mu$ ölçüsü $\mathcal{M}_{\mu^*}$'nın tamamında tanımlıdır ve bu aile 
 ::: check chk:omeas-extension
 1. $\mathbb{R}$'nin açık aralıklarının sonlu birleşimlerinden oluşan aile bir küme cebiri midir?
 2. İspatın 1. maddesinde, $B_k$ kümeleri olmadan neden $\mu_0(A) \le \sum_k \mu_0(A_k)$ yazamayız?
-3. $X = \{1, 2, 3\}$ üzerinde $\mathcal{A} = \{\varnothing, \{1\}, \{2, 3\}, X\}$, $\mu_0(\{1\}) = 1$ ve $\mu_0(\{2, 3\}) = 2$ olsun. $X$'in alt kümeleri üzerinde $\mu_0$'ı genişleten bütün ölçüleri ve @thm:omeas-extension içindeki $\mu$ ölçüsünü tanımlayın.
+3. $X = \{1, 2, 3\}$ üzerinde $\mathcal{A} = \{\varnothing, \{1\}, \{2, 3\}, X\}$, $\mu_0(\{1\}) = 1$ ve $\mu_0(\{2, 3\}) = 2$ olsun. $X$'in alt kümeleri üzerinde $\mu_0$'ı genişleten bütün ölçüleri ve @thm:omeas-extension içindeki $\mu$ ölçüsünü betimleyin.
 :::

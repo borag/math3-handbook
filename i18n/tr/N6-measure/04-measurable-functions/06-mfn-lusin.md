@@ -23,7 +23,7 @@ $[0, 1]$ üzerinde $f = \frac12 \mathbf{1}_{[1/3, 2/3)} + \mathbf{1}_{[2/3, 1]}$
 ## Teorem
 
 ::: theorem thm:mfn-lusin (Lusin)
-$f : \mathbb{R} \to \mathbb{R}$ Lebesgue ölçülebilir olsun ve $\varepsilon > 0$ verilsin. $m(\mathbb{R} \setminus F) < \varepsilon$ olacak biçimde kapalı bir $F \subseteq \mathbb{R}$ kümesi vardır ve $f$'nin $F$ üzerindeki kısıtlaması süreklidir. Ayrıca $F$ üzerinde $g = f$ olan sürekli bir $g : \mathbb{R} \to \mathbb{R}$ fonksiyonu da vardır.
+$f : \mathbb{R} \to \mathbb{R}$ Lebesgue ölçülebilir olsun ve $\varepsilon > 0$ verilsin. $m(\mathbb{R} \setminus F) < \varepsilon$ olan ve $f$'nin üzerindeki kısıtlaması sürekli olan kapalı bir $F \subseteq \mathbb{R}$ kümesi vardır. Ayrıca $F$ üzerinde $g = f$ olan sürekli bir $g : \mathbb{R} \to \mathbb{R}$ fonksiyonu da vardır.
 :::
 
 ::: proof
@@ -31,7 +31,7 @@ Adım 1: basit fonksiyonlar. $f = \sum_{i=1}^k a_i \mathbf{1}_{A_i}$ standart bi
 
 Adım 2: kısıtlama. $h = \arctan \circ f$ olsun. Bu, değerleri $(-\frac{\pi}{2}, \frac{\pi}{2})$ içinde olan ölçülebilir bir fonksiyondur. @thm:mfn-simple-approx teoremini, $\pi$ ile sınırlı olan $h + \frac{\pi}{2}$ fonksiyonuna uygulayın. Bu, $\mathbb{R}$ üzerinde $\psi_n \to h$ düzgün olacak biçimde basit $\psi_n$ fonksiyonları verir. Adım 1 gereğince, üzerinde $\psi_n$'nin sürekli olduğu ve $m(\mathbb{R} \setminus G_n) < \varepsilon 2^{-n}$ olan kapalı $G_n$ kümeleri vardır. $F = \bigcap_n G_n$ olsun. Bu, $m(\mathbb{R} \setminus F) < \sum_n \varepsilon 2^{-n} = \varepsilon$ olan kapalı bir kümedir. $F$ üzerinde her $\psi_n$ süreklidir ve $\psi_n \to h$ düzgündür. Sürekli fonksiyonların düzgün limiti süreklidir, dolayısıyla $h$ ve $f = \tan \circ h$ de $F$ üzerinde süreklidir.
 
-Adım 3: genişletme. Gerçek doğru bir metrik uzaydır, dolayısıyla normaldir ve $F$ kapalıdır. @thm:ury-tietze-unbounded gereğince sürekli $f|_F$ fonksiyonunun sürekli bir $g : \mathbb{R} \to \mathbb{R}$ genişlemesi vardır.
+Adım 3: genişletme. Gerçek sayı doğrusu bir metrik uzaydır, dolayısıyla normaldir ve $F$ kapalıdır. @thm:ury-tietze-unbounded gereğince sürekli $f|_F$ fonksiyonunun sürekli bir $g : \mathbb{R} \to \mathbb{R}$ genişlemesi vardır.
 :::
 
 $\mathbb{R}$ üzerinde 3. adım genel bir teorem gerektirmez. $F$'nin tümleyeni sayılabilir çoklukta ayrık açık aralığın birleşimidir ve sınırlı her aralığın uçlarındaki $f$ değerlerini, @fig:mfn-lusin içindeki gibi bir doğruyla birleştirebiliriz. Sınırsız bir aralıkta sabit bir fonksiyon kullanırız. Aynı ispat $\mathbb{R}^n$ üzerinde de işler, yeter ki oradaki Lebesgue ölçüsü @thm:omeas-regularity teoremindeki düzenliliğe sahip olsun.

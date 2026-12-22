@@ -9,7 +9,7 @@ reviewed_by: ""
 $\nu = f \cdot \mu$ için uzay, pozitif küme $\{f \ge 0\}$ ve negatif küme $\{f < 0\}$ olarak ikiye ayrılır. @fig:radn-hahn düzlemde böyle bir ayrılışı gösterir. Hahn teoremi, her işaretli ölçünün, elde bir yoğunluk olmadan da bu biçimde ayrıştığını söyler.
 
 ::: figure fig:radn-hahn {fig=n6-radn-hahn width=0.95}
-$[-1, 1]^2$ üzerinde $\nu = f \cdot m_2$ işaretli ölçüsü. Kutupsal koordinatlarda $f = R(\theta) - r$ ve $R(\theta) = 0.55 + 0.15 \cos 3\theta$ alınmıştır. Solda: $\nu(P) \approx 0.194$ olan pozitif küme $P = \{r \le R(\theta)\}$ ve $\nu(N) \approx -1.054$ olan negatif küme $N$. Sağda: $\nu(A) \approx -0.020$ olan bir $A$ dairesi. Dairenin $P$ içindeki kısmının değeri daha büyüktür: $\nu(A \cap P) \approx 0.023$.
+$[-1, 1]^2$ üzerinde $\nu = f \cdot m_2$ işaretli ölçüsü. Kutupsal koordinatlarda $f = R(\theta) - r$ ve $R(\theta) = 0.55 + 0.15 \cos 3\theta$ alınmıştır. Solda: $\nu(P) \approx 0.194$ olan pozitif küme $P = \{r \le R(\theta)\}$ ve $\nu(N) \approx -1.054$ olan negatif küme $N$. Sağda: $\nu(A) \approx -0.020$ olan bir $A$ diski. Diskin $P$ içindeki kısmının değeri daha büyüktür: $\nu(A \cap P) \approx 0.023$.
 :::
 
 ::: theorem thm:radn-hahn (Hahn ayrışımı)

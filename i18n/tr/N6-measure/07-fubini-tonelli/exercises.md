@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fub-disc {level=1}
-$E$, $\mathbb{R}^2$ içindeki kapalı birim daire olsun. $E_x$ ve $E^y$ kesitlerini bulun ve @eq:fub-cavalieri ile $m_2(E)$ değerini bulun.
+$E$, $\mathbb{R}^2$ içindeki kapalı birim disk olsun. $E_x$ ve $E^y$ kesitlerini bulun ve @eq:fub-cavalieri ile $m_2(E)$ değerini bulun.
 :::
 
 ::: exercise exr:fub-xy-triangle {level=1}

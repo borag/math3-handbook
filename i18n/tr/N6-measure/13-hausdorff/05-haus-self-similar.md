@@ -70,7 +70,7 @@ $\delta \le \varepsilon$ olsun ve $\{U_j\}$, $E$'nin kapalı kümelerden oluşan
 Cantor kümesi için ölçü, Bölüm 3'teki $\mu_c$ Cantor ölçüsüdür ve $\mu_c(C) = 1$ olur (@prop:omeas-cantor-measure). Cantor fonksiyonu, $C_k$'nin her aralığında $2^{-k}$ kadar artar, bu yüzden her aralığın kütlesi $2^{-k}$'dır. @fig:haus-mass, kısa bir aralığın hiçbir zaman bu kütlenin büyük bir kısmını taşımadığını gösteriyor.
 
 ::: figure fig:haus-mass {fig=n6-haus-mass width=0.95}
-Solda: $c$ Cantor fonksiyonu, $U = [0.6, 0.8]$ aralığı ve kütlesi $\mu_c(U) = c(0.8) - c(0.6) = \frac34 - \frac12 = \frac14$. Sağda: uzunluğu $h$ olan bir aralığın en büyük kütlesi $\mu_c([x, x + h])$, logaritmik eksenlerde. Noktalar $h^{\,s}$ doğrusunun altında kalır, $h = 3^{-k}$ değerlerindeki büyük noktalar ise doğrunun üzerindedir. @prop:haus-cantor ispatı daha zayıf olan $2 h^{\,s}$ sınırını (kesikli çizgi) kullanır.
+Solda: $c$ Cantor fonksiyonu, $U = [0.6, 0.8]$ aralığı ve kütlesi $\mu_c(U) = c(0.8) - c(0.6) = \frac34 - \frac12 = \frac14$. Sağda: uzunluğu $h$ olan bir aralığın en büyük kütlesi $\mu_c([x, x + h])$, logaritmik eksenlerde. Noktalar $h^{\,s}$ doğrusunun altında kalır, $h = 3^{-k}$ değerlerindeki büyük noktalar ise doğrunun kendisi üzerinde yer alır. @prop:haus-cantor ispatı daha zayıf olan $2 h^{\,s}$ sınırını (kesikli çizgi) kullanır.
 :::
 
 ::: proposition prop:haus-cantor

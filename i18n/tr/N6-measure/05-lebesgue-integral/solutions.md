@@ -97,7 +97,7 @@ $x > 0$ için $f(x) = 1/x$ ve $f(0) = 0$ olsun. @thm:lint-improper gereğince $\
 :::
 
 ::: solution exr:lint-simple-increasing-egorov
-Her basit $\psi \le f$ için $\lim \int \varphi_n \ge \int \psi$ olduğunu göstermeliyiz, çünkü diğer yön monotonluktan gelir. $\varphi_n$ ve $f$ gerçek değerlidir ve $\mu(X) < \infty$ olduğundan Egorov teoremi, $\mu(X \setminus E) < \varepsilon$ olan ve üzerinde $\varphi_n \to f$ düzgün yakınsadığı bir $E$ verir. Yeterince büyük $n$ için $E$ üzerinde $\varphi_n \ge f - \varepsilon \ge \psi - \varepsilon$ olur. Böylece her yerde $\varphi_n + \varepsilon \mathbf{1}_E \ge \psi \mathbf{1}_E$ ve $\psi \le \psi \mathbf{1}_E + M \mathbf{1}_{X \setminus E}$. @prop:lint-well-defined gereğince
+Her basit $\psi \le f$ için $\lim \int \varphi_n \ge \int \psi$ olduğunu göstermeliyiz, çünkü diğer yön monotonluktan gelir. $\varphi_n$ ve $f$ gerçek değerlidir ve $\mu(X) < \infty$ olduğundan Egorov teoremi, $\mu(X \setminus E) < \varepsilon$ olan ve üzerinde $\varphi_n$'nin $f$'ye düzgün yakınsadığı bir $E$ verir. Yeterince büyük $n$ için $E$ üzerinde $\varphi_n \ge f - \varepsilon \ge \psi - \varepsilon$ olur. Böylece her yerde $\varphi_n + \varepsilon \mathbf{1}_E \ge \psi \mathbf{1}_E$ ve $\psi \le \psi \mathbf{1}_E + M \mathbf{1}_{X \setminus E}$. @prop:lint-well-defined gereğince
 $$ \int \varphi_n \, d\mu \ge \int \psi \mathbf{1}_E \, d\mu - \varepsilon \mu(E) \ge \int \psi \, d\mu - M\varepsilon - \varepsilon \mu(X) . $$
 Önce $n \to \infty$, sonra $\varepsilon \to 0$ yapın ve $\psi$ üzerinden supremum alın.
 :::

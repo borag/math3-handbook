@@ -66,12 +66,12 @@ Atomlar $\{1, 2\} = A \setminus B$, $\{3\} = A \cap B$, $\{4\} = B \setminus A$ 
 1. Kompakt kümeler kapalıdır, bu yüzden Borel kümeleridir. Her $[a, b]$ kompakttır ve $(a, b) = \bigcup_n [a + \frac1n, b - \frac1n]$, bu yüzden açık aralıklar kompakt kümelerin ürettiği σ-cebir içindedir. @prop:salg-borel-generators önermesinin 1. maddesini uygulayın.
 2. Her $[a, b) = \bigcap_n (a - \frac1n, b)$ bir Borel kümesidir. Rasyonel $a < b$ için, $n$ büyükken $(a, b) = \bigcup_n [a + \frac1n, b)$, uçları rasyonel bu tür aralıkların sayılabilir birleşimidir. @prop:salg-borel-generators önermesini rasyonel uçlarla uygulayın.
 
-Açık daireler açıktır. $U \subseteq \mathbb{R}^2$ açık, $x \in U$ ve $B(x, r) \subseteq U$ olsun. Koordinatları rasyonel olan ve $|x - q| < \frac r3$ sağlayan bir $q$ noktası ile $\frac r3 < s < \frac{2r}3$ sağlayan rasyonel bir $s$ alın. O zaman $x \in B(q, s)$ olur ve $y \in B(q, s)$ için $|y - x| < s + \frac r3 < r$, bu yüzden $B(q, s) \subseteq U$. Demek ki $U$, $U$ içinde kalan, merkezi ve yarıçapı rasyonel olan sayılabilir çoklukta dairenin birleşimidir.
+Açık diskler açıktır. $U \subseteq \mathbb{R}^2$ açık, $x \in U$ ve $B(x, r) \subseteq U$ olsun. Koordinatları rasyonel olan ve $|x - q| < \frac r3$ sağlayan bir $q$ noktası ile $\frac r3 < s < \frac{2r}3$ sağlayan rasyonel bir $s$ alın. O zaman $x \in B(q, s)$ olur ve $y \in B(q, s)$ için $|y - x| < s + \frac r3 < r$, bu yüzden $B(q, s) \subseteq U$. Demek ki $U$, $U$ içinde kalan, merkezi ve yarıçapı rasyonel olan sayılabilir çoklukta diskin birleşimidir.
 :::
 
 ::: solution exr:salg-finite-or-uncountable
 1. $E \in \mathcal{A}$ kümesine, $E$ içinde $\mathcal{A}$'nın sonsuz sayıda üyesi varsa büyük deyin. $X$ büyüktür. $E$ büyük olsun ve $G \subseteq E$, $G \ne \emptyset$, $G \ne E$ olan bir $G \in \mathcal{A}$ alın. Bir $F \subseteq E$ üyesi $(F \cap G) \cup (F \cap (E \setminus G))$ kümesidir, bu yüzden $G$ ve $E \setminus G$ kümelerinin her birinin altında sonlu sayıda üye olsaydı $E$'nin altında da olurdu. Demek ki ikisinden biri büyüktür. Ona $E_1$ deyin, öbürüne de $A_1$ deyin; $A_1$ boş değildir. $X$ yerine $E_1$ ile tekrarlayarak $A_2 \subseteq E_1$ ve büyük bir $E_2 \subseteq E_1$ elde edin, böyle sürdürün. Her $A_{n+1}$ kümesi $E_n$ içindedir ve $E_n$, $A_1, \dots, A_n$ kümelerinden ayrıktır.
-2. Her $S \subseteq \mathbb{N}$ kümesi için $\bigcup_{n \in S} A_n$ birleşimi $\mathcal{A}$ içindedir ve $A_n$ kümeleri ayrık ve boş olmadığından farklı $S$ kümeleri farklı birleşimler verir. Demek ki $\mathcal{A}$'nın üye sayısı en az $\mathcal{P}(\mathbb{N})$ kadardır ve bu küme sayılamazdır (@cor:card-power-nat-uncountable).
+2. Her $S \subseteq \mathbb{N}$ kümesi için $\bigcup_{n \in S} A_n$ birleşimi $\mathcal{A}$ içindedir ve $A_n$ kümeleri ayrık olduğundan ve hiçbiri boş olmadığından farklı $S$ kümeleri farklı birleşimler verir. Demek ki $\mathcal{A}$'nın üye sayısı en az $\mathcal{P}(\mathbb{N})$ kadardır ve bu küme sayılamazdır (@cor:card-power-nat-uncountable).
 :::
 
 ::: solution exr:salg-finitely-additive
@@ -105,11 +105,11 @@ $10\,000$ denemelik bir çalıştırma şu ortalamaları verdi:
 | $5$ | $8.701$ | $8.705$ | $0.203$ |
 | $6$ | $9.328$ | $9.325$ | $0.481$ |
 
-Her noktaya $m$ cevaptan oluşan rastgele bir kelime düşer; $2^m$ kelimenin hepsi eşit olasılıklıdır. Atomlar, bir noktaya düşen kelimelerdir. Belirli bir kelimeyi $10$ noktanın hiçbiri $(1 - 2^{-m})^{10}$ olasılıkla almaz ve $2^m$ kelime üzerinden toplamak beklenen değeri verir. $10$ nokta $10$ farklı kelime alıyorsa σ-cebir bütün kuvvet kümesidir; $m = 6$ için bunun olasılığı $\frac{64 \cdot 63 \cdots 55}{64^{10}} \approx 0.477$'dir. $m \le 3$ için en çok $8$ kelime vardır, bu yüzden $10$ atom hiçbir zaman olmaz.
+Her noktaya $m$ cevaptan oluşan rastgele bir kelime düşer; $2^m$ kelimenin hepsi eşit olasılıklıdır. Atomlar, bir noktaya düşen kelimelerdir. Belirli bir kelimenin $10$ noktanın hiçbirine düşmeme olasılığı $(1 - 2^{-m})^{10}$'dur ve $2^m$ kelime üzerinden toplamak beklenen değeri verir. $10$ nokta $10$ farklı kelime alıyorsa σ-cebir bütün kuvvet kümesidir; $m = 6$ için bunun olasılığı $\frac{64 \cdot 63 \cdots 55}{64^{10}} \approx 0.477$'dir. $m \le 3$ için en çok $8$ kelime vardır, bu yüzden $10$ atom hiçbir zaman olmaz.
 :::
 
 ::: solution exr:salg-lean
-İlk madde `Measure.dirac_apply_of_mem` teoremidir ve ölçülebilirlik gerektirmez. İkincisi için `Measure.dirac_apply'`, $s$ ölçülebilirken $\delta_a(s)$ değerini $s$ kümesinin $a$ noktasındaki gösterge fonksiyonu olarak yazar. Üçüncüsü `tendsto_measure_iUnion_atTop` teoremidir; Mathlib bunu yalnızca ölçülebilir kümeler için değil, bütün kümeler için kanıtlar, çünkü dış ölçüyle çalışır. Kod Lean 4.36.0 ve Mathlib ile kontrol edildi.
+İlk madde `Measure.dirac_apply_of_mem` teoremidir ve ölçülebilirlik gerektirmez. İkincisi için `Measure.dirac_apply'`, $s$ ölçülebilirken $\delta_a(s)$ değerini $s$ kümesinin $a$ noktasındaki gösterge fonksiyonu olarak yazar. Üçüncüsü `tendsto_measure_iUnion_atTop` teoremidir; Mathlib bunu yalnızca ölçülebilir kümeler için değil, bütün kümeler için ispatlar, çünkü dış ölçüyle çalışır. Kod Lean 4.36.0 ve Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib
@@ -155,11 +155,11 @@ $E = A \cup N$, $N \subseteq Z$ ve $\mu(Z) = 0$ ise $B = A \cup Z$ alın; o zama
 ::: solution exr:salg-translation
 1. $(0, 1]$ aralığı, $(0, \frac1q] + \frac jq$, $j = 0, \dots, q - 1$ olmak üzere $q$ ötelemenin ayrık birleşimidir, bu yüzden $1 = q \, \mu((0, \frac1q])$. Rasyonel $a < b$ için $b - a = \frac pq$ yazın; o zaman $(a, b]$, $(0, \frac1q] + a + \frac jq$, $j = 0, \dots, p - 1$ olmak üzere $p$ ötelemenin ayrık birleşimidir.
 2. $a < b$ gerçek olsun ve $a_m \downarrow a$, $b_n \downarrow b$ olan rasyonel sayılar alın. Sabit bir $n$ için $(a_m, b_n]$ aralıkları $(a, b_n]$ aralığına doğru artar, bu yüzden $\mu((a, b_n]) = \lim_m (b_n - a_m) = b_n - a$. $(a, b_n]$ aralıkları $(a, b]$ aralığına doğru azalır ve ölçüleri sonludur, bu yüzden $\mu((a, b]) = \lim_n (b_n - a) = b - a$.
-3. Böyle iki ölçü, değerleri sonlu olan bütün $(a, b]$ aralıklarında aynıdır, bu yüzden @cor:salg-line gereğince eşittir.
+3. Böyle iki ölçü bütün $(a, b]$ aralıklarında aynı ve sonlu değerleri alır, bu yüzden @cor:salg-line gereğince eşittir.
 :::
 
 ::: solution exr:salg-borel-1898
-$\mathcal{B}_0$, $[0, 1]$ aralıklarını içeren ve iki işleme göre kapalı olan en küçük aile olsun. $[0, 1]$ kümesini içerir ve $[0, 1] \setminus E$ tümleyeni izin verilen türden bir farktır, bu yüzden $\mathcal{B}_0$, $[0, 1]$ üzerinde bir Dynkin sistemidir. Aralıklar $\emptyset$ ile birlikte $\mathcal{B}([0, 1])$ σ-cebirini üreten bir π-sistemi oluşturur, bu yüzden @thm:salg-pi-lambda gereğince $\mathcal{B}([0, 1]) \subseteq \mathcal{B}_0$. Tersine, $\mathcal{B}([0, 1])$ aralıkları içerir ve iki işleme göre kapalıdır, bu yüzden $\mathcal{B}_0 \subseteq \mathcal{B}([0, 1])$. Borel'in yine de kurallarının her kümeye tek bir değer verdiğini göstermesi gerekiyordu: bir küme birçok yolla elde edilebilir, değer yola bağlı olmamalı ve negatif olmamalıdır. Ders notları bunun tam bir ispatını vermez. @thm:salg-uniqueness gereğince böyle bir değer en çok bir tanedir ve Bölüm 3, Lebesgue'in ardından, bir tane olduğunu gösterir.
+$\mathcal{B}_0$, $[0, 1]$'in aralıklarını içeren ve iki işleme göre kapalı olan en küçük aile olsun. $[0, 1]$ kümesini içerir ve $[0, 1] \setminus E$ tümleyeni izin verilen türden bir farktır, bu yüzden $\mathcal{B}_0$, $[0, 1]$ üzerinde bir Dynkin sistemidir. Aralıklar $\emptyset$ ile birlikte $\mathcal{B}([0, 1])$ σ-cebirini üreten bir π-sistemi oluşturur, bu yüzden @thm:salg-pi-lambda gereğince $\mathcal{B}([0, 1]) \subseteq \mathcal{B}_0$. Tersine, $\mathcal{B}([0, 1])$ aralıkları içerir ve iki işleme göre kapalıdır, bu yüzden $\mathcal{B}_0 \subseteq \mathcal{B}([0, 1])$. Borel'in geriye, kurallarının her kümeye tek bir değer verdiğini göstermesi kalıyordu: bir küme birçok yolla elde edilebilir, değer yola bağlı olmamalı ve negatif olmamalıdır. Ders notları bunun tam bir ispatını vermez. @thm:salg-uniqueness gereğince böyle bir değer en çok bir tanedir ve Bölüm 3, Lebesgue'in ardından, bir tane olduğunu gösterir.
 :::
 
 ::: solution exr:salg-dynkin-1961

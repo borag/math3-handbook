@@ -133,7 +133,7 @@ Demek ki $F(t) \to I$. Ama $F(t) = \frac{\pi}{2} - \arctan t \to \frac{\pi}{2}$.
 :::
 
 ::: solution exr:mct-vitali-converse
-$\varepsilon > 0$ olsun. $n > N$ için $\int |f_n - f| < \varepsilon$ olacak biçimde $N$ seçin. Sonlu sayıdaki $f, f_1, \dots, f_N$ fonksiyonları integrallenebilirdir. @thm:lint-absolute-continuity gereğince, bu $N + 1$ fonksiyonun her biri $g$ için, $\mu(A) < \delta$ olduğunda $\int_A |g| < \varepsilon$ olacak biçimde bir $\delta > 0$ vardır. $\int |f_n| \le \int |f| + \int |f_n - f|$ olduğundan $\int |f_n|$ integralleri bir $C$ ile sınırlıdır. @prop:lint-markov gereğince $M > \frac{C}{\delta}$ için $\mu(\{|f_n| > M\}) \le \frac{C}{M} < \delta$ olur. O zaman $n \le N$ için $\int_{\{|f_n| > M\}} |f_n| < \varepsilon$ olur. $n > N$ için, $A = \{|f_n| > M\}$ ile şu olur:
+$\varepsilon > 0$ olsun. $n > N$ için $\int |f_n - f| < \varepsilon$ olacak biçimde $N$ seçin. Sonlu sayıdaki $f, f_1, \dots, f_N$ fonksiyonları integrallenebilirdir. @thm:lint-absolute-continuity gereğince öyle bir $\delta > 0$ vardır ki $\mu(A) < \delta$ olduğunda bu $N + 1$ fonksiyonun her biri, yani her $g$ için $\int_A |g| < \varepsilon$ olur. $\int |f_n| \le \int |f| + \int |f_n - f|$ olduğundan $\int |f_n|$ integralleri bir $C$ ile sınırlıdır. @prop:lint-markov gereğince $M > \frac{C}{\delta}$ için $\mu(\{|f_n| > M\}) \le \frac{C}{M} < \delta$ olur. O zaman $n \le N$ için $\int_{\{|f_n| > M\}} |f_n| < \varepsilon$ olur. $n > N$ için, $A = \{|f_n| > M\}$ ile şu olur:
 $$ \int_A |f_n| \le \int_A |f_n - f| + \int_A |f| < \varepsilon + \varepsilon . $$
 Böylece $M > \frac{C}{\delta}$ olan her $M$ için $\tau(M) \le 2\varepsilon$ olur.
 :::
@@ -153,5 +153,5 @@ $$ \int |f_n - f| = 2 \int (f - f_n)^+ + \int f_n - \int f \to 0 + 0 . $$
 ::: solution exr:mct-levi
 $G = \sum_k g_k$ olsun. @prop:mct-series gereğince $\int G = \sum_k \int g_k < \infty$ olur. Demek ki $G$ integrallenebilirdir ve @prop:lint-finite-ae gereğince hemen her yerde sonludur.
 
-İkinci kısım için $g_k = \frac1k \mathbf{1}_{[0, 1]}$ olsun. O zaman $\int g_k = \frac1k \to 0$, ama $\sum_k g_k$, $[0, 1]$'in her noktasında $\infty$'dur.
+İkinci soru için $g_k = \frac1k \mathbf{1}_{[0, 1]}$ olsun. O zaman $\int g_k = \frac1k \to 0$, ama $\sum_k g_k$, $[0, 1]$'in her noktasında $\infty$'dur.
 :::
