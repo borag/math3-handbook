@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:fol-structures
 1. $f^{\mathfrak{A}}(f^{\mathfrak{A}}(0)) = f^{\mathfrak{A}}(1) = 2$. $(1, 2)$ ve $(2, 2)$ ikilileri $R^{\mathfrak{A}}$ içindedir, bu yüzden $b = 1$ ve $b = 2$.
 2. Bir yapı, $\{0, 1, 2\}$ üzerinde bir bağıntıdır, dolayısıyla $2^9 = 512$ yapı vardır. Katı tam sıralamalar bunların $3! = 6$ tanesidir, üç elemanın her sıralanışı için bir tane.
-3. Hayır: bir yapının evreni boş değildir ve $c$ için bir eleman gerekir. Tek elemanlı $0$ evreninde seçenekler $c = 0$, $f(0) = 0$ ve $R = \varnothing$ ya da $R = \{(0, 0)\}$'dır: iki yapı.
+3. Hayır: bir yapının evreni boş değildir ve $c$ için bir eleman gerekir. Tek elemanı $0$ olan evrende seçenekler $c = 0$, $f(0) = 0$ ve $R = \varnothing$ ya da $R = \{(0, 0)\}$'dır: iki yapı.
 :::
 
 ::: answer chk:fol-satisfaction
@@ -105,7 +105,7 @@ Madde 2'deki formül bir örnektir: $x$, $R(x, c)$ içinde serbest, $\exists x \
 :::
 
 ::: solution exr:fol-coincidence-terms
-1. $t$ bir $x$ değişkeniyse $x \in \operatorname{var}(t)$ olur, bu yüzden $s_1(x) = s_2(x)$. $t$ bir sabit sembolüyse iki değer de $c^{\mathfrak{A}}$'dır. $t = f(t_1, \dots, t_n)$ ise $s_1$ ve $s_2$ her $\operatorname{var}(t_i) \subseteq \operatorname{var}(t)$ üzerinde uyuşur. Bu yüzden $t_i$ terimlerinin değerleri tümevarım hipotezine göre uyuşur ve @prop:fol-term-value önermesinin 3. maddesine göre $t$ terimlerinin değerleri de uyuşur.
+1. $t$ bir $x$ değişkeniyse $x \in \operatorname{var}(t)$ olur, bu yüzden $s_1(x) = s_2(x)$. $t$ bir sabit sembolüyse iki değer de $c^{\mathfrak{A}}$'dır. $t = f(t_1, \dots, t_n)$ ise $s_1$ ve $s_2$ her $\operatorname{var}(t_i) \subseteq \operatorname{var}(t)$ üzerinde uyuşur. Bu yüzden $t_i$ terimlerinin değerleri tümevarım hipotezine göre uyuşur ve @prop:fol-term-value önermesinin 3. maddesine göre $t$ teriminin iki değeri de uyuşur.
 2. $(\mathbb{N}, <)$ içinde $\varphi = x < y$ alın. $s_1(y) = s_2(y) = 3$, $s_1(x) = 0$ ve $s_2(x) = 5$ olsun, iki atama başka yerlerde eşit olsun.
 3. Tanım, her atama $\sigma$'yı sağlıyorsa $\sigma$'nın doğru olduğunu söyler. @thm:fol-coincidence teoremine göre ya bütün atamalar $\sigma$'yı sağlar ya da hiçbiri sağlamaz. Bu yüzden “yanlış”, “hiçbir atama $\sigma$'yı sağlamaz” demektir ve ancak ve ancak $\sigma$ doğru değilse $\mathfrak{A} \models \neg \sigma$ doğrudur.
 :::
@@ -137,13 +137,13 @@ Madde 2'deki formül bir örnektir: $x$, $R(x, c)$ içinde serbest, $\exists x \
 ::: solution exr:fol-count-models
 Program, $n = 1, 2, 3, 4$ için $1, 3, 19, 219$ kısmi sıralama ve $1, 2, 5, 15$ denklik bağıntısı verir. F1, Bölüm 6'ya göre bir küme üzerindeki denklik bağıntısı, kümenin sınıflarına bölüntüsüyle aynı şeydir (@def:partition). Yani ikinci liste, $n$ elemanlı bir kümenin bölüntülerini sayar. $n = 3$ için bunlar şunlardır: tek sınıf, bir elemanı ayırmanın üç yolu ve üç sınıf. $1 + 3 + 1 = 5$.
 
-$n = 4$ için program $2^{16} = 65\,536$ bağıntıyı test eder ve her biri için geçişkenlik aksiyomunda en çok $n^3 = 64$ duruma bakar. Bu bir saniyenin küçük bir kesrini alır. $n = 5$ için $2^{25}$ bağıntı vardır, yani $512$ kat fazla, ve her test yaklaşık iki kat pahalıdır. Yansıyanlık gibi bir aksiyomu erken sağlamayan bağıntıları atlamak aramayı kısaltır.
+$n = 4$ için program $2^{16} = 65\,536$ bağıntıyı test eder ve her biri için geçişkenlik aksiyomunda en çok $n^3 = 64$ duruma bakar. Bu, bir saniyeden kısa sürer. $n = 5$ için $2^{25}$ bağıntı vardır, yani $512$ katı kadar, ve her testin maliyeti yaklaşık iki katıdır. Yansıyanlık gibi bir aksiyomu sağlamadığı erken anlaşılan bağıntıları atlamak aramayı kısaltır.
 :::
 
 ::: solution exr:fol-simultaneous-substitution
 1. Terimler için $x_i[\bar t / \bar x] = t_i$ olur, $x_i$'lerden biri olmayan bir değişken ve bir sabit sembolü aynı kalır ve $f(u_1, \dots, u_k)[\bar t / \bar x] = f(u_1[\bar t / \bar x], \dots, u_k[\bar t / \bar x])$ olur. Formüller için atomik formülün terimlerinde yerine koyun, bağlaçlardan geçin ve $(Q y \, \psi)[\bar t / \bar x] = Q y \, \psi[\bar t' / \bar x']$ tanımlayın. Burada $\bar t' / \bar x'$, $x_i = y$ olduğunda $t_i / x_i$ ikilisi çıkarılmış listedir.
 2. $R(x, y)[y/x, x/y]$ ifadesi $x$'in yerine $y$'yi ve $y$'nin yerine $x$'i aynı anda koyar ve $R(y, x)$ verir. Teker teker yapılırsa $R(x, y)[y/x] = R(y, y)$ olur, sonra $R(y, y)[x/y] = R(x, x)$ olur.
-3. Her $i$ için $\varphi$ içinde $x_i$'nin hiçbir serbest bulunuşu, $t_i$'nin bir değişkeni üzerindeki niceleyicinin kapsamında değilse $\bar t$'ye $\varphi$ içinde $\bar x$ yerine konabilir deyin. İspat, @thm:fol-substitution teoreminin ispatıdır. Terimler için $(u[\bar t / \bar x])^{\mathfrak{A}}[s] = u^{\mathfrak{A}}[s']$ eşitliği $u$ üzerinde tümevarımla gelir. $Q y \, \psi$ niceleyici durumunda $x_i = y$ olan ya da $x_i \notin \operatorname{FV}(Q y \, \psi)$ olan ikilileri atın. @thm:fol-coincidence teoremine göre bu iki tarafı da değiştirmez. Kalan her ikili için $y \notin \operatorname{var}(t_i)$ olur, bu yüzden $t_i$ terimi $s(y \mid a)$ altında ve $s$ altında aynı değere sahiptir ve $y \neq x_i$ olduğundan $(s(y \mid a))' = s'(y \mid a)$. $\psi$ için $s(y \mid a)$ altındaki tümevarım hipotezi, her $a$ için iddiayı verir.
+3. Her $i$ için $\varphi$ içinde $x_i$'nin hiçbir serbest bulunuşu, $t_i$'nin bir değişkeni üzerindeki niceleyicinin kapsamında değilse $\bar t$'ye $\varphi$ içinde $\bar x$ için yerine konabilir deyin. İspat, @thm:fol-substitution teoreminin ispatıdır. Terimler için $(u[\bar t / \bar x])^{\mathfrak{A}}[s] = u^{\mathfrak{A}}[s']$ eşitliği $u$ üzerinde tümevarımla gelir. $Q y \, \psi$ niceleyici durumunda $x_i = y$ olan ya da $x_i \notin \operatorname{FV}(Q y \, \psi)$ olan ikilileri atın. @thm:fol-coincidence teoremine göre bu iki tarafı da değiştirmez. Kalan her ikili için $y \notin \operatorname{var}(t_i)$ olur, bu yüzden $t_i$ terimi $s(y \mid a)$ altında ve $s$ altında aynı değere sahiptir ve $y \neq x_i$ olduğundan $(s(y \mid a))' = s'(y \mid a)$. $\psi$ için $s(y \mid a)$ altındaki tümevarım hipotezi, her $a$ için iddiayı verir.
 :::
 
 ::: solution exr:fol-homomorphism-positive
@@ -153,7 +153,7 @@ $n = 4$ için program $2^{16} = 65\,536$ bağıntıyı test eder ve her biri iç
 :::
 
 ::: solution exr:fol-prenex-forms
-1. $(\forall x \, R(x) \wedge \exists y \, S(y)) \to \exists z \, (R(z) \wedge S(z))$ biçiminde yeniden adlandırın. Hipotez $\forall x \, \exists y \, (R(x) \wedge S(y))$ ile denktir. @lem:fol-prenex-rules lemmasının 3. maddesi onun niceleyicilerini değiştirerek dışarı taşır, 4. maddesi de $\exists z$'yi dışarı taşır: $\exists x \, \forall y \, \exists z \, ((R(x) \wedge S(y)) \to (R(z) \wedge S(z)))$.
+1. $(\forall x \, R(x) \wedge \exists y \, S(y)) \to \exists z \, (R(z) \wedge S(z))$ biçiminde yeniden adlandırın. Hipotez $\forall x \, \exists y \, (R(x) \wedge S(y))$ ile denktir. @lem:fol-prenex-rules lemmasının 3. maddesi onun niceleyicilerini öbür niceleyiciye çevirerek dışarı taşır, 4. maddesi de $\exists z$'yi dışarı taşır: $\exists x \, \forall y \, \exists z \, ((R(x) \wedge S(y)) \to (R(z) \wedge S(z)))$.
 2. $\neg \forall x \, \exists y \, (R(x) \to S(x, y))$, sonra $\exists x \, \forall y \, \neg (R(x) \to S(x, y))$.
 3. Cümleyi $(\exists x \, R(x) \to \exists y \, S(y)) \wedge (\exists y \, S(y) \to \exists x \, R(x))$ olarak yazın ve ikinci parçayı $\exists u \, S(u) \to \exists w \, R(w)$ olarak yeniden adlandırın. Parçalar $\forall x \, \exists y \, (R(x) \to S(y))$ ve $\forall u \, \exists w \, (S(u) \to R(w))$ olur ve tümel evetleme $\forall x \, \exists y \, \forall u \, \exists w \, ((R(x) \to S(y)) \wedge (S(u) \to R(w)))$ olur, dört niceleyiciyle. Özgün cümlenin iki niceleyicisi dört oldu, çünkü $\leftrightarrow$ her parçayı iki kez kullanır.
 4. Evren $\{0, 1\}$, $R = \{0\}$, $S = \{1\}$: $\forall x \, (R(x) \vee S(x))$ doğru, $\forall x \, R(x) \vee \forall x \, S(x)$ yanlıştır. @thm:fol-prenex teoreminin ispatı önce iki parçanın bağlı değişkenlerini birbirinden ayırarak yeniden adlandırır ve $\forall x \, R(x) \vee \forall y \, S(y)$ elde eder. Bu da $\forall x \, \forall y \, (R(x) \vee S(y))$ ile denktir.
@@ -174,7 +174,7 @@ $n = 4$ için program $2^{16} = 65\,536$ bağıntıyı test eder ve her biri iç
 
 ::: solution exr:fol-tarski-sequences
 1. Ters dönüşüm, bir $(a_0, a_1, \dots)$ dizisini $v_i \mapsto a_i$ atamasına götürür.
-2. Her $j \neq i$ için $b_j = a_j$ olan her $\bar b$ dizisi $\varphi$'yi sağlıyorsa $\bar a$ dizisi $\forall v_i \, \varphi$'yi sağlar. Böyle bir $\bar b$ varsa $\exists v_i \, \varphi$'yi sağlar. Madde 1'deki eşleme altında bu $\bar b$ dizileri $s(v_i \mid b)$ atamalarıdır, bu yüzden bu maddeler madde 6 ve 7'dir.
+2. Her $j \neq i$ için $b_j = a_j$ olan her $\bar b$ dizisi $\varphi$'yi sağlıyorsa $\bar a$ dizisi $\forall v_i \, \varphi$'yi sağlar. Böyle dizilerden en az biri $\varphi$'yi sağlıyorsa $\bar a$ dizisi $\exists v_i \, \varphi$'yi sağlar. Madde 1'deki eşleme altında bu $\bar b$ dizileri $s(v_i \mid b)$ atamalarıdır, bu yüzden bu maddeler madde 6 ve 7'dir.
 3. Bu, madde 1'deki eşleme ile taşınmış @thm:fol-coincidence teoremidir.
 4. $\forall x \, \varphi$ maddesi, her $a$ elemanı için, $x$'in anlamı $a$ iken $\varphi$'nin doğru olup olmadığını bilmeyi ister. $\varphi$ formülünde $x$ serbestse $\varphi$ bir cümle değildir ve kendi başına bir doğruluk değeri yoktur. Bu yüzden bir özyineleme bütün formüller için bir şey tanımlamalıdır ve bu şey sağlamadır. Doğruluk, cümleler için özel durumdur.
 :::

@@ -16,7 +16,7 @@ Sağlamlığı kullanarak her iddiayı gösterin. Karşı modeli verin.
 :::
 
 ::: exercise exr:psc-consistent-sets {level=1}
-Bu kümelerden hangileri tutarlıdır? Tutarlı bir küme için onu sağlayan bir atama, tutarsız bir küme için ise $\bot$'ın bir türetimini verin.
+Bu kümelerden hangileri tutarlıdır? Tutarlı bir küme için onu sağlayan bir atama, tutarsız bir küme için ise $\bot$'un bir türetimini verin.
 
 1. $\{p \vee q, \ \neg p, \ \neg q\}$
 2. $\{p \to q, \ \neg q, \ p \vee q\}$
@@ -59,8 +59,8 @@ Her küme için bunun bir ikili dizgiler ağacı olup olmadığına karar verin.
 
 1. Her $1$ sembolünün hemen ardından bir $0$ geldiği ya da son sembol olduğu dizgiler.
 2. $m \leq n$ olmak üzere $0^n 1^m$ dizgileri. Burada $0^n$, $n$ tane $0$ sembolünden oluşan dizgidir.
-3. En az $1$ sembolleri kadar $0$ sembolü olan dizgiler.
-4. $\sigma$'nın her başlangıç dilimi, $0$ sembollerinden en çok bir tane fazla $1$ sembolü içeren $\sigma$ dizgileri.
+3. $0$ sembollerinin sayısı, $1$ sembollerinin sayısından az olmayan dizgiler.
+4. Her başlangıç diliminde $1$ sembollerinin sayısı, $0$ sembollerinin sayısından en çok bir fazla olan $\sigma$ dizgileri.
 :::
 
 ::: exercise exr:psc-three-valued {level=2}
@@ -126,7 +126,7 @@ N. G. de Bruijn ve P. Erdős, bir sonsuz çizgenin her sonlu alt çizgesi $k$ re
 :::
 
 ::: exercise exr:psc-post {level=4 source=post1921}
-E. Post, önerme mantığının tam olduğu ikinci bir anlam verdi [@post1921]: çöküş olmadan ona yeni bir yasa olarak hiçbir formül eklenemez. $\varphi$ totoloji olmayan bir formül olsun. Doğal çıkarımın kurallarına, her $\varphi[\psi_1/p_1, \dots, \psi_n/p_n]$ örneğine varsayımsız bir yaprak olarak izin veren aksiyom şemasını ekleyin. Yeni sistemin $\bot$'ı türettiğini gösterin.
+E. Post, önerme mantığının tam olduğu ikinci bir anlam verdi [@post1921]: çöküş olmadan ona yeni bir yasa olarak hiçbir formül eklenemez. $\varphi$ totoloji olmayan bir formül olsun. Doğal çıkarımın kurallarına, her $\varphi[\psi_1/p_1, \dots, \psi_n/p_n]$ örneğine varsayımsız bir yaprak olarak izin veren aksiyom şemasını ekleyin. Yeni sistemin $\bot$'u türettiğini gösterin.
 
 1. $\overline{v}(\varphi) = 0$ olan bir $v$ ataması seçin. $v(p_i) = 1$ ise her $p_i$ değişkenini $\top = \neg \bot$ ile, $v(p_i) = 0$ ise $\bot$ ile değiştirin. $\varphi^\circ$ örneğinin her atama altında $0$ değerini aldığını gösterin.
 2. Eski sistemde $\vdash \neg \varphi^\circ$ olduğunu gösterin ve sonuca varın.

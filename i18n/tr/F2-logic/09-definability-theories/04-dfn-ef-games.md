@@ -28,9 +28,9 @@ $n + 1$ için, derecesi en çok $n + 1$ olan bir formül; atomik formüllerin ve
 
 ## Oyun
 
-$\mathfrak{A}$ ve $\mathfrak{B}$ iki $\mathcal{L}$-yapısı olsun ve $n \geq 0$ olsun. $n$ turluk oyunun iki oyuncusu vardır: *Bozan* ve *Kopyalayan*. Her turda Bozan yapılardan birini ve onun bir elemanını seçer, Kopyalayan da öbür yapının bir elemanıyla karşılık verir. $n$ turdan sonra $a_1, \dots, a_n \in A$ ve $b_1, \dots, b_n \in B$ elemanları vardır. Burada $a_i$ ve $b_i$ $i$. turda seçilmiştir. Bozan yapılar arasında bir fark göstermeye çalışır, Kopyalayan ise bu farkı gizlemeye çalışır.
+$\mathfrak{A}$ ve $\mathfrak{B}$ iki $\mathcal{L}$-yapısı olsun ve $n \geq 0$ olsun. $n$ turluk oyunun iki oyuncusu vardır: *Bozan* ve *Kopyalayan*. Her turda Bozan yapılardan birini ve onun bir elemanını seçer, Kopyalayan da öbür yapının bir elemanıyla karşılık verir. $n$ turdan sonra $a_1, \dots, a_n \in A$ ve $b_1, \dots, b_n \in B$ elemanları vardır. Burada $a_i$ ve $b_i$, $i$. turda seçilmiştir. Bozan yapılar arasında bir fark göstermeye çalışır, Kopyalayan ise bu farkı gizlemeye çalışır.
 
-$\{a_1, \dots, a_k\} \subseteq A$ sonlu kümesinden $B$'ye giden ve $p(a_i) = b_i$ olan bir $p$ dönüşümü, iki koşul sağlandığında *kısmi izomorfizma*dır. Birincisi, ancak ve ancak $b_i = b_j$ ise $a_i = a_j$ olur. İkincisi, argüman sayısı $r$ olan her $R$ bağıntı sembolü ve bütün indeksler için, ancak ve ancak $\mathfrak{B} \models R[b_{i_1}, \dots, b_{i_r}]$ ise $\mathfrak{A} \models R[a_{i_1}, \dots, a_{i_r}]$ olur. Başka bir deyişle, $a_1, \dots, a_k$ ve $b_1, \dots, b_k$ elemanları $x_1, \dots, x_k$ değişkenlerindeki aynı atomik formülleri sağlar.
+$\{a_1, \dots, a_k\} \subseteq A$ sonlu kümesinden $B$'ye giden ve $p(a_i) = b_i$ olan bir $p$ dönüşümü, iki koşul sağlandığında *kısmi izomorfizma*dır. Birincisi, ancak ve ancak $b_i = b_j$ ise $a_i = a_j$ olur. İkincisi, argüman sayısı $r$ olan her $R$ bağıntı sembolü ve bütün indisler için, ancak ve ancak $\mathfrak{B} \models R[b_{i_1}, \dots, b_{i_r}]$ ise $\mathfrak{A} \models R[a_{i_1}, \dots, a_{i_r}]$ olur. Başka bir deyişle, $a_1, \dots, a_k$ ve $b_1, \dots, b_k$ elemanları $x_1, \dots, x_k$ değişkenlerindeki aynı atomik formülleri sağlar.
 
 ::: definition def:dfn-ef-game (Ehrenfeucht-Fraïssé oyunu)
 $\mathfrak{A}$ ve $\mathfrak{B}$ üzerindeki $n$ turluk **Ehrenfeucht-Fraïssé oyunu**nda (Ehrenfeucht-Fraïssé game), sonunda $a_i \mapsto b_i$ bir kısmi izomorfizma ise Kopyalayan oyunu kazanır. $a \in A^k$ ve $b \in B^k$ için şu iki koşul sağlanıyorsa Kopyalayan $(a, b)$ konumundan $n$ *tur kalmışken kazanır*:
@@ -49,13 +49,13 @@ $\mathfrak{A}$ ve $\mathfrak{B}$, yalnızca bağıntı sembollerinden oluşan bi
 1. Kopyalayan $(a, b)$ konumundan $n$ tur kalmışken kazanıyorsa, derecesi en çok $n$ olan her $\varphi(x_1, \dots, x_k)$ formülü için ancak ve ancak $\mathfrak{B} \models \varphi[b]$ ise $\mathfrak{A} \models \varphi[a]$ olur.
 2. $\mathcal{L}$ sonluysa karşıtı da doğrudur.
 
-Özellikle $\mathfrak{A} \sim_n \mathfrak{B}$ ise $\mathfrak{A} \equiv_n \mathfrak{B}$ olur ve sonlu bir bağıntı dili için ikisi denktir.
+Özel olarak $\mathfrak{A} \sim_n \mathfrak{B}$ ise $\mathfrak{A} \equiv_n \mathfrak{B}$ olur ve sonlu bir bağıntı dili için ikisi denktir.
 :::
 
 ::: proof
 İki madde de $n$ üzerinde tümevarımla gider. $n = 0$ için derecesi $0$ olan formüller atomik formüllerin önerme bileşimleridir ve kısmi izomorfizma koşulu, $a$ ile $b$'nin aynı atomik formülleri sağladığını söyler.
 
-Madde 1, $n + 1$'e adım. Kopyalayan $(a, b)$ konumundan $n + 1$ tur kalmışken kazansın. $a$ ile $b$'nin üzerinde uzlaştığı $\varphi$ formülleri bağlaçlar altında kapalıdır. Bu yüzden 1. maddenin ele aldığı atomik formülleri ve derecesi en çok $n$ olan $\psi$ için $\exists y \, \psi$ ile $\forall y \, \psi$ formüllerini incelemek yeter. @prop:fol-renaming gereğince $y = x_{k + 1}$ alabiliriz. $\mathfrak{A} \models \exists x_{k + 1} \, \psi [a]$ olsun ve bir tanık $a'$ olsun. Bozan $a'$ elemanını oynasın ve $b'$ kazandıran karşılık olsun. Tümevarımla $\mathfrak{B} \models \psi[b b']$ olur, dolayısıyla $\mathfrak{B} \models \exists x_{k + 1} \, \psi [b]$. $\mathfrak{B}$'den $\mathfrak{A}$'ya yön, yapılar değiştirilerek aynı biçimde gösterilir ve $\forall x_{k + 1} \, \psi$ formülü $\neg \exists x_{k + 1} \, \neg \psi$ formülüne denktir.
+Madde 1, $n + 1$'e adım. Kopyalayan $(a, b)$ konumundan $n + 1$ tur kalmışken kazansın. $a$ ile $b$'nin üzerinde uzlaştığı $\varphi$ formülleri bağlaçlar altında kapalıdır. Bu yüzden 1. maddenin ele aldığı atomik formülleri ve derecesi en çok $n$ olan $\psi$ için $\exists y \, \psi$ ile $\forall y \, \psi$ formüllerini incelemek yeter. @prop:fol-renaming gereğince $y = x_{k + 1}$ alabiliriz. $\mathfrak{A} \models \exists x_{k + 1} \, \psi [a]$ olsun ve bir tanık $a'$ olsun. Bozan $a'$ elemanını oynasın ve $b'$ kazandıran karşılık olsun. Tümevarımla $\mathfrak{B} \models \psi[b b']$ olur, dolayısıyla $\mathfrak{B} \models \exists x_{k + 1} \, \psi [b]$. $\mathfrak{B}$'den $\mathfrak{A}$'ya yön, yapıların yerleri değiştirilerek aynı biçimde gösterilir ve $\forall x_{k + 1} \, \psi$ formülü $\neg \exists x_{k + 1} \, \neg \psi$ formülüne denktir.
 
 Madde 2, $n + 1$'e adım. $a$ ve $b$ derecesi en çok $n + 1$ olan aynı formülleri sağlasın. 1. madde, derece $0$ durumundan gelir. Bozan $a' \in A$ elemanını oynasın. @lem:dfn-finitely-many gereğince, $x_1, \dots, x_{k + 1}$ değişkenlerinde derecesi en çok $n$ olan her formülün kendilerinden birine denk olduğu sonlu sayıda $\varphi_1, \dots, \varphi_r$ formülü seçin. $\theta$, $\mathfrak{A} \models \varphi_i[a a']$ olan $\varphi_i$ formüllerinin ve $\mathfrak{A} \not\models \varphi_i[a a']$ olan $\neg \varphi_i$ formüllerinin tümel evetlemesi olsun. O zaman $\theta$'nın derecesi en çok $n$'dir ve $\mathfrak{A} \models \exists x_{k + 1} \, \theta [a]$ olur. Bu formülün derecesi en çok $n + 1$'dir, dolayısıyla $\mathfrak{B} \models \exists x_{k + 1} \, \theta [b]$ olur ve bir tanık $b'$ vardır. O zaman $a a'$ ve $b b'$ aynı $\varphi_i$ formüllerini sağlar, yani derecesi en çok $n$ olan aynı formülleri sağlar. Tümevarımla Kopyalayan $(a a', b b')$ konumundan $n$ tur kalmışken kazanır. Bozan'ın $\mathfrak{B}$ içindeki bir hamlesi de aynı biçimde ele alınır.
 :::
@@ -71,7 +71,7 @@ $n \geq 0$ olsun ve $m, k \geq 2^n - 1$ olsun. O zaman $L_m \equiv_n L_k$.
 :::
 
 ::: proof
-@thm:dfn-ef gereğince Kopyalayan'a $n$ tur için kazanan bir strateji vermek yeter. $L_m$'ye $0$ ve $m + 1$ olmak üzere iki ek nokta, $L_k$'ye de $0$ ve $k + 1$ noktalarını ekleyin ve bunları oyundan önce seçilmiş sayın: $0$ noktası $0$ ile, $m + 1$ noktası $k + 1$ ile eşleşsin. $d(u, v) = |u - v|$ olsun. Kopyalayan $i$. turdan sonra, $L_m$'nin seçilmiş her $u, v$ noktası ve onların $u', v'$ eşleri için şu özelliği korur:
+@thm:dfn-ef gereğince Kopyalayan'a $n$ tur için kazanan bir strateji vermek yeter. $L_m$'ye $0$ ve $m + 1$ olmak üzere iki ek nokta, $L_k$'ye de $0$ ve $k + 1$ noktalarını ekleyin ve bunları oyundan önce seçilmiş sayın: $0$ noktası $0$ ile, $m + 1$ noktası $k + 1$ ile eşleşsin. $d(u, v) = |u - v|$ olsun. Kopyalayan $i$. turdan sonra, $L_m$'nin seçilmiş herhangi iki $u, v$ noktası ve onların $u', v'$ eşleri için şu özelliği korur:
 $$
 u < v \iff u' < v' , \qquad \text{ve} \qquad d(u, v) = d(u', v') \ \text{ ya da ikisi de en az } 2^{n - i} .
 $$

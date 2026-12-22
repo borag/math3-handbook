@@ -52,7 +52,7 @@ ${\forall}\mathrm{E}$ ve ${\exists}\mathrm{I}$ adımları $y$ ve $x$ terimlerini
 Öbür yöndeki $\forall y \, \exists x \, \varphi \vdash \exists x \, \forall y \, \varphi$, $\varphi = R(x, y)$ için doğru değildir. Türetmeyi deneyin. Varsayımdan, $y$ ile ${\forall}\mathrm{E}$, $\exists x \, R(x, y)$ verir ve ${\exists}\mathrm{E}$, $R(x, y)$ varsayımını verir. $\forall y \, R(x, y)$'ye ulaşmak için $y$ üzerindeki ${\forall}\mathrm{I}$ adımı, $y$'nin serbest olmadığı bir varsayım isterdi ve $R(x, y)$ böyle değildir. $x$ tanığı $y$'ye bağlıdır. Başarısız bir arama hiçbir şey ispatlamaz, ama @fig:fnd-exchange içindeki resimde verilen yapı ispatlar: @sec:fnd-soundness kısmındaki sağlamlık teoremi gereğince hiçbir türetim yoktur.
 
 ::: figure fig:fnd-exchange {fig=f2-fnd-exchange width=0.8}
-$a$ ve $b$ adlı iki elemanlı bir yapı. Burada $R$ eşitliktir: her elemandan kendisine bir ok vardır, öbürüne yoktur. Her $y$ için $R(x, y)$ olan bir $x$ vardır, yani $x = y$. Bu yüzden $\forall y \, \exists x \, R(x, y)$ doğrudur. Hiçbir $x$, $y$'nin her iki değeri için $R(x, y)$ sağlamaz, bu yüzden $\exists x \, \forall y \, R(x, y)$ yanlıştır.
+$a$ ve $b$ adlı iki elemanlı bir yapı. Burada $R$ eşitliktir: her elemandan kendisine bir ok vardır, öbürüne yoktur. Her $y$ için $R(x, y)$ olan bir $x$ vardır, yani $x = y$. Bu yüzden $\forall y \, \exists x \, R(x, y)$ doğrudur. $R(x, y)$'yi $y$'nin iki değeri için birden sağlayan bir $x$ yoktur, bu yüzden $\exists x \, \forall y \, R(x, y)$ yanlıştır.
 :::
 
 ## İçici formülü
@@ -71,7 +71,7 @@ $D(x)$'i “$x$ içiyor” diye okuyun; evren bir barın içindeki insanlardır.
 :::
 
 ::: figure fig:fnd-drinker {fig=f2-fnd-drinker width=0.95}
-İçici türetiminin iki durumu. Solda: herkes içiyorsa herhangi bir $x$ alın. Sağda: herkes içmiyorsa içmeyen bir $y$ alın; o zaman $D(y)$ yanlıştır ve koşullu önerme doğrudur. (1) ile işaretli adım, @prop:fnd-quantifier-negation önermesinin 1. maddesidir. Aşağıdaki ${\vee}\mathrm{E}$ adımı, $\forall y \, D(y)$ için üçüncü hâlin olmazlığı ile iki ağacı birleştirir.
+İçici türetiminin iki durumu. Solda: herkes içiyorsa herhangi bir $x$ alın. Sağda: herkesin içtiği doğru değilse içmeyen bir $y$ alın; o zaman $D(y)$ yanlıştır ve koşullu önerme doğrudur. (1) ile işaretli adım, @prop:fnd-quantifier-negation önermesinin 1. maddesidir. Aşağıdaki ${\vee}\mathrm{E}$ adımı, $\forall y \, D(y)$ için üçüncü hâlin olmazlığı ile iki ağacı birleştirir.
 :::
 
 Türetim bir içici adı vermez. Tanık bir durumda $x$, öbür durumda $y$'dir ve hangi durumun söz konusu olduğunu söyleyemeyiz. Bu ispat RAA'yı iki kez kullanır: biri üçüncü hâlin olmazlığının içinde, biri de @prop:fnd-quantifier-negation önermesinin 1. maddesinin içinde. @exr:fnd-drinker-intuitionistic alıştırması hiçbir türetimin RAA olmadan yapamayacağını gösterir. Evren boş olmadığı için ilk durumda alınacak bir eleman vardır.

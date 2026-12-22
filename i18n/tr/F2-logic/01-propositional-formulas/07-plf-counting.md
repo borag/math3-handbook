@@ -23,7 +23,7 @@ $\{0, 1\}^n$ kümesinin $2^n$ elemanı vardır. Bu kümeden $\{0, 1\}$ kümesine
 ::: lean prop:plf-truth-function-count
 :::
 
-$n = 1$ için 4 doğruluk fonksiyonu vardır: 0 ve 1 sabitleri, özdeşlik ve değilleme. Bunlar $\bot$, $\neg \bot$, $p$ ve $\neg p$ formüllerine aittir. $n = 2$ için 16 fonksiyon vardır. Bunların arasında $\wedge$, $\vee$, $\to$ ve $\leftrightarrow$ fonksiyonları ile F1'in NAND olarak tanıdığı “ikisi birden değil” fonksiyonu bulunur. Bölüm 2, her doğruluk fonksiyonunun bir formülün fonksiyonu olduğunu ispatlar. Böylece sınıfların sayısı tam $2^{2^n}$ olur.
+$n = 1$ için 4 doğruluk fonksiyonu vardır: 0 ve 1 sabitleri, birim fonksiyon ve değilleme. Bunlar $\bot$, $\neg \bot$, $p$ ve $\neg p$ formüllerine aittir. $n = 2$ için 16 fonksiyon vardır. Bunların arasında $\wedge$, $\vee$, $\to$ ve $\leftrightarrow$ fonksiyonları ile F1'in NAND olarak tanıdığı “ikisi birden değil” fonksiyonu bulunur. Bölüm 2, her doğruluk fonksiyonunun bir formülün fonksiyonu olduğunu ispatlar. Böylece sınıfların sayısı tam $2^{2^n}$ olur.
 
 @fig:plf-truth-function-growth içindeki resim iki sayıyı logaritmik ölçekte karşılaştırıyor. Satır sayısı $2^n$ gibi büyür ve bu ölçekte düz bir doğrudur. Doğruluk fonksiyonlarının sayısı $2^{2^n}$ gibi büyür ve bu ölçekte kendisi üsteldir: $n = 5$ için dört milyardan fazla doğruluk fonksiyonu vardır ve her birinin tablosu yalnızca 32 satırdır.
 

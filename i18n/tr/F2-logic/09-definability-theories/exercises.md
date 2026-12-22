@@ -40,7 +40,7 @@ $\{0\}$ ve $\{1\}$ kümelerinin ve $\{ (a, b) : a \leq b \}$ bağıntısının $
 :::
 
 ::: exercise exr:dfn-infinite-sets {level=2}
-$\mathcal{L}$ boş dil olsun; böylece bir yapı boş olmayan bir küme olur ve formüller yalnızca $=$ kullanır. $T = \operatorname{Cn}(\{ \lambda_n : n \geq 1 \})$ olsun; burada $\lambda_n$, en az $n$ eleman bulunduğunu söyler. $T$'nin her sonsuz büyüklükte kategorik olduğunu ve $T$'nin tam olduğunu gösterin. Bu dilde $\operatorname{Th}(\mathbb{N})$ teorisini tanımlayın.
+$\mathcal{L}$ boş dil olsun; böylece bir yapı boş olmayan bir küme olur ve formüller yalnızca $=$ kullanır. $T = \operatorname{Cn}(\{ \lambda_n : n \geq 1 \})$ olsun; burada $\lambda_n$, en az $n$ eleman bulunduğunu söyler. $T$'nin her sonsuz büyüklükte kategorik olduğunu ve $T$'nin tam olduğunu gösterin. Bu dilde $\operatorname{Th}(\mathbb{N})$ teorisini betimleyin.
 :::
 
 ::: exercise exr:dfn-z-plus-z {level=2}
@@ -83,7 +83,7 @@ $p$ bir asal sayı olsun.
 
 1. $\mathrm{ACF}_2$ içinde doğru, $\mathbb{C}$ içinde yanlış olan bir cümle bulun. Demek ki @lem:dfn-lefschetz içinde “sonsuz sayıda asal” ifadesi “bir asal” ile değiştirilemez.
 2. $x \mapsto x^p$ dönüşümünün $K_p$'yi kendi içine götüren birebir bir dönüşüm olduğunu gösterin. İpucu: karakteristik $p$ iken $(a - b)^p = a^p - b^p$. @lem:dfn-ax-closure sonucundan, $K_p$'nin her elemanının bir $p$-inci kökü olduğunu çıkarın.
-3. $\mathbb{F}_p(t)$, $t$ değişkenli ve katsayıları $\mathbb{F}_p$ içinde olan rasyonel fonksiyonların cismi olsun. $x \mapsto x^p$ dönüşümünün $\mathbb{F}_p(t)$ üzerinde birebir olduğunu ve $t$'nin görüntüsünde olmadığını gösterin.
+3. $\mathbb{F}_p(t)$, $t$ değişkenli ve katsayıları $\mathbb{F}_p$ içinde olan rasyonel fonksiyonların cismi olsun. $x \mapsto x^p$ dönüşümünün $\mathbb{F}_p(t)$ üzerinde birebir olduğunu ve $t$'nin bu dönüşümün görüntüsünde olmadığını gösterin.
 :::
 
 ::: exercise exr:dfn-vaught {level=4 source=vaught1954}
@@ -93,7 +93,7 @@ $p$ bir asal sayı olsun.
 ::: exercise exr:dfn-ehrenfeucht {level=4 source=ehrenfeucht1961}
 [@ehrenfeucht1961] elemanter denkliği oyunlarla ispatlar. @thm:dfn-ef kullanarak iki sonucu bu yolla ispatlayın.
 
-1. Uç noktası olmayan herhangi iki yoğun doğrusal sıralama, @thm:dfn-cantor kullanılmadan elemanter denktir.
+1. Uç noktası olmayan herhangi iki yoğun doğrusal sıralama elemanter denktir; bunu @thm:dfn-cantor kullanmadan ispatlayın.
 2. $\mathbb{N} + \mathbb{Z}$, bir $(\mathbb{N}, <)$ kopyasını bir $(\mathbb{Z}, <)$ kopyasının izlediği sıralama olsun. $(\mathbb{N}, <) \equiv \mathbb{N} + \mathbb{Z}$ olduğunu gösterin. Bu, aritmetiğin standart olmayan bir modelinin ilk sonsuz bloğuna kadar olan sıra tipidir ve Bölüm 10 ona geri dönecektir.
 :::
 

@@ -28,7 +28,7 @@ $T' = T \cup \{\lambda_n : n \geq 1\}$ olsun; buradaki $\lambda_n$ cümleleri @p
 @fig:lsk-finite-models içindeki resim, ispatı @ex:lsk-infinite örneğindeki teori için gösterir. Bunun bir sonucu olarak “sonlu” özelliği birinci mertebeden mantıkta ne bir cümleyle ne de çok sayıda cümleyle söylenebilir.
 
 ::: proposition prop:lsk-finite-not-axiomatizable (Sonluluk birinci mertebeden değildir)
-$\mathcal{L}$ bir dil olsun. Modelleri tam olarak evreni sonlu olan $\mathcal{L}$-yapıları olan, $\mathcal{L}$ cümlelerinden oluşan bir $T$ kümesi yoktur. Modelleri tam olarak evreni sonsuz olan yapılar olan tek bir cümle de yoktur.
+$\mathcal{L}$ bir dil olsun. Modelleri tam olarak evreni sonlu olan $\mathcal{L}$-yapıları olan, $\mathcal{L}$ cümlelerinden oluşan bir $T$ kümesi yoktur. Modelleri tam olarak evreni sonsuz olan yapılar olan bir cümle de yoktur.
 :::
 
 ::: proof
@@ -61,7 +61,7 @@ Karakteristiği $0$ olan cisimler, $F \cup \{\neg \chi_n : n \geq 1\}$ kümesini
 
 Karşıtı doğru değildir.
 $$ \exists x \, \exists y \, (x \cdot x + y \cdot y + 1 = 0) $$
-cümlesi, karakteristiği bir $p$ asalı olan her cisimde doğrudur. Gerçekten de $\mathbb{F}_p$ böyle bir cismin içindedir ve tek $p$ için $\mathbb{F}_p$ içinde $(p + 1)/2$ tane $x^2$ karesi ile $(p + 1)/2$ tane $-1 - y^2$ değeri hep birbirinden farklı olamaz. $p = 2$ için $x = 1$ ve $y = 0$ alın. Ama cümle, $x^2 + y^2 + 1 > 0$ olan $\mathbb{Q}$ içinde yanlıştır. @exr:lsk-compute alıştırması bu türden daha fazla veri verir.
+cümlesi, karakteristiği bir $p$ asalı olan her cisimde doğrudur. Gerçekten de $\mathbb{F}_p$ böyle bir cismin içindedir ve $p$ tek sayı iken $\mathbb{F}_p$ içinde $(p + 1)/2$ tane $x^2$ karesi ile $(p + 1)/2$ tane $-1 - y^2$ değeri hep birbirinden farklı olamaz. $p = 2$ için $x = 1$ ve $y = 0$ alın. Ama cümle, $x^2 + y^2 + 1 > 0$ olan $\mathbb{Q}$ içinde yanlıştır. @exr:lsk-compute alıştırması bu türden daha fazla veri verir.
 
 ## Aritmetiğin standart olmayan bir modeli
 

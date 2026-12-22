@@ -38,7 +38,7 @@ $$ \dfrac{\dfrac{[\varphi \to (\psi \to \chi)]^1 \quad [\varphi]^3}{\psi \to \ch
 Sonra ${\to}\mathrm{I}^3$ kuralı $\varphi \to \chi$'yi, ${\to}\mathrm{I}^2$ kuralı $(\varphi \to \psi) \to (\varphi \to \chi)$'yi, ${\to}\mathrm{I}^1$ kuralı da formülün kendisini verir. $\varphi$ varsayımı aynı etiketli iki yaprak olarak iki kez kullanılır ve ${\to}\mathrm{I}^3$ kuralı ikisini de kapatır. @sec:pnd-checking kısmındaki @fig:pnd-checker bütün ağacı çizer.
 :::
 
-@ex:pnd-h1 ve @ex:pnd-h2 örneğindeki iki formül, @sec:pnd-hilbert kısmındaki Hilbert sisteminin ilk iki aksiyomudur. Doğal çıkarımda bunlar aksiyom değil, kısa türetimleri olan türetilebilir formüllerdir.
+@ex:pnd-h1 ve @ex:pnd-h2 örneklerindeki iki formül, @sec:pnd-hilbert kısmındaki Hilbert sisteminin ilk iki aksiyomudur. Doğal çıkarımda bunlar aksiyom değil, kısa türetimleri olan türetilebilir formüllerdir.
 
 ## Tümel evetleme ve koşullu önerme birlikte
 

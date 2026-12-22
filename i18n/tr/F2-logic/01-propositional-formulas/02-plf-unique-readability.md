@@ -69,7 +69,7 @@ Her $\varphi$ formülü, @lem:plf-forms lemmasındaki dört biçimden tek birind
 :::
 
 ::: proof
-$\varphi$'nin ilk sembolü biçimi belirler. $\neg \psi$ biçimindeki bir formül $\neg$ ile başlar. $(\psi \circ \chi)$ biçimindekiler sol parantezle başlar. Atomik bir formül ise bir değişken ya da $\bot$'dir. Bu yüzden hiçbir formülün iki biçimi yoktur.
+$\varphi$'nin ilk sembolü biçimi belirler. $\neg \psi$ biçimindeki bir formül $\neg$ ile başlar. $(\psi \circ \chi)$ biçimindekiler sol parantezle başlar. Atomik bir formül ise bir değişken ya da $\bot$'dur. Bu yüzden hiçbir formülün iki biçimi yoktur.
 
 $\varphi = \neg \psi$ ise $\psi$, $\varphi$'nin ilk sembolü atılmış hâlidir, dolayısıyla tektir.
 
@@ -155,8 +155,8 @@ Paket bir ağacı dizgi olarak da yazdırır ve testleri, büyük bir test küme
 
 Parantezler, tek türlü okunabilirliği sağlamanın bir yoludur. Jan Łukasiewicz başka bir yol buldu: bağlacı parçalarından önce yazın ve parantezleri bırakın. Bir formülün *Polonya biçimi* ağacından tanımlanır. Atomik bir formülün Polonya biçimi kendisidir. $\neg \psi$ formülünün Polonya biçimi $\neg$ ve onu izleyen $\psi$'nin Polonya biçimidir. $(\psi \circ \chi)$ formülünün Polonya biçimi ise $\circ$ ve onu izleyen $\psi$ ile $\chi$'nin Polonya biçimleridir. Bu biçim, ağacın etiketlerini önce kök, sonra sol alt ağaç, sonra sağ alt ağaç sırasıyla, yani önsıra ile listeler.
 
-::: example ex:plf-polish (Polonya biçim)
-$((p \to q) \to (\neg p \vee r))$ formülünün Polonya biçimi $\to \to p q \vee \neg p r$ olur. @fig:plf-polish içindeki resim, her düğümü önsıraya göre numaralanmış ağacı gösterir. Polonya biçim, etiketleri bu sırayla listeler. $p \wedge q \vee r$ ifadesinin iki okunuşunun Polonya biçimleri $\vee \wedge p q r$ ve $\wedge p \vee q r$ olur; bunlar iki farklı dizgidir.
+::: example ex:plf-polish (Polonya biçimi)
+$((p \to q) \to (\neg p \vee r))$ formülünün Polonya biçimi $\to \to p q \vee \neg p r$ olur. @fig:plf-polish içindeki resim, her düğümü önsıraya göre numaralanmış ağacı gösterir. Polonya biçimi, etiketleri bu sırayla listeler. $p \wedge q \vee r$ ifadesinin iki okunuşunun Polonya biçimleri $\vee \wedge p q r$ ve $\wedge p \vee q r$ olur; bunlar iki farklı dizgidir.
 :::
 
 ::: figure fig:plf-polish {fig=f2-plf-polish width=0.95}
@@ -168,5 +168,5 @@ Polonya gösterimi de tek türlü okunabilirdir (@exr:plf-polish). Polonya biçi
 ::: check chk:plf-unique-readability
 1. $(\neg (p \vee q) \leftrightarrow (\neg p \wedge \neg q))$ formülünün oluşum ağacını çizin ve ana bağlacını söyleyin.
 2. $(\neg (p \to q) \vee p)$ formülünün her başlangıç dilimi $\tau$ için $c(\tau)$ değerini hesaplayın.
-3. $((p \wedge q) \to \neg r)$ formülünü Polonya biçimde yazın ve $\leftrightarrow \neg p \vee q \neg r$ dizgisini olağan biçime geri okuyun.
+3. $((p \wedge q) \to \neg r)$ formülünü Polonya biçiminde yazın ve $\leftrightarrow \neg p \vee q \neg r$ dizgisini olağan biçime geri okuyun.
 :::

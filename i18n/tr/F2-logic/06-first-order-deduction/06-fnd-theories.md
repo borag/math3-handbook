@@ -15,7 +15,7 @@ $\mathcal{L}$ birinci mertebeden bir dil olsun. $\mathcal{L}$ içinde bir *teori
 ::: lean def:fnd-consistent-theory
 :::
 
-Bir teori sonsuz olabilir ama bir türetim sonlu sayıda aksiyom kullanır. Bu yüzden, @prop:pnd-finite-assumptions önermesindeki gibi, $T \vdash \varphi$ olması için ancak ve ancak sonlu bir $T_0 \subseteq T$ için $T_0 \vdash \varphi$ olmalıdır. @prop:psc-consistent-iff önermesindeki olgular teoriler için aynı ispatlarla doğrudur, çünkü bu ispatlar yalnızca Bölüm 3'ün kurallarını kullanır. Yani $T$ ancak ve ancak her formülü türetiyorsa tutarsızdır; $T \nvdash \sigma$ ancak ve ancak $T \cup \{\neg \sigma\}$ tutarlıysa doğrudur; $T$ ancak ve ancak her sonlu alt kümesi tutarlıysa tutarlıdır.
+Bir teori sonsuz olabilir ama bir türetim sonlu sayıda aksiyom kullanır. Bu yüzden, @prop:pnd-finite-assumptions önermesindeki gibi, $T \vdash \varphi$ ancak ve ancak sonlu bir $T_0 \subseteq T$ için $T_0 \vdash \varphi$ ise doğrudur. @prop:psc-consistent-iff önermesindeki olgular teoriler için aynı ispatlarla doğrudur, çünkü bu ispatlar yalnızca Bölüm 3'ün kurallarını kullanır. Yani $T$ ancak ve ancak her formülü türetiyorsa tutarsızdır; $T \nvdash \sigma$ ancak ve ancak $T \cup \{\neg \sigma\}$ tutarlıysa doğrudur; $T$ ancak ve ancak her sonlu alt kümesi tutarlıysa tutarlıdır.
 
 Aksiyomlar cümle olduğu için hiçbir aksiyom ${\forall}\mathrm{I}$ adımını engellemez. Bu, $x \cdot e = x$ gibi serbest değişkenli bir teoremin her $x$ hakkında bir önerme olarak okunmasını, yani olağan okumayı haklı çıkarır.
 

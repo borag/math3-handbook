@@ -14,7 +14,7 @@ Tek bir cümle, $\forall x \, \exists y \, (x < y)$, üç yapıda okunuyor. Doğ
 
 @fig:fol-opening bölümün ana fikrini gösteriyor. Bir formül, kendi başına anlamı olmayan bir semboller dizgisidir ve bir yapı sembollere anlam verir. Bütün yapılarda doğru olan bir cümle geçerlidir ve bir aksiyomlar kümesinden çıkan bir cümle, aksiyomların doğru olduğu her yapıda doğrudur.
 
-Bölümün üç parçası vardır. @sec:fol-terms ve @sec:fol-formulas kısımları sözdizimini belirler: diller, terimler ve formüller, bunların tek türlü okunabilirliği, değişkenlerin serbest ve bağlı bulunuşları. @sec:fol-structures ile @sec:fol-models arasındaki kısımlar anlambilimi verir: yapılar, Tarski'nin sağlama tanımı, modeller ve sonuç. @sec:fol-substitution ve @sec:fol-isomorphism kısımları, sonraki bölümlerin sürekli kullandığı üç aracı ispatlar: yerine koyma lemmasını, doğruluğun izomorfizma altında değişmezliğini ve prenex biçimi.
+Bölümün üç parçası vardır. @sec:fol-terms ve @sec:fol-formulas kısımları sözdizimini belirler: diller, terimler ve formüller, bunların tek türlü okunabilirliği, değişkenlerin serbest ve bağlı bulunuşları. @sec:fol-structures kısmından @sec:fol-models kısmına kadar olan kısımlar anlambilimi verir: yapılar, Tarski'nin sağlama tanımı, modeller ve sonuç. @sec:fol-substitution ve @sec:fol-isomorphism kısımları, sonraki bölümlerin sürekli kullandığı üç aracı ispatlar: yerine koyma lemmasını, doğruluğun izomorfizma altında değişmezliğini ve prenex biçimi.
 
 ## Hedefler
 

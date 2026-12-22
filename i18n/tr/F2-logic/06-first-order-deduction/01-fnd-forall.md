@@ -15,13 +15,13 @@ $\varphi$ bir formül, $x$ bir değişken ve $t$ bir terim olsun.
 2. ${\forall}\mathrm{I}$ kuralı, $\varphi$ öncülünün türetiminin açık varsayımlarından hiçbirinde $x$ serbest değilse, $\varphi$ formülünden $\forall x \, \varphi$ sonucunu çıkarır.
 
 $$ \dfrac{\forall x \, \varphi}{\varphi[t/x]}\ {\forall}\mathrm{E} \qquad \dfrac{\varphi}{\forall x \, \varphi}\ {\forall}\mathrm{I} $$
-Hiçbir kural bir varsayımı kapatmaz.
+Bu iki kuralın hiçbiri bir varsayımı kapatmaz.
 :::
 
 ::: lean def:fnd-forall-rules
 :::
 
-${\forall}\mathrm{E}$ kuralı, @cor:fol-instance sonucundaki ilk formülün bir kural olarak okunmasıdır. Koşulu gereklidir. $\{<\}$ dilinde $y$ terimi, $\exists y \, (x < y)$ içinde $x$ için yerine konabilir değildir. Dikkatsiz bir yer değiştirmenin vereceği $(\exists y \, (x < y))[y/x]$ formülü $\exists y \, (y < y)$ olurdu. Doğal sayılar hakkındaki doğru $\forall x \, \exists y \, (x < y)$ cümlesinden yanlış $\exists y \, (y < y)$ cümlesini çıkarmış olurduk. ${\forall}\mathrm{E}$ kuralını böyle bir terimle kullanmak için önce bağlı değişkeni yeniden adlandırın: $\forall x \, \exists z \, (x < z)$, $\forall x \, \exists y \, (x < y)$ formülünden türetilebilir (@prop:fnd-renaming) ve $y$ bunda $x$ için yerine konabilir.
+${\forall}\mathrm{E}$ kuralı, @cor:fol-instance sonucundaki ilk formülün bir kural olarak okunmasıdır. Koşulu gereklidir. $\{<\}$ dilinde $y$ terimi, $\exists y \, (x < y)$ içinde $x$ için yerine konabilir değildir. Dikkatsiz bir yerine koymanın vereceği $(\exists y \, (x < y))[y/x]$ formülü $\exists y \, (y < y)$ olurdu. Doğal sayılar hakkındaki doğru $\forall x \, \exists y \, (x < y)$ cümlesinden yanlış $\exists y \, (y < y)$ cümlesini çıkarmış olurduk. ${\forall}\mathrm{E}$ kuralını böyle bir terimle kullanmak için önce bağlı değişkeni yeniden adlandırın: $\forall x \, \exists z \, (x < z)$, $\forall x \, \exists y \, (x < y)$ formülünden türetilebilir (@prop:fnd-renaming) ve $y$ bunda $x$ için yerine konabilir.
 
 ${\forall}\mathrm{I}$ kuralı yeni türden bir koşul ister: adımın üstündeki türetimin tamamına ilişkin bir koşul.
 
@@ -52,7 +52,7 @@ $$ \dfrac{\dfrac{\dfrac{\dfrac{\forall x \, \forall y \, R(x, y)}{\forall y \, R
 Solda: özdeğişken koşulunu bozan bir ağaç. Renkli ${\forall}\mathrm{I}$ adımında $P(x)$ varsayımı açıktır ve $x$ onda serbesttir. En alttaki ikinci ${\forall}\mathrm{I}$ adımı doğrudur, çünkü orada hiçbir varsayım açık değildir. Sağda: sonucun yanlış olduğu, iki elemanlı bir yapı. Dolu eleman $P$ içindedir.
 :::
 
-Demek ki koşulsuz bir hesap, bir yapının yanlış yaptığı bir cümleyi türetirdi. @sec:fnd-soundness kısmındaki sağlamlık teoremi, koşullu hesabın böyle bir cümle türetmediğini gösterir. Bir türetimdeki serbest değişken, bir ispattaki bir ad gibi, sabit ama bilinmeyen tek bir elemanın yerine geçer. Ancak hiçbir açık varsayım ondan söz etmiyorsa iddianın bütün elemanlar için doğru olduğu sonucuna varabiliriz.
+Demek ki koşulsuz bir hesap, bir yapının yanlış yaptığı bir cümleyi türetirdi. @sec:fnd-soundness kısmındaki sağlamlık teoremi, koşullu hesabın böyle bir cümle türetmediğini gösterir. Bir türetimdeki serbest değişken, bir ispattaki bir ad gibi, sabit ama bilinmeyen tek bir elemanın yerine geçer. İddianın bütün elemanlar için doğru olduğu sonucuna yalnızca hiçbir açık varsayım ondan söz etmiyorsa varabiliriz.
 
 Bir ${\forall}\mathrm{I}$ adımı, öncülde serbest olmayan bir değişkeni de niceleyebilir. $P(c)$ formülünden kural $\forall x \, P(c)$ sonucunu verir ve bu sonuç her yapıda $P(c)$ ile aynı şeyi söyler. $x$ açık varsayımlarda serbest olmadığı sürece koşul sağlanır ve burada $x$ hiçbir formülde bulunmayabilir.
 

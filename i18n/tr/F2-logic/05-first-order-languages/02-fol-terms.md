@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birinci mertebeden bir formül, tıpkı bir önerme formülü gibi, bir sembol dizgisidir. Bu kısım sembolleri belirler ve ilk dizgi türünü, yani terimleri tanımlar. Bir terim, aritmetikte $x + y$ ya da $S(0)$ gibi bir nesneyi adlandırır. Sonraki kısım formülleri terimlerden kurar.
+Birinci mertebeden bir formül, tıpkı bir önerme formülü gibi, bir sembol dizgisidir. Bu kısım sembolleri belirler ve ilk dizgi türünü, yani terimleri tanımlar. Bir terim, aritmetikte $x + y$ ya da $S(0)$ teriminin yaptığı gibi, bir nesneyi adlandırır. Sonraki kısım formülleri terimlerden kurar.
 
 ## Semboller ve diller
 
@@ -54,7 +54,7 @@ Terim, değişkenlerden ve sabit sembollerinden fonksiyon sembolleriyle kurulan 
 $\mathcal{L}$ bir dil olsun. Her $\tau_k$ dizgisi aşağıdakilerden biri olan sonlu bir $\tau_1, \dots, \tau_m$ dizgi dizisine *terim kuruluş dizisi* denir:
 
 1. bir değişken ya da $\mathcal{L}$'nin bir sabit sembolü, ya da
-2. $\mathcal{L}$'nin $n$-li bir $f$ fonksiyon sembolü ve $i_1, \dots, i_n < k$ indeksleri için $f \tau_{i_1} \tau_{i_2} \cdots \tau_{i_n}$.
+2. $\mathcal{L}$'nin $n$-li bir $f$ fonksiyon sembolü ve $i_1, \dots, i_n < k$ indisleri için $f \tau_{i_1} \tau_{i_2} \cdots \tau_{i_n}$.
 
 Bir terim kuruluş dizisinin son dizgisine $\mathcal{L}$'nin bir **terim**i (term) denir.
 :::
@@ -83,7 +83,7 @@ Her terimin ağırlığı $1$'dir ve bir terimin boş olmayan her öz başlangı
 :::
 
 ::: proof
-@thm:plf-induction-formulas teoremindeki gibi, terimler üzerinde tümevarımla. Bir değişkenin ya da bir sabit sembolünün ağırlığı $1$'dir ve boş olmayan öz başlangıç dilimi yoktur. $t = f t_1 \cdots t_n$ olsun ve iddianın $t_1, \dots, t_n$ için doğru olduğunu varsayalım. O zaman $t$'nin ağırlığı $(1 - n) + n \cdot 1 = 1$'dir. $t$'nin boş olmayan bir öz başlangıç dilimi, $1 \leq i \leq n$ olan bir $i$ ve $t_i$'nin bir başlangıç dilimi $u$ için $f t_1 \cdots t_{i - 1} u$ biçimindedir; $i = n$ iken $u \neq t_n$'dir. $u$ boşsa ya da $t_i$'nin öz başlangıç dilimiyse, $u$'nun ağırlığı en çok $0$'dır ve parçanın ağırlığı en çok $(1 - n) + (i - 1) + 0 = i - n \leq 0$ olur. $u = t_i$ ise $i < n$'dir ve parçanın ağırlığı $(1 - n) + i \leq 0$ olur.
+@thm:plf-induction-formulas teoremindeki gibi, terimler üzerinde tümevarımla. Bir değişkenin ya da bir sabit sembolünün ağırlığı $1$'dir ve boş olmayan öz başlangıç dilimi yoktur. $t = f t_1 \cdots t_n$ olsun ve iddianın $t_1, \dots, t_n$ için doğru olduğunu varsayalım. O zaman $t$'nin ağırlığı $(1 - n) + n \cdot 1 = 1$'dir. $t$'nin boş olmayan bir öz başlangıç dilimi, $1 \leq i \leq n$ olan bir $i$ ve $t_i$'nin bir başlangıç dilimi $u$ için $f t_1 \cdots t_{i - 1} u$ biçimindedir; $i = n$ iken $u \neq t_n$'dir. $u$ boşsa ya da $t_i$'nin öz başlangıç dilimiyse, $u$'nun ağırlığı en çok $0$'dır ve dilimin ağırlığı en çok $(1 - n) + (i - 1) + 0 = i - n \leq 0$ olur. $u = t_i$ ise $i < n$'dir ve dilimin ağırlığı $(1 - n) + i \leq 0$ olur.
 :::
 
 ::: corollary cor:fol-term-no-prefix (Hiçbir terim başka bir terimle başlamaz)

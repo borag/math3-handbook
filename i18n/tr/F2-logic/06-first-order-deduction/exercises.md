@@ -82,8 +82,8 @@ $x$, $\psi$ içinde serbest olmayan bir değişken olsun. İddiaları her iki y�
 @thm:fnd-soundness ispatındaki anlamda hangi kuralların doğruluğu koruduğuna karar verin. İspatlayın ya da bir karşı örnek verin.
 
 1. $\varphi$ içinde bulunmayan bir $y$ için, $\forall x \, \varphi$ formülünden $\forall y \, \varphi[y/x]$ sonucunu çıkarın.
-2. Yeni bir değişkenle ${\exists}\mathrm{E}$: $\exists x \, \varphi$ formülünden ve $[\varphi[y/x]]$ varsayımından $\psi$ sonucuna giden bir türetimden $\psi$ sonucunu çıkarın. Burada $y$, $\varphi$ içinde $x$ için yerine konabilirdir ve $\psi$ içinde, $\exists x \, \varphi$ içinde ya da ikinci öncülün başka bir açık varsayımında serbest değildir.
-3. $\psi$ üzerindeki koşul olmadan ${\exists}\mathrm{E}$: $x$, ikinci öncülün başka bir açık varsayımında serbest değildir ve $\psi$ içinde serbest olabilir.
+2. Yeni bir değişkenle ${\exists}\mathrm{E}$: $\exists x \, \varphi$ formülünden ve $[\varphi[y/x]]$ varsayımından $\psi$ sonucuna giden bir türetimden $\psi$ sonucunu çıkarın. Burada $y$, $\varphi$ içinde $x$ için yerine konabilirdir ve $\psi$ içinde, $\exists x \, \varphi$ içinde ve ikinci öncülün başka hiçbir açık varsayımında serbest değildir.
+3. $\psi$ üzerindeki koşul olmadan ${\exists}\mathrm{E}$: $x$, ikinci öncülün başka hiçbir açık varsayımında serbest değildir, ama $\psi$ içinde serbest olabilir.
 :::
 
 ::: exercise exr:fnd-deduction-free {level=3}
@@ -105,7 +105,7 @@ Sezgici bir birinci mertebeden türetim RAA kullanmaz. $\{D\}$ dili için şu *K
 :::
 
 ::: exercise exr:fnd-hilbert {level=3}
-Birinci mertebeden mantık için bir Hilbert sisteminin formülleri $\to$, $\bot$, $\forall$ ve $=$ ile kurulur. Aksiyomları, bu formüller için @def:pnd-hilbert-system tanımındaki H1, H2 ve H3 ile dört aksiyom daha. (Q1), $\varphi$ içinde $x$ için yerine konabilir olan $t$ için $\forall x \, \varphi \to \varphi[t/x]$ formülüdür. (Q2), $\psi$ içinde serbest olmayan $x$ için $\forall x \, (\psi \to \varphi) \to (\psi \to \forall x \, \varphi)$ formülüdür. (E1) $x = x$ formülüdür ve (E2), $\varphi$ içinde $z$ için yerine konabilir olan $x$ ve $y$ için $x = y \to (\varphi[x/z] \to \varphi[y/z])$ formülüdür. İki kuralı modus ponens ve $\varphi$ formülünden hiçbir koşul olmadan $\forall x \, \varphi$ sonucunu çıkaran genelleme kuralıdır.
+Birinci mertebeden mantık için bir Hilbert sisteminin formülleri $\to$, $\bot$, $\forall$ ve $=$ ile kurulur. Aksiyomları, bu formüller için @def:pnd-hilbert-system tanımındaki H1, H2 ve H3 ile şu dört aksiyomdur. (Q1), $\varphi$ içinde $x$ için yerine konabilir olan $t$ için $\forall x \, \varphi \to \varphi[t/x]$ formülüdür. (Q2), $\psi$ içinde serbest olmayan $x$ için $\forall x \, (\psi \to \varphi) \to (\psi \to \forall x \, \varphi)$ formülüdür. (E1) $x = x$ formülüdür ve (E2), $\varphi$ içinde $z$ için yerine konabilir olan $x$ ve $y$ için $x = y \to (\varphi[x/z] \to \varphi[y/z])$ formülüdür. İki kuralı modus ponens ve $\varphi$ formülünden hiçbir koşul olmadan $\forall x \, \varphi$ sonucunu çıkaran genelleme kuralıdır.
 
 1. Her aksiyomu doğal çıkarımda türetin.
 2. İspatlayın: $\vdash_{\mathrm{H}} \varphi$ ise $\vdash \varphi$.
@@ -114,7 +114,7 @@ Birinci mertebeden mantık için bir Hilbert sisteminin formülleri $\to$, $\bot
 :::
 
 ::: exercise exr:fnd-gentzen {level=4 source=gentzen1935}
-[@gentzen1935] kaynağındaki hesapta serbest ve bağlı değişkenler, $a, b, \dots$ ve $x, y, \dots$ olarak yazılan iki ayrık listeden gelir. Hesabımızın şu çeşidini alın: ${\forall}\mathrm{I}$ kuralı $\varphi$ formülünden $\forall x \, \varphi[x/a]$ sonucunu çıkarır; burada $a$ özdeğişkeni $\forall x \, \varphi[x/a]$ içinde ve öncülün açık bir varsayımında bulunmaz; ${\exists}\mathrm{E}$ kuralı da aynı biçimde değişir.
+[@gentzen1935] kaynağındaki hesapta serbest ve bağlı değişkenler, $a, b, \dots$ ve $x, y, \dots$ olarak yazılan iki ayrık listeden gelir. Hesabımızın şu çeşidini alın: ${\forall}\mathrm{I}$ kuralı $\varphi$ formülünden $\forall x \, \varphi[x/a]$ sonucunu çıkarır; burada $a$ özdeğişkeni $\forall x \, \varphi[x/a]$ içinde ve öncülün hiçbir açık varsayımında bulunmaz; ${\exists}\mathrm{E}$ kuralı da aynı biçimde değişir.
 
 1. Çeşidin ${\forall}\mathrm{I}$ ve ${\exists}\mathrm{E}$ kurallarının her adımının, @prop:fnd-renaming yardımıyla bizim hesabımızın birkaç adımıyla değiştirilebileceğini gösterin.
 2. Cümleler için bizim hesabımızda $\Gamma \vdash \sigma$ olmasının, çeşitte de aynı iddiayı verdiğini gösterin.

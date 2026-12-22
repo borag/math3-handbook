@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eksiklik teoremleri çoğu zaman desteklemedikleri biçimlerde anılır. Bu kısım önce teoremlerin neyi söylemediğini sıralar. Sonra bir sonuç daha çıkarır: ispatlanabilirliğin karar verilemezliği. Son olarak F5 Hesaplanabilirlik cildinin neyi ispatladığını sıralar.
+Eksiklik teoremleri çoğu zaman desteklemedikleri biçimlerde anılır. Bu kısım önce teoremlerin neyi söylemediğini listeler. Sonra bir sonuç daha çıkarır: ispatlanabilirliğin karar verilemezliği. Son olarak F5 Hesaplanabilirlik cildinin neyi ispatladığını listeler.
 
 ## Teoremlerin söylemedikleri
 
 @thm:inc-first içindeki her hipotez gereklidir. @fig:inc-map bu cildin teorilerini yerleştirir.
 
-1. Her aritmetik teorisi eksik değildir. Presburger aritmetiği tamdır ve karar verilebilirdir (@thm:pa-presburger-complete). Dilinde çarpma yoktur, bu yüzden $\mathsf{Q}$'yu içermez ve @thm:inc-first ona uygulanmaz.
+1. Her aritmetik teorisinin eksik olduğu doğru değildir. Presburger aritmetiği tamdır ve karar verilebilirdir (@thm:pa-presburger-complete). Dilinde çarpma yoktur, bu yüzden $\mathsf{Q}$'yu içermez ve @thm:inc-first ona uygulanmaz.
 2. $\operatorname{Th}(\mathfrak{N})$ teorisi $\mathsf{Q}$'yu içerir ve tamdır (@prop:dfn-th-complete). Bu yüzden aksiyomlar kümesi karar verilebilir değildir ve hiçbir program onu listelemez (@exr:inc-th-not-listable). Eksiklik, aritmetiğin değil, bir programın denetleyebildiği teorilerin bir özelliğidir.
 3. $G_T$ cümlesi mutlak anlamda “doğru ama ispatlanamaz” değildir. $\mathfrak{N}$ içinde doğrudur ve $T$ içinde ispatlanamaz. $T \cup \{G_T\}$ teorisi onu ispatlar ve bu teorinin karar vermediği kendi $G_{T \cup \{G_T\}}$ cümlesi vardır.
 4. İkinci teorem, $\mathsf{PA}$'nın tutarlılığının şüpheli olduğunu söylemez. $\mathsf{PA}$'nın $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlamadığını söyler. Daha güçlü teoriler onu ispatlar. Küme teorisi $\mathfrak{N}$'nin $\mathsf{PA}$'nın bir modeli olduğunu ispatlar, bu yüzden sağlamlıkla $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlar. F13 İspat Teorisi, $\mathrm{Con}_{\mathsf{PA}}$'yı, tek bir ilke, yani $\varepsilon_0$ ordinali boyunca tümevarım eklenmiş zayıf bir teoride ispatlar.
-5. Teoremler bir programın denetleyebildiği bir teori ister, ama bir liste yeter. Bir program $T$'nin $\alpha_0, \alpha_1, \dots$ aksiyomlarını listeliyorsa, $\alpha_n$ yerine $\alpha_n$'nin $n + 1$ kopyasının tümel evetlemesini koyun. Yeni aksiyomlar kümesinin teoremleri aynıdır ve küme karar verilebilirdir: kopyaları sayın, sonra listeyi o indekse kadar çalıştırın.
+5. Teoremler bir programın denetleyebildiği bir teori ister, ama bir liste yeter. Bir program $T$'nin $\alpha_0, \alpha_1, \dots$ aksiyomlarını listeliyorsa, $\alpha_n$ yerine $\alpha_n$'nin $n + 1$ kopyasının tümel evetlemesini koyun. Yeni aksiyomlar kümesinin teoremleri aynıdır ve küme karar verilebilirdir: kopyaları sayın, sonra listeyi o indise kadar çalıştırın.
 
 ::: figure fig:inc-map {fig=f2-inc-map width=0.95}
 Aritmetik teorileri. Presburger aritmetiği $\mathsf{Pr}$ tamdır, karar verilebilirdir ve $\mathsf{Q}$'yu içermez. $\mathsf{Q} \subseteq \mathsf{PA} \subseteq \mathsf{PA} \cup \{\mathrm{Con}_{\mathsf{PA}}\}$ teorilerinin aksiyomlar kümeleri karar verilebilirdir ve bu teoriler tam değildir. $\operatorname{Th}(\mathfrak{N})$ teorisi hepsini içerir ve tamdır, ama hiçbir program onu listelemez.

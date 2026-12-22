@@ -46,7 +46,7 @@ $$ p, \quad q, \quad (p \wedge q), \quad r, \quad \neg r, \quad ((p \wedge q) \t
 Her dizgi ya bir değişkendir ya da listede daha önce gelen dizgilerden yapılmıştır. Dizi tek değildir: $r, \neg r, p, q, (p \wedge q), ((p \wedge q) \to \neg r)$ dizisi de olur, içine fazladan dizgiler konmuş her dizi de olur.
 :::
 
-Bir kuruluş dizisindeki her dizgi bir formüldür, çünkü dizinin o dizgiye kadar olan kısmı yine bir kuruluş dizisidir. Bu, bir formülün biçimiyle ilgili ilk olguyu verir.
+Bir kuruluş dizisindeki her dizgi bir formüldür, çünkü dizinin o dizgiyle biten parçası yine bir kuruluş dizisidir. Bu, bir formülün biçimiyle ilgili ilk olguyu verir.
 
 ::: lemma lem:plf-forms (Dört biçim)
 Her $\varphi$ formülü ya bir değişkendir, ya $\bot$'dur, ya bir $\psi$ formülü için $\neg \psi$'dir ya da $\psi$ ve $\chi$ formülleri ve bir $\circ$ ikili bağlacı için $(\psi \circ \chi)$'dir. Son iki durumda $\psi$ ve $\chi$, $\varphi$'den kısadır.

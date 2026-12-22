@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:henk-closed-terms {level=1}
-Her dilde derinliği en çok $2$ olan kapalı terimlerin sayısını bulun ve derinliği en çok $1$ olanları sıralayın.
+Her dilde derinliği en çok $2$ olan kapalı terimlerin sayısını bulun ve derinliği en çok $1$ olanları listeleyin.
 
 1. Bir $c$ sabit sembolünden ve tekli bir $f$ fonksiyon sembolünden oluşan $\{c, f\}$.
 2. İki sabit sembolünden ve ikili bir $g$ fonksiyon sembolünden oluşan $\{a, b, g\}$.
@@ -43,7 +43,7 @@ $\{c, P\}$ dilinde $\mathfrak{B}$'nin evreni $\{0, 1\}$ olsun, $c^{\mathfrak{B}}
 :::
 
 ::: exercise exr:henk-equational {level=2}
-$E$, en az bir sabit sembolü olan ve bağıntı sembolü içermeyen bir dilde kapalı denklemlerden oluşan bir küme olsun. $\mathfrak{A}_E$ terim modelinin $E$'nin bir modeli olduğunu gösterin. Tamlık teoremini kullanmadan, kapalı $t$ ve $u$ terimleri için $E \models t = u$ olmasının $E \vdash t = u$ olmasını gerektirdiğini sonuçlandırın. Kapalı bir denklem yerine $\forall x \, (f(x) = x)$ cümlesi alınınca bu argüman neden bozulur?
+$E$, en az bir sabit sembolü olan ve bağıntı sembolü içermeyen bir dilde kapalı denklemlerden oluşan bir küme olsun. $\mathfrak{A}_E$ terim modelinin $E$'nin bir modeli olduğunu gösterin. Tamlık teoremini kullanmadan, kapalı $t$ ve $u$ terimleri için $E \models t = u$ olmasının $E \vdash t = u$ olmasını gerektirdiği sonucuna varın. Kapalı bir denklem yerine $\forall x \, (f(x) = x)$ cümlesi alınınca bu argüman neden bozulur?
 :::
 
 ::: exercise exr:henk-compute {level=2 compute=true}
@@ -71,7 +71,7 @@ Bir $\Gamma$ formül kümesi için $\Gamma \models \varphi$, $\Gamma$'nın her f
 :::
 
 ::: exercise exr:henk-henkin {level=4 source=henkin1949}
-[@henkin1949] kaynağındaki ispatı okuyun ve oradaki tanık kurulumunu @def:henk-witness ile karşılaştırın. Sonra şu çeşidi ispatlayın. $\mathcal{L}$'ye yeni sabitlerden oluşan bir $d_0, d_1, d_2, \dots$ listesi ekleyin ve daha büyük dilin cümlelerini $\sigma_0, \sigma_1, \dots$ diye sıralayın. $T_{n + 1}$'i $T_n$'den @thm:henk-lindenbaum teoremindeki gibi kurun. Ayrıca $\sigma_n = \exists x \, \varphi$ eklendiğinde, $T_n$'de de $\varphi$'de de geçmeyen ilk $d_k$ için $\varphi[d/x]$ cümlesini de ekleyin. $T_0$, $\mathcal{L}$ içindeyken böyle bir $d_k$'nin var olduğunu, her $T_n$'nin tutarlı olduğunu ve birleşimin maksimal tutarlı bir Henkin teorisi olduğunu gösterin.
+[@henkin1949] kaynağındaki ispatı okuyun ve oradaki tanık kurulumunu @def:henk-witness ile karşılaştırın. Sonra şu çeşidi ispatlayın. $\mathcal{L}$'ye yeni sabitlerden oluşan bir $d_0, d_1, d_2, \dots$ listesi ekleyin ve daha büyük dilin cümlelerini $\sigma_0, \sigma_1, \dots$ diye listeleyin. $T_{n + 1}$'i $T_n$'den @thm:henk-lindenbaum teoremindeki gibi kurun. Ayrıca $\sigma_n = \exists x \, \varphi$ eklendiğinde, $T_n$'de de $\varphi$'de de geçmeyen ilk $d_k$ için $\varphi[d/x]$ cümlesini de ekleyin. $T_0$, $\mathcal{L}$ içindeyken böyle bir $d_k$'nin var olduğunu, her $T_n$'nin tutarlı olduğunu ve birleşimin maksimal tutarlı bir Henkin teorisi olduğunu gösterin.
 :::
 
 ::: exercise exr:henk-godel {level=4 source=godel1930}

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Doğruluk lemması
 
-$\Gamma^*$ maksimal tutarlı bir küme olsun. Atamayı $v$ ile, bütün değişkenler üzerinde şöyle tanımlayın:
+$\Gamma^*$ maksimal tutarlı bir küme olsun. $v$ atamasını bütün değişkenler üzerinde şöyle tanımlayın:
 $$ v(p) = \begin{cases} 1 & \text{eğer } p \in \Gamma^*, \\ 0 & \text{eğer } p \notin \Gamma^*. \end{cases} $$
 Tanım yalnızca değişkenlere bakar. Sıradaki lemma, formüllerin bunu izlediğini söyler.
 

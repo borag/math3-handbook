@@ -17,7 +17,7 @@ $p_1 = 2$, $p_2 = 3$, $p_3 = 5$ olsun ve genel olarak $p_i$, $i$-inci asal olsun
 $$ \langle a_1, \dots, a_k \rangle = p_1^{a_1 + 1} \, p_2^{a_2 + 1} \cdots p_k^{a_k + 1} , $$
 sayısıdır ve boş dizinin kodu $\langle \rangle = 1$'dir.
 2. $\mathcal{L}_A$ dilinin resmî dizgilerindeki her $s$ sembolü, aşağıdaki tablodaki $\# s$ sayısını alır. $v_i$ değişkeni $\# v_i = 17 + i$ sayısını alır.
-3. $s_1 s_2 \cdots s_k$ sembol dizgisinin *Gödel numarası*, $\ulcorner s_1 \cdots s_k \urcorner = \langle \# s_1, \dots, \# s_k \rangle$ sayısıdır. Özellikle her terim ve her formülün bir Gödel numarası vardır.
+3. $s_1 s_2 \cdots s_k$ sembol dizgisinin *Gödel numarası*, $\ulcorner s_1 \cdots s_k \urcorner = \langle \# s_1, \dots, \# s_k \rangle$ sayısıdır. Özel olarak her terim ve her formülün bir Gödel numarası vardır.
 :::
 
 ::: lean def:inc-godel-number
@@ -49,7 +49,7 @@ Sayılar büyüktür ama büyüklükleri önemli değildir. Küçük örneklerin
 ::: proposition prop:inc-coding-injective (Kodlama birebirdir)
 1. $\langle a_1, \dots, a_k \rangle = \langle b_1, \dots, b_m \rangle$ ise $k = m$ ve her $i$ için $a_i = b_i$'dir.
 2. $n$'yi bölen en büyük asal $p_k$ olmak üzere, bir $n$ sayısı ancak ve ancak $n \geq 1$ ise ve $p_1, \dots, p_k$'nin her biri $n$'yi bölüyorsa bir dizinin kodudur.
-3. Farklı dizgilerin Gödel numaraları farklıdır. Özellikle farklı formüllerin Gödel numaraları farklıdır.
+3. Farklı dizgilerin Gödel numaraları farklıdır. Özel olarak farklı formüllerin Gödel numaraları farklıdır.
 :::
 
 ::: proof
@@ -208,7 +208,7 @@ Bir türetim bir ağaçtır. Kökü sonucu taşır, yaprakları varsayımları t
 Yani bir türetimin kodu kodların kodudur. @prop:inc-coding-injective içindeki madde 1 ve ağaç üzerinde tümevarım gereğince kod türetimi belirler. Bir kodun her girdisi koddan küçüktür, bu yüzden öncüllerin kodları $\ulcorner D \urcorner$ sayısından küçüktür.
 
 ::: proposition prop:inc-derivation-check (Türetimleri sayılarla kontrol etmek)
-$T$, $\mathcal{L}_A$ dilinde bir cümle kümesi olsun ve bir program her sayı için onun $T$'nin bir cümlesinin Gödel numarası olup olmadığına karar versin. O zaman bir program her $(n, m)$ sayı çifti için, $n$'nin sonucunun Gödel numarası $m$ olan ve açık varsayımlarının hepsi $T$ içinde bulunan bir türetimin kodu olup olmadığına karar verir. Bu programın her döngüsü, döngü başlamadan önce $n$ ve $m$'den hesaplanan bir sınırın altındaki sayılar üzerinde çalışır.
+$T$, $\mathcal{L}_A$ dilinde bir cümle kümesi olsun ve bir program her sayı için onun $T$'nin bir cümlesinin Gödel numarası olup olmadığına karar versin. O zaman bir program her $(n, m)$ sayı çifti için, $n$'nin, sonucunun Gödel numarası $m$ olan ve açık varsayımlarının hepsi $T$ içinde bulunan bir türetimin kodu olup olmadığına karar verir. Bu programın her döngüsü, döngü başlamadan önce $n$ ve $m$'den hesaplanan bir sınırın altındaki sayılar üzerinde çalışır.
 :::
 
 ::: proof

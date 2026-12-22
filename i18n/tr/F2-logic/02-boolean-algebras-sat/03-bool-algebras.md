@@ -22,7 +22,7 @@ $\vee$ (birleşim), $\wedge$ (kesişim) ve $a \mapsto a'$ (tümleyen) işlemleri
 ::: lean def:bool-algebra
 :::
 
-Bunlar, E. V. Huntington'ın 1904'te verdiği postulatlara yakındır [@huntington1904]. Birleşme özelliği aralarında yoktur, çünkü diğerlerinden çıkar (@exr:bool-huntington). Her aksiyom bir çift olarak gelir ve her çiftin ikinci yarısı, birinci yarıda $\vee$ ile $\wedge$ ve $0$ ile $1$ değiştirilerek elde edilir. Bu yüzden aynı değiştirme, aksiyomlardan çıkan her yasayı değiştirilmiş ispatıyla başka bir yasaya dönüştürür. Bu, düalite ilkesidir.
+Bunlar, E. V. Huntington'ın 1904'te verdiği postulatlara yakındır [@huntington1904]. Birleşme özelliği aralarında yoktur, çünkü diğerlerinden çıkar (@exr:bool-huntington). Her aksiyom bir çift olarak gelir ve her çiftin ikinci yarısı, birinci yarıda $\vee$ ile $\wedge$ sembollerinin ve $0$ ile $1$ sembollerinin yerleri değiştirilerek elde edilir. Bu yüzden aynı yer değiştirme, aksiyomlardan çıkan her yasayı, ispatında da aynı yer değiştirme yapılarak, başka bir yasaya dönüştürür. Bu, düalite ilkesidir.
 
 ## Örnekler
 
@@ -44,7 +44,7 @@ $\varphi \equiv \varphi_1$ ve $\psi \equiv \psi_1$ ise $\varphi \vee \psi \equiv
 ::: lean prop:bool-lindenbaum
 :::
 
-Bu, $V$'nin **Lindenbaum cebiri**dir (Lindenbaum algebra). $V = \{p, q\}$ için 16 elemanı vardır; her biri iki değişkenli bir Boole fonksiyonuna karşılık gelir (@fig:bool-lindenbaum).
+Bu, $V$'nin **Lindenbaum cebiri**dir (Lindenbaum algebra). $V = \{p, q\}$ için 16 elemanı vardır; her biri iki argümanlı bir Boole fonksiyonuna karşılık gelir (@fig:bool-lindenbaum).
 
 ::: figure fig:bool-lindenbaum {fig=f2-bool-lindenbaum width=0.8}
 $\mathcal{L}_{\{p, q\}}$ cebirinin 16 elemanı, her sınıf için bir formülle, tabloda değeri 1 olan satır sayısına göre beş düzeyde. $\varphi \models \psi$ ise ve $\psi$'nin tablosunda tam olarak bir tane fazla 1 varsa, bir çizgi $[\varphi]$'yi üstündeki $[\psi]$'ye bağlar. En alttaki $[\bot]$, en üstteki $[\neg \bot]$'dur.

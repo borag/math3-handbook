@@ -41,7 +41,7 @@ $f$, $n \geq 1$ argümanlı bir Boole fonksiyonu olsun. $f$ bir yerde 1 değerin
 
 ## Diğer tam kümeler
 
-$\neg$, $\wedge$ ve $\vee$ bağlaçları $S$ ile ifade edilebiliyorsa $S$ tamdır, çünkü bu durumda @thm:bool-functional-completeness teoremindeki formülde bunların her birini değiştirebiliriz. F1'de bunu birkaç küme için yaptınız (@exr:stmt-complete-sets, @exr:stmt-nand). Mantık yasalarıyla:
+$\neg$, $\wedge$ ve $\vee$ bağlaçları $S$ ile ifade edilebiliyorsa $S$ tamdır, çünkü bu durumda @thm:bool-functional-completeness teoremindeki formülde bunların her birinin yerine $S$ ile yazılmış karşılığını koyabiliriz. F1'de bunu birkaç küme için yaptınız (@exr:stmt-complete-sets, @exr:stmt-nand). Mantık yasalarıyla:
 
 - $\{\neg, \wedge\}$ tamdır, çünkü $\psi \vee \chi \equiv \neg(\neg \psi \wedge \neg \chi)$. Aynı biçimde $\{\neg, \vee\}$ de tamdır;
 - $\{\to, \bot\}$ tamdır, çünkü $\neg \psi \equiv \psi \to \bot$ ve $\psi \vee \chi \equiv \neg \psi \to \chi$ ve böylece $\{\neg, \vee\}$ elimizde olur;
@@ -68,7 +68,7 @@ $\varphi$ üzerinde tümevarımla. Bir $p$ değişkeninin değeri $v(p) = 1$'dir
 ::: lean prop:bool-monotone-incomplete
 :::
 
-$\{\wedge, \vee\}$ kümesi için ikinci bir özellik geçerlidir. $\{0, 1\}^n$ kümesini koordinat koordinat sıralayın: her $i$ için $a_i \leq b_i$ ise $a \leq b$ olsun. $a \leq b$ iken $f(a) \leq f(b)$ oluyorsa $f$ Boole fonksiyonu *monotondur*. $\wedge$ ve $\vee$ fonksiyonları monotondur ve tümevarımla, $\wedge$ ve $\vee$ içeren her formülün fonksiyonu monotondur. Aslında iki sabit dışındaki her monoton fonksiyon böyle bir formülün fonksiyonudur: @thm:bool-functional-completeness ispatında tümel evetlemelerdeki olumsuz literalleri silin (@exr:bool-complete-sets).
+$\{\wedge, \vee\}$ kümesi için ikinci bir özellik geçerlidir. $\{0, 1\}^n$ kümesini koordinat koordinat sıralayın: her $i$ için $a_i \leq b_i$ ise $a \leq b$ olsun. $a \leq b$ iken $f(a) \leq f(b)$ oluyorsa $f$ Boole fonksiyonu *monotondur*. $\wedge$ ve $\vee$ fonksiyonları monotondur ve tümevarımla, $\wedge$ ve $\vee$ içeren her formülün fonksiyonu monotondur. Aslında iki sabit dışındaki her monoton fonksiyon böyle bir formülün fonksiyonudur: @thm:bool-functional-completeness ispatında tümel evetlemelerdeki negatif literalleri silin (@exr:bool-complete-sets).
 
 Tam olmayan her küme bu türden bir nedenle tam olmaz. Post ölçütü, bir $S$ kümesinin ancak ve ancak beş sınıfın hiçbirinin içinde yer almıyorsa tam olduğunu söyler. Bu sınıflar şunlardır: $f(0, \dots, 0) = 0$ olan fonksiyonlar, $f(1, \dots, 1) = 1$ olan fonksiyonlar, monoton fonksiyonlar, $f(1 - a_1, \dots, 1 - a_n) = 1 - f(a_1, \dots, a_n)$ olan fonksiyonlar ve 2 modülünde $c_0 + c_1 a_1 + \dots + c_n a_n$ biçimindeki fonksiyonlar. Bunu ispatlamıyoruz. @prop:bool-monotone-incomplete önermesi ikinci sınıfla ilgilidir ve @exr:bool-iff-incomplete son sınıfı kullanır.
 

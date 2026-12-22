@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:inc-statements
 1. $\mathsf{PA}$'nın her aksiyomu $\mathfrak{N}$ içinde doğrudur, bu yüzden $\mathsf{PA}$ $\omega$-tutarlıdır ve madde 2 uygulanır.
 2. $T$, $\mathfrak{N}$ içinde doğrudur, çünkü $G_{\mathsf{Q}}$, $\mathsf{Q}$ için madde 1 gereğince doğrudur. Bu yüzden $T$ $\omega$-tutarlıdır ve $\mathrm{Prf}_T$ ile kurulan ve $G_{\mathsf{Q}}$'dan farklı olan kendi $G_T$ cümlesine karar vermez.
-3. Tutarsız bir teori $\bot$'yi ispatlar ve $\bot$'den ${\bot}\mathrm{E}$ ile her cümle çıkar. $T$'nin tutarlı olduğu hipotezi, iki teoremde de bu durumu dışarıda bırakır.
+3. Tutarsız bir teori $\bot$'u ispatlar ve $\bot$'dan ${\bot}\mathrm{E}$ ile her cümle çıkar. $T$'nin tutarlı olduğu hipotezi, iki teoremde de bu durumu dışarıda bırakır.
 :::
 
 ::: answer chk:inc-road
@@ -73,7 +73,7 @@ reviewed_by: ""
 
 ::: solution exr:inc-injective
 1. İki kod da $2^1 = 2^1 \cdot 3^0$'dır.
-2. Her girdi en az $1$ ise $p_1, \dots, p_k$ asallarının her biri kodu böler. Bu durumda $k$, kodu bölen en büyük asalın indeksidir ve girdiler üslerdir. Her sembol numarası en az $1$'dir.
+2. Her girdi en az $1$ ise $p_1, \dots, p_k$ asallarının her biri kodu böler. Bu durumda $k$, kodu bölen en büyük asalın indisidir ve girdiler üslerdir. Her sembol numarası en az $1$'dir.
 3. Son girdi $0$ değilse $p_k$ kodu böler ve onu bölen en büyük asaldır. Böylece $k$ belirlenir ve girdiler üslerdir. Bir türetim kodunun son girdisi bir formülün ya da bir öncülün numarasıdır, bu yüzden en az $2$'dir. Ağaç üzerinde tümevarımla, kodlar türetimleri yine belirler.
 :::
 
@@ -97,7 +97,7 @@ $$ \exists c \, \exists d \; \Bigl( B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1
 
 ::: solution exr:inc-con-pa
 1. $T \vdash \bot$ ise ${\neg}\mathrm{I}$ ile $\mathsf{PA} \vdash \neg \neg \mathrm{Con}_{\mathsf{PA}}$ olur, dolayısıyla $\mathsf{PA} \vdash \mathrm{Con}_{\mathsf{PA}}$. $\mathsf{PA}$ tutarlı olduğu için bu, @thm:inc-second ile çelişir.
-2. $\varphi(x) = \mathrm{Prf}_{\mathsf{PA}}(x, \bar{4})$ olsun. $\neg \mathrm{Con}_{\mathsf{PA}}$, $\neg \neg \exists x \, \varphi(x)$ olduğundan $T \vdash \exists x \, \varphi(x)$. Hiçbir $n$, $\mathsf{PA}$'dan $\bot$'nin bir türetiminin kodu değildir, bu yüzden her $n$ için $\mathsf{Q} \vdash \neg \varphi(\bar{n})$.
+2. $\varphi(x) = \mathrm{Prf}_{\mathsf{PA}}(x, \bar{4})$ olsun. $\neg \mathrm{Con}_{\mathsf{PA}}$, $\neg \neg \exists x \, \varphi(x)$ olduğundan $T \vdash \exists x \, \varphi(x)$. Hiçbir $n$, $\mathsf{PA}$'dan $\bot$'un bir türetiminin kodu değildir, bu yüzden her $n$ için $\mathsf{Q} \vdash \neg \varphi(\bar{n})$.
 3. Hayır: $\mathsf{PA}$ tutarlıdır, bu yüzden $\neg \mathrm{Con}_{\mathsf{PA}}$, $\mathfrak{N}$ içinde yanlıştır. Böylece $T$ tutarlıdır, $\mathsf{Q}$'yu içerir, karar verilebilir bir aksiyom kümesine sahiptir ve $\omega$-tutarlı değildir. Tutarlılık $\omega$-tutarlılık vermez ve @thm:inc-first içindeki madde 2, $T$'ye uygulanmaz.
 :::
 
@@ -109,7 +109,7 @@ $$ \exists c \, \exists d \; \Bigl( B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1
 
 ::: solution exr:inc-beta-lcm
 1. $d$, $1, \dots, s$ sayılarının en küçük ortak katı olsun. Bir $p$ asalı $i < j$ için $m_i$ ve $m_j$'yi bölüyorsa, daha önceki gibi $p$, $j - i$'yi böler, dolayısıyla $p \leq s$ olur ve $p$, $d$'yi böler. O zaman $p$, $m_i - (i + 1) d = 1$'i böler ve bu yanlıştır. Ayrıca $a_i \leq s \leq d < m_i$. İspatın geri kalanı değişmez.
-2. Modüller $4, 7, 10, 13$'tür. $\beta(c, 3, 0) = 1$ için $c$ tek olmalıdır ve $\beta(c, 3, 2) = 0$ için $10$, $c$'yi bölmelidir. Hiçbir $c$ iki özelliğe birden sahip değildir.
+2. Modüller $4, 7, 10, 13$'tür. $\beta(c, 3, 0) = 1$ için $c$ tek sayı olmalıdır ve $\beta(c, 3, 2) = 0$ için $10$, $c$'yi bölmelidir. Hiçbir $c$ iki özelliğe birden sahip değildir.
 :::
 
 ::: solution exr:inc-diagonal-parameters
@@ -117,7 +117,7 @@ Değişkenleri, $x$ ve $y$, $z_1, \dots, z_j$'den farklı olacak ve $x$, $\psi$ 
 :::
 
 ::: solution exr:inc-tarski-models
-1. $\lambda$, $\neg \mathrm{True}(y)$ için bir sabit nokta olsun. $\mathfrak{M} \models \mathsf{Q}$ olduğundan sağlamlık $\mathfrak{M} \models \lambda \leftrightarrow \neg \mathrm{True}(\overline{\ulcorner \lambda \urcorner})$ verir. $\mathrm{True}$'nun özelliğiyle, $\mathfrak{M} \models \lambda$ ancak ve ancak $\mathfrak{M} \not\models \lambda$ olur.
+1. $\lambda$, $\neg \mathrm{True}(y)$ için bir sabit nokta olsun. $\mathfrak{M} \models \mathsf{Q}$ olduğundan sağlamlık $\mathfrak{M} \models \lambda \leftrightarrow \neg \mathrm{True}(\overline{\ulcorner \lambda \urcorner})$ verir. $\mathrm{True}$'nun özelliğiyle, $\mathfrak{M} \models \lambda$ ancak ve ancak $\mathfrak{M} \not\models \lambda$ ise doğrudur.
 2. Böyle bir formül, $\mathsf{Q}$'nun bir modeli olan $\mathfrak{N}$ içinde madde 1'deki özelliğe sahip olurdu.
 :::
 
@@ -128,7 +128,7 @@ Değişkenleri, $x$ ve $y$, $z_1, \dots, z_j$'den farklı olacak ve $x$, $\psi$ 
 
 ::: solution exr:inc-rosser
 1. İlk iddia, $n$ üzerinde tümevarım. $v + z = 0$ olsun. $z \neq 0$ ise Q3'e göre $z = S(w)$ olur ve Q5 ile Q1'e göre $v + S(w) = S(v + w) \neq 0$ çıkar, bu bir çelişkidir. $n + 1$ için $v + z = S(\bar{n})$ olsun. $z \neq 0$ ise $z = S(w)$, $S(v + w) = S(\bar{n})$ ve Q2'ye göre $v + w = \bar{n}$ olur. $n$ için iddiaya göre $w$, $\bar{0}, \dots, \bar{n}$ sayılarından biridir, dolayısıyla $z$, $\bar{1}, \dots, \overline{n + 1}$ sayılarından biridir. İkinci iddia: $n = 0$ için Q4'e göre $x + 0 = x$, yani $\bar{0} \leq x$. $n + 1$ için $x \neq 0$ ise $x = S(y)$. $n$ için iddiaya göre $y$, $\bar{0}, \dots, \bar{n}$ sayılarından biridir ya da bir $v$ için $v + \bar{n} = y$ olur. O zaman Q5'e göre $x = S(v + \bar{n}) = v + S(\bar{n})$.
-2. $\mathrm{Neg}$ değillemeyi temsil ettiğinden $\mathsf{Q} \vdash R_T \leftrightarrow \forall x \, (\mathrm{Prf}_T(x, \overline{\ulcorner R_T \urcorner}) \to \exists z \, (z \leq x \wedge \mathrm{Prf}_T(z, \overline{\ulcorner \neg R_T \urcorner})))$. Kodu $n$ olan bir türetimle $T \vdash R_T$ olduğunu varsayın. $T$ tutarlı olduğundan $T \nvdash \neg R_T$, dolayısıyla her $k$ için $\mathsf{Q} \vdash \neg \mathrm{Prf}_T(\bar{k}, \overline{\ulcorner \neg R_T \urcorner})$. $x = \bar{n}$ koyun: $z \leq \bar{n}$ tanığı, madde 1 gereğince $\bar{0}, \dots, \bar{n}$ sayılarından biridir ve her biri çürütülür. Böylece $T \vdash \neg R_T$ olur ve $T$ tutarsızdır. Kodu $n$ olan bir türetimle $T \vdash \neg R_T$ olduğunu varsayın. O zaman $T \nvdash R_T$, dolayısıyla $\mathsf{Q}$, her $k$ için $\mathrm{Prf}_T(\bar{k}, \overline{\ulcorner R_T \urcorner})$'yi çürütür ve $\mathsf{Q} \vdash \mathrm{Prf}_T(\bar{n}, \overline{\ulcorner \neg R_T \urcorner})$. $\mathrm{Prf}_T(x, \overline{\ulcorner R_T \urcorner})$ olacak şekilde bir $x$ alın. madde 1 gereğince $x$, çürütülen $\bar{0}, \dots, \bar{n}$ sayılarından biridir ya da $\bar{n} \leq x$ olur ve o zaman $z = \bar{n}$ bir tanıktır. Böylece $\mathsf{Q} \vdash R_T$ olur ve $T$ tutarsızdır.
+2. $\mathrm{Neg}$ değillemeyi temsil ettiğinden $\mathsf{Q} \vdash R_T \leftrightarrow \forall x \, (\mathrm{Prf}_T(x, \overline{\ulcorner R_T \urcorner}) \to \exists z \, (z \leq x \wedge \mathrm{Prf}_T(z, \overline{\ulcorner \neg R_T \urcorner})))$. Kodu $n$ olan bir türetimle $T \vdash R_T$ olduğunu varsayın. $T$ tutarlı olduğundan $T \nvdash \neg R_T$, dolayısıyla her $k$ için $\mathsf{Q} \vdash \neg \mathrm{Prf}_T(\bar{k}, \overline{\ulcorner \neg R_T \urcorner})$. $x = \bar{n}$ koyun: $z \leq \bar{n}$ tanığı, madde 1 gereğince $\bar{0}, \dots, \bar{n}$ sayılarından biridir ve her biri çürütülür. Böylece $T \vdash \neg R_T$ olur ve $T$ tutarsızdır. Kodu $n$ olan bir türetimle $T \vdash \neg R_T$ olduğunu varsayın. O zaman $T \nvdash R_T$, dolayısıyla $\mathsf{Q}$, her $k$ için $\mathrm{Prf}_T(\bar{k}, \overline{\ulcorner R_T \urcorner})$'yi çürütür ve $\mathsf{Q} \vdash \mathrm{Prf}_T(\bar{n}, \overline{\ulcorner \neg R_T \urcorner})$. $\mathrm{Prf}_T(x, \overline{\ulcorner R_T \urcorner})$ olacak şekilde bir $x$ alın. Madde 1 gereğince $x$, çürütülen $\bar{0}, \dots, \bar{n}$ sayılarından biridir ya da $\bar{n} \leq x$ olur ve o zaman $z = \bar{n}$ bir tanıktır. Böylece $\mathsf{Q} \vdash R_T$ olur ve $T$ tutarsızdır.
 :::
 
 ::: solution exr:inc-godel-paper

@@ -90,7 +90,7 @@ $[\forall x \, (\varphi \to \psi)]^1$ ve $[\forall x \, \varphi]^2$ varsayımlar
 :::
 
 ::: solution exr:fnd-countermodel
-1. $R(x, y)$'nin $x > y$ olarak okunduğu $\mathbb{N}$: her $y$ için $y + 1 > y$ vardır ve hiçbir $x$ için $x > x$ yoktur.
+1. $R(x, y)$'nin $x > y$ olarak okunduğu $\mathbb{N}$: her $y$ için $y + 1 > y$ olur ve hiçbir $x$ için $x > x$ olmaz.
 2. $P = \{0\}$ ve $Q = \{1\}$ ile $\{0, 1\}$.
 3. $P = \{0\}$ ile $\{0, 1\}$.
 4. $f(0) = 0$ ve $n \geq 1$ için $f(n) = n - 1$ olan $\mathbb{N}$: her $x$ için $x = f(x + 1)$ olur ve $f(0) = f(1)$ iken $0 \neq 1$. Sonlu bir evrende evrene örten her fonksiyon birebirdir, bu yüzden karşı model sonsuz olmalıdır.
@@ -144,9 +144,9 @@ $w_0$ dünyasında tek eleman $a$'dır, bu yüzden $w_0$ içici formülünü anc
 ::: solution exr:fnd-gentzen
 1. Çeşidin $\varphi$'den $\forall x \, \varphi[x/a]$'ya geçen adımı, $a$ üzerinde $\forall a \, \varphi$ veren ${\forall}\mathrm{I}$ olur ve ardından @prop:fnd-renaming önermesindeki yeniden adlandırma gelir. $a$ üzerindeki koşul aynıdır. Çeşidin ${\exists}\mathrm{E}$ adımı, $\exists x \, \varphi[x/a]$'nın $\exists a \, \varphi$'ye yeniden adlandırılması ve bizim $a$ üzerindeki ${\exists}\mathrm{E}$ olur.
 2. Her bağlı bulunuşu başka hiçbir yerde geçmeyen $x, y, \dots$ listesinden bir değişkene, her serbest değişkeni $a, b, \dots$ listesinden bir değişkene yeniden adlandırın. Sonra bir niceleyici kuralının gerektirdiği yerlere yeniden adlandırma adımlarını ekleyin. Bizim kurallarımızın koşulları çeşidinkileri verir, çünkü yeniden adlandırma “açık bir varsayımda serbest” durumunu korur.
-3. Yer değiştirme türetiminde formüller $\exists x \, \forall y \, \varphi$, $\forall y \, \varphi$, $\varphi$, $\exists x \, \varphi$ ve $\forall y \, \exists x \, \varphi$'dir ve her biri varsayımın ya da sonucun bir alt formülüdür. İçkici türetimi $\forall y \, D(y) \vee \neg \forall y \, D(y)$ ve $\neg \exists y \, \neg D(y)$ içerir. Bunlar $\exists x \, (D(x) \to \forall y \, D(y))$'nin alt formüllerinin örnekleri değildir.
+3. Yer değiştirme türetiminde formüller $\exists x \, \forall y \, \varphi$, $\forall y \, \varphi$, $\varphi$, $\exists x \, \varphi$ ve $\forall y \, \exists x \, \varphi$'dir ve her biri varsayımın ya da sonucun bir alt formülüdür. İçici türetimi $\forall y \, D(y) \vee \neg \forall y \, D(y)$ ve $\neg \exists y \, \neg D(y)$ içerir. Bunlar $\exists x \, (D(x) \to \forall y \, D(y))$'nin alt formüllerinin örnekleri değildir.
 :::
 
 ::: solution exr:fnd-vandalen
-$\varphi$ üzerinde tümevarım, bütün $t$ ve $u$ için birlikte. Atomik durum kuralın kendisidir. $\varphi = \neg \chi$ için $t = u$ ve $\neg \chi[t/x]$'dan $\chi[u/x]$'yı varsayın. $u = t$ ile tümevarım hipoteziyle $\chi[t/x]$'yı elde edin ($u = t$, @prop:fnd-equality-derived önermesindeki gibi ${=}\mathrm{E}_{\mathrm{at}}$ kullanan simetriyle gelir) ve $\bot$ çıkar. Öbür bağlaçlar benzerdir. $y$, $t$ ya da $u$ içinde geçmediğinde (yeniden adlandırma buna izin verir) $\varphi = \forall y \, \chi$ için $y$ terimiyle ${\forall}\mathrm{E}$ kuralı $\chi[t/x]$ verir ve tümevarım hipotezi $\chi[u/x]$ verir. $y$, $t = u$ içinde ve $\forall y \, \chi[t/x]$ içinde serbest olmadığından $y$ üzerinde ${\forall}\mathrm{I}$ uygulanabilir. $\exists$ durumu, $y$ üzerinde ${\exists}\mathrm{E}$ ve ${\exists}\mathrm{I}$ kullanır.
+$\varphi$ üzerinde tümevarım, bütün $t$ ve $u$ için birlikte. Atomik durum kuralın kendisidir. $\varphi = \neg \chi$ için $t = u$ ve $\neg \chi[t/x]$ verilmişken $\chi[u/x]$'yı varsayın. $u = t$ ile tümevarım hipoteziyle $\chi[t/x]$'yı elde edin ($u = t$, @prop:fnd-equality-derived önermesindeki gibi ${=}\mathrm{E}_{\mathrm{at}}$ kullanan simetriyle gelir) ve $\bot$ çıkar. Öbür bağlaçlar benzerdir. $y$ ne $t$ ne de $u$ içinde geçtiğinde (yeniden adlandırma buna izin verir) $\varphi = \forall y \, \chi$ için $y$ terimiyle ${\forall}\mathrm{E}$ kuralı $\chi[t/x]$ verir ve tümevarım hipotezi $\chi[u/x]$ verir. $y$, $t = u$ içinde ve $\forall y \, \chi[t/x]$ içinde serbest olmadığından $y$ üzerinde ${\forall}\mathrm{I}$ uygulanabilir. $\exists$ durumu, $y$ üzerinde ${\exists}\mathrm{E}$ ve ${\exists}\mathrm{I}$ kullanır.
 :::

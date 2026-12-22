@@ -146,12 +146,12 @@ $\overline{v}(\psi) = \overline{v}(\psi')$ olacak biçimde bir $v$ seçin ve $\o
 
 ::: solution exr:plf-frege
 1. $a \to (b \to a)$ için 0 değeri $a = 1$ ve $b \to a = 0$ olmasını gerektirir, bu yüzden $a = 0$ olur. İkincisi için 0 değeri $c = 1$ ve $c \to a = 0$ ifadesinden $a = 0$ olmasını gerektirir. O zaman $c \to b = 1$ ifadesi $b = 1$ verir, dolayısıyla $c \to (b \to a) = 1 \to 0 = 0$ olur ve bu, birinci öncülle çelişir. Üçüncüsü için 0 değeri $b = 1$, $d = 1$ ve $a = 0$ olmasını gerektirir ve o zaman $d \to (b \to a)$ değeri 0 olur. Dördüncüsü karşıt terstir (@prop:contrapositive) ve son ikisi çift değillemedir.
-2. Her koşullu önerme, sonucunu ve öncülünü bir çizgiyle birleşen iki satıra koyar, bu yüzden çizim oluşum ağacıdır ve sayfadaki konum parantezlerin işini yapar.
+2. Her koşullu önerme, hükmünü ve hipotezini bir çizgiyle birleşen iki satıra koyar, bu yüzden çizim oluşum ağacıdır ve sayfadaki konum parantezlerin işini yapar.
 3. $\varphi \wedge \psi \equiv \neg (\varphi \to \neg \psi)$, $\varphi \vee \psi \equiv \neg \varphi \to \psi$, $\varphi \leftrightarrow \psi \equiv \neg ((\varphi \to \psi) \to \neg (\psi \to \varphi))$ ve $\bot \equiv \neg (p \to p)$. Formüller üzerinde tümevarımla ve her adımda @prop:plf-replacement kullanılarak, her formül $\neg$ ve $\to$ ile yazılmış bir formüle denktir.
 :::
 
 ::: solution exr:plf-compute-table
 1. Tablolar @exr:plf-tautologies ile uyuşur.
-2. Her $n$ için sayı $2^{n-1}$'dir. @exr:plf-iff-parity gereğince $\overline{v}(\varphi_n) \equiv (n - 1) + v(p_1) + \dots + v(p_n) \pmod 2$ olur ve $2^n$ atamanın tam yarısı her bir çiftliği verir.
+2. Her $n$ için sayı $2^{n-1}$'dir. @exr:plf-iff-parity gereğince $\overline{v}(\varphi_n) \equiv (n - 1) + v(p_1) + \dots + v(p_n) \pmod 2$ olur ve $2^n$ atamanın tam yarısı her bir pariteyi verir.
 3. Süre $n 2^n$ gibi büyür: $n$'nin her 2 artışı süreyi yaklaşık 4 ile çarpar. $n = 20$'den $n = 40$'a çarpan yaklaşık $2 \cdot 2^{20}$, yani iki milyondur. $n = 20$ için bir saniye süren bir tablo, $n = 40$ için yaklaşık 24 gün sürer.
 :::

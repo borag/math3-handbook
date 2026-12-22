@@ -13,7 +13,7 @@ $\mathsf{PA}$'nın her aksiyomu $\mathfrak{N}$ içinde doğrudur, bu yüzden $\m
 $b \geq 2$ olsun. Her $n \geq 1$ sayısı, $e_k > \dots > e_1$ ve $1 \leq d_i < b$ olmak üzere $d_k b^{e_k} + \dots + d_1 b^{e_1}$ toplamıdır. Her $e_i$ üssünü aynı biçimde, onların üslerini de aynı biçimde yazarsak, $n$ için $b$'den büyük hiçbir sayının görünmediği bir gösterim elde ederiz.
 
 ::: definition def:pa-goodstein (Goodstein dizisi)
-$n$'nin *kalıtsal $b$ tabanlı gösterimi*, $n$'yi $1 \leq d < b$ olan $d \cdot b^{e}$ terimlerinin toplamı olarak yazar ve her $e$ üssünü de sırayla kalıtsal $b$ tabanlı gösterimle yazar. Bu gösterimdeki her $b$ yerine $b + 1$ konunca elde edilen sayıya $\beta_b(n)$ diyelim. $m$'den başlayan **Goodstein dizisi** (Goodstein sequence), $g_0 = m$ ve $g_k > 0$ iken $g_{k + 1} = \beta_{k + 2}(g_k) - 1$ ile tanımlanır. Dizi $0$'a ulaşınca durur.
+$n$'nin *kalıtsal $b$ tabanlı gösterimi*, $n$'yi $1 \leq d < b$ olan $d \cdot b^{e}$ terimlerinin toplamı olarak yazar ve her $e$ üssünü de yine kalıtsal $b$ tabanlı gösterimle yazar. Bu gösterimdeki her $b$ yerine $b + 1$ konunca elde edilen sayıya $\beta_b(n)$ diyelim. $m$'den başlayan **Goodstein dizisi** (Goodstein sequence), $g_0 = m$ ve $g_k > 0$ iken $g_{k + 1} = \beta_{k + 2}(g_k) - 1$ ile tanımlanır. Dizi $0$'a ulaşınca durur.
 :::
 
 ::: example ex:pa-hereditary (Kalıtsal gösterim)
@@ -83,7 +83,7 @@ $\mathsf{PA}$'nın sayılabilir bir modeline $\mathbb{N}$ evreni verilebilir. O 
 $\mathfrak{M}$, evreni $\mathbb{N}$ olan ve $\mathsf{PA}$'nın standart olmayan bir modeli olsun. O zaman ne $+^{\mathfrak{M}}$ ne de $\cdot^{\mathfrak{M}}$ hesaplanabilirdir [@kaye1991].
 :::
 
-Yani standart olmayan modellerin var olduğunu ispatlayabiliriz ama onlardan birini bir program olarak yazamayız. İspat, hiçbir programın karar veremediği bir kümeyi standart olmayan tek bir elemana kodlamak için taşmayı kullanır. F5 hesaplanabilir fonksiyonları tanımlar.
+Yani standart olmayan modellerin var olduğunu ispatlayabiliriz ama onlardan birini bir program olarak yazamayız. İspat, hiçbir programın karar veremediği bir kümeyi standart olmayan bir elemana kodlamak için taşmayı kullanır. F5 hesaplanabilir fonksiyonları tanımlar.
 
 Bu sonuçlar $\mathsf{PA}$'yı orta bir konumda bırakır. Pratikte karşılaşılan aritmetik yasalarını ispatlar ve her sınırlı cümleye karar verir. Ama her cümleye karar vermez. Goodstein teoremi ve Paris-Harrington teoremi doğrudur ve $\mathsf{PA}$ içinde ispatlanamaz. Bölüm 11, bunun bu aksiyomlara özgü bir kusur olmadığını gösterir. Doğru aksiyomlardan oluşan ve bir programın listeleyebildiği her küme, doğru bir cümleyi ispatsız bırakır.
 

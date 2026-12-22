@@ -10,14 +10,14 @@ reviewed_by: ""
 
 ::: answer chk:pa-two-kinds
 1. $\mathbb{N}$ üzerinde ardıl fonksiyonu birebirdir ve $\infty$'u kendisine gönderir. Bu yüzden birebirdir ve $0$ bir değer değildir. Tümevarım aksiyomu sağlanmaz: $\mathbb{N}$, $0$'ı içerir ve $s$ altında kapalıdır ama $\infty$'u içermez.
-2. Cümle $\bigl( (0 = 0 \vee \exists y \, (0 = S(y))) \wedge \forall x \, (\varphi(x) \to \varphi(S(x))) \bigr) \to \forall x \, \varphi(x)$ cümlesidir. Sonucu doğru olduğu için $\mathfrak{N}$ içinde doğrudur: her $n$, $0$'dır ya da $m + 1$ biçimindedir.
+2. Cümle $\bigl( (0 = 0 \vee \exists y \, (0 = S(y))) \wedge \forall x \, (\varphi(x) \to \varphi(S(x))) \bigr) \to \forall x \, \varphi(x)$ cümlesidir. Hükmü doğru olduğu için $\mathfrak{N}$ içinde doğrudur: her $n$, $0$'dır ya da $m + 1$ biçimindedir.
 3. $\bar{b}$ parametreleriyle $\mathrm{I}_\varphi$ cümlesi $\forall \bar{y}$ ile başlar ve $\mathfrak{N}$ içinde doğrudur. Bu yüzden her $\bar{b}$ seçimi için $\mathfrak{M}$ içinde de geçerlidir. $\varphi(x, \bar{b})$, $A$ kümesini tanımlasaydı $0$'da geçerli olurdu ve $x$'ten $S(x)$'e geçerdi. Böylece $\mathrm{I}_\varphi$ onun $c$'de de geçerli olmasını sağlardı.
 :::
 
 ::: answer chk:pa-axioms
 1. $\bar{1} + \bar{1} = \bar{1} + S(0) = S(\bar{1} + 0)$ eşitliği Q5 ile, $S(\bar{1} + 0) = S(\bar{1}) = \bar{2}$ eşitliği Q4 ile gelir.
 2. $S(-1) = 0$ olduğu için Q1 sağlanmaz. Q8 sıralamayı vermez: $x + S(z) = y$ denkleminin $\mathbb{Z}$ içinde her $x$ ve $y$ için $z = y - x - 1$ çözümü vardır. Bu yüzden Q8, her ikili için $x < y$'yi doğru kılardı.
-3. $\mathrm{I}_\varphi$ cümlesi $\forall y \, \bigl( (y + 0 = 0 + y \wedge \forall x \, (y + x = x + y \to y + S(x) = S(x) + y)) \to \forall x \, (y + x = x + y) \bigr)$ cümlesidir. Bir modelde sabit bir $y$ için, $y$ ile değişen $x$'lerin kümesinden söz eder.
+3. $\mathrm{I}_\varphi$ cümlesi $\forall y \, \bigl( (y + 0 = 0 + y \wedge \forall x \, (y + x = x + y \to y + S(x) = S(x) + y)) \to \forall x \, (y + x = x + y) \bigr)$ cümlesidir. Bir modelde sabit bir $y$ için, $y$ ile değişmeli olan $x$'lerin kümesinden söz eder.
 :::
 
 ::: answer chk:pa-proves
@@ -86,13 +86,13 @@ reviewed_by: ""
 
 ::: solution exr:pa-sigma-one
 1. Tanık $x = 4$'tür: $16 = 8 + 8$. $\bar{4} \cdot \bar{4} = \bar{2} \cdot \bar{4} + \bar{8}$ formülü sınırlıdır ve doğrudur. Bu yüzden $\mathsf{Q}$ onu ispatlar ve böylece $\sigma$'yı da ispatlar.
-2. @prop:pa-q-not-commutative modelinde $S(a) = a$. Yani $\mathsf{Q}$'nun bu modeli cümleyi sağlar ve $\mathsf{Q}$ onun değillemesini ispatlamaz. Yani $\mathsf{Q}$ her doğru $\Sigma_1$ cümlesini ispatlar ama her yanlış cümleyi çürütmez.
+2. @prop:pa-q-not-commutative modelinde $S(a) = a$. Yani $\mathsf{Q}$'nun bu modeli cümleyi sağlar ve $\mathsf{Q}$ onun değillemesini ispatlamaz. Yani $\mathsf{Q}$ her doğru $\Sigma_1$ cümlesini ispatlar ama yanlış olanların hepsini çürütmez.
 3. Evet, @exr:pa-successor gereğince.
 :::
 
 ::: solution exr:pa-no-sup
 1. Standart olmayan her $c$, standart kısmın bir üst sınırıdır (@prop:pa-standard-initial). @chk:pa-nonstandard gereğince standart olmayan $c - \bar{1}$ de öyledir. Yani hiçbir üst sınır en küçük değildir. Standart bir eleman üst sınır değildir, çünkü ardılı standarttır.
-2. $c$ en küçük olsaydı $c - \bar{1}$ daha küçük ve standart olmayan bir üst sınır olurdu.
+2. $c$ en küçük olsaydı $c - \bar{1}$ daha küçük ve standart olmayan bir eleman olurdu.
 3. En küçük sayı ilkesi yalnızca bir formülle tanımlanan kümelere uygulanır. Standart olmayan elemanların kümesi tanımlanabilir değildir (@prop:pa-standard-not-definable).
 :::
 
@@ -121,7 +121,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pa-underspill
-1. $\varphi$ her sınırın ötesinde standart elemanlarda sağlanmasaydı, $\chi(x)$ yerine $\exists y \, (x \leq y \wedge \neg \varphi(y, \bar{b}))$ alın. O zaman $\chi$ her standart elemanda geçerlidir. Taşmaya göre $\chi$ standart olmayan bir $c$'de geçerlidir. Yani $\neg \varphi$, $c \leq y$ olan bir $y$'de geçerlidir ve bu $y$ standart değildir. Bu, varsayımla çelişir.
+1. Her sınırın ötesinde $\varphi$'nin sağlanmadığı standart elemanlar olsaydı, $\chi(x)$ yerine $\exists y \, (x \leq y \wedge \neg \varphi(y, \bar{b}))$ alın. O zaman $\chi$ her standart elemanda geçerlidir. Taşmaya göre $\chi$ standart olmayan bir $c$'de geçerlidir. Yani $\neg \varphi$, $c \leq y$ olan bir $y$'de geçerlidir ve bu $y$ standart değildir. Bu, varsayımla çelişir.
 2. $\chi(x)$ ipucundaki formül olsun. Her standart $\bar{n}$'de, standart bir $y \geq \bar{n}$ ile geçerlidir. Taşmaya göre standart olmayan bir $c$'de geçerlidir. O zaman $\varphi$, standart olmayan bir $y \geq c$'de geçerlidir.
 :::
 
@@ -152,5 +152,5 @@ $n$, $k$ ve $m$ için her $N$'nin kötü bir $C_N$ boyaması olduğunu varsayın
 :::
 
 ::: solution exr:pa-tennenbaum
-$p_n$, $n$-inci asal olsun. Her $N$ için şu cümle $\mathfrak{N}$ içinde doğrudur ve $\Sigma_1$'dir: $n \in A$, $n < N$ için $p_n \mid c$ ve $n \in B$, $n < N$ için $p_n \nmid c$ olan bir $c$ vardır. $A$ ve $B$'yi bir sınıra kadar sıralayan bir formülle yazılınca taşma, bütün standart $n$ için işe yarayan tek bir $c$ verir. $C$, $p_n \mid c$ olan $n$'lerin kümesi olsun. O zaman $A \subseteq C$ ve $C \cap B = \emptyset$. $+^{\mathfrak{M}}$ hesaplanabilir olsaydı, $r < p_n$ olmak üzere $c = q \cdot p_n + r$, $q$ ve $r$ üzerinde arama yapılarak bulunabilirdi ve $q \cdot p_n$, $q$'nun $p_n$ kopyasının toplamı olarak hesaplanırdı. Yani $C$ karar verilebilir olurdu ve bu $A$ ile $B$'nin seçimiyle çelişirdi. [@kaye1991], $A$ ve $B$'yi sıralayan formül de dâhil ayrıntıları verir.
+$p_n$, $n$-inci asal olsun. Her $N$ için şu cümle $\mathfrak{N}$ içinde doğrudur ve $\Sigma_1$'dir: $n \in A$, $n < N$ için $p_n \mid c$ ve $n \in B$, $n < N$ için $p_n \nmid c$ olan bir $c$ vardır. $A$ ve $B$'yi bir sınıra kadar listeleyen bir formülle yazılınca taşma, bütün standart $n$ için işe yarayan bir $c$ verir. $C$, $p_n \mid c$ olan $n$'lerin kümesi olsun. O zaman $A \subseteq C$ ve $C \cap B = \emptyset$. $+^{\mathfrak{M}}$ hesaplanabilir olsaydı, $r < p_n$ olmak üzere $c = q \cdot p_n + r$, $q$ ve $r$ üzerinde arama yapılarak bulunabilirdi ve $q \cdot p_n$, $q$'nun $p_n$ kopyasının toplamı olarak hesaplanırdı. Yani $C$ karar verilebilir olurdu ve bu $A$ ile $B$'nin seçimiyle çelişirdi. [@kaye1991], $A$ ve $B$'yi listeleyen formül de dâhil ayrıntıları verir.
 :::

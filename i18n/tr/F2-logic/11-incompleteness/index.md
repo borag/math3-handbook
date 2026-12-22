@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 10, $\mathsf{PA}$'nın aritmetiğin yasalarını ispatladığını gösterdi ve $\mathsf{PA}$'nın ispatlamadığı iki doğru cümleyi belirtti. Bu bölüm, hiçbir listelenebilir aksiyom kümesinin aritmetiğin bütün doğru cümlelerini ispatlayamadığını açıklıyor. Yöntemin üç adımı var. Formüller ve türetimler sayı olur. Formüller ve türetimler hakkındaki önermeler de sayılar hakkındaki önermeler olur ve bunları $\mathcal{L}_A$'nın formülleri ifade edebilir. Son olarak bir formül kendi sayısı hakkında konuşturulabilir ve “Ben ispatlanabilir değilim” diyen cümleye karar verilemez.
+Bölüm 10, $\mathsf{PA}$'nın aritmetiğin yasalarını ispatladığını gösterdi ve $\mathsf{PA}$'nın ispatlamadığı iki doğru cümleyi belirtti. Bu bölüm, hiçbir listelenebilir aksiyom kümesinin aritmetiğin bütün doğru cümlelerini neden ispatlayamadığını açıklıyor. Yöntemin üç adımı var. Formüller ve türetimler sayı olur. Formüller ve türetimler hakkındaki önermeler de sayılar hakkındaki önermeler olur ve bunları $\mathcal{L}_A$'nın formülleri ifade edebilir. Son olarak bir formül kendi sayısı hakkında konuşturulabilir ve “Ben ispatlanabilir değilim” diyen cümleye karar verilemez.
 
 ::: figure fig:inc-opening {fig=f2-inc-opening width=0.95}
 Sayılarla kodlama. Bir formül, sembollerden oluşan bir dizgidir. Her sembolün bir kodu vardır ve formül, sembollerinin $a_1, a_2, a_3, \dots$ kodlarından kurulan $2^{a_1 + 1} 3^{a_2 + 1} 5^{a_3 + 1} \cdots$ sayısını alır. Bir türetim, formüllerden oluşan bir ağaçtır ve formüllerinin sayılarından aynı biçimde kurulan bir sayı alır: kodların kodu.
 :::
 
-@fig:inc-opening kodlamayı gösteriyor. @sec:inc-numbering her formüle ve her türetime bir sayı verir ve bir programın türetimleri bu sayılar üzerinden denetlediğini gösterir. @sec:inc-beta, $+$ ve $\cdot$ içeren bir formülün sonlu sayı dizileri hakkında konuşabildiğini gösterir. @sec:inc-representable, bir formülün $\mathsf{Q}$'da bir fonksiyonu ne zaman temsil ettiğini tanımlar ve her hesaplanabilir fonksiyonun temsil edildiğini belirtir. @sec:inc-diagonal, kendileri hakkında konuşan cümleler veren köşegen lemmasını ispatlar. @sec:inc-tarski, $\mathfrak{N}$'deki doğruluğun $\mathfrak{N}$'de tanımlanamadığını ispatlar. @sec:inc-statements, iki eksiklik teoremini ispatsız verilen iki sonuçtan ispatlar. @sec:inc-road teoremlerin neleri söylemediğini sıralar, ispatlanabilirliğin karar verilebilir olmadığını ispatlar ve F5 Hesaplanabilirlik cildinin neleri ispatladığını sıralar.
+@fig:inc-opening kodlamayı gösteriyor. @sec:inc-numbering her formüle ve her türetime bir sayı verir ve bir programın türetimleri bu sayılar üzerinden denetlediğini gösterir. @sec:inc-beta, $+$ ve $\cdot$ içeren bir formülün sonlu sayı dizileri hakkında konuşabildiğini gösterir. @sec:inc-representable, bir formülün $\mathsf{Q}$'da bir fonksiyonu ne zaman temsil ettiğini tanımlar ve her hesaplanabilir fonksiyonun temsil edildiğini belirtir. @sec:inc-diagonal, kendileri hakkında konuşan cümleler veren köşegen lemmasını ispatlar. @sec:inc-tarski, $\mathfrak{N}$'deki doğruluğun $\mathfrak{N}$'de tanımlanamadığını ispatlar. @sec:inc-statements, iki eksiklik teoremini ispatsız verilen iki sonuçtan ispatlar. @sec:inc-road teoremlerin neleri söylemediğini listeler, ispatlanabilirliğin karar verilebilir olmadığını ispatlar ve F5 Hesaplanabilirlik cildinin neleri ispatladığını listeler.
 
 Bu bölümdeki bazı sonuçlar ispatsız belirtilir, çünkü ispatları bir programın tam tanımını gerektirir. Böyle her sonuç “ispatsız” diye işaretlenir. Bunları kullanan ispatlar, bu sonuçlar ispatlandığında tamdır.
 
@@ -20,7 +20,7 @@ Bu bölümdeki bazı sonuçlar ispatsız belirtilir, çünkü ispatları bir pro
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- kısa bir formülün Gödel sayısını hesaplamak ve bir sayıyı bir formüle çözmek;
+- kısa bir formülün Gödel numarasını hesaplamak ve bir sayıyı bir formüle çözmek;
 - sonlu bir diziyi iki sayıyla kodlamak için Gödel'in $\beta$ fonksiyonunu kullanmak;
 - bir fonksiyonun ya da kümenin $\mathsf{Q}$'da temsil edilebilir olmasının ne demek olduğunu söylemek;
 - köşegen lemmasını, yerine koymanın temsil edilebilirliğinden ispatlamak;

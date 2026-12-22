@@ -49,7 +49,7 @@ $\{c, f, R\}$ dili için tablolarla verilen $\mathfrak{A}$ yapısı. $c^{\mathfr
 $\{E\}$ dili için, evreni $\{a, b, c, d\}$ ve dört ayrıtı olan $\mathfrak{G}$ yapısı. Tek bir ikili bağıntı sembolü için bir yapı yönlü bir çizgedir ve yönlü bir çizge $\{E\}$ için bir yapıdır.
 :::
 
-Sonlu bir yapı, sonlu miktarda veridir. $A$'nın $n$ elemanı varsa, evreni $A$ olan ve $\{c, f, R\}$ için olan bir yapıda $c$ için $n$ elemandan biri, $f$ için $n^n$ fonksiyondan biri ve $R$ için $2^{n^2}$ bağıntıdan biri seçilir. Yani bunlardan $n \cdot n^n \cdot 2^{n^2}$ tane vardır, bu da $n = 4$ için $67\,108\,864$ eder. Bu yapıların çoğu yalnızca elemanların adlarında ayrılır; @sec:fol-isomorphism kısmı onları izomorfizma farkıyla sayar.
+Sonlu bir yapı, sonlu miktarda veridir. $A$'nın $n$ elemanı varsa, evreni $A$ olan ve $\{c, f, R\}$ için olan bir yapıda $c$ için $n$ elemandan biri, $f$ için $n^n$ fonksiyondan biri ve $R$ için $2^{n^2}$ bağıntıdan biri seçilir. Yani bunlardan $n \cdot n^n \cdot 2^{n^2}$ tane vardır, bu da $n = 4$ için $67\,108\,864$ eder. Bu yapıların birçoğu yalnızca elemanların adlarında ayrılır; @sec:fol-isomorphism kısmı onları izomorfizma farkıyla sayar.
 
 ## Bir küme, çok yapı
 
@@ -60,7 +60,7 @@ Bir $\mathcal{L}'$ diline ait bir yapı, her daha küçük $\mathcal{L} \subsete
 examples/F2/fol paketinde `Structure` tipi, evreni $\{0, 1, \dots, n - 1\}$ olan sonlu bir yapıyı saklar. Tipte $n$ büyüklüğü ve fonksiyon ile bağıntı sembollerinden eleman listeleri üzerindeki Go fonksiyonlarına giden eşlemeler vardır; bir sabit sembolü de argümanı olmayan bir fonksiyon sembolüdür. Testler $\mathbb{Z}_5$'i, $\mathfrak{A}$ yapısını, $\mathfrak{G}$ çizgesini ve dört elemanlı sıralamayı bu yolla kurar.
 
 ::: check chk:fol-structures
-1. $\mathfrak{A}$ içinde $f^{\mathfrak{A}}(f^{\mathfrak{A}}(c^{\mathfrak{A}}))$ değerini hesaplayın ve $(b, 2) \in R^{\mathfrak{A}}$ olan $b$ elemanlarını sıralayın.
+1. $\mathfrak{A}$ içinde $f^{\mathfrak{A}}(f^{\mathfrak{A}}(c^{\mathfrak{A}}))$ değerini hesaplayın ve $(b, 2) \in R^{\mathfrak{A}}$ olan $b$ elemanlarını listeleyin.
 2. $\{<\}$ dili için evreni $\{0, 1, 2\}$ olan kaç yapı vardır? Bunlardan kaçı $<$ sembolünü katı tam sıralama olarak yorumlar?
 3. $\{c, f, R\}$ için evreni $\varnothing$ olan bir yapı var mıdır? Evreni tek elemanlı olan var mıdır?
 :::

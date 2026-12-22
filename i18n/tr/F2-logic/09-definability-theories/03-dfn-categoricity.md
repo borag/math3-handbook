@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sonsuz bir modeli olan bir teorinin her sonsuz büyüklükte modeli vardır (@cor:lsk-no-fixed-size), bu yüzden böyle bir teori tek bir sonsuz yapıyı izomorfizma farkıyla tanımlayamaz. Yine de tek bir büyüklükteki modelleri izomorfizma farkıyla tanımlayabilir. Bu kısım, bu daha zayıf özelliğin bir teoriyi tam yapmaya yettiğini gösterir.
+Sonsuz bir modeli olan bir teorinin her sonsuz büyüklükte modeli vardır (@cor:lsk-no-fixed-size), bu yüzden böyle bir teori bir sonsuz yapıyı izomorfizma farkıyla betimleyemez. Yine de belli bir büyüklükteki modelleri izomorfizma farkıyla betimleyebilir. Bu kısım, bu daha zayıf özelliğin bir teoriyi tam yapmaya yettiğini gösterir.
 
 ## Yoğun doğrusal sıralamalar
 
@@ -32,7 +32,7 @@ $(A, <)$ ve $(B, <)$ birer $\mathrm{DLO}$ modeli, $p$ de $A$'dan $B$'ye bir sonl
 :::
 
 ::: proof
-$p$'nin tanım kümesi $\{c_1, \dots, c_k\}$ ve $c_1 < \dots < c_k$ olsun, böylece $p(c_1) < \dots < p(c_k)$ olur. Bir $i$ için $a = c_i$ ise $b = p(c_i)$ alın. Değilse $a$ aralıklardan birine düşer: $c_1$'in altına, $c_i$ ile $c_{i + 1}$ arasına ya da $c_k$'nin üstüne. $b$'yi $B$'deki karşılık gelen aralıktan seçin: $p(c_1)$'in altından, ki $B$'nin en küçük elemanı olmadığı için böyle bir $b$ vardır; ya $p(c_i)$ ile $p(c_{i + 1})$ arasından kesin olarak, ki $B$ yoğun olduğu için böyle bir $b$ vardır; ya da $p(c_k)$'nin üstünden. $k = 0$ ise her $b$ işe yarar. Bu durumda $b$, $p(c_i)$'lere göre $a$'nın $c_i$'lere göre konumuyla aynı konumdadır, bu yüzden genişletilmiş dönüşüm sıralamayı korur. İkinci iddia, $A$ ile $B$'nin yeri değiştirilerek ve $p^{-1}$'e uygulanarak aynı yolla çıkar.
+$p$'nin tanım kümesi $\{c_1, \dots, c_k\}$ ve $c_1 < \dots < c_k$ olsun, böylece $p(c_1) < \dots < p(c_k)$ olur. Bir $i$ için $a = c_i$ ise $b = p(c_i)$ alın. Değilse $a$ aralıklardan birine düşer: $c_1$'in altına, $c_i$ ile $c_{i + 1}$ arasına ya da $c_k$'nin üstüne. $b$'yi $B$'deki karşılık gelen aralıktan seçin: ya $p(c_1)$'in altından, ki $B$'nin en küçük elemanı olmadığı için böyle bir $b$ vardır; ya $p(c_i)$ ile $p(c_{i + 1})$ arasından (uçlar hariç), ki $B$ yoğun olduğu için böyle bir $b$ vardır; ya da $p(c_k)$'nin üstünden. $k = 0$ ise her $b$ işe yarar. Bu durumda $b$, $p(c_i)$'lere göre $a$'nın $c_i$'lere göre konumuyla aynı konumdadır, bu yüzden genişletilmiş dönüşüm sıralamayı korur. İkinci iddia, $A$ ile $B$'nin yeri değiştirilerek ve $p^{-1}$'e uygulanarak aynı yolla çıkar.
 :::
 
 ::: theorem thm:dfn-cantor (Sayılabilir yoğun sıralamalar için Cantor teoremi)
@@ -40,7 +40,7 @@ $\mathrm{DLO}$'nun sayılabilir herhangi iki modeli izomorftur. Dolayısıyla u�
 :::
 
 ::: proof
-$(A, <)$ ve $(B, <)$ sayılabilir modeller olsun. Bunlar sonsuzdur, bu yüzden $A = \{a_0, a_1, a_2, \dots\}$ ve $B = \{b_0, b_1, b_2, \dots\}$ diye sıralayabiliriz. Boş dönüşüm $p_0$ ile başlayarak $p_0 \subseteq p_1 \subseteq p_2 \subseteq \cdots$ sonlu kısmi izomorfizmalarını kurarız.
+$(A, <)$ ve $(B, <)$ sayılabilir modeller olsun. Bunlar sonsuzdur, bu yüzden $A = \{a_0, a_1, a_2, \dots\}$ ve $B = \{b_0, b_1, b_2, \dots\}$ diye listeleyebiliriz. Boş dönüşüm $p_0$ ile başlayarak $p_0 \subseteq p_1 \subseteq p_2 \subseteq \cdots$ sonlu kısmi izomorfizmalarını kurarız.
 
 - *İleri.* $2n + 1$. adımda $a$, $A$'nın listesinde $p_{2n}$'nin tanım kümesinde olmayan ilk eleman olsun. @lem:dfn-extension ile $p_{2n + 1} = p_{2n} \cup \{(a, b)\}$ bir sonlu kısmi izomorfizma olacak biçimde bir $b$ seçin.
 - *Geri.* $2n + 2$. adımda $b$, $B$'nin listesinde $p_{2n + 1}$'in görüntü kümesinde olmayan ilk eleman olsun. $p_{2n + 2} = p_{2n + 1} \cup \{(a, b)\}$ bir sonlu kısmi izomorfizma olacak biçimde bir $a$ seçin.
@@ -66,7 +66,7 @@ $K$ sonsuz bir küme olsun. Bir $T$ teorisinin, evreni $K$ ile birebir eşlenebi
 ::: lean def:dfn-categorical
 :::
 
-@thm:dfn-cantor gereğince $\mathrm{DLO}$ sayılabilir kategoriktir. $\mathbb{R}$'nin büyüklüğünde kategorik değildir. $(\mathbb{R}, <)$ ve olağan sıralamasıyla $\mathbb{R} \setminus \{0\}$ ikisi de birer modeldir ve ikisi de $\mathbb{R}$'nin büyüklüğündedir. $(\mathbb{R}, <)$'de üst sınırı olan her boş olmayan kümenin en küçük üst sınırı vardır. İkinci sıralamada negatif sayılar kümesinin üst sınırı $1$'dir ama en küçük üst sınırı yoktur. Bir izomorfizma en küçük üst sınırları korur, bu yüzden iki sıralama izomorf değildir.
+@thm:dfn-cantor gereğince $\mathrm{DLO}$ sayılabilir kategoriktir. $\mathbb{R}$'nin büyüklüğünde kategorik değildir. $(\mathbb{R}, <)$ ve olağan sıralamasıyla $\mathbb{R} \setminus \{0\}$ ikisi de birer modeldir ve ikisi de $\mathbb{R}$'nin büyüklüğündedir. $(\mathbb{R}, <)$'de üst sınırı olan her boş olmayan kümenin en küçük üst sınırı vardır. İkinci sıralamada $1$, negatif sayılar kümesinin bir üst sınırıdır ama bu kümenin en küçük üst sınırı yoktur. Bir izomorfizma en küçük üst sınırları korur, bu yüzden iki sıralama izomorf değildir.
 
 ::: theorem thm:dfn-vaught (Vaught testi)
 $\mathcal{L}$ sayılabilir olsun. $T$, $\mathcal{L}$ dilinde bir modeli olan, sonlu modeli olmayan ve bir sonsuz $K$ kümesinin büyüklüğünde kategorik olan bir teori olsun. O zaman $T$ tamdır.

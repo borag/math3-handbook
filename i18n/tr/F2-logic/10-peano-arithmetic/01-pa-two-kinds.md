@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1, doğal sayıları bir başlangıç $z$ ve bir ardıl fonksiyonu $s$ ile tanımlar. Bir Peano sistemi (@def:peano-system), $z \in P$ olan ve $s \colon P \to P$ fonksiyonunun birebir olduğu, $z$'nin $s$'nin bir değeri olmadığı ve tümevarım aksiyomunun geçerli olduğu bir $P$ kümesidir:
+F1, doğal sayıları bir başlangıç $z$ ve bir ardıl fonksiyonu $s$ ile betimler. Bir Peano sistemi (@def:peano-system), $z \in P$ olan ve $s \colon P \to P$ fonksiyonunun birebir olduğu, $z$'nin $s$'nin bir değeri olmadığı ve tümevarım aksiyomunun geçerli olduğu bir $P$ kümesidir:
 
 $$ \text{her } A \subseteq P \text{ için: } z \in A \text{ ise ve } s(n) \in A \text{, her } n \in A \text{ için geçerliyse } A = P . $$
 
@@ -32,7 +32,7 @@ Bölüm 8, bütün sayı terimlerinin üstünde bir $c$ elemanı olan, $\operato
 Sol: bir Peano sisteminde, başlangıcı içeren ve ardıl altında kapalı olan her küme bütün kümedir. Sağ: standart olmayan bir $\mathfrak{M}$ modelinde, sayı terimlerinin değerlerinden oluşan $A$ kümesi $0$'ı içerir ve $S$ altında kapalıdır, ama $c$'yi ve ona yakın elemanları içermez. Birinci mertebeden tümevarım $A$ için geçerli değildir, çünkü hiçbir formül onu tanımlamaz.
 :::
 
-İki tür aksiyom farklı amaçlara hizmet eder. F1'in aksiyomları $\mathbb{N}$'yi tam olarak tanımlar, ama bunların dilinde kümeler için değişkenler vardır ve bu dil için tam bir ispat sistemi yoktur. Birinci mertebeden aksiyomların Bölüm 6'daki ispat sistemi vardır ve bu sistem, Bölüm 7'de gösterildiği gibi tamdır. Ama kompaktlık nedeniyle bu aksiyomların $\mathbb{N}$'ye izomorf olmayan modelleri vardır. Bu bölüm birinci mertebeden aksiyomları ve onların modellerini inceler.
+İki tür aksiyom farklı amaçlara hizmet eder. F1'in aksiyomları $\mathbb{N}$'yi tam olarak betimler, ama bunların dilinde kümeler için değişkenler vardır ve bu dil için tam bir ispat sistemi yoktur. Birinci mertebeden aksiyomların Bölüm 6'daki ispat sistemi vardır ve bu sistem, Bölüm 7'de gösterildiği gibi tamdır. Ama kompaktlık nedeniyle bu aksiyomların $\mathbb{N}$'ye izomorf olmayan modelleri vardır. Bu bölüm birinci mertebeden aksiyomları ve onların modellerini inceler.
 
 ::: check chk:pa-two-kinds
 1. $\mathfrak{A} = (\mathbb{N} \cup \{\infty\}, 0, s)$ olsun; burada $s(n) = n + 1$ ve $s(\infty) = \infty$. @def:peano-system içindeki aksiyomlardan hangileri sağlanmaz?

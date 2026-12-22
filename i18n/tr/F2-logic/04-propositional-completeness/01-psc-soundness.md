@@ -39,9 +39,9 @@ ${\to}\mathrm{I}$ durumu, iddianın neden yalnızca $\Gamma$ hakkında değil, a
 
 ## Bir formülün türetilemediğini göstermek
 
-Sağlamlık, bütün türetimler hakkındaki bir soruyu tek bir atama hakkındaki bir soruya çevirir. $\Gamma \nvdash \varphi$ olduğunu ispatlamak için türetimleri sıralayamayız, çünkü sonsuz sayıda türetim vardır. Ama $\Gamma$'yı sağlayan ve $\varphi$'ye $0$ değerini veren bir $v$ ataması bulursak $\Gamma \not\models \varphi$ olur ve sağlamlık bize $\Gamma \nvdash \varphi$ verir. Böyle bir $v$, bir *karşı modeldir*.
+Sağlamlık, bütün türetimler hakkındaki bir soruyu tek bir atama hakkındaki bir soruya çevirir. $\Gamma \nvdash \varphi$ olduğunu ispatlamak için türetimleri listeleyemeyiz, çünkü sonsuz sayıda türetim vardır. Ama $\Gamma$'yı sağlayan ve $\varphi$'ye $0$ değerini veren bir $v$ ataması bulursak $\Gamma \not\models \varphi$ olur ve sağlamlık bize $\Gamma \nvdash \varphi$ verir. Böyle bir $v$, bir *karşı modeldir*.
 
-::: example ex:psc-converse (Ters yön türetilemez)
+::: example ex:psc-converse (Türetilemeyen bir karşıt önerme)
 $p$, $p \to q$ ve $q$'dan türetilebilir mi? Türkçe okunduğunda bu, “yağmur yağarsa sokak ıslanır; sokak ıslak; öyleyse yağmur yağıyor” adımıdır ve geçerli değildir. $v(p) = 0$, $v(q) = 1$ ataması $p \to q$ ve $q$'ya $1$, $p$'ye $0$ değerini verir. Yani $p \to q, q \not\models p$ olur ve sağlamlıkla $p \to q, q \nvdash p$ olur. @fig:psc-countermodel tabloyu gösteriyor, karşı model üçüncü satırdadır.
 :::
 
@@ -49,7 +49,7 @@ $p$, $p \to q$ ve $q$'dan türetilebilir mi? Türkçe okunduğunda bu, “yağmu
 İki varsayım $p \to q$ ve $q$ ile $p$ sonucunun tablosu. İki varsayımın da $1$ değerini aldığı satırlarda, bir sonuç olması için sonucun $1$ değerini alması gerekir. İşaretli $p = 0$, $q = 1$ satırı bunu bozar. Bu bir karşı modeldir ve sağlamlıkla $p \to q$ ve $q$'dan $p$'nin hiçbir türetimi yoktur.
 :::
 
-Aynı yöntem, Bölüm 3'ün kurallarının hiçbir varsayım olmadan $\bot$'ı türetemeyeceğini de ispatlar: her atama $\bot$'a $0$ değerini verir. Bir karşı model, türetilemezliğin kısa bir sertifikasıdır, tıpkı bir türetimin türetilebilirliğin sertifikası olması gibi. Bir program karşı modeli arayarak bulur. Bölüm 2'nin araçlarıyla $\Gamma \cup \{\neg \varphi\}$ kümesinin sağlanabilir olup olmadığını sorar (@prop:plf-consequence-unsat).
+Aynı yöntem, Bölüm 3'ün kurallarının hiçbir varsayım olmadan $\bot$'u türetemeyeceğini de ispatlar: her atama $\bot$'a $0$ değerini verir. Bir karşı model, türetilemezliğin kısa bir sertifikasıdır, tıpkı bir türetimin türetilebilirliğin sertifikası olması gibi. Bir program karşı modeli arayarak bulur. Bölüm 2'nin araçlarıyla $\Gamma \cup \{\neg \varphi\}$ kümesinin sağlanabilir olup olmadığını sorar (@prop:plf-consequence-unsat).
 
 ::: algorithm alg:psc-countermodel (Karşı model araması)
 Girdi: sonlu bir $\Gamma$ formül kümesi ve bir $\varphi$ formülü. Çıktı: $\Gamma$'yı sağlayan ve $\overline{v}(\varphi) = 0$ olan bir $v$ ataması ya da $\Gamma \models \varphi$ cevabı.
@@ -114,6 +114,6 @@ Solda: $0$, $\tfrac{1}{2}$ ve $1$ değerleri üzerinde $a \to b$ tablosu. Dört 
 
 ::: check chk:psc-soundness
 1. $p \vee q \nvdash p \wedge q$ olduğunu gösteren bir karşı model bulun.
-2. @thm:psc-soundness ispatında hangi durum, $\bot$'ın her atama altında yanlış olmasını kullanır?
+2. @thm:psc-soundness ispatında hangi durum, $\bot$'un her atama altında yanlış olmasını kullanır?
 3. $\neg \neg (p \vee \neg p)$ ifadesinin $w(p) = \tfrac{1}{2}$ altındaki değerini hesaplayın. Sonuç, Bölüm 3'teki $\vdash_{\mathrm{i}} \neg \neg (p \vee \neg p)$ ile uyuşuyor mu?
 :::

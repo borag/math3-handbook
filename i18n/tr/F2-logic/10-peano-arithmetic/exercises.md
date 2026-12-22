@@ -76,7 +76,7 @@ $c$, $\mathsf{PA}$'nın bir modelinde standart olmayan bir eleman olsun.
 examples/F2/arith içindeki `Goodstein`, `Hereditary` ve `Sat` fonksiyonlarını kullanın.
 
 1. $1$, $2$ ve $3$'ten başlayan dizileri sonuna kadar, $4$'ten başlayan dizinin ilk $20$ terimini ise her terimin geçerli tabandaki kalıtsal gösterimiyle birlikte yazdırın.
-2. $4$'ten başlayan dizinin $10^4$'ün üstünde bir terimi hangi adımdan sonra vardır? $10^5$'in üstünde?
+2. $4$'ten başlayan dizinin $10^4$'ün üstünde bir terimi hangi adımdan itibaren vardır? $10^5$'in üstünde?
 3. `Sat` ile $\forall y < x \; \forall z < x \; \neg (y \cdot z = x)$ formülünü sağlayan $x < 100$ sayılarını listeleyin. Liste neden $0$ ve $1$'i içerir?
 :::
 

@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bool-sat
-1. $\neg p \vee q$, $\neg p \vee \neg q$ ve $r$ Horn formülüdür. $p \vee q$ iki pozitif literal içerir.
+1. $\neg p \vee q$, $\neg p \vee \neg q$ ve $r$ Horn tümcesidir. $p \vee q$ iki pozitif literal içerir.
 2. Önce $p$'yi, sonra $q$'yu işaretleyin. $s$ için olan kural $r$'yi ister, ama $r$ hiçbir zaman işaretlenmez. $\neg p \vee \neg q$ hedefinde iki değişken de işaretlidir, bu yüzden cevap “sağlanamaz”dır.
 3. $\neg x \vee a \vee b$, $x \vee \neg a$ ve $x \vee \neg b$.
 :::
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:bool-dpll
 1. $\{r, \ \neg q \vee \neg r\}$.
 2. Yalnızca $p$: yalnızca pozitif olarak geçer, $q$ ve $r$ ise her iki işaretle de geçer.
-3. Birinci türden 3 tümce vardır, her güvercin için bir tane. Her iki yuva için 3 güvercin çifti vardır. Böylece $3 + 6 = 9$ tümce olur.
+3. Birinci türden 3 tümce vardır, her güvercin için bir tane. İkinci türden, 2 yuvanın her biri için 3 güvercin çifti vardır. Böylece $3 + 6 = 9$ tümce olur.
 :::
 
 ## Alıştırmalar
@@ -66,7 +66,7 @@ reviewed_by: ""
 ::: solution exr:bool-small-atoms
 1. Atomlar $\{1\}$, $\{2\}$, $\{3\}$, $\{4\}$ kümeleridir ve $\{1, 3, 4\} = \{1\} \vee \{3\} \vee \{4\}$.
 2. Sıralama bölünebilirliktir, bu yüzden atomlar 1 ve kendisinden başka böleni olmayan bölenlerdir: 2, 3 ve 5. İzomorfizma, bir $d$ bölenini, $\{2, 3, 5\}$ içinde $d$'yi bölen asalların kümesine gönderir.
-3. 2 elemanının tümleyeni yoktur: $\gcd(2, b) = 1$ ve $\operatorname{lcm}(2, b) = 12$ koşulları $4 \mid b$ ve $b$ tek olmasını gerektirir. Ayrıca 12'nin 6 böleni vardır ve bu 2'nin bir kuvveti değildir.
+3. 2 elemanının tümleyeni yoktur: $\gcd(2, b) = 1$ ve $\operatorname{lcm}(2, b) = 12$ koşulları $4 \mid b$ olmasını ve $b$'nin tek sayı olmasını gerektirir. Ayrıca 12'nin 6 böleni vardır ve bu 2'nin bir kuvveti değildir.
 :::
 
 ::: solution exr:bool-cnf-blowup
@@ -93,7 +93,7 @@ Tersine, $aa = a$ olan bir halkada $1 + 1 = (1 + 1)^2 = 1 + 1 + 1 + 1$ eşitliğ
 :::
 
 ::: solution exr:bool-dpll-hand
-Hiçbir tümce birim değildir ve hiçbir literal saf değildir. $p$ üzerinde ayırın. $p$ doğruyken tümceler $q$, $\neg q \vee r$ ve $\neg q \vee \neg r$ olur. Birim yayılımı $q$'yu atar, sonra $r$ ve $\neg r$ birim olur ve dal kapanır. $p$ yanlışken tümceler $q \vee r$, $\neg q \vee r$ ve $\neg r$ olur. Birim yayılımı $r$'yi yanlış yapar, sonra $q$ ve $\neg q$ birim olur ve dal kapanır. Ağacın bir kökü ve ikisi de kapalı iki yaprağı vardır, dolayısıyla tümceler sağlanamazdır. Nedeni: $p \to q \to r \to p$ kuralları üç değeri eşit yapar, ilk tümce hepsinin 0 olmasını, sonuncusu hepsinin 1 olmasını dışarıda bırakır.
+Hiçbir tümce birim değildir ve hiçbir literal saf değildir. $p$ üzerinde ayırın. $p$ doğruyken tümceler $q$, $\neg q \vee r$ ve $\neg q \vee \neg r$ olur. Birim yayılımı $q$'yu doğru yapar, sonra $r$ ve $\neg r$ birim olur ve dal kapanır. $p$ yanlışken tümceler $q \vee r$, $\neg q \vee r$ ve $\neg r$ olur. Birim yayılımı $r$'yi yanlış yapar, sonra $q$ ve $\neg q$ birim olur ve dal kapanır. Ağacın bir kökü ve ikisi de kapalı iki yaprağı vardır, dolayısıyla tümceler sağlanamazdır. Nedeni: $p \to q \to r \to p$ kuralları üç değeri eşit yapar, ilk tümce hepsinin 0 olmasını, sonuncusu hepsinin 1 olmasını dışarıda bırakır.
 :::
 
 ::: solution exr:bool-ultrafilter-char
@@ -125,7 +125,7 @@ $[\varphi] \neq 0$ olsun, yani bir $v$, $\varphi$'yi sağlasın ve $p$, $\varphi
 
 ::: solution exr:bool-stone-ideals
 1. $aa = a$ olan bir halkada $a \vee b = a \oplus b \oplus ab$ olur ve $b \leq a$, $b = ab$ demektir. Dolayısıyla bir ideal, $a, b \in I$ için $a \vee b$'yi, $b \leq a \in I$ için $b = ba$'yı içerir. Tersine, üç özelliği taşıyan bir küme $ab \leq a$'yı, $a \oplus b \leq a \vee b$'yi ve $-a = a$'yı içerir.
-2. Tümleyen almak $\leq$ ilişkisini tersine çevirir ve $\vee$ ile $\wedge$'yı değiştirir (@prop:bool-laws), dolayısıyla $I$'nın üç özelliği $\{a' : a \in I\}$ için bir filtrenin üç özelliği olur ve ancak ve ancak filtre öz ise $I \neq B$ olur. Eşleme $\subseteq$ ilişkisini korur, dolayısıyla maksimal öz idealler maksimal öz filtrelerle eşleşir.
+2. Tümleyen almak $\leq$ ilişkisini tersine çevirir ve $\vee$ ile $\wedge$ işlemlerinin yerlerini değiştirir (@prop:bool-laws), dolayısıyla $I$'nın üç özelliği $\{a' : a \in I\}$ için bir filtrenin üç özelliği olur ve ancak ve ancak filtre öz ise $I \neq B$ olur. Eşleme $\subseteq$ ilişkisini korur, dolayısıyla maksimal öz idealler maksimal öz filtrelerle eşleşir.
 3. $a$'yı, $a$'yı içermeyen maksimal ideallerin kümesine götüren eşleme, maksimal ideallerin kümesinin kuvvet kümesine birebir bir homomorfizmadır.
 :::
 
@@ -136,8 +136,8 @@ $[\varphi] \neq 0$ olsun, yani bir $v$, $\varphi$'yi sağlasın ve $p$, $\varphi
 :::
 
 ::: solution exr:bool-quine
-1. En kısa bir DNF'deki bir $\mu$ tümel evetlemesi asal değilse, onu literallerinden bazılarından oluşan daha kısa bir $\nu$ implikantıyla değiştirin. Yeni tikel evetleme hâlâ $f$'yi gerektirir ve $\mu \models \nu$ olduğundan eskisi tarafından gerektirilir. Dolayısıyla $f$ için daha az literalli bir DNF'sidir, bu bir çelişkidir.
-2. Asal implikantlar $p \wedge q$, $p \wedge r$ ve $q \wedge r$ ifadeleridir: her biri iki tane 1 gerektirir ve çoğunluk fonksiyonunu tek bir literal gerektirmez. En kısa DNF $(p \wedge q) \vee (p \wedge r) \vee (q \wedge r)$ ifadesidir ve üçünden hiçbiri çıkarılamaz.
+1. En kısa bir DNF'deki bir $\mu$ tümel evetlemesi asal değilse, onu literallerinden bazılarından oluşan daha kısa bir $\nu$ implikantıyla değiştirin. Yeni tikel evetleme hâlâ $f$'yi gerektirir ve $\mu \models \nu$ olduğundan eskisi tarafından gerektirilir. Dolayısıyla $f$'nin daha az literalli bir DNF'sidir, bu bir çelişkidir.
+2. Asal implikantlar $p \wedge q$, $p \wedge r$ ve $q \wedge r$ ifadeleridir: her biri iki tane 1 gerektirir ve hiçbir literal tek başına çoğunluk fonksiyonunu gerektirmez. En kısa DNF $(p \wedge q) \vee (p \wedge r) \vee (q \wedge r)$ ifadesidir ve üçünden hiçbiri çıkarılamaz.
 3. Asal implikantlar $p \wedge q$, $\neg p \wedge r$ ve $q \wedge r$ ifadeleridir. Sonuncusu fonksiyonu gerektirir, çünkü $q = r = 1$ iken $p = 1$ için $q$, $p = 0$ için $r$ elde edilir ve $q$ ile $r$'nin hiçbiri tek başına gerektirmez. Ama gerekli değildir: $(p \wedge q) \vee (\neg p \wedge r)$ zaten fonksiyonun bir DNF'sidir.
 :::
 

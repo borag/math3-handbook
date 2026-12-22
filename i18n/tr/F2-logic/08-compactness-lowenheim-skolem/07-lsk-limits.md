@@ -10,14 +10,14 @@ Kompaktlık ve Löwenheim-Skolem teoremleri birinci mertebeden mantık hakkında
 
 ## Dört özellik
 
-Sonluluk birinci mertebeden aksiyomlaştırılamaz (@prop:lsk-finite-not-axiomatizable). İspatta $\lambda_n$ cümleleri eklendi ve kompaktlık kullanıldı. Aynı kalıp sıralama için de işe yarar. Bir küme üzerindeki $<$ doğrusal sıralamasında boş olmayan her alt kümenin bir en küçük elemanı varsa bu sıralamaya *iyi sıralama* denir. $\mathbb{N}$'nin sıralaması bir iyi sıralamadır; $\mathbb{Z}$'nin sıralaması değildir, çünkü $\mathbb{Z}$'nin en küçük elemanı yoktur.
+Sonluluk birinci mertebeden aksiyomlaştırılamaz (@prop:lsk-finite-not-axiomatizable). İspatta $\lambda_n$ cümleleri eklendi ve kompaktlık kullanıldı. Aynı örüntü sıralama için de işe yarar. Bir küme üzerindeki $<$ doğrusal sıralamasında boş olmayan her alt kümenin bir en küçük elemanı varsa bu sıralamaya *iyi sıralama* denir. $\mathbb{N}$'nin sıralaması bir iyi sıralamadır; $\mathbb{Z}$'nin sıralaması değildir, çünkü $\mathbb{Z}$'nin en küçük elemanı yoktur.
 
 ::: proposition prop:lsk-well-order-not-axiomatizable (İyi sıralama birinci mertebeden değildir)
 $\mathcal{L} = \{ < \}$ olsun. Modelleri tam olarak iyi sıralı kümeler olan, $\mathcal{L}$ cümlelerinden oluşan bir $T$ kümesi yoktur.
 :::
 
 ::: proof
-$T$'nin modellerinin iyi sıralamalar olduğunu varsayalım. Yeni $c_0, c_1, c_2, \dots$ sabit sembolleri ekleyelim ve $T' = T \cup \{ c_{n + 1} < c_n : n \in \mathbb{N} \}$ olsun. $T'$'nin sonlu bir alt kümesi, bir $m$ için yalnızca $c_0, \dots, c_m$ sabitlerinden söz eder. $T$'nin bir modeli olan $(\mathbb{N}, <)$ içinde $k \leq m$ için $c_k$'yı $m - k$ olarak, öbür sabitleri $0$ olarak yorumlayalım. O zaman $k < m$ için $c_{k + 1} < c_k$ doğrudur, dolayısıyla bu yapı sonlu alt kümenin bir modelidir. @thm:lsk-compactness gereğince $T'$'nin bir $\mathfrak{A}$ modeli vardır. Sabitler çıkarılınca $\mathfrak{A}$, $T$'nin bir modelidir, yani bir iyi sıralamadır. Ama $\{ c_n^{\mathfrak{A}} : n \in \mathbb{N} \}$ kümesi boş değildir ve en küçük elemanı yoktur, çünkü her $n$ için $c_{n + 1}^{\mathfrak{A}} < c_n^{\mathfrak{A}}$ olur. Bu bir çelişkidir.
+$T$'nin modellerinin iyi sıralamalar olduğunu varsayalım. Yeni $c_0, c_1, c_2, \dots$ sabit sembolleri ekleyelim ve $T' = T \cup \{ c_{n + 1} < c_n : n \in \mathbb{N} \}$ olsun. $T'$'nin sonlu bir alt kümesi, bir $m$ için yalnızca $c_0, \dots, c_m$ sabitlerinden söz eder. $T$'nin bir modeli olan $(\mathbb{N}, <)$ içinde $k \leq m$ için $c_k$'yi $m - k$ olarak, öbür sabitleri $0$ olarak yorumlayalım. O zaman $k < m$ için $c_{k + 1} < c_k$ doğrudur, dolayısıyla bu yapı sonlu alt kümenin bir modelidir. @thm:lsk-compactness gereğince $T'$'nin bir $\mathfrak{A}$ modeli vardır. Sabitler çıkarılınca $\mathfrak{A}$, $T$'nin bir modelidir, yani bir iyi sıralamadır. Ama $\{ c_n^{\mathfrak{A}} : n \in \mathbb{N} \}$ kümesi boş değildir ve en küçük elemanı yoktur, çünkü her $n$ için $c_{n + 1}^{\mathfrak{A}} < c_n^{\mathfrak{A}}$ olur. Bu bir çelişkidir.
 :::
 
 Standart doğal sayılar da belirlenemez. @prop:lsk-nonstandard-n gereğince, $\mathfrak{N}$ içinde doğru olan her birinci mertebeden cümle kümesi, $\mathfrak{N}$ ile izomorf olmayan sayılabilir bir yapıda da doğrudur. Bu yüzden hiçbir birinci mertebeden teori, doğru cümlelerin hepsinin teorisi bile, $\mathfrak{N}$'yi izomorfizma farkıyla betimleyemez. Dördüncü özellik bağlantılılıktır: ayrıtlar için tek bir ikili bağıntı sembolü olan dilde, modelleri bağlantılı çizgeler olan hiçbir cümle kümesi yoktur. @exr:lsk-connected alıştırması bunu, “$c$'den $d$'ye uzunluğu $n$ olan bir yol yoktur” diyen cümlelerle ispatlar. @fig:lsk-limits içindeki resim dört akıl yürütmeyi bir araya getirir.
@@ -42,6 +42,6 @@ Birinci mertebeden mantık bir dengedir: ikinci mertebeden mantıktan daha az ş
 
 ::: check chk:lsk-limits
 1. @prop:lsk-well-order-not-axiomatizable ispatında, $c_0, \dots, c_3$ sabitlerini içeren sonlu alt küme için $c_0$, $c_1$, $c_2$ ve $c_3$ yorumlarını yazın.
-2. En küçük elemanı olan doğrusal sıralamalar sınıfı birinci mertebeden aksiyomlaştırılabilir mi? Bir cümle verin ya da nedenini açıklayın.
+2. En küçük elemanı olan doğrusal sıralamalar sınıfı birinci mertebeden aksiyomlaştırılabilir mi? Bir cümle verin ya da neden aksiyomlaştırılamadığını açıklayın.
 3. @thm:lsk-compactness teoreminin ispatının hangi adımı ikinci mertebeden mantıkta bozulur?
 :::

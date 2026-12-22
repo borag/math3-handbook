@@ -84,7 +84,7 @@ $$ T \vdash P \to \bigl( \mathrm{Prov}_T(\overline{\ulcorner P \urcorner}) \to \
 D3, $\varphi = G_T$ için $T \vdash P \to \mathrm{Prov}_T(\overline{\ulcorner P \urcorner})$ verir. İkisi birlikte $T \vdash P \to \mathrm{Prov}_T(\bar{4})$ verir. Karşıt terslerini alalım: $T \vdash \mathrm{Con}_T \to \neg P$, dolayısıyla $T \vdash \mathrm{Con}_T \to G_T$. $T \vdash \mathrm{Con}_T$ olsaydı $T \vdash G_T$ olurdu ve bu, @thm:inc-first içindeki madde 1 ile çelişirdi.
 :::
 
-İspat, birinci teoremin madde 1'inin, yani “$T$ tutarlıysa $T \nvdash G_T$” önermesinin $T$'nin içinde yürütülmesidir. $G_T$ ispatlanamaz olduğunu söylediği için bu, $T \vdash \mathrm{Con}_T \to G_T$ verir ve $\mathrm{Con}_T$ bir teorem olamaz. Özellikle $\mathsf{PA}$, $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlamaz ve $\mathsf{PA} \cup \{\neg \mathrm{Con}_{\mathsf{PA}}\}$ teorisi tutarlıdır.
+İspat, birinci teoremin madde 1'inin, yani “$T$ tutarlıysa $T \nvdash G_T$” önermesinin $T$'nin içinde yürütülmesidir. $G_T$ ispatlanamaz olduğunu söylediği için bu, $T \vdash \mathrm{Con}_T \to G_T$ verir ve $\mathrm{Con}_T$ bir teorem olamaz. Özel olarak $\mathsf{PA}$, $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlamaz ve $\mathsf{PA} \cup \{\neg \mathrm{Con}_{\mathsf{PA}}\}$ teorisi tutarlıdır.
 
 ::: check chk:inc-statements
 1. $\mathsf{PA} \nvdash \neg G_{\mathsf{PA}}$ sonucunun @thm:inc-first içindeki madde 2'den çıktığını gösterin.

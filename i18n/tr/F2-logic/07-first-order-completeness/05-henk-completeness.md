@@ -61,7 +61,7 @@ $\mathcal{L}$ sayılabilir olsun. Her $T$ teorisi ve $\mathcal{L}$ dilinin her $
 İlk önerme, @thm:fnd-soundness ile @thm:henk-completeness teoremlerinden çıkar. İkincisi, @cor:fnd-consistent-if-model ile @thm:henk-model-existence teoreminden çıkar. Son önerme $T = \varnothing$ durumudur.
 :::
 
-$T \models \varphi$ bağıntısı, her büyüklükteki bütün yapılar hakkında konuşur ve hepsine bakmanın bir yolu yoktur. $T \vdash \varphi$ bağıntısı ise sembollerden oluşan sonlu ağaçlar hakkında konuşur. Sonuç, iki bağıntının aynı olduğunu söyler. Bu yüzden sonuçla ilgili her olgunun, yazılabilen ve Bölüm 6'daki denetleyici gibi bir program tarafından denetlenebilen bir ispatı vardır.
+$T \models \varphi$ bağıntısı, her büyüklükteki bütün yapılar hakkında konuşur ve hepsine bakmanın bir yolu yoktur. $T \vdash \varphi$ bağıntısı ise sembollerden oluşan sonlu ağaçlar hakkında konuşur. Sonuç, iki bağıntının aynı olduğunu söyler. Bu yüzden anlamsal sonuçla ilgili her olgunun, yazılabilen ve Bölüm 6'daki denetleyici gibi bir program tarafından denetlenebilen bir ispatı vardır.
 
 ## Modelin büyüklüğü
 
@@ -75,9 +75,9 @@ $\mathcal{L}$ sayılabilir olsun. $\mathcal{L}$ dilindeki her tutarlı teorinin,
 @thm:henk-model-existence teoreminin ispatındaki $\mathfrak{A}_0$ modelinin evreni, $\mathcal{L}^{+}$ dilinin kapalı terimleri kümesinin bölüm kümesidir. Kapalı terimler $\mathcal{L}^{+}$ dilinin sembollerinden oluşan dizgilerdir, bu yüzden @lem:henk-formulas-countable lemmasının ispatı gereğince sayılabilir bir küme oluştururlar. $t \mapsto [t]$ dönüşümü evrene örtendir, bu yüzden @cor:card-image-countable gereğince evren sayılabilirdir.
 :::
 
-Bu sonucun şaşırtıcı bir uzantısı vardır. $\mathfrak{R}$, sıralamasıyla birlikte gerçek sayılar cismi olsun ve dil $\{0, 1, +, \cdot, <\}$ olsun. $T$ de $\mathfrak{R}$'de doğru olan bütün cümlelerin kümesi olsun. O zaman $T$ tutarlıdır, çünkü bir modeli vardır ve dolayısıyla evreni sayılabilir bir modeli vardır. Bu model, $\mathbb{R}$'nin sağladığı her birinci mertebeden cümleyi sağlar ama $\mathbb{R}$ değildir, çünkü $\mathbb{R}$ sayılamazdır (F1, Bölüm 10). Yani $\mathbb{R}$'de doğru olan birinci mertebeden cümleler $\mathbb{R}$'yi izomorfizma farkıyla belirlemez: başka büyüklükte bir yapı hepsini sağlar. Bölüm 8 bunu Löwenheim ve Skolem teoremi olarak geliştirir.
+Bu sonuçtan şaşırtıcı bir şey çıkar. $\mathfrak{R}$, sıralamasıyla birlikte gerçek sayılar cismi olsun ve dil $\{0, 1, +, \cdot, <\}$ olsun. $T$ de $\mathfrak{R}$'de doğru olan bütün cümlelerin kümesi olsun. O zaman $T$ tutarlıdır, çünkü bir modeli vardır ve dolayısıyla evreni sayılabilir bir modeli vardır. Bu model, $\mathbb{R}$'nin sağladığı her birinci mertebeden cümleyi sağlar ama $\mathbb{R}$ değildir, çünkü $\mathbb{R}$ sayılamazdır (F1, Bölüm 10). Yani $\mathbb{R}$'de doğru olan birinci mertebeden cümleler $\mathbb{R}$'yi izomorfizma farkıyla belirlemez: başka büyüklükte bir yapı hepsini sağlar. Bölüm 8 bunu Löwenheim ve Skolem teoremi olarak geliştirir.
 
-Model sonlu da olabilir. $T = \{\forall x \, \forall y \, (x = y)\}$ için her modelin bir elemanı vardır ve terim modelinin bir sınıfı vardır. Yalnızca sonsuz modelleri olan bir teori için sonuç, sayılabilir sonsuz bir model verir.
+Model sonlu da olabilir. $T = \{\forall x \, \forall y \, (x = y)\}$ için her modelin tek bir elemanı vardır ve terim modelinin tek bir sınıfı vardır. Yalnızca sonsuz modelleri olan bir teori için sonuç, sayılabilir sonsuz bir model verir.
 
 ::: check chk:henk-completeness
 1. @thm:henk-truth-lemma teoreminin ispatında $\forall x \, \varphi$ durumu, @prop:henk-maximal-properties önermesinin 8. maddesini kullanır. 8. madde kendi ispatında hangi maddeyi kullanır?

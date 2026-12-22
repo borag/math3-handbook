@@ -34,13 +34,13 @@ $\mathrm{DLO}$ teorisinde niceleyici eleme vardır.
 :::
 
 ::: proof
-@lem:dfn-qe-one lemmasının hipotezini kontrol edelim. $\psi$, $y, x_1, \dots, x_n$ değişkenlerindeki literallerin bir tümel evetlemesi olsun. Doğrusal bir sıralamada $\neg (u < v)$ formülü $(v < u \vee u = v)$ formülüne, $\neg (u = v)$ formülü ise $(u < v \vee v < u)$ formülüne denktir. Bu değiştirmelerden ve dağılma özelliğinden sonra $\psi$, $u < v$ ve $u = v$ biçimindeki atomik formüllerin tümel evetlemelerinin bir tikel evetlemesidir. $\exists y$ yine $\vee$ üzerine dağılır, bu yüzden $\psi$'yi atomik formüllerin bir tümel evetlemesi alabiliriz. $y$ içermeyen çarpanlar $\exists y$ niceleyicisinin kapsamının dışına alınabilir. Bu durumda:
+@lem:dfn-qe-one lemmasının hipotezini kontrol edelim. $\psi$, $y, x_1, \dots, x_n$ değişkenlerindeki literallerin bir tümel evetlemesi olsun. Doğrusal bir sıralamada $\neg (u < v)$ formülü $(v < u \vee u = v)$ formülüne, $\neg (u = v)$ formülü ise $(u < v \vee v < u)$ formülüne denktir. Bu değiştirmelerden ve dağılma özelliğinden sonra $\psi$, $u < v$ ve $u = v$ biçimindeki atomik formüllerin tümel evetlemelerinin bir tikel evetlemesidir. $\exists y$ yine $\vee$ üzerine dağılır, bu yüzden $\psi$'yi atomik formüllerin bir tümel evetlemesi alabiliriz. $y$ içermeyen bileşenler $\exists y$ niceleyicisinin kapsamının dışına alınabilir. Bu durumda:
 
 - $y < y$ bir çarpansa, $\exists y \, \psi$ formülü $\bot$ ile denktir. $y = y$ çarpanı atılabilir.
 - $y = x_i$ ya da $x_i = y$ bir çarpansa, $\exists y \, \psi$ formülü, niceleyicisi olmayan $\psi[x_i / y]$ formülüne denktir.
 - Aksi hâlde $\psi$, iki $I, J$ indis kümesi için $\bigwedge_{i \in I} x_i < y \wedge \bigwedge_{j \in J} y < x_j$ biçimindedir.
 
-Son durumda $\exists y \, \psi$ formülünün $\mathrm{DLO}$ içinde $\bigwedge_{i \in I, \, j \in J} x_i < x_j$ formülüne denk olduğunu öne sürüyoruz. $I$ ya da $J$ boşsa bu formül $\neg \bot$ olur. $y$ varsa, $x_i < y < x_j$ ifadesi geçişkenlikle $x_i < x_j$ verir. Tersine, her $i \in I$ ve $j \in J$ için $x_i < x_j$ olsun. $I$ ve $J$ ikisi de boş değilse, $x_i$ ($i \in I$) içinde en büyüğü ve $x_j$ ($j \in J$) içinde en küçüğü alalım. O zaman $x_i < x_j$ olur ve yoğunluk, bunların arasında bir $y$ verir. $J$ boşsa, en büyük eleman olmadığı için en büyük $x_i$ değerinin üstünde bir $y$ vardır. $I$ boşsa, en küçük eleman olmadığı için en küçük $x_j$ değerinin altında bir $y$ vardır. İkisi de boşsa herhangi bir eleman işe yarar.
+Son durumda $\exists y \, \psi$ formülünün $\mathrm{DLO}$ içinde $\bigwedge_{i \in I, \, j \in J} x_i < x_j$ formülüne denk olduğunu öne sürüyoruz. $I$ ya da $J$ boşsa bu formül $\neg \bot$ olur. $y$ varsa, $x_i < y < x_j$ ifadesi geçişkenlikle $x_i < x_j$ verir. Tersine, her $i \in I$ ve $j \in J$ için $x_i < x_j$ olsun. $I$ ve $J$ ikisi de boş değilse, $x_i$ ($i \in I$) değerlerinin en büyüğünü ve $x_j$ ($j \in J$) değerlerinin en küçüğünü alalım. O zaman $x_i < x_j$ olur ve yoğunluk, bunların arasında bir $y$ verir. $J$ boşsa, en büyük eleman olmadığı için en büyük $x_i$ değerinin üstünde bir $y$ vardır. $I$ boşsa, en küçük eleman olmadığı için en küçük $x_j$ değerinin altında bir $y$ vardır. İkisi de boşsa herhangi bir eleman işe yarar.
 :::
 
 @fig:dfn-qe-step son durumu gösteriyor. İspat bir algoritmadır, çünkü her adım bir formülün sonlu bir yeniden yazımıdır.
@@ -55,7 +55,7 @@ Girdi: $\{<\}$ dilinde bir $\varphi$ formülü. Çıktı: niceleyicisi olmayan, 
 1. $\varphi$ atomik ya da $\bot$ ise $\varphi$ formülünü döndürün. $\varphi$, $\neg \varphi_1$ ya da $(\varphi_1 \circ \varphi_2)$ biçimindeyse algoritmayı parçalara uygulayın
 2. $\varphi$, $\forall y \, \varphi_1$ biçimindeyse 3. adımı $\exists y \, \neg \varphi_1$ formülüne uygulayın ve sonucun değillemesini döndürün
 3. $\varphi$, $\exists y \, \varphi_1$ biçimindeyse algoritmayı $\varphi_1$ formülüne uygulayın ve sonucu, $u < v$ ve $u = v$ biçimindeki atomik formüllerin tümel evetlemelerinin bir tikel evetlemesi olarak yazın
-4. Her tümel evetlemede: $y < y$ varsa tümel evetlemeyi atın. Her $y = y$ çarpanını atın. $x \neq y$ olmak üzere $y = x$ ya da $x = y$ varsa her yerde $y$ yerine $x$ koyun. Aksi hâlde $y$ içeren çarpanları, her $u < y$ çarpanı ve her $y < w$ çarpanı için $u < w$ ile değiştirin
+4. Her tümel evetlemede: $y < y$ varsa tümel evetlemeyi atın. Her $y = y$ bileşenini atın. $x \neq y$ olmak üzere $y = x$ ya da $x = y$ varsa her yerde $y$ yerine $x$ koyun. Aksi hâlde $y$ içeren bileşenleri, her $u < y$ bileşeni ve her $y < w$ bileşeni için $u < w$ ile değiştirin
 5. Tümel evetlemelerin tikel evetlemesini döndürün. Hiçbiri kalmadıysa $\bot$ döndürün
 :::
 
@@ -96,7 +96,7 @@ return clean(rest)
 ::: example ex:dfn-qe-run (İki eleme)
 $\exists z \, (x < z \wedge z < y)$ formülünde tümel evetlemede $x$, $z$'nin altında ve $y$ onun üstündedir, bu yüzden 4. adım $x < y$ verir. Yoğun bir sıralamada $x$ ile $y$ arasında bir nokta, ancak ve ancak $x < y$ ise vardır.
 
-$\forall z \, (z < x \to z < y)$ formülü için 2. adım $\exists z \, \neg (z < x \to z < y)$ formülüne, yani $\exists z \, (z < x \wedge \neg (z < y))$ formülüne geçer. Değillenmiş atom $y < z \vee y = z$ olur, böylece iki tümel evetleme elde edilir. Birincisi, $z < x \wedge y < z$, $y < x$ verir. İkincisi, $z < x \wedge y = z$, $z$ yerine $y$ konunca $y < x$ verir. Çıktı $\neg (y < x)$ olur. Sözle: $x$'in altındaki her nokta, ancak ve ancak $x \leq y$ ise $y$'nin altındadır.
+$\forall z \, (z < x \to z < y)$ formülü için 2. adım $\exists z \, \neg (z < x \to z < y)$ formülüne, yani $\exists z \, (z < x \wedge \neg (z < y))$ formülüne geçer. Değillenmiş atom $y < z \vee y = z$ olur, böylece iki tümel evetleme elde edilir. Birincisi, $z < x \wedge y < z$, $y < x$ verir. İkincisi, $z < x \wedge y = z$, $z$ yerine $y$ konunca $y < x$ verir. Çıktı $\neg (y < x)$ olur. Sözle: $x$'in altındaki bütün noktaların $y$'nin altında olması, $x \leq y$ olmasına denktir.
 :::
 
 Testler çıktıyı cümleler üzerinde ve en çok üç serbest değişkenli formüller üzerinde kontrol eder. Bir cümle için çıktıda değişken yoktur ve doğruluk değeri, cümlenin $(\mathbb{Q}, <)$ içindeki doğruluk değeridir. Bir formül için çıktı ile girdi, serbest değişkenlere $0, 1, 2, 3$ değerlerinin her atanışında $(\mathbb{Q}, <)$ içinde aynı değeri alır. Bu atamalar serbest değişkenlerin her sıralanışını verir ve @thm:dfn-automorphism gereğince bir formülün $(\mathbb{Q}, <)$ içindeki doğruluğu yalnızca bu sıralanışa bağlıdır.
@@ -112,14 +112,14 @@ $\mathbb{Q}$'nun bir alt kümesi, ancak ve ancak noktaların ve aralıkların so
 :::
 
 ::: proof
-Bir $c$ noktası $x = c$ ile, bir aralık ise sonsuz uç için olan çarpan atılarak $c < x \wedge x < d$ ile tanımlanır. Dolayısıyla noktaların ve aralıkların sonlu birleşimleri tanımlanabilir. Tersine, $\varphi(x, y_1, \dots, y_m)$ ve $b_1, \dots, b_m$ parametreleri $X$ kümesini tanımlasın. @thm:dfn-dlo-qe ve @prop:dfn-dlo-complete gereğince $\varphi$, $(\mathbb{Q}, <)$ içinde niceleyicisiz bir $\psi$ formülüne denktir. $\psi$'nin atomik formülleri $x$ ile bir $b_j$ değerini, iki parametreyi ya da $x$ ile kendisini karşılaştırır. Sıraya konmuş $c_1 < \dots < c_k$ parametreleri, @fig:dfn-intervals içinde görüldüğü gibi, $\mathbb{Q}$'yu $c_i$ noktalarına ve aralarındaki $k + 1$ aralığa böler. Bu parçaların her birinde $\psi$'nin her atomik formülünün doğruluk değeri sabittir, dolayısıyla $\psi$'nin de sabittir. Böylece $X$, bu parçalardan bazılarının birleşimidir.
+Bir $c$ noktası $x = c$ ile, bir aralık ise sonsuz uç için olan bileşen atılarak $c < x \wedge x < d$ ile tanımlanır. Dolayısıyla noktaların ve aralıkların sonlu birleşimleri tanımlanabilir. Tersine, $\varphi(x, y_1, \dots, y_m)$ ve $b_1, \dots, b_m$ parametreleri $X$ kümesini tanımlasın. @thm:dfn-dlo-qe ve @prop:dfn-dlo-complete gereğince $\varphi$, $(\mathbb{Q}, <)$ içinde niceleyicisiz bir $\psi$ formülüne denktir. $\psi$'nin atomik formülleri $x$ ile bir $b_j$ değerini, iki parametreyi ya da $x$ ile kendisini karşılaştırır. Sıraya konmuş $c_1 < \dots < c_k$ parametreleri, @fig:dfn-intervals içinde görüldüğü gibi, $\mathbb{Q}$'yu $c_i$ noktalarına ve aralarındaki $k + 1$ aralığa böler. Bu parçaların her birinde $\psi$'nin her atomik formülünün doğruluk değeri sabittir, dolayısıyla $\psi$'nin de sabittir. Böylece $X$, bu parçalardan bazılarının birleşimidir.
 :::
 
 ::: figure fig:dfn-intervals {fig=f2-dfn-intervals width=0.95}
-$c_1 < c_2 < c_3$ parametreleri $\mathbb{Q}$'yu üç noktaya ve dört aralığa böler. $x$ içinde niceleyicisi olmayan ve bu parametreleri kullanan bir formülün doğruluk değeri her parçada sabittir. Kalın çizilen küme $((x < c_1 \vee x = c_2) \vee c_3 < x)$ ile tanımlanır: ilk aralığın, $c_2$ noktasının ve son aralığın birleşimi.
+$c_1 < c_2 < c_3$ parametreleri $\mathbb{Q}$'yu üç noktaya ve dört aralığa böler. $x$ değişkenini ve bu parametreleri kullanan niceleyicisiz bir formülün doğruluk değeri her parçada sabittir. Kalın çizilen küme $((x < c_1 \vee x = c_2) \vee c_3 < x)$ ile tanımlanır: ilk aralığın, $c_2$ noktasının ve son aralığın birleşimi.
 :::
 
-Üçüncüsü, yöntem başka teorilere de uygulanır. $\mathcal{L}_P = \{0, S, +, <\} \cup \{ \equiv_m : m \geq 2 \}$ olsun. Burada $x \equiv_m y$, $m$ sayısının $x$ ile $y$'nin farkını böldüğü anlamına gelir. $\mathfrak{P}$, bu işlemler ve bağıntılarla $\mathbb{N}$ olsun ve *Presburger aritmetiği* $\operatorname{Th}(\mathfrak{P})$ olsun. M. Presburger bunda niceleyici eleme olduğunu ispatladı [@presburger1929]. Bunu ispatsız veriyoruz. Denklikler gereklidir: onlar olmadan $\exists y \, (x = y + y)$ formülünün niceleyicisiz bir denki yoktur.
+Üçüncüsü, yöntem başka teorilere de uygulanır. $\mathcal{L}_P = \{0, S, +, <\} \cup \{ \equiv_m : m \geq 2 \}$ olsun. Burada $x \equiv_m y$, $m$ sayısının $x$ ile $y$'nin farkını böldüğü anlamına gelir. $\mathfrak{P}$, bu işlemler ve bağıntılarla $\mathbb{N}$ olsun ve *Presburger aritmetiği* $\operatorname{Th}(\mathfrak{P})$ olsun. M. Presburger bunda niceleyici eleme olduğunu ispatladı [@presburger1929]. Bunu ispatsız veriyoruz. Bu modüler denklikler gereklidir: onlar olmadan $\exists y \, (x = y + y)$ formülünün niceleyicisiz bir denki yoktur.
 
 Bir $X \subseteq \mathbb{N}$ kümesi, her $x \geq N$ için ancak ve ancak $x + p \in X$ ise $x \in X$ olacak biçimde $N$ ve $p \geq 1$ varsa, *bir noktadan sonra periyodiktir*.
 

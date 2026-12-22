@@ -34,11 +34,11 @@ $$
 $$
 $(n, n + 1)$ ikililerinin kümesini tanımlar. $\delta_{k + 1}(x) = \exists y \, (\delta_k(y) \wedge \operatorname{succ}(y, x))$ olsun. $k$ üzerinde tümevarımla $\delta_k$, $\{k\}$ kümesini tanımlar. Böylece her sayı parametresiz tanımlanabilirdir; $\mathbb{N}$'nin her sonlu alt kümesi ve bunların her tümleyeni de öyledir.
 
-Ama $\mathbb{N}$'nin alt kümelerinin çoğu tanımlanabilir değildir. $\{<\}$ dili sayılabilirdir, bu yüzden @lem:henk-formulas-countable ile olduğu gibi sayılabilir çoklukta formül vardır. Parametre seçimleri de sayılabilir çoklukta olduğundan, parametrelerle bile $\mathbb{N}$'nin sayılabilir çoklukta alt kümesi tanımlanabilirdir. $\mathcal{P}(\mathbb{N})$ kümesi sayılamazdır (@cor:card-power-nat-uncountable).
+Ama $\mathbb{N}$'nin alt kümelerinin çoğu tanımlanabilir değildir. $\{<\}$ dili sayılabilirdir, bu yüzden @lem:henk-formulas-countable lemmasındaki gibi sayılabilir çoklukta formül vardır. Parametre seçimleri de sayılabilir çoklukta olduğundan, parametrelerle bile $\mathbb{N}$'nin sayılabilir çoklukta alt kümesi tanımlanabilirdir. $\mathcal{P}(\mathbb{N})$ kümesi sayılamazdır (@cor:card-power-nat-uncountable).
 :::
 
 ::: example ex:dfn-z-plus (Toplamayla tam sayılar)
-$\mathfrak{A} = (\mathbb{Z}, +)$ olsun. $x + x = x$ formülü $\{0\}$ kümesini tanımlar. Şu formül$\exists y \, (x = y + y)$ formülü çift sayıların kümesini tanımlar. Toplam $(y + y) + y$ diye okunmak üzere $\exists y \, (x = y + y + y)$ formülü $3$'ün katlarını tanımlar.
+$\mathfrak{A} = (\mathbb{Z}, +)$ olsun. $x + x = x$ formülü $\{0\}$ kümesini tanımlar. $\exists y \, (x = y + y)$ formülü çift sayıların kümesini tanımlar. Toplam $(y + y) + y$ diye okunmak üzere $\exists y \, (x = y + y + y)$ formülü $3$'ün katlarını tanımlar.
 :::
 
 ::: example ex:dfn-reals (Gerçek sayılar cismi)
@@ -50,7 +50,7 @@ $$
 :::
 
 ::: figure fig:dfn-definable-sets {fig=f2-dfn-definable-sets width=0.95}
-Gerçek sayılar cisminde parametresiz tanımlanabilen $\mathbb{R}^2$'nin üç alt kümesi. Solda: $\exists z \, (x \cdot x + y \cdot y + z \cdot z = 1)$ ile tanımlanan kapalı birim disk. Ortada: $y = x \cdot x$ parabolü. Sağda: $\exists z \, (x = y + z \cdot z)$ ile tanımlanan $y \leq x$ yarı düzlemi. Her formül yalnızca $+$, $\cdot$, $0$ ve $1$ sembollerini kullanır.
+$\mathbb{R}^2$'nin gerçek sayılar cisminde parametresiz tanımlanabilen üç alt kümesi. Solda: $\exists z \, (x \cdot x + y \cdot y + z \cdot z = 1)$ ile tanımlanan kapalı birim disk. Ortada: $y = x \cdot x$ parabolü. Sağda: $\exists z \, (x = y + z \cdot z)$ ile tanımlanan $y \leq x$ yarı düzlemi. Her formül yalnızca $+$, $\cdot$, $0$ ve $1$ sembollerini kullanır.
 :::
 
 ## Otomorfizmalar
@@ -77,7 +77,7 @@ $(\mathbb{Z}, +)$ içinde $\pi(x) = -x$ dönüşümü birebir örtendir ve $\pi(
 :::
 
 ::: figure fig:dfn-automorphism {fig=f2-dfn-automorphism width=0.9}
-$(\mathbb{Z}, +)$'nın $x \mapsto -x$ otomorfizması. $0$'ı sabit tutar ve $n$ ile $-n$'yi değiştirir. Dolu noktalarla çizilen $\mathbb{N}$ kümesi kendi üzerine taşınmaz, bu yüzden hiçbir parametresiz formül onu tanımlamaz. Çift sayıların kümesi kendi üzerine taşınır; olması gereken de budur, çünkü $\exists y \, (x = y + y)$ onu tanımlar.
+$(\mathbb{Z}, +)$'nın $x \mapsto -x$ otomorfizması. $0$'ı sabit tutar ve $n$ ile $-n$'nin yerini değiştirir. Dolu noktalarla çizilen $\mathbb{N}$ kümesi kendi üzerine taşınmaz, bu yüzden hiçbir parametresiz formül onu tanımlamaz. Çift sayıların kümesi kendi üzerine taşınır; olması gereken de budur, çünkü $\exists y \, (x = y + y)$ onu tanımlar.
 :::
 
 ::: example ex:dfn-q-order (Sıralamasıyla rasyonel sayılar)
@@ -89,5 +89,5 @@ Yöntemin sınırları vardır. Bir yapının birim dönüşümden başka otomor
 ::: check chk:dfn-definable
 1. $(\mathbb{N}, <)$ içinde parametresiz $\{1\}$ kümesini tanımlayan bir formül verin.
 2. $\{0\}$ kümesi $(\mathbb{Z}, +)$ içinde parametresiz tanımlanabilir mi? $\{1\}$ kümesi?
-3. $\mathfrak{A}$, evreni $A$ sayılamaz olan ve sayılabilir bir dil için bir yapı olsun. $A$'nın bir elemanının parametresiz tanımlanabilir olmadığını gösterin.
+3. $\mathfrak{A}$, evreni $A$ sayılamaz olan ve sayılabilir bir dil için bir yapı olsun. $A$'nın en az bir elemanının parametresiz tanımlanabilir olmadığını gösterin.
 :::

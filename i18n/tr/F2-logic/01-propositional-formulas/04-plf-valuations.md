@@ -67,7 +67,7 @@ $\overline{v}$ tanımı bir özyinelemedir, hesaplanması da öyledir.
 5. $\varphi$, $(\psi \circ \chi)$ ise: $\psi$'nin değeri $a$'yı ve $\chi$'nin değeri $b$'yi hesaplayın, @eq:plf-truth-functions ile $a \circ b$ değerini döndürün
 :::
 
-Ağacın her düğümü bir kez ziyaret edilir, bu yüzden süre $\varphi$'nin uzunluğuyla doğrusaldır. İşte examples/F2/formula paketindeki `Eval` yöntemi. `Assignment` tipi, bir değişkenin adını 0 ya da 1'e eşler.
+Ağacın her düğümü bir kez ziyaret edilir, bu yüzden süre $\varphi$'nin uzunluğuyla doğrusal artar. İşte examples/F2/formula paketindeki `Eval` yöntemi. `Assignment` tipi, bir değişkenin adını 0 ya da 1'e eşler.
 
 ```go file=examples/F2/formula/eval.go region=eval
 switch f.Kind {
@@ -116,7 +116,7 @@ for r := 0; r < 1<<n; r++ {
 }
 ```
 
-Tabloda $2^n$ satır vardır ve her satır, $\varphi$'nin $\ell$ uzunluğuyla doğrusal bir sürede hesaplanır. Dolayısıyla bütün tablonun süresi $2^n \ell$ mertebesindedir. @sec:plf-counting bu maliyete geri dönüyor.
+Tabloda $2^n$ satır vardır ve her satır, $\varphi$'nin $\ell$ uzunluğuna göre doğrusal bir sürede hesaplanır. Dolayısıyla bütün tablonun süresi $2^n \ell$ mertebesindedir. @sec:plf-counting bu maliyete geri dönüyor.
 
 ::: example ex:plf-table (Ağaçtan okunan bir tablo)
 $\varphi = ((p \wedge q) \to \neg r)$ için değişkenler $p$, $q$ ve $r$'dir ve tablo @fig:plf-opening içindeki tablodur. Değer, ancak ve ancak $p \wedge q$ değeri 1 ve $\neg r$ değeri 0 ise, yani $p = q = r = 1$ ise 0'dır. Bu yüzden tablonun ilk satırında 0, diğer yedi satırında 1 vardır.

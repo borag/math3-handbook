@@ -124,11 +124,11 @@ err := walk(d)
 ```
 
 ::: proposition prop:pnd-check (Denetleyici doğrudur ve doğrusaldır)
-@alg:pnd-check algoritması, ancak ve ancak $D$ bir türetim değilse hata bildirir. $D$ bir türetimse, @def:pnd-open-assumption tanımındaki açık varsayımları döndürür. Her düğümü bir kez ziyaret eder ve zamanı, $D$'nin formüllerinin toplam uzunluğunda doğrusaldır.
+@alg:pnd-check algoritması, ancak ve ancak $D$ bir türetim değilse hata bildirir. $D$ bir türetimse, @def:pnd-open-assumption tanımındaki açık varsayımları döndürür. Her düğümü bir kez ziyaret eder ve zamanı, $D$'nin formüllerinin toplam uzunluğuna göre doğrusaldır.
 :::
 
 ::: proof
-$D$ üzerinde tümevarımla şunu gösteririz: ancak ve ancak $D$ bir türetimse ve $D$'nin $n \in s$ olan her açık $(\chi, n)$ ikilisi için $\chi = s(n)$ ise walk$(D, s)$ hatasız biter. Bu durumda yürüyüş, $D$'nin etiketi $s$ içinde olmayan açık ikililerini toplar. Bir yaprak için bu, 3. adımdır. Bir kuralı olan bir düğüm için 4. adım örneği denetler. Kural, $D_i$ öncülünde $n$ etiketiyle $\psi$ varsayımını kapatsın. Tümevarım hipotezi gereğince $D_i$ üzerindeki yürüyüş, ancak ve ancak $D_i$ bir türetimse, $n$ etiketli açık ikilileri $\psi$ formülüne sahipse ve diğer açık ikilileri $s$ ile uyuşuyorsa başarılı olur. Ortadaki kısım, @def:pnd-derivation tanımının 2. adımının koşuludur. Yürüyüş, $D_i$'nin $n$ etiketi taşımayan ve $s$ etiketlerini taşımayan açık ikililerini toplar. Bunlar $D$ içinde açık kalanlardır. Kökte kapsam boş olduğundan iddia budur. Her düğüm bir kez ziyaret edilir ve bir düğümdeki iş formüllerin bir karşılaştırmasıdır, yani uzunluklarında doğrusal zamandır; bir eşleme, kapsamın her adımını ortalama olarak sabit zamanda verir.
+$D$ üzerinde tümevarımla şunu gösteririz: ancak ve ancak $D$ bir türetimse ve $D$'nin $n \in s$ olan her açık $(\chi, n)$ ikilisi için $\chi = s(n)$ ise walk$(D, s)$ hatasız biter. Bu durumda yürüyüş, $D$'nin etiketi $s$ içinde olmayan açık ikililerini toplar. Bir yaprak için bu, 3. adımdır. Bir kuralı olan bir düğüm için 4. adım örneği denetler. Kural, $D_i$ öncülünde $n$ etiketiyle $\psi$ varsayımını kapatsın. Tümevarım hipotezi gereğince $D_i$ üzerindeki yürüyüş, ancak ve ancak $D_i$ bir türetimse, $n$ etiketli açık ikilileri $\psi$ formülüne sahipse ve diğer açık ikilileri $s$ ile uyuşuyorsa başarılı olur. Ortadaki kısım, @def:pnd-derivation tanımının 2. adımının koşuludur. Yürüyüş, $D_i$'nin $n$ etiketi taşımayan ve $s$ etiketlerini taşımayan açık ikililerini toplar. Bunlar $D$ içinde açık kalanlardır. Kökte kapsam boş olduğundan iddia budur. Her düğüm bir kez ziyaret edilir ve bir düğümdeki iş formüllerin bir karşılaştırmasıdır, yani uzunluklarına göre doğrusal zaman alır; bir eşleme, kapsamın her adımını ortalama olarak sabit zamanda verir.
 :::
 
 @fig:pnd-checker, H2 türetiminin her satırındaki kapsamı gösteriyor. Bir türetimi denetleyen bir programın aramaya da doğruluk tablosuna da ihtiyacı yoktur. Türetim bütün bilgiyi taşır ve denetleyici yalnızca her adımı doğrular. İspat asistanlarını güvenilir kılan budur: ispatları denetleyen program küçüktür ve ispat arama işinin tamamı onun dışında yapılır.
@@ -145,10 +145,10 @@ Bir türetim numaralı satırlar olarak da yazılabilir. Her satırın bir form�
 $(p \vee q) \to (q \vee p)$ türetimi bir ağaç olarak (solda) ve kutulu yedi satır olarak (sağda). 1. satırın kutusu 6. satıra kadar uzanır ve 7. satırdaki ${\to}\mathrm{I}$ onu kapatır. 2. satırdan 3. satıra ve 4. satırdan 5. satıra kadar olan kutular, 6. satırdaki ${\vee}\mathrm{E}$ kuralının iki durumudur.
 :::
 
-İki yazılış aynı bilgiyi taşır. Satırları bir ağaca çevirmek için son satırdan başlayın ve her satırın üstüne, onun gerekçe olarak gösterdiği satırların ağaçlarını çizin. Bir kutunun kapattığı varsayımı kapatılmış bir yaprak olarak çizin. İki kez gösterilen bir satır iki kopya verir, bu yüzden ağaç satır listesinden büyük olabilir. Bir ağacı satırlara çevirmek için düğümlerini her öncül sonucundan önce gelecek biçimde sıralayın ve kapatılan her varsayım için, ona bağlı satırların çevresine bir kutu çizin. Satırlar yukarıdan aşağıya doğru büyüdükleri için elle yazması daha kolaydır. Ağaç ise her formülün hangi varsayımlara bağlı olduğunu bir bakışta gösterir.
+İki yazılış aynı bilgiyi taşır. Satırları bir ağaca çevirmek için son satırdan başlayın ve her satırın üstüne, onun gerekçe olarak gösterdiği satırların ağaçlarını çizin. Bir kutunun kapattığı varsayımı kapatılmış bir yaprak olarak çizin. İki kez gösterilen bir satır iki kopya verir, bu yüzden ağaç satır listesinden büyük olabilir. Bir ağacı satırlara çevirmek için düğümlerini her öncül sonucundan önce gelecek biçimde sıralayın ve kapatılan her varsayım için, ona bağlı satırların çevresine bir kutu çizin. Satırları elle yazmak daha kolaydır, çünkü yukarıdan aşağıya doğru uzarlar. Ağaç ise her formülün hangi varsayımlara bağlı olduğunu bir bakışta gösterir.
 
 ::: check chk:pnd-checking
 1. @fig:pnd-discharge içindeki sağ ağacı metin biçiminde yazın.
 2. `(impI 1 {p → q} (hyp 1 {q}))` için @alg:pnd-check ne bildirir?
-3. @fig:pnd-fitch içinde 5. satır 3. satırı gösterebilir mi? Neden göstermez?
+3. @fig:pnd-fitch içinde 5. satır 3. satırı gösterebilir mi? Neden gösteremez?
 :::

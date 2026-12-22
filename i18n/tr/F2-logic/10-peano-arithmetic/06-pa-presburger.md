@@ -9,7 +9,7 @@ reviewed_by: ""
 Çarpmayı dışarıda bırakınca tablo değişir. Doğal sayıların toplamayla kurulan teorisinin basit bir aksiyom kümesi vardır ve bu küme her cümleye karar verir. Bölüm 9, bu teorinin niceleyici elemesini ifade etti ve tanımlanabilir kümelerini anlattı (@prop:dfn-presburger-periodic). Bu kısım aksiyomları verir ve sonuçlarını çıkarır.
 
 ::: definition def:pa-presburger (Presburger aritmetiği)
-$\mathcal{L}_+ = \{0, S, +, <\}$ olsun. @def:pa-robinson içindeki Q1 ile Q5 arasındaki aksiyomlardan, Q8 aksiyomundan ve $\mathcal{L}_+$'nın bütün $\varphi$ formülleri için $\mathrm{I}_\varphi$ tümevarım aksiyomlarından oluşan $\mathsf{Pr}$ $\mathcal{L}_+$-cümleleri kümesine **Presburger aritmetiği** (Presburger arithmetic) denir.
+$\mathcal{L}_+ = \{0, S, +, <\}$ olsun. @def:pa-robinson içindeki Q1'den Q5'e kadar olan aksiyomlardan, Q8 aksiyomundan ve $\mathcal{L}_+$'nın bütün $\varphi$ formülleri için $\mathrm{I}_\varphi$ tümevarım aksiyomlarından oluşan $\mathsf{Pr}$ $\mathcal{L}_+$-cümleleri kümesine **Presburger aritmetiği** (Presburger arithmetic) denir.
 :::
 
 $\mathfrak{N}_+ = (\mathbb{N}, 0, S, +, <)$ yapısı $\mathsf{Pr}$'nin bir modelidir. @prop:pa-add-commutative içindeki madde 1-3'ün ve @prop:pa-order içindeki madde 1-4'ün ispatları yalnızca bu aksiyomları kullanır. Yani $\mathsf{Pr}$ bu yasaları ispatlar. Bunlarla birlikte, her standart $\bar{m}$ sayısına bölmeyi de ispatlar. Bunun için @prop:pa-division ispatında $y \cdot q$ yerine $q$'nun $m$ kopyasının toplamı alınır.
@@ -29,7 +29,7 @@ Teorem M. Presburger'e dayanır ve o, bunu bir niceleyici elemesiyle ispatlamı�
 $\mathbb{N}$'nin $\mathfrak{N}_+$ içinde tanımlanabilir alt kümeleri, bir noktadan sonra periyodik olan kümelerdir (@prop:dfn-presburger-periodic). @fig:pa-presburger-sets bunlardan bazılarını gösteriyor. Bu güçlü bir kısıttır ve çarpmayı dışarıda bırakır.
 
 ::: figure fig:pa-presburger-sets {fig=f2-pa-presburger-sets width=0.95}
-$\{0, 1, \dots, 29\}$ kümesinin alt kümeleri, her satırda bir tane. Üyeler dolu kareler olarak çizilmiştir. İlk üç satır sırasıyla çift sayılar, $5$'e bölündüğünde kalanı $1$ ya da $2$ olan sayılar ve bir sonlu küme ile $20$'den itibaren bütün sayılardır. Her biri bir noktadan sonra periyodiktir, bu yüzden $\mathfrak{N}_+$ içinde tanımlanabilir. Kareler tanımlanamaz: aralarındaki boşluklar büyür.
+$\{0, 1, \dots, 29\}$ kümesinin alt kümeleri, her satırda bir tane. Üyeler dolu kareler olarak çizilmiştir. İlk üç satır sırasıyla çift sayılar, $5$'e bölündüğünde kalanı $1$ ya da $2$ olan sayılar ve bir sonlu küme ile $20$'den itibaren bütün sayılardır. Her biri bir noktadan sonra periyodiktir, bu yüzden $\mathfrak{N}_+$ içinde tanımlanabilir. Kare sayılar kümesi tanımlanamaz: kare sayıların aralarındaki boşluklar büyür.
 :::
 
 ::: proposition prop:pa-mul-not-definable (Çarpma toplamadan tanımlanamaz)

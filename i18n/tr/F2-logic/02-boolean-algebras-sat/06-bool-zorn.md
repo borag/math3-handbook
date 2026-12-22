@@ -11,7 +11,7 @@ reviewed_by: ""
 Bu kısım, bölümü A2'deki [[zorns-lemma|Zorn lemması]] ile (@thm:fld-zorn) bağlar. Kitabın geri kalanı, Bölüm 8'deki tek bir kullanım dışında, bu kısma bağlı değildir. Kısım, @lem:bool-ultrafilter-exists lemmasındaki “sayılabilir” koşulunu ve böylece Stone teoremindeki aynı koşulu kaldırır.
 
 ::: theorem thm:bool-ultrafilter-lemma (Ultrafiltre lemması)
-$B$ bir Boole cebiri olsun. $B$'nin her öz filtresi bir ultrafiltrenin içinde yer alır.
+$B$ bir Boole cebiri olsun. $B$'nin her $F$ öz filtresi bir ultrafiltrenin içinde yer alır.
 :::
 
 ::: proof

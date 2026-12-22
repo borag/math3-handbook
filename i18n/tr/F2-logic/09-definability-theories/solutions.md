@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dfn-qe
-1. $\mathrm{DLO}$'nun bir modelinde en küçük eleman yoktur ve $x$ ile $z$'nin küçüğünün altında bir eleman vardır. Bu yüzden formül $\neg \bot$'e denktir. Algoritma da aynı sonucu verir: $y$'nin üst sınırı yoktur, dolayısıyla hiçbir koşul kalmaz.
+1. $\mathrm{DLO}$'nun bir modelinde en küçük eleman yoktur ve $x$ ile $z$'nin küçüğünün altında bir eleman vardır. Bu yüzden formül $\neg \bot$'a denktir. Algoritma da aynı sonucu verir: $y$'nin üst sınırı yoktur, dolayısıyla hiçbir koşul kalmaz.
 2. Hayır. Formül $(0, 1)$'de yanlış, $(0, 2)$'de doğrudur. $x, y$ içindeki bir atomik formül $x < y$, $y < x$, $x = y$, $x < x$, $y < y$, $x = x$, $y = y$ formüllerinden biridir ve her biri $(0, 1)$'de ve $(0, 2)$'de aynı doğruluk değerine sahiptir. Dolayısıyla niceleyicisiz her formül de öyledir.
 3. Çift sayılar $\exists y \, (y + y = x)$ ile tanımlanır. $2$'nin kuvvetleri kümesi hiçbir noktadan sonra periyodik değildir, çünkü $2^k$ ile $2^{k + 1}$ arasındaki fark büyür. @prop:dfn-presburger-periodic gereğince bu küme tanımlanamaz.
 :::
@@ -61,13 +61,13 @@ $$
 ::: solution exr:dfn-small-definable
 1. $0$ elemanı $\forall y \, \neg (y < x)$ ile, her eleman da @ex:dfn-n-order içindeki $\delta_k$ ile tanımlanır. $\{a_1, \dots, a_r\}$ kümesi $\delta_{a_1}(x) \vee \dots \vee \delta_{a_r}(x)$ ile, $\emptyset$ ise $\neg (x = x)$ ile tanımlanır.
 2. $4$ modülünde $i \mapsto i + 1$ döndürmesi $C_4$'ün bir otomorfizmasıdır. @thm:dfn-automorphism gereğince tanımlanabilir bir $X$ kümesi kendi üzerine gönderilir. $X$ bir köşe içeriyorsa dördünü de içerir.
-3. $0$'ı sabit bırakan otomorfizmalar, birim dönüşüm ile $1$ ile $3$'ü değiştiren dönüşümdür. Dolayısıyla $0$ parametreli tanımlanabilir bir küme, $\{0\}$, $\{2\}$ ve $\{1, 3\}$ kümelerinden bazılarının birleşimidir. Bu tür her birleşim tanımlanabilir: $\{0\}$ kümesi $x = c$ ile, $\{1, 3\}$ kümesi $E(x, c)$ ile, $\{2\}$ kümesi $\neg (x = c) \wedge \neg E(x, c)$ ile, birleşimler de tikel evetlemelerle tanımlanır. Dolayısıyla böyle $8$ küme vardır.
+3. $0$'ı sabit bırakan otomorfizmalar, birim dönüşüm ile $1$ ile $3$'ün yerini değiştiren dönüşümdür. Dolayısıyla $0$ parametreli tanımlanabilir bir küme, $\{0\}$, $\{2\}$ ve $\{1, 3\}$ kümelerinden bazılarının birleşimidir. Bu tür her birleşim tanımlanabilir: $\{0\}$ kümesi $x = c$ ile, $\{1, 3\}$ kümesi $E(x, c)$ ile, $\{2\}$ kümesi $\neg (x = c) \wedge \neg E(x, c)$ ile, birleşimler de tikel evetlemelerle tanımlanır. Dolayısıyla böyle $8$ küme vardır.
 :::
 
 ::: solution exr:dfn-which-complete
 1. Tam, @prop:dfn-th-complete gereğince.
 2. Tam değil: $(\mathbb{N}, <)$'de en küçük eleman vardır, $(\mathbb{Z}, <)$'de yoktur.
-3. Tam: modelleri bir elemanlı kümelerdir, bunlardan herhangi ikisi izomorftur, dolayısıyla elemanter olarak denktirler ve @prop:dfn-complete-iff-equivalent uygulanır.
+3. Tam: modelleri bir elemanlı kümelerdir, bunlardan herhangi ikisi izomorftur, dolayısıyla elemanter denktirler ve @prop:dfn-complete-iff-equivalent uygulanır.
 4. Tam değil, @chk:dfn-categoricity gereğince.
 5. Tam, @prop:dfn-acf-complete gereğince.
 6. Tam değil: $\exists x \, (x \cdot x = 1 + 1)$ cümlesi $\mathbb{R}$'de doğru, $\mathbb{Q}$'da yanlıştır.
@@ -75,7 +75,7 @@ $$
 
 ::: solution exr:dfn-two-rounds
 1. 1\. turda Kopyalayan herhangi bir noktayla karşılık verir. 2. turda Bozan daha önce seçilen noktayı oynarsa Kopyalayan onun eşiyle karşılık verir. Bozan onun altında bir nokta oynarsa Kopyalayan eşin altındaki herhangi bir noktayla karşılık verir; üstü için de aynı şekilde. İki sıralamanın da uç noktası olmadığı için karşılık vardır ve iki ikili bir kısmi izomorfizma oluşturur.
-2. Bozan $\mathbb{Z}$'de önce $0$'ı, sonra $1$'i oynar. Kopyalayan $q < q'$ rasyonelleriyle karşılık vermelidir, yoksa kaybetmiştir. 3. turda Bozan $\mathbb{Q}$'da $(q + q') / 2$'yi oynar. Kopyalayan'ın $0$ ile $1$ arasında kesin olarak bir tam sayıya ihtiyacı vardır ve böyle bir sayı yoktur.
+2. Bozan $\mathbb{Z}$'de önce $0$'ı, sonra $1$'i oynar. Kopyalayan $q < q'$ rasyonelleriyle karşılık vermelidir, yoksa kaybetmiştir. 3. turda Bozan $\mathbb{Q}$'da $(q + q') / 2$'yi oynar. Kopyalayan'ın $0$'dan büyük ve $1$'den küçük bir tam sayıya ihtiyacı vardır ve böyle bir sayı yoktur.
 3. $\forall x \, \forall y \, (x < y \to \exists z \, (x < z \wedge z < y))$ yoğunluk cümlesinin derecesi $3$'tür. Bu cümle $\mathbb{Q}$'da doğru, $\mathbb{Z}$'de yanlıştır. Bozan'ın ilk iki hamlesi cümleyi $\mathbb{Z}$'de yanlış yapan $x$ ve $y$ değerleridir; üçüncü hamlesi ise $\mathbb{Q}$'da eşi olmayan bir $z$ değeridir.
 :::
 
@@ -84,7 +84,7 @@ $\{0\}$ kümesi $x + x = x$ ile, $\{1\}$ kümesi $x \cdot x = x \wedge \neg (x +
 :::
 
 ::: solution exr:dfn-evens-z
-$x \mapsto x + 1$ dönüşümü $(\mathbb{Z}, <)$'in bir otomorfizmasıdır. Çift sayıları tek sayılara götürür, bu yüzden @thm:dfn-automorphism gereğince çift sayılar kümesi parametresiz tanımlanamaz. $(\mathbb{Z}, +)$'de $\exists y \, (y + y = x)$ formülü bu kümeyi tanımlar. $x \mapsto x + c$ otomorfizmaları, $(\mathbb{Z}, <)$'de parametresiz tanımlanabilen alt kümelerin yalnızca $\emptyset$ ve $\mathbb{Z}$ olduğunu gösterir.
+$x \mapsto x + 1$ dönüşümü $(\mathbb{Z}, <)$'in bir otomorfizmasıdır. Çift sayılar kümesini tek sayılar kümesinin üzerine götürür, bu yüzden @thm:dfn-automorphism gereğince çift sayılar kümesi parametresiz tanımlanamaz. $(\mathbb{Z}, +)$'de $\exists y \, (y + y = x)$ formülü bu kümeyi tanımlar. $x \mapsto x + c$ otomorfizmaları, $(\mathbb{Z}, <)$'de parametresiz tanımlanabilen alt kümelerin yalnızca $\emptyset$ ve $\mathbb{Z}$ olduğunu gösterir.
 :::
 
 ::: solution exr:dfn-infinite-sets
@@ -108,11 +108,11 @@ $x_i = a_i$ ile $\mathfrak{A} \models \sigma$ olur. $\mathfrak{B} \models \sigma
 :::
 
 ::: solution exr:dfn-compute
-Program, Kopyalayan'ın kazandığı en büyük tur sayısının tablosunu yazdırır; köşegende $4$ vardır. Köşegen dışında, $\min(m, k) \leq 2$ ise eleman $1$, $3 \leq \min(m, k) \leq 6$ ise $2$, $\min(m, k) \geq 7$ ise $3$ olur. Dolayısıyla $m \neq k$ için eleman, $\min(m, k) \geq 2^n - 1$ olan en büyük $n$'dir, yani $\lfloor \log_2 (\min(m, k) + 1) \rfloor$. Üst sınır @exr:dfn-linear-orders-sharp, alt sınır @prop:dfn-linear-orders-rank ile gelir. $4$ köşeli yolda ve $C_4$'te Kopyalayan $2$ turu kazanır: iki çizgede de her köşenin bir komşusu ve komşu olmayan başka bir köşesi vardır. Bozan, tek komşusu olan yolun bir ucu üzerinden $3$ turu kazanır ve derecesi $3$ olan $\exists x \, \exists y \, (E(x, y) \wedge \forall z \, (E(x, z) \to z = y))$ cümlesi bunu gösterir. examples/F2/efgame testleri her iki sonucu da denetler.
+Program, Kopyalayan'ın kazandığı en büyük tur sayısının tablosunu yazdırır; köşegende $4$ vardır. Köşegen dışında, $\min(m, k) \leq 2$ ise eleman $1$, $3 \leq \min(m, k) \leq 6$ ise $2$, $\min(m, k) \geq 7$ ise $3$ olur. Dolayısıyla $m \neq k$ için eleman, $\min(m, k) \geq 2^n - 1$ olan en büyük $n$'dir, yani $\lfloor \log_2 (\min(m, k) + 1) \rfloor$. Üst sınır @exr:dfn-linear-orders-sharp, alt sınır @prop:dfn-linear-orders-rank ile gelir. $4$ köşeli yolda ve $C_4$'te Kopyalayan $2$ turu kazanır: iki çizgede de her köşenin bir komşusu ve komşu olmayan başka bir köşesi vardır. Bozan, yolun tek komşusu olan bir ucu üzerinden $3$ turu kazanır ve derecesi $3$ olan $\exists x \, \exists y \, (E(x, y) \wedge \forall z \, (E(x, z) \to z = y))$ cümlesi bunu gösterir. examples/F2/efgame testleri her iki sonucu da denetler.
 :::
 
 ::: solution exr:dfn-embed-q
-$A$'yı $a_0, a_1, a_2, \dots$ diye sıralayın. $h(a_k)$'yı $k$ üzerinde özyinelemeyle tanımlayın. $\{(a_i, h(a_i)) : i < k\}$ eşlemesi sıralamayı korur. $\mathbb{Q}$ yoğundur ve uç noktaları yoktur, dolayısıyla $h(a_0), \dots, h(a_{k - 1})$'e göre konumu, $a_k$'nın $a_0, \dots, a_{k - 1}$'e göre konumuyla aynı olan bir $q$ rasyoneli vardır. Bu, @lem:dfn-extension ispatının ileri yarısıdır ve sağdaki sıralamanın yalnızca bu özelliklerini kullanır. $h(a_k) = q$ olsun. O zaman $h$ sıralamayı korur ve sıralama kesin olduğundan $h$ birebirdir.
+$A$'yı $a_0, a_1, a_2, \dots$ diye listeleyin. $h(a_k)$'yi $k$ üzerinde özyinelemeyle tanımlayın. $\{(a_i, h(a_i)) : i < k\}$ eşlemesi sıralamayı korur. $\mathbb{Q}$ yoğundur ve uç noktaları yoktur, dolayısıyla $h(a_0), \dots, h(a_{k - 1})$'e göre konumu, $a_k$'nin $a_0, \dots, a_{k - 1}$'e göre konumuyla aynı olan bir $q$ rasyoneli vardır. Bu, @lem:dfn-extension ispatının ileri yarısıdır ve sağdaki sıralamanın yalnızca bu özelliklerini kullanır. $h(a_k) = q$ olsun. O zaman $h$ sıralamayı korur ve sıralama kesin olduğundan $h$ birebirdir.
 :::
 
 ::: solution exr:dfn-dlo-completions
@@ -128,13 +128,13 @@ $n = 0$ için ispatlanacak bir şey yoktur, çünkü $g, g' \geq 1$. İddia $n$ 
 - $s < 2^n$ ise sol parçaların uzunlukları $s \neq 2^n$'dir ve $\min = s < 2^n$.
 - $s \geq 2^n$ ise sağ parçaların uzunlukları $g - s$ ve $g' - 2^n$'dir. Burada $g - s \leq g - 2^n < g' - 2^n$ ve $g - s \leq 2^{n + 1} - 1 - 2^n < 2^n$.
 
-İki durumda da Bozan kalan $n$ turu, bu parçalarda oynanan $n$ için iddia gereğince kazanır.
+İki durumda da Bozan kalan $n$ turu, bu parçalarda oynayarak, $n$ için iddia gereğince kazanır.
 
-Alıştırma için $L_m$'e $0$ ve $m + 1$'i, $L_k$'ya $0$ ve $k + 1$'i ekleyin. $m + 1 \neq k + 1$ uzunlukları $m + 1 < 2^n$ koşulunu sağlar, dolayısıyla Bozan $n$ turu kazanır.
+Alıştırma için $L_m$'e $0$ ve $m + 1$'i, $L_k$'ye $0$ ve $k + 1$'i ekleyin. $m + 1 \neq k + 1$ uzunlukları $m + 1 < 2^n$ koşulunu sağlar, dolayısıyla Bozan $n$ turu kazanır.
 :::
 
 ::: solution exr:dfn-infinite-sets-qe
-@lem:dfn-qe-one gereğince, $\psi$ literallerin bir tümel evetlemesi olmak üzere $\exists y \, \psi$ durumunu ele almak yeter. $y$ içermeyen literaller $\exists y$'nin kapsamının dışına çıkar. $y = y$ literali atılabilir, $\neg (y = y)$ ise $\psi$'yi $\bot$'e denk yapar. Çarpanlardan biri $y = x_i$ ise $\exists y \, \psi$, $\psi$'de $y$ yerine $x_i$ konmuş formüle denktir. Aksi hâlde $\psi$, $\neg (y = x_i)$ formüllerinin tümel evetlemesidir ve sonsuz bir kümede böyle bir $y$ her zaman vardır, dolayısıyla $\exists y \, \psi$, $\neg \bot$'e denktir. Demek ki $T$ niceleyici elemeye sahiptir. $x$ içinde niceleyicisiz ve $c_1, \dots, c_k$ parametreli bir formül $x = c_i$, $c_i = c_j$ ve doğruluk değerlerinden kurulur. Bu yüzden $\{c_i\}$ kümelerinin bir Boole bileşimini tanımlar; bu küme sonludur ya da tümleyeni sonludur. Tersine, $\{c_1, \dots, c_k\}$ kümesi $x = c_1 \vee \dots \vee x = c_k$ ile, tümleyeni ise onun değillemesi ile tanımlanır.
+@lem:dfn-qe-one gereğince, $\psi$ literallerin bir tümel evetlemesi olmak üzere $\exists y \, \psi$ durumunu ele almak yeter. $y$ içermeyen literaller $\exists y$'nin kapsamının dışına çıkar. $y = y$ literali atılabilir, $\neg (y = y)$ ise $\psi$'yi $\bot$'a denk yapar. Bileşenlerden biri $y = x_i$ ise $\exists y \, \psi$, $\psi$'de $y$ yerine $x_i$ konmuş formüle denktir. Aksi hâlde $\psi$, $\neg (y = x_i)$ formüllerinin tümel evetlemesidir ve sonsuz bir kümede böyle bir $y$ her zaman vardır, dolayısıyla $\exists y \, \psi$, $\neg \bot$'a denktir. Demek ki $T$ niceleyici elemeye sahiptir. yalnızca $x$ değişkenini içeren, niceleyicisiz ve $c_1, \dots, c_k$ parametreli bir formül $x = c_i$, $c_i = c_j$ ve doğruluk değerlerinden kurulur. Bu yüzden $\{c_i\}$ kümelerinin bir Boole bileşimini tanımlar; bu küme sonludur ya da tümleyeni sonludur. Tersine, $\{c_1, \dots, c_k\}$ kümesi $x = c_1 \vee \dots \vee x = c_k$ ile, tümleyeni ise onun değillemesi ile tanımlanır.
 :::
 
 ::: solution exr:dfn-ax-frobenius
@@ -153,11 +153,11 @@ Vaught testi, sonlu modeli olmayan ve büyüklüğü en az dilin büyüklüğü 
 :::
 
 ::: solution exr:dfn-langford
-Terimler değişkenler ile $b$ ve $e$ sabitleridir. @lem:dfn-qe-one ve @alg:dfn-dlo-qe içindeki normal biçim gereğince, $u, v, w$ değişkenler ya da $y$'den farklı sabitler olmak üzere $u < y$, $y < v$ ve $y = w$ formüllerinin bir tümel evetlemesinden $\exists y$'yi kaldırmak yeter. $y < y$ çarpanı $\bot$ verir. Çarpanlardan biri $y = w$ ise $y$ yerine $w$ konur. Aksi hâlde $U$ alt sınırlar $u$'nun, $V$ üst sınırlar $v$'nin kümesi olsun. O zaman $\exists y \, \psi$, $T$'de şuna denktir:
+Terimler değişkenler ile $b$ ve $e$ sabitleridir. @lem:dfn-qe-one ve @alg:dfn-dlo-qe içindeki normal biçim gereğince, $u, v, w$, $y$'den farklı değişkenler ya da sabitler olmak üzere $u < y$, $y < v$ ve $y = w$ formüllerinin bir tümel evetlemesinden $\exists y$'yi kaldırmak yeter. $y < y$ bileşeni $\bot$ verir. Bileşenlerden biri $y = w$ ise $y$ yerine $w$ konur. Aksi hâlde $U$ alt sınırlar $u$'nun, $V$ üst sınırlar $v$'nin kümesi olsun. O zaman $\exists y \, \psi$, $T$'de şuna denktir:
 $$
 \textstyle\bigwedge_{u \in U, \, v \in V} u < v \ \wedge \ \textstyle\bigwedge_{u \in U} u < e \ \wedge \ \textstyle\bigwedge_{v \in V} b < v .
 $$
 $U$ ve $V$ ikisi de boş değilse yoğunluk, en büyük $u$ ile en küçük $v$ arasında bir $y$ verir. $V$ boşsa her $u < e$ olduğunda $y = e$ işe yarar; bir $u$, $e$'ye eşitse $y$ yoktur. $U$ boş olduğunda durum, $b$ ile aynıdır. Demek ki $T$ niceleyici elemeye sahiptir.
 
-Sabitler olmadan, tek değişkeni $x$ olan bir atomik formül $x = x$ ya da $x < x$'tir; dolayısıyla $x$ içinde niceleyicisiz bir formül $\emptyset$'i ya da bütün evreni tanımlar. $\forall y \, (x = y \vee x < y)$ formülü, tek elemanı en küçük eleman olan kümeyi tanımlar; en az iki elemanlı bir modelde bu küme ne $\emptyset$ ne de bütün evrendir.
+Sabitler olmadan, tek değişkeni $x$ olan bir atomik formül $x = x$ ya da $x < x$'tir; dolayısıyla yalnızca $x$ değişkenini içeren, niceleyicisiz bir formül $\emptyset$'i ya da bütün evreni tanımlar. $\forall y \, (x = y \vee x < y)$ formülü, tek elemanı en küçük eleman olan kümeyi tanımlar; en az iki elemanlı bir modelde bu küme ne $\emptyset$ ne de bütün evrendir.
 :::

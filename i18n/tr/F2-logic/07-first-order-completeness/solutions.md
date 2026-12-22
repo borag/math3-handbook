@@ -69,7 +69,7 @@ Sol kısım: $\chi$ cümlesinden, $y$ terimiyle ${\forall}\mathrm{E}$, $\neg (\e
 :::
 
 ::: solution exr:henk-numerals
-Kapalı terimler $n \geq 0$ için $S^n(0)$ terimleridir. $m \neq n$ ise $\nvdash S^m(0) = S^n(0)$, çünkü bu eşitlik $\mathbb{N}$ içinde yanlıştır. Bu yüzden her sınıfta bir terim vardır ve $[S^n(0)] \mapsto n$ birebir örtendir. Bu dönüşüm $0^{\mathfrak{A}}$ elemanını $0$'a, $S^{\mathfrak{A}}([S^n(0)]) = [S^{n + 1}(0)]$ elemanını $n + 1$'e gönderir, yani bir izomorfizmadır. $\forall x \, \neg (S(x) = 0)$ cümlesi $\mathbb{N}$ içinde doğrudur. $\{S(S(0)) = 0\}$ teorisinin terim modelinde $[S(0)]$ elemanı için $S^{\mathfrak{A}}([S(0)]) = [S(S(0))] = [0]$ olur, bu yüzden cümle yanlıştır.
+Kapalı terimler $n \geq 0$ için $S^n(0)$ terimleridir. $m \neq n$ ise $\nvdash S^m(0) = S^n(0)$, çünkü bu eşitlik $\mathbb{N}$ içinde yanlıştır. Bu yüzden her sınıfta tek bir terim vardır ve $[S^n(0)] \mapsto n$ birebir örtendir. Bu dönüşüm $0^{\mathfrak{A}}$ elemanını $0$'a, $S^{\mathfrak{A}}([S^n(0)]) = [S^{n + 1}(0)]$ elemanını $n + 1$'e gönderir, yani bir izomorfizmadır. $\forall x \, \neg (S(x) = 0)$ cümlesi $\mathbb{N}$ içinde doğrudur. $\{S(S(0)) = 0\}$ teorisinin terim modelinde $[S(0)]$ elemanı için $S^{\mathfrak{A}}([S(0)]) = [S(S(0))] = [0]$ olur, bu yüzden cümle yanlıştır.
 :::
 
 ::: solution exr:henk-witness-semantic
@@ -81,7 +81,7 @@ $T^{*}$ tutarlıdır, çünkü $\mathfrak{B}$ bir modeldir (@cor:fnd-consistent-
 :::
 
 ::: solution exr:henk-equational
-$E$'nin her $t = u$ denklemi için $E \vdash t = u$, bu yüzden @prop:henk-well-defined önermesinin 3. maddesi gereğince $\mathfrak{A}_E \models t = u$. Yani $\mathfrak{A}_E \models E$. $E \models t = u$ ise $\mathfrak{A}_E \models t = u$ olur ve madde 3, $E \vdash t = u$ verir. Atomik olmayan bir $\sigma$ cümlesi için $\mathfrak{A}_E$ içindeki doğruluk $E \vdash \sigma$ vermek zorunda değildir. $\{c\}$ dilinde $E = \varnothing$ için terim modelinin bir elemanı vardır, bu yüzden $\forall x \, \forall y \, (x = y)$ onda doğrudur. Ama sağlamlık ve iki elemanlı bir model gereğince $\nvdash \forall x \, \forall y \, (x = y)$.
+$E$'nin her $t = u$ denklemi için $E \vdash t = u$, bu yüzden @prop:henk-well-defined önermesinin 3. maddesi gereğince $\mathfrak{A}_E \models t = u$. Yani $\mathfrak{A}_E \models E$. $E \models t = u$ ise $\mathfrak{A}_E \models t = u$ olur ve madde 3, $E \vdash t = u$ verir. Atomik olmayan bir $\sigma$ cümlesi için $\mathfrak{A}_E$ içindeki doğruluk $E \vdash \sigma$ vermek zorunda değildir. $\{c\}$ dilinde $E = \varnothing$ için terim modelinin tek bir elemanı vardır, bu yüzden $\forall x \, \forall y \, (x = y)$ onda doğrudur. Ama sağlamlık ve iki elemanlı bir model gereğince $\nvdash \forall x \, \forall y \, (x = y)$.
 :::
 
 ::: solution exr:henk-compute
@@ -89,17 +89,17 @@ Birinci küme için $3$ derinliği çok küçüktür: $f^5(c)$ terimi $5$ derinl
 :::
 
 ::: solution exr:henk-truth-lemma-fails
-Tek kapalı terim $c$'dir, bu yüzden $\mathfrak{A}_{T^{*}}$ yapısının bir elemanı $[c]$ vardır ve $P(c) \notin T^{*}$ olduğundan $P^{\mathfrak{A}}$ boştur. $\exists$ durumu bozulur, çünkü @prop:henk-maximal-properties önermesinin 7. maddesi soldan sağa bozulur. $\sigma = \exists x \, P(x)$ cümlesi $T^{*}$ içindedir ve terim modelinde yanlıştır. $\tau = \forall x \, \forall y \, (x = y)$ cümlesi terim modelinde doğrudur ve $T^{*}$ içinde değildir, çünkü $\mathfrak{B}$ iki elemanlıdır.
+Tek kapalı terim $c$'dir, bu yüzden $\mathfrak{A}_{T^{*}}$ yapısının tek elemanı $[c]$'dir ve $P(c) \notin T^{*}$ olduğundan $P^{\mathfrak{A}}$ boştur. $\exists$ durumu bozulur, çünkü @prop:henk-maximal-properties önermesinin 7. maddesi soldan sağa bozulur. $\sigma = \exists x \, P(x)$ cümlesi $T^{*}$ içindedir ve terim modelinde yanlıştır. $\tau = \forall x \, \forall y \, (x = y)$ cümlesi terim modelinde doğrudur ve $T^{*}$ içinde değildir, çünkü $\mathfrak{B}$ iki elemanlıdır.
 :::
 
 ::: solution exr:henk-compactness
-1. $T$'den $\bot$'ın bir türetimi sonlu sayıda açık varsayıma sahiptir ve bunlar, $\bot$'ı türeten $T$'nin sonlu bir alt kümesini oluşturur.
+1. $T$'den $\bot$'un bir türetimi sonlu sayıda açık varsayıma sahiptir ve bunlar, $T$'nin $\bot$'u türeten sonlu bir alt kümesini oluşturur.
 2. Her sonlu alt kümenin bir modeli vardır, bu yüzden @cor:fnd-consistent-if-model gereğince tutarlıdır. Madde 1 gereğince $T$ tutarlıdır ve @thm:henk-model-existence gereğince bir modeli vardır.
 3. $T' = T \cup \{\lambda_n : n \geq 1\}$ olsun. $T'$'nin sonlu bir alt kümesi, bir $N$ için $T \cup \{\lambda_1, \dots, \lambda_N\}$ kümesi içindedir ve en az $N$ elemanlı bir $T$ modeli, @prop:fol-at-least-n önermesi gereğince onun da modelidir. Madde 2 gereğince $T'$'nin bir modeli vardır ve @prop:fol-at-least-n önermesinin 3. maddesi gereğince bu model sonsuzdur.
 :::
 
 ::: solution exr:henk-no-equality
-$T^{*}$ maksimal tutarlı bir Henkin teorisi olsun. Evren, $\mathcal{L}^{+}$ dilinin kapalı terimlerinin kümesidir; $c^{\mathfrak{A}} = c$, $f^{\mathfrak{A}}(t_1, \dots, t_n) = f(t_1, \dots, t_n)$ ve $R^{\mathfrak{A}}$, $R(t_1, \dots, t_n) \in T^{*}$ olan demetlerin kümesidir. Hiçbir şeyin iyi tanımlı olduğunu göstermek gerekmez, bu yüzden @prop:henk-congruence gerekmez, $t^{\mathfrak{A}} = t$ doğrudan elde edilir ve doğruluk lemması eşitlik durumunu kaybeder. $\mathcal{L}^{+}$ dilinin, $\exists x \, P(x)$, $\exists x \, (P(x) \wedge P(x))$ vb. cümleler için sonsuz çok tanığı vardır ve her tanık farklı bir elemandır. Bu yüzden evren sonsuzdur. Bir $\mathfrak{B}$ yapısı verildiğinde, $\mathfrak{B}'$ yapısı her elemanın iki kopyasına sahip olsun ve her bağıntı, asıllar için doğru olduğunda doğru olsun. Formüller üzerinde tümevarımla, $\mathfrak{B}$ ve $\mathfrak{B}'$ yapıları, kopyaları asıllarla eşleyen atamalar altında eşitliksiz aynı formülleri sağlar. $\mathfrak{B}'$ yapısının hiçbir zaman tek bir elemanı olmaz, bu yüzden eşitliksiz hiçbir cümle “en çok bir eleman var” demez.
+$T^{*}$ maksimal tutarlı bir Henkin teorisi olsun. Evren, $\mathcal{L}^{+}$ dilinin kapalı terimlerinin kümesidir; $c^{\mathfrak{A}} = c$, $f^{\mathfrak{A}}(t_1, \dots, t_n) = f(t_1, \dots, t_n)$ ve $R^{\mathfrak{A}}$, $R(t_1, \dots, t_n) \in T^{*}$ olan demetlerin kümesidir. Hiçbir şeyin iyi tanımlı olduğunu göstermek gerekmez, bu yüzden @prop:henk-congruence gerekmez, $t^{\mathfrak{A}} = t$ doğrudan elde edilir ve doğruluk lemması eşitlik durumunu kaybeder. $\mathcal{L}^{+}$ dilinin, $\exists x \, P(x)$, $\exists x \, (P(x) \wedge P(x))$ vb. cümleler için sonsuz çok tanığı vardır ve her tanık farklı bir elemandır. Bu yüzden evren sonsuzdur. Bir $\mathfrak{B}$ yapısı verildiğinde, $\mathfrak{B}'$ yapısı her elemanın iki kopyasına sahip olsun ve her bağıntı, asıllar için doğru olduğunda doğru olsun. Formüller üzerinde tümevarımla, $\mathfrak{B}$ ve $\mathfrak{B}'$ yapıları, kopyaları asıllarla eşleyen atamalar altında aynı eşitliksiz formülleri sağlar. $\mathfrak{B}'$ yapısının hiçbir zaman tek bir elemanı olmaz, bu yüzden eşitliksiz hiçbir cümle “en çok bir eleman var” demez.
 :::
 
 ::: solution exr:henk-free-variables

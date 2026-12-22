@@ -24,10 +24,10 @@ $\mathfrak{A}$'dan $\mathfrak{B}$'ye bir $h$ elemanter gömmesi, $\mathfrak{A}$'
 
 ## Teorem
 
-Sonraki teoremde “$K$ en az $A$ kadar büyüktür” demek, $A$'dan $K$'ya giden birebir bir fonksiyonun var olduğu anlamına gelir (@def:card-at-most).
+Sonraki teoremde “$K$ en az $A$ kadar büyüktür” demek, $A$'dan $K$'ye giden birebir bir fonksiyonun var olduğu anlamına gelir (@def:card-at-most).
 
 ::: theorem thm:lsk-upward (Yukarı doğru Löwenheim-Skolem teoremi)
-$\mathfrak{A}$ sonsuz bir $\mathcal{L}$-yapısı olsun. $K$ da en az $A$ kadar ve en az $\mathcal{L}$'nin formüller kümesi kadar büyük bir küme olsun. O zaman $K$'dan $B$ üzerine birebir örten bir fonksiyonun bulunduğu ve $\mathfrak{A}$'nın içine elemanter olarak gömülebildiği bir $\mathfrak{B}$ $\mathcal{L}$-yapısı vardır.
+$\mathfrak{A}$ sonsuz bir $\mathcal{L}$-yapısı olsun. $K$ de en az $A$ kadar ve en az $\mathcal{L}$'nin formüller kümesi kadar büyük bir küme olsun. O zaman $K$'den $B$ üzerine birebir örten bir fonksiyonun bulunduğu ve $\mathfrak{A}$'nın içine elemanter olarak gömülebildiği bir $\mathfrak{B}$ $\mathcal{L}$-yapısı vardır.
 :::
 
 ::: proof
@@ -35,7 +35,7 @@ $\mathcal{L}_A$ diline her $k \in K$ için yeni bir $d_k$ sabit sembolü ekleyin
 $$ \Sigma = \operatorname{Th}(\mathfrak{A}_A) \cup \{ \neg \, d_k = d_l : k, l \in K, \ k \neq l \} . $$
 $\Sigma$'nın sonlu bir $\Sigma_0$ alt kümesi sonlu sayıda $d_k$ sabitinden söz eder. $A$ sonsuz olduğundan, bunları $\mathfrak{A}_A$ içinde $A$'nın birbirinden farklı elemanları olarak, öbür $d_k$ sabitlerini de herhangi bir eleman olarak yorumlayabiliriz. Bu yapı $\Sigma_0$'ın bir modelidir. @thm:lsk-compactness gereğince $\Sigma$'nın bir $\mathfrak{C}'$ modeli vardır. $d_k$ sabitlerinin değerleri birbirinden farklıdır, bu yüzden $D = \{ d_k^{\mathfrak{C}'} : k \in K \}$, $C$'nin $K$ ile birebir eşlenebilen bir alt kümesidir.
 
-$\Sigma$'nın dili $\mathcal{L}$'nin sembollerini ve $A$ ile $K$'nın her elemanı için birer sembol içerir. $K$ sonsuzdur ve en az $A$ kadar ve en az $\mathcal{L}$'nin formüller kümesi kadar büyüktür. Bu yüzden F3'teki kardinal aritmetiği gereğince bu dilin formüller kümesi $K$'dan büyük değildir. @rem:lsk-downward-general gereğince $\mathfrak{C}'$'nün, $D \subseteq B$ koşulunu sağlayan ve $K$'dan $B$ üzerine bir birebir örten fonksiyonu olan bir elemanter alt yapısı $\mathfrak{B}'$ vardır. O zaman $\mathfrak{B}' \equiv \mathfrak{C}'$ olur, yani $\mathfrak{B}'$, $\Sigma$'nın bir modelidir. @lem:lsk-diagram gereğince, $\mathfrak{B}'$ yapısının yeni sabitleri atılmış hâli olan $\mathfrak{B}$ $\mathcal{L}$-yapısına $\mathfrak{A}$'dan bir elemanter gömme vardır.
+$\Sigma$'nın dili $\mathcal{L}$'nin sembollerini ve $A$ ile $K$'nin her elemanı için birer sembol içerir. $K$ sonsuzdur ve en az $A$ kadar ve en az $\mathcal{L}$'nin formüller kümesi kadar büyüktür. Bu yüzden F3'teki kardinal aritmetiği gereğince bu dilin formüller kümesi $K$'den büyük değildir. @rem:lsk-downward-general gereğince $\mathfrak{C}'$'nün, $D \subseteq B$ koşulunu sağlayan ve $K$'den $B$ üzerine bir birebir örten fonksiyonu olan bir elemanter alt yapısı $\mathfrak{B}'$ vardır. O zaman $\mathfrak{B}' \equiv \mathfrak{C}'$ olur, yani $\mathfrak{B}'$, $\Sigma$'nın bir modelidir. @lem:lsk-diagram gereğince, $\mathfrak{B}'$ yapısının yeni sabitleri atılmış hâli olan $\mathfrak{B}$ $\mathcal{L}$-yapısına $\mathfrak{A}$'dan bir elemanter gömme vardır.
 :::
 
 ::: lean thm:lsk-upward

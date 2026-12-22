@@ -37,7 +37,7 @@ Her sonsuz ikili dizgiler ağacının bir sonsuz yolu vardır.
 ::: proof
 $T$'nin bir $\sigma$ düğümüne, $T$'nin sonsuz çoklukta üyesinin başlangıç dilimi $\sigma$ ise büyük diyelim. Kök büyüktür, çünkü $T$'nin her üyesinin başlangıç dilimi boş dizgidir ve $T$ sonsuzdur.
 
-$\sigma$ büyük olsun. $T$'nin başlangıç dilimi $\sigma$ olan her üyesi ya $\sigma$'nın kendisidir, ya başlangıç dilimi $\sigma 0$'dır, ya da başlangıç dilimi $\sigma 1$'dir. Bunlar birleşimi sonsuz olan üç kümedir ve ilkinin bir üyesi vardır. Bu yüzden diğer ikisinden biri sonsuzdur. Diyelim ki $\sigma 0$ için olan küme sonsuz. Bu küme boş değildir ve $\sigma 0$ üyelerinin başlangıç dilimidir, dolayısıyla $\sigma 0 \in T$ ve $\sigma 0$ büyüktür. Yani her büyük düğümün büyük bir çocuğu vardır.
+$\sigma$ büyük olsun. $T$'nin başlangıç dilimi $\sigma$ olan her üyesi ya $\sigma$'nın kendisidir, ya başlangıç dilimi $\sigma 0$'dır, ya da başlangıç dilimi $\sigma 1$'dir. Bunlar birleşimi sonsuz olan üç kümedir ve ilkinin tek bir üyesi vardır. Bu yüzden diğer ikisinden biri sonsuzdur. Diyelim ki $\sigma 0$ için olan küme sonsuz. Bu küme boş değildir ve $\sigma 0$ üyelerinin başlangıç dilimidir, dolayısıyla $\sigma 0 \in T$ ve $\sigma 0$ büyüktür. Yani her büyük düğümün büyük bir çocuğu vardır.
 
 $b_n$'yi özyinelemeyle tanımlayalım: $b_0 \dots b_{n - 1} 0$ büyükse $b_n = 0$, değilse $b_n = 1$. $n$ üzerinde tümevarımla, her $n$ için $b_0 \dots b_{n - 1}$ dizgisi büyüktür. Boş dizgi büyüktür ve $b_0 \dots b_{n - 1}$ büyükse çocuklarından biri büyüktür, özyineleme de büyük bir çocuğu seçer. Her büyük dizgi $T$'dedir, dolayısıyla $b$, $T$'den geçen bir sonsuz yoldur.
 :::
@@ -126,7 +126,7 @@ Sağlayan bir atama, düzlemin bir döşemesidir. $\Gamma$'nın sonlu bir alt k�
 Solda: her kenarında bir renk olan üç karoluk bir küme. Sağda: bu karolarla $4 \times 4$ hücrelik bir karenin döşemesi. Her iç kenar boyunca iki hücrenin rengi aynıdır. @prop:psc-tiling gereğince, böyle bütün kareleri döşeyen bir karo kümesi düzlemi döşer.
 :::
 
-İspatta karelerin döşemelerinin birbiriyle uyuşması gerekmez: $10 \times 10$ karenin bir döşemesi, seçilen $5 \times 5$ karenin döşemesini genişletmek zorunda değildir. Kompaktlık düzlemin tek bir döşemesini bulur ve König lemması bunun nasıl olduğunu açıklar. $(0, 0)$ çevresindeki $1, 3, 5, \dots$ boyutlu karelerin döşemeleri dallanması sonlu bir ağaç oluşturur ve bir sonsuz yol düzlemin bir döşemesidir. Sonlu her karo kümesinin düzlemi döşeyip döşemediğine karar veren bir algoritma yoktur. F5 hesaplama teorisinin bu tür sorularını ele alır.
+İspatta karelerin döşemelerinin birbiriyle uyuşması gerekmez: $10 \times 10$ karenin bir döşemesi, $5 \times 5$ karenin seçilen döşemesini genişletmek zorunda değildir. Kompaktlık düzlemin tek bir döşemesini bulur ve König lemması bunun nasıl olduğunu açıklar. $(0, 0)$ çevresindeki $1, 3, 5, \dots$ boyutlu karelerin döşemeleri dallanması sonlu bir ağaç oluşturur ve bir sonsuz yol düzlemin bir döşemesidir. Sonlu her karo kümesinin düzlemi döşeyip döşemediğine karar veren bir algoritma yoktur. F5 hesaplama teorisinin bu tür sorularını ele alır.
 
 ::: check chk:psc-konig
 1. En çok iki tane $1$ sembolü içeren ikili dizgilerin kümesi bir ağaç mıdır? Sonsuz yolu var mıdır?

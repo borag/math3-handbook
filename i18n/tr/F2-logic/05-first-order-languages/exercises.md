@@ -58,7 +58,7 @@ $\{0, 1, +, \cdot\}$ dilindeki her cümleye $\mathbb{Z}_5$ içinde ve $\mathbb{Z
 ::: exercise exr:fol-count-structures {level=1}
 1. $\{c, f, R\}$ dili için kaç yapının evreni $\{0, 1\}$'dir?
 2. Bir sabit sembolü ve bir ikili fonksiyon sembolü olan bir dil için, önceden belirlenmiş $n$ elemanlı bir evreni olan kaç yapı vardır? $n = 2$ için sayıyı hesaplayın.
-3. Evreni $\{0, 1, 2\}$ olan ve $\{E\}$ dili için kaç yapı $\forall x \, \forall y \, (E(x, y) \to E(y, x))$ cümlesinin modelidir?
+3. $\{E\}$ dili için, evreni $\{0, 1, 2\}$ olan kaç yapı $\forall x \, \forall y \, (E(x, y) \to E(y, x))$ cümlesinin modelidir?
 :::
 
 ::: exercise exr:fol-write-sentences {level=2}

@@ -38,7 +38,7 @@ Cümleler için $\Gamma \models \sigma$ şunu söyler: $\Gamma$'nın her modeli 
 2. $\{E\}$ dilinde bir denklik bağıntısının aksiyomları: $E(x, x)$, $E(x, y) \to E(y, x)$ ve $(E(x, y) \wedge E(y, z)) \to E(x, z)$.
 3. $\{e, \cdot\}$ dilinde bir grubun aksiyomları: $(x \cdot y) \cdot z = x \cdot (y \cdot z)$, $x \cdot e = x \wedge e \cdot x = x$ ve $\exists y \, (x \cdot y = e \wedge y \cdot x = e)$.
 
-Birinci kümenin modelleri tam olarak katı sıralamalardır. İkincisinin modelleri, @def:equivalence-relation anlamında, tam olarak bir denklik bağıntısı olan kümelerdir. Üçüncünün modelleri tam olarak gruplardır. Katı sıralamalar hakkında yalnızca aksiyomları kullanan bir teorem, aksiyomların bir sonucudur. Örneğin bir katı sıralamanın aksiyomlarının sonucu $x < y \to \neg (y < x)$'tir: bir modelde $a < b$ ve $b < a$ ise geçişkenlikten $a < a$ olur, bunu da yansımasızlık yasaklar.
+Birinci kümenin modelleri tam olarak katı sıralamalardır. İkincisinin modelleri, @def:equivalence-relation anlamında, tam olarak bir denklik bağıntısı olan kümelerdir. Üçüncünün modelleri tam olarak gruplardır. Katı sıralamalar hakkında yalnızca aksiyomları kullanan bir teorem, aksiyomların bir sonucudur. Örneğin bir katı sıralamanın aksiyomlarının bir sonucu $x < y \to \neg (y < x)$'tir: bir modelde $a < b$ ve $b < a$ ise geçişkenlikten $a < a$ olur, bunu da yansımasızlık yasaklar.
 
 Üçlü karşılaştırılabilirlik, bir katı sıralamanın aksiyomlarının bir sonucu değildir. Bir karşı model, boş bağıntılı $\{0, 1\}$ evrenidir: yansımasız ve geçişkendir, $0$ ile $1$ ise karşılaştırılamaz. Bir aksiyomun diğerlerinden çıkmadığını göstermenin genel yolu budur: diğerlerinin, o aksiyomun sağlanmadığı bir modelini vermek.
 
@@ -62,7 +62,7 @@ Bir $\mathfrak{A}$ yapısı ve bir $s$ ataması seçelim.
 1. $\mathfrak{A} \models \varphi_i[s]$ olduğunda $v(p_i) = 1$, aksi hâlde $v(p_i) = 0$ olacak biçimde bir $v$ doğruluk ataması tanımlayalım. @lem:plf-substitution-values lemmasındaki gibi $\theta$ üzerinde tümevarım, $\mathfrak{A}$'nın yerine koyma ile elde edilen formülü $s$ altında ancak ve ancak $\overline{v}(\theta) = 1$ ise sağladığını gösterir. $\theta$ bir totoloji olduğundan $\overline{v}(\theta) = 1$'dir.
 2. Her $a \in A$ için $\mathfrak{A} \models \varphi[s(x \mid a)]$ ise, $A$ boş olmadığından bir $a$ için de öyledir.
 3. @def:fol-satisfaction tanımının 4, 6 ve 7. maddeleri birinci formülün sol yanını “$\varphi$ her $a$ için $s(x \mid a)$ altında doğrudur, bu doğru değil” biçimine, sağ yanını ise “bir $a$ için $\varphi$, $s(x \mid a)$ altında yanlıştır” biçimine çevirir. F1'in değilleme yasası (@prop:negate-forall) gereğince bunlar aynıdır. İkinci formül, @prop:negate-exists ile aynı biçimde gösterilir.
-4. Bu, F1'in @prop:exists-forall-implies-forall-exists önermesidir ve $a$ ile $b$ için “$\mathfrak{A} \models \varphi[s(x \mid a)(y \mid b)]$” yüklemine uygulanır.
+4. Bu, F1'in @prop:exists-forall-implies-forall-exists önermesidir ve $a$ ile $b$'ye bağlı “$\mathfrak{A} \models \varphi[s(x \mid a)(y \mid b)]$” yüklemine uygulanır.
 5. $\mathfrak{A}$'nın $s$ altında $\forall x \, (\varphi \to \psi)$ ve $\forall x \, \varphi$ formüllerini sağladığını varsayalım. Her $a$ için hem $\varphi \to \psi$ hem $\varphi$, $s(x \mid a)$ altında doğrudur, dolayısıyla $\psi$ da $s(x \mid a)$ altında doğrudur.
 6. $\mathfrak{A} \models \varphi[s]$ ise, $s$ ve $s(x \mid a)$, $\operatorname{FV}(\varphi)$ üzerinde aynı değeri verdiğinden, @thm:fol-coincidence gereğince her $a$ için $\mathfrak{A} \models \varphi[s(x \mid a)]$ olur.
 7. $t^{\mathfrak{A}}[s] = t^{\mathfrak{A}}[s]$.
@@ -78,7 +78,7 @@ Boş dil de elemanların sayısından söz edebilir. $n \geq 1$ için
 $$
 \lambda_n = \exists x_1 \, \exists x_2 \cdots \exists x_n \bigwedge_{1 \leq i < j \leq n} \neg (x_i = x_j) ,
 $$
-olsun. Burada büyük tümel evetleme, sola doğru gruplanmış $\binom{n}{2}$ tane $\neg (x_i = x_j)$ formülünün tümel evetlemesidir ve $\lambda_1 = \exists x_1 \, \neg \bot$'dir.
+olsun. Burada büyük tümel evetleme, sola doğru gruplanmış $\binom{n}{2}$ tane $\neg (x_i = x_j)$ formülünün tümel evetlemesidir ve $\lambda_1 = \exists x_1 \, \neg \bot$'dur.
 
 ::: proposition prop:fol-at-least-n (Cümlelerle saymak)
 Her $\mathfrak{A}$ yapısı ve her $n \geq 1$ için:

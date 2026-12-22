@@ -19,7 +19,7 @@ Her $\varphi$ formülü için $\vdash \varphi \vee \neg \varphi$.
 :::
 
 ::: proof
-$[\neg (\varphi \vee \neg \varphi)]^1$ varsayımını yapın. $[\varphi]^2$'den ${\vee}\mathrm{I}$ ile $\varphi \vee \neg \varphi$'yi, 1 numaralı varsayımla birlikte ${\to}\mathrm{E}$ ile $\bot$'yi elde edin. Böylece ${\to}\mathrm{I}^2$ ile $\neg \varphi$, ${\vee}\mathrm{I}$ ile $\varphi \vee \neg \varphi$ bulunur. 1 numaralı varsayımla yeniden $\bot$ elde ederiz ve $\mathrm{RAA}^1$ bize $\varphi \vee \neg \varphi$'yi verir. @fig:pnd-raa içindeki sol ağaç, $\varphi = p$ için bu türetimdir.
+$[\neg (\varphi \vee \neg \varphi)]^1$ varsayımını yapın. $[\varphi]^2$'den ${\vee}\mathrm{I}$ ile $\varphi \vee \neg \varphi$'yi, 1 numaralı varsayımla birlikte ${\to}\mathrm{E}$ ile $\bot$'u elde edin. Böylece ${\to}\mathrm{I}^2$ ile $\neg \varphi$, ${\vee}\mathrm{I}$ ile $\varphi \vee \neg \varphi$ bulunur. 1 numaralı varsayımla yeniden $\bot$ elde ederiz ve $\mathrm{RAA}^1$ bize $\varphi \vee \neg \varphi$'yi verir. @fig:pnd-raa içindeki sol ağaç, $\varphi = p$ için bu türetimdir.
 :::
 
 ::: lean prop:pnd-excluded-middle
@@ -45,14 +45,14 @@ Her $\varphi$ ve $\psi$ formülü için $\vdash ((\varphi \to \psi) \to \varphi)
 :::
 
 ::: proof
-$[(\varphi \to \psi) \to \varphi]^1$ ve $[\neg \varphi]^2$ varsayımlarını yapın. $[\varphi]^3$ ve $[\neg \varphi]^2$'den $\bot$'yi, sonra ${\bot}\mathrm{E}$ ile $\psi$'yi, sonra ${\to}\mathrm{I}^3$ ile $\varphi \to \psi$'yi elde edin. 1 numaralı varsayımla ${\to}\mathrm{E}$ bize $\varphi$'yi, 2 numaralı varsayımla $\bot$'yi verir. Sonra $\mathrm{RAA}^2$ ile $\varphi$ bulunur ve ${\to}\mathrm{I}^1$ formülü verir:
+$[(\varphi \to \psi) \to \varphi]^1$ ve $[\neg \varphi]^2$ varsayımlarını yapın. $[\varphi]^3$ ve $[\neg \varphi]^2$'den $\bot$'u, sonra ${\bot}\mathrm{E}$ ile $\psi$'yi, sonra ${\to}\mathrm{I}^3$ ile $\varphi \to \psi$'yi elde edin. 1 numaralı varsayımla ${\to}\mathrm{E}$ bize $\varphi$'yi, 2 numaralı varsayımla $\bot$'u verir. Sonra $\mathrm{RAA}^2$ ile $\varphi$ bulunur ve ${\to}\mathrm{I}^1$ formülü verir:
 $$ \dfrac{\dfrac{\dfrac{[\neg \varphi]^2 \quad \dfrac{[(\varphi \to \psi) \to \varphi]^1 \quad \dfrac{\dfrac{\dfrac{[\neg \varphi]^2 \quad [\varphi]^3}{\bot}\ {\to}\mathrm{E}}{\psi}\ {\bot}\mathrm{E}}{\varphi \to \psi}\ {\to}\mathrm{I}^3}{\varphi}\ {\to}\mathrm{E}}{\bot}\ {\to}\mathrm{E}}{\varphi}\ \mathrm{RAA}^2}{((\varphi \to \psi) \to \varphi) \to \varphi}\ {\to}\mathrm{I}^1 $$
 :::
 
 ::: lean prop:pnd-peirce
 :::
 
-Peirce yasasında yalnızca $\to$ bağlacı vardır, buna rağmen türetim $\bot$'ye ve RAA'ya ihtiyaç duyar. Bölüm 4, bu formülün her türetiminin RAA kullandığını gösterir.
+Peirce yasasında yalnızca $\to$ bağlacı vardır, buna rağmen türetim $\bot$'a ve RAA'ya ihtiyaç duyar. Bölüm 4, bu formülün her türetiminin RAA kullandığını gösterir.
 
 ## Sezgici mantık
 
@@ -65,7 +65,7 @@ RAA kuralını kullanmayan bir türetim sezgicidir. Açık varsayımlarının fo
 
 Her sezgici türetim bir türetimdir, bu yüzden $\Gamma \vdash_{\mathrm{i}} \varphi$ ise $\Gamma \vdash \varphi$ olur. @sec:pnd-and-implies ve @sec:pnd-or-negation kısımlarındaki türetimler sezgicidir. @fig:pnd-raa içindeki sağ ağaç da sezgicidir: $\vdash_{\mathrm{i}} \neg \neg (p \vee \neg p)$. Karşıtı geçerli değildir: $\nvdash_{\mathrm{i}} p \vee \neg p$ ve $\nvdash_{\mathrm{i}} \neg \neg p \to p$. Bunlar bütün sezgici türetimler hakkında olgulardır ve Bölüm 4 bunları iki yerine üç doğruluk değerli bir tabloyla ispatlar.
 
-Neden biri RAA'dan vazgeçsin? Bir türetimi bir yapı olarak okuyun. Açık varsayımı olmayan, $\varphi \vee \psi$'nin sezgici bir türetimi, $\varphi$'nin ya da $\psi$'nin bir türetimine dönüştürülebilir ve hangisinin olduğunu gösterir. Bölüm 6'daki mantıkta $\exists x\, P(x)$'in bir türetimi de aynı biçimde $P(x)$'i sağlayan bir $x$ verir. RAA bunu bozar. @fig:pnd-raa içindeki $p \vee \neg p$ türetimi hangi tarafın geçerli olduğunu söylemez, yalnızca $\neg (p \vee \neg p)$'nin $\bot$'ye götürdüğünü gösterir. Matematikte, bir nesnenin var olduğunu çelişkiyle ispatlayan bir ispat, onu bulmanın hiçbir yolunu vermeyebilir.
+Neden biri RAA'dan vazgeçsin? Bir türetimi bir inşa olarak okuyun. Açık varsayımı olmayan, $\varphi \vee \psi$'nin sezgici bir türetimi, $\varphi$'nin ya da $\psi$'nin bir türetimine dönüştürülebilir ve hangisinin olduğunu gösterir. Bölüm 6'daki mantıkta $\exists x\, P(x)$'in bir türetimi de aynı biçimde $P(x)$'i sağlayan bir $x$ verir. RAA bunu bozar. @fig:pnd-raa içindeki $p \vee \neg p$ türetimi hangi tarafın geçerli olduğunu söylemez, yalnızca $\neg (p \vee \neg p)$'nin $\bot$'a götürdüğünü gösterir. Matematikte, bir nesnenin var olduğunu çelişkiyle ispatlayan bir ispat, onu bulmanın hiçbir yolunu vermeyebilir.
 
 Bu fark Lean'de (F4) önemlidir. Lean'in kendi mantığı, `Classical.choice` aksiyomu olmadan, sezgicidir. `Classical.em : p ∨ ¬p` teoremi bu aksiyomu kullanır ve Lean ona bağlı her teoremi işaretler. @sec:pnd-lean bu bölümün kurallarını Lean terimleri olarak gösterir. Lean'in `Classical.not_not` teoremi $\neg \neg p$ ile $p$'nin denk olduğunu söyler, bu da @prop:pnd-double-negation önermesinin karşılığıdır. Ama ikisi farklı önermelerdir: Lean'in teoremleri Lean'in önermeleri hakkındadır, bu bölümdeki önermeler ise formüllerin türetimleri hakkındadır.
 

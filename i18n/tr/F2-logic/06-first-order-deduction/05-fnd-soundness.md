@@ -19,7 +19,7 @@ Bir $D$ türetimi için $\mathrm{Open}(D)$, onun açık varsayımlarının küme
 
 $\mathrm{Open}(D)$'nin her formülünü sağlayan bir $\mathfrak{A}$ yapısı ve bir $s$ ataması seçin. Bir $\varphi$ varsayımı $D$ içinde açık olduğundan sağlanır. Bölüm 3'ün kuralları için durumlar, “$v$ altındaki değer $1$'dir” yerine “$\mathfrak{A}$ ve $s$ sağlar” yazılarak @thm:psc-soundness ispatındaki durumlardır. Yeni durumlar şunlardır.
 
-${\forall}\mathrm{E}$ ve ${\exists}\mathrm{I}$. Bu kurallar, kural olarak okunan @cor:fol-instance sonucunun iki parçasıdır. ${\forall}\mathrm{E}$ için tümevarım hipotezi $\mathfrak{A} \models \forall x \, \varphi [s]$ verir ve birinci parça $\mathfrak{A} \models \varphi[t/x] [s]$ verir. ${\exists}\mathrm{I}$ durumu ikinci parçayı aynı biçimde kullanır.
+${\forall}\mathrm{E}$ ve ${\exists}\mathrm{I}$. Bu kurallar, kural olarak okunan @cor:fol-instance sonucundaki iki formüldür. ${\forall}\mathrm{E}$ için tümevarım hipotezi $\mathfrak{A} \models \forall x \, \varphi [s]$ verir ve birinci formül $\mathfrak{A} \models \varphi[t/x] [s]$ verir. ${\exists}\mathrm{I}$ durumu ikinci formülü aynı biçimde kullanır.
 
 ${\forall}\mathrm{I}$. $D$, $\varphi$'nin bir $D'$ türetiminden ${\forall}\mathrm{I}$ ile bitsin, böylece $\mathrm{Open}(D) = \mathrm{Open}(D')$ olur. $a \in A$ olsun. Özdeğişken koşulu gereğince $x$, hiçbir $\gamma \in \mathrm{Open}(D')$ içinde serbest değildir, bu yüzden $s$ ve $s(x \mid a)$, $\operatorname{FV}(\gamma)$ üzerinde aynıdır ve @thm:fol-coincidence $\mathfrak{A} \models \gamma [s(x \mid a)]$ verir. $D'$ için tümevarım hipotezi, $s(x \mid a)$ atamasıyla $\mathfrak{A} \models \varphi [s(x \mid a)]$ verir. Bu her $a$ için doğrudur, dolayısıyla $\mathfrak{A} \models \forall x \, \varphi [s]$. @fig:fnd-soundness-step içindeki resim bu adımı gösterir.
 
@@ -39,7 +39,7 @@ Böylece $\mathfrak{A} \models \varphi[u/x] [s]$ olur.
 @thm:fnd-soundness ispatında ${\forall}\mathrm{I}$ durumu. Solda: $\Gamma$ açık varsayımlarıyla $\varphi$'den $\forall x \, \varphi$'ye geçen adım ve altında özdeğişken koşulu. Sağda: $s$ ataması $\Gamma$'yı sağlar. $x$, $\Gamma$ içinde serbest olmadığından $s(x \mid a)$ da sağlar (çakışma). Tümevarım hipotezi her $a$ için $\varphi$'yi $s(x \mid a)$ altında verir ve $\forall$ için olan madde $\forall x \, \varphi$'yi $s$ altında verir.
 :::
 
-Özdeğişkenli iki durum koşul olmadan bozulur. Olması gereken de budur, çünkü @fig:fnd-faulty-forall içindeki resim ve @ex:fnd-exists-faulty örneği yanlış sonuçlar verir. ${\forall}\mathrm{I}$ durumunda, $x$'in serbest olduğu açık bir $\gamma$ varsayımı $s$ altında doğru, $s(x \mid a)$ altında yanlış olabilir. O zaman tümevarım hipotezi $s(x \mid a)$ hakkında hiçbir şey söylemez. ${\exists}\mathrm{E}$ durumunda $\psi$ sonucu, tek bir $a$ tanığı için $s(x \mid a)$ altında doğrudur. $x$, $\psi$ içinde serbestse bu, $s$ hakkında hiçbir şey söylemez.
+Özdeğişkenli iki durum koşul olmadan bozulur. Olması gereken de budur, çünkü @fig:fnd-faulty-forall içindeki resim ve @ex:fnd-exists-faulty örneği yanlış sonuçlar verir. ${\forall}\mathrm{I}$ durumunda, $x$'in serbest olduğu açık bir $\gamma$ varsayımı $s$ altında doğru, $s(x \mid a)$ altında yanlış olabilir. O zaman tümevarım hipotezi $s(x \mid a)$ hakkında hiçbir şey söylemez. ${\exists}\mathrm{E}$ durumunda $\psi$ sonucu, bir $a$ tanığı için $s(x \mid a)$ altında doğrudur. $x$, $\psi$ içinde serbestse bu, $s$ hakkında hiçbir şey söylemez.
 
 ## Bir türetimin olmadığının ispatları
 

@@ -78,7 +78,7 @@ $V = \{p_0, p_1, \dots\}$ olsun. $\mathcal{L}_V$ cebirinin atomu olmadığını 
 :::
 
 ::: exercise exr:bool-huntington {level=4 source=huntington1904}
-E. V. Huntington'ın mantık cebiri için ilk postulat kümesi @def:bool-algebra tanımına yakındır ve birleşme özelliğini içermez. Bu alıştırma, birleşme özelliğini @def:bool-algebra tanımındaki dört çift aksiyomdan ve @prop:bool-laws önermesindeki, ispatlarında birleşme özelliği kullanılmamış 1. ile 4. arasındaki yasalardan ispatlar.
+E. V. Huntington'ın mantık cebiri için ilk postulat kümesi @def:bool-algebra tanımına yakındır ve birleşme özelliğini içermez. Bu alıştırma, birleşme özelliğini @def:bool-algebra tanımındaki dört çift aksiyomdan ve @prop:bool-laws önermesindeki 1-4 numaralı yasalardan ispatlar; bu yasaların ispatlarında birleşme özelliği kullanılmamıştı.
 
 1. İspatlayın: $a \wedge x = a \wedge y$ ve $a' \wedge x = a' \wedge y$ ise $x = y$.
 2. $x = a \vee (b \vee c)$ ve $y = (a \vee b) \vee c$ olsun. $a \wedge x = a = a \wedge y$ olduğunu gösterin.
@@ -114,7 +114,7 @@ M. Davis ve H. Putnam'ın yöntemi, ayırma yapmadan bir değişkeni ortadan kal
 
 1. $S$ kümesinin ancak ve ancak $R$ ile bütün rezolventler birlikte sağlanabilirse sağlanabilir olduğunu ispatlayın.
 2. Kuralı, önce $p$'yi kaldırarak @fig:bool-opening içindeki altı tümceye uygulayın.
-3. Kuralın tümce sayısının karesini alabileceğini gösterin. M. Davis, G. Logemann ve D. Loveland onu ayırma ile değiştirdi [@davis1962]. Ayırmanın neden daha az bellek gerektirdiğini açıklayın.
+3. Kuralın tümce sayısının karesini alabileceğini gösterin. M. Davis, G. Logemann ve D. Loveland onun yerine ayırmayı koydu [@davis1962]. Ayırmanın neden daha az bellek gerektirdiğini açıklayın.
 :::
 
 ::: exercise exr:bool-compute-dpll {level=2 compute=true}

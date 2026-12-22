@@ -12,7 +12,7 @@ reviewed_by: ""
 $\varphi$ ve $\psi$ formül, $x$ bir değişken ve $t$ bir terim olsun.
 
 1. ${\exists}\mathrm{I}$ kuralı, $\varphi$ içinde $x$ için yerine konabilir her $t$ terimi için $\varphi[t/x]$ formülünden $\exists x \, \varphi$ formülünü çıkarır.
-2. ${\exists}\mathrm{E}$ kuralının iki öncülü, $\exists x \, \varphi$ ve $\psi$, ile sonucu $\psi$'dir. İkinci öncülün türetiminde $n$ etiketli açık $\varphi$ varsayımlarını kapatır. Özdeğişkeni $x$'tir ve özdeğişken koşulu, $x$'in $\psi$'de ve $\psi$'nin türetiminin öbür hiçbir açık varsayımında serbest olmadığını söyler.
+2. ${\exists}\mathrm{E}$ kuralının iki öncülü $\exists x \, \varphi$ ve $\psi$, sonucu ise $\psi$'dir. İkinci öncülün türetiminde $n$ etiketli açık $\varphi$ varsayımlarını kapatır. Özdeğişkeni $x$'tir ve özdeğişken koşulu, $x$'in $\psi$'de ve $\psi$'nin türetiminin öbür hiçbir açık varsayımında serbest olmadığını söyler.
 
 $$ \dfrac{\varphi[t/x]}{\exists x \, \varphi}\ {\exists}\mathrm{I} \qquad \dfrac{\exists x \, \varphi \quad \begin{matrix} [\varphi]^{n} \\ \vdots \\ \psi \end{matrix}}{\psi}\ {\exists}\mathrm{E}^{n} $$
 :::
@@ -34,7 +34,7 @@ $$ \dfrac{\exists x \, (P(x) \wedge Q(x)) \qquad \dfrac{\dfrac{\dfrac{[P(x) \wed
 ${\exists}\mathrm{I}$ kuralının iki adımı da $x$ tanığını kullanır. ${\exists}\mathrm{E}$ kuralının koşulu sağlanır: $x$ sonuçta bağlıdır ve $P(x) \wedge Q(x)$ yapraklarının ikisi de kuralın kapattığı varsayımlardır.
 :::
 
-Tersi doğru değildir. $\exists x \, P(x)$ ve $\exists x \, Q(x)$ önermelerinden her biri için bir tanık alabiliriz, ama iki tanığın adları farklı olmalıdır. İkisi için de $x$ üzerinde ${\exists}\mathrm{E}$ kullanırsak, iç adımın türetiminde dış adımın açık $P(x)$ varsayımı bulunur ve iç adımın koşulu sağlanmaz. Evreni $\{0, 1\}$, $P = \{0\}$ ve $Q = \{1\}$ olan yapı, hiçbir türetimin var olamayacağını gösterir: bu yapı $\exists x \, P(x) \wedge \exists x \, Q(x)$ cümlesini sağlar, $\exists x \, (P(x) \wedge Q(x))$ cümlesini sağlamaz.
+Karşıtı doğru değildir. $\exists x \, P(x)$ ve $\exists x \, Q(x)$ önermelerinden her biri için bir tanık alabiliriz, ama iki tanığın adları farklı olmalıdır. İkisi için de $x$ üzerinde ${\exists}\mathrm{E}$ kullanırsak, iç adımın türetiminde dış adımın açık $P(x)$ varsayımı bulunur ve iç adımın koşulu sağlanmaz. Evreni $\{0, 1\}$, $P = \{0\}$ ve $Q = \{1\}$ olan yapı, hiçbir türetimin var olamayacağını gösterir: bu yapı $\exists x \, P(x) \wedge \exists x \, Q(x)$ cümlesini sağlar, $\exists x \, (P(x) \wedge Q(x))$ cümlesini sağlamaz.
 
 ::: example ex:fnd-exists-faulty (Tanık dışarı kaçamaz)
 $$ \dfrac{\exists x \, P(x) \qquad [P(x)]^1}{P(x)}\ {\exists}\mathrm{E}^1 $$

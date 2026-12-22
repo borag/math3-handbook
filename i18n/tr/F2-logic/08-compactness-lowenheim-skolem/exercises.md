@@ -70,7 +70,7 @@ $\mathcal{L} = \{ < \}$ olsun. Modelleri tam olarak her elemanın altında sonlu
 :::
 
 ::: exercise exr:lsk-connected {level=3}
-$\mathcal{L} = \{ E \}$ olsun ve $E$ ikili bir bağıntı sembolü olsun. Çizge, $E$'nin simetrik ve yansımasız olduğunu söyleyen cümlelerin bir modelidir; her iki köşesi $E$ boyunca sonlu bir yolla birleştirilebiliyorsa çizgeye bağlantılı denir. $\mathcal{L}$ dilinde, modelleri bağlantılı çizgeler olan hiçbir cümle kümesinin bulunmadığını gösterin. $c$ ve $d$ sabitlerini ekleyin ve her $n$ için, $c$'den $d$'ye uzunluğu $n$ olan bir yol bulunmadığını söyleyen $\delta_n$ cümlesini ekleyin. Sonlu alt kümeler için çok köşeli bir yol kullanın.
+$\mathcal{L} = \{ E \}$ olsun ve $E$ ikili bir bağıntı sembolü olsun. Çizge, $E$'nin simetrik ve yansımasız olduğunu söyleyen cümlelerin bir modelidir; herhangi iki köşesi $E$ boyunca sonlu bir yolla birleştirilebiliyorsa çizgeye bağlantılı denir. $\mathcal{L}$ dilinde, modelleri bağlantılı çizgeler olan hiçbir cümle kümesinin bulunmadığını gösterin. $c$ ve $d$ sabitlerini ekleyin ve her $n$ için, $c$'den $d$'ye uzunluğu $n$ olan bir yol bulunmadığını söyleyen $\delta_n$ cümlesini ekleyin. Sonlu alt kümeler için çok köşeli bir yol kullanın.
 :::
 
 ::: exercise exr:lsk-los {level=4 source=los1955}

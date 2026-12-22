@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:psc-completeness
 1. Evet. Doğruluk lemması gereğince $\overline{v}(r) = 1$, dolayısıyla $\overline{v}((p \to q) \vee r) = 1$ olur ve doğruluk lemması yeniden uygulanınca formül $\Gamma^*$ kümesine girer.
-2. 6\. madde. İspatında ${\to}\mathrm{I}$, ${\to}\mathrm{E}$ ve ${\bot}\mathrm{E}$ kullanıldı. 3. maddede ise @prop:pnd-move-assumption kullanıldı.
+2. 6\. madde. İspatında ${\to}\mathrm{I}$, ${\to}\mathrm{E}$ ve ${\bot}\mathrm{E}$ kuralları ile 3. madde kullanıldı; 3. maddenin ispatında da @prop:pnd-move-assumption kullanılmıştı.
 3. $p \to (q \to p)$ bir totolojidir, bu yüzden türetilebilir. $(p \to q) \to p$ formülünün $p = 0$ için değeri $0$'dır, bu yüzden türetilemez.
 :::
 
@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:psc-not-derivable
-Her durumda karşı model öncülleri sağlar ve sonuca $0$ değerini verir, bu yüzden sağlamlık bir türetimi dışarıda bırakır.
+Her durumda karşı model varsayımları sağlar ve sonuca $0$ değerini verir, bu yüzden sağlamlık bir türetimi dışarıda bırakır.
 
 1. $p = 0$, $q = 1$: $p \to q = 1$, $\neg p = 1$, $\neg q = 0$.
 2. $p = 0$, $q = 1$: $p \to q = 1$ ve $q \to p = 0$.
@@ -56,9 +56,9 @@ Her durumda karşı model öncülleri sağlar ve sonuca $0$ değerini verir, bu 
 :::
 
 ::: solution exr:psc-consistent-sets
-1. Tutarsız. $p \vee q$ üzerinde ${\vee}\mathrm{E}$: $[p]^1$ durumunda $\neg p$ ile ${\to}\mathrm{E}$ $\bot$ verir; $[q]^2$ durumunda $\neg q$ ile ${\to}\mathrm{E}$ $\bot$ verir.
-2. Tutarsız. $p \vee q$ üzerinde ${\vee}\mathrm{E}$: $[p]^1$ öncülünden $p \to q$ ile ${\to}\mathrm{E}$ $q$ verir, $\neg q$ ile de $\bot$ verir; $[q]^2$ öncülünden $\neg q$ ile ${\to}\mathrm{E}$ $\bot$ verir.
-3. Tutarlı: çift $n$ için $p_n = 1$ ve tek $n$ için $p_n = 0$.
+1. Tutarsız. $p \vee q$ üzerinde ${\vee}\mathrm{E}$: $[p]^1$ durumunda $\neg p$ ile ${\to}\mathrm{E}$, $\bot$ verir; $[q]^2$ durumunda $\neg q$ ile ${\to}\mathrm{E}$, $\bot$ verir.
+2. Tutarsız. $p \vee q$ üzerinde ${\vee}\mathrm{E}$: $[p]^1$ varsayımından $p \to q$ ile ${\to}\mathrm{E}$, $q$ verir, $\neg q$ ile de $\bot$ verir; $[q]^2$ varsayımından $\neg q$ ile ${\to}\mathrm{E}$, $\bot$ verir.
+3. Tutarlı: $n$ çift sayıysa $p_n = 1$, tek sayıysa $p_n = 0$.
 4. Tutarlı: $p_0 = 1$ ve $n \geq 1$ için $p_n = 0$. O zaman $p_0 \to \neg p_1$ sağlanır ve öbür koşullu önermelerin öncülü yanlıştır.
 :::
 
@@ -71,8 +71,8 @@ Her durumda karşı model öncülleri sağlar ve sonuca $0$ değerini verir, bu 
 
 ::: solution exr:psc-completeness-converse
 1. $\Gamma$ tutarlı olsun ve hiçbir atama onu sağlamasın. O zaman $\Gamma \models \bot$ olur, çünkü $\Gamma$'yı sağlayan atamalara ilişkin koşul hiçbir atama için geçerli değildir. Hipotez gereğince $\Gamma \vdash \bot$ olur ve bu yanlıştır.
-2. $\Gamma \vdash \bot$ ise herhangi bir $\varphi$ alın: ${\bot}\mathrm{E}$ hem $\varphi$ hem $\neg \varphi$ verir. Tersine, $\neg \varphi = \varphi \to \bot$ ve $\varphi$ üzerinde ${\to}\mathrm{E}$ $\bot$ verir.
-3. $\Gamma$ tutarsızsa ${\bot}\mathrm{E}$ $\varphi \wedge \neg \varphi$ verir. $\Gamma \vdash \varphi \wedge \neg \varphi$ ise ${\wedge}\mathrm{E}$ ve 2. madde $\Gamma \vdash \bot$ verir.
+2. $\Gamma \vdash \bot$ ise herhangi bir $\varphi$ alın: ${\bot}\mathrm{E}$ hem $\varphi$ hem $\neg \varphi$ verir. Tersine, $\neg \varphi = \varphi \to \bot$ ve $\varphi$ üzerinde ${\to}\mathrm{E}$, $\bot$ verir.
+3. $\Gamma$ tutarsızsa ${\bot}\mathrm{E}$, $\varphi \wedge \neg \varphi$ verir. $\Gamma \vdash \varphi \wedge \neg \varphi$ ise ${\wedge}\mathrm{E}$ ve 2. madde $\Gamma \vdash \bot$ verir.
 :::
 
 ::: solution exr:psc-iff-case
@@ -118,13 +118,13 @@ $u \in V$ ve $c \in \{1, 2, 3\}$ için $p_{u, c}$ değişkenlerini alın. $\Gamm
 :::
 
 ::: solution exr:psc-interpolation
-1. $v$, $\varphi$ formülünü sağlasın. $v(p) = 1$ ise $\varphi[\top/p]$ formülünün değeri, $\top$ değeri $1$ olduğundan, $\varphi$ formülünün $v$ altındaki değeri olan $1$'dir. $v(p) = 0$ ise aynısı $\varphi[\bot/p]$ için geçerlidir. Böylece $\models \varphi \to \varphi'$. Şimdi $v$, $\varphi[\top/p]$ formülünü sağlasın ve $v'$, $v'(p) = 1$ olması dışında $v$ ile aynı olsun. $p$ değişkeni $\varphi[\top/p]$ içinde bulunmadığından $v'$, $\varphi$ formülünü sağlar. Dolayısıyla $v'$, $\psi$ formülünü sağlar ve $p$ değişkeni $\psi$ içinde bulunmadığından $v$ de sağlar. $\varphi[\bot/p]$ durumu, $v'(p) = 0$ ile aynıdır.
+1. $v$, $\varphi$ formülünü sağlasın. $v(p) = 1$ ise $\varphi[\top/p]$ formülünün değeri, $\top$ değeri $1$ olduğundan, $\varphi$ formülünün $v$ altındaki değeri olan $1$'dir. $v(p) = 0$ ise aynısı $\varphi[\bot/p]$ için geçerlidir. Böylece $\models \varphi \to \varphi'$. Şimdi $v$, $\varphi[\top/p]$ formülünü sağlasın ve $v'$, $v'(p) = 1$ olması dışında $v$ ile aynı olsun. $p$ değişkeni $\varphi[\top/p]$ içinde bulunmadığından $v'$, $\varphi$ formülünü sağlar. Dolayısıyla $v'$, $\psi$ formülünü sağlar ve $p$ değişkeni $\psi$ içinde bulunmadığından $v$ de sağlar. $\varphi[\bot/p]$ durumu, $v'(p) = 0$ alınarak aynı biçimde ispatlanır.
 2. Her adım $\psi$ içinde olmayan bir değişkeni kaldırır ve hiçbir değişken eklemez. $\models \varphi \to \varphi'$ ve $\models \varphi' \to \psi$ korunur. Son adımdan sonra değişkenleri $q_1, \dots, q_m$ arasında olan bir $\chi$ elde ederiz ve $\models$ bağıntısının geçişkenliğiyle $\models \varphi \to \chi$ ve $\models \chi \to \psi$ olur.
 3. O zaman $\chi$ formülünün değişkeni yoktur, bu yüzden her atama altında aynı değeri alır. Değer $0$ ise $\varphi$ sağlanamazdır ve $\chi$ formülü $\bot$ ile denktir. Değer $1$ ise $\psi$ bir totolojidir ve $\chi$ formülü $\top$ ile denktir.
 :::
 
 ::: solution exr:psc-rows
-1. $\Delta_v = \{p_1^v, \dots, p_n^v\}$ yazın. Bölüm 3, $\neg \psi$ ifadesini $\psi \to \bot$ olarak, $\leftrightarrow$ bağlacını da $\to$ ve $\wedge$ ile okur, bu yüzden aşağıdaki durumlar bütün formülleri kapsar. Bir değişken için $p_i^v \in \Delta_v$. $\bot$ için $\bot^v = \neg \bot$ olur ve $[\bot]^1$ öncülünden ${\to}\mathrm{I}$ ile türetilir. $\psi \wedge \chi$ için: ikisi de doğruysa ${\wedge}\mathrm{I}$; $\psi$ yanlışsa $[\psi \wedge \chi]^1$ varsayın, ${\wedge}\mathrm{E}$ ve $\neg \psi$ ile ${\to}\mathrm{E}$ uygulayın, sonra ${\to}\mathrm{I}^1$. $\psi \vee \chi$ için: biri doğruysa ${\vee}\mathrm{I}$; ikisi de yanlışsa $[\psi \vee \chi]^1$ üzerinde ${\vee}\mathrm{E}$ iki durumda da $\bot$ verir ve ${\to}\mathrm{I}^1$ uygulanır. $\psi \to \chi$ için: $\chi$ doğruysa kapatılmış yaprağı olmayan ${\to}\mathrm{I}$ kullanın. $\psi$ yanlışsa $[\psi]^1$ ve $\neg \psi$ öncüllerinden $\bot$, ${\bot}\mathrm{E}$ ile de $\chi$ türetin, sonra ${\to}\mathrm{I}^1$ uygulayın. $\psi$ doğru ve $\chi$ yanlışsa $[\psi \to \chi]^1$ varsayın, $\chi$ ve sonra $\bot$ türetin ve ${\to}\mathrm{I}^1$ uygulayın.
+1. $\Delta_v = \{p_1^v, \dots, p_n^v\}$ yazın. Bölüm 3, $\neg \psi$ ifadesini $\psi \to \bot$ olarak, $\leftrightarrow$ bağlacını da $\to$ ve $\wedge$ ile okur, bu yüzden aşağıdaki durumlar bütün formülleri kapsar. Bir değişken için $p_i^v \in \Delta_v$. $\bot$ için $\bot^v = \neg \bot$ olur ve $[\bot]^1$ varsayımından ${\to}\mathrm{I}$ ile türetilir. $\psi \wedge \chi$ için: ikisi de doğruysa ${\wedge}\mathrm{I}$; $\psi$ yanlışsa $[\psi \wedge \chi]^1$ varsayın, ${\wedge}\mathrm{E}$ ve $\neg \psi$ ile ${\to}\mathrm{E}$ uygulayın, sonra ${\to}\mathrm{I}^1$. $\psi \vee \chi$ için: biri doğruysa ${\vee}\mathrm{I}$; ikisi de yanlışsa $[\psi \vee \chi]^1$ üzerinde ${\vee}\mathrm{E}$ iki durumda da $\bot$ verir ve ${\to}\mathrm{I}^1$ uygulanır. $\psi \to \chi$ için: $\chi$ doğruysa kapatılmış yaprağı olmayan ${\to}\mathrm{I}$ kullanın. $\psi$ yanlışsa $[\psi]^1$ ve $\neg \psi$ öncüllerinden $\bot$, ${\bot}\mathrm{E}$ ile de $\chi$ türetin, sonra ${\to}\mathrm{I}^1$ uygulayın. $\psi$ doğru ve $\chi$ yanlışsa $[\psi \to \chi]^1$ varsayın, $\chi$ ve sonra $\bot$ türetin ve ${\to}\mathrm{I}^1$ uygulayın.
 2. Bir totoloji için her $v$ atamasında $\varphi^v = \varphi$ olur. $v$ ve $v'$ yalnızca $p_n$ değişkeninde farklı olsun. 1. madde $\Delta \cup \{p_n\} \vdash \varphi$ ve $\Delta \cup \{\neg p_n\} \vdash \varphi$ sonuçlarını verir; burada $\Delta = \{p_1^v, \dots, p_{n - 1}^v\}$. $p_n \vee \neg p_n$ üzerinde ${\vee}\mathrm{E}$ ve kesme ile $\Delta \vdash \varphi$ çıkar. $p_{n - 1}, \dots, p_1$ için tekrarlayarak $\vdash \varphi$ elde edin.
 3. $p_1, \dots, p_n$ değişkenlerine yapılan $2^n$ atamanın her biri için bir tane.
 :::
@@ -137,16 +137,16 @@ $u \in V$ ve $c \in \{1, 2, 3\}$ için $p_{u, c}$ değişkenlerini alın. $\Gamm
 
 ::: solution exr:psc-de-bruijn-erdos
 1. $u \in V$ ve $c \leq k$ için $p_{u, c}$ değişkenlerini ve @exr:psc-three-colors alıştırmasındaki formülleri $k$ renkle alın. Hipotez gereğince sonlu bir alt küme sağlanabilirdir. Lindenbaum lemması yerine @thm:psc-lindenbaum-zorn kullanıldığında tamlık ispatı bu değişken kümesi için geçerlidir (@sec:psc-zorn). @thm:psc-compactness ispatı yalnızca tamlığı, sağlamlığı ve @prop:pnd-finite-assumptions sonucunu kullanır, bu yüzden o da geçerlidir. Böylece küme sağlanabilirdir ve sağlayan bir atama bir boyamadır.
-2. $G$ çizgesinin köşeleri $\mathbb{N}$ olsun ve her iki köşe arasında bir ayrıt bulunsun. $n$ köşeli sonlu bir alt çizgenin $n$ renkle boyaması vardır. $G$ çizgesinin $k$ renkle bir boyaması, $0, \dots, k$ köşelerinden ikisine aynı rengi verirdi ve bu iki köşe bir ayrıtla birleşiktir.
+2. $G$ çizgesinin köşeleri $\mathbb{N}$ olsun ve herhangi iki köşe arasında bir ayrıt bulunsun. $n$ köşeli sonlu bir alt çizgenin $n$ renkle boyaması vardır. $G$ çizgesinin $k$ renkle bir boyaması, $0, \dots, k$ köşelerinden ikisine aynı rengi verirdi ve bu iki köşe bir ayrıtla birleşiktir.
 3. Bu, bu çizge için 1. maddenin karşıt tersidir. $k = 2$ için kenar uzunluğu $1$ olan bir üçgenin üç köşesini alın. Herhangi ikisi bir ayrıtla birleşiktir, bu yüzden üç renk gerekir.
 :::
 
 ::: solution exr:psc-post
 1. $\varphi^\circ$ formülünün değişkeni yoktur, bu yüzden değeri her atama altında aynıdır. Bu değer $\overline{v}(\varphi)$ değeridir, çünkü $\top$ ve $\bot$, yerine geçtikleri değişkenlere $v$ tarafından verilen $1$ ve $0$ değerlerini alır. Dolayısıyla değer $0$'dır.
-2. $\neg \varphi^\circ$ bir totolojidir, bu yüzden @cor:psc-strong-completeness gereğince $\vdash \neg \varphi^\circ$ olur. Yeni sistemde $\varphi^\circ$ varsayımsız bir yapraktır ve ${\to}\mathrm{E}$ $\bot$ verir. Sonra ${\bot}\mathrm{E}$ her formülü türetir.
+2. $\neg \varphi^\circ$ bir totolojidir, bu yüzden @cor:psc-strong-completeness gereğince $\vdash \neg \varphi^\circ$ olur. Yeni sistemde $\varphi^\circ$ varsayımsız bir yapraktır ve ${\to}\mathrm{E}$, $\bot$ verir. Sonra ${\bot}\mathrm{E}$ her formülü türetir.
 :::
 
 ::: solution exr:psc-compute-branch
-1. $r$, $q$, $p$ sırasında arama, $12$ düğümden sonra aynı $p = 0$, $q = 1$, $r = 1$ atamasını bulur. $p$, $q$, $r$ sırasında $6$ düğüm gerekirdi. $p \vee q$ ve $\neg p$ formülleri son değişken olan $p$ değişkenini içerir, bu yüzden $3$. derinliğe kadar hiçbir düğümü kesmezler.
+1. $r$, $q$, $p$ sırasında arama, $12$ düğümden sonra aynı $p = 0$, $q = 1$, $r = 1$ atamasını bulur. $p$, $q$, $r$ sırasında $6$ düğüm yetmişti. $p \vee q$ ve $\neg p$ formülleri son değişken olan $p$ değişkenini içerir, bu yüzden $3$. derinliğe kadar hiçbir düğümü kesmezler.
 2. $p_1, \dots, p_n$ sırasında arama $31$, $511$, $8191$ ve $131071$ düğüm ziyaret eder, yani $2^{n + 1} - 1$. Her formül $p_n$ değişkenini içerir, bu yüzden $n$. derinliğin üstünde hiçbir düğüm kesilmez. Arama $1$'den önce $0$'ı dener ve bütün değerleri $1$ olan tek sağlayan atama son yapraktır. $p_n, \dots, p_1$ sırasında $9$, $17$, $25$ ve $33$ düğüm ziyaret eder, yani $2n + 1$. $p_n = 0$ düğümü $p_n$ formülüyle hemen kesilir. Ondan sonra her derinlikte $0$ değeri bir $p_n \to p_i$ formülüyle kesilir ve $1$ değeri sürer.
 :::

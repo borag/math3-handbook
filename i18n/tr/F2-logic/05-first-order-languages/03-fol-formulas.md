@@ -28,11 +28,11 @@ Demek ki formüller, @def:plf-formula tanımındaki önerme formülleri gibi kur
 Terimlerde olduğu gibi atomik formülleri alışılmış gösterimle yazarız: $= t_1 t_2$ için $t_1 = t_2$, $R t_1 \cdots t_n$ için $R(t_1, \dots, t_n)$, harf olmayan ikili bir bağıntı sembolü için $t_1 < t_2$. Bölüm 1'deki gibi en dıştaki parantezleri yazmayız. Alışılmış gösterimdeki bir atomik formülü, $\neg$ ya da bir niceleyiciden sonra parantez içine alırız ve $\neg (x = y)$ ile $\forall x \, (x < y)$ yazarız. Böylece okuyucu atomik formülün nerede bittiğini görür.
 
 ::: example ex:fol-formulas (Aritmetiğin formülleri)
-$\mathcal{L}_{\mathrm{ar}}$ içinde resmî $\forall x \, \exists y \, {<} x y$ dizgisi bir formüldür. Kurulum dizisi ${<} x y$, $\exists y \, {<} x y$, $\forall x \, \exists y \, {<} x y$ şeklindedir. Alışılmış gösterimle bu $\forall x \, \exists y \, (x < y)$ olur. Şu formül
+$\mathcal{L}_{\mathrm{ar}}$ içinde resmî $\forall x \, \exists y \, {<} x y$ dizgisi bir formüldür. Kuruluş dizisi ${<} x y$, $\exists y \, {<} x y$, $\forall x \, \exists y \, {<} x y$ şeklindedir. Alışılmış gösterimle bu $\forall x \, \exists y \, (x < y)$ olur. Şu formül
 $$
 \forall x \, \forall y \, (x \cdot y = 0 \to (x = 0 \vee y = 0))
 $$
-bir çarpımın yalnızca bir çarpan $0$ olduğunda $0$ olduğunu söyler. $x + y$, $\forall x$, $\exists 0 \, (0 = 0)$ ve $S(x < y)$ dizgileri formül değildir. Birincisi bir terimdir, ikincisinin gövdesi yoktur, üçüncüsü bir sabit sembolünü niceler, dördüncüsü ise bir fonksiyon sembolünü bir formüle uygular.
+bir çarpımın ancak çarpanlarından en az biri $0$ olduğunda $0$ olabileceğini söyler. $x + y$, $\forall x$, $\exists 0 \, (0 = 0)$ ve $S(x < y)$ dizgileri formül değildir. Birincisi bir terimdir, ikincisinin gövdesi yoktur, üçüncüsü bir sabit sembolünü niceler, dördüncüsü ise bir fonksiyon sembolünü bir formüle uygular.
 :::
 
 ## Formüllerin tek türlü okunabilirliği
@@ -101,7 +101,7 @@ $\forall x \, R(x, y) \to \exists y \, R(x, y)$ formülü ve değişkenlerinin b
 $\varphi$ formülü için $\varphi(x_1, \dots, x_n)$ yazarak, birbirinden farklı $x_1, \dots, x_n$ değişkenleriyle $\operatorname{FV}(\varphi) \subseteq \{x_1, \dots, x_n\}$ olduğunu gösteririz. Bu gösterim, her $x_i$'nin $\varphi$ içinde serbest bulunduğunu iddia etmez. examples/F2/fol paketinde `FreeVars` fonksiyonu $\operatorname{FV}(\varphi)$'yi @lem:fol-free-variables özyinelemesiyle hesaplar ve @ex:fol-free-bound örneğindeki formül için, ilk serbest bulunuşların sırasıyla, $y, x$ listesini döndürür.
 
 ::: check chk:fol-formulas
-1. $\forall x \, (R(x, c) \to \exists y \, \neg R(f(y), x))$ formülünü resmî biçimde yazın ve alt formüllerini sıralayın.
+1. $\forall x \, (R(x, c) \to \exists y \, \neg R(f(y), x))$ formülünü resmî biçimde yazın ve alt formüllerini listeleyin.
 2. $\exists x \, (x < y) \wedge \forall y \, (y < x)$ formülünün $\operatorname{FV}$ kümesini bulun ve $x$ ile $y$'nin her bulunuşunu serbest ya da bağlı olarak işaretleyin.
 3. Şunlardan hangileri cümledir: $\forall x \, (x = x)$, $\forall x \, (x = y)$, $\exists y \, \forall x \, (x = y)$, $0 < S(0)$?
 :::

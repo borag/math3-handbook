@@ -110,7 +110,7 @@ burada $\bar{y}$, $y_1, \dots, y_m$ dizisini gösterir. Bütün $\varphi$ formü
 ::: lean def:pa-induction-schema
 :::
 
-Her formül için bir aksiyom olmak üzere, tek biçimli aksiyomlardan oluşan bir kümeye **aksiyom şeması** (axiom schema) denir. Tümevarım şeması sonsuzdur, ama bir program üyelerini listeleyebilir ve verilen bir cümlenin bunlardan biri olup olmadığına karar verebilir. @fig:pa-induction-schema ilk üyeleri sıralar. $y_j$ değişkenleri parametrelerdir. Bir $\mathfrak{M}$ modelinde $\mathrm{I}_\varphi$ aksiyomu, $\varphi$ ile $M$'den alınan parametrelerle tanımlanan her kümenin, $0$'ı içeriyorsa ve $S$ altında kapalıysa, $M$'nin tamamı olduğunu söyler.
+Her formül için bir aksiyom olmak üzere, tek biçimli aksiyomlardan oluşan bir kümeye **aksiyom şeması** (axiom schema) denir. Tümevarım şeması sonsuzdur, ama bir program üyelerini listeleyebilir ve verilen bir cümlenin bunlardan biri olup olmadığına karar verebilir. @fig:pa-induction-schema ilk üyeleri listeler. $y_j$ değişkenleri parametrelerdir. Bir $\mathfrak{M}$ modelinde $\mathrm{I}_\varphi$ aksiyomu, $\varphi$ ile $M$'den alınan parametrelerle tanımlanan her kümenin, $0$'ı içeriyorsa ve $S$ altında kapalıysa, $M$'nin tamamı olduğunu söyler.
 
 ::: figure fig:pa-induction-schema {fig=f2-pa-induction-schema width=0.95}
 Her $\varphi$ formülü için bir aksiyom olan bir aksiyom sütunu olarak tümevarım şeması. Her aksiyom, formülünün tanımladığı kümeyi kapsar. Sütun sonsuza kadar gider ama modelin alt kümeleri arasında nokta olarak çizilen yalnızca tanımlanabilir kümelere ulaşır.

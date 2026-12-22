@@ -83,7 +83,7 @@ func FindBeta(a []int64) (c, d *big.Int) {
 }
 ```
 
-Testler @alg:inc-beta algoritmasını, uzunluğu en çok $3$ ve terimleri en çok $20$ olan her dizide ve uzunluğu $4$ ile $6$ arasında olan $3000$ rastgele dizide çalıştırır ve her terimi $\beta$ ile kontrol eder.
+Testler @alg:inc-beta algoritmasını, uzunluğu en çok $3$ ve terimleri en çok $20$ olan her dizide ve uzunluğu $4$'ten $6$'ya kadar olan $3000$ rastgele dizide çalıştırır ve her terimi $\beta$ ile kontrol eder.
 
 ## Toplama ve çarpmayla özyineleme
 

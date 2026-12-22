@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1'de mantığı kullanarak sayılar, kümeler ve fonksiyonlar hakkında teoremler ispatladınız. Bu kitap mantığın kendisini inceleme konusu yapar. Bir formül bir sembol dizgisidir, bir ispat bir programın denetleyebileceği bir ağaçtır ve bir yapı, üzerinde fonksiyonlar ve bağıntılar bulunan bir kümedir. Bu üç nesneyle matematiğin bütünü hakkında sorular sorabiliriz. Bir aksiyom kümesinin her doğru sonucu bu aksiyomlardan ispatlanabilir mi? Bir aksiyom kümesi doğal sayıları betimleyip başka hiçbir şeyi betimlemeyebilir mi? Bir cümlenin teorem olup olmadığına karar veren bir program var mıdır? Kitap ilk soruyu Gödel'in tamlık teoremiyle cevaplar: birinci mertebeden bir teori ancak ve ancak bir modeli varsa tutarlıdır. Kompaktlık teoremi ve Löwenheim-Skolem teoremleri bundan çıkar ve ikinci soruyu “hayır” diye cevaplar. Son bölüm, üçüncü soruyu aritmetik için cevaplayan eksiklik teoremlerini ifade eder ve bu teoremlerin F5'teki ispatlarına giden yolu gösterir. @fig:f2-chapter-graph içindeki resim, kitabın dört kesimini ve kesimlerin birbirine nasıl bağlı olduğunu gösterir.
+F1'de mantığı kullanarak sayılar, kümeler ve fonksiyonlar hakkında teoremler ispatladınız. Bu kitap mantığın kendisini inceleme konusu yapar. Bir formül bir sembol dizgisidir, bir ispat bir programın denetleyebileceği bir ağaçtır ve bir yapı, üzerinde fonksiyonlar ve bağıntılar bulunan bir kümedir. Bu üç nesneyle matematiğin bütünü hakkında sorular sorabiliriz. Bir aksiyom kümesinin her doğru sonucu bu aksiyomlardan ispatlanabilir mi? Bir aksiyom kümesi yalnızca doğal sayıları, başka hiçbir şeyi değil, betimleyebilir mi? Bir cümlenin teorem olup olmadığına karar veren bir program var mıdır? Kitap ilk soruyu Gödel'in tamlık teoremiyle cevaplar: birinci mertebeden bir teori ancak ve ancak bir modeli varsa tutarlıdır. Kompaktlık teoremi ve Löwenheim-Skolem teoremleri bundan çıkar ve ikinci soruyu “hayır” diye cevaplar. Son bölüm, üçüncü soruyu aritmetik için cevaplayan eksiklik teoremlerini ifade eder ve bu teoremlerin F5'teki ispatlarına giden yolu gösterir. @fig:f2-chapter-graph içindeki resim, kitabın dört kesimini ve kesimlerin birbirine nasıl bağlı olduğunu gösterir.
 
 ::: figure fig:f2-chapter-graph {fig=f2-front-chapter-graph width=0.95}
 Bu kitabın on bir bölümü, kısa başlıklarla, dört kesimde. Her kesim Kesim I'i kullanır, bu yüzden Kesim I ötekilerin altında bir şerit olarak çizilmiştir. Bir kesimden başka bir kesime giden ok, ikinci kesimin bir bölümünün birinci kesimin bir bölümünü kullandığını söyler. Her kesim kendinden önceki bütün kesimleri kullanır.
@@ -32,7 +32,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, F1 İspatlar'ı bitirmiş üniversite ikinci sınıf öğrencileri içindir. Kendi başına öğrenen ve bir ispatın ne olduğunu ve nereye ulaşabileceğini bilmek isteyen yetişkinler için de yazılmıştır. F5 Hesaplanabilirlik, F7 Tip Teorisi, F8 Model Teorisi, F9 Forcing ve F10 Topos Teorisi bu kitaptan başlar.
 
-F1'in tamamı gerekir. Bu kitap onun beş bölümünü en çok kullanır: bağlaçlar ve niceleyiciler üzerine Bölüm 1 ve 2, tümevarım ve özyineleme üzerine Bölüm 7, sayılabilir kümeler üzerine Bölüm 10 ve Peano sistemi üzerine Bölüm 11. Birçok okuyucu D1 Ayrık Matematik, A1 Doğrusal Cebir ve F4 Biçimsel Matematik kitaplarını da okumuştur. Bu kitap onlara ihtiyaç duymaz, ama onlarla nerede buluştuğunu söyler. Önce @sec:f2-are-you-ready testini çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten F1 kısmını belirtir, bu yüzden yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
+F1'in tamamı gerekir. Bu kitap onun beş bölümünü ötekilerden daha çok kullanır: bağlaçlar ve niceleyiciler üzerine Bölüm 1 ve 2, tümevarım ve özyineleme üzerine Bölüm 7, sayılabilir kümeler üzerine Bölüm 10 ve Peano sistemi üzerine Bölüm 11. Birçok okuyucu D1 Ayrık Matematik, A1 Doğrusal Cebir ve F4 Biçimsel Matematik kitaplarını da okumuştur. Bu kitap onlara ihtiyaç duymaz, ama onlarla nerede buluştuğunu söyler. Önce @sec:f2-are-you-ready testini çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten F1 kısmını belirtir, bu yüzden yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -48,7 +48,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarında ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları araştırma makalelerinden ve klasik kitaplardan alınmıştır. Her alıştırmanın bölümün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Bölüm 12 Lean okumayı öğretir ve Kısım 3.9 ile 6.8 bu kitabın kurallarını Lean'in kurallarıyla karşılaştırır.
+Bu kitapta Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Bölüm 12 Lean okumayı öğretir ve Kısım 3.9 ve 6.8 bu kitabın kurallarını Lean'in kurallarıyla karşılaştırır.
 
 ## Nasıl okunmalı
 
@@ -66,14 +66,14 @@ Bir yapı $\mathfrak{A}$ ya da $\mathfrak{B}$ ile, evreni $A$ ya da $B$ ile gös
 
 ## Dört kesim
 
-Kesim I, Bölüm 1 ile 4 arası, önerme mantığını inceler. Formülleri ve doğruluk atamalarını tanımlar, tek türlü okunabilirlik teoremini ispatlar ve formüller üzerinde tümevarımı kullanır. Normal biçimleri, Boole cebirlerini ve DPLL algoritmasıyla birlikte sağlanabilirlik problemini verir. Doğal çıkarımı kurar ve onun türettiği formüllerin tam da anlamsal sonuçlar olduğunu ispatlar. Kesim II, Bölüm 5 ve 6, niceleyicileri ekler: birinci mertebeden diller, yapılar, Tarski'nin sağlama tanımı ve $\forall$, $\exists$ ve $=$ için kurallarıyla doğal çıkarım. Kesim III, Bölüm 7 ve 8, Gödel'in tamlık teoremini Henkin yöntemiyle ispatlar ve ondan kompaktlık teoremini, ultraçarpımları ve Löwenheim-Skolem teoremlerini çıkarır. Kesim IV, Bölüm 9 ile 11 arası, teorileri inceler: tanımlanabilir kümeler, tam ve kategorik teoriler, niceleyici eleme, standart olmayan modelleriyle Peano aritmetiği ve eksiklik teoremlerinin ifadeleri.
+Kesim I, Bölüm 1-4, önerme mantığını inceler. Formülleri ve doğruluk atamalarını tanımlar, tek türlü okunabilirlik teoremini ispatlar ve formüller üzerinde tümevarımı kullanır. Normal biçimleri, Boole cebirlerini ve DPLL algoritmasıyla birlikte sağlanabilirlik problemini verir. Doğal çıkarımı kurar ve onun türettiği formüllerin tam da anlamsal sonuçlar olduğunu ispatlar. Kesim II, Bölüm 5 ve 6, niceleyicileri ekler: birinci mertebeden diller, yapılar, Tarski'nin sağlama tanımı ve $\forall$, $\exists$ ve $=$ için kurallarıyla doğal çıkarım. Kesim III, Bölüm 7 ve 8, Gödel'in tamlık teoremini Henkin yöntemiyle ispatlar ve ondan kompaktlık teoremini, ultraçarpımları ve Löwenheim-Skolem teoremlerini çıkarır. Kesim IV, Bölüm 9-11, teorileri inceler: tanımlanabilir kümeler, tam ve kategorik teoriler, niceleyici eleme, standart olmayan modelleriyle Peano aritmetiği ve eksiklik teoremlerinin ifadeleri.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
-- Bir dönemlik çekirdek yol: Bölüm 1, 3, 5 ve 7, Kısım 4.1 ile 4.5 arası, 6.1 ile 6.6 arası, 8.1, 8.2 ve 8.4 ile 8.6 arası.
-- F5 Hesaplanabilirlik'e giden yol: Bölüm 1, 3, 5 ve 11, Kısım 6.1 ile 6.5 arası, 7.1, 7.7 ve 10.1 ile 10.3 arası.
-- F7 Tip Teorisi'ne giden yol: Bölüm 1 ve 3, Kısım 4.1 ve Kısım 6.1 ile 6.5 arası ve 6.8.
-- F8 Model Teorisi'ne giden model teorisi yolu: Bölüm 1, Kısım 2.3 ile 2.6 arası, Bölüm 5, 7, 8 ve 9 ve Kısım 10.4 ve 10.5.
+- Bir dönemlik çekirdek yol: Bölüm 1, 3, 5 ve 7, Kısım 4.1-4.5, 6.1-6.6, 8.1, 8.2 ve 8.4-8.6.
+- F5 Hesaplanabilirlik'e giden yol: Bölüm 1, 3, 5 ve 11, Kısım 6.1-6.5, 7.1, 7.7 ve 10.1-10.3.
+- F7 Tip Teorisi'ne giden yol: Bölüm 1 ve 3, Kısım 4.1, 6.1-6.5 ve 6.8.
+- F8 Model Teorisi'ne giden model teorisi yolu: Bölüm 1, Kısım 2.3-2.6, Bölüm 5, 7, 8 ve 9 ve Kısım 10.4 ve 10.5.
 - Hesaplama yolu: Bölüm 1, Kısım 2.1, 2.2, 2.7 ve 2.8, Kısım 3.8, 5.6 ve 6.7, Kısım 9.4 ve Kısım 11.1, Go programlarıyla birlikte.

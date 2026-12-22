@@ -109,8 +109,8 @@ examples/F2/nd paketini kullanın ya da @alg:pnd-check algoritmasını izleyen k
 
 ::: exercise exr:pnd-cut-size {level=3}
 1. $D$'nin $d$ düğümü olsun, $E$'nin $e$ düğümü olsun ve bunların $k$ tanesi açık $\varphi$ yaprağı olsun. @prop:pnd-cut önermesindeki türetimin kaç düğümü vardır?
-2. $\alpha_i = p_{i-1} \to (p_{i-1} \to p_i)$ olsun. $\alpha_i$ ve $p_{i-1}$ varsayımlarından $p_i$'nin, iki tane $p_{i-1}$ yaprağı olan bir $E_i$ türetimini verin. $E_1$'i $E_2$'ye, sonucu $E_3$'e ve böyle devam ederek kesin. Elde ettiğiniz, $\alpha_1, \dots, \alpha_n, p_0$ varsayımlarından $p_n$'nin türetiminin kaç düğümü vardır?
-3. Aynı varsayımlardan, düğüm sayısı $n$'de doğrusal olan bir $p_n$ türetimi bulun.
+2. $\alpha_i = p_{i-1} \to (p_{i-1} \to p_i)$ olsun. $\alpha_i$ ve $p_{i-1}$ varsayımlarından $p_i$'nin, iki tane $p_{i-1}$ yaprağı olan bir $E_i$ türetimini verin. $E_1$'i kesme ile $E_2$'nin içine, sonucu $E_3$'ün içine yerleştirin ve böyle devam edin. Elde ettiğiniz, $\alpha_1, \dots, \alpha_n, p_0$ varsayımlarından $p_n$'nin türetiminin kaç düğümü vardır?
+3. Aynı varsayımlardan, düğüm sayısı $n$'ye göre doğrusal olan bir $p_n$ türetimi bulun.
 :::
 
 ::: exercise exr:pnd-peirce-em {level=3}
@@ -138,7 +138,7 @@ G. Gentzen'in NJ hesabında bu bölümün RAA dışındaki kuralları vardır am
 :::
 
 ::: exercise exr:pnd-frege {level=4 source=frege1879}
-@exr:plf-frege, Frege'nin *Begriffsschrift* kitabındaki altı önermesel aksiyomu $a$, $b$, $c$, $d$ harfleriyle sıralar. $\neg$ sembolünü $\cdot \to \bot$ olarak okuyun.
+@exr:plf-frege, Frege'nin *Begriffsschrift* kitabındaki altı önermesel aksiyomu $a$, $b$, $c$, $d$ harfleriyle listeler. $\neg$ sembolünü $\cdot \to \bot$ olarak okuyun.
 
 1. Frege'nin ilk iki aksiyomu, harflerin adları farkıyla H1 ve H2'dir. Üçüncü aksiyomunun, $(d \to (b \to a)) \to (b \to (d \to a))$, Hilbert sisteminde H3 olmadan H1 ve H2'den türetilebildiğini gösterin. @thm:pnd-deduction teoremini kullanın.
 2. Dördüncü ve altıncı aksiyomlarının, $(b \to a) \to (\neg a \to \neg b)$ ve $a \to \neg \neg a$, H1 ve H2'den türetilebildiğini gösterin.
@@ -150,5 +150,5 @@ Glivenko teoremini ispatlayın: $\vdash \varphi$ ise $\vdash_{\mathrm{i}} \neg \
 
 1. $\neg \neg (\alpha \to \beta), \neg \neg \alpha \vdash_{\mathrm{i}} \neg \neg \beta$, $\neg \neg \alpha, \neg \neg \beta \vdash_{\mathrm{i}} \neg \neg (\alpha \wedge \beta)$ ve $\neg \neg \bot \vdash_{\mathrm{i}} \bot$ olduğunu gösterin.
 2. Türetimler üzerinde tümevarımla gösterin: $D$, $\Gamma$'dan $\psi$'yi türetiyorsa $\{\neg \neg \gamma : \gamma \in \Gamma\} \vdash_{\mathrm{i}} \neg \neg \psi$. ${\to}\mathrm{I}$ için önce $\neg \neg \alpha \to \neg \neg \beta \vdash_{\mathrm{i}} \neg \neg (\alpha \to \beta)$ olduğunu gösterin. RAA için @chk:pnd-classical sorusunun 1. maddesini kullanın.
-3. Teoremi sonuçlandırın. Teorem $p \vee \neg p$ için ne verir ve bu, @sec:pnd-classical kısmıyla nasıl karşılaştırılır?
+3. Teoremi bunlardan çıkarın. Teorem $p \vee \neg p$ için ne verir ve bu, @sec:pnd-classical kısmıyla nasıl karşılaştırılır?
 :::

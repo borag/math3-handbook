@@ -80,7 +80,7 @@ Paketin testleri, en çok 12 değişkenli rastgele formüllerde DPLL'yi examples
 
 Güvercin yuvası ilkesi, her yuvada en çok bir güvercin olacak şekilde $n + 1$ güvercinin $n$ yuvaya sığmadığını söyler (@cor:card-pigeonhole). “$i$ güvercini $j$ yuvasında oturuyor” için bir $x_{ij}$ değişkeniyle, CNF olarak bu, şu tümcelerin $P_n$ kümesidir:
 $$ x_{i1} \vee \dots \vee x_{in} \quad (1 \leq i \leq n + 1), \qquad \neg x_{ij} \vee \neg x_{kj} \quad (1 \leq j \leq n, \ 1 \leq i < k \leq n + 1). $$
-İlk tümceler her güvercini bir yuvaya koyar, ikinciler iki güvercini aynı yuvadan uzak tutar. $P_n$ sağlanamazdır ve $n(n + 1)$ değişkeni vardır. $P_n$ üzerinde yukarıdaki program $n \leq 8$ için $2 \cdot n! - 1$ çağrı yapar ve süresi de aynı biçimde büyür (@fig:bool-pigeonhole). $n = 8$ için 80 639 çağrı yapar.
+İlk tümceler her güvercini bir yuvaya koyar, ikinciler iki güvercinin aynı yuvada olmasını engeller. $P_n$ sağlanamazdır ve $n(n + 1)$ değişkeni vardır. $P_n$ üzerinde yukarıdaki program $n \leq 8$ için $2 \cdot n! - 1$ çağrı yapar ve süresi de aynı biçimde büyür (@fig:bool-pigeonhole). $n = 8$ için 80 639 çağrı yapar.
 
 ::: figure fig:bool-pigeonhole {fig=f2-bool-pigeonhole width=0.5}
 $n$ 1'den 8'e giderken güvercin yuvası formülleri $P_n$ üzerinde DPLL'nin çağrı sayısı, logaritmik ölçekte, examples/F2/sat ile ölçülmüştür. Sayılar $2 \cdot n! - 1$ değerleridir: 1, 3, 11, 47, 239, 1439, 10 079 ve 80 639. Süre, $n \leq 2$ için mikrosaniyelerden $n = 8$ için 7 saniyeye çıkar.

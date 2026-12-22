@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:lsk-ultraproducts
 1. $U$, $I$ üzerinde bir ultrafiltre olsun. O zaman $I = \{0\} \cup \{1\} \cup \{2\}$ kümesi $U$'dadır. Birleşim özelliği gereğince $\{i\}$ kümelerinden biri $U$'dadır ve $U$, $i$'nin esas ultrafiltresidir.
-2. Ya çift sütunların kümesi ya da tek sütunların kümesi $U$'dadır. Birinci durumda eleman $\bar{0}^{\mathfrak{M}}$'a, ikinci durumda $\bar{1}^{\mathfrak{M}}$'e eşittir. $\forall x \, (x < \bar{2} \to (x = \bar{0} \vee x = \bar{1}))$ cümlesi $\mathfrak{N}$'de doğrudur ve eleman her sütunda $\bar{2}$'nin altındadır. Bu yüzden @thm:lsk-los gereğince ikisinden biridir.
+2. Ya çift numaralı sütunların kümesi ya da tek numaralı sütunların kümesi $U$'dadır. Birinci durumda eleman $\bar{0}^{\mathfrak{M}}$'a, ikinci durumda $\bar{1}^{\mathfrak{M}}$'e eşittir. $\forall x \, (x < \bar{2} \to (x = \bar{0} \vee x = \bar{1}))$ cümlesi $\mathfrak{N}$'de doğrudur ve eleman her sütunda $\bar{2}$'nin altındadır. Bu yüzden @thm:lsk-los gereğince ikisinden biridir.
 3. $\Delta$'nın esas ultrafiltresiyle alınan ultraçarpım $\mathfrak{A}_\Delta$ ile izomorftur. Bu yapı $\Delta$'nın bir modelidir ama $T$'nin modeli olması gerekmez. Bu ultrafiltre, $\sigma \notin \Delta$ için $X_\sigma$'yı içermez.
 :::
 
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lsk-downward
-1. Her $a_i$ bir $A_{k_i}$ aşamasındadır. $k$, $k_i$ değerlerinin en büyüğü olsun. Aşamalar arttığı için bütün $a_i$ elemanları $A_k$'dadır.
+1. Her $a_i$ bir $A_{k_i}$ aşamasındadır. $k$, $k_i$ değerlerinin en büyüğü olsun. Aşamalar arttığı için bütün $a_i$ elemanları $A_k$'dedir.
 2. Sıralamayla birlikte $\mathbb{Q} \cup \{ \sqrt{2} \}$ kümesi. Elemanlarından oluşan sonlu bir $F$ kümesi ve bir $b$ gerçek sayısı için, kırılma noktaları $F$'de olan, @ex:lsk-q-in-r örneğindeki gibi bir dönüşüm $F$'yi sabit tutar ve $b$'yi bir rasyonel sayıya gönderir. Böylece Tarski-Vaught testi, @exr:lsk-automorphisms alıştırmasındaki gibi sağlanır.
 3. Yalnızca $(\mathbb{N}, <)$. $\mathfrak{A} \preccurlyeq (\mathbb{N}, <)$ olsun. $\forall z \, \neg (z < y)$ formülünün tek tanığı $0$'dır, bu yüzden test $0$'ı $A$'ya koyar. $a \in A$ için $a < y \wedge \forall z \, \neg (a < z \wedge z < y)$ formülünün tek tanığı $a + 1$'dir, bu yüzden $a + 1 \in A$ olur. Tümevarımla $A = \mathbb{N}$ bulunur.
 :::
@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:lsk-small-claims
 1. Öyle olmadığını varsayın. O zaman her $n$ için $T \cup \{ \neg \sigma, \lambda_n \}$ kümesinin bir modeli vardır. Böylece $T \cup \{ \neg \sigma \} \cup \{ \lambda_n : n \geq 1 \}$ kümesinin her sonlu alt kümesinin bir modeli vardır ve @thm:lsk-compactness gereğince kümenin tamamının da vardır. Bu, $T$'nin $\sigma$'nın yanlış olduğu sonsuz bir modelidir.
-2. $c, c_0, c_1, \dots$ sabitlerini ve $c_i < c$ ile $i \neq j$ için $\neg c_i = c_j$ cümlelerini ekleyin. Her sonlu parça $(\mathbb{N}, <)$ içinde, $c_i$ için farklı küçük değerlerle ve $c$ için büyük bir değerle sağlanır. Sabitler olmadan hepsinin bir modeli $\operatorname{Th}(\mathbb{N}, <)$'nin bir modelidir ve $c$'nin değerinin altında sonsuz sayıda eleman vardır.
+2. $c, c_0, c_1, \dots$ sabitlerini ve $c_i < c$ ile $i \neq j$ için $\neg c_i = c_j$ cümlelerini ekleyin. Her sonlu parça $(\mathbb{N}, <)$ içinde, $c_i$ için farklı küçük değerlerle ve $c$ için büyük bir değerle sağlanır. Kümenin tamamının bir modeli, sabitler atılınca, $\operatorname{Th}(\mathbb{N}, <)$'nin bir modelidir ve $c$'nin değerinin altında sonsuz sayıda eleman vardır.
 3. $c_i$ sabitlerini ve $P(c_i)$ ile $i \neq j$ için $\neg c_i = c_j$ cümlelerini ekleyin. Sonlu bir parça $m$ sabitten söz eder ve $P$'nin $m$ elemanlı olduğu bir $T$ modelinde sağlanır. Kompaktlık gereğince kümenin tamamının bir modeli vardır ve orada $P$ sonsuzdur.
 :::
 
@@ -84,7 +84,7 @@ $n \mapsto n - 1$ dönüşümü $\mathbb{N} \setminus \{0\}$'dan $\mathbb{N}$'ye
 :::
 
 ::: solution exr:lsk-char-p-converse
-$\sigma$'nın karakteristiği $0$ olan her cisimde yanlış olduğunu varsayın. O zaman $\neg \sigma$ bunların her birinde doğrudur ve @prop:lsk-char-p gereğince, karakteristiği $p > N$ olan her cisimde $\neg \sigma$ doğru olacak biçimde bir $N$ vardır. Bu, sonsuz kümedeki $p > N$ asalı için hipotezle çelişir. Örnek için $\sigma = \exists x \, (x \cdot x = 1 + 1)$ alın. $\mathbb{Q}$'da yanlış, $\mathbb{R}$'de doğrudur. $2$, $\mathbb{F}_p$'de bir kare ise, karakteristiği $p$ olan her cisimde de bir karedir, çünkü böyle bir cisim $\mathbb{F}_p$'nin bir kopyasını içerir. Böyle sonsuz sayıda $p$ vardır: $p_1, \dots, p_k$ asalları verildiğinde $P$ bunların çarpımı ve $q$, $2 P^2 - 1$ sayısının bir asal çarpanı olsun. O zaman $q$ tektir, her $p_i$'den farklıdır ve $q$ modülünde $2 \equiv (P^{-1})^2$ olur.
+$\sigma$'nın karakteristiği $0$ olan her cisimde yanlış olduğunu varsayın. O zaman $\neg \sigma$ bunların her birinde doğrudur ve @prop:lsk-char-p gereğince, karakteristiği $p > N$ olan her cisimde $\neg \sigma$ doğru olacak biçimde bir $N$ vardır. Bu, sonsuz kümedeki $p > N$ asalı için hipotezle çelişir. Örnek için $\sigma = \exists x \, (x \cdot x = 1 + 1)$ alın. $\mathbb{Q}$'da yanlış, $\mathbb{R}$'de doğrudur. $2$, $\mathbb{F}_p$'de bir kare ise, karakteristiği $p$ olan her cisimde de bir karedir, çünkü böyle bir cisim $\mathbb{F}_p$'nin bir kopyasını içerir. Böyle sonsuz sayıda $p$ vardır: $p_1, \dots, p_k$ asalları verildiğinde $P$ bunların çarpımı ve $q$, $2 P^2 - 1$ sayısının bir asal çarpanı olsun. O zaman $q$ tek sayıdır, her $p_i$'den farklıdır ve $q$ modülünde $2 \equiv (P^{-1})^2$ olur.
 :::
 
 ::: solution exr:lsk-compute
@@ -104,7 +104,7 @@ Verilerde her büyük $p$ için doğru olan cümleler $\neg (1 + 1 = 0)$, tikel 
 :::
 
 ::: solution exr:lsk-ultrapower-order
-$i$ sütununda $d(i) + d(i) = 2i = e(i)$ olur, bu yüzden $d + d = e$ bütün sütunlarda doğrudur. $d(i) < e(i)$ ise $i \geq 1$ için doğrudur ve bu kümenin tümleyeni sonludur, bu yüzden $U$'dadır. @thm:lsk-los gereğince $d$, $\mathfrak{M}$'de $\exists y \, (y + y = x)$ formülünü ancak ve ancak $i$ çift olan sütunların kümesi $U$'daysa sağlar. Aksi hâlde tek $i$ kümesi $U$'dadır ve $d$, $\exists y \, (S(y + y) = x)$ formülünü sağlar.
+$i$ sütununda $d(i) + d(i) = 2i = e(i)$ olur, bu yüzden $d + d = e$ bütün sütunlarda doğrudur. $d(i) < e(i)$ ise $i \geq 1$ için doğrudur ve bu kümenin tümleyeni sonludur, bu yüzden $U$'dadır. @thm:lsk-los gereğince $d$, $\mathfrak{M}$'de $\exists y \, (y + y = x)$ formülünü ancak ve ancak $i$ çift olan sütunların kümesi $U$'daysa sağlar. Aksi hâlde tek sayı olan $i$ değerlerinin kümesi $U$'dadır ve $d$, $\exists y \, (S(y + y) = x)$ formülünü sağlar.
 :::
 
 ::: solution exr:lsk-los-forall
@@ -116,11 +116,11 @@ $a_i \in A$ ve $b \in B$ olmak üzere $\mathfrak{B} \models \varphi[a_1, \dots, 
 :::
 
 ::: solution exr:lsk-elementary-union
-$A$'nın her demeti bir $A_k$ kümesindedir, bu yüzden $\mathfrak{A}$ iyi tanımlıdır ve $\mathfrak{A}_k \subseteq \mathfrak{A}$ olur. @prop:lsk-elementary-chain gereğince $k \leq m$ için $\mathfrak{A}_k \preccurlyeq \mathfrak{A}_m$ olur. İddiayı bütün $k$ için aynı anda, $\varphi$ üzerinde tümevarımla ispatlayın. Atomik formüller @prop:fol-substructure-qf önermesinden, bağlaçlar tümevarım hipotezinden çıkar. $\varphi = \exists y \, \psi$ ve $\vec{a}$, $A_k$'da olsun. $\mathfrak{A}_k$ için $A_k$'daki bir tanık, hipotez gereğince $\mathfrak{A}$ için de bir tanıktır. $b \in A_m$ ve $m \geq k$ olmak üzere $\mathfrak{A} \models \psi[\vec{a}, b]$ ise hipotez gereğince $\mathfrak{A}_m \models \psi[\vec{a}, b]$ olur. Bu yüzden $\mathfrak{A}_m \models \varphi[\vec{a}]$ ve $\mathfrak{A}_k \preccurlyeq \mathfrak{A}_m$ olduğundan $\mathfrak{A}_k \models \varphi[\vec{a}]$ olur. $\forall$ durumu aynı biçimde $\neg \exists y \, \neg \psi$ ile çıkar.
+$A$'nın her demeti bir $A_k$ kümesindedir, bu yüzden $\mathfrak{A}$ iyi tanımlıdır ve $\mathfrak{A}_k \subseteq \mathfrak{A}$ olur. @prop:lsk-elementary-chain gereğince $k \leq m$ için $\mathfrak{A}_k \preccurlyeq \mathfrak{A}_m$ olur. İddiayı bütün $k$ için aynı anda, $\varphi$ üzerinde tümevarımla ispatlayın. Atomik formüller @prop:fol-substructure-qf önermesinden, bağlaçlar tümevarım hipotezinden çıkar. $\varphi = \exists y \, \psi$ ve $\vec{a}$, $A_k$'de olsun. $\mathfrak{A}_k$ için $A_k$'deki bir tanık, hipotez gereğince $\mathfrak{A}$ için de bir tanıktır. $b \in A_m$ ve $m \geq k$ olmak üzere $\mathfrak{A} \models \psi[\vec{a}, b]$ ise hipotez gereğince $\mathfrak{A}_m \models \psi[\vec{a}, b]$ olur. Bu yüzden $\mathfrak{A}_m \models \varphi[\vec{a}]$ ve $\mathfrak{A}_k \preccurlyeq \mathfrak{A}_m$ olduğundan $\mathfrak{A}_k \models \varphi[\vec{a}]$ olur. $\forall$ durumu aynı biçimde $\neg \exists y \, \neg \psi$ ile çıkar.
 :::
 
 ::: solution exr:lsk-finite-below
-$T$'nin böyle bir küme olduğunu varsayın. O zaman $(\mathbb{N}, <)$, $T$'nin bir modelidir. $c, c_0, c_1, \dots$ sabitlerini ve $c_i < c$ ile $i \neq j$ için $\neg c_i = c_j$ cümlelerini ekleyin. Sonlu bir parçanın, $c$ büyük bir değerle yorumlanan bir $(\mathbb{N}, <)$ modeli vardır. Kümenin tamamının bir modelinde altında sonsuz sayıda eleman bulunan bir eleman vardır; bu bir çelişkidir. Her elemanın altında sonlu sayıda eleman bulunan bir doğrusal sıralama bir iyi sıralamadır: boş olmayan bir alt kümeden bir $x$ elemanı alın; alt kümenin $x$'e eşit ya da $x$'in altında olan sonlu sayıdaki elemanının en küçüğü, alt kümenin en küçük elemanıdır. Karşıtı doğru değildir: bütün sayıların üstüne bir eleman eklenmiş $\mathbb{N}$ bir iyi sıralamadır ve yeni elemanın altında sonsuz sayıda eleman vardır.
+$T$'nin böyle bir küme olduğunu varsayın. O zaman $(\mathbb{N}, <)$, $T$'nin bir modelidir. $c, c_0, c_1, \dots$ sabitlerini ve $c_i < c$ ile $i \neq j$ için $\neg c_i = c_j$ cümlelerini ekleyin. Sonlu bir parçanın, $c$'nin büyük bir değerle yorumlandığı bir $(\mathbb{N}, <)$ modeli vardır. Kümenin tamamının bir modelinde altında sonsuz sayıda eleman bulunan bir eleman vardır; bu bir çelişkidir. Her elemanın altında sonlu sayıda eleman bulunan bir doğrusal sıralama bir iyi sıralamadır: boş olmayan bir alt kümeden bir $x$ elemanı alın; alt kümenin $x$'e eşit ya da $x$'in altında olan sonlu sayıdaki elemanının en küçüğü, alt kümenin en küçük elemanıdır. Karşıtı doğru değildir: bütün sayıların üstüne bir eleman eklenmiş $\mathbb{N}$ bir iyi sıralamadır ve yeni elemanın altında sonsuz sayıda eleman vardır.
 :::
 
 ::: solution exr:lsk-connected
@@ -134,7 +134,7 @@ $(\psi \vee \chi)$, $(\psi \to \chi)$, $(\psi \leftrightarrow \chi)$ ve $\forall
 :::
 
 ::: solution exr:lsk-skolem
-$J_0 = \mathbb{N}$ olsun. $J_k \cap S_k$ sonsuzsa $J_{k + 1} = J_k \cap S_k$ olsun, değilse sonsuz olan $J_{k + 1} = J_k \setminus S_k$ kümesini alın. $j_k > j_{k - 1}$ olacak biçimde $j_k \in J_{k + 1}$ seçin ve $J = \{ j_0, j_1, \dots \}$ olsun. Her $k$ için $m \geq k$ olan $j_m$ elemanları $J_{k + 1}$'dedir, bu yüzden $J$'nin sonlu sayıda eleman dışında hepsi $S_k$'dadır ya da sonlu sayıda eleman dışında hepsi $S_k$'nın dışındadır. Listedeki bir küme, $J$'nin sonlu sayıda eleman dışında hepsini içeriyorsa ona büyük diyelim. Listedeki kümeler için, bir küme ile tümleyeninden tam biri büyüktür ve iki büyük kümenin kesişimi büyüktür. @thm:lsk-los ispatı bu özellikleri kullanır. Listenin, tümevarımın karşılaştığı her $\| \varphi[f_1, \dots, f_n] \|$ kümesini içermesi ve $\exists$ durumundaki tanıkların fonksiyonlar arasından seçilebilmesi gerekir. En küçük tanıklar böyle fonksiyonlar verir ve yalnızca sayılabilir çoklukta formül ve fonksiyon ortaya çıkar.
+$J_0 = \mathbb{N}$ olsun. $J_k \cap S_k$ sonsuzsa $J_{k + 1} = J_k \cap S_k$ olsun, değilse sonsuz olan $J_{k + 1} = J_k \setminus S_k$ kümesini alın. $j_k > j_{k - 1}$ olacak biçimde $j_k \in J_{k + 1}$ seçin ve $J = \{ j_0, j_1, \dots \}$ olsun. Her $k$ için $m \geq k$ olan $j_m$ elemanları $J_{k + 1}$'dedir, bu yüzden $J$'nin sonlu sayıda eleman dışında hepsi $S_k$'dedir ya da sonlu sayıda eleman dışında hepsi $S_k$'nin dışındadır. Listedeki bir küme, $J$'nin sonlu sayıda eleman dışında hepsini içeriyorsa ona büyük diyelim. Listedeki kümeler için, bir küme ile tümleyeninden tam biri büyüktür ve iki büyük kümenin kesişimi büyüktür. @thm:lsk-los ispatı bu özellikleri kullanır. Listenin, tümevarımın karşılaştığı her $\| \varphi[f_1, \dots, f_n] \|$ kümesini içermesi ve $\exists$ durumundaki tanıkların fonksiyonlar arasından seçilebilmesi gerekir. En küçük tanıklar böyle fonksiyonlar verir ve yalnızca sayılabilir çoklukta formül ve fonksiyon ortaya çıkar.
 :::
 
 ::: solution exr:lsk-lowenheim

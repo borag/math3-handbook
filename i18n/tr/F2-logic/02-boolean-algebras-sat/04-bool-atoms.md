@@ -73,5 +73,5 @@ Her $v$ doğruluk ataması, $[\varphi] \mapsto \overline{v}(\varphi)$ ile verile
 ::: check chk:bool-atoms
 1. Sonlu bir Boole cebirinin eleman sayısı şunlardan hangisi olabilir: 6, 8, 16, 24?
 2. $\{a, c\}$ kümesini $\mathcal{P}(\{a, b, c\})$ cebirinin atomlarının birleşimi olarak yazın.
-3. ancak ve ancak $a \in A$ ise $h(A) = 1$ olan $\mathcal{P}(\{a, b\}) \to \mathbf{2}$ dönüşümü bir homomorfizma mıdır?
+3. Ancak ve ancak $a \in A$ ise $h(A) = 1$ olan $\mathcal{P}(\{a, b\}) \to \mathbf{2}$ dönüşümü bir homomorfizma mıdır?
 :::

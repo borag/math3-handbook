@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tamlık teoremi, her sonucun bir türetimi olduğunu söyler. Bu kısım programlar hakkında biri olumlu, biri olumsuz iki sonuç çıkarır, sonra teoremi Bölüm 11'deki eksiklik teoremiyle karşılaştırır.
+Tamlık teoremi, her anlamsal sonucun bir türetimi olduğunu söyler. Bu kısım programlar hakkında biri olumlu, biri olumsuz iki sonuç çıkarır, sonra teoremi Bölüm 11'deki eksiklik teoremiyle karşılaştırır.
 
 ## Geçerli cümleleri listelemek
 
@@ -30,7 +30,7 @@ Aksiyomlarını bir programın listeleyebildiği bir $T$ teorisi için de aynı 
 
 Geçerliliğe karar vermek için bir programın her cümlede evet ya da hayır cevabıyla durması gerekir. @prop:henk-listable önermesindeki program geçerli cümlelerde evet diyerek durur, ama öbürlerinde hiçbir cevap vermez. İkinci bir program, sonlu yapılar arasında bir karşı model arayabilir. Bu yapılar listelenebilir ve @alg:fol-eval ile denetlenebilir. Ama geçerli olmayan bazı cümleler her sonlu yapıda doğrudur. Şu cümleyi alın:
 $$ \sigma = \forall x \, \forall y \, (f(x) = f(y) \to x = y) \to \forall y \, \exists x \, (f(x) = y) . $$
-Sonlu bir yapıda, evrenden kendisine giden birebir bir fonksiyon örtendir, bu yüzden $\sigma$ doğrudur. $f$'nin $n \mapsto n + 1$ dönüşümü olduğu $\mathbb{N}$ yapısında $\sigma$ yanlıştır, çünkü $0$ hiçbir değerin sonucu değildir. Demek ki $\sigma$ geçerli değildir, ama ne $\sigma$'nın bir türetimi ne de sonlu bir karşı model vardır. İki arama da $\sigma$ üzerinde sonsuza kadar çalışır.
+Sonlu bir yapıda, evrenden kendisine giden birebir bir fonksiyon örtendir, bu yüzden $\sigma$ doğrudur. $f$'nin $n \mapsto n + 1$ dönüşümü olduğu $\mathbb{N}$ yapısında $\sigma$ yanlıştır, çünkü $0$, $f$'nin bir değeri değildir. Demek ki $\sigma$ geçerli değildir, ama ne $\sigma$'nın bir türetimi ne de sonlu bir karşı model vardır. İki arama da $\sigma$ üzerinde sonsuza kadar çalışır.
 
 Bu, iki aramanın bir kusuru değildir. Alonzo Church, birinci mertebeden cümlelerin geçerliliğine hiçbir programın karar veremediğini ispatladı [@church1936]. Alan Turing de bunu makineleriyle bağımsız olarak ispatladı [@turing1937]. Sonuç uygun sonlu diller için doğrudur ve onu burada ispatsız olarak ifade ediyoruz.
 
@@ -46,7 +46,7 @@ Bölüm 11, Gödel'in eksiklik teoremini ispatlar: bir programın listeleyebildi
 
 Tamlık teoremi mantık hakkındadır. Her teori için $\vdash$ ile $\models$ bağıntılarının aynı olduğunu söyler. Eksiklik teoremi ise belirli teoriler hakkındadır. Böyle bir teorinin her cümleye karar vermediğini söyler. Tamlıkla birlikte, $T \nvdash \sigma$ demek $T \cup \{\neg \sigma\}$ kümesinin bir modeli olması demektir. $T \nvdash \neg \sigma$ demek de $T \cup \{\sigma\}$ kümesinin bir modeli olması demektir. Yani $\sigma$, $T$'nin bazı modellerinde doğru, bazılarında yanlıştır. $\mathbb{N}$ yapısı modellerden biridir ve $\sigma$'yı ya da $\neg \sigma$'yı doğru yapar. Dolayısıyla ikisinden biri, $\mathbb{N}$'de doğru olan ve $T$'den türetilemeyen bir cümledir. Öbür modeller, Bölüm 10'daki standart olmayan modellerdir ve onların var olmasını zorunlu kılan şey tamlıktır.
 
-Kompaktlık, tamlık teoreminin öbür ana sonucudur. Bir türetimin açık varsayımları sonludur. Bu yüzden bir teori tutarsızsa, bir sonlu parçası da tutarsızdır. @cor:henk-strong-completeness gereğince, bir teorinin her sonlu parçasının bir modeli varsa teorinin kendisinin de bir modeli vardır. Bölüm 8 bu kompaktlık teoremini ispatlar ve modellerin büyüklükleri için sonuçlarını çıkarır.
+Kompaktlık, tamlık teoreminin öbür ana sonucudur. Bir türetimin sonlu sayıda açık varsayımı vardır. Bu yüzden bir teori tutarsızsa, bir sonlu parçası da tutarsızdır. @cor:henk-strong-completeness gereğince, bir teorinin her sonlu parçasının bir modeli varsa teorinin kendisinin de bir modeli vardır. Bölüm 8 bu kompaktlık teoremini ispatlar ve modellerin büyüklükleri için sonuçlarını çıkarır.
 
 ::: check chk:henk-consequences
 1. @prop:henk-listable önermesindeki program neden “önce uzunluğa göre, sonra sabit bir sırayla” düzenini kullanmalıdır, “önce $\forall$ ile başlayan bütün dizgiler” düzenini neden kullanamaz?

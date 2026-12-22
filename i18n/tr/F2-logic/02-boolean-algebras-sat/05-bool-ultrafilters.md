@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sonsuz bir Boole cebirinin atomu olmayabilir, bu yüzden @thm:bool-finite-representation teoreminin ispatı sonsuz cebirlere genişlemez. M. H. Stone 1936'da her Boole cebirinin bir küme cebirine izomorf olduğunu ispatladı [@stone1936]. Onun ispatı atomların yerine maksimal idealleri koyar, biz de dual kavramı kullanıyoruz. Sonlu bir cebirin $a$ atomu, onun üstündeki elemanların kümesiyle belirlenir ve bu kümelerin, her Boole cebirinde anlamlı olan bir tanımı vardır. Bunlar ultrafiltrelerdir.
+Sonsuz bir Boole cebirinin atomu olmayabilir, bu yüzden @thm:bool-finite-representation teoreminin ispatı sonsuz cebirlere genişlemez. M. H. Stone 1936'da her Boole cebirinin bir küme cebirine izomorf olduğunu ispatladı [@stone1936]. Onun ispatı atomların yerine maksimal idealleri koyar, biz de düal kavramı kullanıyoruz. Sonlu bir cebirin $a$ atomu, onun üstündeki elemanların kümesiyle belirlenir ve bu kümelerin, her Boole cebirinde anlamlı olan bir tanımı vardır. Bunlar ultrafiltrelerdir.
 
 ## Filtreler
 
@@ -23,7 +23,7 @@ Filtre, “büyük” elemanlardan oluşan bir kümedir ve her şeyi içermiyors
 2. $\mathcal{P}(\mathbb{N})$ içinde sonlu tümleyenli kümeler, esas olmayan bir öz filtre oluşturur.
 3. $\mathcal{L}_V$ içinde, bir $\Gamma$ formül kümesi için $\Gamma \models \varphi$ olan $[\varphi]$ sınıfları bir filtre oluşturur. Bu filtre, @prop:plf-consequence-unsat gereğince ancak ve ancak $\Gamma$ sağlanabilirse özdür.
 
-$0$, $\vee$ ve “altında” ile kurulan dual kavram idealdir.
+$0$, $\vee$ ve “altında” ile kurulan düal kavram idealdir.
 
 $F$ bir filtre ve $b \in B$ ise $\{c : u \wedge b \leq c \text{ olacak şekilde bir } u \in F \text{ vardır}\}$ kümesi bir filtredir. Bu, $F$ ile $b$'yi içeren en küçük filtredir, yani $F$ ve $b$ tarafından üretilen filtredir. Bu filtre, ancak ve ancak her $u \in F$ için $u \wedge b \neq 0$ ise özdür.
 
@@ -66,7 +66,7 @@ $B$ sayılabilir bir Boole cebiri olsun. $B$'nin her $F$ öz filtresi bir ultraf
 :::
 
 ::: proof
-$B$'nin elemanlarını $b_0, b_1, b_2, \dots$ diye sıralayın. $F_0 = F$ olsun. Bir $F_k$ öz filtresi verildiğinde, $F_k$ ile $b_k$ tarafından üretilen filtre öz ise $F_{k+1}$ bu filtre olsun, değilse $F_k$ ile $b_k'$ tarafından üretilen filtre olsun. İkincisi bu durumda özdür: $u, w \in F_k$ için $u \wedge b_k = 0$ ve $w \wedge b_k' = 0$ ise $u \leq b_k'$ ve $w \leq b_k$ olur, yani $u \wedge w \leq b_k' \wedge b_k = 0$ ve $0 \in F_k$ olur, bu da yanlıştır.
+$B$'nin elemanlarını $b_0, b_1, b_2, \dots$ diye listeleyin. $F_0 = F$ olsun. Bir $F_k$ öz filtresi verildiğinde, $F_k$ ile $b_k$ tarafından üretilen filtre öz ise $F_{k+1}$ bu filtre olsun, değilse $F_k$ ile $b_k'$ tarafından üretilen filtre olsun. İkincisi bu durumda özdür: $u, w \in F_k$ için $u \wedge b_k = 0$ ve $w \wedge b_k' = 0$ ise $u \leq b_k'$ ve $w \leq b_k$ olur, yani $u \wedge w \leq b_k' \wedge b_k = 0$ ve $0 \in F_k$ olur, bu da yanlıştır.
 
 $U$, $F_0 \subseteq F_1 \subseteq \dots$ zincirinin birleşimi olsun. Bir filtrenin her koşulu en çok iki eleman içerir ve bu elemanlar tek bir $F_k$ içinde yer alır, dolayısıyla $U$ bir filtredir ve $0 \notin U$. Her $k$ için $b_k$ ya da $b_k'$, $F_{k+1} \subseteq U$ içinde bulunur. @prop:bool-ultrafilter-char gereğince $U$ bir ultrafiltredir.
 :::
@@ -94,7 +94,7 @@ $a \neq b$ olsun. O zaman $a \not\leq b$ ya da $b \not\leq a$ olur; genelliği b
 $s$ dönüşümü, $B$'nin **Stone temsili**dir (Stone representation). Sonlu bir $B$ için ultrafiltreler atomların esas filtreleridir ve $s$, @thm:bool-finite-representation teoremindeki $h$ dönüşümüdür. $\mathcal{L}_V$ için $X$, $V$ üzerindeki doğruluk atamalarının kümesidir ve $s([\varphi])$, $\varphi$'yi sağlayan atamaların kümesidir. Böylece her formül, onu sağlayan atamaların kümesiyle temsil edilir ve $\models$ sıralaması, Bölüm 1'deki gibi atama kümelerinin içerilmesine dönüşür.
 
 ::: check chk:bool-ultrafilters
-1. $\mathcal{P}(\{a, b, c\})$ cebirinin ultrafiltrelerini sıralayın.
+1. $\mathcal{P}(\{a, b, c\})$ cebirinin ultrafiltrelerini listeleyin.
 2. $\{A \subseteq \{a, b, c\} : a \in A \text{ ve } b \in A\}$ bir filtre midir? Bir ultrafiltre midir?
 3. $\mathcal{L}_{\{p, q\}}$ içinde $p = 1$, $q = 0$ atamasına hangi ultrafiltre karşılık gelir? İçerdiği atomu söyleyin.
 :::

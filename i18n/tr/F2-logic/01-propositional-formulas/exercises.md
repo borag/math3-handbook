@@ -73,7 +73,7 @@ $\varphi$ formülünün uzunluğu $\ell$, derinliği $d$ olsun.
 :::
 
 ::: exercise exr:plf-equivalences {level=2}
-1 ile 3 arasındaki denklikleri tablolarla ya da @sec:plf-substitution kısmındaki gibi bir değiştirme zinciriyle ispatlayın, 4'ün doğru olmadığını gösterin.
+1-3 numaralı denklikleri tablolarla ya da @sec:plf-substitution kısmındaki gibi bir değiştirme zinciriyle ispatlayın, 4'ün doğru olmadığını gösterin.
 
 1. $p \leftrightarrow q \equiv (p \to q) \wedge (q \to p)$
 2. $\neg (p \leftrightarrow q) \equiv p \leftrightarrow \neg q$
@@ -86,7 +86,7 @@ $N_k$, $p$ ve $q$ değişkenlerinden, $\neg$ ve $\wedge$ bağlaçlarıyla, topla
 :::
 
 ::: exercise exr:plf-readability-by-count {level=3}
-$\varphi = (\psi \circ \chi)$ bir formül olsun. $\varphi$ içindeki bir ikili bağlaç bulunuşunun sayısı $c(\tau)$ olsun. Burada $\tau$, $\varphi$ içinde o bulunuştan önceki kısımdır.
+$\varphi = (\psi \circ \chi)$ bir formül olsun. $\varphi$ içindeki bir ikili bağlaç bulunuşunun sayısı $c(\tau)$ olsun. Burada $\tau$, $\varphi$ içinde o bulunuştan önceki parçadır.
 
 1. Ana bağlaç $\circ$ için sayının 1 olduğunu ve $\varphi$ içindeki her diğer ikili bağlacın sayısının en az 2 olduğunu ispatlayın.
 2. @cor:plf-no-prefix olmadan @thm:plf-unique-readability teoremini yeniden çıkarın.

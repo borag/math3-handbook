@@ -22,7 +22,7 @@ Bu işleme $x$ yerine $t$ teriminin konması, kısaca **terim yerine koyma** (su
 
 Böylece $\varphi[t/x]$, $x$'in serbest bulunuşlarını, yalnızca onları değiştirir: Madde 3, $x$'i niceleyen bir niceleyicide durur. $x \notin \operatorname{FV}(\varphi)$ ise $\varphi[t/x] = \varphi$ olur; bu, $\varphi$ üzerinde tümevarımla görülür. Bir formülü $\varphi(x)$ diye yazdığımızda $\varphi[t/x]$ için $\varphi(t)$ yazarız. F1'de bir $P(x)$ yüklemi $P(a)$ önermesini vermişti, burada da öyledir.
 
-Örneğin $\varphi$, bir sıralamada $x$'in en büyük eleman olmadığını söyleyen $\exists y \, (x < y)$ olsun. O zaman $\varphi[S(z)/x]$ formülü $\exists y \, (S(z) < y)$ olur ve beklediğimiz gibi $S(z)$'nin en büyük eleman olmadığını söyler. Ama $\varphi[y/x]$ formülü $\exists y \, (y < y)$ olur ve başka bir şey söyler: bir eleman kendisinden küçüktür. Yeni $y$, $\exists y$ niceleyicisi tarafından *yakalandı*. @fig:fol-capture içindeki resim iki durumu gösterir.
+Örneğin $\varphi$, bir sıralamada $x$'in en büyük eleman olmadığını söyleyen $\exists y \, (x < y)$ olsun. O zaman $\varphi[S(z)/x]$ formülü $\exists y \, (S(z) < y)$ olur ve beklediğimiz gibi $S(z)$'nin en büyük eleman olmadığını söyler. Ama $\varphi[y/x]$ formülü $\exists y \, (y < y)$ olur ve başka bir şey söyler: kendisinden küçük olan bir eleman vardır. Yeni $y$, $\exists y$ niceleyicisi tarafından *yakalandı*. @fig:fol-capture içindeki resim iki durumu gösterir.
 
 ::: figure fig:fol-capture {fig=f2-fol-capture width=0.95}
 Yakalanma. Solda: $\exists y \, (x < y)$ içinde serbest $x$'in yerine $y$ terimi konur ve yeni $y$, onu bağlayan $\exists y$ niceleyicisinin altına düşer; elde edilen $\exists y \, (y < y)$ her katı sıralamada yanlıştır. Sağda: önce bağlı $y$ yeni bir $z$ değişkenine yeniden adlandırılır, sonra yerine koyulur; elde edilen $\exists z \, (y < z)$ istendiği gibi $y$'nin en büyük eleman olmadığını söyler.
@@ -40,7 +40,7 @@ $\varphi$ üzerinde özyinelemeyle tanımlanan şu koşul sağlandığında bir 
 
 Sözle söylersek, $\varphi$ içindeki hiçbir serbest $x$ bulunuşu, $y$'si $t$'nin bir değişkeni olan bir $\forall y$ ya da $\exists y$ niceleyicisinin kapsamında değilse $t$ terimi $\varphi$ içinde $x$ için yerine konabilirdir. İki durum her zaman güvenlidir. Kapalı bir terim her formülde her değişken için yerine konabilirdir; $\varphi$ içinde geçmeyen bir değişken de öyledir. $y$ terimi, madde 3 gereğince, $\exists y \, (x < y)$ içinde $x$ için yerine konabilir değildir.
 
-Önce terimler hakkında bir lemmaya ihtiyacımız var. $u[t/x]$'in değeri, $x$'e $t$'nin değeri verilerek bulunan $u$'nun değeridir.
+Önce terimler hakkında bir lemmaya ihtiyacımız var. $u[t/x]$'in değeri, $u$'nun $x$'e $t$'nin değeri verildiğinde aldığı değerdir.
 
 ::: lemma lem:fol-term-substitution (Terimlerde yerine koyma)
 Her $\mathfrak{A}$ yapısı, $s$ ataması ve $u$ ile $t$ terimleri için:
@@ -114,7 +114,7 @@ $\psi$ ve $\psi'$ mantıksal olarak denk olsun ve $\varphi'$, $\varphi$ içindek
 :::
 
 ::: proof
-@prop:plf-replacement önermesindeki gibi, $\varphi$ üzerinde tümevarımla. Bulunuş $\varphi$'nin kendisiyse iddia hipotezin kendisidir. Değilse bulunuş $\varphi$'nin bir parçasındadır ve tümevarım hipotezi, parçanın ve değiştirilmiş hâlinin aynı yapılar ve atamalarla sağlandığını söyler. O zaman $\varphi$ ve $\varphi'$ de, dıştaki bağlaç ya da niceleyici için @def:fol-satisfaction tanımının ilgili maddesi gereğince, aynı yapılar ve atamalarla sağlanır. Bir niceleyicide hipotez her $s(x \mid a)$ ataması altında kullanılır; mantıksal denkliğin yalnızca cümleler için değil de bütün atamalarla tanımlanmasının nedeni budur.
+@prop:plf-replacement önermesindeki gibi, $\varphi$ üzerinde tümevarımla. Bulunuş $\varphi$'nin kendisiyse iddia hipotezin kendisidir. Değilse bulunuş $\varphi$'nin bir parçasındadır ve tümevarım hipotezi, parçanın ve değiştirilmiş hâlinin aynı yapılar ve atamalar tarafından sağlandığını söyler. O zaman $\varphi$ ve $\varphi'$ de, dıştaki bağlaç ya da niceleyici için @def:fol-satisfaction tanımının ilgili maddesi gereğince, aynı yapılar ve atamalar tarafından sağlanır. Bir niceleyicide hipotez her $s(x \mid a)$ ataması altında kullanılır; mantıksal denkliğin yalnızca cümleler için değil de bütün atamalarla tanımlanmasının nedeni budur.
 :::
 
 @prop:fol-renaming ve @lem:fol-replacement ile her formül, hiçbir değişkenin hem serbest hem bağlı olmadığı ve her niceleyicinin farklı bir değişkeni bağladığı bir formüle mantıksal olarak denktir. Verilen bir $t$ terimi için de, $\varphi$'nin $t$ içinde geçen her bağlı değişkenini yeni bir değişkene yeniden adlandırabiliriz. Sonuçta $t$ her değişken için yerine konabilirdir.

@@ -14,7 +14,7 @@ Bölüm 7, her tutarlı teorinin bir modeli olduğunu ispatladı. Bu bölüm bir
 $\mathbb{N}$ içinde doğru olan bütün cümlelerin bir modeli, bir eleman fazlasıyla. $\bar{0}, \bar{1}, \bar{2}, \dots$ sayı terimlerinin değerleri solda $\mathbb{N}$'nin bir kopyasını oluşturur. $c$ elemanı hepsinin üstünde durur. Teorinin $\{\bar{0} < c, \bar{1} < c, \bar{2} < c\}$ gibi her sonlu parçasının $\mathbb{N}$ içinde $c = 3$ ile bir modeli vardır ve kompaktlık bütün parçaların aynı anda bir modelini verir.
 :::
 
-@sec:lsk-compactness kısmı kompaktlığı tamlık teoreminden ispatlar, @sec:lsk-uses kısmı da onu uygular. @sec:lsk-ultraproducts kısmı türetim kullanmayan ikinci bir ispat verir: hangi cümlelerin doğru olacağına karar vermek için Bölüm 2'deki bir ultrafiltreyi kullanarak, bütün kümenin bir modelini sonlu parçalarının modellerinden kurar. @sec:lsk-elementary kısmı iki yapıyı sağladıkları formüllere göre karşılaştırır. @sec:lsk-downward ve @sec:lsk-upward kısımları Löwenheim ve Skolem'in iki teoremini ispatlar, @sec:lsk-limits kısmı ise birinci mertebeden mantığın neleri söyleyemediğini sıralar.
+@sec:lsk-compactness kısmı kompaktlığı tamlık teoreminden ispatlar, @sec:lsk-uses kısmı da onu uygular. @sec:lsk-ultraproducts kısmı türetim kullanmayan ikinci bir ispat verir: hangi cümlelerin doğru olacağına karar vermek için Bölüm 2'deki bir ultrafiltreyi kullanarak, bütün kümenin bir modelini sonlu parçalarının modellerinden kurar. @sec:lsk-elementary kısmı iki yapıyı sağladıkları formüllere göre karşılaştırır. @sec:lsk-downward ve @sec:lsk-upward kısımları Löwenheim ve Skolem'in iki teoremini ispatlar, @sec:lsk-limits kısmı ise birinci mertebeden mantığın neleri söyleyemediğini listeler.
 
 ## Hedefler
 

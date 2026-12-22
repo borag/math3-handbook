@@ -27,7 +27,7 @@ $f$'nin katsayıları $\mathcal{L}_{\mathrm{ring}}$ dilinin sembolleri değildir
 $$
 \forall \bar{c} \, \Big( \forall \bar{x} \, \forall \bar{y} \, \big( \textstyle\bigwedge_{i} f_i(\bar{x}) = f_i(\bar{y}) \to \bigwedge_{i} x_i = y_i \big) \to \forall \bar{z} \, \exists \bar{x} \, \textstyle\bigwedge_{i} f_i(\bar{x}) = z_i \Big) ,
 $$
-burada $\bar{c}$ bütün $c_{i,j}$ değişkenlerini sıralar ve her tümel evetleme $i = 1, \dots, n$ üzerinden alınır. Bir $K$ cismi, ancak ve ancak derecesi en çok $d$ olan ve birebir olan her $K^n \to K^n$ polinom dönüşümü örten ise $\sigma_{n,d}$ cümlesini sağlar. Bu yüzden @prop:dfn-ax-grothendieck, her $n$ ve $d$ için $\mathbb{C} \models \sigma_{n,d}$ olduğunu söyler.
+burada $\bar{c}$ bütün $c_{i,j}$ değişkenlerini listeler ve her tümel evetleme $i = 1, \dots, n$ üzerinden alınır. Bir $K$ cismi, ancak ve ancak derecesi en çok $d$ olan ve birebir olan her $K^n \to K^n$ polinom dönüşümü örten ise $\sigma_{n,d}$ cümlesini sağlar. Bu yüzden @prop:dfn-ax-grothendieck, her $n$ ve $d$ için $\mathbb{C} \models \sigma_{n,d}$ olduğunu söyler.
 
 ## Sonlu cisimler ve birleşimleri
 

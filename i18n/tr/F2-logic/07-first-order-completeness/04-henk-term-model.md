@@ -26,7 +26,7 @@ $\mathcal{L}'$ dilinin $t$ ve $u$ kapalı terimleri için, $T \vdash t = u$ ise 
 :::
 
 ::: proof
-1. Yansıma, ${=}\mathrm{I}$ kuralıdır. Simetri ve geçişkenlik @prop:fnd-equality-derived önermesinin maddeleridir: $T$'den $t = u$ ve $u = v$ türetimlerinden, $T$'den $u = t$ ve $t = v$ türetimlerini elde ederiz.
+1. Yansıma özelliği, ${=}\mathrm{I}$ kuralıdır. Simetri ve geçişkenlik @prop:fnd-equality-derived önermesinin maddeleridir: $T$'den $t = u$ ve $u = v$ türetimlerinden, $T$'den $u = t$ ve $t = v$ türetimlerini elde ederiz.
 2. ve 3. Bunlar, $T$'den $t_i = u_i$ için elde edilen $n$ türetime uygulanan, @prop:fnd-equality-derived önermesinin kongrüans maddeleridir. Madde 3'te öbür yön için simetri kullanılır.
 :::
 
@@ -157,7 +157,7 @@ for changed := true; changed; {
 }
 ```
 
-Her birleştirme sınıf sayısını bir azaltır, bu yüzden $|S|$'den az birleştirme vardır ve döngü en çok $|S|$ turdan sonra durur. Son turda hiçbir birleştirme olmaz, yani kökler o tur boyunca değişmez. O zaman aynı imzaya sahip her iki terim aynı sınıftadır.
+Her birleştirme sınıf sayısını bir azaltır, bu yüzden $|S|$'den az birleştirme vardır ve döngü en çok $|S|$ turdan sonra durur. Son turda hiçbir birleştirme olmaz, yani kökler o tur boyunca değişmez. O zaman aynı imzaya sahip herhangi iki terim aynı sınıftadır.
 
 ::: proposition prop:henk-closure-correct (Kongrüans kapanışı doğrudur)
 $S$'nin $t$ ve $u$ terimleri için @alg:henk-congruence-closure algoritması, $t$ ve $u$'yu ancak ve ancak $E \vdash t = u$ ise aynı sınıfa koyar.

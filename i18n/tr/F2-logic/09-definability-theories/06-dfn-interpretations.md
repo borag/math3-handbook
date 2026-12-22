@@ -45,7 +45,7 @@ $\mathfrak{A} = (\mathbb{Z}, +, \cdot)$ ve $\mathfrak{B} = (\mathbb{Q}, +, \cdot
 :::
 
 ::: example ex:dfn-c-in-r (Gerçek sayılarda karmaşık sayılar)
-$\mathfrak{A} = (\mathbb{R}, +, \cdot)$ ve $\mathfrak{B} = (\mathbb{C}, +, \cdot)$ olsun. $d = 2$, tanım kümesi $\mathbb{R}^2$ ve denklik $x_1 = y_1 \wedge x_2 = y_2$ olsun; böylece her sınıfın bir elemanı vardır. Toplamanın grafiği $z_1 = x_1 + y_1 \wedge z_2 = x_2 + y_2$ ile, çarpmanın grafiği
+$\mathfrak{A} = (\mathbb{R}, +, \cdot)$ ve $\mathfrak{B} = (\mathbb{C}, +, \cdot)$ olsun. $d = 2$, tanım kümesi $\mathbb{R}^2$ ve denklik $x_1 = y_1 \wedge x_2 = y_2$ olsun; böylece her sınıfın tek bir elemanı vardır. Toplamanın grafiği $z_1 = x_1 + y_1 \wedge z_2 = x_2 + y_2$ ile, çarpmanın grafiği
 $$
 z_1 + x_2 y_2 = x_1 y_1 \wedge z_2 = x_1 y_2 + x_2 y_1 ,
 $$
@@ -65,7 +65,7 @@ $\mathfrak{B}$'nin $\mathfrak{A}$ içinde bir yorumu verilsin. $\mathcal{L}'$'ni
 $$
 \mathfrak{B} \models \psi[h[\bar{a}_1], \dots, h[\bar{a}_k]] \quad \text{ancak ve ancak} \quad \mathfrak{A} \models \psi^*[\bar{a}_1, \dots, \bar{a}_k] .
 $$
-Özellikle, $\mathcal{L}'$'nin her $\sigma$ cümlesi için ancak ve ancak $\mathfrak{A} \models \sigma^*$ ise $\mathfrak{B} \models \sigma$ olur.
+Özel olarak, $\mathcal{L}'$'nin her $\sigma$ cümlesi için ancak ve ancak $\mathfrak{A} \models \sigma^*$ ise $\mathfrak{B} \models \sigma$ olur.
 :::
 
 ::: proof
@@ -74,7 +74,7 @@ $\psi$ üzerinde tümevarım yaparız. $y_i = y_j$ için, $[\bar{a}_i]$ ve $[\ba
 
 $\sigma \mapsto \sigma^*$ çevirisi, yorumun sonlu sayıdaki formüllerinden bir program tarafından hesaplanır. Bu yüzden $\operatorname{Th}(\mathfrak{A})$ için karar veren bir program, $\operatorname{Th}(\mathfrak{B})$ için karar veren bir program verir: $\sigma$'yı çevirin, sonra $\sigma^*$ hakkında karar verin. Ters yönde okursak: $\operatorname{Th}(\mathfrak{B})$ karar verilebilir değilse $\operatorname{Th}(\mathfrak{A})$ da karar verilebilir değildir. F5 bunu kesinleştirir ve biz onu bu biçimiyle kullanırız.
 
-A. Tarski, $\operatorname{Th}(\mathbb{R}, +, \cdot, 0, 1)$ teorisinin karar verilebilir olduğunu ispatladı [@tarski1951]. @ex:dfn-c-in-r örneği gereğince $\operatorname{Th}(\mathbb{C}, +, \cdot)$ de karar verilebilirdir. Diğer yönde, Bölüm 11 $\operatorname{Th}(\mathbb{N}, +, \cdot)$ teorisinin karar verilebilir olmadığını ispatlar. Doğal sayılar, $d = 1$ ile $(\mathbb{Z}, +, \cdot)$ içinde yorumlanabilir: Lagrange teoremine göre doğal sayılar, tam sayıların dört karesinin toplamlarıdır; bu yüzden $\exists u \, \exists v \, \exists w \, \exists t \, (x = u u + v v + w w + t t)$ tanım kümesi $\mathbb{N}$'dir. Böylece $\operatorname{Th}(\mathbb{Z}, +, \cdot)$ de karar verilebilir değildir.
+A. Tarski, $\operatorname{Th}(\mathbb{R}, +, \cdot, 0, 1)$ teorisinin karar verilebilir olduğunu ispatladı [@tarski1951]. @ex:dfn-c-in-r örneği gereğince $\operatorname{Th}(\mathbb{C}, +, \cdot)$ de karar verilebilirdir. Diğer yönde, Bölüm 11 $\operatorname{Th}(\mathbb{N}, +, \cdot)$ teorisinin karar verilebilir olmadığını ispatlar. Doğal sayılar, $d = 1$ ile $(\mathbb{Z}, +, \cdot)$ içinde yorumlanabilir: Lagrange teoremine göre doğal sayılar, dört tam sayı karesinin toplamlarıdır; bu yüzden $\exists u \, \exists v \, \exists w \, \exists t \, (x = u u + v v + w w + t t)$ tanım kümesi $\mathbb{N}$'dir. Böylece $\operatorname{Th}(\mathbb{Z}, +, \cdot)$ de karar verilebilir değildir.
 
 ::: check chk:dfn-interpretations
 1. @ex:dfn-z-in-n içinde hangi çiftler $-2$ tam sayısını temsil eder?

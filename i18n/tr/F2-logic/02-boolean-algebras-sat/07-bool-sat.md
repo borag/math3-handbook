@@ -36,7 +36,7 @@ Bir Horn tümcesi bir kural gibi okunur. $\neg p_1 \vee \dots \vee \neg p_k \vee
 :::
 
 ::: theorem thm:bool-horn-sat (Horn sağlanabilirliği)
-@alg:bool-horn doğrudur. $H$ sağlanabilirse, algoritmanın döndürdüğü $v_M$ ataması $H$'yi sağlar ve $H$'yi sağlayan her atama, $v_M$'nin doğru yaptığı her değişkene 1 verir. Her tümce için bir sayaç tutulursa algoritma, $H$'nin uzunluğuyla doğrusal bir sürede çalışır.
+@alg:bool-horn doğrudur. $H$ sağlanabilirse, algoritmanın döndürdüğü $v_M$ ataması $H$'yi sağlar ve $H$'yi sağlayan her atama, $v_M$'nin doğru yaptığı her değişkene 1 verir. Her tümce için bir sayaç tutulursa algoritma, $H$'nin uzunluğuna göre doğrusal bir sürede çalışır.
 :::
 
 ::: proof
@@ -105,7 +105,7 @@ return x
 $\varphi$'nin oluşum ağacında $m$ düğüm olsun. O zaman $T(\varphi)$ en çok $4m + 1$ tümce içerir ve her tümcede en çok 3 literal vardır. $T(\varphi)$, ancak ve ancak $\varphi$ sağlanabilirse sağlanabilirdir. Daha kesin olarak, $\varphi$'yi sağlayan her atama tek bir biçimde $T(\varphi)$'yi sağlayan bir atamaya genişler ve $T(\varphi)$'yi sağlayan her atama $\varphi$'yi sağlar.
 :::
 
-İspat @exr:bool-tseitin alıştırmasındadır. $T(\varphi)$ daha çok değişkeni olduğu için $\varphi$'ye denk değildir ama ancak ve ancak $\varphi$ sağlanabilirse sağlanabilirdir. SAT'ın ihtiyacı olan da budur. Böylece CNF'ler için SAT, doğrusal bir maliyete kadar, bütün formüller için sağlanabilirlik kadar zordur. Aynı fikirle her tümce 3 literallik tümcelere bölünebilir. Bu yüzden en çok 3 literallik tümceler için SAT, yani 3-SAT, SAT kadar zordur. En çok 2 literallik tümceler için doğrusal bir algoritma vardır (@exr:bool-2sat).
+İspat @exr:bool-tseitin alıştırmasındadır. $T(\varphi)$ daha çok değişkeni olduğu için $\varphi$'ye denk değildir ama ancak ve ancak $\varphi$ sağlanabilirse sağlanabilirdir. SAT'ın ihtiyacı olan da budur. Böylece CNF'ler için SAT, doğrusal bir maliyet farkıyla, bütün formüller için sağlanabilirlik kadar zordur. Aynı fikirle her tümce 3 literallik tümcelere bölünebilir. Bu yüzden en çok 3 literallik tümceler için SAT, yani 3-SAT, SAT kadar zordur. En çok 2 literallik tümceler için doğrusal bir algoritma vardır (@exr:bool-2sat).
 
 ## Cook teoremi
 

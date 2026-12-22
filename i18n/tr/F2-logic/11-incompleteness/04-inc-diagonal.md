@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Cantor'un köşegen yöntemi (@thm:cantor-diagonal) $f(0), f(1), \dots$ dizilerini sıralar ve tabloyu köşegen boyunca, yani $f(k)_k$ girdileriyle okur. Aynı fikir, dizilerin yerine formüller koyunca, kendi Gödel numaraları hakkında konuşan cümleler verir. Tek serbest değişkenli $\chi(x)$ formüllerini numaralarına göre sıralayın ve her formülü bütün sayıların sayı terimlerine uygulayın. Köşegen girdisi, $\mathrm{diag}$ fonksiyonunun yaptığı gibi, $m$ numaralı formülü $\bar{m}$ sayı terimine uygular. @fig:inc-diagonal iki tabloyu gösteriyor.
+Cantor'un köşegen yöntemi (@thm:cantor-diagonal) $f(0), f(1), \dots$ dizilerini listeler ve tabloyu köşegen boyunca, yani $f(k)_k$ girdileriyle okur. Aynı fikir, dizilerin yerine formüller koyunca, kendi Gödel numaraları hakkında konuşan cümleler verir. Tek serbest değişkenli $\chi(x)$ formüllerini numaralarına göre listeleyin ve her formülü bütün sayıların sayı terimlerine uygulayın. Köşegen girdisi, $\mathrm{diag}$ fonksiyonunun yaptığı gibi, $m$ numaralı formülü $\bar{m}$ sayı terimine uygular. @fig:inc-diagonal iki tabloyu gösteriyor.
 
 ::: figure fig:inc-diagonal {fig=f2-inc-diagonal width=0.95}
 İki köşegen. Solda: Cantor yönteminin tablosu; $k$-inci satırda $f(k)$ dizisi var ve $f(k)_k$ köşegen girdileri işaretli. Sağda: formüllerin tablosu; $m$-inci satırda $m$ numaralı $\chi_m(x)$ formülü, $n$-inci sütunda $\chi_m(\bar{n})$ cümlesi var ve $\chi_m(\bar{m})$ köşegen girdileri işaretli. $\mathrm{diag}$ fonksiyonu, $\chi_m$ formülünün numarasını $\chi_m(\bar{m})$ cümlesinin numarasına götürür.

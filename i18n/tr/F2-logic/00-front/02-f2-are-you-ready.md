@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri yoklar. 15 soru içerir. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişi için yaklaşık 40 dakika yeter. Cevaplar kitabın sonunda, @sec:f2-answers içinde yer alır ve her cevap, becerinin öğretildiği F1 kısmını belirtir. Sorular F1'in gösterimini kullanır: “gerektirir” için $\Rightarrow$, doğruluk değerleri için D ve Y.
+Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri kontrol eder. 15 soru içerir. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişi için yaklaşık 40 dakika yeter. Cevaplar kitabın sonunda, @sec:f2-answers içinde yer alır ve her cevap, becerinin öğretildiği F1 kısmını belirtir. Sorular F1'in gösterimini kullanır: “gerektirir” için $\Rightarrow$, doğruluk değerleri için D ve Y.
 
-12 ya da daha fazla soruyu doğru yaparsanız Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın belirttiği kısmı okuyun. 1 ile 3 ve 7 ile 10 arasındaki sorulara Bölüm 1'den itibaren ihtiyaç vardır. 4 ile 6 arasındaki sorulara Bölüm 5 ve 6 için ihtiyaç vardır. 11. soruya Bölüm 2 ve 7 için, 12 ile 14 arasındaki sorulara Bölüm 4, 7, 8 ve 11 için, 15. soruya ise Bölüm 10 için ihtiyaç vardır.
+12 ya da daha fazla soruyu doğru yaparsanız Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın belirttiği kısmı okuyun. 1-3 ve 7-10 numaralı sorulara Bölüm 1'den itibaren ihtiyaç vardır. 4-6 numaralı sorulara Bölüm 5 ve 6 için ihtiyaç vardır. 11. soruya Bölüm 2 ve 7 için, 12-14 numaralı sorulara Bölüm 4, 7, 8 ve 11 için, 15. soruya ise Bölüm 10 için ihtiyaç vardır.
 
 ## Önermeler
 

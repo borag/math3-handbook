@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Önceki kısımdaki ispatların hepsi aynı yoldan gitti: atomik formülleri kontrol edin, sonra iddianın $\psi$'den $\neg \psi$'ye ve $\psi$ ile $\chi$'den $(\psi \circ \chi)$'ye geçtiğini gösterin. Bu kısım bu örüntüyü bir ispat ilkesi hâline getiriyor. Onun eşi bir tanım ilkesidir. Tüm formüller üzerinde bir fonksiyon tanımlamak için fonksiyonun atomik formüllerdeki değerini verin ve $\neg \psi$ ile $(\psi \circ \chi)$ değerlerinin parçaların değerlerinden nasıl geldiğini söyleyin. @sec:plf-valuations kısmındaki bir formülün doğruluk değeri, bu yolla tanımladığımız ilk fonksiyondur.
+Önceki kısımdaki ispatların hepsi aynı yoldan gitti: atomik formülleri kontrol edin, sonra iddianın $\psi$'den $\neg \psi$'ye ve $\psi$ ile $\chi$'den $(\psi \circ \chi)$'ye geçtiğini gösterin. Bu kısım bu örüntüyü bir ispat ilkesi hâline getiriyor. Onun eşi bir tanım ilkesidir. Tüm formüller üzerinde bir fonksiyon tanımlamak için fonksiyonun atomik formüllerdeki değerini verin ve $\neg \psi$ ile $(\psi \circ \chi)$ değerlerinin parçaların değerlerinden nasıl geldiğini söyleyin. Bir formülün @sec:plf-valuations kısmındaki doğruluk değeri, bu yolla tanımladığımız ilk fonksiyondur.
 
 ## Formüller üzerinde tümevarım
 
@@ -74,7 +74,7 @@ $$ \operatorname{Sub}(\alpha) = \{\alpha\}, \quad \operatorname{Sub}(\neg \psi) 
 ::: lean def:plf-subformula
 :::
 
-Bunların her biri, @thm:plf-recursion-formulas teoreminin özel bir durumudur. $\operatorname{Sub}$ için $X$ kümesi, formüllerin tüm sonlu kümelerinin kümesidir ve $g_\circ(A, B) = \{(\psi \circ \chi)\} \cup A \cup B$'dir. Bu $g_\circ$ aynı zamanda $\psi$ ve $\chi$'ye de bağlıdır ve değerleri ikililerde alan teorem bu durumu kapsar (@exr:plf-recursion-parts). Ağaçta $\varphi$'nin alt formülleri, her düğüm için bir tane olmak üzere alt ağaçların dizgileridir ve derinlik, kökten bir yaprağa giden en uzun yolun uzunluğudur. Uzunluk, daha önce olduğu gibi sembol sayısıdır; @ex:plf-length örneğinde görüldüğü gibi uzunluk bir özyinelemeyle de verilir.
+Bunların her biri, @thm:plf-recursion-formulas teoreminin özel bir durumudur. $\operatorname{Sub}$ için $X$ kümesi, formüllerin tüm sonlu kümelerinin kümesidir ve $g_\circ(A, B) = \{(\psi \circ \chi)\} \cup A \cup B$'dir. Bu $g_\circ$ aynı zamanda $\psi$ ve $\chi$'ye de bağlıdır ve değerleri ikililer olan biçimiyle teorem bu durumu kapsar (@exr:plf-recursion-parts). Ağaçta $\varphi$'nin alt formülleri, her düğüm için bir tane olmak üzere alt ağaçların dizgileridir ve derinlik, kökten bir yaprağa giden en uzun yolun uzunluğudur. Uzunluk, daha önce olduğu gibi sembol sayısıdır; @ex:plf-length örneğinde görüldüğü gibi uzunluk bir özyinelemeyle de verilir.
 
 ::: example ex:plf-subformulas (Bir formülün alt formülleri)
 $\varphi = (\neg (p \wedge q) \leftrightarrow (\neg p \vee \neg q))$ olsun. @fig:plf-subformulas içindeki ağacın 10 düğümü vardır ve her düğüm bir alt formül verir. $p$ ve $q$ değişkenlerinin her biri iki yaprağı etiketler, bu yüzden $\varphi$'nin 8 alt formülü vardır:
@@ -91,7 +91,7 @@ Tanımlanmış fonksiyonlar hakkındaki ispatlar formüller üzerinde tümevarı
 Lean'de, F4'ün açıkladığı gibi, @eq:plf-recursion denklemleri tümevarımsal bir tip için tanım gereğince geçerlidir. Dizgiler için bu denklemleri geçerli kılan, yukarıdaki teoremdir.
 
 ::: check chk:plf-induction
-1. $((p \to q) \to (\neg p \vee r))$ formülünün alt formüllerini sıralayın ve derinliğini ve uzunluğunu verin.
+1. $((p \to q) \to (\neg p \vee r))$ formülünün alt formüllerini listeleyin ve derinliğini ve uzunluğunu verin.
 2. @ex:plf-length sonucunu $(\neg (p \vee q) \leftrightarrow (\neg p \wedge \neg q))$ üzerinde kontrol edin.
 3. $\varphi$ içindeki $\neg$ bulunuşlarının $n(\varphi)$ sayısını özyineleme ile tanımlayın.
 :::
