@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-- $G$'nin bir $H$ alt grubu için, $G$-kümelerinin $H$-kümelerine kısıtlanmasının sol eşleniği $X \mapsto G \times_H X$, sağ eşleniği $X \mapsto \operatorname{Hom}_H(G, X)$'tir (@thm:kan-induced). Bunların $[G : H] \, |X|$ ve $|X|^{[G : H]}$ elemanı vardır (@prop:kan-counts).
+- $G$'nin bir $H$ alt grubu için, $G$-kümelerinin $H$-kümelerine kısıtlamasının sol eşleniği $X \mapsto G \times_H X$, sağ eşleniği $X \mapsto \operatorname{Hom}_H(G, X)$'tir (@thm:kan-induced). Bunların $[G : H] \, |X|$ ve $|X|^{[G : H]}$ elemanı vardır (@prop:kan-counts).
 - $F$'nin $K$ boyunca bir sol Kan genişlemesi, evrensel bir $\eta \colon F \Rightarrow (\operatorname{Lan}_K F) K$ dönüşümü olan bir $\operatorname{Lan}_K F$ funktörüdür (@def:kan-left); sağ Kan genişlemesi bunun dualidir (@def:kan-right). Bütün $F$'ler için var olduklarında, $K^\ast$ kısıtlamasının sol ve sağ eşlenikleridir (@thm:kan-adjoint).
 - Kolimitler ve limitler, $\mathsf{1}$'e giden funktör boyunca Kan genişlemeleridir (@prop:kan-limits); indüklenmiş $G$-kümeleri de $\mathsf{B}H \to \mathsf{B}G$ boyunca Kan genişlemeleridir.
 - Noktasal formül $(\operatorname{Lan}_K F)(d)$'yi $(K \downarrow d)$ virgül kategorisi üzerinden bir kolimit olarak, $(\operatorname{Ran}_K F)(d)$'yi de $(d \downarrow K)$ üzerinden bir limit olarak hesaplar (@thm:kan-pointwise). Demek ki kotam bir kategoriye giden Kan genişlemeleri, küçük bir kategoriden yerel olarak küçük bir kategoriye giden funktörler boyunca vardır ve $\eta$, tam sadık bir $K$ boyunca bir izomorfizmadır.

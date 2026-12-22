@@ -22,10 +22,10 @@ Kısım 9.5, yeni vektörlerin yerine onların gerdiği $C$ alt uzayını koydu.
 - Görüntüler görüntüyü gerer: $T$, $C$'yi $T$'nin görüntüsü üzerine götürür.
 - Görüntüler bağımsızdır: $T$, $C$ üzerinde birebirdir.
 
-Son iki parça, $T$'nin $C$'ye kısıtlanışının $C$'den görüntü üzerine bir eşleme olduğunu söyler. Yani $C$ ile görüntünün boyutu aynıdır ve teorem çıkar. @fig:fla-images-basis içindeki resim bunu Kısım 9.3'teki `T3` dönüşümü için gösterir. İspatın Lean'deki hâli aşağıdadır. Her adım için bir `have` vardır.
+Son iki parça, $T$'nin $C$'ye kısıtlamasının $C$'den görüntü üzerine bir eşleme olduğunu söyler. Yani $C$ ile görüntünün boyutu aynıdır ve teorem çıkar. @fig:fla-images-basis içindeki resim bunu Kısım 9.3'teki `T3` dönüşümü için gösterir. İspatın Lean'deki hâli aşağıdadır. Her adım için bir `have` vardır.
 
 ::: figure fig:fla-images-basis {fig=f4-fla-images-basis width=1.0}
-`T3` dönüşümünün $C$ tümleyenine kısıtlanışı. Solda: çekirdeği (bir düzlem) ve $\mathbf{v}_1 = (1, 0, 0)$ noktasından geçen $C$ doğrusunu içeren $\mathbb{R}^3$. Sağda: görüntüyü, yani $T\mathbf{v}_1 = (1, 2)$ noktasından geçen doğruyu içeren $\mathbb{R}^2$. Düzlem $\mathbf{0}$'a gider. $C$ doğrusu görüntü üzerine gider ve $C$'nin hiçbir iki noktası aynı noktaya gitmez. Bu yüzden $\dim C = \dim \operatorname{im} T = 1$ ve $3 = 2 + 1$ olur.
+`T3` dönüşümünün $C$ tümleyenine kısıtlaması. Solda: çekirdeği (bir düzlem) ve $\mathbf{v}_1 = (1, 0, 0)$ noktasından geçen $C$ doğrusunu içeren $\mathbb{R}^3$. Sağda: görüntüyü, yani $T\mathbf{v}_1 = (1, 2)$ noktasından geçen doğruyu içeren $\mathbb{R}^2$. Düzlem $\mathbf{0}$'a gider. $C$ doğrusu görüntü üzerine gider ve $C$'nin hiçbir iki noktası aynı noktaya gitmez. Bu yüzden $\dim C = \dim \operatorname{im} T = 1$ ve $3 = 2 + 1$ olur.
 :::
 
 ```lean

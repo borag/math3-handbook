@@ -12,7 +12,7 @@ reviewed_by: ""
 $1.2 \le r \le 3.2$ bandında $K = 0.8$ için standart dönüşüm. $r$'nin $2.1$ ile $2.7$ arasındaki $13$ değeri için $(\pi, r)$ noktasından başlayan yörüngeler $3000$ adım boyunca izlenmiştir. $r = 2.1$ ve $r = 2.7$ noktalarından başlayan yörüngeler (vurgulu), dönme sayıları $0.291$ ve $0.425$ olan değişmez çemberleri doldurur. Dolu noktalar, $\theta = \pi$ üzerinden geçen $1/3$ tipindeki yörüngedir. Rezidüsü $0.15$'tir ve üç adanın merkezlerinde bulunur. Boş noktalar, $\theta = 0$ üzerinden geçen $1/3$ tipindeki yörüngedir. Rezidüsü $-0.15$'tir ve adaların birleştiği yerdedir.
 :::
 
-Silindirin bir dönüşümünün **değişmez çember**i (invariant circle), silindirin çevresini bir kez dolanan ve dönüşümün kendi üzerine taşıdığı kapalı bir eğridir. $r = c$ eğrileri $T_0$'ın değişmez çemberleridir. Birkhoff, bir burulma dönüşümünün değişmez çemberinin sürekli bir fonksiyonun $r = g(\theta)$ grafiği olduğunu ispatladı [@meiss1992]. Dönüşümün bu çembere kısıtlanışı çemberin bir homeomorfizmasıdır, bu yüzden tur cinsinden ölçülen bir $\rho$ dönme sayısı vardır (@def:rotn-rotation-number).
+Silindirin bir dönüşümünün **değişmez çember**i (invariant circle), silindirin çevresini bir kez dolanan ve dönüşümün kendi üzerine taşıdığı kapalı bir eğridir. $r = c$ eğrileri $T_0$'ın değişmez çemberleridir. Birkhoff, bir burulma dönüşümünün değişmez çemberinin sürekli bir fonksiyonun $r = g(\theta)$ grafiği olduğunu ispatladı [@meiss1992]. Dönüşümün bu çembere kısıtlaması çemberin bir homeomorfizmasıdır, bu yüzden tur cinsinden ölçülen bir $\rho$ dönme sayısı vardır (@def:rotn-rotation-number).
 
 ## Poincaré-Birkhoff teoremi
 

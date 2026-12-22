@@ -14,7 +14,7 @@ Bir karenin dört dönmesi $e$, $r$, $r^2$, $r^3$, $D_4$ içinde kendi başına 
 Bir $G$ grubunun $H$ alt kümesi; $e$ elemanını, $H$ içindeki herhangi $a$, $b$ elemanlarının $ab$ çarpımını ve $H$ içindeki herhangi $a$ elemanının $a^{-1}$ tersini içeriyorsa, $H$'ye $G$ içinde bir **alt grup** (subgroup) denir. Bunu $H \le G$ diye yazarız.
 :::
 
-Alt grup, $G$'nin işleminin $H$'ye kısıtlanmasıyla elde edilen bir gruptur. Çarpım $H$ içinde kalır, birleşme özelliği $G$'de geçerli olduğu için $H$'de de geçerlidir ve $H$, $G$'nin birim elemanını ve terslerini içerir. Her $G$ grubunun iki alt grubu vardır: $\{e\}$, yani [aşikâr alt grup]{.idx} ve $G$'nin kendisi. $G$'den farklı bir alt gruba [has alt grup]{.idx} denir. $\le$ bağıntısı geçişkendir: $K \le H$ ve $H \le G$ ise $K \le G$ olur.
+Alt grup, $G$'nin işleminin $H$'ye kısıtlamasıyla elde edilen bir gruptur. Çarpım $H$ içinde kalır, birleşme özelliği $G$'de geçerli olduğu için $H$'de de geçerlidir ve $H$, $G$'nin birim elemanını ve terslerini içerir. Her $G$ grubunun iki alt grubu vardır: $\{e\}$, yani [aşikâr alt grup]{.idx} ve $G$'nin kendisi. $G$'den farklı bir alt gruba [has alt grup]{.idx} denir. $\le$ bağıntısı geçişkendir: $K \le H$ ve $H \le G$ ise $K \le G$ olur.
 
 ::: example ex:cos-first-subgroups (Bölüm 1'in gruplarında alt gruplar)
 1. Dönmeler $\{e, r, \dots, r^{n-1}\}$, $D_n$'nin mertebesi $n$ olan bir alt grubunu oluşturur. Her $s$ yansıması için $\{e, s\}$ de öyledir, çünkü $s^2 = e$.

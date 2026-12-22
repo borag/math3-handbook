@@ -49,10 +49,10 @@ Demek ki daha çok sertlik hiçbir zaman bir frekansı düşürmez ve daha çok 
 
 ## Bir kısıt
 
-Şimdi sistemin bir noktasını sabitleyin ya da iki noktayı bir çubukla birleştirin. $p$'den geçen holonom bir kısıtın birinci mertebeden kısmı, bir $c \ne 0$ sütunuyla, $c \cdot q = 0$'dır. Kısıtlanmış sistem, boyutu bir eksik olan bir manifold üzerinde, yine doğal bir sistemdir. $p$'deki kuadratik kısımları, $T_2$ ve $U_2$ formlarının $H = \{ q : c \cdot q = 0 \}$ hiperdüzlemine kısıtlanışlarıdır. $U$ için bu, $p$'nin bir kritik nokta olmasını kullanır: o zaman kısıtın ikinci mertebeden terimlerinin önemi yoktur.
+Şimdi sistemin bir noktasını sabitleyin ya da iki noktayı bir çubukla birleştirin. $p$'den geçen holonom bir kısıtın birinci mertebeden kısmı, bir $c \ne 0$ sütunuyla, $c \cdot q = 0$'dır. Kısıtlanmış sistem, boyutu bir eksik olan bir manifold üzerinde, yine doğal bir sistemdir. $p$'deki kuadratik kısımları, $T_2$ ve $U_2$ formlarının $H = \{ q : c \cdot q = 0 \}$ hiperdüzlemine kısıtlamalarıdır. $U$ için bu, $p$'nin bir kritik nokta olmasını kullanır: o zaman kısıtın ikinci mertebeden terimlerinin önemi yoktur.
 
 ::: proposition prop:sosc-interlace (Bir kısıt)
-$n \ge 2$ olsun ve $\lambda_1' \le \dots \le \lambda_{n-1}'$, $T_2$ ve $U_2$'nin bir $H$ hiperdüzlemine kısıtlanışları için kökler olsun. O zaman
+$n \ge 2$ olsun ve $\lambda_1' \le \dots \le \lambda_{n-1}'$, $T_2$ ve $U_2$'nin bir $H$ hiperdüzlemine kısıtlamaları için kökler olsun. O zaman
 $$ \lambda_1 \le \lambda_1' \le \lambda_2 \le \lambda_2' \le \dots \le \lambda_{n-1}' \le \lambda_n . $$ {#eq:sosc-interlace}
 $H$'de bulunan her $s_k$ biçimi, aynı $\lambda_k$ ile, kısıtlanmış sistemin de bir modunun biçimidir.
 :::

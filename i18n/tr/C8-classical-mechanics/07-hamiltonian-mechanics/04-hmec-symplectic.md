@@ -49,7 +49,7 @@ $$ \omega_u(a, b) = \det(u, a, b) , \qquad a, b \in T_uS^2 . $$ {#eq:hmec-sphere
 Bu form, bir yüzey üzerinde bir $2$-form olduğundan kapalıdır. $\omega_u(a, u \times a) = \lvert a\rvert^2$ olduğundan simplektiktir.
 
 ::: proposition prop:hmec-sphere (Küre üzerinde yükseklik)
-$n$ bir birim vektör ve $H(u) = n \cdot u$ olsun. @eq:hmec-sphere-form formuyla $S^2$ üzerinde $X_H(u) = n \times u$'dur. Akışı $t$ süresi boyunca, $n$ etrafında $t$ açısı kadar, $n$'nin ucundan bakıldığında saat yönünün tersine dönmedir. Daha genel olarak, $F$, $S^2$'nin yakınında pürüzsüz bir fonksiyonsa kısıtlanışının alanı $X_F(u) = \nabla F(u) \times u$'dur. $\omega$ formu, $S^2$ üzerindeki hiçbir $\alpha$ $1$-formu için $d\alpha$ değildir.
+$n$ bir birim vektör ve $H(u) = n \cdot u$ olsun. @eq:hmec-sphere-form formuyla $S^2$ üzerinde $X_H(u) = n \times u$'dur. Akışı $t$ süresi boyunca, $n$ etrafında $t$ açısı kadar, $n$'nin ucundan bakıldığında saat yönünün tersine dönmedir. Daha genel olarak, $F$, $S^2$'nin yakınında pürüzsüz bir fonksiyonsa kısıtlamasının alanı $X_F(u) = \nabla F(u) \times u$'dur. $\omega$ formu, $S^2$ üzerindeki hiçbir $\alpha$ $1$-formu için $d\alpha$ değildir.
 :::
 
 ::: proof

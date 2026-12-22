@@ -37,7 +37,7 @@ $p$ üzerinde tümevarımla, şu koşulları sağlayan, çift doğrusal tek bir 
 2. $(B_p)$: her $i$ ve $|M| = q \le p$ olan her $M$ için $x_i \cdot z_M - z_iz_M \in S_q$;
 3. $(C_p)$: her $i, j$ ve $|N| \le p - 1$ için $x_i \cdot (x_j \cdot z_N) = x_j \cdot (x_i \cdot z_N) + [x_i, x_j] \cdot z_N$.
 
-$(B_p)$ gereğince $(C_p)$'deki terimler tanımlıdır. $p$ için olan dönüşümün $S_{p-1}$'e kısıtlanışı $p - 1$ için olan koşulları sağlar, dolayısıyla biriciklik gereğince $p - 1$ için olan dönüşümdür. Demek ki dönüşümler birbirine uyar ve tek bir $L \times S \to S$ dönüşümü oluşturur. Her $p$ için $(C_p)$ gereğince bu bir modül yapısıdır; $(A_p)$ ve $(B_p)$ de @eq:pbw-action koşullarını verir.
+$(B_p)$ gereğince $(C_p)$'deki terimler tanımlıdır. $p$ için olan dönüşümün $S_{p-1}$'e kısıtlaması $p - 1$ için olan koşulları sağlar, dolayısıyla biriciklik gereğince $p - 1$ için olan dönüşümdür. Demek ki dönüşümler birbirine uyar ve tek bir $L \times S \to S$ dönüşümü oluşturur. Her $p$ için $(C_p)$ gereğince bu bir modül yapısıdır; $(A_p)$ ve $(B_p)$ de @eq:pbw-action koşullarını verir.
 
 *Başlangıç.* $p = 0$ için $(A_0)$ koşulu $x_i \cdot 1 = z_i$ olduğunu söyler. Bu, dönüşümü tanımlar ve öteki koşullar geçerlidir.
 

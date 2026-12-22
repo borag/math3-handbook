@@ -26,7 +26,7 @@ $z \in Z(\mathfrak{g})$ ve $v_\lambda$, $M(\lambda)$'nın üreteci olsun. $h \in
 @prop:wchf-center-scalar önermesindeki $\chi_\lambda : Z(\mathfrak{g}) \to \mathbb{C}$ homomorfizmasına $M(\lambda)$'nın, $L(\lambda)$'nın ve en yüksek ağırlığı $\lambda$ olan öteki her en yüksek ağırlık modülünün **sonsuz küçük karakter**i (infinitesimal character) denir.
 :::
 
-Bu nesne formel karakterden farklıdır. Merkez üzerinde bir fonksiyondur ve katlılıkları söylemez.
+Bu nesne formal karakterden farklıdır. Merkez üzerinde bir fonksiyondur ve katlılıkları söylemez.
 
 Sonsuz küçük karakterler, modüller arasındaki dönüşümleri kısıtlar. Sıfırdan farklı bir $M(\mu) \to M(\lambda)$ homomorfizması varsa $\chi_\mu = \chi_\lambda$'dır. Çünkü $z$, görüntü üzerinde iki sayıyla da etki eder.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, $G$-kümelerinin bir alt gruba kısıtlanmasının sol ve sağ eşleniğini kurar. Bunlar Kan genişlemelerinin ilk örnekleridir.
+Bu kısım, $G$-kümelerinin bir alt gruba kısıtlamasının sol ve sağ eşleniğini kurar. Bunlar Kan genişlemelerinin ilk örnekleridir.
 
 ## Bir alt gruba kısıtlama
 

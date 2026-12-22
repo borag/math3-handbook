@@ -47,7 +47,7 @@ Bütün kapasiteler ve talepler tam sayıysa ve bir dolaşım varsa, tam değerl
 :::
 
 ::: proof
-Bir $f$ dolaşımı, değeri $D$ olan bir akış verir: her $(s^*, v)$ yayına $-d(v)$, her $(v, t^*)$ yayına $d(v)$ koyun. O zaman her köşeye giren akış, ondan çıkan akışa eşit olur. Tersine, değeri $D$ olan bir akış $s^*$ ve $t^*$ köşelerindeki bütün yayları doldurur, çünkü bu yayların kapasitelerinin toplamı iki tarafta da $D$'dir. Bu akışın $G$'ye kısıtlanışı bir dolaşımdır.
+Bir $f$ dolaşımı, değeri $D$ olan bir akış verir: her $(s^*, v)$ yayına $-d(v)$, her $(v, t^*)$ yayına $d(v)$ koyun. O zaman her köşeye giren akış, ondan çıkan akışa eşit olur. Tersine, değeri $D$ olan bir akış $s^*$ ve $t^*$ köşelerindeki bütün yayları doldurur, çünkü bu yayların kapasitelerinin toplamı iki tarafta da $D$'dir. Bu akışın $G$'ye kısıtlaması bir dolaşımdır.
 
 Yeni ağın $S = \{s^*\} \cup (V \setminus A)$ olan kesiminin kapasitesi şudur:
 $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0} d(v) + c(V \setminus A, A).$$

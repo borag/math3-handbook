@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yüzeyin üzerindeki bir karınca, yüzeyden ayrılmadan eğrilerin uzunluklarını, eğrilerin kesiştiği açıları ve bölgelerin alanlarını ölçebilir. Bütün bu ölçümler tek bir nesneden gelir: $\mathbb{R}^3$ uzayının iç çarpımının her teğet düzleme kısıtlanmasından. Bir haritada bu nesne, elemanları $E$, $F$, $G$ olan, fonksiyonlardan oluşan simetrik bir $2 \times 2$ matristir ve birinci temel form adını alır. @fig:ffm-opening küre üzerindeki meridyen ve paralel ağını ve bunun, açıları koruyan ama uzunlukları korumayan Mercator haritasındaki görüntüsünü gösteriyor.
+Bir yüzeyin üzerindeki bir karınca, yüzeyden ayrılmadan eğrilerin uzunluklarını, eğrilerin kesiştiği açıları ve bölgelerin alanlarını ölçebilir. Bütün bu ölçümler tek bir nesneden gelir: $\mathbb{R}^3$ uzayının iç çarpımının her teğet düzleme kısıtlamasından. Bir haritada bu nesne, elemanları $E$, $F$, $G$ olan, fonksiyonlardan oluşan simetrik bir $2 \times 2$ matristir ve birinci temel form adını alır. @fig:ffm-opening küre üzerindeki meridyen ve paralel ağını ve bunun, açıları koruyan ama uzunlukları korumayan Mercator haritasındaki görüntüsünü gösteriyor.
 
 ::: figure fig:ffm-opening {fig=g3-ffm-opening width=1.0}
 Solda: küre üzerinde $15^\circ$ arayla çizilmiş meridyenler ve paraleller ile sabit pusula yönlü bir yol olan bir loksodrom. Sağda: bunların Mercator haritasındaki görüntüleri. Burada loksodrom bir doğrudur ve ağın gözleri kutuplara doğru büyür.

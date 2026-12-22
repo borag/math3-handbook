@@ -46,7 +46,7 @@ $m > n$ ise $\{1, \dots, m\}$ kümesinden $\{1, \dots, n\}$ kümesine birebir bi
 :::
 
 ::: proof
-Böyle bir $f$ fonksiyonu olsaydı, $n + 1 \leq m$ olduğundan $f$'nin $\{1, \dots, n + 1\}$ kümesine kısıtlanışı birebir olurdu. Bu, @thm:no-injection-succ ile çelişir.
+Böyle bir $f$ fonksiyonu olsaydı, $n + 1 \leq m$ olduğundan $f$'nin $\{1, \dots, n + 1\}$ kümesine kısıtlaması birebir olurdu. Bu, @thm:no-injection-succ ile çelişir.
 :::
 
 ## Eleman sayısı

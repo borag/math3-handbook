@@ -82,7 +82,7 @@ Doğallık $4\, \theta_V(v) = \theta_V(v)$ verir, yani her $v$ için $\theta_V(v
 
 ## Determinant
 
-$n \ge 1$ olsun. Genel doğrusal grup bir $\mathrm{GL}_n \colon \mathsf{CRing} \to \mathsf{Grp}$ funktörü verir. Bu funktör $R$'yi, $R$ üzerindeki tersi olan $n \times n$ matrislerin $\mathrm{GL}_n(R)$ grubuna gönderir. Bir halka homomorfizması $f$'yi ise $f$'yi her elemana uygulayan dönüşüme gönderir. Tersinir elemanlar grubu bir $\mathsf{CRing} \to \mathsf{Grp}$, $R \mapsto R^{\times}$ funktörü verir ve $f$, tersinir elemanlara kısıtlanışına gider.
+$n \ge 1$ olsun. Genel doğrusal grup bir $\mathrm{GL}_n \colon \mathsf{CRing} \to \mathsf{Grp}$ funktörü verir. Bu funktör $R$'yi, $R$ üzerindeki tersi olan $n \times n$ matrislerin $\mathrm{GL}_n(R)$ grubuna gönderir. Bir halka homomorfizması $f$'yi ise $f$'yi her elemana uygulayan dönüşüme gönderir. Tersinir elemanlar grubu bir $\mathsf{CRing} \to \mathsf{Grp}$, $R \mapsto R^{\times}$ funktörü verir ve $f$, tersinir elemanlara kısıtlamasına gider.
 
 ::: proposition prop:fnt-determinant (Determinant doğaldır)
 $\det_R \colon \mathrm{GL}_n(R) \to R^{\times}$ dönüşümleri, $\mathrm{GL}_n$ funktöründen tersinir elemanlar funktörüne bir doğal dönüşüm oluşturur.

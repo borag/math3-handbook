@@ -32,7 +32,7 @@ $f \colon P \to Q$ ve $g \colon Q \to P$ bir Galois bağlantısı olsun ve $c = 
 
 1. $f \circ g \circ f = f$ ve $g \circ f \circ g = g$.
 2. $c$ monotondur ve her $x$ için $x \le c(x)$ ve $c(c(x)) = c(x)$ olur.
-3. $c(x) = x$ olan $x$ elemanları tam olarak $g(y)$ biçimindeki elemanlardır. $f(g(y)) = y$ olan $y$ elemanları tam olarak $f(x)$ biçimindeki elemanlardır. $f$'nin ve $g$'nin bu iki kümeye kısıtlanışları, birbirinin tersi olan sıra izomorfizmalarıdır.
+3. $c(x) = x$ olan $x$ elemanları tam olarak $g(y)$ biçimindeki elemanlardır. $f(g(y)) = y$ olan $y$ elemanları tam olarak $f(x)$ biçimindeki elemanlardır. $f$'nin ve $g$'nin bu iki kümeye kısıtlamaları, birbirinin tersi olan sıra izomorfizmalarıdır.
 4. $g(y)$, $f(x) \le y$ olan en büyük $x$ elemanıdır ve $f(x)$, $x \le g(y)$ olan en küçük $y$ elemanıdır. Yani $f$ ve $g$ birbirini belirler.
 :::
 

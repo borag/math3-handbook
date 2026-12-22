@@ -18,7 +18,7 @@ Bu bölüm cildi kapatır. Yol, parantez altında kapalı matrislerden kök sist
 
 Karakter formülü, uygun bir biçimde ve en yüksek ağırlık modüllerinin uygun bir sınıfı için, Kac-Moody cebirleri için de doğrudur [@kac1990]. Orada payda özdeşliği, sonsuz bir çarpım ile sonsuz bir toplam arasında bir özdeşlik olur. En basit sonsuz durumda bu, Jacobi'nin üçlü çarpım özdeşliğidir. A20 cildi bu cebirleri ele alır. G12 cildi, Weyl formülünün başladığı yer olan kompakt Lie gruplarını ele alır.
 
-Mathlib'de [@mathlib2026] `LieModule.Weight.instFinite` örneği (instance), burulmasız bir Noether modülünün sonlu sayıda ağırlığı olduğunu söyler. `LieCharacter` adı, bir Lie cebirinden skalerlerinin halkasına bir homomorfizma demektir. Bu, formel karakterden farklı bir kavramdır. Bu el kitabının kontrol ettiği sürümde formel karakteri, Weyl vektörünü ve Freudenthal, Weyl ve Harish-Chandra formüllerinden hiçbirini bulamadık.
+Mathlib'de [@mathlib2026] `LieModule.Weight.instFinite` örneği (instance), burulmasız bir Noether modülünün sonlu sayıda ağırlığı olduğunu söyler. `LieCharacter` adı, bir Lie cebirinden skalerlerinin halkasına bir homomorfizma demektir. Bu, formal karakterden farklı bir kavramdır. Bu el kitabının kontrol ettiği sürümde formal karakteri, Weyl vektörünü ve Freudenthal, Weyl ve Harish-Chandra formüllerinden hiçbirini bulamadık.
 
 ## Başka kitaplar
 

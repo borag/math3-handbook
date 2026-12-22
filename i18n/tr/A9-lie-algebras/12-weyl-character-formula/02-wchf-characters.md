@@ -1,5 +1,5 @@
 ---
-title: "Formel karakterler"
+title: "Formal karakterler"
 source: content/A9-lie-algebras/12-weyl-character-formula/02-wchf-characters.md
 source_hash: "46a454c7"
 translator: agent:tr-claude-opus-5-6-2026-12
@@ -22,8 +22,8 @@ Weyl grubu bu halka üzerinde $w(e^\mu) = e^{w\mu}$ ile etki eder. $w(\mu + \nu)
 
 ## Karakter
 
-::: definition def:wchf-formal-character (Formel karakter)
-$V$ sonlu boyutlu bir $\mathfrak{g}$-modülü olsun. $V$'nin **formel karakter**i (formal character) şudur:
+::: definition def:wchf-formal-character (Formal karakter)
+$V$ sonlu boyutlu bir $\mathfrak{g}$-modülü olsun. $V$'nin **formal karakter**i (formal character) şudur:
 $$ \operatorname{ch} V = \sum_{\mu \in \Lambda} (\dim V_\mu)\, e^\mu \in \mathbb{Z}[\Lambda] . $$
 $\lambda \in \Lambda^+$ ve $\mu \in \Lambda$ için $m_\lambda(\mu) = \dim L(\lambda)_\mu$ yazarız.
 :::

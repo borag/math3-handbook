@@ -20,4 +20,4 @@ Bölüm 12, sağlanabilirliğin NP-tam olduğunu söyleyen Cook-Levin teoremini 
 
 ## Başka kitaplar
 
-J. Kleinberg ve É. Tardos [@kleinberg2006, Bölüm 8], bağımsız küme, köşe örtüsü ve küme örtüsü arasındaki indirgemelerden başlar, sonra NP'yi sertifikalarla tanımlar, coNP'yi ve NP'nin asimetrisini ele alır. T. H. Cormen, C. E. Leiserson, R. L. Rivest ve C. Stein [@cormen2022, Bölüm 34], P ve NP'yi formel diller ve doğrulama algoritmaları üzerinden tanımlar, devre sağlanabilirliğinin, sağlanabilirliğin ve birkaç çizge probleminin NP-tamlığını ispatlar.
+J. Kleinberg ve É. Tardos [@kleinberg2006, Bölüm 8], bağımsız küme, köşe örtüsü ve küme örtüsü arasındaki indirgemelerden başlar, sonra NP'yi sertifikalarla tanımlar, coNP'yi ve NP'nin asimetrisini ele alır. T. H. Cormen, C. E. Leiserson, R. L. Rivest ve C. Stein [@cormen2022, Bölüm 34], P ve NP'yi formal diller ve doğrulama algoritmaları üzerinden tanımlar, devre sağlanabilirliğinin, sağlanabilirliğin ve birkaç çizge probleminin NP-tamlığını ispatlar.

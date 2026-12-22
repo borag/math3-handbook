@@ -17,7 +17,7 @@ $M$ pürüzsüz bir $n$-manifold ve $W \subseteq M$ bir açık küme olsun. $M$'
 :::
 
 ::: proof
-$W$, $M$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir. $U \cap W$ kümesi $U$ içinde açıktır, bu yüzden $\varphi(U \cap W)$ kümesi $\mathbb{R}^n$ içinde açıktır ve $\varphi$ kısıtlandığında $U \cap W$'yi onun üzerine bir homeomorfizma ile götürür. Bu tanım kümeleri $W$'yi örter. İki kısıtlanmış haritanın geçiş dönüşümü, $M$'nin bir geçiş dönüşümünün bir açık kümeye kısıtlanmasıdır, dolayısıyla pürüzsüzdür.
+$W$, $M$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir. $U \cap W$ kümesi $U$ içinde açıktır, bu yüzden $\varphi(U \cap W)$ kümesi $\mathbb{R}^n$ içinde açıktır ve $\varphi$ kısıtlandığında $U \cap W$'yi onun üzerine bir homeomorfizma ile götürür. Bu tanım kümeleri $W$'yi örter. İki kısıtlanmış haritanın geçiş dönüşümü, $M$'nin bir geçiş dönüşümünün bir açık kümeye kısıtlamasıdır, dolayısıyla pürüzsüzdür.
 :::
 
 Böylece $\mathbb{R}^n$'nin her açık kümesi pürüzsüz bir manifolddur. $S^2$'nin her açık kümesi de öyledir, örneğin kutupları çıkarılmış $S^2$.

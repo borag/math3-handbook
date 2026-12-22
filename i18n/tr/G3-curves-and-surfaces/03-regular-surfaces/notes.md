@@ -14,7 +14,7 @@ Regüler yüzeyin, @def:rsf-regular-surface içindeki koşullarla, haritalardan 
 
 ## Buradan nereye
 
-Bölüm 4, regüler bir yüzey üzerinde uzunlukları, açıları ve alanları birinci temel formla ölçer. Birinci temel form, iç çarpımın $T_{\mathbf{p}}S$ üzerine kısıtlanmasıdır. Bölüm 5, @sec:rsf-orientation içindeki birim normal alanı Gauss dönüşümü $\mathbf{N} \colon S \to S^2$ hâline getirir, diferansiyelini de şekil operatörüne dönüştürür. Bölüm 6, Gauss eğriliğini şekil operatörünün determinantı olarak tanımlar ve bu, normalin seçimine bağlı değildir. Bölüm 10'daki global teoremler kompakt yönlendirilebilir yüzeyler ister. Bölüm 11 ise katenoit, helikoit ve Enneper yüzeyine minimal yüzeyler olarak geri döner. Manifoldlar üzerine olan cilt, $S \subseteq \mathbb{R}^3$ kümesinin yerine, atlası olan ve çevresinde uzay bulunmayan bir uzay koyar.
+Bölüm 4, regüler bir yüzey üzerinde uzunlukları, açıları ve alanları birinci temel formla ölçer. Birinci temel form, iç çarpımın $T_{\mathbf{p}}S$ üzerine kısıtlamasıdır. Bölüm 5, @sec:rsf-orientation içindeki birim normal alanı Gauss dönüşümü $\mathbf{N} \colon S \to S^2$ hâline getirir, diferansiyelini de şekil operatörüne dönüştürür. Bölüm 6, Gauss eğriliğini şekil operatörünün determinantı olarak tanımlar ve bu, normalin seçimine bağlı değildir. Bölüm 10'daki global teoremler kompakt yönlendirilebilir yüzeyler ister. Bölüm 11 ise katenoit, helikoit ve Enneper yüzeyine minimal yüzeyler olarak geri döner. Manifoldlar üzerine olan cilt, $S \subseteq \mathbb{R}^3$ kümesinin yerine, atlası olan ve çevresinde uzay bulunmayan bir uzay koyar.
 
 ## Başka kitaplar
 

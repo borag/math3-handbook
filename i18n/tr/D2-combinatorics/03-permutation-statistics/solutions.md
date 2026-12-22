@@ -93,7 +93,7 @@ $n \ge 2$ için @eq:pst-inversion-gf çarpımında $1 + q$ çarpanı vardır ve 
 :::
 
 ::: hint exr:pst-last-letter
-@thm:pst-foata gereğince $F$, $S_n$'nin son harfi koruyan bir eşlemesidir. Bu yüzden $w_n = k$ olan $w$'lerin kümesine kısıtlanışı da bir eşlemedir ve $\operatorname{maj}$'ı $\operatorname{inv}$'e götürür. $k = n$ için son yer iniş vermez ve inversiyon eklemez. Bu yüzden iki polinom da $(1)(1 + q) \cdots (1 + q + \dots + q^{n-2})$'dir. Genel $k$ için son harf, önündeki daha büyük harflerle $n - k$ inversiyon ekler ve bu, aynı çarpımın $q^{n-k}$ ile çarpımını verir.
+@thm:pst-foata gereğince $F$, $S_n$'nin son harfi koruyan bir eşlemesidir. Bu yüzden $w_n = k$ olan $w$'lerin kümesine kısıtlaması da bir eşlemedir ve $\operatorname{maj}$'ı $\operatorname{inv}$'e götürür. $k = n$ için son yer iniş vermez ve inversiyon eklemez. Bu yüzden iki polinom da $(1)(1 + q) \cdots (1 + q + \dots + q^{n-2})$'dir. Genel $k$ için son harf, önündeki daha büyük harflerle $n - k$ inversiyon ekler ve bu, aynı çarpımın $q^{n-k}$ ile çarpımını verir.
 :::
 
 ::: hint exr:pst-foata-inverse

@@ -12,7 +12,7 @@ Bir Verma modülünün karakteri Bölüm 11'den bilinmektedir. $\operatorname{ch
 
 Bir Verma modülünün sonsuz sayıda ağırlığı vardır, dolayısıyla karakteri $\mathbb{Z}[\Lambda]$'da değildir. Daha büyük bir halkaya ihtiyacımız vardır.
 
-$\mathcal{E}$, $f_\mu \in \mathbb{Z}$ olan ve şu koşulu sağlayan $f = \sum_{\mu \in H^*} f_\mu e^\mu$ formel toplamlarının kümesi olsun. Öyle sonlu sayıda $\nu_1, \dots, \nu_r \in H^*$ vardır ki $f_\mu \neq 0$ olan her $\mu$, bir $i$ için $\mu \leq \nu_i$'yi sağlar. Böyle toplamları terim terim toplarız ve şöyle çarparız:
+$\mathcal{E}$, $f_\mu \in \mathbb{Z}$ olan ve şu koşulu sağlayan $f = \sum_{\mu \in H^*} f_\mu e^\mu$ formal toplamlarının kümesi olsun. Öyle sonlu sayıda $\nu_1, \dots, \nu_r \in H^*$ vardır ki $f_\mu \neq 0$ olan her $\mu$, bir $i$ için $\mu \leq \nu_i$'yi sağlar. Böyle toplamları terim terim toplarız ve şöyle çarparız:
 $$ fg = \sum_{\sigma} \Bigl(\sum_{\mu + \nu = \sigma} f_\mu g_\nu\Bigr)e^\sigma . $$
 
 Çarpım tanımlıdır, çünkü içteki toplam sonludur. $\mu + \nu = \sigma$ olmak üzere $\mu \leq \nu_i$ ve $\nu \leq \nu'_j$ olduğunu varsayalım. O zaman $\nu_i - \mu$ ve $\nu'_j - \nu$, $Q^+$'nın, toplamı $\nu_i + \nu'_j - \sigma$ olan elemanlarıdır. $Q^+$'nın bir elemanı, sonlu sayıda yolla $Q^+$'nın iki elemanının toplamıdır. Ayrıca $\sigma \leq \nu_i + \nu'_j$'dür, dolayısıyla $fg \in \mathcal{E}$'dir. Demek ki $\mathcal{E}$ değişmeli bir halkadır ve $\mathbb{Z}[\Lambda]$'yı bir alt halka olarak içerir. $W$ grubu $\mathbb{Z}[\Lambda]$ üzerinde etki eder ama $\mathcal{E}$ üzerinde etki etmez, çünkü $w$, yukarıdan sınırlı bir toplamı yukarıdan sınırlı olmayan bir toplama dönüştürebilir.

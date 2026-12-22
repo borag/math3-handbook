@@ -59,7 +59,7 @@ $$ D_n = (n - 1) \bigl( D_{n-1} + D_{n-2} \bigr) . $$
 ::: proof
 $\sigma$, $[n]$ kümesinin bir düzensiz sıralaması olsun ve $j = \sigma(n)$ olsun. O zaman $j \ne n$ olur, yani $j$ için $n - 1$ seçenek vardır. Her $j$ için $\sigma(n) = j$ olan $D_{n-1} + D_{n-2}$ düzensiz sıralama olduğunu gösteriyoruz. Bunları $\sigma(j)$ değerine göre iki türe ayırırız.
 
-Birinci tür: $\sigma(j) = n$. O zaman $(j \, n)$, $\sigma$'nın bir devridir ve $\sigma$'nın diğer $n - 2$ elemana kısıtlanışı bu elemanların bir düzensiz sıralamasıdır. Tersine, $[n] \setminus \{j, n\}$ kümesinin bir düzensiz sıralaması ile $(j \, n)$ devri birlikte bu türden bir düzensiz sıralamadır. Bu yüzden bunlardan $D_{n-2}$ tane vardır.
+Birinci tür: $\sigma(j) = n$. O zaman $(j \, n)$, $\sigma$'nın bir devridir ve $\sigma$'nın diğer $n - 2$ elemana kısıtlaması bu elemanların bir düzensiz sıralamasıdır. Tersine, $[n] \setminus \{j, n\}$ kümesinin bir düzensiz sıralaması ile $(j \, n)$ devri birlikte bu türden bir düzensiz sıralamadır. Bu yüzden bunlardan $D_{n-2}$ tane vardır.
 
 İkinci tür: $\sigma(j) \ne n$. $n$'yi devrinden çıkarın: $i \ne \sigma^{-1}(n)$ için $\tau(i) = \sigma(i)$ ve $\tau(\sigma^{-1}(n)) = j$ olsun. $n$'nin devrinin uzunluğu en az 3'tür, bu yüzden $\tau$, $[n - 1]$ kümesinin bir düzensiz sıralamasıdır. Tersine, $[n - 1]$ kümesinin bir $\tau$ düzensiz sıralamasından $\sigma$'yı geri elde ederiz: $n$'yi $j$'nin devrine, hemen $j$'den önce koyarız. $\sigma(\tau^{-1}(j)) = n$, $\sigma(n) = j$ ve diğer $i$ için $\sigma(i) = \tau(i)$ olur. O zaman $\sigma(j) = \tau(j) \ne n$ olur, yani $\sigma$ ikinci türdendir ve iki dönüşüm birbirinin tersidir. Bu yüzden bu türden $D_{n-1}$ düzensiz sıralama vardır.
 :::

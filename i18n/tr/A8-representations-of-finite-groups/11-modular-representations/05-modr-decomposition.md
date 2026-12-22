@@ -26,7 +26,7 @@ $\chi \in \operatorname{Irr}(G)$ için $d_{\chi j}$, $S_j$'nin, $\chi$'nin bir m
 
 @thm:modr-brauer-nesbitt gereğince $d_{\chi j}$ indirgemeye bağlı değildir. @prop:modr-reduction-character gereğince şu denklemle verilir:
 $$ \chi(g) = \sum_{j=1}^l d_{\chi j}\varphi_j(g) \qquad (g \text{ elemanı } p\text{-düzenli}) . $$
-Demek ki $D$'nin bir satırı, $\chi$'nin $p$-düzenli sınıflara kısıtlanışının @thm:modr-brauer-basis teoremindeki tabanda yazılışıdır.
+Demek ki $D$'nin bir satırı, $\chi$'nin $p$-düzenli sınıflara kısıtlamasının @thm:modr-brauer-basis teoremindeki tabanda yazılışıdır.
 
 ::: algorithm alg:modr-brauer (Ayrışım matrisleri)
 Girdi: $G$'nin bazı temsillerinde üreteçlerinin tam sayı matrisleri ve bir $p$ asalı. Çıktı: $p$ modülündeki bileşim çarpanlarının Brauer karakterleri, $D$ matrisi ve @sec:modr-cartan kısmındaki $C$ matrisi.

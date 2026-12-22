@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:kan-restriction-functor {level=1}
-$K \colon \mathcal{C} \to \mathcal{D}$ bir funktör olsun. $K^\ast(S) = S \circ K$ ve $K^\ast(\beta) = \beta K$'nin, @def:fnt-horizontal tanımındaki kılçıklamayla, bir $K^\ast \colon [\mathcal{D}, \mathcal{E}] \to [\mathcal{C}, \mathcal{E}]$ funktörü tanımladığını gösterin. $G$-kümelerinin bir $H$ alt grubuna kısıtlanmasının bir funktör olduğu sonucunu çıkarın.
+$K \colon \mathcal{C} \to \mathcal{D}$ bir funktör olsun. $K^\ast(S) = S \circ K$ ve $K^\ast(\beta) = \beta K$'nin, @def:fnt-horizontal tanımındaki kılçıklamayla, bir $K^\ast \colon [\mathcal{D}, \mathcal{E}] \to [\mathcal{C}, \mathcal{E}]$ funktörü tanımladığını gösterin. $G$-kümelerinin bir $H$ alt grubuna kısıtlamasının bir funktör olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:kan-colimit-point {level=1}

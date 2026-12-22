@@ -29,7 +29,7 @@ $a$, $b$, $c$, $d$ vektörlerinin her biri payda bir kez, paydada bir kez bulunu
 
 $A = \infty$, $B = 0$ ve $C = 1$ için formül $(\infty, 0; 1, d) = d$ verir. Yani çapraz oran, $A$, $B$, $C$ noktalarını $\infty$, $0$, $1$ noktalarına yerleştiren koordinat sisteminde $D$'nin koordinatıdır. Özel olarak $(A, B; C, B) = 0$ ve $(A, B; C, C) = 1$ olur.
 
-Doğrular arasındaki bir $\varphi \colon \mathbf{P}(W) \to \mathbf{P}(W')$ dönüşümü, birebir örten bir $T \colon W \to W'$ doğrusal dönüşümü için $\varphi([w]) = [Tw]$ ise projektiftir. Düzlemin bir projektif dönüşümünün her doğruya kısıtlanışı böyle bir dönüşümdür.
+Doğrular arasındaki bir $\varphi \colon \mathbf{P}(W) \to \mathbf{P}(W')$ dönüşümü, birebir örten bir $T \colon W \to W'$ doğrusal dönüşümü için $\varphi([w]) = [Tw]$ ise projektiftir. Düzlemin bir projektif dönüşümünün her doğruya kısıtlaması böyle bir dönüşümdür.
 
 ::: theorem thm:pmap-cross-ratio-invariant (Projektif dönüşümler çapraz oranı korur)
 $\varphi$ doğrular arasında bir projektif dönüşüm olsun. O zaman $(\varphi A, \varphi B; \varphi C, \varphi D) = (A, B; C, D)$ olur.

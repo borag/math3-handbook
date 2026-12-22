@@ -62,7 +62,7 @@ Sayılabilir bir kümenin her alt kümesi sayılabilirdir.
 :::
 
 ::: proof
-$S \subseteq A$ olsun ve $f \colon A \to \mathbb{N}$ birebir olsun. O zaman $f$'nin $S$ ile kısıtlanışı birebirdir, dolayısıyla @prop:countable-iff-injection gereğince $S$ sayılabilirdir.
+$S \subseteq A$ olsun ve $f \colon A \to \mathbb{N}$ birebir olsun. O zaman $f$'nin $S$ ile kısıtlaması birebirdir, dolayısıyla @prop:countable-iff-injection gereğince $S$ sayılabilirdir.
 :::
 
 ::: corollary cor:card-image-countable (Sayılabilir kümelerin görüntüleri)

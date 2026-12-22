@@ -161,7 +161,7 @@ $j = 1, \dots, n$ için $\theta/2$ açıları farklıdır ve sinüsün arttığ�
 :::
 
 ::: solution exr:sosc-interlace
-$H$'nin bir tabanını seçin. Bu tabanda $T_2$ ve $U_2$'nin kısıtlanışlarının matrisleri $n - 1$ boyutlu simetrik matrislerdir ve birincisi pozitif tanımlıdır. Demek ki @thm:sosc-normal-modes ve @prop:sosc-minmax, $H$ üzerinde geçerlidir ve oradaki oran $R$'nin kısıtlanışıdır. $s_1', \dots, s_{n-1}' \in H$, $H$ üzerindeki biçimler olsun.
+$H$'nin bir tabanını seçin. Bu tabanda $T_2$ ve $U_2$'nin kısıtlamalarının matrisleri $n - 1$ boyutlu simetrik matrislerdir ve birincisi pozitif tanımlıdır. Demek ki @thm:sosc-normal-modes ve @prop:sosc-minmax, $H$ üzerinde geçerlidir ve oradaki oran $R$'nin kısıtlamasıdır. $s_1', \dots, s_{n-1}' \in H$, $H$ üzerindeki biçimler olsun.
 
 $H$ üzerindeki birinci formül, $\lambda_k'$'nün, boyutu $k$ olan $S \subseteq H$'ler üzerinden $\max_SR$'nin minimumu olduğunu söyler. Bunlar $\mathbb{R}^n$'nin boyutu $k$ olan alt uzaylarından bazılarıdır, dolayısıyla $\lambda_k' \ge \lambda_k$'dir. $H$ üzerindeki ikinci formülde alt uzayların boyutu $(n - 1) - k + 1 = n - k$'dir. Demek ki $\lambda_k'$, boyutu $n - k$ olan $S \subseteq H$'ler üzerinden $\min_SR$'nin maksimumudur. Boyutu $n - k = n - (k + 1) + 1$ olan bütün $S \subseteq \mathbb{R}^n$'ler üzerinden maksimum $\lambda_{k+1}$'dir. Demek ki $\lambda_k' \le \lambda_{k+1}$'dir.
 

@@ -14,7 +14,7 @@ Mathlib sonra Lean 4'e taşındı ve kitap Lean 4 kütüphanesinin bir sürümü
 
 ## Buradan nereye
 
-F7 Tip Teorisi, @sec:ctml-categories kısmındaki evrenler de aralarında olmak üzere, Lean'in denetlediği kuralları ifade eder; F24 Büyük Ölçekli Formelleştirme ise Mathlib gibi büyük bir kütüphanenin yönetimini ele alır. `Math3/F6` Lean dosyaları kitabın her bölümünü bu bölümün adlarına bağlar. Mathlib'de daha fazlasını okumak için @fig:ctml-map içindeki bir dosyadan başlayın ve içe aktardığı dosyaları izleyin.
+F7 Tip Teorisi, @sec:ctml-categories kısmındaki evrenler de aralarında olmak üzere, Lean'in denetlediği kuralları ifade eder; F24 Büyük Ölçekli Biçimselleştirme ise Mathlib gibi büyük bir kütüphanenin yönetimini ele alır. `Math3/F6` Lean dosyaları kitabın her bölümünü bu bölümün adlarına bağlar. Mathlib'de daha fazlasını okumak için @fig:ctml-map içindeki bir dosyadan başlayın ve içe aktardığı dosyaları izleyin.
 
 ## Mathlib
 

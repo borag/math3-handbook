@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Sonlu bir grup için bir temsilin karakteri, grup üzerinde bir fonksiyondur: her elemanın izi. Bu bölümün formel karakterleri de, sonlu bir grubun yerine kompakt bir grup için, böyle fonksiyonlardır.
+Sonlu bir grup için bir temsilin karakteri, grup üzerinde bir fonksiyondur: her elemanın izi. Bu bölümün formal karakterleri de, sonlu bir grubun yerine kompakt bir grup için, böyle fonksiyonlardır.
 
 ## Köşegen matrislerin izleri {#sec:wchf-link-a8-torus link=A8}
 
@@ -16,7 +16,7 @@ $G$'nin yerine, determinantı $1$ olan üniter $3 \times 3$ matrislerin $SU(3)$ 
 
 $T \subseteq SU(3)$, $\lvert t_i\rvert = 1$ ve $t_1t_2t_3 = 1$ olan $t = \operatorname{diag}(t_1, t_2, t_3)$ köşegen matrislerinin grubu olsun. $h \in H$ olmak üzere $t = \exp(h)$ ise $t$, ağırlığı $\mu$ olan bir vektör üzerinde $e^{\mu(h)}$ olarak etki eder. $c_i$ tam sayılarıyla $\mu = \sum c_i\varepsilon_i$ için bu $t_1^{c_1}t_2^{c_2}t_3^{c_3}$'tür. Demek ki
 $$ \chi_{L(\lambda)}(t) = \sum_{\mu} m_\lambda(\mu)\, t_1^{c_1}t_2^{c_2}t_3^{c_3} , $$ {#eq:wchf-torus}
-ve bu, $e^{\varepsilon_i}$'nin yerine $t_i$ konmuş formel karakterdir. $SU(3)$'ün her elemanı $T$'nin bir elemanına eşleniktir. Demek ki formel karakter, $\chi_{L(\lambda)}$ fonksiyonunu bütün grup üzerinde belirler.
+ve bu, $e^{\varepsilon_i}$'nin yerine $t_i$ konmuş formal karakterdir. $SU(3)$'ün her elemanı $T$'nin bir elemanına eşleniktir. Demek ki formal karakter, $\chi_{L(\lambda)}$ fonksiyonunu bütün grup üzerinde belirler.
 
 ::: example ex:wchf-torus-values ($L(1, 1)$'in karakterinin değerleri)
 @prop:wchf-tensor-sl3 gereğince $\chi_{L(1, 1)}(t) = \lvert t_1 + t_2 + t_3\rvert^2 - 1$'dir. Birim matrisin katı olan üç noktada bu $8$'dir. $\operatorname{diag}(1, -1, -1)$'de $0$'dır. $\zeta = e^{2\pi i/3}$ olmak üzere $\operatorname{diag}(1, \zeta, \zeta^2)$'de, en küçük değer olan $-1$'dir. Üç elemanın sırası önemli değildir. @fig:wchf-torus fonksiyonu $T$ üzerinde gösterir.

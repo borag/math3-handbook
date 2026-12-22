@@ -19,7 +19,7 @@ $\mathbf{P}^2(F)$ içinde her perspektivite, doğrular arasında bir projektif d
 :::
 
 ::: proof
-$\ell = \mathbf{P}(U)$, $m = \mathbf{P}(W)$ ve $O = [o]$ olsun. $O$ iki doğrunun da üzerinde olmadığı için $F^3 = U \oplus Fo = W \oplus Fo$ olur. $\pi \colon F^3 \to W$, $Fo$ boyunca izdüşüm olsun. Bunun $U$'ya kısıtlanışı doğrusaldır ve birebirdir, çünkü çekirdeği olan $Fo$, $U$ ile yalnızca $0$'da kesişir. Dolayısıyla bu kısıtlanış birebir örten doğrusal bir $T \colon U \to W$ dönüşümüdür. $u \in U$ için $Tu = u - so$ vektörü hem $o$ ile $u$'nun gerdiği alt uzaydadır hem de $W$ içindedir. Yani $X = [u]$ için $[Tu] = OX \cap m$ olur. Çapraz oran @thm:pmap-cross-ratio-invariant gereğince korunur.
+$\ell = \mathbf{P}(U)$, $m = \mathbf{P}(W)$ ve $O = [o]$ olsun. $O$ iki doğrunun da üzerinde olmadığı için $F^3 = U \oplus Fo = W \oplus Fo$ olur. $\pi \colon F^3 \to W$, $Fo$ boyunca izdüşüm olsun. Bunun $U$'ya kısıtlaması doğrusaldır ve birebirdir, çünkü çekirdeği olan $Fo$, $U$ ile yalnızca $0$'da kesişir. Dolayısıyla bu kısıtlama birebir örten doğrusal bir $T \colon U \to W$ dönüşümüdür. $u \in U$ için $Tu = u - so$ vektörü hem $o$ ile $u$'nun gerdiği alt uzaydadır hem de $W$ içindedir. Yani $X = [u]$ için $[Tu] = OX \cap m$ olur. Çapraz oran @thm:pmap-cross-ratio-invariant gereğince korunur.
 :::
 
 Böylece @fig:pmap-cross-ratio içindeki dört noktanın çapraz oranı yalnızca $O$'dan geçen dört doğruya bağlıdır. Bu, dual düzlemin noktaları olarak dört doğrunun çapraz oranıdır.

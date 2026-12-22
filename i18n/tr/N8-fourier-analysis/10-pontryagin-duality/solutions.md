@@ -130,7 +130,7 @@ $x, y, 0$ noktaları için $\mathbb{C}^3$ üzerindeki $\langle z, w \rangle = \s
 
 ::: hint exr:pont-weil
 1. $F \in C_c(G/H)$ için $C_c(G)$'de, $F$'nin desteği üzerinde $g^\flat > 0$ olan bir $g \ge 0$ alın ve $g \cdot (F \circ \pi)$'yi $g^\flat \circ \pi$'ye bölün. $f^\flat \mapsto \int_G f$ fonksiyoneli iyi tanımlıdır, çünkü $\int_G u \cdot (f^\flat \circ \pi) = \int_G f \cdot (u^\flat \circ \pi)$'dir. $u$'yu, $f$'nin desteğinin görüntüsü üzerinde $u^\flat = 1$ olacak biçimde seçin.
-2. $f^\flat$'nin $\widehat{G/H} \cong H^\perp$ üzerindeki dönüşümü $\hat f$'nin kısıtlanmasıdır. $f^\flat$ için $0$'da ters çevirme, $\int_H f = \int_{H^\perp} \hat f$ formülüdür. $\hat f$, $H^\perp$ üzerinde integrallenebilir olmak üzere $f \in C_c(G)$ alın.
+2. $f^\flat$'nin $\widehat{G/H} \cong H^\perp$ üzerindeki dönüşümü $\hat f$'nin kısıtlamasıdır. $f^\flat$ için $0$'da ters çevirme, $\int_H f = \int_{H^\perp} \hat f$ formülüdür. $\hat f$, $H^\perp$ üzerinde integrallenebilir olmak üzere $f \in C_c(G)$ alın.
 :::
 
 ::: solution exr:pont-scaling-compute

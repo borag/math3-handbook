@@ -8765,11 +8765,11 @@
   term:
     en: formal character
     vi: đặc trưng hình thức
-    tr: formel karakter
+    tr: formal karakter
   forms:
     en: [formal characters]
     vi: [các đặc trưng hình thức]
-    tr: [formel karakterler]
+    tr: [formal karakterler]
   home: A9/12-weyl-character-formula/02-wchf-characters
   prerequisites: [highest-weight-module]
 - id: weyl-vector

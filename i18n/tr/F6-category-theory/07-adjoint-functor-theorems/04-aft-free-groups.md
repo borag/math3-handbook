@@ -37,7 +37,7 @@ $g \colon S \to K$, bir $K$ grubuna giden bir fonksiyon olsun ve $K' = \langle g
 ::: lean prop:aft-free-group
 :::
 
-@thm:aft-general teoreminin ispatı burada açık hâle getirilebilir. $P = \prod_{(H, f) \in \Sigma} H$ olsun ve $p \colon S \to P$, bileşenleri $f$ olan fonksiyon olsun. $F = \langle p(S) \rangle \subseteq P$ olsun. Bir $g \colon S \to K$ fonksiyonu için, ispattaki gibi $(H, f)$ ve $\varphi$ seçin. O zaman $\varphi \circ \pi_{(H, f)}$ homomorfizmasının $F$'ye kısıtlanışı, $p(s)$ elemanını $g(s)$ elemanına gönderen bir homomorfizmadır. $p(S)$ üzerinde aynı olan iki homomorfizma $F$ üzerinde de aynıdır. Böylece $(F, p)$, $S$'den $U$'ya bir evrensel oktur.
+@thm:aft-general teoreminin ispatı burada açık hâle getirilebilir. $P = \prod_{(H, f) \in \Sigma} H$ olsun ve $p \colon S \to P$, bileşenleri $f$ olan fonksiyon olsun. $F = \langle p(S) \rangle \subseteq P$ olsun. Bir $g \colon S \to K$ fonksiyonu için, ispattaki gibi $(H, f)$ ve $\varphi$ seçin. O zaman $\varphi \circ \pi_{(H, f)}$ homomorfizmasının $F$'ye kısıtlaması, $p(s)$ elemanını $g(s)$ elemanına gönderen bir homomorfizmadır. $p(S)$ üzerinde aynı olan iki homomorfizma $F$ üzerinde de aynıdır. Böylece $(F, p)$, $S$'den $U$'ya bir evrensel oktur.
 
 $p$ fonksiyonu birebirdir. $s \ne t$ için $\Sigma$ içinde, $H \cong \mathbb{Z}/2$, $f(s) = 1$ ve $f(t) = 0$ olan bir $(H, f)$ ikilisi vardır. O zaman $p(s)$ ve $p(t)$ elemanlarının $(H, f)$ indisindeki bileşenleri farklıdır.
 

@@ -175,7 +175,8 @@ Approved for the whole book (all volumes, the registry, titles and citations). T
 6. -oid → TDK "-oit": paraboloit, elipsoit, hiperboloit, sferoit, kardioit, sikloit; before a vowel "-oid-"
    (paraboloidi, elipsoide).
 7. unit of a ring: "tersinir eleman", group of units "tersinir elemanlar grubu". "birim" only for identity, unit
-   vectors, unit circle and units of measure.
+   vectors, unit circle and units of measure. Exception: in T2 the units of a ring of integers are "birim"
+   (birimler grubu, temel birim, Dirichlet birim teoremi), as in the registry terms of T2.
 8. geodesic: "jeodezik" (jeodezik eğrilik, jeodezik üçgen).
 9. isolated: "yalıtılmış", never "izole".
 10. Type I/II error: "birinci tür hata / ikinci tür hata".

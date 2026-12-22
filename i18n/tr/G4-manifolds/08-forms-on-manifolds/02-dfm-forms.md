@@ -34,7 +34,7 @@ Kürenin alanı ölçen bir $2$-formu vardır. $p \in S^2$ ve $v, w \in T_pS^2 =
 $$ \omega_p(v, w) = \det(p, v, w) = p \cdot (v \times w) . $$ {#eq:dfm-area-form}
 Bu, $v$ ve $w$ bakımından alterne ve çift doğrusaldır. Ortonormal bir $v$, $w$ çifti için $v \times w$ vektörü $\pm p$'dir, dolayısıyla $\omega_p(v, w) = \pm 1$ olur. $(v, w)$ dışarıdan bakıldığında saat yönünün tersine dönüyorsa işaret $+$'dır; bu, @fig:dfm-opening içindeki karelerin dönüş yönüdür. Böylece $\omega_p(v, w)$, $v$ ve $w$ vektörlerinin paralelkenarının bu işaretle alınmış alanıdır. $\omega$ formuna $S^2$'nin alan formu deriz. @ex:dfm-oriented-plane ile $\mathbf{n} = p$ alındığında $\omega$, $\mathbb{R}^3$ üzerindeki
 $$ \Phi = x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy $$ {#eq:dfm-area-form-r3}
-$2$-formunun $S^2$'ye teğet vektörlere kısıtlanmasıdır.
+$2$-formunun $S^2$'ye teğet vektörlere kısıtlamasıdır.
 
 ::: example ex:dfm-area-spherical (Küresel koordinatlarda alan formu)
 $x = \sin\varphi \cos\theta$, $y = \sin\varphi \sin\theta$, $z = \cos\varphi$ küresel koordinatlarını alın; $0 < \varphi < \pi$ ve $\theta$, uzunluğu $2\pi$ olan bir aralıkta olsun. Koordinat vektörleri şunlardır:

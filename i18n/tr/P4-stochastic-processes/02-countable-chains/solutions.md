@@ -70,7 +70,7 @@ $\pi P = \pi$'den $\pi P^2 = \pi P = \pi$ elde ederiz. $P^2(0, 1) > 0$ ve $P^2(1
 
 ::: solution exr:cmc-finite-recurrent
 1. $X_0 = x$ olsun. Yol, sonlu $S$ kümesi üzerinde sonsuz sayıda adım atar, dolayısıyla bir $y$ durumu için pozitif bir olasılıkla $\sum_n \mathbf{1}_{\{X_n = y\}} = \infty$'dur. Her durum geçici olsaydı, @prop:markov-returns-geometric ve güçlü Markov özelliği gereğince, her biri hemen hemen kesin olarak sonlu kez ziyaret edilirdi. Demek ki en az bir durum kalıcıdır.
-2. Kapalı bir $C$ sınıfı, zincirin $C$'ye kısıtlanışının durum uzayıdır ve bu kısıtlanış sonlu bir küme üzerinde bir zincirdir. Madde 1 gereğince kalıcı bir durumu vardır ve @prop:markov-recurrence-class gereğince $C$'nin her durumu kalıcıdır.
+2. Kapalı bir $C$ sınıfı, zincirin $C$'ye kısıtlamasının durum uzayıdır ve bu kısıtlama sonlu bir küme üzerinde bir zincirdir. Madde 1 gereğince kalıcı bir durumu vardır ve @prop:markov-recurrence-class gereğince $C$'nin her durumu kalıcıdır.
 3. @thm:stationary-exists-unique gereğince $S$ üzerindeki indirgenemez bir zincirin bir durağan dağılımı vardır. @thm:cmc-positive-recurrence gereğince her durum pozitif kalıcıdır.
 :::
 

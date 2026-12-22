@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:graph-subgraphs
 1. $G[\{3, 4, 5\}]$ çizgesinin ayrıtları $34$, $35$, $45$'tir: bir üçgendir. $G - 3$ çizgesinin köşeleri $1, 2, 4, 5$ ve ayrıtları $12$, $14$, $45$'tir.
 2. $C_6$'nın 6 ayrıtı ve $\binom{6}{2} = 15$ köşe çifti vardır, bu yüzden tümleyeninin $9$ ayrıtı vardır. Her köşenin derecesi $5 - 2 = 3$'tür, dolayısıyla derece dizisi $(3, 3, 3, 3, 3, 3)$'tür.
-3. Evet: $G$'nin bir iki parçalı bölüntüsünün $S$ ile kısıtlanışı $G[S]$'nin bir iki parçalı bölüntüsüdür, çünkü $G[S]$'de yeni ayrıt yoktur. Aynı argüman her alt çizge için geçerlidir.
+3. Evet: $G$'nin bir iki parçalı bölüntüsünün $S$ ile kısıtlaması $G[S]$'nin bir iki parçalı bölüntüsüdür, çünkü $G[S]$'de yeni ayrıt yoktur. Aynı argüman her alt çizge için geçerlidir.
 :::
 
 ::: answer chk:graph-isomorphism

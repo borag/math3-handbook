@@ -8772,11 +8772,11 @@
   term:
     en: formally equivalent singularities
     vi: các kỳ dị tương đương hình thức
-    tr: formel denk tekillikler
+    tr: formal denk tekillikler
   forms:
     en: [formal equivalence of singularities]
     vi: [tương đương hình thức của các kỳ dị]
-    tr: [tekilliklerin formel denkliği]
+    tr: [tekilliklerin formal denkliği]
   home: G7/06-plane-curves/05-pcrv-double
   prerequisites: [multiplicity-of-curve-point, formal-power-series]
   mathlib: none

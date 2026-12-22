@@ -146,7 +146,7 @@ bu, @eq:pwv-poisson Poisson formülüdür.
 
 ::: solution exr:pfs-lewy1957
 1. Green teoremi gereğince $\int_{|z| = r} u \, dz = i \int_{|z| < r} (u_x + iu_y) \, dx \, dy$'dir. $r$'ye göre türev $i \int_0^{2\pi} (u_x + iu_y) \, r \, d\theta = i \int_0^{2\pi} (\psi' + 2izu_t) \, r \, d\theta = 2\pi ir\psi' - 2r \int_0^{2\pi} zu_t \, d\theta$'dır. Çember üzerinde $dz = iz \, d\theta$'dır, dolayısıyla son integral $-iV_t$'dir. $r$'ye göre türev $2\pi ir\psi' + 2irV_t$ olur. $\frac{ds}{dr} = 2r$'ye böleriz.
-2. $U = V + \pi\psi$ olsun. 1. madde gereğince $U_s = i(\pi\psi' + V_t) = iU_t$, yani $U_t + iU_s = 0$'dır. Bu, $t + is$ için Cauchy-Riemann denklemidir. $s \to 0$ iken $V \to 0$ ve $U \to \pi\psi$ olur; bu gerçektir. Schwarz yansıması gereğince $U$, $0$ yakınında holomorf bir fonksiyona genişler ve $\pi\psi$ onun gerçek eksene kısıtlanışıdır.
+2. $U = V + \pi\psi$ olsun. 1. madde gereğince $U_s = i(\pi\psi' + V_t) = iU_t$, yani $U_t + iU_s = 0$'dır. Bu, $t + is$ için Cauchy-Riemann denklemidir. $s \to 0$ iken $V \to 0$ ve $U \to \pi\psi$ olur; bu gerçektir. Schwarz yansıması gereğince $U$, $0$ yakınında holomorf bir fonksiyona genişler ve $\pi\psi$ onun gerçek eksene kısıtlamasıdır.
 3. $t > 0$ için $\psi'(t) = e^{-1/t}$ ve $t \le 0$ için $0$ ile $f = \psi'(t)$ alın. Bu, pürüzsüz ve gerçektir. $0$'daki bütün türevler $0$'dır, ama $\psi'$, $0$ yakınında özdeş olarak $0$ değildir. Demek ki $\psi$, $0$ yakınında analitik değildir ve bir $u$ çözümü yoktur.
 :::
 
