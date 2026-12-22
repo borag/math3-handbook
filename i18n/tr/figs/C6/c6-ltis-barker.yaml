@@ -1,0 +1,5 @@
+# The labels of figs/C6/c6-ltis-barker.py in Turkish.
+'(a)~the code $s[n]$': '(a)~$s[n]$ kodu'
+'(b)~autocorrelation $r_s[k]$': '(b)~$r_s[k]$ otokorelasyonu'
+'(c)~the record': '(c)~kayıt'
+'(d)~correlation with the code': '(d)~kodla korelasyon'

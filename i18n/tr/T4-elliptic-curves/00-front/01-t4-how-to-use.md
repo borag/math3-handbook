@@ -33,7 +33,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 ## Bu kitap kimler için
 
-Kitap, T1 Temel Sayı Teorisi, A5 Galois Teorisi ve N5 Karmaşık Analiz kitaplarını bitirmiş, üniversitenin üçüncü yılındaki öğrenciler içindir. Kendi başına öğrenen yetişkinler için de yazılmıştır. Üçüncü yılın sayı teorisi kitabıdır. T10 Değişmeli Çeşitler, T12 Galois Temsilleri, T16 Eliptik Eğrilerin Aritmetiği ve C9 Kriptografi ondan başlar.
+Kitap, T1 Temel Sayı Teorisi, A5 Galois Teorisi ve N5 Karmaşık Analiz kitaplarını bitirmiş, üniversitenin üçüncü yılındaki öğrenciler içindir. Kendi başına öğrenen yetişkinler için de yazılmıştır. Üçüncü yılın sayı teorisi kitabıdır. T10 Değişmeli Varyeteler, T12 Galois Temsilleri, T16 Eliptik Eğrilerin Aritmetiği ve C9 Kriptografi ondan başlar.
 
 T1'in Bölüm 1-4 ve Bölüm 6-9 gerekir: denklikler, ilkel kökler, karesel kalanlar ve karşılıklılık, ve en önemlisi Bölüm 9'daki Diofant denklemleri. O bölüm bir çemberin rasyonel noktalarını bir noktasından geçen doğrularla buldu ve $x^4 + y^4 = z^2$ denkleminin pozitif tam sayılarda çözümü olmadığını iniş yoluyla ispatladı. İki fikir de bu kitabın ilk dört bölümünde geri gelir. Bölüm 3 ayrıca T1, Kısım 10.2'deki $p$-adik değerlemeyi, Bölüm 7 ise T1, Bölüm 11'deki çarpanlara ayırma yöntemlerini kullanır.
 

@@ -16,9 +16,9 @@ Bölüm 5, rankları $\mathbb{Q}$ üzerinde 2-iniş ile hesapladı ve yöntemin 
 
 Bölüm 9, $\overline{\mathbb{Q}}/\mathbb{Q}$ Galois grubunu bir eğrinin Tate modülü üzerinde etki ettirdi ve bu, $\mathrm{GL}_2(\mathbb{Z}_\ell)$ içinde bir temsil verdi. T12 bu temsilleri genel olarak inceler. Modülerlik yükseltme teoremlerini ispatlar ve Fermat'nın son teoreminin Bölüm 12'de özetlenen ispatını izler. T6'nın yanında T7 Modüler Formlar ve G19 Étale Kohomoloji'yi de gerektirir.
 
-## T10 Değişmeli Çeşitler
+## T10 Değişmeli Varyeteler
 
-Bir eliptik eğri cinsi 1 olan bir eğridir ve noktaları bir grup oluşturur. Daha yüksek cinsli bir eğrinin, daha büyük boyutlu bir değişmeli çeşit olan bir Jacobiyeni vardır ve grup işlemi orada yaşar. T10 Jacobiyenleri kurar, onların izojenilerini ve Tate modüllerini inceler ve sonlu cisimler üzerinde Tate'in izojeni teoremini ispatlar. Bunun yanında G14 Şemaların Kohomolojisi'ni de gerektirir.
+Bir eliptik eğri cinsi 1 olan bir eğridir ve noktaları bir grup oluşturur. Daha yüksek cinsli bir eğrinin, daha büyük boyutlu bir değişmeli varyete olan bir Jacobiyeni vardır ve grup işlemi orada yaşar. T10 Jacobiyenleri kurar, onların izojenilerini ve Tate modüllerini inceler ve sonlu cisimler üzerinde Tate'in izojeni teoremini ispatlar. Bunun yanında G14 Şemaların Kohomolojisi'ni de gerektirir.
 
 ## C9 Kriptografi
 

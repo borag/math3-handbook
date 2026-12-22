@@ -7242,7 +7242,7 @@
   term:
     en: phase transition of sparse recovery
     vi: chuyển pha của khôi phục thưa
-    tr: seyrek geri kazanımın faz geçişi
+    tr: seyrek geri kazanmanın faz geçişi
   home: C6/10-compressed-sensing/08-cpsr-algorithms
   prerequisites: [basis-pursuit]
   mathlib: none

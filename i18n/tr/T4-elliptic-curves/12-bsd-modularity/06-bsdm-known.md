@@ -44,7 +44,7 @@ Kondüktörü 1000'in altında olan 192 izojeni sınıfının analitik rankları
 
 ## Konu nereye gider
 
-T16, Selmer gruplarını ve Ш'yi sayı cisimleri üzerinde, Tate algoritmasıyla birlikte kurar. T7, her ağırlıktan modüler formları ve Hecke operatörlerini ele alır. T12, $E[p]$ ve Tate modülü (@def:isog-tate-module) üzerindeki Galois etkisini, yani Ribet ve Wiles'ın dilini inceler. T10, sanıyı abel varyetelerine taşır.
+T16, Selmer gruplarını ve Ш'yi sayı cisimleri üzerinde, Tate algoritmasıyla birlikte kurar. T7, her ağırlıktan modüler formları ve Hecke operatörlerini ele alır. T12, $E[p]$ ve Tate modülü (@def:isog-tate-module) üzerindeki Galois etkisini, yani Ribet ve Wiles'ın dilini inceler. T10, sanıyı değişmeli varyetelere taşır.
 
 ::: check chk:bsdm-known
 1. 37a'nın rankının tam olarak 1 olduğunu hangi teorem ispatlar?
