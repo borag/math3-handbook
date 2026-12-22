@@ -28,7 +28,7 @@ Adım 3: asallar. İfadedeki dört nokta bir alt grup oluşturur, bu yüzden $4 
 ## Bir üçgen sonsuz çoklukta üçgen verir
 
 ::: proposition prop:cnum-infinitely-many (Sonsuz çoklukta üçgen)
-$n$ bir kongrüent sayıysa, kenarları rasyonel ve alanı $n$ olan, herhangi ikisinin kenarları aynı olmayan sonsuz çoklukta dik üçgen vardır.
+$n$ bir kongrüent sayıysa, kenarları rasyonel ve alanı $n$ olan, hiçbir ikisinin kenarları aynı olmayan sonsuz çoklukta dik üçgen vardır.
 :::
 
 ::: proof
