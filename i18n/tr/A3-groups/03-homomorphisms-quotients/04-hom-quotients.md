@@ -14,7 +14,7 @@ $S_3$ tablosu, her eleman yan kümesine göre renklendirilmiş. Solda: normal al
 
 ## Yan kümeleri çarpmak
 
-İki yan kümeyi $(aN)(bN) = abN$ kuralıyla çarpmak istiyoruz. Bu kural, @prop:cos-cosets-partition önermesindeki denklik bağıntısının $G/N$ bölüm kümesi üzerinde verilmiş bir kuraldır. @prop:well-defined-quotient-map uyarınca bu kural, ancak ve ancak $a$ ve $b$ temsilcilerinin seçiminden bağımsızsa bir fonksiyondur.
+İki yan kümeyi $(aN)(bN) = abN$ kuralıyla çarpmak istiyoruz. Bu kural, @prop:cos-cosets-partition önermesindeki denklik bağıntısının $G/N$ bölüm kümesi üzerinde verilmiş bir kuraldır. @prop:well-defined-quotient-map gereğince bu kural, ancak ve ancak $a$ ve $b$ temsilcilerinin seçiminden bağımsızsa bir fonksiyondur.
 
 ::: proposition prop:hom-quotient-group (Bölüm grubu)
 $N$, $G$'nin bir alt grubu olsun ve $G/N$ onun sol yan kümelerinin kümesi olsun.
@@ -26,7 +26,7 @@ $N$, $G$'nin bir alt grubu olsun ve $G/N$ onun sol yan kümelerinin kümesi olsu
 ::: proof
 1. $N$ normal olsun ve $a' = an$ ile $b' = bm$ başka temsilciler olsun; burada $n$ ve $m$, $N$'dedir. O zaman
 $$ a'b' = anbm = ab\,(b^{-1}nb)\,m . $$
-$b^{-1}nb$ elemanı normallik gereğince $N$'dedir, dolayısıyla $a'b' \in abN$ ve $a'b'N = abN$ olur. Tersine, kuralın iyi tanımlı olduğunu varsayalım. $G$'den bir $g$ ve $N$'den bir $n$ alın. $nN$ ve $eN$ yan kümeleri eşittir, bu yüzden $(nN)(g^{-1}N) = (eN)(g^{-1}N)$ olur, yani $ng^{-1}N = g^{-1}N$. Buradan @prop:cos-cosets-partition önermesinin 3. maddesi gereğince $g n g^{-1} \in N$ bulunur ve @prop:hom-normal-test uyarınca $N$ normaldir.
+$b^{-1}nb$ elemanı normallik gereğince $N$'dedir, dolayısıyla $a'b' \in abN$ ve $a'b'N = abN$ olur. Tersine, kuralın iyi tanımlı olduğunu varsayalım. $G$'den bir $g$ ve $N$'den bir $n$ alın. $nN$ ve $eN$ yan kümeleri eşittir, bu yüzden $(nN)(g^{-1}N) = (eN)(g^{-1}N)$ olur, yani $ng^{-1}N = g^{-1}N$. Buradan @prop:cos-cosets-partition önermesinin 3. maddesi gereğince $g n g^{-1} \in N$ bulunur ve @prop:hom-normal-test gereğince $N$ normaldir.
 2. Aksiyomlar $G$'nin aksiyomlarından gelir: $(aN)\big((bN)(cN)\big) = a(bc)N = (ab)cN = \big((aN)(bN)\big)(cN)$, $(eN)(aN) = aN = (aN)(eN)$ ve $(aN)(a^{-1}N) = eN = (a^{-1}N)(aN)$. Mertebe yan kümelerin sayısıdır ve Lagrange teoremi (@thm:cos-lagrange) $|G|/|N|$ değerini verir.
 :::
 
@@ -78,7 +78,7 @@ for i, c := range cosets {
 }
 ```
 
-@prop:hom-quotient-group uyarınca, $N$ normal olduğu için ilk elemanlar, diğer elemanlarla aynı cevabı verir. Paketin `WellDefined` fonksiyonu bunu her seçim için denetler ve $S_3$, $D_4$, $A_4$ ve $S_4$'ün bütün alt gruplarında normallik testiyle aynı sonucu verir. $D_4$ ve merkezi için program, @fig:hom-opening içindeki resimdeki gibi Klein dörtlü grubunun tablosunu döndürür.
+@prop:hom-quotient-group gereğince, $N$ normal olduğu için ilk elemanlar, diğer elemanlarla aynı cevabı verir. Paketin `WellDefined` fonksiyonu bunu her seçim için denetler ve $S_3$, $D_4$, $A_4$ ve $S_4$'ün bütün alt gruplarında normallik testiyle aynı sonucu verir. $D_4$ ve merkezi için program, @fig:hom-opening içindeki resimdeki gibi Klein dörtlü grubunun tablosunu döndürür.
 
 ::: check chk:hom-quotients
 1. $\mathbb{Z}/12$ grubunun $\{0, 4, 8\}$ alt grubuna göre bölümünün tablosunu yazın.

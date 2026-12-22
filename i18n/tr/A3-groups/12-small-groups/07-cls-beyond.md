@@ -9,7 +9,7 @@ reviewed_by: ""
 Mertebesi 16 olan on dört grup vardır ve @fig:cls-counts, mertebesi $n$ olan grupların sayısının 2'nin kuvvetlerinde nasıl sıçradığını gösterir. Bu kısım, $p^3$ ve 16 mertebeleri ile daha büyük mertebeler hakkında bilinenleri anlatır. Ayrıca mertebe profilinin nerede yetersiz kaldığını gösterir.
 
 ::: figure fig:cls-counts {fig=a3-cls-counts width=0.95}
-$n = 1, \dots, 32$ için mertebesi $n$ olan grupların sayısı. Her çubuğun mavi alt kısmı, @prop:fab-count-p-power uyarınca değişmeli grupları, turuncu üst kısmı diğer grupları sayar. Uzun çubuklar $n = 16$ (14 grup), $n = 24$ (15 grup) ve $n = 32$ (51 grup) değerlerindedir.
+$n = 1, \dots, 32$ için mertebesi $n$ olan grupların sayısı. Her çubuğun mavi alt kısmı, @prop:fab-count-p-power gereğince değişmeli grupları, turuncu üst kısmı diğer grupları sayar. Uzun çubuklar $n = 16$ (14 grup), $n = 24$ (15 grup) ve $n = 32$ (51 grup) değerlerindedir.
 :::
 
 ## Mertebesi p küp olan gruplar

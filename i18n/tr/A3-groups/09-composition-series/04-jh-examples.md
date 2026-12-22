@@ -48,7 +48,7 @@ $n \geq 5$ için $S_n$'nin normal alt grupları yalnızca $\{e\}$, $A_n$ ve $S_n
 
 ## Dihedral gruplar
 
-Dönmeler $\langle r \rangle$, $D_n$ içinde indeksi 2 olan bir alt grup oluşturur, dolayısıyla normaldir ve $D_n / \langle r \rangle \cong \mathbb{Z}/2$ olur. @prop:jh-normal-factors uyarınca $D_n$'nin bileşim çarpanları $\mathbb{Z}/2$ ile $\langle r \rangle \cong \mathbb{Z}/n$'nin çarpanlarıdır. Mertebesi 12 olan $D_6$ için bunlar $\mathbb{Z}/2$, $\mathbb{Z}/2$ ve $\mathbb{Z}/3$'tür.
+Dönmeler $\langle r \rangle$, $D_n$ içinde indeksi 2 olan bir alt grup oluşturur, dolayısıyla normaldir ve $D_n / \langle r \rangle \cong \mathbb{Z}/2$ olur. @prop:jh-normal-factors gereğince $D_n$'nin bileşim çarpanları $\mathbb{Z}/2$ ile $\langle r \rangle \cong \mathbb{Z}/n$'nin çarpanlarıdır. Mertebesi 12 olan $D_6$ için bunlar $\mathbb{Z}/2$, $\mathbb{Z}/2$ ve $\mathbb{Z}/3$'tür.
 
 ## Mertebesi asal kuvvet olan gruplar
 
@@ -70,7 +70,7 @@ $D_4$'ün normal alt gruplarının $D_4 \supseteq \langle r \rangle \supseteq \l
 
 ## Çarpanlar grubu belirlemez
 
-@fig:jh-factor-bars, farklı grupların bileşim çarpanlarının aynı olabileceğini gösterir. $S_4$ ve $\mathbb{Z}/24$ gruplarının ikisi de $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/3$ çarpanlarına sahiptir ve @prop:jh-p-group-series uyarınca mertebesi 8 olan her grubun çarpanları $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/2$'dir. Bileşim çarpanları bir grubun parçalarıdır ve parçaların birbirine nasıl oturduğu ek bir bilgidir. Verilen çarpanlara sahip bütün grupları bulmak, @sec:sdp-extensions kısmındaki genişleme problemidir.
+@fig:jh-factor-bars, farklı grupların bileşim çarpanlarının aynı olabileceğini gösterir. $S_4$ ve $\mathbb{Z}/24$ gruplarının ikisi de $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/3$ çarpanlarına sahiptir ve @prop:jh-p-group-series gereğince mertebesi 8 olan her grubun çarpanları $\mathbb{Z}/2, \mathbb{Z}/2, \mathbb{Z}/2$'dir. Bileşim çarpanları bir grubun parçalarıdır ve parçaların birbirine nasıl oturduğu ek bir bilgidir. Verilen çarpanlara sahip bütün grupları bulmak, @sec:sdp-extensions kısmındaki genişleme problemidir.
 
 ::: figure fig:jh-factor-bars {fig=a3-jh-factor-bars width=0.95}
 Sekiz grubun bileşim çarpanları, üst üste dizilmiş çubuklar olarak. Bir bloğun yüksekliği çarpanın mertebesinin $\log_2$ değeridir, dolayısıyla bir çubuğun yüksekliği $\log_2 |G|$'dir ve $|G|$ mertebesi en üstte durur. $S_4$ ve $\mathbb{Z}/24$ gruplarının çarpanları aynıdır, $Q_8$, $D_4$ ve $\mathbb{Z}/8$ için de durum aynıdır.

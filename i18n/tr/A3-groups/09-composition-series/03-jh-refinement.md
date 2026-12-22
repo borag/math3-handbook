@@ -54,7 +54,7 @@ O zaman $H_{i,0} = H_{i+1} H_i = H_i$ ve $H_{i,n} = H_{i+1}$ olur ve $H_{i,j}$ t
 $$ H_{i,j} / H_{i,j+1} \cong K_{j,i} / K_{j,i+1} . $$ {#eq:jh-schreier-match}
 Böylece
 $$ G = H_{0,0} \supseteq H_{0,1} \supseteq \dots \supseteq H_{0,n} = H_{1,0} \supseteq H_{1,1} \supseteq \dots \supseteq H_{m-1,n} = \{e\} $$
-zinciri, ilk serinin $mn$ uzunluğunda bir inceltmesidir. Aynı şekilde $K_{j,i}$ terimleri, ikinci serinin $nm$ uzunluğunda bir inceltmesini verir. @eq:jh-schreier-match uyarınca, ilk inceltmenin $(i, j)$ yerindeki çarpanı, ikincinin $(j, i)$ yerindeki çarpanına izomorftur. Yani iki inceltme denktir.
+zinciri, ilk serinin $mn$ uzunluğunda bir inceltmesidir. Aynı şekilde $K_{j,i}$ terimleri, ikinci serinin $nm$ uzunluğunda bir inceltmesini verir. @eq:jh-schreier-match gereğince, ilk inceltmenin $(i, j)$ yerindeki çarpanı, ikincinin $(j, i)$ yerindeki çarpanına izomorftur. Yani iki inceltme denktir.
 :::
 
 ::: example ex:jh-schreier-z60 ($\mathbb{Z}/60$'ın iki serisi)
@@ -74,7 +74,7 @@ Bir $G$ grubunun bir bileşim serisi varsa, $G$'nin herhangi iki bileşim serisi
 :::
 
 ::: proof
-$G_i$, bir bileşim serisinin terimleri olsun ve onun bir inceltmesini alın. İnceltmede $G_i$'den hemen sonra gelen $M$ terimi, $G_i$ içinde normaldir ve $G_{i+1}$'i içerir. @lem:jh-maximal-simple uyarınca bu terim $G_i$ ya da $G_{i+1}$'dir. İnceltme boyunca ilerlediğimizde her yeni terimin bir $G_i$'ye eşit olduğunu görürüz. Yani inceltmenin aşikâr olmayan çarpanları bileşim serisinin çarpanlarıdır, diğerleri aşikârdır. @thm:jh-schreier uyarınca $G$'nin iki bileşim serisinin denk inceltmeleri vardır. Bu eşleşmede aşikâr bir çarpan aşikâr bir çarpana gider. Her iki yandaki aşikâr çarpanları atın. Kalanlar, iki bileşim serisinin çarpanlarıyla eşleşir.
+$G_i$, bir bileşim serisinin terimleri olsun ve onun bir inceltmesini alın. İnceltmede $G_i$'den hemen sonra gelen $M$ terimi, $G_i$ içinde normaldir ve $G_{i+1}$'i içerir. @lem:jh-maximal-simple gereğince bu terim $G_i$ ya da $G_{i+1}$'dir. İnceltme boyunca ilerlediğimizde her yeni terimin bir $G_i$'ye eşit olduğunu görürüz. Yani inceltmenin aşikâr olmayan çarpanları bileşim serisinin çarpanlarıdır, diğerleri aşikârdır. @thm:jh-schreier gereğince $G$'nin iki bileşim serisinin denk inceltmeleri vardır. Bu eşleşmede aşikâr bir çarpan aşikâr bir çarpana gider. Her iki yandaki aşikâr çarpanları atın. Kalanlar, iki bileşim serisinin çarpanlarıyla eşleşir.
 :::
 
 Bazı grupların hiç bileşim serisi yoktur.
@@ -84,7 +84,7 @@ $\mathbb{Z}$ grubunun bileşim serisi yoktur.
 :::
 
 ::: proof
-$\mathbb{Z} = G_0 \supseteq \dots \supseteq G_n = \{0\}$ bir bileşim serisi olsun. $\mathbb{Z} \neq \{0\}$ olduğundan $n \geq 1$ olur ve son çarpan $G_{n-1}/\{0\} \cong G_{n-1}$ basittir. @thm:cos-subgroups-of-z uyarınca bir $m \geq 1$ için $G_{n-1} = m\mathbb{Z}$ olur ve $2m\mathbb{Z}$, $m\mathbb{Z}$'nin $\{0\}$ ve $m\mathbb{Z}$'den farklı bir normal alt grubudur. Yani $G_{n-1}$ basit değildir, bu bir çelişkidir.
+$\mathbb{Z} = G_0 \supseteq \dots \supseteq G_n = \{0\}$ bir bileşim serisi olsun. $\mathbb{Z} \neq \{0\}$ olduğundan $n \geq 1$ olur ve son çarpan $G_{n-1}/\{0\} \cong G_{n-1}$ basittir. @thm:cos-subgroups-of-z gereğince bir $m \geq 1$ için $G_{n-1} = m\mathbb{Z}$ olur ve $2m\mathbb{Z}$, $m\mathbb{Z}$'nin $\{0\}$ ve $m\mathbb{Z}$'den farklı bir normal alt grubudur. Yani $G_{n-1}$ basit değildir, bu bir çelişkidir.
 :::
 
 $\mathbb{Z}$ grubunun, çarpanları $\mathbb{Z}/4$ ve $4\mathbb{Z} \cong \mathbb{Z}$ olan $\mathbb{Z} \supseteq 4\mathbb{Z} \supseteq \{0\}$ gibi birçok alt normal serisi vardır. Bunun herhangi bir inceltmesi yine sonsuz bir çarpanı olan bir $m\mathbb{Z} \supseteq \{0\}$ adımıyla biter.

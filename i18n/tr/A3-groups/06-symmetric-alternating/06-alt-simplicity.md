@@ -23,7 +23,7 @@ Mertebesi 60 olan $A_5$ alterne grubu basittir.
 :::
 
 ::: proof
-$N$, $A_5$'in bir normal alt grubu olsun. $N$, $A_5$'in sınıflarının birleşimidir ve $\{e\}$ sınıfını içerir. @eq:alt-a5-classes uyarınca $|N|$, 1 ile $15$, $20$, $12$, $12$ sayılarından bazılarının toplamıdır. Olası toplamlar şunlardır:
+$N$, $A_5$'in bir normal alt grubu olsun. $N$, $A_5$'in sınıflarının birleşimidir ve $\{e\}$ sınıfını içerir. @eq:alt-a5-classes gereğince $|N|$, 1 ile $15$, $20$, $12$, $12$ sayılarından bazılarının toplamıdır. Olası toplamlar şunlardır:
 $$ 1,\ 13,\ 16,\ 21,\ 25,\ 28,\ 33,\ 36,\ 40,\ 45,\ 48,\ 60 . $$
 Lagrange teoremine göre $|N|$, 60'ı böler. 60'ın bölenleri $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$'tır. İki listenin ortak elemanları yalnızca $1$ ve $60$'tır (@fig:alt-a5-class-sums). Demek ki $N = \{e\}$ ya da $N = A_5$.
 :::
@@ -32,7 +32,7 @@ Lagrange teoremine göre $|N|$, 60'ı böler. 60'ın bölenleri $1, 2, 3, 4, 5, 
 $A_5$'in bir normal alt grubunun mertebesi. Çizginin üstünde: 60'ın bölenleri. Çizginin altında: $1$ ile $15, 20, 12, 12$ sınıf büyüklüklerinden bazılarının toplamları. İki satırda da yalnızca $1$ ve $60$ vardır.
 :::
 
-Düzgün yirmiyüzlünün dönme grubu $I$ de aynı sayımla basittir. Yirmiyüzlünün 12 köşesi, 30 ayrıtı ve 20 yüzü vardır ve $I$ her köşeyi her köşeye taşır. Bir köşenin sabitleyeni, o köşeden geçen eksen etrafındaki 5 dönmenin grubudur. Bu yüzden @thm:act-orbit-stabilizer uyarınca $|I| = 12 \cdot 5 = 60$ olur. @fig:alt-icosahedron-classes, birim dışındaki 59 dönmeyi eksenlerine göre ayırır. Karşılıklı köşelerden geçen 6 eksen, karşılıklı yüzlerin merkezlerinden geçen 10 eksen ve karşılıklı ayrıtların orta noktalarından geçen 15 eksen vardır.
+Düzgün yirmiyüzlünün dönme grubu $I$ de aynı sayımla basittir. Yirmiyüzlünün 12 köşesi, 30 ayrıtı ve 20 yüzü vardır ve $I$ her köşeyi her köşeye taşır. Bir köşenin sabitleyeni, o köşeden geçen eksen etrafındaki 5 dönmenin grubudur. Bu yüzden @thm:act-orbit-stabilizer gereğince $|I| = 12 \cdot 5 = 60$ olur. @fig:alt-icosahedron-classes, birim dışındaki 59 dönmeyi eksenlerine göre ayırır. Karşılıklı köşelerden geçen 6 eksen, karşılıklı yüzlerin merkezlerinden geçen 10 eksen ve karşılıklı ayrıtların orta noktalarından geçen 15 eksen vardır.
 
 ::: figure fig:alt-icosahedron-classes {fig=a3-alt-icosahedron-classes width=1.0}
 Yirmiyüzlünün dönmeleri. Solda: her türden bir eksen; iki karşılıklı köşeden geçen (mertebe 5), iki karşılıklı yüzün merkezinden geçen (mertebe 3) ve iki karşılıklı ayrıtın orta noktasından geçen (mertebe 2). Sağda: 60 dönme türlerine göre, $1 + 15 + 20 + 12 + 12 = 60$.
@@ -57,7 +57,7 @@ $n \geq 5$ olsun. Herhangi iki 3-devir $A_n$ içinde eşleniktir.
 :::
 
 ::: proof
-$\tau$ ve $\rho$ iki 3-devir olsun. @thm:alt-conjugacy uyarınca $\sigma\tau\sigma^{-1} = \rho$ olacak biçimde $\sigma \in S_n$ vardır. $\sigma$ çift ise işimiz biter. $\sigma$ tek ise $\tau$'nun desteği dışında iki nokta $d, e$ seçin; $n \geq 5$ olduğu için bu mümkündür. $(d\ e)$ transpozisyonu $\tau$ ile değişir, bu yüzden $\sigma' = \sigma(d\ e)$ çifttir ve $\sigma'\tau\sigma'^{-1} = \sigma\tau\sigma^{-1} = \rho$ olur.
+$\tau$ ve $\rho$ iki 3-devir olsun. @thm:alt-conjugacy gereğince $\sigma\tau\sigma^{-1} = \rho$ olacak biçimde $\sigma \in S_n$ vardır. $\sigma$ çift ise işimiz biter. $\sigma$ tek ise $\tau$'nun desteği dışında iki nokta $d, e$ seçin; $n \geq 5$ olduğu için bu mümkündür. $(d\ e)$ transpozisyonu $\tau$ ile değişir, bu yüzden $\sigma' = \sigma(d\ e)$ çifttir ve $\sigma'\tau\sigma'^{-1} = \sigma\tau\sigma^{-1} = \rho$ olur.
 :::
 
 ::: theorem thm:alt-an-simple ($A_n$ basittir)
@@ -65,7 +65,7 @@ $n \geq 5$ için $A_n$ alterne grubu basittir.
 :::
 
 ::: proof
-$N \neq \{e\}$, $A_n$'in bir normal alt grubu olsun. $N$'nin bir 3-devir içerdiğini göstereceğiz. O zaman @lem:alt-three-cycles-conjugate uyarınca $N$ bütün 3-devirleri içerir ve @prop:alt-three-cycles-generate uyarınca $N = A_n$ olur.
+$N \neq \{e\}$, $A_n$'in bir normal alt grubu olsun. $N$'nin bir 3-devir içerdiğini göstereceğiz. O zaman @lem:alt-three-cycles-conjugate gereğince $N$ bütün 3-devirleri içerir ve @prop:alt-three-cycles-generate gereğince $N = A_n$ olur.
 
 Tek bir araç kullanırız. $\sigma \in N$ ve $\rho \in A_n$ ise $\rho\sigma\rho^{-1} \in N$ olur, dolayısıyla $\rho\sigma\rho^{-1}\sigma^{-1}$ komütatörü $N$ içindedir. $N$ içinde $\sigma \neq e$ seçin ve noktaları, $\sigma$'nın devirleri en uzun devirden başlayarak $1, 2, 3, \dots$ ile başlayacak biçimde numaralandırın. Aşağıdaki her durumda noktalar sağdan sola izlenir.
 
@@ -77,7 +77,7 @@ Tek bir araç kullanırız. $\sigma \in N$ ve $\rho \in A_n$ ise $\rho\sigma\rho
 Her durumda $N$ bir 3-devir içerir.
 :::
 
-1\. ve 4. durumlar kısa hesaplardır. 1. durumda $\sigma = (1\ 2\ 3\ 4\ a_5 \dots a_k)\tau$ yazın; burada $\tau$ diğer devirlerdir ve $1, 2, 3, 4$ noktalarına dokunmaz. O zaman @eq:alt-relabel uyarınca $\rho\sigma\rho^{-1} = (2\ 3\ 1\ 4\ a_5 \dots a_k)\tau$ olur ve bunun $\sigma^{-1}$ ile çarpımı $1, 2, 4$ dışındaki her noktayı sabit tutar. @exr:alt-compute dört durumun hepsini bir programla kontrol etmenizi ister.
+1\. ve 4. durumlar kısa hesaplardır. 1. durumda $\sigma = (1\ 2\ 3\ 4\ a_5 \dots a_k)\tau$ yazın; burada $\tau$ diğer devirlerdir ve $1, 2, 3, 4$ noktalarına dokunmaz. O zaman @eq:alt-relabel gereğince $\rho\sigma\rho^{-1} = (2\ 3\ 1\ 4\ a_5 \dots a_k)\tau$ olur ve bunun $\sigma^{-1}$ ile çarpımı $1, 2, 4$ dışındaki her noktayı sabit tutar. @exr:alt-compute dört durumun hepsini bir programla kontrol etmenizi ister.
 
 Teorem aynı zamanda $S_n$'nin normal alt gruplarını da verir.
 
@@ -88,7 +88,7 @@ $n \geq 5$ için $S_n$'nin normal alt grupları yalnızca $\{e\}$, $A_n$ ve $S_n
 ::: proof
 $N$, $S_n$ içinde normal olsun. O zaman $N \cap A_n$, $A_n$ içinde normaldir, dolayısıyla $\{e\}$ ya da $A_n$'dir. $N \cap A_n = A_n$ ise $A_n \subseteq N$ olur ve $A_n$'in indeksi 2 olduğu için $N = A_n$ ya da $N = S_n$ olur.
 
-$N \cap A_n = \{e\}$ ise işaret $N$ üzerinde birebirdir, dolayısıyla $|N| \leq 2$ olur. $N = \{e, t\}$ olsun. O zaman $t$'nin sınıfı $\{t\}$'dir, yani $t$, $S_n$'nin merkezindedir. Ama $n \geq 3$ için $S_n$'nin merkezi aşikârdır. $\sigma \neq e$ ise $b = \sigma(a) \neq a$ olacak biçimde bir $a$ ve $a, b$'den farklı üçüncü bir $c$ noktası seçin. O zaman @eq:alt-relabel uyarınca $(b\ c)\sigma(b\ c)^{-1}$, $a$'yı $c$'ye gönderir, yani $\sigma$ değildir. Demek ki $N = \{e\}$.
+$N \cap A_n = \{e\}$ ise işaret $N$ üzerinde birebirdir, dolayısıyla $|N| \leq 2$ olur. $N = \{e, t\}$ olsun. O zaman $t$'nin sınıfı $\{t\}$'dir, yani $t$, $S_n$'nin merkezindedir. Ama $n \geq 3$ için $S_n$'nin merkezi aşikârdır. $\sigma \neq e$ ise $b = \sigma(a) \neq a$ olacak biçimde bir $a$ ve $a, b$'den farklı üçüncü bir $c$ noktası seçin. O zaman @eq:alt-relabel gereğince $(b\ c)\sigma(b\ c)^{-1}$, $a$'yı $c$'ye gönderir, yani $\sigma$ değildir. Demek ki $N = \{e\}$.
 :::
 
 ::: check chk:alt-simplicity

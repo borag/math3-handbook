@@ -55,7 +55,7 @@ $G = \langle a, b \mid a^2, b^2, (ab)^3 \rangle$ ve $H = \langle a \rangle$ olsu
 | 2 | 3 | 1 |
 | 3 | 2 | 3 |
 
-Her bağıntı sözcüğünün her satırdan okunduğunda o satıra döndüğünü kontrol edebilirsiniz. Örneğin $ababab$ kelimesi 2. satırdan okunduğunda $3, 3, 2, 1, 1, 2$ satırlarını ziyaret eder. Böylece @prop:pres-todd-coxeter uyarınca $[G : H] = 3$. $a^2 = e$ olduğundan $H$ alt grubunun en çok 2 elemanı vardır ve $|G| \leq 6$. $(1\ 2)$ ve $(2\ 3)$ transpozisyonları bağıntıları sağlar ve $S_3$'ü üretir, bu yüzden von Dyck teoremi $|G| \geq 6$ verir. Dolayısıyla $G \cong S_3$. Satırlar üzerinde $a$, $(2\ 3)$ gibi ve $b$, $(1\ 2)$ gibi etki eder: yan kümeler üzerindeki etki $S_3$'ün kendisidir.
+Her bağıntı sözcüğünün her satırdan okunduğunda o satıra döndüğünü kontrol edebilirsiniz. Örneğin $ababab$ kelimesi 2. satırdan okunduğunda $3, 3, 2, 1, 1, 2$ satırlarını ziyaret eder. Böylece @prop:pres-todd-coxeter gereğince $[G : H] = 3$. $a^2 = e$ olduğundan $H$ alt grubunun en çok 2 elemanı vardır ve $|G| \leq 6$. $(1\ 2)$ ve $(2\ 3)$ transpozisyonları bağıntıları sağlar ve $S_3$'ü üretir, bu yüzden von Dyck teoremi $|G| \geq 6$ verir. Dolayısıyla $G \cong S_3$. Satırlar üzerinde $a$, $(2\ 3)$ gibi ve $b$, $(1\ 2)$ gibi etki eder: yan kümeler üzerindeki etki $S_3$'ün kendisidir.
 
 ## Yöntem
 

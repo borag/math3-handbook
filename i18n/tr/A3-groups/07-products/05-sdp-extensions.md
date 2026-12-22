@@ -14,7 +14,7 @@ Bir yarı direkt çarpımda bir normal alt grup $N$ ve $H \cong G/N$ olan bir t�
 $N$ ve $Q$ birer grup olsun. $N' \cong N$ ve $G/N' \cong Q$ olacak biçimde bir $N'$ normal alt grubu olan bir $G$ grubuna $N$'nin $Q$ ile bir **genişleme**si (extension) denir. $N'$'nin $G$ içinde bir tümleyeni varsa genişlemeye **parçalanan genişleme** (split extension) denir.
 :::
 
-Bazı kitaplar $N$ ve $Q$'yu ters sırada koyar ve $Q$'nun $N$ ile genişlemesinden söz eder. @thm:sdp-internal-semidirect uyarınca, $N$'nin $Q$ ile parçalanan genişlemeleri $N \rtimes_\varphi Q$ yarı direkt çarpımlarıdır. Tersine, @thm:sdp-semidirect-group uyarınca her $N \rtimes_\varphi Q$ bir parçalanan genişlemedir. Yani bir parçalanan genişleme, $\varphi \colon Q \to \operatorname{Aut}(N)$ homomorfizmasıyla belirlenir ve iki genişlemenin ne zaman aynı grubu verdiğini @sec:sdp-classify söyler.
+Bazı kitaplar $N$ ve $Q$'yu ters sırada koyar ve $Q$'nun $N$ ile genişlemesinden söz eder. @thm:sdp-internal-semidirect gereğince, $N$'nin $Q$ ile parçalanan genişlemeleri $N \rtimes_\varphi Q$ yarı direkt çarpımlarıdır. Tersine, @thm:sdp-semidirect-group gereğince her $N \rtimes_\varphi Q$ bir parçalanan genişlemedir. Yani bir parçalanan genişleme, $\varphi \colon Q \to \operatorname{Aut}(N)$ homomorfizmasıyla belirlenir ve iki genişlemenin ne zaman aynı grubu verdiğini @sec:sdp-classify söyler.
 
 ::: example ex:sdp-extensions (Küçük grupların genişlemeleri)
 1. *$\mathbb{Z}/2$'nin $\mathbb{Z}/2$ ile genişlemeleri.* Mertebesi 4 olan bir grubun mertebesi 2 olan bir alt grubu vardır ve mertebesi 4 olan her grup değişmeli olduğundan bu alt grup normaldir. Yani genişlemeler $\mathbb{Z}/4$ ve $V_4$'tür. $V_4 \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ grubu parçalanır, $\mathbb{Z}/4$ parçalanmaz.
@@ -56,7 +56,7 @@ Teoremi bu kitapta ispatlamıyoruz. @exr:sdp-schur-zassenhaus-abelian, $N$ deği
 ::: example ex:sdp-order-12 (Mertebesi 3 olan normal alt grubu bulunan, mertebesi 12 olan gruplar)
 $|G| = 12$ olsun ve Sylow 3-alt grubu $N$ normal olsun. Mertebesi 4 olan bir Sylow 2-alt grubu $H$, $N$ ile yalnızca $\{e\}$'de kesişir, yani teoremin öngördüğü gibi bir tümleyendir. Böylece $H \cong \mathbb{Z}/4$ ya da $H \cong V_4$ için $G \cong \mathbb{Z}/3 \rtimes_\varphi H$ olur ve $\varphi \colon H \to \operatorname{Aut}(\mathbb{Z}/3) \cong \{\pm 1\}$ olur.
 1. $\varphi$ aşikâr olduğunda $\mathbb{Z}/12$ ve $\mathbb{Z}/3 \times V_4 \cong \mathbb{Z}/6 \times \mathbb{Z}/2$ elde ederiz.
-2. $H = V_4$ için aşikâr olmayan üç $\varphi$ homomorfizması vardır ve $V_4$'ün otomorfizmaları bunları permüte eder. Bu yüzden @prop:sdp-isomorphic-twists uyarınca bunlar tek bir grup verir. Bu grup $D_6 \cong S_3 \times \mathbb{Z}/2$'dir (@prop:sdp-hexagon), çünkü $D_6$'nın mertebesi 3 olan normal alt grubu $\langle r^2 \rangle$ ve tümleyeni $\{e, r^3, s, r^3 s\} \cong V_4$ vardır.
+2. $H = V_4$ için aşikâr olmayan üç $\varphi$ homomorfizması vardır ve $V_4$'ün otomorfizmaları bunları permüte eder. Bu yüzden @prop:sdp-isomorphic-twists gereğince bunlar tek bir grup verir. Bu grup $D_6 \cong S_3 \times \mathbb{Z}/2$'dir (@prop:sdp-hexagon), çünkü $D_6$'nın mertebesi 3 olan normal alt grubu $\langle r^2 \rangle$ ve tümleyeni $\{e, r^3, s, r^3 s\} \cong V_4$ vardır.
 3. $H = \mathbb{Z}/4$ ve $\varphi_1(x) = -x$ için mertebesi 4 olan altı elemanı bulunan bir grup elde ederiz (@exr:sdp-compute). Bu grup, mertebesi 4 olan elemanı bulunmayan $D_6$ değildir.
 Mertebesi 12 olan beşinci grup $A_4$'ün dört Sylow 3-alt grubu vardır, bu yüzden bu listede yer almaz.
 :::

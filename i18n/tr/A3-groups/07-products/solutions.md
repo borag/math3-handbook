@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:sdp-internal
 1. $\mathbb{Z}/12$ değişmeli olduğu için $\langle 4 \rangle = \{0, 4, 8\}$ ve $\langle 3 \rangle = \{0, 3, 6, 9\}$ normaldir. Yalnızca $0$ içinde kesişirler, bu yüzden toplamlarının $3 \cdot 4 = 12$ elemanı vardır ve toplam $\mathbb{Z}/12$ grubunun tamamıdır. Çarpım $\mathbb{Z}/3 \times \mathbb{Z}/4$ olur.
 2. $\langle 3 \rangle = \{1, 3\}$ ve $\langle 5 \rangle = \{1, 5\}$ yalnızca $1$ içinde kesiştiği ve $3 \cdot 5 = 15 \equiv 7$ olduğu için $U(8) = \langle 3 \rangle \times \langle 5 \rangle$ olur. $\langle 3 \rangle$ ve $\langle 7 \rangle$ ikilisi de işe yarar.
-3. @cor:act-order-p-squared uyarınca mertebesi 4 olan bir grup değişmelidir ve mertebesi 2 olan bir grup devirlidir. Bu yüzden $H \times K$ değişmelidir, oysa $D_4$ değişmeli değildir, çünkü $s r s^{-1} = r^{-1} \neq r$.
+3. @cor:act-order-p-squared gereğince mertebesi 4 olan bir grup değişmelidir ve mertebesi 2 olan bir grup devirlidir. Bu yüzden $H \times K$ değişmelidir, oysa $D_4$ değişmeli değildir, çünkü $s r s^{-1} = r^{-1} \neq r$.
 :::
 
 ::: answer chk:sdp-semidirect
@@ -47,8 +47,8 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:sdp-orders
-1. @prop:sdp-order-lcm uyarınca $(1, 1)$ elemanının mertebesi $\operatorname{lcm}(4, 6) = 12$, $(2, 3)$ elemanının mertebesi $\operatorname{lcm}(2, 2) = 2$, $(3, 2)$ elemanının mertebesi $\operatorname{lcm}(4, 3) = 12$'dir. Her mertebe $\operatorname{lcm}(4, 6)$ sayısını böldüğü için en büyük mertebe $12$'dir.
-2. Hayır: $\mathbb{Z}/2 \times \mathbb{Z}/4$ grubunun her elemanının mertebesi en çok 4'tür. Evet: $\gcd(4, 9) = 1$, bu yüzden @thm:sdp-crt uyarınca $\mathbb{Z}/4 \times \mathbb{Z}/9 \cong \mathbb{Z}/36$.
+1. @prop:sdp-order-lcm gereğince $(1, 1)$ elemanının mertebesi $\operatorname{lcm}(4, 6) = 12$, $(2, 3)$ elemanının mertebesi $\operatorname{lcm}(2, 2) = 2$, $(3, 2)$ elemanının mertebesi $\operatorname{lcm}(4, 3) = 12$'dir. Her mertebe $\operatorname{lcm}(4, 6)$ sayısını böldüğü için en büyük mertebe $12$'dir.
+2. Hayır: $\mathbb{Z}/2 \times \mathbb{Z}/4$ grubunun her elemanının mertebesi en çok 4'tür. Evet: $\gcd(4, 9) = 1$, bu yüzden @thm:sdp-crt gereğince $\mathbb{Z}/4 \times \mathbb{Z}/9 \cong \mathbb{Z}/36$.
 3. $((1\ 2\ 3), 1)$ elemanının mertebesi $\operatorname{lcm}(3, 2) = 6$'dır.
 :::
 
@@ -79,9 +79,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sdp-dihedral-product
-1. $r^2$ elemanının mertebesi $m$'dir ve $H = \{r^{2i}, r^{2i} s : 0 \leq i < m\}$ kümesinin $2m$ elemanı vardır. $\langle r^2 \rangle$ alt grubunun $H$ içindeki indeksi 2'dir ve $s r^2 s^{-1} = r^{-2}$. Demek ki $H = \langle r^2 \rangle \rtimes \langle s \rangle$ ve $s$ tersini alarak etki eder; @prop:sdp-dihedral ve @thm:sdp-internal-semidirect uyarınca $H \cong D_m$.
-2. $H$ alt grubunun indeksi 2'dir, bu yüzden @prop:hom-index-two uyarınca normaldir. $r^m$ elemanı $r$ ile değişir ve $r^{2m} = e$ olduğu için $s r^m s^{-1} = r^{-m} = r^m$. Demek ki $K$ merkezîdir, dolayısıyla normaldir. $r^m = r^{2i}$ olsaydı $2m$ sayısı $m - 2i$ sayısını bölerdi ve bu sayı tektir. Demek ki $r^m \notin H$ ve $H \cap K = \{e\}$.
-3. $|HK| = 2m \cdot 2 = |D_n|$, bu yüzden $D_n$, $H$ ile $K$ gruplarının iç direkt çarpımıdır ve @thm:sdp-internal-direct uyarınca $D_n \cong D_m \times \mathbb{Z}/2$. $m$ çift olduğunda $r^m$, $r$ elemanının çift bir kuvvetidir, bu yüzden $K \subseteq H$.
+1. $r^2$ elemanının mertebesi $m$'dir ve $H = \{r^{2i}, r^{2i} s : 0 \leq i < m\}$ kümesinin $2m$ elemanı vardır. $\langle r^2 \rangle$ alt grubunun $H$ içindeki indeksi 2'dir ve $s r^2 s^{-1} = r^{-2}$. Demek ki $H = \langle r^2 \rangle \rtimes \langle s \rangle$ ve $s$ tersini alarak etki eder; @prop:sdp-dihedral ve @thm:sdp-internal-semidirect gereğince $H \cong D_m$.
+2. $H$ alt grubunun indeksi 2'dir, bu yüzden @prop:hom-index-two gereğince normaldir. $r^m$ elemanı $r$ ile değişir ve $r^{2m} = e$ olduğu için $s r^m s^{-1} = r^{-m} = r^m$. Demek ki $K$ merkezîdir, dolayısıyla normaldir. $r^m = r^{2i}$ olsaydı $2m$ sayısı $m - 2i$ sayısını bölerdi ve bu sayı tektir. Demek ki $r^m \notin H$ ve $H \cap K = \{e\}$.
+3. $|HK| = 2m \cdot 2 = |D_n|$, bu yüzden $D_n$, $H$ ile $K$ gruplarının iç direkt çarpımıdır ve @thm:sdp-internal-direct gereğince $D_n \cong D_m \times \mathbb{Z}/2$. $m$ çift olduğunda $r^m$, $r$ elemanının çift bir kuvvetidir, bu yüzden $K \subseteq H$.
 :::
 
 ::: solution exr:sdp-compute
@@ -92,7 +92,7 @@ reviewed_by: ""
 
 ::: solution exr:sdp-aut-v4
 1. Bir otomorfizma mertebeleri korur, bu yüzden mertebesi 2 olan üç elemanı kendi içlerine gönderir. Bu görüntülerle belirlenir, bu yüzden $\operatorname{Aut}(V_4)$, $S_3$ içine gömülür. Tersine, $\{a, b, c\}$ kümesinin farklı iki elemanının çarpımı üçüncüsüdür. $\pi(e) = e$ olan bir $\pi$ permütasyonu bu kuralı korur, bu yüzden bir homomorfizmadır. Dolayısıyla $\operatorname{Aut}(V_4) \cong S_3$.
-2. @chk:sdp-extensions uyarınca $S_4 \cong V \rtimes_\varphi H$ ve $H$, 4'ün sabitleyeni olup eşlemeyle etki eder. $h \in H$ elemanı $(1\ 2)(3\ 4)$ ile değişiyorsa $(h(1)\ h(2))(h(3)\ 4) = (1\ 2)(3\ 4)$ olur, bu yüzden $h(3) = 3$. Aynı biçimde $h$, 2 ve 1'i sabitler, yani $h = e$. Demek ki $H \to \operatorname{Aut}(V)$ birebirdir ve iki grubun da mertebesi 6 olduğu için örtendir.
+2. @chk:sdp-extensions gereğince $S_4 \cong V \rtimes_\varphi H$ ve $H$, 4'ün sabitleyeni olup eşlemeyle etki eder. $h \in H$ elemanı $(1\ 2)(3\ 4)$ ile değişiyorsa $(h(1)\ h(2))(h(3)\ 4) = (1\ 2)(3\ 4)$ olur, bu yüzden $h(3) = 3$. Aynı biçimde $h$, 2 ve 1'i sabitler, yani $h = e$. Demek ki $H \to \operatorname{Aut}(V)$ birebirdir ve iki grubun da mertebesi 6 olduğu için örtendir.
 :::
 
 ::: solution exr:sdp-wreath-action
@@ -104,13 +104,13 @@ $(g \, \varphi_\sigma(g'), \sigma\tau)$ çarpımının $\sigma\tau(i)$ yerindeki
 :::
 
 ::: solution exr:sdp-normal-sylow
-$Q$, mertebesi $q^b$ olan bir Sylow $q$-alt grubu olsun. Lagrange teoremi uyarınca $|P \cap Q|$ hem $|P|$ hem $q^b$ sayısını böler, bu yüzden $P \cap Q = \{e\}$. $P$ normal olduğu için $PQ$ bir alt gruptur ve @prop:cos-product-formula uyarınca mertebesi $|P||Q| = |G|$'dir. Demek ki $Q$ bir tümleyendir. $|G| = p^a q$ için $G \cong P \rtimes \mathbb{Z}/q$.
+$Q$, mertebesi $q^b$ olan bir Sylow $q$-alt grubu olsun. Lagrange teoremi uyarınca $|P \cap Q|$ hem $|P|$ hem $q^b$ sayısını böler, bu yüzden $P \cap Q = \{e\}$. $P$ normal olduğu için $PQ$ bir alt gruptur ve @prop:cos-product-formula gereğince mertebesi $|P||Q| = |G|$'dir. Demek ki $Q$ bir tümleyendir. $|G| = p^a q$ için $G \cong P \rtimes \mathbb{Z}/q$.
 :::
 
 ::: solution exr:sdp-cube-rotations
 1. $-I$ her matrisle değişir ve $\det(-I) = (-1)^3 = -1$.
 2. $R$, $\det \colon B_3 \to \{\pm 1\}$ dönüşümünün çekirdeğidir, bu yüzden indeksi 2 olan normal bir alt gruptur. $\{I, -I\}$ alt grubu merkezîdir, bu yüzden normaldir. $\det(-I) = -1$ olduğu için $R$ ile yalnızca $I$ içinde kesişir. Demek ki $|R \{\pm I\}| = 24 \cdot 2 = 48 = |B_3|$ ve @def:sdp-internal-direct sağlanır.
-3. @thm:sdp-internal-direct uyarınca $B_3 \cong R \times \mathbb{Z}/2 \cong S_4 \times \mathbb{Z}/2$.
+3. @thm:sdp-internal-direct gereğince $B_3 \cong R \times \mathbb{Z}/2 \cong S_4 \times \mathbb{Z}/2$.
 :::
 
 ::: solution exr:sdp-rubik-positions
@@ -122,14 +122,14 @@ $Q$, mertebesi $q^b$ olan bir Sylow $q$-alt grubu olsun. Lagrange teoremi uyarı
 
 ::: solution exr:sdp-coprime-split
 1. $G$ değişmelidir, bu yüzden $(gh)^m = g^m h^m$ olur ve $H$ çarpımlar ve terslerle kapalıdır; $K$ da öyledir. $g \in H \cap K$ ise $g$ elemanının mertebesi $\gcd(m, n) = 1$ sayısını böler, bu yüzden $g = e$.
-2. $g = g^{um + vn} = g^{um} g^{vn}$. $(g^{um})^n = (g^{mn})^u = e$ ve @prop:grp-order-divides uyarınca $(g^{vn})^m = e$ olduğu için $g^{um} \in K$ ve $g^{vn} \in H$.
+2. $g = g^{um + vn} = g^{um} g^{vn}$. $(g^{um})^n = (g^{mn})^u = e$ ve @prop:grp-order-divides gereğince $(g^{vn})^m = e$ olduğu için $g^{um} \in K$ ve $g^{vn} \in H$.
 3. Bir $p$ asalı $|H|$ sayısını bölüyorsa Cauchy teoremi mertebesi $p$ olan bir $h \in H$ verir. O zaman $p$ sayısı $m$ sayısını böler. Demek ki $|H|$ sayısının asal çarpanları yalnızca $m$'nin asal çarpanlarıdır ve $|K|$ sayısının asal çarpanları yalnızca $n$'nin asal çarpanlarıdır. $H \cap K = \{e\}$ ve $HK = G$ olduğu için $|H||K| = mn$ ve dolayısıyla $|H| = m$ ve $|K| = n$.
 :::
 
 ::: solution exr:sdp-projection
 $n \in N$ ve $h \in H$ için,
 $$ (n, e)(e, h)(n, e)^{-1} = (n, h)(n^{-1}, e) = (n \, \varphi_h(n)^{-1}, h) . $$
-Bu eleman, ancak ve ancak $\varphi_h(n) = n$ ise $\{(e, h)\}$ kümesinde yer alır. Demek ki 2, 1'i gerektirir. $\varphi$ aşikâr ise çarpım bileşen bileşen alınır ve $(n, k)(e, h)(n, k)^{-1} = (e, khk^{-1})$ olur, bu yüzden 1, 2'yi gerektirir. İzdüşüm için $(n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), h_1 h_2)$ ve görüntüsü $n_1 \varphi_{h_1}(n_2)$, ancak ve ancak $\varphi$ aşikâr ise bütün seçimler için $n_1 n_2$'ye eşittir. Demek ki 1 ve 3 denktir. $N$'nin kopyası her zaman normaldir, iki kopya $(e, e)$ içinde kesişir ve çarpımları $G$'dir. @def:sdp-internal-direct uyarınca $G$, ancak ve ancak $H$'nin kopyası normal ise, yani $\varphi$ aşikâr ise onların iç direkt çarpımıdır.
+Bu eleman, ancak ve ancak $\varphi_h(n) = n$ ise $\{(e, h)\}$ kümesinde yer alır. Demek ki 2, 1'i gerektirir. $\varphi$ aşikâr ise çarpım bileşen bileşen alınır ve $(n, k)(e, h)(n, k)^{-1} = (e, khk^{-1})$ olur, bu yüzden 1, 2'yi gerektirir. İzdüşüm için $(n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), h_1 h_2)$ ve görüntüsü $n_1 \varphi_{h_1}(n_2)$, ancak ve ancak $\varphi$ aşikâr ise bütün seçimler için $n_1 n_2$'ye eşittir. Demek ki 1 ve 3 denktir. $N$'nin kopyası her zaman normaldir, iki kopya $(e, e)$ içinde kesişir ve çarpımları $G$'dir. @def:sdp-internal-direct gereğince $G$, ancak ve ancak $H$'nin kopyası normal ise, yani $\varphi$ aşikâr ise onların iç direkt çarpımıdır.
 :::
 
 ::: solution exr:sdp-eight-by-two
@@ -140,11 +140,11 @@ Bu eleman, ancak ve ancak $\varphi_h(n) = n$ ise $\{(e, h)\}$ kümesinde yer al�
 :::
 
 ::: solution exr:sdp-many-factors
-$i \neq j$ için $H_i \cap H_j$, $H_i \cap \prod_{l \neq i} H_l = \{e\}$ içinde yer alır, bu yüzden @lem:sdp-commute uyarınca $H_i$ ve $H_j$ elemanları değişir. Dolayısıyla dönüşüm bir homomorfizmadır ve $G = H_1 \cdots H_k$ olduğu için örtendir. $h_1 \cdots h_k = e$ ise $h_i$ öne alındıktan sonra $h_i^{-1} = \prod_{l \neq i} h_l$ olur. Demek ki $h_i \in H_i \cap \prod_{l \neq i} H_l$ ve $h_i = e$. Çekirdek aşikârdır. $V_4 = \{e, a, b, c\}$ içinde $\langle a \rangle$, $\langle b \rangle$ ve $\langle c \rangle$ alt grupları ikişer ikişer $e$ içinde kesişir, ama $\langle a \rangle \times \langle b \rangle \times \langle c \rangle$ grubunun 8 elemanı vardır ve $V_4$ grubunun 4 elemanı vardır.
+$i \neq j$ için $H_i \cap H_j$, $H_i \cap \prod_{l \neq i} H_l = \{e\}$ içinde yer alır, bu yüzden @lem:sdp-commute gereğince $H_i$ ve $H_j$ elemanları değişir. Dolayısıyla dönüşüm bir homomorfizmadır ve $G = H_1 \cdots H_k$ olduğu için örtendir. $h_1 \cdots h_k = e$ ise $h_i$ öne alındıktan sonra $h_i^{-1} = \prod_{l \neq i} h_l$ olur. Demek ki $h_i \in H_i \cap \prod_{l \neq i} H_l$ ve $h_i = e$. Çekirdek aşikârdır. $V_4 = \{e, a, b, c\}$ içinde $\langle a \rangle$, $\langle b \rangle$ ve $\langle c \rangle$ alt grupları ikişer ikişer $e$ içinde kesişir, ama $\langle a \rangle \times \langle b \rangle \times \langle c \rangle$ grubunun 8 elemanı vardır ve $V_4$ grubunun 4 elemanı vardır.
 :::
 
 ::: solution exr:sdp-sylow-symmetric
-1. Eşleme noktaları yeniden adlandırır: $d a d^{-1} = (d(1)\ d(2)\ d(3)) = (4\ 5\ 6) = b$ ve aynı biçimde $d b d^{-1} = c$ ve $d c d^{-1} = a$. $a$, $b$, $c$ devirleri ayrıktır, bu yüzden $N = \langle a, b, c \rangle \cong (\mathbb{Z}/3)^3$ ve $d$, $N$'yi normaller. $N$'nin elemanları her bloğu korur, oysa $d$ ve $d^2$ blokları hareket ettirir, bu yüzden $N \cap \langle d \rangle = \{e\}$. $d$ ile eşleme, @eq:sdp-shuffle içindeki gibi koordinatları blokların 3-devri boyunca kaydırır. @thm:sdp-internal-semidirect uyarınca $P \cong \mathbb{Z}/3 \wr \mathbb{Z}/3$.
+1. Eşleme noktaları yeniden adlandırır: $d a d^{-1} = (d(1)\ d(2)\ d(3)) = (4\ 5\ 6) = b$ ve aynı biçimde $d b d^{-1} = c$ ve $d c d^{-1} = a$. $a$, $b$, $c$ devirleri ayrıktır, bu yüzden $N = \langle a, b, c \rangle \cong (\mathbb{Z}/3)^3$ ve $d$, $N$'yi normaller. $N$'nin elemanları her bloğu korur, oysa $d$ ve $d^2$ blokları hareket ettirir, bu yüzden $N \cap \langle d \rangle = \{e\}$. $d$ ile eşleme, @eq:sdp-shuffle içindeki gibi koordinatları blokların 3-devri boyunca kaydırır. @thm:sdp-internal-semidirect gereğince $P \cong \mathbb{Z}/3 \wr \mathbb{Z}/3$.
 2. $|P| = 3^3 \cdot 3 = 81$. $9!$ içinde $3$ ve $6$ çarpanları birer 3, $9$ çarpanı iki 3 verir, bu yüzden $3^4$, $9!$ sayısını bölen en büyük 3 kuvvetidir.
 3. Önce $d$, sonra $a$ uygulayın: $1 \mapsto 4 \mapsto 7 \mapsto 2 \mapsto 5 \mapsto 8 \mapsto 3 \mapsto 6 \mapsto 9 \mapsto 1$. Demek ki $ad = (1\ 4\ 7\ 2\ 5\ 8\ 3\ 6\ 9)$.
 4. $N$'nin bir $(t, e)$ elemanı, ancak ve ancak karıştırma $t$ elemanını sabitliyorsa, yani $t = (i, i, i)$ ise $d$ ile değişir; bunlar $abc$ elemanının kuvvetleridir. $\sigma \neq e$ olan bir $(t, \sigma)$ elemanı merkezî değildir: $(t, \sigma)(s, e) = (t + \varphi_\sigma(s), \sigma)$ ve $(s, e)(t, \sigma) = (s + t, \sigma)$, $\varphi_\sigma(s) \neq s$ olduğunda farklıdır; örneğin $s = (1, 0, 0)$ için.
@@ -153,7 +153,7 @@ $i \neq j$ için $H_i \cap H_j$, $H_i \cap \prod_{l \neq i} H_l = \{e\}$ içinde
 ::: solution exr:sdp-order-eight
 1. Her $x$ için $x^2 = e$ ise $xy = (xy)^{-1} = y^{-1} x^{-1} = yx$ olur, bu yüzden $G$ değişmelidir. O zaman $G$, $\mathbb{Z}/2$ üzerinde boyutu 3 olan bir vektör uzayıdır, bu yüzden $G \cong (\mathbb{Z}/2)^3$.
 2. $N = \langle a \rangle$ alt grubunun indeksi 2'dir, bu yüzden normaldir ve $G = N \cup bN$. $b$ ile eşleme, $a$ elemanını $N$ içindeki mertebesi 4 olan bir elemana, yani $a$ ya da $a^{-1}$ elemanına götürür. $G/N$ grubunun mertebesi 2 olduğu için $b^2 \in N$. $b^2 = a^{\pm 1}$ ise $b$ elemanının mertebesi 8 olur ve bu durum daha önce ele alındı. Demek ki $b^2 \in \{e, a^2\}$.
-3. $bab^{-1} = a$ ve $b^2 = e$ ise $G = \langle a \rangle \times \langle b \rangle \cong \mathbb{Z}/4 \times \mathbb{Z}/2$. $bab^{-1} = a$ ve $b^2 = a^2$ ise $G$ değişmelidir ve $(ab)^2 = a^2 b^2 = a^4 = e$, bu yüzden $ab$, ilk durumdaki $b$ için yeni bir seçimdir. $bab^{-1} = a^{-1}$ ve $b^2 = e$ ise @prop:sdp-dihedral uyarınca $G \cong \mathbb{Z}/4 \rtimes \mathbb{Z}/2 \cong D_4$. $bab^{-1} = a^{-1}$ ve $b^2 = a^2$ ise $a \mapsto i$, $b \mapsto j$ eşlemesi $Q_8$ grubuna bir izomorfizma verir, çünkü $j i j^{-1} = -i$ ve $j^2 = -1 = i^2$.
+3. $bab^{-1} = a$ ve $b^2 = e$ ise $G = \langle a \rangle \times \langle b \rangle \cong \mathbb{Z}/4 \times \mathbb{Z}/2$. $bab^{-1} = a$ ve $b^2 = a^2$ ise $G$ değişmelidir ve $(ab)^2 = a^2 b^2 = a^4 = e$, bu yüzden $ab$, ilk durumdaki $b$ için yeni bir seçimdir. $bab^{-1} = a^{-1}$ ve $b^2 = e$ ise @prop:sdp-dihedral gereğince $G \cong \mathbb{Z}/4 \rtimes \mathbb{Z}/2 \cong D_4$. $bab^{-1} = a^{-1}$ ve $b^2 = a^2$ ise $a \mapsto i$, $b \mapsto j$ eşlemesi $Q_8$ grubuna bir izomorfizma verir, çünkü $j i j^{-1} = -i$ ve $j^2 = -1 = i^2$.
 :::
 
 ::: solution exr:sdp-schur-zassenhaus-abelian
@@ -165,12 +165,12 @@ $i \neq j$ için $H_i \cap H_j$, $H_i \cap \prod_{l \neq i} H_l = \{e\}$ içinde
 
 ::: solution exr:sdp-order-twelve
 1. @ex:sdp-order-12 içindeki dört grup birbirinden farklıdır. $\mathbb{Z}/12$ devirlidir, $\mathbb{Z}/6 \times \mathbb{Z}/2$ ise değişmelidir ama devirli değildir. $D_6$ değişmeli değildir ve mertebesi 4 olan elemanı yoktur, oysa $\mathbb{Z}/3 \rtimes \mathbb{Z}/4$ grubunun mertebesi 4 olan altı elemanı vardır.
-2. @thm:syl-third uyarınca Sylow 3-alt gruplarının sayısı 1 ya da 4'tür. 4 ise ikişer ikişer $e$ içinde kesişirler ve mertebesi 3 olan 8 eleman verirler. Bir Sylow 2-alt grubunun 4 elemanı vardır ve hiçbirinin mertebesi 3 değildir, bu yüzden kalan 4 elemandan oluşur. Demek ki tektir ve normaldir; ona $V$ diyelim. Bir Sylow 3-alt grubu bir tümleyendir, bu yüzden $G \cong V \rtimes \mathbb{Z}/3$. Etki aşikâr olsaydı $G$ bir direkt çarpım olurdu ve Sylow 3-alt grubu normal olurdu, bu da varsayıma aykırıdır. $\operatorname{Aut}(\mathbb{Z}/4) \cong U(4)$ grubunun mertebesi 2'dir, bu yüzden mertebesi 3 olan elemanı yoktur. Dolayısıyla $V \cong V_4$.
-3. @exr:sdp-aut-v4 uyarınca $\operatorname{Aut}(V_4) \cong S_3$ ve bu grubun birbirinin tersi olan mertebesi 3 olan iki elemanı vardır. Demek ki aşikâr olmayan bir etki üreteci iki 3-devirden birine gönderir ve $\mathbb{Z}/3$ grubunun $\alpha(h) = -h$ tersi alma dönüşümü iki seçimi birbiriyle değiştirir. @prop:sdp-isomorphic-twists uyarınca bunlar izomorf gruplar verir. $A_4$ içinde $V$ normaldir ve tümleyeni $\langle (1\ 2\ 3) \rangle$'tür; $A_4$ değişmeli değildir, bu yüzden $A_4$ bu gruptur.
+2. @thm:syl-third gereğince Sylow 3-alt gruplarının sayısı 1 ya da 4'tür. 4 ise ikişer ikişer $e$ içinde kesişirler ve mertebesi 3 olan 8 eleman verirler. Bir Sylow 2-alt grubunun 4 elemanı vardır ve hiçbirinin mertebesi 3 değildir, bu yüzden kalan 4 elemandan oluşur. Demek ki tektir ve normaldir; ona $V$ diyelim. Bir Sylow 3-alt grubu bir tümleyendir, bu yüzden $G \cong V \rtimes \mathbb{Z}/3$. Etki aşikâr olsaydı $G$ bir direkt çarpım olurdu ve Sylow 3-alt grubu normal olurdu, bu da varsayıma aykırıdır. $\operatorname{Aut}(\mathbb{Z}/4) \cong U(4)$ grubunun mertebesi 2'dir, bu yüzden mertebesi 3 olan elemanı yoktur. Dolayısıyla $V \cong V_4$.
+3. @exr:sdp-aut-v4 gereğince $\operatorname{Aut}(V_4) \cong S_3$ ve bu grubun birbirinin tersi olan mertebesi 3 olan iki elemanı vardır. Demek ki aşikâr olmayan bir etki üreteci iki 3-devirden birine gönderir ve $\mathbb{Z}/3$ grubunun $\alpha(h) = -h$ tersi alma dönüşümü iki seçimi birbiriyle değiştirir. @prop:sdp-isomorphic-twists gereğince bunlar izomorf gruplar verir. $A_4$ içinde $V$ normaldir ve tümleyeni $\langle (1\ 2\ 3) \rangle$'tür; $A_4$ değişmeli değildir, bu yüzden $A_4$ bu gruptur.
 :::
 
 ::: solution exr:sdp-sylow-iterated
 1. $|P_k| = |P_{k-1}|^p \cdot p$. $|P_{k-1}| = p^{e}$ ve $e = 1 + \dots + p^{k-2}$ ise $|P_k| = p^{pe + 1}$ ve $pe + 1 = 1 + p + \dots + p^{k-1}$.
-2. $1, \dots, p^k$ arasında $p^i$ sayısının $p^{k-i}$ tane katı vardır. $p$'nin onu bölen en büyük kuvveti $p^j$ olan bir sayı $i = 1, \dots, j$ için sayılır. Demek ki $(p^k)!$ içindeki $p$'nin üssü $p^{k-1} + \dots + p + 1$'dir. @exr:sdp-wreath-action uyarınca $P_k$, $p^k$ nokta üzerinde sadık etki eder, bu yüzden $S_{p^k}$ içinde bu mertebede bir alt gruptur.
+2. $1, \dots, p^k$ arasında $p^i$ sayısının $p^{k-i}$ tane katı vardır. $p$'nin onu bölen en büyük kuvveti $p^j$ olan bir sayı $i = 1, \dots, j$ için sayılır. Demek ki $(p^k)!$ içindeki $p$'nin üssü $p^{k-1} + \dots + p + 1$'dir. @exr:sdp-wreath-action gereğince $P_k$, $p^k$ nokta üzerinde sadık etki eder, bu yüzden $S_{p^k}$ içinde bu mertebede bir alt gruptur.
 3. Aynı biçimde $n!$ içindeki $p$'nin üssü $\sum_{i \geq 1} \lfloor n / p^i \rfloor$ ve $\lfloor n / p^i \rfloor = \sum_{j \geq i} a_j p^{j - i}$. $i$ üzerinden toplamak $\sum_j a_j (1 + p + \dots + p^{j-1})$ verir. $P_j$ gruplarının çarpımı $\sum_j a_j p^j = n$ nokta kullanır ve mertebesi de budur.
 :::

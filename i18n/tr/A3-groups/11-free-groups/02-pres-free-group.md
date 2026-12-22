@@ -19,7 +19,7 @@ $F(S)$ bir gruptur. Birim elemanı boş kelimedir ve $x_1 \cdots x_n$ kelimesini
 :::
 
 ::: proof
-İndirgenmiş $u, v, w$ için hem $(u \cdot v) \cdot w = \operatorname{red}(\operatorname{red}(u v) w)$ hem de $u \cdot (v \cdot w) = \operatorname{red}(u \operatorname{red}(v w))$, $u v w$ kelimesinin indirgenmiş biçimleridir. @thm:pres-reduced-unique uyarınca bunlar eşittir. Boş kelime $1$, $1 \cdot u = u \cdot 1 = u$ eşitliğini sağlar. $u = x_1 \cdots x_n$ için $x_1 \cdots x_n x_n^{-1} \cdots x_1^{-1}$ kelimesi ortadan dışa doğru $1$'e indirgenir, öteki sıradaki kelime de öyle.
+İndirgenmiş $u, v, w$ için hem $(u \cdot v) \cdot w = \operatorname{red}(\operatorname{red}(u v) w)$ hem de $u \cdot (v \cdot w) = \operatorname{red}(u \operatorname{red}(v w))$, $u v w$ kelimesinin indirgenmiş biçimleridir. @thm:pres-reduced-unique gereğince bunlar eşittir. Boş kelime $1$, $1 \cdot u = u \cdot 1 = u$ eşitliğini sağlar. $u = x_1 \cdots x_n$ için $x_1 \cdots x_n x_n^{-1} \cdots x_1^{-1}$ kelimesi ortadan dışa doğru $1$'e indirgenir, öteki sıradaki kelime de öyle.
 :::
 
 $s \in S$ elemanını uzunluğu 1 olan $s$ kelimesiyle özdeşleriz, böylece $S \subseteq F(S)$ olur. O zaman indirgenmiş bir $x_1 \cdots x_n$ kelimesi, $F(S)$ içinde $x_1 \cdot x_2 \cdots x_n$ çarpımıdır, dolayısıyla $S$, $F(S)$'yi üretir. Bundan sonra noktayı bırakır ve $F(S)$ içindeki çarpımı $uv$ diye yazarız.
@@ -30,7 +30,7 @@ $s \in S$ elemanını uzunluğu 1 olan $s$ kelimesiyle özdeşleriz, böylece $S
 
 ## Cayley çizgesi bir ağaçtır
 
-$F_2$'nin $a$ ve $b$ üreteçlerine göre Cayley çizgesini çizin (@def:cos-cayley-graph). Her $w$ köşesinin dört komşusu vardır: $wa$, $wa^{-1}$, $wb$ ve $wb^{-1}$. $1$'den başlayıp hiç doğrudan geri dönmeyen bir yürüyüş, indirgenmiş bir kelime okur ve bu kelimenin adlandırdığı elemanda biter. İki farklı indirgenmiş kelime iki farklı elemanı adlandırır. Bu yüzden geri dönmeyen bir yürüyüş, daha önce uğradığı bir köşeye bir daha uğramaz ve çizgenin döngüsü yoktur. @prop:cos-cayley-connected uyarınca çizge bağlantılıdır, dolayısıyla @fig:pres-opening içindeki gibi bir ağaçtır. Aynısı $F_k$ için de geçerlidir: Cayley çizgesi, her köşesinin $2k$ komşusu olan bir ağaçtır.
+$F_2$'nin $a$ ve $b$ üreteçlerine göre Cayley çizgesini çizin (@def:cos-cayley-graph). Her $w$ köşesinin dört komşusu vardır: $wa$, $wa^{-1}$, $wb$ ve $wb^{-1}$. $1$'den başlayıp hiç doğrudan geri dönmeyen bir yürüyüş, indirgenmiş bir kelime okur ve bu kelimenin adlandırdığı elemanda biter. İki farklı indirgenmiş kelime iki farklı elemanı adlandırır. Bu yüzden geri dönmeyen bir yürüyüş, daha önce uğradığı bir köşeye bir daha uğramaz ve çizgenin döngüsü yoktur. @prop:cos-cayley-connected gereğince çizge bağlantılıdır, dolayısıyla @fig:pres-opening içindeki gibi bir ağaçtır. Aynısı $F_k$ için de geçerlidir: Cayley çizgesi, her köşesinin $2k$ komşusu olan bir ağaçtır.
 
 ## Evrensel özellik
 
@@ -51,7 +51,7 @@ $G$, bir $T$ alt kümesi tarafından üretilen bir grup olsun. O zaman $F(T)$'ni
 :::
 
 ::: proof
-@thm:pres-universal uyarınca $\varphi(t) = t$ olan bir $\varphi : F(T) \to G$ homomorfizması vardır. Görüntüsü $T$'yi içeren bir alt gruptur, yani $G$'dir. Birinci izomorfizma teoremi (@thm:hom-first-isomorphism) uyarınca $G \cong F(T)/\ker \varphi$ olur.
+@thm:pres-universal gereğince $\varphi(t) = t$ olan bir $\varphi : F(T) \to G$ homomorfizması vardır. Görüntüsü $T$'yi içeren bir alt gruptur, yani $G$'dir. Birinci izomorfizma teoremi (@thm:hom-first-isomorphism) uyarınca $G \cong F(T)/\ker \varphi$ olur.
 :::
 
 ## Rank
@@ -63,7 +63,7 @@ $S$ ve $T$ sonlu kümeler için $F(S) \cong F(T)$ ise $|S| = |T|$ olur.
 :::
 
 ::: proof
-@thm:pres-universal uyarınca $F(S) \to \mathbb{Z}/2$ homomorfizmaları $S \to \mathbb{Z}/2$ fonksiyonlarına karşılık gelir ve bunların sayısı $2^{|S|}$'dir. Bir $\alpha : F(S) \to F(T)$ izomorfizması, $F(T) \to \mathbb{Z}/2$ homomorfizmalarından $F(S) \to \mathbb{Z}/2$ homomorfizmalarına giden $\psi \mapsto \psi \circ \alpha$ ile birebir örten bir fonksiyon verir. Dolayısıyla $2^{|S|} = 2^{|T|}$ ve $|S| = |T|$ olur.
+@thm:pres-universal gereğince $F(S) \to \mathbb{Z}/2$ homomorfizmaları $S \to \mathbb{Z}/2$ fonksiyonlarına karşılık gelir ve bunların sayısı $2^{|S|}$'dir. Bir $\alpha : F(S) \to F(T)$ izomorfizması, $F(T) \to \mathbb{Z}/2$ homomorfizmalarından $F(S) \to \mathbb{Z}/2$ homomorfizmalarına giden $\psi \mapsto \psi \circ \alpha$ ile birebir örten bir fonksiyon verir. Dolayısıyla $2^{|S|} = 2^{|T|}$ ve $|S| = |T|$ olur.
 :::
 
 İkinci bir ispat değişmelileştirmeyi kullanır. $F(S)$'nin değişmelileştirmesi serbest Abel grubu $\mathbb{Z}^{|S|}$'dir (@exr:pres-abelianize-free) ve izomorf grupların değişmelileştirmeleri izomorftur. $\mathbb{Z}^n$'nin rankı @thm:fab-rank-invariant ile iyi tanımlıdır. Aynı fikir, $F_k$'nin $k$'den az elemanla üretilemeyeceğini de gösterir: $m$ üreteci olan bir grubun $\mathbb{Z}/2$'ye en çok $2^m$ homomorfizması vardır.

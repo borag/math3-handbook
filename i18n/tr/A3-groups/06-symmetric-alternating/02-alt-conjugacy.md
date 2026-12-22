@@ -14,7 +14,7 @@ reviewed_by: ""
 $\sigma \in S_n$ olsun. $\sigma$'nın devirlerinin uzunluklarını azalan sırayla yazın ve her sabit noktayı uzunluğu 1 olan bir devir sayın. Toplamı $n$ olan bu pozitif tam sayı listesine $\sigma$'nın **devir tipi** (cycle type) denir. Onu $4 + 3 + 2$ gibi bir toplam olarak yazarız.
 :::
 
-@fig:alt-cycle-arrows içindeki permütasyonun devir tipi $4 + 3 + 2$'dir. $S_5$ içindeki bir transpozisyonun devir tipi $2 + 1 + 1 + 1$'dir. Toplamı $n$ olan ve azalan sırayla yazılmış pozitif tam sayı listesi, $n$ sayısının bir bölüntüsüdür. $n$'nin her bölüntüsü bir permütasyonun devir tipidir: $1, 2, \dots, n$ sayılarını verilen uzunluklarda ardışık bloklara bölün ve her bloğu bir devir olarak döndürün. 5 sayısının yedi bölüntüsü vardır ve bunlar @fig:alt-classes-s5 içindeki yedi kutudur. Devir tipi, @prop:grp-permutation-order uyarınca mertebeyi verir: mertebe, parçaların en küçük ortak katıdır.
+@fig:alt-cycle-arrows içindeki permütasyonun devir tipi $4 + 3 + 2$'dir. $S_5$ içindeki bir transpozisyonun devir tipi $2 + 1 + 1 + 1$'dir. Toplamı $n$ olan ve azalan sırayla yazılmış pozitif tam sayı listesi, $n$ sayısının bir bölüntüsüdür. $n$'nin her bölüntüsü bir permütasyonun devir tipidir: $1, 2, \dots, n$ sayılarını verilen uzunluklarda ardışık bloklara bölün ve her bloğu bir devir olarak döndürün. 5 sayısının yedi bölüntüsü vardır ve bunlar @fig:alt-classes-s5 içindeki yedi kutudur. Devir tipi, @prop:grp-permutation-order gereğince mertebeyi verir: mertebe, parçaların en küçük ortak katıdır.
 
 ## Eşleme noktaları yeniden adlandırır
 
@@ -31,9 +31,9 @@ $S_n$ içindeki iki permütasyon, ancak ve ancak devir tipleri aynıysa eşlenik
 :::
 
 ::: proof
-$\rho = \sigma\tau\sigma^{-1}$ ise @eq:alt-relabel uyarınca $\rho$'nun devirleri, $\tau$'nun yeni etiketli devirleridir ve uzunlukları aynıdır. $\rho$'nun sabit noktaları, $\tau$'nun sabit noktalarının $\sigma$ altındaki görüntüleridir. Yani $\rho$ ve $\tau$ aynı devir tipine sahiptir.
+$\rho = \sigma\tau\sigma^{-1}$ ise @eq:alt-relabel gereğince $\rho$'nun devirleri, $\tau$'nun yeni etiketli devirleridir ve uzunlukları aynıdır. $\rho$'nun sabit noktaları, $\tau$'nun sabit noktalarının $\sigma$ altındaki görüntüleridir. Yani $\rho$ ve $\tau$ aynı devir tipine sahiptir.
 
-Tersine, $\tau$ ve $\rho$ aynı devir tipine sahip olsun. $\tau$'nun devirlerini, sabit noktalar dâhil, en uzundan başlayarak bir satırda art arda yazın. $\rho$'nun devirlerini de onların altına aynı biçimde yazın; böylece $\rho$'nun her devri, aynı uzunluktaki bir $\tau$ devrinin altında durur. $1, \dots, n$ sayılarının her biri her satırda bir kez görünür. $\sigma$, üst satırdaki her sayıyı altındaki sayıya gönderen permütasyon olsun. O zaman $\sigma$, $\tau$'nun her $(a_1\ \dots\ a_k)$ devrini altındaki $(\sigma(a_1)\ \dots\ \sigma(a_k))$ devrine gönderir, dolayısıyla @eq:alt-relabel uyarınca $\sigma\tau\sigma^{-1} = \rho$ olur.
+Tersine, $\tau$ ve $\rho$ aynı devir tipine sahip olsun. $\tau$'nun devirlerini, sabit noktalar dâhil, en uzundan başlayarak bir satırda art arda yazın. $\rho$'nun devirlerini de onların altına aynı biçimde yazın; böylece $\rho$'nun her devri, aynı uzunluktaki bir $\tau$ devrinin altında durur. $1, \dots, n$ sayılarının her biri her satırda bir kez görünür. $\sigma$, üst satırdaki her sayıyı altındaki sayıya gönderen permütasyon olsun. O zaman $\sigma$, $\tau$'nun her $(a_1\ \dots\ a_k)$ devrini altındaki $(\sigma(a_1)\ \dots\ \sigma(a_k))$ devrine gönderir, dolayısıyla @eq:alt-relabel gereğince $\sigma\tau\sigma^{-1} = \rho$ olur.
 :::
 
 Örneğin $S_5$ içinde $\tau = (1\ 2\ 3)(4\ 5)$ ve $\rho = (2\ 5\ 4)(1\ 3)$ olsun. Şöyle yazın:
@@ -51,7 +51,7 @@ Bu tipteki her permütasyonun merkezleyeninin $\prod_k k^{m_k} m_k!$ elemanı va
 :::
 
 ::: proof
-Her $k$ için uzunluğu $k$ olan $m_k$ boş devirli bir şablon yapın; sabit noktalar uzunluğu 1 olan devirler olarak dâhildir. $n$ yeri $1, \dots, n$ ile $n!$ yolun hepsinde doldurmak, bu tipteki her permütasyonu verir. @thm:alt-cycle-decomposition içindeki teklik uyarınca iki doldurma, ancak ve ancak bazı devirlerin başlangıç noktaları ve eşit uzunluktaki devirlerin sırası bakımından farklıysa aynı permütasyonu verir. Uzunluğu $k$ olan her devrin $k$ başlangıç noktası vardır ve uzunluğu $k$ olan $m_k$ devir $m_k!$ sırayla dizilebilir. Böylece her permütasyon tam olarak $\prod_k k^{m_k} m_k!$ doldurmadan gelir ve bu @eq:alt-class-size sonucunu verir. @thm:alt-conjugacy uyarınca bu tipteki permütasyonlar tek bir eşlenik sınıfı oluşturur ve @prop:act-class-size uyarınca büyüklüğü $[S_n : C_{S_n}(\sigma)]$'dır. Yani $|C_{S_n}(\sigma)| = \prod_k k^{m_k} m_k!$ olur.
+Her $k$ için uzunluğu $k$ olan $m_k$ boş devirli bir şablon yapın; sabit noktalar uzunluğu 1 olan devirler olarak dâhildir. $n$ yeri $1, \dots, n$ ile $n!$ yolun hepsinde doldurmak, bu tipteki her permütasyonu verir. @thm:alt-cycle-decomposition içindeki teklik uyarınca iki doldurma, ancak ve ancak bazı devirlerin başlangıç noktaları ve eşit uzunluktaki devirlerin sırası bakımından farklıysa aynı permütasyonu verir. Uzunluğu $k$ olan her devrin $k$ başlangıç noktası vardır ve uzunluğu $k$ olan $m_k$ devir $m_k!$ sırayla dizilebilir. Böylece her permütasyon tam olarak $\prod_k k^{m_k} m_k!$ doldurmadan gelir ve bu @eq:alt-class-size sonucunu verir. @thm:alt-conjugacy gereğince bu tipteki permütasyonlar tek bir eşlenik sınıfı oluşturur ve @prop:act-class-size gereğince büyüklüğü $[S_n : C_{S_n}(\sigma)]$'dır. Yani $|C_{S_n}(\sigma)| = \prod_k k^{m_k} m_k!$ olur.
 :::
 
 $S_5$ için yedi bölüntü, @fig:alt-classes-s5 içindeki sınıfları verir. Büyüklükleri şu toplamı verir:

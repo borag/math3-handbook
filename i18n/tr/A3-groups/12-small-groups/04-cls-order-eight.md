@@ -34,13 +34,13 @@ Beş grubun profilleri şunlardır:
 $$ 1{:}1 \ 2{:}1 \ 4{:}2 \ 8{:}4, \quad 1{:}1 \ 2{:}3 \ 4{:}4, \quad 1{:}1 \ 2{:}7, \quad 1{:}1 \ 2{:}5 \ 4{:}2, \quad 1{:}1 \ 2{:}1 \ 4{:}6 , $$
 Hepsi farklıdır, bu yüzden hiçbir ikisi izomorf değildir. Geriye, 8. mertebeden her $G$ grubunun bunlardan biriyle izomorf olduğunu göstermek kalır.
 
-$G$ değişmeliyse @prop:fab-count-p-power uyarınca $p(3) = 3$ değişmeli gruptan biridir: $\mathbb{Z}/8$, $\mathbb{Z}/4 \times \mathbb{Z}/2$ ve $(\mathbb{Z}/2)^3$. Bunların her biri $3$, $2 + 1$ ve $1 + 1 + 1$ bölüntülerinden birine karşılık gelir.
+$G$ değişmeliyse @prop:fab-count-p-power gereğince $p(3) = 3$ değişmeli gruptan biridir: $\mathbb{Z}/8$, $\mathbb{Z}/4 \times \mathbb{Z}/2$ ve $(\mathbb{Z}/2)^3$. Bunların her biri $3$, $2 + 1$ ve $1 + 1 + 1$ bölüntülerinden birine karşılık gelir.
 
 $G$ değişmeli olmasın. O zaman $G$'nin 8. mertebeden elemanı yoktur, çünkü böyle bir eleman $G$'yi üretirdi. Her eleman $g^2 = e$ sağlamaz, çünkü o zaman $G$ değişmeli olurdu (@exr:grp-exponent-two). Lagrange teoremine göre mertebeler 1, 2 ya da 4'tür, dolayısıyla 4. mertebeden bir $x$ elemanı vardır. $N = \langle x \rangle$ olsun. İndeksi 2'dir, bu yüzden normaldir. $N$ içinde olmayan herhangi bir $y$ alın. O zaman $G = N \cup N y$ olur ve her eleman $0 \leq m < 4$ ve $0 \leq n \leq 1$ için $x^m y^n$ biçimindedir.
 
 $N$ normal olduğundan $y x y^{-1}$ elemanı $N$ içindedir ve 4. mertebedendir, yani $x$ ya da $x^3$'tür. $x$ olsaydı $y$, $x$ ile değişirdi ve $x$ ile $y$, $G$'yi ürettiği için $G$ değişmeli olurdu. Demek ki $y x y^{-1} = x^{-1}$, yani $y x = x^{-1} y$.
 
-@lem:cos-index-two-squares uyarınca $y^2 \in N$. $y^2$ elemanı $y$ ile değişir, bu yüzden $y y^2 y^{-1} = y^2$. Ama $y$ ile eşleme $N$'nin her elemanını tersine götürür, bu yüzden $y^2 = y^{-2}$ ve $y^4 = e$ olur. $N$ içinde kendi tersine eşit olan elemanlar $e$ ve $x^2$'dir. Böylece iki durum vardır.
+@lem:cos-index-two-squares gereğince $y^2 \in N$. $y^2$ elemanı $y$ ile değişir, bu yüzden $y y^2 y^{-1} = y^2$. Ama $y$ ile eşleme $N$'nin her elemanını tersine götürür, bu yüzden $y^2 = y^{-2}$ ve $y^4 = e$ olur. $N$ içinde kendi tersine eşit olan elemanlar $e$ ve $x^2$'dir. Böylece iki durum vardır.
 
 1. *$y^2 = e$.* $x^4 = e$, $y^2 = e$ ve $y x = x^{-1} y$ kuralları, $x^m y^n$ biçimindeki herhangi iki elemanın çarpımını $x^{m'} y^{n'}$ biçiminde verir. $D_4$'ün $r$ ve $s$ elemanları da aynı üç kuralı sağlar (@prop:pres-dihedral). Bu yüzden $x^m y^n \mapsto r^m s^n$ dönüşümü çarpımları korur ve birebir örtendir, yani $G \cong D_4$.
 2. *$y^2 = x^2$.* Kurallar şimdi $x^4 = e$, $y^2 = x^2$ ve $y x = x^{-1} y$'dir. $Q_8$'de $i$ ve $j$ elemanları bunları sağlar: $i^4 = 1$, $j^2 = -1 = i^2$ ve $j i = -k = i^{-1} j$, çünkü $i^{-1} j = -ij = -k$. 1. durumdaki gibi $x^m y^n \mapsto i^m j^n$ bir izomorfizmadır ve $G \cong Q_8$.

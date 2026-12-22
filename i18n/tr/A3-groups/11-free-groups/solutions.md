@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:pres-words
 1. $a b b^{-1} a^{-1} b$ kelimesi önce $a a^{-1} b$ kelimesine, sonra $b$ kelimesine indirgenir. $a^{-1} b a b^{-1} b a^{-1}$ kelimesi önce $a^{-1} b a a^{-1}$ kelimesine, sonra $a^{-1} b$ kelimesine indirgenir.
-2. $w$ kelimesinin bir temel indirgemesi bir $x x^{-1}$ çiftini siler. Aynı adım, $w^{-1}$ kelimesinden aynadaki yerde $x x^{-1}$ çiftini siler. Böylece $w$ için her indirgeme zinciri $w^{-1}$ için bir indirgeme zinciri verir ve indirgenmiş biçimler @thm:pres-reduced-unique uyarınca birbirinin tersidir.
+2. $w$ kelimesinin bir temel indirgemesi bir $x x^{-1}$ çiftini siler. Aynı adım, $w^{-1}$ kelimesinden aynadaki yerde $x x^{-1}$ çiftini siler. Böylece $w$ için her indirgeme zinciri $w^{-1}$ için bir indirgeme zinciri verir ve indirgenmiş biçimler @thm:pres-reduced-unique gereğince birbirinin tersidir.
 3. İlk harf için 4 seçenek vardır. İkinci harf için 3 seçenek vardır, çünkü ikinci harf birincinin tersi olmamalıdır. Yani 12 kelime vardır.
 :::
 
@@ -116,7 +116,7 @@ $F(S)$'nin evrensel özelliği, $\iota$ üzerine uygulandığında $x \in S$ iç
 :::
 
 ::: solution exr:pres-rank-abelianize
-Bir $\theta : F(S) \to F(T)$ izomorfizması komütatörleri komütatörlere gönderir. Yani $\theta(F(S)') = F(T)'$ olur ve $\theta$ bir $F(S) / F(S)' \to F(T) / F(T)'$ izomorfizması doğurur. @exr:pres-abelianize-free uyarınca bu gruplar $\mathbb{Z}^{|S|}$ ve $\mathbb{Z}^{|T|}$ gruplarıdır. @thm:fab-rank-invariant uyarınca $|S| = |T|$ olur.
+Bir $\theta : F(S) \to F(T)$ izomorfizması komütatörleri komütatörlere gönderir. Yani $\theta(F(S)') = F(T)'$ olur ve $\theta$ bir $F(S) / F(S)' \to F(T) / F(T)'$ izomorfizması doğurur. @exr:pres-abelianize-free gereğince bu gruplar $\mathbb{Z}^{|S|}$ ve $\mathbb{Z}^{|T|}$ gruplarıdır. @thm:fab-rank-invariant gereğince $|S| = |T|$ olur.
 :::
 
 ::: solution exr:pres-index-two
@@ -130,7 +130,7 @@ Her birinin rankı 3'tür. @eq:pres-schreier-rank, $n = 2$ ve $k = 2$ için bunu
 :::
 
 ::: solution exr:pres-commutator-infinite
-1. $\varphi$, $\mathbb{Z}^2$'ye giden dönüşüm olsun. $\mathbb{Z}^2$ değişmeli olduğundan $F_2' \subseteq \ker \varphi$ olur. @exr:pres-abelianize-free uyarınca doğan $F_2 / F_2' \to \mathbb{Z}^2$ dönüşümü bir izomorfizmadır, dolayısıyla $\ker \varphi = F_2'$.
+1. $\varphi$, $\mathbb{Z}^2$'ye giden dönüşüm olsun. $\mathbb{Z}^2$ değişmeli olduğundan $F_2' \subseteq \ker \varphi$ olur. @exr:pres-abelianize-free gereğince doğan $F_2 / F_2' \to \mathbb{Z}^2$ dönüşümü bir izomorfizmadır, dolayısıyla $\ker \varphi = F_2'$.
 2. Birinci izomorfizma teoremi gereğince $N g$ yan kümeleri $\varphi(g) \in \mathbb{Z}^2$ noktalarına karşılık gelir. $a$ oku $N g$ yan kümesinden $N g a$ yan kümesine, yani $(i, j)$ noktasından $(i + 1, j)$ noktasına gider. $b$ oku $(i, j)$ noktasından $(i, j + 1)$ noktasına gider. Bu, @fig:pres-z2-cells içindeki ızgaradır.
 3. Ağaç olarak $j = 0$ yatay doğrusunu ve bütün düşey doğruları alın. Bu ağaç tüm köşeleri birleştirir ve döngüsü yoktur. @prop:pres-schreier-index ispatı sonluluğu yalnızca okları saymak için kullanır. Yani $N$ serbesttir ve tabanı $B$, ağaç dışındaki her $e$ oku için $\gamma_e$ elemanlarından oluşur. Bunlar $j \neq 0$ olan yatay oklardır ve sonsuz sayıdadır. Evrensel özellik gereğince bir $N \to \mathbb{Z}/2$ homomorfizması herhangi bir $B \to \mathbb{Z}/2$ dönüşümüdür, yani sonsuz sayıda homomorfizma vardır. $m$ elemanla üretilen bir grubun $\mathbb{Z}/2$'ye en çok $2^m$ homomorfizması vardır. Yani $N$ sonlu üreteçli değildir.
 :::

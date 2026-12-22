@@ -38,7 +38,7 @@ serisi, $G_1$'in $r + 1$ uzunluğunda bir bileşim serisidir. Tümevarım hipote
 
 1. $G \supseteq G_1 \supseteq G_2 \supseteq \dots \supseteq G_m$;
 2. $G \supseteq G_1 \supseteq K_0 \supseteq \dots \supseteq K_r$, $G_1$ için tümevarım hipoteziyle;
-3. $G \supseteq H_1 \supseteq K_0 \supseteq \dots \supseteq K_r$, çünkü @eq:jh-diamond uyarınca 2. serinin ilk iki çarpanı $G/G_1$ ve $G_1/K$, 3. serinin ikinci ve birinci çarpanları olan $H_1/K$ ve $G/H_1$ ile izomorftur;
+3. $G \supseteq H_1 \supseteq K_0 \supseteq \dots \supseteq K_r$, çünkü @eq:jh-diamond gereğince 2. serinin ilk iki çarpanı $G/G_1$ ve $G_1/K$, 3. serinin ikinci ve birinci çarpanları olan $H_1/K$ ve $G/H_1$ ile izomorftur;
 4. $G \supseteq H_1 \supseteq H_2 \supseteq \dots \supseteq H_n$, $H_1$ için tümevarım hipoteziyle.
 
 Böylece birinci seri sonuncuya denktir.

@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Evet, çünkü $2(a + b) = 2a + 2b$. Çekirdek $\{0\}$, görüntü $2\mathbb{Z}$'dir.
 2. Hayır. $(AB)^{\mathsf T} = B^{\mathsf T}A^{\mathsf T}$ ve bu genel olarak $A^{\mathsf T}B^{\mathsf T}$'den farklıdır. $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ ve $B = A^{\mathsf T}$ için $(AB)^{\mathsf T} = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ ama $A^{\mathsf T}B^{\mathsf T} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$.
 3. Çekirdek $\{0, 6, 12\}$'dir ve görüntü $\mathbb{Z}/6$'nın tamamıdır. Gerçekten de $18 = 3 \cdot 6$.
-4. @eq:hom-count uyarınca görüntünün mertebesi 6'yı böler. Örten bir dönüşümün görüntüsünün mertebesi 4 olurdu ve 4, 6'yı bölmez.
+4. @eq:hom-count gereğince görüntünün mertebesi 6'yı böler. Örten bir dönüşümün görüntüsünün mertebesi 4 olurdu ve 4, 6'yı bölmez.
 :::
 
 ::: answer chk:hom-automorphisms
@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:hom-normal
 1. $\langle r^2 \rangle$ merkezdir, bu yüzden normaldir. $\langle s \rangle$ normal değildir: $rsr^{-1} = r^2 s$.
-2. $Q_8$ içinde indeksi 2'dir, bu yüzden @prop:hom-index-two uyarınca normaldir.
+2. $Q_8$ içinde indeksi 2'dir, bu yüzden @prop:hom-index-two gereğince normaldir.
 3. $gNg^{-1}$, $N$'nin $c_g$ otomorfizması altındaki görüntüsüdür, bu yüzden $|N|$ elemanlı bir alt gruptur. Bu alt grup $N$ olmak zorundadır.
 :::
 
@@ -96,7 +96,7 @@ $Z = Z(G)$ olsun ve $gZ$, $G/Z$'yi üretsin. $G$'nin her elemanı bir $g^k Z$ ya
 :::
 
 ::: solution exr:hom-commutator-dn
-@ex:hom-commutators örneğine göre $D_n'$, $r^2$'yi içerir, dolayısıyla $\langle r^2 \rangle$'yi içerir. Tersine, $\langle r^2 \rangle$ normaldir: devirli $\langle r \rangle$ grubunun bir alt grubudur ve $s r^{2} s^{-1} = r^{-2}$. Bölümde $r$ ve $s$'nin yan kümeleri değişir, çünkü $rs = sr^{-1} = sr \cdot r^{-2}$. Bölümü üretirler, bu yüzden bölüm değişmelidir ve @prop:hom-abelianization uyarınca $D_n' \subseteq \langle r^2 \rangle$. Tek $n$ için $r^2$, $\langle r \rangle$'yi üretir, bu yüzden $D_n/D_n'$'nin mertebesi 2'dir. Çift $n$ için $\langle r^2 \rangle$'nin mertebesi $n/2$'dir ve $D_n/D_n'$'nin mertebesi 4'tür.
+@ex:hom-commutators örneğine göre $D_n'$, $r^2$'yi içerir, dolayısıyla $\langle r^2 \rangle$'yi içerir. Tersine, $\langle r^2 \rangle$ normaldir: devirli $\langle r \rangle$ grubunun bir alt grubudur ve $s r^{2} s^{-1} = r^{-2}$. Bölümde $r$ ve $s$'nin yan kümeleri değişir, çünkü $rs = sr^{-1} = sr \cdot r^{-2}$. Bölümü üretirler, bu yüzden bölüm değişmelidir ve @prop:hom-abelianization gereğince $D_n' \subseteq \langle r^2 \rangle$. Tek $n$ için $r^2$, $\langle r \rangle$'yi üretir, bu yüzden $D_n/D_n'$'nin mertebesi 2'dir. Çift $n$ için $\langle r^2 \rangle$'nin mertebesi $n/2$'dir ve $D_n/D_n'$'nin mertebesi 4'tür.
 :::
 
 ::: solution exr:hom-homs-z6-z4
@@ -129,15 +129,15 @@ $g \mapsto c_g$ dönüşümü $G$'den $\operatorname{Inn}(G)$ üzerine bir homom
 :::
 
 ::: solution exr:hom-aut-cyclic-proof
-Her $\mu_k$ bir homomorfizmadır, çünkü $k(a + b) = ka + kb$. $k$, tersi $l$ olan tersinir bir elemansa $\mu_l$, $\mu_k$'nin tersidir, bu yüzden $\mu_k$ bir otomorfizmadır. Ayrıca $\mu_k \mu_l = \mu_{kl}$, bu yüzden $k \mapsto \mu_k$, $U(n)$'den $\operatorname{Aut}(\mathbb{Z}/n)$'ye bir homomorfizmadır. Birebirdir, çünkü $\mu_k(1) = k$. Örtendir: $\varphi$ bir otomorfizma ve $k = \varphi(1)$ olsun. O zaman @prop:hom-basic uyarınca $\varphi(a) = \varphi(a \cdot 1) = ak$, yani $\varphi = \mu_k$. $\varphi$ örten olduğundan $k$, $\mathbb{Z}/n$'yi üretir, bu yüzden @cor:cos-generators uyarınca $\gcd(k, n) = 1$ ve $k$ tersinir bir elemandır.
+Her $\mu_k$ bir homomorfizmadır, çünkü $k(a + b) = ka + kb$. $k$, tersi $l$ olan tersinir bir elemansa $\mu_l$, $\mu_k$'nin tersidir, bu yüzden $\mu_k$ bir otomorfizmadır. Ayrıca $\mu_k \mu_l = \mu_{kl}$, bu yüzden $k \mapsto \mu_k$, $U(n)$'den $\operatorname{Aut}(\mathbb{Z}/n)$'ye bir homomorfizmadır. Birebirdir, çünkü $\mu_k(1) = k$. Örtendir: $\varphi$ bir otomorfizma ve $k = \varphi(1)$ olsun. O zaman @prop:hom-basic gereğince $\varphi(a) = \varphi(a \cdot 1) = ak$, yani $\varphi = \mu_k$. $\varphi$ örten olduğundan $k$, $\mathbb{Z}/n$'yi üretir, bu yüzden @cor:cos-generators gereğince $\gcd(k, n) = 1$ ve $k$ tersinir bir elemandır.
 :::
 
 ::: solution exr:hom-no-onto-q8-z4
-$\varphi : Q_8 \to \mathbb{Z}/4$ örten olsun. @eq:hom-count uyarınca çekirdeğin mertebesi 2'dir. $Q_8$ içinde mertebesi 2 olan tek eleman $-1$'dir, bu yüzden çekirdek $\{1, -1\}$'dir. O zaman birinci izomorfizma teoremine göre $\mathbb{Z}/4 \cong Q_8/\{1, -1\}$. Ama $Q_8/\{1, -1\}$'in her elemanının karesi birim elemandır (@chk:hom-quotients), $\mathbb{Z}/4$ içindeki $1$'in karesi değildir. Bu bir çelişkidir.
+$\varphi : Q_8 \to \mathbb{Z}/4$ örten olsun. @eq:hom-count gereğince çekirdeğin mertebesi 2'dir. $Q_8$ içinde mertebesi 2 olan tek eleman $-1$'dir, bu yüzden çekirdek $\{1, -1\}$'dir. O zaman birinci izomorfizma teoremine göre $\mathbb{Z}/4 \cong Q_8/\{1, -1\}$. Ama $Q_8/\{1, -1\}$'in her elemanının karesi birim elemandır (@chk:hom-quotients), $\mathbb{Z}/4$ içindeki $1$'in karesi değildir. Bu bir çelişkidir.
 :::
 
 ::: solution exr:hom-squares
-Bir karenin eşleniği bir karedir: $gx^2g^{-1} = (gxg^{-1})^2$. Yani $g$ ile eşleme $G^2$'nin üreteçlerini $G^2$ içine gönderir ve $G^2$, @prop:hom-abelianization ispatındaki gibi normaldir. $G/G^2$ içinde $(aG^2)^2 = a^2G^2 = G^2$, bu yüzden her eleman kendi tersidir. Her elemanı kendi tersi olan bir grup değişmelidir: $ab = (ab)^{-1} = b^{-1}a^{-1} = ba$. Yani $G/G^2$ değişmelidir ve @prop:hom-abelianization uyarınca $G' \subseteq G^2$.
+Bir karenin eşleniği bir karedir: $gx^2g^{-1} = (gxg^{-1})^2$. Yani $g$ ile eşleme $G^2$'nin üreteçlerini $G^2$ içine gönderir ve $G^2$, @prop:hom-abelianization ispatındaki gibi normaldir. $G/G^2$ içinde $(aG^2)^2 = a^2G^2 = G^2$, bu yüzden her eleman kendi tersidir. Her elemanı kendi tersi olan bir grup değişmelidir: $ab = (ab)^{-1} = b^{-1}a^{-1} = ba$. Yani $G/G^2$ değişmelidir ve @prop:hom-abelianization gereğince $G' \subseteq G^2$.
 :::
 
 ::: solution exr:hom-noether-operators

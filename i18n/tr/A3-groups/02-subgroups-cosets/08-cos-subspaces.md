@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Alt uzaylar ve yan kümeleri {#sec:cos-subspaces-link link=A2}
 
-Bu kısım bölümü A2'deki bölüm uzaylarına bağlar ve kitabın geri kalanı ona dayanmaz. $V$, bir $F$ cismi üzerinde bir vektör uzayı olsun. Skalerleri unutursak $(V, +)$ bir değişmeli gruptur. $V$'nin bir $W$ [[subspace|alt uzay]]ı $0$'ı içerir, toplama ve ters almaya göre kapalıdır. Bu yüzden @prop:cos-subgroup-test uyarınca $(V, +)$'nın bir alt grubudur.
+Bu kısım bölümü A2'deki bölüm uzaylarına bağlar ve kitabın geri kalanı ona dayanmaz. $V$, bir $F$ cismi üzerinde bir vektör uzayı olsun. Skalerleri unutursak $(V, +)$ bir değişmeli gruptur. $V$'nin bir $W$ [[subspace|alt uzay]]ı $0$'ı içerir, toplama ve ters almaya göre kapalıdır. Bu yüzden @prop:cos-subgroup-test gereğince $(V, +)$'nın bir alt grubudur.
 
 $W$'nin bir alt grup olarak yan kümeleri, toplamsal yazılışla $v + W$ kümeleridir. Bunlar A2'deki [[coset|yan kümeler]]dir (@def:quo-coset): $\mathbb{R}^2$'de bir $W$ doğrusuna paralel doğrular ya da $\mathbb{R}^3$'te bir $W$ düzlemine paralel düzlemler. @prop:cos-cosets-partition içindeki kural, yani ancak ve ancak $g^{-1}g' \in H$ ise $gH = g'H$ olması, şu kurala dönüşür: ancak ve ancak $v' - v \in W$ ise $v + W = v' + W$ olur. Bu, @prop:quo-coset-equal önermesiyle aynıdır. $(V, +)$ değişmeli olduğu için sol ve sağ yan kümeler aynıdır.
 

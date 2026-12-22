@@ -20,7 +20,7 @@ $$ G \wr H = G^n \rtimes_\varphi H , $$
 burada $\varphi$, @eq:sdp-shuffle ile verilir.
 :::
 
-@thm:sdp-semidirect-group uyarınca $G \wr H$, mertebesi $|G|^n \, |H|$ olan bir gruptur. $G^n$ bu grubun normal alt grubudur ve tümleyeni $H$'dir. Çarpımı şöyledir:
+@thm:sdp-semidirect-group gereğince $G \wr H$, mertebesi $|G|^n \, |H|$ olan bir gruptur. $G^n$ bu grubun normal alt grubudur ve tümleyeni $H$'dir. Çarpımı şöyledir:
 $$ (g, \sigma)(g', \tau) = (g \, \varphi_\sigma(g'), \ \sigma\tau) . $$
 $(g, \sigma)$ elemanını bir tarif gibi okuyun: önce $n$ kopyayı $\sigma$ boyunca taşıyın, sonra $i$ yerindeki kopyaya $g_i$ ile etki edin. $G$ bir $X$ kümesi üzerinde etki ediyorsa $G \wr H$, $X$'in $n$ kopyası üzerinde bu biçimde etki eder. Bu kuralın bir etki olduğunu @exr:sdp-wreath-action ile kontrol edebilirsiniz.
 
@@ -46,7 +46,7 @@ $$ 1 = \sum_j a_j^2 \leq \sum_j |a_j| \leq 1 . $$
 Her yerde eşitlik vardır, bu yüzden her $j$ için $a_j^2 = |a_j|$ olur ve her $a_j$, $0$ ya da $\pm 1$ değerindedir. Bu biçimdeki bir birim vektör $\pm e_j$ vektörüdür. Yani $A$'nın her sütunu bir $j$ için $\pm e_j$ vektörüdür. $A$ tersinir olduğu için sütunlar birbirinden farklıdır. Dolayısıyla $A \in B_n$ olur.
 2. $N$, köşegen elemanları $\pm 1$ olan köşegen matrislerin grubu olsun. Bu grup $(\mathbb{Z}/2)^n$ ile izomorftur. $P$ de $P_\sigma e_i = e_{\sigma(i)}$ olan permütasyon matrislerinin grubu olsun. Bu grup $S_n$ ile izomorftur. $B_n$ içindeki bir matris tek bir biçimde $D P_\sigma$ olarak yazılır: $\sigma$, $\pm 1$ elemanlarının nerede durduğunu, $D$ ise işaretlerini kaydeder. Yani $B_n = NP$ ve $N \cap P = \{I\}$ olur. $D = \operatorname{diag}(d_1, \dots, d_n)$ için
 $$ P_\sigma D P_\sigma^{-1} e_{\sigma(i)} = P_\sigma D e_i = d_i \, e_{\sigma(i)} , $$
-dolayısıyla $P_\sigma D P_\sigma^{-1}$, $j$ yerinde $d_{\sigma^{-1}(j)}$ bulunan köşegen matristir. Böylece $N$, $B_n$ içinde normaldir ve $P_\sigma$ ile eşleme @eq:sdp-shuffle karıştırmasıdır. @thm:sdp-internal-semidirect uyarınca $B_n \cong (\mathbb{Z}/2)^n \rtimes_\varphi S_n = \mathbb{Z}/2 \wr S_n$ olur.
+dolayısıyla $P_\sigma D P_\sigma^{-1}$, $j$ yerinde $d_{\sigma^{-1}(j)}$ bulunan köşegen matristir. Böylece $N$, $B_n$ içinde normaldir ve $P_\sigma$ ile eşleme @eq:sdp-shuffle karıştırmasıdır. @thm:sdp-internal-semidirect gereğince $B_n \cong (\mathbb{Z}/2)^n \rtimes_\varphi S_n = \mathbb{Z}/2 \wr S_n$ olur.
 :::
 
 $n = 2$ için $|B_2| = 8$ olur ve $B_2$, karenin dihedral grubu $D_4$'tür. $n = 3$ için küpün 48 simetrisini buluruz, dönmeler ve yansımalar birlikte. Dönmeler, $B_3$ içindeki determinantı 1 olan 24 matristir. Hiperoktahedral adı, $\pm e_i$ noktalarının dışbükey örtüsü olan çapraz politoptan gelir. Bu politop küple aynı simetrilere sahiptir. $n = 3$ için bu, sekizyüzlüdür.

@@ -19,7 +19,7 @@ $G$ kendi üzerinde eşleme ile etki etsin: $g \cdot x = gxg^{-1}$. $x$'in yör�
 $$ \operatorname{cl}(x) = \{ gxg^{-1} : g \in G \} . $$
 :::
 
-@prop:act-orbits-partition uyarınca eşlenik sınıfları $G$'nin bir bölüntüsünü oluşturur. $x$'in sınıfı, ancak ve ancak $x$ her elemanla değişiyorsa, yani $x$ merkez $Z(G)$ içindeyse $\{x\}$ olur. Değişmeli bir grupta her sınıfın tek elemanı vardır.
+@prop:act-orbits-partition gereğince eşlenik sınıfları $G$'nin bir bölüntüsünü oluşturur. $x$'in sınıfı, ancak ve ancak $x$ her elemanla değişiyorsa, yani $x$ merkez $Z(G)$ içindeyse $\{x\}$ olur. Değişmeli bir grupta her sınıfın tek elemanı vardır.
 
 ::: definition def:act-centralizer (Merkezleyen ve normalleyen)
 $G$ bir grup olsun.
@@ -62,7 +62,7 @@ ve her $[G : C_G(x_i)]$ indeksi 1'den büyüktür ve $|G|$'yi böler.
 :::
 
 ::: proof
-Sınıflar $G$'yi bölüntüler. Tek elemanlı sınıflar, $z \in Z(G)$ için $\{z\}$ sınıflarıdır ve $|Z(G)|$ terimini verir. $x_i$'nin sınıfı @prop:act-class-size uyarınca $[G : C_G(x_i)]$ elemanlıdır ve $x_i$'nin seçimi gereğince bu sayı 1'den büyüktür.
+Sınıflar $G$'yi bölüntüler. Tek elemanlı sınıflar, $z \in Z(G)$ için $\{z\}$ sınıflarıdır ve $|Z(G)|$ terimini verir. $x_i$'nin sınıfı @prop:act-class-size gereğince $[G : C_G(x_i)]$ elemanlıdır ve $x_i$'nin seçimi gereğince bu sayı 1'den büyüktür.
 :::
 
 @fig:act-class-equation-bars içindeki resim iki sınıf denklemi çizer. $S_3$ için denklem $6 = 1 + 2 + 3$ olur: merkez aşikârdır, iki üç devir bir sınıf oluşturur ve üç transpozisyon bir sınıf oluşturur. Denklem, boyutlar üzerinde güçlü bir koşuldur; bunu sonraki sonuçlar ve @exr:act-order-p-cubed gösterir.
@@ -101,7 +101,7 @@ $p$ asal olmak üzere mertebesi $p^2$ olan her grup değişmelidir.
 :::
 
 ::: proof
-$|G| = p^2$ olsun. @prop:act-p-group-center uyarınca $|Z(G)|$, $p$ ya da $p^2$'dir. $p$ olsaydı $G/Z(G)$'nin mertebesi $p$ olurdu, dolayısıyla devirli olurdu (@cor:cos-prime-order). Ama $G/Z(G)$ devirliyse $G$ değişmelidir (@exr:hom-center-cyclic-quotient) ve o zaman $Z(G) = G$ olur, bu bir çelişkidir. Demek ki $Z(G) = G$.
+$|G| = p^2$ olsun. @prop:act-p-group-center gereğince $|Z(G)|$, $p$ ya da $p^2$'dir. $p$ olsaydı $G/Z(G)$'nin mertebesi $p$ olurdu, dolayısıyla devirli olurdu (@cor:cos-prime-order). Ama $G/Z(G)$ devirliyse $G$ değişmelidir (@exr:hom-center-cyclic-quotient) ve o zaman $Z(G) = G$ olur, bu bir çelişkidir. Demek ki $Z(G) = G$.
 :::
 
 Yani mertebesi 4, 9, 25 ve 49 olan gruplar değişmelidir. 8, değişmeli olmayan grupları olan ilk asal kuvvettir: $D_4$ ve $Q_8$. Önermenin gerektirdiği gibi, bunların merkezlerinin mertebesi 2'dir.

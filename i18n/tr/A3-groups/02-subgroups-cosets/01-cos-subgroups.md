@@ -59,7 +59,7 @@ Bir $G$ grubunun boş olmayan herhangi bir alt grup ailesinin kesişimi, $G$'nin
 :::
 
 ::: proof
-$H$ kesişim olsun. Ailedeki her alt grup $e$'yi içerir, dolayısıyla $e \in H$ olur. $a$, $b$ elemanları $H$ içindeyse ailedeki her alt grupta yer alırlar ve $ab^{-1}$ de her birinde yer alır. Demek ki $ab^{-1} \in H$ olur ve @prop:cos-subgroup-test uyarınca $H$ bir alt gruptur.
+$H$ kesişim olsun. Ailedeki her alt grup $e$'yi içerir, dolayısıyla $e \in H$ olur. $a$, $b$ elemanları $H$ içindeyse ailedeki her alt grupta yer alırlar ve $ab^{-1}$ de her birinde yer alır. Demek ki $ab^{-1} \in H$ olur ve @prop:cos-subgroup-test gereğince $H$ bir alt gruptur.
 :::
 
 Örneğin $4\mathbb{Z} \cap 6\mathbb{Z}$, hem 4'e hem 6'ya bölünen tam sayıların kümesidir; $12$ en küçük ortak kat olduğu için bu küme $12\mathbb{Z}$'dir. $D_4$ içinde $\{e, r^2, s, r^2 s\}$ ve $\{e, r^2, rs, r^3 s\}$ alt grupları $\{e, r^2\}$ içinde kesişir. Alt grupların birleşimi nadiren bir alt gruptur: $2\mathbb{Z} \cup 3\mathbb{Z}$ kümesi $2$ ve $3$'ü içerir ama $2 + 3 = 5$'i içermez. @exr:cos-union alıştırması, iki alt grubun birleşiminin yalnızca biri ötekini içerdiğinde bir alt grup olduğunu gösterir.
