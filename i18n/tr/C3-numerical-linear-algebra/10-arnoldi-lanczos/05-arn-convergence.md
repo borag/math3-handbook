@@ -8,7 +8,7 @@ reviewed_by: ""
 
 @thm:arn-minimal ile verilen polinom bakış açısı, en büyük ve en küçük Ritz değerlerinin neden ilk yakınsadığını açıklar. Bu kısımda $A$ simetriktir, özdeğerleri $\lambda_1 > \lambda_2 \ge \dots \ge \lambda_n$ ve ortonormal özvektörleri $u_1, \dots, u_n$'dir. Başlangıç vektörü $c_1 \ne 0$ olan bir birim vektör $v_1 = \sum_i c_i u_i$'dir. $\phi_1$, $v_1$ ile $u_1$ arasındaki açıdır, yani
 $$ \tan^{2} \phi_1 = \frac{\sum_{i \ge 2} c_i^{2}}{c_1^{2}} . $$
-$k$ adımının Ritz değerlerini $\theta_1 \ge \theta_2 \ge \dots \ge \theta_k$ biçiminde sıralarız.
+$k$. adımın Ritz değerlerini $\theta_1 \ge \theta_2 \ge \dots \ge \theta_k$ biçiminde sıralarız.
 
 ## Kaniel ve Paige sınırı
 
@@ -48,7 +48,7 @@ Hata sınırdan daha hızlı azalır ve hızı $k$ ile artar. $\theta_2$, $\lamb
 
 ## Uçlar neden önce gelir
 
-Sınır, $\lambda_1 - \lambda_2$ aralığına ve geri kalanın $\lambda_2 - \lambda_n$ yayılımına göre değişir. @fig:arn-opening içindeki matris için $\gamma = 3.6 \cdot 10^{-4}$ ve $\rho = 0.927$ olur. Bu yüzden Ritz değerinin $\lambda_1$'i $\lambda_2$'den ayırması için çok adım gerekir. 8 civarındaki özdeğer öbeğine çok daha erken ulaşır ve 30 adımdan sonraki 0.0126 hatası, spektrumun 8 olan genişliğine göre küçüktür.
+Sınır, $\lambda_1 - \lambda_2$ aralığının geri kalanın $\lambda_2 - \lambda_n$ yayılımına oranına bağlıdır. @fig:arn-opening içindeki matris için $\gamma = 3.6 \cdot 10^{-4}$ ve $\rho = 0.927$ olur. Bu yüzden Ritz değerinin $\lambda_1$'i $\lambda_2$'den ayırması için çok adım gerekir. 8 civarındaki özdeğer öbeğine çok daha erken ulaşır ve 30 adımdan sonraki 0.0126 hatası, spektrumun 8 olan genişliğine göre küçüktür.
 
 Diğer Ritz değerleri için Saad [@saad1980] aynı biçimde bir sınır ispatladı. $\lambda_j$ için polinom, $(t - \theta_1) \cdots (t - \theta_{j - 1})$ ile $k - j$ dereceli bir Chebyshev polinomunun çarpımıdır ve aralık $\gamma_j = (\lambda_j - \lambda_{j + 1})/(\lambda_{j + 1} - \lambda_n)$ olur. Spektrumun ortasındaki bir özdeğer için $j$ büyüktür ve iki yanda yakın özdeğerler vardır, bu yüzden sınır pek bir şey söylemez. Bir noktada büyük, iki yanında küçük olan bir polinomun derecesi yüksek olmalıdır. En küçük özdeğerler $-A$'nın en büyük özdeğerleridir ve $\gamma = (\lambda_{n - 1} - \lambda_n)/(\lambda_1 - \lambda_{n - 1})$ ile aynı sınıra uyarlar.
 

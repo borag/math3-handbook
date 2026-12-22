@@ -17,10 +17,10 @@ Kullanılan kestiriciler bir alt sınır verir. Çoğu zaman kesin çıkan bir a
 ## Hager yöntemi
 
 W. Hager, 1-normun bu iş için uygun olduğunu buldu [@hager1984]. $B$, mertebesi $n$ olan bir matris olsun. Bizim kullanımımızda $B = A^{-1}$'dir. Şu fonksiyonu ele alın:
-$$ f(x) = \lVert B x \rVert_1 \quad \text{şu top üzerinde:} \quad \lVert x \rVert_1 \le 1 . $$
-$f$ fonksiyonu dışbükeydir ve toptaki en büyük değeri $\lVert B \rVert_1$'dir. Top, $\pm e_j$ biçimindeki $2n$ vektörün dışbükey örtüsüdür ve bir politop üzerindeki dışbükey fonksiyon en büyük değerini bir köşede alır. Burada $f(\pm e_j) = \lVert B e_j \rVert_1$, $j$. sütunun mutlak değerlerinin toplamıdır. Yani iş, bir politop üzerinde dışbükey bir fonksiyonu maksimize etmektir. Hager bunu gradyanıyla tırmanır. $y = B x$ olsun, $\xi$ da $y$'nin işaretlerinden oluşan vektör olsun; $y_i = 0$ iken $\xi_i = 1$ alınır. $z = B^{\mathsf T} \xi$ olsun. O zaman $\lVert \xi \rVert_\infty = 1$ olduğundan her $x'$ için
+$$ f(x) = \lVert B x \rVert_1 \quad \text{şu yuvar üzerinde:} \quad \lVert x \rVert_1 \le 1 . $$
+$f$ fonksiyonu dışbükeydir ve yuvardaki en büyük değeri $\lVert B \rVert_1$'dir. Yuvar, $\pm e_j$ biçimindeki $2n$ vektörün dışbükey örtüsüdür ve bir politop üzerindeki dışbükey fonksiyon en büyük değerini bir köşede alır. Burada $f(\pm e_j) = \lVert B e_j \rVert_1$, $j$. sütunun mutlak değerlerinin toplamıdır. Yani iş, bir politop üzerinde dışbükey bir fonksiyonu maksimize etmektir. Hager bunu gradyanıyla tırmanır. $y = B x$ olsun, $\xi$ da $y$'nin işaretlerinden oluşan vektör olsun; $y_i = 0$ iken $\xi_i = 1$ alınır. $z = B^{\mathsf T} \xi$ olsun. O zaman $\lVert \xi \rVert_\infty = 1$ olduğundan her $x'$ için
 $$ f(x') \ge \xi^{\mathsf T} B x' = z^{\mathsf T} x' , \qquad f(x) = \xi^{\mathsf T} B x = z^{\mathsf T} x . $$ {#eq:luc-hager-linear}
-$z^{\mathsf T} x'$ doğrusal fonksiyonu $f$'nin altında kalır ve ona $x$ noktasında dokunur. Bu fonksiyonun toptaki en büyük değeri $\lVert z \rVert_\infty$'dir ve bir $e_j$ ya da $-e_j$ köşesinde alınır.
+$z^{\mathsf T} x'$ doğrusal fonksiyonu $f$'nin altında kalır ve ona $x$ noktasında dokunur. Bu fonksiyonun yuvardaki en büyük değeri $\lVert z \rVert_\infty$'dir ve bir $e_j$ ya da $-e_j$ köşesinde alınır.
 
 Yöntem yalnızca $B$ ile ve $B^{\mathsf T}$ ile çarpımlara ihtiyaç duyar ve $\lVert B \rVert_1$ için bir $\gamma$ kestirimi verir.
 
@@ -39,13 +39,13 @@ Kesin aritmetikte @alg:luc-hager şu özelliklere sahiptir.
 
 1. Her kestirim $\gamma \le \lVert B \rVert_1$ koşulunu sağlar.
 2. Kestirim adımdan adıma kesinlikle artar ve yöntem en çok $n + 1$ adımda durur.
-3. Yöntem $x$ noktasında durursa ve $B x$ vektörünün hiçbir elemanı 0 değilse, $x$ noktası $f$'nin top üzerindeki yerel bir maksimumudur.
+3. Yöntem $x$ noktasında durursa ve $B x$ vektörünün hiçbir elemanı 0 değilse, $x$ noktası $f$'nin yuvar üzerindeki yerel bir maksimumudur.
 :::
 
 ::: proof
 1. Algoritmanın her $x$ vektörü için $\lVert x \rVert_1 = 1$ olduğundan $\gamma = \lVert B x \rVert_1 \le \lVert B \rVert_1$ olur.
 2. Yöntemin $x$ noktasında durmadığını ve $e_j$ noktasına geçtiğini varsayalım. Yani $\lvert z_j \rvert > z^{\mathsf T} x = f(x)$ olur. @eq:luc-hager-linear bağıntısını, işareti $z_j$'nin işareti olan $x' = \pm e_j$ için uygulayın: $f(e_j) = f(\pm e_j) \ge \lvert z_j \rvert > f(x)$. Yani $f$'nin değerleri kesinlikle artar. İlk adımdan sonra her $x$, $n$ tane $e_j$ vektöründen biridir ve hiçbir vektör geri dönemez, çünkü değerinin kendisini aşması gerekirdi. Bu yüzden ilk adımdan sonra en çok $n$ adım vardır.
-3. $y = B x$ vektörünün hiçbir elemanı 0 değilse, $x$'e yakın her $x'$ için $B x'$ vektörünün işaretleri $y$'nin işaretleriyle aynıdır. O zaman $f(x') = \xi^{\mathsf T} B x' = z^{\mathsf T} x'$ olur. Durma testine göre, toptaki böyle her $x'$ için $z^{\mathsf T} x' \le \lVert z \rVert_\infty \lVert x' \rVert_1 \le z^{\mathsf T} x = f(x)$ olur.
+3. $y = B x$ vektörünün hiçbir elemanı 0 değilse, $x$'e yakın her $x'$ için $B x'$ vektörünün işaretleri $y$'nin işaretleriyle aynıdır. O zaman $f(x') = \xi^{\mathsf T} B x' = z^{\mathsf T} x'$ olur. Durma testine göre, yuvardaki böyle her $x'$ için $z^{\mathsf T} x' \le \lVert z \rVert_\infty \lVert x' \rVert_1 \le z^{\mathsf T} x = f(x)$ olur.
 :::
 
 Yerel bir maksimum, global maksimum olmak zorunda değildir ve $B x$ sıfır eleman içerdiğinde 3. madde hiçbir şey söylemez. Bu yüzden kestirim fazla küçük çıkabilir. N. Higham yöntemi LAPACK için iyileştirdi. İşaret vektörü tekrar ettiğinde durur. Ayrıca sonucu, işareti dönüşümlü ve büyüklüğü artan elemanlara sahip bir $v$ vektörü için $\lVert B v \rVert_1 / \lVert v \rVert_1$ ile karşılaştırır. Bu, bilinen kötü durumlara karşı korur [@higham1988].
@@ -53,7 +53,7 @@ Yerel bir maksimum, global maksimum olmak zorunda değildir ve $B x$ sıfır ele
 @fig:luc-hager, yöntemi $B = \begin{pmatrix} 1 & 2 \\ -3 & 1 \end{pmatrix}$ matrisi üzerinde gösterir; bu matris için $\lVert B \rVert_1 = 4$'tür. $x = (\frac12, \frac12)$ noktasından $y = (\frac32, -1)$, $\gamma = \frac52$, $\xi = (1, -1)$ ve $z = (4, 1)$ buluruz. $\lVert z \rVert_\infty = 4 > z^{\mathsf T} x = \frac52$ olduğundan yöntem $e_1$ noktasına geçer. Orada $y = (1, -3)$, $\gamma = 4$, $\xi = (1, -1)$ ve yine $z = (4, 1)$ olur. $z^{\mathsf T} e_1 = 4 = \lVert z \rVert_\infty$ olduğundan yöntem kesin normla durur.
 
 ::: figure fig:luc-hager {fig=c3-luc-hager width=0.8}
-$B = \begin{pmatrix} 1 & 2 \\ -3 & 1 \end{pmatrix}$ üzerinde Hager yöntemi. 1-normun birim topu, köşeleri $\pm e_1$ ve $\pm e_2$ olan karedir. Gri doğrular $f(x) = \lVert B x \rVert_1 = 1, 2, 3$ seviye doğrularıdır. Yöntem, $f = \frac52$ olan $(\frac12, \frac12)$ noktasında başlar ve $f = 4 = \lVert B \rVert_1$ olan $e_1$ köşesine (renkli) geçer. $\pm e_2$ köşelerinde $f = 3$'tür.
+$B = \begin{pmatrix} 1 & 2 \\ -3 & 1 \end{pmatrix}$ üzerinde Hager yöntemi. 1-normun birim yuvarı, köşeleri $\pm e_1$ ve $\pm e_2$ olan karedir. Gri doğrular $f(x) = \lVert B x \rVert_1 = 1, 2, 3$ seviye doğrularıdır. Yöntem, $f = \frac52$ olan $(\frac12, \frac12)$ noktasında başlar ve $f = 4 = \lVert B \rVert_1$ olan $e_1$ köşesine (vurgulu) geçer. $\pm e_2$ köşelerinde $f = 3$'tür.
 :::
 
 ## Kestirim ne kadar iyi?

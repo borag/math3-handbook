@@ -18,7 +18,7 @@ J. Bunch ve B. Parlett, 1971'de bütün etkin bloğu tarayarak 2. mertebeden piv
 
 ## Buradan nereye
 
-Bölüm 4, yok etmeyi büyüme çarpanı olmayan ortogonal dönüşümlerle değiştirir. Maliyet iki katına çıkar. Bölüm 11, @sec:luc-refinement içindeki hikâyeyi tamamlar: düşük duyarlıklı çarpanlarla ön koşullandırılmış GMRES, $u_f \kappa(A) > 1$ olan matrisler için düzeltme denklemini çözer. Bölüm 13, tamamlanmamış LU ve tamamlanmamış Cholesky çarpanlarını ön koşullandırıcı olarak kullanır. @sec:luc-schur içindeki Schur tümleyenleri de bu tür çarpanların ne zaman var olduğunu söyler.
+Bölüm 4, yok etmenin yerine büyüme çarpanı olmayan ortogonal dönüşümleri koyar. Maliyet iki katına çıkar. Bölüm 11, @sec:luc-refinement içindeki hikâyeyi tamamlar: düşük duyarlıklı çarpanlarla ön koşullandırılmış GMRES, $u_f \kappa(A) > 1$ olan matrisler için düzeltme denklemini çözer. Bölüm 13, tamamlanmamış LU ve tamamlanmamış Cholesky çarpanlarını ön koşullandırıcı olarak kullanır. @sec:luc-schur içindeki Schur tümleyenleri de bu tür çarpanların ne zaman var olduğunu söyler.
 
 ## Başka kitaplar
 

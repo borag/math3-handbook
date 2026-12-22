@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gmr-restart
-1. Her devir $x_m = 0$ ile biter (@prop:gmr-stagnation), bu yüzden sonraki devir aynı noktadan başlar.
+1. Her döngü $x_m = 0$ ile biter (@prop:gmr-stagnation), bu yüzden sonraki döngü aynı noktadan başlar.
 2. $c_k = 0$ olur, $H_k$ tekildir ve FOM'un yaklaşık çözümü yoktur.
 3. Öklid iç çarpımında $A^{\mathsf T} = q(A)$ olması $A$'nın normal olmasını gerektirir. Bu yüzden normal olmayan bir matris için, $d(A) \le s + 2$ olmadıkça, hatanın Öklid normunu en küçük yapan hiçbir yöntemin $s + 2$ terimli bir indirgeme bağıntısı yoktur.
 :::
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gmr-rotation-update
-1. İki elemanlı bir dönme 4 çarpma ve 2 toplamaya mal olur, bu yüzden $G_1, \dots, G_{k - 1}$ dönmeleri $6 (k - 1)$ flop eder. $G_k$ için $\rho^2 + h_{k + 1, k}^2$, bir karekök ve iki bölme gerekir; $g_k$ ve $\gamma_{k + 1}$ için 2 flop daha harcanır.
+1. İki elemana uygulanan bir dönme 4 çarpma ve 2 toplamaya mal olur, bu yüzden $G_1, \dots, G_{k - 1}$ dönmeleri $6 (k - 1)$ flop eder. $G_k$ için $\rho^2 + h_{k + 1, k}^2$, bir karekök ve iki bölme gerekir; $g_k$ ve $\gamma_{k + 1}$ için 2 flop daha harcanır.
 2. $\lVert r_k \rVert = \lvert s_k \rvert \lVert r_{k - 1} \rVert$ ve $c_k^2 + s_k^2 = 1$ olduğundan, $c_k = 0$ ancak ve ancak $\lvert s_k \rvert = 1$ ise geçerlidir.
 3. $k = 1$ için daha önceki bir dönme yoktur, bu yüzden $\rho = h_{11}$ ve $s_1 = h_{21} / (h_{11}^2 + h_{21}^2)^{1/2}$ olur. @eq:gmr-sines eşitliğini kullanın.
 :::
@@ -77,7 +77,7 @@ reviewed_by: ""
 
 ::: solution exr:gmr-fom-singular
 1. $v_1 = e_1$ ve $A e_1 = e_2$ olduğundan $h_{11} = 0$ ve $H_1 = (0)$ olur. $A \mathcal{K}_1$, $b$'ye ortogonal olan $e_2$ ile gerilir, bu yüzden $\lVert r_1 \rVert = 1$ olur. Sonra $A$, 2. mertebeden tersinir olduğundan $r_2 = 0$ olur.
-2. $G_1, \dots, G_{k - 1}$ yalnızca 1 ile $k$ arasındaki satırlara etki eder, bu yüzden $H_k$'yi köşegeni $r_{11}, \dots, r_{k - 1, k - 1}, \rho$ olan bir üst üçgen matrise indirger. Burada $j < k$ için $r_{jj} = (\rho_j^2 + h_{j + 1, j}^2)^{1/2} \ne 0$ olur. Dolayısıyla $H_k$ ancak ve ancak $\rho = 0$ ise, yani $c_k = 0$ ise tekildir. @eq:gmr-fom eşitliğinde bu, FOM'un yaklaşık çözümünün olmadığı $\lVert r_k^{\mathrm{G}} \rVert = \lVert r_{k - 1}^{\mathrm{G}} \rVert$ durumudur.
+2. $G_1, \dots, G_{k - 1}$ yalnızca 1'den $k$'ye kadar olan satırlara etki eder, bu yüzden $H_k$'yi köşegeni $r_{11}, \dots, r_{k - 1, k - 1}, \rho$ olan bir üst üçgen matrise indirger. Burada $j < k$ için $r_{jj} = (\rho_j^2 + h_{j + 1, j}^2)^{1/2} \ne 0$ olur. Dolayısıyla $H_k$ ancak ve ancak $\rho = 0$ ise, yani $c_k = 0$ ise tekildir. @eq:gmr-fom eşitliğinde bu, FOM'un yaklaşık çözümünün olmadığı $\lVert r_k^{\mathrm{G}} \rVert = \lVert r_{k - 1}^{\mathrm{G}} \rVert$ durumudur.
 :::
 
 ::: solution exr:gmr-minres-gmres
@@ -91,8 +91,8 @@ $H_k = V_k^{\mathsf T} A V_k$ simetrik ve Hessenberg matrisidir, bu yüzden $i <
 :::
 
 ::: solution exr:gmr-elman-restart
-1. $\lVert r - \alpha A r \rVert^2 = \lVert r \rVert^2 - 2 \alpha \, r^{\mathsf T} A r + \alpha^2 \lVert A r \rVert^2$ ifadesi $\alpha = r^{\mathsf T} A r / \lVert A r \rVert^2$ için en küçüktür ve değeri verilen değerdir.
-2. $x_s$ noktasından başlayan bir devirde, $x$ $j - 1$ adımdan sonraki yaklaşık çözüm olsun. O zaman $x \in x_s + \mathcal{K}_{j - 1}$ ve $r \in \mathcal{K}_j(A, r_s)$ olur, bu yüzden $x + \alpha r \in x_s + \mathcal{K}_j$ olur. Bir devrin ilk adımı $j = 1$ durumudur. Böylece her çarpım $\lVert r \rVert^2$ değerini en az $1 - (r^{\mathsf T} A r)^2 / (\lVert r \rVert^2 \lVert A r \rVert^2) \le 1 - \mu^2 / \lVert A \rVert^2$ çarpanıyla azaltır.
+1. $\lVert r - \alpha A r \rVert^2 = \lVert r \rVert^2 - 2 \alpha \, r^{\mathsf T} A r + \alpha^2 \lVert A r \rVert^2$ ifadesi $\alpha = r^{\mathsf T} A r / \lVert A r \rVert^2$ için en küçüktür ve en küçük değeri alıştırmada verilen değerdir.
+2. $x_s$ noktasından başlayan bir döngüde $j - 1$ adımdan sonraki yaklaşık çözüm $x$ olsun. O zaman $x \in x_s + \mathcal{K}_{j - 1}$ ve $r \in \mathcal{K}_j(A, r_s)$ olur, bu yüzden $x + \alpha r \in x_s + \mathcal{K}_j$ olur. Bir döngünün ilk adımı $j = 1$ durumudur. Böylece her çarpım $\lVert r \rVert^2$ değerini en çok $1 - (r^{\mathsf T} A r)^2 / (\lVert r \rVert^2 \lVert A r \rVert^2) \le 1 - \mu^2 / \lVert A \rVert^2$ katına indirir.
 :::
 
 ::: solution exr:gmr-qmr-bound
@@ -112,7 +112,7 @@ $g = (0, 1)^{\mathsf T}$, $b = e_2$, $w_1 = e_1$. $\chi(z) = z^2 - 3 z + 2$, yan
 
 ::: solution exr:gmr-pseudo-disc
 1. $L = 2 \pi \rho$ ve $\max_\Gamma \lvert 1 - z / 2 \rvert^k = (\rho / 2)^k$.
-2. Sınır $193 \cdot 0.965^k$'dır: $k = 30$'da yaklaşık 66'dır ve ilk kez $k = 148$'de 1'in altına düşer.
+2. Sınır $193 \cdot 0.965^k$'dir: $k = 30$'da yaklaşık 66'dır ve ilk kez $k = 148$'de 1'in altına düşer.
 3. Sınır tek bir polinom ailesini ve konturdan gelen $p(A)$ normunu kullanır. Minimal polinom $p(A) = 0$ verir, ama $\Gamma$ üzerinde büyüktür, bu yüzden sınır $n$. adımdaki sonu göremez.
 :::
 

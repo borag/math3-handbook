@@ -85,7 +85,7 @@ $y = V^{\mathsf T} x$ ve $c = U^{\mathsf T} b$ ile $\lVert A_k x - b \rVert^{2} 
 :::
 
 ::: solution exr:svdc-chan
-QR'nin maliyeti $2 m n^{2} - \tfrac23 n^{3}$'tür; $R$ üzerinde @alg:svdc-bidiagonalize algoritmasının maliyeti $4 n^{3} - \tfrac43 n^{3} = \tfrac83 n^{3}$'tür; toplam $2 m n^{2} + 2 n^{3}$ eder. Bu toplam, $2 m n^{2} > \tfrac{10}{3} n^{3}$, yani $m > \tfrac53 n$ olduğunda $4 m n^{2} - \tfrac43 n^{3}$'ten küçüktür. $m / n \to \infty$ iken maliyetlerin oranı $\tfrac12$'ye yaklaşır.
+QR'nin maliyeti $2 m n^{2} - \tfrac23 n^{3}$'tür; $R$ üzerinde @alg:svdc-bidiagonalize algoritmasının maliyeti $4 n^{3} - \tfrac43 n^{3} = \tfrac83 n^{3}$'tür; toplam $2 m n^{2} + 2 n^{3}$ eder. Bu toplam, $2 m n^{2} > \tfrac{10}{3} n^{3}$, yani $m > \tfrac53 n$ olduğunda $4 m n^{2} - \tfrac43 n^{3}$'ten küçüktür. $m / n \to \infty$ iken maliyetlerin oranı $\tfrac12$'ye yakınsar.
 :::
 
 ::: solution exr:svdc-perturbation
@@ -109,7 +109,7 @@ $\sigma_i > 0$ için $\varphi_i' = d\varphi_i / d\lambda = -2 \lambda \sigma_i^{
 :::
 
 ::: solution exr:svdc-demmel-kahan
-Min-max karakterizasyonu gereğince $\sigma_i(X Y) \le \lVert X \rVert_2 \sigma_i(Y)$ ve $\sigma_i(Y X) \le \lVert X \rVert_2 \sigma_i(Y)$ olur; bu, ilk iddiayı verir. $d_k$'yi $\alpha$ ile ölçeklemek için $D_1$ matrisinin $k, \dots, n$ satırlarına $\alpha$, $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $1/\alpha$ koyun, başka yerlere bir koyun. $f_k$'yi ölçeklemek için $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $\alpha$, $D_1$ matrisinin $k + 1, \dots, n$ satırlarına $1/\alpha$ koyun. Her ölçekleme her $\sigma_i$'yi iki yönde de en çok $\max(\lvert \alpha \rvert, 1/\lvert \alpha \rvert)$ çarpanı kadar kaydırır. $2n - 1$ ölçeklemeyi sırayla uygulayın ve çarpanları çarpın.
+Min-max karakterizasyonu gereğince $\sigma_i(X Y) \le \lVert X \rVert_2 \sigma_i(Y)$ ve $\sigma_i(Y X) \le \lVert X \rVert_2 \sigma_i(Y)$ olur; bu, ilk iddiayı verir. $d_k$'yi $\alpha$ ile ölçeklemek için $D_1$ matrisinin $k, \dots, n$ satırlarına $\alpha$, $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $1/\alpha$ koyun, öteki yerlere 1 koyun. $f_k$'yi ölçeklemek için $D_2$ matrisinin $k + 1, \dots, n$ sütunlarına $\alpha$, $D_1$ matrisinin $k + 1, \dots, n$ satırlarına $1/\alpha$ koyun. Her ölçeklemede her $\sigma_i$ en çok $\max(\lvert \alpha \rvert, 1/\lvert \alpha \rvert)$ ile çarpılmış ya da bölünmüş olur. $2n - 1$ ölçeklemeyi sırayla uygulayın ve çarpanları çarpın.
 :::
 
 ::: solution exr:svdc-history

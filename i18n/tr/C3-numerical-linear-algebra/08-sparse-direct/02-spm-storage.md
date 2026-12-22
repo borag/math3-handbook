@@ -22,13 +22,13 @@ Kısa adı CSR'dir. @fig:spm-csr içindeki resim, 5 mertebeli bir matrisin dizil
 13 sıfırdan farklı elemanı olan 5 mertebeli bir matris ve onun 0'dan başlayarak sayılan sıkıştırılmış seyrek satır biçimi. `Col` ve `Val` dizileri elemanları satır satır sıralar. `RowPtr` $= (0, 2, 4, 7, 11, 13)$ dizisinden çıkan oklar her satırın ilk elemanını gösterir ve son gösterici eleman sayısıdır.
 :::
 
-Örnek: @fig:spm-csr içindeki resimde 3. satır $(1, 0, 2, 7, 3)$'tür. Bu satır dizilerin 7 ile 10 arasındaki elemanlarıdır: 0, 2, 3, 4 sütunlarındaki 1, 2, 7, 3 değerleri.
+Örnek: @fig:spm-csr içindeki resimde 3. satır $(1, 0, 2, 7, 3)$'tür. Bu satır dizilerin 7, 8, 9 ve 10 numaralı elemanlarıdır: 0, 2, 3, 4 sütunlarındaki 1, 2, 7, 3 değerleri.
 
 **Sıkıştırılmış seyrek sütun biçimi** (compressed sparse column format) ya da CSC, matrisi aynı şekilde sütun sütun depolar ve `ColPtr`, `Row` ile `Val` dizilerini kullanır. Bu, $A^{\mathsf T}$'nin CSR biçimidir. Bir program, her sütunun elemanlarını sayarak bir biçimi diğerine $O(n + \operatorname{nnz}(A))$ işlemde dönüştürür (@exr:spm-transpose). Seyrek Cholesky programları $A$'nın alt üçgenini ve $L$ çarpanını sütun sütun depolar.
 
 ## Vektörle çarpım
 
-$y = Ax$ çarpımı, bir seyrek matris üzerindeki en sık işlemdir. Bölüm 9 ile 13 arasındaki bölümlerin yinelemeli yöntemleri $A$'dan başka hiçbir şey istemez.
+$y = Ax$ çarpımı, bir seyrek matris üzerindeki en sık işlemdir. Bölüm 9-13'teki yinelemeli yöntemleri $A$'dan başka hiçbir şey istemez.
 
 ::: algorithm alg:spm-csr-matvec (Sıkıştırılmış seyrek satır biçiminde y = Ax çarpımı)
 1. $i = 0, \dots, n - 1$ için
@@ -60,14 +60,14 @@ $x$'e erişim `Col` üzerinden yapılır, bu yüzden her flop için bellekten bi
 
 ## Bir desenin resmi
 
-Bir matrisin **spy grafiği** (spy plot), depolanan her eleman için $(i, j)$ yerine bir nokta koyar ve $i$ satırı yukarıdan başlayarak sayılır. @fig:spm-opening içindeki resim bir örnektir. Bant, bloklar ya da yoğun satırlar gibi yapıyı gösterir ama değerleri göstermez.
+Bir matrisin **spy grafiği** (spy plot), depolanan her eleman için $(i, j)$ konumuna bir nokta koyar ve $i$ satırı yukarıdan başlayarak sayılır. @fig:spm-opening içindeki resim bir örnektir. Bant, bloklar ya da yoğun satırlar gibi yapıyı gösterir ama değerleri göstermez.
 
 En basit yapı bir banttır. $\lvert i - j \rvert > \beta$ için $a_{ij} = 0$ olan simetrik bir matriste $\beta$'ya yarı bant genişliği deriz (@def:dls-band). Cholesky bandı korur (@prop:dls-band-lu), bu yüzden çarpan $n(\beta + 1)$ sayıya sığar ve yaklaşık $n \beta^{2}$ flop tutar.
 
 Örnek: doğal sıradaki $k \times k$ ızgaranın 5 noktalı matrisinde $\beta = k$ olur, çünkü $v$ noktasının altındaki komşu $v + k$'dır (@exr:spm-half-bandwidth). Bant Cholesky yaklaşık $k^{3}$ sayı depolar ve yaklaşık $k^{4}$ flop tutar. Ama $A$'nın bir satırında, bandın $2k + 1$ yeri arasında yalnızca 5 sıfırdan farklı eleman vardır. Bölümün geri kalanı, bandın hangi elemanlarının dolduğunu ve başka sıralamaların nasıl daha iyi sonuç verdiğini sorar.
 
 ::: pitfall pit:spm-insert
-Bir CSR matrisini elemanları tek tek ekleyerek oluşturmayın. Her ekleme sonraki bütün elemanları kaydırır, bu yüzden $\operatorname{nnz}(A)$ ekleme $O(\operatorname{nnz}(A)^{2})$ işlem tutabilir. Üçlüleri toplayın ve sonda bir kez dönüştürün.
+Bir CSR matrisini elemanları tek tek ekleyerek oluşturmayın. Her ekleme sonraki bütün elemanları kaydırır, bu yüzden $\operatorname{nnz}(A)$ ekleme $O(\operatorname{nnz}(A)^{2})$ işlem tutabilir. Üçlüleri biriktirin ve sonda bir kez dönüştürün.
 :::
 
 ::: check chk:spm-storage

@@ -46,14 +46,14 @@ $v_{j + 1}$ tanımından $A v_j = \sum_{i = 1}^{j + 1} h_{ij} v_i$ elde edilir. 
 $k = 4$ için $A V_k = V_{k + 1} \tilde{H}_k$ Arnoldi bağıntısındaki şekiller. $n \times n$ boyutlu $A$ matrisi ile $n \times k$ boyutlu $V_k$ matrisinin çarpımı, $n \times (k + 1)$ boyutlu $V_{k + 1}$ matrisi ile $(k + 1) \times k$ boyutlu üst Hessenberg matrisi $\tilde{H}_k$ çarpımına eşittir. $\tilde{H}_4$ matrisinin gölgeli elemanları sıfır değildir ve son satırında tek eleman $h_{5, 4}$ vardır.
 :::
 
-Kesin aritmetikte klasik ve değiştirilmiş Gram-Schmidt, ispatın gösterdiği gibi aynı $h_{ij}$ değerlerini verir. Kayan noktada değiştirilmiş Gram-Schmidt tabanı ortogonale daha yakın tutar. Yine de Krylov matrisinin sütunları bağımlıya yakın olduğunda ortogonalliği kaybeder. Householder yansımalı bir biçim yaklaşık iki kat pahalıdır ve $V_k$ matrisini çalışma duyarlığında ortogonal tutar. Birçok program bunun yerine her adımda Gram-Schmidt'i iki kez çalıştırır (@sec:arn-finite).
+Kesin aritmetikte klasik ve değiştirilmiş Gram-Schmidt, ispatın gösterdiği gibi aynı $h_{ij}$ değerlerini verir. Kayan noktada değiştirilmiş Gram-Schmidt tabanı ortogonale daha yakın tutar. Yine de Krylov matrisinin sütunları bağımlıya yakın olduğunda ortogonalliği kaybeder. Householder yansımalı bir biçim yaklaşık iki katına mal olur ve $V_k$ matrisini çalışma duyarlığında ortogonal tutar. Birçok program bunun yerine her adımda Gram-Schmidt'i iki kez çalıştırır (@sec:arn-finite).
 
 ## Çöküş
 
 Süreç $h_{j + 1, j} = 0$ olduğunda 7. satırda durur. Bu şanslı bir durumdur.
 
 ::: proposition prop:arn-breakdown (Çöküş, değişmez bir alt uzay demektir)
-Arnoldi süreci durmadan $j - 1$ adım çalışmış olsun. O zaman $h_{j + 1, j} = 0$ olur ancak ve ancak $\mathcal{K}_j(A, v)$ uzayı $A$ altında değişmez ise. Bu durum, ancak ve ancak $j$ sayısı $v$'nin minimal polinomunun, yani $p(A) v = 0$ koşulunu sağlayan en küçük dereceli monik $p$ polinomunun derecesi ise gerçekleşir. Bu durumda $A V_j = V_j H_j$ olur, $H_j$ matrisinin her özdeğeri $A$'nın bir özdeğeridir ve $H_j$'nin her $s$ özvektörü için $V_j s$, $A$'nın bir özvektörüdür.
+Arnoldi süreci durmadan $j - 1$ adım çalışmış olsun. O zaman ancak ve ancak $\mathcal{K}_j(A, v)$ uzayı $A$ altında değişmez ise $h_{j + 1, j} = 0$ olur. Bu durum, ancak ve ancak $j$ sayısı $v$'nin minimal polinomunun, yani $p(A) v = 0$ koşulunu sağlayan en küçük dereceli monik $p$ polinomunun derecesi ise gerçekleşir. Bu durumda $A V_j = V_j H_j$ olur, $H_j$ matrisinin her özdeğeri $A$'nın bir özdeğeridir ve $H_j$'nin her $s$ özvektörü için $V_j s$, $A$'nın bir özvektörüdür.
 :::
 
 İspat @exr:arn-breakdown alıştırmasındadır.

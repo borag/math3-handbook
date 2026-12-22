@@ -95,7 +95,7 @@ $A = U \Sigma V^{\mathsf T}$ için $A^{\mathsf T} A = V \Sigma^{2} V^{\mathsf T}
 :::
 
 ::: solution exr:cgm-minmax-unique
-Her $x_j$ noktasında $(-1)^j d(x_j) \ge 0$ olur, bu yüzden $d$ polinomunun her $[x_{j - 1}, x_j]$ aralığında bir sıfırı vardır. İç bir $x_j$ noktasında $d(x_j) = 0$ ise $p^{*}_k$ ve $p$ orada yerel ekstremuma sahiptir, bu yüzden $d'(x_j) = 0$ olur ve sıfır çifttir. Bu biçimde sayınca $d$ polinomunun $[a, b]$ içinde katlılıkla sayılmış $k$ sıfırı vardır ve $d(0) = 0$ bunu $k + 1$ yapar. Demek ki $d = 0$.
+Her $x_j$ noktasında $(-1)^j d(x_j) \ge 0$ olur, bu yüzden $d$ polinomunun her $[x_{j - 1}, x_j]$ aralığında bir sıfırı vardır. İç bir $x_j$ noktasında $d(x_j) = 0$ ise $p^{*}_k$ ve $p$ orada yerel ekstremuma sahiptir, bu yüzden $d'(x_j) = 0$ olur ve sıfır iki katlıdır. Bu biçimde sayınca $d$ polinomunun $[a, b]$ içinde katlılıkla sayılmış $k$ sıfırı vardır ve $d(0) = 0$ bunu $k + 1$ yapar. Demek ki $d = 0$.
 :::
 
 ::: solution exr:cgm-lanczos-cg
@@ -105,7 +105,7 @@ $\rho_j = \lVert r_j \rVert$ olmak üzere $r_j = (-1)^j \rho_j v_{j + 1}$ alın.
 :::
 
 ::: solution exr:cgm-error-estimate
-$e_0 = e_k + x_k$ ve $x_k^{\mathsf T} A e_k = x_k^{\mathsf T} r_k = 0$ olduğundan $\lVert e_k \rVert_A^{2} = \lVert e_0 \rVert_A^{2} - \lVert x_k \rVert_A^{2}$ olur. Burada $\lVert e_0 \rVert_A^{2} = b^{\mathsf T} A^{-1} b$ ve $\lVert x_k \rVert_A^{2} = y_k^{\mathsf T} J_k y_k = \lVert b \rVert^{2} e_1^{\mathsf T} J_k^{-1} e_1$ olur; bu, $f(\lambda) = 1/\lambda$ için @thm:arn-gauss-quadrature teoremindeki Gauss kuralıdır. Ayrıca $x_k = \sum_{j < k} \alpha_j p_j$ ve $p_j$ eşlenik olduğundan $\lVert x_k \rVert_A^{2} = \sum_{j < k} \alpha_j^{2} p_j^{\mathsf T} A p_j = \sum_{j < k} \alpha_j \lVert r_j \rVert^{2}$ olur. $k$ ve $k + d$ için bulunan formülleri çıkarın.
+$e_0 = e_k + x_k$ ve $x_k^{\mathsf T} A e_k = x_k^{\mathsf T} r_k = 0$ olduğundan $\lVert e_k \rVert_A^{2} = \lVert e_0 \rVert_A^{2} - \lVert x_k \rVert_A^{2}$ olur. Burada $\lVert e_0 \rVert_A^{2} = b^{\mathsf T} A^{-1} b$ ve $\lVert x_k \rVert_A^{2} = y_k^{\mathsf T} J_k y_k = \lVert b \rVert^{2} e_1^{\mathsf T} J_k^{-1} e_1$ olur; bu, $f(\lambda) = 1/\lambda$ için @thm:arn-gauss-quadrature teoremindeki Gauss kuralıdır. Ayrıca $x_k = \sum_{j < k} \alpha_j p_j$ ve $p_j$ eşlenik olduğundan $\lVert x_k \rVert_A^{2} = \sum_{j < k} \alpha_j^{2} p_j^{\mathsf T} A p_j = \sum_{j < k} \alpha_j \lVert r_j \rVert^{2}$ olur. $k$ ve $k + d$ için bulunan formülleri birbirinden çıkarın.
 :::
 
 ::: solution exr:cgm-lsqr-cgls
@@ -121,7 +121,7 @@ Hesaplanan indirgeme bağıntısını küçük bir pertürbasyonla kesin Lanczos
 :::
 
 ::: solution exr:cgm-compute
-`PoissonKappa` ve `ChebyshevBound` ile `CG` eğrileri verir. Adım sayısı, $\sqrt{\kappa}$ gibi, $m$ ile yaklaşık iki katına çıkar: ilk üç ızgara için 42, 83 ve 166, @fig:cgm-opening içindeki gibi. Sınır yaklaşık $1.8$ kat fazla adım ister.
+`PoissonKappa` ve `ChebyshevBound` ile `CG` eğrileri verir. Adım sayısı, $\sqrt{\kappa}$ gibi, $m$ ile yaklaşık iki katına çıkar: ilk üç ızgara için 42, 83 ve 166, @fig:cgm-opening içindeki gibi. Sınır yaklaşık $1.8$ katı kadar adım ister.
 :::
 
 ::: solution exr:cgm-lean

@@ -93,7 +93,7 @@ Demek ki iç içe bölme $O(n \log n)$ sıfırdan farklı eleman ve $O(n^{3/2})$
 | 127 | 455 560 | 2 048 509 | 33 262 270 |
 | 255 | 2 299 784 | 16 581 629 | 291 440 158 |
 
-$k = 255$ için sayım $4.4 (k + 1)^{2} \log_2 (k + 1)$, işlem sayısı $17.4 (k + 1)^{3}$ eder. Doğal sırada sıfırdan farklı eleman sayısı 7.2 kat, işlem sayısı 14 kattan fazladır. @fig:spm-fill-growth içindeki resim iki sayımı çizer.
+$k = 255$ için sayım $4.4 (k + 1)^{2} \log_2 (k + 1)$, işlem sayısı $17.4 (k + 1)^{3}$ eder. Doğal sırada sıfırdan farklı eleman sayısı bunun 7.2 katı, işlem sayısı 14 katından fazladır. @fig:spm-fill-growth içindeki resim iki sayımı çizer.
 
 ::: figure fig:spm-fill-growth {fig=c3-spm-fill-growth width=0.85}
 $k \times k$ ızgara için $L$'nin sıfırdan farklı elemanları, $k = 3, 7, \dots, 255$, logaritmik ölçeklerde. Doğal sıra tam olarak $k^{3} + k - 1$ verir, eğimi 3 olan bir doğru. İç içe bölme, eğimi 2'ye yakın olarak, kesikli $8 (k + 1)^{2} \log_2 (k + 1)$ sınırının altında kalır. İki sayımın oranı $k = 3$'te 1.1'den $k = 255$'te 7.2'ye büyür.

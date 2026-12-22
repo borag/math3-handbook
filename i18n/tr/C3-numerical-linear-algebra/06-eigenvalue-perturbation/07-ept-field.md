@@ -68,7 +68,7 @@ $H = (A + A^{*}) / 2$ olmak üzere $\operatorname{Re} x^{*} A x = x^{*} H x$ old
 `examples/C3/pspec/` içindeki `FieldBoundary`, $H = P + i Q$ matrisini, blokları $P$, $-Q$, $Q$ ve $P$ olan gerçek simetrik matris olarak yazar. Bu matrisin özdeğerleri $H$'ninkilerle aynıdır, ama her biri iki kez görünür. Program bir Jacobi çözücüsü kullanır. @fig:ept-field içindeki resim iki değerler alanını gösterir.
 
 ::: figure fig:ept-field {fig=c3-ept-field width=0.9}
-(a) Satırları $(1, 2)$ ve $(0, 3)$ olan matris için $W(A)$: odakları 1 ve 3 (siyah) olan $(u - 2)^{2} / 2 + v^{2} \le 1$ elips bölgesi (renkli). Gri noktalar, rastgele seçilen 400 birim $x$ için $x^{*} A x$ değerleridir. (b) 8 mertebeli rastgele bir gerçek $R$ matrisi: 180 yönden elde edilen $W(R)$ sınırı ve özdeğerler. Sayısal apsis $0.548$'dir (kesikli çizgi), özdeğerler için bu değer $0.427$'dir. Sayısal yarıçap $0.723$'tür ve $\lVert R \rVert = 0.954$'tür.
+(a) Satırları $(1, 2)$ ve $(0, 3)$ olan matris için $W(A)$: odakları 1 ve 3 (siyah) olan $(u - 2)^{2} / 2 + v^{2} \le 1$ elips bölgesi (vurgulu). Gri noktalar, rastgele seçilen 400 birim $x$ için $x^{*} A x$ değerleridir. (b) 8 mertebeli rastgele bir gerçek $R$ matrisi: 180 yönden elde edilen $W(R)$ sınırı ve özdeğerler. Sayısal apsis $0.548$'dir (kesikli çizgi), özdeğerler için bu değer $0.427$'dir. Sayısal yarıçap $0.723$'tür ve $\lVert R \rVert = 0.954$'tür.
 :::
 
 ## Sayısal apsis ve üstel fonksiyon

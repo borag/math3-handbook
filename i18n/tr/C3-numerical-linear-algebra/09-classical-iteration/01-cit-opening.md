@@ -33,7 +33,7 @@ C1, model problemde Jacobi ve Gauss-Seidel hızlarını (@prop:itm-model-rates) 
 | SOR, $\omega_{\mathrm{opt}} = 1.8215$ | $\omega_{\mathrm{opt}} - 1$ | 0.8215 | 71 | 94 |
 | Chebyshev | $\sqrt{\omega_{\mathrm{opt}} - 1}$ | 0.9063 | 141 | 147 |
 
-SOR dışında öngörüler yakındır. $\omega_{\mathrm{opt}}$ değerinde $G_\omega$ matrisinin iki özdeğeri çakışır ve $G_\omega$ bir Jordan bloğu içerir. Bu yüzden hata $\rho^{k}$ gibi değil, $k \rho^{k}$ gibi davranır. $1 - \rho$ farkları, Jacobi ve Gauss-Seidel için $h^{2}$ mertebesinde, diğer ikisi için $h$ mertebesindedir. $h$ yarıya indiğinde ilk ikisi 4 kat, diğer ikisi 2 kat fazla adım ister.
+SOR dışında öngörüler yakındır. $\omega_{\mathrm{opt}}$ değerinde $G_\omega$ matrisinin iki özdeğeri çakışır ve $G_\omega$ bir Jordan bloğu içerir. Bu yüzden hata $\rho^{k}$ gibi değil, $k \rho^{k}$ gibi davranır. $1 - \rho$ farkları, Jacobi ve Gauss-Seidel için $h^{2}$ mertebesinde, diğer ikisi için $h$ mertebesindedir. $h$ yarıya indiğinde ilk ikisi 4 katı, diğer ikisi 2 katı adım ister.
 
 Bölümün planı bu sayıları izler. @sec:cit-m-matrices ve @sec:cit-regular, Jacobi ve Gauss-Seidel yöntemlerinin geniş bir matris sınıfı için yakınsadığını ve Gauss-Seidel'in daha hızlı olduğunu ispatlar. @sec:cit-young, SOR ile Jacobi arasındaki bağıntıyı ispatlar. @sec:cit-chebyshev Chebyshev hızını açıklar, @sec:cit-ssor ise simetrik ve blok değişkelerini ele alır.
 

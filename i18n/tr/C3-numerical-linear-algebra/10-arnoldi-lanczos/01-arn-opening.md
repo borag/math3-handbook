@@ -16,12 +16,12 @@ C1'deki kuvvet yöntemi yalnızca çarpımları kullanır. Bir $x_0$ başlangı�
 
 Kuvvet yöntemi yalnızca son vektör $x_{30}$'u saklar, oysa 30 çarpım bütün bir uzayı gerer. Şu Krylov alt uzayına bakalım:
 $$ \mathcal{K}_k(A, v) = \operatorname{span} \{ v, A v, \dots, A^{k - 1} v \} $$
-@def:nla-krylov-subspace içinde tanımlanan bu uzay, $x_{k - 1}$'i ve bu vektörlerin her doğrusal bileşimini içerir. Bu uzaydaki en iyi yaklaşım çok daha iyidir. @fig:arn-opening, @sec:arn-lanczos içinde türetilen Lanczos sürecinin sonucunu gösteriyor. 30 çarpımdan sonra en büyük kestirim 7.9855'tir ve hata 0.0126'dır. Bu, kuvvet yönteminin hatasından on bir kat küçüktür. En küçük kestirim $\lambda_{\min}$'in 0.0111 üzerindedir. Kuvvet yöntemi ise kaydırma olmadan bunu hiç bulamaz.
+@def:nla-krylov-subspace içinde tanımlanan bu uzay, $x_{k - 1}$'i ve bu vektörlerin her doğrusal bileşimini içerir. Bu uzaydaki en iyi yaklaşım çok daha iyidir. @fig:arn-opening, @sec:arn-lanczos içinde türetilen Lanczos sürecinin sonucunu gösteriyor. 30 çarpımdan sonra en büyük kestirim 7.9855'tir ve hata 0.0126'dır. Bu, kuvvet yönteminin hatasının on birde biridir. En küçük kestirim $\lambda_{\min}$'in 0.0111 üzerindedir. Kuvvet yöntemi ise kaydırma olmadan bunu hiç bulamaz.
 
 $k$. adımda yöntem $k$ kestirim verir. Bunlara Ritz değerleri denir. En büyük ve en küçük olanlar spektrumun uçlarına hızla yaklaşır, içerdekiler ise yavaş yaklaşır. Maliyet küçüktür: 30 çarpım ve indirgeme bağıntısı için adım başına yaklaşık $9n$ flop, toplamda $10^{7}$ flop'tan az. Yalnızca özdeğerleri istiyorsak üç vektörlük bellek yeter.
 
 ::: check chk:arn-opening
 1. @fig:arn-opening içindeki matrisin 49 600 sıfırdan farklı elemanı var. Resimdeki 30 çarpım kaç flop tutar ve bu, üç köşegenli biçime indirgemenin $1.3 \cdot 10^{12}$ flop'u ile nasıl karşılaştırılır?
 2. Simetrik bir matris için kuvvet yönteminin Rayleigh bölümü neden hiçbir zaman $\lambda_{\max}$'ın üstüne çıkamaz?
-3. Kuvvet yönteminin $x_{29}$ vektörü $\mathcal{K}_{30}(A, x_0)$ içinde yer alır. Bu, $\mathcal{K}_{30}$ üzerindeki en iyi Rayleigh bölümünün, kuvvet yönteminin 29 adım sonraki Rayleigh bölümünden en az onun kadar iyi olduğunu neden gösterir?
+3. Kuvvet yönteminin $x_{29}$ vektörü $\mathcal{K}_{30}(A, x_0)$ içinde yer alır. Bu, $\mathcal{K}_{30}$ üzerindeki en iyi Rayleigh bölümünün, en az kuvvet yönteminin 29 adım sonraki Rayleigh bölümü kadar iyi olduğunu neden gösterir?
 :::

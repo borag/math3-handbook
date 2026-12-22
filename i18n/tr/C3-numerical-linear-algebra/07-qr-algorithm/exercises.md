@@ -67,7 +67,7 @@ Francis [@francis1961; @francis1962] ve Kublanovskaya [@kublanovskaya1962] taraf
 :::
 
 ::: exercise exr:qra-wilkinson-global {level=4 source=wilkinson1968}
-Wilkinson'un @thm:qra-wilkinson-global teoreminin ispatını ve Parlett'in anlatımını [@parlett1998, Bölüm 8] okuyun. Her adımda hangi nicelik azalır ve bu argüman Rayleigh kaydırması için neden başarısız olur?
+Wilkinson'ın @thm:qra-wilkinson-global teoreminin ispatını ve Parlett'in anlatımını [@parlett1998, Bölüm 8] okuyun. Her adımda hangi nicelik azalır ve bu argüman Rayleigh kaydırması için neden başarısız olur?
 :::
 
 ::: exercise exr:qra-laplacian {level=2 compute=true}

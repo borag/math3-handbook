@@ -53,7 +53,7 @@ burada $B_k$, köşegeni $\mu_1, \dots, \mu_k$ olan ve onun altında $\nu_2, \do
 $x_k = V_k y_k$ alan ve $y_k$'yi $\lVert \nu_1 e_1 - B_k y \rVert$ değerini en küçük yapacak biçimde seçen yönteme **LSQR** denir. LSQR bu küçük problemi, GMRES'in Bölüm 11'de yaptığı gibi, her adımda güncellenen Givens dönmeleriyle çözer.
 :::
 
-@eq:cgm-gkl-relation eşitliğinden ve $b = \nu_1 U_{k + 1} e_1$ ifadesinden $\lVert b - A V_k y \rVert = \lVert \nu_1 e_1 - B_k y \rVert$ bulunur. Yani LSQR, artık normunu $V_k$'nın gerdiği uzay üzerinde en küçük yapar.
+@eq:cgm-gkl-relation eşitliğinden ve $b = \nu_1 U_{k + 1} e_1$ ifadesinden $\lVert b - A V_k y \rVert = \lVert \nu_1 e_1 - B_k y \rVert$ bulunur. Yani LSQR, artık normunu $V_k$'nin gerdiği uzay üzerinde en küçük yapar.
 
 ::: theorem thm:cgm-lsqr-cgls (LSQR ile CGLS aynıdır)
 $A$ tam sütun rankına sahip olsun ve iki süreç de $k$. adımdan önce durmasın. Kesin aritmetikte LSQR'nin ve CGLS'nin $k$. yaklaşık çözümleri eşittir: ikisi de $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$ üzerinde $\lVert b - A x \rVert$ değerini en küçük yapan tek vektördür.

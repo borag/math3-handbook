@@ -10,7 +10,7 @@ $D = \operatorname{diag}(d_1, \dots, d_{100})$ olsun. Burada $d_i$ sayıları $[
 
 @fig:gmr-opening üç farklı sonuç gösteriyor. Köşegen matris için, yani $\beta = 0$ için, artık 14. adımda $10^{-10}$'un altına düşer. $\beta = 1$ için 33 adım gerekir. $\beta = 2$ için artık 10. adımda $1.7 \cdot 10^{-2}$ değerine düşer, sonra 60. adıma kadar $1.38 \cdot 10^{-2}$'nin üstünde kalır.
 
-Simetrik bir matris için özdeğerler, eşlenik gradyan yönteminin hızını belirler (@thm:itm-cg-chebyshev). Normal olmayan bir matris için özdeğerler GMRES'in hızını belirlemez. @sec:gmr-any-curve kısmında, artıkların azalmayan her eğrisinin, sıfırdan farklı gerçek özdeğerlerin her kümesiyle ortaya çıkabildiğini ispatlayacağız. $A_2$ matrisi normal olmaktan çok uzaktır. Özdeğerleri $[1, 2]$ aralığındadır, ama $\lVert A_2^{-1} \rVert$ yaklaşık $4.7 \cdot 10^{13}$'tür. Normal bir matris için bu değer en çok 1 olurdu.
+Simetrik bir matris için özdeğerler, eşlenik gradyan yönteminin hızını belirler (@thm:itm-cg-chebyshev). Normal olmayan bir matris için özdeğerler GMRES'in hızını belirlemez. @sec:gmr-any-curve kısmında, artıkların artmayan her eğrisinin, sıfırdan farklı gerçek özdeğerlerin her kümesiyle ortaya çıkabildiğini ispatlayacağız. $A_2$ matrisi normal olmaktan çok uzaktır. Özdeğerleri $[1, 2]$ aralığındadır, ama $\lVert A_2^{-1} \rVert$ yaklaşık $4.7 \cdot 10^{13}$'tür. Normal bir matris için bu değer en çok 1 olurdu.
 
 ::: check chk:gmr-opening
 1. $A_\beta$ matrislerinin özdeğerleri neden her $\beta$ için aynıdır?

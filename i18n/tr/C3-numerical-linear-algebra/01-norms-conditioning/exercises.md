@@ -41,7 +41,7 @@ $A$, @exr:cond-kappa-by-hand alıştırmasındaki matris olsun.
 ::: exercise exr:cond-norm-equivalence {level=2}
 1. $x \in F^n$ için $\lVert x \rVert_2 \le \lVert x \rVert_1 \le \sqrt n \, \lVert x \rVert_2$ olduğunu gösterin ve her eşitsizliğin eşitlik olduğu tüm $x$'leri bulun.
 2. Her $n \times n$ $A$ matrisi için $\lVert A \rVert_2 / \sqrt n \le \lVert A \rVert_1 \le \sqrt n \, \lVert A \rVert_2$ olduğunu çıkarın.
-3. $\kappa_1(A)$ ile $\kappa_2(A)$'nın en çok $n$ çarpanı kadar farklı olduğunu, $\kappa_2(A)$ ile $\kappa_\infty(A)$'nın da öyle olduğunu gösterin. $\kappa_1(A)$ ve $\kappa_\infty(A)$ için hangi çarpanı elde edersiniz? Demek ki bu normlardan birinde kötü koşullu olan bir matris hepsinde kötü koşulludur.
+3. $\kappa_1(A)$ ile $\kappa_2(A)$'dan birinin ötekinin en çok $n$ katı olduğunu, $\kappa_2(A)$ ile $\kappa_\infty(A)$ için de aynısının geçerli olduğunu gösterin. $\kappa_1(A)$ ve $\kappa_\infty(A)$ için hangi çarpanı elde edersiniz? Demek ki bu normlardan birinde kötü koşullu olan bir matris hepsinde kötü koşulludur.
 :::
 
 ::: exercise exr:cond-weighted-dual {level=2}
@@ -71,7 +71,7 @@ $A$, tekil değerleri $\sigma_1 \ge \dots \ge \sigma_n > 0$ olan tersinir bir $n
 
 1. $\kappa_2(A) = \sigma_1 / \sigma_n$ olduğunu ve üniter $U$ ile $V$ için $\kappa_2(UAV) = \kappa_2(A)$ olduğunu gösterin.
 2. $\kappa_2(A^* A) = \kappa_2(A)^2$ olduğunu gösterin.
-3. $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$ için $\sigma_1^2 + \sigma_2^2 = \lVert A \rVert_F^2$ ve $\sigma_1 \sigma_2 = |\det A|$ eşitliklerinden $\sigma_1$ ile $\sigma_2$'yi bulun ve $\kappa_2(A)$ ile $\kappa_2(A^* A)$ değerlerini hesaplayın. Bölüm 4, bu kareye en küçük kareler konusunda geri döner.
+3. $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$ için $\sigma_1^2 + \sigma_2^2 = \lVert A \rVert_F^2$ ve $\sigma_1 \sigma_2 = |\det A|$ eşitliklerinden $\sigma_1$ ile $\sigma_2$'yi bulun ve $\kappa_2(A)$ ile $\kappa_2(A^* A)$ değerlerini hesaplayın. Bölüm 4, koşul sayısının karesinin alınmasına en küçük kareler konusunda geri döner.
 :::
 
 ::: exercise exr:cond-schatten-two {level=2}
@@ -117,7 +117,7 @@ $x \in F^n$ ve $1 \le p \le r \le \infty$ olsun.
 
 1. $\lVert x \rVert_r \le \lVert x \rVert_p$ olduğunu gösterin. $x$'i $\lVert x \rVert_p = 1$ olacak şekilde ölçekleyin ve $|x_i|^r$ ile $|x_i|^p$ değerlerini karşılaştırın.
 2. @thm:cond-holder teoremini, elemanları $|x_i|^p$ ve $1$ olan vektörlere $r/p$ üssüyle uygulayın ve $\lVert x \rVert_p \le n^{1/p - 1/r} \lVert x \rVert_r$ olduğunu gösterin.
-3. $p \to \infty$ iken $\lVert x \rVert_p \to \lVert x \rVert_\infty$ olduğunu çıkarın ve @fig:cond-unit-balls içindeki iç içe birim toplarını açıklayın.
+3. $p \to \infty$ iken $\lVert x \rVert_p \to \lVert x \rVert_\infty$ olduğunu çıkarın ve @fig:cond-unit-balls içindeki iç içe birim yuvarlarını açıklayın.
 :::
 
 ::: exercise exr:cond-componentwise-sharp {level=3}
@@ -131,7 +131,7 @@ Bu alıştırma, @eq:cond-componentwise içindeki $\operatorname{cond}(A, x)$ de
 ::: exercise exr:cond-dual-unique {level=3}
 1. $1 < p < \infty$ olsun. Young eşitsizliği @eq:cond-young ifadesinin yalnızca $a^p = b^q$ olduğunda eşitlik olduğunu gösterin.
 2. $p$-normunda her $x \ne 0$ için tek bir dual vektör olduğunu, bunun @thm:cond-holder teoreminin ispatındaki vektörün $\lVert x \rVert_p^{p - 1}$'e bölünmüş hâli olduğunu çıkarın.
-3. $x = (1, 1)$ için $\infty$-normundaki ve $x = (1, 0)$ için 1-normundaki tüm dual vektörleri bulun. Cevabı @fig:cond-unit-balls içindeki birim topların köşeleri ve kenarlarıyla ilişkilendirin.
+3. $x = (1, 1)$ için $\infty$-normundaki ve $x = (1, 0)$ için 1-normundaki tüm dual vektörleri bulun. Cevabı @fig:cond-unit-balls içindeki birim yuvarların köşeleri ve kenarlarıyla ilişkilendirin.
 :::
 
 ::: exercise exr:cond-trace-inequality {level=4 source=hornjohnson2013}

@@ -38,7 +38,7 @@ $x_k \in x_0 + \mathcal{K}_k$ seçmenin ikinci bir yolu, $r_k \perp \mathcal{K}_
 $H_k$ tekil değilse $H_k y_k = \beta e_1$ olacak biçimde $x_k = x_0 + V_k y_k$ alan yönteme **tam ortogonalleştirme yöntemi** (full orthogonalization method), kısaca FOM, denir.
 :::
 
-O zaman @eq:gmr-residual gereğince $V_k^{\mathsf T} r_k = \beta e_1 - H_k y_k = 0$ olur. FOM, eşlenik gradyanların Arnoldi benzeridir ve simetrik pozitif tanımlı $A$ için eşlenik gradyanların kendisidir. Artık normu $h_{k + 1, k} \lvert e_k^{\mathsf T} y_k \rvert$'dir ve @prop:gmr-givens-residual içindeki kosinüslerle GMRES'e bağlanır [@saad2003]:
+O zaman @eq:gmr-residual gereğince $V_k^{\mathsf T} r_k = \beta e_1 - H_k y_k = 0$ olur. FOM, eşlenik gradyan yönteminin Arnoldi benzeridir ve simetrik pozitif tanımlı $A$ için eşlenik gradyan yönteminin kendisidir. Artık normu $h_{k + 1, k} \lvert e_k^{\mathsf T} y_k \rvert$'dir ve @prop:gmr-givens-residual içindeki kosinüslerle GMRES'e bağlanır [@saad2003]:
 $$ \lVert r_k^{\mathrm{F}} \rVert = \frac{\lVert r_k^{\mathrm{G}} \rVert}{\lvert c_k \rvert} , \qquad \lvert c_k \rvert = \Bigl( 1 - \frac{\lVert r_k^{\mathrm{G}} \rVert^2}{\lVert r_{k - 1}^{\mathrm{G}} \rVert^2} \Bigr)^{1/2} . $$ {#eq:gmr-fom}
 GMRES durağanlaştığında $c_k = 0$ olur, $H_k$ tekildir ve FOM'un yaklaşık çözümü yoktur. GMRES iyi ilerleme kaydettiğinde ikisi birbirine yakındır. Bu yüzden FOM, GMRES'in dönmeleri üzerinde çalışabilir ve $\lvert \gamma_{k + 1} / c_k \rvert$ değerini izleyebilir.
 
@@ -60,7 +60,7 @@ Eşlenik gradyan yöntemi üç terim kullanır ve birkaç vektör saklar, yine d
 $s \ge 0$ olsun. $x_0 + \mathcal{K}_k(A, r_0)$ üzerinde hatayı $\langle \cdot , \cdot \rangle$ normunda en küçük yapan yaklaşık çözümleri ele alın. Bu yaklaşık çözümler her $r_0$ için $s + 2$ terimli bir indirgeme bağıntısını sağlar ancak ve ancak $d(A) \le s + 2$ ise ya da derecesi en çok $s$ olan bir $q$ polinomu için $A^{\dagger} = q(A)$ ise.
 :::
 
-$s = 1$ için ikinci koşul $A^{\dagger} = \alpha A + \gamma I$ der. Öklid iç çarpımında bu, $A$'nın normal olduğu ve özdeğerlerinin bir doğru üzerinde bulunduğu anlamına gelir; örneğin bir Hermitsel matrisin kaydırılmış bir katı gibi. Genel simetrik olmayan bir matris için bir seçim yapmak gerekir: GMRES gibi uzun indirgeme bağıntılarıyla en iyi olmak ya da @sec:gmr-bicg içindeki yöntemler gibi minimum olmadan kısa indirgeme bağıntıları kullanmak [@liesen2013].
+$s = 1$ için ikinci koşul $A^{\dagger} = \alpha A + \gamma I$ der. Öklid iç çarpımında bu, $A$'nın normal olduğu ve özdeğerlerinin bir doğru üzerinde bulunduğu anlamına gelir; örneğin bir Hermitsel matrisin kaydırılmış bir katı böyledir. Genel simetrik olmayan bir matris için bir seçim yapmak gerekir: GMRES gibi uzun indirgeme bağıntılarıyla en iyi olmak ya da @sec:gmr-bicg içindeki yöntemler gibi minimum olmadan kısa indirgeme bağıntıları kullanmak [@liesen2013].
 
 ::: check chk:gmr-restart
 1. $m < n$ iken GMRES($m$) devirli kaydırmada neden hiç yer değiştirmez?

@@ -22,9 +22,9 @@ Fark özvektörlerdedir: $T$'nin özvektörlerinden oluşan bir ortonormal taban
 
 C1'deki QR algoritması, $\lVert E \rVert_2$ değeri $u \lVert A \rVert_2$'nin ılımlı bir katı olan bir $A + E$ matrisinin kesin özdeğerlerini hesaplar. Bu yüzden soru şudur: hangi $z$ için, $z$ sayısı $A + E$ matrisinin bir özdeğeri olacak biçimde bu büyüklükte bir $E$ vardır?
 
-Jordan bloğu için cevap, yarıçapı yaklaşık 0.1 olan dairedir. $z = 0.1$ noktasında $z I - J$ matrisinin en küçük tekil değeri $0.99 \cdot 10^{-16}$'dır. Dairenin her noktası, 0 kadar iyi bir cevaptır, çünkü veriler özdeğeri daha yakından belirlemez.
+Jordan bloğu için cevap, yarıçapı yaklaşık 0.1 olan disktir. $z = 0.1$ noktasında $z I - J$ matrisinin en küçük tekil değeri $0.99 \cdot 10^{-16}$'dır. Diskin her noktası, 0 kadar iyi bir cevaptır, çünkü veriler özdeğeri daha yakından belirlemez.
 
-@sec:ept-left-right ve @sec:ept-normality kısımları özdeğerlerin duyarlılığını ölçer. @sec:ept-hermitian ve @sec:ept-subspaces kısımları Hermitsel matrisleri ele alır. @sec:ept-pseudospectra kısmı buna benzer daireler çizer. @sec:ept-field kısmı ise $\lVert A^k \rVert$ ve $\lVert e^{tA} \rVert$ büyüklüklerine geçer.
+@sec:ept-left-right ve @sec:ept-normality kısımları özdeğerlerin duyarlılığını ölçer. @sec:ept-hermitian ve @sec:ept-subspaces kısımları Hermitsel matrisleri ele alır. @sec:ept-pseudospectra kısmı buna benzer diskler çizer. @sec:ept-field kısmı ise $\lVert A^k \rVert$ ve $\lVert e^{tA} \rVert$ büyüklüklerine geçer.
 
 ::: check chk:ept-opening
 1. $n = 8$ ve $\varepsilon = 10^{-16}$ için $J_n + \varepsilon e_n e_1^{\mathsf T}$ matrisinin özdeğerlerini bulun. Modülleri nedir?

@@ -35,20 +35,20 @@ Tersine, $u$ ve $v$ birim vektörler olmak üzere $\sigma = \sigma_{\min}(z I - 
 $z I - A$ matrisinin en küçük tekil üçlüsü, $z$'yi bir özdeğer yapan en küçük pertürbasyonu verir. Bu pertürbasyonun rankı birdir. Kümeler açıktır ve her bileşen bir özdeğer içerir (@exr:ept-pseudospectra-components).
 
 ::: proposition prop:ept-normal-pseudospectra (Normal matrislerin sözde spektrumları)
-Her $A$ için $\Lambda_\varepsilon(A)$, özdeğerler çevresindeki $\varepsilon$ yarıçaplı açık dairelerin birleşimini içerir. $A$ normal ise bu birleşime eşittir. $A = V \Lambda V^{-1}$ ise $\varepsilon \kappa(V)$ yarıçaplı dairelerin birleşiminde kalır.
+Her $A$ için $\Lambda_\varepsilon(A)$, özdeğerler çevresindeki $\varepsilon$ yarıçaplı açık disklerin birleşimini içerir. $A$ normal ise bu birleşime eşittir. $A = V \Lambda V^{-1}$ ise $\varepsilon \kappa(V)$ yarıçaplı disklerin birleşiminde kalır.
 :::
 
 ::: proof
-$\lvert z - \lambda_i \rvert < \varepsilon$ ise $z$, $A + (z - \lambda_i) I$ matrisinin özdeğeridir ve üçüncü tanım geçerlidir. $U$ üniter olmak üzere $A = U \Lambda U^{*}$ ise $\lVert (z I - A)^{-1} \rVert = \lVert (z I - \Lambda)^{-1} \rVert = 1 / \min_i \lvert z - \lambda_i \rvert$ olur. Bu değer, $1 / \varepsilon$'u ancak ve ancak $z$ dairelerden birinde ise aşar. Son iddia, üçüncü tanıma uygulanan Bauer-Fike teoremidir (@eq:ept-bauer-fike).
+$\lvert z - \lambda_i \rvert < \varepsilon$ ise $z$, $A + (z - \lambda_i) I$ matrisinin özdeğeridir ve üçüncü tanım geçerlidir. $U$ üniter olmak üzere $A = U \Lambda U^{*}$ ise $\lVert (z I - A)^{-1} \rVert = \lVert (z I - \Lambda)^{-1} \rVert = 1 / \min_i \lvert z - \lambda_i \rvert$ olur. Bu değer, $1 / \varepsilon$'u ancak ve ancak $z$ disklerden birinde ise aşar. Son iddia, üçüncü tanıma uygulanan Bauer-Fike teoremidir (@eq:ept-bauer-fike).
 :::
 
-Normal olmayan bir matriste sözde spektrumlar bu dairelerden çok daha büyük olabilir.
+Normal olmayan bir matriste sözde spektrumlar bu disklerden çok daha büyük olabilir.
 
 ## Jordan bloğu ve Grcar matrisi
 
-$n$ mertebeli $J$ Jordan bloğunun sözde spektrumları, 0 merkezli dairelerdir. Üniter $D = \operatorname{diag}(1, e^{i \varphi}, \dots, e^{i (n - 1) \varphi})$ için $D J D^{-1} = e^{-i \varphi} J$ olur, bu yüzden $\sigma_{\min}(z I - J)$ yalnızca $\lvert z \rvert$'ye bağlıdır. @eq:ept-corner içindeki köşe pertürbasyonu, yarıçapın en az $\varepsilon^{1/n}$ olduğunu gösterir.
+$n$ mertebeli $J$ Jordan bloğunun sözde spektrumları, 0 merkezli disklerdir. Üniter $D = \operatorname{diag}(1, e^{i \varphi}, \dots, e^{i (n - 1) \varphi})$ için $D J D^{-1} = e^{-i \varphi} J$ olur, bu yüzden $\sigma_{\min}(z I - J)$ yalnızca $\lvert z \rvert$'ye bağlıdır. @eq:ept-corner içindeki köşe pertürbasyonu, yarıçapın en az $\varepsilon^{1/n}$ olduğunu gösterir.
 
-@fig:ept-pseudospectra-jordan içindeki resimde her yarıçap, $\varepsilon^{1/16}$'nın biraz üstündedir. Bu değerler $0.750$, $0.562$, $0.422$ ve $0.316$'dır. $\varepsilon = 10^{-16}$ için yarıçap $0.10006$'dır. Bu, @sec:ept-opening kısmındaki dairedir: geriye doğru kararlı bir algoritma bu dairenin herhangi bir noktasını döndürebilir.
+@fig:ept-pseudospectra-jordan içindeki resimde her yarıçap, $\varepsilon^{1/16}$'nın biraz üstündedir. Bu değerler $0.750$, $0.562$, $0.422$ ve $0.316$'dır. $\varepsilon = 10^{-16}$ için yarıçap $0.10006$'dır. Bu, @sec:ept-opening kısmındaki disktir: geriye doğru kararlı bir algoritma bu diskin herhangi bir noktasını döndürebilir.
 
 ::: figure fig:ept-pseudospectra-jordan {fig=c3-ept-pseudospectra-jordan width=0.75}
 16 mertebeli Jordan bloğu için $\Lambda_\varepsilon(J)$ sınırları, $\varepsilon = 10^{-2}$, $10^{-4}$, $10^{-6}$ ve $10^{-8}$ değerlerinde, dıştan içe doğru, yarıçapları $0.799$, $0.577$, $0.427$ ve $0.318$ olan çemberlerdir. Bunlar ikiye bölme yöntemiyle bulundu ve $61 \times 61$ noktalık bir ızgaradaki eş düzey eğrileriyle kontrol edildi. Yarıçapı $0.1$ olan noktalı çember, $\varepsilon = 10^{-16}$ için sınırdır.

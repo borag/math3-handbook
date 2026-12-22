@@ -14,7 +14,7 @@ Kötü koşullanmanın örneği olarak iki matris ailesi sürekli karşımıza �
 $$ H_2 = \begin{bmatrix} 1 & \frac12 \\ \frac12 & \frac13 \end{bmatrix} , \qquad H_2^{-1} = \begin{bmatrix} 4 & -6 \\ -6 & 12 \end{bmatrix} , $$ {#eq:cond-hilbert-two}
 Böylece $\lVert H_2 \rVert_\infty = \frac32$, $\lVert H_2^{-1} \rVert_\infty = 18$ ve $\kappa_\infty(H_2) = 27$ olur. @exr:cond-lean-hilbert alıştırması bu olguları Lean'de kontrol eder.
 
-Daha büyük $n$ için büyümeyi yuvarlama hataları olmadan görmek amacıyla $H_n$'yi rasyonel aritmetikle tersleriz. $[H_n \mid I]$ üzerinde Gauss-Jordan yok etmesi, doğruluk için pivotlama gerektirmez, çünkü aritmetik kesindir ve sıfırdan farklı her pivot işe yarar.
+Daha büyük $n$ için büyümeyi yuvarlama hataları olmadan görmek amacıyla $H_n$'nin tersini rasyonel aritmetikle alırız. $[H_n \mid I]$ üzerinde Gauss-Jordan yok etmesi, doğruluk için pivotlama gerektirmez, çünkü aritmetik kesindir ve sıfırdan farklı her pivot işe yarar.
 
 ::: algorithm alg:cond-hilbert-exact (Gauss-Jordan yok etmesiyle kesin ters)
 1. elemanları rasyonel olan $n \times 2n$ türünden $[A \mid I]$ matrisini kurun
@@ -92,7 +92,7 @@ Demek ki sorun düğümlerde değil, tek terimli tabandadır. İnterpolasyon pol
 
 ## İntegraller için Hölder eşitsizliği {#sec:cond-link-n6 link=N6}
 
-Bu kısım, bölümü N6'nın integrallerine bağlar. @thm:cond-holder ispatı yalnızca Young eşitsizliğini @eq:cond-young ve bir toplamı kullandı. Toplamı bir integralle değiştirirseniz aynı ispat, fonksiyonlar için Hölder eşitsizliğini verir: bir ölçü uzayında ölçülebilir $f$ ve $g$ fonksiyonları ile $1 < p, q < \infty$ eşlenik üsleri için
+Bu kısım, bölümü N6'nın integrallerine bağlar. @thm:cond-holder ispatı yalnızca Young eşitsizliğini @eq:cond-young ve bir toplamı kullandı. Toplamın yerine bir integral koyarsanız aynı ispat, fonksiyonlar için Hölder eşitsizliğini verir: bir ölçü uzayında ölçülebilir $f$ ve $g$ fonksiyonları ile $1 < p, q < \infty$ eşlenik üsleri için
 $$ \int |f g| \le \Big( \int |f|^p \Big)^{1/p} \Big( \int |g|^q \Big)^{1/q} . $$ {#eq:cond-holder-integral}
 Sağdaki iki integral sonlu ve pozitif olduğunda, bunların 1 olması için $f$ ve $g$'yi normalleştirin, her noktada $a = |f|$ ve $b = |g|$ için @eq:cond-young eşitsizliğini uygulayın ve integral alın. Vektörlerde olduğu gibi eşitsizlik Minkowski eşitsizliğini verir ve böylece $L^p$ uzaylarının $\lVert f \rVert_p = (\int |f|^p)^{1/p}$ normlarını verir. @def:cond-dual-norm tanımındaki dual norm da aynen geçer: $1 < p < \infty$ için $L^p$ üzerindeki her sürekli doğrusal fonksiyonel, $L^q$ içindeki bir $g$ fonksiyonu için $f \mapsto \int f g$ biçimindedir ve normu $\lVert g \rVert_q$'dur. Bizim vektörlerimiz, her birinin kütlesi 1 olan $n$ noktalı bir ölçü uzayının durumudur; böylece bu bölümün $p$-normları, N6'nın kurduğu fonksiyon uzaylarının sonlu bir modelidir.
 

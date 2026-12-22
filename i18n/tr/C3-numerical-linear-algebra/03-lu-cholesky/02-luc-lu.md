@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A1, LU ayrışımını tanımladı (@def:lu-factorization), satır değiş tokuşu olmadan yok etmenin onu ürettiğini ispatladı (@thm:lu) ve onu @alg:lu olarak yazdı. $n \times n$ bir matris üzerinde yok etme yaklaşık $\frac{2}{3} n^{3}$ flop tutar (@prop:elimination-count). Bu kısım aritmetiği korur ve onun yapılma sırasını değiştirir. Sıra sonucu değiştirmez, birleşik çarpma-toplama kullanılmadığında kayan noktada bile değiştirmez, ama hızı değiştirir.
+A1, LU ayrışımını tanımladı (@def:lu-factorization), satır değişimi olmadan yok etmenin onu ürettiğini ispatladı (@thm:lu) ve onu @alg:lu olarak yazdı. $n \times n$ bir matris üzerinde yok etme yaklaşık $\frac{2}{3} n^{3}$ flop tutar (@prop:elimination-count). Bu kısım aritmetiği korur ve onun yapılma sırasını değiştirir. Sıra sonucu değiştirmez, birleşik çarpma-toplama kullanılmadığında kayan noktada bile değiştirmez, ama hızı değiştirir.
 
 ## Dış çarpım biçimi
 
@@ -38,14 +38,14 @@ Sağa bakan bloklu LU, $A$'yı $b$ genişliğinde bir blok sütuna ve geri kalan
 $$ A = \begin{pmatrix} A_{11} & A_{12} \\ A_{21} & A_{22} \end{pmatrix} = \begin{pmatrix} L_{11} & 0 \\ L_{21} & I \end{pmatrix} \begin{pmatrix} U_{11} & U_{12} \\ 0 & A_{22} - L_{21} U_{12} \end{pmatrix} , $$ {#eq:luc-blocked}
 burada $A_{11}$ matrisi $b \times b$ boyutundadır. Algoritmanın üç parçası vardır.
 
-1. $\begin{pmatrix} A_{11} \\ A_{21} \end{pmatrix} = \begin{pmatrix} L_{11} \\ L_{21} \end{pmatrix} U_{11}$ panelini bloksuz döngülerle, panel içinde kısmi pivotlama ile ayrıştırın. Satır değiş tokuşlarını bütün satırlara uygulayın.
+1. $\begin{pmatrix} A_{11} \\ A_{21} \end{pmatrix} = \begin{pmatrix} L_{11} \\ L_{21} \end{pmatrix} U_{11}$ panelini bloksuz döngülerle, panel içinde kısmi pivotlama ile ayrıştırın. Satır değişimlerini bütün satırlara uygulayın.
 2. $L_{11} U_{12} = A_{12}$ denklemini $U_{12}$ blok satırı için, $b$ satır ve $n - b$ sağ tarafla ileri yerine koyma ile çözün.
 3. Arka bloğu, $A_{22} \leftarrow A_{22} - L_{21} U_{12}$, tek bir matris çarpımı ile güncelleyin ve aynı biçimde ayrıştırın.
 
 @fig:luc-blocked bir adımı gösteriyor ve `Blocked` fonksiyonu üç parçayı çalıştırır.
 
 ::: figure fig:luc-blocked {fig=c3-luc-blocked width=0.9}
-$b$ blok boyutlu sağa bakan bloklu LU'nun bir adımı. Panel (renkli) bloksuz döngülerle ayrıştırılır. $U_{12}$ blok satırı (açık renk), $L_{11}$ ile bir üçgen çözümden gelir. $A_{22}$ arka bloğu (gri), iç boyutu $b$ olan bir matris çarpımı olan $-L_{21} U_{12}$ güncellemesini alır. İlk blok satır ve blok sütun (beyaz) artık değişmez.
+$b$ blok boyutlu sağa bakan bloklu LU'nun bir adımı. Panel (vurgulu) bloksuz döngülerle ayrıştırılır. $U_{12}$ blok satırı (açık renk), $L_{11}$ ile bir üçgen çözümden gelir. $A_{22}$ arka bloğu (gri), iç boyutu $b$ olan bir matris çarpımı olan $-L_{21} U_{12}$ güncellemesini alır. İlk blok satır ve blok sütun (beyaz) artık değişmez.
 :::
 
 Bloklu biçim, hangi çıkarmaların yapıldığını ya da bir elemana hangi sırayla ulaştıklarını değil, her çıkarmanın ne zaman yapıldığını değiştirir. `TestBlocked` testi, 200 mertebesinde rastgele bir matrisi $b = 1, 8, 32, 64$ ve $200$ ile ayrıştırır ve çarpanlar `Factor`'ınkilerle son bite kadar uyuşur (@exr:luc-blocked-order).

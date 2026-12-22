@@ -34,7 +34,7 @@ $\lambda_i = \lambda_i(A)$ ve $\mu_j = \lambda_j(A + E)$ yazalım. $A = U \Lambd
 $$ \lVert E \rVert_F^{2} = \lVert U^{*} (V M V^{*} - U \Lambda U^{*}) V \rVert_F^{2} = \lVert W M - \Lambda W \rVert_F^{2} = \sum_{i, j} \lvert w_{ij} \rvert^{2} (\mu_j - \lambda_i)^{2} . $$
 $S = (\lvert w_{ij} \rvert^{2})$ matrisi çift stokastiktir ve sağ taraf doğrusal bir $f(S)$ fonksiyonudur. Birkhoff teoremi gereğince, permütasyon matrisleri $P$ üzerinde $f(S) \ge \min f(P)$ olur. $(i, \pi(i))$ konumlarında birler olan matris $f = \sum_i (\mu_{\pi(i)} - \lambda_i)^{2}$ verir. Dolayısıyla
 $$ \lVert E \rVert_F^{2} \ge \min_\pi \sum_i (\mu_{\pi(i)} - \lambda_i)^{2} = \sum_i \mu_i^{2} + \sum_i \lambda_i^{2} - 2 \max_\pi \sum_i \lambda_i \mu_{\pi(i)} . $$
-Geriye, özdeşlik permütasyonunun $\sum_i \lambda_i \mu_{\pi(i)}$ toplamını en büyük yaptığını görmek kalır. $i < j$ iken $\pi(i) > \pi(j)$ ise, iki değeri yer değiştirmek toplamı $(\lambda_i - \lambda_j)(\mu_{\pi(j)} - \mu_{\pi(i)}) \ge 0$ kadar değiştirir. Tekrarlanan yer değiştirmeler, toplamı azaltmadan özdeşliğe ulaşır.
+Geriye, birim permütasyonun $\sum_i \lambda_i \mu_{\pi(i)}$ toplamını en büyük yaptığını görmek kalır. $i < j$ iken $\pi(i) > \pi(j)$ ise, iki değerin yerini değiştirmek toplamı $(\lambda_i - \lambda_j)(\mu_{\pi(j)} - \mu_{\pi(i)}) \ge 0$ kadar değiştirir. Tekrarlanan yer değiştirmeler, toplamı azaltmadan birim permütasyona ulaşır.
 :::
 
 Aynı ispat, $\lvert \mu_j - \lambda_i \rvert^{2}$ ve en iyi permütasyonla, normal $A$ ve $A + E$ için özgün teoremi verir [@hoffman1953]. Normal olmayan matrisler için teorem geçersizdir (@exr:ept-nonnormal).

@@ -10,7 +10,7 @@ $0 < a < b$ olsun ve $A$'nın özdeğerlerinin $[a, b]$ aralığında olduğunu 
 $$ \frac{\lVert e_k \rVert_A}{\lVert e_0 \rVert_A} \le E_k(a, b) = \min_{p \in \mathcal{P}_k^0} \max_{a \le x \le b} \lvert p(x) \rvert . $$ {#eq:cgm-ek}
 Bölüm 9 bu problem için iyi bir aday kurdu: @eq:cit-chebyshev-p ile verilen ölçeklenmiş Chebyshev polinomu. Bölüm 9 bu polinomun en iyi olduğunu söyledi ve ispatı @exr:cit-chebyshev-optimal alıştırmasına bıraktı. Biz burada onu tekliğiyle birlikte ispatlıyoruz.
 
-## Doruk noktası
+## Dönüm noktası
 
 $T_k$, $k$ dereceli Chebyshev polinomu olsun (@def:bap-chebyshev-t), yani $T_k(\cos t) = \cos k t$. Şunları tanımlayalım:
 $$ \kappa = \frac{b}{a} , \qquad \gamma = \frac{b + a}{b - a} = \frac{\kappa + 1}{\kappa - 1} , \qquad s(x) = \frac{b + a - 2x}{b - a} . $$
@@ -37,7 +37,7 @@ $w_{\pm} = x \pm \sqrt{x^{2} - 1}$ olsun; bunlar $w^{2} - 2 x w + 1 = 0$ denklem
 ::: theorem thm:cgm-chebyshev-minmax (Chebyshev min-max teoremi)
 $0 < a < b$, $\kappa = b/a$ ve $\sigma = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ olsun. O zaman şu eşitlik geçerlidir:
 $$ E_k(a, b) = \frac{1}{T_k(\gamma)} = \frac{2}{\sigma^{k} + \sigma^{-k}} , $$ {#eq:cgm-minmax-value}
-ve @eq:cgm-pstar ile verilen $p^{*}_k$, minimumun alındığı $\mathcal{P}_k^0$ içindeki tek polinomdur.
+ve @eq:cgm-pstar ile verilen $p^{*}_k$, $\mathcal{P}_k^0$ içinde minimumun alındığı tek polinomdur.
 :::
 
 İspat dört adımdan oluşur. $M = 1/T_k(\gamma)$ olsun.
@@ -60,7 +60,7 @@ $$ P(y) = \sum_{j = 0}^{k} P(y_j) \ell_j(y) , \qquad T_k(y) = \sum_{j = 0}^{k} (
 $y > 1$ için $\ell_j(y) = \prod_{i \ne j} (y - y_i)/(y_j - y_i)$ değerinin işareti $(-1)^j$'dir, çünkü $i < j$ olan $j$ tane indis için $y_i > y_j$ olur. Böylece $P(y) \le \sum_j \lvert \ell_j(y) \rvert = T_k(y)$ elde edilir; eşitlik yalnızca her $j$ için $P(y_j) = (-1)^j$ olduğunda sağlanır. $y = \gamma$ noktasında eşitlik vardır, bu yüzden $P$ ve $T_k$ $k + 1$ noktada örtüşür, $P = T_k$ ve $p = p^{*}_k$ olur.
 :::
 
-@fig:cgm-equioscillation, 2. adımı $k = 3$ için gösteriyor. İlk $k$ alternans noktasında mutlak değerce daha küçük olan bir rakip, bu noktalar arasında $p^{*}_3$ ile kesişmek zorundadır. O zaman farkın hiç sıfırı kalmaz ve rakip $b$ noktasında küçük kalamaz.
+@fig:cgm-equioscillation, 2. adımı $k = 3$ için gösteriyor. İlk $k$ alternans noktasında mutlak değerce daha küçük olan bir rakip, bu noktalar arasında $p^{*}_3$ ile kesişmek zorundadır. O zaman farkın başka sıfırı kalmaz ve rakip $b$ noktasında küçük kalamaz.
 
 ::: figure fig:cgm-equioscillation {fig=c3-cgm-equioscillation width=0.85}
 $[1, 10]$ için ölçeklenmiş $p = p^{*}_3$ polinomu, 1, 3.25, 7.75 ve 10 noktalarında dönüşümlü işaretlerle $\pm M$ değerine değer. $q = p - x(x - 2)(x - 7)/1000$ rakibi için de $q(0) = 1$ olur. İlk üç noktada büyüklükçe $M$'den küçüktür, 2 ve 7 noktalarında $p$ ile kesişir ve 10 noktasında büyüklükçe $M$'yi aşar.
@@ -79,7 +79,7 @@ $$ \lVert e_k \rVert_A \le \frac{2}{\sigma^{k} + \sigma^{-k}} \lVert e_0 \rVert_
 @eq:cgm-ek eşitsizliğini $[a, b] = [\lambda_1, \lambda_n]$ ile ve @thm:cgm-chebyshev-minmax teoremini uygulayın. İkinci eşitsizlik, paydadan $\sigma^{k}$ terimini atar.
 :::
 
-Bu, C1'deki @thm:itm-cg-chebyshev teoreminin en iyi sabitle verilmiş hâlidir. @thm:cgm-chebyshev-minmax gereğince, yalnızca $[\lambda_1, \lambda_n]$ aralığını kullanan hiçbir akıl yürütme daha küçük bir sınır veremez. İlk biçim, $2\sigma^{k}$ değerinden $1 + \sigma^{2k}$ çarpanı kadar küçüktür ve bu fark yalnızca ilk adımlarda önem taşır.
+Bu, C1'deki @thm:itm-cg-chebyshev teoreminin en iyi sabitle verilmiş hâlidir. @thm:cgm-chebyshev-minmax gereğince, yalnızca $[\lambda_1, \lambda_n]$ aralığını kullanan hiçbir akıl yürütme daha küçük bir sınır veremez. İlk biçim, $2\sigma^{k}$ değerinin $1 + \sigma^{2k}$ çarpanına bölünmüş hâlidir ve bu çarpan yalnızca ilk adımlarda önem taşır.
 
 ## Adımları saymak
 
@@ -101,7 +101,7 @@ $\kappa = 100$ ve $\varepsilon = 10^{-6}$ için $\sigma = 9/11$ olur ve kural 80
 3. adım sayısı $\leftarrow \lceil \tfrac12 (\sqrt{\kappa} + 1) \ln(2/\varepsilon) \rceil$ olsun
 :::
 
-`ChebyshevBound` ve `Steps` Go fonksiyonları bunları hesaplar, `BoundSteps` ise $2\sigma^{k} \le \varepsilon$ olan ilk $k$ değerini bulur. En dik iniş yöntemi, en kötü durumda enerji normunu adım başına $(\kappa - 1)/(\kappa + 1)$ oranında küçültür (@sec:itm-descent), bu yüzden adımları $\kappa$ gibi büyür. @fig:cgm-rate ikisini karşılaştırıyor.
+`ChebyshevBound` ve `Steps` Go fonksiyonları bunları hesaplar, `BoundSteps` ise $2\sigma^{k} \le \varepsilon$ olan ilk $k$ değerini bulur. En dik iniş yöntemi, en kötü durumda enerji normunu adım başına $(\kappa - 1)/(\kappa + 1)$ katına indirir (@sec:itm-descent), bu yüzden adımları $\kappa$ gibi büyür. @fig:cgm-rate ikisini karşılaştırıyor.
 
 ::: figure fig:cgm-rate {fig=c3-cgm-rate width=0.85}
 (a) CG'nin $\sigma$ hızı ve en dik inişin $(\kappa - 1)/(\kappa + 1)$ hızı, $\kappa$'ya karşı. (b) $10^{-6}$ için gereken adımlar: CG için @prop:cgm-steps ile, en dik iniş için sınırla verilmiştir. $\kappa = 100$ için CG'de 80, en dik inişte 691 adım; $\kappa = 10^{4}$ için 733 ve 69078 adım.

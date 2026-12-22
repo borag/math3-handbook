@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$31 \times 31$ ızgarasında Jacobi yinelemesi, 5 noktalı sistemin artığını $10^{6}$ kat küçültmek için 2825 adım ister. Gauss-Seidel 1414 adım ister. En iyi parametreyle SOR 94 adım, Jacobi'nin Chebyshev hızlandırması ise 147 adım ister. @fig:cit-opening dört yöntemin geçmişini gösteriyor.
+$31 \times 31$ ızgarasında Jacobi yinelemesi, 5 noktalı sistemin artığını $10^{6}$'da birine indirmek için 2825 adım ister. Gauss-Seidel 1414 adım ister. En iyi parametreyle SOR 94 adım, Jacobi'nin Chebyshev hızlandırması ise 147 adım ister. @fig:cit-opening dört yöntemin geçmişini gösteriyor.
 
 ::: figure fig:cit-opening {fig=c3-cit-opening width=0.85}
 $31 \times 31$ ızgarasının 5 noktalı matrisi için dört yöntemin $\lVert b - A x_k \rVert / \lVert b \rVert$ bağıl artığı; $n = 961$, $b$ birlerden oluşan vektör, $x_0 = 0$ ve eksenler logaritmik. Her eğri $10^{-6}$'da durur: $\omega = 1.8215$ ile SOR 94 adımda, Chebyshev hızlandırması 147 adımda, Gauss-Seidel 1414 adımda ve Jacobi 2825 adımda.
@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - Stein-Rosenberg teoremini ifade etmek ve ispatlamak;
 - SOR ile Jacobi'nin özdeğerleri arasındaki Young bağıntısını ispatlamak ve en iyi $\omega$ değerini bulmak;
 - bir yinelemeyi Chebyshev polinomlarıyla hızlandırmak ve hızını bulmak;
-- SSOR, çizgi Jacobi ve çizgi Gauss-Seidel yöntemlerini kullanmak ve klasik yöntemlerin neden pürüzsüz bir hata bıraktığını söylemek.
+- SSOR, satır Jacobi ve satır Gauss-Seidel yöntemlerini kullanmak ve klasik yöntemlerin neden pürüzsüz bir hata bıraktığını söylemek.
 
 ## Ön koşullar
 

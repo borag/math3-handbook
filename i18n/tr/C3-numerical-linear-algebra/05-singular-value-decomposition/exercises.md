@@ -35,7 +35,7 @@ $A$ kare ve tekil olmayan bir matris olsun. $\sigma_n = \min \{ \lVert E \rVert_
 :::
 
 ::: exercise exr:svdc-stacked {level=2}
-@eq:svdc-stacked içindeki üst üste yığılmış matrisin tekil değerlerinin $(\sigma_i^{2} + \lambda^{2})^{1/2}$ olduğunu gösterin ve koşul sayısını bulun. $\lambda$ küçükken yığılmış matrisin Householder QR ayrışımı, $A^{\mathsf T} A + \lambda^{2} I$ matrisinin Cholesky ayrışımından neden daha iyidir?
+@eq:svdc-stacked içindeki üst üste konmuş matrisin tekil değerlerinin $(\sigma_i^{2} + \lambda^{2})^{1/2}$ olduğunu gösterin ve koşul sayısını bulun. $\lambda$ küçükken üst üste konmuş matrisin Householder QR ayrışımı, $A^{\mathsf T} A + \lambda^{2} I$ matrisinin Cholesky ayrışımından neden daha iyidir?
 :::
 
 ::: exercise exr:svdc-tsvd-min {level=2}

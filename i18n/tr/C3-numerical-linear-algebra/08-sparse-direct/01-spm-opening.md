@@ -23,11 +23,11 @@ Yoğun Cholesky ayrışımı yaklaşık $n^{3}/3 \approx 3.3 \cdot 10^{11}$ flop
 | en küçük derece | 221 032 | 15 328 720 | @sec:spm-min-degree |
 | iç içe bölme | 258 661 | 15 561 079 | @sec:spm-nested-dissection |
 
-$A$'nın alt üçgeninde 29 800 sıfır olmayan eleman vardır. Dört sıranın dördü de yoğun ayrışımın binde birinden az tutar, ama aralarında altı kattan fazla fark vardır. Fark $k$ ile birlikte büyür: doğal sıra $k^{3} + k - 1$ sıfır olmayan eleman verir (@prop:spm-band-grid), iç içe bölme ise $8(k + 1)^{2} \log_2 (k + 1)$ değerinden azını verir (@thm:spm-nested-dissection-grid).
+$A$'nın alt üçgeninde 29 800 sıfır olmayan eleman vardır. Dört sıranın dördü de yoğun ayrışımın binde birinden az tutar, ama en büyüğü en küçüğünün altı katından fazladır. Fark $k$ ile birlikte büyür: doğal sıra $k^{3} + k - 1$ sıfır olmayan eleman verir (@prop:spm-band-grid), iç içe bölme ise $8(k + 1)^{2} \log_2 (k + 1)$ değerinden azını verir (@thm:spm-nested-dissection-grid).
 
 Demek ki sorular şunlardır: $L$'nin hangi elemanları sıfır değildir, $L$'yi sıfır olmayan elemanlarının sayısıyla orantılı sürede nasıl hesaplarız ve hangi sıra $L$'yi seyrek yapar?
 
-Örnek: $k = 3$ için matrisin $9 + 24 = 33$ sıfır olmayan elemanı vardır, bunların 21'i alt üçgendedir. Doğal sıradaki çarpanın 29 elemanı vardır, yani 8 eleman dolgudur. @exr:spm-lean-count alıştırması 33 sayısını Lean'de kontrol eder.
+Örnek: $k = 3$ için matrisin $9 + 24 = 33$ sıfır olmayan elemanı vardır, bunların 21'i alt üçgendedir. Doğal sıradaki çarpanın 29 sıfır olmayan elemanı vardır, yani 8 eleman dolgudur. @exr:spm-lean-count alıştırması 33 sayısını Lean'de kontrol eder.
 
 ::: check chk:spm-opening
 1. $1000 \times 1000$ ızgaranın 5 noktalı matrisinin kaç sıfır olmayan elemanı vardır?

@@ -23,13 +23,13 @@ $A = \operatorname{diag}(0, 1)$ olsun. Her $\varepsilon > 0$ için $\Lambda_\var
 :::
 
 ::: exercise exr:ept-dep-2x2 {level=2}
-1. Satırları $(1, c)$ ve $(0, 2)$ olan matrisin $\operatorname{dep}(A) = \lvert c \rvert$ olduğunu ve $\operatorname{dep}(J_n) = \sqrt{n - 1}$ olduğunu gösterin.
+1. Satırları $(1, c)$ ve $(0, 2)$ olan matris için $\operatorname{dep}(A) = \lvert c \rvert$ olduğunu ve $\operatorname{dep}(J_n) = \sqrt{n - 1}$ olduğunu gösterin.
 2. Satırları $(p, q)$ ve $(r, s)$ olan gerçek matrisin ancak ve ancak $q = r$ ise ya da hem $q = -r$ hem $p = s$ ise normal olduğunu gösterin.
 :::
 
 ::: exercise exr:ept-elliptical {level=2}
 1. @prop:ept-elliptical-range sonucunu kullanarak satırları $(1, 2)$ ve $(0, 3)$ olan matris için $W(A)$ kümesini bulun ve @fig:ept-field içindeki denklemi kontrol edin.
-2. Satırları $(0, 2)$ ve $(0, 0)$ olan matris için $W(A)$ kümesinin kapalı birim daire olduğunu gösterin.
+2. Satırları $(0, 2)$ ve $(0, 0)$ olan matris için $W(A)$ kümesinin kapalı birim disk olduğunu gösterin.
 3. Sayısal yarıçap $r(A) = \max \{ \lvert z \rvert : z \in W(A) \}$ olsun. $\lVert A \rVert / 2 \le r(A) \le \lVert A \rVert$ olduğunu ve 2. maddedeki matris için soldaki eşitliğin sağlandığını gösterin.
 :::
 
@@ -66,7 +66,7 @@ $A$ Hermitsel matris olsun, $\hat{X}$ matrisinin $k$ tane ortonormal sütunu ols
 :::
 
 ::: exercise exr:ept-pseudospectra-components {level=3}
-1. $\Lambda_\varepsilon(A)$ kümesinin açık olduğunu ve $\lvert z \rvert < \lVert A \rVert + \varepsilon$ dairesinin içinde kaldığını gösterin.
+1. $\Lambda_\varepsilon(A)$ kümesinin açık olduğunu ve $\lvert z \rvert < \lVert A \rVert + \varepsilon$ diskinin içinde kaldığını gösterin.
 2. $\Lambda_\varepsilon(A^{*})$ kümesinin $\Lambda_\varepsilon(A)$ kümesinin karmaşık eşleniği olduğunu gösterin.
 3. $\Lambda_\varepsilon(A)$ kümesinin her bağlantılı bileşeninin $A$ matrisinin bir özdeğerini içerdiğini gösterin. İpucu: sabit $u$ ve $v$ birim vektörleri için $u^{*} (z I - A)^{-1} v$ ifadesine maksimum ilkesini uygulayın.
 :::
@@ -84,7 +84,7 @@ $H_\phi = (e^{-i \phi} A + e^{i \phi} A^{*}) / 2$ olsun.
 :::
 
 ::: exercise exr:ept-gershgorin {level=4 source=gershgorin1931}
-Gershgorin'in makalesini okuyun. @fig:ept-bauer-fike içindeki gibi, $V^{-1} (A + E) V$ matrisine onun teoremini uygulayarak, $\lVert V^{-1} E V \rVert_\infty$ değeri en küçük boşluğun yarısından küçük olduğunda $A + E$ matrisinin özdeğerlerini $A$ matrisinin özdeğerleriyle birebir eşleyin. Bir köşegen benzerliğin bir daireyi küçültürken diğerlerini nasıl büyütebileceğini açıklayın.
+Gershgorin'in makalesini okuyun. @fig:ept-bauer-fike içindeki gibi, $V^{-1} (A + E) V$ matrisine onun teoremini uygulayarak, $\lVert V^{-1} E V \rVert_\infty$ değeri en küçük boşluğun yarısından küçük olduğunda $A + E$ matrisinin özdeğerlerini $A$ matrisinin özdeğerleriyle birebir eşleyin. Bir köşegen benzerliğin bir diski küçültürken diğerlerini nasıl büyütebileceğini açıklayın.
 :::
 
 ::: exercise exr:ept-convection {level=3 compute=true}

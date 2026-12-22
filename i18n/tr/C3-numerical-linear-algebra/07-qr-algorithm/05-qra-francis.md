@@ -43,7 +43,7 @@ $P_1$ ile yapılan benzerlik dönüşümü, alt köşegenin altındaki $(3, 1)$,
 @fig:qra-bulge içindeki resim kovalamayı gösterir. Bu [[bulge-chasing|tümsek kovalama]], adımın tamamıdır: kaydırmalar yalnızca ilk sütun yoluyla işe girer. 3 mertebeli bir yansıma üç satırı ve üç sütunu değiştirir, bu yüzden adım yaklaşık $10 n^{2}$ flop tutar; $Z$'yi güncellemek için $10 n^{2}$ flop daha gerekir.
 
 ::: figure fig:qra-bulge {fig=c3-qra-bulge width=1.0}
-$6 \times 6$ boyutlu bir Hessenberg matrisi üzerinde bir Francis adımı. 3 mertebeli her $P_1, \dots, P_4$ yansımasından sonra tümsek (renkli) bir yer aşağıdadır. $P_4$'ten sonra yalnızca $(6, 4)$ elemanı kalır ve 2 mertebeli $P_5$ onu yok eder.
+$6 \times 6$ boyutlu bir Hessenberg matrisi üzerinde bir Francis adımı. 3 mertebeli her $P_1, \dots, P_4$ yansımasından sonra tümsek (vurgulu) bir yer aşağıdadır. $P_4$'ten sonra yalnızca $(6, 4)$ elemanı kalır ve 2 mertebeli $P_5$ onu yok eder.
 :::
 
 ## Deflasyon
@@ -74,7 +74,7 @@ Kaydırmalar döngüye girebilir. Alt köşegeninde ve $(1, n)$ köşesinde birl
 
 Mevcut blokta 10 ya da 20 adımdan sonra hiçbir eleman deflasyona uğramadıysa, **istisnai kaydırma** (exceptional shift) döngüyü kırar. $w = \lvert h_{m, m - 1} \rvert + \lvert h_{m - 1, m - 2} \rvert$ ve $h = h_{mm} + 0.75 w$ olmak üzere
 $$ s = 2 h , \qquad t = h^{2} + 0.4375 \, w^{2} , $$ {#eq:qra-exceptional}
-değerleri alınır; bunlar, satırları $(h, -0.4375 w)$ ve $(w, h)$ olan matrisin özdeğerleridir. Sabitler EISPACK'ten gelir ve deneyime dayanır. Bunlarla bile yakınsamanın bir ispatı bilinmiyor, ama başarısızlıklar nadirdir.
+değerleri alınır; yani kaydırmalar, satırları $(h, -0.4375 w)$ ve $(w, h)$ olan matrisin özdeğerleridir. Sabitler EISPACK'ten gelir ve deneyime dayanır. Bunlarla bile yakınsamanın bir ispatı bilinmiyor, ama başarısızlıklar nadirdir.
 
 ## Algoritma
 
@@ -98,6 +98,6 @@ Büyük matrislerde LAPACK aynı anda birçok küçük tümseği kovalar. Ayrıc
 
 ::: check chk:qra-francis
 1. Satırları $(1, 2, 0)$, $(3, 4, 5)$ ve $(0, 6, 7)$ olan matris için $s = t = 0$ alarak $M e_1$ vektörünü bulun.
-2. $8 \times 8$ boyutlu bir matriste bir Francis adımında $P_3$'ten sonra tümsek neredir?
+2. $8 \times 8$ boyutlu bir matriste bir Francis adımında $P_3$'ten sonra tümsek nerededir?
 3. @eq:qra-deflation-test neden $h_{k + 1, k}$ elemanını $\lVert H \rVert$ ile değil de komşularıyla karşılaştırır?
 :::

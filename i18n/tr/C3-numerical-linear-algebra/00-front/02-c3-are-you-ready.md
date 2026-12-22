@@ -14,8 +14,8 @@ Bu test, bu kitabın N2 Çok Değişkenli Analiz, A1 Doğrusal Cebir, A2 İleri 
 
 1. $x = (3, -4)$ için $\lVert x \rVert_1$, $\lVert x \rVert_2$ ve $\lVert x \rVert_\infty$ değerlerini bulun. Üç birim yuvarı $\{x \in \mathbb{R}^2 : \lVert x \rVert \le 1\}$ aynı resimde çizin ve bu resimle $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1$ eşitsizliğinin nedenini açıklayın.
 2. $A$, satırları $(2, -1)$ ve $(4, 3)$ olan matris olsun. 1-normuyla ve maksimum normuyla donatılmış $\mathbb{R}^2$'nin bir dönüşümü olarak $A$'nın normları olan $\lVert A \rVert_1$ ve $\lVert A \rVert_\infty$ değerlerini bulun.
-3. Satırları $(1, 2, 1)$, $(2, 5, 3)$ ve $(1, 4, 6)$ olan matrisin LU ayrışımını satır değiştirmeden bulun ve bunu kullanarak determinantı bulun.
-4. Yoğun bir $n$'ye $n$ matriste yok etme yaklaşık $2n^3/3$ işlem gerektirir. $n = 1000$ için yaklaşık kaç işlem gerektirir? $n$ iki katına çıkarıldığında ne kadar uzun sürer?
+3. Satırları $(1, 2, 1)$, $(2, 5, 3)$ ve $(1, 4, 6)$ olan matrisin LU ayrışımını satırların yerini değiştirmeden bulun ve bunu kullanarak determinantı bulun.
+4. Yoğun bir $n$'ye $n$ matriste yok etme yaklaşık $2n^3/3$ işlem gerektirir. $n = 1000$ için yaklaşık kaç işlem gerektirir? $n$ iki katına çıkarıldığında süre kaç katına çıkar?
 5. $x = (3, 4)$ için $v = x - 5e_1$ olmak üzere $H = I - 2vv^{\mathsf{T}}/(v^{\mathsf{T}} v)$ Householder yansımasını bulun. $Hx = (5, 0)$ olduğunu ve $H$'nin simetrik ve ortogonal olduğunu kontrol edin.
 6. $A$'nın satırları $(1, 0)$, $(1, 1)$ ve $(1, 2)$, $b = (1, 2, 2)$ olmak üzere $Ax = b$ için en küçük kareler çözümünü bulun. $b - Ax$ artığının $A$'nın her iki sütununa da ortogonal olduğunu kontrol edin.
 7. Satırları $(9, 3)$ ve $(3, 5)$ olan matrisin $A = LL^{\mathsf{T}}$ olacak biçimdeki $L$ Cholesky çarpanını bulun.

@@ -18,14 +18,14 @@ $$ (D - L)^{-1} = \Bigl( \sum_{k=0}^{n-1} (D^{-1} L)^{k} \Bigr) D^{-1} \ge 0 . $
 ## Düzenli bir parçalanışın yakınsaması
 
 ::: theorem thm:cit-regular-splitting (Varga)
-$A = M - N$ düzenli bir parçalanış ve $G = M^{-1} N$ olsun. O zaman $\rho(G) < 1$ olur ancak ve ancak $A$ tersinir ve $A^{-1} \ge 0$ ise. Bu durumda
+$A = M - N$ düzenli bir parçalanış ve $G = M^{-1} N$ olsun. O zaman ancak ve ancak $A$ tersinir ve $A^{-1} \ge 0$ ise $\rho(G) < 1$ olur. Bu durumda
 $$ \rho(G) = \frac{\tau}{1 + \tau} , \qquad \tau = \rho(A^{-1} N) . $$ {#eq:cit-varga}
 :::
 
 ::: proof
 $\rho(G) < 1$ olsun. $G \ge 0$ olduğu için $(I - G)^{-1} = \sum_{k \ge 0} G^{k} \ge 0$ olur. $A = M(I - G)$ eşitliğinden $A$'nın tersinir olduğunu ve $A^{-1} = (I - G)^{-1} M^{-1} \ge 0$ olduğunu buluruz.
 
-Tersine, $A^{-1} \ge 0$ olsun, yani $A^{-1} N \ge 0$. @lem:cit-nonnegative ile $\lambda = \rho(G)$, $G$'nin bir özdeğeridir ve özvektörü $w \ge 0$, $w \ne 0$ alınabilir. $N w = \lambda M w = \lambda (A + N) w$ eşitliğinden $(1 - \lambda) N w = \lambda A w$ bulunur. $\lambda = 1$ ise $A w = 0$ olur ve bu olanaksızdır. Bu yüzden
+Tersine, $A^{-1} \ge 0$ olsun, dolayısıyla $A^{-1} N \ge 0$ olur. @lem:cit-nonnegative ile $\lambda = \rho(G)$, $G$'nin bir özdeğeridir ve özvektörü $w \ge 0$, $w \ne 0$ alınabilir. $N w = \lambda M w = \lambda (A + N) w$ eşitliğinden $(1 - \lambda) N w = \lambda A w$ bulunur. $\lambda = 1$ ise $A w = 0$ olur ve bu olanaksızdır. Bu yüzden
 $$ A^{-1} N w = \frac{\lambda}{1 - \lambda} \, w . $$
 Sol taraf $\ge 0$ ve $w$'nin pozitif bir elemanı var, bu yüzden $\lambda / (1 - \lambda) \ge 0$ olur. $\lambda \ge 0$ ile birlikte bu, $\lambda < 1$ verir. Ayrıca $\lambda / (1 - \lambda) \le \tau$ olduğundan $\lambda \le \tau / (1 + \tau)$ olur.
 
@@ -47,7 +47,7 @@ $A^{-1} \ge 0$ olduğundan $0 \le A^{-1} N_1 \le A^{-1} N_2$ olur ve @lem:cit-no
 ## Stein-Rosenberg teoremi
 
 ::: theorem thm:cit-stein-rosenberg (Stein-Rosenberg)
-$A = D - L - U$ olsun. Burada $D$ köşegen ve pozitiftir, $L, U \ge 0$ da sırasıyla kesin alt üçgen ve kesin üst üçgendir. O zaman $\rho(G_J) < 1$ olur ancak ve ancak $\rho(G_{GS}) < 1$ ise. Bu durumda $\rho(G_{GS}) \le \rho(G_J)$ olur.
+$A = D - L - U$ olsun. Burada $D$ köşegen ve pozitiftir, $L, U \ge 0$ da sırasıyla kesin alt üçgen ve kesin üst üçgendir. O zaman ancak ve ancak $\rho(G_{GS}) < 1$ ise $\rho(G_J) < 1$ olur. Bu durumda $\rho(G_{GS}) \le \rho(G_J)$ olur.
 :::
 
 ::: proof

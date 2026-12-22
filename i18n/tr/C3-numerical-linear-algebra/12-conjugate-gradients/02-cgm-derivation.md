@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-C1, eşlenik gradyan yöntemini daha iyi bir en dik iniş olarak tanıttı ve A2 onun en iyiliğini tümevarımla ispatladı. Burada yöntemi Bölüm 10'daki Lanczos sürecinden türetiyoruz. Türetim, kısa indirgeme bağıntılarının nereden geldiğini açıklar ve bir CG çalışmasının Lanczos matrisini de bedavaya verir.
+C1, eşlenik gradyan yöntemini daha iyi bir en dik iniş olarak tanıttı ve A2 onun optimalliğini tümevarımla ispatladı. Burada yöntemi Bölüm 10'daki Lanczos sürecinden türetiyoruz. Türetim, kısa indirgeme bağıntılarının nereden geldiğini açıklar ve bir CG çalışmasının Lanczos matrisini de bedavaya verir.
 
 ## Enerji normu
 
@@ -102,7 +102,7 @@ for k := 0; k < maxIter && rr[k] > stop; k++ {
 Hestenes ve Stiefel her eşlenik doğrultuyu yeni artıktan kurdu [@hestenes1952]. @fig:cgm-conjugate, eşlenikliğin düzlemde yarattığı farkı gösterir.
 
 ::: figure fig:cgm-conjugate {fig=c3-cgm-conjugate width=0.85}
-$A = R \operatorname{diag}(1, 8) R^{\mathsf T}$ ile $f(x) = \tfrac12 x^{\mathsf T} A x$ fonksiyonunun seviye eğrileri; $R$, $30$ derecelik dönmedir, dolayısıyla $\kappa = 8$. En kötü başlangıçtan en dik iniş zikzak çizer ve enerji normunu adım başına $7/9$ çarpanıyla küçültür, bu yüzden $10^{-3}$ için 28 adım gerekir; bu, @fig:itm-zigzag içindeki zikzaktır. CG, iki eşlenik doğrultu boyunca iki adımda minimuma ulaşır.
+$A = R \operatorname{diag}(1, 8) R^{\mathsf T}$ ile $f(x) = \tfrac12 x^{\mathsf T} A x$ fonksiyonunun seviye eğrileri; $R$, $30$ derecelik dönmedir, dolayısıyla $\kappa = 8$. En kötü başlangıçtan en dik iniş zikzak çizer ve enerji normunu adım başına $7/9$ katına indirir, bu yüzden $10^{-3}$ için 28 adım gerekir; bu, @fig:itm-zigzag içindeki zikzaktır. CG, iki eşlenik doğrultu boyunca iki adımda minimuma ulaşır.
 :::
 
 ::: check chk:cgm-derivation

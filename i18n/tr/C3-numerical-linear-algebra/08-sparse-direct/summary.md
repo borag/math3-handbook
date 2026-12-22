@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Sıkıştırılmış seyrek satır biçimi (@def:spm-csr), $\operatorname{nnz}(A)$ değer, $\operatorname{nnz}(A)$ indis ve $n + 1$ gösterici saklar. $Ax$ çarpımı $2 \operatorname{nnz}(A)$ flop tutar (@prop:spm-csr-matvec).
-- $G(A)$ çizgesinden (@def:spm-matrix-graph) bir köşeyi yok etmek, onun komşularını birleştirir. Dolgu yolu teoremi (@thm:spm-fill-path) gereğince $l_{ij} \ne 0$ olur ancak ve ancak $i$ köşesinden $j$ köşesine, bütün iç köşeleri $j$'nin altında olan bir yol varsa. $c_j$ sıfır olmayan elemanı olan bir sütun $c_j^{2}$ flop tutar.
+- $G(A)$ çizgesinden (@def:spm-matrix-graph) bir köşeyi yok etmek, onun komşularını birleştirir. Dolgu yolu teoremi (@thm:spm-fill-path) gereğince ancak ve ancak $i$ köşesinden $j$ köşesine, bütün iç köşeleri $j$'nin altında olan bir yol varsa $l_{ij} \ne 0$ olur. $c_j$ sıfır olmayan elemanı olan bir sütun $c_j^{2}$ flop tutar.
 - $L$'nin satırları yok etme ağacının (@def:spm-elimination-tree, @thm:spm-etree-rows) alt ağaçlarıdır. Sembolik ayrışım $O(\operatorname{nnz}(A) + \operatorname{nnz}(L))$ tutar (@prop:spm-symbolic) ve ağaç, paralel işler için bir çizelgedir.
 - Izgaranın doğal sıralamasında $\operatorname{nnz}(L) = k^{3} + k - 1$ olur (@prop:spm-band-grid). Çarpan zarfın içinde kalır (@thm:spm-envelope-fill) ve ters Cuthill-McKee zarfı küçültür.
 - En küçük derece sıralaması için ispatlanmış bir sınır yoktur, ama bizim ızgaralarımızda en az sıfır olmayan elemanı verir (@prop:spm-arrow).

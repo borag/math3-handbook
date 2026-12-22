@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:pcd-equivalence
 1. $\kappa(M^{-1} A) \le 4 / 0.5 = 8$.
-2. $i$ ve $j$ satırlarından oluşan $2 \times 2$ asal alt matris pozitif tanımlıdır, bu yüzden $\hat{a}_{ij}^{2} < \hat{a}_{ii} \hat{a}_{jj} = 1$.
+2. $i$ ve $j$ satırlarından oluşan $2 \times 2$ esas alt matris pozitif tanımlıdır, bu yüzden $\hat{a}_{ij}^{2} < \hat{a}_{ii} \hat{a}_{jj} = 1$.
 3. $S$ köşegen ve pozitif olsun. $S T S$ matrisinin köşegeni $S^{2} D_T$ olur, bu yüzden $(S^{2} D_T)^{-1/2} S T S (S^{2} D_T)^{-1/2} = D_T^{-1/2} T D_T^{-1/2}$.
 :::
 
@@ -115,7 +115,7 @@ $c = 0$ alın. MIC'te $R = L U - A$ matrisinin köşegen dışı elemanları neg
 :::
 
 ::: solution exr:pcd-survey
-Benzi, çarpımlarla uygulanan ve paralel makinelere uygun olan, çarpanlara ayrılmış yaklaşık tersleri, yani $A^{-1} \approx Z D^{-1} W^{\mathsf T}$ biçimindekileri anlatır. Ayrıca bağımsız kümelerle yeniden sıralayan ve bir Schur tümleyeni üzerinde yinelemeli olarak işleyen çok düzeyli ILU yöntemlerini anlatır. Bunlar, tek düzeyli ILU'nun yetersiz kaldığı büyük yapısız problemler için tasarlanmıştır.
+Benzi, çarpımlarla uygulanan ve paralel makinelere uygun olan, çarpanlara ayrılmış yaklaşık tersleri, yani $A^{-1} \approx Z D^{-1} W^{\mathsf T}$ biçimindekileri anlatır. Ayrıca bağımsız kümelerle yeniden sıralayan ve bir Schur tümleyeni üzerinde özyinelemeli olarak işleyen çok düzeyli ILU yöntemlerini anlatır. Bunlar, tek düzeyli ILU'nun yetersiz kaldığı büyük yapısız problemler için tasarlanmıştır.
 :::
 
 ::: solution exr:pcd-compute

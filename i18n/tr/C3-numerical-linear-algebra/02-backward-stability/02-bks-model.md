@@ -28,10 +28,10 @@ IEEE standardı [@ieee2019], çift, tek ve **yarım duyarlık** (half precision)
 | bfloat16 | 8 | $-126$ | 127 | $2^{-8} \approx 3.91 \cdot 10^{-3}$ | $3.39 \cdot 10^{38}$ | $1.18 \cdot 10^{-38}$ |
 
 ::: figure fig:bks-formats {fig=c3-bks-formats width=0.95}
-Dört biçimin normal sayılarının aralığı, logaritmik ölçekte ve her birinin birim yuvarlamasıyla birlikte. Çift duyarlık $10^{-308}$ ile $10^{308}$ arasındadır ve resmin çok ötesine uzanır. Tek duyarlık ile bfloat16 aynı aralığa sahiptir, ama $u$ değerleri $2^{16}$ çarpanı kadar farklıdır. Yarım duyarlığın aralığı 10'un on kuvvetinden azını kapsar.
+Dört biçimin normal sayılarının aralığı, logaritmik ölçekte ve her birinin birim yuvarlamasıyla birlikte. Çift duyarlık $10^{-308}$ ile $10^{308}$ arasındadır ve resmin çok ötesine uzanır. Tek duyarlık ile bfloat16 aynı aralığa sahiptir, ama bfloat16'nın $u$ değeri tek duyarlığınkinin $2^{16}$ katıdır. Yarım duyarlığın aralığı 10'un on kuvvetinden azını kapsar.
 :::
 
-Yarım duyarlık yaklaşık 3, bfloat16 yaklaşık 2 ondalık basamak tutar. $0.1$ sayısı, yarım duyarlıkta $0.0999755859375$, bfloat16'da $0.10009765625$ olarak saklanır. Tek duyarlıkta $0.100000001490116$, çift duyarlıkta $0.1000000000000000055511$ olarak saklanır. Bu [[half-precision|yarım duyarlık]] biçimleri tek duyarlığın yarısı kadar bellek tutar ve makine öğrenmesi için üretilen donanımın çoğu onları kat kat daha hızlı çarpar. @sec:bks-precision bu biçimlere geri döner.
+Yarım duyarlık yaklaşık 3, bfloat16 yaklaşık 2 ondalık basamak tutar. $0.1$ sayısı, yarım duyarlıkta $0.0999755859375$, bfloat16'da $0.10009765625$ olarak saklanır. Tek duyarlıkta $0.100000001490116$, çift duyarlıkta $0.1000000000000000055511$ olarak saklanır. Bu [[half-precision|yarım duyarlık]] biçimleri tek duyarlığın yarısı kadar bellek tutar ve makine öğrenmesi için üretilen birçok donanım onları kat kat daha hızlı çarpar. @sec:bks-precision bu biçimlere geri döner.
 
 Kitabın kullandığı bilgisayarların hiçbirinin Go derleyicisinde yarım duyarlık yoktur. Bu yüzden `fpa` paketi, çift duyarlıklı bir sayıyı yazılımla herhangi bir ikili biçime yuvarlar. Biçimin normal aralığındaki bir $x$ sayısı, $q = 2^{e - p + 1}$ aralıklı iki komşusunun arasında yer alır. Burada $2^e \le \lvert x \rvert < 2^{e + 1}$ olur. Alt normal aralıkta aralık $q = 2^{e_{\min} - p + 1}$'dir. En yakına yuvarlama, $x$'e en yakın $q$ katını seçer. Eşitlik durumunda son biti 0 olan katı seçer.
 
@@ -67,7 +67,7 @@ Bir çarpım ile bir toplamdan daha hızlıdır ve hatası daha küçüktür. Bu
 
 Yuvarlama hatalarının bir analizi, $1 + \delta_i$ çarpanlarını ve bunların terslerini biriktirir. A2 bunların çarpımını şu sınırla sınırlamıştı:
 $$ \gamma_n = \frac{nu}{1 - nu} \qquad (nu < 1) $$ {#eq:bks-gamma}
-(@lem:nla-gamma). Bu tür $n$ çarpanın çarpımından 1 çıkarılarak elde edilen ve $\lvert \theta_n \rvert \le \gamma_n$ olan herhangi bir sayı için $\theta_n$ yazarız. Bu gösterim, $O(\cdot)$ gibi, kesin değeri gizler: $\theta_n$ denen iki sayının eşit olması gerekmez. Aşağıdaki kurallar hesabı kısaltır.
+(@lem:nla-gamma). Bu tür $n$ çarpanın çarpımından 1 çıkarılarak elde edilen ve $\lvert \theta_n \rvert \le \gamma_n$ olan herhangi bir sayı için $\theta_n$ yazarız. Bu gösterim, $O(\cdot)$ gibi, kesin değeri gizler: $\theta_n$ denen iki sayı eşit olmayabilir. Aşağıdaki kurallar hesabı kısaltır.
 
 ::: lemma lem:bks-gamma-rules ($\gamma_n$ için kurallar)
 $i = 1, \dots, n$ için $\lvert \delta_i \rvert \le u$ ve $\rho_i = \pm 1$ olsun ve $nu < 1$ olsun. O zaman
@@ -76,7 +76,7 @@ $i = 1, \dots, n$ için $\lvert \delta_i \rvert \le u$ ve $\rho_i = \pm 1$ olsun
 3. $\gamma_k + \gamma_j + \gamma_k \gamma_j \le \gamma_{k + j}$;
 4. her $j \ge 1$ tam sayısı için $j \gamma_k \le \gamma_{jk}$ ve $\gamma_k + u \le \gamma_{k + 1}$;
 
-olur. Burada 2. ile 4. maddeler arasında görünen bütün indisler $(\text{indis}) \cdot u < 1$ koşulunu sağlar.
+olur. Burada 2., 3. ve 4. maddelerde görünen bütün indisler $(\text{indis}) \cdot u < 1$ koşulunu sağlar.
 :::
 
 ::: proof

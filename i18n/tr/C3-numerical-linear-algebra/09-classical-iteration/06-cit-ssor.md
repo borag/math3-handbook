@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-SOR matrisi $G_\omega$ simetrik değildir ve $\omega > \omega_{\mathrm{opt}}$ için özdeğerlerinin çoğu karmaşıktır (@fig:cit-young-map). Bu yüzden Chebyshev hızlandırması SOR'a uygulanmaz. İleri bir tarama ve ardından geri bir tarama, simetrik bir parçalanış verir.
+SOR matrisi $G_\omega$ simetrik değildir ve $\omega > \omega_{\mathrm{opt}}$ için özdeğerlerinin çoğu karmaşıktır (@fig:cit-young-map). Bu yüzden Chebyshev hızlandırması SOR'a uygulanamaz. İleri bir tarama ve ardından geri bir tarama, simetrik bir parçalanış verir.
 
 ## Simetrik SOR
 
@@ -79,7 +79,7 @@ for i := 0; i < m; i++ {
 
 $T$ blokları M-matristir, bu yüzden $M^{-1} \ge 0$ olur ve parçalanış $N \le N_J$ ile düzenlidir. @prop:cit-comparison gereğince satır Jacobi, nokta Jacobi kadar hızlıdır ya da ondan daha hızlıdır. Model problemin $v_{kl}$ özvektörleri (@prop:itm-laplacian-eigen) kesin değeri verir. Bir ızgara satırı boyunca frekans $k$'dır, bu yüzden $T$, bir satırdaki $v_{kl}$'yi $4 - 2\cos k\pi h$ ile çarpar ve $N$ ise $2\cos l\pi h$ katkısı yapar. Böylece
 $$ \rho(G_{\mathrm{line}}) = \frac{\cos \pi h}{2 - \cos \pi h} , \qquad 1 - \rho(G_{\mathrm{line}}) \approx \pi^{2} h^{2} . $$
-Aradaki fark, Jacobi farkı olan $\frac{1}{2} \pi^{2} h^{2}$'nin iki katıdır. $h = 1/32$ için satır Jacobi'de $\rho = 0.99042$, nokta Gauss-Seidel'de $0.99039$'dur. Izgaranın satırları blok olarak da A özelliği taşır, bu yüzden @thm:cit-young teoreminin blok biçimi geçerlidir (@exr:cit-block-young). Satır Gauss-Seidel'in yarıçapı, satır Jacobi yarıçapının karesidir: $m = 15$ için bunlar 0.96230 ve 0.92601'dir. Farkın $h^{2}$ mertebesi değişmez.
+1 ile spektral yarıçap arasındaki fark, Jacobi'deki fark olan $\frac{1}{2} \pi^{2} h^{2}$'nin iki katıdır. $h = 1/32$ için satır Jacobi'de $\rho = 0.99042$, nokta Gauss-Seidel'de $0.99039$'dur. Izgaranın satırları blok olarak da A özelliği taşır, bu yüzden @thm:cit-young teoreminin blok biçimi geçerlidir (@exr:cit-block-young). Satır Gauss-Seidel'in yarıçapı, satır Jacobi yarıçapının karesidir: $m = 15$ için bunlar 0.96230 ve 0.92601'dir. Farkın $h^{2}$ mertebesi değişmez.
 
 ## Pürüzsüz hata
 

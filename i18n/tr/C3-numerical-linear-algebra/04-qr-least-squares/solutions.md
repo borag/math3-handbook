@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:qrl-opening
 1. $\hat{Q}^{\mathsf T} \hat{Q}$ matrisinin $(i, j)$ elemanı $\hat{q}_i^{\mathsf T} \hat{q}_j$'dir. Sütunlar ancak ve ancak bu sayılar $i = j$ için 1, diğer durumlarda 0 olduğunda ortonormaldir, yani $\hat{Q}^{\mathsf T} \hat{Q} = I$ olduğunda. Bir matrisin 2-normu ancak sıfır matrisse 0'dır.
-2. Oran $7.8 \cdot 10^{-11} / 9.5 \cdot 10^{-16} \approx 8 \cdot 10^{4}$'tür. Öngörüler $u \kappa$ ve $u$'dur, oranları $\kappa = 10^{6}$'dır. Ölçülen oran yaklaşık 12 kat daha küçüktür, çünkü Householder QR $u$'dan daha fazla kayıp verir ve değiştirilmiş Gram-Schmidt $u \kappa$'dan biraz daha az kayıp verir.
+2. Oran $7.8 \cdot 10^{-11} / 9.5 \cdot 10^{-16} \approx 8 \cdot 10^{4}$'tür. Öngörüler $u \kappa$ ve $u$'dur, oranları $\kappa = 10^{6}$'dır. Ölçülen oran bunun yaklaşık 12'de biridir, çünkü Householder QR $u$'dan daha fazla kayıp verir ve değiştirilmiş Gram-Schmidt $u \kappa$'dan biraz daha az kayıp verir.
 3. $q_i$ çıkarılmadan önce $w = a_j - \sum_{l < i} r_{lj} q_l$'dir. $l < i$ olan $q_l$ vektörleri $q_i$'ye ortogonaldir, bu yüzden $q_i^{\mathsf T} w = q_i^{\mathsf T} a_j$'dir.
 :::
 
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:qrl-gram-schmidt
 1. 3\. satırda ayrılırlar: klasik Gram-Schmidt $q_i^{\mathsf T} a_j$ hesaplar, değiştirilmiş Gram-Schmidt $q_i^{\mathsf T} w$ hesaplar. Klasik Gram-Schmidt, $w$'ye ek olarak $a_j$'ye döngünün sonuna kadar ihtiyaç duyar.
 2. Normal $v_k = (e_k, q_k)$'dır; $v_k^{\mathsf T} v_k = 1 + \lVert q_k \rVert_2^{2} = 2$ ve $\beta_k = 2/(v_k^{\mathsf T} v_k)$'dir.
-3. $1.7 \cdot 10^{-14}$'ten $5.6 \cdot 10^{-9}$'a, yaklaşık $3 \cdot 10^{5}$ kat artar, oysa $\kappa$ $10^{6}$ kat artar.
+3. $1.7 \cdot 10^{-14}$'ten $5.6 \cdot 10^{-9}$'a, yani yaklaşık $3 \cdot 10^{5}$ katına çıkar, oysa $\kappa$ $10^{6}$ katına çıkar.
 :::
 
 ::: answer chk:qrl-ls-condition

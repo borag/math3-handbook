@@ -14,7 +14,7 @@ S. P. Frankel [@frankel1950] ve D. M. Young, 1950 tarihli ve 1954'te yayımlanan
 
 ## Buradan nereye
 
-Klasik yöntemler nadiren çözücünün tamamıdır ama başka yöntemlerin parçaları olarak yaşamayı sürdürür. Bölüm 12, spektrum üzerinde hiçbir sınır gerektirmeden @sec:cit-chebyshev içindeki polinomdan en az onun kadar iyi bir polinom bulan eşlenik gradyan yöntemini kurar. Bölüm 13, Jacobi, SSOR ve blok yöntemlerini ön koşullandırıcı olarak kullanır. @fig:cit-smoothing içindeki düzgünleştirme, C10 Sayısal KDD'nin geliştirdiği çok ızgaralı yöntemin temelidir ve orada Gauss-Seidel taramaları düzgünleştirici olarak kullanılır. M-matrisler, @sec:cit-m-matrices içindeki maksimum ilkesi aracılığıyla difüzyon için ayrık şemaların kararlılığında yeniden karşımıza çıkar.
+Klasik yöntemler nadiren çözücünün tamamıdır ama başka yöntemlerin parçaları olarak yaşamayı sürdürür. Bölüm 12, spektrum üzerinde hiçbir sınır gerektirmeden en az @sec:cit-chebyshev içindeki polinom kadar iyi bir polinom bulan eşlenik gradyan yöntemini kurar. Bölüm 13, Jacobi, SSOR ve blok yöntemlerini ön koşullandırıcı olarak kullanır. @fig:cit-smoothing içindeki düzgünleştirme, C10 Sayısal KDD'nin geliştirdiği çok ızgaralı yöntemin temelidir ve orada Gauss-Seidel taramaları düzgünleştirici olarak kullanılır. M-matrisler, @sec:cit-m-matrices içindeki maksimum ilkesi aracılığıyla difüzyon için ayrık şemaların kararlılığında yeniden karşımıza çıkar.
 
 ## Başka kitaplar
 

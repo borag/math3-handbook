@@ -22,7 +22,7 @@ Sağ taraf $b$'ye bağlı değildir. Her $k$ için eşitliğin sağlandığı bi
 
 ## Sıfırlar Ritz değerleridir
 
-$k$. adımın $p_k$ polinomu, $e_k = p_k(A) e_0$ olacak biçimde, basit bir tanıma sahiptir. @eq:cgm-galerkin gereğince $r_k = p_k(A) b$, $v_{k + 1}$'in bir katıdır. Bölüm 10, $v_{k + 1}$'in $\pi_k(A) v_1$'in bir katı olduğunu gösterdi. Burada $\pi_k$, Lanczos matrisinin karakteristik polinomudur (@sec:arn-lanczos). $k$, $b$'nin minimal polinomunun derecesinden küçük olduğu sürece, derecesi en çok $k$ olan bir polinom $p(A) b$ vektörüyle belirlenir. Dolayısıyla $p_k$, $\pi_k$'nin bir katıdır ve $p_k(0) = 1$ onu belirler:
+$k$. adımın $p_k$ polinomu, $e_k = p_k(A) e_0$ olacak biçimde, basit bir betimlemesi vardır. @eq:cgm-galerkin gereğince $r_k = p_k(A) b$, $v_{k + 1}$'in bir katıdır. Bölüm 10, $v_{k + 1}$'in $\pi_k(A) v_1$'in bir katı olduğunu gösterdi. Burada $\pi_k$, Lanczos matrisinin karakteristik polinomudur (@sec:arn-lanczos). $k$, $b$'nin minimal polinomunun derecesinden küçük olduğu sürece, derecesi en çok $k$ olan bir polinom $p(A) b$ vektörüyle belirlenir. Dolayısıyla $p_k$, $\pi_k$'nin bir katıdır ve $p_k(0) = 1$ onu belirler:
 $$ p_k(\lambda) = \frac{\pi_k(\lambda)}{\pi_k(0)} = \prod_{j = 1}^{k} \Bigl( 1 - \frac{\lambda}{\theta_j^{(k)}} \Bigr) , $$ {#eq:cgm-ritz-poly}
 burada $\theta_1^{(k)}, \dots, \theta_k^{(k)}$, $k$. adımın Ritz değerleri, yani $J_k$'nin özdeğerleridir. CG, polinomunun sıfırlarını Ritz değerlerine yerleştirir. Bir Ritz değeri bir özdeğere yakın olduğunda, @eq:cgm-weighted toplamındaki ilgili terim neredeyse yok olur. @sec:cgm-superlinear bunu kullanır.
 
@@ -34,6 +34,6 @@ Uygulamada $n$ büyüktür ve $d$, $n$'ye yakındır. Bu yüzden sonlanmadan ço
 
 ::: check chk:cgm-polynomial
 1. Her artık polinomu için neden $p(0) = 1$ olur?
-2. $e_0$ düzgünse, yani büyük $\lambda_i$ için $c_i$ küçükse, @eq:cgm-weighted toplamında hangi özdeğerlerin önemi azdır?
+2. $e_0$ pürüzsüzse, yani büyük $\lambda_i$ için $c_i$ küçükse, @eq:cgm-weighted toplamında hangi özdeğerlerin önemi azdır?
 3. @exr:cgm-hand alıştırmasındaki $2 \times 2$ örnekte, CG için $p_1$'i $\theta_1^{(1)} = \delta_1$ değerinden bulun.
 :::

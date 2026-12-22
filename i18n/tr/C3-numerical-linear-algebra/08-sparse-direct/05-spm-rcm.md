@@ -30,7 +30,7 @@ Yani zarf çözücü, $f_i$ sayıları dışında bir sembolik aşamaya ihtiyaç
 
 ## Cuthill-McKee ve tersi
 
-Küçük bir zarf için her köşenin numarası komşularının numarasına yakın olmalıdır. Genişlik öncelikli arama böyle bir numaralandırma verir. Önce bir $s$ başlangıç köşesini numaralandırın, sonra komşularını, sonra onların numaralanmamış komşularını ve böyle devam edin. Köşeler düzeylere ayrılır ve bir ayrıt, aynı düzeydeki iki köşeyi ya da komşu iki düzeydeki köşeleri birleştirir. Dolayısıyla hiçbir düzeyde $w$ köşeden çoksı yoksa yarı bant genişliği $2w$'den küçüktür.
+Küçük bir zarf için her köşenin numarası komşularının numarasına yakın olmalıdır. Genişlik öncelikli arama böyle bir numaralandırma verir. Önce bir $s$ başlangıç köşesini numaralandırın, sonra komşularını, sonra onların numaralanmamış komşularını ve böyle devam edin. Köşeler düzeylere ayrılır ve bir ayrıt, aynı düzeydeki iki köşeyi ya da komşu iki düzeydeki köşeleri birleştirir. Dolayısıyla hiçbir düzeyde $w$ köşeden çok yoksa yarı bant genişliği $2w$'den küçüktür.
 
 E. Cuthill ve J. McKee bu sıralamayı 1969'da önerdi [@cuthill1969]. Çizgenin kenarında, derecesi düşük bir köşeden başladılar. Her düzeyde her köşenin komşularını derecesi artan sırayla aldılar. A. George, ters sıranın çoğu zaman çok daha küçük bir zarf verdiğini gözlemledi [@georgeliu1981, Bölüm 4]. **Ters Cuthill-McKee sıralaması** (reverse Cuthill-McKee ordering) bu ters sıradır. Bant genişliği aynıdır, çünkü ters çevirme her $\lvert i - j \rvert$ değerini korur.
 

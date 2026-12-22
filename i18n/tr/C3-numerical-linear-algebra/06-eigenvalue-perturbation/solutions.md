@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:ept-opening
 1. Karakteristik polinom $z^{8} - 10^{-16}$'dır, bu yüzden özdeğerler $10^{-2} e^{2 \pi i k / 8}$ olur ve modülleri $0.01$'dir.
 2. $T$ simetriktir, bu yüzden özvektör matrisi ortogonaldir ve $\kappa(V) = 1$ olur.
-3. Hayır. Yarıçapı yaklaşık $0.1$ olan dairenin her noktası, $J_{16}$'ya en çok $10^{-16}$ uzaklıktaki bir matrisin özdeğeridir.
+3. Hayır. Yarıçapı yaklaşık $0.1$ olan diskin her noktası, $J_{16}$'ya en çok $10^{-16}$ uzaklıktaki bir matrisin özdeğeridir.
 :::
 
 ::: answer chk:ept-left-right
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:ept-normality
 1. $A$ üçgensel bir matristir ve $N$ içinde iki tane bir vardır, bu yüzden $\operatorname{dep}(A) = \sqrt{2}$ olur.
-2. O zaman $D$ köşegen olmak üzere $A = Q D Q^{*}$ yazılır ve $D$, $D^{*}$ ile değişir.
+2. O zaman $D$ köşegen olmak üzere $A = Q D Q^{*}$ yazılır ve $D$, $D^{*}$ ile değişmelidir.
 3. $\theta = 2 \cdot 10^{-8}$ olur ve sınır $\theta^{1/2} = 1.4 \cdot 10^{-4}$ değerindedir.
 :::
 
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ept-pseudospectra
-1. 0 ve 1 merkezli, yarıçapı $0.6$ olan açık dairelerin birleşimi (@prop:ept-normal-pseudospectra). Bu küme bağlantılıdır.
+1. 0 ve 1 merkezli, yarıçapı $0.6$ olan açık disklerin birleşimi (@prop:ept-normal-pseudospectra). Bu küme bağlantılıdır.
 2. @eq:ept-corner gereğince $E = 10^{-16} e_{16} e_1^{\mathsf T}$.
 3. $z I - U^{*} A U = U^{*} (z I - A) U$ matrisi, $z I - A$ ile aynı tekil değerlere sahiptir.
 :::
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:ept-field
 1. 1'den $i$'ye giden doğru parçası ve $\omega(A) = 1$.
 2. Hermitsel kısmın satırları $(0, 1)$ ve $(1, 0)$'dır, bu yüzden $\omega(A) = 1$ olur ve $\lVert e^{tA} \rVert = \lVert I + t A \rVert$ ifadesi eğim 1 ile büyümeye başlar.
-3. $\lVert \sum_k A^k / z^{k + 1} \rVert \le \sum_k \lVert A \rVert^{k} / \lvert z \rvert^{k + 1} = 1 / (\lvert z \rvert - \lVert A \rVert)$. Böylece $\Lambda_\varepsilon(A)$ kümesi $\lvert z \rvert < \lVert A \rVert + \varepsilon$ dairesinin içinde kalır.
+3. $\lVert \sum_k A^k / z^{k + 1} \rVert \le \sum_k \lVert A \rVert^{k} / \lvert z \rvert^{k + 1} = 1 / (\lvert z \rvert - \lVert A \rVert)$. Böylece $\Lambda_\varepsilon(A)$ kümesi $\lvert z \rvert < \lVert A \rVert + \varepsilon$ diskinin içinde kalır.
 :::
 
 ## Alıştırmalar
@@ -63,17 +63,17 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ept-diagonal-pseudospectra
-0 ve 1 merkezli, yarıçapı $\varepsilon$ olan açık dairelerin birleşimi (@prop:ept-normal-pseudospectra). Bu küme ancak ve ancak $\varepsilon > 1/2$ ise bağlantılıdır.
+0 ve 1 merkezli, yarıçapı $\varepsilon$ olan açık disklerin birleşimi (@prop:ept-normal-pseudospectra). Bu küme ancak ve ancak $\varepsilon > 1/2$ ise bağlantılıdır.
 :::
 
 ::: solution exr:ept-dep-2x2
 1. @eq:ept-dep gereğince $\operatorname{dep}(A)^{2} = 1 + c^{2} + 4 - 1 - 4 = c^{2}$. $J_n$ kendi Schur biçimidir ve $\lVert N \rVert_F^{2} = n - 1$ olur.
-2. $A A^{\mathsf T} = A^{\mathsf T} A$ eşitliğinde $(1, 1)$ elemanları $q^{2} = r^{2}$ verir ve $(1, 2)$ elemanları $(p - s)(r - q) = 0$ verir. Tersine, iki tür matris de kendi devrikleriyle değişir.
+2. $A A^{\mathsf T} = A^{\mathsf T} A$ eşitliğinde $(1, 1)$ elemanları $q^{2} = r^{2}$ verir ve $(1, 2)$ elemanları $(p - s)(r - q) = 0$ verir. Tersine, iki tür matris de kendi devrikleriyle değişmelidir.
 :::
 
 ::: solution exr:ept-elliptical
-1. Odaklar 1 ve 3'tür, yarı küçük eksen $\operatorname{dep}(A) / 2 = 1$ ve yarı büyük eksen $\sqrt{1 + 1}$ olur. Böylece $(u - 2)^{2} / 2 + v^{2} \le 1$ elde edilir.
-2. İki odak da 0'dır ve küçük eksen 2'dir. Doğrudan bakılırsa, $x^{*} A x = 2 \bar{x}_1 x_2$ ifadesi modülü en çok 1 olan her değeri alır.
+1. Odaklar 1 ve 3'tür, yedek eksenin yarısı $\operatorname{dep}(A) / 2 = 1$ ve asal eksenin yarısı $\sqrt{1 + 1}$ olur. Böylece $(u - 2)^{2} / 2 + v^{2} \le 1$ elde edilir.
+2. İki odak da 0'dır ve yedek eksen 2'dir. Doğrudan bakılırsa, $x^{*} A x = 2 \bar{x}_1 x_2$ ifadesi modülü en çok 1 olan her değeri alır.
 3. $r(A) \le \lVert A \rVert$ açıktır. $A = H + i K$ yazın; burada $H$, $K$ Hermitseldir. O zaman $x^{*} H x = \operatorname{Re} x^{*} A x$ olur, bu yüzden $\lVert H \rVert \le r(A)$ ve aynı şekilde $\lVert K \rVert \le r(A)$ bulunur; dolayısıyla $\lVert A \rVert \le 2 r(A)$ olur. 2. maddede $\lVert A \rVert = 2$ ve $r(A) = 1$.
 :::
 
@@ -95,12 +95,12 @@ $s = \sin \varphi$ ve $c = \cos \varphi$ ile $\theta = 1 + 2 s^{2}$ ve $r = (-2 
 :::
 
 ::: solution exr:ept-wilkinson
-$z^{2} - 3 z + 2 - c e$ karakteristik polinomunun diskriminantı $1 + 4 c e$'dir ve bu değer $e = -1 / (4 c) = -0.0025$ için sıfır olur. @eq:ept-wilkinson sınırı yaklaşık $\lVert A \rVert / c \approx 1$ değerindedir, yani 400 kat daha büyüktür.
+$z^{2} - 3 z + 2 - c e$ karakteristik polinomunun diskriminantı $1 + 4 c e$'dir ve bu değer $e = -1 / (4 c) = -0.0025$ için sıfır olur. @eq:ept-wilkinson sınırı yaklaşık $\lVert A \rVert / c \approx 1$ değerindedir, yani bunun 400 katıdır.
 :::
 
 ::: solution exr:ept-henrici-2x2
 1. $n = 2$ için ispat $\delta^{2} \le \lVert E \rVert \delta + \nu \lVert E \rVert$ verir. İkinci dereceden denklemin pozitif kökü en çok $\lVert E \rVert + (\nu \lVert E \rVert)^{1/2}$ olur.
-2. $\theta = n \varepsilon$ olur, bu yüzden sınır $n^{1/n} \varepsilon^{1/n}$ değerindedir; yani gereğinden $n^{1/n} < 1.45$ çarpanı kadar büyüktür.
+2. $\theta = n \varepsilon$ olur, bu yüzden sınır $n^{1/n} \varepsilon^{1/n}$ değerindedir; yani gerekenin $n^{1/n} < 1.45$ katıdır.
 :::
 
 ::: solution exr:ept-davis-kahan-residual
@@ -115,7 +115,7 @@ $S = X_2^{*} \hat{X}$ için $X_2^{*} R = \Lambda_2 S - S M$ olur. @thm:ept-davis
 
 ::: solution exr:ept-support
 1. $\operatorname{Re}(e^{-i \phi} x^{*} A x) = x^{*} H_\phi x$ olur ve birim $x$ üzerindeki maksimumu $\lambda_1(H_\phi)$'dir.
-2. 1\. madde gereğince $W(A)$ her yarı düzlemin içindedir. Kompakt ve dışbükey $W(A)$ kümesinin dışındaki bir nokta, bir doğru ile kesin olarak ayrılır, dolayısıyla yarı düzlemlerden birinin dışında kalır.
+2. 1\. madde gereğince $W(A)$ her yarı düzlemin içindedir. Kompakt ve dışbükey $W(A)$ kümesinin dışındaki bir nokta, bu kümeden bir doğru ile kesin olarak ayrılır, dolayısıyla yarı düzlemlerden birinin dışında kalır.
 :::
 
 ::: solution exr:ept-kreiss
@@ -124,7 +124,7 @@ $S = X_2^{*} \hat{X}$ için $X_2^{*} R = \Lambda_2 S - S M$ olur. @thm:ept-davis
 :::
 
 ::: solution exr:ept-gershgorin
-$F = V^{-1} E V$ olsun. $\Lambda + F$ matrisinin $i$ numaralı dairesi, $\lambda_i$ merkezli ve yarıçapı $\lVert F \rVert_\infty$ olan dairenin içindedir. Bu daireler ayrıksa, @thm:man-gershgorin gereğince her biri tek bir özdeğer içerir. $D^{-1} (\Lambda + F) D$ matrisinde büyük bir $d_i$, $i$ numaralı satırın köşegen dışı elemanlarını $d_i$'ye böler ama $i$ numaralı sütunu $d_i$ ile çarpar, bu yüzden diğer daireler büyür.
+$F = V^{-1} E V$ olsun. $\Lambda + F$ matrisinin $i$ numaralı diski, $\lambda_i$ merkezli ve yarıçapı $\lVert F \rVert_\infty$ olan diskin içindedir. Bu diskler ayrıksa, @thm:man-gershgorin gereğince her biri tek bir özdeğer içerir. $D^{-1} (\Lambda + F) D$ matrisinde büyük bir $d_i$, $i$ numaralı satırın köşegen dışı elemanlarını $d_i$'ye böler ama $i$ numaralı sütunu $d_i$ ile çarpar, bu yüzden diğer diskler büyür.
 :::
 
 ::: solution exr:ept-convection

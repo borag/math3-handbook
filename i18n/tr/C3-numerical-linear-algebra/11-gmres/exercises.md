@@ -103,13 +103,13 @@ Lanczos biortogonalleştirmesi çökme olmadan $k$ adım çalışsın ve $W_k$ m
 :::
 
 ::: exercise exr:gmr-mgs-stable {level=4 source=paige2006}
-@thm:gmr-mgs-stable teoremini ispatlayın. [@paige2006] kaynağını izleyin: önce $[r_0, A V_k]$ matrisine kayan noktalı aritmetikte uygulanan değiştirilmiş Gram-Schmidt işleminin, bu matrisin üstüne sıfır bloğu eklenmiş geriye doğru kararlı bir Householder QR ayrışımı olduğunu gösterin. Sonra $V_{k + 1}$ matrisinin ortogonallik kaybını, ölçeklenmiş $[r_0, A V_k]$ matrisinin koşul sayısıyla sınırlayın ve bu kaybın, geri hata yuvarlama düzeyine ulaşmadan büyümediğini gösterin.
+@thm:gmr-mgs-stable teoremini ispatlayın. [@paige2006] kaynağını izleyin: önce $[r_0, A V_k]$ matrisine kayan noktalı aritmetikte uygulanan değiştirilmiş Gram-Schmidt işleminin, bu matrisin üstüne sıfır bloğu eklenmiş hâlinin geriye doğru kararlı bir Householder QR ayrışımı olduğunu gösterin. Sonra $V_{k + 1}$ matrisinin ortogonallik kaybını, ölçeklenmiş $[r_0, A V_k]$ matrisinin koşul sayısıyla sınırlayın ve bu kaybın, geri hata yuvarlama düzeyine ulaşmadan büyümediğini gösterin.
 :::
 
 ::: exercise exr:gmr-compute {level=2 compute=true}
 `examples/C3/gmres` paketini ya da kendi programınızı kullanın. $A$, $30 \times 30$ ızgarasında `ConvDiff` konveksiyon-difüzyon matrisi olsun ve $b$ vektörünün her elemanı $1/30$ olsun.
 
-1. $w = 0, 10, 50, 200$ için tam GMRES, GMRES(20) ve GMRES(10) yöntemlerinin artığı $10^{-6}$ kat azaltması için gereken çarpım sayısını sayın.
+1. $w = 0, 10, 50, 200$ için tam GMRES, GMRES(20) ve GMRES(10) yöntemlerinin artığı $10^{-6}$ katına indirmesi için gereken çarpım sayısını sayın.
 2. $A$ matrisinin simetrik kısmının $w$'ye bağlı olmadığını gösterin ve her $w$ için $\mu$ değerini ve Elman hızını bulun.
 3. Hangi $w$ değerleri için $w h / 2 > 1$ olur? Sonuçlarda ne değişir?
 :::

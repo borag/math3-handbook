@@ -31,7 +31,7 @@ reviewed_by: ""
 ::: exercise exr:bks-gamma-numbers {level=1}
 1. $nu \le \frac12$ olduğunda $\gamma_n \le 2nu$ ve $nu \le 0.0099$ olduğunda $\gamma_n \le 1.01\,nu$ olduğunu gösterin.
 2. $\gamma_n < 0.1$ olacak en büyük $n$ değerini yarım duyarlıkta ve bfloat16'da bulun.
-3. $n = 10^4$ uzunluğunda bir iç çarpım yarım duyarlıkta hesaplanıyor. @prop:bks-dot-order ne vaat ediyor? İkili gruplarla yapılan bir toplam için ne vaat ediyor?
+3. $n = 10^4$ uzunluğunda bir iç çarpım yarım duyarlıkta hesaplanıyor. @prop:bks-dot-order ne vaat ediyor? İkişerli gruplarla yapılan bir toplam için ne vaat ediyor?
 :::
 
 ::: exercise exr:bks-gamma-sharp {level=2}
@@ -101,7 +101,7 @@ $A = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$, $b = (3, 2)$ ve $y = (1.01, 
 $T = \begin{bmatrix} t_{11} & 0 \\ t_{21} & t_{22} \end{bmatrix}$ olsun ve $Tx = b$ sistemini standart model altında ileri yerine koyma ile çözün.
 
 1. $\lvert \Delta t_{11} \rvert \le \gamma_1 \lvert t_{11} \rvert$, $\lvert \Delta t_{21} \rvert \le \gamma_1 \lvert t_{21} \rvert$ ve $\lvert \Delta t_{22} \rvert \le \gamma_2 \lvert t_{22} \rvert$ olmak üzere $(T + \Delta T) \hat{x} = b$ olduğunu gösterin.
-2. Bilgisayar $b_2 - t_{21} \hat{x}_1$ için bir FMA kullanırsa $t_{21}$ çarpanı nereye gider?
+2. Bilgisayar $b_2 - t_{21} \hat{x}_1$ için bir FMA kullanırsa $t_{21}$'in aldığı çarpan nereye gider?
 3. $\omega_{\lvert T \rvert, 0}(\hat{x}) \le \gamma_2$ olduğunu çıkarın ve @eq:bks-triangular-backward ile karşılaştırın.
 :::
 
@@ -144,7 +144,7 @@ Aynı işaretli veriler için $\lvert \varepsilon \rvert \le \gamma_n$ olur ve s
 :::
 
 ::: exercise exr:bks-strassen-error {level=4 source=higham2002}
-@prop:bks-strassen önermesini ispatlayın. Strassen yönteminin bir düzeyini izleyin ve yedi çarpımın ve on sekiz toplamın hatasını maksimum normunda sınırlayın. Sonra Higham'ın kitabında Bölüm 23'te olduğu gibi sabit için yineleme bağıntısını çözün. Klasik yöntemin bu normda $n^2$ sabitini verdiğini gösterin ve Strassen yönteminin neden $\lvert C - \hat{C} \rvert \le c_n u \lvert A \rvert \, \lvert B \rvert$ biçiminde bir sınırı olmadığını açıklayın.
+@prop:bks-strassen önermesini ispatlayın. Strassen yönteminin bir düzeyini izleyin ve yedi çarpımın ve on sekiz toplamanın hatasını maksimum normunda sınırlayın. Sonra Higham'ın kitabında Bölüm 23'te olduğu gibi sabit için yineleme bağıntısını çözün. Klasik yöntemin bu normda $n^2$ sabitini verdiğini gösterin ve Strassen yönteminin neden $\lvert C - \hat{C} \rvert \le c_n u \lvert A \rvert \, \lvert B \rvert$ biçiminde bir sınırı olmadığını açıklayın.
 :::
 
 ::: exercise exr:bks-harmonic-compute {level=2 compute=true}

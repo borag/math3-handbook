@@ -19,7 +19,7 @@ Yöntem Businger ve Golub'a aittir [@businger1965].
 ::: algorithm alg:qrl-column-pivoting (Sütun pivotlamalı Householder QR)
 1. $W \leftarrow A$; $k = 1, \dots, n$ için:
 2. | $\lVert W_{k : m, p} \rVert_2$ en büyük olacak şekilde $p \ge k$ bulun
-3. | $W$'nin $k$ ve $p$ sütunlarını değiştirin ve değişimi $\Pi$'ye kaydedin
+3. | $W$'nin $k$ ve $p$ sütunlarının yerini değiştirin ve bu değişimi $\Pi$'ye kaydedin
 4. | $W_{k + 1 : m, k}$'yi sıfır yapan yansımayı $W$'nin $k$ ile $n$ arasındaki sütunlarına uygulayın
 :::
 
@@ -42,7 +42,7 @@ $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 &
 ::: proposition prop:qrl-kahan (Kahan matrisinde sütun pivotlama)
 $K = K_n(\theta)$ ve $n \ge 2$ olsun.
 1. $K$'nın her sütununun normu 1'dir.
-2. Kesin aritmetikte, normlar eşit olduğunda ilk sütun seçilirse, sütun pivotlama hiç değişim yapmaz ve $\lvert r_{ii} \rvert = s^{i - 1}$ olur. Özellikle $\lvert r_{nn} \rvert = s^{n - 1}$.
+2. Kesin aritmetikte, normlar eşit olduğunda ilk sütun seçilirse, sütun pivotlama hiçbir sütun değişimi yapmaz ve $\lvert r_{ii} \rvert = s^{i - 1}$ olur. Özellikle $\lvert r_{nn} \rvert = s^{n - 1}$.
 3. En küçük tekil değer $\sigma_n(K) \le s^{n - 1} / (c (1 + c)^{n - 2})$ koşulunu sağlar. Dolayısıyla $\lvert r_{nn} \rvert / \sigma_n \ge c (1 + c)^{n - 2}$.
 :::
 
@@ -56,7 +56,7 @@ Burada $c^{2} = 1 - s^{2}$ eşitliğini kullandık.
 3. $K = D U$ yazın, $D = \operatorname{diag}(1, s, \dots, s^{n - 1})$ olsun. $w$, $U^{-1}$'in son sütunu olsun, yani $U w = e_n$. O zaman $w_n = 1$ olur ve $U w = e_n$'nin $i < n$ için $i$. satırı $w_i = c \sum_{k = i + 1}^{n} w_k$ biçiminde yazılır. $S_i = \sum_{k = i}^{n} w_k$ ile bu, $S_i = (1 + c) S_{i + 1}$ olur. Dolayısıyla $S_{i + 1} = (1 + c)^{n - i - 1}$ ve $w_i = c (1 + c)^{n - i - 1}$. Özellikle $w_1 = c (1 + c)^{n - 2}$. $K^{-1} = U^{-1} D^{-1}$'in $(1, n)$ elemanı $w_1 s^{-(n - 1)}$'dir ve bir matrisin 2-normu her elemanın büyüklüğünden az değildir. Böylece $1/\sigma_n = \lVert K^{-1} \rVert_2 \ge c (1 + c)^{n - 2} s^{1 - n}$.
 :::
 
-Kayan noktalı aritmetikte yuvarlama hataları normlar arasındaki eşitlikleri bozar. Bu yüzden `Kahan(n, theta, pert)`, Higham'ın test matrislerinde olduğu gibi köşegenin $i$. elemanına $\mathrm{pert} \cdot 2^{-52} (n - i + 1)$ ekler ve doğal sıra kazanır [@higham2002]. `TestKahan` testi $n = 50$, $\theta = 1.2$ ve $\mathrm{pert} = 25$ alır, hiç değişim olmadığını kontrol eder ve şunları bulur:
+Kayan noktalı aritmetikte yuvarlama hataları normlar arasındaki eşitlikleri bozar. Bu yüzden `Kahan(n, theta, pert)`, Higham'ın test matrislerinde olduğu gibi köşegenin $i$. elemanına $\mathrm{pert} \cdot 2^{-52} (n - i + 1)$ ekler ve doğal sıra kazanır [@higham2002]. `TestKahan` testi $n = 50$, $\theta = 1.2$ ve $\mathrm{pert} = 25$ alır, hiçbir sütun değişimi olmadığını kontrol eder ve şunları bulur:
 $$ \lvert r_{nn} \rvert = s^{49} = 3.18 \cdot 10^{-2} , \qquad \sigma_{n} = 1.56 \cdot 10^{-8} , \qquad \sigma_{n - 1} = 3.98 \cdot 10^{-2} . $$
 $\lvert r_{nn} \rvert / \sigma_n = 2.0 \cdot 10^{6}$ oranı, 3. maddenin $c (1 + c)^{48} = 1.0 \cdot 10^{6}$ sınırının üstündedir. Matris, $\sigma_{50}/\sigma_{49} \approx 4 \cdot 10^{-7}$ olduğu için rank 49'a yakındır, ama $R$'nin köşegeni bunun hiçbir işaretini vermez. @fig:qrl-kahan iki diziyi gösteriyor.
 

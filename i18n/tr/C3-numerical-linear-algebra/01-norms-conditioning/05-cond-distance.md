@@ -28,7 +28,7 @@ $$ (A + \Delta A) x = w - w \, \frac{y^* x}{\lVert x \rVert} = 0 , $$
 ve $x \ne 0$ olduğundan $A + \Delta A$ tekildir. @lem:cond-rank-one gereğince $\lVert \Delta A \rVert = \lVert w \rVert \, \lVert y \rVert_D / \lVert x \rVert = 1/\lVert A^{-1} \rVert$ olur.
 :::
 
-Yani $\kappa(A) = 10^{10}$ olan bir matris $10^{-10}$ bağıl değişimden sonra tekil olur ve daha küçük hiçbir değişim bunu yapmaz. $\kappa(A) u \ge 1$ ise $A$'nın elemanlarını çift duyarlığa yuvarlamak tekil bir matris verebilir. Böyle bir matris çalışma duyarlığında tekildir ve hiçbir yöntem onu tekil bir matristen ayıramaz.
+Yani $\kappa(A) = 10^{10}$ olan bir matris $10^{-10}$ büyüklüğünde bir bağıl değişimden sonra tekil olur ve daha küçük hiçbir değişim bunu yapmaz. $\kappa(A) u \ge 1$ ise $A$'nın elemanlarını çift duyarlığa yuvarlamak tekil bir matris verebilir. Böyle bir matris çalışma duyarlığında tekildir ve hiçbir yöntem onu tekil bir matristen ayıramaz.
 
 Örnek: satırları $(1, 2)$ ve $(3, 4)$ olan $A$ için $\infty$-normunda $\lVert A^{-1} \rVert_\infty = 3$ olur ve @sec:cond-problems içindeki gibi $w = (-1, 1)$, $x = (3, -2)$ ve $y = (1, 0)$ alırız. O zaman $\Delta A = -\frac13 w y^{\mathsf T}$ matrisinin satırları $(\frac13, 0)$ ve $(-\frac13, 0)$ olur, $A + \Delta A$ matrisinin satırları ise $(\frac43, 2)$ ve $(\frac83, 4)$ olur. Determinantı $\frac{16}{3} - \frac{16}{3} = 0$'dır ve $\lVert \Delta A \rVert_\infty = \frac13$'tür.
 
@@ -41,13 +41,13 @@ Açılıştaki matris için $\delta = 10^{-10}$ alınca tekil değerler $\sigma_
 @fig:cond-distance, teoremi $2 \times 2$ matrislerin bir düzleminde gösteriyor. Düzlem $A = \operatorname{diag}(2, 0.5)$ matrisinden geçer ve noktaları $A + s E_1 + t E_2$ biçimindedir. Burada $E_1$ ve $E_2$, Frobenius iç çarpımına göre ortonormaldir. $\det(A + s E_1 + t E_2) = 2(0.5 + s) - t^2/2$ olduğundan düzlemin tekil matrisleri bir parabol oluşturur.
 
 ::: figure fig:cond-distance {fig=c3-cond-distance width=0.7}
-$A = \operatorname{diag}(2, 0.5)$ matrisinden geçen, $A + s E_1 + t E_2$ matrislerinin düzlemi. Burada $E_1 = e_2 e_2^{\mathsf T}$ ve $E_2 = (e_1 e_2^{\mathsf T} + e_2 e_1^{\mathsf T})/\sqrt2$'dir. Düzlemin tekil matrisleri $s = t^2/4 - 0.5$ parabolünü oluşturur. $A$ merkezli ve yarıçapı $\sigma_2 = 0.5$ olan daire, parabole yalnızca tepe noktasında, yani $A - \sigma_2 u_2 v_2^{\mathsf T} = \operatorname{diag}(2, 0)$ matrisinde değer.
+$A = \operatorname{diag}(2, 0.5)$ matrisinden geçen, $A + s E_1 + t E_2$ matrislerinin düzlemi. Burada $E_1 = e_2 e_2^{\mathsf T}$ ve $E_2 = (e_1 e_2^{\mathsf T} + e_2 e_1^{\mathsf T})/\sqrt2$'dir. Düzlemin tekil matrisleri $s = t^2/4 - 0.5$ parabolünü oluşturur. $A$ merkezli ve yarıçapı $\sigma_2 = 0.5$ olan disk, parabole yalnızca tepe noktasında, yani $A - \sigma_2 u_2 v_2^{\mathsf T} = \operatorname{diag}(2, 0)$ matrisinde değer.
 :::
 
-Bölüm 6, koşul sayısı ile uzaklığı özdeğerler için aynı biçimde birbirine bağlar: koşul sayısı büyük olan bir özdeğer, çift özdeğeri olan bir matrise yakın bir matrise aittir.
+Bölüm 6, koşul sayısı ile uzaklığı özdeğerler için aynı biçimde birbirine bağlar: koşul sayısı büyük olan bir özdeğer, iki katlı bir özdeğeri olan bir matrise yakın bir matrise aittir.
 
 ::: check chk:cond-distance
-1. $\operatorname{diag}(3, 0.01)$ matrisinin tekil matrislere 2-norm uzaklığını ve en yakın bir tekil matrisi bulun.
+1. $\operatorname{diag}(3, 0.01)$ matrisinin tekil matrislere 2-norm uzaklığını ve en yakın tekil matrislerden birini bulun.
 2. Satırları $(1, 1)$ ve $(1, 2)$ olan $A$ için $\operatorname{dist}_\infty(A)$ değerini bulun.
 3. $\kappa_\infty(A) = 10^{20}$ ise çift duyarlıkla çalışan bir program $A$'nın tekil olup olmadığına karar verebilir mi? Açıklayın.
 :::

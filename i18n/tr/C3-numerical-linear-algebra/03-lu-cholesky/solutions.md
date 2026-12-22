@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:luc-pivoting
-1. Kısmi pivotlama satırları değiştirir ve $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ elde eder. Çarpan $\frac12$, $u_{22} = \frac32$'dir. Bütün aşamaların en büyük elemanı $A$'daki gibi 2'dir, yani $\rho_2 = 1$. Tam pivotlama pivot olarak büyüklüğü 2 olan ilk elemanı, yani $(1, 2)$ elemanını alır ve sütunları değiştirir. Aynı matrisi ve $\rho_2 = 1$'i elde eder.
+1. Kısmi pivotlama satırların yerini değiştirir ve $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ elde eder. Çarpan $\frac12$, $u_{22} = \frac32$'dir. Bütün aşamaların en büyük elemanı $A$'daki gibi 2'dir, yani $\rho_2 = 1$. Tam pivotlama pivot olarak büyüklüğü 2 olan ilk elemanı, yani $(1, 2)$ elemanını alır ve sütunların yerini değiştirir. Aynı matrisi ve $\rho_2 = 1$'i elde eder.
 2. 1\. sütunun taranması $(2, 1)$ konumunda 2 elemanını verir. 2. satırın taranması daha büyük bir eleman bulmaz, bu yüzden arama 2 taramadan sonra pivot 2 ile durur. Bu, matrisin en büyük elemanı olan 3 değildir.
 3. $f(3) = \sqrt{3} \, (2 \cdot 3^{1/2})^{1/2} \approx 3.22$.
 :::
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:luc-schur
 1. $S = 5 - 2 \cdot \frac14 \cdot 2 = 4$ ve $\det A = 4 \cdot 4 = 16$.
 2. $A$ simetrikse $A_{11}$ ve $A_{22}$ simetriktir ve $A_{21} = A_{12}^{\mathsf T}$ olur. Böylece $S^{\mathsf T} = A_{22}^{\mathsf T} - A_{12}^{\mathsf T} A_{11}^{-\mathsf T} A_{21}^{\mathsf T} = A_{22} - A_{21} A_{11}^{-1} A_{12} = S$.
-3. Hepsi 5'tir. Her pivot bir Schur tümleyeninin $(1, 1)$ elemanıdır ve bunlar @thm:luc-schur-spd gereğince pozitif tanımlıdır.
+3. Beşi de pozitiftir. Her pivot bir Schur tümleyeninin $(1, 1)$ elemanıdır ve bunlar @thm:luc-schur-spd gereğince pozitif tanımlıdır.
 :::
 
 ::: answer chk:luc-symmetric
@@ -40,14 +40,14 @@ reviewed_by: ""
 
 ::: answer chk:luc-estimate
 1. $x = (\frac12, \frac12)$ noktasından: $y = (1, \frac12)$, $\gamma = \frac32$, $\xi = (1, 1)$ ve $z = (2, 1)$. $\lVert z \rVert_\infty = 2 > z^{\mathsf T} x = \frac32$ olduğundan yöntem $e_1$'e geçer. Orada $y = (2, 0)$, $\gamma = 2$, sıfır eleman kuralıyla $\xi = (1, 1)$ ve $z = (2, 1)$ olur. Şimdi $z^{\mathsf T} e_1 = 2 = \lVert z \rVert_\infty$ ve yöntem $\gamma = 2 = \lVert B \rVert_1$ ile durur.
-2. 1-normun birim topu $2n$ köşeli bir politoptur, bu yüzden dışbükey $\lVert B x \rVert_1$ fonksiyonunun en büyük değeri bir köşededir ve bir köşedeki değer bir sütun toplamıdır. 2-normun birim topunun köşesi yoktur ve $\lVert B \rVert_2$ bir tekil değerdir, bunun kendi yinelemesi gerekir.
+2. 1-normun birim yuvarı $2n$ köşeli bir politoptur, bu yüzden dışbükey $\lVert B x \rVert_1$ fonksiyonunun en büyük değeri bir köşededir ve bir köşedeki değer bir sütun toplamıdır. 2-normun birim yuvarının köşesi yoktur ve $\lVert B \rVert_2$ bir tekil değerdir, bunun kendi yinelemesi gerekir.
 3. @thm:dls-wilkinson gereğince bağıl hata yaklaşık $\kappa_1(A) u \approx 10^{12} \cdot 1.1 \cdot 10^{-16} \approx 10^{-4}$ kadar büyük olabilir, yani yalnızca yaklaşık 4 basamağa güvenilebilir. Kestirim bir alt sınırdır, bu yüzden gerçek $\kappa_1(A)$ daha büyük, kayıp da daha kötü olabilir.
 :::
 
 ::: answer chk:luc-refinement
 1. $(10^{-15} + \frac34 \cdot 10^{-16})/(1 - \frac12) = 2.15 \cdot 10^{-15}$.
 2. Teorem $c_n u_f \kappa(A) < \frac12$ ister, bu yüzden $\kappa(A)$, $1/(2u_f) = 1024$'ün epey altında, en çok birkaç yüz olmalıdır.
-3. $(\varphi + (1 - \eta)\psi)/(1 - 2\eta)$ limiti, çalışma duyarlığında yapılan artığın $\varphi$ ve güncellemenin $\psi$ hatalarından gelir. $u_f$ duyarlığı yalnızca $\eta$ üzerinden girer. $\eta$ yakınsamanın hızını belirler ve limiti en çok $1/(1 - 2\eta)$ çarpanı kadar değiştirir.
+3. $(\varphi + (1 - \eta)\psi)/(1 - 2\eta)$ limiti, çalışma duyarlığında yapılan artığın $\varphi$ ve güncellemenin $\psi$ hatalarından gelir. $u_f$ duyarlığı yalnızca $\eta$ üzerinden girer. $\eta$ yakınsamanın hızını belirler ve limiti en çok $1/(1 - 2\eta)$ katına çıkarır.
 :::
 
 ## Alıştırmalar
@@ -79,7 +79,7 @@ reviewed_by: ""
 ::: solution exr:luc-small-pivot
 1. $d_1 = \varepsilon$, $l_{21} = 1/\varepsilon$ ve $d_2 = 0 - l_{21}^{2} d_1 = -1/\varepsilon$. İndirgenmiş eleman $-1/\varepsilon$, $A_\varepsilon$'nun en büyük elemanının $1/\varepsilon$ katıdır, bu yüzden büyüme sonsuza ıraksar.
 2. $r = 2$ ile $\lambda = 1$'dir ve $\lvert a_{11} \rvert = \varepsilon < \alpha$. Sonra $\sigma = 1$, yani 2. durum $\varepsilon \ge \alpha$ ister ve tutmaz, 3. durum $0 \ge \alpha$ ister ve tutmaz. 4. durum $A_\varepsilon$'u 2. mertebeden bir pivot olarak alır, $L = I$, $D = A_\varepsilon$ ve büyüme yoktur.
-3. $r = 3$ ile $\lambda = 2$'dir ve $a_{11} = 0$, bu yüzden 1. ve 2. durum tutmaz. 3. sütunda $\sigma = 3$ ve $a_{33} = 0$, bu yüzden 3. durum tutmaz. 4. durum 2. ve 3. satır ve sütunları değiştirir ve $E = \begin{pmatrix} 0 & 2 \\ 2 & 0 \end{pmatrix}$ alır, $E^{-1} = \begin{pmatrix} 0 & \frac12 \\ \frac12 & 0 \end{pmatrix}$. Schur tümleyeni $0 - (1, 3) E^{-1} (1, 3)^{\mathsf T} = -(\frac32 + \frac32) = -3$'tür. Böylece $\det A = \det E \cdot (-3) = (-4)(-3) = 12$ olur ve ilk satır boyunca açılım $0 - 1 \cdot (0 - 6) + 2 \cdot (3 - 0) = 12$ verir.
+3. $r = 3$ ile $\lambda = 2$'dir ve $a_{11} = 0$, bu yüzden 1. ve 2. durum tutmaz. 3. sütunda $\sigma = 3$ ve $a_{33} = 0$, bu yüzden 3. durum tutmaz. 4. durum 2. ve 3. satırların ve sütunların yerini değiştirir ve $E = \begin{pmatrix} 0 & 2 \\ 2 & 0 \end{pmatrix}$ alır, $E^{-1} = \begin{pmatrix} 0 & \frac12 \\ \frac12 & 0 \end{pmatrix}$. Schur tümleyeni $0 - (1, 3) E^{-1} (1, 3)^{\mathsf T} = -(\frac32 + \frac32) = -3$'tür. Böylece $\det A = \det E \cdot (-3) = (-4)(-3) = 12$ olur ve ilk satır boyunca açılım $0 - 1 \cdot (0 - 6) + 2 \cdot (3 - 0) = 12$ verir.
 :::
 
 ::: solution exr:luc-schur-spd-converse
@@ -97,7 +97,7 @@ reviewed_by: ""
 ::: solution exr:luc-alpha
 1. $4\alpha^{2} - \alpha - 1 = 0$ denkleminin kökleri $(1 \pm \sqrt{17})/8$'dir ve pozitif olan $(1 + \sqrt{17})/8 \approx 0.6404$'tür.
 2. $(1 + 1/\alpha)^{2} = 1 + 2/(1 - \alpha)$ eşitliğini $\alpha^{2}(1 - \alpha) > 0$ ile çarpın. $(1 + \alpha)^{2} (1 - \alpha) = \alpha^{2}(1 - \alpha) + 2\alpha^{2}$ olur, yani $1 + \alpha - \alpha^{2} - \alpha^{3} = 3\alpha^{2} - \alpha^{3}$, bu da $4\alpha^{2} - \alpha - 1 = 0$'dır.
-3. İspat, yok edilen sütun başına büyümeyi sınırlar. 1. mertebeden bir adım en büyük elemanı en çok $1 + 1/\alpha$ kadar büyütür ve bu $\alpha$ ile azalır. 2. mertebeden bir adım onu iki sütun üzerinden en çok $1 + 2/(1 - \alpha)$ kadar büyütür ve bu $\alpha$ ile artar. Sütun başına sınır, $1 + 1/\alpha$ ile $(1 + 2/(1 - \alpha))^{1/2}$ değerlerinden büyük olanıdır ve ikisi eşit olduğunda, yani 2. maddedeki denklemde en küçüktür.
+3. İspat, yok edilen sütun başına büyümeyi sınırlar. 1. mertebeden bir adım en büyük elemanı en çok $1 + 1/\alpha$ katına çıkarır ve bu $\alpha$ ile azalır. 2. mertebeden bir adım onu iki sütun üzerinden en çok $1 + 2/(1 - \alpha)$ katına çıkarır ve bu $\alpha$ ile artar. Sütun başına sınır, $1 + 1/\alpha$ ile $(1 + 2/(1 - \alpha))^{1/2}$ değerlerinden büyük olanıdır ve ikisi eşit olduğunda, yani 2. maddedeki denklemde en küçüktür.
 :::
 
 ::: solution exr:luc-schur-inverse
@@ -145,7 +145,7 @@ theorem lu_four_three_pivot :
 
 ::: solution exr:luc-rook-search
 1. $B = \begin{pmatrix} 1 & 2 & 0 & 0 \\ 0 & 3 & 4 & 0 \\ 0 & 0 & 5 & 6 \\ 0 & 0 & 0 & 7 \end{pmatrix}$. 1. sütun, 1. satır, 2. sütun, 2. satır, 3. sütun, 3. satır ve 4. sütunun taramaları 1, 2, 3, 4, 5, 6 ve 7 elemanlarına geçer. 4. satırın taraması daha büyük bir eleman bulmaz. Bu 8 taramadır ve pivot 7'dir.
-2. İlk taramadan sonraki her tarama ya kesinlikle daha büyük bir elemana geçer ya da aramayı bitirir, bu yüzden mevcut elemanların büyüklükleri kesinlikle artar. $c$ sütununun iki kez tarandığını varsayın. İlk tarama $c$ sütununun büyüklüğü $s$ olan en büyük elemanına geçti ve sonraki her mevcut eleman $s$'den büyüktür. Ama ikinci tarama, büyüklüğü en çok $s$ olan $c$ sütunundaki bir mevcut elemandan başlar. Bu bir çelişkidir. Satırlar için de aynısı geçerlidir. Yani en çok $m$ sütun ve $m$ satır taraması vardır.
+2. İlk taramadan sonraki her tarama ya kesinlikle daha büyük bir elemana geçer ya da aramayı bitirir, bu yüzden mevcut elemanların büyüklükleri kesinlikle artar. $c$ sütununun iki kez tarandığını varsayın. İlk tarama $c$ sütununun büyüklüğü $s$ olan en büyük elemanına geçti ve sonraki her mevcut eleman $s$'den büyüktür. Ama ikinci tarama, $c$ sütunundaki, büyüklüğü en çok $s$ olan bir mevcut elemandan başlar. Bu bir çelişkidir. Satırlar için de aynısı geçerlidir. Yani en çok $m$ sütun ve $m$ satır taraması vardır.
 3. $m$ mertebeli bir etkin bloğun bir taraması $m - 1$ karşılaştırma tutar, bu yüzden bir adım en çok $2m(m - 1)$, bütün ayrışım en çok $\sum_{m \le n} 2m(m - 1) \approx \frac23 n^{3}$ tutar. $b_{ii} = 2i - 1$ ve $b_{i, i + 1} = 2i$ olan $n$ mertebeli üst iki köşegenli matris, 1. maddedeki akıl yürütmeyle ilk adımda $2n$ tarama ister.
 :::
 

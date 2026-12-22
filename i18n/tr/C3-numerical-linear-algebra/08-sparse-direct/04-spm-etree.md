@@ -16,7 +16,7 @@ $$\operatorname{parent}(j) = \min \{ i > j : l_{ij} \ne 0 \}.$$
 Köşegenin altında sıfır olmayan elemanı bulunmayan bir sütun köktür. $A$'nın **yok etme ağacı** (elimination tree), $1, \dots, n$ köşeleri üzerinde, her $j$'den ebeveynine bir ayrıt bulunan çizgedir.
 :::
 
-$\operatorname{parent}(j) > j$ olduğu için yok etme ağacı bir ormandır. $G(A)$ bağlantılı ise $j < n$ köşesinden $n$ köşesine bir yol alın. Bu yolun $j$'den sonraki ilk köşesi $i > j$, $j$'den $i$'ye bir dolgu yolu verir. Bu yüzden $j$'nin bir ebeveyni vardır ve ağacın kökü $n$'dir. $j$'den köke giden yoldaki köşeler, $j$ dahil, $j$'nin atalarıdır.
+$\operatorname{parent}(j) > j$ olduğu için yok etme ağacı bir ormandır. $G(A)$ bağlantılı ise $j < n$ köşesinden $n$ köşesine bir yol alın. Bu yol üzerindeki, $i > j$ koşulunu sağlayan ilk $i$ köşesi, $j$'den $i$'ye bir dolgu yolu verir. Bu yüzden $j$'nin bir ebeveyni vardır ve ağacın kökü $n$'dir. $j$'den köke giden yoldaki köşeler, $j$ dahil, $j$'nin atalarıdır.
 
 Örnek: @fig:spm-etree içindeki resim, $3 \times 3$ boyutlu ızgaranın ağaçlarını iki sıralamada gösterir. (b) resminde $1, \dots, 8$ köşelerinin ebeveynleri $3, 3, 7, 6, 6, 7, 8, 9$'dur.
 

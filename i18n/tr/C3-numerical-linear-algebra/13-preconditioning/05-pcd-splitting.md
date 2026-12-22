@@ -29,11 +29,11 @@ Demek ki **SSOR ön koşullandırıcısı** (SSOR preconditioner), hesaplanması
 Düşük dereceli bir $p$ polinomu için $M^{-1} = p(A)$ biçimindeki ön koşullandırıcıya **polinom ön koşullandırıcı** (polynomial preconditioner) denir. Yalnızca $A$ ile çarpımlara ihtiyaç duyar ve bu çarpımlar paralel çalışmaya uygundur. $M^{-1}$ içinde iç çarpım gerektirmez.
 
 ::: proposition prop:pcd-neumann (Neumann serisi ön koşullandırıcısı)
-$A = I - B$ ve $\rho(B) < 1$ olsun, ayrıca $p_k(A) = I + B + \dots + B^{k - 1}$ olsun. Bu, $A$'nın $k - 1$ dereceli bir polinomudur. O zaman $p_k(A) A = I - B^{k}$ olur. Özdeğerleri, $B$'nin $\mu$ özdeğerleri için $1 - \mu^{k}$'dır ve 1 merkezli, yarıçapı $\rho(B)^{k}$ olan diskte yer alır.
+$A = I - B$ ve $\rho(B) < 1$ olsun, ayrıca $p_k(A) = I + B + \dots + B^{k - 1}$ olsun. Bu, $A$'nın $k - 1$ dereceli bir polinomudur. O zaman $p_k(A) A = I - B^{k}$ olur. Özdeğerleri, $B$'nin $\mu$ özdeğerleri için $1 - \mu^{k}$'dir ve 1 merkezli, yarıçapı $\rho(B)^{k}$ olan diskte yer alır.
 :::
 
 ::: proof
-Toplam sadeleşir: $(I + B + \dots + B^{k - 1})(I - B) = I - B^{k}$. $B = I - A$ olduğundan $p_k(A)$, $A$'nın bir polinomudur. $I - B^{k}$'nın özdeğerleri $1 - \mu^{k}$'dır ve $\lvert \mu^{k} \rvert \le \rho(B)^{k}$ sağlanır.
+Toplam sadeleşir: $(I + B + \dots + B^{k - 1})(I - B) = I - B^{k}$. $B = I - A$ olduğundan $p_k(A)$, $A$'nın bir polinomudur. $I - B^{k}$'nin özdeğerleri $1 - \mu^{k}$'dir ve $\lvert \mu^{k} \rvert \le \rho(B)^{k}$ sağlanır.
 :::
 
 Jacobi ölçeklemesinden sonra $D^{-1/2} A D^{-1/2} = I - B$ olur. Köşegeni pozitif ve kesin olarak köşegen baskın bir $A$ için $\rho(B) < 1$ geçerlidir (@exr:pcd-neumann). Neumann polinomu yalnızca $\lambda = 1$ civarında iyidir. $A$'nın spektrumu bilinen bir $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ aralığındaysa en iyi seçim, $1 - \lambda p(\lambda)$'yı @eq:cit-chebyshev-p içindeki ölçeklenmiş Chebyshev polinomu yapan seçimdir (hatırlatma). O zaman $\lambda p(\lambda)$, bu aralıkta 1'e en çok $1 / T_k(\sigma)$ kadar uzaktadır.
@@ -51,7 +51,7 @@ $J$ bir konum kümesi olsun. $(i, j) \notin J$ için $m_{ij} = 0$ olan bütün $
 Frobenius normu problemi sütunlara ayırır ve SPAI'yi paralel yapan şey budur [@grote1997].
 
 ::: proposition prop:pcd-spai-columns (Her sütun için bir en küçük kareler problemi)
-$J_j = \{ i : (i, j) \in J \}$, $M$'nin $j$ numaralı sütununun izin verilen satırları olsun. $I_j$ ise, $t \in J_j$ için $A$'nın bir $a_t$ sütununun sıfırdan farklı olduğu satırlar olsun. O zaman bu değeri en küçük yapan matrisin $m_j$ sütunu için $m_j(J_j) = \hat{m}_j$ olur. Burada $\hat{m}_j$, $\lVert A(I_j, J_j) \hat{m} - e_j(I_j) \rVert_2$ değerini en küçük yapar. $n$ problem birbirinden bağımsızdır ve her birinin boyutu $\lvert I_j \rvert \times \lvert J_j \rvert$'dir.
+$J_j = \{ i : (i, j) \in J \}$, $M$'nin $j$ numaralı sütununun izin verilen satırları olsun. $I_j$ ise, $A$'nın $t \in J_j$ olan $a_t$ sütunlarından en az birinin sıfırdan farklı olduğu satırlar olsun. O zaman bu değeri en küçük yapan matrisin $m_j$ sütunu için $m_j(J_j) = \hat{m}_j$ olur. Burada $\hat{m}_j$, $\lVert A(I_j, J_j) \hat{m} - e_j(I_j) \rVert_2$ değerini en küçük yapar. $n$ problem birbirinden bağımsızdır ve her birinin boyutu $\lvert I_j \rvert \times \lvert J_j \rvert$'dir.
 :::
 
 ::: proof

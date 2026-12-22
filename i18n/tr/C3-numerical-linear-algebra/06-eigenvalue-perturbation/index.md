@@ -9,7 +9,7 @@ reviewed_by: ""
 @fig:ept-opening içindeki resim, 16 mertebeli bir Jordan bloğunun köşesine $10^{-16}$ büyüklüğünde tek bir eleman eklendikten sonraki özdeğerlerini gösterir. 0 özdeğeri, yarıçapı 0.1 olan çember üzerinde 16 özdeğere ayrılmıştır.
 
 ::: figure fig:ept-opening {fig=c3-ept-opening width=0.9}
-16 mertebeli $J$ Jordan bloğunun 0 özdeğeri (siyah) ve $J + E$ matrisinin 16 özdeğeri (renkli). Burada $E$ matrisinin tek elemanı $(16, 1)$ köşesindeki $10^{-16}$'dır. Özdeğerler $\lvert z \rvert = 0.1$ çemberi (kesikli) üzerindedir. Hesaplanan değerlerin modülü 12 basamağa kadar 0.1'dir.
+16 mertebeli $J$ Jordan bloğunun 0 özdeğeri (siyah) ve $J + E$ matrisinin 16 özdeğeri (vurgulu). Burada $E$ matrisinin tek elemanı $(16, 1)$ köşesindeki $10^{-16}$'dır. Özdeğerler $\lvert z \rvert = 0.1$ çemberi (kesikli) üzerindedir. Hesaplanan değerlerin modülü 12 basamağa kadar 0.1'dir.
 :::
 
 Hesaplanan bir özdeğer, yakın bir matrisin kesin özdeğeridir. Bu yüzden doğruluğu, pertürbasyon teorisinin bir sorusudur. $A + E$ matrisinin özdeğerleri, $A$ matrisinin özdeğerlerinden en çok ne kadar uzakta olabilir?
@@ -23,9 +23,9 @@ Programlar `examples/C3/pspec/` içindedir.
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - basit bir özdeğerin sol ve sağ özvektörlerini ve koşul sayısını hesaplamak;
-- $A + E$ matrisinin özdeğerlerini Bauer-Fike teoremiyle ve Henrici'nin normallikten sapmasıyla sınırlamak;
+- $A + E$ matrisinin özdeğerlerini Bauer-Fike teoremiyle ve Henrici'nin normallikten sapma ölçüsüyle sınırlamak;
 - pertürbe edilmiş bir Hermitsel matrisin özdeğerlerini Weyl, Hoffman-Wielandt ve Kato-Temple sınırlarıyla sınırlamak;
-- iki alt uzay arasındaki kanonik açıları bulmak ve bir değişmez alt uzayın dönmesini sin theta teoremiyle sınırlamak;
+- iki alt uzay arasındaki kanonik açıları bulmak ve bir değişmez alt uzayın dönmesini sin teta teoremiyle sınırlamak;
 - sözde spektrumları üç denk biçimde tanımlamak ve bir ızgara üzerinde hesaplamak;
 - değerler alanını hesaplamak, $\lVert A^k \rVert$ ve $\lVert e^{tA} \rVert$ ifadelerinin geçici büyümesini bundan ve sözde spektrumlardan okumak.
 

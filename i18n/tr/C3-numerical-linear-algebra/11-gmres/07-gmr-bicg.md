@@ -31,13 +31,13 @@ Simetrik pozitif tanımlı $A$ ve $\tilde{r}_0 = r_0$ için bu yöntem eşlenik 
 6. | $p_{k + 1} \leftarrow r_{k + 1} + \beta_k p_k$, $\ \tilde{p}_{k + 1} \leftarrow \tilde{r}_{k + 1} + \beta_k \tilde{p}_k$
 :::
 
-Bir adım, $A$ ile bir çarpım, $A^{\mathsf T}$ ile bir çarpım ve yaklaşık $14 n$ işlem yapar. BiCG iki yoldan başarısız olabilir: biortogonalleştirmenin çöküşü olan $\tilde{r}_k^{\mathsf T} r_k = 0$ durumu ya da $T_{k + 1}$ tekil olduğu ve Galerkin yaklaşık çözümü $x_{k + 1}$ var olmadığı $\tilde{p}_k^{\mathsf T} A p_k = 0$ durumu. Böyle bir noktanın yakınında artık büyük çarpanlarla artabilir.
+Bir adım, $A$ ile bir çarpım, $A^{\mathsf T}$ ile bir çarpım ve yaklaşık $14 n$ işlem gerektirir. BiCG iki yoldan başarısız olabilir: biortogonalleştirmenin çöküşü olan $\tilde{r}_k^{\mathsf T} r_k = 0$ durumu ya da $T_{k + 1}$'in tekil olduğu ve Galerkin yaklaşık çözümü $x_{k + 1}$'in var olmadığı $\tilde{p}_k^{\mathsf T} A p_k = 0$ durumu. Böyle bir noktanın yakınında artık büyük çarpanlarla artabilir.
 
 ## QMR, CGS ve BiCGSTAB
 
-Freund ve Nachtigal'in **yarı minimal artık yöntemi** (quasi-minimal residual method), yani QMR, @eq:gmr-two-sided bağıntısını GMRES'in Arnoldi bağıntısını ele aldığı gibi ele alır [@freund1991]. $x_k = x_0 + V_k y_k$ alır; burada $y_k$, $\lVert \beta e_1 - \tilde{T}_k y \rVert$ yarı artığını minimize eder. Dönmeler ve güncelleme MINRES'inkilerdir, dolayısıyla indirgeme bağıntısı kısadır. $v_j$ normu 1 ise $\lVert V_{k + 1} \rVert \le \sqrt{k + 1}$ olur ve şu sonuç çıkar:
+Freund ve Nachtigal'in **yarı minimal artık yöntemi** (quasi-minimal residual method), yani QMR, @eq:gmr-two-sided bağıntısını GMRES'in Arnoldi bağıntısını ele aldığı gibi ele alır [@freund1991]. $x_k = x_0 + V_k y_k$ alır; burada $y_k$, $\lVert \beta e_1 - \tilde{T}_k y \rVert$ yarı artığını minimize eder. Dönmeler ve güncelleme MINRES'inkilerdir, dolayısıyla indirgeme bağıntısı kısadır. $v_j$'lerin normu 1 ise $\lVert V_{k + 1} \rVert \le \sqrt{k + 1}$ olur ve şu sonuç çıkar:
 $$ \lVert r_k \rVert \le \sqrt{k + 1} \, \min_y \lVert \beta e_1 - \tilde{T}_k y \rVert . $$
-Yarı artık artmaz ve gerçek artık uygulamada düzgündür.
+Yarı artık artmaz ve gerçek artık uygulamada pürüzsüzdür.
 
 ::: algorithm alg:gmr-qmr (İleri bakışsız QMR)
 1. $\gamma_1 \leftarrow \lVert r_0 \rVert$, $v_1 \leftarrow r_0 / \gamma_1$, $w_1 \leftarrow v_1$, $d_0 = d_{-1} \leftarrow 0$
@@ -60,7 +60,7 @@ BiCG, elde bulunmayabilen $A^{\mathsf T}$ matrisini gerektirir. Artığı, $\var
 6. | $\beta \leftarrow (\hat{r}^{\mathsf T} r_{k + 1} / \hat{r}^{\mathsf T} r_k)(\alpha / \omega)$, $\ p_{k + 1} \leftarrow r_{k + 1} + \beta (p_k - \omega v)$
 :::
 
-@fig:gmr-bicg içindeki resim dört yöntemi aynı problemde karşılaştırır. Artığı $10^{-6}$ kat azaltmak için GMRES 46, BiCGSTAB 76, QMR 104 ve BiCG 106 çarpıma ihtiyaç duyar. BiCG artığı düşmeden önce $300 \lVert b \rVert$ değerinin üstüne çıkar ve QMR aynı eğilimi düzgün biçimde izler. GMRES en az çarpımı kullanır ama depolaması ve işi $k$ ile birlikte büyür.
+@fig:gmr-bicg içindeki resim dört yöntemi aynı problemde karşılaştırır. Artığı $10^{-6}$ katına indirmek için GMRES 46, BiCGSTAB 76, QMR 104 ve BiCG 106 çarpıma ihtiyaç duyar. BiCG artığı düşmeden önce $300 \lVert b \rVert$ değerinin üstüne çıkar ve QMR aynı eğilimi pürüzsüz biçimde izler. GMRES en az çarpımı kullanır ama depolaması ve işi $k$ ile birlikte büyür.
 
 ::: figure fig:gmr-bicg {fig=c3-gmr-bicg width=0.85}
 $w = 20$ olan $20 \times 20$ ızgaranın konveksiyon-difüzyon matrisinde BiCG, QMR, BiCGSTAB ve tam GMRES; $A$ ya da $A^{\mathsf T}$ ile yapılan çarpım sayısına göre. QMR için eğri gerçek artıktır.

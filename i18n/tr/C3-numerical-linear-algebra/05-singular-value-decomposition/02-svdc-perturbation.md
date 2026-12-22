@@ -35,7 +35,7 @@ Sınır mutlaktır: her tekil değerin aynı miktarda kaymasına izin verir. Bü
 $\sigma(A) = (4, 3.2, 3, 1.5, 0.8, 0.3)$ olan $8 \times 6$ boyutlu $A$ matrisinin tekil değerleri (siyah noktalar) ve normu $\lVert E \rVert_2 = 0.25$ olan rastgele bir $E$ ile $A + E$ matrisinin tekil değerleri (renkli noktalar). Her $\sigma_i(A + E)$, @thm:svdc-perturbation içindeki $\sigma_i(A) \pm 0.25$ aralığında (gri) yer alır. En büyük değişim 0.095'tir.
 :::
 
-@fig:svdc-perturbation içindeki resim tipik bir durumu gösterir: sınır rahatlıkla sağlanır. Birçok amaç için bütün değişimleri birlikte sınırlayan bir sınır daha iyidir. Bir norm, bütün ortogonal $Q$ ve $Z$ için $\lVert Q A Z \rVert = \lVert A \rVert$ ise [[unitarily-invariant-norm|üniter değişmez]] olduğunu hatırlayın.
+@fig:svdc-perturbation içindeki resim tipik bir durumu gösterir: sınır rahatlıkla sağlanır. Birçok amaç için bütün değişimleri birlikte sınırlayan bir sınır daha iyidir. Bütün ortogonal $Q$ ve $Z$ için $\lVert Q A Z \rVert = \lVert A \rVert$ koşulunu sağlayan bir norma [[unitarily-invariant-norm|üniter değişmez]] dendiğini hatırlayın.
 
 ::: theorem thm:svdc-mirsky (Mirsky)
 $p = \min(m, n)$ olmak üzere, köşegeninde $\sigma_1(A), \dots, \sigma_p(A)$ bulunan $m \times n$ matris $\Sigma(A)$ olsun. Her üniter değişmez norm için $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$ olur. Frobenius normunda şu eşitsizlik geçerlidir:
@@ -51,7 +51,7 @@ Mirsky bunu 1960'ta ispatladı [@mirsky1960]. Bölüm 6, Frobenius durumunu sime
 Wedin teoremi [@wedin1972] bunu kesin hâle getirir. $V_k$ ve $\tilde V_k$, $A$ ve $A + E$ matrislerinin ilk $k$ sağ tekil vektörünü, $U_k$ ve $\tilde U_k$ ise sol olanları içersin. $\delta = \sigma_k(A + E) - \sigma_{k + 1}(A) > 0$ ise $V_k$ ile $\tilde V_k$ ve $U_k$ ile $\tilde U_k$ germeleri arasındaki açıların sinüsleri en çok $\lVert E \rVert_2 / \delta$ olur. Resimdeki $k = 3$ için sınır $0.25 / (\sigma_3(A + E) - 1.5) = 0.25 / 1.496 < 0.17$ olur. Tek bir $v_i$, $\sigma_i$ çevresindeki boşluğun izin verdiği ölçüde iyi belirlenir. Birbirine yakın değerlerden oluşan bir küme ise yalnızca kendi alt uzayını belirler.
 
 ::: check chk:svdc-perturbation
-1. Bir matrisin $\sigma_n = 10^{-10}$ değeri var ve geriye doğru kararlı bir program onun tekil değer ayrışımını $\lVert E \rVert_2 \le 10^{-15}$ ile hesaplıyor. Hesaplanan $\sigma_n$ değeri en az kaç doğru basamağı vardır?
+1. Bir matrisin $\sigma_n = 10^{-10}$ değeri var ve geriye doğru kararlı bir program onun tekil değer ayrışımını $\lVert E \rVert_2 \le 10^{-15}$ ile hesaplıyor. Hesaplanan $\sigma_n$ değerinin en az kaç doğru basamağı vardır?
 2. $A = \begin{pmatrix} 3 & 0 \\ 4 & 5 \end{pmatrix}$ için $J(A)$ matrisinin özdeğerleri nelerdir?
 3. $\sigma_2$ neredeyse kıpırdamazken $v_2$ neden büyük bir açıyla dönebilir?
 :::

@@ -9,13 +9,13 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:qra-subspace
-1. $(3, 2)$ elemanı her adımda $0.5 / 2 = 0.25$ kadar, $(2, 1)$ elemanı ise $2 / 3$ kadar azalır.
+1. $(3, 2)$ elemanı her adımda $0.5 / 2 = 0.25$ katına, $(2, 1)$ elemanı ise $2 / 3$ katına iner.
 2. $Q_k$ ortogonal olmak üzere $A_k = Q_k^{\mathsf T} A_{k - 1} Q_k$ olur. Bu yüzden $\bar Q_k = Q_1 \cdots Q_k$ için $A_k = \bar Q_k^{\mathsf T} A \bar Q_k$ olur.
 3. $2 - 2 \cos(\pi / 7) = 0.19806$ ve $2 - 2 \cos(2 \pi / 7) = 0.75302$. Oran $0.26303$'tür.
 :::
 
 ::: answer chk:qra-hessenberg
-1. O zaman $P_1$, 1. koordinatta özdeşlik dönüşümüdür. Sağdan onunla çarpmak 1. sütunu ya da onun yeni sıfırlarını değiştirmez.
+1. O zaman $P_1$, 1. koordinatta birim dönüşümdür. Sağdan onunla çarpmak 1. sütunu ya da onun yeni sıfırlarını değiştirmez.
 2. $4 n^{3} / 3 \approx 1.3 \cdot 10^{9}$ flop.
 3. $i > j + 1$ için $h_{ij} = 0$ olur. Simetriden dolayı $j > i + 1$ için $h_{ij} = h_{ji} = 0$ olur.
 :::
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:qra-francis
 1. $M e_1 = (1 + 6, 3 \cdot 5, 3 \cdot 6) = (7, 15, 18)$.
 2. $(5, 3)$, $(6, 3)$ ve $(6, 4)$ konumlarında.
-3. Dereceli bir matrisin küçük özdeğerleri, küçük elemanlardan oluşan bir köşede bulunur. $\lVert H \rVert$ ile yapılan bir test, komşularına göre büyük olan elemanları atar ve bu özdeğerleri bozar.
+3. Kademeli bir matrisin küçük özdeğerleri, küçük elemanlardan oluşan bir köşede bulunur. $\lVert H \rVert$ ile yapılan bir test, komşularına göre büyük olan elemanları atar ve bu özdeğerleri bozar.
 :::
 
 ::: answer chk:qra-schur
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:qra-unshifted-2x2
-$(2, 1)$ ilk sütunu, satırları $\sqrt 5$ üzerinden $(2, -1)$ ve $(1, 2)$ olan $Q$'yu ve satırları $(\sqrt 5, 4 / \sqrt 5)$ ve $(0, 3 / \sqrt 5)$ olan $R$'yi verir. O zaman $R Q$'nun satırları $(2.8, 0.6)$ ve $(0.6, 1.2)$ olur. Eleman, $\lambda_2 / \lambda_1 = 1/3$ kadar değil, 0.6 kadar azaldı. Eleman $(\lambda_1 - \lambda_2) \sin\theta \cos\theta$'dır ve $\tan\theta$, 1'den $1/3$'e, yani $1/3$ oranında azalır. $\theta \to 0$ iken bu çarpan $1/3$'e yaklaşır.
+$(2, 1)$ ilk sütunu, satırları $\sqrt 5$ üzerinden $(2, -1)$ ve $(1, 2)$ olan $Q$'yu ve satırları $(\sqrt 5, 4 / \sqrt 5)$ ve $(0, 3 / \sqrt 5)$ olan $R$'yi verir. O zaman $R Q$'nun satırları $(2.8, 0.6)$ ve $(0.6, 1.2)$ olur. Eleman, $\lambda_2 / \lambda_1 = 1/3$ katına değil, 0.6 katına indi. Eleman $(\lambda_1 - \lambda_2) \sin\theta \cos\theta$'dır ve $\tan\theta$, 1'den $1/3$'e, yani $1/3$ katına iner. $\theta \to 0$ iken bu çarpan $1/3$'e yaklaşır.
 :::
 
 ::: solution exr:qra-hessenberg-cost
@@ -73,7 +73,7 @@ $H' = Q^{\mathsf T} T Q$ simetriktir ve @prop:qra-step-cost gereğince Hessenber
 :::
 
 ::: solution exr:qra-first-column
-$H e_1$'in sıfırdan farklı iki elemanı vardır. $H (H e_1)$'in ise üç elemanı vardır, çünkü $H$ sıfırdan farklı elemanları en çok bir yer aşağı taşır. Bu, @eq:qra-first-column eşitliğini verir. $\sigma_2 = \bar\sigma_1$ için $s = 2 \operatorname{Re} \sigma_1$ ve $t = \lvert \sigma_1 \rvert^{2}$ olur. İkisi de gerçektir.
+$H e_1$'in sıfırdan farklı iki elemanı vardır. $H (H e_1)$'in ise böyle üç elemanı vardır, çünkü $H$ sıfırdan farklı elemanları en çok bir yer aşağı taşır. Bu, @eq:qra-first-column eşitliğini verir. $\sigma_2 = \bar\sigma_1$ için $s = 2 \operatorname{Re} \sigma_1$ ve $t = \lvert \sigma_1 \rvert^{2}$ olur. İkisi de gerçektir.
 :::
 
 ::: solution exr:qra-interlace
@@ -89,7 +89,7 @@ Karakteristik polinom $g(\lambda) = (d_1 + \rho z_1^{2} - \lambda)(d_2 + \rho z_
 :::
 
 ::: solution exr:qra-cyclic
-Sondaki bloğun satırları $(0, 0)$ ve $(1, 0)$'dır, bu yüzden $s = t = 0$ ve $M = H^{2}$ olur. Bu bir permütasyon matrisidir, dolayısıyla $M = M \cdot I$ bir QR ayrışımıdır. $M$, $H$ ile değiştiğinden $M^{\mathsf T} H M = H$ olur. Sonuç indirgenmemiştir, bu yüzden @thm:qra-implicit-q gereğince Francis adımı $D H D$'yi verir.
+Sondaki bloğun satırları $(0, 0)$ ve $(1, 0)$'dır, bu yüzden $s = t = 0$ ve $M = H^{2}$ olur. Bu bir permütasyon matrisidir, dolayısıyla $M = M \cdot I$ bir QR ayrışımıdır. $M$, $H$ ile değişmeli olduğundan $M^{\mathsf T} H M = H$ olur. Sonuç indirgenmemiştir, bu yüzden @thm:qra-implicit-q gereğince Francis adımı $D H D$'yi verir.
 :::
 
 ::: solution exr:qra-implicit-q-proof

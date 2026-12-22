@@ -12,7 +12,7 @@ Dolu bir $n \times n$ matris üzerinde bir QR adımı, bir QR ayrışımına ve 
 
 A2, üst [[hessenberg-matrix|Hessenberg matrisini]] $i > j + 1$ için $h_{ij} = 0$ koşuluyla tanımladı (@def:nla-hessenberg) ve her gerçek kare matrisin böyle bir matrise ortogonal olarak benzer olduğunu ispatladı (@thm:nla-hessenberg). Hessenberg matrisi, bir alt köşegen dışında üçgensel bir matristir. Sıfırdan farklı olabilecek yaklaşık $n^{2} / 2$ elemanı vardır; dolu bir matriste bu sayı $n^{2}$'dir.
 
-Neden doğrudan üçgensel bir matrise kadar gitmiyoruz? 1. sütunu köşegenin altında sıfırlayan bir $P_1$ yansıması bütün satırlara etki eder. $P_1$ ile sağdan çarpmak 1. sütunu diğerleriyle karıştırır ve onu yeniden doldurur. Üçgensel bir biçim özdeğerleri sonlu sayıda adımda verirdi; hiçbir algoritma bunu $n \ge 5$ için yapamaz. Abel ve Ruffini teoremine göre, sonlu sayıda aritmetik işlem ve kök alma kullanan hiçbir formül, 5. dereceden her polinomun köklerini vermez.
+Neden doğrudan üçgensel bir matrise kadar gitmiyoruz? 1. sütunu köşegenin altında sıfırlayan bir $P_1$ yansıması bütün satırlara etki eder. $P_1$ ile sağdan çarpmak 1. sütunu diğerleriyle karıştırır ve onu yeniden doldurur. Üçgensel bir biçim özdeğerleri sonlu sayıda adımda verirdi; hiçbir algoritma bunu $n \ge 5$ için yapamaz. Abel ve Ruffini teoremine göre, 5. dereceden polinomların hepsinin köklerini veren, yalnızca sonlu sayıda aritmetik işlem ve kök alma kullanan bir formül yoktur.
 
 Bunun yerine $2, \dots, n$ satırlarına etki eden yansıma, 1. sütunu 2. satırın altında sıfırlar. Onunla sağdan çarpmak $2, \dots, n$ sütunlarını değiştirir ve 1. sütuna dokunmaz. Sıfırlar korunur ve aynı fikir sonraki her sütun için işler.
 
@@ -27,11 +27,11 @@ $$ H = Q^{\mathsf T} A Q , \qquad Q = P_1 P_2 \cdots P_{n - 2} , $$ {#eq:qra-hes
 :::
 
 ::: proof
-$k - 1$ adımdan sonra $1, \dots, k - 1$ sütunları Hessenberg biçimindedir. $P_k$ yansıması $1, \dots, k$ koordinatlarında özdeşlik dönüşümüdür. Soldan, $1, \dots, k - 1$ sütunlarının zaten sıfır olduğu $k + 1, \dots, n$ satırlarını değiştirir ve $k$. sütunu $k + 1$. satırın altında sıfırlar. Sağdan $k + 1, \dots, n$ sütunlarını değiştirir ve $1, \dots, k$ sütunlarını değiştirmez. Böylece ilk $k$ sütunun sıfırları korunur ve $n - 2$ adımdan sonra matris Hessenberg olur. Her adım ortogonal bir benzerliktir; bu da @eq:qra-hessenberg eşitliğini verir.
+$k - 1$ adımdan sonra $1, \dots, k - 1$ sütunları Hessenberg biçimindedir. $P_k$ yansıması $1, \dots, k$ koordinatlarında birim dönüşümdür. Soldan, $1, \dots, k - 1$ sütunlarının zaten sıfır olduğu $k + 1, \dots, n$ satırlarını değiştirir ve $k$. sütunu $k + 1$. satırın altında sıfırlar. Sağdan $k + 1, \dots, n$ sütunlarını değiştirir ve $1, \dots, k$ sütunlarını değiştirmez. Böylece ilk $k$ sütunun sıfırları korunur ve $n - 2$ adımdan sonra matris Hessenberg olur. Her adım ortogonal bir benzerliktir; bu da @eq:qra-hessenberg eşitliğini verir.
 
 $m = n - k$ yansımanın uzunluğu olsun. $I - \beta v v^{\mathsf T}$ matrisini $m$ satırlı ve $r$ sütunlu bir matrise uygulamak $4 m r$ flopa mal olur: $v^{\mathsf T} B$ için $2 m r$, güncelleme için $2 m r$. $k$. adım onu soldan yaklaşık $m$ sütuna, sağdan bütün $n$ satıra uygular. Maliyet yaklaşık $4 m^{2} + 4 n m$ olur ve
 $$ \sum_{m = 1}^{n - 1} (4 m^{2} + 4 n m) = \frac{4 n^{3}}{3} + 2 n^{3} + O(n^{2}) = \frac{10 n^{3}}{3} + O(n^{2}) . $$
-$Q = P_1 \cdots P_{n - 2}$ çarpımını geriye doğru, $P_{n - 2}$'den $P_1$'e doğru biriktirin. $P_k$ uygulandığında, sonraki yansımaların çarpımı onun son bloğunun dışında özdeşlik dönüşümüdür. Böylece $P_k$ yalnızca $m$ mertebesindeki bu bloğu değiştirir; maliyeti $4 m^{2}$'dir ve toplam $4 n^{3} / 3$ olur. İleriye doğru biriktirme her adımda $n$ satırı değiştirir ve $2 n^{3}$'e mal olur.
+$Q = P_1 \cdots P_{n - 2}$ çarpımını geriye doğru, $P_{n - 2}$'den $P_1$'e doğru biriktirin. $P_k$ uygulandığında, sonraki yansımaların çarpımı onun son bloğunun dışında birim dönüşümdür. Böylece $P_k$ yalnızca $m$ mertebesindeki bu bloğu değiştirir; maliyeti $4 m^{2}$'dir ve toplam $4 n^{3} / 3$ olur. İleriye doğru biriktirme her adımda $n$ satırı değiştirir ve $2 n^{3}$'e mal olur.
 
 $A$ simetrikse $H = Q^{\mathsf T} A Q$ da simetriktir ve simetrik bir Hessenberg matrisi üç köşegenlidir. O zaman benzerlik, $p = \beta A v$ ve $w = p - (\beta p^{\mathsf T} v / 2) v$ ile $P A P = A - v w^{\mathsf T} - w v^{\mathsf T}$ biçimindedir. $A v$ çarpımı $2 m^{2}$ flopa, bir üçgenin güncellenmesi $2 m^{2}$ flopa mal olur; toplam $\sum 4 m^{2} = 4 n^{3} / 3 + O(n^{2})$ olur.
 

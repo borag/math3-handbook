@@ -18,7 +18,7 @@ Gürültünün tercih ettiği bir yön yoktur, bu yüzden $u_i^{\mathsf T} e$ ka
 Bulanıklaştırma probleminin Picard grafiği: $\sigma_i$ (siyah çizgi), $\lvert u_i^{\mathsf T} b \rvert$ (renkli noktalar) ve oranları (daireler), logaritmik ölçekte. Kesikli çizgi $\lVert e \rVert / 8 = 5.0 \cdot 10^{-4}$ gürültü düzeyidir. Katsayılar bu düzeye kadar $\sigma_i$'yi izler, sonra bu düzeyin yakınında kalır ve oranlar $10^{12}$'nin ötesine büyür.
 :::
 
-Küçük $i$ için $u_i^{\mathsf T} b$ katsayıları $\sigma_i$'den hızlı azalır ve oranlar düşer; en küçük değer $i = 17$'dedir. $\sigma_i$ değerleri gürültü düzeyini $i = 29$'da geçer. Bundan sonra $u_i^{\mathsf T} b$ çoğunlukla gürültüdür; $i > 30$ için ortancası $4.0 \cdot 10^{-4}$'tür ve oranlar $1/\sigma_i$ gibi büyür. Hansen, ilk kısmın işe yaramasını sağlayan kesin veri özelliğine bir ad verdi [@hansen1990].
+Küçük $i$ için $u_i^{\mathsf T} b$ katsayıları $\sigma_i$'den hızlı azalır ve oranlar düşer; en küçük değer $i = 17$'dedir. $\sigma_i$ değerleri gürültü düzeyini $i = 29$'da geçer. Bundan sonra $u_i^{\mathsf T} b$ çoğunlukla gürültüdür; $i > 30$ için ortancası $4.0 \cdot 10^{-4}$'tür ve oranlar $1/\sigma_i$ gibi büyür. Hansen, kesin verinin, ilk kısmın işe yaramasını sağlayan özelliğine bir ad verdi [@hansen1990].
 
 ::: definition def:svdc-picard (Ayrık Picard koşulu)
 $A = U \Sigma V^{\mathsf T}$ olsun ve $b_{\mathrm{ex}} = A x_{\mathrm{ex}}$ kesin sağ taraf olsun. $\sigma_i$ gürültü düzeyinin üstünde kaldığı sürece $\lvert u_i^{\mathsf T} b_{\mathrm{ex}} \rvert$ katsayıları ortalamada tekil değerler $\sigma_i$'den hızlı azalıyorsa, veri **ayrık Picard koşulu**nu (discrete Picard condition) sağlar.
@@ -66,7 +66,7 @@ Her terim yalnızca bir $y_i$'ye bağlıdır ve türevi $2 \sigma_i (\sigma_i y_
 :::
 
 ::: figure fig:svdc-filter {fig=c3-svdc-filter width=0.8}
-$\lambda = 10^{-3}$ için $\sigma$'nın fonksiyonu olarak filtre çarpanları. $\sigma_i > \lambda$ değerlerini tutan kesik tekil değer ayrışımı basamak biçimindedir (siyah). Tikhonov düzenlileştirmesi pürüzsüz eğridir (renkli); $\sigma = \lambda$'da $\tfrac12$'ye eşittir, $\sigma \ge 10 \lambda$ için 0.99'un üstünde, $\sigma \le \lambda / 10$ için 0.01'in altındadır.
+$\lambda = 10^{-3}$ için $\sigma$'nın fonksiyonu olarak filtre çarpanları. $\sigma_i > \lambda$ değerlerini tutan kesik tekil değer ayrışımı basamak biçimindedir (siyah). Tikhonov düzenlileştirmesi pürüzsüz eğridir (vurgulu); $\sigma = \lambda$'da $\tfrac12$'ye eşittir, $\sigma \ge 10 \lambda$ için 0.99'un üstünde, $\sigma \le \lambda / 10$ için 0.01'in altındadır.
 :::
 
 @fig:svdc-filter içindeki resim iki filtreyi karşılaştırır. Tikhonov, $\sigma_i \gg \lambda$ olan bileşenleri tutar ve $\sigma_i \ll \lambda$ olanları yaklaşık $\sigma_i^{2} / \lambda^{2}$ ile çarpar. O zaman $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ gürültü terimi yaklaşık $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$ olur ve bu küçüktür.
@@ -87,7 +87,7 @@ $\lambda$ çok küçükse gürültü baskın gelir ve $\lambda = 10^{-6}$'da $\l
 Tekil değer ayrışımından sonra her $\lambda$ için maliyet $O(n)$ floptur, bu yüzden ince bir ızgara ucuzdur. `LCurve` ve `Corner` fonksiyonları 2. satırdan 5. satıra kadar olan adımları yürütür.
 
 ::: figure fig:svdc-lcurve {fig=c3-svdc-lcurve width=0.85}
-$\lambda = 10^{-6 + j/100}$ biçimindeki 601 değer için bulanıklaştırma probleminin L-eğrisi: logaritmik ölçeklerde $\lVert x_\lambda \rVert$ değerine karşı $\lVert A x_\lambda - b \rVert$. Köşe (renkli) $\lambda = 9.77 \cdot 10^{-4}$'tedir; artık $3.05 \cdot 10^{-3}$, $\lVert x_\lambda \rVert = 4.46$ ve bağıl hata 0.205'tir. İçi boş daire, hatası en küçük olan $\lambda$'yı işaretler.
+$\lambda = 10^{-6 + j/100}$ biçimindeki 601 değer için bulanıklaştırma probleminin L-eğrisi: logaritmik ölçeklerde $\lVert A x_\lambda - b \rVert$ değerine karşı $\lVert x_\lambda \rVert$. Köşe (vurgulu) $\lambda = 9.77 \cdot 10^{-4}$'tedir; artık $3.05 \cdot 10^{-3}$, $\lVert x_\lambda \rVert = 4.46$ ve bağıl hata 0.205'tir. İçi boş daire, hatası en küçük olan $\lambda$'yı işaretler.
 :::
 
 @fig:svdc-lcurve içindeki resimde köşe 0.205 bağıl hatasını verir. Izgaradaki en iyi $\lambda$, yani $5.37 \cdot 10^{-3}$, 0.162 verir ve en iyi kesik tekil değer ayrışımı 0.157 verir. Bu ikisi kesin $x$'e ihtiyaç duyar; gerçek bir problemde ise kesin $x$ yoktur. Köşe bir sezgisel yöntemdir ve eğrinin belirgin bir köşesi yoksa başarısız olur.

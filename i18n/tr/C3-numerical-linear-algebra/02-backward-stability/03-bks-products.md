@@ -24,7 +24,7 @@ Hesaplanan çarpım $x_i y_i (1 + \delta)$ biçimindedir. Her toplama kendi sonu
 
 Soldan sağa toplamada ilk iki terim $n - 1$ toplamadan, sonuncusu 1 toplamadan geçer. Bu yüzden küçük terimleri önce toplamak kazandırır. Başka bir seçenek, toplamı $b$ terimlik bloklara bölmektir. O zaman her terim en çok $b - 1 + n/b - 1$ toplamadan geçer. Bu, $b = \sqrt n$ için yaklaşık $2 \sqrt n$ eder. FMA ile bir $s \leftarrow \operatorname{fl}(x_i y_i + s)$ adımı iki yerine bir yuvarlama yapar. Aynı ispat o zaman ilk terim dışındaki her terim için bir çarpan eksik verir.
 
-$\gamma_n$ sınırı en kötü durumdur. Her yuvarlama hatasının bir işareti vardır ve çok sayıda yuvarlamanın hataları kısmen birbirini götürür. @fig:bks-dot-error, tek duyarlıkta rastgele sayıların iç çarpımlarını gösteriyor. `TestDotError` testi bağıl hatayı $n = 10$ için $1.35u$, $n = 10^4$ için $13.1u$ ve $n = 10^6$ için $2.44 \cdot 10^3 u$ olarak ölçer. Sonuncusu $2.44 \sqrt n \, u$'dur ve $nu$'dan $400$ kat küçüktür. @sec:bks-precision, $\sqrt n$ hızını açıklar.
+$\gamma_n$ sınırı en kötü durum içindir. Her yuvarlama hatasının bir işareti vardır ve çok sayıda yuvarlamanın hataları kısmen birbirini götürür. @fig:bks-dot-error, tek duyarlıkta rastgele sayıların iç çarpımlarını gösteriyor. `TestDotError` testi bağıl hatayı $n = 10$ için $1.35u$, $n = 10^4$ için $13.1u$ ve $n = 10^6$ için $2.44 \cdot 10^3 u$ olarak ölçer. Sonuncusu $2.44 \sqrt n \, u$'dur ve $nu$'nun $400$'de biridir. @sec:bks-precision, $\sqrt n$ hızını açıklar.
 
 ::: figure fig:bks-dot-error {fig=c3-bks-dot-error width=0.95}
 Elemanları $[0, 1]$ üzerinde düzgün dağılmış, uzunluğu $n$ olan iki vektörün iç çarpımının bağıl hatası. Tek duyarlıkta, $u = 2^{-24}$ ile. Soldan sağa hata $\sqrt n \, u$ doğrusunu izler ve $n = 10^6$ civarında onun üstüne çıkar, ama $nu$ sınırının çok altında kalır. İkişerli toplama her $n$ için $2u$'nun altında kalır.
@@ -50,7 +50,7 @@ Sınır bileşen bazındadır ve bu, en güçlü biçimdir. Her elemanın hatas�
 Elemanları $[-1, 1]$ üzerinde düzgün dağılmış rastgele $n \times n$ matrislerin tek duyarlıktaki çarpımında, elemanlar üzerinden $\lvert c_{ij} - \hat{c}_{ij} \rvert / (\lvert A \rvert \, \lvert B \rvert)_{ij}$ oranının en büyük değeri ve ortalaması. En büyük değer $u$ ile $4u$ arasında, ortalama $u/3$ civarında kalır. @thm:bks-matmul içindeki $\gamma_n$ sınırı ise $256 u$'ya kadar büyür.
 :::
 
-`TestMatmul` testi, $n = 8$, 32, 128 ve 256 için en büyük oranları $1.24u$, $1.98u$, $2.58u$ ve $3.83u$ olarak verir. Bu örnekte $\gamma_n$ sınırı 6 ile 70 kat arasında bir çarpanla çok büyüktür.
+`TestMatmul` testi, $n = 8$, 32, 128 ve 256 için en büyük oranları $1.24u$, $1.98u$, $2.58u$ ve $3.83u$ olarak verir. Bu örnekte $\gamma_n$ sınırı gözlenen değerin 6 ile 70 katı arasındadır, yani gereğinden büyüktür.
 
 ## Strassen yöntemi
 
@@ -61,13 +61,13 @@ $n = 2^k$ olsun ve $\hat{C}$, $n \times n$ matrislerin $AB$ çarpımının, $n_0
 $$ \lVert C - \hat{C} \rVert_{\max} \le \Bigl[ \Bigl( \frac{n}{n_0} \Bigr)^{\log_2 12} (n_0^2 + 5 n_0) - 5n \Bigr] u \, \lVert A \rVert_{\max} \lVert B \rVert_{\max} + O(u^2) . $$ {#eq:bks-strassen}
 :::
 
-$n_0 = n$ için köşeli parantezin içi $n^2$ olur. Bu, @thm:bks-matmul teoreminin bu normda verdiği $n \gamma_n \approx n^2 u$ sınırıdır. Özyinelemenin her ek düzeyi sınırı yaklaşık 3-4 kat büyütür ve sekiz blok çarpımından birini kazandırır. İspat, hatayı özyinelemenin bir düzeyi boyunca izler ve yineleme bağıntısını çözer [@higham2002, Teorem 23.2]. @exr:bks-strassen-error bunu ister. Sınırın bileşen bazında bir biçimi yoktur. @fig:bks-strassen ise özyineleme derinliğiyle büyümenin, sınırdan çok daha yavaş olsa da gerçek olduğunu gösterir.
+$n_0 = n$ için köşeli parantezin içi $n^2$ olur. Bu, @thm:bks-matmul teoreminin bu normda verdiği $n \gamma_n \approx n^2 u$ sınırıdır. Özyinelemenin her ek düzeyi sınırı yaklaşık 3-4 katına çıkarır ve sekiz blok çarpımından birini kazandırır. İspat, hatayı özyinelemenin bir düzeyi boyunca izler ve yineleme bağıntısını çözer [@higham2002, Teorem 23.2]. @exr:bks-strassen-error bunu ister. Sınırın bileşen bazında bir biçimi yoktur. @fig:bks-strassen ise özyineleme derinliğiyle büyümenin, sınırdan çok daha yavaş olsa da gerçek olduğunu gösterir.
 
 ::: figure fig:bks-strassen {fig=c3-bks-strassen width=0.95}
-Tek duyarlıkta mertebesi 256 olan rastgele matrisler için Strassen yönteminin $\lVert C - \hat{C} \rVert_{\max} / (u \lVert A \rVert_{\max} \lVert B \rVert_{\max})$ hatası, özyineleme düzeyi sayısına karşı. Derinlik 0, klasik yöntemdir. @eq:bks-strassen sınırı (kesikli çizgi) yaklaşık $10^3$ kat, gözlenen hata ise yaklaşık 10 kat yükselir.
+Tek duyarlıkta mertebesi 256 olan rastgele matrisler için Strassen yönteminin $\lVert C - \hat{C} \rVert_{\max} / (u \lVert A \rVert_{\max} \lVert B \rVert_{\max})$ hatası, özyineleme düzeyi sayısına karşı. Derinlik 0, klasik yöntemdir. @eq:bks-strassen sınırı (kesikli çizgi) yaklaşık $10^3$ katına, gözlenen hata ise yaklaşık 10 katına çıkar.
 :::
 
-`TestStrassen` testi, hataları $u \lVert A \rVert_{\max} \lVert B \rVert_{\max}$ biriminde, derinlik 0'da $1.16 \cdot 10^3$ ve derinlik 6'da $2.25 \cdot 10^4$ bulur. Sınırlar ise $6.55 \cdot 10^4$ ve $1.07 \cdot 10^8$'dir. Yani bu testte hata 19 kat büyürken skaler çarpma sayısı $(8/7)^6 \approx 2.2$ kat azalır. Blok toplamaları da sayıldığında toplam flop sayısı yaklaşık 1.4 kat azalır. Strassen yöntemi norm bazında kararlıdır ama bileşen bazında kararlı değildir. Kütüphaneler onu yalnızca bu kabul edilebilir olduğunda kullanır.
+`TestStrassen` testi, hataları $u \lVert A \rVert_{\max} \lVert B \rVert_{\max}$ biriminde, derinlik 0'da $1.16 \cdot 10^3$ ve derinlik 6'da $2.25 \cdot 10^4$ bulur. Sınırlar ise $6.55 \cdot 10^4$ ve $1.07 \cdot 10^8$'dir. Yani bu testte hata 19 katına çıkarken skaler çarpma sayısı $(8/7)^6 \approx 2.2$'ye bölünür. Blok toplamaları da sayıldığında toplam flop sayısı yaklaşık 1.4'e bölünür. Strassen yöntemi norm bazında kararlıdır ama bileşen bazında kararlı değildir. Kütüphaneler onu yalnızca bu kabul edilebilir olduğunda kullanır.
 
 ::: check chk:bks-products
 1. $n = 8$ terimli, soldan sağa bir toplamda her terim kaç toplamadan geçer? Son terim için sabit nedir?

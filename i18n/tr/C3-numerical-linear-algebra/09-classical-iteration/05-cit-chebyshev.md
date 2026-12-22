@@ -11,7 +11,7 @@ Bu kısımda $A$ simetriktir ve özdeğerleri $0 < \lambda_{\mathrm{lo}} < \lamb
 ## Richardson yinelemesi
 
 ::: definition def:cit-richardson (Richardson yinelemesi)
-$\alpha > 0$ adımıyla **Richardson yöntemi** (Richardson iteration) $x_{k+1} = x_k + \alpha (b - A x_k)$ biçimindedir. Yineleme matrisi $I - \alpha A$'dır.
+$\alpha > 0$ adımıyla **Richardson yinelemesi** (Richardson iteration) $x_{k+1} = x_k + \alpha (b - A x_k)$ biçimindedir. Yineleme matrisi $I - \alpha A$'dır.
 :::
 
 C1 bu yöntemle @ex:itm-richardson örneğinde tanışmıştı. Bu yöntem, $M = \alpha^{-1} I$ matris parçalanışıdır. Bir adım, $A$ ile bir çarpıma mal olur.
@@ -122,7 +122,7 @@ for k := 1; k <= maxit; k++ {
 
 Bir $M$ ön koşullandırıcısı varsa yineleme $M^{-1} A$ üzerinde çalışır ve $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ aralığı $M^{-1} A$'nın özdeğerlerini içermelidir. Jacobi için $M = D$ ve $M^{-1} A = I - G_J$'dir. $G_J$'nin spektrumu $[-\rho_J, \rho_J]$ içinde gerçekse $\lambda_{\mathrm{lo}} = 1 - \rho_J$ ve $\lambda_{\mathrm{hi}} = 1 + \rho_J$ alırız, dolayısıyla $\gamma = 1$ ve $\sigma = 1/\rho_J$ olur.
 
-$\omega_2$'den başlayarak $\omega_k$ parametreleri, $\omega = 1/(1 - \omega/(4\sigma^{2}))$ denkleminin sabit noktasına doğru azalır. Bu nokta $2/(1 + \sqrt{1 - \rho_J^{2}}) = \omega_{\mathrm{opt}}$'tur, yani @eq:cit-omega-opt içindeki değerdir (@exr:cit-chebyshev-omegas). Adım başına hız $1/(\sigma + \sqrt{\sigma^{2} - 1}) = \rho_J / (1 + \sqrt{1 - \rho_J^{2}})$'dir ve bu $\sqrt{\omega_{\mathrm{opt}} - 1}$'e eşittir. Bu, @sec:cit-opening kısmındaki tablonun 0.9063 olan Chebyshev hızıdır. Jacobi'nin Chebyshev hızlandırması, adım sayısında SOR'dan yaklaşık 2 kat yavaştır. Ama hiçbir sıralama gerektirmez, her adım paraleldir ve aralığı bilinen her simetrik matris parçalanışı için çalışır.
+$\omega_2$'den başlayarak $\omega_k$ parametreleri, $\omega = 1/(1 - \omega/(4\sigma^{2}))$ denkleminin sabit noktasına doğru azalır. Bu nokta $2/(1 + \sqrt{1 - \rho_J^{2}}) = \omega_{\mathrm{opt}}$'tur, yani @eq:cit-omega-opt içindeki değerdir (@exr:cit-chebyshev-omegas). Adım başına hız $1/(\sigma + \sqrt{\sigma^{2} - 1}) = \rho_J / (1 + \sqrt{1 - \rho_J^{2}})$'dir ve bu $\sqrt{\omega_{\mathrm{opt}} - 1}$'e eşittir. Bu, @sec:cit-opening kısmındaki tablonun 0.9063 olan Chebyshev hızıdır. Jacobi'nin Chebyshev hızlandırması SOR'dan yavaştır: adım sayısı SOR'unkinin yaklaşık 2 katıdır. Ama hiçbir sıralama gerektirmez, her adım paraleldir ve aralığı bilinen her simetrik matris parçalanışı için çalışır.
 
 Yöntem $\lambda_{\mathrm{lo}}$ ve $\lambda_{\mathrm{hi}}$ uç noktalarına ihtiyaç duyar. Kötü bir $\lambda_{\mathrm{hi}}$ yöntemi ıraksatabilir, kötü bir $\lambda_{\mathrm{lo}}$ ise yavaşlatır. Bölüm 12'deki eşlenik gradyan yöntemi aynı hızı aralığı hiç bilmeden elde eder ve C1 onun sınırını aynı polinomla ispatlamıştı (@thm:itm-cg-chebyshev).
 

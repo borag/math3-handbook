@@ -59,10 +59,10 @@ Yöntem, $c_n u_f \kappa_\infty(A) < \frac{1}{2}$ olduğunda yakınsar. Küçük
 - $\kappa = 10^{6}$ için hatalar $1.1 \cdot 10^{-3}$, $2.0 \cdot 10^{-7}$ ve $3.8 \cdot 10^{-11}$'dir, sonra $3 \cdot 10^{-12}$ ile $8 \cdot 10^{-12}$ arasında kalır.
 - $\kappa = 10^{10}$ için hata 46'dan başlar, yani tek duyarlıklı çözümün doğru tek bir basamağı yoktur. On adımdan sonra hâlâ 3.6'dır.
 
-İlk iki çalıştırmada her adım yaklaşık $2 \cdot 10^{-6}$ ve yaklaşık $2 \cdot 10^{-4}$ çarpanıyla kazanç sağlar. İkisi de $u_f \kappa_2(A)$'dan küçüktür, teoremin sınırının izin verdiği gibi. Çift duyarlıkta kısmi pivotlamalı LU, aynı sistemlerde $1.7 \cdot 10^{-15}$ ve $6.7 \cdot 10^{-12}$ hatalarını verir. Demek ki iyileştirme, tek duyarlıkta bir ayrışım maliyetiyle çift duyarlığın doğruluğuna ulaşır. Üçüncü çalıştırmada $\eta < \frac{1}{2}$ varsayımı sağlanmaz ve teorem hiçbir şey vaat etmez. Orada çift duyarlıkta LU, $1.5 \cdot 10^{-7}$ hatası verir.
+İlk iki çalıştırmada her adım hatayı sırasıyla yaklaşık $2 \cdot 10^{-6}$ ve yaklaşık $2 \cdot 10^{-4}$ ile çarpar. İkisi de $u_f \kappa_2(A)$'dan küçüktür, teoremin sınırının izin verdiği gibi. Çift duyarlıkta kısmi pivotlamalı LU, aynı sistemlerde $1.7 \cdot 10^{-15}$ ve $6.7 \cdot 10^{-12}$ hatalarını verir. Demek ki iyileştirme, tek duyarlıkta bir ayrışım maliyetiyle çift duyarlığın doğruluğuna ulaşır. Üçüncü çalıştırmada $\eta < \frac{1}{2}$ varsayımı sağlanmaz ve teorem hiçbir şey vaat etmez. Orada çift duyarlıkta LU, $1.5 \cdot 10^{-7}$ hatası verir.
 
 ::: figure fig:luc-refinement {fig=c3-luc-refinement width=0.85}
-LU tek duyarlıkta, artık çift duyarlıkta iken iyileştirmenin bağıl hatası, $k$ adımına göre. Matrislerin mertebesi 100'dür ve $\kappa_2 = 10^{2}$ (renkli), $10^{6}$ (siyah) ve $10^{10}$ (gri) değerlerindedir. Hatalar logaritmik ölçektedir. Kesikli çizgi, çift duyarlığın $u$ birim yuvarlamasıdır.
+LU tek duyarlıkta, artık çift duyarlıkta iken iyileştirmenin bağıl hatası, $k$ adımına göre. Matrislerin mertebesi 100'dür ve $\kappa_2 = 10^{2}$ (vurgulu), $10^{6}$ (siyah) ve $10^{10}$ (gri) değerlerindedir. Hatalar logaritmik ölçektedir. Kesikli çizgi, çift duyarlığın $u$ birim yuvarlamasıdır.
 :::
 
 $1/u_f$'yi aşan matrisler için düşük duyarlıklı çarpanların daha iyi bir kullanımı vardır. $L U$ ile bir çözüm yapmak yerine, düzeltme denklemi $L U$ ile ön koşullandırılmış GMRES ile çözülür. İyileştirme o zaman çok daha büyük $\kappa(A)$ için yakınsar. Carson ve Higham bunu üç duyarlıkla göstermiştir [@carsonhigham2018]. Bölüm 11, GMRES incelendikten sonra buna döner.

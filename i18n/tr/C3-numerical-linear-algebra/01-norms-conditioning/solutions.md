@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:cond-vector-norms
 1. $\lVert x \rVert_1 = 5$, $\lVert x \rVert_2 = 3$, $\lVert x \rVert_4 = 33^{1/4} \approx 2.397$ ve $\lVert x \rVert_\infty = 2$.
 2. 1-normu için $y = (1, -1, 1)$: $\lVert y \rVert_\infty = 1$ ve $y^{\mathsf T} x = 5$. $\infty$-normu için $y = (0, -1, 0)$ ya da $y = (0, 0, 1)$ ya da $0 \le t \le 1$ olan herhangi bir $(0, -t, 1 - t)$: $\lVert y \rVert_1 = 1$ ve $y^{\mathsf T} x = 2$.
-3. Norm yalnızca $|x_1|$ ve $|x_2|$ değerlerine bağlıdır, bu yüzden mutlaktır. Birim topu köşeleri $(\pm\frac12, 0)$ ve $(0, \pm 1)$ olan eşkenar dörtgendir ve $|y_1 x_1 + y_2 x_2|$ ifadesinin bu dörtgen üzerindeki en büyük değeri bir köşededir. Bu yüzden dual norm $\max(|y_1|/2, |y_2|)$ olur.
+3. Norm yalnızca $|x_1|$ ve $|x_2|$ değerlerine bağlıdır, bu yüzden mutlaktır. Birim yuvarı, köşeleri $(\pm\frac12, 0)$ ve $(0, \pm 1)$ olan eşkenar dörtgendir ve $|y_1 x_1 + y_2 x_2|$ ifadesinin bu dörtgen üzerindeki en büyük değeri bir köşededir. Bu yüzden dual norm $\max(|y_1|/2, |y_2|)$ olur.
 :::
 
 ::: answer chk:cond-matrix-norms
@@ -73,13 +73,13 @@ reviewed_by: ""
 ::: solution exr:cond-distance-by-hand
 1. $\lVert A^{-1} \rVert_\infty = 3$, bu yüzden $\operatorname{dist}(A) = \frac13$.
 2. $\lVert w \rVert_\infty = 1$ olan $w = (-1, 1)$ alın. O zaman $x = A^{-1} w = (-2, 3)$ için $\lVert x \rVert_\infty = 3 = \lVert A^{-1} \rVert_\infty$ olur. $x$'in bir dual vektörü $y = (0, 1)$'dir. Böylece $\Delta A = -w y^{\mathsf T}/3$ matrisinin satırları $(0, \frac13)$ ve $(0, -\frac13)$ olur, $A + \Delta A$ matrisinin satırları ise $(2, \frac43)$ ve $(1, \frac23)$'tür. Determinantı $\frac43 - \frac43 = 0$ ve $(A + \Delta A) x = 0$.
-3. 2-normunda uzaklık, en küçük tekil değer olan $(3 - \sqrt5)/2 \approx 0.382$'dir. Bu, $\frac13$'ten biraz büyüktür ve iki uzaklık @eq:cond-two-norm-bound ile en çok $\sqrt2$ çarpanı kadar farklıdır.
+3. 2-normunda uzaklık, en küçük tekil değer olan $(3 - \sqrt5)/2 \approx 0.382$'dir. Bu, $\frac13$'ten biraz büyüktür ve @eq:cond-two-norm-bound ile iki uzaklıktan biri ötekinin en çok $\sqrt2$ katıdır.
 :::
 
 ::: solution exr:cond-norm-equivalence
 1. $\lVert x \rVert_1^2 = \sum_{i, j} |x_i| \, |x_j| \ge \sum_i |x_i|^2 = \lVert x \rVert_2^2$ olur ve eşitlik, en çok bir eleman 0'dan farklıysa sağlanır. Cauchy-Schwarz eşitsizliğiyle $\sum_i 1 \cdot |x_i| \le \sqrt n \, \lVert x \rVert_2$ olur ve eşitlik, bütün $|x_i|$ değerleri eşitse sağlanır.
 2. $\lVert Ax \rVert_1 \le \sqrt n \, \lVert Ax \rVert_2 \le \sqrt n \, \lVert A \rVert_2 \lVert x \rVert_2 \le \sqrt n \, \lVert A \rVert_2 \lVert x \rVert_1$ üst sınırı verir. $\lVert Ax \rVert_2 \le \lVert Ax \rVert_1 \le \lVert A \rVert_1 \lVert x \rVert_1 \le \sqrt n \, \lVert A \rVert_1 \lVert x \rVert_2$ alt sınırı verir.
-3. 2\. maddeyi $A$ ve $A^{-1}$ için uygulayın ve çarpın: $\kappa_2(A)/n \le \kappa_1(A) \le n \kappa_2(A)$. $m = n$ ile @eq:cond-two-norm-bound aynı yolla $\kappa_\infty(A)/n \le \kappa_2(A) \le n \kappa_\infty(A)$ verir. Birlikte, $\kappa_1(A)$ ve $\kappa_\infty(A)$ en çok $n^2$ çarpanı kadar farklıdır.
+3. 2\. maddeyi $A$ ve $A^{-1}$ için uygulayın ve çarpın: $\kappa_2(A)/n \le \kappa_1(A) \le n \kappa_2(A)$. $m = n$ ile @eq:cond-two-norm-bound aynı yolla $\kappa_\infty(A)/n \le \kappa_2(A) \le n \kappa_\infty(A)$ verir. Birlikte, $\kappa_1(A)$ ile $\kappa_\infty(A)$'dan biri ötekinin en çok $n^2$ katıdır.
 :::
 
 ::: solution exr:cond-weighted-dual
@@ -97,7 +97,7 @@ reviewed_by: ""
 ::: solution exr:cond-frobenius
 1. Her operatör normunda $\lVert I \rVert = \max_{x \ne 0} \lVert x \rVert/\lVert x \rVert = 1$ olur, oysa $n \ge 2$ için $\lVert I \rVert_F = \sqrt n > 1$.
 2. Cauchy-Schwarz eşitsizliğiyle $|(AB)_{ij}|^2 = |\sum_k a_{ik} b_{kj}|^2 \le \sum_k |a_{ik}|^2 \sum_k |b_{kj}|^2$. $i$ ve $j$ üzerinden toplayın: $\lVert AB \rVert_F^2 \le \lVert A \rVert_F^2 \lVert B \rVert_F^2$.
-3. $b_j$ değerleri $B$'nin sütunları olsun. O zaman $\lVert AB \rVert_F^2 = \sum_j \lVert A b_j \rVert_2^2 \le \lVert A \rVert_2^2 \sum_j \lVert b_j \rVert_2^2 = \lVert A \rVert_2^2 \lVert B \rVert_F^2$. @eq:cond-two-frobenius ile $\lVert A \rVert_2 \le \lVert A \rVert_F$ olduğundan bu, 2. maddeden daha keskindir.
+3. $b_j$ vektörleri $B$'nin sütunları olsun. O zaman $\lVert AB \rVert_F^2 = \sum_j \lVert A b_j \rVert_2^2 \le \lVert A \rVert_2^2 \sum_j \lVert b_j \rVert_2^2 = \lVert A \rVert_2^2 \lVert B \rVert_F^2$. @eq:cond-two-frobenius ile $\lVert A \rVert_2 \le \lVert A \rVert_F$ olduğundan bu, 2. maddeden daha keskindir.
 :::
 
 ::: solution exr:cond-kappa-two
@@ -121,7 +121,7 @@ reviewed_by: ""
 ::: solution exr:cond-residual
 1. $A(\hat x - x) = -r$, bu yüzden $\lVert \hat x - x \rVert \le \lVert A^{-1} \rVert \, \lVert r \rVert$. $\lVert x \rVert \ge \lVert b \rVert / \lVert A \rVert$ ile bölün.
 2. $A \hat x = (2, 2)$, bu yüzden $r = (0, \delta)$ ve $\lVert r \rVert_\infty / \lVert b \rVert_\infty = \delta/(2 + \delta)$. Çözüm $x = (1, 1)$'dir, bu yüzden bağıl hata $\lVert (1, -1) \rVert_\infty / 1 = 1$'dir. 1. maddenin sınırı $\kappa_\infty(A) \delta/(2 + \delta) = 2 + \delta$ olur, yani burada sınır neredeyse keskindir.
-3. Küçük bir artık, $\hat x$'in yakın bir problemi çözdüğünü söyler: Bölüm 2'nin kesinleştirdiği gibi, bir geri hatayı ölçer. $\hat x$ içindeki hata yine de $\kappa(A)$ kat daha büyük olabilir.
+3. Küçük bir artık, $\hat x$'in yakın bir problemi çözdüğünü söyler: Bölüm 2'nin kesinleştirdiği gibi, bir geri hatayı ölçer. $\hat x$ içindeki hata yine de bunun $\kappa(A)$ katına çıkabilir.
 :::
 
 ::: solution exr:cond-dual-operator
@@ -139,7 +139,7 @@ reviewed_by: ""
 ::: solution exr:cond-p-monotone
 1. $\lVert x \rVert_p = 1$ olsun. O zaman $|x_i| \le 1$, bu yüzden $|x_i|^r \le |x_i|^p$ ve $\sum_i |x_i|^r \le 1$, yani $\lVert x \rVert_r \le 1$. $r = \infty$ durumu $\max_i |x_i| \le 1$'dir. Homojenlik genel durumu verir.
 2. $r < \infty$ olsun ve $s = r/p$ alın, eşlenik üs $s'$ için $1/s' = 1 - p/r$. @thm:cond-holder ile $\sum_i |x_i|^p \cdot 1 \le (\sum_i |x_i|^r)^{p/r} n^{1 - p/r}$. $1/p$ kuvvetini alın. $r = \infty$ için $\lVert x \rVert_p \le n^{1/p} \lVert x \rVert_\infty$ sınırı doğrudandır.
-3. 1\. ve 2. maddeler $\lVert x \rVert_\infty \le \lVert x \rVert_p \le n^{1/p} \lVert x \rVert_\infty$ verir ve $n^{1/p} \to 1$. 1. maddeye göre $p$-normunun birim topu $r$-normununkinin içinde kalır, bu yüzden @fig:cond-unit-balls içindeki toplar $p$ ile birlikte kareye doğru büyür.
+3. 1\. ve 2. maddeler $\lVert x \rVert_\infty \le \lVert x \rVert_p \le n^{1/p} \lVert x \rVert_\infty$ verir ve $n^{1/p} \to 1$. 1. maddeye göre $p$-normunun birim yuvarı $r$-normununkinin içinde kalır, bu yüzden @fig:cond-unit-balls içindeki yuvarlar $p$ ile birlikte kareye doğru büyür.
 :::
 
 ::: solution exr:cond-componentwise-sharp
@@ -151,13 +151,13 @@ reviewed_by: ""
 ::: solution exr:cond-dual-unique
 1. Logaritma kesin içbükeydir, bu yüzden @thm:cond-holder ispatındaki eşitsizlik, $a^p = b^q$ olmadıkça kesindir.
 2. $y$ bir dual vektör olsun, yani $y^* x = \lVert x \rVert_p$ ve $\lVert y \rVert_q = 1$. @eq:cond-holder içindeki ilk eşitsizlikte eşitlik, bütün $i$ için $\bar y_i x_i \ge 0$ olmasını gerektirir. İkincisinde eşitlik, 1. maddeyle bütün $i$ için $|y_i|^q = |x_i|^p/\lVert x \rVert_p^p$ olmasını gerektirir. $p/q = p - 1$ olduğundan bu, $y_i = x_i |x_i|^{p - 2}/\lVert x \rVert_p^{p - 1}$ verir ve $x_i = 0$ olan yerde $y_i = 0$ olur.
-3. $\infty$-normunda $x = (1, 1)$ için $y_1 + y_2 = 1$ ve $|y_1| + |y_2| = 1$ koşulları $0 \le t \le 1$ olmak üzere $y = (t, 1 - t)$ verir. 1-normunda $x = (1, 0)$ için $|s| \le 1$ olmak üzere $y = (1, s)$ bulunur. İki nokta da kendi birim toplarının köşeleridir ve bir köşeden geçen ve topu kesmeyen her doğru bir dual vektör verir.
+3. $\infty$-normunda $x = (1, 1)$ için $y_1 + y_2 = 1$ ve $|y_1| + |y_2| = 1$ koşulları $0 \le t \le 1$ olmak üzere $y = (t, 1 - t)$ verir. 1-normunda $x = (1, 0)$ için $|s| \le 1$ olmak üzere $y = (1, s)$ bulunur. İki nokta da kendi birim yuvarlarının köşeleridir ve bir köşeden geçen ve yuvarı kesmeyen her doğru bir dual vektör verir.
 :::
 
 ::: solution exr:cond-trace-inequality
 $A = U \Sigma_A V^*$ ve $B = X \Sigma_B Y^*$ yazın ve bütün matrisler kare olsun diye sıfırlarla tamamlayın. O zaman $W = U^* X$ ve $Z = Y^* V$ üniter matrisleriyle $\operatorname{tr}(A^* B) = \operatorname{tr}(\Sigma_A W \Sigma_B Z)$ olur, bu yüzden
 $$ |\operatorname{tr}(A^* B)| \le \sum_{i, j} \sigma_i(A) \sigma_j(B) \, |w_{ij}| \, |z_{ji}| \le \sum_{i, j} \sigma_i(A) \sigma_j(B) \, \tfrac12 \big( |w_{ij}|^2 + |z_{ji}|^2 \big) . $$
-Elemanları $|w_{ij}|^2$ ve $|z_{ji}|^2$ olan matrisler çift stokastiktir. Çift stokastik matrisler üzerindeki doğrusal bir fonksiyon, Birkhoff teoremine göre bir permütasyon matrisinde en büyüktür. Permütasyonlar arasında en büyük toplamı özdeşlik verir, çünkü iki tekil değer dizisi de azalandır. Bu, @eq:cond-trace-inequality eşitsizliğini verir [@hornjohnson2013]. Üçgen eşitsizliği için iz eşitsizliği ve @thm:cond-holder, $\lVert A \rVert_{S_p} = \max \{ |\operatorname{tr}(A^* B)| : \lVert B \rVert_{S_q} \le 1 \}$ verir. $z$ tekil değerlerin bir dual vektörü olmak üzere $B = U \operatorname{diag}(z) V^*$ maksimuma ulaşır. Üçgen eşitsizliğini sağlayan fonksiyonların maksimumu da onu sağlar.
+Elemanları $|w_{ij}|^2$ ve $|z_{ji}|^2$ olan matrisler çift stokastiktir. Çift stokastik matrisler üzerindeki doğrusal bir fonksiyon, Birkhoff teoremine göre bir permütasyon matrisinde en büyüktür. Permütasyonlar arasında en büyük toplamı birim permütasyon verir, çünkü iki tekil değer dizisi de azalandır. Bu, @eq:cond-trace-inequality eşitsizliğini verir [@hornjohnson2013]. Üçgen eşitsizliği için iz eşitsizliği ve @thm:cond-holder, $\lVert A \rVert_{S_p} = \max \{ |\operatorname{tr}(A^* B)| : \lVert B \rVert_{S_q} \le 1 \}$ verir. $z$ tekil değerlerin bir dual vektörü olmak üzere $B = U \operatorname{diag}(z) V^*$ maksimuma ulaşır. Üçgen eşitsizliğini sağlayan fonksiyonların maksimumu da onu sağlar.
 :::
 
 ::: solution exr:cond-turing
@@ -167,7 +167,7 @@ Elemanları $|w_{ij}|^2$ ve $|z_{ji}|^2$ olan matrisler çift stokastiktir. Çif
 :::
 
 ::: solution exr:cond-hilbert-compute
-`norms` paketinin `TestHilbertSolve` testi 1. maddeyi yapar. Bağıl artık her $n$ için $3 \cdot 10^{-16}$'nın altında kalır. Hata $n = 8$ için $4.2 \cdot 10^{-7}$, $n = 10$ için $3.2 \cdot 10^{-4}$, $n = 12$ için $0.36$ ve $n = 13$ için $4.2$'dir ve $u \kappa_\infty(H_n)$'nin altında kalır. 2. madde için `TestHilbertDouble` testi bağıl hataları $n = 4$ için $9.2 \cdot 10^{-14}$, $n = 10$ için $1.0 \cdot 10^{-4}$ ve $n = 12$ için $6.9 \cdot 10^{-2}$ olarak verir. 3. madde için kısmi pivotlamalı LU ayrışımı, Bölüm 3'ün açıkladığı gibi, pratikte geriye doğru kararlıdır, bu yüzden artık her $n$ için $u$ büyüklüğündedir. @thm:cond-perturbation ile hata bu durumda $\kappa_\infty(H_n)$ kata kadar daha büyük olabilir. $n = 12$'den itibaren $\hat x$'in hiçbir basamağı doğru değildir.
+`norms` paketinin `TestHilbertSolve` testi 1. maddeyi yapar. Bağıl artık her $n$ için $3 \cdot 10^{-16}$'nın altında kalır. Hata $n = 8$ için $4.2 \cdot 10^{-7}$, $n = 10$ için $3.2 \cdot 10^{-4}$, $n = 12$ için $0.36$ ve $n = 13$ için $4.2$'dir ve $u \kappa_\infty(H_n)$'nin altında kalır. 2. madde için `TestHilbertDouble` testi bağıl hataları $n = 4$ için $9.2 \cdot 10^{-14}$, $n = 10$ için $1.0 \cdot 10^{-4}$ ve $n = 12$ için $6.9 \cdot 10^{-2}$ olarak verir. 3. madde için kısmi pivotlamalı LU ayrışımı, Bölüm 3'ün açıkladığı gibi, pratikte geriye doğru kararlıdır, bu yüzden artık her $n$ için $u$ büyüklüğündedir. @thm:cond-perturbation ile hata bu durumda artığın $\kappa_\infty(H_n)$ katına kadar çıkabilir. $n = 12$'den itibaren $\hat x$'in hiçbir basamağı doğru değildir.
 :::
 
 ::: solution exr:cond-lean-hilbert

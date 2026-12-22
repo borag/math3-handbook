@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Simetrik bir matrisin bağımsız elemanlarının sayısı genel bir matrisinkinin yarısı kadardır ve ayrışımının maliyeti de yarı yarıya olmalıdır. Pozitif tanımlı bir matris için bu, A1'deki $A = L L^{\mathsf T}$ Cholesky ayrışımıdır (@thm:cholesky, @alg:cholesky). Maliyeti yaklaşık $\frac{1}{3} n^{3}$ flop'tur, pivotlama gerektirmez ve C1 onu bir büyüme çarpanı olmadan geriye doğru kararlı olarak ispatlamıştır (@thm:dls-cholesky-stable). Nedeni @thm:luc-schur-spd ile verilir: her Schur tümleyeni pozitif tanımlıdır, bu yüzden her pivot pozitiftir. Tanımlı olmayan bir simetrik matris için bunların hiçbiri geçerli değildir.
+Simetrik bir matrisin bağımsız elemanlarının sayısı genel bir matrisinkinin yarısı kadardır ve ayrışımının maliyeti de yarı yarıya olmalıdır. Pozitif tanımlı bir matris için bu, A1'deki $A = L L^{\mathsf T}$ Cholesky ayrışımıdır (@thm:cholesky, @alg:cholesky). Maliyeti yaklaşık $\frac{1}{3} n^{3}$ flop'tur, pivotlama gerektirmez ve C1, onun geriye doğru kararlı olduğunu büyüme çarpanı içermeyen bir sınırla ispatlamıştır (@thm:dls-cholesky-stable). Nedeni @thm:luc-schur-spd ile verilir: her Schur tümleyeni pozitif tanımlıdır, bu yüzden her pivot pozitiftir. Tanımlı olmayan bir simetrik matris için bunların hiçbiri geçerli değildir.
 
 ## LDLᵀ ayrışımı
 
@@ -19,7 +19,7 @@ Simetrik bir $A$ matrisinin **LDLᵀ ayrışımı** (LDLᵀ factorization), $P A
 Bütün blokların mertebesi 1 ve $P = I$ olduğunda bu, köşegen bir $D$ ile A1'deki $A = L D L^{\mathsf T}$ ayrışımıdır (@eq:ldlt).
 
 ::: proposition prop:luc-ldlt-exists (Pivotlamasız LDLᵀ)
-$A$, $n$ mertebesinden simetrik bir matris olsun ve $k = 1, \dots, n - 1$ için $k$ mertebesinden öncü blokları $A_k$ tersinir olsun. O zaman $L$ birim alt üçgen, $D$ köşegen olmak üzere $A = L D L^{\mathsf T}$ olur ve $\det A_0 = 1$ alınarak $d_k = \det A_k / \det A_{k - 1}$ bulunur.
+$A$, $n$ mertebesinden simetrik bir matris olsun ve $k = 1, \dots, n - 1$ için $k$ mertebesinden baştaki blokları $A_k$ tersinir olsun. O zaman $L$ birim alt üçgen, $D$ köşegen olmak üzere $A = L D L^{\mathsf T}$ olur ve $\det A_0 = 1$ alınarak $d_k = \det A_k / \det A_{k - 1}$ bulunur.
 :::
 
 ::: proof
@@ -34,7 +34,7 @@ Bu matris tersinir ve simetriktir. İki permütasyon da $P J P^{\mathsf T} = J$ 
 
 ## Bunch ve Kaufman'ın pivotlaması
 
-J. R. Bunch ve L. Kaufman, her adımda en çok iki sütunu tarayan, kısmi pivotlama kadar ucuz olan ve büyümeyi sınırlayan bir strateji buldu [@bunch1977]. Strateji şu sayıyı kullanır:
+J. R. Bunch ve L. Kaufman, her adımda en çok iki sütunu tarayan, maliyeti yaklaşık kısmi pivotlamanınki kadar olan ve büyümeyi sınırlayan bir strateji buldu [@bunch1977]. Strateji şu sayıyı kullanır:
 $$ \alpha = \frac{1 + \sqrt{17}}{8} \approx 0.6404 . $$ {#eq:luc-alpha}
 
 ::: definition def:luc-bunch-kaufman (Bunch-Kaufman pivotlama)
@@ -65,7 +65,7 @@ $$ \lvert \det E \rvert = \lvert a_{kk} a_{rr} - a_{rk}^{2} \rvert \ge \lambda^{
 Bu nedenle $E^{-1} = \frac{1}{\det E} \begin{pmatrix} a_{rr} & -a_{rk} \\ -a_{rk} & a_{kk} \end{pmatrix}$ matrisinin elemanlarının mutlak değeri, $\frac{1}{(1 - \alpha^{2}) \lambda^{2}} \begin{pmatrix} \alpha \sigma & \lambda \\ \lambda & \alpha \lambda^{2}/\sigma \end{pmatrix}$ matrisinin elemanlarınınkinden büyük değildir. $C$'nin bir satırında $k$ sütunundan gelen en çok $\lambda$ büyüklüğünde bir eleman ve $r$ sütunundan gelen en çok $\sigma$ büyüklüğünde bir eleman vardır. Böylece $C E^{-1} C^{\mathsf T}$ matrisinin her elemanı için şu sınır geçerlidir:
 $$ \frac{\lambda^{2} \alpha \sigma + 2 \lambda \sigma \lambda + \sigma^{2} \alpha \lambda^{2}/\sigma}{(1 - \alpha^{2}) \lambda^{2}} = \frac{2 (1 + \alpha) \sigma}{1 - \alpha^{2}} = \frac{2 \sigma}{1 - \alpha} \le \frac{2 \mu}{1 - \alpha} . $$
 
-@eq:luc-alpha içindeki $\alpha$ sayısı $4 \alpha^{2} - \alpha - 1 = 0$ denklemini sağlar ve bu denklem $(1 + 1/\alpha)^{2} = 1 + 2/(1 - \alpha)$ ile denktir (@exr:luc-alpha). Yani iki sütunu yok eden mertebe 2'lik bir adım, $\mu$'yu en çok $(1 + 1/\alpha)^{2}$ kadar büyütür; bu, mertebe 1'lik iki adımın büyütmesiyle aynıdır. Etkin bloğu değiştiren her adımdan sonra en az bir sütun kalır, bu yüzden güncellemeyle en çok $n - 1$ sütun yok edilir ve @eq:luc-bk-growth elde edilir.
+@eq:luc-alpha içindeki $\alpha$ sayısı $4 \alpha^{2} - \alpha - 1 = 0$ denklemini sağlar ve bu denklem $(1 + 1/\alpha)^{2} = 1 + 2/(1 - \alpha)$ ile denktir (@exr:luc-alpha). Yani iki sütunu yok eden mertebe 2'lik bir adım, $\mu$'yu en çok $(1 + 1/\alpha)^{2}$ katına çıkarır; bu, mertebe 1'lik iki adımınkiyle aynıdır. Etkin bloğu değiştiren her adımdan sonra en az bir sütun kalır, bu yüzden güncellemeyle en çok $n - 1$ sütun yok edilir ve @eq:luc-bk-growth elde edilir.
 :::
 
 Sınır, kısmi pivotlamanın $2^{n - 1}$ sınırından büyüktür ve orada olduğu gibi, uygulamadaki matrisler ondan çok uzak kalır. `TestBunchKaufman` testi, $B$ standart normal olmak üzere rastgele $B + B^{\mathsf T}$ simetrik matrislerini ayrıştırır. $n = 5$, 20 ve 100 için mertebesi 2 olan 1, 4 ve 25 pivot, 2.18, 2.78 ve 11.4 büyüme çarpanları ve $\max \lvert P A P^{\mathsf T} - L D L^{\mathsf T} \rvert / \max \lvert a_{ij} \rvert$ için $4.6 \cdot 10^{-16}$, $1.1 \cdot 10^{-15}$ ve $3.5 \cdot 10^{-14}$ değerlerini bulur. N. Higham, bu pivotlamayla yapılan ayrışımın norm bazında geriye doğru kararlı olduğunu ispatlamıştır [@higham2002, Bölüm 11].

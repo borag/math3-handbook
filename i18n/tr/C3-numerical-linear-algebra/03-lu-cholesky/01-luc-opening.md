@@ -44,7 +44,7 @@ Aynı test $W_{60}$'ı tam pivotlamayla ayrıştırır ve her elemanı son bite 
 
 ## Uygulama bu örneği neden yok sayıyor
 
-Örnek, sağ taraftaki bir hile değildir. $x_i = \sin i$ elemanlı çözüm için hesaplanan çözümün $\infty$-normundaki bağıl hatası $n = 20$ için $10^{-11}$, $n = 40$ için $1.1 \cdot 10^{-5}$, $n = 50$ için $5.2 \cdot 10^{-3}$ ve $n = 60$ için 1'dir. Kabaca $2^n u$ gibi büyür. Öyleyse her kütüphane neden hâlâ kısmi pivotlama kullanıyor? Büyümesi yüksek matrisler nadirdir (@fig:dls-growth, @sec:luc-pivoting). Üstelik tam pivotlama her adımda kalan bloğun tamamını arar. Bu, yaklaşık $n^{3}/3$ karşılaştırma eder ve aritmetiğin maliyetinin yarısıdır.
+Örnek, sağ taraftaki bir hile değildir. $x_i = \sin i$ elemanlı çözüm için hesaplanan çözümün $\infty$-normundaki bağıl hatası $n = 20$ için $10^{-11}$, $n = 40$ için $1.1 \cdot 10^{-5}$, $n = 50$ için $5.2 \cdot 10^{-3}$ ve $n = 60$ için 1'dir. Kabaca $2^n u$ gibi büyür. Öyleyse her kütüphane neden hâlâ kısmi pivotlama kullanıyor? Büyümesi yüksek matrisler nadirdir (@fig:dls-growth, @sec:luc-pivoting). Üstelik tam pivotlama her adımda kalan bloğun tamamını tarar. Bu, yaklaşık $n^{3}/3$ karşılaştırma eder ve aritmetiğin maliyetinin yarısıdır.
 
 ::: check chk:luc-opening
 1. $W_3$ için $L$ ve $U$'yu yazın ve $LU = W_3$ olduğunu kontrol edin.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eşlenik gradyan yöntemi simetrik pozitif tanımlı bir matris ister. Özdeğerleri iki işaretli olan simetrik bir matris için yaklaşık çözümü var olmayabilir, çünkü $T_k$ tekil olabilir. GMRES çalışır ve simetrik bir matris için kısa bir indirgeme bağıntısına sahiptir.
+Eşlenik gradyan yöntemi simetrik pozitif tanımlı bir matris ister. Hem pozitif hem negatif özdeğerleri olan simetrik bir matris için yaklaşık çözümü var olmayabilir, çünkü $T_k$ tekil olabilir. GMRES çalışır ve simetrik bir matris için kısa bir indirgeme bağıntısına sahiptir.
 
 ## MINRES
 
@@ -48,10 +48,10 @@ $$ t_0 + \sqrt{t_0^2 - 1} = \frac{\kappa^2 + 1 + 2 \kappa}{\kappa^2 - 1} = \frac
 Şimdi @thm:gmr-diagonalizable sonucunu $\kappa(X) = 1$ ile kullanın.
 :::
 
-$x \mapsto x^2$ dönüşümü iki aralığı da, koşul sayısı $\kappa^2$ olan $[a^2, b^2]$ aralığına gönderir. Yani iki aralıkta atılan iki adım, koşul sayısı $\kappa^2$ olan tek bir aralıkta atılan bir adımın kazandığını kazandırır. Özdeğerleri $[a, b]$ içinde olan pozitif tanımlı bir matris için adım başına hız $(\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1)$'dir. İki aralıkta bu hız yaklaşık $((\kappa - 1) / (\kappa + 1))^{1/2}$ olur ve çok daha yavaştır. Aynı uzunlukta iki aralık için, yani $\alpha < \beta < 0 < \gamma < \delta$ olmak üzere $[\alpha, \beta] \cup [\gamma, \delta]$ için, aynı fikir şu sınırı verir [@greenbaum1997]:
+$x \mapsto x^2$ dönüşümü iki aralığı da, koşul sayısı $\kappa^2$ olan $[a^2, b^2]$ aralığına gönderir. Yani iki aralıkta atılan iki adım, koşul sayısı $\kappa^2$ olan tek bir aralıkta atılan bir adımın kazandığını kazandırır. Özdeğerleri $[a, b]$ içinde olan pozitif tanımlı bir matris için adım başına hız $(\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1)$'dir. İki aralıkta bu hız yaklaşık $((\kappa - 1) / (\kappa + 1))^{1/2}$ olur; yakınsama çok daha yavaştır. Aynı uzunlukta iki aralık için, yani $\alpha < \beta < 0 < \gamma < \delta$ olmak üzere $[\alpha, \beta] \cup [\gamma, \delta]$ için, aynı fikir şu sınırı verir [@greenbaum1997]:
 $$ 2 \Bigl( \frac{\sqrt{\lvert \alpha \delta \rvert} - \sqrt{\lvert \beta \gamma \rvert}}{\sqrt{\lvert \alpha \delta \rvert} + \sqrt{\lvert \beta \gamma \rvert}} \Bigr)^{\lfloor k / 2 \rfloor} . $$
 
-@fig:gmr-minres-intervals, sınırın $2 (1/3)^{\lfloor k / 2 \rfloor}$ olduğu $a = 1$, $b = 2$ durumunu gösteriyor. Artık sınırı yakından izler ve tek adımlarda yerinden oynamaz. Spektrum 0'a göre simetriktir ve $r_0$, $\pm \lambda$ üzerinde eşit ağırlıklara sahiptir. Bu yüzden bir polinomun çift kısmı $(p(x) + p(-x))/2$ polinomun kendisi kadar iyidir. MINRES, artığı $10^{-6}$ kat küçültmek için 26 adım ister. $[1, 2]$ üzerinde 8 adım yeter.
+@fig:gmr-minres-intervals, sınırın $2 (1/3)^{\lfloor k / 2 \rfloor}$ olduğu $a = 1$, $b = 2$ durumunu gösteriyor. Artık sınırı yakından izler ve numarası tek olan adımlarda yerinden oynamaz. Spektrum 0'a göre simetriktir ve $r_0$, $\pm \lambda$ üzerinde eşit ağırlıklara sahiptir. Bu yüzden bir polinomun çift kısmı $(p(x) + p(-x))/2$ polinomun kendisi kadar iyidir. MINRES, artığı $10^{-6}$ katına indirmek için 26 adım ister. $[1, 2]$ üzerinde 8 adım yeter.
 
 ::: figure fig:gmr-minres-intervals {fig=c3-gmr-minres-intervals width=0.9}
 $[-2, -1]$ ve $[1, 2]$ aralıklarının her birinde eşit aralıklı 100 özdeğeri olan köşegen bir matriste MINRES. (a) İspattaki $q$ polinomu, $k = 6$ için. (b) Artıklar, $2 (1/3)^{\lfloor k / 2 \rfloor}$ sınırı ve $[1, 2]$ içindeki 200 özdeğer üzerinde MINRES.

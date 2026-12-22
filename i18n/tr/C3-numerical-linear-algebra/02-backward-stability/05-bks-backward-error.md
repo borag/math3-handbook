@@ -55,7 +55,7 @@ Burada $0/0$, 0 sayılır ve $\xi \ne 0$ için $\xi/0$ oranı $\infty$ sayılır
 ::: proof
 Daha önceki gibi koşul $r = \Delta A \, y - \Delta b$ denklemidir. $\lvert \Delta A \rvert \le \varepsilon E$ ve $\lvert \Delta b \rvert \le \varepsilon f$ ise eleman eleman şu eşitsizlik geçerlidir:
 $$ \lvert r \rvert \le \lvert \Delta A \rvert \, \lvert y \rvert + \lvert \Delta b \rvert \le \varepsilon (E \lvert y \rvert + f) . $$
-Yani $\varepsilon$, @eq:bks-oettli-prager içindeki her orandan küçük olamaz. Oranlardan biri $\xi \ne 0$ için $\xi/0$ ise hiçbir $\varepsilon$ yoktur. Aksi durumda $\omega$ maksimum olsun. $D_1$, köşegen elemanları $d_i = r_i/(E \lvert y \rvert + f)_i$ olan köşegen matris olsun ($r_i = 0$ iken $d_i = 0$). $D_2 = \operatorname{diag}(\operatorname{sign} y_j)$ olsun; böylece $D_2 y = \lvert y \rvert$ olur. Şunları alın:
+Yani $\varepsilon$, @eq:bks-oettli-prager içindeki oranların hiçbirinden küçük olamaz. Oranlardan biri $\xi \ne 0$ için $\xi/0$ ise hiçbir $\varepsilon$ yoktur. Aksi durumda $\omega$ maksimum olsun. $D_1$, köşegen elemanları $d_i = r_i/(E \lvert y \rvert + f)_i$ olan köşegen matris olsun ($r_i = 0$ iken $d_i = 0$). $D_2 = \operatorname{diag}(\operatorname{sign} y_j)$ olsun; böylece $D_2 y = \lvert y \rvert$ olur. Şunları alın:
 $$ \Delta A = D_1 E D_2 , \qquad \Delta b = -D_1 f . $$
 O zaman her satırda $d_i (E \lvert y \rvert + f)_i = r_i$ olduğundan $\Delta A \, y - \Delta b = D_1 (E \lvert y \rvert + f) = r$ olur. Ayrıca $\lvert \Delta A \rvert \le \lvert D_1 \rvert E \le \omega E$ ve $\lvert \Delta b \rvert \le \omega f$ bulunur.
 :::
@@ -116,7 +116,7 @@ burada $e = 10^{-k}$. Son iki satır, ilk sütun dışında çok küçüktür ve
 @eq:bks-eps-family sisteminin, çift duyarlıkta kısmi pivotlamalı yok etmeyle hesaplanan çözümünün geri hataları, $e = 10^{-k}$'ya karşı. Norm bazındaki $\eta$, $u$'nun altında kalır. Bileşen bazındaki $\omega$ kabaca $u/e$ doğrusu boyunca yükselir ve $e = 10^{-14}$'te $3.8 \cdot 10^{12} u$'ya ulaşır. Bir iyileştirme adımından sonra $\omega$, $e \ge 10^{-8}$ için yaklaşık $u$'dur ve daha küçük $e$ için büyür.
 :::
 
-`TestBackwardErrors` testi değerleri kaydeder: $e = 10^{-3}$ için $\omega = 149u$, $e = 10^{-8}$ için $7.54 \cdot 10^6 u$ ve $e = 10^{-14}$ için $3.76 \cdot 10^{12} u$; bu sırada $\eta \le 0.394 u$. Bir iyileştirmeden sonra $e \ge 10^{-8}$ için $\omega \le 0.993 u$ olur. Daha küçük $e$ için bir adım artık yetmez ve Bölüm 3 iyileştirmenin ne zaman yakınsadığını inceler. Demek ki normca küçük bir artık, küçük bir bileşen bazında geri hatayı ispatlamaz. Hesaplanmış bir cevap için yapılan test, verideki hatalara uymalıdır: veri bir norma kadar biliniyorsa $\eta$, her eleman bir bağıl doğrulukla biliniyorsa $\omega$.
+`TestBackwardErrors` testi değerleri kaydeder: $e = 10^{-3}$ için $\omega = 149u$, $e = 10^{-8}$ için $7.54 \cdot 10^6 u$ ve $e = 10^{-14}$ için $3.76 \cdot 10^{12} u$; bu sırada $\eta \le 0.394 u$. Bir iyileştirmeden sonra $e \ge 10^{-8}$ için $\omega \le 0.993 u$ olur. Daha küçük $e$ için bir adım artık yetmez ve Bölüm 3 iyileştirmenin ne zaman yakınsadığını inceler. Demek ki normca küçük bir artık, küçük bir bileşen bazında geri hatayı ispatlamaz. Hesaplanmış bir cevap için yapılan test, verideki hatalara uymalıdır: veri yalnızca norm bazında biliniyorsa $\eta$, her eleman bir bağıl doğrulukla biliniyorsa $\omega$.
 
 ::: check chk:bks-backward-error
 1. $2 \times 2$ örnek için @thm:bks-oettli-prager ispatındaki $\Delta A$ ve $\Delta b$'yi bulun ve $(A + \Delta A) y = b + \Delta b$ olduğunu kontrol edin.

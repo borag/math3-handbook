@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: solution exr:bks-tenth
 1. $0.1 = 1.100110011001100\ldots_2 \cdot 2^{-4}$ ve periyot $1100$'dür. Yarım duyarlık noktadan sonra 10 bit tutar, $1.1001100110$, ve sonraki bit 0'dır, bu yüzden aşağı yuvarlanıp $819/8192$ olur. bfloat16 7 bit tutar, $1.1001100$, ve sonraki bitler $11\ldots$'dir, bu yüzden yukarı yuvarlanıp $1.1001101_2 \cdot 2^{-4} = 205/2048$ olur.
 2. Yarım duyarlıkta $(819/8192 - 1/10)/(1/10) = -1/4096 = -u/2$. bfloat16'da bağıl hata $1/1024 = u/4$'tür.
-3. $\operatorname{fl}(0.2) = 819/4096$, yani kesin toplam $2457/8192$'dir. $\frac14$ ile $\frac12$ arasında aralık $2^{-12} = 2/8192$'dir, bu yüzden toplam $2456/8192$ ile $2458/8192$ arasında bir eşitliktir. Eşitlikler çift anlamlı kısma gider, $1228 \cdot 2^{-12} = 307/1024$. Ama $\operatorname{fl}(0.3) = 1229/4096$, yani eşitlik bir son basamak birimi kadar bozulur.
+3. $\operatorname{fl}(0.2) = 819/4096$, yani kesin toplam $2457/8192$'dir. $\frac14$ ile $\frac12$ arasında aralık $2^{-12} = 2/8192$'dir, bu yüzden toplam $2456/8192$ ile $2458/8192$ arasında bir eşitliktir. Eşitlik durumunda anlamlı kısmı çift olan komşuya yuvarlanır: $1228 \cdot 2^{-12} = 307/1024$. Ama $\operatorname{fl}(0.3) = 1229/4096$, yani eşitlik bir son basamak birimi kadar bozulur.
 :::
 
 ::: solution exr:bks-variance-decimal
@@ -73,7 +73,7 @@ reviewed_by: ""
 ::: solution exr:bks-gamma-numbers
 1. $\gamma_n = nu/(1 - nu) \le 2nu$ eşitsizliği $1 - nu \ge \frac12$ olduğunda geçerlidir. $\gamma_n \le 1.01\,nu$ eşitsizliği $1/(1 - nu) \le 1.01$ olduğunda, yani $nu \le 1/101 \approx 0.0099$ olduğunda geçerlidir.
 2. Yarım duyarlıkta $\gamma_{186} = 186/(2048 - 186) \approx 0.0999$ ve $\gamma_{187} \approx 0.1005$, yani $n = 186$. bfloat16'da $\gamma_{23} = 23/233 \approx 0.0987$ ve $\gamma_{24} = 24/232 \approx 0.1034$, yani $n = 23$. `TestExerciseNumbers` testi ikisini de kontrol eder.
-3. $nu = 10^4/2048 \approx 4.9 > 1$, bu yüzden $\gamma_n$ tanımsızdır ve @prop:bks-dot-order hiçbir şey vaat etmez. İkili toplamın sabiti $\gamma_{15} \approx 7.4 \cdot 10^{-3}$'tür, çünkü $\lceil \log_2 10^4 \rceil + 1 = 15$.
+3. $nu = 10^4/2048 \approx 4.9 > 1$, bu yüzden $\gamma_n$ tanımsızdır ve @prop:bks-dot-order hiçbir şey vaat etmez. İkişerli toplamanın sabiti $\gamma_{15} \approx 7.4 \cdot 10^{-3}$'tür, çünkü $\lceil \log_2 10^4 \rceil + 1 = 15$.
 :::
 
 ::: solution exr:bks-gamma-sharp
@@ -115,7 +115,7 @@ theorem two_roundings (u d₁ d₂ : ℝ) (h0 : 0 ≤ u) (h1 : 2 * u < 1)
 ::: solution exr:bks-running-sum
 1. Modelin ikinci biçimine göre $\hat{s}_i (1 + \eta_i) = \hat{s}_{i - 1} + x_i$, yani $i \ge 2$ için $\hat{s}_i = \hat{s}_{i - 1} + x_i - \eta_i \hat{s}_i$ ve $\hat{s}_1 = x_1$. Bunları toplamak $\hat{s}_n = s - \sum_{i = 2}^{n} \eta_i \hat{s}_i$ verir ve $\lvert \eta_i \rvert \le u$ sınırı verir.
 2. $\lvert \hat{s}_i \rvert \le (1 + \gamma_{i - 1}) \sum_{j \le i} \lvert x_j \rvert$ ve $\sum_{i = 2}^{n} \sum_{j \le i} \lvert x_j \rvert \le (n - 1) \sum_j \lvert x_j \rvert$. Böylece yürüyen sınır en çok $(n - 1) u (1 + \gamma_{n - 1}) \sum_j \lvert x_j \rvert = \gamma_{n - 1} \sum_j \lvert x_j \rvert$ olur, çünkü $(n - 1) u (1 + \gamma_{n - 1}) = \gamma_{n - 1}$.
-3. Kısmi toplamlar $-1, 0, -1, 0, \dots$'dır ve hepsi kesindir. Yürüyen sınır, 3'ten $n - 1$'e kadar tek $i$'lerden gelen $u (n/2 - 1)$'dir. Önsel sınır $\gamma_{n - 1} n \approx n^2 u$'dur. İkisi de gerçek hata olan 0'ın üstündedir, ama yürüyen sınır yaklaşık $2n$ kat daha küçüktür.
+3. Kısmi toplamlar $-1, 0, -1, 0, \dots$'dır ve hepsi kesindir. Yürüyen sınır, 3'ten $n - 1$'e kadar tek $i$'lerden gelen $u (n/2 - 1)$'dir. Önsel sınır $\gamma_{n - 1} n \approx n^2 u$'dur. İkisi de gerçek hata olan 0'ın üstündedir, ama yürüyen sınır önsel sınırın yaklaşık $2n$'de biridir.
 :::
 
 ::: solution exr:bks-mixed-example
@@ -127,7 +127,7 @@ theorem two_roundings (u d₁ d₂ : ℝ) (h0 : 0 ≤ u) (h1 : 2 * u < 1)
 ::: solution exr:bks-stochastic-mean
 1. $\operatorname{E}[\operatorname{sr}(x)] = \bigl( b (x - a) + a (b - x) \bigr)/(b - a) = x$. Sonra $\operatorname{E}[\operatorname{sr}(x)^2] - x^2 = \bigl( b^2 (x - a) + a^2 (b - x) \bigr)/(b - a) - x^2 = (x - a)(b - x)$. Toplamı $b - a$ olan iki sayının çarpımı, ikisi de $(b - a)/2$ olduğunda en büyüktür.
 2. Normal aralıkta $2^e \le \lvert x \rvert < 2^{e + 1}$ olan $x$ için aralık $b - a = 2^{e - p + 1} = 2u \cdot 2^e \le 2u \lvert x \rvert$'dir. Hata $x - a$ ya da $b - x$'tir ve ikisi de en çok $b - a$'dır.
-3. $2049$, $2048$ ile $2050$'nin ortasındadır, yani olasılık $\frac12$'dir. Her adım 2048'i bağımsız olarak $\frac12$ olasılıkla geçer, yani adım sayısı ortalaması 2 olan geometriktir.
+3. $2049$, $2048$ ile $2050$'nin ortasındadır, yani olasılık $\frac12$'dir. Her adım 2048'i bağımsız olarak $\frac12$ olasılıkla geçer, yani adım sayısı ortalaması 2 olan geometrik dağılıma uyar.
 :::
 
 ::: solution exr:bks-eta-by-hand
@@ -144,14 +144,14 @@ theorem two_roundings (u d₁ d₂ : ℝ) (h0 : 0 ≤ u) (h1 : 2 * u < 1)
 
 ::: solution exr:bks-eigen-backward
 1. Koşul $\Delta A \, y = \lambda y - Ay = r$'dir. O zaman $\lVert r \rVert_2 \le \lVert \Delta A \rVert_2 \lVert y \rVert_2$, yani $\lVert \Delta A \rVert_2 \ge \lVert r \rVert_2 / \lVert y \rVert_2$. $\Delta A = r y^* / (y^* y)$ matrisi $\Delta A \, y = r$ verir ve @lem:cond-rank-one gereğince normu $\lVert r \rVert_2 \lVert y \rVert_2 / \lVert y \rVert_2^2 = \lVert r \rVert_2 / \lVert y \rVert_2$'dir.
-2. $\lVert \lambda y - Ay \rVert_2$, $\lambda y$ vektörü $Ay$'nin $y$ boyunca doğru üzerindeki ortogonal izdüşümü olduğunda, yani $y^* (\lambda y - Ay) = 0$ olduğunda en küçüktür. Böylece $\lambda = y^* A y / y^* y$.
+2. $\lVert \lambda y - Ay \rVert_2$, $\lambda y$ vektörü $Ay$'nin $y$'den geçen doğru üzerindeki ortogonal izdüşümü olduğunda, yani $y^* (\lambda y - Ay) = 0$ olduğunda en küçüktür. Böylece $\lambda = y^* A y / y^* y$.
 3. $(A - \lambda I + \Delta A) y = 0$ olduğunda çift $(A - \lambda I) y = 0$ denklemini sağlar. Bu, $A - \lambda I$ matrisi, $b = 0$, $f = 0$ ve $\lVert E \rVert_2 = 1$ ile @thm:bks-rigal-gaches teoremidir. Artığı $0 - (A - \lambda I) y = r$'dir ve teorem $\lVert r \rVert_2 / \lVert y \rVert_2$ verir.
 :::
 
 ::: solution exr:bks-blocked-dot
 1. $x_i y_i$ terimi çarpımından bir çarpan, bloğundaki toplamalardan en çok $b - 1$ ve blok toplamlarının toplamalarından en çok $k - 1$ çarpan alır. Yani en çok $b + k - 1$ çarpan taşır ve @lem:bks-gamma-rules, $\lvert \theta^{(i)} \rvert \le \gamma_{b + k - 1}$ verir. Üçgen eşitsizliği sınırı verir.
 2. $b + n/b - 1$, aritmetik ve geometrik ortalama eşitsizliğine göre $b = n/b$ olduğunda en küçüktür. O zaman $b = \sqrt n$ ve sabit $2\sqrt n - 1$'dir.
-3. $n = 10^6$ için sabitler $10^6$, $1999$ ve $21$'dir. Hiçbiri @fig:bks-dot-error içindeki resmi betimlemez. Soldan sağa toplamanın hatası $n = 10^6$'da $3\sqrt n \, u \approx 3000u$'dur ve ikili toplam $2u$'nun altında kalır. Bunlar `TestDotError` testindekinden başka rastgele verilerdir, bu yüzden sabit @sec:bks-products içindeki $2.44$'ten farklıdır. Sınırlar en kötü durumu kapsar ve gerçekte oluşan hatalar, @prop:bks-probabilistic önermesinin açıkladığı gibi, $\sqrt n \, u$ gibi davranır.
+3. $n = 10^6$ için sabitler $10^6$, $1999$ ve $21$'dir. Hiçbiri @fig:bks-dot-error içindeki resmi betimlemez. Soldan sağa toplamanın hatası $n = 10^6$'da $3\sqrt n \, u \approx 3000u$'dur ve ikişerli toplam $2u$'nun altında kalır. Bunlar `TestDotError` testindekinden başka rastgele verilerdir, bu yüzden sabit @sec:bks-products içindeki $2.44$'ten farklıdır. Sınırlar en kötü durumu kapsar ve gerçekte oluşan hatalar, @prop:bks-probabilistic önermesinin açıkladığı gibi, $\sqrt n \, u$ gibi davranır.
 :::
 
 ::: solution exr:bks-kahan-determinant
@@ -180,6 +180,6 @@ Alıştırmanın son kısmı için çift duyarlıkta $1 \times 1$ bloklar, $a_{1
 `TestExerciseNumbers` testindeki `harmonic` fonksiyonu iki maddeyi de yapar.
 
 1. En yakına yuvarlanan toplam $k = 513$'te, $7.0859375$ değerinde değişmeyi bırakır. Sonraki bütün terimler kaybolur ve hata $9.7876 - 7.0859 \approx 2.70$'tir.
-2. Stokastik yuvarlama ile beş tohum $9.680$, $9.719$, $9.844$, $9.797$ ve $9.695$ verir; hatalar $0.009$ ile $0.108$ arasındadır.
+2. Stokastik yuvarlama ile beş tohum $9.680$, $9.719$, $9.844$, $9.797$ ve $9.695$ verir; hataların büyüklüğü $0.009$ ile $0.108$ arasındadır.
 3. 4 ile 8 arasında yarım duyarlığın aralığı $2^{2 - 10} = 2^{-8}$'dir. Yarım aralığın altındaki bir terim, $2^{-9} = 1/512$, en yakına yuvarlamayla toplama eklendiğinde kaybolur. Bu yüzden toplam $k = 513$'te durur. Stokastik yuvarlama ise ortalamada yine $1/k$ ekler, bu yüzden toplam büyümeye devam eder.
 :::

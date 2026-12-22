@@ -41,7 +41,7 @@ for i := range x {
 return s, mu * Double.U()
 ```
 
-`TestRunningDot` testi, çift duyarlıkta rastgele normal veri kullanır. $n = 10^6$ için hata $2.09 \cdot 10^{-11}$, yürüyen sınır $1.03 \cdot 10^{-7}$ ve önsel sınır $\gamma_n \lvert x \rvert^{\mathsf T} \lvert y \rvert$ değeri $7.07 \cdot 10^{-5}$'tir. Yürüyen sınır 700 kat daha iyidir, çünkü kısmi toplamların küçük kaldığını görür. Bunun bedeli, her adımda iki toplama daha yapmaktır.
+`TestRunningDot` testi, çift duyarlıkta rastgele normal veri kullanır. $n = 10^6$ için hata $2.09 \cdot 10^{-11}$, yürüyen sınır $1.03 \cdot 10^{-7}$ ve önsel sınır $\gamma_n \lvert x \rvert^{\mathsf T} \lvert y \rvert$ değeri $7.07 \cdot 10^{-5}$'tir. Yürüyen sınır, önsel sınırın yaklaşık 700'de biridir, çünkü kısmi toplamların küçük kaldığını görür. Bunun bedeli, her adımda iki toplama daha yapmaktır.
 
 ## Olasılıksal sınırlar
 

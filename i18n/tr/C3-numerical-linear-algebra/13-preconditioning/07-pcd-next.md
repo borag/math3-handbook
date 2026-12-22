@@ -22,7 +22,7 @@ En iyi ön koşullandırıcı diye bir şey yoktur; belirli bir makinede belirli
 
 - Önce ölçekleyin. Jacobi ölçeklemesi hiçbir şeye mal olmaz ve @thm:pcd-van-der-sluis gereğince en iyi köşegene yakındır.
 - Orta büyüklükte bir eliptik problemden gelen simetrik M-matris için CG ile IC(0), MIC ya da SSOR deneyin. Hepsi vardır ve adım başına iki üçgen çözüme mal olur.
-- Simetrik olmayan matris için, durdurma testi gerçek artığı görsün diye sağdan ön koşullandırılmış GMRES ile ILU(0) ya da ILUT kullanın. Adımlar, maliyet artışından daha hızlı düşmeyi bırakana kadar dolguyu artırın.
+- Simetrik olmayan matris için, durdurma testi gerçek artığı görsün diye sağdan ön koşullandırılmış GMRES ile ILU(0) ya da ILUT kullanın. Adım sayısı, maliyet artışından daha hızlı düşmeyi bırakana kadar dolguyu artırın.
 - Paralel bir makinede üçgen çözüm gerektirmeyen ön koşullandırıcıları tercih edin: Jacobi, polinomlar, seyrek yaklaşık tersler ve toplamsal Schwarz.
 - Eyer noktası sistemi için, $A$'nın ve Schur tümleyeninin ucuz yaklaşımlarını içeren bir blok ön koşullandırıcı kullanın.
 - Kısmi diferansiyel denklemlerden gelen büyük problemlerde, bilinmeyen başına maliyeti $n$ ile büyümeyen çok ızgaralı yöntemi ya da bölge ayrıştırmayı kullanın.

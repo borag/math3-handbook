@@ -53,7 +53,7 @@ $$ \operatorname{cond}(A) = \min_D \kappa_\infty(DA) . $$ {#eq:cond-bauer}
 :::
 
 ::: proof
-@eq:cond-row-scaling ve @eq:cond-order gereğince $\operatorname{cond}(A) = \operatorname{cond}(DA) \le \kappa_\infty(DA)$ olur. Şimdi $d_i = 1/(|A|e)_i$ olsun. Bu, $A$'nın $i$ numaralı satırının 1-normunun tersidir ve $A$ tersinir olduğu için sıfır değildir. $DA$'nın her satırının 1-normu 1'dir, bu yüzden $\lVert DA \rVert_\infty = 1$ olur. $|A^{-1} D^{-1}| = |A^{-1}| \, |D^{-1}|$ matrisi negatif değildir ve $|D^{-1}| e = |A| e$ olur. Böylece şunu buluruz:
+@eq:cond-row-scaling ve @eq:cond-order gereğince $\operatorname{cond}(A) = \operatorname{cond}(DA) \le \kappa_\infty(DA)$ olur. Şimdi $d_i = 1/(|A|e)_i$ olsun. Bu, $A$'nın $i$ numaralı satırının 1-normunun tersidir; $A$ tersinir olduğu için bu norm sıfır değildir. $DA$'nın her satırının 1-normu 1'dir, bu yüzden $\lVert DA \rVert_\infty = 1$ olur. $|A^{-1} D^{-1}| = |A^{-1}| \, |D^{-1}|$ matrisinin negatif elemanı yoktur ve $|D^{-1}| e = |A| e$ olur. Böylece şunu buluruz:
 $$ \lVert A^{-1} D^{-1} \rVert_\infty = \lVert\, |A^{-1}| \, |D^{-1}| e \,\rVert_\infty = \lVert\, |A^{-1}| \, |A| e \,\rVert_\infty = \lVert\, |A^{-1}| \, |A| \,\rVert_\infty = \operatorname{cond}(A) . $$
 Dolayısıyla $\kappa_\infty(DA) = 1 \cdot \operatorname{cond}(A)$ olur.
 :::
@@ -69,7 +69,7 @@ Bu ölçeklemeye satır **dengeleme** (equilibration) denir: satırlar aynı nor
 6. $d$ ve $DA$'yı döndürün
 :::
 
-`norms` paketinin `Skeel` fonksiyonu 1. ve 2. satırları, `Equilibrate` ise 3. ile 6. satırlar arasını yapar.
+`norms` paketinin `Skeel` fonksiyonu 1. ve 2. satırları, `Equilibrate` ise 3., 4., 5. ve 6. satırları yapar.
 
 ```go file=examples/C3/norms/norms.go region=skeel
 X, err := mat.Inverse(A)

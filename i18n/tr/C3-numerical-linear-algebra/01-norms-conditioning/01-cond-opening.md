@@ -26,7 +26,7 @@ C1 bu kuralı tek değişkenli fonksiyonlar için ifade etmişti (@def:flp-condi
 
 Cildin beş kesimi vardır. Bölüm 1 ve 2 koşullanmayı ve yuvarlamayı, Bölüm 3 ile 5 arası ayrışımları, Bölüm 6 ve 7 özdeğerleri, Bölüm 8 ve 9 seyrek matrisleri ve klasik yinelemeyi, Bölüm 10 ile 13 arası Krylov alt uzay yöntemlerini ele alır.
 
-Cildin doruk noktası Bölüm 12'dedir. C1, eşlenik gradyanların enerji normundaki hatayı $k$ adımda en az $2\sigma^k$ çarpanı kadar küçülttüğünü ispatlamıştı; burada $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$'dir. Bölüm 12, derecesi $k$ olan ve $p(0) = 1$ sağlayan $p$ polinomları arasında, $0 < a$ olmak üzere $[a, b]$ aralığında en küçük olanı bulur. Bu, ölçeklenmiş bir Chebyshev polinomudur ve C1'in sınırını en iyi sabitiyle verir. Bu sınırı, bu bölümdeki $\kappa = b/a$ koşul sayısı belirler.
+Cildin dönüm noktası Bölüm 12'dedir. C1, eşlenik gradyanların enerji normundaki hatayı $k$ adımda, ilk hatanın en çok $2\sigma^k$ katına indirdiğini ispatlamıştı; burada $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$'dir. Bölüm 12, derecesi $k$ olan ve $p(0) = 1$ sağlayan $p$ polinomları arasında, $0 < a$ olmak üzere $[a, b]$ aralığında en küçük olanı bulur. Bu, ölçeklenmiş bir Chebyshev polinomudur ve C1'in sınırını en iyi sabitiyle verir. Bu sınırı, bu bölümdeki $\kappa = b/a$ koşul sayısı belirler.
 
 ::: check chk:cond-opening
 1. $\delta = 1$ için $\kappa_\infty(A)$ değerini bulun ve $b = (2, 3)$ ile $b = (2, 4)$ için $Ax = b$ sistemini çözün.

@@ -12,7 +12,7 @@ Açılış kısmı tek bir matris için makul üç rank buldu. Tekil değer ayr�
 $A$, tekil değerleri $\sigma_1 \ge \sigma_2 \ge \dots$ olan gerçek bir $m \times n$ matris olsun ve $\tau \ge 0$ olsun. $A$ matrisinin $\tau$ toleransı için **sayısal rank** (numerical rank), $\sigma_i > \tau$ koşulunu sağlayan tekil değerlerin sayısı olan $\operatorname{rank}_\tau(A)$ sayısıdır.
 :::
 
-$\tau = 0$ için bu sayı rankın kendisidir. Eckart ve Young teoremi (@thm:eckart-young) gereğince, 2-normda rankı en çok $k$ olan en yakın matrisin uzaklığı $\sigma_{k + 1}$'dir. Dolayısıyla $\operatorname{rank}_\tau(A)$, $\lVert A - B \rVert_2 \le \tau$ koşulunu sağlayan bir $B$ matrisinin en küçük rankıdır. @exr:svdc-distance alıştırması $k = n - 1$ durumunu ispatlar.
+$\tau = 0$ için bu sayı rankın kendisidir. Eckart ve Young teoremi (@thm:eckart-young) gereğince, 2-normda rankı en çok $k$ olan en yakın matrisin uzaklığı $\sigma_{k + 1}$'dir. Dolayısıyla $\operatorname{rank}_\tau(A)$, $\lVert A - B \rVert_2 \le \tau$ koşulunu sağlayan $B$ matrislerinin ranklarının en küçüğüdür. @exr:svdc-distance alıştırması $k = n - 1$ durumunu ispatlar.
 
 Tolerans, $A$'daki belirsizliğe uygun olmalıdır. Elemanlar çift duyarlıkla yapılmış bir hesaptan geliyorsa olağan seçim $\tau = \max(m, n)\, \varepsilon_{\mathrm{mach}} \sigma_1$'dir. Elemanlar birkaç basamak duyarlıkla ölçülmüşse $\tau$, ölçüm hatasının büyüklüğüdür.
 
@@ -29,7 +29,7 @@ Bu, $k$ ranklı **kesik tekil değer ayrışımı**dır (truncated SVD). $A$ iç
 ::: proposition prop:svdc-truncated-error (Kesik tekil değer ayrışımının hatası)
 $0 \le k < \min(m, n)$ için
 $$ \lVert A - A_k \rVert_2 = \sigma_{k + 1} , \qquad \lVert A - A_k \rVert_F = \Bigl( \sum_{j > k} \sigma_j^{2} \Bigr)^{1/2} , $$ {#eq:svdc-ak-error}
-olur ve rankı en çok $k$ olan hiçbir matris, iki normda da $A$'ya daha yakın değildir.
+olur ve rankı en çok $k$ olan hiçbir matris, bu iki normun hiçbirinde $A$'ya daha yakın değildir.
 :::
 
 ::: proof
@@ -37,10 +37,10 @@ $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ farkında $u_j$ ve $v_j$ o
 :::
 
 ::: figure fig:svdc-image {fig=c3-svdc-image width=0.95}
-Program tarafından çizilen $48 \times 48$ boyutlu bir görüntü (gölgeli bir zemin üzerinde bir daire, çapraz bir çubuk ve bir kare) ve onun 1, 5 ve 20 ranklı kesik tekil değer ayrışımları. $\lVert A - A_k \rVert_F / \lVert A \rVert_F$ bağıl hataları 0.50, 0.23 ve 0.039'dur. Her biri, @eq:svdc-ak-error içindeki kuyruk toplamının kökünün $\lVert A \rVert_F$'ye bölünmesine eşittir.
+Program tarafından çizilen $48 \times 48$ boyutlu bir görüntü (gölgeli bir zemin üzerinde bir disk, çapraz bir çubuk ve bir kare) ve onun 1, 5 ve 20 ranklı kesik tekil değer ayrışımları. $\lVert A - A_k \rVert_F / \lVert A \rVert_F$ bağıl hataları 0.50, 0.23 ve 0.039'dur. Her biri, @eq:svdc-ak-error içindeki kuyruk toplamının kökünün $\lVert A \rVert_F$'ye bölünmesine eşittir.
 :::
 
-@fig:svdc-image içindeki resim, bir görüntünün kesik tekil değer ayrışımını gösterir. Görüntünün rankı 25'tir ve tekil değerleri başta hızla düşer: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ ve $\sigma_{21} / \sigma_1 = 0.027$. 5 ranklı yaklaşım daireyi ve kareyi gösterir. Ancak bir sütun profili ile bir satır profilinin çarpımından çok uzak olan çapraz çubuk bulanıklaşır ve çevresinde dalgalanmalar görünür. 20 ranklı yaklaşım görüntüye yakındır.
+@fig:svdc-image içindeki resim, bir görüntünün kesik tekil değer ayrışımını gösterir. Görüntünün rankı 25'tir ve tekil değerleri başta hızla düşer: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ ve $\sigma_{21} / \sigma_1 = 0.027$. 5 ranklı yaklaşım diski ve kareyi gösterir. Ancak bir sütun profili ile bir satır profilinin çarpımından çok uzak olan çapraz çubuk bulanıklaşır ve çevresinde dalgalanmalar görünür. 20 ranklı yaklaşım görüntüye yakındır.
 
 ## Rastgele tekil değer ayrışımı
 

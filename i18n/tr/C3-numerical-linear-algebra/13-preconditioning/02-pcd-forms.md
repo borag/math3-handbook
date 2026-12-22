@@ -88,7 +88,7 @@ $$ c - G u = M_1^{-1} (b - A x) , \qquad M_2^{-1} G^{j} c = ( M^{-1} A )^{j} M^{
 ikincisi, $M_2^{-1} M_1^{-1} = M^{-1}$ olduğu ve her $M_2^{-1} M_1^{-1} A$ çarpanı yeniden gruplandığı için doğrudur. Böylece $M_2^{-1}$, $\mathcal{K}_k(G, c)$ uzayını $\mathcal{K}_k(M^{-1} A, M^{-1} b)$ üzerine taşır ve en küçük yapılan norm $\lVert M_1^{-1} (b - A x) \rVert_2$ olur. Soldan biçim için $M_1 = M$, sağdan biçim için $M_1 = I$ koyun.
 :::
 
-Demek ki üç biçim aynı uzayı tarar ve yalnızca normda ayrılır. GMRES için olağan seçim sağdan ön koşullandırmadır. Artık normu gerçek normdur, bu yüzden durma testi söylediği şeyi gerçekten ifade eder. Soldan ön koşullandırılmış bir çalıştırma, küçük bir $\lVert M^{-1} r \rVert$ ile dururken $\lVert r \rVert$, $\lVert M \rVert$ kadar daha büyük olabilir. İki norm en çok $\kappa(M)$ çarpanı kadar farklı olabilir. $M$, $A$'ya yakın olduğunda bu çarpan büyüktür, bu yüzden soldan ön koşullandırılmış durma testi yanıltabilir (@exr:pcd-left-right).
+Demek ki üç biçim aynı uzayı tarar ve yalnızca normda ayrılır. GMRES için olağan seçim sağdan ön koşullandırmadır. Artık normu gerçek normdur, bu yüzden durma testi söylediği şeyi gerçekten ifade eder. Soldan ön koşullandırılmış bir çalıştırma, küçük bir $\lVert M^{-1} r \rVert$ ile dururken $\lVert r \rVert$ bunun $\lVert M \rVert$ katına kadar çıkabilir. İki norm $\kappa(M)$'ye varan bir çarpanla farklı olabilir. $M$, $A$'ya yakın olduğunda bu çarpan büyüktür, bu yüzden soldan ön koşullandırılmış durma testi yanıltabilir (@exr:pcd-left-right).
 
 ## Esnek GMRES
 
@@ -110,7 +110,7 @@ $V_{k + 1}$ ortonormal olmak üzere $b - A Z_k y = V_{k + 1} (\beta e_1 - \tilde
 7. $R_k y = (g_1, \dots, g_k)^{\mathsf T}$ denklemini çözün, $\ x_k \leftarrow Z_k y$
 :::
 
-Önemli nokta, $M_j^{-1}$'in herhangi bir iç çözücü olabilmesidir. @fig:pcd-flexible bir konveksiyon-difüzyon matrisi kullanır: $31 \times 31$ ızgarada $-u_{xx} - u_{yy} + 40 (u_x + u_y)$ işlecinin merkezî fark matrisinin $h^2$ katı. @sec:pcd-incomplete içindeki sabit ILU(0) ön koşullandırıcısıyla GMRES 15 adım ister. İç çözücü olarak ILU(0) ile ön koşullandırılmış GMRES'in 5 adımı kullanıldığında esnek GMRES 5 dış adım ister. İçinde sade GMRES'in 5 adımı kullanıldığında 19 adım ister, bu da ön koşullandırmasız GMRES'in 68 adımının hâlâ epey altındadır.
+Önemli nokta, $M_j^{-1}$'in herhangi bir iç çözücü olabilmesidir. @fig:pcd-flexible bir konveksiyon-difüzyon matrisi kullanır: $31 \times 31$ ızgarada $-u_{xx} - u_{yy} + 40 (u_x + u_y)$ operatörünün merkezî fark matrisinin $h^2$ katı. @sec:pcd-incomplete içindeki sabit ILU(0) ön koşullandırıcısıyla GMRES 15 adım ister. İç çözücü olarak ILU(0) ile ön koşullandırılmış GMRES'in 5 adımı kullanıldığında esnek GMRES 5 dış adım ister. İçinde sade GMRES'in 5 adımı kullanıldığında 19 adım ister, bu da ön koşullandırmasız GMRES'in 68 adımının hâlâ epey altındadır.
 
 ::: figure fig:pcd-flexible {fig=c3-pcd-flexible width=0.85}
 Sabit ILU(0) ön koşullandırıcılı GMRES ($10^{-8}$'e 15 adım) ve ön koşullandırıcısı ILU(0) ile (5 dış adım) ya da ILU(0) olmadan (19 dış adım) GMRES'in 5 iç adımı olan esnek GMRES. Matris, $w = 40$ ile $31 \times 31$ ızgaranın konveksiyon-difüzyon matrisidir.

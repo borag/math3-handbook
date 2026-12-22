@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:arn-opening
-1. Her çarpım yaklaşık $2 \cdot 49\,600$ flop tutar, bu yüzden 30 çarpım $2\,976\,000$ flop eder, yani yaklaşık $3 \cdot 10^{6}$. Bu, $1.3 \cdot 10^{12}$'den yaklaşık $4.4 \cdot 10^{5}$ kat azdır.
+1. Her çarpım yaklaşık $2 \cdot 49\,600$ flop tutar, bu yüzden 30 çarpım $2\,976\,000$ flop eder, yani yaklaşık $3 \cdot 10^{6}$. $1.3 \cdot 10^{12}$ bunun yaklaşık $4.4 \cdot 10^{5}$ katıdır.
 2. @thm:man-courant-fischer gereğince $\lambda_{\max}$, $x \ne 0$ üzerinde $x^{\mathsf T} A x / x^{\mathsf T} x$ ifadesinin en büyük değeridir.
 3. $\mathcal{K}_{30}$ üzerindeki en iyi Rayleigh bölümü, $x_{29}$'u içeren bir küme üzerinde alınan bir maksimumdur.
 :::
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:arn-breakdown
-Yapı gereği $h_{j + 1, j} v_{j + 1} = A v_j - \sum_{i \le j} h_{ij} v_i$ olur; bu, $A v_j$'nin $\mathcal{K}_j$'ye ortogonal parçasıdır. Dolayısıyla $h_{j + 1, j} = 0$ olur ancak ve ancak $A v_j \in \mathcal{K}_j$ ise. $i < j$ için $A v_i \in \mathcal{K}_{i + 1} \subseteq \mathcal{K}_j$ olduğundan bu, ancak ve ancak $A \mathcal{K}_j \subseteq \mathcal{K}_j$ ise geçerlidir. $v_j$, sıfırdan farklı bir sayıya bölünmüş $A^{j - 1} v$ ile $\mathcal{K}_{j - 1}$'den bir vektörün toplamıdır. Bu yüzden $A v_j \in \mathcal{K}_j$ olur ancak ve ancak $A^{j} v \in \mathcal{K}_j$ ise. Yani derecesi $j$ olan bir monik $p$ için $p(A) v = 0$ olur. Daha düşük dereceli hiçbir monik polinom bunu sağlamaz, çünkü süreç $j - 1$ adım çalıştı ve $v, \dots, A^{j - 1} v$ bağımsızdır. Demek ki $j$, $v$'nin minimal polinomunun derecesidir. O zaman $A V_j = V_j H_j$ olur ve $H_j s = \theta s$ eşitliği, $V_j s \ne 0$ ile $A (V_j s) = \theta V_j s$ verir.
+Yapı gereği $h_{j + 1, j} v_{j + 1} = A v_j - \sum_{i \le j} h_{ij} v_i$ olur; bu, $A v_j$'nin $\mathcal{K}_j$'ye ortogonal parçasıdır. Dolayısıyla ancak ve ancak $A v_j \in \mathcal{K}_j$ ise $h_{j + 1, j} = 0$ olur. $i < j$ için $A v_i \in \mathcal{K}_{i + 1} \subseteq \mathcal{K}_j$ olduğundan bu, ancak ve ancak $A \mathcal{K}_j \subseteq \mathcal{K}_j$ ise geçerlidir. $v_j$, sıfırdan farklı bir sayıya bölünmüş $A^{j - 1} v$ ile $\mathcal{K}_{j - 1}$'den bir vektörün toplamıdır. Bu yüzden ancak ve ancak $A^{j} v \in \mathcal{K}_j$ ise $A v_j \in \mathcal{K}_j$ olur. Yani derecesi $j$ olan bir monik $p$ için $p(A) v = 0$ olur. Daha düşük dereceli hiçbir monik polinom bunu sağlamaz, çünkü süreç $j - 1$ adım çalıştı ve $v, \dots, A^{j - 1} v$ bağımsızdır. Demek ki $j$, $v$'nin minimal polinomunun derecesidir. O zaman $A V_j = V_j H_j$ olur ve $H_j s = \theta s$ eşitliği, $V_j s \ne 0$ ile $A (V_j s) = \theta V_j s$ verir.
 :::
 
 ::: solution exr:arn-field-of-values
@@ -91,7 +91,7 @@ $T_k$, simetrik $T_{k + 1}$ matrisinin baştaki $k \times k$ bloğudur, bu yüzd
 
 ::: solution exr:arn-restart-exact-shift
 1. $H_m - \mu I$ tekildir ve $H_m$ indirgenmemiş olduğundan ilk $m - 1$ sütunu bağımsızdır. Bu yüzden $r_{mm} = 0$ olur, $R Q$'nun son satırı 0'dır ve $R Q + \mu I$'nin son satırı $\mu e_m^{\mathsf T}$ olur.
-2. İlk adımdan sonra $H$, baştaki $(m - 1) \times (m - 1)$ bloğu $H'$ ve son satırı $\mu_1 e_m^{\mathsf T}$ olan blok biçimini alır ve $H'$'nin özdeğerleri $H_m$'nin diğer özdeğerleridir. Sonraki QR adımında $(m, m - 1)$ elemanı zaten sıfırdır, bu yüzden son dönmesi birim dönmedir. Adım, $H'$ üzerinde kesin kaydırmalı bir QR adımı olarak işler. Tümevarımla $p$ adımdan sonra $j = k, \dots, m - 1$ için $h^{+}_{j + 1, j}$ elemanları sıfırdır.
+2. İlk adımdan sonra $H$, baştaki $(m - 1) \times (m - 1)$ bloğu $H'$ ve son satırı $\mu_1 e_m^{\mathsf T}$ olan blok biçimini alır ve $H'$'nin özdeğerleri $H_m$'nin diğer özdeğerleridir. Sonraki QR adımında $(m, m - 1)$ elemanı zaten sıfırdır, bu yüzden son dönmesi birim matristir. Adım, $H'$ üzerinde kesin kaydırmalı bir QR adımı olarak işler. Tümevarımla $p$ adımdan sonra $j = k, \dots, m - 1$ için $h^{+}_{j + 1, j}$ elemanları sıfırdır.
 3. $H^{+}$ blok üst üçgendir; baştaki bloğunda $H_k^{+}$, sondaki bloğunun köşegeninde kaydırmalar yer alır. Özdeğerleri $H_m$'nin özdeğerleridir, bu yüzden $H_k^{+}$'nın özdeğerleri kaydırma olmayan özdeğerlerdir.
 :::
 

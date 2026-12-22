@@ -10,10 +10,10 @@ Kısıtlı problemler, tanımlı olmayan simetrik matrislere götürür. Stokes 
 $$ K \begin{pmatrix} u \\ v \end{pmatrix} = \begin{pmatrix} f \\ g \end{pmatrix} , \qquad K = \begin{pmatrix} A & B^{\mathsf T} \\ B & 0 \end{pmatrix} , $$ {#eq:pcd-saddle}
 burada $A$, $n$ mertebeli simetrik pozitif tanımlı bir matristir ve $B$, rankı $m < n$ olan $m \times n$ boyutlu bir matristir. Blok yok etme $K = \begin{pmatrix} I & 0 \\ B A^{-1} & I \end{pmatrix} \begin{pmatrix} A & 0 \\ 0 & -S \end{pmatrix} \begin{pmatrix} I & A^{-1} B^{\mathsf T} \\ 0 & I \end{pmatrix}$ ayrışımında pozitif tanımlı olan $S = B A^{-1} B^{\mathsf T}$ Schur tümleyeni kullanılır. Sylvester'ın eylemsizlik yasasına göre $K$'nin $n$ pozitif ve $m$ negatif özdeğeri vardır. Bu yüzden CG uygulanamaz ve tercih edilen yöntem MINRES'tir (@def:gmr-minres).
 
-Bu kısmın örneğinde $n = 20$, $m = 8$, $A = \operatorname{tridiag}(-1, 4, -1)$ ve $b_{ij} = \sin(i j)$ alınır. $K$'nin 28 özdeğeri $[-2.436, 7.461]$ aralığındadır, bunların 8'i negatiftir ve $\kappa(K) = 6.137$'dir. MINRES, artığı $10^{8}$ kat küçültmek için 26 adım ister. Murphy, Golub ve Wathen, blok köşegen bir ön koşullandırıcının bunu 3 adımda bitirdiğini göstermiştir [@murphy2000].
+Bu kısmın örneğinde $n = 20$, $m = 8$, $A = \operatorname{tridiag}(-1, 4, -1)$ ve $b_{ij} = \sin(i j)$ alınır. $K$'nin 28 özdeğeri $[-2.436, 7.461]$ aralığındadır, bunların 8'i negatiftir ve $\kappa(K) = 6.137$'dir. MINRES, artığı $10^{8}$'de birine indirmek için 26 adım ister. Murphy, Golub ve Wathen, blok köşegen bir ön koşullandırıcının bunu 3 adımda bitirdiğini göstermiştir [@murphy2000].
 
 ::: theorem thm:pcd-saddle-three (Üç özdeğer)
-$K$, @eq:pcd-saddle ile verilen matris olsun ve $S = B A^{-1} B^{\mathsf T}$ için $P = \operatorname{diag}(A, S)$ olsun. O zaman $P^{-1} K$ köşegenleştirilebilirdir. Özdeğerleri, katlılığı $n - m$ olan 1 ile katlılıkları ikişer $m$ olan $(1 + \sqrt{5})/2$ ve $(1 - \sqrt{5})/2$'dir. Dolayısıyla $q(\lambda) = (\lambda - 1)(\lambda^{2} - \lambda - 1)$ için $q(P^{-1} K) = 0$ olur.
+$K$, @eq:pcd-saddle ile verilen matris olsun ve $S = B A^{-1} B^{\mathsf T}$ için $P = \operatorname{diag}(A, S)$ olsun. O zaman $P^{-1} K$ köşegenleştirilebilirdir. Özdeğerleri, katlılığı $n - m$ olan 1 ile her birinin katlılığı $m$ olan $(1 + \sqrt{5})/2$ ve $(1 - \sqrt{5})/2$'dir. Dolayısıyla $q(\lambda) = (\lambda - 1)(\lambda^{2} - \lambda - 1)$ için $q(P^{-1} K) = 0$ olur.
 :::
 
 ::: proof

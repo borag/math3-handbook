@@ -19,7 +19,7 @@ $\cos \theta_1 \ge \dots \ge \cos \theta_k$, $X^{*} Y$ matrisinin tekil değerle
 Kanonik açılar tabanların seçimine bağlı değildir. $k = 1$ için $\cos \theta_1 = \lvert x^{*} y \rvert$ olur. $X^{*} Y = P \cos \Theta \, R^{*}$ bir tekil değer ayrışımı ise $X P$ ve $Y R$ matrislerinin sütunları asli vektörlerdir. Bunlar $\theta_i$ açılarını yapan çiftlerdir. @fig:ept-angles içindeki resim iki düzlemi gösterir.
 
 ::: figure fig:ept-angles {fig=c3-ept-angles width=0.75}
-$\operatorname{span}(e_1, e_2)$ ve $\operatorname{span}(e_1, \cos 35^\circ e_2 + \sin 35^\circ e_3)$ düzlemleri. Tabanlar, birinin hiçbir taban vektörü ötekinin içinde kalmayacak biçimde döndürülmüştür. Kanonik açılar 0 ve 35 derecedir. Asli vektörler, $e_1$ ile $e_1$ ve $e_2$ ile eğik vektördür (renkli).
+$\operatorname{span}(e_1, e_2)$ ve $\operatorname{span}(e_1, \cos 35^\circ e_2 + \sin 35^\circ e_3)$ düzlemleri. Tabanlar, birinin hiçbir taban vektörü ötekinin içinde kalmayacak biçimde döndürülmüştür. Kanonik açılar 0 ve 35 derecedir. Asli vektörler, $e_1$ ile $e_1$ ve $e_2$ ile eğik vektördür (vurgulu).
 :::
 
 En büyük açı, alt uzayların uzaklığını ölçer. $X_\perp$, $\mathcal{X}$ alt uzayının tümleyeninin bir ortonormal tabanı olsun. $[X, X_\perp]$ üniter olduğundan $Y^{*} Y = I$ eşitliği şunu verir:
@@ -50,7 +50,7 @@ Weyl teoremi gereğince $\delta$ boşluğu en az $A$ matrisinin boşluğu eksi $
 @fig:ept-davis-kahan içindeki resmin (a) panelinde ölçülen sinüs, sınırın $0.13$ ile $0.63$ katı arasındadır. (b) panelinde 1'e yakın özdeğerin özvektörü için boşluk $0.001$'dir. Bu özvektörün sinüsü, $\lVert E \rVert \le 10^{-2}$ olan bazı $E$ matrisleri için $0.3$'ün üstüne çıkar. 1'e yakın iki özvektörün düzlemi için ise boşluk $\delta \approx 2$'dir ve sinüsü $\lVert E \rVert / \delta$ değerinin altında kalır.
 
 ::: figure fig:ept-davis-kahan {fig=c3-ept-davis-kahan width=0.9}
-Normu $\eta$ olan simetrik $E$ için $A$ ile $A + E$ matrislerinin değişmez alt uzayları arasındaki açının sinüsü. (a) $A = \operatorname{diag}(0, 1, 1.5, 2, 2.5, 3)$ ve 0 özdeğerinin özvektörü, 40 farklı $\eta$ büyüklüğü için $\eta / \delta$ sınırına karşı çizilmiştir. Bütün noktalar kesikli köşegenin altındadır. (b) $A = \operatorname{diag}(1, 1.001, 3, 4, 5, 6)$. 1'e yakın özdeğerin tek özvektörü (renkli), $\eta$ değeri $10^{-3}$'ü geçince çok döner. 1'e yakın iki özvektörün düzlemi (siyah) sınıra $\delta \approx 2$ ile uyar.
+Normu $\eta$ olan simetrik $E$ için $A$ ile $A + E$ matrislerinin değişmez alt uzayları arasındaki açının sinüsü. (a) $A = \operatorname{diag}(0, 1, 1.5, 2, 2.5, 3)$ ve 0 özdeğerinin özvektörü, 40 farklı $\eta$ büyüklüğü için $\eta / \delta$ sınırına karşı çizilmiştir. Bütün noktalar kesikli köşegenin altındadır. (b) $A = \operatorname{diag}(1, 1.001, 3, 4, 5, 6)$. 1'e yakın özdeğerin tek başına alınan özvektörü (vurgulu), $\eta$ değeri $10^{-3}$'ü geçince çok döner. 1'e yakın iki özvektörün düzlemi (siyah) sınıra $\delta \approx 2$ ile uyar.
 :::
 
 Demek ki bir kümenin özvektörleri kötü koşulludur; küme geri kalan özdeğerlerden uzaksa değişmez alt uzayı ise iyi koşulludur.
@@ -58,5 +58,5 @@ Demek ki bir kümenin özvektörleri kötü koşulludur; küme geri kalan özde�
 ::: check chk:ept-subspaces
 1. $\mathbb{R}^3$ içinde $\operatorname{span}(e_1, e_2)$ ile $\operatorname{span}(e_1, e_3)$ arasındaki kanonik açıları bulun.
 2. $A = \operatorname{diag}(1, 2, 10)$ ve $\lVert E \rVert = 0.1$ olsun. $A$ ve $A + E$ matrislerinin ilk iki özvektörünün gerdiği düzlemler arasındaki açıyı sınırlayın.
-3. $\lVert E \rVert = 10^{-2}$ iken @thm:ept-davis-kahan neden $\operatorname{diag}(1, 1.001, 3)$ matrisinin 1 özdeğerinin tek özvektörü hakkında bir şey söylemez?
+3. $\lVert E \rVert = 10^{-2}$ iken @thm:ept-davis-kahan neden $\operatorname{diag}(1, 1.001, 3)$ matrisinin 1 özdeğerinin tek başına alınan özvektörü hakkında bir şey söylemez?
 :::

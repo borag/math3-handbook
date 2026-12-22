@@ -35,7 +35,7 @@ $\kappa = 100$ ve $\varepsilon = 10^{-6}$ için @prop:cgm-steps önermesinin 80 
 :::
 
 ::: exercise exr:cgm-small-outlier {level=2}
-$\lambda_1 < a$ olsun ve diğer özdeğerler $[a, b]$ aralığında yer alsın. $\lVert e_k \rVert_A / \lVert e_0 \rVert_A \le \tfrac{b - \lambda_1}{\lambda_1} \cdot 2 \sigma_{b/a}^{k - 1}$ olduğunu gösterin ve gereken çokdan adım sayısını kestirin.
+$\lambda_1 < a$ olsun ve diğer özdeğerler $[a, b]$ aralığında yer alsın. $\lVert e_k \rVert_A / \lVert e_0 \rVert_A \le \tfrac{b - \lambda_1}{\lambda_1} \cdot 2 \sigma_{b/a}^{k - 1}$ olduğunu gösterin ve gereken ek adım sayısını kestirin.
 :::
 
 ::: exercise exr:cgm-cgnr {level=2}
@@ -47,7 +47,7 @@ Tekil değer ayrışımından yararlanarak $\kappa(A^{\mathsf T} A) = \kappa(A)^
 :::
 
 ::: exercise exr:cgm-stop {level=2}
-@eq:cgm-stop eşitsizliğini ispatlayın. $A = \operatorname{diag}(1, 100)$ ve $e = A^{-1} r$ için, $\lVert e \rVert_A = 1$ ve $\lVert e \rVert_A = 1/10$ olacak şekilde birim vektörler $r$ bulun.
+@eq:cgm-stop eşitsizliğini ispatlayın. $A = \operatorname{diag}(1, 100)$ ve $e = A^{-1} r$ için, $\lVert e \rVert_A = 1$ olan bir birim $r$ vektörü ve $\lVert e \rVert_A = 1/10$ olan bir birim $r$ vektörü bulun.
 :::
 
 ::: exercise exr:cgm-minmax-unique {level=3}
@@ -84,5 +84,5 @@ Lean ve Mathlib ile, derecesi en çok $n$ olan ve $[-1, 1]$ üzerinde $\lvert P(
 
 ## Konuşalım
 
-- @cor:cgm-kappa-bound sonucundaki sınır, $\kappa$'nın verebileceği en iyi sınırdır ve CG çoğu zaman bu sınırdan iki kat daha iyi sonuç verir. Bir hesaplama planlayan birine sınırı mı, yoksa ölçülmüş bir adım sayısını mı bildirirsiniz?
+- @cor:cgm-kappa-bound sonucundaki sınır, $\kappa$'nın verebileceği en iyi sınırdır ve CG çoğu zaman bu sınırın verdiği adım sayısının yaklaşık yarısıyla yetinir. Bir hesaplama planlayan birine sınırı mı, yoksa ölçülmüş bir adım sayısını mı bildirirsiniz?
 - Kayan noktalı aritmetikte CG, türetildiği özelliği kaybeder ve yine de yakınsar. Bu, kesin aritmetikteki ispatlar hakkında size ne söylüyor?

@@ -31,7 +31,7 @@ Bunu ispatlamıyoruz; @exr:cgm-greenbaum alıştırması [@greenbaum1989] kayna�
 @fig:cgm-greenbaum, Strakoš matrisi üzerinde 120 CG adımından @thm:cgm-lanczos-cg ile kurulan $J_{120}$ Lanczos matrisinin özdeğerlerine bakıyor. $A$'nın her özdeğerinin bunlar arasında $10^{-8}$ içinde en az bir kopyası vardır. En küçük 24 özdeğerin tam birer kopyası vardır ve kopya sayısı $\lambda_i$ ile birlikte artarak en büyük iki özdeğerde 7'ye ulaşır. $\lambda_{48} = 100$ özdeğerinin 7 kopyası ona $3 \cdot 10^{-13}$ içinde yakındır, bu da 30 birim $u \lVert A \rVert$'dan azdır. 120 özdeğerden on biri, her $\lambda_i$'ye $10^{-8}$'den daha uzaktadır.
 
 ::: figure fig:cgm-greenbaum {fig=c3-cgm-greenbaum width=0.85}
-Strakoš matrisinde CG'den elde edilen $J_{120}$'nin özdeğerleri. (a) Her $\lambda_i$'nin $10^{-8}$ içindeki özdeğer sayısı: $i \le 24$ için bir, $i = 47, 48$ için 7'ye çıkar. (b) $\lambda_{48} = 100$ özdeğerinin 7 kopyası, $10^{-13}$ birimiyle $\theta - 100$ farkları olarak.
+Strakoš matrisinde CG'den elde edilen $J_{120}$'nin özdeğerleri. (a) Her $\lambda_i$'ye en çok $10^{-8}$ uzaklıktaki özdeğerlerin sayısı: $i \le 24$ için bir, $i = 47, 48$ için 7'ye çıkar. (b) $\lambda_{48} = 100$ özdeğerinin 7 kopyası, $10^{-13}$ birimiyle $\theta - 100$ farkları olarak.
 :::
 
 ## Çalışma sırasında hatayı kestirmek
@@ -70,12 +70,12 @@ for k := 0; k+d <= len(alpha); k++ {
 @fig:cgm-estimate, $d = 4$ ile bulunan kestirimi $m = 31$ olan model problemdeki gerçek hatayla karşılaştırıyor. Kestirim hiçbir zaman hatayı aşmaz ve hata $10^{-10}$'un üzerinde olduğu sürece oranları 0.59 ile 1 arasında kalır.
 
 ::: figure fig:cgm-estimate {fig=c3-cgm-estimate width=0.85}
-$m = 31$ olan model problemde CG hatasının enerji normu (düz çizgi) ve $d = 4$ ile @eq:cgm-estimate kestirimi (kesikli çizgi), ikisi de $\lVert e_0 \rVert_A$'ya bölünmüş. Kestirim hatanın altında kalır ve ona 0.59 çarpanı içinde yakındır.
+$m = 31$ olan model problemde CG hatasının enerji normu (düz çizgi) ve $d = 4$ ile @eq:cgm-estimate kestirimi (kesikli çizgi), ikisi de $\lVert e_0 \rVert_A$'ya bölünmüş. Kestirim hatanın altında kalır ve hatanın en az 0.59 katıdır.
 :::
 
 Olağan kural, $\lVert r_k \rVert \le \mathrm{tol} \, \lVert b \rVert$ olunca durur. $\lVert e \rVert_A^{2} = r^{\mathsf T} A^{-1} r$ değeri $\lVert r \rVert^{2}/\lambda_n$ ile $\lVert r \rVert^{2}/\lambda_1$ arasında olduğundan şu eşitsizlik elde edilir:
 $$ \frac{\lVert e_k \rVert_A}{\lVert e_0 \rVert_A} \le \sqrt{\kappa} \, \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} . $$ {#eq:cgm-stop}
-Yani artık kuralı $\sqrt{\kappa}$ çarpanı kadar fazla erken ya da fazla geç durabilir. C1 bunu @pit:itm-cg-stopping içinde tartıştı. @eq:cgm-estimate kestirimi, CG'nin en küçük yaptığı niceliği ölçer.
+Yani artık kuralı $\sqrt{\kappa}$'ya varan bir çarpanla gereğinden erken ya da gereğinden geç durabilir. C1 bunu @pit:itm-cg-stopping içinde tartıştı. @eq:cgm-estimate kestirimi, CG'nin en küçük yaptığı niceliği ölçer.
 
 ::: check chk:cgm-finite
 1. Ortogonallik kaybı neden önce Strakoš matrisinin büyük özdeğerlerinde görülür?

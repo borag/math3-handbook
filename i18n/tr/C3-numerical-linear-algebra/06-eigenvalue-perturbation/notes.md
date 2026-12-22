@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-H. Weyl, Hermitsel matrislerin toplamının özdeğerleri için eşitsizliklerini 1912'de ispatladı [@weyl1912]. O. Toeplitz 1918'de değerler alanının sınırının dışbükey olduğunu gösterdi [@toeplitz1918], F. Hausdorff ise 1919'da kümenin tamamının dışbükey olduğunu ispatladı [@hausdorff1919]. S. Gershgorin, daire teoremini 1931'de yayımladı [@gershgorin1931].
+H. Weyl, Hermitsel matrislerin toplamının özdeğerleri için eşitsizliklerini 1912'de ispatladı [@weyl1912]. O. Toeplitz 1918'de değerler alanının sınırının dışbükey olduğunu gösterdi [@toeplitz1918], F. Hausdorff ise 1919'da kümenin tamamının dışbükey olduğunu ispatladı [@hausdorff1919]. S. Gershgorin, disk teoremini 1931'de yayımladı [@gershgorin1931].
 
 A. Hoffman ve H. Wielandt, normal matrisler için teoremlerini 1953'te ispatladı [@hoffman1953]. Bunun için G. Birkhoff'un çift stokastik matrisler üzerindeki teoreminden yararlandılar [@birkhoff1946]. F. Bauer ve C. Fike sınırlarını 1960'ta verdi [@bauerfike1960]. P. Henrici 1962'de normallikten sapmayı tanımladı ve normal olmayan bir matrisin spektral değişimini onunla sınırladı [@henrici1962a]. G. Temple ve T. Kato, bir özdeğeri Rayleigh bölümü ve artık ile sınırladı [@temple1928; @kato1949]. C. Davis ve W. Kahan 1970'te sin teta teoremini ispatladı [@davis1970]. J. Wilkinson 1972'de, katlı bir özdeğeri olan bir matrise olan uzaklığı koşul sayılarıyla sınırladı [@wilkinson1972].
 

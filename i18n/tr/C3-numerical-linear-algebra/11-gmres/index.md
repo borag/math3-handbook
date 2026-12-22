@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - GMRES'i Givens dönmeleriyle çalıştırmak ve her adımda artığı sinüslerden okumak;
 - GMRES artığını özdeğerlerle ve $\kappa(X)$ ile, değerler alanıyla ve sözde spektrumlarla sınırlamak;
-- yalnızca özdeğerlere dayanan hiçbir sınırın her matris için geçerli olmadığını açıklamak;
+- yalnızca özdeğerlere dayanan hiçbir sınırın neden bütün matrisler için geçerli olmadığını açıklamak;
 - yeniden başlatma uzunluğunu seçmek ve kısa bir indirgeme bağıntısına sahip optimal bir yöntemin ne zaman var olduğunu belirtmek;
 - MINRES'i türetmek ve iki aralık üzerinde sınırlamak;
 - BiCG, QMR, BiCGSTAB ve GMRES'i karşılaştırmak ve aralarından seçim yapmak.

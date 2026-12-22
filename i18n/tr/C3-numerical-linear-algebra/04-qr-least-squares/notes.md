@@ -16,7 +16,7 @@ C. Bischof ve C. Van Loan 1987'de bir yansıma çarpımının WY biçimini ortay
 
 ## Buradan nereye
 
-Bölüm 5, $m \gg n$ olduğunda bir QR ayrışımından sonra, $A$'yı iki yandan yansımalarla çift köşegen biçime indirger. Bölüm 7 bir matrisi yansımalarla Hessenberg biçimine indirger ve QR algoritmasını @sec:qrl-givens içindeki dönmelerle çalıştırır: @exr:qrl-hessenberg-rq içindeki $R Q$ çarpımı, kaydırmasız bir adımdır. Bölüm 10, Krylov alt uzaylarının ortonormal tabanlarını değiştirilmiş Gram-Schmidt ile ya da iki kez çalıştırılan klasik Gram-Schmidt ile kurar ve @sec:qrl-gram-schmidt içindeki ortogonallik kaybı orada yeniden karşımıza çıkar. Bölüm 11, GMRES'in küçük Hessenberg en küçük kareler problemini her adımda bir yeni dönmeyle çözer.
+Bölüm 5, $m \gg n$ olduğunda bir QR ayrışımından sonra, $A$'yı iki yandan yansımalarla iki köşegenli biçime indirger. Bölüm 7 bir matrisi yansımalarla Hessenberg biçimine indirger ve QR algoritmasını @sec:qrl-givens içindeki dönmelerle çalıştırır: @exr:qrl-hessenberg-rq içindeki $R Q$ çarpımı, kaydırmasız bir adımdır. Bölüm 10, Krylov alt uzaylarının ortonormal tabanlarını değiştirilmiş Gram-Schmidt ile ya da iki kez çalıştırılan klasik Gram-Schmidt ile kurar ve @sec:qrl-gram-schmidt içindeki ortogonallik kaybı orada yeniden karşımıza çıkar. Bölüm 11, GMRES'in küçük Hessenberg en küçük kareler problemini her adımda bir yeni dönmeyle çözer.
 
 ## Başka kitaplar
 

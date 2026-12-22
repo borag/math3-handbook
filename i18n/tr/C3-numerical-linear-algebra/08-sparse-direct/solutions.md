@@ -128,7 +128,7 @@ Tersine, $i, v_1, \dots, v_r, j$ yolunda tüm $v_s < j$ ve $r \ge 1$ olsun. $t$,
 2. Kenarı $m$ olan bir küp, 8 küçük küp ortaya çıkmadan önce üç kez kesilir. $s$ noktalı ve $b$ sınırlı bir ayırıcı en çok $s(s + b)$ sıfır olmayan eleman ve $s(s + b)^{2}$ flop verir. Böylece bir küp en çok $21m^{4}$ sıfır olmayan eleman ve $147m^{6}$ flop verir. Düzeyler üzerinden toplayınca şunlar bulunur:
 $$\operatorname{nnz}(L) < 42 (k + 1)^{4}, \qquad W < 168 (k + 1)^{6},$$
 ve bunlar $O(n^{4/3})$ ve $O(n^{2})$'dir.
-3. İlk ayırıcının iki noktası, noktaları daha önce gelen küpün bir yarısı üzerinden birleşir. Bu yüzden $L$'nin son bloğu doludur, mertebesi $k^{2}$'dir ve yaklaşık $k^{6}/3 = n^{2}/3$ flop tutar.
+3. İlk ayırıcının herhangi iki noktası, küpün, noktaları daha önce gelen bir yarısı üzerinden birleşir. Bu yüzden $L$'nin son bloğu doludur, mertebesi $k^{2}$'dir ve yaklaşık $k^{6}/3 = n^{2}/3$ flop tutar.
 :::
 
 ::: solution exr:spm-compute-orders

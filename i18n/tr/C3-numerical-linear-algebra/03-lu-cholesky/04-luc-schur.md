@@ -36,7 +36,7 @@ Burada $L_{11}$ birim alt üçgendir, $U_{11}$ köşegeninde $k$ sıfırdan fark
 $$ \tilde{A}_{22} = A_{22} - L_{21} U_{12} = A_{22} - (A_{21} U_{11}^{-1})(L_{11}^{-1} A_{12}) = A_{22} - A_{21} A_{11}^{-1} A_{12} = S . $$
 :::
 
-3\. madde, yok etmenin gruplanış biçimine bağlı olmadığını söyler. Bloklu algoritmanın yaptığı gibi bir sütunu tek tek ya da $k$ sütunluk bir bloğu birden yok edin, geriye aynı matris kalır. Bu aynı zamanda pivotları determinantlar cinsinden verir. $A_k$, mertebesi $k$ olan baştaki blok olsun. 1. ve 3. maddelere göre $\det A_k$, ilk $k$ pivotun çarpımıdır, bu yüzden $k$. adımın pivotu $\det A_k / \det A_{k - 1}$'dir. Wilkinson'ın @eq:luc-complete-bound sınırını kurduğu formül budur.
+3\. madde, yok etmenin gruplanış biçimine bağlı olmadığını söyler. Sütunları tek tek ya da bloklu algoritmanın yaptığı gibi $k$ sütunluk bir bloğu birden yok edin, geriye aynı matris kalır. Bu aynı zamanda pivotları determinantlar cinsinden verir. $A_k$, mertebesi $k$ olan baştaki blok olsun. 1. ve 3. maddelere göre $\det A_k$, ilk $k$ pivotun çarpımıdır, bu yüzden $k$. adımın pivotu $\det A_k / \det A_{k - 1}$'dir. Wilkinson'ın @eq:luc-complete-bound sınırını kurduğu formül budur.
 
 Şu matrisi alın:
 $$ A = \begin{pmatrix} 2 & 1 & 1 \\ 4 & 3 & 3 \\ 8 & 7 & 9 \end{pmatrix} . $$

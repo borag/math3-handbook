@@ -48,7 +48,7 @@ $$ \lVert A \rVert_2^2 \le \lVert A \rVert_1 \, \lVert A \rVert_\infty , \qquad 
 :::
 
 ::: proof
-$A^* A$ matrisi Hermitsel ve pozitif yarı tanımlıdır ve en büyük özdeğeri $\sigma_1^2 = \lVert A \rVert_2^2$'dir. Spektral yarıçap her operatör normundan büyük değildir (@prop:man-rho-norm). Bu yüzden
+$A^* A$ matrisi Hermitsel ve pozitif yarı tanımlıdır ve en büyük özdeğeri $\sigma_1^2 = \lVert A \rVert_2^2$'dir. Spektral yarıçap hiçbir operatör normundan büyük değildir (@prop:man-rho-norm). Bu yüzden
 $$ \lVert A \rVert_2^2 = \rho(A^* A) \le \lVert A^* A \rVert_\infty \le \lVert A^* \rVert_\infty \, \lVert A \rVert_\infty = \lVert A \rVert_1 \, \lVert A \rVert_\infty . $$
 Öbür sınırlar için, @eq:man-norm-compare içindeki $y \in F^k$ için $\lVert y \rVert_\infty \le \lVert y \rVert_2 \le \sqrt k \, \lVert y \rVert_\infty$ eşitsizliğini kullanırız. O zaman şunlar bulunur:
 $$ \lVert Ax \rVert_2 \le \sqrt m \, \lVert Ax \rVert_\infty \le \sqrt m \, \lVert A \rVert_\infty \lVert x \rVert_\infty \le \sqrt m \, \lVert A \rVert_\infty \lVert x \rVert_2 , $$
@@ -64,7 +64,7 @@ $$ \lVert Ax \rVert_\infty \le \lVert Ax \rVert_2 \le \lVert A \rVert_2 \, \lVer
 Satırları $(1, 0.5)$ ve $(0.25, 1)$ olan $A$ matrisi. (a) $A$, birim çemberi bir elipse götürür ve yarıçapı $\lVert A \rVert_2 = \sigma_1 \approx 1.3828$ olan çember ona uzun eksenin uçlarında değer. (b) $A$, $\infty$-normun birim karesini bir paralelkenara götürür. Köşesi $A(1, 1) = (1.5, 1.25)$, yarı kenarı $\lVert A \rVert_\infty = 1.5$ olan karenin üzerindedir.
 :::
 
-$\lVert A \rVert_2$'yi tam tekil değer ayrışımı olmadan hesaplamak için $A^* A$'ya kuvvet yöntemini uygulayın. En büyük özdeğeri $\sigma_1^2$'dir ve özvektörü ilk sağ tekil vektör olan $v_1$'dir. Başlangıç $v_1$'e ortogonal değilse ve $\sigma_1 > \sigma_2$ ise hata her adımda $(\sigma_2 / \sigma_1)^2$ çarpanı kadar azalır.
+$\lVert A \rVert_2$'yi tam tekil değer ayrışımı olmadan hesaplamak için $A^* A$'ya kuvvet yöntemini uygulayın. En büyük özdeğeri $\sigma_1^2$'dir ve özvektörü ilk sağ tekil vektör olan $v_1$'dir. Başlangıç $v_1$'e ortogonal değilse ve $\sigma_1 > \sigma_2$ ise hata her adımda $(\sigma_2 / \sigma_1)^2$ katına iner.
 
 ::: algorithm alg:cond-norm-two (Kuvvet yöntemiyle 2-norm)
 1. $v \leftarrow (1, \dots, 1)/\sqrt n$, $s \leftarrow 0$

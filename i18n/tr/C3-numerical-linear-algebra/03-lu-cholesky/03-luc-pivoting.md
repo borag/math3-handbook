@@ -13,7 +13,7 @@ büyümeyi sınırlar [@wilkinson1961]. Bu sınır $f(10) = 19.3$, $f(100) = 357
 ## Kale pivotlama
 
 ::: definition def:luc-rook (Kale pivotlama)
-Yok etmenin $k$. adımında **kale pivotlama** (rook pivoting), pivot olarak etkin bloğun, hem kendi satırında hem de kendi sütununda mutlak değerce en büyük olan bir elemanını alır. Bunu sütunlarla satırlar arasında gidip gelen bir aramayla bulur. $k$. sütundan ve onun en büyük elemanından başlayın. Sonra bu elemanın satırındaki en büyük elemanı, sonra da yeni elemanın sütunundaki en büyük elemanı alın. Bir eleman hem satırında hem sütununda en büyük olana kadar böyle sürdürün. Pivotu $(k, k)$ konumuna getirmek için satırlar ve sütunlar değiştirilir. Sonuç, tam pivotlamada olduğu gibi $PAQ = LU$ olur.
+Yok etmenin $k$. adımında **kale pivotlama** (rook pivoting), pivot olarak etkin bloğun, hem kendi satırında hem de kendi sütununda mutlak değerce en büyük olan bir elemanını alır. Bunu sütunlarla satırlar arasında gidip gelen bir aramayla bulur. $k$. sütundan ve onun en büyük elemanından başlayın. Sonra bu elemanın satırındaki en büyük elemanı, sonra da yeni elemanın sütunundaki en büyük elemanı alın. Bir eleman hem satırında hem sütununda en büyük olana kadar böyle sürdürün. Pivotu $(k, k)$ konumuna getirmek için satırların ve sütunların yeri değiştirilir. Sonuç, tam pivotlamada olduğu gibi $PAQ = LU$ olur.
 :::
 
 Ad satrançtan gelir: arama bir kale gibi hareket eder. Pivotun bloğun en büyük elemanı olması gerekmez. Yine de pivotun sütunundaki çarpanlar, kısmi pivotlamadaki gibi $\lvert l_{ik} \rvert \le 1$ koşulunu sağlar ve satırındaki $u_{kj}/u_{kk}$ oranlarının büyüklüğü de en çok 1'dir.
@@ -33,7 +33,7 @@ Her matris ve her $k$ için üç stratejinin çarpanları da $\lvert l_{ik} \rve
 :::
 
 ::: proof
-İlk iddia doğrudur, çünkü her pivot etkin bloğun kendi sütunundaki en büyük elemandır ve @prop:dls-growth-bound ispatı yalnızca bunu kullanır. Tam pivotlamanın sınırı Wilkinson'ındır [@wilkinson1961]: her pivotu kalan blokların determinantlarının oranı olarak yazar ve determinantları Hadamard eşitsizliğiyle sınırlar. C1 bu ispatı alıştırmalarında ister. Kale pivotlamanın sınırı, kale pivotun daha zayıf özelliğiyle aynı fikri kullanır ve bunun için makaleye başvuruyoruz [@foster1997].
+İlk iddia doğrudur, çünkü her pivot etkin bloğun kendi sütunundaki en büyük elemandır ve @prop:dls-growth-bound ispatı yalnızca bunu kullanır. Tam pivotlamanın sınırı Wilkinson'ındır [@wilkinson1961]: her pivotu kalan blokların determinantlarının oranı olarak yazar ve determinantları Hadamard eşitsizliğiyle sınırlar. C1 bu ispatı alıştırmalarında ister. Kale pivotlamanın sınırı, kale pivotunun daha zayıf özelliğiyle aynı fikri kullanır ve bunun için makaleye başvuruyoruz [@foster1997].
 :::
 
 Sınırlar, uygulamadaki matrisler hakkında az şey söyler. @fig:luc-growth-random, rastgele matrisler için üç stratejinin ortalama büyüme çarpanını gösterir. Her strateji kendi sınırının çok altında kalır ve sıra her $n$ için aynıdır: kısmi pivotlama en çok, tam pivotlama en az büyür; kale pivotlama ikisinin arasında yer alır.

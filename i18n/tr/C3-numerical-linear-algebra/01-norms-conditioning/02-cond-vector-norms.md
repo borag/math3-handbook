@@ -20,10 +20,10 @@ ve $\lVert x \rVert_\infty = \max_i |x_i|$ olarak tanımlanır.
 
 $\lVert x \rVert_\infty$ adı yerindedir, çünkü $p \to \infty$ iken $\lVert x \rVert_p \to \lVert x \rVert_\infty$ olur. Gerçekten, $m = \lVert x \rVert_\infty$ ise $m \le \lVert x \rVert_p \le n^{1/p} m$ ve $n^{1/p} \to 1$. $p < 1$ için @eq:cond-p-norm formülü bir norm vermez: $p = \frac12$ için $e_1$ ve $e_2$ vektörlerinin normu 1'dir ama $e_1 + e_2$ vektörünün normu $(1 + 1)^2 = 4$ olur.
 
-@fig:cond-unit-balls, düzlemdeki $\{x : \lVert x \rVert_p \le 1\}$ birim toplarını gösteriyor. Bunlar $p$ ile birlikte büyür: $p \le q$ ise $\lVert x \rVert_q \le \lVert x \rVert_p$ olur. Bunu görmek için $x$'i $\lVert x \rVert_p = 1$ olacak şekilde ölçekleyin. O zaman her $|x_i| \le 1$ olur, dolayısıyla $|x_i|^q \le |x_i|^p$ ve $|x_i|^q$ terimlerinin toplamı en çok 1'dir.
+@fig:cond-unit-balls, düzlemdeki $\{x : \lVert x \rVert_p \le 1\}$ birim yuvarlarını gösteriyor. Bunlar $p$ ile birlikte büyür: $p \le q$ ise $\lVert x \rVert_q \le \lVert x \rVert_p$ olur. Bunu görmek için $x$'i $\lVert x \rVert_p = 1$ olacak şekilde ölçekleyin. O zaman her $|x_i| \le 1$ olur, dolayısıyla $|x_i|^q \le |x_i|^p$ ve $|x_i|^q$ terimlerinin toplamı en çok 1'dir.
 
 ::: figure fig:cond-unit-balls {fig=c3-cond-unit-balls width=0.6}
-$\mathbb{R}^2$ içinde $p = 1, 1.5, 2, 4$ ve $\infty$ için $p$-normların birim topları, içten dışa doğru. Hepsi eksenlere 1 uzaklıkta değer. Köşegen üzerinde sınır noktası $2^{-1/p} (1, 1)$ olur. 1-normun topu eşkenar dörtgendir, onun duali olan $\infty$-normun topu ise karedir.
+$\mathbb{R}^2$ içinde $p = 1, 1.5, 2, 4$ ve $\infty$ için $p$-normların birim yuvarları, içten dışa doğru. Hepsi eksenlere orijinden 1 uzaklıkta değer. Köşegen üzerinde sınır noktası $2^{-1/p} (1, 1)$ olur. 1-normun yuvarı eşkenar dörtgendir, onun duali olan $\infty$-normun yuvarı ise karedir.
 :::
 
 ## Hölder eşitsizliği
@@ -66,19 +66,19 @@ Maksimum vardır, çünkü normun birim küresi kapalı ve sınırlıdır; opera
 $$ |y^* x| \le \lVert y \rVert_D \, \lVert x \rVert . $$ {#eq:cond-dual-holder}
 @thm:cond-holder gereğince $p$-normun duali $q$-normdur. Yani 1-norm ile $\infty$-norm birbirinin dualidir ve 2-norm kendi dualidir. `TestDualVector` testi, `DualVector` fonksiyonunun $p = 1, 2, 3$ ve $\infty$ için verdiği dual vektörleri kontrol eder.
 
-::: proposition prop:cond-dual-dual (Dualın duali)
+::: proposition prop:cond-dual-dual (Dualin duali)
 Dual normun duali asıl normdur: her $x \in F^n$ için $\lVert x \rVert_{DD} = \lVert x \rVert$. Denk olarak, her $x \ne 0$ vektörünün bir dual vektörü vardır.
 :::
 
 ::: proof
-@eq:cond-dual-holder gereğince $|y^* x| \le \lVert y \rVert_D \, \lVert x \rVert$, dolayısıyla $\lVert x \rVert_{DD} \le \lVert x \rVert$. Öbür eşitsizlik için $x \ne 0$ ve $x_0 = x / \lVert x \rVert$ olsun. Normun birim topu $B$ kapalı ve dışbükeydir, $0$ bir iç noktasıdır ve $x_0$ sınırı üzerindedir. İç noktası olan kapalı dışbükey bir kümenin sınırının her noktasında bir destek hiperdüzlemi vardır [@hornjohnson2013, Kısım 5.5]. Yani $F^n$ üzerinde, her $z \in B$ için $\ell(z) \le \ell(x_0)$ olan sıfırdan farklı bir gerçek doğrusal $\ell$ fonksiyonu vardır. $F^n$ üzerindeki her gerçek doğrusal fonksiyon $\ell(z) = \operatorname{Re}(y^* z)$ biçimindedir ve $\ell(0) = 0 < \ell(x_0)$ olduğundan $y$'yi $\ell(x_0) = 1$ olacak biçimde ölçekleyebiliriz. $z \in B$ için $e^{i\theta} y^* z = |y^* z|$ olacak şekilde $\theta$ seçin. O zaman $e^{i\theta} z \in B$ ve $|y^* z| = \ell(e^{i\theta} z) \le 1$ olur. Yani $\lVert y \rVert_D \le 1$. Ayrıca $|y^* x_0| \le 1$ ve $\operatorname{Re}(y^* x_0) = 1$ olduğundan $y^* x_0 = 1$, $\lVert y \rVert_D = 1$ ve $y^* x = \lVert x \rVert$ olur. Bu $y$, $x$'in bir dual vektörüdür ve $\lVert x \rVert_{DD} \ge \lVert x \rVert$ olduğunu gösterir.
+@eq:cond-dual-holder gereğince $|y^* x| \le \lVert y \rVert_D \, \lVert x \rVert$, dolayısıyla $\lVert x \rVert_{DD} \le \lVert x \rVert$. Öbür eşitsizlik için $x \ne 0$ ve $x_0 = x / \lVert x \rVert$ olsun. Normun birim yuvarı $B$ kapalı ve dışbükeydir, $0$ bir iç noktasıdır ve $x_0$ sınırı üzerindedir. İç noktası olan kapalı dışbükey bir kümenin sınırının her noktasında bir destek hiperdüzlemi vardır [@hornjohnson2013, Kısım 5.5]. Yani $F^n$ üzerinde, her $z \in B$ için $\ell(z) \le \ell(x_0)$ olan sıfırdan farklı bir gerçek doğrusal $\ell$ fonksiyonu vardır. $F^n$ üzerindeki her gerçek doğrusal fonksiyon $\ell(z) = \operatorname{Re}(y^* z)$ biçimindedir ve $\ell(0) = 0 < \ell(x_0)$ olduğundan $y$'yi $\ell(x_0) = 1$ olacak biçimde ölçekleyebiliriz. $z \in B$ için $e^{i\theta} y^* z = |y^* z|$ olacak şekilde $\theta$ seçin. O zaman $e^{i\theta} z \in B$ ve $|y^* z| = \ell(e^{i\theta} z) \le 1$ olur. Yani $\lVert y \rVert_D \le 1$. Ayrıca $|y^* x_0| \le 1$ ve $\operatorname{Re}(y^* x_0) = 1$ olduğundan $y^* x_0 = 1$, $\lVert y \rVert_D = 1$ ve $y^* x = \lVert x \rVert$ olur. Bu $y$, $x$'in bir dual vektörüdür ve $\lVert x \rVert_{DD} \ge \lVert x \rVert$ olduğunu gösterir.
 :::
 
 Örnek: $x = (3, -4, 12)$ vektörünün dual vektörleri 1-norm için $y = (1, -1, 1)$, 2-norm için $y = x/13$ ve $\infty$-norm için $y = (0, 0, 1)$'dir. Dual vektör tek olmak zorunda değildir. $\infty$-norm ve $x = (1, 1)$ için, $0 \le t \le 1$ olan her $y = (t, 1 - t)$ bir dual vektördür.
 
 ## Mutlak ve monoton normlar
 
-$p$-normlar yalnızca elemanların modüllerini görür. Her norm böyle değildir: $M$ tersinir olmak üzere $\lVert x \rVert = \lVert Mx \rVert_2$ bir normdur ve satırları $(1, 1)$ ile $(0, 1)$ olan $M$ için $(1, 1)$ ve $(1, -1)$ noktalarında farklı değerler verir. $|x_i|$ modüllerinden oluşan vektörü $|x|$ ile yazarız ve her $i$ için $|x_i| \le |y_i|$ ise $|x| \le |y|$ yazarız.
+$p$-normlar yalnızca elemanların modüllerini görür. Her norm böyle olmak zorunda değildir: $M$ tersinir olmak üzere $\lVert x \rVert = \lVert Mx \rVert_2$ bir normdur ve satırları $(1, 1)$ ile $(0, 1)$ olan $M$ için $(1, 1)$ ve $(1, -1)$ noktalarında farklı değerler verir. $|x_i|$ modüllerinden oluşan vektörü $|x|$ ile yazarız ve her $i$ için $|x_i| \le |y_i|$ ise $|x| \le |y|$ yazarız.
 
 ::: definition def:cond-absolute-norm (Mutlak ve monoton normlar)
 $F^n$ üzerinde bir norm, her $x$ için $\lVert\, |x| \,\rVert = \lVert x \rVert$ ise **mutlak**tır (absolute). $|x| \le |y|$ olduğunda $\lVert x \rVert \le \lVert y \rVert$ oluyorsa norm **monoton**dur (monotone).
@@ -97,7 +97,7 @@ $F^n$ üzerinde bir norm için aşağıdakiler denktir.
 ::: proof
 (1) ⇒ (2): $x$ ve $|x|$ vektörlerinin modülleri aynıdır, dolayısıyla $|x| \le \big|\, |x| \,\big|$ ve $\big|\, |x| \,\big| \le |x|$ olur; monotonluk, $\lVert x \rVert$ ile $\lVert\, |x| \,\rVert$ arasındaki iki eşitsizliği de verir.
 
-(2) ⇒ (1): norm mutlak olsun ve $|x| \le |y|$ olsun. $x$ ve $y$ yerine $|x|$ ve $|y|$ alalım; bu, normlarını değiştirmez. $|x|$'ten $|y|$'ye, her seferinde bir elemanı artırarak gidebiliriz, bu yüzden bir elemanı artırmanın normu azaltmadığını göstermek yeter. $k$ numaralı eleman dışındaki bütün elemanları sabitleyin ve gerçek $t$ için, $k$ numaralı elemanı $t$ olan vektörün normuna $f(t)$ deyin. $f$ fonksiyonu üçgen eşitsizliği nedeniyle dışbükeydir ve norm mutlak olduğundan çifttir. $t > 0$ olmak üzere $0 \le s \le t$ için $s = \lambda t + (1 - \lambda)(-t)$ yazın; burada $\lambda = (t + s)/(2t)$. O zaman $f(s) \le \lambda f(t) + (1 - \lambda) f(-t) = f(t)$ olur.
+(2) ⇒ (1): norm mutlak olsun ve $|x| \le |y|$ olsun. $x$ ve $y$ yerine $|x|$ ve $|y|$ alalım; bu, normlarını değiştirmez. $|x|$'ten $|y|$'ye, her seferinde bir elemanı artırarak gidebiliriz, bu yüzden bir elemanı artırmanın normu azaltmadığını göstermek yeter. $k$ numaralı eleman dışındaki bütün elemanları sabitleyin ve gerçek $t$ için, $k$ numaralı elemanı $t$ olan vektörün normuna $f(t)$ deyin. $f$ fonksiyonu üçgen eşitsizliği nedeniyle dışbükeydir ve norm mutlak olduğundan çift fonksiyondur. $t > 0$ olmak üzere $0 \le s \le t$ için $s = \lambda t + (1 - \lambda)(-t)$ yazın; burada $\lambda = (t + s)/(2t)$. O zaman $f(s) \le \lambda f(t) + (1 - \lambda) f(-t) = f(t)$ olur.
 
 (1) ⇒ (3): eleman eleman $|Dx| \le \max_i |d_i| \cdot |x|$ olduğundan $\lVert Dx \rVert \le \max_i |d_i| \, \lVert x \rVert$ olur. $|d_k|$ en büyükse $\lVert D e_k \rVert = |d_k| \, \lVert e_k \rVert$ olur, dolayısıyla sınıra ulaşılır.
 

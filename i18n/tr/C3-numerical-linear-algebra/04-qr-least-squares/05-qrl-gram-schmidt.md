@@ -74,10 +74,10 @@ $A \in \mathbb{R}^{m \times n}$ tam sütun rankına sahip olsun, $\kappa = \kapp
 Üç durumda da $\hat{Q} \hat{R} = A + \Delta A$ ve $\lVert \Delta A \rVert_2 \le c_2 u \lVert A \rVert_2$ olur.
 :::
 
-Teoremi ispatlamıyoruz. 1. madde @thm:qrl-mgs-householder teoreminden başlar, 2. ve 3. maddeler sütunlar üzerinden bir tümevarım kullanır. @fig:qrl-orthogonality, $60 \times 12$ matrislerde $\kappa = 10$ ile $10^{14}$ arasında `TestOrthogonality` sayılarıyla üç eğimi gösterir. Klasik Gram-Schmidt, $u \kappa^{2} \approx 10^{-2}$ olan $\kappa = 10^{7}$'ye kadar $u \kappa^{2}$'yi izler. $\kappa = 10^{9}$'dan sonra kaybı 1 mertebesindedir ve hesaplanan sütunlar ortonormal olmaktan çok uzaktır. Değiştirilmiş Gram-Schmidt, aralığın sonuna kadar $u \kappa$'yı izler: kaybı $\kappa = 10^{2}$'de $1.7 \cdot 10^{-14}$, $\kappa = 10^{8}$'de $5.6 \cdot 10^{-9}$'dur. İki kez çalıştırılan klasik biçim ve Householder QR, aralığın her $\kappa$ değeri için $9.5 \cdot 10^{-16}$'nın altında kalır.
+Teoremi ispatlamıyoruz. 1. madde @thm:qrl-mgs-householder teoreminden başlar, 2. ve 3. maddeler sütunlar üzerinden bir tümevarım kullanır. @fig:qrl-orthogonality, $60 \times 12$ matrislerde $\kappa = 10$ ile $10^{14}$ arasında `TestOrthogonality` sayılarıyla üç eğimi gösterir. Klasik Gram-Schmidt, $u \kappa^{2} \approx 10^{-2}$ olan $\kappa = 10^{7}$'ye kadar $u \kappa^{2}$'yi izler. $\kappa = 10^{9}$'dan itibaren kaybı 1 mertebesindedir ve hesaplanan sütunlar ortonormal olmaktan çok uzaktır. Değiştirilmiş Gram-Schmidt, aralığın sonuna kadar $u \kappa$'yı izler: kaybı $\kappa = 10^{2}$'de $1.7 \cdot 10^{-14}$, $\kappa = 10^{8}$'de $5.6 \cdot 10^{-9}$'dur. İki kez çalıştırılan klasik biçim ve Householder QR, aralığın her $\kappa$ değeri için $9.5 \cdot 10^{-16}$'nın altında kalır.
 
 ::: check chk:qrl-gram-schmidt
 1. @alg:qrl-cgs ile @alg:qrl-mgs nerede ayrılır ve hangisi döngünün sonuna kadar $a_j$'nin tamamına ihtiyaç duyar?
 2. @thm:qrl-mgs-householder teoreminin ispatında $\beta_k$ neden 1'dir?
-3. $\kappa$, $10^{2}$'den $10^{8}$'e çıktığında değiştirilmiş Gram-Schmidt'in kaybı kaç kat büyür?
+3. $\kappa$, $10^{2}$'den $10^{8}$'e çıktığında değiştirilmiş Gram-Schmidt'in kaybı kaç katına çıkar?
 :::

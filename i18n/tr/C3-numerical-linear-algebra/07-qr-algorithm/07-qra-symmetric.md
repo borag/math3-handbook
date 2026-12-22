@@ -88,7 +88,7 @@ $n = 16$ için, 31 düğümlü bölme ağacı. Dört düzeydeki birleştirmeler 
 2. $T$ matrisini @eq:qra-dc-split ile bölün ve $T_1'$ ile $T_2'$ matrislerini bu algoritmayla çözün
 3. $D$, $z$ ve $\rho = \beta$ değerlerini @eq:qra-dc-merge ile oluşturun; $\rho < 0$ ise $D$ ve $\rho$ değerlerinin, sonda da özdeğerlerin işaretini değiştirin
 4. $u \lVert T \rVert$ değerinin altındaki $z_i$ değerlerini ve yakın $d_i, d_j$ çiftlerini deflasyonla çıkarın
-5. Kalan her kök için seküler denklemi, ikiye bölmeyle güvenceye alınmış Newton yöntemiyle çözün
+5. kalan her kök için seküler denklemi, ikiye bölmeyle güvenceye alınmış Newton yöntemiyle çözün
 6. $\hat z$ değerini @eq:qra-gu-eisenstat ile ve $w_i \parallel (D - \lambda_i I)^{-1} \hat z$ birim vektörlerini oluşturun
 7. $\lambda_i$ değerlerini ve $Q [w_1, \dots, w_n]$ matrisini sıralı olarak döndürün
 :::

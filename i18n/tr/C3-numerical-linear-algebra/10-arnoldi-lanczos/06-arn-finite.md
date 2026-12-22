@@ -49,7 +49,7 @@ $v_{k + 1}$'in yakınsamış bir Ritz vektörü $y_1 \approx u_1$ boyunca büyü
 
 @fig:arn-ghosts, 30 mertebesindeki Strakoš köşegen matrisi için hayaletleri gösteriyor. Matrisin elemanları şunlardır:
 $$ \lambda_i = 0.1 + \frac{i - 1}{29} (100 - 0.1) \, 0.9^{30 - i} , \qquad i = 1, \dots, 30 . $$
-Özdeğerleri 0.1 yakınında sık, 100 yakınında seyrektir. Kesin aritmetikte süreç $k = 30$ iken $\beta_{30} = 0$ ile durur. Kayan noktalı aritmetikte $\beta_{30}$ sıfır değildir ve süreç sürer. $k = 30$ iken iki Ritz değeri 100'e $10^{-8}$ kadar yakındır, $k = 50$ iken üç, $k = 60$ iken dört, $k = 80$ iken beş tanesi yakındır.
+Özdeğerleri 0.1 yakınında sık, 100 yakınında seyrektir. Kesin aritmetikte süreç $k = 30$ iken $\beta_{30} = 0$ ile durur. Kayan noktalı aritmetikte $\beta_{30}$ sıfır değildir ve süreç sürer. $k = 30$ iken iki Ritz değeri 100'e en çok $10^{-8}$ uzaklıktadır; bu sayı $k = 50$ iken üç, $k = 60$ iken dört, $k = 80$ iken beştir.
 
 ::: figure fig:arn-ghosts {fig=c3-arn-ghosts width=0.85}
 $n = 30$ olan Strakoš köşegen matrisi için, tamamı birlerden oluşan vektörden başlayan kayan noktalı düz Lanczos'un 60'ın üzerindeki Ritz değerleri, $k = 1, \dots, 80$ için. Çizgiler 65.39, 75.44, 86.91 ve 100 özdeğerleridir. Yakınsamış her özdeğerin kopyaları birbiri ardından belirir. $k = 80$ iken en büyük dört özdeğerin $10^{-8}$ içinde 4, 4, 5 ve 5 kopyası vardır ve bunlar sağda yazılıdır.
@@ -68,7 +68,7 @@ Hayaletler özdeğerleri yanlış yapmaz. Paige [@paige1980], küçük bir $\bet
 Go dilindeki `Lanczos` fonksiyonunun `None`, `Full` ve `Selective` kipleri vardır. `TestDiagHundred` testi, tamamı birlerden oluşan vektörden başlayarak $\operatorname{diag}(1, \dots, 100)$ üzerinde 99 adım çalıştırır. `None` ile $V^{\mathsf T} V - I$ matrisinin en büyük elemanı 0.1'i aşar, `Full` ile $10^{-13}$'ün altındadır, `Selective` ile $10^{-6}$'nın altındadır ve her yeni vektör yakınsamış Ritz vektörlerine karşı ortogonalleştirilir. @exr:arn-compute-laplacian kipleri 5 noktalı matris üzerinde karşılaştırır.
 
 ::: check chk:arn-finite
-1. $k$ adımdan sonra bir Ritz çiftinin artığı $10^{-10}$ ve $\lVert A \rVert = 8$ olsun. @eq:arn-paige ve $c = 1$ ile $v_{k + 1}$'in kendi Ritz vektörü boyunca bileşeni yaklaşık en çok ne kadar büyük olabilir?
+1. $k$ adımdan sonra bir Ritz çiftinin artığı $10^{-10}$ ve $\lVert A \rVert = 8$ olsun. @eq:arn-paige ve $c = 1$ ile $v_{k + 1}$'in bu çiftin Ritz vektörü boyunca bileşeni yaklaşık en çok ne kadar büyük olabilir?
 2. Hayalet özdeğer neden kesin aritmetikte olamaz?
 3. Seçici yeniden ortogonalleştirme neden tam yeniden ortogonalleştirmeden daha az vektöre ihtiyaç duyar?
 :::

@@ -13,7 +13,7 @@ Simetrik bir matris için Arnoldi süreci çok sadeleşir. Hessenberg matrisi ü
 ::: proposition prop:arn-lanczos-recurrence (Lanczos indirgeme bağıntısı)
 $A$ simetrik olsun ve Arnoldi süreci $k$ adım boyunca durmadan çalışsın. O zaman $H_k$, köşegeni $\alpha_j = h_{jj}$ olan ve yanında $\beta_j = h_{j + 1, j} = h_{j, j + 1} > 0$ elemanları bulunan simetrik üç köşegenli bir $T_k$ matrisidir ve
 $$ \beta_j v_{j + 1} = A v_j - \alpha_j v_j - \beta_{j - 1} v_{j - 1} \qquad (1 \le j \le k) , $$ {#eq:arn-lanczos}
-burada $\beta_0 v_0 = 0$.
+olur; burada $\beta_0 v_0 = 0$ alınır.
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ Bir adım, $j$ ne olursa olsun, bir çarpıma ve yaklaşık $9n$ flop'a mal olur
 
 $A = \sum_{i} \lambda_i u_i u_i^{\mathsf T}$ olsun, burada $u_i$ ortonormal özvektörlerdir ve $v_1$ bir birim vektördür. $f$ ve $g$ polinomları için şunu yazalım:
 $$ \langle f, g \rangle = v_1^{\mathsf T} f(A) \, g(A) \, v_1 = \sum_{i = 1}^{n} w_i f(\lambda_i) g(\lambda_i) , \qquad w_i = (u_i^{\mathsf T} v_1)^{2} . $$ {#eq:arn-spectral-measure}
-Bu, ayrık bir ölçünün iç çarpımıdır; $A$ ve $v_1$ için spektral ölçüdür. $\lambda_i$ noktasına $w_i$ ağırlığını koyar ve ağırlıkları toplamı $\lVert v_1 \rVert^{2} = 1$ eder.
+Bu, ayrık bir ölçünün iç çarpımıdır; $A$ ve $v_1$ için spektral ölçüdür. $\lambda_i$ noktasına $w_i$ ağırlığını koyar ve ağırlıklarının toplamı $\lVert v_1 \rVert^{2} = 1$ eder.
 
 $\pi_j(t) = \det(t I - T_j)$ olsun, $\pi_0 = 1$. Determinantı son satırı boyunca açarsak şu bağıntıyı buluruz:
 $$ \pi_j(t) = (t - \alpha_j) \, \pi_{j - 1}(t) - \beta_{j - 1}^{2} \, \pi_{j - 2}(t) , $$ {#eq:arn-pi-recurrence}
@@ -58,7 +58,7 @@ Dolayısıyla Lanczos vektörlerinin ortonormalliği, $i \ne j$ için $\langle \
 
 ## Gauss kuadratürü olarak Lanczos
 
-$T_k = S \Theta S^{\mathsf T}$ yazalım, burada $\Theta = \operatorname{diag}(\theta_1, \dots, \theta_k)$ ve $S$ ortogonaldir. $s_{1i}$, $S$ matrisinin $i$. sütununun ilk elemanı olsun. $\theta_i$ Ritz değerleri $\pi_k$ polinomunun köklerdir ve bunlar C1'deki Gauss kuralının düğümleridir.
+$T_k = S \Theta S^{\mathsf T}$ yazalım, burada $\Theta = \operatorname{diag}(\theta_1, \dots, \theta_k)$ ve $S$ ortogonaldir. $s_{1i}$, $S$ matrisinin $i$. sütununun ilk elemanı olsun. $\theta_i$ Ritz değerleri $\pi_k$ polinomunun kökleridir ve bunlar C1'deki Gauss kuralının düğümleridir.
 
 ::: theorem thm:arn-gauss-quadrature (Lanczos ve Gauss kuadratürü)
 $A$ simetrik olsun ve Lanczos süreci $v_1$ birim vektöründen başlayıp $\beta_1, \dots, \beta_{k - 1} > 0$ ile $k$ adım çalışsın. O zaman derecesi en çok $2k - 1$ olan her $p$ polinomu için
@@ -71,7 +71,7 @@ Sağ taraf, @eq:arn-spectral-measure spektral ölçüsü için $k$ düğümlü G
 $$ v_1^{\mathsf T} A^{m} v_1 = (A^{a} v_1)^{\mathsf T} (A^{b} v_1) = e_1^{\mathsf T} T_k^{a} V_k^{\mathsf T} \bigl( V_k T_k^{b} e_1 + c' v_{k + 1} \bigr) = e_1^{\mathsf T} T_k^{m} e_1 , $$
 burada $b = k$ olmadıkça $c' = 0$'dır. @eq:arn-gauss içindeki iki taraf da $p$ bakımından doğrusaldır, bu yüzden ilk eşitlik geçerlidir. İkincisi için $e_1^{\mathsf T} p(T_k) e_1 = e_1^{\mathsf T} S p(\Theta) S^{\mathsf T} e_1 = \sum_i s_{1i}^{2} p(\theta_i)$.
 
-$\theta_i$ düğümleri, ölçünün $k$. dereceden ortogonal polinomu olan $\pi_k$ polinomunun köklerdir. Kural, derecesi $k$'dan küçük her polinomu kesin olarak integre eder, yani bu düğümlerle kurulan interpolasyon kuralıdır. Bu da @def:qdr-gauss içindeki Gauss kuralıdır.
+$\theta_i$ düğümleri, ölçünün $k$. dereceden ortogonal polinomu olan $\pi_k$ polinomunun kökleridir. Kural, derecesi $k$'dan küçük her polinomu kesin olarak integre eder, yani bu düğümlerle kurulan interpolasyon kuralıdır. Bu da @def:qdr-gauss içindeki Gauss kuralıdır.
 :::
 
 $s_{1i}^{2}$ ağırlıkları pozitiftir ve her Gauss kuralında olduğu gibi toplamları $\lVert S^{\mathsf T} e_1 \rVert^{2} = 1$ eder. Kural $2k - 1$ dereceye kadar kesindir, daha yüksek derecede değil. $p = \pi_k^{2}$ için @eq:arn-gauss içindeki sağ taraf 0'dır, sol taraf ise $(\beta_1 \cdots \beta_k)^{2}$ değerindedir (@exr:arn-gauss-degree). @fig:arn-gauss, $A = \operatorname{diag}(1, \dots, 20)$ ve elemanları eşit olan $v_1$ için kuralı gösterir; burada spektral ölçü, 1'den 20'ye kadar her tam sayıya $1/20$ ağırlığını koyar. Beş adımla kural, $j \le 9$ için $v_1^{\mathsf T} A^{j} v_1$ değerini yuvarlama hatası düzeyinde, $j = 10$ için $1.05 \cdot 10^{-5}$ bağıl hatayla verir.

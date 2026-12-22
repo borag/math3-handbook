@@ -15,7 +15,7 @@ $f_0 \ge f_1 \ge \dots \ge f_{n - 1} > 0$ olsun ve $\lambda_1, \dots, \lambda_n$
 ::: proof
 $g \in \mathbb{R}^n$ vektörünün elemanları $j < n$ için $g_j = (f_{j - 1}^2 - f_j^2)^{1/2}$ ve $g_n = f_{n - 1}$ olsun. O zaman $\sum_{j > k} g_j^2 = f_k^2$ olur. $w_1, \dots, w_n$, bir ortogonal $W$ matrisinin sütunları olsun ve $b = W g$ alalım.
 
-Önce neye ihtiyacımız olduğunu gösterelim. $A$'nın tekil olmadığını ve $j = 1, \dots, n - 1$ için $A^j b = w_j$ olduğunu varsayalım. O zaman $k < n$ için $A \mathcal{K}_k(A, b)$ uzayını $w_1, \dots, w_k$ gerer. $x \in \mathcal{K}_k$ olmak üzere $b - A x$ artığı en küçük değerini, $A x$ vektörü $b$'nin bu germe üzerine ortogonal izdüşümü olduğunda alır. Bu yüzden $r_k = \sum_{j > k} g_j w_j$ ve $\lVert r_k \rVert = f_k$ olur.
+Önce neye ihtiyacımız olduğunu gösterelim. $A$'nın tekil olmadığını ve $j = 1, \dots, n - 1$ için $A^j b = w_j$ olduğunu varsayalım. O zaman $k < n$ için $A \mathcal{K}_k(A, b)$ uzayını $w_1, \dots, w_k$ gerer. $x \in \mathcal{K}_k$ olmak üzere $b - A x$ artığı en küçük değerini, $A x$ vektörü $b$'nin bu vektörlerin gerdiği uzay üzerine ortogonal izdüşümü olduğunda alır. Bu yüzden $r_k = \sum_{j > k} g_j w_j$ ve $\lVert r_k \rVert = f_k$ olur.
 
 Şimdi $A$'yı kuralım. $\chi(z) = z^n + a_{n - 1} z^{n - 1} + \dots + a_0 = \prod_i (z - \lambda_i)$ olsun; böylece $a_0 = (-1)^n \prod_i \lambda_i \ne 0$ olur. $g_n \ne 0$ olduğu için $b, w_1, \dots, w_{n - 1}$ vektörleri $\mathbb{R}^n$ uzayının bir tabanıdır. $A$'yı bu tabanda şöyle tanımlayalım:
 $$ A b = w_1 , \qquad A w_j = w_{j + 1} \ (j < n - 1) , \qquad A w_{n - 1} = -a_0 b - \sum_{i = 1}^{n - 1} a_i w_i . $$
@@ -27,10 +27,10 @@ O zaman $j < n$ için $A^j b = w_j$ olur ve $A^n b = -a_0 b - \sum_{i \ge 1} a_i
 @fig:gmr-any-curve, aynı özdeğerlere sahip iki eğriyi gösteriyor. Biri beş adım boyunca 1'de, dört adım boyunca $0.5$'te kalır. Öbürü $0.3^k$ gibi düşer. GMRES ikisini de $10^{-7}$ doğrulukla yeniden üretir. $[1, 10]$ aralığında Chebyshev polinomu $\min_p \max_i \lvert p(\lambda_i) \rvert \le 2 \cdot 0.52^k$ verir ve bu değer $k = 8$ için $0.0106$'dır. Birinci matriste $\lVert r_8 \rVert = 0.5$ olduğundan, @thm:gmr-diagonalizable gereğince $\kappa(X)$ değeri en az 47'dir.
 
 ::: figure fig:gmr-any-curve {fig=c3-gmr-any-curve width=0.85}
-$1, 2, \dots, 10$ özdeğerlerine sahip, @thm:gmr-any-curve ispatındaki gibi kurulmuş, mertebesi 10 olan iki matris. Boş daireler öngörülen artıkları, çizgiler ise GMRES'in hesapladığı artıkları birleştirir. İkisi de 10. adımda 0'a ulaşır.
+$1, 2, \dots, 10$ özdeğerlerine sahip, @thm:gmr-any-curve ispatındaki gibi kurulmuş, mertebesi 10 olan iki matris. Boş daireler önceden belirlenen artıkları gösterir, çizgiler ise GMRES'in hesapladığı artıkları birleştirir. İkisi de 10. adımda 0'a ulaşır.
 :::
 
-Demek ki yalnızca özdeğerleri kullanan bir GMRES sınırı her matris için geçerli olamaz. Sınır ayrıca $\kappa(X)$ değerini ya da normallikten sapmayı gören $W(A)$ veya $\Lambda_\varepsilon(A)$ gibi bir kümeyi de kullanmalıdır. Teorem, $f_0 = \dots = f_{n - 1}$ durumuna da izin verir: GMRES, $n$. adıma kadar hiç ilerleme kaydetmeyebilir. Arioli, Pták ve Strakoš, verilen bir eğriye ve verilen özdeğerlere sahip bütün $A$, $b$ çiftlerini tanımlar [@arioli1998]. @sec:gmr-restart bunu yapan basit bir matris verir.
+Demek ki yalnızca özdeğerleri kullanan bir GMRES sınırı bütün matrisler için geçerli olamaz. Sınır ayrıca $\kappa(X)$ değerini ya da normallikten sapmayı gören $W(A)$ veya $\Lambda_\varepsilon(A)$ gibi bir kümeyi de kullanmalıdır. Teorem, $f_0 = \dots = f_{n - 1}$ durumuna da izin verir: GMRES, $n$. adıma kadar hiç ilerleme kaydetmeyebilir. Arioli, Pták ve Strakoš, verilen bir eğriye ve verilen özdeğerlere sahip bütün $A$, $b$ çiftlerini betimler [@arioli1998]. @sec:gmr-restart bunu yapan basit bir matris verir.
 
 ::: check chk:gmr-any-curve
 1. $A \mathcal{K}_k(A, b)$ uzayını $w_1, \dots, w_k$ gerdiğinde neden $\lVert r_k \rVert = f_k$ olur?

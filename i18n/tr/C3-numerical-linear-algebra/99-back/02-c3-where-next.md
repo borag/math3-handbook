@@ -10,7 +10,7 @@ Artık bir vektörün, bir matrisin ve bir hatanın büyüklüğünü ölçebili
 
 ## C10 Sayısal KDD
 
-Bölüm 8, 9, 12 ve 13'ün model problemi, kare bir ızgara üzerindeki ayrık Laplasyendir. C10, sonlu farklar, sonlu elemanlar ve spektral yöntemlerle birçok kısmi diferansiyel denklemden böyle sistemler kurar ve çözümlerinin denklemin çözümüne yakınsadığını ispatlar. Ayrık sistemi ele alan bölümü, bu sistemleri eşlenik gradyan yöntemi ve çoklu ızgara ile çözer. Çoklu ızgara bu kitabın Bölüm 9 ve 13'ünde anılır ve ızgaranın boyutuyla büyümeyen bir adım sayısı verir. Bölüm 13'ün eyer noktası sistemleri C10'da karma sonlu eleman yöntemleri olarak geri gelir. C10 için bu kitabın yanında N11 Eliptik Denklemler de gerekir.
+Bölüm 8, 9, 12 ve 13'ün model problemi, kare bir ızgara üzerindeki ayrık Laplasyendir. C10, sonlu farklar, sonlu elemanlar ve spektral yöntemlerle birçok kısmi diferansiyel denklemden böyle sistemler kurar ve çözümlerinin denklemin çözümüne yakınsadığını ispatlar. Ayrık sistemi ele alan bölümü, bu sistemleri eşlenik gradyan yöntemi ve çok ızgaralı yöntemle çözer. Çok ızgaralı yöntem bu kitabın Bölüm 9 ve 13'ünde anılır ve ızgaranın boyutuyla büyümeyen bir adım sayısı verir. Bölüm 13'ün eyer noktası sistemleri C10'da karma sonlu eleman yöntemleri olarak geri gelir. C10 için bu kitabın yanında N11 Eliptik Denklemler de gerekir.
 
 ## C5 Veri Analizi
 
@@ -18,7 +18,7 @@ Bir veri tablosu bir matristir ve C5'in yöntemleri, bu kitabın ayrışımları
 
 ## C6 Sinyal İşleme
 
-Bir filtre, yapısı olan bir matristir: bir Toeplitz matrisi ya da hızlı Fourier dönüşümünün köşegenleştirdiği bir dolaşımlı matris. C6 bu yapıları kullanarak bir filtreyi $O(n \log n)$ işlemle uygular. Filtre tasarlamak ve gürültüyü gidermek için Bölüm 4 ve 5'teki en küçük kareleri ve tekil değer ayrışımını kullanır. Doruk noktası olan, seyrek bir vektörün $\ell_1$ minimizasyonuyla kesin olarak geri elde edilmesi, satırlardan çok daha fazla sütunu olan bir matrisin tekil değerlerini ve Bölüm 5'in sınırlarını gerektirir. C6 dördüncü yılın kitabıdır ve bu kitabın yanında N8 Fourier Analizi de gerekir.
+Bir filtre, yapısı olan bir matristir: bir Toeplitz matrisi ya da hızlı Fourier dönüşümünün köşegenleştirdiği bir dolaşımlı matris. C6 bu yapıları kullanarak bir filtreyi $O(n \log n)$ işlemle uygular. Filtre tasarlamak ve gürültüyü gidermek için Bölüm 4 ve 5'teki en küçük kareleri ve tekil değer ayrışımını kullanır. Dönüm noktası olan, seyrek bir vektörün $\ell_1$ minimizasyonuyla kesin olarak geri elde edilmesi, satırlardan çok daha fazla sütunu olan bir matrisin tekil değerlerini ve Bölüm 5'in sınırlarını gerektirir. C6 dördüncü yılın kitabıdır ve bu kitabın yanında N8 Fourier Analizi de gerekir.
 
 ## C26 Rastgele Sayısal Doğrusal Cebir
 

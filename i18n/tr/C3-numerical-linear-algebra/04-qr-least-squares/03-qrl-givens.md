@@ -19,7 +19,7 @@ $G(i, k) A$ çarpımı, $A$'nın yalnızca $i$ ve $k$ numaralı satırlarını d
 $$ r = \pm \sqrt{a^{2} + b^{2}} , \qquad c = \frac{a}{r} , \qquad s = \frac{b}{r} $$ {#eq:qrl-givens-cs}
 seçimi $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$ sonucunu verir, çünkü $c a + s b = (a^{2} + b^{2})/r = r$ ve $-s a + c b = (-b a + a b)/r = 0$. $(a, b) = (3, 4)$ için bu, $c = \tfrac35$, $s = \tfrac45$ ve $r = 5$ demektir.
 
-Bir dönme ile bir yansıma $(3, 4)$'ü $(5, 0)$'a gönderebilir, ama bunlar farklı dönüşümlerdir. Aynası $(-1, 2)$'ye ortogonal olan $\begin{pmatrix} 0.6 & 0.8 \\ 0.8 & -0.6 \end{pmatrix}$ yansımasının determinantı $-1$'dir ve düzlemin yönünü tersine çevirir. Dönmenin determinantı $c^{2} + s^{2} = 1$'dir ve yönü korur.
+Hem bir dönme hem de bir yansıma $(3, 4)$'ü $(5, 0)$'a gönderebilir, ama bunlar farklı dönüşümlerdir. Aynası $(-1, 2)$'ye ortogonal olan $\begin{pmatrix} 0.6 & 0.8 \\ 0.8 & -0.6 \end{pmatrix}$ yansımasının determinantı $-1$'dir ve düzlemin yönünü tersine çevirir. Dönmenin determinantı $c^{2} + s^{2} = 1$'dir ve yönü korur.
 
 ## c ve s'yi taşma olmadan hesaplamak
 
@@ -45,11 +45,11 @@ $\lvert a \rvert \ll \lvert b \rvert$ olduğunda $t$ bölümü alttan taşabilir
 
 ## Dönmelerle QR
 
-Dönmeler, dolu bir $m \times n$ matrisi baştaki mertebeye kadar $3 m n^{2} - n^{3}$ flop ile üçgen biçime indirger. Bu, Householder QR'nin bir buçuk katıdır. Köşegenin altındaki elemanların çoğu zaten sıfır olduğunda, örneğin Bölüm 7'deki QR algoritmasının üzerinde çalıştığı biçim olan bir Hessenberg matrisinde, dönmeler kazandırır.
+Dönmeler, dolu bir $m \times n$ matrisi baş mertebeye kadar $3 m n^{2} - n^{3}$ flop ile üçgen biçime indirger. Bu, Householder QR'nin bir buçuk katıdır. Köşegenin altındaki elemanların çoğu zaten sıfır olduğunda, örneğin Bölüm 7'deki QR algoritmasının üzerinde çalıştığı biçim olan bir Hessenberg matrisinde, dönmeler kazandırır.
 
 $n$ mertebeli bir üst Hessenberg matrisi $H$'yi ayrıştırmak için $k$ numaralı dönme $k$ ve $k + 1$ numaralı satırlara etki eder ve $(k + 1, k)$ elemanını sıfır yapar:
 $$ G_{n - 1} \cdots G_2 G_1 H = R , \qquad H = G_1^{\mathsf T} G_2^{\mathsf T} \cdots G_{n - 1}^{\mathsf T} R = Q R . $$ {#eq:qrl-hessenberg-qr}
-$k$ numaralı dönmenin maliyeti $6 (n - k + 1)$ flop'tur. Bu yüzden ayrışımın maliyeti baştaki mertebeye kadar $3 n^{2}$ flop'tur. Dolu bir matrisin Householder QR'si için bu, $\tfrac43 n^{3}$'tür. `HessenbergQR` fonksiyonu $R$'yi ve $(c_k, s_k)$ çiftlerini döndürür. `TestHessenbergQR` testi, 8 mertebeli rastgele bir Hessenberg matrisini 7 dönmeyle ayrıştırır ve $\lVert H - Q R \rVert_F / \lVert H \rVert_F = 1.7 \cdot 10^{-16}$ bulur.
+$k$ numaralı dönmenin maliyeti $6 (n - k + 1)$ flop'tur. Bu yüzden ayrışımın maliyeti baş mertebeye kadar $3 n^{2}$ flop'tur. Dolu bir matrisin Householder QR'si için bu, $\tfrac43 n^{3}$'tür. `HessenbergQR` fonksiyonu $R$'yi ve $(c_k, s_k)$ çiftlerini döndürür. `TestHessenbergQR` testi, 8 mertebeli rastgele bir Hessenberg matrisini 7 dönmeyle ayrıştırır ve $\lVert H - Q R \rVert_F / \lVert H \rVert_F = 1.7 \cdot 10^{-16}$ bulur.
 
 $R Q = R G_1^{\mathsf T} \cdots G_{n - 1}^{\mathsf T}$ çarpımı yine bir üst Hessenberg matrisidir. Sağdaki $G_k^{\mathsf T}$ dönmesi $k$ ve $k + 1$ numaralı sütunları birleştirir, bu yüzden sıfırdan farklı bir eleman yalnızca $(k + 1, k)$ konumunda oluşabilir. Bu, Bölüm 7'deki QR algoritmasının adımıdır ve bir Hessenberg matrisinde $O(n^{2})$ flop'a mal olur.
 

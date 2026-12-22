@@ -34,7 +34,7 @@ $$ \frac{\lVert \hat{y} - y \rVert}{\lVert y \rVert} \le \kappa \, \varepsilon +
 :::
 
 ::: proof
-Kalanlı Taylor teoremine göre, $x$ çevresinde bir top ve bir $K$ sabiti vardır; öyle ki top içindeki her $x + h$ için $\lVert f(x + h) - f(x) - J h \rVert \le K \lVert h \rVert^2$ olur. Yeterince küçük $\varepsilon$ için $x + \Delta x$ noktası topun içinde kalır. O zaman şunu buluruz:
+Kalanlı Taylor teoremine göre, $x$ çevresinde bir yuvar ve bir $K$ sabiti vardır; öyle ki yuvar içindeki her $x + h$ için $\lVert f(x + h) - f(x) - J h \rVert \le K \lVert h \rVert^2$ olur. Yeterince küçük $\varepsilon$ için $x + \Delta x$ noktası yuvarın içinde kalır. O zaman şunu buluruz:
 $$ \lVert \hat{y} - y \rVert \le \lVert f(x + \Delta x) - f(x) \rVert + \lVert \Delta y \rVert \le \lVert J \rVert \, \lVert \Delta x \rVert + K \lVert \Delta x \rVert^2 + \varepsilon' \lVert y \rVert . $$
 $\lVert \Delta x \rVert \le \varepsilon \lVert x \rVert$ eşitsizliğini yerine koyun ve $\lVert y \rVert = \lVert f(x) \rVert$ ile bölün. Bu, $C = K \lVert x \rVert^2 / \lVert f(x) \rVert$ ile @eq:bks-forward-from-backward eşitsizliğini verir.
 :::

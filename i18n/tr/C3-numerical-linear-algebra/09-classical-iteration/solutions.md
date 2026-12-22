@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:cit-opening
 1. Burada $h = 1/4$ olduğundan en büyük özdeğer $\cos(\pi/4) = 0.7071$, en küçük özdeğer $-0.7071$'dir.
 2. $\rho_J = \cos(\pi/64)$ ve $6 \ln 10 / (-\ln \cos(\pi/64)) \approx 11\,463$ adım gerekir. Bu, $m = 31$ için gereken 2863 adımın yaklaşık 4 katıdır.
-3. $\rho(G_{GS}) = \rho(G_J)^{2}$ olduğundan $-\ln \rho$ iki kat büyüktür.
+3. $\rho(G_{GS}) = \rho(G_J)^{2}$ olduğundan $-\ln \rho$ Jacobi'dekinin iki katıdır.
 :::
 
 ::: answer chk:cit-m-matrices
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:cit-ssor
 1. $\omega = 1$ için.
 2. $U = L^{\mathsf T}$ olduğunda $M = (D - \omega L) D^{-1} (D - \omega U) / (\omega(2 - \omega))$ simetriktir.
-3. Pürüzsüz kısım, yani $k$ ve $l$ değerleri küçük olan özvektörler boyunca.
+3. Pürüzsüz kısım, yani hatanın $k$ ve $l$ değerleri küçük olan özvektörler boyunca kısmı.
 :::
 
 ## Alıştırmalar

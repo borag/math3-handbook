@@ -37,7 +37,7 @@ Bir eleman tam sadeleşmeyle de 0 olabilir ve desen bunu önceden kestiremez. Bu
 Rose, Tarjan ve Lueker'in bir teoremi, $L$ matrisinin yapısını doğrudan $A$ matrisinin çizgesinden okur [@rose1976].
 
 ::: lemma lem:spm-elimination-path (Yok etme çizgelerinin ayrıtları)
-$0 \le k < u, w$ olsun. O zaman $\{u, w\}$, $G_k$ çizgesinin bir ayrıtıdır ancak ve ancak $G(A)$ çizgesinde $u$'dan $w$'ya, bütün iç köşeleri en çok $k$ olan bir yol varsa.
+$0 \le k < u, w$ olsun. O zaman $\{u, w\}$, ancak ve ancak $G(A)$ çizgesinde $u$'dan $w$'ya, bütün iç köşeleri en çok $k$ olan bir yol varsa $G_k$ çizgesinin bir ayrıtıdır.
 :::
 
 ::: proof
@@ -49,7 +49,7 @@ Tersine, iç köşeleri en çok $k$ olan, $u$'dan $w$'ya bir yol alalım. $k$ bu
 :::
 
 ::: theorem thm:spm-fill-path (Dolgu yolu teoremi)
-$i > j$ olsun. O zaman $l_{ij} \ne 0$ olur ancak ve ancak $G(A)$ çizgesinde $i$'den $j$'ye, bütün iç köşeleri $j$'den küçük olan bir yol varsa.
+$i > j$ olsun. O zaman ancak ve ancak $G(A)$ çizgesinde $i$'den $j$'ye, bütün iç köşeleri $j$'den küçük olan bir yol varsa $l_{ij} \ne 0$ olur.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ Tanım gereği $l_{ij} \ne 0$, $\{i, j\}$ ayrıtının $G_{j-1}$ içinde olması
 Böyle bir yola dolgu yolu diyoruz. $G(A)$ çizgesinin bir ayrıtı da bir dolgu yoludur, bu yüzden $A$ matrisinin her sıfır olmayan elemanı $L$ matrisinde de sıfır olmayan kalır. @fig:spm-fill-path içindeki resim bir örnek gösterir.
 
 ::: figure fig:spm-fill-path {fig=c3-spm-fill-path width=0.85}
-(a) @fig:spm-graph içindeki çizgede $8, 1, 2, 3, 4$ yolunun (renkli) iç köşeleri 1, 2 ve 3'tür ve hepsi 4'ten küçüktür. Bu yüzden $a_{84} = 0$ olsa da $l_{84} \ne 0$ olur. (b) $L$ matrisinin yapısı: $A$ matrisinin elemanları siyah, 7 dolgu elemanı renkli gösterilmiştir. $(8, 4)$ elemanı çerçevelidir. 7 ile 5'i 5'ten küçük köşelerden geçerek birleştiren bir yol yoktur ve $l_{75} = 0$ olur.
+(a) @fig:spm-graph içindeki çizgede $8, 1, 2, 3, 4$ yolunun (vurgulu) iç köşeleri 1, 2 ve 3'tür ve hepsi 4'ten küçüktür. Bu yüzden $a_{84} = 0$ olsa da $l_{84} \ne 0$ olur. (b) $L$ matrisinin yapısı: $A$ matrisinin elemanları siyah, 7 dolgu elemanı renkli gösterilmiştir. $(8, 4)$ elemanı çerçevelidir. 7 ile 5'i 5'ten küçük köşelerden geçerek birleştiren bir yol yoktur ve $l_{75} = 0$ olur.
 :::
 
 ## Seyrek ayrışımın maliyeti
@@ -71,7 +71,7 @@ $$1 + (c_j - 1) + (c_j - 1)c_j = c_j^{2}$$
 flop eder ve ayrışımın maliyeti $W = \sum_j c_j^{2}$ flop olur. Bu, yoğun bir matris için yaklaşık $n^{3}/3$'tür.
 
 ::: proposition prop:spm-band-grid (Izgaranın bant sırası)
-$A$, doğal sırada $k \times k$ ızgaranın 5 noktalı matrisi olsun, $k \ge 2$ ve $n = k^{2}$ olsun. $i > j$ için $l_{ij} \ne 0$ olur ancak ve ancak $i - j \le k$ ise ve ikili, ızgaranın ilk satırında aralarındaki uzaklık en az 2 olan iki nokta değilse. Böylece şu sonuç çıkar:
+$A$, doğal sırada $k \times k$ ızgaranın 5 noktalı matrisi olsun, $k \ge 2$ ve $n = k^{2}$ olsun. $i > j$ için, ancak ve ancak $i - j \le k$ ise ve ikili, ızgaranın ilk satırında aralarındaki uzaklık en az 2 olan iki nokta değilse $l_{ij} \ne 0$ olur. Böylece şu sonuç çıkar:
 
 $$\operatorname{nnz}(L) = k^{3} + k - 1,$$ {#eq:spm-band-count}
 

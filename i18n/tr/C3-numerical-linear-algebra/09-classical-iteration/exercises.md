@@ -83,7 +83,7 @@ $0 < \lambda_{\mathrm{lo}} < \lambda_{\mathrm{hi}}$ olsun. @eq:cit-chebyshev-p i
 :::
 
 ::: exercise exr:cit-ordering-vector {level=4 source=young1954}
-Young, bir tam sayı vektörü $\gamma$ için şu koşulları verdi: $i \ne j$ iken $a_{ij} \ne 0$ ise $\lvert \gamma_i - \gamma_j \rvert = 1$ olsun; ayrıca $j < i$ iken $\gamma_j = \gamma_i - 1$, $j > i$ iken $\gamma_j = \gamma_i + 1$ olsun. Böyle bir vektöre $A$'nın sıralama vektörü dedi. Sıralama vektörü olan bir matrisin tutarlı sıralı olduğunu gösterin. L biçimli bir ızgara karesi bölgesinin doğal sırayla 5 noktalı matrisi için bir sıralama vektörü bulun ve böyle bir bölge için $\omega_{\mathrm{opt}}$ değerini bir programla hesaplayın.
+Young, bir tam sayı vektörü $\gamma$ için şu koşulları verdi: $i \ne j$ iken $a_{ij} \ne 0$ ise $\lvert \gamma_i - \gamma_j \rvert = 1$ olsun; ayrıca $j < i$ iken $\gamma_j = \gamma_i - 1$, $j > i$ iken $\gamma_j = \gamma_i + 1$ olsun. Böyle bir vektöre $A$'nın sıralama vektörü dedi. Sıralama vektörü olan bir matrisin tutarlı sıralı olduğunu gösterin. Izgara karelerinden oluşan L biçimli bir bölgenin doğal sırayla 5 noktalı matrisi için bir sıralama vektörü bulun ve böyle bir bölge için $\omega_{\mathrm{opt}}$ değerini bir programla hesaplayın.
 :::
 
 ::: exercise exr:cit-strict-comparison {level=4 source=varga2000}

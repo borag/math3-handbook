@@ -40,11 +40,11 @@ $A$'nın her özdeğeri, $c_1, \dots, c_m > 0$ merkezlerinden biri için $\lvert
 $q(\lambda) = \prod_{i = 1}^{m} (1 - \lambda / c_i) \in \mathcal{P}_m^0$ alın. $c_i$ yakınındaki bir özdeğerde $i$ numaralı çarpan en çok $\delta$ büyüklüğündedir, diğerleri ise en çok $C$ verir. @eq:cgm-minmax eşitsizliğini uygulayın.
 :::
 
-Her sıkı küme neredeyse tek bir özdeğer gibi davranır. Bu yüzden $m$ küme, hatanın $C\delta$ çarpanı kadar azalması için yaklaşık $m$ adıma mal olur. @fig:cgm-outliers içinde dört küme 16 adım ister. Yaklaşık aynı $\kappa$ değerine sahip tek bir aralık ise 29 adım ister.
+Her sıkı küme neredeyse tek bir özdeğer gibi davranır. Bu yüzden $m$ küme, hatanın her $C\delta$ katına inmesi için yaklaşık $m$ adıma mal olur. @fig:cgm-outliers içinde dört küme 16 adım ister. Yaklaşık aynı $\kappa$ değerine sahip tek bir aralık ise 29 adım ister.
 
 ## Süperlineer yakınsama
 
-@fig:cgm-opening içindeki model problemin aykırı değeri yoktur, yine de CG hızlanır. Nedeni @eq:cgm-ritz-poly eşitliğidir. Uçlardaki Ritz değerleri önce yakınsar (@thm:arn-kaniel-paige, alt uçta $-A$'ya uygulanır). Bir Ritz değeri $\theta$, $\lambda_1$'e yaklaştığında $p_k$'nın $1 - \lambda/\theta$ çarpanı $\lambda_1$'i @eq:cgm-weighted içinden neredeyse tamamen çıkarır. Bu andan sonra CG, en küçük özdeğer $\lambda_2$ imiş gibi davranır.
+@fig:cgm-opening içindeki model problemin aykırı değeri yoktur, yine de CG hızlanır. Nedeni @eq:cgm-ritz-poly eşitliğidir. Uçlardaki Ritz değerleri önce yakınsar (@thm:arn-kaniel-paige, alt uçta $-A$'ya uygulanır). Bir Ritz değeri $\theta$, $\lambda_1$'e yaklaştığında $p_k$'nin $1 - \lambda/\theta$ çarpanı $\lambda_1$'i @eq:cgm-weighted içinden neredeyse tamamen çıkarır. Bu andan sonra CG, en küçük özdeğer $\lambda_2$ imiş gibi davranır.
 
 A. van der Sluis ve H. A. van der Vorst bunu kesin hâle getirdi [@vandersluisvandervorst1986]. Sonuçları sözle şöyle başlar: en küçük Ritz değerinin $\lambda_1$'e yakın olduğu bir $k$ adımı alın. Bu adımdan sonra hata yaklaşık olarak en az, $\lambda_1$'i içermeyen bir matris için $e_k$'den başlatılan CG'nin hatası kadar hızlı azalır. İkisi arasındaki çarpan, Ritz değeri $\lambda_1$'e yaklaştıkça 1'e gider. Aynı sonuç her iki uçtaki birkaç özdeğer için de geçerlidir. Böylece etkin koşul sayısı $\lambda_n / \lambda_{j + 1}$ adım adım düştükçe hız artar.
 

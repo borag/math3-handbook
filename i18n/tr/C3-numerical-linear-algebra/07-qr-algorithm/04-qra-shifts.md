@@ -13,7 +13,7 @@ Kaydırmalı @eq:qra-step adımı, son satırın $s$ kaydırmasıyla ters yinele
 Rayleigh kaydırması $s = h_{nn} = e_n^{\mathsf T} H e_n$ değeridir, yani $e_n$'nin Rayleigh bölümüdür. $h_{n, n - 1}$ küçük olduğunda $e_n^{\mathsf T}$ yaklaşık olarak bir sol özvektördür ve $h_{nn}$ yaklaşık olarak onun özdeğeridir.
 
 ::: theorem thm:qra-rayleigh-quadratic (Rayleigh kaydırması karesel yakınsar)
-$H$, mertebesi $n$ olan bir üst Hessenberg matrisi olsun. $s = h_{nn}$ ve $\varepsilon = \lvert h_{n, n - 1} \rvert$ olsun. $H_{11}$, mertebesi $n - 1$ olan baş asal alt matris olsun ve $H_{11} - s I$ matrisinin en küçük tekil değeri $\delta > 0$ olsun. O zaman @eq:qra-step adımı şunu verir:
+$H$, mertebesi $n$ olan bir üst Hessenberg matrisi olsun. $s = h_{nn}$ ve $\varepsilon = \lvert h_{n, n - 1} \rvert$ olsun. $H_{11}$, mertebesi $n - 1$ olan baştaki esas alt matris olsun ve $H_{11} - s I$ matrisinin en küçük tekil değeri $\delta > 0$ olsun. O zaman @eq:qra-step adımı şunu verir:
 $$ \lvert h'_{n, n - 1} \rvert \le \frac{\varepsilon^{2} \lVert H(1{:}n{-}1, n) \rVert_2}{\delta^{2}} . $$ {#eq:qra-rayleigh-bound}
 $H$ simetrik üç köşegenli ise $\lvert h'_{n, n - 1} \rvert \le \varepsilon^{3} / \delta^{2}$ olur.
 :::

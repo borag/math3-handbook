@@ -13,7 +13,7 @@ reviewed_by: ""
 - $A$ üzerinde değiştirilmiş Gram-Schmidt, kayan noktalı hesapta da, $n$ sıfır satırıyla doldurulmuş $A$ üzerinde Householder QR'dir. Onun $\hat{R}$ matrisi geriye doğru kararlıdır ve $\hat{Q}$ matrisi ortogonalliği $u \kappa$ düzeyinde kaybeder (@thm:qrl-mgs-householder, @thm:qrl-mgs-orthogonality).
 - En küçük kareler çözümünün koşul sayısı $2 \kappa / \cos \theta + \kappa^{2} \tan \theta$ değeridir ve burada $\theta$, $b$ ile $A$'nın görüntü uzayı arasındaki açıdır. QR geriye doğru kararlıdır, normal denklemler ise $\theta = 0$ için bile $u \kappa^{2}$ büyüklüğünde hatalar verir (@thm:qrl-ls-perturbation, @thm:qrl-ls-backward-stable, @fig:qrl-ls-sensitivity).
 - $K_\alpha$ genişletilmiş sistemi, $\alpha$ ve $\alpha/2 \pm \sqrt{\alpha^{2}/4 + \sigma_i^{2}}$ özdeğerleriyle simetrik belirsizdir. $\alpha$, $\sigma_n$'ye yakınsa koşul sayısı $\kappa$ mertebesindedir (@def:qrl-augmented-system, @prop:qrl-augmented).
-- Sütun pivotlama, $\lvert r_{11} \rvert \ge \lvert r_{22} \rvert \ge \dots$ sağlar ve çoğu matrisin rankını belirler. Kahan matrisinde hiçbir değişim yapmaz ve $n = 50$ için $\lvert r_{nn} \rvert$, $\sigma_n$'yi $2.0 \cdot 10^{6}$ çarpanıyla aşar. Güçlü rank belirleyen QR bu çarpanı $n$'nin bir polinomuyla sınırlar (@def:qrl-column-pivoting, @def:qrl-kahan-matrix, @prop:qrl-kahan, @fig:qrl-kahan).
+- Sütun pivotlama, $\lvert r_{11} \rvert \ge \lvert r_{22} \rvert \ge \dots$ sağlar ve çoğu matrisin rankını belirler. Kahan matrisinde hiçbir sütun değişimi yapmaz ve $n = 50$ için $\lvert r_{nn} \rvert$, $\sigma_n$'yi $2.0 \cdot 10^{6}$ çarpanıyla aşar. Güçlü rank belirleyen QR bu çarpanı $n$'nin bir polinomuyla sınırlar (@def:qrl-column-pivoting, @def:qrl-kahan-matrix, @prop:qrl-kahan, @fig:qrl-kahan).
 
 ## Semboller
 

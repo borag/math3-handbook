@@ -51,12 +51,12 @@ $A$ bir M-matris (@def:cit-m-matrix) olsun ve $\mathcal{S}$ köşegeni içersin.
 ::: proof
 Bir Z-matrisle ilgili iki olgu @thm:cit-m-matrix teoreminin biçimlerinden gelir. Birincisi, $S$ bir M-matris olmak üzere $B \ge S$ olan bir Z-matris $B$ bir M-matristir. Gerçekten, $S x > 0$ olan bir $x > 0$ alın (3. biçim); o zaman $B x \ge S x > 0$ olur. İkincisi, bir M-matrisin Schur tümleyeni bir M-matristir. $S = \begin{pmatrix} a & u^{\mathsf T} \\ v & C \end{pmatrix}$ yazın, burada $a > 0$ ve $u, v \le 0$. $C - v u^{\mathsf T} / a$'nın köşegen dışı elemanları $C$'ninkilerden büyük değildir, dolayısıyla bu bir Z-matristir. Tersi, $S^{-1} \ge 0$'ın son bloğudur, bu yüzden 2. biçime göre bir M-matristir.
 
-Şimdi sütun sütun yok edelim. Bu, @alg:pcd-ic0 ile aynı çarpanları verir, çünkü bir $(i, j)$ elemanı $\min(i, j)$ adımından önce kullanılmaz. $S_1 = A$ olsun. $k$. adımda mevcut Schur tümleyeni $S_k$ bir M-matristir. İlk satırının ve sütununun, konumları $\mathcal{S}$ dışında kalan elemanlarını sıfırlayın. Bunlar köşegen dışıdır ve sıfırdan büyük değildir, dolayısıyla sonuç $R_k \ge 0$ olmak üzere $\tilde{S}_k = S_k + R_k$ olur. Birinci olguya göre $\tilde{S}_k$ bir M-matristir, bu yüzden köşegeni pozitiftir. İlk satırı, $u_{kk} > 0$ pivotuyla $U$'nun $k$. satırıdır. İlk sütununun $u_{kk}$'ya bölünmüşü $L$'nin $k$. sütunudur. İkisi de köşegen dışında sıfırdan büyük değildir. O zaman $S_{k + 1}$, $\tilde{S}_k$'nin Schur tümleyenidir ve ikinci olguya göre bir M-matristir.
+Şimdi sütun sütun yok edelim. Bu, @alg:pcd-ic0 ile aynı çarpanları verir, çünkü bir $(i, j)$ elemanı $\min(i, j)$ adımından önce kullanılmaz. $S_1 = A$ olsun. $k$. adımda mevcut Schur tümleyeni $S_k$ bir M-matristir. İlk satırının ve sütununun, konumları $\mathcal{S}$ dışında kalan elemanlarını sıfırlayın. Bunlar köşegen dışıdır ve sıfırdan büyük değildir, dolayısıyla sonuç $R_k \ge 0$ olmak üzere $\tilde{S}_k = S_k + R_k$ olur. Birinci olguya göre $\tilde{S}_k$ bir M-matristir, bu yüzden köşegeni pozitiftir. İlk satırı, $u_{kk} > 0$ pivotuyla $U$'nun $k$. satırıdır. İlk sütununun $u_{kk}$'ye bölünmüşü $L$'nin $k$. sütunudur. İkisi de köşegen dışında sıfırdan büyük değildir. O zaman $S_{k + 1}$, $\tilde{S}_k$'nin Schur tümleyenidir ve ikinci olguya göre bir M-matristir.
 
-Böylece $L U = A + R$ olur, burada $R \ge 0$ matrisi $R_k$'ları toplar. Köşegeni pozitif olan üçgen bir Z-matris, $N \ge 0$ nilpotent olmak üzere $D(I - N)$ biçimindedir ve tersi $(I + N + \dots + N^{n - 1}) D^{-1}$ negatif değildir. Dolayısıyla $L^{-1}, U^{-1} \ge 0$ ve $(L U)^{-1} \ge 0$ olur. $A = L U - R$ parçalanışı düzenlidir ve $A^{-1} \ge 0$ olduğundan @thm:cit-regular-splitting gereğince $\rho((L U)^{-1} R) < 1$ çıkar. Simetrik durumda $D > 0$ olmak üzere $U = D L^{\mathsf T}$ olur.
+Böylece $L U = A + R$ olur, burada $R \ge 0$ matrisi $R_k$'leri toplar. Köşegeni pozitif olan üçgen bir Z-matris, $N \ge 0$ nilpotent olmak üzere $D(I - N)$ biçimindedir ve tersi $(I + N + \dots + N^{n - 1}) D^{-1}$ negatif değildir. Dolayısıyla $L^{-1}, U^{-1} \ge 0$ ve $(L U)^{-1} \ge 0$ olur. $A = L U - R$ parçalanışı düzenlidir ve $A^{-1} \ge 0$ olduğundan @thm:cit-regular-splitting gereğince $\rho((L U)^{-1} R) < 1$ çıkar. Simetrik durumda $D > 0$ olmak üzere $U = D L^{\mathsf T}$ olur.
 :::
 
-5 noktalı matris bir M-matristir (@prop:cit-five-point-m), dolayısıyla IC(0) ve onun her eksik ayrışımı vardır. @eq:pcd-breakdown eşitliğindeki matrisin $a_{14} = a_{41} = 2$ pozitif elemanları vardır, bu yüzden bir Z-matris değildir.
+5 noktalı matris bir M-matristir (@prop:cit-five-point-m), dolayısıyla IC(0) ve bu matrisin her eksik ayrışımı vardır. @eq:pcd-breakdown eşitliğindeki matrisin $a_{14} = a_{41} = 2$ pozitif elemanları vardır, bu yüzden bir Z-matris değildir.
 
 ## Dolgu düzeyleri ve atma toleransları
 
@@ -69,7 +69,7 @@ $\operatorname{lev}_{ij}$ **dolgu düzeyi** (level of fill) şöyle tanımlanır
 Düzey bir çizge uzaklığıdır. $A$'nın iki elemanından oluşan bir dolgu elemanının düzeyi 1'dir. Genel olarak $\operatorname{lev}_{ij}$, @thm:spm-fill-path anlamında $i$'den $j$'ye giden bir dolgu yolundaki en az iç köşe sayısıdır. Böylece ILU($p$), en çok $p$ iç köşesi olan dolgu yollarını tutar ve ILU($\infty$) kesin LU'dur. @fig:pcd-ilu-pattern, $8 \times 8$ ızgara için çarpanları gösterir. Birim köşegenle $L$'nin sıfırdan farklı eleman sayısı, kesin çarpandaki 519'a karşılık 0, 1 ve 2 düzeyleri için 176, 225 ve 267'dir. 0 düzeyi $A$'nın alt üçgenidir.
 
 ::: figure fig:pcd-ilu-pattern {fig=c3-pcd-ilu-pattern width=0.95}
-$8 \times 8$ ızgaranın 5 noktalı matrisi için $L + U$ desenleri, $n = 64$: ILU(0), ILU(1), ILU(2) ve kesin çarpanlar. $L$'nin sıfırdan farklı eleman sayısı 176, 225, 267 ve 519'dur. 1. ve 2. düzeylerin her biri $L$'ye 7 ve 6 uzaklıklarında birer köşegen, $U$'ya da onun yansımasını ekler.
+$8 \times 8$ ızgaranın 5 noktalı matrisi için $L + U$ desenleri, $n = 64$: ILU(0), ILU(1), ILU(2) ve kesin çarpanlar. $L$'nin sıfırdan farklı eleman sayısı 176, 225, 267 ve 519'dur. 1. ve 2. düzeyler $L$'ye sırasıyla 7 ve 6 uzaklıklarında birer köşegen, $U$'ya da onun yansımasını ekler.
 :::
 
 Düzeyler yalnızca desene bakar, elemanların büyüklüğüne bakmaz. Köşegen baskınlıktan uzak matrislerde küçük elemanlar tutulup büyük elemanlar atılabilir. Eşik yöntemi ILUT büyüklüğe göre atar [@saad2003].
@@ -77,13 +77,13 @@ Düzeyler yalnızca desene bakar, elemanların büyüklüğüne bakmaz. Köşege
 ::: algorithm alg:pcd-ilu (ILU(0), ILU($p$) ve ILUT)
 1. $i = 1, \dots, n$ için: $\ w \leftarrow A$'nın $i$. satırı ve ILUT için $\tau_i \leftarrow \tau \lVert a_i \rVert_2$
 2. | $w_k \ne 0$ olan her $k < i$ için, artan sırada:
-3. | | $w_k \leftarrow w_k / u_{kk}$; ILUT için $\lvert w_k \rvert < \tau_i$ ise $w_k \leftarrow 0$ yapın ve sonraki $k$'ya geçin
+3. | | $w_k \leftarrow w_k / u_{kk}$; ILUT için $\lvert w_k \rvert < \tau_i$ ise $w_k \leftarrow 0$ yapın ve sonraki $k$'ye geçin
 4. | | $j > k$ için $w_j \leftarrow w_j - w_k u_{kj}$; ILU($p$) yeni bir dolgu elemanını yalnızca düzeyi en çok $p$ ise tutar
 5. | ILUT için $j \ne i$ ve $\lvert w_j \rvert < \tau_i$ olan her $w_j$'yi atın
 6. | $L$'nin $i$. satırı $j < i$ için $w_j$'dir, $U$'nun $i$. satırı $j \ge i$ için $w_j$'dir
 :::
 
-Saad'ın ILUT'u her satırda ayrıca en çok belirli sayıda eleman tutar. Programımız yalnızca toleransı kullanır. @fig:pcd-ilut, @fig:pcd-flexible içindeki konveksiyon-difüzyon matrisi üzerinde sağdan ön koşullandırmayla GMRES çalıştırır. Dolgu oranı, $L$ ve $U$'nun saklanan elemanlarının $A$'nınkilere oranıdır. ILU(0), ILU(1) ve ILU(2) sırasıyla 15, 10 ve 9 adım ister. ILUT, $\tau = 3 \times 10^{-2}$ için 13 adımdan, dolgusu 4.47 olan $\tau = 10^{-4}$ için 4 adıma kadar gider. $\tau = 0.1$ için 0.205 dolgu oranını korur ve 68 adım ister, yani ön koşullandırıcı olmadığındaki kadar.
+Saad'ın ILUT'u her satırda ayrıca en çok belirli sayıda eleman tutar. Programımız yalnızca toleransı kullanır. @fig:pcd-ilut, @fig:pcd-flexible içindeki konveksiyon-difüzyon matrisi üzerinde sağdan ön koşullandırmayla GMRES çalıştırır. Dolgu oranı, $L$ ve $U$'nun saklanan elemanlarının $A$'nınkilere oranıdır. ILU(0), ILU(1) ve ILU(2) sırasıyla 15, 10 ve 9 adım ister. ILUT, $\tau = 3 \times 10^{-2}$ için 13 adımdan, dolgusu 4.47 olan $\tau = 10^{-4}$ için 4 adıma kadar gider. $\tau = 0.1$ için dolgu oranı yalnızca 0.205'tir ve 68 adım ister, yani ön koşullandırıcı olmadığındaki kadar.
 
 ::: figure fig:pcd-ilut {fig=c3-pcd-ilut width=0.85}
 $10^{-8}$ doğruluğa kadar GMRES adımları, dolgu oranına karşı. ILU(0), ILU(1) ve ILU(2) 15, 10 ve 9 adım ister. $\tau$ değeri $3 \times 10^{-2}$'den $10^{-4}$'e giden ILUT ise 13, 13, 9, 6 ve 4 adım ister. Ön koşullandırıcı olmadan GMRES 68 adım ister.
@@ -91,7 +91,7 @@ $10^{-8}$ doğruluğa kadar GMRES adımları, dolgu oranına karşı. ILU(0), IL
 
 ## Koşul sayısı nasıl büyür
 
-@fig:pcd-kappa-h, $m = 7, 15, 31, 63$ için $m \times m$ ızgarada $\kappa(M^{-1} A)$ değerini gösterir. Ön koşullandırıcı olmadan $\kappa$, $h$ yarıya indiğinde $h^{-2}$ gibi yaklaşık 4 kat büyür. IC(0) için oranlar 3.24, 3.76 ve 3.94'tür, yani IC(0) sabiti düşürür ve $h^{-2}$ mertebesini korur. MIC için oranlar yaklaşık 2'dir. $m = 63$ için $\kappa$ değerleri 1659.38, 147.53 ve 19.58'dir. Gustafsson, köşegenin küçük bir değişimi için $h^{-1}$ mertebesini ispatladı.
+@fig:pcd-kappa-h, $m = 7, 15, 31, 63$ için $m \times m$ ızgarada $\kappa(M^{-1} A)$ değerini gösterir. Ön koşullandırıcı olmadan $\kappa$, $h$ yarıya indiğinde $h^{-2}$ gibi yaklaşık 4 katına çıkar. IC(0) için oranlar 3.24, 3.76 ve 3.94'tür, yani IC(0) sabiti düşürür ve $h^{-2}$ mertebesini korur. MIC için oranlar yaklaşık 2'dir. $m = 63$ için $\kappa$ değerleri 1659.38, 147.53 ve 19.58'dir. Gustafsson, köşegenin küçük bir değişimi için $h^{-1}$ mertebesini ispatladı.
 
 ::: theorem thm:pcd-mic (Gustafsson)
 $A$ model problemin 5 noktalı matrisi ve $c > 0$ sabit olsun. $M$, $A + c h^{2} \operatorname{diag}(A)$'nın MIC ayrışımı olsun. O zaman $h$'den bağımsız bir $C$ ile $\kappa(M^{-1} A) \le C h^{-1}$ olur. Daha genel olarak bu, pürüzsüz bir $a > 0$ için $-\nabla \cdot (a \nabla u)$ ifadesinin 5 noktalı ayrıklaştırmaları için de geçerlidir [@gustafsson1978].
@@ -105,7 +105,7 @@ Model problem için ön koşullandırıcısız, IC(0), MIC ve $\omega_{\mathrm{o
 
 ## C1'de eksik Cholesky {#sec:pcd-link-c1 link=C1}
 
-C1, IC(0) ile model problemde karşılaştı (@fig:itm-preconditioning) ve köşegenini $\sqrt{2 + \sqrt{2}}$'ye giden bir indirgeme bağıntısıyla hesapladı. Bu pivotların pozitifliği, @thm:pcd-meijerink teoreminin 5 noktalı matris için özel durumudur. C1, $m = 64$ için 119 adıma karşılık 52 adım saydı. Burada $m = 63$ için 118'e karşılık 51 sayıyoruz. @thm:pcd-mic, MIC'in mertebeyi iyileştirdiği yönündeki sözünü açıklar.
+C1, IC(0) ile model problemde karşılaştı (@fig:itm-preconditioning) ve köşegenini $\sqrt{2 + \sqrt{2}}$'ye giden bir indirgeme bağıntısıyla hesapladı. Bu pivotların pozitifliği, @thm:pcd-meijerink teoreminin 5 noktalı matris için özel durumudur. C1, $m = 64$ için 119 adıma karşılık 52 adım saydı. Burada $m = 63$ için 118'e karşılık 51 sayıyoruz. @thm:pcd-mic, C1'in, MIC'in mertebeyi iyileştirdiği yönündeki sözünü açıklar.
 
 ::: check chk:pcd-incomplete
 1. $A$'nın iki elemanından oluşan bir dolgu elemanının düzeyi nedir?

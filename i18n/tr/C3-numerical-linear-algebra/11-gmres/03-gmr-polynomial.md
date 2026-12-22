@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathcal{K}_k(A, r_0)$ uzayının her vektörü, derecesi $k$'dan küçük bir $q$ polinomu için $q(A) r_0$ biçimindedir. Bu yüzden $x_0 + \mathcal{K}_k$ kümesinin her artığı, $p(z) = 1 - z q(z)$ olmak üzere $r_0 - A q(A) r_0 = p(A) r_0$ olur.
+$\mathcal{K}_k(A, r_0)$ uzayının her vektörü, derecesi $k$'den küçük bir $q$ polinomu için $q(A) r_0$ biçimindedir. Bu yüzden $x_0 + \mathcal{K}_k$ kümesinin her artığı, $p(z) = 1 - z q(z)$ olmak üzere $r_0 - A q(A) r_0 = p(A) r_0$ olur.
 
 ::: definition def:gmr-residual-polynomial (Artık polinomu)
 $\mathcal{P}_k^0$, derecesi en çok $k$ olan ve $p(0) = 1$ koşulunu sağlayan gerçek polinomların kümesi olsun. GMRES'in $k$. adımının **artık polinomu** (residual polynomial), $r_k = p_k(A) r_0$ olacak biçimde $p_k \in \mathcal{P}_k^0$ polinomudur.
@@ -37,7 +37,7 @@ Her $p \in \mathcal{P}_k^0$ için $p(A) = X p(\Lambda) X^{-1}$ ve $\lVert p(\Lam
 
 Normal bir matris için $X$ üniter olabilir, yani $\kappa(X) = 1$ olur ve sınır yalnızca özdeğerlere bağlıdır. Normal olmayan bir matris için ise, @sec:gmr-opening kısmındaki $A_2$ matrisinde olduğu gibi, $\kappa(X)$ çok büyük olabilir ve o zaman sınır pek bir şey söylemez.
 
-Normal bir matris için $\lVert p(A) r_0 \rVert$'nin küçük olması, $p$'nin, $r_0$'ın kayda değer bir bileşeni olan her özdeğerde küçük olmasını gerektirir; bu sırada $p(0) = 1$'dir. @fig:gmr-polynomial, özdeğerleri $[1, 4]$ aralığına yayılmış 40 özdeğerli köşegen bir $A$ için $\lvert p_k \rvert$ değerlerini gösterir. Spektrumda $\lvert p_k \rvert$, $k = 2, 4, 8$ için sırasıyla 0.32, 0.048 ve $5.1 \cdot 10^{-4}$ değerlerinin altında kalır. $p_k$'nın kökleri $[1, 4]$ içindedir.
+Normal bir matris için $\lVert p(A) r_0 \rVert$'nin küçük olması, $p$'nin, $r_0$'ın kayda değer bir bileşeni olan her özdeğerde küçük olmasını gerektirir; bu sırada $p(0) = 1$'dir. @fig:gmr-polynomial, $[1, 4]$ aralığına yayılmış 40 özdeğeri olan köşegen bir $A$ için $\lvert p_k \rvert$ değerlerini gösterir. Spektrumda $\lvert p_k \rvert$, $k = 2, 4, 8$ için sırasıyla 0.32, 0.048 ve $5.1 \cdot 10^{-4}$ değerlerinin altında kalır. $p_k$'nin kökleri $[1, 4]$ içindedir.
 
 ::: figure fig:gmr-polynomial {fig=c3-gmr-polynomial width=0.85}
 $A = \operatorname{diag}(\lambda_1, \dots, \lambda_{40})$ için GMRES artık polinomları $p_2$, $p_4$ ve $p_8$. $\lambda_i$ değerleri $[1, 4]$ içinde eşit aralıklıdır (noktalar) ve $b$ eşit elemanlıdır. Çukurlar köklerde 0'a iner.
@@ -49,7 +49,7 @@ Basit bir $p$ seçimi bir hız verir.
 Köşegenleştirilebilir $A$ matrisinin her özdeğeri, $\rho < \lvert c \rvert$ olmak üzere $\lvert z - c \rvert \le \rho$ diskinde ise $\lVert r_k \rVert / \lVert r_0 \rVert \le \kappa(X) (\rho / \lvert c \rvert)^k$ olur.
 :::
 
-İspat, @eq:gmr-eigbound içinde $p(z) = (1 - z / c)^k$ alır (@exr:gmr-disc). Bu $p$ polinomunun bütün kökleri $c$ merkezindedir. $c$ gerçek değilse $\operatorname{Re} p \in \mathcal{P}_k^0$ olur ve $\lVert (\operatorname{Re} p)(A) r_0 \rVert \le \lVert p(A) r_0 \rVert$ sağlanır, dolayısıyla sınır yine geçerlidir. 0'ı içeren bir disk sınır vermez, çünkü her $p \in \mathcal{P}_k^0$ için $\lvert p(0) \rvert = 1$ olur. @fig:gmr-discs hızın keskin olabildiğini gösterir: özdeğerleri $\lvert z - 1 \rvert = 0.5$ ve $0.9$ çemberleri çevresine yayılmış normal matrislerde artıklar $0.5^k$ ve $0.9^k$ değerlerinin biraz altında kalır.
+İspat, @eq:gmr-eigbound içinde $p(z) = (1 - z / c)^k$ alır (@exr:gmr-disc). Bu $p$ polinomunun bütün kökleri $c$ merkezindedir. $c$ gerçek değilse $\operatorname{Re} p \in \mathcal{P}_k^0$ olur ve $\lVert (\operatorname{Re} p)(A) r_0 \rVert \le \lVert p(A) r_0 \rVert$ sağlanır, dolayısıyla sınır yine geçerlidir. 0'ı içeren bir disk sınır vermez, çünkü her $p \in \mathcal{P}_k^0$ için $\lvert p(0) \rvert = 1$ olur. @fig:gmr-discs hızın keskin olabildiğini gösterir: özdeğerleri $\lvert z - 1 \rvert = 0.5$ ve $0.9$ çemberleri boyunca dağılmış normal matrislerde artıklar $0.5^k$ ve $0.9^k$ değerlerinin biraz altında kalır.
 
 ::: figure fig:gmr-discs {fig=c3-gmr-discs width=0.9}
 (a) 200 mertebeli iki normal matrisin özdeğerleri; 1 merkezli, 0.5 ve 0.9 yarıçaplı çemberler üzerindedir. (b) GMRES artıkları ve @prop:gmr-disc içindeki $0.5^k$ ve $0.9^k$ hızları (kesikli çizgi); burada $\kappa(X) = 1$'dir. Artıklar 20. ve 124. adımlarda $10^{-6}$'ya ulaşır.
@@ -88,7 +88,7 @@ $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \frac{L}{2 \pi \varepsilon} \
 :::
 
 ::: proof
-$\Gamma$ her özdeğeri çevrelediğinden, her $p$ polinomu için matrisler için Cauchy integral formülü şunu verir:
+$\Gamma$ her özdeğeri çevrelediğinden, her $p$ polinomu için, matrislere ilişkin Cauchy integral formülü şunu verir:
 $$ p(A) = \frac{1}{2 \pi i} \oint_\Gamma p(z) (z I - A)^{-1} \, dz . $$
 Bir integralin normu, normun integralinden büyük olamaz; bu yüzden $\lVert p(A) \rVert \le \frac{L}{2 \pi} \max_{\Gamma} \lvert p \rvert \cdot \frac{1}{\varepsilon}$ olur. Bunu $\lVert r_k \rVert \le \lVert p(A) \rVert \lVert r_0 \rVert$ eşitsizliğinde kullanın ve $p$ üzerinden minimum alın.
 :::

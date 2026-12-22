@@ -37,7 +37,7 @@ $A$, $n \ge 3$ mertebeli simetrik pozitif tanımlı bir matris olsun. Köşegeni
 @fig:spm-arrow içindeki resim iki uç sıralamayı gösterir.
 
 ::: figure fig:spm-arrow {fig=c3-spm-arrow width=0.95}
-8 mertebeli ok matrisi. (a) Yoğun satır ve sütun önce: $L$ doludur, 36 sıfır olmayan elemanı vardır ve bunların 21'i dolgudur (renkli). Yok etme ağacı $1, 2, \dots, 8$ yoludur. (b) Yoğun satır ve sütun sonda: $L$, $A$'nın 15 sıfır olmayan elemanına sahiptir ve dolgu yoktur. Yok etme ağacı bir yıldızdır ve 8, diğer her köşenin ebeveynidir.
+8 mertebeli ok matrisi. (a) Yoğun satır ve sütun önce: $L$ doludur, 36 sıfır olmayan elemanı vardır ve bunların 21'i dolgudur (vurgulu). Yok etme ağacı $1, 2, \dots, 8$ yoludur. (b) Yoğun satır ve sütun sonda: $L$, $A$'nın 15 sıfır olmayan elemanına sahiptir ve dolgu yoktur. Yok etme ağacı bir yıldızdır ve 8, diğer her köşenin ebeveynidir.
 :::
 
 (a) resmindeki yol hiçbir paralel işe izin vermez. (b) resmindeki yıldız ilk yedi sütunun aynı anda hesaplanmasına izin verir. Bir ağaçta en küçük derece dolgu oluşturmaz: bir yaprağın derecesi 1'dir ve çıkarılması bir ağaç bırakır. Izgarada her sıralama dolgu oluşturur ve en küçük derece bir sezgisel yöntemdir. $30 \times 30$ ızgarada 10 351 sıfır olmayan eleman verir. Bu, dört sıralamamız arasındaki en azdır (@fig:spm-orderings). $100 \times 100$ ızgarada 221 032 sıfır olmayan eleman ve 15 328 720 flop verir. Bu da yine dördünün en iyisidir.
@@ -48,12 +48,12 @@ Yukarıdaki programın, kötü büyüyen iki maliyeti vardır. Yok etme çizgesi
 
 Yok edilen bir köşenin komşuları bir klik oluşturur. $d$ köşeli bir kliğin $d(d - 1)/2$ ayrıtı vardır ama onu $d$ köşelik bir liste tanımlar. Bölüm çizgesi, eleman adı verilen bu tür listeleri tutar. İki köşe, $G(A)$ içinde birleşikse ya da bir eleman paylaşıyorsa birleşiktir. Bölüm çizgesi hiçbir zaman $G(A)$'dan fazla bellek gerektirmez [@georgeliu1981, Bölüm 5].
 
-P. Amestoy, T. Davis ve I. Duff'ın yaklaşık en küçük derece yöntemi, her dereceyi güncellemesi ucuz olan bir üst sınırla değiştirir [@amestoy1996]. Aynı komşulara sahip köşeleri de birlikte yok eder. Sıralamaları tam en küçük dereceye yakın iyidir ve çok daha hızlıdır. AMD ve türevleri, birçok seyrek çözücünün varsayılan sıralamalarıdır.
+P. Amestoy, T. Davis ve I. Duff'ın yaklaşık en küçük derece yöntemi, her dereceyi güncellemesi ucuz olan bir üst sınırla değiştirir [@amestoy1996]. Aynı komşulara sahip köşeleri de birlikte yok eder. Sıralamaları neredeyse tam en küçük dereceninkiler kadar iyidir ve çok daha hızlıdır. AMD ve türevleri, birçok seyrek çözücünün varsayılan sıralamalarıdır.
 
 En iyi sıralama neden hesaplanmıyor? M. Yannakakis 1981'de bu problemin NP-tam olduğunu ispatladı: bir desen ve bir $m$ sayısı verilince, en çok $m$ dolgu elemanı olan bir sıralama var mı [@yannakakis1981]? Bu yüzden seyrek çözücüler sezgisel yöntemler kullanır. Sonraki kısım, ızgara için ispatlanabilir biçimde iyi olan bir yöntem verir.
 
 ::: check chk:spm-min-degree
 1. En küçük derece, $3 \times 3$ ızgarada hangi köşeyi ilk alır ve hangi dolgu ayrıtını oluşturur?
 2. Markowitz çarpımı $(r_i - 1)(c_j - 1)$ değerinin, LU'nun bir adımındaki dolgu elemanı sayısını sınırladığını gösterin.
-3. En küçük derece, @fig:spm-graph içindeki çizgede ilk olarak 2 köşesini alır. İlk olarak 1 köşesini alsaydı hangi dolgu ayrıtını oluştururdu?
+3. En küçük derece, @fig:spm-graph içindeki çizgede ilk olarak 2 köşesini alır. İlk olarak 1 köşesini alsaydı hangi dolgu ayrıtlarını oluştururdu?
 :::

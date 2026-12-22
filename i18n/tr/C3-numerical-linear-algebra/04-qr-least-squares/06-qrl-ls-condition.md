@@ -15,13 +15,13 @@ $$ \cos \theta = \frac{\lVert A x \rVert_2}{\lVert b \rVert_2} , \qquad \sin \th
 Küçük bir $\theta$, iyi bir uyum demektir. @fig:qrl-ls-geometry bu durumu gösteriyor.
 
 ::: figure fig:qrl-ls-geometry {fig=c3-qrl-ls-geometry width=0.85}
-$n = 2$ olan $\mathbb{R}^3$ içindeki en küçük kareler problemi. Düzlem, $A$'nın görüntü uzayıdır. $b$ vektörü (siyah), düzlem üzerindeki izdüşümü $A x$ (renkli) ve düzleme ortogonal olan artık $r = b - A x$ (gri) olarak ayrılır. $b$ ile düzlem arasındaki $\theta$ açısı, verinin ne kadar iyi uyduğunu ölçer.
+$n = 2$ olan $\mathbb{R}^3$ içindeki en küçük kareler problemi. Düzlem, $A$'nın görüntü uzayıdır. $b$ vektörü (siyah), düzlem üzerindeki izdüşümü $A x$ (vurgulu) ve düzleme ortogonal olan artık $r = b - A x$ (gri) olarak ayrılır. $b$ ile düzlem arasındaki $\theta$ açısı, verinin ne kadar iyi uyduğunu ölçer.
 :::
 
 ## A ve b'deki değişimler
 
 ::: theorem thm:qrl-ls-perturbation (En küçük karelerin duyarlılığı)
-$A \in \mathbb{R}^{m \times n}$ tam sütun rankına sahip olsun. $x$, $b$ için en küçük kareler çözümü, $r$ artığı ve $\theta < \pi/2$ açısı olsun, $\kappa = \kappa_2(A)$ olsun. $\lVert E \rVert_2 \le \varepsilon \lVert A \rVert_2$ ve $\lVert f \rVert_2 \le \varepsilon \lVert b \rVert_2$ koşullarını sağlayan bir $E$ matrisi ve bir $f$ vektörü için $x + \delta x$, $A + E$ ve $b + f$ için en küçük kareler çözümü olsun. O zaman şunlar geçerlidir:
+$A \in \mathbb{R}^{m \times n}$ tam sütun rankına sahip olsun. $x$, $b$ için en küçük kareler çözümü, $r$ bu çözümün artığı ve $\theta < \pi/2$ açısı olsun; $\kappa = \kappa_2(A)$ olsun. $\lVert E \rVert_2 \le \varepsilon \lVert A \rVert_2$ ve $\lVert f \rVert_2 \le \varepsilon \lVert b \rVert_2$ koşullarını sağlayan bir $E$ matrisi ve bir $f$ vektörü için $x + \delta x$, $A + E$ ve $b + f$ için en küçük kareler çözümü olsun. O zaman şunlar geçerlidir:
 $$ \delta x = A^{+} (f - E x) + (A^{\mathsf T} A)^{-1} E^{\mathsf T} r + O(\varepsilon^{2}) , $$ {#eq:qrl-ls-first-order}
 Burada $A^{+} = (A^{\mathsf T} A)^{-1} A^{\mathsf T}$'dir. Ayrıca şu eşitsizlik geçerlidir:
 $$ \frac{\lVert \delta x \rVert_2}{\lVert x \rVert_2} \le \varepsilon \Bigl( \frac{2 \kappa}{\cos \theta} + \kappa^{2} \tan \theta \Bigr) + O(\varepsilon^{2}) . $$ {#eq:qrl-ls-perturbation}
@@ -65,7 +65,7 @@ $$ \lVert (b + \Delta b) - (A + \Delta A) y \rVert_2^{2} = \lVert \hat{c}_{1 : n
 Bunun nedeni $Q$'nun ortogonal olmasıdır; $y = \hat{x}$ için birinci terim 0'dır. $Q [\Delta R; 0]$ matrisinin $j$ sütununun normu en çok $\gamma_n \lVert \hat{r}_j \rVert_2 \le \gamma_n (1 + \tilde{\gamma}_{mn}) \lVert a_j \rVert_2$ kadardır; bu da $\Delta a_j$ için sınırı verir.
 :::
 
-Teorem, @eq:qrl-ls-perturbation ile birlikte $\hat{x}$'in hatasını birinci mertebede $u (\kappa / \cos \theta + \kappa^{2} \tan \theta)$'nın bir katıyla sınırlar. Normal denklemler artık küçük olduğunda daha kötü sonuç verir. $A^{\mathsf T} A$'yı kayan noktada oluşturmak, koşul sayısı $\kappa^{2}$ olan bir matriste bağıl büyüklüğü $u$ olan bir hata yapar (@prop:dls-normal-equations-condition). Bu yüzden $\theta$ ne olursa olsun hataları $u \kappa^{2}$ mertebesindedir.
+Teorem, @eq:qrl-ls-perturbation ile birlikte $\hat{x}$'in hatasını birinci mertebede $u (\kappa / \cos \theta + \kappa^{2} \tan \theta)$'nın bir katıyla sınırlar. Artığın normu küçük olduğunda normal denklemler daha kötü sonuç verir. $A^{\mathsf T} A$'yı kayan noktada oluşturmak, koşul sayısı $\kappa^{2}$ olan bir matriste bağıl büyüklüğü $u$ olan bir hata yapar (@prop:dls-normal-equations-condition). Bu yüzden $\theta$ ne olursa olsun hataları $u \kappa^{2}$ mertebesindedir.
 
 ## Deney
 

@@ -12,7 +12,7 @@ reviewed_by: ""
 - Rayleigh kaydırması yerel olarak karesel, simetrik matrislerde ise kübik yakınsar (@thm:qra-rayleigh-quadratic). Ama takılıp kalabilir (@prop:qra-rayleigh-fails). Wilkinson kaydırması her simetrik üç köşegenli matris için yakınsar (@thm:qra-wilkinson-global).
 - Francis adımı, bir tümseği kovalayarak iki eşlenik kaydırmayı gerçek aritmetikle uygular (@def:qra-francis-step, @prop:qra-double-shift-real). Deflasyon bir yuvarlama hatası maliyetindedir (@prop:qra-deflation) ve istisnai kaydırmalar döngüleri kırar.
 - Her gerçek matrisin bir gerçek Schur biçimi vardır (@thm:qra-real-schur). Özvektörler geriye doğru yerine koymayla (@alg:qra-schur-vectors), polinom kökleri ise eşlik matrisinin özdeğerleri olarak bulunur.
-- Böl ve fethet yöntemi, üç köşegenli bir matrisi iki yarıya ve rankı bir olan bir değişime ayırır. Bu değişimin özdeğerleri seküler denklemin kökleridir (@thm:qra-secular). Yaklaşık $4 n^{3} / 3$ flop tutar (@prop:qra-cuppen-cost).
+- Böl ve fethet yöntemi, üç köşegenli bir matrisi iki yarıya ve rankı bir olan bir değişime ayırır. Böyle değiştirilmiş matrisin özdeğerleri seküler denklemin kökleridir (@thm:qra-secular). Yaklaşık $4 n^{3} / 3$ flop tutar (@prop:qra-cuppen-cost).
 
 ## Semboller
 
