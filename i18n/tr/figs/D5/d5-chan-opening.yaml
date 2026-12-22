@@ -1,0 +1,10 @@
+# The labels of figs/D5/d5-chan-opening.py in Turkish.
+'data': 'veri'
+'sent': 'giden'
+'received': 'alınan'
+'corrected': 'düzeltilen'
+'data read': 'okunan'
+'encode: checks at the places 1, 2, 4': 'kodlama: 1, 2, 4. yerlerde denetim'
+'the wire flips bit 5': 'hat 5. biti çevirir'
+'syndrome 101 = 5: flip bit 5': 'sendrom 101 = 5: 5. biti çevirin'
+'read the places 3, 5, 6, 7': '3, 5, 6, 7. yerleri okuyun'
