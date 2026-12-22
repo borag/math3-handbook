@@ -1,14 +1,14 @@
 ---
 title: Smith normal biçimini elle bulmak
 source: content/A6-modules/04-pid-modules-at-work/01-pidm-by-hand.md
-source_hash: "ad448220"
+source_hash: "cfff9aec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Araçlar
 
-$R$ bir esas ideal bölgesi olsun. @thm:snf-smith gereğince $R$ üzerindeki her $n \times k$ türünden $A$ matrisi, Smith normal biçiminde bir $D = PAQ$ matrisine denktir. Burada $P$ ve $Q$ tersinirdir. $R$, $\mathbb{Z}$ ya da $F[x]$ olduğunda @alg:snf-smith algoritması $D$, $P$ ve $Q$ matrislerini bulur. $D$'nin köşegen elemanları $d_1 \mid d_2 \mid \dots$, $A$'nın sunduğu modülü verir:
+$R$ bir esas ideal bölgesi olsun. @thm:snf-smith gereğince $R$ üzerindeki her $n \times k$ türünden $A$ matrisi, Smith normal biçiminde bir $D = PAQ$ matrisine denktir. Burada $P$ ve $Q$ tersinirdir. $R$, $\mathbb{Z}$ ya da $F[x]$ olduğunda @alg:snf-smith algoritması, elle ya da programla, $D$, $P$ ve $Q$ matrislerini bulur. $D$'nin köşegen elemanları $d_1 \mid d_2 \mid \dots$, $A$'nın sunduğu modülü verir:
 $$ R^n / AR^k \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} , $$ {#eq:pidm-presented}
 burada $r$, $D$'nin rankıdır. $d_i$ tersinir bir eleman olduğunda $R/(d_i)$ toplam terimi $0$'dır.
 

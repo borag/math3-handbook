@@ -1,12 +1,12 @@
 ---
 title: Pi sayısı
 source: content/S7-shapes-area-and-volume/08-around-a-circle/03-circum-pi.md
-source_hash: "153a675f"
+source_hash: "206cd09e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Önceki bölümdeki tablo her yuvarlak nesne için yaklaşık 3.14 verdi. Bu kısımda bu sayının neden her çember için aynı olduğunu ve neden 3 ile 4 arasında olması gerektiğini göreceksiniz.
+Önceki kısımdaki tablo her yuvarlak nesne için yaklaşık 3.14 verdi.
 
 ## Her çember için aynı sayı
 
@@ -45,7 +45,7 @@ Altıgen 3 verdi. $\pi$'ye daha çok yaklaşmak için daha çok kenar kullanın.
 Genişliği 1 m olan bir çemberin içinde 6, 12 ve 24 kenarlı düzgün çokgenler. Çevre uzunlukları yaklaşık 3.00 m, 3.11 m ve 3.13 m'dir.
 :::
 
-Çevre uzunlukları 3.14 m'ye giderek yaklaşır. Bu fikri S6'da görmüştünüz. İki bin yıldan daha uzun zaman önce Arşimet, bir çemberin içinde ve dışında 96 kenarlı şekiller kullandı. $\pi$'nin $3\frac{10}{71}$ ile $3\frac{1}{7}$ arasında olduğunu gösterdi. Ondalık gösterimde ikisi de 3.14 ile başlar.
+Çevre uzunlukları 3.14 m'ye giderek yaklaşır.
 
 ## Pi sayısının basamakları
 

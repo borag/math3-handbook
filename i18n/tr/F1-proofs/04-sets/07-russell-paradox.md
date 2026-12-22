@@ -1,7 +1,7 @@
 ---
 title: Russell paradoksu
 source: content/F1-proofs/04-sets/07-russell-paradox.md
-source_hash: "4d1525ca"
+source_hash: "3c32fc30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Böyle bir $R$ kümesinin var olduğunu varsayalım. Özellik her $x$ kümesi i�
 ::: lean thm:russell
 :::
 
-Teorem, Bölüm 3'teki türden bir çelişkiyle ispat örneğidir ve içinde hiçbir hile yoktur. Paradoks yalnızca her özelliğin bir küme verdiği beklentisindedir. Teorem, “$x \notin x$” özelliğinin küme vermediğini söyler.
+Paradoks yalnızca her özelliğin bir küme verdiği beklentisindedir. Teorem, “$x \notin x$” özelliğinin küme vermediğini söyler.
 
 Aynı mantığa sahip bir hikâye var. Bir köyde tek bir berber var ve berber, köyün kendini tıraş etmeyen bütün erkeklerini ve yalnızca onları tıraş ediyor. Berber kendini tıraş eder mi? Ediyorsa etmemesi, etmiyorsa etmesi gerekir. Çıkış yolu aynıdır: hiçbir köyde böyle bir berber yoktur.
 
@@ -47,7 +47,7 @@ Russell paradoksuna iki cevap kullanılır ve ikisi de bu kitapta yer alır.
 
 İkinci cevap, Russell'in kendisinin 1908'de önerdiği tip teorisidir. Her nesnenin bir tipi vardır, örneğin “doğal sayı”, “gerçek sayı” ya da “doğal sayılar kümesi” gibi ve “$T$ kümesi” tipindeki bir küme yalnızca $T$ tipindeki nesneleri tutar. O zaman $x \in x$ yanlış bir önerme değil, yazılamayan bir önermedir, çünkü $x$'in tipi hem $T$ hem de “$T$ kümesi” olamaz. Bu kitabın ispat asistanı Lean bir tip teorisinde çalışır. Orada doğal sayılar kümesinin tipi `Set ℕ`'dir ve bu, doğal sayıların bir özelliğiyle aynı şeydir.
 
-Uygulamada iki cevap da bu bölümün alışkanlığıyla uyuşur. Kurduğumuz her küme, önceden elimizde olan bir kümenin içinde yaşar: $\mathbb{R}$ içinde bir sayı kümesi, $A \times B$ içinde bir ikili kümesi, $\mathcal{P}(A)$ içinde bir alt kümeler kümesi. O zaman hiçbir paradoks ortaya çıkamaz. Mantık ve matematiğin temelleri cildi, Zermelo'nun aksiyomlarına ve tip teorisine ayrıntılı olarak geri döner.
+Uygulamada iki cevap da bu bölümün alışkanlığıyla uyuşur. Kurduğumuz her küme, önceden elimizde olan bir kümenin içinde yaşar: $\mathbb{R}$ içinde bir sayı kümesi, $A \times B$ içinde bir ikili kümesi, $\mathcal{P}(A)$ içinde bir alt kümeler kümesi. O zaman hiçbir paradoks ortaya çıkamaz.
 
 ::: check chk:sets-russell
 1. @fig:russell-table içindeki tabloda $s_2 \in s_2$ mi? $s_2$, $R$ topluluğunun elemanı mıdır?

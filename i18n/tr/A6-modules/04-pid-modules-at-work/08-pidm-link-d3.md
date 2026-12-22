@@ -1,14 +1,14 @@
 ---
 title: D3'te kapsayan ağaçlar
 source: content/A6-modules/04-pid-modules-at-work/08-pidm-link-d3.md
-source_hash: "cb65640e"
+source_hash: "6d2d1781"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## D3'te kapsayan ağaçlar {#sec:pidm-d3-link link=D3}
 
-Bu kısım bölümü çizge teorisi cildine bağlar ve kitabın geri kalanı ona bağlı değildir. D3, Bölüm 10, Kirchhoff'un [[matrix-tree-theorem|matris-ağaç teoremini]] ispatlar (@thm:gmx-matrix-tree): bağlantılı bir $G$ çizgesi ve herhangi bir $v$ köşesi için, indirgenmiş Laplace matrisinin determinantı $\det L_v$, $G$'nin kapsayan ağaç sayısı $\tau(G)$'ye eşittir. Kapsayan ağaçlar, $G$'nin içinde yer alan ve bütün köşelerini içeren ağaçlardır. @thm:pidm-critical-order ile birlikte bu şunu verir:
+Bu kısım bölümü çizge teorisi cildine bağlar ve kitabın geri kalanı ona bağlı değildir. D3, Bölüm 10, Kirchhoff'un [[matrix-tree-theorem|matris-ağaç teoremini]] ispatlar (@thm:gmx-matrix-tree). Bağlantılı bir $G$ çizgesi ve herhangi bir $v$ köşesi alın. Teoreme göre indirgenmiş Laplace matrisinin determinantı $\det L_v$, $G$'nin kapsayan ağaç sayısı $\tau(G)$'ye eşittir. Kapsayan ağaçlar, $G$'nin içinde yer alan ve bütün köşelerini içeren ağaçlardır. @thm:pidm-critical-order ile birlikte bu şunu verir:
 $$ |K(G)| = \det L_q = \tau(G) . $$
 Demek ki kritik grup, mertebesi kapsayan ağaç sayısına eşit olan bir gruptur ve @thm:pidm-recurrent-group gereğince kum yığınının kalıcı konfigürasyonları, kapsayan ağaçlar kadardır.
 

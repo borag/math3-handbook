@@ -1,7 +1,7 @@
 ---
 title: Kümeler
 source: content/F1-proofs/04-sets/index.md
-source_hash: "582994a1"
+source_hash: "228f611d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 12'nin bölenleri ($A$ kümesi) ve 18'in bölenleri ($B$ kümesi). Boyalı kesişim bölgesi her iki kümede de bulunan sayıları, yani $\{1, 2, 3, 6\}$ kümesini içerir: bunlar 6'nın bölenleridir.
 :::
 
-Tek bir nesne gibi ele aldığımız nesneler topluluğuna küme denir. Kümeler matematiğin ortak dilidir. Düzlemdeki bir doğru noktaların bir kümesidir, bir denklemin çözümleri bir küme oluşturur ve sonraki iki bölümde bir fonksiyon ile bir bağıntı ikililerin birer kümesi olacaktır. Bu bölüm size bu dilin sözcüklerini ve simgelerini verir: elemanlar, alt kümeler, birleşimler, kesişimler, farklar ve tümleyenler. Ayrıca kitabın geri kalanında kullanacağınız bir ispat yöntemini de öğretir. İki kümenin eşit olduğunu göstermek için birinin bir elemanını alıp onun öbür kümede olduğunu gösterirsiniz, sonra aynısını ters yönde yaparsınız. Böyle bir ispatın her adımı Bölüm 1, 2 ve 3'ün mantığını kullanır: “ve”, “veya”, “değil”, “ise” ve niceleyiciler. Bölüm bir uyarıyla biter. Tanımlayabildiğimiz her topluluk bir küme değildir ve Bertrand Russell 1901'de bir çelişki doğuran bir tanım buldu.
+Tek bir nesne gibi ele aldığımız nesneler topluluğuna küme denir. Kümeler matematiğin ortak dilidir. Düzlemdeki bir doğru noktaların bir kümesidir, bir denklemin çözümleri bir küme oluşturur ve sonraki iki bölümde bir fonksiyon ile bir bağıntı ikililerin birer kümesi olacaktır. Bu bölüm size bu dilin sözcüklerini ve simgelerini verir: elemanlar, alt kümeler, birleşimler, kesişimler, farklar ve tümleyenler. Ayrıca kitabın geri kalanında kullanacağınız bir ispat yöntemini de öğretir. İki kümenin eşit olduğunu göstermek için birinin bir elemanını alıp onun öbür kümede olduğunu gösterirsiniz, sonra aynısını ters yönde yaparsınız. Bölüm bir uyarıyla biter. Tanımlayabildiğimiz her topluluk bir küme değildir ve Bertrand Russell 1901'de bir çelişki doğuran bir tanım buldu.
 
 ## Hedefler
 

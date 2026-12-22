@@ -1,18 +1,18 @@
 ---
 title: Sıralama
 source: content/D1-discrete-mathematics/16-asymptotics/04-sorting.md
-source_hash: "31019041"
+source_hash: "f0c839de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir listeyi sıralamak, elemanlarını artan sıraya koymaktır. Sıralama, bir bilgisayarın en sık yaptığı işlerden biridir ve ikili aramanın gösterdiği gibi, sıralı bir liste başka işleri de hızlandırır. Bu kısımda girdi, $a_0, a_1, \dots, a_{n-1}$ sayılarından oluşan bir listedir. Algoritmalar sayılar hakkında yalnızca $a_i \le a_j$ karşılaştırmalarıyla bilgi edinir. Bu karşılaştırmaları sayarız. Aşağıdaki iki algoritmanın diğer adımlarının sayısı en çok, karşılaştırma sayısının bir sabit katı ile $n$'nin bir sabit katının toplamıdır.
+Bir listeyi sıralamak, elemanlarını artan sıraya koymaktır. Bu kısımda girdi, $a_0, a_1, \dots, a_{n-1}$ sayılarından oluşan bir listedir. Algoritmalar sayılar hakkında yalnızca $a_i \le a_j$ karşılaştırmalarıyla bilgi edinir. Bu karşılaştırmaları sayarız. Aşağıdaki iki algoritmanın diğer adımlarının sayısı en çok, karşılaştırma sayısının bir sabit katı ile $n$'nin bir sabit katının toplamıdır.
 
 Çıktı, girdinin elemanlarını, her birini girdide geçtiği kadar kez içeren sıralı bir liste olmalıdır. Başka bir deyişle çıktı, $\{0, \dots, n-1\}$ kümesinin bir $\pi$ permütasyonu için $a_{\pi(0)} \le a_{\pi(1)} \le \dots \le a_{\pi(n-1)}$ olur.
 
 ## Eklemeli sıralama
 
-Eklemeli sıralama, birçok kişinin elindeki oyun kâğıtlarını sıralama biçiminde çalışır. Elemanları tek tek alır ve her birini kendisinden önceki elemanlar arasında yerine ekler.
+Eklemeli sıralama, elemanları tek tek alır ve her birini kendisinden önceki elemanlar arasında yerine ekler.
 
 ::: algorithm alg:insertion-sort (Eklemeli sıralama)
 1. $i = 1, \dots, n - 1$ için:
@@ -52,7 +52,7 @@ Demek ki eklemeli sıralamanın çalışma süresi $\Theta(n^2)$'dir. Sıralı b
 
 ## Birleştirmeli sıralama
 
-Birleştirmeli sıralama listeyi iki yarıya böler, her yarıyı aynı yöntemle sıralar ve sıralı iki yarıyı birleştirir. Birleştirme kolaydır: sonucun en küçük elemanı, iki ilk elemandan küçük olanıdır.
+Birleştirmeli sıralama listeyi iki yarıya böler, her yarıyı aynı yöntemle sıralar ve sıralı iki yarıyı birleştirir.
 
 ::: algorithm alg:merge-sort (Birleştirmeli sıralama)
 Uzunluğu $n$ olan bir $a$ listesini sıralamak için:
@@ -101,7 +101,7 @@ $n$ üzerinde güçlü tümevarımla. $n = 1$ için karşılaştırma yoktur. $n
 $$ C(n) \le \lfloor n/2 \rfloor (k - 1) + \lceil n/2 \rceil (k - 1) + (n - 1) = n(k - 1) + n - 1 < n k . $$
 :::
 
-Kesin en kötü durum $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$ değeridir ve $n = 1, \dots, 8$ için $0, 1, 3, 5, 8, 11, 14, 17$ olur. `examples/D1/sorting` testleri bu formülü en çok 7 elemanın bütün permütasyonları üzerinde kontrol eder.
+Kesin en kötü durum $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$ değeridir ve $n = 1, \dots, 8$ için $0, 1, 3, 5, 8, 11, 14, 17$ olur.
 
 ## Ölçülen süreler
 
@@ -113,7 +113,7 @@ Uzunluğu $n$ olan rastgele listelerde eklemeli sıralamanın (kareler) ve birle
 
 Eklemeli sıralama için eğim, $\Theta(n^2)$ sayımının öngördüğü gibi 2'ye yakındır. Birleştirmeli sıralama 1'e yakın bir eğim verir. $\log_2 n$ çarpanı bu aralıkta 10'dan 17'ye çıkar; bu, bir eğimde görülemeyecek kadar yavaş bir büyümedir. Ayrıca sunucudaki başka programlar kısa çalıştırmaları bozar. $n = 128\,000$ için eklemeli sıralama 3.9 saniye, birleştirmeli sıralama 0.06 saniye sürdü. Bir milyon eleman için birleştirmeli sıralama 0.42 saniye, eklemeli sıralama 6 dakika 54 saniye sürdü.
 
-Daha birçok sıralama algoritması vardır. Yaygın kullanılan bir algoritma olan hızlı sıralama, rastgele bir eleman seçer ve listeyi daha küçük ve daha büyük elemanlara böler. En kötü durumda $\binom{n}{2}$ karşılaştırma yapar ama ortalama olarak yaklaşık $2 n \ln n$ yapar; @exr:dp-quicksort alıştırması bunu gösterge değişkenleriyle gösterir.
+Yaygın kullanılan bir algoritma olan hızlı sıralama, rastgele bir eleman seçer ve listeyi daha küçük ve daha büyük elemanlara böler. En kötü durumda $\binom{n}{2}$ karşılaştırma yapar ama ortalama olarak yaklaşık $2 n \ln n$ yapar; @exr:dp-quicksort alıştırması bunu gösterge değişkenleriyle gösterir.
 
 ::: check chk:asy-sorting
 1. $3, 1, 2, 5, 4$ listesinin kaç inversiyonu vardır? Eklemeli sıralama bu listede kaç karşılaştırma yapar?

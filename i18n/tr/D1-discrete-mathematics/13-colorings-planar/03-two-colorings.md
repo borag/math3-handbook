@@ -1,12 +1,12 @@
 ---
 title: İki renk ve tek uzunlukta döngüler
 source: content/D1-discrete-mathematics/13-colorings-planar/03-two-colorings.md
-source_hash: "bef4c0be"
+source_hash: "c683acc4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hangi çizgeler iki renkle boyanabilir? İki renkle boyanmış bir çizgede bir yol boyunca yürüyün: renkler sırayla değişir: 1, 2, 1, 2 ve böyle sürer. Şimdi bir döngü boyunca yürüyüp başlangıca dönün. Başladığınız renge yalnızca döngünün adım sayısı çiftse dönersiniz. Yalnızca bu gözlem soruyu çözer.
+Hangi çizgeler iki renkle boyanabilir? İki renkle boyanmış bir çizgede bir yol boyunca renkler sırayla değişir. Bu yüzden bir döngü boyunca yapılan bir yürüyüş, başladığı renge yalnızca döngünün adım sayısı çiftse döner.
 
 ## Döngüler
 
@@ -22,7 +22,7 @@ $n$ çift olsun. $i$ çift ise $i$ köşesine 1, $i$ tek ise 2 rengini verin. $\
 $n$ tek olsun ve $c$ bir 2-boyama olsun. $i$ ve $i + 1$ komşularının renkleri farklıdır, bu yüzden $c(i + 1) = 3 - c(i)$ olur. $i$ üzerinden tümevarımla, çift $i$ için $c(i) = c(0)$ ve tek $i$ için $c(i) = 3 - c(0)$ olur. O zaman $n - 1$ çifttir, yani $c(n - 1) = c(0)$, ama $n - 1$ ile $0$ komşudur. Bu çelişki $\chi(C_n) \ge 3$ olduğunu gösterir. Üç renk yeter: $0, 1, \dots, n - 2$ yolunu sırayla 1 ve 2 ile boyayın, $n - 1$ köşesine 3 rengini verin.
 :::
 
-@fig:odd-cycle-colors içindeki resim iki durumu gösteriyor. (b) resminde renkler en üstten başlayarak son köşeye kadar sırayla değişir; son köşenin iki komşusu iki rengi de zaten kullanmıştır.
+@fig:odd-cycle-colors içindeki resim iki durumu gösteriyor.
 
 ::: figure fig:odd-cycle-colors {fig=d1-odd-cycle-colors width=0.95}
 (a) Sırayla 1 ve 2 renkleriyle boyanmış $C_6$ döngüsü. (b) En üstten saat yönünde 1, 2, 1, 2 ile boyanmış $C_5$ döngüsü: beşinci köşenin her renkten bir komşusu var ve ona verilecek renk kalmıyor. (c) Üç renkle boyanmış $C_5$ döngüsü.
@@ -32,7 +32,7 @@ Mathlib ile Lean'de `SimpleGraph.chromaticNumber_cycleGraph_of_odd`, @prop:odd-c
 
 ## İki parçalı çizgeler
 
-Bir çizgenin köşe kümesi, ayrık iki $A$ ve $B$ kümesinin birleşimiyse ve her ayrıtın bir ucu $A$'da, bir ucu $B$'de ise çizgeye iki parçalı denir (@def:bipartite-graph). $A$'yı 1 ile, $B$'yi 2 ile boyamak bir 2-boyama verir. Tersine, bir 2-boyamanın iki renk sınıfı böyle $A$ ve $B$ kümeleridir. Demek ki bir çizge ancak ve ancak iki parçalıysa 2-boyanabilir. Bölüm 10, iki parçalı çizgeleri döngüleriyle karakterize etti; bununla sorumuzun tam cevabını elde ederiz.
+Bir çizge, tarafları $A$ ve $B$ olan iki parçalı bir çizgeyse (@def:bipartite-graph), $A$'yı 1 ile, $B$'yi 2 ile boyamak bir 2-boyama verir. Tersine, bir 2-boyamanın iki renk sınıfı böyle iki taraftır. Demek ki bir çizge ancak ve ancak iki parçalıysa 2-boyanabilir.
 
 ::: theorem thm:col-two-colorable (İki renkle boyanabilen çizgeler)
 Bir $G$ çizgesi için şunlar denktir:
@@ -49,7 +49,7 @@ Bir $G$ çizgesi için şunlar denktir:
 ::: lean thm:col-two-colorable
 :::
 
-Bölüm 10'daki @thm:bipartite-odd-cycle teoreminin ispatı bir algoritma da verir. Her bağlantılı bileşende bir $s$ köşesi seçin ve ondan genişlik öncelikli arama çalıştırın. Bir köşenin $s$'ye uzaklığı çiftse ona 1, tekse 2 rengini verin. Bir ayrıt aynı renkli iki köşeyi birleştiriyorsa, $s$'ye dönen iki yol ve bu ayrıt tek uzunlukta bir döngü içerir ve çizge 2-boyanamaz. `examples/D1/coloring` içindeki `TwoColor` fonksiyonu bunu yapar. Açgözlü boyamada olduğu gibi, işi $n + m$'nin sabit bir katıdır.
+Bölüm 10'daki @thm:bipartite-odd-cycle teoreminin ispatı bir algoritma da verir. Her bağlantılı bileşende bir $s$ köşesi seçin. Bir köşenin $s$'ye uzaklığı çiftse ona 1, tekse 2 rengini verin. Bir ayrıt aynı renkli iki köşeyi birleştiriyorsa, çizgenin tek uzunlukta bir döngüsü vardır ve çizge 2-boyanamaz. `examples/D1/coloring` içindeki `TwoColor` fonksiyonu bunu genişlik öncelikli aramayla yapar.
 
 ::: example ex:col-bipartite-examples (İki renkli çizgeler)
 1. En az iki köşeli her ağacın kromatik sayısı 2'dir, çünkü bir ağacın hiç döngüsü yoktur.
@@ -61,10 +61,8 @@ Bölüm 10'daki @thm:bipartite-odd-cycle teoreminin ispatı bir algoritma da ver
 $\chi(G) \ge 3$ ise $G$ tek uzunlukta bir döngü içerir.
 :::
 
-Demek ki üç ya da daha çok renk isteyen çizgeler, tek uzunlukta döngüsü olanlardır. Tek uzunlukta bir döngü, bunun elle kontrol edebileceğiniz bir sertifikasıdır. Üç renk için bilinen böyle bir sertifika yoktur. Bir çizgenin 3-boyanabilir olup olmadığına karar vermek, Bölüm 16'nın adlandırdığı NP-tam bir problemdir.
-
 ::: pitfall pit:col-no-triangle (Üçgenin olmaması iki renk demek değildir)
-Üçgen en kısa tek uzunlukta döngüdür ve üçgeni olan bir çizge üç renk ister. Ama üçgeni olmayan bir çizge de üç renk isteyebilir: $C_5$ döngüsünün üçgeni yoktur ve $\chi(C_5) = 3$. Bir çizgenin 2-boyanamaz olduğunu ispatlamak için yalnızca üçgenlere değil, herhangi bir tek uzunlukta döngüye bakın.
+Üçgeni olmayan bir çizge de üç renk isteyebilir: $C_5$ döngüsünün üçgeni yoktur ve $\chi(C_5) = 3$. Bir çizgenin 2-boyanamaz olduğunu ispatlamak için yalnızca üçgenlere değil, herhangi bir tek uzunlukta döngüye bakın.
 :::
 
 ::: check chk:col-bipartite

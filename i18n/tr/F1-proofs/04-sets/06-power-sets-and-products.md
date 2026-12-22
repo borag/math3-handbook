@@ -1,7 +1,7 @@
 ---
 title: Kuvvet kümeleri ve çarpımlar
 source: content/F1-proofs/04-sets/06-power-sets-and-products.md
-source_hash: "e9dfc843"
+source_hash: "85fb5593"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $A = \{a_1, a_2, \dots, a_n\}$ yazalım ve bütün $a_i$ farklı olsun. $A$'nın
 ::: lean prop:sets-power-set-size
 :::
 
-İspat, okuldan bildiğiniz bir kuralla saydı: iki seçim, sonra yine iki seçim ve böyle devam edince $2^n$ sonuç çıkar. Bölüm 7, bu kurala dayanmayan bir tümevarım ispatı verir ve @exr:sets-power-set-induction onu hazırlar. @fig:power-set-cube içindeki resim, $n = 3$ için yanıt listelerini bir küpün köşeleri olarak gösterir. Evet için $x_i = 1$, hayır için $x_i = 0$ olan bir $(x_1, x_2, x_3)$ köşesi bir alt kümeyi temsil eder.
+Bölüm 7, okulda öğrenilen sayma kuralına dayanmayan bir tümevarım ispatı verir ve @exr:sets-power-set-induction onu hazırlar. @fig:power-set-cube içindeki resim, $n = 3$ için yanıt listelerini bir küpün köşeleri olarak gösterir. Evet için $x_i = 1$, hayır için $x_i = 0$ olan bir $(x_1, x_2, x_3)$ köşesi bir alt kümeyi temsil eder.
 
 ::: figure fig:power-set-cube {fig=f1-power-set-cube width=0.55}
 $\{1, 2, 3\}$ kümesinin sekiz alt kümesi bir küpün köşeleri olarak. Her koordinat, bir elemanın alt kümede olup olmadığını söyler (1 ya da 0). Bir ayrıt, bir elemanda farklılaşan iki alt kümeyi birleştirir ve işaretli yol önce 1'i, sonra 2'yi, sonra 3'ü ekler.
@@ -53,7 +53,7 @@ $$ (a, b) = (c, d) \quad\text{ancak ve ancak}\quad a = c \text{ ve } b = d . $$
 Yani $(1, 2) \neq (2, 1)$ iken $\{1, 2\} = \{2, 1\}$ olur. Ayrıca $(1, 1)$ iki bileşeni eşit olan bir ikilidir, $\{1, 1\} = \{1\}$ ise tek elemanlıdır. Aynı biçimde bir sıralı üçlü $(a, b, c)$'nin üç bileşeni vardır ve uzunluğu $n$ olan bir $(a_1, \dots, a_n)$ listesinin sırayla $n$ bileşeni vardır.
 
 ::: remark rem:sets-kuratowski
-Bir ikili kümelerden yapılabilir. 1921'de Kazimierz Kuratowski $(a, b) = \{\{a\}, \{a, b\}\}$ tanımını önerdi. Bu küme hangi bileşenin önce geldiğini hatırlar: $a$ onun iki elemanında da vardır, $b$ ise yalnızca birinde vardır; $a = b$ ise durum farklıdır. Bu tanımla @def:sets-ordered-pair tanımındaki kural bir teorem olur ve @exr:sets-kuratowski sizden onu ispatlamanızı ister. Bu kitapta tanıma ihtiyacımız yok. Yalnızca kuralı kullanırız.
+Bir ikili kümelerden yapılabilir. 1921'de Kazimierz Kuratowski $(a, b) = \{\{a\}, \{a, b\}\}$ tanımını önerdi. Bu küme hangi bileşenin önce geldiğini hatırlar: $a$ onun iki elemanında da vardır, $b$ ise yalnızca birinde vardır; $a = b$ ise durum farklıdır. Bu tanımla @def:sets-ordered-pair tanımındaki kural bir teorem olur ve @exr:sets-kuratowski sizden onu ispatlamanızı ister. Bu kitap yalnızca kuralı kullanır.
 :::
 
 ## Kartezyen çarpım
@@ -74,8 +74,6 @@ ve $3 \cdot 2 = 6$ elemanı vardır. @fig:product-grid içindeki resim bunları 
 ::: figure fig:product-grid {fig=f1-product-grid width=0.55}
 $\{1, 2, 3\} \times \{p, q\}$ çarpımı bir ızgara olarak: $A$'nın elemanları yatay eksende, $B$'nin elemanları düşey eksende ve her ikili için bir nokta. Boyalı satır, ikinci bileşeni $q$ olan ikilileri, yani $A \times \{q\}$ kümesini içerir.
 :::
-
-Resimdeki ızgarada $B$'nin her elemanı için bir satır vardır ve her satır, $A$'nın her elemanı için bir ikili içerir. Bu sayım bütün sonlu kümeler için işler.
 
 ::: proposition prop:sets-product-size (İkili sayısı)
 $A$'nın $m$ elemanı ve $B$'nin $n$ elemanı varsa $A \times B$'nin $mn$ elemanı vardır: $\lvert A \times B \rvert = \lvert A \rvert \cdot \lvert B \rvert$.

@@ -1,7 +1,7 @@
 ---
 title: Herhangi bir halka üzerinde sol modüller
 source: content/A6-modules/01-modules-over-rings/02-lmod-left.md
-source_hash: "69521949"
+source_hash: "463f897c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Bir $\rho: G \to \mathrm{GL}(V)$ homomorfizması, $G$'nin bir temsilidir. Bu, A8
 
 ::: example ex:lmod-group-modules (Küçük grup cebirleri üzerindeki modüller)
 1. $C_2 = \{1, g\}$. Bir $k[C_2]$-modül, $T^2 = I$ olan bir $T = \rho(g)$ doğrusal dönüşümüyle birlikte bir $V$ vektör uzayıdır. $k = \mathbb{F}_2$ üzerinde, $T$ iki koordinatın yer değiştirmesi olmak üzere $k[C_2]$ modülünün kendisinin, $T$'nin sabit bıraktığı tek bir $\langle 1 + g \rangle$ doğrusu vardır ve bu doğrunun tümleyeni yoktur. Diğer karakteristiklerde $V$ özuzaylarına ayrışır (@exr:lmod-c2-modules).
-2. $C_3 = \langle g \rangle$, $\mathbb{R}^2$ üzerinde etki etsin ve $g$, $2\pi/3$ kadar dönme olsun. Bu durumda alt modüller yalnızca $0$ ve $\mathbb{R}^2$'dir (@exr:lmod-rotation-c3). $\mathbb{R}[C_3]$ modülünün kendisinin burada önemli iki alt modülü vardır: $C_3$'ün her elemanının birim dönüşüm olarak etki ettiği $\langle 1 + g + g^2 \rangle$ doğrusu ve uygun bir tabanda $g$'nin bu dönme olarak etki ettiği $\{a_0 + a_1 g + a_2 g^2 : a_0 + a_1 + a_2 = 0\}$ düzlemi (@fig:lmod-group-action). Her biri bir alt modüldür, çünkü $g$ ile çarpma onu kendi içine gönderir.
+2. $C_3 = \langle g \rangle$, $\mathbb{R}^2$ üzerinde etki etsin ve $g$, $2\pi/3$ kadar dönme olsun. Bu durumda alt modüller yalnızca $0$ ve $\mathbb{R}^2$'dir (@exr:lmod-rotation-c3). $\mathbb{R}[C_3]$ modülünün kendisinin burada önemli iki alt modülü vardır. Biri, $C_3$'ün her elemanının birim dönüşüm olarak etki ettiği $\langle 1 + g + g^2 \rangle$ doğrusudur. Öteki, uygun bir tabanda $g$'nin bu dönme olarak etki ettiği $\{a_0 + a_1 g + a_2 g^2 : a_0 + a_1 + a_2 = 0\}$ düzlemidir (@fig:lmod-group-action). Her biri bir alt modüldür, çünkü $g$ ile çarpma onu kendi içine gönderir.
 3. $S_3$, koordinatları permüte ederek $k^3$ üzerinde etki eder ve bu, $k^3$'ü bir $k[S_3]$-modül yapar. $L = \langle (1, 1, 1) \rangle$ doğrusu ve $P = \{v : v_1 + v_2 + v_3 = 0\}$ düzlemi alt modüllerdir. $k$'nin karakteristiği 3 değilse $k^3 = L \oplus P$ olur. Karakteristik 3 ise $(1, 1, 1)$, $P$ içinde yer alır, yani $L \subset P$ olur ve $k^3$, $L \oplus P$ değildir.
 :::
 

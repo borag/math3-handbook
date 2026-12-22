@@ -1,12 +1,12 @@
 ---
 title: En kısa yollar
 source: content/D1-discrete-mathematics/16-asymptotics/06-shortest-paths.md
-source_hash: "e3e9e5ad"
+source_hash: "e671ebe5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yol haritası, ayrıtlarının uzunlukları olan bir çizgedir. Bir kentten diğer bütün kentlere en kısa güzergâhı bulmak için genişlik öncelikli arama yetmez: o ayrıtları sayar ve daha çok ayrıtlı bir güzergâh daha kısa olabilir. 1956'da E. W. Dijkstra, bu problemi yaklaşık yirmi dakikalık bir düşünmeyle çözen bir yöntem buldu ve onu 1959'da yayımladı [@dijkstra1959]. Bu yöntem bugün de güzergâh planlayıcılarının temelidir.
+Bir yol haritası, ayrıtlarının uzunlukları olan bir çizgedir. Bir kentten diğer bütün kentlere en kısa güzergâhı bulmak için genişlik öncelikli arama yetmez: o ayrıtları sayar ve daha çok ayrıtlı bir güzergâh daha kısa olabilir. 1956'da E. W. Dijkstra, bu problemi çözen bir yöntem buldu ve onu 1959'da yayımladı [@dijkstra1959].
 
 ## Ağırlıklı uzaklıklar
 

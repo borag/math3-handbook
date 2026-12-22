@@ -1,12 +1,12 @@
 ---
 title: Brooks teoremi
 source: content/D1-discrete-mathematics/13-colorings-planar/04-brooks-theorem.md
-source_hash: "5e0f35d7"
+source_hash: "d0178026"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tam çizgeler ve tek uzunlukta döngüler, açgözlü $\chi(G) \le \Delta(G) + 1$ sınırına ulaşır. $\Delta(G) + 1$ renk gerektiren başka çizgeler var mı? R. L. Brooks 1941'de, çizge bağlantılı olduğu sürece böyle çizgelerin olmadığını ispatladı [@brooks1941]. Teoremini ifade edeceğiz, önemli bir özel durumunu ispatlayacağız ve tam ispatı notlarda anılan kitaplara bırakacağız.
+Tam çizgeler ve tek uzunlukta döngüler, açgözlü $\chi(G) \le \Delta(G) + 1$ sınırına ulaşır. R. L. Brooks 1941'de, bağlantılı başka hiçbir çizgenin bu sınıra ulaşmadığını ispatladı [@brooks1941]. Teoremini ifade edeceğiz ve önemli bir özel durumunu ispatlayacağız.
 
 ## İfade
 
@@ -15,13 +15,9 @@ $G$ bağlantılı bir çizge olsun. $G$ ne bir tam çizge ne de tek uzunlukta bi
 $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 :::
 
-İki istisnanın ikisine de ihtiyacımız var. $K_n$ için $\Delta = n - 1$ ve $\chi = n$ olur. Tek uzunlukta bir döngü için $\Delta = 2$ ve $\chi = 3$ olur. Teorem, açgözlü sınıra ulaşan bağlantılı çizgelerin yalnızca bunlar olduğunu söyler.
-
-$\Delta \le 2$ için teorem kolaydır: $\Delta \le 1$ olan bağlantılı bir çizge $K_1$ ya da $K_2$'dir, $\Delta = 2$ olan bağlantılı bir çizge ise bir yol ya da bir döngüdür. Yani asıl içerik $\Delta \ge 3$ durumundadır.
-
 ## Bir özel durum
 
-Bir köşenin derecesi $\Delta(G)$'den küçükse, açgözlü algoritma için iyi bir sıra bulmak kolaydır. Fikir şudur: bu köşeyi en son boyayın ve diğer her köşeyi, komşularından biri henüz boyanmamışken boyayın.
+Bir köşenin derecesi $\Delta(G)$'den küçükse, açgözlü algoritma için iyi bir sıra bulmak kolaydır: bu köşeyi en son boyayın ve diğer her köşeyi, komşularından biri henüz boyanmamışken boyayın.
 
 ::: proposition prop:col-brooks-nonregular (Düzenli olmayan çizgeler için Brooks)
 $G$, derecesi $\Delta(G)$'den küçük bir $r$ köşesi olan bağlantılı bir çizge olsun. O zaman $\chi(G) \le \Delta(G)$ olur.
@@ -33,7 +29,7 @@ $\Delta = \Delta(G)$ olsun ve $d(v)$, $v$'den $r$'ye olan uzaklığı göstersin
 $v \ne r$ olan bir köşe alın. $v$'den $r$'ye giden en kısa yol, $d(u) = d(v) - 1$ olan bir $u$ komşusuna giden bir ayrıtla başlar. Bu $u$, sırada $v$'den sonra gelir, dolayısıyla $v$ boyanırken henüz boyanmamıştır. Böylece $v$'nin en çok $\deg(v) - 1 \le \Delta - 1$ komşusu $v$'den önce boyanmıştır ve açgözlü algoritma $v$'ye en çok $\Delta$ numaralı bir renk verir. $r$ köşesi en son gelir ve $\deg(r) \le \Delta - 1$ komşusu vardır, bu yüzden o da en çok $\Delta$ numaralı bir renk alır.
 :::
 
-İspattaki sıra, $r$'den başlayan bir genişlik öncelikli arama ağacının köşelerinin tersten okunmuş hâlidir. Her köşe, ağaçtaki ebeveyni hâlâ boşken boyanır. Bu fikir, tam teoremin ispatının da başlangıcıdır. Düzenli bir çizge için ispat, son köşeyi ve onun iki komşusunu özenle seçer, böylece bu iki komşu aynı rengi alır. O zaman son köşe en çok $\Delta - 1$ renk görür. L. Lovász'a ait bu ispatı [@west2001, Kısım 5.1] ya da [@diestel2017, Kısım 5.2] içinde okuyabilirsiniz.
+Aynı fikir, tam teoremin L. Lovász'a ait ispatının da başlangıcıdır. Bu ispatı [@west2001, Kısım 5.1] ya da [@diestel2017, Kısım 5.2] içinde okuyabilirsiniz.
 
 ::: example ex:col-brooks-examples (Brooks teoremi iş başında)
 1. Petersen çizgesi bağlantılıdır, 3-düzenlidir, tam çizge değildir ve döngü değildir. Bu yüzden @thm:brooks gereğince $\chi \le 3$ olur. Çizgede bir 5-döngüsü de olduğu için $\chi = 3$ olur.

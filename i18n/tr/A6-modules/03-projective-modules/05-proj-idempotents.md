@@ -1,7 +1,7 @@
 ---
 title: İdempotent matrisler
 source: content/A6-modules/03-projective-modules/05-proj-idempotents.md
-source_hash: "4525aef5"
+source_hash: "be711d65"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

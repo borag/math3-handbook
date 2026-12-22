@@ -1,7 +1,7 @@
 ---
 title: Bir çizgenin kritik grubu
 source: content/A6-modules/04-pid-modules-at-work/04-pidm-critical.md
-source_hash: "91c96a31"
+source_hash: "0308f9a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $G$, $n \geq 2$ köşeli bağlantılı bir çizge olsun.
 
 @ex:lap-square içindeki köşegenli kare için, ayrıtlar $12$, $23$, $34$, $41$ ve $13$ olsun. $4$ köşesini silmek şunu verir:
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
-$2$ köşesini silmek de determinantı yine $8$ olan farklı bir matris verir. $L_4$'ün $-1$ elemanları tersinirdir, dolayısıyla $\Delta_1 = 1$ ve $\Delta_2 = 1$ olur ($1, 2$ satırları ile $2, 3$ sütunlarının minörü $1 + 2 = 3$, $1, 2$ satırları ile $1, 2$ sütunlarının minörü $5$'tir). Böylece $K(G) \cong \mathbb{Z}/8$ olur. @exr:pidm-square-diagonal bunu hamlelerle bulur.
+$2$ köşesini silmek de determinantı yine $8$ olan farklı bir matris verir. $L_4$'ün $-1$ elemanları tersinirdir, dolayısıyla $\Delta_1 = 1$ ve $\Delta_2 = 1$ olur. Gerçekten de $1, 2$ satırları ile $2, 3$ sütunlarının minörü $1 + 2 = 3$, $1, 2$ satırları ile $1, 2$ sütunlarının minörü $5$'tir. Böylece $K(G) \cong \mathbb{Z}/8$ olur. @exr:pidm-square-diagonal bunu hamlelerle bulur.
 
 ::: algorithm alg:pidm-critical (Bir çizgenin kritik grubu)
 Girdi: $1, \dots, n$ köşeli bağlantılı bir $G$ çizgesi, ayrıt listesiyle verilir. Çıktı: $K(G)$'nin $1$'den büyük değişmez çarpanları $d_i$ ve mertebesi.
@@ -111,13 +111,13 @@ Bir dizinin bittiği kararlı konfigürasyon ateşlemelerin sırasına bağlı d
 $v \neq q$ köşelerindeki kararlı bir $c$ konfigürasyonuna, şu sınama başarılı olduğunda *kalıcı* denir: her $c_v$'ye $v$'den $q$'ya giden ayrıt sayısını ekleyin ve kararlı hâle getirin. Sınama, her $v \neq q$ köşesi tam bir kez ateşlendiğinde başarılıdır.
 :::
 
-Bu, Dhar'ın yanma sınamasıdır. Ad, $q$'dan başlayan bir yangından gelir: bir köşe, yangının henüz ulaşmadığı ayrıtlarının sayısı kadar ya da daha fazla çipe sahipse yanar ve yangın her köşeye ulaşırsa $c$ kalıcıdır.
+Bu, Dhar'ın yanma sınamasıdır. Ad, $q$'dan başlayan bir yangından gelir. Bir köşe, yangının henüz ulaşmadığı ayrıtlarının sayısı kadar ya da daha fazla çipe sahipse yanar. Yangın her köşeye ulaşırsa $c$ konfigürasyonu kalıcıdır.
 
 ::: theorem thm:pidm-recurrent-group (Kalıcı konfigürasyonlar)
 $G$ bağlantılı olsun ve çukuru $q$ olsun. $\mathbb{Z}^{n-1}$ içinde $L_q\mathbb{Z}^{n-1}$'nin her yan kümesi tek bir kalıcı konfigürasyon içerir. Dolayısıyla kalıcı konfigürasyonların sayısı $|K(G)| = \det L_q$'dur.
 :::
 
-Teoremi ispatlamıyoruz; bkz. [@biggs1999] ve @exr:pidm-sandpile. $4$ çukurlu $C_4$ döngüsünde kararlı bir konfigürasyon $1, 2, 3$ köşelerinin her birine $0$ ya da $1$ çip koyar ve kalıcı olanlar en çok bir köşesi boş olan dört konfigürasyondur (@exr:pidm-cycle-four); bu, $K(C_4) \cong \mathbb{Z}/4$ ile uyuşur. $0, \dots, 4$ köşeli ve $4$ çukurlu $C_5$ üzerinde, $0, 1, 2, 3$ köşelerindeki $(3, 0, 1, 0)$ konfigürasyonu kararlı değildir. $0$ köşesinin bir kez ateşlenmesi onu kararlı olan $(1, 1, 1, 0)$ yapar.
+Teoremi ispatlamıyoruz; bkz. [@biggs1999] ve @exr:pidm-sandpile. $4$ çukurlu $C_4$ döngüsünde kararlı bir konfigürasyon $1, 2, 3$ köşelerinin her birine $0$ ya da $1$ çip koyar. Kalıcı olanlar en çok bir köşesi boş olan dört konfigürasyondur (@exr:pidm-cycle-four); bu, $K(C_4) \cong \mathbb{Z}/4$ ile uyuşur. $0, \dots, 4$ köşeli ve $4$ çukurlu $C_5$ üzerinde, $0, 1, 2, 3$ köşelerindeki $(3, 0, 1, 0)$ konfigürasyonu kararlı değildir. $0$ köşesinin bir kez ateşlenmesi onu kararlı olan $(1, 1, 1, 0)$ yapar.
 
 ::: check chk:pidm-critical
 1. $q$ bir uç köşe olmak üzere, üç köşeli yolun indirgenmiş Laplace matrisini ve kritik grubunu bulun.

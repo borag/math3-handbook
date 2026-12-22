@@ -1,14 +1,12 @@
 ---
 title: Artin halkasının radikali
 source: content/A6-modules/12-jacobson-radical/04-jrad-artinian.md
-source_hash: "aeb27b31"
+source_hash: "88a7be83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Radikal nilpotenttir
-
-Kısım 12.2'deki örneklerde sonlu halkaların radikalleri nilpotentti. Artin halkası olmayan $k[[x]]$ halkasının radikali $(x)$ ise nil bile değildi. Farkı azalan zincir koşulu açıklar.
 
 ::: theorem thm:jrad-artinian-nilpotent (Artin halkasının radikali nilpotenttir)
 $R$ bir sol Artin halkası ve $J = J(R)$ olsun. O zaman bir $k$ için $J^k = 0$ olur. Yani $J$, $R$'nin en büyük nilpotent sol idealidir ve aynı zamanda en büyük nil sol idealidir.
@@ -20,7 +18,7 @@ $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ sol ideal zinciri durur, dolay�
 Nilpotent bir sol ideal nildir ve nil bir sol ideal @prop:jrad-nil-in-radical gereğince $J$'nin içinde yer alır. $J$ nilpotent olduğundan, iki türden de sol idealler arasında en büyüğüdür.
 :::
 
-Demek ki sol Artin halkasında radikal nilpotent elemanlardan oluşur. Her basit modülü $J$ sıfırlar, dolayısıyla basit $R$-modülleri, basit $R/J$-modülleridir. Sonraki teorem $R/J$'nin yarı basit olduğunu gösterir, bu yüzden bu modülleri Bölüm 11 sıralar.
+Her basit modülü $J$ sıfırlar, dolayısıyla basit $R$-modülleri, basit $R/J$-modülleridir. Sonraki teorem $R/J$'nin yarı basit olduğunu gösterir, bu yüzden bu modülleri Bölüm 11 sıralar.
 
 ## Bölüm halkası yarı basittir
 
@@ -63,8 +61,6 @@ $A$, bir $k$ cismi üzerinde sonlu boyutlu bir cebir olsun.
 :::
 
 Madde 2, karakteristik $p$ için geçersizdir. $\mathbb{F}_2[C_2]$ içinde $L_1$ bir düzlemin birim dönüşümüdür ve izi $2 = 0$ olur, $L_g$ ise $1, g$ tabanını yer değiştirir ve izi $0$ olur. Böylece bütün izler sıfırdır, oysa $J = \mathbb{F}_2(1 + g)$ bir doğrudur.
-
-Önerme, $J(A)$'yı hesaplamanın bir yolunu verir.
 
 ::: algorithm alg:jrad-radical (Küçük bir cebirin radikali)
 Girdi: $\mathbb{Q}$ ya da küçük bir $\mathbb{F}_p$ cismi üzerinde, $e_i e_j = \sum_l c_{ijl} e_l$ yapı sabitleriyle verilen bir $A$ cebiri. Çıktı: $J(A)$'nın bir tabanı.
@@ -117,7 +113,7 @@ for _, x := range all {
 }
 ```
 
-İki fonksiyon da 3. adımla biter ve testler, kontrolün ideal olmayan bir kümeyi, alt uzay olmayan bir kümeyi ve cebirin tamamını reddettiğini gösterir. $T_4(\mathbb{Q})$ için program $\dim J = 6$ bulur. $S_3$ simetrik grubu için $\dim J(\mathbb{F}_3[S_3]) = 4$ bulur, $J(\mathbb{F}_2[S_3])$ ise $1$ boyutludur ve grubun elemanlarının toplamı tarafından gerilir. Böylece yarı basit bölüm $\mathbb{F}_2[S_3]/J$ için boyut $5$, $\mathbb{F}_3[S_3]/J$ için boyut $2$ olur.
+$T_4(\mathbb{Q})$ için program $\dim J = 6$ bulur. $S_3$ simetrik grubu için $\dim J(\mathbb{F}_3[S_3]) = 4$ bulur, $J(\mathbb{F}_2[S_3])$ ise $1$ boyutludur ve grubun elemanlarının toplamı tarafından gerilir. Böylece yarı basit bölüm $\mathbb{F}_2[S_3]/J$ için boyut $5$, $\mathbb{F}_3[S_3]/J$ için boyut $2$ olur.
 
 ::: check chk:jrad-artinian
 1. $R = \mathbb{Z}/72$ için $J^k = 0$ olan en küçük $k$ değerini ve $R$'nin basit modüllerini bulun.

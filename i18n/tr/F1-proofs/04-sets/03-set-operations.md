@@ -1,12 +1,12 @@
 ---
 title: Birleşim, kesişim ve fark
 source: content/F1-proofs/04-sets/03-set-operations.md
-source_hash: "f889e586"
+source_hash: "ed8eebad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki kümeden yeni kümeler yapabiliriz, tıpkı iki sayıdan toplama ve çarpma ile yeni sayılar yaptığımız gibi. @fig:sets-opening içindeki resimde verilen 12'nin ve 18'in bölenlerini yeniden alalım:
+İki kümeden yeni kümeler yapabiliriz. @fig:sets-opening içindeki resimde verilen 12'nin ve 18'in bölenlerini yeniden alalım:
 $$ A = \{1, 2, 3, 4, 6, 12\}, \qquad B = \{1, 2, 3, 6, 9, 18\} . $$
 İki kümeden en az birinde olan sayıları, iki kümede de olan sayıları ya da $A$'da olup $B$'de olmayan sayıları toplayabiliriz. Bu üç yeni kümenin her biri, Bölüm 1'deki bir bağlaca karşılık gelir: “veya”, “ve” ve “ve değil”.
 
@@ -40,7 +40,7 @@ $I = [0, 2]$ ve $J = [1, 3]$ olsun. Bir $x$ sayısı, $0 \leq x \leq 2$ veya $1 
 
 ## Venn şemaları ve tümleyen
 
-Birçok problemde bütün kümeler tek bir sabit kümenin alt kümeleridir. Tam sayılarla ilgili bir problemde bu küme $\mathbb{Z}$, düzlemin noktalarıyla ilgili bir problemde düzlemin kendisidir. Bu sabit kümeye evrensel küme deriz ve onu $U$ ile gösteririz.
+Birçok problemde bütün kümeler tek bir sabit kümenin alt kümeleridir. Tam sayılarla ilgili bir problemde bu küme $\mathbb{Z}$, düzlemin noktalarıyla ilgili bir problemde düzlemin kendisidir.
 
 ::: definition def:complement (Tümleyen)
 $U$ bir küme, yani problemin **evrensel küme**si (universal set) olsun ve $A \subseteq U$ olsun. $A$'nın **tümleyen**i (complement), $U$'nun $A$'da olmayan elemanlarının kümesidir:

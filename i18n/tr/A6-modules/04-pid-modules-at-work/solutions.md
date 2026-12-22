@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A6-modules/04-pid-modules-at-work/solutions.md
-source_hash: "afc25ea7"
+source_hash: "e512fa7f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ Bir tam sayı çözümü her $N$ modülünde bir çözümdür. Tersine, $D = PAQ
 
 ::: solution exr:pidm-critical-tree
 1. $L_q$'nun $u$ satırında $u$ yerinde $1$ vardır ve $w \neq q$ ise $w$ yerinde $-1$ vardır. $w = q$ ise $u$ satırı ve sütunu zaten $(1)$ ve sıfırlardır. $w \neq q$ ise sütun $u$'yu sütun $w$'ya, sonra satır $u$'yu satır $w$'ya ekleyin. $u$ satırı ve sütunu $(1)$ ve sıfırlar olur ve $(w, w)$ elemanı, $w$'nun $T - u$ içindeki derecesi olan $\deg w - 1$ olur. Geri kalanı $L_q(T - u)$'dur.
-2. Köşe sayısı üzerinden tümevarımla, $L_q(T)$'nin Smith biçimi $I$'dır: bir ayrıtlı ağaç için $L_q = (1)$. Yani $K(T) = 0$ ve @thm:pidm-recurrent-group gereğince $T$'nin tek bir kalıcı konfigürasyonu vardır. $m_v = \deg v - 1$ olan $m$ konfigürasyonu kalıcıdır: $\beta$ eklendikten sonra köşeler, $q$'nun komşularından başlayarak $q$'ya uzaklıklarına göre sırayla ateşlenir, çünkü her köşe $q$'ya daha yakın komşusundan bir çip alır ve sonra $\deg v$ çipi olur; her köşe bir kez ateşlenir.
+2. Köşe sayısı üzerinden tümevarımla, $L_q(T)$'nin Smith biçimi $I$'dır: bir ayrıtlı ağaç için $L_q = (1)$. Yani $K(T) = 0$ ve @thm:pidm-recurrent-group gereğince $T$'nin tek bir kalıcı konfigürasyonu vardır. $m_v = \deg v - 1$ olan $m$ konfigürasyonu kalıcıdır. $\beta$ eklendikten sonra köşeler, $q$'nun komşularından başlayarak $q$'ya uzaklıklarına göre sırayla ateşlenir. Gerçekten de her köşe $q$'ya daha yakın komşusundan bir çip alır ve sonra $\deg v$ çipi olur. Her köşe bir kez ateşlenir.
 :::
 
 ::: solution exr:pidm-recurrence-module

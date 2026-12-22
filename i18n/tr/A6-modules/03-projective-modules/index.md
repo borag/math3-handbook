@@ -1,7 +1,7 @@
 ---
 title: Serbest ve projektif modüller
 source: content/A6-modules/03-projective-modules/index.md
-source_hash: "95aedaae"
+source_hash: "f2cc349b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Serbest bir modülden çıkan bir dönüşüm, tabanı istediği yere gönderebi
 Solda: $P$ modülü, her $f: P \to N$ dönüşümü her $p: M \to N$ örten dönüşümü üzerinden kaldırılabiliyorsa projektiftir. Yani $pg = f$ olan bir $g: P \to M$ vardır. Sağda: $\mathbb{Z}/2$, $\mathbb{Z}$ üzerinde projektif değildir. $\mathbb{Z}/2$ modülünün birim dönüşümünün $\mathbb{Z} \to \mathbb{Z}/2$ indirgemesi üzerinden bir kaldırması yoktur, çünkü her $\mathbb{Z}/2 \to \mathbb{Z}$ homomorfizması $0$'dır.
 :::
 
-Projektif modüller, serbest modüllerin toplam terimleridir. Bir esas ideal bölgesi üzerinde sonlu üreteçli olanlar serbesttir, bu yüzden A4 onlara ihtiyaç duymadı. Başka halkalar üzerinde çok daha fazlası vardır. Bu bölüm onları dört yerde bulur: $\mathbb{Z}/6$ gibi bir halka çarpımında, $M_2(k)$ matris halkasında, esas olmayan bir idealin projektif olduğu $\mathbb{Z}[\sqrt{-5}]$ halkasında ve küre üzerindeki polinom fonksiyonlarının halkasında. Bu son halkada teğet vektör alanları, serbest olmayan ama halkanın bir kopyası eklenince serbest olan bir modül verir. İdempotent matrisler hepsini tanımlar. Son kısım bir modülü çözmek için serbest modülleri kullanır ve bu, homolojik cebirin başlangıcıdır. Bölümün Go paketi $\mathbb{Z}$, $\mathbb{Q}$ ve $\mathbb{Z}[\sqrt{-5}]$ üzerinde idempotent matrisleri sınar, $\mathbb{Z}$ ve $k[x]$ üzerinde serbest çözülümleri hesaplar.
+Projektif modüller, serbest modüllerin toplam terimleridir. Bir esas ideal bölgesi üzerinde sonlu üreteçli olanlar serbesttir, bu yüzden A4 onlara ihtiyaç duymadı. Başka halkalar üzerinde çok daha fazlası vardır. Bu bölüm onları dört yerde bulur. İlk ikisi, $\mathbb{Z}/6$ gibi bir halka çarpımı ve $M_2(k)$ matris halkasıdır. Üçüncüsü, esas olmayan bir idealin projektif olduğu $\mathbb{Z}[\sqrt{-5}]$ halkasıdır. Dördüncüsü, küre üzerindeki polinom fonksiyonlarının halkasıdır. Bu son halkada teğet vektör alanları, serbest olmayan ama halkanın bir kopyası eklenince serbest olan bir modül verir. İdempotent matrisler hepsini tanımlar. Son kısım bir modülü çözmek için serbest modülleri kullanır ve bu, homolojik cebirin başlangıcıdır. Bölümün Go paketi $\mathbb{Z}$, $\mathbb{Q}$ ve $\mathbb{Z}[\sqrt{-5}]$ üzerinde idempotent matrisleri sınar, $\mathbb{Z}$ ve $k[x]$ üzerinde serbest çözülümleri hesaplar.
 
 ## Hedefler
 

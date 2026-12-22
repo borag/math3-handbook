@@ -1,14 +1,14 @@
 ---
 title: Güçlü tümevarım
 source: content/F1-proofs/07-induction/03-strong-induction.md
-source_hash: "ec2db577"
+source_hash: "ed7ff0f4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir postanede 4 sentlik ve 5 sentlik pullar satılıyor. Hangi posta ücretlerini tam olarak ödeyebilirsiniz? İlk birkaçını deneyin: 8, $4 + 4$'tür, 9, $4 + 5$'tir, 10, $5 + 5$'tir, 12, $4 + 4 + 4$'tür, 13, $4 + 4 + 5$'tir ve böyle sürer. 11 sent, 7 sent ve 6 sent mümkün değildir. 12'den itibaren her tutar işe yarıyor gibi görünüyor.
 
-Bunu tümevarımla ispatlamaya çalışın. $k + 1$ sent ödemek için $k$ sent pek işe yaramaz: bir sent ekleyemezsiniz. Ama $k - 3$ sent işe yarar: $k - 3$ sent ödeyin ve 4 sentlik bir pul ekleyin. Yani $k + 1$ için iddianın ispatı, $k - 3$ için iddiayı ister. Bu daha önceki bir sayıdır ama hemen önceki sayı değildir. Sıradan tümevarım size yalnızca $P(k)$'yi verir. Bu kısım, $P$'yi daha önceki bütün sayılar için aynı anda varsayabileceğinizi gösteriyor.
+Bunu tümevarımla ispatlamaya çalışın. $k + 1$ sent ödemek için $k$ sent pek işe yaramaz: bir sent ekleyemezsiniz. Ama $k - 3$ sent işe yarar: $k - 3$ sent ödeyin ve 4 sentlik bir pul ekleyin. Sıradan tümevarım size yalnızca $P(k)$'yi verir. Bu kısım, $P$'yi daha önceki bütün sayılar için aynı anda varsayabileceğinizi gösteriyor.
 
 ## İlke
 

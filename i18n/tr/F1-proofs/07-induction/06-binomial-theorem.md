@@ -1,7 +1,7 @@
 ---
 title: Binom teoremi
 source: content/F1-proofs/07-induction/06-binomial-theorem.md
-source_hash: "a4499e5b"
+source_hash: "5fd668d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \binom{n}{0} = 1, \qquad \binom{0}{k + 1} = 0, \qquad \binom{n + 1}{k + 1} = 
 $\binom{n}{k}$ ifadesi “$n$'nin $k$'lı kombinasyonu” diye okunur. Üçüncü eşitlik Pascal kuralıdır.
 :::
 
-Bir $n$ için değerler $n - 1$ için değerlerden gelir; bu yüzden tanım, her adımda bütün bir değer satırı olan, $n$ üzerinde bir özyinelemedir. Binom katsayılarının satır satır yazılmasıyla oluşan üçgene **Pascal üçgeni** (Pascal's triangle) denir (@fig:pascal-triangle içindeki resim): $n$. satır $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$ sayılarını sıralar ve içteki her eleman, üstündeki iki elemanın toplamıdır.
+Binom katsayılarının satır satır yazılmasıyla oluşan üçgene **Pascal üçgeni** (Pascal's triangle) denir (@fig:pascal-triangle içindeki resim): $n$. satır $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$ sayılarını sıralar ve içteki her eleman, üstündeki iki elemanın toplamıdır.
 
 ::: figure fig:pascal-triangle {fig=f1-pascal-triangle width=0.64}
 Pascal üçgeninin 0'dan 7'ye kadar satırları. Her eleman, üstündeki iki elemanın toplamıdır; işaretli elemanlar $\binom{4}{1} + \binom{4}{2} = 4 + 6 = 10 = \binom{5}{2}$ eşitliğini gösterir.
@@ -38,8 +38,6 @@ $n$ üzerinde tümevarımla. $n = 0$ için tanım gereğince $\binom{0}{0} = 1$ 
 :::
 
 ## Aynı sayıların iki başka yüzü
-
-Binom katsayıları iki başka biçimde de karşımıza çıkar: faktöriyelli bir formül olarak ve alt kümelerin bir sayımı olarak.
 
 ::: proposition prop:ind-choose-factorial (Faktöriyel formülü)
 $0 \leq k \leq n$ için
@@ -95,8 +93,6 @@ Birinci toplamda $j = k + 1$ yazın; toplam $\sum_{j=1}^{n+1} \binom{n}{j-1} a^j
 Demek ki $(a + b)^{n+1} = \sum_{j=0}^{n+1} \binom{n+1}{j} a^j b^{n+1-j}$; bu, $n + 1$ için formüldür.
 :::
 
-İspat, kısmın başındaki hesabın her $n$ için bir kez yapılmış hâlidir. Pascal kuralı oradadır, çünkü çarpımın her terimi bir payı $a$ ile üst satırın çarpımından, bir payı da $b$ ile üst satırın çarpımından alır.
-
 ::: corollary cor:ind-row-sums (Satır toplamları)
 Her $n \in \mathbb{N}$ için $\sum_{k=0}^{n} \binom{n}{k} = 2^n$ ve her $n \geq 1$ için $\sum_{k=0}^{n} (-1)^k \binom{n}{k} = 0$.
 :::
@@ -124,7 +120,7 @@ for m := 1; m <= n; m++ {
 return row
 ```
 
-Program yalnızca toplama yapar ve @prop:ind-choose-factorial önermesindeki büyük faktöriyelleri hiç oluşturmaz. Elemanlar olabildiğince küçük kalır. 64 bitlik sözcüklerle 67. satıra kadarki satırlar sığar.
+Program yalnızca toplama yapar ve @prop:ind-choose-factorial önermesindeki büyük faktöriyelleri hiç oluşturmaz. 64 bitlik sözcüklerle 67. satıra kadarki satırlar sığar.
 
 ::: pitfall pit:ind-freshman-power
 Binom teoremi, $2ab = 0$ olmadıkça $(a + b)^2 = a^2 + b^2$ eşitliğinin yanlış olduğunu ve $n \geq 2$ için $(a + b)^n = a^n + b^n$ eşitliğinin genelde yanlış olduğunu gösterir: $0 < k < n$ olan $\binom{n}{k} a^k b^{n-k}$ iç terimleri eksiktir. Örneğin $(1 + 1)^3 = 8$, ama $1^3 + 1^3 = 2$. Aynı hata $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$ biçiminde de görülür; bu eşitlik $a = b = 1$ için bozulur. Bir toplamın kuvvetini gördüğünüzde onu binom teoremiyle açın.

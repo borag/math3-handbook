@@ -1,7 +1,7 @@
 ---
 title: A4'ten ne taşınır
 source: content/A6-modules/01-modules-over-rings/04-lmod-carry-over.md
-source_hash: "9293df5c"
+source_hash: "b7607ec8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

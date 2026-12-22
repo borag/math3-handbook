@@ -1,12 +1,12 @@
 ---
 title: Sonraki adım
 source: content/A6-modules/99-back/02-a6-where-next.md
-source_hash: "244f014e"
+source_hash: "9148e500"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık herhangi bir halka üzerindeki modüllerle çalışabilir, diyagramları izleyebilir ve yılan lemmasını kullanabilirsiniz. Bir modülün serbest, projektif, injektif ya da yassı olup olmadığına karar verebilir; tensör çarpımlarını, homomorfizma gruplarını ve lokalizasyonları hesaplayabilirsiniz. Bir tam sayı matrisini Smith ya da Hermite normal biçimine getirebilir, buradan değişmeli grupları, tam sayı çözümlerini ve çizgelerin kritik gruplarını okuyabilirsiniz. Bir modülü uzunluğuyla ölçebilir ve ayrışmaz parçalara ayırabilirsiniz. Yarı basit bir halkayı Artin-Wedderburn teoremiyle matris halkalarına ayrıştırabilir, Jacobson radikalini ve Nakayama lemmasını kullanabilir, kuaterniyon cebirleriyle ve Brauer grubuyla hesap yapabilir, iki halkanın ne zaman aynı modüllere sahip olduğunu söyleyebilirsiniz. Bu beceriler birkaç yolu açar.
+Artık herhangi bir halka üzerindeki modüllerle çalışabilir, diyagramları izleyebilir ve yılan lemmasını kullanabilirsiniz. Bir modülün serbest, projektif, injektif ya da yassı olup olmadığına karar verebilir; tensör çarpımlarını, homomorfizma gruplarını ve lokalizasyonları hesaplayabilirsiniz. Bir tam sayı matrisini Smith ya da Hermite normal biçimine getirebilir, buradan değişmeli grupları, tam sayı çözümlerini ve çizgelerin kritik gruplarını okuyabilirsiniz. Bir modülü uzunluğuyla ölçebilir ve ayrışmaz parçalara ayırabilirsiniz. Yarı basit bir halkayı Artin-Wedderburn teoremiyle matris halkalarına ayrıştırabilir, Jacobson radikalini ve Nakayama lemmasını kullanabilirsiniz. Kuaterniyon cebirleriyle ve Brauer grubuyla hesap yapabilir, iki halkanın ne zaman aynı modüllere sahip olduğunu söyleyebilirsiniz. Bu beceriler birkaç yolu açar.
 
 ## A8 Sonlu Grupların Temsilleri
 
@@ -18,7 +18,7 @@ Bölüm 7 modülleri lokalize etti, Bölüm 12 Nakayama lemmasını ispatladı. 
 
 ## A9 Lie Cebirleri
 
-Bir Lie cebiri bir modül üzerinde etki eder ve onun modülleri bir halkanın, yani evrensel sarmalayan cebirinin modülleridir. Bu cebir, Bölüm 8'deki tensör cebirinin bir bölümüdür. A9, $\mathbb{C}$ üzerinde yarı basit bir Lie cebirinin her sonlu boyutlu modülünün, Bölüm 10'daki anlamda yarı basit olduğunu söyleyen Weyl teoremini ispatlar. Bölüm 8'in simetrik cebir için verdiği gibi sarmalayan cebir için bir taban veren Poincaré, Birkhoff ve Witt teoremini ispatlar ve basit modülleri en yüksek ağırlıklarıyla sınıflandırır.
+Bir Lie cebiri bir modül üzerinde etki eder ve onun modülleri bir halkanın, yani evrensel sarmalayan cebirinin modülleridir. Bu cebir, Bölüm 8'deki tensör cebirinin bir bölümüdür. A9, $\mathbb{C}$ üzerinde yarı basit bir Lie cebirinin her sonlu boyutlu modülünün, Bölüm 10'daki anlamda yarı basit olduğunu söyleyen Weyl teoremini ispatlar. Bölüm 8'in simetrik cebir için verdiği gibi sarmalayan cebir için bir taban veren Poincaré, Birkhoff ve Witt teoremini ispatlar. Basit modülleri de en yüksek ağırlıklarıyla sınıflandırır.
 
 ## A10 Homolojik Cebir
 
@@ -26,7 +26,7 @@ Bölüm 3 serbest ve projektif çözülümleri kurdu, Bölüm 7 her modülü bir
 
 ## A18 Değişmeli Olmayan Halkalar
 
-Bölüm 11'den Bölüm 14'e kadar yarı basite yakın halkalar incelendi. A18 ondan uzak halkalara gider: diferansiyel operatörlerin Weyl cebiri, Ore'nin kesirler halkaları ve Goldie teoremi, Jacobson yoğunluk teoremi ve bir polinom özdeşliğini sağlayan halkalar. Devirli cebirleri ve çapraz çarpımları kurar. Bölüm 13'teki kuaterniyon cebirleri 2. dereceden devirli cebirlerdir ve bir sayı cismi üzerindeki her merkezî basit cebir bir devirli cebirdir. Lisansüstü öğrenciler için bir kitaptır.
+Bölüm 11'den Bölüm 14'e kadar yarı basite yakın halkalar incelendi. A18 ondan uzak halkalara gider. Konuları şunlardır: diferansiyel operatörlerin Weyl cebiri, Ore'nin kesirler halkaları, Goldie teoremi, Jacobson yoğunluk teoremi ve bir polinom özdeşliğini sağlayan halkalar. Devirli cebirleri ve çapraz çarpımları kurar. Bölüm 13'teki kuaterniyon cebirleri 2. dereceden devirli cebirlerdir ve bir sayı cismi üzerindeki her merkezî basit cebir bir devirli cebirdir. Lisansüstü öğrenciler için bir kitaptır.
 
 ## Bu kitabın yanında
 

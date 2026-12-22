@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/A6-modules/03-projective-modules/notes.md
-source_hash: "4be88caa"
+source_hash: "0bf6b9f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Projektif modüller, bir adları olmadan önce sayı teorisinde ortaya çıktı. Steinitz, 1911'de bir sayı cisminin tam sayılar halkası üzerindeki sonlu üreteçli modülleri inceledi [@steinitz1911]. Burulması olmayan her böyle modülün ideallerin bir direkt toplamı olduğunu ve $I \oplus J \cong R \oplus IJ$ olduğunu gösterdi. Bu, @thm:proj-steinitz teoremidir. Böylece ideal sınıfları, bu modüllerin serbest olmaktan ne kadar uzak olduğunu ölçer.
 
-Serbest çözülümler daha da eskidir. Hilbert'in cebirsel formlar teorisi üzerine 1890 tarihli makalesi [@hilbert1890] taban teoremini ve syzygy teoremini ispatladı: bir polinom halkası üzerindeki bir modülün üreteçleri arasındaki bağıntıların kendi bağıntıları vardır ve $n$ değişken için zincir en çok $n$ adımda durur.
+Serbest çözülümler daha da eskidir. Hilbert'in cebirsel formlar teorisi üzerine 1890 tarihli makalesi [@hilbert1890] taban teoremini ve syzygy teoremini ispatladı. İkincisi şunu söyler: bir polinom halkası üzerindeki bir modülün üreteçleri arasındaki bağıntıların kendi bağıntıları vardır ve $n$ değişken için zincir en çok $n$ adımda durur.
 
 Cartan ve Eilenberg, *Homological Algebra* kitabında [@cartaneilenberg1956] projektif modüllere ad verdi, tanım olarak kaldırma özelliğini aldı ve projektif çözülümler üzerine türetilmiş funktörler kurdu. Kaplansky 1958'de, yerel bir halka üzerindeki projektif modüllerin sonlu üreteçli olma koşulu olmadan da serbest olduğunu ispatladı [@kaplansky1958]; @exr:proj-kaplansky sonlu üreteçli durumdur.
 

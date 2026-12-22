@@ -1,18 +1,18 @@
 ---
 title: Asimptotik ve algoritmalar
 source: content/D1-discrete-mathematics/16-asymptotics/index.md
-source_hash: "35bd16c5"
+source_hash: "24cdf43e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümün programlarını denediğimiz sunucuda birleştirmeli sıralama, bir milyon rastgele sayıdan oluşan bir listeyi yarım saniyeden kısa sürede sıraya koydu. Eklemeli sıralama aynı liste için yaklaşık yedi dakika harcadı. Makine aynıdır ve iki program da kısadır. Fark, adım sayısının listenin uzunluğuyla nasıl büyüdüğündedir: birleştirmeli sıralamada $n \log_2 n$ gibi, eklemeli sıralamada $n^2$ gibi. Bu bölüm böyle büyümeleri ölçer. @fig:growth-curves en sık karşılaşılan fonksiyonları gösteriyor.
+Bu bölümün programlarını denediğimiz sunucuda birleştirmeli sıralama, bir milyon rastgele sayıdan oluşan bir listeyi yarım saniyeden kısa sürede sıraya koydu. Eklemeli sıralama aynı liste için yaklaşık yedi dakika harcadı. Fark, adım sayısının listenin uzunluğuyla nasıl büyüdüğündedir: birleştirmeli sıralamada $n \log_2 n$ gibi, eklemeli sıralamada $n^2$ gibi. Bu bölüm böyle büyümeleri ölçer. @fig:growth-curves en sık karşılaşılan fonksiyonları gösteriyor.
 
 ::: figure fig:growth-curves {fig=d1-growth-curves width=1.0}
 $\log_2 n$, $n$, $n \log_2 n$, $n^2$ ve $2^n$ fonksiyonları. (a) Doğrusal ölçekler, 8'e kadar $n$ için; $n = 3$ iken $2^n$ hâlâ $n^2$'den küçüktür. (b) Logaritmik bir düşey ölçek, 40'a kadar $n$ için: ölçeğin her adımı 1000 ile çarpar. Burada $2^n$ bir doğrudur ve diğerlerinin hepsini geride bırakır.
 :::
 
-İlk kısım bir algoritmanın bir adımının ne olduğunu belirler ve çalışma süresini, verilen büyüklükteki girdilerdeki en büyük adım sayısı olarak tanımlar. İlk örnek ikili aramadır; doğruluğunu bir döngü değişmezi ispatlar. Kısım 2 ve 3 büyümenin dilini verir. $O$, $\Omega$ ve $\Theta$ gösterimi bir fonksiyonun büyümesini tutar ve sabit çarpanları yok sayar; işin çoğunu kısa bir kural listesi yapar. Sonra logaritmaları, kuvvetleri, üstel fonksiyonları ve faktöriyelleri karşılaştırır ve Bölüm 15'teki harmonik sayıları sınırlarız.
+İlk kısım bir algoritmanın bir adımının ne olduğunu belirler ve çalışma süresini, verilen büyüklükteki girdilerdeki en büyük adım sayısı olarak tanımlar. Kısım 2 ve 3 büyümenin dilini verir. $O$, $\Omega$ ve $\Theta$ gösterimi bir fonksiyonun büyümesini tutar ve sabit çarpanları yok sayar. Sonra logaritmaları, kuvvetleri, üstel fonksiyonları ve faktöriyelleri karşılaştırır ve Bölüm 15'teki harmonik sayıları sınırlarız.
 
 Son dört kısım bu dili algoritmalara uygular. Kısım 4, eklemeli sıralamanın ve birleştirmeli sıralamanın doğru olduğunu ispatlar ve karşılaştırmalarını sayar. Kısım 5, Bölüm 6'nın önceden haber verdiği gibi, böl ve yönet indirgeme bağıntılarını ana teoremin basit bir biçimiyle çözer. Kısım 6, ağırlıklı bir çizgede en kısa yolları Dijkstra algoritmasıyla bulur. Kısım 7, elemanları yalnızca karşılaştıran hiçbir sıralama yönteminin birleştirmeli sıralamayı bir sabit çarpandan fazla geçemeyeceğini ispatlar ve P ile NP sınıflarını adlandırır.
 

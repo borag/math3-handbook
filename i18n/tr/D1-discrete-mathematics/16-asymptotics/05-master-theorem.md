@@ -1,7 +1,7 @@
 ---
 title: Böl ve yönet
 source: content/D1-discrete-mathematics/16-asymptotics/05-master-theorem.md
-source_hash: "e9036d51"
+source_hash: "b5f91c78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $r > 1$ ise toplam $(r^k - 1)/(r - 1) \le r^k/(r - 1)$ olur ve $n^d r^k = b^{dk}
 ::: lean thm:master-theorem
 :::
 
-İspat, teoremin söylediğinden çoksını gösterir. Birinci durumda kökteki iş olan $c n^d$ büyümeyi zaten verir. Üçüncü durumda ağacın $a^k$ yaprağı büyümeyi verir ve $\log_b n = k$ olduğundan $a^k = n^{\log_b a}$ olur. Ortadaki durumda bütün $k + 1$ düzey aynı işi yapar ve logaritma düzeyleri sayar.
+İspat, teoremin söylediğinden fazlasını gösterir. Birinci durumda kökteki iş olan $c n^d$ büyümeyi zaten verir. Üçüncü durumda ağacın $a^k$ yaprağı büyümeyi verir ve $\log_b n = k$ olduğundan $a^k = n^{\log_b a}$ olur.
 
 ::: example ex:asy-master-examples (Dört indirgeme bağıntısı)
 - İkili arama: $a = 1$, $b = 2$, $d = 0$. Burada $a = b^d = 1$ olduğundan $T(n) = \Theta(\log n)$.
@@ -72,7 +72,7 @@ $T(n)$ bütün $n \ge 1$ için tanımlı ve azalmayan olsun ve $b$'nin kuvvetler
 İspatı @exr:asy-master-all-n alıştırmasına bırakıyoruz.
 :::
 
-Uygulamada $T$'nin azalmayan olduğunu çoğu zaman doğrudan algoritmadan kontrol edersiniz. Örneğin ikili arama için daha büyük bir girdi, en kötü durumda hiçbir zaman daha az adım gerektirmez, çünkü daha uzun bir listenin aralığı hiçbir zaman daha kısa olmaz. Birleştirmeli sıralama için Kısım 4, bu sonucu kullanmadan bütün $n$ için bir sınır verdi.
+Uygulamada $T$'nin azalmayan olduğunu çoğu zaman doğrudan algoritmadan kontrol edersiniz. Örneğin ikili arama için daha büyük bir girdi, en kötü durumda hiçbir zaman daha az adım gerektirmez, çünkü daha uzun bir listenin aralığı hiçbir zaman daha kısa olmaz.
 
 ::: pitfall pit:asy-master-not-all (Her indirgeme bağıntısı uymaz)
 Teorem $f(n) = c n^d$ ister. $T(n) = 2 T(n/2) + n \log_2 n$ için $j$. düzeydeki iş $n (\log_2 n - j)$ olur; bu iş ne düzeyden düzeye sabit bir oranla değişir ne de sabittir. Düzeyleri toplamak $\Theta(n \log^2 n)$ verir; yalın biçim bu durumu kapsamaz. $T(n) = T(n/3) + T(2n/3) + n$ gibi, farklı büyüklükte parçaları olan indirgeme bağıntıları için Akra ve Bazzi teoremi gerekir (@exr:asy-akra-bazzi).

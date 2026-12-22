@@ -1,7 +1,7 @@
 ---
 title: Tekrarlama bağıntıları ve diferansiyel denklemler
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "e93af820"
+source_hash: "9c0192de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,10 +66,10 @@ Dolayısıyla $\lambda_i$ farklı olmak üzere monik $f = \prod (x - \lambda_i)^
 :::
 
 ::: proof
-$g = e^{\lambda t}h$ yazın. O zaman $(D - \lambda)g = \lambda e^{\lambda t}h + e^{\lambda t}h' - \lambda e^{\lambda t}h = e^{\lambda t}h'$ olur ve tümevarımla $(D - \lambda)^m g = e^{\lambda t}h^{(m)}$ bulunur. Bu yüzden ancak ve ancak $h^{(m)} = 0$ ise, yani $h$ derecesi $m$'den küçük bir polinomsa $(D - \lambda)^m g = 0$ olur: $\mathbb{R}$ üzerinde türevi $0$ olan bir fonksiyon sabittir (gerçek ve sanal kısma uygulanır) ve $m$ kez integral alırız. İkinci iddia için, @lem:pidm-primary lemması $\{g : f(D)g = 0\}$ modülüne uygulandığında modülü $(D - \lambda_i)^{m_i}$ çekirdeklerinin direkt toplamı yapar ve birinci iddiaya göre $\lambda_i$ için çekirdek, $\deg p < m_i$ olan $p(t)e^{\lambda_it}$ fonksiyonlarının kümesidir. Bu çekirdekte $j < m_i$ için $t^je^{\lambda_it}$ fonksiyonları doğrusal bağımsızdır: her $t$ için $p(t)e^{\lambda_it} = 0$ ise $e^{\lambda_it} \neq 0$ olduğundan her gerçek $t$ için $p(t) = 0$ olur, yani $p = 0$. Toplam terimlerinin tabanları birlikte toplamın bir tabanını verir.
+$g = e^{\lambda t}h$ yazın. O zaman $(D - \lambda)g = \lambda e^{\lambda t}h + e^{\lambda t}h' - \lambda e^{\lambda t}h = e^{\lambda t}h'$ olur ve tümevarımla $(D - \lambda)^m g = e^{\lambda t}h^{(m)}$ bulunur. Bu yüzden ancak ve ancak $h^{(m)} = 0$ ise, yani $h$ derecesi $m$'den küçük bir polinomsa $(D - \lambda)^m g = 0$ olur. Son adımın gerekçesi şudur: $\mathbb{R}$ üzerinde türevi $0$ olan bir fonksiyon sabittir. Bunu gerçek kısma ve sanal kısma uygularız ve $m$ kez integral alırız. İkinci iddia için, @lem:pidm-primary lemması $\{g : f(D)g = 0\}$ modülüne uygulandığında modülü $(D - \lambda_i)^{m_i}$ çekirdeklerinin direkt toplamı yapar. Birinci iddiaya göre $\lambda_i$ için çekirdek, $\deg p < m_i$ olan $p(t)e^{\lambda_it}$ fonksiyonlarının kümesidir. Bu çekirdekte $j < m_i$ için $t^je^{\lambda_it}$ fonksiyonları doğrusal bağımsızdır: her $t$ için $p(t)e^{\lambda_it} = 0$ ise $e^{\lambda_it} \neq 0$ olduğundan her gerçek $t$ için $p(t) = 0$ olur, yani $p = 0$. Toplam terimlerinin tabanları birlikte toplamın bir tabanını verir.
 :::
 
-$A$, $n \times n$ karmaşık bir matris olmak üzere $u' = Au$ sistemi için modül bakışı, herhangi bir hesaptan önce çözümlerin biçimini verir. $u$ bir çözüm olsun. O zaman her $j$ için $D^ju = A^ju$ olur, bu yüzden her $p$ polinomu için $p(D)u = p(A)u$ olur. $p = m_A$, yani minimal polinom alınırsa $m_A(D)u = 0$ olur, dolayısıyla $u$'nun her koordinatını $m_A(D)$ sıfırlar. $m_A = \prod (x - \lambda_i)^{e_i}$ ise her çözümün her koordinatı, @prop:pidm-exp-jordan gereğince $j < e_i$ için $t^je^{\lambda_it}$ fonksiyonlarının bir birleşimidir. $e_i$ üssü, $\lambda_i$ için en büyük Jordan bloğunun boyutudur; bu, @thm:jor-exp-block ile uyumludur ve ispatı $\mathbb{C}$ üzerinde aynı biçimde işleyen A1'in @thm:linear-ode teoremi, verilen bir başlangıçla çözümü $e^{tA}u(0)$ olarak verir.
+$A$, $n \times n$ karmaşık bir matris olmak üzere $u' = Au$ sistemi için modül bakışı, herhangi bir hesaptan önce çözümlerin biçimini verir. $u$ bir çözüm olsun. O zaman her $j$ için $D^ju = A^ju$ olur, bu yüzden her $p$ polinomu için $p(D)u = p(A)u$ olur. $p = m_A$, yani minimal polinom alınırsa $m_A(D)u = 0$ olur, dolayısıyla $u$'nun her koordinatını $m_A(D)$ sıfırlar. $m_A = \prod (x - \lambda_i)^{e_i}$ ise her çözümün her koordinatı, @prop:pidm-exp-jordan gereğince $j < e_i$ için $t^je^{\lambda_it}$ fonksiyonlarının bir birleşimidir. $e_i$ üssü, $\lambda_i$ için en büyük Jordan bloğunun boyutudur; bu, @thm:jor-exp-block ile uyumludur. A1'in @thm:linear-ode teoreminin ispatı $\mathbb{C}$ üzerinde aynı biçimde işler ve teorem, verilen bir başlangıçla çözümü $e^{tA}u(0)$ olarak verir.
 
 ::: check chk:pidm-recurrences
 1. $a_0 = 1$ ve $a_1 = 6$ ile $a_{n+2} = 6a_{n+1} - 9a_n$ bağıntısını çözün.

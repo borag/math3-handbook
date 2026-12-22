@@ -1,7 +1,7 @@
 ---
 title: Endomorfizma halkaları
 source: content/A6-modules/01-modules-over-rings/05-lmod-endomorphisms.md
-source_hash: "17152f10"
+source_hash: "5397cebf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

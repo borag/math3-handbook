@@ -1,12 +1,12 @@
 ---
 title: Yarım daireler, çeyrek daireler ve eğri kenarlı şekiller
 source: content/S7-shapes-area-and-volume/08-around-a-circle/05-circum-parts-of-circles.md
-source_hash: "c9fb9de1"
+source_hash: "f0603715"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok şeklin, bir çemberin parçası olan eğri bir kenarı vardır. Bir pencerenin tepesi yuvarlak olabilir, bir koşu pistinin iki ucu yuvarlaktır, bir kapı da açılırken çeyrek çember çizer. Bu kısımda böyle şekillerin çevre uzunluğunu bulacaksınız.
+Birçok şeklin, bir çemberin parçası olan eğri bir kenarı vardır.
 
 ## Dairenin yarısı
 

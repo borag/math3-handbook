@@ -1,7 +1,7 @@
 ---
 title: Hopkins-Levitzki teoremi
 source: content/A6-modules/12-jacobson-radical/05-jrad-hopkins.md
-source_hash: "82c7813e"
+source_hash: "48846735"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $u = g - 1$ olmak üzere $R = \mathbb{F}_2[C_4]$ halkasının katmanları. Her k
 
 ## Modül sürümü geçersizdir
 
-Artin olmayan bir halka üzerinde, bir Artin modülün Noether olması gerekmez. Prüfer grubu $\mathbb{Z}(p^\infty)$, Noether olmayan bir Artin $\mathbb{Z}$-modüldür (@prop:flen-prufer). Bu teoremle çelişmez, çünkü $\mathbb{Z}$ Artin değildir. $\mathbb{Z}$ halkası Noether'dir, bu yüzden ters yön de geçersizdir: bir Noether halkasının, $\mathbb{Z}$'nin kendisi gibi, Artin olmayan Noether modülleri vardır. Teorem, zincir koşulunun halka üzerinde bulunmasını ister.
+Artin olmayan bir halka üzerinde, bir Artin modülün Noether olması gerekmez. Prüfer grubu $\mathbb{Z}(p^\infty)$, Noether olmayan bir Artin $\mathbb{Z}$-modüldür (@prop:flen-prufer). Bu teoremle çelişmez, çünkü $\mathbb{Z}$ Artin değildir. $\mathbb{Z}$ halkası Noether'dir, bu yüzden ters yön de geçersizdir: bir Noether halkasının, $\mathbb{Z}$'nin kendisi gibi, Artin olmayan Noether modülleri vardır.
 
 ::: check chk:jrad-hopkins
 1. $\mathbb{Z}/72$'nin uzunluğunu $R/J$, $J/J^2$ ve $J^2$ katmanlarından bulun.

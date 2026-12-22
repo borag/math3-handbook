@@ -1,14 +1,14 @@
 ---
 title: Nakayama lemması
 source: content/A6-modules/12-jacobson-radical/03-jrad-nakayama.md
-source_hash: "18fa0dcc"
+source_hash: "c599f2e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Lemma
 
-İki yanlı bir $I$ ideali ve bir sol $M$ modülü için, $a_i \in I$ olmak üzere $\sum a_i m_i$ biçimindeki sonlu toplamların $IM$ kümesi bir alt modüldür (@sec:lmod-carry-over). Lemma, $M \neq 0$ sonlu üreteçli ise $J(R)M$'nin $M$'den küçük olduğunu söyler.
+İki yanlı bir $I$ ideali ve bir sol $M$ modülü için, $a_i \in I$ olmak üzere $\sum a_i m_i$ biçimindeki sonlu toplamların $IM$ kümesi bir alt modüldür (@sec:lmod-carry-over).
 
 ::: theorem thm:jrad-nakayama (Nakayama lemması)
 $M$, sonlu üreteçli bir sol $R$-modülü ve $J = J(R)$ olsun.

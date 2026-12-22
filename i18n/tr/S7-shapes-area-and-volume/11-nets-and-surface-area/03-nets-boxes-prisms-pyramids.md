@@ -1,12 +1,12 @@
 ---
 title: Kutuların, prizmaların ve piramitlerin açınımları
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/03-nets-boxes-prisms-pyramids.md
-source_hash: "2148f141"
+source_hash: "70565ad4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düz yüzlü her cismin bir açınımı vardır. Bu kısımda kutuların, prizmaların ve piramitlerin açınımlarını çizeceksiniz ve ayrıtların birbirine uyduğunu kontrol etmeyi öğreneceksiniz.
+Düz yüzlü her cismin bir açınımı vardır.
 
 ## Bir kutunun açınımı
 
@@ -24,7 +24,7 @@ Bir açınımı katladığınızda iki kenar bir araya gelerek cismin bir ayrıt
 
 ## Bir prizmanın açınımı
 
-Bir prizmanın aynı çokgen olan iki ucu vardır ve ucun her kenarı için bir dikdörtgen vardır. Dikdörtgenleri bir sıra hâlinde yan yana dizin. Sonra sıranın her uzun kenarına bir uç yerleştirin. @fig:nets-prism-net, çadıra benzeyen bir üçgen prizmayı ve açınımını gösteriyor.
+Dikdörtgenleri bir sıra hâlinde yan yana dizin. Sonra sıranın her uzun kenarına bir uç yerleştirin. @fig:nets-prism-net, çadıra benzeyen bir üçgen prizmayı ve açınımını gösteriyor.
 
 ::: figure fig:nets-prism-net {fig=s7-nets-prism-net width=0.8}
 (a) 8 cm uzunluğunda bir üçgen prizma. Uçları; kenarları 5 cm, 5 cm ve 6 cm, yüksekliği 4 cm olan üçgenlerdir. (b) Prizmanın bir açınımı: bir sırada üç dikdörtgen ve her yanında bir üçgen.
@@ -34,13 +34,13 @@ Bir prizmanın aynı çokgen olan iki ucu vardır ve ucun her kenarı için bir 
 
 ## Bir piramidin açınımı
 
-Bir piramidin altta bir yüzü ve alt yüzün her kenarında bir üçgeni vardır. Alt yüzü çizin, sonra her kenarına bir üçgen çizin. Üçgenleri yukarı katladığınızda uçları tepede buluşur. @fig:nets-pyramid-net, bir kare piramidi ve açınımını gösteriyor.
+Alt yüzü çizin, sonra her kenarına bir üçgen çizin. Üçgenleri yukarı katladığınızda uçları tepede buluşur. @fig:nets-pyramid-net, bir kare piramidi ve açınımını gösteriyor.
 
 ::: figure fig:nets-pyramid-net {fig=s7-nets-pyramid-net width=0.85}
 (a) Bir kare piramit. Taban kenarları 6 cm olan bir karedir ve her üçgenin, alt kenarının ortasından tepeye yüksekliği 5 cm'dir. (b) Piramidin bir açınımı: her kenarında bir üçgen bulunan, yıldız gibi bir kare. (c) Üçgenler çok kısa olduğu için katlanıp piramit olmayan bir şekil.
 :::
 
-Bir kare piramidin dört üçgeni aynıdır, bu yüzden açınımın da kare gibi dört [[line-of-symmetry|simetri doğrusu]] vardır. Üçgenlerin uçlarının buluşması için her üçgenin bir araya gelen iki kenarının uzunluğu aynı olmalıdır. @fig:nets-pyramid-net (c) içinde üçgenlerin yüksekliği 6 cm'lik bir alt kenar üzerinde 2 cm'dir. Üçgenleri yukarı katladığınızda uçları birbirine ulaşmaz, bu yüzden tepede bir boşluk kalır.
+Bir kare piramidin dört üçgeni aynıdır, bu yüzden açınımın da kare gibi dört [[line-of-symmetry|simetri doğrusu]] vardır. @fig:nets-pyramid-net (c) içinde üçgenlerin yüksekliği 6 cm'lik bir alt kenar üzerinde 2 cm'dir. Üçgenleri yukarı katladığınızda uçları birbirine ulaşmaz, bu yüzden tepede bir boşluk kalır.
 
 ::: example ex:nets-tetra (Dört üçgenden bir piramit)
 Kenarları 8 cm olan bir [[equilateral-triangle|eşkenar üçgen]] çizin. Her kenarın orta noktasını işaretleyin ve üç orta noktayı birleştirin. Kenarları 4 cm olan dört küçük eşkenar üçgen elde edersiniz. Üç köşedeki üçgenleri ortadaki üçgenin çevresinde yukarı katlayın. Uçları buluşur ve dört yüzü birbirinin aynısı olan bir üçgen piramit elde edersiniz.

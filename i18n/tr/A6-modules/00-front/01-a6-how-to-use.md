@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A6-modules/00-front/01-a6-how-to-use.md
-source_hash: "e7de10df"
+source_hash: "951defbf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 Kitap, A2 İleri Doğrusal Cebir'i ve A4 Halkalar'ı bitirmiş üniversite üçüncü sınıf öğrencileri içindir. Kalem ve bilgisayarla, çoğu kez bir çalışma grubuyla kendi kendine çalışan yetişkinler için de yazılmıştır. Üçüncü sınıftaki cebir kitaplarından biridir ve A5 Galois Teorisi ile A8 Sonlu Grupların Temsilleri'nin yanında yer alır. A8 bu kitaptan başlar; A7 Değişmeli Cebir, A9 Lie Cebirleri, A10 Homolojik Cebir ve A18 Değişmeli Olmayan Halkalar da öyle.
 
-A4'ün şu bölümlerini bilmeniz gerekir: Bölüm 1, 2, 3, 4, 7, 8, 9, 10 ve 11. Bu bölümler halkaları, idealleri ve bölüm halkalarını, kesirler halkalarını, esas ideal bölgelerini, Çin kalan teoremini, değişmeli bir halka üzerinde modülleri, Smith normal biçimini ve yapı teoremini, rasyonel biçimi ve Jordan biçimini ve zincir koşullarını kapsar. Bu kitap bu sonuçları adlarıyla ve etiketleriyle hatırlatır, yeniden ispatlamaz. A2'nin Bölüm 2, 7, 11 ve 12'sini de bilmeniz gerekir: bölüm uzayları, Jordan biçimi, vektör uzaylarının tensör çarpımı ve dış kuvvetler. A3'ün Bölüm 4 ve 9'undan grupların sınıf denklemini ve Jordan-Hölder teoremini bilmeniz gerekir. Önce @sec:a6-are-you-ready testini çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten A2, A3 ya da A4 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
+A4'ün şu bölümlerini bilmeniz gerekir: Bölüm 1, 2, 3, 4, 7, 8, 9, 10 ve 11. Bu bölümler halkaları, idealleri ve bölüm halkalarını, kesirler halkalarını, esas ideal bölgelerini, Çin kalan teoremini ve değişmeli bir halka üzerinde modülleri kapsar. Smith normal biçimini ve yapı teoremini, rasyonel biçimi ve Jordan biçimini ve zincir koşullarını da kapsar. Bu kitap bu sonuçları adlarıyla ve etiketleriyle hatırlatır, yeniden ispatlamaz. A2'nin Bölüm 2, 7, 11 ve 12'sini de bilmeniz gerekir: bölüm uzayları, Jordan biçimi, vektör uzaylarının tensör çarpımı ve dış kuvvetler. A3'ün Bölüm 4 ve 9'undan grupların sınıf denklemini ve Jordan-Hölder teoremini bilmeniz gerekir. Önce @sec:a6-are-you-ready testini çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten A2, A3 ya da A4 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -46,7 +46,7 @@ Her bölümün parçaları aynıdır.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Her kısım, elle hesap yapabileceğiniz bir modülle başlar: sonlu bir değişmeli grup, bir matrisli vektör uzayı ya da $2 \times 2$ matris halkası üzerinde bir modül gibi. Sonra tanımlar, tam ispatlı teoremler ve daha çok örnek gelir. Uzun bir ispat, numaralı adımlarla planıyla ve ispatın bir diyagramıyla başlar. “Tuzak” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
-5. Algoritmalar. Bazı kısımlar, Go dilinde bir programla bir algoritma verir. Programlar, kitabın kaynağındaki `examples/A6` klasöründedir ve onları denetleyen testlerle birlikte gelir. Smith ve Hermite normal biçimlerini, serbest $\mathbb{Z}$-modül komplekslerinin homolojisini, çizgelerin kritik gruplarını, sonlu değişmeli grupların tensör çarpımlarını ve homomorfizma gruplarını, Clifford cebirlerindeki çarpımları, grup cebirlerinin ayrışımını, Jacobson radikallerini ve kuaterniyon cebirlerini hesaplarlar. Her biri, küçük bir durumda elle kontrol edebileceğiniz sayılar yazdırır.
+5. Algoritmalar. Bazı kısımlar, Go dilinde bir programla bir algoritma verir. Programlar, kitabın kaynağındaki `examples/A6` klasöründedir ve onları denetleyen testlerle birlikte gelir. Smith ve Hermite normal biçimlerini, serbest $\mathbb{Z}$-modül komplekslerinin homolojisini, çizgelerin kritik gruplarını ve sonlu değişmeli grupların tensör çarpımlarını ve homomorfizma gruplarını hesaplarlar. Ayrıca Clifford cebirlerindeki çarpımları, grup cebirlerinin ayrışımını, Jacobson radikallerini ve kuaterniyon cebirlerini hesaplarlar. Her biri, küçük bir durumda elle kontrol edebileceğiniz sayılar yazdırır.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 7. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 8. Bir özet.
@@ -58,7 +58,7 @@ Bu kitapta Lean kodu içeren kutular yoktur. Teoremlerinin birçoğu aynı zaman
 
 İspatlar bu kitabın ana içeriğidir. Her ispatı kalemle okuyun. Bir ispatı okumadan önce, birkaç dakika boyunca fikri kendiniz bulmaya çalışın. Okuduktan sonra kitabı kapatın ve ispatı kendi sözlerinizle yeniden yazın.
 
-Her bölümde dört tür modül geri gelir: değişmeli gruplar olan $\mathbb{Z}$-modüller; matrisli vektör uzayları olan $k[x]$-modüller; $M_2(k)$ matris halkası üzerindeki modüller; ve devirli bir grubun $k[C_n]$ grup cebiri üzerindeki modüller. Genel bir teoremi okumadan önce onu bunlardan biri üzerinde kontrol edin. Diyagramlı bir ispatı okumadan önce diyagramı kopyalayın ve bir elemanı onun içinde izleyin. Kitabın diyagramlarının çoğu kareler ve dönüşüm sıralarıdır; parmağınızla izlediğiniz bir eleman ispatın neden işlediğini gösterir.
+Her bölümde dört tür modül geri gelir. İlk ikisi, değişmeli gruplar olan $\mathbb{Z}$-modüller ve matrisli vektör uzayları olan $k[x]$-modüllerdir. Öteki ikisi, $M_2(k)$ matris halkası üzerindeki modüller ve devirli bir grubun $k[C_n]$ grup cebiri üzerindeki modüllerdir. Genel bir teoremi okumadan önce onu bunlardan biri üzerinde kontrol edin. Diyagramlı bir ispatı okumadan önce diyagramı kopyalayın ve bir elemanı onun içinde izleyin. Kitabın diyagramlarının çoğu kareler ve dönüşüm sıralarıdır; parmağınızla izlediğiniz bir eleman ispatın neden işlediğini gösterir.
 
 Bilgisayar, $3 \times 3$'ten büyük matrisler için ve boyutu 6'dan büyük grup cebirleri için yararlıdır; kitabın Go programları bunları yapar. Küçük durumları önce elle yapın. $3 \times 3$ bir tam sayı matrisinin Smith normal biçimi ve $\mathbb{Q}[C_6]$'nın ayrışımı kalemle birkaç dakika sürer ve programın öğrettiğinden daha çok şey öğretir.
 
@@ -70,7 +70,7 @@ $M_n(R)$, $R$ üzerinde $n \times n$ matrislerin halkasıdır ve $T_n(k)$, $k$ �
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ile 4 arası, dili verir: herhangi bir halka üzerinde modüller, çift modüller ve endomorfizma halkaları, beş lemması ve yılan lemmasıyla tam diziler, serbest ve projektif modüller ve A4'ün yapı teoreminin tam sayı doğrusal sistemlerinde, çizgelerin kritik gruplarında ve matrislerin normal biçimlerinde iş başında görülmesi. Kesim II, Bölüm 5 ile 8 arası, konunun iki funktörünü, tensör çarpımını ve Hom'u kurar, aralarındaki eşlenikliği ispatlar ve bunu injektif ve düz modüller için, yerelleştirme için ve tensör, simetrik, dış ve Clifford cebirleri için kullanır. Kesim III, Bölüm 9, modülleri uzunluklarıyla ölçer ve Jordan-Hölder ile Krull-Schmidt teoremlerini ispatlar. Kesim IV, Bölüm 10 ile 12 arası, yarı basit modülleri ve halkaları inceler, Artin-Wedderburn teoremini ispatlar ve yarı basit olmayan halkaları incelemek için Jacobson radikalini kullanır. Kesim V, Bölüm 13 ve 14, merkezî basit cebirleri, kuaterniyon cebirlerini ve Brauer grubunu inceler ve iki halkanın ne zaman aynı modüllere sahip olduğunu söyleyen Morita denkliğiyle biter.
+Kesim I, Bölüm 1 ile 4 arası, dili verir: herhangi bir halka üzerinde modüller, çift modüller ve endomorfizma halkaları, beş lemması ve yılan lemmasıyla tam diziler, serbest ve projektif modüller. Son bölümü, A4'ün yapı teoremini tam sayı doğrusal sistemlerinde, çizgelerin kritik gruplarında ve matrislerin normal biçimlerinde kullanır. Kesim II, Bölüm 5 ile 8 arası, konunun iki funktörünü, tensör çarpımını ve Hom'u kurar ve aralarındaki eşlenikliği ispatlar. Bu eşlenikliği injektif ve düz modüller için, yerelleştirme için ve tensör, simetrik, dış ve Clifford cebirleri için kullanır. Kesim III, Bölüm 9, modülleri uzunluklarıyla ölçer ve Jordan-Hölder ile Krull-Schmidt teoremlerini ispatlar. Kesim IV, Bölüm 10 ile 12 arası, yarı basit modülleri ve halkaları inceler, Artin-Wedderburn teoremini ispatlar ve yarı basit olmayan halkaları incelemek için Jacobson radikalini kullanır. Kesim V, Bölüm 13 ve 14, merkezî basit cebirleri, kuaterniyon cebirlerini ve Brauer grubunu inceler ve iki halkanın ne zaman aynı modüllere sahip olduğunu söyleyen Morita denkliğiyle biter.
 
 ## Okuma yolları
 

@@ -1,16 +1,14 @@
 ---
 title: Çemberin uzunluğu kuralı
 source: content/S7-shapes-area-and-volume/08-around-a-circle/04-circum-formula.md
-source_hash: "2482371d"
+source_hash: "3aa8549d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her çember için $C \div d = \pi$ olduğunu biliyorsunuz. Bu kısımda bu eşitliği çevirip, ip ve yuvarlama olmadan çemberin uzunluğunu veren bir kurala dönüştüreceksiniz.
+Her çember için $C \div d = \pi$ olduğunu biliyorsunuz.
 
 ## Çaptan ya da yarıçaptan
-
-$C \div d = \pi$ ise $C$, $\pi$ tane çap kadardır. Çap iki yarıçaptır, bu yüzden $C$ aynı zamanda $2 \times \pi$ tane yarıçap kadardır.
 
 ::: proposition prop:circum-formula (Çemberin uzunluğu)
 Çapı $d$, yarıçapı $r$ olan bir çemberin uzunluğu şudur:
@@ -49,7 +47,7 @@ Bir ağaç gövdesinin çevresine dolanan şerit 157 cm ölçüyor. Gövdenin ç
 
 ## Tekerlekler ve dönüşler
 
-Bir tekerlek kaymadan bir kez döndüğünde lastiğinin her noktası yere bir kez değer. Bu yüzden tekerlek bir çemberin uzunluğu kadar ilerler. İki dönüşte iki çember uzunluğu kadar ilerler ve bu böyle sürer. @fig:circum-wheel-turns içindeki resme bakın.
+Bir tekerlek kaymadan bir kez döndüğünde lastiğinin her noktası yere bir kez değer. Bu yüzden tekerlek bir çemberin uzunluğu kadar ilerler. @fig:circum-wheel-turns içindeki resme bakın.
 
 ::: figure fig:circum-wheel-turns {fig=s7-circum-wheel-turns width=0.85}
 Çapı 50 cm olan bir tekerlek her dönüşte 157 cm gider: 1, 2 ve 3 dönüşten sonra 157 cm, 314 cm ve 471 cm.

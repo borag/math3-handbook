@@ -1,7 +1,7 @@
 ---
 title: Esas ideal bölgelerinin ötesi
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "5ec10de3"
+source_hash: "fe76153a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Madde 3, madde 1'i verir. $\mathbb{Z}^{\mathbb{N}}$'nin bir $B$ tabanı olsaydı
 
 ## Dedekind bölgeleri
 
-Esas ideal bölgeleriyle $k[x, y]$ arasında, $\mathbb{Z}[\sqrt{-5}]$ gibi sayı cisimlerinin tam sayılar halkaları yer alır. Burada ideallerin esas olması gerekmez ama sıfırdan farklı her ideal projektiftir. Steinitz teoremi (@thm:proj-steinitz) sonlu üreteçli projektif modülleri betimler: sıfırdan farklı her biri, bir $J$ ideali için $R^{n-1} \oplus J$ biçimindedir. Burada $n \geq 1$ onun rankıdır ve $J$, kesirler cisminin sıfırdan farklı bir elemanıyla çarpmaya kadar önemlidir. Böyle bir halka üzerinde burulmasız sonlu üreteçli bir modül ideallerin direkt toplamıdır, dolayısıyla projektiftir [@steinitz1911]. Burulma alt modülü $T$ olan sonlu üreteçli bir $M$ modülü için $M/T$ burulmasızdır, yani projektiftir ve $0 \to T \to M \to M/T \to 0$ dizisi @thm:proj-equivalent gereğince parçalanır. Böylece $M \neq T$ iken $M \cong T \oplus R^{n-1} \oplus J$ olur. Yapı teoremi tek bir değişiklikle geçerli kalır: serbest kısım $R^n$, $R^{n-1} \oplus J$ olur ve $J$'nin sınıfı yeni bir değişmezdir.
+Esas ideal bölgeleriyle $k[x, y]$ arasında, $\mathbb{Z}[\sqrt{-5}]$ gibi sayı cisimlerinin tam sayılar halkaları yer alır. Burada ideallerin esas olması gerekmez ama sıfırdan farklı her ideal projektiftir. Steinitz teoremi (@thm:proj-steinitz) sonlu üreteçli projektif modülleri betimler: sıfırdan farklı her biri, bir $J$ ideali için $R^{n-1} \oplus J$ biçimindedir. Burada $n \geq 1$ onun rankıdır. $J$ ideali, kesirler cisminin sıfırdan farklı bir elemanıyla çarpma farkıyla belirlidir. Böyle bir halka üzerinde burulmasız sonlu üreteçli bir modül ideallerin direkt toplamıdır, dolayısıyla projektiftir [@steinitz1911]. Burulma alt modülü $T$ olan sonlu üreteçli bir $M$ modülü için $M/T$ burulmasızdır, yani projektiftir ve $0 \to T \to M \to M/T \to 0$ dizisi @thm:proj-equivalent gereğince parçalanır. Böylece $M \neq T$ iken $M \cong T \oplus R^{n-1} \oplus J$ olur. Yapı teoremi tek bir değişiklikle geçerli kalır: serbest kısım $R^n$, $R^{n-1} \oplus J$ olur ve $J$'nin sınıfı yeni bir değişmezdir.
 
 ::: check chk:pidm-beyond
 1. $r \cdot x^2 + s \cdot (xy + y^2) = 0$ olacak biçimde, ikisi birden $0$ olmayan $r, s \in k[x, y]$ bulun.

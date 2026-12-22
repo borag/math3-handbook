@@ -1,7 +1,7 @@
 ---
 title: Kararlı serbest modüller
 source: content/A6-modules/03-projective-modules/06-proj-stably-free.md
-source_hash: "e48779a7"
+source_hash: "01773048"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $\mathbb{R}[x, y, z]$ polinom halkasının kendisi üzerinde böyle bir örnek y
 $k$ bir cisim olsun. $k[x_1, \dots, x_n]$ üzerinde sonlu üreteçli her projektif modül serbesttir.
 :::
 
-Teoremi ispatsız veriyoruz. $n = 1$ durumu @thm:proj-pid-free ile aynıdır. Daha büyük $n$ için teorem, kürede görülen olgunun $x^2 + y^2 + z^2 = 1$ bağıntısına ihtiyaç duyduğunu söyler: polinom halkasında unimodüler bir satır, tersinir bir matrisin ilk satırıdır ve çekirdeği serbesttir (@exr:proj-unimodular-completion).
+Teoremi ispatsız veriyoruz. $n = 1$ durumu @thm:proj-pid-free ile aynıdır. Daha büyük $n$ için teorem, kürede görülen olgunun $x^2 + y^2 + z^2 = 1$ bağıntısına ihtiyaç duyduğunu söyler. Polinom halkasında unimodüler bir satır, tersinir bir matrisin ilk satırıdır ve çekirdeği serbesttir (@exr:proj-unimodular-completion).
 
 ::: check chk:proj-stably-free
 1. $R = \mathbb{Z}$ üzerinde $(2, 3)$ satırı unimodüler midir? Çekirdeğinin bir tabanını bulun.

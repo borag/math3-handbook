@@ -1,18 +1,18 @@
 ---
 title: Tümevarımla ispatlar
 source: content/F1-proofs/07-induction/02-induction-proofs.md
-source_hash: "4cb0d5d4"
+source_hash: "bee4c3cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir okul öğretmeni bir keresinde sınıfı meşgul etmek için öğrencilerden 1'den 100'e kadar olan sayıları toplamalarını istedi. Dokuz yaşındaki bir çocuk, Carl Friedrich Gauss, cevabı hemen yazdı: 5050. Hikâye pek çok biçimde anlatılır ve cevabı bulmanın bir yolu bir resimdir. $1, 2, \dots, n$ kareden oluşan sütunlarla bir merdiven yapın. Bu merdivenin ters çevrilmiş ikinci bir kopyası birincinin üstüne oturur ve ikisi, @fig:gauss-staircase içindeki gibi, $n$ çarpı $n + 1$ karelik bir dikdörtgen oluşturur. Böylece toplamın iki katı $n(n + 1)$ olur ve $n = 100$ için toplam $100 \cdot 101 / 2 = 5050$ eder.
+Bir okul öğretmeni bir keresinde sınıfı meşgul etmek için öğrencilerden 1'den 100'e kadar olan sayıları toplamalarını istedi. Dokuz yaşındaki bir çocuk, Carl Friedrich Gauss, cevabı hemen yazdı: 5050. Cevabı bulmanın bir yolu bir resimdir. $1, 2, \dots, n$ kareden oluşan sütunlarla bir merdiven yapın. Bu merdivenin ters çevrilmiş ikinci bir kopyası birincinin üstüne oturur ve ikisi, @fig:gauss-staircase içindeki gibi, $n$ çarpı $n + 1$ karelik bir dikdörtgen oluşturur. Böylece toplamın iki katı $n(n + 1)$ olur ve $n = 100$ için toplam $100 \cdot 101 / 2 = 5050$ eder.
 
 ::: figure fig:gauss-staircase {fig=f1-gauss-staircase width=0.4}
 $n = 5$ için: boyalı merdiven $1 + 2 + 3 + 4 + 5$ kareden oluşur, beyaz merdiven ise aynı merdivenin ters çevrilmiş hâlidir. Birlikte $5 \cdot 6 = 30$ karelik bir dikdörtgeni doldururlar, bu yüzden $1 + 2 + 3 + 4 + 5 = 15$.
 :::
 
-Resim ikna eder ama $n$'nin yalnızca bir değerini gösterir. Tümevarım onu her $n$ için bir ispata dönüştürür. Bu kısımda önce toplamlar için formüller, sonra eşitsizlikler, sonra bölünebilme olguları ve döşemelerle ilgili bir olgu ispatlanır. Kısım, bu tür ispatları yazmak için bir şablonla biter.
+Resim ikna eder ama $n$'nin yalnızca bir değerini gösterir. Tümevarım onu her $n$ için bir ispata dönüştürür.
 
 ## Toplamlar
 
@@ -48,8 +48,6 @@ Bu, $k + 1$ için iddiadır. @fig:odd-squares içindeki resim adımı gösteriyo
 L biçimleri olarak tek sayılar. $2k + 1$ kareli L biçimi, $k$ çarpı $k$ karelik bir kareyi $(k + 1)$ çarpı $(k + 1)$ karelik bir kareye sarar, bu yüzden $1 + 3 + 5 + 7 + 9 = 5^2$.
 :::
 
-Sıradaki toplam, bileşik faizin, devirli ondalık gösterimlerin ve bir uzaklığın tekrar tekrar yarıya bölünmesinin arkasındaki toplamdır.
-
 ::: proposition prop:finite-geometric-sum (Sonlu geometrik toplam)
 $r$, $r \neq 1$ olan bir gerçek sayı olsun. Her $n \in \mathbb{N}$ için,
 $$ 1 + r + r^2 + \dots + r^n = \frac{r^{n+1} - 1}{r - 1} . $$
@@ -63,11 +61,11 @@ $$ 1 + r + \dots + r^k + r^{k+1} = \frac{r^{k+1} - 1}{r - 1} + r^{k+1} = \frac{r
 bu da $k + 1$ için formüldür. Tümevarımla, formül her $n \in \mathbb{N}$ için doğrudur.
 :::
 
-$r = 2$ için önerme $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$ verir. $r = \tfrac12$ için $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$ verir. Bu sayı, $n$ ne kadar büyük olursa olsun, her $n$ için 2'den küçüktür. Her dakikada kalan yolun yarısını kat eden bir koşucu bitiş çizgisini hiçbir zaman geçemez.
+$r = 2$ için önerme $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$ verir. $r = \tfrac12$ için $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$ verir. Bu sayı, $n$ ne kadar büyük olursa olsun, her $n$ için 2'den küçüktür.
 
 ## Eşitsizlikler
 
-Tümevarım eşitsizlikleri de aynı biçimde ispatlar. Fark şudur: tümevarım adımında bir eşitlikler zinciri yerine bir eşitsizlikler zinciri vardır ve zincirin her halkası bir gerekçe ister.
+Bir eşitsizlik için tümevarım adımında bir eşitlikler zinciri yerine bir eşitsizlikler zinciri vardır ve zincirin her halkası bir gerekçe ister.
 
 ::: proposition prop:bernoulli-inequality (Bernoulli eşitsizliği)
 $x$, $x \geq -1$ olan bir gerçek sayı olsun. Her $n \in \mathbb{N}$ için,
@@ -85,8 +83,6 @@ Son adımda $kx^2 \geq 0$ kullanılır. Bu, $k + 1$ için iddiadır.
 İspat, $x \geq -1$ varsayımını bir yerde kullanır: bir eşitsizliği $1 + x$ ile çarparken. Bu varsayım olmadan önerme yanlış olabilir: $x = -3$ ve $n = 5$ için sol taraf $(-2)^5 = -32$, sağ taraf $1 - 15 = -14$'tür.
 
 ## Bölünebilme
-
-Bir $a$ tam sayısının bir $b$ tam sayısını böldüğünü hatırlayın: bu, bir $m$ tam sayısı için $b = am$ olması demektir. Bölüm 8 bu bağıntıyı inceler. Burada bağıntı, üçüncü türden bir tümevarım ispatı verir.
 
 ::: example ex:ind-divisibility (Bir bölünebilme olgusu)
 Her $n \in \mathbb{N}$ için 3'ün $4^n - 1$'i böldüğünü ispatlayalım. İlk değerler $0, 3, 15, 63, 255$'tir ve her biri 3'ün katıdır.
@@ -122,7 +118,7 @@ Bir karesi çıkarılmış (siyah) tahtaların döşemeleri. (b) 4 çarpı 4 kar
 
 ## Tümevarımla bir ispat nasıl yazılır
 
-Bir tümevarım ispatını okuyan kişi, parçalarını arama yapmadan görmek ister. Bu bölümdeki her ispatı aynı sırayla yazarız.
+Bu bölümdeki her ispatı şu sırayla yazarız.
 
 1. İspatın tümevarımla olduğunu ve hangi değişken üzerinden yapıldığını söyleyin. İddiadan açıkça anlaşılmıyorsa $P(n)$ önermesini yazın.
 2. Başlangıç adımı: $P(0)$'ı ya da iddianın ilk $m$ sayısı için $P(m)$'yi ispatlayın.

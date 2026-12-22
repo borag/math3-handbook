@@ -1,12 +1,12 @@
 ---
 title: Maliyet nasıl ölçülür
 source: content/D1-discrete-mathematics/16-asymptotics/01-measuring-cost.md
-source_hash: "1d11d47c"
+source_hash: "1a2f8530"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Algoritma, bir girdiyi bir çıktıya dönüştüren sonlu bir yönerge listesidir. Bölüm 10 ile 13 arası birkaç algoritma verdi: genişlik öncelikli arama, Kruskal algoritması, açgözlü boyama. Aynı iş için iki algoritmayı karşılaştırmak için, bilgisayara ve programlama diline bağlı olmayan bir maliyet ölçüsüne ihtiyacımız var. Bu kısım böyle bir ölçü kurar.
+Algoritma, bir girdiyi bir çıktıya dönüştüren sonlu bir yönerge listesidir. Aynı iş için iki algoritmayı karşılaştırmak için, bilgisayara ve programlama diline bağlı olmayan bir maliyet ölçüsüne ihtiyacımız var.
 
 ## Adımlar
 
@@ -34,7 +34,7 @@ Komşuluk listeleriyle saklanan, $n$ köşeli ve $m$ ayrıtlı bir çizgede geni
 
 ## İkili arama
 
-Liste sıralıysa doğrusal aramadan çok daha iyisini yapabiliriz. $x$'i ortadaki elemanla karşılaştırın. $x$ daha büyükse $x$ yalnızca sağ yarıda olabilir, değilse yalnızca sol yarıda. Bir karşılaştırma, listenin aranmaya kalan kısmını yarıya indirir.
+Liste sıralıysa doğrusal aramadan çok daha iyisini yapabiliriz. $x$'i ortadaki elemanla karşılaştırın. $x$ daha büyükse $x$ yalnızca sağ yarıda olabilir, değilse yalnızca sol yarıda.
 
 ::: algorithm alg:binary-search (İkili arama)
 Girdi: $a_0 \le a_1 \le \dots \le a_{n-1}$ sayıları ve bir $x$ sayısı.
@@ -95,12 +95,12 @@ Algoritma $\mathit{mid}$ değerini yalnızca $a_{\mathit{mid}} = x$ olduğunda d
 Bir milyon isimlik sıralı bir liste için ikili arama en çok $\lfloor \log_2 10^6 \rfloor + 1 = 20$ karşılaştırma ister, doğrusal arama ise bir milyon karşılaştırma isteyebilir. @exr:asy-binary-cost alıştırmasında bazı aramaların bütün $\lfloor \log_2 n \rfloor + 1$ turu gerektirdiğini gösterirsiniz.
 
 ::: pitfall pit:asy-mid-overflow (Ortayı hesaplamak)
-Satır 3, $\lfloor (\mathit{lo} + \mathit{hi})/2 \rfloor$ değil, $\mathit{lo} + \lfloor (\mathit{hi} - \mathit{lo})/2 \rfloor$ değerini hesaplar. Matematikte ikisi eşittir. Sabit boyutlu tam sayılarla çalışan bir programda ise uzun listeler için $\mathit{lo} + \mathit{hi}$ toplamı en büyük tam sayıyı aşabilir, $\mathit{hi} - \mathit{lo}$ farkı ise aşamaz. Bu hata, yaygın kullanılan kütüphanelerde uzun yıllar boyunca kaldı.
+Satır 3, $\lfloor (\mathit{lo} + \mathit{hi})/2 \rfloor$ değil, $\mathit{lo} + \lfloor (\mathit{hi} - \mathit{lo})/2 \rfloor$ değerini hesaplar. Matematikte ikisi eşittir. Sabit boyutlu tam sayılarla çalışan bir programda ise uzun listeler için $\mathit{lo} + \mathit{hi}$ toplamı en büyük tam sayıyı aşabilir, $\mathit{hi} - \mathit{lo}$ farkı ise aşamaz.
 :::
 
 ## Adımlar ve saniyeler
 
-Adım sayısı, sürenin nasıl büyüyeceğini öngörür ama sürenin kendisini öngörmez. Adımlarla saniyeler arasındaki sabit çarpan makineye, derleyiciye ve belleğe bağlıdır. Kısım 4 iki Go programının çalışma sürelerini ölçer ve ölçümleri sayımlarla karşılaştırır. Büyük girdilerde sayımın büyümesi hangi algoritmanın daha hızlı olduğunu belirler. Büyümeleri karşılaştırma araçlarını Kısım 2 ve 3 verir.
+Adım sayısı, sürenin nasıl büyüyeceğini öngörür ama sürenin kendisini öngörmez. Kısım 4 iki Go programının çalışma sürelerini ölçer ve ölçümleri sayımlarla karşılaştırır. Büyük girdilerde sayımın büyümesi hangi algoritmanın daha hızlı olduğunu belirler. Büyümeleri karşılaştırma araçlarını Kısım 2 ve 3 verir.
 
 ::: check chk:asy-cost
 1. Doğrusal arama en iyi durumda kaç karşılaştırma yapar? $x$ listedeyse en kötü durumda kaç karşılaştırma yapar?

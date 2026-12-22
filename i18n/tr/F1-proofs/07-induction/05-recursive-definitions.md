@@ -1,7 +1,7 @@
 ---
 title: Özyinelemeli tanımlar
 source: content/F1-proofs/07-induction/05-recursive-definitions.md
-source_hash: "9539254e"
+source_hash: "8b042b21"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir bulmacada bir çubuğa geçirilmiş bir disk yığını vardır ve yığın�
 $$ a_0 = 0, \quad a_1 = 1, \quad a_2 = 3, \quad a_3 = 7, \quad a_4 = 15, \quad a_5 = 31 . $$
 Değerler, 2'nin kuvvetlerinden birer eksiktir ve bunu tümevarım ispatlar. Başlangıç adımı: $a_0 = 0 = 2^0 - 1$. Tümevarım adımı: $a_k = 2^k - 1$ ise $a_{k+1} = 2(2^k - 1) + 1 = 2^{k+1} - 1$ olur. Böylece her $n$ için $a_n = 2^n - 1$ olur.
 
-Burada dizi önce, her değeri kendinden önceki değerden veren bir kural olarak geldi. Formül ise ikinci olarak, tümevarımla bir ispatla geldi. Bu kısım böyle kuralları inceler. Bu kurallar kitaptaki dizilerin çoğunu tanımlar ve tümevarım, onlar hakkındaki olguları ispatlayan araçtır.
+Her değeri kendinden önceki değerden veren kurallar bu kitaptaki dizilerin çoğunu tanımlar. Bu kısım böyle kuralları inceler.
 
 ## Özyineleme ile tanımlar
 
@@ -84,7 +84,7 @@ Kural iki basamak geriye uzanır, bu yüzden tanım iki başlangıç değeri ver
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $F_n$ | 0 | 1 | 1 | 2 | 3 | 5 | 8 | 13 | 21 | 34 | 55 |
 
-İki önceki değeri kullanan bir kural da en çok bir dizi tanımlar: iki dizi kurala uyuyor ve 0 ile 1'de aynıysa, güçlü tümevarım bunların her yerde aynı olduğunu gösterir. Fibonacci sayıları hakkındaki olgular tümevarımla gelir ve kural iki önceki değeri kullandığı için çoğunlukla güçlü tümevarımla gelir. İşte resimli bir olgu (@fig:fibonacci-squares içindeki resim).
+İki önceki değeri kullanan bir kural da en çok bir dizi tanımlar: iki dizi kurala uyuyor ve 0 ile 1'de aynıysa, güçlü tümevarım bunların her yerde aynı olduğunu gösterir. İşte resimli bir olgu (@fig:fibonacci-squares içindeki resim).
 
 ::: proposition prop:fibonacci-squares (Fibonacci sayılarının karelerinin toplamı)
 Her $n \in \mathbb{N}$ için

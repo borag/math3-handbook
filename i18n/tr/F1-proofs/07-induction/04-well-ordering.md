@@ -1,12 +1,12 @@
 ---
 title: İyi sıralama ilkesi
 source: content/F1-proofs/07-induction/04-well-ordering.md
-source_hash: "e65209e5"
+source_hash: "6fc6ca26"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eleman sayısı en az bir olan herhangi bir doğal sayı kümesi alın. Karın yağdığını gördüğünüz yılların kümesi, 1000'in üstündeki çift sayıların kümesi ve $\{14, 9, 3, 10, 6, 5\}$ kümesi örnektir. Bu kümelerin her birinin bir en küçük elemanı vardır. Sonuncu küme için bu eleman 3'tür. Bu, ispat gerektirmeyecek kadar apaçık görünür ama başka sayı sistemlerinde doğru değildir: pozitif rasyonel sayıların en küçük elemanı yoktur, çünkü $q / 2$ sayısı $q$'dan küçüktür. Bu kısımda boş olmayan her doğal sayı kümesinin bir en küçük elemanı olduğunu ispatlıyoruz ve bu olgunun başka bir biçimde tümevarım olduğunu gösteriyoruz.
+Eleman sayısı en az bir olan herhangi bir doğal sayı kümesi alın, örneğin 1000'in üstündeki çift sayıların kümesini. Bu kümenin bir en küçük elemanı vardır. Bu, ispat gerektirmeyecek kadar apaçık görünür ama başka sayı sistemlerinde doğru değildir: pozitif rasyonel sayıların en küçük elemanı yoktur, çünkü $q / 2$ sayısı $q$'dan küçüktür. Bu kısımda boş olmayan her doğal sayı kümesinin bir en küçük elemanı olduğunu ispatlıyoruz ve bu olgunun başka bir biçimde tümevarım olduğunu gösteriyoruz.
 
 ## En küçük elemanlar
 
@@ -29,7 +29,7 @@ Bir kümenin en çok bir en küçük elemanı vardır: $m$ ve $m'$ ikisi de en k
 (a) Boş olmayan bir doğal sayı kümesinin en küçük elemanı vardır. (b) Rasyonel sayılardan oluşan $\{1, \tfrac12, \tfrac13, \dots\}$ kümesinin en küçük elemanı yoktur: elemanları kümede olmayan 0'a doğru yığılır.
 :::
 
-@fig:least-element içindeki (b) kümesi, en küçük elemanı olmayan bir örnektir. Bu küme pozitif rasyonel sayılardan oluşur, boş değildir ve her $1/n$ elemanı için $1/(n + 1)$ elemanı daha küçüktür. $\mathbb{Z}$ tam sayılar kümesinin de en küçük elemanı yoktur, çünkü $z - 1 < z$.
+@fig:least-element içindeki (b) kümesinde her $1/n$ elemanı için $1/(n + 1)$ elemanı daha küçüktür. $\mathbb{Z}$ tam sayılar kümesinin de en küçük elemanı yoktur, çünkü $z - 1 < z$.
 
 ::: theorem thm:well-ordering (İyi sıralama ilkesi)
 $\mathbb{N}$'nin boş olmayan her alt kümesinin bir en küçük elemanı vardır.
@@ -76,7 +76,7 @@ $$ b' \sqrt{2} = a\sqrt{2} - b\sqrt{2} = \frac{a^2}{b} - a = 2b - a , $$
 çünkü $a^2 = 2b^2$. $a < 2b$ olduğu için $2b - a$ pozitif bir tam sayıdır. Yani $b' \in D$ ve $b' < b$ olur. Bu, $b$'nin $D$'nin en küçük elemanı olarak seçilmesiyle çelişir. Demek ki $\sqrt{2}$ rasyonel değildir.
 :::
 
-Bölüm 3'teki @thm:no-rational-square-two teoreminin ispatında çift ve tek sayılar kullanılmıştı. Orada ayrıca, sadeleştirme durana kadar 2'ye sadeleştirerek $\sqrt{2} = p/q$ ve $p$ ile $q$'nun ikisi birden çift olmayacak biçimde yazılmıştı; sadeleştirmenin durmasının nedeni iyi sıralama ilkesidir. Buradaki ispat çift ve tek sayıları hiç kullanmaz. $\sqrt{2}$ için bir kesir alır ve paydası daha küçük bir kesir elde eder; iyi sıralama ilkesi bunun sonsuza kadar sürmesini engeller. @exr:ind-sqrt-three aynı fikri $\sqrt{3}$ için kullanır.
+Bölüm 3'teki @thm:no-rational-square-two teoreminin ispatında çift ve tek sayılar kullanılmıştı. Orada ayrıca, sadeleştirme durana kadar 2'ye sadeleştirerek $\sqrt{2} = p/q$ ve $p$ ile $q$'nun ikisi birden çift olmayacak biçimde yazılmıştı; sadeleştirmenin durmasının nedeni iyi sıralama ilkesidir. Buradaki ispat, $\sqrt{2}$ için bir kesir alır ve paydası daha küçük bir kesir elde eder; iyi sıralama ilkesi bunun sonsuza kadar sürmesini engeller. @exr:ind-sqrt-three aynı fikri $\sqrt{3}$ için kullanır.
 
 ::: example ex:ind-prime-divisor (Bir asal bölen)
 Her $n \geq 2$ sayısının bir asal böleni olduğunu ispatlıyoruz. Olmadığını varsayalım ve $n$ en küçük karşı örnek olsun. O zaman $n$ asal değildir, çünkü bir asal kendini böler. Yani $2 \leq a < n$ olmak üzere $n = ab$ olur. $a < n$ olduğu için $a$ bir karşı örnek değildir, dolayısıyla $a$'nın bir asal böleni $p$ vardır. O zaman $p$, $a$'yı böler ve $a$, $n$'yi böler, yani $p$, $n$'yi böler. Bu, $n$'nin seçimiyle çelişir.

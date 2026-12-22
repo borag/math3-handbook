@@ -1,7 +1,7 @@
 ---
 title: Bir halka üzerinde modüller
 source: content/A6-modules/01-modules-over-rings/index.md
-source_hash: "37deaca8"
+source_hash: "a542c2af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-A4'ten [[ring|halkaları]], [[ideal|idealleri]] ve bir halkanın merkezini (Bölüm 1), maksimal idealleri (Bölüm 2) ve değişmeli bir halka üzerindeki [[module|modüller]] üzerine Bölüm 8'in tamamını bilmeniz gerekir: [[submodule|alt modüller]], [[quotient-module|bölüm modülleri]], [[module-homomorphism|homomorfizmalar]], [[module-direct-sum|direkt toplamlar]] ve [[free-module|serbest modüller]]. A4, Bölüm 10'dan ya da A2, Bölüm 7'den bir matrisin $V_A$ modülünü bilmeniz gerekir. A3'ten grupları ve grup etkilerini (Bölüm 4) bilmeniz gerekir. A1'den matrisleri, rankı ve değişim lemmasını bilmeniz gerekir.
+A4'ten [[ring|halkaları]], [[ideal|idealleri]] ve bir halkanın merkezini (Bölüm 1) ve maksimal idealleri (Bölüm 2) bilmeniz gerekir. Değişmeli bir halka üzerindeki [[module|modüller]] üzerine Bölüm 8'in tamamını da bilmeniz gerekir: [[submodule|alt modüller]], [[quotient-module|bölüm modülleri]], [[module-homomorphism|homomorfizmalar]], [[module-direct-sum|direkt toplamlar]] ve [[free-module|serbest modüller]]. A4, Bölüm 10'dan ya da A2, Bölüm 7'den bir matrisin $V_A$ modülünü bilmeniz gerekir. A3'ten grupları ve grup etkilerini (Bölüm 4) bilmeniz gerekir. A1'den matrisleri, rankı ve değişim lemmasını bilmeniz gerekir.

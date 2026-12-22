@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/A6-modules/04-pid-modules-at-work/notes.md
-source_hash: "cc515652"
+source_hash: "f8848a35"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

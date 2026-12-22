@@ -1,7 +1,7 @@
 ---
 title: Kümelerin indisli aileleri
 source: content/F1-proofs/04-sets/05-indexed-families.md
-source_hash: "2bc023d4"
+source_hash: "4aa0aead"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,15 +16,13 @@ Kesişim için $I$'nın boş olmamasını isteriz.
 
 Bir ailenin birleşimi, Bölüm 2'deki “vardır” niceleyicisine, kesişimi ise “her” niceleyicisine karşılık gelir. $I = \{1, 2\}$ olduğunda ailenin birleşimi $A_1 \cup A_2$, kesişimi $A_1 \cap A_2$ olur. Demek ki tanım, @sec:set-operations kısmındaki işlemleri genişletir. $I = \{1, 2, 3, \dots\}$ olduğunda $\bigcup_{n=1}^{\infty} A_n$ ve $\bigcap_{n=1}^{\infty} A_n$ yazarız. Üstteki $\infty$ işareti yalnızca indisin bütün pozitif tam sayıları dolaştığını söyler.
 
-Kesişim için neden $I \neq \varnothing$ gerekir? $I$ boşsa “her $i \in I$ için $x \in A_i$” önermesi her $x$ nesnesi için boş yere doğrudur. O zaman kesişim her nesneyi içerirdi ve @sec:russell-paradox böyle bir topluluğun küme olmadığını gösterir. Bir $U$ evrensel kümesi içinde boş kesişimin $U$ olduğu üzerinde anlaşabiliriz, ama buna ihtiyacımız yok.
+Kesişim için neden $I \neq \varnothing$ gerekir? $I$ boşsa “her $i \in I$ için $x \in A_i$” önermesi her $x$ nesnesi için boş yere doğrudur. O zaman kesişim her nesneyi içerirdi ve @sec:russell-paradox böyle bir topluluğun küme olmadığını gösterir.
 
 ::: example ex:sets-finite-family (Üç kümelik bir aile)
 $A_1 = \{1, 2\}$, $A_2 = \{2, 3, 4\}$ ve $A_3 = \{3, 4, 5, 6\}$ olsun; bu, $I = \{1, 2, 3\}$ olan bir ailedir. Birleşim $\{1, 2, 3, 4, 5, 6\}$ kümesidir. Kesişim boştur: hiçbir sayı üç kümenin hepsinde yoktur. Yine de ailenin ardışık her iki kümesi kesişir: $A_1 \cap A_2 = \{2\}$ ve $A_2 \cap A_3 = \{3, 4\}$. Bir elemanın kesişimde olması için her sınavı geçmesi gerekir.
 :::
 
 ## Aralık aileleri
-
-En ilginç sonuçları sonsuz aileler verir. Sayı doğrusunun aralıklarıyla iki örnek görelim.
 
 ::: example ex:sets-union-intervals (Aralıkların birleşimi)
 $n = 2, 3, 4, \dots$ için $A_n = (\tfrac1n, 1]$ olsun. Şunu iddia ediyoruz:
@@ -48,7 +46,7 @@ $$ \bigcap_{n=1}^{\infty} \left(0, \tfrac1n\right) = \varnothing . $$
 Bir $x$ sayısının kesişimde olduğunu varsayalım. O zaman $x \in B_1$ olur, yani $x > 0$. $n > 1/x$ olan bir tam sayı $n$ alın. O zaman $\tfrac1n < x$ olur, yani $x \notin B_n$ ve $x$ sonuçta kesişimde değildir. Bu bir çelişkidir, dolayısıyla kesişim boştur.
 :::
 
-@fig:indexed-intersection içindeki resim $B_n$ çubuklarını gösterir. Her pozitif sayı bir noktada çubuklardan çıkar: $x = 0.3$ sayısı $B_1$, $B_2$ ve $B_3$ içindedir ama $B_4 = (0, 0.25)$ içinde değildir. Bunu ailenin sonlu bir parçasıyla karşılaştırın. Her $N$ için $B_1 \cap \dots \cap B_N$ kesişimi $B_N = (0, \tfrac1N)$ olur ve bu boş değildir. Yani ailenin her sonlu parçasının kesişimi boş değildir, bütün ailenin kesişimi ise boştur. Sonsuz aileler, sonlu ailelerin gösteremeyeceği biçimlerde davranabilir.
+@fig:indexed-intersection içindeki resim $B_n$ çubuklarını gösterir. Her pozitif sayı bir noktada çubuklardan çıkar: $x = 0.3$ sayısı $B_1$, $B_2$ ve $B_3$ içindedir ama $B_4 = (0, 0.25)$ içinde değildir. Bunu ailenin sonlu bir parçasıyla karşılaştırın. Her $N$ için $B_1 \cap \dots \cap B_N$ kesişimi $B_N = (0, \tfrac1N)$ olur ve bu boş değildir. Yani ailenin her sonlu parçasının kesişimi boş değildir, bütün ailenin kesişimi ise boştur.
 
 ::: figure fig:indexed-intersection {fig=f1-indexed-intersection width=0.9}
 $n = 1$ ile $7$ arasında $B_n = (0, \tfrac1n)$ aralıkları; iki ucunda da açıktır. $x = 0.3$ noktasındaki kesikli doğru $B_1$, $B_2$ ve $B_3$ ile kesişir ama $B_4$ ile kesişmez, çünkü $\tfrac14 < 0.3$. Hiçbir sayı bütün çubukların içinde değildir.

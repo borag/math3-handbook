@@ -1,12 +1,12 @@
 ---
 title: Paketlemek, boyamak ve üst üste dizmek
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/05-nets-wrap-and-paint.md
-source_hash: "448b65a7"
+source_hash: "164cdcd4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yüzey alanı, bir hediyeyi sarmak için ne kadar kâğıt gerektiğini, bir duvarı boyamak için ne kadar boya gerektiğini ve bir kutu yapmak için ne kadar karton gerektiğini söyler. Bu kısımda böyle problemleri çözeceksiniz. Toplamadan önce her zaman hangi yüzlere ihtiyacınız olduğunu sorun.
+Toplamadan önce her zaman hangi yüzlere ihtiyacınız olduğunu sorun.
 
 ## Her yüz gerekmez
 

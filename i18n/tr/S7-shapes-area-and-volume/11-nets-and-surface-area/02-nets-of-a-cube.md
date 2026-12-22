@@ -1,16 +1,16 @@
 ---
 title: Küpün açınımları
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/02-nets-of-a-cube.md
-source_hash: "7c9f4d15"
+source_hash: "2669aa52"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir küp kutuyu ayrıtlarının bazıları boyunca kesin ve düz olarak açın. Birbirine bağlı altı kare elde edersiniz. Bu kısımda altı karenin hangi dizilişlerinin yeniden katlanıp küp olduğunu öğreneceksiniz.
+Bir küp kutuyu ayrıtlarının bazıları boyunca kesin ve düz olarak açın. Birbirine bağlı altı kare elde edersiniz.
 
 ## Bir küpü açın
 
-Boşluk ve çakışma olmadan katlanıp bir cisim oluşturan düz şekle o cismin **açınım**ı denir. @fig:nets-fold (a) bir küpün açınımını gösteriyor. Artıya benziyor. Ortadaki kare küpün tabanıdır. Çevresindeki dört kareyi yukarı katlayın: ön, arka, sol ve sağ yüzleri oluştururlar. Son kare katlanıp üst yüzü oluşturur.
+Boşluk ve çakışma olmadan katlanıp bir cisim oluşturan düz şekle o cismin **açınım**ı denir. @fig:nets-fold (a) bir küpün açınımını gösteriyor. Ortadaki kare küpün tabanıdır. Çevresindeki dört kareyi yukarı katlayın: ön, arka, sol ve sağ yüzleri oluştururlar. Son kare katlanıp üst yüzü oluşturur.
 
 ::: figure fig:nets-fold {fig=s7-nets-fold width=0.65}
 (a) Artı biçiminde bir küp açınımı. Her karenin üzerinde oluşturduğu yüzün adı var. (b) Katladıktan sonra küp. Üst, ön ve sağ yüzü görebilirsiniz.
@@ -44,7 +44,7 @@ Bir sırada beş kare alın. @prop:nets-opposite gereği birinci ve üçüncü k
 
 ## Hangi yüzler karşılıklı?
 
-Zarın üzerindeki sayılar bir küpün üzerindedir. Karşılıklı yüzlerdeki sayıların toplamı her zaman 7'dir: 1'in karşısında 6, 2'nin karşısında 5, 3'ün karşısında 4 vardır. @fig:nets-dice içindeki resme bakın. Açınımların üzerinde bazı sayılar var. Eksik sayıları @prop:nets-opposite yardımıyla bulun.
+Zarın üzerindeki sayılar bir küpün üzerindedir. Karşılıklı yüzlerdeki sayıların toplamı her zaman 7'dir: 1'in karşısında 6, 2'nin karşısında 5, 3'ün karşısında 4 vardır. @fig:nets-dice içindeki resme bakın. Eksik sayıları @prop:nets-opposite yardımıyla bulun.
 
 ::: figure fig:nets-dice {fig=s7-nets-dice width=0.7}
 Bir zarın iki açınımı. (a) Üzerinde 1, 2 ve 3 sayıları olan bir artı. (b) Dört karelik bir sıra; ikinci karenin üstünde bir kare, üçüncü karenin altında bir kare var ve üzerlerinde 1, 2 ve 4 sayıları yazıyor. Diğer kareler boş.
@@ -62,7 +62,7 @@ Kenar kenara birleşen altı karenin 35 farklı dizilişi vardır. Çevirdiğini
 Bir küpün 11 açınımı. İlk satırda dört karelik bir sırası olan altı açınım var. İkinci satırda ortasında üç karelik bir sıra olan üç açınım, üçerli iki sırası olan bir açınım ve ikişerli üç sırası olan bir açınım var.
 :::
 
-İlk satırdaki açınımlara bakın. Her birinde dört karelik bir sıra vardır ve bu kareler küpün çevresini ön, sağ, arka ve sol olarak dolanır. Bir kare sıranın üstüne, bir kare de altına gelir ve bunlar üst ve taban olur. Bunları yerleştirmenin 6 yolu vardır.
+İlk satırdaki açınımlara bakın. Her birinde dört karelik bir sıra vardır ve bu kareler küpün çevresini ön, sağ, arka ve sol olarak dolanır. Bir kare sıranın üstüne, bir kare de altına gelir ve bunlar üst ve taban olur.
 
 ::: figure fig:nets-not {fig=s7-nets-not width=0.85}
 Altı karenin dört dizilişi. (a) Üçerli iki sıra. (b) Dört karelik bir sıra, birinci karenin üstünde bir kare ve üçüncü karenin altında bir kare. (c) Beş karelik bir sıra ve üstünde bir kare. (d) Dört karelik bir sıra ve üstünde yan yana iki kare.

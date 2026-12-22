@@ -1,7 +1,7 @@
 ---
 title: Büyüme hızlarını karşılaştırmak
 source: content/D1-discrete-mathematics/16-asymptotics/03-comparing-growth.md
-source_hash: "d48e03f3"
+source_hash: "780a5a7c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Burada ns bir nanosaniyedir, yani $10^{-9}$ saniye. µs bir mikrosaniyedir, yani
 
 ## Daha yavaş ve daha hızlı
 
-Bir fonksiyonun ötekinden çok daha hızlı büyüdüğünü söylemek için limitle ilgili tek bir kavram kullanırız. Her $\delta > 0$ gerçek sayısı için, her $n \ge n_0$ için $|u(n)| < \delta$ olacak biçimde bir $n_0$ varsa $u(n)$ dizisi *0'a yakınsar* ve bunu $u(n) \to 0$ diye yazarız. N1 limitleri genel olarak inceler; burada yalnızca bu duruma ihtiyacımız var. Büyük $n$ için $g(n) \ne 0$ olmak üzere, $f(n)/g(n) \to 0$ ise $g$'nin $f$'den daha hızlı büyüdüğünü söyleriz.
+Bir fonksiyonun ötekinden çok daha hızlı büyüdüğünü söylemek için limitle ilgili tek bir kavram kullanırız. Her $\delta > 0$ gerçek sayısı için, her $n \ge n_0$ için $|u(n)| < \delta$ olacak biçimde bir $n_0$ varsa $u(n)$ dizisi *0'a yakınsar* ve bunu $u(n) \to 0$ diye yazarız. Büyük $n$ için $g(n) \ne 0$ olmak üzere, $f(n)/g(n) \to 0$ ise $g$'nin $f$'den daha hızlı büyüdüğünü söyleriz.
 
 $g$, $f$'den daha hızlı büyüyorsa $f(n) = O(g(n))$ olur: $\delta = 1$ alın, o zaman büyük $n$ için $|f(n)| < |g(n)|$ olur. Ama $g(n)$, $O(f(n))$ değildir. Gerçekten, $n \ge n_1$ için $|g(n)| \le C |f(n)|$ olsaydı, bu $n$ değerleri için $|f(n)/g(n)| \ge 1/C$ olurdu. Bu da $\delta = 1/C$ alındığında $f(n)/g(n) \to 0$ ile çelişir.
 
@@ -44,7 +44,7 @@ listesinde her fonksiyon, kendinden öncekinden daha hızlı büyür.
 ::: lean prop:growth-hierarchy
 :::
 
-@exr:asy-growth-proof alıştırmasının yöntemi, her gerçek $\varepsilon > 0$ için $(\log_2 n)^k / n^{\varepsilon} \to 0$ olduğunu da gösterir: madde 3'te, madde 1'i $c = 2^{\varepsilon}$ ile kullanın. Bu, N1'in tanımladığı gerçek üslü kuvvetleri kullanır. Demek ki logaritma, ne kadar küçük olursa olsun her pozitif kuvvetten daha yavaş büyür. @fig:growth-curves içindeki eğriler listeyi küçük $n$ için gösterir. Küçük $n$ için sıra farklı olabilir, $2^3 < 3^2$ bunu gösterir; önerme yalnızca büyük $n$ hakkındadır.
+@exr:asy-growth-proof alıştırmasının yöntemi, her gerçek $\varepsilon > 0$ için $(\log_2 n)^k / n^{\varepsilon} \to 0$ olduğunu da gösterir: madde 3'te, madde 1'i $c = 2^{\varepsilon}$ ile kullanın. Bu, N1'in tanımladığı gerçek üslü kuvvetleri kullanır. @fig:growth-curves içindeki eğriler listeyi küçük $n$ için gösterir. Küçük $n$ için sıra farklı olabilir, $2^3 < 3^2$ bunu gösterir; önerme yalnızca büyük $n$ hakkındadır.
 
 ## Logaritmalar
 
@@ -73,7 +73,7 @@ $n!$ ne kadar hızlı büyür? @prop:growth-hierarchy önermesinin 2. maddesi on
 $$ \tfrac{n}{2} \log_2 \tfrac{n}{2} \le \log_2 n! \le n \log_2 n . $$ {#eq:asy-log-factorial}
 $n \ge 4$ için $\frac{n}{2} \log_2 \frac{n}{2} = \frac{n}{2} (\log_2 n - 1) \ge \frac{n}{4} \log_2 n$ olduğundan, bu $\log_2 n! = \Theta(n \log n)$ verir.
 
-Analiz çok daha keskin bir sonuç verir, Stirling formülünü [@stirling1730]: $n! / \bigl( \sqrt{2 \pi n} \, (n/e)^n \bigr)$ oranı 1'e yakınsar. Dolayısıyla $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$. İspatı analiz gerektirir ve bu bölüm onu kullanmaz.
+Analiz çok daha keskin bir sonuç verir, Stirling formülünü [@stirling1730]: $n! / \bigl( \sqrt{2 \pi n} \, (n/e)^n \bigr)$ oranı 1'e yakınsar. Dolayısıyla $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$.
 
 ::: check chk:asy-growth
 1. Büyüme hızına göre sıralayın: $n^2$, $\sqrt{n}$, $(1.01)^n$, $n^{100}$, $\log_2 n$, $n!$.

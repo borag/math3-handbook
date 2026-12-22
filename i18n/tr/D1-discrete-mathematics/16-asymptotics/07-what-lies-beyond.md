@@ -1,12 +1,12 @@
 ---
 title: Ötesinde ne var
 source: content/D1-discrete-mathematics/16-asymptotics/07-what-lies-beyond.md
-source_hash: "cb6a89f9"
+source_hash: "e6fc43b6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birleştirmeli sıralama $O(n \log n)$ karşılaştırma yapar. Daha akıllıca bir yöntem bundan daha iyisini yapabilir mi? Böyle bir soruyu yanıtlamak için bütün algoritmalardan aynı anda söz etmemiz gerekir; henüz kimsenin bulmadığı algoritmalar da buna dâhildir. Karşılaştırmayla sıralama için bu mümkündür ve cevap hayırdır. Başka birçok problemde soru açıktır ve bu kısım, bu soruların en ünlüsüyle biter.
+Birleştirmeli sıralama $O(n \log n)$ karşılaştırma yapar. Daha akıllıca bir yöntem bundan daha iyisini yapabilir mi? Böyle bir soruyu yanıtlamak için bütün algoritmalardan aynı anda söz etmemiz gerekir; henüz kimsenin bulmadığı algoritmalar da buna dâhildir. Karşılaştırmayla sıralama için bu mümkündür ve cevap hayırdır. Başka birçok problemde soru açıktır.
 
 ## Karar ağaçları
 
@@ -54,9 +54,9 @@ Karmaşıklık teorisi bu farkı kesinleştirir. Bir karar problemi, büyüklü�
 
 3 renkli bir boyama, “bu çizge 3 renkle boyanabilir” için bir sertifikadır: bunu kontrol etmek için her ayrıta bir kez bakarsınız. Bir Hamilton döngüsü, “bu çizgede bir Hamilton döngüsü var” için bir sertifikadır. Yani her iki problem de NP içindedir. P içindeki her problem NP içinde de yer alır, çünkü algoritma bir evet cevabını hiçbir sertifika olmadan kontrol edebilir.
 
-1971'de S. Cook, NP içindeki bazı problemlerin en zor problemler olduğunu ispatladı [@cook1971]: bunlardan biri P içindeyse NP içindeki her problem P içindedir. Böyle problemlere [NP-tam]{.idx} denir. Bir yıl sonra R. Karp, tanınmış 21 problemin NP-tam olduğunu gösterdi [@karp1972]; bunların arasında çizgelerin 3 renkle boyanması ve Hamilton döngüsü de vardır. Bugün binlercesi daha bilinmektedir.
+1971'de S. Cook, NP içindeki bazı problemlerin en zor problemler olduğunu ispatladı [@cook1971]: bunlardan biri P içindeyse NP içindeki her problem P içindedir. Böyle problemlere [NP-tam]{.idx} denir. Bir yıl sonra R. Karp, tanınmış 21 problemin NP-tam olduğunu gösterdi [@karp1972]; bunların arasında çizgelerin 3 renkle boyanması ve Hamilton döngüsü de vardır.
 
-P'nin NP'ye eşit olup olmadığı açıktır. Çoğu araştırmacı P'nin NP'ye eşit olmadığına, yani hiçbir NP-tam problemin polinom zamanda çalışan bir algoritması olmadığına inanır. Clay Matematik Enstitüsü, hangi yönde olursa olsun bir ispat için bir milyon dolarlık ödül sunar. C2 Algoritmalar bu sınıfları kesin hesaplama modelleriyle ele alır ve problemlerin NP-tam olduğunu ispatlar.
+P'nin NP'ye eşit olup olmadığı açıktır. Çoğu araştırmacı P'nin NP'ye eşit olmadığına, yani hiçbir NP-tam problemin polinom zamanda çalışan bir algoritması olmadığına inanır. C2 Algoritmalar bu sınıfları kesin hesaplama modelleriyle ele alır ve problemlerin NP-tam olduğunu ispatlar.
 
 ::: check chk:asy-beyond
 1. $n = 6$ için $\lceil \log_2 n! \rceil$ kaçtır? Birleştirmeli sıralama buna ulaşır mı?

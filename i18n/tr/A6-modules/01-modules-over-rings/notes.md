@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/A6-modules/01-modules-over-rings/notes.md
-source_hash: "7f0ba89e"
+source_hash: "b57b518f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Değişmeli olmayan halkalar üzerindeki modüller iki kaynaktan doğdu. Biri ideal teorisiydi. Orada Dedekind, sonra da Noether (A4, Bölüm 8), değişmeli halkalar üzerindeki modülleri kullandı. Öteki, Hamilton'ın kuaterniyonları [@hamilton1844] ile Frobenius ve Molien'in grup cebirleri gibi cebirlerin teorisiydi. Noether bu ikisini 1929'da birleştirdi [@noether1929]. Bir cebirin bir temsilini, o cebir üzerinde bir modül olarak ele aldı. Böylece matrislerle ilgili sorular modüllerle ilgili sorulara dönüştü ve daha önce matris hesaplarının yaptığı işi izomorfizma teoremleri yaptı.
+Değişmeli olmayan halkalar üzerindeki modüller iki kaynaktan doğdu. Biri ideal teorisiydi. Orada Dedekind, sonra da Noether (A4, Bölüm 8), değişmeli halkalar üzerindeki modülleri kullandı. Öteki, Hamilton'ın kuaterniyonları [@hamilton1844] ile Frobenius ve Molien'in grup cebirleri gibi cebirlerin teorisiydi. Noether bu ikisini 1929'da birleştirdi [@noether1929]. Bir cebirin bir temsilini, o cebir üzerinde bir modül olarak ele aldı. Böylece matrislerle ilgili sorular modüllerle ilgili sorulara dönüştü. Daha önce matris hesaplarının yaptığı işi izomorfizma teoremleri yaptı.
 
 Sadaklar daha gençtir. Kronecker 1890'da matris çiftlerini sınıflandırdı. Bu, Kronecker sadağının temsillerinin sınıflandırılmasıdır. Gabriel 1972'de sadaklara bu adı verdi ve bağlantılı bir sadağın ancak ve ancak çizgesi A, D ya da E türünde bir Dynkin diyagramı olduğunda sonlu sayıda ayrışmaz temsile sahip olduğunu ispatladı [@gabriel1972]. Aynı diyagramlar basit Lie cebirlerini de sınıflandırır. A9 bunlarla karşılaşır.
 

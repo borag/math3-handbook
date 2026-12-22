@@ -1,7 +1,7 @@
 ---
 title: Jacobson radikali
 source: content/A6-modules/12-jacobson-radical/01-jrad-radical.md
-source_hash: "7f4e5383"
+source_hash: "79cba4ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Aynı formülde $x$ ve $r$ harflerinin yerini değiştirmek öbür yönü verir.
 2 koşulu, iki yanlı ideallerin kesişimi olan $J(R) = \bigcap_S \operatorname{Ann}(S)$ eşitliğini verir. 5 koşulu sol ideallerden söz etmez. 1 ⇔ 4 denkliğini, sol idealleri $R$'nin sağ idealleri olan $R^{\mathrm{op}}$ karşıt halkasına (@def:lmod-opposite-ring) uygulayın. Bu denklik, $x$ elemanının ancak ve ancak 5 koşulu sağlanıyorsa her maksimal sağ idealin içinde olduğunu söyler.
 :::
 
-Radikal, her basit modül üzerinde $0$ olarak etki eden elemanların kümesidir. $\mathbb{Z}/72$ içinde basit modüller $\mathbb{Z}/2$ ve $\mathbb{Z}/3$'tür ve $x$ elemanı ikisini de ancak ve ancak $6 \mid x$ ise sıfırlar. 4 koşulu, maksimal ideallerin listesini gerektirmeyen bir test verir. $\mathbb{Z}$ içinde $x = 2$ elemanı bu testi geçemez, çünkü $1 - 2 \cdot 2 = -3$ tersinir değildir. Aslında $J(\mathbb{Z}) = 0$'dır, çünkü $\bigcap_p p\mathbb{Z} = 0$.
+$\mathbb{Z}/72$ içinde basit modüller $\mathbb{Z}/2$ ve $\mathbb{Z}/3$'tür ve $x$ elemanı ikisini de ancak ve ancak $6 \mid x$ ise sıfırlar. 4 koşulu, maksimal ideallerin listesini gerektirmeyen bir test verir. $\mathbb{Z}$ içinde $x = 2$ elemanı bu testi geçemez, çünkü $1 - 2 \cdot 2 = -3$ tersinir değildir.
 
 ## Tersinir elemanlar ve nilpotent elemanlar
 
@@ -70,8 +70,6 @@ $R$ bir halka olsun.
 :::
 
 $\mathbb{Z}/72$ içinde $6^3 = 0$ olduğundan $1 + 6$ elemanının tersi $1 - 6 + 36 = 31$'dir. Kontrol edin: $7 \cdot 31 = 217 = 3 \cdot 72 + 1$.
-
-İdeal yeterince küçük olduğunda, bir bölüm halkasının radikali radikalin görüntüsüdür.
 
 ::: proposition prop:jrad-quotient (Bir bölüm halkasının radikali)
 $f : R \to R'$ örten bir halka homomorfizması olsun. O zaman $f(J(R)) \subseteq J(R')$ olur. $I$, $I \subseteq J(R)$ olan iki yanlı bir ideal ise $J(R/I) = J(R)/I$ olur. Özel olarak $J(R/J(R)) = 0$'dır.

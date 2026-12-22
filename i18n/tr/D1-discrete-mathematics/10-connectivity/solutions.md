@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D1-discrete-mathematics/10-connectivity/solutions.md
-source_hash: "df2aba69"
+source_hash: "a70013bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ $uv$ bir köprü olsun ve $H$, $G - uv$ içinde $u$'nun bileşeni olsun. O zaman
 
 ::: solution exr:conn-bfs-maze
 1. En kısa yol 20 adımdır.
-2. 50 açık hücre vardır ve hepsine `S`'den erişilebilir. İki hücre en uzaktır, 24 uzaklıktadır: 5. satır ve 9. sütundaki çıkmaz ve 7. satır ve 7. sütundaki hücre; satırlar ve sütunlar sol üstte 0'dan başlayarak sayılmıştır.
+2. 50 açık hücre vardır ve hepsine `S`'den erişilebilir. İki hücre en uzaktır, 24 uzaklıktadır: 5. satır ve 9. sütundaki çıkmaz ve 7. satır ve 7. sütundaki hücre. Satırlar ve sütunlar sol üstte 0'dan başlayarak sayılmıştır.
 3. `Maze`'in kurduğu listelerin sırasıyla, derinlik öncelikli aramanın ebeveynleri boyunca giden yolun uzunluğu 28'dir. Derinlik öncelikli ağaç, aramanın her hücreye ilk izlediği rotayı kaydeder ve aramada bu rotayı kısa yapan hiçbir şey yoktur. Labirentte koridor halkaları vardır ve arama bunlardan birinin çevresinde uzun yoldan gider.
 :::
 

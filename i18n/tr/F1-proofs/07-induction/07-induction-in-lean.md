@@ -1,7 +1,7 @@
 ---
 title: Lean'de tümevarım
 source: content/F1-proofs/07-induction/07-induction-in-lean.md
-source_hash: "3ce4d55d"
+source_hash: "d38bc82b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ theorem two_mul_sumTo (n : ℕ) : 2 * sumTo n = n * (n + 1) := by
 
 Tümevarım adımında `rw [sumTo]`, `sumTo (k + 1)` ifadesini tanımın ikinci denklemiyle yeniden yazar. Böylece hedef `2 * (sumTo k + (k + 1)) = ...` olur. Sonra `mul_add` parantezi açar ve `2 * sumTo k + 2 * (k + 1)` elde edilir. Şimdi `rw [ih]` tümevarım hipotezini kullanır ve `2 * sumTo k` ifadesini `k * (k + 1)` ile değiştirir. Geriye kalan denklem
 $$ k(k + 1) + 2(k + 1) = (k + 1)(k + 2) , $$
-okul cebiridir. `ring` taktiği, değişmeli bir halkanın kurallarından çıkan denklemleri ispatlar ve hedefi kapatır. Bu, @prop:gauss-sum önermesinin ispatındaki adımlar zinciridir. $k + 1$'e kadar olan toplam, $k$'ye kadar olan toplama bir terim eklenmiş hâlidir, hipotez $k$'ye kadar olan toplamın yerini alır ve gerisini cebir yapar.
+okul cebiridir. `ring` taktiği, değişmeli bir halkanın kurallarından çıkan denklemleri ispatlar ve hedefi kapatır. Bu, @prop:gauss-sum önermesinin ispatındaki adımlar zinciridir.
 
 ## Mathlib'de toplamlar
 

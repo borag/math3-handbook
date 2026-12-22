@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F1-proofs/11-n-to-q/notes.md
-source_hash: "8630b265"
+source_hash: "3b7b6436"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ N1, Bölüm 1, gerçek sayıları tam sıralı cisim olarak alır ve ilk sonuçl
 
 ## Başka kitaplar
 
-Tao'nun “Analysis I” kitabı Peano aksiyomlarıyla başlar ve ilk bölümlerinde tam sayıları, rasyonel sayıları ve gerçek sayıları kurar. Her kuralı ispatlamanızı isteyen birçok alıştırma içerir [@tao2016]. Landau'nun “Foundations of Analysis” kitabı her ispatı eksiksiz verir [@landau1930]. Dedekind'in denemesi hâlâ okunabilir ve İngilizce çevirisi ücretsizdir [@dedekind1888]. Velleman'ın “How to Prove It” kitabı, bağıntılar bölümünde tam sayıları ve rasyonel sayıları bölüm kümeleri olarak kurar [@velleman2019]. Hammack'in “Book of Proof” kitabı aynı kurmaları daha kısa bir biçimde verir [@hammack2018]. Halmos'un “Naive Set Theory” kitabı doğal sayıları kümelerden kurar ve özyineleme teoremini ispatlar [@halmos1960]. Natural Number Game, @sec:nat-arithmetic içindeki kuralları Lean'de, bir web tarayıcısında, her seferinde bir seviye olarak ispatlamanızı sağlar [@buzzard2023]. Mathlib'de `Mathlib/Data/Rat/Defs.lean` ve `Mathlib/Data/Real/Basic.lean` dosyaları $\mathbb{Q}$ ve $\mathbb{R}$ tanımlarını içerir [@mathlib2026].
+Tao'nun “Analysis I” kitabı Peano aksiyomlarıyla başlar ve ilk bölümlerinde tam sayıları, rasyonel sayıları ve gerçek sayıları kurar. Her kuralı ispatlamanızı isteyen birçok alıştırma içerir [@tao2016]. Landau'nun “Foundations of Analysis” kitabı her ispatı eksiksiz verir [@landau1930]. Dedekind'in denemesi hâlâ okunabilir ve İngilizce çevirisi ücretsizdir [@dedekind1888]. Velleman'ın “How to Prove It” kitabı, bağıntılar bölümünde tam sayıları ve rasyonel sayıları bölüm kümeleri olarak kurar [@velleman2019]. Hammack'in “Book of Proof” kitabı aynı kurmaları daha kısa bir biçimde verir [@hammack2018]. Halmos'un “Naive Set Theory” kitabı doğal sayıları kümelerden kurar ve özyineleme teoremini ispatlar [@halmos1960]. Natural Number Game, @sec:nat-arithmetic içindeki kuralları Lean'de, bir web tarayıcısında, her seferinde bir seviye olarak ispatlamanızı sağlar [@buzzard2023]. Lean'in kendisi $\mathbb{Q}$ kümesini tanımlar. Mathlib'de `Mathlib/Data/Rat/Defs.lean` dosyası rasyonel sayıların ilk kurallarını ispatlar, `Mathlib/Basic/Real/Basic.lean` dosyası da $\mathbb{R}$ kümesini tanımlar [@mathlib2026].

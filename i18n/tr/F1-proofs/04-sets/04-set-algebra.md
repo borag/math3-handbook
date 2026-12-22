@@ -1,7 +1,7 @@
 ---
 title: Küme cebirinin yasaları
 source: content/F1-proofs/04-sets/04-set-algebra.md
-source_hash: "67a8f449"
+source_hash: "eec03e68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,9 +43,7 @@ $$ x \in A \cup (B \cap C) \iff P \lor (Q \land R) \iff (P \lor Q) \land (P \lor
 burada $P$, $Q$ ve $R$ sırasıyla $x \in A$, $x \in B$ ve $x \in C$ önermeleridir. Ortadaki adım, Bölüm 1'deki “veya”nın “ve” üzerine dağılma yasasıdır.
 :::
 
-İki kapsamayla yapılan ispat durumlara ayırarak ispat kullandı: “$x \in B$ veya $x \in C$” ifadesi akıl yürütmeyi iki parçaya böler. Birleşimlerle ilgili ispatların çoğu bu biçimde durumlara ayırmayı gerektirir.
-
-Bir Venn şeması bir yasayı tahmin etmenize ve kontrol etmenize yardım eder. @fig:venn-three içindeki resimde $B \cup C$, 2 ile 7 arasındaki bölgelerin kümesidir, bu yüzden $A \cap (B \cup C)$ 4, 5 ve 7. bölgelerden oluşur. Sağ tarafta $A \cap B$ 4 ve 7. bölgelerden, $A \cap C$ 5 ve 7. bölgelerden oluşur, dolayısıyla birleşimleri 4, 5 ve 7. bölgelerden oluşur. İki taraf uyuşur. Bu kontrol aslında bir ispattır, çünkü sekiz bölge, üyeliğin sekiz örüntüsünün hepsini kapsar. Sekiz satırlı bir doğruluk tablosu gibi işler. Dört ya da daha fazla küme için daireler bütün örüntüleri gösteremez ve o zaman yukarıdaki ispatın mantığı bir resimden daha güvenlidir.
+Bir Venn şeması bir yasayı tahmin etmenize ve kontrol etmenize yardım eder. @fig:venn-three içindeki resimde $B \cup C$, 2 ile 7 arasındaki bölgelerin kümesidir, bu yüzden $A \cap (B \cup C)$ 4, 5 ve 7. bölgelerden oluşur. Sağ tarafta $A \cap B$ 4 ve 7. bölgelerden, $A \cap C$ 5 ve 7. bölgelerden oluşur, dolayısıyla birleşimleri 4, 5 ve 7. bölgelerden oluşur. İki taraf uyuşur. Bu kontrol aslında bir ispattır, çünkü sekiz bölge, üyeliğin sekiz örüntüsünün hepsini kapsar. Dört ya da daha fazla küme için daireler bütün örüntüleri gösteremez ve o zaman yukarıdaki ispatın mantığı bir resimden daha güvenlidir.
 
 ## De Morgan yasaları
 
@@ -65,15 +63,13 @@ Ortadaki adım, önermeler için De Morgan yasasıdır. İkinci yasanın ispatı
 ::: lean thm:de-morgan-sets
 :::
 
-@fig:de-morgan-sets içindeki resim ilk yasayı gösterir. Sözle: bir eleman, iki kümenin de dışındaysa birleşimin dışındadır. Aynı ispat, $U$ yerine herhangi bir $C$ kümesiyle de yasaları verir, örneğin $C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
+@fig:de-morgan-sets içindeki resim ilk yasayı gösterir. Aynı ispat, $U$ yerine herhangi bir $C$ kümesiyle de yasaları verir, örneğin $C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
 
 ::: figure fig:de-morgan-sets {fig=f1-de-morgan-sets width=1.0}
 De Morgan yasası $(A \cup B)^{c} = A^{c} \cap B^{c}$. (a) $A$ ile $B$'nin birleşimi. (b) Birleşimin $U$ içindeki tümleyeni. (c) $A$'nın ve $B$'nin tümleyenleri, her biri açık bir tonda. İki ton, (b)'nin bölgesi olan koyu bölgede örtüşür.
 :::
 
 ## Kapsamalı yasalar
-
-Kümelerle ilgili bazı olgular kapsamalar hakkındaki önermelerdir. İşte yararlı bir tanesi.
 
 ::: proposition prop:sets-subset-intersection (Kapsama ve kesişim)
 $A$ ve $B$ kümeleri için ancak ve ancak $A \cap B = A$ ise $A \subseteq B$ olur.
@@ -89,7 +85,7 @@ Aynı olgu birleşim için de geçerlidir: ancak ve ancak $A \cup B = B$ ise $A 
 
 ## Yanlış bir yasa
 
-Doğru görünen her formül bir yasa değildir. $(A \cup B) \setminus B = A$ eşitliği bütün kümeler için doğru mu? $A = B = \{1\}$ deneyin. Sol taraf $\{1\} \setminus \{1\} = \varnothing$, sağ taraf $\{1\}$'dir. Demek ki formül yanlıştır ve bunu tek bir karşı örnek ispatlar. Doğru yasa $(A \cup B) \setminus B = A \setminus B$ yasasıdır: $B$'yi çıkarmak, $A$'nın $B$ içindeki parçasını da çıkarır. Bir Venn şeması bu tür hataları hemen gösterir ve bir yasayı ispatlamaya çalışmadan önce bir şema çizmek iyi bir alışkanlıktır.
+Doğru görünen her formül bir yasa değildir. $(A \cup B) \setminus B = A$ eşitliği bütün kümeler için doğru mu? $A = B = \{1\}$ deneyin. Sol taraf $\{1\} \setminus \{1\} = \varnothing$, sağ taraf $\{1\}$'dir. Demek ki formül yanlıştır ve bunu tek bir karşı örnek ispatlar. Doğru yasa $(A \cup B) \setminus B = A \setminus B$ yasasıdır: $B$'yi çıkarmak, $A$'nın $B$ içindeki parçasını da çıkarır.
 
 ::: check chk:sets-laws
 1. $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$ eşitliğini kontrol etmek için @fig:venn-three içindeki resmin bölgelerini kullanın.

@@ -1,7 +1,7 @@
 ---
 title: Yapı teoremi iş başında
 source: content/A6-modules/04-pid-modules-at-work/index.md
-source_hash: "ab1d3149"
+source_hash: "2dd5da2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

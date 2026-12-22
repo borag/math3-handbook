@@ -1,7 +1,7 @@
 ---
 title: Jacobson radikali ve Nakayama lemması
 source: content/A6-modules/12-jacobson-radical/index.md
-source_hash: "82240127"
+source_hash: "0319d92a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir $k$ cismi üzerindeki üst üçgensel $3 \times 3$ matrislerin $T_3(k)$ halk
 Solda: $T_3(k)$'nin bir matrisi. Köşegenin üstündeki, vurgu renginde gösterilen üç eleman radikal $J$'yi oluşturur. Sağda: $T_3(k)/J$ bölümü üç köşegen elemanı korur ve $k \times k \times k$ çarpımıdır.
 :::
 
-Radikal, Nakayama lemmasını da verir: $J(R) M = M$ olan sonlu üreteçli bir $M$ modülü $0$'dır. Bu kısa bir ifadedir ve pek çok kullanımı vardır. $M/J(R)M$'nin üreteçleri $M$'nin üreteçlerine kaldırılır ve yerel bir halka üzerinde minimal üreteç kümelerinin hepsi aynı büyüklüktedir.
+Radikal, Nakayama lemmasını da verir: $J(R) M = M$ olan sonlu üreteçli bir $M$ modülü $0$'dır. $M/J(R)M$'nin üreteçleri $M$'nin üreteçlerine kaldırılır ve yerel bir halka üzerinde minimal üreteç kümelerinin hepsi aynı büyüklüktedir.
 
 ## Hedefler
 

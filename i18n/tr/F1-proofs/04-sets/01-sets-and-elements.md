@@ -1,12 +1,12 @@
 ---
 title: Kümeler ve elemanlar
 source: content/F1-proofs/04-sets/01-sets-and-elements.md
-source_hash: "c80459e5"
+source_hash: "365b82b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-“Küme” sözcüğünü daha basit sözcüklerle tanımlamayız. Elimizde daha basit sözcük yoktur: küme, matematiğin ilk fikirlerinden biridir, tıpkı noktanın geometrinin ilk fikirlerinden biri olması gibi. Bunun yerine bir kümenin ne işe yaradığını ve nasıl davrandığını söyleriz. Bu bölümün kuralları, kitabın geri kalanının ihtiyaç duyduğu her şeydir.
+“Küme” sözcüğünü daha basit sözcüklerle tanımlamayız. Elimizde daha basit sözcük yoktur: küme, matematiğin ilk fikirlerinden biridir, tıpkı noktanın geometrinin ilk fikirlerinden biri olması gibi. Bunun yerine bir kümenin ne işe yaradığını ve nasıl davrandığını söyleriz.
 
 ::: definition def:set (Küme ve eleman)
 Tek bir nesne olarak ele alınan nesneler topluluğuna **küme** (set) denir. Topluluktaki nesneler kümenin **eleman**larıdır (element). $x$, $A$ kümesinin bir elemanı olduğunda $x \in A$, olmadığında $x \notin A$ yazarız.
@@ -15,7 +15,7 @@ Tek bir nesne olarak ele alınan nesneler topluluğuna **küme** (set) denir. To
 ::: lean def:set
 :::
 
-$x \in A$ ifadesini “$x$, $A$'dadır”, “$x$, $A$'ya aittir” ya da “$A$, $x$'i içerir” diye okuyabilirsiniz. Her $x$ nesnesi ve her $A$ kümesi için $x \in A$ önermesi doğru ya da yanlıştır ve $x \notin A$ onun değillemesidir. Bir kümenin başka bir içeriği yoktur: küme, “$x$ onun içinde mi?” sorularının cevaplarıyla belirlenir.
+$x \in A$ ifadesini “$x$, $A$'dadır”, “$x$, $A$'ya aittir” ya da “$A$, $x$'i içerir” diye okuyabilirsiniz. Her $x$ nesnesi ve her $A$ kümesi için $x \in A$ önermesi doğru ya da yanlıştır ve $x \notin A$ onun değillemesidir.
 
 ## Listeyle verilen kümeler
 
@@ -25,7 +25,7 @@ Yani $4 \in A$ ve $5 \notin A$. İngiliz alfabesindeki ünlü harflerin kümesi 
 
 Bir listede elemanların bir sırası vardır ve bir eleman iki kez yazılabilir. Kümede bu özelliklerin hiçbiri yoktur. $\{1, 2, 3\}$, $\{3, 1, 2\}$ ve $\{1, 1, 2, 3\}$ aynı kümedir, çünkü her sayı, ancak ve ancak ötekilerin elemanıysa bunlardan birinin elemanıdır. @sec:subsets-and-equality bu kuralı kesinleştirir.
 
-Sonlu sayıda elemanı olan kümeye sonlu küme denir ve $\lvert A \rvert$ elemanlarının sayısıdır. Yani $\lvert \{a, e, i, o, u\} \rvert = 5$ ve $\lvert \{1, 1, 2, 3\} \rvert = 3$. Aynı çubuklar bir sayının mutlak değeri için de kullanılır. Hangi anlamın kullanıldığını bağlam her zaman söyler: çubukların içinde bir küme ya da bir sayı vardır.
+Sonlu sayıda elemanı olan kümeye sonlu küme denir ve $\lvert A \rvert$ elemanlarının sayısıdır. Yani $\lvert \{a, e, i, o, u\} \rvert = 5$ ve $\lvert \{1, 1, 2, 3\} \rvert = 3$. Aynı çubuklar bir sayının mutlak değeri için de kullanılır.
 
 ## Sayı kümeleri
 
@@ -39,7 +39,7 @@ Matematikteki kümelerin çoğu listelenemeyecek kadar büyüktür. Onları elem
 $$ \{x \in A \mid P(x)\} $$
 kümesi, $A$'nın $P(x)$'in doğru olduğu $x$ elemanlarının kümesidir. Bunu “$P(x)$ olacak biçimde $A$'daki $x$'lerin kümesi” diye okuyun. Yani her $y$ nesnesi için
 $$ y \in \{x \in A \mid P(x)\} \quad\text{ancak ve ancak}\quad y \in A \text{ ve } P(y) . $$
-Böyle bir kümeyle çalışmak için bu kural yeter. Bazı kitaplar çubuk yerine iki nokta yazar: $\{x \in A : P(x)\}$.
+Bazı kitaplar çubuk yerine iki nokta yazar: $\{x \in A : P(x)\}$.
 
 ::: example ex:sets-builder (Özellikle verilen kümeler)
 1. $\{x \in \mathbb{Z} \mid x^2 < 10\} = \{-3, -2, -1, 0, 1, 2, 3\}$, çünkü $3^2 = 9 < 10$ ve $4^2 = 16 \geq 10$.

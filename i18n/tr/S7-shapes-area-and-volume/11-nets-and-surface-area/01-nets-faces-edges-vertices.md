@@ -1,12 +1,12 @@
 ---
 title: Yüzler, ayrıtlar ve köşeler
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/01-nets-faces-edges-vertices.md
-source_hash: "bf122f05"
+source_hash: "ae233510"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir kutunun, bir zarın ve bir çadırın düz yüzleri vardır. Bu kısımda bu cisimlerin çizgilerine ve köşelerine verilen adları öğrenecek ve onları sayacaksınız.
+Bir kutunun, bir zarın ve bir çadırın düz yüzleri vardır.
 
 ## Bir cismin parçaları
 
@@ -52,7 +52,7 @@ Bir prizmanın ya da piramidin adını ucunun ya da tabanının biçiminden alı
 | kare piramit | 5 | 5 | 8 |
 | üçgen piramit | 4 | 4 | 6 |
 
-Bir prizma için hızlı bir sayma yolu vardır. Prizmanın ucu $n$ kenarlı bir çokgen olsun.
+Bir prizma için hızlı bir sayma yolu vardır.
 
 ::: proposition prop:nets-prism (Bir prizmanın parçaları)
 Uçları $n$ kenarlı olan bir prizmanın $n + 2$ yüzü, $2 \times n$ köşesi ve $3 \times n$ ayrıtı vardır.
@@ -68,7 +68,7 @@ Altıgen prizma için $n = 6$'dır. Tablodaki gibi $6 + 2 = 8$ yüzü, 12 köşe
 
 Tablonun bir satırındaki yüz sayısını alın. Köşe sayısını ekleyin ve ayrıt sayısını çıkarın. Küp için $6 + 8 - 12 = 2$. Kare piramit için $5 + 5 - 8 = 2$. Öbür satırları deneyin. Her seferinde 2 elde edersiniz.
 
-Bu, düz yüzlü ve deliği olmayan her cisim için doğrudur. Matematikçi Leonhard Euler bunu 1750'de yazdı ve buna Euler formülü denir [@richeson2008]. Bu kitapta onu ispatlamıyoruz ama bir sayımı kontrol etmek için kullanabilirsiniz. Bir cismin parçalarını sayarsanız ve cevap 2 değilse yeniden sayın.
+Bu, düz yüzlü ve deliği olmayan her cisim için doğrudur. Buna Euler formülü denir [@richeson2008]. Bu kitapta onu ispatlamıyoruz ama bir sayımı kontrol etmek için kullanabilirsiniz.
 
 ::: check chk:nets-parts
 1. Bir üçgen prizmanın kaç yüzü, köşesi ve ayrıtı vardır? Cevabınızı Euler formülüyle kontrol edin.

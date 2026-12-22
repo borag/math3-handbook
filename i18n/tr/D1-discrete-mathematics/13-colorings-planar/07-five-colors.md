@@ -1,12 +1,12 @@
 ---
 title: Beş renk teoremi
 source: content/D1-discrete-mathematics/13-colorings-planar/07-five-colors.md
-source_hash: "785767b2"
+source_hash: "ed38f298"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi bölümün sorusuna dönüyoruz: bir harita için kaç renk gerekir? @cor:col-degree-five gereğince her düzlemsel çizgenin derecesi en çok 5 olan bir köşesi vardır. Bu köşeyi çıkarın, geri kalanı boyayın ve köşeyi yerine koyun. Bu basit plan altı renk verir. Bir fikir daha eklenirse, yani bir zincir boyunca iki rengi değiştirirsek, beş renk verir.
+Şimdi bölümün sorusuna dönüyoruz: bir harita için kaç renk gerekir? Derecesi en çok 5 olan bir köşeyi çıkarın, geri kalanı boyayın ve köşeyi yerine koyun. Bu plan altı renk verir. Bir zincir boyunca iki rengi değiştirirsek, beş renk verir.
 
 ## Altı renk
 
@@ -20,7 +20,7 @@ $n$ köşe sayısı üzerinden tümevarım kullanırız. En çok 6 köşeli bir 
 
 ## Kempe zincirleri
 
-Beş renk için aynı plan işe yarar, ancak $v$'nin tam beş komşusu varsa ve bunlar beş rengin hepsini kullanıyorsa işe yaramaz. O zaman bir rengi boşaltmak için $G - v$'nin boyamasını değiştiririz. Bu araç A. B. Kempe'den gelir. Kempe onu 1879'da dört rengin yeterli olduğunu ispatlama girişiminde kullandı [@kempe1879].
+Beş renk için bu plan yalnızca $v$'nin beş farklı renkte beş komşusu varsa işe yaramaz. O zaman bir rengi boşaltmak için $G - v$'nin boyamasını değiştiririz. Bu araç A. B. Kempe'den gelir. Kempe onu 1879'da dört rengin yeterli olduğunu ispatlama girişiminde kullandı [@kempe1879].
 
 ::: definition def:col-kempe-chain (Kempe zinciri)
 $c$, bir $G$ çizgesinin bir boyaması olsun ve $i \ne j$ iki renk olsun. $G_{ij}$, $G$'nin $i$ ya da $j$ renkli köşeleri tarafından üretilmiş alt çizgesi olsun. $i$ ve $j$ renklerinde bir **Kempe zinciri** (Kempe chain), $G_{ij}$'nin bir bağlantılı bileşenidir. $i$ ya da $j$ renkli bir $u$ köşesi için $u$'nun Kempe zinciri, $G_{ij}$'nin $u$'yu içeren bileşenidir.
@@ -61,18 +61,16 @@ Beş renk teoreminin ispatındaki adım. $v$ köşesi henüz boyanmamıştır ve
 
 ## Dört renk
 
-Haritalar için ilk soru dört renk hakkındaydı ve doğru cevap dörttür.
-
 ::: theorem thm:four-color (Dört renk teoremi)
 Her düzlemsel çizge 4 renkle boyanabilir.
 :::
 
-Kempe'nin 1879 tarihli ispatı, P. J. Heawood onun işlemediği bir çizge bulana kadar on bir yıl boyunca kabul gördü. İlk doğru ispat 1976'da K. Appel ve W. Haken'den geldi [@appel1977]. İspat teoremi 1936 konfigürasyona indirger ve her birini bir bilgisayar kontrol eder. Notlar hikâyenin devamını anlatır.
+Kempe'nin 1879 tarihli ispatı, P. J. Heawood onun işlemediği bir çizge bulana kadar on bir yıl boyunca kabul gördü. İlk doğru ispat 1976'da K. Appel ve W. Haken'den geldi [@appel1977]. İspat teoremi 1936 konfigürasyona indirger ve her birini bir bilgisayar kontrol eder.
 
 Mathlib'de henüz düzlemsel çizgeler yoktur, bu yüzden bu kitap dört renk teoremini Lean'de ispatsız bir önerme olarak, `def FourColorTheorem : Prop` biçiminde kaydeder. Dört sınırı iyileştirilemez, çünkü $K_4$ düzlemseldir ve dört renk gerektirir; @fig:map-coloring içindeki harita da öyledir.
 
 ::: pitfall pit:col-kempe-error (Aynı anda iki değiştirme başarısız olabilir)
-Kempe dört rengi aynı yolla ispatlamaya çalıştı. Zor durumda $v$'nin derecesi 5'tir ve komşuları dört renk kullanır, bunlardan biri iki kez geçer. Kempe iki zincir boyunca arka arkaya iki değiştirme yaptı ve her biri kendi başına bir rengi boşaltır. Ama ilk değiştirme ikinci zinciri değiştirebilir ve Heawood'un örneği, iki değiştirmenin birlikte hiçbir rengi boş bırakmayabileceğini gösterir. Kempe zincirlerini kullandığınızda her değiştirmeden sonra her zinciri yeniden hesaplayın.
+Kempe dört rengi aynı yolla ispatlamaya çalıştı. Zor durumda $v$'nin derecesi 5'tir ve komşuları dört renk kullanır, bunlardan biri iki kez geçer. Kempe iki zincir boyunca iki değiştirme yaptı ve her biri kendi başına bir rengi boşaltır. Ama ilk değiştirme ikinci zinciri değiştirebilir ve Heawood'un örneği, iki değiştirmenin birlikte hiçbir rengi boş bırakmayabileceğini gösterir. Her değiştirmeden sonra her zinciri yeniden hesaplayın.
 :::
 
 ::: check chk:col-five-colors

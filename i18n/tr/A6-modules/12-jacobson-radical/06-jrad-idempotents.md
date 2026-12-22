@@ -1,7 +1,7 @@
 ---
 title: İdempotentleri kaldırma
 source: content/A6-modules/12-jacobson-radical/06-jrad-idempotents.md
-source_hash: "83dd6851"
+source_hash: "1d456311"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Girdi: bir $R$ halkası, bir nil $N$ idealine üyelik için bir test, $a^2 - a \
 3. $a^2 = a$ olduğunu kontrol edin ve $e = a$ döndürün
 :::
 
-`examples/A6/radical` içindeki `Lift` fonksiyonu, ihtiyaç duyduğu halka işlemlerine sahip her tip üzerinde çalışır. Testler onu $\mathbb{Z}/72$, $\mathbb{Z}/100$ ve $\mathbb{Z}/4$ üzerindeki $2 \times 2$ matrislerde çalıştırır. Ayrıca şunları reddettiğini gösterirler: $a^2 - a \notin N$ olan bir $a$, yanlış bir üyelik testi (örneğin $N = \{0, 6\}$, çünkü ilk adım sınıftan çıkar) ve fazla küçük bir $s$ sınırı.
+`examples/A6/radical` içindeki `Lift` fonksiyonu, ihtiyaç duyduğu halka işlemlerine sahip her tip üzerinde çalışır. Testler onu $\mathbb{Z}/72$, $\mathbb{Z}/100$ ve $\mathbb{Z}/4$ üzerindeki $2 \times 2$ matrislerde çalıştırır.
 
 ```go file=examples/A6/radical/radical.go region=lift
 for range maxSteps {

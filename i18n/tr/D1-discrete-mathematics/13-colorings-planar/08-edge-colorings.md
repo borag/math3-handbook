@@ -1,12 +1,12 @@
 ---
 title: Ayrıt boyamaları
 source: content/D1-discrete-mathematics/13-colorings-planar/08-edge-colorings.md
-source_hash: "8d3ce4f2"
+source_hash: "d6066842"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sekiz takım, her takımın diğer her takımla bir kez karşılaştığı bir turnuva oynuyor. Her turda her takım bir maç yapıyor. Kaç tur gerekir? Takımları $K_8$'in köşeleri, maçları da ayrıtları yapın. Bir tur, hiçbir takımın iki kez oynamadığı maçlardan oluşan bir kümedir, yani bir eşlemedir (@def:matching). Bir fikstür, $K_8$'in 28 ayrıtını eşlemelere böler ve her eşleme bir turdur. Her takım 7 maç yapar, her turda bir maç oynar, bu yüzden en az 7 tur gerekir. 7 turun yettiğini göstereceğiz.
+Sekiz takım, her takımın diğer her takımla bir kez karşılaştığı bir turnuva oynuyor. Her turda her takım bir maç yapıyor. Kaç tur gerekir? Takımları $K_8$'in köşeleri, maçları da ayrıtları yapın. Bir tur, hiçbir takımın iki kez oynamadığı maçlardan oluşan bir kümedir, yani bir eşlemedir (@def:matching). Bir fikstür, $K_8$'in 28 ayrıtını eşlemelere böler. Her takım 7 maç yapar, her turda bir maç oynar, bu yüzden en az 7 tur gerekir. 7 turun yettiğini göstereceğiz.
 
 ## Ayrıtların boyanması
 
@@ -14,7 +14,7 @@ Sekiz takım, her takımın diğer her takımla bir kez karşılaştığı bir t
 $G$ bir çizge ve $k \ge 1$ olsun. $G$'nin $k$ renkli bir **ayrıt boyama**sı (edge coloring), $G$'nin ayrıtlarından $\{1, \dots, k\}$ kümesine giden ve ortak bir ucu olan iki ayrıtın farklı renkler aldığı bir fonksiyondur. $G$'nin $k$ renkli bir ayrıt boyamasının var olduğu en küçük $k$ sayısına $G$'nin **kromatik indeks**i (chromatic index) denir ve bu sayı $\chi'(G)$ ile gösterilir.
 :::
 
-Bir ayrıt boyamasının her renk sınıfı bir eşlemedir ve $k$ renkli bir ayrıt boyaması, ayrıtların $k$ eşlemeye bölüntüsüdür. Derecesi $d$ olan bir köşede $d$ ayrıt $d$ farklı renk ister. Bu yüzden şu eşitsizlik geçerlidir:
+Derecesi $d$ olan bir köşede $d$ ayrıt $d$ farklı renk ister. Bu yüzden şu eşitsizlik geçerlidir:
 $$ \chi'(G) \ge \Delta(G) . $$ {#eq:col-index-lower}
 Açgözlü bir yöntem her ayrıtı, iki ucunda kullanılmayan en küçük renkle boyar. Bir ayrıt en çok $2\Delta(G) - 2$ başka ayrıtla uç paylaşır, bu yüzden bu yöntem en çok $2\Delta(G) - 1$ renk kullanır. Gerçek değer alt sınıra çok daha yakındır. V. G. Vizing bunu 1964'te ispatlamıştır.
 
@@ -25,7 +25,7 @@ Her $G$ çizgesi için $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$ olur.
 ::: lean thm:col-vizing
 :::
 
-Teoremi ispatlamıyoruz; bkz. [@west2001, Kısım 7.1]. İki değer de ortaya çıkar. Çift uzunlukta bir döngüde $\chi' = 2 = \Delta$ olur. Tek uzunlukta bir $C_n$ döngüsünde $\chi' = 3 = \Delta + 1$ olur, çünkü her renk sınıfı $n$ ayrıttan en çok $(n - 1)/2$ tanesini içeren bir eşlemedir, bu yüzden iki sınıf hepsini alamaz.
+İspat için bkz. [@west2001, Kısım 7.1]. İki değer de ortaya çıkar. Çift uzunlukta bir döngüde $\chi' = 2 = \Delta$ olur. Tek uzunlukta bir $C_n$ döngüsünde $\chi' = 3 = \Delta + 1$ olur, çünkü her renk sınıfı $n$ ayrıttan en çok $(n - 1)/2$ tanesini içeren bir eşlemedir, bu yüzden iki sınıf hepsini alamaz.
 
 ## Herkesin herkesle oynadığı turnuva
 
@@ -66,7 +66,7 @@ Girişteki sekiz takım için $m = 7$ olur ve 7 numaralı takım $\infty$ rolün
 2. $K_{3,3}$ tam iki parçalı çizgesinde $\chi' = 3$ olur. Parçaları $\{u_0, u_1, u_2\}$ ve $\{w_0, w_1, w_2\}$ diye adlandırın ve $u_i w_j$ ayrıtına $i + j \bmod 3$ rengini verin.
 :::
 
-İkinci örnek, D. Kőnig'in 1916 tarihli bir teoreminin bir durumudur: her iki parçalı $G$ çizgesinde $\chi'(G) = \Delta(G)$ olur. Bu teorem, Bölüm 12'deki eşlemelerle ilgilidir ve @exr:col-konig-edge alıştırması sizden bunu düzenli iki parçalı çizgeler için ispatlamanızı ister.
+İkinci örnek, D. Kőnig'in 1916 tarihli bir teoreminin bir durumudur: her iki parçalı $G$ çizgesinde $\chi'(G) = \Delta(G)$ olur. @exr:col-konig-edge alıştırması sizden bunu düzenli iki parçalı çizgeler için ispatlamanızı ister.
 
 ::: pitfall pit:col-index-not-chromatic (Kromatik indeks, kromatik sayı değildir)
 $\chi(G)$ ve $\chi'(G)$ sembolleri birbirine benzer ama farklı şeyleri ölçer. $d$ yapraklı yıldızda $\chi = 2$ ve $\chi' = d$ olur. $K_4$ tam çizgesinde $\chi = 4$ ve $\chi' = 3$ olur. İki sayıdan biri için bulunan sınırlar diğerine aktarılmaz.

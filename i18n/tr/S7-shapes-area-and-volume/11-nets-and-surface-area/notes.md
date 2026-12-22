@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/notes.md
-source_hash: "2786ca94"
+source_hash: "7e5623b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ Bu, kitabın son bölümüdür. Sonraki kitaplarda silindirin yüzey alanını, 
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Birçok çocuk, düz bir şeklin nasıl katlandığını zihninde canlandırmakta zorlanır. Araştırmalar, bu becerinin çocuklar gerçek nesneleri katlayıp açtığında ve gördükleri şey hakkında konuştuğunda geliştiğini gösteriyor [@clements2014]. Öğretmen kılavuzları, çocukların açınımlardan geometrik cisimler yapmasını ve bir kural kullanmadan önce kareleri sayarak yüzey alanını bulmasını öneriyor [@vandewalle2019]. Çocuğun mutfaktaki kutuları kesip açmasına izin verin. Katlamadan önce hangi karelerin birbirine değeceğini tahmin etmesini isteyin.
+Birçok çocuk, düz bir şeklin nasıl katlandığını zihninde canlandırmakta zorlanır. Araştırmalar, bu becerinin çocuklar gerçek nesneleri katlayıp açtığında ve gördükleri şey hakkında konuştuğunda geliştiğini gösteriyor [@clements2014]. Öğretmen kılavuzları, çocukların açınımlardan geometrik cisimler yapmasını ve bir kural kullanmadan önce kareleri sayarak yüzey alanını bulmasını öneriyor [@vandewalle2019]. Çocuklardan, katlamadan önce hangi karelerin birbirine değeceğini tahmin etmelerini isteyin.

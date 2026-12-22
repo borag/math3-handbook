@@ -1,7 +1,7 @@
 ---
 title: Çözülümler
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "4cff30f2"
+source_hash: "353a0145"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ $\varepsilon$ örtendir ve çekirdeği, sabit terimi $0$ olan polinomların küm
 $R = k[x, y]$ üzerinde $0 \to R \to R^2 \to R \to k \to 0$ Koszul kompleksi; dönüşümler $(-y, x)^{\mathsf{T}}$ ve $(x\ y)$'dir. $xR$ ve $yR$ görüntüleri, $1$ dışındaki her tek terimliyi kapsar; bu da eş çekirdeği $k$ verir. Bunlar $xyR$ içinde kesişir; $xyR$, $\ker (x\ y) = R(-y, x)$ ile izomorftur ve bu da ilk dönüşümün görüntüsüdür.
 :::
 
-@eq:proj-koszul çözülümü, genel bir kurmanın $n = 2$ durumudur. Değişmeli bir $R$ halkasının $x_1, \dots, x_n$ elemanları için **Koszul kompleksi** (Koszul complex), $p$ derecesinde $\Lambda^p R^n$ dış kuvvetini taşır. Bu kuvvet, vektör uzayları için A2'de olduğu gibi tanımlanır (@thm:wedge-basis ispatı, $\Lambda^p R^n$'nin $e_S$ tabanını kelimesi kelimesine verir). Diferansiyeli şöyledir:
+@eq:proj-koszul çözülümü, genel bir kurmanın $n = 2$ durumudur. Değişmeli bir $R$ halkasının $x_1, \dots, x_n$ elemanları için **Koszul kompleksi** (Koszul complex), $p$ derecesinde $\Lambda^p R^n$ dış kuvvetini taşır. Bu kuvvet, vektör uzayları için A2'de olduğu gibi tanımlanır. @thm:wedge-basis ispatı, $\Lambda^p R^n$'nin $e_S$ tabanını kelimesi kelimesine verir. Kompleksin diferansiyeli şöyledir:
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 burada şapka, dışarıda bırakılan çarpanı işaretler. $n = 2$ için $e_1 \wedge e_2$'yi $x_1e_2 - x_2e_1$'e, $e_i$'yi $x_i$'ye götürür; böylece @eq:proj-koszul elde edilir. $R = k[x_1, \dots, x_n]$ için $x_1, \dots, x_n$'nin Koszul kompleksi, $k$'nin uzunluğu $n$ olan bir serbest çözülümüdür. Hilbert, hiçbir modülün bundan fazlasına ihtiyaç duymadığını ispatladı [@hilbert1890].
 

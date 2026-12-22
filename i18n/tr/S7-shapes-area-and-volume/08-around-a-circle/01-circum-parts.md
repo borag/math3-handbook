@@ -1,24 +1,22 @@
 ---
 title: Çemberin elemanları
 source: content/S7-shapes-area-and-volume/08-around-a-circle/01-circum-parts.md
-source_hash: "550629dc"
+source_hash: "818c004f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S1'de [[circle|daire]]yle tanıştınız. Dairenin kenarı yuvarlak bir eğridir; bu eğriye çember denir. Çemberin her noktası ortadaki bir noktaya aynı uzaklıktadır. Bu kısımda o noktaya ve o uzaklığa ad vereceksiniz ve çember çizmenin iki yolunu öğreneceksiniz.
+S1'de [[circle|daire]]yle tanıştınız. Dairenin kenarı yuvarlak bir eğridir; bu eğriye çember denir. Çemberin her noktası ortadaki bir noktaya aynı uzaklıktadır.
 
 ## Merkez, yarıçap ve çap
 
-@fig:circum-parts içindeki (a) resmine bakın. Ortadaki O noktası çemberin **merkez**idir. Çemberin her noktası O'ya aynı uzaklıktadır. Merkezden çember üzerindeki bir noktaya giden bir [[line-segment|doğru parçası]], çemberin bir **yarıçap**ıdır. İngilizcede “radius” (yarıçap) sözcüğünün çoğulu “radii”dir. Bir çemberin bütün yarıçapları aynı uzunluktadır ve bu uzunluğa da yarıçap deriz. Onu $r$ ile gösteririz.
+@fig:circum-parts içindeki (a) resmine bakın. Ortadaki O noktası çemberin **merkez**idir. Merkezden çember üzerindeki bir noktaya giden bir [[line-segment|doğru parçası]], çemberin bir **yarıçap**ıdır. İngilizcede “radius” (yarıçap) sözcüğünün çoğulu “radii”dir. Bir çemberin bütün yarıçapları aynı uzunluktadır ve bu uzunluğa da yarıçap deriz. Onu $r$ ile gösteririz.
 
 ::: figure fig:circum-parts {fig=s7-circum-parts width=0.9}
 (a) O merkezi ve dört yarıçap. Bütün yarıçaplar aynı uzunluktadır. (b) BC çapı, merkezden geçerek çemberin bir yanından öbür yanına gider. İki yarıçaptan oluşur.
 :::
 
 Şimdi @fig:circum-parts içindeki (b) resmine bakın. BC doğru parçası çemberin bir noktasından başlar, merkezden geçer ve öbür yana gider. Bu, çemberin bir **çap**ıdır. Uzunluğuna da çap deriz ve onu $d$ ile gösteririz. Çap, çemberin en geniş yerindeki genişliğidir. Genişliği 24 cm olan bir tabağın çapı 24 cm'dir.
-
-BC çapı iki yarıçaptan oluşur: OB ve OC. Üzerlerindeki işaretler, bu ikisinin aynı uzunlukta olduğunu gösterir. Bu bize bölümün ilk kuralını verir.
 
 ::: proposition prop:circum-diameter (Çap ve yarıçap)
 Bir çemberin çapı yarıçapının iki katıdır, yarıçapı da çapının yarısıdır:
@@ -53,10 +51,10 @@ Kâğıttan kesilmiş bir dairenin merkezinde işaret yoktur. Merkezi katlayarak
 (a) Daireyi ikiye katlayın: kat yeri bir çaptır. (b) Başka bir yönde yeniden katlayın. İki kat yeri merkezde kesişir.
 :::
 
-Daireyi bir kez ikiye katlayıp açın. Sonra başka bir yönde ikiye katlayıp yeniden açın. Her kat yeri bir çaptır ve her çap merkezden geçer. İki farklı çap tek bir noktada kesişir, demek ki o nokta merkezdir.
+Daireyi bir kez ikiye katlayıp açın. Sonra başka bir yönde ikiye katlayıp yeniden açın. İki farklı çap tek bir noktada kesişir, demek ki o nokta merkezdir.
 
 ::: pitfall pit:circum-r-or-d (Yarıçap mı, çap mı?)
-Her soruyu dikkatle okuyun. Genişliği 6 cm olan bir tekerleğin çapı 6 cm, yarıçapı 3 cm'dir. 6 cm açılmış bir pergel yarıçapı 6 cm olan bir çember çizer; bu çemberin çapı 12 cm'dir. Uzun olan çaptır: bir yandan öbür yana tam geçer.
+Her soruyu dikkatle okuyun. Genişliği 6 cm olan bir tekerleğin çapı 6 cm, yarıçapı 3 cm'dir. 6 cm açılmış bir pergel yarıçapı 6 cm olan bir çember çizer; bu çemberin çapı 12 cm'dir.
 :::
 
 ::: check chk:circum-parts

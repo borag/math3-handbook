@@ -1,12 +1,12 @@
 ---
 title: Düzlem çizgeleri ve Euler formülü
 source: content/D1-discrete-mathematics/13-colorings-planar/05-plane-graphs.md
-source_hash: "b7dacea5"
+source_hash: "01c74d83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir haritanın çizgesi özel bir özelliğe sahiptir. Her ülkeye bir başkent koyun ve her ayrıtı, bir başkentten ortak sınırı geçerek öbür başkente giden bir yol olarak çizin. Farklı ülkelerdeki yollar hiçbir zaman kesişmez, bu yüzden çizge düzlemde kesişmeler olmadan çizilmiş olur. Bu biçimde çizilebilen çizgeler düzlemsel çizgelerdir.
+Bir haritanın her ülkesine bir başkent koyun ve çizgesinin her ayrıtını, bir başkentten ortak sınırı geçerek öbür başkente giden bir yol olarak çizin. Farklı ülkelerdeki yollar hiçbir zaman kesişmez, bu yüzden çizge düzlemde kesişmeler olmadan çizilmiş olur. Bu biçimde çizilebilen çizgeler düzlemsel çizgelerdir.
 
 ## Çizimler
 
@@ -16,7 +16,7 @@ Geometriyi basit tutmak için ayrıtları çokgensel yaylar olarak çizeriz. Ço
 Bir $G$ çizgesinin düzlemde çizimi, her köşeyi bir noktaya yerleştirir ve farklı köşeler için farklı noktalar kullanır. Her $uv$ ayrıtını, $u$'nun noktasından $v$'nin noktasına giden bir çokgensel yay olarak çizer. İki yay yalnızca ortak bir uçta buluşabilir ve bir yay, kendi iki ucu dışında hiçbir köşeden geçmez. Böyle bir çizimle birlikte verilen çizgeye **düzlem çizgesi** (plane graph) denir. Düzlemde bir çizimi olan çizgeye **düzlemsel çizge** (planar graph) denir.
 :::
 
-Bir düzlemsel çizgenin birçok çizimi vardır ve bir düzlem çizgesi bunlardan biridir. @fig:map-coloring içindeki haritanın çizgesinin bir çizimi (b) resminde verilmiştir, yani o çizge düzlemseldir. $K_4$ tam çizgesi düzlemseldir: bir üçgen çizin ve dördüncü köşeyi içine koyup üç köşeye bağlayın. Kısım 6, $K_5$'in düzlemsel olmadığını ispatlar.
+Bir düzlemsel çizgenin birçok çizimi vardır ve bir düzlem çizgesi bunlardan biridir. @fig:map-coloring içindeki haritanın çizgesinin bir çizimi (b) resminde verilmiştir, yani o çizge düzlemseldir. $K_4$ tam çizgesi düzlemseldir: bir üçgen çizin ve dördüncü köşeyi içine koyup üç köşeye bağlayın.
 
 ## Yüzler
 
@@ -32,7 +32,7 @@ Bir düzlem çizgesinin **yüz**leri (face), çiziminin düzlemin geri kalanın�
 $v = 7$ köşesi, $e = 9$ ayrıtı ve $f = 4$ yüzü $f_1, \dots, f_4$ olan bir düzlem çizgesi; $f_4$ yüzü dış yüzdür. $f_1$ ve $f_3$ yüzlerinin uzunluğu 3'tür. $f_2$ yüzünün uzunluğu 5'tir, çünkü 3'ten 6'ya giden ayrıt onun içinde kalır ve iki kez sayılır. Dış yüzün uzunluğu 7'dir, çünkü 1'den 5'e giden ayrıt iki kez sayılır.
 :::
 
-Her ayrıt boyunca iki yanının her birinde bir kez yürüyün. Her yan tek bir yüzde bulunur, bu yüzden her ayrıt yüzlerin uzunlukları toplamına 2 ekler. Böylece yüzlerin uzunlukları toplamı $2e$ eder; bu, yüzler için bir el sıkışma sayımıdır. Resimde $3 + 5 + 3 + 7 = 18 = 2 \cdot 9$ olur.
+Her ayrıtın iki yanı vardır ve her yan tek bir yüzde bulunur, bu yüzden yüzlerin uzunlukları toplamı $2e$ eder; bu, yüzler için bir el sıkışma sayımıdır. Resimde $3 + 5 + 3 + 7 = 18 = 2 \cdot 9$ olur.
 
 Düzlemin geometrisinden bir olguya ihtiyacımız var. Kapalı çokgen, sonlu sayıda doğru parçasından oluşan ve kendini kesmeyen kapalı bir eğridir.
 
@@ -40,11 +40,11 @@ Düzlemin geometrisinden bir olguya ihtiyacımız var. Kapalı çokgen, sonlu sa
 Kapalı bir çokgen, düzlemin geri kalanını tam iki bölgeye ayırır: sınırlı bir iç bölge ve sınırsız bir dış bölge. İçteki bir noktadan dıştaki bir noktaya giden her çokgensel yay çokgenle kesişir.
 :::
 
-C. Jordan teoremi 1887'de bütün kapalı eğriler için ifade etti. Çokgenler için ispat temel düzeydedir ama uzundur ve onu burada vermiyoruz; bkz. [@diestel2017, Kısım 4.1]. Bir düzlem çizgesinde, çizgenin bir döngüsü kapalı bir çokgen olarak çizilir. Bu yüzden bir döngü üzerindeki bir ayrıtın iki yanı farklı yüzlerde bulunur: bir yan döngünün içinde, öbür yan dışındadır.
+Çokgenler için ispat temel düzeydedir ama uzundur; bkz. [@diestel2017, Kısım 4.1]. Bir düzlem çizgesinde, çizgenin bir döngüsü kapalı bir çokgen olarak çizilir. Bu yüzden bir döngü üzerindeki bir ayrıtın iki yanı farklı yüzlerde bulunur: bir yan döngünün içinde, öbür yan dışındadır.
 
 ## Euler formülü
 
-1750'de L. Euler, bir dışbükey cismin köşe, ayrıt ve yüz sayılarının $v - e + f = 2$ eşitliğini sağladığını fark etti. Bir küpte $8 - 12 + 6 = 2$ olur. Aynısı her bağlantılı düzlem çizgesi için de geçerlidir. Yukarıdaki resimde $7 - 9 + 4 = 2$ olur.
+Bir dışbükey cismin köşe, ayrıt ve yüz sayıları $v - e + f = 2$ eşitliğini sağlar. Bir küpte $8 - 12 + 6 = 2$ olur. Aynısı her bağlantılı düzlem çizgesi için de geçerlidir. Yukarıdaki resimde $7 - 9 + 4 = 2$ olur.
 
 ::: theorem thm:euler-formula (Euler formülü)
 $G$, $v$ köşeli, $e$ ayrıtlı ve $f$ yüzlü bağlantılı bir düzlem çizgesi olsun. O zaman şu eşitlik geçerlidir:
@@ -65,7 +65,7 @@ $e \ge 1$ olsun ve formülün daha az ayrıtlı bağlantılı düzlem çizgeleri
 Euler formülünün ispatındaki iki adım. (a) Kesikli ayrıt bir döngü üzerindedir, bu yüzden iki yanındaki yüzler farklıdır. (b) Bu ayrıt olmadan iki yüz tek bir yüz olur: ayrıt sayısı ve yüz sayısı 1'er azalır. (c) Bir ağaçta tek yüz vardır; bir yaprağı ve kesikli ayrıtını kaldırmak $v$ ve $e$ değerlerini 1'er azaltır.
 :::
 
-İspat formülden fazlasını gösterir. Yüz sayısı çizime bağlı değildir: bağlantılı bir düzlemsel çizgenin her çiziminin $f = 2 - v + e$ yüzü vardır.
+Demek ki yüz sayısı çizime bağlı değildir: bağlantılı bir düzlemsel çizgenin her çiziminin $f = 2 - v + e$ yüzü vardır.
 
 ::: example ex:col-euler-examples (Örneklerde Euler formülü)
 1. $v$ köşeli bir ağacın $e = v - 1$ ayrıtı ve bir yüzü vardır: $v - (v - 1) + 1 = 2$.
@@ -74,7 +74,7 @@ Euler formülünün ispatındaki iki adım. (a) Kesikli ayrıt bir döngü üzer
 :::
 
 ::: pitfall pit:col-euler-connected (Euler formülü bağlantılı bir çizge ister)
-Yan yana iki üçgen çizin. Çizimde $v = 6$, $e = 6$ ve $f = 3$ yüz vardır: iki iç ve bir dış. O zaman $v - e + f = 3$ olur, 2 değil. İspat, bağlantılılığı başlangıç adımında ve bir döngü üzerindeki ayrıtı kaldırırken kullandı. $k$ bileşenli bir düzlem çizgesi için doğru formül $v - e + f = 1 + k$'dır; bu, @exr:col-euler-components alıştırmasının konusudur.
+Yan yana iki üçgen çizin. Çizimde $v = 6$, $e = 6$ ve $f = 3$ yüz vardır: iki iç ve bir dış. O zaman $v - e + f = 3$ olur, 2 değil. İspat bağlantılılığı kullandı. $k$ bileşenli bir düzlem çizgesi için doğru formül $v - e + f = 1 + k$'dır; bu, @exr:col-euler-components alıştırmasının konusudur.
 :::
 
 ::: check chk:col-plane

@@ -1,7 +1,7 @@
 ---
 title: Bağıntılardan değişmeli gruplar
 source: content/A6-modules/04-pid-modules-at-work/02-pidm-abelian.md
-source_hash: "718cdefb"
+source_hash: "4888d8ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

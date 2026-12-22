@@ -1,7 +1,7 @@
 ---
 title: Alt kümeler ve eşitlik
 source: content/F1-proofs/04-sets/02-subsets-and-equality.md
-source_hash: "99a2f154"
+source_hash: "64dfa15e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Eşitlik kuralına göre $A = B$, her $x$ için $x \in A \iff x \in B$ demektir.
 ::: lean prop:extensionality
 :::
 
-Bu önerme bölümün ana yöntemidir. $A = B$ ispatlamak için iki kapsamayı ispatlayın: $A$'dan bir eleman alıp $B$'de olduğunu gösterin, sonra $B$'den bir eleman alıp $A$'da olduğunu gösterin. Matematikçiler bu yönteme çifte kapsama ya da eleman izleme der.
+$A = B$ ispatlamak için iki kapsamayı ispatlayın: $A$'dan bir eleman alıp $B$'de olduğunu gösterin, sonra $B$'den bir eleman alıp $A$'da olduğunu gösterin. Matematikçiler bu yönteme çifte kapsama ya da eleman izleme der.
 
 Hemen iki sonuç çıkar. Birincisi, sıra ve tekrar bir kümeyi değiştirmez: $\{1, 2, 3\} = \{3, 1, 1, 2\}$, çünkü her küme ötekinin alt kümesidir. İkincisi, yalnızca bir boş küme vardır. $E$ ve $E'$ elemanı olmayan iki küme ise @prop:sets-subset-basics önermesindeki madde 1'e göre $E \subseteq E'$ ve $E' \subseteq E$ olur, yani $E = E'$. Ayrıca ancak ve ancak $A \subseteq B$ ise ve $B$'nin $A$'da olmayan bir elemanı varsa $A \subsetneq B$ olur.
 
@@ -79,7 +79,7 @@ $\{x \in \mathbb{R} \mid x^2 - 3x + 2 < 0\} = (1, 2)$ olduğunu ispatlayalım. S
 Sonra $(1, 2) \subseteq L$. $x \in (1, 2)$ olsun. O zaman $x - 1 > 0$ ve $x - 2 < 0$, yani $(x - 1)(x - 2) < 0$ ve $x \in L$. @prop:extensionality önermesine göre $L = (1, 2)$.
 :::
 
-Örneğin her yarısı kendi gerekçesini istedi. İki kümenin eşitliğini yalnızca tek bir kapsamayı kontrol ederek ispatlamak eksiktir ve eksik kalan yarı yanlış olabilir. $\{x \in \mathbb{R} \mid x^2 < 4\}$ kümesi $(-3, 3)$'ün bir alt kümesidir ama iki küme eşit değildir.
+İki kümenin eşitliğini yalnızca tek bir kapsamayı kontrol ederek ispatlamak eksiktir ve eksik kalan yarı yanlış olabilir. $\{x \in \mathbb{R} \mid x^2 < 4\}$ kümesi $(-3, 3)$'ün bir alt kümesidir ama iki küme eşit değildir.
 
 ::: check chk:sets-subsets
 1. Bunlardan hangileri doğrudur? $\varnothing \subseteq \{1\}$; $\varnothing \in \{1\}$; $\{2\} \subseteq \{1, \{2\}\}$; $\{2\} \in \{1, \{2\}\}$; $[0, 1] \subseteq (0, 2)$.

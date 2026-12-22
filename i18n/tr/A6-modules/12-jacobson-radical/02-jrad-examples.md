@@ -1,7 +1,7 @@
 ---
 title: Örnekler
 source: content/A6-modules/12-jacobson-radical/02-jrad-examples.md
-source_hash: "a7d78feb"
+source_hash: "f990f604"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $R$'nin her nil sol ideali $I$, $J(R)$ içindedir.
 $x \in I$ ve $r \in R$ olsun. O zaman $rx \in I$ nilpotenttir, bu yüzden @prop:jrad-unit-criterion gereğince $1 - rx$ tersinirdir. @thm:jrad-characterizations gereğince $x \in J(R)$.
 :::
 
-Değişmeli bir halkada nilpotent elemanlar bir ideal oluşturur, bu yüzden $J(R)$ içindedirler. İki küme farklı olabilir: aşağıdaki $k[[x]]$ halkasında $J = (x)$ ve tek nilpotent eleman $0$'dır.
+Değişmeli bir halkada nilpotent elemanlar bir ideal oluşturur, bu yüzden $J(R)$ içindedirler.
 
 ## Tam sayılar ve yerel halkalar
 

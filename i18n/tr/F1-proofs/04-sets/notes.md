@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/F1-proofs/04-sets/notes.md
-source_hash: "ad868b1c"
+source_hash: "ef5c2c66"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Georg Cantor küme teorisini 1874 ile 1897 arasında kurdu. Teorisine, trigonometrik serilerin yakınsaklığı üzerine bir sorudan geldi. Bu soru onu doğrunun nokta kümelerini incelemeye ve sonsuz kümeleri karşılaştırmaya götürdü. Teorinin son anlatımı bir kümenin tanımıyla açılır: sezgimizin ya da düşüncemizin belirli ve ayrı nesnelerinin bir bütün olarak toplanmasıdır [@cantor1895]. @def:set bu tanıma yakındır. Bölüm 10, Cantor'un sonsuz kümeleri nasıl karşılaştırdığını anlatır.
+Georg Cantor küme teorisini 1874 ile 1897 arasında kurdu. Teorisine, trigonometrik serilerin yakınsaklığı üzerine bir sorudan geldi. Bu soru onu doğrunun nokta kümelerini incelemeye ve sonsuz kümeleri karşılaştırmaya götürdü. Teorinin son anlatımı bir kümenin tanımıyla açılır: sezgimizin ya da düşüncemizin belirli ve ayrı nesnelerinin bir bütün olarak toplanmasıdır [@cantor1895]. @def:set bu tanıma yakındır.
 
 @sec:set-algebra kısmındaki yasalar küme teorisinden daha eskidir. George Boole “ve”, “veya” ve “değil” yasalarını 1847 ve 1854'te bir sınıflar cebiri olarak yazdı. Augustus De Morgan da adını taşıyan yasaları aynı yıllarda ortaya koydu. John Venn, böyle bir cebirin sınıflarını 1880'de üst üste binen kapalı eğriler olarak çizdi [@venn1880]. Dört ve daha fazla sınıfı daire olmayan eğrilerle nasıl çizeceğini de gösterdi.
 

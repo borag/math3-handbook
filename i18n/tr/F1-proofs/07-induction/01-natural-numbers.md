@@ -1,14 +1,14 @@
 ---
 title: Doğal sayılar ve tümevarım
 source: content/F1-proofs/07-induction/01-natural-numbers.md
-source_hash: "6f615902"
+source_hash: "fc6377e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 İlk birkaç tek sayıyı toplayın ve toplamlara bakın:
 $$ 1 = 1, \quad 1 + 3 = 4, \quad 1 + 3 + 5 = 9, \quad 1 + 3 + 5 + 7 = 16, \quad 1 + 3 + 5 + 7 + 9 = 25 . $$
-Toplamlar $1, 4, 9, 16, 25$ karelerdir. İlk $n$ tek sayının toplamı her $n$ için $n^2$ gibi görünüyor. Beş durum bunu ispatlamaz, bin durum da ispatlamaz. Örüntüler bozulabilir. $n = 0, 1, 2, \dots$ için $n^2 + n + 41$ sayıları $41, 43, 47, 53, 61, 71, \dots$ olur ve $n = 39$'a kadar her biri asaldır. Ama $n = 40$ için değer $1600 + 40 + 41 = 1681 = 41^2$'dir ve bu asal değildir. @ex:pf-euler-fails bunu göstermişti. Bir önermeyi bütün doğal sayılar için ispatlamak istiyorsak hepsini aynı anda kapsayan bir yönteme ihtiyacımız var. Bu kısım, doğal sayıların ne olduğunu belirledikten sonra bu yöntemi verir.
+Toplamlar $1, 4, 9, 16, 25$ karelerdir. İlk $n$ tek sayının toplamı her $n$ için $n^2$ gibi görünüyor. Beş durum bunu ispatlamaz, bin durum da ispatlamaz. Örüntüler bozulabilir. $n = 0, 1, 2, \dots$ için $n^2 + n + 41$ sayıları $41, 43, 47, 53, 61, 71, \dots$ olur ve $n = 39$'a kadar her biri asaldır. Ama $n = 40$ için değer $1600 + 40 + 41 = 1681 = 41^2$'dir ve bu asal değildir. @ex:pf-euler-fails bunu göstermişti. Bu kısım, doğal sayıların ne olduğunu belirledikten sonra, bütün doğal sayıları aynı anda kapsayan bir yöntem verir.
 
 ## Doğal sayılar
 
@@ -62,8 +62,6 @@ burada ilk eşitsizlik tümevarım hipotezini, son eşitsizlik $k \geq 0$ koşul
 
 @thm:induction gereğince her $n \in \mathbb{N}$ için $2^n \geq n + 1$.
 :::
-
-Tümevarım adımını yeniden okuyun. Tek bir durumu kontrol etmez. Keyfî bir $k$ için, $k$ değerindeki eşitsizliğin $k + 1$ değerindeki eşitsizliği verdiğini ispatlar. $k = 0$ ile uygulandığında $P(0)$'dan $P(1)$'i, $k = 1$ ile uygulandığında $P(1)$'den $P(2)$'yi verir ve domino sırası boyunca böyle sürer.
 
 ## Başka bir sayıdan başlamak
 

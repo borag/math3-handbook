@@ -1,26 +1,24 @@
 ---
 title: Yüzey alanı
 source: content/S7-shapes-area-and-volume/11-nets-and-surface-area/04-nets-surface-area.md
-source_hash: "3960bc55"
+source_hash: "4d7e713f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir kutu yapmak için ne kadar karton gerekir? Bir hediyeyi kaplamak için ne kadar kâğıt gerekir? Bunu bulmak için bütün yüzlerin alanlarını toplayın. Açınım size yardım eder, çünkü her yüzü bir kez gösterir.
+Bir kutu yapmak için ne kadar karton gerekir? Bir hediyeyi kaplamak için ne kadar kâğıt gerekir? Açınım size yardım eder, çünkü her yüzü bir kez gösterir.
 
 ## Yüzleri toplayın
 
 Bir cismin **yüzey alanı**, bütün yüzlerinin alanları toplamıdır. Açınımın alanına eşittir. Başka her alan gibi kare birimlerle ölçeriz: $\text{cm}^2$ ya da $\text{m}^2$.
 
 ::: example ex:nets-cube-squares (Ayrıtları 3 cm olan bir küp)
-@fig:nets-cube-grid içindeki resme bakın. Küpün her yüzü 3 cm'ye 3 cm'lik bir karedir, bu yüzden alanı $3 \times 3 = 9\ \text{cm}^2$ olur. Görebildiğiniz her yüzde 9 küçük kare görürsünüz. Küpün 6 yüzü var, bu yüzden yüzey alanı $6 \times 9 = 54\ \text{cm}^2$ olur.
+@fig:nets-cube-grid içindeki resme bakın. Küpün her yüzü 3 cm'ye 3 cm'lik bir karedir, bu yüzden alanı $3 \times 3 = 9\ \text{cm}^2$ olur. Küpün 6 yüzü var, bu yüzden yüzey alanı $6 \times 9 = 54\ \text{cm}^2$ olur.
 :::
 
 ::: figure fig:nets-cube-grid {fig=s7-nets-cube-grid width=0.4}
 Ayrıtları 3 cm olan bir küp. Her yüz 1 cm'ye 1 cm'lik 9 kareye bölünmüştür.
 :::
-
-Aynı adımlar her küp için işe yarar. Ayrıt $a$ ise her yüzün alanı $a \times a$ olur. 6 yüz vardır, bu yüzden bir küpün yüzey alanı $6 \times a \times a$ olur.
 
 ## Bir kutunun yüzey alanı
 
@@ -50,7 +48,7 @@ Kim kutunun yüzey alanını bulur ve $88\ \text{cm}^3$ yazar. Ama yüzey alanı
 
 ## Prizmalar ve piramitler
 
-Bir prizma ya da piramit için her yüzün alanını açınımdan bulun ve toplayın. Bazı yüzler üçgendir. Bir üçgenin alanı, taban çarpı yükseklik bölü 2 olur (Bölüm 7).
+Bir prizma ya da piramit için her yüzün alanını açınımdan bulun ve toplayın.
 
 ::: example ex:nets-tent (@fig:nets-prism-net içindeki çadır)
 Her uç yüz, tabanı 6 cm ve yüksekliği 4 cm olan bir üçgendir, bu yüzden alanı $6 \times 4 \div 2 = 12\ \text{cm}^2$ olur. İki uç yüz $24\ \text{cm}^2$ eder. Üç dikdörtgen birleşince uzunluğu 8 cm ve genişliği 16 cm olan tek bir dikdörtgen olur. Bunun alanı $8 \times 16 = 128\ \text{cm}^2$ olur. Yüzey alanı $24 + 128 = 152\ \text{cm}^2$ olur.

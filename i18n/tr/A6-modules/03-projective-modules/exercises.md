@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A6-modules/03-projective-modules/exercises.md
-source_hash: "bdc2f180"
+source_hash: "9832885e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
