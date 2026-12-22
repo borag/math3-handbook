@@ -95,7 +95,7 @@ $c(s, t) = \big( (1 + s) \cos 2\pi t, \ (1 + s) \sin 2\pi t \big)$ olsun. Bu, g�
 
 1. $c$'nin dört yüzünü ve $\partial c$ zincirini hesaplayın. $(2, 0)$ ve $(2, 1)$ yüzlerinin aynı 1-küp olduğunu gösterin.
 2. $\omega$, $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde kapalı bir 1-form olsun. Yarıçapı 2 olan çember boyunca integralinin, yarıçapı 1 olan çember boyunca integraline eşit olduğunu gösterin. İki çember de saat yönünün tersine dolanılır.
-3. Açı formu her iki çember boyunca $2\pi$ verir. Halkada bir delik olmasına rağmen bunun @thm:stokes-cube teoremiyle çelişmediğini açıklayın.
+3. Açı formu her iki çember boyunca $2\pi$ verir. Halkada bir delik olmasına rağmen bunun @thm:stokes-cube teoremiyle neden çelişmediğini açıklayın.
 :::
 
 ::: exercise exr:df-sphere-not-exact {level=3}

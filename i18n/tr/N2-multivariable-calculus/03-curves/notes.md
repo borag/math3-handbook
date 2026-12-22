@@ -16,7 +16,7 @@ Bir eğrinin uzunluğu, analizin en eski problemlerinden biridir. Arşimet çemb
 
 ## Buradan nereye
 
-Bölüm 12, bu bölümdeki $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ yay uzunluğu elemanıyla fonksiyonların ve vektör alanlarının eğriler boyunca integralini alır. Bölüm 14, bu bölümün eğriler için yaptığını yüzeyler için yapar. Alanı bir hızın integraliyle ölçer; bu hız artık bir vektörel çarpımın normudur ve yüzeyin normal vektörü $\mathbf{N}$'nin rolünü oynar. Eğrilik ve burulma diferansiyel geometrinin başlangıcıdır; orada bir yüzeyin eğriliği üzerindeki eğrilerin eğrilikleriyle ölçülür.
+Bölüm 12, bu bölümdeki $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ yay uzunluğu elemanıyla fonksiyonların ve vektör alanlarının eğriler boyunca integralini alır. Bölüm 14, bu bölümün eğriler için yaptığını yüzeyler için yapar. Alanı bir hızın integraliyle ölçer; bu hız artık bir vektörel çarpımın normudur ve yüzeyin normal vektörü $\mathbf{N}$'nin rolünü oynar. Eğrilik ve burulma diferansiyel geometrinin başlangıcıdır; orada bir yüzeyin eğriliği, üzerindeki eğrilerin eğrilikleriyle ölçülür.
 
 ## Başka kitaplar
 

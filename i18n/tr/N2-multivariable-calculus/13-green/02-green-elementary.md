@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 10'da iki grafik arasında kalan bölgeler üzerinde integral aldık. Bu grafikler ya $x$-ekseni üzerindeki ya da $y$-ekseni üzerindeki grafiklerdi. Önceki kısımdaki ispat, her iki türden olan bir bölge için de işler.
+Bölüm 10'da iki grafik arasında kalan bölgeler üzerinde integral aldık. Bu grafikler ya $x$ ekseni üzerindeki ya da $y$ ekseni üzerindeki grafiklerdi. Önceki kısımdaki ispat, her iki türden olan bir bölge için de işler.
 
 ::: definition def:elementary-region (Temel bölge)
 Aşağıdaki üç özelliğe sahip bir $D \subseteq \mathbb{R}^2$ kümesine **temel bölge** (elementary region) denir.
@@ -19,10 +19,10 @@ Aşağıdaki üç özelliğe sahip bir $D \subseteq \mathbb{R}^2$ kümesine **te
 ::: lean def:elementary-region
 :::
 
-Bir daire, bir üçgen, bir dikdörtgen ve $0 \le x \le 1$ için $y = x^2$ ile $y = x$ grafikleri arasında kalan bölge temel bölgedir. @fig:green-elementary içindeki resim sonuncuyu iki biçimde de tarif ediyor. Dairesel halka temel bölge değildir, çünkü deliğinden geçen bir düşey doğru onunla iki doğru parçasında kesişir.
+Bir disk, bir üçgen, bir dikdörtgen ve $0 \le x \le 1$ için $y = x^2$ ile $y = x$ grafikleri arasında kalan bölge temel bölgedir. @fig:green-elementary içindeki resim sonuncuyu iki biçimde de tarif ediyor. Dairesel halka temel bölge değildir, çünkü deliğinden geçen bir düşey doğru onunla iki doğru parçasında kesişir.
 
 ::: figure fig:green-elementary {fig=n2-green-elementary width=0.95}
-$0 \le x \le 1$ için $y = x^2$ ile $y = x$ arasındaki $D$ bölgesi, iki biçimde tarif edilmiş. Solda bölge, $\varphi_1(x) = x^2$ ve $\varphi_2(x) = x$ grafikleri arasındadır ve düşey şeritlerle kesilmiştir. Sağda bölge, $y$-ekseni üzerindeki $\psi_1(y) = y$ ve $\psi_2(y) = \sqrt{y}$ grafikleri arasındadır ve yatay şeritlerle kesilmiştir. İki resimde de sınır saat yönünün tersine gider.
+$0 \le x \le 1$ için $y = x^2$ ile $y = x$ arasındaki $D$ bölgesi, iki biçimde tarif edilmiş. Solda bölge, $\varphi_1(x) = x^2$ ve $\varphi_2(x) = x$ grafikleri arasındadır ve düşey şeritlerle kesilmiştir. Sağda bölge, $y$ ekseni üzerindeki $\psi_1(y) = y$ ve $\psi_2(y) = \sqrt{y}$ grafikleri arasındadır ve yatay şeritlerle kesilmiştir. İki resimde de sınır saat yönünün tersine gider.
 :::
 
 ::: theorem thm:green-elementary (Temel bölge için Green teoremi)
@@ -37,7 +37,7 @@ $P \, dx$ integrali için $D$'nin birinci tarifini kullanırız. Pozitif yönlen
 
 $\alpha \le t \le \beta$ için $(x(t), y(t))$, $C_1$'in parçalı $C^1$ bir parametrizasyonu olsun ve $x(\alpha) = a$, $x(\beta) = b$ olsun. Noktalar $\varphi_1$'in grafiği üzerindedir, bu yüzden $y(t) = \varphi_1(x(t))$. $g(u) = P(u, \varphi_1(u))$ fonksiyonu $[a, b]$ üzerinde süreklidir. N1'deki değişken değiştirme kuralı (@thm:substitution), parametrizasyonun $C^1$ olduğu her parçada uygulanınca şunu verir:
 $$ \int_{C_1} P \, dx = \int_\alpha^\beta g(x(t)) \, x'(t) \, dt = \int_a^b P(u, \varphi_1(u)) \, du . $$
- Aynı şekilde $C_3$, $u = b$'den $u = a$'ya gider ve $-\int_a^b P(u, \varphi_2(u)) \, du$ verir. Her $u$ için $y$'ye göre analizin temel teoremi $P(u, \varphi_2(u)) - P(u, \varphi_1(u)) = \int_{\varphi_1(u)}^{\varphi_2(u)} \partial P / \partial y \, (u, y) \, dy$ verir. O hâlde bir bölge için Fubini teoremi (@thm:fubini-region) şunu verir:
+Aynı şekilde $C_3$, $u = b$'den $u = a$'ya gider ve $-\int_a^b P(u, \varphi_2(u)) \, du$ verir. Her $u$ için $y$'ye göre analizin temel teoremi $P(u, \varphi_2(u)) - P(u, \varphi_1(u)) = \int_{\varphi_1(u)}^{\varphi_2(u)} \partial P / \partial y \, (u, y) \, dy$ verir. O hâlde bir bölge için Fubini teoremi (@thm:fubini-region) şunu verir:
 $$ \int_{\partial D} P \, dx = -\int_a^b \int_{\varphi_1(u)}^{\varphi_2(u)} \frac{\partial P}{\partial y}(u, y) \, dy \, du = -\iint_D \frac{\partial P}{\partial y} \, dA . $$
 
 $Q \, dy$ integrali için ikinci tarifi kullanırız. Şimdi sınır, $\psi_2$'nin grafiğini yukarı doğru, $y = d$ üzerindeki yatay bir doğru parçasını, $\psi_1$'in grafiğini aşağı doğru ve $y = c$ üzerindeki yatay bir doğru parçasını içerir. Bu, aynı yöne sahip aynı kapalı eğridir, yalnızca başka parçalara bölünmüştür, bu yüzden eğrisel integral aynıdır. Yatay doğru parçaları $\int Q \, dy$ integraline 0 katar ve yukarıdaki hesabın $x$ ile $y$ yer değiştirmiş hâli şunu verir:
@@ -45,7 +45,7 @@ $$ \int_{\partial D} Q \, dy = \int_c^d \big( Q(\psi_2(v), v) - Q(\psi_1(v), v) 
 İki formülün toplamı teoremdir.
 :::
 
-@def:elementary-region içindeki üçüncü koşul, $\partial D$ üzerindeki eğrisel integralin var olmasını sağlar. İspat yalnızca $\varphi_1$ ve $\varphi_2$'nin sürekliliğini kullanır, türevlerini kullanmaz. Bu, daire için önemlidir: alt yarım çember $-\sqrt{r^2 - x^2}$ fonksiyonunun grafiğidir ve bu fonksiyonun $x = \pm r$ noktasında türevi yoktur, ama çemberin kendisi bir $C^1$ eğrisidir.
+@def:elementary-region içindeki üçüncü koşul, $\partial D$ üzerindeki eğrisel integralin var olmasını sağlar. İspat yalnızca $\varphi_1$ ve $\varphi_2$'nin sürekliliğini kullanır, türevlerini kullanmaz. Bu, disk için önemlidir: alt yarım çember $-\sqrt{r^2 - x^2}$ fonksiyonunun grafiğidir ve bu fonksiyonun $x = \pm r$ noktalarında türevi yoktur, ama çemberin kendisi bir $C^1$ eğrisidir.
 
 ::: example ex:green-parabola-region (İki grafik arasında bir bölge)
 $D$, @fig:green-elementary içindeki bölge olsun ve $\mathbf{F} = (xy, x^2)$ olsun. O zaman $\operatorname{curl} \mathbf{F} = 2x - x = x$ olur ve şunu buluruz:
@@ -60,6 +60,6 @@ $\sin y$ terimi sonucu etkilemez, çünkü $x$'e göre kısmi türevi 0'dır.
 :::
 
 ::: check chk:green-elementary
-1. Orijin merkezli, yarıçapı 2 olan kapalı daireyi @def:elementary-region içindeki iki biçimde tarif edin.
-2. Birim daire $D$ için $\int_{\partial D} y^3 \, dx - x^3 \, dy$ integralini hesaplamak üzere Green teoremini kullanın.
+1. Orijin merkezli, yarıçapı 2 olan kapalı diski @def:elementary-region içindeki iki biçimde tarif edin.
+2. Birim disk $D$ için $\int_{\partial D} y^3 \, dx - x^3 \, dy$ integralini hesaplamak üzere Green teoremini kullanın.
 :::

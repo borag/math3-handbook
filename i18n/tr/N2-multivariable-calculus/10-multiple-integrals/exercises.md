@@ -48,7 +48,7 @@ $Q = [0, 2] \times [0, 2]$ karesi üzerinde $f(x, y) = x + 2y$ olsun ve $P$, $Q$
 
 ::: exercise exr:mult-cone {level=2}
 1. Köşeleri $(0, 0, 0)$, $(1, 0, 0)$, $(0, 1, 0)$ ve $(0, 0, 1)$ olan dörtyüzlünün hacmini, $dz \, dy \, dx$ sırasıyla ardışık üç katlı integral olarak hesaplayın.
-2. Bir koninin yüksekliği $h$ ve tabanı yarıçapı $r$ olan bir dairedir. Tabana paralel dilimleri ve @eq:mult-slices eşitliğini kullanarak hacminin $\frac13 \pi r^2 h$ olduğunu gösterin. Yarıçapı $\rho$ olan bir dairenin alanının $\pi \rho^2$ olduğunu kullanabilirsiniz.
+2. Bir koninin yüksekliği $h$ ve tabanı yarıçapı $r$ olan bir disktir. Tabana paralel dilimleri ve @eq:mult-slices eşitliğini kullanarak hacminin $\frac13 \pi r^2 h$ olduğunu gösterin. Yarıçapı $\rho$ olan bir diskin alanının $\pi \rho^2$ olduğunu kullanabilirsiniz.
 3. Aynı yolla, tabanı kenarı $s$ olan bir kare olan ve yüksekliği $h$ olan bir piramidin hacmini bulun.
 :::
 
@@ -95,7 +95,7 @@ Orijin dışında $[0, 1]^2$ içindeki $(x, y)$ için $f(x, y) = \dfrac{x - y}{(
 ::: exercise exr:mult-cubature-compute {level=2 compute=true}
 `examples/N2/cubature` içindeki `Product`, `MidpointRule` ve `MonteCarlo` fonksiyonlarını kullanın.
 
-1. Birim daire $D$ üzerinde $\iint_D e^{-(x^2 + y^2)} \, dA$ integralini tahmin edin. Bölüm 11'e göre kesin değeri $\pi(1 - e^{-1})$'dir. Fonksiyonu $[-1, 1]^2$ üzerine 0 ile genişletin. $k = 10, 30, 100, 300, 1000$ için $N = k^2$ nokta ile orta nokta kuralının ve Monte Carlo'nun hatalarını tablo hâlinde gösterin.
+1. Birim disk $D$ üzerinde $\iint_D e^{-(x^2 + y^2)} \, dA$ integralini tahmin edin. Bölüm 11'e göre kesin değeri $\pi(1 - e^{-1})$'dir. Fonksiyonu $[-1, 1]^2$ üzerine 0 ile genişletin. $k = 10, 30, 100, 300, 1000$ için $N = k^2$ nokta ile orta nokta kuralının ve Monte Carlo'nun hatalarını tablo hâlinde gösterin.
 2. $\int_{[0,1]^6} e^{x_1 + \dots + x_6} \, d\mathbf{x} = (e - 1)^6$ integralini, $k = 2, \dots, 6$ için orta nokta kuralıyla ($N = k^6$) ve aynı $N$ ile Monte Carlo ile tahmin edin. Bağıl hataları $N$'ye karşı logaritmik ölçekte çizin ve eğimleri tahmin edin. Hangi yöntem kazanıyor ve hangi $N$'den itibaren?
 :::
 
@@ -119,4 +119,4 @@ Bu alıştırma, Beukers, Calabi ve Kolk'un izinden, $\sum_{n=1}^\infty \frac{1}
 - Karenin iki koordinatı da rasyonel olan noktalarının kümesinin bu bölümün anlamında alanı yoktur (@pit:mult-not-jordan), ama bu küme sayılabilir bir kümedir. Alanının 0 olması gerekip gerekmediğini ve @rem:mult-lebesgue açıklamasının bu konuda ne söylediğini tartışın.
 - Çarpım orta nokta kuralı $n$ boyutunda $k^n$ nokta ister. Monte Carlo ise her boyutta, $\varepsilon$ standart hatası için yaklaşık $\sigma^2 / \varepsilon^2$ nokta ister. Monte Carlo'nun kazanmaya başladığı boyut üzerine konuşun.
 - @ex:mult-order-swap örneğinde integrasyon sırasının nasıl değiştirileceğini bir arkadaşınıza öğretin. Bölgeyi çizin, önce düşey doğrularla, sonra yatay doğrularla dilimleyin ve yeni sınırları çizimden okuyun.
-- Küçük proje: düzlemde bir bölgeyi küçük karelerden oluşan bir ızgarayla örten ve merkezi bölgenin içinde kalan karelerin alanlarını toplayan bir program yazın. Bunu birim dairenin ve $y = x^2$ ile $y = 2 - x^2$ arasındaki bölgenin alanını tahmin etmek için kullanın ve kareler küçüldükçe hatanın nasıl azaldığını gösterin.
+- Küçük proje: düzlemde bir bölgeyi küçük karelerden oluşan bir ızgarayla örten ve merkezi bölgenin içinde kalan karelerin alanlarını toplayan bir program yazın. Bunu birim diskin ve $y = x^2$ ile $y = 2 - x^2$ arasındaki bölgenin alanını tahmin etmek için kullanın ve kareler küçüldükçe hatanın nasıl azaldığını gösterin.

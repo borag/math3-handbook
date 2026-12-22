@@ -19,7 +19,7 @@ Her $\varepsilon > 0$ için, $\lVert \mathbf{x} - \mathbf{a} \rVert < \delta$ ko
 $D$'nin, $D$ içinde bulunan bir $\mathbf{a}$ yığılma noktasında süreklilik $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{a})$ demektir. Yuvarlar diliyle, $\mathbf{f}$ fonksiyonu $D$'nin $B(\mathbf{a}, \delta)$ içindeki noktalarını $B(\mathbf{f}(\mathbf{a}), \varepsilon)$ içine götürür. @fig:top-surface-continuous içindeki resim bunu, grafiği bir yüzey olan iki değişkenli bir fonksiyon için gösteriyor.
 
 ::: figure fig:top-surface-continuous {fig=n2-surface-continuous width=0.7}
-İki değişkenli sürekli bir fonksiyonun $[-1, 1]^2$ karesi üzerindeki $z = f(x, y)$ grafiği, bir eğri ağı olarak çizilmiştir. Düzlemde $\mathbf{a}$ çevresindeki küçük bir dairenin $\mathbf{x}$ noktalarındaki $f(\mathbf{x})$ değerleri $f(\mathbf{a})$'ya yakındır, bu yüzden grafiğin daire üzerindeki parçası $(\mathbf{a}, f(\mathbf{a}))$ noktasının yakınında kalır.
+İki değişkenli sürekli bir fonksiyonun $[-1, 1]^2$ karesi üzerindeki $z = f(x, y)$ grafiği, bir eğri ağı olarak çizilmiştir. Düzlemde $\mathbf{a}$ çevresindeki küçük bir diskin $\mathbf{x}$ noktalarındaki $f(\mathbf{x})$ değerleri $f(\mathbf{a})$'ya yakındır, bu yüzden grafiğin disk üzerindeki parçası $(\mathbf{a}, f(\mathbf{a}))$ noktasının yakınında kalır.
 :::
 
 N1'deki dizisel ölçütün (@thm:sequential-criterion) ispatı, normlarla kelimesi kelimesine işler.

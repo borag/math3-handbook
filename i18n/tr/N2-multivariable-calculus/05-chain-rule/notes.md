@@ -16,7 +16,7 @@ Türevin bir doğrusal dönüşüm olarak ele alınması daha sonra, yirminci y�
 
 ## Buradan nereye
 
-Bölüm 6, bir doğru parçası boyunca ikinci türevleri elde etmek için zincir kuralını iki kez uygular ve bunlarla birkaç değişkenli Taylor formülünü elde eder. Bölüm 8, ters fonksiyon teoreminin ispatında ortalama değer eşitsizliğini ve @sec:chain-matrices kısmındaki ters dönüşümün Jacobi matrisi kuralını kullanır. Kutupsal ve küresel dönüşümlerin determinantları olan $r$ ve $\rho^2 \sin\varphi$, Bölüm 11'de katlı integrallerde değişken değiştirmenin çarpanları olarak geri döner. Kutupsal, silindirik ve küresel koordinatlar, diferansiyel denklemler ciltlerinde daireler ve yuvarlar üzerindeki ısı ve dalga denklemlerinin de zeminidir.
+Bölüm 6, bir doğru parçası boyunca ikinci türevleri elde etmek için zincir kuralını iki kez uygular ve bunlarla çok değişkenli Taylor formülünü elde eder. Bölüm 8, ters fonksiyon teoreminin ispatında ortalama değer eşitsizliğini ve @sec:chain-matrices kısmındaki ters dönüşümün Jacobi matrisi kuralını kullanır. Kutupsal ve küresel dönüşümlerin determinantları olan $r$ ve $\rho^2 \sin\varphi$, Bölüm 11'de katlı integrallerde değişken değiştirmenin çarpanları olarak geri döner. Kutupsal, silindirik ve küresel koordinatlar, diferansiyel denklemler ciltlerinde diskler ve yuvarlar üzerindeki ısı ve dalga denklemlerinin de zeminidir.
 
 ## Başka kitaplar
 

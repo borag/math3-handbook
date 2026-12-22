@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir daire, bir üçgen ya da bir eğrinin altındaki bölge üzerinde integral almak istiyoruz ve bunların hiçbiri bir kutu değildir. Plan, $D$ bölgesini bir $Q$ kutusuna koymak ve $f$ fonksiyonunu $D$'nin dışında 0 ile genişletmektir. Yeni fonksiyon $D$'nin kenarında sıçrar, bu yüzden sürekli değildir ve @thm:continuous-integrable-box uygulanamaz. Sıçramaların olduğu küme aşağıdaki anlamda küçükse sıçramaların zarar vermediğini göstereceğiz.
+Bir disk, bir üçgen ya da bir eğrinin altındaki bölge üzerinde integral almak istiyoruz ve bunların hiçbiri bir kutu değildir. Plan, $D$ bölgesini bir $Q$ kutusuna koymak ve $f$ fonksiyonunu $D$'nin dışında 0 ile genişletmektir. Yeni fonksiyon $D$'nin kenarında sıçrar, bu yüzden sürekli değildir ve @thm:continuous-integrable-box uygulanamaz. Sıçramaların olduğu küme aşağıdaki anlamda küçükse sıçramaların zarar vermediğini göstereceğiz.
 
 ::: definition def:content-zero (İçeriği sıfır)
 Bir $Z \subseteq \mathbb{R}^n$ kümesi için her $\varepsilon > 0$ verildiğinde şu koşulu sağlayan sonlu sayıda $B_1, \dots, B_k$ kutusu varsa $Z$'nin **içeriği sıfır**dır (content zero) denir:
@@ -61,7 +61,7 @@ Aynı bölüntü, ihtiyaç duyduğumuz bir olguyu daha ispatlar. $f$ sınırlıy
 Sınırlı bir $D \subseteq \mathbb{R}^n$ kümesinin $\partial D$ sınırının (@def:boundary) içeriği sıfırsa bu kümeye **Jordan ölçülebilir** (Jordan measurable) küme denir.
 :::
 
-@prop:content-zero-graph gereğince daire, üçgen, çokgen ve sürekli iki fonksiyonun grafiği arasında kalan bölge Jordan ölçülebilirdir.
+@prop:content-zero-graph gereğince disk, üçgen, çokgen ve sürekli iki fonksiyonun grafiği arasında kalan bölge Jordan ölçülebilirdir.
 
 ::: definition def:integral-over-region (Bir bölge üzerinde integral)
 $D \subseteq \mathbb{R}^n$ Jordan ölçülebilir ve $f \colon D \to \mathbb{R}$ sınırlı olsun. $D$'yi içeren bir $Q$ kutusu seçin ve $f_D \colon Q \to \mathbb{R}$ fonksiyonunu $D$ üzerinde $f$, $Q \setminus D$ üzerinde 0 olarak tanımlayın. $f_D$, $Q$ üzerinde integrallenebilirse $f$, $D$ üzerinde integrallenebilirdir ve

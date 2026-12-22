@@ -61,7 +61,7 @@ Yeni parametre $\sigma$, başlangıçtan alınan uzaklık olan $s(t)$ değeridir
 :::
 
 ::: pitfall pit:cur-arc-length-explicit (Yay uzunluğu parametresi nadiren açık biçimde yazılır)
-$(t, t^2)$ parabolü için yay uzunluğu fonksiyonu $s(t) = \tfrac{1}{2} t\sqrt{1 + 4t^2} + \tfrac{1}{4}\ln\big(2t + \sqrt{1 + 4t^2}\big)$'dir ve onun tersini veren, elemanter fonksiyonlardan oluşan bir formül yoktur. Elips için $s$ fonksiyonunun kendisi bile elemanter değildir. Bu yüzden örneklerde verilen parametreyle hesap yaparız, yay uzunluğu parametresini ise tanımlarda ve ispatlarda kullanırız. Bir sonraki kısım eğriliği yay uzunluğu parametresiyle tanımlar, sonra herhangi bir parametre için formüller verir.
+$(t, t^2)$ parabolü için yay uzunluğu fonksiyonu $s(t) = \tfrac{1}{2} t\sqrt{1 + 4t^2} + \tfrac{1}{4}\ln\big(2t + \sqrt{1 + 4t^2}\big)$'dir ve onun tersini veren, temel fonksiyonlardan oluşan bir formül yoktur. Elips için $s$ fonksiyonunun kendisi bile temel fonksiyonlarla ifade edilemez. Bu yüzden örneklerde verilen parametreyle hesap yaparız, yay uzunluğu parametresini ise tanımlarda ve ispatlarda kullanırız. Bir sonraki kısım eğriliği yay uzunluğu parametresiyle tanımlar, sonra herhangi bir parametre için formüller verir.
 :::
 
 ::: remark rem:cur-regular-needed (Eğri neden regüler olmalıdır)

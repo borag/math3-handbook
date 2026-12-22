@@ -8,13 +8,13 @@ reviewed_by: ""
 
 $f_{xy}$ ve $f_{yx}$ neden eşit olsun? İkisi de bir yöndeki eğimin, öbür yönde ilerledikçe nasıl değiştiğini ölçer. Tek bir nicelik ikisini birden içerir. $(a, b)$ noktasını ve $h, k \ne 0$ küçük sayılarını sabitleyin ve şunu tanımlayın:
 $$ S(h, k) = f(a + h, b + k) - f(a + h, b) - f(a, b + k) + f(a, b) . $$ {#eq:hder-double-difference}
-Bu, @fig:hder-mixed-partials içindeki resimde olduğu gibi, bir dikdörtgenin dört köşesinde $f$ değerlerinin sırayla $+$ ve $-$ işaretleriyle toplamıdır.
+Bu, @fig:hder-mixed-partials içindeki resimde olduğu gibi, bir dikdörtgenin dört köşesindeki $f$ değerlerinin sırayla $+$ ve $-$ işaretleriyle toplamıdır.
 
 ::: figure fig:hder-mixed-partials {fig=n2-mixed-partials width=0.55}
-$S(h, k)$ çift farkı. $f$ değerleri $(a + h, b + k)$ ve $(a, b)$ köşelerinde $+$ işaretiyle, öbür iki köşede $-$ işaretiyle girer. Köşeleri sütunlara göre gruplamak, $y$ farklarının $x$ cinsinden farkını verir. Köşeleri satırlara göre gruplamak ise $x$ farklarının $y$ cinsinden farkını verir.
+$S(h, k)$ çift farkı. $f$ değerleri $(a + h, b + k)$ ve $(a, b)$ köşelerinde $+$ işaretiyle, öbür iki köşede $-$ işaretiyle girer. Köşeleri sütunlara göre gruplamak, $y$ farklarının $x$ yönündeki farkını verir. Köşeleri satırlara göre gruplamak ise $x$ farklarının $y$ yönündeki farkını verir.
 :::
 
-Dört terimi sütunlara göre gruplayın. $g(x) = f(x, b + k) - f(x, b)$ ile $S(h, k) = g(a + h) - g(a)$ elde ederiz. Bu, bir $y$ farkının $x$ cinsinden farkıdır. Şimdi satırlara göre gruplayın. $q(y) = f(a + h, y) - f(a, y)$ ile $S(h, k) = q(b + k) - q(b)$ elde ederiz. Bu da bir $x$ farkının $y$ cinsinden farkıdır. $hk$ ile bölündüğünde, limitler iyi davranırsa birinci biçim $f_{xy}$'ye, ikinci biçim $f_{yx}$'e yakınsar. Teorem, bunun ne zaman olduğunu söyler.
+Dört terimi sütunlara göre gruplayın. $g(x) = f(x, b + k) - f(x, b)$ ile $S(h, k) = g(a + h) - g(a)$ elde ederiz. Bu, bir $y$ farkının $x$ yönündeki farkıdır. Şimdi satırlara göre gruplayın. $q(y) = f(a + h, y) - f(a, y)$ ile $S(h, k) = q(b + k) - q(b)$ elde ederiz. Bu da bir $x$ farkının $y$ yönündeki farkıdır. $hk$ ile bölündüğünde, limitler iyi davranırsa birinci biçim $f_{xy}$'ye, ikinci biçim $f_{yx}$'e yakınsar. Teorem, bunun ne zaman olduğunu söyler.
 
 ::: theorem thm:schwarz (Schwarz teoremi)
 $U \subseteq \mathbb{R}^2$ açık küme olsun, $f \colon U \to \mathbb{R}$ olsun ve $(a, b) \in U$ olsun. $f_x$, $f_y$, $f_{xy}$ ve $f_{yx}$ kısmi türevlerinin $U$ üzerinde var olduğunu ve $f_{xy}$ ile $f_{yx}$'in $(a, b)$ noktasında sürekli olduğunu varsayın. O zaman

@@ -58,7 +58,7 @@ Her problem için $c > 0$'ın fonksiyonu olarak en büyük değer $M(c)$'yi bulu
 :::
 
 ::: exercise exr:lag-disc-practice {level=2}
-Kapalı birim daire üzerinde $f(x, y) = x^2 - y^2 + y$ fonksiyonunun en büyük ve en küçük değerini bulun. Denklemleri sağlayan her kenar noktasındaki çarpanı verin ve işaretleri @prop:lag-boundary-sign önermesiyle kontrol edin. İçerideki kritik nokta ne tür bir noktadır?
+Kapalı birim disk üzerinde $f(x, y) = x^2 - y^2 + y$ fonksiyonunun en büyük ve en küçük değerini bulun. Denklemleri sağlayan her kenar noktasındaki çarpanı verin ve işaretleri @prop:lag-boundary-sign önermesiyle kontrol edin. İçerideki kritik nokta ne tür bir noktadır?
 :::
 
 ::: exercise exr:lag-second-eigenvalue {level=3}
@@ -96,7 +96,7 @@ burada $H_L$, $\lambda$ sabit tutulup $L$ bir $\mathbf{x}$ fonksiyonu olarak dü
 MÖ ikinci yüzyılda yaşamış Yunan geometrici Zenodoros, $n$ kenarlı ve çevresi verilmiş çokgenler arasında en büyük alana sahip olanın düzgün çokgen olduğunu ispatladı. Eseri kayıptır ama İskenderiyeli Theon ve Pappus içeriğini korudu. Bu alıştırma iki durumu çarpanlarla ispatlar. $n \ge 3$ olsun.
 
 1. Birim çembere içten çizilmiş ve merkezi içeren bir çokgenin $\theta_1 + \dots + \theta_n = 2\pi$ koşulunu sağlayan, $[0, \pi]$ aralığında $\theta_1, \dots, \theta_n$ merkez açıları vardır ve alanı $A = \tfrac12 \sum_i \sin\theta_i$ ile verilir. $A$'nın bu açı kümesinde bir en büyük değeri olduğunu, bu değerin bir $\theta_i$'nin 0 ya da $\pi$ olduğu bir noktada alınmadığını ve orada bütün $\theta_i$'nin eşit olduğunu gösterin. Demek ki düzgün $n$-gen en büyük alana sahiptir ve bu alan $\tfrac{n}{2} \sin(2\pi/n)$'dir.
-2. Yarıçapı $r$ olan bir iç teğet çemberi bulunan bir çokgenin alanı $A = r^2 \sum_i \tan\alpha_i$, çevresi $p = 2r \sum_i \tan\alpha_i$'dir. Burada $\alpha_i$, $i$. kenarın merkezde gördüğü açının yarısıdır; dolayısıyla $0 < \alpha_i < \pi/2$ ve $\alpha_1 + \dots + \alpha_n = \pi$'dir. $A = p^2 / (4 \sum_i \tan\alpha_i)$ olduğunu gösterin.
+2. Yarıçapı $r$ olan bir iç teğet çemberi bulunan bir çokgenin alanı $A = r^2 \sum_i \tan\alpha_i$, çevresi $p = 2r \sum_i \tan\alpha_i$'dir. Burada $\alpha_i$, $i$. kenarı merkezden gören açının yarısıdır; dolayısıyla $0 < \alpha_i < \pi/2$ ve $\alpha_1 + \dots + \alpha_n = \pi$'dir. $A = p^2 / (4 \sum_i \tan\alpha_i)$ olduğunu gösterin.
 3. $F(\boldsymbol{\alpha}) = \sum_i \tan\alpha_i$ fonksiyonunun bu küme üzerinde, bütün $\alpha_i > 0$ olan bir noktada alınan bir en küçük değeri olduğunu ve bu durumda bütün $\alpha_i$'nin eşit olduğunu gösterin. $A \le p^2 / (4n \tan(\pi/n))$ olduğu ve eşitliğin yalnızca düzgün $n$-gen için geçerli olduğu sonucuna varın.
 4. $n \tan(\pi/n) > \pi$ olduğunu gösterin; böylece bu tür her çokgenin alanı, aynı çevreye sahip dairenin alanından küçüktür. Ayrıca $n \to \infty$ iken bu sınırın o dairenin $p^2/(4\pi)$ alanına yakınsadığını gösterin.
 :::

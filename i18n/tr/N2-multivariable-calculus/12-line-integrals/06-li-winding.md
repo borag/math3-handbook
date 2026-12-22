@@ -90,11 +90,11 @@ $\boldsymbol{\gamma}$, $\mathbb{R}^2$ içinde kapalı ve parçalı pürüzsüz b
 
 1. $w(-\boldsymbol{\gamma}, \mathbf{p}) = -w(\boldsymbol{\gamma}, \mathbf{p})$.
 2. $\boldsymbol{\gamma}$ eğrisinin izi, $\mathbf{p}$ noktasını içermeyen bir açık yarı düzlemde yatıyorsa $w(\boldsymbol{\gamma}, \mathbf{p}) = 0$ olur.
-3. $\boldsymbol{\gamma}$ eğrisinin izi bir $B(\mathbf{c}, \rho)$ dairesi içinde yatıyorsa ve $\lVert \mathbf{p} - \mathbf{c} \rVert \ge \rho$ ise $w(\boldsymbol{\gamma}, \mathbf{p}) = 0$ olur.
+3. $\boldsymbol{\gamma}$ eğrisinin izi bir $B(\mathbf{c}, \rho)$ diski içinde yatıyorsa ve $\lVert \mathbf{p} - \mathbf{c} \rVert \ge \rho$ ise $w(\boldsymbol{\gamma}, \mathbf{p}) = 0$ olur.
 :::
 
 ::: proof
-Birinci madde, @thm:line-integral-reparametrization sonucudur. 2. madde için: $\mathbf{p} \notin H$ olduğundan $\mathbf{A}_{\mathbf{p}}$ alanı $H$ yarı düzlemi üzerinde kapalıdır ve $H$ dışbükeydir. @thm:poincare-lemma gereğince alan $H$ üzerinde korunumludur ve @thm:gradient-theorem gereğince $\boldsymbol{\gamma}$ kapalı eğrisi boyunca eğrisel integrali 0'dır. 3. madde için $\mathbf{u} = (\mathbf{p} - \mathbf{c}) / \lVert \mathbf{p} - \mathbf{c} \rVert$ olsun. $\{\mathbf{x} : (\mathbf{x} - \mathbf{c}) \cdot \mathbf{u} < \rho\}$ yarı düzlemi, Cauchy-Schwarz eşitsizliği gereğince daireyi içerir. $(\mathbf{p} - \mathbf{c}) \cdot \mathbf{u} = \lVert \mathbf{p} - \mathbf{c} \rVert \ge \rho$ olduğu için $\mathbf{p}$'yi içermez. Şimdi 2. maddeyi kullanın.
+Birinci madde, @thm:line-integral-reparametrization sonucudur. 2. madde için: $\mathbf{p} \notin H$ olduğundan $\mathbf{A}_{\mathbf{p}}$ alanı $H$ yarı düzlemi üzerinde kapalıdır ve $H$ dışbükeydir. @thm:poincare-lemma gereğince alan $H$ üzerinde korunumludur ve @thm:gradient-theorem gereğince $\boldsymbol{\gamma}$ kapalı eğrisi boyunca eğrisel integrali 0'dır. 3. madde için $\mathbf{u} = (\mathbf{p} - \mathbf{c}) / \lVert \mathbf{p} - \mathbf{c} \rVert$ olsun. $\{\mathbf{x} : (\mathbf{x} - \mathbf{c}) \cdot \mathbf{u} < \rho\}$ yarı düzlemi, Cauchy-Schwarz eşitsizliği gereğince diski içerir. $(\mathbf{p} - \mathbf{c}) \cdot \mathbf{u} = \lVert \mathbf{p} - \mathbf{c} \rVert \ge \rho$ olduğu için $\mathbf{p}$'yi içermez. Şimdi 2. maddeyi kullanın.
 :::
 
 @exr:li-winding-constant alıştırmasında, $\mathbf{p}$ noktası izi kesmeden hareket ettiğinde $w(\boldsymbol{\gamma}, \mathbf{p})$ değerinin değişmediğini göstereceksiniz. 3. maddeyle birlikte bu, eğriden uzak bütün noktalar için dolanım sayısının 0 olduğunu ispatlar. @exr:li-fta alıştırmasında dolanım sayısı, cebirin temel teoreminin bir ispatını verir. Bölüm 13 dolanım sayılarını Green teoremiyle hesaplar.
@@ -106,7 +106,7 @@ $z$ ekseni çıkarılmış $\mathbb{R}^3$ üzerinde $\mathbf{B}(x, y, z) = \frac
 :::
 
 ::: pitfall pit:li-winding-on-curve
-$w(\boldsymbol{\gamma}, \mathbf{p})$ dolanım sayısı yalnızca izin üzerinde olmayan $\mathbf{p}$ noktaları için tanımlıdır. İz üzerindeki bir nokta için @eq:li-winding içindeki integrandın paydası sıfır olur ve integral var olmayabilir. Nokta listesi veren bir bilgisayar yine de bir sayı döndürür ve bu sayının hiçbir anlamı yoktur.
+$w(\boldsymbol{\gamma}, \mathbf{p})$ dolanım sayısı yalnızca izin üzerinde olmayan $\mathbf{p}$ noktaları için tanımlıdır. İz üzerindeki bir nokta için @eq:li-winding içindeki integrandın paydası sıfır olur ve integral var olmayabilir. Elinde bir nokta listesi olan bir bilgisayar yine de bir sayı döndürür ve bu sayının hiçbir anlamı yoktur.
 :::
 
 ::: check chk:li-winding

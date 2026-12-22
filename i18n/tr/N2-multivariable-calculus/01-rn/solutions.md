@@ -91,7 +91,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rn-norm-constants
-1. $x^2 + y^2 \le x^2 + 4y^2 \le 4(x^2 + y^2)$ eşitsizliğinden $\lVert \mathbf{x} \rVert \le \nu(\mathbf{x}) \le 2 \lVert \mathbf{x} \rVert$ elde ederiz. $c = 1$ ve $C = 2$ sabitleri en iyisidir, çünkü $\mathbf{e}_1$ solda, $\mathbf{e}_2$ sağda eşitlik verir. $\nu$'nün birim yuvarı, yarı eksenleri 1 ve $\tfrac12$ olan $x^2 + 4y^2 \le 1$ elipsidir. Birim dairenin içinde kalır ve ona $(\pm 1, 0)$ noktalarında değer.
+1. $x^2 + y^2 \le x^2 + 4y^2 \le 4(x^2 + y^2)$ eşitsizliğinden $\lVert \mathbf{x} \rVert \le \nu(\mathbf{x}) \le 2 \lVert \mathbf{x} \rVert$ elde ederiz. $c = 1$ ve $C = 2$ sabitleri en iyisidir, çünkü $\mathbf{e}_1$ solda, $\mathbf{e}_2$ sağda eşitlik verir. $\nu$'nün birim yuvarı, yarı eksenleri 1 ve $\tfrac12$ olan $x^2 + 4y^2 \le 1$ elipsidir. Birim diskin içinde kalır ve ona $(\pm 1, 0)$ noktalarında değer.
 2. Her $|x_i| \le \lVert \mathbf{x} \rVert_\infty$ olur ve bu tür $n$ eşitsizliği toplamak sonucu verir. $\mathbf{x} = (1, \dots, 1)$ için iki taraf da $n$ olur, bu yüzden daha küçük bir sabit işe yaramaz.
 3. Eşitsizlik, $(|x_1|, \dots, |x_n|)$ ve $(1, \dots, 1)$ için @eq:rn-cauchy-schwarz eşitsizliğidir. Eşitlik ancak ve ancak $(|x_1|, \dots, |x_n|)$ vektörü $(1, \dots, 1)$'in bir katı ise, yani $|x_1| = |x_2| = \dots = |x_n|$ ise sağlanır.
 :::
@@ -142,7 +142,7 @@ $A^{\mathsf T} A$ matrisinin izi, $A$'nın elemanlarının karelerinin toplamı 
 :::
 
 ::: hint exr:rn-norms-compact
-@exr:rn-reverse-triangle ve ispattaki üst sınırla $|\nu(\mathbf{x}) - \nu(\mathbf{y})| \le \nu(\mathbf{x} - \mathbf{y}) \le C \lVert \mathbf{x} - \mathbf{y} \rVert$ olur, bu yüzden $\nu$ süreklidir. Birim küre kapalı ve sınırlıdır, bu yüzden $\nu$ üzerinde bir $c = \nu(\mathbf{a})$ minimumunu alır ve $\mathbf{a} \ne \mathbf{0}$ olduğundan $c > 0$ olur. $\mathbf{x} \ne \mathbf{0}$ için $\nu(\mathbf{x}) = \lVert \mathbf{x} \rVert \, \nu(\mathbf{x} / \lVert \mathbf{x} \rVert) \ge c \lVert \mathbf{x} \rVert$ olur.
+@exr:rn-reverse-triangle ve ispattaki üst sınırla $|\nu(\mathbf{x}) - \nu(\mathbf{y})| \le \nu(\mathbf{x} - \mathbf{y}) \le C \lVert \mathbf{x} - \mathbf{y} \rVert$ olur, bu yüzden $\nu$ süreklidir. Birim küre kapalı ve sınırlıdır, bu yüzden $\nu$ bu küre üzerinde bir $c = \nu(\mathbf{a})$ minimumuna ulaşır ve $\mathbf{a} \ne \mathbf{0}$ olduğundan $c > 0$ olur. $\mathbf{x} \ne \mathbf{0}$ için $\nu(\mathbf{x}) = \lVert \mathbf{x} \rVert \, \nu(\mathbf{x} / \lVert \mathbf{x} \rVert) \ge c \lVert \mathbf{x} \rVert$ olur.
 :::
 
 ::: hint exr:rn-equality-triangle

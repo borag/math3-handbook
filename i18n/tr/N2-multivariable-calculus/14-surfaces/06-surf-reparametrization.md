@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yüzeyin birçok parametrizasyonu vardır. Birim kürenin üst yarısı, @ex:surf-sphere örneğindeki küresel yamanın bir parçasıdır ve aynı zamanda birim daire üzerinde $\sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Alanı, yüzey integralini ve akıyı bir yama ile tanımladık. Bu yüzden bulunan sayıların yamaya değil yüzeye ait olduğunu göstermeliyiz. Eğriler için bunu @thm:line-integral-reparametrization ile göstermiştik. Yüzeyler için araç, Bölüm 11'deki değişken değiştirme teoremidir.
+Bir yüzeyin birçok parametrizasyonu vardır. Birim kürenin üst yarısı, @ex:surf-sphere örneğindeki küresel yamanın bir parçasıdır ve aynı zamanda birim disk üzerinde $\sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Alanı, yüzey integralini ve akıyı bir yama ile tanımladık. Bu yüzden bulunan sayıların yamaya değil yüzeye ait olduğunu göstermeliyiz. Eğriler için bunu @thm:line-integral-reparametrization ile göstermiştik. Yüzeyler için araç, Bölüm 11'deki değişken değiştirme teoremidir.
 
 ## Parametreleri değiştirmek
 
@@ -75,18 +75,18 @@ $\tilde{\mathbf{r}}(s, t) = \mathbf{r}(t, s)$ olsun; böylece $\boldsymbol{\phi}
 Teoremler açık bir küme üzerinde bir difeomorfizma ister ve yarım kürenin iki yaması bu biçimde ilişkili değildir. Küresel yamadan grafiğe giden $(\varphi, \theta) \mapsto (\sin\varphi \cos\theta, \sin\varphi \sin\theta)$ parametre değişimi, yarıçapı $\sin\varphi$ olan kutupsal koordinatlardır. $\varphi = 0$ kenarında birebir değildir ve determinantı $\sin\varphi \cos\varphi$, $\varphi = 0$ ve $\varphi = \pi/2$ kenarlarında 0'dır. Bölüm 11'deki değişken değiştirme teoremi, içeriği sıfır olan bir küme üzerinde böyle kötü noktalara izin verir ve yukarıdaki iki teorem de aynı ispatla izin verir. Burada grafik yamasının ikinci bir sorunu da vardır.
 
 ::: example ex:surf-hemisphere-graph (Grafik olarak yarım küre)
-$a$ yarıçaplı kürenin üst yarısı, $a$ yarıçaplı daire üzerinde $f(x, y) = \sqrt{a^2 - x^2 - y^2}$ fonksiyonunun grafiğidir. O zaman $f_x = -x/f$ ve $f_y = -y/f$ olur, dolayısıyla
+$a$ yarıçaplı kürenin üst yarısı, $a$ yarıçaplı disk üzerinde $f(x, y) = \sqrt{a^2 - x^2 - y^2}$ fonksiyonunun grafiğidir. O zaman $f_x = -x/f$ ve $f_y = -y/f$ olur, dolayısıyla
 $$ \sqrt{1 + f_x^2 + f_y^2} = \sqrt{\frac{f^2 + x^2 + y^2}{f^2}} = \frac{a}{\sqrt{a^2 - x^2 - y^2}} . $$
-Bu fonksiyon, $f$'nin türevinin olmadığı $x^2 + y^2 = a^2$ çemberinin yakınında sınırlı değildir. Bu yüzden grafik, kapalı daire üzerinde bir yama değildir. $b < a$ yarıçaplı daha küçük daire üzerinde kutupsal koordinatlar şunu verir:
+Bu fonksiyon, $f$'nin türevinin olmadığı $x^2 + y^2 = a^2$ çemberinin yakınında sınırlı değildir. Bu yüzden grafik, kapalı disk üzerinde bir yama değildir. $b < a$ yarıçaplı daha küçük disk üzerinde kutupsal koordinatlar şunu verir:
 $$ \int_0^{2\pi} \int_0^b \frac{a \, r}{\sqrt{a^2 - r^2}} \, dr \, d\theta = 2\pi a \big( a - \sqrt{a^2 - b^2} \big) . $$
 $b \to a$ iken bu, @prop:sphere-area gereğince yarım kürenin alanı olan $2\pi a^2$'ye yakınsar. Grafik doğru alanı bir limit olarak, yani has olmayan bir integral olarak verir.
 :::
 
 ## Bir yüzeyin teğet düzlemi
 
-Şimdi @sec:surf-normal kısmındaki bir argümanı tamamlayabiliriz. $\mathbf{p}$, bir $S$ yüzeyinin pürüzsüz bir noktası olsun. $\mathbf{r}$ ve $\tilde{\mathbf{r}}$, her biri tanım kümesinde birebir olan ve $S$'nin $\mathbf{p}$'ye yakın bütün noktalarını örten iki regüler yama olsun. $\mathbf{p}$'nin yakınında $\boldsymbol{\phi} = \mathbf{r}^{-1} \circ \tilde{\mathbf{r}}$ dönüşümü, bir yamanın parametrelerini ötekinin parametrelerine çevirir. Bölüm 8'deki ters fonksiyon teoremi (@thm:inverse-function), $\boldsymbol{\phi}$'nin $\mathbf{p}$'nin parametreleri çevresindeki açık kümeler arasında bir difeomorfizma olduğunu gösterir. Ayrıntıları vermiyoruz. O zaman @lem:surf-normal-reparametrization, $\mathbf{p}$ noktasındaki iki normalin birbirinin katı olduğunu gösterir. Böylece iki yama $\mathbf{p}$ noktasında aynı teğet düzlemi ve aynı $\pm \mathbf{n}$ birim normal çiftini verir.
+Şimdi @sec:surf-normal kısmındaki bir akıl yürütmeyi tamamlayabiliriz. $\mathbf{p}$, bir $S$ yüzeyinin pürüzsüz bir noktası olsun. $\mathbf{r}$ ve $\tilde{\mathbf{r}}$, her biri tanım kümesinde birebir olan ve $S$'nin $\mathbf{p}$'ye yakın bütün noktalarını örten iki regüler yama olsun. $\mathbf{p}$'nin yakınında $\boldsymbol{\phi} = \mathbf{r}^{-1} \circ \tilde{\mathbf{r}}$ dönüşümü, bir yamanın parametrelerini ötekinin parametrelerine çevirir. Bölüm 8'deki ters fonksiyon teoremi (@thm:inverse-function), $\boldsymbol{\phi}$'nin $\mathbf{p}$'nin parametreleri çevresindeki açık kümeler arasında bir difeomorfizma olduğunu gösterir. Ayrıntıları vermiyoruz. O zaman @lem:surf-normal-reparametrization, $\mathbf{p}$ noktasındaki iki normalin birbirinin katı olduğunu gösterir. Böylece iki yama $\mathbf{p}$ noktasında aynı teğet düzlemi ve aynı $\pm \mathbf{n}$ birim normal çiftini verir.
 
 ::: check chk:surf-reparametrization
-1. $\mathbf{r}$, birim daire üzerinde $(x, y, x^2 + y^2)$ grafik yaması olsun ve $[0, 1] \times [0, 2\pi]$ üzerinde $\tilde{\mathbf{r}}(r, \theta) = \mathbf{r}(r\cos\theta, r\sin\theta)$ olsun. $\tilde{\mathbf{r}}_r \times \tilde{\mathbf{r}}_\theta$ vektörünü hesaplayın ve @lem:surf-normal-reparametrization lemmasını $\det D\boldsymbol{\phi} = r$ ile kontrol edin.
+1. $\mathbf{r}$, birim disk üzerinde $(x, y, x^2 + y^2)$ grafik yaması olsun ve $[0, 1] \times [0, 2\pi]$ üzerinde $\tilde{\mathbf{r}}(r, \theta) = \mathbf{r}(r\cos\theta, r\sin\theta)$ olsun. $\tilde{\mathbf{r}}_r \times \tilde{\mathbf{r}}_\theta$ vektörünü hesaplayın ve @lem:surf-normal-reparametrization lemmasını $\det D\boldsymbol{\phi} = r$ ile kontrol edin.
 2. $\tilde{\mathbf{r}}$, paraboloidin yukarı mı aşağı mı yönlendirmesini indükler?
 :::

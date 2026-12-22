@@ -20,7 +20,7 @@ $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{
 $U \subseteq \mathbb{R}^n$ açık kümesinde $C^2$ sınıfından bir $u$ fonksiyonuna, $U$ üzerinde $\Delta u = 0$ ise $U$ üzerinde **harmonik** (harmonic) denir.
 :::
 
-$\Delta u = 0$ denklemi Laplace denklemidir. Dengeye ulaşmış bir cisimdeki sıcaklığı, yük bulunmayan bir bölgedeki elektrik alanının potansiyelini ve kütle çekiminin potansiyelini, onu oluşturan kütlelerin dışında tanımlar.
+$\Delta u = 0$ denklemi Laplace denklemidir. Dengeye ulaşmış bir cisimdeki sıcaklığı, yük bulunmayan bir bölgedeki elektrik alanının potansiyelini ve kütle çekiminin, onu oluşturan kütlelerin dışındaki potansiyelini betimler.
 
 ::: example ex:hder-harmonic-examples (Harmonik fonksiyonlar)
 1. Her afin fonksiyon $a + \mathbf{b} \cdot \mathbf{x}$ harmoniktir, çünkü bütün ikinci türevleri 0'dır.
@@ -49,7 +49,7 @@ $$ \Big| \frac{u(\mathbf{a} + h\mathbf{e}_1) + u(\mathbf{a} - h\mathbf{e}_1) + u
 ::: proof
 $g(t) = u(\mathbf{a} + t\mathbf{e}_1)$ olsun. $n = 3$ ile @thm:taylor-lagrange gereğince öyle $\xi_1 \in (0, h)$ ve $\xi_2 \in (-h, 0)$ vardır ki
 $$ g(\pm h) = g(0) \pm g'(0) h + \tfrac12 g''(0) h^2 \pm \tfrac16 g'''(0) h^3 + \tfrac1{24} g''''(\xi_{1,2}) h^4 . $$
-$g(h) + g(-h)$ toplamında tek terimler birbirini götürür, dolayısıyla
+$g(h) + g(-h)$ toplamında tek dereceli terimler birbirini götürür, dolayısıyla
 $$ g(h) + g(-h) - 2g(0) = h^2 g''(0) + \tfrac{1}{24} \big( g''''(\xi_1) + g''''(\xi_2) \big) h^4 . $$
 Burada $g''(0) = u_{xx}(\mathbf{a})$ ve $|g''''| \le M$ olduğundan, $h^2$'ye bölünce hata en çok $M h^2 / 12$ olur. Aynısı $\mathbf{e}_2$ yönünde $u_{yy}$ ile de geçerlidir. İki üst sınırı toplayın.
 :::
@@ -75,7 +75,7 @@ $u$ fonksiyonunun $\mathbf{a} \in U$ noktasında bir yerel maksimumu olsun. Her 
 Harmonik bir fonksiyon için $\Delta u = 0$ olur, $\Delta u > 0$ değil. Bu yüzden önerme ona doğrudan uygulanmaz. Ama $u + \varepsilon \lVert \mathbf{x} \rVert^2$ fonksiyonunun Laplace operatörü $2n\varepsilon > 0$ olur ve @exr:hder-maximum-principle alıştırmasında bu hileyle, sınırlı bir açık küme üzerindeki harmonik bir fonksiyonun maksimumunu sınırda aldığı ispatlanır. @fig:hder-harmonic içindeki resim bir örnek gösterir.
 
 ::: figure fig:hder-harmonic {fig=n2-harmonic width=0.6}
-Yarıçapı $1.5$ olan daire üzerinde, harmonik $u = e^x \cos y$ fonksiyonunun grafiği. Grafiğin sınır eğrisi renkli çizilmiştir. Kapalı daire üzerindeki en büyük değer $e^{1.5} \approx 4.48$'dir ve $(1.5, 0)$ sınır noktasındadır. En küçük değer de sınırdadır. İçerideki hiçbir nokta, bütün komşularından daha yüksek ya da daha alçak değildir.
+Yarıçapı $1.5$ olan disk üzerinde, harmonik $u = e^x \cos y$ fonksiyonunun grafiği. Grafiğin sınır eğrisi renkli çizilmiştir. Kapalı disk üzerindeki en büyük değer $e^{1.5} \approx 4.48$'dir ve $(1.5, 0)$ sınır noktasındadır. En küçük değer de sınırdadır. İçerideki hiçbir nokta, bütün komşularından daha yüksek ya da daha alçak değildir.
 :::
 
 ::: check chk:hder-laplacian

@@ -66,7 +66,7 @@ $x \ne 0$ için $f(x) = x + 2x^2 \sin(1/x)$ ve $f(0) = 0$ olsun.
 $\mathbf{P}(r, \theta) = (r\cos\theta, r\sin\theta)$ kutupsal dönüşüm olsun (@def:polar-map).
 
 1. @prop:inverse-derivative-rn önermesini kullanarak $r$ ve $\theta$ değişkenlerinin $x$ ve $y$'ye göre kısmi türevlerini $x$, $y$ ve $r$ cinsinden bulun.
-2. $\partial r/\partial x$ türevini $r = \sqrt{x^2 + y^2}$ ifadesini türeterek kontrol edin.
+2. $\partial r/\partial x$ türevini $r = \sqrt{x^2 + y^2}$ ifadesinin türevini alarak kontrol edin.
 3. $\partial \theta / \partial x$ türevinin $1/(\partial x / \partial \theta)$ olmadığını gösterin ve nedenini açıklayın.
 :::
 
@@ -86,7 +86,7 @@ $f \colon \mathbb{R} \to \mathbb{R}$, $C^1$ sınıfından olsun ve her $x$ için
 $\mathbf{f}(x, y) = (x, \ y^3 + xy)$ olsun.
 
 1. $\det D\mathbf{f} = 0$ olan kümeyi bulun ve çizimini yapın.
-2. $t > 0$ için görüntüsü $(-t^2, 0)$ olan üç nokta bulun. $\mathbf{f}$ dönüşümünün orijin çevresindeki hiçbir dairede birebir olmadığı sonucunu çıkarın.
+2. $t > 0$ için görüntüsü $(-t^2, 0)$ olan üç nokta bulun. $\mathbf{f}$ dönüşümünün orijin çevresindeki hiçbir diskte birebir olmadığı sonucunu çıkarın.
 3. $\mathbf{f}$ dönüşümünün $x > 0$ yarı düzleminde birebir olduğunu gösterin.
 :::
 
@@ -107,7 +107,7 @@ $$ x^2 + y^2 + z^2 = 6, \qquad x + y + z = 4, \qquad x = z^3 . $$
 :::
 
 ::: exercise exr:inv-from-implicit {level=3}
-@sec:inv-implicit kısmında kapalı fonksiyon teoremi ters fonksiyon teoreminden türetildi. Tersini ispatlayın: @thm:inverse-function teoremini @thm:implicit-function teoreminden türetin. $\mathbf{f} \colon U \to \mathbb{R}^n$, $C^1$ sınıfından olsun ve $D\mathbf{f}(\mathbf{a})$ tersinir olsun. Kapalı fonksiyon teoremini $\mathbb{R}^n \times U$ üzerinde $\mathbf{F}(\mathbf{y}, \mathbf{x}) = \mathbf{f}(\mathbf{x}) - \mathbf{y}$ dönüşümüne uygulayın ve $\mathbf{x}$ için çözün. Ters fonksiyon teoreminin $V$ ve $W$ açık kümelerini oluşturun ve $\mathbf{f}$ dönüşümünün $V$ kümesini $W$ üzerine birebir gönderdiğini ve tersinin $C^1$ sınıfından olduğunu gösterin.
+@sec:inv-implicit kısmında kapalı fonksiyon teoremi ters fonksiyon teoreminden türetildi. Karşıtını ispatlayın: @thm:inverse-function teoremini @thm:implicit-function teoreminden türetin. $\mathbf{f} \colon U \to \mathbb{R}^n$, $C^1$ sınıfından olsun ve $D\mathbf{f}(\mathbf{a})$ tersinir olsun. Kapalı fonksiyon teoremini $\mathbb{R}^n \times U$ üzerinde $\mathbf{F}(\mathbf{y}, \mathbf{x}) = \mathbf{f}(\mathbf{x}) - \mathbf{y}$ dönüşümüne uygulayın ve $\mathbf{x}$ için çözün. Ters fonksiyon teoreminin $V$ ve $W$ açık kümelerini oluşturun ve $\mathbf{f}$ dönüşümünün $V$ kümesini $W$ üzerine birebir gönderdiğini ve tersinin $C^1$ sınıfından olduğunu gösterin.
 :::
 
 ::: exercise exr:inv-system-near {level=3}

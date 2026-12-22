@@ -41,7 +41,7 @@ Teorem, delikler hariç $D$'nin tamamında $C^1$ sınıfından bir alan ister. B
 $$ \mathbf{A}(x, y) = \Big( \frac{-y}{x^2 + y^2}, \ \frac{x}{x^2 + y^2} \Big) \quad \text{şu küme üzerinde: } \mathbb{R}^2 \setminus \{ \mathbf{0} \} . $$ {#eq:green-angle-field}
 Kısa bir hesap şunu verir:
 $$ \frac{\partial}{\partial x} \frac{x}{x^2 + y^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = \frac{\partial}{\partial y} \frac{-y}{x^2 + y^2} , $$
-yani $\operatorname{curl} \mathbf{A} = 0$ olur. Yarıçapı $r$ olan $C_r$ çemberi üzerinde, saat yönünün tersine $(r\cos t, r\sin t)$ olarak dolaşıldığında $\mathbf{A} \cdot d\mathbf{r} = (\sin^2 t + \cos^2 t) \, dt$ elde ederiz, dolayısıyla $\int_{C_r} \mathbf{A} \cdot d\mathbf{r} = 2\pi$ olur. Bu, daire için Green teoremiyle çelişmez, çünkü $\mathbf{A}$ merkezde tanımlı değildir. $\mathbf{A}$'nın bir gradyan alanı olmamasının nedeni budur (@prop:angle-form-not-exact).
+yani $\operatorname{curl} \mathbf{A} = 0$ olur. Yarıçapı $r$ olan $C_r$ çemberi üzerinde, saat yönünün tersine $(r\cos t, r\sin t)$ olarak dolaşıldığında $\mathbf{A} \cdot d\mathbf{r} = (\sin^2 t + \cos^2 t) \, dt$ elde ederiz, dolayısıyla $\int_{C_r} \mathbf{A} \cdot d\mathbf{r} = 2\pi$ olur. Bu, disk için Green teoremiyle çelişmez, çünkü $\mathbf{A}$ merkezde tanımlı değildir. $\mathbf{A}$'nın bir gradyan alanı olmamasının nedeni budur (@prop:angle-form-not-exact).
 
 ::: proposition prop:green-angle-field (Açı alanının eğrisel integralleri)
 $C$, orijinden geçmeyen ve saat yönünün tersine dolaşılan parçalı $C^1$ basit kapalı bir eğri olsun. O zaman orijin $C$'nin dışındaysa $\int_C \mathbf{A} \cdot d\mathbf{r} = 0$, orijin $C$'nin içindeyse $\int_C \mathbf{A} \cdot d\mathbf{r} = 2\pi$ olur.
@@ -50,7 +50,7 @@ $C$, orijinden geçmeyen ve saat yönünün tersine dolaşılan parçalı $C^1$ 
 ::: proof
 Orijin $C$'nin dışındaysa $\mathbf{A}$, $C$'yi ve içini kapsayan bir açık küme üzerinde $C^1$ sınıfındandır. @thm:green-general gereğince eğrisel integral, $\operatorname{curl} \mathbf{A} = 0$ fonksiyonunun çift katlı integralidir, yani 0'dır.
 
-Orijin $C$'nin içindeyse, $C$'nin içi bir açık küme olduğundan orijin merkezli, yarıçapı bir $r > 0$ olan kapalı bir daire içerir. $D$, $C$ üzerinde ya da içinde olan ve $C_{r/2}$'nin içinde olmayan noktaların kümesi olsun. Bu, @fig:green-hole içindeki resimde görülen tek delikli bölgedir ve $\mathbf{A}$ onu kapsayan bir açık küme üzerinde $C^1$ sınıfındandır. İç çember saat yönünde dolaşılmak üzere @thm:green-general gereğince şunu buluruz:
+Orijin $C$'nin içindeyse, $C$'nin içi bir açık küme olduğundan orijin merkezli, yarıçapı bir $r > 0$ olan kapalı bir disk içerir. $D$, $C$ üzerinde ya da içinde olan ve $C_{r/2}$'nin içinde olmayan noktaların kümesi olsun. Bu, @fig:green-hole içindeki resimde görülen tek delikli bölgedir ve $\mathbf{A}$ onu kapsayan bir açık küme üzerinde $C^1$ sınıfındandır. İç çember saat yönünde dolaşılmak üzere @thm:green-general gereğince şunu buluruz:
 $$ \int_C \mathbf{A} \cdot d\mathbf{r} - \int_{C_{r/2}} \mathbf{A} \cdot d\mathbf{r} = \iint_D 0 \, dA = 0 . $$
 Böylece $\int_C \mathbf{A} \cdot d\mathbf{r} = \int_{C_{r/2}} \mathbf{A} \cdot d\mathbf{r} = 2\pi$ olur.
 :::
@@ -60,7 +60,7 @@ Orijin etrafında, saat yönünün tersine dolaşılan basit kapalı bir $C$ eğ
 :::
 
 ::: remark rem:green-simply-connected (Sıfır rotasyonel ve korunumlu alanlar)
-$\mathbf{F}$, $\operatorname{curl} \mathbf{F} = 0$ olan bir $U$ açık kümesi üzerinde $C^1$ sınıfından olsun. $U$, kendi içindeki her basit kapalı eğrinin içini kapsıyorsa Green teoremi, $U$ içindeki her parçalı $C^1$ basit kapalı $C$ eğrisi için $\int_C \mathbf{F} \cdot d\mathbf{r} = 0$ verir. Buradan $\mathbf{F}$'nin bir gradyan alanı olduğu gösterilebilir. Orijini çıkarılmış düzlem bu koşulu sağlamaz ve açı alanı, sonucun da orada bozulduğunu gösterir. Topolojide bu deliksiz açık kümeler, her kapalı eğrinin bir noktaya büzülebildiği kümelerdir.
+$\mathbf{F}$, bir $U$ açık kümesi üzerinde $C^1$ sınıfından olsun ve $\operatorname{curl} \mathbf{F} = 0$ olsun. $U$, kendi içindeki her basit kapalı eğrinin içini kapsıyorsa Green teoremi, $U$ içindeki her parçalı $C^1$ basit kapalı $C$ eğrisi için $\int_C \mathbf{F} \cdot d\mathbf{r} = 0$ verir. Buradan $\mathbf{F}$'nin bir gradyan alanı olduğu gösterilebilir. Orijini çıkarılmış düzlem bu koşulu sağlamaz ve açı alanı, sonucun da orada bozulduğunu gösterir. Topolojide bu deliksiz açık kümeler, her kapalı eğrinin bir noktaya büzülebildiği kümelerdir.
 :::
 
 ::: check chk:green-general

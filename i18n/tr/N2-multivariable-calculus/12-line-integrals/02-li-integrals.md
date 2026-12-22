@@ -48,7 +48,7 @@ $$ \int_{\boldsymbol{\gamma}} f \, ds = \int_0^{\pi/2} (1 + \cos t \sin t) \cdot
 :::
 
 ::: example ex:li-semicircle-wire (Bir telin kütle merkezi)
-Sabit yoğunluklu bir tel, birim çemberin üst yarısı boyunca uzanıyor: $0 \le t \le \pi$ için $\boldsymbol{\gamma}(t) = (\cos t, \sin t)$. Kütle merkezinin koordinatları $\bar x = \frac{1}{L} \int_{\boldsymbol{\gamma}} x \, ds$ ve $\bar y = \frac{1}{L} \int_{\boldsymbol{\gamma}} y \, ds$ ile verilir. Burada $L = \pi$ uzunluktur. Bu eğride $\lVert \boldsymbol{\gamma}'(t) \rVert = 1$ olduğundan $\int_{\boldsymbol{\gamma}} y \, ds = \int_0^\pi \sin t \, dt = 2$ ve $\bar y = \frac{2}{\pi} \approx 0.64$ olur. Simetriden $\bar x = 0$'dır. Yarım dairenin kütle merkezi daha aşağıdadır, $\frac{4}{3\pi} \approx 0.42$ yüksekliğindedir. Çünkü yarım dairenin kütlesinin daha çoğu eksene yakındır.
+Sabit yoğunluklu bir tel, birim çemberin üst yarısı boyunca uzanıyor: $0 \le t \le \pi$ için $\boldsymbol{\gamma}(t) = (\cos t, \sin t)$. Kütle merkezinin koordinatları $\bar x = \frac{1}{L} \int_{\boldsymbol{\gamma}} x \, ds$ ve $\bar y = \frac{1}{L} \int_{\boldsymbol{\gamma}} y \, ds$ ile verilir. Burada $L = \pi$ uzunluktur. Bu eğride $\lVert \boldsymbol{\gamma}'(t) \rVert = 1$ olduğundan $\int_{\boldsymbol{\gamma}} y \, ds = \int_0^\pi \sin t \, dt = 2$ ve $\bar y = \frac{2}{\pi} \approx 0.64$ olur. Simetriden $\bar x = 0$'dır. Yarım diskin kütle merkezi daha aşağıdadır, $\frac{4}{3\pi} \approx 0.42$ yüksekliğindedir. Çünkü yarım diskin kütlesinin daha çoğu eksene yakındır.
 :::
 
 ## Bir vektör alanının eğrisel integrali
@@ -149,7 +149,7 @@ for k := 0; k+1 < len(p); k++ {
 return s
 ```
 
-Dönme alanı ve birim çember üzerinde eşit aralıklı $m$ nokta için kural tam olarak $m \sin(2\pi/m)$ verir, çünkü her kiriş kendi orta noktasından geçen yarıçapa diktir. $m = 10, 100, 1000$ için hatalar yaklaşık $-0.41$, $-0.0041$ ve $-0.000041$'dir. On kat fazla nokta, yüz kat küçük hata verir. Bu, tek değişkenli orta nokta kuralındaki gibidir. @exr:li-compute aynı fonksiyonu dolanım sayıları için kullanır.
+Dönme alanı ve birim çember üzerinde eşit aralıklı $m$ nokta için kural tam olarak $m \sin(2\pi/m)$ verir, çünkü her kiriş kendi orta noktasından geçen yarıçapa diktir. $m = 10, 100, 1000$ için hatalar yaklaşık $-0.41$, $-0.0041$ ve $-0.000041$'dir. Nokta sayısı on katına çıkınca hata yüzde birine iner. Bu, tek değişkenli orta nokta kuralındaki gibidir. @exr:li-compute aynı fonksiyonu dolanım sayıları için kullanır.
 
 ::: pitfall pit:li-ds-or-dr
 İki eğrisel integralin elemanları farklıdır. $\int_{\boldsymbol{\gamma}} f \, ds$ içinde eleman, norm içeren ve yönü olmayan $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$'dir. $\int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ içinde eleman, norm içermeyen $d\mathbf{r} = \boldsymbol{\gamma}'(t) \, dt$ vektörüdür. Sık yapılan hata, $\lVert \boldsymbol{\gamma}' \rVert$'yi ikinci integrale koymak ya da birincisinden çıkarmaktır.

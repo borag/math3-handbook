@@ -24,8 +24,8 @@ Her simetrik matrisin pozitif tanımlı, negatif tanımlı, belirsiz ya da yarı
 :::
 
 ::: exercise exr:ext-compact-practice {level=1}
-1. $f(x, y) = x^2 + y^2 - 2x$ fonksiyonunun $x^2 + y^2 \le 4$ kapalı dairesindeki en büyük ve en küçük değerini ve $f$'nin bunları aldığı noktaları bulun.
-2. Aynısını $f(x, y) = x + 2y$ için kapalı birim dairede yapın.
+1. $f(x, y) = x^2 + y^2 - 2x$ fonksiyonunun $x^2 + y^2 \le 4$ kapalı diskindeki en büyük ve en küçük değerini ve $f$'nin bunları aldığı noktaları bulun.
+2. Aynısını $f(x, y) = x + 2y$ için kapalı birim diskte yapın.
 :::
 
 ::: exercise exr:ext-convex-practice {level=1}
@@ -78,7 +78,7 @@ $A$ simetrik pozitif tanımlı bir $n \times n$ matris olsun, $\mathbf{b} \in \m
 $U \subseteq \mathbb{R}^n$ açık olsun, $f \colon U \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun ve $f$'nin $\mathbf{a}$ noktasında bir yerel minimumu olsun.
 
 1. $\nabla f(\mathbf{a}) = \mathbf{0}$ olduğunu ve $H_f(\mathbf{a})$ matrisinin pozitif yarı tanımlı olduğunu gösterin. $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ fonksiyonunu kullanın.
-2. $x^2 + y^3$ ile tersinin doğru olmadığını gösterin: Hesse matrisi pozitif yarı tanımlı olan bir kritik nokta yerel minimum olmak zorunda değildir.
+2. $x^2 + y^3$ ile karşıtının doğru olmadığını gösterin: Hesse matrisi pozitif yarı tanımlı olan bir kritik nokta yerel minimum olmak zorunda değildir.
 :::
 
 ::: exercise exr:ext-distance-lines {level=2}

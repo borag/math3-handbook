@@ -36,7 +36,7 @@ $$ f(\mathbf{x}) = f(\mathbf{c}) + \nabla f(\mathbf{c}) \cdot (\mathbf{x} - \mat
 çünkü $\lVert \mathbf{x} - \mathbf{c} \rVert \le d/2$ olur. $R$ kutusu $\mathbf{c}$ etrafında simetriktir, bu yüzden her $i$ için $\int_R (x_i - c_i) \, d\mathbf{x} = 0$ olur ve doğrusal terimin integrali 0'dır. Dolayısıyla $|\int_R f - f(\mathbf{c}) v(R)| \le \frac18 M d^2 v(R)$ olur. Bunu $R$ üzerinden toplayın ve @thm:mult-integral-properties teoreminin 5. maddesini kullanın.
 :::
 
-$[0, 1]^n$ birim küpünün her kenarını $k$ parçaya bölün. O zaman $d = \sqrt{n}/k$ olur ve kural $N = k^n$ nokta kullanır, yani hatası en çok $\frac{nM}{8} N^{-2/n}$ kadardır. Düzlemde bu $N^{-1}$'dir, ama 10 boyutta $N^{-1/5}$ olur: hatayı yarıya indirmek için 32 kat fazla nokta gerekir. $C^4$ sınıfından fonksiyonlar için çarpım Simpson kuralının hatası $k^{-4} = N^{-4/n}$ mertebesindedir ve yüksek boyutta aynı duvara takılır. Buna boyut laneti denir.
+$[0, 1]^n$ birim küpünün her kenarını $k$ parçaya bölün. O zaman $d = \sqrt{n}/k$ olur ve kural $N = k^n$ nokta kullanır, yani hatası en çok $\frac{nM}{8} N^{-2/n}$ kadardır. Düzlemde bu $N^{-1}$'dir, ama 10 boyutta $N^{-1/5}$ olur: hatayı yarıya indirmek için 32 katı kadar nokta gerekir. $C^4$ sınıfından fonksiyonlar için çarpım Simpson kuralının hatası $k^{-4} = N^{-4/n}$ mertebesindedir ve yüksek boyutta aynı duvara takılır. Buna boyut laneti denir.
 
 `examples/N2/cubature` içindeki `Product` fonksiyonu @alg:cubature algoritmasını izler. İndis listelerini bir sayacın basamakları gibi dolaşır.
 
@@ -117,7 +117,7 @@ s := math.Sqrt(m2 / float64(N-1)) // the sample standard deviation
 return vol * mean, vol * s / math.Sqrt(float64(N))
 ```
 
-Test, birim dairenin alanı $\pi$ sayısını, $[-1, 1]^2$ üzerinde daire içinde 1, başka yerde 0 olan fonksiyonun integrali olarak hesaplar. $N = k^2$ nokta için $N$ değerini, orta nokta değerini ve hatasını, sonra Monte Carlo tahminini, standart hatasını ve hatasını yazdırır:
+Test, birim diskin alanı $\pi$ sayısını, $[-1, 1]^2$ üzerinde disk içinde 1, başka yerde 0 olan fonksiyonun integrali olarak hesaplar. $N = k^2$ nokta için $N$ değerini, orta nokta değerini ve hatasını, sonra Monte Carlo tahminini, standart hatasını ve hatasını yazdırır:
 
 ```text
 N=100      3.20000  +0.05841  2.92000  0.17848  -0.22159

@@ -46,7 +46,7 @@ Buradan @eq:inv-implicit-jacobian çıkar. $\mathbf{F}$ $C^k$ sınıfındansa $\
 
 Uygulamada $\boldsymbol{\varphi}$'yi hesaplamazsınız. Onun $\mathbf{b}$ noktasındaki Jacobi matrisini @eq:inv-implicit-jacobian ile hesaplarsınız. Aynı sonuca, denklemlerin türevini alıp türevler için bir doğrusal sistem çözerek de ulaşırsınız.
 
-Teorem son $m$ değişkeni çözer. Bu değişkenlere karşılık gelen $D\mathbf{F}(\mathbf{a})$ sütunları tersinir bir matris oluşturuyorsa herhangi $m$ değişken için de çözülebilir: değişkenleri, bunlar en sona gelecek biçimde yeniden numaralandırın. $D\mathbf{F}(\mathbf{a})$ matrisinin rankı $m$ ise matrisin $m$ tane doğrusal bağımsız sütunu vardır ve teorem bunlara karşılık gelen değişkenlere uygulanır. Hangi $m$ değişkeni seçebileceğiniz noktaya bağlıdır.
+Teorem son $m$ değişkeni çözer. Herhangi $m$ değişken de aynı işi görür, yeter ki $D\mathbf{F}(\mathbf{a})$ matrisinin bu değişkenlere karşılık gelen $m$ sütunu tersinir bir matris oluştursun: değişkenleri, bunlar en sona gelecek biçimde yeniden numaralandırın. $D\mathbf{F}(\mathbf{a})$ matrisinin rankı $m$ ise matrisin $m$ tane doğrusal bağımsız sütunu vardır ve teorem bunlara karşılık gelen değişkenlere uygulanır. Hangi $m$ değişkeni seçebileceğiniz noktaya bağlıdır.
 
 ## Örnekler
 

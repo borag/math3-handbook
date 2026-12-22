@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:li-vector-practice
 1. $(t, t)$ üzerinde integrand $t^2 + t^2$'dir ve integral $\frac23$'tür.
 2. $(t, t^2)$ üzerinde $dx = dt$ ve $dy = 2t \, dt$ olur, bu yüzden integrand $t^2 + t^3 \cdot 2t$'dir ve integral $\frac13 + \frac25 = \frac{11}{15}$'tir.
-3. $x$ ekseni üzerinde, $(t, 0)$ için integrand $t^2$'dir ve $\frac13$ verir. Dikey kenarda, $(1, t)$ için $xy \cdot 1 = t$ olur ve $\frac12$ verir. Toplam $\frac56$'dır.
+3. $x$ ekseni üzerinde, $(t, 0)$ için integrand $t^2$'dir ve $\frac13$ verir. Düşey kenarda, $(1, t)$ için $xy \cdot 1 = t$ olur ve $\frac12$ verir. Toplam $\frac56$'dır.
 
 Üç değer farklıdır, bu yüzden alan korunumlu değildir. Test de aynı sonucu verir: $\partial P / \partial y = 0$ ama $\partial Q / \partial x = y$.
 :::
@@ -70,7 +70,7 @@ $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = (-\sin t, \c
 3. Kapalı değil: $\partial P / \partial y = x$ ve $\partial Q / \partial x = y$.
 4. Kapalı, çünkü iki türev de $-e^x \sin y$'dir. Bir potansiyel $e^x \cos y$'dir.
 
-Kapalı her durumda düzlem yıldız biçimlidir, bu yüzden @thm:poincare-lemma gereğince bir potansiyel vardır.
+Alanın kapalı olduğu her durumda düzlem yıldız biçimlidir, bu yüzden @thm:poincare-lemma gereğince bir potansiyel vardır.
 :::
 
 ::: solution exr:li-potential-space
@@ -94,7 +94,7 @@ Kapalı her durumda düzlem yıldız biçimlidir, bu yüzden @thm:poincare-lemma
 ::: solution exr:li-estimate
 1. $\lVert \mathbf{F} \rVert^2 = \sin^2(xy) + \cos^2(x + y) \le 2$, bu yüzden $M = \sqrt2$ ve çemberin uzunluğu $2\pi$'dir.
 2. $(1, 0)$ sabit alanı ve $(0, 0)$ noktasından $(1, 0)$ noktasına giden doğru parçası: integral 1'dir, $M = 1$ ve $L = 1$. Genel olarak, eğrinin her noktasında $\mathbf{F}$'nin uzunluğu $M$ ise ve $\mathbf{F}$, $\boldsymbol{\gamma}'$ yönünü gösteriyorsa eşitlik vardır.
-3. $\mathbf{F}$, $\mathbf{p}$ merkezli kapalı bir dairede süreklidir, bu yüzden orada @thm:extreme-value-rn gereğince bir $M$ ile sınırlıdır. Büyük $n$ için çember bu dairenin içindedir ve sınır $|\oint_{\boldsymbol{\gamma}_n} \mathbf{F} \cdot d\mathbf{r}| \le M \cdot 2\pi / n \to 0$ verir. Açı alanı $\mathbf{0}$'da tanımlı değildir ve $1/n$ yarıçaplı çember üzerinde uzunluğu $n$'dir. O zaman sınır $n \cdot 2\pi/n = 2\pi$ olur ve integral her $n$ için $2\pi$'dir.
+3. $\mathbf{F}$, $\mathbf{p}$ merkezli kapalı bir diskte süreklidir, bu yüzden orada @thm:extreme-value-rn gereğince bir $M$ ile sınırlıdır. Büyük $n$ için çember bu diskin içindedir ve sınır $|\oint_{\boldsymbol{\gamma}_n} \mathbf{F} \cdot d\mathbf{r}| \le M \cdot 2\pi / n \to 0$ verir. Açı alanı $\mathbf{0}$'da tanımlı değildir ve $1/n$ yarıçaplı çember üzerinde uzunluğu $n$'dir. O zaman sınır $n \cdot 2\pi/n = 2\pi$ olur ve integral her $n$ için $2\pi$'dir.
 :::
 
 ::: solution exr:li-wire-helix
@@ -155,7 +155,7 @@ Açı alanı, uzunlukları koruyan $J(x, y) = (-y, x)$ dönmesi ile $\mathbf{A}(
 $$ \lVert \mathbf{A}_{\mathbf{p}}(\mathbf{x}) - \mathbf{A}_{\mathbf{p}_0}(\mathbf{x}) \rVert \le \frac{\lVert \mathbf{p} - \mathbf{p}_0 \rVert}{(d/2) \, d} . $$
 @prop:li-rules önermesinin 1. ve 3. maddeleri gereğince $2\pi |w(\boldsymbol{\gamma}, \mathbf{p}) - w(\boldsymbol{\gamma}, \mathbf{p}_0)| \le 2 L \lVert \mathbf{p} - \mathbf{p}_0 \rVert / d^2$. $2\pi$'ye bölün.
 3. $\mathbf{p}$ ve $\mathbf{q}$ böyle bir $S$ kümesinin noktaları ve $\boldsymbol{\sigma} \colon [0, 1] \to S$, $\mathbf{p}$'den $\mathbf{q}$'ya bir yol olsun. 2. madde gereğince $s \mapsto w(\boldsymbol{\gamma}, \boldsymbol{\sigma}(s))$ fonksiyonu süreklidir ve @thm:winding-integer gereğince değerleri tam sayıdır. İki farklı değer alsaydı, ara değer teoremi (@thm:intermediate-value) gereğince bunların arasındaki her sayıyı alırdı ve bunlardan bazıları tam sayı değildir. Yani sabittir ve $w(\boldsymbol{\gamma}, \mathbf{p}) = w(\boldsymbol{\gamma}, \mathbf{q})$.
-4. $\mathbf{q}$, $K$'nin dışından bir yolla $\mathbf{p}$'ye bağlanan, dairenin dışındaki bir nokta olsun. @prop:li-winding-rules önermesinin 3. maddesi gereğince $w(\boldsymbol{\gamma}, \mathbf{q}) = 0$'dır. Yolun izi yol bağlantılıdır ve $K$ ile kesişmez, bu yüzden 3. madde gereğince $w(\boldsymbol{\gamma}, \mathbf{p}) = w(\boldsymbol{\gamma}, \mathbf{q}) = 0$'dır.
+4. $\mathbf{q}$, $K$'nin dışından bir yolla $\mathbf{p}$'ye bağlanan, diskin dışındaki bir nokta olsun. @prop:li-winding-rules önermesinin 3. maddesi gereğince $w(\boldsymbol{\gamma}, \mathbf{q}) = 0$'dır. Yolun izi yol bağlantılıdır ve $K$ ile kesişmez, bu yüzden 3. madde gereğince $w(\boldsymbol{\gamma}, \mathbf{p}) = w(\boldsymbol{\gamma}, \mathbf{q}) = 0$'dır.
 :::
 
 ::: solution exr:li-dog-leash
@@ -163,7 +163,7 @@ $0 \le s \le 1$ için $\boldsymbol{\gamma}_s = \boldsymbol{\delta} + s(\boldsymb
 $$ \lVert \boldsymbol{\gamma}_s(t) \rVert \ge \lVert \boldsymbol{\delta}(t) \rVert - s \lVert \boldsymbol{\gamma}(t) - \boldsymbol{\delta}(t) \rVert > 0 . $$
 $W(s) = w(\boldsymbol{\gamma}_s, \mathbf{0})$ olsun. Her $[t_{i-1}, t_i]$ parçası üzerinde şu integrand, kapalı ve sınırlı $[0, 1] \times [t_{i-1}, t_i]$ kümesinde süreklidir:
 $$ \phi(s, t) = \mathbf{A}\big( \boldsymbol{\delta}(t) + s(\boldsymbol{\gamma}(t) - \boldsymbol{\delta}(t)) \big) \cdot \big( \boldsymbol{\delta}'(t) + s(\boldsymbol{\gamma}'(t) - \boldsymbol{\delta}'(t)) \big) $$
-Bu yüzden integrand orada @thm:uniform-continuity-rn gereğince düzgün süreklidir. $\varepsilon > 0$ için, $|s - s_0| < \eta$ olduğunda her $t$ için $|\phi(s, t) - \phi(s_0, t)| < \varepsilon$ olacak şekilde bir $\eta > 0$ vardır. O zaman parça üzerindeki integraller en çok $\varepsilon (t_i - t_{i-1})$ kadar farklıdır. Yani $W$, $[0, 1]$ üzerinde süreklidir. Değerleri @thm:winding-integer gereğince tam sayıdır, bu yüzden @exr:li-winding-constant alıştırmasının 3. maddesindeki argümanla $W$ sabittir. Böylece $w(\boldsymbol{\delta}, \mathbf{0}) = W(0) = W(1) = w(\boldsymbol{\gamma}, \mathbf{0})$.
+Bu yüzden integrand orada @thm:uniform-continuity-rn gereğince düzgün süreklidir. $\varepsilon > 0$ için, $|s - s_0| < \eta$ olduğunda her $t$ için $|\phi(s, t) - \phi(s_0, t)| < \varepsilon$ olacak şekilde bir $\eta > 0$ vardır. O zaman parça üzerindeki integraller en çok $\varepsilon (t_i - t_{i-1})$ kadar farklıdır. Yani $W$, $[0, 1]$ üzerinde süreklidir. Değerleri @thm:winding-integer gereğince tam sayıdır, bu yüzden @exr:li-winding-constant alıştırmasının 3. maddesindeki akıl yürütmeyle $W$ sabittir. Böylece $w(\boldsymbol{\delta}, \mathbf{0}) = W(0) = W(1) = w(\boldsymbol{\gamma}, \mathbf{0})$.
 :::
 
 ::: solution exr:li-punctured-plane

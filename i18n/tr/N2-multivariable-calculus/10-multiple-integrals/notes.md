@@ -18,7 +18,7 @@ Monte Carlo yöntemi, adını ve ilk basılı tanımını 1949'da Nicholas Metro
 
 ## Buradan nereye
 
-Bölüm 11, katlı integralde değişken değiştirmeyi, Jacobi determinantının mutlak değerini çarpan olarak kullanarak yapar ve daire ile yuvarlar üzerindeki integralleri kutupsal ve küresel koordinatlarla hesaplar. Bölüm 12 ve 13, eğriler ve yüzeyler üzerinde integral alır. N6 Ölçü cildi Lebesgue integralini kurar (@rem:mult-lebesgue) ve Fubini ile Tonelli teoremlerini tam olarak ispatlar. Olasılık, yoğunluğu olan rastgele vektörler için katlı integralleri kullanır. Burada vektörün bir fonksiyonunun beklenen değeri bir katlı integraldir. Yüksek boyutta integral hesabı geniş bir konudur: yarı Monte Carlo, rastgele noktalardan daha düzgün dağılmış noktalar kullanır, seyrek ızgaralar ise bir çarpım kuralından çok daha az nokta kullanır.
+Bölüm 11, katlı integralde değişken değiştirmeyi, Jacobi determinantının mutlak değerini çarpan olarak kullanarak yapar ve diskler ve yuvarlar üzerindeki integralleri kutupsal ve küresel koordinatlarla hesaplar. Bölüm 12 ve 13, eğriler ve yüzeyler üzerinde integral alır. N6 Ölçü cildi Lebesgue integralini kurar (@rem:mult-lebesgue) ve Fubini ile Tonelli teoremlerini tam olarak ispatlar. Olasılık, yoğunluğu olan rastgele vektörler için katlı integralleri kullanır. Burada vektörün bir fonksiyonunun beklenen değeri bir katlı integraldir. Yüksek boyutta integral hesabı geniş bir konudur: yarı Monte Carlo, rastgele noktalardan daha düzgün dağılmış noktalar kullanır, seyrek ızgaralar ise bir çarpım kuralından çok daha az nokta kullanır.
 
 ## Başka kitaplar
 

@@ -82,7 +82,7 @@ $u(x, y) = x^4 + y^4$ ve $\mathbf{a} = \mathbf{0}$ olsun.
 :::
 
 ::: exercise exr:hder-mean-value-property {level=3}
-$u$, merkezi $\mathbf{a}$ ve yarıçapı $R$ olan kapalı daireyi içeren açık bir $U \subseteq \mathbb{R}^2$ kümesi üzerinde harmonik ve $C^3$ sınıfından olsun. $0 < r \le R$ için şunu tanımlayın:
+$u$, merkezi $\mathbf{a}$ ve yarıçapı $R$ olan kapalı diski içeren açık bir $U \subseteq \mathbb{R}^2$ kümesi üzerinde harmonik ve $C^3$ sınıfından olsun. $0 < r \le R$ için şunu tanımlayın:
 $$ m(r) = \frac{1}{2\pi} \int_0^{2\pi} u(\mathbf{a} + r(\cos\theta, \sin\theta)) \, d\theta , $$
 Bu, $u$ fonksiyonunun yarıçapı $r$ olan çember üzerindeki ortalamasıdır.
 

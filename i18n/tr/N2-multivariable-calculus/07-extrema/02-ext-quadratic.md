@@ -16,7 +16,7 @@ Simetrik bir $n \times n$ $A$ matrisi $Q(\mathbf{h}) = \mathbf{h}^{\mathsf T} A 
 
 A1 birkaç test verir (@thm:positive-definite-tests). Simetrik bir matris, ancak ve ancak bütün özdeğerleri pozitifse pozitif tanımlıdır. Aynı şekilde, ancak ve ancak bütün öncü minörleri $\det A_1, \dots, \det A_n$ pozitifse pozitif tanımlıdır. Burada $A_k$, $A$'nın sol üst $k \times k$ bloğudur. Spektral teorem (@thm:spectral-real) gereğince $A$'nın, gerçek $\lambda_1, \dots, \lambda_n$ özdeğerlerine karşılık gelen ortonormal bir $\mathbf{q}_1, \dots, \mathbf{q}_n$ özvektör tabanı vardır. $\mathbf{h} = c_1 \mathbf{q}_1 + \dots + c_n \mathbf{q}_n$ ise şu olur:
 $$ \mathbf{h}^{\mathsf T} A \mathbf{h} = \lambda_1 c_1^2 + \dots + \lambda_n c_n^2 . $$ {#eq:ext-form-eigen}
-Yani $A$'nın türünü özdeğerlerin işaretleri belirler. Bütün $\lambda_i > 0$ ise pozitif tanımlıdır, bütün $\lambda_i < 0$ ise negatif tanımlıdır, bazı $\lambda_i > 0$ ve bazı $\lambda_j < 0$ ise belirsizdir. $\lambda_i$ değerlerinin hepsi aynı işaretteyse ve bazı $\lambda_i = 0$ ise yarı tanımlıdır ama tanımlı değildir. Negatif tanımlı bir matriste öncü minörlerin işareti, $\det A_1 < 0$ ile başlayarak değişir (@pit:sym-minors-negative).
+Yani $A$'nın türünü özdeğerlerin işaretleri belirler. Bütün $\lambda_i > 0$ ise pozitif tanımlıdır, bütün $\lambda_i < 0$ ise negatif tanımlıdır, bazı $\lambda_i > 0$ ve bazı $\lambda_j < 0$ ise belirsizdir. $\lambda_i$ değerlerinin hepsi aynı işaretteyse ve bazı $\lambda_i = 0$ ise yarı tanımlıdır ama tanımlı değildir. Negatif tanımlı bir matriste öncü minörlerin işaretleri, $\det A_1 < 0$ ile başlayarak dönüşümlü olarak değişir (@pit:sym-minors-negative).
 
 ## Düzgün bir sınır
 

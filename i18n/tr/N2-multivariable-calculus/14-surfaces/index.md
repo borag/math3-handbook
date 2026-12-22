@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - grafikleri, küreleri, silindirleri, konileri, simitleri ve dönel yüzeyleri parametrize etmek ve bir parametrizasyonun regüler olup olmadığına karar vermek;
 - parametrize bir yüzeyin $\mathbf{r}_u \times \mathbf{r}_v$ normal vektörünü ve teğet düzlemini hesaplamak;
 - bir yüzeyin alanını hesaplamak ve içine çizilen çokyüzlülerin neden alanı tanımlamadığını açıklamak;
-- ince bir kabuğun kütlesi ve kütle merkezi gibi fonksiyonların yüzey integrallerini hesaplamak;
+- fonksiyonların, ince bir kabuğun kütlesi ve kütle merkezi gibi yüzey integrallerini hesaplamak;
 - bir yüzeyi yönlendirmek, bir vektör alanının ondan akısını hesaplamak ve Möbius şeridinin neden yönlendirilemediğini açıklamak;
 - alanın ve akının parametrizasyona bağlı olmadığını ispatlamak.
 

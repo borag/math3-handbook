@@ -42,7 +42,7 @@ kuvvetiyle çeker. Burada $G$ kütle çekimi sabitidir. Bu, $\mathbb{R}^3 \setmi
 
 ## Akış çizgileri
 
-Nehre küçük bir mantar bırakın. Mantar akıntıyla birlikte hareket eder, yani her anda hızı, alanın mantarın bulunduğu konumdaki vektörüdür.
+Nehre küçük bir mantar tıpa bırakın. Mantar akıntıyla birlikte hareket eder, yani her anda hızı, alanın mantarın bulunduğu konumdaki vektörüdür.
 
 ::: definition def:flow-line (Akış çizgisi)
 $\mathbf{F}$, $U$ üzerinde bir vektör alanı olsun. $\mathbf{F}$'nin bir **akış çizgisi** (flow line), açık bir $I$ aralığı üzerinde $C^1$ sınıfından bir $\boldsymbol{\gamma} \colon I \to U$ eğrisidir ve şu eşitliği sağlar:
@@ -64,7 +64,7 @@ $\mathbf{F} = (x, -y)$ için sistem $x' = x$, $y' = -y$ olur ve çözümler $x(t
 İki alanın akış çizgileri; alanın okları gri çizilmiştir. (a) Dönme alanında akış çizgileri, saat yönünün tersine dolaşılan çemberlerdir. (b) $(x, -y)$ alanında akış çizgileri, $xy = c$ hiperbollerinin parçaları ve dört yarı eksendir. Ok uçları hareketin yönünü gösterir. Orijinde iki alan da 0'dır ve oradan geçen akış çizgisi orada kalır.
 :::
 
-Bir $\nabla f$ gradyan alanının akış çizgileri, $f$'nin en dik çıkış eğrileridir. Böyle bir eğri boyunca zincir kuralına göre $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ olur, yani $f$ akış çizgisi boyunca artar.
+Bir $\nabla f$ gradyan alanının akış çizgileri, $f$'nin en dik artış eğrileridir. Böyle bir eğri boyunca zincir kuralına göre $(f \circ \boldsymbol{\gamma})'(t) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \ge 0$ olur, yani $f$ akış çizgisi boyunca artar.
 
 ::: remark rem:li-flow-existence (Akış çizgileri var mıdır?)
 $C^1$ sınıfından bir alan için her noktadan bir akış çizgisi geçer ve aynı anda aynı noktadan geçen iki akış çizgisi çakışır. Bu, diferansiyel denklemlere ilişkin Picard ve Lindelöf teoremidir ve bu bölümün kapsamı dışındadır. Biz onu kullanmıyoruz: bu bölümde akış çizgileri bir alanı görmemize yardım eder ve her örnekte onları bir formülle buluruz.

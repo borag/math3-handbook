@@ -38,7 +38,7 @@ $$ \nabla f(\mathbf{a}) = \lambda_1 \nabla g_1(\mathbf{a}) + \dots + \lambda_m \
 ::: proof
 $m = n$ ise $n$ tane bağımsız gradyan $\mathbb{R}^n$ için bir taban oluşturur ve önerme açıktır. O hâlde $m < n$ ve $M = D\mathbf{g}(\mathbf{a})$ olsun. $M$ matrisinin sıfır uzayı $N(M)$ içindeki her $\mathbf{v}$ için @lem:lag-tangent-curves, $S$ içinde $\mathbf{a}$ noktasından geçen ve hız vektörü $\mathbf{v}$ olan bir eğri verir. @prop:lag-curve-velocity ise $\nabla f(\mathbf{a}) \cdot \mathbf{v} = 0$ sonucunu verir. Demek ki $\nabla f(\mathbf{a})$, $N(M)^\perp$ içindedir.
 
-@prop:fundamental-orthogonality gereğince $N(M) = C(M^T)^\perp$ ve @thm:complement gereğince $N(M)^\perp = (C(M^T)^\perp)^\perp = C(M^T)$ olur. $C(M^T)$ sütun uzayı, $M$ matrisinin satırlarının, yani $\nabla g_i(\mathbf{a})$ gradyanlarının doğrusal birleşimlerinin kümesidir. Böylece $\nabla f(\mathbf{a})$ böyle bir birleşimdir; @eq:lag-several-rule eşitliğinin söylediği de budur. Gradyanlar bağımsız olduğu için $\lambda_i$ sayıları tek türlü belirlidir.
+@prop:fundamental-orthogonality gereğince $N(M) = C(M^T)^\perp$ ve @thm:complement gereğince $N(M)^\perp = (C(M^T)^\perp)^\perp = C(M^T)$ olur. $C(M^T)$ sütun uzayı, $M$ matrisinin satırlarının, yani $\nabla g_i(\mathbf{a})$ gradyanlarının doğrusal bileşimlerinin kümesidir. Böylece $\nabla f(\mathbf{a})$ böyle bir bileşimdir; @eq:lag-several-rule eşitliğinin söylediği de budur. Gradyanlar bağımsız olduğu için $\lambda_i$ sayıları tek türlü belirlidir.
 :::
 
 ::: lean thm:lagrange-several-constraints
@@ -63,7 +63,7 @@ En yüksek noktada $z = 1 + \sqrt2 \approx 2.414$, en alçak noktada $z = 1 - \s
 :::
 
 ::: figure fig:lag-two-constraints {fig=n2-two-constraints width=0.6}
-$x^2 + y^2 = 1$ silindiri ve $x + y + z = 1$ düzlemi bir elips boyunca kesişir. Elipsin en yüksek ve en alçak noktaları $x = y$ köşegeninin üzerindedir; orada yüksekliğin $(0, 0, 1)$ gradyanı, silindirin ve düzlemin normallerinin bir birleşimidir.
+$x^2 + y^2 = 1$ silindiri ve $x + y + z = 1$ düzlemi bir elips boyunca kesişir. Elipsin en yüksek ve en alçak noktaları $x = y$ köşegeninin üzerindedir; orada yüksekliğin $(0, 0, 1)$ gradyanı, silindirin ve düzlemin normallerinin bir bileşimidir.
 :::
 
 Bu örneği çözmenin ikinci yolu, $f$ içine $z = 1 - x - y$ yazmaktır. Problem, tek kısıtla, $x^2 + y^2 = 1$ çemberi üzerinde $1 - x - y$ ifadesinin en büyük değerini bulmaya dönüşür. Bir kısıtı bu biçimde ortadan kaldırmak, kısıt kolayca çözülebildiğinde işe yarar; kolay çözülemediğinde aynı işi çarpanlar görür.

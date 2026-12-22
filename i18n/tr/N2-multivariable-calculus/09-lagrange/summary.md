@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Kısıtlı ekstremum, $f$ fonksiyonunun bir $S$ kümesinin noktaları arasındaki en büyük ya da en küçük değeridir. $S$ çoğu zaman bir $\{g = c\}$ düzey kümesidir (@def:constrained-extremum). Böyle bir noktada $f$'nin gradyanının sıfır olması gerekmez ama gradyan, $S$ içinde o noktadan geçen her eğrinin hız vektörüne ortogonaldir (@prop:lag-curve-velocity).
+- Kısıtlı ekstremum, $f$ fonksiyonunun bir $S$ kümesinin noktaları arasındaki en büyük ya da en küçük değeridir. $S$ çoğu zaman bir $\{g = c\}$ düzey kümesidir (@def:constrained-extremum). Böyle bir noktada $f$'nin gradyanı sıfır olmak zorunda değildir ama gradyan, $S$ içinde o noktadan geçen her eğrinin hız vektörüne ortogonaldir (@prop:lag-curve-velocity).
 - $f$ fonksiyonunun $\{g = c\}$ üzerinde $\mathbf{a}$ noktasında yerel bir ekstremumu varsa ve $\nabla g(\mathbf{a}) \ne \mathbf{0}$ ise, bir $\lambda$ sayısı için $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$ olur. Bu $\lambda$ sayısına Lagrange çarpanı denir (@thm:lagrange-one-constraint, @def:lagrange-multiplier). İspat, düzey kümesini kapalı fonksiyon teoremiyle bir grafik olarak yazar.
 - Adaylar, $L = f - \lambda (g - c)$ Lagrange fonksiyonunun kritik noktaları ile $\nabla g = \mathbf{0}$ olan noktalardır. Kural ikinci tür noktaları aday olarak vermez, oysa bu noktalar uç nokta olabilir (@pit:lag-degenerate).
 - Gradyanları $\mathbf{a}$ noktasında doğrusal bağımsız olan $m$ kısıt varsa, $\nabla f(\mathbf{a})$ bu $m$ gradyanın bir bileşimidir (@thm:lagrange-several-constraints). İspat, $\nabla f(\mathbf{a})$ vektörünün $D\mathbf{g}(\mathbf{a})$ matrisinin sıfır uzayına ortogonal olduğunu, dolayısıyla satır uzayında yer aldığını gösterir.

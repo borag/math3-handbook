@@ -29,10 +29,10 @@ Bu, üç adımlı bir yöntem verir.
 
 1\. adımda kritik noktaları sınıflandırmanız gerekmez: işi 3. adımdaki karşılaştırma yapar.
 
-::: example ex:ext-disc (Kapalı daire üzerinde bir fonksiyon)
-$f(x, y) = x^2 + 2y^2 - x$ fonksiyonunu $K = \{x^2 + y^2 \le 1\}$ kapalı birim dairesi üzerinde inceleyin.
+::: example ex:ext-disc (Kapalı disk üzerinde bir fonksiyon)
+$f(x, y) = x^2 + 2y^2 - x$ fonksiyonunu $K = \{x^2 + y^2 \le 1\}$ kapalı birim diski üzerinde inceleyin.
 
-*İç.* $(2x - 1, \ 4y)$ gradyanı yalnızca açık dairenin içinde kalan $(\tfrac12, 0)$ noktasında sıfırdır. Orada $f = \tfrac14 - \tfrac12 = -\tfrac14$ olur.
+*İç.* $(2x - 1, \ 4y)$ gradyanı yalnızca açık diskin içinde kalan $(\tfrac12, 0)$ noktasında sıfırdır. Orada $f = \tfrac14 - \tfrac12 = -\tfrac14$ olur.
 
 *Sınır.* Çember üzerinde $x = \cos\theta$ ve $y = \sin\theta$ olduğundan şu olur:
 $$ f = \cos^2\theta + 2\sin^2\theta - \cos\theta = 2 - \cos^2\theta - \cos\theta . $$
@@ -42,10 +42,10 @@ $c = \cos\theta \in [-1, 1]$ alınırsa bu $p(c) = 2 - c^2 - c$ olur. Türevi $-
 :::
 
 ::: figure fig:ext-compact-extrema {fig=n2-compact-extrema width=0.95}
-$x^2 + 2y^2 - x$ fonksiyonu kapalı birim daire üzerinde. (a) Yüksekliği $1/2$ ile ölçeklenmiş grafik ve sınır eğrisi. $-\tfrac14$ minimumu bir iç noktadadır, $\tfrac94$ maksimumu ise sınırın iki noktasındadır. (b) Düzey eğrileri $(\tfrac12, 0)$ çevresinde elipslerdir. Kesikli çizgiyle gösterilen $f = \tfrac94$ elipsi çembere maksimumun iki noktasında değer.
+$x^2 + 2y^2 - x$ fonksiyonu kapalı birim disk üzerinde. (a) Yüksekliği $1/2$ ile ölçeklenmiş grafik ve sınır eğrisi. $-\tfrac14$ minimumu bir iç noktadadır, $\tfrac94$ maksimumu ise sınırın iki noktasındadır. (b) Düzey eğrileri $(\tfrac12, 0)$ çevresinde elipslerdir. Kesikli çizgiyle gösterilen $f = \tfrac94$ elipsi çembere maksimumun iki noktasında değer.
 :::
 
-Maksimum noktasında gradyan sıfır değildir: $(-\tfrac12, \tfrac{\sqrt3}{2})$ noktasında gradyan $(-2, 2\sqrt3)$'tür ve yarıçap boyunca daireden dışarı doğru bakar. Bölüm 9 bu gözlemi Lagrange çarpanları yöntemine dönüştürür.
+Maksimum noktasında gradyan sıfır değildir: $(-\tfrac12, \tfrac{\sqrt3}{2})$ noktasında gradyan $(-2, 2\sqrt3)$'tür ve yarıçap boyunca diskten dışarı doğru bakar. Bölüm 9 bu gözlemi Lagrange çarpanları yöntemine dönüştürür.
 
 ## Koersif fonksiyonlar
 
@@ -71,13 +71,13 @@ $f(x, y) = x^4 + y^4 - 4xy$ olsun. $r = \lVert (x, y) \rVert$ olsun. $(a + b)^2 
 Kritik noktalar $4x^3 - 4y = 0$ ve $4y^3 - 4x = 0$ denklemlerini sağlar. Yani $y = x^3$ ve $x = y^3 = x^9$ olur, bu da $x = 0$ ya da $x^8 = 1$ verir, yani $x \in \{0, 1, -1\}$. Kritik noktalar $(0, 0)$, $(1, 1)$ ve $(-1, -1)$'dir ve değerleri $0$, $-2$ ve $-2$'dir. @prop:ext-coercive-min gereğince global minimum, $(1, 1)$ ve $(-1, -1)$ noktalarında alınan $-2$'dir. Orijinde Hesse matrisi $\begin{bmatrix} 0 & -4 \\ -4 & 0 \end{bmatrix}$'dir ve $D = -16 < 0$ olur, bu yüzden orijin iki minimumun arasında bir eyer noktasıdır.
 :::
 
-Aynı fikir, $f$ sınırının yakınında büyüyorsa açık bir kümede de işe yarar.
+Aynı fikir, $f$ kümenin sınırının yakınında büyüyorsa, açık bir kümede de işe yarar.
 
 ::: example ex:ext-box-global (Kutu, bir kez daha)
 @ex:ext-box örneğindeki $S(x, y) = xy + 64/x + 64/y$ yüzeyi $x, y > 0$ açık bölgesinde tanımlıdır. $K = [1, 48]^2$ olsun. $K$'nin dışında $S > 48$ olur. Gerçekten, $x < 1$ ise $64/x > 64$ olur ve aynısı $y$ için de geçerlidir. $x, y \ge 1$ ve $x > 48$ ise $xy > 48$ olur ve aynısı $y$ için de geçerlidir. $K$'nin sınırında, yani $x$ ya da $y$ 1 veya 48 iken, aynı eşitsizlikler orada da $S > 48$ verir. $K$ karesi kompakttır, bu yüzden $S$ onun üzerinde bir en küçük değer alır ve bu değer en çok $S(4, 4) = 48$'dir. Yani en küçük değer $\partial K$ üzerinde değildir ve @prop:ext-candidates gereğince bir kritik noktadadır. Tek kritik nokta $(4, 4)$'tür. Böylece $S(4, 4) = 48$, $K$ üzerindeki en küçük değerdir ve $K$'nin dışında $S > 48$ olduğundan global minimumdur.
 :::
 
 ::: check chk:ext-compact
-1. $f(x, y) = x + y$ fonksiyonunun kapalı birim daire üzerindeki en büyük ve en küçük değerini bulun.
+1. $f(x, y) = x + y$ fonksiyonunun kapalı birim disk üzerindeki en büyük ve en küçük değerini bulun.
 2. $f(x, y) = x^2 - y^2$ koersif midir? $x^2 + y^2 - 10x$ koersif midir?
 :::

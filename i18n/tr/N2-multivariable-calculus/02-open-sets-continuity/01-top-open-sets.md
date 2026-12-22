@@ -14,7 +14,7 @@ $$ B(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \math
 **kapalı yuvar** (closed ball) ise $\overline{B}(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \mathbf{a} \rVert \le r \}$ kümesidir.
 :::
 
-$\mathbb{R}$ içinde $B(a, r)$ açık yuvarı $(a - r, a + r)$ aralığıdır. $\mathbb{R}^2$ içinde çemberi olmayan bir daire, $\mathbb{R}^3$ içinde de küresi olmayan dolu bir yuvardır. Tanım Öklid normunu kullanır. Maksimum normunun bir yuvarı bir kare ya da bir küptür ve @thm:norms-equivalent gereğince bir normun her yuvarı, öbür normun aynı merkezli bir yuvarını içerir. Bu yüzden bu bölümün, bir kümenin içinde yalnızca bir yuvar bulunmasını isteyen bütün kavramları $\mathbb{R}^n$ üzerindeki her norm için aynıdır.
+$\mathbb{R}$ içinde $B(a, r)$ açık yuvarı $(a - r, a + r)$ aralığıdır. $\mathbb{R}^2$ içinde çemberi olmayan bir disk, $\mathbb{R}^3$ içinde de küresi olmayan dolu bir yuvardır. Tanım Öklid normunu kullanır. Maksimum normunun bir yuvarı bir kare ya da bir küptür ve @thm:norms-equivalent gereğince bir normun her yuvarı, öbür normun aynı merkezli bir yuvarını içerir. Bu yüzden bu bölümün, bir kümenin içinde bir yuvar bulunmasından başka bir şey istemeyen bütün kavramları $\mathbb{R}^n$ üzerindeki her norm için aynıdır.
 
 ::: definition def:open-set (Açık küme)
 Her $\mathbf{a} \in U$ için $B(\mathbf{a}, r) \subseteq U$ olacak biçimde bir $r > 0$ varsa $U \subseteq \mathbb{R}^n$ kümesine **açık** (open) denir.
@@ -24,7 +24,7 @@ Her $\mathbf{a} \in U$ için $B(\mathbf{a}, r) \subseteq U$ olacak biçimde bir 
 Tümleyeni $\mathbb{R}^n \setminus F$ açık olan $F \subseteq \mathbb{R}^n$ kümesine **kapalı** (closed) denir.
 :::
 
-$r$ yarıçapı noktaya bağlı olabilir. Açık bir dairenin kenarına yakın yerlerde yarıçap küçük olmalıdır ama hiçbir zaman 0 olmaz.
+$r$ yarıçapı noktaya bağlı olabilir. Açık bir diskin kenarına yakın yerlerde yarıçap küçük olmalıdır ama hiçbir zaman 0 olmaz.
 
 ::: proposition prop:top-balls-open (Açık yuvarlar açıktır, kapalı yuvarlar kapalıdır)
 Her $\mathbf{a} \in \mathbb{R}^n$ ve $r > 0$ için $B(\mathbf{a}, r)$ yuvarı açık, $\overline{B}(\mathbf{a}, r)$ yuvarı kapalıdır.
@@ -82,10 +82,10 @@ $A \subseteq \mathbb{R}^n$ kümesinin **sınır**ı (boundary) $\partial A = \ov
 :::
 
 ::: figure fig:top-interior-boundary {fig=n2-interior-boundary width=0.6}
-Düzlemde bir $A$ kümesi ve üç nokta. $\mathbf{a}$ iç noktası çevresindeki küçük bir daire $A$ içinde kalır. $\mathbf{b}$ sınır noktası çevresindeki her daire hem $A$ ile hem tümleyeniyle kesişir. $\mathbf{c}$ noktası çevresindeki küçük bir daire $A$ ile kesişmez, bu yüzden $\mathbf{c}$ kapanışta değildir.
+Düzlemde bir $A$ kümesi ve üç nokta. $\mathbf{a}$ iç noktası çevresindeki küçük bir disk $A$ içinde kalır. $\mathbf{b}$ sınır noktası çevresindeki her disk hem $A$ ile hem tümleyeniyle kesişir. $\mathbf{c}$ noktası çevresindeki küçük bir disk $A$ ile kesişmez, bu yüzden $\mathbf{c}$ kapanışta değildir.
 :::
 
-Düzlemin $D = B(\mathbf{0}, 1)$ açık birim dairesi için $\operatorname{int} D = D$ olur, kapanış $\overline{B}(\mathbf{0}, 1)$ kapalı dairesidir ve sınır birim çemberdir. Kapalı dairenin içi, kapanışı ve sınırı da bunlarla aynıdır. Bir kümenin sınırı büyük de olabilir. $A$, düzlemde iki koordinatı da rasyonel olan noktaların kümesi olsun. Rasyonel sayıların yoğunluğu (@thm:reals-rationals-dense) gereğince her yuvar hem $A$'nın noktalarını hem $A$'da olmayan noktaları içerir. Böylece $\operatorname{int} A = \varnothing$, $\overline{A} = \mathbb{R}^2$ ve $\partial A = \mathbb{R}^2$ olur.
+Düzlemin $D = B(\mathbf{0}, 1)$ açık birim diski için $\operatorname{int} D = D$ olur, kapanış $\overline{B}(\mathbf{0}, 1)$ kapalı diskidir ve sınır birim çemberdir. Kapalı diskin içi, kapanışı ve sınırı da bunlarla aynıdır. Bir kümenin sınırı büyük de olabilir. $A$, düzlemde iki koordinatı da rasyonel olan noktaların kümesi olsun. Rasyonel sayıların yoğunluğu (@thm:reals-rationals-dense) gereğince her yuvar hem $A$'nın noktalarını hem $A$'da olmayan noktaları içerir. Böylece $\operatorname{int} A = \varnothing$, $\overline{A} = \mathbb{R}^2$ ve $\partial A = \mathbb{R}^2$ olur.
 
 ::: proposition prop:top-interior-closure (İç ve kapanış)
 $A \subseteq \mathbb{R}^n$ olsun. O zaman:

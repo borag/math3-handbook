@@ -27,14 +27,14 @@ Tanım, her $i$ için $\int_D (x_i - \bar x_i) \rho(\mathbf{x}) \, d\mathbf{x} =
 
 Simetri işi kolaylaştırır. $D$ ve $\rho$'nun $x_1 \mapsto -x_1$ yansımasında değişmediğini varsayın. O zaman $\mathbf{x}$ noktasının ve ayna noktasının $\int_D x_1 \rho$ integraline katkıları birbirini götürür, bu yüzden $\bar x_1 = 0$ olur. İkinci türden bir bölge için bu, tek fonksiyonların $[-q, q]$ üzerindeki integralinin 0 olması gerçeğinin iç integrale uygulanmasıdır.
 
-::: example ex:mult-half-disc (Yarım dairenin merkezi)
-$D = \{(x, y) : x^2 + y^2 \le 1, \ y \ge 0\}$ bölgesini sabit 1 yoğunluğuyla alın. Alanı, birim dairenin alanının yarısı olan $\pi/2$'dir. $x \mapsto -x$ altında simetriktir, bu yüzden $\bar x = 0$ olur. Bölge, $g = 0$ ve $h(x) = \sqrt{1 - x^2}$ ile birinci türdendir, dolayısıyla
+::: example ex:mult-half-disc (Yarım diskin merkezi)
+$D = \{(x, y) : x^2 + y^2 \le 1, \ y \ge 0\}$ bölgesini sabit 1 yoğunluğuyla alın. Alanı, birim diskin alanının yarısı olan $\pi/2$'dir. $x \mapsto -x$ altında simetriktir, bu yüzden $\bar x = 0$ olur. Bölge, $g = 0$ ve $h(x) = \sqrt{1 - x^2}$ ile birinci türdendir, dolayısıyla
 $$ \iint_D y \, dA = \int_{-1}^1 \Big( \int_0^{\sqrt{1 - x^2}} y \, dy \Big) dx = \int_{-1}^1 \frac{1 - x^2}{2} \, dx = \frac23 . $$
-Buradan $\bar y = \frac{2/3}{\pi/2} = \frac{4}{3\pi} \approx 0.424$ bulunur. Ağırlık merkezi, yarım dairenin orta yüksekliği olan $\frac12$'in altındadır, çünkü @fig:mult-centre-of-mass ile gösterildiği gibi yarım daire alt kısımda daha geniştir.
+Buradan $\bar y = \frac{2/3}{\pi/2} = \frac{4}{3\pi} \approx 0.424$ bulunur. Ağırlık merkezi, yarım diskin orta yüksekliği olan $\frac12$'nin altındadır, çünkü @fig:mult-centre-of-mass ile gösterildiği gibi yarım disk alt kısımda daha geniştir.
 :::
 
 ::: figure fig:mult-centre-of-mass {fig=n2-centre-of-mass width=0.5}
-$x^2 + y^2 \le 1$, $y \ge 0$ yarım dairesi ve ağırlık merkezi $(0, 4/(3\pi)) \approx (0, 0.424)$. Bu biçimdeki bir levha, kesik çizgi boyunca bir bıçak sırtında dengede durur.
+$x^2 + y^2 \le 1$, $y \ge 0$ yarım diski ve ağırlık merkezi $(0, 4/(3\pi)) \approx (0, 0.424)$. Bu biçimdeki bir levha, kesik çizgi boyunca bir bıçak sırtında dengede durur.
 :::
 
 ## Eylemsizlik momentleri

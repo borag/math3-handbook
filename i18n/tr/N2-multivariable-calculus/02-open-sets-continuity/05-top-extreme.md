@@ -30,7 +30,7 @@ Bölüm 1'deki @exr:rn-norms-compact alıştırması küreyi aynı biçimde kull
 @thm:extreme-value-rn teoremindeki iki koşulun ikisi de gereklidir. @fig:top-compact-not içindeki resim, bunlardan biri olmadığında neyin bozulduğunu gösterir.
 
 ::: figure fig:top-compact-not {fig=n2-compact-not width=0.9}
-En büyük değeri olmayan iki sürekli fonksiyon. (a) Sınırlı olmayan $\{(x, y) : x \ge 0, \ 0 \le y \le 1\}$ kapalı şeridi üzerinde $x / (1 + x)$ fonksiyonu, işaretli noktalarda $1/2, 2/3, 3/4, 4/5$ değerlerini alır. Değerleri sağa doğru uzaklaştıkça 1'e yaklaşır ama hiçbir zaman 1'e ulaşmaz. (b) Kapalı olmayan açık birim daire üzerinde $f(x, y) = x$ fonksiyonu sınırın $(1, 0)$ noktası yakınında 1'e yakın değerler alır, ama bu nokta dairede değildir.
+En büyük değeri olmayan iki sürekli fonksiyon. (a) Sınırlı olmayan $\{(x, y) : x \ge 0, \ 0 \le y \le 1\}$ kapalı şeridi üzerinde $x / (1 + x)$ fonksiyonu, işaretli noktalarda $1/2, 2/3, 3/4, 4/5$ değerlerini alır. Değerleri sağa doğru uzaklaştıkça 1'e yaklaşır ama hiçbir zaman 1'e ulaşmaz. (b) Kapalı olmayan açık birim disk üzerinde $f(x, y) = x$ fonksiyonu sınırın $(1, 0)$ noktası yakınında 1'e yakın değerler alır, ama bu nokta diskte değildir.
 :::
 
 ## Düzgün süreklilik

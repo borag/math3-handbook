@@ -65,7 +65,7 @@ $k$ sayısı [işaretli eğrilik]{.idx}tir ve $\kappa = |k|$ olur. Eğrinin sola
 Araba ve gemi eğrileri tasarlayanlar eğriliği bir tarak olarak çizer: @fig:cur-curvature-comb içindeki resimde olduğu gibi, eğrinin birçok noktasından normal boyunca dışarı, uzunluğu $|k|$ ile orantılı bir diş çıkar. Dişlerin taraf değiştirdiği yerde eğrinin bir büküm noktası vardır. Dişlerin uzunluğundaki bir sıçrama eğrilikteki bir sıçramayı gösterir ve göz bu sıçramayı cilalı bir yüzeyin yansımalarında bir kusur olarak görür.
 
 ::: figure fig:cur-curvature-comb {fig=n2-curvature-comb width=0.9}
-$-1.3 \le x \le 1.3$ için $y = x^3 - x$ eğrisinin eğrilik tarağı. Her diş eğri üzerinde başlar ve $\boldsymbol{\gamma} - 0.1\,k\,J\mathbf{T}$ noktasında biter. Böylece uzunluğu $0.1\,|k|$ olur ve eğrinin büküldüğü tarafın tersine bakar. Dişler $(0, 0)$ büküm noktasında taraf değiştirir ve $x = \pm 1/\sqrt{3}$ noktalarındaki iki bükümün yakınında en uzundur.
+$-1.3 \le x \le 1.3$ için $y = x^3 - x$ eğrisinin eğrilik tarağı. Her diş eğri üzerinde başlar ve $\boldsymbol{\gamma} - 0.1\,k\,J\mathbf{T}$ noktasında biter. Böylece uzunluğu $0.1\,|k|$ olur ve eğrinin büküldüğü tarafın tersine bakar. Dişler $(0, 0)$ büküm noktasında taraf değiştirir ve $x = \pm 1/\sqrt{3}$ noktalarındaki iki dönemecin yakınında en uzundur.
 :::
 
 Bir eğriye bir noktada en iyi uyan çemberin orada teğeti ve eğriliği eğrininkilerle aynıdır ve bu çember eğrinin büküldüğü tarafta yer alır.

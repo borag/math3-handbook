@@ -33,7 +33,7 @@ $\lVert \cdot \rVert_\infty$ ve $\lVert \cdot \rVert_1$ fonksiyonları $\mathbb{
 İkisi de $|x_i| \ge 0$ sayılarının toplamı ya da maksimumudur ve ikisi de yalnızca her $x_i$ sıfır iken sıfırdır. $|c x_i| = |c| \, |x_i|$ olduğundan ikisi de 2. kuralı sağlar. 3. kural için N1'deki üçgen eşitsizliği her $i$ için $|x_i + y_i| \le |x_i| + |y_i|$ verir. $i$ üzerinden toplamak $\lVert \mathbf{x} + \mathbf{y} \rVert_1 \le \lVert \mathbf{x} \rVert_1 + \lVert \mathbf{y} \rVert_1$ verir. Maksimum normu için her $i$ için $|x_i| + |y_i| \le \lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$ olduğundan, en büyük $|x_i + y_i|$ en çok $\lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$ olur.
 :::
 
-Bir $\nu$ normunun [birim yuvar]{.idx}ı $\{\mathbf{x} : \nu(\mathbf{x}) \le 1\}$ kümesidir. @fig:rn-unit-balls içindeki resim düzlemdeki üç birim yuvarı gösterir: 1-normu için köşesi üzerinde duran bir kare, Öklid normu için bir daire ve maksimum normu için bir kare. $\mathbb{R}^3$ içinde bunlar bir sekizyüzlü, içi dolu bir küre ve bir küptür. Her birim yuvar orijine göre simetriktir ve iki noktasıyla birlikte aralarındaki doğru parçasını da içerir. @exr:rn-minkowski alıştırması bu özelliklerin normların birim yuvarlarını karakterize ettiğini gösterir.
+Bir $\nu$ normunun [birim yuvar]{.idx}ı $\{\mathbf{x} : \nu(\mathbf{x}) \le 1\}$ kümesidir. @fig:rn-unit-balls içindeki resim düzlemdeki üç birim yuvarı gösterir: 1-normu için köşesi üzerinde duran bir kare, Öklid normu için bir disk ve maksimum normu için bir kare. $\mathbb{R}^3$ içinde bunlar bir sekizyüzlü, içi dolu bir küre ve bir küptür. Her birim yuvar orijine göre simetriktir ve iki noktasıyla birlikte aralarındaki doğru parçasını da içerir. @exr:rn-minkowski alıştırması bu özelliklerin normların birim yuvarlarını karakterize ettiğini gösterir.
 
 ## Normları karşılaştırmak
 
@@ -58,7 +58,7 @@ $$ c \, \mu(\mathbf{x}) \le \nu(\mathbf{x}) \le C \, \mu(\mathbf{x}) \quad \text
 Yuvarlar açısından, $\nu(\mathbf{x}) \le C \mu(\mathbf{x})$ eşitsizliği, $\mu(\mathbf{x}) \le r/C$ yuvarının $\nu(\mathbf{x}) \le r$ yuvarının içinde kaldığını söyler. Yani denk normların yuvarları, @fig:rn-norm-equivalence içindeki gibi iç içedir: bir normun her yuvarı, öbür normun aynı merkezli bir yuvarını içerir ve bir başkasının içinde kalır. @prop:rn-norm-inequalities gereğince maksimum normu, Öklid normu ve 1-normu birbirine denktir.
 
 ::: figure fig:rn-norm-equivalence {fig=n2-norm-equivalence width=0.55}
-Öklid birim dairesi, maksimum normunun iki yuvarı arasında kalır: dışta $\lVert \mathbf{x} \rVert_\infty \le 1$ karesi, içte $\lVert \mathbf{x} \rVert_\infty \le 1/\sqrt 2$ karesi. Bunlar, düzlemdeki $\lVert \mathbf{x} \rVert_\infty \le \lVert \mathbf{x} \rVert \le \sqrt 2 \, \lVert \mathbf{x} \rVert_\infty$ eşitsizliklerinin yuvar olarak çizilmiş hâlidir.
+Öklid birim diski, maksimum normunun iki yuvarı arasında kalır: dışta $\lVert \mathbf{x} \rVert_\infty \le 1$ karesi, içte $\lVert \mathbf{x} \rVert_\infty \le 1/\sqrt 2$ karesi. Bunlar, düzlemdeki $\lVert \mathbf{x} \rVert_\infty \le \lVert \mathbf{x} \rVert \le \sqrt 2 \, \lVert \mathbf{x} \rVert_\infty$ eşitsizliklerinin yuvar olarak çizilmiş hâlidir.
 :::
 
 ::: theorem thm:norms-equivalent ($\mathbb{R}^n$ üzerindeki bütün normlar denktir)
@@ -70,7 +70,7 @@ Bu bağıntı simetrik ve geçişkendir: $c\mu \le \nu \le C\mu$ eşitsizliğind
 $$ \nu(\mathbf{x}) \le \sum_{i=1}^{n} |x_i| \, \nu(\mathbf{e}_i) \le \lVert \mathbf{x} \rVert \, \Big( \sum_{i=1}^{n} \nu(\mathbf{e}_i)^2 \Big)^{1/2} = C \lVert \mathbf{x} \rVert . $$
 Bu, $C > 0$ olan üst sınırdır.
 
-Alt sınır için çelişki yoluyla ilerleriz. Her $\mathbf{x}$ için $c \lVert \mathbf{x} \rVert \le \nu(\mathbf{x})$ eşitsizliğini sağlayan hiçbir $c > 0$ olmadığını varsayalım. O zaman her $k \ge 1$ için $\nu(\mathbf{y}_k) < \lVert \mathbf{y}_k \rVert / k$ olan bir $\mathbf{y}_k$ vektörü vardır. Bu durumda $\mathbf{y}_k \ne \mathbf{0}$ olur ve $\mathbf{x}_k = \mathbf{y}_k / \lVert \mathbf{y}_k \rVert$ için $\lVert \mathbf{x}_k \rVert = 1$ ve $\nu(\mathbf{x}_k) < 1/k$ olur.
+Alt sınır için çelişki yoluyla ilerleriz. $c \lVert \mathbf{x} \rVert \le \nu(\mathbf{x})$ eşitsizliğini bütün $\mathbf{x}$ vektörleri için birden sağlayan hiçbir $c > 0$ olmadığını varsayalım. O zaman her $k \ge 1$ için $\nu(\mathbf{y}_k) < \lVert \mathbf{y}_k \rVert / k$ olan bir $\mathbf{y}_k$ vektörü vardır. Bu durumda $\mathbf{y}_k \ne \mathbf{0}$ olur ve $\mathbf{x}_k = \mathbf{y}_k / \lVert \mathbf{y}_k \rVert$ için $\lVert \mathbf{x}_k \rVert = 1$ ve $\nu(\mathbf{x}_k) < 1/k$ olur.
 
 @eq:rn-coordinate-bound gereğince $\mathbf{x}_k$ vektörünün her koordinatı $[-1, 1]$ aralığındadır. Bolzano-Weierstrass teoremi (@thm:bolzano-weierstrass) gereğince birinci koordinatların yakınsak bir alt dizisi vardır. Bu alt dizi boyunca ikinci koordinatların yakınsak bir alt dizisi vardır ve böyle devam eder. $n$ adım sonra, bütün koordinatları yakınsayan bir $(\mathbf{x}_{k_j})$ alt dizisi elde ederiz. Limitlerin oluşturduğu nokta $\mathbf{a}$ olsun. Her $|x_{k_j, i} - a_i|$ 0'a yakınsar, bu yüzden $\lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert \le \sqrt n \, \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert_\infty$ de 0'a yakınsar.
 
@@ -87,7 +87,7 @@ Alt dizilerle yapılan adım, $\mathbb{R}^n$ içindeki Bolzano-Weierstrass teore
 Bölüm 2 noktalardan oluşan bir dizinin limitini tanımlar: $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$ ise $\mathbf{x}_k \to \mathbf{a}$ olur. $\nu$ başka bir norm ise $c \lVert \mathbf{x}_k - \mathbf{a} \rVert \le \nu(\mathbf{x}_k - \mathbf{a}) \le C \lVert \mathbf{x}_k - \mathbf{a} \rVert$ olur, bu yüzden ancak ve ancak $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$ ise $\nu(\mathbf{x}_k - \mathbf{a}) \to 0$ olur. Bütün normlar aynı yakınsak dizileri aynı limitlerle verir, dolayısıyla aynı sürekli fonksiyonları da verir. Maksimum normuyla $\mathbf{x}_k \to \mathbf{a}$, her koordinatın yakınsaması demektir. Her ispatta onu en kısa yapan normu seçebiliriz.
 
 ::: remark rem:rn-infinite-dimension (Fonksiyon uzaylarında normlar)
-@thm:norms-equivalent sonlu boyutu gerektirir. $[0, 1]$ üzerindeki sürekli fonksiyonlarda, N1'deki düzgün norm $\lVert f \rVert_{[0, 1]} = \sup |f|$ (@def:uniform-norm) ve $\int_0^1 |f|$ integrali birer normdur. $f_k(x) = x^k$ için düzgün norm 1'dir, integral ise $1/(k + 1)$'dir. Bu yüzden her $f$ için $c \sup |f| \le \int_0^1 |f|$ eşitsizliğini sağlayan bir $c > 0$ yoktur ve iki norm denk değildir. $(f_k)$ dizisi integral normuna göre 0'a yakınsar, düzgün norma göre yakınsamaz.
+@thm:norms-equivalent sonlu boyutu gerektirir. $[0, 1]$ üzerindeki sürekli fonksiyonlarda, N1'deki düzgün norm $\lVert f \rVert_{[0, 1]} = \sup |f|$ (@def:uniform-norm) ve $\int_0^1 |f|$ integrali birer normdur. $f_k(x) = x^k$ için düzgün norm 1'dir, integral ise $1/(k + 1)$'dir. Bu yüzden $c \sup |f| \le \int_0^1 |f|$ eşitsizliğini bütün $f$ fonksiyonları için birden sağlayan bir $c > 0$ yoktur ve iki norm denk değildir. $(f_k)$ dizisi integral normuna göre 0'a yakınsar, düzgün norma göre yakınsamaz.
 :::
 
 ::: check chk:rn-other-norms

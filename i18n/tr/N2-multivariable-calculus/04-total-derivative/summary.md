@@ -12,7 +12,7 @@ reviewed_by: ""
 - Türevlenebilir bir dönüşümün bütün yönlü türevleri vardır ve $D_{\mathbf{u}} \mathbf{f}(\mathbf{a}) = D\mathbf{f}(\mathbf{a})\mathbf{u}$ ifadesi $\mathbf{u}$'ya göre doğrusaldır (@prop:tot-directional-linear). Bir dönüşüm ancak ve ancak her koordinatı türevlenebilir ise türevlenebilirdir (@prop:tot-coordinates).
 - $D\mathbf{f}(\mathbf{a})$ dönüşümünün matrisi, elemanları $\partial_j f_i(\mathbf{a})$ olan $J_{\mathbf{f}}(\mathbf{a})$ Jacobi matrisidir (@def:jacobian-matrix, @thm:jacobian-represents-derivative). Kutupsal koordinatlar için determinantı $r$'dir.
 - Bütün kısmi türevler $U$ üzerinde varsa ve sürekliyse dönüşüm $U$ üzerinde türevlenebilirdir (@thm:c1-implies-differentiable). İspat eksenler boyunca ilerler ve her parçada ortalama değer teoremini kullanır. Karşıtı yanlıştır (@pit:tot-c1-not-necessary).
-- $\nabla f(\mathbf{a})$ gradyanı, kısmi türevlerin vektörüdür ve $D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u}$ olur (@def:gradient, @prop:directional-from-gradient). Gradyan en dik artışın yönünü gösterir ve eğimi $\lVert \nabla f(\mathbf{a}) \rVert$'dır (@thm:gradient-steepest). Gradyan düzey eğrilerine ortogonaldir.
+- $\nabla f(\mathbf{a})$ gradyanı, kısmi türevlerin vektörüdür ve $D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u}$ olur (@def:gradient, @prop:directional-from-gradient). Gradyan en dik artışın yönünü gösterir ve bu yöndeki eğim $\lVert \nabla f(\mathbf{a}) \rVert$'dır (@thm:gradient-steepest). Gradyan düzey eğrilerine ortogonaldir.
 - $z = f(x, y)$ grafiğinin $(a, b, f(a, b))$ noktasındaki teğet düzlemi $z = f(a, b) + f_x(a, b)(x - a) + f_y(a, b)(y - b)$ denklemiyle verilir (@def:tangent-plane).
 
 ## Semboller

@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$(4, 6)$ noktası, düzlemdeki $(1, 2)$ noktasından ne kadar uzaktadır? Aralarındaki vektör $(3, 4)$'tür ve Pisagor teoremine göre uzaklık $\sqrt{3^2 + 4^2} = 5$ olur. Uzayda Pisagor'u iki kez uygulamak, kenarları $a$, $b$ ve $c$ olan bir kutunun köşegeninin uzunluğunu verir: $\sqrt{a^2 + b^2 + c^2}$. $\mathbb{R}^n$ için elimizde bir resim yoktur ve aynı formülü tanım olarak alırız.
+$(4, 6)$ noktası, düzlemdeki $(1, 2)$ noktasından ne kadar uzaktadır? Aralarındaki vektör $(3, 4)$'tür ve Pisagor teoremine göre uzaklık $\sqrt{3^2 + 4^2} = 5$ olur. Uzayda Pisagor'u iki kez uygulamak, ayrıtları $a$, $b$ ve $c$ olan bir kutunun köşegeninin uzunluğunu verir: $\sqrt{a^2 + b^2 + c^2}$. $\mathbb{R}^n$ için elimizde bir resim yoktur ve aynı formülü tanım olarak alırız.
 
 ::: definition def:euclidean-norm (Öklid normu)
 $\mathbb{R}^n$ içindeki bir $\mathbf{x}$ vektörünün **Öklid normu** (Euclidean norm) şu sayıdır:
 $$ \lVert \mathbf{x} \rVert = \sqrt{\mathbf{x} \cdot \mathbf{x}} = \sqrt{x_1^2 + x_2^2 + \dots + x_n^2} . $$
 :::
 
-Bu, A1'deki uzunluğun (@def:length) ikinci bir addır. Norm sözcüğünü kullanırız, çünkü @sec:rn-other-norms başka normlarla karşılaşır ve Öklid normu iç çarpımdan gelen normdur. $n = 1$ için bu, $\sqrt{x^2} = |x|$ olur, yani N1'deki mutlak değer. @prop:length-rules gereğince, $\lVert \mathbf{x} \rVert \ge 0$ olur ve eşitlik yalnızca $\mathbf{x} = \mathbf{0}$ için geçerlidir. Her $c$ sayısı için de $\lVert c\mathbf{x} \rVert = |c| \, \lVert \mathbf{x} \rVert$ olur.
+Bu, A1'deki uzunluğun (@def:length) ikinci bir adıdır. Norm sözcüğünü kullanırız, çünkü @sec:rn-other-norms başka normlarla karşılaşır ve Öklid normu iç çarpımdan gelen normdur. $n = 1$ için bu, $\sqrt{x^2} = |x|$ olur, yani N1'deki mutlak değer. @prop:length-rules gereğince, $\lVert \mathbf{x} \rVert \ge 0$ olur ve eşitlik yalnızca $\mathbf{x} = \mathbf{0}$ için geçerlidir. Her $c$ sayısı için de $\lVert c\mathbf{x} \rVert = |c| \, \lVert \mathbf{x} \rVert$ olur.
 
 ## Cauchy-Schwarz eşitsizliği
 

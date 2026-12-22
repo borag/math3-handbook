@@ -30,8 +30,8 @@ Kompakt bir bölge için yöntem şöyle olur:
 3. Kenar üzerinde Lagrange denklemlerini çözün ve her çözüm için $\lambda$'nın işaretini not edin.
 4. Değerleri karşılaştırın. $\lambda$'nın işareti sonucu kontrol etmeye yarar: kenardaki bir maksimumda $\lambda \ge 0$, kenardaki bir minimumda $\lambda \le 0$ olmalıdır.
 
-::: example ex:lag-disc (Daire üzerinde bir fonksiyon)
-$f(x, y) = x^2 + 2y^2 - x$ fonksiyonunun $x^2 + y^2 \le 1$ kapalı birim dairesi üzerindeki uç değerlerini bulun.
+::: example ex:lag-disc (Disk üzerinde bir fonksiyon)
+$f(x, y) = x^2 + 2y^2 - x$ fonksiyonunun $x^2 + y^2 \le 1$ kapalı birim diski üzerindeki uç değerlerini bulun.
 
 İçeride $\nabla f = (2x - 1, 4y) = \mathbf{0}$ yalnızca $(\tfrac12, 0)$ noktasında sağlanır ve orada $f = -\tfrac14$ olur. Kenar, $\nabla g = (2x, 2y) \ne \mathbf{0}$ olan çemberdir. Kenar üzerindeki denklemler şunlardır:
 $$ 2x - 1 = 2\lambda x , \qquad 4y = 2\lambda y , \qquad x^2 + y^2 = 1 . $$
@@ -40,11 +40,11 @@ $$ 2x - 1 = 2\lambda x , \qquad 4y = 2\lambda y , \qquad x^2 + y^2 = 1 . $$
 - $y = 0$ ise $x = \pm 1$ olur. $(1, 0)$ noktasında birinci denklem $\lambda = \tfrac12$ verir ve $f = 0$ olur. $(-1, 0)$ noktasında $\lambda = \tfrac32$ verir ve orada $f = 2$ olur.
 - $\lambda = 2$ ise $2x - 1 = 4x$ olur, yani $x = -\tfrac12$ ve $y = \pm \sqrt3/2$ bulunur; orada $f = \tfrac14 + \tfrac32 + \tfrac12 = \tfrac94$ olur.
 
-Böylece en büyük değer $\tfrac94$'tür ve $(-\tfrac12, \pm\sqrt3/2)$ noktalarında alınır ve önermenin istediği gibi $\lambda = 2 \ge 0$'dır. En küçük değer $-\tfrac14$'tür ve $(\tfrac12, 0)$ iç noktasında alınır. $(1, 0)$ kenar noktası denklemleri sağlar ama $\lambda = \tfrac12 > 0$ olduğu için daire üzerinde bir minimum olamaz: o noktadan dairenin içine doğru gidince $f$ azalır. @fig:lag-disc içindeki resim düzey eğrilerini gösteriyor.
+Böylece en büyük değer $\tfrac94$'tür ve $(-\tfrac12, \pm\sqrt3/2)$ noktalarında alınır ve önermenin istediği gibi $\lambda = 2 \ge 0$'dır. En küçük değer $-\tfrac14$'tür ve $(\tfrac12, 0)$ iç noktasında alınır. $(1, 0)$ kenar noktası denklemleri sağlar ama $\lambda = \tfrac12 > 0$ olduğu için disk üzerinde bir minimum olamaz: o noktadan diskin içine doğru gidince $f$ azalır. @fig:lag-disc içindeki resim düzey eğrilerini gösteriyor.
 :::
 
 ::: figure fig:lag-disc {fig=n2-lagrange-disc width=0.5}
-$f(x, y) = x^2 + 2y^2 - x$ fonksiyonunun düzey eğrileri ve birim çember. Daire üzerindeki en küçük değer olan $-\tfrac14$, $(\tfrac12, 0)$ iç noktasında alınır. $f = \tfrac94$ düzey eğrisi, $f$ fonksiyonunun en büyük olduğu iki noktada çembere dışarıdan değer. $f = 0$ düzey eğrisi ise çembere $(1, 0)$ noktasında içeriden değer ve orada çarpan pozitiftir.
+$f(x, y) = x^2 + 2y^2 - x$ fonksiyonunun düzey eğrileri ve birim çember. Disk üzerindeki en küçük değer olan $-\tfrac14$, $(\tfrac12, 0)$ iç noktasında alınır. $f = \tfrac94$ düzey eğrisi, $f$ fonksiyonunun en büyük olduğu iki noktada çembere dışarıdan değer. $f = 0$ düzey eğrisi ise çembere $(1, 0)$ noktasında içeriden değer ve orada çarpan pozitiftir.
 :::
 
 ## Birkaç eşitsizlik
@@ -58,6 +58,6 @@ Son koşul, etkin olmayan her kısıt için $\lambda_i = 0$ olduğunu söyler. B
 :::
 
 ::: check chk:lag-inequality
-1. $f(x, y) = xy$ fonksiyonunun $x^2 + y^2 \le 2$ kapalı dairesi üzerindeki uç değerlerini bulun. Hangi iç nokta adaydır ve ne tür bir noktadır?
+1. $f(x, y) = xy$ fonksiyonunun $x^2 + y^2 \le 2$ kapalı diski üzerindeki uç değerlerini bulun. Hangi iç nokta adaydır ve ne tür bir noktadır?
 2. Madde 1'deki maksimum noktalarında çarpanın işaretini kontrol edin.
 :::

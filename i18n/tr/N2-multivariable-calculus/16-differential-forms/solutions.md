@@ -63,7 +63,7 @@ reviewed_by: ""
 
 ::: solution exr:df-line-integral-form
 1. $f = x^2 y + z$ için $\omega = df$'dir. Eğri $(1, 0, 0)$ noktasından $(-1, 0, \pi)$ noktasına gider, yani $\int_{\boldsymbol{\gamma}} \omega = \pi - 0 = \pi$.
-2. İntegrand $-2 \sin^2 t \cos t + \cos^3 t + 1$'dir. İlk terimin ters türevi $-\frac{2}{3} \sin^3 t$'dir ve iki uçta da 0'dır. İkinci terim $t = \pi/2$ noktasına göre tektir, bu yüzden $[0, \pi]$ üzerindeki integrali 0'dır. Cevap $\pi$'dir.
+2. İntegrand $-2 \sin^2 t \cos t + \cos^3 t + 1$'dir. İlk terimin ters türevi $-\frac{2}{3} \sin^3 t$'dir ve iki uçta da 0'dır. İkinci terim $t = \pi/2$ noktasına göre tek fonksiyondur, bu yüzden $[0, \pi]$ üzerindeki integrali 0'dır. Cevap $\pi$'dir.
 3. İntegrand $\sin^2 t + \cos^2 t = 1$'dir, yani integral $\pi$'dir.
 :::
 
@@ -95,7 +95,7 @@ reviewed_by: ""
 ::: solution exr:df-stokes-check
 1. $\partial c = -c_{(1,0)} + c_{(1,1)} + c_{(2,0)} - c_{(2,1)}$. Bir 1-küp $b$'nin sınırı $b(1) - b(0)$'dır. Böylece
 $$ \partial(\partial c) = -\big( c(0,1) - c(0,0) \big) + \big( c(1,1) - c(1,0) \big) + \big( c(1,0) - c(0,0) \big) - \big( c(1,1) - c(0,1) \big) = 0 . $$
-2. $d\omega = dz \wedge dx$ ve $c^{*}(dz \wedge dx) = (t \, ds + s \, dt) \wedge ds = -s \, ds \wedge dt$. Yani $\int_c d\omega = -\int_0^1 \int_0^1 s \, ds \, dt = -\frac{1}{2}$. $(1, 0)$ ve $(1, 1)$ yüzlerinde $x$ koordinatı sabittir, $(2, 0)$ yüzünde de $z = 0$'dır, bu yüzden bu yüzler 0 verir. $(2, 1)$ yüzü $s \mapsto (s, 1, s)$'dir, $z \, dx$'in geri çekilmesi $s \, ds$'dir ve işareti $-1$'dir. Dolayısıyla $\int_{\partial c} \omega = -\frac{1}{2}$ de çıkar.
+2. $d\omega = dz \wedge dx$ ve $c^{*}(dz \wedge dx) = (t \, ds + s \, dt) \wedge ds = -s \, ds \wedge dt$. Yani $\int_c d\omega = -\int_0^1 \int_0^1 s \, ds \, dt = -\frac{1}{2}$. $(1, 0)$ ve $(1, 1)$ yüzlerinde $x$ koordinatı sabittir, $(2, 0)$ yüzünde de $z = 0$'dır, bu yüzden bu yüzler 0 verir. $(2, 1)$ yüzü $s \mapsto (s, 1, s)$'dir, $z \, dx$'in geri çekmesi $s \, ds$'dir ve işareti $-1$'dir. Dolayısıyla $\int_{\partial c} \omega = -\frac{1}{2}$ de çıkar.
 :::
 
 ::: solution exr:df-pullback-comp
@@ -114,7 +114,7 @@ $$ \partial(\partial c) = -\big( c(0,1) - c(0,0) \big) + \big( c(1,1) - c(1,0) \
 
 ::: hint exr:df-poincare-one
 1. Zincir kuralını kullanın, sonra $\partial a_i / \partial x_j = \partial a_j / \partial x_i$ kapalılık koşulunu kullanın.
-2. @lem:li-differentiate-under ile integral işareti altında türev alın madde 1'i ve analizin temel teoremini kullanın.
+2. @lem:li-differentiate-under ile integral işareti altında türev alın, sonra madde 1'i ve analizin temel teoremini kullanın.
 :::
 
 ::: hint exr:df-annulus

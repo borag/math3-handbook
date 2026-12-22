@@ -11,7 +11,7 @@ $$ \partial_j \partial_i f = \frac{\partial^2 f}{\partial x_j \, \partial x_i} =
 Bu, $x_i$'ye göre kısmi türevin $x_j$'ye göre kısmi türevidir. Gösterimde sıra önemlidir: $f$'ye en yakın işlem önce uygulanır. İki değişkenli durumda $f_x = \partial f / \partial x$ ve $f_{xy} = (f_x)_y = \partial^2 f / \partial y \, \partial x$ da yazarız. $i \ne j$ olmak üzere $\partial_j \partial_i f$ kısmi türevlerine $f$'nin **karışık kısmi türev**leri (mixed partial derivatives) denir.
 
 ::: example ex:hder-first-hessian (İkinci kısmi türevler elle)
-$f(x, y) = x^3 y + y^2$ olsun. O zaman $f_x = 3x^2 y$ ve $f_y = x^3 + 2y$ olur ve
+$f(x, y) = x^3 y + y^2$ olsun. O zaman $f_x = 3x^2 y$ ve $f_y = x^3 + 2y$ olur. İkinci kısmi türevler şunlardır:
 $$ f_{xx} = 6xy, \qquad f_{xy} = 3x^2, \qquad f_{yx} = 3x^2, \qquad f_{yy} = 2 . $$
 İki karışık kısmi türev birbirine eşittir. $(1, 2)$ noktasında dört sayı $12$, $3$, $3$ ve $2$'dir.
 :::
@@ -32,7 +32,7 @@ $$ H_f(\mathbf{a}) = J_{\nabla f}(\mathbf{a}) . $$ {#eq:hder-hessian-jacobian}
 $\nabla f$, $\mathbf{a}$ noktasında türevlenebilirse türevi, matrisi $H_f(\mathbf{a})$ olan doğrusal dönüşümdür (@thm:jacobian-represents-derivative). Gradyan size $f$'nin nasıl değiştiğini söyler, Hesse matrisi ise gradyanın nasıl değiştiğini söyler.
 
 ::: example ex:hder-hessian-three (Üç değişkenli bir Hesse matrisi)
-$f(x, y, z) = xyz + x^2$ olsun. O zaman $\nabla f = (yz + 2x, \ xz, \ xy)$ olur ve Hesse matrisi
+$f(x, y, z) = xyz + x^2$ olsun. O zaman $\nabla f = (yz + 2x, \ xz, \ xy)$ olur ve Hesse matrisi şudur:
 $$ H_f(x, y, z) = \begin{bmatrix} 2 & z & y \\ z & 0 & x \\ y & x & 0 \end{bmatrix} . $$
 $(1, 1, 1)$ noktasında, köşegeni $2, 0, 0$ olan bu matrisin bütün diğer elemanları 1'dir. Matris simetriktir, tıpkı @ex:hder-first-hessian örneğindeki gibi.
 :::

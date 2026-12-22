@@ -23,7 +23,7 @@ $(0, x)$, $(-y, 0)$ ve $\tfrac{1}{2}(-y, x)$ vektör alanları $\mathbb{R}^2$ ü
 ::: example ex:green-ellipse-area (Bir elipsin alanı)
 $x^2/a^2 + y^2/b^2 = 1$ elipsi, saat yönünün tersine dolaşılan ve $0 \le t \le 2\pi$ için $(a\cos t, b\sin t)$ ile verilen eğridir. Üçüncü formülle şunu buluruz:
 $$ \operatorname{area} = \frac{1}{2} \int_0^{2\pi} \big( a\cos t \cdot b\cos t - b\sin t \cdot (-a\sin t) \big) \, dt = \frac{1}{2} \int_0^{2\pi} ab \, dt = \pi ab . $$
-$a = b = r$ için bu, bir dairenin alanı olan $\pi r^2$'dir.
+$a = b = r$ için bu, bir diskin alanı olan $\pi r^2$'dir.
 :::
 
 ## Ayakkabı bağı formülü
@@ -94,7 +94,7 @@ Hata $1/n^2$ gibi azalır, çünkü sinüsün Taylor serisine göre $\tfrac{n}{2
 
 [Planimetre]{.idx}, bir harita ya da çizim üzerindeki bir bölgenin alanını ölçen mekanik bir araçtır. İzleyici denen bir ucu bölgenin sınırı boyunca bir kez dolaştırırsınız ve küçük bir tekerlek bir sayı kaydeder. Green teoremi bu sayının neden alanla orantılı olduğunu açıklar.
 
-@fig:green-planimeter içindeki resim en basit türü, doğrusal planimetreyi gösteriyor. Uzunluğu $L$ olan bir kol, izleyici $T = (x, y)$ noktasını $x$-ekseni üzerinde kayan bir $E = (e, 0)$ dirseğine bağlar. $\theta$ kolun açısı olsun; böylece $x = e + L\cos\theta$ ve $y = L\sin\theta$ olur. Tekerlek kolun üzerindedir ve ekseni kol boyuncadır. Kol kendi doğrultusuna dik hareket ettiğinde tekerlek yuvarlanır, kendi doğrultusu boyunca hareket ettiğinde ise yuvarlanmadan kayar. Bu yüzden izleyici $d\mathbf{r} = (dx, dy)$ kadar hareket ettiğinde, izleyicideki bir tekerlek $d\mathbf{r}$ vektörünün kolun $\mathbf{n} = (-\sin\theta, \cos\theta)$ birim normali boyunca bileşeni kadar yuvarlanır.
+@fig:green-planimeter içindeki resim en basit türü, doğrusal planimetreyi gösteriyor. Uzunluğu $L$ olan bir kol, izleyici $T = (x, y)$ noktasını $x$ ekseni üzerinde kayan bir $E = (e, 0)$ dirseğine bağlar. $\theta$ kolun açısı olsun; böylece $x = e + L\cos\theta$ ve $y = L\sin\theta$ olur. Tekerlek kolun üzerindedir ve ekseni kol boyuncadır. Kol kendi doğrultusuna dik hareket ettiğinde tekerlek yuvarlanır, kendi doğrultusu boyunca hareket ettiğinde ise yuvarlanmadan kayar. Bu yüzden izleyici $d\mathbf{r} = (dx, dy)$ kadar hareket ettiğinde, izleyicideki bir tekerlek $d\mathbf{r}$ vektörünün kolun $\mathbf{n} = (-\sin\theta, \cos\theta)$ birim normali boyunca bileşeni kadar yuvarlanır.
 
 İzleyici $|y| < L$ şeridinde kaldığı sürece $\theta$ açısı $(-\pi/2, \pi/2)$ aralığındadır ve $\sin\theta = y/L$, $\cos\theta = \sqrt{L^2 - y^2}/L$ olur. Tekerleğin toplam yuvarlanması şu eğrisel integraldir:
 $$ \int_{\partial D} \mathbf{n} \cdot d\mathbf{r} = \int_{\partial D} -\frac{y}{L} \, dx + \frac{\sqrt{L^2 - y^2}}{L} \, dy . $$

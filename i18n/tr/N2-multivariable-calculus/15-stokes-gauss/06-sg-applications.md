@@ -74,5 +74,5 @@ $$ \kappa \frac{\partial T}{\partial t} = k \operatorname{div} \nabla T = k \, \
 
 ::: check chk:sg-applications
 1. Bir $q$ yükü $[-1, 1]^3$ küpünün merkezinde duruyor. Simetriyi ve Gauss yasasını kullanarak alanının küpün bir yüzünden akısını bulun.
-2. Bir akışkanın hızı $\mathbf{u} = (x, y, -2z)$ olsun. Bu akış sabit bir yoğunlukla uyumlu mudur?
+2. Bir akışkanın hız vektörü $\mathbf{u} = (x, y, -2z)$ olsun. Bu akış sabit bir yoğunlukla uyumlu mudur?
 :::

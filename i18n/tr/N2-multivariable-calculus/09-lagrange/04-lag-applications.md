@@ -67,7 +67,7 @@ $g(\mathbf{x}) = x_1 + \dots + x_n$ kısıtının gradyanı $\nabla g = (1, \dot
 
 ## Uç değerler olarak özdeğerler
 
-$A$ gerçek simetrik bir $n \times n$ matris olsun ve $Q(\mathbf{x}) = \mathbf{x} \cdot A\mathbf{x} = \sum_{j,k} a_{jk} x_j x_k$ onun kuadratik formu olsun (@def:quadratic-form). Doğrusal cebir, $A$'nın özdeğerlerinin gerçek olduğunu ve $A$'nın özvektörlerinden oluşan bir ortonormal taban bulunduğunu (@thm:spectral-real), ayrıca $Q(\mathbf{x})/\mathbf{x} \cdot \mathbf{x}$ Rayleigh bölümünün en küçük ve en büyük özdeğer arasında kaldığını (@thm:rayleigh) ispatlamıştı. Çarpanlar yöntemi, ikinci olguyu ve birincinin bir kısmını kalkülüsten verir.
+$A$ gerçek simetrik bir $n \times n$ matris olsun ve $Q(\mathbf{x}) = \mathbf{x} \cdot A\mathbf{x} = \sum_{j,k} a_{jk} x_j x_k$ onun kuadratik formu olsun (@def:quadratic-form). Doğrusal cebir, $A$'nın özdeğerlerinin gerçek olduğunu ve $A$'nın özvektörlerinden oluşan bir ortonormal taban bulunduğunu (@thm:spectral-real), ayrıca $Q(\mathbf{x})/\mathbf{x} \cdot \mathbf{x}$ Rayleigh bölümünün en küçük ve en büyük özdeğer arasında kaldığını (@thm:rayleigh) ispatlamıştı. Çarpanlar yöntemi, ikinci olguyu ve birincinin bir kısmını analizden verir.
 
 ::: proposition prop:rayleigh-quotient-extremum (Rayleigh bölümünün uç değerleri)
 $A$ gerçek simetrik bir $n \times n$ matris olsun ve $Q(\mathbf{x}) = \mathbf{x} \cdot A\mathbf{x}$ olsun. $\lVert \mathbf{x} \rVert = 1$ birim küresi üzerinde $Q$ formu bir $\lambda_{\max}$ en büyük değerini ve bir $\lambda_{\min}$ en küçük değerini alır. Bunlardan birinin alındığı her nokta, $A$'nın $\lambda_{\max}$ ya da $\lambda_{\min}$ özdeğerine ait bir özvektörüdür. $A$'nın her gerçek özdeğeri $\lambda_{\min}$ ile $\lambda_{\max}$ arasındadır.

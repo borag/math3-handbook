@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ters fonksiyon teoreminin ispatı, $\mathbf{f}(\mathbf{x}) = \mathbf{y}$ denklemini tek bir sabit matris olan $D\mathbf{f}(\mathbf{a})^{-1}$ ile yineleyerek çözer. Her adım hatayı en az yarıya indirir. Newton yöntemi ise bunun yerine geçerli noktadaki Jacobi matrisini kullanır ve bir çözümün yakınında her adımda doğru basamak sayısını ikiye katlar. N1'de yöntemle tek bir denklem için tanışmıştınız (@alg:newton). Burada yöntem, $n$ bilinmeyenli $n$ denklemden oluşan bir sistemi çözer.
+Ters fonksiyon teoreminin ispatı, $\mathbf{f}(\mathbf{x}) = \mathbf{y}$ denklemini tek bir sabit matris olan $D\mathbf{f}(\mathbf{a})^{-1}$ ile yineleyerek çözer. Her adım hatayı en az yarıya indirir. Newton yöntemi ise bunun yerine o anki noktadaki Jacobi matrisini kullanır ve bir çözümün yakınında her adımda doğru basamak sayısını ikiye katlar. N1'de yöntemle tek bir denklem için tanışmıştınız (@alg:newton). Burada yöntem, $n$ bilinmeyenli $n$ denklemden oluşan bir sistemi çözer.
 
 ## Adım
 
@@ -80,7 +80,7 @@ Doğru basamak sayısı her adımda yaklaşık iki katına çıkar ve $e_k/e_{k-
 :::
 
 ::: figure fig:inv-newton-rn-steps {fig=n2-newton-rn-steps width=0.95}
-$x^2 + y^2 = 4$, $xy = 1$ için Newton yöntemi. (a) Çember, hiperbol (kesikli) ve $(1, 0)$ ile $(0.2, 1.2)$ noktalarından gelen, iki farklı çözüme ulaşan yinelemeler. (b) $(2, 1)$ başlangıcından gelen $e_k$ hatası, logaritmik ölçekte. Eğri giderek daha dik bükülür: bu karesel yakınsamadır.
+$x^2 + y^2 = 4$, $xy = 1$ için Newton yöntemi. (a) Çember, hiperbol (kesikli) ve $(1, 0)$ ile $(0.2, 1.2)$ noktalarından gelen, iki farklı çözüme ulaşan yinelemeler. (b) $(2, 1)$ başlangıcından gelen $e_k$ hatası, logaritmik ölçekte. Eğri giderek daha dik biçimde aşağı doğru kıvrılır: bu karesel yakınsamadır.
 :::
 
 ## Karesel yakınsama
@@ -114,7 +114,7 @@ Newton yöntemi, Jacobi matrisinin tekil olduğu yerlerde başarısız olur. Çe
 
 Newton yöntemi, verilen bir çözüme hangi başlangıç noktalarından ulaşır? Bu başlangıç noktalarının kümesi çözümün havzasıdır. Düzlemde bile havzalar karmaşık bir biçime sahip olabilir. Şu sistemi alın:
 $$ x^3 - 3xy^2 = 1, \qquad 3x^2 y - y^3 = 0 , $$
-Bu sistem $z = x + iy$ karmaşık sayısı için $z^3 = 1$ demektir, çünkü $(x + iy)^3 = x^3 - 3xy^2 + i(3x^2y - y^3)$ olur. Çözümleri birimin üç küpköküdür: $(1, 0)$ ve $\big(-\tfrac12, \pm\tfrac{\sqrt3}{2}\big)$. Sol tarafların Jacobi matrisi şudur:
+Bu sistem $z = x + iy$ karmaşık sayısı için $z^3 = 1$ demektir, çünkü $(x + iy)^3 = x^3 - 3xy^2 + i(3x^2y - y^3)$ olur. Çözümleri üç tane 3. dereceden birim köktür: $(1, 0)$ ve $\big(-\tfrac12, \pm\tfrac{\sqrt3}{2}\big)$. Sol tarafların Jacobi matrisi şudur:
 $$ \begin{bmatrix} 3x^2 - 3y^2 & -6xy \\ 6xy & 3x^2 - 3y^2 \end{bmatrix} , $$
 Bu, $3z^2 = 3(x^2 - y^2) + 6ixy$ karmaşık sayısıyla çarpmanın matrisidir. Bu yüzden @eq:inv-newton-step ile verilen Newton adımı $3z^2$'ye bölmedir ve karmaşık sayılarda $z \mapsto z - (z^3 - 1)/(3z^2)$ biçiminde yazılır. Go dilindeki `Basin` fonksiyonu bunu bir başlangıç noktasından çalıştırır ve hangi köke ulaştığını bildirir:
 

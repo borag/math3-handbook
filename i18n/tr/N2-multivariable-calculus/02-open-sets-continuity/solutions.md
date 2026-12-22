@@ -9,13 +9,13 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:top-open-sets
-1. Küme, $x = 0$ doğru parçası çıkarılmış açık dairedir. Küme açıktır: açık daire ile $\{x \ne 0\}$ açık kümesinin kesişimidir. Kapalı değildir, çünkü $(1/k, 0)$ noktaları kümededir ve limitleri olan $(0, 0)$ kümede değildir.
+1. Küme, $x = 0$ doğru parçası çıkarılmış açık disktir. Küme açıktır: açık disk ile $\{x \ne 0\}$ açık kümesinin kesişimidir. Kapalı değildir, çünkü $(1/k, 0)$ noktaları kümededir ve limitleri olan $(0, 0)$ kümede değildir.
 2. İçi boştur, çünkü doğru parçasının bir noktası çevresindeki her yuvar $y \ne 0$ olan noktalar içerir. Kapanışı $[0, 1] \times \{0\}$ kümesidir, sınırı da $[0, 1] \times \{0\}$ kümesidir.
 :::
 
 ::: answer chk:top-sequences
 1. Koordinatlar $1/2$'ye ve $1$'e yakınsar, bu yüzden @prop:coordinatewise-convergence gereğince limit $(1/2, 1)$ olur.
-2. $(1 - 1/k, 0)$ noktaları dairededir ve dairede olmayan $(1, 0)$ noktasına yakınsar. @prop:top-closed-sequences gereğince daire kapalı değildir.
+2. $(1 - 1/k, 0)$ noktaları disktedir ve diskte olmayan $(1, 0)$ noktasına yakınsar. @prop:top-closed-sequences gereğince disk kapalı değildir.
 :::
 
 ::: answer chk:top-compact
@@ -48,7 +48,7 @@ Kare kapalı ve sınırlıdır, bu yüzden kompakttır. Doğru sınırlı değil
 :::
 
 ::: solution exr:top-interior-practice
-1. Küme açıktır, bu yüzden kendi içidir. Kapanışı kapalı birim dairedir, sınırı ise birim çember ile orijinin birleşimidir.
+1. Küme açıktır, bu yüzden içi kendisidir. Kapanışı kapalı birim disktir, sınırı ise birim çember ile orijinin birleşimidir.
 2. İçi $\{y > 0\}$ yarı düzlemidir, çünkü orijin çevresindeki her yuvar $y < 0$ olan noktalar içerir. Kapanışı $\{y \ge 0\}$ kümesidir, sınırı $x$ eksenidir.
 3. İçi boştur. Kapanışı, kümenin orijinle birleşimidir, çünkü $(1/k, 0) \to (0, 0)$ ve kümenin dışındaki öbür her noktanın kümeyle kesişmeyen bir yuvarı vardır. Sınırı kapanışın kendisidir.
 :::
@@ -73,7 +73,7 @@ Kare kapalı ve sınırlıdır, bu yüzden kompakttır. Doğru sınırlı değil
 :::
 
 ::: solution exr:top-closure-ball
-$\lVert \mathbf{x} - \mathbf{a} \rVert \le r$ olsun ve $0 \le t < 1$ için $\mathbf{x}_t = \mathbf{a} + t(\mathbf{x} - \mathbf{a})$ alalım. O zaman $\lVert \mathbf{x}_t - \mathbf{a} \rVert = t \lVert \mathbf{x} - \mathbf{a} \rVert < r$ olur, yani $\mathbf{x}_t \in B(\mathbf{a}, r)$ ve $t \to 1$ iken $\lVert \mathbf{x}_t - \mathbf{x} \rVert = (1 - t)\lVert \mathbf{x} - \mathbf{a} \rVert \to 0$ olur. Dolayısıyla $\mathbf{x}$, yuvarın noktalarının bir limitidir ve @prop:top-closed-sequences gereğince yuvarın kapanışındadır. Böylece $\overline{B}(\mathbf{a}, r)$ kapanışın içindedir. Tersine, $\overline{B}(\mathbf{a}, r)$ kapalıdır ve $B(\mathbf{a}, r)$'yi içerir, bu yüzden @prop:top-interior-closure gereğince kapanışı içerir. Açık yuvar açıktır, bu yüzden kendi içidir ve sınırı $\overline{B}(\mathbf{a}, r) \setminus B(\mathbf{a}, r)$, yani küredir.
+$\lVert \mathbf{x} - \mathbf{a} \rVert \le r$ olsun ve $0 \le t < 1$ için $\mathbf{x}_t = \mathbf{a} + t(\mathbf{x} - \mathbf{a})$ alalım. O zaman $\lVert \mathbf{x}_t - \mathbf{a} \rVert = t \lVert \mathbf{x} - \mathbf{a} \rVert < r$ olur, yani $\mathbf{x}_t \in B(\mathbf{a}, r)$ ve $t \to 1$ iken $\lVert \mathbf{x}_t - \mathbf{x} \rVert = (1 - t)\lVert \mathbf{x} - \mathbf{a} \rVert \to 0$ olur. Dolayısıyla $\mathbf{x}$, yuvarın noktalarının bir limitidir ve @prop:top-closed-sequences gereğince yuvarın kapanışındadır. Böylece $\overline{B}(\mathbf{a}, r)$ kapanışın içindedir. Tersine, $\overline{B}(\mathbf{a}, r)$ kapalıdır ve $B(\mathbf{a}, r)$'yi içerir, bu yüzden @prop:top-interior-closure gereğince kapanışı içerir. Açık yuvar açıktır, bu yüzden içi kendisidir ve sınırı $\overline{B}(\mathbf{a}, r) \setminus B(\mathbf{a}, r)$ kümesi, yani küredir.
 :::
 
 ::: solution exr:top-unions-fail

@@ -19,7 +19,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sg-stokes-surface
-1. Konserve kapalı bir yüzeydir, bu yüzden @eq:sg-closed-curl $C^1$ sınıfından her vektör alanı için 0 verir. Vektör alanını hesaplamak gerekmez.
+1. Teneke kutu kapalı bir yüzeydir, bu yüzden @eq:sg-closed-curl $C^1$ sınıfından her vektör alanı için 0 verir. Vektör alanını hesaplamak gerekmez.
 2. $(1, 0, 0)$ noktasında normal $\mathbf{e}_1$'dir. Alt çemberde yüzey yukarıdadır, bu yüzden $\mathbf{e}_1 \times \mathbf{v}$ yukarı bakmalıdır ve $\mathbf{v} = \mathbf{e}_2$ olur: alt çember yukarıdan bakınca saat yönünün tersine dolaşılır. Üst çemberde $\mathbf{e}_1 \times \mathbf{v}$ aşağı bakmalıdır, bu yüzden $\mathbf{v} = -\mathbf{e}_2$ olur ve üst çember yukarıdan bakınca saat yönünde dolaşılır.
 :::
 
@@ -95,11 +95,11 @@ bu da $\nabla f \times \mathbf{F} + f \operatorname{curl} \mathbf{F}$ vektörün
 
 ::: solution exr:sg-volume-flux
 1. $\mathbf{r}_\varphi = (a \cos\varphi \cos\theta, \ b \cos\varphi \sin\theta, \ -c \sin\varphi)$ ve $\mathbf{r}_\theta = (-a \sin\varphi \sin\theta, \ b \sin\varphi \cos\theta, \ 0)$ olur. Vektörel çarpımları $(bc \sin^2\varphi \cos\theta, \ ac \sin^2\varphi \sin\theta, \ ab \sin\varphi \cos\varphi)$'dir ve $E$'nin dışına bakar. $\mathbf{r}$ ile iç çarpımı $abc \sin^3\varphi + abc \sin\varphi \cos^2\varphi = abc \sin\varphi$ olur. Böylece $\operatorname{vol}(E) = \frac{1}{3} \int_0^{2\pi} \int_0^\pi abc \sin\varphi \, d\varphi \, d\theta = \frac{4}{3} \pi abc$ bulunur.
-2. Eğri yan yüz $\mathbf{r}(s, \theta) = (s \cos\theta, \ s \sin\theta, \ s)$ dönüşümünün görüntüsüdür ve $\mathbf{x} = s \, \mathbf{r}_s$ ona teğettir. Bu yüzden orada $\mathbf{x} \cdot \mathbf{n} = 0$ olur. Üstteki dairede $\mathbf{n} = \mathbf{e}_3$ ve $\mathbf{x} \cdot \mathbf{n} = h$ olur, dairenin alanı da $\pi h^2$'dir. Hacim $\frac{1}{3} h \cdot \pi h^2 = \pi h^3/3$ olur.
+2. Eğri yan yüz $\mathbf{r}(s, \theta) = (s \cos\theta, \ s \sin\theta, \ s)$ dönüşümünün görüntüsüdür ve $\mathbf{x} = s \, \mathbf{r}_s$ ona teğettir. Bu yüzden orada $\mathbf{x} \cdot \mathbf{n} = 0$ olur. Üstteki diskte $\mathbf{n} = \mathbf{e}_3$ ve $\mathbf{x} \cdot \mathbf{n} = h$ olur, diskin alanı da $\pi h^2$'dir. Hacim $\frac{1}{3} h \cdot \pi h^2 = \pi h^3/3$ olur.
 :::
 
 ::: solution exr:sg-box-compute
-1. Akı tarafı her $m$ için 48 verir. $x$'in sabit olduğu yüzlerde integrand $F_1 = x^3$ bir sabittir ve diğer yüzler için de aynısı geçerlidir, bu yüzden yüzlerde orta nokta kuralının hatası yoktur. $3x^2 + 3y^2 + 2z$ diverjansı sabit değildir ve orta nokta kuralı, $h$ genişliğindeki bir hücre üzerinde $x^2$'nin integralini $h^3/12$ hatasıyla hesaplar. Kutu üzerinde toplanınca bu $48 - 7.5/m^2$ değerini verir: 47.7, 47.925, 47.98125 ve 47.9953125. $m$ iki katına çıkınca hata 4 kat azalır.
+1. Akı tarafı her $m$ için 48 verir. $x$'in sabit olduğu yüzlerde integrand $F_1 = x^3$ bir sabittir ve diğer yüzler için de aynısı geçerlidir, bu yüzden yüzlerde orta nokta kuralının hatası yoktur. $3x^2 + 3y^2 + 2z$ diverjansı sabit değildir ve orta nokta kuralı, $h$ genişliğindeki bir hücre üzerinde $x^2$'nin integralini $h^3/12$ hatasıyla hesaplar. Kutu üzerinde toplanınca bu $48 - 7.5/m^2$ değerini verir: 47.7, 47.925, 47.98125 ve 47.9953125. $m$ iki katına çıkınca hata dörtte birine iner.
 2. İki taraf da $3(1 - \cos 1.5) - (e - e^{-1})(2 \sin 2 - \sin 3.5 - \sin 0.5) \approx -1.18428$ değerine yakınsar. Diverjansın integrali yaklaşık $-1.15778$, $-1.17763$, $-1.18262$ ve $-1.18386$ verir ve akı tarafının hataları aynı büyüklüktedir. İki hata da $1/m^2$ gibi azalır.
 3. Akı tarafı $4\pi \approx 12.566$ değerine yakınsar ama diverjansın integrali 0'a yakındır, çünkü diverjans her orta noktada 0'dır. Vektör alanı orijinde $C^1$ sınıfından değildir, bu yüzden @thm:gauss-box uygulanmaz. Bütün akı orijindeki nokta yükten gelir ve hiçbir orta nokta onu görmez.
 :::
@@ -115,12 +115,12 @@ bu da $\nabla f \times \mathbf{F} + f \operatorname{curl} \mathbf{F}$ vektörün
 ::: hint exr:sg-gauss-graphs
 1. Yan duvarın normali $(\gamma_2', -\gamma_1', 0)$ ya da onun negatifidir, bu yüzden üçüncü bileşeni 0'dır.
 2. Üçüncü bileşen için @thm:gauss-elementary ispatı yalnızca $z$ yönündeki betimlemeyi kullanır. Bu ispatı madde 1'deki yan duvarla ayrıntılı yazın.
-3. $D$ birim dairedir. İki taraf da $\pi$'ye eşittir: hacim $\iint_D (2 - 2r^2) \, dA = \pi$'dir, üst yüz $\iint_D (2 - r^2) \, dA = 3\pi/2$ verir ve alt yüz $-\iint_D r^2 \, dA = -\pi/2$ verir.
+3. $D$ birim disktir. İki taraf da $\pi$'ye eşittir: hacim $\iint_D (2 - 2r^2) \, dA = \pi$'dir, üst yüz $\iint_D (2 - r^2) \, dA = 3\pi/2$ verir ve alt yüz $-\iint_D r^2 \, dA = -\pi/2$ verir.
 :::
 
 ::: hint exr:sg-green-identities
 1. $f \nabla g$ vektör alanına @thm:gauss-general uygulayın ve @exr:sg-product-rules alıştırmasının 3. maddesini kullanın.
-2. Madde 1'de $f$ ile $g$'nin yerini değiştirin ve çıkarın.
+2. Madde 1'de $f$ ile $g$'nin yerini değiştirin ve taraf tarafa çıkarın.
 3. Madde 1'i $g = f$ ile kullanın. O zaman $\iiint_E \lVert \nabla f \rVert^2 \, dV = 0$ olur, yani $E$ üzerinde $\nabla f = \mathbf{0}$'dır ve $f$, bağlantılı $E$ kümesi üzerinde sabittir. İki harmonik fonksiyon için bunu farklarına uygulayın.
 :::
 

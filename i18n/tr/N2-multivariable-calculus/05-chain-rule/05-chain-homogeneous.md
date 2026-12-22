@@ -17,13 +17,13 @@ $C \subseteq \mathbb{R}^n$ bir koni ve $k$ bir gerçek sayı olsun. Bir $f \colo
 $$ f(t\mathbf{x}) = t^k f(\mathbf{x}) \quad \text{şu değerlerin her biri için: } \mathbf{x} \in C \text{ ve } t > 0 . $$
 :::
 
-Her $\{t\mathbf{x} : t > 0\}$ ışını üzerinde $k$ dereceli bir homojen fonksiyon, $t^k$'nın bir katıdır. Bu yüzden birim küre üzerindeki değerleri onu her yerde belirler: $\mathbf{x} \ne \mathbf{0}$ için $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^k f(\mathbf{x} / \lVert \mathbf{x} \rVert)$ olur.
+Her $\{t\mathbf{x} : t > 0\}$ ışını üzerinde $k$ dereceli bir homojen fonksiyon, $t^k$'nin bir katıdır. Bu yüzden birim küre üzerindeki değerleri onu her yerde belirler: $\mathbf{x} \ne \mathbf{0}$ için $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^k f(\mathbf{x} / \lVert \mathbf{x} \rVert)$ olur.
 
 ::: example ex:chain-homogeneous-examples (Homojen fonksiyonlar)
 1. Bütün terimlerinin derecesi $k$ olan bir polinom, örneğin $x^2 y + y^3$ ya da $x^3 - 3xy^2$, $\mathbb{R}^n$ üzerinde $k$ dereceli homojendir. Böyle bir polinom $k$ dereceli bir formdur. A1'deki kuadratik formlar $k = 2$ durumudur (@def:quadratic-form).
 2. $\lVert \mathbf{x} \rVert$ normu 1 dereceli homojendir. Bir nokta kütlenin potansiyeli olan $1 / \lVert \mathbf{x} \rVert$ ise $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ üzerinde $-1$ dereceli homojendir.
 3. $y > 0$ yarı düzlemi üzerinde $x/y$ fonksiyonu 0 dereceli homojendir; orijinden çıkan her ışın üzerinde sabittir.
-4. Ekonomide, sermayesi $K > 0$ ve işgücü $L > 0$ olan bir firmanın çıktısı çoğu zaman $0 < \alpha < 1$ olmak üzere $F(K, L) = K^{\alpha} L^{1 - \alpha}$ ile modellenir; bu bir Cobb-Douglas fonksiyonudur. Bu fonksiyon 1 dereceli homojendir: iki kat sermaye ve iki kat işgücü, iki kat çıktı verir.
+4. Ekonomide, sermayesi $K > 0$ ve iş gücü $L > 0$ olan bir firmanın çıktısı çoğu zaman $0 < \alpha < 1$ olmak üzere $F(K, L) = K^{\alpha} L^{1 - \alpha}$ ile modellenir; bu bir Cobb-Douglas fonksiyonudur. Bu fonksiyon 1 dereceli homojendir: iki kat sermaye ve iki kat iş gücü, iki kat çıktı verir.
 :::
 
 ::: proposition prop:euler-homogeneous (Euler özdeşliği)
@@ -47,7 +47,7 @@ $$ \psi'(t) = -k t^{-k-1} f(t\mathbf{x}) + t^{-k} \, \nabla f(t\mathbf{x}) \cdot
 ::: example ex:chain-cobb-douglas (Ekonomide Euler özdeşliği)
 1 dereceli $F(K, L) = K^{\alpha} L^{1 - \alpha}$ için @eq:chain-euler şöyle yazılır:
 $$ K \frac{\partial F}{\partial K} + L \frac{\partial F}{\partial L} = F(K, L) . $$
-Kısmi türevler marjinal ürünlerdir: bir birim daha sermayeden ya da bir birim daha işgücünden elde edilen ek çıktı. Her birim sermaye marjinal ürününü, her birim işgücü de kendi marjinal ürününü kazanırsa, ödemelerin toplamı bütün çıktıya eşit olur. $\alpha = 0.3$ ile sermaye $K \cdot 0.3 F / K = 0.3 F$, işgücü $0.7 F$ alır.
+Kısmi türevler marjinal ürünlerdir: bir birim daha sermayeden ya da bir birim daha iş gücünden elde edilen ek çıktı. Her birim sermaye marjinal ürününü, her birim iş gücü de kendi marjinal ürününü kazanırsa, ödemelerin toplamı bütün çıktıya eşit olur. $\alpha = 0.3$ ile sermaye $K \cdot 0.3 F / K = 0.3 F$, iş gücü $0.7 F$ alır.
 :::
 
 Homojen bir fonksiyonun kısmi türevleri de homojendir ve dereceleri bir eksiktir. $f(t\mathbf{x}) = t^k f(\mathbf{x})$ eşitliğinin $t$ sabitken $x_i$'ye göre türevini alın. Zincir kuralı solda bir $t$ çarpanı verir, bu yüzden $t \, \frac{\partial f}{\partial x_i}(t\mathbf{x}) = t^k \frac{\partial f}{\partial x_i}(\mathbf{x})$ olur ve buradan şu eşitlik çıkar:

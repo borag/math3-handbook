@@ -21,7 +21,7 @@ Bir $\mathbf{u} = (\cos\theta, \sin\theta)$ birim vektörü ve $t \ne 0$ için f
 :::
 
 ::: figure fig:tot-bad-function {fig=n2-bad-function width=0.75}
-Yarıçapı 1 olan daire üzerinde $f(x, y) = xy/(x^2 + y^2)$ fonksiyonunun grafiği. Grafik, orijinden çıkan 32 ışın üzerindeki doğru parçalarıyla ve birim çember üzerindeki eğrisiyle çizilmiştir. Orijinden çıkan her ışının üzerinde grafik, $\tfrac{1}{2}\sin 2\theta$ yüksekliğinde yatay bir doğru parçasıdır. Yükseklikler $-1/2$ ile $1/2$ arasında değişir, bu yüzden orijin yakınında $f$, $[-1/2, 1/2]$ içindeki bütün değerleri alır. Eksenler boyunca yükseklik 0'dır ve bu, kısmi türevlerin 0 olmasını verir.
+Yarıçapı 1 olan disk üzerinde $f(x, y) = xy/(x^2 + y^2)$ fonksiyonunun grafiği. Grafik, orijinden çıkan 32 ışın üzerindeki doğru parçalarıyla ve birim çember üzerindeki eğrisiyle çizilmiştir. Orijinden çıkan her ışının üzerinde grafik, $\tfrac{1}{2}\sin 2\theta$ yüksekliğinde yatay bir doğru parçasıdır. Yükseklikler $-1/2$ ile $1/2$ arasında değişir, bu yüzden orijin yakınında $f$, $[-1/2, 1/2]$ içindeki bütün değerleri alır. Eksenler boyunca yükseklik 0'dır ve bu, kısmi türevlerin 0 olmasını verir.
 :::
 
 Kısmi türevler $f$'ye yalnızca orijinden geçen iki doğru boyunca bakar. Bu doğruların dışında $f$ her şeyi yapabilir. O hâlde bütün doğrular boyunca yönlü türevleri istemek doğaldır. Sonraki örnek bunun da yetmediğini gösteriyor.

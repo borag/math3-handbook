@@ -21,7 +21,7 @@ oluyorsa $f \colon C \to \mathbb{R}$ fonksiyonuna **dışbükey** (convex) denir
 $(1 - t)\mathbf{x} + t\mathbf{y}$ noktası $\mathbf{x}$'ten $\mathbf{y}$'ye giden doğru parçası üzerinde ilerler ve @eq:ext-convex eşitsizliğinin sağ tarafı grafiğin kirişi üzerinde ilerler. Bu yüzden $f$, ancak ve ancak $C$ içindeki her doğru parçasında $\varphi(t) = f\big(\mathbf{x} + t(\mathbf{y} - \mathbf{x})\big)$ tek değişkenli fonksiyonu N1 anlamında dışbükeyse dışbükeydir. @fig:ext-convex-bowl içindeki resim bir kirişi ve bir kısıtlamayı gösterir.
 
 ::: figure fig:ext-convex-bowl {fig=n2-convex-bowl width=0.95}
-$f(x, y) = \tfrac12 x^2 + \tfrac14 xy + y^2$ dışbükey fonksiyonu. (a) $P = (-0.9, -0.5)$ noktasından $Q = (0.8, 0.7)$ noktasına giden doğru parçasının üzerindeki eğri ve uçlarını birleştiren kiriş. Kiriş eğrinin üstündedir. (b) $0 \le t \le 1$ için $\varphi(t) = f\big(P + t(Q - P)\big)$ kısıtlaması: kirişinin altında kalan dışbükey bir parabol.
+$f(x, y) = \tfrac12 x^2 + \tfrac14 xy + y^2$ dışbükey fonksiyonu. (a) Grafik, $P = (-0.9, -0.5)$ noktasından $Q = (0.8, 0.7)$ noktasına giden doğru parçasının üzerindeki eğri ve uçlarını birleştiren kiriş. Kiriş eğrinin üstündedir. (b) $0 \le t \le 1$ için $\varphi(t) = f\big(P + t(Q - P)\big)$ kısıtlaması: kirişinin altında kalan dışbükey bir parabol.
 :::
 
 Doğrusal fonksiyonlar dışbükeydir ve @eq:ext-convex eşitsizliğinde eşitlik sağlanır. Norm da dışbükeydir, çünkü üçgen eşitsizliğinden $\lVert (1 - t)\mathbf{x} + t\mathbf{y} \rVert \le (1 - t)\lVert \mathbf{x} \rVert + t \lVert \mathbf{y} \rVert$ çıkar. Türevlenebilir fonksiyonlar için iki test vardır: biri gradyanla, biri Hesse matrisiyle.
@@ -97,7 +97,7 @@ Bu yönteme **gradyan inişi** (gradient descent) denir. $t_k > 0$ sayısı adı
 7. | $\mathbf{x} = \mathbf{x} - t\mathbf{g}$ olsun
 :::
 
-Sabit bir $t$ adımıyla 5. ve 6. adımları çıkarın. 6. adımdaki döngü sona erer. $\psi(t) = f(\mathbf{x} - t\mathbf{g})$ fonksiyonu için zincir kuralı gereğince $\psi'(0) = -\lVert \mathbf{g} \rVert^2$ olur, yani $\psi(t) = f(\mathbf{x}) - t \lVert \mathbf{g} \rVert^2 + o(t)$ olur. $c < 1$ olduğundan bu değer, yeterince küçük her $t > 0$ için $f(\mathbf{x}) - ct\lVert \mathbf{g} \rVert^2$ değerinden küçüktür. O zaman her adım $f$ değerini en az $ct\lVert \mathbf{g} \rVert^2$ kadar düşürür. $10^{-4}$ gibi küçük bir $c$, $f$ değerini azıcık da olsa düşüren adımların çoğunu kabul eder.
+Sabit bir $t$ adımı kullanıyorsanız 5. ve 6. adımları atlayın. 6. adımdaki döngü sona erer. $\psi(t) = f(\mathbf{x} - t\mathbf{g})$ fonksiyonu için zincir kuralı gereğince $\psi'(0) = -\lVert \mathbf{g} \rVert^2$ olur, yani $\psi(t) = f(\mathbf{x}) - t \lVert \mathbf{g} \rVert^2 + o(t)$ olur. $c < 1$ olduğundan bu değer, yeterince küçük her $t > 0$ için $f(\mathbf{x}) - ct\lVert \mathbf{g} \rVert^2$ değerinden küçüktür. O zaman her adım $f$ değerini en az $ct\lVert \mathbf{g} \rVert^2$ kadar düşürür. $10^{-4}$ gibi küçük bir $c$, $f$ değerini azıcık da olsa düşüren adımların çoğunu kabul eder.
 
 İki Go fonksiyonu algoritmayı izler. `Fixed` fonksiyonu sabit bir $t$ ile $n$ adım atar:
 
@@ -151,7 +151,7 @@ Her adımda iki koordinat da $\pm \tfrac{9}{11}$ ile çarpılır, bu yüzden $\l
 :::
 
 ::: figure fig:ext-gradient-descent-path {fig=n2-gradient-descent-path width=0.95}
-İki vadide gradyan inişi. (a) $\tfrac12(x^2 + 10y^2)$ vadisi, $(4, 1)$ noktasından sabit $t = 2/11$ adımıyla: her adım vadiyi çaprazlar ve minimuma olan uzaklık $9/11$ çarpanıyla küçülür. (b) $100(y - x^2)^2 + (1 - x)^2$ Rosenbrock fonksiyonu, $(-1.2, 1)$ noktasından geri izlemeyle: yol kesikli $y = x^2$ parabolü boyunca eğri vadiye düşer, sonra onun boyunca $(1, 1)$ minimumuna doğru sürünür.
+İki vadide gradyan inişi. (a) $\tfrac12(x^2 + 10y^2)$ vadisi, $(4, 1)$ noktasından sabit $t = 2/11$ adımıyla: her adım vadiyi çaprazlar ve minimuma olan uzaklık $9/11$ çarpanıyla küçülür. (b) $100(y - x^2)^2 + (1 - x)^2$ Rosenbrock fonksiyonu, $(-1.2, 1)$ noktasından geri izlemeyle: yol, kesikli $y = x^2$ parabolü boyunca uzanan eğri vadiye iner, sonra vadi boyunca $(1, 1)$ minimumuna doğru sürünür.
 :::
 
 ::: example ex:ext-rosenbrock (Rosenbrock fonksiyonu)

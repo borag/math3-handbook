@@ -35,7 +35,7 @@ $$ \operatorname{div} \operatorname{curl} \mathbf{F} = (R_{yx} - Q_{zx}) + (P_{z
 Schwarz teoremi gereğince altı terim ikişer ikişer birbirini götürür.
 :::
 
-Bu iki özdeşlik integral teoremleriyle uyum içindedir. $\mathbf{F} = \nabla f$ ise $\mathbf{F}$'nin her kapalı eğri boyunca dolaşımı, gradyan teoremi (@thm:gradient-theorem) gereğince 0'dır. O zaman Stokes teoremi, $\operatorname{curl} \mathbf{F}$'nin her küçük daireden geçen akısının 0 olduğunu söyler ve @prop:sg-curl-circulation gereğince $\operatorname{curl} \mathbf{F} = \mathbf{0}$ bulunur. Aynı biçimde @eq:sg-closed-curl, bir rotasyonelin her kapalı yüzeyden dışarı akısının 0 olduğunu söyler, sonra @eq:sg-div-limit ile $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ elde edilir.
+Bu iki özdeşlik integral teoremleriyle uyum içindedir. $\mathbf{F} = \nabla f$ ise $\mathbf{F}$'nin her kapalı eğri boyunca dolaşımı, gradyan teoremi (@thm:gradient-theorem) gereğince 0'dır. O zaman Stokes teoremi, $\operatorname{curl} \mathbf{F}$'nin her küçük diskten geçen akısının 0 olduğunu söyler ve @prop:sg-curl-circulation gereğince $\operatorname{curl} \mathbf{F} = \mathbf{0}$ bulunur. Aynı biçimde @eq:sg-closed-curl, bir rotasyonelin her kapalı yüzeyden dışarı akısının 0 olduğunu söyler, sonra @eq:sg-div-limit ile $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ elde edilir.
 
 ## Karşıt sorular
 

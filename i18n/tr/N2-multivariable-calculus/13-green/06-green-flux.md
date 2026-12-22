@@ -17,9 +17,9 @@ $$ \int_{\partial D} \mathbf{F} \cdot \mathbf{T} \, ds = \iint_D \operatorname{c
 
 Bunu, merkezi $\mathbf{p}$ olan ve kenarı $h$ olan küçük bir $R_h$ karesine uygulayın. Skaler rotasyonel süreklidir, bu yüzden $h$ küçükken $R_h$ üzerinde $\operatorname{curl} \mathbf{F}(\mathbf{p})$ değerinden küçük bir miktar kadar farklıdır. Böylece şu eşitlik elde edilir:
 $$ \operatorname{curl} \mathbf{F}(\mathbf{p}) = \lim_{h \to 0} \frac{1}{h^2} \int_{\partial R_h} \mathbf{F} \cdot \mathbf{T} \, ds . $$ {#eq:green-curl-limit}
-Bir noktadaki skaler rotasyonel, o noktanın etrafındaki birim alan başına dolaşımdır. Akışkana $\mathbf{p}$ noktasında konan küçük bir kanatlı çark, $\operatorname{curl} \mathbf{F}(\mathbf{p}) > 0$ ise saat yönünün tersine, negatifse saat yönünde döner. @fig:green-circulation-cells içindeki resim, küçük karelerin dolaşımlarının sınır etrafındaki dolaşımda nasıl toplandığını gösteriyor.
+Bir noktadaki skaler rotasyonel, o noktanın etrafındaki birim alan başına dolaşımdır. Akışkana $\mathbf{p}$ noktasına konan küçük bir kanatlı çark, $\operatorname{curl} \mathbf{F}(\mathbf{p}) > 0$ ise saat yönünün tersine, negatifse saat yönünde döner. @fig:green-circulation-cells içindeki resim, küçük karelerin dolaşımlarının toplanarak sınır etrafındaki dolaşımı nasıl verdiğini gösteriyor.
 
-Bir vektör alanı, daireler çizerek akmadan da kanatlı çarkı döndürebilir. $\mathbf{F} = (y, 0)$ kayma akışı, akışkanı $x$ ekseninin üstünde sağa, altında sola doğru hareket ettirir. Akış çizgileri doğrudur ama $\operatorname{curl} \mathbf{F} = 0 - 1 = -1$ olur. Kanatlı çark üst tarafında alt tarafından daha hızlı bir akış hisseder, bu yüzden saat yönünde döner. Tersine, @eq:green-angle-field ile verilen açı alanı daireler çizerek akar ama skaler rotasyoneli orijinden uzakta 0'dır.
+Bir vektör alanı, daireler çizerek akmadan da kanatlı çarkı döndürebilir. $\mathbf{F} = (y, 0)$ kayma akışı, akışkanı $x$ ekseninin üstünde sağa, altında sola doğru hareket ettirir. Akış çizgileri doğrudur ama $\operatorname{curl} \mathbf{F} = 0 - 1 = -1$ olur. Kanatlı çark üst tarafında alt tarafından daha hızlı bir akış hisseder, bu yüzden saat yönünde döner. Tersine, @eq:green-angle-field ile verilen açı alanı daireler çizerek akar ama skaler rotasyoneli orijin dışında 0'dır.
 
 ## Akı
 
@@ -51,10 +51,10 @@ Green teoremini, $\mathbf{F}$ alanının saat yönünün tersine çeyrek tur dö
 ::: lean prop:green-flux-form
 :::
 
-@fig:green-flux-boundary içindeki resimde $\mathbf{F}(x, y) = (x, y)/2$ vektör alanı bir dairenin sınırından geçiyor. Diverjansı $1/2 + 1/2 = 1$ olduğundan akı, dairenin alanına eşittir.
+@fig:green-flux-boundary içindeki resimde $\mathbf{F}(x, y) = (x, y)/2$ vektör alanı bir diskin sınırından geçiyor. Diverjansı $1/2 + 1/2 = 1$ olduğundan akı, diskin alanına eşittir.
 
 ::: figure fig:green-flux-boundary {fig=n2-flux-boundary width=0.7}
-$\mathbf{F}(x, y) = (x, y)/2$ alanı ve yarıçapı 1.5 olan daire. Sınır çemberinin sekiz noktasında vektör alanı renkli çizilmiştir. Orada vektör alanı $0.75 \, \mathbf{n}$ değerine eşittir. Burada $\mathbf{n}$, dışarı bakan birim normaldir. Vektör alanı her yerde daireden dışarı akar ve diverjansı her noktada 1'dir, bu yüzden akı dairenin alanı olan $2.25\pi$ değerine eşittir.
+$\mathbf{F}(x, y) = (x, y)/2$ alanı ve yarıçapı 1.5 olan disk. Sınır çemberinin sekiz noktasında vektör alanı renkli çizilmiştir. Orada vektör alanı $0.75 \, \mathbf{n}$ değerine eşittir. Burada $\mathbf{n}$, dışarı bakan birim normaldir. Vektör alanı her yerde diskten dışarı akar ve diverjansı her noktada 1'dir, bu yüzden akı diskin alanı olan $2.25\pi$ değerine eşittir.
 :::
 
 Rotasyonel için kullanılan aynı akıl yürütme diverjansın anlamını verir. Diverjans, küçük bir kareden dışarı çıkan akının birim alan başına değeridir:
@@ -62,7 +62,7 @@ $$ \operatorname{div} \mathbf{F}(\mathbf{p}) = \lim_{h \to 0} \frac{1}{h^2} \int
 $\operatorname{div} \mathbf{F} > 0$ olan yerde akışkan bir kaynaktan dışarı yayılır, $\operatorname{div} \mathbf{F} < 0$ olan yerde bir kuyuda toplanır. Sıkıştırılmayan ve kaynağı olmayan bir akışkanda $\operatorname{div} \mathbf{F} = 0$ olur. O zaman $U$ içinde bir bölgeyi sınırlayan her kapalı eğriden geçen akı 0'dır.
 
 ::: example ex:green-radial-rotation (Radyal alan ve dönme alanı)
-$\mathbf{F} = (x, y)$ radyal alanı için $\operatorname{div} \mathbf{F} = 2$ ve $\operatorname{curl} \mathbf{F} = 0$ elde ederiz. Yarıçapı $r$ olan çember üzerinde vektör alanı $r\mathbf{n}$ olur, bu yüzden akı $r \cdot 2\pi r = 2\pi r^2$ olur ve bu, dairenin alanının iki katıdır. Dolaşım 0'dır, çünkü $\mathbf{F} \cdot \mathbf{T} = 0$.
+$\mathbf{F} = (x, y)$ radyal alanı için $\operatorname{div} \mathbf{F} = 2$ ve $\operatorname{curl} \mathbf{F} = 0$ elde ederiz. Yarıçapı $r$ olan çember üzerinde vektör alanı $r\mathbf{n}$ olur, bu yüzden akı $r \cdot 2\pi r = 2\pi r^2$ olur ve bu, diskin alanının iki katıdır. Dolaşım 0'dır, çünkü $\mathbf{F} \cdot \mathbf{T} = 0$.
 
 $\mathbf{G} = (-y, x)$ dönme alanı için roller değişir: $\operatorname{div} \mathbf{G} = 0$ ve $\operatorname{curl} \mathbf{G} = 2$. Çember üzerinde vektör alanı $r\mathbf{T}$ olur, bu yüzden akı 0, dolaşım $2\pi r^2$ olur.
 :::

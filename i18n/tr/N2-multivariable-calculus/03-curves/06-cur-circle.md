@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N1, sinüsü ve kosinüsü kuvvet serileriyle tanımladı (@def:sin, @def:cos) $\pi$ sayısını da kosinüsün ilk pozitif sıfırının iki katı olarak tanımladı (@def:pi). Okulda $\pi$, bir çemberin çevresinin çapına oranıdır ve radyan cinsinden bir açı, bir yayın uzunluğudur. N1 bu iki bakış açısının uyuştuğunu göstereceğine söz verdi. Yay uzunluğuyla bunu artık ispatlayabiliriz.
+N1, sinüsü ve kosinüsü kuvvet serileriyle tanımladı (@def:sin, @def:cos), $\pi$ sayısını da kosinüsün ilk pozitif sıfırının iki katı olarak tanımladı (@def:pi). Okulda $\pi$, bir çemberin çevresinin çapına oranıdır ve radyan cinsinden bir açı, bir yayın uzunluğudur. N1 bu iki bakış açısının uyuştuğunu göstereceğine söz verdi. Yay uzunluğuyla bunu artık ispatlayabiliriz.
 
 ::: proposition prop:circle-arc-length (Birim çemberde yay uzunluğu)
 $0 \le \theta \le 2\pi$ için, $(1, 0)$ noktasından $(\cos\theta, \sin\theta)$ noktasına kadar uzanan, $0 \le t \le \theta$ için $\mathbf{c}(t) = (\cos t, \sin t)$ birim çember yayının uzunluğu $\theta$'dır. Özellikle birim çemberin çevresi $2\pi$'dir.

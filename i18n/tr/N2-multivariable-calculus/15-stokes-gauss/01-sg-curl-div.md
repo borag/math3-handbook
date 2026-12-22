@@ -31,7 +31,7 @@ $$ \operatorname{div} \mathbf{F} = \nabla \cdot \mathbf{F} , \qquad \operatornam
 olur. Burada determinant, A1'deki vektörel çarpımda olduğu gibi ilk satırı boyunca açılır ve $\partial_x$ çarpı $Q$, $Q_x$ demektir. Bir $f$ fonksiyonu için gradyan $\nabla f$'dir. Pek çok kitap $\operatorname{div} \mathbf{F}$ ve $\operatorname{curl} \mathbf{F}$ yerine $\nabla \cdot \mathbf{F}$ ve $\nabla \times \mathbf{F}$ yazar.
 
 ::: example ex:sg-rotation (Katı bir dönme)
-Katı bir cisim $z$ ekseni etrafında $\omega$ açısal hızıyla dönüyor. Cismin $\mathbf{x} = (x, y, z)$ noktasının hızı $\mathbf{F} = (-\omega y, \ \omega x, \ 0)$ olur. O zaman
+Katı bir cisim $z$ ekseni etrafında $\omega$ açısal hızıyla dönüyor. Cismin $\mathbf{x} = (x, y, z)$ noktasının hız vektörü $\mathbf{F} = (-\omega y, \ \omega x, \ 0)$ olur. O zaman
 $$ \operatorname{curl} \mathbf{F} = \big( 0 - 0, \ 0 - 0, \ \omega - (-\omega) \big) = (0, 0, 2\omega) , \qquad \operatorname{div} \mathbf{F} = 0 . $$
 Rotasyonel dönme ekseni doğrultusundadır ve uzunluğu açısal hızın iki katıdır. Genel olarak, $\boldsymbol{\omega}$ açısal hız vektörüyle yapılan dönmenin hız alanı $\boldsymbol{\omega} \times \mathbf{x}$'tir ve rotasyoneli $2\boldsymbol{\omega}$'dır (@exr:sg-compute).
 :::
@@ -51,7 +51,7 @@ burada $C_\rho$, $\mathbf{n}$'ye ortogonal düzlemde $\mathbf{p}$ çevresindeki 
 @fig:sg-curl-paddle, ikisi de $z$ ekseni etrafında akan iki alanı karşılaştırıyor. Akış çizgileri rotasyoneli göstermez. (b) panelindeki girdap alanı çemberler boyunca akar ama çarkı döndürmez.
 
 ::: figure fig:sg-curl-paddle {fig=n2-curl-paddle width=0.95}
-$z$ ekseni etrafında çemberler boyunca akan iki alan, yukarıdan görünüşle ve $(1, 0, 0)$ noktasında bir kanatlı çarkla. (a) $(-y, x, 0)$ katı dönmesinin rotasyoneli $(0, 0, 2)$'dir ve çark, eğri okun gösterdiği gibi saat yönünün tersine döner. (b) $(-y, x, 0)/(x^2 + y^2)$ girdabı eksene yakın yerde daha hızlıdır ve eksenden uzakta rotasyoneli $\mathbf{0}$'dır. Akışkan iç kanatta dış kanattakinden daha hızlı hareket eder, ama akış çizgileri de eksen etrafında bükülür ve iki etki birbirini yok eder: çark dönmez.
+$z$ ekseni etrafında çemberler boyunca akan iki alan, yukarıdan görünüşle ve $(1, 0, 0)$ noktasında bir kanatlı çarkla. (a) $(-y, x, 0)$ katı dönmesinin rotasyoneli $(0, 0, 2)$'dir ve çark, eğri okun gösterdiği gibi saat yönünün tersine döner. (b) $(-y, x, 0)/(x^2 + y^2)$ girdabı eksene yakın yerde daha hızlıdır ve eksenin dışında rotasyoneli $\mathbf{0}$'dır. Akışkan iç kanatta dış kanattakinden daha hızlı hareket eder, ama akış çizgileri de eksen etrafında bükülür ve iki etki birbirini yok eder: çark dönmez.
 :::
 
 ## Diverjans, kaynakların yoğunluğu olarak

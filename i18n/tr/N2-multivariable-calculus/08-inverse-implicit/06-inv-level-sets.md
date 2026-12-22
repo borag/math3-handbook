@@ -33,7 +33,7 @@ Yani regüler bir noktanın yakınında düzey kümesi, uzayda bükülmüş bir 
 
 ## Teğet uzay
 
-Bir $S$ düzey kümesinin $\mathbf{a}$ noktasından hangi yönlerde ayrılıp $S$ içinde kalabilirsiniz? $S$ içinde $\mathbf{a}$'dan geçen bir eğrinin $\mathbf{a}$'da bir hızı vardır ve biz bu hızları toplarız.
+Bir $S$ düzey kümesinin $\mathbf{a}$ noktasından hangi yönlerde ayrılıp $S$ içinde kalabilirsiniz? $S$ içinde $\mathbf{a}$'dan geçen bir eğrinin $\mathbf{a}$'da bir hız vektörü vardır ve biz bu vektörleri bir araya getiririz.
 
 ::: definition def:tangent-space-level-set (Bir düzey kümesinin teğet uzayı)
 $S$, $\mathbb{R}^n$'nin bir kümesi olsun ve $\mathbf{a} \in S$ olsun. Değerleri $S$ içinde olan ve $\boldsymbol{\gamma}(0) = \mathbf{a}$, $\boldsymbol{\gamma}'(0) = \mathbf{v}$ koşullarını sağlayan bir $\delta > 0$ ve $C^1$ sınıfından bir $\boldsymbol{\gamma} \colon (-\delta, \delta) \to \mathbb{R}^n$ eğrisi varsa, $\mathbb{R}^n$'nin $\mathbf{v}$ vektörüne $S$'nin $\mathbf{a}$'daki bir teğet vektörü denir. $S$'nin $\mathbf{a}$'daki teğet vektörlerinin kümesine $S$'nin $\mathbf{a}$'daki **teğet uzay**ı (tangent space) denir ve $T_{\mathbf{a}}S$ ile gösterilir.
@@ -76,11 +76,11 @@ $x^2 + 2y^2 + 3z^2 = 6$ elipsoidi, bir regüler değerin düzey kümesidir. $\ma
 :::
 
 ::: example ex:inv-lemniscate (Sekiz şekli)
-$F(x, y) = (x^2 + y^2)^2 - 2(x^2 - y^2)$ olsun. Gradyanı
+$F(x, y) = (x^2 + y^2)^2 - 2(x^2 - y^2)$ olsun. Gradyanı şudur:
 $$ \nabla F(x, y) = \big( 4x(x^2 + y^2 - 1), \ 4y(x^2 + y^2 + 1) \big) . $$
 İkinci bileşen yalnızca $y = 0$ için sıfırdır ve o zaman birinci bileşen $x = 0$ ve $x = \pm 1$ için sıfırdır. Böylece kritik noktalar, $F = 0$ olan $(0, 0)$ ve $F = -1$ olan $(\pm 1, 0)$ noktalarıdır. $0$ ve $-1$ dışındaki her $c$ değeri regülerdir. @fig:inv-figure-eight içindeki resim düzey kümelerini gösterir. $c = -0.6$ için düzey kümesi iki ovaldir, $c = 0.6$ için tek bir kapalı eğridir. İkisi de her noktasında bir teğet doğrusu olan pürüzsüz eğrilerdir.
 
-$F = 0$ düzey kümesi Bernoulli'nin lemniskatıdır, yani bir sekiz şeklidir. Orijinin yakınında $F(x, y) = -2(x^2 - y^2) + (x^2 + y^2)^2$ olur ve eğri $y = \pm x$ doğrularına benzer. $(0, 0)$ yakınında eksenlerin hiçbiri üzerinde bir grafik değildir. Lemniskat içinde kalan ve orijinden geçen eğrilerin hızları arasında $(1, 1)$ ve $(1, -1)$ vardır ama bunların toplamı olan $(2, 0)$ yoktur. Gerçekten, lemniskat içinde $\boldsymbol{\gamma}(0) = \mathbf{0}$ ve $\boldsymbol{\gamma}'(0) = \mathbf{v}$ olan bir $C^1$ eğrisi $\boldsymbol{\gamma}$ için $F(\boldsymbol{\gamma}(t)) = 0$ eşitliğini $t^2$'ye bölün ve $t \to 0$ alın. Bu, $v_1^2 = v_2^2$ verir. Demek ki orijindeki teğet vektörler bir alt uzay oluşturmaz. $F = -1$ düzey kümesi $(\pm 1, 0)$ noktalarından oluşur ve bu hiç de bir eğri değildir.
+$F = 0$ düzey kümesi Bernoulli'nin lemniskatıdır, yani bir sekiz şeklidir. Orijinin yakınında $F(x, y) = -2(x^2 - y^2) + (x^2 + y^2)^2$ olur ve eğri $y = \pm x$ doğrularına benzer. $(0, 0)$ yakınında eksenlerin hiçbiri üzerinde bir grafik değildir. Lemniskat içinde kalan ve orijinden geçen eğrilerin hızları arasında $(1, 1)$ ve $(1, -1)$ vardır ama bunların toplamı olan $(2, 0)$ yoktur. Gerçekten, lemniskat içinde $\boldsymbol{\gamma}(0) = \mathbf{0}$ ve $\boldsymbol{\gamma}'(0) = \mathbf{v}$ olan bir $C^1$ eğrisi $\boldsymbol{\gamma}$ için $F(\boldsymbol{\gamma}(t)) = 0$ eşitliğini $t^2$'ye bölün ve $t \to 0$ alın. Bu, $v_1^2 = v_2^2$ verir. Demek ki orijindeki teğet vektörler bir alt uzay oluşturmaz. $F = -1$ düzey kümesi $(\pm 1, 0)$ iki noktasından oluşur ve bu hiç de bir eğri değildir.
 :::
 
 ::: figure fig:inv-figure-eight {fig=n2-figure-eight width=0.75}

@@ -74,7 +74,7 @@ $\mathbf{B}$, @rem:li-wire içindeki alan olsun.
 :::
 
 ::: exercise exr:li-compute {level=2 compute=true}
-@eq:li-polyline integralini hesaplayan `examples/N2/lineint` içindeki `Polyline` fonksiyonunu ve onu $\mathbf{A}_{\mathbf{p}}$ açı alanına uygulayıp $2\pi$'ye bölen `Winding` fonksiyonunu kullanın.
+@eq:li-polyline toplamını hesaplayan `examples/N2/lineint` içindeki `Polyline` fonksiyonunu ve onu $\mathbf{A}_{\mathbf{p}}$ açı alanına uygulayıp $2\pi$'ye bölen `Winding` fonksiyonunu kullanın.
 
 1. $(-y, x)$ dönme alanı ve birim çemberin eşit aralıklı $m$ noktasından geçen kapalı çokgen için, $m = 10, 100, 1000$ değerlerinde tahmini hesaplayın. Toplamın tam değerinin $m \sin(2\pi/m)$ olduğunu ve hatanın $-(2\pi)^3 / (6m^2)$ değerine yakın olduğunu gösterin.
 2. @fig:li-winding-number içindeki limaçon üzerinde 2000 nokta alın ve $\mathbf{p}_1 = (0.25, 0)$, $\mathbf{p}_2 = (1, 0)$ ve $\mathbf{p}_3 = (-0.6, 0)$ noktaları etrafındaki dolanım sayılarını hesaplayın.
@@ -95,13 +95,13 @@ $\boldsymbol{\gamma}$, $\mathbb{R}^2$ içinde izi $K$ ve uzunluğu $L$ olan kapa
 1. Sıfırdan farklı $\mathbf{u}, \mathbf{v} \in \mathbb{R}^2$ için $\lVert \mathbf{u} / \lVert \mathbf{u} \rVert^2 - \mathbf{v} / \lVert \mathbf{v} \rVert^2 \rVert = \lVert \mathbf{u} - \mathbf{v} \rVert / (\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert)$ olduğunu gösterin ve $\lVert \mathbf{A}(\mathbf{u}) - \mathbf{A}(\mathbf{v}) \rVert$ için aynı sınırı çıkarın.
 2. $\mathbf{p}_0 \notin K$ olsun ve $d > 0$, $\mathbf{p}_0$ noktasının $K$'ye uzaklığı olsun. $\lVert \mathbf{p} - \mathbf{p}_0 \rVert < d/2$ için $|w(\boldsymbol{\gamma}, \mathbf{p}) - w(\boldsymbol{\gamma}, \mathbf{p}_0)| \le L \lVert \mathbf{p} - \mathbf{p}_0 \rVert / (\pi d^2)$ olduğunu gösterin.
 3. $K$ ile kesişmeyen yol bağlantılı bir kümenin bütün $\mathbf{p}$ noktaları için $w(\boldsymbol{\gamma}, \mathbf{p})$ değerinin aynı olduğunu çıkarın.
-4. $K$, $B(\mathbf{0}, \rho)$ dairesinin içinde olsun. $K$'nin dışında kalan bir yolla dairenin dışındaki bir noktaya bağlanabilen her $\mathbf{p}$ noktası için $w(\boldsymbol{\gamma}, \mathbf{p}) = 0$ olduğunu gösterin.
+4. $K$, $B(\mathbf{0}, \rho)$ diskinin içinde olsun. $K$'nin dışında kalan bir yolla diskin dışındaki bir noktaya bağlanabilen her $\mathbf{p}$ noktası için $w(\boldsymbol{\gamma}, \mathbf{p}) = 0$ olduğunu gösterin.
 :::
 
 ::: exercise exr:li-dog-leash {level=3}
 Bir adam, $\boldsymbol{\delta} \colon [a, b] \to \mathbb{R}^2$ kapalı eğrisi boyunca bir ağacın etrafında yürüyor ve köpeği $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ kapalı eğrisi boyunca yürüyor. Ağaç orijindedir ve tasma, adamın ağaca olan uzaklığından kısadır:
 $$ \lVert \boldsymbol{\gamma}(t) - \boldsymbol{\delta}(t) \rVert < \lVert \boldsymbol{\delta}(t) \rVert \quad \text{şu değerlerin her biri için: } t . $$
-İki eğri de aynı bölüntüyle parçalı pürüzsüzdür. $w(\boldsymbol{\gamma}, \mathbf{0}) = w(\boldsymbol{\delta}, \mathbf{0})$ olduğunu ispatlayın: köpek ağacın etrafında adam kadar dolanır.
+İki eğri de aynı bölüntüyle parçalı pürüzsüzdür. $w(\boldsymbol{\gamma}, \mathbf{0}) = w(\boldsymbol{\delta}, \mathbf{0})$ olduğunu ispatlayın: köpek ağacın etrafında adamla aynı sayıda dolanır.
 :::
 
 ::: exercise exr:li-punctured-plane {level=3}
@@ -119,7 +119,7 @@ theorem gradient_theorem (f : ℝ × ℝ → ℝ) (γ : ℝ → ℝ × ℝ) (hf 
 :::
 
 ::: exercise exr:li-fta {level=4 source=gauss1799}
-Bu alıştırma cebirin temel teoremini dolanım sayılarıyla ispatlar. Gauss, bu teoremin uzun süre kabul gören ilk ispatını 1799 tarihli doktora tezinde verdi [@gauss1799]. Düzlemde, polinomun gerçek kısmının ve sanal kısmının 0 olduğu iki eğriyi izledi ve bunların kesişmesi gerektiğini gösterdi. Aşağıdaki ispat, bu bölümün diliyle, bir noktanın etrafında dolanan bir eğri fikrini kullanır.
+Bu alıştırma cebirin temel teoremini dolanım sayılarıyla ispatlar. Gauss, bu teoremin uzun süre kabul gören ilk ispatını 1799 tarihli doktora tezinde verdi [@gauss1799]. Düzlemde, polinomun gerçek kısmının ve sanal kısmının 0 olduğu iki eğriyi izledi ve bunların kesişmesi gerektiğini gösterdi. Aşağıdaki ispat aynı fikri, yani bir noktanın etrafında dolanan bir eğri fikrini, bu bölümün diliyle kullanır.
 
 $\mathbb{C}$ kümesini $\mathbb{R}^2$ ile özdeşleştirin. $p(z) = z^n + a_{n-1} z^{n-1} + \dots + a_1 z + a_0$ karmaşık katsayılı bir polinom ve $n \ge 1$ olsun ve her $z$ için $p(z) \ne 0$ olduğunu varsayın. $\rho \ge 0$ için $\boldsymbol{\gamma}_\rho(t) = p(\rho e^{it})$, $0 \le t \le 2\pi$, $\mathbf{0}$ noktasından geçmeyen $C^1$ sınıfından kapalı bir eğri olsun.
 
@@ -131,8 +131,8 @@ $\mathbb{C}$ kümesini $\mathbb{R}^2$ ile özdeşleştirin. $p(z) = z^n + a_{n-1
 
 ## Konuşalım
 
-- @ex:li-two-paths içinde uçları aynı olan iki yol farklı eğrisel integraller verir, ama bir gradyan alanında bütün yollar aynı değeri verir. Her türden fiziksel bir örnek üzerinde konuşun; örneğin bir tepeye tırmanmak ve bir kutuyu pürüzlü bir zeminde itmek.
+- @ex:li-two-paths içinde uçları aynı olan iki yol farklı eğrisel integraller verir, ama bir gradyan alanında bütün yollar aynı değeri verir. Her iki tür için birer fiziksel örnek üzerinde konuşun; örneğin bir tepeye tırmanmak ve bir kutuyu pürüzlü bir zeminde itmek.
 - Bir alan bir küme üzerinde kapalı olup yine de orada korunumlu olmayabilir. Bir arkadaşınızla kümenin hangi özelliğinin bundan sorumlu olduğunu ve bir halkanın ve bir noktası çıkarılmış bir düzlemin bu özelliğe neden sahip olduğunu, bir yıldızın ise neden sahip olmadığını tartışın.
-- Dolanım sayısı bir integraldir ama her zaman bir tam sayıdır. Toplam ya da limit olarak tanımlanan ama yalnızca tam değerler alabilen gündelik bir nicelik bulun ve karşılaştırın.
+- Dolanım sayısı bir integraldir ama her zaman bir tam sayıdır. Toplam ya da limit olarak tanımlanan ama yalnızca tam sayı değerler alabilen gündelik bir nicelik bulun ve karşılaştırın.
 - Gradyan teoremini, @fig:li-gradient-contours içindeki gibi, eş yükselti eğrileri olan bir haritada yürüyen bir yürüyüşçünün resmiyle, analizin temel teoremini bilen birine öğretin.
 - Küçük bir proje: bir tablette ya da fareyle elle kapalı bir eğri çizin, noktaları kaydedin ve `Winding` ile birkaç nokta etrafındaki dolanım sayısını hesaplayın. Noktaları, @fig:li-winding-number içindeki gibi, dolanım sayılarıyla işaretleyin.

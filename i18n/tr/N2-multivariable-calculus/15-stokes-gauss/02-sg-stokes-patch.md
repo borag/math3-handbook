@@ -43,7 +43,7 @@ $R$'yi içeren bir açık küme üzerinde iki fonksiyon tanımlayalım:
 $$ p(u, v) = \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \mathbf{r}_u(u, v) , \qquad q(u, v) = \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \mathbf{r}_v(u, v) . $$
 $\mathbf{F}$ $C^1$, $\mathbf{r}$ ise $C^2$ sınıfından olduğu için bu fonksiyonlar $C^1$ sınıfındandır.
 
-Önce eğrisel integrali taşıyalım. $t \mapsto (u(t), v(t))$, $\partial R$'nin bir kenarı boyunca ilerlesin. Bunun görüntüsü olan $t \mapsto \mathbf{r}(u(t), v(t))$ eğrisinin hızı, zincir kuralı (@thm:chain-rule-rn) gereğince $\mathbf{r}_u u' + \mathbf{r}_v v'$ olur. Dolayısıyla şu eşitlik geçerlidir:
+Önce eğrisel integrali taşıyalım. $t \mapsto (u(t), v(t))$, $\partial R$'nin bir kenarı boyunca ilerlesin. Bunun görüntüsü olan $t \mapsto \mathbf{r}(u(t), v(t))$ eğrisinin hız vektörü, zincir kuralı (@thm:chain-rule-rn) gereğince $\mathbf{r}_u u' + \mathbf{r}_v v'$ olur. Dolayısıyla şu eşitlik geçerlidir:
 $$ \mathbf{F}(\mathbf{r}) \cdot \frac{d}{dt} \mathbf{r}\big( u(t), v(t) \big) = p \, u' + q \, v' , $$
 yani $\mathbf{F}$'nin kenarın görüntüsü boyunca eğrisel integrali, $(p, q)$ düzlem alanının kenar boyunca eğrisel integraline eşittir. Dört kenarı toplayınca şu bulunur:
 $$ \oint_{\mathbf{r}(\partial R)} \mathbf{F} \cdot d\mathbf{r} = \int_{\partial R} p \, du + q \, dv . $$
@@ -55,7 +55,7 @@ $$ q_u - p_v = \mathbf{r}_v \cdot J\mathbf{r}_u - \mathbf{r}_u \cdot J\mathbf{r}
 Bu, @eq:sg-stokes-patch formülünün integrandıdır. Teoremin son cümlesi, $D = R$ alınarak @def:flux-integral ile elde edilir.
 :::
 
-Teorem, $\mathbf{r}$'nin birebir olmasını da $\mathbf{N} \ne \mathbf{0}$ olmasını da gerektirmez. Bu yüzden daireler ve yarım küreler gibi yüzeyler için kullanışlıdır: bunların bir dikdörtgen üzerindeki doğal dönüşümleri sınırda birebir değildir. $R$'nin bir kenarı tek bir noktaya gönderiliyorsa bu kenarın görüntüsü eğrisel integrale 0 katkı yapar. İki kenar aynı eğrinin üzerine zıt yönlerde gönderiliyorsa katkıları birbirini götürür. İki durumda da sınır eğrisi, gördüğümüz kenara indirgenir.
+Teorem, $\mathbf{r}$'nin birebir olmasını da $\mathbf{N} \ne \mathbf{0}$ olmasını da gerektirmez. Bu yüzden diskler ve yarım küreler gibi yüzeyler için kullanışlıdır: bunların bir dikdörtgen üzerindeki doğal dönüşümleri sınırda birebir değildir. $R$'nin bir kenarı tek bir noktaya gönderiliyorsa bu kenarın görüntüsü eğrisel integrale 0 katkı yapar. İki kenar aynı eğrinin üzerine zıt yönlerde gönderiliyorsa katkıları birbirini götürür. İki durumda da sınır eğrisi, gördüğümüz kenara indirgenir.
 
 ::: example ex:sg-stokes-paraboloid (Bir paraboloit)
 $\mathbf{F} = (z, x, y)$ olsun ve $S$, $z = 1 - x^2 - y^2$ paraboloidinin $xy$-düzleminin üstünde kalan parçası olsun. $R = [0, 1] \times [0, 2\pi]$ üzerinde $\mathbf{r}(s, \theta) = (s \cos\theta, \ s \sin\theta, \ 1 - s^2)$ dönüşümünü kullanın. $s = 0$ kenarı en üstteki $(0, 0, 1)$ noktasına gider. $\theta = 0$ ve $\theta = 2\pi$ kenarları aynı eğriye zıt yönlerde gider. $s = 1$ kenarı, $xy$-düzlemindeki birim çembere saat yönünün tersine gider. Yani eğrisel integral, birim çember etrafındaki dolaşımdır. $\mathbf{r} = (\cos\theta, \sin\theta, 0)$ için $\mathbf{F} = (0, \cos\theta, \sin\theta)$ olur ve şu bulunur:
@@ -67,7 +67,7 @@ $\cos\theta$ ve $\sin\theta$ içeren terimlerin $[0, 2\pi]$ üzerindeki integral
 
 ## Rotasyonelin anlamı
 
-Şimdi @eq:sg-curl-limit formülünü ispatlayabiliriz. $\mathbf{n}$ bir birim vektör olsun ve $\mathbf{a}$, $\mathbf{b}$, $\mathbf{n}$ ortonormal olacak ve $\mathbf{a} \times \mathbf{b} = \mathbf{n}$ olacak biçimde $\mathbf{a}$ ile $\mathbf{b}$ birim vektörlerini seçin. $\mathbf{p}$ çevresinde, $\mathbf{n}$'ye ortogonal düzlemdeki $\rho$ yarıçaplı $D_\rho$ dairesi, $[0, \rho] \times [0, 2\pi]$ dikdörtgeninin şu dönüşüm altındaki görüntüsüdür:
+Şimdi @eq:sg-curl-limit formülünü ispatlayabiliriz. $\mathbf{n}$ bir birim vektör olsun ve $\mathbf{a}$, $\mathbf{b}$, $\mathbf{n}$ ortonormal olacak ve $\mathbf{a} \times \mathbf{b} = \mathbf{n}$ olacak biçimde $\mathbf{a}$ ile $\mathbf{b}$ birim vektörlerini seçin. $\mathbf{p}$ çevresinde, $\mathbf{n}$'ye ortogonal düzlemdeki $\rho$ yarıçaplı $D_\rho$ diski, $[0, \rho] \times [0, 2\pi]$ dikdörtgeninin şu dönüşüm altındaki görüntüsüdür:
 $$ \mathbf{r}(s, \theta) = \mathbf{p} + s \cos\theta \, \mathbf{a} + s \sin\theta \, \mathbf{b} . $$
 
 ::: proposition prop:sg-curl-circulation (Dolaşım yoğunluğu olarak rotasyonel)

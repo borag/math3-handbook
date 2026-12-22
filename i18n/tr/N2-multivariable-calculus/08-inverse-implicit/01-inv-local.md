@@ -45,7 +45,7 @@ Demek ki bir dönüşümün $\mathbf{a}$ yakınında türevlenebilir bir yerel t
 Sıradaki örnekler determinantın neyi söylediğini ve neyi söylemediğini gösterir.
 
 ::: example ex:inv-square-map (Kare dönüşümü)
-$\mathbf{f}(x, y) = (x^2 - y^2, \ 2xy)$ olsun. $z = x + iy$ ile bu, $z \mapsto z^2$ dönüşümüdür, çünkü $(x + iy)^2 = x^2 - y^2 + 2ixy$. Jacobi matrisi ve determinantı
+$\mathbf{f}(x, y) = (x^2 - y^2, \ 2xy)$ olsun. $z = x + iy$ ile bu, $z \mapsto z^2$ dönüşümüdür, çünkü $(x + iy)^2 = x^2 - y^2 + 2ixy$. Jacobi matrisi ve determinantı şunlardır:
 $$ D\mathbf{f}(x, y) = \begin{bmatrix} 2x & -2y \\ 2y & 2x \end{bmatrix}, \qquad \det D\mathbf{f}(x, y) = 4(x^2 + y^2) . $$
 Determinant yalnızca orijinde sıfırdır. Diğer her noktanın yakınında bir yerel ters vardır; @fig:inv-local-inverse içindeki resim bunu gösterir. $\mathbf{a} = (1, 0.5)$ çevresindeki küçük bir $V$ karesi, $\mathbf{f}(\mathbf{a}) = (0.75, 1)$ çevresindeki eğri bir $W$ bölgesi üzerine birebir gider. Ama $\mathbf{f}(-x, -y) = \mathbf{f}(x, y)$ olduğundan $-V$ karesi de aynı $W$ bölgesi üzerine gider. $\mathbf{f}$ düzlemde birebir değildir ve global bir tersi yoktur. $(0.75, 1)$ yakınında iki yerel tersi vardır: bir karmaşık sayının iki karekökü.
 :::
@@ -57,7 +57,7 @@ $\mathbf{f}(x, y) = (x^2 - y^2, 2xy)$ kare dönüşümü. (a) $\mathbf{a} = (1, 
 Bölüm 5'teki $\mathbf{P}(r, \theta) = (r\cos\theta, r\sin\theta)$ kutupsal dönüşümü (@def:polar-map) de aynı biçimde davranır. Jacobi determinantı $r > 0$'dır ama $\mathbf{P}(r, \theta + 2\pi) = \mathbf{P}(r, \theta)$ olduğundan birebir değildir.
 
 ::: example ex:inv-fold (Katlanma)
-$\mathbf{f}(x, y) = (x^2, y)$ olsun. Jacobi determinantı $2x$'tir ve $x = 0$ doğrusu üzerinde sıfırdır. $x > 0$ olan bir noktanın yakınında dönüşümün yerel tersi $(u, v) \mapsto (\sqrt{u}, v)$, $x < 0$ olan bir noktanın yakınında ise $(u, v) \mapsto (-\sqrt{u}, v)$'dir. Doğrunun bir $(0, b)$ noktasının yakınında yerel ters yoktur: $(0, b)$ çevresindeki her daire, küçük $t > 0$ için $(\pm t, b)$ noktalarını içerir ve $\mathbf{f}$ ikisini de $(t^2, b)$ noktasına gönderir. @fig:inv-fold-map içindeki resim, $\mathbf{f}$'nin düzlemi $x = 0$ doğrusu boyunca $u \ge 0$ yarı düzlemi üzerine nasıl katladığını gösterir.
+$\mathbf{f}(x, y) = (x^2, y)$ olsun. Jacobi determinantı $2x$'tir ve $x = 0$ doğrusu üzerinde sıfırdır. $x > 0$ olan bir noktanın yakınında dönüşümün yerel tersi $(u, v) \mapsto (\sqrt{u}, v)$, $x < 0$ olan bir noktanın yakınında ise $(u, v) \mapsto (-\sqrt{u}, v)$'dir. Doğrunun bir $(0, b)$ noktasının yakınında yerel ters yoktur: $(0, b)$ çevresindeki her disk, küçük $t > 0$ için $(\pm t, b)$ noktalarını içerir ve $\mathbf{f}$ ikisini de $(t^2, b)$ noktasına gönderir. @fig:inv-fold-map içindeki resim, $\mathbf{f}$'nin düzlemi $x = 0$ doğrusu boyunca $u \ge 0$ yarı düzlemi üzerine nasıl katladığını gösterir.
 :::
 
 ::: figure fig:inv-fold-map {fig=n2-fold-map width=0.9}

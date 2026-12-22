@@ -58,7 +58,7 @@ $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\m
 Her koordinat $|h_i| \le \lVert \mathbf{h} \rVert$ sağlar, bu yüzden $|\alpha| = k$ için $|\mathbf{h}^\alpha| \le \lVert \mathbf{h} \rVert^k$ olur. $\alpha! \ge 1$ olduğundan son toplam, en çok $\lVert \mathbf{h} \rVert^k$ ile $\sum_{|\alpha| = k} |\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})|$ toplamının çarpımı kadardır. Sonlu sayıda terimin bu toplamı, $k$. mertebeden türevlerin $\mathbf{a}$'daki sürekliliği gereğince $\mathbf{h} \to \mathbf{0}$ iken 0'a yakınsar.
 :::
 
-$k = 2$ için $|\alpha| = 2$ üzerindeki toplam $\tfrac12 \mathbf{h}^{\mathsf T} H_f(\mathbf{a}) \mathbf{h}$'dir ve teorem, 1. maddede bir mertebe fazla pürüzsüzlük isteyerek @thm:taylor-second-order-rn sonucunu geri verir. İki değişkenli durumda $m$. mertebeden terimler şunlardır:
+$k = 2$ için $|\alpha| = 2$ üzerindeki toplam $\tfrac12 \mathbf{h}^{\mathsf T} H_f(\mathbf{a}) \mathbf{h}$'dir ve teorem, 1. maddede bir mertebe fazla pürüzsüzlük isteyerek @thm:taylor-second-order-rn teoremini geri verir. İki değişkenli durumda $m$. mertebeden terimler şunlardır:
 $$ \sum_{j=0}^{m} \frac{1}{j! \, (m - j)!} \, \frac{\partial^m f}{\partial x^j \, \partial y^{m-j}}(\mathbf{a}) \, h^j k^{m-j} = \frac{1}{m!} \sum_{j=0}^{m} \binom{m}{j} \frac{\partial^m f}{\partial x^j \, \partial y^{m-j}}(\mathbf{a}) \, h^j k^{m-j} , $$
 Burada N1'deki binom katsayıları kullanılır.
 

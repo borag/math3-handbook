@@ -119,7 +119,7 @@ $f = x^3 - 3xy^2$ için: $f_{xx} = 6x$, $f_{xy} = f_{yx} = -6y$ ve $f_{yy} = -6x
 :::
 
 ::: solution exr:chain-partial-x-zero
-1. Çıkarılan yarı doğru, $\{x = 0\}$ ve $\{y \ge 0\}$ kapalı kümelerinin kesişimidir, bu yüzden kapalıdır ve $U$ açıktır. $U$'nun $y < 0$ olan her $(x, y)$ noktası, üzerinde $y < 0$ olan bir doğru parçasıyla $(0, -1)$ noktasına bağlanır. $x \ne 0$ olan her nokta, üzerinde $x \ne 0$ olan dikey bir doğru parçasıyla $(x, -1)$ noktasına, oradan da $(0, -1)$ noktasına bağlanır. Yani $U$ yol bağlantılıdır.
+1. Çıkarılan yarı doğru, $\{x = 0\}$ ve $\{y \ge 0\}$ kapalı kümelerinin kesişimidir, bu yüzden kapalıdır ve $U$ açıktır. $U$'nun $y < 0$ olan her $(x, y)$ noktası, üzerinde $y < 0$ olan bir doğru parçasıyla $(0, -1)$ noktasına bağlanır. $x \ne 0$ olan her nokta, üzerinde $x \ne 0$ olan düşey bir doğru parçasıyla $(x, -1)$ noktasına, oradan da $(0, -1)$ noktasına bağlanır. Yani $U$ yol bağlantılıdır.
 2. $x > 0$ ve $y > 0$ olan bir noktanın yakınında $f = y^2$. $x < 0$ ya da $y < 0$ olan bir noktanın yakınında $f = 0$. $x > 0$ olan bir $(x, 0)$ noktasının yakınında $f(x, y) = \max(y, 0)^2$ olur; $\max(y, 0)^2 \le y^2$ olduğundan bu fonksiyon $y = 0$ için türevlenebilirdir ve türevi 0'dır. Her durumda $f$, noktanın yakınında $x$'e bağlı değildir, bu yüzden $\partial f / \partial x = 0$.
 3. $f(1, 1) = 1$ ve $f(-1, 1) = 0$.
 4. $U$, $y$ yüksekliğindeki doğruyla bir aralıkta kesişiyorsa, bu aralık üzerinde $x \mapsto f(x, y)$ fonksiyonunun türevi sıfırdır, bu yüzden bu fonksiyon @prop:zero-derivative-constant gereğince sabittir. Dışbükey bir küme her doğruyla, doğrunun dışbükey bir alt kümesinde, yani bir aralıkta kesişir.

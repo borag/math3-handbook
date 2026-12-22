@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir hava durumu haritası, hava basıncını iki değişkenli, boylam ve enlemin bir fonksiyonu olarak gösterir. Bir meteorolog haritayı bir noktanın yakınında okur: bir şehirde basınç yüksekse, çevresindeki şehirlerde de basınç yüksektir. Bu, sürekliliktir ve düzlemde “bir noktanın çevresi” kavramını gerektirir. Doğruda bu kavram bir $(a - r, a + r)$ aralığıdır. $\mathbb{R}^n$ içinde ise bir yuvardır, yani merkeze uzaklığı $r$'den küçük olan noktaların kümesi. @fig:top-open-closed içindeki resim kenarı olmayan bir yuvarı, kenarıyla birlikte bir yuvarı ve ne açık ne kapalı olan bir kümeyi gösteriyor.
 
 ::: figure fig:top-open-closed {fig=n2-open-closed width=0.95}
-Düzlemde üç küme. (a) $x^2 + y^2 < 1$ açık dairesi: kesikli çizilen kenarı daireye ait değildir ve dairenin her noktasının çevresinde kümenin içinde kalan küçük bir daire vardır. (b) Kenarıyla birlikte $x^2 + y^2 \le 1$ kapalı dairesi. (c) Kenarının yalnızca üst yarısını içeren daire: ne açıktır ne kapalıdır.
+Düzlemde üç küme. (a) $x^2 + y^2 < 1$ açık diski: kesikli çizilen kenarı diske ait değildir ve diskin her noktasının çevresinde kümenin içinde kalan küçük bir disk vardır. (b) Kenarıyla birlikte $x^2 + y^2 \le 1$ kapalı diski. (c) Kenarının yalnızca üst yarısını içeren disk: ne açıktır ne kapalıdır.
 :::
 
 Bu bölüm, N1'deki doğrunun topolojisini $\mathbb{R}^n$ içine taşır. Yuvarlar açık ve kapalı kümeleri, onlarla birlikte de bir kümenin içini, kapanışını ve sınırını verir. Noktalardan oluşan diziler, her koordinat yakınsadığında yakınsar; bu yüzden N1'deki dizi teoremlerinin çoğu koordinat koordinat aktarılır. Bolzano-Weierstrass teoremi $\mathbb{R}^n$ içinde de geçerlidir ve kompakt kümeleri verir: Heine-Borel teoremine göre bunlar kapalı ve sınırlı kümelerdir. Sonra çok değişkenli fonksiyonların limitleri ve sürekliliği gelir, bir uyarıyla: bir fonksiyonun bir noktadan geçen her doğru boyunca limiti 0 olabilir ve yine de o noktada limiti olmayabilir. N1'in $[a, b]$ üzerinde sürekli fonksiyonlara ilişkin iki teoremi, kompakt kümeler üzerine teoremlere dönüşür: sürekli bir fonksiyonun orada bir maksimumu vardır ve fonksiyon orada düzgün süreklidir. Bölüm, ara değer teoreminin geçerli olduğu yol bağlantılı kümelerle sona erer.
@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $\mathbb{R}^n$ içindeki bir kümenin açık, kapalı, sınırlı ya da kompakt olup olmadığına karar vermek; iç, kapanış ve sınırını bulmak;
 - $\mathbb{R}^n$ içindeki dizilerin limitlerini koordinat koordinat hesaplamak;
-- çok değişkenli bir fonksiyonun sürekli olduğunu ya da bir limitin var olmadığını, iki yaklaşma yoluyla ispatlamak;
+- çok değişkenli bir fonksiyonun sürekli olduğunu ispatlamak ya da iki farklı yaklaşma yolu kullanarak bir limitin var olmadığını ispatlamak;
 - kompakt kümelerde uç değer teoremini, yol bağlantılı kümelerde ara değer teoremini kullanmak.
 
 ## Ön koşullar

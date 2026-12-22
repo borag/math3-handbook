@@ -51,10 +51,10 @@ $$ E = \{ (x, y, z) : (x, y) \in D, \ \varphi(x, y) \le z \le \psi(x, y) \} , $$
 burada $D$, $xy$-düzleminin bir temel bölgesidir ve $\varphi \le \psi$, $D$ üzerinde sürekli, $D$'nin içinde $C^1$ sınıfından fonksiyonlardır. $x$ ve $y$ koordinatları için de harflerin rolleri değiştirilerek aynısı geçerlidir. Ayrıca $E$'nin sınırı sonlu sayıda regüler yüzey yamasından oluşur.
 :::
 
-Kutular, dört yüzlüler, yuvarlar ve dolu silindirler temel cisimlerdir. $a$ yarıçaplı yuvar için $D$ bölgesi $a$ yarıçaplı dairedir ve $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$'dir. Bu fonksiyonun $x^2 + y^2 = a^2$ çemberinde türevi yoktur ve tanımın türevi yalnızca $D$'nin içinde istemesinin nedeni budur. Dolu bir koni temel cisim değildir, çünkü ucu $D$'nin içinde bir noktadır ve orada $\varphi$'nin türevi yoktur. Basit bir cismin sınırının üç parçası vardır; @fig:sg-gauss-elementary içindeki resme bakın. Bunlar üst yüz, yani $\psi$'nin grafiği; alt yüz, yani $\varphi$'nin grafiği; ve yan duvardır. Yan duvar, $(x, y)$'nin $\partial D$ üzerinde ve $\varphi \le z \le \psi$ olduğu $(x, y, z)$ noktalarının kümesidir. Yan duvar düşeydir ve boş olabilir.
+Kutular, dört yüzlüler, yuvarlar ve dolu silindirler temel cisimlerdir. $a$ yarıçaplı yuvar için $D$ bölgesi $a$ yarıçaplı disktir ve $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$'dir. Bu fonksiyonun $x^2 + y^2 = a^2$ çemberinde türevi yoktur ve tanımın türevi yalnızca $D$'nin içinde istemesinin nedeni budur. Dolu bir koni temel cisim değildir, çünkü ucu $D$'nin içinde bir noktadır ve orada $\varphi$'nin türevi yoktur. Bir temel cismin sınırının üç parçası vardır; @fig:sg-gauss-elementary içindeki resme bakın. Bunlar üst yüz, yani $\psi$'nin grafiği; alt yüz, yani $\varphi$'nin grafiği; ve yan duvardır. Yan duvar, $(x, y)$'nin $\partial D$ üzerinde ve $\varphi \le z \le \psi$ olduğu $(x, y, z)$ noktalarının kümesidir. Yan duvar düşeydir ve boş olabilir.
 
 ::: figure fig:sg-gauss-elementary {fig=n2-gauss-elementary width=0.75}
-$xy$-düzleminin bir $D$ dairesi üzerinde, aşağıda $\varphi$'nin grafiği ile yukarıda $\psi$'nin grafiği arasında kalan bir cisim. Dış normal üstte yukarı, altta aşağı, düşey yan duvarda yana doğrudur. Düşey bir doğru parçası cisme alttan girer, üstten çıkar.
+$xy$-düzleminin bir $D$ diski üzerinde, aşağıda $\varphi$'nin grafiği ile yukarıda $\psi$'nin grafiği arasında kalan bir cisim. Dış normal üstte yukarı, altta aşağı, düşey yan duvarda yana doğrudur. Düşey bir doğru parçası cisme alttan girer, üstten çıkar.
 :::
 
 ::: theorem thm:gauss-elementary (Temel cisim için Gauss teoremi)
@@ -76,7 +76,7 @@ burada son eşitlik $z$ değişkeninde analizin temel teoreminden gelir. Sağ ta
 ## Örnekler
 
 ::: example ex:sg-gauss-cylinder (Bir silindir)
-$E$, $x^2 + y^2 \le 4$, $0 \le z \le 3$ dolu silindiri ve $\mathbf{F} = (x^3, \ y^3, \ z^2)$ olsun. Eğri yan yüzden ve iki daireden geçen akı için üç integral gerekir. Gauss teoremiyle $\operatorname{div} \mathbf{F} = 3x^2 + 3y^2 + 2z$ olur ve silindirik koordinatlarda şu bulunur:
+$E$, $x^2 + y^2 \le 4$, $0 \le z \le 3$ dolu silindiri ve $\mathbf{F} = (x^3, \ y^3, \ z^2)$ olsun. Eğri yan yüzden ve iki diskten geçen akı için üç integral gerekir. Gauss teoremiyle $\operatorname{div} \mathbf{F} = 3x^2 + 3y^2 + 2z$ olur ve silindirik koordinatlarda şu bulunur:
 $$ \iiint_E \operatorname{div} \mathbf{F} \, dV = \int_0^3 \int_0^{2\pi} \int_0^2 (3s^2 + 2z) \, s \, ds \, d\theta \, dz = \int_0^3 2\pi (12 + 4z) \, dz = 72\pi + 36\pi = 108\pi . $$
 :::
 

@@ -10,7 +10,7 @@ Olasılık teorisindeki normal dağılımların yoğunlukları $e^{-q(\mathbf{x}
 
 ## Standart durum
 
-Negatif olmayan fonksiyonların $\mathbb{R}^n$ üzerindeki has olmayan integralleri, @sec:mult-improper içindeki gibi, $Q_a = [-a, a]^n$ küpleri üzerindeki limitlerdir. $\mathbb{R}^n$'yi dolduran, artan ve Jordan ölçülebilir kümelerden oluşan her başka aile de, bir ailenin her kümesi öbür ailenin bir kümesinde yer aldığı sürece aynı limiti verir. İspat, düzlemdeki kareler ve daireler için yapılanla aynıdır.
+Negatif olmayan fonksiyonların $\mathbb{R}^n$ üzerindeki has olmayan integralleri, @sec:mult-improper içindeki gibi, $Q_a = [-a, a]^n$ küpleri üzerindeki limitlerdir. $\mathbb{R}^n$'yi dolduran, artan ve Jordan ölçülebilir kümelerden oluşan her başka aile de, bir ailenin her kümesi öbür ailenin bir kümesinde yer aldığı sürece aynı limiti verir. İspat, düzlemdeki kareler ve diskler için yapılanla aynıdır.
 
 $Q_a$ küpü üzerinde $e^{-\lVert \mathbf{x} \rVert^2} = e^{-x_1^2} \cdots e^{-x_n^2}$ fonksiyonu bir çarpımdır. Bu yüzden Fubini teoremi (@cor:mult-iterated) gereğince şunu buluruz:
 $$ \int_{Q_a} e^{-\lVert \mathbf{x} \rVert^2} \, d\mathbf{x} = \Big( \int_{-a}^a e^{-t^2} \, dt \Big)^n \to \pi^{n/2} , $$

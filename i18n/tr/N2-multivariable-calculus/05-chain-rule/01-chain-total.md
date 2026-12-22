@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 4, birkaç değişkenli bir dönüşümün türevini bir doğrusal dönüşüm olarak tanımladı. $U \subseteq \mathbb{R}^n$ açık olsun, $\mathbf{f} \colon U \to \mathbb{R}^m$ olsun ve $\mathbf{a} \in U$ olsun. Eğer
+Bölüm 4, çok değişkenli bir dönüşümün türevini bir doğrusal dönüşüm olarak tanımladı. $U \subseteq \mathbb{R}^n$ açık olsun, $\mathbf{f} \colon U \to \mathbb{R}^m$ olsun ve $\mathbf{a} \in U$ olsun. Eğer
 $$ \mathbf{f}(\mathbf{a} + \mathbf{h}) = \mathbf{f}(\mathbf{a}) + T\mathbf{h} + \mathbf{r}(\mathbf{h}), \qquad \frac{\lVert \mathbf{r}(\mathbf{h}) \rVert}{\lVert \mathbf{h} \rVert} \to 0 \quad (\mathbf{h} \to \mathbf{0}) $$ {#eq:chain-total-derivative}
 koşulunu sağlayan bir $T \colon \mathbb{R}^n \to \mathbb{R}^m$ doğrusal dönüşümü varsa $\mathbf{f}$ dönüşümü $\mathbf{a}$ noktasında türevlenebilirdir (@def:total-derivative). $T$ dönüşümü tektir (@thm:total-derivative-unique). Onu $D\mathbf{f}(\mathbf{a})$ diye yazarız ve $\mathbf{r}$'ye kalan deriz. $D\mathbf{f}(\mathbf{a})$ dönüşümünün standart tabanlardaki matrisi $J_{\mathbf{f}}(\mathbf{a})$ Jacobi matrisidir; bu matrisin $i$. satır ve $j$. sütundaki elemanı $\partial f_i / \partial x_j (\mathbf{a})$ kısmi türevidir (@def:jacobian-matrix, @thm:jacobian-represents-derivative). Bir $f \colon U \to \mathbb{R}$ fonksiyonu için Jacobi matrisi bir satırdır ve onun devriği $\nabla f(\mathbf{a})$ gradyanıdır (@def:gradient).
 
-Tek değişkende zincir kuralı $(g \circ f)'(a) = g'(f(a)) \, f'(a)$ olduğunu söyler (@thm:chain-rule). $f$'nin değişkenindeki küçük bir $h$ değişimi, $f$'nin değerinde yaklaşık $f'(a) h$ kadar bir değişim verir ve $g$ bu değişimi yaklaşık $g'(f(a))$ ile çarpar. Birkaç değişkende sayılar doğrusal dönüşümlere, sayıların çarpımı da doğrusal dönüşümlerin bileşkesine dönüşür. Teoremi ifade etmeden önce bir örnek hesaplayalım.
+Tek değişkende zincir kuralı $(g \circ f)'(a) = g'(f(a)) \, f'(a)$ olduğunu söyler (@thm:chain-rule). $f$'nin değişkenindeki küçük bir $h$ değişimi, $f$'nin değerinde yaklaşık $f'(a) h$ kadar bir değişim verir ve $g$ bu değişimi yaklaşık $g'(f(a))$ ile çarpar. Çok değişkende sayılar doğrusal dönüşümlere, sayıların çarpımı da doğrusal dönüşümlerin bileşkesine dönüşür. Teoremi ifade etmeden önce bir örnek hesaplayalım.
 
 ::: example ex:chain-first-example (Elle ve kuralla bir bileşke)
 $\mathbf{f}(x, y) = (x + y^2, \ xy)$ ve $g(u, v) = uv$ olsun ve $h = g \circ \mathbf{f}$ olsun, yani $h(x, y) = (x + y^2) xy = x^2 y + x y^3$. $\mathbf{a} = (1, 2)$ noktasında $h$'nin kısmi türevleri şunlardır:
@@ -50,7 +50,7 @@ $\varepsilon$ keyfi olduğundan bu oran 0'a yakınsar. Böylece $\mathbf{g} \cir
 ::: lean thm:chain-rule-rn
 :::
 
-$\mathbf{k}(\mathbf{h})$ vektörü bazı $\mathbf{h} \ne \mathbf{0}$ için $\mathbf{0}$ olabilir; örneğin $\mathbf{f}$ bir doğru boyunca sabitse böyle olur. $\lVert \mathbf{k}(\mathbf{h}) \rVert$'ye bölen bir ispat bu $\mathbf{h}$ değerlerinde bozulur. Yukarıdaki ispat hiçbir zaman $\lVert \mathbf{k} \rVert$'ye bölmez, onunla çarpar: $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$ sınırında, ki bu sınır $\mathbf{k} = \mathbf{0}$ için de geçerlidir. N1'deki ispat da tek değişkende aynı güçlükle karşılaşır.
+$\mathbf{k}(\mathbf{h})$ vektörü bazı $\mathbf{h} \ne \mathbf{0}$ için $\mathbf{0}$ olabilir; örneğin $\mathbf{f}$ bir doğru boyunca sabitse böyle olur. $\lVert \mathbf{k}(\mathbf{h}) \rVert$'ye bölen bir ispat bu $\mathbf{h}$ değerlerinde bozulur. Yukarıdaki ispat hiçbir zaman $\lVert \mathbf{k} \rVert$'ye bölmez, onunla çarpar. Bunu $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$ sınırında yapar ve bu sınır $\mathbf{k} = \mathbf{0}$ için de geçerlidir. N1'deki ispat da tek değişkende aynı güçlükle karşılaşır.
 
 Teorem, $\mathbf{g}$'nin yalnızca kısmi türevlerini değil, tam türevini ister. Sıradaki örnek, bu varsayım olmadan formülün bozulduğunu gösteriyor.
 

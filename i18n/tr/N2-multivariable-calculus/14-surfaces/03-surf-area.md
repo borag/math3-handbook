@@ -45,12 +45,12 @@ $$ \iint_D \sqrt{1 + f_x^2 + f_y^2} \, dA . $$
 @eq:surf-graph-normal gereğince grafik için $\mathbf{N} = (-f_x, -f_y, 1)$ olur ve bu vektörün uzunluğu $\sqrt{f_x^2 + f_y^2 + 1}$'dir.
 :::
 
-$\sqrt{1 + f_x^2 + f_y^2}$ çarpanı en az 1'dir ve teğet düzlemin yatay olduğu yerde 1'dir. $\mathbf{N} \cdot \mathbf{e}_3 = 1$ olduğundan bu çarpan $1 / \cos\alpha$'ya eşittir. Burada $\alpha$, $\mathbf{N}$ normali ile $z$-ekseni arasındaki açıdır. Eğik bir düzlemin küçük bir parçası, $xy$-düzlemindeki gölgesinden bu çarpan kadar büyüktür.
+$\sqrt{1 + f_x^2 + f_y^2}$ çarpanı en az 1'dir ve teğet düzlemin yatay olduğu yerde 1'dir. $\mathbf{N} \cdot \mathbf{e}_3 = 1$ olduğundan bu çarpan $1 / \cos\alpha$'ya eşittir. Burada $\alpha$, $\mathbf{N}$ normali ile $z$ ekseni arasındaki açıdır. Eğik bir düzlemin küçük bir parçasının alanı, $xy$-düzlemindeki gölgesinin alanı ile bu çarpanın çarpımıdır.
 
 ::: example ex:surf-paraboloid-area (Bir paraboloit)
-$z = x^2 + y^2$ paraboloidinin birim daire üzerindeki kısmında $f_x = 2x$ ve $f_y = 2y$ olur, bu yüzden alanı $\iint \sqrt{1 + 4x^2 + 4y^2} \, dA$'dır. Kutupsal koordinatlarda (@thm:polar-integral),
+$z = x^2 + y^2$ paraboloidinin birim disk üzerindeki kısmında $f_x = 2x$ ve $f_y = 2y$ olur, bu yüzden alanı $\iint \sqrt{1 + 4x^2 + 4y^2} \, dA$'dır. Kutupsal koordinatlarda (@thm:polar-integral),
 $$ \int_0^{2\pi} \int_0^1 \sqrt{1 + 4r^2} \, r \, dr \, d\theta = 2\pi \Big[ \tfrac{1}{12} (1 + 4r^2)^{3/2} \Big]_0^1 = \frac{\pi}{6} \big( 5\sqrt{5} - 1 \big) \approx 5.3304 . $$
-Altındaki dairenin alanı $\pi \approx 3.1416$'dır.
+Altındaki diskin alanı $\pi \approx 3.1416$'dır.
 :::
 
 ::: example ex:surf-torus-area (Simit)
@@ -92,13 +92,13 @@ Fonksiyonun testi onu birim küreye, $R = 2$ ve $a = 1$ için alanı $8\pi^2$ ol
     80     8.07e-04    -4.67e-09     3.23e-03
 ```
 
-Küre ve elipsoit için, tek değişkenli orta nokta kuralında olduğu gibi, $m$ iki katına çıkınca hata yaklaşık 4 kat azalır. Simit için hata her $m$ değerinde çok küçüktür. İntegrandı $a(R + a\cos v)$ iki parametrede de periyodiktir ve orta nokta kuralı $\cos v$ fonksiyonunun tam bir periyot boyunca integralini hatasız hesaplar. Geriye kalan, merkezî farkların hatasıdır.
+Küre ve elipsoit için, tek değişkenli orta nokta kuralında olduğu gibi, $m$ iki katına çıkınca hata yaklaşık dörtte birine iner. Simit için hata her $m$ değerinde çok küçüktür. İntegrandı $a(R + a\cos v)$ iki parametrede de periyodiktir ve orta nokta kuralı $\cos v$ fonksiyonunun tam bir periyot boyunca integralini hatasız hesaplar. Geriye kalan, merkezî farkların hatasıdır.
 
 ## Schwarz feneri
 
 Bölüm 3'te bir eğrinin uzunluğunu, içine çizilen çokgenlerin uzunluklarının en küçük üst sınırı olarak tanımladık (@def:arc-length). Aynı fikir yüzeyler için bozulur. Yüzleri gitgide küçülen, içe çizilmiş çokyüzlülerin alanları yüzeyin alanına yaklaşmayabilir, hatta sınırsız büyüyebilir.
 
-$z$-ekseni çevresinde yarıçapı 1 ve yüksekliği 1 olan silindiri alın. $m \ge 2$ ve $n \ge 1$ olan iki tam sayı sabitleyin. Silindirin $k = 0, \dots, n$ için $k/n$ yüksekliklerindeki $n + 1$ çemberi üzerinde eşit aralıklı $m$ nokta işaretleyin ve bir atlayarak her ikinci çemberdeki noktaları $\pi/m$ açısı kadar döndürün. İşaretli her nokta, bir sonraki çemberdeki en yakın iki işaretli nokta ile bir üçgen kurar. Aynı nokta, bir önceki çemberdeki en yakın iki nokta ile de bir üçgen kurar. Bu $2mn$ üçgen, silindirin içine çizilmiş bir çokyüzlü oluşturur: **Schwarz feneri** (Schwarz lantern) $L(m, n)$. @fig:surf-schwarz-lantern bunlardan üçünü gösterir.
+$z$ ekseni çevresinde yarıçapı 1 ve yüksekliği 1 olan silindiri alın. $m \ge 2$ ve $n \ge 1$ olan iki tam sayı sabitleyin. Silindirin $k = 0, \dots, n$ için $k/n$ yüksekliklerindeki $n + 1$ çemberi üzerinde eşit aralıklı $m$ nokta işaretleyin ve bir atlayarak her ikinci çemberdeki noktaları $\pi/m$ açısı kadar döndürün. İşaretli her nokta, bir sonraki çemberdeki en yakın iki işaretli nokta ile bir üçgen kurar. Aynı nokta, bir önceki çemberdeki en yakın iki nokta ile de bir üçgen kurar. Bu $2mn$ üçgen, silindirin içine çizilmiş bir çokyüzlü oluşturur: **Schwarz feneri** (Schwarz lantern) $L(m, n)$. @fig:surf-schwarz-lantern bunlardan üçünü gösterir.
 
 ::: figure fig:surf-schwarz-lantern {fig=n2-schwarz-lantern width=0.95}
 Yarıçapı 1 ve yüksekliği 1 olan silindirin içine çizilmiş üç Schwarz feneri. Her birinde her çember üzerinde $m = 8$ nokta vardır. (a) $L(8, 1)$ fenerinin alanı $6.14$'tür. (b) $L(8, 4)$ fenerinin alanı $6.40$'tır. (c) $L(8, 16)$ fenerinin alanı $9.65$'tir. Silindirin alanı $2\pi \approx 6.28$'dir. Çemberler birbirine yaklaştıkça üçgenler akordeon gibi katlanır ve alanları büyür.

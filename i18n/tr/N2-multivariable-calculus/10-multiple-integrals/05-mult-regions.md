@@ -73,7 +73,7 @@ $\mathbb{R}^3$ içinde aynı ispat, bir düzlem bölgesi üzerindeki iki grafik 
 $$ E = \{ (x, y, z) : (x, y) \in D, \ \varphi(x, y) \le z \le \psi(x, y) \} . $$
 O zaman $E$ üzerindeki her sürekli $f$ için şu eşitlik geçerlidir:
 $$ \iiint_E f \, dV = \iint_D \Big( \int_{\varphi(x, y)}^{\psi(x, y)} f(x, y, z) \, dz \Big) dA . $$ {#eq:mult-fubini-solid}
-İspat, $\mathbf{x} = (x, y)$ alınarak @thm:fubini-region ispatının aynısıdır. Yeni olarak tek bir şey gerekir: $\varphi$ ve $\psi$ grafiklerinin $D$ üzerindeki içeriği sıfırdır. Bunu görmek için $D$'yi saran bir kutuyu küçük $S$ karelerine bölün. $\varphi$ fonksiyonu kompakt $D$ kümesi üzerinde düzgün süreklidir. Bu yüzden kareler küçükken $\varphi$, her $S \cap D$ üzerinde $\varepsilon$'dan az değişir ve grafiğinin $S$ üzerindeki parçası hacmi $\varepsilon \, v(S)$ olan bir kutunun içinde kalır. $f = 1$ için bu, $v(E) = \iint_D (\psi - \varphi) \, dA$ sonucunu verir. Böylece $D$ üzerinde $f \ge 0$ fonksiyonunun grafiğinin altında kalan cismin hacmi, ilk kısımdaki resmin söylediği gibi $\iint_D f \, dA$ olur.
+İspat, $\mathbf{x} = (x, y)$ alınarak @thm:fubini-region ispatının aynısıdır. Yeni olarak tek bir şey gerekir: $\varphi$ ve $\psi$ fonksiyonlarının $D$ üzerindeki grafiklerinin içeriği sıfırdır. Bunu görmek için $D$'yi saran bir kutuyu küçük $S$ karelerine bölün. $\varphi$ fonksiyonu kompakt $D$ kümesi üzerinde düzgün süreklidir. Bu yüzden kareler küçükken $\varphi$, her $S \cap D$ üzerinde $\varepsilon$'dan az değişir ve grafiğinin $S$ üzerindeki parçası hacmi $\varepsilon \, v(S)$ olan bir kutunun içinde kalır. $f = 1$ için bu, $v(E) = \iint_D (\psi - \varphi) \, dA$ sonucunu verir. Böylece $D$ üzerinde $f \ge 0$ fonksiyonunun grafiğinin altında kalan cismin hacmi, ilk kısımdaki resmin söylediği gibi $\iint_D f \, dA$ olur.
 
 Bir cismi yatay dilimlere de ayırabiliriz. $E$, $c$ ile $d$ yükseklikleri arasında kalsın ve $E_z$, onun $z$ yüksekliğindeki dilimi, yani düzlemin bir bölgesi olsun. @thm:fubini-box teoremini $1_E$ için dış değişken $z$, iç değişkenler $(x, y)$ olarak uygulayın: her $E_z$ dilimi Jordan ölçülebilirse ve alanı $a(z)$ ise, ayrıca $E$ Jordan ölçülebilirse şu eşitlik geçerlidir:
 $$ v(E) = \int_c^d a(z) \, dz . $$ {#eq:mult-slices}
@@ -86,7 +86,7 @@ Aynı sonucu, $D$ üçgeni $x, y \ge 0$, $x/a + y/b \le 1$ olarak, $\varphi = 0$
 :::
 
 ::: figure fig:mult-tetrahedron-volume {fig=n2-tetrahedron-volume width=0.5}
-$a = 2$, $b = 1.5$, $c = 1.2$ için ilk oktantta $x/a + y/b + z/c \le 1$ dörtyüzlüsü ve $z = 0.5$ yüksekliğindeki dilimi. Dilim, alt yüzün $1 - z/c$ oranında küçültülmüş bir kopyasıdır, bu yüzden alanı $\frac{ab}{2}(1 - z/c)^2$'dir. Hacim $abc/6 = 0.6$'dır.
+$a = 2$, $b = 1.5$, $c = 1.2$ için ilk oktantta $x/a + y/b + z/c \le 1$ dörtyüzlüsü ve $z = 0.5$ yüksekliğindeki dilimi. Dilim, alt yüzün $1 - z/c$ katına ölçeklenmiş bir kopyasıdır, bu yüzden alanı $\frac{ab}{2}(1 - z/c)^2$'dir. Hacim $abc/6 = 0.6$'dır.
 :::
 
 ::: check chk:mult-regions

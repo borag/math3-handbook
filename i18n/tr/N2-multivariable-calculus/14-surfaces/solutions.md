@@ -25,12 +25,12 @@ reviewed_by: ""
 
 ::: answer chk:surf-integral
 1. Simetriden $\iint_S x^2 \, dS = \iint_S y^2 \, dS = 4\pi a^4/3$ olur, bu yüzden integral $8\pi a^4/3$'tür.
-2. Yan yüzde $dS = d\theta \, dz$ ve $\int_0^{2\pi} \int_0^2 z \, dz \, d\theta = 4\pi$. Üst dairede $z = 2$ ve alan $\pi$'dir, bu yüzden $2\pi$ verir. Alt dairede $z = 0$'dır. Toplam $6\pi$'dir.
+2. Yan yüzde $dS = d\theta \, dz$ ve $\int_0^{2\pi} \int_0^2 z \, dz \, d\theta = 4\pi$. Üst diskte $z = 2$ ve alan $\pi$'dir, bu yüzden $2\pi$ verir. Alt diskte $z = 0$'dır. Toplam $6\pi$'dir.
 :::
 
 ::: answer chk:surf-flux
 1. Küre üzerinde $\mathbf{F} \cdot \mathbf{n} = z \cdot z/a$ olur, bu yüzden akı $\frac{1}{a} \iint_S z^2 \, dS = \frac{1}{a} \cdot \frac{4\pi a^4}{3} = \frac{4\pi a^3}{3}$ bulunur.
-2. $\mathbf{F} \cdot \mathbf{x} = yx - xy = 0$ olduğundan $\mathbf{F}$ her noktada küreye teğettir ve akı 0'dır. Alan $z$-ekseni etrafında döner ve hiçbir akışkan küreyi geçmez.
+2. $\mathbf{F} \cdot \mathbf{x} = yx - xy = 0$ olduğundan $\mathbf{F}$ her noktada küreye teğettir ve akı 0'dır. Alan $z$ ekseni etrafında döner ve hiçbir akışkan küreyi geçmez.
 :::
 
 ::: answer chk:surf-reparametrization
@@ -72,7 +72,7 @@ iç yarının alanı ise $2\pi a (\pi R - 2a)$'dır, çünkü $\int_{\pi/2}^{3\p
 :::
 
 ::: solution exr:surf-radial-flux
-1. Küre üzerinde $\mathbf{F} \cdot \mathbf{n} = (\mathbf{x}/a^p) \cdot (\mathbf{x}/a) = a^{1 - p}$ olur, bu yüzden akı $a^{1 - p} \cdot 4\pi a^2 = 4\pi a^{3 - p}$'dir. Akı ancak ve ancak $p = 3$ ise $a$'ya bağlı değildir; bu, @ex:surf-inverse-square örneğindeki alandır.
+1. Küre üzerinde $\mathbf{F} \cdot \mathbf{n} = (\mathbf{x}/a^p) \cdot (\mathbf{x}/a) = a^{1 - p}$ olur, bu yüzden akı $a^{1 - p} \cdot 4\pi a^2 = 4\pi a^{3 - p}$'dir. Akı ancak ve ancak $p = 3$ ise $a$'ya bağlı değildir; bu, @ex:surf-inverse-square örneğindeki, uzaklığın karesiyle ters orantılı alandır.
 2. Yan yüzde $\mathbf{n} = (x, y, 0)/a$ ve $\mathbf{F} \cdot \mathbf{n} = a$ olur, bu yüzden yan yüz $a \cdot 2\pi a h = 2\pi a^2 h$ verir. Üst yüzde $\mathbf{n} = \mathbf{e}_3$ ve $\mathbf{F} \cdot \mathbf{n} = h$ olur ve $\pi a^2 h$ bulunur. Alt yüzde $\mathbf{n} = -\mathbf{e}_3$ ve $\mathbf{F} \cdot \mathbf{n} = -z = 0$ olur. Toplam $3\pi a^2 h$'dir, yani hacmin üç katıdır. @ex:surf-cube-flux örneğindeki küpte de böyleydi.
 :::
 
@@ -83,8 +83,8 @@ iç yarının alanı ise $2\pi a (\pi R - 2a)$'dır, çünkü $\int_{\pi/2}^{3\p
 :::
 
 ::: solution exr:surf-flux-graph
-1. Burada $f_x = -2x$ ve $f_y = -2y$ olur, bu yüzden $-P f_x - Q f_y + R = 2x^2 + 2y^2 + (1 - x^2 - y^2) = 1 + x^2 + y^2$ bulunur. Birim daire üzerinde $\int_0^{2\pi} \int_0^1 (1 + r^2) \, r \, dr \, d\theta = 2\pi \big( \tfrac{1}{2} + \tfrac{1}{4} \big) = \tfrac{3\pi}{2}$ olur.
-2. Daire üzerinde $\mathbf{n} = -\mathbf{e}_3$ ve $\mathbf{F} \cdot \mathbf{n} = -z = 0$ olur, bu yüzden akı 0'dır.
+1. Burada $f_x = -2x$ ve $f_y = -2y$ olur, bu yüzden $-P f_x - Q f_y + R = 2x^2 + 2y^2 + (1 - x^2 - y^2) = 1 + x^2 + y^2$ bulunur. Birim disk üzerinde $\int_0^{2\pi} \int_0^1 (1 + r^2) \, r \, dr \, d\theta = 2\pi \big( \tfrac{1}{2} + \tfrac{1}{4} \big) = \tfrac{3\pi}{2}$ olur.
+2. Disk üzerinde $\mathbf{n} = -\mathbf{e}_3$ ve $\mathbf{F} \cdot \mathbf{n} = -z = 0$ olur, bu yüzden akı 0'dır.
 3. Dışa doğru toplam akı $3\pi/2$'dir. Bu, cismin hacmi olan $\pi/2$'nin üç katıdır.
 :::
 

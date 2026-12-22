@@ -42,7 +42,7 @@ $\cos 3\theta$ ifadesinin işareti çember boyunca altı kez değişir: $\theta 
 :::
 
 ::: figure fig:ext-monkey-saddle {fig=n2-monkey-saddle width=0.9}
-$x^3 - 3xy^2 = r^3 \cos 3\theta$ maymun eyeri. (a) Birim daire üzerindeki grafik; üç sırt ve üç vadi vardır. (b) $f$ fonksiyonunun işaretleri: orijinden geçen $30°$, $90°$ ve $150°$ doğruları düzlemi altı bölgeye ayırır ve $f$ taralı bölgelerde pozitiftir.
+$x^3 - 3xy^2 = r^3 \cos 3\theta$ maymun eyeri. (a) Birim disk üzerindeki grafik; üç sırt ve üç vadi vardır. (b) $f$ fonksiyonunun işaretleri: orijinden geçen $30°$, $90°$ ve $150°$ doğruları düzlemi altı bölgeye ayırır ve $f$ boyalı bölgelerde pozitiftir.
 :::
 
 ## Doğrular yetmez

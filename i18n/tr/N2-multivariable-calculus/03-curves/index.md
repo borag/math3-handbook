@@ -12,7 +12,7 @@ Bir uydu yörüngesinde, bir kalem sayfanın üzerinde, bir alandaki parçacık 
 $-1.4 \le t \le 1.4$ için $\boldsymbol{\gamma}(t) = (t^2, t^3 - t)$ eğrisi ve beş anda ok olarak çizilen hız vektörü $\boldsymbol{\gamma}'(t) = (2t, 3t^2 - 1)$. Eğri $(1, 0)$ noktasından iki kez geçer: $t = -1$ ve $t = 1$ anlarında, iki farklı hız vektörüyle.
 :::
 
-Bu bölüm, değerlerini $\mathbb{R}^n$ içinden alan tek değişkenli fonksiyonlarla ilgilidir. İşin büyük kısmı N1'in kalkülüsüyle koordinat koordinat yapılır ve Bölüm 1'deki norm koordinatları bir araya getirir. Bir eğrinin uzunluğunu, içine çizilen çokgenlerin uzunluklarının supremumu olarak tanımlarız. Türevi sürekli olan bir eğri için uzunluğun hızın integrali olduğunu ispatlarız. Sonra bir eğrinin ne kadar büküldüğünü eğriliğiyle, bir uzay eğrisinin ne kadar burulduğunu burulmasıyla ölçeriz. Son kısım N1 ile bir döngüyü kapatır. $(\cos t, \sin t)$ noktasının $t$ parametresi, $(1, 0)$ noktasından başlayan yayın uzunluğudur. Bu yüzden N1'deki $\pi$ sayısı, birim çemberin çevre uzunluğunun yarısıdır.
+Bu bölüm, değerlerini $\mathbb{R}^n$ içinden alan tek değişkenli fonksiyonlarla ilgilidir. İşin büyük kısmı N1'in analiziyle koordinat koordinat yapılır ve Bölüm 1'deki norm koordinatları bir araya getirir. Bir eğrinin uzunluğunu, içine çizilen çokgenlerin uzunluklarının supremumu olarak tanımlarız. Türevi sürekli olan bir eğri için uzunluğun hızın integrali olduğunu ispatlarız. Sonra bir eğrinin ne kadar büküldüğünü eğriliğiyle, bir uzay eğrisinin ne kadar burulduğunu burulmasıyla ölçeriz. Son kısım N1 ile bir döngüyü kapatır. $(\cos t, \sin t)$ noktasının $t$ parametresi, $(1, 0)$ noktasından başlayan yayın uzunluğudur. Bu yüzden N1'deki $\pi$ sayısı, birim çemberin çevre uzunluğunun yarısıdır.
 
 ## Hedefler
 

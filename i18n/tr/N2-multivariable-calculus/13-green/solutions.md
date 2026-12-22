@@ -88,13 +88,13 @@ $$ x \, dy - y \, dx = 3\cos^4 t \sin^2 t + 3\sin^4 t \cos^2 t = 3\sin^2 t \cos^
 :::
 
 ::: solution exr:green-annulus-zero
-1. $\operatorname{curl} \mathbf{F} = 0 - \partial_y \ln(x^2 + y^2) = -2y/(x^2 + y^2)$. Bu fonksiyon $y$'ye göre tektir ve dairesel halka $(x, y) \mapsto (x, -y)$ dönüşümü altında simetriktir, bu yüzden çift katlı integral 0'dır.
+1. $\operatorname{curl} \mathbf{F} = 0 - \partial_y \ln(x^2 + y^2) = -2y/(x^2 + y^2)$. Bu, $y$'ye göre tek fonksiyondur ve dairesel halka $(x, y) \mapsto (x, -y)$ dönüşümü altında simetriktir, bu yüzden çift katlı integral 0'dır.
 2. $(r\cos t, r\sin t)$ çemberi üzerinde vektör alanı bir sabit olan $(\ln r^2, 0)$'dır ve $dx = -r\sin t \, dt$'dir. Bu yüzden eğrisel integral her $r$ için $-r \ln r^2 \int_0^{2\pi} \sin t \, dt = 0$ olur. @eq:green-annulus eşitliğinin sol tarafı $0 - 0$'dır ve bu uyuşur.
 :::
 
 ::: solution exr:green-shoelace-compute
 1. Program, $m = 8, 16, 32, 64$ için $5.6568542495$, $6.1229349178$, $6.2428903045$ ve $6.2730969811$ alanlarını verir. Hatalar $6.3 \cdot 10^{-1}$, $1.6 \cdot 10^{-1}$, $4.0 \cdot 10^{-2}$ ve $1.0 \cdot 10^{-2}$'dir.
-2. $(x, y) \mapsto (2x, y)$ dönüşümü, birim çembere içten çizilen düzgün $m$-genini bu çokgene götürür ve bütün alanları iki katına çıkarır. Bu yüzden alan $2 \cdot \tfrac{m}{2}\sin(2\pi/m) = m \sin(2\pi/m)$'dir. Sinüsün Taylor serisine göre $m\sin(2\pi/m) = 2\pi - \tfrac{4\pi^3}{3m^2} + \dots$ olur, bu yüzden hata yaklaşık $4\pi^3/(3m^2)$'dir ve $m$ iki katına çıktığında yaklaşık 4 kat azalır.
+2. $(x, y) \mapsto (2x, y)$ dönüşümü, birim çembere içten çizilen düzgün $m$-genini bu çokgene götürür ve bütün alanları iki katına çıkarır. Bu yüzden alan $2 \cdot \tfrac{m}{2}\sin(2\pi/m) = m \sin(2\pi/m)$'dir. Sinüsün Taylor serisine göre $m\sin(2\pi/m) = 2\pi - \tfrac{4\pi^3}{3m^2} + \dots$ olur, bu yüzden hata yaklaşık $4\pi^3/(3m^2)$'dir ve $m$ iki katına çıktığında yaklaşık dörtte birine iner.
 :::
 
 ::: solution exr:green-angle-field
@@ -104,12 +104,12 @@ $$ x \, dy - y \, dx = 3\cos^4 t \sin^2 t + 3\sin^4 t \cos^2 t = 3\sin^2 t \cos^
 :::
 
 ::: hint exr:green-curl-limit
-Green teoremine göre eğrisel integral $\iint_{R_h} \operatorname{curl} \mathbf{F} \, dA$'dır ve $\operatorname{curl} \mathbf{F}(\mathbf{p}) = \tfrac{1}{h^2} \iint_{R_h} \operatorname{curl} \mathbf{F}(\mathbf{p}) \, dA$'dır. İkisini çıkarın ve farkın integrandını sınırlayın. Limit için $\operatorname{curl} \mathbf{F}$ fonksiyonunun $\mathbf{p}$ noktasında sürekli olduğunu ve $R_h$ içindeki her noktanın $\mathbf{p}$ noktasına en çok $h/\sqrt{2}$ uzaklıkta olduğunu kullanın.
+Green teoremine göre eğrisel integral $\iint_{R_h} \operatorname{curl} \mathbf{F} \, dA$'dır ve $\operatorname{curl} \mathbf{F}(\mathbf{p}) = \tfrac{1}{h^2} \iint_{R_h} \operatorname{curl} \mathbf{F}(\mathbf{p}) \, dA$'dır. Taraf tarafa çıkarın ve farkın integrandını sınırlayın. Limit için $\operatorname{curl} \mathbf{F}$ fonksiyonunun $\mathbf{p}$ noktasında sürekli olduğunu ve $R_h$ içindeki her noktanın $\mathbf{p}$ noktasına en çok $h/\sqrt{2}$ uzaklıkta olduğunu kullanın.
 :::
 
 ::: hint exr:green-identities
 1. Çarpım kuralına göre $\operatorname{div}(u \nabla v) = \nabla u \cdot \nabla v + u \, \Delta v$ ve $(u \nabla v) \cdot \mathbf{n} = u \, \partial v / \partial n$ olur.
-2. Birinci özdeşliği $u$ ile $v$ yer değiştirerek yeniden yazın ve çıkarın.
+2. Birinci özdeşliği $u$ ile $v$'nin yerlerini değiştirerek yeniden yazın ve taraf tarafa çıkarın.
 3. Birinci özdeşlikte $v = u$ alın. Bu $\iint_D \lVert \nabla u \rVert^2 \, dA = 0$ verir. Negatif olmayan ve integrali 0 olan sürekli bir fonksiyon 0'dır, bu yüzden $D$'nin içinde $\nabla u = \mathbf{0}$ olur. O zaman $u$, yol bağlantılı olan bu iç kümede sabittir ve sınırda $u = 0$ olduğundan sabit 0'dır.
 :::
 

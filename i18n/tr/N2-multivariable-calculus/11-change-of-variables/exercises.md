@@ -10,7 +10,7 @@ reviewed_by: ""
 Kutupsal koordinatlarda hesaplayın.
 
 1. $\iint_E \frac{dA}{x^2 + y^2}$, burada $E$, $1 \le x^2 + y^2 \le 4$ halkasıdır.
-2. Birim daire $D$ üzerinde $\iint_D \sqrt{x^2 + y^2} \, dA$.
+2. Birim disk $D$ üzerinde $\iint_D \sqrt{x^2 + y^2} \, dA$.
 3. $\int_0^1 \int_0^{\sqrt{1 - x^2}} (x^2 + y^2)^{3/2} \, dy \, dx$. Önce bölgeyi çizin.
 :::
 
@@ -59,7 +59,7 @@ Bir gezegen, yarıçapı $R$ olan bir yuvardır. Yoğunluğu merkezden yüzeye d
 :::
 
 ::: exercise exr:cov-half-disc {level=2}
-$H$, $x^2 + y^2 \le R^2$, $y \ge 0$ yarım dairesi olsun.
+$H$, $x^2 + y^2 \le R^2$, $y \ge 0$ yarım diski olsun.
 
 1. $H$'nin (sabit yoğunlukla) kütle merkezinin $(0, \frac{4R}{3\pi})$ olduğunu kutupsal koordinatlarda gösterin.
 2. $H$'yi $x$ ekseni etrafında döndürün. Böylece yarıçapı $R$ olan yuvarı tarar. Yuvarın hacminin $2\pi \bar y A$ olduğunu kontrol edin. Burada $A$, $H$'nin alanı, $\bar y$ ise kütle merkezinin yüksekliğidir.
@@ -96,7 +96,7 @@ $\mathbb{R}^n$ içindeki birim yuvarın $\omega_n$ hacmini Monte Carlo ile tahmi
 :::
 
 ::: exercise exr:cov-disc-lean {level=2 lean=true}
-Mathlib'de `polarCoord`, `ℝ × ℝ` üzerinde kısmi bir homeomorfizma olarak kutupsal dönüşümdür. `integral_comp_polarCoord_symm` ise bütün düzlem üzerindeki Lebesgue integrali için @thm:polar-integral teoremidir: `∫ p in polarCoord.target, p.1 • f (polarCoord.symm p) = ∫ p, f p`. Hedef `Set.Ioi 0 ×ˢ Set.Ioo (-π) π` kümesidir. `{p | p.1 ^ 2 + p.2 ^ 2 < 1}` kümesinde 1, başka yerde 0 olan fonksiyonun `ℝ × ℝ` üzerindeki integralinin `π` olduğunu Lean'de ispatlayın. Mathlib'de `ℝ × ℝ` üzerindeki normun maksimum normu olduğuna dikkat edin. Bu yüzden oradaki 1 yarıçaplı yuvar bir karedir ve daireyi denklemiyle yazmalıyız.
+Mathlib'de `polarCoord`, `ℝ × ℝ` üzerinde kısmi bir homeomorfizma olarak kutupsal dönüşümdür. `integral_comp_polarCoord_symm` ise bütün düzlem üzerindeki Lebesgue integrali için @thm:polar-integral teoremidir: `∫ p in polarCoord.target, p.1 • f (polarCoord.symm p) = ∫ p, f p`. Hedef `Set.Ioi 0 ×ˢ Set.Ioo (-π) π` kümesidir. `{p | p.1 ^ 2 + p.2 ^ 2 < 1}` kümesinde 1, başka yerde 0 olan fonksiyonun `ℝ × ℝ` üzerindeki integralinin `π` olduğunu Lean'de ispatlayın. Mathlib'de `ℝ × ℝ` üzerindeki normun maksimum normu olduğuna dikkat edin. Bu yüzden oradaki 1 yarıçaplı yuvar bir karedir ve diski denklemiyle yazmalıyız.
 :::
 
 ::: exercise exr:cov-full-proof {level=4 source=schwartz1954}
@@ -115,4 +115,4 @@ Bu alıştırma @thm:change-of-variables ispatını tamamlar. Jacobi determinant
 - $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ dönüşümünün Jacobi determinantı hiçbir yerde 0 değildir ama dönüşüm birebir değildir. Teoremin hangi varsayımını bozar? Bunu yok sayarsanız formülde ne ters gider?
 - $\mathbb{R}^{20}$ içindeki birim yuvar, çevresindeki küpün on milyonda birinden azını doldurur. Bunun, 20 parametrelik bir uzayı rastgele noktalarla tarayan bir bilgisayar için ne anlama geldiğini konuşun.
 - $dA = r \, dr \, d\theta$ ifadesindeki $r$ çarpanını, yalnızca Kartezyen koordinatları bilen birine, bir kutupsal dikdörtgen çizerek öğretin.
-- Küçük proje: bir elipsin alanını, bir yuvarın hacmini ve bir daire üzerinde $e^{-x^2 - y^2}$ integralini Monte Carlo ile hesaplayan bir program yazın. Sonuçları bu bölümdeki kesin değerlerin yanında gösterin.
+- Küçük proje: bir elipsin alanını, bir yuvarın hacmini ve bir disk üzerinde $e^{-x^2 - y^2}$ integralini Monte Carlo ile hesaplayan bir program yazın. Sonuçları bu bölümdeki kesin değerlerin yanında gösterin.

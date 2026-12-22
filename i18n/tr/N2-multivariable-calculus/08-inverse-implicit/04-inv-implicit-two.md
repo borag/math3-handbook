@@ -10,7 +10,7 @@ $F(x, y) = 0$ denklemi düzlemde bir eğriyi anlatır. Bu eğri, noktalarından 
 
 ## Teorem
 
-$F(x, y) = x^2 + y^2 - 1 = 0$ çemberi neyi beklemeniz gerektiğini gösterir. $(0.6, 0.8)$ noktasının yakınında çember, $\varphi(x) = \sqrt{1 - x^2}$ fonksiyonunun grafiğidir. $(1, 0)$ noktasının yakınında ise $x$'in bir fonksiyonunun grafiği değildir: $(1, 0)$ çevresindeki her kutu, bazı $x < 1$ değerlerinin üstünde çemberin iki noktasını içerir, $x > 1$ değerlerinin üstünde ise hiçbirini içermez. $(1, 0)$ noktasında teğet doğru düşeydir ve $F_y = 2y$ kısmi türevi sıfırdır. @fig:inv-implicit-curve içindeki resim iki durumu gösterir.
+$F(x, y) = x^2 + y^2 - 1 = 0$ çemberi neyi beklemeniz gerektiğini gösterir. $(0.6, 0.8)$ noktasının yakınında çember, $\varphi(x) = \sqrt{1 - x^2}$ fonksiyonunun grafiğidir. $(1, 0)$ noktasının yakınında ise $x$'in bir fonksiyonunun grafiği değildir: $(1, 0)$ çevresindeki her kutu, bazı $x < 1$ değerlerinin üstünde çemberin iki noktasını içerir, $x > 1$ değerlerinin üstünde ise hiçbir noktasını içermez. $(1, 0)$ noktasında teğet doğru düşeydir ve $F_y = 2y$ kısmi türevi sıfırdır. @fig:inv-implicit-curve içindeki resim iki durumu gösterir.
 
 ::: theorem thm:implicit-function-two-variables (İki değişkenli kapalı fonksiyon teoremi)
 $U \subseteq \mathbb{R}^2$ açık olsun, $F \colon U \to \mathbb{R}$ fonksiyonu $C^1$ sınıfından olsun ve $(a, b)$, $U$ içinde
@@ -36,18 +36,18 @@ $I = (a - D, a + D)$ ve $J = (b - K, b + K)$ alın.
 
 *Süreklilik.* $x_0 \in I$ olsun ve $\varepsilon > 0$, $[\varphi(x_0) - \varepsilon, \varphi(x_0) + \varepsilon] \subseteq J$ olacak kadar küçük olsun. $F(x_0, \cdot)$ kesin artan ve sıfırı $\varphi(x_0)$ olduğundan
 $$ F\big(x_0, \varphi(x_0) - \varepsilon\big) < 0 < F\big(x_0, \varphi(x_0) + \varepsilon\big) . $$
-$F$, $x$'e göre sürekli olduğundan aynı iki eşitsizlik, $x_0$'a yakın $I$ içindeki her $x$ için de sağlanır. Bu $x$'ler için $F(x, \cdot)$ fonksiyonunun sıfırı $\varphi(x)$, $\varphi(x_0) - \varepsilon$ ile $\varphi(x_0) + \varepsilon$ arasında kalır. Demek ki $\varphi$, $x_0$'da süreklidir.
+$F$, $x$'e göre sürekli olduğundan aynı iki eşitsizlik, $I$ içindeki, $x_0$'a yakın her $x$ için de sağlanır. Bu $x$'ler için $F(x, \cdot)$ fonksiyonunun sıfırı $\varphi(x)$, $\varphi(x_0) - \varepsilon$ ile $\varphi(x_0) + \varepsilon$ arasında kalır. Demek ki $\varphi$, $x_0$'da süreklidir.
 
 *Türev.* $x$ ve $x + h$, $I$ içinde olsun, $h \ne 0$ olsun ve $k = \varphi(x + h) - \varphi(x)$ alın. $I \times J$ kutusu dışbükeydir, bu yüzden $(x, \varphi(x))$ noktasından $(x + h, \varphi(x) + k)$ noktasına giden doğru parçası onun içinde kalır. İki uç da $F$'nin sıfırlarıdır. Çok değişkenli ortalama değer teoremine (@prop:chain-mvt-scalar) göre doğru parçası üzerinde bir $\mathbf{c}$ noktası vardır öyle ki
 $$ 0 = F\big(x + h, \varphi(x) + k\big) - F\big(x, \varphi(x)\big) = F_x(\mathbf{c}) \, h + F_y(\mathbf{c}) \, k . $$
 Yani $k/h = -F_x(\mathbf{c})/F_y(\mathbf{c})$. $h \to 0$ iken $\varphi$ sürekli olduğundan $k \to 0$ olur, dolayısıyla $\mathbf{c} \to (x, \varphi(x))$ olur. Kısmi türevler süreklidir ve kutuda $F_y \ne 0$ olduğundan $k/h$, @eq:inv-implicit-derivative ifadesinin sağ tarafına yakınsar. Bu sağ taraf $x$'in sürekli bir fonksiyonudur, bu yüzden $\varphi$, $C^1$ sınıfındandır.
 :::
 
-$\varphi$ fonksiyonu, $F(x, y) = 0$ denkleminin $(a, b)$ yakınında tanımladığı **kapalı fonksiyon**dur (implicit function). Teorem ona bir formül vermez ama türevini $F$ cinsinden verir. $\varphi$'nin türevlenebilir olduğunu bildikten sonra @eq:inv-implicit-derivative formülünü teorem olmadan da bulabilirsiniz. $F(x, \varphi(x)) = 0$ özdeşliğini, @eq:chain-implicit eşitliğindeki gibi zincir kuralıyla türetin:
+$\varphi$ fonksiyonu, $F(x, y) = 0$ denkleminin $(a, b)$ yakınında tanımladığı **kapalı fonksiyon**dur (implicit function). Teorem ona bir formül vermez ama türevini $F$ cinsinden verir. $\varphi$'nin türevlenebilir olduğunu bildikten sonra @eq:inv-implicit-derivative formülünü teorem olmadan da bulabilirsiniz. $F(x, \varphi(x)) = 0$ özdeşliğinin türevini, @eq:chain-implicit eşitliğindeki gibi zincir kuralıyla alın:
 $$ F_x\big(x, \varphi(x)\big) + F_y\big(x, \varphi(x)\big) \, \varphi'(x) = 0 . $$
 Teorem, $\varphi$'nin var olduğunu ve türevlenebilir olduğunu garanti eder, bu yüzden bu hesap geçerlidir.
 
-$x$ ile $y$'nin rolleri değişebilir. $F_x(a, b) \ne 0$ ise değişkenleri değiştirilmiş aynı teorem, $(a, b)$ yakınında eğrinin bir $x = \psi(y)$ fonksiyonunun grafiği olduğunu söyler. Yani $\nabla F \ne \mathbf{0}$ olan bir noktanın yakınında sıfır kümesi, $x$'in bir fonksiyonunun ya da $y$'nin bir fonksiyonunun grafiğidir.
+$x$ ile $y$'nin rolleri değişebilir. $F_x(a, b) \ne 0$ ise değişkenlerin yeri değiştirilmiş aynı teorem, $(a, b)$ yakınında eğrinin bir $x = \psi(y)$ fonksiyonunun grafiği olduğunu söyler. Yani $\nabla F \ne \mathbf{0}$ olan bir noktanın yakınında sıfır kümesi, $x$'in bir fonksiyonunun ya da $y$'nin bir fonksiyonunun grafiğidir.
 
 ## Örnekler
 

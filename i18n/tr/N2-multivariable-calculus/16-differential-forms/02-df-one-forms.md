@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümde $U$, $\mathbb{R}^n$ içinde bir açık kümedir ve koordinatları $x_1, \dots, x_n$'dir. Düzlemde ve uzayda $x, y, z$ yazarız. Bir vektör alanı $U$ üzerinde her noktada bir vektör verir. 1 dereceli bir form ise her noktada, bir vektörü bir sayıya götüren doğrusal bir fonksiyon verir.
+Bu bölümde $U$, $\mathbb{R}^n$ içinde bir açık kümedir ve koordinatları $x_1, \dots, x_n$'dir. Düzlemde ve uzayda $x, y, z$ de yazarız. Bir vektör alanı $U$ üzerinde her noktada bir vektör verir. 1 dereceli bir form ise her noktada, bir vektörü bir sayıya götüren doğrusal bir fonksiyon verir.
 
 ## Tanım
 
@@ -22,7 +22,7 @@ $$ \omega(\mathbf{x})(\mathbf{v}) = a_1(\mathbf{x}) \, v_1 + a_2(\mathbf{x}) \, 
 
 Özel olarak $dx_i(\mathbf{v}) = v_i$ olur: $dx_i$ formu bir vektörü onun $i$. koordinatına götürür. Her noktada $\omega(\mathbf{x})$, $\mathbb{R}^n$ üzerinde doğrusal bir fonksiyondur, yani bir satır vektörüdür. Bir vektör alanı ise bir sütun vektörü verir.
 
-İlk örnek bir fonksiyonun diferansiyelidir. $f$, $U$ üzerinde $C^1$ sınıfından olsun. Onun [diferansiyeli]{.idx} şu 1-formdur:
+İlk örnek bir fonksiyonun diferansiyelidir. $f$, $U$ üzerinde $C^1$ sınıfından olsun. Onun [diferansiyel]{.idx}i şu 1-formdur:
 $$ df = \frac{\partial f}{\partial x_1} \, dx_1 + \dots + \frac{\partial f}{\partial x_n} \, dx_n . $$ {#eq:df-differential}
 @def:total-derivative gereğince $df(\mathbf{x})(\mathbf{v}) = Df(\mathbf{x}) \, \mathbf{v}$ olur. Bu, $f$'nin $\mathbf{x}$ noktasında $\mathbf{v}$ yönündeki değişim hızıdır. $f(\mathbf{x}) = x_i$ koordinat fonksiyonu için formül $d(x_i) = dx_i$ verir. Yani $dx_i$ sembolü $i$. koordinatın diferansiyelidir ve gösterim tutarlıdır.
 

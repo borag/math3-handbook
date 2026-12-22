@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:inv-local
-1. $D\mathbf{f}(x, y) = \begin{bmatrix} 1 & 1 \\ y & x \end{bmatrix}$, determinantı $x - y$. Bu determinant, $y = x$ doğrusunun noktalarında ve yalnızca bu noktalarda sıfırdır. $x + y$ ve $xy$, $x$ ile $y$ yer değiştirince değişmediği için $\mathbf{f}(x, y) = \mathbf{f}(y, x)$. $(c, c)$ noktası çevresindeki her daire, küçük $t > 0$ için $(c + t, c - t)$ ve $(c - t, c + t)$ noktalarını içerir ve $\mathbf{f}$ ikisini de aynı noktaya gönderir. Yani $\mathbf{f}$, $(c, c)$ yakınında birebir değildir.
+1. $D\mathbf{f}(x, y) = \begin{bmatrix} 1 & 1 \\ y & x \end{bmatrix}$, determinantı $x - y$. Bu determinant, $y = x$ doğrusunun noktalarında ve yalnızca bu noktalarda sıfırdır. $x + y$ ve $xy$, $x$ ile $y$ yer değiştirince değişmediği için $\mathbf{f}(x, y) = \mathbf{f}(y, x)$. $(c, c)$ noktası çevresindeki her disk, küçük $t > 0$ için $(c + t, c - t)$ ve $(c - t, c + t)$ noktalarını içerir ve $\mathbf{f}$ ikisini de aynı noktaya gönderir. Yani $\mathbf{f}$, $(c, c)$ yakınında birebir değildir.
 2. @prop:inverse-derivative-rn gereğince $D\mathbf{g}(\mathbf{f}(\mathbf{a})) = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}^{-1} = -\frac12 \begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix} = \begin{bmatrix} -2 & 1 \\ 1.5 & -0.5 \end{bmatrix}$.
 :::
 
@@ -71,7 +71,7 @@ reviewed_by: ""
 
 ::: solution exr:inv-newton-one-step
 1. $\mathbf{F}(2, 0) = (0, -1)$ ve $D\mathbf{F}(2, 0) = \begin{bmatrix} 4 & 0 \\ 0 & 2 \end{bmatrix}$, dolayısıyla $\mathbf{s} = (0, 0.5)$ ve $\mathbf{x}_1 = (2, 0.5)$. Bu, @ex:inv-newton-circle örneğinde $(2, 1)$ noktasından elde edilen noktanın aynısıdır.
-2. $D\mathbf{F}(1, 1) = \begin{bmatrix} 2 & 2 \\ 1 & 1 \end{bmatrix}$ tekildir, bu yüzden @alg:newton-rn algoritmasındaki doğrusal sistemin tek bir çözümü yoktur. $y = x$ doğrusu üzerinde iki bileşenin gradyanları $(2x, 2y)$ ve $(y, x)$ paraleldir. Bu yüzden bu doğrunun her noktasında, o noktadan geçen $x^2 + y^2 = r^2$ çemberi ve $xy = c$ hiperbolü birbirine teğettir ve iki afin yaklaşımın sıfır doğruları paraleldir. Ya hiçbir yerde ya da her yerde kesişirler. Yarıçapı $2$ olan çember ile $xy = 1$ hiperbolü $y = x$ doğrusunu farklı noktalarda, $(\sqrt2, \sqrt2)$ ve $(1, 1)$ noktalarında keser ve dört ortak noktaları doğrunun dışında, ona göre simetrik çiftler hâlindedir.
+2. $D\mathbf{F}(1, 1) = \begin{bmatrix} 2 & 2 \\ 1 & 1 \end{bmatrix}$ tekildir, bu yüzden @alg:newton-rn algoritmasındaki doğrusal sistemin çözüm sayısı tam olarak bir değildir. $y = x$ doğrusu üzerinde iki bileşenin gradyanları $(2x, 2y)$ ve $(y, x)$ paraleldir. Bu yüzden bu doğrunun her noktasında, o noktadan geçen $x^2 + y^2 = r^2$ çemberi ve $xy = c$ hiperbolü birbirine teğettir ve iki afin yaklaşımın sıfır doğruları paraleldir. Ya hiçbir yerde ya da her yerde kesişirler. Yarıçapı $2$ olan çember ile $xy = 1$ hiperbolü $y = x$ doğrusunu farklı noktalarda, $(\sqrt2, \sqrt2)$ ve $(1, 1)$ noktalarında keser ve dört ortak noktaları doğrunun dışında, ona göre simetrik çiftler hâlindedir.
 :::
 
 ::: solution exr:inv-second-derivative
@@ -103,12 +103,12 @@ $$ \begin{bmatrix} \partial r/\partial x & \partial r/\partial y \\ \partial \th
 ::: solution exr:inv-one-variable
 $f'$ süreklidir ve hiç sıfır olmaz, bu yüzden ara değer teoremiyle tek işaretlidir. Diyelim ki $f' > 0$. Ortalama değer teoremiyle $f$ kesin artandır, dolayısıyla birebirdir. Görüntüsü $J$ bir aralıktır (@cor:int-image-interval). $f(x + 1) > f(x)$ olduğundan en büyük elemanı yoktur, en küçük elemanı da yoktur, bu yüzden $J$ açıktır. $g \colon J \to \mathbb{R}$ tersi süreklidir (@thm:continuous-inverse) ve $g'(y) = 1/f'(g(y))$ ile türevlenebilirdir (@thm:inverse-derivative); bu türev süreklidir. Yani $f$, $\mathbb{R}$'yi $J$ üzerine götüren bir difeomorfizmadır.
 
-Düzlemde bu argümanın dayanacağı bir şey yoktur. $f'$ işareti, $f$'nin doğru boyunca hangi yönde hareket ettiğini söyler ve ortalama değer teoremi bunu global bir ifadeye çevirir. $\det D\mathbf{f}$ işareti ise yalnızca $\mathbf{f}$'nin her noktanın yakınında yönlendirmeyi koruduğunu söyler. Üstel dönüşüm için her yerde $\det D\mathbf{f} > 0$ olur ve bu dönüşüm her düşey doğruyu orijin etrafında sonsuz kez sarar.
+Düzlemde bu argümanın dayanacağı bir şey yoktur. $f'$ türevinin işareti, $f$'nin doğru boyunca hangi yönde hareket ettiğini söyler ve ortalama değer teoremi bunu global bir ifadeye çevirir. $\det D\mathbf{f}$ determinantının işareti ise yalnızca $\mathbf{f}$'nin her noktanın yakınında yönlendirmeyi koruduğunu söyler. Üstel dönüşüm için her yerde $\det D\mathbf{f} > 0$ olur ve bu dönüşüm her düşey doğruyu orijin etrafında sonsuz kez sarar.
 :::
 
 ::: solution exr:inv-cusp
 1. $D\mathbf{f}(x, y) = \begin{bmatrix} 1 & 0 \\ y & 3y^2 + x \end{bmatrix}$, dolayısıyla $\det D\mathbf{f} = 3y^2 + x$. Bu, sola açılan $x = -3y^2$ parabolü üzerinde sıfırdır.
-2. $\mathbf{f}(-t^2, y) = (-t^2, \ y(y - t)(y + t))$, dolayısıyla $(-t^2, 0)$ ve $(-t^2, \pm t)$ üç noktasının görüntüsü $(-t^2, 0)$'dır. $t \to 0$ iken bu noktalar orijine yakınsar, yani orijin çevresindeki her daire, görüntüsü aynı olan üç nokta içerir.
+2. $\mathbf{f}(-t^2, y) = (-t^2, \ y(y - t)(y + t))$, dolayısıyla $(-t^2, 0)$ ve $(-t^2, \pm t)$ üç noktasının görüntüsü $(-t^2, 0)$'dır. $t \to 0$ iken bu noktalar orijine yakınsar, yani orijin çevresindeki her disk, görüntüsü aynı olan üç nokta içerir.
 3. $\mathbf{f}(x, y) = \mathbf{f}(x', y')$ ise $x = x'$ ve $y^3 + xy = y'^3 + xy'$. $x > 0$ için $y \mapsto y^3 + xy$ fonksiyonunun türevi $3y^2 + x > 0$'dır, bu yüzden kesin artandır ve $y = y'$.
 :::
 

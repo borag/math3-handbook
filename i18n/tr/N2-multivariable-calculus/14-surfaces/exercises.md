@@ -24,7 +24,7 @@ $\mathbf{N} = \mathbf{r}_u \times \mathbf{r}_v$ normal vektörünü ve uzunluğu
 Grafiğin alanını hesaplayın.
 
 1. $[0, 1]^2$ karesi üzerinde $z = 1 + 2x + 2y$.
-2. Birim daire üzerinde $z = xy$.
+2. Birim disk üzerinde $z = xy$.
 3. $[0, 1]^2$ karesi üzerinde $z = \tfrac{2}{3} \big( x^{3/2} + y^{3/2} \big)$.
 :::
 
@@ -42,7 +42,7 @@ Dönüşümün regüler bir yüzey yaması olup olmadığına karar verin. Deği
 
 ::: exercise exr:surf-radial-flux {level=2}
 1. $p$ bir gerçek sayı ve $\mathbf{F}(\mathbf{x}) = \mathbf{x} / \lVert \mathbf{x} \rVert^p$ olsun. $\mathbf{F}$'nin yarıçapı $a$ olan küreden dışarı doğru akısını hesaplayın. Hangi $p$ değerleri için akı $a$'ya bağlı değildir?
-2. $\mathbf{F}(x, y, z) = (x, y, z)$ alanının $x^2 + y^2 \le a^2$, $0 \le z \le h$ kapalı silindirinden dışarı doğru akısını hesaplayın: yan yüzey ve iki daire için. Sonucu silindirin hacmiyle karşılaştırın.
+2. $\mathbf{F}(x, y, z) = (x, y, z)$ alanının $x^2 + y^2 \le a^2$, $0 \le z \le h$ kapalı silindirinden dışarı doğru akısını hesaplayın: yan yüzey ve iki disk için. Sonucu silindirin hacmiyle karşılaştırın.
 :::
 
 ::: exercise exr:surf-integral-practice {level=2}
@@ -57,7 +57,7 @@ Yüzey integrallerini hesaplayın.
 $S$, $z = 1 - x^2 - y^2$ paraboloidinin $z \ge 0$ olan kısmı olsun ve yukarı doğru yönlendirilsin. $\mathbf{F}(x, y, z) = (x, y, z)$ olsun.
 
 1. @eq:surf-graph-flux ile $\iint_S \mathbf{F} \cdot d\mathbf{S}$ değerini hesaplayın.
-2. $\mathbf{F}$'nin $z = 0$ düzlemindeki birim daireden, aşağı doğru yönlendirilmiş olarak, akısını hesaplayın.
+2. $\mathbf{F}$'nin $z = 0$ düzlemindeki birim diskten, aşağı doğru yönlendirilmiş olarak, akısını hesaplayın.
 3. İki yüzey birlikte bir cismi sınırlar. Toplam dışarı doğru akıyı cismin $\pi/2$ olan hacmiyle karşılaştırın.
 :::
 
@@ -115,7 +115,7 @@ Mathlib, `u v : Fin 3 → R` vektörlerinin vektörel çarpımını `crossProduc
 :::
 
 ::: exercise exr:surf-hat-box {level=4 source=heath1897}
-Arşimet, *On the Sphere and Cylinder* adlı eserinde, yarıçapı $a$ olan kürenin alanının, onu saran, yarıçapı $a$ ve yüksekliği $2a$ olan silindirin yan yüzünün alanına eşit olduğunu ispatladı [@heath1897]. Teoremin şapka kutusu teoremi adıyla anılan şu biçimini ispatlayın. $Z$, $x^2 + y^2 = a^2$, $-a \le z \le a$ silindiri olsun. $T$, kürenin kutuplar dışındaki her noktasını $z$-ekseninden yatay olarak uzağa, $Z$ üzerine götürsün:
+Arşimet, *On the Sphere and Cylinder* adlı eserinde, yarıçapı $a$ olan kürenin alanının, onu saran, yarıçapı $a$ ve yüksekliği $2a$ olan silindirin yan yüzünün alanına eşit olduğunu ispatladı [@heath1897]. Teoremin şapka kutusu teoremi adıyla anılan şu biçimini ispatlayın. $Z$, $x^2 + y^2 = a^2$, $-a \le z \le a$ silindiri olsun. $T$, kürenin kutuplar dışındaki her noktasını $z$ ekseninden yatay olarak uzağa, $Z$ üzerine götürsün:
 $$ T(x, y, z) = \Big( \frac{a x}{\sqrt{x^2 + y^2}}, \ \frac{a y}{\sqrt{x^2 + y^2}}, \ z \Big) . $$
 $T$'nin alanı koruduğunu gösterin: kürenin her bölgesi, $Z$ üzerindeki görüntüsüyle aynı alana sahiptir. Kürenin $z = c$ ve $z = d$ düzlemleri arasındaki kuşağının alanının $2\pi a (d - c)$ olduğunu çıkarın.
 :::

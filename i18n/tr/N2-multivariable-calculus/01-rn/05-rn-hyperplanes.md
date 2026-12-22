@@ -63,7 +63,7 @@ $\lVert \mathbf{a} \rVert$ ile bölmek eşitsizliği verir. Eşitlik varsa ve $\
 $\mathbf{f}$ noktası, $\mathbf{q}$ noktasından $H$'ye inen dikmenin [ayak]{.idx} noktasıdır. $|\mathbf{a} \cdot \mathbf{q} - b| / \lVert \mathbf{a} \rVert$ sayısı da $\mathbf{q}$ noktasının $H$'ye uzaklığıdır. @fig:rn-distance-point-plane içindeki resim düzlemdeki durumu gösterir. $\mathbf{a}$ birim vektörse uzaklık doğrudan $|\mathbf{a} \cdot \mathbf{q} - b|$ olur.
 
 ::: figure fig:rn-distance-point-plane {fig=n2-distance-point-plane width=0.7}
-Normal vektörü $\mathbf{a} = (3, 4)$ olan $H \colon 3x + 4y = 12$ doğrusu ve $\mathbf{q} = (4, 3)$ noktası. Dikmenin ayak noktası $\mathbf{f} = (2.56, 1.08)$ noktasıdır ve uzaklık $|12 + 12 - 12| / 5 = 2.4$ olur. $H$'nin diğer her $\mathbf{x}$ noktası $\mathbf{q}$'dan daha uzaktır.
+Normal vektörü $\mathbf{a} = (3, 4)$ olan $H \colon 3x + 4y = 12$ doğrusu ve $\mathbf{q} = (4, 3)$ noktası. Dikmenin ayak noktası $\mathbf{f} = (2.56, 1.08)$ noktasıdır ve uzaklık $|12 + 12 - 12| / 5 = 2.4$ olur. $H$'nin diğer her $\mathbf{x}$ noktası $\mathbf{q}$'ya daha uzaktır.
 :::
 
 ::: example ex:rn-distance-r4 ($\mathbb{R}^4$ içinde bir uzaklık)

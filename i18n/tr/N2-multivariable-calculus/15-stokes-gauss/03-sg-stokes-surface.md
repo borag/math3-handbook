@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir küre, kapaklı bir silindir ya da bir konservenin yüzeyi tek bir regüler yamayla verilemez. Böyle bir yüzeyi yamalara böleriz, her yamaya @thm:stokes-patch uygularız ve sonuçları toplarız. Akılar toplanınca bütün yüzeyden geçen akıyı verir. Eğrisel integraller toplanınca bütün yüzeyin kenarı boyunca alınan eğrisel integrali verir, çünkü her iç kenar her iki yönde birer kez olmak üzere iki kez dolaşılır ve bu iki dolaşım birbirini götürür. @fig:sg-stokes-cancellation bunu dört yamaya bölünmüş bir yüzey için gösteriyor.
+Bir küre, kapaklı bir silindir ya da bir teneke kutunun yüzeyi tek bir regüler yamayla verilemez. Böyle bir yüzeyi yamalara böleriz, her yamaya @thm:stokes-patch uygularız ve sonuçları toplarız. Akılar toplanınca bütün yüzeyden geçen akıyı verir. Eğrisel integraller toplanınca bütün yüzeyin kenarı boyunca alınan eğrisel integrali verir, çünkü her iç kenar her iki yönde birer kez olmak üzere iki kez dolaşılır ve bu iki dolaşım birbirini götürür. @fig:sg-stokes-cancellation bunu dört yamaya bölünmüş bir yüzey için gösteriyor.
 
 ::: figure fig:sg-stokes-cancellation {fig=n2-stokes-cancellation width=0.75}
 Dört yamaya bölünmüş bir yüzey. Her yamanın sınır eğrisi, yamanın biraz içinde çizilmiştir. Dört yamanın da normali yukarı yönlüdür. Her iç kenar boyunca iki komşu eğri zıt yönlerde gider, bu yüzden eğrisel integralleri birbirini götürür. Geriye yüzeyin dış kenarı kalır ve yukarıdan bakıldığında saat yönünün tersine dolaşılır.
@@ -37,8 +37,8 @@ Kenarları ve kenar üzerindeki indüklenmiş yönleri aynı olan $S_1$ ve $S_2$
 $$ \iint_{S_1} \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} = \iint_{S_2} \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} , $$ {#eq:sg-same-boundary}
 çünkü iki taraf da aynı eğrisel integrale eşittir. Bu yüzden @fig:sg-same-boundary içindeki gibi daha kolay yüzeyi seçebiliriz.
 
-::: example ex:sg-hemisphere-disc (Yarım küre ve daire)
-$\mathbf{F} = (y z, \ x z + x, \ x y)$ olsun ve $S$, dış normalli birim kürenin üst yarısı olsun. $(yz, xz, xy)$ alanı $xyz$'nin gradyanıdır, bu yüzden @chk:sg-curl-div gereğince rotasyoneli $\mathbf{0}$'dır ve $\operatorname{curl} \mathbf{F} = \operatorname{curl}(0, x, 0) = (0, 0, 1)$ olur. $S$'nin kenarı, yukarıdan bakıldığında saat yönünün tersine dolaşılan birim çemberdir. $xy$-düzlemindeki $\mathbf{e}_3$ normalli $D$ birim dairesinin de kenarı ve bu kenarın yönü aynıdır. $D$ üzerinde integrand $\operatorname{curl} \mathbf{F} \cdot \mathbf{e}_3 = 1$ olur, bu yüzden şu bulunur:
+::: example ex:sg-hemisphere-disc (Yarım küre ve disk)
+$\mathbf{F} = (y z, \ x z + x, \ x y)$ olsun ve $S$, dış normalli birim kürenin üst yarısı olsun. $(yz, xz, xy)$ alanı $xyz$'nin gradyanıdır, bu yüzden @chk:sg-curl-div gereğince rotasyoneli $\mathbf{0}$'dır ve $\operatorname{curl} \mathbf{F} = \operatorname{curl}(0, x, 0) = (0, 0, 1)$ olur. $S$'nin kenarı, yukarıdan bakıldığında saat yönünün tersine dolaşılan birim çemberdir. $xy$-düzlemindeki $\mathbf{e}_3$ normalli $D$ birim diskinin de kenarı ve bu kenarın yönü aynıdır. $D$ üzerinde integrand $\operatorname{curl} \mathbf{F} \cdot \mathbf{e}_3 = 1$ olur, bu yüzden şu bulunur:
 $$ \iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} = \iint_D 1 \, dA = \pi . $$
 Yarım küre üzerinde doğrudan hesap, @eq:surf-sphere-normal eşitliğindeki normali ister ve aynı sayıyı verir (@exr:sg-hemisphere).
 :::
@@ -50,7 +50,7 @@ Küre için bunu iki yamayla görebiliriz. Dış normalli üst ve alt yarım kü
 Stokes teoremi öbür yönde de işe yarar. Zor bir eğrisel integrali, seçtiğimiz bir yüzeyden geçen akıya çevirir.
 
 ::: example ex:sg-stokes-ellipse (Akıyla bir eğrisel integral)
-$C$, $z = y$ düzleminin $x^2 + y^2 = 1$ silindirini kestiği eğri olsun ve yukarıdan bakıldığında saat yönünün tersine dolaşılsın. $\mathbf{F} = (-y^3, \ x^3, \ -z^3)$ olsun. Eğri bir elipstir ve doğrudan parametrizasyon, $\sin^4$ ve $\cos^4$ içeren bir integral verir. Bunun yerine $S$, düzlemin silindirin içindeki parçası, yani birim daire üzerinde $f(x, y) = y$ fonksiyonunun grafiği olsun ve normali yukarı yönlü $(0, -1, 1)$ olsun. İndüklenmiş yönlendirmeyle kenarı $C$'dir. Burada $\operatorname{curl} \mathbf{F} = (0, 0, 3x^2 + 3y^2)$ olur ve @eq:surf-graph-flux gereğince şu bulunur:
+$C$, $z = y$ düzleminin $x^2 + y^2 = 1$ silindirini kestiği eğri olsun ve yukarıdan bakıldığında saat yönünün tersine dolaşılsın. $\mathbf{F} = (-y^3, \ x^3, \ -z^3)$ olsun. Eğri bir elipstir ve doğrudan parametrizasyon, $\sin^4$ ve $\cos^4$ içeren bir integral verir. Bunun yerine $S$, düzlemin silindirin içindeki parçası, yani birim disk üzerinde $f(x, y) = y$ fonksiyonunun grafiği olsun ve normali yukarı yönlü $(0, -1, 1)$ olsun. İndüklenmiş yönlendirmeyle kenarı $C$'dir. Burada $\operatorname{curl} \mathbf{F} = (0, 0, 3x^2 + 3y^2)$ olur ve @eq:surf-graph-flux gereğince şu bulunur:
 $$ \oint_C \mathbf{F} \cdot d\mathbf{r} = \iint_{x^2 + y^2 \le 1} 3(x^2 + y^2) \, dA = \int_0^{2\pi} \int_0^1 3 s^3 \, ds \, d\theta = \frac{3\pi}{2} . $$
 :::
 
@@ -59,6 +59,6 @@ Stokes teoremindeki işaret, $\mathbf{n}$ ile $\partial S$'nin yönü arasındak
 :::
 
 ::: check chk:sg-stokes-surface
-1. $S$, @chk:surf-integral içindeki dış normalli kapalı konserve olsun. $\mathbf{F} = (x^2 z, \ e^y, \ \sin(xz))$ olsun. $\iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} = 0$ olduğunu hesaplamadan açıklayın.
+1. $S$, @chk:surf-integral içindeki dış normalli kapalı teneke kutu olsun. $\mathbf{F} = (x^2 z, \ e^y, \ \sin(xz))$ olsun. Neden $\iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} = 0$ olduğunu hesaplamadan açıklayın.
 2. $S$, $x^2 + y^2 = 1$, $0 \le z \le 1$ silindirinin dış normalli yan yüzü olsun. Kenarı iki çemberden oluşur. Bunların indüklenmiş yönlerini bulun.
 :::

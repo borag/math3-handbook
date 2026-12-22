@@ -72,7 +72,7 @@ Toplam 2'dir ve bu, karenin alanının iki katıdır. @sec:li-winding ve sonraki
 :::
 
 ::: check chk:li-reparametrization
-1. $\boldsymbol{\gamma}$, $(0, 0)$ noktasından $(1, 1)$ noktasına giden doğru parçası olsun ve $\mathbf{F}(x, y) = (y^2, x)$ olsun. $(1, 1)$ noktasından $(0, 0)$ noktasına giden doğru parçası boyunca eğrisel integrali bulmak için @ex:li-two-paths kullanın.
+1. $\boldsymbol{\gamma}$, $(0, 0)$ noktasından $(1, 1)$ noktasına giden doğru parçası olsun ve $\mathbf{F}(x, y) = (y^2, x)$ olsun. $(1, 1)$ noktasından $(0, 0)$ noktasına giden doğru parçası boyunca eğrisel integrali bulmak için @ex:li-two-paths örneğini kullanın.
 2. $f(x, y) = x^2$ fonksiyonunun yay uzunluğuna göre eğrisel integrali, $(1, 0)$ noktasından $(0, 1)$ noktasına giden doğru parçası boyunca, $(0, 1)$ noktasından $(1, 0)$ noktasına giden doğru parçası boyunca alınanla aynı mıdır?
 3. $\boldsymbol{\gamma}$ kapalı bir eğri olsun. Aynı kapalı eğri üzerinde, aynı yönle, farklı bir başlangıç noktası aynı eğrisel integrali verir. Neden?
 :::

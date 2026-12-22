@@ -16,7 +16,7 @@ Laplace, 1774 tarihli olasılık üzerine bir çalışmada $\int e^{-x^2} \, dx 
 
 ## Buradan nereye
 
-Bölüm 12-15, aralıkların ve dikdörtgenlerin dönüşümler altındaki görüntüleri olan eğriler ve yüzeyler üzerinde integral alır. Orada çarpan, bir determinantın mutlak değeri yerine, bir teğet vektörün uzunluğu ya da iki teğet vektörün paralelkenarının alanıdır. Bölüm 16, $\det J_{\boldsymbol{\Phi}} \, du_1 \cdots du_n$ çarpanını mutlak değer olmadan bir diferansiyel formun geri çekilmesi olarak yazar ve işaret yönlendirmeye dönüşür. N6 Ölçü cildi, $f$'nin yalnızca integrallenebilir olması gereken Lebesgue integrali için değişken değiştirme formülünü ispatlar. Olasılık teorisinde, bir $\boldsymbol{\Phi}(\mathbf{X})$ rastgele vektörünün yoğunluğu, $\mathbf{X}$'in yoğunluğundan aynı formülle elde edilir ve $n$ boyutlu normal dağılım çok değişkenli istatistiğin temelidir.
+Bölüm 12-15, aralıkların ve dikdörtgenlerin dönüşümler altındaki görüntüleri olan eğriler ve yüzeyler üzerinde integral alır. Orada çarpan, bir determinantın mutlak değeri yerine, bir teğet vektörün uzunluğu ya da iki teğet vektörün paralelkenarının alanıdır. Bölüm 16, $\det J_{\boldsymbol{\Phi}} \, du_1 \cdots du_n$ çarpanını mutlak değer olmadan bir diferansiyel formun geri çekilmesi olarak yazar ve işaret yönlendirmeye dönüşür. N6 Ölçü cildi, $f$'nin yalnızca integrallenebilir olmasının yettiği Lebesgue integrali için değişken değiştirme formülünü ispatlar. Olasılık teorisinde, bir $\boldsymbol{\Phi}(\mathbf{X})$ rastgele vektörünün yoğunluğu, $\mathbf{X}$'in yoğunluğundan aynı formülle elde edilir ve $n$ boyutlu normal dağılım çok değişkenli istatistiğin temelidir.
 
 ## Başka kitaplar
 

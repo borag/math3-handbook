@@ -16,7 +16,7 @@ $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\
 $D \subseteq \mathbb{R}^2$, sınırı birbiriyle kesişmeyen sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olan, kapalı ve sınırlı bir küme olsun. Bu eğrilerin her birinin üzerinde seçilen yönlere, $D$ her eğrinin solunda kalıyorsa $D$'nin **pozitif yönlendirilmiş sınır**ı (positively oriented boundary) denir. Yani bir eğrinin, $\mathbf{v}$ hızının var olduğu ve $\mathbf{0}$ olmadığı her $\mathbf{p}$ noktasında, yeterince küçük her $s > 0$ için $\mathbf{p} + s(-v_2, v_1)$ noktaları $D$ içindedir. Bu yönle sınırı $\partial D$ ile, eğrileri üzerindeki eğrisel integrallerin toplamını $\int_{\partial D}$ ile göstereriz.
 :::
 
-$(-v_2, v_1)$ vektörü, $\mathbf{v}$'nin saat yönünün tersine çeyrek tur döndürülmüş hâlidir. Dolayısıyla pozitif yönlendirilmiş bir sınır boyunca yürürseniz bölge sol elinizin tarafında kalır. Bir daire için bu, çemberin saat yönünün tersine dolaşılması demektir. Bir dairesel halka için dış çember saat yönünün tersine, iç çember saat yönünde dolaşılır. Bunu @sec:green-pieces kısmında göreceğiz.
+$(-v_2, v_1)$ vektörü, $\mathbf{v}$'nin saat yönünün tersine çeyrek tur döndürülmüş hâlidir. Dolayısıyla pozitif yönlendirilmiş bir sınır boyunca yürürseniz bölge sol elinizin tarafında kalır. Bir disk için bu, çemberin saat yönünün tersine dolaşılması demektir. Bir dairesel halka için dış çember saat yönünün tersine, iç çember saat yönünde dolaşılır. Bunu @sec:green-pieces kısmında göreceğiz.
 
 $R = [a, b] \times [c, d]$ dikdörtgeninin pozitif yönlendirilmiş sınırının dört kenarı vardır:
 

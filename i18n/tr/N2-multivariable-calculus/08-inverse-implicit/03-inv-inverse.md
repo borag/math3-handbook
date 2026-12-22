@@ -13,7 +13,7 @@ Demek ki çözümler, $\boldsymbol{\varphi}_{\mathbf{y}}(\mathbf{x}) = \mathbf{x
 ## Teorem
 
 ::: theorem thm:inverse-function (Ters fonksiyon teoremi)
-$U \subseteq \mathbb{R}^n$ açık olsun, $\mathbf{f} \colon U \to \mathbb{R}^n$ dönüşümü $C^1$ sınıfından olsun $\mathbf{a} \in U$ olsun ve $D\mathbf{f}(\mathbf{a})$ tersinir olsun. O zaman $\mathbf{a} \in V$ olan açık bir $V \subseteq U$ kümesi ve $\mathbf{f}(\mathbf{a}) \in W$ olan açık bir $W$ kümesi vardır ve şunlar sağlanır:
+$U \subseteq \mathbb{R}^n$ açık olsun, $\mathbf{f} \colon U \to \mathbb{R}^n$ dönüşümü $C^1$ sınıfından olsun, $\mathbf{a} \in U$ olsun ve $D\mathbf{f}(\mathbf{a})$ tersinir olsun. O zaman $\mathbf{a} \in V$ olan açık bir $V \subseteq U$ kümesi ve $\mathbf{f}(\mathbf{a}) \in W$ olan açık bir $W$ kümesi vardır ve şunlar sağlanır:
 
 1. $\mathbf{f}$ dönüşümü $V$ kümesini $W$ kümesi üzerine birebir gönderir;
 2. $\mathbf{f}$ dönüşümünün $V$ üzerindeki tersi olan $\mathbf{g} \colon W \to V$ dönüşümü $C^1$ sınıfındandır ve
@@ -77,10 +77,10 @@ Teoreme göre $\mathbf{b}$ yakınında bir yerel ters $\mathbf{g}$ vardır ve $D
 $$ \mathbf{g}(0.8, 1.1) \approx \mathbf{a} + A^{-1} \begin{bmatrix} 0.05 \\ 0.1 \end{bmatrix} = (1, 0.5) + (0.04, 0.03) = (1.04, 0.53) . $$
 Gerçekten $\mathbf{f}(1.04, 0.53) = (0.8007, 1.1024)$ olur ve gerçek çözüm $(1.0393, 0.5292)$'dir; bu, $0.8 + 1.1i$ karmaşık sayısının gerçek kısmı pozitif olan kareköküdür.
 
-İspattaki $W$ ne kadar büyüktür? $A$ matrisi bir dönmenin $\sqrt5$ katıdır, yani $\lVert A\mathbf{h} \rVert = \sqrt5 \lVert \mathbf{h} \rVert$ ve $\lVert A^{-1} \rVert = 1/\sqrt5$ olur. $(s, t) = \mathbf{x} - \mathbf{a}$ ile $D\mathbf{f}(\mathbf{x}) - A$ matrisi $\begin{bmatrix} 2s & -2t \\ 2t & 2s \end{bmatrix}$ olur ve bu, bir dönmenin $2\lVert (s, t) \rVert$ katıdır. Böylece @eq:inv-ift-ball koşulu $2\lVert \mathbf{x} - \mathbf{a} \rVert/\sqrt5 \le \tfrac12$ ister ve $r = \sqrt5/4 \approx 0.559$ işe yarar. O zaman $W$, $\lVert \mathbf{y} - \mathbf{b} \rVert/\sqrt5 < r/2$ olan $\mathbf{y}$ noktalarının kümesidir; bu, $\mathbf{b}$ merkezli $5/8$ yarıçaplı dairedir. $r$ yarıçapı, $\mathbf{a}$ noktasının $\det D\mathbf{f} = 0$ olan orijine uzaklığı $\lVert \mathbf{a} \rVert \approx 1.118$ değerinin yarısıdır.
+İspattaki $W$ ne kadar büyüktür? $A$ matrisi bir dönmenin $\sqrt5$ katıdır, yani $\lVert A\mathbf{h} \rVert = \sqrt5 \lVert \mathbf{h} \rVert$ ve $\lVert A^{-1} \rVert = 1/\sqrt5$ olur. $(s, t) = \mathbf{x} - \mathbf{a}$ ile $D\mathbf{f}(\mathbf{x}) - A$ matrisi $\begin{bmatrix} 2s & -2t \\ 2t & 2s \end{bmatrix}$ olur ve bu, bir dönmenin $2\lVert (s, t) \rVert$ katıdır. Böylece @eq:inv-ift-ball koşulu $2\lVert \mathbf{x} - \mathbf{a} \rVert/\sqrt5 \le \tfrac12$ ister ve $r = \sqrt5/4 \approx 0.559$ işe yarar. O zaman $W$, $\lVert \mathbf{y} - \mathbf{b} \rVert/\sqrt5 < r/2$ olan $\mathbf{y}$ noktalarının kümesidir; bu, $\mathbf{b}$ merkezli $5/8$ yarıçaplı disktir. $r$ yarıçapı, $\mathbf{a}$ noktasının $\det D\mathbf{f} = 0$ olan orijine uzaklığı $\lVert \mathbf{a} \rVert \approx 1.118$ değerinin yarısıdır.
 :::
 
 ::: check chk:inv-inverse
-1. $\mathbf{f}(x, y) = (x + y^2, \ y + x^2)$ dönüşümünün $\mathbf{f}(0, 0) = (0, 0)$ yakınında bir yerel ters $\mathbf{g}$ olduğunu gösterin ve $D\mathbf{g}(0, 0)$ matrisini bulun. Bunu kullanarak orijin yakınında $\mathbf{f}(x, y) = (0.01, 0.02)$ denkleminin çözümünü tahmin edin.
+1. $\mathbf{f}(x, y) = (x + y^2, \ y + x^2)$ dönüşümünün $\mathbf{f}(0, 0) = (0, 0)$ yakınında bir $\mathbf{g}$ yerel tersi olduğunu gösterin ve $D\mathbf{g}(0, 0)$ matrisini bulun. Bunu kullanarak orijin yakınında $\mathbf{f}(x, y) = (0.01, 0.02)$ denkleminin çözümünü tahmin edin.
 2. İspatın 2. adımında, $\mathbf{x}$ çözümünün yalnızca kapalı yuvarda değil, $B(\mathbf{a}, r)$ açık yuvarında olmasına neden ihtiyaç duyarız?
 :::

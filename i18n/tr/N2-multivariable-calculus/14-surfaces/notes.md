@@ -8,11 +8,11 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Arşimet, MÖ üçüncü yüzyılda *On the Sphere and Cylinder* adlı eserinde kürenin alanını buldu [@heath1897]. Bu alan, büyük bir dairenin alanının dört katıdır ve kürenin çevresindeki silindirin yan yüzünün alanına eşittir. @exr:surf-hat-box, bu bölümün integralleriyle bir ispat verir.
+Arşimet, MÖ üçüncü yüzyılda *On the Sphere and Cylinder* adlı eserinde kürenin alanını buldu [@heath1897]. Bu alan, bir büyük çemberin sınırladığı diskin alanının dört katıdır ve kürenin çevresindeki silindirin yan yüzünün alanına eşittir. @exr:surf-hat-box, bu bölümün integralleriyle bir ispat verir.
 
 İçine çizilen çokyüzlülerle alanın tanımı, Serret'nin 1868 tarihli analiz dersinde görülür [@serret1868]. Hermann Amandus Schwarz 1880 dolaylarında bu tanımın bozulduğunu @sec:surf-area kısmındaki fenerlerle buldu ve bunu Angelo Genocchi'ye yazdığı bir mektupta anlattı. O sırada Genocchi'nin öğrencisi olan Giuseppe Peano aynı örneği 1882'de kendi başına buldu [@kennedy1980]. Serret'nin tanımını öğretmiş olan Charles Hermite, örneği 1883'te ders notlarının ikinci baskısına koydu. Schwarz kendi anlatımını 1890'da toplu eserlerinde yayımladı [@schwarz1890]. Bu örnek, yalnızca sürekli olan yüzeyler için bir alan tanımı arayışına yol açtı. Bu arayış yirminci yüzyıla kadar tamamlanmadı.
 
-Tek taraflı şerit, çokyüzlülerin hacmi üzerine 1865'te basılan bir incelemede onu anlatan August Ferdinand Möbius'un adını taşır [@mobius1865]. Johann Benedict Listing onu aşağı yukarı aynı zamanda, 1858'de buldu ve ilk olarak 1862'de yayımladı [@listing1862].
+Tek taraflı şerit, çokyüzlülerin hacmi üzerine 1865'te basılan bir incelemede onu anlatan August Ferdinand Möbius'un adını taşır [@mobius1865]. Johann Benedict Listing onu aşağı yukarı aynı zamanda, 1858'de buldu ve Möbius'tan önce, 1862'de yayımladı [@listing1862].
 
 ## Buradan nereye
 

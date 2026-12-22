@@ -9,7 +9,7 @@ reviewed_by: ""
 Birçok bölge temel bölge değildir ama onları sonlu sayıda temel parçaya kesebiliriz. L biçimli bir bölge iki dikdörtgenin birleşimidir, bir dairesel halka da dört çeyreğin birleşimidir.
 
 ::: proposition prop:green-pieces (Parçalara kesilen bir bölge için Green teoremi)
-$D$, sınırı birbiriyle kesişmeyen sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olan, kapalı ve sınırlı bir küme olsun. $D = D_1 \cup \dots \cup D_k$ olsun. Burada her $D_i$ bir temel bölgedir ve iki parça en çok sınırlarının sonlu sayıda parçalı $C^1$ eğrisinde kesişir. $\mathbf{F} = (P, Q)$, $D$'yi içeren açık bir kümede $C^1$ sınıfından olsun. O zaman şu eşitlik sağlanır:
+$D$, sınırı birbiriyle kesişmeyen sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olan, kapalı ve sınırlı bir küme olsun. $D = D_1 \cup \dots \cup D_k$ olsun. Burada her $D_i$ bir temel bölgedir ve herhangi iki parça en çok sınırlarının sonlu sayıda parçalı $C^1$ eğrisinde kesişir. $\mathbf{F} = (P, Q)$, $D$'yi içeren açık bir kümede $C^1$ sınıfından olsun. O zaman şu eşitlik sağlanır:
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 :::
 
@@ -18,7 +18,7 @@ Her parça için @thm:green-elementary uygulanıp toplanırsa şunu buluruz:
 $$ \sum_{i=1}^k \int_{\partial D_i} P \, dx + Q \, dy = \sum_{i=1}^k \iint_{D_i} \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 İki parça içeriği sıfır olan bir kümede kesişir, bu yüzden sağ taraf @prop:volume-additive gereğince $D$ üzerindeki çift katlı integraldir.
 
-Şimdi sol tarafa bakalım. Her $D_i$ parçasının sınırı iki türlü yaydan oluşur. Dış yay $D$'nin sınırı üzerindedir, iç yay ise başka bir $D_j$ parçasıyla paylaşılır. İç yayın bir noktasının yakınında $D_i$ bir tarafta, $D_j$ öbür tarafta kalır. Her parça kendi sınırının solunda kaldığı için $\partial D_i$ ve $\partial D_j$ yay boyunca zıt yönlerde ilerler, @fig:green-cancellation içindeki resimde olduğu gibi. @thm:line-integral-reparametrization gereğince yay üzerindeki iki eğrisel integral birbirini götürür. Geriye, $D$ her birinin solunda kalan dış yaylar kalır. Bunlar birlikte $\partial D$'yi pozitif yönlendirmesiyle oluşturur, bu yüzden sol taraf $\int_{\partial D} P \, dx + Q \, dy$ olur.
+Şimdi sol tarafa bakalım. Her $D_i$ parçasının sınırı iki türlü yaydan oluşur. Dış yay $D$'nin sınırı üzerindedir, iç yay ise başka bir $D_j$ parçasıyla paylaşılır. İç yayın bir noktasının yakınında $D_i$ bir tarafta, $D_j$ öbür tarafta kalır. Her parça kendi sınırının solunda kaldığı için $\partial D_i$ ve $\partial D_j$ yay boyunca zıt yönlerde ilerler, @fig:green-cancellation içindeki resimde olduğu gibi. @thm:line-integral-reparametrization gereğince yay üzerindeki iki eğrisel integral birbirini götürür. Geriye, her birinin solunda $D$ bulunan dış yaylar kalır. Bunlar birlikte $\partial D$'yi pozitif yönlendirmesiyle oluşturur, bu yüzden sol taraf $\int_{\partial D} P \, dx + Q \, dy$ olur.
 :::
 
 ::: figure fig:green-cancellation {fig=n2-green-cancellation width=0.85}
@@ -44,10 +44,10 @@ $$ \int_0^{2\pi} \big( r^4 \sin^4 t + r^4 \cos^4 t \big) \, dt = r^4 \cdot \frac
 çünkü $\int_0^{2\pi} \cos^4 t \, dt = \int_0^{2\pi} \sin^4 t \, dt = 3\pi/4$ olur. Böylece sol taraf $16 \cdot 3\pi/2 - 3\pi/2 = 45\pi/2$ olur.
 :::
 
-@eq:green-annulus gereğince, halka üzerinde $\operatorname{curl} \mathbf{F} = 0$ ise iki çember üzerindeki eğrisel integraller eşittir. Vektör alanının iç çemberin içinde tanımlı olması gerekmez. Bunu bir sonraki kısımda, orijinde tanımlı olmayan açı alanı için kullanacağız.
+@eq:green-annulus gereğince, halka üzerinde $\operatorname{curl} \mathbf{F} = 0$ ise iki çember üzerindeki eğrisel integraller eşittir. Vektör alanının iç çemberin içinde tanımlı olmak zorunda değildir. Bunu bir sonraki kısımda, orijinde tanımlı olmayan açı alanı için kullanacağız.
 
 ::: pitfall pit:green-hole-orientation (İç sınır saat yönünde ilerler)
-Delikli bir bölgede, bütün sınır eğrilerini saat yönünün tersine dolanmak sık yapılan bir hatadır. O zaman dairesel halka formülü $\int_{C_2} + \int_{C_1}$ biçiminde olurdu ve bu, $\mathbf{F} = (-y, x)$ için bile bozulur: çift katlı integral $2 \operatorname{area}(A) = 6\pi$ iken $\int_{C_2} + \int_{C_1} = 8\pi + 2\pi = 10\pi$ olur. İç çember saat yönünde alınırsa $8\pi - 2\pi = 6\pi$ buluruz.
+Delikli bir bölgede, bütün sınır eğrilerini saat yönünün tersine dolaşmak sık yapılan bir hatadır. O zaman dairesel halka formülü $\int_{C_2} + \int_{C_1}$ biçiminde olurdu ve bu, $\mathbf{F} = (-y, x)$ için bile bozulur: çift katlı integral $2 \operatorname{area}(A) = 6\pi$ iken $\int_{C_2} + \int_{C_1} = 8\pi + 2\pi = 10\pi$ olur. İç çember saat yönünde alınırsa $8\pi - 2\pi = 6\pi$ buluruz.
 :::
 
 ::: check chk:green-pieces

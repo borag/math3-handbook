@@ -66,7 +66,7 @@ Yani $D_{\mathbf{u}} f(\mathbf{a}) = 28/5$ bulunur. @sec:tot-gradient kısmı ay
 
 $\mathbf{f} \colon U \to \mathbb{R}^m$ dönüşümünün $m$ koordinat fonksiyonu vardır: $\mathbf{f} = (f_1, \dots, f_m)$. Kısmi ve yönlü türevleri aynı @eq:tot-partial ve @eq:tot-directional limitleriyle tanımlanır, ama bu kez limitler $\mathbb{R}^m$ içinde alınır. @prop:top-sequential-criterion ve @prop:coordinatewise-convergence gereğince, $\mathbb{R}^m$ içindeki bir limit ancak ve ancak koordinatların limitleri varsa vardır. Böylece şu eşitlik elde edilir:
 $$ \partial_i \mathbf{f}(\mathbf{a}) = \big(\partial_i f_1(\mathbf{a}), \dots, \partial_i f_m(\mathbf{a})\big) , $$
-ve sol taraf ancak ve ancak sağ taraftaki her bileşen varsa vardır. $n = 1$ için bu, Bölüm 3'teki bir eğrinin hız vektörüdür.
+ve sol taraf ancak ve ancak sağ taraftaki her bileşen varsa vardır. $n = 1$ için bu, bir eğrinin Bölüm 3'teki hız vektörüdür.
 
 ::: check chk:tot-partial
 $f(x, y) = e^x \cos y$ olsun. $f_x$ ve $f_y$ değerlerini hesaplayın ve $\mathbf{u} = (\cos\theta, \sin\theta)$ birim vektörü için $D_{\mathbf{u}} f(0, 0)$ değerini tanımdan hesaplayın.

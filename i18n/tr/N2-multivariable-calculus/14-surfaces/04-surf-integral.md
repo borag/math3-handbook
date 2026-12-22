@@ -48,6 +48,6 @@ $D$ üzerinde bir $z = g(x, y)$ grafiği için @prop:graph-surface-area kuralı 
 $$ \iint_S f \, dS = \iint_D f\big( x, y, g(x, y) \big) \sqrt{1 + g_x^2 + g_y^2} \, dA . $$ {#eq:surf-graph-integral}
 
 ::: check chk:surf-integral
-1. @ex:surf-sphere-z2 örneğindeki simetri argümanını kullanarak $a$ yarıçaplı küre üzerinde $\iint_S (x^2 + y^2) \, dS$ integralini hesaplayın.
-2. Kapalı bir teneke kutu, $x^2 + y^2 = 1$, $0 \le z \le 2$ silindiri ile alttaki ve üstteki iki daireden oluşur. Bütün kutu üzerinde $\iint z \, dS$ integralini hesaplayın.
+1. @ex:surf-sphere-z2 örneğindeki simetri akıl yürütmesini kullanarak $a$ yarıçaplı küre üzerinde $\iint_S (x^2 + y^2) \, dS$ integralini hesaplayın.
+2. Kapalı bir teneke kutu, $x^2 + y^2 = 1$, $0 \le z \le 2$ silindiri ile alttaki ve üstteki iki diskten oluşur. Bütün kutu üzerinde $\iint z \, dS$ integralini hesaplayın.
 :::

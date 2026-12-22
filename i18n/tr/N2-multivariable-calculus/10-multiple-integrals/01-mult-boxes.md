@@ -20,7 +20,7 @@ $$ v(Q) = (b_1 - a_1)(b_2 - a_2) \cdots (b_n - a_n) . $$
 
 $\mathbb{R}^2$ içinde hacim alandır. $\mathbb{R}^1$ içinde bir kutu kapalı bir aralıktır ve hacmi onun uzunluğudur. Bir kutu kapalı ve sınırlıdır, bu yüzden @thm:heine-borel gereğince kompakttır.
 
-## Bir kutu bölüntüleri
+## Bir kutunun bölüntüleri
 
 Bir kutuyu daha küçük kutulara ayırmak için, @def:ri-partition tanımındaki gibi her kenarı aralıklara ayırın.
 
@@ -73,7 +73,7 @@ $$ L(f, P) \le L(f, P'') \le U(f, P'') \le U(f, P') . $$
 
 ## İntegral
 
-Demek ki her alt toplam her üst toplamdan büyük değildir. İntegralin tanımı şimdi N1'deki gibi ilerler.
+Demek ki hiçbir alt toplam hiçbir üst toplamdan büyük değildir. İntegralin tanımı şimdi N1'deki gibi ilerler.
 
 ::: definition def:riemann-integral-box (Bir kutu üzerinde integral)
 $Q$, $\mathbb{R}^n$ içinde bir kutu ve $f \colon Q \to \mathbb{R}$ sınırlı olsun. $f$ fonksiyonunun alt integrali, $Q$ kutusunun bütün $P$ bölüntüleri üzerinden $L(f, P)$ değerlerinin supremumudur. Üst integrali ise $U(f, P)$ değerlerinin infimumudur. Bunlar eşitse $f$, $Q$ üzerinde integrallenebilirdir ve ortak değerleri $f$ fonksiyonunun $Q$ üzerindeki integralidir:

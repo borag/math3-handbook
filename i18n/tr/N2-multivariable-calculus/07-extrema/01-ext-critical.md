@@ -55,7 +55,7 @@ $$ \frac{\partial S}{\partial x} = y - \frac{64}{x^2} = 0, \qquad \frac{\partial
 :::
 
 ::: pitfall pit:ext-critical-not-extremum
-Fermat kuralı yalnızca bir yönde işler. Bir kritik nokta ekstremum olmak zorunda değildir: @ex:ext-four-critical örneğindeki $(1, -1)$ ve $(-1, 1)$ noktaları kritiktir ve $f$ fonksiyonunun orada yerel ekstremumu yoktur. Ayrıca bir ekstremum da iki durumda kritik nokta olmayabilir. Birincisi, $f$ orada türevlenebilir olmayabilir: $\lVert \mathbf{x} \rVert$ fonksiyonunun minimumu $\mathbf{0}$ noktasındadır ve orada kısmi türevleri yoktur. İkincisi, nokta tanım kümesinin sınırında olabilir: kapalı birim dairede $f(x, y) = x$ fonksiyonunun maksimumu $(1, 0)$ noktasındadır, ama orada $\nabla f = (1, 0)$ olur. Teorem açık bir $U$ kümesi ister, çünkü böylece $f$ fonksiyonu her eksen boyunca $\mathbf{a}$ noktasının iki yanında test edilebilir.
+Fermat kuralı yalnızca bir yönde işler. Bir kritik nokta ekstremum olmak zorunda değildir: @ex:ext-four-critical örneğindeki $(1, -1)$ ve $(-1, 1)$ noktaları kritiktir ve $f$ fonksiyonunun orada yerel ekstremumu yoktur. Ayrıca bir ekstremum da iki durumda kritik nokta olmayabilir. Birincisi, $f$ orada türevlenebilir olmayabilir: $\lVert \mathbf{x} \rVert$ fonksiyonunun minimumu $\mathbf{0}$ noktasındadır ve orada kısmi türevleri yoktur. İkincisi, nokta tanım kümesinin sınırında olabilir: kapalı birim diskte $f(x, y) = x$ fonksiyonunun maksimumu $(1, 0)$ noktasındadır, ama orada $\nabla f = (1, 0)$ olur. Teorem açık bir $U$ kümesi ister, çünkü böylece $f$ fonksiyonu her eksen boyunca $\mathbf{a}$ noktasının iki yanında test edilebilir.
 :::
 
 ::: check chk:ext-critical

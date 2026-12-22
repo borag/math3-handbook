@@ -131,7 +131,7 @@ $f(a + h, b + k) - f(a, b) = \big[f(a + h, b + k) - f(a + h, b)\big] + \big[f(a 
 :::
 
 ::: hint exr:tot-zero-gradient
-$U$ içindeki her yuvar üzerinde $f$ sabittir; bu, $M = 0$ ile @exr:tot-mean-value alıştırmasından gelir. $\mathbf{x}$'ten $\mathbf{y}$'ye giden bir $\boldsymbol{\gamma} \colon [0, 1] \to U$ yolu için, her $u \in [0, t]$ olduğunda $f(\boldsymbol{\gamma}(u)) = f(\mathbf{x})$ olacak şekildeki $t$ değerlerinin supremumu $s$ olsun. $\boldsymbol{\gamma}(s)$ çevresinde bir yuvar ve $\boldsymbol{\gamma}$'nın sürekliliğini kullanarak $s = 1$ olduğunu ve bu supremuma ulaşıldığını gösterin.
+$U$ içindeki her yuvar üzerinde $f$ sabittir; bu, $M = 0$ ile @exr:tot-mean-value alıştırmasından gelir. $\mathbf{x}$'ten $\mathbf{y}$'ye giden bir $\boldsymbol{\gamma} \colon [0, 1] \to U$ yolu için, her $u \in [0, t]$ için $f(\boldsymbol{\gamma}(u)) = f(\mathbf{x})$ olacak şekildeki $t$ değerlerinin supremumu $s$ olsun. $\boldsymbol{\gamma}(s)$ çevresinde bir yuvar ve $\boldsymbol{\gamma}$'nın sürekliliğini kullanarak $s = 1$ olduğunu ve bu supremuma ulaşıldığını gösterin.
 :::
 
 ::: hint exr:tot-frechet-example

@@ -36,7 +36,7 @@ $T$, köşeleri $\mathbf{e}_1$, $\mathbf{e}_2$ ve $\mathbf{e}_3$ olan üçgen ol
 Yönlendirilmiş her yüzeyin kenarının indüklenmiş yönlendirmesini bulun. Yukarıdan bakıldığında saat yönünde mi, saat yönünün tersine mi olduğunu söyleyin.
 
 1. Birim kürenin alt yarısı, dış normalle.
-2. $xy$-düzlemindeki birim daire, $-\mathbf{e}_3$ normaliyle.
+2. $xy$-düzlemindeki birim disk, $-\mathbf{e}_3$ normaliyle.
 3. $xy$-düzlemindeki $1 \le x^2 + y^2 \le 4$ dairesel halkası, $\mathbf{e}_3$ normaliyle.
 4. $z = x^2 + y^2$ paraboloidinin $z \le 1$ olan parçası, grafiğin $(-2x, -2y, 1)$ normaliyle.
 :::

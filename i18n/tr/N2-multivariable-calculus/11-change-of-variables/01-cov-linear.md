@@ -52,7 +52,7 @@ $\det A = 2.5$ olan $A = \begin{bmatrix} 2 & 1 \\ 0.5 & 1.5 \end{bmatrix}$ matri
 ::: proof
 $A(D)$ kümesinin Jordan ölçülebilir olduğunu gördük. Hacim formülünün ispatı üç adımdan oluşur.
 
-*Adım 1: bir elemanter matris ve bir kutu.* $E$ bir elemanter matris ve $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ bir kutu olsun. $E$ iki koordinatın yerini değiştiriyorsa, $E(Q)$ kenarları aynı ama başka sırada olan bir kutudur. $E$, $i$. koordinatı $c \ne 0$ ile çarpıyorsa, $E(Q)$ kutusunun $i$. kenarı $|c|$ kat daha uzundur. İki durumda da $v(E(Q)) = |\det E| \, v(Q)$ olur. $E$, $i$. koordinata $c x_j$ ekleyen kayma olsun ($j \ne i$); böylece $\det E = 1$ olur. Bir $\mathbf{y}$ noktası, $i$ dışındaki koordinatları kendi aralıklarında kalıyorsa ve şu koşul sağlanıyorsa $E(Q)$ içindedir:
+*Adım 1: bir elemanter matris ve bir kutu.* $E$ bir elemanter matris ve $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ bir kutu olsun. $E$ iki koordinatın yerini değiştiriyorsa, $E(Q)$ kenarları aynı ama başka sırada olan bir kutudur. $E$, $i$. koordinatı $c \ne 0$ ile çarpıyorsa, $E(Q)$, $i$. kenarının uzunluğu $|c|$ katına çıkmış bir kutudur. İki durumda da $v(E(Q)) = |\det E| \, v(Q)$ olur. $E$, $i$. koordinata $c x_j$ ekleyen kayma olsun ($j \ne i$); böylece $\det E = 1$ olur. Bir $\mathbf{y}$ noktası, $i$ dışındaki koordinatları kendi aralıklarında kalıyorsa ve şu koşul sağlanıyorsa $E(Q)$ içindedir:
 $$ a_i + c \, y_j \le y_i \le b_i + c \, y_j . $$
 $\mathbf{y} = (\mathbf{y}', y_i)$ yazın. Burada $\mathbf{y}'$ diğer koordinatları sıralar. $Q'$, diğer kenarların kutusu olsun. $\mathbf{y}'$ sabit olsun. $\mathbf{y}$ noktasını $E(Q)$ içinde tutan $y_i$ değerleri, $\mathbf{y}'$, $Q'$ içindeyse uzunluğu $b_i - a_i$ olan bir aralık oluşturur. $\mathbf{y}'$, $Q'$ içinde değilse hiç değer yoktur. Fubini teoremi (@thm:fubini-box), $E(Q)$ üzerinde 1, başka yerde 0 olan fonksiyona uygulanırsa (bu fonksiyon büyük bir kutu üzerinde integrallenebilirdir, çünkü $E(Q)$ Jordan ölçülebilirdir) şunu verir:
 $$ v\big( E(Q) \big) = \int_{Q'} (b_i - a_i) \, d\mathbf{y}' = v(Q) . $$
@@ -78,7 +78,7 @@ $A$ tersinir değilse, $A(D)$ daha küçük boyutlu bir $W$ alt uzayında yer al
 ## Örnekler
 
 ::: example ex:cov-ellipse (Bir elipsin alanı)
-$a, b > 0$ olsun. $E = \{ (x, y) : x^2/a^2 + y^2/b^2 \le 1 \}$ elipsi, birim dairenin $A = \begin{bmatrix} a & 0 \\ 0 & b \end{bmatrix}$ matrisi altındaki görüntüsüdür: $(u, v)$ noktası $(au, bv)$ noktasına gider ve ancak ve ancak $(au)^2/a^2 + (bv)^2/b^2 \le 1$ ise $u^2 + v^2 \le 1$ olur. Birim dairenin alanı $\pi$'dir, bu yüzden @eq:cov-linear-volume gereğince elipsin alanı $ab\pi$'dir. Köşegen bir $3 \times 3$ matrisle aynı argüman, yarı eksenleri $a$, $b$ ve $c$ olan elipsoidin hacmi olarak $\frac43 \pi abc$ verir. Bunun için birim yuvarın $\frac43 \pi$ hacmini bilmemiz gerekir; bu hacmi @sec:cov-spherical kısmında hesaplıyoruz.
+$a, b > 0$ olsun. $E = \{ (x, y) : x^2/a^2 + y^2/b^2 \le 1 \}$ elipsi, birim diskin $A = \begin{bmatrix} a & 0 \\ 0 & b \end{bmatrix}$ matrisi altındaki görüntüsüdür: $(u, v)$ noktası $(au, bv)$ noktasına gider ve ancak ve ancak $(au)^2/a^2 + (bv)^2/b^2 \le 1$ ise $u^2 + v^2 \le 1$ olur. Birim diskin alanı $\pi$'dir, bu yüzden @eq:cov-linear-volume gereğince elipsin alanı $ab\pi$'dir. Köşegen bir $3 \times 3$ matrisle aynı argüman, yarı eksenleri $a$, $b$ ve $c$ olan elipsoidin hacmi olarak $\frac43 \pi abc$ verir. Bunun için birim yuvarın $\frac43 \pi$ hacmini bilmemiz gerekir; bu hacmi @sec:cov-spherical kısmında hesaplıyoruz.
 :::
 
 Uygulamada yeni değişkenleri çoğu zaman eskilerin fonksiyonları olarak biliriz: $\mathbf{u} = B\mathbf{x}$. O zaman $A = B^{-1}$ ile $\mathbf{x} = A\mathbf{u}$ olur ve $|\det A| = 1/|\det B|$'dir.
@@ -97,5 +97,5 @@ Eski değişkenlerde $T$, Bölüm 10'daki iki türden hiçbirine basit bir biçi
 
 ::: check chk:cov-linear
 1. $\{ (x, y) : 0 \le x - y \le 2, \ 0 \le x + 3y \le 4 \}$ paralelkenarının alanını bulun.
-2. $A$ matrisi düzlemi $\alpha$ açısıyla döndürsün ve $D$ merkezi orijinde olan bir daire olsun. $D$ üzerinde sürekli her $f$ için $\iint_D f(A\mathbf{u}) \, d\mathbf{u} = \iint_D f \, dA$ olduğunu gösterin.
+2. $A$ matrisi düzlemi $\alpha$ açısıyla döndürsün ve $D$ merkezi orijinde olan bir disk olsun. $D$ üzerinde sürekli her $f$ için $\iint_D f(A\mathbf{u}) \, d\mathbf{u} = \iint_D f \, dA$ olduğunu gösterin.
 :::

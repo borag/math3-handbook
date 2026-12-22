@@ -19,7 +19,7 @@ $$ \iint_{\partial E} \mathbf{F} \cdot \mathbf{n} \, dS = \iiint_E \operatorname
 
 Teoremin her varsayımı önemlidir. Her birinin yokluğunda neyin bozulduğuna bakalım.
 
-Birincisi, vektör alanı $E$'nin tamamında $C^1$ sınıfından olmalıdır. $\mathbf{E} = \mathbf{x}/\lVert \mathbf{x} \rVert^3$ ters kare alanının diverjansı, @ex:sg-radial gereğince orijinden uzakta 0'dır. Yarıçapı $a$ olan yuvardan dışarı akısı ise @ex:surf-inverse-square gereğince 0 değil, $4\pi$'dir. Teorem uygulanmaz, çünkü $\mathbf{E}$ yuvarın içinde kalan orijinde tanımlı değildir. Aynısı düzlemde @prop:green-angle-field içindeki açı alanıyla olur.
+Birincisi, vektör alanı $E$'nin tamamında $C^1$ sınıfından olmalıdır. $\mathbf{E} = \mathbf{x}/\lVert \mathbf{x} \rVert^3$ ters kare alanının diverjansı, @ex:sg-radial gereğince orijin dışında 0'dır. Yarıçapı $a$ olan yuvardan dışarı akısı ise @ex:surf-inverse-square gereğince 0 değil, $4\pi$'dir. Teorem uygulanmaz, çünkü $\mathbf{E}$ yuvarın içinde kalan orijinde tanımlı değildir. Aynısı düzlemde @prop:green-angle-field içindeki açı alanıyla olur.
 
 İkincisi, normal $E$'nin dışına bakmalıdır. İçinde delik olan bir cisimde dış normal, iç sınırda deliğin içine bakar. Orijin çevresinde yarıçapları $a < b$ olan küreler arasındaki [küresel kabuk]{.idx} $E$ için dış normal, dış kürede $\mathbf{x}/b$, iç kürede $-\mathbf{x}/a$'dır. Burada ters kare alanı, $E$'yi içeren bir açık küme üzerinde $C^1$ sınıfındandır ve şu eşitlik geçerlidir:
 $$ \iint_{\partial E} \mathbf{E} \cdot \mathbf{n} \, dS = 4\pi - 4\pi = 0 = \iiint_E 0 \, dV . $$
@@ -35,9 +35,9 @@ Dış kürede $\mathbf{F} \cdot \mathbf{n} = 2^3 = 8$, iç kürede $\mathbf{F} \
 
 ## Aynı açıdan Stokes teoremi
 
-@thm:stokes-surface aynı yapıya sahiptir: yamalara kesilen bir yüzey ve iç kenarlar üzerindeki eğrisel integrallerin birbirini götürmesi. Hipotezleri de aynı türdendir. Vektör alanı yüzey üzerinde $C^1$ sınıfından olmalıdır. $z$ ekseni çevresindeki $(-y, x, 0)/(x^2 + y^2)$ açı alanında birim dairenin kenarı boyunca dolaşımı $2\pi$'dir, ama rotasyonel eksenden uzakta $\mathbf{0}$'dır. Teorem uygulanmaz, çünkü alan dairenin merkezinde tanımlı değildir. Yüzey yönlendirilebilir olmalı ve kenarı indüklenmiş yönlendirmeyi taşımalıdır.
+@thm:stokes-surface aynı yapıya sahiptir: yamalara kesilen bir yüzey ve iç kenarlar üzerindeki eğrisel integrallerin birbirini götürmesi. Varsayımları da aynı türdendir. Vektör alanı yüzey üzerinde $C^1$ sınıfından olmalıdır. $z$ ekseni çevresindeki $(-y, x, 0)/(x^2 + y^2)$ açı alanının birim diskin kenarı boyunca dolaşımı $2\pi$'dir, ama rotasyoneli eksenin dışında $\mathbf{0}$'dır. Teorem uygulanmaz, çünkü alan diskin merkezinde tanımlı değildir. Yüzey yönlendirilebilir olmalı ve kenarı indüklenmiş yönlendirmeyi taşımalıdır.
 
-İki teoremin ve Green teoreminin ortak bir biçimi daha vardır. Her biri, bir kümenin üzerindeki bir türevin integralinin, sınırı üzerindeki bir integrale eşit olduğunu söyler; analizin temel teoremi de bir aralık için bunu söyler:
+İki teoremin ve Green teoreminin ortak bir biçimi daha vardır. Her biri, bir türevin bir küme üzerindeki integralinin, kümenin sınırı üzerindeki bir integrale eşit olduğunu söyler; analizin temel teoremi de bir aralık için bunu söyler:
 $$ \int_a^b f'(t) \, dt = f(b) - f(a) . $$
 Bölüm 16 hepsini tek bir formül olarak yazar: $\int_M d\omega = \int_{\partial M} \omega$.
 

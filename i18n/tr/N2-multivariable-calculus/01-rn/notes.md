@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-Bölüm 2, normla açık yuvarları ve onlarla açık ve kapalı kümeleri, limitleri ve sürekliliği tanımlar. @thm:norms-equivalent her normun aynı açık kümeleri, aynı limitleri ve aynı sürekli fonksiyonları verdiğini gösterir. Bölüm 4, bir $f$ dönüşümünün türevini, $\lVert f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a}) - Df(\mathbf{a})\mathbf{h} \rVert$ ifadesi $\lVert \mathbf{h} \rVert$ yanında küçük olan bir $Df(\mathbf{a})$ doğrusal dönüşümü olarak tanımlar. Operatör normu $Df(\mathbf{a})$'nın en çok ne kadar uzatabileceğini ölçer ve Bölüm 8'deki ortalama değer eşitsizliğini ve ters fonksiyon teoreminin ispatını verir. Hiperdüzlemler, grafiklerin ve düzey kümelerinin teğet düzlemleri olarak geri döner. Analiz üzerine sonraki ciltlerde, @rem:rn-infinite-dimension içindeki fonksiyon uzaylarının normları başlı başına konudur.
+Bölüm 2, normla açık yuvarları ve onlarla açık ve kapalı kümeleri, limitleri ve sürekliliği tanımlar. @thm:norms-equivalent her normun aynı açık kümeleri, aynı limitleri ve aynı sürekli fonksiyonları verdiğini gösterir. Bölüm 4, bir $f$ dönüşümünün türevini, $\lVert f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a}) - Df(\mathbf{a})\mathbf{h} \rVert$ ifadesi $\lVert \mathbf{h} \rVert$ yanında küçük olan bir $Df(\mathbf{a})$ doğrusal dönüşümü olarak tanımlar. Operatör normu $Df(\mathbf{a})$'nın en çok ne kadar uzatabileceğini ölçer ve ortalama değer eşitsizliğini ve Bölüm 8'deki ters fonksiyon teoreminin ispatını verir. Hiperdüzlemler, grafiklerin ve düzey kümelerinin teğet düzlemleri olarak geri döner. Analiz üzerine sonraki ciltlerde, @rem:rn-infinite-dimension içindeki fonksiyon uzaylarının normları başlı başına konudur.
 
 ## Başka kitaplar
 

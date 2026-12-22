@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tek değişkenli yerine koyma kuralı şöyle yazılır: $\int_{\varphi(a)}^{\varphi(b)} f(y) \, dy = \int_a^b f(\varphi(x)) \, \varphi'(x) \, dx$. $y$ yerine $\varphi(x)$, $dy$ yerine $\varphi'(x) \, dx$ yazarız. Geri çekme, birden çok değişkenli formlar için aynı işi yapar.
+Tek değişkenli yerine koyma kuralı şöyle yazılır: $\int_{\varphi(a)}^{\varphi(b)} f(y) \, dy = \int_a^b f(\varphi(x)) \, \varphi'(x) \, dx$. $y$ yerine $\varphi(x)$, $dy$ yerine $\varphi'(x) \, dx$ yazarız. Geri çekme, çok değişkenli formlar için aynı işi yapar.
 
 ## Tanım
 

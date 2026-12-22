@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:cov-linear
 1. $u = x - y$ ve $v = x + 3y$ olsun. Paralelkenar, $M = \begin{bmatrix} 1 & -1 \\ 1 & 3 \end{bmatrix}$ matrisi altındaki görüntüsü $R = [0, 2] \times [0, 4]$ dikdörtgeninde kalan noktaların kümesidir, yani $M^{-1}(R)$'dir. @eq:cov-linear-volume ile alanı $|\det M^{-1}| \, v(R) = \frac{8}{4} = 2$ olur.
-2. Orijin etrafındaki bir dönme $D$ dairesini kendi üzerine götürür ve $|\det A| = |\cos^2\alpha + \sin^2\alpha| = 1$'dir. Böylece @eq:cov-linear-integral şu hâli alır: $\iint_D f = \iint_D f \circ A$.
+2. Orijin etrafındaki bir dönme $D$ diskini kendi üzerine götürür ve $|\det A| = |\cos^2\alpha + \sin^2\alpha| = 1$'dir. Böylece @eq:cov-linear-integral şu hâli alır: $\iint_D f = \iint_D f \circ A$.
 :::
 
 ::: answer chk:cov-theorem
@@ -26,7 +26,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cov-spherical
-1. Cisim, birim daire üzerinde $r^2 \le z \le 1$ bölgesidir, bu yüzden hacmi $\int_0^{2\pi} \int_0^1 (1 - r^2) \, r \, dr \, d\theta = 2\pi \big( \frac12 - \frac14 \big) = \frac{\pi}{2}$ olur.
+1. Cisim, birim disk üzerinde $r^2 \le z \le 1$ bölgesidir, bu yüzden hacmi $\int_0^{2\pi} \int_0^1 (1 - r^2) \, r \, dr \, d\theta = 2\pi \big( \frac12 - \frac14 \big) = \frac{\pi}{2}$ olur.
 2. $\int_0^{2\pi} \int_0^\pi \int_0^1 \rho^2 \cdot \rho^2 \sin\varphi \, d\rho \, d\varphi \, d\theta = 2\pi \cdot 2 \cdot \frac15 = \frac{4\pi}{5}$.
 3. $\int_0^{2\pi} \int_0^{\pi/2} \int_1^2 \rho^2 \sin\varphi \, d\rho \, d\varphi \, d\theta = 2\pi \cdot 1 \cdot \frac73 = \frac{14\pi}{3}$. Bu, yarıçapı 2 ve 1 olan yuvarların hacimleri farkının yarısıdır.
 :::
@@ -46,11 +46,11 @@ reviewed_by: ""
 ::: solution exr:cov-polar-practice
 1. $\int_0^{2\pi} \int_1^2 \frac{1}{r^2} \, r \, dr \, d\theta = 2\pi \ln 2 \approx 4.355$.
 2. $\int_0^{2\pi} \int_0^1 r \cdot r \, dr \, d\theta = \frac{2\pi}{3}$.
-3. Bölge $0 \le x \le 1$, $0 \le y \le \sqrt{1 - x^2}$ olup birim dairenin birinci bölgedeki dörtte biridir. Kutupsal koordinatlarda $0 \le r \le 1$, $0 \le \theta \le \frac{\pi}{2}$ olur ve integrand $r^3$'tür. Böylece integral $\int_0^{\pi/2} \int_0^1 r^3 \cdot r \, dr \, d\theta = \frac{\pi}{2} \cdot \frac15 = \frac{\pi}{10}$ olur.
+3. Bölge $0 \le x \le 1$, $0 \le y \le \sqrt{1 - x^2}$ olup birim diskin birinci bölgedeki dörtte biridir. Kutupsal koordinatlarda $0 \le r \le 1$, $0 \le \theta \le \frac{\pi}{2}$ olur ve integrand $r^3$'tür. Böylece integral $\int_0^{\pi/2} \int_0^1 r^3 \cdot r \, dr \, d\theta = \frac{\pi}{2} \cdot \frac15 = \frac{\pi}{10}$ olur.
 :::
 
 ::: solution exr:cov-space-practice
-1. Cisim, $r \le 2$ dairesi üzerinde $r^2 \le z \le 4$ bölgesidir. Hacmi $\int_0^{2\pi} \int_0^2 (4 - r^2) \, r \, dr \, d\theta = 2\pi (8 - 4) = 8\pi$'dir.
+1. Cisim, $r \le 2$ diski üzerinde $r^2 \le z \le 4$ bölgesidir. Hacmi $\int_0^{2\pi} \int_0^2 (4 - r^2) \, r \, dr \, d\theta = 2\pi (8 - 4) = 8\pi$'dir.
 2. $\int_0^{2\pi} \int_0^\pi \int_0^2 \rho^4 \sin\varphi \, d\rho \, d\varphi \, d\theta = 2\pi \cdot 2 \cdot \frac{32}{5} = \frac{128\pi}{5}$.
 3. $\iiint_H z \, dV = \int_0^{2\pi} \int_0^{\pi/2} \int_0^1 \rho\cos\varphi \cdot \rho^2 \sin\varphi \, d\rho \, d\varphi \, d\theta = 2\pi \cdot \frac12 \cdot \frac14 = \frac{\pi}{4}$. $H$'nin hacmi $\frac{2\pi}{3}$'tür ve simetri gereği kütle merkezi $z$ ekseni üzerindedir, yüksekliği $\frac{\pi/4}{2\pi/3} = \frac38$'dir.
 :::
@@ -80,7 +80,7 @@ $$ \iint_R (x - y)^2 \sin^2(x + y) \, dA = \frac12 \int_{-\pi}^{\pi} u^2 \, du \
 ::: solution exr:cov-ellipsoid
 1. $\boldsymbol{\Phi}(r, \theta) = (ar\cos\theta, \, br\sin\theta)$ dönüşümünün Jacobi determinantı $abr$'dir. $[0, 1] \times [0, 2\pi]$ dikdörtgenini elipsin üzerine götürür ve @cor:cov-boundary koşullarını sağlar, bu yüzden alan $\int_0^{2\pi} \int_0^1 abr \, dr \, d\theta = \pi ab$ olur, tıpkı @ex:cov-ellipse içindeki gibi.
 2. Köşegen elemanları $a, b, c$ olan köşegen matris birim yuvarı elipsoide götürür, çünkü $(au, bv, cw)$ elipsoidin eşitsizliğini ancak ve ancak $u^2 + v^2 + w^2 \le 1$ ise sağlar. @thm:linear-change-volume ile hacim $abc \cdot \frac43 \pi = \frac43 \pi abc$ olur.
-3. $A = Q \Lambda Q^{\mathsf T}$ yazın; burada $Q$ ortogonal, $\Lambda$ ise özdeğerleri $\lambda_1, \lambda_2 > 0$ olan köşegen matristir. $B = Q \Lambda^{-1/2}$ olsun. $\mathbf{x} = B\mathbf{u}$ için $\mathbf{x} \cdot A\mathbf{x} = \mathbf{u} \cdot \Lambda^{-1/2} \Lambda \Lambda^{-1/2} \mathbf{u} = \lVert \mathbf{u} \rVert^2$ buluruz. Yani $B$ birim daireyi elipsin üzerine götürür ve alan $|\det B| \, \pi = \pi / \sqrt{\lambda_1 \lambda_2} = \pi / \sqrt{\det A}$ olur.
+3. $A = Q \Lambda Q^{\mathsf T}$ yazın; burada $Q$ ortogonal, $\Lambda$ ise özdeğerleri $\lambda_1, \lambda_2 > 0$ olan köşegen matristir. $B = Q \Lambda^{-1/2}$ olsun. $\mathbf{x} = B\mathbf{u}$ için $\mathbf{x} \cdot A\mathbf{x} = \mathbf{u} \cdot \Lambda^{-1/2} \Lambda \Lambda^{-1/2} \mathbf{u} = \lVert \mathbf{u} \rVert^2$ buluruz. Yani $B$ birim diski elipsin üzerine götürür ve alan $|\det B| \, \pi = \pi / \sqrt{\lambda_1 \lambda_2} = \pi / \sqrt{\det A}$ olur.
 :::
 
 ::: solution exr:cov-ball-mass
@@ -118,7 +118,7 @@ $$ \int e^{\mathbf{t} \cdot \mathbf{x}} \varphi(\mathbf{x}) \, d\mathbf{x} = \fr
 :::
 
 ::: solution exr:cov-improper
-1. İntegrand pozitiftir, bu yüzden daireler üzerindeki limiti alabiliriz. $R$ yarıçaplı daire üzerinde integral $2\pi \int_0^R \frac{r}{(1 + r^2)^p} \, dr = \pi \int_0^{R^2} (1 + s)^{-p} \, ds$ olur. $R \to \infty$ iken bu, ancak ve ancak $p > 1$ ise sonludur ve o zaman $\pi/(p - 1)$'e eşittir.
+1. İntegrand pozitiftir, bu yüzden diskler üzerindeki limiti alabiliriz. $R$ yarıçaplı disk üzerinde integral $2\pi \int_0^R \frac{r}{(1 + r^2)^p} \, dr = \pi \int_0^{R^2} (1 + s)^{-p} \, ds$ olur. $R \to \infty$ iken bu, ancak ve ancak $p > 1$ ise sonludur ve o zaman $\pi/(p - 1)$'e eşittir.
 2. Küresel koordinatlarda $R$ yarıçaplı yuvar üzerindeki integral $4\pi \int_0^R \frac{\rho^2}{(1 + \rho^2)^p} \, d\rho$'dur. Büyük $\rho$ için integrand $\rho^{2 - 2p}$'ye yakındır, dolayısıyla integral ancak ve ancak $2p - 2 > 1$, yani $p > \frac32$ ise sonludur.
 3. Kutupsal koordinatlarda $E$, $r \ge 1$, $0 \le \theta \le \frac{\pi}{4}$ dilimi içindedir, çünkü $x \ge 1$ koşulu $r \ge 1$ verir. $E$, $r \ge \sqrt2$, $0 \le \theta \le \frac{\pi}{4}$ dilimini içerir, çünkü orada $x = r\cos\theta \ge \sqrt2 \cdot \frac{\sqrt2}{2} = 1$ ve $y \le x$'tir. $r \ge a$, $0 \le \theta \le \frac{\pi}{4}$ dilimi üzerinde $r^{-2p}$'nin integrali $\frac{\pi}{4} \int_a^\infty r^{1 - 2p} \, dr$'dir ve bu ancak ve ancak $p > 1$ ise sonludur. Böylece $E$ üzerindeki integral ancak ve ancak $p > 1$ ise sonludur.
 :::
@@ -209,7 +209,7 @@ Madde 2'de, $\mathbf{y}$'de doğrusal olan terimi ortadan kaldıran bir $\mathbf
 :::
 
 ::: hint exr:cov-improper
-Pozitif bir fonksiyon için daireler ya da yuvarlar üzerindeki limit integrali verir. Madde 3 için biri $E$'nin içinde, biri $E$'yi içeren iki dilim bulun.
+Pozitif bir fonksiyon için diskler ya da yuvarlar üzerindeki limit integrali verir. Madde 3 için biri $E$'nin içinde, biri $E$'yi içeren iki dilim bulun.
 :::
 
 ::: hint exr:cov-full-proof

@@ -23,7 +23,7 @@ Her pürüzsüz noktada teğet düzleme ortogonal iki birim vektör vardır ve b
 
 Bir $\mathbf{r}$ regüler yüzey yaması, $(u, v)$ noktası $D$ içinde olan $\mathbf{r}(u, v)$ noktalarının bir yönlendirmesini verir:
 $$ \mathbf{n} = \frac{\mathbf{r}_u \times \mathbf{r}_v}{\lVert \mathbf{r}_u \times \mathbf{r}_v \rVert} . $$
-Buna yamanın yönlendirmesi deriz. @ex:surf-sphere-normal örneğindeki küre için bu, dışa doğru birim normal olan $\mathbf{r}/a$'dır ve bu formül kürenin tamamında süreklidir, bu yüzden küre yönlendirilebilirdir. Aynısı simit için de geçerlidir. Bir grafik için $(x, y, f(x, y))$ yamasının yönlendirmesi, @eq:surf-graph-normal gereğince yukarı doğrudur. Küre, simit ya da bir küpün sınırı gibi kapalı bir yüzeyde, başka türlü söylemediğimiz sürece [dışa doğru normal]{.idx}i kullanırız.
+Buna yamanın yönlendirmesi deriz. @ex:surf-sphere-normal örneğindeki küre için bu, dış birim normal olan $\mathbf{r}/a$'dır ve bu formül kürenin tamamında süreklidir, bu yüzden küre yönlendirilebilirdir. Aynısı simit için de geçerlidir. Bir grafik için $(x, y, f(x, y))$ yamasının yönlendirmesi, @eq:surf-graph-normal gereğince yukarı doğrudur. Küre, simit ya da bir küpün sınırı gibi kapalı bir yüzeyde, başka türlü söylemediğimiz sürece [dış normal]{.idx}i kullanırız.
 
 ## Möbius şeridi
 
@@ -50,7 +50,7 @@ O zaman her $u$ için $\lambda(u)$, $1$ ya da $-1$'dir. $\mathbf{n}$, $\mathbf{c
 @fig:surf-mobius ispatı gösterir: bir normal vektörü sürekli tutarak merkez çemberin çevresinde bir kez dolaştırırsanız, vektör öbür tarafı göstererek geri gelir. Şeridin yalnızca bir yüzü vardır. Merkez çember boyunca yürüyen bir karınca başlangıç noktasına baş aşağı döner: kâğıdın üzerinde aynı yerde durur ama başlangıçta altında kalan yüzdedir.
 
 ::: figure fig:surf-mobius {fig=n2-mobius width=0.75}
-@eq:surf-mobius ile verilen Möbius şeridi. Oklar, merkez çemberin sekiz noktasında, $u = 0, \pi/4, \dots, 7\pi/4$ için ve sonda $u = 2\pi$ için $\mathbf{N}(u, 0)/2$ normalini gösterir. Normal sürekli döner ve sonda, başlangıçta aşağıyı gösterirken şimdi yukarıyı gösterir. $u = 0$ noktasındaki koyu ok ile $u = 2\pi$ noktasındaki açık ok aynı noktadadır. Okların şeridin arkasında kalan kısımları, soluk renkte şeridin içinden görünür.
+@eq:surf-mobius ile verilen Möbius şeridi. Oklar, merkez çemberin sekiz noktasında, $u = 0, \pi/4, \dots, 7\pi/4$ için ve sonda $u = 2\pi$ için $\mathbf{N}(u, 0)/2$ normalini gösterir. Normal sürekli döner ve sonda, başlangıçta aşağıyı gösterirken şimdi yukarıyı gösterir. $u = 0$ noktasındaki koyu ok ile $u = 2\pi$ noktasındaki açık renkli ok aynı noktadadır. Okların şeridin arkasında kalan kısımları, soluk renkte şeridin içinden görünür.
 :::
 
 ## Akı
@@ -73,14 +73,14 @@ $\mathbf{n}$ yerine $-\mathbf{n}$ kullanırsak akının işareti değişir. Yön
 
 ## Örnekler
 
-::: example ex:surf-radial-flux (Bir küreden ışınsal bir alanın akısı)
-$\mathbf{F}(\mathbf{x}) = \mathbf{x}$ olsun ve $S$, dışa doğru normalli, yarıçapı $a$ olan küre olsun. @eq:surf-sphere-normal gereğince $\mathbf{N} = a \sin\varphi \, \mathbf{r}$ olduğundan şunu buluruz:
+::: example ex:surf-radial-flux (Bir küreden radyal bir alanın akısı)
+$\mathbf{F}(\mathbf{x}) = \mathbf{x}$ olsun ve $S$, dış normalli, yarıçapı $a$ olan küre olsun. @eq:surf-sphere-normal gereğince $\mathbf{N} = a \sin\varphi \, \mathbf{r}$ olduğundan şunu buluruz:
 $$ \mathbf{F}(\mathbf{r}) \cdot \mathbf{N} = a \sin\varphi \, \lVert \mathbf{r} \rVert^2 = a^3 \sin\varphi , \qquad \iint_S \mathbf{F} \cdot d\mathbf{S} = \int_0^{2\pi} \int_0^\pi a^3 \sin\varphi \, d\varphi \, d\theta = 4\pi a^3 . $$
 @eq:surf-flux-normal ile daha hızlıdır: küre üzerinde $\mathbf{F} \cdot \mathbf{n} = \mathbf{x} \cdot \mathbf{x}/a = a$ olur, bu yüzden akı, $a$ ile $4\pi a^2$ alanının çarpımıdır.
 :::
 
 ::: example ex:surf-inverse-square (Uzaklığın karesiyle ters orantılı bir alan)
-Orijindeki bir noktasal yükün elektrik alanı, $\mathbf{E}(\mathbf{x}) = \mathbf{x} / \lVert \mathbf{x} \rVert^3$ alanının bir katıdır. Uzunluğu olan $1/\lVert \mathbf{x} \rVert^2$, uzaklığın karesiyle azalır. Yarıçapı $a$ olan, dışa doğru normalli küre üzerinde $\mathbf{E} \cdot \mathbf{n} = (\mathbf{x}/a^3) \cdot (\mathbf{x}/a) = 1/a^2$ olduğundan şunu buluruz:
+Orijindeki bir noktasal yükün elektrik alanı, $\mathbf{E}(\mathbf{x}) = \mathbf{x} / \lVert \mathbf{x} \rVert^3$ alanının bir katıdır. Uzunluğu olan $1/\lVert \mathbf{x} \rVert^2$, uzaklığın karesiyle azalır. Yarıçapı $a$ olan, dış normalli küre üzerinde $\mathbf{E} \cdot \mathbf{n} = (\mathbf{x}/a^3) \cdot (\mathbf{x}/a) = 1/a^2$ olduğundan şunu buluruz:
 $$ \iint_S \mathbf{E} \cdot d\mathbf{S} = \frac{1}{a^2} \cdot 4\pi a^2 = 4\pi . $$
 Akı her yarıçap için aynıdır. Alan, uzaklıkla, kürenin alanının büyüdüğü hızla aynı hızda zayıflar. Bölüm 15'te Gauss teoremi bunu açıklar ve akının, orijini saran her kapalı yüzeyden $4\pi$ olduğunu gösterir.
 :::
@@ -90,7 +90,7 @@ $$ \iint_S \mathbf{F} \cdot d\mathbf{S} = \iint_D \big( -P f_x - Q f_y + R \big)
 burada $P$, $Q$ ve $R$, $(x, y, f(x, y))$ noktasında hesaplanır. Dik aşağı yağan yağmurun alanı $\mathbf{F} = (0, 0, -c)$'dir ve formül, $D$ üzerindeki her $z = f(x, y)$ çatısı için $-c \operatorname{area}(D)$ verir. Bir çatının tuttuğu yağmur, biçimine değil yalnızca gölgesine bağlıdır.
 
 ::: example ex:surf-cube-flux (Bir küpten çıkan akı)
-$S$, dışa doğru normalli $[0, 1]^3$ küpünün sınırı olsun ve $\mathbf{F}(x, y, z) = (x, y, z)$ olsun. Her yüzde dışa doğru normal, $\pm \mathbf{e}_i$ sabit vektörüdür ve @eq:surf-flux-normal eşitliğini yüz yüz uygularız. $x = 1$ yüzünde $\mathbf{n} = \mathbf{e}_1$ ve $\mathbf{F} \cdot \mathbf{n} = x = 1$ olur, bu yüzden bu yüz kendi alanı olan 1'i verir. $x = 0$ yüzünde $\mathbf{n} = -\mathbf{e}_1$ ve $\mathbf{F} \cdot \mathbf{n} = -x = 0$ olur. Öbür dört yüz de aynı biçimde davranır ve küpten çıkan akı $1 + 1 + 1 = 3$ olur. Bu, küpün hacminin 3 katıdır. Bölüm 15'te nedenini görürüz: 3 sayısı, bu alanın diverjansı olan $\partial x/\partial x + \partial y/\partial y + \partial z/\partial z$ ifadesidir.
+$S$, dış normalli $[0, 1]^3$ küpünün sınırı olsun ve $\mathbf{F}(x, y, z) = (x, y, z)$ olsun. Her yüzde dış normal, $\pm \mathbf{e}_i$ sabit vektörüdür ve @eq:surf-flux-normal eşitliğini yüz yüz uygularız. $x = 1$ yüzünde $\mathbf{n} = \mathbf{e}_1$ ve $\mathbf{F} \cdot \mathbf{n} = x = 1$ olur, bu yüzden bu yüz kendi alanı olan 1'i verir. $x = 0$ yüzünde $\mathbf{n} = -\mathbf{e}_1$ ve $\mathbf{F} \cdot \mathbf{n} = -x = 0$ olur. Öbür dört yüz de aynı biçimde davranır ve küpten çıkan akı $1 + 1 + 1 = 3$ olur. Bu, küpün hacminin 3 katıdır. Bölüm 15'te nedenini görürüz: 3 sayısı, bu alanın diverjansı olan $\partial x/\partial x + \partial y/\partial y + \partial z/\partial z$ ifadesidir.
 :::
 
 ::: check chk:surf-flux

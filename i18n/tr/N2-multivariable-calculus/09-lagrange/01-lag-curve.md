@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 7, bir fonksiyonun açık bir küme üzerindeki en büyük ve en küçük değerlerini buldu. Orada her noktanın etrafında kümenin içinde kalan bir yuvar vardır ve bir uç noktada her yön açıktır, bu yüzden gradyan sıfırdır. Birçok problem ise noktaları bir eğriyle ya da bir yüzeyle sınırlar: hacmi verilmiş en ucuz konserve kutusu, bir yörüngenin güneşe en yakın noktası, verilen bir bütçeyle elde edilen en büyük gelir. O zaman izin verilen noktalar kümesinin içi yoktur ve en iyi noktada gradyanın sıfır olması gerekmez.
+Bölüm 7, bir fonksiyonun açık bir küme üzerindeki en büyük ve en küçük değerlerini buldu. Orada her noktanın etrafında kümenin içinde kalan bir yuvar vardır ve bir uç noktada her yön açıktır, bu yüzden gradyan sıfırdır. Birçok problem ise noktaları bir eğriyle ya da bir yüzeyle sınırlar: hacmi verilmiş en ucuz konserve kutusu, bir yörüngenin güneşe en yakın noktası, verilen bir bütçeyle elde edilen en büyük gelir. O zaman izin verilen noktalar kümesinin içi yoktur ve en iyi noktada gradyan sıfır olmak zorunda değildir.
 
 ::: definition def:constrained-extremum (Kısıtlı ekstremum)
 $S$, $\mathbb{R}^n$'nin bir alt kümesi olsun, $f$, $S$'yi içeren bir kümede tanımlı gerçek değerli bir fonksiyon olsun ve $\mathbf{a}$, $S$'nin bir noktası olsun. $S \cap B(\mathbf{a}, r)$ içindeki bütün $\mathbf{x}$ için $f(\mathbf{x}) \le f(\mathbf{a})$ olacak biçimde bir $r > 0$ varsa, $f$'nin $\mathbf{a}$ noktasında $S$ üzerinde yerel maksimumu vardır. $S$ üzerinde yerel minimumda bunun yerine $f(\mathbf{x}) \ge f(\mathbf{a})$ olur. İkisine de **kısıtlı ekstremum** (constrained extremum) denir. $S$ kümesi $\{\mathbf{x} : g(\mathbf{x}) = c\}$ ise $g(\mathbf{x}) = c$ eşitliğine kısıt diyoruz.

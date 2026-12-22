@@ -19,7 +19,7 @@ Her kümenin açık mı, kapalı mı, ikisi birden mi yoksa hiçbiri mi olduğun
 ::: exercise exr:top-interior-practice {level=1}
 $\mathbb{R}^2$ içinde her kümenin içini, kapanışını ve sınırını bulun.
 
-1. $\{(x, y) : 0 < x^2 + y^2 < 1\}$ delinmiş dairesi.
+1. $\{(x, y) : 0 < x^2 + y^2 < 1\}$ delinmiş diski.
 2. $\{(x, y) : y > 0\} \cup \{(0, 0)\}$ kümesi.
 3. $\{(1/k, 0) : k = 1, 2, 3, \dots\}$ kümesi.
 :::
@@ -44,7 +44,7 @@ $\mathbb{R}^2$ içindeki şu kümelerden hangilerinin dışbükey, hangilerinin 
 1. $[0, 1]^2$ kapalı karesi.
 2. İki eksenin birleşimi $\{(x, y) : xy = 0\}$.
 3. $\{(x, y) : xy = 1\}$ hiperbolü.
-4. Kapalı birim dairesi çıkarılmış düzlem.
+4. Kapalı birim diski çıkarılmış düzlem.
 :::
 
 ::: exercise exr:top-closure-ball {level=2}
@@ -52,8 +52,8 @@ $\mathbf{a} \in \mathbb{R}^n$ ve $r > 0$ olsun. $B(\mathbf{a}, r)$ açık yuvar�
 :::
 
 ::: exercise exr:top-unions-fail {level=2}
-1. Birleşimi kapalı olmayan $\mathbb{R}$ içindeki $F_1, F_2, \dots$ kapalı kümelerini verin.
-2. Kesişimi açık olmayan $\mathbb{R}^2$ içindeki $U_1, U_2, \dots$ açık kümelerini verin.
+1. $\mathbb{R}$ içinde, birleşimi kapalı olmayan $F_1, F_2, \dots$ kapalı kümeleri verin.
+2. $\mathbb{R}^2$ içinde, kesişimi açık olmayan $U_1, U_2, \dots$ açık kümeleri verin.
 3. $k \ge 1$ için $\overline{B}(\mathbf{0}, 1 - 1/k)$ kapalı yuvarlarının birleşimi açık mıdır, kapalı mıdır, yoksa hiçbiri midir?
 :::
 
@@ -80,7 +80,7 @@ $g \colon \mathbb{R} \to \mathbb{R}$ sürekli olsun.
 
 ::: exercise exr:top-uniform-practice {level=2}
 1. $\mathbf{x} \mapsto \lVert \mathbf{x} \rVert$ fonksiyonunun $\mathbb{R}^n$ üzerinde düzgün sürekli olduğunu ispatlayın.
-2. $f(x, y) = 1/(x^2 + y^2)$ fonksiyonunun $\{0 < x^2 + y^2 < 1\}$ delinmiş dairesi üzerinde düzgün sürekli olmadığını ispatlayın.
+2. $f(x, y) = 1/(x^2 + y^2)$ fonksiyonunun $\{0 < x^2 + y^2 < 1\}$ delinmiş diski üzerinde düzgün sürekli olmadığını ispatlayın.
 3. Madde 2'deki $f$ fonksiyonu $\{1/4 \le x^2 + y^2 \le 1\}$ dairesel halkası üzerinde düzgün sürekli midir?
 :::
 

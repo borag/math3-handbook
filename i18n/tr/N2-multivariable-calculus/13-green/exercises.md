@@ -29,9 +29,9 @@ $\operatorname{curl} \mathbf{F}$ ve $\operatorname{div} \mathbf{F}$ değerlerini
 ::: exercise exr:green-orientation {level=1}
 Her bölgenin pozitif yönlendirilmiş sınırını tarif edin: eğrileri ve her birinin yönünü.
 
-1. $[-3, 3]^2$ karesinden, orijin merkezli yarıçapı 1 olan açık dairenin çıkarılmasıyla elde edilen bölge.
-2. Orijin merkezli yarıçapı 4 olan daireden, $(2, 0)$ ve $(-2, 0)$ merkezli yarıçapı 1 olan açık dairelerin çıkarılmasıyla elde edilen bölge.
-3. $\{ (x, y) : x^2 + y^2 \le 1, \ y \ge 0 \}$ yarım dairesi.
+1. $[-3, 3]^2$ karesinden, orijin merkezli yarıçapı 1 olan açık diskin çıkarılmasıyla elde edilen bölge.
+2. Orijin merkezli yarıçapı 4 olan diskten, $(2, 0)$ ve $(-2, 0)$ merkezli yarıçapı 1 olan açık disklerin çıkarılmasıyla elde edilen bölge.
+3. $\{ (x, y) : x^2 + y^2 \le 1, \ y \ge 0 \}$ yarım diski.
 :::
 
 ::: exercise exr:green-cycloid-area {level=2}
@@ -67,7 +67,7 @@ $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ üzerinde $\mathbf{F} = \big( \ln(x^2 
 @alg:shoelace için bir program yazın ya da örneklerdeki `Area` fonksiyonunu kullanın.
 
 1. $(2\cos t, \sin t)$ elipsine içten çizilen ve köşeleri $m = 8, 16, 32, 64$ için $t_k = 2\pi k/m$ noktalarında olan çokgenin alanını ve $2\pi$'ye göre hatasını hesaplayın.
-2. Bu alanın $m \sin(2\pi/m)$ olduğunu gösterin ve $m$ iki katına çıkınca hatanın neden yaklaşık 4 kat azaldığını açıklayın.
+2. Bu alanın $m \sin(2\pi/m)$ olduğunu gösterin ve $m$ iki katına çıkınca hatanın neden yaklaşık dörtte birine indiğini açıklayın.
 :::
 
 ::: exercise exr:green-angle-field {level=3}

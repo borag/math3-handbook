@@ -14,10 +14,10 @@ Bu kısım hangi alanların bir gradyan olduğunu soruyor. Her gradyan, kısmi t
 $U \subseteq \mathbb{R}^n$ açık olsun ve $\mathbf{F} \colon U \to \mathbb{R}^n$ sürekli olsun. $U$ üzerinde $\nabla f = \mathbf{F}$ olacak biçimde $C^1$ sınıfından bir $f \colon U \to \mathbb{R}$ fonksiyonu varsa $\mathbf{F}$ alanına **korunumlu alan** (conservative field) denir. Böyle bir $f$ fonksiyonuna $\mathbf{F}$'nin bir **potansiyel fonksiyonu** (potential function) ya da kısaca bir potansiyeli denir. $\mathbf{F}$'ye gradyan alanı da deriz.
 :::
 
-$f$ bir potansiyelse, her $c$ sabiti için $f + c$ de bir potansiyeldir. Yol bağlantılı bir açık kümede başka potansiyel yoktur. $f$ ve $g$ potansiyel ise $\nabla(f - g) = \mathbf{0}$ olur ve @thm:gradient-theorem gereğince $f - g$, $U$ içindeki her parçalı pürüzsüz eğrinin iki ucunda aynı değeri alır. Sonraki lemma, her iki nokta arasında böyle bir eğri verir.
+$f$ bir potansiyelse, her $c$ sabiti için $f + c$ de bir potansiyeldir. Yol bağlantılı bir açık kümede başka potansiyel yoktur. $f$ ve $g$ potansiyel ise $\nabla(f - g) = \mathbf{0}$ olur ve @thm:gradient-theorem gereğince $f - g$, $U$ içindeki her parçalı pürüzsüz eğrinin iki ucunda aynı değeri alır. Sonraki lemma, herhangi iki nokta arasında böyle bir eğri verir.
 
 ::: lemma lem:li-polygonal (Çokgen yollar)
-$U \subseteq \mathbb{R}^n$ açık ve yol bağlantılı olsun. O zaman $U$'nun her iki noktası, $U$ içinde, sonlu sayıda doğru parçasından oluşan bir çokgen yolla birleştirilebilir.
+$U \subseteq \mathbb{R}^n$ açık ve yol bağlantılı olsun. O zaman $U$'nun herhangi iki noktası, $U$ içinde, sonlu sayıda doğru parçasından oluşan bir çokgen yolla birleştirilebilir.
 :::
 
 ::: proof
@@ -28,7 +28,7 @@ $\boldsymbol{\gamma}(s^*)$ noktası açık $U$ kümesindedir, bu yüzden $B = B(
 $s^* < 1$ olsaydı, bu $S$'de $s^*$'dan büyük noktalar verirdi, ki bu mümkün değildir. Demek ki $s^* = 1$ ve $s = 1$ ile yapılan akıl yürütme $1 \in S$ olduğunu gösterir. Böylece $\mathbf{q} = \boldsymbol{\gamma}(1)$, $\mathbf{p}$'ye $U$ içinde bir çokgen yolla bağlanır.
 :::
 
-$U$ üzerinde bir $\mathbf{F}$ alanının eğrisel integralleri, başlangıcı ve bitişi aynı olan $U$ içindeki her iki parçalı pürüzsüz $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$ eğrisi için $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ ise yoldan bağımsızdır.
+$U$ üzerinde bir $\mathbf{F}$ alanının eğrisel integralleri, başlangıcı ve bitişi aynı olan $U$ içindeki herhangi iki parçalı pürüzsüz $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$ eğrisi için $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ ise yoldan bağımsızdır.
 
 ::: theorem thm:conservative-iff-path-independent (Korunumlu alanlar ve yoldan bağımsızlık)
 $U \subseteq \mathbb{R}^n$ açık ve yol bağlantılı olsun ve $\mathbf{F} \colon U \to \mathbb{R}^n$ sürekli olsun. Aşağıdaki üç önerme denktir.
@@ -41,7 +41,7 @@ $U \subseteq \mathbb{R}^n$ açık ve yol bağlantılı olsun ve $\mathbf{F} \col
 ::: proof
 1'den 2 çıkar. Bu, @thm:gradient-theorem sonucudur: iki integral de $f(\text{son}) - f(\text{baş})$ değerine eşittir.
 
-2'den 3 çıkar. $\mathbf{p}$'den $\mathbf{p}$'ye giden kapalı bir $\boldsymbol{\gamma}$ eğrisinin uçları, hızı $\mathbf{0}$ olan ve $\mathbf{p}$'de duran sabit eğriyle aynıdır. Dolayısıyla eğrisel integrali 0'dır.
+2'den 3 çıkar. $\mathbf{p}$'den $\mathbf{p}$'ye giden kapalı bir $\boldsymbol{\gamma}$ eğrisinin uçları, hızı $\mathbf{0}$ olan ve $\mathbf{p}$'de duran sabit eğrininkilerle aynıdır. Dolayısıyla eğrisel integrali 0'dır.
 
 3'ten 2 çıkar. $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$, $\mathbf{p}$'den $\mathbf{q}$'ya gitsin. Birleştirilmiş $\boldsymbol{\gamma}_1 + (-\boldsymbol{\gamma}_2)$ eğrisi kapalıdır. @prop:li-rules ve @thm:line-integral-reparametrization gereğince eğrisel integrali $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} - \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ olur ve 3 gereğince bu 0'dır.
 
@@ -98,7 +98,7 @@ $\mathbb{R}^3$ üzerindeki $\mathbf{F}(x, y, z) = (yz, \, xz + 2y, \, xy)$ alan�
 @prop:li-conservative-closed önermesinin karşıtı, deliği olmayan kümelerde geçerlidir. Bu tür kümelerin en basit sınıfı, sıradaki tanımdaki sınıftır.
 
 ::: definition def:star-shaped (Yıldız biçimli küme)
-$U \subseteq \mathbb{R}^n$ kümesi, her $\mathbf{x} \in U$ için $\mathbf{c}$'den $\mathbf{x}$'e giden doğru parçası $U$ içinde kalıyorsa, bir $\mathbf{c} \in U$ noktasına göre **yıldız biçimli**dir (star-shaped).
+$\mathbf{c} \in U$ olmak üzere, her $\mathbf{x} \in U$ için $\mathbf{c}$'den $\mathbf{x}$'e giden doğru parçası $U$ içinde kalıyorsa, $U \subseteq \mathbb{R}^n$ kümesi $\mathbf{c}$ noktasına göre **yıldız biçimli**dir (star-shaped).
 :::
 
 Bir [[convex-set|dışbükey küme]], kendi her noktasına göre yıldız biçimlidir. Dolayısıyla yuvarlar, kutular ve $\mathbb{R}^n$ yıldız biçimlidir. $\mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ gibi, bir yarı doğrusu çıkarılmış düzlem $(1, 0)$ noktasına göre yıldız biçimlidir ama dışbükey değildir. Bir halka yıldız biçimli değildir (@fig:li-star-shaped).
@@ -148,7 +148,7 @@ $$ f(x, y, z) = \int_0^1 \big( t^2 yz \cdot x + (t^2 xz + 2ty) \cdot y + t^2 xy 
 yani aynı potansiyel.
 
 ::: pitfall pit:li-closed-not-enough
-Küme yıldız biçimli değilse kapalı bir alanın korunumlu olması gerekmez. Sonraki kısmın açı alanı $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde kapalıdır, ama birim çember boyunca eğrisel integrali 0 değil, $2\pi$'dir. Bu yüzden “kapalı, öyleyse korunumlu” sonucuna varmadan önce kümeyi kontrol edin.
+Küme yıldız biçimli değilse kapalı bir alan korunumlu olmayabilir. Sonraki kısmın açı alanı $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde kapalıdır, ama birim çember boyunca eğrisel integrali 0 değil, $2\pi$'dir. Bu yüzden “kapalı, öyleyse korunumlu” sonucuna varmadan önce kümeyi kontrol edin.
 :::
 
 ::: check chk:li-conservative

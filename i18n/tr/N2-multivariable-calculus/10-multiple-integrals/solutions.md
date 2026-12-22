@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:mult-content
 1. Sınır, üç doğru parçasının birleşimidir. Her parça bir aralık üzerinde sürekli bir fonksiyonun grafiğidir: $x \in [0, 1]$ için $y = 0$ ve $y = 1 - x$, ya da $y \in [0, 1]$ için $x = 0$. @prop:content-zero-graph gereğince her birinin içeriği sıfırdır ve içeriği sıfır olan üç kümenin birleşiminin içeriği de sıfırdır.
-2. Fonksiyon sınırlıdır ve çember dışında süreklidir; çemberin içeriği sıfırdır. Bu yüzden @thm:mult-integrable-content-zero gereğince $D$ üzerinde integrallenebilirdir. $f - 1$ fonksiyonu çemberin dışında sıfırdır, dolayısıyla integrali 0'dır ve $\int_D f = \int_D 1 = v(D)$ olur. 5 değeri integrali değiştirmez; integral, dairenin alanı olan $\pi$'dir.
+2. Fonksiyon sınırlıdır ve çember dışında süreklidir; çemberin içeriği sıfırdır. Bu yüzden @thm:mult-integrable-content-zero gereğince $D$ üzerinde integrallenebilirdir. $f - 1$ fonksiyonu çemberin dışında sıfırdır, dolayısıyla integrali 0'dır ve $\int_D f = \int_D 1 = v(D)$ olur. 5 değeri integrali değiştirmez; integral, diskin alanı olan $\pi$'dir.
 :::
 
 ::: answer chk:mult-fubini
@@ -79,12 +79,12 @@ $$ I = \iint (x^2 + y^2)(1 + x) \, dA = \int_0^1 (x^2 + x^3) \, dx + \int_0^1 (1
 ::: solution exr:mult-order-practice
 1. Bölge $0 \le y \le 1$, $\sqrt y \le x \le 1$'dir; bu aynı zamanda $0 \le x \le 1$, $0 \le y \le x^2$ bölgesidir. Dolayısıyla integral $\int_0^1 x^2 \sqrt{1 + x^3} \, dx = \big[ \tfrac29 (1 + x^3)^{3/2} \big]_0^1 = \tfrac29 (2\sqrt2 - 1) \approx 0.4063$'tür.
 2. Bölge $0 \le x \le 1$, $0 \le y \le 2x$'tir. Dolayısıyla integral $\int_0^1 2x \, e^{x^2} \, dx = e - 1$'dir.
-3. Bölge $0 \le x \le y \le 1$'dir. Dolayısıyla integral $\int_0^1 \frac{\sin y}{y} \cdot y \, dy = 1 - \cos 1 \approx 0.4597$'dir. $\frac{\sin y}{y}$ fonksiyonunun elemanter bir ters türevi yoktur, bu yüzden birinci sıra elle yapılamaz.
+3. Bölge $0 \le x \le y \le 1$'dir. Dolayısıyla integral $\int_0^1 \frac{\sin y}{y} \cdot y \, dy = 1 - \cos 1 \approx 0.4597$'dir. $\frac{\sin y}{y}$ fonksiyonunun temel fonksiyonlarla ifade edilen bir ters türevi yoktur, bu yüzden birinci sıra elle yapılamaz.
 :::
 
 ::: solution exr:mult-cone
 1. $\int_0^1 \int_0^{1-x} \int_0^{1-x-y} dz \, dy \, dx = \int_0^1 \int_0^{1-x} (1 - x - y) \, dy \, dx = \int_0^1 \tfrac12 (1 - x)^2 \, dx = \tfrac16$; bu, $a = b = c = 1$ için @ex:mult-tetrahedron örneğindeki sonuçtur.
-2. Tepeyi orijine, ekseni $z$ eksenine koyun. $z$ yüksekliğindeki dilim, yarıçapı $rz/h$ olan bir dairedir ve alanı $\pi r^2 z^2/h^2$'dir. @eq:mult-slices gereğince hacim $\int_0^h \pi r^2 z^2/h^2 \, dz = \tfrac13 \pi r^2 h$'dir.
+2. Tepeyi orijine, ekseni $z$ eksenine koyun. $z$ yüksekliğindeki dilim, yarıçapı $rz/h$ olan bir disktir ve alanı $\pi r^2 z^2/h^2$'dir. @eq:mult-slices gereğince hacim $\int_0^h \pi r^2 z^2/h^2 \, dz = \tfrac13 \pi r^2 h$'dir.
 3. $z$ yüksekliğindeki dilim, kenarı $sz/h$ olan bir karedir, bu yüzden hacim $\int_0^h s^2 z^2/h^2 \, dz = \tfrac13 s^2 h$'dir. İki durumda da hacim, taban çarpı yüksekliğin üçte biridir.
 :::
 
@@ -92,7 +92,7 @@ $$ I = \iint (x^2 + y^2)(1 + x) \, dA = \int_0^1 (x^2 + x^3) \, dx + \int_0^1 (1
 1. Alan $\int_0^\pi \sin x \, dx = 2$'dir. Bölge $x = \pi/2$ doğrusuna göre simetriktir, bu yüzden $\bar x = \pi/2$. Sonra,
 $$ \iint_D y \, dA = \int_0^\pi \int_0^{\sin x} y \, dy \, dx = \int_0^\pi \tfrac12 \sin^2 x \, dx = \frac{\pi}{4} , $$
 dolayısıyla $\bar y = \pi/8 \approx 0.39$.
-2. Simetriden $\bar x = \bar y = 0$. $z$ yüksekliğindeki dilim, yarıçapı $\sqrt{1 - z^2}$ olan bir dairedir, bu yüzden
+2. Simetriden $\bar x = \bar y = 0$. $z$ yüksekliğindeki dilim, yarıçapı $\sqrt{1 - z^2}$ olan bir disktir, bu yüzden
 $$ \iiint z \, dV = \int_0^1 z \, \pi (1 - z^2) \, dz = \pi \Big( \frac12 - \frac14 \Big) = \frac{\pi}{4} , $$
 ve $\bar z = \frac{\pi/4}{2\pi/3} = \frac38$ olur.
 :::
@@ -161,7 +161,7 @@ k=4  N=4096    -0.0155  +0.0000  0.0119
 k=5  N=15625   -0.0099  -0.0013  0.0061
 k=6  N=46656   -0.0069  +0.0024  0.0036
 ```
-$N = 64$'ten $N = 46\,656$'ya, yani $729 = 3^6$ katına çıkarken orta nokta hatası $8.8$ kat azalır, eğim $\ln 8.8/\ln 729 \approx 0.33$ olur. Bu, @prop:mult-midpoint-error içindeki $k^{-2} = N^{-2/6} = N^{-1/3}$ oranıdır. Standart hata $23$ kat azalır, eğim yaklaşık $0.48$'dir ve $\frac12$'e yakındır. Monte Carlo'nun standart hatası, yaklaşık $N = 4000$'den sonra orta nokta hatasının altındadır. 6 boyutta Monte Carlo şimdiden daha iyi yöntemdir ve boyut arttıkça aradaki fark büyür.
+$N = 64$'ten $N = 46\,656$'ya, yani $729 = 3^6$ katına çıkarken orta nokta hatası $8.8$ kat azalır, eğim $\ln 8.8/\ln 729 \approx 0.33$ olur. Bu, @prop:mult-midpoint-error içindeki $k^{-2} = N^{-2/6} = N^{-1/3}$ hızıdır. Standart hata $23$ kat azalır, eğim yaklaşık $0.48$'dir ve $\frac12$'e yakındır. Monte Carlo'nun standart hatası, yaklaşık $N = 4000$'den sonra orta nokta hatasının altındadır. 6 boyutta Monte Carlo şimdiden daha iyi yöntemdir ve boyut arttıkça aradaki fark büyür.
 :::
 
 ::: solution exr:mult-fubini-lean
