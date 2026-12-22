@@ -58,7 +58,7 @@ $n$ dereceli **Chebyshev noktaları** (Chebyshev points), $[-1, 1]$ üzerinde $x
 @fig:itp-chebyshev-points içindeki resimde görüldüğü gibi bunlar, birim çemberin üst yarısındaki $n + 1$ eşit aralıklı noktanın eksen üzerindeki izdüşümleridir. Aynı zamanda $T_n(\cos \theta) = \cos n \theta$ Chebyshev polinomunun $\pm 1$ uç değerlerini aldığı noktalardır. Uçlara yakın yerlerde noktalar arası uzaklıklar yaklaşık $\pi^2/(2 n^2)$, ortada ise yaklaşık $\pi/n$'dir.
 
 ::: figure fig:itp-chebyshev-points {fig=c1-itp-chebyshev-points width=0.7}
-$n = 10$ için Chebyshev noktaları. On bir nokta üst yarım çemberi $\pi/10$'luk yaylara böler. Bunların izdüşümleri (vurgu) $\pm 1$'e doğru yığılır.
+$n = 10$ için Chebyshev noktaları. On bir nokta üst yarım çemberi $\pi/10$'luk yaylara böler. Bunların izdüşümleri (vurgulu) $\pm 1$'e doğru yığılır.
 :::
 
 ::: proposition prop:itp-weights-chebyshev (Chebyshev noktalarının düğüm polinomu ve ağırlıkları)

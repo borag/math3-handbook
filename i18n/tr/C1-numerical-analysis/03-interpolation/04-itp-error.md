@@ -41,7 +41,7 @@ $[0, 1]$ üzerinde $e^{x}$ için, $n = 4$ iken @eq:itp-error-bound ve önerme $e
 @prop:itp-ell-equispaced içindeki sınır uçlardaki aralıklardan gelir. Ortada $\lvert \ell \rvert$ çok daha küçüktür. @fig:itp-node-polynomial içindeki resim bunu 12 düğüm için gösterir.
 
 ::: figure fig:itp-node-polynomial {fig=c1-itp-node-polynomial width=0.9}
-$[-1, 1]$ üzerinde düğüm polinomunun $\lvert \ell(x) \rvert$ büyüklüğü, 10'un kuvvetleriyle ölçeklenmiş eksende: 12 eşit aralıklı düğüm (siyah) ve 12 Chebyshev noktası (vurgu) için. Eşit aralıklı yaylar ortada $3 \cdot 10^{-5}$ değerinden uç aralıklarda $6 \cdot 10^{-3}$ değerine çıkar. Chebyshev yaylarının hepsi $2^{-10} \approx 10^{-3}$ değerine ulaşır.
+$[-1, 1]$ üzerinde düğüm polinomunun $\lvert \ell(x) \rvert$ büyüklüğü, 10'un kuvvetleriyle ölçeklenmiş eksende: 12 eşit aralıklı düğüm (siyah) ve 12 Chebyshev noktası (vurgulu) için. Eşit aralıklı yaylar ortada $3 \cdot 10^{-5}$ değerinden uç aralıklarda $6 \cdot 10^{-3}$ değerine çıkar. Chebyshev yaylarının hepsi $2^{-10} \approx 10^{-3}$ değerine ulaşır.
 :::
 
 Potansiyel teorisi bunu kesin hâle getirir [@trefethen2019, Bölüm 12]. $[-1, 1]$ içinde $n + 1$ eşit aralıklı düğüm ve düğümler arasında bir $x$ için $\lvert \ell(x) \rvert$, $e^{n \phi(x)}$ gibi davranır. Burada

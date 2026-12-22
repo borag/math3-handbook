@@ -9,7 +9,7 @@ reviewed_by: ""
 Bu kısımda $U \subseteq \mathbb{R}^n$ açık bir kümedir ve $\varphi : U \to \mathbb{R}^n$ fonksiyonu $C^1$ sınıfındadır (@def:class-c1-rn). Türevi $D\varphi(x)$ bir $n \times n$ matristir ve $\det D\varphi(x)$ onun Jacobi determinantıdır (@def:jacobian-determinant). Bir $A$ matrisinin operatör normunu $\lVert A \rVert$ ile, merkezi $x$ ve kenarı $s$ olan kapalı küpü $Q(x, s)$ ile gösteririz. $x$ yakınında $\varphi$ dönüşümü, $y \mapsto \varphi(x) + D\varphi(x)(y - x)$ afin dönüşümüne yakındır. Bu yüzden $\varphi(Q(x, s))$ kümesi, ölçüsü $|\det D\varphi(x)| \, s^n$ olan bir paralelyüze yakındır. @fig:cvar-cube bunu @fig:cvar-opening içindeki dönüşüm için gösterir.
 
 ::: figure fig:cvar-cube {fig=n6-cvar-cube width=0.85}
-Solda: merkezi $x_0 = (1, 0.5)$ olan $Q = [0.8, 1.2] \times [0.3, 0.7]$ karesi. Sağda: karenin $\varphi(x, y) = (x^2 - y^2, 2xy)$ altındaki görüntüsü (boyalı), $P = \varphi(x_0) + D\varphi(x_0)(Q - x_0)$ paralelkenarı (mürekkep) ve $P$'nin $\varphi(x_0)$ etrafında $0.8$ ve $1.2$ ile ölçeklenmiş kopyaları (kesikli). Burada $\det D\varphi(x_0) = 5$ olduğundan $m(P) = 0.8$ ve $m(\varphi(Q)) \approx 0.817$ olur.
+Solda: merkezi $x_0 = (1, 0.5)$ olan $Q = [0.8, 1.2] \times [0.3, 0.7]$ karesi. Sağda: karenin $\varphi(x, y) = (x^2 - y^2, 2xy)$ altındaki görüntüsü (boyalı), $P = \varphi(x_0) + D\varphi(x_0)(Q - x_0)$ paralelkenarı (mürekkep rengi) ve $P$'nin $\varphi(x_0)$ etrafında $0.8$ ve $1.2$ ile ölçeklenmiş kopyaları (kesikli). Burada $\det D\varphi(x_0) = 5$ olduğundan $m(P) = 0.8$ ve $m(\varphi(Q)) \approx 0.817$ olur.
 :::
 
 ::: proposition prop:cvar-cube-image (Küçük bir küpün görüntüsü)

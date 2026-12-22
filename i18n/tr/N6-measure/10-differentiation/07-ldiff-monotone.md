@@ -44,7 +44,7 @@ Madde 2, madde 1'den ve @thm:bv-jordan teoreminden çıkar; çünkü $F = F(a) +
 @eq:ldiff-monotone eşitsizliği iki nedenle kesin olabilir: sıçramalar ve tekil sürekli bir kısım. Cantor fonksiyonu için $\int_0^1 c' = 0 < 1$ olur. @fig:ldiff-monotone içindeki resim, @ex:bv-jumps örneğindeki sıçramaları gösterir. @thm:ldiff-ftc gereğince, @eq:ldiff-monotone eşitsizliğinde her aralıkta eşitlik ancak ve ancak $F$ mutlak sürekli ise sağlanır.
 
 ::: figure fig:ldiff-monotone {fig=n6-ldiff-monotone width=0.95}
-Solda: @ex:bv-jumps örneğindeki artan $F(x) = \frac{x}{2} + \sum 2^{-j}$ fonksiyonu, toplam $\frac1j \le x$ olan $j \ge 2$ üzerinden alınmıştır (mürekkep), ve türevinin integrali $\frac{x}{2}$ (vurgu rengi). Sağda: $h = 0.01$ için $(F(x + h) - F(x)) / h$ fark bölümleri. Sıçramaların solundaki kısa aralıklar dışında $\frac12$'ye eşittirler; o aralıklarda büyüktürler ($6$'da kesilmiştir). Böylece hemen her yerde $F' = \frac12$ olur ve $\int_0^1 F' = \frac12 < 1 = F(1) - F(0)$ olur.
+Solda: @ex:bv-jumps örneğindeki artan $F(x) = \frac{x}{2} + \sum 2^{-j}$ fonksiyonu, toplam $\frac1j \le x$ olan $j \ge 2$ üzerinden alınmıştır (mürekkep rengi), ve türevinin integrali $\frac{x}{2}$ (vurgu rengi). Sağda: $h = 0.01$ için $(F(x + h) - F(x)) / h$ fark bölümleri. Sıçramaların solundaki kısa aralıklar dışında $\frac12$'ye eşittirler; o aralıklarda büyüktürler ($6$'da kesilmiştir). Böylece hemen her yerde $F' = \frac12$ olur ve $\int_0^1 F' = \frac12 < 1 = F(1) - F(0)$ olur.
 :::
 
 ::: check chk:ldiff-monotone

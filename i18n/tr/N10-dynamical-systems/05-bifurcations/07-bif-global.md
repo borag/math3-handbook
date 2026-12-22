@@ -23,7 +23,7 @@ $\mu$ alttan $\mu_c$'ye yaklaşırken periyodik yörünge eyerin yakınında gid
 :::
 
 ::: figure fig:bif-homoclinic {fig=n10-bif-homoclinic panels=3 width=1.0}
-$(0, 0)$ noktasında eyeri ve $(1, 0)$ noktasında odağı olan @eq:bif-homoclinic sistemi. (a) $\mu = -0.92$: eyerin kararsız manifoldunun sağ dalı (mürekkep) kararlı periyodik yörüngeye (vurgu rengi) sarılır. (b) $\mu = \mu_c = -0.86455$: dal, kararlı manifoldu boyunca eyere geri döner; bu bir homoklinik halkadır. (c) $\mu = -0.8$: dal dıştan geçer ve kaçar, periyodik yörünge yoktur.
+$(0, 0)$ noktasında eyeri ve $(1, 0)$ noktasında odağı olan @eq:bif-homoclinic sistemi. (a) $\mu = -0.92$: eyerin kararsız manifoldunun sağ dalı (mürekkep rengi) kararlı periyodik yörüngeye (vurgu rengi) sarılır. (b) $\mu = \mu_c = -0.86455$: dal, kararlı manifoldu boyunca eyere geri döner; bu bir homoklinik halkadır. (c) $\mu = -0.8$: dal dıştan geçer ve kaçar, periyodik yörünge yoktur.
 :::
 
 Halkaya doğru büyüyen yörünge çekendir, çünkü eyerde $\lambda_+ + \lambda_- = \mu_c < 0$'dır. Eyerin yakınında $e^{\lambda_- t}$ büzülmesi $e^{\lambda_+ t}$ genişlemesine baskın gelir ve yörünge zamanının çoğunu orada geçirir. $\lambda_+ + \lambda_- > 0$ olduğunda ise halkanın yakınındaki periyodik yörünge itendir [@kuznetsov2004, Kısım 6.2].

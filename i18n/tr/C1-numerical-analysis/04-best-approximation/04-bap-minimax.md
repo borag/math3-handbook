@@ -116,7 +116,7 @@ for it := 0; it < steps; it++ {
 @fig:bap-remez içindeki resim, $[-1, 1]$ üzerinde $f(x) = \sqrt{x + 1}$ ve $n = 4$ için üç adımı gösterir. Karekökün $-1$ noktasında eğimi sonsuzdur, bu yüzden ilk hata orada seviyeli olmaktan uzaktır. @eq:bap-remez-bracket aralıkları $[0.0224, 0.0798]$, $[0.04808, 0.05407]$ ve $[0.04904, 0.04907]$ olur ve çalışma $E_4 = 0.049059$ ile biter.
 
 ::: figure fig:bap-remez {fig=c1-bap-remez width=0.95}
-$[-1, 1]$ üzerinde 4. dereceden $\sqrt{x + 1}$ için Remez algoritmasının üç adımı; başlangıç $T_5$'in uç noktalarıdır. Her panel $f - p$ hatasını (vurgu), seviyelenmiş $\pm \lvert E \rvert$ hatasını (kesikli çizgi) ve referansı (noktalar) gösterir. (a) $\lvert E \rvert = 0.0224$, en büyük hata $0.0798$. (b) $0.04808$ ve $0.05407$. (c) $0.04904$ ve $0.04907$.
+$[-1, 1]$ üzerinde 4. dereceden $\sqrt{x + 1}$ için Remez algoritmasının üç adımı; başlangıç $T_5$'in uç noktalarıdır. Her panel $f - p$ hatasını (vurgulu), seviyelenmiş $\pm \lvert E \rvert$ hatasını (kesikli çizgi) ve referansı (noktalar) gösterir. (a) $\lvert E \rvert = 0.0224$, en büyük hata $0.0798$. (b) $0.04808$ ve $0.05407$. (c) $0.04904$ ve $0.04907$.
 :::
 
 ::: pitfall pit:bap-levelled

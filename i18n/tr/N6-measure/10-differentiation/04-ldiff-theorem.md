@@ -23,7 +23,7 @@ $$ \lim_{r \to 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} f \, dm = f(x) \qquad \tex
 Buna **Lebesgue türev teoremi** denir. İspatın fikri @fig:ldiff-proof içindeki resimdedir. $f = g + h$ yazın; burada $g$ süreklidir ve $\lVert h \rVert_1$ küçüktür. $g$ fonksiyonu sorun çıkarmaz. $h$ fonksiyonu yalnızca ölçüsü küçük bir kümede büyük olabilir ve maksimal eşitsizlik, aynısını onun ortalamaları için de söyler.
 
 ::: figure fig:ldiff-proof {fig=n6-ldiff-proof width=0.95}
-Solda: $[0, 1]$ üzerinde sekiz basamaklı bir basamak fonksiyonu $f$ (mürekkep) ve $\lVert f - g \rVert_1 \approx 0.046$ olan, sıçramalarda kısa aralıklarda doğrusal olan sürekli bir $g$ (vurgu rengi). Sağda: $|h| = |f - g|$ (mürekkep) ve $Mh$ (vurgu rengi). $\alpha = 0.2$ için $Mh > \alpha$ olan noktalar, toplam uzunluğu yaklaşık $0.08$ olan kalın parçaları oluşturur ve bu, $3 \lVert h \rVert_1 / \alpha = 0.69$ sınırının altındadır. Bu parçaların dışında $f$'nin ortalamaları $g$'nin ortalamalarına yakın kalır.
+Solda: $[0, 1]$ üzerinde sekiz basamaklı bir basamak fonksiyonu $f$ (mürekkep rengi) ve $\lVert f - g \rVert_1 \approx 0.046$ olan, sıçramalarda kısa aralıklarda doğrusal olan sürekli bir $g$ (vurgu rengi). Sağda: $|h| = |f - g|$ (mürekkep rengi) ve $Mh$ (vurgu rengi). $\alpha = 0.2$ için $Mh > \alpha$ olan noktalar, toplam uzunluğu yaklaşık $0.08$ olan kalın parçaları oluşturur ve bu, $3 \lVert h \rVert_1 / \alpha = 0.69$ sınırının altındadır. Bu parçaların dışında $f$'nin ortalamaları $g$'nin ortalamalarına yakın kalır.
 :::
 
 ::: proof

@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 3'ün hata formülü (@thm:itp-error), $\ell(x) = (x - x_0) \cdots (x - x_n)$ düğüm polinomunu içerir. Bu, derecesi $n + 1$ olan bir monik polinomdur. Sınırın her düzgün $f$ için küçük olması amacıyla düğümleri, $\lVert \ell \rVert_\infty$ olabildiğince küçük olacak biçimde seçmeliyiz. O hâlde şunu soruyoruz: derecesi $n$ olan hangi monik polinomun $[-1, 1]$ üzerinde maksimum normu en küçüktür? @fig:bap-monic içindeki resim, derecesi 5 olan iki adayı karşılaştırır.
 
 ::: figure fig:bap-monic {fig=c1-bap-monic width=0.75}
-$[-1, 1]$ üzerinde derecesi 5 olan iki monik polinom. Sıfırları eşit aralıklı olan $x(x^2 - 1)(x^2 - \frac{1}{4})$ polinomu (siyah) uçlara yakın $0.1135$ değerine ulaşır. $2^{-4} T_5$ polinomu (vurgu) kesikli $\pm \frac{1}{16}$ doğruları arasında kalır ve onlara altı noktada (noktalar), sırayla dokunur.
+$[-1, 1]$ üzerinde derecesi 5 olan iki monik polinom. Sıfırları eşit aralıklı olan $x(x^2 - 1)(x^2 - \frac{1}{4})$ polinomu (siyah) uçlara yakın $0.1135$ değerine ulaşır. $2^{-4} T_5$ polinomu (vurgulu) kesikli $\pm \frac{1}{16}$ doğruları arasında kalır ve onlara altı noktada (noktalar), sırayla dokunur.
 :::
 
 Cevap ikincisidir: ölçeklenmiş bir Chebyshev polinomu. N3 bu polinomlarla Weierstrass teoreminin ispatında karşılaşır (@def:sw-chebyshev-polynomial). Burada onların cebirine ihtiyacımız var.
@@ -48,7 +48,7 @@ $$ \xi_j = \cos \frac{(2j - 1)\pi}{2n} \qquad (j = 1, \dots, n) , $$ {#eq:bap-ch
 ve $T_n$, $[-1, 1]$ üzerinde $\pm 1$ ekstrem değerlerini $\eta_j = \cos(j\pi/n)$, $j = 0, \dots, n$ olan $n + 1$ noktada alır ve $T_n(\eta_j) = (-1)^{j}$ olur. $\eta_j$ noktaları Bölüm 3'ün Chebyshev noktalarıdır (@def:itp-chebyshev-points). @fig:bap-chebyshev-t içindeki resim, $T_5$ polinomunun sıfırlarıyla ve ekstremumlarıyla birlikte $T_1, \dots, T_5$ polinomlarını gösterir.
 
 ::: figure fig:bap-chebyshev-t {fig=c1-bap-chebyshev-t width=0.75}
-$[-1, 1]$ üzerinde $T_1, \dots, T_4$ (gri) ve $T_5$ (vurgu) Chebyshev polinomları. İçi boş daireler $T_5$ polinomunun beş sıfırı, noktalar ise $\pm 1$ değerlerini dönüşümlü işaretlerle aldığı altı ekstrem noktadır.
+$[-1, 1]$ üzerinde $T_1, \dots, T_4$ (gri) ve $T_5$ (vurgulu) Chebyshev polinomları. İçi boş daireler $T_5$ polinomunun beş sıfırı, noktalar ise $\pm 1$ değerlerini dönüşümlü işaretlerle aldığı altı ekstrem noktadır.
 :::
 
 $x = \cos \theta$, $dx = -\sin \theta \, d\theta$ dönüşümü $(1 - x^2)^{-1/2}$ ağırlığını $d\theta$'ya çevirir:

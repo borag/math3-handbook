@@ -9,7 +9,7 @@ reviewed_by: ""
 Remez algoritması en iyi polinomu verir, ama doğrusal değildir ve her adımda yoğun bir sistemi çözer ve uç noktaları arar. Chebyshev noktalarında interpolasyon ise tek bir toplama ya da tek bir FFT'ye mal olur. Ucuz yöntem ne kadar doğruluk kaybeder? @fig:bap-near-best içindeki resim iki fonksiyon için yanıt verir: neredeyse hiç.
 
 ::: figure fig:bap-near-best {fig=c1-bap-near-best width=0.95}
-En iyi hata $E_n(f)$ (noktalar) ve Chebyshev noktalarındaki interpolasyon polinomunun en büyük hatası (içi boş noktalar, birleştirilmiş), 10'un kuvvetleriyle ölçeklenmiş eksende. Fonksiyonlar $n = 1, \dots, 12$ için $e^{x}$ (siyah) ve $40$'a kadar çift $n$ için Runge fonksiyonudur (vurgu). Her iki durumda da iki hata yaklaşık 2 kat ya da daha az farklıdır.
+En iyi hata $E_n(f)$ (noktalar) ve Chebyshev noktalarındaki interpolasyon polinomunun en büyük hatası (içi boş noktalar, birleştirilmiş), 10'un kuvvetleriyle ölçeklenmiş eksende. Fonksiyonlar $n = 1, \dots, 12$ için $e^{x}$ (siyah) ve $40$'a kadar çift $n$ için Runge fonksiyonudur (vurgulu). Her iki durumda da iki hata yaklaşık 2 kat ya da daha az farklıdır.
 :::
 
 ## Yakın en iyi sınır

@@ -79,7 +79,7 @@ $y' = y - t y^2$ denklemini ele alalım. Burada $p = -1$, $q = -t$ ve $n = 2$ ol
 :::
 
 ::: figure fig:foe-bernoulli {fig=n4-foe-bernoulli width=1.0}
-(a) $w' + w = t$ denkleminin $C = \tfrac32, 2, 3$ (siyah) ve $C = 0, \tfrac12$ (vurgu) için $w = t - 1 + Ce^{-t}$ çözümleri. Hepsi $w = t - 1$ doğrusuna yaklaşır. (b) $y' = y - ty^2$ denkleminin $y(0) = 2, 1, \tfrac12, -1, -2$ olan $y = 1/w$ çözümleri. $w$'nin $0$'ı kestiği $t = 0.768$ ve $t = 1$ noktalarında (kesikli) $y$ çözümü $-\infty$'a ıraksar.
+(a) $w' + w = t$ denkleminin $C = \tfrac32, 2, 3$ (siyah) ve $C = 0, \tfrac12$ (vurgulu) için $w = t - 1 + Ce^{-t}$ çözümleri. Hepsi $w = t - 1$ doğrusuna yaklaşır. (b) $y' = y - ty^2$ denkleminin $y(0) = 2, 1, \tfrac12, -1, -2$ olan $y = 1/w$ çözümleri. $w$'nin $0$'ı kestiği $t = 0.768$ ve $t = 1$ noktalarında (kesikli) $y$ çözümü $-\infty$'a ıraksar.
 :::
 
 ## Riccati denklemleri

@@ -100,7 +100,7 @@ $m = 60$ için $n = 25$ noktasındaki hata en çok $25!/(61 \cdot 60!) \approx 2
 ```
 
 ::: figure fig:flp-recurrence {fig=c1-flp-recurrence width=0.9}
-$n = 0, \dots, 25$ için $\lvert I_n \rvert$ değerleri. $I_0$ değerinden ileriye doğru (noktalar) ve $I_{60} = 0$ tahmininden geriye doğru (vurgu) hesaplanmıştır, ikisi de çift duyarlıktadır. Geriye doğru değerlerin bağıl hatası en çok $2u$'dur. İleriye doğru değerler yaklaşık $n = 10$'a kadar onları izler, sonra kesikli çizgiyi izler. Bu çizgi $1.24 \cdot 10^{-17} \, n!$ değeridir, yani saklanan $I_0$ değerinin hatası çarpı $n!$.
+$n = 0, \dots, 25$ için $\lvert I_n \rvert$ değerleri. $I_0$ değerinden ileriye doğru (noktalar) ve $I_{60} = 0$ tahmininden geriye doğru (vurgulu) hesaplanmıştır, ikisi de çift duyarlıktadır. Geriye doğru değerlerin bağıl hatası en çok $2u$'dur. İleriye doğru değerler yaklaşık $n = 10$'a kadar onları izler, sonra kesikli çizgiyi izler. Bu çizgi $1.24 \cdot 10^{-17} \, n!$ değeridir, yani saklanan $I_0$ değerinin hatası çarpı $n!$.
 :::
 
 Bu örüntü bütün ciltte geri döner: bir indirgeme bağıntısı, bir yineleme ya da bir diferansiyel denklem yöntemi, önceki hataları sönümlediğinde kararlıdır. Bölüm 11 bunu çok adımlı yöntemler için bir teorem hâline getirir.

@@ -16,7 +16,7 @@ $$ Mf(x) = \sup_{r > 0} A_r |f|(x) = \sup_{r > 0} \frac{1}{m(B(x, r))} \int_{B(x
 @prop:ldiff-continuous-averages gereğince her $A_r |f|$ süreklidir, bu yüzden her $\alpha$ için $\{ Mf > \alpha \} = \bigcup_{r > 0} \{ A_r |f| > \alpha \}$ açıktır. Böylece $Mf$ alttan yarı süreklidir ve özellikle Borel ölçülebilirdir. Tanımdan $M(f + g) \le Mf + Mg$ ve $M(tf) = |t| \, Mf$ elde edilir. Ayrıca hemen her yerde $|f| \le L$ ise $Mf \le L$ olur. @fig:ldiff-maximal içindeki resim bir Gauss fonksiyonu için $Mf$'yi çizer.
 
 ::: figure fig:ldiff-maximal {fig=n6-ldiff-maximal width=0.95}
-$f(x) = e^{-x^2}$ fonksiyonu (mürekkep) ve ince bir ızgaradaki yarıçaplarla hesaplanan maksimal fonksiyonu $Mf$ (vurgu rengi). $Mf(0) = 1$ ve $Mf \ge f$. Büyük $|x|$ için en iyi yuvar kütlenin neredeyse tamamını, yani $\int f = \sqrt{\pi}$ değerini taşır. $Mf(x)$, $\frac{\sqrt{\pi}}{2 |x|}$ gibi (kesikli çizgi) davranır, ama oran $1$'e yavaş yakınsar. $x = 6$ noktasında $Mf(x) \approx 0.118$ ve $\frac{\sqrt{\pi}}{12} \approx 0.148$.
+$f(x) = e^{-x^2}$ fonksiyonu (mürekkep rengi) ve ince bir ızgaradaki yarıçaplarla hesaplanan maksimal fonksiyonu $Mf$ (vurgu rengi). $Mf(0) = 1$ ve $Mf \ge f$. Büyük $|x|$ için en iyi yuvar kütlenin neredeyse tamamını, yani $\int f = \sqrt{\pi}$ değerini taşır. $Mf(x)$, $\frac{\sqrt{\pi}}{2 |x|}$ gibi (kesikli çizgi) davranır, ama oran $1$'e yavaş yakınsar. $x = 6$ noktasında $Mf(x) \approx 0.118$ ve $\frac{\sqrt{\pi}}{12} \approx 0.148$.
 :::
 
 ::: proposition prop:ldiff-maximal-not-integrable (Maksimal fonksiyon integrallenebilir değildir)
@@ -45,7 +45,7 @@ $$ m(K) \le 3^n \sum_{l=1}^{j} m(B_l) \le \frac{3^n}{\alpha} \sum_{l=1}^{j} \int
 Bütün $f$ ve $\alpha > 0$ için $m\{ |Tf| > \alpha \} \le \frac{C}{\alpha} \lVert f \rVert_1$ sınırına, $T$ dönüşümü için bir **zayıf tip eşitsizliği** (weak type inequality) denir. Özdeşlik dönüşümü bunu Markov eşitsizliği gereğince $C = 1$ ile sağlar. @fig:ldiff-weak-type içindeki resim @eq:ldiff-weak-type eşitsizliğini bir fonksiyon için kontrol eder.
 
 ::: figure fig:ldiff-weak-type {fig=n6-ldiff-weak-type width=0.95}
-$\max(0, 1 - 4|x|)$ ve $\max(0, 1 - 2|x - 2|)$ tümseklerinden oluşan, $\lVert f \rVert_1 = 0.75$ olan $f$ fonksiyonu (mürekkep) ve $Mf$ (vurgu rengi). $\alpha = 0.3$ için $\{ Mf > \alpha \}$ kümesi eksen üzerindeki iki kalın doğru parçasıdır, toplam uzunlukları yaklaşık $1.45$'tir. @eq:ldiff-weak-type içindeki sınır $3 \cdot 0.75 / 0.3 = 7.5$'tir.
+$\max(0, 1 - 4|x|)$ ve $\max(0, 1 - 2|x - 2|)$ tümseklerinden oluşan, $\lVert f \rVert_1 = 0.75$ olan $f$ fonksiyonu (mürekkep rengi) ve $Mf$ (vurgu rengi). $\alpha = 0.3$ için $\{ Mf > \alpha \}$ kümesi eksen üzerindeki iki kalın doğru parçasıdır, toplam uzunlukları yaklaşık $1.45$'tir. @eq:ldiff-weak-type içindeki sınır $3 \cdot 0.75 / 0.3 = 7.5$'tir.
 :::
 
 $p > 1$ için, bütün $\alpha$ değerlerine ait zayıf sınırlar toplanarak $L^p$ içinde bir sınır verir.

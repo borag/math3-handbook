@@ -29,7 +29,7 @@ $$ \frac{1 - \cos x}{x^2} = \frac{2 \sin^2 (x/2)}{x^2} , $$ {#eq:flp-cos-stable}
 Sağ tarafta yalnızca çarpma ve bölme vardır. @fig:flp-cancellation içindeki resim iki formülü karşılaştırır.
 
 ::: figure fig:flp-cancellation {fig=c1-flp-cancellation width=0.9}
-Çift duyarlıkta $(1 - \cos x)/x^2$ (noktalar) ve $2 \sin^2(x/2)/x^2$ (vurgu) için hesaplanan değer. $x$ değerleri $10^{-8.3}$ ile $10^{-0.5}$ arasından alınmış 400 değerdir ve 10'un kuvvetleri ölçeği kullanılmıştır. İkinci formülün bağıl hatası her yerde $8u$'nun altındadır. Birinci formül $x = 10^{-4}$ noktasında basamaklarının yaklaşık yarısını kaybeder, $x = 1.2 \cdot 10^{-8}$ noktasında $0.77$ verir ve $\cos x$'in $1$'e yuvarlandığı yaklaşık $10^{-8}$'in altında $0$ verir.
+Çift duyarlıkta $(1 - \cos x)/x^2$ (noktalar) ve $2 \sin^2(x/2)/x^2$ (vurgulu) için hesaplanan değer. $x$ değerleri $10^{-8.3}$ ile $10^{-0.5}$ arasından alınmış 400 değerdir ve 10'un kuvvetleri ölçeği kullanılmıştır. İkinci formülün bağıl hatası her yerde $8u$'nun altındadır. Birinci formül $x = 10^{-4}$ noktasında basamaklarının yaklaşık yarısını kaybeder, $x = 1.2 \cdot 10^{-8}$ noktasında $0.77$ verir ve $\cos x$'in $1$'e yuvarlandığı yaklaşık $10^{-8}$'in altında $0$ verir.
 :::
 
 Standart üç yeniden yazım daha vardır. Büyük $x$ için $\sqrt{x + 1} - \sqrt{x} = 1/(\sqrt{x + 1} + \sqrt{x})$ eşitliği geçerlidir. Küçük $x$ için Go, $e^{x} - 1$ değerini `math.Expm1(x)` ile, $\log(1 + x)$ değerini `math.Log1p(x)` ile tam bağıl doğrulukta hesaplar. $1 + x$ cinsinden hiçbir formül bunu yapamaz, çünkü $x$'in $1 + x$ içinde dışarıda kalan basamakları $\log$ çağrılmadan önce kaybolur.
@@ -65,7 +65,7 @@ Kesir en çok 1'dir. 2'ye bölme kesindir, bu yüzden $\hat{q} = q(1 + \rho)$ ol
 $ac \le 0$ olduğunda diskriminant iki negatif olmayan terimi toplar ve $\epsilon_d \le 2u + u^2$ olur. $0 < 4ac \le b^2/2$ olduğunda @eq:flp-cancel birinci mertebeye kadar $\epsilon_d \le 4u$ verir. Böylece köklerin bağıl hataları en çok yaklaşık $5u$'dur. Diskriminant yalnızca $b^2 \approx 4ac$ olduğunda sadeleşir. Bu durumda kökler çift katlı bir köke yakındır ve her yöntem basamak kaybeder (@sec:flp-conditioning). @fig:flp-quadratic içindeki resim, $x^2 + bx + 1$ için iki formülü gösterir.
 
 ::: figure fig:flp-quadratic {fig=c1-flp-quadratic width=0.9}
-Çift duyarlıkta $x^2 + bx + 1$ polinomunun küçük kökünün bağıl hatası. $b$, $10$ ile $10^{9}$ arasındadır ve iki eksen de 10'un kuvvetleriyle çizilmiştir. Okul formülünün (noktalar) hatası $b^2 u$ gibi büyür (kesikli doğru) ve $b = 10^{8}$ civarında 1'e ulaşır. Kararlı formül @eq:flp-q (vurgu) $2u$'nun altında kalır. $10^{-17}$'nin altındaki hatalar $10^{-17}$ düzeyinde çizilmiştir.
+Çift duyarlıkta $x^2 + bx + 1$ polinomunun küçük kökünün bağıl hatası. $b$, $10$ ile $10^{9}$ arasındadır ve iki eksen de 10'un kuvvetleriyle çizilmiştir. Okul formülünün (noktalar) hatası $b^2 u$ gibi büyür (kesikli doğru) ve $b = 10^{8}$ civarında 1'e ulaşır. Kararlı formül @eq:flp-q (vurgulu) $2u$'nun altında kalır. $10^{-17}$'nin altındaki hatalar $10^{-17}$ düzeyinde çizilmiştir.
 :::
 
 Go örneği, $b = 10^{8}$ için okul formülünün ve kararlı formülün küçük kökünü yazdırır:

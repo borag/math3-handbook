@@ -86,7 +86,7 @@ Bu $n$ değerleri için grup, @prop:fab-units-structure gereğince devirlidir, �
 @fig:fab-units, $U(n)$'nin devirli olduğu $n \leq 60$ sayılarını gölgeler. $n$ büyüdükçe bu sayılar seyrelir, çünkü büyük $n$'lerin çoğu, ikisi de en az 3 olan iki aralarında asal çarpanın çarpımıdır.
 
 ::: figure fig:fab-units {fig=a3-fab-units width=0.8}
-$n \leq 60$ sayıları. $U(n)$ devirli olduğunda, yani $n$; $1$, $2$, $4$, $p^k$ ya da bir $p$ tek asalı için $2p^k$ olduğunda, $n$'nin hücresi gölgelidir.
+$n \leq 60$ sayıları. $U(n)$ devirli olduğunda, yani $n$; $1$, $2$, $4$, $p^k$ ya da tek sayı olan bir $p$ asalı için $2p^k$ olduğunda, $n$'nin hücresi gölgelidir.
 :::
 
 ::: example ex:fab-units (Tersinir elemanlar grupları)

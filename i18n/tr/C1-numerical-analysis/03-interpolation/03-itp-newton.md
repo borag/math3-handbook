@@ -50,7 +50,7 @@ ve gerçekten $p(4) = 1 + 8 - 12 + 8 = 5$'tir.
 :::
 
 ::: figure fig:itp-divided-table {fig=c1-itp-divided-table width=0.9}
-@ex:itp-table örneğinin bölünmüş fark tablosu. Her eleman, @eq:itp-divided-rec denklemiyle solundaki iki elemandan elde edilir. Üst kenar $1, 2, -1, \frac{2}{3}$ (vurgu) Newton biçiminin katsayılarını tutar.
+@ex:itp-table örneğinin bölünmüş fark tablosu. Her eleman, @eq:itp-divided-rec denklemiyle solundaki iki elemandan elde edilir. Üst kenar $1, 2, -1, \frac{2}{3}$ (vurgulu) Newton biçiminin katsayılarını tutar.
 :::
 
 Program tek bir sütunu yerinde tutar. $c_i$'yi alttan üzerine yazar, böylece $c_i$'ye gerek duyulduğunda $c_{i - 1}$ hâlâ eski değeri tutar. Tablo $n(n + 1)/2$ bölme tutar. Newton biçimi sonra iç içe çarpmayla hesaplanır, tıpkı Horner algoritmasının (@def:flp-horner) tek terimli biçimi hesaplaması gibi, $n$ çarpmayla.

@@ -40,7 +40,7 @@ Yöntemi 1973'te A. George tanıttı [@george1973]. Bizim kuralımız, ızgaran�
 @fig:spm-nd-grid içindeki resim, $15 \times 15$ boyutlu ızgarada ilk üç düzeyi gösterir.
 
 ::: figure fig:spm-nd-grid {fig=c3-spm-nd-grid width=0.8}
-$15 \times 15$ ızgarada iç içe bölmenin ilk üç düzeydeki ayırıcıları. Düzey 1 (seri 1), en son numaralanan 15 noktalık orta sütundur. Düzey 2, iki yarının her biri 7 noktalık orta satırlarıdır. Düzey 3, kenarı 7 olan dört karenin yine 7'şer noktalık orta sütunlarıdır. Bu $15 + 14 + 28 = 57$ nokta, 7 satır ve 3 sütunlu 8 dikdörtgen bırakır ve bunlardan hiçbir ikisi arasında ayrıt yoktur. Sonraki düzeyler onları daha da keser.
+$15 \times 15$ ızgarada iç içe bölmenin ilk üç düzeydeki ayırıcıları. Düzey 1, en son numaralanan 15 noktalık orta sütundur. Düzey 2, iki yarının her biri 7 noktalık orta satırlarıdır. Düzey 3, kenarı 7 olan dört karenin yine 7'şer noktalık orta sütunlarıdır. Bu $15 + 14 + 28 = 57$ nokta, 7 satır ve 3 sütunlu 8 dikdörtgen bırakır ve bunlardan hiçbir ikisi arasında ayrıt yoktur. Sonraki düzeyler onları daha da keser.
 :::
 
 $k = 2^{p} - 1$ olsun. Kural, kenarı $m$ olan bir kareyi $m$ satırlı ve $w = (m - 1)/2$ sütunlu iki dikdörtgene, bunları da kenarı $w$ olan karelere keser. Böylece $\ell = 0, \dots, p - 1$ düzeyinde kenarı $2^{p-\ell} - 1$ olan $4^{\ell}$ kare vardır.

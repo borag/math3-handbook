@@ -55,7 +55,7 @@ $0, 1, \dots, 5$ düğümlerinin $\ell_0, \dots, \ell_5$ Lagrange taban polinoml
 Teklik, üç yolun tek bir polinomu tarif ettiğini söyler. Ama bilgisayarda bu yollar eşit değildir. @eq:itp-vandermonde matrisinin $x^{j}$ sütunları, $j$ büyüdükçe $[0, 1]$ üzerinde giderek birbirine benzer, bu yüzden matris tekil bir matrise yakındır. @fig:itp-vandermonde içindeki resim, $n$ ile geometrik olarak büyüyen $\kappa_2(V)$ koşul sayısını gösterir.
 
 ::: figure fig:itp-vandermonde {fig=c1-itp-vandermonde width=0.9}
-Vandermonde matrisinin $\kappa_2(V)$ koşul sayısının $n$'ye göre değişimi, 10'un kuvvetleriyle ölçeklenmiş eksende: $[0, 1]$ aralığının ve $[-1, 1]$ aralığının (kesikli) $n + 1$ eşit aralıklı düğümü için ve @sec:itp-runge içindeki Chebyshev noktaları (vurgu) için. Her eğri geometrik olarak büyür. $[0, 1]$ eğrisi $n = 17$ için $10^{14}$'ü geçer.
+Vandermonde matrisinin $\kappa_2(V)$ koşul sayısının $n$'ye göre değişimi, 10'un kuvvetleriyle ölçeklenmiş eksende: $[0, 1]$ aralığının ve $[-1, 1]$ aralığının (kesikli) $n + 1$ eşit aralıklı düğümü için ve @sec:itp-runge içindeki Chebyshev noktaları (vurgulu) için. Her eğri geometrik olarak büyür. $[0, 1]$ eğrisi $n = 17$ için $10^{14}$'ü geçer.
 :::
 
 A1'e göre, $V \mathbf{a} = \mathbf{f}$ sisteminin geriye doğru kararlı bir çözücüsü $\mathbf{a}$ içinde yaklaşık $\log_{10} \kappa_2(V)$ basamak kaybeder. $u = 2^{-53}$ (Bölüm 1) ve $[0, 1]$ içinde 20 eşit aralıklı düğüm olduğunda hiçbir şey kalmaz. İnterpolasyonun kendisi kötü koşullu değildir: @sec:itp-runge, iyi noktalarda $p$'nin değerlerinin veriye iyi bağlı olduğunu gösterir. Kusur tabandadır.
