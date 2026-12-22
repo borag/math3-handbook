@@ -14,7 +14,7 @@ $\mu$ gerçek bir parametre olmak üzere şu denkleme **Hermite denklemi** (Herm
 $$ y'' - 2t y' + 2\mu y = 0 $$ {#eq:frob-hermite}
 Katsayıları polinom olduğundan, @thm:frob-analytic gereğince her çözüm, $\mathbb{R}$ üzerinde her yerde Taylor serisinin toplamıdır. Terimler $t^k$ katsayısına $(k + 2)(k + 1) a_{k+2}$, $-2k a_k$ ve $2\mu a_k$ katkılarını verir, bu yüzden şu bağıntı çıkar:
 $$ a_{k+2} = \frac{2(k - \mu)}{(k + 2)(k + 1)} \, a_k . $$ {#eq:frob-hermite-recurrence}
-Yine bir çift ve bir tek çözüm vardır. $\mu = n$ negatif olmayan bir tam sayı ise, çiftliği $n$'ninkiyle aynı olan seri $n$ derecesinde durur. Baş katsayısı $2^n$ olan polinom çözüm, Hermite polinomu $H_n$'dir:
+Yine bir çift ve bir tek çözüm vardır. $\mu = n$ negatif olmayan bir tam sayı ise, paritesi $n$'ninkiyle aynı olan seri $n$ derecesinde durur. Baş katsayısı $2^n$ olan polinom çözüm, Hermite polinomu $H_n$'dir:
 $$ H_0 = 1 , \quad H_1 = 2t , \quad H_2 = 4t^2 - 2 , \quad H_3 = 8t^3 - 12 t , \quad H_4 = 16 t^4 - 48 t^2 + 12 . $$
 Bu polinomların Rodrigues türünden bir formülü vardır: $H_n(t) = (-1)^n e^{t^2} \frac{d^n}{dt^n} e^{-t^2}$. Ayrıca $\mathbb{R}$ üzerinde $e^{-t^2}$ ağırlığına göre ortogonaldirler. Bunlar @exr:frob-hermite-recurrence ve @exr:frob-hermite-orthogonal alıştırmalarında ispatlanır.
 

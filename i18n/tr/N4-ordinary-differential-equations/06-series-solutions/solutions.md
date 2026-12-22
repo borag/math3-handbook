@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: solution exr:frob-rodrigues-small
 1. $\frac{1}{8} \frac{d^2}{dt^2} (t^4 - 2t^2 + 1) = \frac18 (12 t^2 - 4) = \frac12 (3t^2 - 1)$. Ayrıca $\frac{1}{48} \frac{d^3}{dt^3} (t^6 - 3t^4 + 3t^2 - 1) = \frac{1}{48} (120 t^3 - 72 t) = \frac12 (5t^3 - 3t)$.
-2. $(t^2 - 1)^n$ fonksiyonu çifttir ve $n$-inci türevinin çiftliği $n$'ninkiyle aynıdır: $g(-t) = g(t)$ ise $g^{(n)}(-t) = (-1)^n g^{(n)}(t)$ olur. $(t^2 - 1)^n$ fonksiyonunun baş terimi $t^{2n}$'nin $n$-inci türevi $\frac{(2n)!}{n!} t^n$ olduğundan $P_n$'in baş katsayısı $\frac{(2n)!}{2^n n! \, n!}$ olur.
+2. $(t^2 - 1)^n$ fonksiyonu çifttir ve $n$-inci türevinin paritesi $n$'ninkiyle aynıdır: $g(-t) = g(t)$ ise $g^{(n)}(-t) = (-1)^n g^{(n)}(t)$ olur. $(t^2 - 1)^n$ fonksiyonunun baş terimi $t^{2n}$'nin $n$-inci türevi $\frac{(2n)!}{n!} t^n$ olduğundan $P_n$'in baş katsayısı $\frac{(2n)!}{2^n n! \, n!}$ olur.
 :::
 
 ::: solution exr:frob-indicial-three

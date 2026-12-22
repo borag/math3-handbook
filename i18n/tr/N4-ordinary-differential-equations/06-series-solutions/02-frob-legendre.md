@@ -18,7 +18,7 @@ Bağıntı $a_k$'yı yalnızca $a_{k+2}$ ile bağlar. $a_0 = 1$, $a_1 = 0$ seçi
 
 $\lambda = n(n + 1)$ yazın. Her gerçek $\lambda \ge -\frac14$ değeri, gerçek bir $n \ge -\frac12$ ile bu biçimdedir ve o zaman @eq:frob-legendre-recurrence bağıntısının payı şöyle çarpanlarına ayrılır:
 $$ k(k + 1) - n(n + 1) = (k - n)(k + n + 1) . $$
-$n$ negatif olmayan bir tam sayı ise $a_{n+2} = 0$ olur ve çiftliği aynı olan sonraki bütün katsayılar sıfırlanır. İki serinin biri $n$ dereceli bir polinomdur. $\lambda$ böyle bir biçimde değilse hiçbir katsayı sıfır olmaz, $a_{k+2}/a_k$ oranı $1$'e yakınsar ve iki serinin de yarıçapı tam olarak $1$'dir.
+$n$ negatif olmayan bir tam sayı ise $a_{n+2} = 0$ olur ve paritesi aynı olan sonraki bütün katsayılar sıfırlanır. İki serinin biri $n$ dereceli bir polinomdur. $\lambda$ böyle bir biçimde değilse hiçbir katsayı sıfır olmaz, $a_{k+2}/a_k$ oranı $1$'e yakınsar ve iki serinin de yarıçapı tam olarak $1$'dir.
 
 ::: example ex:frob-legendre-zero ($n = 0$ durumu)
 $\lambda = 0$ için çift seri $1$ sabitidir. Tek seride $a_{k+2} = \frac{k}{k + 2} a_k$ olur, dolayısıyla $a_{2m+1} = \frac{1}{2m + 1}$ ve
@@ -43,7 +43,7 @@ $n = 0, 1, 2, \dots$ için @eq:frob-legendre denkleminin $\lambda = n(n + 1)$ ve
 
 İlk altısı şunlardır:
 $$ \begin{aligned} P_0 &= 1 , & P_1 &= t , & P_2 &= \tfrac12 (3t^2 - 1) , \\ P_3 &= \tfrac12 (5t^3 - 3t) , & P_4 &= \tfrac18 (35 t^4 - 30 t^2 + 3) , & P_5 &= \tfrac18 (63 t^5 - 70 t^3 + 15 t) . \end{aligned} $$
-$P_n$'nin çiftliği $n$'ninkiyle aynıdır ve derecesi $n$'dir, $[-1, 1]$ üzerinde de $|P_n| \le 1$ olur. @fig:frob-legendre bunları çiziyor.
+$P_n$'nin paritesi $n$'ninkiyle aynıdır ve derecesi $n$'dir, $[-1, 1]$ üzerinde de $|P_n| \le 1$ olur. @fig:frob-legendre bunları çiziyor.
 
 ::: figure fig:frob-legendre {fig=n4-frob-legendre width=0.9}
 $[-1, 1]$ üzerinde $P_0$'dan $P_5$'e kadar Legendre polinomları. Hepsinin $t = 1$'de değeri $1$, $t = -1$'de değeri $(-1)^n$'dir. $P_n$'nin $(-1, 1)$ içinde $n$ basit sıfırı vardır ve $P_n$ ile $P_{n+1}$'in sıfırları sırayla gelir.
